@@ -1,6 +1,6 @@
 # Qianxia-k/FastAPI-LLM
 
-⭐ 19 · Python · 推送 2026-08-30 · [GitHub](https://github.com/Qianxia-k/FastAPI-LLM) · 个人维护 · 中文 README
+⭐ 18 · Python · 推送 2026-08-30 · [GitHub](https://github.com/Qianxia-k/FastAPI-LLM) · 个人维护 · 中文 README
 
 **基于 FastAPI 的新闻问答平台：LLM 流式对话 + RAG**
 

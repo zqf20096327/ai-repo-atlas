@@ -1,6 +1,6 @@
 # microsoft/agent-framework
 
-⭐ 372 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/agent-framework) · [官网](https://aka.ms/agent-framework) · 组织维护
+⭐ 401 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/agent-framework) · [官网](https://aka.ms/agent-framework) · 组织维护
 
 **用 Python/.NET/Go 构建与编排生产级 AI 多智能体工作流的框架**
 

@@ -1,6 +1,6 @@
 # coreply/coreply
 
-⭐ 487 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/coreply/coreply) · [官网](https://coreply.app) · 组织维护
+⭐ 487 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/coreply/coreply) · [官网](https://coreply.app) · 组织维护
 
 **Android 输入时的 AI 文字续写建议应用**
 

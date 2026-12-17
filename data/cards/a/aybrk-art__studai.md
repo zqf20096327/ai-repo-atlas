@@ -1,6 +1,6 @@
 # aybrk-art/studai
 
-⭐ 4 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/aybrk-art/studai) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/aybrk-art/studai) · 个人维护
 
 **本地多 Agent 编排桌面工作台：统一调度多个编程 CLI**
 

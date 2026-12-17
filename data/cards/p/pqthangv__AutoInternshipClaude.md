@@ -1,6 +1,6 @@
 # pqthangv/AutoInternshipClaude
 
-⭐ 411 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pqthangv/AutoInternshipClaude) · 个人维护
+⭐ 423 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pqthangv/AutoInternshipClaude) · 个人维护
 
 **面向实习求职者的 Claude 技能：投简历、填表、追踪申请**
 

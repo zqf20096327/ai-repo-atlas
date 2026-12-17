@@ -1,6 +1,6 @@
 # Minnzen/claude-code-kit
 
-⭐ 33 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Minnzen/claude-code-kit) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Minnzen/claude-code-kit) · 个人维护 · 中文 README
 
 **React 终端组件与无头 Agent 框架工具包，用于构建 CLI 与 AI 助手**
 

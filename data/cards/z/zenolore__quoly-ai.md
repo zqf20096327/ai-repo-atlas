@@ -1,6 +1,6 @@
 # zenolore/quoly-ai
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/zenolore/quoly-ai) · [官网](https://quoly-ai.luforge.com) · 个人维护 · 中文 README
+⭐ 4 · Rust · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/zenolore/quoly-ai) · [官网](https://quoly-ai.luforge.com) · 个人维护 · 中文 README
 
 **多 AI 平台用户的本地网关：聚合额度、自动签到、统一端点**
 

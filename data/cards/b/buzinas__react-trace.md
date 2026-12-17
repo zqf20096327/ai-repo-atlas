@@ -1,6 +1,6 @@
 # buzinas/react-trace
 
-⭐ 119 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/buzinas/react-trace) · [官网](http://react-trace.js.org/) · 个人维护
+⭐ 120 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/buzinas/react-trace) · [官网](http://react-trace.js.org/) · 个人维护
 
 **React 开发期组件检查器：定位组件源码并联动编辑器与 AI 代理**
 

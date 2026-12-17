@@ -1,6 +1,6 @@
 # OthmaneBlial/FreeComputerUse
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
 
 **浏览器自动化 agent：任务教一次，回放零模型调用**
 

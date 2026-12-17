@@ -1,6 +1,6 @@
 # USACE-RMC/Numerics
 
-⭐ 35 · C# · 0BSD · 推送 2026-12-04 · [GitHub](https://github.com/USACE-RMC/Numerics) · 组织维护
+⭐ 35 · C# · 0BSD · 推送 2026-12-17 · [GitHub](https://github.com/USACE-RMC/Numerics) · 组织维护
 
 **USACE 开发的 .NET/Python 数值计算与统计推断库**
 

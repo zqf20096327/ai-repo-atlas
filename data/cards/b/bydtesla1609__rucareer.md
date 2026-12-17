@@ -1,6 +1,6 @@
 # bydtesla1609/rucareer
 
-⭐ 48 · Python · 推送 2026-09-09 · [GitHub](https://github.com/bydtesla1609/rucareer) · 个人维护 · 中文 README
+⭐ 49 · Python · 推送 2026-09-09 · [GitHub](https://github.com/bydtesla1609/rucareer) · 个人维护 · 中文 README
 
 **面向大学生的本地经历档案与 AI 辅助简历生成桌面工具**
 

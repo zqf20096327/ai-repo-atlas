@@ -1,6 +1,6 @@
 # cocoonstack/sandbox
 
-⭐ 94 · Go · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/cocoonstack/sandbox) · [官网](https://cocoonstack.github.io/sandbox/) · 组织维护
+⭐ 95 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cocoonstack/sandbox) · [官网](https://cocoonstack.github.io/sandbox/) · 组织维护
 
 **为 AI agent 提供快速冷启动 MicroVM 沙箱的运行设施**
 

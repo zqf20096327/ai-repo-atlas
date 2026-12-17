@@ -1,6 +1,6 @@
 # hasitpbhatt/awesome-ai-apps
 
-⭐ 43 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hasitpbhatt/awesome-ai-apps) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hasitpbhatt/awesome-ai-apps) · 个人维护
 
 **面向找工具的用户：按类别收录 164 个 AI 应用与工具的精选清单**
 

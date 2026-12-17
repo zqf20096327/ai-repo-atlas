@@ -1,6 +1,6 @@
 # mario-andreschak/mcp-veo2
 
-⭐ 35 · TypeScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/mario-andreschak/mcp-veo2) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/mario-andreschak/mcp-veo2) · 个人维护
 
 **通过 MCP 调用 Google Veo/Gemini 生成视频与图片的服务器**
 

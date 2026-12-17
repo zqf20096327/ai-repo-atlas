@@ -1,6 +1,6 @@
 # edgeclaw-chat/edgeclaw
 
-⭐ 5 · C · MIT · 推送 2026-12-15 · [GitHub](https://github.com/edgeclaw-chat/edgeclaw) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/edgeclaw-chat/edgeclaw) · 个人维护
 
 **给终端用户的单文件 AI Agent：并发任务、管道与全屏 TUI**
 

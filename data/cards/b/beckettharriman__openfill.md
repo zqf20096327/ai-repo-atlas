@@ -1,6 +1,6 @@
 # beckettharriman/openfill
 
-⭐ 394 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/beckettharriman/openfill) · [官网](https://github.com/beckettharriman/openfill/releases) · 个人维护
+⭐ 399 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/beckettharriman/openfill) · [官网](https://github.com/beckettharriman/openfill/releases) · 个人维护
 
 **为 GIMP 3 与 PhotoCraft 提供本地生成式填充/扩图/去物的插件**
 

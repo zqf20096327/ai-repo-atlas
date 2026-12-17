@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-blender-studio
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-blender-studio) · [官网](https://www.npmjs.com/package/dsh-blender-studio) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-blender-studio) · [官网](https://www.npmjs.com/package/dsh-blender-studio) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Blender 插件：AI 布光设机位并批量渲染**
 

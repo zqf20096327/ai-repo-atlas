@@ -1,6 +1,6 @@
 # wgcyeo/UniversalRAG
 
-⭐ 178 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/wgcyeo/UniversalRAG) · [官网](https://universalrag.github.io) · 组织维护
+⭐ 179 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/wgcyeo/UniversalRAG) · [官网](https://universalrag.github.io) · 组织维护
 
 **跨模态多粒度检索的 any-to-any RAG 研究框架**
 

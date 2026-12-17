@@ -1,6 +1,6 @@
 # golota60/fixelart
 
-⭐ 44 · TypeScript · 推送 2026-08-02 · [GitHub](https://github.com/golota60/fixelart) · [官网](https://www.npmjs.com/package/fixelart) · 个人维护
+⭐ 43 · TypeScript · 推送 2026-08-02 · [GitHub](https://github.com/golota60/fixelart) · [官网](https://www.npmjs.com/package/fixelart) · 个人维护
 
 **修正 AI 生成像素画的图像处理工具**
 

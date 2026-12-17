@@ -1,6 +1,6 @@
 # GMSSH/GMClaw
 
-⭐ 25 · Vue · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/GMSSH/GMClaw) · [官网](https://www.gmssh.com/?ks=Github) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **个人 AI 助手/Agent 的可视化管理面板，基于 GMSSH 生态**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

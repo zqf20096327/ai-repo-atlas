@@ -1,6 +1,6 @@
 # Voightxyz/gateway
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Voightxyz/gateway) · [官网](https://voight.xyz/router) · 组织维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Voightxyz/gateway) · [官网](https://voight.xyz/router) · 组织维护
 
 **给编码 Agent 与应用的 API 格式转换与模型接入网关**
 

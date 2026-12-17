@@ -1,6 +1,6 @@
 # shubhamshnd/Open-Cluely
 
-⭐ 214 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/shubhamshnd/Open-Cluely) · [官网](https://github.com/shubhamshnd/Open-Cluely) · 个人维护
+⭐ 215 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/shubhamshnd/Open-Cluely) · [官网](https://github.com/shubhamshnd/Open-Cluely) · 个人维护
 
 **面试与会议用的实时 AI 助手桌面应用：转录+截屏+生成回答**
 

@@ -1,6 +1,6 @@
 # lixus7/Time-Series-Works-Conferences
 
-⭐ 999 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lixus7/Time-Series-Works-Conferences) · 个人维护
+⭐ 995 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lixus7/Time-Series-Works-Conferences) · 个人维护
 
 **为时序研究者整理顶会论文的按任务分组清单**
 

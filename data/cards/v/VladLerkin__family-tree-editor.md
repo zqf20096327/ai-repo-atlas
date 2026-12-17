@@ -1,6 +1,6 @@
 # VladLerkin/family-tree-editor
 
-⭐ 24 · Kotlin · 推送 2026-12-14 · [GitHub](https://github.com/VladLerkin/family-tree-editor) · 个人维护
+⭐ 24 · Kotlin · 推送 2026-12-17 · [GitHub](https://github.com/VladLerkin/family-tree-editor) · 个人维护
 
 **跨平台家谱编辑器，含交互式树可视化与 AI 族谱研究代理**
 

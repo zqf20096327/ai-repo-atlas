@@ -1,6 +1,6 @@
 # AIStoryHub/etincel
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AIStoryHub/etincel) · [官网](https://etincel.ai) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AIStoryHub/etincel) · [官网](https://etincel.ai) · 个人维护
 
 **检测 AI 痕迹文风的本地确定性审计工具，含 MCP/CLI/CI**
 

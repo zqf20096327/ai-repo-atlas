@@ -1,6 +1,6 @@
 # ravitemer/codecompanion-history.nvim
 
-⭐ 193 · Lua · MIT · 推送 2026-01-22 · [GitHub](https://github.com/ravitemer/codecompanion-history.nvim) · 个人维护
+⭐ 192 · Lua · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ravitemer/codecompanion-history.nvim) · 个人维护
 
 **codecompanion.nvim 的会话历史管理扩展：保存、浏览、恢复 AI 聊天**
 

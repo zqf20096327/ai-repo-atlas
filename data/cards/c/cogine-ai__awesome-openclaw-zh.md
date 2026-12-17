@@ -1,6 +1,6 @@
 # cogine-ai/awesome-openclaw-zh
 
-⭐ 238 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/cogine-ai/awesome-openclaw-zh) · [官网](https://opcboost.com) · 组织维护 · 中文 README
+⭐ 238 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cogine-ai/awesome-openclaw-zh) · [官网](https://opcboost.com) · 组织维护 · 中文 README
 
 **OpenClaw 中文实战案例库：部署、渠道接入与可复现工作流**
 

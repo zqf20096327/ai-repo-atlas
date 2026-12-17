@@ -1,6 +1,6 @@
 # XCode-NLP/KodaCode
 
-⭐ 18 · 推送 2026-12-10 · [GitHub](https://github.com/XCode-NLP/KodaCode) · [官网](https://kodacode.ru/) · 组织维护
+⭐ 18 · 推送 2026-12-16 · [GitHub](https://github.com/XCode-NLP/KodaCode) · [官网](https://kodacode.ru/) · 组织维护
 
 **KodaCode（AI 编程助手）的官方错误与功能建议追踪仓库**
 

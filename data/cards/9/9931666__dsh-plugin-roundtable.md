@@ -1,6 +1,6 @@
 # 9931666/dsh-plugin-roundtable
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/9931666/dsh-plugin-roundtable) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/9931666/dsh-plugin-roundtable) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：把单次会话变成主持人+多专家圆桌会议**
 

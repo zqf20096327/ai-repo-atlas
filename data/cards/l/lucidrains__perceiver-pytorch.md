@@ -1,6 +1,6 @@
 # lucidrains/perceiver-pytorch
 
-⭐ 1,225 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/lucidrains/perceiver-pytorch) · 个人维护
+⭐ 1,226 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/lucidrains/perceiver-pytorch) · 个人维护
 
 **Perceiver 迭代注意力架构的 PyTorch 实现库**
 

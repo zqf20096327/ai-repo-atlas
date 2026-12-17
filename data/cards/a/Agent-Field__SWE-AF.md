@@ -1,6 +1,6 @@
 # Agent-Field/SWE-AF
 
-⭐ 1,159 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Agent-Field/SWE-AF) · [官网](https://agentfield.ai/) · 组织维护
+⭐ 1,162 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Agent-Field/SWE-AF) · [官网](https://agentfield.ai/) · 组织维护
 
 **基于 AgentField 的多智能体自主软件工程团队运行时**
 

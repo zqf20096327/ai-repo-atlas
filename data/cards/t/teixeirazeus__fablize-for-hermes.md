@@ -1,6 +1,6 @@
 # teixeirazeus/fablize-for-hermes
 
-⭐ 17 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/teixeirazeus/fablize-for-hermes) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/teixeirazeus/fablize-for-hermes) · 个人维护
 
 **把 fablize 验证式工作流程移植为 Hermes Agent 技能**
 

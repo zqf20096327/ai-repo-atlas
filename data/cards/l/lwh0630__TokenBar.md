@@ -1,6 +1,6 @@
 # lwh0630/TokenBar
 
-⭐ 222 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lwh0630/TokenBar) · 个人维护 · 中文 README
+⭐ 223 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lwh0630/TokenBar) · 个人维护 · 中文 README
 
 **跨平台 AI 用量配额监控应用，聚合 57 项服务的额度与余额**
 

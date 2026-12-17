@@ -1,6 +1,6 @@
 # fedor850/job-radar
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fedor850/job-radar) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **求职者的实时职位雷达：抓取+Claude 评分+Telegram 推送**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # msk-labs/grok-build-gui
 
-⭐ 12 · TypeScript · MIT · 推送 2026-08-25 · [GitHub](https://github.com/msk-labs/grok-build-gui) · [官网](https://msk-labs.github.io/grok-build-gui/) · 组织维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-08-25 · [GitHub](https://github.com/msk-labs/grok-build-gui) · [官网](https://msk-labs.github.io/grok-build-gui/) · 组织维护 · 中文 README
 
 **给开发者的 Grok Build 桌面控制台客户端（ACP 协议）**
 

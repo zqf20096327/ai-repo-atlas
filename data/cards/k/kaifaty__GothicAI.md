@@ -1,6 +1,6 @@
 # kaifaty/GothicAI
 
-⭐ 26 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 个人维护
+⭐ 26 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 个人维护
 
 **给哥特2重制版加 AI 语音 NPC 对话的开源项目**
 

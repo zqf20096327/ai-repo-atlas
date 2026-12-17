@@ -1,6 +1,6 @@
 # skyphusion-labs/postern
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/skyphusion-labs/postern) · [官网](https://demo.posternonline.com) · 组织维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/skyphusion-labs/postern) · [官网](https://demo.posternonline.com) · 组织维护
 
 **自托管邮箱服务：给人类和 agent 各自独立地址与凭证**
 

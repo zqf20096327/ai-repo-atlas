@@ -1,10 +1,10 @@
 # pipipi-pikachu/PPTist
 
-⭐ 9,549 · Vue · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/pipipi-pikachu/PPTist) · [官网](https://pipipi-pikachu.github.io/PPTist/) · 个人维护 · 中文 README
+⭐ 9,549 · Vue · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/pipipi-pikachu/PPTist) · [官网](https://pipipi-pikachu.github.io/PPTist/) · 个人维护 · 中文 README
 
-**给开发者的在线演示文稿编辑/放映 Web 应用**
+**面向开发者的在线 PPT 编辑/演示应用基座，含 AIPPT**
 
-基于 Vue 3 与 TypeScript 的 Web 端幻灯片编辑与放映应用，复刻 Office PowerPoint 常用功能：文本/图片/形状/线条/图表/表格/音视频/公式等元素编辑、页面管理、模板、切换与元素动画、演讲者工具、移动端基础编辑，支持导入导出 PPTX/JSON/图片/PDF。AI 相关功能为基于模板的 AIPPT 生成、AI 文本改写，并提供供 AI 直接生成页面数据的结构定义。面向有 Web 幻灯片开发需求的开发者，非开箱即用工具。
+基于 Vue 3 + TypeScript 的 Web 幻灯片编辑与演示应用，复刻 MS PowerPoint 常用功能，支持文本、图片、形状、图表、表格、音视频、公式等元素，可导入/导出 PPTX 与 JSON，移动端提供基础编辑与预览。AI 相关能力为模板式 AIPPT 生成与文本 AI 改写/扩写/缩写，并提供供 AI 直接生成页面数据的数据结构定义（AI_PPT_SCHEMA.md）。README 明确目标用户是有 Web 幻灯片开发需求的开发者，不提供在线服务，不能开箱即用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 浏览器内编辑与放映，支持文本/图片/形状/图表/表格/音视频/公式等元素
-- 导入导出 PPTX（导入保真约85%+，导出约95%+）及 JSON/图片/PDF
-- 模板化 AIPPT 生成，并提供 AI 直接生成页面数据的 schema 定义（AI_PPT_SCHEMA.md）
-- 文本 AI 改写/扩写/缩写
+- 模板式 AI PPT 生成，并提供 AI 直接生成页面数据的 schema 定义
+- 导入/导出 PPTX、JSON、图片与 PDF（打印）
+- 覆盖元素编辑、动画、放映工具（画笔、计时、激光笔）等常用功能
+- 基于 Vue 3 + TypeScript，不依赖 UI 组件库
 
 ## 适用场景
 
-- 在此基础上定制开发在线演示/编辑产品
-- 业务系统中在线预览与轻量审阅本地 PPTX 文件
-- 接入 AI 生成结果后进行编辑与再加工
+- 在自有 Web 产品中定制开发幻灯片编辑/演示功能
+- 作为在线 PPTX 预览与轻量审阅的基础
+- 搭建基于模板的 AIPPT 生成与二次编辑流程
 
 ## 场景标签
 
- · 领域:办公/演示文稿工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: **PowerPoint-ist（/'pauəpɔintist/）**, A web-based presentation (slideshow) application. This application replicates 
 > L24: 1. The target audience for this project is developers with web slide development needs and basic web development ex
 > L32: - **AI PPT Generation Tool** (Recommendation: ⭐⭐): This project supports a template-based AIPPT generation approach
+> L54: - Template-based AI PPT generation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b0c0cf2279bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `791abfec13c4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # obsTR/Sherlock
 
-⭐ 12 · TypeScript · 推送 2026-02-20 · [GitHub](https://github.com/obsTR/Sherlock) · [官网](https://obstr.github.io/Sherlock/) · 个人维护
+⭐ 11 · TypeScript · 推送 2026-02-20 · [GitHub](https://github.com/obsTR/Sherlock) · [官网](https://obstr.github.io/Sherlock/) · 个人维护
 
 **多模态深度伪造检测系统：视频+音频真伪分析**
 

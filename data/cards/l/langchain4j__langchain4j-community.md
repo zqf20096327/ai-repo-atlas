@@ -1,6 +1,6 @@
 # langchain4j/langchain4j-community
 
-⭐ 231 · Java · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/langchain4j/langchain4j-community) · [官网](https://docs.langchain4j.dev) · 组织维护 · 中文 README
+⭐ 231 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/langchain4j/langchain4j-community) · [官网](https://docs.langchain4j.dev) · 组织维护 · 中文 README
 
 **LangChain4j 社区维护的 Java LLM 集成模块集合**
 

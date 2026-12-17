@@ -1,6 +1,6 @@
 # srothgan/claude-code-rust
 
-⭐ 288 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/srothgan/claude-code-rust) · [官网](https://srothgan.github.io/claude-code-rust/) · 个人维护
+⭐ 289 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/srothgan/claude-code-rust) · [官网](https://srothgan.github.io/claude-code-rust/) · 个人维护
 
 **为 Claude Code 提供原生 Rust 终端界面的前端客户端**
 

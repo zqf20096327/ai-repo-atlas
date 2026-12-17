@@ -1,6 +1,6 @@
 # AftabIbrahimKazi/ai-dev-kit
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AftabIbrahimKazi/ai-dev-kit) · [官网](https://ai-dev-kit-docs.vercel.app) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AftabIbrahimKazi/ai-dev-kit) · [官网](https://ai-dev-kit-docs.vercel.app) · 个人维护
 
 **为 AI 编码代理提供 64 个技能、分层规范与可选 MCP 工具的工具包**
 

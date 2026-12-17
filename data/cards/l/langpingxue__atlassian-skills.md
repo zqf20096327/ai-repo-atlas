@@ -1,6 +1,6 @@
 # langpingxue/atlassian-skills
 
-⭐ 44 · Python · 推送 2026-04-10 · [GitHub](https://github.com/langpingxue/atlassian-skills) · [官网](https://medium.com/@xuelangping/introducing-atlassian-skills-extending-ai-agent-with-atlassian-integration-fa19f6056df7) · 个人维护
+⭐ 45 · Python · 推送 2026-04-10 · [GitHub](https://github.com/langpingxue/atlassian-skills) · [官网](https://medium.com/@xuelangping/introducing-atlassian-skills-extending-ai-agent-with-atlassian-integration-fa19f6056df7) · 个人维护
 
 **Claude Code 的 Atlassian 集成技能：操作 Jira/Confluence/Bitbucket**
 

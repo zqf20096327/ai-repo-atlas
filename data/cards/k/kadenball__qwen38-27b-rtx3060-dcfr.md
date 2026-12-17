@@ -1,6 +1,6 @@
 # kadenball/qwen38-27b-rtx3060-dcfr
 
-⭐ 37 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/kadenball/qwen38-27b-rtx3060-dcfr) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/kadenball/qwen38-27b-rtx3060-dcfr) · 个人维护
 
 **在单张低显存 NVIDIA GPU 上跑 Qwen 27B 的实验性推理优化工具**
 

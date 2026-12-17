@@ -1,6 +1,6 @@
 # kud/mcp-jenkins
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kud/mcp-jenkins) · [官网](https://kud.io/projects/mcp-jenkins) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kud/mcp-jenkins) · [官网](https://kud.io/projects/mcp-jenkins) · 个人维护
 
 **让 AI 客户端通过 MCP 操作 Jenkins 的服务器（38 工具）**
 

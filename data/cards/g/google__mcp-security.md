@@ -1,6 +1,6 @@
 # google/mcp-security
 
-⭐ 555 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/mcp-security) · 组织维护
+⭐ 558 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/mcp-security) · 组织维护
 
 **让 MCP 客户端访问 Google 安全产品（SecOps/GTI/SCC）的 MCP 服务器**
 

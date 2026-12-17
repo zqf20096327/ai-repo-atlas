@@ -1,6 +1,6 @@
 # QuenithAI/Video-Generation-Paper-List
 
-⭐ 174 · 推送 2026-11-14 · [GitHub](https://github.com/QuenithAI/Video-Generation-Paper-List) · 组织维护 · 中文 README
+⭐ 175 · 推送 2026-11-14 · [GitHub](https://github.com/QuenithAI/Video-Generation-Paper-List) · 组织维护 · 中文 README
 
 **视频生成领域论文追踪清单，面向科研人员**
 

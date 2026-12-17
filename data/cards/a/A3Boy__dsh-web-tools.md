@@ -1,6 +1,6 @@
 # A3Boy/dsh-web-tools
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/A3Boy/dsh-web-tools) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/A3Boy/dsh-web-tools) · 个人维护 · 中文 README
 
 **给 DSH 与 MCP 客户端提供多源网页搜索与抓取**
 

@@ -1,6 +1,6 @@
 # nexpeakcore/deepseek-harness-pr-review
 
-⭐ 43 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/nexpeakcore/deepseek-harness-pr-review) · [官网](https://nexpeakcore.github.io/deepseek-harness-pr-review/) · 组织维护
+⭐ 43 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nexpeakcore/deepseek-harness-pr-review) · [官网](https://nexpeakcore.github.io/deepseek-harness-pr-review/) · 组织维护
 
 **开发者用 DeepSeek/Claude 等 agent 自动审查 PR 的无头工具**
 

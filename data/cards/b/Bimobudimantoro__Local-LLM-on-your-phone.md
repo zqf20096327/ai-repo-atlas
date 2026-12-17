@@ -1,6 +1,6 @@
 # Bimobudimantoro/Local-LLM-on-your-phone
 
-⭐ 5 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/Bimobudimantoro/Local-LLM-on-your-phone) · 个人维护
+⭐ 7 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/Bimobudimantoro/Local-LLM-on-your-phone) · 个人维护
 
 **在 Android 手机 Termux 上离线运行本地 LLM agent 的安装套件**
 

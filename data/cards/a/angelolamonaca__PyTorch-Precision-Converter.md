@@ -1,6 +1,6 @@
 # angelolamonaca/PyTorch-Precision-Converter
 
-⭐ 16 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/angelolamonaca/PyTorch-Precision-Converter) · [官网](https://pypi.org/project/pytorch-precision-converter/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/angelolamonaca/PyTorch-Precision-Converter) · [官网](https://pypi.org/project/pytorch-precision-converter/) · 个人维护
 
 **一条命令转换 PyTorch/Hugging Face 模型文件精度的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # CatbirdBulwark/claude-mcp-gateway-server
 
-⭐ 10 · 推送 2026-12-12 · [GitHub](https://github.com/CatbirdBulwark/claude-mcp-gateway-server) · 个人维护
+⭐ 10 · 推送 2026-12-16 · [GitHub](https://github.com/CatbirdBulwark/claude-mcp-gateway-server) · 个人维护
 
 **把 Claude Pro 网页/桌面端接入本地文件与工具的 MCP 网关**
 

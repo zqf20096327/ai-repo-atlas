@@ -1,6 +1,6 @@
 # msdanyg/smart-connections-mcp
 
-⭐ 59 · TypeScript · MIT · 推送 2026-08-22 · [GitHub](https://github.com/msdanyg/smart-connections-mcp) · [官网](https://cmoconfessions.com) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2026-08-22 · [GitHub](https://github.com/msdanyg/smart-connections-mcp) · [官网](https://cmoconfessions.com) · 个人维护
 
 **MCP 服务器：让 Claude 语义搜索本地 Obsidian 笔记库**
 

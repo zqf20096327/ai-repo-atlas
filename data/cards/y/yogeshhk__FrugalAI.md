@@ -1,6 +1,6 @@
 # yogeshhk/FrugalAI
 
-⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yogeshhk/FrugalAI) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yogeshhk/FrugalAI) · 个人维护
 
 **在旧笔记本与树莓派上运行的低成本本地 AI 应用与配方集**
 

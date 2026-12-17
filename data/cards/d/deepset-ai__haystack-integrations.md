@@ -1,6 +1,6 @@
 # deepset-ai/haystack-integrations
 
-⭐ 115 · Python · 推送 2026-12-16 · [GitHub](https://github.com/deepset-ai/haystack-integrations) · [官网](https://haystack.deepset.ai/integrations) · 组织维护
+⭐ 116 · Python · 推送 2026-12-17 · [GitHub](https://github.com/deepset-ai/haystack-integrations) · [官网](https://haystack.deepset.ai/integrations) · 组织维护
 
 **Haystack 集成组件的社区维护索引清单**
 

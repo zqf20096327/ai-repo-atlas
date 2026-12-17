@@ -1,6 +1,6 @@
 # Abhiindigloo/EvalHarness
 
-⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Abhiindigloo/EvalHarness) · [官网](https://indigloo.co) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Abhiindigloo/EvalHarness) · [官网](https://indigloo.co) · 组织维护
 
 **帮开发者找出通过自家测试的最便宜 AI 模型的评测与路由工具**
 

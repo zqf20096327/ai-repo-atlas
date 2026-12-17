@@ -1,6 +1,6 @@
 # Hanzo-Huang/rk3576-home-assistant-voice
 
-⭐ 22 · Python · 推送 2026-10-24 · [GitHub](https://github.com/Hanzo-Huang/rk3576-home-assistant-voice) · 个人维护
+⭐ 23 · Python · 推送 2026-10-24 · [GitHub](https://github.com/Hanzo-Huang/rk3576-home-assistant-voice) · 个人维护
 
 **在 RK3576 开发板上本地运行 Home Assistant 语音助手全套服务栈**
 

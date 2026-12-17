@@ -1,6 +1,6 @@
 # tiantianmanmanzou/EasyView_Md
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tiantianmanmanzou/EasyView_Md) · [官网](https://easyview.wonderxy.art) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tiantianmanmanzou/EasyView_Md) · [官网](https://easyview.wonderxy.art) · 个人维护 · 中文 README
 
 **面向 VS Code/Cursor 与桌面的可视化 Markdown 编辑器**
 

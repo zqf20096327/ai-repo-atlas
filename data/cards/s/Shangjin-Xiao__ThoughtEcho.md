@@ -1,6 +1,6 @@
 # Shangjin-Xiao/ThoughtEcho
 
-⭐ 50 · Dart · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Shangjin-Xiao/ThoughtEcho) · [官网](https://note.shangjinyun.cn) · 个人维护 · 中文 README
+⭐ 51 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Shangjin-Xiao/ThoughtEcho) · [官网](https://note.shangjinyun.cn) · 个人维护 · 中文 README
 
 **本地优先的跨平台灵感笔记应用，AI 整理摘录**
 

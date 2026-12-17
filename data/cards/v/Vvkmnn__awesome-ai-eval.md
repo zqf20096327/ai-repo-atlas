@@ -1,6 +1,6 @@
 # Vvkmnn/awesome-ai-eval
 
-⭐ 131 · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/Vvkmnn/awesome-ai-eval) · 个人维护
+⭐ 132 · CC0-1.0 · 推送 2026-12-12 · [GitHub](https://github.com/Vvkmnn/awesome-ai-eval) · 个人维护
 
 **面向开发者与评测者的 LLM/RAG/Agent 评测资源清单**
 

@@ -1,6 +1,6 @@
 # freewhiterain/Waypoint
 
-⭐ 24 · Python · 推送 2026-12-10 · [GitHub](https://github.com/freewhiterain/Waypoint) · 个人维护 · 中文 README
+⭐ 24 · Python · 推送 2026-12-16 · [GitHub](https://github.com/freewhiterain/Waypoint) · 个人维护 · 中文 README
 
 **基于 LangGraph 的多 Agent 旅行规划系统，生成逐日行程**
 

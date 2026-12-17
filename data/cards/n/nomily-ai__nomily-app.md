@@ -1,6 +1,6 @@
 # nomily-ai/nomily-app
 
-⭐ 1,020 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护 · 中文 README
+⭐ 1,020 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护 · 中文 README
 
 **BYOK 录音伴侣 App：配自有 ASR/LLM 密钥完成转录与摘要**
 

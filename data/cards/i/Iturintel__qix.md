@@ -1,6 +1,6 @@
 # Iturintel/qix
 
-⭐ 115 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Iturintel/qix) · [官网](https://iturintel.github.io/qix/) · 组织维护
+⭐ 117 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Iturintel/qix) · [官网](https://iturintel.github.io/qix/) · 组织维护
 
 **面向 GPU 服务器的自动调优 LLM 推理引擎，一条命令启动 OpenAI 兼容服务**
 

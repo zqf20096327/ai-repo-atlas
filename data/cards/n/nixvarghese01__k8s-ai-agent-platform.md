@@ -1,6 +1,6 @@
 # nixvarghese01/k8s-ai-agent-platform
 
-⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nixvarghese01/k8s-ai-agent-platform) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nixvarghese01/k8s-ai-agent-platform) · 个人维护
 
 **单笔记本自托管的 AI Agent 与 RAG 平台**
 

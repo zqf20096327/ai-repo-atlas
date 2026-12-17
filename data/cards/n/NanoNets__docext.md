@@ -1,6 +1,6 @@
 # NanoNets/docext
 
-⭐ 2,090 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NanoNets/docext) · [官网](https://nanonets.com/document-parsing-and-extraction) · 组织维护
+⭐ 2,089 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/NanoNets/docext) · [官网](https://nanonets.com/document-parsing-and-extraction) · 组织维护
 
 **本地部署的无 OCR 文档信息抽取与基准评测工具包**
 

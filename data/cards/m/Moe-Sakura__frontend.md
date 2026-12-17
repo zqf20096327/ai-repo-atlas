@@ -1,6 +1,6 @@
 # Moe-Sakura/frontend
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
 
 **面向 Galgame 玩家的资源聚合搜索前端**
 

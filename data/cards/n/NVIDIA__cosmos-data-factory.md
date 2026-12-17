@@ -1,6 +1,6 @@
 # NVIDIA/cosmos-data-factory
 
-⭐ 106 · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/NVIDIA/cosmos-data-factory) · 组织维护
+⭐ 108 · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/NVIDIA/cosmos-data-factory) · 组织维护
 
 **面向 Physical AI 的合成数据生成工作流蓝图与技能集**
 

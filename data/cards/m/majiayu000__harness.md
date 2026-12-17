@@ -1,6 +1,6 @@
 # majiayu000/harness
 
-⭐ 96 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/majiayu000/harness) · 个人维护
+⭐ 96 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/majiayu000/harness) · 个人维护
 
 **并行编码 agent 舰队的 Rust 治理控制平面**
 

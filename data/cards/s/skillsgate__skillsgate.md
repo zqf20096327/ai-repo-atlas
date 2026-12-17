@@ -1,6 +1,6 @@
 # skillsgate/skillsgate
 
-⭐ 1,471 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/skillsgate/skillsgate) · [官网](https://skillsgate.ai/) · 组织维护
+⭐ 1,472 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/skillsgate/skillsgate) · [官网](https://skillsgate.ai/) · 组织维护
 
 **AI agent 技能的可视化管理桌面应用**
 

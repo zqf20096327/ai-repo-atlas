@@ -1,6 +1,6 @@
 # SalZaki/antislop
 
-⭐ 12 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/SalZaki/antislop) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/SalZaki/antislop) · 个人维护
 
 **Claude Code 插件：检测并去除文本中的 AI 痕迹**
 

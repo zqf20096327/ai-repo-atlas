@@ -1,6 +1,6 @@
 # The3eard/BeardGit
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/The3eard/BeardGit) · [官网](https://the3eard.github.io/BeardGit/) · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/The3eard/BeardGit) · [官网](https://the3eard.github.io/BeardGit/) · 个人维护
 
 **把提交图、PR/MR、CI、终端、AI 与编辑器装进一个窗口的桌面 Git 客户端**
 

@@ -1,6 +1,6 @@
 # microsoft/upgrade-agent-plugins
 
-⭐ 59 · PowerShell · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/upgrade-agent-plugins) · 组织维护
+⭐ 60 · PowerShell · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/upgrade-agent-plugins) · 组织维护
 
 **GitHub Copilot 升级插件：用 AI agent 升级应用语言/框架/运行时版本**
 

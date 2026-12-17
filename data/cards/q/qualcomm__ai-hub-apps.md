@@ -1,6 +1,6 @@
 # qualcomm/ai-hub-apps
 
-⭐ 494 · Python · BSD-3-Clause · 推送 2026-12-08 · [GitHub](https://github.com/qualcomm/ai-hub-apps) · 组织维护
+⭐ 495 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/qualcomm/ai-hub-apps) · 组织维护
 
 **面向开发者的 Qualcomm 设备端 ML 部署示例应用与教程合集**
 

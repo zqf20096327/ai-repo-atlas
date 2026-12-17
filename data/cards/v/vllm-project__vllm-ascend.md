@@ -1,6 +1,6 @@
 # vllm-project/vllm-ascend
 
-⭐ 3,291 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
+⭐ 3,449 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
 
 **vLLM 在华为昇腾 NPU 上运行的社区硬件插件**
 

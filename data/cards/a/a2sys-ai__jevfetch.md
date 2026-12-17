@@ -1,6 +1,6 @@
 # a2sys-ai/jevfetch
 
-⭐ 57 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/a2sys-ai/jevfetch) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/a2sys-ai/jevfetch) · 组织维护
 
 **给编码 agent 的网页读取工具：返回与问题相关的原文段落**
 

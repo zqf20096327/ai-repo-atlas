@@ -1,6 +1,6 @@
 # InternLM/ResOPD
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/InternLM/ResOPD) · [官网](https://arxiv.org/abs/2610.04882) · 组织维护 · 中文 README
+⭐ 58 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/InternLM/ResOPD) · [官网](https://arxiv.org/abs/2610.04882) · 组织维护 · 中文 README
 
 **稀疏在线策略蒸馏的尾部残差化训练方法实现**
 

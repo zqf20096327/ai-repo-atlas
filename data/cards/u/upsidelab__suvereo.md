@@ -1,6 +1,6 @@
 # upsidelab/suvereo
 
-⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/upsidelab/suvereo) · [官网](https://upsidelab.io/suvereo) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/upsidelab/suvereo) · [官网](https://upsidelab.io/suvereo) · 组织维护
 
 **在自有基础设施上运行 AI agent 的开源框架**
 

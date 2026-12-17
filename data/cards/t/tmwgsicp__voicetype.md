@@ -1,6 +1,6 @@
 # tmwgsicp/voicetype
 
-⭐ 27 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/tmwgsicp/voicetype) · 个人维护 · 中文 README
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/tmwgsicp/voicetype) · 个人维护 · 中文 README
 
 **本地/云双模式的 AI 语音输入桌面工具，含声纹与唤醒**
 

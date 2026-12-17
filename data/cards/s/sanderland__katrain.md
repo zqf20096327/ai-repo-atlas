@@ -1,6 +1,6 @@
 # sanderland/katrain
 
-⭐ 2,573 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sanderland/katrain) · 个人维护
+⭐ 2,575 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sanderland/katrain) · 个人维护
 
 **借助 KataGo AI 分析与反馈训练围棋水平的桌面工具**
 

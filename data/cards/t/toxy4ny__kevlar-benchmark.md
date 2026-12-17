@@ -1,6 +1,6 @@
 # toxy4ny/kevlar-benchmark
 
-⭐ 40 · Python · MIT · 推送 2026-01-20 · [GitHub](https://github.com/toxy4ny/kevlar-benchmark) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-01-20 · [GitHub](https://github.com/toxy4ny/kevlar-benchmark) · 个人维护
 
 **面向 AI Agent 安全的红队测试框架，覆盖 OWASP ASI 十大风险**
 

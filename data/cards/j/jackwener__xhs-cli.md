@@ -1,6 +1,6 @@
 # jackwener/xhs-cli
 
-⭐ 716 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jackwener/xhs-cli) · 个人维护 · 中文 README
+⭐ 720 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jackwener/xhs-cli) · 个人维护 · 中文 README
 
 **小红书命令行工具：终端内搜索、阅读、互动笔记**
 

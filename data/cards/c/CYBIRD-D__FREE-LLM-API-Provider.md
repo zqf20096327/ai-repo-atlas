@@ -1,6 +1,6 @@
 # CYBIRD-D/FREE-LLM-API-Provider
 
-⭐ 131 · 推送 2026-12-14 · [GitHub](https://github.com/CYBIRD-D/FREE-LLM-API-Provider) · 个人维护 · 中文 README
+⭐ 133 · 推送 2026-12-16 · [GitHub](https://github.com/CYBIRD-D/FREE-LLM-API-Provider) · 个人维护 · 中文 README
 
 **免费 LLM API 平台汇总目录（含中国大陆平台）**
 

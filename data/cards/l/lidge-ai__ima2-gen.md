@@ -1,6 +1,6 @@
 # lidge-ai/ima2-gen
 
-⭐ 953 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lidge-ai/ima2-gen) · [官网](https://lidge-ai.github.io/ima2-gen/) · 个人维护
+⭐ 953 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lidge-ai/ima2-gen) · [官网](https://lidge-ai.github.io/ima2-gen/) · 个人维护
 
 **本地运行的图像视频生成工作室，人和编码代理都能用**
 

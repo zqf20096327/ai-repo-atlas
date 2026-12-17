@@ -1,6 +1,6 @@
 # ilya-smut/blue-book
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-02-12 · [GitHub](https://github.com/ilya-smut/blue-book) · [官网](https://student-bluebook.notion.site/) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-02-12 · [GitHub](https://github.com/ilya-smut/blue-book) · [官网](https://student-bluebook.notion.site/) · 个人维护
 
 **AI 生成认证考试选择题的 Web 备考工具**
 

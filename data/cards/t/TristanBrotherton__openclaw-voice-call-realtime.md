@@ -1,6 +1,6 @@
 # TristanBrotherton/openclaw-voice-call-realtime
 
-⭐ 110 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) · 个人维护
+⭐ 110 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) · 个人维护
 
 **给 OpenClaw 助手装上电话：经 Twilio+OpenAI Realtime 真人通话**
 

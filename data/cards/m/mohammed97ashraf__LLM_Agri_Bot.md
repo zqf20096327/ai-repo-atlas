@@ -1,6 +1,6 @@
 # mohammed97ashraf/LLM_Agri_Bot
 
-⭐ 58 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/mohammed97ashraf/LLM_Agri_Bot) · [官网](https://llm-agri-bot.onrender.com/) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/mohammed97ashraf/LLM_Agri_Bot) · [官网](https://llm-agri-bot.onrender.com/) · 个人维护
 
 **面向印度农民的农业问答聊天机器人（文本/语音/图像）**
 

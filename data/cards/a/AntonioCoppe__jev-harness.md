@@ -1,6 +1,6 @@
 # AntonioCoppe/jev-harness
 
-⭐ 15 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/AntonioCoppe/jev-harness) · [官网](https://github.com/AntonioCoppe/jev-harness) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AntonioCoppe/jev-harness) · [官网](https://github.com/AntonioCoppe/jev-harness) · 个人维护
 
 **把 TypeSafe Jev 决策输出转为可上线动作的 TypeScript 库**
 

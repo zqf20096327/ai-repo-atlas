@@ -1,6 +1,6 @@
 # shauryagangrade/awesome-ai-prompts
 
-⭐ 82 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shauryagangrade/awesome-ai-prompts) · [官网](https://awesome-ai-prompts.vercel.app) · 个人维护
+⭐ 83 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/shauryagangrade/awesome-ai-prompts) · [官网](https://awesome-ai-prompts.vercel.app) · 个人维护
 
 **面向开发者的可复制粘贴 AI 编码提示词清单**
 

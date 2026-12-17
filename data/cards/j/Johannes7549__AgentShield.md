@@ -1,6 +1,6 @@
 # Johannes7549/AgentShield
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Johannes7549/AgentShield) · [官网](https://agentshield-docs.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI agent 工具调用的外部安全网关：签名、授权、预算与审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

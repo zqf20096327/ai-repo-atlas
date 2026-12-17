@@ -1,6 +1,6 @@
 # CastelDazur/awesome-local-ai
 
-⭐ 29 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/CastelDazur/awesome-local-ai) · 个人维护
+⭐ 27 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/CastelDazur/awesome-local-ai) · 个人维护
 
 **本地运行 AI 的工具与框架策展清单（推理/RAG/微调/监控等）**
 

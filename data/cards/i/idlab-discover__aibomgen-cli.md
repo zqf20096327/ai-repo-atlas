@@ -1,6 +1,6 @@
 # idlab-discover/aibomgen-cli
 
-⭐ 14 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/idlab-discover/aibomgen-cli) · [官网](https://pkg.go.dev/github.com/idlab-discover/aibomgen-cli) · 组织维护
+⭐ 15 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/idlab-discover/aibomgen-cli) · [官网](https://pkg.go.dev/github.com/idlab-discover/aibomgen-cli) · 组织维护
 
 **扫描仓库中 Hugging Face 模型/数据集使用并生成 CycloneDX AIBoM 的 Go CLI**
 

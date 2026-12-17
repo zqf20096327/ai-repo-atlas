@@ -1,6 +1,6 @@
 # OlegUshakov-pl/CRM
 
-⭐ 14 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/OlegUshakov-pl/CRM) · 个人维护
+⭐ 14 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/OlegUshakov-pl/CRM) · 个人维护
 
 **面向小型制造团队的本地 CRM/ERP，含 AI 助手**
 

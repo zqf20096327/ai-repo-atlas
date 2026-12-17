@@ -1,6 +1,6 @@
 # simota/agent-skills
 
-⭐ 109 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/simota/agent-skills) · [官网](https://simota.github.io/agent-skills/) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/simota/agent-skills) · [官网](https://simota.github.io/agent-skills/) · 个人维护
 
 **为 Claude Code/Codex CLI 等 agent 终端提供 90 个专项技能**
 

@@ -1,6 +1,6 @@
 # netket/netket
 
-⭐ 713 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/netket/netket) · [官网](https://www.netket.org) · 组织维护
+⭐ 714 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/netket/netket) · [官网](https://www.netket.org) · 组织维护
 
 **面向科研的量子多体系统神经网络机器学习库**
 

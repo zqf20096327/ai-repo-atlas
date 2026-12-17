@@ -1,6 +1,6 @@
 # cncf/k8s-ai-conformance
 
-⭐ 330 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cncf/k8s-ai-conformance) · 组织维护
+⭐ 331 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/cncf/k8s-ai-conformance) · 组织维护
 
 **为 Kubernetes 平台运行 AI 负载提供一致性认证标准**
 

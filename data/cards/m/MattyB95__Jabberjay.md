@@ -1,6 +1,6 @@
 # MattyB95/Jabberjay
 
-⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MattyB95/Jabberjay) · [官网](https://mattyb95.github.io/Jabberjay/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MattyB95/Jabberjay) · [官网](https://mattyb95.github.io/Jabberjay/) · 个人维护
 
 **合成语音检测工具库：统一 API/CLI 判别音频真伪**
 

@@ -1,6 +1,6 @@
 # kkrlstrm/cc-logger
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/kkrlstrm/cc-logger) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/kkrlstrm/cc-logger) · [官网](https://kaikarlstrom.com/platform) · 个人维护
 
 **Claude Code 会话观测工具：把 agent 运行全程记录进 Postgres**
 

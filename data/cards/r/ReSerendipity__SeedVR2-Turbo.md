@@ -1,6 +1,6 @@
 # ReSerendipity/SeedVR2-Turbo
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ReSerendipity/SeedVR2-Turbo) · [官网](https://reserendipity.github.io/SeedVR2-Turbo/) · 个人维护 · 中文 README
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ReSerendipity/SeedVR2-Turbo) · [官网](https://reserendipity.github.io/SeedVR2-Turbo/) · 个人维护 · 中文 README
 
 **本地视频与图像超分 Web 应用，上传即修复、数据不出机**
 

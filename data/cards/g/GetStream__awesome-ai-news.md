@@ -1,6 +1,6 @@
 # GetStream/awesome-ai-news
 
-⭐ 104 · 推送 2026-12-15 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 个人维护
+⭐ 104 · 推送 2026-12-17 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 个人维护
 
 **面向开发者的月度 AI 新闻与资源清单**
 

@@ -1,6 +1,6 @@
 # Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources
 
-⭐ 589 · 推送 2026-12-01 · [GitHub](https://github.com/Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources) · 个人维护
+⭐ 590 · 推送 2026-12-01 · [GitHub](https://github.com/Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources) · 个人维护
 
 **为 ML 学习者汇集 200 本免费机器学习阅读资源**
 

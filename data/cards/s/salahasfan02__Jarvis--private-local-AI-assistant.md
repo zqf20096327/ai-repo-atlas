@@ -1,6 +1,6 @@
 # salahasfan02/Jarvis--private-local-AI-assistant
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/salahasfan02/Jarvis--private-local-AI-assistant) · [官网](https://buymeacoffee.com/salahasfan) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/salahasfan02/Jarvis--private-local-AI-assistant) · [官网](https://buymeacoffee.com/salahasfan) · 个人维护
 
 **macOS 本地 AI 助手：语音、视觉与自动化，全部本地运行**
 

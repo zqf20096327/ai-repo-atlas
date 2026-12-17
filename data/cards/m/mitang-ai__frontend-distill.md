@@ -1,6 +1,6 @@
 # mitang-ai/frontend-distill
 
-⭐ 16 · JavaScript · MIT · 推送 2026-04-13 · [GitHub](https://github.com/mitang-ai/frontend-distill) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-04-13 · [GitHub](https://github.com/mitang-ai/frontend-distill) · 个人维护 · 中文 README
 
 **把真实网站蒸馏成 AI 可复用前端设计资料的 skill 工具链**
 

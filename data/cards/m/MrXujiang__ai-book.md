@@ -1,6 +1,6 @@
 # MrXujiang/ai-book
 
-⭐ 19 · GPL-3.0 · 推送 2026-06-05 · [GitHub](https://github.com/MrXujiang/ai-book) · [官网](https://aibook.mvtable.com) · 组织维护 · 中文 README
+⭐ 20 · GPL-3.0 · 推送 2026-06-05 · [GitHub](https://github.com/MrXujiang/ai-book) · [官网](https://aibook.mvtable.com) · 组织维护 · 中文 README
 
 **付费 AI 全栈学习手册：教程+实战项目+变现路径**
 

@@ -1,6 +1,6 @@
 # voxel51/eta
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/voxel51/eta) · [官网](https://voxel51.com) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/voxel51/eta) · [官网](https://voxel51.com) · 组织维护
 
 **面向计算机视觉与视频分析的开源工具库与流水线基础设施**
 

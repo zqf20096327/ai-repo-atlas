@@ -1,6 +1,6 @@
 # Harsh9005/awesome-scientific-ai-tools
 
-⭐ 10 · CC0-1.0 · 推送 2026-05-15 · [GitHub](https://github.com/Harsh9005/awesome-scientific-ai-tools) · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-05-15 · [GitHub](https://github.com/Harsh9005/awesome-scientific-ai-tools) · 个人维护
 
 **科研工作流 AI 工具策展清单：从文献检索到投稿**
 

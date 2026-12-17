@@ -1,6 +1,6 @@
 # MaloneTalk/DataAgent
 
-⭐ 86 · Java · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 组织维护 · 中文 README
+⭐ 87 · Java · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 组织维护 · 中文 README
 
 **面向业务人员的自然语言问数智能体，中文提问生成 SQL 分析**
 

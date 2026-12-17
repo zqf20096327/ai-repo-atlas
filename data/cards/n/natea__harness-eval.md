@@ -1,6 +1,6 @@
 # natea/harness-eval
 
-⭐ 15 · TypeScript · 推送 2026-11-03 · [GitHub](https://github.com/natea/harness-eval) · [官网](https://codingharness.xyz/) · 个人维护
+⭐ 16 · TypeScript · 推送 2026-11-03 · [GitHub](https://github.com/natea/harness-eval) · [官网](https://codingharness.xyz/) · 个人维护
 
 **评测框架：让各 agentic 编码框架同规格构建并打分排名**
 

@@ -1,6 +1,6 @@
 # erkamyaman/sleepytoken
 
-⭐ 1,882 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
+⭐ 2,116 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
 
 **夜间调度编码代理，用掉未用完的订阅额度，把笔记里的想法做成项目**
 

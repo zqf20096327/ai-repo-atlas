@@ -1,6 +1,6 @@
 # d0r1h/ML-University
 
-⭐ 958 · 推送 2026-12-05 · [GitHub](https://github.com/d0r1h/ML-University) · 个人维护
+⭐ 957 · 推送 2026-12-05 · [GitHub](https://github.com/d0r1h/ML-University) · 个人维护
 
 **机器学习免费学习资源清单，面向 ML 学习者**
 

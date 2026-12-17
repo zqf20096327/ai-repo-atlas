@@ -1,6 +1,6 @@
 # mdabros/XGBoostSharp
 
-⭐ 23 · C# · MIT · 推送 2026-07-13 · [GitHub](https://github.com/mdabros/XGBoostSharp) · 个人维护
+⭐ 23 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mdabros/XGBoostSharp) · 个人维护
 
 **.NET 版 XGBoost 封装库，让 C# 训练与预测梯度提升模型**
 

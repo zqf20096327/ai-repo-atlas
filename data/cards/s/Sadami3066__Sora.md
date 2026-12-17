@@ -1,6 +1,6 @@
 # Sadami3066/Sora
 
-⭐ 82 · Kotlin · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Sadami3066/Sora) · [官网](https://sadami3066.github.io/Sora/zh/) · 个人维护 · 中文 README
+⭐ 83 · Kotlin · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Sadami3066/Sora) · [官网](https://sadami3066.github.io/Sora/zh/) · 个人维护 · 中文 README
 
 **跨手机/电脑/服务器的本地优先个人 Agent 网络**
 

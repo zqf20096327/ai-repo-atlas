@@ -1,6 +1,6 @@
 # plur-ai/plur
 
-⭐ 327 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/plur-ai/plur) · [官网](https://plur.ai) · 组织维护
+⭐ 328 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/plur-ai/plur) · [官网](https://plur.ai) · 组织维护
 
 **给 AI 编码 agent 提供本地共享持久记忆的 MCP 工具**
 

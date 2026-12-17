@@ -1,6 +1,6 @@
 # Anarki-LNX/nuorb
 
-⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Anarki-LNX/nuorb) · [官网](https://anarki-lnx.github.io/nuorb/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Anarki-LNX/nuorb) · [官网](https://anarki-lnx.github.io/nuorb/) · 个人维护
 
 **自托管私有 AI 语音助手：Docker 服务器 + Android 应用**
 

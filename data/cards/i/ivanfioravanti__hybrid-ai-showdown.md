@@ -1,6 +1,6 @@
 # ivanfioravanti/hybrid-ai-showdown
 
-⭐ 5 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ivanfioravanti/hybrid-ai-showdown) · [官网](https://ivanfioravanti.github.io/hybrid-ai-showdown/) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ivanfioravanti/hybrid-ai-showdown) · [官网](https://ivanfioravanti.github.io/hybrid-ai-showdown/) · 个人维护
 
 **本地与前沿模型混合 AI 的基准对比与解谜游戏**
 

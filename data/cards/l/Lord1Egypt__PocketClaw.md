@@ -1,6 +1,6 @@
 # Lord1Egypt/PocketClaw
 
-⭐ 20 · Go · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Lord1Egypt/PocketClaw) · [官网](https://github.com/Lord1Egypt/PocketClaw/releases/latest) · 个人维护 · 中文 README
+⭐ 21 · Go · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Lord1Egypt/PocketClaw) · [官网](https://github.com/Lord1Egypt/PocketClaw/releases/latest) · 个人维护 · 中文 README
 
 **运行在 Android 手机上的私人 AI agent：本地网关+工具，模型远端**
 

@@ -1,6 +1,6 @@
 # alzayats/UDnet
 
-⭐ 72 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/alzayats/UDnet) · [官网](https://alzayats.github.io/UDnet/) · 组织维护
+⭐ 74 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/alzayats/UDnet) · [官网](https://alzayats.github.io/UDnet/) · 组织维护
 
 **水下图像增强模型：无需参考图去除蓝绿偏色与雾感**
 

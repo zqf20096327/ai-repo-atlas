@@ -1,6 +1,6 @@
 # dnv2003/v100-skinny
 
-⭐ 193 · Python · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/dnv2003/v100-skinny) · 个人维护
+⭐ 195 · Python · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/dnv2003/v100-skinny) · 个人维护
 
 **手写 NVFP4/FP8 CUDA 内核，让 V100 四卡推理 Qwen3.8**
 

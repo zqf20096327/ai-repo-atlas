@@ -1,6 +1,6 @@
 # 1001WillsStudio/AuroraCoder
 
-⭐ 21 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/1001WillsStudio/AuroraCoder) · 组织维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/1001WillsStudio/AuroraCoder) · 组织维护 · 中文 README
 
 **自主 AI 编程 agent：Docker 沙箱内读写代码、跑命令、控 GUI**
 

@@ -1,6 +1,6 @@
 # efeecllk/voice-prompt
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/efeecllk/voice-prompt) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/efeecllk/voice-prompt) · 个人维护
 
 **语音输入生成 AI 提示词的桌面应用：说母语得英文提示词**
 

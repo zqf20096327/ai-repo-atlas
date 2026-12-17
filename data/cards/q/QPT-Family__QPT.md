@@ -1,6 +1,6 @@
 # QPT-Family/QPT
 
-⭐ 788 · Python · LGPL-2.1 · 推送 2026-02-06 · [GitHub](https://github.com/QPT-Family/QPT) · 个人维护 · 中文 README
+⭐ 787 · Python · LGPL-2.1 · 推送 2026-02-06 · [GitHub](https://github.com/QPT-Family/QPT) · 个人维护 · 中文 README
 
 **面向深度学习开源项目的 Python 打包工具（Py 转 EXE）**
 

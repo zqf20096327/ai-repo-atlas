@@ -1,6 +1,6 @@
 # brycewang-stanford/Auto-Empirical-Research-Skills
 
-⭐ 5,616 · Stata · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
+⭐ 5,627 · Stata · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
 
 **实证社会科学 AI 智能体技能库：78 合集 1,151 个 skill**
 

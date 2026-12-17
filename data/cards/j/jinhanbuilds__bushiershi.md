@@ -1,6 +1,6 @@
 # jinhanbuilds/bushiershi
 
-⭐ 12 · MIT · 推送 2026-08-26 · [GitHub](https://github.com/jinhanbuilds/bushiershi) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-08-26 · [GitHub](https://github.com/jinhanbuilds/bushiershi) · 个人维护 · 中文 README
 
 **对抗中文写作 AI 味表达习惯的 Agent Skill**
 

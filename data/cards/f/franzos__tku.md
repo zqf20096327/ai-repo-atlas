@@ -1,6 +1,6 @@
 # franzos/tku
 
-⭐ 12 · Rust · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/franzos/tku) · 个人维护
+⭐ 14 · Rust · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/franzos/tku) · 个人维护
 
 **本地 CLI：统计 Claude Code 等 AI 编码代理的用量与花费**
 

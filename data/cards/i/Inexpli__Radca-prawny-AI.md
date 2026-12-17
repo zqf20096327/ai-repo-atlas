@@ -1,6 +1,6 @@
 # Inexpli/Radca-prawny-AI
 
-⭐ 12 · Python · MIT · 推送 2026-01-08 · [GitHub](https://github.com/Inexpli/Radca-prawny-AI) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-01-08 · [GitHub](https://github.com/Inexpli/Radca-prawny-AI) · 个人维护
 
 **基于波兰法律的全本地私有 RAG 法律咨询助手**
 

@@ -1,6 +1,6 @@
 # AmeNetwork/aser
 
-⭐ 472 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/AmeNetwork/aser) · [官网](https://ame.network/) · 组织维护 · 中文 README
+⭐ 471 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/AmeNetwork/aser) · [官网](https://ame.network/) · 组织维护 · 中文 README
 
 **轻量模块化 AI Agent 框架：几行代码组装智能体**
 

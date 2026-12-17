@@ -1,6 +1,6 @@
 # dukeandBaron/woo-
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/dukeandBaron/woo-) · [官网](https://dukeandbaron.github.io/woo-/) · 组织维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dukeandBaron/woo-) · [官网](https://dukeandbaron.github.io/woo-/) · 组织维护 · 中文 README
 
 **工业视觉数据的治理与发布门禁 Agent，证据先行、失败即关闭**
 

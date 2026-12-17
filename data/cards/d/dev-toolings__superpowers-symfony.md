@@ -1,6 +1,6 @@
 # dev-toolings/superpowers-symfony
 
-⭐ 241 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/dev-toolings/superpowers-symfony) · 组织维护
+⭐ 240 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/dev-toolings/superpowers-symfony) · 组织维护
 
 **给 AI 编程 agent 的 Symfony 专家技能库（44 技能/7 agent/13 命令）**
 

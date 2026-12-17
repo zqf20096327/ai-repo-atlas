@@ -1,6 +1,6 @@
 # Nanbeige/venus
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Nanbeige/venus) · 组织维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Nanbeige/venus) · 组织维护 · 中文 README
 
 **基于 slime 的后训练与 agentic RL 扩展框架**
 

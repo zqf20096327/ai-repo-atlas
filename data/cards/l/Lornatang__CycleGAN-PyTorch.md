@@ -1,6 +1,6 @@
 # Lornatang/CycleGAN-PyTorch
 
-⭐ 167 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Lornatang/CycleGAN-PyTorch) · [官网](https://arxiv.org/abs/1703.10593) · 个人维护
+⭐ 167 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Lornatang/CycleGAN-PyTorch) · [官网](https://arxiv.org/abs/1703.10593) · 个人维护
 
 **研究者的 CycleGAN 非成对图像翻译 PyTorch 复现**
 

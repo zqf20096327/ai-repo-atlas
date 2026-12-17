@@ -1,6 +1,6 @@
 # shawn-tangsc/MacroBay
 
-⭐ 154 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/shawn-tangsc/MacroBay) · 个人维护 · 中文 README
+⭐ 156 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/shawn-tangsc/MacroBay) · 个人维护 · 中文 README
 
 **多智能体加密投资情报台，带数据溯源与截止时间**
 

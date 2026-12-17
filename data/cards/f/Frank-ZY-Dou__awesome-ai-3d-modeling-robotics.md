@@ -1,6 +1,6 @@
 # Frank-ZY-Dou/awesome-ai-3d-modeling-robotics
 
-⭐ 106 · 推送 2026-12-16 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 组织维护
+⭐ 110 · 推送 2026-12-17 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 组织维护
 
 **面向研究者收录前沿模型在3D建模与机器人领域的应用案例档案**
 

@@ -1,6 +1,6 @@
 # google-ai-edge/litert-samples
 
-⭐ 518 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-ai-edge/litert-samples) · [官网](https://developers.google.com/edge/litert) · 组织维护
+⭐ 519 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google-ai-edge/litert-samples) · [官网](https://developers.google.com/edge/litert) · 组织维护
 
 **LiteRT 端侧 AI 开发者中枢：示例应用、转换配方与 agent 技能**
 

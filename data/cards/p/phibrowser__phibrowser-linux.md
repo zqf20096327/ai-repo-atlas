@@ -1,6 +1,6 @@
 # phibrowser/phibrowser-linux
 
-⭐ 5 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/phibrowser/phibrowser-linux) · [官网](https://phibrowser.com) · 组织维护
+⭐ 7 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/phibrowser/phibrowser-linux) · [官网](https://phibrowser.com) · 组织维护
 
 **Linux 平台的 Chromium 系浏览器，AI 可选、本地优先**
 

@@ -1,6 +1,6 @@
 # hellosunghyun/Startidy
 
-⭐ 73 · TypeScript · 推送 2026-02-03 · [GitHub](https://github.com/hellosunghyun/Startidy) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · 推送 2026-02-03 · [GitHub](https://github.com/hellosunghyun/Startidy) · 个人维护 · 中文 README
 
 **用 Gemini 自动把 GitHub Stars 归类到 Lists 的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # reconifyhq/reconify
 
-⭐ 11 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/reconifyhq/reconify) · [官网](https://docs.reconifyhq.com/cli) · 组织维护
+⭐ 12 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/reconifyhq/reconify) · [官网](https://docs.reconifyhq.com/cli) · 组织维护
 
 **给财务/开发者的对账 CLI：规则匹配交易并输出证据**
 

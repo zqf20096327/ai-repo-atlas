@@ -1,6 +1,6 @@
 # MatthewK78/Rose
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/MatthewK78/Rose) · 个人维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/MatthewK78/Rose) · 个人维护
 
 **为 PyTorch 训练提供的无状态 range 归一化优化器库**
 

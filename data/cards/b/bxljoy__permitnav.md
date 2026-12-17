@@ -1,6 +1,6 @@
 # bxljoy/permitnav
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/bxljoy/permitnav) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/bxljoy/permitnav) · 个人维护
 
 **瑞典工作许可规则的 RAG 问答助手，逐条引用出处**
 

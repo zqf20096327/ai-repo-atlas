@@ -1,6 +1,6 @@
 # GeekMai90/Loby
 
-⭐ 14 · TypeScript · ISC · 推送 2026-12-15 · [GitHub](https://github.com/GeekMai90/Loby) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · ISC · 推送 2026-12-17 · [GitHub](https://github.com/GeekMai90/Loby) · 个人维护 · 中文 README
 
 **本地优先、AI 协作的 Markdown 专业写作桌面应用**
 

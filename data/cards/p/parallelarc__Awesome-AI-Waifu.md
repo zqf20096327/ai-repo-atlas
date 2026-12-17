@@ -1,6 +1,6 @@
 # parallelarc/Awesome-AI-Waifu
 
-⭐ 22 · NOASSERTION · 推送 2026-05-05 · [GitHub](https://github.com/parallelarc/Awesome-AI-Waifu) · 个人维护 · 中文 README
+⭐ 22 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/parallelarc/Awesome-AI-Waifu) · 个人维护 · 中文 README
 
 **AI Waifu/智能伴侣资源策展清单：框架、平台、模型与社区**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # RioShiina47/comfy-webui
 
-⭐ 112 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/RioShiina47/comfy-webui) · [官网](https://huggingface.co/spaces/RioShiina/ImageGen) · 个人维护 · 中文 README
+⭐ 112 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/RioShiina47/comfy-webui) · [官网](https://huggingface.co/spaces/RioShiina/ImageGen) · 个人维护 · 中文 README
 
 **把 ComfyUI 工作流封装为 UI/语义 API/MCP 工具的多模态生成服务平台**
 

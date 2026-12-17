@@ -1,6 +1,6 @@
 # KilledByAPixel/LittleJSArcade
 
-⭐ 23 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/KilledByAPixel/LittleJSArcade) · [官网](https://killedbyapixel.github.io/LittleJSArcade/) · 个人维护
+⭐ 24 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/KilledByAPixel/LittleJSArcade) · [官网](https://killedbyapixel.github.io/LittleJSArcade/) · 个人维护
 
 **基于 LittleJS 引擎的经典街机游戏合集，浏览器即开即玩**
 

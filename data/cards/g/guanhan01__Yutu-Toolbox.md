@@ -1,6 +1,6 @@
 # guanhan01/Yutu-Toolbox
 
-⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/guanhan01/Yutu-Toolbox) · [官网](https://github.com/guanhan01/Yutu-Toolbox#readme) · 个人维护 · 中文 README
+⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/guanhan01/Yutu-Toolbox) · [官网](https://github.com/guanhan01/Yutu-Toolbox#readme) · 个人维护 · 中文 README
 
 **手机上的 AI Agent：自然语言调用 100+ 工具操作本机**
 

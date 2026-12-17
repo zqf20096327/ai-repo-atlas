@@ -1,6 +1,6 @@
 # JasperPengC/feronavi
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/JasperPengC/feronavi) · [官网](https://feronavi.com) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/JasperPengC/feronavi) · [官网](https://feronavi.com) · 个人维护 · 中文 README
 
 **给团队与 Agent 的自托管项目协作平台，内置 MCP Server 与 RAG**
 

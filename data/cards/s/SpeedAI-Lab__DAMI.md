@@ -1,6 +1,6 @@
 # SpeedAI-Lab/DAMI
 
-⭐ 9 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/SpeedAI-Lab/DAMI) · [官网](https://speedai.com/research/dami) · 组织维护
+⭐ 9 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SpeedAI-Lab/DAMI) · [官网](https://speedai.com/research/dami) · 组织维护
 
 **门控线性注意力的双轴记忆初始化方法与复现代码**
 

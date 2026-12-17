@@ -1,6 +1,6 @@
 # byte-od/mixture-of-scars
 
-⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/byte-od/mixture-of-scars) · [官网](https://github.com/byte-od/mixture-of-scars) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/byte-od/mixture-of-scars) · [官网](https://byte-od.github.io) · 个人维护
 
 **面向边缘与科研场景的 LLM 静态压缩与 O(1) KV 缓存库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

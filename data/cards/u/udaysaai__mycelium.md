@@ -1,6 +1,6 @@
 # udaysaai/mycelium
 
-⭐ 18 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/udaysaai/mycelium) · [官网](https://mycelium-agents.netlify.app) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/udaysaai/mycelium) · [官网](https://mycelium-agents.netlify.app) · 个人维护
 
 **面向多智能体系统的本地语义路由协议，<10ms 意图发现**
 

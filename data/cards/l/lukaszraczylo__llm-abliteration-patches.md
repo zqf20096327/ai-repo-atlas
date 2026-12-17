@@ -1,6 +1,6 @@
 # lukaszraczylo/llm-abliteration-patches
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lukaszraczylo/llm-abliteration-patches) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lukaszraczylo/llm-abliteration-patches) · 个人维护
 
 **为 LLM 推理引擎提供运行时 abliteration 补丁的仓库**
 

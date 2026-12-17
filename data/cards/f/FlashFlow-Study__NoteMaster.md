@@ -1,6 +1,6 @@
 # FlashFlow-Study/NoteMaster
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/FlashFlow-Study/NoteMaster) · [官网](https://notemaster.flashflowstudy.com) · 组织维护
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/FlashFlow-Study/NoteMaster) · [官网](https://notemaster.flashflowstudy.com) · 组织维护
 
 **学生用 AI 把 PDF/链接/笔记变成带引用答案与学习资料**
 

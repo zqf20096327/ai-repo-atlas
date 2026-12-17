@@ -1,6 +1,6 @@
 # Linden-TR/ziwei-doushu-skill
 
-⭐ 18 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/Linden-TR/ziwei-doushu-skill) · 个人维护 · 中文 README
+⭐ 19 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/Linden-TR/ziwei-doushu-skill) · 个人维护 · 中文 README
 
 **面向 Claude Code 的紫微斗数排盘与命理分析技能包**
 

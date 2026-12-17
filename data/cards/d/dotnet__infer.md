@@ -1,6 +1,6 @@
 # dotnet/infer
 
-⭐ 1,612 · C# · MIT · 推送 2026-07-14 · [GitHub](https://github.com/dotnet/infer) · [官网](https://dotnet.github.io/infer/) · 组织维护
+⭐ 1,611 · C# · MIT · 推送 2026-07-14 · [GitHub](https://github.com/dotnet/infer) · [官网](https://dotnet.github.io/infer/) · 组织维护
 
 **在图模型上运行贝叶斯推断的 .NET 概率编程框架**
 

@@ -1,6 +1,6 @@
 # opc007/esp32-phone-agent
 
-⭐ 4 · C · MIT · 推送 2026-11-20 · [GitHub](https://github.com/opc007/esp32-phone-agent) · 个人维护 · 中文 README
+⭐ 5 · C · MIT · 推送 2026-11-20 · [GitHub](https://github.com/opc007/esp32-phone-agent) · 个人维护 · 中文 README
 
 **ESP32 语音直连控制安卓手机：整句指令转动作并回读真实屏幕**
 

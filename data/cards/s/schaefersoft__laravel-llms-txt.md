@@ -1,6 +1,6 @@
 # schaefersoft/laravel-llms-txt
 
-⭐ 10 · PHP · MIT · 推送 2026-09-04 · [GitHub](https://github.com/schaefersoft/laravel-llms-txt) · 个人维护
+⭐ 11 · PHP · MIT · 推送 2026-09-04 · [GitHub](https://github.com/schaefersoft/laravel-llms-txt) · 个人维护
 
 **为 Laravel 应用生成 llms.txt 供 AI 爬虫读取站点结构**
 

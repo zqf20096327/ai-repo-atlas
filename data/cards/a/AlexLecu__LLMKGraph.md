@@ -1,6 +1,6 @@
 # AlexLecu/LLMKGraph
 
-⭐ 37 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AlexLecu/LLMKGraph) · [官网](https://llmkgraph.utcluj.ro) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AlexLecu/LLMKGraph) · [官网](https://llmkgraph.utcluj.ro) · 个人维护
 
 **AMD 医学文献知识图谱构建与 Graph-RAG 问答系统（论文官方代码）**
 

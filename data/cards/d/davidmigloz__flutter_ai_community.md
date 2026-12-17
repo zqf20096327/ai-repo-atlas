@@ -1,6 +1,6 @@
 # davidmigloz/flutter_ai_community
 
-⭐ 14 · Dart · MIT · 推送 2026-06-20 · [GitHub](https://github.com/davidmigloz/flutter_ai_community)
+⭐ 14 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/davidmigloz/flutter_ai_community)
 
 **Flutter AI Toolkit 的社区扩展：多 LLM 接入提供方集合**
 

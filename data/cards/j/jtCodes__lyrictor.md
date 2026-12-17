@@ -1,6 +1,6 @@
 # jtCodes/lyrictor
 
-⭐ 57 · TypeScript · GPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/jtCodes/lyrictor) · [官网](https://lyrictor.com) · 个人维护
+⭐ 56 · TypeScript · GPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/jtCodes/lyrictor) · [官网](https://lyrictor.com) · 个人维护
 
 **把歌曲个人诠释做成可视化作品的创作工具**
 

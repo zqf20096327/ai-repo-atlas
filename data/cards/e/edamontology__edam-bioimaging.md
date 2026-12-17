@@ -1,6 +1,6 @@
 # edamontology/edam-bioimaging
 
-⭐ 13 · Shell · CC-BY-SA-4.0 · 推送 2026-11-25 · [GitHub](https://github.com/edamontology/edam-bioimaging) · [官网](https://webprotege.stanford.edu/#projects/2ce704bf-83ed-4d2e-985f-84c4841fac71/edit/Classes) · 组织维护
+⭐ 13 · Shell · CC-BY-SA-4.0 · 推送 2026-12-16 · [GitHub](https://github.com/edamontology/edam-bioimaging) · [官网](https://webprotege.stanford.edu/#projects/2ce704bf-83ed-4d2e-985f-84c4841fac71/edit/Classes) · 组织维护
 
 **生物成像信息学领域的本体（ontology）扩展：成像/图像分析/数据格式的受控词表**
 

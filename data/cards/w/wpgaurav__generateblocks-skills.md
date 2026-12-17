@@ -1,6 +1,6 @@
 # wpgaurav/generateblocks-skills
 
-⭐ 145 · PHP · 推送 2026-11-28 · [GitHub](https://github.com/wpgaurav/generateblocks-skills) · [官网](https://gauravtiwari.org/tools/html-to-generateblocks-converter/) · 个人维护
+⭐ 144 · PHP · 推送 2026-11-28 · [GitHub](https://github.com/wpgaurav/generateblocks-skills) · [官网](https://gauravtiwari.org/tools/html-to-generateblocks-converter/) · 个人维护
 
 **为 AI 编码助手提供 GenerateBlocks 区块编写的技能文档与转换工具集**
 

@@ -1,6 +1,6 @@
 # jfson/LocalKVFlash
 
-⭐ 9 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jfson/LocalKVFlash) · [官网](https://jfson.github.io/LocalKVFlash/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jfson/LocalKVFlash) · [官网](https://jfson.github.io/LocalKVFlash/) · 个人维护 · 中文 README
 
 **让 16-48GB 笔记本用 SSD 扩展统一内存跑本地 LLM 的 SDK/CLI/桌面应用**
 

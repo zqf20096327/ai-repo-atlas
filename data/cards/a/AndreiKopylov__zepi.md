@@ -1,6 +1,6 @@
 # AndreiKopylov/zepi
 
-⭐ 9 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/AndreiKopylov/zepi) · 个人维护
+⭐ 9 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/AndreiKopylov/zepi) · 个人维护
 
 **Windows 代码与办公文档编辑器，内置 agent**
 

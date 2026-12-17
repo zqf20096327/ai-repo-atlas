@@ -1,6 +1,6 @@
 # AtlasOmnia/hermes-tool-router
 
-⭐ 150 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 个人维护
 
 **为 Hermes Agent 提供确定性工具路由的插件：缩小每轮发送给模型的工具列表**
 

@@ -1,6 +1,6 @@
 # TheAndreyZakharov/Frappe-HR-Forge
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/Frappe-HR-Forge) · 个人维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/Frappe-HR-Forge) · 个人维护 · 中文 README
 
 **面向 ERPNext/Frappe HRMS 的本地 HR 模块开发基础（含 ML 脚手架）**
 

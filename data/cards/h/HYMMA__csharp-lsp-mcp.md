@@ -1,6 +1,6 @@
 # HYMMA/csharp-lsp-mcp
 
-⭐ 23 · C# · MIT · 推送 2026-03-02 · [GitHub](https://github.com/HYMMA/csharp-lsp-mcp) · 个人维护
+⭐ 24 · C# · MIT · 推送 2026-03-02 · [GitHub](https://github.com/HYMMA/csharp-lsp-mcp) · 个人维护
 
 **为 Claude 等 AI 助手提供 C#/XAML 语言智能的 MCP 服务器**
 

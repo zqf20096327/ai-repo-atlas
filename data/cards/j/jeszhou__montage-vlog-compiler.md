@@ -1,6 +1,6 @@
 # jeszhou/montage-vlog-compiler
 
-⭐ 13 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/jeszhou/montage-vlog-compiler) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/jeszhou/montage-vlog-compiler) · 个人维护 · 中文 README
 
 **给 Vlog 创作者：把口播与素材编译成逐镜剪辑执行单**
 

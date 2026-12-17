@@ -1,6 +1,6 @@
 # microsoft/purview-dlm-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/purview-dlm-mcp) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/purview-dlm-mcp) · 组织维护
 
 **给管理员用 AI 助手诊断 Purview 数据生命周期管理问题**
 

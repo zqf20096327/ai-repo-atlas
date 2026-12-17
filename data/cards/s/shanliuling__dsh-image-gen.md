@@ -1,6 +1,6 @@
 # shanliuling/dsh-image-gen
 
-⭐ 2,126 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
+⭐ 2,161 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
 
 **DeepSeek Harness 用户：在对话内直接生成与编辑图像的插件**
 

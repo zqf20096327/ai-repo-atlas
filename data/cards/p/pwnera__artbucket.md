@@ -1,6 +1,6 @@
 # pwnera/artbucket
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/pwnera/artbucket) · [官网](https://artbucket.io) · 组织维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/pwnera/artbucket) · [官网](https://artbucket.io) · 组织维护
 
 **自托管开源品牌资产管理系统，供团队与 AI agent 统一读取**
 

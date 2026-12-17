@@ -1,6 +1,6 @@
 # TheAndreyZakharov/UrbanFlow-AI
 
-⭐ 16 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/UrbanFlow-AI) · 个人维护
+⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/UrbanFlow-AI) · 个人维护
 
 **面向城市交通研究者：从真实 OSM 区域生成 3D 交通仿真并训练 AI 信号控制**
 

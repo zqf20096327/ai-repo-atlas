@@ -1,6 +1,6 @@
 # OA-Creation/XL_Translator
 
-⭐ 53 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/OA-Creation/XL_Translator) · [官网](https://github.com/OA-Creation/XL_Translator/releases/latest) · 组织维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/OA-Creation/XL_Translator) · [官网](https://github.com/OA-Creation/XL_Translator/releases/latest) · 组织维护 · 中文 README
 
 **开源桌面文档翻译软件：保格式翻 Excel/Word/PPT/PDF/CAD/字幕**
 

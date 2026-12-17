@@ -1,6 +1,6 @@
 # import-ai/omnibox
 
-⭐ 1,591 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/import-ai/omnibox) · [官网](https://www.omnibox.pro/en/) · 组织维护 · 中文 README
+⭐ 1,593 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/import-ai/omnibox) · [官网](https://www.omnibox.pro/en/) · 组织维护 · 中文 README
 
 **自托管 AI 知识库：收集网页/PDF/视频并支持引用问答**
 

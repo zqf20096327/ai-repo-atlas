@@ -1,6 +1,6 @@
 # cogfoundry-labs/LoomCog
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cogfoundry-labs/LoomCog) · 组织维护
+⭐ 18 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/cogfoundry-labs/LoomCog) · 组织维护
 
 **把提示词与 agent 工作流编译打包为可运行 AI 软件的平台**
 

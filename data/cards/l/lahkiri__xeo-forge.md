@@ -1,6 +1,6 @@
 # lahkiri/xeo-forge
 
-⭐ 11 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/lahkiri/xeo-forge) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/lahkiri/xeo-forge) · 个人维护
 
 **本地自托管 AI agent 治理控制平面：审批式执行与可审计**
 

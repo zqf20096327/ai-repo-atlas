@@ -1,6 +1,6 @@
 # managedcode/LlmTestServer
 
-⭐ 13 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/managedcode/LlmTestServer) · [官网](https://llmtest.managed-code.com) · 组织维护
+⭐ 16 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/managedcode/LlmTestServer) · [官网](https://llmtest.managed-code.com) · 组织维护
 
 **给 .NET 及多语言应用的确定性 LLM API 模拟测试服务器**
 

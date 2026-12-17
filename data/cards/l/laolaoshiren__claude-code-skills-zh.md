@@ -1,6 +1,6 @@
 # laolaoshiren/claude-code-skills-zh
 
-⭐ 944 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
+⭐ 945 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
 **面向中文开发者的 Claude Code 等技能精选集与安装源**
 

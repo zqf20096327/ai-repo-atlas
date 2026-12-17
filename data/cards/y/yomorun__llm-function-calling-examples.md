@@ -1,6 +1,6 @@
 # yomorun/llm-function-calling-examples
 
-⭐ 23 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/yomorun/llm-function-calling-examples) · [官网](https://yomo.run) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/yomorun/llm-function-calling-examples) · [官网](https://yomo.run) · 组织维护
 
 **YoMo LLM 函数调用的 TypeScript/Go 强类型示例集合**
 

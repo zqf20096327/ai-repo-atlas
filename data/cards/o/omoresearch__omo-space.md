@@ -1,6 +1,6 @@
 # omoresearch/omo-space
 
-⭐ 22 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/omoresearch/omo-space) · [官网](https://www.omo.sh) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/omoresearch/omo-space) · [官网](https://www.omo.sh) · 组织维护
 
 **在 Minecraft 里给 AI agent 安排房间的持久工作区模组**
 

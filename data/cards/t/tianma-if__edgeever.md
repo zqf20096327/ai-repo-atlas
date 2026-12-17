@@ -1,6 +1,6 @@
 # tianma-if/edgeever
 
-⭐ 4,364 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,417 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
 **开源 AI 笔记与知识库应用，支持全平台同步与 MCP**
 

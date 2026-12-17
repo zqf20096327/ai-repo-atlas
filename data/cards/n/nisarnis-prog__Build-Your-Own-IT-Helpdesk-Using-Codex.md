@@ -1,6 +1,6 @@
 # nisarnis-prog/Build-Your-Own-IT-Helpdesk-Using-Codex
 
-⭐ 3 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nisarnis-prog/Build-Your-Own-IT-Helpdesk-Using-Codex) · 个人维护
+⭐ 4 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/nisarnis-prog/Build-Your-Own-IT-Helpdesk-Using-Codex) · 个人维护
 
 **教初学者用 Codex 逐步搭建 IT 工单系统的教程指南**
 

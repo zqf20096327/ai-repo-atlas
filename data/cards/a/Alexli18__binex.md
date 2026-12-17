@@ -1,6 +1,6 @@
 # Alexli18/binex
 
-⭐ 63 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Alexli18/binex) · [官网](https://alexli18.github.io/binex) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Alexli18/binex) · [官网](https://alexli18.github.io/binex) · 个人维护
 
 **本地优先的 AI agent 工作流可视化编排与调试运行时**
 

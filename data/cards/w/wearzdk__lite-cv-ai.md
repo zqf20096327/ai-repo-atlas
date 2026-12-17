@@ -1,6 +1,6 @@
 # wearzdk/lite-cv-ai
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/wearzdk/lite-cv-ai) · 组织维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/wearzdk/lite-cv-ai) · 组织维护 · 中文 README
 
 **让求职者用 AI 编程助手生成与部署专业简历**
 

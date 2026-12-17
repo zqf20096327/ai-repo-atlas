@@ -1,6 +1,6 @@
 # Bria-AI/Fibo-Edit
 
-⭐ 54 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Bria-AI/Fibo-Edit) · [官网](https://bria.ai) · 组织维护
+⭐ 55 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Bria-AI/Fibo-Edit) · [官网](https://bria.ai) · 组织维护
 
 **面向专业用户的结构化 JSON 控制图像编辑模型**
 

@@ -1,6 +1,6 @@
 # lec77/PopChat
 
-⭐ 12 · Swift · MIT · 推送 2026-09-18 · [GitHub](https://github.com/lec77/PopChat) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-09-18 · [GitHub](https://github.com/lec77/PopChat) · 个人维护
 
 **macOS 菜单栏 AI 快聊浮窗，接任意 OpenAI 兼容模型**
 

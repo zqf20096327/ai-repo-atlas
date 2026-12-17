@@ -1,6 +1,6 @@
 # psyb0t/offgrid-tools
 
-⭐ 69 · Shell · WTFPL · 推送 2026-10-19 · [GitHub](https://github.com/psyb0t/offgrid-tools) · [官网](https://ciprian.51k.eu/offgrid-tools-building-your-own-fucking-internet-an-offgrid-survival-stack/) · 个人维护
+⭐ 70 · Shell · WTFPL · 推送 2026-10-19 · [GitHub](https://github.com/psyb0t/offgrid-tools) · [官网](https://ciprian.51k.eu/offgrid-tools-building-your-own-fucking-internet-an-offgrid-survival-stack/) · 个人维护
 
 **离线自足环境套件：本地 AI 聊天、维基归档、IRC、音频流与开发工具**
 

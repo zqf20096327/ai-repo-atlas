@@ -1,6 +1,6 @@
 # facefusion/facefusion-docker
 
-⭐ 560 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/facefusion/facefusion-docker) · [官网](https://facefusion.io) · 组织维护
+⭐ 560 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/facefusion/facefusion-docker) · [官网](https://facefusion.io) · 组织维护
 
 **面部替换与唇形同步平台的 Docker 部署镜像**
 

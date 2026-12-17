@@ -1,6 +1,6 @@
 # PerryLink/dsh-fund-research
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-fund-research) · [官网](https://www.npmjs.com/package/dsh-fund-research) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PerryLink/dsh-fund-research) · [官网](https://www.npmjs.com/package/dsh-fund-research) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 用户的公募基金确定性研究报告插件**
 

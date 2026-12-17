@@ -1,6 +1,6 @@
 # reveler-hub/Quill-and-Dice
 
-⭐ 7 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/reveler-hub/Quill-and-Dice) · 个人维护
+⭐ 7 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/reveler-hub/Quill-and-Dice) · 个人维护
 
 **AI 当 GM 的终端单人 RPG：骰子和数值由程序负责**
 

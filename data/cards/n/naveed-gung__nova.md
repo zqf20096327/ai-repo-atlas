@@ -1,6 +1,6 @@
 # naveed-gung/nova
 
-⭐ 10 · TypeScript · 推送 2026-05-13 · [GitHub](https://github.com/naveed-gung/nova) · [官网](https://n0v0.netlify.app/) · 个人维护
+⭐ 11 · TypeScript · 推送 2026-05-13 · [GitHub](https://github.com/naveed-gung/nova) · [官网](https://n0v0.netlify.app/) · 个人维护
 
 **浏览器端多语言 AI 语音助手，支持语音/文字/唤醒词交互**
 

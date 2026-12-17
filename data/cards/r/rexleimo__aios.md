@@ -1,6 +1,6 @@
 # rexleimo/aios
 
-⭐ 64 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
 
 **为编码 agent 提供跨会话记忆、多 agent 协作与证据校验的本地控制平面**
 

@@ -1,6 +1,6 @@
 # ayazelrico/Milyonus-Computer-Use
 
-⭐ 3 · Swift · 推送 2026-11-01 · [GitHub](https://github.com/ayazelrico/Milyonus-Computer-Use) · [官网](https://www.milyonus.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 上 LLM 受控操作桌面的 Swift 基座与 MCP 服务器**
 

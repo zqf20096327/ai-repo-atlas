@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 209 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
 **面向个人开发者的本地 LLM 推理引擎，浏览器离线对话并提供 OpenAI 兼容 API**
 

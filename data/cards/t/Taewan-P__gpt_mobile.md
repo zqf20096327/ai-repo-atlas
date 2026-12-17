@@ -1,6 +1,6 @@
 # Taewan-P/gpt_mobile
 
-⭐ 1,292 · Kotlin · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Taewan-P/gpt_mobile) · 个人维护
+⭐ 1,294 · Kotlin · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Taewan-P/gpt_mobile) · 个人维护
 
 **同时对比多个 LLM 回答的 Android 聊天客户端**
 

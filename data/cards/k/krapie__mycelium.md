@@ -1,6 +1,6 @@
 # krapie/mycelium
 
-⭐ 42 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/krapie/mycelium) · [官网](https://tiny.kevinprk.com/mycelium-npm) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/krapie/mycelium) · [官网](https://tiny.kevinprk.com/mycelium-npm) · 个人维护 · 中文 README
 
 **整理 AI 会话并把知识传递给下一次会话的开发者工具**
 

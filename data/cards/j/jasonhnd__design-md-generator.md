@@ -1,6 +1,6 @@
 # jasonhnd/design-md-generator
 
-⭐ 19 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/jasonhnd/design-md-generator) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/jasonhnd/design-md-generator) · 个人维护
 
 **从任意网站 URL 提取设计令牌并生成 DESIGN.md 的工具**
 

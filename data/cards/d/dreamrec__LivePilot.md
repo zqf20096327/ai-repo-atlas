@@ -1,6 +1,6 @@
 # dreamrec/LivePilot
 
-⭐ 108 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/dreamrec/LivePilot) · [官网](https://github.com/dreamrec/LivePilot) · 个人维护
+⭐ 108 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dreamrec/LivePilot) · [官网](https://github.com/dreamrec/LivePilot) · 个人维护
 
 **把 MCP 兼容 AI 客户端接入 Ableton Live 12 进行音乐编辑的 MCP 服务器**
 

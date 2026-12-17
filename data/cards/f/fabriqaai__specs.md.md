@@ -1,6 +1,6 @@
 # fabriqaai/specs.md
 
-⭐ 227 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fabriqaai/specs.md) · [官网](https://specs.md) · 组织维护
+⭐ 228 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fabriqaai/specs.md) · [官网](https://specs.md) · 组织维护
 
 **面向 AI 编码工具的规范驱动开发框架，提供四条可选流程**
 

@@ -1,6 +1,6 @@
 # Correr-Zhou/OmniShow
 
-⭐ 479 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/Correr-Zhou/OmniShow) · [官网](https://correr-zhou.github.io/OmniShow/) · 组织维护 · 中文 README
+⭐ 478 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/Correr-Zhou/OmniShow) · [官网](https://correr-zhou.github.io/OmniShow/) · 组织维护 · 中文 README
 
 **人-物交互视频生成模型：统一文本/参考图/音频/姿态多模态条件**
 

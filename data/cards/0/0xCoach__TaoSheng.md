@@ -1,6 +1,6 @@
 # 0xCoach/TaoSheng
 
-⭐ 578 · Kotlin · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/0xCoach/TaoSheng) · 个人维护 · 中文 README
+⭐ 584 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/0xCoach/TaoSheng) · 个人维护 · 中文 README
 
 **安卓全天收音应用：录音转写认人，AI 整理待办与记忆**
 

@@ -1,6 +1,6 @@
 # iq-stream/iq-stream
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/iq-stream/iq-stream) · [官网](https://iq-stream.dev) · 个人维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/iq-stream/iq-stream) · [官网](https://iq-stream.dev) · 个人维护
 
 **后端 AI Agent 回答经 SSE 高速并发推送至浏览器**
 

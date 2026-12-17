@@ -1,6 +1,6 @@
 # lmstudio-ai/lmstudio-js
 
-⭐ 1,822 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lmstudio-ai/lmstudio-js) · [官网](https://www.npmjs.com/package/@lmstudio/sdk) · 组织维护
+⭐ 1,825 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lmstudio-ai/lmstudio-js) · [官网](https://www.npmjs.com/package/@lmstudio/sdk) · 组织维护
 
 **LM Studio 官方 TypeScript SDK：在 TS 中调用本地 LLM**
 

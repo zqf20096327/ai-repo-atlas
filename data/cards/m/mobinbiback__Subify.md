@@ -1,6 +1,6 @@
 # mobinbiback/Subify
 
-⭐ 52 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mobinbiback/Subify) · [官网](http://sub-ify.site/) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mobinbiback/Subify) · [官网](http://sub-ify.site/) · 个人维护
 
 **给网页视频用户提供 AI 字幕翻译、双语字幕与配音的浏览器扩展**
 

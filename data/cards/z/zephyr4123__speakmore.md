@@ -1,6 +1,6 @@
 # zephyr4123/speakmore
 
-⭐ 225 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/zephyr4123/speakmore) · [官网](https://speakmore.zephyrxiang.com) · 个人维护 · 中文 README
+⭐ 226 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/zephyr4123/speakmore) · [官网](https://speakmore.zephyrxiang.com) · 个人维护 · 中文 README
 
 **开源语音输入与划词翻译工具：口述成文、划词即译**
 

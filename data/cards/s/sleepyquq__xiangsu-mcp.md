@@ -1,6 +1,6 @@
 # sleepyquq/xiangsu-mcp
 
-⭐ 31 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sleepyquq/xiangsu-mcp) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sleepyquq/xiangsu-mcp) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 操作抖音像塑 AR 特效编辑器的服务器**
 

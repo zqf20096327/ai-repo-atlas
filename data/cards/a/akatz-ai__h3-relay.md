@@ -1,6 +1,6 @@
 # akatz-ai/h3-relay
 
-⭐ 75 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/akatz-ai/h3-relay) · 个人维护
+⭐ 75 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/akatz-ai/h3-relay) · 个人维护
 
 **为 ComfyUI 用户提供 MiniMax H3 分镜视频生成的可控工作流**
 

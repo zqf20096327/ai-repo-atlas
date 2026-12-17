@@ -1,6 +1,6 @@
 # AIAnytime/Jev-Router
 
-⭐ 8 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/AIAnytime/Jev-Router) · [官网](https://jevrouter.aianytime.net/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenAI 兼容的 LLM 路由网关：按请求分派模型/agent/工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

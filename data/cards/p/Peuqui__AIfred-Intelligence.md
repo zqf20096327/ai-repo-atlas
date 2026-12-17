@@ -1,6 +1,6 @@
 # Peuqui/AIfred-Intelligence
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Peuqui/AIfred-Intelligence) · [官网](https://peuqui.github.io/AIfred-Intelligence/) · 个人维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Peuqui/AIfred-Intelligence) · [官网](https://peuqui.github.io/AIfred-Intelligence/) · 个人维护
 
 **自托管多 Agent 个人助理：语音、监控、RAG、本地推理**
 

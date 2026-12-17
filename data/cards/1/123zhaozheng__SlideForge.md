@@ -1,6 +1,6 @@
 # 123zhaozheng/SlideForge
 
-⭐ 98 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/123zhaozheng/SlideForge) · 个人维护 · 中文 README
+⭐ 99 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/123zhaozheng/SlideForge) · 个人维护 · 中文 README
 
 **Agent 技能：把文档或扁平 AI 幻灯片转为原生可编辑 PPTX**
 

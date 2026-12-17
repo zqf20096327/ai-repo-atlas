@@ -1,6 +1,6 @@
 # xuhuawork/hermes-composer-predictions
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/xuhuawork/hermes-composer-predictions) · [官网](https://hermes-agent.nousresearch.com/marketplace/composer-predictions) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xuhuawork/hermes-composer-predictions) · [官网](https://hermes-agent.nousresearch.com/marketplace/composer-predictions) · 个人维护 · 中文 README
 
 **为 Hermes Desktop 生成下一步提示词建议的输入框插件**
 

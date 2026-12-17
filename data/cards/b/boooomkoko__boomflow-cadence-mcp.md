@@ -1,6 +1,6 @@
 # boooomkoko/boomflow-cadence-mcp
 
-⭐ 10 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/boooomkoko/boomflow-cadence-mcp) · 个人维护 · 中文 README
+⭐ 11 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/boooomkoko/boomflow-cadence-mcp) · 个人维护 · 中文 README
 
 **让 AI agent 检查和自动化 Cadence 原理图与 PCB 的 MCP 服务器**
 

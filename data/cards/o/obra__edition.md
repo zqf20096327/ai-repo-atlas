@@ -1,6 +1,6 @@
 # obra/edition
 
-⭐ 70 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/obra/edition) · 个人维护
+⭐ 72 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/obra/edition) · 个人维护
 
 **自托管单用户 RSS/Atom 阅读器，含 AI 故事聚类与中립摘要**
 

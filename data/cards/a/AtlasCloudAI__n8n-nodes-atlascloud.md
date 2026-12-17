@@ -1,6 +1,6 @@
 # AtlasCloudAI/n8n-nodes-atlascloud
 
-⭐ 17 · TypeScript · MIT · 推送 2026-06-15 · [GitHub](https://github.com/AtlasCloudAI/n8n-nodes-atlascloud) · [官网](https://www.atlascloud.ai) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-06-15 · [GitHub](https://github.com/AtlasCloudAI/n8n-nodes-atlascloud) · [官网](https://www.atlascloud.ai) · 组织维护
 
 **n8n 社区节点包：在 n8n 工作流中调用 300+ AI 模型**
 

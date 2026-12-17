@@ -1,6 +1,6 @@
 # peteretelej/largefile
 
-⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/peteretelej/largefile) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/peteretelej/largefile) · 个人维护
 
 **MCP 服务器：让 AI 读取搜索编辑超出上下文窗口的大文件**
 

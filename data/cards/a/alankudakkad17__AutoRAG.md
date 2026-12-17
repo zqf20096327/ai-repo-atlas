@@ -1,6 +1,6 @@
 # alankudakkad17/AutoRAG
 
-⭐ 14 · Python · 推送 2026-06-04 · [GitHub](https://github.com/alankudakkad17/AutoRAG) · 个人维护
+⭐ 18 · Python · 推送 2026-06-04 · [GitHub](https://github.com/alankudakkad17/AutoRAG) · 个人维护
 
 **汽车行业文档的图+向量混合 RAG 问答系统**
 

@@ -1,6 +1,6 @@
 # RazvanR1/Vatra
 
-⭐ 39 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RazvanR1/Vatra) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/RazvanR1/Vatra) · [官网](https://razvanr1.github.io/Vatra/) · 个人维护
 
 **Home Assistant 本地附加组件：学习居家习惯、发现异常、语音对话**
 

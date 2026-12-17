@@ -1,6 +1,6 @@
 # saidsurucu/trdizin-skill
 
-⭐ 42 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/saidsurucu/trdizin-skill) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/saidsurucu/trdizin-skill) · 个人维护
 
 **TR Dizin 学术检索 agent 技能：自然语言查土耳其学术文献**
 

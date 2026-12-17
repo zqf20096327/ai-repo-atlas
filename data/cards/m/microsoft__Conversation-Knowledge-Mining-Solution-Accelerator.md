@@ -1,6 +1,6 @@
 # microsoft/Conversation-Knowledge-Mining-Solution-Accelerator
 
-⭐ 481 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator) · 组织维护
+⭐ 482 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator) · 组织维护
 
 **企业用生成式 AI 从对话数据中挖掘洞察的方案模板**
 

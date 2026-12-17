@@ -1,6 +1,6 @@
 # meltartica/dsh-mistral-vibe
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/meltartica/dsh-mistral-vibe) · [官网](https://www.npmjs.com/package/dsh-mistral-vibe) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/meltartica/dsh-mistral-vibe) · [官网](https://www.npmjs.com/package/dsh-mistral-vibe) · 个人维护
 
 **为 DeepSeek Harness 接入 Mistral La Plateforme 的模型提供插件**
 

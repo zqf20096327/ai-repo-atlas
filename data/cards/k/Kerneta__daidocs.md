@@ -1,6 +1,6 @@
 # Kerneta/daidocs
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Kerneta/daidocs) · [官网](https://daidocs.com) · 组织维护 · 中文 README
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kerneta/daidocs) · [官网](https://daidocs.com) · 组织维护 · 中文 README
 
 **面向 AI 助手的开放纯文本长期记忆文件格式（.dai/.cai）**
 

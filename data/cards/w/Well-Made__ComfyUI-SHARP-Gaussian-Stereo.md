@@ -1,6 +1,6 @@
 # Well-Made/ComfyUI-SHARP-Gaussian-Stereo
 
-⭐ 23 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo) · 个人维护
+⭐ 23 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo) · 个人维护
 
 **ComfyUI 节点：单图生成高斯泼溅并在立体查看器中检视**
 

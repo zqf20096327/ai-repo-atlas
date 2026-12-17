@@ -1,6 +1,6 @@
 # Helixar-AI/HDP
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Helixar-AI/HDP) · [官网](https://helixar.ai/about/labs/hdp/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Helixar-AI/HDP) · [官网](https://helixar.ai/about/labs/hdp/) · 组织维护
 
 **AI 代理人类委托的密码学审计协议与 SDK**
 

@@ -1,6 +1,6 @@
 # vuetifyjs/mcp
 
-⭐ 115 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/vuetifyjs/mcp) · 组织维护
+⭐ 116 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/vuetifyjs/mcp) · 组织维护
 
 **向 AI 编程客户端提供 Vuetify 组件文档与 API 的 MCP 服务器**
 

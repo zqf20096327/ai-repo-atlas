@@ -1,6 +1,6 @@
 # csc-training/intro-to-dl
 
-⭐ 64 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/csc-training/intro-to-dl) · 组织维护
+⭐ 63 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/csc-training/intro-to-dl) · 组织维护
 
 **深度学习课程的练习材料仓库（CSC 课程）**
 

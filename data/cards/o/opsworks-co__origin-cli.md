@@ -1,6 +1,6 @@
 # opsworks-co/origin-cli
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/opsworks-co/origin-cli) · [官网](https://getorigin.io) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/opsworks-co/origin-cli) · [官网](https://getorigin.io) · 组织维护
 
 **AI 编码行为的归因与治理 CLI：记录哪个 agent 写了哪行代码**
 

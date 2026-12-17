@@ -1,6 +1,6 @@
 # routelabsai/router
 
-⭐ 13 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/routelabsai/router) · [官网](https://pypi.org/project/routelabs-router/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/routelabsai/router) · [官网](https://pypi.org/project/routelabs-router/) · 组织维护
 
 **本地优先的混合 LLM 路由网关：按隐私/策略选本地或云端**
 

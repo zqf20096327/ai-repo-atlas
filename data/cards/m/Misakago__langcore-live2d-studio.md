@@ -1,6 +1,6 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 3,478 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
+⭐ 3,608 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
 **给创作者的开源 WebGL2 Live2D 动画与本地面捕工作台**
 

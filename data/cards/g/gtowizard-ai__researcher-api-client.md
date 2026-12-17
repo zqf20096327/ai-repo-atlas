@@ -1,6 +1,6 @@
 # gtowizard-ai/researcher-api-client
 
-⭐ 28 · Python · 推送 2026-04-09 · [GitHub](https://github.com/gtowizard-ai/researcher-api-client) · [官网](https://researcher.gtowizard.com/docs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的扑克 AI agent 基准评测 API 客户端**
 

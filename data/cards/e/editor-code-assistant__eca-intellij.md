@@ -1,6 +1,6 @@
 # editor-code-assistant/eca-intellij
 
-⭐ 19 · Clojure · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/editor-code-assistant/eca-intellij) · [官网](https://plugins.jetbrains.com/plugin/28289-eca) · 组织维护
+⭐ 19 · Clojure · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/editor-code-assistant/eca-intellij) · [官网](https://plugins.jetbrains.com/plugin/28289-eca) · 组织维护
 
 **为 IntelliJ 接入 ECA 的 AI 结对编程插件客户端**
 

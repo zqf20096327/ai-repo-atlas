@@ -1,6 +1,6 @@
 # edaaydinea/symbolic-acoustic-piano
 
-⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/edaaydinea/symbolic-acoustic-piano) · [官网](https://edaaydinea.com/portfolio/symbolic-to-acoustic-piano-studio/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/edaaydinea/symbolic-acoustic-piano) · [官网](https://edaaydinea.com/portfolio/symbolic-to-acoustic-piano-studio/) · 个人维护
 
 **符号域钢琴 AI 工作室：人性化/作曲/重合成三种模式**
 

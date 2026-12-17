@@ -1,6 +1,6 @@
 # dw-innovation/SPOT
 
-⭐ 70 · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/dw-innovation/SPOT) · [官网](https://www.findthatspot.io) · 组织维护
+⭐ 70 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/dw-innovation/SPOT) · [官网](https://www.findthatspot.io) · 组织维护
 
 **用自然语言搜索 OpenStreetMap 数据的地理定位工具**
 

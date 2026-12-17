@@ -1,6 +1,6 @@
 # 3xian/PinkCollab
 
-⭐ 18 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/3xian/PinkCollab) · [官网](https://3xian.github.io/PinkCollab/) · 个人维护
+⭐ 20 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/3xian/PinkCollab) · [官网](https://3xian.github.io/PinkCollab/) · 个人维护
 
 **Android 客户端：从手机远程使用电脑上的 Oh My Pi (OMP)**
 

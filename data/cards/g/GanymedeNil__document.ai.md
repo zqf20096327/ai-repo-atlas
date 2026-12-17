@@ -1,6 +1,6 @@
 # GanymedeNil/document.ai
 
-⭐ 3,667 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/GanymedeNil/document.ai) · 个人维护 · 中文 README
+⭐ 3,668 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/GanymedeNil/document.ai) · 个人维护 · 中文 README
 
 **可溯源、带版本与时效判断的企业知识库问答系统**
 

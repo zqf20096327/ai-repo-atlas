@@ -1,6 +1,6 @@
 # termide/termide
 
-⭐ 199 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护 · 中文 README
+⭐ 200 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护 · 中文 README
 
 **开发者在终端中获得编辑器/文件管理/git/数据库与编码 Agent 的一体化工作区**
 

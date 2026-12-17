@@ -1,6 +1,6 @@
 # scavio-ai/scavio-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/scavio-ai/scavio-mcp) · [官网](https://scavio.dev) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/scavio-ai/scavio-mcp) · [官网](https://scavio.dev) · 组织维护
 
 **给 AI agent 提供网络搜索与页面提取的 MCP 服务器**
 

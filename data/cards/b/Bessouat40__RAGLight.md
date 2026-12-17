@@ -1,6 +1,6 @@
 # Bessouat40/RAGLight
 
-⭐ 671 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Bessouat40/RAGLight) · [官网](https://raglight.mintlify.app/) · 个人维护
+⭐ 671 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Bessouat40/RAGLight) · [官网](https://raglight.mintlify.app/) · 个人维护
 
 **组合经典与 Agentic RAG 管线的类型化 Python 工具包**
 

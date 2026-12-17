@@ -1,6 +1,6 @@
 # zhoushoujianwork/easyeda-agent
 
-⭐ 1,570 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/zhoushoujianwork/easyeda-agent) · [官网](https://eda.daboluo.cc) · 个人维护 · 中文 README
+⭐ 1,598 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/zhoushoujianwork/easyeda-agent) · [官网](https://eda.daboluo.cc) · 个人维护 · 中文 README
 
 **让 AI Agent 在嘉立创 EDA 里自动完成原理图与 PCB 设计**
 

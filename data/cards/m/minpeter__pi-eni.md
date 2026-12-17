@@ -1,6 +1,6 @@
 # minpeter/pi-eni
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/minpeter/pi-eni) · [官网](https://www.npmjs.com/package/pi-eni) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/minpeter/pi-eni) · [官网](https://www.npmjs.com/package/pi-eni) · 个人维护
 
 **为 pi/omo 提供按模型版本路由注入系统提示词与请求参数的扩展**
 

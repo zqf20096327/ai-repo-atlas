@@ -1,6 +1,6 @@
 # duzhenxun/pop-agent
 
-⭐ 168 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
+⭐ 168 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
 
 **给本地编码 Agent 提供网页工作台的 UI，可旁观推理并中途插话**
 

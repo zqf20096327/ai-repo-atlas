@@ -1,6 +1,6 @@
 # chyinan/Kokoro-Engine
 
-⭐ 204 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/chyinan/Kokoro-Engine) · 个人维护
+⭐ 204 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chyinan/Kokoro-Engine) · 个人维护
 
 **桌面 AI 虚拟角色引擎：形象+语音+长期记忆的本地对话**
 

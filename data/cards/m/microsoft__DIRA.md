@@ -1,6 +1,6 @@
 # microsoft/DIRA
 
-⭐ 15 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/DIRA) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/DIRA) · 组织维护
 
 **用视觉语言模型 agent 反馈循环对遥感影像做土地覆盖制图**
 

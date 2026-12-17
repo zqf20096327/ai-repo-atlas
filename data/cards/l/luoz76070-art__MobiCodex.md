@@ -1,6 +1,6 @@
 # luoz76070-art/MobiCodex
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/luoz76070-art/MobiCodex) · [官网](https://github.com/luoz76070-art/MobiCodex/releases/latest) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/luoz76070-art/MobiCodex) · [官网](https://github.com/luoz76070-art/MobiCodex/releases/latest) · 个人维护 · 中文 README
 
 **Android 应用：在手机上跟进并操控电脑上的编码 Agent 会话**
 

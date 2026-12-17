@@ -1,6 +1,6 @@
 # kividbio/kividb
 
-⭐ 1,810 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/kividbio/kividb) · [官网](https://kividb.io) · 组织维护 · 中文 README
+⭐ 1,311 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/kividbio/kividb) · [官网](https://kividb.io) · 组织维护 · 中文 README
 
 **面向 AI 与实时应用的 Redis 协议兼容内存数据库，内置向量检索**
 

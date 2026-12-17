@@ -1,6 +1,6 @@
 # XTSoftwareLabs/neatcontext-plugins
 
-⭐ 13 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/XTSoftwareLabs/neatcontext-plugins) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/XTSoftwareLabs/neatcontext-plugins) · 组织维护
 
 **把 AI 编程对话沉淀为可复用领域知识的插件套件**
 

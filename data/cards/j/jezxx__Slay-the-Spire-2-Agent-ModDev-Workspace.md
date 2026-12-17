@@ -1,6 +1,6 @@
 # jezxx/Slay-the-Spire-2-Agent-ModDev-Workspace
 
-⭐ 10 · C# · 推送 2026-10-10 · [GitHub](https://github.com/jezxx/Slay-the-Spire-2-Agent-ModDev-Workspace) · 个人维护 · 中文 README
+⭐ 11 · C# · 推送 2026-10-10 · [GitHub](https://github.com/jezxx/Slay-the-Spire-2-Agent-ModDev-Workspace) · 个人维护 · 中文 README
 
 **让 AI Agent 直接上手制作《杀戮尖塔2》模组的工作区资料包**
 

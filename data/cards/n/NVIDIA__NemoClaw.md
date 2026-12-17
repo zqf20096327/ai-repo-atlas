@@ -1,10 +1,10 @@
 # NVIDIA/NemoClaw
 
-⭐ 23,215 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
+⭐ 23,229 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
 
-**在 NVIDIA OpenShell 沙箱中安全运行和管理 AI agent 的部署工具**
+**在 NVIDIA OpenShell 沙箱中配置和部署 AI agent 的工具**
 
-NemoClaw 通过 YAML Agent Configs 描述 agent 部署：选择 agent（OpenClaw/Hermes）、模型、工具与网络访问策略，经 CLI 或 Rust SDK 执行 plan/apply 的 desired-state 工作流，将 agent 运行在 NVIDIA OpenShell 沙箱中。支持托管 vLLM、Ollama、llama.cpp 推理服务或托管端点，加载技能文件夹与 MCP 服务器，通过挂载存储持久化文件，并可将 agent 沙箱以 pod 形式部署到 Kubernetes 或 OpenShift 集群。
+NemoClaw 通过 YAML 格式的 Agent Configs 描述 agent 部署：选择 agent（OpenClaw/Hermes）、模型、工具与网络访问策略，经 nemoclaw plan 预览、apply 应用，运行在 NVIDIA OpenShell 沙箱内并可部署为 Kubernetes/OpenShift pod。模型接入支持托管端点或托管 vLLM/Ollama/llama.cpp 服务。提供 CLI、Rust SDK、Linux 与 Apple silicon macOS 一键安装包，Windows ARM64 需在 WSL2 从源码构建。支持技能文件夹加载、MCP 服务器连接、挂载存储持久化文件。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ NemoClaw 通过 YAML Agent Configs 描述 agent 部署：选择 agent（OpenClaw
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -26,25 +26,26 @@ NemoClaw 通过 YAML Agent Configs 描述 agent 部署：选择 agent（OpenClaw
 
 ## 能力要点
 
-- YAML 声明式配置 + plan/apply 预览再应用的工作流
-- 在 OpenShell 沙箱中部署 OpenClaw、Hermes 等 agent
-- 托管 vLLM、Ollama、llama.cpp 推理服务或使用托管端点
-- agent 沙箱可作为 pod 运行于 Kubernetes/OpenShift
+- YAML 声明式部署：plan 预览变更后 apply 应用
+- agent 运行于 NVIDIA OpenShell 沙箱，含网络策略与凭据路由
+- 支持托管 vLLM、Ollama、llama.cpp 推理服务或托管端点
+- 可部署为 Kubernetes/OpenShift pod，提供 Rust SDK 与社区 recipes
 
 ## 适用场景
 
-- 用 YAML 统一声明并管理多个带独立网络策略的 agent 部署
-- 在沙箱中受控运行 OpenClaw 类 agent 并托管本地推理服务
-- 在现有 Kubernetes/OpenShift 集群上以 pod 方式运行 agent 沙箱
+- 在沙箱环境中更安全地运行 OpenClaw/Hermes 等 agent
+- 用统一 YAML 管理多个 agent 的部署与网络策略
+- 在企业 Kubernetes/OpenShift 集群上以 pod 形式运行 agent
 
 ## 场景标签
 
- · 领域:LLM 基础设施/Agent 运行管理
+ · 领域:LLM 基础设施/agent 运行管理
 
 ## 证据(README 行号)
 
 > L10: Configure and deploy sandboxed AI agents from a YAML file.
-> L35: |Connect models|Use hosted endpoints or run managed vLLM, Ollama, or llama.cpp services, as inference configuration
+> L35: |Run sandboxed agents|Deploy OpenClaw or Hermes in an NVIDIA OpenShell sandbox and connect through its native inter
+> L36: |Connect models|Use hosted endpoints or run managed vLLM, Ollama, or llama.cpp services, as inference configuration
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b0ee5d0d4586` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b31f23d50039` · [字段定义](../../DATASET.md)*

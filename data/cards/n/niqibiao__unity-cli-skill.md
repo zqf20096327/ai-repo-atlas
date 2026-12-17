@@ -1,6 +1,6 @@
 # niqibiao/unity-cli-skill
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/niqibiao/unity-cli-skill) · 个人维护 · 中文 README
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/niqibiao/unity-cli-skill) · 个人维护 · 中文 README
 
 **供 AI agent 控制 Unity Editor 的零配置技能（CLI+命令契约）**
 

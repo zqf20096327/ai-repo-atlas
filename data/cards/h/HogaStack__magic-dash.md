@@ -1,6 +1,6 @@
 # HogaStack/magic-dash
 
-⭐ 122 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/HogaStack/magic-dash) · 个人维护 · 中文 README
+⭐ 121 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/HogaStack/magic-dash) · 个人维护 · 中文 README
 
 **面向 Dash 应用的 Python 命令行项目脚手架**
 

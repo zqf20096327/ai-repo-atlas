@@ -1,6 +1,6 @@
 # liruifengv/we-drawing
 
-⭐ 632 · TypeScript · MIT · 推送 2025-12-31 · [GitHub](https://github.com/liruifengv/we-drawing) · [官网](https://we-drawing.com) · 个人维护 · 中文 README
+⭐ 631 · TypeScript · MIT · 推送 2025-12-31 · [GitHub](https://github.com/liruifengv/we-drawing) · [官网](https://we-drawing.com) · 个人维护 · 中文 README
 
 **每天一句中国古诗词自动生成 AI 配图的网站项目**
 

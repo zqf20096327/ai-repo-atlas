@@ -1,6 +1,6 @@
 # Lostovayne/Complete-Clone-of-Youtube
 
-⭐ 20 · TypeScript · 推送 2025-12-21 · [GitHub](https://github.com/Lostovayne/Complete-Clone-of-Youtube) · [官网](https://newtube-clone.up.railway.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人开发的 YouTube 克隆视频平台，Next.js 15 全栈实验项目**
 

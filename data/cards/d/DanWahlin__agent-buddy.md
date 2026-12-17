@@ -1,6 +1,6 @@
 # DanWahlin/agent-buddy
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DanWahlin/agent-buddy) · [官网](https://getagentbuddy.com) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DanWahlin/agent-buddy) · [官网](https://getagentbuddy.com) · 个人维护
 
 **把 ESP32 小设备或桌面窗口变成 AI 编程 agent 的状态桌宠**
 

@@ -1,6 +1,6 @@
 # biloskurskyi/rag-retrieval-lab
 
-⭐ 20 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/biloskurskyi/rag-retrieval-lab) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/biloskurskyi/rag-retrieval-lab) · 个人维护
 
 **单接口下对比 15 种 RAG 检索策略的学习/评测实验项目**
 

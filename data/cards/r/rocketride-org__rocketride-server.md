@@ -1,6 +1,6 @@
 # rocketride-org/rocketride-server
 
-⭐ 19,862 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
+⭐ 19,845 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
 
 **C++ 运行时的开源 agent 编排引擎：构建、测试、部署生产级 agent**
 

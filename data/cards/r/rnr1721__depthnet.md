@@ -1,6 +1,6 @@
 # rnr1721/depthnet
 
-⭐ 44 · PHP · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rnr1721/depthnet) · 个人维护
+⭐ 44 · PHP · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rnr1721/depthnet) · 个人维护
 
 **自托管的持久 AI Agent 平台：记忆、工具、调度、消息一体化**
 

@@ -1,6 +1,6 @@
 # 2600th/inkwell-svg
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/2600th/inkwell-svg) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/2600th/inkwell-svg) · 个人维护
 
 **本地运行 baidu/Unlimited-SVG 模型把图像重绘为可编辑 SVG 的工作室**
 

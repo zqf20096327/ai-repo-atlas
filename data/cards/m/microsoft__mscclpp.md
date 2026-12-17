@@ -1,6 +1,6 @@
 # microsoft/mscclpp
 
-⭐ 586 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/mscclpp) · [官网](https://microsoft.github.io/mscclpp/) · 组织维护
+⭐ 587 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/mscclpp) · [官网](https://microsoft.github.io/mscclpp/) · 组织维护
 
 **给分布式 GPU 应用开发者提供的 GPU 驱动通信栈**
 

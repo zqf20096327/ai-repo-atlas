@@ -1,6 +1,6 @@
 # yzfly/awesome-skills-zh
 
-⭐ 78 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/awesome-skills-zh) · 个人维护 · 中文 README
+⭐ 79 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/awesome-skills-zh) · 个人维护 · 中文 README
 
 **中文 Claude/Agent Skills 精选资源清单**
 

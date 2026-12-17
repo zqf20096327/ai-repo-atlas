@@ -1,6 +1,6 @@
 # TencentHorizon/tencenthorizon-research
 
-⭐ 3 · 推送 2026-12-10 · [GitHub](https://github.com/TencentHorizon/tencenthorizon-research) · [官网](https://openresearch.tencent.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **腾讯调研历年公开问卷调查成果的内容库（Markdown）**
 

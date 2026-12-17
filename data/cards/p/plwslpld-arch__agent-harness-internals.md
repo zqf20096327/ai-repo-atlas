@@ -1,6 +1,6 @@
 # plwslpld-arch/agent-harness-internals
 
-⭐ 10 · Markdown · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/plwslpld-arch/agent-harness-internals) · [官网](https://plwslpld-arch.github.io/agent-harness-internals/) · 个人维护 · 中文 README
+⭐ 11 · Markdown · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/plwslpld-arch/agent-harness-internals) · [官网](https://plwslpld-arch.github.io/agent-harness-internals/) · 个人维护 · 中文 README
 
 **面向开发者的中文 Agent Harness 源码教材**
 

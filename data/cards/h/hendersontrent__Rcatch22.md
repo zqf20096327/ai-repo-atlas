@@ -1,6 +1,6 @@
 # hendersontrent/Rcatch22
 
-⭐ 25 · C · 推送 2026-12-14 · [GitHub](https://github.com/hendersontrent/Rcatch22) · 个人维护
+⭐ 25 · C · 推送 2026-12-17 · [GitHub](https://github.com/hendersontrent/Rcatch22) · 个人维护
 
 **计算 22 个时间序列规范特征的 R 包**
 

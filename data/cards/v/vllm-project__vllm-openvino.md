@@ -1,6 +1,6 @@
 # vllm-project/vllm-openvino
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/vllm-project/vllm-openvino) · 组织维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/vllm-project/vllm-openvino) · 组织维护
 
 **为 vLLM 提供 OpenVINO 后端的推理插件，支持 Intel CPU/GPU**
 

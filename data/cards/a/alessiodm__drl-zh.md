@@ -1,6 +1,6 @@
 # alessiodm/drl-zh
 
-⭐ 2,294 · Jupyter Notebook · MIT · 推送 2026-05-26 · [GitHub](https://github.com/alessiodm/drl-zh) · 个人维护
+⭐ 2,294 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alessiodm/drl-zh) · [官网](https://drlzh.ai) · 个人维护
 
 **动手实现深度强化学习算法的课程（含 AI 答疑助手）**
 

@@ -1,6 +1,6 @@
 # Perpeer/lazychat
 
-⭐ 30 · Go · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/Perpeer/lazychat) · [官网](https://perpeer.github.io/lazychat/) · 个人维护
+⭐ 31 · Go · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/Perpeer/lazychat) · [官网](https://perpeer.github.io/lazychat/) · 个人维护
 
 **在终端并排运行 Claude Code 与 Codex 等编码 Agent 的 TUI**
 

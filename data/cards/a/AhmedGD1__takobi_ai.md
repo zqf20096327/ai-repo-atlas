@@ -1,6 +1,6 @@
 # AhmedGD1/takobi_ai
 
-⭐ 19 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AhmedGD1/takobi_ai) · 个人维护
+⭐ 19 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AhmedGD1/takobi_ai) · 个人维护
 
 **Godot 4/C# 的行为树与层级状态机框架**
 

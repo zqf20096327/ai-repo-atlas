@@ -1,6 +1,6 @@
 # google-deepmind/robotics-antigravity-plugin
 
-⭐ 579 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin) · [官网](https://deepmind.google/models/gemini-robotics/) · 组织维护
+⭐ 582 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin) · [官网](https://deepmind.google/models/gemini-robotics/) · 组织维护
 
 **为 Google Antigravity 提供机器人仿真与实机操作的技能插件**
 

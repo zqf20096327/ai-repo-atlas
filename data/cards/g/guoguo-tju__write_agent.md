@@ -1,6 +1,6 @@
 # guoguo-tju/write_agent
 
-⭐ 36 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/guoguo-tju/write_agent) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/guoguo-tju/write_agent) · 个人维护 · 中文 README
 
 **面向写作者的 AI 写作助手：改写、审校、封面与微信排版**
 

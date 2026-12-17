@@ -1,6 +1,6 @@
 # Mgrsc/Re-Mark
 
-⭐ 36 · TypeScript · 推送 2026-09-26 · [GitHub](https://github.com/Mgrsc/Re-Mark) · [官网](https://re-mark.vercel.app) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · 推送 2026-09-26 · [GitHub](https://github.com/Mgrsc/Re-Mark) · [官网](https://re-mark.vercel.app) · 个人维护 · 中文 README
 
 **浏览器书签同步与 AI 富化工具，配 Web 端浏览**
 

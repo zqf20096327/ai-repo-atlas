@@ -1,6 +1,6 @@
 # Pyramiding/llm-interview-warehouse
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Pyramiding/llm-interview-warehouse) · [官网](https://pyramiding.github.io/llm-interview-warehouse/) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Pyramiding/llm-interview-warehouse) · [官网](https://pyramiding.github.io/llm-interview-warehouse/) · 个人维护 · 中文 README
 
 **大模型算法岗位面试资料库：面经索引与题解**
 

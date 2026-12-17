@@ -1,6 +1,6 @@
 # agentforge-tech/AgentForge-Desktop
 
-⭐ 3 · Java · 推送 2026-12-15 · [GitHub](https://github.com/agentforge-tech/AgentForge-Desktop) · 组织维护 · 中文 README
+⭐ 3 · Java · 推送 2026-12-17 · [GitHub](https://github.com/agentforge-tech/AgentForge-Desktop) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI agent 工作台：装一个应用即可与 agent 对话**
 

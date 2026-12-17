@@ -1,6 +1,6 @@
 # omnitool-ai/omnitool
 
-⭐ 454 · TypeScript · NOASSERTION · 推送 2026-05-30 · [GitHub](https://github.com/omnitool-ai/omnitool) · 组织维护
+⭐ 456 · TypeScript · NOASSERTION · 推送 2026-05-30 · [GitHub](https://github.com/omnitool-ai/omnitool) · 组织维护
 
 **开源本地自托管 AI 实验桌面：统一界面接入上千生成式 AI 模型**
 

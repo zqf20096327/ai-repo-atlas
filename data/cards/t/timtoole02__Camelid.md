@@ -1,6 +1,6 @@
 # timtoole02/Camelid
 
-⭐ 222 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/timtoole02/Camelid) · 个人维护
+⭐ 223 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/timtoole02/Camelid) · 个人维护
 
 **Rust 本地 LLM 推理后端+桌面/浏览器聊天应用**
 

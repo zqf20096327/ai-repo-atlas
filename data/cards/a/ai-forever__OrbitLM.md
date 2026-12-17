@@ -1,6 +1,6 @@
 # ai-forever/OrbitLM
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-forever/OrbitLM) · [官网](https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking) · 组织维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-forever/OrbitLM) · [官网](https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking) · 组织维护
 
 **1.8B 循环语言模型的完整训练与推理流水线**
 

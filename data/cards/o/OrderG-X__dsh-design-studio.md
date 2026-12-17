@@ -1,6 +1,6 @@
 # OrderG-X/dsh-design-studio
 
-⭐ 330 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
+⭐ 343 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
 
 **DSH 插件：AI 生成三版设计稿，画布编辑并转代码**
 

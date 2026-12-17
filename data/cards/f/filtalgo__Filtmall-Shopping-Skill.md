@@ -1,6 +1,6 @@
 # filtalgo/Filtmall-Shopping-Skill
 
-⭐ 903 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/filtalgo/Filtmall-Shopping-Skill) · [官网](https://www.filtalgo.com/) · 组织维护 · 中文 README
+⭐ 923 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/filtalgo/Filtmall-Shopping-Skill) · [官网](https://www.filtalgo.com/) · 组织维护 · 中文 README
 
 **给个人 AI 助手安装的筛电购物技能：选品、比价、下单、售后**
 

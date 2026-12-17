@@ -1,6 +1,6 @@
 # okyssta/opendive
 
-⭐ 6 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/okyssta/opendive) · [官网](https://github.com/okyssta/opendive#readme) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/okyssta/opendive) · [官网](https://github.com/okyssta/opendive#readme) · 个人维护
 
 **开源桌面自动化 agent：说话或打字即可驱动电脑实时操作**
 

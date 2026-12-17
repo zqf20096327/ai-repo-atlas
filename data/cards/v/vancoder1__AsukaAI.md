@@ -1,6 +1,6 @@
 # vancoder1/AsukaAI
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/vancoder1/AsukaAI) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vancoder1/AsukaAI) · 个人维护
 
 **本地离线语音 AI 陪伴应用：免按键对话、长期记忆、可改人设**
 

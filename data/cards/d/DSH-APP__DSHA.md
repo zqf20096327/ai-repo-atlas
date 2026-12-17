@@ -1,6 +1,6 @@
 # DSH-APP/DSHA
 
-⭐ 3,990 · Java · MIT · 推送 2026-11-27 · [GitHub](https://github.com/DSH-APP/DSHA) · 组织维护 · 中文 README
+⭐ 4,001 · Java · MIT · 推送 2026-11-27 · [GitHub](https://github.com/DSH-APP/DSHA) · 组织维护 · 中文 README
 
 **免 ROOT 免 Termux 在手机运行 DeepSeek Harness 的启动器**
 

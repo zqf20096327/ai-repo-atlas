@@ -1,6 +1,6 @@
 # zenstory-ai/oh-story-claudecode
 
-⭐ 9,465 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zenstory-ai/oh-story-claudecode) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
+⭐ 9,509 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zenstory-ai/oh-story-claudecode) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
 
 **装进编程 Agent 的网文写作 skill 包，覆盖扫榜到成稿**
 

@@ -1,6 +1,6 @@
 # Rath-Team/OpenRath
 
-⭐ 944 · Python · BSD-3-Clause · 推送 2026-09-28 · [GitHub](https://github.com/Rath-Team/OpenRath) · [官网](https://www.openrath.com/) · 组织维护 · 中文 README
+⭐ 922 · Python · BSD-3-Clause · 推送 2026-09-28 · [GitHub](https://github.com/Rath-Team/OpenRath) · [官网](https://www.openrath.com/) · 组织维护 · 中文 README
 
 **多智能体多会话运行时框架：像 PyTorch 一样组合 Agent**
 

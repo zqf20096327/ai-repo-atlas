@@ -1,6 +1,6 @@
 # fictiontribe/galley
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/fictiontribe/galley) · [官网](https://galleycms.com) · 组织维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/fictiontribe/galley) · [官网](https://galleycms.com) · 组织维护
 
 **面向静态站点的开源 AI CMS，Astro 优先，提示—校对—发布**
 

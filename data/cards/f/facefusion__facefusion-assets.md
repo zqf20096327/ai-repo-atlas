@@ -1,6 +1,6 @@
 # facefusion/facefusion-assets
 
-⭐ 298 · 推送 2026-12-02 · [GitHub](https://github.com/facefusion/facefusion-assets) · [官网](https://facefusion.io) · 组织维护
+⭐ 298 · 推送 2026-12-16 · [GitHub](https://github.com/facefusion/facefusion-assets) · [官网](https://facefusion.io) · 组织维护
 
 **FaceFusion 平台的资产仓库**
 

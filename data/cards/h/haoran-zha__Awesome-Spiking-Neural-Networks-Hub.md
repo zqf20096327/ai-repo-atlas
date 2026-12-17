@@ -1,6 +1,6 @@
 # haoran-zha/Awesome-Spiking-Neural-Networks-Hub
 
-⭐ 112 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/haoran-zha/Awesome-Spiking-Neural-Networks-Hub) · 个人维护 · 中文 README
+⭐ 111 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/haoran-zha/Awesome-Spiking-Neural-Networks-Hub) · 个人维护 · 中文 README
 
 **脉冲神经网络领域双语资源总目录：论文/模型/硬件/数据集/研究组**
 

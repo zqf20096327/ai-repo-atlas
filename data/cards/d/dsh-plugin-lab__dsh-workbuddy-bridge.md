@@ -1,6 +1,6 @@
 # dsh-plugin-lab/dsh-workbuddy-bridge
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge) · [官网](https://www.npmjs.com/package/dsh-workbuddy-bridge) · 组织维护 · 中文 README
+⭐ 60 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge) · [官网](https://www.npmjs.com/package/dsh-workbuddy-bridge) · 组织维护 · 中文 README
 
 **DSH 插件：把 WorkBuddy 桌面 App 的模型接入 DeepSeek Harness**
 

@@ -1,6 +1,6 @@
 # soycanopa/SupaThings-MCP
 
-⭐ 25 · JavaScript · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/soycanopa/SupaThings-MCP) · 个人维护
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/soycanopa/SupaThings-MCP) · 个人维护
 
 **macOS 上 Things 3 的 MCP 服务器：SQLite 读取与 URL 写入供 AI agent 使用**
 

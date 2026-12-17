@@ -1,6 +1,6 @@
 # sh4den/ComfyUI-AMD
 
-⭐ 30 · PowerShell · 推送 2026-07-06 · [GitHub](https://github.com/sh4den/ComfyUI-AMD) · [官网](https://comfyui-amd.github.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AMD RDNA GPU 上安装运行 ComfyUI 的 PowerShell 一键脚本**
 

@@ -1,6 +1,6 @@
 # 5hyuns/ad-copy-agency-skill
 
-⭐ 10 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/5hyuns/ad-copy-agency-skill) · [官网](https://5hyuns.github.io/ad-copy-agency-skill/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/5hyuns/ad-copy-agency-skill) · [官网](https://5hyuns.github.io/ad-copy-agency-skill/) · 个人维护
 
 **用广告公司多角色流程生成广告标题的 Claude Code 技能**
 

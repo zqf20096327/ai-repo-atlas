@@ -1,6 +1,6 @@
 # alchaincyf/karpathy-skill
 
-⭐ 343 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · [官网](https://www.huasheng.ai/skills/karpathy-skill/) · 个人维护
+⭐ 345 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · [官网](https://www.huasheng.ai/skills/karpathy-skill/) · 个人维护
 
 **给 AI agent 安装 Karpathy 视角的可运行思维框架 skill**
 

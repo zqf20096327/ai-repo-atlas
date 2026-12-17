@@ -1,6 +1,6 @@
 # nla-group/fABBA
 
-⭐ 56 · Python · BSD-3-Clause · 推送 2026-09-26 · [GitHub](https://github.com/nla-group/fABBA) · 组织维护
+⭐ 56 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/nla-group/fABBA) · 组织维护
 
 **时间序列快速符号化近似库：压缩、降维与重构**
 

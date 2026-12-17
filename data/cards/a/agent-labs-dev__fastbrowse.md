@@ -1,6 +1,6 @@
 # agent-labs-dev/fastbrowse
 
-⭐ 238 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
+⭐ 238 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
 **开发者可自托管的浏览器 agent：页面控件驱动、逐句引用出处的任务执行**
 

@@ -1,6 +1,6 @@
 # yfedoseev/office_oxide
 
-⭐ 184 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/yfedoseev/office_oxide) · [官网](https://office.oxide.fyi) · 个人维护
+⭐ 185 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yfedoseev/office_oxide) · [官网](https://office.oxide.fyi) · 个人维护
 
 **多语言 Office 文档文本提取库：DOCX/XLSX/PPTX 及旧格式读取转换**
 

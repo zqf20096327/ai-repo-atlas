@@ -1,10 +1,10 @@
 # xtekky/gpt4free
 
-⭐ 67,211 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 个人维护
+⭐ 67,223 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
 
-**聚合多 provider 免费接入 LLM 的客户端与 API 服务**
+**聚合多个可用 provider 的 LLM 接入库，提供 GUI 与兼容 OpenAI 的 API**
 
-社区驱动的项目，聚合多个可访问的 provider，为 LLM 与媒体生成模型提供统一入口。包含 Python 同步/异步客户端库、可选本地 Web GUI、FastAPI 实现的 OpenAI 兼容 REST API、浏览器 JS 客户端，以及图像/音频/视频生成工具。另提供 MCP 服务器供 Claude Desktop 等 AI 助手调用 web 搜索、网页抓取与图像生成能力；服务器、CLI 与 GUI 后端有 Rust 重写版本。运行依赖 Python 3.10+，部分 provider 需 Chrome/Chromium 浏览器自动化。
+社区驱动的多 provider 聚合项目：将多个可访问的 LLM 与媒体生成 provider 封装为统一入口，提供 Python 同步/异步客户端、JavaScript 客户端、本地 Web GUI、FastAPI 实现的 OpenAI 兼容 REST API，以及 CLI（含自然语言生成 shell 命令的 g4f cmd）和 MCP 服务器（web_search/web_scrape/image_generation 工具，可接入 Claude Desktop）。安装支持 PyPI、Docker（full/slim）与源码；部分 provider 需 Chrome/Chromium 浏览器自动化；另有 Rust 重写版（server/CLI/桌面应用）与沙箱桌面镜像。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- OpenAI 兼容 REST API（FastAPI）与 Python/JavaScript 客户端
-- MCP 服务器提供 web_search/web_scrape/image_generation 工具
-- Docker 完整版与 slim 镜像（x86_64/arm64），含沙箱桌面镜像
-- Rust 版本提供服务器、CLI 与 Tauri 桌面/Android 应用
+- 聚合多 provider 适配器（LLM、媒体生成、本地推理后端）
+- 提供 OpenAI 兼容的 FastAPI 推理接口与本地 Web GUI
+- 内置 MCP 服务器，支持 stdio 与 HTTP 两种模式
+- 支持 PyPI、Docker full/slim 镜像与源码三种安装方式
 
 ## 适用场景
 
-- 用统一客户端库调用多个 LLM provider
-- 本地部署 OpenAI 兼容 API 供应用接入
-- 为 Claude Desktop 挂载 web 搜索与图像生成 MCP 工具
-- 浏览器端 JS 客户端无需后端直接调用
+- 用统一客户端代码调用多个 LLM provider
+- 本地部署带 GUI 的推理 API 服务
+- 把网页搜索、抓取与图像生成接入 Claude 等 AI 助手
+- 无 API key 环境下通过可用 provider 生成文本与媒体
 
 ## 场景标签
 
-`网页抓取` `图像生成` `视频生成` `模型网关` · 领域:Agent 开发
+`聊天机器人` `图像生成` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L23: GPT4Free (g4f) is a community-driven project that aggregates multiple accessible providers and interfaces to make w
 > L33: - FastAPI-based OpenAI-compatible API (Inference API).
-> L233: ### MCP Server
+> L36: - Multi-provider adapters (LLMs, media providers, local inference backends).
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `543d872e9163` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `818b75a87050` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # kalomak/fNIRSAtlas
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kalomak/fNIRSAtlas) · [官网](https://fnirsatlas.github.io/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kalomak/fNIRSAtlas) · [官网](https://fnirsatlas.github.io/) · 个人维护
 
 **面向 fNIRS 研究者的脑机接口数据基准与分类流水线库**
 

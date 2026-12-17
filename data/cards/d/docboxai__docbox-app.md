@@ -1,6 +1,6 @@
 # docboxai/docbox-app
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/docboxai/docbox-app) · [官网](https://docbox-iota.vercel.app/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/docboxai/docbox-app) · [官网](https://docbox-iota.vercel.app/) · 组织维护
 
 **本地离线 OCR 桌面应用：读取图片和 PDF 中的文字**
 

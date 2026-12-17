@@ -1,6 +1,6 @@
 # AIResearchFactory/productOS
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/AIResearchFactory/productOS) · [官网](https://productos-app.site/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AIResearchFactory/productOS) · [官网](https://productos-app.site/) · 组织维护
 
 **产品经理的本地优先 AI 工作台：写 PRD、做研究**
 

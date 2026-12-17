@@ -1,6 +1,6 @@
 # rjalexa/fastapi-async
 
-⭐ 26 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/rjalexa/fastapi-async) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/rjalexa/fastapi-async) · 个人维护
 
 **面向开发者的 FastAPI/Redis 分布式异步任务处理系统与监控面板**
 

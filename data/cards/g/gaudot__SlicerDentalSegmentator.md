@@ -1,6 +1,6 @@
 # gaudot/SlicerDentalSegmentator
 
-⭐ 212 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/gaudot/SlicerDentalSegmentator) · 个人维护
+⭐ 213 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/gaudot/SlicerDentalSegmentator) · 个人维护
 
 **给牙科/颌面影像工作者自动分割 CT/CBCT 的 3D Slicer 扩展**
 

@@ -1,6 +1,6 @@
 # kymatio/kymatio
 
-⭐ 859 · Python · BSD-3-Clause · 推送 2026-06-09 · [GitHub](https://github.com/kymatio/kymatio) · [官网](https://kymat.io) · 组织维护
+⭐ 858 · Python · BSD-3-Clause · 推送 2026-06-09 · [GitHub](https://github.com/kymatio/kymatio) · [官网](https://kymat.io) · 组织维护
 
 **Python 小波散射变换库：1/2/3D 小波，CPU/GPU 运行**
 

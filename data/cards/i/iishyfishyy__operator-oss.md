@@ -1,6 +1,6 @@
 # iishyfishyy/operator-oss
 
-⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/iishyfishyy/operator-oss) · [官网](https://getoperator.dev) · 个人维护
+⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/iishyfishyy/operator-oss) · [官网](https://getoperator.dev) · 个人维护
 
 **一个网页控制台，并行管理多项目 Claude Code/Codex 会话**
 

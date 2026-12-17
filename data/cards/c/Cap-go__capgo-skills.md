@@ -1,6 +1,6 @@
 # Cap-go/capgo-skills
 
-⭐ 80 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Cap-go/capgo-skills) · [官网](https://capgo.app) · 组织维护
+⭐ 80 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Cap-go/capgo-skills) · [官网](https://capgo.app) · 组织维护
 
 **为 AI 编码 agent 提供 Capacitor 移动开发技能包**
 

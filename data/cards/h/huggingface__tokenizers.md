@@ -1,10 +1,10 @@
 # huggingface/tokenizers
 
-⭐ 11,396 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/tokenizers) · [官网](https://huggingface.co/docs/tokenizers) · 组织维护
+⭐ 11,416 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/tokenizers) · [官网](https://huggingface.co/docs/tokenizers) · 组织维护
 
-**研究/生产场景的多语言分词库，Rust 实现**
+**面向研究与生产的多语言分词库，提供 Rust/Python 等绑定**
 
-Hugging Face 维护的 tokenization 引擎，以 Rust 为参考实现，提供 Python/Node.js/WebAssembly 绑定。v1.0.0 将功能拆为多个子 crate：tk-encode 推理引擎、tk-train 训练（独立 crate，API 未稳定）、tk-serialize 读取 tokenizer.json、tk-convert 升级旧配置、bitcannon 位流预分词。硬件层面无需 SIMD 即可运行正确路径，x86_64 运行时检测指令集，wasm32 需要 simd128 特性。训练功能尚未并入主 crate，需使用 tk-train。
+以 Rust 为参考实现、绑定 Python/Node.js/WebAssembly 的分词库，目标是成为通用的分词引擎。核心 pipeline 包含 Normalizer、PreTokenizer、Model（BPE/Unigram/WordPiece/WordLevel）、PostProcessor 与 Decoder；v1.0.0 将训练（tk-train）、序列化读取（tk-serialize）、旧格式转换（tk-convert）拆分为独立 crate，推理与服务二进制可不链接训练相关代码。内置 bitcannon 位流预分词组件，为 gpt2/ByteLevel、cl100k、o200k、tekken、deepseek、kimi-k2 提供字节级精确语法。
 
 ## 筛选速览
 
@@ -21,25 +21,26 @@ Hugging Face 维护的 tokenization 引擎，以 Rust 为参考实现，提供 P
 ## 能力要点
 
 - Rust 参考实现，提供 Python/Node.js/WebAssembly 绑定
-- 子 crate 拆分：推理、训练、序列化、配置升级各自独立
-- bitcannon 位流预分词，零 Unicode 重依赖，提供 gpt2/cl100k/o200k/deepseek 等字节精确语法
-- 所有内核带可移植标量回退路径，正确性不依赖 SIMD
+- 支持 BPE、Unigram、WordPiece、WordLevel 四种模型
+- 训练与推理拆分为独立 crate（tk-train / tk-encode）
+- SIMD 按架构适配（NEON/AVX-512/SSE/SIMD128），含可移植标量回退路径
 
 ## 适用场景
 
-- 为语言模型推理服务加载和执行 tokenizer.json 配置
-- 为模型预训练或微调训练分词器（tk-train）
-- 在浏览器（WASM）或嵌入式设备上做小体积分词
+- 为 NLP 模型训练或推理准备分词流水线
+- 从 Hub 下载或从本地文件加载 tokenizer.json 配置
+- 在生产服务中只链接推理引擎以减小二进制体积
+- 将分词能力编译到 WASM 或端侧环境
 
 ## 场景标签
 
- · 领域:NLP/模型基础设施
+ · 领域:NLP/LLM 基础库
 
 ## 证据(README 行号)
 
-> L7: The SOTA tokenization library on all languages, all models, all hardwares.
 > L9: Our goal with `tokenizers` is to develop and maintain the industry's standard tokenization engine, making it the def
-> L54: |Rust|✅ reference implementation|
+> L71: The models (BPE, Unigram, WordPiece, WordLevel) and the full pipeline: `Normalizer`,
+> L103:  <code>tk-train</code> — the training half
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `44e1ef76ff08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8ea34853f36b` · [字段定义](../../DATASET.md)*

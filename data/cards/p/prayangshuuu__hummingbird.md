@@ -1,6 +1,6 @@
 # prayangshuuu/hummingbird
 
-⭐ 71 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
+⭐ 72 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
 
 **零依赖 C17 推理运行时：消费级硬件上跑大 MoE 模型**
 

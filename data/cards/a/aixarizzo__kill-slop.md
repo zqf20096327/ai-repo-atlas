@@ -1,6 +1,6 @@
 # aixarizzo/kill-slop
 
-⭐ 21 · MIT · 推送 2026-08-06 · [GitHub](https://github.com/aixarizzo/kill-slop) · [官网](https://aixarizzo.com) · 个人维护
+⭐ 22 · MIT · 推送 2026-08-06 · [GitHub](https://github.com/aixarizzo/kill-slop) · [官网](https://aixarizzo.com) · 个人维护
 
 **两个 Claude Code 技能：按作者本人声音审计并修复 AI 腔文本**
 

@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Expense-Tracker-API
 
-⭐ 63 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Hazrat-Ali9/Expense-Tracker-API) · [官网](https://github.com/Hazrat-Ali9/Expense-Tracker-API) · 个人维护
+⭐ 64 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Hazrat-Ali9/Expense-Tracker-API) · [官网](https://github.com/Hazrat-Ali9/Expense-Tracker-API) · 个人维护
 
 **个人收支记账 REST API 后端（FastAPI + PostgreSQL）**
 

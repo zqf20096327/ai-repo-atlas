@@ -1,6 +1,6 @@
 # Yigtwxx/awesome-rag-production
 
-⭐ 305 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/Yigtwxx/awesome-rag-production) · [官网](https://yigtwxx.github.io/awesome-rag-production/) · 个人维护
+⭐ 305 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/Yigtwxx/awesome-rag-production) · [官网](https://yigtwxx.github.io/awesome-rag-production/) · 个人维护
 
 **生产级 RAG 系统的工具与实践策展清单**
 

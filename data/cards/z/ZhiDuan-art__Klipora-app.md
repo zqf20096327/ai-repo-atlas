@@ -1,6 +1,6 @@
 # ZhiDuan-art/Klipora-app
 
-⭐ 13 · 推送 2026-12-15 · [GitHub](https://github.com/ZhiDuan-art/Klipora-app) · 个人维护 · 中文 README
+⭐ 13 · 推送 2026-12-17 · [GitHub](https://github.com/ZhiDuan-art/Klipora-app) · 个人维护 · 中文 README
 
 **Apple Silicon Mac 上的一体化本地 AI 创作工作站**
 

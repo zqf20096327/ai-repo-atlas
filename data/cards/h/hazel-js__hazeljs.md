@@ -1,6 +1,6 @@
 # hazel-js/hazeljs
 
-⭐ 99 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/hazel-js/hazeljs) · [官网](https://hazeljs.ai) · 组织维护
+⭐ 99 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/hazel-js/hazeljs) · [官网](https://hazeljs.ai) · 组织维护
 
 **TypeScript 后端中运行治理型 Agent 的 Agent OS 框架**
 

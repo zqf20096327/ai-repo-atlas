@@ -1,6 +1,6 @@
 # stk-kriging/stk
 
-⭐ 45 · MATLAB · GPL-3.0 · 推送 2026-01-13 · [GitHub](https://github.com/stk-kriging/stk) · 组织维护
+⭐ 46 · MATLAB · GPL-3.0 · 推送 2026-01-13 · [GitHub](https://github.com/stk-kriging/stk) · 组织维护
 
 **Matlab/Octave 的克里金（高斯过程）回归与实验设计工具箱**
 

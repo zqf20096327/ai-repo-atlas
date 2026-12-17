@@ -1,6 +1,6 @@
 # GAA-UAM/scikit-fda
 
-⭐ 360 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/GAA-UAM/scikit-fda) · [官网](https://fda.readthedocs.io) · 组织维护
+⭐ 361 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/GAA-UAM/scikit-fda) · [官网](https://fda.readthedocs.io) · 组织维护
 
 **函数型数据分析（FDA）Python 库：为依赖连续参数的数据提供统计工具**
 

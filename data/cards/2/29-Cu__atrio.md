@@ -1,6 +1,6 @@
 # 29-Cu/atrio
 
-⭐ 45 · JavaScript · CC-BY-4.0 · 推送 2026-07-11 · [GitHub](https://github.com/29-Cu/atrio) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · CC-BY-4.0 · 推送 2026-07-11 · [GitHub](https://github.com/29-Cu/atrio) · 个人维护 · 中文 README
 
 **自托管 AI 人格会客厅：朋友凭一次性链接与你的 AI 聊天**
 

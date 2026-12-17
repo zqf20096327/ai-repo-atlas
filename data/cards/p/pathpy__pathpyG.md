@@ -1,6 +1,6 @@
 # pathpy/pathpyG
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/pathpy/pathpyG) · [官网](https://www.pathpy.net) · 组织维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/pathpy/pathpyG) · [官网](https://www.pathpy.net) · 组织维护
 
 **面向时序网络数据的 GPU 加速图学习与网络分析库**
 

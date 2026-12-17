@@ -1,6 +1,6 @@
 # beehive-lab/jitllm
 
-⭐ 308 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
+⭐ 309 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
 
 **JVM 上的 LLM 推理与服务引擎，经 TornadoVM 运行于多种 GPU**
 

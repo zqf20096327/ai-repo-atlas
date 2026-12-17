@@ -1,6 +1,6 @@
 # KazmaAI/kazma
 
-⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KazmaAI/kazma) · [官网](https://kazma.ai/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KazmaAI/kazma) · [官网](https://kazma.ai/) · 组织维护
 
 **自托管个人 AI 助手：可记忆、行动前先请求批准**
 

@@ -1,6 +1,6 @@
 # huizhi-ai/AI-Auto-Testcase
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/huizhi-ai/AI-Auto-Testcase) · 组织维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/huizhi-ai/AI-Auto-Testcase) · 组织维护 · 中文 README
 
 **让 AI 按个人习惯从需求生成功能测试用例的规则套件**
 

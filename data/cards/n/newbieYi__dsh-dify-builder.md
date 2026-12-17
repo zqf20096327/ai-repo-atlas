@@ -1,6 +1,6 @@
 # newbieYi/dsh-dify-builder
 
-⭐ 18 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/newbieYi/dsh-dify-builder) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/newbieYi/dsh-dify-builder) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 中对话式构建本地 Dify 工作流的安装器与插件**
 

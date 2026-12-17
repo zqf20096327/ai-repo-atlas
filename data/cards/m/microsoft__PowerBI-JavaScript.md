@@ -1,6 +1,6 @@
 # microsoft/PowerBI-JavaScript
 
-⭐ 1,142 · TypeScript · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/microsoft/PowerBI-JavaScript) · 组织维护
+⭐ 1,141 · TypeScript · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/microsoft/PowerBI-JavaScript) · 组织维护
 
 **将 Power BI 报表嵌入 Web 应用的 JavaScript/TypeScript 客户端库**
 

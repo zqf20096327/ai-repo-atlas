@@ -1,6 +1,6 @@
 # shiguanggougouo/Time-CharStudio
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/shiguanggougouo/Time-CharStudio) · [官网](https://registry.comfy.org/nodes/time-charstudio) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/shiguanggougouo/Time-CharStudio) · [官网](https://registry.comfy.org/nodes/time-charstudio) · 个人维护 · 中文 README
 
 **面向 ComfyUI 用户的角色参考素材工作台自定义节点**
 

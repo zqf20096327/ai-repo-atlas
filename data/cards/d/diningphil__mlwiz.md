@@ -1,6 +1,6 @@
 # diningphil/mlwiz
 
-⭐ 16 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/diningphil/mlwiz) · 个人维护
+⭐ 16 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/diningphil/mlwiz) · 个人维护
 
 **ML 研究实验框架：用 YAML 配置复现模型选择与风险评估**
 

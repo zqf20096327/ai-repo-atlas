@@ -1,6 +1,6 @@
 # masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide
 
-⭐ 43 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 66 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **嵌入式开发者用 CoreGold 虚拟卡管理海外 SaaS 与元件采购的指南**
 

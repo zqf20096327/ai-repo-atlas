@@ -1,6 +1,6 @@
 # musichen/awesome-artificial-intelligence
 
-⭐ 17 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/musichen/awesome-artificial-intelligence) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/musichen/awesome-artificial-intelligence) · 个人维护
 
 **面向开发者的生成式 AI 与 agent 学习资源精选清单**
 

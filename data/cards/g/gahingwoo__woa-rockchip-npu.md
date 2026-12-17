@@ -1,6 +1,6 @@
 # gahingwoo/woa-rockchip-npu
 
-⭐ 4 · C · GPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/gahingwoo/woa-rockchip-npu) · 个人维护
+⭐ 5 · C · GPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gahingwoo/woa-rockchip-npu) · 个人维护
 
 **让 Rockchip NPU 在 Windows on Arm 上运行模型的驱动与运行时**
 

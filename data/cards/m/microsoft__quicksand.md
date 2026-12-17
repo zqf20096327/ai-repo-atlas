@@ -1,6 +1,6 @@
 # microsoft/quicksand
 
-⭐ 454 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
+⭐ 455 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
 
 **面向 AI agent 的单依赖沙箱库：以 VM 方式运行容器镜像**
 

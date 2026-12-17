@@ -1,6 +1,6 @@
 # xiangwen-ctrl/awsquick2api
 
-⭐ 10 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/xiangwen-ctrl/awsquick2api) · 个人维护 · 中文 README
+⭐ 10 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xiangwen-ctrl/awsquick2api) · 个人维护 · 中文 README
 
 **给开发者提供把 Amazon Quick 转为 OpenAI/Anthropic 兼容 API 的自托管网关**
 

@@ -1,6 +1,6 @@
 # incubrain/foundry
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/incubrain/foundry) · [官网](https://foundry.incubrain.org) · 组织维护
+⭐ 79 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/incubrain/foundry) · [官网](https://foundry.incubrain.org) · 组织维护
 
 **面向 AI 原生业务的营销站点 Nuxt 4 模板层**
 

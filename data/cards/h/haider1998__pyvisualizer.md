@@ -1,6 +1,6 @@
 # haider1998/pyvisualizer
 
-⭐ 14 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/haider1998/pyvisualizer) · [官网](https://haider1998.github.io/pyvisualizer/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/haider1998/pyvisualizer) · [官网](https://haider1998.github.io/pyvisualizer/) · 个人维护
 
 **Python 项目调用图的静态分析与可视化工具（AST 确定性）**
 

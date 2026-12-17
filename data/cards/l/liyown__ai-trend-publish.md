@@ -1,6 +1,6 @@
 # liyown/ai-trend-publish
 
-⭐ 3,286 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/liyown/ai-trend-publish) · [官网](https://liyown.github.io/ai-trend-publish/) · 个人维护 · 中文 README
+⭐ 3,289 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/liyown/ai-trend-publish) · [官网](https://liyown.github.io/ai-trend-publish/) · 个人维护 · 中文 README
 
 **给自媒体/运营者的自托管 AI 内容生产与 34 平台分发工作台**
 

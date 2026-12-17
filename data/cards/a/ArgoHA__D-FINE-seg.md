@@ -1,6 +1,6 @@
 # ArgoHA/D-FINE-seg
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ArgoHA/D-FINE-seg) · [官网](https://dfine-seg.argoai.space) · 组织维护
+⭐ 248 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ArgoHA/D-FINE-seg) · [官网](https://dfine-seg.argoai.space) · 组织维护
 
 **给视觉开发者的实时检测/分割/关键点一体化框架**
 

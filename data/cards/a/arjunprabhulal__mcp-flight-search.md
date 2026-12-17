@@ -1,6 +1,6 @@
 # arjunprabhulal/mcp-flight-search
 
-⭐ 44 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/arjunprabhulal/mcp-flight-search) · [官网](https://pypi.org/project/mcp-flight-search/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/arjunprabhulal/mcp-flight-search) · [官网](https://pypi.org/project/mcp-flight-search/) · 个人维护
 
 **供 Claude/Cursor 等 MCP 客户端调用的实时机票搜索服务器**
 

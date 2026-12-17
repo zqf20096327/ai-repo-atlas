@@ -1,6 +1,6 @@
 # RockSolt/ruby_llm-test
 
-⭐ 17 · Ruby · MIT · 推送 2026-09-29 · [GitHub](https://github.com/RockSolt/ruby_llm-test) · 个人维护
+⭐ 17 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RockSolt/ruby_llm-test) · 个人维护
 
 **给 Ruby 开发者的 RubyLLM 调用测试打桩 gem**
 

@@ -1,6 +1,6 @@
 # mindspore-ai/dvm
 
-⭐ 209 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/mindspore-ai/dvm) · 组织维护 · 中文 README
+⭐ 209 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mindspore-ai/dvm) · 组织维护 · 中文 README
 
 **面向深度学习框架的微秒级实时算子编译执行引擎**
 

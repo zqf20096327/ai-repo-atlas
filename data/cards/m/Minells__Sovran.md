@@ -1,6 +1,6 @@
 # Minells/Sovran
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Minells/Sovran) · [官网](https://minells.github.io/Sovran-Website) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Minells/Sovran) · [官网](https://minells.github.io/Sovran-Website) · 个人维护
 
 **连接自建模型服务器的 VS Code 开源编程 Agent**
 

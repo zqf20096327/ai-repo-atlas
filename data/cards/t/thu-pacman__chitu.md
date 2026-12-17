@@ -1,6 +1,6 @@
 # thu-pacman/chitu
 
-⭐ 3,025 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/thu-pacman/chitu) · [官网](https://chitu.ai/) · 组织维护 · 中文 README
+⭐ 3,028 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/thu-pacman/chitu) · [官网](https://chitu.ai/) · 组织维护 · 中文 README
 
 **面向生产部署的开源大模型推理引擎「赤兔」**
 

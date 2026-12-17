@@ -1,6 +1,6 @@
 # vico6885/TrueRise
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vico6885/TrueRise) · 个人维护 · 中文 README
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vico6885/TrueRise) · 个人维护 · 中文 README
 
 **为 Agent 评估声明提供可离线复算证书的诚信审计层**
 

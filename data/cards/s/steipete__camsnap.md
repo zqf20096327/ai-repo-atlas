@@ -1,6 +1,6 @@
 # steipete/camsnap
 
-⭐ 153 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/steipete/camsnap) · [官网](https://camsnap.ai) · 个人维护
+⭐ 154 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/steipete/camsnap) · [官网](https://camsnap.ai) · 个人维护
 
 **从 RTSP/ONVIF 摄像头抓取快照与短片的 CLI 工具**
 

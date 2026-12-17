@@ -1,6 +1,6 @@
 # zzir/agents-go
 
-⭐ 13 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zzir/agents-go) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zzir/agents-go) · 个人维护
 
 **本地单二进制的多 agent 开发工作台：查看、重放、分叉 agent 会话**
 

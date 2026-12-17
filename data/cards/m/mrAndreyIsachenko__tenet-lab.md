@@ -1,6 +1,6 @@
 # mrAndreyIsachenko/tenet-lab
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mrAndreyIsachenko/tenet-lab) · [官网](https://tenet-lab.org) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mrAndreyIsachenko/tenet-lab) · [官网](https://tenet-lab.org) · 个人维护
 
 **面向 LLM 研究者的免训练子空间权重手术与量化工具链**
 

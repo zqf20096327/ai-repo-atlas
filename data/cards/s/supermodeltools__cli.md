@@ -1,6 +1,6 @@
 # supermodeltools/cli
 
-⭐ 93 · Go · MIT · 推送 2026-07-20 · [GitHub](https://github.com/supermodeltools/cli) · [官网](https://supermodeltools.com/trial) · 组织维护
+⭐ 94 · Go · MIT · 推送 2026-07-20 · [GitHub](https://github.com/supermodeltools/cli) · [官网](https://supermodeltools.com/trial) · 组织维护
 
 **为 AI 编程 agent 生成代码图谱文件以降低 token 成本的 CLI**
 

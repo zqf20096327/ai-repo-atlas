@@ -1,6 +1,6 @@
 # SAP/STARS
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SAP/STARS) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SAP/STARS) · 组织维护
 
 **对 LLM 执行漏洞测试的 AI agent（SAP AI Core/HF/本地部署）**
 

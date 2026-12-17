@@ -1,6 +1,6 @@
 # alloevil/AgentXRay
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/alloevil/AgentXRay) · [官网](https://alloevil.github.io/AgentXRay/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/alloevil/AgentXRay) · [官网](https://alloevil.github.io/AgentXRay/) · 个人维护 · 中文 README
 
 **本地查看 AI Agent 会话日志、追溯执行证据的 Web 面板**
 

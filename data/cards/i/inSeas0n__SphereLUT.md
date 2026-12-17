@@ -1,6 +1,6 @@
 # inSeas0n/SphereLUT
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/inSeas0n/SphereLUT) · [官网](https://jordanendres.com/spherelut) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/inSeas0n/SphereLUT) · [官网](https://jordanendres.com/spherelut) · 个人维护
 
 **面向 LLM 推理的免反量化 K(4) 查表 C++20 运行时**
 

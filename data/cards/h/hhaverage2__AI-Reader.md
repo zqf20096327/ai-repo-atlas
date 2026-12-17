@@ -1,6 +1,6 @@
 # hhaverage2/AI-Reader
 
-⭐ 5 · 推送 2026-11-09 · [GitHub](https://github.com/hhaverage2/AI-Reader) · [官网](https://github.com/hhaverage2/AI-Reader/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向外语学习者的安卓 AI 双语对照电子书阅读器**
 

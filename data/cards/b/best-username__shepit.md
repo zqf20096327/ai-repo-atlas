@@ -1,6 +1,6 @@
 # best-username/shepit
 
-⭐ 4 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/best-username/shepit) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/best-username/shepit) · 个人维护
 
 **macOS 本地会议录音转写工具：录音不上云、无会议机器人**
 

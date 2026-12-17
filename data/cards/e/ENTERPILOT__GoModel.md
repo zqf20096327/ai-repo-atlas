@@ -1,6 +1,6 @@
 # ENTERPILOT/GoModel
 
-⭐ 1,472 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
+⭐ 1,474 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
 **Go 编写的 AI 网关：统一多家 LLM 接入并跟踪成本**
 

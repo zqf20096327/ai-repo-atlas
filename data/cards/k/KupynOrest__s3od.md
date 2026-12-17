@@ -1,6 +1,6 @@
 # KupynOrest/s3od
 
-⭐ 56 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/KupynOrest/s3od) · [官网](https://s3odproject.github.io/) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/KupynOrest/s3od) · [官网](https://s3odproject.github.io/) · 个人维护
 
 **合成数据训练的显著目标检测/抠图模型，含 14 万张合成数据集**
 

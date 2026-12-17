@@ -1,6 +1,6 @@
 # arrow1031-dev/dsh-qq-bot
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/arrow1031-dev/dsh-qq-bot) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/arrow1031-dev/dsh-qq-bot) · 个人维护 · 中文 README
 
 **把 QQ 消息接入 DSH Agent 的插件，每会话独立**
 

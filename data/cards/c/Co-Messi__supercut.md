@@ -1,6 +1,6 @@
 # Co-Messi/supercut
 
-⭐ 27 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/Co-Messi/supercut) · [官网](https://supercut-five.vercel.app) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/Co-Messi/supercut) · [官网](https://supercut-five.vercel.app) · 组织维护
 
 **AI 导演自动拍摄真实 Web 应用并生成产品发布视频的 CLI**
 

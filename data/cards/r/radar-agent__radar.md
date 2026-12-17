@@ -1,6 +1,6 @@
 # radar-agent/radar
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/radar-agent/radar) · [官网](https://radar-agent.dev) · 组织维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/radar-agent/radar) · [官网](https://radar-agent.dev) · 组织维护
 
 **编排多个编码 AI agent 接管开发任务的本地工作台**
 

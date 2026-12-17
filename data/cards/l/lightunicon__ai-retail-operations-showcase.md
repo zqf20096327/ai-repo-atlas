@@ -1,6 +1,6 @@
 # lightunicon/ai-retail-operations-showcase
 
-⭐ 11 · 推送 2026-11-11 · [GitHub](https://github.com/lightunicon/ai-retail-operations-showcase) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向餐饮零售物流的 AI 运营平台工程案例文档**
 

@@ -1,6 +1,6 @@
 # MT24Learning/knowledge-sprint-series
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/MT24Learning/knowledge-sprint-series) · [官网](https://mt24learning.github.io/knowledge-sprint-series/) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/MT24Learning/knowledge-sprint-series) · [官网](https://mt24learning.github.io/knowledge-sprint-series/) · 个人维护
 
 **面向学习者的 90 个可视化知识短跑学习路径，逐阶段 DOI 存档**
 

@@ -1,6 +1,6 @@
 # qdrant/bfb
 
-⭐ 23 · Rust · 推送 2026-12-14 · [GitHub](https://github.com/qdrant/bfb) · 组织维护
+⭐ 23 · Rust · 推送 2026-12-17 · [GitHub](https://github.com/qdrant/bfb) · 组织维护
 
 **面向 Qdrant 的高负载基准测试工具**
 

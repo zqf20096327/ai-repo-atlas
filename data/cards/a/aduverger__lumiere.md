@@ -1,6 +1,6 @@
 # aduverger/lumiere
 
-⭐ 7 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
 
 **面向 coding agent 的终端并排 diff 审查器：在 diff 内与 agent 双向讨论**
 

@@ -1,6 +1,6 @@
 # Agent-FM/agentfm-core
 
-⭐ 140 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Agent-FM/agentfm-core) · [官网](https://agentfm.net) · 组织维护
+⭐ 140 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Agent-FM/agentfm-core) · [官网](https://agentfm.net) · 组织维护
 
 **把自有闲置机器组成私有 P2P mesh 跑 AI agent 的运行时**
 

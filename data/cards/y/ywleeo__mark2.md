@@ -1,6 +1,6 @@
 # ywleeo/mark2
 
-⭐ 78 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ywleeo/mark2) · [官网](https://mark2app.com) · 个人维护 · 中文 README
+⭐ 77 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ywleeo/mark2) · [官网](https://mark2app.com) · 个人维护 · 中文 README
 
 **30 MB 的 Mac Markdown 编辑器，AI 续写融入写作流**
 

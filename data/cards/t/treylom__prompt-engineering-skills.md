@@ -1,6 +1,6 @@
 # treylom/prompt-engineering-skills
 
-⭐ 195 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/treylom/prompt-engineering-skills) · 个人维护
+⭐ 195 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/treylom/prompt-engineering-skills) · 个人维护
 
 **面向 Claude Code/ChatGPT/Gemini 用户的提示词工程技能资料集**
 

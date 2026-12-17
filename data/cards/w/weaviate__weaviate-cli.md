@@ -1,6 +1,6 @@
 # weaviate/weaviate-cli
 
-⭐ 32 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/weaviate/weaviate-cli) · 组织维护
+⭐ 32 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/weaviate/weaviate-cli) · 组织维护
 
 **Weaviate 向量数据库的命令行管理工具**
 

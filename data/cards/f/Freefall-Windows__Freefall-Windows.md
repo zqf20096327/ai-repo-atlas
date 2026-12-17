@@ -1,6 +1,6 @@
 # Freefall-Windows/Freefall-Windows
 
-⭐ 3 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Freefall-Windows/Freefall-Windows) · [官网](https://github.com/Freefall-Windows/Freefall-Windows/releases/download/v0.2.0/freefall-win-v0.2.0.zip) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 桌面语音+屏幕流 computer-use agent 的 Rust 移植版**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/MovieRoll
 
-⭐ 804 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://tencent-hunyuan.github.io/MovieRoll/) · 组织维护 · 中文 README
+⭐ 837 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://tencent-hunyuan.github.io/MovieRoll/) · 组织维护 · 中文 README
 
 **长时序视频生成框架：单/多事件控制的文生视频与图生视频**
 

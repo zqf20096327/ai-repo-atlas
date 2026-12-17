@@ -1,6 +1,6 @@
 # lightunicon/optibuild-showcase
 
-⭐ 8 · 推送 2026-11-11 · [GitHub](https://github.com/lightunicon/optibuild-showcase) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 工地管理平台 OptiBuild 的工程案例研究文档**
 

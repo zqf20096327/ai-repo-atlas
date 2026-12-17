@@ -1,6 +1,6 @@
 # opensearch-project/observability-stack
 
-⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/opensearch-project/observability-stack) · [官网](https://observability.opensearch.org/) · 组织维护
+⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/opensearch-project/observability-stack) · [官网](https://observability.opensearch.org/) · 组织维护
 
 **为微服务与 AI agents 提供预配置可观测性栈**
 

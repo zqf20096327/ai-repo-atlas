@@ -1,6 +1,6 @@
 # krukah/robopoker
 
-⭐ 239 · Rust · MIT · 推送 2026-10-28 · [GitHub](https://github.com/krukah/robopoker) · [官网](https://robopoker.io) · 个人维护
+⭐ 240 · Rust · MIT · 推送 2026-10-28 · [GitHub](https://github.com/krukah/robopoker) · [官网](https://robopoker.io) · 个人维护
 
 **Rust 编写的超人类规模扑克 AI 求解库**
 

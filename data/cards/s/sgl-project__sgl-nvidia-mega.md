@@ -1,6 +1,6 @@
 # sgl-project/sgl-nvidia-mega
 
-⭐ 99 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sgl-project/sgl-nvidia-mega) · 组织维护
+⭐ 99 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/sgl-project/sgl-nvidia-mega) · 组织维护
 
 **为 SGLang 提供的 NVIDIA megakernel 插件，加速小批量解码与验证**
 

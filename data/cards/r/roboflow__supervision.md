@@ -1,10 +1,10 @@
 # roboflow/supervision
 
-⭐ 52,057 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/roboflow/supervision) · [官网](https://supervision.roboflow.com) · 组织维护
+⭐ 52,075 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/roboflow/supervision) · [官网](https://supervision.roboflow.com) · 组织维护
 
-**给 CV 开发者提供检测后处理的 Python 工具集**
+**计算机视觉应用的模型后处理工具库：检测、标注、计数、评测**
 
-Supervision 是一个开源 Python 工具包，用于在已有视觉模型之上构建应用：各框架的预测结果统一转换为 sv.Detections 对象，提供图像/视频标注器（20 余种）、区域与越线计数、小目标切片、YOLO/COCO/Pascal VOC 数据集转换以及 mAP/混淆矩阵等评估指标。核心包不依赖深度学习框架，仅需 NumPy、SciPy、Pillow、Matplotlib、PyAV 等依赖，Python>=3.10，MIT 许可。模型本体由外部框架提供，工具包自身不做推理。
+围绕已有视觉模型构建应用的 Python 工具包：各框架（RF-DETR、Ultralytics、Transformers、SAM 等）的预测输出统一转换为 sv.Detections 对象，在此之上提供图像/视频标注器（20 余种）、区域与越线计数、小目标切片、数据集格式转换（YOLO/COCO/Pascal VOC）以及 mAP、混淆矩阵等评测指标。核心包不依赖深度学习框架，仅需 NumPy、SciPy、Pillow 等轻量依赖，Python>=3.10，MIT 许可，由 Roboflow 维护。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@ Supervision 是一个开源 Python 工具包，用于在已有视觉模型之上
 
 ## 能力要点
 
-- 多框架预测结果统一转换为 sv.Detections 对象
-- 20 余个可组合的图像/视频标注器
-- LineZone/PolygonZone 计数、跟踪与驻留时间工具
-- mAP、precision、recall、F1、混淆矩阵等模型评估指标
+- 多框架预测输出统一转换为 sv.Detections 对象
+- 20 余种可组合标注器（框、掩码、轨迹、热图、模糊等）
+- LineZone/PolygonZone 计数、驻留时间与 InferenceSlicer 小目标切片
+- YOLO/COCO/Pascal VOC 数据集加载、合并与互转及 mAP/混淆矩阵评测
 
 ## 适用场景
 
-- 把不同检测框架的输出统一接入同一套后处理流程
-- 在视频里做越线计数、区域驻留和热力图可视化
-- 在 YOLO、COCO、Pascal VOC 数据集格式之间转换
-- 对检测模型跑 mAP 与混淆矩阵评估
+- 把不同检测模型接入同一套标注、计数与过滤流水线
+- 对高分辨率图像做小目标切片检测
+- 在 YOLO、COCO、Pascal VOC 格式间转换数据集
+- 评测和对比检测模型的 mAP、召回与混淆矩阵
 
 ## 场景标签
 
-`图像视频处理` `目标检测` · 领域:感知与多模态
+`目标检测` `图像视频处理` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L18: **Supervision is the open-source Python toolkit for building computer vision applications around your model.** Brin
+> L24: - **Works with your model.** Keep the detector you already use: RF-DETR, Ultralytics, Transformers, SAM, Roboflow I
 > L57: Supervision is model agnostic. Connectors turn the output of Roboflow Inference, Ultralytics, Transformers, SAM, De
 
 ## 星数曲线
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9269921c2fbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b0d1a8de0a7d` · [字段定义](../../DATASET.md)*

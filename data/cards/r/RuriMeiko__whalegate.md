@@ -1,6 +1,6 @@
 # RuriMeiko/whalegate
 
-⭐ 31 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/RuriMeiko/whalegate) · 个人维护 · 中文 README
+⭐ 32 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/RuriMeiko/whalegate) · 个人维护 · 中文 README
 
 **把 DeepSeek 网页会话转为 OpenAI 兼容 API 的自托管网关**
 

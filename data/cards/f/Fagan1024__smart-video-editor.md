@@ -1,6 +1,6 @@
 # Fagan1024/smart-video-editor
 
-⭐ 14 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/Fagan1024/smart-video-editor) · [官网](https://github.com/Fagan1024/smart-video-editor#readme) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/Fagan1024/smart-video-editor) · [官网](https://github.com/Fagan1024/smart-video-editor#readme) · 个人维护 · 中文 README
 
 **给 Agent 用户的视频自动剪辑 Skill：先逐帧看懂素材再剪**
 

@@ -1,6 +1,6 @@
 # joewang0430/chase-the-othello
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/joewang0430/chase-the-othello) · [官网](https://chase.wangjue.me) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/joewang0430/chase-the-othello) · [官网](https://chase.wangjue.me) · 个人维护
 
 **监督学习训练的黑白棋 AI：残差策略价值网络 + PUCT 搜索**
 

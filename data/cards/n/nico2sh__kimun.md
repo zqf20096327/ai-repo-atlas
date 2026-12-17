@@ -1,6 +1,6 @@
 # nico2sh/kimun
 
-⭐ 71 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nico2sh/kimun) · [官网](https://nico2sh.github.io/kimun/) · 个人维护
+⭐ 73 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nico2sh/kimun) · [官网](https://nico2sh.github.io/kimun/) · 个人维护
 
 **本地 Markdown 笔记应用：桌面+终端双端，带可选 AI 问答**
 

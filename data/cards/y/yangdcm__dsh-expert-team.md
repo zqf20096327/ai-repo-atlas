@@ -1,6 +1,6 @@
 # yangdcm/dsh-expert-team
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yangdcm/dsh-expert-team) · [官网](https://dsh-plugin.org/zh/plugins/yangdcm/dsh-expert-team) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yangdcm/dsh-expert-team) · [官网](https://dsh-plugin.org/zh/plugins/yangdcm/dsh-expert-team) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 12 角色多智能体编排插件，一句话组队交付代码**
 

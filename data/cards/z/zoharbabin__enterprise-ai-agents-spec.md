@@ -1,6 +1,6 @@
 # zoharbabin/enterprise-ai-agents-spec
 
-⭐ 56 · Shell · MIT · 推送 2026-07-03 · [GitHub](https://github.com/zoharbabin/enterprise-ai-agents-spec) · [官网](https://zoharbabin.github.io/enterprise-ai-agents-spec/) · 个人维护
+⭐ 55 · Shell · MIT · 推送 2026-07-03 · [GitHub](https://github.com/zoharbabin/enterprise-ai-agents-spec) · [官网](https://zoharbabin.github.io/enterprise-ai-agents-spec/) · 个人维护
 
 **企业级 AI Agent 群产品开发规范与蓝图（3, 16字以内）**
 

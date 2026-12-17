@@ -1,6 +1,6 @@
 # Davidlequnchen/VLM-CADFeatureRecognition
 
-⭐ 85 · Jupyter Notebook · MIT · 推送 2026-01-31 · [GitHub](https://github.com/Davidlequnchen/VLM-CADFeatureRecognition) · 组织维护
+⭐ 86 · Jupyter Notebook · MIT · 推送 2026-01-31 · [GitHub](https://github.com/Davidlequnchen/VLM-CADFeatureRecognition) · 组织维护
 
 **用视觉语言模型自动识别 CAD 制造特征的代码与数据集**
 

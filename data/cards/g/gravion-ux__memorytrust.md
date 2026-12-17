@@ -1,6 +1,6 @@
 # gravion-ux/memorytrust
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gravion-ux/memorytrust) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **审计 AI agent 记忆库中不可信内容的命令行工具**
 
@@ -11,7 +11,7 @@ MemoryTrust 读取 agent 的记忆存储文件，按规则目录检查其中无�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SilosLabs/silo-cli
 
-⭐ 35 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/SilosLabs/silo-cli) · [官网](https://siloslabs.com/) · 组织维护
+⭐ 36 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/SilosLabs/silo-cli) · [官网](https://siloslabs.com/) · 组织维护
 
 **在本地加固 Docker 沙箱中运行不可信 AI agent 的自托管 CLI**
 

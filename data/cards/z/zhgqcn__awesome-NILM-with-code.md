@@ -1,6 +1,6 @@
 # zhgqcn/awesome-NILM-with-code
 
-⭐ 151 · CC-BY-4.0 · 推送 2026-09-15 · [GitHub](https://github.com/zhgqcn/awesome-NILM-with-code) · 个人维护
+⭐ 149 · CC-BY-4.0 · 推送 2026-09-15 · [GitHub](https://github.com/zhgqcn/awesome-NILM-with-code) · 个人维护
 
 **NILM 论文与代码策展清单：能源分解研究一站式索引**
 

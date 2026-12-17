@@ -1,6 +1,6 @@
 # SynaLinks/synalinks-skills
 
-⭐ 910 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/SynaLinks/synalinks-skills) · [官网](https://synalinks.github.io/synalinks/) · 组织维护
+⭐ 909 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/SynaLinks/synalinks-skills) · [官网](https://synalinks.github.io/synalinks/) · 组织维护
 
 **教编码 Agent 正确使用 Synalinks 框架的 SKILL.md 技能包**
 

@@ -1,6 +1,6 @@
 # eddmann/Marginalia
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-03-25 · [GitHub](https://github.com/eddmann/Marginalia) · 个人维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-03-25 · [GitHub](https://github.com/eddmann/Marginalia) · 个人维护
 
 **给读书人的桌面电子书阅读器：划选即可与 AI 对话**
 

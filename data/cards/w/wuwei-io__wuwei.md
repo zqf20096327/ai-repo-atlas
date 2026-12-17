@@ -1,6 +1,6 @@
 # wuwei-io/wuwei
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wuwei-io/wuwei) · [官网](https://wuweiai.io) · 组织维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wuwei-io/wuwei) · [官网](https://wuweiai.io) · 组织维护 · 中文 README
 
 **本地优先的开源 AI 编码 agent 桌面客户端，替代 Claude Code/Cursor**
 

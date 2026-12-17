@@ -1,6 +1,6 @@
 # wupd1122/llama2.c-260k-rtl-fpga
 
-⭐ 26 · Verilog · 推送 2026-05-30 · [GitHub](https://github.com/wupd1122/llama2.c-260k-rtl-fpga) · 个人维护
+⭐ 27 · Verilog · 推送 2026-05-30 · [GitHub](https://github.com/wupd1122/llama2.c-260k-rtl-fpga) · 个人维护
 
 **在 FPGA 上用 Verilog RTL 实现 llama2.c stories260K 前向推理**
 

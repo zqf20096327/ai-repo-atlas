@@ -1,6 +1,6 @@
 # VPSDance/ai-proxy-rules
 
-⭐ 854 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
+⭐ 864 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
 
 **面向代理客户端的 AI 服务分流规则集，每日自动更新**
 

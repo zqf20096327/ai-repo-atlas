@@ -1,6 +1,6 @@
 # tenuo-ai/tenuo
 
-⭐ 115 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tenuo-ai/tenuo) · [官网](https://tenuo.ai) · 组织维护
+⭐ 115 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tenuo-ai/tenuo) · [官网](https://tenuo.ai) · 组织维护
 
 **AI agent 任务级授权库：用签名 warrant 限制工具调用权限**
 

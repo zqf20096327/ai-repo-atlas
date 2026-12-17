@@ -1,6 +1,6 @@
 # JinghaoZhao/podlocal
 
-⭐ 5 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/JinghaoZhao/podlocal) · [官网](https://podlocal.madvincent.app) · 个人维护 · 中文 README
+⭐ 5 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JinghaoZhao/podlocal) · [官网](https://podlocal.madvincent.app) · 个人维护 · 中文 README
 
 **本地优先的 AI 播客客户端与知识库，转写+双语笔记+RAG 问答**
 

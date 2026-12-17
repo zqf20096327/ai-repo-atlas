@@ -1,6 +1,6 @@
 # patbaumgartner/talk-intelligent-applications-with-spring-ai
 
-⭐ 18 · 推送 2026-11-08 · [GitHub](https://github.com/patbaumgartner/talk-intelligent-applications-with-spring-ai) · [官网](https://github.com/patbaumgartner/talk-intelligent-applications-with-spring-ai/blob/main/intelligent-applications-with-spring-ai.pdf) · 个人维护
+⭐ 18 · 推送 2026-12-16 · [GitHub](https://github.com/patbaumgartner/talk-intelligent-applications-with-spring-ai) · [官网](https://github.com/patbaumgartner/talk-intelligent-applications-with-spring-ai/blob/main/intelligent-applications-with-spring-ai.pdf) · 个人维护
 
 **关于用 Spring AI 构建 LLM 应用的大会演讲资料库**
 

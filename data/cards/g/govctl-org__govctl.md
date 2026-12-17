@@ -1,6 +1,6 @@
 # govctl-org/govctl
 
-⭐ 282 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/govctl-org/govctl) · [官网](https://govctl-org.github.io/govctl/) · 组织维护
+⭐ 283 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/govctl-org/govctl) · [官网](https://govctl-org.github.io/govctl/) · 组织维护
 
 **面向 AI 编码的治理即代码 CLI：把提示与补丁转为 RFC/ADR/工作项**
 

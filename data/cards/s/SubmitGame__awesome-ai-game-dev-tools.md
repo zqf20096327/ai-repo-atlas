@@ -1,6 +1,6 @@
 # SubmitGame/awesome-ai-game-dev-tools
 
-⭐ 104 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
+⭐ 104 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
 **游戏开发与逆向混编 AI 工具清单（142 个活跃条目）**
 

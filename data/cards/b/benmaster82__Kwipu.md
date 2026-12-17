@@ -1,6 +1,6 @@
 # benmaster82/Kwipu
 
-⭐ 616 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护
+⭐ 616 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护
 
 **面向 Obsidian 笔记的本地 Graph RAG 问答工具**
 

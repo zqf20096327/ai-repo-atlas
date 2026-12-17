@@ -1,6 +1,6 @@
 # yakkomajuri/lynx
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yakkomajuri/lynx) · [官网](https://lynx.railcode.dev) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yakkomajuri/lynx) · [官网](https://lynx.railcode.dev) · 个人维护
 
 **完全本地运行、可自定义 UI 的开源 AI 工作区**
 

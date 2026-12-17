@@ -1,6 +1,6 @@
 # DojoCodingLabs/hermit
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/DojoCodingLabs/hermit) · [官网](https://joinhermit.com) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/DojoCodingLabs/hermit) · [官网](https://joinhermit.com) · 组织维护
 
 **运行在 Android 手机本地的开源 AI agent，隐私不上传**
 

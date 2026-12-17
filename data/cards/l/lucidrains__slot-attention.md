@@ -1,6 +1,6 @@
 # lucidrains/slot-attention
 
-⭐ 503 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/lucidrains/slot-attention) · 个人维护
+⭐ 501 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/lucidrains/slot-attention) · 个人维护
 
 **PyTorch 实现的 Slot Attention 注意力/聚类模块，供研究者使用**
 

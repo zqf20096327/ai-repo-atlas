@@ -1,10 +1,10 @@
 # mem0ai/mem0
 
-⭐ 70,563 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/mem0ai/mem0) · [官网](https://mem0.ai) · 组织维护
+⭐ 70,640 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/mem0ai/mem0) · [官网](https://mem0.ai) · 组织维护
 
-**为 AI Agent 与应用提供可持久化记忆层的基础设施**
+**给 AI 助手和 Agent 提供持久记忆层的基础设施**
 
-Mem0 为 AI 助手和 Agent 提供记忆层：保存用户偏好、会话与 Agent 状态，跨会话持续学习。新算法采用单次 ADD-only 抽取、实体链接、多信号检索（语义+BM25+实体）与时间感知排序，附开源评测框架。提供三种部署形态：Python/JS 库（测试原型）、Docker 自托管服务器（含认证与 API key）、云平台。需配置 LLM（默认 OpenAI gpt-5-mini）与嵌入模型方可运行，另提供 CLI 与面向编码助手的 Agent Skills。
+为 AI 助手与 Agent 提供记忆层：存储用户偏好、会话与 Agent 状态，随交互持续学习并用于个性化回答。提供三种形态——pip/npm 库（测试与原型）、docker compose 自托管服务（带 Dashboard、鉴权与 API key）、托管云平台。记忆提取采用单遍 ADD-only 的 LLM 调用，检索融合语义、BM25 关键词与实体匹配并含时间感知排序；需外部 LLM 与嵌入模型才能运行，另提供 CLI 与面向编码助手的技能包。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@ Mem0 为 AI 助手和 Agent 提供记忆层：保存用户偏好、会话与 Age
 
 ## 能力要点
 
-- 多级记忆：保留 User、Session、Agent 状态
-- 多信号检索：语义、BM25 关键词与实体匹配并行打分融合
-- 三种形态：pip/npm 库、docker compose 自托管、云平台
-- Agent Skills 通过 npx skills add 安装到编码助手
+- 多层级记忆：User/Session/Agent 状态与自适应个性化
+- 混合检索：语义 + BM25 关键词 + 实体匹配并行融合，含时间感知排序
+- 三种部署形态：pip/npm 库、docker compose 自托管、托管云平台
+- 提供 CLI 与可装入 Claude Code/Cursor 等编码助手的 Agent Skills
 
 ## 适用场景
 
-- 给客服机器人接入历史工单与用户偏好的记忆
-- 让 AI 助手跨会话记住用户偏好与上下文
-- 用 Langgraph 或 CrewAI 构建带长期记忆的 Agent
+- 客服机器人记住历史工单与用户偏好
+- 为 AI 助手提供跨会话的持续上下文
+- 医疗场景记录患者偏好与历史做个性化服务
+- 团队在自己的基础设施上自托管记忆服务
 
 ## 场景标签
 
@@ -44,8 +45,8 @@ Mem0 为 AI 助手和 Agent 提供记忆层：保存用户偏好、会话与 Age
 ## 证据(README 行号)
 
 > L64: Mem0 ("mem-zero") enhances AI assistants and agents with an intelligent memory layer, enabling personalized AI inte
+> L93: ||Library|Self-Hosted Server|Cloud Platform|
 > L96: |**Setup**|`pip install mem0ai`|`docker compose up`|Sign up at app.mem0.ai|
-> L180: Mem0 requires an LLM to function, with `gpt-5-mini` from OpenAI as the default. However, it supports a variety of 
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4c01ef251b3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e67b8bf0ff36` · [字段定义](../../DATASET.md)*

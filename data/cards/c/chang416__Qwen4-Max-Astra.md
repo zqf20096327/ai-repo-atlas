@@ -1,6 +1,6 @@
 # chang416/Qwen4-Max-Astra
 
-⭐ 92 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/chang416/Qwen4-Max-Astra) · 个人维护 · 中文 README
+⭐ 143 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/chang416/Qwen4-Max-Astra) · 个人维护 · 中文 README
 
 **繁體中文无审查 Qwen4-35B-A3B 权重与工具链：8 GB 显卡本地运行**
 

@@ -1,6 +1,6 @@
 # asyncdargen/claude-proxy
 
-⭐ 14 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/asyncdargen/claude-proxy) · 个人维护
+⭐ 14 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asyncdargen/claude-proxy) · 个人维护
 
 **自托管多账号轮换代理：管理自己的 Anthropic 账号池**
 

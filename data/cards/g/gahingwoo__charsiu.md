@@ -1,6 +1,6 @@
 # gahingwoo/charsiu
 
-⭐ 12 · C · GPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护 · 中文 README
+⭐ 15 · C · GPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护 · 中文 README
 
 **RK3576 NPU 上的主线上游 LLM 运行时，绕过厂商库**
 

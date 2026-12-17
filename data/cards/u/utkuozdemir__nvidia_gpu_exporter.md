@@ -1,6 +1,6 @@
 # utkuozdemir/nvidia_gpu_exporter
 
-⭐ 1,612 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/utkuozdemir/nvidia_gpu_exporter) · 个人维护
+⭐ 1,612 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/utkuozdemir/nvidia_gpu_exporter) · 个人维护
 
 **把 NVIDIA GPU 指标导出为 Prometheus 监控数据的采集器**
 

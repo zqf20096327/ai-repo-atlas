@@ -1,6 +1,6 @@
 # GizClaw/flowcraft
 
-⭐ 374 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GizClaw/flowcraft) · [官网](https://gizclaw.github.io/flowcraft/) · 组织维护 · 中文 README
+⭐ 373 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GizClaw/flowcraft) · [官网](https://gizclaw.github.io/flowcraft/) · 组织维护 · 中文 README
 
 **Go 开发者构建 AI agent 的 SDK 平台：模型调用、工具、沙箱与声明式图**
 

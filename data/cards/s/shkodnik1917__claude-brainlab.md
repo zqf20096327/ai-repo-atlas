@@ -1,6 +1,6 @@
 # shkodnik1917/claude-brainlab
 
-⭐ 37 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shkodnik1917/claude-brainlab) · [官网](https://shkodnik1917.github.io/claude-brainlab/lab-showcase/) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shkodnik1917/claude-brainlab) · [官网](https://shkodnik1917.github.io/claude-brainlab/lab-showcase/) · 组织维护
 
 **面向 ML 研究者的 Claude Code/Codex 实验设计与写作技能集**
 

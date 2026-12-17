@@ -1,6 +1,6 @@
 # voygr-tech/placecall
 
-⭐ 123 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
+⭐ 124 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
 **给 AI agent 提供拨打美国商家电话能力的服务与 MCP 接入**
 

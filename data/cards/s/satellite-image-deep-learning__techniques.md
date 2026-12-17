@@ -1,6 +1,6 @@
 # satellite-image-deep-learning/techniques
 
-⭐ 10,328 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/satellite-image-deep-learning/techniques) · 组织维护
+⭐ 10,328 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/satellite-image-deep-learning/techniques) · 组织维护
 
 **遥感影像深度学习技术论文与代码资源清单**
 

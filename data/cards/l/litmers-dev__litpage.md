@@ -1,6 +1,6 @@
 # litmers-dev/litpage
 
-⭐ 106 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/litmers-dev/litpage) · 组织维护 · 中文 README
+⭐ 108 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/litmers-dev/litpage) · 组织维护 · 中文 README
 
 **自托管的工作区应用：页面、数据库与可选 AI**
 

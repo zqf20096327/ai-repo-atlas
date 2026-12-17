@@ -1,6 +1,6 @@
 # vibegui/zapzero
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vibegui/zapzero) · [官网](https://zapzero.dev) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vibegui/zapzero) · [官网](https://zapzero.dev) · 个人维护
 
 **macOS 上的 WhatsApp 收件箱清零工具：AI 分诊并代拟回复**
 

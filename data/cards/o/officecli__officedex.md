@@ -1,6 +1,6 @@
 # officecli/officedex
 
-⭐ 997 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/officecli/officedex) · [官网](https://officedex.ai/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源 AI 桌面工作区：用自然语言创建和编辑 Word/Excel/PPT 文件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

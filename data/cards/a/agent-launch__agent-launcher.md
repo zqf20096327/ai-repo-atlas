@@ -1,6 +1,6 @@
 # agent-launch/agent-launcher
 
-⭐ 252 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agent-launch/agent-launcher) · 组织维护 · 中文 README
+⭐ 244 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agent-launch/agent-launcher) · 组织维护 · 中文 README
 
 **桌面端工作台：统一配置并运行多种编码 agent CLI**
 

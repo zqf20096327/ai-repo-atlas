@@ -1,6 +1,6 @@
 # glincker/claude-code-marketplace
 
-⭐ 38 · Shell · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/glincker/claude-code-marketplace) · [官网](https://www.glincker.com/) · 组织维护
+⭐ 38 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/glincker/claude-code-marketplace) · [官网](https://www.glincker.com/) · 组织维护
 
 **面向 Claude Code 的社区技能/Agent 市场，覆盖开发全流程**
 

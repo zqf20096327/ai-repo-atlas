@@ -1,6 +1,6 @@
 # anira-project/anira
 
-⭐ 251 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anira-project/anira) · [官网](https://anira-project.github.io/anira/) · 个人维护
+⭐ 251 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anira-project/anira) · [官网](https://anira-project.github.io/anira/) · 个人维护
 
 **为实时音频应用提供实时安全的神经网络推理库**
 

@@ -1,6 +1,6 @@
 # Terngi-AI/tergniai-multilang
 
-⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Terngi-AI/tergniai-multilang) · [官网](https://www.terngiai.com) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Terngi-AI/tergniai-multilang) · [官网](https://www.terngiai.com) · 组织维护
 
 **面向开发者的 109 语言翻译与 AI 对话自托管 API**
 

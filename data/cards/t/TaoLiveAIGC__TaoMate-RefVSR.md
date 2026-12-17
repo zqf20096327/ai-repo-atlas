@@ -1,6 +1,6 @@
 # TaoLiveAIGC/TaoMate-RefVSR
 
-⭐ 32 · Python · 推送 2026-12-16 · [GitHub](https://github.com/TaoLiveAIGC/TaoMate-RefVSR) · [官网](https://taoliveaigc.github.io/TaoMate-RefVSR/) · 组织维护 · 中文 README
+⭐ 52 · Python · 推送 2026-12-17 · [GitHub](https://github.com/TaoLiveAIGC/TaoMate-RefVSR) · [官网](https://taoliveaigc.github.io/TaoMate-RefVSR/) · 组织维护 · 中文 README
 
 **参考图引导的视频超分辨率：480p 草稿两步升到 2K**
 

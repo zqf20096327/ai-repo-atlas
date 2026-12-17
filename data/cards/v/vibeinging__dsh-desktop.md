@@ -1,6 +1,6 @@
 # vibeinging/dsh-desktop
 
-⭐ 445 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vibeinging/dsh-desktop) · 个人维护 · 中文 README
+⭐ 445 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vibeinging/dsh-desktop) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的桌面发行版：打包官方 Web、插件市场与桌面能力**
 

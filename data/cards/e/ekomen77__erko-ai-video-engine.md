@@ -1,6 +1,6 @@
 # ekomen77/erko-ai-video-engine
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ekomen77/erko-ai-video-engine) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ekomen77/erko-ai-video-engine) · 个人维护
 
 **将语音旁白渲染为 ekomen77 风格 1080p 讲解视频的引擎**
 

@@ -1,6 +1,6 @@
 # langchain-ai/langchain-skills
 
-⭐ 1,391 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/langchain-skills) · 组织维护
+⭐ 1,396 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langchain-ai/langchain-skills) · 组织维护
 
 **为编程 Agent 提供 LangChain/LangGraph 开发技能包**
 

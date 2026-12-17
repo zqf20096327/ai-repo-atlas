@@ -1,6 +1,6 @@
 # xianyu-sheng/Xenon
 
-⭐ 71 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
+⭐ 71 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
 **给 AI 编码代理装上可验证底座：核验其声称是否属实**
 

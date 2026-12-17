@@ -1,6 +1,6 @@
 # MMMU-Benchmark/MMMU
 
-⭐ 605 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MMMU-Benchmark/MMMU) · [官网](https://mmmu-benchmark.github.io/) · 组织维护 · 中文 README
+⭐ 606 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MMMU-Benchmark/MMMU) · [官网](https://mmmu-benchmark.github.io/) · 组织维护 · 中文 README
 
 **多模态模型的多学科理解与推理评测基准（MMMU/MMMU-Pro）**
 

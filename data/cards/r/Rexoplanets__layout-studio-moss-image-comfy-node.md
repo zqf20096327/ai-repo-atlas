@@ -1,6 +1,6 @@
 # Rexoplanets/layout-studio-moss-image-comfy-node
 
-⭐ 7 · HTML · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-comfy-node) · [官网](https://rexoplanets.github.io/layout-studio-moss-image/Layout_Studio_for_MOSS_Image.html) · 个人维护
+⭐ 8 · HTML · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-comfy-node) · [官网](https://rexoplanets.github.io/layout-studio-moss-image/Layout_Studio_for_MOSS_Image.html) · 个人维护
 
 **为 MOSS-Image 用户可视化绘制 bbox 布局提示词的 ComfyUI 节点**
 

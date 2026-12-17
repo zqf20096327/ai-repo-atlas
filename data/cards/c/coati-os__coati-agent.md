@@ -1,6 +1,6 @@
 # coati-os/coati-agent
 
-⭐ 17 · Kotlin · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/coati-os/coati-agent) · [官网](https://coati-os.com) · 组织维护 · 中文 README
+⭐ 19 · Kotlin · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/coati-os/coati-agent) · [官网](https://coati-os.com) · 组织维护 · 中文 README
 
 **Android 手机上的端侧 AI agent：操作应用并验证任务完成**
 

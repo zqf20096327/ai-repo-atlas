@@ -1,6 +1,6 @@
 # sesori-ai/sesori_apps_monorepo
 
-⭐ 147 · Dart · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
+⭐ 148 · Dart · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
 **在手机上远程监控并操控本机 AI 编码 agent 的应用**
 

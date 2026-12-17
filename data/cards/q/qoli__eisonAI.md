@@ -1,6 +1,6 @@
 # qoli/eisonAI
 
-⭐ 96 · Swift · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/qoli/eisonAI) · 个人维护 · 中文 README
+⭐ 97 · Swift · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/qoli/eisonAI) · 个人维护 · 中文 README
 
 **iOS Safari 扩展+原生应用：结构先行的阅读与笔记助手**
 

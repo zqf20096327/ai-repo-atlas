@@ -1,6 +1,6 @@
 # hanishrao/collective-ai-tools
 
-⭐ 266 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
+⭐ 266 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
 **面向开发者/研究者/爱好者的 AI 工具策展清单**
 

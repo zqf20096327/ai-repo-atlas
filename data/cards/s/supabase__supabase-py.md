@@ -1,6 +1,6 @@
 # supabase/supabase-py
 
-⭐ 2,647 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
+⭐ 2,647 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
 
 **Python 开发者的 Supabase SDK：从 Python 查询 Postgres 与鉴权**
 

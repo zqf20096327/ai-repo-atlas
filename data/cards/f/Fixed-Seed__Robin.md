@@ -1,6 +1,6 @@
 # Fixed-Seed/Robin
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Fixed-Seed/Robin) · [官网](https://audiorobin.io) · 组织维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Fixed-Seed/Robin) · [官网](https://audiorobin.io) · 组织维护
 
 **面向专业音频工作者的开源权重语音合成模型**
 

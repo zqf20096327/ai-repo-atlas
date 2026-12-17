@@ -1,6 +1,6 @@
 # mohitsoni48/TurboLLM
 
-⭐ 301 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
+⭐ 301 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
 
 **本地 LLM 工作区：按 GPU 自动调优运行任意引擎并提供 API**
 

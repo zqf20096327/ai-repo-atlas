@@ -1,6 +1,6 @@
 # sepiablue-ai/ComfyUI-MossPanelDataset
 
-⭐ 47 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-MossPanelDataset) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-MossPanelDataset) · 组织维护
 
 **给 MOSS-Image 漫画创作者的 ComfyUI 自定义节点：从见本选分镜再填人物台词**
 

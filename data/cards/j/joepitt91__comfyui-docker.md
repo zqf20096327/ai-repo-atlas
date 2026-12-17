@@ -1,6 +1,6 @@
 # joepitt91/comfyui-docker
 
-⭐ 12 · Dockerfile · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/joepitt91/comfyui-docker) · 个人维护
+⭐ 13 · Dockerfile · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/joepitt91/comfyui-docker) · 个人维护
 
 **ComfyUI 容器镜像：以 Docker 跑 ComfyUI，支持 CPU/AMD/Intel/NVIDIA**
 

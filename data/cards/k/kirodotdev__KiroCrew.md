@@ -1,6 +1,6 @@
 # kirodotdev/KiroCrew
 
-⭐ 5,381 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
+⭐ 5,409 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
 
 **开发者本地/远程运行的持久化 agent 开发工作区**
 

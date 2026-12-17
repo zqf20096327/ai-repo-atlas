@@ -1,6 +1,6 @@
 # zdt1013/wen-ai-cli
 
-⭐ 15 · Go · 推送 2026-01-23 · [GitHub](https://github.com/zdt1013/wen-ai-cli) · [官网](https://github.com/zdt1013/wen-ai-cli) · 个人维护 · 中文 README
+⭐ 14 · Go · 推送 2026-01-23 · [GitHub](https://github.com/zdt1013/wen-ai-cli) · [官网](https://github.com/zdt1013/wen-ai-cli) · 个人维护 · 中文 README
 
 **面向服务器运维的 CLI，用自然语言查找并执行系统命令**
 

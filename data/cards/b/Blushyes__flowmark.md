@@ -1,6 +1,6 @@
 # Blushyes/flowmark
 
-⭐ 22 · TypeScript · 推送 2026-03-14 · [GitHub](https://github.com/Blushyes/flowmark) · [官网](https://chromewebstore.google.com/detail/kbmjedeepcglnmllaklecppgijhgggdg?utm_source=item-share-cb) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · 推送 2026-03-14 · [GitHub](https://github.com/Blushyes/flowmark) · [官网](https://chromewebstore.google.com/detail/kbmjedeepcglnmllaklecppgijhgggdg?utm_source=item-share-cb) · 个人维护 · 中文 README
 
 **保存网页时由 AI 建议书签文件夹、标题与摘要的浏览器扩展**
 

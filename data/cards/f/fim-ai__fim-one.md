@@ -1,6 +1,6 @@
 # fim-ai/fim-one
 
-⭐ 1,591 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/fim-ai/fim-one) · [官网](https://one.fim.ai) · 组织维护 · 中文 README
+⭐ 1,592 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/fim-ai/fim-one) · [官网](https://one.fim.ai) · 组织维护 · 中文 README
 
 **面向全球化×中国企业的一体化 agent 平台，自托管接入任意 LLM**
 

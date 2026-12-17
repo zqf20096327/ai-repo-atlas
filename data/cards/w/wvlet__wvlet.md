@@ -1,6 +1,6 @@
 # wvlet/wvlet
 
-⭐ 165 · Scala · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wvlet/wvlet) · [官网](https://wvlet.org/wvlet/) · 组织维护
+⭐ 165 · Scala · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/wvlet/wvlet) · [官网](https://wvlet.org/wvlet/) · 组织维护
 
 **供数据工程用的流式查询语言，可编译为多种 SQL**
 

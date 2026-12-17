@@ -1,6 +1,6 @@
 # felipebasurto/testectomy
 
-⭐ 17 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/felipebasurto/testectomy) · 个人维护
+⭐ 17 · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/felipebasurto/testectomy) · 个人维护
 
 **给 AI agent 用的测试治理技能：修剪低价值测试并沉淀 SPEC.md**
 

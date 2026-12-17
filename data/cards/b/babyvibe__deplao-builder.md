@@ -1,6 +1,6 @@
 # babyvibe/deplao-builder
 
-⭐ 287 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/babyvibe/deplao-builder) · [官网](https://deplaoapp.com/) · 个人维护
+⭐ 288 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/babyvibe/deplao-builder) · [官网](https://deplaoapp.com/) · 个人维护
 
 **给多账号客服/销售团队统一管理五平台消息并集成 AI 助手**
 

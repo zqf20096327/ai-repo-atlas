@@ -1,6 +1,6 @@
 # kalavai-net/kalavai-client
 
-⭐ 226 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kalavai-net/kalavai-client) · [官网](https://kalavai-net.github.io/kalavai-client/) · 组织维护
+⭐ 226 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/kalavai-net/kalavai-client) · [官网](https://kalavai-net.github.io/kalavai-client/) · 组织维护
 
 **整合闲置 GPU 资源跑大型 AI 工作负载的开源平台客户端**
 

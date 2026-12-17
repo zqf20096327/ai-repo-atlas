@@ -1,6 +1,6 @@
 # vlwkaos/ir
 
-⭐ 82 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vlwkaos/ir) · 个人维护 · 中文 README
+⭐ 82 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vlwkaos/ir) · 个人维护 · 中文 README
 
 **本地 Markdown 知识库跨语言混合搜索引擎，支持 CJK**
 

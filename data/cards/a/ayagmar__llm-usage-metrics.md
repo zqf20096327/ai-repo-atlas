@@ -1,6 +1,6 @@
 # ayagmar/llm-usage-metrics
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ayagmar/llm-usage-metrics) · [官网](https://ayagmar.github.io/llm-usage-metrics/) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ayagmar/llm-usage-metrics) · [官网](https://ayagmar.github.io/llm-usage-metrics/) · 个人维护
 
 **聚合 17 个 AI 编码工具本地会话日志，生成 token 与成本报告**
 

@@ -1,6 +1,6 @@
 # fkie-cad/COMIDDS
 
-⭐ 59 · HTML · MIT · 推送 2026-05-29 · [GitHub](https://github.com/fkie-cad/COMIDDS) · 组织维护
+⭐ 60 · HTML · MIT · 推送 2026-05-29 · [GitHub](https://github.com/fkie-cad/COMIDDS) · 组织维护
 
 **面向研究者的入侵检测数据集综述清单（企业网络场景）**
 

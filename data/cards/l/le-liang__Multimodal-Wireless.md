@@ -1,6 +1,6 @@
 # le-liang/Multimodal-Wireless
 
-⭐ 38 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/le-liang/Multimodal-Wireless) · [官网](https://le-liang.github.io/mmw/) · 组织维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/le-liang/Multimodal-Wireless) · [官网](https://le-liang.github.io/mmw/) · 组织维护 · 中文 README
 
 **面向通信科研的无线多模态数据集扩展与回放工具包**
 

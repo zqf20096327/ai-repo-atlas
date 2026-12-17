@@ -1,18 +1,18 @@
 # openai/codex-security
 
-⭐ 14,755 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openai/codex-security) · [官网](https://developers.openai.com/codex/security) · 组织维护
+⭐ 14,785 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/codex-security) · [官网](https://developers.openai.com/codex/security) · 组织维护
 
-**给开发者的 AI 安全扫描 CLI/SDK：发现并修复代码漏洞**
+**给开发者的代码安全漏洞扫描 CLI 与 TypeScript SDK**
 
-OpenAI 提供的安全扫描工具，以 CLI（`cs`）、TypeScript SDK 与 GitHub Action 形式分发：扫描整个仓库、指定路径或 Git 变更，验证发现、生成补丁并验证修复，支持 Standard/Deep 两种扫描模式与跨仓库批量扫描。可起草 SECURITY.md、保存并导出威胁模型，发现可发布到 Codex Security Cloud 或以 SARIF/JSON/CSV 导出并跟踪到 Linear/Jira/GitHub。需要 Node.js 22.x+/24.x/26.x 与 Python 3.10+，CI 通过 API key 登录。
+OpenAI 开源的应用安全工具：通过 CLI（cs 命令）、TypeScript SDK、Codex 插件或 GitHub Action 对代码仓库执行漏洞扫描，输出 Markdown 格式的发现报告与扫描范围清单，支持指定路径扫描、验证发现、从其他扫描器导入结果，并可让 Codex 修补或验证修复。运行需 Node.js 22.x/24.x/26.x 与 Python 3.10+，扫描需登录，报告可能含源码与凭据需先审阅再分享。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ OpenAI 提供的安全扫描工具，以 CLI（`cs`）、TypeScript SDK 与 GitH
 
 ## 能力要点
 
-- 扫描仓库/路径/Git 变更，Deep 扫描合并相关发现
-- 验证发现、生成补丁并验证修复
-- 起草 SECURITY.md 并保存威胁模型，导出 SARIF/JSON/CSV
-- 支持 OpenAI、Amazon Bedrock、OpenRouter、Fireworks AI 多后端
+- 提供 CLI、TypeScript SDK、Codex 插件与 GitHub Action 四种使用方式
+- 扫描结果输出为带 REPORT 标记的 Markdown 报告
+- 支持从其他扫描器导入发现结果
+- GitHub Action 示例按扫描设置约 $5 费用上限且默认不使任务失败
 
 ## 适用场景
 
-- 在 CI 中每周自动扫描仓库安全漏洞
-- 用 SDK 把安全扫描嵌入自有工作流
-- 为项目生成和维护 SECURITY.md 与威胁模型
-- 将发现同步到 Jira/Linear/GitHub 跟踪
+- 在终端对仓库运行安全扫描并查看发现报告
+- 在 CI 中按周定时扫描仓库并按严重度阈值设置 PR 检查
+- 在 Codex 中让 AI 对认证与授权类发现进行修补和验证
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: Codex Security finds and investigates potential vulnerabilities in your code. You
-> L210: Scans support OpenAI, Amazon Bedrock, OpenRouter, and Fireworks AI.
+> L3: Codex Security is an open-source application security harness for finding,
+> L6: `@openai/codex-security` TypeScript SDK.
+> L103: Scans support OpenAI, Amazon Bedrock, OpenRouter, and Fireworks AI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8675f325df71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `60336ea6f4d2` · [字段定义](../../DATASET.md)*

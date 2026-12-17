@@ -1,6 +1,6 @@
 # tinykit-studio/tinykit
 
-⭐ 536 · Svelte · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tinykit-studio/tinykit) · [官网](https://tinykit.studio) · 组织维护
+⭐ 535 · Svelte · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tinykit-studio/tinykit) · [官网](https://tinykit.studio) · 组织维护
 
 **自托管的 AI 应用构建平台，含实时数据库与部署**
 

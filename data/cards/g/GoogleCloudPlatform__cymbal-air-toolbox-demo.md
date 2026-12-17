@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/cymbal-air-toolbox-demo
 
-⭐ 351 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo) · [官网](https://github.com/googleapis/genai-toolbox/) · 组织维护
+⭐ 350 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo) · [官网](https://github.com/googleapis/genai-toolbox/) · 组织维护
 
 **面向开发者的航空客服 Agent 参考实现，经 MCP Toolbox 查询云数据库**
 

@@ -1,6 +1,6 @@
 # XBlueSky/cortexes
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/XBlueSky/cortexes) · [官网](https://cortexes.pages.dev) · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/XBlueSky/cortexes) · [官网](https://cortexes.pages.dev) · 个人维护 · 中文 README
 
 **Claude Code 个人知识库插件：会话记录、记忆蒸馏与混合检索**
 

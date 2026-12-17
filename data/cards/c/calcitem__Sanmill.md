@@ -1,6 +1,6 @@
 # calcitem/Sanmill
 
-⭐ 205 · Dart · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/calcitem/Sanmill) · [官网](https://play.google.com/store/apps/details?id=com.calcitem.sanmill) · 个人维护 · 中文 README
+⭐ 206 · Dart · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/calcitem/Sanmill) · [官网](https://play.google.com/store/apps/details?id=com.calcitem.sanmill) · 个人维护 · 中文 README
 
 **九子棋（直棋）开源游戏：Flutter GUI + Rust AI 引擎**
 

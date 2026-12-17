@@ -1,6 +1,6 @@
 # nshkrdotcom/trinity_coordinator
 
-⭐ 79 · Elixir · MIT · 推送 2026-11-26 · [GitHub](https://github.com/nshkrdotcom/trinity_coordinator) · [官网](https://github.com/nshkrdotcom/trinity_coordinator) · 个人维护
+⭐ 79 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/trinity_coordinator) · [官网](https://github.com/nshkrdotcom/trinity_coordinator) · 个人维护
 
 **Elixir 实现的本地小模型 LLM 路由协调器**
 

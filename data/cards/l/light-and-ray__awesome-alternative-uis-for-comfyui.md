@@ -1,6 +1,6 @@
 # light-and-ray/awesome-alternative-uis-for-comfyui
 
-⭐ 142 · 推送 2026-10-31 · [GitHub](https://github.com/light-and-ray/awesome-alternative-uis-for-comfyui) · 个人维护
+⭐ 142 · 推送 2026-12-17 · [GitHub](https://github.com/light-and-ray/awesome-alternative-uis-for-comfyui) · 个人维护
 
 **基于 ComfyUI 后端的替代 UI 收录清单**
 

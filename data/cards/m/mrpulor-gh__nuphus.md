@@ -1,6 +1,6 @@
 # mrpulor-gh/nuphus
 
-⭐ 110 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/mrpulor-gh/nuphus) · [官网](https://github.com/mrpulor-gh/nuphus) · 组织维护 · 中文 README
+⭐ 111 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/mrpulor-gh/nuphus) · [官网](https://github.com/mrpulor-gh/nuphus) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI Agent：识别屏幕、操作鼠标键盘完成自动化**
 

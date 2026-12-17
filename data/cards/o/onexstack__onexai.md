@@ -1,6 +1,6 @@
 # onexstack/onexai
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/onexstack/onexai) · [官网](https://onex.feizaonet.com/) · 个人维护 · 中文 README
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/onexstack/onexai) · [官网](https://onex.feizaonet.com/) · 个人维护 · 中文 README
 
 **企业智能体平台：将 Agent 能力与飞书机器人接入企业**
 

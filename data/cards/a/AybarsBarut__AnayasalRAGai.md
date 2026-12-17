@@ -1,6 +1,6 @@
 # AybarsBarut/AnayasalRAGai
 
-⭐ 10 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/AybarsBarut/AnayasalRAGai) · [官网](https://aybarsbarut.com) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/AybarsBarut/AnayasalRAGai) · [官网](https://www.aybarsbarut.com/projects/anayasal-rag-ai) · 个人维护
 
 **面向土耳其宪法的本地 RAG 问答助手（FastAPI+Ollama）**
 

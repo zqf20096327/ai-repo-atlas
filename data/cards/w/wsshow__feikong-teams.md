@@ -1,6 +1,6 @@
 # wsshow/feikong-teams
 
-⭐ 157 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wsshow/feikong-teams) · [官网](https://fkteams.wsshow.top) · 个人维护 · 中文 README
+⭐ 156 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wsshow/feikong-teams) · [官网](https://fkteams.wsshow.top) · 个人维护 · 中文 README
 
 **给开发者/运维的本地多智能体协作助手，完成编程与系统任务**
 

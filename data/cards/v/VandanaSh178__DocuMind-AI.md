@@ -1,6 +1,6 @@
 # VandanaSh178/DocuMind-AI
 
-⭐ 7 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/VandanaSh178/DocuMind-AI) · [官网](https://documind-ai-snowy.vercel.app) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/VandanaSh178/DocuMind-AI) · [官网](https://documind-ai-snowy.vercel.app) · 个人维护
 
 **基于 RAG 的 PDF 文档问答助手，回答带页码引用**
 

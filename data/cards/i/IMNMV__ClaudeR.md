@@ -1,6 +1,6 @@
 # IMNMV/ClaudeR
 
-⭐ 382 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/IMNMV/ClaudeR) · 个人维护
+⭐ 383 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/IMNMV/ClaudeR) · 个人维护
 
 **把 RStudio/Positron 的 R/Python 会话接入 MCP LLM agent 的桥接服务器**
 

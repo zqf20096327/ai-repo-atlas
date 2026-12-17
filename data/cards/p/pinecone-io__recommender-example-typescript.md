@@ -1,6 +1,6 @@
 # pinecone-io/recommender-example-typescript
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pinecone-io/recommender-example-typescript) · 组织维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pinecone-io/recommender-example-typescript) · 组织维护
 
 **TypeScript 示例：基于 Pinecone 向量检索的文章推荐器**
 

@@ -1,6 +1,6 @@
 # adonaiongaia/MikroTitan
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/adonaiongaia/MikroTitan) · 个人维护
+⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/adonaiongaia/MikroTitan) · 个人维护
 
 **本地双引擎 LLM 桌面工作室：支持超内存模型运行**
 

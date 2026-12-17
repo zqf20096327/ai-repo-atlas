@@ -1,6 +1,6 @@
 # lfpoulain/ragator
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lfpoulain/ragator) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lfpoulain/ragator) · 个人维护
 
 **对 YouTube 频道问答并给出精确时间戳引用**
 

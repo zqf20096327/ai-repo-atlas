@@ -1,6 +1,6 @@
 # CommitBrief/commitbrief
 
-⭐ 13 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/CommitBrief/commitbrief) · [官网](https://commitbrief.com) · 组织维护
+⭐ 14 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/CommitBrief/commitbrief) · [官网](https://commitbrief.com) · 组织维护
 
 **本地 LLM 对 git diff 做 code review 的终端 CLI**
 

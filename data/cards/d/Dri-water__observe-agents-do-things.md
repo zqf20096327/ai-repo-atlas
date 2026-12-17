@@ -1,6 +1,6 @@
 # Dri-water/observe-agents-do-things
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Dri-water/observe-agents-do-things) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Dri-water/observe-agents-do-things) · 个人维护
 
 **实时可视化观察 Claude Code 与 Codex agent 工作的只读仪表盘**
 

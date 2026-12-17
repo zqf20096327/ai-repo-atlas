@@ -1,6 +1,6 @@
 # NovaCode37/Prism-platform
 
-⭐ 245 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/NovaCode37/Prism-platform) · [官网](https://getprism.su) · 个人维护
+⭐ 247 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NovaCode37/Prism-platform) · [官网](https://getprism.su) · 个人维护
 
 **自托管 OSINT 平台：输入目标聚合 26 个模块的侦察结果**
 

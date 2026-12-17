@@ -1,6 +1,6 @@
 # openmemind/memind
 
-⭐ 907 · Java · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/openmemind/memind) · [官网](https://docs.openmemind.com) · 组织维护 · 中文 README
+⭐ 908 · Java · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/openmemind/memind) · [官网](https://docs.openmemind.com) · 组织维护 · 中文 README
 
 **Java 原生的 AI agent 记忆与上下文引擎**
 

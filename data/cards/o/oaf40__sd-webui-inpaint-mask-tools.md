@@ -1,6 +1,6 @@
 # oaf40/sd-webui-inpaint-mask-tools
 
-⭐ 12 · Python · 推送 2026-06-26 · [GitHub](https://github.com/oaf40/sd-webui-inpaint-mask-tools) · 个人维护
+⭐ 12 · Python · 推送 2026-12-17 · [GitHub](https://github.com/oaf40/sd-webui-inpaint-mask-tools) · 个人维护
 
 **给 Stable Diffusion WebUI 用户的局部重绘（inpaint）蒙版尺寸自动调节扩展**
 

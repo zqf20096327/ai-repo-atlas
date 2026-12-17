@@ -1,6 +1,6 @@
 # moudrkat/brainscope
 
-⭐ 58 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/moudrkat/brainscope) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/moudrkat/brainscope) · 个人维护
 
 **给 LLM 开发者的 OpenAI 兼容服务器：实时观察残差流并可转向**
 

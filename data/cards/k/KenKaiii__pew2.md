@@ -1,6 +1,6 @@
 # KenKaiii/pew2
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/KenKaiii/pew2) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/KenKaiii/pew2) · [官网](https://www.kenkais.com) · 个人维护
 
 **用手机远程对话与审批本机编程 agent 的客户端**
 

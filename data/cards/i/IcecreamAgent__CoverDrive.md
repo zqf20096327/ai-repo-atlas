@@ -1,6 +1,6 @@
 # IcecreamAgent/CoverDrive
 
-⭐ 9 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/IcecreamAgent/CoverDrive) · [官网](https://coverdrive.icecream.xin) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/IcecreamAgent/CoverDrive) · [官网](https://coverdrive.icecream.xin) · 个人维护 · 中文 README
 
 **面向开发者的实时语音 Agent：语音对话可打断，后台任务不中断**
 

@@ -1,6 +1,6 @@
 # pi-infected/tokenade
 
-⭐ 74 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/pi-infected/tokenade) · [官网](https://tokenade.net) · 个人维护
+⭐ 74 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pi-infected/tokenade) · [官网](https://tokenade.net) · 个人维护
 
 **本地压缩 AI 编码代理 token 消耗的 Rust CLI 工具**
 

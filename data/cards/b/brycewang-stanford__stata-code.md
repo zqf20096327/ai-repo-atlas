@@ -1,6 +1,6 @@
 # brycewang-stanford/stata-code
 
-⭐ 67 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brycewang-stanford/stata-code) · [官网](https://pypi.org/project/stata-code/) · 组织维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brycewang-stanford/stata-code) · [官网](https://pypi.org/project/stata-code/) · 组织维护 · 中文 README
 
 **给实证研究者：让 LLM 智能体直接驱动 Stata 跑计量与出版级表格**
 

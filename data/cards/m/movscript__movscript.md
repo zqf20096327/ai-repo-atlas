@@ -1,6 +1,6 @@
 # movscript/movscript
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/movscript/movscript) · [官网](https://movscript.github.io/movscript/) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/movscript/movscript) · [官网](https://movscript.github.io/movscript/) · 组织维护 · 中文 README
 
 **AI 原生影视创作运行时：让生成模型协同完成视频生产**
 

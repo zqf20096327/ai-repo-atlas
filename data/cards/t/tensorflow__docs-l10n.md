@@ -1,6 +1,6 @@
 # tensorflow/docs-l10n
 
-⭐ 766 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-11 · [GitHub](https://github.com/tensorflow/docs-l10n) · [官网](https://gitlocalize.com/tensorflow/docs-l10n) · 组织维护
+⭐ 765 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tensorflow/docs-l10n) · [官网](https://gitlocalize.com/tensorflow/docs-l10n) · 组织维护
 
 **tensorflow.org 文档与教程的多语言翻译项目**
 

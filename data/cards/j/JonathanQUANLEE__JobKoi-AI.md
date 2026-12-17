@@ -1,6 +1,6 @@
 # JonathanQUANLEE/JobKoi-AI
 
-⭐ 38 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/JonathanQUANLEE/JobKoi-AI) · [官网](https://jonathanquanlee.github.io/bosszhipin-job-bot-site/) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/JonathanQUANLEE/JobKoi-AI) · [官网](https://jonathanquanlee.github.io/bosszhipin-job-bot-site/) · 个人维护 · 中文 README
 
 **求职者的多平台自动化投递桌面客户端，带 AI 管家与简历精修**
 

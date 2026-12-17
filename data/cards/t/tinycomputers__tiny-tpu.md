@@ -1,6 +1,6 @@
 # tinycomputers/tiny-tpu
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
 
 **可在浏览器观看运行的 4×4 脉动阵列 TPU RTL 可视化**
 

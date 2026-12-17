@@ -1,6 +1,6 @@
 # Alexeyisme/hermes-spotify-skill
 
-⭐ 13 · Python · MIT · 推送 2026-05-02 · [GitHub](https://github.com/Alexeyisme/hermes-spotify-skill) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-05-02 · [GitHub](https://github.com/Alexeyisme/hermes-spotify-skill) · 个人维护
 
 **Hermes Agent 的 Spotify 播放控制 MCP 技能**
 

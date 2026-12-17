@@ -1,6 +1,6 @@
 # eternalyouthy/serum-finder
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://buymeacoffee.com/serumfinder) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://buymeacoffee.com/serumfinder) · 个人维护
 
 **给音乐制作者：拖入音频样本，离线匹配本地 Serum 预设**
 

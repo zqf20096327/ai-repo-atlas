@@ -1,6 +1,6 @@
 # sshah03/recalc
 
-⭐ 81 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sshah03/recalc) · 个人维护
+⭐ 81 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/sshah03/recalc) · 个人维护
 
 **与 AI agent 共用的电子表格：单元格可放公式、命令或 Claude Code/Codex**
 

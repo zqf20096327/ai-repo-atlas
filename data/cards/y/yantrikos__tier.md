@@ -1,6 +1,6 @@
 # yantrikos/tier
 
-⭐ 14 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yantrikos/tier) · [官网](https://zenodo.org/records/19228710) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yantrikos/tier) · [官网](https://zenodo.org/records/19228710) · 个人维护
 
 **按模型规模自适应路由工具的 Python SDK，提升小模型工具调用准确率**
 

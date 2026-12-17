@@ -1,6 +1,6 @@
 # dsh-plugin-lab/dsh-plugin-debugging
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dsh-plugin-lab/dsh-plugin-debugging) · [官网](https://zl-vertex.feishu.cn/wiki/Qj80wE0AriasrNklQrUc43VNnQb) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dsh-plugin-lab/dsh-plugin-debugging) · [官网](https://zl-vertex.feishu.cn/wiki/Qj80wE0AriasrNklQrUc43VNnQb) · 组织维护 · 中文 README
 
 **DSH 插件排障工具箱：让 Agent 自检自修运行时**
 

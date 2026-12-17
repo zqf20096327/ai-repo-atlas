@@ -1,6 +1,6 @@
 # TheArcForge/UniClaude
 
-⭐ 51 · C# · MIT · 推送 2026-05-11 · [GitHub](https://github.com/TheArcForge/UniClaude) · 组织维护
+⭐ 52 · C# · MIT · 推送 2026-05-11 · [GitHub](https://github.com/TheArcForge/UniClaude) · 组织维护
 
 **把 Claude Code 嵌入 Unity 编辑器的可停靠聊天窗口插件**
 

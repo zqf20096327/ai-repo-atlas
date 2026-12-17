@@ -1,6 +1,6 @@
 # darkautism/rknn-rs
 
-⭐ 21 · C · 推送 2026-02-26 · [GitHub](https://github.com/darkautism/rknn-rs) · [官网](https://github.com/darkautism/rknn-rs) · 个人维护
+⭐ 22 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/darkautism/rknn-rs) · [官网](https://github.com/darkautism/rknn-rs) · 个人维护
 
 **RKNN C API 的 Rust 安全封装，用于 Rockchip NPU 开发**
 

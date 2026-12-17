@@ -1,6 +1,6 @@
 # tysoncung/awesome-ai-gadgets
 
-⭐ 10 · 推送 2026-12-15 · [GitHub](https://github.com/tysoncung/awesome-ai-gadgets) · 个人维护
+⭐ 11 · 推送 2026-12-15 · [GitHub](https://github.com/tysoncung/awesome-ai-gadgets) · 个人维护
 
 **消费级 AI 硬件与设备的策展清单**
 

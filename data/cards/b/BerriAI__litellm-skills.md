@@ -1,6 +1,6 @@
 # BerriAI/litellm-skills
 
-⭐ 114 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BerriAI/litellm-skills) · [官网](https://github.com/BerriAI/litellm-skills) · 组织维护
+⭐ 115 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BerriAI/litellm-skills) · [官网](https://github.com/BerriAI/litellm-skills) · 组织维护
 
 **通过 Agent Skill 管理在线 LiteLLM 代理部署的运维技能集**
 

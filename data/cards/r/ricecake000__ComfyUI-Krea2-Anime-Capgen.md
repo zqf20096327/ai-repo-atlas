@@ -1,6 +1,6 @@
 # ricecake000/ComfyUI-Krea2-Anime-Capgen
 
-⭐ 3 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ricecake000/ComfyUI-Krea2-Anime-Capgen) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ricecake000/ComfyUI-Krea2-Anime-Capgen) · 个人维护
 
 **为 ComfyUI 用户将 Danbooru 标签转成 Krea 2 Anime 风格训练式 caption**
 

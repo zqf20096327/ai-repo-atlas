@@ -1,10 +1,10 @@
 # NVlabs/Sana
 
-⭐ 10,038 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/docs/) · 组织维护
+⭐ 10,043 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/docs/) · 组织维护
 
-**面向开发者的高效图像/视频生成模型训练与推理代码库**
+**面向研究者的高效图像/视频生成模型与训练推理代码库**
 
-NVIDIA Labs 维护的生成模型代码库，包含 SANA 系列图像与视频生成模型的完整训练和推理流水线，覆盖 SANA、SANA-1.5、SANA-Sprint、SANA-Video 多个版本，以及世界模型（SANA-WM）、流式编辑（SANA-Streaming）、机器人（SANA-Robot）分支和 Sol 推理引擎、Sol-RL 后训练配方。提供多尺度训练代码（DDP/FSDP、WebDataset）、模型权重发布、量化推理路径，并被 diffusers、ComfyUI、SGLang 生态接入。
+NVIDIA Labs 维护的生成模型代码库，包含 SANA 系列（图像生成、1.5 推理时扩展、Sprint 少步生成）与 SANA-Video 系列文本到视频模型，以及世界模型 SANA-WM、流式编辑 SANA-Streaming、机器人世界动作模型 SANA-Robot 和 Sol-RL 强化学习后训练方案，提供完整训练与推理管线、权重发布与文档。附带 Sol-Engine 推理加速分支，并支持通过 diffusers、ComfyUI、SGLang 等方式接入。适合生成模型研究与工程部署场景。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@ NVIDIA Labs 维护的生成模型代码库，包含 SANA 系列图像与视频�
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 SANA 系列图像与视频模型的训练与推理完整代码
-- 发布从 600M 到 5B 的多档模型权重与 2K/4K 分辨率模型
-- 支持 8bit/4bit 量化推理路径（如 8GB VRAM 运行 Sana）
-- Sol Engine 推理加速与 Sol-RL NVFP4 后训练配方
+- 提供 SANA 图像与 SANA-Video 视频系列的训练与推理完整管线及权重
+- Sol-Engine 分支提供推理加速实现（如单 RTX 5090 运行 MiniMax-H3）
+- SANA-Video 已合并入 diffusers，支持 SanaPipeline 等管线
+- 提供 Sol-RL 的 NVFP4 rollout / BF16 训练强化学习配方
 
 ## 适用场景
 
-- 训练或微调自己的文生图/文生视频模型
-- 在消费级 GPU 上运行量化版 Sana 生成图像
-- 基于 SANA-WM 做世界模型与具身智能研究
-- 通过 SGLang 部署 OpenAI 兼容 API 服务
+- 研究与复现高效文本到图像/视频生成模型
+- 在自己的数据上对 SANA 进行后训练（SFT/RL）
+- 通过 ComfyUI 或 SGLang 部署 SANA 模型
+- 训练与部署世界模型及机器人动作模型
 
 ## 场景标签
 
-`图像生成` `视频生成` `模型训练` `模型量化` · 领域:内容生成
+`图像生成` `视频生成` `强化学习` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L30: **SANA** is an efficiency-oriented codebase for high-resolution image and video generation, providing complete trai
-> L53: - 🔥 [2026/02] 🚀 **SANA is now supported in SGLang!** High-performance serving with OpenAI-compatible API. [[Guidanc
-> L61: - ✅ [2025/11/6] 📺**SANA-Video** is merged into diffusers. How to use.
+> L51: - 🔥 [2026/04] ⚡ **Sol-RL: NVFP4 Rollout, BF16 Training RL** is available! All training recipes for **SANA**, **FLUX
+> L91: - ✅ [2024/12] `diffusers` has Sana! All Sana models in diffusers safetensors are released and diffusers pipeline `S
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `480a3289ebf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e210808b1c1a` · [字段定义](../../DATASET.md)*

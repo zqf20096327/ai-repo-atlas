@@ -1,6 +1,6 @@
 # overcuriousity/pdf2epub
 
-⭐ 394 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/overcuriousity/pdf2epub) · 个人维护
+⭐ 395 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/overcuriousity/pdf2epub) · 个人维护
 
 **AI 版面识别的 PDF→Markdown/EPUB 转换工具**
 

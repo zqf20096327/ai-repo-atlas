@@ -1,6 +1,6 @@
 # zjunlp/Mechanist
 
-⭐ 83 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zjunlp/Mechanist) · [官网](http://mechanist.openkg.cn/) · 组织维护 · 中文 README
+⭐ 84 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zjunlp/Mechanist) · [官网](http://mechanist.openkg.cn/) · 组织维护 · 中文 README
 
 **面向研究者的 LLM 机制可解释性自动化研究 Agent**
 

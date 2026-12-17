@@ -1,6 +1,6 @@
 # huggingface/computer-vision-course
 
-⭐ 924 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/computer-vision-course) · 组织维护
+⭐ 925 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/computer-vision-course) · 组织维护
 
 **社区共创的计算机视觉课程，覆盖 CNN 到视觉 Transformer**
 

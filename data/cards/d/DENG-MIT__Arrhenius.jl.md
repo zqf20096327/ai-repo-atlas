@@ -1,6 +1,6 @@
 # DENG-MIT/Arrhenius.jl
 
-⭐ 62 · Julia · MIT · 推送 2026-11-20 · [GitHub](https://github.com/DENG-MIT/Arrhenius.jl) · [官网](https://deng-mit.github.io/Arrhenius.jl/dev/) · 组织维护
+⭐ 62 · Julia · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DENG-MIT/Arrhenius.jl) · [官网](https://deng-mit.github.io/Arrhenius.jl/dev/) · 组织维护
 
 **可微分反应流与燃烧模拟的 Julia 软件包**
 

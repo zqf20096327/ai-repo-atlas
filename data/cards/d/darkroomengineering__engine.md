@@ -1,6 +1,6 @@
 # darkroomengineering/engine
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
 
 **为 Claude Code/Codex 等编码代理安装团队标准与工作流配置**
 

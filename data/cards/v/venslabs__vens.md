@@ -1,6 +1,6 @@
 # venslabs/vens
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
 
 **用 LLM 按系统上下文对 CVE 做风险重评分的 CLI 工具**
 

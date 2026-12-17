@@ -1,6 +1,6 @@
 # Zzz1phyrf/ComfyUI-H3-LongVideo
 
-⭐ 209 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Zzz1phyrf/ComfyUI-H3-LongVideo) · 个人维护 · 中文 README
+⭐ 209 · Python · 推送 2026-12-16 · [GitHub](https://github.com/Zzz1phyrf/ComfyUI-H3-LongVideo) · 个人维护 · 中文 README
 
 **ComfyUI 长视频分段生成插件：MV 与数字人口播**
 

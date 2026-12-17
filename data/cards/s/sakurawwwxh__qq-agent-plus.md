@@ -1,6 +1,6 @@
 # sakurawwwxh/qq-agent-plus
 
-⭐ 112 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
+⭐ 112 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
 
 **面向 Linux 服务器的 QQ 群聊 Agent，支持分条发言与长期记忆**
 

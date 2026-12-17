@@ -1,6 +1,6 @@
 # Nya-Foundation/NyaNovel
 
-⭐ 23 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/Nya-Foundation/NyaNovel) · [官网](https://novelai.moe) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/Nya-Foundation/NyaNovel) · [官网](https://novelai.moe) · 组织维护
 
 **NovelAI 图像生成的前端浏览器客户端，本地优先**
 

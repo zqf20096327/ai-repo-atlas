@@ -1,6 +1,6 @@
 # headpiece747/ninfer-5090-windows
 
-⭐ 96 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/headpiece747/ninfer-5090-windows) · 个人维护
+⭐ 95 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/headpiece747/ninfer-5090-windows) · 个人维护
 
 **面向 RTX 5090 的本地 LLM 推理引擎 Windows 原生移植**
 

@@ -1,6 +1,6 @@
 # Fr0zenWatter/latex-in-ai-sidebar
 
-⭐ 45 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Fr0zenWatter/latex-in-ai-sidebar) · 个人维护 · 中文 README
+⭐ 46 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Fr0zenWatter/latex-in-ai-sidebar) · 个人维护 · 中文 README
 
 **AI 应用侧栏内的 LaTeX 工作区：写作、改稿与审阅**
 

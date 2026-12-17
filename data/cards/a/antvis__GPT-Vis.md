@@ -1,6 +1,6 @@
 # antvis/GPT-Vis
 
-⭐ 817 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/antvis/GPT-Vis) · [官网](https://gpt-vis.antv.vision) · 组织维护
+⭐ 818 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/antvis/GPT-Vis) · [官网](https://gpt-vis.antv.vision) · 组织维护
 
 **为 AI agent/应用渲染图表的开源可视化库**
 

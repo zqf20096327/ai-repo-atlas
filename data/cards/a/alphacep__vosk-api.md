@@ -1,6 +1,6 @@
 # alphacep/vosk-api
 
-⭐ 15,327 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/alphacep/vosk-api) · 组织维护
+⭐ 15,328 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/alphacep/vosk-api) · 组织维护
 
 **离线语音识别工具包：面向 20+ 语言的开发者 API**
 

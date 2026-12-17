@@ -1,6 +1,6 @@
 # lxcong/deepseek-harness-book
 
-⭐ 14 · CC-BY-SA-4.0 · 推送 2026-08-13 · [GitHub](https://github.com/lxcong/deepseek-harness-book) · 个人维护 · 中文 README
+⭐ 15 · CC-BY-SA-4.0 · 推送 2026-08-13 · [GitHub](https://github.com/lxcong/deepseek-harness-book) · 个人维护 · 中文 README
 
 **面向工程师的 DeepSeek Harness 源码解读开源书**
 

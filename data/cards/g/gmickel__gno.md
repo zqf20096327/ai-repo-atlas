@@ -1,6 +1,6 @@
 # gmickel/gno
 
-⭐ 117 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gmickel/gno) · [官网](https://www.gno.sh) · 个人维护
+⭐ 117 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gmickel/gno) · [官网](https://www.gno.sh) · 个人维护
 
 **本地知识库检索引擎：混合搜索、带引用回答、接入 AI 客户端**
 

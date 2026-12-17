@@ -1,6 +1,6 @@
 # abysssnare/lsp-model
 
-⭐ 13 · Kotlin · 推送 2026-07-23 · [GitHub](https://github.com/abysssnare/lsp-model) · [官网](https://aceguru-mjh.github.io/LSPatch-Noroot-modle) · 个人维护 · 中文 README
+⭐ 14 · Kotlin · 推送 2026-07-23 · [GitHub](https://github.com/abysssnare/lsp-model) · [官网](https://aceguru-mjh.github.io/LSPatch-Noroot-modle) · 个人维护 · 中文 README
 
 **20 个 Android Xposed 模块合集仓库，附 AI 开发指南与体检脚本**
 

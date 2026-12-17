@@ -1,6 +1,6 @@
 # rwilliamspbg-ops/Ghostlink
 
-⭐ 89 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rwilliamspbg-ops/Ghostlink) · [官网](https://rwilliamspbg-ops.github.io/Ghostlink/) · 个人维护
+⭐ 88 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rwilliamspbg-ops/Ghostlink) · [官网](https://rwilliamspbg-ops.github.io/Ghostlink/) · 个人维护
 
 **局域网异构机器组成分布式 LLM 推理集群，提供 OpenAI 兼容 API**
 

@@ -1,6 +1,6 @@
 # Ninnix/q36
 
-⭐ 104 · C · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
+⭐ 104 · C · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
 **本地推理引擎：在 Vulkan/Metal 设备运行特定 Qwen 模型**
 

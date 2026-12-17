@@ -1,6 +1,6 @@
 # Kitware/dive
 
-⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kitware/dive) · [官网](https://kitware.github.io/dive) · 组织维护
+⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Kitware/dive) · [官网](https://kitware.github.io/dive) · 组织维护
 
 **给研究人员提供视频/图像标注与 CV 算法运行的数据管理平台**
 

@@ -1,6 +1,6 @@
 # microsoft/copilot-for-eclipse
 
-⭐ 132 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/copilot-for-eclipse) · [官网](https://marketplace.eclipse.org/content/github-copilot) · 组织维护
+⭐ 132 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/copilot-for-eclipse) · [官网](https://marketplace.eclipse.org/content/github-copilot) · 组织维护
 
 **为 Eclipse IDE 提供代码补全与对话式 AI 编程助手的插件**
 

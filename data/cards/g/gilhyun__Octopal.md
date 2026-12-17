@@ -1,6 +1,6 @@
 # gilhyun/Octopal
 
-⭐ 14 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gilhyun/Octopal) · [官网](https://octopal.app) · 个人维护 · 中文 README
+⭐ 14 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gilhyun/Octopal) · [官网](https://octopal.app) · 个人维护 · 中文 README
 
 **多模型 AI agent 编排桌面应用：Claude/GPT/Ollama 协同群聊**
 

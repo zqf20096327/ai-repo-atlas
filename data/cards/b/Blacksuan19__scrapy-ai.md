@@ -1,6 +1,6 @@
 # Blacksuan19/scrapy-ai
 
-⭐ 43 · Python · MIT · 推送 2026-01-17 · [GitHub](https://github.com/Blacksuan19/scrapy-ai) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-01-17 · [GitHub](https://github.com/Blacksuan19/scrapy-ai) · 个人维护
 
 **给 Scrapy 开发者的 LLM 中间件：按 pydantic 模式抽取网页数据**
 

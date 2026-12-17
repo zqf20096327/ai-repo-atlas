@@ -1,6 +1,6 @@
 # currenjin/site-for-developers
 
-⭐ 1,241 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/currenjin/site-for-developers) · [官网](https://currenjin.github.io/site-for-developers/) · 个人维护 · 中文 README
+⭐ 1,242 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/currenjin/site-for-developers) · [官网](https://currenjin.github.io/site-for-developers/) · 个人维护 · 中文 README
 
 **面向开发入门者的开发资源书签清单（韩文）**
 

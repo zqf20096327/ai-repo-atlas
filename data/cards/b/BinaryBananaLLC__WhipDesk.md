@@ -1,6 +1,6 @@
 # BinaryBananaLLC/WhipDesk
 
-⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/BinaryBananaLLC/WhipDesk) · [官网](https://WhipDesk.com) · 组织维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/BinaryBananaLLC/WhipDesk) · [官网](https://WhipDesk.com) · 组织维护
 
 **从手机浏览器远程监控控制开发机上 AI 编码代理的工具**
 

@@ -1,6 +1,6 @@
 # bioimage-io/JDLL
 
-⭐ 37 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bioimage-io/JDLL) · [官网](https://github.com/bioimage-io/JDLL/wiki) · 组织维护
+⭐ 37 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bioimage-io/JDLL) · [官网](https://github.com/bioimage-io/JDLL/wiki) · 组织维护
 
 **Java 库：跨 DL 框架运行模型，供 Java 软件与脚本调用**
 

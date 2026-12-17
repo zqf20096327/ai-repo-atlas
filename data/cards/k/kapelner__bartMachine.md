@@ -1,6 +1,6 @@
 # kapelner/bartMachine
 
-⭐ 69 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 组织维护
+⭐ 69 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 组织维护
 
 **R 语言的 BART 贝叶斯加性回归树库，用于回归/分类与变量选择**
 

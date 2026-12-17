@@ -1,6 +1,6 @@
 # SimulaMet/SimpleAudit
 
-⭐ 35 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SimulaMet/SimpleAudit) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SimulaMet/SimpleAudit) · 组织维护
 
 **对 AI 系统做对抗性红队审计与安全评分的本地框架**
 

@@ -1,6 +1,6 @@
 # Offgrid-Research/awesome-abliterated-models
 
-⭐ 206 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · 组织维护
+⭐ 205 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · 组织维护
 
 **Abliterated 与无审查模型索引：查权重下载与基准排名**
 

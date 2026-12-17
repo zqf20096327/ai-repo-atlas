@@ -1,6 +1,6 @@
 # Xuepoo/carryctx
 
-⭐ 28 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xuepoo/carryctx) · [官网](https://carryctx.xuepoo.xyz) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Xuepoo/carryctx) · [官网](https://carryctx.xuepoo.xyz) · 个人维护 · 中文 README
 
 **本地优先的编码代理项目状态持久化与管理 CLI**
 

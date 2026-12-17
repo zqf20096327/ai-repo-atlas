@@ -1,6 +1,6 @@
 # docling-project/docling-java
 
-⭐ 144 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/docling-project/docling-java) · [官网](https://docling-project.github.io/docling-java/) · 组织维护
+⭐ 144 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/docling-project/docling-java) · [官网](https://docling-project.github.io/docling-java/) · 组织维护
 
 **Java 开发者使用的 Docling 文档解析 API**
 

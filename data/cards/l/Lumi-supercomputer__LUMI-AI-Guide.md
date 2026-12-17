@@ -1,6 +1,6 @@
 # Lumi-supercomputer/LUMI-AI-Guide
 
-⭐ 86 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Lumi-supercomputer/LUMI-AI-Guide) · 组织维护
+⭐ 85 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Lumi-supercomputer/LUMI-AI-Guide) · 组织维护
 
 **将机器学习应用迁移到 LUMI 超算的教程指南**
 

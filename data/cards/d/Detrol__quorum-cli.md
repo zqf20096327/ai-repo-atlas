@@ -1,6 +1,6 @@
 # Detrol/quorum-cli
 
-⭐ 135 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/Detrol/quorum-cli) · 个人维护
+⭐ 136 · Python · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/Detrol/quorum-cli) · 个人维护
 
 **让多个 LLM 在终端进行结构化辩论的多智能体 CLI**
 

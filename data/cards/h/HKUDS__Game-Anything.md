@@ -1,10 +1,10 @@
 # HKUDS/Game-Anything
 
-⭐ 7,891 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 8,202 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**把想学的知识交给 AI 变成可玩的浏览器小游戏**
+**把想学的知识变成可玩浏览器游戏的 AI 生成平台**
 
-一个 agent 原生的教育游戏平台：用户用一句话向 AI 编码助手描述学习目标，ga 工具链将其转化为规则中嵌入知识点的浏览器游戏，覆盖数学、物理、语言、经济等 10 个学科、21 款游戏，并有 GameHub 门户、双语搜索、离线导出与 mod 下载。同时提供 ga verify 自动试玩检查、ga arena 对战评分，以及 PettingZoo/VecEnv 等接口让 AI agent 在同一规则下训练。通过 npx 一条命令安装，由 AI 编码助手驱动构建。
+Game-Anything 通过编码代理将任意学习主题转化为交互式浏览器游戏，内置 22 款覆盖数学、物理、生命科学等 10 个领域的教学游戏，并提供 GameHub 游戏目录。生成流程含设计评审、美术生成（ga art）、自动化验收测试（ga verify，可模拟键盘/触控游玩并检查音频）；同时提供 PettingZoo/VecEnv 接口与 ga arena 用于在相同游戏上训练和评估 RL 策略。安装通过 npm 一条命令完成，要求 Node.js 20.10+ 与 Python 3.10+，支持 native/guided 两种生成模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一条 npx 命令初始化项目，AI 编码助手把学习目标生成为浏览器游戏
-- 21 款学科游戏集中在 GameHub，支持中英双语搜索与教师可分发的单文件离线导出
-- ga verify 自动以键盘/触控试玩游戏并检查声音、控件与关卡决策变化
-- 游戏可作为 RL 环境：PettingZoo/VecEnv 适配与 ga arena 对战评分
+- npx 一条命令初始化项目，自动配置 Chromium、Python 环境与 FFmpeg
+- ga verify 自动化验收：模拟键鼠/触控游玩、监听音频、检查关卡决策差异
+- 提供 PettingZoo/VecEnv 接口与 ga arena，可在游戏上训练并对比 RL 策略
+- ga art 提供离线美术资产库与 sprite sheet 生成，可选图像/视频生成服务
 
 ## 适用场景
 
-- 想通过做决策而非刷题来学算法、乐理或法庭证据规则
-- 老师让 AI 生成一个面向自己课程的小游戏并离线发给学生
-- 给自己的 AI 编码助手（Claude Code/Cursor 等）提供游戏构建技能
-- 把同一批游戏当作强化学习训练与评测环境
+- 把算法、乐理、法学等课程概念做成互动小游戏辅助教学
+- 教师用 ga export 把游戏打包成单文件离线分发给学生
+- 在生成的游戏环境中训练和对比强化学习策略
+- 用编码代理按 native/guided 模式自制学科游戏并上架 GameHub
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L111:  Describe your learning goal to your AI coding assistant. With Game-Anything, it turns the goal into a browser gam
-> L124: Every game is also an environment where AI agents train under the same rules. See AI Practice.
+> L46: Explore these subjects in 22 browser games.
+> L82:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new f
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3e26f3d8e038` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9626153e5857` · [字段定义](../../DATASET.md)*

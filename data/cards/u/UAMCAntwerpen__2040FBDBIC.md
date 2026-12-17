@@ -1,6 +1,6 @@
 # UAMCAntwerpen/2040FBDBIC
 
-⭐ 11 · Jupyter Notebook · 推送 2026-11-30 · [GitHub](https://github.com/UAMCAntwerpen/2040FBDBIC) · 组织维护
+⭐ 11 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/UAMCAntwerpen/2040FBDBIC) · 组织维护
 
 **安特卫普大学化学信息学与计算药物设计课程材料**
 

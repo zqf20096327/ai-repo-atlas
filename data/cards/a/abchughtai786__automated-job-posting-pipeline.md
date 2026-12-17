@@ -1,6 +1,6 @@
 # abchughtai786/automated-job-posting-pipeline
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/abchughtai786/automated-job-posting-pipeline) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给求职者聚合职位并经 AI 筛选后发布的 Node.js 流水线**
 
@@ -11,7 +11,7 @@ Node.js 流水线，从公司招聘页与职位板 RSS 采集入门级职位和�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

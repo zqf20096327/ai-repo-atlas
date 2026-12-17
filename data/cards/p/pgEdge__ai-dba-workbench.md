@@ -1,6 +1,6 @@
 # pgEdge/ai-dba-workbench
 
-⭐ 52 · Go · PostgreSQL · 推送 2026-12-15 · [GitHub](https://github.com/pgEdge/ai-dba-workbench) · [官网](https://docs.pgedge.com/ai-dba-workbench) · 组织维护
+⭐ 53 · Go · PostgreSQL · 推送 2026-12-17 · [GitHub](https://github.com/pgEdge/ai-dba-workbench) · [官网](https://docs.pgedge.com/ai-dba-workbench) · 组织维护
 
 **给 PostgreSQL DBA 的监控管理台：可选 AI 代理辅助诊断**
 

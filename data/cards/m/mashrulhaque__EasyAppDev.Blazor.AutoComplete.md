@@ -1,6 +1,6 @@
 # mashrulhaque/EasyAppDev.Blazor.AutoComplete
 
-⭐ 20 · C# · 推送 2025-12-21 · [GitHub](https://github.com/mashrulhaque/EasyAppDev.Blazor.AutoComplete) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Blazor 自动补全组件，含 AI 语义搜索与 OData/向量库集成**
 

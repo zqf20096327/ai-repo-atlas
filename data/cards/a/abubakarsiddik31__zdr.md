@@ -1,6 +1,6 @@
 # abubakarsiddik31/zdr
 
-⭐ 34 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/abubakarsiddik31/zdr) · [官网](https://abubakar-siddik.com/guides/zero-data-retention-llm-providers) · 个人维护
+⭐ 34 · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/abubakarsiddik31/zdr) · [官网](https://abubakar-siddik.com/guides/zero-data-retention-llm-providers) · 个人维护
 
 **LLM API 零数据保留（ZDR）知识参考：查各供应商政策**
 

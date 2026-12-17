@@ -1,6 +1,6 @@
 # M-Pineapple/member-berries-apple-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/M-Pineapple/member-berries-apple-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/member-berries-apple-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/M-Pineapple/member-berries-apple-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/member-berries-apple-mcp) · 个人维护
 
 **让 MCP 客户端读写 Apple 日历/备忘录/提醒事项的 macOS MCP 服务器**
 

@@ -1,6 +1,6 @@
 # AMC-official/Ollama-tui
 
-⭐ 3 · Go · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/AMC-official/Ollama-tui) · [官网](https://github.com/AMC-official/Ollama-tui/releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Ollama 提供键盘优先的终端聊天客户端（TUI）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

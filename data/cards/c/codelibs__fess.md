@@ -1,6 +1,6 @@
 # codelibs/fess
 
-⭐ 1,163 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/codelibs/fess) · [官网](https://fess.codelibs.org) · 组织维护 · 中文 README
+⭐ 1,166 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/codelibs/fess) · [官网](https://fess.codelibs.org) · 组织维护 · 中文 README
 
 **自托管企业搜索服务器：爬取多源数据提供全文与站内搜索**
 

@@ -1,6 +1,6 @@
 # dososo/HarmonyOS-Design
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/dososo/HarmonyOS-Design) · 个人维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/dososo/HarmonyOS-Design) · 个人维护 · 中文 README
 
 **面向 AI Agent 的 HarmonyOS/ArkUI 设计规则与 Skill 库及评测基线**
 

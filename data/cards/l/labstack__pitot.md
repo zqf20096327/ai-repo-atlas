@@ -1,6 +1,6 @@
 # labstack/pitot
 
-⭐ 198 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/labstack/pitot) · [官网](https://pitot.dev) · 组织维护
+⭐ 201 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/labstack/pitot) · [官网](https://pitot.dev) · 组织维护
 
 **单二进制可观测平台：接收 OTLP、存 Parquet、用 DuckDB 查询**
 

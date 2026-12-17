@@ -1,6 +1,6 @@
 # XiaomingX/awesome-ai-tools-for-game-dev
 
-⭐ 32 · Apache-2.0 · 推送 2026-02-03 · [GitHub](https://github.com/XiaomingX/awesome-ai-tools-for-game-dev) · [官网](https://twitter.com/seclink) · 个人维护 · 中文 README
+⭐ 33 · Apache-2.0 · 推送 2026-02-03 · [GitHub](https://github.com/XiaomingX/awesome-ai-tools-for-game-dev) · [官网](https://twitter.com/seclink) · 个人维护 · 中文 README
 
 **游戏开发 AI 工具策展清单：按 10 类工作流收录工具**
 

@@ -1,6 +1,6 @@
 # ckksml/ckksml
 
-⭐ 3 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/ckksml/ckksml) · [官网](https://ckksml.org) · 个人维护
+⭐ 14 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/ckksml/ckksml) · [官网](https://ckksml.org) · 个人维护
 
 **隐私场景下的加密推理库：CKKS 密文上运行 sklearn/XGBoost/PyTorch 模型**
 

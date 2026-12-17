@@ -1,6 +1,6 @@
 # jedzqer/manga-translator-android
 
-⭐ 618 · Kotlin · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jedzqer/manga-translator-android) · 个人维护 · 中文 README
+⭐ 620 · Kotlin · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jedzqer/manga-translator-android) · 个人维护 · 中文 README
 
 **给漫画读者的安卓翻译 App：气泡检测、OCR 与 AI 译文覆盖原图**
 

@@ -1,6 +1,6 @@
 # deathbyknowledge/gsv
 
-⭐ 136 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/deathbyknowledge/gsv) · [官网](https://ship.space) · 个人维护
+⭐ 136 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/deathbyknowledge/gsv) · [官网](https://ship.space) · 个人维护
 
 **开源个人 AI agent 及其自托管运行时，可接入你的设备代办事**
 

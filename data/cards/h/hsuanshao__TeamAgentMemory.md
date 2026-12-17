@@ -1,6 +1,6 @@
 # hsuanshao/TeamAgentMemory
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/hsuanshao/TeamAgentMemory) · 个人维护 · 中文 README
+⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/hsuanshao/TeamAgentMemory) · 个人维护 · 中文 README
 
 **自托管团队级 AI agent 长期记忆服务（Rust）**
 

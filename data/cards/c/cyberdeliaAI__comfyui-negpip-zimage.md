@@ -1,6 +1,6 @@
 # cyberdeliaAI/comfyui-negpip-zimage
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/cyberdeliaAI/comfyui-negpip-zimage) · [官网](https://cyberdelia.nl/) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cyberdeliaAI/comfyui-negpip-zimage) · [官网](https://cyberdelia.nl/) · 组织维护
 
 **ComfyUI 单节点：为多模型提供 NegPiP 负向提示词加权**
 

@@ -1,6 +1,6 @@
 # Eternaldeath/AIProductHome
 
-⭐ 1,192 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Eternaldeath/AIProductHome) · [官网](https://eternaldeath.github.io/AIProductHome/) · 个人维护 · 中文 README
+⭐ 1,191 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Eternaldeath/AIProductHome) · [官网](https://eternaldeath.github.io/AIProductHome/) · 个人维护 · 中文 README
 
 **面向普通用户收录各类 AI 工具与产品的中文索引清单**
 

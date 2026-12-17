@@ -1,6 +1,6 @@
 # tech-team-up/techteamup
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tech-team-up/techteamup) · [官网](https://techteamup.com) · 组织维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tech-team-up/techteamup) · [官网](https://techteamup.com) · 组织维护
 
 **自托管的任务管理工具：为人与 AI agent 协作记录工作**
 

@@ -1,6 +1,6 @@
 # NX-AI/KronLSTM
 
-⭐ 66 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/NX-AI/KronLSTM) · 组织维护
+⭐ 66 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NX-AI/KronLSTM) · 组织维护
 
 **KronLSTM：线性注意力模型与 Triton 内核，服务长上下文建模**
 

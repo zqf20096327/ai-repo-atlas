@@ -1,6 +1,6 @@
 # seed-forge/harness-ai-kit
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/seed-forge/harness-ai-kit) · [官网](https://pypi.org/project/harness-ai-kit/) · 组织维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/seed-forge/harness-ai-kit) · [官网](https://pypi.org/project/harness-ai-kit/) · 组织维护 · 中文 README
 
 **AI agent 资产的包管理器：跨运行时可复现安装技能与工具**
 

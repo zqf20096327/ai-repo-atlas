@@ -1,6 +1,6 @@
 # atcXiGua/ai-frontier-forge
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/atcXiGua/ai-frontier-forge) · [官网](https://atcxigua.github.io/ai-frontier-forge/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/atcXiGua/ai-frontier-forge) · [官网](https://atcxigua.github.io/ai-frontier-forge/) · 个人维护 · 中文 README
 
 **给 AI Agent 工程学习者的结构化知识库与模拟面试台**
 

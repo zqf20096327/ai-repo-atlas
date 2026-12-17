@@ -1,6 +1,6 @@
 # KITEG21/holly-manager
 
-⭐ 5 · Python · 推送 2026-11-22 · [GitHub](https://github.com/KITEG21/holly-manager) · 个人维护
+⭐ 6 · Python · 推送 2026-11-22 · [GitHub](https://github.com/KITEG21/holly-manager) · 个人维护
 
 **面向软件外包机构的 AI 项目经理：从客户洽谈交付到工时预测**
 

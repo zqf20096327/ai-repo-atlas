@@ -1,6 +1,6 @@
 # MiddlePathLabs/gufo-dashboard
 
-⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MiddlePathLabs/gufo-dashboard) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MiddlePathLabs/gufo-dashboard) · 个人维护
 
 **本地统计面板与代理，为 Gufo 推理服务器记录用量与延迟**
 

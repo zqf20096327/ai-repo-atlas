@@ -1,10 +1,10 @@
 # pydantic/pydantic-ai
 
-⭐ 21,725 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pydantic/pydantic-ai) · [官网](https://pydantic.dev/pydantic-ai) · 组织维护
+⭐ 21,754 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pydantic/pydantic-ai) · [官网](https://pydantic.dev/pydantic-ai) · 组织维护
 
-**Python 开发者的类型化 AI agent SDK：接入各模型构建代理应用**
+**Python 类型安全 AI Agent SDK：构建与运行多模型 Agent**
 
-Pydantic AI 是一个 Python AI SDK，提供类型化的 agent 循环，支持函数工具、结构化输出与依赖注入；同一 agent 可运行于终端、Web 前端、语音会话、持久化工作流引擎等前端。附带 Harness 能力集（记忆、护栏、子代理、规划等）、Pydantic Evals 评测、Graph 控制流，以及基于 OpenTelemetry 的可观测性。安装通过 uv/pip 从 PyPI 完成，内置 'test' 模型可不带 API key 启动。配套商业组件 Logfire 与 Gateway 另行提供。
+Pydantic AI 是一个 Python AI SDK，提供带类型标注的 Agent 循环，模型可通过字符串切换并支持失败回退。同一 Agent 定义可运行于 Web 前端、终端、语音会话、后台队列或 GitHub Actions。通过能力（capability）机制组合工具、指令与模型设置；配套 Harness 提供记忆、子 Agent、持久化等能力，Pydantic Evals 支持对输出与工具调用轨迹评分，Pydantic Graph 提供图式控制流，另含图像生成与 embeddings 接口。安装通过 uv/pip 从 PyPI 进行，无需 API key 即可用内置 'test' 模型开始。
 
 ## 筛选速览
 
@@ -26,27 +26,26 @@ Pydantic AI 是一个 Python AI SDK，提供类型化的 agent 循环，支持�
 
 ## 能力要点
 
-- 类型化端到端：结构化输出、类型化依赖注入与工具签名校验
-- 模型以字符串切换，支持故障回退，不锁定单一厂商
-- 能力（capability）机制组合工具、指令与设置，可组装成完整 agent
-- 十种持久化执行引擎集成（Temporal、DBOS、Prefect 等）
+- 任一模型通过字符串切换，支持 provider 失败时的回退
+- 结构化输出、类型化依赖注入与工具参数校验
+- Realtime 语音会话（OpenAI Realtime、Gemini Live、Azure、xAI Grok Voice）
+- 十种持久化执行引擎（Temporal、DBOS、Prefect 等）
 
 ## 适用场景
 
-- 用 Python 构建带类型校验的结构化数据抽取 agent
-- 把 agent 部署到后台队列做可恢复的长时任务
-- 给 agent 加实时语音或图像生成前端
-- 在终端运行 coding agent（Pax TUI）
+- 用类型化 Agent 从文本中提取并校验结构化数据
+- 构建可 survives 重启的长时运行多 Agent 工作流
+- 把同一个 Agent 接入终端 TUI、Web 聊天或实时语音
+- 对 Agent 的最终输出和工具调用轨迹做数据集/线上评测
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: **Pydantic AI** is the Python AI SDK: a typed, extensible agent loop with every model a string swap away, and anoth
 > L164: - **Any model, one Python API.** Virtually every model and provider (OpenAI, Anthropic, Google, Bedrock, Azure AI 
-> L206: - Pydantic AI: the type-safe AI SDK
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3e0fd0947b67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `956c7026b47b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # xuorig/orbital
 
-⭐ 21 · Rust · 推送 2026-12-08 · [GitHub](https://github.com/xuorig/orbital) · [官网](https://xuorig.github.io/orbital/) · 个人维护
+⭐ 21 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/xuorig/orbital) · [官网](https://xuorig.github.io/orbital/) · 个人维护
 
 **Rex 终端的 AI agent 代码评审侧栏：读 diff、写行内评论、回传给 agent**
 

@@ -1,6 +1,6 @@
 # SteelUnion/dsh-confirm-gate
 
-⭐ 87 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SteelUnion/dsh-confirm-gate) · [官网](https://github.com/SteelUnion/dsh-confirm-gate#readme) · 组织维护 · 中文 README
+⭐ 86 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SteelUnion/dsh-confirm-gate) · [官网](https://github.com/SteelUnion/dsh-confirm-gate#readme) · 组织维护 · 中文 README
 
 **DSH 智能体插管插件：按轮计数持续操作，超限需用户确认**
 

@@ -1,6 +1,6 @@
 # vfeofanov/mantis
 
-⭐ 166 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/vfeofanov/mantis) · 组织维护
+⭐ 167 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/vfeofanov/mantis) · 组织维护
 
 **时间序列分类的轻量基础模型库**
 

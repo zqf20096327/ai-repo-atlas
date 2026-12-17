@@ -1,6 +1,6 @@
 # tinjakr/mometal
 
-⭐ 40 · Objective-C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tinjakr/mometal) · 个人维护
+⭐ 41 · Objective-C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tinjakr/mometal) · 个人维护
 
 **面向 Apple Silicon 的本地 LLM 推理引擎，ANE+GPU 协同**
 

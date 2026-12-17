@@ -1,6 +1,6 @@
 # Pipelex/cocode
 
-⭐ 21 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Pipelex/cocode) · [官网](https://pypi.org/project/cocode/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Pipelex/cocode) · [官网](https://pypi.org/project/cocode/) · 组织维护
 
 **将代码仓库转为文本并用 AI 流水线做文档与分析的 CLI**
 

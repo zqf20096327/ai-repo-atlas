@@ -1,6 +1,6 @@
 # gorango/flowcraft
 
-⭐ 218 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/gorango/flowcraft) · [官网](http://flowcraft.js.org/) · 个人维护
+⭐ 219 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/gorango/flowcraft) · [官网](http://flowcraft.js.org/) · 个人维护
 
 **轻量零依赖的 TypeScript 工作流引擎，编排业务流程与 AI agent**
 

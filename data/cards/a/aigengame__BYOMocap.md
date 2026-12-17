@@ -1,6 +1,6 @@
 # aigengame/BYOMocap
 
-⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/aigengame/BYOMocap) · 组织维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aigengame/BYOMocap) · 组织维护 · 中文 README
 
 **游戏开发者用 AI 视频生成免服装动作捕捉，导出游戏可用 3D 动画**
 

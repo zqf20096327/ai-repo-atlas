@@ -1,6 +1,6 @@
 # PGshen/thinking-map
 
-⭐ 188 · Go · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/PGshen/thinking-map) · [官网](https://thinking.zero-zero.cc) · 个人维护 · 中文 README
+⭐ 187 · Go · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/PGshen/thinking-map) · [官网](https://thinking.zero-zero.cc) · 个人维护 · 中文 README
 
 **把 AI 思考过程转为可视化思维导图、可随时干预的问题解决助手**
 

@@ -1,6 +1,6 @@
 # jjang-ai/vmlx
 
-⭐ 936 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
+⭐ 940 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
 
 **Apple Silicon 上的自托管 MLX 推理服务器，兼容 OpenAI/Anthropic/Ollama API**
 

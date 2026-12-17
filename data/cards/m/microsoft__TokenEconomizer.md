@@ -1,10 +1,10 @@
 # microsoft/TokenEconomizer
 
-⭐ 9,305 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
+⭐ 9,385 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
 
-**给编码 agent 降本的开源插件：按仓库经验削减会话浪费**
+**为编码 Agent 会话做黑盒成本控制的插件**
 
-面向 Claude Code、Codex、GitHub Copilot CLI 与 Pi 的插件（另支持多个实验性宿主），通过三种机制降低编码 agent 在常用仓库中的运行成本：micro-skills 记录仓库构建/命令事实并注入会话开头；tool pruning 在工具连续未被使用后经 agent 自身设置移除；failure-loop intervention 由 judge 模型检测卡住的回合并注入改向提示，不主动终止回合。无需自身 API key，模型调用经宿主 agent 计费，学习内容存于本机 ~/.tokeneconomizer。各机制可独立开关，插件失败时会话照常进行。
+以插件形式为 Claude Code、Codex、GitHub Copilot CLI、Pi 等 Agent 提供成本控制，不修改 Agent 本身。通过三种机制削减重复开销：micro-skills 从跨会话重复失败与周期性模型审查中沉淀仓库事实并在会话开始注入；tool pruning 经多个会话未使用后从 Agent 自身设置中移除工具；failure-loop intervention 用 judge 模型判断卡死并注入改道提示，不代用户终止回合。模型调用复用用户已有登录，学习内容存于本地 ~/.tokeneconomizer，各机制可单独开关。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- micro-skills：跨会话累积仓库事实，经三次会话确认后注入、被反驳时撤下
-- tool pruning：按使用统计移除长期未用工具，一条命令可恢复
-- failure-loop intervention：judge 模型检测失败循环并注入改向提示
-- 支持 Claude Code/Codex/Copilot CLI/Pi 及六个实验性宿主，无需独立 API key
+- micro-skills：从重复失败与每 k 会话的模型审查中学习仓库事实，被后续会话矛盾即丢弃
+- tool pruning：按未使用次数与会话数阈值移除工具定义，可一键恢复
+- failure-loop intervention：judge 模型以阈值判定卡死并注入改道提示，最多 r 次
+- 以缓存计价统计成本并计入插件自身模型调用，数据留在本机
 
 ## 适用场景
 
-- 在同一仓库反复使用编码 agent 时降低重复成本
-- 裁剪团队工作流中从不被使用的工具定义
-- 拦截 agent 反复撞同一报错的卡住回合
+- 在同一仓库反复使用编码 Agent 时降低重复 token 开销
+- 防止 Agent 会话陷入重复失败的循环
+- 减少每个请求携带的未使用工具定义
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L33: TokenEconomizer makes coding agents cheaper to run in the repositories you work in often,
 > L57: TokenEconomizer is a plugin for **Claude Code**, **Codex**, the **GitHub Copilot CLI** and **Pi**,
-> L102: You need one of these agents, signed in any way it supports, and Python 3.10 or newer on
+> L88: rediscovered, the same unused tools sent, the same kinds of failing loops. TokenEconomizer leaves
+> L89: the agent's model, weights and code alone and learns across a repository's sessions instead of
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f36e51b3f9aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b962d11d5454` · [字段定义](../../DATASET.md)*

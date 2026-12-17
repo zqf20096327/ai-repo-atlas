@@ -1,6 +1,6 @@
 # nodemode-dev/Comfy-FormBridge-Suite
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nodemode-dev/Comfy-FormBridge-Suite) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nodemode-dev/Comfy-FormBridge-Suite) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
 
 **让 Form 系列应用调用自有 ComfyUI 服务器的节点包**
 

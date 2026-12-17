@@ -1,6 +1,6 @@
 # southleft/design-systems-mcp
 
-⭐ 231 · TypeScript · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/southleft/design-systems-mcp) · [官网](https://design-systems-mcp.southleft.com/) · 个人维护
+⭐ 232 · TypeScript · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/southleft/design-systems-mcp) · [官网](https://design-systems-mcp.southleft.com/) · 个人维护
 
 **给 AI 编码工具的设计系统知识库 MCP 服务器**
 

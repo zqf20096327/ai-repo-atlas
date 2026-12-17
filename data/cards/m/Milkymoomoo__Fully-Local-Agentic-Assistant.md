@@ -1,6 +1,6 @@
 # Milkymoomoo/Fully-Local-Agentic-Assistant
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant) · [官网](https://milkymoomoo.github.io/Fully-Local-Agentic-Assistant/) · 个人维护
+⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant) · [官网](https://milkymoomoo.github.io/Fully-Local-Agentic-Assistant/) · 个人维护
 
 **无 Google 服务的全离线 Android 语音 AI 助手**
 

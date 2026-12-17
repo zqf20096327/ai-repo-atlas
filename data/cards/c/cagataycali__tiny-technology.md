@@ -1,6 +1,6 @@
 # cagataycali/tiny-technology
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/cagataycali/tiny-technology) · [官网](https://tiny.technology) · 个人维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/cagataycali/tiny-technology) · [官网](https://tiny.technology) · 个人维护
 
 **通过对话创建个人 AI 的平台：每个 AI 有 URL、记忆、设备载体与钱包**
 

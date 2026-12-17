@@ -1,6 +1,6 @@
 # bloodworks-io/phlox
 
-⭐ 119 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bloodworks-io/phlox) · [官网](https://phlox.bloodworks.io) · 组织维护
+⭐ 118 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bloodworks-io/phlox) · [官网](https://phlox.bloodworks.io) · 组织维护
 
 **本地优先的 AI 医疗记录工具：为临床医生自动生成与核验诊疗笔记**
 

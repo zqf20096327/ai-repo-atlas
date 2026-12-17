@@ -1,6 +1,6 @@
 # mickelsamuel/migrationpilot
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/mickelsamuel/migrationpilot) · [官网](https://migrationpilot.dev) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mickelsamuel/migrationpilot) · [官网](https://migrationpilot.dev) · 个人维护
 
 **给开发者拦截不安全 PostgreSQL 迁移的 CLI linter**
 

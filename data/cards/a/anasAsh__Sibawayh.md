@@ -1,6 +1,6 @@
 # anasAsh/Sibawayh
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/anasAsh/Sibawayh) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/anasAsh/Sibawayh) · 个人维护
 
 **让 AI agent 写出规范阿拉伯语并在回答前自查的技能与校对器**
 

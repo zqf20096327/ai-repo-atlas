@@ -1,6 +1,6 @@
 # vinayakgavariya/techfest-2026-iitb-workshop
 
-⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vinayakgavariya/techfest-2026-iitb-workshop) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vinayakgavariya/techfest-2026-iitb-workshop) · 个人维护
 
 **面向初学者的 RAG/MCP/AI agent 纯 Python 工作坊**
 

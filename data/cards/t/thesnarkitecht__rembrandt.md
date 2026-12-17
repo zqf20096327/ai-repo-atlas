@@ -1,6 +1,6 @@
 # thesnarkitecht/rembrandt
 
-⭐ 227 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/thesnarkitecht/rembrandt) · 个人维护
+⭐ 228 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/thesnarkitecht/rembrandt) · 个人维护
 
 **面向摄影者的免费本地照片编辑器：RAW、蒙版与端侧 AI**
 

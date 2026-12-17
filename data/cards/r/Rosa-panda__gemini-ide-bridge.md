@@ -1,6 +1,6 @@
 # Rosa-panda/gemini-ide-bridge
 
-⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-03-17 · [GitHub](https://github.com/Rosa-panda/gemini-ide-bridge) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Rosa-panda/gemini-ide-bridge) · 个人维护 · 中文 README
 
 **把 Gemini 网页接入本地文件系统的 Chrome 插件**
 

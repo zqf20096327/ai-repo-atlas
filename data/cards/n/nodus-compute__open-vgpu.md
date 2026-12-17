@@ -1,6 +1,6 @@
 # nodus-compute/open-vgpu
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/nodus-compute/open-vgpu) · [官网](https://nodus-compute.ai) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nodus-compute/open-vgpu) · [官网](https://nodus-compute.ai) · 组织维护
 
 **为 GPU 所有者提供本地 GPU 虚拟化切片与 AI 训练推理编排**
 

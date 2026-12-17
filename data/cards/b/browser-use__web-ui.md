@@ -1,6 +1,6 @@
 # browser-use/web-ui
 
-⭐ 16,693 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/browser-use/web-ui) · [官网](https://browser-use.com) · 组织维护
+⭐ 16,696 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/browser-use/web-ui) · [官网](https://browser-use.com) · 组织维护
 
 **基于 Gradio 的浏览器 AI Agent Web 界面**
 

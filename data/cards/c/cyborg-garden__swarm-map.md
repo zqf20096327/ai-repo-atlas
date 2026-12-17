@@ -1,6 +1,6 @@
 # cyborg-garden/swarm-map
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cyborg-garden/swarm-map) · [官网](https://nimbleco.ai) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cyborg-garden/swarm-map) · [官网](https://nimbleco.ai) · 组织维护
 
 **多租户异构 agent 运行时（Hermes/Letta）的统一管理编排平台**
 

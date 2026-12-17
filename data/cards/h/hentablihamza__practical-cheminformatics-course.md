@@ -1,6 +1,6 @@
 # hentablihamza/practical-cheminformatics-course
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hentablihamza/practical-cheminformatics-course) · 个人维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hentablihamza/practical-cheminformatics-course) · 个人维护
 
 **面向计算药物发现初学者的 12 节化学信息学实操教程**
 

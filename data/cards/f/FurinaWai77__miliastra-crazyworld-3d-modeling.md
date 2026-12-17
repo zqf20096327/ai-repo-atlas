@@ -1,6 +1,6 @@
 # FurinaWai77/miliastra-crazyworld-3d-modeling
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/FurinaWai77/miliastra-crazyworld-3d-modeling) · [官网](https://github.com/FurinaWai77/miliastra-crazyworld-3d-modeling) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/FurinaWai77/miliastra-crazyworld-3d-modeling) · [官网](https://github.com/FurinaWai77/miliastra-crazyworld-3d-modeling) · 个人维护
 
 **给 AI 助手的《原神》千星奇域 3D 建模 Skill**
 

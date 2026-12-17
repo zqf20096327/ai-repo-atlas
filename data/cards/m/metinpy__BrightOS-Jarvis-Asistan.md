@@ -1,6 +1,6 @@
 # metinpy/BrightOS-Jarvis-Asistan
 
-⭐ 23 · Python · 推送 2026-03-17 · [GitHub](https://github.com/metinpy/BrightOS-Jarvis-Asistan) · 个人维护
+⭐ 22 · Python · 推送 2026-03-17 · [GitHub](https://github.com/metinpy/BrightOS-Jarvis-Asistan) · 个人维护
 
 **基于 BrightOS 的语音 AI 个人助理：控制系统与应用执行任务**
 

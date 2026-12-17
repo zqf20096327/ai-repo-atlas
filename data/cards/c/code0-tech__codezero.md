@@ -1,6 +1,6 @@
 # code0-tech/codezero
 
-⭐ 67 · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/code0-tech/codezero) · [官网](https://codezero.build) · 组织维护
+⭐ 68 · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/code0-tech/codezero) · [官网](https://codezero.build) · 组织维护
 
 **面向团队的开源可视化自动化/无代码后端平台，AI 辅助搭建流程**
 

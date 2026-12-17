@@ -1,6 +1,6 @@
 # aws-neuron/torch-neuronx
 
-⭐ 142 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/aws-neuron/torch-neuronx) · [官网](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/torch/index.html) · 组织维护
+⭐ 143 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/aws-neuron/torch-neuronx) · [官网](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/torch/index.html) · 组织维护
 
 **给开发者在 AWS Trainium 芯片上运行/训练 PyTorch 模型的后端**
 

@@ -1,10 +1,10 @@
 # langgenius/dify
 
-⭐ 163,140 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
+⭐ 163,236 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
 
-**团队构建 Agent 工作流与 RAG 应用的低代码协作平台**
+**团队构建 AI agent 与 RAG 应用的可视化工作区平台**
 
-Dify 提供可视化编辑器连接模型、工具与数据，构建 Agent、工作流、RAG 知识库问答与 Chatflow，并发布为 Web 应用或 API。支持接入托管模型与自运行模型、MCP 服务器与自定义 API，Agent 在沙箱中执行命令与文件操作，另提供运行日志、token 用量监控及 Opik/Langfuse/Arize Phoenix 追踪。可云端使用、VPC 部署或以 Docker Compose 自托管（社区版），企业版提供 SSO、角色权限与支持服务。
+开源 LLM 应用开发平台：通过可视化编辑器连接模型、工具与数据，构建工作流、Agent、RAG 知识库问答、聊天流等应用，可发布为 Web 应用、嵌入聊天机器人或通过 API 调用。支持 MCP 服务器与自有 API 接入、Agent 沙箱执行、文档导入与分块索引、按调度或 webhook 触发，并提供运行日志、token 用量与 Langfuse/Opik 等追踪集成。可云端使用或经 Docker Compose 自托管，最低 2 CPU/4GiB RAM；企业版提供 SSO 与权限管理。
 
 ## 筛选速览
 
@@ -26,27 +26,27 @@ Dify 提供可视化编辑器连接模型、工具与数据，构建 Agent、工
 
 ## 能力要点
 
-- 可视化编辑器构建工作流、Agent、RAG 管线与 Chatflow
-- Agent 可连接 MCP 服务器与自定义 API，在沙箱中运行命令和处理文件
-- 文档导入、分块索引配置与检索段落测试的知识库管线
-- Docker Compose 自托管；提供运行日志、token 用量与第三方追踪
+- 可视化编辑器构建工作流、Agent、RAG 与聊天流
+- Agent 支持 MCP 服务器、自有 API 与沙箱内命令执行
+- 知识库支持文件/网页导入、分块索引与检索测试
+- 云端、VPC 或 Docker Compose 自托管部署
 
 ## 适用场景
 
-- 把文档转成支持工单自动回复或客服知识库助手
-- 搭建可跨轮次记忆上下文的聊天应用
-- 以定时任务或 webhook 触发自动化工作流
-- 对比不同模型与 prompt 的输出效果
+- 把文档变成可问答的客服助手
+- 把工单自动转为草拟回复并按主题路由
+- 同一提示词对比多个托管或本地模型的效果
+- 为团队提供从原型到生产的 AI 应用工作区
 
 ## 场景标签
 
-`工作流自动化` `RAG` `文档问答` · 领域:效率与自动化
+`聊天机器人` `RAG` `工作流自动化` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API.
 > L36: Workflows · Agents · Knowledge & RAG · Chatflows · Models · Publishing
-> L46: Ask an agent to compare travel options and save a report. Give it skills and connect MCP servers or your own APIs. 
+> L75: You need at least 2 CPU cores and 4 GiB of RAM, a running Docker daemon, Docker Compose v2.35.0 or later, and OpenS
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2334c9be6cae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `52cf2a2a2c8b` · [字段定义](../../DATASET.md)*

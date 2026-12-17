@@ -1,6 +1,6 @@
 # LuizPiccini/tokenpace
 
-⭐ 10 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/LuizPiccini/tokenpace) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LuizPiccini/tokenpace) · 个人维护
 
 **为多 AI 订阅用户排序配额使用进度，避免额度浪费**
 

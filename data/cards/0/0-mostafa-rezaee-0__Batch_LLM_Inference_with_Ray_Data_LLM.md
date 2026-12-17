@@ -1,6 +1,6 @@
 # 0-mostafa-rezaee-0/Batch_LLM_Inference_with_Ray_Data_LLM
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-02-12 · [GitHub](https://github.com/0-mostafa-rezaee-0/Batch_LLM_Inference_with_Ray_Data_LLM) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0-mostafa-rezaee-0/Batch_LLM_Inference_with_Ray_Data_LLM) · 个人维护
 
 **面向 ML 工程师的 Ray Data LLM 批量推理教程模板仓库**
 

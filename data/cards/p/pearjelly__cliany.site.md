@@ -1,6 +1,6 @@
 # pearjelly/cliany.site
 
-⭐ 10 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pearjelly/cliany.site) · [官网](https://www.cliany.site) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把重复浏览器操作录制成可复用 CLI 命令的自动化框架**
 
@@ -11,7 +11,7 @@ cliany-site 通过 Chrome CDP 观察页面 AXTree，借助 LLM（Claude/GPT-4o�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

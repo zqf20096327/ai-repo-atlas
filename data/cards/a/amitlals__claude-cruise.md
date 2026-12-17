@@ -1,6 +1,6 @@
 # amitlals/claude-cruise
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/amitlals/claude-cruise) · [官网](https://amitlals.github.io/claude-cruise/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/amitlals/claude-cruise) · [官网](https://amitlals.github.io/claude-cruise/) · 个人维护
 
 **给 Claude Code 用户的本地代理：自动切换后备模型避免触发限流**
 

@@ -1,6 +1,6 @@
 # PrashnaLabs/aether
 
-⭐ 9 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PrashnaLabs/aether) · [官网](https://aether.prashnalabs.com) · 组织维护
+⭐ 9 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/PrashnaLabs/aether) · [官网](https://aether.prashnalabs.com) · 组织维护
 
 **在一款原生桌面 GUI 中并行运行多个编码 Agent CLI**
 

@@ -1,6 +1,6 @@
 # Misfits-Rebels-Outcasts/MLXUI
 
-⭐ 25 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Misfits-Rebels-Outcasts/MLXUI) · [官网](https://connectcode.net/mlxui_local_llm_ai_browser.html) · 组织维护
+⭐ 25 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Misfits-Rebels-Outcasts/MLXUI) · [官网](https://connectcode.net/mlxui_local_llm_ai_browser.html) · 组织维护
 
 **Apple Silicon 上的 MLX 本地模型浏览与运行界面**
 

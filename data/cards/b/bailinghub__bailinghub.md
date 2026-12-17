@@ -1,6 +1,6 @@
 # bailinghub/bailinghub
 
-⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
+⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
 
 **让 Agent 经治理通道操作商城/CRM/ERP 后台的自托管中枢**
 

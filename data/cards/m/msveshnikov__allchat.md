@@ -1,6 +1,6 @@
 # msveshnikov/allchat
 
-⭐ 256 · JavaScript · 推送 2026-10-11 · [GitHub](https://github.com/msveshnikov/allchat) · [官网](https://allchat.online) · 个人维护
+⭐ 257 · JavaScript · 推送 2026-10-11 · [GitHub](https://github.com/msveshnikov/allchat) · [官网](https://allchat.online) · 个人维护
 
 **聚合多家大模型的 AI 聊天客户端应用**
 

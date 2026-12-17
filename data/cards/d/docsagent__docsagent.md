@@ -1,6 +1,6 @@
 # docsagent/docsagent
 
-⭐ 563 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/docsagent/docsagent) · [官网](https://apps.apple.com/us/app/docsagent/id6829574595) · 组织维护
+⭐ 562 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/docsagent/docsagent) · [官网](https://apps.apple.com/us/app/docsagent/id6829574595) · 组织维护
 
 **MCP 服务器：让 AI agent 本地搜索 Zotero/Obsidian/Apple Notes**
 

@@ -1,6 +1,6 @@
 # Quat3rnion/halogen-dashboard
 
-⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Quat3rnion/halogen-dashboard) · 个人维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Quat3rnion/halogen-dashboard) · 个人维护
 
 **为 Halogen LLM 推理服务器提供实时监控面板**
 

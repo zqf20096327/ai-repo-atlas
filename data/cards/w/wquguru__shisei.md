@@ -1,6 +1,6 @@
 # wquguru/shisei
 
-⭐ 635 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/wquguru/shisei) · [官网](https://shisei.indaloop.app) · 个人维护
+⭐ 638 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/wquguru/shisei) · [官网](https://shisei.indaloop.app) · 个人维护
 
 **CC0 人体模型姿势参考图库，供 AI 绘图工具作姿势参考**
 

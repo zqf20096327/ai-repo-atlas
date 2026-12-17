@@ -1,6 +1,6 @@
 # xudong963/conductor_mobile
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/xudong963/conductor_mobile) · [官网](https://xudong963.github.io/bringing-conductor-to-my-phone/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Telegram 远程操控 Mac 上 Conductor 编码代理的桥接工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yunwei37/modelos
 
-⭐ 108 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
 
 **直接启动并经 HTTP 提供 LLM 推理的裸金属操作系统**
 

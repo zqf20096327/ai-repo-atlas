@@ -1,6 +1,6 @@
 # Itz-Agasta/OpenDiagram
 
-⭐ 82 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Itz-Agasta/OpenDiagram) · [官网](https://opendiagram.ink) · 个人维护
+⭐ 83 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Itz-Agasta/OpenDiagram) · [官网](https://opendiagram.ink) · 个人维护
 
 **自然语言生成可编辑软件架构图的 AI 工具，可自托管**
 

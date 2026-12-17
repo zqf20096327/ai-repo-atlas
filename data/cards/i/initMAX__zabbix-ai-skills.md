@@ -1,6 +1,6 @@
 # initMAX/zabbix-ai-skills
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/initMAX/zabbix-ai-skills) · [官网](https://www.initmax.com) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/initMAX/zabbix-ai-skills) · [官网](https://www.initmax.com) · 组织维护
 
 **Zabbix 运维 AI 技能集：通过 MCP 自动执行监控管理任务**
 

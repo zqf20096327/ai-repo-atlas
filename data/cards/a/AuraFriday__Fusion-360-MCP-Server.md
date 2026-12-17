@@ -1,6 +1,6 @@
 # AuraFriday/Fusion-360-MCP-Server
 
-⭐ 131 · Python · NOASSERTION · 推送 2026-01-28 · [GitHub](https://github.com/AuraFriday/Fusion-360-MCP-Server) · [官网](https://aurafriday.com/) · 组织维护
+⭐ 132 · Python · NOASSERTION · 推送 2026-01-28 · [GitHub](https://github.com/AuraFriday/Fusion-360-MCP-Server) · [官网](https://aurafriday.com/) · 组织维护
 
 **让 AI 通过 MCP 控制 Autodesk Fusion 的插件**
 

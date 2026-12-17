@@ -1,6 +1,6 @@
 # tasict/opencode-plugin-cc
 
-⭐ 40 · JavaScript · Apache-2.0 · 推送 2026-08-29 · [GitHub](https://github.com/tasict/opencode-plugin-cc) · 个人维护
+⭐ 40 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tasict/opencode-plugin-cc) · 个人维护
 
 **Claude Code 插件：在工作流内调用 OpenCode 委派任务与代码评审**
 

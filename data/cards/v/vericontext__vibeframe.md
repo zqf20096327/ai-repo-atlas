@@ -1,6 +1,6 @@
 # vericontext/vibeframe
 
-⭐ 186 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
+⭐ 186 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
 
 **供人与编码 agent 调用的视频生成执行层，自带成本上限**
 

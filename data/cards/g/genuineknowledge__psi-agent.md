@@ -1,6 +1,6 @@
 # genuineknowledge/psi-agent
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/genuineknowledge/psi-agent) · [官网](https://www.genuineknowledge.cn/haitun/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/genuineknowledge/psi-agent) · [官网](https://www.genuineknowledge.cn/haitun/) · 个人维护 · 中文 README
 
 **进程隔离的 agent 框架，桌面 agent「海豚」的内核**
 

@@ -1,6 +1,6 @@
 # enudler/nudlers
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/enudler/nudlers) · [官网](https://nudlers.com) · 个人维护
+⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/enudler/nudlers) · [官网](https://nudlers.com) · 个人维护
 
 **自托管的以色列银行个人财务聚合看板，含 AI 分类与问答**
 

@@ -1,6 +1,6 @@
 # google/mcp
 
-⭐ 4,776 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/mcp) · 组织维护
+⭐ 4,781 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/mcp) · 组织维护
 
 **给开发者的 Google 官方 MCP 服务器清单与部署指南**
 

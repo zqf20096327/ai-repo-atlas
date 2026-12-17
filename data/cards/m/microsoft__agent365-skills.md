@@ -1,6 +1,6 @@
 # microsoft/agent365-skills
 
-⭐ 59 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/agent365-skills) · 组织维护
+⭐ 60 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/agent365-skills) · 组织维护
 
 **为开发者把自家 agent 接入 Microsoft Agent 365 的 AI coding skills 包**
 

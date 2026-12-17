@@ -1,6 +1,6 @@
 # anmolksachan/LLMInjector
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/anmolksachan/LLMInjector) · [官网](https://medium.com/@anmolksachan/i-built-a-burp-suite-extension-to-automate-llm-prompt-injection-testing-b4add8a11774) · 个人维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/anmolksachan/LLMInjector) · [官网](https://medium.com/@anmolksachan/i-built-a-burp-suite-extension-to-automate-llm-prompt-injection-testing-b4add8a11774) · 个人维护
 
 **Burp Suite 扩展：自动化 LLM 提示注入渗透测试**
 

@@ -1,6 +1,6 @@
 # openai/openai-go
 
-⭐ 3,571 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openai/openai-go) · 组织维护
+⭐ 3,571 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-go) · 组织维护
 
 **OpenAI API 官方 Go SDK：在 Go 应用中接入 OpenAI 模型**
 

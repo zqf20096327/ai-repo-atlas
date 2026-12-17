@@ -1,6 +1,6 @@
 # kanaworksai-hue/kirapaint
 
-⭐ 9 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/kanaworksai-hue/kirapaint) · [官网](https://x.com/KanaWorks_AI) · 组织维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/kanaworksai-hue/kirapaint) · [官网](https://x.com/KanaWorks_AI) · 组织维护
 
 **Blender 插件：把任意 3D 模型转为闪亮绘画风 2.5D**
 

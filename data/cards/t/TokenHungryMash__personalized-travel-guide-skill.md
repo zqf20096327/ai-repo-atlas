@@ -1,6 +1,6 @@
 # TokenHungryMash/personalized-travel-guide-skill
 
-⭐ 86 · HTML · MIT · 推送 2026-11-13 · [GitHub](https://github.com/TokenHungryMash/personalized-travel-guide-skill) · 个人维护 · 中文 README
+⭐ 85 · HTML · MIT · 推送 2026-11-13 · [GitHub](https://github.com/TokenHungryMash/personalized-travel-guide-skill) · 个人维护 · 中文 README
 
 **Codex Agent 技能：生成可离线打开的个性化旅行手册网页**
 

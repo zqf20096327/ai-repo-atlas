@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/PARL
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/The-Swarm-Corporation/PARL) · [官网](https://discord.gg/EamjgSaEQf) · 组织维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/The-Swarm-Corporation/PARL) · [官网](https://discord.gg/EamjgSaEQf) · 组织维护
 
 **PARL 训练范式的社区开源实现：奖励函数与并行度指标**
 

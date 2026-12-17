@@ -1,6 +1,6 @@
 # kims6305-bjk/pareto-measurement-gates
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/kims6305-bjk/pareto-measurement-gates) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kims6305-bjk/pareto-measurement-gates) · 个人维护
 
 **判断是否采纳 AI 自改进候选的帕累托门控与测量纪律技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

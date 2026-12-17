@@ -1,6 +1,6 @@
 # microsoft/AKS-Lab-GitHubCopilot
 
-⭐ 10 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/AKS-Lab-GitHubCopilot) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/AKS-Lab-GitHubCopilot) · 组织维护
 
 **用 6 个 Copilot 编码代理构建的多代理零售供应链实验教程**
 

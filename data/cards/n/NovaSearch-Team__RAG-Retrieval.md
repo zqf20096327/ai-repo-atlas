@@ -1,6 +1,6 @@
 # NovaSearch-Team/RAG-Retrieval
 
-⭐ 1,138 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/NovaSearch-Team/RAG-Retrieval) · 组织维护 · 中文 README
+⭐ 1,137 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/NovaSearch-Team/RAG-Retrieval) · 组织维护 · 中文 README
 
 **RAG 检索模型训练/推理/蒸馏代码库，含 reranker 轻量推理库**
 

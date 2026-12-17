@@ -1,6 +1,6 @@
 # rodhnin/argus-wp-watcher
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-05-01 · [GitHub](https://github.com/rodhnin/argus-wp-watcher) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-05-01 · [GitHub](https://github.com/rodhnin/argus-wp-watcher) · 个人维护
 
 **面向渗透测试人员的 WordPress 漏洞扫描器，附 AI 分析与合规授权机制**
 

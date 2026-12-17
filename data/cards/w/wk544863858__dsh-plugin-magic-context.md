@@ -1,6 +1,6 @@
 # wk544863858/dsh-plugin-magic-context
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wk544863858/dsh-plugin-magic-context) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wk544863858/dsh-plugin-magic-context) · 个人维护 · 中文 README
 
 **为 DSH 会话提供持久记忆与上下文回收的插件**
 

@@ -1,6 +1,6 @@
 # Labelbox/labelbox-python
 
-⭐ 158 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Labelbox/labelbox-python) · [官网](https://labelbox.com) · 组织维护
+⭐ 158 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Labelbox/labelbox-python) · [官网](https://labelbox.com) · 组织维护
 
 **Labelbox 平台的 Python SDK：供企业做数据标注与模型评估**
 

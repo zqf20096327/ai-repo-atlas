@@ -1,6 +1,6 @@
 # liuyanghejerry/Clausura
 
-⭐ 205 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护
+⭐ 205 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护
 
 **在 CI 流水线中以确定性规则把关 LLM agent 审查结果的 CLI**
 

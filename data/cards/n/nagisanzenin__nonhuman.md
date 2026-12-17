@@ -1,6 +1,6 @@
 # nagisanzenin/nonhuman
 
-⭐ 223 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 个人维护
+⭐ 268 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 个人维护
 
 **面向编程 agent 的 700-token 技能：降低计费 token 消耗**
 

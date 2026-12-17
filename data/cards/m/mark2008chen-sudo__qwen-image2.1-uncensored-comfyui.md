@@ -1,6 +1,6 @@
 # mark2008chen-sudo/qwen-image2.1-uncensored-comfyui
 
-⭐ 13 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/mark2008chen-sudo/qwen-image2.1-uncensored-comfyui) · [官网](https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/mark2008chen-sudo/qwen-image2.1-uncensored-comfyui) · [官网](https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF) · 个人维护 · 中文 README
 
 **ComfyUI 上部署 Qwen-Image-2.1 Uncensored GGUF 的一站式配套套件**
 

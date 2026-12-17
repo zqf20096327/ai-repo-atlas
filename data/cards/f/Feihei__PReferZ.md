@@ -1,6 +1,6 @@
 # Feihei/PReferZ
 
-⭐ 12 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Feihei/PReferZ) · 个人维护 · 中文 README
+⭐ 12 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Feihei/PReferZ) · 个人维护 · 中文 README
 
 **给设计/构思者的轻量参考图画板，AI agent 可经 MCP 操作**
 

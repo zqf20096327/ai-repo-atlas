@@ -1,6 +1,6 @@
 # voygr-tech/placebench
 
-⭐ 3 · CC-BY-4.0 · 推送 2026-11-18 · [GitHub](https://github.com/voygr-tech/placebench) · [官网](https://voygr.tech/placebench) · 组织维护
+⭐ 3 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/voygr-tech/placebench) · [官网](https://voygr.tech/placebench) · 组织维护
 
 **150 道真实地点日常问题的 AI 助手评测基准数据集**
 

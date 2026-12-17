@@ -1,6 +1,6 @@
 # DrinkTea905/zotero-paper-outline
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DrinkTea905/zotero-paper-outline) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DrinkTea905/zotero-paper-outline) · 个人维护 · 中文 README
 
 **Zotero 插件：自动读论文生成中文总结与可跳转层级目录**
 

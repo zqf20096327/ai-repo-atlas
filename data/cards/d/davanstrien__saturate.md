@@ -1,6 +1,6 @@
 # davanstrien/saturate
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
 
 **数据集批量推理 Python 库：任意 OpenAI 兼容端点跑完每行**
 

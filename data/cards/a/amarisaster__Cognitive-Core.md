@@ -1,6 +1,6 @@
 # amarisaster/Cognitive-Core
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/amarisaster/Cognitive-Core) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/amarisaster/Cognitive-Core) · 个人维护
 
 **AI 伴侣的认知持久层：MCP 记忆/情绪/身份/漂移检测服务**
 

@@ -1,6 +1,6 @@
 # huggingface/tokbench
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/huggingface/tokbench) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/huggingface/tokbench) · 组织维护
 
 **分词器实现的公平基准测试框架，含 id 校验门**
 

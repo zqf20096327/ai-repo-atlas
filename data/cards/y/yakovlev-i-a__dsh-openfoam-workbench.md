@@ -1,6 +1,6 @@
 # yakovlev-i-a/dsh-openfoam-workbench
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yakovlev-i-a/dsh-openfoam-workbench) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yakovlev-i-a/dsh-openfoam-workbench) · 个人维护
 
 **给 DeepSeek Harness 接入 OpenFOAM CFD 能力的插件**
 

@@ -1,6 +1,6 @@
 # mrpickles007/imap-cleanup-tool
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/mrpickles007/imap-cleanup-tool) · [官网](https://pypi.org/project/imap-cleanup-tool/) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/mrpickles007/imap-cleanup-tool) · [官网](https://pypi.org/project/imap-cleanup-tool/) · 个人维护
 
 **按发件人/域名/规则或 AI 批量清理 IMAP 邮箱的 CLI 与本地 Web 工具**
 

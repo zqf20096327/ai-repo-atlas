@@ -1,6 +1,6 @@
 # lingquan11/ai-chip-explorer
 
-⭐ 108 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lingquan11/ai-chip-explorer) · 个人维护 · 中文 README
+⭐ 108 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lingquan11/ai-chip-explorer) · 个人维护 · 中文 README
 
 **面向初学者的 AI 芯片方向探索对话型 Codex Skill**
 

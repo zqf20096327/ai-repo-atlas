@@ -1,10 +1,10 @@
 # activepieces/activepieces
 
-⭐ 26,128 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/activepieces/activepieces) · [官网](https://www.activepieces.com) · 组织维护
+⭐ 26,157 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/activepieces/activepieces) · [官网](https://www.activepieces.com) · 组织维护
 
-**开源自动化平台：无代码工作流、AI agent 与 MCP 工具包**
+**开源无代码工作流自动化平台，可把集成发布为 MCP 服务器供 AI agent 使用**
 
-Activepieces 是一个以 TypeScript pieces 框架构建的自动化平台，提供无代码流程构建器（循环、分支、重试、HTTP、代码步骤）与 200+ 服务集成。贡献的 pieces 会自动作为 MCP server 暴露，供 LLM 客户端调用；内置 AI pieces 与 AI SDK 支持接入多种模型提供方并构建 agent。社区版采用 MIT 许可，企业功能以商业许可发布，支持自托管。
+Activepieces 是一个开源工作流自动化平台，提供无代码流程构建器（循环、分支、重试、HTTP、带 NPM 的代码步骤、版本管理、模板），集成以 TypeScript 编写的 piece（npm 包）形式扩展，README 声明有 200+ 集成（另一处写 280+），60% 由社区贡献。AI 相关机制：内置 AI pieces 可配置多种 provider，提供 AI SDK 构建自定义 agent；所有 pieces 可自动暴露为 MCP 服务器，供 LLM 客户端调用。支持自托管与人工审批节点。社区版 MIT 许可，企业功能采用商业许可。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ Activepieces 是一个以 TypeScript pieces 框架构建的自动化平台，提
 
 ## 能力要点
 
-- 280+ pieces 全部可作为 MCP server 供 LLM 客户端使用
-- 无代码构建器：循环、分支、自动重试、HTTP、NPM 代码步骤
-- pieces 为 TypeScript npm 包，支持本地开发热重载
-- 人工审批/延迟执行与 Chat/Form 人工输入触发器
+- 所有 pieces（280+）可自动作为 MCP 服务器供 LLM 客户端使用
+- TypeScript piece 框架，npm 包形式发布，支持本地热重载
+- 无代码构建器：循环、分支、自动重试、版本化流程
+- 人工审批与聊天/表单输入触发器
 
 ## 适用场景
 
-- 搭建跨 200+ 服务的自动化工作流
-- 为 AI agent 提供 MCP 工具集
-- 团队内非技术人员使用无代码构建器创建流程
-- 自托管、网络隔离环境下运行业务自动化
+- 把内部 SaaS 与服务串联成自动化流程
+- 给 AI agent 提供 MCP 工具集
+- 搭建需要人工审批环节的业务流程
+- 自托管、内网隔离环境下运行自动化
 
 ## 场景标签
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7a72877b4625` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f2573ff7b43a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # scubamount/agent-inflight
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/scubamount/agent-inflight) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/scubamount/agent-inflight) · 个人维护
 
 **为 AI 编码代理提供跨会话交接文件，追踪未完成工作**
 

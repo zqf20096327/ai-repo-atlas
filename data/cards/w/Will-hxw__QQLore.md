@@ -1,6 +1,6 @@
 # Will-hxw/QQLore
 
-⭐ 22 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Will-hxw/QQLore) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Will-hxw/QQLore) · [官网](https://github.com/Will-hxw/QQLore/tree/main/docs) · 个人维护 · 中文 README
 
 **QQ 群聊记录的本地 RAG 检索与 Agent 问答系统**
 

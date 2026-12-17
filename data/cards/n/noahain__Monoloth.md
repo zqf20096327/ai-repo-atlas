@@ -1,6 +1,6 @@
 # noahain/Monoloth
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/noahain/Monoloth) · [官网](https://noahain.xyz/projects/monoloth) · 个人维护
+⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/noahain/Monoloth) · [官网](https://noahain.xyz/projects/monoloth) · 个人维护
 
 **把 OpenCode、Claude Code 等 CLI agent 包进桌面窗口的启动器外壳**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # kishormorol/BanglaNLP-Hub
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kishormorol/BanglaNLP-Hub) · [官网](https://kishormorol.github.io/BanglaNLP-Hub/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kishormorol/BanglaNLP-Hub) · [官网](https://kishormorol.github.io/BanglaNLP-Hub/) · 个人维护
 
 **孟加拉语 NLP 资源目录站：论文/数据集/模型/工具/基准**
 

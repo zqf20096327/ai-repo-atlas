@@ -1,6 +1,6 @@
 # iflytek/astron-harness-tutorial
 
-⭐ 365 · JavaScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/iflytek/astron-harness-tutorial) · [官网](https://astronclaw-tutorial.space/) · 组织维护 · 中文 README
+⭐ 364 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/iflytek/astron-harness-tutorial) · [官网](https://astronclaw-tutorial.space/) · 组织维护 · 中文 README
 
 **科大讯飞 AStudio/Loomy/AstronClaw 三款 AI 产品的双语教程站**
 

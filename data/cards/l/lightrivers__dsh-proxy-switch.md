@@ -1,6 +1,6 @@
 # lightrivers/dsh-proxy-switch
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lightrivers/dsh-proxy-switch) · [官网](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lightrivers/dsh-proxy-switch) · [官网](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch) · 个人维护 · 中文 README
 
 **让 DeepSeek Harness 的 web_fetch 在代理软件下正常抓网页的插件**
 

@@ -1,6 +1,6 @@
 # LiowNathan/helio
 
-⭐ 66 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LiowNathan/helio) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **内嵌 Helius 文档的助手：解答 RPC 调用与流订阅问题**
 
@@ -11,7 +11,7 @@ Helio 是构建在 Helius 文档站内的助手，由编写文档的团队维护
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

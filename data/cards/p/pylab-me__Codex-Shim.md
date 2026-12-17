@@ -1,6 +1,6 @@
 # pylab-me/Codex-Shim
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/pylab-me/Codex-Shim) · [官网](https://github.com/pylab-me/Codex-Shim/releases/tag/v0.6.x) · 个人维护 · 中文 README
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/pylab-me/Codex-Shim) · [官网](https://github.com/pylab-me/Codex-Shim/releases/tag/v0.6.x) · 个人维护 · 中文 README
 
 **Rust 编写的协议转换层：让 codex-cli 接入 OpenAI 兼容 Chat API**
 

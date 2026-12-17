@@ -1,6 +1,6 @@
 # rbischof/windinet
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/rbischof/windinet) · [官网](https://rbischof.github.io/windinet_web/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/rbischof/windinet) · [官网](https://rbischof.github.io/windinet_web/) · 个人维护
 
 **用视频扩散模型替代 CFD，秒级生成城市风流场仿真**
 

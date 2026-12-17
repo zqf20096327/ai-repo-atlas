@@ -1,6 +1,6 @@
 # hugefiver/OAI2LMApi
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-08-16 · [GitHub](https://github.com/hugefiver/OAI2LMApi) · [官网](https://marketplace.visualstudio.com/items?itemName=oai2lmapi.oai2lmapi) · 个人维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-08-16 · [GitHub](https://github.com/hugefiver/OAI2LMApi) · [官网](https://marketplace.visualstudio.com/items?itemName=oai2lmapi.oai2lmapi) · 个人维护
 
 **把 OpenAI 兼容 API 接入 VSCode 语言模型 API 的扩展**
 

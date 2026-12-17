@@ -1,6 +1,6 @@
 # semantica-agi/semantica
 
-⭐ 15,077 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/semantica-agi/semantica) · [官网](https://getsemantica.ai) · 组织维护
+⭐ 15,108 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/semantica-agi/semantica) · [官网](https://getsemantica.ai) · 组织维护
 
 **为企业在 LLM 之下构建可追溯 Context Graph 的语义层**
 

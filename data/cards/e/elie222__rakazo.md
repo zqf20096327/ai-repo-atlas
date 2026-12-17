@@ -1,6 +1,6 @@
 # elie222/rakazo
 
-⭐ 11,942 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/elie222/rakazo) · [官网](https://rakazo.com) · 个人维护 · 中文 README
+⭐ 12,030 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/elie222/rakazo) · [官网](https://rakazo.com) · 个人维护 · 中文 README
 
 **自托管开源 AI 智能体平台：给每个 bot 分配任务与电脑**
 

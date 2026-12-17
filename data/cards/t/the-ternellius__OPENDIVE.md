@@ -1,6 +1,6 @@
 # the-ternellius/OPENDIVE
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/the-ternellius/OPENDIVE) · [官网](https://the-ternellius.github.io/OPENDIVE/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 语音操控电脑的开源工具：说话即让 AI 代操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

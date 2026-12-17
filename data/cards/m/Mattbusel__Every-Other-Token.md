@@ -1,6 +1,6 @@
 # Mattbusel/Every-Other-Token
 
-⭐ 33 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Mattbusel/Every-Other-Token) · [官网](https://mattbusel.github.io/Every-Other-Token/) · 个人维护 · 中文 README
+⭐ 33 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattbusel/Every-Other-Token) · [官网](https://mattbusel.github.io/Every-Other-Token/) · 个人维护 · 中文 README
 
 **CLI 工具：实时查看 LLM 对每个 token 的置信度**
 

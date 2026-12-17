@@ -1,6 +1,6 @@
 # abhishek-24917/modeldriftwatch
 
-⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/abhishek-24917/modeldriftwatch) · [官网](https://abhishek-24917.github.io/modeldriftwatch/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/abhishek-24917/modeldriftwatch) · [官网](https://abhishek-24917.github.io/modeldriftwatch/) · 个人维护
 
 **给 MLOps 团队的模型漂移监控服务：区分漂移与性能退化并给出建议**
 

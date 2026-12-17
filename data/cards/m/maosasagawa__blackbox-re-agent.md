@@ -1,6 +1,6 @@
 # maosasagawa/blackbox-re-agent
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/maosasagawa/blackbox-re-agent) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/maosasagawa/blackbox-re-agent) · 个人维护 · 中文 README
 
 **对话式黑盒逆向分析 agent：自然语言驱动整套逆向工具链**
 

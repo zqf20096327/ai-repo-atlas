@@ -1,6 +1,6 @@
 # VictoriaMetrics/mcp-vmanomaly
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/VictoriaMetrics/mcp-vmanomaly) · [官网](https://victoriametrics.com/) · 组织维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VictoriaMetrics/mcp-vmanomaly) · [官网](https://victoriametrics.com/) · 组织维护
 
 **为 VictoriaMetrics vmanomaly 提供 MCP 协议接入的服务器**
 

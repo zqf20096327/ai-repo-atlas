@@ -1,6 +1,6 @@
 # study8677/open-gpt-live
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/study8677/open-gpt-live) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/study8677/open-gpt-live) · 个人维护 · 中文 README
 
 **自托管实时语音 AI 会话层：浏览器语音对话可打断、可观测**
 

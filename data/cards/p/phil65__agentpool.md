@@ -1,6 +1,6 @@
 # phil65/agentpool
 
-⭐ 207 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/phil65/agentpool) · [官网](https://phil65.github.io/agentpool/) · 个人维护
+⭐ 208 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/phil65/agentpool) · [官网](https://phil65.github.io/agentpool/) · 个人维护
 
 **用 YAML 统一配置并编排多类 AI agent 的协议桥**
 

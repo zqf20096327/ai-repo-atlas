@@ -1,6 +1,6 @@
 # suoten/EdgeLiteGateway
 
-⭐ 64 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/suoten/EdgeLiteGateway) · 个人维护 · 中文 README
+⭐ 64 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/suoten/EdgeLiteGateway) · 个人维护 · 中文 README
 
 **给工业物联网开发者：开源边缘AI网关，采集+ONNX推理+视觉确认**
 

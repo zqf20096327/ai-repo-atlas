@@ -1,6 +1,6 @@
 # youichi-uda/aseprite-mcp-pro
 
-⭐ 38 · Lua · MIT · 推送 2026-12-16 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护
+⭐ 39 · Lua · MIT · 推送 2026-12-16 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护
 
 **让 AI 助手通过 MCP 操作 Aseprite 制作像素画**
 

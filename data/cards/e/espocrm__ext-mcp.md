@@ -1,6 +1,6 @@
 # espocrm/ext-mcp
 
-⭐ 14 · PHP · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/espocrm/ext-mcp) · 组织维护
+⭐ 14 · PHP · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/espocrm/ext-mcp) · 组织维护
 
 **让 EspoCRM 充当 MCP 服务器的官方扩展**
 

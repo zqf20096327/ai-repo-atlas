@@ -1,6 +1,6 @@
 # PradyumnaSupatkar/Noria-AI-Voice-Assistant
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/PradyumnaSupatkar/Noria-AI-Voice-Assistant) · [官网](https://trynoria.com) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/PradyumnaSupatkar/Noria-AI-Voice-Assistant) · [官网](https://trynoria.com) · 个人维护
 
 **Windows 本地运行的隐私优先 AI 语音助手，支持桌面自动化**
 

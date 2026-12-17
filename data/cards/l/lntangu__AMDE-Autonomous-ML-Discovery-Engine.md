@@ -1,6 +1,6 @@
 # lntangu/AMDE-Autonomous-ML-Discovery-Engine
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lntangu/AMDE-Autonomous-ML-Discovery-Engine) · [官网](https://amde-autonomous-ml-discovery-engine.pages.dev/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lntangu/AMDE-Autonomous-ML-Discovery-Engine) · [官网](https://amde-autonomous-ml-discovery-engine.pages.dev/) · 个人维护
 
 **面向结构化数据的 AutoML 工具包，含可复现模型搜索**
 

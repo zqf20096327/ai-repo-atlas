@@ -1,6 +1,6 @@
 # Cherry1Jay/AICallAgent
 
-⭐ 6 · Java · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Cherry1Jay/AICallAgent) · 个人维护 · 中文 README
+⭐ 7 · Java · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Cherry1Jay/AICallAgent) · 个人维护 · 中文 README
 
 **用任意 OpenAI 兼容大模型接管小米 AI 通话回复的 LSPosed 模块**
 

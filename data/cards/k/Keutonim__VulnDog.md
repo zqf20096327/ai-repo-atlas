@@ -1,6 +1,6 @@
 # Keutonim/VulnDog
 
-⭐ 50 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Keutonim/VulnDog) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Keutonim/VulnDog) · 个人维护
 
 **给漏洞猎手用的被动本地代理：标记值得深挖的可疑请求**
 

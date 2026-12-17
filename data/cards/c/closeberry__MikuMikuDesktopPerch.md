@@ -1,6 +1,6 @@
 # closeberry/MikuMikuDesktopPerch
 
-⭐ 24 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/closeberry/MikuMikuDesktopPerch) · 个人维护
+⭐ 24 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/closeberry/MikuMikuDesktopPerch) · 个人维护
 
 **在桌面常驻显示 MMD 模型的吉祥物，支持本地 LLM 对话**
 

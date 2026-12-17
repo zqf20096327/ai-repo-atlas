@@ -1,6 +1,6 @@
 # IsuruMaduranga/one-code
 
-⭐ 88 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/IsuruMaduranga/one-code) · 个人维护
+⭐ 87 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/IsuruMaduranga/one-code) · 个人维护
 
 **开源 CLI 编码代理：用任意模型/供应商重现 Claude Code 工作流**
 

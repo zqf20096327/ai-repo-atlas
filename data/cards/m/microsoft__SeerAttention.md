@@ -1,6 +1,6 @@
 # microsoft/SeerAttention
 
-⭐ 226 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/SeerAttention) · 组织维护
+⭐ 227 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/SeerAttention) · 组织维护
 
 **可训练稀疏注意力机制：通过自蒸馏加速 LLM 长上下文推理**
 

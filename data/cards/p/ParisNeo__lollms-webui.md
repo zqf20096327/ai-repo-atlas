@@ -1,6 +1,6 @@
 # ParisNeo/lollms-webui
 
-⭐ 4,794 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ParisNeo/lollms-webui) · [官网](https://lollms.com) · 个人维护
+⭐ 4,792 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/ParisNeo/lollms-webui) · [官网](https://lollms.com) · 个人维护
 
 **本地单用户多模型多模态 LLM Web 界面**
 

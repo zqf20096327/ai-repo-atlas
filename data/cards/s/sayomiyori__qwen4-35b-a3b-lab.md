@@ -1,6 +1,6 @@
 # sayomiyori/qwen4-35b-a3b-lab
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · 个人维护
 
 **Qwen4-35B-A3B 在 1/3 张 RTX 3090 上的推理基准实测记录**
 

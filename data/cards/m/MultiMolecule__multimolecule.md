@@ -1,6 +1,6 @@
 # MultiMolecule/multimolecule
 
-⭐ 59 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/MultiMolecule/multimolecule) · [官网](https://multimolecule.danling.org/) · 组织维护
+⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/MultiMolecule/multimolecule) · [官网](https://multimolecule.danling.org/) · 组织维护
 
 **分子机器学习一站式生态库：RNA/DNA/蛋白预测与训练**
 

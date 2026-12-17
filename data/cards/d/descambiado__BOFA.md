@@ -1,6 +1,6 @@
 # descambiado/BOFA
 
-⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/descambiado/BOFA) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/descambiado/BOFA) · 个人维护
 
 **面向授权安全工作流的本地优先运行时，附去重与 AI 副驾**
 

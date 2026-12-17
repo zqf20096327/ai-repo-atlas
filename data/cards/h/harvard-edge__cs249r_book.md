@@ -1,10 +1,10 @@
 # harvard-edge/cs249r_book
 
-⭐ 30,493 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护 · 中文 README
+⭐ 30,538 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护
 
-**哈佛 CS249r 机器学习系统开源教材（四卷）及配套工具**
+**哈佛 CS249r 机器学习系统开放教材（四卷）及配套教学工具**
 
-一套关于机器学习系统如何构建的开源教材系列，分四卷：单机执行、跨集群扩展、Agentic 系统（开发中）与物理 AI（开发中）。仓库同时包含配套工具：TinyTorch（20 个模块从零构建 ML 框架）、MLSys·im 模拟器、Arduino/Raspberry Pi 等硬件套件、每章学习卡片、9,000+ 系统设计面试题（StaffML）、讲义幻灯片与教师大纲。Vol I 由 MIT Press 出版纸质版；Vol III/IV 为开放草稿，作者声明尚不宜引用或用于教学。
+一个开源教材系列，讲解机器学习系统如何构建及其设计原理，覆盖单机执行、集群扩展、Agent 系统与物理 AI 四卷。仓库同时包含配套教学组件：TinyTorch（20 个模块从零构建 ML 框架）、MLSys·im 模拟器、硬件套件（Arduino/Raspberry Pi 等）、学习表、9,000+ 道系统设计题的 StaffML、教师大纲与讲义幻灯片。第一卷由 MIT Press 出版印刷版；第三、四卷为开放草稿，作者声明尚未定稿、请勿引用或据此授课。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 四卷结构：单机、集群扩展、Agentic、物理 AI（后两卷为开放草稿）
-- TinyTorch：20 个渐进模块从零构建 ML 框架
-- MLSys·im 模拟器：对内存、算力、网络、能耗限制建模
-- 配套硬件套件部署到 Arduino/Seeed/Grove/Raspberry Pi
+- 四卷结构：单机执行、集群扩展、Agentic 系统、Physical AI
+- TinyTorch：20 个渐进模块从零构建 ML 框架（张量到 transformer）
+- MLSys·im 模拟器对内存、算力、网络与能耗建模
+- StaffML 提供 9,000+ 道云/边缘/移动/TinyML 系统设计题
 
 ## 适用场景
 
-- 作为机器学习系统课程的教材或自学资料
-- 用 TinyTorch 动手实现张量到 transformer 的框架组件
-- 教师按 Instructor Hub 的 syllabus 与幻灯片开课
-- 用 StaffML 题库准备系统设计面试
+- 自学机器学习系统的构建原理与工程约束
+- 大学课程直接采用其大纲、幻灯片与实验套件授课
+- 练习系统设计面试题（StaffML）
+- 通过 TinyTorch 动手实现自己的 ML 框架
 
 ## 场景标签
 
@@ -45,8 +45,8 @@
 ## 证据(README 行号)
 
 > L10:  An open textbook series on how machine learning systems are built and why they are built that way, with companion 
-> L226: Two earlier-stage experiments also live here. SocratiQ is an AI tutor that adds guided reading, quizzes, and space
-> L50:  📚 Volume I is forthcoming in print from MIT Press.
+> L52: ## Why This Curriculum Exists
+> L161: ## What's in the Repository
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b51af618494c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `94909333c011` · [字段定义](../../DATASET.md)*

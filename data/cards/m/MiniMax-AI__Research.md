@@ -1,6 +1,6 @@
 # MiniMax-AI/Research
 
-⭐ 169 · TeX · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/Research) · 组织维护 · 中文 README
+⭐ 170 · TeX · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/Research) · 组织维护 · 中文 README
 
 **MiniMax 研究论文、技术报告与开源项目索引目录**
 

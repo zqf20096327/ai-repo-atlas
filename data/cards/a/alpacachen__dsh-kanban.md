@@ -1,6 +1,6 @@
 # alpacachen/dsh-kanban
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alpacachen/dsh-kanban) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alpacachen/dsh-kanban) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的共享看板插件：人与 AI agent 协同管理任务**
 

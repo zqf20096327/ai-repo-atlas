@@ -1,10 +1,10 @@
 # ultralytics/ultralytics
 
-⭐ 64,284 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护 · 中文 README
+⭐ 64,338 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护 · 中文 README
 
-**为开发者提供 YOLO 系列模型的检测、分割、分类、姿态估计与跟踪工具包**
+**给开发者提供目标检测等视觉任务的 YOLO 模型训练与推理库**
 
-Ultralytics 的官方 Python 包，集成 YOLOv3 至 YOLO26 等多代模型，覆盖目标检测、实例分割、语义分割、深度估计、图像分类、姿态估计、旋转框检测与多目标跟踪任务。提供 CLI（yolo 命令）与 Python API 两种调用方式，预训练模型首次使用时自动从官方 release 下载。支持训练、验证、预测与部署流程，README 附各任务在 COCO/Cityscapes/ImageNet/NYU Depth V2/DOTAv1 等数据集上的模型规格与指标表。商业使用需申请企业许可。
+Ultralytics 维护的 YOLO 系列模型 Python 库，覆盖目标检测、实例分割、语义分割、深度估计、图像分类、姿态估计、目标跟踪与旋转框检测等任务，提供 n/s/m/l/x 五档预训练权重（首次使用时自动下载）。通过 `yolo` CLI 或 Python API 进行训练、验证、预测与部署；要求 Python>=3.8 与 PyTorch>=1.8；商业使用需申请 Enterprise License。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ Ultralytics 的官方 Python 包，集成 YOLOv3 至 YOLO26 等多代模型，�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -26,27 +26,26 @@ Ultralytics 的官方 Python 包，集成 YOLOv3 至 YOLO26 等多代模型，�
 
 ## 能力要点
 
-- 支持检测、分割、深度估计、分类、姿态、OBB、跟踪等多任务模型
-- 提供 yolo CLI 与 from ultralytics import YOLO 的 Python API
-- 预训练模型在首次使用时自动下载（L91）
-- 支持 pip/Conda/Docker/源码等多种安装方式
+- CLI（yolo 命令）与 Python API 两种使用方式，支持 train/val/predict/deploy
+- 检测、分割、语义分割、深度估计、分类、姿态、跟踪、OBB 多任务模型
+- n/s/m/l/x 五档规模预训练权重，首次使用自动下载
+- 提供 PyPI、Conda、Docker、Git 源码多种安装途径
 
 ## 适用场景
 
-- 在图像和视频中检测并跟踪目标
-- 对图像做实例分割或语义分割
-- 用预训练模型做人像关键点/姿态估计
-- 在自定义数据集上训练 YOLO 模型
+- 在图像/视频上运行目标检测、实例分割或姿态估计推理
+- 在 COCO 等数据集上训练自定义检测模型
+- 通过 CLI 快速验证模型精度与延迟指标
 
 ## 场景标签
 
-`目标检测` `模型训练` · 领域:感知与多模态
+`目标检测` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L19: Ultralytics creates cutting-edge, state-of-the-art (SOTA) YOLO models built on years of foundational research in co
-> L54: pip install ultralytics
-> L79: from ultralytics import YOLO
+> L49: Install the `ultralytics` package, including all requirements, in a **Python>=3.8** environment with **PyTorch>=1.8
+> L65: You can use Ultralytics YOLO directly from the Command Line Interface (CLI) with the `yolo` command:
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `de710130caeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `4ddc5161757b` · [字段定义](../../DATASET.md)*

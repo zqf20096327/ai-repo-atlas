@@ -1,6 +1,6 @@
 # gobuildwp/wordpress-mcp-ai-gobuildwp
 
-⭐ 68 · PHP · GPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp) · [官网](https://gobuildwp.com) · 组织维护
+⭐ 68 · PHP · GPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp) · [官网](https://gobuildwp.com) · 组织维护
 
 **把 WordPress 变成 MCP 服务器的插件，供 AI 客户端构建和编辑站点**
 

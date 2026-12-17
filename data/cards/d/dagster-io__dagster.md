@@ -1,6 +1,6 @@
 # dagster-io/dagster
 
-⭐ 16,552 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dagster-io/dagster) · [官网](https://dagster.io) · 组织维护
+⭐ 16,557 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dagster-io/dagster) · [官网](https://dagster.io) · 组织维护
 
 **面向数据资产的管道编排平台，覆盖开发到生产全周期**
 

@@ -1,6 +1,6 @@
 # microsoft/medusa
 
-⭐ 13 · HTML · MIT · 推送 2026-08-04 · [GitHub](https://github.com/microsoft/medusa) · 组织维护
+⭐ 14 · HTML · MIT · 推送 2026-08-04 · [GitHub](https://github.com/microsoft/medusa) · 组织维护
 
 **微软开源的 agentic AI 安全教育小游戏，含 5 个安全主题关卡**
 

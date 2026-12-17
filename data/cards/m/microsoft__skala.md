@@ -1,6 +1,6 @@
 # microsoft/skala
 
-⭐ 277 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/skala) · [官网](https://aka.ms/dft) · 组织维护
+⭐ 278 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/skala) · [官网](https://aka.ms/dft) · 组织维护
 
 **面向DFT计算的深度学习交换相关泛函模型库**
 

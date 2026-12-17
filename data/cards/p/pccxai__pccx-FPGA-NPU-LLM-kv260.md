@@ -1,6 +1,6 @@
 # pccxai/pccx-FPGA-NPU-LLM-kv260
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/pccxai/pccx-FPGA-NPU-LLM-kv260) · [官网](https://docs.pccx.ai/en/docs/v002/) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/pccxai/pccx-FPGA-NPU-LLM-kv260) · [官网](https://docs.pccx.ai/en/docs/v002/) · 组织维护
 
 **KV260 上的开源 SystemVerilog NPU，面向 Gemma 类 LLM 加速**
 

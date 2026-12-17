@@ -1,6 +1,6 @@
 # jackwuwei/gptspeaker
 
-⭐ 101 · Python · BSD-2-Clause · 推送 2026-02-10 · [GitHub](https://github.com/jackwuwei/gptspeaker) · 个人维护 · 中文 README
+⭐ 100 · Python · BSD-2-Clause · 推送 2026-02-10 · [GitHub](https://github.com/jackwuwei/gptspeaker) · 个人维护 · 中文 README
 
 **树莓派语音助手：用语音与 ChatGPT/DeepSeek 对话**
 

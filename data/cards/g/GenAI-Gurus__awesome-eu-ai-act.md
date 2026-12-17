@@ -1,6 +1,6 @@
 # GenAI-Gurus/awesome-eu-ai-act
 
-⭐ 158 · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/GenAI-Gurus/awesome-eu-ai-act) · [官网](https://github.com/GenAI-Gurus/awesome-eu-ai-act#readme) · 组织维护
+⭐ 158 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/GenAI-Gurus/awesome-eu-ai-act) · [官网](https://github.com/GenAI-Gurus/awesome-eu-ai-act#readme) · 组织维护
 
 **欧盟 AI 法案合规资源清单：官方文本、工具与开源项目**
 

@@ -1,6 +1,6 @@
 # RamyAkin/panelsmith
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/RamyAkin/panelsmith) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/RamyAkin/panelsmith) · 个人维护
 
 **在本地运行的 AI 漫画生成器：从主题到成页漫画**
 

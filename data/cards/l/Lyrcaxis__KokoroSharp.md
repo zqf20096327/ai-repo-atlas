@@ -1,6 +1,6 @@
 # Lyrcaxis/KokoroSharp
 
-⭐ 255 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lyrcaxis/KokoroSharp) · 个人维护
+⭐ 256 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lyrcaxis/KokoroSharp) · 个人维护
 
 **C#/.NET 本地 Kokoro TTS 推理库：多说话人多语言语音合成**
 

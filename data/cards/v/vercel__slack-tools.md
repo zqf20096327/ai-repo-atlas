@@ -1,6 +1,6 @@
 # vercel/slack-tools
 
-⭐ 12 · TypeScript · MIT · 推送 2026-04-24 · [GitHub](https://github.com/vercel/slack-tools) · [官网](https://www.npmjs.com/package/slack-tools) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-04-24 · [GitHub](https://github.com/vercel/slack-tools) · [官网](https://www.npmjs.com/package/slack-tools) · 组织维护
 
 **为 Vercel AI SDK 提供 Slack 读写工具的库**
 

@@ -1,6 +1,6 @@
 # xiaoranlingfeng/ppt-master-zit
 
-⭐ 194 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xiaoranlingfeng/ppt-master-zit) · 个人维护 · 中文 README
+⭐ 193 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xiaoranlingfeng/ppt-master-zit) · 个人维护 · 中文 README
 
 **本机 ComfyUI 配图的 PPT 生成技能，产出可编辑 PPTX**
 

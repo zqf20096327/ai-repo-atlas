@@ -1,6 +1,6 @@
 # RecursiveIntell/Gloss
 
-⭐ 47 · Rust · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/RecursiveIntell/Gloss) · 组织维护
+⭐ 47 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/RecursiveIntell/Gloss) · 组织维护
 
 **本地优先的桌面研究笔记本：来源导入、溯源对话与引用**
 

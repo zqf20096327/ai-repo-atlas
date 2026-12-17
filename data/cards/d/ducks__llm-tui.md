@@ -1,6 +1,6 @@
 # ducks/llm-tui
 
-⭐ 10 · Rust · 推送 2026-07-28 · [GitHub](https://github.com/ducks/llm-tui) · 个人维护
+⭐ 11 · Rust · 推送 2026-07-28 · [GitHub](https://github.com/ducks/llm-tui) · 个人维护
 
 **面向终端用户的 vim 风格多供应商 LLM 聊天 TUI**
 

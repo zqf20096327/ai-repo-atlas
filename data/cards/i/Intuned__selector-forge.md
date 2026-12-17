@@ -1,6 +1,6 @@
 # Intuned/selector-forge
 
-⭐ 72 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/Intuned/selector-forge) · [官网](https://selectorforge.ai/) · 组织维护
+⭐ 72 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Intuned/selector-forge) · [官网](https://selectorforge.ai/) · 组织维护
 
 **浏览器扩展：选取页面元素并用 AI 生成并验证 CSS/XPath 选择器**
 

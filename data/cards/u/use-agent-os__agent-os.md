@@ -1,6 +1,6 @@
 # use-agent-os/agent-os
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
 **本地运行的加密货币交易 AI agent：swap/桥接/DCA/止损**
 

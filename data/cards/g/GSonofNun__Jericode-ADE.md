@@ -1,6 +1,6 @@
 # GSonofNun/Jericode-ADE
 
-⭐ 23 · 推送 2026-05-14 · [GitHub](https://github.com/GSonofNun/Jericode-ADE) · [官网](https://apps.microsoft.com/detail/9N3W6PQ7X087) · 个人维护
+⭐ 22 · 推送 2026-05-14 · [GitHub](https://github.com/GSonofNun/Jericode-ADE) · [官网](https://apps.microsoft.com/detail/9N3W6PQ7X087) · 个人维护
 
 **Claude Code 与 Codex CLI 的 Windows 原生桌面客户端**
 

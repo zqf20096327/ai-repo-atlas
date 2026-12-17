@@ -1,6 +1,6 @@
 # LibrePhotos/librephotos
 
-⭐ 8,215 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
+⭐ 8,220 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
 
 **自托管照片管理服务：人脸识别、物体检测与语义搜索**
 

@@ -1,6 +1,6 @@
 # ant-research/meta-agent-challenge
 
-⭐ 25 · Python · 推送 2026-06-04 · [GitHub](https://github.com/ant-research/meta-agent-challenge) · [官网](https://meta-agent-challenge.com) · 组织维护
+⭐ 26 · Python · 推送 2026-06-04 · [GitHub](https://github.com/ant-research/meta-agent-challenge) · [官网](https://meta-agent-challenge.com) · 组织维护
 
 **评测代码 agent 能否自主构建 agent 的基准（五域两阶段）**
 

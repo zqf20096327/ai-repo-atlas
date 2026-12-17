@@ -1,6 +1,6 @@
 # Gramscii-Git/semantic-chapters
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Gramscii-Git/semantic-chapters) · [官网](https://gramscii.com) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Gramscii-Git/semantic-chapters) · [官网](https://gramscii.com) · 个人维护
 
 **面向 RAG 开发者的语义分章索引库：聚类段落并构建带证据的摘要索引**
 

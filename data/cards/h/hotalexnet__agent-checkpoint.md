@@ -1,6 +1,6 @@
 # hotalexnet/agent-checkpoint
 
-⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hotalexnet/agent-checkpoint) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hotalexnet/agent-checkpoint) · 个人维护 · 中文 README
 
 **给编程 agent 用的仓库级会话检查点与交接工具**
 

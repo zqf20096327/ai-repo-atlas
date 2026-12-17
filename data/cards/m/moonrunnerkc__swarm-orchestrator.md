@@ -1,6 +1,6 @@
 # moonrunnerkc/swarm-orchestrator
 
-⭐ 113 · TypeScript · ISC · 推送 2026-11-27 · [GitHub](https://github.com/moonrunnerkc/swarm-orchestrator) · [官网](https://github.com/moonrunnerkc/swarm-orchestrator#readme) · 个人维护
+⭐ 113 · TypeScript · ISC · 推送 2026-12-16 · [GitHub](https://github.com/moonrunnerkc/swarm-orchestrator) · [官网](https://github.com/moonrunnerkc/swarm-orchestrator#readme) · 个人维护
 
 **本地模型驱动的编码 agent：改代码并附签名验证证据**
 

@@ -1,6 +1,6 @@
 # 441777523/gemini-local-master-hub
 
-⭐ 137 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
+⭐ 146 · JavaScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://wool.softsky.site/?sort=new) · 个人维护 · 中文 README
 
 **把 Gemini 等云端 AI 接入本地电脑的 MCP 中枢，提供 53 个本地工具**
 

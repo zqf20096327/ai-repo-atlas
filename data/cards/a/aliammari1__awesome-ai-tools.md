@@ -1,6 +1,6 @@
 # aliammari1/awesome-ai-tools
 
-⭐ 123 · Astro · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev/en/) · 个人维护
+⭐ 125 · Astro · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev/en/) · 个人维护
 
 **按任务分类检索 500+ AI 工具的 CC0 目录，可导出 JSON/CSV**
 

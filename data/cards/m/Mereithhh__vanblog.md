@@ -1,6 +1,6 @@
 # Mereithhh/vanblog
 
-⭐ 3,583 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
+⭐ 3,580 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
 
 **自托管 AI 原生博客与无头 CMS，供博主用 AI 辅助写作与管理**
 

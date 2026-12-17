@@ -1,6 +1,6 @@
 # xibe-ai/xibe
 
-⭐ 567 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xibe-ai/xibe) · [官网](https://xibe.ai) · 组织维护
+⭐ 569 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xibe-ai/xibe) · [官网](https://xibe.ai) · 组织维护
 
 **终端里的 AI 结对编程工具：单二进制、多模型接入的 agent harness**
 

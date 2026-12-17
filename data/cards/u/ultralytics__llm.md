@@ -1,6 +1,6 @@
 # ultralytics/llm
 
-⭐ 131 · JavaScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/llm) · [官网](https://chatjs-ultralytics.vercel.app/examples/web/demo) · 组织维护
+⭐ 131 · JavaScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ultralytics/llm) · [官网](https://chatjs-ultralytics.vercel.app/examples/web/demo) · 组织维护
 
 **给 Web 应用嵌入零依赖 AI 聊天挂件（SSE 流式+搜索）**
 

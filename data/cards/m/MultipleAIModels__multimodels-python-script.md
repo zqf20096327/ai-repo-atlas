@@ -1,6 +1,6 @@
 # MultipleAIModels/multimodels-python-script
 
-⭐ 82 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MultipleAIModels/multimodels-python-script) · [官网](https://www.ablitmodels.com) · 组织维护
+⭐ 89 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MultipleAIModels/multimodels-python-script) · [官网](https://www.ablitmodels.com) · 组织维护
 
 **为开发者提供统一 API 接入多家模型并附 Python 示例**
 

@@ -1,6 +1,6 @@
 # Yomguithereal/talisman
 
-⭐ 735 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Yomguithereal/talisman) · [官网](https://yomguithereal.github.io/talisman/) · 个人维护
+⭐ 734 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Yomguithereal/talisman) · [官网](https://yomguithereal.github.io/talisman/) · 个人维护
 
 **JavaScript 的模糊匹配、信息检索与 NLP 算法库**
 

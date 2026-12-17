@@ -1,6 +1,6 @@
 # redis/mcp-redis
 
-⭐ 648 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
+⭐ 651 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
 
 **给 AI agent 提供的 Redis 自然语言管理接口（MCP 服务器）**
 

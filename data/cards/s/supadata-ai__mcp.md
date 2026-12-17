@@ -1,6 +1,6 @@
 # supadata-ai/mcp
 
-⭐ 67 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/supadata-ai/mcp) · [官网](https://supadata.ai) · 组织维护
+⭐ 67 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/supadata-ai/mcp) · [官网](https://supadata.ai) · 组织维护
 
 **为 AI agent 提供 Supadata 视频转录与网页抓取的 MCP 服务器**
 

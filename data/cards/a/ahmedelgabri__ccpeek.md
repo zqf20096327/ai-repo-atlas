@@ -1,6 +1,6 @@
 # ahmedelgabri/ccpeek
 
-⭐ 40 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ahmedelgabri/ccpeek) · 个人维护
+⭐ 41 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ahmedelgabri/ccpeek) · 个人维护
 
 **本地索引并浏览 Claude Code 等编码 agent 的会话历史**
 

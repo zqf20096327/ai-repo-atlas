@@ -1,6 +1,6 @@
 # theunstopabble/TexFolio
 
-⭐ 13 · TypeScript · 推送 2026-10-18 · [GitHub](https://github.com/theunstopabble/TexFolio) · [官网](https://texfolio.vercel.app) · 个人维护
+⭐ 14 · TypeScript · 推送 2026-10-18 · [GitHub](https://github.com/theunstopabble/TexFolio) · [官网](https://texfolio.vercel.app) · 个人维护
 
 **AI 辅助的 LaTeX 简历构建 SaaS，产出 ATS 友好 PDF**
 

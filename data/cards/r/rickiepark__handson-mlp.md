@@ -1,6 +1,6 @@
 # rickiepark/handson-mlp
 
-⭐ 11 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/rickiepark/handson-mlp) · [官网](https://tensorflow.blog/handson-mlp/) · 个人维护
+⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rickiepark/handson-mlp) · [官网](https://tensorflow.blog/handson-mlp/) · 个人维护
 
 **《핸즈온 머신러닝》PyTorch 版书籍示例代码与习题解答仓库**
 

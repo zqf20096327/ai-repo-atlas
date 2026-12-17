@@ -1,6 +1,6 @@
 # cloudycotton/whiz
 
-⭐ 275 · TypeScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/cloudycotton/whiz) · 个人维护
+⭐ 276 · TypeScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/cloudycotton/whiz) · 个人维护
 
 **终端自然语言助手：把英文请求转为可执行命令**
 

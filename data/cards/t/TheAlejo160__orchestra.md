@@ -1,6 +1,6 @@
 # TheAlejo160/orchestra
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TheAlejo160/orchestra) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TheAlejo160/orchestra) · 个人维护
 
 **Claude Code 插件：多 CLI agent 任务分派与协调**
 

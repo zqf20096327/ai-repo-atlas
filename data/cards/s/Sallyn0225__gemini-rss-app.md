@@ -1,6 +1,6 @@
 # Sallyn0225/gemini-rss-app
 
-⭐ 85 · TypeScript · MIT · 推送 2026-03-03 · [GitHub](https://github.com/Sallyn0225/gemini-rss-app) · [官网](https://nsyc.sallyn.top/) · 个人维护 · 中文 README
+⭐ 84 · TypeScript · MIT · 推送 2026-03-03 · [GitHub](https://github.com/Sallyn0225/gemini-rss-app) · [官网](https://nsyc.sallyn.top/) · 个人维护 · 中文 README
 
 **面向多媒体企划/声优情报的 RSS 聚合 + AI 翻译总结阅读器**
 

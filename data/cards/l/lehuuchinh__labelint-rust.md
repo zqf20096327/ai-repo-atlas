@@ -1,6 +1,6 @@
 # lehuuchinh/labelint-rust
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/lehuuchinh/labelint-rust) · [官网](https://crates.io/crates/labelint) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lehuuchinh/labelint-rust) · [官网](https://crates.io/crates/labelint) · 个人维护
 
 **给 CV 数据集做质检的 Rust linter：查坏标签与泄露**
 

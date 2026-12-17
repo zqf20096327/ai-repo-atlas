@@ -1,6 +1,6 @@
 # aiguozhi123456/juso-search
 
-⭐ 31 · TypeScript · MPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/aiguozhi123456/juso-search) · [官网](https://aiguozhi123456.github.io/juso-search/) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/aiguozhi123456/juso-search) · [官网](https://aiguozhi123456.github.io/juso-search/) · 个人维护 · 中文 README
 
 **给人与本地 AI 智能体共用的双面搜索聚合浏览器扩展**
 

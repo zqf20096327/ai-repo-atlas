@@ -1,6 +1,6 @@
 # Kim2091/vapourkit
 
-⭐ 108 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kim2091/vapourkit) · [官网](https://www.vapourkit.app/) · 个人维护
+⭐ 108 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Kim2091/vapourkit) · [官网](https://www.vapourkit.app/) · 个人维护
 
 **面向视频超分需求的 VapourSynth 图形前端**
 

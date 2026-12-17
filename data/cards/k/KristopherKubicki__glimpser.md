@@ -1,6 +1,6 @@
 # KristopherKubicki/glimpser
 
-⭐ 35 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/KristopherKubicki/glimpser) · [官网](https://glimpser.net) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KristopherKubicki/glimpser) · [官网](https://glimpser.net) · 个人维护
 
 **实时摄像头/视频流监控应用：采集、运动检测并生成 AI 摘要与警报**
 

@@ -1,6 +1,6 @@
 # 1612535983/deepresearchagent
 
-⭐ 52 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/1612535983/deepresearchagent) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/1612535983/deepresearchagent) · 个人维护 · 中文 README
 
 **基于 LangGraph 的可恢复可审计深度研究 Agent，兼作学习参考**
 

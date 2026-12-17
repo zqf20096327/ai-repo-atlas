@@ -1,6 +1,6 @@
 # JawherKl/sentinel-ai
 
-⭐ 18 · Go · 推送 2026-12-05 · [GitHub](https://github.com/JawherKl/sentinel-ai) · [官网](https://sentinel-ai-nine.vercel.app) · 个人维护
+⭐ 20 · Go · 推送 2026-12-05 · [GitHub](https://github.com/JawherKl/sentinel-ai) · [官网](https://sentinel-ai-nine.vercel.app) · 个人维护
 
 **给开发者的 AI 安全扫描与代码助手（Go 后端 API）**
 

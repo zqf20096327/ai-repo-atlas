@@ -1,6 +1,6 @@
 # voideditor/void
 
-⭐ 28,689 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
+⭐ 28,692 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
 
 **开源 AI 代码编辑器：在代码库上运行 AI agent**
 

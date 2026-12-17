@@ -1,6 +1,6 @@
 # Anionex/qwen4-mac-recipes
 
-⭐ 51 · Metal · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Anionex/qwen4-mac-recipes) · 个人维护 · 中文 README
+⭐ 51 · Metal · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Anionex/qwen4-mac-recipes) · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上运行与调优 Qwen4-35B-A3B 的推理配方**
 

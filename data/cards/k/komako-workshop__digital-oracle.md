@@ -1,6 +1,6 @@
 # komako-workshop/digital-oracle
 
-⭐ 1,033 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 组织维护
+⭐ 1,036 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/komako-workshop/digital-oracle) · [官网](https://oracle.komako.me) · 组织维护
 
 **给 AI agent 的宏观与市场价格数据技能：34 个免密钥数据源 + MCP 服务器**
 

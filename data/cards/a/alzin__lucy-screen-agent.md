@@ -1,6 +1,6 @@
 # alzin/lucy-screen-agent
 
-⭐ 13 · Dart · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alzin/lucy-screen-agent) · [官网](https://github.com/alzin/lucy-screen-agent/releases/latest/download/lucy-latest.apk) · 个人维护
+⭐ 14 · Dart · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alzin/lucy-screen-agent) · [官网](https://github.com/alzin/lucy-screen-agent/releases/latest/download/lucy-latest.apk) · 个人维护
 
 **Android 屏幕感知语音 agent：看屏理解并代你点击输入**
 

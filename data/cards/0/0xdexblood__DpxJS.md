@@ -1,6 +1,6 @@
 # 0xdexblood/DpxJS
 
-⭐ 8 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/0xdexblood/DpxJS) · 个人维护
+⭐ 9 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/0xdexblood/DpxJS) · 个人维护
 
 **Firefox 浏览器端 JS 安全分析扩展：验证 XSS 流与泄露密钥**
 

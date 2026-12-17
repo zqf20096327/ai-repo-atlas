@@ -1,6 +1,6 @@
 # JoshHargreaves/Job-Description-Generator
 
-⭐ 14 · TypeScript · 推送 2026-02-10 · [GitHub](https://github.com/JoshHargreaves/Job-Description-Generator) · [官网](https://job-description-generator-gamma.vercel.app) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-02-10 · [GitHub](https://github.com/JoshHargreaves/Job-Description-Generator) · [官网](https://job-description-generator-gamma.vercel.app) · 个人维护
 
 **招聘者用 AI 生成职位描述的 Next.js 网页应用**
 

@@ -1,6 +1,6 @@
 # Kovname/nano-banana-render
 
-⭐ 111 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kovname/nano-banana-render) · [官网](https://nanode.tech/) · 组织维护
+⭐ 116 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kovname/nano-banana-render) · [官网](https://nanode.tech/) · 组织维护
 
 **Blender 云端 AI 渲染引擎插件：零本地 VRAM 生成图像与视频**
 

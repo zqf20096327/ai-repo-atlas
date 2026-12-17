@@ -1,6 +1,6 @@
 # Lianhahaha/Flick
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Lianhahaha/Flick) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Lianhahaha/Flick) · 个人维护
 
 **AI 2D 动画 agent 原型：从参考视频生成语音、口型与 MP4 动画**
 

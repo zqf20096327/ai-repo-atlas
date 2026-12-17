@@ -1,6 +1,6 @@
 # DoubangoTelecom/ultimateALPR-SDK
 
-⭐ 756 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/DoubangoTelecom/ultimateALPR-SDK) · [官网](https://www.doubango.org/webapps/alpr/) · 组织维护
+⭐ 756 · C++ · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/DoubangoTelecom/ultimateALPR-SDK) · [官网](https://www.doubango.org/webapps/alpr/) · 组织维护
 
 **离线车牌识别（ANPR/ALPR）SDK，覆盖多芯片多系统**
 

@@ -1,6 +1,6 @@
 # boffti/stardash
 
-⭐ 37 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/boffti/stardash) · [官网](https://stardash.dev) · 个人维护 · 中文 README
+⭐ 37 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/boffti/stardash) · [官网](https://stardash.dev) · 个人维护 · 中文 README
 
 **面向开发者组织和发现 GitHub 星标仓库的 AI 工作台**
 

@@ -1,10 +1,10 @@
 # google/ax
 
-⭐ 15,349 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
+⭐ 15,364 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
 
-**Google 开源的 agent 编排运行时：声明式运行海量代理任务**
+**Google 开源的 agent 编排运行时：集群中声明式运行海量 agent 任务**
 
-AX 是一个声明式 agent 编排运行时，以 ax.io/v1alpha1 YAML 清单描述 Task、Workspace、Model、Gateway 等原语，通过 kubectl 风格的 CLI（apply/get/describe/ssh/suspend/resume）在集群上调度数百万自治 agent 工作负载。依赖 Agent Substrate 提供沙箱执行、隔离、挂起/恢复快照、网络出口策略与凭据注入；Agent 本身不接触注入的凭据。支持本地运行或部署到 Kubernetes（Kind/GKE）集群。README 标注项目处于重度开发中，稳定版之前会有重大破坏性变更。
+AX 是一个声明式的 agentic 编排运行时，以 ax.io/v1alpha1 YAML 清单定义 Task、Workspace、Model、Gateway 四类原语，在 Agent Substrate 计算层之上对 agent 工作负载做沙箱隔离、凭证注入、网络出站策略与暂停/恢复调度，目标规模为单集群数百万任务。提供 kubectl 风格的 CLI（create/get/describe/ssh/suspend/resume）、本地运行模式与 Kind→GKE 集群迁移路径，另有 AX Studio 本地 Web 应用。README 标明项目处于活跃开发期，稳定版前可能出现重大破坏性变更。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@ AX 是一个声明式 agent 编排运行时，以 ax.io/v1alpha1 YAML 清单描�
 
 ## 能力要点
 
-- Task/Workspace/Model/Gateway 四个声明式原语，YAML 清单化管理 agent 工作负载
-- 沙箱隔离执行不可信 agent 代码，支持 CPU/内存限制与凭据注入
-- ax suspend/resume 支持挂起空闲 agent 并保留 /workspace 恢复
-- kubectl 风格 CLI，兼容 kubectx 上下文切换
+- Task/Workspace/Model/Gateway 四个声明式原语覆盖沙箱、预热、模型配置与出站管控
+- kubectl 风格 CLI，支持 ssh 进入运行中的 agent 查看状态
+- 任务可挂起并以 /workspace 完整状态恢复
+- 镜像按 digest 固定，提供 Antigravity 等预构建 agent 镜像
 
 ## 适用场景
 
-- 在集群上大规模运行自治 agent 任务并做隔离与资源限制
-- 为 coding agent 预置 Git 仓库、MCP 服务器与技能包的工作空间
-- 将 Gemini API key 等凭据保存在沙箱之外统一注入
-- 从本地 Kind 集群无缝迁移任务到远程 GKE 集群
+- 在集群中大规模运行不可信的 agent 代码并做资源隔离
+- 把模型 API key 保存在沙箱外、通过 Gateway 注入凭证
+- 暂停闲置 agent、稍后带着工作区恢复
+- 从本地 Kind 环境无缝迁移任务到 GKE 集群
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: AX is a highly efficient, declarative orchestrator to run millions of autonomous agent workloads in a cluster. It r
-> L37: |Configure which LLM the platform itself uses, with credentials from a Kubernetes secret|**`Model`**|
+> L31: Agents are a new kind of workload. They are neither stateless microservices nor run-to-completion batch jobs. They 
 > L147: AX is aiming to grow into an agentic platform that covers session management, memory, multi-task coordination, inp
 
 ## 星数曲线
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7ff5257564fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `13c36ea19a32` · [字段定义](../../DATASET.md)*

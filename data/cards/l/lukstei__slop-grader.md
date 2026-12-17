@@ -1,6 +1,6 @@
 # lukstei/slop-grader
 
-⭐ 37 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/lukstei/slop-grader) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/lukstei/slop-grader) · 个人维护
 
 **逐行并行规则评分器：检查文本中的 AI 套话与写作模式**
 

@@ -1,6 +1,6 @@
 # theanshsonkar/carto
 
-⭐ 80 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/theanshsonkar/carto) · [官网](https://trycarto.theanshsonkar.workers.dev/) · 个人维护
+⭐ 81 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/theanshsonkar/carto) · [官网](https://trycarto.theanshsonkar.workers.dev/) · 个人维护
 
 **将代码库打包为便携 AI 容器，供 AI 编码工具共享上下文与风险拦截**
 

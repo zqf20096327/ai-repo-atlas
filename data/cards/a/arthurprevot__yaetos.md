@@ -1,6 +1,6 @@
 # arthurprevot/yaetos
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-03-31 · [GitHub](https://github.com/arthurprevot/yaetos) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/arthurprevot/yaetos) · 个人维护
 
 **基于 Pandas/Spark 的数据管道框架，可本地或 AWS 运行**
 

@@ -1,6 +1,6 @@
 # tensorpass/aiconnect
 
-⭐ 282 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
+⭐ 309 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
 
 **让网站 AI 功能运行在访客自己的 ChatGPT/Claude/Gemini 账户上的 SDK**
 

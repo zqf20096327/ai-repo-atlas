@@ -1,6 +1,6 @@
 # Necolizer/awesome-rl-for-agents
 
-⭐ 117 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/Necolizer/awesome-rl-for-agents) · 个人维护
+⭐ 117 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/Necolizer/awesome-rl-for-agents) · 个人维护
 
 **面向研究者的强化学习训练 LLM Agent 论文资源清单**
 

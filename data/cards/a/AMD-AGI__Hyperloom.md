@@ -1,6 +1,6 @@
 # AMD-AGI/Hyperloom
 
-⭐ 317 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AMD-AGI/Hyperloom) · [官网](https://rocm.docs.amd.com/projects/hyperloom) · 组织维护
+⭐ 322 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AMD-AGI/Hyperloom) · [官网](https://rocm.docs.amd.com/projects/hyperloom) · 组织维护
 
 **在 AMD GPU 上自动优化 LLM 推理负载的多智能体框架**
 

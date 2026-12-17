@@ -1,10 +1,10 @@
 # BitterSecurity/Decepticon
 
-⭐ 16,745 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
+⭐ 18,968 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
-**自主红队渗透测试 Agent：执行侦察到 C2 的完整攻击链**
+**自主红队渗透测试 Agent，执行真实攻击链**
 
-面向授权红队场景的自主渗透测试 Agent，按杀伤链阶段组织 16 个专职 Agent，读取 OPPLAN 后执行侦察、漏洞利用、提权、横向移动、C2 等攻击链。所有命令在 Kali Linux 沙箱内持久 tmux 会话运行，管理面与沙箱面双网络隔离。基于 LangGraph 编排，经 LiteLLM 网关按分层回退链路由多家模型。提供 Docker Compose 安装脚本、pip SDK（客户端形式，需指向运行时服务）、以及可注册进 Claude Code/Codex 的 MCP server。附 XBOW 基准结果与致谢清单。
+面向红队运营者的自主渗透测试 Agent：读取 OPPLAN 后按攻击链阶段编排 16 个专职 agent，执行侦察、利用、提权、横向移动与 C2；所有命令在隔离的 Kali 沙箱网络中以持久 tmux 会话运行，支持交互式攻击工具（msfconsole、sliver-client 等）。通过 Docker Compose 启动 LiteLLM、PostgreSQL、Neo4j、LangGraph 等本地服务，提供终端 CLI、MCP server、Python SDK 三种使用方式，按凭据声明构建多提供商回退链。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 16 个按杀伤链阶段组织的专职 Agent，每个目标使用独立上下文窗口
-- Kali Linux 沙箱内 tmux 持久会话执行交互式工具（msfconsole、sliver-client 等）
-- 分层模型回退链，覆盖多家云与本地（Ollama）供应商及订阅 OAuth
-- 提供 Docker 全栈安装、pip 客户端 SDK 与 MCP server 接入
+- 16 个按攻击链阶段组织的专职 agent，每个目标独立上下文窗口
+- Kali 沙箱双网络隔离（management plane / sandbox-net），tmux 持久会话处理交互式工具
+- 基于凭据的分级模型回退链（eco/max/test 三档 profile）
+- 提供 CLI、MCP server（接入 Claude Code/Codex）与 pip SDK 三种接入方式
 
 ## 适用场景
 
-- 对获得书面授权的目标执行自主红队评估
-- 把 Agent 作为 MCP 工具接入 Claude Code 或 Codex 编码代理
-- 在自托管 web workspace 中观察 Agent 操作终端、浏览器、Ghidra 与 BloodHound
-- 基于 SDK 构建自定义编排器或研究集成
+- 在授权范围内让 agent 执行端到端红队攻击链
+- 接入 Claude Code 或 Codex 作为编码 agent 的渗透工具
+- 以 SDK 形式构建自定义编排器或安全研究集成
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L163: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
-> L189: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
-> L205: **Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia N
+> L190: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
+> L216: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `95147ad1f223` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2c7d6722b370` · [字段定义](../../DATASET.md)*

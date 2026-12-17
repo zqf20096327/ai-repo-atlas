@@ -1,6 +1,6 @@
 # sanzi8/xiaomang-releases
 
-⭐ 3 · 推送 2026-12-15 · [GitHub](https://github.com/sanzi8/xiaomang-releases) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-16 · [GitHub](https://github.com/sanzi8/xiaomang-releases) · 个人维护 · 中文 README
 
 **Windows 桌面 AI Agent：自动操作浏览器并交付可编辑办公文档**
 

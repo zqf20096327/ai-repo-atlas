@@ -1,6 +1,6 @@
 # weavon/weavon
 
-⭐ 1,324 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 1,343 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
 **给写作者与开发者的 Pandoc 替代文档转换器，含 RAG 分块**
 

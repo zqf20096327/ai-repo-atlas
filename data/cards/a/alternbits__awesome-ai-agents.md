@@ -1,6 +1,6 @@
 # alternbits/awesome-ai-agents
 
-⭐ 157 · MIT · 推送 2026-02-02 · [GitHub](https://github.com/alternbits/awesome-ai-agents) · 个人维护
+⭐ 158 · MIT · 推送 2026-02-02 · [GitHub](https://github.com/alternbits/awesome-ai-agents) · 个人维护
 
 **AI Agent 项目策展清单：收录开源与闭源 agent 项目**
 

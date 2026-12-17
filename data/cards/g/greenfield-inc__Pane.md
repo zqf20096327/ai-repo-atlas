@@ -1,6 +1,6 @@
 # greenfield-inc/Pane
 
-⭐ 731 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
+⭐ 738 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
 
 **终端优先的开源 AI agent 管理器：桌面/手机并行管理多个编码 agent**
 

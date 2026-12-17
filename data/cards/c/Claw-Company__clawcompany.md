@@ -1,6 +1,6 @@
 # Claw-Company/clawcompany
 
-⭐ 490 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/Claw-Company/clawcompany) · 组织维护
+⭐ 487 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/Claw-Company/clawcompany) · 组织维护
 
 **开源 AI 公司 OS：38 个角色、6 套模板、4 层记忆的自主多智能体**
 

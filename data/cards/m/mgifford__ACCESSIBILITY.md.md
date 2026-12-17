@@ -1,6 +1,6 @@
 # mgifford/ACCESSIBILITY.md
 
-⭐ 89 · CSS · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mgifford/ACCESSIBILITY.md) · [官网](https://mgifford.github.io/ACCESSIBILITY.md) · 个人维护
+⭐ 90 · CSS · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mgifford/ACCESSIBILITY.md) · [官网](https://mgifford.github.io/ACCESSIBILITY.md) · 个人维护
 
 **指导 AI 编码代理产出可访问代码的开放规范模板**
 

@@ -1,6 +1,6 @@
 # lymvista/DeskDive
 
-⭐ 140 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 个人维护 · 中文 README
+⭐ 2,104 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 个人维护 · 中文 README
 
 **开源 Rust 桌面 agent 运行时：让任意模型毫秒级控制桌面**
 

@@ -1,6 +1,6 @@
 # AharaOoO/ComfyUI-Acheng-ShotVault
 
-⭐ 26 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AharaOoO/ComfyUI-Acheng-ShotVault) · 个人维护 · 中文 README
+⭐ 28 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AharaOoO/ComfyUI-Acheng-ShotVault) · 个人维护 · 中文 README
 
 **ComfyUI 节点套件：MiniMax H3 多镜头视频的分镜规划与拼接**
 

@@ -1,6 +1,6 @@
 # Donitzo/ai-pixelart-extractor
 
-⭐ 32 · Python · MIT · 推送 2026-04-27 · [GitHub](https://github.com/Donitzo/ai-pixelart-extractor) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-04-27 · [GitHub](https://github.com/Donitzo/ai-pixelart-extractor) · 个人维护
 
 **从 AI 生成图像中提取像素画的 Python 工具**
 

@@ -1,6 +1,6 @@
 # nisarnabeel/Multi-Modal-and-Distributed-mmWave-ISAC-Datasets-for-Human-Sensing
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-05-19 · [GitHub](https://github.com/nisarnabeel/Multi-Modal-and-Distributed-mmWave-ISAC-Datasets-for-Human-Sensing) · 组织维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/nisarnabeel/Multi-Modal-and-Distributed-mmWave-ISAC-Datasets-for-Human-Sensing) · 组织维护
 
 **mmWave ISAC 人体感知数据集及 PyTorch 训练评测框架**
 

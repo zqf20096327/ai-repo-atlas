@@ -1,6 +1,6 @@
 # ALPERDURUKAN/LiveFacer
 
-⭐ 23 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ALPERDURUKAN/LiveFacer) · [官网](https://durq.gumroad.com/l/livefacer) · 个人维护
+⭐ 22 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ALPERDURUKAN/LiveFacer) · [官网](https://durq.gumroad.com/l/livefacer) · 个人维护
 
 **实时人脸换脸应用：面向主播、创作者与视频通话用户**
 

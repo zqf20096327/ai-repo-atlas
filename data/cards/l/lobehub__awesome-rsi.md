@@ -1,6 +1,6 @@
 # lobehub/awesome-rsi
 
-⭐ 1,271 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/lobehub/awesome-rsi) · 组织维护
+⭐ 1,285 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/lobehub/awesome-rsi) · 组织维护
 
 **递归自我改进（RSI）研究论文策展地图：模型、智能体、评测与安全**
 

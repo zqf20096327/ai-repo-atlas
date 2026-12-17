@@ -1,6 +1,6 @@
 # EzioDEVio/SceneForge
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/EzioDEVio/SceneForge) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/EzioDEVio/SceneForge) · 个人维护
 
 **面向叙事视频创作者的免费开源桌面编辑器**
 

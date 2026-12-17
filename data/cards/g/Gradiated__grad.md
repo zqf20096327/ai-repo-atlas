@@ -1,6 +1,6 @@
 # Gradiated/grad
 
-⭐ 1,128 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 1,394 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
 **开发者的后训练工具链：把生产数据训练成专用小模型**
 

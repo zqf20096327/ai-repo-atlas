@@ -1,6 +1,6 @@
 # matebenyovszky/healing-agent
 
-⭐ 27 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/matebenyovszky/healing-agent) · [官网](https://agentplaybooks.ai) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/matebenyovszky/healing-agent) · [官网](https://agentplaybooks.ai) · 个人维护
 
 **Python 库：函数抛异常时用 AI 自动改写修复并重跑**
 

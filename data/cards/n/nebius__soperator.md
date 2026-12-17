@@ -1,6 +1,6 @@
 # nebius/soperator
 
-⭐ 477 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nebius/soperator) · 组织维护
+⭐ 478 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nebius/soperator) · 组织维护
 
 **面向平台团队的 Kubernetes 上运行 Slurm 集群 operator**
 

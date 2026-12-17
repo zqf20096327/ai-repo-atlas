@@ -1,6 +1,6 @@
 # seuros/helmsman
 
-⭐ 32 · Rust · 推送 2026-12-13 · [GitHub](https://github.com/seuros/helmsman) · 个人维护
+⭐ 32 · Rust · 推送 2026-12-17 · [GitHub](https://github.com/seuros/helmsman) · 个人维护
 
 **给 AI 编码 agent 动态提供上下文感知指令的 MCP 服务器**
 

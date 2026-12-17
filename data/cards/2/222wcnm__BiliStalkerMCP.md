@@ -1,6 +1,6 @@
 # 222wcnm/BiliStalkerMCP
 
-⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/222wcnm/BiliStalkerMCP) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/222wcnm/BiliStalkerMCP) · 个人维护 · 中文 README
 
 **面向 AI agent 的 Bilibili 用户数据 MCP 服务器与 CLI 工具**
 

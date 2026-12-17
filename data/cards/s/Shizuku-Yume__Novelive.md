@@ -1,6 +1,6 @@
 # Shizuku-Yume/Novelive
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Shizuku-Yume/Novelive) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Shizuku-Yume/Novelive) · 个人维护 · 中文 README
 
 **桌面应用：把小说改编成可玩的视觉小说**
 

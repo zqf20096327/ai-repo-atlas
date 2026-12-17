@@ -1,6 +1,6 @@
 # linearuncle/xharness
 
-⭐ 11 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/linearuncle/xharness) · [官网](https://github.com/linearuncle/xharness/releases/latest) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/linearuncle/xharness) · [官网](https://github.com/linearuncle/xharness/releases/latest) · 个人维护 · 中文 README
 
 **macOS 上的 AI 编程搭档：聊天布置任务，自动读改代码并验证**
 

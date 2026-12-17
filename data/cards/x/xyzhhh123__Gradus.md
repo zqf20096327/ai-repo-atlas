@@ -1,6 +1,6 @@
 # xyzhhh123/Gradus
 
-⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xyzhhh123/Gradus) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xyzhhh123/Gradus) · 个人维护
 
 **面向开发者的分层 coding agent 运行时与 CLI/Web UI**
 

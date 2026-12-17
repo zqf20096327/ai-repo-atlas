@@ -1,6 +1,6 @@
 # erhanmeydan/kilnframe
 
-⭐ 131 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/erhanmeydan/kilnframe) · [官网](https://kilnframe.com) · 个人维护
+⭐ 132 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/erhanmeydan/kilnframe) · [官网](https://kilnframe.com) · 个人维护
 
 **为 Premiere/Resolve 生成动态插图与配乐的插件**
 

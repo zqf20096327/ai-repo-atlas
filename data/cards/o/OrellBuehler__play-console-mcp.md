@@ -1,6 +1,6 @@
 # OrellBuehler/play-console-mcp
 
-⭐ 11 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OrellBuehler/play-console-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/play-console-mcp) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/OrellBuehler/play-console-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/play-console-mcp) · 个人维护
 
 **给 AI agent 接入 Google Play Console 的 MCP 服务器**
 

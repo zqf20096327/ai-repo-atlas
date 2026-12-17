@@ -1,6 +1,6 @@
 # nostrface/nostrface
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 个人维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 个人维护
 
 **去中心化的开源权重模型与数据集发布、发现与分发层**
 

@@ -1,6 +1,6 @@
 # vivek100/oneShotCodeGen
 
-⭐ 251 · TypeScript · 推送 2026-01-05 · [GitHub](https://github.com/vivek100/oneShotCodeGen) · 个人维护
+⭐ 250 · TypeScript · 推送 2026-01-05 · [GitHub](https://github.com/vivek100/oneShotCodeGen) · 个人维护
 
 **通过对话生成企业应用配置的 agent 系统（FastAPI+React）**
 

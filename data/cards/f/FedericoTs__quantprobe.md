@@ -1,6 +1,6 @@
 # FedericoTs/quantprobe
 
-⭐ 93 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FedericoTs/quantprobe) · [官网](https://federicots.github.io/quantprobe/) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FedericoTs/quantprobe) · [官网](https://federicots.github.io/quantprobe/) · 个人维护
 
 **本地 LLM 硬件适配规划器：下载前预测 GGUF 运行速度与内存**
 

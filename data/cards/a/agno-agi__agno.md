@@ -1,10 +1,10 @@
 # agno-agi/agno
 
-⭐ 43,521 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agno-agi/agno) · [官网](https://docs.agno.com) · 组织维护
+⭐ 43,537 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agno-agi/agno) · [官网](https://docs.agno.com) · 组织维护
 
-**自管理 Agent 平台：构建并托管企业 Agent 服务**
+**给企业构建和运行主动型 agent 的云平台**
 
-Agno 提供围绕 Agent 的编排与服务层：通过 Agno/Claude Agent/Codex SDK 构建 Agent 并组合为团队与工作流，以持久化服务形式运行在 AgentOS 上，内置 API 与 MCP server、鉴权、角色访问、恢复/重放、人工审批、调度与可观测性。平台可部署在自有云，通过 REST API、MCP 接入 Claude/ChatGPT、或 Slack 等聊天应用提供 Agent。需 PostgreSQL 存储会话与记忆，提供多云部署模板与教程。
+Agno 是一个 proactive agent 平台：用户为 agent 设定目标（如修复 issue、同步文档），平台监控 GitHub、Slack 等来源，调度 coding agent、自定义 agent、多 agent 团队与工作流完成工作。平台部署在用户自己的云环境中，通过角色与服务账户控制访问。组成包括 Python SDK、AgentOS 运行时（API/MCP/Slack 接入）、Super Agent、CompanyOS 与 Control Plane（审计追踪与权限管理）。提供多种云的 Docker 模板启动，Apache 2.0 许可，含可关闭的遥测。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ Agno 提供围绕 Agent 的编排与服务层：通过 Agno/Claude Agent/Codex S
 
 ## 能力要点
 
-- Agent 以持久化服务运行，内置 API 与 MCP server
-- 工作流支持路由、条件、循环与并行步骤
-- 人工审批、调度、持久执行与可观测性追踪
-- 提供 Docker/Railway/AWS/GCP/Azure 等多云部署模板
+- 监控 GitHub/Slack 等来源并自动调度 agent 执行任务
+- Agno SDK 用 Python 构建 agent、团队与工作流
+- 平台运行在用户自有云，代码与数据归用户所有
+- Control Plane 提供会话追踪、审批与权限管理
 
 ## 适用场景
 
-- 为企业产品构建并通过 REST API 提供 Agent 服务
-- 将 Agent 接入 Slack 等聊天应用
-- 用工作流编排多 Agent 协作完成公司运营自动化
-- 在自有云部署并集中管理 Agent 的访问与追踪
+- 自动处理 GitHub 上报告的 bug
+- 让 agent 把客户问题转成帮助文档并保持文档同步
+- 在自有云中向产品嵌入 agent API
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: Agno is a self-managing agent platform. Build agents for your company, product, or customers. Run them as durable s
-> L14: - **Run** agents as durable services with built-in API and MCP. AgentOS handles authentication, role-based access, 
+> L11: Agno is a proactive agent platform. Give your agents goals like "fix issues reported in #bugs", "keep our docs in s
+> L42: |AgentOS|Run agents in your cloud. Embed them in your product through the API, connect Claude and ChatGPT over MCP 
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `9427204c8d43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `af96cb6c342b` · [字段定义](../../DATASET.md)*

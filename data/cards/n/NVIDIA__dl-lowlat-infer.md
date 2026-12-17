@@ -1,6 +1,6 @@
 # NVIDIA/dl-lowlat-infer
 
-⭐ 18 · Cuda · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/NVIDIA/dl-lowlat-infer) · 组织维护
+⭐ 18 · Cuda · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/dl-lowlat-infer) · 组织维护
 
 **NVIDIA 的滑动窗口 LSTM 低延迟 CUDA 推理基准工具**
 

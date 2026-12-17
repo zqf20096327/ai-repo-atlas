@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-Photocraft-Bridge
 
-⭐ 24 · Python · Unlicense · 推送 2026-10-23 · [GitHub](https://github.com/the-aSak/ComfyUI-Photocraft-Bridge) · 个人维护
+⭐ 24 · Python · Unlicense · 推送 2026-12-17 · [GitHub](https://github.com/the-aSak/ComfyUI-Photocraft-Bridge) · 个人维护
 
 **连接 ComfyUI 工作流与 PhotoCraft 图像编辑器的两个节点**
 

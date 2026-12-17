@@ -1,6 +1,6 @@
 # IDinsight/ask-a-question
 
-⭐ 38 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/IDinsight/ask-a-question) · [官网](https://ask-a-question.com) · 组织维护
+⭐ 37 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/IDinsight/ask-a-question) · [官网](https://ask-a-question.com) · 组织维护
 
 **面向社会部门的 FAQ 问答系统：LLM 检索并生成公民咨询回复**
 

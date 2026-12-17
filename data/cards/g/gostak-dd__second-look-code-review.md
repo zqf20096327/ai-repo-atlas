@@ -1,6 +1,6 @@
 # gostak-dd/second-look-code-review
 
-⭐ 5 · HTML · MIT · 推送 2026-11-01 · [GitHub](https://github.com/gostak-dd/second-look-code-review) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向编码 Agent 的技能：把分支或 PR 变成浏览器中的代码审查指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # tridz-dev/huf
 
-⭐ 128 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/tridz-dev/huf) · [官网](https://huf.ai/) · 组织维护
+⭐ 128 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/tridz-dev/huf) · [官网](https://huf.ai/) · 组织维护
 
 **面向团队与应用的自托管多 Agent AI 基础设施**
 

@@ -1,6 +1,6 @@
 # iamaisim/ProjectAirSim
 
-⭐ 979 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/iamaisim/ProjectAirSim) · [官网](https://iamaisim.github.io/ProjectAirSim/) · 组织维护
+⭐ 981 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/iamaisim/ProjectAirSim) · [官网](https://iamaisim.github.io/ProjectAirSim/) · 组织维护
 
 **面向自主系统的开源仿真平台：构建、训练与测试无人机/车辆**
 

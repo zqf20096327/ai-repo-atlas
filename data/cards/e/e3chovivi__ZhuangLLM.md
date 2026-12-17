@@ -1,6 +1,6 @@
 # e3chovivi/ZhuangLLM
 
-⭐ 15 · HTML · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/e3chovivi/ZhuangLLM) · 个人维护 · 中文 README
+⭐ 22 · HTML · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/e3chovivi/ZhuangLLM) · 个人维护 · 中文 README
 
 **以人工反馈驱动的 agentic 数据工程构建壮语-中文翻译模型**
 

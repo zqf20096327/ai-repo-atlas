@@ -1,6 +1,6 @@
 # muzishen/IMAGGarment
 
-⭐ 130 · Python · Apache-2.0 · 推送 2026-03-13 · [GitHub](https://github.com/muzishen/IMAGGarment) · [官网](https://revive234.github.io/imaggarment.github.io/) · 组织维护 · 中文 README
+⭐ 131 · Python · Apache-2.0 · 推送 2026-03-13 · [GitHub](https://github.com/muzishen/IMAGGarment) · [官网](https://revive234.github.io/imaggarment.github.io/) · 组织维护 · 中文 README
 
 **面向数字服装设计的细粒度可控服装图像生成模型（TVCG 2026）**
 

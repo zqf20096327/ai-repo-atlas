@@ -1,10 +1,10 @@
 # mnfst/llm-gateway
 
-⭐ 7,706 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
+⭐ 7,713 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
 
-**自托管 LLM 网关：统一 OpenAI 兼容端点接入多提供商与本地模型**
+**面向 AI 应用与 agent 的开源自托管 LLM 网关**
 
-面向 AI agent 与应用的开源 LLM 网关：将 API key、订阅与本地模型接入单一 OpenAI 兼容端点，按请求路由到对应模型。功能包括自定义路由（API key/订阅/本地模型/自定义 provider）、成功与错误的完整请求日志、成本追踪与限额通知、失败时的模型回退。通过 Docker 镜像自托管（免费）或使用 Manifest Cloud（$19/月），提供 Railway/Render/AWS/GCP 等一键部署模板，部署路径均需持久化请求录制存储；旧的 npm 自托管路径已不再支持。
+提供单一 OpenAI 兼容端点，将用户的 API key、订阅与本地模型统一接入并按策略路由（支持 "model": "auto" 自动选型）。附带全量请求日志、按 tag 的花费追踪与预算上限、失败时跨模型 fallback。通过 Docker 镜像自托管，或使用 $19/月 的云版本；支持 Railway/Render/AWS/GCP 等多平台一键部署，请求记录需持久化存储（PostgreSQL、S3 兼容存储或挂载卷）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 35 个内置 provider 连接接入 700+ 模型，外加自定义 OpenAI/Anthropic 兼容端点
-- "model": "auto" 自动路由，支持 API key、18 种订阅流程与本地模型
-- 逐请求成本追踪、通知与限额设置
-- 查询失败时跨模型回退（fallback）
+- OpenAI 兼容端点统一路由 700+ 模型、35 个内置 provider 连接与自定义端点
+- 18 种订阅接入流（ChatGPT/Claude Max/Copilot 等）与 BYOK API key
+- 全量成功/错误请求日志与按 tag 的花费追踪、预算上限与通知
+- 查询失败时自动 fallback 到其他模型
 
 ## 适用场景
 
-- 为 AI agent/应用提供统一网关，避免绑定单一模型提供商
-- 统计并控制团队在不同模型上的 API 花费
-- 在请求失败时自动回退到其他模型保证可用性
-- 把 Ollama/LM Studio 等本地模型与云端模型统一到一个端点
+- 为多个 AI 应用/agent 提供统一模型接入端点，避免单一供应商锁定
+- 追踪并限制团队或客户维度的 LLM 花费
+- 将 ChatGPT/Claude 等订阅与 API key、本地模型混合使用
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L30: Manifest LLM Gateway is an open-source LLM gateway for AI agents and apps. Connect your API keys, subscriptions, an
-> L71: Manifest connects to **700+ models through 35 built-in provider connections** plus any custom OpenAI/Anthropic-comp
+> L72: Manifest connects to **700+ models through 35 built-in provider connections** plus any custom OpenAI/Anthropic-comp
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0e2caafb384c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cb50de7dfb60` · [字段定义](../../DATASET.md)*

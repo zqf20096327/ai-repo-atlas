@@ -1,6 +1,6 @@
 # xingjunm/autoppt
 
-⭐ 58 · CSS · MIT · 推送 2026-11-02 · [GitHub](https://github.com/xingjunm/autoppt) · 个人维护 · 中文 README
+⭐ 72 · CSS · MIT · 推送 2026-11-02 · [GitHub](https://github.com/xingjunm/autoppt) · 个人维护 · 中文 README
 
 **给教师用的一句话生成交互式 HTML 课件工具**
 

@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-gpt-6-3-astra
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sandbase-lab/awesome-gpt-6-3-astra) · [官网](https://www.sandbase.ai/lab/ai-videos/gpt-6-3-astra) · 组织维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sandbase-lab/awesome-gpt-6-3-astra) · [官网](https://www.sandbase.ai/lab/ai-videos/gpt-6-3-astra) · 组织维护
 
 **面向创作者的 GPT-6.3 Astra 生成视频、提示词与教程清单**
 

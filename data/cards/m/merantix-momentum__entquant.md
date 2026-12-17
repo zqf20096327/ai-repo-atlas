@@ -1,6 +1,6 @@
 # merantix-momentum/entquant
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/merantix-momentum/entquant) · [官网](https://arxiv.org/abs/2601.22787) · 组织维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/merantix-momentum/entquant) · [官网](https://arxiv.org/abs/2601.22787) · 组织维护
 
 **给开发者的 LLM 无数据量化压缩库：8 位精度存 2 位体积**
 

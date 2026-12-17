@@ -1,6 +1,6 @@
 # Adebayodamilola20/autograd-engine
 
-⭐ 12 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Adebayodamilola20/autograd-engine) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Adebayodamilola20/autograd-engine) · 个人维护
 
 **从零实现的反向模式自动微分引擎，配套教学推导**
 

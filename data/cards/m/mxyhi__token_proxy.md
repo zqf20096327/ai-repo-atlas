@@ -1,6 +1,6 @@
 # mxyhi/token_proxy
 
-⭐ 95 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
+⭐ 95 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
 
 **本地 AI API 网关：把多个订阅与密钥池化给各编码 Agent 共用**
 

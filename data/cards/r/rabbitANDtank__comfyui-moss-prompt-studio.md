@@ -1,6 +1,6 @@
 # rabbitANDtank/comfyui-moss-prompt-studio
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/rabbitANDtank/comfyui-moss-prompt-studio) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/rabbitANDtank/comfyui-moss-prompt-studio) · 个人维护 · 中文 README
 
 **ComfyUI 插件：中文提示词可视化编辑、LLM 翻译与 MOSS-Image 编译**
 

@@ -1,6 +1,6 @@
 # abderrahmaneMustapha/clickup-docs-bulk-export
 
-⭐ 11 · TypeScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/abderrahmaneMustapha/clickup-docs-bulk-export) · [官网](https://www.npmjs.com/package/clickup-docs-exporter) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/abderrahmaneMustapha/clickup-docs-bulk-export) · [官网](https://www.npmjs.com/package/clickup-docs-exporter) · 个人维护
 
 **给 ClickUp 用户的文档/Wiki 批量导出为本地 Markdown 的 CLI 工具**
 

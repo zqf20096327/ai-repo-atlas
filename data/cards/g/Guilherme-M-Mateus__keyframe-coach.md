@@ -1,6 +1,6 @@
 # Guilherme-M-Mateus/keyframe-coach
 
-⭐ 16 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Guilherme-M-Mateus/keyframe-coach) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Guilherme-M-Mateus/keyframe-coach) · 个人维护
 
 **驱动 Blender 做游戏动画的 Claude Code 技能**
 

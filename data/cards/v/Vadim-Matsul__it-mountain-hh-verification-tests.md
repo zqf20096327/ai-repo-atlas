@@ -1,6 +1,6 @@
 # Vadim-Matsul/it-mountain-hh-verification-tests
 
-⭐ 126 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Vadim-Matsul/it-mountain-hh-verification-tests) · [官网](https://it-mountain.ru/hh-tests) · 个人维护
+⭐ 126 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Vadim-Matsul/it-mountain-hh-verification-tests) · [官网](https://it-mountain.ru/hh-tests) · 个人维护
 
 **hh.ru 技能测试题库：收录 5,881 题答案供求职者备考**
 

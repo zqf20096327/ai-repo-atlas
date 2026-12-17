@@ -1,6 +1,6 @@
 # SerendipityOneInc/instinct
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/SerendipityOneInc/instinct) · [官网](https://instinct.zoowork.ai) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/SerendipityOneInc/instinct) · [官网](https://instinct.zoowork.ai) · 组织维护
 
 **开放决策模型家族：单次前向输出候选概率，不生成文本**
 

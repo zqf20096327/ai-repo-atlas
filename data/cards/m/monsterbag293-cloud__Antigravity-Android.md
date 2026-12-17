@@ -1,6 +1,6 @@
 # monsterbag293-cloud/Antigravity-Android
 
-⭐ 33 · Kotlin · 推送 2026-12-16 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · 个人维护
+⭐ 36 · Kotlin · 推送 2026-12-16 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · [官网](https://github.com/monsterbag293-cloud/Antigravity-Android/releases) · 个人维护
 
 **在 Android 上原生运行 Google Antigravity agent 工作区的非官方移植**
 

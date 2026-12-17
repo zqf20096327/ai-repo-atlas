@@ -1,6 +1,6 @@
 # nokryong/mobile-codex
 
-⭐ 108 · Java · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/nokryong/mobile-codex) · 个人维护
+⭐ 109 · Java · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/nokryong/mobile-codex) · 个人维护
 
 **在 Android 设备上运行 Codex 并协作多 agent 的客户端**
 

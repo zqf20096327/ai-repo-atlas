@@ -1,6 +1,6 @@
 # Kodoque1/sm64-gba
 
-⭐ 20 · C · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/Kodoque1/sm64-gba) · 个人维护
+⭐ 20 · C · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Kodoque1/sm64-gba) · 个人维护
 
 **SM64 移动与碰撞代码的 GBA 移植，逐位一致，附可玩 demo**
 

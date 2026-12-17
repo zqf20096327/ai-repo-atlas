@@ -1,6 +1,6 @@
 # phone-harness/phone-harness
 
-⭐ 7,469 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/phone-harness/phone-harness) · [官网](phone-harness.com) · 组织维护
+⭐ 7,534 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/phone-harness/phone-harness) · [官网](phone-harness.com) · 组织维护
 
 **让 AI 编码 agent 操控真实手机（滑动/点按/输入/读屏）的工具**
 

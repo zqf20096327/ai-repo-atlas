@@ -1,6 +1,6 @@
 # Kordi-AI/Multi-User-LLM-Agent
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Kordi-AI/Multi-User-LLM-Agent) · [官网](https://arxiv.org/abs/2604.08567) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Kordi-AI/Multi-User-LLM-Agent) · [官网](https://arxiv.org/abs/2604.08567) · 组织维护
 
 **多用户 LLM Agent 评测基准与训练框架（论文官方代码）**
 

@@ -1,6 +1,6 @@
 # shuyu-labs/Text2Sql.Net
 
-⭐ 140 · C# · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/shuyu-labs/Text2Sql.Net) · [官网](https://antsk.cn) · 个人维护 · 中文 README
+⭐ 139 · C# · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/shuyu-labs/Text2Sql.Net) · [官网](https://antsk.cn) · 个人维护 · 中文 README
 
 **.NET 自然语言转 SQL 工具，支持 MCP 集成 IDE**
 

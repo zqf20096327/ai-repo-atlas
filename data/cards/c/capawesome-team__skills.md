@@ -1,6 +1,6 @@
 # capawesome-team/skills
 
-⭐ 60 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/capawesome-team/skills) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/capawesome-team/skills) · 组织维护
 
 **为 AI Agent 提供的 Capacitor/Ionic/Capawesome 开发技能包**
 

@@ -1,6 +1,6 @@
 # D-Squad-Studios/minecraft-ollama
 
-⭐ 10 · Java · GPL-3.0 · 推送 2026-08-26 · [GitHub](https://github.com/D-Squad-Studios/minecraft-ollama) · 组织维护
+⭐ 11 · Java · GPL-3.0 · 推送 2026-08-26 · [GitHub](https://github.com/D-Squad-Studios/minecraft-ollama) · 组织维护
 
 **Minecraft 模组：通过 Ollama 与村民对话并观察游戏世界**
 

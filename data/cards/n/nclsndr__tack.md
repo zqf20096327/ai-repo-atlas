@@ -1,6 +1,6 @@
 # nclsndr/tack
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nclsndr/tack) · [官网](https://tackup.dev) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nclsndr/tack) · [官网](https://tackup.dev) · 个人维护
 
 **把团队 agent 技能与文档统一链接到各 agent 工具的 CLI**
 

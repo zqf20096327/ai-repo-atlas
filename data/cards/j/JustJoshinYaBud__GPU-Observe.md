@@ -1,6 +1,6 @@
 # JustJoshinYaBud/GPU-Observe
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/JustJoshinYaBud/GPU-Observe) · 个人维护
+⭐ 5 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/JustJoshinYaBud/GPU-Observe) · 个人维护
 
 **Windows 10/11 的 GPU 监控工具：显示 VRAM 归属与运行中 LLM 状态**
 

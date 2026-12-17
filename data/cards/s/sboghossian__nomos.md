@@ -1,6 +1,6 @@
 # sboghossian/nomos
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-04-21 · [GitHub](https://github.com/sboghossian/nomos) · [官网](https://nomos.dashable.dev) · 个人维护
+⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/sboghossian/nomos) · [官网](https://nomos.dashable.dev) · 个人维护
 
 **面向法律推理的实验性编程语言：带类型规则、LLM 事实抽取与可溯源证明树**
 

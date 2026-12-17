@@ -1,6 +1,6 @@
 # bamler-lab/constriction
 
-⭐ 115 · Rust · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/bamler-lab/constriction) · [官网](https://bamler-lab.github.io/constriction/) · 组织维护
+⭐ 116 · Rust · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/bamler-lab/constriction) · [官网](https://bamler-lab.github.io/constriction/) · 组织维护
 
 **面向研究与生产的可组合熵编码库（Python/Rust）**
 

@@ -1,6 +1,6 @@
 # athaker/econ_136
 
-⭐ 28 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/athaker/econ_136) · 个人维护
+⭐ 29 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/athaker/econ_136) · 个人维护
 
 **Kalshi 事件合约做市 Agent 的教学演示代码（会议演讲配套）**
 

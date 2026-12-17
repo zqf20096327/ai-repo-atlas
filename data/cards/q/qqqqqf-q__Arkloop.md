@@ -1,6 +1,6 @@
 # qqqqqf-q/Arkloop
 
-⭐ 383 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/qqqqqf-q/Arkloop) · [官网](https://arkloop.io) · 个人维护 · 中文 README
+⭐ 380 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/qqqqqf-q/Arkloop) · [官网](https://arkloop.io) · 个人维护 · 中文 README
 
 **本地优先的个人 AI Agent 桌面平台，开箱即用**
 

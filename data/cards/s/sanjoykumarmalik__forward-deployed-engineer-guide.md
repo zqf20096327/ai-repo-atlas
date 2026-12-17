@@ -1,6 +1,6 @@
 # sanjoykumarmalik/forward-deployed-engineer-guide
 
-⭐ 3 · 推送 2026-12-14 · [GitHub](https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide) · 个人维护
+⭐ 3 · 推送 2026-12-17 · [GitHub](https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide) · 个人维护
 
 **面向工程师的企业级 AI 交付工程手册（FDE 指南）**
 

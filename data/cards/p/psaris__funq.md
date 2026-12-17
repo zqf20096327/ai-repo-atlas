@@ -1,6 +1,6 @@
 # psaris/funq
 
-⭐ 145 · q · MIT · 推送 2026-05-17 · [GitHub](https://github.com/psaris/funq) · [官网](https://fun-q.net) · 个人维护
+⭐ 146 · q · MIT · 推送 2026-05-17 · [GitHub](https://github.com/psaris/funq) · [官网](https://fun-q.net) · 个人维护
 
 **机器学习入门书籍《Fun Q》的 q 语言源码集合**
 

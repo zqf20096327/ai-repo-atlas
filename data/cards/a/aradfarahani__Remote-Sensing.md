@@ -1,6 +1,6 @@
 # aradfarahani/Remote-Sensing
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
+⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
 
 **遥感数据处理的 Python 教程合集：影像到分类的 15 个主题**
 

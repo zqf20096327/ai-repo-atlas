@@ -1,6 +1,6 @@
 # deoliveirajoshua/torchtangents
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/deoliveirajoshua/torchtangents) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/deoliveirajoshua/torchtangents) · 个人维护
 
 **PyTorch 版无限宽神经网络库：闭式计算 NNGP 与 NTK**
 

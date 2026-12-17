@@ -1,6 +1,6 @@
 # CrestApps/CrestApps.AgentSkills
 
-⭐ 16 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CrestApps/CrestApps.AgentSkills) · [官网](https://crestapps.com/) · 个人维护
+⭐ 16 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CrestApps/CrestApps.AgentSkills) · [官网](https://crestapps.com/) · 个人维护
 
 **.NET 与 Orchard Core 的共享 AI agent 技能与 MCP 工具包**
 

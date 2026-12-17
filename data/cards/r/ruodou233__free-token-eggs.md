@@ -1,6 +1,6 @@
 # ruodou233/free-token-eggs
 
-⭐ 11 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ruodou233/free-token-eggs) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ruodou233/free-token-eggs) · 个人维护 · 中文 README
 
 **帮开发者筛选并领取值得领的免费 AI 模型额度**
 

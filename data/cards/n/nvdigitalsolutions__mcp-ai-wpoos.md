@@ -1,6 +1,6 @@
 # nvdigitalsolutions/mcp-ai-wpoos
 
-⭐ 10 · PHP · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/nvdigitalsolutions/mcp-ai-wpoos) · [官网](https://nvdigitalsolutions.com/nvoos) · 组织维护
+⭐ 10 · PHP · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/nvdigitalsolutions/mcp-ai-wpoos) · [官网](https://nvdigitalsolutions.com/nvoos) · 组织维护
 
 **给 WordPress/Laravel 站点提供 AI 助手与 MCP 服务器框架**
 

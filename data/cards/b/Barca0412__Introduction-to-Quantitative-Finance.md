@@ -1,6 +1,6 @@
 # Barca0412/Introduction-to-Quantitative-Finance
 
-⭐ 1,924 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) · [官网](https://quant.hfthnu.com/) · 组织维护 · 中文 README
+⭐ 1,925 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) · [官网](https://quant.hfthnu.com/) · 组织维护 · 中文 README
 
 **量化学习资源站：教程讲义、研报库与 AI×金融论文雷达**
 

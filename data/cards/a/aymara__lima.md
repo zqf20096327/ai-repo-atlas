@@ -1,6 +1,6 @@
 # aymara/lima
 
-⭐ 120 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/aymara/lima) · [官网](http://aymara.github.io/lima/) · 组织维护
+⭐ 120 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/aymara/lima) · [官网](http://aymara.github.io/lima/) · 组织维护
 
 **多语言 NLP 分析工具包：分词、词性标注、依存句法与实体抽取**
 

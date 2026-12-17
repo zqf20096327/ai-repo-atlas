@@ -1,6 +1,6 @@
 # nicglazkov/Chalkboard
 
-⭐ 26 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nicglazkov/Chalkboard) · [官网](https://chalkboard.studio/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nicglazkov/Chalkboard) · [官网](https://chalkboard.studio/) · 个人维护
 
 **自托管流水线：把一个主题生成为带旁白的 LaTeX 级数学讲解视频**
 

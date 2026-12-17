@@ -1,6 +1,6 @@
 # danielroe/carpenter
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/danielroe/carpenter) · [官网](https://github.com/nuxt/nuxt) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/danielroe/carpenter) · [官网](https://github.com/nuxt/nuxt) · 个人维护
 
 **面向 Nuxt 仓库的 LLM 驱动 issue 分类机器人**
 

@@ -1,6 +1,6 @@
 # editor-code-assistant/eca-vscode
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/editor-code-assistant/eca-vscode) · [官网](https://marketplace.visualstudio.com/items?itemName=editor-code-assistant.eca) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/editor-code-assistant/eca-vscode) · [官网](https://marketplace.visualstudio.com/items?itemName=editor-code-assistant.eca) · 组织维护
 
 **VS Code 的 AI 结对编程客户端，连接外部 eca 服务器**
 

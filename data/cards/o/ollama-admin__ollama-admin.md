@@ -1,6 +1,6 @@
 # ollama-admin/ollama-admin
 
-⭐ 33 · TypeScript · 推送 2026-08-06 · [GitHub](https://github.com/ollama-admin/ollama-admin) · 组织维护
+⭐ 34 · TypeScript · 推送 2026-08-06 · [GitHub](https://github.com/ollama-admin/ollama-admin) · 组织维护
 
 **Ollama 服务器的 GPU 监控、代理网关与多服务器管理面板**
 

@@ -1,6 +1,6 @@
 # neo4j/neo4j-graphrag-python
 
-⭐ 1,353 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/neo4j/neo4j-graphrag-python) · [官网](https://neo4j.com/docs/neo4j-graphrag-python/current/) · 组织维护
+⭐ 1,354 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/neo4j/neo4j-graphrag-python) · [官网](https://neo4j.com/docs/neo4j-graphrag-python/current/) · 组织维护
 
 **Neo4j 官方 Python 库：构建 GraphRAG 应用与知识图谱**
 

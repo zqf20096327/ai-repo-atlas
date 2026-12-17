@@ -1,6 +1,6 @@
 # miguelcotrinaia/gcp-ai-agent-starter-kit
 
-⭐ 25 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/miguelcotrinaia/gcp-ai-agent-starter-kit) · 个人维护
+⭐ 26 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/miguelcotrinaia/gcp-ai-agent-starter-kit) · 个人维护
 
 **在 GCP 上构建 LangChain RAG 智能体的教学系列仓库（13 集）**
 

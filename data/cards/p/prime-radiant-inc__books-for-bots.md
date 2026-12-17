@@ -1,6 +1,6 @@
 # prime-radiant-inc/books-for-bots
 
-⭐ 151 · Rust · MIT · 推送 2026-08-06 · [GitHub](https://github.com/prime-radiant-inc/books-for-bots) · 组织维护
+⭐ 152 · Rust · MIT · 推送 2026-08-06 · [GitHub](https://github.com/prime-radiant-inc/books-for-bots) · 组织维护
 
 **把 EPUB 转成带章节偏移的 Markdown，供 LLM agent 定位阅读**
 

@@ -1,6 +1,6 @@
 # AKDworks/Synapane
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AKDworks/Synapane) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AKDworks/Synapane) · 个人维护
 
 **本地 llama.cpp 模型的 Windows 桌面聊天界面**
 

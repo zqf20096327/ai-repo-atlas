@@ -1,6 +1,6 @@
 # Bike4Mind/bike4mind
 
-⭐ 97 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Bike4Mind/bike4mind) · [官网](https://bike4mind.com/) · 组织维护
+⭐ 96 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Bike4Mind/bike4mind) · [官网](https://bike4mind.com/) · 组织维护
 
 **多模型 AI 工作台：笔记本、代理、RAG、语音与图像一体的知识平台**
 

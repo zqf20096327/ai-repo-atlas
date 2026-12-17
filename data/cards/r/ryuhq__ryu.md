@@ -1,6 +1,6 @@
 # ryuhq/ryu
 
-⭐ 47 · HTML · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/ryuhq/ryu) · [官网](https://ryuhq.com) · 组织维护
+⭐ 47 · HTML · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/ryuhq/ryu) · [官网](https://ryuhq.com) · 组织维护
 
 **给开发者的 agent 部署运行平台：托管、监控与权限控制**
 

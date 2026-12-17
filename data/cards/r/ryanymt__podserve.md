@@ -1,6 +1,6 @@
 # ryanymt/podserve
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ryanymt/podserve) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ryanymt/podserve) · 个人维护
 
 **一条命令在 GKE 上用 vLLM 部署 Hugging Face 模型的工具**
 

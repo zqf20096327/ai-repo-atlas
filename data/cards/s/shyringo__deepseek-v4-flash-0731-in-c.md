@@ -1,6 +1,6 @@
 # shyringo/deepseek-v4-flash-0731-in-c
 
-⭐ 29 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/deepseek-v4-flash-0731-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
+⭐ 30 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/deepseek-v4-flash-0731-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
 
 **纯 C99 实现：在笔记本单 CPU 上本地运行 DeepSeek-V4-Flash-0731**
 

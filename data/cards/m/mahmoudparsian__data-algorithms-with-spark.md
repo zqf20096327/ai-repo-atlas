@@ -1,6 +1,6 @@
 # mahmoudparsian/data-algorithms-with-spark
 
-⭐ 228 · Python · 推送 2026-12-05 · [GitHub](https://github.com/mahmoudparsian/data-algorithms-with-spark) · 个人维护
+⭐ 227 · Python · 推送 2026-12-05 · [GitHub](https://github.com/mahmoudparsian/data-algorithms-with-spark) · 个人维护
 
 **Spark 大数据算法图书配套源码仓库，供读者学习运行**
 

@@ -1,6 +1,6 @@
 # zendev-sh/zenflow
 
-⭐ 59 · Go · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/zendev-sh/zenflow) · [官网](https://zenflow.sh) · 个人维护
+⭐ 60 · Go · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/zendev-sh/zenflow) · [官网](https://zenflow.sh) · 个人维护
 
 **用 YAML 声明式编排多智能体工作流的 Go 引擎**
 

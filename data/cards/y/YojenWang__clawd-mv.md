@@ -1,6 +1,6 @@
 # YojenWang/clawd-mv
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/YojenWang/clawd-mv) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/YojenWang/clawd-mv) · 个人维护 · 中文 README
 
 **让 AI 按固定流程为一首歌生成手绘动画 MV 的技能包**
 

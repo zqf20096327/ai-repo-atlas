@@ -1,6 +1,6 @@
 # realchendahuang/cherina-pod
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/realchendahuang/cherina-pod) · [官网](https://github.com/realchendahuang/cherina-pod#readme) · 个人维护 · 中文 README
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/realchendahuang/cherina-pod) · [官网](https://github.com/realchendahuang/cherina-pod#readme) · 个人维护 · 中文 README
 
 **把播客自动做成英语精听课：逐词高亮网页、双语讲义、难点笔记**
 

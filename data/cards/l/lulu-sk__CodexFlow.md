@@ -1,6 +1,6 @@
 # lulu-sk/CodexFlow
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
 
 **统一桌面工作台：按项目管理多个 AI 编程 Agent CLI 会话**
 

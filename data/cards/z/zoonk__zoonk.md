@@ -1,6 +1,6 @@
 # zoonk/zoonk
 
-⭐ 161 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zoonk/zoonk) · [官网](https://zoonk.com) · 组织维护
+⭐ 161 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zoonk/zoonk) · [官网](https://zoonk.com) · 组织维护
 
 **把学习目标转化为每日学习计划与课程的 AI 应用**
 

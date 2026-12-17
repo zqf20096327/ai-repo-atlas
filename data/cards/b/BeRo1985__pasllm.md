@@ -1,6 +1,6 @@
 # BeRo1985/pasllm
 
-⭐ 113 · Pascal · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/BeRo1985/pasllm) · 个人维护
+⭐ 113 · Pascal · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/BeRo1985/pasllm) · 个人维护
 
 **Object Pascal 本地 LLM/图像/音乐生成推理引擎**
 

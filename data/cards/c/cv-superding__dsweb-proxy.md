@@ -1,6 +1,6 @@
 # cv-superding/dsweb-proxy
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/cv-superding/dsweb-proxy) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/cv-superding/dsweb-proxy) · 个人维护 · 中文 README
 
 **把 DeepSeek/千问/豆包网页登录态转为 OpenAI 兼容本地反代**
 

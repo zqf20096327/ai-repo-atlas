@@ -1,6 +1,6 @@
 # trail-openers/qlaude
 
-⭐ 3 · Shell · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/trail-openers/qlaude) · 组织维护
+⭐ 3 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/trail-openers/qlaude) · 组织维护
 
 **一键配置启动器：用自己的模型服务器运行 Claude Code**
 

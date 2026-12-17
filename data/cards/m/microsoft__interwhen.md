@@ -1,6 +1,6 @@
 # microsoft/interwhen
 
-⭐ 55 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/microsoft/interwhen) · 组织维护
+⭐ 56 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/microsoft/interwhen) · 组织维护
 
 **语言模型测试时验证框架：生成过程中核验推理轨迹合规性**
 

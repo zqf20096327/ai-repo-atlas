@@ -1,6 +1,6 @@
 # mozilla-ai/mcpd
 
-⭐ 200 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mozilla-ai/mcpd) · [官网](https://docs.mozilla.ai/mcpd) · 组织维护
+⭐ 200 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mozilla-ai/mcpd) · [官网](https://docs.mozilla.ai/mcpd) · 组织维护
 
 **AI Agent 开发者的 MCP 服务器声明式运行守护进程**
 

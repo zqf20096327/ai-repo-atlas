@@ -1,6 +1,6 @@
 # rpglab/ECE6378-ML4PS
 
-⭐ 15 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-13 · [GitHub](https://github.com/rpglab/ECE6378-ML4PS) · [官网](https://rpglab.github.io/resources/ECE6378-ML4PS/) · 组织维护
+⭐ 17 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-13 · [GitHub](https://github.com/rpglab/ECE6378-ML4PS) · [官网](https://rpglab.github.io/resources/ECE6378-ML4PS/) · 组织维护
 
 **面向研究生的电力系统机器学习课程开源材料包**
 

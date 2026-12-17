@@ -1,6 +1,6 @@
 # evilbruce666/1c-odata-mcp
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
 
 **让 Claude/ChatGPT/Cursor 经 OData 查询 1C 企业数据的 MCP 服务器**
 

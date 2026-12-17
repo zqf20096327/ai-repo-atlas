@@ -1,6 +1,6 @@
 # PolinniZhong/dsh-knit
 
-⭐ 44 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PolinniZhong/dsh-knit) · [官网](https://www.npmjs.com/package/dsh-knit) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PolinniZhong/dsh-knit) · [官网](https://www.npmjs.com/package/dsh-knit) · 个人维护 · 中文 README
 
 **给 AI 编码 Agent 用的本地任务上下文检索与追踪插件**
 

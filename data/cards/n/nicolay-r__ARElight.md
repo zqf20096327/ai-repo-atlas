@@ -1,6 +1,6 @@
 # nicolay-r/ARElight
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nicolay-r/ARElight) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-56069-9_23) · 个人维护
+⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nicolay-r/ARElight) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-56069-9_23) · 个人维护
 
 **大规模文档中实体间情感态度的细粒度分析工具**
 

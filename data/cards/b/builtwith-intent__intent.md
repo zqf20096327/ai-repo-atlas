@@ -1,6 +1,6 @@
 # builtwith-intent/intent
 
-⭐ 27 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/builtwith-intent/intent) · [官网](https://builtwithintent.dev) · 组织维护
+⭐ 27 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/builtwith-intent/intent) · [官网](https://builtwithintent.dev) · 组织维护
 
 **把代码背后的意图记录入库，供团队与编码 Agent 共读的 CLI**
 

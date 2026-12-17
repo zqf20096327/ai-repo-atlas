@@ -1,6 +1,6 @@
 # GeKaixing/GK
 
-⭐ 28 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/GeKaixing/GK) · [官网](https://gekaixing.vercel.app) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/GeKaixing/GK) · [官网](https://gekaixing.vercel.app) · 个人维护 · 中文 README
 
 **用 TypeScript 全栈实现的 Twitter/X 式社交平台，含 AI 集成点**
 

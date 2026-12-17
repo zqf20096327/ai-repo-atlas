@@ -1,6 +1,6 @@
 # BichengWang/multi-agents
 
-⭐ 193 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BichengWang/multi-agents) · [官网](https://bichengwang.github.io/multi-agents/) · 个人维护
+⭐ 192 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/BichengWang/multi-agents) · [官网](https://bichengwang.github.io/multi-agents/) · 个人维护
 
 **在隔离 worktree 中运行编码 agent 团队并与单 agent 对比成本效果**
 

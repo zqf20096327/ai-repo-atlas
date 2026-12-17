@@ -1,6 +1,6 @@
 # racstan/KDE-AI-Chat
 
-⭐ 10 · QML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/racstan/KDE-AI-Chat) · [官网](https://kdeaichat.racstan.dev) · 个人维护
+⭐ 11 · QML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/racstan/KDE-AI-Chat) · [官网](https://kdeaichat.racstan.dev) · 个人维护
 
 **KDE Plasma 6 桌面 AI 聊天小组件，接入云端与本地模型**
 

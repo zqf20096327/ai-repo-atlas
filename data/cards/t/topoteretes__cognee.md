@@ -1,6 +1,6 @@
 # topoteretes/cognee
 
-⭐ 34,031 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/topoteretes/cognee) · [官网](https://www.cognee.ai) · 组织维护
+⭐ 34,056 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/topoteretes/cognee) · [官网](https://www.cognee.ai) · 组织维护
 
 **给 AI agent 提供持久长期记忆的开源 SDK**
 

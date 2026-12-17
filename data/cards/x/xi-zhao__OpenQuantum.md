@@ -1,6 +1,6 @@
 # xi-zhao/OpenQuantum
 
-⭐ 74 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xi-zhao/OpenQuantum) · [官网](https://xi-zhao.github.io/OpenQuantum/) · 个人维护 · 中文 README
+⭐ 74 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xi-zhao/OpenQuantum) · [官网](https://xi-zhao.github.io/OpenQuantum/) · 个人维护 · 中文 README
 
 **量子科研 Agent 工作台：让 AI 调用 122 个量子软件环境并核验结果**
 

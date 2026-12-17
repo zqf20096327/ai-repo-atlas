@@ -1,6 +1,6 @@
 # XploraHub/awesome-mineral-exploration
 
-⭐ 54 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/XploraHub/awesome-mineral-exploration) · [官网](https://xplorahub.com) · 组织维护
+⭐ 54 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/XploraHub/awesome-mineral-exploration) · [官网](https://xplorahub.com) · 组织维护
 
 **矿产勘探开源软件策展清单：地球物理到成矿预测**
 

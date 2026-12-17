@@ -1,6 +1,6 @@
 # yang-yizhe/dsh-remote-cockpit
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yang-yizhe/dsh-remote-cockpit) · [官网](https://yang-yizhe.github.io/dsh-remote-cockpit/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yang-yizhe/dsh-remote-cockpit) · [官网](https://yang-yizhe.github.io/dsh-remote-cockpit/) · 个人维护 · 中文 README
 
 **DSH 插件：SSH 远程服务器监控、任务与隧道管理**
 

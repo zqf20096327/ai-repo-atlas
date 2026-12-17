@@ -1,6 +1,6 @@
 # open-metadata/ai-sdk
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/open-metadata/ai-sdk) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/open-metadata/ai-sdk) · 组织维护
 
 **给数据团队的 SDK：把 OpenMetadata/Collate 元数据接入 AI agent**
 

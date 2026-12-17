@@ -1,10 +1,10 @@
 # ArvinLovegood/go-stock
 
-⭐ 8,428 · Go · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ArvinLovegood/go-stock) · [官网](https://go-stock.sparkmemory.top) · 个人维护 · 中文 README
+⭐ 8,437 · Go · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ArvinLovegood/go-stock) · [官网](https://go-stock.sparkmemory.top) · 个人维护 · 中文 README
 
-**AI 赋能的股票分析与选股桌面工具，覆盖A股/港股/美股**
+**个人投资者的 AI 股票分析与选股桌面工具**
 
-基于 Wails 与 NaiveUI 构建的桌面端股票分析工具，提供行情获取、K线分析（15 路买卖点指标组合、Volume Profile、多种反转信号）、资金流向、龙虎榜、异动监控与 ETF/基金查询。AI 部分：内置 React/PlanExecute/DeepAgents 三种智能体模式、150+ 数据工具、技能系统与知识库长期记忆，支持截图问股等视觉理解对话，并提供提示词模板回测与推荐收益统计。数据保留本地，本地 127.0.0.1:32168 暴露 REST 与 MCP 接口供外部客户端接入。开发环境主要基于 Windows10+，其他平台未测试或功能受限。
+基于 Wails、Vue 3 与大语言模型构建的桌面端股票分析应用，覆盖 A股、港股、美股、ETF 与基金行情，提供 K 线技术指标、资金流、龙虎榜等数据，并用 AI 智能体（React/PlanExecute/DeepAgents 三种模式、170+ 数据工具）做资讯解读、财务分析和智能选股。支持预警监控、每日复盘、提示词回测、OKX 合约自动交易及飞书/钉钉通知。数据保留在本地，通过 REST 与 MCP 接口（回环监听、token 鉴权、三级工具授权）对外开放。提供 Windows/Linux/macOS 发布产物，声明仅用于学习研究、不构成投资建议。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 内置三种 Agent 模式（React/PlanExecute/DeepAgents）与 150+ AI 数据工具
-- 本地 REST + MCP 接口（127.0.0.1:32168），170+ 工具按三级授权分级开放
-- K线 15 路买卖点指标组合体系与全市场信号扫描、定时预警推送（飞书/钉钉）
-- 支持截图问股/K线图分析的 AI 视觉理解对话
+- AI 智能体三种模式（React、PlanExecute、DeepAgents），150+ 数据工具与 MCP、视觉理解、多轮记忆
+- 支持 A股、港股、美股、ETF、基金与合约行情，含分时、盘口、资金流等数据
+- 知识库与长期记忆（chromem-go 向量库），提示词模板回测与推荐收益回测
+- 本地 REST + MCP Streamable HTTP 接口，170+ 工具按三级授权管理
 
 ## 适用场景
 
-- 获取 A股/港股/美股行情并用 AI 生成个股与市场分析
-- 通过 AI 智能体进行自然语言选股与策略回测
-- 设置涨跌预警并推送飞书/钉钉
-- 把 go-stock 作为 MCP 连接器接入外部 AI 客户端
+- 用 AI 分析个股资讯、资金与财务数据辅助选股
+- 设置涨跌预警并推送到飞书/钉钉或桌面通知
+- 每日自动生成复盘报告与盘前策略
+- 接入 MCP 客户端调用本地行情与选股工具
 
 ## 场景标签
 
-`金融量化` `Agent 记忆` · 领域:Agent 开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L21: - 本项目基于Wails和NaiveUI开发，结合AI大模型构建的股票分析工具。
-> L23: - 内置 AI 智能体（React/PlanExecute/DeepAgents 三种模式）、150+ AI 数据工具（含 5 个常驻选股工具）、技能系统、MCP 扩展与浮动 AI 助手，支持视觉理解图片对话（截图问股/K线图分析
+> L3: **面向个人投资研究的桌面智能分析工作台**
+> L33: |AI 智能体|React、PlanExecute、DeepAgents 三种模式；150+ 数据工具、技能、MCP、视觉理解与多轮记忆|
+> L85: 启动后在本机 `127.0.0.1:32168` 提供接口，同时支持 REST 与 MCP Streamable HTTP，可把 go-stock 作为连接器接入 WorkBuddy 等 MCP 客户端。仅回环访问、token 鉴
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `267b06a4d585` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ab984e26784d` · [字段定义](../../DATASET.md)*

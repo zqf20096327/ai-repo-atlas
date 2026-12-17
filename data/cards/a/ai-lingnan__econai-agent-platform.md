@@ -1,6 +1,6 @@
 # ai-lingnan/econai-agent-platform
 
-⭐ 43 · Python · AGPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/ai-lingnan/econai-agent-platform) · [官网](https://ai-lingnan.github.io/econai-agent-platform/) · 组织维护 · 中文 README
+⭐ 44 · Python · AGPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/ai-lingnan/econai-agent-platform) · [官网](https://ai-lingnan.github.io/econai-agent-platform/) · 组织维护 · 中文 README
 
 **多租户课程作业平台：AI 双 Agent 并行评审自动批改作业**
 

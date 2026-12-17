@@ -1,6 +1,6 @@
 # ethen8181/machine-learning
 
-⭐ 3,498 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ethen8181/machine-learning) · 个人维护
+⭐ 3,499 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ethen8181/machine-learning) · 个人维护
 
 **面向数据科学学习者的机器学习 Jupyter 教程集**
 

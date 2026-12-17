@@ -1,6 +1,6 @@
 # virtuehearts/HiveMind
 
-⭐ 149 · TypeScript · 推送 2026-03-13 · [GitHub](https://github.com/virtuehearts/HiveMind) · [官网](https://darknet.ca) · 个人维护
+⭐ 150 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/virtuehearts/HiveMind) · [官网](https://labs.darknet.ca/) · 个人维护
 
 **本地优先的 Agentic RAG 架构：可热插拔的记忆胶囊 EMU**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

@@ -1,6 +1,6 @@
 # OthmanAdi/openui-forge
 
-⭐ 29 · PowerShell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/OthmanAdi/openui-forge) · [官网](https://spruce-prism-8yya.here.now/) · 个人维护
+⭐ 30 · PowerShell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/OthmanAdi/openui-forge) · [官网](https://spruce-prism-8yya.here.now/) · 个人维护
 
 **跨 IDE 的 OpenUI 集成技能：向既有项目添加生成式 UI 栈**
 

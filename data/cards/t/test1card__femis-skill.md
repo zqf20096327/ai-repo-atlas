@@ -1,6 +1,6 @@
 # test1card/femis-skill
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
 **给 AI agent 用的 FEM/CAE 治理技能：网格无关性与 V&V 纪律**
 

@@ -1,6 +1,6 @@
 # asiifdev/business-leads-ai-automation
 
-⭐ 279 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/asiifdev/business-leads-ai-automation) · [官网](https://alatpintar.id) · 组织维护
+⭐ 282 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/asiifdev/business-leads-ai-automation) · [官网](https://alatpintar.id) · 组织维护
 
 **面向本地商户的 AI 销售营销自动化：找线索、写跟进、人工审批后发送**
 

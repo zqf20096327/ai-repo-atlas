@@ -1,6 +1,6 @@
 # NVIDIA/physicsnemo-curator
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/NVIDIA/physicsnemo-curator) · [官网](https://nvidia.github.io/physicsnemo-curator/) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/NVIDIA/physicsnemo-curator) · [官网](https://nvidia.github.io/physicsnemo-curator/) · 组织维护
 
 **构建科学工程领域 AI 就绪数据集的加速 ETL 工具包**
 

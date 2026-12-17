@@ -1,6 +1,6 @@
 # genlab-1c/prism
 
-⭐ 65 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
+⭐ 65 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
 
 **1C:Enterprise (BSL) 代码生成的开源可执行 LLM 评测基准**
 

@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-hermes-agent
 
-⭐ 13 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/Anil-matcha/awesome-hermes-agent) · 个人维护
+⭐ 14 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/Anil-matcha/awesome-hermes-agent) · 个人维护
 
 **Hermes Agent 的技能、插件与集成资源策展清单**
 

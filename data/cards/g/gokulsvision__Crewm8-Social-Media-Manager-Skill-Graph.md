@@ -1,6 +1,6 @@
 # gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph
 
-⭐ 31 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph) · [官网](https://crewm8.ai) · 组织维护
+⭐ 33 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph) · [官网](https://crewm8.ai) · 组织维护
 
 **37 个社交媒体运营 agent 技能包，覆盖 4 平台 12 类职能**
 

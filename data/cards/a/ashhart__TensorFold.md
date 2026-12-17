@@ -1,6 +1,6 @@
 # ashhart/TensorFold
 
-⭐ 2,764 · Zig · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,777 · Zig · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
 **本地 LLM 推理服务器：Apple Silicon/NVIDIA/AMD GPU 上提供 OpenAI 风格 API**
 

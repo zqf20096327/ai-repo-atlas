@@ -1,6 +1,6 @@
 # JunyangLian/SourceLoom
 
-⭐ 122 · Python · 推送 2026-12-15 · [GitHub](https://github.com/JunyangLian/SourceLoom) · [官网](https://yangzz.online/SourceLoom/)
+⭐ 122 · Python · 推送 2026-12-17 · [GitHub](https://github.com/JunyangLian/SourceLoom) · [官网](https://yangzz.online/SourceLoom/)
 
 **Windows 本地优先个人知识工作台：收集解析文档，答案可溯源核对**
 

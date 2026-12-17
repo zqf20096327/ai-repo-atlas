@@ -1,6 +1,6 @@
 # abundantbeing/hermes-browser-extension
 
-⭐ 1,938 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/abundantbeing/hermes-browser-extension) · 个人维护
+⭐ 1,942 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/abundantbeing/hermes-browser-extension) · 个人维护
 
 **为 Hermes Agent 提供浏览器侧边栏面板，接入网页上下文**
 

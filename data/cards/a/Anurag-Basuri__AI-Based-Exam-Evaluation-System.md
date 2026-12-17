@@ -1,6 +1,6 @@
 # Anurag-Basuri/AI-Based-Exam-Evaluation-System
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Anurag-Basuri/AI-Based-Exam-Evaluation-System) · [官网](https://ai-based-exam-evaluation-system.vercel.app) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Anurag-Basuri/AI-Based-Exam-Evaluation-System) · [官网](https://ai-based-exam-evaluation-system.vercel.app) · 个人维护
 
 **面向师生的 AI 考试平台：从课件生成试卷并自动批改主观题**
 

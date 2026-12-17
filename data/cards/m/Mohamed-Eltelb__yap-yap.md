@@ -1,6 +1,6 @@
 # Mohamed-Eltelb/yap-yap
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Mohamed-Eltelb/yap-yap) · [官网](https://yapyapapp.site) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Mohamed-Eltelb/yap-yap) · [官网](https://yapyapapp.site) · 个人维护
 
 **桌面语音听写工具：按键说话，文字与翻译输入到光标处**
 

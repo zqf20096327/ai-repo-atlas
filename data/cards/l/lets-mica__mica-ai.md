@@ -1,6 +1,6 @@
 # lets-mica/mica-ai
 
-⭐ 35 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/lets-mica/mica-ai) · [官网](https://www.dreamlu.net) · 组织维护 · 中文 README
+⭐ 35 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lets-mica/mica-ai) · [官网](https://www.dreamlu.net) · 组织维护 · 中文 README
 
 **给 Java 工程师的纯 ONNX Runtime AI 推理库，免 Python 集成识别能力**
 

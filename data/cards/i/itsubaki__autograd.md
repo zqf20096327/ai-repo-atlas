@@ -1,6 +1,6 @@
 # itsubaki/autograd
 
-⭐ 28 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/itsubaki/autograd) · [官网](https://pkg.go.dev/github.com/itsubaki/autograd) · 个人维护 · 中文 README
+⭐ 28 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/itsubaki/autograd) · [官网](https://pkg.go.dev/github.com/itsubaki/autograd) · 个人维护 · 中文 README
 
 **Go 语言实现的自动微分库，支持反向传播与梯度下降**
 

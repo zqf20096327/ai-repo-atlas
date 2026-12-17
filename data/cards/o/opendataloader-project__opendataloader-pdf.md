@@ -1,10 +1,10 @@
 # opendataloader-project/opendataloader-pdf
 
-⭐ 30,465 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/opendataloader-project/opendataloader-pdf) · [官网](https://opendataloader.org) · 组织维护
+⭐ 30,474 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/opendataloader-project/opendataloader-pdf) · [官网](https://opendataloader.org/dataloader) · 组织维护
 
-**面向 AI 数据准备的 PDF 解析器：输出 Markdown/JSON/HTML**
+**面向 AI 数据准备的 PDF 解析库：输出 Markdown/JSON/HTML**
 
-开源 PDF 解析工具，从 PDF 提取带正确阅读顺序的 Markdown、带边界框的 JSON 及 HTML。默认本地确定性模式基于 Java 运行；hybrid 模式将复杂页面（复杂表格、扫描件、公式、图表）路由到 AI 后端处理，含 80+ 语言 OCR、LaTeX 公式提取与图表描述生成。提供 Python/Node.js/Java 三种 SDK 与 LangChain 集成，README 给出面向 RAG 的 3 行代码用法。限制：不处理 Word/Excel/PPT；每次 convert() 会启动 JVM 进程，重复调用较慢。
+提供 Python/Node.js/Java SDK 的 PDF 解析工具，从 PDF 提取带 bounding box 的 Markdown、JSON 与 HTML。默认本地确定性模式处理常规版面（XY-Cut++ 阅读顺序、表格、标题层级）；hybrid 模式将复杂页面路由到本地 AI 后端，支持 OCR（EasyOCR 等多引擎）、LaTeX 公式提取与图表 AI 描述。运行需 Java 11+，README 自述基准得分并附多引擎对比。不支持 Word/Excel/PPT，无需 GPU。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 提取 Markdown、带边界框的 JSON 与 HTML 三种输出
-- hybrid 模式：简单页面本地处理，复杂页面路由到 AI 后端
-- 内置 80+ 语言 OCR（EasyOCR 默认，可切换 RapidOCR/Tesseract/ocrmac 等）
-- 提供 Python、Node.js、Java SDK 及 LangChain 集成
+- 输出带 bounding box 的 JSON 与结构化 Markdown/HTML，供 RAG 分块与来源引用
+- 默认本地确定性模式，hybrid 模式将复杂页面路由到 AI 后端
+- 内置 OCR 支持 80+ 语言，可切换 EasyOCR/RapidOCR/Tesseract 等引擎
+- 提供 Python、Node.js、Java 三种 SDK 及 LangChain 集成
 
 ## 适用场景
 
-- 为 RAG 管道把 PDF 转成可分块的结构化 Markdown
-- 需要引用出处时用带边界框的 JSON 做来源定位
-- 批量处理扫描件 PDF 并提取多语言文本
-- 从科学论文 PDF 中提取 LaTeX 公式与图表描述
+- 把论文和报告 PDF 转成 Markdown 供 RAG 分块
+- 从扫描件 PDF 中 OCR 提取多语言文本
+- 提取带坐标的表格/图片元素用于来源引用
+- 提取科学 PDF 中的 LaTeX 公式
 
 ## 场景标签
 
@@ -45,8 +45,8 @@
 ## 证据(README 行号)
 
 > L13: 🔍 **PDF parser for AI data extraction** — Extract Markdown, JSON (with bounding boxes), and HTML from any PDF. #1 i
-> L22: **Requires**: Java 11+ and Python 3.11+ (Node.js | Java also available)
 > L45: |**PDF structure lost during parsing** — wrong reading order, broken tables, no element coordinates|Deterministic l
+> L151: Hybrid mode combines fast local Java processing with AI backends. Simple pages stay local (0.02s); complex pages r
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9e13ff91615c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a91ac750422c` · [字段定义](../../DATASET.md)*

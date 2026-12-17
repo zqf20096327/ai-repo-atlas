@@ -1,6 +1,6 @@
 # kLOsk/adloop
 
-⭐ 314 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 个人维护
+⭐ 316 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 个人维护
 
 **面向 Claude/ChatGPT/Cursor 的 Google Ads MCP 服务器，改动先预览**
 

@@ -1,6 +1,6 @@
 # bezorro/ACMN-Pytorch
 
-⭐ 30 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/bezorro/ACMN-Pytorch) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/bezorro/ACMN-Pytorch) · 个人维护
 
 **CVPR 2018 视觉问答论文 ACMN 的 PyTorch 官方实现**
 

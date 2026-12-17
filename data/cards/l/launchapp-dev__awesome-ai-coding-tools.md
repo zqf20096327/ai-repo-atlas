@@ -1,6 +1,6 @@
 # launchapp-dev/awesome-ai-coding-tools
 
-⭐ 13 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/launchapp-dev/awesome-ai-coding-tools) · [官网](https://launchapp.dev) · 组织维护
+⭐ 13 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/launchapp-dev/awesome-ai-coding-tools) · [官网](https://launchapp.dev) · 组织维护
 
 **AI 编程工具策展清单：编辑器、Agent、代码审查、测试等**
 

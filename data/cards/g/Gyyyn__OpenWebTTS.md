@@ -1,6 +1,6 @@
 # Gyyyn/OpenWebTTS
 
-⭐ 82 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Gyyyn/OpenWebTTS) · 个人维护
+⭐ 81 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Gyyyn/OpenWebTTS) · 个人维护
 
 **自托管的本地 TTS 文档朗读 Web UI，替代 Speechify**
 

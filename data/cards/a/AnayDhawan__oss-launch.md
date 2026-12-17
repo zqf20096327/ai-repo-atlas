@@ -1,6 +1,6 @@
 # AnayDhawan/oss-launch
 
-⭐ 15 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AnayDhawan/oss-launch) · 个人维护
+⭐ 15 · Shell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AnayDhawan/oss-launch) · 个人维护
 
 **让 agent 把裸仓库补齐开源文件的技能（脚手架）**
 

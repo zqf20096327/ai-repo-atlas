@@ -1,6 +1,6 @@
 # ArcfluxResearch/dudes
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/ArcfluxResearch/dudes) · 组织维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ArcfluxResearch/dudes) · 组织维护
 
 **面向开发者的多编码 agent 编排守护进程，目标需通过自检才算完成**
 

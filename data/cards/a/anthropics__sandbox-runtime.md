@@ -1,10 +1,10 @@
 # anthropics/sandbox-runtime
 
-⭐ 7,548 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anthropics/sandbox-runtime) · 组织维护
+⭐ 7,562 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/sandbox-runtime) · 组织维护
 
-**为 AI agent 进程提供 OS 级文件系统与网络沙箱的工具**
+**给 AI agent/MCP 进程加文件与网络沙箱的 CLI 与库**
 
-Anthropic 开源的轻量沙箱工具 srt，无需容器即可在 OS 层对任意进程强制文件系统读写限制与网络域名白名单，用于沙箱化 AI agent、本地 MCP 服务器和 bash 命令。macOS 使用 sandbox-exec 动态生成 Seatbelt 配置，Linux 使用 bubblewrap 加网络命名空间隔离，网络流量经由宿主上的 HTTP/SOCKS5 代理按允许列表中介。提供 CLI、TypeScript 库和独立代理三种形态。README 标注为 Beta 研究预览，API 与配置格式可能变动。
+Anthropic 出品的 OS 级沙箱工具，无需容器即可对任意进程（agent、本地 MCP 服务器、bash 命令）施加文件系统与网络限制。macOS 用 sandbox-exec 动态生成 Seatbelt 配置，Linux 用 bubblewrap 加网络命名空间隔离，Windows 用专用本地账户加 WFP 过滤；所有流量经宿主上的 HTTP/SOCKS5 代理按域名白名单管控。默认最小权限：无网络、仅白名单写路径。支持 CLI、TypeScript 库两种形态，另提供 `srt proxy` 独立代理模式与运行中热更新配置的 `--control-fd` 通道。当前为 beta 研究预览，API 与配置格式可能变更。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ Anthropic 开源的轻量沙箱工具 srt，无需容器即可在 OS 层对任�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 OS 原生沙箱原语（sandbox-exec/bubblewrap）实现，无需容器
-- 文件系统 deny-then-allow 读与 allow-only 写、网络默认全拒绝的双隔离模型
-- 支持沙箱化 MCP 服务器并在 macOS 提供违规实时监控
-- CLI、库、独立代理 srt proxy 三种使用形态，支持运行中通过 control-fd 更新配置
+- OS 级沙箱原语（Seatbelt/bubblewrap/WFP），无需容器
+- 默认拒绝网络与写访问的 secure-by-default 配置模型
+- 可沙箱化 MCP 服务器并按路径/域名细粒度授权
+- 支持 CLI、TypeScript 库与独立代理（srt proxy）三种用法
 
 ## 适用场景
 
-- 为 Claude Code 等 AI agent 的文件与网络访问加安全边界
-- 限制本地 MCP 服务器可读写的目录与可访问域名
-- 隔离运行不信任的 bash 命令而不使用容器
+- 为 Claude Code 等 agent 的 bash 命令加网络与文件边界
+- 限制本地 MCP 服务器的可读/可写路径
+- 在不受信任进程运行时动态更新网络白名单
 
 ## 场景标签
 
-`网络安全` `Agent 框架` · 领域:Agent 开发
+ · 领域:安全/agent 基础设施
 
 ## 证据(README 行号)
 
-> L3: A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS lev
+> L5: `srt` uses native OS sandboxing primitives (`sandbox-exec` on macOS, `bubblewrap` on Linux) and proxy-based network 
 > L9: > The Sandbox Runtime is a research preview developed for Claude Code to enable safer AI agents. It's being made ava
-> L28: This package provides a standalone sandbox implementation that can be used as both a CLI tool and a library. It's d
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e1da03ef4da3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `75eb318b208d` · [字段定义](../../DATASET.md)*

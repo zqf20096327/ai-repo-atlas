@@ -1,6 +1,6 @@
 # KhazP/Reddit-to-AI
 
-⭐ 10 · JavaScript · MPL-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/KhazP/Reddit-to-AI) · [官网](https://chromewebstore.google.com/detail/reddit-to-ai/bicbjlpilomgienlbifkjbmkenecelcn) · 个人维护
+⭐ 11 · JavaScript · MPL-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/KhazP/Reddit-to-AI) · [官网](https://chromewebstore.google.com/detail/reddit-to-ai/bicbjlpilomgienlbifkjbmkenecelcn) · 个人维护
 
 **浏览器扩展：抓取 Reddit 帖子并送入 AI 聊天界面分析**
 

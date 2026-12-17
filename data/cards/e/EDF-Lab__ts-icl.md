@@ -1,6 +1,6 @@
 # EDF-Lab/ts-icl
 
-⭐ 149 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/EDF-Lab/ts-icl) · [官网](https://edf-lab.github.io/ts-icl/) · 组织维护
+⭐ 151 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/EDF-Lab/ts-icl) · [官网](https://edf-lab.github.io/ts-icl/) · 组织维护
 
 **时间序列基础模型：零样本预测、填补与分类**
 

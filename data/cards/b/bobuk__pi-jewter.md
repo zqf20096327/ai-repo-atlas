@@ -1,6 +1,6 @@
 # bobuk/pi-jewter
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/bobuk/pi-jewter) · [官网](https://www.npmjs.com/package/pi-jewter) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/bobuk/pi-jewter) · [官网](https://www.npmjs.com/package/pi-jewter) · 个人维护
 
 **Pi 编码代理的模型路由扩展：按任务与角色自动选模型**
 

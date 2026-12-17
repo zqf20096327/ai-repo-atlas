@@ -1,6 +1,6 @@
 # PrabhashNandan78/winfall
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PrabhashNandan78/winfall) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PrabhashNandan78/winfall) · 个人维护
 
 **Windows 语音+屏幕操作 Agent，OpenAI Skydive 的开源替代**
 

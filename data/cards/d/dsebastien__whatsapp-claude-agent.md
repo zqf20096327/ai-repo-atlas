@@ -1,6 +1,6 @@
 # dsebastien/whatsapp-claude-agent
 
-⭐ 43 · TypeScript · MIT · 推送 2026-02-09 · [GitHub](https://github.com/dsebastien/whatsapp-claude-agent) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-02-09 · [GitHub](https://github.com/dsebastien/whatsapp-claude-agent) · 个人维护
 
 **把 WhatsApp 消息接入 Claude Code，远程操作本机文件**
 

@@ -1,6 +1,6 @@
 # nile-green-ai/thermomind-continuity
 
-⭐ 12 · JavaScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/nile-green-ai/thermomind-continuity) · [官网](https://bapxai.com) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/nile-green-ai/thermomind-continuity) · [官网](https://bapxai.com) · 个人维护
 
 **给 LLM 应用的跨会话持久记忆层 SDK**
 

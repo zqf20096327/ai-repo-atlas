@@ -1,6 +1,6 @@
 # MadnessEngineering/Omnispindle
 
-⭐ 10 · Python · 推送 2026-12-10 · [GitHub](https://github.com/MadnessEngineering/Omnispindle) · [官网](https://madnessinteractive.cc/) · 组织维护
+⭐ 11 · Python · 推送 2026-12-10 · [GitHub](https://github.com/MadnessEngineering/Omnispindle) · [官网](https://madnessinteractive.cc/) · 组织维护
 
 **为 AI agent 提供任务管理与知识沉淀的 FastMCP 服务器**
 

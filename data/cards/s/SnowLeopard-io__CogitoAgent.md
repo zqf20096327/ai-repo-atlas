@@ -1,6 +1,6 @@
 # SnowLeopard-io/CogitoAgent
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SnowLeopard-io/CogitoAgent) · [官网](https://snowleopard-io.github.io/CogitoAgent/) · 组织维护 · 中文 README
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SnowLeopard-io/CogitoAgent) · [官网](https://snowleopard-io.github.io/CogitoAgent/) · 组织维护 · 中文 README
 
 **本地优先的自主 AI 智能体，替用户持续思考并操作工作区**
 

@@ -1,6 +1,6 @@
 # autodesk-platform-services/aps-viewer-ai-render
 
-⭐ 20 · JavaScript · MIT · 推送 2026-03-27 · [GitHub](https://github.com/autodesk-platform-services/aps-viewer-ai-render) · [官网](https://aps-viewer-ai-render.autodesk.io) · 组织维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/autodesk-platform-services/aps-viewer-ai-render) · [官网](https://aps-viewer-ai-render.autodesk.io) · 组织维护
 
 **基于 APS Viewer 场景与 Stable Diffusion 生成照片级渲染图的示例应用**
 

@@ -1,6 +1,6 @@
 # marciok/gust
 
-⭐ 394 · Elixir · MIT · 推送 2026-12-01 · [GitHub](https://github.com/marciok/gust) · 个人维护
+⭐ 394 · Elixir · MIT · 推送 2026-12-17 · [GitHub](https://github.com/marciok/gust) · 个人维护
 
 **基于 Erlang VM 的 DAG 工作流编排引擎，支持 agent 接入**
 

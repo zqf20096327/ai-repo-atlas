@@ -1,6 +1,6 @@
 # csinva/imodelsX
 
-⭐ 177 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 组织维护
+⭐ 177 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 组织维护
 
 **面向文本数据的 sklearn 兼容可解释建模库**
 

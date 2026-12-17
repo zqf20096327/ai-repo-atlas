@@ -1,6 +1,6 @@
 # takleb3rry/zitadel-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/takleb3rry/zitadel-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/takleb3rry/zitadel-mcp) · 个人维护
 
 **让 AI 工具用自然语言管理 Zitadel 身份平台的 MCP 服务器**
 

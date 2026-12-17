@@ -1,6 +1,6 @@
 # t0mtaylor/peepshow
 
-⭐ 72 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/t0mtaylor/peepshow) · 个人维护
+⭐ 73 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/t0mtaylor/peepshow) · 个人维护
 
 **把视频/动图抽取为帧+转录，供 LLM CLI '观看'**
 

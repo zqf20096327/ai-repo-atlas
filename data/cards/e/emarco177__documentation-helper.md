@@ -1,6 +1,6 @@
 # emarco177/documentation-helper
 
-⭐ 380 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/emarco177/documentation-helper) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 381 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/emarco177/documentation-helper) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
 **基于 RAG 回答 LangChain 文档问题的 Web 助手**
 

@@ -1,6 +1,6 @@
 # fashn-AI/fashn-vton-1.5
 
-⭐ 431 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/fashn-AI/fashn-vton-1.5) · [官网](https://fashn.ai/research/vton-1-5) · 组织维护
+⭐ 434 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/fashn-AI/fashn-vton-1.5) · [官网](https://fashn.ai/research/vton-1-5) · 组织维护
 
 **给电商/时尚开发者的免遮罩像素级虚拟试穿模型与推理代码**
 

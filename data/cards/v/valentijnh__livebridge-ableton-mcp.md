@@ -1,6 +1,6 @@
 # valentijnh/livebridge-ableton-mcp
 
-⭐ 18 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/valentijnh/livebridge-ableton-mcp) · [官网](https://valentijnh.github.io/livebridge-ableton-mcp/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/valentijnh/livebridge-ableton-mcp) · [官网](https://valentijnh.github.io/livebridge-ableton-mcp/) · 个人维护
 
 **连接 Claude 与 Ableton Live 12 的 MCP 服务器，用对话做音乐**
 

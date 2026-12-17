@@ -1,6 +1,6 @@
 # PhenoMe-Ecosystem/PhenoMe
 
-⭐ 13 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/PhenoMe-Ecosystem/PhenoMe) · [官网](https://phenome-ecosystem.github.io/PhenoMe/) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PhenoMe-Ecosystem/PhenoMe) · [官网](https://phenome-ecosystem.github.io/PhenoMe/) · 组织维护
 
 **面向显微成像表型分析的深度学习嵌入框架**
 

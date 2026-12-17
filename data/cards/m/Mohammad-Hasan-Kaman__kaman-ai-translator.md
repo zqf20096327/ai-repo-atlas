@@ -1,6 +1,6 @@
 # Mohammad-Hasan-Kaman/kaman-ai-translator
 
-⭐ 76 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
+⭐ 77 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
 **面向波斯语等用户的 Windows 整本书 PDF/EPUB AI 翻译器**
 

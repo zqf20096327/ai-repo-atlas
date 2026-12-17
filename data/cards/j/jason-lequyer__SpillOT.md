@@ -1,6 +1,6 @@
 # jason-lequyer/SpillOT
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jason-lequyer/SpillOT) · [官网](https://jason-lequyer.github.io/SpillOT/) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jason-lequyer/SpillOT) · [官网](https://jason-lequyer.github.io/SpillOT/) · 个人维护
 
 **给显微多重成像研究者做通道串扰去除与去噪的工具包**
 

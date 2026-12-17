@@ -1,6 +1,6 @@
 # a-tokyo/aiworkspace
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/a-tokyo/aiworkspace) · 个人维护
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/a-tokyo/aiworkspace) · 个人维护
 
 **跨多仓库工作区统一管理 AI 编程工具技能与配置**
 

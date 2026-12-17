@@ -1,16 +1,16 @@
 # crynta/terax-ai
 
-⭐ 9,521 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/crynta/terax-ai) · [官网](https://terax.app) · 个人维护
+⭐ 9,519 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/crynta/terax-ai) · [官网](https://terax.app) · 组织维护 · 中文 README
 
-**给开发者的终端优先 AI 原生开发环境，集成 Agent 面板**
+**终端优先的轻量 AI 开发环境：终端+编辑器+Agent 面板**
 
-基于 Tauri 2 + Rust 与 Solid 构建的轻量（约 7-8 MB）终端优先 AI 原生开发环境，内置原生 PTY 后端（zsh/bash/pwsh/fish/cmd）、libghostty-vt + WebGPU 渲染（含 WebGL 回退）、CodeMirror 6 代码编辑器、git 图形化版本控制、文件浏览器与本地 dev server 预览面板。AI 部分提供侧边栏 Agent 工作流（计划、子 Agent、TERAX.md 项目记忆、文件读写与需审批的 bash）、内联补全、编辑 diff 逐块接受/拒绝，可接入自有 API key 或本地模型。密钥经 OS keychain 存储，无遥测、无账号。Windows/macOS/Linux 提供安装包，可从源码构建。
+基于 Tauri 2 + Rust 与 Solid 构建的桌面应用，磁盘占用约 7-8 MB，提供原生 PTY 终端（libghostty-vt，WebGPU 渲染并回退 WebGL）、CodeMirror 6 代码编辑器、Git 图形化源码管理、文件浏览器与本地开发服务器预览。AI 部分以侧面板形式提供：BYOK 接入多家云端模型或本地端点，Agent 支持计划、子代理、项目记忆与带审批门控的文件/bash 工具，可在终端中启动并查看 Claude Code。密钥经 OS keychain 存储，无遥测、无账号。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Agent 工作流：计划、子 Agent、项目记忆、需审批的 bash 与文件编辑工具
-- BYOK 多 Provider 加 OpenAI 兼容端点，支持 LM Studio/MLX/Ollama 本地推理
-- 块式 GPU 加速终端，原生 libghostty-vt 与 WebGPU 渲染
-- 可编排 Claude Code：在终端中启动并检查其输出
+- BYOK 接入 9 家云端提供商及任意 OpenAI 兼容端点，本地支持 LM Studio/MLX/Ollama
+- Agentic 工作流：计划模式、子代理、TERAX.md 项目记忆、审批门控的文件与 bash 工具
+- 原生 PTY 终端配 WebGPU 渲染（WebGL 回退）与分屏布局
+- 内置代码编辑器、Git 提交图、文件浏览器与本地 dev server 预览
 
 ## 适用场景
 
-- 在终端优先的工作区里用 AI Agent 读写和修改代码
-- 接入自己的 API key 或本地模型进行编码辅助
-- 用带 git 图的图形面板管理版本控制与分支
+- 在终端为主的工作流中让 AI 代理读写和修改项目文件
+- 用自带 API key 或本地模型在编辑器内做内联补全与 hunk 级差异审查
+- 管理 Git 分支、历史提交图并预览本地开发服务器
+- 在终端里编排 Claude Code 并通过审批工具下发后续任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L30: Terax is a lightweight open-source terminal-first AI-native development environment (ADE) built on Tauri 2 + Rust a
-> L102: - **Agentic workflow:** plans, sub-agents, project memory via `TERAX.md`, file read / write / edit / multi-edit / 
-> L100: - **BYOK providers:** OpenAI, Anthropic, Google (Gemini), Groq, xAI (Grok), Cerebras, OpenRouter, DeepSeek, Mistra
+> L30: Terax is a lightweight, OSS terminal-first AI-native development environment (ADE) built on Tauri 2 + Rust and Soli
+> L95: - **Agentic workflow:** plans, sub-agents, project memory via `TERAX.md`, file read / write / edit / multi-edit / g
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `f4696bac3689` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7d5a56fb954c` · [字段定义](../../DATASET.md)*

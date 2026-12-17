@@ -1,6 +1,6 @@
 # lusor-ai/lusor
 
-⭐ 389 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
+⭐ 256 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
 
 **让 AI agent 在真实手机应用上执行任务的 API 与 SDK**
 
@@ -11,7 +11,7 @@ Lusor 提供让 AI agent 操作真实 iPhone/Android 应用（自有手机或云
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

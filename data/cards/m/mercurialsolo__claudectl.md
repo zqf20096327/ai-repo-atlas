@@ -1,6 +1,6 @@
 # mercurialsolo/claudectl
 
-⭐ 206 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mercurialsolo/claudectl) · [官网](https://mercurialsolo.github.io/claudectl/) · 个人维护
+⭐ 207 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mercurialsolo/claudectl) · [官网](https://mercurialsolo.github.io/claudectl/) · 个人维护
 
 **为 Claude Code 提供多机会话编排与本地 LLM 决策的 CLI 工具**
 

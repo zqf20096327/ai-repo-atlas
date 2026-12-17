@@ -1,6 +1,6 @@
 # soxoj/claude-osint-deploy
 
-⭐ 30 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/soxoj/claude-osint-deploy) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/soxoj/claude-osint-deploy) · 个人维护
 
 **Claude Code 技能：自动安装并验证 GitHub 上的 OSINT 工具**
 

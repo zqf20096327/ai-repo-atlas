@@ -1,6 +1,6 @@
 # Tavris1/ComfyUI-Easy-Install
 
-⭐ 2,179 · PowerShell · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Tavris1/ComfyUI-Easy-Install) · 个人维护 · 中文 README
+⭐ 2,180 · PowerShell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tavris1/ComfyUI-Easy-Install) · 个人维护 · 中文 README
 
 **Windows 一键安装便携版 ComfyUI 的桌面管理器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

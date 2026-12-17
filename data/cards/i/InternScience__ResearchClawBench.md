@@ -1,6 +1,6 @@
 # InternScience/ResearchClawBench
 
-⭐ 287 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/InternScience/ResearchClawBench) · [官网](https://internscience.github.io/ResearchClawBench-Home/) · 组织维护
+⭐ 289 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/InternScience/ResearchClawBench) · [官网](https://internscience.github.io/ResearchClawBench-Home/) · 组织维护
 
 **评测 AI agent 能否独立完成科学研究的基准（40 任务）**
 

@@ -1,6 +1,6 @@
 # team-anomaly-ai/shetu-congress
 
-⭐ 3 · Python · 推送 2026-12-15 · [GitHub](https://github.com/team-anomaly-ai/shetu-congress) · [官网](https://shetu-congress.vercel.app) · 组织维护
+⭐ 3 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/team-anomaly-ai/shetu-congress) · [官网](https://shetu-congress.vercel.app) · 组织维护
 
 **长假（产假）期间岗位交接与回归保障的 HR 系统**
 

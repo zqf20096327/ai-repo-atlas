@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 308 · MDX · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
+⭐ 308 · MDX · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
 **面向 Claude 开发者的资源目录：收录 1500+ 条 agents/MCP/skills 条目**
 

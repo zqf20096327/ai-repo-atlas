@@ -1,6 +1,6 @@
 # phd-benel/PowerLine-MTYOLO
 
-⭐ 19 · 推送 2026-10-09 · [GitHub](https://github.com/phd-benel/PowerLine-MTYOLO) · [官网](https://www.mdpi.com/2504-446X/9/7/505) · 组织维护
+⭐ 19 · 推送 2026-12-16 · [GitHub](https://github.com/phd-benel/PowerLine-MTYOLO) · [官网](https://www.mdpi.com/2504-446X/9/7/505) · 组织维护
 
 **多任务 YOLO 模型：无人机影像中同时分割电缆与检测断股**
 

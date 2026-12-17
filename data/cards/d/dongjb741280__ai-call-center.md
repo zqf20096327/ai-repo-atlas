@@ -1,6 +1,6 @@
 # dongjb741280/ai-call-center
 
-⭐ 112 · Java · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/dongjb741280/ai-call-center) · [官网](https://dongjb741280.github.io/ai-call-center/) · 个人维护 · 中文 README
+⭐ 114 · Java · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/dongjb741280/ai-call-center) · [官网](https://dongjb741280.github.io/ai-call-center/) · 个人维护 · 中文 README
 
 **面向企业客服/外呼业务的开源呼叫中心系统，可作为 AI 语音应用底座**
 

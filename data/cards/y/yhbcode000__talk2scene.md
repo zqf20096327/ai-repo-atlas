@@ -1,6 +1,6 @@
 # yhbcode000/talk2scene
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/yhbcode000/talk2scene) · [官网](https://discover304.top/talk2scene/) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/yhbcode000/talk2scene) · [官网](https://discover304.top/talk2scene/) · 个人维护 · 中文 README
 
 **音频驱动的智能动画生成工具：从语音杂谈到场景动画**
 

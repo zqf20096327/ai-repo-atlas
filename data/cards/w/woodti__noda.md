@@ -1,6 +1,6 @@
 # woodti/noda
 
-⭐ 133 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
+⭐ 141 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex 画架构图并在 macOS 原生白板中精修**
 

@@ -1,6 +1,6 @@
 # alibaba/sec-code-bench
 
-⭐ 138 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/alibaba/sec-code-bench) · [官网](https://alibaba.github.io/sec-code-bench/) · 组织维护 · 中文 README
+⭐ 139 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/alibaba/sec-code-bench) · [官网](https://alibaba.github.io/sec-code-bench/) · 组织维护 · 中文 README
 
 **面向 Agentic Coding Tool 的代码安全评测基准套件**
 

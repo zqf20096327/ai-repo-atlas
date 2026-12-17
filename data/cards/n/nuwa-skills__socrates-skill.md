@@ -1,6 +1,6 @@
 # nuwa-skills/socrates-skill
 
-⭐ 19 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/socrates-skill) · 个人维护 · 中文 README
+⭐ 20 · MIT · 推送 2026-10-18 · [GitHub](https://github.com/nuwa-skills/socrates-skill) · 个人维护 · 中文 README
 
 **苏格拉底人设的 Agent Skill：提供可运行的批判性提问框架**
 

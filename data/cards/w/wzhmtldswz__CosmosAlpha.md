@@ -1,6 +1,6 @@
 # wzhmtldswz/CosmosAlpha
 
-⭐ 16 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/wzhmtldswz/CosmosAlpha) · [官网](https://arxiv.org/abs/2611.04555) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/wzhmtldswz/CosmosAlpha) · [官网](https://arxiv.org/abs/2611.04555) · 个人维护 · 中文 README
 
 **面向量化研究者，用 LLM 挖掘 Alpha 因子的框架**
 

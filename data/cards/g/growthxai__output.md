@@ -1,6 +1,6 @@
 # growthxai/output
 
-⭐ 447 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/growthxai/output) · [官网](https://output.ai) · 组织维护
+⭐ 447 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/growthxai/output) · [官网](https://output.ai) · 组织维护
 
 **TypeScript AI 工作流与 agent 构建框架，为 Claude Code 设计**
 

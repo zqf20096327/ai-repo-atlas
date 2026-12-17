@@ -1,6 +1,6 @@
 # EndoHizumi/webTaleKit
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/EndoHizumi/webTaleKit) · [官网](https://endohizumi.github.io/webTaleKit/) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EndoHizumi/webTaleKit) · [官网](https://endohizumi.github.io/webTaleKit/) · 个人维护
 
 **TypeScript 视觉小说游戏引擎：HTML/CSS 自定义 UI，可接 LLM 对话**
 

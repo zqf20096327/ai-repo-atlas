@@ -1,6 +1,6 @@
 # metrumresearchgroup/Torsten
 
-⭐ 67 · C++ · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/metrumresearchgroup/Torsten) · 组织维护
+⭐ 67 · C++ · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/metrumresearchgroup/Torsten) · 组织维护
 
 **药代动力学数据分析的 Stan 函数库**
 

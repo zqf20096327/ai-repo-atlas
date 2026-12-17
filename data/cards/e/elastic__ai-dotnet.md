@@ -1,6 +1,6 @@
 # elastic/ai-dotnet
 
-⭐ 21 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/elastic/ai-dotnet) · 组织维护
+⭐ 21 · C# · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/elastic/ai-dotnet) · 组织维护
 
 **Elasticsearch 官方 .NET 向量库连接器，接入 Semantic Kernel**
 

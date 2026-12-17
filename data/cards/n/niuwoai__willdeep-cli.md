@@ -1,6 +1,6 @@
 # niuwoai/willdeep-cli
 
-⭐ 252 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 组织维护 · 中文 README
+⭐ 252 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 组织维护 · 中文 README
 
 **自托管多智能体编码 CLI：常驻 Runtime 跑长任务编码代理**
 

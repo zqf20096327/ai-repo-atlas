@@ -1,6 +1,6 @@
 # DLhugly/Clif-Code
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/DLhugly/Clif-Code) · [官网](https://clifcode.io) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/DLhugly/Clif-Code) · [官网](https://clifcode.io) · 个人维护
 
 **Rust 原生轻量代码编辑器与终端 AI 编程 agent，接任意 LLM**
 

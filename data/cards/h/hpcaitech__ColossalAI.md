@@ -1,10 +1,10 @@
 # hpcaitech/ColossalAI
 
-⭐ 41,427 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hpcaitech/ColossalAI) · [官网](https://www.colossalai.org) · 组织维护 · 中文 README
+⭐ 41,424 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/hpcaitech/ColossalAI) · [官网](https://www.colossalai.org) · 组织维护 · 中文 README
 
-**大模型分布式训练与推理的并行加速框架**
+**面向开发者的大模型分布式训练与推理加速框架**
 
-Colossal-AI 提供一组并行组件，覆盖数据并行、流水线并行、1D/2D/2.5D/3D 张量并行、序列并行、ZeRO 与自动并行策略，并含异构内存管理（PatrickStar）；用户以配置文件方式在数行代码内启动分布式训练与推理。README 另列出 Benchmark 数据、HPC-AI 云环境与模型 API 入口，以及 Open-Sora、Colossal-LLaMA-2、ColossalChat（RLHF 流水线）、Stable Diffusion 加速、AlphaFold 加速等应用示例。
+Colossal-AI 提供一组并行化组件（数据并行、流水线并行、1D/2D/2.5D/3D 张量并行、序列并行、ZeRO、自动并行）与异构内存管理，让用户以接近单机写法的方式编写分布式深度学习训练与推理，并行策略可通过配置文件指定。README 给出 Llama 类模型在 H200/B200 上的训练基准，并收录 Colossal-LLaMA-2、ColossalChat（RLHF 流水线）、Open-Sora、Stable Diffusion 加速等应用案例，支持 NVIDIA CUDA GPU 与华为 Ascend NPU 两类硬件。安装途径包括 PyPI、源码与 Docker。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@ Colossal-AI 提供一组并行组件，覆盖数据并行、流水线并行、1D
 
 ## 能力要点
 
-- 多种并行策略：数据/流水线/1D-3D 张量/序列并行/ZeRO/自动并行
-- 基于配置文件启动并行训练，异构内存管理（PatrickStar）
-- 附带 ColossalChat RLHF 流水线与 Colossal-Inference 推理组件
-- 提供 LLaMA/GPT/BERT/PaLM/OPT/MoE 等模型的并行训练示例
+- 提供数据/流水线/张量/序列并行与 ZeRO、自动并行等并行策略
+- 支持 NVIDIA CUDA GPU 与华为 Ascend 910B NPU
+- 配置文件方式指定并行策略，数行代码启动分布式训练与推理
+- 附带 Colossal-LLaMA-2、ColossalChat、Open-Sora 等应用方案
 
 ## 适用场景
 
-- 在多 GPU/集群上训练或微调大语言模型
-- 以低显存配置在消费级 GPU 上做模型训练
-- 为类 Sora 视频生成或蛋白质结构预测模型做并行加速
+- 在多卡/多机上训练或微调 7B–671B 级别的大模型
+- 为 RLHF 训练流水线加速
+- 在消费级 GPU 或 NPU 上降低大模型训练/推理的显存占用
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` `推理引擎` · 领域:训练与推理
+`微调` `模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L93: Colossal-AI provides a collection of parallel components for you. We aim to support you to write your
-> L95: distributed training and inference in a few lines.
-> L97: - Parallelism strategies
+> L88: Colossal-AI provides a collection of parallel components for you. We aim to support you to write your
+> L90: distributed training and inference in a few lines.
+> L92: - Parallelism strategies
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `3ded0b7a52b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `249857f8d586` · [字段定义](../../DATASET.md)*

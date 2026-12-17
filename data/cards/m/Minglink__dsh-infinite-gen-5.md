@@ -1,6 +1,6 @@
 # Minglink/dsh-infinite-gen-5
 
-⭐ 5,012 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Minglink/dsh-infinite-gen-5) · [官网](https://deepseek.stream/plugins/dsh-infinite-gen-5) · 个人维护 · 中文 README
+⭐ 5,081 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Minglink/dsh-infinite-gen-5) · [官网](https://deepseek.stream/plugins/dsh-infinite-gen-5) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 提供全自动二进制逆向分析能力的 MCP 工作台**
 

@@ -1,6 +1,6 @@
 # aasimansari1/fake-news-detector
 
-⭐ 69 · Jupyter Notebook · MIT · 推送 2026-08-23 · [GitHub](https://github.com/aasimansari1/fake-news-detector) · [官网](https://github.com/aasimansari1/fake-news-detector) · 个人维护
+⭐ 70 · Jupyter Notebook · MIT · 推送 2026-08-23 · [GitHub](https://github.com/aasimansari1/fake-news-detector) · [官网](https://github.com/aasimansari1/fake-news-detector) · 个人维护
 
 **输入新闻文本即输出真假判定与置信度的 NLP 分类器**
 

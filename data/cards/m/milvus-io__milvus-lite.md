@@ -1,6 +1,6 @@
 # milvus-io/milvus-lite
 
-⭐ 470 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/milvus-io/milvus-lite) · 组织维护
+⭐ 470 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/milvus-io/milvus-lite) · 组织维护
 
 **本地运行的轻量 Milvus 向量数据库，用于开发测试**
 

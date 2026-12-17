@@ -1,6 +1,6 @@
 # Yawanaika/agy-market
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Yawanaika/agy-market) · [官网](https://yawanaika.github.io/agy-market/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Yawanaika/agy-market) · [官网](https://yawanaika.github.io/agy-market/) · 个人维护 · 中文 README
 
 **Google Antigravity 的社区插件可视化市场与管理器**
 

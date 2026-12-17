@@ -1,6 +1,6 @@
 # DevXT-LLC/ezlocalai
 
-⭐ 100 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
+⭐ 100 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
 
 **本地 AI 推理服务器：为开发者提供 OpenAI 兼容端点**
 

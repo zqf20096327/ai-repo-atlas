@@ -1,6 +1,6 @@
 # CassiopeiaCode/CosyRedactGateway
 
-⭐ 110 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/CassiopeiaCode/CosyRedactGateway) · 个人维护 · 中文 README
+⭐ 109 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/CassiopeiaCode/CosyRedactGateway) · 个人维护 · 中文 README
 
 **为程序员在 LLM 调用前脱敏凭据的网关**
 

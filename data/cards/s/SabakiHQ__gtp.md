@@ -1,6 +1,6 @@
 # SabakiHQ/gtp
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/SabakiHQ/gtp) · 组织维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SabakiHQ/gtp) · 组织维护
 
 **Node.js 库：通过 GTP 协议控制与实现围棋引擎**
 

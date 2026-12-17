@@ -1,6 +1,6 @@
 # instry/ocbot
 
-⭐ 345 · TypeScript · NOASSERTION · 推送 2026-04-01 · [GitHub](https://github.com/instry/ocbot) · 个人维护 · 中文 README
+⭐ 344 · TypeScript · NOASSERTION · 推送 2026-04-01 · [GitHub](https://github.com/instry/ocbot) · 个人维护 · 中文 README
 
 **内嵌 OpenClaw 运行时的 AI 原生浏览器，面向 Web4 代理**
 

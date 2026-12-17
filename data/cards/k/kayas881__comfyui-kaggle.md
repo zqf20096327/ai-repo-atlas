@@ -1,6 +1,6 @@
 # kayas881/comfyui-kaggle
 
-⭐ 16 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
 
 **在 Kaggle 免费 GPU 上运行 ComfyUI 工作流的 notebook 模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

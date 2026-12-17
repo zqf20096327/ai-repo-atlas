@@ -1,6 +1,6 @@
 # QinpanWan/dsh-harmonyos-pc
 
-⭐ 49 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/QinpanWan/dsh-harmonyos-pc) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/QinpanWan/dsh-harmonyos-pc) · 个人维护 · 中文 README
 
 **让 DeepSeek Harness 在鸿蒙桌面/平板设备运行的适配方案**
 

@@ -1,6 +1,6 @@
 # clay-good/enklayve-ai
 
-⭐ 13 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/clay-good/enklayve-ai) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/clay-good/enklayve-ai) · 个人维护
 
 **本地运行 AI 模型的隐私文档问答桌面应用**
 

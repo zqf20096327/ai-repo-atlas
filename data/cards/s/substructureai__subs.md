@@ -1,6 +1,6 @@
 # substructureai/subs
 
-⭐ 13 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/substructureai/subs) · [官网](https://substructure.ai) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/substructureai/subs) · [官网](https://substructure.ai) · 组织维护
 
 **云端 agent 运行框架：以 MCP 工具执行运行不可特权 agent 循环**
 

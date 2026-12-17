@@ -1,6 +1,6 @@
 # 0dust/OKFy
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/0dust/OKFy) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0dust/OKFy) · 个人维护
 
 **把文档转成 agent 可检索知识包的本地 MCP 工具**
 

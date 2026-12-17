@@ -1,6 +1,6 @@
 # langfuse/langfuse-terraform-aws
 
-⭐ 68 · HCL · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-terraform-aws) · 组织维护
+⭐ 69 · HCL · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-terraform-aws) · 组织维护
 
 **在 AWS 上部署 Langfuse LLM 观测平台的 Terraform 模块**
 

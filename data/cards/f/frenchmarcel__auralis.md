@@ -1,6 +1,6 @@
 # frenchmarcel/auralis
 
-⭐ 106 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/frenchmarcel/auralis) · [官网](https://auralis.readthedocs.io) · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/frenchmarcel/auralis) · [官网](https://auralis.readthedocs.io) · 个人维护
 
 **混合声学可听化引擎：模拟房间与户外场景的声音供聆听**
 

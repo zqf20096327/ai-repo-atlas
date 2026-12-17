@@ -1,6 +1,6 @@
 # Poptin-LTD/Poptin-MCP
 
-⭐ 37 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Poptin-LTD/Poptin-MCP) · [官网](https://poptin.com/) · 组织维护
+⭐ 37 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Poptin-LTD/Poptin-MCP) · [官网](https://poptin.com/) · 组织维护
 
 **让 AI agent 通过自然语言管理 Poptin 邮件营销与弹窗的 MCP 服务器**
 

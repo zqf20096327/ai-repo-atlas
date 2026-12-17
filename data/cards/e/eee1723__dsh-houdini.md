@@ -1,6 +1,6 @@
 # eee1723/dsh-houdini
 
-⭐ 128 · Python · 推送 2026-12-16 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
+⭐ 128 · Python · 推送 2026-12-17 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
 
 **让 AI Agent 用自然语言构建与维护 Houdini 工程的 DSH 插件**
 

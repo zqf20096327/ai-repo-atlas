@@ -1,6 +1,6 @@
 # limpiddorg/sloporsane
 
-⭐ 8 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/limpiddorg/sloporsane) · [官网](https://www.limpidd.com/) · 个人维护
+⭐ 9 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/limpiddorg/sloporsane) · [官网](https://www.limpidd.com/) · 个人维护
 
 **AI 编码 harness（TUI/CLI）：让人审查并掌控 AI 生成代码**
 

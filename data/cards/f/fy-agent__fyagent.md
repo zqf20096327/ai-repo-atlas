@@ -1,6 +1,6 @@
 # fy-agent/fyagent
 
-⭐ 209 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/fy-agent/fyagent) · [官网](https://github.com/fy-agent/fyagent/releases/latest) · 组织维护 · 中文 README
+⭐ 209 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/fy-agent/fyagent) · [官网](https://github.com/fy-agent/fyagent/releases/latest) · 组织维护 · 中文 README
 
 **集中管理本机 AI 工具配置的桌面控制中心**
 

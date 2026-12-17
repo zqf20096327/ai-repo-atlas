@@ -1,6 +1,6 @@
 # webkubor/logo-brand-designer
 
-⭐ 68 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/webkubor/logo-brand-designer) · [官网](https://webkubor.github.io/logo-brand-designer/) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/webkubor/logo-brand-designer) · [官网](https://webkubor.github.io/logo-brand-designer/) · 个人维护 · 中文 README
 
 **给 AI 助手安装的开源 Logo 设计技能，交付 SVG 标识**
 

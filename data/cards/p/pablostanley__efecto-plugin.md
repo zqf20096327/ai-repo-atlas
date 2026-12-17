@@ -1,6 +1,6 @@
 # pablostanley/efecto-plugin
 
-⭐ 26 · 推送 2026-08-08 · [GitHub](https://github.com/pablostanley/efecto-plugin) · [官网](https://efecto.app/docs/skills) · 个人维护
+⭐ 27 · 推送 2026-08-08 · [GitHub](https://github.com/pablostanley/efecto-plugin) · [官网](https://efecto.app/docs/skills) · 个人维护
 
 **让 AI agent 在 Efecto 画布上做设计的技能与 MCP 工具集**
 

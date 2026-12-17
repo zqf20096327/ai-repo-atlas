@@ -1,6 +1,6 @@
 # jose-compu/logosdb
 
-⭐ 14 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jose-compu/logosdb) · [官网](https://jose-compu.github.io/logosdb/) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jose-compu/logosdb) · [官网](https://jose-compu.github.io/logosdb/) · 个人维护
 
 **面向 AI Agent 与 RAG 的嵌入式语义向量数据库（C/C++）**
 

@@ -1,6 +1,6 @@
 # LISTENAI/linger
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/LISTENAI/linger) · 组织维护 · 中文 README
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/LISTENAI/linger) · 组织维护 · 中文 README
 
 **聆思 IOT 芯片的 PyTorch 8bit 量化训练工具**
 

@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-java
 
-⭐ 501 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
+⭐ 501 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
 
 **Java 开发者接入 Milvus 向量数据库的官方 SDK**
 

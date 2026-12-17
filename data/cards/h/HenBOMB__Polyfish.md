@@ -1,6 +1,6 @@
 # HenBOMB/Polyfish
 
-⭐ 23 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/HenBOMB/Polyfish) · 个人维护
+⭐ 23 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/HenBOMB/Polyfish) · 个人维护
 
 **Polytopia 游戏的 Rust AI 引擎：AlphaZero 式自博弈训练与实时状态提取**
 

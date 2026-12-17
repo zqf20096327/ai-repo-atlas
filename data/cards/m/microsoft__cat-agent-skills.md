@@ -1,6 +1,6 @@
 # microsoft/cat-agent-skills
 
-⭐ 129 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/cat-agent-skills) · 组织维护
+⭐ 130 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/cat-agent-skills) · 组织维护
 
 **面向 Copilot Studio/Cowork/Scout 智能体的技能社区画廊站点**
 

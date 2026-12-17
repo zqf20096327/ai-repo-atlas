@@ -1,6 +1,6 @@
 # agentjido/req_llm
 
-⭐ 614 · Elixir · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
+⭐ 615 · Elixir · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
 
 **给 Elixir 开发者的跨厂商 LLM API 统一调用库**
 

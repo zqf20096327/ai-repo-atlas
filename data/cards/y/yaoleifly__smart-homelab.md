@@ -1,6 +1,6 @@
 # yaoleifly/smart-homelab
 
-⭐ 46 · HTML · 推送 2026-03-20 · [GitHub](https://github.com/yaoleifly/smart-homelab) · 个人维护 · 中文 README
+⭐ 45 · HTML · 推送 2026-03-20 · [GitHub](https://github.com/yaoleifly/smart-homelab) · 个人维护 · 中文 README
 
 **为 OpenWrt 路由器提供自托管 AI 辅助监控仪表盘**
 

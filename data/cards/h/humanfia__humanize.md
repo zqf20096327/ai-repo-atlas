@@ -1,6 +1,6 @@
 # humanfia/humanize
 
-⭐ 531 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/humanfia/humanize) · [官网](https://humanfia.ai/humanize/) · 个人维护
+⭐ 531 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/humanfia/humanize) · [官网](https://humanfia.ai/humanize/) · 个人维护
 
 **给 coding agent 调度账户、模型与预算的运行基础设施**
 

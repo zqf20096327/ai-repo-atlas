@@ -1,6 +1,6 @@
 # wanaku-ai/wanaku
 
-⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wanaku-ai/wanaku) · [官网](https://wanaku.ai) · 组织维护
+⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/wanaku-ai/wanaku) · [官网](https://wanaku.ai) · 组织维护
 
 **面向 AI Agent 的受治理动作代理：拦截并管控 MCP 工具调用**
 

@@ -1,6 +1,6 @@
 # miroslav-reiter/ai-lab
 
-⭐ 7 · Python · 推送 2026-11-03 · [GitHub](https://github.com/miroslav-reiter/ai-lab) · [官网](https://www.vita.sk/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向教师与研究者的 GPTZero AI 文本检测培训教程仓库**
 

@@ -1,6 +1,6 @@
 # brant-ruan/lantai
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/brant-ruan/lantai) · [官网](https://lantai.wohin.me) · 个人维护 · 中文 README
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/brant-ruan/lantai) · [官网](https://lantai.wohin.me) · 个人维护 · 中文 README
 
 **面向 AI agent 用户的本地日志应用：汇总 agent 会话草拟日报/周报**
 

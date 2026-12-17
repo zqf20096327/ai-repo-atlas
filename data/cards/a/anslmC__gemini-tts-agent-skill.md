@@ -1,6 +1,6 @@
 # anslmC/gemini-tts-agent-skill
 
-⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anslmC/gemini-tts-agent-skill) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anslmC/gemini-tts-agent-skill) · 个人维护
 
 **让 AI 编码代理调用 Gemini TTS 生成语音旁白的 Agent Skill**
 

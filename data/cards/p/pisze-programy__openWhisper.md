@@ -1,6 +1,6 @@
 # pisze-programy/openWhisper
 
-⭐ 18 · Swift · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/pisze-programy/openWhisper) · 个人维护
+⭐ 19 · Swift · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/pisze-programy/openWhisper) · 个人维护
 
 **macOS/iOS 端本地语音转文字应用，免隐私顾虑的听写与翻译工具**
 

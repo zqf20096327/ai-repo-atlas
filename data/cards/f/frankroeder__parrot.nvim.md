@@ -1,6 +1,6 @@
 # frankroeder/parrot.nvim
 
-⭐ 793 · Lua · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/frankroeder/parrot.nvim) · 个人维护
+⭐ 794 · Lua · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/frankroeder/parrot.nvim) · 个人维护
 
 **在 Neovim 中接入多种 LLM API 的文本生成与会话插件**
 

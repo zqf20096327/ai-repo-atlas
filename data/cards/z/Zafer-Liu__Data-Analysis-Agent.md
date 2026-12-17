@@ -1,6 +1,6 @@
 # Zafer-Liu/Data-Analysis-Agent
 
-⭐ 2,658 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Zafer-Liu/Data-Analysis-Agent) · [官网](sage-agent.online) · 个人维护 · 中文 README
+⭐ 2,662 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Zafer-Liu/Data-Analysis-Agent) · [官网](sage-agent.online) · 个人维护 · 中文 README
 
 **对话式数据分析助手：自然语言自动生成 SQL、图表与洞察**
 

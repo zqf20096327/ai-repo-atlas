@@ -1,6 +1,6 @@
 # linkedin/TE2Rules
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/linkedin/TE2Rules) · 组织维护
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/linkedin/TE2Rules) · 组织维护
 
 **用规则列表解释树集成模型（如 XGBoost）的 Python 库**
 

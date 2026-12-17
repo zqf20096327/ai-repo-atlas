@@ -1,6 +1,6 @@
 # anton-abyzov/specweave
 
-⭐ 179 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/anton-abyzov/specweave) · [官网](https://spec-weave.com) · 个人维护
+⭐ 179 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anton-abyzov/specweave) · [官网](https://spec-weave.com) · 个人维护
 
 **给 AI 编码代理用的规格驱动 CLI：交接与完成证明存于 git**
 

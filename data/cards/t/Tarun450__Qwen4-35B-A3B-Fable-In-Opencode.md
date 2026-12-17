@@ -1,6 +1,6 @@
 # Tarun450/Qwen4-35B-A3B-Fable-In-Opencode
 
-⭐ 8 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Tarun450/Qwen4-35B-A3B-Fable-In-Opencode) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Tarun450/Qwen4-35B-A3B-Fable-In-Opencode) · 个人维护
 
 **在 Kaggle 免费 T4 上用 llama.cpp 跑 Qwen4-35B 并接入 OpenCode 的部署指南**
 

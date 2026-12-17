@@ -1,6 +1,6 @@
 # helgster77/serenecode
 
-⭐ 13 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/helgster77/serenecode) · [官网](https://pypi.org/project/serenecode) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/helgster77/serenecode) · [官网](https://pypi.org/project/serenecode) · 个人维护
 
 **面向 AI 编码助手的可验证开发框架：规范+契约+六级校验流水线**
 

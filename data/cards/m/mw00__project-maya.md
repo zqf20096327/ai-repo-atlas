@@ -1,6 +1,6 @@
 # mw00/project-maya
 
-⭐ 4,075 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
+⭐ 4,166 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
 
 **在自有 GPU 上本地运行多个超大 MoE 模型的推理引擎与仪表盘**
 

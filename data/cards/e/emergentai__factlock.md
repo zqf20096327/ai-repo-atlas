@@ -1,6 +1,6 @@
 # emergentai/factlock
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/emergentai/factlock) · [官网](https://factlock.shedcloud.app) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/emergentai/factlock) · [官网](https://factlock.shedcloud.app) · 组织维护
 
 **每次提交用 LLM 全仓审计的开发者 CI 工具**
 

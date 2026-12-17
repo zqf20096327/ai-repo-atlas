@@ -1,6 +1,6 @@
 # mobile-next/mobilecli
 
-⭐ 346 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mobile-next/mobilecli) · [官网](https://mobilenext.ai) · 组织维护 · 中文 README
+⭐ 346 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/mobile-next/mobilecli) · [官网](https://mobilenext.ai) · 组织维护 · 中文 README
 
 **给开发者的 iOS/Android 设备与模拟器统一命令行管理工具**
 

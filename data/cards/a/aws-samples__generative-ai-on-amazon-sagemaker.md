@@ -1,6 +1,6 @@
 # aws-samples/generative-ai-on-amazon-sagemaker
 
-⭐ 120 · Jupyter Notebook · MIT-0 · 推送 2026-12-15 · [GitHub](https://github.com/aws-samples/generative-ai-on-amazon-sagemaker) · 组织维护
+⭐ 120 · Jupyter Notebook · MIT-0 · 推送 2026-12-16 · [GitHub](https://github.com/aws-samples/generative-ai-on-amazon-sagemaker) · 组织维护
 
 **面向开发者的 SageMaker/Bedrock 生成式 AI 示例与教程集**
 

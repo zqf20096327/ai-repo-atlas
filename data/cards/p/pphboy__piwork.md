@@ -1,6 +1,6 @@
 # pphboy/piwork
 
-⭐ 58 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pphboy/piwork) · [官网](https://pphboy.github.io/piwork/) · 个人维护 · 中文 README
+⭐ 61 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pphboy/piwork) · [官网](https://pphboy.github.io/piwork/) · 个人维护 · 中文 README
 
 **面向开发者的可移植 AI 工作区：让 AI 构建并运行应用**
 

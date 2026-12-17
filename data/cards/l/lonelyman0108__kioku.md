@@ -1,6 +1,6 @@
 # lonelyman0108/kioku
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lonelyman0108/kioku) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lonelyman0108/kioku) · 个人维护 · 中文 README
 
 **为编码 Agent 与个人助手提供自托管长期记忆与凭据管理服务**
 

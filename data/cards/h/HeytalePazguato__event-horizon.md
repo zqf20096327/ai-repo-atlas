@@ -1,6 +1,6 @@
 # HeytalePazguato/event-horizon
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HeytalePazguato/event-horizon) · [官网](https://heytalepazguato.github.io/event-horizon/) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HeytalePazguato/event-horizon) · [官网](https://heytalepazguato.github.io/event-horizon/) · 个人维护
 
 **VS Code 扩展：将多个 AI 编码代理编排为一个协作团队**
 

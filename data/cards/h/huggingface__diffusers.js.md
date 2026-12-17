@@ -1,6 +1,6 @@
 # huggingface/diffusers.js
 
-⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/diffusers.js) · 组织维护
+⭐ 167 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/diffusers.js) · 组织维护
 
 **在浏览器本地生成图像/视频/音乐的 JS 扩散模型库**
 

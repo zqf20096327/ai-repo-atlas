@@ -1,6 +1,6 @@
 # Konakonai/lanner
 
-⭐ 6 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Konakonai/lanner) · 个人维护 · 中文 README
+⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Konakonai/lanner) · 个人维护 · 中文 README
 
 **Linux 桌面应用：统计 AI 编码代理的 token 用量与成本**
 

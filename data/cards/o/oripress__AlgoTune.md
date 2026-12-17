@@ -1,6 +1,6 @@
 # oripress/AlgoTune
 
-⭐ 123 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/oripress/AlgoTune) · [官网](https://AlgoTune.io) · 个人维护
+⭐ 122 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/oripress/AlgoTune) · [官网](https://AlgoTune.io) · 个人维护
 
 **NeurIPS 2025 基准：让 LLM 写出更快求解 154 个数理/CS 问题的代码**
 

@@ -1,6 +1,6 @@
 # jiru-labs/proofkey
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jiru-labs/proofkey) · [官网](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jiru-labs/proofkey) · [官网](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · 组织维护
 
 **Chrome 写作助手扩展：语法纠错走你自选的 LLM 与 API key**
 

@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/cortex-framework
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/GoogleCloudPlatform/cortex-framework) · [官网](https://docs.cloud.google.com/cortex/docs/overview) · 组织维护
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/GoogleCloudPlatform/cortex-framework) · [官网](https://docs.cloud.google.com/cortex/docs/overview) · 组织维护
 
 **面向企业的 Google Cloud 数据基础框架：构建分析用数据产品**
 

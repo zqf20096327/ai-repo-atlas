@@ -1,6 +1,6 @@
 # ertis-research/kafka-ml
 
-⭐ 207 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ertis-research/kafka-ml) · 组织维护
+⭐ 206 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ertis-research/kafka-ml) · 组织维护
 
 **面向 ML 从业者的 Kafka 数据流驱动的 Kubernetes 模型训练推理流水线**
 

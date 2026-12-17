@@ -1,6 +1,6 @@
 # xmaptools/XMapTools_Public
 
-⭐ 21 · MATLAB · GPL-3.0 · 推送 2026-02-19 · [GitHub](https://github.com/xmaptools/XMapTools_Public) · [官网](https://xmaptools.ch) · 组织维护
+⭐ 20 · MATLAB · GPL-3.0 · 推送 2026-02-19 · [GitHub](https://github.com/xmaptools/XMapTools_Public) · [官网](https://xmaptools.ch) · 组织维护
 
 **地球化学元素图像处理与矿物分析科学软件（macOS/Windows）**
 

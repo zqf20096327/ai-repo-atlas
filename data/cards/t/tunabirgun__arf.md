@@ -1,6 +1,6 @@
 # tunabirgun/arf
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tunabirgun/arf) · [官网](https://tunabirgun.com/arf/) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tunabirgun/arf) · [官网](https://tunabirgun.com/arf/) · 个人维护
 
 **本地优先的笔记/第二大脑应用，设备端模型提示笔记间联系**
 

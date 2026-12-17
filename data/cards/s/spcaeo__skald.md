@@ -1,6 +1,6 @@
 # spcaeo/skald
 
-⭐ 36 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/spcaeo/skald) · [官网](https://skaldanalytics.com) · 组织维护
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/spcaeo/skald) · [官网](https://skaldanalytics.com) · 组织维护
 
 **自托管网站访问日志分析工具：统计真人、AI 助手、爬虫与扫描器访问**
 

@@ -1,6 +1,6 @@
 # courtois-neuromod/algonauts_2025.competitors
 
-⭐ 72 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/courtois-neuromod/algonauts_2025.competitors) · [官网](https://algonautsproject.com/) · 组织维护
+⭐ 73 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/courtois-neuromod/algonauts_2025.competitors) · [官网](https://algonautsproject.com/) · 组织维护
 
 **为计算神经科学研究者提供 fMRI 编码模型挑战赛的数据与代码**
 

@@ -1,6 +1,6 @@
 # mydisha/keirouter
 
-⭐ 171 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mydisha/keirouter) · [官网](https://keirouter.app) · 个人维护
+⭐ 171 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mydisha/keirouter) · [官网](https://keirouter.app) · 个人维护
 
 **自托管 AI 网关：为编码工具统一接入多模型并控制成本**
 

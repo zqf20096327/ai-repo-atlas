@@ -1,6 +1,6 @@
 # airmang/python-hwpx-automation
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
 
 **给 AI agent 读写 HWPX 文档能力的 MCP 服务器与 Python 库**
 

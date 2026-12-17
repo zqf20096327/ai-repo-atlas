@@ -1,6 +1,6 @@
 # simonlin1212/Vibe-Research
 
-⭐ 4,300 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/Vibe-Research) · [官网](https://viberesearch.wiki) · 个人维护 · 中文 README
+⭐ 4,312 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/Vibe-Research) · [官网](https://viberesearch.wiki) · 个人维护 · 中文 README
 
 **个人投资者的 A股/美股/港股投研工作台，接入自有 AI 产出研究**
 

@@ -1,6 +1,6 @@
 # moonlight-lupin/agent-skills
 
-⭐ 143 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/moonlight-lupin/agent-skills) · [官网](https://hermes-agent.nousresearch.com) · 个人维护
+⭐ 144 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/moonlight-lupin/agent-skills) · [官网](https://hermes-agent.nousresearch.com) · 个人维护
 
 **面向 Hermes Agent 的跨领域 agent 技能与插件集合**
 

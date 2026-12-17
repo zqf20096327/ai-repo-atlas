@@ -1,6 +1,6 @@
 # kubetail-org/kstack
 
-⭐ 139 · Shell · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/kubetail-org/kstack) · [官网](https://kstack.sh) · 组织维护 · 中文 README
+⭐ 140 · Shell · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/kubetail-org/kstack) · [官网](https://kstack.sh) · 组织维护 · 中文 README
 
 **给 Claude Code 等 AI agent 的 K8s 监控与排障技能包**
 

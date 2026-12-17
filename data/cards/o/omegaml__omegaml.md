@@ -1,6 +1,6 @@
 # omegaml/omegaml
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/omegaml/omegaml) · [官网](https://omegaml.github.io/omegaml/) · 组织维护
+⭐ 108 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/omegaml/omegaml) · [官网](https://omegaml.github.io/omegaml/) · 组织维护
 
 **一站式 MLOps 平台：从 Jupyter 部署模型、管道与 REST 服务**
 

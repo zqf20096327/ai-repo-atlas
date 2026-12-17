@@ -1,6 +1,6 @@
 # NodeNestor/claude-rolling-context
 
-⭐ 36 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/NodeNestor/claude-rolling-context) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/NodeNestor/claude-rolling-context) · 个人维护
 
 **Claude Code 滚动上下文压缩代理，避免长会话撞上下文墙**
 

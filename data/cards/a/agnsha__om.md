@@ -1,6 +1,6 @@
 # agnsha/om
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/agnsha/om) · [官网](https://om-lang.pages.dev) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/agnsha/om) · [官网](https://om-lang.pages.dev) · 个人维护
 
 **为 AI agent 编写代码而设计的系统级编程语言与编译器**
 

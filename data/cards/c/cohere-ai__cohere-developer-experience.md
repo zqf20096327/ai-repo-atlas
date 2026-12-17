@@ -1,6 +1,6 @@
 # cohere-ai/cohere-developer-experience
 
-⭐ 124 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/cohere-ai/cohere-developer-experience) · 组织维护
+⭐ 125 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/cohere-ai/cohere-developer-experience) · 组织维护
 
 **Cohere 官方开发者体验仓库：文档、代码片段与 OpenAPI 规范**
 

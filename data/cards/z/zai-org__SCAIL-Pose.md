@@ -1,6 +1,6 @@
 # zai-org/SCAIL-Pose
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/zai-org/SCAIL-Pose) · 组织维护 · 中文 README
+⭐ 232 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/zai-org/SCAIL-Pose) · 组织维护 · 中文 README
 
 **SCAIL 角色动画框架的驱动视频姿态提取与渲染代码**
 

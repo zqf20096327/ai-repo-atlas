@@ -1,6 +1,6 @@
 # Deep-Spark/DeepSparkHub
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Deep-Spark/DeepSparkHub) · [官网](https://gitee.com/deep-spark/deepsparkhub) · 组织维护 · 中文 README
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Deep-Spark/DeepSparkHub) · [官网](https://gitee.com/deep-spark/deepsparkhub) · 组织维护 · 中文 README
 
 **面向智算场景的模型库清单：收录上百个 AI 与通用计算应用**
 

@@ -1,6 +1,6 @@
 # elirantutia/vibeyard
 
-⭐ 1,393 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/elirantutia/vibeyard) · 个人维护
+⭐ 1,392 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/elirantutia/vibeyard) · 个人维护
 
 **给 AI 编码 agent 用的多会话管理 IDE**
 

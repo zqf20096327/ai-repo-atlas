@@ -1,6 +1,6 @@
 # stanford-centaur/PyPantograph
 
-⭐ 154 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/stanford-centaur/PyPantograph) · [官网](https://centaur.stanford.edu/PyPantograph/) · 组织维护
+⭐ 155 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/stanford-centaur/PyPantograph) · [官网](https://centaur.stanford.edu/PyPantograph/) · 组织维护
 
 **Lean 4 的 Python 交互接口：程序化执行策略与提取数据**
 

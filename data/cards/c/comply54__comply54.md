@@ -1,6 +1,6 @@
 # comply54/comply54
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/comply54/comply54) · [官网](https://comply54.io) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/comply54/comply54) · [官网](https://comply54.io) · 个人维护
 
 **面向非洲法规的 AI agent 工具调用运行时合规拦截库**
 

@@ -1,6 +1,6 @@
 # shengmojiaogexing/ZHUANG-AI
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/shengmojiaogexing/ZHUANG-AI) · 个人维护
+⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/shengmojiaogexing/ZHUANG-AI) · [官网](https://www.zero-ai.cloud/) · 个人维护
 
 **给 Photoshop 用户接入多渠道 AI 生图的 UXP 修图面板**
 

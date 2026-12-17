@@ -1,6 +1,6 @@
 # hshatti/Envision
 
-⭐ 33 · Pascal · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hshatti/Envision) · 个人维护
+⭐ 34 · Pascal · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hshatti/Envision) · 个人维护
 
 **纯 Pascal 编写的 FLUX2/ZImage 文生图推理引擎，供 Delphi/FPC/Lazarus 使用**
 

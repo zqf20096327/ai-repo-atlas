@@ -1,6 +1,6 @@
 # raytone-lab/agentcanvas
 
-⭐ 29 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/raytone-lab/agentcanvas) · 组织维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/raytone-lab/agentcanvas) · 组织维护 · 中文 README
 
 **可视化配置并导出 Agent 前端 React 工程的生成器**
 

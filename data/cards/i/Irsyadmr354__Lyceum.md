@@ -1,6 +1,6 @@
 # Irsyadmr354/Lyceum
 
-⭐ 118 · 推送 2026-12-15 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
+⭐ 122 · 推送 2026-12-17 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
 **统一系统提示词文件：让任意 LLM 按同一框架回答**
 

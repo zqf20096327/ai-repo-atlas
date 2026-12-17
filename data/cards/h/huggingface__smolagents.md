@@ -1,10 +1,10 @@
 # huggingface/smolagents
 
-⭐ 30,840 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
+⭐ 30,871 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
 
-**面向开发者的极简代码 Agent 构建库**
+**让 agent 用代码思考的最简 agent 构建库**
 
-Hugging Face 出品的 Agent 构建库，核心代码约 1,000 行，主打 CodeAgent：由 LLM 将动作写成 Python 代码片段执行，另提供经典 ToolCallingAgent 与多 Agent 层级。模型侧不绑定特定厂商，支持 transformers/ollama 本地模型及多种推理服务接入。代码执行支持 E2B、Blaxel、Modal、Docker 沙箱，内置 LocalPythonExecutor 被声明为非安全边界。提供 pip 安装与 smolagent/webagent CLI。
+Hugging Face 出品的极简 agent 库，核心逻辑约 1,000 行代码（agents.py）。提供 CodeAgent（以 Python 代码片段写动作）与 ToolCallingAgent（JSON/文本工具调用）两种 agent，支持多 agent 层级、视觉/音频输入、MCP/LangChain 工具接入，以及向 Hub 分享/拉取 agent 与工具。模型无关：支持 Hub 推理提供商、LiteLLM、本地 transformers/llama.cpp/ollama、多家 OpenAI 兼容服务器。代码执行支持 E2B、Blaxel、Modal、Docker 沙箱；内置 LocalPythonExecutor 被声明为非安全边界。提供 smolagent 与 webagent 两个 CLI。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@ Hugging Face 出品的 Agent 构建库，核心代码约 1,000 行，主打 Code
 
 ## 能力要点
 
-- CodeAgent 将动作写作 Python 代码片段执行，支持沙箱（E2B/Blaxel/Modal/Docker）
-- 模型无关：支持本地 transformers/ollama 模型及多家推理服务
-- 工具可来自任意 MCP 服务器或 LangChain，Hub Space 也可作为工具
-- 提供 smolagent/webagent CLI 与交互式配置向导
+- CodeAgent 以 Python 代码片段执行动作，README 称较字典式工具调用减少 30% 步骤
+- 模型无关接入：HF Hub 推理商、LiteLLM（100+ LLM）、本地 transformers/llama.cpp/ollama、NVIDIA NIM、Azure、Bedrock
+- 支持 E2B/Blaxel/Modal/Docker 沙箱执行，Hub 可分享/拉取 agent 与工具
+- 提供 smolagent 与 webagent CLI，支持交互式配置向导
 
 ## 适用场景
 
-- 几行代码搭建能执行代码动作的 Agent
-- 接入本地或托管 LLM 运行多步任务
-- 通过 webagent 驱动浏览器完成网页操作任务
+- 用几行代码搭建可执行代码动作的 agent
+- 切换本地或云端多家 LLM 提供商运行同一 agent
+- 从 CLI 直接运行多步任务或网页浏览 agent
+- 在沙箱中安全执行 agent 生成的代码
 
 ## 场景标签
 
@@ -43,9 +44,9 @@ Hugging Face 出品的 Agent 构建库，核心代码约 1,000 行，主打 Code
 
 ## 证据(README 行号)
 
-> L10: `smolagents` is a library that enables you to run powerful agents in a few lines of code. It offers:
-> L14: 🧑‍💻 **First-class support for Code Agents**. Our `CodeAgent` writes its actions in code (as opposed to "agents bein
-> L18: 🌐 **Model-agnostic**: smolagents supports any LLM. It can be a local `transformers` or `ollama` model, one of many 
+> L9: `smolagents` is a library that enables you to run powerful agents in a few lines of code. It offers:
+> L13: 🧑‍💻 **First-class support for Code Agents**. Our `CodeAgent` writes its actions in code (as opposed to "agents bein
+> L17: 🌐 **Model-agnostic**: smolagents supports any LLM. It can be a local `transformers` or `ollama` model, one of many 
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e75bd0f1d0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `daa8f2b63aa0` · [字段定义](../../DATASET.md)*

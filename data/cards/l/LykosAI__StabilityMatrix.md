@@ -1,6 +1,6 @@
 # LykosAI/StabilityMatrix
 
-⭐ 9,139 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/LykosAI/StabilityMatrix) · [官网](https://lykos.ai) · 组织维护
+⭐ 9,149 · C# · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/LykosAI/StabilityMatrix) · [官网](https://lykos.ai) · 组织维护
 
 **跨平台 Stable Diffusion 包管理器与推理界面**
 

@@ -1,6 +1,6 @@
 # brainfish-ai/motion
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
 
 **供 AI agent 编写 3D 场景的 Rust + wgpu 渲染引擎**
 

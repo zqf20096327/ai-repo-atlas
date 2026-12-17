@@ -1,6 +1,6 @@
 # Ghongha007/ai-for-osint
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Ghongha007/ai-for-osint) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Ghongha007/ai-for-osint) · 个人维护
 
 **面向开源调查记者与事实核查者的 AI 工具策展清单（146 条）**
 

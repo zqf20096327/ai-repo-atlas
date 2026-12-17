@@ -1,6 +1,6 @@
 # jtgsystems/Custom-Modes-Roo-Code
 
-⭐ 182 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jtgsystems/Custom-Modes-Roo-Code) · [官网](https://jtgsystems.com) · 组织维护
+⭐ 182 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jtgsystems/Custom-Modes-Roo-Code) · [官网](https://jtgsystems.com) · 组织维护
 
 **面向 Roo Code 的 225 个 AI agent 配置库，10 类职业角色**
 

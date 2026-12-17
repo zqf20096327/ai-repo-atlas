@@ -1,10 +1,10 @@
 # langchain-ai/openwiki
 
-⭐ 18,391 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langchain-ai/openwiki) · 组织维护
+⭐ 18,397 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langchain-ai/openwiki) · 组织维护
 
-**为代码库生成并持续维护 Agent 可读文档的 CLI**
+**为代码库生成并维护 Agent 可读 Markdown 维基的 CLI**
 
-OpenWiki 将代码库与知识源转换为相互链接的 Markdown wiki，供编码 Agent 检索上下文、回答问题，人也可阅读或以交互图浏览。机制上：在既有编码 Agent（Codex、Claude Code 等）内运行，复用其已认证的模型会话，无需单独配置模型提供方；OpenWiki 负责任务队列、Claims 证据校验与持久化、来源漂移处理和最终产出。支持多仓库工作区搜索、MCP 检索工具、可视化图谱、可恢复更新与 CI 定时文档 PR。限制：宿主驱动运行目前仅支持代码 wiki，不支持个人知识库；Windows 下用 bun 安装可能需编译原生依赖。
+OpenWiki 将代码库与知识来源转换为带链接的 Markdown 维基，事实追踪到源证据（Claims），支持增量更新、断点续跑与来源漂移处理。通过集成编码 Agent（Codex、Claude Code、Cursor 等）驱动生成，复用 Agent 已认证的模型会话，无需单独配置模型提供方；检索工具本地、只读且不调用模型。提供独立 CLI、多仓库工作区链接搜索、交互式图可视化，以及 GitHub Actions/GitLab CI 等定时更新方案。限制：编码 Agent 集成模式暂不支持个人知识库与连接器来源（如 LangSmith）。
 
 ## 筛选速览
 
@@ -27,20 +27,20 @@ OpenWiki 将代码库与知识源转换为相互链接的 Markdown wiki，供编
 
 ## 能力要点
 
-- 追踪事实到源证据（Claims），更新时只聚焦变更部分
-- 复用宿主编码 Agent 的模型会话，无需单独配置模型提供方
-- openwiki link 将多仓库 wiki 组成工作区并跨库搜索
-- GitHub Actions/GitLab CI/Bitbucket 定时生成文档 PR
+- 事实以版本化源证据（Claims）追踪，更新只聚焦变化内容
+- 复用编码 Agent 的已认证模型会话，无需单独配置模型提供方
+- openwiki link 将多仓库维基组为工作区并跨库检索
+- openwiki visualize 生成交互式节点图，可导出静态发布
 
 ## 适用场景
 
-- 让编码 Agent 快速理解陌生仓库的上下文
-- 为跨多仓库的服务维护统一的文档工作区
-- 通过 CI 定时任务保持文档与代码同步
+- 让编码 Agent 快速理解陌生仓库并回答代码问题
+- 跨多个相关仓库建立统一可检索的文档工作区
+- 用 CI 定时任务自动生成文档 PR 保持维基与代码同步
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c5a25692dcd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `df9a19d75765` · [字段定义](../../DATASET.md)*

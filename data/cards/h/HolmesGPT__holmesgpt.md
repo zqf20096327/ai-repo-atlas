@@ -1,6 +1,6 @@
 # HolmesGPT/holmesgpt
 
-⭐ 4,147 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HolmesGPT/holmesgpt) · [官网](https://holmesgpt.dev/) · 组织维护
+⭐ 4,159 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/HolmesGPT/holmesgpt) · [官网](https://holmesgpt.dev/) · 组织维护
 
 **开源 SRE AI Agent：调查生产事故并定位根因**
 

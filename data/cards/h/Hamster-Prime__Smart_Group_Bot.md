@@ -1,6 +1,6 @@
 # Hamster-Prime/Smart_Group_Bot
 
-⭐ 128 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Hamster-Prime/Smart_Group_Bot) · 个人维护 · 中文 README
+⭐ 129 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Hamster-Prime/Smart_Group_Bot) · 个人维护 · 中文 README
 
 **Telegram 群聊的 LLM 管理机器人：聊天、审核、治理一体**
 

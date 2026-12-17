@@ -1,6 +1,6 @@
 # apoapostolov/hermes-agent-awesome-plugins
 
-⭐ 67 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
+⭐ 67 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
 **Hermes Agent 桌面/CLI 的插件包：配额、会话与记忆管理**
 

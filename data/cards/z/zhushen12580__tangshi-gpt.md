@@ -1,6 +1,6 @@
 # zhushen12580/tangshi-gpt
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
+⭐ 176 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
 
 **浏览器内从零训练百万参数 GPT 写唐诗的可视化教学应用**
 

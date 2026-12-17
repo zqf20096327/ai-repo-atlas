@@ -1,6 +1,6 @@
 # antomanc/kateki
 
-⭐ 5 · Kotlin · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/antomanc/kateki) · [官网](https://kateki.antomanc.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Android 本地优先 AI 卡路里记录与宏量营养素追踪应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

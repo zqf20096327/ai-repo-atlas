@@ -1,6 +1,6 @@
 # Autobricks-AI/Arlo-AI-Desktop
 
-⭐ 27 · TypeScript · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/Autobricks-AI/Arlo-AI-Desktop) · [官网](https://arlo.autobricks.ai) · 组织维护
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Autobricks-AI/Arlo-AI-Desktop) · [官网](https://arlo.autobricks.ai) · 组织维护
 
 **自托管的 AI 客服与销售问答系统，本地数据、带引用回答**
 

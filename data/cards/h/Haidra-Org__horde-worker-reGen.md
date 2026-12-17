@@ -1,6 +1,6 @@
 # Haidra-Org/horde-worker-reGen
 
-⭐ 194 · Python · AGPL-3.0 · 推送 2026-05-06 · [GitHub](https://github.com/Haidra-Org/horde-worker-reGen) · [官网](https://aihorde.net/) · 组织维护
+⭐ 195 · Python · AGPL-3.0 · 推送 2026-05-06 · [GitHub](https://github.com/Haidra-Org/horde-worker-reGen) · [官网](https://aihorde.net/) · 组织维护
 
 **AI Horde 众包网络的图像生成志愿 worker 客户端**
 

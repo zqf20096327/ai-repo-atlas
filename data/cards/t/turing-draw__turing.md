@@ -1,6 +1,6 @@
 # turing-draw/turing
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/turing-draw/turing) · [官网](https://turing.cztcode.com/) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/turing-draw/turing) · [官网](https://turing.cztcode.com/) · 个人维护 · 中文 README
 
 **把 AI agent 的代码解释转为分步手绘 Excalidraw 图的 CLI**
 

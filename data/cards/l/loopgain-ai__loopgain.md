@@ -1,6 +1,6 @@
 # loopgain-ai/loopgain
 
-⭐ 127 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/loopgain-ai/loopgain) · [官网](https://loopgain.ai) · 组织维护
+⭐ 127 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/loopgain-ai/loopgain) · [官网](https://loopgain.ai) · 组织维护
 
 **AI agent 循环的成本控制器：实时判定收敛并回滚**
 

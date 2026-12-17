@@ -1,6 +1,6 @@
 # sandbaseai/sandbase
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sandbaseai/sandbase) · [官网](https://www.sandbase.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **一个 API key 接入 2,000+ 模型与数据 API 的 agent 构建平台**
 
@@ -11,7 +11,7 @@ SandBase 提供统一 API key 的模型与数据 API 聚合平台：内置 disco
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # giauphan/codeatlas-platform
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/giauphan/codeatlas-platform) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/giauphan/codeatlas-platform) · 个人维护
 
 **给开发者的代码库智能平台：MCP Server + 知识图谱 + 语义记忆**
 

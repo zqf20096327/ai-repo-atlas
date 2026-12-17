@@ -1,6 +1,6 @@
 # Cadman021/prompt-deck
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Cadman021/prompt-deck) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Cadman021/prompt-deck) · 个人维护 · 中文 README
 
 **本地离线桌面工具：多模型并排提示与基准测试**
 

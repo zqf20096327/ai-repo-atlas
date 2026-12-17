@@ -1,6 +1,6 @@
 # KeyArgo/hermes-omniscience
 
-⭐ 9 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hermes-omniscience) · [官网](https://keyargo.github.io/hermes-suite/omniscience.html) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hermes-omniscience) · [官网](https://keyargo.github.io/hermes-suite/omniscience.html) · 组织维护
 
 **给 Hermes agent 的本地只读运行可视化与回放插件**
 

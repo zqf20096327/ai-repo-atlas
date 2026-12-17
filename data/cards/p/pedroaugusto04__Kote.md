@@ -1,6 +1,6 @@
 # pedroaugusto04/Kote
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/pedroaugusto04/Kote) · [官网](https://pedro-duarte.ddns.net/kote/) · 个人维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/pedroaugusto04/Kote) · [官网](https://pedro-duarte.ddns.net/kote/) · 个人维护
 
 **自动捕获 AI 会话与开发上下文的开发者记忆层**
 

@@ -1,6 +1,6 @@
 # xunxingyuan/Colab-Studio
 
-⭐ 6 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xunxingyuan/Colab-Studio) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xunxingyuan/Colab-Studio) · 个人维护 · 中文 README
 
 **管理 Colab GPU 算力的 AI 视频生成工作台控制台**
 

@@ -1,6 +1,6 @@
 # Amey-Thakur/AI-SKILLS
 
-⭐ 14 · JavaScript · MIT · 推送 2026-09-06 · [GitHub](https://github.com/Amey-Thakur/AI-SKILLS) · [官网](https://amey-thakur.github.io/AI-SKILLS/) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Amey-Thakur/AI-SKILLS) · [官网](https://amey-thakur.github.io/AI-SKILLS/) · 个人维护
 
 **面向 AI 编码代理的技能与提示词即插即用库**
 

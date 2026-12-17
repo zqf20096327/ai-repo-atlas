@@ -1,6 +1,6 @@
 # BestAIApps/Bootstra-AI-App
 
-⭐ 40 · MIT · 推送 2026-01-13 · [GitHub](https://github.com/BestAIApps/Bootstra-AI-App) · 组织维护
+⭐ 41 · MIT · 推送 2026-01-13 · [GitHub](https://github.com/BestAIApps/Bootstra-AI-App) · 组织维护
 
 **面向 iOS 用户的 AI 越狱工具下载与提示词集合页面**
 

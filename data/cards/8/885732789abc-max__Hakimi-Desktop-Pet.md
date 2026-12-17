@@ -1,6 +1,6 @@
 # 885732789abc-max/Hakimi-Desktop-Pet
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/885732789abc-max/Hakimi-Desktop-Pet) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/885732789abc-max/Hakimi-Desktop-Pet) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 AI 桌宠，提供读屏吐槽与游戏弹幕陪伴**
 

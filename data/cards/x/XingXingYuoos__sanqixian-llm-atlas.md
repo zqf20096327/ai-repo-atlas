@@ -1,6 +1,6 @@
 # XingXingYuoos/sanqixian-llm-atlas
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XingXingYuoos/sanqixian-llm-atlas) · [官网](https://sanqixian.com) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/XingXingYuoos/sanqixian-llm-atlas) · [官网](https://sanqixian.com) · 个人维护 · 中文 README
 
 **LLM 架构核验知识库与显存/带宽测算 CLI 工具包**
 

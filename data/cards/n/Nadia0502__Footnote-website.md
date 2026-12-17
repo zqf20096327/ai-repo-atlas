@@ -1,6 +1,6 @@
 # Nadia0502/Footnote-website
 
-⭐ 3 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Nadia0502/Footnote-website) · [官网](https://footnote-ecru.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向分析师的 AI 辅助财报工作台：从 10-K 计算经济利润**
 

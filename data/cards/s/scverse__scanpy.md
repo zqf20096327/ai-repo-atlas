@@ -1,6 +1,6 @@
 # scverse/scanpy
 
-⭐ 2,643 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/scverse/scanpy) · [官网](https://scanpy.scverse.org) · 组织维护
+⭐ 2,646 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/scverse/scanpy) · [官网](https://scanpy.scverse.org) · 组织维护
 
 **单细胞转录组数据的 Python 分析工具包**
 

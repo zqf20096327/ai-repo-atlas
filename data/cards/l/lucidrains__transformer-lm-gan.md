@@ -1,6 +1,6 @@
 # lucidrains/transformer-lm-gan
 
-⭐ 41 · Python · MIT · 推送 2025-12-21 · [GitHub](https://github.com/lucidrains/transformer-lm-gan) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在自回归语言模型损失上叠加对抗损失的探索性研究代码**
 
@@ -11,7 +11,7 @@ lucidrains 维护的 PyTorch 研究探索仓库：在自回归语言建模损失
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

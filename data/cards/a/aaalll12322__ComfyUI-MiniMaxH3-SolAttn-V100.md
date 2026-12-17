@@ -1,6 +1,6 @@
 # aaalll12322/ComfyUI-MiniMaxH3-SolAttn-V100
 
-⭐ 36 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/aaalll12322/ComfyUI-MiniMaxH3-SolAttn-V100) · 个人维护 · 中文 README
+⭐ 38 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/aaalll12322/ComfyUI-MiniMaxH3-SolAttn-V100) · 个人维护 · 中文 README
 
 **在 V100 上稀疏加速 MiniMax H3 的 ComfyUI 节点**
 

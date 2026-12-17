@@ -1,6 +1,6 @@
 # Akun-python/autumn-recruitment
 
-⭐ 325 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Akun-python/autumn-recruitment) · 个人维护 · 中文 README
+⭐ 326 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Akun-python/autumn-recruitment) · 个人维护 · 中文 README
 
 **面向秋招求职者的算法与大模型学习笔记仓库**
 

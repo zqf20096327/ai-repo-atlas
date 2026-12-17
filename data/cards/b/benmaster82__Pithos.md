@@ -1,6 +1,6 @@
 # benmaster82/Pithos
 
-⭐ 72 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
+⭐ 74 · C · MIT · 推送 2026-12-12 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
 
 **面向 Liquid AI LFM2 系列模型的零依赖 C 本地推理引擎**
 

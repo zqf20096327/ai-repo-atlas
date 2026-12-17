@@ -1,6 +1,6 @@
 # condense-chat/dense
 
-⭐ 16 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/condense-chat/dense) · [官网](https://condense.chat) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/condense-chat/dense) · [官网](https://condense.chat) · 组织维护
 
 **压缩编码 agent 上下文的 CLI 代理：为 Claude Code 等省 token**
 

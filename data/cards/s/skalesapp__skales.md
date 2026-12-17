@@ -1,6 +1,6 @@
 # skalesapp/skales
 
-⭐ 2,252 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/skalesapp/skales) · [官网](https://skales.app) · 组织维护
+⭐ 2,255 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/skalesapp/skales) · [官网](https://skales.app) · 组织维护
 
 **面向普通用户的桌面/手机个人 AI agent 应用，本地运行多步骤任务**
 

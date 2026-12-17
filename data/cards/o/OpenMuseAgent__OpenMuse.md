@@ -1,6 +1,6 @@
 # OpenMuseAgent/OpenMuse
 
-⭐ 29 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/OpenMuseAgent/OpenMuse) · [官网](https://github.com/nano-muse/nanoMuse) · 组织维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/OpenMuseAgent/OpenMuse) · [官网](https://github.com/nano-muse/nanoMuse) · 组织维护 · 中文 README
 
 **自托管个人 AI agent：手机上的助手，执行任务而非问答**
 

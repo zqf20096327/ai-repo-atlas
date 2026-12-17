@@ -1,6 +1,6 @@
 # huggingface/kernels-community
 
-⭐ 163 · C++ · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/kernels-community) · 组织维护
+⭐ 164 · C++ · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/kernels-community) · 组织维护
 
 **Hugging Face Kernel Hub 的内核源码仓库**
 

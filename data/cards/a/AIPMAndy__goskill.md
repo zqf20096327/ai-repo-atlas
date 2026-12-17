@@ -1,6 +1,6 @@
 # AIPMAndy/goskill
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/goskill) · [官网](https://github.com/AIPMAndy/goskill) · 个人维护 · 中文 README
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/goskill) · [官网](https://github.com/AIPMAndy/goskill) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 长任务提供目标驱动逐轮验收的执行 Skill**
 

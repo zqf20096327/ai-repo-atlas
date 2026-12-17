@@ -1,6 +1,6 @@
 # WAINAO-Haaper/talos-plugin
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/WAINAO-Haaper/talos-plugin) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/WAINAO-Haaper/talos-plugin) · 个人维护 · 中文 README
 
 **把 Obsidian Vault 变为可治理的个人 AI 工作台插件**
 

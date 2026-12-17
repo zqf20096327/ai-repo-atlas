@@ -1,6 +1,6 @@
 # nengjiazhi-stack/jlc-pcb-layout-skill
 
-⭐ 10 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/nengjiazhi-stack/jlc-pcb-layout-skill) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/nengjiazhi-stack/jlc-pcb-layout-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 用的嘉立创EDA专业版 PCB Layout 规范技能包**
 

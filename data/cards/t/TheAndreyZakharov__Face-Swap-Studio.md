@@ -1,6 +1,6 @@
 # TheAndreyZakharov/Face-Swap-Studio
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/TheAndreyZakharov/Face-Swap-Studio) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/TheAndreyZakharov/Face-Swap-Studio) · 个人维护
 
 **macOS 本地人脸换脸模型对比测试桌面应用**
 

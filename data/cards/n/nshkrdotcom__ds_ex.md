@@ -1,6 +1,6 @@
 # nshkrdotcom/ds_ex
 
-⭐ 18 · Elixir · MIT · 推送 2026-08-27 · [GitHub](https://github.com/nshkrdotcom/ds_ex) · 组织维护
+⭐ 18 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/ds_ex) · 组织维护
 
 **DSPEx（Elixir 版 DSPy）的组件缺口清单文档**
 

@@ -1,6 +1,6 @@
 # mims-harvard/MT-InfoSeek
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mims-harvard/MT-InfoSeek) · [官网](http://zitniklab.hms.harvard.edu/MT-InfoSeek/) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/mims-harvard/MT-InfoSeek) · [官网](http://zitniklab.hms.harvard.edu/MT-InfoSeek/) · 组织维护
 
 **评测 LLM 多轮信息索取能力的基准：数据集+评测代码**
 

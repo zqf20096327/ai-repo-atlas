@@ -1,6 +1,6 @@
 # ai-glimpse/toyllm
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ai-glimpse/toyllm) · [官网](https://ai-glimpse.github.io/toyllm/) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ai-glimpse/toyllm) · [官网](https://ai-glimpse.github.io/toyllm/) · 个人维护
 
 **从零实现学习 LLM 的教育项目：GPT-2 训练与推理**
 

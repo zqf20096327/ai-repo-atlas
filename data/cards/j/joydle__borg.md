@@ -1,6 +1,6 @@
 # joydle/borg
 
-⭐ 112 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/joydle/borg) · [官网](https://joydle.github.io/borg/) · 个人维护
+⭐ 113 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/joydle/borg) · [官网](https://joydle.github.io/borg/) · 个人维护
 
 **面向 Rust 开发者的监督式 agent 运行时，编排可恢复的 LLM 流水线**
 

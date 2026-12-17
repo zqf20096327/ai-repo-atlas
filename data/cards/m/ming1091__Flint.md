@@ -1,6 +1,6 @@
 # ming1091/Flint
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ming1091/Flint) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ming1091/Flint) · 个人维护 · 中文 README
 
 **本地优先的个人 AI skills 资产管理器：统一管理与部署技能**
 

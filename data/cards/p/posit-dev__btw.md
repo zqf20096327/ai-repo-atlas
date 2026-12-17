@@ -1,6 +1,6 @@
 # posit-dev/btw
 
-⭐ 150 · R · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/posit-dev/btw) · [官网](https://posit-dev.github.io/btw/) · 组织维护
+⭐ 149 · R · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/posit-dev/btw) · [官网](https://posit-dev.github.io/btw/) · 组织维护
 
 **R 与 LLM 连接工具包：为 R 会话提供上下文与 AI 助手**
 

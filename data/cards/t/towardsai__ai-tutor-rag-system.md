@@ -1,6 +1,6 @@
 # towardsai/ai-tutor-rag-system
 
-⭐ 243 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/towardsai/ai-tutor-rag-system) · [官网](https://academy.towardsai.net/courses/beginner-to-advanced-llm-dev) · 组织维护
+⭐ 243 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/towardsai/ai-tutor-rag-system) · [官网](https://academy.towardsai.net/courses/beginner-to-advanced-llm-dev) · 组织维护
 
 **RAG 课程配套 Jupyter 教学笔记本合集**
 

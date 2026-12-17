@@ -1,6 +1,6 @@
 # appautomaton/v0-chat-2api
 
-⭐ 13 · TypeScript · 推送 2026-03-06 · [GitHub](https://github.com/appautomaton/v0-chat-2api) · 个人维护
+⭐ 12 · TypeScript · 推送 2026-03-06 · [GitHub](https://github.com/appautomaton/v0-chat-2api) · 个人维护
 
 **将 Vercel v0 聊天封装为本地 OpenAI 兼容 API 的代理**
 

@@ -1,6 +1,6 @@
 # Drakkar-Software/OctoBot-Script
 
-⭐ 50 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Drakkar-Software/OctoBot-Script) · [官网](https://www.octobot.cloud/guides/octobot-script?utm_source=github&utm_medium=dk&utm_campaign=regular_open_source_content&utm_content=octobot_script_project_description_link) · 组织维护
+⭐ 50 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Drakkar-Software/OctoBot-Script) · [官网](https://www.octobot.cloud/guides/octobot-script?utm_source=github&utm_medium=dk&utm_campaign=regular_open_source_content&utm_content=octobot_script_project_description_link) · 组织维护
 
 **OctoBot 出品的 Python 量化交易回测脚本框架**
 

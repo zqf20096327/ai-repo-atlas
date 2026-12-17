@@ -1,6 +1,6 @@
 # NVIDIA/cosmos-framework
 
-⭐ 700 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/cosmos-framework) · [官网](https://nvidia.github.io/cosmos-framework/) · 组织维护
+⭐ 701 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/cosmos-framework) · [官网](https://nvidia.github.io/cosmos-framework/) · 组织维护
 
 **面向 Physical AI 研究者的世界模型训练与推理框架**
 

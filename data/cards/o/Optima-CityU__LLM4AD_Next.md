@@ -1,6 +1,6 @@
 # Optima-CityU/LLM4AD_Next
 
-⭐ 714 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/Optima-CityU/LLM4AD_Next) · [官网](https://llm4ad-next.cn) · 组织维护 · 中文 README
+⭐ 715 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/Optima-CityU/LLM4AD_Next) · [官网](https://llm4ad-next.cn) · 组织维护 · 中文 README
 
 **让研究者用一条命令从问题描述生成可运行的进化算法搜索**
 

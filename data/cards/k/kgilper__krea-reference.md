@@ -1,6 +1,6 @@
 # kgilper/krea-reference
 
-⭐ 23 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kgilper/krea-reference) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kgilper/krea-reference) · 个人维护
 
 **用参考图引导 Krea 2 生成的 ComfyUI 自定义节点集**
 

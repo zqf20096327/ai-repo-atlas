@@ -1,6 +1,6 @@
 # microsoft/MCP-Server-and-PostgreSQL-Sample-Retail
 
-⭐ 22 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/MCP-Server-and-PostgreSQL-Sample-Retail) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/MCP-Server-and-PostgreSQL-Sample-Retail) · 组织维护
 
 **微软零售销售 MCP 服务器示例：教开发者构建数据库接入的 MCP 服务**
 

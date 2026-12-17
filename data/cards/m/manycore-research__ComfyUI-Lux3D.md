@@ -1,6 +1,6 @@
 # manycore-research/ComfyUI-Lux3D
 
-⭐ 152 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/manycore-research/ComfyUI-Lux3D) · 组织维护 · 中文 README
+⭐ 153 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/manycore-research/ComfyUI-Lux3D) · 组织维护 · 中文 README
 
 **为 ComfyUI 用户提供图/文生 3D 与 3D 后处理的节点扩展**
 

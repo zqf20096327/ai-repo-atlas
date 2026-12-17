@@ -1,6 +1,6 @@
 # nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System
 
-⭐ 14 · Python · 推送 2026-07-20 · [GitHub](https://github.com/nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System) · 个人维护
+⭐ 16 · Python · 推送 2026-07-20 · [GitHub](https://github.com/nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System) · 个人维护
 
 **基于卫星影像的滑坡检测与早期预警系统**
 

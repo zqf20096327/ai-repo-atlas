@@ -1,6 +1,6 @@
 # fzn0x/watchtower
 
-⭐ 227 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/fzn0x/watchtower) · [官网](https://fzn0x.github.io/watchtower/) · 个人维护
+⭐ 228 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/fzn0x/watchtower) · [官网](https://fzn0x.github.io/watchtower/) · 个人维护
 
 **面向授权测试者的 LLM Agent 渗透测试自动化 CLI**
 

@@ -1,6 +1,6 @@
 # mianwtt/prism
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mianwtt/prism) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mianwtt/prism) · 个人维护 · 中文 README
 
 **给决策者一个带依据可推演 What-if 分支的多 Agent 研究工具**
 

@@ -1,6 +1,6 @@
 # weaviate/typescript-client
 
-⭐ 103 · TypeScript · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/weaviate/typescript-client) · [官网](https://docs.weaviate.io/weaviate/client-libraries/typescript) · 组织维护
+⭐ 103 · TypeScript · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/weaviate/typescript-client) · [官网](https://docs.weaviate.io/weaviate/client-libraries/typescript) · 组织维护
 
 **Weaviate 向量数据库的官方 TypeScript 客户端**
 

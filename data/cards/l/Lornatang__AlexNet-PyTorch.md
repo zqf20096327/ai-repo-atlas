@@ -1,6 +1,6 @@
 # Lornatang/AlexNet-PyTorch
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Lornatang/AlexNet-PyTorch) · 个人维护 · 中文 README
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Lornatang/AlexNet-PyTorch) · 个人维护 · 中文 README
 
 **AlexNet 的 PyTorch 复现：供开发者训练与图像分类推理**
 

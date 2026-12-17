@@ -1,6 +1,6 @@
 # alexrozanski/LlamaChat
 
-⭐ 1,498 · Swift · MIT · 推送 2026-06-17 · [GitHub](https://github.com/alexrozanski/LlamaChat) · [官网](https://llamachat.app) · 个人维护
+⭐ 1,499 · Swift · MIT · 推送 2026-06-17 · [GitHub](https://github.com/alexrozanski/LlamaChat) · [官网](https://llamachat.app) · 个人维护
 
 **在 Mac 上本地对话 LLaMA/Alpaca/GPT4All 模型的原生应用**
 

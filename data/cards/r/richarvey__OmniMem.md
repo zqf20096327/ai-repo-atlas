@@ -1,6 +1,6 @@
 # richarvey/OmniMem
 
-⭐ 110 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/richarvey/OmniMem) · [官网](https://omnimem.org) · 个人维护
+⭐ 111 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/richarvey/OmniMem) · [官网](https://omnimem.org) · 个人维护
 
 **为 AI agent 提供跨会话持久语义记忆的自托管 MCP 服务器**
 

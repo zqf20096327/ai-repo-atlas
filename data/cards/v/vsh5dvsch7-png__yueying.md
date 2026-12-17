@@ -1,6 +1,6 @@
 # vsh5dvsch7-png/yueying
 
-⭐ 15 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/vsh5dvsch7-png/yueying) · [官网](https://pypi.org/project/yueying/) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/vsh5dvsch7-png/yueying) · [官网](https://pypi.org/project/yueying/) · 个人维护 · 中文 README
 
 **让 AI 看视频的 MCP 服务器：本地/链接视频转时间戳转录与关键帧**
 

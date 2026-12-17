@@ -1,6 +1,6 @@
 # Leaf48/YOLO-Models-For-Valorant
 
-⭐ 87 · 推送 2026-01-07 · [GitHub](https://github.com/Leaf48/YOLO-Models-For-Valorant) · 个人维护
+⭐ 88 · 推送 2026-01-07 · [GitHub](https://github.com/Leaf48/YOLO-Models-For-Valorant) · 个人维护
 
 **面向 Valorant 游戏的 YOLOv5/YOLOv7 检测模型集**
 

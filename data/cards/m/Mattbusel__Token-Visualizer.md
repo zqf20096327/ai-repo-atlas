@@ -1,6 +1,6 @@
 # Mattbusel/Token-Visualizer
 
-⭐ 11 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Mattbusel/Token-Visualizer) · [官网](https://mattbusel.github.io/Token-Visualizer/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattbusel/Token-Visualizer) · [官网](https://mattbusel.github.io/Token-Visualizer/) · 个人维护
 
 **给 prompt 编写者的免费 token 计数 CLI，标出可删减内容**
 

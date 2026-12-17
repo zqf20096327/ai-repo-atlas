@@ -1,6 +1,6 @@
 # simonlin1212/TradingAgents-astock
 
-⭐ 4,220 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/TradingAgents-astock) · [官网](https://arxiv.org/pdf/2412.20138) · 个人维护 · 中文 README
+⭐ 4,236 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/TradingAgents-astock) · [官网](https://arxiv.org/pdf/2412.20138) · 个人维护 · 中文 README
 
 **面向A股投资者的多Agent投研分析框架**
 

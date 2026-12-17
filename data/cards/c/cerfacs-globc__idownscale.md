@@ -1,6 +1,6 @@
 # cerfacs-globc/idownscale
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cerfacs-globc/idownscale) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/cerfacs-globc/idownscale) · 组织维护
 
 **科研用气候降尺度工具：从粗分辨率 GCM 场生成公里级气候产品**
 

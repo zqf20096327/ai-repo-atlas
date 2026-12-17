@@ -1,6 +1,6 @@
 # GoldenLoaf24h/browserpaw
 
-⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · [官网](https://chromewebstore.google.com/detail/browserpaw/kdghgnagnmhiajodpddfjelnfcdmdkac) · 个人维护 · 中文 README
+⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · [官网](https://chromewebstore.google.com/detail/browserpaw/kdghgnagnmhiajodpddfjelnfcdmdkac) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 CLI 控制本机真实 Chrome 会话的桥接工具**
 

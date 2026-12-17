@@ -1,6 +1,6 @@
 # loks666/get_jobs
 
-⭐ 10,202 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/loks666/get_jobs) · [官网](https://loks666.github.io/get_jobs/) · 个人维护 · 中文 README
+⭐ 10,240 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/loks666/get_jobs) · [官网](https://loks666.github.io/get_jobs/) · 个人维护 · 中文 README
 
 **自动投简历脚本：多平台求职投递工具**
 

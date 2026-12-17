@@ -1,6 +1,6 @@
 # daobataotie/CAD-MCP
 
-⭐ 784 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/daobataotie/CAD-MCP) · 个人维护 · 中文 README
+⭐ 790 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/daobataotie/CAD-MCP) · 个人维护 · 中文 README
 
 **MCP 服务器：让 AI 客户端经自然语言操控 CAD 绘图**
 

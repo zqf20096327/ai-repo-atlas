@@ -1,6 +1,6 @@
 # Mattbusel/llm-cpp
 
-⭐ 14 · C++ · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Mattbusel/llm-cpp) · [官网](https://mattbusel.github.io/llm-cpp/) · 个人维护 · 中文 README
+⭐ 14 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattbusel/llm-cpp) · [官网](https://mattbusel.github.io/llm-cpp/) · 个人维护 · 中文 README
 
 **单头文件 C++17 库集：在 C++ 应用中接入 OpenAI/Anthropic LLM 功能**
 

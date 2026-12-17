@@ -1,6 +1,6 @@
 # MieMieeeee/ComfyUI-Mie-Tela
 
-⭐ 158 · Python · 推送 2026-12-16 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
+⭐ 176 · Python · 推送 2026-12-17 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
 **ComfyUI 插件：通过 Tela 运行时生成 MiniMax H3 图像与带音轨视频**
 

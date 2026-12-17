@@ -1,6 +1,6 @@
 # ilkruglov/developing-ai-agents-skill
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ilkruglov/developing-ai-agents-skill) · 个人维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ilkruglov/developing-ai-agents-skill) · 个人维护
 
 **面向 Claude Code/Codex 的 AI Agent 设计调试评测 skill 插件**
 

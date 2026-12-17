@@ -1,6 +1,6 @@
 # asigatchov/fast-volleyball-tracking-inference
 
-⭐ 80 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/asigatchov/fast-volleyball-tracking-inference) · 个人维护
+⭐ 81 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/asigatchov/fast-volleyball-tracking-inference) · 个人维护
 
 **排球球体检测与追踪推理管线，CPU 实时输出坐标与集锦视频**
 

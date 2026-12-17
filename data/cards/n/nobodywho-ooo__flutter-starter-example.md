@@ -1,6 +1,6 @@
 # nobodywho-ooo/flutter-starter-example
 
-⭐ 21 · Dart · EUPL-1.2 · 推送 2026-12-14 · [GitHub](https://github.com/nobodywho-ooo/flutter-starter-example) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
+⭐ 21 · Dart · EUPL-1.2 · 推送 2026-12-17 · [GitHub](https://github.com/nobodywho-ooo/flutter-starter-example) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
 
 **NobodyWho 本地 LLM 库的 Flutter 示例启动应用**
 

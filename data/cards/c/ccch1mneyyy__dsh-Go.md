@@ -1,10 +1,10 @@
 # ccch1mneyyy/dsh-Go
 
-⭐ 57,598 · Dart · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
+⭐ 61,400 · Dart · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的三端移动客户端，本机或遥控电脑运行 AI agent**
+**手机端运行与遥控编码 agent 的多平台社区客户端**
 
-基于 DeepSeek Harness 构建的社区非官方移动客户端，支持 Android、iOS 与鸿蒙。内置本机引擎（Android 含 Ubuntu 环境），也可经 SSH 或 DSH Remote 切换到电脑/服务器上的 DSH 实例。功能覆盖多模型与第三方渠道、语音输入与通话、流式交互卡片、插件市场与 MCP 服务器管理、飞书/钉钉/Notion 等连接器、手机操控（读屏点按）、酒馆角色卡与桌宠（可精简收起）。安装包从 GitHub Releases 及官网分发，iOS/鸿蒙需自签安装；模型请求由用户配置的提供方计费。
+面向 DeepSeek Harness 及多种编码 agent 的社区客户端，覆盖 Android/iOS/HarmonyOS/Windows。手机本地捆绑 DSH 运行时，也可经 SSH、DSH Remote 或 LAN 网关连接远程主机；同一 UI 内切换 Claude Code、Codex、Gemini CLI 等 agent 与自定义 ACP agent。附带 Agent Hive 多设备协同地图、Live2D 陪伴房间、插件市场与 MCP 管理。提供各平台安装包，也支持从源码构建；核心代码 AGPL-3.0，sdk/examples 为 MIT。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三端内置本机引擎，免 Root；SSH/DSH Remote 遥控电脑上的 DSH
-- 支持 DeepSeek 及任意 OpenAI 兼容第三方渠道，多模型切换
-- 内置插件市场与 MCP 服务器管理，支持飞书/企业微信/钉钉/Notion 连接器
-- 手机操控：读屏点按辅助操作，敏感操作默认拦截交还用户
+- Android 本地捆绑 DSH 0.3.0-rc.2 运行时，可切换 SSH/Remote/LAN 网关远程模式
+- 同一 UI 内切换 DSH、Claude Code、Codex、Gemini CLI 等多种 agent 及自定义 ACP agent
+- Agent Hive 将手机/PC/服务器上的 agent 置于同一蜂窝地图，支持任务板与逐席位权限
+- 内置插件市场、飞书/企微/钉钉/Notion/Linear 连接器与 MCP 服务器管理
 
 ## 适用场景
 
-- 在手机上运行 DeepSeek coding agent 处理编码任务
-- 远程接管并遥控电脑/服务器上的 DSH 会话
-- 通过第三方 OpenAI 兼容渠道使用自己的模型账户
-- 用手机操控功能让 agent 辅助操作手机
+- 在手机上直接与本机或远程电脑上的编码 agent 对话
+- 多台设备上的 agent 统一在一个界面里协同分配任务
+- 通过 SSH 遥控未安装 DSH 的机器执行 agent 任务
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `GUI 自动化` `模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L88: DSH Go 是基于 DeepSeek Harness 构建的社区非官方移动客户端，完整支持 **Android、iOS 与鸿蒙**（内置 DSH `0.3.0-rc.2` 引擎；模型请求由你配置的提供方处理）。
-> L90: - **本机运行与远程遥控**：三端均内置本机引擎（Android 含 Ubuntu 环境，iOS / 鸿蒙支持可选 Linux），也可通过 SSH 或李国宝老师开发的 DSHarness Remote 随时切到电脑、服务器上的 
-> L111: 没有关系。DSH Go 是免费开源的社区非官方客户端，基于 DeepSeek Harness 构建。App 本身不收费；模型请求发给你配置的模型提供方（DeepSeek 官方或第三方兼容渠道），需要联网并按你在提供方的账户计费。
+> L5:  A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows (user guide
+> L23:  Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Cod
+> L53: - **Local or remote:** Bundles DSH `0.3.0-rc.2` locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linu
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `343402358a38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fd4709342166` · [字段定义](../../DATASET.md)*

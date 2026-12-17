@@ -1,6 +1,6 @@
 # ziui1008/agent-edge-bridge
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ziui1008/agent-edge-bridge) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ziui1008/agent-edge-bridge) · 个人维护 · 中文 README
 
 **让多个 AI Agent 共用本地已登录 Edge/Chrome 的 MCP 桥**
 

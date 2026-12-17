@@ -1,6 +1,6 @@
 # happytunesai/MidiEditor_AI
 
-⭐ 31 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 组织维护
+⭐ 32 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 组织维护
 
 **给音乐创作者的自然语言 MIDI 编辑器，内置 MidiPilot AI 副驾**
 

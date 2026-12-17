@@ -1,6 +1,6 @@
 # HeliosDatabase/HeliosDB-Nano
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HeliosDatabase/HeliosDB-Nano) · [官网](https://www.heliosdb.com) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/HeliosDatabase/HeliosDB-Nano) · [官网](https://www.heliosdb.com) · 组织维护
 
 **Rust 单二进制数据库：兼容 PG/MySQL，含向量、BM25、分支与 MCP**
 

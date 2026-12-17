@@ -1,6 +1,6 @@
 # yzsind/wodenbase
 
-⭐ 421 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
+⭐ 461 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
 
 **给 AI Agent 与 HTAP 场景使用的 MySQL 兼容 Rust 数据库**
 

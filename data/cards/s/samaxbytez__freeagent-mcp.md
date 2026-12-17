@@ -1,6 +1,6 @@
 # samaxbytez/freeagent-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/samaxbytez/freeagent-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/samaxbytez/freeagent-mcp) · 个人维护
 
 **给 MCP 客户端接入 FreeAgent 会计 API 的本地服务器（85 个工具）**
 

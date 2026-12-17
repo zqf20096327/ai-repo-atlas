@@ -1,6 +1,6 @@
 # spring-ai-community/spring-ai-playground
 
-⭐ 149 · Java · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/spring-ai-community/spring-ai-playground) · [官网](https://spring-ai-community.github.io/spring-ai-playground/) · 组织维护
+⭐ 149 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/spring-ai-community/spring-ai-playground) · [官网](https://spring-ai-community.github.io/spring-ai-playground/) · 组织维护
 
 **本地安全构建与运行 MCP 工具的桌面应用**
 

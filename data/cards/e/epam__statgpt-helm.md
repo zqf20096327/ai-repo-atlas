@@ -1,6 +1,6 @@
 # epam/statgpt-helm
 
-⭐ 14 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/epam/statgpt-helm) · [官网](https://statgpt.dialx.ai) · 组织维护
+⭐ 14 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/epam/statgpt-helm) · [官网](https://statgpt.dialx.ai) · 组织维护
 
 **StatGPT 的 Helm Chart 部署仓库：Kubernetes 安装图表**
 

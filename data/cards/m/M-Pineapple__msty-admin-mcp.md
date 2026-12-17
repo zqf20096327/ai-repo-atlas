@@ -1,6 +1,6 @@
 # M-Pineapple/msty-admin-mcp
 
-⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/M-Pineapple/msty-admin-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/msty-admin-mcp) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/M-Pineapple/msty-admin-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/msty-admin-mcp) · 个人维护
 
 **管理 Msty Studio Desktop 的 MCP 服务器，含 56 个管理工具**
 

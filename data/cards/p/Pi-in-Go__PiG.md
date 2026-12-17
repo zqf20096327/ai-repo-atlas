@@ -1,6 +1,6 @@
 # Pi-in-Go/PiG
 
-⭐ 971 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
+⭐ 973 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
 **Go 实现的 Pi 终端编程代理：单二进制、免 Node.js**
 

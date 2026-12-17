@@ -1,6 +1,6 @@
 # Degiacomi-Lab/molearn
 
-⭐ 52 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Degiacomi-Lab/molearn) · [官网](https://degiacomi.org/software/molearn/) · 组织维护
+⭐ 52 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Degiacomi-Lab/molearn) · [官网](https://degiacomi.org/software/molearn/) · 组织维护
 
 **面向科研的蛋白质构象生成机器学习 Python 库**
 

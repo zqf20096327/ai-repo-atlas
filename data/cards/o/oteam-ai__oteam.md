@@ -1,6 +1,6 @@
 # oteam-ai/oteam
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/oteam-ai/oteam) · [官网](oteam.ai) · 组织维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/oteam-ai/oteam) · [官网](oteam.ai) · 组织维护 · 中文 README
 
 **团队共享的多用户多 Agent 自托管 AI 工作台**
 

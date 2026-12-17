@@ -1,6 +1,6 @@
 # helloianneo/ian-xhs-carousel
 
-⭐ 371 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/ian-xhs-carousel) · [官网](https://www.ianneo.xyz) · 个人维护 · 中文 README
+⭐ 372 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/ian-xhs-carousel) · [官网](https://www.ianneo.xyz) · 个人维护 · 中文 README
 
 **给内容创作者把文章排版成小红书 3:4 图文的 Claude Code Skill**
 

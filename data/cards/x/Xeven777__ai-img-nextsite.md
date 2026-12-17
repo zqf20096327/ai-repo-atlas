@@ -1,6 +1,6 @@
 # Xeven777/ai-img-nextsite
 
-⭐ 17 · TypeScript · 推送 2025-12-24 · [GitHub](https://github.com/Xeven777/ai-img-nextsite) · [官网](https://img-gen7.netlify.app/) · 个人维护
+⭐ 16 · TypeScript · 推送 2025-12-24 · [GitHub](https://github.com/Xeven777/ai-img-nextsite) · [官网](https://img-gen7.netlify.app/) · 个人维护
 
 **Next.js AI 图像生成前端应用，支持 7 种文生图模型**
 

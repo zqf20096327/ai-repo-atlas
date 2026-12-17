@@ -1,6 +1,6 @@
 # Mocas-12/aura-vision
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Mocas-12/aura-vision) · [官网](https://aura-vision-beige.vercel.app) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Mocas-12/aura-vision) · [官网](https://aura-vision-beige.vercel.app) · 个人维护 · 中文 README
 
 **手机摄像头实时 AI 物体识别网页应用，赛博朋克 UI**
 

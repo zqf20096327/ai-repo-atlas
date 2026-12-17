@@ -1,6 +1,6 @@
 # microsoft/Genesia
 
-⭐ 10 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/Genesia) · 组织维护
+⭐ 11 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/Genesia) · 组织维护
 
 **给产品团队的 Persona Agent 合成用户研究 SDK/CLI**
 

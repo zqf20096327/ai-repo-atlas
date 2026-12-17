@@ -1,6 +1,6 @@
 # telekom/wurzel
 
-⭐ 28 · Python · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/telekom/wurzel) · [官网](https://telekom.github.io/wurzel/) · 组织维护
+⭐ 28 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/telekom/wurzel) · [官网](https://telekom.github.io/wurzel/) · 组织维护
 
 **面向 RAG 系统的 Python ETL 管道框架**
 

@@ -1,6 +1,6 @@
 # yhsure/riemannian-generative-decoder
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-04-28 · [GitHub](https://github.com/yhsure/riemannian-generative-decoder) · [官网](https://openreview.net/forum?id=vuPMXg1FDT) · 组织维护
+⭐ 24 · Jupyter Notebook · MIT · 推送 2026-04-28 · [GitHub](https://github.com/yhsure/riemannian-generative-decoder) · [官网](https://openreview.net/forum?id=vuPMXg1FDT) · 组织维护
 
 **流形上表示学习研究代码：仅用解码器学习流形值隐变量**
 

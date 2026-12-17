@@ -1,6 +1,6 @@
 # drt-hub/drt
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
 
 **面向 code-first 数据栈的反向 ETL：仓库数据写回业务工具**
 

@@ -1,6 +1,6 @@
 # rshankras/SwiftShip
 
-⭐ 15 · Shell · 推送 2026-12-06 · [GitHub](https://github.com/rshankras/SwiftShip) · 个人维护
+⭐ 15 · Shell · 推送 2026-12-17 · [GitHub](https://github.com/rshankras/SwiftShip) · 个人维护
 
 **基于 Claude Code 的 iOS/macOS 应用规格驱动开发命令集**
 

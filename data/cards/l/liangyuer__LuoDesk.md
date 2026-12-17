@@ -1,6 +1,6 @@
 # liangyuer/LuoDesk
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/liangyuer/LuoDesk) · 个人维护 · 中文 README
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/liangyuer/LuoDesk) · 个人维护 · 中文 README
 
 **把 Android 平板变成 Windows 电脑的 AI Agent 中枢与逐字歌词台**
 

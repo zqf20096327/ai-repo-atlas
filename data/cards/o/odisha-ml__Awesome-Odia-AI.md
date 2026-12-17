@@ -1,6 +1,6 @@
 # odisha-ml/Awesome-Odia-AI
 
-⭐ 11 · Python · CC-BY-4.0 · 推送 2026-12-14 · [GitHub](https://github.com/odisha-ml/Awesome-Odia-AI) · [官网](https://www.openodia.com/tools) · 组织维护
+⭐ 11 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/odisha-ml/Awesome-Odia-AI) · [官网](https://www.openodia.com/tools) · 组织维护
 
 **奥里亚语 AI 资源策展清单：收录 NLP、数据集与 LLM 资源**
 

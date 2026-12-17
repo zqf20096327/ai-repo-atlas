@@ -1,6 +1,6 @@
 # odysa/mini-claw-code
 
-⭐ 29 · Rust · MIT · 推送 2026-04-22 · [GitHub](https://github.com/odysa/mini-claw-code) · [官网](https://odysa.github.io/mini-claw-code/) · 个人维护 · 中文 README
+⭐ 30 · Rust · MIT · 推送 2026-04-22 · [GitHub](https://github.com/odysa/mini-claw-code) · [官网](https://odysa.github.io/mini-claw-code/) · 个人维护 · 中文 README
 
 **用 Rust 从零构建编程 agent 的教程书（18 章测试驱动）**
 

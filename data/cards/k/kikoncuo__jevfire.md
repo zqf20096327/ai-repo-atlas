@@ -1,6 +1,6 @@
 # kikoncuo/jevfire
 
-⭐ 77 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/kikoncuo/jevfire) · [官网](https://kikoncuo.github.io/jevfire/learn.html) · 个人维护
+⭐ 77 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kikoncuo/jevfire) · [官网](https://kikoncuo.github.io/jevfire/learn.html) · 个人维护
 
 **为开发者提供基于 vLLM 的并行字段决策打分层**
 

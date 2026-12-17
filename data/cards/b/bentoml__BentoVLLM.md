@@ -1,6 +1,6 @@
 # bentoml/BentoVLLM
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/BentoVLLM) · 组织维护
+⭐ 175 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bentoml/BentoVLLM) · 组织维护
 
 **用 vLLM 与 BentoML 自托管部署开源 LLM 的示例集**
 

@@ -1,6 +1,6 @@
 # saxenauts/syke
 
-⭐ 60 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/saxenauts/syke) · [官网](https://dev.mysyke.com) · 组织维护
+⭐ 60 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/saxenauts/syke) · [官网](https://dev.mysyke.com) · 组织维护
 
 **给 AI agent 用户的本地记忆代理：跨工具汇合记忆供 agent 调用**
 

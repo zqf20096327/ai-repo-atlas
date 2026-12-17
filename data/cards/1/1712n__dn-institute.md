@@ -1,6 +1,6 @@
 # 1712n/dn-institute
 
-⭐ 48 · HTML · Unlicense · 推送 2026-10-15 · [GitHub](https://github.com/1712n/dn-institute) · [官网](http://dn.institute/) · 组织维护
+⭐ 49 · HTML · Unlicense · 推送 2026-10-15 · [GitHub](https://github.com/1712n/dn-institute) · [官网](http://dn.institute/) · 组织维护
 
 **分布式网络研究所的挑战/赏金任务招募页（含 LLM 风险建模研究）**
 

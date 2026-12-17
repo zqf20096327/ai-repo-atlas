@@ -1,6 +1,6 @@
 # tersekmatija/eWaSR
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/tersekmatija/eWaSR) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/tersekmatija/eWaSR) · 组织维护
 
 **面向嵌入式计算的海上障碍物检测网络 PyTorch 实现**
 

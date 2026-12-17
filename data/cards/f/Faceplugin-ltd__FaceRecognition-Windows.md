@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-Windows
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-Windows) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-Windows) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **给需要本地人脸识别的开发者提供离线 1:1/1:N 识别的 Windows SDK**
 

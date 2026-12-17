@@ -1,6 +1,6 @@
 # vorojar/AgentClaw
 
-⭐ 36 · TypeScript · 推送 2026-09-27 · [GitHub](https://github.com/vorojar/AgentClaw) · [官网](https://weread.qq.com/book-detail?type=1&senderVid=7701559&v=fff327a0813abb7d8g019f2a) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · 推送 2026-09-27 · [GitHub](https://github.com/vorojar/AgentClaw) · [官网](https://weread.qq.com/book-detail?type=1&senderVid=7701559&v=fff327a0813abb7d8g019f2a) · 个人维护 · 中文 README
 
 **个人 AI 助理 + Agent 托管平台，多渠道接入、工具与记忆调度**
 

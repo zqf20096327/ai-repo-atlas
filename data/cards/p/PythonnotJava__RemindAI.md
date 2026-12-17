@@ -1,6 +1,6 @@
 # PythonnotJava/RemindAI
 
-⭐ 202 · Dart · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PythonnotJava/RemindAI) · [官网](https://www.robot-shadow.cn/extend/remindai/) · 个人维护 · 中文 README
+⭐ 202 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PythonnotJava/RemindAI) · [官网](https://www.robot-shadow.cn/extend/remindai/) · 个人维护 · 中文 README
 
 **桌面 AI 工作台：接模型、装技能、连 MCP、建持久记忆**
 

@@ -1,6 +1,6 @@
 # MacPaw/macapptree
 
-⭐ 71 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/MacPaw/macapptree) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/MacPaw/macapptree) · 组织维护
 
 **提取 macOS 应用无障碍树为 JSON 的 Python 库，供 UI 自动化使用**
 

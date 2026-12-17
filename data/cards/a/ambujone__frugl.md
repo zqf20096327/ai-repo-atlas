@@ -1,6 +1,6 @@
 # ambujone/frugl
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
 
 **在低内存设备上微调与运行 LLM 的语言与编译器**
 

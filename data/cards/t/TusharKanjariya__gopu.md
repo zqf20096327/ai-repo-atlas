@@ -1,6 +1,6 @@
 # TusharKanjariya/gopu
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/TusharKanjariya/gopu) · [官网](https://gopu.tusharkanjariya.me/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/TusharKanjariya/gopu) · [官网](https://gopu.tusharkanjariya.me/) · 个人维护
 
 **Windows 本地优先桌面助手：按键读写屏幕记忆并润色文本**
 

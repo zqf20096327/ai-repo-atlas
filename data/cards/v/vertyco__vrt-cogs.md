@@ -1,6 +1,6 @@
 # vertyco/vrt-cogs
 
-⭐ 86 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vertyco/vrt-cogs) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vertyco/vrt-cogs) · 个人维护
 
 **Red-DiscordBot 的实用与娱乐功能插件集（cogs）**
 

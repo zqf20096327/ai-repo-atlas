@@ -1,6 +1,6 @@
 # google-deepmind/simply
 
-⭐ 594 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-deepmind/simply) · 组织维护
+⭐ 594 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/simply) · 组织维护
 
 **供人与 AI agent 快速迭代 LLM 前沿研究的极简 JAX 研究代码库**
 

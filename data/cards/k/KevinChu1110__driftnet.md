@@ -1,6 +1,6 @@
 # KevinChu1110/driftnet
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
 
 **把聊天里分享的链接自动归类、摘要、可搜索的本地收藏目录**
 

@@ -1,6 +1,6 @@
 # florencejt/fusilli
 
-⭐ 204 · Python · AGPL-3.0 · 推送 2026-07-30 · [GitHub](https://github.com/florencejt/fusilli) · [官网](https://fusilli.readthedocs.io/en/latest/) · 组织维护
+⭐ 204 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/florencejt/fusilli) · [官网](https://fusilli.readthedocs.io/en/latest/) · 组织维护
 
 **给科研者的多模态数据融合方法比较与训练库**
 

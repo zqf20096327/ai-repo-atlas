@@ -1,6 +1,6 @@
 # chrisryugj/lexdiff
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/chrisryugj/lexdiff) · [官网](https://lexdiff.gomdori.app) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/chrisryugj/lexdiff) · [官网](https://lexdiff.gomdori.app) · 个人维护
 
 **韩国法令自然语言问答搜索服务，附原文依据与新旧条文对比**
 

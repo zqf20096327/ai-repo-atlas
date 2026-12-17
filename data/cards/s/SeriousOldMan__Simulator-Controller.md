@@ -1,6 +1,6 @@
 # SeriousOldMan/Simulator-Controller
 
-⭐ 470 · AutoHotkey · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
+⭐ 471 · AutoHotkey · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
 
 **为模拟赛车玩家提供 AI 车队助手：工程师/策略/教练**
 

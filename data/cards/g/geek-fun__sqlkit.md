@@ -1,6 +1,6 @@
 # geek-fun/sqlkit
 
-⭐ 224 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
+⭐ 220 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
 
 **面向开发者的桌面数据库 GUI 客户端，内置 AI 助手与 MCP 服务**
 

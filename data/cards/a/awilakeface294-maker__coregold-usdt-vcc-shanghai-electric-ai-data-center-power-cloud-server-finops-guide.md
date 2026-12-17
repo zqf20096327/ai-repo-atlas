@@ -1,6 +1,6 @@
 # awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide
 
-⭐ 18 · 推送 2026-12-14 · [GitHub](https://github.com/awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 47 · 推送 2026-12-14 · [GitHub](https://github.com/awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向云构建者的 CoreGold 虚拟卡开卡与 USDT 充值教程**
 

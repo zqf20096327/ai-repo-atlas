@@ -1,6 +1,6 @@
 # Gourieff/ComfyUI-ReActor
 
-⭐ 1,427 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Gourieff/ComfyUI-ReActor) · 个人维护
+⭐ 1,428 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Gourieff/ComfyUI-ReActor) · 个人维护
 
 **给 ComfyUI 用户的换脸扩展节点集（SFW）**
 

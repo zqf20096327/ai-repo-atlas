@@ -1,6 +1,6 @@
 # amazinglvxw/enso-os
 
-⭐ 96 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/amazinglvxw/enso-os) · [官网](https://github.com/amazinglvxw/enso-os/releases/tag/v0.7.0) · 个人维护 · 中文 README
+⭐ 97 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/amazinglvxw/enso-os) · [官网](https://github.com/amazinglvxw/enso-os/releases/tag/v0.7.0) · 个人维护 · 中文 README
 
 **给 AI agent 加纪律层的插件：错误学习、主动遗忘、主动问责挑战**
 

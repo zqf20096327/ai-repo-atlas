@@ -1,6 +1,6 @@
 # longyijdos/hi-shell
 
-⭐ 19 · Go · MIT · 推送 2026-09-26 · [GitHub](https://github.com/longyijdos/hi-shell) · 个人维护
+⭐ 20 · Go · MIT · 推送 2026-09-26 · [GitHub](https://github.com/longyijdos/hi-shell) · 个人维护
 
 **zsh 插件：自然语言生成 shell 命令，以 ghost text 呈现**
 

@@ -1,6 +1,6 @@
 # cdslaborg/paramonte
 
-⭐ 307 · Fortran · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/cdslaborg/paramonte) · [官网](https://www.cdslab.org/paramonte) · 组织维护
+⭐ 308 · Fortran · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/cdslaborg/paramonte) · [官网](https://www.cdslab.org/paramonte) · 组织维护
 
 **多语言串行/并行 Monte Carlo 采样与机器学习科学推断库**
 

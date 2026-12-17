@@ -1,6 +1,6 @@
 # so-keyldzn/oxyn
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/so-keyldzn/oxyn) · [官网](https://oxyn.keyldzn.dev/) · 个人维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/so-keyldzn/oxyn) · [官网](https://oxyn.keyldzn.dev/) · 个人维护
 
 **面向数据专业人士的本地数据库工作区，AI 辅助理解库表与查询**
 

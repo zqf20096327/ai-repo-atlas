@@ -1,6 +1,6 @@
 # ahwurm/localharness
 
-⭐ 87 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
 
 **面向本地 LLM 的开源自托管 agent 运行框架**
 

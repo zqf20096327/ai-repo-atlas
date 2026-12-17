@@ -1,6 +1,6 @@
 # OpenRouterTeam/tool-bench
 
-⭐ 3 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/OpenRouterTeam/tool-bench) · 组织维护
+⭐ 4 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/OpenRouterTeam/tool-bench) · 组织维护
 
 **面向 agent 的大规模工具调用确定性基准（30 服务/1,595 MCP 工具）**
 

@@ -1,6 +1,6 @@
 # ingStudiosOfficial/turtlebrowse
 
-⭐ 29 · Java · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/ingStudiosOfficial/turtlebrowse) · [官网](https://turtlebrowse.ingstudios.dev) · 组织维护
+⭐ 30 · Java · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/ingStudiosOfficial/turtlebrowse) · [官网](https://turtlebrowse.ingstudios.dev) · 组织维护
 
 **JVM 桌面浏览器，内置本地 agentic AI 与隐私功能**
 

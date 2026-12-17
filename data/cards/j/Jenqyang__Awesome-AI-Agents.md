@@ -1,6 +1,6 @@
 # Jenqyang/Awesome-AI-Agents
 
-⭐ 1,289 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/Jenqyang/Awesome-AI-Agents) · [官网](https://jenqyang.github.io/Awesome-AI-Agents/) · 个人维护
+⭐ 1,290 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/Jenqyang/Awesome-AI-Agents) · [官网](https://jenqyang.github.io/Awesome-AI-Agents/) · 个人维护
 
 **LLM 驱动的自主智能体开源项目清单**
 

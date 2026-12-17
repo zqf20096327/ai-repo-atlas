@@ -1,6 +1,6 @@
 # epam/ai-dial-ci
 
-⭐ 11 · Shell · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/epam/ai-dial-ci) · [官网](https://dialx.ai) · 组织维护
+⭐ 11 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/epam/ai-dial-ci) · [官网](https://dialx.ai) · 组织维护
 
 **AI DIAL 组件的 GitHub Actions 复用 CI 工作流集合**
 

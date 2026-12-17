@@ -1,6 +1,6 @@
 # MSNP1381/cache-cool
 
-⭐ 29 · Python · 推送 2026-05-08 · [GitHub](https://github.com/MSNP1381/cache-cool) · [官网](https://msnp1381.github.io) · 个人维护
+⭐ 30 · Python · 推送 2026-05-08 · [GitHub](https://github.com/MSNP1381/cache-cool) · [官网](https://msnp1381.github.io) · 个人维护
 
 **LLM API 缓存代理：缓存重复调用以降低延迟与费用**
 

@@ -1,6 +1,6 @@
 # NeejWeej/digress
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/NeejWeej/digress) · [官网](https://neejweej.github.io/digress/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NeejWeej/digress) · [官网](https://neejweej.github.io/digress/) · 个人维护
 
 **自托管的分支式学习聊天应用：高亮提问生成旁支**
 

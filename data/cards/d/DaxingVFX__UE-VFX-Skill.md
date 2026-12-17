@@ -1,6 +1,6 @@
 # DaxingVFX/UE-VFX-Skill
 
-⭐ 23 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/DaxingVFX/UE-VFX-Skill) · 组织维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DaxingVFX/UE-VFX-Skill) · 组织维护 · 中文 README
 
 **面向 UE5 Niagara 特效制作的 Claude Code/Codex 技能包**
 

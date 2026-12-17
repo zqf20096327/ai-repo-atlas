@@ -1,6 +1,6 @@
 # microsoft/edgeai-for-beginners
 
-⭐ 1,960 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/edgeai-for-beginners) · 组织维护 · 中文 README
+⭐ 1,963 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/edgeai-for-beginners) · 组织维护 · 中文 README
 
 **面向初学者的 Edge AI 课程：本地部署与模型优化教程**
 

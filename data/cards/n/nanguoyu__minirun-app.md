@@ -1,6 +1,6 @@
 # nanguoyu/minirun-app
 
-⭐ 75 · Swift · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护
+⭐ 75 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护
 
 **在 Mac/iPhone 上从 SSD 流式运行超大 LLM 的本地应用**
 

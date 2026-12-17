@@ -1,6 +1,6 @@
 # yjxhn/job-agent
 
-⭐ 14 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/yjxhn/job-agent) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/yjxhn/job-agent) · 个人维护 · 中文 README
 
 **面向求职者的 LLM 求职 Agent：搜岗、精排、简历定制与投递追踪**
 

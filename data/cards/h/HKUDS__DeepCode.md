@@ -1,6 +1,6 @@
 # HKUDS/DeepCode
 
-⭐ 16,929 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HKUDS/DeepCode) · [官网](http://arxiv.org/abs/2512.07921) · 组织维护 · 中文 README
+⭐ 16,935 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/DeepCode) · [官网](http://arxiv.org/abs/2512.07921) · 组织维护 · 中文 README
 
 **面向开发者的开源多智能体 Coding Agent 与本地服务**
 

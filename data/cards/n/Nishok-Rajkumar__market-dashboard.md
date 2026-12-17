@@ -1,6 +1,6 @@
 # Nishok-Rajkumar/market-dashboard
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Nishok-Rajkumar/market-dashboard) · [官网](https://nishok-rajkumar.github.io/market-dashboard/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Nishok-Rajkumar/market-dashboard) · [官网](https://nishok-rajkumar.github.io/market-dashboard/) · 个人维护
 
 **免费自动更新的印度股市仪表盘，含 AI 每日简报**
 

@@ -1,6 +1,6 @@
 # hieuphampm/Book-Collection
 
-⭐ 26 · 推送 2026-09-02 · [GitHub](https://github.com/hieuphampm/Book-Collection) · 个人维护
+⭐ 25 · 推送 2026-09-02 · [GitHub](https://github.com/hieuphampm/Book-Collection) · 个人维护
 
 **免费编程/AI/数据科学书籍的策展清单**
 

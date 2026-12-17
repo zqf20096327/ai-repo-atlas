@@ -1,6 +1,6 @@
 # toastmanAu/trellis-2-rocm-comfyui
 
-⭐ 11 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/toastmanAu/trellis-2-rocm-comfyui) · 个人维护
+⭐ 12 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/toastmanAu/trellis-2-rocm-comfyui) · 个人维护
 
 **AMD ROCm 上在 ComfyUI 运行 TRELLIS 2 图生 3D 的安装指南与补丁集**
 

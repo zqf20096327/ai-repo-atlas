@@ -1,6 +1,6 @@
 # jev-chat/jev-chat-jarvis-ios
 
-⭐ 66 · Swift · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jev-chat/jev-chat-jarvis-ios) · 个人维护 · 中文 README
+⭐ 67 · Swift · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jev-chat/jev-chat-jarvis-ios) · 个人维护 · 中文 README
 
 **iOS 自定义键盘：在聊天 App 内分析消息意图/风险并生成候选回复**
 

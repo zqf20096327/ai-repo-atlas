@@ -1,6 +1,6 @@
 # ai-outfitter/outfitter
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ai-outfitter/outfitter) · 组织维护
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/ai-outfitter/outfitter) · 组织维护
 
 **编码 agent 的配置管理工具链：像 dotfiles 一样切换 agent 配置**
 

@@ -1,6 +1,6 @@
 # MichaelTMatthews/Craftax
 
-⭐ 489 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/MichaelTMatthews/Craftax) · 组织维护
+⭐ 491 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/MichaelTMatthews/Craftax) · 组织维护
 
 **JAX 编写的开源强化学习环境，供 RL 研究训练与评测**
 

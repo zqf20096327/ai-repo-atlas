@@ -1,6 +1,6 @@
 # centuryofimage/nicegal
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/centuryofimage/nicegal) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/centuryofimage/nicegal) · 个人维护
 
 **桌面照片视频浏览器：用 CLIP/DINOv3 在杂乱文件夹中视觉搜索**
 

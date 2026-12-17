@@ -1,6 +1,6 @@
 # nikhileshmeher0204/ScanMyFood
 
-⭐ 39 · Dart · 推送 2026-08-13 · [GitHub](https://github.com/nikhileshmeher0204/ScanMyFood) · 个人维护
+⭐ 39 · Dart · 推送 2026-12-16 · [GitHub](https://github.com/nikhileshmeher0204/ScanMyFood) · 个人维护
 
 **拍照扫描食品标签或菜品并做 AI 营养分析的移动应用**
 

@@ -1,6 +1,6 @@
 # simonlin1212/Agent-Staff
 
-⭐ 65 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/simonlin1212/Agent-Staff) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/simonlin1212/Agent-Staff) · 个人维护 · 中文 README
 
 **按公司组织架构在飞书内为每个部门配 AI agent 的经营班子**
 

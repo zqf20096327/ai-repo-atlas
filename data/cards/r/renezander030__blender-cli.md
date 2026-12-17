@@ -1,6 +1,6 @@
 # renezander030/blender-cli
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/renezander030/blender-cli) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/renezander030/blender-cli) · 个人维护
 
 **供 AI agent 驱动 Blender 的零依赖 CLI：跑 bpy 出 JSON**
 

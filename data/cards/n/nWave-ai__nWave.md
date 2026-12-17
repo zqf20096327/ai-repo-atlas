@@ -1,6 +1,6 @@
 # nWave-ai/nWave
 
-⭐ 640 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nWave-ai/nWave) · [官网](https://nwave.ai) · 组织维护
+⭐ 641 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nWave-ai/nWave) · [官网](https://nwave.ai) · 组织维护
 
 **为软件团队提供专家角色与交付工作流的 AI 编码代理框架**
 

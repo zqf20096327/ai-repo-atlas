@@ -1,6 +1,6 @@
 # vaibhavpandeyvpz/hooman
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vaibhavpandeyvpz/hooman) · [官网](https://vaibhavpandey.com/hooman/) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vaibhavpandeyvpz/hooman) · [官网](https://vaibhavpandey.com/hooman/) · 个人维护
 
 **本地优先的开源 AI agent 运行时，覆盖 CLI/VS Code/多渠道**
 

@@ -1,6 +1,6 @@
 # 42-evey/hermes-plugins
 
-⭐ 561 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/42-evey/hermes-plugins) · [官网](https://evey.cc) · 个人维护
+⭐ 560 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/42-evey/hermes-plugins) · [官网](https://evey.cc) · 个人维护
 
 **为 Hermes Agent 提供目标管理、代理桥接、成本控制等插件与技能集**
 

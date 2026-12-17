@@ -1,6 +1,6 @@
 # google-deepmind/bsuite
 
-⭐ 1,570 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/google-deepmind/bsuite) · 组织维护
+⭐ 1,569 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/google-deepmind/bsuite) · 组织维护
 
 **RL 智能体核心能力评测基准实验套件**
 

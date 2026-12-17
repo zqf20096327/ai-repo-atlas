@@ -1,6 +1,6 @@
 # vercel/ai
 
-⭐ 28,583 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/vercel/ai) · [官网](https://ai-sdk.dev) · 组织维护
+⭐ 28,618 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/vercel/ai) · [官网](https://ai-sdk.dev) · 组织维护
 
 **给 TypeScript 开发者的构建 AI 应用与 Agent 的工具库**
 

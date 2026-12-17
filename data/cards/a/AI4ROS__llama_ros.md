@@ -1,6 +1,6 @@
 # AI4ROS/llama_ros
 
-⭐ 267 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AI4ROS/llama_ros) · [官网](https://ai4ros.github.io/llama_ros/) · 个人维护
+⭐ 267 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AI4ROS/llama_ros) · [官网](https://ai4ros.github.io/llama_ros/) · 个人维护
 
 **在 ROS 2 中运行 llama.cpp GGUF 模型的软件包集**
 

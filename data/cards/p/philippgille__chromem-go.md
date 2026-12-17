@@ -1,6 +1,6 @@
 # philippgille/chromem-go
 
-⭐ 1,079 · Go · MPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/philippgille/chromem-go) · 个人维护
+⭐ 1,080 · Go · MPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/philippgille/chromem-go) · 个人维护
 
 **可嵌入 Go 应用的向量数据库，零第三方依赖，支持 RAG**
 

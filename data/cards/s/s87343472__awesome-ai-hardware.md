@@ -1,6 +1,6 @@
 # s87343472/awesome-ai-hardware
 
-⭐ 16 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/s87343472/awesome-ai-hardware) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/s87343472/awesome-ai-hardware) · 个人维护 · 中文 README
 
 **开源 AI 硬件项目策展清单：AI/LLM 与实体硬件结合**
 

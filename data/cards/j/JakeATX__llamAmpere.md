@@ -1,6 +1,6 @@
 # JakeATX/llamAmpere
 
-⭐ 588 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JakeATX/llamAmpere) · 个人维护
+⭐ 603 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JakeATX/llamAmpere) · 个人维护
 
 **面向 RTX 30 系显卡本地 LLM 推理的 llama.cpp 定制分支**
 

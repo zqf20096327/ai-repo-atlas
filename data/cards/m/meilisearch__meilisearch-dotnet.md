@@ -1,6 +1,6 @@
 # meilisearch/meilisearch-dotnet
 
-⭐ 344 · C# · MIT · 推送 2026-11-11 · [GitHub](https://github.com/meilisearch/meilisearch-dotnet) · [官网](https://meilisearch.com) · 组织维护
+⭐ 344 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/meilisearch/meilisearch-dotnet) · [官网](https://meilisearch.com) · 组织维护
 
 **.NET 开发者的 Meilisearch 搜索引擎 API 客户端**
 

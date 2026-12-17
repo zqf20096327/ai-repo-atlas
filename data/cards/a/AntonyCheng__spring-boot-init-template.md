@@ -1,6 +1,6 @@
 # AntonyCheng/spring-boot-init-template
 
-⭐ 544 · Java · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/AntonyCheng/spring-boot-init-template) · 个人维护 · 中文 README
+⭐ 543 · Java · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/AntonyCheng/spring-boot-init-template) · 个人维护 · 中文 README
 
 **整合 Spring AI 的 Java Web 后端初始化模板，开箱即用**
 

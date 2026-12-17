@@ -1,6 +1,6 @@
 # ivwv/nsfw-detector
 
-⭐ 34 · Vue · 推送 2026-05-13 · [GitHub](https://github.com/ivwv/nsfw-detector) · [官网](https://nsfw-detector.netlify.app/) · 个人维护 · 中文 README
+⭐ 35 · Vue · 推送 2026-05-13 · [GitHub](https://github.com/ivwv/nsfw-detector) · [官网](https://nsfw-detector.netlify.app/) · 个人维护 · 中文 README
 
 **浏览器内本地运行的图片/视频 NSFW 内容检测 Web 应用**
 

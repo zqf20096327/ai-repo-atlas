@@ -1,6 +1,6 @@
 # lna-lab/flash-next-8gb
 
-⭐ 37 · Python · MIT · 推送 2026-09-01 · [GitHub](https://github.com/lna-lab/flash-next-8gb) · 组织维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-09-01 · [GitHub](https://github.com/lna-lab/flash-next-8gb) · 组织维护 · 中文 README
 
 **在 8GB 显存笔记本 GPU 上运行 177B 参数模型的方法与脚本**
 

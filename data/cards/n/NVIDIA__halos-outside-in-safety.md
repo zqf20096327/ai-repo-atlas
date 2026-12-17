@@ -1,6 +1,6 @@
 # NVIDIA/halos-outside-in-safety
 
-⭐ 89 · C++ · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/halos-outside-in-safety) · 组织维护
+⭐ 90 · C++ · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/halos-outside-in-safety) · 组织维护
 
 **开发者参考架构：用外部摄像头与 AI 感知实时控制机器人安全行为**
 

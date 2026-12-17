@@ -1,10 +1,10 @@
 # NVIDIA/SkillSpector
 
-⭐ 29,821 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NVIDIA/SkillSpector) · [官网](https://docs.nvidia.com/skills/scanning-agent-skills) · 组织维护
+⭐ 29,954 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/SkillSpector) · [官网](https://docs.nvidia.com/skills/scanning-agent-skills) · 组织维护
 
-**安装前扫描 AI agent 技能的安全检测工具**
+**安装前扫描 AI agent 技能安全风险的命令行检测工具**
 
-面向安装 agent 技能前的安全检查场景：读取 Git 仓库、URL、zip、目录或单文件，用 71 个模式（17 类）做静态分析，覆盖提示注入、数据外泄、供应链、MCP 权限与工具投毒等，可选 LLM 语义评估作第二阶段，输出 0-100 风险评分与终端/JSON/Markdown/SARIF 报告；SC4 联网查询 OSV.dev 获取 CVE。支持递归扫描技能集合并批量并行扫描，支持 zh/ja/ko 多语检测。属 NVIDIA Verified Skills 流水线的一部分。安装需 Python 3.12/3.13（较新解释器需本地编译 YARA），另提供 Docker 镜像。
+面向 Claude Code、Codex CLI、Gemini CLI 等 agent 技能的静态安全扫描器：支持 Git 仓库、URL、zip、目录与单文件输入，内置 17 类共 71 个漏洞模式（提示注入、数据外泄、供应链、MCP 最小权限等），采用静态分析加可选 LLM 语义评估的两阶段流程，输出 0-100 风险评分与终端/JSON/Markdown/SARIF 报告。依赖 OSV.dev 做实时 CVE 查询，可设基线抑制已知发现。安装需 Python 3.12/3.13，部分平台 YARA 需源码编译；另有 Docker 镜像与 Pi/OpenCode 扩展。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 71 个漏洞模式、17 个类别的静态分析，含 MCP 权限与工具投毒检测
-- 两阶段分析：静态扫描 + 可选 LLM 语义评估
-- 输出 0-100 风险评分及终端/JSON/Markdown/SARIF 报告
-- SC4 实时查询 OSV.dev，支持基线误报抑制
+- 71 个漏洞模式覆盖 17 类风险，含 MCP 最小权限与工具投毒检测
+- 静态分析可无模型凭证运行（--no-llm），LLM 语义评估可选
+- SC4 实时查询 OSV.dev CVE 数据，支持离线快照与回退
+- 输出终端/JSON/Markdown/SARIF 多格式报告与 0-100 风险评分
 
 ## 适用场景
 
-- 安装来自第三方的 Claude Code/Codex 技能前检查其安全性
-- 在 CI 中对技能仓库做批量扫描并拦截不完整覆盖
-- 审计 MCP 工具的权限配置与投毒风险
+- 安装第三方 agent 技能前检查是否含恶意模式或提示注入
+- 企业内为技能发布设置安全门禁与基线复扫
+- 审计 MCP 服务器配置的最小权限与工具投毒风险
 
 ## 场景标签
 
@@ -43,9 +43,9 @@
 
 ## 证据(README 行号)
 
-> L12: SkillSpector helps you answer: **"Is this skill safe to install?"**
+> L3: **Security scanner for AI agent skills.** Detect vulnerabilities, malicious patterns, and security risks before inst
+> L10: AI agent skills (used by Claude Code, Codex CLI, Gemini CLI, etc.) execute with implicit trust and minimal vetting.
 > L14: SkillSpector is part of the NVIDIA Verified Skills pipeline, which scans, evaluates, and signs agent skills before 
-> L33: - **71 vulnerability patterns** across 17 categories: prompt injection, data exfiltration, privilege escalation, su
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3a322fe062a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a28656281899` · [字段定义](../../DATASET.md)*

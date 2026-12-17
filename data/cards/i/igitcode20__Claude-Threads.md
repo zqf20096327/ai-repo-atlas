@@ -1,6 +1,6 @@
 # igitcode20/Claude-Threads
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/igitcode20/Claude-Threads) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/igitcode20/Claude-Threads) · 个人维护
 
 **让团队在 Slack/Mattermost 共同驱动 Claude Code 会话的机器人**
 

@@ -1,6 +1,6 @@
 # apache/skywalking-mcp
 
-⭐ 43 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/apache/skywalking-mcp) · [官网](https://skywalking.apache.org/) · 组织维护
+⭐ 43 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/apache/skywalking-mcp) · [官网](https://skywalking.apache.org/) · 组织维护
 
 **让 AI agent 查询 SkyWalking APM 数据的 MCP 服务器**
 

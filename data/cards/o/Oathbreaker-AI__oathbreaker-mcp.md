@@ -1,6 +1,6 @@
 # Oathbreaker-AI/oathbreaker-mcp
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Oathbreaker-AI/oathbreaker-mcp) · [官网](https://oathbreaker.ai/agents/mcp) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Oathbreaker-AI/oathbreaker-mcp) · [官网](https://oathbreaker.ai/agents/mcp) · 组织维护
 
 **让 MCP 客户端调用 Oathbreaker 无审查模型的安全研究 MCP server**
 

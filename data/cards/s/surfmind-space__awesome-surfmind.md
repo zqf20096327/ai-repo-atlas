@@ -1,6 +1,6 @@
 # surfmind-space/awesome-surfmind
 
-⭐ 10 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/surfmind-space/awesome-surfmind) · [官网](https://surfmind.ai) · 组织维护
+⭐ 10 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/surfmind-space/awesome-surfmind) · [官网](https://surfmind.ai) · 组织维护
 
 **为 SurfMind 浏览器 AI 助手策展技能与 MCP 资源目录**
 

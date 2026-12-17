@@ -1,6 +1,6 @@
 # dotberg/pwnagotchi-zero
 
-⭐ 23 · Java · MIT · 推送 2026-10-12 · [GitHub](https://github.com/dotberg/pwnagotchi-zero) · 个人维护
+⭐ 24 · Java · MIT · 推送 2026-10-12 · [GitHub](https://github.com/dotberg/pwnagotchi-zero) · 个人维护
 
 **把 root 安卓手机变为自主 WiFi 安全测试平台**
 

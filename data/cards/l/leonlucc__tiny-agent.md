@@ -1,6 +1,6 @@
 # leonlucc/tiny-agent
 
-⭐ 29 · JavaScript · 推送 2026-08-06 · [GitHub](https://github.com/leonlucc/tiny-agent) · [官网](https://tinyagent.leonlu.cc) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · 推送 2026-08-06 · [GitHub](https://github.com/leonlucc/tiny-agent) · [官网](https://tinyagent.leonlu.cc) · 个人维护 · 中文 README
 
 **从零手写 AI Agent 的渐进式教学项目与配套教程**
 

@@ -1,6 +1,6 @@
 # lightningpixel/orvix
 
-⭐ 15 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/lightningpixel/orvix) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/lightningpixel/orvix) · 个人维护
 
 **给 AI 编程代理的省 token 代码地图 CLI：按符号查询代替全文阅读**
 

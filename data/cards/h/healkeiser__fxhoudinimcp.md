@@ -1,6 +1,6 @@
 # healkeiser/fxhoudinimcp
 
-⭐ 490 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/healkeiser/fxhoudinimcp) · [官网](https://healkeiser.github.io/fxhoudinimcp/) · 个人维护
+⭐ 495 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/healkeiser/fxhoudinimcp) · [官网](https://healkeiser.github.io/fxhoudinimcp/) · 个人维护
 
 **让 AI 助手通过 MCP 操作 SideFX Houdini 的服务器**
 

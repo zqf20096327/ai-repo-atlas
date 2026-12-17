@@ -1,6 +1,6 @@
 # MemTensor/HaluMem
 
-⭐ 181 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/MemTensor/HaluMem) · 组织维护
+⭐ 182 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/MemTensor/HaluMem) · 组织维护
 
 **面向 agent 记忆系统的操作级幻觉评测基准与评测套件**
 

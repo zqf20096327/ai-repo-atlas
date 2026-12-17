@@ -1,6 +1,6 @@
 # clarilayer/clarilayer
 
-⭐ 69 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/clarilayer/clarilayer) · [官网](https://clarilayer.com) · 组织维护
+⭐ 68 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/clarilayer/clarilayer) · [官网](https://clarilayer.com) · 组织维护
 
 **跨项目跨会话的 AI 记忆服务：经 MCP 保存并召回决策与规则**
 

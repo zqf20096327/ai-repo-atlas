@@ -1,6 +1,6 @@
 # longluo/MnnLlmChat
 
-⭐ 22 · C++ · MIT · 推送 2026-07-13 · [GitHub](https://github.com/longluo/MnnLlmChat) · 组织维护 · 中文 README
+⭐ 23 · C++ · MIT · 推送 2026-07-13 · [GitHub](https://github.com/longluo/MnnLlmChat) · 组织维护 · 中文 README
 
 **Android 端离线多模态 LLM 聊天应用（基于 MNN）**
 

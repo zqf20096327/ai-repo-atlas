@@ -1,6 +1,6 @@
 # Echoxiawan/echobench
 
-⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Echoxiawan/echobench) · 个人维护 · 中文 README
+⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Echoxiawan/echobench) · 个人维护 · 中文 README
 
 **面向 QA 与开发者的本机优先移动端录制回放测试工作台**
 

@@ -1,6 +1,6 @@
 # IvanMurzak/Godot-MCP
 
-⭐ 440 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/Godot-MCP) · [官网](https://ai-game.dev) · 个人维护
+⭐ 446 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/Godot-MCP) · [官网](https://ai-game.dev) · 个人维护
 
 **把 AI agent 接入 Godot 编辑器的 MCP 插件与 CLI**
 

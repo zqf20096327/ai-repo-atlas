@@ -1,6 +1,6 @@
 # google/cybernetic-agent-governance-engine
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
+⭐ 65 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
 **AI Agent 的运行时治理控制平面：拦截工具调用并出具签收回执**
 

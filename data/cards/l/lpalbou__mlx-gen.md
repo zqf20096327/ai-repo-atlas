@@ -1,6 +1,6 @@
 # lpalbou/mlx-gen
 
-⭐ 54 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lpalbou/mlx-gen) · [官网](http://www.lpalbou.info/mlx-gen/) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lpalbou/mlx-gen) · [官网](http://www.lpalbou.info/mlx-gen/) · 个人维护
 
 **Apple Silicon 本地图像/视频生成运行时**
 

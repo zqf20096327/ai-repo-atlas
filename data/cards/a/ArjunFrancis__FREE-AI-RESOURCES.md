@@ -1,6 +1,6 @@
 # ArjunFrancis/FREE-AI-RESOURCES
 
-⭐ 16 · MIT · 推送 2026-02-28 · [GitHub](https://github.com/ArjunFrancis/FREE-AI-RESOURCES) · 个人维护
+⭐ 17 · MIT · 推送 2026-02-28 · [GitHub](https://github.com/ArjunFrancis/FREE-AI-RESOURCES) · 个人维护
 
 **725+ 免费 AI/ML 学习资源策展清单（课程/论文/工具/数据集）**
 

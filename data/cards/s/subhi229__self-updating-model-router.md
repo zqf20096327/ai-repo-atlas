@@ -1,6 +1,6 @@
 # subhi229/self-updating-model-router
 
-⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/subhi229/self-updating-model-router) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/subhi229/self-updating-model-router) · 个人维护
 
 **为 AI 编码 Agent 按实时榜单自动选模型与订阅配额的路由技能**
 

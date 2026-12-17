@@ -1,6 +1,6 @@
 # diguike/book-llm-infra
 
-⭐ 21 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/diguike/book-llm-infra) · [官网](https://inferloop.dev/llm-infra) · 个人维护 · 中文 README
+⭐ 22 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/diguike/book-llm-infra) · [官网](https://inferloop.dev/llm-infra) · 个人维护 · 中文 README
 
 **面向应用层工程师的 LLM 基础设施实战书（含代码示例）**
 

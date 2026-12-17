@@ -1,6 +1,6 @@
 # dermatologist/genomic-tokenizer
 
-⭐ 14 · Python · MPL-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/dermatologist/genomic-tokenizer) · [官网](https://www.biorxiv.org/content/10.1101/2025.04.02.646836v1) · 个人维护
+⭐ 14 · Python · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dermatologist/genomic-tokenizer) · [官网](https://www.biorxiv.org/content/10.1101/2025.04.02.646836v1) · 个人维护
 
 **面向 DNA 序列的生物驱动分词器，供预训练 Transformer 模型**
 

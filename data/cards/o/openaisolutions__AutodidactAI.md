@@ -1,6 +1,6 @@
 # openaisolutions/AutodidactAI
 
-⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/openaisolutions/AutodidactAI) · [官网](https://www.openagilesolutions.com/blog) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openaisolutions/AutodidactAI) · [官网](https://www.openagilesolutions.com/blog) · 个人维护
 
 **AI 驱动的自学学习平台概念设计（理论阶段）**
 

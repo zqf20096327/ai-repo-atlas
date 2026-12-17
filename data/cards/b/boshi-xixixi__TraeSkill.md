@@ -1,6 +1,6 @@
 # boshi-xixixi/TraeSkill
 
-⭐ 289 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/boshi-xixixi/TraeSkill) · 个人维护 · 中文 README
+⭐ 290 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/boshi-xixixi/TraeSkill) · 个人维护 · 中文 README
 
 **为 Trae IDE 提供全流程标准化 AI 编码技能库**
 

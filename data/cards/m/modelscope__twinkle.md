@@ -1,6 +1,6 @@
 # modelscope/twinkle
 
-⭐ 274 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/modelscope/twinkle) · 组织维护 · 中文 README
+⭐ 275 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelscope/twinkle) · 组织维护 · 中文 README
 
 **面向训练开发者的轻量客户端-服务器训练框架**
 

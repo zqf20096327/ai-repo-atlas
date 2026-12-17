@@ -1,6 +1,6 @@
 # baicaizhale/FancyHelper
 
-⭐ 60 · Java · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/baicaizhale/FancyHelper) · [官网](https://modrinth.com/plugin/fancyhelper) · 个人维护 · 中文 README
+⭐ 61 · Java · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/baicaizhale/FancyHelper) · [官网](https://modrinth.com/plugin/fancyhelper) · 个人维护 · 中文 README
 
 **给 Minecraft 服务器管理员的对话式 AI 指令生成插件**
 

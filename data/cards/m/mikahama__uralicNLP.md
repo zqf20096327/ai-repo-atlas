@@ -1,6 +1,6 @@
 # mikahama/uralicNLP
 
-⭐ 102 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mikahama/uralicNLP) · [官网](http://uralicnlp.com/) · 个人维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mikahama/uralicNLP) · [官网](http://uralicnlp.com/) · 个人维护
 
 **为乌拉尔及多种语言提供形态分析与词典查询的 NLP 库**
 

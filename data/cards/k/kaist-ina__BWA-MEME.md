@@ -1,6 +1,6 @@
 # kaist-ina/BWA-MEME
 
-⭐ 140 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kaist-ina/BWA-MEME) · [官网](https://ina.kaist.ac.kr/projects/bwa-meme/) · 组织维护
+⭐ 140 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kaist-ina/BWA-MEME) · [官网](https://ina.kaist.ac.kr/projects/bwa-meme/) · 组织维护
 
 **面向 NGS 测序用户的 CPU 端 DNA 短读比对加速工具**
 

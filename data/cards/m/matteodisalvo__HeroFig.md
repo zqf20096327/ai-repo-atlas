@@ -1,6 +1,6 @@
 # matteodisalvo/HeroFig
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/matteodisalvo/HeroFig) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/matteodisalvo/HeroFig) · 个人维护
 
 **科研人员绘制论文出版级插图的桌面可视化编辑器**
 

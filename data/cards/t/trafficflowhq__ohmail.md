@@ -1,6 +1,6 @@
 # trafficflowhq/ohmail
 
-⭐ 98 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
+⭐ 98 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
 **自主可控邮箱的自动化邮件/日历客户端，AI 筛选可选**
 

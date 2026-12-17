@@ -1,6 +1,6 @@
 # Soodok/Deepseek-Harness-Local-Android
 
-⭐ 621 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Soodok/Deepseek-Harness-Local-Android) · 个人维护 · 中文 README
+⭐ 629 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Soodok/Deepseek-Harness-Local-Android) · 个人维护 · 中文 README
 
 **在 Android 手机上免 Root 免 Termux 本地运行 DeepSeek Agent**
 

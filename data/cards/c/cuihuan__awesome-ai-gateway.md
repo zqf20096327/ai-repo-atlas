@@ -1,6 +1,6 @@
 # cuihuan/awesome-ai-gateway
 
-⭐ 171 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护
+⭐ 171 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护
 
 **为工程师提供 AI 网关选型清单与原理手册**
 

@@ -1,6 +1,6 @@
 # pkalivas/radiate
 
-⭐ 258 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pkalivas/radiate) · [官网](https://radiate.rs) · 个人维护
+⭐ 259 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pkalivas/radiate) · [官网](https://radiate.rs) · 个人维护
 
 **Rust/Python 进化算法与遗传编程引擎**
 

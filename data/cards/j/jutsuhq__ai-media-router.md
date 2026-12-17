@@ -1,6 +1,6 @@
 # jutsuhq/ai-media-router
 
-⭐ 5 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/jutsuhq/ai-media-router) · [官网](https://jutsustudio.com/ai-media-router/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 MCP 客户端用的视频/图像生成路由：40+ 供应商、比价与本地素材库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # antoinezambelli/forge
 
-⭐ 2,275 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/antoinezambelli/forge) · 个人维护
+⭐ 2,282 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/antoinezambelli/forge) · 个人维护
 
 **自托管 LLM 工具调用的可靠性层与代理服务**
 

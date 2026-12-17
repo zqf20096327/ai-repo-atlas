@@ -1,6 +1,6 @@
 # knowtific/helppuff
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/knowtific/helppuff) · [官网](https://knowtific.github.io/helppuff/) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/knowtific/helppuff) · [官网](https://knowtific.github.io/helppuff/) · 组织维护
 
 **部署在自有 Cloudflare 账号上的网站 AI 聊天助手与 CRM**
 

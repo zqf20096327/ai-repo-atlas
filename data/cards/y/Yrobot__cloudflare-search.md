@@ -1,6 +1,6 @@
 # Yrobot/cloudflare-search
 
-⭐ 42 · JavaScript · GPL-3.0 · 推送 2026-03-13 · [GitHub](https://github.com/Yrobot/cloudflare-search) · [官网](https://sink.proddig.com/cloudflare-search-github) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · GPL-3.0 · 推送 2026-03-13 · [GitHub](https://github.com/Yrobot/cloudflare-search) · [官网](https://sink.proddig.com/cloudflare-search-github) · 个人维护 · 中文 README
 
 **部署在 Cloudflare Workers 的聚合搜索 API，带 MCP 集成**
 

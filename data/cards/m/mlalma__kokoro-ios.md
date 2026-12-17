@@ -1,6 +1,6 @@
 # mlalma/kokoro-ios
 
-⭐ 300 · Swift · MIT · 推送 2026-01-10 · [GitHub](https://github.com/mlalma/kokoro-ios) · 个人维护
+⭐ 301 · Swift · MIT · 推送 2026-01-10 · [GitHub](https://github.com/mlalma/kokoro-ios) · 个人维护
 
 **Kokoro TTS 的 Swift/MLX 移植库，供 iOS/macOS 应用集成语音合成**
 

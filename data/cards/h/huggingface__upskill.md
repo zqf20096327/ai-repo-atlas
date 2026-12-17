@@ -1,6 +1,6 @@
 # huggingface/upskill
 
-⭐ 773 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/upskill) · 组织维护
+⭐ 775 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/upskill) · 组织维护
 
 **为代码 agent 生成并评测 SKILL.md 技能的 CLI 工具**
 

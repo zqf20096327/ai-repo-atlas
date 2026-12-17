@@ -1,6 +1,6 @@
 # useLexora/Lexora
 
-⭐ 792 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/useLexora/Lexora) · [官网](https://uselexora.app/) · 组织维护 · 中文 README
+⭐ 790 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/useLexora/Lexora) · [官网](https://uselexora.app/) · 组织维护 · 中文 README
 
 **面向个人用户的本地优先桌面 AI Agent 应用**
 

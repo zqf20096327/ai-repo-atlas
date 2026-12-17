@@ -1,6 +1,6 @@
 # LJMStark/Colab-Tools
 
-⭐ 60 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
+⭐ 62 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
 
 **Google Colab 桌面管理工具：跑 ComfyUI、省 CU、LLM 代理**
 

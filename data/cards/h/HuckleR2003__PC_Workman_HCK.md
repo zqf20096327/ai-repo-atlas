@@ -1,6 +1,6 @@
 # HuckleR2003/PC_Workman_HCK
 
-⭐ 77 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
+⭐ 77 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
 
 **学习本机常态的 Windows 系统监控器，附离线问答助手**
 

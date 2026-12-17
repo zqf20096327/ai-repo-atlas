@@ -1,6 +1,6 @@
 # jackwener/boss-cli
 
-⭐ 1,092 · Python · 推送 2026-10-09 · [GitHub](https://github.com/jackwener/boss-cli) · 个人维护 · 中文 README
+⭐ 1,091 · Python · 推送 2026-10-09 · [GitHub](https://github.com/jackwener/boss-cli) · 个人维护 · 中文 README
 
 **求职者与招聘方在终端管理 BOSS 直聘的 CLI 工具**
 

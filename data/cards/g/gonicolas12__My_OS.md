@@ -1,6 +1,6 @@
 # gonicolas12/My_OS
 
-⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gonicolas12/My_OS) · [官网](https://github.com/gonicolas12/My_OS/releases/latest) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gonicolas12/My_OS) · [官网](https://github.com/gonicolas12/My_OS/releases/latest) · 个人维护
 
 **Arch 系 AI 发行版：快捷键唤起本地助手以自然语言操作电脑**
 

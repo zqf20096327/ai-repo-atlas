@@ -1,6 +1,6 @@
 # 0-SOFT/0-CODE
 
-⭐ 22 · JavaScript · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/0-SOFT/0-CODE) · 组织维护 · 中文 README
+⭐ 22 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/0-SOFT/0-CODE) · 组织维护 · 中文 README
 
 **为 Claude Code/Codex/OpenCode 添加自主开发循环的集成框架**
 

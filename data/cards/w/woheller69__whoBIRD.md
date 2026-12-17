@@ -1,6 +1,6 @@
 # woheller69/whoBIRD
 
-⭐ 949 · Kotlin · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/woheller69/whoBIRD) · 个人维护
+⭐ 950 · Kotlin · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/woheller69/whoBIRD) · 个人维护
 
 **离线实时识别鸟鸣的 Android 应用（BirdNET 模型）**
 

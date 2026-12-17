@@ -1,6 +1,6 @@
 # TianyuCodings/NanoSkydive
 
-⭐ 105 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TianyuCodings/NanoSkydive) · 个人维护 · 中文 README
+⭐ 140 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TianyuCodings/NanoSkydive) · 个人维护 · 中文 README
 
 **用视觉模型驱动桌面/网页/机械臂的开源 computer-use 小循环**
 

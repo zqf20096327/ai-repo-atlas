@@ -1,10 +1,10 @@
 # n8n-io/nod
 
-⭐ 7,597 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/n8n-io/nod) · [官网](https://nod.n8n.io/) · 组织维护
+⭐ 7,679 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/n8n-io/nod) · [官网](https://nod.n8n.io/) · 组织维护
 
-**本地运行的个人 AI 代理，代替用户在真实网站执行任务**
+**本机运行的个人 AI 代理：代办真实网页任务，行动前先征得同意**
 
-n8n 团队出品的开源个人代理，自带独立计算机与浏览器环境，可跨 Gmail、Calendar、Slack、Notion 及网页执行追账单、准备通话简报、取消试用等任务，并在代替用户操作前先请求确认。运行在用户本机或自有服务器，数据与记忆留存本地；服务器侧执行信任检查，密码由 Vault 私密注入而不进入模型。提供 Mac/Windows 安装包，Linux 为预览版；底层为 Node.js 24 上的 TypeScript 进程加 Docker 容器。当前为 research preview 状态。
+n8n 团队开发的桌面个人代理（Electron 应用），自带计算机与浏览器环境，可在 Gmail、Calendar、Slack、Notion 与真实网站上执行追讨发票、准备通话简报、退订试用、定时价格监控等任务。机制上由 Node 服务端承载策略与信任检查，密码经 Vault 私密输入，所有动作需用户批准后才执行，记忆可查看编辑。本地保存文件与登录信息，支持 20+ 模型提供商或 ChatGPT 账号登录。提供 Mac/Windows 安装包与源码运行方式，当前为 research preview。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ n8n 团队出品的开源个人代理，自带独立计算机与浏览器环境�
 
 ## 能力要点
 
-- 自带浏览器与计算机环境，在真实网站完成任务并支持浏览器自动化
-- 动作经信任检查，未被规则覆盖的操作需用户确认后执行
-- 本地记忆系统：偏好、写作风格、任务步骤均可记忆并可见可编辑
-- 支持 OpenAI、Anthropic、Gemini、OpenRouter、Bedrock 等 20+ 模型来源或自有服务器
+- 自带浏览器与计算机环境，在真实网站完成任务
+- 服务端信任检查：未覆盖的网页动作需用户批准
+- 模型可选（OpenAI/Anthropic/Gemini/OpenRouter 等 20+ 或自有服务器）
+- 提供基准测试结果与可自行运行的评测（226 个任务、678 次运行）
 
 ## 适用场景
 
-- 每天早上自动生成一页通话简报
-- 起草 Slack/邮件回复并在批准后发送
-- 定时监测页面价格变动并报告
-- 代替用户在网站上完成登录、表单等多步任务
+- 让代理跟进发票等需要多标签页和表单的琐事
+- 每天自动生成客户通话一页简报
+- 在真实网站上代为操作但保留最终批准权
+- 在个人电脑或自有服务器上常驻运行定时任务
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` `AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L4:  It chases invoices, preps your calls and cancels trials, on real websites.
+> L1: n8n presents Nod: open source personal agent with its own computer
+> L51:  Jobs that eat an afternoon of tabs, logins, and forms. Nod has its own computer and browser, so it finishes them.
 > L79: - **Uses the model you choose.** OpenAI, Anthropic, Gemini, OpenRouter, Bedrock, Vertex AI, Azure, 20+ more, or you
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `a6a9cd6abbe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1a82573e9438` · [字段定义](../../DATASET.md)*

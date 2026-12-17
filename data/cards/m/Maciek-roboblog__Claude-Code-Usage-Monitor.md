@@ -1,10 +1,10 @@
 # Maciek-roboblog/Claude-Code-Usage-Monitor
 
-⭐ 8,834 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · 个人维护
+⭐ 8,836 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · 个人维护
 
-**终端里的 Claude Code 用量/限额实时监控工具**
+**终端里的 Claude Code 用量实时监控与预测工具**
 
-面向 Claude Code 用户的用量监控 CLI：以 Rich 实时终端界面展示 token、消息数与成本三类指标，支持 pro/max5/max20/team/custom 五种套餐口径，custom 档基于近 192 小时会话做 P90 自动限额检测。关键机制包括：--statusline 捕获官方 rate_limits 作为可信来源并按 official/local_estimate 等标签标注数据出处；--once/--compact/--write-state 提供版本化 JSON 快照与自动化退出码；opt-in 本地仓库可留存超出 Claude 30 天清理的历史并生成 CSV/JSON 报表；另含重置感知的配速与预测、多数据目录扫描。通过 PyPI 安装，数据仅在本地处理。
+面向 Claude Code 用户的本地用量监控终端工具：结合 Rich 实时界面与官方 statusline 的 rate_limits 数据，追踪 token、消息数与费用三项指标，支持按 Pro/Max5/Max20/Custom 计划设置限额，基于最近 192 小时会话做 P90 自动限额检测与预测告警。提供 --once/--compact/--write-state 的机器可读快照协议与退出码，可选本地用量仓库持久化历史记录以越过 Claude 30 天清理。通过 uv/pip/pipx 安装。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Rich 实时终端界面监控 token/消息/成本三项指标
-- --statusline 捕获官方 rate_limits，数据按出处标签（official/local_estimate 等）区分
-- --once/--compact/--write-state 机器可读快照协议与自动化退出码（0/10/11/20/30）
-- opt-in 本地用量仓库，按来源/账户/项目/模型/天维度留存历史并出 CSV/JSON 报表
+- 官方 statusline rate_limits 信任层，过期回退到带来源标签的本地估算
+- --once/--compact/--write-state 统一版本化快照协议与自动化退出码
+- opt-in 本地用量仓库，按项目/模型/天维度持久化历史
+- custom 计划基于 192 小时会话的 P90 自动限额检测
 
 ## 适用场景
 
-- 长会话中实时查看 Claude Code 剩余额度，避免撞限额
-- 通过状态栏或外部工具消费机器可读的用量快照
-- 留存超出 Claude 30 天清理窗口的历史用量并生成报表
+- 实时查看 5 小时会话窗口内的 token 与费用消耗进度
+- 接近限额或触发限额时收到预测与告警
+- 为 GUI、状态栏等外部工具输出 JSON 用量快照
+- 长期留存用量历史并导出 CSV/JSON 报告
 
 ## 场景标签
 
- · 领域:AI 开发者工具/用量监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L9: A privacy-first Claude Usage-Ops companion for Claude Code. It combines a Rich live terminal monitor with official s
-> L143: |--statusline|flag|False|Run as a Claude Code statusline hook and capture official rate_limits|
+> L21: - **🔎 Official-limit trust layer** - `--statusline` captures Claude Code's official `rate_limits`; stale or expired
+> L28: - **🧰 External companion boundary** - GUIs, trays, provider adapters, and status bars should consume `--write-state
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `a2c0bc3f6d52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7017d8e0d8e7` · [字段定义](../../DATASET.md)*

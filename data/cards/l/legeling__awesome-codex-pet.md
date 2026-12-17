@@ -1,6 +1,6 @@
 # legeling/awesome-codex-pet
 
-⭐ 1,353 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
+⭐ 1,356 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
 
 **为 Codex 用户提供的社区桌宠图鉴：浏览、一键安装像素宠物**
 

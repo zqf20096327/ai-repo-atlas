@@ -1,6 +1,6 @@
 # heygen-com/hyperframes
 
-⭐ 107,265 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/heygen-com/hyperframes) · [官网](https://hyperframes.studio) · 组织维护
+⭐ 109,539 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/heygen-com/hyperframes) · [官网](https://hyperframes.studio) · 组织维护
 
 **面向个人与 AI agent 的开源视频编辑框架，HTML 渲染 MP4**
 

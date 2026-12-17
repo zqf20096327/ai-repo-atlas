@@ -1,6 +1,6 @@
 # 8b-is/smart-tree
 
-⭐ 273 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/8b-is/smart-tree) · [官网](https://s.8b.is/q/3PNnlY6jT) · 个人维护
+⭐ 277 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/8b-is/smart-tree) · [官网](https://s.8b.is/q/3PNnlY6jT) · 个人维护
 
 **AI 原生目录分析与压缩工具，为 AI Agent 提供 50+ MCP 工具**
 

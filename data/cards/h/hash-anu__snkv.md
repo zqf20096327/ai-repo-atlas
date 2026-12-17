@@ -1,6 +1,6 @@
 # hash-anu/snkv
 
-⭐ 81 · C · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hash-anu/snkv) · [官网](https://hash-anu.github.io/snkv/) · 个人维护
+⭐ 81 · C · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/hash-anu/snkv) · [官网](https://hash-anu.github.io/snkv/) · 个人维护
 
 **C 语言嵌入式 ACID 键值存储，支持 TTL 与向量检索**
 

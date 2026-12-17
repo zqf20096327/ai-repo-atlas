@@ -1,6 +1,6 @@
 # Token173/doc-token173-api
 
-⭐ 30 · 推送 2026-11-18 · [GitHub](https://github.com/Token173/doc-token173-api) · [官网](https://token173.net) · 组织维护 · 中文 README
+⭐ 30 · 推送 2026-12-17 · [GitHub](https://github.com/Token173/doc-token173-api) · [官网](https://token173.net) · 组织维护 · 中文 README
 
 **面向 API 使用者的中转站接入教程与模型 ID 文档**
 

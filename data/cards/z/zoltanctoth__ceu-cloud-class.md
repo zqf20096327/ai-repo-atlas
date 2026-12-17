@@ -1,6 +1,6 @@
 # zoltanctoth/ceu-cloud-class
 
-⭐ 16 · Jupyter Notebook · 推送 2025-12-21 · [GitHub](https://github.com/zoltanctoth/ceu-cloud-class) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **中欧大学云计算与托管 AI 服务课程的教学大纲仓库**
 

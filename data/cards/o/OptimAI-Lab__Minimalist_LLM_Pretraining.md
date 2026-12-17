@@ -1,6 +1,6 @@
 # OptimAI-Lab/Minimalist_LLM_Pretraining
 
-⭐ 24 · Python · 推送 2026-05-26 · [GitHub](https://github.com/OptimAI-Lab/Minimalist_LLM_Pretraining) · 组织维护
+⭐ 23 · Python · 推送 2026-05-26 · [GitHub](https://github.com/OptimAI-Lab/Minimalist_LLM_Pretraining) · 组织维护
 
 **论文配套代码：SCALE 低显存 LLM 预训练优化器**
 

@@ -1,6 +1,6 @@
 # Akegarasu/lora-scripts
 
-⭐ 6,276 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Akegarasu/lora-scripts) · 个人维护 · 中文 README
+⭐ 6,278 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Akegarasu/lora-scripts) · 个人维护 · 中文 README
 
 **本地 Stable Diffusion LoRA/ DreamBooth 训练与打标工作台**
 

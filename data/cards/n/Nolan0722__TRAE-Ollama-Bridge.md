@@ -1,6 +1,6 @@
 # Nolan0722/TRAE-Ollama-Bridge
 
-⭐ 221 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nolan0722/TRAE-Ollama-Bridge) · 个人维护 · 中文 README
+⭐ 222 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nolan0722/TRAE-Ollama-Bridge) · 个人维护 · 中文 README
 
 **给 IDE 用户的 Ollama→OpenAI 兼容接口桥接代理**
 

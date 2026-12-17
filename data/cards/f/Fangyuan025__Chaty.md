@@ -1,6 +1,6 @@
 # Fangyuan025/Chaty
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
+⭐ 61 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
 
 **本地开源模型桌面应用：聊天、代码代理、图像音乐生成与文档问答**
 

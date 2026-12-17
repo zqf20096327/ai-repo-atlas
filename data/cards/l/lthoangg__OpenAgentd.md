@@ -1,6 +1,6 @@
 # lthoangg/OpenAgentd
 
-⭐ 221 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
+⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
 
 **本地运行的桌面编码 agent，可视化每次工具调用与改动**
 

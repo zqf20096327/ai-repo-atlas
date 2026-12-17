@@ -1,6 +1,6 @@
 # utensils/mold
 
-⭐ 60 · Rust · MIT · 推送 2026-10-31 · [GitHub](https://github.com/utensils/mold) · [官网](https://utensils.io/mold/) · 组织维护
+⭐ 61 · Rust · MIT · 推送 2026-10-31 · [GitHub](https://github.com/utensils/mold) · [官网](https://utensils.io/mold/) · 组织维护
 
 **本地 GPU 图像/视频生成 CLI：命令行与 Agent 调用生成媒体**
 

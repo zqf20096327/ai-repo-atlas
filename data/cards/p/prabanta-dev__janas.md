@@ -1,6 +1,6 @@
 # prabanta-dev/janas
 
-⭐ 785 · C · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/prabanta-dev/janas) · 个人维护
+⭐ 792 · C · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/prabanta-dev/janas) · 个人维护
 
 **纯 C 本地 LLM 推理引擎家族：内存不够时从 NVMe 流式读取专家**
 

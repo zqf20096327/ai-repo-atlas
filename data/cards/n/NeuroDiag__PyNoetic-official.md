@@ -1,6 +1,6 @@
 # NeuroDiag/PyNoetic-official
 
-⭐ 35 · Python · GPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/NeuroDiag/PyNoetic-official) · [官网](https://neurodiag.github.io/PyNoetic/) · 组织维护
+⭐ 36 · Python · GPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/NeuroDiag/PyNoetic-official) · [官网](https://neurodiag.github.io/PyNoetic/) · 组织维护
 
 **面向科研人员的 EEG 脑机接口无代码开发 Python 框架**
 

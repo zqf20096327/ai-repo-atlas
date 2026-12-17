@@ -1,6 +1,6 @@
 # MlkBlk-IT/osiris
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MlkBlk-IT/osiris) · [官网](https://pypi.org/project/mcp-osiris/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI agent 的缓存感知上下文引擎与状态管理 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

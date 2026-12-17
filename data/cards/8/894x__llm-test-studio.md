@@ -1,6 +1,6 @@
 # 894x/llm-test-studio
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/894x/llm-test-studio) · 个人维护 · 中文 README
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/894x/llm-test-studio) · 个人维护 · 中文 README
 
 **LLM API 测试与基准工具：验证兼容性、压测并对比渠道**
 

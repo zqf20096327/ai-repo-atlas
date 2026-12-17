@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-database-cli
 
-⭐ 37 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sleepinginsummer/agent-database-cli) · [官网](https://www.npmjs.com/package/agent-database-cli) · 个人维护 · 中文 README
+⭐ 37 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sleepinginsummer/agent-database-cli) · [官网](https://www.npmjs.com/package/agent-database-cli) · 个人维护 · 中文 README
 
 **给 AI Agent 提供多数据库查询操作的本地 CLI 工具**
 

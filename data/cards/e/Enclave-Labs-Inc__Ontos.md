@@ -1,6 +1,6 @@
 # Enclave-Labs-Inc/Ontos
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Enclave-Labs-Inc/Ontos) · [官网](https://getenclave.ai) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Enclave-Labs-Inc/Ontos) · [官网](https://getenclave.ai) · 组织维护
 
 **企业级知识图谱运行时：VPC 内溯源图谱供 agent 查询**
 

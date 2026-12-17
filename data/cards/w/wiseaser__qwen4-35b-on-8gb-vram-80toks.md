@@ -1,6 +1,6 @@
 # wiseaser/qwen4-35b-on-8gb-vram-80toks
 
-⭐ 466 · 推送 2026-12-08 · [GitHub](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) · 个人维护 · 中文 README
+⭐ 479 · 推送 2026-12-08 · [GitHub](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) · 个人维护 · 中文 README
 
 **在 8GB 显存单卡上运行 Qwen4-35B MoE 的实测配置与数据**
 

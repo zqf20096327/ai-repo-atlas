@@ -1,6 +1,6 @@
 # rightcommit/rightcommit
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/rightcommit/rightcommit) · [官网](https://rightcommit.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 编码 agent 的自托管工作流引擎：编排运行与成本追踪**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

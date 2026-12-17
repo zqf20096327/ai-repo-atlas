@@ -1,6 +1,6 @@
 # huodebing-alt/anima
 
-⭐ 16 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/huodebing-alt/anima) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/huodebing-alt/anima) · 个人维护
 
 **在本地小模型上 24/7 运行的常驻 AI agent，带持久记忆与睡眠巩固**
 

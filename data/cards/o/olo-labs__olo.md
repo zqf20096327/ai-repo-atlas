@@ -1,6 +1,6 @@
 # olo-labs/olo
 
-⭐ 11 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/olo-labs/olo) · [官网](https://ololabs.org/) · 组织维护
+⭐ 11 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/olo-labs/olo) · [官网](https://ololabs.org/) · 组织维护
 
 **自托管 AI agent 编排与受治理的工具执行平台**
 

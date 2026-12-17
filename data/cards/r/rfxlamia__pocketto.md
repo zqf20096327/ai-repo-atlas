@@ -1,6 +1,6 @@
 # rfxlamia/pocketto
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rfxlamia/pocketto) · [官网](https://pocketto.rfxlamia.xyz) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rfxlamia/pocketto) · [官网](https://pocketto.rfxlamia.xyz) · 个人维护
 
 **面向 AI 编码 agent 的结构化工作流技能集（16 个技能）**
 

@@ -1,6 +1,6 @@
 # Fallsnacode13/cursor-composer-loop-breaker
 
-⭐ 10 · 推送 2026-12-12 · [GitHub](https://github.com/Fallsnacode13/cursor-composer-loop-breaker) · 个人维护
+⭐ 10 · 推送 2026-12-17 · [GitHub](https://github.com/Fallsnacode13/cursor-composer-loop-breaker) · 个人维护
 
 **为 Cursor Agent Mode 防无限循环与省 token 的后台监控工具**
 

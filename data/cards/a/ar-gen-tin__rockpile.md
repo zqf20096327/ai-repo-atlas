@@ -1,6 +1,6 @@
 # ar-gen-tin/rockpile
 
-⭐ 42 · Swift · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/ar-gen-tin/rockpile) · 个人维护 · 中文 README
+⭐ 41 · Swift · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/ar-gen-tin/rockpile) · 个人维护 · 中文 README
 
 **栖身 MacBook 刘海区的像素宠物，实时可视化 AI agent 状态**
 

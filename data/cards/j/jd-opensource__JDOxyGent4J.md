@@ -1,6 +1,6 @@
 # jd-opensource/JDOxyGent4J
 
-⭐ 109 · Java · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/jd-opensource/JDOxyGent4J) · [官网](https://oxygent.jd.com) · 组织维护 · 中文 README
+⭐ 110 · Java · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/jd-opensource/JDOxyGent4J) · [官网](https://oxygent.jd.com) · 组织维护 · 中文 README
 
 **面向 Java 生态的多智能体框架，构建生产级智能系统**
 

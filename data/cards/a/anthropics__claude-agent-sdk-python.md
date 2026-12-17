@@ -1,6 +1,6 @@
 # anthropics/claude-agent-sdk-python
 
-⭐ 8,798 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/claude-agent-sdk-python) · 组织维护
+⭐ 8,815 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/claude-agent-sdk-python) · 组织维护
 
 **给 Python 开发者的 Claude Agent SDK，接入 Claude Code 构建智能体**
 

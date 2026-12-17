@@ -1,6 +1,6 @@
 # databrickslabs/ontobricks
 
-⭐ 650 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/databrickslabs/ontobricks) · 组织维护
+⭐ 660 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/databrickslabs/ontobricks) · 组织维护
 
 **把 Databricks Unity Catalog 表构建成知识图谱并经 MCP 暴露给 AI agent**
 

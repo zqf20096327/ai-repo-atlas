@@ -1,6 +1,6 @@
 # manzolo/openai-whisper-docker
 
-⭐ 179 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/manzolo/openai-whisper-docker) · 个人维护
+⭐ 180 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/manzolo/openai-whisper-docker) · 个人维护
 
 **Docker 镜像封装 OpenAI Whisper，本地转写音频为文字**
 

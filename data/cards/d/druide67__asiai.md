@@ -1,6 +1,6 @@
 # druide67/asiai
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/druide67/asiai) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/druide67/asiai) · 个人维护
 
 **Apple Silicon 多推理引擎 LLM 基准测试与监控 CLI**
 

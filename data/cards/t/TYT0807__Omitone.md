@@ -1,6 +1,6 @@
 # TYT0807/Omitone
 
-⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/TYT0807/Omitone) · [官网](https://tyt0807.github.io/Omitone/docs/manual.html) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/TYT0807/Omitone) · [官网](https://tyt0807.github.io/Omitone/docs/manual.html) · 个人维护 · 中文 README
 
 **学习通网页版自动刷课与AI答题的浏览器扩展**
 

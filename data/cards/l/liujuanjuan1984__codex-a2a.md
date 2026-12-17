@@ -1,6 +1,6 @@
 # liujuanjuan1984/codex-a2a
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/liujuanjuan1984/codex-a2a) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/liujuanjuan1984/codex-a2a) · 个人维护
 
 **为开发者把本地 Codex CLI 封装为 A2A 协议服务的适配器**
 

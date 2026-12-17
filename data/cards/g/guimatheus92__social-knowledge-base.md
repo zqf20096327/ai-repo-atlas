@@ -1,6 +1,6 @@
 # guimatheus92/social-knowledge-base
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/guimatheus92/social-knowledge-base) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/guimatheus92/social-knowledge-base) · 个人维护
 
 **把创作者短视频转成可检索知识库的自托管应用（下载+转录+RAG）**
 

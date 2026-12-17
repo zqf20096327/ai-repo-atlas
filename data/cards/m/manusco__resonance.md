@@ -1,6 +1,6 @@
 # manusco/resonance
 
-⭐ 40 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/manusco/resonance) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/manusco/resonance) · 个人维护
 
 **跨工具 AI agent 技能库：为编码 agent 提供 73 技能与 38 命令**
 

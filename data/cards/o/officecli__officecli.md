@@ -1,6 +1,6 @@
 # officecli/officecli
 
-⭐ 116 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/officecli/officecli) · [官网](https://officecli.io) · 组织维护 · 中文 README
+⭐ 117 · Shell · MIT · 推送 2026-12-08 · [GitHub](https://github.com/officecli/officecli) · [官网](https://officecli.io) · 组织维护 · 中文 README
 
 **给终端与自动化流程用提示词生成可编辑 Office 文件的 CLI**
 

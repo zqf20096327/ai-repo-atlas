@@ -1,6 +1,6 @@
 # jcpsimmons/refusal-dimmer
 
-⭐ 56 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jcpsimmons/refusal-dimmer) · [官网](https://youtu.be/Usj1YKb5-ss) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jcpsimmons/refusal-dimmer) · [官网](https://youtu.be/Usj1YKb5-ss) · 个人维护
 
 **在运行时关闭 Gemma 4 12B 拒绝行为的研究脚本集**
 

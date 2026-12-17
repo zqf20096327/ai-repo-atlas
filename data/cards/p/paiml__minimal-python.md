@@ -1,6 +1,6 @@
 # paiml/minimal-python
 
-⭐ 73 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/paiml/minimal-python) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=minimal-python) · 组织维护
+⭐ 74 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/paiml/minimal-python) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=minimal-python) · 组织维护
 
 **《minimal Python》书籍的公开配套源码，供读者练习**
 

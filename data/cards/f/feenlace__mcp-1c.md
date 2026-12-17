@@ -1,6 +1,6 @@
 # feenlace/mcp-1c
 
-⭐ 277 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/feenlace/mcp-1c) · [官网](https://feenlace.ru) · 个人维护
+⭐ 283 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/feenlace/mcp-1c) · [官网](https://feenlace.ru) · 个人维护
 
 **1C:Enterprise 的 MCP 服务器：AI 助手读取配置元数据并生成 BSL 代码**
 

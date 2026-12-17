@@ -1,6 +1,6 @@
 # bsorrentino/LangGraph-Swift
 
-⭐ 93 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bsorrentino/LangGraph-Swift) · [官网](https://bsorrentino.github.io/LangGraph-Swift/documentation/langgraph/) · 个人维护
+⭐ 94 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bsorrentino/LangGraph-Swift) · [官网](https://bsorrentino.github.io/LangGraph-Swift/documentation/langgraph/) · 个人维护
 
 **Swift 版 LangGraph：在 Apple 生态构建 LLM Agent 图架构**
 

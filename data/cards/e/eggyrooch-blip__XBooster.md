@@ -1,6 +1,6 @@
 # eggyrooch-blip/XBooster
 
-⭐ 20 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/eggyrooch-blip/XBooster) · [官网](https://x.com/eggyrooch) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/eggyrooch-blip/XBooster) · [官网](https://x.com/eggyrooch) · 个人维护 · 中文 README
 
 **Chrome 扩展：在 X 平台批量生成 AI 评论并按潜力筛选帖子**
 

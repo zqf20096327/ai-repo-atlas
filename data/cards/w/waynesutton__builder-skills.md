@@ -1,6 +1,6 @@
 # waynesutton/builder-skills
 
-⭐ 409 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/waynesutton/builder-skills) · [官网](https://www.npmjs.com/package/@waynesutton/builder-skills) · 个人维护
+⭐ 410 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/waynesutton/builder-skills) · [官网](https://www.npmjs.com/package/@waynesutton/builder-skills) · 个人维护
 
 **为用 Convex 开发应用的构建者提供编码 agent 工作流技能包**
 

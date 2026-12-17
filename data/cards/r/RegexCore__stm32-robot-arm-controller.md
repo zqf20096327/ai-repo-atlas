@@ -1,6 +1,6 @@
 # RegexCore/stm32-robot-arm-controller
 
-⭐ 10 · C · MIT · 推送 2026-10-15 · [GitHub](https://github.com/RegexCore/stm32-robot-arm-controller) · 个人维护
+⭐ 11 · C · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RegexCore/stm32-robot-arm-controller) · 个人维护
 
 **STM32 6自由度机械臂固件：运动学控制+AI 辅助桥接**
 

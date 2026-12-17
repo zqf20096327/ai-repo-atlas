@@ -1,6 +1,6 @@
 # libenxier-beep/codex-memories
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/libenxier-beep/codex-memories) · 个人维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/libenxier-beep/codex-memories) · 个人维护 · 中文 README
 
 **给 OpenAI Codex 的本地持久记忆运行时：Git 权威+渐进披露**
 

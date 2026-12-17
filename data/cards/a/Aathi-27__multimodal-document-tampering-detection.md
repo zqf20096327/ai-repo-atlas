@@ -1,6 +1,6 @@
 # Aathi-27/multimodal-document-tampering-detection
 
-⭐ 32 · Python · MIT-0 · 推送 2026-09-10 · [GitHub](https://github.com/Aathi-27/multimodal-document-tampering-detection) · 个人维护
+⭐ 32 · Python · MIT-0 · 推送 2026-12-17 · [GitHub](https://github.com/Aathi-27/multimodal-document-tampering-detection) · 个人维护
 
 **银行文件篡改检测系统：CV+OCR 六信号融合与风险评分**
 

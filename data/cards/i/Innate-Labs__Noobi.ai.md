@@ -1,6 +1,6 @@
 # Innate-Labs/Noobi.ai
 
-⭐ 256 · TypeScript · 推送 2026-09-26 · [GitHub](https://github.com/Innate-Labs/Noobi.ai) · 组织维护 · 中文 README
+⭐ 62 · TypeScript · 推送 2026-09-26 · [GitHub](https://github.com/Innate-Labs/Noobi.ai) · 组织维护 · 中文 README
 
 **macOS 桌面 agent：用 Codex 从一句话生成可玩的网页/Godot 游戏**
 

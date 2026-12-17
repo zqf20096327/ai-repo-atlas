@@ -1,6 +1,6 @@
 # AdityaRaj2434/awesome-muse-ai-skills
 
-⭐ 14 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AdityaRaj2434/awesome-muse-ai-skills) · 个人维护
+⭐ 15 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AdityaRaj2434/awesome-muse-ai-skills) · 个人维护
 
 **面向 Muse/Claude 等 agent 的技能策展清单，覆盖视频/语音/3D/工程**
 

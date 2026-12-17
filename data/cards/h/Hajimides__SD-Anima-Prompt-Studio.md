@@ -1,6 +1,6 @@
 # Hajimides/SD-Anima-Prompt-Studio
 
-⭐ 120 · HTML · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/Hajimides/SD-Anima-Prompt-Studio) · [官网](https://hajimides.github.io/SD-Anima-Prompt-Studio/) · 个人维护 · 中文 README
+⭐ 121 · HTML · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/Hajimides/SD-Anima-Prompt-Studio) · [官网](https://hajimides.github.io/SD-Anima-Prompt-Studio/) · 个人维护 · 中文 README
 
 **Stable Diffusion / Anima 提示词构建器：浏览器内直接使用的纯前端工具**
 

@@ -1,6 +1,6 @@
 # EL4CTEO/rust-blender-mcp
 
-⭐ 1,524 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
+⭐ 1,575 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
 
 **给 Blender 用户的 Rust 版 MCP 服务器，加速 AI 工具调用**
 

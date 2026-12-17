@@ -1,6 +1,6 @@
 # mlsa-book/MLSA
 
-⭐ 24 · TeX · MIT · 推送 2026-09-18 · [GitHub](https://github.com/mlsa-book/MLSA) · [官网](https://www.mlsabook.com) · 个人维护
+⭐ 24 · TeX · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mlsa-book/MLSA) · [官网](https://www.mlsabook.com) · 个人维护
 
 **机器学习生存分析开源电子书（CC BY-NC-SA 4.0）**
 

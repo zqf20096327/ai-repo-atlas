@@ -1,6 +1,6 @@
 # RanaShiva/sthanik
 
-⭐ 3 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/RanaShiva/sthanik) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地运行的 LFM3 模型 AI 工作室：聊天/视觉/语音/文档全离线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

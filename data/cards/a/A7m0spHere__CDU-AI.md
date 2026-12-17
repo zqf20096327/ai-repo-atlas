@@ -1,6 +1,6 @@
 # A7m0spHere/CDU-AI
 
-⭐ 12 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/A7m0spHere/CDU-AI) · [官网](wiki.cduai.top) · 组织维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/A7m0spHere/CDU-AI) · [官网](https://wiki.cduai.top) · 组织维护 · 中文 README
 
 **面向成都大学同学的开放 AI 学习站与共建指南**
 

@@ -1,6 +1,6 @@
 # chrisjq/AICoderNetBeansPlugin
 
-⭐ 11 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chrisjq/AICoderNetBeansPlugin) · 个人维护
+⭐ 11 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chrisjq/AICoderNetBeansPlugin) · 个人维护
 
 **NetBeans IDE 内多后端 AI 编码对话插件**
 

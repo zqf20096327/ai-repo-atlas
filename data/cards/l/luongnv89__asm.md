@@ -1,6 +1,6 @@
 # luongnv89/asm
 
-⭐ 979 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
+⭐ 980 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
 **为 AI 编码 agent 安装与审计 skills 的 CLI 管理器**
 

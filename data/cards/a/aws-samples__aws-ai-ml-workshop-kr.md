@@ -1,6 +1,6 @@
 # aws-samples/aws-ai-ml-workshop-kr
 
-⭐ 307 · Jupyter Notebook · MIT-0 · 推送 2026-11-29 · [GitHub](https://github.com/aws-samples/aws-ai-ml-workshop-kr) · 组织维护
+⭐ 307 · Jupyter Notebook · MIT-0 · 推送 2026-12-16 · [GitHub](https://github.com/aws-samples/aws-ai-ml-workshop-kr) · 组织维护
 
 **AWS 韩语 AI/ML 实操工作坊示例集合**
 

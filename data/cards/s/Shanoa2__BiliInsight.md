@@ -1,6 +1,6 @@
 # Shanoa2/BiliInsight
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/Shanoa2/BiliInsight) · 个人维护 · 中文 README
+⭐ 13 · Python · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/Shanoa2/BiliInsight) · 个人维护 · 中文 README
 
 **B 站评论区视频问答 Agent：@机器人即可提问任意视频**
 

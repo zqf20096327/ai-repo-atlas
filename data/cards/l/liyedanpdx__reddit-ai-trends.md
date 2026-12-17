@@ -1,6 +1,6 @@
 # liyedanpdx/reddit-ai-trends
 
-⭐ 879 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
+⭐ 879 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
 
 **自动抓取 Reddit AI 社区并生成中英文趋势日报的工具**
 

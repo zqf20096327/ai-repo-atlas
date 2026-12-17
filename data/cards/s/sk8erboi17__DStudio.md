@@ -1,6 +1,6 @@
 # sk8erboi17/DStudio
 
-⭐ 36 · TypeScript · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/sk8erboi17/DStudio) · 个人维护
+⭐ 35 · TypeScript · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/sk8erboi17/DStudio) · 个人维护
 
 **在 Mac 本地运行开源权重模型的桌面 AI 工作台**
 

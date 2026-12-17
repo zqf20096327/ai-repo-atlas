@@ -1,6 +1,6 @@
 # OWASP/www-project-promptme
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/OWASP/www-project-promptme) · [官网](https://owasp.org/www-project-promptme/) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/OWASP/www-project-promptme) · [官网](https://owasp.org/www-project-promptme/) · 组织维护
 
 **演示 OWASP LLM Top 10 安全漏洞的故意脆弱教学应用**
 

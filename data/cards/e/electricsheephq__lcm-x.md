@@ -1,6 +1,6 @@
 # electricsheephq/lcm-x
 
-⭐ 904 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
+⭐ 905 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
 
 **Hermes Agent 的无损记忆插件：保留每轮原始消息并可检索**
 

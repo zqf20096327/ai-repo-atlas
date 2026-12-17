@@ -1,6 +1,6 @@
 # DomynAI/domyn-agents
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DomynAI/domyn-agents) · 组织维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/DomynAI/domyn-agents) · 组织维护
 
 **将任意 AI 模型变为 CLI 助手的 Python agent 框架**
 

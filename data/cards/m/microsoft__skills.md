@@ -1,6 +1,6 @@
 # microsoft/skills
 
-⭐ 3,345 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/skills) · [官网](https://microsoft.github.io/skills/) · 组织维护
+⭐ 3,353 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/skills) · [官网](https://microsoft.github.io/skills/) · 组织维护
 
 **为编码 Agent 提供 Azure/Foundry 开发技能、模板与 MCP 配置的仓库**
 

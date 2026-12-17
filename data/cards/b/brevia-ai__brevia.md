@@ -1,6 +1,6 @@
 # brevia-ai/brevia
 
-⭐ 32 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/brevia-ai/brevia) · [官网](http://docs.brevia.app) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brevia-ai/brevia) · [官网](http://docs.brevia.app) · 组织维护
 
 **面向开发者的 RAG 与信息抽取应用构建框架及 API**
 

@@ -1,6 +1,6 @@
 # duncatzat/vigils
 
-⭐ 69 · Rust · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/duncatzat/vigils) · [官网](https://vigils.ai) · 个人维护 · 中文 README
+⭐ 68 · Rust · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/duncatzat/vigils) · [官网](https://vigils.ai) · 个人维护 · 中文 README
 
 **AI agent 本地控制平面：审计、审批、防泄密与沙箱**
 

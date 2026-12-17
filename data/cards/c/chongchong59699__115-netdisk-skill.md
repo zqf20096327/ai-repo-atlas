@@ -1,6 +1,6 @@
 # chongchong59699/115-netdisk-skill
 
-⭐ 31 · Python · 推送 2026-12-07 · [GitHub](https://github.com/chongchong59699/115-netdisk-skill) · 个人维护 · 中文 README
+⭐ 31 · Python · 推送 2026-12-17 · [GitHub](https://github.com/chongchong59699/115-netdisk-skill) · 个人维护 · 中文 README
 
 **给 Codex/OpenClaw 等 AI agent 的 115 网盘操作 skill**
 

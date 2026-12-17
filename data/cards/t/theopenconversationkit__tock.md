@@ -1,6 +1,6 @@
 # theopenconversationkit/tock
 
-⭐ 612 · Kotlin · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/theopenconversationkit/tock) · [官网](https://doc.tock.ai) · 组织维护
+⭐ 612 · Kotlin · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/theopenconversationkit/tock) · [官网](https://doc.tock.ai) · 组织维护
 
 **开源对话式 AI 平台：构建带 RAG 与 NLP 的聊天机器人**
 

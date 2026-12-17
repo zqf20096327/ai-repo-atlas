@@ -1,6 +1,6 @@
 # OschAI/VisioFirm
 
-⭐ 450 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 组织维护
+⭐ 450 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/OschAI/VisioFirm) · [官网](https://arxiv.org/abs/2509.04180) · 组织维护
 
 **给 CV 数据集标注者的 AI 预标注工具：模型先标，人来修正**
 

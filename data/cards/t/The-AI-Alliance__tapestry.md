@@ -1,6 +1,6 @@
 # The-AI-Alliance/tapestry
 
-⭐ 321 · Python · 推送 2026-12-15 · [GitHub](https://github.com/The-AI-Alliance/tapestry) · [官网](https://thealliance.ai/projects/tapestry/) · 组织维护
+⭐ 322 · Python · 推送 2026-12-17 · [GitHub](https://github.com/The-AI-Alliance/tapestry) · [官网](https://thealliance.ai/projects/tapestry/) · 组织维护
 
 **多方联合训练主权基础模型的开源训练平台与规范仓库**
 

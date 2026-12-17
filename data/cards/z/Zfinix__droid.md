@@ -1,6 +1,6 @@
 # Zfinix/droid
 
-⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Zfinix/droid) · [官网](https://droid.withaster.dev) · 组织维护
+⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Zfinix/droid) · [官网](https://droid.withaster.dev) · 组织维护
 
 **让 AI agent 像用户一样操作 Android 手机的应用，支持任意模型与 MCP/ACP 接入**
 

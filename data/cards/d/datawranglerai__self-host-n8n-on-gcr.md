@@ -1,6 +1,6 @@
 # datawranglerai/self-host-n8n-on-gcr
 
-⭐ 623 · HCL · MIT · 推送 2026-05-13 · [GitHub](https://github.com/datawranglerai/self-host-n8n-on-gcr) · 个人维护
+⭐ 621 · HCL · MIT · 推送 2026-05-13 · [GitHub](https://github.com/datawranglerai/self-host-n8n-on-gcr) · 个人维护
 
 **在 Google Cloud Run 上自部署 n8n 的分步部署指南**
 

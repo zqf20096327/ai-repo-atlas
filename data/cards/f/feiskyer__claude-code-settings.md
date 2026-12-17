@@ -1,6 +1,6 @@
 # feiskyer/claude-code-settings
 
-⭐ 1,698 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feiskyer/claude-code-settings) · [官网](https://feisky.xyz/claude-code-settings/) · 个人维护 · 中文 README
+⭐ 1,699 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feiskyer/claude-code-settings) · [官网](https://feisky.xyz/claude-code-settings/) · 个人维护 · 中文 README
 
 **为 Claude Code 用户提供技能、子代理与多模型配置模板集**
 

@@ -1,6 +1,6 @@
 # tangosdev/sm64ds-decomp
 
-⭐ 294 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tangosdev/sm64ds-decomp) · [官网](https://tangos.dev) · 组织维护
+⭐ 295 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tangosdev/sm64ds-decomp) · [官网](https://tangos.dev) · 组织维护
 
 **将 Super Mario 64 DS 反编译为 C/C++ 的字节级匹配工程**
 

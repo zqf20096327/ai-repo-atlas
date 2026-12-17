@@ -1,6 +1,6 @@
 # Coding-Solo/godot-mcp
 
-⭐ 7,104 · JavaScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/Coding-Solo/godot-mcp) · 个人维护
+⭐ 7,134 · JavaScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/Coding-Solo/godot-mcp) · 个人维护
 
 **让 AI agent 操作 Godot 引擎的 MCP 服务器**
 

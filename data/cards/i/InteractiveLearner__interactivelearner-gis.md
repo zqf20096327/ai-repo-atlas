@@ -1,6 +1,6 @@
 # InteractiveLearner/interactivelearner-gis
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/InteractiveLearner/interactivelearner-gis) · [官网](https://www.interactivelearner-gis.com/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/InteractiveLearner/interactivelearner-gis) · [官网](https://www.interactivelearner-gis.com/) · 个人维护
 
 **交互式 GIS 学习环境：帮助任何人自学地理信息系统**
 

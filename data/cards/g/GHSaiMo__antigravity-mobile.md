@@ -1,6 +1,6 @@
 # GHSaiMo/antigravity-mobile
 
-⭐ 243 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
+⭐ 256 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
 
 **Google Antigravity AI Agent 的原生移动伴侣与管理客户端**
 

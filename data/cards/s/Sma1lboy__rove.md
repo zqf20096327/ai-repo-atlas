@@ -1,6 +1,6 @@
 # Sma1lboy/rove
 
-⭐ 203 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
+⭐ 202 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
 
 **统一终端工作区：并行管理多个编程 Agent 会话**
 

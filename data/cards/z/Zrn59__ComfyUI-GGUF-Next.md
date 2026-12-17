@@ -1,6 +1,6 @@
 # Zrn59/ComfyUI-GGUF-Next
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zrn59/ComfyUI-GGUF-Next) · [官网](https://zrn59.me) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Zrn59/ComfyUI-GGUF-Next) · [官网](https://zrn59.me) · 个人维护
 
 **为 ComfyUI 提供 GGUF 量化模型加载节点的扩展**
 

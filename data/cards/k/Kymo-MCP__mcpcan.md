@@ -1,6 +1,6 @@
 # Kymo-MCP/mcpcan
 
-⭐ 732 · Go · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/Kymo-MCP/mcpcan) · [官网](https://www.mcpcan.com) · 组织维护 · 中文 README
+⭐ 730 · Go · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/Kymo-MCP/mcpcan) · [官网](https://www.mcpcan.com) · 组织维护 · 中文 README
 
 **面向 DevOps 团队的 MCP 服务容器化集中管理平台**
 

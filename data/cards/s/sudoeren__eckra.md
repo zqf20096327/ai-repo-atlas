@@ -1,6 +1,6 @@
 # sudoeren/eckra
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sudoeren/eckra) · [官网](https://www.npmjs.com/package/eckra) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sudoeren/eckra) · [官网](https://www.npmjs.com/package/eckra) · 个人维护
 
 **带 AI 提交信息与项目故事的交互式 Git 管理工具**
 

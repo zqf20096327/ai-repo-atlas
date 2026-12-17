@@ -1,6 +1,6 @@
 # siyuan-liu31/minimax-h3-video-studio
 
-⭐ 34 · Python · 推送 2026-10-24 · [GitHub](https://github.com/siyuan-liu31/minimax-h3-video-studio) · 个人维护 · 中文 README
+⭐ 35 · Python · 推送 2026-10-24 · [GitHub](https://github.com/siyuan-liu31/minimax-h3-video-studio) · 个人维护 · 中文 README
 
 **面向 MiniMax H3 的自托管 AI 视频创作工作台（浏览器 + CLI）**
 

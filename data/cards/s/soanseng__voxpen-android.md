@@ -1,6 +1,6 @@
 # soanseng/voxpen-android
 
-⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/soanseng/voxpen-android) · [官网](https://voxpen.app) · 个人维护 · 中文 README
+⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/soanseng/voxpen-android) · [官网](https://voxpen.app) · 个人维护 · 中文 README
 
 **Android AI 语音键盘：说出的话经 Whisper 转写、LLM 润色后插入任意应用**
 

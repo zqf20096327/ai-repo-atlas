@@ -1,6 +1,6 @@
 # 0xnici/lean-agent
 
-⭐ 3 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/0xnici/lean-agent) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0xnici/lean-agent) · 个人维护
 
 **跨平台 AI agent 架构起步套件：控制上下文膨胀与 token 开销**
 

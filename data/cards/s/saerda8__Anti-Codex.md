@@ -1,6 +1,6 @@
 # saerda8/Anti-Codex
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/saerda8/Anti-Codex) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/saerda8/Anti-Codex) · 个人维护 · 中文 README
 
 **给 Windows 官方 Codex Desktop 加第三方 API 与 Antigravity 接入的隔离副本**
 

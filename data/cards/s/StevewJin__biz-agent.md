@@ -1,6 +1,6 @@
 # StevewJin/biz-agent
 
-⭐ 3 · Java · MIT · 推送 2026-12-02 · [GitHub](https://github.com/StevewJin/biz-agent) · 个人维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/StevewJin/biz-agent) · 个人维护 · 中文 README
 
 **面向企业业务场景的自托管 AI 智能体平台**
 

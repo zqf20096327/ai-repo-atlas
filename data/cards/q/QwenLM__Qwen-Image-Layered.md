@@ -1,6 +1,6 @@
 # QwenLM/Qwen-Image-Layered
 
-⭐ 2,241 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-Layered) · 组织维护 · 中文 README
+⭐ 2,244 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-Layered) · 组织维护 · 中文 README
 
 **将图像分解为多个可独立编辑 RGBA 图层的生成模型**
 

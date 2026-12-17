@@ -1,6 +1,6 @@
 # gofireflyio/aiac
 
-⭐ 3,783 · Go · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/gofireflyio/aiac) · 组织维护
+⭐ 3,785 · Go · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/gofireflyio/aiac) · 组织维护
 
 **用 LLM 生成 IaC 模板与代码的 Go 库和命令行工具**
 

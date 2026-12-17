@@ -1,6 +1,6 @@
 # capture0x/redwitness
 
-⭐ 179 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/capture0x/redwitness) · [官网](https://github.com/capture0x/redwitness/releases/latest) · 个人维护
+⭐ 182 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/capture0x/redwitness) · [官网](https://github.com/capture0x/redwitness/releases/latest) · 个人维护
 
 **AI 渗透测试平台：检测 LLM 应用的注入与数据泄露**
 

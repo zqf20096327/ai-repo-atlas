@@ -1,6 +1,6 @@
 # ANDRETRIPOL/OpenGhost
 
-⭐ 533 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ANDRETRIPOL/OpenGhost) · [官网](https://andretripol.github.io/OpenGhost/) · 个人维护
+⭐ 558 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ANDRETRIPOL/OpenGhost) · [官网](https://andretripol.github.io/OpenGhost/) · 个人维护
 
 **面向个人用户的开源桌面 AI agent，边执行边用图形可视化讲解**
 

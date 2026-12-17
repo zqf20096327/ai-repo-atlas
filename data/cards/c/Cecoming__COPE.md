@@ -1,6 +1,6 @@
 # Cecoming/COPE
 
-⭐ 19 · Python · 推送 2026-06-03 · [GitHub](https://github.com/Cecoming/COPE) · 组织维护
+⭐ 20 · Python · 推送 2026-06-03 · [GitHub](https://github.com/Cecoming/COPE) · 组织维护
 
 **遮挡行人重识别研究代码：CVPR 2026 论文官方复现**
 

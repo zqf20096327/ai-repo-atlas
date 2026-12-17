@@ -1,6 +1,6 @@
 # microsoft/cowork-investment-assessment
 
-⭐ 11 · HTML · MIT · 推送 2026-10-08 · [GitHub](https://github.com/microsoft/cowork-investment-assessment) · [官网](https://aka.ms/CoworkInvestmentAdvisor) · 组织维护
+⭐ 12 · HTML · MIT · 推送 2026-10-08 · [GitHub](https://github.com/microsoft/cowork-investment-assessment) · [官网](https://aka.ms/CoworkInvestmentAdvisor) · 组织维护
 
 **评估 M365 Copilot Cowork 投资回报的评估工具包**
 

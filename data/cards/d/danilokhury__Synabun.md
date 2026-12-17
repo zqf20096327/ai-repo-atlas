@@ -1,6 +1,6 @@
 # danilokhury/Synabun
 
-⭐ 78 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
+⭐ 78 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
 
 **给编码 Agent 的本地 Agent 编排层：持久记忆+多 Worker 调度**
 

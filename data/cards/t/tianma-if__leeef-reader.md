@@ -1,6 +1,6 @@
 # tianma-if/leeef-reader
 
-⭐ 52 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/tianma-if/leeef-reader) · [官网](https://leeefreader.org) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/tianma-if/leeef-reader) · [官网](https://leeefreader.org) · 个人维护 · 中文 README
 
 **跨平台电子书阅读器：私有云加密同步与内置 MCP 供 AI 访问书库**
 

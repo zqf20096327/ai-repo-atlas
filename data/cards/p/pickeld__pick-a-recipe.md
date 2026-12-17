@@ -1,6 +1,6 @@
 # pickeld/pick-a-recipe
 
-⭐ 64 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
 
 **自托管服务：把烹饪视频转成结构化食谱**
 

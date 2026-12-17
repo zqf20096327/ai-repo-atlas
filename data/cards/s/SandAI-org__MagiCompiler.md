@@ -1,6 +1,6 @@
 # SandAI-org/MagiCompiler
 
-⭐ 351 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/SandAI-org/MagiCompiler) · 组织维护
+⭐ 351 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SandAI-org/MagiCompiler) · 组织维护
 
 **大模型推理与训练的即插即用编译优化框架**
 

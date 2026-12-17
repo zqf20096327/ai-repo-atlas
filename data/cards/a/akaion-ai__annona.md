@@ -1,6 +1,6 @@
 # akaion-ai/annona
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/akaion-ai/annona) · [官网](https://akaion-ai.github.io/annona/) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/akaion-ai/annona) · [官网](https://akaion-ai.github.io/annona/) · 组织维护
 
 **AI agent 主权执行内核：按策略决定每步运行位置并强制记录**
 

@@ -1,6 +1,6 @@
 # Sowiedu/Edict
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Sowiedu/Edict) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Sowiedu/Edict) · 个人维护
 
 **面向 AI agent 的编程语言：agent 直接生成 JSON AST 并经 MCP 编译执行**
 

@@ -1,6 +1,6 @@
 # cluster1900/apexo-code
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cluster1900/apexo-code) · 个人维护 · 中文 README
+⭐ 54 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cluster1900/apexo-code) · 个人维护 · 中文 README
 
 **面向开发者的多端编码 agent：TUI/Web/桌面三合一**
 

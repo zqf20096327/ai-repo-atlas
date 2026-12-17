@@ -1,6 +1,6 @@
 # innat/medic-ai
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/innat/medic-ai) · [官网](https://medicai.readthedocs.io/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/innat/medic-ai) · [官网](https://medicai.readthedocs.io/) · 个人维护
 
 **Keras 3 医学 2D/3D 影像分析工具库：分类、分割与预处理**
 

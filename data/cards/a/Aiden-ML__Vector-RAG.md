@@ -1,6 +1,6 @@
 # Aiden-ML/Vector-RAG
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Aiden-ML/Vector-RAG) · [官网](https://vector.z-space.online/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Aiden-ML/Vector-RAG) · [官网](https://vector.z-space.online/) · 个人维护 · 中文 README
 
 **面向企业私有化部署的 Agentic RAG 工作台**
 

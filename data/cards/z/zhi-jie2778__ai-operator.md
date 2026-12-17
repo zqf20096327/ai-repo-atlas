@@ -1,6 +1,6 @@
 # zhi-jie2778/ai-operator
 
-⭐ 4 · 推送 2026-11-02 · [GitHub](https://github.com/zhi-jie2778/ai-operator) · [官网](https://v.douyin.com/TvPY5BB35k8/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用视觉模型替人操作 PC 游戏键鼠的 Windows 工具**
 

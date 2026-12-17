@@ -1,6 +1,6 @@
 # techgopal/ultrafast-ai-gateway
 
-⭐ 21 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/techgopal/ultrafast-ai-gateway) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/techgopal/ultrafast-ai-gateway) · 个人维护
 
 **自托管 LLM API 网关：单 Rust 二进制提供路由、限额与控制台**
 

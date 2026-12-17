@@ -1,6 +1,6 @@
 # jazzyalex/agent-sessions
 
-⭐ 971 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jazzyalex/agent-sessions) · [官网](https://jazzyalex.github.io/agent-sessions/?campaign=github&ref=about-sidebar) · 个人维护
+⭐ 974 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jazzyalex/agent-sessions) · [官网](https://jazzyalex.github.io/agent-sessions/?campaign=github&ref=about-sidebar) · 个人维护
 
 **本地优先的 macOS 应用：浏览、检索并续跑多种 AI 编码 agent 的会话历史**
 

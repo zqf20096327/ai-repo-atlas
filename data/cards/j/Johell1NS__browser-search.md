@@ -1,6 +1,6 @@
 # Johell1NS/browser-search
 
-⭐ 558 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
+⭐ 559 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
 
 **AI agent 的技能：用 SearXNG/Camoufox/CloakBrowser 搜索、浏览并绕过反爬**
 

@@ -1,6 +1,6 @@
 # kitfunso/hippo-memory
 
-⭐ 809 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
+⭐ 809 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
 **给多编码 Agent 共享本地记忆库，避免换工具重头教**
 

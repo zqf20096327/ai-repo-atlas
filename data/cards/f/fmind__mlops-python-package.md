@@ -1,6 +1,6 @@
 # fmind/mlops-python-package
 
-⭐ 1,423 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fmind/mlops-python-package) · [官网](https://fmind.github.io/mlops-python-package/) · 个人维护
+⭐ 1,422 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fmind/mlops-python-package) · [官网](https://fmind.github.io/mlops-python-package/) · 个人维护
 
 **面向 MLOps 工程师的 Python 包模板与课程配套参考实现**
 

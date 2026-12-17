@@ -1,6 +1,6 @@
 # oomol-lab/epub-translator
 
-⭐ 891 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/oomol-lab/epub-translator) · [官网](https://pdfcraft.ai/epub-translator/?utm_source=epub_translator_github&utm_medium=referral&utm_campaign=pdfcraft_online&utm_content=repo_about) · 组织维护 · 中文 README
+⭐ 893 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/oomol-lab/epub-translator) · [官网](https://pdfcraft.ai/epub-translator/?utm_source=epub_translator_github&utm_medium=referral&utm_campaign=pdfcraft_online&utm_content=repo_about) · 组织维护 · 中文 README
 
 **面向外语阅读者的 EPUB 双语翻译工具：LLM 翻译并保留原文**
 

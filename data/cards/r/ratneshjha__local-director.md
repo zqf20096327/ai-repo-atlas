@@ -1,6 +1,6 @@
 # ratneshjha/local-director
 
-⭐ 37 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ratneshjha/local-director) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ratneshjha/local-director) · 个人维护
 
 **将故事转成分镜、静帧与 AI 视频片段的本地工具**
 

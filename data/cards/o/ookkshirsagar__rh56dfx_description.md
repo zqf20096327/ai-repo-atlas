@@ -1,6 +1,6 @@
 # ookkshirsagar/rh56dfx_description
 
-⭐ 16 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ookkshirsagar/rh56dfx_description) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ookkshirsagar/rh56dfx_description) · 个人维护
 
 **Inspire RH56DFX 六自由度灵巧手的 ROS 2 URDF 描述包**
 

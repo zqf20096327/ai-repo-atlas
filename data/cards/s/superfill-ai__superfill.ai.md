@@ -1,6 +1,6 @@
 # superfill-ai/superfill.ai
 
-⭐ 40 · TypeScript · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/superfill-ai/superfill.ai) · [官网](https://superfill.ai) · 个人维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/superfill-ai/superfill.ai) · [官网](https://superfill.ai) · 个人维护
 
 **跨浏览器 AI 表单自动填充扩展：记忆信息一次，处处填充**
 

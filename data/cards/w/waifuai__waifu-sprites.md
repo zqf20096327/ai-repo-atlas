@@ -1,6 +1,6 @@
 # waifuai/waifu-sprites
 
-⭐ 24 · JavaScript · MIT-0 · 推送 2026-11-10 · [GitHub](https://github.com/waifuai/waifu-sprites) · [官网](https://hermes-agent.nousresearch.com/marketplace/waifu-sprites) · 个人维护
+⭐ 24 · JavaScript · MIT-0 · 推送 2026-12-16 · [GitHub](https://github.com/waifuai/waifu-sprites) · [官网](https://hermes-agent.nousresearch.com/marketplace/waifu-sprites) · 个人维护
 
 **hermes-agent 的桌宠插件：随 agent 状态换播情绪视频**
 

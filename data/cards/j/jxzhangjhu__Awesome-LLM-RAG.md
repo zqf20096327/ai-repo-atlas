@@ -1,6 +1,6 @@
 # jxzhangjhu/Awesome-LLM-RAG
 
-⭐ 1,377 · 推送 2026-12-13 · [GitHub](https://github.com/jxzhangjhu/Awesome-LLM-RAG) · 个人维护
+⭐ 1,377 · 推送 2026-12-16 · [GitHub](https://github.com/jxzhangjhu/Awesome-LLM-RAG) · 个人维护
 
 **LLM 检索增强生成（RAG）进阶论文与资源清单**
 

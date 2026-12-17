@@ -1,6 +1,6 @@
 # BurlacuAndrei/sparkkeep
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/BurlacuAndrei/sparkkeep) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/BurlacuAndrei/sparkkeep) · 个人维护
 
 **自托管 AI 收集与分诊引擎：把链接笔记变成可执行看板**
 

@@ -1,6 +1,6 @@
 # zero11924065-dev/VetarAI
 
-⭐ 96 · Swift · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/zero11924065-dev/VetarAI) · 个人维护 · 中文 README
+⭐ 95 · Swift · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/zero11924065-dev/VetarAI) · 个人维护 · 中文 README
 
 **macOS 本地桌面应用：多 Agent 协作、知识仓库与工作流编排**
 

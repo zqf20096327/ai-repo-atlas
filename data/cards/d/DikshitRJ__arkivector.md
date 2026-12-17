@@ -1,6 +1,6 @@
 # DikshitRJ/arkivector
 
-⭐ 5 · C · MIT · 推送 2026-11-13 · [GitHub](https://github.com/DikshitRJ/arkivector) · [官网](https://arkivector.dikshitrj.in) · 个人维护
+⭐ 6 · C · MIT · 推送 2026-11-13 · [GitHub](https://github.com/DikshitRJ/arkivector) · [官网](https://arkivector.dikshitrj.in) · 个人维护
 
 **在 Arkiv 区块链上做向量检索的 pgvector 式引擎**
 

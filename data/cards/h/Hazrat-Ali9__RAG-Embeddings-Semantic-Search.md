@@ -1,6 +1,6 @@
 # Hazrat-Ali9/RAG-Embeddings-Semantic-Search
 
-⭐ 56 · 推送 2026-12-11 · [GitHub](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · [官网](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · 个人维护
+⭐ 57 · 推送 2026-12-11 · [GitHub](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · [官网](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · 个人维护
 
 **面向工程师的 RAG/嵌入/语义检索知识库与学习路线**
 

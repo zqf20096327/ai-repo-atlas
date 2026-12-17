@@ -1,6 +1,6 @@
 # aisecnomad/Nexus-Symbiote
 
-⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/aisecnomad/Nexus-Symbiote) · [官网](https://medium.com/@EmmanuelDahunsi/the-supply-chain-of-agency-c73667e08162) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI Agent 供应链生成证据化物料清单的扫描工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

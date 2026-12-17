@@ -1,6 +1,6 @@
 # minhvoio/macu_minimize-ai-credit-usage
 
-⭐ 15 · JavaScript · MIT · 推送 2026-04-27 · [GitHub](https://github.com/minhvoio/macu_minimize-ai-credit-usage) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-04-27 · [GitHub](https://github.com/minhvoio/macu_minimize-ai-credit-usage) · 个人维护
 
 **分析 Claude Code/OpenCode/Codex 工具调用记录，找出未使用的 MCP 工具以减少 token 开销**
 

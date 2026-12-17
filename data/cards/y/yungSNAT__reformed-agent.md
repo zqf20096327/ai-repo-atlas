@@ -1,6 +1,6 @@
 # yungSNAT/reformed-agent
 
-⭐ 848 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yungSNAT/reformed-agent) · 个人维护
+⭐ 874 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yungSNAT/reformed-agent) · 个人维护
 
 **Rust 实现的自主 Agent 运行时：CLI 与聊天平台运行，免 Python/Node.js**
 

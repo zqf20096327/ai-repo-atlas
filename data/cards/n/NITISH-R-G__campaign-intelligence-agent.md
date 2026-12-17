@@ -1,6 +1,6 @@
 # NITISH-R-G/campaign-intelligence-agent
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NITISH-R-G/campaign-intelligence-agent) · [官网](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NITISH-R-G/campaign-intelligence-agent) · [官网](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · 个人维护
 
 **营销决策多模态 AI Agent：分析活动证据、评估实验并做预算分配**
 

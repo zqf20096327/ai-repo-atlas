@@ -1,6 +1,6 @@
 # papervine/cli
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/papervine/cli) · [官网](https://www.papervine.io) · 组织维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/papervine/cli) · [官网](https://www.papervine.io) · 组织维护
 
 **开源 MDX 文档站生成器，Mintlify 兼容并带 AI 问答助手**
 

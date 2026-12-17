@@ -1,6 +1,6 @@
 # ryanbbrown/thinharness
 
-⭐ 17 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/ryanbbrown/thinharness) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/ryanbbrown/thinharness) · 个人维护
 
 **紧凑的 SDK-only Python agent harness 框架，供开发者构建 agent**
 

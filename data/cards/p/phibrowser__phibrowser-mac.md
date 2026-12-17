@@ -1,6 +1,6 @@
 # phibrowser/phibrowser-mac
 
-⭐ 476 · Swift · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/phibrowser/phibrowser-mac) · [官网](https://phibrowser.com) · 组织维护
+⭐ 477 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/phibrowser/phibrowser-mac) · [官网](https://phibrowser.com) · 组织维护
 
 **本地优先、AI 可选的 macOS 原生 Chromium 浏览器**
 

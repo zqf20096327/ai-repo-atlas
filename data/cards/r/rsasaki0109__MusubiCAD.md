@@ -1,6 +1,6 @@
 # rsasaki0109/MusubiCAD
 
-⭐ 10 · Rust · MIT · 推送 2026-10-19 · [GitHub](https://github.com/rsasaki0109/MusubiCAD) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rsasaki0109/MusubiCAD) · 个人维护
 
 **面向编码 agent 的参数化 CAD 插件，变更经 dry-run 验证**
 

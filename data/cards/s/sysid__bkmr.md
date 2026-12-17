@@ -1,6 +1,6 @@
 # sysid/bkmr
 
-⭐ 272 · Rust · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/sysid/bkmr) · 个人维护
+⭐ 273 · Rust · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/sysid/bkmr) · 个人维护
 
 **面向人类与 AI agent 的本地知识管理 CLI：存任意内容并按语义检索**
 

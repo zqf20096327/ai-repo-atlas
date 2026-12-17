@@ -1,6 +1,6 @@
 # Ferousco-dev/anti-slop-design
 
-⭐ 23 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Ferousco-dev/anti-slop-design) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Ferousco-dev/anti-slop-design) · 个人维护
 
 **给 Claude 的设计规范 Skill：阻止 AI 生成千篇一律的界面**
 

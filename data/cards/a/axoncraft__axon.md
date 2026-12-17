@@ -1,6 +1,6 @@
 # axoncraft/axon
 
-⭐ 14 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/axoncraft/axon) · 组织维护 · 中文 README
+⭐ 71 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/axoncraft/axon) · 组织维护 · 中文 README
 
 **跨桌面/手机/终端的个人 AI 助理，四端共用一个运行时**
 

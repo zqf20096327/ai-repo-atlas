@@ -1,6 +1,6 @@
 # microsoft/BCQuality
 
-⭐ 260 · AL · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/BCQuality) · 组织维护
+⭐ 260 · AL · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/BCQuality) · 组织维护
 
 **为 Business Central 开发 AI 工具提供知识库与技能内容**
 

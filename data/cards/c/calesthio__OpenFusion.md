@@ -1,6 +1,6 @@
 # calesthio/OpenFusion
 
-⭐ 20 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/calesthio/OpenFusion) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/calesthio/OpenFusion) · 个人维护
 
 **给 AI 编程 agent 的多模型路由：子任务派给够用的低价模型**
 

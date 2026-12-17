@@ -1,6 +1,6 @@
 # ggml-org/llama-install.sh
 
-⭐ 38 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ggml-org/llama-install.sh) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ggml-org/llama-install.sh) · 组织维护
 
 **一键安装预编译 llama.cpp 二进制的跨平台安装脚本**
 

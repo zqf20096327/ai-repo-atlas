@@ -1,6 +1,6 @@
 # rahulmasal/AetherisAI
 
-⭐ 12 · Kotlin · 推送 2026-05-23 · [GitHub](https://github.com/rahulmasal/AetherisAI) · 个人维护
+⭐ 13 · Kotlin · 推送 2026-05-23 · [GitHub](https://github.com/rahulmasal/AetherisAI) · 个人维护
 
 **Android 原生多模型 LLM 聊天客户端，自带密钥直连各家 API**
 

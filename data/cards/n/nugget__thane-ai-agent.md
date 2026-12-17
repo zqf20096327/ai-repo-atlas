@@ -1,6 +1,6 @@
 # nugget/thane-ai-agent
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nugget/thane-ai-agent) · 个人维护
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nugget/thane-ai-agent) · 个人维护
 
 **Home Assistant 的自主 AI 代理：感知家居数据并自主执行**
 

@@ -1,6 +1,6 @@
 # sisinflab/WaveDiT
 
-⭐ 11 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/sisinflab/WaveDiT) · [官网](https://danesed.github.io/wavedit-page/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sisinflab/WaveDiT) · [官网](https://danesed.github.io/wavedit-page/) · 组织维护
 
 **面向脑 MRI 研究者的小波流匹配 3D 脑部 MRI 合成模型**
 

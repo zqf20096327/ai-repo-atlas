@@ -1,6 +1,6 @@
 # Hoyant-Su/Agentic-RL-A3
 
-⭐ 17 · Python · 推送 2026-10-12 · [GitHub](https://github.com/Hoyant-Su/Agentic-RL-A3) · 组织维护
+⭐ 18 · Python · 推送 2026-10-12 · [GitHub](https://github.com/Hoyant-Su/Agentic-RL-A3) · 组织维护
 
 **NeurIPS 2026 论文：CLI agent 的结构化动作信用分配强化学习方法**
 

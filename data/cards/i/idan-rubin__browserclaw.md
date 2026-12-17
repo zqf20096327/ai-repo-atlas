@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw
 
-⭐ 82 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
+⭐ 83 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
 
 **为 AI agent 提供基于文本快照与 ref 定位的浏览器操作库**
 

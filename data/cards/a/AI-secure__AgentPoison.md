@@ -1,6 +1,6 @@
 # AI-secure/AgentPoison
 
-⭐ 262 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/AI-secure/AgentPoison) · [官网](https://billchan226.github.io/AgentPoison) · 组织维护
+⭐ 263 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/AI-secure/AgentPoison) · [官网](https://billchan226.github.io/AgentPoison) · 组织维护
 
 **LLM Agent 记忆/知识库后门投毒攻击的官方研究实现**
 

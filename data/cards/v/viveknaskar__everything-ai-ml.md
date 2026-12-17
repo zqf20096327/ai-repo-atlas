@@ -1,6 +1,6 @@
 # viveknaskar/everything-ai-ml
 
-⭐ 528 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
+⭐ 528 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
 **AI/ML 学习资源策展清单：318 条资源按 33 个主题分类**
 

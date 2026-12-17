@@ -1,6 +1,6 @@
 # SalvatoreCampagnese/unslop-skill
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SalvatoreCampagnese/unslop-skill) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SalvatoreCampagnese/unslop-skill) · 个人维护
 
 **检测并修复 UI 与文案中的 AI 模板化痕迹的编码 agent 技能**
 

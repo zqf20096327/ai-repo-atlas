@@ -1,6 +1,6 @@
 # davemessew/AgentFlux
 
-⭐ 298 · TypeScript · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/davemessew/AgentFlux) · [官网](https://agentflux.cloud) · 个人维护
+⭐ 298 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/davemessew/AgentFlux) · [官网](https://agentflux.cloud) · 个人维护
 
 **自托管的可视化工作流与自主 Agent 平台**
 

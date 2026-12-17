@@ -1,6 +1,6 @@
 # wqe1212/zaowu
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wqe1212/zaowu) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/wqe1212/zaowu) · 个人维护 · 中文 README
 
 **给创作者的本地桌面多智能体工作流工作室，明文 SOP 驱动图文视频生产**
 

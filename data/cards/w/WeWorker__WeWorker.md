@@ -1,6 +1,6 @@
 # WeWorker/WeWorker
 
-⭐ 1,168 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/WeWorker/WeWorker) · [官网](https://www.weworker.cc) · 组织维护 · 中文 README
+⭐ 1,169 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/WeWorker/WeWorker) · [官网](https://www.weworker.cc) · 组织维护 · 中文 README
 
 **桌面 AI agent：自然语言驱动浏览器在网站执行实际操作**
 

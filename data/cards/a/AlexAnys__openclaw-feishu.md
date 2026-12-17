@@ -1,6 +1,6 @@
 # AlexAnys/openclaw-feishu
 
-⭐ 685 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/AlexAnys/openclaw-feishu) · 个人维护 · 中文 README
+⭐ 684 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/AlexAnys/openclaw-feishu) · 个人维护 · 中文 README
 
 **飞书接入 OpenClaw 的配置指南与社区支持仓库**
 

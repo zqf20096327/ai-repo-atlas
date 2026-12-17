@@ -1,6 +1,6 @@
 # robinthibaut/skbel
 
-⭐ 31 · Python · BSD-3-Clause · 推送 2026-10-11 · [GitHub](https://github.com/robinthibaut/skbel) · [官网](https://skbel.readthedocs.io/) · 个人维护
+⭐ 30 · Python · BSD-3-Clause · 推送 2026-10-11 · [GitHub](https://github.com/robinthibaut/skbel) · [官网](https://skbel.readthedocs.io/) · 个人维护
 
 **基于 scikit-learn 的贝叶斯证据学习（BEL）框架，做后验推断与实验设计**
 

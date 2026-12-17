@@ -1,6 +1,6 @@
 # j3soon/whisper-to-input
 
-⭐ 146 · Kotlin · GPL-3.0 · 推送 2025-12-21 · [GitHub](https://github.com/j3soon/whisper-to-input) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **调用 Whisper 语音转文字的 Android 输入法键盘**
 
@@ -11,7 +11,7 @@ Android 输入法应用（IME），通过麦克风录音并将语音识别结果
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

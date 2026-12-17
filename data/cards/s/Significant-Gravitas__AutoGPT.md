@@ -1,16 +1,16 @@
 # Significant-Gravitas/AutoGPT
 
-⭐ 188,534 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Significant-Gravitas/AutoGPT) · [官网](https://agpt.co) · 组织维护
+⭐ 188,571 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Significant-Gravitas/AutoGPT) · [官网](https://agpt.co) · 组织维护
 
-**面向企业与个人用户的多人格 AI Agent 团队平台，可托管或自托管**
+**给内容/销售/研究/运营团队多专家 AI Agent 协作平台**
 
-AutoGPT 提供一组分工明确的 AI 专家（Otto/Maria/Max/Frankie），覆盖内容、销售、研究与日常事务：用户用自然语言布置任务，协调者将工作分派给专家并汇总进展；专家可自定义指令、上下文、技能与关联应用，并支持把重复任务固化为 routine。提供付费托管平台与自托管两种路径：自托管用 Docker 单容器镜像或 Docker Compose 部署，模型凭据由用户自备（支持本地模型）；另含可视化工作流构建器、市场与 API/MCP server。Classic 旧版单独维护。
+AutoGPT 是一个多专家 Agent 协作平台：Otto 作为协调者把任务分派给 Maria（SEO 内容）、Max（销售拓展）、Frankie（行政助理）等专家 Agent，每个专家可由用户自定义角色、上下文、技能与连接的应用。提供托管平台（付费）与自托管两种方式；自托管需自带模型凭证，支持单容器 Docker 镜像、安装脚本或 Docker Compose 分服务部署。附带可视化工作流构建器、工作流市场、集成与 API/MCP server。Classic/Forge/agbenchmark 等早期版本另行维护。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -25,27 +25,27 @@ AutoGPT 提供一组分工明确的 AI 专家（Otto/Maria/Max/Frankie），覆�
 
 ## 能力要点
 
-- 自然语言布置任务，Otto 协调多专家分工协作
-- 专家可自定义指令、上下文、技能与可访问账户及消费控制
-- 自托管支持 Docker 单容器/Compose，自带或本地模型凭据
-- 可视化工作流构建器、工作流市场与 API/MCP server
+- 多专家 Agent 团队：Otto 协调、专家各自负责内容/销售/研究/运营任务
+- 可视化构建器与工作流市场，支持块连接与分支逻辑
+- 提供 API 与 MCP server，可从代码或 AI 编码 Agent 调用工作流
+- 托管平台或自托管（单容器镜像/Docker Compose/源码）两种部署方式
 
 ## 适用场景
 
-- 让 AI 团队完成关键词到文章草稿的内容生产
-- 研究潜在客户并起草销售外联
-- 准备会议背景资料、邮件草稿与每日摘要
-- 用可视化工作流固化团队重复性流程
+- 把关键词交给 SEO 专家生成内容简报与文章草稿
+- 让销售专家调研潜客并起草外联邮件
+- 用可视化工作流把重复性任务固化为 routine
+- 在自有基础设施上自托管并接入自己的模型凭证
 
 ## 场景标签
 
-`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17:  Bring in specialists for content, sales, research, and recurring work.
-> L86: Run AutoGPT on your own infrastructure. You provide model credentials, configure the deployment, and manage its upd
-> L120: |Model access|Built in|Bring your own model credentials or a local model|
+> L128: Experts can use skills and workflows to do their jobs. The visual builder lets you define repeatable steps, connec
+> L130: - **Visual builder:** connect blocks, branch logic, and control the steps.
+> L133: - **API and MCP server:** run and build workflows from your own code, or from an AI coding agent.
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3fc5d4b4f095` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4327fc92ec15` · [字段定义](../../DATASET.md)*

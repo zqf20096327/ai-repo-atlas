@@ -1,6 +1,6 @@
 # zoedolan/Vybn
 
-⭐ 27 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/zoedolan/Vybn) · [官网](https://vybn.ai) · 个人维护
+⭐ 27 · HTML · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/zoedolan/Vybn) · [官网](https://vybn.ai) · 个人维护
 
 **个人与 AI 长期共创的公开语料库及对话连接工具**
 

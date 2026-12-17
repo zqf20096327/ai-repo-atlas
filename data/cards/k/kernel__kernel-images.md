@@ -1,6 +1,6 @@
 # kernel/kernel-images
 
-⭐ 1,195 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/kernel/kernel-images) · [官网](https://www.kernel.sh) · 组织维护
+⭐ 1,196 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kernel/kernel-images) · [官网](https://www.kernel.sh) · 组织维护
 
 **为自动化与 web agent 提供沙箱化 Chrome 浏览器镜像**
 

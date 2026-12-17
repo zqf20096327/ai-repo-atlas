@@ -1,6 +1,6 @@
 # lucifertrj/xqcstack
 
-⭐ 20 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucifertrj/xqcstack) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucifertrj/xqcstack) · 个人维护
 
 **给编码 Agent 加 xQc 风格提示词技能包（6 个技能）**
 

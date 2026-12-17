@@ -1,6 +1,6 @@
 # gogf/skills
 
-⭐ 82 · Go · 推送 2026-06-05 · [GitHub](https://github.com/gogf/skills) · 组织维护
+⭐ 83 · Go · 推送 2026-06-05 · [GitHub](https://github.com/gogf/skills) · 组织维护
 
 **面向 AI 的 GoFrame 框架技能集：让 AI 生成准确的 GoFrame 代码**
 

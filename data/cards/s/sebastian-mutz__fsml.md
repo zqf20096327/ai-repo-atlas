@@ -1,6 +1,6 @@
 # sebastian-mutz/fsml
 
-⭐ 27 · Fortran · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sebastian-mutz/fsml) · [官网](https://fsml.mutz.science) · 个人维护
+⭐ 27 · Fortran · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sebastian-mutz/fsml) · [官网](https://fsml.mutz.science) · 个人维护
 
 **面向科研的 Fortran 统计与机器学习库**
 

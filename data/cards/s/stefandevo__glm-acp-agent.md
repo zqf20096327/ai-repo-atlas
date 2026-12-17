@@ -1,6 +1,6 @@
 # stefandevo/glm-acp-agent
 
-⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/stefandevo/glm-acp-agent) · [官网](https://www.npmjs.com/package/glm-acp-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 ACP 兼容 IDE/客户端的 GLM Coding Plan 编码代理**
 
@@ -11,7 +11,7 @@ TypeScript 编写的 Agent Client Protocol（ACP）代理，通过 stdio 连接�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # hherb/primer
 
-⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/hherb/primer) · [官网](https://primer-ai.org/) · 个人维护
+⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/hherb/primer) · [官网](https://primer-ai.org/) · 个人维护
 
 **为儿童提供的苏格拉底式 AI 学习伴侣**
 

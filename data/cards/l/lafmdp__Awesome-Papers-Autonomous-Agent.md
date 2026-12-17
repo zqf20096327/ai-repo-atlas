@@ -1,6 +1,6 @@
 # lafmdp/Awesome-Papers-Autonomous-Agent
 
-⭐ 758 · 推送 2026-04-23 · [GitHub](https://github.com/lafmdp/Awesome-Papers-Autonomous-Agent) · 个人维护
+⭐ 757 · 推送 2026-04-23 · [GitHub](https://github.com/lafmdp/Awesome-Papers-Autonomous-Agent) · 个人维护
 
 **自主智能体（RL/LLM 两类）研究论文策展清单**
 

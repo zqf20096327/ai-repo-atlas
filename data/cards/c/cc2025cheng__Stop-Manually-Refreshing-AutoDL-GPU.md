@@ -1,6 +1,6 @@
 # cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
+⭐ 57 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
 
 **AutoDL 用户监控空闲 GPU 并自动创建开机的本地工具**
 

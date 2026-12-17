@@ -1,6 +1,6 @@
 # asrithtanniru/macflock
 
-⭐ 4 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/asrithtanniru/macflock) · [官网](https://macflock.asrithtanniru.dev) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asrithtanniru/macflock) · [官网](https://macflock.asrithtanniru.dev) · 个人维护
 
 **把闲置 Mac 组成分布式推理集群的菜单栏批处理队列**
 

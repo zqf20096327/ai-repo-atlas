@@ -1,6 +1,6 @@
 # inercia/mitto
 
-⭐ 34 · Go · 推送 2026-11-15 · [GitHub](https://github.com/inercia/mitto) · 个人维护
+⭐ 35 · Go · 推送 2026-11-15 · [GitHub](https://github.com/inercia/mitto) · 个人维护
 
 **跨设备管理多个 AI 编程 agent 会话的 CLI/Web/macOS 界面**
 

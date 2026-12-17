@@ -1,6 +1,6 @@
 # QwenLM/Qwen-Image-2.1
 
-⭐ 2,360 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-2.1) · 组织维护
+⭐ 2,371 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/QwenLM/Qwen-Image-2.1) · 组织维护
 
 **通义开源的文生图与图像编辑统一模型（7B 视觉生成组件）**
 

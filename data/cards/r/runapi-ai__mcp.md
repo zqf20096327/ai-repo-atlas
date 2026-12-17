@@ -1,6 +1,6 @@
 # runapi-ai/mcp
 
-⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/runapi-ai/mcp) · [官网](https://runapi.ai) · 组织维护
+⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/runapi-ai/mcp) · [官网](https://runapi.ai) · 组织维护
 
 **把 160+ 生成式模型接入 MCP 编码工具的 RunAPI 服务器**
 

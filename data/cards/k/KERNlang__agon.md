@@ -1,6 +1,6 @@
 # KERNlang/agon
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KERNlang/agon) · [官网](https://kernlang.com/agon) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KERNlang/agon) · [官网](https://kernlang.com/agon) · 个人维护
 
 **多 AI 引擎竞争协作编排 CLI：竞速写码、合议决策**
 

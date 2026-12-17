@@ -1,6 +1,6 @@
 # innightwolfsleep/llm_telegram_bot
 
-⭐ 135 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/innightwolfsleep/llm_telegram_bot) · 个人维护
+⭐ 136 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/innightwolfsleep/llm_telegram_bot) · 个人维护
 
 **把本地 LLM 接入 Telegram 的聊天机器人（独立应用/扩展）**
 

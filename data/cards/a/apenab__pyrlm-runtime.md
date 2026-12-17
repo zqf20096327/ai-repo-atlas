@@ -1,6 +1,6 @@
 # apenab/pyrlm-runtime
 
-⭐ 33 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/apenab/pyrlm-runtime) · [官网](https://arxiv.org/html/2512.24601v1) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/apenab/pyrlm-runtime) · [官网](https://arxiv.org/html/2512.24601v1) · 个人维护
 
 **为开发者提供的递归语言模型最小 Python 运行时**
 

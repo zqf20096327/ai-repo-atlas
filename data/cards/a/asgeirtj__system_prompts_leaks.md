@@ -1,10 +1,10 @@
 # asgeirtj/system_prompts_leaks
 
-⭐ 74,730 · JavaScript · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/asgeirtj/system_prompts_leaks) · 个人维护
+⭐ 74,819 · JavaScript · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/asgeirtj/system_prompts_leaks) · 个人维护
 
-**各主流聊天机器人泄露系统提示词的版本化收藏库**
+**收录主流聊天机器人泄露系统提示词的资料库**
 
-收录 ChatGPT、Claude、Gemini、Grok、Kimi、Qwen、GLM 等产品及 Claude Code、Codex、Cursor 等编程工具的泄露系统提示词全文，按厂商与产品分目录组织，标注捕获日期并保留历史版本（自 2025 年 5 月起）。条目以表格链接形式列出，持续更新近期新增内容，接受 PR 补充不同结果。README 显示其被媒体报道、23 篇学术论文引用为资料来源。属于纯文档资料集合，无安装与运行说明。
+收集 ChatGPT、Claude、Gemini、Grok 等主流聊天机器人及 Claude Code、Codex、Cursor 等编码工具的泄露系统提示词全文，按厂商与产品分类组织，每条记录标注捕获日期，自 2025 年 5 月起跟踪各版本变化并持续更新。README 无安装或运行说明，属于纯文档/资料集合。被多篇学术论文与媒体报道引用为资料来源，更新通过 PR 接收社区贡献。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@
 
 ## 能力要点
 
-- 按厂商/产品组织，覆盖 Claude、ChatGPT、Gemini 等多个系列的系统提示词全文
-- 每条标注捕获日期，保留多版本历史记录（含旧版与已弃用产品）
-- 被 23 篇学术论文（IEEE S&P、ICLR、CHI、EMNLP 等）及媒体报道引用为来源
+- 按厂商与产品分类组织，含捕获日期与版本追踪
+- 覆盖 Claude Code、Codex、Cursor 等编码工具的系统提示词
+- 自 2025 年 5 月起记录各版本历史变化
+- 被 IEEE S&P、ICLR 等学术论文与华盛顿邮报引用为来源
 
 ## 适用场景
 
-- 查阅某个聊天机器人特定版本的系统提示词
-- 研究系统提示词随版本的演变
-- 作为学术研究中系统提示词分析的资料来源
+- 研究各厂商系统提示词的写法与演进
+- 为学术写作查找泄露提示词的一手资料
+- 对比同一产品不同版本的提示词差异
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Claude · Claude Code · ChatGPT · Codex · Gemini · Antigravity · Grok · Muse · Kimi · Qwen · GLM · MiniMax · Cursor ·
-> L23: ## Most recent additions/changes
 > L44: |Model|Prompt|Captured|
+> L25: |What|Date|Link|
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d8a5773ce928` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `749c87c7a6b3` · [字段定义](../../DATASET.md)*

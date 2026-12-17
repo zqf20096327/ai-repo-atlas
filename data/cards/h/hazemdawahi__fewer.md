@@ -1,6 +1,6 @@
 # hazemdawahi/fewer
 
-⭐ 75 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
+⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
 
 **降低 Claude Code 长输出 token 消耗的本地 CLI 工具**
 

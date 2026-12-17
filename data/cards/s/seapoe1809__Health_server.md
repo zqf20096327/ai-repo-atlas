@@ -1,6 +1,6 @@
 # seapoe1809/Health_server
 
-⭐ 49 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/seapoe1809/Health_server) · [官网](https://seapoe1809.pythonanywhere.com/login) · 个人维护
+⭐ 49 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/seapoe1809/Health_server) · [官网](https://seapoe1809.pythonanywhere.com/login) · 个人维护
 
 **Linux 自托管的个人健康记录管理助手，本地 LLM 生成健康洞察**
 

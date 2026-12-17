@@ -1,6 +1,6 @@
 # microsoft/github-constellation-software
 
-⭐ 13 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/microsoft/github-constellation-software) · [官网](https://microsoft.github.io/github-constellation-software/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/github-constellation-software) · [官网](https://microsoft.github.io/github-constellation-software/) · 组织维护
 
 **面向 CSI 旗下企业的 GitHub 与 Copilot 资源策展中心**
 

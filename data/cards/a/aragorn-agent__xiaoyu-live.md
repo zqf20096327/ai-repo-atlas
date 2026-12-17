@@ -1,6 +1,6 @@
 # aragorn-agent/xiaoyu-live
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/aragorn-agent/xiaoyu-live) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/aragorn-agent/xiaoyu-live) · 个人维护 · 中文 README
 
 **给抖音主播搭建一个可 7×24 运行的 AI 虚拟主播直播间**
 

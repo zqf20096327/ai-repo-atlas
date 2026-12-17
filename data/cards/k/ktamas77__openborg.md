@@ -1,6 +1,6 @@
 # ktamas77/openborg
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ktamas77/openborg) · [官网](https://openborg.org) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ktamas77/openborg) · [官网](https://openborg.org) · 个人维护
 
 **自托管平台：为 AI agent 分配隔离的 Linux 计算机并托管其运行**
 

@@ -1,6 +1,6 @@
 # suenot/aicommit
 
-⭐ 25 · Rust · Unlicense · 推送 2026-03-30 · [GitHub](https://github.com/suenot/aicommit) · [官网](https://aicommit.suenot.com) · 个人维护
+⭐ 25 · Rust · Unlicense · 推送 2026-12-16 · [GitHub](https://github.com/suenot/aicommit) · [官网](https://aicommit.suenot.com) · 个人维护
 
 **用 LLM 生成 git 提交信息的命令行工具**
 

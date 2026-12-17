@@ -1,6 +1,6 @@
 # justin13601/ACES
 
-⭐ 51 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/justin13601/ACES) · [官网](https://eventstreamaces.readthedocs.io/en/latest/) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/justin13601/ACES) · [官网](https://eventstreamaces.readthedocs.io/en/latest/) · 组织维护
 
 **为医疗研究者从事件流 EHR 数据自动提取任务队列的 Python 库**
 

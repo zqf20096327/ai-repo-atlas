@@ -1,6 +1,6 @@
 # lotar/dunno-engine
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
 
 **面向 RTX 5090/RTX PRO 6000/Colab G4/Apple Silicon 的本地 LLM 推理引擎**
 

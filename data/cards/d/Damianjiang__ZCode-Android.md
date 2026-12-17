@@ -1,6 +1,6 @@
 # Damianjiang/ZCode-Android
 
-⭐ 11 · Kotlin · 推送 2026-10-03 · [GitHub](https://github.com/Damianjiang/ZCode-Android) · [官网](https://damianjiang.github.io/ZCode-Android/) · 个人维护 · 中文 README
+⭐ 12 · Kotlin · 推送 2026-10-03 · [GitHub](https://github.com/Damianjiang/ZCode-Android) · [官网](https://damianjiang.github.io/ZCode-Android/) · 个人维护 · 中文 README
 
 **非官方 Android 客户端：手机远程查看和操控桌面 ZCode 会话**
 

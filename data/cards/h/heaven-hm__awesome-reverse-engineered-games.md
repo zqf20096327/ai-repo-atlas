@@ -1,6 +1,6 @@
 # heaven-hm/awesome-reverse-engineered-games
 
-⭐ 39 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/heaven-hm/awesome-reverse-engineered-games) · 个人维护
+⭐ 41 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/heaven-hm/awesome-reverse-engineered-games) · 个人维护
 
 **AI 辅助逆向/反编译/重建游戏的案例清单与指南**
 

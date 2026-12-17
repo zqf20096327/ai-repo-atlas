@@ -1,6 +1,6 @@
 # KacemMathlouthi/animus
 
-⭐ 21 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/KacemMathlouthi/animus) · [官网](https://tryanimus.app) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/KacemMathlouthi/animus) · [官网](https://tryanimus.app) · 个人维护
 
 **对话式 agent 生成有解说的研究型解释视频（Manim）**
 

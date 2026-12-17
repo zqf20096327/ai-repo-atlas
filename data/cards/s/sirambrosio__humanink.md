@@ -1,6 +1,6 @@
 # sirambrosio/humanink
 
-⭐ 10 · MIT · 推送 2026-03-23 · [GitHub](https://github.com/sirambrosio/humanink) · 个人维护
+⭐ 11 · MIT · 推送 2026-03-23 · [GitHub](https://github.com/sirambrosio/humanink) · 个人维护
 
 **给写作者的 Claude Code 技能：检测并改写 AI 痕迹文本**
 

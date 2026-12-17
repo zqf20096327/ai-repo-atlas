@@ -1,10 +1,10 @@
 # coleam00/Archon
 
-⭐ 24,126 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/coleam00/Archon) · [官网](https://archon.diy) · 个人维护
+⭐ 24,135 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/coleam00/Archon) · [官网](https://archon.diy) · 个人维护
 
-**AI 编码工作流编排器：用 YAML 定义流程并驱动编码 Agent 执行**
+**AI 编码工作流编排工具：用 YAML 固化流程并运行编码代理**
 
-以 YAML 工作流描述软件开发流程，由引擎调度 AI Agent、脚本与人工决策节点执行，目标是让编码过程可重复。核心为工作流引擎、隔离（git worktree）、持久状态、注意力队列与审计日志；通过插件接入 Agent 运行时（Claude Code、Codex、Pi）、代码托管（GitHub）与聊天（Slack）。内置 sdlc 包覆盖从 issue 到合并 PR 的流程。自托管，默认 SQLite，可选 PostgreSQL；MIT 许可，macOS/Linux/Windows 提供安装脚本、Homebrew，另有源码与 Docker 方式。
+一个面向 AI 编码的 harness/factory 构建工具：用户以 YAML 描述工作流图（节点可为 agent 提示、bash 命令、脚本、循环、人工等待或子工作流），Archon 负责运行，代理在各步骤内提供判断。内置 SDLC 工作流包覆盖从 issue 到合并 PR 的流程，含构建队列、合并队列、审批门与事件日志。自托管运行，默认 SQLite、可选 PostgreSQL。自身不替代编码代理，而是通过各代理的 CLI/SDK 运行 Claude Code、Codex 和 Pi，使用用户已有的账号。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -27,26 +27,25 @@
 
 ## 能力要点
 
-- YAML 工作流引擎：agent、脚本、循环、审批门等节点组成流程图
-- 运行各自使用独立 git worktree，可并行多个运行
-- 插件体系：工作流包、Agent 运行时、代码托管、聊天平台四类
-- 内置 sdlc 包：issue 分诊、构建队列、合并队列与发现归档
+- YAML 工作流图编排 agent/脚本/人工决策节点
+- 审批门、完整事件日志与每次运行的成本记录存于自有数据库
+- 插件体系：工作流包、Provider、Forge、Chat 四类，GitHub 作为插件注册表
+- 每次运行默认获得独立 git worktree，可多运行并行
 
 ## 适用场景
 
-- 把修 bug、开 PR 的固定流程写成工作流交给编码 Agent 执行
-- 在审批门处人工决策，其余步骤由队列自动推进
-- 通过 Slack 或 GitHub webhook 远程启动和跟进运行
+- 把团队的规划-实现-审查-提交流程固化为可重复的工作流
+- issue 自动流转到待合并 PR，人工只处理需要决策的事项
+- 将非编码流程（内容生产、研究、运维）写成工作流由代理执行
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: Archon is a factory builder. You describe how work should get done as YAML workflows, and Archon runs them with AI 
 > L27: - **Your agents, your subscriptions.** Archon is not another coding agent. It runs Claude Code, Codex and Pi throug
-> L82: |Provider|An agent runtime|Claude Code, Codex, Pi|
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7399d7831d1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7c2c46ce8ec9` · [字段定义](../../DATASET.md)*

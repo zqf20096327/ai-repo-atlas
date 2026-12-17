@@ -1,6 +1,6 @@
 # codewhale-hq/Codewhale
 
-⭐ 41,268 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/codewhale-hq/Codewhale) · [官网](https://codewhale.net/) · 个人维护 · 中文 README
+⭐ 41,271 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/codewhale-hq/Codewhale) · [官网](https://codewhale.net/) · 个人维护 · 中文 README
 
 **给开发者的开源 Rust 终端/桌面编码 agent，任意模型可接**
 

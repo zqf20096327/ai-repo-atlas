@@ -1,6 +1,6 @@
 # axoviq-ai/synthadoc
 
-⭐ 1,965 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
+⭐ 1,969 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
 
 **把原始文档编译成可审计结构化 wiki 的 LLM 知识引擎**
 

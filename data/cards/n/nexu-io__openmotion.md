@@ -1,10 +1,10 @@
 # nexu-io/openmotion
 
-⭐ 20,010 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nexu-io/openmotion) · [官网](https://open-design.ai/motion/) · 组织维护 · 中文 README
+⭐ 20,190 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nexu-io/openmotion) · [官网](https://open-design.ai/motion/) · 组织维护
 
-**开源视频动效工作室：用 agent 把参考视频重做成品牌视频并导出 MP4**
+**开源视频动效工作室：用 agent 将参考视频重建为可编辑的品牌动画**
 
-OpenMotion 定位为 Claude Motion 与 CapCut 的开源替代，是一个全栈 agentic 视频工作室：上传参考视频或粘贴社媒链接，由用户自己的编码 agent 拆解镜头与转场、以 HTML/CSS/JS 重建场景、生成缺失素材，并可在 Studio 时间线中编辑、渲染为 MP4，导出面向 YouTube/Shorts/Reels/TikTok 等平台。采用 BYOA/BYOK 模式，支持 22 个本地 agent（Claude Code、Codex、Qwen Code 等）；定义 Motion.md Markdown 格式描述镜头顺序与时间；集成 GPT Image、Seedance、Suno、ElevenLabs 等媒体模型生成图像、视频、音乐与配音。桌面端提供 macOS/Windows 安装包，也可经 ChatGPT Marketplace、Skills CLI（npx）或从源码本地运行。
+OpenMotion 定位为 Claude Motion 与 CapCut 的开源替代，以 HTML/CSS/JS 描述场景、排版、转场与时长，将参考视频或社媒链接经 agent 拆解后重建为可编辑项目，并在 Studio 时间线中修改后渲染 MP4。采用 BYOA/BYOK 模式：用户在本地 agent 中用自己的 API key 运行，支持 22 个本地 agent 与 Motion.md（Markdown 格式的镜头/时长描述）。可通过 OpenDesign Cloud、桌面安装包（macOS/Windows）、ChatGPT Marketplace 或 Skills CLI 安装；npm 本地安装路径标注为 legacy 存档。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ OpenMotion 定位为 Claude Motion 与 CapCut 的开源替代，是一个全栈 
 
 ## 能力要点
 
-- 以 HTML/CSS/JS 编写视频场景，同一项目在 Studio 编辑并渲染 MP4
-- BYOA/BYOK：支持 22 个本地 agent，使用用户自己的 API key
-- Motion.md Markdown 格式描述镜头顺序、时长与转场
-- 集成图像、视频、音乐、TTS 媒体模型的生成能力
+- 用 HTML/CSS/JS 编写视频场景，同一项目在 Studio 编辑并渲染 MP4
+- 支持 22 个本地 agent（Claude Code、Codex CLI 等）的 BYOA/BYOK 模式
+- Motion.md 格式描述镜头顺序、时长与转场
+- 云端托管 Super Agent 可免本地 Node.js/FFmpeg/API key 配置
 
 ## 适用场景
 
-- 把参考视频用自己品牌与文案重做成营销视频
-- 为 YouTube Shorts、Reels、TikTok 制作竖版短视频
-- 用 agent 批量修改口播、字幕、结尾等视频版本
+- 把参考视频换成自己的品牌素材后重新制作
+- 为 YouTube Shorts/Reels/TikTok 生成竖版动效视频
+- 用 agent 修改旁白、字幕或结尾后重新渲染 MP4
 - 导入 HyperFrames 项目 ZIP 继续编辑
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`编码 Agent` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L26: OpenMotion is a **full-stack agentic video** studio and an **open-source alternative to Claude Motion and CapCut**.
-> L28: - 🎬 **Full-stack video recreation.** Code video with HTML. Your agent breaks down the reference, rebuilds its shots
 > L29: - 🔑 **BYOA — Bring Your Own Agent. BYOK — Bring Your Own Keys.** OpenMotion is free and open source. Recreate video
+> L247: **Code video with HTML.** OpenMotion uses HTML, CSS and JavaScript to describe scenes, typography, layout, transit
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `83dbee7eb00a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a9ff53517143` · [字段定义](../../DATASET.md)*

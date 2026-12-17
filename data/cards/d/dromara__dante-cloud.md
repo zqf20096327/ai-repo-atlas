@@ -1,6 +1,6 @@
 # dromara/dante-cloud
 
-⭐ 971 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dromara/dante-cloud) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
+⭐ 971 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dromara/dante-cloud) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
 
 **企业级云原生微服务基座，一套代码切换微服务与单体**
 

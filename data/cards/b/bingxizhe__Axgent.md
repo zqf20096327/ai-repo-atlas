@@ -1,6 +1,6 @@
 # bingxizhe/Axgent
 
-⭐ 3 · C++ · MIT · 推送 2026-11-11 · [GitHub](https://github.com/bingxizhe/Axgent) · 个人维护 · 中文 README
+⭐ 4 · C++ · MIT · 推送 2026-11-11 · [GitHub](https://github.com/bingxizhe/Axgent) · 个人维护 · 中文 README
 
 **Android 手机上的 GUI Agent：自然语言下达任务自动操作屏幕**
 

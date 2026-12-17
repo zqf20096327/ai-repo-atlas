@@ -1,6 +1,6 @@
 # s60sc/ESP32-CAM_MJPEG2SD
 
-⭐ 1,823 · C++ · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/s60sc/ESP32-CAM_MJPEG2SD) · 个人维护
+⭐ 1,823 · C++ · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/s60sc/ESP32-CAM_MJPEG2SD) · 个人维护
 
 **给 ESP32-CAM 用户的移动侦测录像与 MJPEG 串流固件**
 

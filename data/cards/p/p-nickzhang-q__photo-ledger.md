@@ -1,6 +1,6 @@
 # p-nickzhang-q/photo-ledger
 
-⭐ 15 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/p-nickzhang-q/photo-ledger) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/p-nickzhang-q/photo-ledger) · 个人维护 · 中文 README
 
 **离线端侧识别支付截图生成账目的 Android 记账应用**
 

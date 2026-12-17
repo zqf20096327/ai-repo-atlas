@@ -1,6 +1,6 @@
 # AJ/FinSight
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AJ/FinSight) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AJ/FinSight) · 个人维护
 
 **本地 AI 分析银行/信用卡账单的个人财务可视化应用**
 

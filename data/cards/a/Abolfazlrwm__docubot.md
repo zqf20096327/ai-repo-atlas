@@ -1,6 +1,6 @@
 # Abolfazlrwm/docubot
 
-⭐ 6 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Abolfazlrwm/docubot) · [官网](https://abolfazlrwm.github.io/docubot/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Abolfazlrwm/docubot) · [官网](https://abolfazlrwm.github.io/docubot/) · 个人维护 · 中文 README
 
 **给开发者的 RAG 知识库后端：上传文档、流式问答、可溯源引用**
 

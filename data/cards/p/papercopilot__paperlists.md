@@ -1,6 +1,6 @@
 # papercopilot/paperlists
 
-⭐ 977 · Python · 推送 2026-12-16 · [GitHub](https://github.com/papercopilot/paperlists) · [官网](https://papercopilot.com/) · 组织维护
+⭐ 978 · Python · 推送 2026-12-17 · [GitHub](https://github.com/papercopilot/paperlists) · [官网](https://papercopilot.com/) · 组织维护
 
 **学术会议论文数据集：聚合多源论文记录供检索与统计**
 

@@ -1,6 +1,6 @@
 # JaySpiffy/GameAssetStudio
 
-⭐ 424 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · [官网](https://spiffyassetstudio.com) · 个人维护
+⭐ 437 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · [官网](https://spiffyassetstudio.com) · 个人维护
 
 **给游戏开发者用的本地 GPU 生成 2D 素材工作台**
 

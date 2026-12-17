@@ -1,6 +1,6 @@
 # youichi-uda/blender-mcp-pro
 
-⭐ 34 · Python · 推送 2026-12-16 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
+⭐ 35 · Python · 推送 2026-12-16 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
 
 **让 Claude/Cursor 等 AI 助手通过 MCP 操控 Blender 的付费工具**
 

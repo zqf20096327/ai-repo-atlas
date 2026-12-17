@@ -1,6 +1,6 @@
 # MLT-OSS/FirstData
 
-⭐ 188 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/MLT-OSS/FirstData) · [官网](https://firstdata.deepminer.com.cn) · 组织维护 · 中文 README
+⭐ 190 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/MLT-OSS/FirstData) · [官网](https://firstdata.deepminer.com.cn) · 组织维护 · 中文 README
 
 **面向 AI Agent 的权威数据源知识库与 MCP 检索服务**
 

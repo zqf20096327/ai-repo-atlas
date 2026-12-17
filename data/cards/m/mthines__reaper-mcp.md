@@ -1,6 +1,6 @@
 # mthines/reaper-mcp
 
-⭐ 52 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mthines/reaper-mcp) · [官网](https://reaper-mcp.vercel.app) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mthines/reaper-mcp) · [官网](https://reaper-mcp.vercel.app) · 个人维护
 
 **REAPER 用户的 MCP 服务器：用自然语言让 AI 完成混音母带**
 

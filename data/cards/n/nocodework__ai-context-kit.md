@@ -1,6 +1,6 @@
 # nocodework/ai-context-kit
 
-⭐ 37 · Shell · MIT · 推送 2026-10-16 · [GitHub](https://github.com/nocodework/ai-context-kit) · [官网](https://nocodework.io) · 组织维护
+⭐ 37 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nocodework/ai-context-kit) · [官网](https://nocodework.io) · 组织维护
 
 **一次编写个人/公司上下文 Markdown，复用于各 AI 工具**
 

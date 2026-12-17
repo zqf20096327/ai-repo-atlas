@@ -1,6 +1,6 @@
 # niubiman7/colab-comfyui-minimax-h3
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/niubiman7/colab-comfyui-minimax-h3) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/niubiman7/colab-comfyui-minimax-h3) · 个人维护 · 中文 README
 
 **给 AI 编程智能体用的 Colab 云端 2K 音视频制片技能**
 

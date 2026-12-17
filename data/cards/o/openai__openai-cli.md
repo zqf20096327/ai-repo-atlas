@@ -1,6 +1,6 @@
 # openai/openai-cli
 
-⭐ 1,209 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openai/openai-cli) · 组织维护
+⭐ 1,210 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-cli) · 组织维护
 
 **开发者调用 OpenAI REST API 的官方命令行工具**
 

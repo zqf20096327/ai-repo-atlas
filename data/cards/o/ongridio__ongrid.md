@@ -1,6 +1,6 @@
 # ongridio/ongrid
 
-⭐ 1,342 · Go · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ongridio/ongrid) · [官网](https://ongrid.cloud) · 组织维护 · 中文 README
+⭐ 1,346 · Go · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ongridio/ongrid) · [官网](https://ongrid.cloud) · 组织维护 · 中文 README
 
 **面向运维团队的 AI 值班代理：从 IM 诊断并修复基础设施故障**
 

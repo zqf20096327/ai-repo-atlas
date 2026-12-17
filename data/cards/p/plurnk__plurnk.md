@@ -1,6 +1,6 @@
 # plurnk/plurnk
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/plurnk/plurnk) · [官网](https://www.npmjs.com/package/@plurnk/plurnk) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/plurnk/plurnk) · [官网](https://www.npmjs.com/package/@plurnk/plurnk) · 个人维护
 
 **给开发者的终端编码 Agent：模型自策上下文与可组合工具**
 

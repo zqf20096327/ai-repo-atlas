@@ -1,6 +1,6 @@
 # UpstageAI/korean-report-hwpx
 
-⭐ 26 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/UpstageAI/korean-report-hwpx) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/UpstageAI/korean-report-hwpx) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护 · 中文 README
 
 **韩国公文 HWPX 生成 MCP 服务器：52 个机构格式报告与新闻稿**
 

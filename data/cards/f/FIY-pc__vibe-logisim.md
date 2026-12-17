@@ -1,6 +1,6 @@
 # FIY-pc/vibe-logisim
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/FIY-pc/vibe-logisim) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/FIY-pc/vibe-logisim) · 个人维护 · 中文 README
 
 **计算机组成原理课程的 AI 电路工作台：画图仿真兼 AI 排错讲解**
 

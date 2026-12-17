@@ -1,6 +1,6 @@
 # TheoreticalEcology/s-jSDM
 
-⭐ 82 · R · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/TheoreticalEcology/s-jSDM) · [官网](https://cran.r-project.org/web/packages/sjSDM/index.html) · 组织维护
+⭐ 82 · R · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/TheoreticalEcology/s-jSDM) · [官网](https://cran.r-project.org/web/packages/sjSDM/index.html) · 组织维护
 
 **面向生态学研究者的可扩展联合物种分布模型 R 包**
 

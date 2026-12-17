@@ -1,6 +1,6 @@
 # toon-format/toon
 
-⭐ 25,723 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/toon-format/toon) · [官网](https://toonformat.dev) · 个人维护
+⭐ 25,732 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/toon-format/toon) · [官网](https://toonformat.dev) · 个人维护
 
 **面向 LLM 提示的 JSON 紧凑序列化格式与 TypeScript SDK**
 

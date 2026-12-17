@@ -1,6 +1,6 @@
 # noxred-research/browserx
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/noxred-research/browserx) · [官网](https://browserx.dev) · 组织维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/noxred-research/browserx) · [官网](https://browserx.dev) · 组织维护
 
 **面向授权安全研究的 Rust 浏览器池与会话托管服务**
 

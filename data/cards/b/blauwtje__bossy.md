@@ -1,6 +1,6 @@
 # blauwtje/bossy
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/blauwtje/bossy) · [官网](https://blauwtje.github.io/bossy/) · 个人维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/blauwtje/bossy) · [官网](https://blauwtje.github.io/bossy/) · 个人维护
 
 **Claude Code 插件：按任务难度在 Sonnet/Opus 间路由，降低编码成本**
 

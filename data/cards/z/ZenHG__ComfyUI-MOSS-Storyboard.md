@@ -1,6 +1,6 @@
 # ZenHG/ComfyUI-MOSS-Storyboard
 
-⭐ 27 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZenHG/ComfyUI-MOSS-Storyboard) · [官网](https://registry.comfy.org/nodes/moss-storyboard) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZenHG/ComfyUI-MOSS-Storyboard) · [官网](https://registry.comfy.org/nodes/moss-storyboard) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：MOSS 图像故事板、局部编辑与 LLM 提示词**
 

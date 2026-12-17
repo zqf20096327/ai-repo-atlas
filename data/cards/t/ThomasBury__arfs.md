@@ -1,6 +1,6 @@
 # ThomasBury/arfs
 
-⭐ 146 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
 
 **Python 特征选择库：为 ML 建模筛出全部相关特征**
 

@@ -1,6 +1,6 @@
 # janclemenslab/das
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/janclemenslab/das) · [官网](http://janclemenslab.org/das/) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/janclemenslab/das) · [官网](http://janclemenslab.org/das/) · 组织维护
 
 **用深度神经网络自动标注动物发声的音频分割工具**
 

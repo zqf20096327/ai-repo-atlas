@@ -1,6 +1,6 @@
 # gluztm/dsh-chief
 
-⭐ 201 · JavaScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
+⭐ 211 · JavaScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
 
 **DSH 的任务管理插件：跨对话串起任务线与工程档案**
 

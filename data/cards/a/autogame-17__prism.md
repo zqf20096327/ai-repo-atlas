@@ -1,6 +1,6 @@
 # autogame-17/prism
 
-⭐ 20 · Go · AGPL-3.0 · 推送 2026-05-20 · [GitHub](https://github.com/autogame-17/prism) · 个人维护 · 中文 README
+⭐ 21 · Go · AGPL-3.0 · 推送 2026-05-20 · [GitHub](https://github.com/autogame-17/prism) · 个人维护 · 中文 README
 
 **桌面单二进制 LLM 网关：37 家供应商统一为一个 OpenAI 兼容端点**
 

@@ -1,6 +1,6 @@
 # GINIUS123/EUfirst
 
-⭐ 24 · CC0-1.0 · 推送 2026-03-30 · [GitHub](https://github.com/GINIUS123/EUfirst) · 个人维护
+⭐ 25 · CC0-1.0 · 推送 2026-03-30 · [GitHub](https://github.com/GINIUS123/EUfirst) · 个人维护
 
 **欧盟主权 AI 工具策展清单：按类别收录经来源核验的 50+ 工具**
 

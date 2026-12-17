@@ -1,6 +1,6 @@
 # revolover00/Claude-clone
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/revolover00/Claude-clone) · [官网](https://claude-clone.ai.studio/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/revolover00/Claude-clone) · [官网](https://claude-clone.ai.studio/) · 个人维护 · 中文 README
 
 **开发者自托管的多模型 BYOK 聊天界面，复刻 Claude.ai 体验**
 

@@ -1,6 +1,6 @@
 # ChoMinGi/langfuse-otel-java
 
-⭐ 10 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChoMinGi/langfuse-otel-java) · [官网](https://chomingi.github.io/langfuse-otel-java/) · 个人维护
+⭐ 11 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ChoMinGi/langfuse-otel-java) · [官网](https://chomingi.github.io/langfuse-otel-java/) · 个人维护
 
 **Java/Spring AI/LangChain4j 应用接入 Langfuse 链路追踪**
 

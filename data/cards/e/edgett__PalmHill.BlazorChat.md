@@ -1,6 +1,6 @@
 # edgett/PalmHill.BlazorChat
 
-⭐ 72 · C# · 推送 2026-02-07 · [GitHub](https://github.com/edgett/PalmHill.BlazorChat) · [官网](https://palmhillai.com/) · 个人维护
+⭐ 71 · C# · 推送 2026-02-07 · [GitHub](https://github.com/edgett/PalmHill.BlazorChat) · [官网](https://palmhillai.com/) · 个人维护
 
 **面向用户的本地 LLM 聊天 Web 应用（C# Blazor）**
 

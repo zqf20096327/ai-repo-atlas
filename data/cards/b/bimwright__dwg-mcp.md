@@ -1,6 +1,6 @@
 # bimwright/dwg-mcp
 
-⭐ 50 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/bimwright/dwg-mcp) · [官网](https://bimwright.dev/dwg-mcp) · 组织维护 · 中文 README
+⭐ 52 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bimwright/dwg-mcp) · [官网](https://bimwright.dev/dwg-mcp) · 组织维护 · 中文 README
 
 **MCP 网关：让 AI 客户端操作本地 AutoCAD 绘制与编辑 DWG**
 

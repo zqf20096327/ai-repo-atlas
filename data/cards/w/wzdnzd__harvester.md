@@ -1,6 +1,6 @@
 # wzdnzd/harvester
 
-⭐ 610 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/wzdnzd/harvester) · [官网](https://github.com/wzdnzd/harvester) · 个人维护 · 中文 README
+⭐ 610 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/wzdnzd/harvester) · [官网](https://github.com/wzdnzd/harvester) · 个人维护 · 中文 README
 
 **面向 GitHub 与网络空间数据源的通用采集框架，以 AI 服务密钥发现为例**
 

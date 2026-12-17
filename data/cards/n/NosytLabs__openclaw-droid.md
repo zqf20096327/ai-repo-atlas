@@ -1,6 +1,6 @@
 # NosytLabs/openclaw-droid
 
-⭐ 36 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NosytLabs/openclaw-droid) · [官网](https://github.com/NosytLabs/openclaw-droid) · 个人维护
+⭐ 36 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NosytLabs/openclaw-droid) · [官网](https://github.com/NosytLabs/openclaw-droid) · 个人维护
 
 **Android 上通过 Termux 运行 OpenClaw 网关的一键安装器**
 

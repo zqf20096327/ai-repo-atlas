@@ -1,6 +1,6 @@
 # microsoft/Huabu
 
-⭐ 209 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/Huabu) · [官网](https://microsoft.github.io/Huabu/) · 组织维护 · 中文 README
+⭐ 211 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/Huabu) · [官网](https://microsoft.github.io/Huabu/) · 组织维护 · 中文 README
 
 **人机共思的无限画布：把笔记文件与 AI 代理放在同一空间**
 

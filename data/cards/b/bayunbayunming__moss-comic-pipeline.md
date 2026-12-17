@@ -1,6 +1,6 @@
 # bayunbayunming/moss-comic-pipeline
 
-⭐ 6 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bayunbayunming/moss-comic-pipeline) · 个人维护 · 中文 README
+⭐ 7 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bayunbayunming/moss-comic-pipeline) · 个人维护 · 中文 README
 
 **面向漫画创作者的七环节出图流程工具链与经验文档**
 

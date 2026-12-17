@@ -1,6 +1,6 @@
 # Buggist/dsh-context-toolkit
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Buggist/dsh-context-toolkit) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Buggist/dsh-context-toolkit) · 个人维护 · 中文 README
 
 **DSH 插件组合包：让 agent 自主管理上下文水位与折叠**
 

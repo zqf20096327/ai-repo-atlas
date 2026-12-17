@@ -1,6 +1,6 @@
 # solitern/DeskPark
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/solitern/DeskPark) · 个人维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/solitern/DeskPark) · 个人维护 · 中文 README
 
 **网页桌游平台：斗地主/掼蛋/德州/四川麻将等人机与联机对局**
 

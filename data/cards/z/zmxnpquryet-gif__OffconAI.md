@@ -1,6 +1,6 @@
 # zmxnpquryet-gif/OffconAI
 
-⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/zmxnpquryet-gif/OffconAI) · [官网](https://zmxnpquryet-gif.github.io/OffconAI/) · 个人维护 · 中文 README
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/zmxnpquryet-gif/OffconAI) · [官网](https://zmxnpquryet-gif.github.io/OffconAI/) · 个人维护 · 中文 README
 
 **安卓与桌面端本地离线 AI 工作区：在本机运行 LLM/视觉/语音**
 

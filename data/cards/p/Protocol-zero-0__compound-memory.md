@@ -1,6 +1,6 @@
 # Protocol-zero-0/compound-memory
 
-⭐ 343 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Protocol-zero-0/compound-memory) · 个人维护 · 中文 README
+⭐ 342 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Protocol-zero-0/compound-memory) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等编码 agent 提供跨会话跨机器长期记忆**
 

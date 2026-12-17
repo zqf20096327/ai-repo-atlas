@@ -1,6 +1,6 @@
 # qifan777/dive-into-spring-ai
 
-⭐ 425 · Java · 推送 2026-11-05 · [GitHub](https://github.com/qifan777/dive-into-spring-ai) · [官网](https://www.jarcheng.top/blog/project/spring-ai/intro.html) · 个人维护 · 中文 README
+⭐ 424 · Java · 推送 2026-11-05 · [GitHub](https://github.com/qifan777/dive-into-spring-ai) · [官网](https://www.jarcheng.top/blog/project/spring-ai/intro.html) · 个人维护 · 中文 README
 
 **SpringAI 教学项目：覆盖 SSE/RAG/Agent 等知识点的配套代码**
 

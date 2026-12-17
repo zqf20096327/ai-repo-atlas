@@ -1,6 +1,6 @@
 # SalvorLabs/Salvor
 
-⭐ 14 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SalvorLabs/Salvor) · [官网](https://salvorknows.dev/) · 组织维护
+⭐ 14 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SalvorLabs/Salvor) · [官网](https://salvorknows.dev/) · 组织维护
 
 **给编码代理的仓库内工程知识层：留存决策、失败与待办**
 

@@ -1,6 +1,6 @@
 # chickadee-project/chickadee_studio
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/chickadee-project/chickadee_studio) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/chickadee-project/chickadee_studio) · 组织维护
 
 **检测公共网站隐藏广告的桌面应用：OCR+本地ML+DOM分析**
 

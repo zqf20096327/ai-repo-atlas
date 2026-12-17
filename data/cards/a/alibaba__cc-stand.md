@@ -1,6 +1,6 @@
 # alibaba/cc-stand
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/alibaba/cc-stand) · [官网](https://alibaba.github.io/cc-stand/) · 组织维护 · 中文 README
+⭐ 24 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/alibaba/cc-stand) · [官网](https://alibaba.github.io/cc-stand/) · 组织维护 · 中文 README
 
 **钉钉个人数字替身工作台：本机 AI Agent 代拟回复待你审批**
 

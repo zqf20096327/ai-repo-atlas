@@ -1,10 +1,10 @@
 # ahujasid/mcp-for-blender
 
-⭐ 39,316 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ahujasid/mcp-for-blender) · [官网](https://www.mcp-for-blender.com/) · 个人维护
+⭐ 39,660 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ahujasid/mcp-for-blender) · [官网](https://www.mcp-for-blender.com/) · 个人维护
 
-**用任意 LLM 通过 MCP 控制 Blender 进行 3D 建模与场景操作**
+**通过 MCP 协议让 LLM 控制 Blender 进行 3D 建模**
 
-由 Blender 插件与 MCP 服务器两部分组成：插件在 Blender 内启动 socket 服务器接收并执行命令，Python 服务器实现 Model Context Protocol 并连接二者。支持创建/修改/删除 3D 对象、材质控制、AI 直接编写 Blender Python、多视角渲染自检，以及接入 Poly Haven、Sketchfab、Meshy、Hunyuan3D、World Labs Atlas 等资产生成源。提供一键安装脚本配置常见 MCP 客户端，Docker 运行方式可用，另有 BLENDER_MCP_SAFE_MODE 脚本校验机制。
+由 Blender 插件（内建 socket 服务器）与实现 Model Context Protocol 的 Python 服务器组成的第三方集成，声明与 Blender 官方无关。AI 客户端经 MCP 向 Blender 发送命令，支持创建/修改/删除物体、材质控制、多角度渲染自检，AI 可直接编写 Blender Python 代码；可调用 Poly Haven、Sketchfab 等资产及 Meshy/Tripo 等生成服务。提供一键安装脚本自动配置 Claude Desktop、Cursor 等客户端，含 safe mode 校验脚本。注意 socket 服务器无认证加密。
 
 ## 筛选速览
 
@@ -27,24 +27,24 @@
 
 ## 能力要点
 
-- Blender 插件（socket 服务器）+ MCP 服务器双组件架构
-- 支持 Claude Desktop、Cursor、VS Code 等多种 MCP 客户端的一键配置
-- 可视化自检：多角度、相机、线框、X 射线视图与渲染
-- Safe mode 可在脚本执行前校验并阻断文件读写、联网等风险操作
+- 双向通信：MCP 服务器经 socket 连接 Blender 插件执行命令
+- 视觉自检：多角度、线框、X-ray、渲染图供 AI 检查自身工作
+- 一键安装脚本自动发现并配置多个 MCP 客户端并装插件
+- safe mode 可在脚本执行前校验并阻止风险代码
 
 ## 适用场景
 
-- 通过自然语言对话让 AI 在 Blender 中建模和搭建场景
-- AI 生成并导入 3D 资产（Poly Haven、Sketchfab、Meshy 等）
-- 把相机动画渲染成视频文件
+- 用自然语言驱动 Blender 建模与场景搭建
+- 让 AI 生成并检查自己的 Blender Python 脚本
+- 在 Blender 内调用 AI 生成 3D 模型、图片与视频
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `编码 Agent` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: MCP for Blender — Connect Blender to any LLM
+> L6: Prompt-assisted 3D modeling, scene creation, and manipulation, driven by AI.
 > L142: 1. **Blender Addon** (`addon.py`) — a Blender addon that creates a socket server within Blender to receive and exe
 > L143: 2. **MCP Server** (`src/blender_mcp/server.py`) — a Python server that implements the Model Context Protocol and c
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e78d56a22a7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f9aa6e574ff6` · [字段定义](../../DATASET.md)*

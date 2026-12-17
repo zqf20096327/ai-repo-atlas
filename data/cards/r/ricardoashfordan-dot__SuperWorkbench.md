@@ -1,6 +1,6 @@
 # ricardoashfordan-dot/SuperWorkbench
 
-⭐ 4 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ricardoashfordan-dot/SuperWorkbench) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ricardoashfordan-dot/SuperWorkbench) · 个人维护 · 中文 README
 
 **本地多智能体编排工作室：统一调度本地 AI CLI 与 API**
 

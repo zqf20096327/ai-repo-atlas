@@ -1,6 +1,6 @@
 # connor-john/greyfox-archive
 
-⭐ 13 · TeX · 推送 2026-11-24 · [GitHub](https://github.com/connor-john/greyfox-archive) · [官网](https://www.instagram.com/greyfox.iix) · 个人维护
+⭐ 14 · TeX · 推送 2026-11-24 · [GitHub](https://github.com/connor-john/greyfox-archive) · [官网](https://www.instagram.com/greyfox.iix) · 个人维护
 
 **greyfox 笔记片段的 PDF 归档集，供个人阅读**
 

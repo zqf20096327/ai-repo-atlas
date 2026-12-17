@@ -1,6 +1,6 @@
 # ztztzt6666/boardpilot
 
-⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ztztzt6666/boardpilot) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ztztzt6666/boardpilot) · 个人维护 · 中文 README
 
 **面向嘉立创EDA专业版的硬件设计 Agent：需求到 Gerber 全链路**
 

@@ -1,6 +1,6 @@
 # in30mn1a/LumiMuse
 
-⭐ 31 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/in30mn1a/LumiMuse) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/in30mn1a/LumiMuse) · 个人维护 · 中文 README
 
 **本地自部署的 AI 角色扮演/陪伴应用，带长期记忆与生图**
 

@@ -1,6 +1,6 @@
 # antonorlov/mcp-postgres-server
 
-⭐ 25 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/antonorlov/mcp-postgres-server) · [官网](https://www.npmjs.com/package/mcp-postgres-server) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/antonorlov/mcp-postgres-server) · [官网](https://www.npmjs.com/package/mcp-postgres-server) · 个人维护
 
 **让 MCP 客户端通过工具查询 PostgreSQL 的 MCP 服务器**
 

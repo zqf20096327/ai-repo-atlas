@@ -1,6 +1,6 @@
 # microsoft/azure-skills
 
-⭐ 1,717 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/azure-skills) · 组织维护
+⭐ 1,717 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/azure-skills) · 组织维护
 
 **为编码 Agent 提供 Azure 技能与 MCP 服务器配置的插件**
 

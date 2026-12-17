@@ -1,6 +1,6 @@
 # rudy2steiner/awesome-agent-loops
 
-⭐ 10 · Python · CC0-1.0 · 推送 2026-10-14 · [GitHub](https://github.com/rudy2steiner/awesome-agent-loops) · [官网](https://agentloophub.com) · 个人维护
+⭐ 10 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/rudy2steiner/awesome-agent-loops) · [官网](https://agentloophub.com) · 个人维护
 
 **AI 编程 agent 循环工程模式与工具的策展清单**
 

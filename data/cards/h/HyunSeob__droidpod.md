@@ -1,6 +1,6 @@
 # HyunSeob/droidpod
 
-⭐ 404 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
+⭐ 516 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
 **把备用 Android 手机变成远程 MCP 服务器供 AI agent 使用**
 

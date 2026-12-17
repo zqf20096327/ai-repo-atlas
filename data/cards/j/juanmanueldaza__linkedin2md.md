@@ -1,6 +1,6 @@
 # juanmanueldaza/linkedin2md
 
-⭐ 52 · Python · GPL-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/juanmanueldaza/linkedin2md) · [官网](https://linkedin2md.daza.ar) · 个人维护
+⭐ 53 · Python · GPL-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/juanmanueldaza/linkedin2md) · [官网](https://linkedin2md.daza.ar) · 个人维护
 
 **把 LinkedIn 数据导出转为 Markdown 与 PDF 简历的零依赖 Python CLI**
 

@@ -1,6 +1,6 @@
 # Security-FIT/Latium
 
-⭐ 11 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Security-FIT/Latium) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Security-FIT/Latium) · 组织维护
 
 **面向安全研究的 ROME 模型编辑复现与评测框架**
 

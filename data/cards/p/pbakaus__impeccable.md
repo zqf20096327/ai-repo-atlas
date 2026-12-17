@@ -1,10 +1,10 @@
 # pbakaus/impeccable
 
-⭐ 127,035 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
+⭐ 127,683 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
 
-**为编码 agent 提供设计词汇与检查技能，减少 AI 生成界面的套路化输出**
+**给 AI 编程助手提供设计审美词汇与审查命令的工具集**
 
-以 agent 技能形式安装到编码工具中的设计工作流集合：24 个斜杠命令分为 Steer（bolder/quieter/typeset 等方向调整）、Review（critique 评分 UX、audit 技术审计）与 Finish（polish/harden/adapt 等收尾）三类；内置 63 条确定性规则的 slop 检测器，无 LLM、无 API key，可在 agent hook、CI/CLI、浏览器扩展三种方式运行。通过 npx 安装，支持 Claude Code、Codex CLI、GitHub Copilot 等 20 余种编码工具，也可用 git submodule 或手动复制分发；无 Node 时引擎以自包含二进制运行。主要面向已有界面组件的迭代打磨。
+Impeccable 为编码 agent 提供一组设计技能：24 个命令覆盖风格调整（bolder/quieter/polish 等）、设计评审（critique 评分、audit 检查无障碍与性能）和收尾工作（harden/clarify/optimize）。附带一个 slop 检测器：63 条确定性规则识别 AI 生成界面的常见套路（如 Inter 字体滥用、紫蓝渐变），无需 LLM 与 API key，可在 agent 内、CI（GitHub/GitLab SARIF 上传）或 Chrome 扩展中运行。通过 npx 安装，支持 Claude Code、Codex CLI、GitHub Copilot 等 20 种编码工具，另有 git submodule 与手动复制两种安装方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 24 个斜杠命令覆盖设计方向调整、UX 评审与上线收尾
-- 63 条确定性规则的 slop 检测器，无需 LLM 与 API key
-- 支持 agent hook、CI/CLI（含 GitHub code scanning SARIF 上传）、浏览器扩展三种运行方式
-- 支持 20 余种编码工具，提供 npm、submodule、手动复制多种安装路径
+- 24 个设计命令：Steer/Review/Finish/Iterate live/Plan 五类
+- 63 条确定性 slop 检测规则，无 LLM、无 API key
+- 支持 GitHub code scanning 与 GitLab Code Quality 的 CI 集成
+- 安装器自动为支持的工具配置 design hook，扫描 agent 编辑的每个 UI 文件
 
 ## 适用场景
 
-- 让编码 agent 生成页面时避免千篇一律的默认样式
-- 在 CI 中对 UI 文件做可访问性与质量检查并在 PR 上标注
-- 在浏览器中选中元素实时切换设计变体并写回源码
-- 对已有组件做上线前的 polish 与 edge case 加固
+- 让编码 agent 生成界面时避免千篇一律的 AI 风格
+- 在 CI 中对 UI 变更做设计质量门禁
+- 对现有页面跑无障碍与可用性审查并按优先级修复
+- 在浏览器中选中元素实时迭代设计变体
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码审查` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's
-> L11: It installs the skills for your coding tools. No account needed.
 > L15: Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google An
+> L31: - **A slop detector.** 63 deterministic rules flag the tells above, plus quality problems like cramped padding and 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d75a286b4b3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a07340665244` · [字段定义](../../DATASET.md)*

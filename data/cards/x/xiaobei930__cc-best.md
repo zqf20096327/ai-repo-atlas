@@ -1,6 +1,6 @@
 # xiaobei930/cc-best
 
-⭐ 51 · JavaScript · MIT · 推送 2026-06-12 · [GitHub](https://github.com/xiaobei930/cc-best) · [官网](https://xiaobei930.github.io/cc-best/) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · MIT · 推送 2026-06-12 · [GitHub](https://github.com/xiaobei930/cc-best) · [官网](https://xiaobei930.github.io/cc-best/) · 个人维护 · 中文 README
 
 **Claude Code 插件：提供 PM→Lead→Dev→QA 角色化开发工作流**
 

@@ -1,6 +1,6 @@
 # Jer-y/copilot-proxy
 
-⭐ 48 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Jer-y/copilot-proxy) · [官网](https://jer-y.github.io/copilot-proxy/) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Jer-y/copilot-proxy) · [官网](https://jer-y.github.io/copilot-proxy/) · 个人维护 · 中文 README
 
 **将 GitHub Copilot 身份暴露为 OpenAI/Anthropic 兼容 API 的本地反向代理**
 

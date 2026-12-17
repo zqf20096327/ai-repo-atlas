@@ -1,6 +1,6 @@
 # MacTian/AI-SOP
 
-⭐ 33 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MacTian/AI-SOP) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MacTian/AI-SOP) · 个人维护 · 中文 README
 
 **制造业团队的实时 SOP 合规视觉监控应用**
 

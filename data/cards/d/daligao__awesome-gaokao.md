@@ -1,6 +1,6 @@
 # daligao/awesome-gaokao
 
-⭐ 21 · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/daligao/awesome-gaokao) · 个人维护 · 中文 README
+⭐ 22 · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/daligao/awesome-gaokao) · 个人维护 · 中文 README
 
 **面向高考考生与教育者的开源备考资源精选清单**
 

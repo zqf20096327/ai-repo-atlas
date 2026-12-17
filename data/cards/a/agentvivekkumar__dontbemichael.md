@@ -1,6 +1,6 @@
 # agentvivekkumar/dontbemichael
 
-⭐ 1,529 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
+⭐ 1,544 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
 **面向小企业的本地多 agent 桌面办公应用，基于已有 Claude 订阅**
 

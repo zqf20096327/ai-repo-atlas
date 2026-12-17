@@ -1,6 +1,6 @@
 # openreachtech/hora-boilerplate
 
-⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openreachtech/hora-boilerplate) · [官网](https://openreach.tech/#hora) · 组织维护
+⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openreachtech/hora-boilerplate) · [官网](https://openreach.tech/#hora) · 组织维护
 
 **以规格驱动、由 Claude Code 逐特性构建 Web 应用的模板仓库**
 

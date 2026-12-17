@@ -1,6 +1,6 @@
 # LinearBoost/linearboost-classifier
 
-⭐ 232 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LinearBoost/linearboost-classifier) · 个人维护
+⭐ 232 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/LinearBoost/linearboost-classifier) · 个人维护
 
 **给需要快速分类建模的用户提供基于 SEFR 的 boosting 分类器**
 

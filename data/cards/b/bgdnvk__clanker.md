@@ -1,6 +1,6 @@
 # bgdnvk/clanker
 
-⭐ 380 · Go · MIT · 推送 2026-10-18 · [GitHub](https://github.com/bgdnvk/clanker) · [官网](https://clankercloud.ai/) · 个人维护
+⭐ 380 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bgdnvk/clanker) · [官网](https://clankercloud.ai/) · 个人维护
 
 **面向多云环境的自主系统工程 CLI 代理**
 

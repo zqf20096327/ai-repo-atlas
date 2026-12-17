@@ -1,6 +1,6 @@
 # waj-1/ai-engine
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/waj-1/ai-engine) · [官网](https://engine-demo.waj.ai) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/waj-1/ai-engine) · [官网](https://engine-demo.waj.ai) · 个人维护
 
 **自托管智能体平台：AI 助手按描述构建、测试并发布 agent**
 

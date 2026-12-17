@@ -1,6 +1,6 @@
 # vitorfdl/narratrix
 
-⭐ 97 · TypeScript · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/vitorfdl/narratrix) · [官网](https://narratrixai.com) · 个人维护
+⭐ 96 · TypeScript · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/vitorfdl/narratrix) · [官网](https://narratrixai.com) · 个人维护
 
 **桌面端 AI 辅助跑团与角色扮演应用：角色卡、设定集与可定制提示词**
 

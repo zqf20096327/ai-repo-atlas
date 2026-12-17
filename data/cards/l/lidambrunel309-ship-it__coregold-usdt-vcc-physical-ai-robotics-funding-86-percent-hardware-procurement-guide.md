@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide
 
-⭐ 43 · 推送 2026-12-11 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 67 · 推送 2026-12-11 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向机器人/硬件团队的 CoreGold 虚拟卡跨境支付营销指南**
 

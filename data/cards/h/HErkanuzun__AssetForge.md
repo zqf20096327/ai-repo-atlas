@@ -1,6 +1,6 @@
 # HErkanuzun/AssetForge
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护 · 中文 README
 
 **把文本描述变成 UE5 游戏资产的桌面 AI 流水线**
 

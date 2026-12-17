@@ -1,10 +1,10 @@
 # homeassistant-ai/ha-mcp
 
-⭐ 8,454 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
+⭐ 8,472 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
 
-**让 AI 助手通过 MCP 配置和自动化 Home Assistant 的服务器**
+**让 AI 助手通过 MCP 控制与配置 Home Assistant 的服务器**
 
-为 Home Assistant 提供 MCP 服务器的集成项目，提供 87 个工具供 Claude、ChatGPT 等 MCP 客户端调用，覆盖实体搜索、设备控制、自动化/脚本/仪表板管理与历史监控。推荐安装方式为 Home Assistant 内置 Marketplace 的 in-process 集成，另提供 app（add-on）、Docker、PyPI/uvx 等 HTTP 服务器方式，并配有针对 15+ 客户端的 Setup Wizard 与远程访问方案（Nabu Casa、Webhook Proxy、OpenAI Tunnel、OIDC）。要求 Home Assistant Core 2026.12.1+，同一实例仅支持运行一个服务器。
+提供 86 个工具的 MCP 服务器，使 Claude、ChatGPT 等 MCP 客户端能以自然语言查询实体、控制设备、管理自动化、脚本、仪表盘、日历、蓝图，并监控历史统计与自动化 trace。首选安装方式为 Home Assistant 内置 Marketplace 的 in-process 集成，另提供 app(add-on)、Docker、PyPI/uvx 等独立服务器方式；支持 Secret URL、HA 账号认证或 OIDC 门禁远程接入。要求 Home Assistant 2026.12.1 以上；每实例仅支持运行一个服务器，本地 stdio 方式已标记 deprecated。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 87 个 MCP 工具覆盖搜索、控制、管理、监控四类能力
-- 通过 Marketplace 安装的 in-process 集成，适配 HA OS/Supervised/Container/Core
-- 提供 15+ AI 客户端的 Setup Wizard 配置生成
-- 支持 Nabu Casa、Webhook Proxy、OpenAI Tunnel 等多种远程访问路径
+- 86 个 MCP 工具覆盖搜索、控制、管理、监控四类能力
+- 通过 Home Assistant Marketplace 集成 in-process 运行，适配 OS/Supervised/Container/Core
+- 支持 Nabu Casa、Webhook Proxy、Cloudflare Tunnel 等远程接入路径
+- Setup Wizard 为 15+ 种 MCP 客户端生成配置
 
 ## 适用场景
 
-- 用自然语言让 Claude 创建和修改 Home Assistant 自动化
-- 让 AI 客户端调试不工作的自动化并分析执行轨迹
-- 通过仪表板卡片、脚本、助手的对话式批量配置
+- 用自然语言让 AI 创建和修改家庭自动化
+- 让 AI 分析自动化执行 trace 并排查故障
+- 把 Home Assistant 接入 Claude Desktop、ChatGPT 等 MCP 客户端
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+ · 领域:智能家居/AI 接入
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `07fb5c49e9a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d22077cd2dd7` · [字段定义](../../DATASET.md)*

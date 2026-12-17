@@ -1,6 +1,6 @@
 # equinor/TimeSeriesAnalysis
 
-⭐ 23 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/equinor/TimeSeriesAnalysis) · [官网](https://equinor.github.io/TimeSeriesAnalysis) · 组织维护
+⭐ 23 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/equinor/TimeSeriesAnalysis) · [官网](https://equinor.github.io/TimeSeriesAnalysis) · 组织维护
 
 **工业过程时间序列的系统辨识与动态仿真 .NET 库**
 

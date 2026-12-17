@@ -1,6 +1,6 @@
 # Kain-90/RAG-Play
 
-⭐ 125 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Kain-90/RAG-Play) · [官网](https://rag-play.vercel.app) · 个人维护
+⭐ 126 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Kain-90/RAG-Play) · [官网](https://rag-play.vercel.app) · 个人维护
 
 **交互式 RAG 流程可视化工具：分步演示与调试检索增强生成**
 

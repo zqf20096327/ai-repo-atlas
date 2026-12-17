@@ -1,6 +1,6 @@
 # pscly/cn-api
 
-⭐ 13 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pscly/cn-api) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pscly/cn-api) · 个人维护 · 中文 README
 
 **DSH 插件：把 OpenAI 兼容中转站变成 DeepSeek Harness 原生模型入口**
 

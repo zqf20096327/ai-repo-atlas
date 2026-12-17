@@ -1,6 +1,6 @@
 # tattle-made/Uli
 
-⭐ 58 · Elixir · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/tattle-made/Uli) · [官网](https://uli.tattle.co.in) · 组织维护
+⭐ 58 · Elixir · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/tattle-made/Uli) · [官网](https://uli.tattle.co.in) · 组织维护
 
 **缓解印度网络性别暴力的浏览器插件：检测辱骂并提供响应工具**
 

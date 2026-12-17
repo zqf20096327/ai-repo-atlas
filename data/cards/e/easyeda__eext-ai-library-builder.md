@@ -1,6 +1,6 @@
 # easyeda/eext-ai-library-builder
 
-⭐ 18 · HTML · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/easyeda/eext-ai-library-builder) · 组织维护 · 中文 README
+⭐ 19 · HTML · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/easyeda/eext-ai-library-builder) · 组织维护 · 中文 README
 
 **嘉立创EDA专业版扩展：用大模型从数据手册PDF生成元件符号与封装**
 

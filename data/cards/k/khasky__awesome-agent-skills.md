@@ -1,6 +1,6 @@
 # khasky/awesome-agent-skills
 
-⭐ 49 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/khasky/awesome-agent-skills) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/khasky/awesome-agent-skills) · 个人维护
 
 **AI 编码 agent 的技能合集：代码审查、调试、审计等 SKILL.md**
 

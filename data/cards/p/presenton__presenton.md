@@ -1,10 +1,10 @@
 # presenton/presenton
 
-⭐ 12,327 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/presenton/presenton) · [官网](https://presenton.ai) · 组织维护
+⭐ 12,352 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/presenton/presenton) · [官网](https://presenton.ai) · 组织维护
 
-**开源 AI 演示文稿生成器与 API，自托管生成可编辑 PPTX**
+**开源自托管 AI 演示文稿生成器与生成 API，Gamma 的替代品**
 
-Presenton 通过提示词或上传文档生成演示文稿，支持内置模板、自定义 HTML/Tailwind 模板、拖拽编辑界面，并导出可编辑的 PPTX/PDF。用户可自带 API key 接入多家模型提供商，或用 Ollama 本地运行模型。提供 AI 演示生成 API、MCP 服务器、多用户工作区与管理面板。运行方式包括 Docker 一键部署、Electron 桌面应用（macOS/Windows/Linux）及云部署；另有企业版特性（Helm/K8s、SSO、审计日志）。
+Presenton 提供 Web、桌面与 API 三种形态的 AI 演示文稿生成服务：从提示词或上传文档生成可编辑的 PPTX/PDF 幻灯片，内置商业与教育类模板，支持 HTML+Tailwind CSS 自定义模板、拖拽编辑与导出。模型接入采用 BYOK 机制，支持 OpenAI、Gemini、Anthropic、Ollama 等多种供应商及任意 OpenAI 兼容端点，文本与图像生成可分别配置；内置 MCP Server 可通过 Model Context Protocol 调用生成能力。部署方式包括 Docker（含 GPU 镜像与 docker-compose）、Electron 桌面应用、Railway/DigitalOcean 一键部署；企业版提供 Kubernetes Helm chart、审计日志与 SSO/OIDC/SCIM 认证。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Presenton 通过提示词或上传文档生成演示文稿，支持内置模板�
 
 ## 能力要点
 
-- AI 演示生成 API 与内置 MCP 服务器，可经 Model Context Protocol 调用
-- 支持 Ollama/LM Studio 本地模型及多家云提供商，BYOK 模式
-- 可编辑 PPTX/PDF 导出，支持自定义模板与拖拽编辑
-- 多用户工作区、内置管理面板与 Docker/GPU 支持
+- 从提示词或文档生成完全可编辑的 PPTX/PDF 演示文稿
+- BYOK 多供应商接入（OpenAI/Gemini/Anthropic/Ollama/任意 OpenAI 兼容端点）
+- 内置 MCP Server 与 AI 演示文稿生成 API，可作团队 API 服务部署
+- Docker 一键部署（含 GPU 镜像）与 Electron 桌面应用（Mac/Windows/Linux）
 
 ## 适用场景
 
-- 从提示词或文档快速生成商业报告与路演 PPT
-- 自托管 API 服务为团队批量生成演示文稿
-- 通过 MCP 让 agent 流程中生成幻灯片
-- 离线私有环境下用本地模型生成演示内容
+- 自托管生成商业报告、路演与教学幻灯片并导出 PPTX
+- 把演示文稿生成能力作为 API 接入自己的产品流程
+- 本地运行开源模型，保证生成内容不出本机
+- 通过 MCP 在其他 agent 应用中调用幻灯片生成
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:办公/内容生成
 
 ## 证据(README 行号)
 
 > L15: # Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternativ
 > L29: - Works with Ollama, LM Studio, OpenAI, Gemini, Vertex AI, Azure OpenAI, Amazon Bedrock, Fireworks, Together AI, An
-> L44: Create presentations from a prompt, an uploaded document, or your own PowerPoint design. Choose from built-in templ
+> L30: - Comes with AI Presentation Generation API
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `06a7faed8e9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e48723bbfc8` · [字段定义](../../DATASET.md)*

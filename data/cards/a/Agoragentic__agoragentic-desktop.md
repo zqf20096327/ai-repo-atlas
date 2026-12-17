@@ -1,6 +1,6 @@
 # Agoragentic/agoragentic-desktop
 
-⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
 
 **在本地电脑运行多智能体团队的工作台应用**
 

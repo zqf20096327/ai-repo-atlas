@@ -1,6 +1,6 @@
 # ProjectOpenSea/opensea-mcp-next-sample
 
-⭐ 15 · TypeScript · MIT · 推送 2026-02-07 · [GitHub](https://github.com/ProjectOpenSea/opensea-mcp-next-sample) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-02-07 · [GitHub](https://github.com/ProjectOpenSea/opensea-mcp-next-sample) · 组织维护
 
 **连接 OpenSea MCP 服务构建 NFT 市场问答应用的 Next.js 示例**
 

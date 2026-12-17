@@ -1,6 +1,6 @@
 # swombat/souls-house
 
-⭐ 49 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/swombat/souls-house) · [官网](https://souls.house) · 个人维护
+⭐ 49 · Ruby · MIT · 推送 2026-12-17 · [GitHub](https://github.com/swombat/souls-house) · [官网](https://souls.house) · 个人维护
 
 **自托管平台：承载带持久记忆与日志的 AI 居民**
 

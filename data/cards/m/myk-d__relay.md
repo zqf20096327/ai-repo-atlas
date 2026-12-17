@@ -1,6 +1,6 @@
 # myk-d/relay
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/myk-d/relay) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/myk-d/relay) · 个人维护
 
 **给小型团队用编码代理交付软件的轻量方法与 CLI**
 

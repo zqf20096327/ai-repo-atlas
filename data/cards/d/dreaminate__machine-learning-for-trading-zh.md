@@ -1,6 +1,6 @@
 # dreaminate/machine-learning-for-trading-zh
 
-⭐ 35 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dreaminate/machine-learning-for-trading-zh) · 组织维护 · 中文 README
+⭐ 36 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dreaminate/machine-learning-for-trading-zh) · 组织维护 · 中文 README
 
 **给中文读者学习机器学习交易策略的汉化版代码与文档仓库**
 

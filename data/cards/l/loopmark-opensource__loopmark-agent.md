@@ -1,6 +1,6 @@
 # loopmark-opensource/loopmark-agent
 
-⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/loopmark-opensource/loopmark-agent) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/loopmark-opensource/loopmark-agent) · 组织维护
 
 **面向营销人员的 LangGraph AI 助手：社媒/邮件/客诉/线索**
 

@@ -1,6 +1,6 @@
 # SapienXai/AgentOS
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 个人维护
+⭐ 148 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 个人维护
 
 **给运营 AI 数字员工团队的控制台，统一管理 agent/任务/模型/审批**
 

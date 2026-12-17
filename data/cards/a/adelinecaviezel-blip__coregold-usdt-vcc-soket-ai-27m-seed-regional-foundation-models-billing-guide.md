@@ -1,6 +1,6 @@
 # adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide
 
-⭐ 36 · 推送 2026-12-11 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 63 · 推送 2026-12-11 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向新兴市场开发者的 USDT 充值虚拟卡（CoreGold）付费指南**
 

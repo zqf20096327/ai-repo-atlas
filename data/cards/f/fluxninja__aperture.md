@@ -1,6 +1,6 @@
 # fluxninja/aperture
 
-⭐ 731 · Go · Apache-2.0 · 推送 2025-12-21 · [GitHub](https://github.com/fluxninja/aperture) · [官网](https://docs.fluxninja.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向云应用的分布式负载管理平台：限流、缓存与请求优先级**
 
@@ -11,7 +11,7 @@ Aperture 提供分布式限流、并发控制、API 配额管理、工作负载�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

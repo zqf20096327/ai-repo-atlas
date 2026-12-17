@@ -1,6 +1,6 @@
 # c0nsTantin77/i2dl-exam-qa
 
-⭐ 23 · Python · 推送 2026-12-01 · [GitHub](https://github.com/c0nsTantin77/i2dl-exam-qa) · [官网](https://c0nstantin77.github.io/i2dl-exam-qa/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TUM 深度学习课程的历年考题复习网站**
 

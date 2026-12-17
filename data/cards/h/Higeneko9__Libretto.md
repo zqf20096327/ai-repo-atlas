@@ -1,6 +1,6 @@
 # Higeneko9/Libretto
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Higeneko9/Libretto) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Higeneko9/Libretto) · 个人维护
 
 **为 ComfyUI 用户提供节点式图像提示词组装与生成管理桌面工具**
 

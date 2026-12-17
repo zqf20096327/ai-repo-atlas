@@ -1,6 +1,6 @@
 # EthanYoQ/Pagekin
 
-⭐ 3,348 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/EthanYoQ/Pagekin) · [官网](https://www.orz.md/ai-novel-writer/) · 个人维护 · 中文 README
+⭐ 3,390 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/EthanYoQ/Pagekin) · [官网](https://www.orz.md/ai-novel-writer/) · 个人维护 · 中文 README
 
 **给小说作者用的本地优先 AI 长篇小说写作桌面软件**
 

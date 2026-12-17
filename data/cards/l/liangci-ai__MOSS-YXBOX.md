@@ -1,6 +1,6 @@
 # liangci-ai/MOSS-YXBOX
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/liangci-ai/MOSS-YXBOX) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/liangci-ai/MOSS-YXBOX) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的中文画布排版节点：统一生成布局框与提示词**
 

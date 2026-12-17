@@ -1,6 +1,6 @@
 # agent0ai/spynel
 
-⭐ 250 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/agent0ai/spynel) · [官网](https://agent-zero.ai) · 组织维护
+⭐ 252 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/agent0ai/spynel) · [官网](https://agent-zero.ai) · 组织维护
 
 **单人单聊统一入口的 AI agent 编排工具**
 

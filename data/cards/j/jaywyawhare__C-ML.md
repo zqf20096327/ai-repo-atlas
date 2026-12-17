@@ -1,6 +1,6 @@
 # jaywyawhare/C-ML
 
-⭐ 123 · C · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/jaywyawhare/C-ML) · [官网](https://jaywyawhare.github.io/C-ML/) · 个人维护
+⭐ 123 · C · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/jaywyawhare/C-ML) · [官网](https://jaywyawhare.github.io/C-ML/) · 个人维护
 
 **C11 编写的从零实现机器学习库，含 LLM 推理与 GPU 编译器**
 

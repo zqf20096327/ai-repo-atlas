@@ -1,6 +1,6 @@
 # Chaarangan/Stepgate
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Chaarangan/Stepgate) · [官网](https://www.npmjs.com/package/stepgate) · 个人维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Chaarangan/Stepgate) · [官网](https://www.npmjs.com/package/stepgate) · 个人维护
 
 **MCP 服务器：以带闸门的步骤文件约束 agent 逐步执行流程**
 

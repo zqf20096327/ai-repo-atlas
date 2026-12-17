@@ -1,6 +1,6 @@
 # w3c-cg/ai-agent-protocol
 
-⭐ 80 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/w3c-cg/ai-agent-protocol) · [官网](https://w3c-cg.github.io/ai-agent-protocol/) · 组织维护
+⭐ 80 · HTML · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/w3c-cg/ai-agent-protocol) · [官网](https://w3c-cg.github.io/ai-agent-protocol/) · 组织维护
 
 **W3C 社区组的 AI Agent 协议白皮书与规范文档仓库**
 

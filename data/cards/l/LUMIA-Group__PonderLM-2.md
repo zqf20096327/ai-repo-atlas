@@ -1,6 +1,6 @@
 # LUMIA-Group/PonderLM-2
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/LUMIA-Group/PonderLM-2) · [官网](https://www.arxiv.org/abs/2509.23184) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/LUMIA-Group/PonderLM-2) · [官网](https://www.arxiv.org/abs/2509.23184) · 组织维护
 
 **ICML 2026 论文官方实现：连续空间潜思考预训练 LLM**
 

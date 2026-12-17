@@ -1,6 +1,6 @@
 # huggingface/pyo3-special-method-derive
 
-⭐ 25 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/pyo3-special-method-derive) · [官网](https://docs.rs/pyo3_special_method_derive/) · 组织维护
+⭐ 26 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/pyo3-special-method-derive) · [官网](https://docs.rs/pyo3_special_method_derive/) · 组织维护
 
 **Rust 过程宏：为 PyO3 类型自动派生 Python 魔术方法**
 

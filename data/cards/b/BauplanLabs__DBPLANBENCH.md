@@ -1,6 +1,6 @@
 # BauplanLabs/DBPLANBENCH
 
-⭐ 34 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/BauplanLabs/DBPLANBENCH) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/BauplanLabs/DBPLANBENCH) · 组织维护
 
 **用 LLM 进化采样优化 SQL 物理执行计划的论文复现工具**
 

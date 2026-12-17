@@ -1,6 +1,6 @@
 # RobTand/prismaquant
 
-⭐ 107 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
 
 **给 LLM 做混合精度量化的工具链，产出可在 vLLM 上部署的模型**
 

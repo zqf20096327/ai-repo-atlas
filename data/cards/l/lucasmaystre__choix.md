@@ -1,6 +1,6 @@
 # lucasmaystre/choix
 
-⭐ 207 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucasmaystre/choix) · 个人维护
+⭐ 208 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/lucasmaystre/choix) · 个人维护
 
 **基于 Luce 选择公理的排序推断 Python 库**
 

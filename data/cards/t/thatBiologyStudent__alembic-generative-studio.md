@@ -1,6 +1,6 @@
 # thatBiologyStudent/alembic-generative-studio
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/thatBiologyStudent/alembic-generative-studio) · [官网](https://thatbio.vercel.app/tools/alembic/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 AI 图像生成工作室：对话式生成、检查与编辑图片**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Harsh0704H/unsloth-windows-local-ai-dalelor
 
-⭐ 80 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor) · 个人维护
+⭐ 80 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor) · 个人维护
 
 **Windows 本地 AI 环境一键便携运行套件**
 

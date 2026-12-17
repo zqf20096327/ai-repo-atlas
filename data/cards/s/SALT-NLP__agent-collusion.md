@@ -1,6 +1,6 @@
 # SALT-NLP/agent-collusion
 
-⭐ 22 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/SALT-NLP/agent-collusion) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/SALT-NLP/agent-collusion) · 组织维护
 
 **论文代码：研究长程多智能体交互中共谋涌现的实验框架**
 

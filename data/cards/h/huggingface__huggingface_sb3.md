@@ -1,6 +1,6 @@
 # huggingface/huggingface_sb3
 
-⭐ 99 · Jupyter Notebook · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/huggingface_sb3) · 组织维护
+⭐ 100 · Jupyter Notebook · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/huggingface_sb3) · 组织维护
 
 **为 Stable-Baselines3 提供 Hub 模型上传下载的辅助库**
 

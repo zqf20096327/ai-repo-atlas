@@ -1,6 +1,6 @@
 # wstierhout/ableton-live-mcp
 
-⭐ 129 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wstierhout/ableton-live-mcp) · [官网](https://abletonmcp.com) · 个人维护
+⭐ 133 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wstierhout/ableton-live-mcp) · [官网](https://abletonmcp.com) · 个人维护
 
 **让 AI 助手通过 73 个 MCP 工具控制 Ableton Live**
 

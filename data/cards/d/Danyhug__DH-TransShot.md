@@ -1,6 +1,6 @@
 # Danyhug/DH-TransShot
 
-⭐ 15 · Rust · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Danyhug/DH-TransShot) · [官网](https://danyhug.github.io/DH-TransShot/) · 个人维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Danyhug/DH-TransShot) · [官网](https://danyhug.github.io/DH-TransShot/) · 个人维护 · 中文 README
 
 **截屏标注 + OCR 翻译二合一桌面工具（macOS/Windows）**
 

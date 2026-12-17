@@ -1,6 +1,6 @@
 # tysoncung/awesome-vibe-coding
 
-⭐ 26 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/tysoncung/awesome-vibe-coding) · 个人维护
+⭐ 26 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/tysoncung/awesome-vibe-coding) · 个人维护
 
 **AI 编程助手与工具的策展清单（250+ 条）**
 

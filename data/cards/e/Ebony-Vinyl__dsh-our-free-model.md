@@ -1,10 +1,10 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 98,810 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 组织维护 · 中文 README
+⭐ 99,326 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
 
-**给 dsh 装即用的本地免费模型网关插件，免登录免 Key**
+**DSH 免费模型插件/本地网关：免 Key 接入多家模型**
 
-OFM 是一个本地模型网关：以 DSH 插件、Windows/macOS 桌面版或独立 Node 服务三种形态运行，在本机管理模型与账号、查看用量，并通过兼容 OpenAI 的本地端口（Chat Completions、Responses、Anthropic Messages 三种线协议）让多个工具共用同一份配置。模型来源包括免密免费车道、十个账号渠道、需 GitHub 登录加 Star 的 EAC 网关和内置 76 家提供商的聚合渠道，支持 reasoning 档位、工具结果压缩、多模型降级链与本机用量看板。README 声明其仅为客户端，模型响应全部来自第三方上游。
+OFM 是一个本地网关与 DSH 插件：在本机管理模型与账号、查看用量，并通过兼容 OpenAI 的 API（Chat Completions、Responses、Anthropic Messages 三种线协议）让多个工具共用同一份模型清单。模型来源包括免密免费车道、十一个账号渠道、EAC 渠道（GitHub 登录加 Star 核验）与内置 76 家提供商的聚合渠道；支持路由降级链、tool_result 压缩与插件中心。提供 Windows 桌面安装包、macOS 社区构建、npm 插件与独立服务四种形态。免费额度由上游单方面提供，可能限流或下线，隐私边界文档要求勿发送敏感内容。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@ OFM 是一个本地模型网关：以 DSH 插件、Windows/macOS 桌面版或独
 
 ## 能力要点
 
-- 本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议
-- 免费车道直连 OpenCode 免密网关与 Kilo 公共网关，无需账号或 API Key
-- 聚合渠道内置 76 家提供商，支持 reasoning_effort 档位与多模型降级链
-- 本机看板统计 Token、速度、缓存命中率，tool_result 请求前就地压缩
+- 本地网关提供 Chat Completions、Responses、Anthropic Messages 三种线协议
+- 聚合渠道内置 76 家提供商，免费车道免注册免 API Key
+- 多模型路由链自动降级，tool_result 重写节省 token
+- 本机看板：Token 热力图、输出速度、首字延迟与成功率
 
 ## 适用场景
 
-- 在 dsh 的模型选择器里直接切换免费前沿模型
-- 给本机多个开发工具提供统一的本地 API 网关
-- 用已有账号渠道额度或自己的 Key 聚合管理多提供商
+- 在 DSH 里直接切换使用免费模型
+- 为 Codex、Gemini CLI、Claude Code 等工具统一配置模型入口
+- 用自有账号或 API Key 聚合管理多家模型渠道
+- 统计本机多工具的 Token 用量与请求明细
 
 ## 场景标签
 
@@ -46,7 +47,7 @@ OFM 是一个本地模型网关：以 DSH 插件、Windows/macOS 桌面版或独
 
 > L57: OFM 可以在本机管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置。桌面版和独立服务都能脱离 DeepSeek Harness（DSH）运行。
 > L75: |让本机其它工具复用|本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议|
-> L233: - **本插件是一个客户端，不是模型服务方。** 所有模型响应均由上述第三方上游（OpenCode 免密网关、Kilo AI 公共网关、以及你自己部署的 EAC 网关）生成并传输。插件不托管、不修改、不过滤任何模型输出，模型可能
+> L160: |聚合渠道|76 家提供商的官方端点|你自己的 Key|
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7162abc7eb64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `02a94f634f47` · [字段定义](../../DATASET.md)*

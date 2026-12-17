@@ -1,6 +1,6 @@
 # Julian-dev28/pathiel
 
-⭐ 36 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Julian-dev28/pathiel) · [官网](https://julian-dev28.github.io/pathiel/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Julian-dev28/pathiel) · [官网](https://julian-dev28.github.io/pathiel/) · 个人维护
 
 **让 Claude 通过 MCP 在 Hyperliquid 交易永续合约的工具**
 

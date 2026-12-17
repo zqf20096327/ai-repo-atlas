@@ -1,6 +1,6 @@
 # nzy0510/AI-Interview
 
-⭐ 23 · Java · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/nzy0510/AI-Interview) · [官网](https://interwise.net.cn) · 个人维护 · 中文 README
+⭐ 24 · Java · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/nzy0510/AI-Interview) · [官网](https://interwise.net.cn) · 个人维护 · 中文 README
 
 **面向技术面试训练的可自部署 AI 模拟面试平台**
 

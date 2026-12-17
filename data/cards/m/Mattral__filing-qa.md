@@ -1,6 +1,6 @@
 # Mattral/filing-qa
 
-⭐ 109 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattral/filing-qa) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Mattral/filing-qa) · 个人维护
 
 **财报问答研究原型：多模态 RAG 附数值锚定校验**
 

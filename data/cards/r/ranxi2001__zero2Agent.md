@@ -1,6 +1,6 @@
 # ranxi2001/zero2Agent
 
-⭐ 1,302 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ranxi2001/zero2Agent) · [官网](https://onefly.top/zero2Agent/) · 个人维护 · 中文 README
+⭐ 1,315 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ranxi2001/zero2Agent) · [官网](https://onefly.top/zero2Agent/) · 个人维护 · 中文 README
 
 **面向程序员的 Agent 工程教程站：从零搭建到大厂面试备战**
 

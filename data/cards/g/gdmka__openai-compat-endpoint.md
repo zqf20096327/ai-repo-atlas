@@ -1,6 +1,6 @@
 # gdmka/openai-compat-endpoint
 
-⭐ 10 · 推送 2026-09-18 · [GitHub](https://github.com/gdmka/openai-compat-endpoint) · 个人维护
+⭐ 11 · 推送 2026-09-18 · [GitHub](https://github.com/gdmka/openai-compat-endpoint) · 个人维护
 
 **让 LM Studio 接入云模型的插件：本地与云推理同界面使用**
 

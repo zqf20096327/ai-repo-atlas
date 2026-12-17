@@ -1,6 +1,6 @@
 # Micrurus-Ai/Corvid-lang
 
-⭐ 258 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · 组织维护
+⭐ 258 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · [官网](https://demo.corvid-lang.org/) · 组织维护
 
 **全栈编程语言：一份代码生成界面、后端、数据库与 AI 调用**
 

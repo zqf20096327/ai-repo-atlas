@@ -1,6 +1,6 @@
 # rainruined/Jikimao-AI-Desktop-Pet
 
-⭐ 3 · Python · 推送 2026-12-15 · [GitHub](https://github.com/rainruined/Jikimao-AI-Desktop-Pet) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-15 · [GitHub](https://github.com/rainruined/Jikimao-AI-Desktop-Pet) · 个人维护 · 中文 README
 
 **Windows AI 桌宠：角色扮演、长期记忆、语音聊天与陪看番**
 

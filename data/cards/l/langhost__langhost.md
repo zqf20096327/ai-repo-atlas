@@ -1,6 +1,6 @@
 # langhost/langhost
 
-⭐ 80 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langhost/langhost) · [官网](https://github.com/langhost/langhost) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langhost/langhost) · [官网](https://github.com/langhost/langhost) · 个人维护
 
 **自托管开源 LangGraph Agent 服务器：复用官方 SDK 与 Studio**
 

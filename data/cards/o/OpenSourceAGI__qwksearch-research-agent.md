@@ -1,6 +1,6 @@
 # OpenSourceAGI/qwksearch-research-agent
 
-⭐ 80 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/OpenSourceAGI/qwksearch-research-agent) · [官网](https://qwksearch.com) · 个人维护
+⭐ 80 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/OpenSourceAGI/qwksearch-research-agent) · [官网](https://qwksearch.com) · 个人维护
 
 **面向研究者的搜索与文献提取 Agent 套件，含 MCP 服务**
 

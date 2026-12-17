@@ -1,6 +1,6 @@
 # abdellahBSK/kestrel
 
-⭐ 8 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/abdellahBSK/kestrel) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/abdellahBSK/kestrel) · 个人维护
 
 **本地运行的 AI agent 监控仪表盘：实时显示状态、成本与卡顿**
 

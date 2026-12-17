@@ -1,6 +1,6 @@
 # yanghu819/loopbridge
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/yanghu819/loopbridge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **循环语言模型的预填充/解码循环数解耦适配器，含训练评测代码**
 
@@ -11,7 +11,7 @@ LoopBridge 是一篇论文配套的完整开源实现：提出可折叠 KV 适�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

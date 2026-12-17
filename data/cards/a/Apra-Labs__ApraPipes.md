@@ -1,6 +1,6 @@
 # Apra-Labs/ApraPipes
 
-⭐ 38 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Apra-Labs/ApraPipes) · 组织维护
+⭐ 37 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Apra-Labs/ApraPipes) · 组织维护
 
 **面向视频/图像处理应用的 C++ 流水线框架，含 AI 推理模块**
 

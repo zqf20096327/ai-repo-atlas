@@ -1,6 +1,6 @@
 # yezz123/ai-template
 
-⭐ 257 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/yezz123/ai-template) · 个人维护
+⭐ 257 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yezz123/ai-template) · 个人维护
 
 **多租户 SaaS 模板：FastAPI+authx+Next.js，AI 功能可选**
 

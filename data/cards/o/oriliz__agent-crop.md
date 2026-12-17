@@ -1,6 +1,6 @@
 # oriliz/agent-crop
 
-⭐ 346 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/oriliz/agent-crop) · 个人维护 · 中文 README
+⭐ 346 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/oriliz/agent-crop) · 个人维护 · 中文 README
 
 **给 AI 编程助手做本地时间观测与复盘改进的插件工具**
 

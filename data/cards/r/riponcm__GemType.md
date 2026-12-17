@@ -1,6 +1,6 @@
 # riponcm/GemType
 
-⭐ 173 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/riponcm/GemType) · [官网](https://gemtype.matily.org) · 个人维护
+⭐ 175 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/riponcm/GemType) · [官网](https://gemtype.matily.org) · 个人维护
 
 **用自有 Gemini key 的开源语法检查与文本改写助手**
 

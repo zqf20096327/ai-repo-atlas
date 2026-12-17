@@ -1,6 +1,6 @@
 # microtaro/llm-agents-for-image-annotation
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/microtaro/llm-agents-for-image-annotation) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/microtaro/llm-agents-for-image-annotation) · 个人维护
 
 **个人图像标注工具：LLM agent 画框与轮廓并读值，人工审批**
 

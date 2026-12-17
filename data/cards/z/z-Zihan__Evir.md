@@ -1,6 +1,6 @@
 # z-Zihan/Evir
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/z-Zihan/Evir) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/z-Zihan/Evir) · 个人维护 · 中文 README
 
 **本地优先 BYOM 桌面项目 Agent：自带模型读改运行验证代码**
 

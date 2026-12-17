@@ -1,6 +1,6 @@
 # yzwyo/StrataDeck
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yzwyo/StrataDeck) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yzwyo/StrataDeck) · 个人维护 · 中文 README
 
 **给 Strata 本地推理引擎做可视化管理与模型安装的桌面工具**
 

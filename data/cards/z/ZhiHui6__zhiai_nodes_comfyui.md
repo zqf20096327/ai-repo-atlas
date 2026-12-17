@@ -1,6 +1,6 @@
 # ZhiHui6/zhiai_nodes_comfyui
 
-⭐ 186 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ZhiHui6/zhiai_nodes_comfyui) · 个人维护 · 中文 README
+⭐ 186 · JavaScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ZhiHui6/zhiai_nodes_comfyui) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点合集：提示词、翻译、图像与视频工具**
 

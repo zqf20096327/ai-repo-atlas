@@ -1,6 +1,6 @@
 # Mattral/FlashSpec
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
 
 **无损投机解码库：加速 HuggingFace 因果语言模型的单请求推理**
 

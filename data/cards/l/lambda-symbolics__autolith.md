@@ -1,6 +1,6 @@
 # lambda-symbolics/autolith
 
-⭐ 807 · Common Lisp · ISC · 推送 2026-12-16 · [GitHub](https://github.com/lambda-symbolics/autolith) · [官网](https://autolith.org) · 组织维护
+⭐ 938 · Common Lisp · ISC · 推送 2026-12-17 · [GitHub](https://github.com/lambda-symbolics/autolith) · [官网](https://autolith.org) · 组织维护
 
 **运行在 Common Lisp 镜像中的可自我修改通用 AI agent 终端程序**
 

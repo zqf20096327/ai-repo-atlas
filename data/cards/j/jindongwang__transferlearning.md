@@ -1,6 +1,6 @@
 # jindongwang/transferlearning
 
-⭐ 14,383 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jindongwang/transferlearning) · [官网](http://transferlearning.xyz/) · 个人维护 · 中文 README
+⭐ 14,384 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jindongwang/transferlearning) · [官网](http://transferlearning.xyz/) · 个人维护 · 中文 README
 
 **机器学习研究者的迁移学习资料聚合清单**
 

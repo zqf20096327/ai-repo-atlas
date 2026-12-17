@@ -1,6 +1,6 @@
 # sii-nex/Nex-N2.6
 
-⭐ 36 · 推送 2026-11-11 · [GitHub](https://github.com/sii-nex/Nex-N2.6) · [官网](https://openrouter.ai/nex-agi/nex-n2.6) · 组织维护
+⭐ 37 · 推送 2026-11-11 · [GitHub](https://github.com/sii-nex/Nex-N2.6) · [官网](https://openrouter.ai/nex-agi/nex-n2.6) · 组织维护
 
 **面向计算机操作与长程工作流的多模态 Agent 模型权重**
 

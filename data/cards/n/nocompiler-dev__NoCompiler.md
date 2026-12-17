@@ -1,6 +1,6 @@
 # nocompiler-dev/NoCompiler
 
-⭐ 183 · Lean · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
+⭐ 183 · Lean · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
 **Lean 4 类型化汇编框架：机器码内存安全与等价性形式化验证**
 

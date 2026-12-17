@@ -1,6 +1,6 @@
 # microsoft/sarathi-serve
 
-⭐ 542 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/sarathi-serve) · 组织维护
+⭐ 543 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/sarathi-serve) · 组织维护
 
 **面向低延迟高吞吐的 LLM 推理服务引擎**
 

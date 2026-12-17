@@ -1,6 +1,6 @@
 # daugf2527/maiyulao-cad
 
-⭐ 114 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/daugf2527/maiyulao-cad) · [官网](https://github.com/daugf2527/maiyulao-cad) · 个人维护 · 中文 README
+⭐ 397 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/daugf2527/maiyulao-cad) · [官网](https://github.com/daugf2527/maiyulao-cad) · 个人维护 · 中文 README
 
 **供 AI agent 读写与审图 DWG/DXF 的纯 Rust MCP 服务器与 CLI**
 

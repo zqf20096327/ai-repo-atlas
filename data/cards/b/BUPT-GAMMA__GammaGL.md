@@ -1,6 +1,6 @@
 # BUPT-GAMMA/GammaGL
 
-⭐ 263 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/BUPT-GAMMA/GammaGL) · 组织维护 · 中文 README
+⭐ 262 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/BUPT-GAMMA/GammaGL) · 组织维护 · 中文 README
 
 **多后端图神经网络库：一套代码跑四种深度学习框架**
 

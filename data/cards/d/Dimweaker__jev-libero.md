@@ -1,6 +1,6 @@
 # Dimweaker/jev-libero
 
-⭐ 87 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/Dimweaker/jev-libero) · [官网](https://dimweaker.github.io/jev-libero/) · 个人维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/Dimweaker/jev-libero) · [官网](https://dimweaker.github.io/jev-libero/) · 个人维护 · 中文 README
 
 **用 Jev LLM 决策控制 LIBERO 机器人操作任务的工具包**
 

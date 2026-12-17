@@ -1,6 +1,6 @@
 # ashev87/propstack-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ashev87/propstack-mcp) · [官网](https://www.npmjs.com/package/propstack-mcp-server) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ashev87/propstack-mcp) · [官网](https://www.npmjs.com/package/propstack-mcp-server) · 个人维护
 
 **通过 MCP 将 AI 助手接入 Propstack 房产 CRM**
 

@@ -1,6 +1,6 @@
 # promptise-com/Foundry
 
-⭐ 901 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/promptise-com/Foundry) · [官网](https://www.promptise.com/) · 组织维护
+⭐ 902 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/promptise-com/Foundry) · [官网](https://www.promptise.com/) · 组织维护
 
 **构建与运行 AI agent 的 Python 框架，含运行时与治理**
 

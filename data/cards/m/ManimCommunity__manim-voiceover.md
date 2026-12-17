@@ -1,6 +1,6 @@
 # ManimCommunity/manim-voiceover
 
-⭐ 335 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/ManimCommunity/manim-voiceover) · [官网](https://voiceover.manim.community/en/stable) · 组织维护
+⭐ 336 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/ManimCommunity/manim-voiceover) · [官网](https://voiceover.manim.community/en/stable) · 组织维护
 
 **给 Manim 动画视频直接添加配音的插件**
 

@@ -1,10 +1,10 @@
 # xbtlin/ai-berkshire
 
-⭐ 17,476 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xbtlin/ai-berkshire) · [官网](https://xbtlin.github.io/ai-berkshire/) · 个人维护 · 中文 README
+⭐ 17,492 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xbtlin/ai-berkshire) · [官网](https://xbtlin.github.io/ai-berkshire/) · 个人维护 · 中文 README
 
-**给 Claude Code/Codex/WorkBuddy 用户提供价值投资研究 Skill 框架**
+**个人投资者用 Claude Code/Codex 里的价值投研 Skill 合集**
 
-一套可在 Claude Code、Codex 和 WorkBuddy 中运行的投资研究 Skill 合集，包含 22 个入口，按深度研究、财报分析、行业筛选、持仓管理、思维工具五类组织。将巴菲特、芒格、段永平、李录四位投资者的方法论写成结构化 workflow，支持多 Agent 并行研究、精确十进制验算脚本、多源数据交叉验证与可复现输出格式。安装需先克隆仓库并运行安装脚本把 skills 复制到客户端目录，skill 运行需联网获取行情与财报数据。
+可在 Claude Code、Codex、WorkBuddy 中运行的 22 个投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四大师方法论结构化为命令入口。关键机制包括：Team Lead 调度 4 个 Agent 并行独立搜索与评分、信息丰富度 A/B/C 评级、快速否决清单与芒格式逆向检验、Python decimal 精确计算与多源交叉验证。依赖外部 AI 客户端，需联网获取行情财报；token 消耗较高，维护者建议高风险判断用更强模型。另附 2328 份研究报告索引与互动财报课程源码。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@
 
 ## 能力要点
 
-- 22 个 Skill 覆盖深度研究、财报分析、行业筛选、持仓管理
-- 多 Agent 并行：4 个大师视角 Agent 独立搜索与评分后综合
-- Python decimal 验算脚本与多源交叉验证保证数据可复算
-- 同一 workflow 输出结构一致，支持横向对比与跨期复检
+- 22 个 Skill 覆盖深度研究、财报精读、行业筛选、持仓管理、思维工具五类
+- /investment-team 启动 4 个 Agent 并行研究并由 Team Lead 综合研判
+- 内置反偏见机制：信息丰富度评级、逆向检验、快速否决清单、反共识检查
+- Python decimal 精确十进制计算，关键数据至少 2 个独立来源交叉验证
 
 ## 适用场景
 
-- 对一家上市公司做四大师视角的深度投资研究
-- 财报发布后快速精读并跟踪买入论点是否被证伪
-- 从行业全景扫描中漏斗式筛选出值得深研的公司
-- 组合持仓的季度审视与仓位再平衡
+- 对一家上市公司做四大师视角的深度投研报告
+- 财报发布后用 /earnings-review 精读原始年报
+- 行业漏斗从全市场筛出 3 家公司深入分析
+- 持仓期用 thesis-tracker 跟踪买入论文是否被证伪
 
 ## 场景标签
 
-`多智能体` `金融量化` · 领域:Agent 开发
+`金融量化` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: **AI Berkshire** 是一套可在 Claude Code、Codex 和 WorkBuddy 中使用的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agen
 > L164: - **Skill 层**：把"你要做什么"抽象成 22 个明确入口——深度研究、财报分析、行业筛选、持仓管理、思维工具，按场景选用
+> L149: `/investment-team` 启动4个独立Agent**同时**研究一家公司。每个Agent各自搜索网络、交叉验证数据、独立给出结论。这不是把一个prompt拆成四段——是4个"分析师"各自做了完整的研究，Team Le
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `bb824f5acf86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `58e2c78975e9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # yzhao062/auditable
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/yzhao062/auditable) · [官网](https://auditable-ai.readthedocs.io/) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yzhao062/auditable) · [官网](https://auditable-ai.readthedocs.io/) · 个人维护
 
 **对 AI agent 运行做前/中/后三阶段审计的 Python 库**
 

@@ -1,6 +1,6 @@
 # pliablepixels/gap-trap
 
-⭐ 182 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pliablepixels/gap-trap) · [官网](https://pliablepixels.github.io/gap-trap/) · 个人维护
+⭐ 182 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pliablepixels/gap-trap) · [官网](https://pliablepixels.github.io/gap-trap/) · 个人维护
 
 **给 vibe coding 仓库装规则与门禁，约束 AI 代码质量**
 

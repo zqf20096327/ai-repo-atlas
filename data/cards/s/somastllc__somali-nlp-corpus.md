@@ -1,6 +1,6 @@
 # somastllc/somali-nlp-corpus
 
-⭐ 116 · Rust · 推送 2026-11-19 · [GitHub](https://github.com/somastllc/somali-nlp-corpus) · [官网](https://huggingface.co/datasets/somast/somali-nlp-corpus) · 组织维护
+⭐ 116 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/somastllc/somali-nlp-corpus) · [官网](https://huggingface.co/datasets/somast/somali-nlp-corpus) · 组织维护
 
 **索马里语文本语料库与数据处理管线，面向 NLP 研究**
 

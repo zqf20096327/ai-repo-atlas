@@ -1,6 +1,6 @@
 # NotPunchnox/rkllama
 
-⭐ 633 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/NotPunchnox/rkllama) · 个人维护
+⭐ 632 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/NotPunchnox/rkllama) · 个人维护
 
 **在 Rockchip NPU 上运行 LLM 的服务器/客户端**
 

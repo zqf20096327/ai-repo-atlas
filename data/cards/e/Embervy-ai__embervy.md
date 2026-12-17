@@ -1,6 +1,6 @@
 # Embervy-ai/embervy
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Embervy-ai/embervy) · [官网](https://embervy.ai) · 组织维护
+⭐ 9 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Embervy-ai/embervy) · [官网](https://embervy.ai) · 组织维护
 
 **自托管服务器上给 AI agent 提供持久记忆与完整历史的运行层**
 

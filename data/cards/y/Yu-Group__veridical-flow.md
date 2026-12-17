@@ -1,6 +1,6 @@
 # Yu-Group/veridical-flow
 
-⭐ 76 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Yu-Group/veridical-flow) · [官网](https://vflow.csinva.io) · 组织维护
+⭐ 77 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Yu-Group/veridical-flow) · [官网](https://vflow.csinva.io) · 组织维护
 
 **数据科学管道稳定性分析库：评估判断选择对结果的影响**
 

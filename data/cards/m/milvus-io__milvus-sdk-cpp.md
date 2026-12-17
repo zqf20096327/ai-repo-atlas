@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-cpp
 
-⭐ 54 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/milvus-io/milvus-sdk-cpp) · 组织维护
+⭐ 54 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/milvus-io/milvus-sdk-cpp) · 组织维护
 
 **Milvus 向量数据库的 C++ 客户端 SDK**
 

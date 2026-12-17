@@ -1,6 +1,6 @@
 # runzhliu/deepseek-harness-docker
 
-⭐ 214 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
+⭐ 216 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
 
 **给企业上云部署 DeepSeek Harness Agent 运行时的 Docker/Helm 封装**
 

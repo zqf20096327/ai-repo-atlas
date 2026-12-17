@@ -1,6 +1,6 @@
 # usestring/string-ai-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/usestring/string-ai-mcp) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/usestring/string-ai-mcp) · 组织维护
 
 **面向 MCP 客户端提供网页抓取/搜索/站点爬取的 MCP 服务器**
 

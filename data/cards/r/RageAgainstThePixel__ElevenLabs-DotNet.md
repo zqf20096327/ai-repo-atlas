@@ -1,6 +1,6 @@
 # RageAgainstThePixel/ElevenLabs-DotNet
 
-⭐ 100 · C# · MIT · 推送 2026-11-02 · [GitHub](https://github.com/RageAgainstThePixel/ElevenLabs-DotNet) · [官网](https://try.elevenlabs.io/rage-against-the-pixel) · 个人维护
+⭐ 99 · C# · MIT · 推送 2026-11-02 · [GitHub](https://github.com/RageAgainstThePixel/ElevenLabs-DotNet) · [官网](https://try.elevenlabs.io/rage-against-the-pixel) · 个人维护
 
 **.NET 8 的 ElevenLabs TTS/配音 API 非官方客户端库**
 

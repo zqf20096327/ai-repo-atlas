@@ -1,6 +1,6 @@
 # maruel/genai
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/maruel/genai) · 个人维护
+⭐ 35 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
 **Go 语言的统一 LLM 接入库：多后端客户端与类型化工具调用**
 

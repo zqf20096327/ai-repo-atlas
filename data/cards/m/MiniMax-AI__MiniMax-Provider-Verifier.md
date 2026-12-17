@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-Provider-Verifier
 
-⭐ 57 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Provider-Verifier) · 组织维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Provider-Verifier) · 组织维护 · 中文 README
 
 **验证第三方 MiniMax M2 部署是否正确可靠的评测工具**
 

@@ -1,6 +1,6 @@
 # usebag/bag
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/usebag/bag) · [官网](https://bag.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 提供稳定地址与加密邮箱的通信协议**
 
@@ -11,7 +11,7 @@ bag 是一个小型协议及其参考实现，为 AI agent 分配基于 Ed25519 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

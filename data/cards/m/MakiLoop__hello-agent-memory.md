@@ -1,6 +1,6 @@
 # MakiLoop/hello-agent-memory
 
-⭐ 87 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/MakiLoop/hello-agent-memory) · [官网](https://makiloop.github.io/hello-agent-memory/) · 个人维护 · 中文 README
+⭐ 93 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/MakiLoop/hello-agent-memory) · [官网](https://makiloop.github.io/hello-agent-memory/) · 个人维护 · 中文 README
 
 **Agent 记忆系统的图解式中英文开源电子书与配套实验**
 

@@ -1,6 +1,6 @@
 # Sage-is/AI-UI
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Sage-is/AI-UI) · [官网](https://sage.is) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Sage-is/AI-UI) · [官网](https://sage.is) · 组织维护
 
 **自托管的多模型聊天与编排界面：私有运行自己的 AI**
 

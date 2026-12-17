@@ -1,6 +1,6 @@
 # yu20103983/xiaolong-openclaw
 
-⭐ 27 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/yu20103983/xiaolong-openclaw) · [官网](https://github.com/yu20103983/xiaolong-openclaw#-快速开始) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/yu20103983/xiaolong-openclaw) · [官网](https://github.com/yu20103983/xiaolong-openclaw#-快速开始) · 个人维护 · 中文 README
 
 **中文语音助手：唤醒词+ASR+OpenClaw Agent+TTS，语音指挥 AI 干活**
 

@@ -1,6 +1,6 @@
 # gitrgoliveira/vault-plugin-secrets-openai
 
-⭐ 25 · Go · MPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/gitrgoliveira/vault-plugin-secrets-openai) · [官网](https://www.hashicorp.com/en/blog/managing-openai-api-keys-with-hashicorp-vault-s-dynamic-secrets-plugin) · 个人维护
+⭐ 25 · Go · MPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/gitrgoliveira/vault-plugin-secrets-openai) · [官网](https://www.hashicorp.com/en/blog/managing-openai-api-keys-with-hashicorp-vault-s-dynamic-secrets-plugin) · 个人维护
 
 **HashiCorp Vault 插件：动态创建与轮换 OpenAI API 密钥**
 

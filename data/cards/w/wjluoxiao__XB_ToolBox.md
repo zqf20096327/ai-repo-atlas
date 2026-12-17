@@ -1,6 +1,6 @@
 # wjluoxiao/XB_ToolBox
 
-⭐ 509 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wjluoxiao/XB_ToolBox) · [官网](https://space.bilibili.com/302329373) · 个人维护 · 中文 README
+⭐ 512 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/wjluoxiao/XB_ToolBox) · [官网](https://space.bilibili.com/302329373) · 个人维护 · 中文 README
 
 **ComfyUI 节点套件：简化工作流并优化 AMD GPU 显存运行视频模型**
 

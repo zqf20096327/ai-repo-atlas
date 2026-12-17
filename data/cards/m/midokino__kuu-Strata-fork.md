@@ -1,6 +1,6 @@
 # midokino/kuu-Strata-fork
 
-⭐ 3 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/midokino/kuu-Strata-fork) · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/midokino/kuu-Strata-fork) · 个人维护
 
 **在12GB显卡+64GB内存Windows PC上本地运行DeepSeek-V4.1-Flash的Strata非官方分支**
 

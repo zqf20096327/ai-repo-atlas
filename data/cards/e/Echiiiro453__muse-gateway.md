@@ -1,6 +1,6 @@
 # Echiiiro453/muse-gateway
 
-⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Echiiiro453/muse-gateway) · [官网](https://github.com/Echiiiro453/muse-gateway#readme) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Echiiiro453/muse-gateway) · [官网](https://github.com/Echiiiro453/muse-gateway#readme) · 个人维护
 
 **将 Muse (Meta) 会话封装为 OpenAI/Anthropic 兼容本地 API 网关**
 

@@ -1,6 +1,6 @@
 # Abhay557/indian-fakedata
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Abhay557/indian-fakedata) · [官网](https://abhay557.github.io/indian-fakedata/) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Abhay557/indian-fakedata) · [官网](https://abhay557.github.io/indian-fakedata/) · 个人维护
 
 **基于印度 2011 普查统计生成仿真印度人口画像的库**
 

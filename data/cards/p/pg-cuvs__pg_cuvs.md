@@ -1,6 +1,6 @@
 # pg-cuvs/pg_cuvs
 
-⭐ 10 · C · PostgreSQL · 推送 2026-12-15 · [GitHub](https://github.com/pg-cuvs/pg_cuvs) · 个人维护
+⭐ 10 · C · PostgreSQL · 推送 2026-12-16 · [GitHub](https://github.com/pg-cuvs/pg_cuvs) · 个人维护
 
 **PostgreSQL 的 GPU 向量检索扩展：由 NVIDIA cuVS 加速候选生成**
 

@@ -1,6 +1,6 @@
 # Topurrra/themissingmanual
 
-⭐ 22 · HTML · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/Topurrra/themissingmanual) · [官网](https://themissingmanual.dev) · 个人维护
+⭐ 23 · HTML · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/Topurrra/themissingmanual) · [官网](https://themissingmanual.dev) · 个人维护
 
 **免费文本优先的开发者与 STEM 知识库（367 篇指南）**
 

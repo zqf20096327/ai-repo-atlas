@@ -1,6 +1,6 @@
 # fastly/fastly-agent-toolkit
 
-⭐ 40 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fastly/fastly-agent-toolkit) · 组织维护
+⭐ 42 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fastly/fastly-agent-toolkit) · 组织维护
 
 **面向 AI 编码 agent 的 Fastly 平台技能插件集**
 

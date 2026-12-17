@@ -1,6 +1,6 @@
 # mengxi-ream/read-frog
 
-⭐ 10,720 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/mengxi-ream/read-frog) · [官网](https://www.readfrog.app) · 组织维护 · 中文 README
+⭐ 10,735 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/mengxi-ream/read-frog) · [官网](https://www.readfrog.app) · 组织维护 · 中文 README
 
 **浏览器内 AI 语言学习与翻译扩展：网页/字幕翻译+生词闪卡复习**
 

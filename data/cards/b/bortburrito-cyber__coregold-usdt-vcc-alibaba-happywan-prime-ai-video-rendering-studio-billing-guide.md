@@ -1,6 +1,6 @@
 # bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide
 
-⭐ 15 · 推送 2026-12-14 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 43 · 推送 2026-12-14 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 视频制作团队的 USDT 虚拟卡开卡与费用管控指南**
 

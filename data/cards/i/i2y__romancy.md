@@ -1,6 +1,6 @@
 # i2y/romancy
 
-⭐ 11 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/i2y/romancy) · [官网](https://i2y.github.io/romancy/) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/i2y/romancy) · [官网](https://i2y.github.io/romancy/) · 个人维护
 
 **Go 语言持久化执行框架：让长流程在崩溃后自动恢复**
 

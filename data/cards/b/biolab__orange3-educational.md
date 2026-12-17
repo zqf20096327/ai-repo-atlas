@@ -1,6 +1,6 @@
 # biolab/orange3-educational
 
-⭐ 27 · Python · NOASSERTION · 推送 2025-12-21 · [GitHub](https://github.com/biolab/orange3-educational) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Orange 3 教学插件：可视化演示数据挖掘与机器学习算法**
 
@@ -11,7 +11,7 @@ biolab 维护的 Orange 3 教育扩展插件（add-on），提供一组教学用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

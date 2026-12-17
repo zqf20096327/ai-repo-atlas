@@ -1,6 +1,6 @@
 # nakafaai/nakafa.com
 
-⭐ 81 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nakafaai/nakafa.com) · [官网](https://nakafa.com) · 组织维护
+⭐ 82 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nakafaai/nakafa.com) · [官网](https://nakafa.com) · 组织维护
 
 **面向 K-12 至大学学生的结构化学习平台（结构化课程/测评/古兰经/政治分析）**
 

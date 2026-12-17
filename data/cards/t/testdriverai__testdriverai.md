@@ -1,6 +1,6 @@
 # testdriverai/testdriverai
 
-⭐ 340 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/testdriverai/testdriverai) · [官网](https://testdriver.ai) · 组织维护
+⭐ 339 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/testdriverai/testdriverai) · [官网](https://testdriver.ai) · 组织维护
 
 **给开发团队的 AI 视觉 E2E 测试 SDK：测 Agent 与插件**
 

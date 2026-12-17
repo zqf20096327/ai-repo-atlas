@@ -1,6 +1,6 @@
 # openai/model_spec
 
-⭐ 851 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/openai/model_spec) · [官网](https://model-spec.openai.com/) · 组织维护
+⭐ 852 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/openai/model_spec) · [官网](https://model-spec.openai.com/) · 组织维护
 
 **OpenAI 模型行为规范的公开文档仓库**
 

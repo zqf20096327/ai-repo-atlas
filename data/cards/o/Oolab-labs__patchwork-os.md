@@ -1,6 +1,6 @@
 # Oolab-labs/patchwork-os
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Oolab-labs/patchwork-os) · [官网](https://patchworkos.com) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Oolab-labs/patchwork-os) · [官网](https://patchworkos.com) · 个人维护
 
 **本地优先的 agent 决策层：风险动作先经审批再执行**
 

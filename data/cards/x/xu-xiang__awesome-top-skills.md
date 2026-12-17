@@ -1,6 +1,6 @@
 # xu-xiang/awesome-top-skills
 
-⭐ 37 · 推送 2026-03-07 · [GitHub](https://github.com/xu-xiang/awesome-top-skills) · [官网](https://oneskill.one) · 个人维护 · 中文 README
+⭐ 38 · 推送 2026-03-07 · [GitHub](https://github.com/xu-xiang/awesome-top-skills) · [官网](https://oneskill.one) · 个人维护 · 中文 README
 
 **AI agent 技能自动策展清单：11,870 条技能按标签分类索引**
 

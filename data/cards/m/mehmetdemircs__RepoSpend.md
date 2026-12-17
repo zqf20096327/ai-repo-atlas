@@ -1,6 +1,6 @@
 # mehmetdemircs/RepoSpend
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mehmetdemircs/RepoSpend) · [官网](https://repospend.com) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/mehmetdemircs/RepoSpend) · [官网](https://repospend.com) · 个人维护
 
 **本地优先的 AI 编程 token 用量与成本仪表盘**
 

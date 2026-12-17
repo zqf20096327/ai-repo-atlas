@@ -1,6 +1,6 @@
 # riverscn/intro-agentic-ai
 
-⭐ 129 · Vue · 推送 2026-04-24 · [GitHub](https://github.com/riverscn/intro-agentic-ai) · [官网](https://intro-agentic-ai.lishun.me) · 个人维护 · 中文 README
+⭐ 128 · Vue · 推送 2026-04-24 · [GitHub](https://github.com/riverscn/intro-agentic-ai) · [官网](https://intro-agentic-ai.lishun.me) · 个人维护 · 中文 README
 
 **Agentic AI 入门与业务落地的内部分享演示文档**
 

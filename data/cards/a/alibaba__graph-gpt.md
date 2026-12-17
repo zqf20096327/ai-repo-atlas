@@ -1,6 +1,6 @@
 # alibaba/graph-gpt
 
-⭐ 109 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/alibaba/graph-gpt) · 组织维护 · 中文 README
+⭐ 110 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/alibaba/graph-gpt) · 组织维护 · 中文 README
 
 **面向科研的图学习生成式预训练模型（ICML2025 官方实现）**
 

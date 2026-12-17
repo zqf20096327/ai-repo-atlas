@@ -1,6 +1,6 @@
 # nageoffer/ragent
 
-⭐ 4,589 · Java · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/nageoffer/ragent) · [官网](https://nageoffer.com/ragent) · 个人维护 · 中文 README
+⭐ 4,597 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nageoffer/ragent) · [官网](https://nageoffer.com/ragent) · 个人维护 · 中文 README
 
 **Java 后端开发者学习 Agentic RAG 工程实现的开源实战平台**
 

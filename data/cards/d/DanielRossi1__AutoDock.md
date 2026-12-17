@@ -1,6 +1,6 @@
 # DanielRossi1/AutoDock
 
-⭐ 36 · Shell · 推送 2026-04-16 · [GitHub](https://github.com/DanielRossi1/AutoDock) · [官网](https://danielrossi1.github.io/AutoDock/) · 个人维护
+⭐ 35 · Shell · 推送 2026-04-16 · [GitHub](https://github.com/DanielRossi1/AutoDock) · [官网](https://danielrossi1.github.io/AutoDock/) · 个人维护
 
 **面向 AI 科研项目的 Docker 化环境与复现框架**
 

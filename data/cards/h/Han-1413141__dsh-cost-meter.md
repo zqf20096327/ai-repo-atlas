@@ -1,6 +1,6 @@
 # Han-1413141/dsh-cost-meter
 
-⭐ 851 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
+⭐ 854 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的成本/令牌用量与订阅额度追踪插件**
 

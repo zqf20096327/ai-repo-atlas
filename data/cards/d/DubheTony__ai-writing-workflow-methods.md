@@ -1,6 +1,6 @@
 # DubheTony/ai-writing-workflow-methods
 
-⭐ 3 · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/DubheTony/ai-writing-workflow-methods) · 个人维护 · 中文 README
+⭐ 4 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/DubheTony/ai-writing-workflow-methods) · 个人维护 · 中文 README
 
 **给写作者的 AI 辅助写作方法文档集：多 Skill 组合产出个人文风**
 

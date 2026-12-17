@@ -1,6 +1,6 @@
 # Ninnix/lokey
 
-⭐ 12 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Ninnix/lokey) · 个人维护
+⭐ 12 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ninnix/lokey) · 个人维护
 
 **本地 AI 的 Android 原生键盘：预测/听写/翻译离线运行**
 

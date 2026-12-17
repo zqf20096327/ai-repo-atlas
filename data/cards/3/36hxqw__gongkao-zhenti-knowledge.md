@@ -1,6 +1,6 @@
 # 36hxqw/gongkao-zhenti-knowledge
 
-⭐ 6 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/36hxqw/gongkao-zhenti-knowledge) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/36hxqw/gongkao-zhenti-knowledge) · 个人维护
 
 **公考行测/申论真题知识库，作为 Agent Skill 供 AI 宿主检索调用**
 

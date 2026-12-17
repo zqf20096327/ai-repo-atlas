@@ -1,6 +1,6 @@
 # NightFrost42/agent-compaction-bench
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NightFrost42/agent-compaction-bench) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/NightFrost42/agent-compaction-bench) · 个人维护 · 中文 README
 
 **评测 AI agent 上下文压缩插件与算法的基准测试框架**
 

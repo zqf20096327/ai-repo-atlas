@@ -1,6 +1,6 @@
 # tuetoken-org/tuetoken
 
-⭐ 11 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tuetoken-org/tuetoken) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tuetoken-org/tuetoken) · 组织维护
 
 **面向 LLM 开发者的高速 BPE 分词器，兼容 transformers.AutoTokenizer**
 

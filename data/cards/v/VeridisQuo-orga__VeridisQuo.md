@@ -1,6 +1,6 @@
 # VeridisQuo-orga/VeridisQuo
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/VeridisQuo-orga/VeridisQuo) · [官网](https://huggingface.co/spaces/Gazeux33/veridisquo-deepfake-detection) · 组织维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VeridisQuo-orga/VeridisQuo) · [官网](https://huggingface.co/spaces/Gazeux33/veridisquo-deepfake-detection) · 组织维护
 
 **检测深伪视频并标注篡改区域的可解释深度学习模型**
 

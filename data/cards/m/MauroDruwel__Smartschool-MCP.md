@@ -1,6 +1,6 @@
 # MauroDruwel/Smartschool-MCP
 
-⭐ 12 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MauroDruwel/Smartschool-MCP) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MauroDruwel/Smartschool-MCP) · 个人维护
 
 **让 Claude 等 AI 客户端读取 Smartschool 校务数据的 MCP 服务器**
 

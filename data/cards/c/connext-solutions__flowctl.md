@@ -1,6 +1,6 @@
 # connext-solutions/flowctl
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/connext-solutions/flowctl) · [官网](https://www.npmjs.com/package/@flowctl/cli) · 组织维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/connext-solutions/flowctl) · [官网](https://www.npmjs.com/package/@flowctl/cli) · 组织维护
 
 **AI 探索、断言判定的确定性 Web 流程测试工具**
 

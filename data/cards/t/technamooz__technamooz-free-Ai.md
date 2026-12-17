@@ -1,6 +1,6 @@
 # technamooz/technamooz-free-Ai
 
-⭐ 38 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/technamooz/technamooz-free-Ai) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/technamooz/technamooz-free-Ai) · 个人维护 · 中文 README
 
 **部署在 Cloudflare Workers 的波斯语 AI 聊天应用（网页+Telegram）**
 

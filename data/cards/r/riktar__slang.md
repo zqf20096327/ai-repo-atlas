@@ -1,6 +1,6 @@
 # riktar/slang
 
-⭐ 32 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/riktar/slang) · [官网](https://riktar.github.io/slang/) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/riktar/slang) · [官网](https://riktar.github.io/slang/) · 个人维护
 
 **声明式多 agent 工作流元语言，可读可执行、跨模型可移植**
 

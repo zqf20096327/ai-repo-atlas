@@ -1,6 +1,6 @@
 # modelscope/FunClip
 
-⭐ 6,702 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
+⭐ 6,710 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
 
 **本地部署的视频转录、字幕生成与 LLM 辅助剪辑工具**
 

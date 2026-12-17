@@ -1,6 +1,6 @@
 # NVlabs/nanolize
 
-⭐ 1,366 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
+⭐ 1,446 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
 
 **把任意代码库改写为行为保留的 nano 精简版**
 

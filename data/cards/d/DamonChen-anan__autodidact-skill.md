@@ -1,6 +1,6 @@
 # DamonChen-anan/autodidact-skill
 
-⭐ 13 · MIT · 推送 2026-04-13 · [GitHub](https://github.com/DamonChen-anan/autodidact-skill) · 个人维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-04-13 · [GitHub](https://github.com/DamonChen-anan/autodidact-skill) · 个人维护 · 中文 README
 
 **给研究者的 Claude Code 自主调研技能：自动检索网络并生成结构化 wiki**
 

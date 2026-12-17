@@ -1,6 +1,6 @@
 # tasnem-tech/AI-Resume-Screening-System
 
-⭐ 20 · Python · 推送 2026-06-27 · [GitHub](https://github.com/tasnem-tech/AI-Resume-Screening-System) · [官网](https://ai-resume-screening-system.streamlit.app) · 个人维护
+⭐ 21 · Python · 推送 2026-06-27 · [GitHub](https://github.com/tasnem-tech/AI-Resume-Screening-System) · [官网](https://ai-resume-screening-system.streamlit.app) · 个人维护
 
 **面向招聘方：用 NLP 计算简历与职位描述匹配度**
 

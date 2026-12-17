@@ -1,6 +1,6 @@
 # kushalBanda/AI-Engineer
 
-⭐ 10 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/kushalBanda/AI-Engineer) · [官网](https://kushalbanda.com) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/kushalBanda/AI-Engineer) · [官网](https://kushalbanda.com) · 个人维护
 
 **AI 工程可运行模块教程集：18 个模块覆盖 agent 到部署**
 

@@ -1,6 +1,6 @@
 # Yrzsh/rongke
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Yrzsh/rongke) · [官网](https://github.com/Yrzsh/rongke) · 个人维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Yrzsh/rongke) · [官网](https://github.com/Yrzsh/rongke) · 个人维护 · 中文 README
 
 **面向科研人员的自研内核开源 agent 框架**
 

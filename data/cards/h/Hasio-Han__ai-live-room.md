@@ -1,6 +1,6 @@
 # Hasio-Han/ai-live-room
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/Hasio-Han/ai-live-room) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/Hasio-Han/ai-live-room) · 个人维护 · 中文 README
 
 **给抖音主播提供本地大模型驱动的竖屏 AI 互动直播间**
 

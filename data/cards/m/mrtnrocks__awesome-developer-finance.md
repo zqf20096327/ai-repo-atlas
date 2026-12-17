@@ -1,6 +1,6 @@
 # mrtnrocks/awesome-developer-finance
 
-⭐ 17 · 推送 2026-11-15 · [GitHub](https://github.com/mrtnrocks/awesome-developer-finance) · 个人维护
+⭐ 19 · 推送 2026-11-15 · [GitHub](https://github.com/mrtnrocks/awesome-developer-finance) · 个人维护
 
 **面向开发者的金融开源工具与 AI agent 策展清单**
 

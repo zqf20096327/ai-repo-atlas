@@ -1,6 +1,6 @@
 # Invarisum/Novium-Universal-Package-Manager
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Invarisum/Novium-Universal-Package-Manager) · [官网](https://x.com/Invarisum) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Invarisum/Novium-Universal-Package-Manager) · [官网](https://x.com/Invarisum) · 个人维护
 
 **把全新 Windows/Linux 电脑配置为可编码、本地 AI 开发环境的包管理器**
 

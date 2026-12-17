@@ -1,6 +1,6 @@
 # ForExample25/AniSubx
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/ForExample25/AniSubx) · 个人维护
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/ForExample25/AniSubx) · 个人维护
 
 **自托管 Web 应用：视频语音转波斯语字幕并 LLM 翻译**
 

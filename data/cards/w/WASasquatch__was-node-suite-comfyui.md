@@ -1,6 +1,6 @@
 # WASasquatch/was-node-suite-comfyui
 
-⭐ 1,922 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
+⭐ 1,924 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
 
 **ComfyUI 的 837 节点扩展包：图像/视频/3D/语言模型流水线**
 

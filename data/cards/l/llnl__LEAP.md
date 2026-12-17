@@ -1,6 +1,6 @@
 # llnl/LEAP
 
-⭐ 265 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/llnl/LEAP) · [官网](https://leapct.readthedocs.io) · 组织维护
+⭐ 266 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/llnl/LEAP) · [官网](https://leapct.readthedocs.io) · 组织维护
 
 **LLNL 出品的 3D CT 重建算法库，含 Python/C++ API 与 PyQt GUI**
 

@@ -1,6 +1,6 @@
 # molly554/whiteboard-ai-tutor
 
-⭐ 621 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
+⭐ 627 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
 
 **开源白板 AI 家教协议与基准：边画边讲、可打断**
 

@@ -1,6 +1,6 @@
 # PVRLabs/aibadger
 
-⭐ 96 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PVRLabs/aibadger) · [官网](https://pvrlabs.xyz/aibadger/) · 组织维护
+⭐ 98 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PVRLabs/aibadger) · [官网](https://pvrlabs.xyz/aibadger/) · 组织维护
 
 **为开发者把仓库聚焦上下文交给任意 AI 聊天的本地 CLI 工具**
 

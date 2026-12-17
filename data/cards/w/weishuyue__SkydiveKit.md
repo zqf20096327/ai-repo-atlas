@@ -1,6 +1,6 @@
 # weishuyue/SkydiveKit
 
-⭐ 25 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/weishuyue/SkydiveKit) · [官网](https://weishuyue.github.io/SkydiveKit/) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/weishuyue/SkydiveKit) · [官网](https://weishuyue.github.io/SkydiveKit/) · 个人维护 · 中文 README
 
 **Windows 桌面 computer-use 实验工具：可中断、可审批地执行任务**
 

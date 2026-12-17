@@ -1,6 +1,6 @@
 # clivejefferies/mobile-debug-tools
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/clivejefferies/mobile-debug-tools) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/clivejefferies/mobile-debug-tools) · 个人维护
 
 **让 MCP 客户端/agent 操作 Android 与 iOS 设备的调试工具服务器**
 

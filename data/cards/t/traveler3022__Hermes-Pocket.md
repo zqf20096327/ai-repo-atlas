@@ -1,6 +1,6 @@
 # traveler3022/Hermes-Pocket
 
-⭐ 23 · Kotlin · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/traveler3022/Hermes-Pocket) · 个人维护
+⭐ 23 · Kotlin · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/traveler3022/Hermes-Pocket) · 个人维护
 
 **在 Android 上运行/连接 Hermes Agent 的全功能客户端**
 

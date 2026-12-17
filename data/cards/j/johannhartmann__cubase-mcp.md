@@ -1,6 +1,6 @@
 # johannhartmann/cubase-mcp
 
-⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · 个人维护
+⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · 个人维护
 
 **运行在 Cubase Pro 16 内的 MCP server，让助手实时编辑音乐项目**
 

@@ -1,6 +1,6 @@
 # zjunlp/predict-before-execute
 
-⭐ 27 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/zjunlp/predict-before-execute) · 组织维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/zjunlp/predict-before-execute) · 组织维护 · 中文 README
 
 **论文官方实现：用 LLM 预测 ML 代理方案性能，免物理执行**
 

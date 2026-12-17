@@ -1,6 +1,6 @@
 # BlackRiver-AI/DeepRiver-Flash-Server
 
-⭐ 5 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BlackRiver-AI/DeepRiver-Flash-Server) · [官网](https://github.com/BlackRiver-AI/DeepRiver-Flash-Server#readme) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/BlackRiver-AI/DeepRiver-Flash-Server) · [官网](https://github.com/BlackRiver-AI/DeepRiver-Flash-Server#readme) · 组织维护
 
 **面向 AMD Strix Halo 的本地 DeepSeek 大模型推理服务器**
 

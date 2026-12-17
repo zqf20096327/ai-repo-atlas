@@ -1,6 +1,6 @@
 # BBsouS/agy-suite
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BBsouS/agy-suite) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BBsouS/agy-suite) · 个人维护
 
 **为 Antigravity 用户提供配额/上下文观测与记忆管理插件套件**
 

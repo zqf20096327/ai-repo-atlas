@@ -1,6 +1,6 @@
 # langchain-ai/memory-agent
 
-⭐ 485 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/memory-agent) · 组织维护
+⭐ 485 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langchain-ai/memory-agent) · 组织维护
 
 **LangGraph ReAct 记忆代理示例：带记忆保存工具的对话 agent**
 

@@ -1,6 +1,6 @@
 # johnsonhk88/qwen3-tts-hk-cantonese-finetune
 
-⭐ 37 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/johnsonhk88/qwen3-tts-hk-cantonese-finetune) · 个人维护 · 中文 README
+⭐ 38 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/johnsonhk88/qwen3-tts-hk-cantonese-finetune) · 个人维护 · 中文 README
 
 **为香港粤语微调 Qwen3-TTS 的训练与语音克隆流水线**
 

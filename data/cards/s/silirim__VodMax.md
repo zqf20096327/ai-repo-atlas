@@ -1,6 +1,6 @@
 # silirim/VodMax
 
-⭐ 87 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/silirim/VodMax) · [官网](https://vodmax.silirim.com) · 个人维护
+⭐ 87 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/silirim/VodMax) · [官网](https://vodmax.silirim.com) · 个人维护
 
 **自托管媒体中心：IPTV 直播、EPG、DVR 与影视剧集管理**
 

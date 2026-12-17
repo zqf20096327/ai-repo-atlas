@@ -1,6 +1,6 @@
 # deepfates/inky
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/deepfates/inky) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/deepfates/inky) · 个人维护
 
 **Apple Silicon 本地分支式写作应用：用基座模型续写并探索多分支草稿**
 

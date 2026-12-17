@@ -1,6 +1,6 @@
 # styleio/ShikishaTerm
 
-⭐ 16 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/styleio/ShikishaTerm) · [官网](https://shikisha-term.com) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/styleio/ShikishaTerm) · [官网](https://shikisha-term.com) · 个人维护
 
 **Windows 便携终端：多 AI CLI 并排运行并互相转交任务**
 

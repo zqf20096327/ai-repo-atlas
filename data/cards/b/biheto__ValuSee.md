@@ -1,6 +1,6 @@
 # biheto/ValuSee
 
-⭐ 43 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/biheto/ValuSee) · [官网](https://valusee.com) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/biheto/ValuSee) · [官网](https://valusee.com) · 个人维护 · 中文 README
 
 **给消费者的 AI 购物决策与省钱助手：同款识别+到手价核算**
 

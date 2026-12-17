@@ -1,6 +1,6 @@
 # patriceckhart/zot
 
-⭐ 378 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/patriceckhart/zot) · [官网](https://zot.sh) · 个人维护
+⭐ 379 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/patriceckhart/zot) · [官网](https://zot.sh) · 个人维护
 
 **Go 编写的轻量 coding agent harness，单静态二进制接入 30+ 模型提供商**
 

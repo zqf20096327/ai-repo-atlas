@@ -1,6 +1,6 @@
 # The-LoomStudio/LoomStudio
 
-⭐ 47 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/The-LoomStudio/LoomStudio) · [官网](https://loomstudio.pages.dev/) · 组织维护 · 中文 README
+⭐ 47 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/The-LoomStudio/LoomStudio) · [官网](https://loomstudio.pages.dev/) · 组织维护 · 中文 README
 
 **本地运行的 AI 角色扮演与互动叙事工作台**
 

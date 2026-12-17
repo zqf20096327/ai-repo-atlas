@@ -1,6 +1,6 @@
 # RustingStudio/RustingStrata
 
-⭐ 1,056 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
+⭐ 1,086 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
 
 **纯 Rust 的 GGUF 本地 LLM 推理引擎，超出显存的 MoE 模型 CPU/GPU 混合运行**
 

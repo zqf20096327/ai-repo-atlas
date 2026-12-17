@@ -1,6 +1,6 @@
 # heypinchy/pinchy
 
-⭐ 194 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/heypinchy/pinchy) · [官网](https://heypinchy.com) · 个人维护
+⭐ 194 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/heypinchy/pinchy) · [官网](https://heypinchy.com) · 个人维护
 
 **面向企业的自托管 AI agent 平台，基于 OpenClaw 添加权限与审计**
 

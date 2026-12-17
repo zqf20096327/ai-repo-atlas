@@ -1,6 +1,6 @@
 # kriscard/Skills
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kriscard/Skills) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kriscard/Skills) · 个人维护
 
 **覆盖开发/写作/生产力/知识管理的 agent 技能合集**
 

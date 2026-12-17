@@ -1,6 +1,6 @@
 # gro83j/boss-job-agent
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gro83j/boss-job-agent) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gro83j/boss-job-agent) · 个人维护 · 中文 README
 
 **面向中国求职者的 Boss直聘筛选投递 AI Agent**
 

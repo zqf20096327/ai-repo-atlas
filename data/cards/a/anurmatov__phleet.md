@@ -1,6 +1,6 @@
 # anurmatov/phleet
 
-⭐ 25 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/anurmatov/phleet) · [官网](https://phleet.org) · 个人维护
+⭐ 25 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anurmatov/phleet) · [官网](https://phleet.org) · 个人维护
 
 **自托管多 agent 平台：Docker 化 agent 由 Claude/Codex 驱动，Temporal 编排，Telegram 协调**
 

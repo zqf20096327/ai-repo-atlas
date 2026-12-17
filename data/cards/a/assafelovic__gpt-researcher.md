@@ -1,10 +1,10 @@
 # assafelovic/gpt-researcher
 
-⭐ 31,197 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/assafelovic/gpt-researcher) · [官网](https://gptr.dev) · 个人维护
+⭐ 31,217 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/assafelovic/gpt-researcher) · [官网](https://gptr.dev) · 个人维护
 
-**自主深度研究 Agent：生成带引用的研究报告**
+**自主深度研究 Agent：对任意数据生成带引用的研究报告**
 
-GPT Researcher 是一个自主研究代理，针对给定任务基于网络与本地文档开展深度研究，输出带引用的详细研究报告。核心机制为 planner 与 execution 双代理：规划器生成研究问题，执行代理抓取信息，发布器聚合为报告；支持递归树状深度研究、多代理协作（LangGraph/AG2）、Jev 上下文过滤、MCP 数据源接入与内联图像生成。可经 pip、源码或 Docker 运行，也可安装为 Claude Skill 或 MCP Server 供 AI 应用调用。报告成本按运行追踪记录。
+自主运行的深度研究 Agent：规划与执行两类 agent 将任务拆解为研究问题，抓取网页与本地文档并逐源摘要溯源，聚合为带引用的详细报告，支持 PDF/Word/Markdown 导出。默认路径不强制需要嵌入或 API key（Jev 过滤器可选、BM25 本地回退）。以 PyPI 包、Python 服务（uvicorn）与 Docker 方式运行，附 HTML/JS 与 NextJS 两种前端，并可通过 MCP Server 供 Claude Desktop 等应用接入。每次运行的成本有估算与追踪。
 
 ## 筛选速览
 
@@ -27,21 +27,21 @@ GPT Researcher 是一个自主研究代理，针对给定任务基于网络与�
 
 ## 能力要点
 
-- planner/execution/publisher 多代理架构生成带引用报告
-- 递归树状深度研究，可配置深度与广度，并发执行
-- Jev 上下文过滤，无 API key 时回退到本地 BM25 关键词排序
-- 支持 MCP 接入 GitHub、数据库等数据源与本地文档研究（PDF/CSV/Excel/Word 等）
+- planner/execution/publisher 多 agent 流水线生成带引用研究报告
+- 支持网页与本地文档（PDF/CSV/Excel/Word/PPT/Markdown）两类研究源
+- MCP Client 混合检索（web+MCP）与独立 MCP Server 供 Claude 集成
+- 递归 Deep Research 树状探索，可配置深度与广度，成本约 $1.30/次
 
 ## 适用场景
 
-- 把一个研究问题变成一份带引用的长篇报告
-- 基于本地文档库开展研究并导出 PDF/Word
-- 让 Claude 等 AI 助手通过 MCP 获得深度研究能力
-- 定制领域专属的研究代理
+- 对某个研究问题自动产出带引用的长篇研究报告
+- 基于本地文档库（PDF/Excel 等）开展资料调研
+- 把深度研究能力接入 Claude Desktop 等 AI 应用
+- 面向特定领域定制专属研究 agent（任务专属 agent）
 
 ## 场景标签
 
-`科研工具` `多智能体` · 领域:Agent 开发
+`多智能体` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `94425fc35839` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `60560f068f94` · [字段定义](../../DATASET.md)*

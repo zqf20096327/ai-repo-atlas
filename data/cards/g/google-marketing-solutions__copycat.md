@@ -1,6 +1,6 @@
 # google-marketing-solutions/copycat
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/copycat) · 组织维护
+⭐ 98 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/copycat) · 组织维护
 
 **用 Gemini 按品牌风格批量生成 Google 搜索广告文案的 Python 工具**
 

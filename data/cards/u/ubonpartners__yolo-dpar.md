@@ -1,6 +1,6 @@
 # ubonpartners/yolo-dpar
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-06-14 · [GitHub](https://github.com/ubonpartners/yolo-dpar) · 组织维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-06-14 · [GitHub](https://github.com/ubonpartners/yolo-dpar) · 组织维护
 
 **单次前向同时输出检测/姿态/属性/ReID/人脸质量的 YOLO 模型库**
 

@@ -1,6 +1,6 @@
 # zackham/aloop
 
-⭐ 18 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/zackham/aloop) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zackham/aloop) · 个人维护
 
 **可嵌入的 Python agent 循环库，用于多 agent 编排与接入任意 LLM**
 

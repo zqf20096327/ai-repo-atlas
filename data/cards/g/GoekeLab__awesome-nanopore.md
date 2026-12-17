@@ -1,6 +1,6 @@
 # GoekeLab/awesome-nanopore
 
-⭐ 344 · MIT · 推送 2026-05-20 · [GitHub](https://github.com/GoekeLab/awesome-nanopore) · 组织维护
+⭐ 345 · MIT · 推送 2026-05-20 · [GitHub](https://github.com/GoekeLab/awesome-nanopore) · 组织维护
 
 **纳米孔测序数据分析软件包策展清单（basecall 到转录组学）**
 

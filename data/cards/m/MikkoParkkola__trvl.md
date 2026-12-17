@@ -1,6 +1,6 @@
 # MikkoParkkola/trvl
 
-⭐ 102 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
+⭐ 102 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
 
 **给 AI 助手接入实时旅行搜索的 MCP server 与 CLI**
 

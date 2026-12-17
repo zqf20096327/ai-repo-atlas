@@ -1,6 +1,6 @@
 # Blockether/spel
 
-⭐ 76 · Clojure · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Blockether/spel) · [官网](https://blockether.github.io/spel/) · 组织维护
+⭐ 76 · Clojure · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Blockether/spel) · [官网](https://blockether.github.io/spel/) · 组织维护
 
 **终端控制浏览器的单二进制 CLI，基于 Playwright Java 的 Clojure 封装**
 

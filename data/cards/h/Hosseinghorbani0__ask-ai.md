@@ -1,6 +1,6 @@
 # Hosseinghorbani0/ask-ai
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Hosseinghorbani0/ask-ai) · [官网](https://hosseinghorbani0.ir) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Hosseinghorbani0/ask-ai) · 个人维护
 
 **一行代码切换 LLM 供应商的极简 Python SDK**
 

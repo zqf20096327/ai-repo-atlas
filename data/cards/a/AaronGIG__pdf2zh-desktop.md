@@ -1,6 +1,6 @@
 # AaronGIG/pdf2zh-desktop
 
-⭐ 547 · Python · 推送 2026-12-07 · [GitHub](https://github.com/AaronGIG/pdf2zh-desktop) · [官网](https://aarongig.github.io/pdf2zh-desktop/) · 个人维护 · 中文 README
+⭐ 546 · Python · 推送 2026-12-07 · [GitHub](https://github.com/AaronGIG/pdf2zh-desktop) · [官网](https://aarongig.github.io/pdf2zh-desktop/) · 个人维护 · 中文 README
 
 **给科研用户的桌面版 PDF 学术翻译工具，保留公式排版**
 

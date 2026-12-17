@@ -1,6 +1,6 @@
 # norviq-dev/norviq
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/norviq-dev/norviq) · [官网](https://norviq.dev) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/norviq-dev/norviq) · [官网](https://norviq.dev) · 组织维护
 
 **Kubernetes 上 LLM agent 工具调用的运行时策略执行点**
 

@@ -1,6 +1,6 @@
 # elie222/botdirectory.ai
 
-⭐ 381 · Astro · MIT · 推送 2026-12-15 · [GitHub](https://github.com/elie222/botdirectory.ai) · [官网](https://botdirectory.ai) · 组织维护
+⭐ 385 · Astro · MIT · 推送 2026-12-17 · [GitHub](https://github.com/elie222/botdirectory.ai) · [官网](https://botdirectory.ai) · 组织维护
 
 **面向 agent 用户的定时机器人提示词社区目录站**
 

@@ -1,6 +1,6 @@
 # apposed/appose
 
-⭐ 21 · Python · BSD-2-Clause · 推送 2026-12-02 · [GitHub](https://github.com/apposed/appose) · [官网](https://apposed.org) · 组织维护
+⭐ 22 · Python · BSD-2-Clause · 推送 2026-12-02 · [GitHub](https://github.com/apposed/appose) · [官网](https://apposed.org) · 组织维护
 
 **跨语言进程协作库：Java 调用 Python 环境并共享内存**
 

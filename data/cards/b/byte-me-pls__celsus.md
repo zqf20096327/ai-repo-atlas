@@ -1,6 +1,6 @@
 # byte-me-pls/celsus
 
-⭐ 4 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/byte-me-pls/celsus) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/byte-me-pls/celsus) · 个人维护
 
 **保持排版翻译整本 PDF 书籍的桌面应用/MCP/自托管服务**
 

@@ -1,6 +1,6 @@
 # baby-llm/baby-agent
 
-⭐ 503 · Go · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/baby-llm/baby-agent) · 组织维护 · 中文 README
+⭐ 504 · Go · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/baby-llm/baby-agent) · 组织维护 · 中文 README
 
 **面向无 AI 背景后端工程师的 Go 语言 Agent 教学项目**
 

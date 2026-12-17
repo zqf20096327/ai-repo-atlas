@@ -1,6 +1,6 @@
 # HHousen/lecture2notes
 
-⭐ 69 · Jupyter Notebook · AGPL-3.0 · 推送 2026-07-02 · [GitHub](https://github.com/HHousen/lecture2notes) · [官网](https://lecture2notes.com/) · 个人维护
+⭐ 70 · Jupyter Notebook · AGPL-3.0 · 推送 2026-07-02 · [GitHub](https://github.com/HHousen/lecture2notes) · [官网](https://lecture2notes.com/) · 个人维护
 
 **将课程讲座视频自动转换为格式化笔记的研究代码**
 

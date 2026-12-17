@@ -1,6 +1,6 @@
 # corsairdev/corsair
 
-⭐ 15,571 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/corsairdev/corsair) · [官网](https://corsair.dev) · 组织维护
+⭐ 15,567 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/corsairdev/corsair) · [官网](https://corsair.dev) · 组织维护
 
 **面向开发者的产品集成平台，连接用户与应用**
 

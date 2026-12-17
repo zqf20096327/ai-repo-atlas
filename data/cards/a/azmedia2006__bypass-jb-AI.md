@@ -1,6 +1,6 @@
 # azmedia2006/bypass-jb-AI
 
-⭐ 9 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/azmedia2006/bypass-jb-AI) · [官网](https://github.com/azmedia2006/bypass-jb-AI) · 个人维护 · 中文 README
+⭐ 10 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/azmedia2006/bypass-jb-AI) · [官网](https://github.com/azmedia2006/bypass-jb-AI) · 个人维护 · 中文 README
 
 **按 AI 模型分类的越狱提示词与红队研究资料库**
 

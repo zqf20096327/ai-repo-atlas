@@ -1,6 +1,6 @@
 # theasbug/reprocase
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/theasbug/reprocase) · [官网](https://theasbug.github.io/reprocase/) · 个人维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/theasbug/reprocase) · [官网](https://theasbug.github.io/reprocase/) · 个人维护
 
 **IDOR/BOLA 授权漏洞的可复现证明工具，给赏金猎人用**
 

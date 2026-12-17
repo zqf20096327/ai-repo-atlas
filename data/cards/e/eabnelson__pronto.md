@@ -1,6 +1,6 @@
 # eabnelson/pronto
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 个人维护
 
 **从 iMessage/WhatsApp 对话触发本地 Codex/Claude Code 的 macOS 桥**
 

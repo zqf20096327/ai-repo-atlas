@@ -1,6 +1,6 @@
 # gglucass/headroom-desktop
 
-⭐ 661 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/gglucass/headroom-desktop) · [官网](https://extraheadroom.com) · 组织维护
+⭐ 662 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gglucass/headroom-desktop) · [官网](https://extraheadroom.com) · 组织维护
 
 **压缩 Claude Code/Codex 请求 token 的本地代理菜单栏应用**
 

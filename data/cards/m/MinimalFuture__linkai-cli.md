@@ -1,6 +1,6 @@
 # MinimalFuture/linkai-cli
 
-⭐ 23 · Go · MIT · 推送 2026-07-08 · [GitHub](https://github.com/MinimalFuture/linkai-cli) · [官网](https://link-ai.tech/) · 组织维护 · 中文 README
+⭐ 24 · Go · MIT · 推送 2026-07-08 · [GitHub](https://github.com/MinimalFuture/linkai-cli) · [官网](https://link-ai.tech/) · 组织维护 · 中文 README
 
 **终端里访问 LinkAI 智能体平台资源的命令行工具**
 

@@ -1,6 +1,6 @@
 # dashscope/dashscope-agenticx
 
-⭐ 3 · Python · 推送 2026-11-19 · [GitHub](https://github.com/dashscope/dashscope-agenticx) · [官网](https://dashscope.github.io/dashscope-agenticx/) · 组织维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-17 · [GitHub](https://github.com/dashscope/dashscope-agenticx) · [官网](https://dashscope.github.io/dashscope-agenticx/) · 组织维护 · 中文 README
 
 **面向开发者的 Python Agent 运行时：构建并运行领域专家应用**
 

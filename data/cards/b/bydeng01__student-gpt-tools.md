@@ -1,6 +1,6 @@
 # bydeng01/student-gpt-tools
 
-⭐ 90 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bydeng01/student-gpt-tools) · 个人维护 · 中文 README
+⭐ 91 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/bydeng01/student-gpt-tools) · 个人维护 · 中文 README
 
 **面向学生与研究者的AI学习与写作工具目录**
 

@@ -1,6 +1,6 @@
 # agent-sh/tools
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agent-sh/tools) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/agent-sh/tools) · 个人维护
 
 **为 LLM agent 设计的文件/搜索/网络工具集（npm+Rust 双发布）**
 

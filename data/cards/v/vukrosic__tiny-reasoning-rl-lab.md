@@ -1,6 +1,6 @@
 # vukrosic/tiny-reasoning-rl-lab
 
-⭐ 13 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/vukrosic/tiny-reasoning-rl-lab) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/vukrosic/tiny-reasoning-rl-lab) · 个人维护
 
 **CPU 上训练微型 Transformer 学两步算术的 RL 教学实验**
 

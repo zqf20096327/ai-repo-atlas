@@ -1,6 +1,6 @@
 # tensorflow/probability
 
-⭐ 4,452 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/tensorflow/probability) · [官网](https://www.tensorflow.org/probability/) · 组织维护
+⭐ 4,453 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/tensorflow/probability) · [官网](https://www.tensorflow.org/probability/) · 组织维护
 
 **TensorFlow 生态的概率推理与统计分析库**
 

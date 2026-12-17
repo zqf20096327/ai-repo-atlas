@@ -1,6 +1,6 @@
 # asreview/asreview-server-stack
 
-⭐ 10 · Dockerfile · MIT · 推送 2026-06-17 · [GitHub](https://github.com/asreview/asreview-server-stack) · [官网](https://asreview.ai) · 组织维护
+⭐ 10 · Dockerfile · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asreview/asreview-server-stack) · [官网](https://asreview.ai) · 组织维护
 
 **用 Docker Compose 部署带多用户认证的 ASReview LAB 服务器**
 

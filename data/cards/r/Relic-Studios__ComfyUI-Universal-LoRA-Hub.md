@@ -1,6 +1,6 @@
 # Relic-Studios/ComfyUI-Universal-LoRA-Hub
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 个人维护
 
 **ComfyUI 多 LoRA 堆叠编排节点，兼容图像/视频模型**
 

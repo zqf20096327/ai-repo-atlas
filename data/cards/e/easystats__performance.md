@@ -1,6 +1,6 @@
 # easystats/performance
 
-⭐ 1,162 · R · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/easystats/performance) · [官网](https://easystats.github.io/performance/) · 组织维护
+⭐ 1,162 · R · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/easystats/performance) · [官网](https://easystats.github.io/performance/) · 组织维护
 
 **R 包：统一计算回归模型质量与拟合指标**
 

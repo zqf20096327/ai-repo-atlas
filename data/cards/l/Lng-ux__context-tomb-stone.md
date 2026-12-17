@@ -1,6 +1,6 @@
 # Lng-ux/context-tomb-stone
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Lng-ux/context-tomb-stone) · [官网](https://www.npmjs.com/package/context-tomb-stone) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Lng-ux/context-tomb-stone) · [官网](https://www.npmjs.com/package/context-tomb-stone) · 个人维护 · 中文 README
 
 **编码 agent 的上下文无损过滤代理：大工具结果移出窗口留墓碑**
 

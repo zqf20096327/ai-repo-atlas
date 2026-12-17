@@ -1,6 +1,6 @@
 # AprilNEA/BYOKEY
 
-⭐ 144 · Rust · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/AprilNEA/BYOKEY) · 个人维护 · 中文 README
+⭐ 143 · Rust · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/AprilNEA/BYOKEY) · 个人维护 · 中文 README
 
 **本地网关：把 AI 订阅（Copilot/Cursor/Claude 等）转为标准 API 端点**
 

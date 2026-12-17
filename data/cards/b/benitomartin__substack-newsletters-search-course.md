@@ -1,6 +1,6 @@
 # benitomartin/substack-newsletters-search-course
 
-⭐ 95 · Python · MIT · 推送 2026-01-29 · [GitHub](https://github.com/benitomartin/substack-newsletters-search-course) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建生产级 RAG 新闻检索系统的免费实战课程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |

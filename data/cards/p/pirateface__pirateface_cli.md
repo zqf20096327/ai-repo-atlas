@@ -1,6 +1,6 @@
 # pirateface/pirateface_cli
 
-⭐ 167 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
+⭐ 182 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
 
 **通过 BitTorrent P2P 网络下载 Hugging Face 模型的 CLI 工具**
 

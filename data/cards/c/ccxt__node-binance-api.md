@@ -1,6 +1,6 @@
 # ccxt/node-binance-api
 
-⭐ 1,671 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ccxt/node-binance-api) · 组织维护
+⭐ 1,670 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ccxt/node-binance-api) · 组织维护
 
 **Node.js 开发者的 Binance 交易所 API 异步封装库**
 

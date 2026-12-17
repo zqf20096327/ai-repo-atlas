@@ -1,6 +1,6 @@
 # daniel3303/McpManager
 
-⭐ 20 · C# · MIT · 推送 2026-08-13 · [GitHub](https://github.com/daniel3303/McpManager) · 个人维护
+⭐ 19 · C# · MIT · 推送 2026-08-13 · [GitHub](https://github.com/daniel3303/McpManager) · 个人维护
 
 **自托管的 MCP 代理与聚合平台，多服务器统一单一端点**
 

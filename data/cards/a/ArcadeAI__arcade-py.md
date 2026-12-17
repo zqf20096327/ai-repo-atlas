@@ -1,6 +1,6 @@
 # ArcadeAI/arcade-py
 
-⭐ 55 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/ArcadeAI/arcade-py) · [官网](https://docs.arcade.dev) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ArcadeAI/arcade-py) · [官网](https://docs.arcade.dev) · 组织维护
 
 **Arcade 平台的官方 Python API 客户端，供 Python 3.8+ 应用调用其 REST API**
 

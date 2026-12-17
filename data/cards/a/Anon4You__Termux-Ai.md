@@ -1,6 +1,6 @@
 # Anon4You/Termux-Ai
 
-⭐ 215 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Anon4You/Termux-Ai) · 个人维护
+⭐ 217 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Anon4You/Termux-Ai) · 个人维护
 
 **Termux 终端 AI 客户端：20+ 提供商聊天/代码/图像生成**
 

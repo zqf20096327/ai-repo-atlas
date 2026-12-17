@@ -1,6 +1,6 @@
 # octree-labs/octree
 
-⭐ 308 · TypeScript · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/octree-labs/octree) · [官网](https://useoctree.com) · 组织维护
+⭐ 309 · TypeScript · LGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/octree-labs/octree) · [官网](https://useoctree.com) · 组织维护
 
 **面向学术/技术写作者的 AI 辅助 LaTeX 编辑器**
 

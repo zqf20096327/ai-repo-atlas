@@ -1,6 +1,6 @@
 # autowarefoundation/auto_e2e
 
-⭐ 246 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/autowarefoundation/auto_e2e) · [官网](https://autoware.org) · 组织维护
+⭐ 247 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/autowarefoundation/auto_e2e) · [官网](https://autoware.org) · 组织维护
 
 **面向自动驾驶的开源端到端摄像头轨迹规划模型**
 

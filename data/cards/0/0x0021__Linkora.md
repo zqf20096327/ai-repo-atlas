@@ -1,6 +1,6 @@
 # 0x0021/Linkora
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/0x0021/Linkora) · [官网](https://0x0021.github.io/Linkora/) · 个人维护 · 中文 README
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/0x0021/Linkora) · [官网](https://0x0021.github.io/Linkora/) · 个人维护 · 中文 README
 
 **把 AI 助手接入钉钉/飞书/企微的 IM 连接中枢**
 

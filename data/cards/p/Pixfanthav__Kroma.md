@@ -1,6 +1,6 @@
 # Pixfanthav/Kroma
 
-⭐ 32 · Kotlin · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Pixfanthav/Kroma) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在骁龙手机 NPU 上离线运行图像生成模型的安卓应用**
 
@@ -11,7 +11,7 @@ Android 应用，通过自研 NPU 引擎 Kengine 在骁龙手机上以 fp16 或 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | GPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

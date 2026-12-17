@@ -1,6 +1,6 @@
 # AiPersonacademy/capcut-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/AiPersonacademy/capcut-mcp) · [官网](https://github.com/AiPersonacademy/capcut-mcp#readme) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/AiPersonacademy/capcut-mcp) · [官网](https://github.com/AiPersonacademy/capcut-mcp#readme) · 个人维护 · 中文 README
 
 **用 MCP 让 AI 客户端程序化编辑 CapCut/剪映草稿的服务器**
 

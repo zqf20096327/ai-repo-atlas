@@ -1,6 +1,6 @@
 # jason-jm/wavesubs
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jason-jm/wavesubs) · [官网](https://wavesubs.com) · 个人维护 · 中文 README
+⭐ 37 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jason-jm/wavesubs) · [官网](https://wavesubs.com) · 个人维护 · 中文 README
 
 **本地 AI 视频字幕生成与翻译工具（macOS/Windows 桌面应用）**
 

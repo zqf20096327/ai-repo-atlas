@@ -1,6 +1,6 @@
 # xybrid-ai/xybrid
 
-⭐ 536 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护 · 中文 README
+⭐ 536 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护 · 中文 README
 
 **给应用与游戏开发者的端侧 LLM/ASR/TTS 运行工具包**
 

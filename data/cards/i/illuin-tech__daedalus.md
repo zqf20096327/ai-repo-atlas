@@ -1,6 +1,6 @@
 # illuin-tech/daedalus
 
-⭐ 13 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/illuin-tech/daedalus) · [官网](https://illuin-tech.github.io/daedalus/) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/illuin-tech/daedalus) · [官网](https://illuin-tech.github.io/daedalus/) · 组织维护
 
 **研究者复现 DAEDALUS：自生成任务为 agent 构建可复用记忆**
 

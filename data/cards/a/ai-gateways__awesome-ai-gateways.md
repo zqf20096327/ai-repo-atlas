@@ -1,6 +1,6 @@
 # ai-gateways/awesome-ai-gateways
 
-⭐ 55 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/ai-gateways/awesome-ai-gateways) · 个人维护
+⭐ 56 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/ai-gateways/awesome-ai-gateways) · 个人维护
 
 **面向选型者的 AI 网关清单：LLM/MCP/A2A 网关与规范汇总**
 

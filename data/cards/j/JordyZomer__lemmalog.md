@@ -1,6 +1,6 @@
 # JordyZomer/lemmalog
 
-⭐ 358 · Rust · MIT · 推送 2026-10-01 · [GitHub](https://github.com/JordyZomer/lemmalog) · 个人维护
+⭐ 357 · Rust · MIT · 推送 2026-10-01 · [GitHub](https://github.com/JordyZomer/lemmalog) · 个人维护
 
 **面向 LLM agent 记忆的 Datalog 演绎数据库引擎，附 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # burpheart/cursor-tap
 
-⭐ 387 · Go · 推送 2026-03-15 · [GitHub](https://github.com/burpheart/cursor-tap) · 个人维护 · 中文 README
+⭐ 384 · Go · 推送 2026-03-15 · [GitHub](https://github.com/burpheart/cursor-tap) · 个人维护 · 中文 README
 
 **Cursor IDE gRPC 中间人流量分析工具，解密并实时展示 AI 对话 RPC**
 

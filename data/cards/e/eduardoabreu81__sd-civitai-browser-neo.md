@@ -1,6 +1,6 @@
 # eduardoabreu81/sd-civitai-browser-neo
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/eduardoabreu81/sd-civitai-browser-neo) · 个人维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/eduardoabreu81/sd-civitai-browser-neo) · 个人维护
 
 **Forge Neo 的 CivitAI 多源模型浏览下载管理扩展**
 

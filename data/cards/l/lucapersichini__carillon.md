@@ -1,6 +1,6 @@
 # lucapersichini/carillon
 
-⭐ 17 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucapersichini/carillon) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucapersichini/carillon) · 个人维护
 
 **把 MoE 大模型拆到普通 CPU 电脑环形网络运行**
 

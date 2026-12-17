@@ -1,10 +1,10 @@
 # D4Vinci/Scrapling
 
-⭐ 109,585 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护
+⭐ 109,747 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护 · 中文 README
 
-**Python 网页抓取框架：提供请求、解析到爬取全流程，附带 MCP 供 AI agent 调用**
+**供开发者的 Python 网页抓取框架，含浏览器渲染、爬虫与 MCP 接入**
 
-将 HTTP 请求、隐身浏览器（基于 Playwright）、解析提取与并发爬虫整合到单一 Python 库。抓取层支持 TLS 指纹伪装、Cloudflare 挑战处理、会话持久化、代理轮换、断点续爬、AutoThrottle 与 robots.txt 合规；解析层提供 CSS/XPath、相似元素匹配与自适应元素追踪。可从 Python、终端（CLI/交互 shell）或通过内置 MCP 服务器与 Agent Skill 供 AI agent 使用，支持 JSON/JSONL/CSV/XML 导出。PyPI 安装，另有 Docker 镜像。
+Scrapling 是一个将 HTTP 请求、隐身浏览器、解析提取与并发爬取整合到单一库的 Python 网页抓取框架。支持静态页面抓取、JavaScript 渲染、Cloudflare 挑战处理、代理轮换、会话持久化、暂停/恢复爬取与 JSON/JSONL/CSV/XML 导出；提供 Scrapy 风格的 Spider API、AutoThrottle 限速与 robots.txt 合规选项。可通过 Python、终端 CLI 使用，也可通过 MCP 服务器和 Agent Skill 供 AI agent 调用并输出 Markdown。提供 sponsors 代理服务广告，抓取目标站点需自担合规责任。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- Scrapy 风格 Spider API：并发爬取、断点续爬、AutoThrottle、多种现成爬虫模板
-- StealthyFetcher 支持 Playwright Chromium，可处理 Cloudflare Turnstile/Interstitial
-- 自适应元素追踪与相似元素定位，输出干净 Markdown
-- 内置 MCP 服务器与 Agent Skill，供 AI agent 浏览和提取数据
+- Fetcher/StealthyFetcher 两类抓取器，支持 TLS 指纹伪装与 Playwright/Chromium 渲染
+- Scrapy 风格 Spider API，含并发爬取、AutoThrottle、暂停/恢复与流式输出
+- 内置 MCP 服务器与 Agent Skill，可从 AI agent 调用并输出干净 Markdown
+- 智能元素追踪：页面变更后按相似度算法重新定位元素
 
 ## 适用场景
 
-- 抓取静态页面或渲染 JavaScript 的动态页面并提取字段
-- 配置代理与并发策略对整站进行结构化爬取并导出 JSON/CSV
-- 让 AI agent 通过 MCP 浏览网页并提取数据
-- 抓取埋在页面背后的 API 响应数据
+- 抓取静态页面或渲染 JavaScript 的动态网站并提取结构化数据
+- 对整个网站进行并发爬取并导出 JSON/CSV 等格式
+- 让 AI agent 通过 MCP 服务器浏览网页并提取数据
+- 采集公开 Shopify 商店的商品列表
 
 ## 场景标签
 
@@ -46,8 +46,8 @@
 ## 证据(README 行号)
 
 > L56: Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, an
-> L67: - **Scrape with AI or from your terminal**: An MCP server for AI agents to browse and extract data, an Agent Skill,
-> L180: - **Dynamic Loading**: Fetch dynamic websites with full browser automation through the `StealthyFetcher` class sup
+> L60: Use it from Python, the terminal, or your AI agent through its MCP server and Agent Skill. From extracting a few fi
+> L195: ### AI Features
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `03e5cfdae0ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3c7e55e620df` · [字段定义](../../DATASET.md)*

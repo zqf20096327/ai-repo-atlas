@@ -1,6 +1,6 @@
 # InternLM/EMemBench
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/EMemBench) · 组织维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/EMemBench) · 组织维护 · 中文 README
 
 **评测 VLM Agent 情景记忆的交互式基准生成框架**
 

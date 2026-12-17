@@ -1,6 +1,6 @@
 # BusySloths/mlox
 
-⭐ 15 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BusySloths/mlox) · [官网](https://busysloths.github.io/mlox/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/BusySloths/mlox) · [官网](https://busysloths.github.io/mlox/) · 组织维护
 
 **自有服务器上部署管理 ML/AI 基础设施的一体化工具**
 

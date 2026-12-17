@@ -1,6 +1,6 @@
 # emulable/bodies-first-ethics
 
-⭐ 17 · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/emulable/bodies-first-ethics) · [官网](https://github.com/emulable/bodies-first-ethics) · 个人维护
+⭐ 17 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/emulable/bodies-first-ethics) · [官网](https://github.com/emulable/bodies-first-ethics) · 个人维护
 
 **面向语言模型的伦理分析框架：以承受负担的人为起点审视决策**
 

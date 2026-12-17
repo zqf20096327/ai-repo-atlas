@@ -1,6 +1,6 @@
 # Lee-Holdings-International/n8m
 
-⭐ 11 · TypeScript · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Lee-Holdings-International/n8m) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Lee-Holdings-International/n8m) · 组织维护
 
 **给 n8n 用户的 AI CLI：从命令行生成、修改、测试、部署工作流**
 

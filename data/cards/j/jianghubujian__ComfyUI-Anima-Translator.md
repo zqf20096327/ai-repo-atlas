@@ -1,6 +1,6 @@
 # jianghubujian/ComfyUI-Anima-Translator
 
-⭐ 11 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jianghubujian/ComfyUI-Anima-Translator) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jianghubujian/ComfyUI-Anima-Translator) · 个人维护 · 中文 README
 
 **ComfyUI 中文→Danbooru 标签离线翻译节点**
 

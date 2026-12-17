@@ -1,6 +1,6 @@
 # antonbabenko/terraform-aws-devops
 
-⭐ 510 · 推送 2026-11-04 · [GitHub](https://github.com/antonbabenko/terraform-aws-devops) · [官网](https://github.com/sponsors/antonbabenko) · 个人维护
+⭐ 509 · 推送 2026-11-04 · [GitHub](https://github.com/antonbabenko/terraform-aws-devops) · [官网](https://github.com/sponsors/antonbabenko) · 个人维护
 
 **面向 DevOps 工程师的 Terraform/AWS 项目链接目录**
 

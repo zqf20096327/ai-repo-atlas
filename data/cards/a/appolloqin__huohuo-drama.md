@@ -1,6 +1,6 @@
 # appolloqin/huohuo-drama
 
-⭐ 18 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/appolloqin/huohuo-drama) · [官网](https://www.seeddrama.com/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/appolloqin/huohuo-drama) · [官网](https://www.seeddrama.com/) · 个人维护 · 中文 README
 
 **面向创作者的开源全栈 AI 短剧与 AI 小说创作平台**
 

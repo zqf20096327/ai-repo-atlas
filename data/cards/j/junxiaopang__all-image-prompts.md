@@ -1,6 +1,6 @@
 # junxiaopang/all-image-prompts
 
-⭐ 64 · TypeScript · 推送 2026-08-06 · [GitHub](https://github.com/junxiaopang/all-image-prompts) · [官网](https://prompts.kkkm.cn/) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · 推送 2026-08-06 · [GitHub](https://github.com/junxiaopang/all-image-prompts) · [官网](https://prompts.kkkm.cn/) · 个人维护 · 中文 README
 
 **多模型 AI 绘画提示词的展示与管理平台**
 

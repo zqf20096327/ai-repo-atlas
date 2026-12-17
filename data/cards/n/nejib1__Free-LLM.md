@@ -1,6 +1,6 @@
 # nejib1/Free-LLM
 
-⭐ 1,347 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
+⭐ 1,356 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
 
 **为开发者聚合免费 LLM API 清单并提供本地路由端点**
 

@@ -1,6 +1,6 @@
 # uwejan/beamless
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/uwejan/beamless) · [官网](https://docs.rs/tokio-actors) · 个人维护
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/uwejan/beamless) · [官网](https://docs.rs/tokio-actors) · 个人维护
 
 **Rust 开发者的 OTP 风格 actor 运行时库**
 

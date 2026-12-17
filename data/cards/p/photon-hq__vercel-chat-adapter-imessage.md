@@ -1,6 +1,6 @@
 # photon-hq/vercel-chat-adapter-imessage
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/photon-hq/vercel-chat-adapter-imessage) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/photon-hq/vercel-chat-adapter-imessage) · 组织维护
 
 **Chat SDK 的 iMessage 适配器：让聊天机器人接入 iMessage**
 

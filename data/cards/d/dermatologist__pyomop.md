@@ -1,6 +1,6 @@
 # dermatologist/pyomop
 
-⭐ 69 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/dermatologist/pyomop) · [官网](https://nuchange.ca/2025/08/vibe-coding-fhir-to-omop-cdm.html?github) · 个人维护
+⭐ 70 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/dermatologist/pyomop) · [官网](https://nuchange.ca/2025/08/vibe-coding-fhir-to-omop-cdm.html?github) · 个人维护
 
 **OMOP 临床数据模型 Python 管理库，支持自然语言查询与 MCP**
 

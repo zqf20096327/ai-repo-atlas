@@ -1,6 +1,6 @@
 # sernote/drylay
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sernote/drylay) · [官网](https://drylay.tech/) · 个人维护
+⭐ 28 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sernote/drylay) · [官网](https://drylay.tech/) · 个人维护
 
 **为 Agent 仿真 LLM 流量、延迟、容量与成本的模型工具**
 

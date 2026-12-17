@@ -1,6 +1,6 @@
 # Zhengyuuuui/minimax2api
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zhengyuuuui/minimax2api) · 个人维护 · 中文 README
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zhengyuuuui/minimax2api) · 个人维护 · 中文 README
 
 **把 MiniMax Agent 网页版反代为 OpenAI/Anthropic 兼容 API 的账号池网关**
 

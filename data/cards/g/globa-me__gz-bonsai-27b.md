@@ -1,6 +1,6 @@
 # globa-me/gz-bonsai-27b
 
-⭐ 20 · TypeScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/globa-me/gz-bonsai-27b) · [官网](https://zakharov.asia/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/globa-me/gz-bonsai-27b) · [官网](https://zakharov.asia/) · 个人维护
 
 **macOS 本地聊天应用：一键下载运行 PrismML Bonsai 系列模型**
 

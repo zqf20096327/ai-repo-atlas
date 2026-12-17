@@ -1,6 +1,6 @@
 # NeelM0906/Mference
 
-⭐ 133 · Swift · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
+⭐ 134 · Swift · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
 
 **Mac 端侧 AI 助手：本地模型与文件聊天、搜文件、扫图、转录**
 

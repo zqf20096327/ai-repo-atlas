@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-javascript
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langchain-ai/langsmith-javascript) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langchain-ai/langsmith-javascript) · 组织维护
 
 **面向 LLM 应用的 LangSmith 平台 TypeScript 客户端 SDK**
 

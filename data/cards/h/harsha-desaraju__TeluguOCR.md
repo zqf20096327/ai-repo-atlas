@@ -1,6 +1,6 @@
 # harsha-desaraju/TeluguOCR
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/harsha-desaraju/TeluguOCR) · 个人维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/harsha-desaraju/TeluguOCR) · 个人维护
 
 **泰卢固语行级 OCR 模型：CTC 编码器+字形级语言模型**
 

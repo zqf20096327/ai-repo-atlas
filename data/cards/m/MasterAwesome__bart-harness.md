@@ -1,6 +1,6 @@
 # MasterAwesome/bart-harness
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MasterAwesome/bart-harness) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MasterAwesome/bart-harness) · 个人维护
 
 **给开发者的终端编码 agent：持久 Python 会话驱动，自带模型接入**
 

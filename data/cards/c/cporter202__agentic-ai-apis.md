@@ -1,6 +1,6 @@
 # cporter202/agentic-ai-apis
 
-⭐ 867 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
+⭐ 872 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
 
 **构建自主 AI Agent 的 API 目录：Agents/AI 模型/MCP 服务器三类**
 

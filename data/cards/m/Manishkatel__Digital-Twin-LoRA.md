@@ -1,6 +1,6 @@
 # Manishkatel/Digital-Twin-LoRA
 
-⭐ 6 · 推送 2026-12-15 · [GitHub](https://github.com/Manishkatel/Digital-Twin-LoRA) · 个人维护
+⭐ 11 · 推送 2026-12-17 · [GitHub](https://github.com/Manishkatel/Digital-Twin-LoRA) · 个人维护
 
 **个人数字分身 Character LoRA 权重与复现教程：文本一行生成带本人声音的说话视频**
 

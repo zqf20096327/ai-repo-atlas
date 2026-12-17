@@ -1,6 +1,6 @@
 # NVIDIA/cdf-auto-labeling
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/cdf-auto-labeling) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/cdf-auto-labeling) · 组织维护
 
 **把原始图像/视频自动标注为可训练数据集的流水线**
 

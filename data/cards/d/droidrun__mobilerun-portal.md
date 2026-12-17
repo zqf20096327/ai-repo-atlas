@@ -1,6 +1,6 @@
 # droidrun/mobilerun-portal
 
-⭐ 433 · Kotlin · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/droidrun/mobilerun-portal) · [官网](https://mobilerun.ai/framework) · 组织维护
+⭐ 434 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/droidrun/mobilerun-portal) · [官网](https://mobilerun.ai/framework) · 组织维护
 
 **供 mobilerun 框架控制 Android 设备的无障碍服务端口应用**
 

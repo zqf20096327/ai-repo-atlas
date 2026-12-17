@@ -1,6 +1,6 @@
 # TkgJamuKeliling/opencode-hop
 
-⭐ 255 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
+⭐ 256 · Shell · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
 
 **自带免费账号池轮换的非官方 opencode 构建，无需自备 key**
 

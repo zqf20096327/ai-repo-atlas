@@ -1,6 +1,6 @@
 # HimanshuMohanty-Git24/gitaviswa
 
-⭐ 167 · Cypher · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HimanshuMohanty-Git24/gitaviswa) · [官网](https://gitaviswa.vercel.app) · 个人维护
+⭐ 168 · Cypher · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HimanshuMohanty-Git24/gitaviswa) · [官网](https://gitaviswa.vercel.app) · 个人维护
 
 **以知识图谱呈现《薄伽梵歌》的离线阅读与 RAG 问答应用**
 

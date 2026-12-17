@@ -1,6 +1,6 @@
 # strands-agents/extension-template
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/strands-agents/extension-template) · [官网](https://strandsagents.com) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/strands-agents/extension-template) · [官网](https://strandsagents.com) · 组织维护
 
 **为 Strands Agents 开发者生成扩展组件项目骨架的模板仓库**
 

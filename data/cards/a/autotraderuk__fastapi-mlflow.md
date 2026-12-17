@@ -1,6 +1,6 @@
 # autotraderuk/fastapi-mlflow
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/autotraderuk/fastapi-mlflow) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/autotraderuk/fastapi-mlflow) · 组织维护
 
 **把 MLflow 模型部署为 JSON API 的 FastAPI 库**
 

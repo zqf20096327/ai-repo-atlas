@@ -1,6 +1,6 @@
 # sergenes/mini_agent
 
-⭐ 39 · Python · 推送 2026-08-31 · [GitHub](https://github.com/sergenes/mini_agent) · 个人维护
+⭐ 40 · Python · 推送 2026-08-31 · [GitHub](https://github.com/sergenes/mini_agent) · 个人维护
 
 **从零实现的极简 AI agent：纯 Python 循环加工具调用**
 

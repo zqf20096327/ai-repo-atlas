@@ -1,6 +1,6 @@
 # microsoft/CopilotHackathon
 
-⭐ 236 · HTML · MIT · 推送 2026-11-10 · [GitHub](https://github.com/microsoft/CopilotHackathon) · 组织维护
+⭐ 237 · HTML · MIT · 推送 2026-11-10 · [GitHub](https://github.com/microsoft/CopilotHackathon) · 组织维护
 
 **学习 GitHub Copilot 的黑客松练习集：多语言实验与挑战题**
 

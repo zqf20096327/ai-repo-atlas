@@ -1,10 +1,10 @@
 # mlfoundations/open_clip
 
-⭐ 14,336 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
+⭐ 14,338 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
 
-**CLIP 的开源 PyTorch 实现：训练与加载图文/音频对比模型**
+**给研究者的 CLIP 对比学习模型开源训练与推理实现**
 
-OpenAI CLIP 的开源实现，提供预训练与未训练模型的创建、加载、推理与训练代码；除图文 CLIP 外还包含语言-音频（CLAP）模型及生成式相关模型。用该代码库在 LAION-400M、LAION-2B、DataComp-1B 等数据集上训练了多批模型，支持零样本评估、线性探针、多标签零_shot 脚本，模型权重托管于 Hugging Face Hub。要求 Python 3.9+ 与 PyTorch 2.6+，通过 pip 安装，训练需额外 extras；下游分类微调指向独立的 WiSE-FT 仓库。
+OpenAI CLIP 的开源 PyTorch 实现，支持创建预训练或未训练模型、加载本地与 Hugging Face Hub 权重、零样本评测与线性探针脚本，另含 CLAP 音频-文本模型。提供预训练模型清单（LAION-2B、DataComp-1B 等训练数据），训练路径需额外安装 training 依赖并通过 open_clip_train 模块运行。要求 Python 3.9+ 与 PyTorch 2.6+；下游分类微调指向另一仓库 WiSE-FT。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@ OpenAI CLIP 的开源实现，提供预训练与未训练模型的创建、加�
 
 ## 能力要点
 
-- 提供 create_model_and_transforms 统一接口加载预训练/未训练模型，支持本地路径与 Hugging Face 权重
-- 包含 CLAP 2 可变长音频-文本模型（5 个规格）与 NaFlex 可变分辨率图像塔
-- 训练栈含 FSDP2、torch.compile 策略、TrainingTask 封装与长度分桶
-- 提供零样本 ImageNet 评估、多标签零样本与线性探针脚本
+- 提供 CLIP 系列模型的开源训练与推理实现
+- 包含 CLAP 2 音频-文本模型与生成式 captioning 训练配置
+- 支持从本地路径或 Hugging Face Hub 加载 checkpoint
+- 附带多标签零样本评测与线性探针脚本
 
 ## 适用场景
 
-- 加载预训练 CLIP/SigLIP 模型做图文嵌入与零样本分类
-- 在自建图文数据集上用 webdataset 训练对比模型
-- 用 CLAP 模型将可变长音频与文本映射到共享嵌入空间
+- 对图像-文本对比模型做预训练或复现训练
+- 加载预训练 CLIP 权重做零样本分类与嵌入计算
+- 训练音频-文本嵌入模型（CLAP）
+- 基于 webdataset 大规模数据训练多模态模型
 
 ## 场景标签
 
-`模型训练` `多模态` · 领域:感知与多模态
+`多模态` `模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: Welcome to an open source implementation of OpenAI's CLIP (Contrastive Language-Image Pre-training). OpenCLIP also 
-> L71: OpenCLIP requires Python 3.9+ and PyTorch 2.6+. Python 3.14 and 3.15 have been validated with PyTorch 2.15 for infe
-> L154: This repository is focused on training CLIP models. To fine-tune a *trained* zero-shot model on a downstream class
+> L14: Using this codebase, we have trained several models on a variety of data sources and compute budgets, ranging from 
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6c96233234f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4914eabdaad0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Flood-Lab/HydroTuring
 
-⭐ 41 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护
+⭐ 41 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护
 
 **检验 AI 水文模型是否守恒质量/能量/动量的基准**
 

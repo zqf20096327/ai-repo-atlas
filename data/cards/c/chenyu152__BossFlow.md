@@ -1,6 +1,6 @@
 # chenyu152/BossFlow
 
-⭐ 31 · Python · 推送 2026-12-15 · [GitHub](https://github.com/chenyu152/BossFlow) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-15 · [GitHub](https://github.com/chenyu152/BossFlow) · 个人维护 · 中文 README
 
 **本地优先的 AI 求职工作台：采集管理 BOSS 直聘岗位、定制简历与面试准备**
 

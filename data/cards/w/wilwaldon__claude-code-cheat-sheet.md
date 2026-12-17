@@ -1,6 +1,6 @@
 # wilwaldon/claude-code-cheat-sheet
 
-⭐ 10 · 推送 2026-03-24 · [GitHub](https://github.com/wilwaldon/claude-code-cheat-sheet) · [官网](https://wilwaldon.com) · 个人维护
+⭐ 11 · 推送 2026-03-24 · [GitHub](https://github.com/wilwaldon/claude-code-cheat-sheet) · [官网](https://wilwaldon.com) · 个人维护
 
 **面向工程师的 Claude Code 单页速查参考**
 

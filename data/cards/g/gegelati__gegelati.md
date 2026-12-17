@@ -1,6 +1,6 @@
 # gegelati/gegelati
 
-⭐ 50 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/gegelati/gegelati) · 组织维护
+⭐ 50 · C++ · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/gegelati/gegelati) · 组织维护
 
 **C++ 强化学习框架：基于 TPG 训练智能体**
 

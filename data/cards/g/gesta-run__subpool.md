@@ -1,6 +1,6 @@
 # gesta-run/subpool
 
-⭐ 118 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护 · 中文 README
+⭐ 119 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护 · 中文 README
 
 **团队自托管 AI 订阅额度池，统一 key 分配与治理**
 

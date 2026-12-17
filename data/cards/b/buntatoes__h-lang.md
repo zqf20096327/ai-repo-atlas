@@ -1,6 +1,6 @@
 # buntatoes/h-lang
 
-⭐ 4 · Ruby · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/buntatoes/h-lang) · [官网](https://h-lang.dev) · 个人维护
+⭐ 15 · Ruby · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/buntatoes/h-lang) · [官网](https://h-lang.dev) · 个人维护
 
 **面向 x86_64/ARM 的高级与低级混合编程语言**
 

@@ -1,6 +1,6 @@
 # jenkinsci/mcp-server-plugin
 
-⭐ 122 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jenkinsci/mcp-server-plugin) · [官网](https://plugins.jenkins.io/mcp-server/) · 组织维护
+⭐ 122 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jenkinsci/mcp-server-plugin) · [官网](https://plugins.jenkins.io/mcp-server/) · 组织维护
 
 **让 Jenkins 成为 MCP 服务器的插件，供 LLM 应用调用**
 

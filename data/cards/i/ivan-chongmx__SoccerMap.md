@@ -1,6 +1,6 @@
 # ivan-chongmx/SoccerMap
 
-⭐ 21 · Python · 推送 2026-12-15 · [GitHub](https://github.com/ivan-chongmx/SoccerMap) · [官网](https://ivan-chongmx.github.io/SoccerMap/) · 个人维护
+⭐ 51 · Python · 推送 2026-12-15 · [GitHub](https://github.com/ivan-chongmx/SoccerMap) · [官网](https://ivan-chongmx.github.io/SoccerMap/) · 个人维护
 
 **足球比赛视频同步的实时分析工具：控球、控区与预期威胁**
 

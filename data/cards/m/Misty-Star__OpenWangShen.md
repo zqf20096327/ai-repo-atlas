@@ -1,6 +1,6 @@
 # Misty-Star/OpenWangShen
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Misty-Star/OpenWangShen) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Misty-Star/OpenWangShen) · 个人维护 · 中文 README
 
 **让 AI Agent 自动填写与投递校招网申表单的本地引擎**
 

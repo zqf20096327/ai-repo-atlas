@@ -1,6 +1,6 @@
 # esanmohammad/Anvil
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/esanmohammad/Anvil) · [官网](https://drive.google.com/file/d/1IHTQiLEQ4tulpdbUzI2iD5dmy82jBK-m/view?usp=sharing) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/esanmohammad/Anvil) · [官网](https://drive.google.com/file/d/1IHTQiLEQ4tulpdbUzI2iD5dmy82jBK-m/view?usp=sharing) · 个人维护
 
 **自托管的开源 AI 编码 agent：按阶段混用多家模型交付功能流水线**
 

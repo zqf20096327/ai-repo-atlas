@@ -1,6 +1,6 @@
 # aws-samples/sample-specship
 
-⭐ 259 · Shell · MIT · 推送 2026-09-16 · [GitHub](https://github.com/aws-samples/sample-specship) · 组织维护
+⭐ 261 · Shell · MIT · 推送 2026-09-16 · [GitHub](https://github.com/aws-samples/sample-specship) · 组织维护
 
 **Kiro 平台的规格驱动自主工程工作流（侦察→计划→构建→验证→交付）**
 

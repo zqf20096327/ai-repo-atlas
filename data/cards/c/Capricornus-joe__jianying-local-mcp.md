@@ -1,6 +1,6 @@
 # Capricornus-joe/jianying-local-mcp
 
-⭐ 17 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Capricornus-joe/jianying-local-mcp) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Capricornus-joe/jianying-local-mcp) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 驱动 Mac 剪映自动生成草稿的工具**
 

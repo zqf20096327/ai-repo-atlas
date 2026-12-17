@@ -1,6 +1,6 @@
 # beautyfree/skiller
 
-⭐ 56 · TypeScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/beautyfree/skiller) · [官网](https://skiller.download) · 个人维护
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/beautyfree/skiller) · [官网](https://skiller.download) · 个人维护
 
 **桌面端 AI agent 技能管理器：跨 49 个编码 agent 统一安装同步 SKILL.md**
 

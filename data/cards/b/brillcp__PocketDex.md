@@ -1,6 +1,6 @@
 # brillcp/PocketDex
 
-⭐ 134 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
+⭐ 134 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
 
 **SwiftUI 宝可梦图鉴与对战游戏，含规则 AI 与本地联机**
 

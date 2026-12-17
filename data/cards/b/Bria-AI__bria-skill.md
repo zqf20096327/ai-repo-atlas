@@ -1,6 +1,6 @@
 # Bria-AI/bria-skill
 
-⭐ 76 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Bria-AI/bria-skill) · 组织维护
+⭐ 78 · Python · 推送 2026-12-16 · [GitHub](https://github.com/Bria-AI/bria-skill) · 组织维护
 
 **为编程 Agent 接入 Bria AI 图像生成与编辑能力的技能集**
 

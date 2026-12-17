@@ -1,6 +1,6 @@
 # lightonai/lighton-python-sdk
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/lightonai/lighton-python-sdk) · [官网](https://lighton.ai) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lightonai/lighton-python-sdk) · [官网](https://lighton.ai) · 组织维护
 
 **LightOn 检索/RAG 平台的官方 Python SDK**
 

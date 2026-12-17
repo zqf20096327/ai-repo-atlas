@@ -1,6 +1,6 @@
 # JelmerBouma1985/fm-ai-assistent
 
-⭐ 17 · Java · 推送 2026-12-10 · [GitHub](https://github.com/JelmerBouma1985/fm-ai-assistent) · [官网](https://fmaiassistant.com) · 个人维护
+⭐ 17 · Java · 推送 2026-12-16 · [GitHub](https://github.com/JelmerBouma1985/fm-ai-assistent) · [官网](https://fmaiassistant.com) · 个人维护
 
 **读取 FM27 存档并提供 AI 球探/战术建议的本地桌面应用**
 

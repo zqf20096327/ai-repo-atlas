@@ -1,6 +1,6 @@
 # alexjsmac/soundscape-generator
 
-⭐ 11 · JavaScript · 推送 2026-10-26 · [GitHub](https://github.com/alexjsmac/soundscape-generator) · [官网](https://soundscape-generator-prod-499357478113.herokuapp.com/) · 个人维护
+⭐ 11 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/alexjsmac/soundscape-generator) · [官网](https://soundscape-generator-prod-499357478113.herokuapp.com/) · 个人维护
 
 **从图片/视频生成环境音景的 Flask 网页应用**
 

@@ -1,6 +1,6 @@
 # buildoak/agent-mux
 
-⭐ 36 · Go · MIT · 推送 2026-07-10 · [GitHub](https://github.com/buildoak/agent-mux) · 组织维护
+⭐ 36 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/buildoak/agent-mux) · 组织维护
 
 **给 AI 编程助手的跨引擎调度层：一个 CLI 统一调度多个编码代理**
 

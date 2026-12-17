@@ -1,6 +1,6 @@
 # AbdelStark/jepa-rs
 
-⭐ 34 · Rust · MIT · 推送 2026-03-16 · [GitHub](https://github.com/AbdelStark/jepa-rs) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-03-16 · [GitHub](https://github.com/AbdelStark/jepa-rs) · 个人维护
 
 **Rust 实现的 JEPA 自监督学习与世界模型框架**
 

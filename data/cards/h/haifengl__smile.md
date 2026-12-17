@@ -1,6 +1,6 @@
 # haifengl/smile
 
-⭐ 6,446 · Java · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/haifengl/smile) · [官网](https://haifengl.github.io) · 组织维护
+⭐ 6,446 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/haifengl/smile) · [官网](https://haifengl.github.io) · 组织维护
 
 **面向 JVM 开发者的机器学习与 AI 平台：本地训练与推理**
 

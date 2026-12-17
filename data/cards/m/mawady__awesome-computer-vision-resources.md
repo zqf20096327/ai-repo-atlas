@@ -1,6 +1,6 @@
 # mawady/awesome-computer-vision-resources
 
-⭐ 181 · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/mawady/awesome-computer-vision-resources) · 个人维护
+⭐ 182 · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/mawady/awesome-computer-vision-resources) · 个人维护
 
 **为 CV 学习者提供按学习路径组织的资源策展清单**
 

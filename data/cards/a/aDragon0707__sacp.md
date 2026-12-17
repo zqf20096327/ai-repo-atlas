@@ -1,6 +1,6 @@
 # aDragon0707/sacp
 
-⭐ 96 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/aDragon0707/sacp) · 个人维护 · 中文 README
+⭐ 96 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aDragon0707/sacp) · 个人维护 · 中文 README
 
 **核验 AI agent“已完成”声明的协议与 Python 引擎**
 

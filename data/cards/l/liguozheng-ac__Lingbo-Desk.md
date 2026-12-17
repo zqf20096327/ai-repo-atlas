@@ -1,6 +1,6 @@
 # liguozheng-ac/Lingbo-Desk
 
-⭐ 218 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/liguozheng-ac/Lingbo-Desk) · 个人维护 · 中文 README
+⭐ 218 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/liguozheng-ac/Lingbo-Desk) · 个人维护 · 中文 README
 
 **Windows 语音桌面助手：边说话边让后台 Agent 干活**
 

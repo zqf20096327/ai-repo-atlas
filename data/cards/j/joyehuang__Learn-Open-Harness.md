@@ -1,6 +1,6 @@
 # joyehuang/Learn-Open-Harness
 
-⭐ 49 · TypeScript · 推送 2026-04-07 · [GitHub](https://github.com/joyehuang/Learn-Open-Harness) · [官网](https://learn-open-harness.vercel.app/) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · 推送 2026-04-07 · [GitHub](https://github.com/joyehuang/Learn-Open-Harness) · [官网](https://learn-open-harness.vercel.app/) · 个人维护 · 中文 README
 
 **OpenHarness 的交互式教程：12 章讲解 AI Agent 架构**
 

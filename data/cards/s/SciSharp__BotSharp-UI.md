@@ -1,6 +1,6 @@
 # SciSharp/BotSharp-UI
 
-⭐ 160 · Svelte · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/SciSharp/BotSharp-UI) · 组织维护 · 中文 README
+⭐ 160 · Svelte · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/SciSharp/BotSharp-UI) · 组织维护 · 中文 README
 
 **BotSharp 的 Agent 管理与对话 Web 前端**
 

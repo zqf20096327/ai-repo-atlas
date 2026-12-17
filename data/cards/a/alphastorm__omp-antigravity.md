@@ -1,6 +1,6 @@
 # alphastorm/omp-antigravity
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alphastorm/omp-antigravity) · [官网](https://alphastorm.github.io/omp-antigravity/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alphastorm/omp-antigravity) · [官网](https://alphastorm.github.io/omp-antigravity/) · 个人维护
 
 **给 Oh My Pi 接入 Google Antigravity 服务的模型的插件**
 

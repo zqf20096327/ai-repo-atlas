@@ -1,6 +1,6 @@
 # SergiioB/xe-serve
 
-⭐ 115 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
+⭐ 125 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
 
 **面向 Intel Arc Battlemage GPU 的 C++20 LLM 推理引擎**
 

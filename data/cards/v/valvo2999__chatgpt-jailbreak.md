@@ -1,6 +1,6 @@
 # valvo2999/chatgpt-jailbreak
 
-⭐ 40 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/valvo2999/chatgpt-jailbreak) · [官网](https://gpt-jailbreak.online) · 个人维护
+⭐ 39 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/valvo2999/chatgpt-jailbreak) · [官网](https://gpt-jailbreak.online) · 个人维护
 
 **面向大众的 ChatGPT 越狱与提示注入科普教育指南**
 

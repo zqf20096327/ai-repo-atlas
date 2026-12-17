@@ -1,6 +1,6 @@
 # Jinl2l3/ai-pick-cloud
 
-⭐ 10 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/Jinl2l3/ai-pick-cloud) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/Jinl2l3/ai-pick-cloud) · 个人维护
 
 **面向本地用户的照片/视频 AI 自动分类整理工具**
 

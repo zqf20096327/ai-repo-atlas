@@ -1,6 +1,6 @@
 # EvotecIT/OfficeIMO
 
-⭐ 770 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
+⭐ 772 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
 
 **免 COM 的 .NET Office/PDF/邮件文档读写转换库**
 

@@ -1,6 +1,6 @@
 # mosure/burn_dragon
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-04-12 · [GitHub](https://github.com/mosure/burn_dragon) · [官网](https://mosure.github.io/burn_dragon/) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-04-12 · [GitHub](https://github.com/mosure/burn_dragon) · [官网](https://mosure.github.io/burn_dragon/) · 个人维护
 
 **Rust 版 dragon hatchling 模型的推理与训练实现**
 

@@ -1,6 +1,6 @@
 # mayer79/effectplots
 
-⭐ 24 · R · GPL-3.0 · 推送 2025-12-29 · [GitHub](https://github.com/mayer79/effectplots) · [官网](https://mayer79.github.io/effectplots/) · 个人维护
+⭐ 23 · R · GPL-3.0 · 推送 2025-12-29 · [GitHub](https://github.com/mayer79/effectplots) · [官网](https://mayer79.github.io/effectplots/) · 个人维护
 
 **R 包：快速计算并绘制任意模型的特征效应图**
 

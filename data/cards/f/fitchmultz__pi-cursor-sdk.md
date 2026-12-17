@@ -1,6 +1,6 @@
 # fitchmultz/pi-cursor-sdk
 
-⭐ 357 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fitchmultz/pi-cursor-sdk) · 个人维护
+⭐ 357 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/fitchmultz/pi-cursor-sdk) · 个人维护
 
 **在 Pi 中运行 Cursor agent 的桥接扩展，支持本地或云端**
 

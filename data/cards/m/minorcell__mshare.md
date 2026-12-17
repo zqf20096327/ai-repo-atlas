@@ -1,6 +1,6 @@
 # minorcell/mshare
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/minorcell/mshare) · [官网](https://share.minorcell.dev/mshare/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/minorcell/mshare) · [官网](https://share.minorcell.dev/mshare/) · 个人维护
 
 **在自己的 Cloudflare 账户上私密分享 HTML 报告与原型**
 

@@ -1,6 +1,6 @@
 # Wenaixi/dsh-superpower
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 15 个工程纪律技能插件，双语描述**
 

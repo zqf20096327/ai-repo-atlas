@@ -1,6 +1,6 @@
 # digitalfactorysn/mcp-dolibarr
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/digitalfactorysn/mcp-dolibarr) · [官网](https://digitalfactory.sn) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/digitalfactorysn/mcp-dolibarr) · [官网](https://digitalfactory.sn) · 组织维护
 
 **面向 Dolibarr ERP/CRM 的 MCP 服务器，55+ 工具接入 AI 助手**
 

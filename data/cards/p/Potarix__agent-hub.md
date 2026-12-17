@@ -1,6 +1,6 @@
 # Potarix/agent-hub
 
-⭐ 19 · HTML · MIT · 推送 2026-05-01 · [GitHub](https://github.com/Potarix/agent-hub) · [官网](https://agent-hub.tools) · 个人维护
+⭐ 20 · HTML · MIT · 推送 2026-05-01 · [GitHub](https://github.com/Potarix/agent-hub) · [官网](https://agent-hub.tools) · 个人维护
 
 **macOS 客户端：在一个原生窗口统一使用多个 AI agent CLI**
 

@@ -1,6 +1,6 @@
 # nodemode-dev/formAT
 
-⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nodemode-dev/formAT) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
+⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nodemode-dev/formAT) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
 
 **用自有 API Key 运行的本地聊天与 agent 工作台，替代 Claude Desktop**
 

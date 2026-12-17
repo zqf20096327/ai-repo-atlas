@@ -1,6 +1,6 @@
 # cloud-ru-tech/mcp-server-mattermost
 
-⭐ 54 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cloud-ru-tech/mcp-server-mattermost) · [官网](https://mcp-server-mattermost.readthedocs.io) · 组织维护
+⭐ 56 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cloud-ru-tech/mcp-server-mattermost) · [官网](https://mcp-server-mattermost.readthedocs.io) · 组织维护
 
 **让 AI 助手读写 Mattermost 频道/消息/文件的 MCP 服务器**
 

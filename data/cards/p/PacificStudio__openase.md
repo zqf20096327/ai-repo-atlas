@@ -1,6 +1,6 @@
 # PacificStudio/openase
 
-⭐ 268 · Go · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/PacificStudio/openase) · [官网](https://pacificstudio.ai) · 组织维护 · 中文 README
+⭐ 267 · Go · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/PacificStudio/openase) · [官网](https://pacificstudio.ai) · 组织维护 · 中文 README
 
 **工单驱动的自动化软件工程平台，AI agent 自动领取并执行工单**
 

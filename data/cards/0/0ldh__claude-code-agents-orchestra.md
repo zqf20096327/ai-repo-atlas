@@ -1,6 +1,6 @@
 # 0ldh/claude-code-agents-orchestra
 
-⭐ 87 · MIT · 推送 2026-10-08 · [GitHub](https://github.com/0ldh/claude-code-agents-orchestra) · 个人维护
+⭐ 86 · MIT · 推送 2026-10-08 · [GitHub](https://github.com/0ldh/claude-code-agents-orchestra) · 个人维护
 
 **面向 Claude Code 的 47 个专业化 AI agent 提示词集合与编排示例**
 

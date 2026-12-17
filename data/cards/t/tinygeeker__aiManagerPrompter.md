@@ -1,6 +1,6 @@
 # tinygeeker/aiManagerPrompter
 
-⭐ 316 · Vue · 推送 2026-01-10 · [GitHub](https://github.com/tinygeeker/aiManagerPrompter) · [官网](https://tinygeeker.github.io/projects/aiManagerPrompter/?from=github) · 个人维护 · 中文 README
+⭐ 315 · Vue · 推送 2026-01-10 · [GitHub](https://github.com/tinygeeker/aiManagerPrompter) · [官网](https://tinygeeker.github.io/projects/aiManagerPrompter/?from=github) · 个人维护 · 中文 README
 
 **AI 绘画提示词标签工具：分类整理标签生成可用提示词**
 

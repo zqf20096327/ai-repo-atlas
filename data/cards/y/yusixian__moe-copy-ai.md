@@ -1,6 +1,6 @@
 # yusixian/moe-copy-ai
 
-⭐ 145 · TypeScript · AGPL-3.0 · 推送 2026-04-03 · [GitHub](https://github.com/yusixian/moe-copy-ai) · [官网](https://moe.cosine.ren/docs) · 个人维护 · 中文 README
+⭐ 143 · TypeScript · AGPL-3.0 · 推送 2026-04-03 · [GitHub](https://github.com/yusixian/moe-copy-ai) · [官网](https://moe.cosine.ren/docs) · 个人维护 · 中文 README
 
 **AI 网页数据提取浏览器扩展：结构化抓取并生成 AI 摘要**
 

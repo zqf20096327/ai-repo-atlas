@@ -1,6 +1,6 @@
 # UbiquitousLearning/mllm
 
-⭐ 1,654 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/UbiquitousLearning/mllm) · [官网](https://ubiquitouslearning.github.io/mllm/) · 组织维护
+⭐ 1,656 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/UbiquitousLearning/mllm) · [官网](https://ubiquitouslearning.github.io/mllm/) · 组织维护
 
 **面向移动/边缘设备的多模态 LLM 推理引擎**
 

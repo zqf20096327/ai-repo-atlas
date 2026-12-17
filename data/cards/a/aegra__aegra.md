@@ -1,6 +1,6 @@
 # aegra/aegra
 
-⭐ 1,367 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aegra/aegra) · [官网](https://aegra.dev) · 组织维护
+⭐ 1,368 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/aegra/aegra) · [官网](https://aegra.dev) · 组织维护
 
 **LangGraph agent 的自托管后端：兼容 LangSmith Deployments API**
 

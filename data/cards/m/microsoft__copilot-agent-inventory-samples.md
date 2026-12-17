@@ -1,6 +1,6 @@
 # microsoft/copilot-agent-inventory-samples
 
-⭐ 29 · MIT · 推送 2026-10-27 · [GitHub](https://github.com/microsoft/copilot-agent-inventory-samples) · 组织维护
+⭐ 29 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/copilot-agent-inventory-samples) · 组织维护
 
 **Microsoft Graph API 示例集：清点租户内 Copilot agent**
 

@@ -1,6 +1,6 @@
 # hyyyyyyz/dramai
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/hyyyyyyz/dramai) · [官网](https://hyyyyyyz.github.io/dramai/) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/hyyyyyyz/dramai) · [官网](https://hyyyyyyz.github.io/dramai/) · 个人维护 · 中文 README
 
 **本地运行的 AI 短剧工作室：从小说/剧本生成带旁白字幕的成片**
 

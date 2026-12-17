@@ -1,6 +1,6 @@
 # QoderAI/Qoderian
 
-⭐ 34 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/QoderAI/Qoderian) · [官网](https://qoderai.github.io/Qoderian/docs/introduction) · 组织维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/QoderAI/Qoderian) · [官网](https://qoderai.github.io/Qoderian/docs/introduction) · 组织维护 · 中文 README
 
 **把 Qoder CLI 嵌入 Obsidian 库的 AI 协作插件**
 

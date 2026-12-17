@@ -1,6 +1,6 @@
 # dvd90/hone
 
-⭐ 5 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dvd90/hone) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dvd90/hone) · 个人维护
 
 **macOS 应用：改进提示词并对选中文本执行 AI 文本操作**
 

@@ -1,6 +1,6 @@
 # FareedKhan-dev/long-running-agent
 
-⭐ 52 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/FareedKhan-dev/long-running-agent) · [官网](https://medium.com/@fareedkhandev/building-a-week-long-running-agentic-system-2ad79f8190bb) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/FareedKhan-dev/long-running-agent) · [官网](https://medium.com/@fareedkhandev/building-a-week-long-running-agentic-system-2ad79f8190bb) · 个人维护
 
 **可运行数周的长时程 agent 框架：持久执行+确定性验证**
 

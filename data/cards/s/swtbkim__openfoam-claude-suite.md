@@ -1,6 +1,6 @@
 # swtbkim/openfoam-claude-suite
 
-⭐ 12 · Shell · MIT · 推送 2026-07-09 · [GitHub](https://github.com/swtbkim/openfoam-claude-suite) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-07-09 · [GitHub](https://github.com/swtbkim/openfoam-claude-suite) · 个人维护
 
 **让工程师用自然语言驱动 OpenFOAM CFD 仿真的 Claude Code 技能集**
 

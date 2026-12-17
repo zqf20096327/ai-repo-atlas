@@ -1,6 +1,6 @@
 # yandexdataschool/recsys_course
 
-⭐ 175 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/yandexdataschool/recsys_course) · [官网](https://rmnigm.github.io/recsys-course/) · 组织维护
+⭐ 176 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/yandexdataschool/recsys_course) · [官网](https://rmnigm.github.io/recsys-course/) · 组织维护
 
 **面向学习者的推荐系统课程资料库（YSDA，13 周课程）**
 

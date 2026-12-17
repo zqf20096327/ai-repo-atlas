@@ -1,6 +1,6 @@
 # melo-foundation/ai-plan-value
 
-⭐ 3 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/melo-foundation/ai-plan-value) · [官网](https://melo-foundation.github.io/ai-plan-value/) · 组织维护
+⭐ 3 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/melo-foundation/ai-plan-value) · [官网](https://melo-foundation.github.io/ai-plan-value/) · 组织维护
 
 **按每任务真实成本对 AI 编程订阅排名的对比站点**
 

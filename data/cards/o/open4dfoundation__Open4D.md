@@ -1,6 +1,6 @@
 # open4dfoundation/Open4D
 
-⭐ 121 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/open4dfoundation/Open4D) · [官网](https://open4dfoundation.github.io/) · 组织维护
+⭐ 122 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/open4dfoundation/Open4D) · [官网](https://open4dfoundation.github.io/) · 组织维护
 
 **面向 XR/机器人等应用的 4D 空间数据处理开源平台**
 

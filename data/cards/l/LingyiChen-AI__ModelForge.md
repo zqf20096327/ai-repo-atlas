@@ -1,6 +1,6 @@
 # LingyiChen-AI/ModelForge
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/LingyiChen-AI/ModelForge) · 个人维护 · 中文 README
+⭐ 22 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/LingyiChen-AI/ModelForge) · 个人维护 · 中文 README
 
 **小团队 NLP 小模型一站式平台：数据·训练·评估·部署·Badcase 闭环**
 

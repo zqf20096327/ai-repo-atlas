@@ -1,6 +1,6 @@
 # tsotchke/eshkol
 
-⭐ 182 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
+⭐ 185 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
 
 **给科学计算与 AI 开发者的原生自动微分 Lisp 语言**
 

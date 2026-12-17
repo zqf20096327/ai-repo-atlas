@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/everything-claude-codex
 
-⭐ 140 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/saksham10arora-dotcom/everything-claude-codex) · 个人维护 · 中文 README
+⭐ 147 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/saksham10arora-dotcom/everything-claude-codex) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
 
 **让 Claude Code 与 Codex 共享记忆与消息的插件套件**
 

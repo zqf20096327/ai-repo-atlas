@@ -1,6 +1,6 @@
 # b-ostrov/PreCog-kv
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/b-ostrov/PreCog-kv) · [官网](https://github.com/b-ostrov/PreCog-kv/blob/main/CHANGELOG.md) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/b-ostrov/PreCog-kv) · [官网](https://github.com/b-ostrov/PreCog-kv/blob/main/CHANGELOG.md) · 个人维护
 
 **给小型 sender 模型注入 KV-cache 引导大模型行为与预填充**
 

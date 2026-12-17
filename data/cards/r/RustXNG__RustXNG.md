@@ -1,6 +1,6 @@
 # RustXNG/RustXNG
 
-⭐ 999 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/RustXNG/RustXNG) · 个人维护
+⭐ 1,011 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/RustXNG/RustXNG) · 个人维护
 
 **自托管元搜索引擎：为 AI agent 提供检索与页面抓取**
 

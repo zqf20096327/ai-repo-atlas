@@ -1,6 +1,6 @@
 # yurijmikhalevich/rclip
 
-⭐ 1,089 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
+⭐ 1,091 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
 
 **终端本地离线图片搜索：自然语言或示例图检索文件夹**
 

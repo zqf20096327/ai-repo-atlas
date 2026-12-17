@@ -1,6 +1,6 @@
 # tomerjann/llm-field-notes
 
-⭐ 48 · HTML · 推送 2026-05-23 · [GitHub](https://github.com/tomerjann/llm-field-notes) · [官网](https://tomerjann.github.io/llm-field-notes/) · 个人维护
+⭐ 47 · HTML · 推送 2026-05-23 · [GitHub](https://github.com/tomerjann/llm-field-notes) · [官网](https://tomerjann.github.io/llm-field-notes/) · 个人维护
 
 **面向工程视角的 LLM 术语解释笔记（30+ 词条，8 类）**
 

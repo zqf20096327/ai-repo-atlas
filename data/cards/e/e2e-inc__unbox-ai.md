@@ -1,6 +1,6 @@
 # e2e-inc/unbox-ai
 
-⭐ 56 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/e2e-inc/unbox-ai) · [官网](https://tester.army) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/e2e-inc/unbox-ai) · [官网](https://tester.army) · 组织维护
 
 **AI agent 追踪可视化工具：token、延迟与成本浏览器化呈现**
 

@@ -1,10 +1,10 @@
 # comet-ml/opik
 
-⭐ 23,639 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护 · 中文 README
+⭐ 23,653 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护 · 中文 README
 
-**为 LLM 应用与 Agent 团队提供追踪、评测与生产监控的开源平台**
+**给 LLM 应用与 AI Agent 团队的开源可观测与评测平台**
 
-由 Comet 开发的开源 LLM 可观测性与评测平台，覆盖从开发期第一条 trace 到生产监控的生命周期：LLM 调用与多步 Agent 的追踪树、数据集与实验管理、LLM-as-a-judge 指标（幻觉检测、审核、RAG 评估）、提示词与 Agent 优化 SDK、在线评估规则仪表盘及 PyTest CI/CD 集成。Apache-2.0 许可，平台后端与 Web 应用可完整自托管，也可使用 Comet 云服务；宣称设计规模为每日 4000 万条以上 trace。
+由 Comet 开发的开源 LLM 可观测性与评测平台，覆盖开发到生产的完整生命周期：提供 LLM 调用与多步 Agent 的深度追踪、基于数据集/实验/LLM-as-a-judge 的评测（幻觉检测、审核、RAG 评估）、提示词管理与 Playground、Agent Optimizer 优化器、Guardrails 以及在线评测规则的生产监控。全平台（含服务端与 Web 应用）按 Apache-2.0 许可发布，可自托管；客户端提供 Python/TypeScript SDK、REST API 与 OpenTelemetry 支持，宣称支持每天 40M+ 追踪规模。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- LLM 调用与多步 Agent 的 trace 树记录，含工具调用与检索步骤
-- 数据集/实验 + LLM-as-a-judge 指标（幻觉检测、Answer Relevance、Context Precision）
-- PyTest 集成实现每次提交时的 LLM 流水线评测
-- Python/TypeScript SDK 与 REST API，任意 OpenTelemetry SDK 语言可发送 trace
+- 全平台 Apache-2.0，服务端与 Web 应用均可自托管，数据不出本地环境
+- 多步 Agent 追踪：LLM 调用、工具执行、检索步骤的完整 trace 树
+- 数据集+实验+LLM-as-a-judge 的评测体系，并可通过 PyTest 集成进 CI/CD
+- 通过 uvx opik mcp configure 将 Claude Code/Cursor 等编码 Agent 接入读取追踪与评分
 
 ## 适用场景
 
-- 在自有基础设施中自托管 LLM 应用的观测与评测平台
-- 为 RAG 系统建立幻觉检测与回答相关性评估
-- 在 CI/CD 流水线中对 LLM 流水线做回归测试
-- 对生产环境的 trace 量、token 用量与反馈分数做持续监控
+- 追踪与调试多步 Agent 和 RAG 管线的 LLM 调用链
+- 用数据集与 LLM-as-a-judge 指标自动化评估 LLM 应用
+- 在生产环境监控追踪量、token 用量与在线评测规则
+- 在自有基础设施中自托管 LLM 可观测平台以控制数据边界
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+`LLM 可观测性` `模型评测` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10:  Opik is the open-source LLM observability and evaluation platform for AI agent tracing, LLM evaluation, prompt man
-> L33: - **AI Agent Tracing & Observability**: Deep tracing of LLM calls, conversation logging, and agent activity, with f
+> L31: Opik covers the full LLM application lifecycle, from the first trace in development to production monitoring, for t
 > L59: **Who it's for:** ML engineers building LLM-powered agents, AI teams moving from prototype to production, and engin
 
 ## 星数曲线
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `1af909d3efda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `54b478f72c71` · [字段定义](../../DATASET.md)*

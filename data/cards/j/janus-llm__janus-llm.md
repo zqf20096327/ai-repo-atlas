@@ -1,6 +1,6 @@
 # janus-llm/janus-llm
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/janus-llm/janus-llm) · [官网](https://janus-llm.github.io/janus-llm/) · 组织维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/janus-llm/janus-llm) · [官网](https://janus-llm.github.io/janus-llm/) · 组织维护
 
 **用 LLM 辅助遗留 IT 系统现代化的代码翻译与分析工具**
 

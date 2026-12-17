@@ -1,6 +1,6 @@
 # SylphAI-Inc/adal-cli
 
-⭐ 112 · HTML · 推送 2026-11-17 · [GitHub](https://github.com/SylphAI-Inc/adal-cli) · [官网](https://docs.sylph.ai/) · 组织维护
+⭐ 112 · HTML · 推送 2026-11-17 · [GitHub](https://github.com/SylphAI-Inc/adal-cli) · [官网](https://adalagent.ai/docs) · 组织维护
 
 **终端里的视频 AI agent CLI：生成宣传片、产品演示与 UGC 广告**
 

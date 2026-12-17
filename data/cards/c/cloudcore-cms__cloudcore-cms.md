@@ -1,6 +1,6 @@
 # cloudcore-cms/cloudcore-cms
 
-⭐ 13 · TypeScript · MIT · 推送 2026-05-17 · [GitHub](https://github.com/cloudcore-cms/cloudcore-cms) · [官网](https://cloudcore-cms.github.io/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cloudcore-cms/cloudcore-cms) · [官网](https://cloudcore-cms.github.io/) · 个人维护
 
 **给开发者的 Cloudflare Workers 无头 CMS**
 

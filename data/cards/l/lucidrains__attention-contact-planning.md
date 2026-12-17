@@ -1,6 +1,6 @@
 # lucidrains/attention-contact-planning
 
-⭐ 25 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/lucidrains/attention-contact-planning) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucidrains/attention-contact-planning) · 个人维护
 
 **ETH 论文的注意力接触规划 PyTorch 实现，wip**
 

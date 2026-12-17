@@ -1,6 +1,6 @@
 # AgenticsWorld/VideoAgents
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AgenticsWorld/VideoAgents) · [官网](https://videoagents.cc) · 组织维护 · 中文 README
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/AgenticsWorld/VideoAgents) · [官网](https://videoagents.cc) · 组织维护 · 中文 README
 
 **多智能体 AI 制片工作室：把小说/剧本改编为分集视频**
 

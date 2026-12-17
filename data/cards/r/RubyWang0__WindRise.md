@@ -1,6 +1,6 @@
 # RubyWang0/WindRise
 
-⭐ 95 · TypeScript · 推送 2026-07-31 · [GitHub](https://github.com/RubyWang0/WindRise) · 组织维护 · 中文 README
+⭐ 94 · TypeScript · 推送 2026-07-31 · [GitHub](https://github.com/RubyWang0/WindRise) · 组织维护 · 中文 README
 
 **自托管的 AI 智能体运行系统框架，支持沙箱文件操作**
 

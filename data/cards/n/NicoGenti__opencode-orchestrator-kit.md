@@ -1,6 +1,6 @@
 # NicoGenti/opencode-orchestrator-kit
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/NicoGenti/opencode-orchestrator-kit) · [官网](https://nicogenti.github.io/opencode-orchestrator-kit/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NicoGenti/opencode-orchestrator-kit) · [官网](https://nicogenti.github.io/opencode-orchestrator-kit/) · 个人维护
 
 **给 OpenCode CLI 用户的多智能体编排插件：按成本路由任务并保存计划**
 

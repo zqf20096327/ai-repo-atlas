@@ -1,6 +1,6 @@
 # chenjinxian1/Lecta
 
-⭐ 6 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/chenjinxian1/Lecta) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chenjinxian1/Lecta) · 个人维护 · 中文 README
 
 **面向英语学习学生的课件精读工具：AI 笔记+查词+间隔复习**
 

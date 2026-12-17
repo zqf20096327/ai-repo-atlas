@@ -1,6 +1,6 @@
 # flipped-aurora/gin-vue-admin
 
-⭐ 25,182 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/flipped-aurora/gin-vue-admin) · [官网](http://demo.gin-vue-admin.com/) · 组织维护 · 中文 README
+⭐ 25,189 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/flipped-aurora/gin-vue-admin) · [官网](http://demo.gin-vue-admin.com/) · 组织维护 · 中文 README
 
 **带 AI 辅助的 Vue+Gin 前后端分离基础开发平台**
 

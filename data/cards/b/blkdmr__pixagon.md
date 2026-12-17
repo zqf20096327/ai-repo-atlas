@@ -1,6 +1,6 @@
 # blkdmr/pixagon
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/blkdmr/pixagon) · [官网](https://blkdmr.github.io/pixagon/) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/blkdmr/pixagon) · [官网](https://blkdmr.github.io/pixagon/) · 个人维护
 
 **Aseprite 像素画 AI 助手：本地或云端生成、编辑、补绘 sprite**
 

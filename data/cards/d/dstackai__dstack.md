@@ -1,6 +1,6 @@
 # dstackai/dstack
 
-⭐ 2,343 · Python · MPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
+⭐ 2,345 · Python · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
 
 **为 AI 团队统一编排 GPU 云、K8s 与本地集群算力**
 

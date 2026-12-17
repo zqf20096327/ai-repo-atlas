@@ -1,6 +1,6 @@
 # AngusKit/AngusAI
 
-⭐ 91 · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/AngusKit/AngusAI) · [官网](https://www.anguskit.com/en/products/ai) · 组织维护 · 中文 README
+⭐ 88 · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/AngusKit/AngusAI) · [官网](https://www.anguskit.com/en/products/ai) · 组织维护 · 中文 README
 
 **企业级 AI Agent 开发平台：可视化构建、验证并发布**
 

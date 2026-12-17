@@ -1,6 +1,6 @@
 # JabRef/jabref
 
-⭐ 4,968 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JabRef/jabref) · [官网](https://www.jabref.org) · 组织维护
+⭐ 4,973 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JabRef/jabref) · [官网](https://www.jabref.org) · 组织维护
 
 **跨平台开源文献引用与 BibTeX 参考文献管理桌面应用**
 

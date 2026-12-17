@@ -1,6 +1,6 @@
 # seacen/meetcap
 
-⭐ 285 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/seacen/meetcap) · [官网](https://meetcap.seacen.dev) · 个人维护 · 中文 README
+⭐ 286 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/seacen/meetcap) · [官网](https://meetcap.seacen.dev) · 个人维护 · 中文 README
 
 **本地实时转录会议、生成纪元并支持 AI agent 驱动的会议助手**
 

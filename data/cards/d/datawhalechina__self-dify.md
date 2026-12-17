@@ -1,6 +1,6 @@
 # datawhalechina/self-dify
 
-⭐ 647 · CC-BY-SA-4.0 · 推送 2025-12-21 · [GitHub](https://github.com/datawhalechina/self-dify) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于 Dify 的大模型应用开发中文教程（11 个实战项目）**
 
@@ -11,7 +11,7 @@ Datawhale 社区出品的《Dify 应用开发指南》教程仓库：从 Docker 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

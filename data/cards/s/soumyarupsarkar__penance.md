@@ -1,6 +1,6 @@
 # soumyarupsarkar/penance
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/soumyarupsarkar/penance) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/soumyarupsarkar/penance) · 个人维护
 
 **修复消融模型提示注入脆弱性的 LoRA 后训练工具**
 

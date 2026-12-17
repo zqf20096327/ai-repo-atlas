@@ -1,6 +1,6 @@
 # instadeepai/nucleotide-transformer
 
-⭐ 950 · Jupyter Notebook · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/instadeepai/nucleotide-transformer) · 组织维护
+⭐ 950 · Jupyter Notebook · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/instadeepai/nucleotide-transformer) · 组织维护
 
 **面向基因组学研究者的 DNA/转录组基础模型集合与推理代码**
 

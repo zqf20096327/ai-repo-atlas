@@ -1,6 +1,6 @@
 # Liu-Bot24/liusheng-subtitles
 
-⭐ 65 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Liu-Bot24/liusheng-subtitles) · [官网](https://blog.liu-qi.cn/tools) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Liu-Bot24/liusheng-subtitles) · [官网](https://blog.liu-qi.cn/tools) · 个人维护 · 中文 README
 
 **为网页流媒体视频生成并翻译字幕的 Chrome 扩展**
 

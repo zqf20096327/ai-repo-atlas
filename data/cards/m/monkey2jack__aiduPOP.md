@@ -1,6 +1,6 @@
 # monkey2jack/aiduPOP
 
-⭐ 17 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/monkey2jack/aiduPOP) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/monkey2jack/aiduPOP) · 个人维护 · 中文 README
 
 **Hermes Agent 的飞书流式卡片插件，实时渲染 AI 回答与思考**
 

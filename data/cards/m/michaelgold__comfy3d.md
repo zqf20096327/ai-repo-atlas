@@ -1,6 +1,6 @@
 # michaelgold/comfy3d
 
-⭐ 72 · Python · 推送 2026-11-08 · [GitHub](https://github.com/michaelgold/comfy3d) · 个人维护
+⭐ 73 · Python · 推送 2026-11-08 · [GitHub](https://github.com/michaelgold/comfy3d) · 个人维护
 
 **面向 ComfyUI 3D 工作流的 GPU 加速 Docker 容器环境**
 

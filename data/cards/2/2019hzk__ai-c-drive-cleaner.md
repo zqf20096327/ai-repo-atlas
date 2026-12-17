@@ -1,6 +1,6 @@
 # 2019hzk/ai-c-drive-cleaner
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/2019hzk/ai-c-drive-cleaner) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/2019hzk/ai-c-drive-cleaner) · 个人维护 · 中文 README
 
 **Windows C 盘清理与无损搬家工具，AI 仅辅助决策**
 

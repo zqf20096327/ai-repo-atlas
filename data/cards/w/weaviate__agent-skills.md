@@ -1,6 +1,6 @@
 # weaviate/agent-skills
 
-⭐ 107 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/weaviate/agent-skills) · 组织维护
+⭐ 107 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/weaviate/agent-skills) · 组织维护
 
 **给 Weaviate 开发者的 Agent 技能集，让 AI 助手准确操作 Weaviate**
 

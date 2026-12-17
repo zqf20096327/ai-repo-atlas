@@ -1,6 +1,6 @@
 # kairosagents-ai/obliviate
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kairosagents-ai/obliviate) · 组织维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kairosagents-ai/obliviate) · 组织维护
 
 **本地医疗记录文件夹去标识工具，跨文件一致替换 PHI/PII**
 

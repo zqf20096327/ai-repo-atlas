@@ -1,6 +1,6 @@
 # BerriAI/liteLLM-proxy
 
-⭐ 291 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/liteLLM-proxy) · 组织维护
+⭐ 290 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/liteLLM-proxy) · 组织维护
 
 **统一代理服务：用 OpenAI 格式调用 50+ 个 LLM 模型接口**
 

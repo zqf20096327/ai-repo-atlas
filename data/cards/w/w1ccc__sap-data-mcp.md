@@ -1,6 +1,6 @@
 # w1ccc/sap-data-mcp
 
-⭐ 207 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/w1ccc/sap-data-mcp) · 个人维护 · 中文 README
+⭐ 208 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/w1ccc/sap-data-mcp) · 个人维护 · 中文 README
 
 **让 Claude 等 AI 助手只读查询 SAP S/4HANA 的 MCP 服务**
 

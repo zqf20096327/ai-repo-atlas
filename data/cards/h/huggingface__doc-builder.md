@@ -1,6 +1,6 @@
 # huggingface/doc-builder
 
-⭐ 147 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
+⭐ 147 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
 
 **Hugging Face 文档站构建工具：将 markdown/MDX 构建为文档页面**
 

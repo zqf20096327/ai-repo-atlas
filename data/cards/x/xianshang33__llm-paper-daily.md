@@ -1,6 +1,6 @@
 # xianshang33/llm-paper-daily
 
-⭐ 1,345 · Python · 推送 2026-12-16 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
+⭐ 1,346 · Python · 推送 2026-12-17 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
 
 **面向 LLM 研究者的每日论文更新与分类订阅清单**
 

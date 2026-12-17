@@ -1,6 +1,6 @@
 # Minakanmi-Yuki/grare
 
-⭐ 11 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Minakanmi-Yuki/grare) · [官网](https://arxiv.org/abs/2608.00946) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Minakanmi-Yuki/grare) · [官网](https://arxiv.org/abs/2608.00946) · 组织维护
 
 **给冻结 6-DoF 抓取检测器的候选抓取做即插即用重排序**
 

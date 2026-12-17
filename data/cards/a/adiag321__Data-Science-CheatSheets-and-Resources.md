@@ -1,6 +1,6 @@
 # adiag321/Data-Science-CheatSheets-and-Resources
 
-⭐ 46 · MIT · 推送 2026-09-15 · [GitHub](https://github.com/adiag321/Data-Science-CheatSheets-and-Resources) · 个人维护
+⭐ 47 · MIT · 推送 2026-09-15 · [GitHub](https://github.com/adiag321/Data-Science-CheatSheets-and-Resources) · 个人维护
 
 **数据科学学习资源清单：SQL/Python/ML/MLOps 等教程与面试资料**
 

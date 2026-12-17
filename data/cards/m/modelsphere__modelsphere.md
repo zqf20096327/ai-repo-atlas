@@ -1,6 +1,6 @@
 # modelsphere/modelsphere
 
-⭐ 654 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
+⭐ 674 · Shell · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
 
 **面向企业的开源 LLM 推理服务基础设施平台**
 

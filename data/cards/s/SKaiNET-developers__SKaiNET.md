@@ -1,6 +1,6 @@
 # SKaiNET-developers/SKaiNET
 
-⭐ 60 · Kotlin · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
+⭐ 60 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
 
 **Kotlin Multiplatform 本地 AI 框架：张量/NN DSL/编译导出**
 

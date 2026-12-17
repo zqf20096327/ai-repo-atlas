@@ -1,6 +1,6 @@
 # kirobani/ai-draw-guess
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kirobani/ai-draw-guess) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kirobani/ai-draw-guess) · 个人维护 · 中文 README
 
 **本地运行的你画我猜游戏：多个大模型角色互画互猜**
 

@@ -1,6 +1,6 @@
 # 520huxiangli/Aharou
 
-⭐ 41 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/520huxiangli/Aharou) · 个人维护 · 中文 README
+⭐ 41 · Kotlin · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/520huxiangli/Aharou) · 个人维护 · 中文 README
 
 **手机上的 AI 助手与 Coding Agent，内置 Linux 环境**
 

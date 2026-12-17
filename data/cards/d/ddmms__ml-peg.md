@@ -1,6 +1,6 @@
 # ddmms/ml-peg
 
-⭐ 74 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ddmms/ml-peg) · [官网](https://ddmms.github.io/ml-peg/) · 组织维护
+⭐ 74 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ddmms/ml-peg) · [官网](https://ddmms.github.io/ml-peg/) · 组织维护
 
 **机器学习原子间势（MLIP）性能与外推能力的基准测试套件**
 

@@ -1,6 +1,6 @@
 # zexadev/lapisnote
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/zexadev/lapisnote) · [官网](https://jdnotes.zexa.cc/) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/zexadev/lapisnote) · [官网](https://jdnotes.zexa.cc/) · 个人维护 · 中文 README
 
 **带 AI 助手与 MCP 集成的本地优先跨端笔记应用**
 

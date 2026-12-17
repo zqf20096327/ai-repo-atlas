@@ -1,6 +1,6 @@
 # thott-bot/wow-forever-ai-mcp
 
-⭐ 4 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/thott-bot/wow-forever-ai-mcp) · [官网](https://thott.bot/ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把魔兽世界永恒版游戏数据接入 AI 聊天的远程 MCP 服务器**
 
@@ -11,7 +11,7 @@ thott.bot 提供一个远程 MCP 服务器（https://mcp.thott.bot/mcp），向�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

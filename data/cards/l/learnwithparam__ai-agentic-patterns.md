@@ -1,6 +1,6 @@
 # learnwithparam/ai-agentic-patterns
 
-⭐ 37 · Python · 推送 2026-12-10 · [GitHub](https://github.com/learnwithparam/ai-agentic-patterns) · [官网](https://www.learnwithparam.com/ai-bootcamp) · 个人维护
+⭐ 37 · Python · 推送 2026-12-16 · [GitHub](https://github.com/learnwithparam/ai-agentic-patterns) · [官网](https://www.learnwithparam.com/ai-bootcamp) · 个人维护
 
 **面向开发者的 AI 智能体模式动手实验教程集**
 

@@ -1,6 +1,6 @@
 # ollama/ollama-vscode
 
-⭐ 87 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ollama/ollama-vscode) · 组织维护
+⭐ 88 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ollama/ollama-vscode) · 组织维护
 
 **把运行中的 Ollama 模型接入 VS Code Chat 的官方扩展**
 

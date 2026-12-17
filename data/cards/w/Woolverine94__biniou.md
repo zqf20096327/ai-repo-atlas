@@ -1,6 +1,6 @@
 # Woolverine94/biniou
 
-⭐ 1,155 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
+⭐ 1,155 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
 
 **自托管的 30+ 种生成式 AI 多模态 WebUI**
 

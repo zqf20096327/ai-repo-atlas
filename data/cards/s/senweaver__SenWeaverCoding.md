@@ -1,6 +1,6 @@
 # senweaver/SenWeaverCoding
 
-⭐ 20 · Rust · MIT · 推送 2026-09-02 · [GitHub](https://github.com/senweaver/SenWeaverCoding) · 个人维护 · 中文 README
+⭐ 19 · Rust · MIT · 推送 2026-09-02 · [GitHub](https://github.com/senweaver/SenWeaverCoding) · 个人维护 · 中文 README
 
 **桌面 AI 代码编辑器与自主编码 agent 运行时（Rust+Tauri）**
 

@@ -1,6 +1,6 @@
 # dagoSte/squadra
 
-⭐ 1,052 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/dagoSte/squadra) · 个人维护
+⭐ 1,053 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dagoSte/squadra) · 个人维护
 
 **多窗口编码 Agent 的团队协调层：共享任务、复核与本地面板**
 

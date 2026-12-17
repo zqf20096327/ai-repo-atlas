@@ -1,6 +1,6 @@
 # krishnashakula/toollens
 
-⭐ 14 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/krishnashakula/toollens) · [官网](https://github.com/krishnashakula/toollens/blob/main/bench/real/tool-tax.md) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/krishnashakula/toollens) · [官网](https://github.com/krishnashakula/toollens/blob/main/bench/real/tool-tax.md) · 个人维护
 
 **Rust 编写的 MCP 工具网关：海量工具按需发现与策略化执行**
 

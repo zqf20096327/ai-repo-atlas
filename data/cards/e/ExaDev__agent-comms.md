@@ -1,6 +1,6 @@
 # ExaDev/agent-comms
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
 
 **为 LLM agent 提供跨 harness 的 TCP 通信网格：房间、私信、在线状态**
 

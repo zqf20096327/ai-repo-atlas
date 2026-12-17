@@ -1,6 +1,6 @@
 # miantiao-me/aigc-weekly
 
-⭐ 567 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/miantiao-me/aigc-weekly) · [官网](https://aigc-weekly.agi.li) · 个人维护 · 中文 README
+⭐ 568 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/miantiao-me/aigc-weekly) · [官网](https://aigc-weekly.agi.li) · 个人维护 · 中文 README
 
 **由 AI Agent 自动策展的 AIGC 周刊网站**
 

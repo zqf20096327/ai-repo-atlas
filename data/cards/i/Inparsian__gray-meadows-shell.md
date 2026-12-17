@@ -1,6 +1,6 @@
 # Inparsian/gray-meadows-shell
 
-⭐ 21 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Inparsian/gray-meadows-shell) · [官网](https://gray-meadows.inpr.sn) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Inparsian/gray-meadows-shell) · [官网](https://gray-meadows.inpr.sn) · 个人维护
 
 **Hyprland 桌面 shell：含 AI 助手的 gtk4 栏/侧栏/启动器**
 

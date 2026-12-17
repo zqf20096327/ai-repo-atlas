@@ -1,6 +1,6 @@
 # theaisocietyasu/sparky
 
-⭐ 11 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/theaisocietyasu/sparky) · [官网](https://sparky.ais-asu.com) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/theaisocietyasu/sparky) · [官网](https://sparky.ais-asu.com) · 组织维护
 
 **面向 ASU 学生的 Discord/Web 校园问答助手**
 

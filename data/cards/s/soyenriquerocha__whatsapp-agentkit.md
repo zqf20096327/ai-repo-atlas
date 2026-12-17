@@ -1,6 +1,6 @@
 # soyenriquerocha/whatsapp-agentkit
 
-⭐ 593 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/whatsapp-agentkit) · [官网](https://soyenriquerocha.github.io/whatsapp-agentkit/) · 个人维护
+⭐ 594 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/whatsapp-agentkit) · [官网](https://soyenriquerocha.github.io/whatsapp-agentkit/) · 个人维护
 
 **用 Claude Code 30 分钟内为中小企业生成 WhatsApp 客服 agent**
 

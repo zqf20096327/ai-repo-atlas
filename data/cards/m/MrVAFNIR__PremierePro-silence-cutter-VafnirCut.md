@@ -1,6 +1,6 @@
 # MrVAFNIR/PremierePro-silence-cutter-VafnirCut
 
-⭐ 10 · JavaScript · 推送 2026-09-17 · [GitHub](https://github.com/MrVAFNIR/PremierePro-silence-cutter-VafnirCut) · 个人维护
+⭐ 11 · JavaScript · 推送 2026-09-17 · [GitHub](https://github.com/MrVAFNIR/PremierePro-silence-cutter-VafnirCut) · 个人维护
 
 **Premiere Pro 静音自动剪除插件，一键在时间线上删除静音**
 

@@ -1,6 +1,6 @@
 # radareorg/r2ai
 
-⭐ 554 · C · MIT · 推送 2026-12-15 · [GitHub](https://github.com/radareorg/r2ai) · [官网](https://www.radare.org) · 组织维护
+⭐ 555 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/radareorg/r2ai) · [官网](https://www.radare.org) · 组织维护
 
 **radare2 逆向工程工具的 LLM 插件，辅助反编译与分析**
 

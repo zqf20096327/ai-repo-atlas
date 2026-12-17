@@ -1,6 +1,6 @@
 # squarewulf/ComfyUI-ModelFrisk
 
-⭐ 10 · JavaScript · 推送 2025-12-21 · [GitHub](https://github.com/squarewulf/ComfyUI-ModelFrisk) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 插件：自动检测并修复工作流缺失的模型路径**
 

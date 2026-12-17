@@ -1,6 +1,6 @@
 # daoif/tokless
 
-⭐ 103 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
+⭐ 104 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
 **为 AI 编程 Agent 提供代码骨架提取与 Token 账单审计的 CLI 套件**
 

@@ -1,6 +1,6 @@
 # openai/PrimeGaps186
 
-⭐ 173 · Lean · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/openai/PrimeGaps186) · 组织维护
+⭐ 174 · Lean · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/openai/PrimeGaps186) · 组织维护
 
 **Lean 4 形式化素数间隙 ≤186 的条件性证明及数值证书**
 

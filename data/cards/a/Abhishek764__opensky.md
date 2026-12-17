@@ -1,6 +1,6 @@
 # Abhishek764/opensky
 
-⭐ 24 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Abhishek764/opensky) · [官网](https://abhishek764.github.io/opensky/) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Abhishek764/opensky) · [官网](https://abhishek764.github.io/opensky/) · 个人维护
 
 **开源桌面 AI 代理：用文字或语音指挥电脑完成屏幕操作**
 

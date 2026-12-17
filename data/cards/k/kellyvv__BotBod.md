@@ -1,6 +1,6 @@
 # kellyvv/BotBod
 
-⭐ 12 · C · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kellyvv/BotBod) · [官网](https://kellyvv.github.io/BotBod/) · 个人维护 · 中文 README
+⭐ 12 · C · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kellyvv/BotBod) · [官网](https://kellyvv.github.io/BotBod/) · 个人维护 · 中文 README
 
 **开源个人 AI 硬件身体：一块开放外壳，接入任意 AI agent**
 

@@ -1,6 +1,6 @@
 # JackLuciano/cairn
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/JackLuciano/cairn) · 个人维护
+⭐ 6 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/JackLuciano/cairn) · 个人维护
 
 **面向进阶开发者的 Windows 原生 git 图形客户端**
 

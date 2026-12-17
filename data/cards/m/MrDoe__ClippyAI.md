@@ -1,6 +1,6 @@
 # MrDoe/ClippyAI
 
-⭐ 11 · C# · MIT · 推送 2026-11-09 · [GitHub](https://github.com/MrDoe/ClippyAI) · [官网](https://github.com/MrDoe/ClippyAI) · 个人维护
+⭐ 10 · C# · MIT · 推送 2026-11-09 · [GitHub](https://github.com/MrDoe/ClippyAI) · [官网](https://github.com/MrDoe/ClippyAI) · 个人维护
 
 **调用本地 Ollama 处理剪贴板内容的桌面 AI 助手**
 

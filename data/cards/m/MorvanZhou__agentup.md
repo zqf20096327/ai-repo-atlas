@@ -1,6 +1,6 @@
 # MorvanZhou/agentup
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MorvanZhou/agentup) · [官网](https://agentup.me) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MorvanZhou/agentup) · [官网](https://agentup.me) · 个人维护 · 中文 README
 
 **本地优先的桌面 IM：像加好友一样添加并协作使用 AI 助手**
 

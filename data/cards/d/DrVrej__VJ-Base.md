@@ -1,6 +1,6 @@
 # DrVrej/VJ-Base
 
-⭐ 127 · Lua · 推送 2026-12-13 · [GitHub](https://github.com/DrVrej/VJ-Base) · [官网](http://steamcommunity.com/sharedfiles/filedetails/?id=131759821) · 个人维护
+⭐ 127 · Lua · 推送 2026-12-16 · [GitHub](https://github.com/DrVrej/VJ-Base) · [官网](http://steamcommunity.com/sharedfiles/filedetails/?id=131759821) · 个人维护
 
 **Garry's Mod 插件基础框架，用于开发 NPC、武器与实体插件**
 

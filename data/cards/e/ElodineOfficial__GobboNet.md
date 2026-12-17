@@ -1,6 +1,6 @@
 # ElodineOfficial/GobboNet
 
-⭐ 194 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ElodineOfficial/GobboNet) · [官网](https://goblincorps.com/gobbonet) · 个人维护
+⭐ 196 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ElodineOfficial/GobboNet) · [官网](https://goblincorps.com/gobbonet) · 个人维护
 
 **给非技术用户的一键本地私有 AI 聊天前端**
 

@@ -1,6 +1,6 @@
 # jakobneri/Blossom
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/jakobneri/Blossom) · 个人维护
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/jakobneri/Blossom) · 个人维护
 
 **自托管 AI 记忆库：笔记与智能体知识统一存入 3D 知识图谱**
 

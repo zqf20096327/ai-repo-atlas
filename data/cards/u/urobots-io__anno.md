@@ -1,6 +1,6 @@
 # urobots-io/anno
 
-⭐ 14 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/urobots-io/anno) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/urobots-io/anno) · 个人维护
 
 **面向 AI 数据准备的跨平台图像标注工具**
 

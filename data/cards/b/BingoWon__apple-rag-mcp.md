@@ -1,6 +1,6 @@
 # BingoWon/apple-rag-mcp
 
-⭐ 117 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BingoWon/apple-rag-mcp) · [官网](https://apple-rag.com) · 组织维护 · 中文 README
+⭐ 117 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/BingoWon/apple-rag-mcp) · [官网](https://apple-rag.com) · 组织维护 · 中文 README
 
 **给 AI agent 提供 Apple 开发者文档检索的 MCP/CLI 服务**
 

@@ -1,6 +1,6 @@
 # polyglav/polyglav
 
-⭐ 25 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/polyglav/polyglav) · [官网](https://polyglav.com/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/polyglav/polyglav) · [官网](https://polyglav.com/) · 个人维护
 
 **终端里的多智能体任务编排 AI 助手**
 

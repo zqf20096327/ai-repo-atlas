@@ -1,6 +1,6 @@
 # guwidoe/pi-prompt-suggester
 
-⭐ 54 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/guwidoe/pi-prompt-suggester) · [官网](https://www.npmjs.com/package/@guwidoe/pi-prompt-suggester) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/guwidoe/pi-prompt-suggester) · [官网](https://www.npmjs.com/package/@guwidoe/pi-prompt-suggester) · 个人维护
 
 **pi 编码助手的扩展：在每次回答后建议下一条提示词**
 

@@ -1,6 +1,6 @@
 # mertkayacs/jevalt
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mertkayacs/jevalt) · [官网](https://jevalt.mertkayacs.com) · 个人维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mertkayacs/jevalt) · [官网](https://jevalt.mertkayacs.com) · 个人维护
 
 **英土德三语 4B 决策模型：输入选项返回概率**
 

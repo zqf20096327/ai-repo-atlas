@@ -1,6 +1,6 @@
 # nerviz-ai/nerviz
 
-⭐ 12 · Java · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/nerviz-ai/nerviz) · 组织维护
+⭐ 13 · Java · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/nerviz-ai/nerviz) · 组织维护
 
 **面向 Spring Boot 的 Claude Code agent 治理套件：规范驱动生成并约束 AI 代码**
 

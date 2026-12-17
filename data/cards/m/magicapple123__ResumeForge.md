@@ -1,6 +1,6 @@
 # magicapple123/ResumeForge
 
-⭐ 475 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/magicapple123/ResumeForge) · [官网](https://magicapple123.github.io/ResumeForge-official/) · 个人维护 · 中文 README
+⭐ 476 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/magicapple123/ResumeForge) · [官网](https://magicapple123.github.io/ResumeForge-official/) · 个人维护 · 中文 README
 
 **求职者用的本地简历工作台：排版可控并阻断简历编造**
 

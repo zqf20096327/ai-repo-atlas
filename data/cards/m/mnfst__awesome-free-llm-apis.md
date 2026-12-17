@@ -1,10 +1,10 @@
 # mnfst/awesome-free-llm-apis
 
-⭐ 15,344 · JavaScript · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
+⭐ 15,404 · JavaScript · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
 
-**为开发者汇总提供永久免费额度的 LLM API 清单**
+**为开发者整理提供永久免费层的 LLM API 清单**
 
-以 Awesome 清单形式收录提供永久免费层级的文本推理 LLM API，按 Provider APIs（模型训练方自营）与 Inference providers（第三方托管平台）两类组织，每个条目给出 API key 申请入口、Base URL，以及模型名、上下文长度、最大输出、模态与速率限制的表格。多数条目标注 OpenAI 兼容端点；部分条目要求绑卡验证、实名认证或声明免费层可能随政策变动终止。清单由 manifest.build 赞助支持维护，面向需要获取免费 API key 的开发者。
+一份 Awesome 风格的清单，收录提供永久免费层文本推理的 LLM API 及其 API Key 获取入口。条目分为模型公司自营 API（Aion Labs、Cohere、Google Gemini、Z AI）与第三方推理托管平台（Groq、OpenRouter、Cloudflare Workers AI 等）两类，每个条目列出 Base URL、可用模型、上下文长度、最大输出、模态与速率限制，并标注是否需要信用卡或实名验证。多数服务提供 OpenAI 兼容端点，清单由赞助商支持维护。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按自营 Provider 与第三方推理平台两类组织条目
-- 每条目含 Base URL、模型上下文/输出长度、模态与速率限制表
-- 标注多数提供方支持 OpenAI 兼容端点
-- 标注各免费层的限制条件（绑卡、实名、非商业用途等）
+- 按 Provider APIs 与 Inference providers 两类组织免费 LLM API
+- 每个条目列出 Base URL、模型上下文/输出长度、模态与速率限制
+- 标注各免费层的获取条件（信用卡验证/实名验证/无需注册）
+- 注明多数服务提供 OpenAI 兼容端点
 
 ## 适用场景
 
-- 找一个有永久免费层级的 LLM API 来接入项目
-- 对比各家免费 API 的速率限制与模型上下文
-- 寻找支持 OpenAI 兼容端点的免费推理服务
+- 给个人项目或原型找一个免费额度的 LLM API
+- 对比各免费层的速率限制与模型上下文长度
+- 查找无需信用卡即可调用的推理服务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9:  LLM APIs with permanent free tiers for text inference.
-> L83: ## Provider APIs
-> L154: Third-party platforms that host open-weight models from various sources.
+> L91: ## Provider APIs
+> L93: APIs run by the companies that train or fine-tune the models themselves.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `039e681f2456` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `fd05be94d212` · [字段定义](../../DATASET.md)*

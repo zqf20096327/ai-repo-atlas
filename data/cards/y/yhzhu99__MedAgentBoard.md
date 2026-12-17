@@ -1,6 +1,6 @@
 # yhzhu99/MedAgentBoard
 
-⭐ 66 · Python · 推送 2026-09-04 · [GitHub](https://github.com/yhzhu99/MedAgentBoard) · [官网](https://medagentboard.netlify.app/) · 组织维护
+⭐ 67 · Python · 推送 2026-09-04 · [GitHub](https://github.com/yhzhu99/MedAgentBoard) · [官网](https://medagentboard.netlify.app/) · 组织维护
 
 **医疗任务多智能体/单LLM/传统方法的评测基准**
 

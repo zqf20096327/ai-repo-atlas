@@ -1,6 +1,6 @@
 # pagraf/Seabed-Net
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/pagraf/Seabed-Net) · [官网](https://www.magicbathy.eu) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/pagraf/Seabed-Net) · [官网](https://www.magicbathy.eu) · 组织维护
 
 **多任务网络：从浅水遥感影像同时估计水深与海底分类**
 

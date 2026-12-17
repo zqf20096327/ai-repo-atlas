@@ -1,6 +1,6 @@
 # NingXingag/AI-Cost-Assistant-Pro
 
-⭐ 6 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NingXingag/AI-Cost-Assistant-Pro) · 个人维护 · 中文 README
+⭐ 7 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NingXingag/AI-Cost-Assistant-Pro) · 个人维护 · 中文 README
 
 **面向建筑工程造价的单文件网页工具：CAD 识图算量与 AI 辅助审查**
 

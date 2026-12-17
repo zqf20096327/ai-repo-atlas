@@ -1,6 +1,6 @@
 # xm2284/FinalExamHelper
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/FinalExamHelper) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/FinalExamHelper) · 个人维护 · 中文 README
 
 **给大学生用 AI 从课程资料生成题库并刷题复盘**
 

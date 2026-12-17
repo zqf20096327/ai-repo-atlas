@@ -1,6 +1,6 @@
 # DeltaRAG-Studio/DeltaRAG
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/DeltaRAG-Studio/DeltaRAG) · [官网](https://app.deltarag.org) · 组织维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/DeltaRAG-Studio/DeltaRAG) · [官网](https://app.deltarag.org) · 组织维护 · 中文 README
 
 **面向频繁修订文档的确定性增量检索知识引擎**
 

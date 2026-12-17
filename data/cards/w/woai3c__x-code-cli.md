@@ -1,6 +1,6 @@
 # woai3c/x-code-cli
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/woai3c/x-code-cli) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woai3c/x-code-cli) · 个人维护 · 中文 README
 
 **模型无关的编码 agent 命令行工具，供开发者接入多种 LLM**
 

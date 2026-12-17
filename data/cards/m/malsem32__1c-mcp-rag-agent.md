@@ -1,6 +1,6 @@
 # malsem32/1c-mcp-rag-agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/malsem32/1c-mcp-rag-agent) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/malsem32/1c-mcp-rag-agent) · 个人维护 · 中文 README
 
 **让 AI 客户端检索和解释你的 1C:Enterprise 配置的 MCP 服务器**
 

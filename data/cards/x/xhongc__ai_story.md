@@ -1,6 +1,6 @@
 # xhongc/ai_story
 
-⭐ 2,218 · Python · 推送 2026-12-14 · [GitHub](https://github.com/xhongc/ai_story) · 个人维护 · 中文 README
+⭐ 2,223 · Python · 推送 2026-12-16 · [GitHub](https://github.com/xhongc/ai_story) · 个人维护 · 中文 README
 
 **面向视频创作者的文案到视频全流程自动化生成平台**
 

@@ -1,6 +1,6 @@
 # SystemSculpt/obsidian-systemsculpt-ai
 
-⭐ 197 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SystemSculpt/obsidian-systemsculpt-ai) · [官网](https://systemsculpt.com/?utm_source=github&utm_medium=repo&utm_campaign=evergreen&utm_content=obsidian-plugin) · 组织维护
+⭐ 197 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SystemSculpt/obsidian-systemsculpt-ai) · [官网](https://systemsculpt.com/?utm_source=github&utm_medium=repo&utm_campaign=evergreen&utm_content=obsidian-plugin) · 组织维护
 
 **Obsidian 插件：用 Claude Code/Codex 或托管 AI 与笔记库对话、编辑、转录**
 

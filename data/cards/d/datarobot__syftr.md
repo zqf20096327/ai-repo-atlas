@@ -1,6 +1,6 @@
 # datarobot/syftr
 
-⭐ 348 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/datarobot/syftr) · 组织维护
+⭐ 349 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/datarobot/syftr) · 组织维护
 
 **agent 工作流优化器：按预算搜索 Pareto 最优流程**
 

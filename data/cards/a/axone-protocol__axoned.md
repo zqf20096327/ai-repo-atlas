@@ -1,6 +1,6 @@
 # axone-protocol/axoned
 
-⭐ 176 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/axone-protocol/axoned) · [官网](https://axone.xyz) · 组织维护
+⭐ 176 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/axone-protocol/axoned) · [官网](https://axone.xyz) · 组织维护
 
 **面向 AI 资源共享与编排的 Cosmos SDK 公链节点实现**
 

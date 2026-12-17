@@ -1,10 +1,10 @@
 # rohitg00/agentmemory
 
-⭐ 30,952 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
+⭐ 30,974 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
 
-**为 AI 编码 agent 提供跨工具本地持久化记忆的 MCP 服务器**
+**给 AI 编码 agent 提供跨工具持久化本地记忆的服务**
 
-AgentMemory 在本地运行一个记忆服务器，通过 54 个 MCP 工具、12 个自动 hooks 和 REST API 捕获编码会话事件，将决策与修复存为可检索记忆，供不同 agent（如 Claude Code 存、Codex 取）共享同一份项目历史。默认无外部数据库，数据存于用户目录；无 embedding provider 时用 BM25 关键词检索，可配置本地模型（首次下载 Xenova/all-MiniLM-L6-v2）实现本地语义检索。通过 npx 交互式设置脚本安装，支持 workspace 凭据与多实例。
+AgentMemory 是一个本地优先的 agent 记忆服务：通过 hooks、MCP 与 REST 捕获编码会话，把决策与修复记录存入本地存储，并支持跨工具召回（如在 Claude Code 保存、在 Codex 检索）。核心机制包括 54 个 MCP 工具、12 个自动 hooks、四级记忆层与混合检索；无 embedding provider 时退化为 BM25 关键词搜索，可选本地模型实现设备端语义召回。默认数据留在机器本地，API 与 viewer 仅绑定 loopback。以 npm 包分发，需 Node.js 20+。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ AgentMemory 在本地运行一个记忆服务器，通过 54 个 MCP 工具、12
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,16 +27,16 @@ AgentMemory 在本地运行一个记忆服务器，通过 54 个 MCP 工具、12
 
 ## 能力要点
 
-- 54 个 MCP 工具与 12 个自动 hooks，跨 agent 共享一份记忆库
-- 默认 keyless BM25 检索，可选本地 embedding 语义检索
-- 支持 20+ 编码 agent/客户端接入（MCP/REST/hooks）
-- 本地 loopback 运行，API 3111 / viewer 3113，无需外部数据库
+- 54 个 MCP 工具与 12 个自动 hooks，跨 agent 共享单一记忆库
+- 无 API key 的 BM25 关键词搜索；EMBEDDING_PROVIDER=local 启用本地语义召回
+- 支持 20+ 编码客户端接入（Claude Code/Codex/Copilot CLI 等），含 REST API 与实时 viewer
+- 秘密信息擦除、离线重放、文件级工作区与崩溃恢复
 
 ## 适用场景
 
-- 在 Claude Code 保存决策，切换到 Codex 后继续复用项目历史
-- 多个编码客户端连接同一记忆守护进程共享项目上下文
-- 在 token 预算内向 agent 注入精选记忆片段以控制上下文成本
+- 在多个编码 agent 之间共享项目决策与修复历史
+- 本地保存会话记录并按 token 预算检索上下文
+- 通过 viewer 浏览、编辑、导出与删除已存记忆
 
 ## 场景标签
 
@@ -44,9 +44,9 @@ AgentMemory 在本地运行一个记忆服务器，通过 54 个 MCP 工具、12
 
 ## 证据(README 行号)
 
-> L18:  Persistent memory across your agents.
-> L93: AgentMemory captures coding sessions, makes decisions and fixes searchable, and lets your agents recall them later.
-> L168: Browse agent and client setup guides or use the JSON catalog to find the right command and where to run it. The co
+> L18:  AgentMemory gives AI agents persistent, local-first memory.
+> L96: AgentMemory captures coding sessions, makes decisions and fixes searchable, and lets your agents recall them later.
+> L286: The iii engine is written in Rust and routes calls between workers by namespace and function name. AgentMemory shi
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `30e6b20a5f1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b1c622c63f1b` · [字段定义](../../DATASET.md)*

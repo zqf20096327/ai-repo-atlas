@@ -1,6 +1,6 @@
 # linggan121/lingling-desktop-pet
 
-⭐ 96 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/linggan121/lingling-desktop-pet) · 个人维护 · 中文 README
+⭐ 97 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/linggan121/lingling-desktop-pet) · 个人维护 · 中文 README
 
 **Windows 桌宠助理：拖文件即可离线转格式、拆 PDF、提取文字**
 

@@ -1,6 +1,6 @@
 # zeekk0/OpenSakura
 
-⭐ 105 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/zeekk0/OpenSakura) · [官网](https://www.mekahime.com/sakura) · 个人维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/zeekk0/OpenSakura) · [官网](https://www.mekahime.com/sakura) · 个人维护
 
 **面向个人用户的开源 3D 语音 AI 陪伴原型，可本地或云端运行**
 

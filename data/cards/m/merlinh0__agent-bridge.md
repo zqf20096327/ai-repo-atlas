@@ -1,6 +1,6 @@
 # merlinh0/agent-bridge
 
-⭐ 5 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/merlinh0/agent-bridge) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/merlinh0/agent-bridge) · 个人维护
 
 **MCP server：从 Claude 编排并行 AI 编码 agent**
 

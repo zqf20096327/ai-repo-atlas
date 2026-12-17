@@ -1,6 +1,6 @@
 # STMicroelectronics/STM32N6-GettingStarted-ObjectDetection
 
-⭐ 30 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/STM32N6-GettingStarted-ObjectDetection) · 组织维护
+⭐ 31 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/STM32N6-GettingStarted-ObjectDetection) · 组织维护
 
 **STM32N6 微控制器上的实时目标检测示例工程**
 

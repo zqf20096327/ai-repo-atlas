@@ -1,6 +1,6 @@
 # Nemo0000/codex-pet-usage-companion
 
-⭐ 93 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/Nemo0000/codex-pet-usage-companion) · 个人维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/Nemo0000/codex-pet-usage-companion) · 个人维护 · 中文 README
 
 **Windows 托盘工具：切换 Codex 宠物并查看 ChatGPT 用量限额**
 

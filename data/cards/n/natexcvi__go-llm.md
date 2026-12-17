@@ -1,6 +1,6 @@
 # natexcvi/go-llm
 
-⭐ 158 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/natexcvi/go-llm) · 个人维护
+⭐ 159 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/natexcvi/go-llm) · 个人维护
 
 **Go 语言的 LLM agent 构建框架，提供任务编排与可恢复运行**
 

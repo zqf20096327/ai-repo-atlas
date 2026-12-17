@@ -1,6 +1,6 @@
 # MawiraVictor/WIDS-ML-Deauth-Detector
 
-⭐ 5 · Python · 推送 2026-11-01 · [GitHub](https://github.com/MawiraVictor/WIDS-ML-Deauth-Detector) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于随机森林的 Wi-Fi 去认证攻击实时检测与阻断原型**
 

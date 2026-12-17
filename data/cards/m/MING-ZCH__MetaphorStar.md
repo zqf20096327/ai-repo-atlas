@@ -1,6 +1,6 @@
 # MING-ZCH/MetaphorStar
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/MING-ZCH/MetaphorStar) · [官网](https://arxiv.org/abs/2602.10575) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MING-ZCH/MetaphorStar) · [官网](https://metaphorstar.github.io/) · 个人维护
 
 **图像隐喻理解的视觉强化学习框架：数据集、基准与模型**
 

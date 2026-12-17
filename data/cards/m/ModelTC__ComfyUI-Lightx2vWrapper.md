@@ -1,6 +1,6 @@
 # ModelTC/ComfyUI-Lightx2vWrapper
 
-⭐ 95 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ModelTC/ComfyUI-Lightx2vWrapper) · 组织维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ModelTC/ComfyUI-Lightx2vWrapper) · 组织维护 · 中文 README
 
 **在 ComfyUI 中运行 LightX2V 视频/音频生成模型的封装节点**
 

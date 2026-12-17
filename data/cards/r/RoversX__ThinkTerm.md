@@ -1,6 +1,6 @@
 # RoversX/ThinkTerm
 
-⭐ 272 · Rust · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/RoversX/ThinkTerm) · [官网](https://closex.org/thinkterm/) · 个人维护 · 中文 README
+⭐ 275 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/RoversX/ThinkTerm) · [官网](https://closex.org/thinkterm/) · 个人维护 · 中文 README
 
 **基于 WezTerm 的多端终端复用器，可跨设备接管 AI agent 会话**
 

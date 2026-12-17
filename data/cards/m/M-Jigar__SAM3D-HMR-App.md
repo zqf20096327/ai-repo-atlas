@@ -1,6 +1,6 @@
 # M-Jigar/SAM3D-HMR-App
 
-⭐ 3 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/M-Jigar/SAM3D-HMR-App) · 个人维护
+⭐ 7 · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/M-Jigar/SAM3D-HMR-App) · 个人维护
 
 **给 3D 艺术家的 Windows 桌面应用：单图生成绑定姿态人体网格**
 

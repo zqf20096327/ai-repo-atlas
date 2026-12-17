@@ -1,6 +1,6 @@
 # cognesy/instructor-php
 
-⭐ 328 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cognesy/instructor-php) · [官网](https://instructorphp.com) · 组织维护
+⭐ 328 · PHP · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cognesy/instructor-php) · [官网](https://instructorphp.com) · 组织维护
 
 **PHP 的 LLM 结构化输出、统一推理 API 与 Agent SDK 组件库**
 

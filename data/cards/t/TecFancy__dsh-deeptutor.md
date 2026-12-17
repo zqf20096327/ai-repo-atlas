@@ -1,6 +1,6 @@
 # TecFancy/dsh-deeptutor
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/TecFancy/dsh-deeptutor) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/TecFancy/dsh-deeptutor) · 个人维护
 
 **把 DeepTutor 辅导能力接入 agent 的插件：讲解、自测、RAG**
 

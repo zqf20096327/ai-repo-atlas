@@ -1,6 +1,6 @@
 # medhiclb/HelixAI
 
-⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 个人维护 · 中文 README
 
 **本地优先的开源 AI 桌面工作台：聊天、Agent、代码、RAG 与微调**
 

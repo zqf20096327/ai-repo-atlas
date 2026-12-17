@@ -1,6 +1,6 @@
 # adityamwagh/SuperSLAM
 
-⭐ 186 · C++ · LGPL-2.1 · 推送 2026-07-10 · [GitHub](https://github.com/adityamwagh/SuperSLAM) · 个人维护
+⭐ 187 · C++ · LGPL-2.1 · 推送 2026-07-10 · [GitHub](https://github.com/adityamwagh/SuperSLAM) · 个人维护
 
 **基于深度学习特征的实时双目/RGB-D 视觉 SLAM 系统**
 

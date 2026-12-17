@@ -1,6 +1,6 @@
 # finimpulse/mcp-server-typescript
 
-⭐ 11 · TypeScript · ISC · 推送 2026-12-04 · [GitHub](https://github.com/finimpulse/mcp-server-typescript) · [官网](https://developers.finimpulse.com/) · 组织维护
+⭐ 11 · TypeScript · ISC · 推送 2026-12-17 · [GitHub](https://github.com/finimpulse/mcp-server-typescript) · [官网](https://developers.finimpulse.com/) · 组织维护
 
 **给 AI 客户端提供金融数据的 MCP 服务器**
 

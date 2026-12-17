@@ -1,10 +1,10 @@
 # FlorianBruniaux/claude-code-ultimate-guide
 
-⭐ 7,714 · Python · CC-BY-SA-4.0 · 推送 2026-12-13 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
+⭐ 7,728 · Python · CC-BY-SA-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
 
-**面向工程师的 Claude Code 使用与工程实践指南**
+**面向开发者的 Claude Code 工程实践指南与 MCP 查询服务**
 
-以 Claude Code 为主题的大型指南（自称 430K+ 行，版本 3.47.0）：内容覆盖安装与入门、学习路径、Agent 工程与 Harness 设计、上下文与记忆、工作流（TDD、Plan-Driven、Best-of-N 等）、安全加固、可观测性、团队采纳与成本核算。仓库保存 Markdown 源与机器可读索引（navigation.json、llms.txt），网站为主要阅读界面；另提供可通过 npx 安装的 stdio MCP 服务器（17 个工具、7 个资源），支持从 Claude Code、Codex、Cursor 等客户端查询。许可为 CC BY-SA 4.0。
+以网站为主阅读界面、仓库托管 Markdown 源的 Claude Code 指南：覆盖 agent 工作流、hooks、skills、MCP、上下文工程、安全加固、团队治理与成本核算等章节，按 Start/Build/Scale/Resources 组织，并提供学习路径、测验、速查表与可运行示例文件。附带通过 npx 安装的 stdio MCP server（17 个工具、7 个资源），可从 Claude Code、Codex、Cursor 等客户端查询指南内容；导航由 machine-readable/navigation.json 与 llms.txt 等机器可读索引驱动。指南采用 CC BY-SA 4.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从入门到企业级采纳的分层学习路径（按角色推荐路线）
-- 可安装为 stdio MCP 服务器，提供 17 个查询工具与 7 个资源
-- 机器可读索引 navigation.json 与 llms.txt 供 AI 助手检索
-- 含可运行的 agents/skills/hooks/workflows 示例文件
+- 指南内容含 Markdown 源、机器可读索引（navigation.json、llms.txt）
+- 提供 stdio MCP server，17 个工具与 7 个资源，可在多种编码客户端查询
+- 按角色提供多条学习路径（开发者、管理者、安全、非开发者等）
+- 提供 CC BY-SA 4.0 许可与 PDF/EPUB 离线版本
 
 ## 适用场景
 
-- 团队或个人系统学习 Claude Code 的使用与工程实践
-- 按角色（工程师/管理者/安全岗）选择定制学习路线
-- 通过 MCP 服务器在编码客户端中直接查询指南内容
+- 系统学习 Claude Code 的 agent 工作流与 hooks/skills 用法
+- 为团队制定 Claude Code 安全加固与企业治理方案
+- 在编码客户端中通过 MCP server 检索指南章节与示例
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L17: Learn Claude Code, build reliable agents, and scale their use safely. The website is the primary reading and discov
-> L30: |**Resources**|Resource Hub · Downloads · Cheat Sheets · Ebooks · Diagrams · Ecosystem · Compare · Glossary · FAQ ·
+> L240: ## MCP Server: Use the guide from any coding client
 > L242: Install the guide as a stdio MCP server and query it from Claude Code, Codex, Cursor, VS Code, or another MCP clie
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `131dd970574e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f79e188ecce5` · [字段定义](../../DATASET.md)*

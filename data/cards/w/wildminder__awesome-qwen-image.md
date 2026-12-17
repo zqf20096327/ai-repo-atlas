@@ -1,6 +1,6 @@
 # wildminder/awesome-qwen-image
 
-⭐ 184 · 推送 2026-11-13 · [GitHub](https://github.com/wildminder/awesome-qwen-image) · 个人维护 · 中文 README
+⭐ 185 · 推送 2026-11-13 · [GitHub](https://github.com/wildminder/awesome-qwen-image) · 个人维护 · 中文 README
 
 **Qwen-Image 2.1 模型资源清单：权重、量化、LoRA 与工具索引**
 

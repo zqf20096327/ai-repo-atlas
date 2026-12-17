@@ -1,6 +1,6 @@
 # dukesun99/Corpus2Skill
 
-⭐ 96 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/dukesun99/Corpus2Skill) · [官网](https://arxiv.org/abs/2604.14572) · 个人维护
+⭐ 97 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/dukesun99/Corpus2Skill) · [官网](https://arxiv.org/abs/2604.14572) · 个人维护
 
 **把文档语料编译为可导航技能树供 LLM agent 查询**
 

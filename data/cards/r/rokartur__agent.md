@@ -1,6 +1,6 @@
 # rokartur/agent
 
-⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/rokartur/agent) · [官网](https://agent.rokartur.com) · 个人维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/rokartur/agent) · [官网](https://agent.rokartur.com) · 个人维护
 
 **单二进制 Rust 编码 agent CLI：多账号轮换、可回滚改动**
 

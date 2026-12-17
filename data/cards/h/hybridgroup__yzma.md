@@ -1,6 +1,6 @@
 # hybridgroup/yzma
 
-⭐ 695 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/hybridgroup/yzma) · [官网](https://yzma.ai) · 组织维护
+⭐ 695 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/hybridgroup/yzma) · [官网](https://yzma.ai) · 组织维护
 
 **Go 库：直接集成 llama.cpp 实现本地推理**
 

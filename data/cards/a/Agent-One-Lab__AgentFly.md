@@ -1,6 +1,6 @@
 # Agent-One-Lab/AgentFly
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Agent-One-Lab/AgentFly) · 组织维护 · 中文 README
+⭐ 126 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Agent-One-Lab/AgentFly) · 组织维护 · 中文 README
 
 **面向开发者的 LLM agent 强化学习训练框架**
 

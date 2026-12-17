@@ -1,6 +1,6 @@
 # mukul975/claude-team-dashboard
 
-⭐ 83 · JavaScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/mukul975/claude-team-dashboard) · [官网](https://www.npmjs.com/package/claude-team-dashboard) · 个人维护
+⭐ 84 · JavaScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/mukul975/claude-team-dashboard) · [官网](https://www.npmjs.com/package/claude-team-dashboard) · 个人维护
 
 **Claude Code 多 agent 团队的实时监控仪表盘**
 

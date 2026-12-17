@@ -1,6 +1,6 @@
 # avatsaev/av-swe-skill
 
-⭐ 22 · HTML · MIT · 推送 2026-11-15 · [GitHub](https://github.com/avatsaev/av-swe-skill) · 个人维护
+⭐ 22 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/avatsaev/av-swe-skill) · 个人维护
 
 **让编码 Agent 按版本化任务计划执行大规模软件工程的技能**
 

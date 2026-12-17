@@ -1,6 +1,6 @@
 # AditthyaSS/iloveAgents
 
-⭐ 156 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AditthyaSS/iloveAgents) · [官网](https://iloveagents.vercel.app/) · 个人维护
+⭐ 154 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AditthyaSS/iloveAgents) · [官网](https://iloveagents.vercel.app/) · 个人维护
 
 **浏览器内运行的 AI agents 开源平台：BYOK 即贴即用**
 

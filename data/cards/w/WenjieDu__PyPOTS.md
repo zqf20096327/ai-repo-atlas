@@ -1,6 +1,6 @@
 # WenjieDu/PyPOTS
 
-⭐ 2,106 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/WenjieDu/PyPOTS) · [官网](https://pypots.com) · 个人维护
+⭐ 2,107 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/WenjieDu/PyPOTS) · [官网](https://pypots.com) · 个人维护
 
 **面向科研的缺失值时间序列分析 Python 工具箱**
 

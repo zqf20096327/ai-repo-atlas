@@ -1,6 +1,6 @@
 # gongxings/ai-creator
 
-⭐ 94 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/gongxings/ai-creator) · [官网](http://ai-creator.biyebang.com.cn) · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/gongxings/ai-creator) · [官网](http://ai-creator.biyebang.com.cn) · 个人维护 · 中文 README
 
 **面向内容创作者的 AI 创作 Web 平台：写作/图片/视频/PPT 生成与多平台发布**
 

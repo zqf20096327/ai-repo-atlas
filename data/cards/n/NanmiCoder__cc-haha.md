@@ -1,10 +1,10 @@
 # NanmiCoder/cc-haha
 
-⭐ 15,855 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/NanmiCoder/cc-haha) · [官网](https://cchaha.ai) · 个人维护 · 中文 README
+⭐ 15,870 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NanmiCoder/cc-haha) · [官网](https://cchaha.ai) · 个人维护 · 中文 README
 
-**给 Claude Code 用户的桌面端工作台：多 Agent 协作与手机远程审批**
+**给开发者的 Claude Code / AI Agent 桌面工作台**
 
-基于 Electron 的桌面应用，围绕 Claude Code / AI Agent 提供工作台：多会话与全局搜索、分支与 Git Worktree 启动、Diff 逐文件审阅、图形化 MCP 与 SubAgent 管理、Agent Teams 多代理协作、动态 Workflow 编排、模型请求追踪、Computer Use、技能市场与桌面宠物。模型可选 Claude/ChatGPT/Grok 官方账号登录、第三方 API 预设或本地端点；手机 App 与 H5、IM 接入实现远程审批与派任务。安装依赖 Releases 安装包，macOS 正式包需签名公证。许可为 Community Source License，非 OSI 认证开源许可。
+基于 Electron 的本地优先桌面应用，围绕 Claude Code 及多种 AI Agent 提供统一工作台：多会话管理、分支/Worktree 启动、Diff 审阅、内置浏览器预览、五档权限审批、MCP 与 SubAgent 可视化管理、Agent Teams 多代理协作与动态 Workflow 编排。模型端支持官方账号登录、第三方 API 预设及本地端点；另提供手机 App、H5 与多平台 IM 远程接入。以安装包形式分发 macOS/Windows/Linux 桌面端，许可证为源码可用的 Community Source License，商业使用需授权。
 
 ## 筛选速览
 
@@ -26,27 +26,25 @@
 
 ## 能力要点
 
-- Agent Teams 可视化多 Agent 协作与动态 Workflow 编排
-- 手机 App / H5 / IM（微信、飞书、钉钉等）远程审批与派任务
-- 模型自选：官方账号登录、第三方 API 预设、LM Studio / Ollama 本地模型
-- Computer Use 桌面控制：macOS 原生引擎，Windows / Linux 复用 agent-desktop
+- Agent Teams 多代理协作与动态 Workflow 编排（并发/流水线、断点续跑）
+- MCP 图形化管理，支持 STDIO/HTTP/SSE 三种传输与三种作用域
+- Computer Use 桌面控制，Windows/Linux 复用 agent-desktop
+- 手机 App/H5 扫码配对与 Telegram/飞书/微信/钉钉等 IM 远程接入
 
 ## 适用场景
 
-- 在图形界面里并行管理多个 Claude Code 会话并审阅改动
-- 离开工位时用手机审批工具调用、派新任务
-- 团队需要多 Agent 分工协作与编排子代理
-- 接入本地模型或第三方 API 运行 Agent 工作流
+- 在图形界面里并行管理多个 Claude Code 会话和仓库分支
+- 为多个子代理配置模型、工具与权限并编排协作流程
+- 离开工位时用手机或 IM 审批工具调用、派发任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `GUI 自动化` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` `GUI 自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: cc-haha 是一个**桌面端 Claude Code 工作台**：多会话与全局搜索、分支 / Worktree 启动、Diff 审阅、内置浏览器预览、图形化权限审批、模型自选（Claude / ChatGPT / Grok /
-> L132: - **模型自选**：Claude / ChatGPT / Grok 官方账号可直接登录；DeepSeek、Kimi、智谱 GLM 等第三方 API 有现成预设；LM Studio、Ollama 的本地模型也接得上。
-> L185: 当前采用 cc-haha Community Source License 1.0。允许个人非商业使用及企业内部自用；接单、对外商业盈利、收费修改或二次开发、商业分发及付费服务须事先取得书面商业授权；二次分发须显著保留来源署名。
+> L126: - **模型自选**：Claude / ChatGPT / Grok 官方账号可直接登录；DeepSeek、Kimi、智谱 GLM 等第三方 API 有现成预设；LM Studio、Ollama 的本地模型也接得上。
 
 ## 星数曲线
 
@@ -62,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `b55683601c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `17a2e931d63b` · [字段定义](../../DATASET.md)*

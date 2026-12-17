@@ -1,6 +1,6 @@
 # majiayu000/vibeguard
 
-⭐ 43 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
+⭐ 43 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等 agent 安装 Bash/Git 钩子与诊断的 CLI**
 

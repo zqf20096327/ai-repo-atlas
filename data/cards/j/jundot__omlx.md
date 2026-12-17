@@ -1,10 +1,10 @@
 # jundot/omlx
 
-⭐ 25,821 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护
+⭐ 25,907 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护 · 中文 README
 
-**macOS 菜单栏管理的 Apple Silicon 本地 LLM 推理服务器**
+**给 Mac 用户的菜单栏管理 LLM 本地推理服务器**
 
-面向 Apple Silicon Mac 的本地 LLM 推理服务器，通过 macOS 应用或 CLI 运行，提供 OpenAI 兼容 API（/v1）。核心机制包括持续批处理、热内存+SSD 两级 KV 缓存（前缀共享、重启后可恢复）、多模型同服（LLM/VLM/OCR/嵌入/reranker）与 LRU 驱逐、模型固定与 TTL。内置 Web 管理面板支持监控、聊天、基准测试、HuggingFace 模型下载，可一键配置与 OpenClaw、Codex、Copilot 等客户端的集成。要求 macOS 15+、Python 3.11-3.13。
+运行于 Apple Silicon 的本地 LLM 推理服务器，通过 macOS 菜单栏应用或 CLI 管理。提供连续批处理、热内存/SSD 两级 KV 缓存、多模型共驻（LRU 驱逐、固定、TTL）、/v1 OpenAI 兼容 API、Web 管理面板（监控、内置聊天、基准测试、HuggingFace 模型下载）。支持文本 LLM、VLM、OCR、嵌入与重排模型；实验性支持多 Mac 流水线分布式推理。安装方式为 DMG 安装包、Homebrew 或源码构建，需 macOS 15+、Python 3.11-3.13。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 热内存+SSD 两级 KV 缓存，前缀命中可跨请求复用、服务器重启后仍有效
-- 持续批处理与多模型同服：LRU 驱逐、模型固定、按模型 TTL、进程内存上限
-- OpenAI 兼容 API 与内置管理面板（监控/聊天/基准/模型下载，完全离线运行）
-- 实验性多 Mac 流水线推理（Ring/Thunderbolt RDMA），CUDA 辅助机可加速 prefill
+- 热内存 + SSD 两级 KV 缓存，跨请求与重启可复用
+- OpenAI 兼容 API（http://localhost:8000/v1）与 Web 管理面板
+- 同一服务器共载 LLM、VLM、嵌入与重排模型，支持固定/TTL/LRU 管理
+- 实验性多 Mac 流水线推理与 Prefill 加速器（helper 可为 NVIDIA Linux 机器）
 
 ## 适用场景
 
-- 在 Mac 菜单栏管理本地模型的加载、驻留与切换
-- 为 Claude Code、Codex、Copilot CLI 等编码工具提供本地模型后端
-- 用嵌入式 reranker 和 OCR 模型搭建本地检索/文档处理服务
-- 把一个大模型切分到多台内存不等的 Mac 上做分布式推理
+- 在 Mac 上本地运行开源模型供编码工具（如 Claude Code）调用
+- 用菜单栏/面板管理多个本地模型的加载与卸载
+- 为 VLM/OCR/嵌入/重排任务搭建统一的本地推理入口
+- 用两台 Mac 组合运行超出单机内存的模型
 
 ## 场景标签
 
@@ -47,7 +47,6 @@
 
 > L4:  LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu ba
 > L94: The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-comp
-> L115: Supports text LLMs, vision-language models (VLM), OCR models, embeddings, and rerankers on Apple Silicon.
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `43130e40fd0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1c2c528b59d2` · [字段定义](../../DATASET.md)*

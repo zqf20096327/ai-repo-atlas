@@ -1,6 +1,6 @@
 # anexplore/cnn_for_captcha
 
-⭐ 339 · Python · Apache-2.0 · 推送 2026-03-19 · [GitHub](https://github.com/anexplore/cnn_for_captcha) · 个人维护 · 中文 README
+⭐ 340 · Python · Apache-2.0 · 推送 2026-03-19 · [GitHub](https://github.com/anexplore/cnn_for_captcha) · 个人维护 · 中文 README
 
 **深度学习图片验证码识别方法集：覆盖五类验证码**
 

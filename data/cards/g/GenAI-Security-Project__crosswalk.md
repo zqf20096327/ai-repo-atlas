@@ -1,6 +1,6 @@
 # GenAI-Security-Project/crosswalk
 
-⭐ 42 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/GenAI-Security-Project/crosswalk) · [官网](https://genai-security-project.github.io/crosswalk/) · 组织维护
+⭐ 44 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/GenAI-Security-Project/crosswalk) · [官网](https://genai-security-project.github.io/crosswalk/) · 组织维护
 
 **面向安全合规人员：OWASP GenAI 风险到 26 个行业框架控制项的映射库**
 

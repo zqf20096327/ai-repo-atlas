@@ -1,6 +1,6 @@
 # Sidiora-Labs/workbox
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Sidiora-Labs/workbox) · [官网](https://workboxvm.ai) · 组织维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Sidiora-Labs/workbox) · [官网](https://workboxvm.ai) · 组织维护
 
 **在 Linux 主机上隔离运行 AI agent 与其 shell 工具的沙箱**
 

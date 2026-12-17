@@ -1,6 +1,6 @@
 # aws-samples/serverless-pdf-chat
 
-⭐ 296 · TypeScript · MIT-0 · 推送 2026-04-07 · [GitHub](https://github.com/aws-samples/serverless-pdf-chat) · [官网](https://aws.amazon.com/blogs/compute/building-a-serverless-document-chat-with-aws-lambda-and-amazon-bedrock/) · 组织维护
+⭐ 297 · TypeScript · MIT-0 · 推送 2026-04-07 · [GitHub](https://github.com/aws-samples/serverless-pdf-chat) · [官网](https://aws.amazon.com/blogs/compute/building-a-serverless-document-chat-with-aws-lambda-and-amazon-bedrock/) · 组织维护
 
 **基于 Amazon Bedrock 的 PDF 文档问答示例应用**
 

@@ -1,6 +1,6 @@
 # LazyAGI/LazyInfra
 
-⭐ 6 · Python · 推送 2026-12-15 · [GitHub](https://github.com/LazyAGI/LazyInfra) · [官网](https://lazyagi.github.io/LazyInfra/) · 组织维护 · 中文 README
+⭐ 6 · Python · 推送 2026-12-17 · [GitHub](https://github.com/LazyAGI/LazyInfra) · [官网](https://lazyagi.github.io/LazyInfra/) · 组织维护 · 中文 README
 
 **面向工程师的中文大模型基础设施教程（7 篇 25 章）**
 

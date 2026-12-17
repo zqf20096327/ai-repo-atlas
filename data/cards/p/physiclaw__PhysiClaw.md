@@ -1,6 +1,6 @@
 # physiclaw/PhysiClaw
 
-⭐ 478 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/physiclaw/PhysiClaw) · [官网](https://physiclaw.ai) · 个人维护 · 中文 README
+⭐ 480 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/physiclaw/PhysiClaw) · [官网](https://physiclaw.ai) · 个人维护 · 中文 README
 
 **用机械臂实体操作手机的 AI 代理**
 

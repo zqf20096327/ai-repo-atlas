@@ -1,10 +1,10 @@
 # jnMetaCode/agency-agents-zh
 
-⭐ 22,752 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jnMetaCode/agency-agents-zh) · [官网](https://ao.aiolaola.com/experts) · 组织维护 · 中文 README
+⭐ 22,792 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jnMetaCode/agency-agents-zh) · [官网](https://ao.aiolaola.com/experts) · 组织维护 · 中文 README
 
-**面向 AI 编程工具用户的即插即用专家角色库（中文社区版）**
+**面向 AI 编程工具用户的中文 AI 专家角色库**
 
-agency-agents 的中文社区版，收录 328 个 AI 智能体角色定义，覆盖公司经营、工程、设计、营销、安全、金融等 22 个部门，其中 67 个为中国市场原创（小红书/抖音/微信/飞书/钉钉运营及嵌入式、机械设计等垂直领域）。每个角色包含身份定义、关键规则、工作流程与交付物，通过脚本一键安装到 Claude Code / Cursor / GitHub Copilot 等 20 种 AI 编程工具后以自然语言激活；也可复制 Markdown 作提示词参考，或通过 npm 包获取角色内容。配套 Agency Orchestrator 支持 DAG 编排多角色协作。
+agency-agents 的中文社区版：收录 328 个即插即用的 AI 智能体角色定义，覆盖公司经营、工程、设计、营销等 22 个部门，其中 67 个为中国市场原创（小红书/抖音/微信/飞书/钉钉运营、Qt 上位机、机械设计等）。每个角色含身份、工作流程与交付物定义，支持 Claude Code/Cursor/Copilot 等 20 种 AI 编程工具，通过 install.sh 一键安装、convert.sh 转换格式、npm 包或手动复制 Markdown 使用；配套 agency-orchestrator 编排器可按 DAG 让多角色协作。MIT 许可。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@ agency-agents 的中文社区版，收录 328 个 AI 智能体角色定义，覆
 
 ## 能力要点
 
-- 328 个智能体角色，覆盖 22 个部门，其中 67 个中国市场原创
-- 支持 20 种 AI 编程工具，提供一键安装与格式转换脚本
-- 配套 Agency Orchestrator：DAG 并行编排、断点续跑、10 种大模型（7 种免 key）
-- 提供桌面客户端（macOS/Windows/Linux）与在线专家库浏览
+- 328 个角色定义，含 67 个中国市场原创智能体
+- 支持 20 种 AI 编程工具，提供格式转换与一键安装脚本
+- npm 包与在线专家库浏览（无需安装）
+- 配套 agency-orchestrator 编排器，DAG 并行、断点续跑
 
 ## 适用场景
 
-- 在 Claude Code/Cursor 里激活特定专家角色辅助编码与审查
-- 让营销/运营类角色产出小红书、抖音、公众号等平台内容策略
-- 用编排器让多位专家按工作流自动组队完成方案交付
-- 复制角色 Markdown 作为提示词工程参考
+- 给 Claude Code/Cursor 等工具安装领域专家角色
+- 在小红书/抖音/微信等平台运营中获取角色化提示词
+- 用编排器让多个专家角色按流程自动协作
+- 作为提示词参考直接复制改编角色定义
 
 ## 场景标签
 
-`提示工程` `编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: > **328 个即插即用的 AI 专家角色** — 覆盖公司经营（CEO/CTO/CMO/COO/CPO/CFO）、工程、设计、营销、产品、游戏、安全、GIS、金融等 22 个部门。不是通用提示词模板，每个智能体都有独立的人设、专
-> L7: agency-agents 的中文社区版。在已有上游翻译的基础上，新增了 67 个中国市场原创智能体（小红书、抖音、微信、B站、飞书、钉钉等平台运营，以及跨境电商、政务ToG、医疗合规、Qt 工业上位机、机械设计、畜禽养殖档案核对等
 > L113: 一套**开箱即用的 AI 角色库**。每个智能体都有明确的身份定义、关键规则、工作流程和交付物，安装到你的 AI 编程工具后用自然语言激活。
+> L121: 支持 **20 种主流 AI 编程工具**，一条命令搞定：
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fb349260070c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c033c055e027` · [字段定义](../../DATASET.md)*

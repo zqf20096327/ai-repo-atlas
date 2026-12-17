@@ -1,6 +1,6 @@
 # autowarefoundation/vision_pilot
 
-⭐ 942 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/autowarefoundation/vision_pilot) · [官网](https://autoware.org/) · 组织维护
+⭐ 944 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/autowarefoundation/vision_pilot) · [官网](https://autoware.org/) · 组织维护
 
 **面向车企与开发者的开源 L2 级端到端 AI 辅助驾驶栈**
 

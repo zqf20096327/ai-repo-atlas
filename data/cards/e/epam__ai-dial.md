@@ -1,6 +1,6 @@
 # epam/ai-dial
 
-⭐ 152 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/epam/ai-dial) · [官网](https://docs.dialx.ai/) · 组织维护
+⭐ 153 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/epam/ai-dial) · [官网](https://docs.dialx.ai/) · 组织维护
 
 **EPAM 开源企业级 AI 平台 DIAL 的官方文档仓库**
 

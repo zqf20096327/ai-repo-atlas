@@ -1,16 +1,16 @@
 # streamlit/streamlit
 
-⭐ 46,777 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/streamlit/streamlit) · [官网](https://streamlit.io) · 组织维护
+⭐ 46,808 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/streamlit/streamlit) · [官网](https://streamlit.io) · 组织维护
 
-**用纯 Python 构建数据应用与仪表盘的应用框架**
+**数据应用与仪表盘框架，供人类与编码 agent 编写**
 
-Python 编写的数据应用框架：应用即纯 Python 脚本，无需单独前端或 API 层，框架负责界面、状态、缓存、登录、主题等。定位为 agent 可编写的应用层，提供 `streamlit skills` 为 Claude Code 等编码 agent 安装技能包；应用可经 MCP 被 Claude/ChatGPT/Cursor 等客户端当作工具调用。提供 pip 安装、三个示例应用源码与 Community Cloud 免费部署。已暂停接受外部维护者团队之外的 pull request。
+Python 编写的数据应用框架：无需单独前端或 API 层，框架负责界面、状态、缓存、登录、主题等公共部分，团队只写业务逻辑。README 给出三类典型应用（KPI 仪表盘、预测应用、审批工作流应用），并支持 AI 聊天/agent 应用组件（st.chat_input 等）。安装为 pip 一条命令，可通过 streamlit skills 为编码 agent 安装技能文件，应用可部署到 Community Cloud。外部贡献目前暂停接受 pull request，仅接受 issue、文档与组件等形式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,21 +26,21 @@ Python 编写的数据应用框架：应用即纯 Python 脚本，无需单独�
 
 ## 能力要点
 
-- 纯 Python 单层应用，框架内置状态、缓存、登录（st.login）与主题
-- `streamlit skills` 为 Claude Code 等编码 agent 安装版本匹配的技能包
-- 应用可作 MCP 工具被 Claude/ChatGPT/Cursor 调用，无需另建 API
-- @st.fragment 局部重跑与后台缓存刷新、URL 查询参数绑定筛选
+- 纯 Python 单层应用，无独立前端与 API 层
+- 内置登录（st.login）、缓存、主题、状态管理
+- agent 可通过 AppTest 无浏览器驱动应用并将应用作为 MCP 工具使用
+- @st.fragment 局部刷新与后台缓存刷新支持大数据仪表盘
 
 ## 适用场景
 
-- 搭建营收、运营等 KPI 仪表盘并从 BI 工具迁移
-- 构建带 what-if 参数的预测与情景模拟应用
-- 做审批、签核、数据质量分流的内部工作流应用
-- 让编码 agent 按最佳实践生成和迭代数据应用
+- 给业务团队搭建收入、运营类 KPI 仪表盘
+- 做带 what-if 参数的需求预测与定价模拟应用
+- 搭建审批、签核、数据质量分类等内部工作流应用
+- 构建基于数据的 AI 聊天与 agent 应用界面
 
 ## 场景标签
 
- · 领域:开发者工具/数据应用
+`数据分析` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `35bb4daf6f11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `74055b449d89` · [字段定义](../../DATASET.md)*

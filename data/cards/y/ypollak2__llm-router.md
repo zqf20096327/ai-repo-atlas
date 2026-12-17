@@ -1,6 +1,6 @@
 # ypollak2/llm-router
 
-⭐ 139 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ypollak2/llm-router) · 个人维护
+⭐ 139 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ypollak2/llm-router) · 个人维护
 
 **给 AI 编码工具做的 LLM 路由器：免费/本地模型先答，节省订阅额度**
 

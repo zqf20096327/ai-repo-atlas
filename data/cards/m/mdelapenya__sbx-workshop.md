@@ -1,6 +1,6 @@
 # mdelapenya/sbx-workshop
 
-⭐ 12 · MIT · 推送 2026-09-02 · [GitHub](https://github.com/mdelapenya/sbx-workshop) · [官网](https://docs.docker.com/ai/sandboxes/) · 个人维护
+⭐ 13 · MIT · 推送 2026-09-02 · [GitHub](https://github.com/mdelapenya/sbx-workshop) · [官网](https://docs.docker.com/ai/sandboxes/) · 个人维护
 
 **动手教程：在 Docker 沙箱中安全驱动编码 agent 构建真实应用**
 

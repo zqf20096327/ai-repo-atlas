@@ -1,6 +1,6 @@
 # sudoingX/qwen4-35b-mtp
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sudoingX/qwen4-35b-mtp) · 个人维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sudoingX/qwen4-35b-mtp) · 个人维护
 
 **让 llama.cpp 打开 Qwen4-35B MTP 头的本地推理加速脚本与基准**
 

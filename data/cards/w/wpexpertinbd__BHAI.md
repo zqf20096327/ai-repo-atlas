@@ -1,6 +1,6 @@
 # wpexpertinbd/BHAI
 
-⭐ 6 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/wpexpertinbd/BHAI) · [官网](https://www.biswashost.com) · 个人维护 · 中文 README
+⭐ 6 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wpexpertinbd/BHAI) · [官网](https://www.biswashost.com) · 个人维护 · 中文 README
 
 **本机运行的 AI 聊天与编码代理：每步操作需用户批准**
 

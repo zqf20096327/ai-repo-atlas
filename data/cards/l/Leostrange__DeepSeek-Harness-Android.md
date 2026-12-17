@@ -1,6 +1,6 @@
 # Leostrange/DeepSeek-Harness-Android
 
-⭐ 14 · Kotlin · 推送 2026-11-13 · [GitHub](https://github.com/Leostrange/DeepSeek-Harness-Android) · 个人维护
+⭐ 15 · Kotlin · 推送 2026-11-13 · [GitHub](https://github.com/Leostrange/DeepSeek-Harness-Android) · 个人维护
 
 **DeepSeek Harness Android 的俄语化分支：安卓端 AI Agent 客户端**
 

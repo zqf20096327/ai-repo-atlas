@@ -1,6 +1,6 @@
 # Mahanaicoach/ai-site-cloner
 
-⭐ 76 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Mahanaicoach/ai-site-cloner) · 个人维护
+⭐ 79 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Mahanaicoach/ai-site-cloner) · 个人维护
 
 **用 AI agent 把任意网站克隆为 Next.js 应用的技能流水线**
 

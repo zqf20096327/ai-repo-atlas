@@ -1,6 +1,6 @@
 # Stability-AI/stable-audio-3
 
-⭐ 939 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Stability-AI/stable-audio-3) · 组织维护
+⭐ 946 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Stability-AI/stable-audio-3) · 组织维护
 
 **面向开发者的文本生成音频/音乐推理与微调平台**
 

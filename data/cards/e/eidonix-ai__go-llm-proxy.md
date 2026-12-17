@@ -1,6 +1,6 @@
 # eidonix-ai/go-llm-proxy
 
-⭐ 44 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/eidonix-ai/go-llm-proxy) · [官网](https://go-llm-proxy.com) · 组织维护 · 中文 README
+⭐ 44 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eidonix-ai/go-llm-proxy) · [官网](https://go-llm-proxy.com) · 组织维护 · 中文 README
 
 **为编码助手与 agent 接入本地/上游模型的单二进制 LLM 代理**
 

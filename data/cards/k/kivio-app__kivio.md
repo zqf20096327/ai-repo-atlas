@@ -1,6 +1,6 @@
 # kivio-app/kivio
 
-⭐ 688 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
+⭐ 697 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
 
 **本地多 CLI 编排桌面工作台：统一调度编码 CLI 并附屏幕 AI 工具**
 

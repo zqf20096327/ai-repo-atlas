@@ -1,6 +1,6 @@
 # rohanelukurthy/rig-rank
 
-⭐ 22 · Go · MIT · 推送 2026-02-24 · [GitHub](https://github.com/rohanelukurthy/rig-rank) · 个人维护
+⭐ 21 · Go · MIT · 推送 2026-02-24 · [GitHub](https://github.com/rohanelukurthy/rig-rank) · 个人维护
 
 **通过 Ollama 在本机硬件上评测本地 LLM 性能的 Go CLI**
 

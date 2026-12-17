@@ -1,6 +1,6 @@
 # onyx-dot-app/onyx
 
-⭐ 33,816 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/onyx-dot-app/onyx) · [官网](https://onyx.app) · 组织维护
+⭐ 33,848 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/onyx-dot-app/onyx) · [官网](https://onyx.app) · 组织维护
 
 **企业团队知识层平台：AI 问答 + 50+ 应用知识索引**
 

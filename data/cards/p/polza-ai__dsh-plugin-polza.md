@@ -1,6 +1,6 @@
 # polza-ai/dsh-plugin-polza
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/polza-ai/dsh-plugin-polza) · [官网](https://polza.ai) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/polza-ai/dsh-plugin-polza) · [官网](https://polza.ai) · 组织维护
 
 **DeepSeek Harness 插件：接入 Polza 290+ 模型、卢布计费**
 

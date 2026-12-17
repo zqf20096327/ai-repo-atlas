@@ -1,6 +1,6 @@
 # wangwingzero/tokzip
 
-⭐ 14 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wangwingzero/tokzip) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wangwingzero/tokzip) · 个人维护 · 中文 README
 
 **为 AI 编程助手减少重复上下文上传的自托管代理网关**
 

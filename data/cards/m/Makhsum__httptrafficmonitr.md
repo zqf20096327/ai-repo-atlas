@@ -1,6 +1,6 @@
 # Makhsum/httptrafficmonitr
 
-⭐ 26 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Makhsum/httptrafficmonitr) · 个人维护
+⭐ 27 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Makhsum/httptrafficmonitr) · 个人维护
 
 **带 MCP 服务器的 Windows HTTP/HTTPS 抓包调试工具**
 

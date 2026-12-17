@@ -1,6 +1,6 @@
 # canoo/agent-nexus
 
-⭐ 10 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/canoo/agent-nexus) · [官网](https://nexus.codelogiic.com/) · 组织维护
+⭐ 10 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/canoo/agent-nexus) · [官网](https://nexus.codelogiic.com/) · 组织维护
 
 **多模型 Agent 编排框架：统一配置、按复杂度路由本地或云端 LLM**
 

@@ -1,6 +1,6 @@
 # cenkerarin/coban
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/cenkerarin/coban) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cenkerarin/coban) · 个人维护
 
 **终端多 agent 编排器：把任务分派给多个 AI 编码 CLI 并集中监督**
 

@@ -1,6 +1,6 @@
 # xianyu-sheng/SmartBench
 
-⭐ 53 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
 
 **给安全/质量审计者用证据约束的 LLM 代码诊断工作台**
 

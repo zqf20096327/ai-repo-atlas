@@ -1,6 +1,6 @@
 # jiayuww/SkillOrchestra
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/jiayuww/SkillOrchestra) · [官网](https://arxiv.org/abs/2602.19672) · 组织维护
+⭐ 85 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/jiayuww/SkillOrchestra) · [官网](https://arxiv.org/abs/2602.19672) · 组织维护
 
 **从执行经验学习技能并按技能路由/编排 agent 的框架**
 

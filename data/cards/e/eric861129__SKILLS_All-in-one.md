@@ -1,6 +1,6 @@
 # eric861129/SKILLS_All-in-one
 
-⭐ 52 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/eric861129/SKILLS_All-in-one) · [官网](http://huangchiyu.com/SKILLS_All-in-one/) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/eric861129/SKILLS_All-in-one) · [官网](http://huangchiyu.com/SKILLS_All-in-one/) · 个人维护 · 中文 README
 
 **AI Agent 技能库网站：搜寻、预览、下载可重用技能**
 

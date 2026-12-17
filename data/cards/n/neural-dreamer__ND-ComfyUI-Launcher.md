@@ -1,6 +1,6 @@
 # neural-dreamer/ND-ComfyUI-Launcher
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/neural-dreamer/ND-ComfyUI-Launcher) · 组织维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/neural-dreamer/ND-ComfyUI-Launcher) · 组织维护
 
 **Windows 便携版 ComfyUI 的一窗口启动器：预设、更新、节点与模型管理**
 

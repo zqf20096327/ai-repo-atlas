@@ -1,6 +1,6 @@
 # execunix228/AI-Prompt-Jalbreak-
 
-⭐ 31 · 推送 2026-11-01 · [GitHub](https://github.com/execunix228/AI-Prompt-Jalbreak-) · 个人维护
+⭐ 32 · 推送 2026-11-01 · [GitHub](https://github.com/execunix228/AI-Prompt-Jalbreak-) · 个人维护
 
 **面向使用者的 AI jailbreak 提示词合集（1811 条压缩包）**
 

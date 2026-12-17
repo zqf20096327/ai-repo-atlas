@@ -1,6 +1,6 @@
 # panelalpha/panelalpha-engine
 
-⭐ 40 · PHP · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/panelalpha/panelalpha-engine) · [官网](https://engine.panelalpha.com/) · 组织维护
+⭐ 43 · PHP · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/panelalpha/panelalpha-engine) · [官网](https://engine.panelalpha.com/) · 组织维护
 
 **给自托管用户的 AI 代理服务器管理面板：代理部署运维多项目**
 

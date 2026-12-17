@@ -1,6 +1,6 @@
 # 3DOM-FBK/deep-image-matching
 
-⭐ 562 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/3DOM-FBK/deep-image-matching) · [官网](https://3dom-fbk.github.io/deep-image-matching/) · 组织维护
+⭐ 562 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/3DOM-FBK/deep-image-matching) · [官网](https://3dom-fbk.github.io/deep-image-matching/) · 组织维护
 
 **面向摄影测量的深度学习多视图图像匹配工具箱**
 

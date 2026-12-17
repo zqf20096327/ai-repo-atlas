@@ -1,6 +1,6 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,258 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,258 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
 **面向 LLM 学习者与开发者的提示工程与上下文学习资源清单**
 

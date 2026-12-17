@@ -1,6 +1,6 @@
 # avansaber/seo-monster
 
-⭐ 486 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/avansaber/seo-monster) · [官网](https://seomonster.avansaber.com/) · 个人维护
+⭐ 485 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/avansaber/seo-monster) · [官网](https://seomonster.avansaber.com/) · 个人维护
 
 **本地运行的 SEO MCP 服务器：让 AI 助手直接操作 GSC/GA4/PageSpeed 数据**
 

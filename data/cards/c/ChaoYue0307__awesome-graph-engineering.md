@@ -1,6 +1,6 @@
 # ChaoYue0307/awesome-graph-engineering
 
-⭐ 48 · Python · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/ChaoYue0307/awesome-graph-engineering) · [官网](https://chaoyue0307.github.io/awesome-graph-engineering/) · 个人维护 · 中文 README
+⭐ 48 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/ChaoYue0307/awesome-graph-engineering) · [官网](https://chaoyue0307.github.io/awesome-graph-engineering/) · 个人维护 · 中文 README
 
 **图结构多智能体系统工程的资源策展清单与开放数据集**
 

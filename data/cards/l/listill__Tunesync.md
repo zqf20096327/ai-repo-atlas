@@ -1,6 +1,6 @@
 # listill/Tunesync
 
-⭐ 68 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/listill/Tunesync) · 个人维护 · 中文 README
+⭐ 70 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/listill/Tunesync) · 个人维护 · 中文 README
 
 **自托管跨平台歌单同步枢纽，覆盖 13 个音乐平台**
 

@@ -1,6 +1,6 @@
 # langfuse/langfuse-java
 
-⭐ 74 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langfuse/langfuse-java) · 组织维护
+⭐ 75 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langfuse/langfuse-java) · 组织维护
 
 **面向 Java 开发者的 Langfuse API 自动生成客户端**
 

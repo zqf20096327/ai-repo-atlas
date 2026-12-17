@@ -1,6 +1,6 @@
 # Roriz/active_genie
 
-⭐ 167 · Ruby · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Roriz/active_genie) · [官网](https://activegenie.ai/) · 个人维护
+⭐ 166 · Ruby · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Roriz/active_genie) · [官网](https://activegenie.ai/) · 个人维护
 
 **Ruby 开发者的 GenAI 功能工具库：比较、评分、排序**
 

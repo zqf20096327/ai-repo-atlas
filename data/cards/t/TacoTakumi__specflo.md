@@ -1,6 +1,6 @@
 # TacoTakumi/specflo
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/TacoTakumi/specflo) · [官网](https://tacotakumi.github.io/specflo/) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/TacoTakumi/specflo) · [官网](https://tacotakumi.github.io/specflo/) · 个人维护
 
 **给 AI 编码 agent 的规范驱动开发 CLI：脑暴→规范→计划→执行**
 

@@ -1,6 +1,6 @@
 # Lay-quq/WeCue-WeChat-AI-Auto-Reply
 
-⭐ 6 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Lay-quq/WeCue-WeChat-AI-Auto-Reply) · [官网](https://wecue.top) · 组织维护 · 中文 README
+⭐ 9 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Lay-quq/WeCue-WeChat-AI-Auto-Reply) · [官网](https://wecue.top) · 组织维护 · 中文 README
 
 **给微信用户：AI 自动回复私聊群聊消息的桌面软件**
 

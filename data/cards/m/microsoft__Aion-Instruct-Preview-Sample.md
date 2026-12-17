@@ -1,6 +1,6 @@
 # microsoft/Aion-Instruct-Preview-Sample
 
-⭐ 48 · PowerShell · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/microsoft/Aion-Instruct-Preview-Sample) · 组织维护
+⭐ 51 · PowerShell · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/microsoft/Aion-Instruct-Preview-Sample) · 组织维护
 
 **Windows Copilot+ PC 上运行 Aion Instruct 端侧模型的示例聊天应用**
 

@@ -1,6 +1,6 @@
 # hisvill/skill-indonesia
 
-⭐ 3 · JavaScript · CC-BY-4.0 · 推送 2026-12-13 · [GitHub](https://github.com/hisvill/skill-indonesia) · [官网](https://perpustakaan-skill.vercel.app) · 个人维护
+⭐ 3 · JavaScript · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/hisvill/skill-indonesia) · [官网](https://perpustakaan-skill.vercel.app) · 个人维护
 
 **面向印尼语用户的 Claude/Gemini/ChatGPT 技能集合库**
 

@@ -1,6 +1,6 @@
 # AndrewDryga/coop
 
-⭐ 100 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 组织维护
+⭐ 100 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 组织维护
 
 **给编码 agent 提供受限沙盒与任务队列的开发者工具**
 

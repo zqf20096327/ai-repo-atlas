@@ -1,6 +1,6 @@
 # Blandskron/KronDocs
 
-⭐ 23 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Blandskron/KronDocs) · [官网](https://blandskron.github.io/KronDocs/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Blandskron/KronDocs) · [官网](https://blandskron.github.io/KronDocs/) · 组织维护
 
 **基于 RAG 的智能文档管理与问答平台，供团队查阅文档并引用来源**
 

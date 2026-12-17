@@ -1,6 +1,6 @@
 # brightdata/brightdata-mcp
 
-⭐ 2,806 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brightdata/brightdata-mcp) · [官网](https://brightdata.com/) · 组织维护
+⭐ 2,808 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brightdata/brightdata-mcp) · [官网](https://brightdata.com/) · 组织维护
 
 **给 AI agent 提供网页搜索/抓取/浏览器自动化的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Mithoslol/Filmworkbench
 
-⭐ 31 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
 
 **让 Agent 在本地用 ComfyUI+MiniMax H3 生成多镜头对白短片**
 

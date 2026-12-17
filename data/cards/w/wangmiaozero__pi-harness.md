@@ -1,6 +1,6 @@
 # wangmiaozero/pi-harness
 
-⭐ 382 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/wangmiaozero/pi-harness) · [官网](https://wangmiaozero.github.io/pi-harness-website/) · 个人维护 · 中文 README
+⭐ 383 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/wangmiaozero/pi-harness) · [官网](https://wangmiaozero.github.io/pi-harness-website/) · 个人维护 · 中文 README
 
 **Pi Coding Agent 的桌面运维工作台：可观测、治理与多 Agent 编排**
 

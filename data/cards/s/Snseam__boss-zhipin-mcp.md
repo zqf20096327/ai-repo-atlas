@@ -1,6 +1,6 @@
 # Snseam/boss-zhipin-mcp
 
-⭐ 181 · Python · 推送 2026-11-27 · [GitHub](https://github.com/Snseam/boss-zhipin-mcp) · 个人维护 · 中文 README
+⭐ 182 · Python · 推送 2026-11-27 · [GitHub](https://github.com/Snseam/boss-zhipin-mcp) · 个人维护 · 中文 README
 
 **BOSS直聘招聘者端 MCP Server：让 AI 客户端自动化招聘流程**
 

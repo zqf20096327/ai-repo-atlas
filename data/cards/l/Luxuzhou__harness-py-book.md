@@ -1,6 +1,6 @@
 # Luxuzhou/harness-py-book
 
-⭐ 24 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Luxuzhou/harness-py-book) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Luxuzhou/harness-py-book) · 个人维护 · 中文 README
 
 **AI Agent 可靠性工程书籍的配套代码仓库（12 章双层实现）**
 

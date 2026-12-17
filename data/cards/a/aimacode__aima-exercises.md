@@ -1,6 +1,6 @@
 # aimacode/aima-exercises
 
-⭐ 1,112 · TeX · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 1,112 · TeX · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **《AI：现代方法》教材习题集网站及源码，附社区答案**
 

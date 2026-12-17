@@ -1,6 +1,6 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,642 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
+⭐ 1,650 · Shell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
 **在 AMD Strix Halo 上以 OpenAI/Anthropic API 运行 Qwen3.8 系列的本地推理服务器**
 

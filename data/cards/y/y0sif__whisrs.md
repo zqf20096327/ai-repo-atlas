@@ -1,6 +1,6 @@
 # y0sif/whisrs
 
-⭐ 172 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
+⭐ 173 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
 
 **Linux 桌面语音工具：听写、朗读、会议转录与语音驱动 LLM 命令**
 

@@ -1,6 +1,6 @@
 # the-ameen/unsensored-llm
 
-⭐ 19 · HTML · GPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/the-ameen/unsensored-llm) · 个人维护
+⭐ 21 · HTML · GPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/the-ameen/unsensored-llm) · 个人维护
 
 **便携式本地 LLM 聊天环境：免安装、离线运行于硬盘或 U 盘**
 

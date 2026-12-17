@@ -1,6 +1,6 @@
 # omid-sakaki-ghazvini/Projects
 
-⭐ 10 · Jupyter Notebook · 推送 2026-11-30 · [GitHub](https://github.com/omid-sakaki-ghazvini/Projects) · [官网](https://omidsakaki.ir/) · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/omid-sakaki-ghazvini/Projects) · [官网](https://omidsakaki.ir/) · 个人维护
 
 **AI 学习项目集：TensorFlow/PyTorch 笔记本覆盖 CV/NLP 等**
 

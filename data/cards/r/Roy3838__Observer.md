@@ -1,6 +1,6 @@
 # Roy3838/Observer
 
-⭐ 1,828 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Roy3838/Observer) · [官网](https://observer-ai.com/) · 个人维护
+⭐ 1,828 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Roy3838/Observer) · [官网](https://observer-ai.com/) · 个人维护
 
 **让 AI 代理免等待监控屏幕任务的本地微代理框架**
 

@@ -1,6 +1,6 @@
 # FaustoS88/Pydantic-AI-Gmail-Agent
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Gmail-Agent) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Gmail-Agent) · 个人维护
 
 **为 Gmail 用户自动分类加星邮件并起草回复的 Pydantic AI agent**
 

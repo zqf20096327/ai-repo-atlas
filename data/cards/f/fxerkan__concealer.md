@@ -1,6 +1,6 @@
 # fxerkan/concealer
 
-⭐ 18 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fxerkan/concealer) · [官网](https://fxerkan.github.io/concealer/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fxerkan/concealer) · [官网](https://fxerkan.github.io/concealer/) · 个人维护
 
 **本地优先的密钥管理器，让 AI agent 用密钥而不见明文**
 

@@ -1,6 +1,6 @@
 # sodam-ai/SoDam-WikiMate
 
-⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/sodam-ai/SoDam-WikiMate) · 组织维护
+⭐ 50 · JavaScript · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/sodam-ai/SoDam-WikiMate) · 组织维护
 
 **让 AI 把零散资料整理进 Obsidian 的 Claude Code 插件/MCP 核心**
 

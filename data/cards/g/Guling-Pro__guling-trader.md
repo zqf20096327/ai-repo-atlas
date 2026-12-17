@@ -1,6 +1,6 @@
 # Guling-Pro/guling-trader
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/Guling-Pro/guling-trader) · [官网](https://guling.pro) · 组织维护 · 中文 README
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/Guling-Pro/guling-trader) · [官网](https://guling.pro) · 组织维护 · 中文 README
 
 **把同花顺接入 AI 助手的 Windows 开源 MCP 交易客户端**
 

@@ -1,6 +1,6 @@
 # Lzh-xbccz/hermes-finance
 
-⭐ 33 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Lzh-xbccz/hermes-finance) · 个人维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Lzh-xbccz/hermes-finance) · 个人维护 · 中文 README
 
 **面向 AI Agent 的多市场金融分析框架（MCP+Skills）**
 

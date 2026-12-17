@@ -1,6 +1,6 @@
 # google/allocation-instrumenter
 
-⭐ 491 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google/allocation-instrumenter) · 组织维护
+⭐ 490 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google/allocation-instrumenter) · 组织维护
 
 **Java 字节码改写 agent：为每次内存分配注入回调**
 

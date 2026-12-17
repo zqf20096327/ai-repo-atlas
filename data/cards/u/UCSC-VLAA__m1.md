@@ -1,6 +1,6 @@
 # UCSC-VLAA/m1
 
-⭐ 51 · Jupyter Notebook · Apache-2.0 · 推送 2025-12-21 · [GitHub](https://github.com/UCSC-VLAA/m1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **医学推理大语言模型：少量数据微调+测试时扩展提升推理**
 
@@ -11,7 +11,7 @@ UCSC-VLAA 发布的医学 LLM 及配套训练/评测/数据代码：基于 Qwen2
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

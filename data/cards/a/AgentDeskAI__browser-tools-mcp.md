@@ -1,6 +1,6 @@
 # AgentDeskAI/browser-tools-mcp
 
-⭐ 7,347 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/AgentDeskAI/browser-tools-mcp) · [官网](https://agentdesk.ai/) · 组织维护
+⭐ 7,349 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/AgentDeskAI/browser-tools-mcp) · [官网](https://agentdesk.ai/) · 组织维护
 
 **让 AI 编码代理读取真实 Chrome 会话的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Data-Centric-AI-Community/awesome-data-centric-ai
 
-⭐ 363 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai) · 组织维护
+⭐ 362 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Data-Centric-AI-Community/awesome-data-centric-ai) · 组织维护
 
 **以数据为中心的 AI 资源策展清单：库/教程/课程/基准**
 

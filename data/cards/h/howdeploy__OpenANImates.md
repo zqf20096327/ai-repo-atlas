@@ -1,6 +1,6 @@
 # howdeploy/OpenANImates
 
-⭐ 10 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/howdeploy/OpenANImates) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/howdeploy/OpenANImates) · 组织维护
 
 **本地优先的开源 3D AI 陪伴引擎，桌面/CLI/Telegram 多端运行**
 

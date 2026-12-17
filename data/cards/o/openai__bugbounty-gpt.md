@@ -1,6 +1,6 @@
 # openai/bugbounty-gpt
 
-⭐ 61 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/openai/bugbounty-gpt) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/openai/bugbounty-gpt) · 组织维护
 
 **用 GPT 自动分类与处理 BugCrowd 漏洞赏金提交的系统**
 

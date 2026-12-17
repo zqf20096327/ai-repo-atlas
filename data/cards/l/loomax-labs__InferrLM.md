@@ -1,6 +1,6 @@
 # loomax-labs/InferrLM
 
-⭐ 116 · TypeScript · AGPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/loomax-labs/InferrLM) · 组织维护 · 中文 README
+⭐ 117 · TypeScript · AGPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/loomax-labs/InferrLM) · 组织维护 · 中文 README
 
 **手机上本地运行 LLM 并充当局域网服务器的 AI 应用**
 

@@ -1,6 +1,6 @@
 # navbytes/pi-context-tree
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/navbytes/pi-context-tree) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/navbytes/pi-context-tree) · 个人维护
 
 **为 pi 编码代理提供 git 式上下文分支/合并/裁剪与会话面板**
 

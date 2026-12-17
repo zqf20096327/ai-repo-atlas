@@ -1,6 +1,6 @@
 # estatic/rustmad
 
-⭐ 10 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/estatic/rustmad) · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/estatic/rustmad) · 个人维护 · 中文 README
 
 **自托管离线知识库+本地 AI 助手：RAG 问答带出处**
 

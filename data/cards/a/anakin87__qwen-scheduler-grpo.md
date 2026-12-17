@@ -1,6 +1,6 @@
 # anakin87/qwen-scheduler-grpo
 
-⭐ 273 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/anakin87/qwen-scheduler-grpo) · 个人维护
+⭐ 274 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/anakin87/qwen-scheduler-grpo) · 个人维护
 
 **用 GRPO 训练 Qwen 模型从事件与优先级生成日程的实验仓库**
 

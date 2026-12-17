@@ -1,6 +1,6 @@
 # janosh/awesome-normalizing-flows
 
-⭐ 1,647 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/janosh/awesome-normalizing-flows) · 个人维护
+⭐ 1,648 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/janosh/awesome-normalizing-flows) · 个人维护
 
 **归一化流学习资源清单：论文、应用、视频、软件包汇总**
 

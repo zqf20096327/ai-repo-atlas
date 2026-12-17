@@ -1,6 +1,6 @@
 # yichen11818/pagevm
 
-⭐ 6 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yichen11818/pagevm) · [官网](https://yichen11818.github.io/pagevm/) · 个人维护 · 中文 README
+⭐ 7 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yichen11818/pagevm) · [官网](https://yichen11818.github.io/pagevm/) · 个人维护 · 中文 README
 
 **为 LLM/Agent 提供零分块零向量无损知识索引的 Rust 工具与 MCP 服务器**
 

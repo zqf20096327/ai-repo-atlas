@@ -1,6 +1,6 @@
 # dirmacs/daedra
 
-⭐ 19 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/dirmacs/daedra) · [官网](https://dirmacs.github.io/daedra/) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/dirmacs/daedra) · [官网](https://dirmacs.github.io/daedra/) · 个人维护
 
 **给 AI agent 用的 Rust 网页搜索 MCP 服务器，14 个免钥后端**
 

@@ -1,6 +1,6 @@
 # 0xethanq/astra-quant-agent
 
-⭐ 435 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护
+⭐ 434 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护
 
 **自托管的 OKX V5 永续合约 AI 量化决策与执行终端**
 

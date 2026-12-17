@@ -1,6 +1,6 @@
 # TencentCloudBase/cloudbase-agent-ui
 
-⭐ 98 · JavaScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/TencentCloudBase/cloudbase-agent-ui) · [官网](https://docs.cloudbase.net/ai/quickstart) · 组织维护 · 中文 README
+⭐ 97 · JavaScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/TencentCloudBase/cloudbase-agent-ui) · [官网](https://docs.cloudbase.net/ai/quickstart) · 组织维护 · 中文 README
 
 **微信小程序 AI 对话 UI 组件：开箱即用接入大模型与 Agent**
 

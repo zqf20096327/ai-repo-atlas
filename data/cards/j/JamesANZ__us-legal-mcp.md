@@ -1,6 +1,6 @@
 # JamesANZ/us-legal-mcp
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JamesANZ/us-legal-mcp) · [官网](https://glama.ai/mcp/servers/@JamesANZ/us-legal-mcp) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JamesANZ/us-legal-mcp) · [官网](https://glama.ai/mcp/servers/@JamesANZ/us-legal-mcp) · 个人维护
 
 **向 AI 工作流提供美国法律检索的 MCP 服务器**
 

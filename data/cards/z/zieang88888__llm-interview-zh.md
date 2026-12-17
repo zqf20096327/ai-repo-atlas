@@ -1,6 +1,6 @@
 # zieang88888/llm-interview-zh
 
-⭐ 15 · MIT · 推送 2026-10-05 · [GitHub](https://github.com/zieang88888/llm-interview-zh) · 个人维护 · 中文 README
+⭐ 16 · MIT · 推送 2026-10-05 · [GitHub](https://github.com/zieang88888/llm-interview-zh) · 个人维护 · 中文 README
 
 **面向算法岗求职者的中文大模型面试题库（100+ 问）**
 

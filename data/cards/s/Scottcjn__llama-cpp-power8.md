@@ -1,6 +1,6 @@
 # Scottcjn/llama-cpp-power8
 
-⭐ 124 · C · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Scottcjn/llama-cpp-power8) · [官网](https://rustchain.org) · 个人维护
+⭐ 124 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Scottcjn/llama-cpp-power8) · [官网](https://rustchain.org) · 个人维护
 
 **为 IBM POWER8 服务器提供 llama.cpp LLM 推理优化补丁集**
 

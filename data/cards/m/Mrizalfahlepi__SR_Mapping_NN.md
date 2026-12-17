@@ -1,6 +1,6 @@
 # Mrizalfahlepi/SR_Mapping_NN
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/Mrizalfahlepi/SR_Mapping_NN) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/Mrizalfahlepi/SR_Mapping_NN) · 个人维护
 
 **用 XGBoost 分类器过滤 XAUUSD 交易入场信号的 ML 项目**
 

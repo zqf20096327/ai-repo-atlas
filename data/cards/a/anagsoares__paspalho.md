@@ -1,6 +1,6 @@
 # anagsoares/paspalho
 
-⭐ 7 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/anagsoares/paspalho) · [官网](https://instagram.com/ana.gsoares) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向非程序员的 Claude Code 技能：调查社交媒体攻击性评论并生成视觉报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # microsoft/agentic-sdlc-starter
 
-⭐ 26 · Shell · 推送 2026-04-08 · [GitHub](https://github.com/microsoft/agentic-sdlc-starter) · 组织维护
+⭐ 27 · Shell · 推送 2026-04-08 · [GitHub](https://github.com/microsoft/agentic-sdlc-starter) · 组织维护
 
 **规范驱动的 AI 辅助软件开发参考架构（5 步流水线）**
 

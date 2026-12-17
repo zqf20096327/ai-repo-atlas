@@ -1,6 +1,6 @@
 # DocZbs/ShallowTraining
 
-⭐ 4 · Python · 推送 2026-12-13 · [GitHub](https://github.com/DocZbs/ShallowTraining) · [官网](https://doczbs.github.io/ShallowTraining/) · 组织维护
+⭐ 4 · Python · 推送 2026-12-17 · [GitHub](https://github.com/DocZbs/ShallowTraining) · [官网](https://doczbs.github.io/ShallowTraining/) · 组织维护
 
 **复现 Looped 模型浅层奖励微调研究的训练评测代码**
 

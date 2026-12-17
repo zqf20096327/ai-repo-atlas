@@ -1,6 +1,6 @@
 # AKSarav/pdfstract
 
-⭐ 157 · Python · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/AKSarav/pdfstract) · [官网](https://pdfstract.com) · 个人维护
+⭐ 156 · Python · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/AKSarav/pdfstract) · [官网](https://pdfstract.com) · 个人维护
 
 **面向 RAG 流水线的 PDF 抽取/分块/嵌入统一层**
 

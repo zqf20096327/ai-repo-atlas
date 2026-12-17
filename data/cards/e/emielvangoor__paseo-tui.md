@@ -1,6 +1,6 @@
 # emielvangoor/paseo-tui
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/emielvangoor/paseo-tui) · 个人维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/emielvangoor/paseo-tui) · 个人维护
 
 **在终端运行并操控 Paseo 编码代理的键盘优先 TUI 客户端**
 

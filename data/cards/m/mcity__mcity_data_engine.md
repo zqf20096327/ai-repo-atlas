@@ -1,6 +1,6 @@
 # mcity/mcity_data_engine
 
-⭐ 23 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mcity/mcity_data_engine) · [官网](https://mcity.umich.edu/what-we-do/data-for-ai/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mcity/mcity_data_engine) · [官网](https://mcity.umich.edu/what-we-do/data-for-ai/) · 组织维护
 
 **面向交通领域视觉 AI 的数据整理与模型迭代训练框架**
 

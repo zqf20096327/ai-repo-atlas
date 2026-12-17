@@ -1,6 +1,6 @@
 # synthetic-recon/pi-fusion
 
-⭐ 56 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 组织维护
 
 **pi 编码助手的扩展：多模型合议评审后由主模型作答**
 

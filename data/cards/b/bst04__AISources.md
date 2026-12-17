@@ -1,6 +1,6 @@
 # bst04/AISources
 
-⭐ 25 · 推送 2026-12-01 · [GitHub](https://github.com/bst04/AISources) · [官网](https://brunoooost.github.io/AISources/) · 个人维护
+⭐ 26 · 推送 2026-12-01 · [GitHub](https://github.com/bst04/AISources) · [官网](https://brunoooost.github.io/AISources/) · 个人维护
 
 **AI 工具与资源汇总清单：按 7 个类别收录工具**
 

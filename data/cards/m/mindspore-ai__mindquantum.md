@@ -1,6 +1,6 @@
 # mindspore-ai/mindquantum
 
-⭐ 105 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/mindspore-ai/mindquantum) · [官网](https://gitee.com/mindspore/mindquantum) · 组织维护 · 中文 README
+⭐ 105 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mindspore-ai/mindquantum) · [官网](https://gitee.com/mindspore/mindquantum) · 组织维护 · 中文 README
 
 **面向科研与教学的量子机器学习框架：构建与训练量子神经网络**
 

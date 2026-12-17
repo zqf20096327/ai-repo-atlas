@@ -1,6 +1,6 @@
 # Skyvern-AI/skyvern
 
-⭐ 23,692 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Skyvern-AI/skyvern) · [官网](https://www.skyvern.com) · 组织维护
+⭐ 23,706 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Skyvern-AI/skyvern) · [官网](https://www.skyvern.com) · 组织维护
 
 **用 LLM 和视觉驱动浏览器自动化工作流的工具与 SDK**
 

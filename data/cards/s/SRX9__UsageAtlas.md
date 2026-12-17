@@ -1,6 +1,6 @@
 # SRX9/UsageAtlas
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SRX9/UsageAtlas) · [官网](https://usageatlas.com/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SRX9/UsageAtlas) · [官网](https://usageatlas.com/) · 个人维护
 
 **跨 14 种 AI 编码工具的用量与额度桌面监控面板**
 

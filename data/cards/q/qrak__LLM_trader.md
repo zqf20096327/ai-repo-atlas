@@ -1,6 +1,6 @@
 # qrak/LLM_trader
 
-⭐ 143 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/qrak/LLM_trader) · [官网](https://semanticsignal.qrak.org) · 个人维护 · 中文 README
+⭐ 143 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/qrak/LLM_trader) · [官网](https://semanticsignal.qrak.org) · 个人维护 · 中文 README
 
 **公开实盘模拟账本的 LLM 加密货币交易 agent**
 

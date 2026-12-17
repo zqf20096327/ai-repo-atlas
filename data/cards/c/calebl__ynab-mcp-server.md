@@ -1,6 +1,6 @@
 # calebl/ynab-mcp-server
 
-⭐ 175 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/calebl/ynab-mcp-server) · [官网](https://www.npmjs.com/package/ynab-mcp-server) · 个人维护
+⭐ 176 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/calebl/ynab-mcp-server) · [官网](https://www.npmjs.com/package/ynab-mcp-server) · 个人维护
 
 **YNAB 预算的自托管 MCP 服务器：让 AI 助手查询与操作个人预算**
 

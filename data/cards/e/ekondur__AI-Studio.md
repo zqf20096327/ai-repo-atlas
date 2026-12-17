@@ -1,6 +1,6 @@
 # ekondur/AI-Studio
 
-⭐ 52 · C# · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
+⭐ 52 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
 
 **给 VS2022 开发者的右键 AI 编码助手扩展**
 

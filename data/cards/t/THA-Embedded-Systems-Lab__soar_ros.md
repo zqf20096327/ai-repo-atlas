@@ -1,6 +1,6 @@
 # THA-Embedded-Systems-Lab/soar_ros
 
-⭐ 22 · C++ · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/THA-Embedded-Systems-Lab/soar_ros) · [官网](https://tha-embedded-systems-lab.github.io/soar_ros/) · 组织维护
+⭐ 22 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/THA-Embedded-Systems-Lab/soar_ros) · [官网](https://tha-embedded-systems-lab.github.io/soar_ros/) · 组织维护
 
 **将 Soar 认知架构接入 ROS 2 的接口包**
 

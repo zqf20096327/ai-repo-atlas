@@ -1,6 +1,6 @@
 # Jolanoff/goated-prompter
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Jolanoff/goated-prompter) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Jolanoff/goated-prompter) · 个人维护
 
 **本地提示词工作台：为图像/视频模型生成可复制提示词**
 

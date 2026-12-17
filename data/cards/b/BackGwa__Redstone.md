@@ -1,6 +1,6 @@
 # BackGwa/Redstone
 
-⭐ 39 · TypeScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/BackGwa/Redstone) · [官网](https://www.npmjs.com/package/opencode-redstone) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/BackGwa/Redstone) · [官网](https://www.npmjs.com/package/opencode-redstone) · 个人维护
 
 **面向 Minecraft 插件开发的 Opencode 多智能体系统**
 

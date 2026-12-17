@@ -1,6 +1,6 @@
 # lucidrains/SAC-pytorch
 
-⭐ 73 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lucidrains/SAC-pytorch) · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucidrains/SAC-pytorch) · 个人维护
 
 **Soft Actor-Critic 强化学习算法的 PyTorch 实现**
 

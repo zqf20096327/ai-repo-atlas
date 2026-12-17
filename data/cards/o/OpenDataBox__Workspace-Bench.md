@@ -1,6 +1,6 @@
 # OpenDataBox/Workspace-Bench
 
-⭐ 91 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/OpenDataBox/Workspace-Bench) · [官网](https://workspace-bench.github.io) · 组织维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/OpenDataBox/Workspace-Bench) · [官网](https://workspace-bench.github.io) · 组织维护 · 中文 README
 
 **评测 AI agent 在大规模文件依赖工作区任务上的基准**
 

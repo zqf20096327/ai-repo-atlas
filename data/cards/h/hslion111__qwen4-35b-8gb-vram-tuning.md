@@ -1,6 +1,6 @@
 # hslion111/qwen4-35b-8gb-vram-tuning
 
-⭐ 5 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hslion111/qwen4-35b-8gb-vram-tuning) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hslion111/qwen4-35b-8gb-vram-tuning) · 个人维护 · 中文 README
 
 **8GB 显存笔记本跑 Qwen4-35B 的调参教程与基准报告**
 

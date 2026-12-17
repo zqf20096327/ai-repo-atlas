@@ -1,6 +1,6 @@
 # GentlemanHu/Tabby-MCP
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/GentlemanHu/Tabby-MCP) · [官网](https://www.npmjs.com/package/tabby-mcp-server) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GentlemanHu/Tabby-MCP) · [官网](https://www.npmjs.com/package/tabby-mcp-server) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 接口控制 Tabby 终端的插件**
 

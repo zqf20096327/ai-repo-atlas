@@ -1,6 +1,6 @@
 # opentron-it-com/OpenTron
 
-⭐ 18 · Java · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/opentron-it-com/OpenTron) · [官网](https://opentron.it.com/) · 个人维护
+⭐ 18 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/opentron-it-com/OpenTron) · [官网](https://opentron.it.com/) · 个人维护
 
 **Java 21 多智能体编排引擎，面向企业级自主工作流**
 

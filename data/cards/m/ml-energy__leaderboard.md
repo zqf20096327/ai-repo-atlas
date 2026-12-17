@@ -1,6 +1,6 @@
 # ml-energy/leaderboard
 
-⭐ 14 · TypeScript · 推送 2026-09-23 · [GitHub](https://github.com/ml-energy/leaderboard) · [官网](https://ml.energy/leaderboard) · 组织维护
+⭐ 15 · TypeScript · 推送 2026-09-23 · [GitHub](https://github.com/ml-energy/leaderboard) · [官网](https://ml.energy/leaderboard) · 组织维护
 
 **展示生成式 AI 模型能耗基准测试结果的网页排行榜源码**
 

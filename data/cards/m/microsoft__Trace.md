@@ -1,6 +1,6 @@
 # microsoft/Trace
 
-⭐ 769 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/microsoft/Trace) · [官网](https://microsoft.github.io/Trace/) · 组织维护
+⭐ 770 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/microsoft/Trace) · [官网](https://microsoft.github.io/Trace/) · 组织维护
 
 **用自然语言反馈端到端优化 AI Agent 的 Python 库**
 

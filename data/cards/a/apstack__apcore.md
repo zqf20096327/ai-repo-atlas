@@ -1,6 +1,6 @@
 # apstack/apcore
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
+⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
 
 **供 agent 与代码调用的应用能力治理微框架**
 

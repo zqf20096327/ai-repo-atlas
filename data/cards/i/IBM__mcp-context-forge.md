@@ -1,6 +1,6 @@
 # IBM/mcp-context-forge
 
-⭐ 5,010 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IBM/mcp-context-forge) · [官网](https://ibm.github.io/mcp-context-forge/) · 组织维护
+⭐ 5,026 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/IBM/mcp-context-forge) · [官网](https://ibm.github.io/mcp-context-forge/) · 组织维护
 
 **面向 AI 团队的 MCP/A2A/REST 网关与注册中心**
 

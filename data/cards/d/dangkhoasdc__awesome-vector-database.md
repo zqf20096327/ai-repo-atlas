@@ -1,6 +1,6 @@
 # dangkhoasdc/awesome-vector-database
 
-⭐ 363 · CC0-1.0 · 推送 2026-11-06 · [GitHub](https://github.com/dangkhoasdc/awesome-vector-database) · 个人维护
+⭐ 364 · CC0-1.0 · 推送 2026-11-06 · [GitHub](https://github.com/dangkhoasdc/awesome-vector-database) · 个人维护
 
 **向量数据库与向量检索领域资源的策展清单**
 

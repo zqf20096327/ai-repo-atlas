@@ -1,6 +1,6 @@
 # Djdefrag/RealScaler
 
-⭐ 434 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/Djdefrag/RealScaler) · 个人维护
+⭐ 435 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/Djdefrag/RealScaler) · 个人维护
 
 **Windows 图像/视频 AI 超分应用（Real-ESRGAN）**
 

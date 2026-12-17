@@ -1,6 +1,6 @@
 # madarco/ragrabbit
 
-⭐ 136 · TypeScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/madarco/ragrabbit) · [官网](https://ragrabbit.com) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/madarco/ragrabbit) · [官网](https://ragrabbit.com) · 个人维护
 
 **自托管网站 AI 搜索与 LLMs.txt 生成应用**
 

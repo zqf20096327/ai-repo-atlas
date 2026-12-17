@@ -1,6 +1,6 @@
 # Aprilming/maiknote
 
-⭐ 42 · Vue · GPL-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Aprilming/maiknote) · [官网](https://maiknote.91kfc.vip/) · 个人维护 · 中文 README
+⭐ 41 · Vue · GPL-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Aprilming/maiknote) · [官网](https://maiknote.91kfc.vip/) · 个人维护 · 中文 README
 
 **macOS 原生 AI Markdown 悬浮便签应用**
 

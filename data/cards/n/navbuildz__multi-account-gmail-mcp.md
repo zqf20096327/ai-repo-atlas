@@ -1,6 +1,6 @@
 # navbuildz/multi-account-gmail-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/navbuildz/multi-account-gmail-mcp) · [官网](https://multi-account-gmail-mcp.vercel.app) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/navbuildz/multi-account-gmail-mcp) · [官网](https://multi-account-gmail-mcp.vercel.app) · 组织维护
 
 **多账号 Gmail MCP 服务器：让 AI 客户端统一读写管理多个邮箱**
 

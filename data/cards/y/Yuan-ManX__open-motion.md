@@ -1,6 +1,6 @@
 # Yuan-ManX/open-motion
 
-⭐ 273 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Yuan-ManX/open-motion) · [官网](https://yuan-manx.github.io/open-motion/) · 个人维护 · 中文 README
+⭐ 274 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Yuan-ManX/open-motion) · [官网](https://yuan-manx.github.io/open-motion/) · 个人维护 · 中文 README
 
 **开源 AI 动效编辑器：用描述生成可逐帧编辑的动画**
 

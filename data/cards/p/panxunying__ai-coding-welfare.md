@@ -1,6 +1,6 @@
 # panxunying/ai-coding-welfare
 
-⭐ 1,593 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
+⭐ 1,638 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex 用户汇总免费 API 中转站额度的导航清单**
 

@@ -1,6 +1,6 @@
 # davertor/take-notes
 
-⭐ 20 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/davertor/take-notes) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/davertor/take-notes) · 个人维护
 
 **把视频/文章/论文/仓库转成教学式学习笔记的 Agent 技能**
 

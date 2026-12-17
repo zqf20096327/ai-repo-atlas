@@ -1,10 +1,10 @@
 # wangzan101/Mika
 
-⭐ 11,469 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wangzan101/Mika) · [官网](https://mikaphone.com) · 个人维护 · 中文 README
+⭐ 11,625 · Kotlin · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/wangzan101/Mika) · [官网](https://mikaphone.com) · 个人维护 · 中文 README
 
-**Android 端手机 AI 助手：一句话代替你操作应用与网页**
+**Android 端侧 AI 助手：代你操作应用与网页完成任务**
 
-运行在 Android 手机上的设备端 AI agent：通过后台屏幕操作任意应用与网页（无需逐应用集成、无需 root）、执行 Python/Node/shell 沙箱任务、生成图像与视频、接打电话并读写手机数据。模型由用户自带 API key 或账号登录，Mika 本体不含服务器，数据留在手机上。以单个 APK 分发；操作手机应用需无线调试配对，Linux 沙箱需 arm64 设备。
+运行在 Android 手机上的端侧 AI agent，通过读取屏幕、点击按钮的方式操作任意应用与网站，无需按应用单独适配。核心机制是独立后台屏幕执行（不打扰前台使用）、无根权限、无 Mika 服务器（数据留在手机，仅调用用户自选的模型）。功能覆盖应用操作、后台浏览、Python/Linux 沙箱、图像视频生成、AI 接打电话、手机数据读写与定时自动化；任务完成可沉淀为技能，支持 MCP 扩展与从微信/飞书/电脑端 AI 下发任务。模型按用户自有 API key 计费，Mika 本体免费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 后台屏幕操作任意应用与网页，无逐应用集成
-- 每会话一个 Linux 沙箱，可运行 Python/Node/shell
-- 记忆偏好并将完成的任务转为可复用技能
-- 支持多家模型预设及任意 OpenAI 兼容端点
+- 后台屏幕操作任意应用与网页，无需 root、无需按应用集成
+- 内置 Linux 沙箱运行 Python/Node/shell，支持文件与图表处理
+- AI 接打电话并生成摘要与待办，支持定时任务与偏好记忆
+- 支持 MCP 扩展，可被豆包、Manus、Claude Code 等外部 AI 调用
 
 ## 适用场景
 
-- 一句话完成外卖下单前的比价与整理
-- 从微信或飞书远程给手机下发任务并取回结果
-- 设置每日定时自动化任务（签到、issue 排序等）
-- 通话代接并生成摘要与待办
+- 一句话让 AI 在手机上比价、下单、存地点等日常操作
+- 自动整理聊天记录、账单截图并生成图表或表格
+- 设置每日定时任务（签到、查 issue 并排序）
+- 把手机操作能力通过 MCP 暴露给其他 AI 产品调用
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `视频生成` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.**
 > L23:  🔒 Your data stays on your phone No Mika server; it talks only to the model you pick
-> L114: Presets for DeepSeek, 通义千问, 阿里云百炼 Token Plan, Kimi, 智谱, 智谱 Coding Plan, 硅基流动, 火山方舟, 火山方舟 Coding Plan, 火山方舟 Agent P
+> L123: Presets for DeepSeek, 通义千问, 阿里云百炼 Token Plan, Kimi, 智谱, 智谱 Coding Plan, 硅基流动, 火山方舟, 火山方舟 Coding Plan, 火山方舟 Agent P
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `650384372b83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dda0d664d4ed` · [字段定义](../../DATASET.md)*

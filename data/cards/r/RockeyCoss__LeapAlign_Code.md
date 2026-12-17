@@ -1,6 +1,6 @@
 # RockeyCoss/LeapAlign_Code
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/RockeyCoss/LeapAlign_Code) · [官网](https://arxiv.org/abs/2604.15311) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/RockeyCoss/LeapAlign_Code) · [官网](https://arxiv.org/abs/2604.15311) · 组织维护
 
 **流匹配模型的后训练对齐方法：构建两步轨迹优化任意生成步**
 

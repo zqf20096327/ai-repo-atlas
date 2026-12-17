@@ -1,6 +1,6 @@
 # haroldadmin/fastify-mcp
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/haroldadmin/fastify-mcp) · [官网](https://www.npmjs.com/package/fastify-mcp) · 个人维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/haroldadmin/fastify-mcp) · [官网](https://www.npmjs.com/package/fastify-mcp) · 个人维护
 
 **Fastify 插件：在 Fastify 应用中运行 MCP 服务器**
 

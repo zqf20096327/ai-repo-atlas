@@ -1,6 +1,6 @@
 # GStaaaaa/ComfyUI-Gaoshang-Pose
 
-⭐ 26 · JavaScript · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/GStaaaaa/ComfyUI-Gaoshang-Pose) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/GStaaaaa/ComfyUI-Gaoshang-Pose) · 个人维护 · 中文 README
 
 **ComfyUI 多人姿势编辑器节点：1–9 人独立摆姿接入 Qwen 图像编辑**
 

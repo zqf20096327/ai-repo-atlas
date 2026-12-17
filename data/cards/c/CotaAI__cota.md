@@ -1,6 +1,6 @@
 # CotaAI/cota
 
-⭐ 32 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CotaAI/cota) · [官网](https://cotaai.github.io/cota/) · 组织维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CotaAI/cota) · [官网](https://cotaai.github.io/cota/) · 组织维护 · 中文 README
 
 **面向开发者的对话式 Bot 开发与部署平台**
 

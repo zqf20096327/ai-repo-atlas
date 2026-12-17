@@ -1,6 +1,6 @@
 # zexadev/gemini-web2api-go
 
-⭐ 1,278 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zexadev/gemini-web2api-go) · 个人维护 · 中文 README
+⭐ 1,295 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zexadev/gemini-web2api-go) · 个人维护 · 中文 README
 
 **自托管反代：把 Gemini 网页端变成 OpenAI 兼容 API，无需 Google API key**
 

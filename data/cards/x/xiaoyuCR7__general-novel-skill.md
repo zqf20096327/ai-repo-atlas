@@ -1,6 +1,6 @@
 # xiaoyuCR7/general-novel-skill
 
-⭐ 22 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xiaoyuCR7/general-novel-skill) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xiaoyuCR7/general-novel-skill) · 个人维护 · 中文 README
 
 **给网文作者的 AI 写作 skill：长篇事务追踪与去 AI 味闸门**
 

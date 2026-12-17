@@ -1,6 +1,6 @@
 # nMaroulis/sibyl
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nMaroulis/sibyl) · [官网](https://nmaroulis.github.io/sibyl/) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nMaroulis/sibyl) · [官网](https://nmaroulis.github.io/sibyl/) · 个人维护
 
 **本地运行的加密资产工作区：账户、研究、交易与 AI 代理团队**
 

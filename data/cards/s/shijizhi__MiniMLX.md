@@ -1,6 +1,6 @@
 # shijizhi/MiniMLX
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/shijizhi/MiniMLX) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **在 Apple Silicon Mac 上运行与服务 MLX 模型的原生应用**
 
@@ -11,7 +11,7 @@ MiniMLX 是一款原生 macOS 应用，将 MLX 格式模型的搜索下载、本
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Renumics/mesh2vec
 
-⭐ 17 · KFramework · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Renumics/mesh2vec) · 组织维护
+⭐ 17 · KFramework · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Renumics/mesh2vec) · 组织维护
 
 **将 LS-DYNA CAE 网格数据转为等长单元特征向量供机器学习使用**
 

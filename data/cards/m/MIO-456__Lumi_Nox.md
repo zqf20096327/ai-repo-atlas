@@ -1,6 +1,6 @@
 # MIO-456/Lumi_Nox
 
-⭐ 256 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MIO-456/Lumi_Nox) · [官网](https://space.bilibili.com/544387533) · 个人维护 · 中文 README
+⭐ 264 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MIO-456/Lumi_Nox) · [官网](https://space.bilibili.com/544387533) · 个人维护 · 中文 README
 
 **双 AI VTuber 共同主持直播的实时调度引擎与编排核心**
 

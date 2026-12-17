@@ -1,6 +1,6 @@
 # JawherKl/rag-explained
 
-⭐ 20 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/JawherKl/rag-explained) · [官网](https://www.pinecone.io/learn/retrieval-augmented-generation/) · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/JawherKl/rag-explained) · [官网](https://www.pinecone.io/learn/retrieval-augmented-generation/) · 个人维护
 
 **RAG 原理与组件的科普教程文档**
 

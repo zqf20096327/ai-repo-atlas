@@ -1,6 +1,6 @@
 # bing-xu-graphics/light_transformer
 
-⭐ 21 · Python · 推送 2026-10-16 · [GitHub](https://github.com/bing-xu-graphics/light_transformer) · [官网](https://bingxu.tech/projects/2026_lighttransformer/page.html) · 组织维护
+⭐ 22 · Python · 推送 2026-10-16 · [GitHub](https://github.com/bing-xu-graphics/light_transformer) · [官网](https://bingxu.tech/projects/2026_lighttransformer/page.html) · 组织维护
 
 **预测全局光照的 3D 光传输嵌入模型（SIGGRAPH 2026 论文代码）**
 

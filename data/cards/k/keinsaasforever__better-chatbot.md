@@ -1,6 +1,6 @@
 # keinsaasforever/better-chatbot
 
-⭐ 1,197 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/keinsaasforever/better-chatbot) · [官网](https://app.keinsaas.com/) · 组织维护
+⭐ 1,198 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/keinsaasforever/better-chatbot) · [官网](https://app.keinsaas.com/) · 组织维护
 
 **自托管的 AI 对话与 agent 工作平台**
 

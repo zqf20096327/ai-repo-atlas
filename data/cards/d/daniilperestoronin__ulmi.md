@@ -1,6 +1,6 @@
 # daniilperestoronin/ulmi
 
-⭐ 4 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/daniilperestoronin/ulmi) · [官网](https://daniilperestoronin.github.io/ulmi/) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/daniilperestoronin/ulmi) · [官网](https://daniilperestoronin.github.io/ulmi/) · 个人维护
 
 **终端里的开源 AI agent：用自然语言写代码与自动化任务**
 

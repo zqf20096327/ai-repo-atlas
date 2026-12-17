@@ -1,6 +1,6 @@
 # stefafafan/jev
 
-⭐ 15 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/stefafafan/jev) · [官网](https://github.com/stefafafan/jev) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stefafafan/jev) · [官网](https://github.com/stefafafan/jev) · 个人维护
 
 **Jev 评估模型的非官方多提供商 Unix 命令行客户端**
 

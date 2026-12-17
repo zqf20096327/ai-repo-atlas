@@ -1,6 +1,6 @@
 # VisActor/skills
 
-⭐ 498 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/VisActor/skills) · [官网](https://www.visactor.com/skills) · 组织维护 · 中文 README
+⭐ 498 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/VisActor/skills) · [官网](https://www.visactor.com/skills) · 组织维护 · 中文 README
 
 **为 Claude Code 等智能体提供图表、数据故事与海报生成的技能集**
 

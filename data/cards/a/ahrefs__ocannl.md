@@ -1,6 +1,6 @@
 # ahrefs/ocannl
 
-⭐ 119 · OCaml · BSD-2-Clause · 推送 2026-12-12 · [GitHub](https://github.com/ahrefs/ocannl) · [官网](https://ahrefs.github.io/ocannl/docs/) · 组织维护
+⭐ 120 · OCaml · BSD-2-Clause · 推送 2026-12-17 · [GitHub](https://github.com/ahrefs/ocannl) · [官网](https://ahrefs.github.io/ocannl/docs/) · 组织维护
 
 **OCaml 从零编译的深度学习框架：自动微分+形状推断**
 

@@ -1,6 +1,6 @@
 # surya-koritala/Glyd
 
-⭐ 184 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
+⭐ 184 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
 
 **本地/多卡服务器上跑开源 LLM 的 Rust 推理引擎，带无损压缩**
 

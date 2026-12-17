@@ -1,6 +1,6 @@
 # hbldh/skboost
 
-⭐ 14 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/hbldh/skboost) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hbldh/skboost) · 个人维护
 
 **兼容 scikit-learn 的 boosting 算法库，含 MILBoost**
 

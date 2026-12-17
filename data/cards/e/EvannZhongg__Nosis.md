@@ -1,6 +1,6 @@
 # EvannZhongg/Nosis
 
-⭐ 129 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/EvannZhongg/Nosis) · 个人维护 · 中文 README
+⭐ 129 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EvannZhongg/Nosis) · 个人维护 · 中文 README
 
 **本地优先的个人 agent 应用：桌面/TUI/飞书三端访问**
 

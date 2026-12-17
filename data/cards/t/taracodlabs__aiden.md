@@ -1,6 +1,6 @@
 # taracodlabs/aiden
 
-⭐ 917 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/taracodlabs/aiden) · [官网](https://aiden.taracod.com) · 个人维护
+⭐ 919 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/taracodlabs/aiden) · [官网](https://aiden.taracod.com) · 个人维护
 
 **个人开发的自主 AI agent 运行时：跨文件/终端/浏览器执行多步任务**
 

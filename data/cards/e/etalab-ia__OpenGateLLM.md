@@ -1,6 +1,6 @@
 # etalab-ia/OpenGateLLM
 
-⭐ 224 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/etalab-ia/OpenGateLLM) · 组织维护
+⭐ 224 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/etalab-ia/OpenGateLLM) · 组织维护
 
 **面向自托管 LLM 的统一 API 网关：集中接入、安全与治理**
 

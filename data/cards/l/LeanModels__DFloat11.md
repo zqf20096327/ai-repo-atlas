@@ -1,6 +1,6 @@
 # LeanModels/DFloat11
 
-⭐ 674 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/LeanModels/DFloat11) · 组织维护
+⭐ 676 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/LeanModels/DFloat11) · 组织维护
 
 **LLM 与扩散模型的无损压缩推理框架，省约30%显存**
 

@@ -1,6 +1,6 @@
 # Leeseunghun03/DPVI-SLAM
 
-⭐ 4 · C++ · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/Leeseunghun03/DPVI-SLAM) · 个人维护
+⭐ 7 · C++ · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/Leeseunghun03/DPVI-SLAM) · 个人维护
 
 **基于深度 patch 跟踪与回环检测的单目视觉惯性 SLAM**
 

@@ -1,6 +1,6 @@
 # nishant203code/Legal-AI-Assistant-Model-Serving-Deployment
 
-⭐ 14 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/nishant203code/Legal-AI-Assistant-Model-Serving-Deployment) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/nishant203code/Legal-AI-Assistant-Model-Serving-Deployment) · 个人维护
 
 **面向法律从业者的文档分析、问答与合同起草 AI 助手**
 

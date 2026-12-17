@@ -1,6 +1,6 @@
 # wrufeger/agentic-coding-template
 
-⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wrufeger/agentic-coding-template) · [官网](https://wrufeger.github.io/agentic-coding-template-docs/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wrufeger/agentic-coding-template) · [官网](https://wrufeger.github.io/agentic-coding-template-docs/) · 个人维护
 
 **AI 编码助手的项目模板：规则、技能、子代理与强制钩子**
 

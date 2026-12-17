@@ -1,6 +1,6 @@
 # dekrezz/FreeDeepseekAPI
 
-⭐ 57 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/dekrezz/FreeDeepseekAPI) · 个人维护
+⭐ 58 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/dekrezz/FreeDeepseekAPI) · 个人维护
 
 **把免费 DeepSeek 网页账号转成本地 OpenAI 兼容 API 的代理工具**
 

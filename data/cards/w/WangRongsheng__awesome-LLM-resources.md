@@ -1,6 +1,6 @@
 # WangRongsheng/awesome-LLM-resources
 
-⭐ 9,205 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/WangRongsheng/awesome-LLM-resources) · 个人维护 · 中文 README
+⭐ 9,210 · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/WangRongsheng/awesome-LLM-resources) · 个人维护 · 中文 README
 
 **LLM 学习与开发资源的持续更新汇总清单**
 

@@ -1,6 +1,6 @@
 # irahardianto/qurio
 
-⭐ 18 · Go · MIT · 推送 2026-02-15 · [GitHub](https://github.com/irahardianto/qurio) · 个人维护
+⭐ 17 · Go · MIT · 推送 2026-02-15 · [GitHub](https://github.com/irahardianto/qurio) · 个人维护
 
 **自托管 RAG 引擎：为 AI 编程助手提供有据可查的文档上下文**
 

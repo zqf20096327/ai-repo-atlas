@@ -1,10 +1,10 @@
 # ultralytics/yolov5
 
-⭐ 58,379 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
+⭐ 58,380 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
 
-**基于 PyTorch 的目标检测/分割/分类模型库**
+**为开发者提供 PyTorch 实现的目标检测/实例分割/分类模型**
 
-Ultralytics 提供的计算机视觉模型仓库，基于 PyTorch 实现，支持目标检测、实例分割与图像分类任务。提供 detect.py/train.py 脚本、PyTorch Hub 推理接口、COCO 预训练权重（n/s/m/l/x 多规格）与导出功能（ONNX、TensorRT、TFLite、CoreML）。安装需 Python>=3.8 与 PyTorch>=1.8，通过 git clone 获取。README 另提示新版 ultralytics 包含更多任务与统一接口。
+Ultralytics 基于 PyTorch 的 YOLOv5 视觉模型库：提供目标检测、实例分割与图像分类的训练与推理。内置 detect.py 推理脚本（支持摄像头等来源）、train.py 训练脚本、PyTorch Hub 加载方式，COCO 预训练权重（n/s/m/l/x 及 P6、-seg 系列）自动下载；支持导出 ONNX、TensorRT、CoreML、TFLite 等部署格式，含多 GPU DDP 训练、TTA、模型剪枝等教程。Python>=3.8、PyTorch>=1.8 环境下 git clone 安装。
 
 ## 筛选速览
 
@@ -26,17 +26,16 @@ Ultralytics 提供的计算机视觉模型仓库，基于 PyTorch 实现，支�
 
 ## 能力要点
 
-- 提供 10 种 COCO 预训练检测权重（n 到 x6）及 5 种分割权重
-- detect.py 支持摄像头等多种输入源，模型自动下载
-- export.py 导出 ONNX FP32 / TensorRT FP16 等部署格式
-- 支持多 GPU 训练、AutoBatch、TTA、模型剪枝与集成
+- 目标检测、实例分割、图像分类的训练与推理
+- COCO 预训练权重（n/s/m/l/x、P6、-seg）自动下载
+- 模型导出 TFLite/ONNX/CoreML/TensorRT 部署格式
+- detect.py 支持摄像头等多种输入源，PyTorch Hub 集成
 
 ## 适用场景
 
-- 在自己的数据集上训练目标检测或实例分割模型
-- 用 detect.py 对图像或视频流做检测推理
-- 将训练好的模型导出为 ONNX/TensorRT 用于部署
-- 在 NVIDIA Jetson 设备上部署检测模型
+- 在自己的数据集上训练目标检测模型
+- 对图片或摄像头视频流做实时检测
+- 将模型导出为 ONNX/TensorRT 部署到边缘设备
 
 ## 场景标签
 
@@ -45,7 +44,8 @@ Ultralytics 提供的计算机视觉模型仓库，基于 PyTorch 实现，支�
 ## 证据(README 行号)
 
 > L14: Ultralytics YOLOv5 🚀 is a fast, accurate, and easy-to-use computer vision model developed by Ultralytics. Based on 
-> L85: The commands below demonstrate how to reproduce YOLOv5 COCO dataset results. Both models and datasets are downloade
+> L74: The `detect.py` script runs inference on various sources. It automatically downloads models from the latest YOLOv5 
+> L102: - **Model Export (TFLite, ONNX, CoreML, TensorRT)** 🚀: Convert your models to various deployment formats like ONNX
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `cc45405418ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `62847735d462` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # tensorflow/recommenders
 
-⭐ 2,040 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/tensorflow/recommenders) · 组织维护
+⭐ 2,040 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tensorflow/recommenders) · 组织维护
 
 **基于 TensorFlow 的推荐系统模型构建库**
 

@@ -1,6 +1,6 @@
 # wllzhang/WebsiteGPS
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wllzhang/WebsiteGPS) · [官网](https://github.com/wllzhang/WebsiteGPS#readme) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wllzhang/WebsiteGPS) · [官网](https://github.com/wllzhang/WebsiteGPS#readme) · 个人维护 · 中文 README
 
 **为编码 Agent 提供中文网站 DOM 避坑地图与零依赖定位器库**
 

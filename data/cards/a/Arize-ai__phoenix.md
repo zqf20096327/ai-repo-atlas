@@ -1,10 +1,10 @@
 # Arize-ai/phoenix
 
-⭐ 12,684 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护
+⭐ 12,700 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护
 
-**面向 AI 工程团队的 LLM 应用观测与评测平台**
+**给 AI/LLM 应用做追踪、评测与实验的开源可观测平台**
 
-Arize 开源的可自托管 AI 观测平台：基于 OpenTelemetry/OpenInference 对 LLM 应用做运行时追踪，利用 LLM 进行响应与检索评测，提供版本化数据集、实验跟踪、Playground 提示优化与对比、提示版本管理，内置用于调试 trace 与迭代提示的 PXI agent，并可通过 /mcp 端点接入 Claude Code、Cursor 等 MCP 客户端。安装途径包括 pip/conda/uvx、Docker 镜像与 Helm/Kubernetes 部署，另提供 Python 与 TypeScript 客户端、评测、OTel 子包。Arize 另提供托管平台 Arize AX，二者共用同一套 instrumentation。
+Arize 开源的 AI 可观测性平台，面向 LLM 应用开发者提供追踪、评测、数据集管理、实验对比、Playground 调参与 prompt 版本管理。基于 OpenTelemetry/OpenInference 实现，与框架和 LLM 提供商无关，提供 Python/TypeScript 客户端子包。支持 pip/conda/uvx 本地运行，也可经 Docker Hub 镜像与 Helm chart 部署到容器或云端；内置 PXI 调试 agent 与远程 MCP server。托管生产平台由商业产品 Arize AX 提供。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@ Arize 开源的可自托管 AI 观测平台：基于 OpenTelemetry/OpenInference
 ## 能力要点
 
 - 基于 OpenTelemetry 的 LLM 应用运行时追踪
-- 用 LLM 做响应与检索评测（arize-phoenix-evals）
-- 版本化数据集、实验跟踪与 Playground 提示对比
-- Remote MCP Server 支持从 Cursor/Claude Code 查询 traces、datasets、experiments
+- 利用 LLM 做响应与检索评测，支持版本化数据集与实验管理
+- 提供 Python 与 TypeScript 子包（otel/client/evals/cli）
+- 内置 PXI agent 与远程 MCP server，可接入 Claude Code、Cursor 等 MCP 客户端
 
 ## 适用场景
 
-- 追踪并调试 LLM 应用与 agent 的调用链路
-- 对提示、模型与检索变更做实验与评测
-- 自托管部署 LLM 可观测平台
-- 在编码 agent 中直接查询应用的 traces 与数据集
+- 为 LLM 应用接入 OpenTelemetry 追踪并排查调用链问题
+- 对 prompt、模型与检索变更做实验对比与评测
+- 搭建版本化示例数据集用于实验与微调
+- 通过 MCP 在编码 agent 中查询 traces/datasets/experiments
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Arize 开源的可自托管 AI 观测平台：基于 OpenTelemetry/OpenInference
 ## 证据(README 行号)
 
 > L49: Arize Phoenix is Arize's open-source AI observability platform designed for experimentation, evaluation, and troubl
-> L51: - **_Tracing_** - Trace your LLM application's runtime using OpenTelemetry-based instrumentation.
 > L62: Phoenix is vendor and language agnostic with out-of-the-box support for popular frameworks (OpenAI Agents SDK, Clau
+> L139: Phoenix is built on top of OpenTelemetry and is vendor, language, and framework agnostic. For details about tracin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `61f9322b9c40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8b2a598031d3` · [字段定义](../../DATASET.md)*

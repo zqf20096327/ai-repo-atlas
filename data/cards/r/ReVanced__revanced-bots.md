@@ -1,6 +1,6 @@
 # ReVanced/revanced-bots
 
-⭐ 36 · TypeScript · 推送 2026-06-21 · [GitHub](https://github.com/ReVanced/revanced-bots) · [官网](https://revanced.app) · 组织维护
+⭐ 37 · TypeScript · 推送 2026-06-21 · [GitHub](https://github.com/ReVanced/revanced-bots) · [官网](https://revanced.app) · 组织维护
 
 **辅助 ReVanced 社区的多平台 NLP 机器人集合**
 

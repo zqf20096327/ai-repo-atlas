@@ -1,6 +1,6 @@
 # sr-857/AstraGuard-AI-Apertre-3.0
 
-⭐ 14 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/sr-857/AstraGuard-AI-Apertre-3.0) · [官网](http://astraguardsite.vercel.app) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/sr-857/AstraGuard-AI-Apertre-3.0) · [官网](http://astraguardsite.vercel.app) · 个人维护
 
 **面向 CubeSat 的 AI 卫星安全与遥测异常检测系统**
 

@@ -1,6 +1,6 @@
 # pnnl/cactus
 
-⭐ 53 · Jupyter Notebook · BSD-2-Clause · 推送 2026-04-07 · [GitHub](https://github.com/pnnl/cactus) · 组织维护
+⭐ 52 · Jupyter Notebook · BSD-2-Clause · 推送 2026-04-07 · [GitHub](https://github.com/pnnl/cactus) · 组织维护
 
 **给化学家的 LLM Agent：调用化学信息学工具回答分子问题**
 

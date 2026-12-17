@@ -1,6 +1,6 @@
 # fluado/faru
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/fluado/faru) · [官网](https://fluado.com) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fluado/faru) · [官网](https://fluado.com) · 个人维护
 
 **面向 AI agent 团队的 git 原生看板：卡片即 markdown 文件**
 

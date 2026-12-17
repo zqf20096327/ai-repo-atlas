@@ -1,6 +1,6 @@
 # oxylabs/oxylabs-mcp
 
-⭐ 106 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · [官网](https://oxylabs.io/) · 组织维护
+⭐ 106 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · [官网](https://oxylabs.io/) · 组织维护
 
 **为 AI 助手提供网页抓取能力的 MCP 服务器**
 

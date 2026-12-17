@@ -1,6 +1,6 @@
 # Neftedollar/FsLangMCP
 
-⭐ 39 · F# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Neftedollar/FsLangMCP) · 个人维护
+⭐ 39 · F# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Neftedollar/FsLangMCP) · [官网](https://neftedollar.com/FsLangMCP/) · 个人维护
 
 **为 AI 编码代理提供 F# 语义级编译器智能的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Pref2rence/tars
 
-⭐ 4 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Pref2rence/tars) · [官网](tars.inceptae.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向终端与脚本用户的单二进制终端 AI 编码代理**
 
@@ -11,7 +11,7 @@ Rust 编写的终端 AI 代理，以单一原生二进制发布，无需 Node.js
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

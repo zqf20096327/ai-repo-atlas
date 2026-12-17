@@ -1,6 +1,6 @@
 # huggingface/inference-benchmarker
 
-⭐ 178 · Rust · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/inference-benchmarker) · 组织维护
+⭐ 180 · Rust · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/inference-benchmarker) · 组织维护
 
 **给部署者的 LLM 推理服务器基准测试工具**
 

@@ -1,6 +1,6 @@
 # derevirn/renewcast
 
-⭐ 42 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/derevirn/renewcast) · [官网](http://renewcast.giannis.io) · 个人维护
+⭐ 42 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/derevirn/renewcast) · [官网](http://renewcast.giannis.io) · 个人维护
 
 **欧盟各国可再生能源发电量预测的 Streamlit 仪表盘应用**
 

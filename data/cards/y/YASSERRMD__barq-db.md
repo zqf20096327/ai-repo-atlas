@@ -1,6 +1,6 @@
 # YASSERRMD/barq-db
 
-⭐ 30 · Rust · MIT · 推送 2026-07-24 · [GitHub](https://github.com/YASSERRMD/barq-db) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-07-24 · [GitHub](https://github.com/YASSERRMD/barq-db) · 个人维护
 
 **Rust 编写的面向 AI 应用的检索数据系统：向量+BM25 混合搜索**
 

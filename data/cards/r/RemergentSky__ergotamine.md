@@ -1,6 +1,6 @@
 # RemergentSky/ergotamine
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/RemergentSky/ergotamine) · [官网](https://huggingface.co/RemergentSky/ergotamine-v5.7b) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/RemergentSky/ergotamine) · [官网](https://remergentsky.com/#availability) · 组织维护
 
 **面向 Apple Silicon 本地运行的 Python/Rust/Swift 编码模型与蒸馏管线**
 

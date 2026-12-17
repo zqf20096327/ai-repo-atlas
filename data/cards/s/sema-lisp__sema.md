@@ -1,6 +1,6 @@
 # sema-lisp/sema
 
-⭐ 74 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sema-lisp/sema) · [官网](https://sema-lang.com/) · 组织维护
+⭐ 74 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sema-lisp/sema) · [官网](https://sema-lang.com/) · 组织维护
 
 **内置 LLM 原语的 Lisp 语言，供开发者构建 agent 脚本**
 

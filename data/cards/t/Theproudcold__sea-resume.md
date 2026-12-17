@@ -1,6 +1,6 @@
 # Theproudcold/sea-resume
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Theproudcold/sea-resume) · [官网](https://blog.hypoy.cn/sea-resume/) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Theproudcold/sea-resume) · [官网](https://blog.hypoy.cn/sea-resume/) · 个人维护 · 中文 README
 
 **求职者的纯前端简历工作台，带 AI 优化与版本管理**
 

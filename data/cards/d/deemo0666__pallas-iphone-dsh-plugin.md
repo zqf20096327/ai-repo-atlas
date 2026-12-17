@@ -1,6 +1,6 @@
 # deemo0666/pallas-iphone-dsh-plugin
 
-⭐ 18 · JavaScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/deemo0666/pallas-iphone-dsh-plugin) · [官网](https://pallas-agent.com/features/multi-device-ai) · 个人维护
+⭐ 17 · JavaScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/deemo0666/pallas-iphone-dsh-plugin) · [官网](https://pallas-agent.com/features/multi-device-ai) · 个人维护
 
 **为 Pallas Agent 用户提供 iPhone 配对与屏幕控制**
 

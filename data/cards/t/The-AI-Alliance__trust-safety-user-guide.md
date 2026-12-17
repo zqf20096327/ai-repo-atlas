@@ -1,6 +1,6 @@
 # The-AI-Alliance/trust-safety-user-guide
 
-⭐ 16 · Makefile · CC-BY-4.0 · 推送 2026-11-02 · [GitHub](https://github.com/The-AI-Alliance/trust-safety-user-guide) · [官网](https://the-ai-alliance.github.io/trust-safety-user-guide/) · 组织维护
+⭐ 16 · Makefile · CC-BY-4.0 · 推送 2026-12-16 · [GitHub](https://github.com/The-AI-Alliance/trust-safety-user-guide) · [官网](https://the-ai-alliance.github.io/trust-safety-user-guide/) · 组织维护
 
 **AI Alliance 的 AI 信任与安全在线指南网站**
 

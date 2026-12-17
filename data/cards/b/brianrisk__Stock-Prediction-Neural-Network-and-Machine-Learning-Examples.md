@@ -1,6 +1,6 @@
 # brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples
 
-⭐ 275 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples) · [官网](https://d.at/ref/github-python-examples) · 个人维护
+⭐ 273 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples) · [官网](https://d.at/ref/github-python-examples) · 个人维护
 
 **机器学习与神经网络股价预测的 Python 教学示例集合**
 

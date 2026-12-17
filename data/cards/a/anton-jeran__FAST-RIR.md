@@ -1,6 +1,6 @@
 # anton-jeran/FAST-RIR
 
-⭐ 184 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/anton-jeran/FAST-RIR) · [官网](https://anton-jeran.github.io/FRIR/) · 组织维护
+⭐ 185 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/anton-jeran/FAST-RIR) · [官网](https://anton-jeran.github.io/FRIR/) · 组织维护
 
 **科研工具：神经网络快速生成矩形房间脉冲响应**
 

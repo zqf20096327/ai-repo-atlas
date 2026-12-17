@@ -1,6 +1,6 @@
 # congvmit/awesome-llm-token-reduction
 
-⭐ 12 · CC0-1.0 · 推送 2026-06-13 · [GitHub](https://github.com/congvmit/awesome-llm-token-reduction) · 个人维护
+⭐ 13 · CC0-1.0 · 推送 2026-06-13 · [GitHub](https://github.com/congvmit/awesome-llm-token-reduction) · 个人维护
 
 **降低 LLM token 用量的技术、工具与论文清单**
 

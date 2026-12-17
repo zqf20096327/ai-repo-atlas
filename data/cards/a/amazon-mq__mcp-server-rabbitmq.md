@@ -1,6 +1,6 @@
 # amazon-mq/mcp-server-rabbitmq
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/amazon-mq/mcp-server-rabbitmq) · 组织维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/amazon-mq/mcp-server-rabbitmq) · 组织维护
 
 **让 AI agent 用对话管理 RabbitMQ 的 MCP server**
 

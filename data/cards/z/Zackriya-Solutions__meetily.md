@@ -1,10 +1,10 @@
 # Zackriya-Solutions/meetily
 
-⭐ 33,525 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Zackriya-Solutions/meetily) · [官网](https://meetily.ai) · 组织维护
+⭐ 33,549 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zackriya-Solutions/meetily) · [官网](https://meetily.ai) · 组织维护
 
-**本地运行的隐私优先 AI 会议记录助手，转录并生成纪要**
+**本地运行的开源会议助手：录制、转写并生成会议纪要**
 
-Meetily 是运行在本地机器上的会议助手：捕获会议音频、实时转录（Whisper 或 Parakeet 模型，完全在设备上执行）并默认用本地模型生成摘要，音频与转录数据不离开设备；若选择云厂商做摘要，仅发送转录文本。桌面端基于 Tauri（Rust 后端 + Next.js 前端），提供 Windows/macOS 安装包与 Linux 的 .deb/AppImage/脚本安装，源码构建需 Rust 与 Node.js。社区版 MIT 开源，Pro 付费版提供说话人识别、自定义模板、高级导出等。
+基于 Tauri 的桌面应用（Rust 后端 + Next.js 前端），在本地捕获会议音频、用 Whisper/Parakeet 模型实时转写，并以本地模型生成摘要；音频与转写结果不离开设备。提供 Windows (.exe)、macOS Apple Silicon (.dmg)、Linux (.deb/AppImage/脚本安装) 安装包及源码构建。摘要生成支持多个 AI 后端，默认推荐本地 Ollama。社区版 MIT 开源免费；PRO 版提供说话人识别、PDF/DOCX 导出、MCP/CLI/webhook 集成等付费功能。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@ Meetily 是运行在本地机器上的会议助手：捕获会议音频、实时
 
 ## 能力要点
 
-- 设备端 Whisper/Parakeet 实时转录，无会议机器人加入
-- 摘要默认用本地模型，可选 Ollama/Claude/Groq/OpenRouter/自定义 OpenAI 端点
-- 同时采集麦克风与系统音频，带 ducking 与削波防护
-- GPU 加速：macOS Metal/CoreML、Windows Vulkan，Linux 源码构建配置
+- 本地 Whisper/Parakeet 转写，音频与转写不离开设备
+- 实时会议转写与 AI 摘要生成
+- 多平台安装包（Windows/macOS/Linux）及源码构建
+- GPU 加速按平台自动启用（Metal/CoreML、Vulkan、OpenBLAS）
 
 ## 适用场景
 
-- 在本地记录并总结会议，音频数据不出设备
-- 导入已有音频文件生成转录并换模型重转
-- 合规要求高的团队自托管会议纪要流程
+- 本地离线记录会议并生成纪要
+- 处理涉及隐私敏感讨论的会议记录
+- 导入已有音频文件重新转写或换模型转写
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L37: Meetily is a privacy-first AI meeting assistant that runs entirely on your local machine. It captures your meetings
-> L117: Transcribe meetings entirely on your device using **Whisper** or **Parakeet** models. No cloud required.
+> L24: A privacy-first AI meeting assistant that captures, transcribes, and summarizes meetings entirely on your infrastru
+> L38: Meetily is a privacy-first AI meeting assistant that runs entirely on your local machine. It captures your meetings
+> L118: Transcribe meetings entirely on your device using **Whisper** or **Parakeet** models. No cloud required.
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `678424c02085` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8d1a991f00af` · [字段定义](../../DATASET.md)*

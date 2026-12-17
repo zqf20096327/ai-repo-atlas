@@ -1,6 +1,6 @@
 # microsoft/teams-sdk
 
-⭐ 744 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/teams-sdk) · 组织维护
+⭐ 744 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/teams-sdk) · 组织维护
 
 **为开发者构建 Microsoft Teams 应用与 AI Agent 的 SDK**
 

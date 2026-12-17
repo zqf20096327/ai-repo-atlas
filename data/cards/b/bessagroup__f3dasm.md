@@ -1,6 +1,6 @@
 # bessagroup/f3dasm
 
-⭐ 130 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/bessagroup/f3dasm) · [官网](https://f3dasm.readthedocs.io/) · 组织维护
+⭐ 130 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/bessagroup/f3dasm) · [官网](https://f3dasm.readthedocs.io/) · 组织维护
 
 **结构与材料数据驱动设计和分析的 Python 框架**
 

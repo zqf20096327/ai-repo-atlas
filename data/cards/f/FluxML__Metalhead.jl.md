@@ -1,6 +1,6 @@
 # FluxML/Metalhead.jl
 
-⭐ 355 · Julia · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/FluxML/Metalhead.jl) · [官网](https://fluxml.ai/Metalhead.jl) · 组织维护
+⭐ 356 · Julia · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/FluxML/Metalhead.jl) · [官网](https://fluxml.ai/Metalhead.jl) · 组织维护
 
 **Julia 语言的预训练模型库：经 Flux.jl 直接做视觉/文本/图像任务**
 

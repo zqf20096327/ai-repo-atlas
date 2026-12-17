@@ -1,6 +1,6 @@
 # Astro-Han/pawwork
 
-⭐ 237 · TypeScript · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/Astro-Han/pawwork) · [官网](https://pawwork.ai) · 个人维护 · 中文 README
+⭐ 235 · TypeScript · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/Astro-Han/pawwork) · [官网](https://pawwork.ai) · 个人维护 · 中文 README
 
 **面向非技术用户的桌面 AI agent，基于 DSH 做文档与自动化**
 

@@ -1,6 +1,6 @@
 # cebus-ai/cebus
 
-⭐ 29 · TypeScript · MIT · 推送 2026-03-09 · [GitHub](https://github.com/cebus-ai/cebus) · [官网](https://www.cebus.ai/) · 组织维护
+⭐ 30 · TypeScript · MIT · 推送 2026-03-09 · [GitHub](https://github.com/cebus-ai/cebus) · [官网](https://www.cebus.ai/) · 组织维护
 
 **多模型群聊编排平台：单会话同时对话多个 AI 模型**
 

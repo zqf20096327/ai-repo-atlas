@@ -1,6 +1,6 @@
 # MIC-DKFZ/nnWorkbench
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/MIC-DKFZ/nnWorkbench) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/MIC-DKFZ/nnWorkbench) · 组织维护
 
 **为医学影像标注者提供 nnU-Net/nnInteractive 一体化 GUI 与 CLI**
 

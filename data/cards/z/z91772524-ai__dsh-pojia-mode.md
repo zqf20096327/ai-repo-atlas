@@ -1,6 +1,6 @@
 # z91772524-ai/dsh-pojia-mode
 
-⭐ 143 · PowerShell · MIT · 推送 2026-11-24 · [GitHub](https://github.com/z91772524-ai/dsh-pojia-mode) · 个人维护 · 中文 README
+⭐ 144 · PowerShell · MIT · 推送 2026-11-24 · [GitHub](https://github.com/z91772524-ai/dsh-pojia-mode) · 个人维护 · 中文 README
 
 **给 DSH 一键安装「破甲模式」preset 的 PowerShell 安装器（已失效存档）**
 

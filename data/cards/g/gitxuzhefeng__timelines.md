@@ -1,6 +1,6 @@
 # gitxuzhefeng/timelines
 
-⭐ 19 · Rust · MIT · 推送 2026-06-01 · [GitHub](https://github.com/gitxuzhefeng/timelines) · [官网](https://timelens-pi.vercel.app/) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-06-01 · [GitHub](https://github.com/gitxuzhefeng/timelines) · [官网](https://timelens-pi.vercel.app/) · 个人维护 · 中文 README
 
 **本地优先的 AI 时间追踪桌面应用，自动记录并复盘屏幕时间**
 

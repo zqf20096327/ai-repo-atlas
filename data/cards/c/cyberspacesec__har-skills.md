@@ -1,6 +1,6 @@
 # cyberspacesec/har-skills
 
-⭐ 44 · Go · MIT · 推送 2026-07-20 · [GitHub](https://github.com/cyberspacesec/har-skills) · 组织维护 · 中文 README
+⭐ 41 · Go · MIT · 推送 2026-07-20 · [GitHub](https://github.com/cyberspacesec/har-skills) · 组织维护 · 中文 README
 
 **面向 AI Agent 的 HAR 文件分析工具集，含 CLI 与 Go SDK**
 

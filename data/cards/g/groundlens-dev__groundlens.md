@@ -1,6 +1,6 @@
 # groundlens-dev/groundlens
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
+⭐ 57 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
 
 **确定性校验引擎：核对 AI 回答中的数字、日期与结构化字段并留签名证据**
 

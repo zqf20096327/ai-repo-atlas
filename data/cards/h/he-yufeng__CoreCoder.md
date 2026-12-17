@@ -1,6 +1,6 @@
 # he-yufeng/CoreCoder
 
-⭐ 1,997 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
+⭐ 1,996 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
 **千行级 Python 编码 agent 参考实现：读懂原理后 fork 自用**
 

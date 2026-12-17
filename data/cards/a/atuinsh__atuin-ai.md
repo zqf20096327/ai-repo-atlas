@@ -1,6 +1,6 @@
 # atuinsh/atuin-ai
 
-⭐ 111 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/atuinsh/atuin-ai) · 组织维护
+⭐ 112 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/atuinsh/atuin-ai) · 组织维护
 
 **自托管终端优先的 shell AI agent**
 

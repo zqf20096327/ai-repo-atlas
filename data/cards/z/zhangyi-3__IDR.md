@@ -1,6 +1,6 @@
 # zhangyi-3/IDR
 
-⭐ 130 · Python · MIT · 推送 2026-01-16 · [GitHub](https://github.com/zhangyi-3/IDR) · 组织维护
+⭐ 131 · Python · MIT · 推送 2026-01-16 · [GitHub](https://github.com/zhangyi-3/IDR) · 组织维护
 
 **CVPR2022 自监督图像去噪方法 IDR 的官方 PyTorch 实现**
 

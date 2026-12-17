@@ -1,6 +1,6 @@
 # langgenius/graphon
 
-⭐ 93 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/langgenius/graphon) · 组织维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/langgenius/graphon) · 组织维护
 
 **面向开发者的 agentic AI 工作流图执行引擎**
 

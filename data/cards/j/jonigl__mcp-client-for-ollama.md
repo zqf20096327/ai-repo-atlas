@@ -1,6 +1,6 @@
 # jonigl/mcp-client-for-ollama
 
-⭐ 847 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jonigl/mcp-client-for-ollama) · 个人维护 · 中文 README
+⭐ 849 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jonigl/mcp-client-for-ollama) · 个人维护 · 中文 README
 
 **连接本地 Ollama 与 MCP 服务器的终端客户端**
 

@@ -1,6 +1,6 @@
 # ergodicio/adept
 
-⭐ 38 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ergodicio/adept) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ergodicio/adept) · 组织维护
 
 **科研用可微分等离子体输运模拟代码库（JAX）**
 

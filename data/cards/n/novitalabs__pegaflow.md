@@ -1,6 +1,6 @@
 # novitalabs/pegaflow
 
-⭐ 224 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/novitalabs/pegaflow) · 组织维护
+⭐ 225 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/novitalabs/pegaflow) · 组织维护
 
 **面向 LLM 推理的高性能 KV cache 存储引擎**
 

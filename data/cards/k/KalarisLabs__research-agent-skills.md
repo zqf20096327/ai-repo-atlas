@@ -1,6 +1,6 @@
 # KalarisLabs/research-agent-skills
 
-⭐ 283 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](https://docs.kalarislabs.com/research-agent-skills) · 组织维护
+⭐ 293 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](https://docs.kalarislabs.com/research-agent-skills) · 组织维护
 
 **面向科研场景的 280+ AI agent 技能库，覆盖文献到投稿全流程**
 

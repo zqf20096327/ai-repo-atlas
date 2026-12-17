@@ -1,6 +1,6 @@
 # zilliztech/memsearch
 
-⭐ 3,064 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zilliztech/memsearch) · [官网](https://zilliztech.github.io/memsearch/) · 组织维护
+⭐ 3,078 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zilliztech/memsearch) · [官网](https://zilliztech.github.io/memsearch/) · 组织维护
 
 **为多种 AI 编码 agent 提供跨平台持久记忆层**
 

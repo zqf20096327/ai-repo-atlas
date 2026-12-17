@@ -1,6 +1,6 @@
 # thiagopatzdorf/action-is-all-you-need
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/thiagopatzdorf/action-is-all-you-need) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/thiagopatzdorf/action-is-all-you-need) · 个人维护 · 中文 README
 
 **以 agent 轨迹从零训练小模型并评测动作正确性的研究工件**
 

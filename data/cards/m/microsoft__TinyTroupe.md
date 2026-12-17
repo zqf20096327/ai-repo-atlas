@@ -1,6 +1,6 @@
 # microsoft/TinyTroupe
 
-⭐ 7,770 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/TinyTroupe) · 组织维护
+⭐ 7,776 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/TinyTroupe) · 组织维护
 
 **面向研究者与业务人员的 LLM 多智能体人格模拟库**
 

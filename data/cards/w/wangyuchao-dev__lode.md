@@ -1,6 +1,6 @@
 # wangyuchao-dev/lode
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/wangyuchao-dev/lode) · [官网](https://wangyuchao-dev.github.io/lode/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wangyuchao-dev/lode) · [官网](https://wangyuchao-dev.github.io/lode/) · 个人维护 · 中文 README
 
 **企业知识库问答系统：PDF 入库后答案带页码出处，含检索与评测体系**
 

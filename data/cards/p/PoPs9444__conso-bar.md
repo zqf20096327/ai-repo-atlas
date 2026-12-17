@@ -1,6 +1,6 @@
 # PoPs9444/conso-bar
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/PoPs9444/conso-bar) · [官网](https://github.com/PoPs9444/conso-bar#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Claude Code 用户提供用量面板：限额、上下文、成本与运行中 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

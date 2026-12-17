@@ -1,6 +1,6 @@
 # J0EY0/Reseno
 
-⭐ 11 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/J0EY0/Reseno) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/J0EY0/Reseno) · 个人维护 · 中文 README
 
 **自托管简历工作台：AI 以提案方式撰写与定制简历**
 

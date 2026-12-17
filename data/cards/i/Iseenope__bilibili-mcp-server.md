@@ -1,6 +1,6 @@
 # Iseenope/bilibili-mcp-server
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Iseenope/bilibili-mcp-server) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Iseenope/bilibili-mcp-server) · 个人维护 · 中文 README
 
 **B 站 MCP 服务：让 AI 客户端调用哔哩哔哩视频、评论、弹幕等 31 个工具**
 

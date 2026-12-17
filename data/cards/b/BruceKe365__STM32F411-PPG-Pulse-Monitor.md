@@ -1,6 +1,6 @@
 # BruceKe365/STM32F411-PPG-Pulse-Monitor
 
-⭐ 14 · C · MIT · 推送 2026-10-08 · [GitHub](https://github.com/BruceKe365/STM32F411-PPG-Pulse-Monitor) · 个人维护 · 中文 README
+⭐ 15 · C · MIT · 推送 2026-10-08 · [GitHub](https://github.com/BruceKe365/STM32F411-PPG-Pulse-Monitor) · 个人维护 · 中文 README
 
 **基于 STM32F411 与 MAX30102 的便携式心率血氧与房颤风险提示装置**
 

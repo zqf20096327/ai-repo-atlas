@@ -1,6 +1,6 @@
 # Indras-Mirror/Xolotl
 
-⭐ 621 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
+⭐ 627 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
 
 **单张游戏 PC 上本地运行前沿 MoE 大模型的推理引擎与服务端**
 

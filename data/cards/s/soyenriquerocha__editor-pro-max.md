@@ -1,6 +1,6 @@
 # soyenriquerocha/editor-pro-max
 
-⭐ 326 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/editor-pro-max) · [官网](https://www.tododeia.com) · 个人维护
+⭐ 327 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/editor-pro-max) · [官网](https://www.tododeia.com) · 个人维护
 
 **用自然语言驱动 Claude Code 生成与剪辑视频的 Remotion 工具集**
 

@@ -1,6 +1,6 @@
 # Halfofthesky/reading-protocolized
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Halfofthesky/reading-protocolized) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Halfofthesky/reading-protocolized) · 个人维护
 
 **让研究者在对话中对文本做可溯源 CDA/隐喻/叙事分析**
 

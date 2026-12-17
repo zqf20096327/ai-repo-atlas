@@ -1,6 +1,6 @@
 # xai-org/xai-sdk-ts
 
-⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
+⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
 
 **TypeScript 官方 SDK：让开发者从 TS 代码调用 Grok API**
 

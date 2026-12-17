@@ -1,6 +1,6 @@
 # Khaeldur/NeuralForge
 
-⭐ 11 · Swift · MIT · 推送 2026-03-10 · [GitHub](https://github.com/Khaeldur/NeuralForge) · 个人维护
+⭐ 11 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Khaeldur/NeuralForge) · 个人维护
 
 **在 Apple Silicon 上用神经引擎本地微调 LLM 的 macOS 工具**
 

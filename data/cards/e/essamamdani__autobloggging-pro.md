@@ -1,6 +1,6 @@
 # essamamdani/autobloggging-pro
 
-⭐ 23 · PHP · GPL-2.0 · 推送 2025-12-21 · [GitHub](https://github.com/essamamdani/autobloggging-pro) · [官网](https://autoblogging.pro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 AI 自动生成 WordPress 博客内容的插件**
 
@@ -11,7 +11,7 @@ AutoBlogging Pro 是一个 WordPress 插件（v0.1.0），基于仓库描述用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

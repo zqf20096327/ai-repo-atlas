@@ -1,6 +1,6 @@
 # scouzi1966/AFMTrainer
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/scouzi1966/AFMTrainer) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/scouzi1966/AFMTrainer) · 个人维护
 
 **训练 Apple 端侧基础模型 LoRA 适配器的图形界面工具**
 

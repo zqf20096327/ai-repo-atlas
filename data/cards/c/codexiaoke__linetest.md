@@ -1,6 +1,6 @@
 # codexiaoke/linetest
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/codexiaoke/linetest) · [官网](https://linetest.codexiaoke.com/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/codexiaoke/linetest) · [官网](https://linetest.codexiaoke.com/) · 个人维护 · 中文 README
 
 **本地优先的 AI 视频剪辑器：用自然语言描述剪辑并预览**
 

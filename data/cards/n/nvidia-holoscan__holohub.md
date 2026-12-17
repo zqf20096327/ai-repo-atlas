@@ -1,6 +1,6 @@
 # nvidia-holoscan/holohub
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/nvidia-holoscan/holohub) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
+⭐ 249 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nvidia-holoscan/holohub) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
 
 **NVIDIA Holoscan 生态的中央项目注册与索引仓库**
 

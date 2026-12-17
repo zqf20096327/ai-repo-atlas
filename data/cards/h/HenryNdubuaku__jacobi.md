@@ -1,6 +1,6 @@
 # HenryNdubuaku/jacobi
 
-⭐ 304 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/HenryNdubuaku/jacobi) · [官网](https://henryndubuaku.github.io/jacobi/) · 个人维护
+⭐ 307 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/HenryNdubuaku/jacobi) · [官网](https://henryndubuaku.github.io/jacobi/) · 个人维护
 
 **Rust 机器学习框架：XLA 编译，PyTorch 风格 API**
 

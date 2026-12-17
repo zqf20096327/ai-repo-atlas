@@ -1,6 +1,6 @@
 # ShaoRoy/site-selection-skill
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ShaoRoy/site-selection-skill) · [官网](https://shaoroy.github.io/site-selection-skill/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给开店者与 Agent 的门店选址测算技能：商圈/竞品/财务可复核**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # JGalego/awesome-safety-critical-ai
 
-⭐ 66 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JGalego/awesome-safety-critical-ai) · [官网](https://awesome.critical-ai.dev) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JGalego/awesome-safety-critical-ai) · [官网](https://awesome.critical-ai.dev) · 个人维护
 
 **面向安全攸关领域从业者的 AI 可靠性资源清单**
 

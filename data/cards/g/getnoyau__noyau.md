@@ -1,6 +1,6 @@
 # getnoyau/noyau
 
-⭐ 33 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/getnoyau/noyau) · [官网](https://getnoyau.com) · 组织维护
+⭐ 33 · JavaScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/getnoyau/noyau) · [官网](https://getnoyau.com) · 组织维护
 
 **给开发者的自托管 AI 编码 agent 统一指挥台**
 

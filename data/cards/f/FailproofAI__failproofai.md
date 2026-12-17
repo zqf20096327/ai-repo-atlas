@@ -1,6 +1,6 @@
 # FailproofAI/failproofai
 
-⭐ 10,565 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/FailproofAI/failproofai) · [官网](https://befailproof.ai) · 组织维护 · 中文 README
+⭐ 10,576 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/FailproofAI/failproofai) · [官网](https://befailproof.ai) · 组织维护 · 中文 README
 
 **为 AI agent 运行时提供追踪、审计与策略执行的观测平台**
 

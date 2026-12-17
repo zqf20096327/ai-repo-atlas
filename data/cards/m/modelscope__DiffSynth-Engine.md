@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-Engine
 
-⭐ 430 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/modelscope/DiffSynth-Engine) · 组织维护 · 中文 README
+⭐ 431 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/modelscope/DiffSynth-Engine) · 组织维护 · 中文 README
 
 **扩散模型高性能推理引擎：构建文生图/文生视频流水线**
 

@@ -1,6 +1,6 @@
 # microsoft/agentic-agile-template
 
-⭐ 104 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/agentic-agile-template) · 组织维护
+⭐ 106 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/agentic-agile-template) · 组织维护
 
 **面向开发团队的人机协作敏捷开发模板与流程规范**
 

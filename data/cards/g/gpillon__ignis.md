@@ -1,6 +1,6 @@
 # gpillon/ignis
 
-⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
+⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
 **单张 RTX 显卡上的本地 LLM/图像推理引擎，服务编码 agent**
 

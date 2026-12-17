@@ -1,6 +1,6 @@
 # microsoft/RepoLaunch
 
-⭐ 212 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/RepoLaunch) · [官网](https://repolaunch.github.io/) · 组织维护
+⭐ 212 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/RepoLaunch) · [官网](https://repolaunch.github.io/) · 组织维护
 
 **为 coding agent 自动构建仓库运行与测试环境的工具**
 

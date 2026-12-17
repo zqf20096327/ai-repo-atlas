@@ -1,6 +1,6 @@
 # Derrors/reelay
 
-⭐ 85 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
 
 **自托管 Telegram→115 转存工具，AI 识别并自动整理媒体库**
 

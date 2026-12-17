@@ -1,6 +1,6 @@
 # fastfinge/aimud
 
-⭐ 12 · Python · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/fastfinge/aimud) · 个人维护
+⭐ 13 · Python · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/fastfinge/aimud) · 个人维护
 
 **文本 MUD 游戏：世界、人物与动词随游玩由 AI 实时生成**
 

@@ -1,6 +1,6 @@
 # Ak-cybe/soc-roadmap-2026-27
 
-⭐ 286 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ak-cybe/soc-roadmap-2026-27) · 个人维护
+⭐ 292 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ak-cybe/soc-roadmap-2026-27) · 个人维护
 
 **面向 SOC 分析师求职者的 2026-27 学习路线与 20 个实操项目合集**
 

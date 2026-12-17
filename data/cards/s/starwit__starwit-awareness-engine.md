@@ -1,6 +1,6 @@
 # starwit/starwit-awareness-engine
 
-⭐ 13 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/starwit/starwit-awareness-engine) · 组织维护
+⭐ 13 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/starwit/starwit-awareness-engine) · 组织维护
 
 **计算机视觉管道编排仓库：视频目标检测、跟踪与地理映射**
 

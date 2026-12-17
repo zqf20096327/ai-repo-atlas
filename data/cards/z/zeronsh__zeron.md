@@ -1,6 +1,6 @@
 # zeronsh/zeron
 
-⭐ 3,958 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zeronsh/zeron) · [官网](https://zeron.sh) · 个人维护 · 中文 README
+⭐ 3,972 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zeronsh/zeron) · [官网](https://zeron.sh) · 个人维护 · 中文 README
 
 **本地控制面板：统一管理多个编程 agent 会话**
 

@@ -1,6 +1,6 @@
 # WenjieDu/TSDB
 
-⭐ 244 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/WenjieDu/TSDB) · [官网](https://pypots.com/ecosystem/#TSDB) · 个人维护
+⭐ 244 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/WenjieDu/TSDB) · [官网](https://pypots.com/ecosystem/#TSDB) · 个人维护
 
 **为 ML 研究者提供一行代码加载 173 个公开时间序列数据集**
 

@@ -1,6 +1,6 @@
 # wangjinbing174-del/ai-health-os
 
-⭐ 6 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wangjinbing174-del/ai-health-os) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wangjinbing174-del/ai-health-os) · 个人维护 · 中文 README
 
 **面向健身减脂人群的本地优先 AI 健康追踪与看板系统**
 

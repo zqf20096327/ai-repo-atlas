@@ -1,6 +1,6 @@
 # glowfin-dev/Glowfin
 
-⭐ 30 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
 
 **本地 RAG 代码库问答工具：逐句给出 file:line 引文并核验**
 

@@ -1,6 +1,6 @@
 # kangrio/Assistant
 
-⭐ 10 · C · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kangrio/Assistant) · 个人维护
+⭐ 11 · C · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kangrio/Assistant) · 个人维护
 
 **面向比亚迪车机与安卓车机的一键唤醒 AI 语音助手启动器**
 

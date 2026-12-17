@@ -1,6 +1,6 @@
 # huggingface/atif-scan
 
-⭐ 57 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/atif-scan) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/atif-scan) · 组织维护
 
 **扫描 ATIF agent 轨迹、给出审查候选的离线 CLI 审计工具**
 

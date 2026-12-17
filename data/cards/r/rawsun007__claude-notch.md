@@ -1,6 +1,6 @@
 # rawsun007/claude-notch
 
-⭐ 125 · Swift · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/rawsun007/claude-notch) · [官网](https://rawsun007.github.io/claude-notch/) · 组织维护
+⭐ 127 · Swift · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/rawsun007/claude-notch) · [官网](https://rawsun007.github.io/claude-notch/) · 组织维护
 
 **让 macOS 用户在刘海屏批准 Claude Code 权限请求**
 

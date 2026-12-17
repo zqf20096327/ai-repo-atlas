@@ -1,10 +1,10 @@
 # openai/openai-node
 
-⭐ 11,318 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
+⭐ 11,317 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
 
-**OpenAI API 的官方 JavaScript/TypeScript SDK**
+**开发者调用 OpenAI REST API 的官方 TypeScript/JavaScript SDK**
 
-由 OpenAI 生成的 TypeScript/JavaScript 官方库，封装 OpenAI REST API：提供 Responses API 的文本与图像调用、SSE 流式响应、文件上传、WebSocket Realtime 会话、自动分页、错误分类与自动重试（默认 2 次、指数退避）、超时与请求取消、请求 ID 记录及 webhook 签名校验等机制。面向在 Node.js/Deno 等环境接入 OpenAI API 的开发者，通过 npm 安装，另支持 Kubernetes/Azure/GCP 工作负载身份认证替代长期 API key。
+OpenAI 官方 JavaScript/TypeScript 库，由 OpenAPI 规范生成，封装 REST API 的完整访问。覆盖 Responses API 文本生成、图像分析、SSE 流式响应、文件上传、Webhook 签名验证、自动分页、WebSocket 实时多模态会话，以及 Kubernetes/Azure/GCP 工作负载身份认证与 X.509 证书。内置错误分类、指数退避重试（默认 2 次）、超时配置、请求取消与请求 ID 记录。支持 Azure OpenAI 端点。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 封装 OpenAI REST API，从 OpenAPI 规范生成
-- 支持 SSE 流式响应与 WebSocket Realtime API（文本/音频/函数调用）
-- 内置错误分类、自动重试、超时配置与请求取消（AbortSignal）
-- 支持 Kubernetes/Azure/GCP 工作负载身份与 X.509 证书认证
+- 由 OpenAPI 规范生成，访问 OpenAI REST API 的完整接口
+- SSE 流式响应与 WebSocket Realtime 实时多模态会话
+- Kubernetes/Azure/GCP 工作负载身份与 X.509 证书认证
+- 自动重试、超时、取消、分页与请求 ID 调试支持
 
 ## 适用场景
 
-- 在 Node.js 或 Deno 应用中调用 OpenAI 模型生成文本
-- 构建低延迟多模态语音对话应用
-- 为 API 调用配置云环境的短期凭证认证
-- 在服务端校验 OpenAI webhook 事件签名
+- 在 Node.js/Deno 项目中调用 OpenAI 模型生成文本
+- 构建低延迟语音/文本实时对话应用
+- 为云端自动化环境配置短期令牌认证
+- 验证并处理 OpenAI Webhook 事件
 
 ## 场景标签
 
- · 领域:LLM 基础设施/客户端 SDK
+ · 领域:LLM 基础设施/API SDK
 
 ## 证据(README 行号)
 
 > L5: This library provides convenient access to the OpenAI REST API from TypeScript or JavaScript.
+> L7: It is generated from our OpenAPI specification.
 > L31: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2c3dd5a7dacb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `25f84c582327` · [字段定义](../../DATASET.md)*

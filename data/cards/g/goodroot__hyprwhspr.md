@@ -1,6 +1,6 @@
 # goodroot/hyprwhspr
 
-⭐ 1,303 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/goodroot/hyprwhspr) · [官网](https://hyprwhspr.com) · 个人维护
+⭐ 1,304 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/goodroot/hyprwhspr) · [官网](https://hyprwhspr.com) · 个人维护
 
 **Linux 全系统语音听写工具：本地语音转文字并粘贴到任意应用**
 

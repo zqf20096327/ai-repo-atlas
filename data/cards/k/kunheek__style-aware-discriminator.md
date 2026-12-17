@@ -1,6 +1,6 @@
 # kunheek/style-aware-discriminator
 
-⭐ 115 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/kunheek/style-aware-discriminator) · [官网](https://arxiv.org/abs/2203.15375) · 组织维护
+⭐ 116 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/kunheek/style-aware-discriminator) · [官网](https://arxiv.org/abs/2203.15375) · 组织维护
 
 **CVPR 2022 论文官方实现：风格感知判别器的可控图像翻译 PyTorch 代码**
 

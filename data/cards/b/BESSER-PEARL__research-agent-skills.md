@@ -1,6 +1,6 @@
 # BESSER-PEARL/research-agent-skills
 
-⭐ 21 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/BESSER-PEARL/research-agent-skills) · 组织维护
+⭐ 22 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/BESSER-PEARL/research-agent-skills) · 组织维护
 
 **研究辅助 AI agent 技能集合：含系统化论文评审技能**
 

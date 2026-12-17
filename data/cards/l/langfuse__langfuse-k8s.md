@@ -1,6 +1,6 @@
 # langfuse/langfuse-k8s
 
-⭐ 291 · Go Template · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-k8s) · [官网](https://langfuse.com/self-hosting/deployment/kubernetes-helm) · 组织维护
+⭐ 291 · Go Template · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langfuse/langfuse-k8s) · [官网](https://langfuse.com/self-hosting/deployment/kubernetes-helm) · 组织维护
 
 **社区维护的 Langfuse Kubernetes 部署配置与 Helm chart**
 

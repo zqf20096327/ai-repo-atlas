@@ -1,6 +1,6 @@
 # shogo-labs/shogo-ai
 
-⭐ 408 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/shogo-labs/shogo-ai) · [官网](https://shogo.ai) · 组织维护
+⭐ 407 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/shogo-labs/shogo-ai) · [官网](https://shogo.ai) · 组织维护
 
 **面向开发团队的开源 AI agent 构建与运行平台**
 

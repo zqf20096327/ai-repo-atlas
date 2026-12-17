@@ -1,6 +1,6 @@
 # chrissoria/cat-llm
 
-⭐ 12 · HTML · GPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/chrissoria/cat-llm) · [官网](https://catllm.com) · 个人维护
+⭐ 13 · HTML · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/chrissoria/cat-llm) · [官网](https://catllm.com) · 个人维护
 
 **面向社科研究者的 LLM 开放文本分类/提取/摘要管线**
 

@@ -1,6 +1,6 @@
 # rendeirolab/wsidata
 
-⭐ 36 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/rendeirolab/wsidata) · [官网](https://wsidata.rtfd.io/) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rendeirolab/wsidata) · [官网](https://wsidata.rtfd.io/) · 组织维护
 
 **全切片病理图像分析的高效数据结构与 IO 库**
 

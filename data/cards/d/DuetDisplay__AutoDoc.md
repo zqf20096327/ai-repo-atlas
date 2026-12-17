@@ -1,6 +1,6 @@
 # DuetDisplay/AutoDoc
 
-⭐ 85 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/DuetDisplay/AutoDoc) · [官网](https://getautodoc.com/) · 组织维护 · 中文 README
+⭐ 86 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/DuetDisplay/AutoDoc) · [官网](https://getautodoc.com/) · 组织维护 · 中文 README
 
 **macOS/Windows 本地运行的会议记录应用：转录、笔记与时间戳回放**
 

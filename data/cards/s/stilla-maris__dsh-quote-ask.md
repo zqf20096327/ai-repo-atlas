@@ -1,6 +1,6 @@
 # stilla-maris/dsh-quote-ask
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/stilla-maris/dsh-quote-ask) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stilla-maris/dsh-quote-ask) · 个人维护 · 中文 README
 
 **DSH Desktop 的引用提问插件：选中文本开临时侧聊提问**
 

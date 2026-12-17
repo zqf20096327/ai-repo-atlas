@@ -1,6 +1,6 @@
 # springmeng/Drone-Rental-System
 
-⭐ 46 · Vue · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/springmeng/Drone-Rental-System) · [官网](https://www.javaclimb.com/) · 个人维护 · 中文 README
+⭐ 47 · Vue · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/springmeng/Drone-Rental-System) · [官网](https://www.javaclimb.com/) · 个人维护 · 中文 README
 
 **AI 无人机租赁全栈实战系统，供毕业设计/课程设计/二次开发学习**
 

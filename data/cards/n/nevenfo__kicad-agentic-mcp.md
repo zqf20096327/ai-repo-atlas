@@ -1,6 +1,6 @@
 # nevenfo/kicad-agentic-mcp
 
-⭐ 20 · Rust · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/nevenfo/kicad-agentic-mcp) · [官网](https://github.com/nevenfo/kicad-agentic-mcp/releases/latest) · 个人维护
+⭐ 21 · Rust · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/nevenfo/kicad-agentic-mcp) · [官网](https://github.com/nevenfo/kicad-agentic-mcp/releases/latest) · 个人维护
 
 **KiCad 10 的 MCP 服务器与 agent 控制层：LLM 规划+确定性执行 PCB 设计**
 

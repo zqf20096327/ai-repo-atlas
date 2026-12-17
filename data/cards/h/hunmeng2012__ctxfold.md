@@ -1,6 +1,6 @@
 # hunmeng2012/ctxfold
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/hunmeng2012/ctxfold) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hunmeng2012/ctxfold) · 个人维护 · 中文 README
 
 **给 Pi Agent 分层注入与按任务裁剪系统提示词的控制台**
 

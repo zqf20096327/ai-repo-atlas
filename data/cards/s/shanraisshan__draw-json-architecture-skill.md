@@ -1,6 +1,6 @@
 # shanraisshan/draw-json-architecture-skill
 
-⭐ 14 · HTML · 推送 2026-06-01 · [GitHub](https://github.com/shanraisshan/draw-json-architecture-skill) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
+⭐ 15 · HTML · 推送 2026-06-01 · [GitHub](https://github.com/shanraisshan/draw-json-architecture-skill) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
 
 **为编码 agent 提供的架构图技能：按流程生成交互式 HTML 查看器**
 

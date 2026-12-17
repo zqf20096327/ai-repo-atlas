@@ -1,6 +1,6 @@
 # MichengAI/dsh-pua
 
-⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MichengAI/dsh-pua) · [官网](dsh-codex-desktop.micheng.dev) · 组织维护 · 中文 README
+⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MichengAI/dsh-pua) · [官网](dsh-codex-desktop.micheng.dev) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 用的 PUA 插件：督促 Agent 验证并坚持完成任务**
 

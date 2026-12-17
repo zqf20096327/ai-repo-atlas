@@ -1,6 +1,6 @@
 # liamsmith86/talaria-webui
 
-⭐ 11 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/liamsmith86/talaria-webui) · [官网](https://fly.withtalaria.com/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/liamsmith86/talaria-webui) · [官网](https://fly.withtalaria.com/) · 个人维护
 
 **自托管 Web 界面：远程连接并使用 Hermes Agent**
 

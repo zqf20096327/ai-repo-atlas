@@ -1,6 +1,6 @@
 # ackness/covel
 
-⭐ 94 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
+⭐ 94 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
 
 **开源 agentic AI 角色扮演框架：插件化 AI 跑团与视觉小说工作室**
 

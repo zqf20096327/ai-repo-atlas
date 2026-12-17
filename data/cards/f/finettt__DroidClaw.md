@@ -1,6 +1,6 @@
 # finettt/DroidClaw
 
-⭐ 39 · Java · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/finettt/DroidClaw) · [官网](https://finett.undo.it/droidclaw) · 个人维护
+⭐ 40 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/finettt/DroidClaw) · [官网](https://finett.undo.it/droidclaw) · 个人维护
 
 **手机端本地运行的 Android 个人 AI 助理应用**
 

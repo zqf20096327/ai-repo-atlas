@@ -1,6 +1,6 @@
 # Kitzkatz/memoria
 
-⭐ 17 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Kitzkatz/memoria) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Kitzkatz/memoria) · 个人维护
 
 **本地优先、LLM 无关的记忆基础设施，混合检索与多信号排序**
 

@@ -1,6 +1,6 @@
 # CSSLab/maia2
 
-⭐ 165 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CSSLab/maia2) · [官网](https://www.maiachess.com/) · 组织维护
+⭐ 167 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CSSLab/maia2) · [官网](https://www.maiachess.com/) · 组织维护
 
 **跨 Elo 水平预测人类走棋的统一国际象棋模型**
 

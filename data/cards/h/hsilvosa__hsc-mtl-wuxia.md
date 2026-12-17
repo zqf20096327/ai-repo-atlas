@@ -1,6 +1,6 @@
 # hsilvosa/hsc-mtl-wuxia
 
-⭐ 33 · Jupyter Notebook · 推送 2026-08-03 · [GitHub](https://github.com/hsilvosa/hsc-mtl-wuxia) · 个人维护
+⭐ 33 · Python · 推送 2026-12-16 · [GitHub](https://github.com/hsilvosa/hsc-mtl-wuxia) · 个人维护
 
 **武侠小说中英机器翻译的本科论文研究实现与评测框架**
 

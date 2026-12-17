@@ -1,6 +1,6 @@
 # axiomata-labs/glut
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/axiomata-labs/glut) · [官网](https://glut-ai.com) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/axiomata-labs/glut) · [官网](https://glut-ai.com) · 个人维护
 
 **终端里的编码 agent：沙盒执行、变更前询问、接入任意模型**
 

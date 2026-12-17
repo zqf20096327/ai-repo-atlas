@@ -1,6 +1,6 @@
 # Surething-io/cockpit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 个人维护 · 中文 README
 
 **面向开发者的开源 Claude Code GUI，支持多 LLM 引擎与多项目并行会话**
 

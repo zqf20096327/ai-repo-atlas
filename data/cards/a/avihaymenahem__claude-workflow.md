@@ -1,6 +1,6 @@
 # avihaymenahem/claude-workflow
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/avihaymenahem/claude-workflow) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/avihaymenahem/claude-workflow) · 个人维护
 
 **让 Claude Code 以小型软件团队流程运行的工作流套件**
 

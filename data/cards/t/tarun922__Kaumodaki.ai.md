@@ -1,6 +1,6 @@
 # tarun922/Kaumodaki.ai
 
-⭐ 3 · JavaScript · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/tarun922/Kaumodaki.ai) · [官网](https://tarun922.github.io/Kaumodaki.ai/) · 个人维护
+⭐ 3 · JavaScript · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/tarun922/Kaumodaki.ai) · [官网](https://tarun922.github.io/Kaumodaki.ai/) · 个人维护
 
 **开源 AI 编码 agent + IDE：隔离副本中工作，改前可审查**
 

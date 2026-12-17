@@ -1,6 +1,6 @@
 # John99101/claude-code-project-template
 
-⭐ 7 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/John99101/claude-code-project-template) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/John99101/claude-code-project-template) · 个人维护
 
 **给 Claude Code 用户一键生成项目配置与安全钩子的工具包**
 

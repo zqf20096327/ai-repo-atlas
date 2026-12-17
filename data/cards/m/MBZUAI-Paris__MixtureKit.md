@@ -1,6 +1,6 @@
 # MBZUAI-Paris/MixtureKit
 
-⭐ 41 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/MBZUAI-Paris/MixtureKit) · [官网](https://mbzuai-paris.github.io/MixtureKit/) · 组织维护
+⭐ 42 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/MBZUAI-Paris/MixtureKit) · [官网](https://mbzuai-paris.github.io/MixtureKit/) · 组织维护
 
 **把多个微调模型组合成 MoE 模型并训练路由的框架**
 

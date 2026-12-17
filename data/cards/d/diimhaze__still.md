@@ -1,6 +1,6 @@
 # diimhaze/still
 
-⭐ 3 · Rust · 推送 2026-12-15 · [GitHub](https://github.com/diimhaze/still) · [官网](https://diimhaze.github.io/still/) · 个人维护
+⭐ 4 · Rust · 推送 2026-12-15 · [GitHub](https://github.com/diimhaze/still) · [官网](https://diimhaze.github.io/still/) · 个人维护
 
 **给 Windows/macOS/Linux 用户的跨平台系统清理工具**
 

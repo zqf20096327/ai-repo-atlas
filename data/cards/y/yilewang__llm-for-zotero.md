@@ -1,6 +1,6 @@
 # yilewang/llm-for-zotero
 
-⭐ 3,763 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/yilewang/llm-for-zotero) · [官网](https://yilewang.github.io/llm-for-zotero) · 个人维护
+⭐ 3,770 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/yilewang/llm-for-zotero) · [官网](https://yilewang.github.io/llm-for-zotero) · 个人维护
 
 **让研究者在 Zotero 内直接与文献对话、做笔记的 LLM 插件**
 

@@ -1,6 +1,6 @@
 # asimov-platform/asimov-sdk
 
-⭐ 33 · Rust · Unlicense · 推送 2026-12-03 · [GitHub](https://github.com/asimov-platform/asimov-sdk) · [官网](https://crates.io/keywords/asimov) · 组织维护
+⭐ 33 · Rust · Unlicense · 推送 2026-12-17 · [GitHub](https://github.com/asimov-platform/asimov-sdk) · [官网](https://crates.io/keywords/asimov) · 组织维护
 
 **构建可信神经符号智能的多语言开发平台 SDK**
 

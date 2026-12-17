@@ -1,6 +1,6 @@
 # icodehq/icode-dive
 
-⭐ 429 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护
+⭐ 536 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护
 
 **本地优先的开源 computer-use 运行时与审批界面**
 

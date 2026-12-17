@@ -1,6 +1,6 @@
 # duort-project/duort
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/duort-project/duort) · [官网](https://doi.org/10.5281/zenodo.24944506) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/duort-project/duort) · [官网](https://doi.org/10.5281/zenodo.24944506) · 个人维护
 
 **为双系统 VLA/WAM 策略提供实时低延迟推理的服务引擎**
 

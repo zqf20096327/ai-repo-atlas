@@ -1,6 +1,6 @@
 # QAInsights/perf-skills
 
-⭐ 24 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/QAInsights/perf-skills) · [官网](https://jmeter.ai) · 个人维护
+⭐ 25 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/QAInsights/perf-skills) · [官网](https://jmeter.ai) · 个人维护
 
 **面向 AI 编码助手的高性能/负载测试知识库**
 

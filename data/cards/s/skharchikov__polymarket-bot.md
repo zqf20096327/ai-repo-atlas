@@ -1,6 +1,6 @@
 # skharchikov/polymarket-bot
 
-⭐ 41 · Rust · 推送 2026-12-15 · [GitHub](https://github.com/skharchikov/polymarket-bot) · [官网](https://t.me/Polymarket_rs_bot) · 个人维护
+⭐ 41 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/skharchikov/polymarket-bot) · [官网](https://t.me/Polymarket_rs_bot) · 个人维护
 
 **Polymarket 预测市场自动交易机器人：ML 集成模型 + LLM 信号**
 

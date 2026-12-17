@@ -1,6 +1,6 @@
 # Signal-Drifts/AI-History
 
-⭐ 39 · 推送 2026-05-08 · [GitHub](https://github.com/Signal-Drifts/AI-History) · 个人维护
+⭐ 40 · 推送 2026-05-08 · [GitHub](https://github.com/Signal-Drifts/AI-History) · 个人维护
 
 **按时间顺序逐篇讲述 90 年 AI 史的 66 章科普读物仓库**
 

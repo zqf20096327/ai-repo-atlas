@@ -1,6 +1,6 @@
 # pinellolab/DNA-Diffusion
 
-⭐ 493 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/pinellolab/DNA-Diffusion) · [官网](https://pinellolab.github.io/DNA-Diffusion/) · 组织维护
+⭐ 493 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/pinellolab/DNA-Diffusion) · [官网](https://pinellolab.github.io/DNA-Diffusion/) · 组织维护
 
 **扩散模型生成 200bp 细胞类型特异调控 DNA 序列**
 

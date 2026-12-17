@@ -1,6 +1,6 @@
 # Luban-Agents/Luban
 
-⭐ 109 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://liutong-luban-project.netlify.app/) · 组织维护 · 中文 README
+⭐ 109 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Luban-Agents/Luban) · [官网](https://luban-agents.github.io/) · 组织维护 · 中文 README
 
 **跨任务、环境与机器人本体的具身智能体框架**
 

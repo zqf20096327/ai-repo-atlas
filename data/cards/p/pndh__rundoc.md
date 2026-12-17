@@ -1,6 +1,6 @@
 # pndh/rundoc
 
-⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pndh/rundoc) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/pndh/rundoc) · 个人维护
 
 **监控 ML 训练进程，由 LLM 诊断故障并自动止损**
 

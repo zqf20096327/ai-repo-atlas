@@ -1,6 +1,6 @@
 # theunstopabble/Satark-AI
 
-⭐ 13 · JavaScript · 推送 2026-10-18 · [GitHub](https://github.com/theunstopabble/Satark-AI) · [官网](https://satark-deepfake.vercel.app/) · 个人维护
+⭐ 14 · JavaScript · 推送 2026-10-18 · [GitHub](https://github.com/theunstopabble/Satark-AI) · [官网](https://satark-deepfake.vercel.app/) · 个人维护
 
 **全栈深度伪造检测与说话人声纹验证平台**
 

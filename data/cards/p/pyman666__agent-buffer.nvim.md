@@ -1,6 +1,6 @@
 # pyman666/agent-buffer.nvim
 
-⭐ 23 · Lua · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pyman666/agent-buffer.nvim) · 个人维护 · 中文 README
+⭐ 23 · Lua · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pyman666/agent-buffer.nvim) · 个人维护 · 中文 README
 
 **把编码 Agent 作为 Neovim 原生终端 buffer 运行的插件**
 

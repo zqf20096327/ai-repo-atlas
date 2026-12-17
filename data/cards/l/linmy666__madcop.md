@@ -1,6 +1,6 @@
 # linmy666/madcop
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/linmy666/madcop) · 个人维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/linmy666/madcop) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI agent 工作站，数据留在本机**
 

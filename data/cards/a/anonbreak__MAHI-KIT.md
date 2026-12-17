@@ -1,6 +1,6 @@
 # anonbreak/MAHI-KIT
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anonbreak/MAHI-KIT) · [官网](https://discord.gg/an0nymous) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/anonbreak/MAHI-KIT) · [官网](https://discord.gg/an0nymous) · 个人维护
 
 **OpenCode 的 persona、越狱模型与技能包安装套件**
 

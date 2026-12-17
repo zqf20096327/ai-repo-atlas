@@ -1,6 +1,6 @@
 # mbzuai-nlp/finchain
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/mbzuai-nlp/finchain) · [官网](https://mbzuai-nlp.github.io/finchain/) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/mbzuai-nlp/finchain) · [官网](https://mbzuai-nlp.github.io/finchain/) · 组织维护
 
 **金融领域可验证思维链推理的符号基准数据集与评测指标**
 

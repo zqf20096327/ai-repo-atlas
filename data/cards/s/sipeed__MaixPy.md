@@ -1,6 +1,6 @@
 # sipeed/MaixPy
 
-⭐ 886 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/sipeed/MaixPy) · [官网](https://wiki.sipeed.com/maixpy/) · 组织维护 · 中文 README
+⭐ 887 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/sipeed/MaixPy) · [官网](https://wiki.sipeed.com/maixpy/) · 组织维护 · 中文 README
 
 **让开发者在边缘设备上用 Python 构建 AI 项目的 SDK**
 

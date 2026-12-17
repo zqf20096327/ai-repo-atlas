@@ -1,6 +1,6 @@
 # IonAlfaro/loors
 
-⭐ 237 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/IonAlfaro/loors) · 个人维护
+⭐ 236 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/IonAlfaro/loors) · [官网](https://loors.dev) · 个人维护
 
 **本地优先的 AI agent 平台：桌面工作台、CLI 与自托管面板**
 

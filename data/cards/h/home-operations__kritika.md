@@ -1,6 +1,6 @@
 # home-operations/kritika
 
-⭐ 55 · Go · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/home-operations/kritika) · [官网](https://kritika.home-operations.com/) · 组织维护
+⭐ 55 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/home-operations/kritika) · [官网](https://kritika.home-operations.com/) · 组织维护
 
 **面向多代码托管平台的仓库感知 AI PR 审查机器人**
 

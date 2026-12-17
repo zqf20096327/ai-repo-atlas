@@ -1,6 +1,6 @@
 # swedishembedded/sven
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/swedishembedded/sven) · [官网](https://agentsven.com) · 组织维护
+⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/swedishembedded/sven) · [官网](https://agentsven.com) · 组织维护
 
 **给开发者用的键盘驱动终端 AI 编码 Agent**
 

@@ -1,6 +1,6 @@
 # sepehr071/iran-mcp
 
-⭐ 328 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/sepehr071/iran-mcp) · [官网](https://mcpfarsi.ir) · 个人维护
+⭐ 330 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/sepehr071/iran-mcp) · [官网](https://mcpfarsi.ir) · 个人维护
 
 **为伊朗网站提供 147 个 MCP 服务器与双语 Agent 技能的目录**
 

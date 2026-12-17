@@ -1,6 +1,6 @@
 # leapwithluvi/storycraft-skills
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/leapwithluvi/storycraft-skills) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 写作 agent 提供 23 个小说创作技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

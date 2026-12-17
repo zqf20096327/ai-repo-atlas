@@ -1,6 +1,6 @@
 # dwavesystems/dwave-scikit-learn-plugin
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-01-14 · [GitHub](https://github.com/dwavesystems/dwave-scikit-learn-plugin) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-01-14 · [GitHub](https://github.com/dwavesystems/dwave-scikit-learn-plugin) · 组织维护
 
 **scikit-learn 插件：用量子-经典混合求解器做特征选择**
 

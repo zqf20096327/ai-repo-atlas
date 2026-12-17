@@ -1,6 +1,6 @@
 # Azure-Samples/eShopLite
 
-⭐ 174 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Azure-Samples/eShopLite) · [官网](https://aka.ms/eshoplite/repo) · 组织维护
+⭐ 173 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Azure-Samples/eShopLite) · [官网](https://aka.ms/eshoplite/repo) · 组织维护
 
 **.NET 电商参考应用集：演示语义搜索、MCP 等场景**
 

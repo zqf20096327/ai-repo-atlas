@@ -1,6 +1,6 @@
 # ritrolabs/ritro
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ritrolabs/ritro) · [官网](https://ritro.vercel.app) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ritrolabs/ritro) · [官网](https://ritro.vercel.app) · 组织维护
 
 **个人书签归档工具：AI 自动打标签并每日回送旧收藏**
 

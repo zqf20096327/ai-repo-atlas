@@ -1,6 +1,6 @@
 # samueldobbie/markup
 
-⭐ 271 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
+⭐ 271 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
 
 **面向 NLP/ML 工作者的 AI 辅助文本标注工具**
 

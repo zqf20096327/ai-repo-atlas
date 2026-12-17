@@ -1,6 +1,6 @@
 # brcrusoe72/agent-search
 
-⭐ 94 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brcrusoe72/agent-search) · [官网](https://pypi.org/project/agentsearch-client/) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/brcrusoe72/agent-search) · [官网](https://pypi.org/project/agentsearch-client/) · 个人维护
 
 **给 AI agent 用的自托管搜索 API 与 MCP 服务器**
 

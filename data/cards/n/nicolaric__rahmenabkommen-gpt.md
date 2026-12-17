@@ -1,6 +1,6 @@
 # nicolaric/rahmenabkommen-gpt
 
-⭐ 13 · HTML · MIT · 推送 2026-10-26 · [GitHub](https://github.com/nicolaric/rahmenabkommen-gpt) · [官网](https://rahmenabkommen-gpt.ch) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nicolaric/rahmenabkommen-gpt) · [官网](https://rahmenabkommen-gpt.ch) · 个人维护
 
 **瑞士-欧盟框架协定官方文本问答应用（RAG）**
 

@@ -1,6 +1,6 @@
 # google/agents-cli-extensions
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/agents-cli-extensions) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google/agents-cli-extensions) · 组织维护
 
 **agents-cli 的官方扩展集合：接入其他 agent 框架**
 

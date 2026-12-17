@@ -1,6 +1,6 @@
 # zackruce/fxckmcp
 
-⭐ 40 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zackruce/fxckmcp) · 个人维护
+⭐ 62 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zackruce/fxckmcp) · 个人维护
 
 **本地 PC MCP 服务器：让浏览器与桌面 AI 安全操作本机**
 

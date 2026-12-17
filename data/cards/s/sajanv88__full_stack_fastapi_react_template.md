@@ -1,6 +1,6 @@
 # sajanv88/full_stack_fastapi_react_template
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sajanv88/full_stack_fastapi_react_template) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sajanv88/full_stack_fastapi_react_template) · 个人维护
 
 **多租户全栈 Web 模板：FastAPI+React 起步套件**
 

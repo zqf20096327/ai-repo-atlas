@@ -1,6 +1,6 @@
 # joeygoesgrey/Linkedln-Automation-Framework
 
-⭐ 27 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/joeygoesgrey/Linkedln-Automation-Framework) · [官网](https://laf-ui.vercel.app/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/joeygoesgrey/Linkedln-Automation-Framework) · [官网](https://laf-ui.vercel.app/) · 个人维护
 
 **Selenium 驱动的 LinkedIn 自动化框架：发帖、互动与 AI 评论**
 

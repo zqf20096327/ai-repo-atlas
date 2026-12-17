@@ -1,6 +1,6 @@
 # Azure/agent-app-ingestion
 
-⭐ 189 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Azure/agent-app-ingestion) · [官网](https://aka.ms/agentlz) · 组织维护
+⭐ 189 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Azure/agent-app-ingestion) · [官网](https://aka.ms/agentlz) · 组织维护
 
 **为 Agent Landing Zone 生成 RAG 知识的文档摄取服务**
 

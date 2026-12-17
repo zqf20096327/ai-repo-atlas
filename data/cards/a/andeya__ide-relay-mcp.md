@@ -1,6 +1,6 @@
 # andeya/ide-relay-mcp
 
-⭐ 72 · Rust · MIT · 推送 2026-04-27 · [GitHub](https://github.com/andeya/ide-relay-mcp) · 个人维护 · 中文 README
+⭐ 71 · Rust · MIT · 推送 2026-04-27 · [GitHub](https://github.com/andeya/ide-relay-mcp) · 个人维护 · 中文 README
 
 **给 AI 编程 agent 加人工审查检查点的 MCP 桌面工具**
 

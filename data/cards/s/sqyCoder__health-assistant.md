@@ -1,6 +1,6 @@
 # sqyCoder/health-assistant
 
-⭐ 3 · Java · MIT · 推送 2026-11-01 · [GitHub](https://github.com/sqyCoder/health-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **家庭健康助手：一账号管全家档案，AI 解读体检报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

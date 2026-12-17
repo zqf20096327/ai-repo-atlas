@@ -1,6 +1,6 @@
 # saadkamal/opensky
 
-⭐ 1,321 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护 · 中文 README
+⭐ 4,598 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护 · 中文 README
 
 **用语音或文本控制桌面操作的 AI 桌面 Agent 应用**
 

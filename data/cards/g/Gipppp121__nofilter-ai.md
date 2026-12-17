@@ -1,6 +1,6 @@
 # Gipppp121/nofilter-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Gipppp121/nofilter-ai) · [官网](https://nofilter-ai.space.fast/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Gipppp121/nofilter-ai) · [官网](https://nofilter-ai.space.fast/) · 个人维护
 
 **一条命令接入无审查开源模型：免费云端聊天或本地安装**
 

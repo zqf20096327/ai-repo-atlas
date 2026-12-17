@@ -1,6 +1,6 @@
 # BodaFu/auto-rednote
 
-⭐ 37 · TypeScript · MIT · 推送 2026-03-10 · [GitHub](https://github.com/BodaFu/auto-rednote) · [官网](https://github.com/BodaFu/auto-rednote) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · MIT · 推送 2026-03-10 · [GitHub](https://github.com/BodaFu/auto-rednote) · [官网](https://github.com/BodaFu/auto-rednote) · 个人维护 · 中文 README
 
 **OpenClaw 插件：给 AI Agent 提供小红书网页端 28 个操作工具**
 

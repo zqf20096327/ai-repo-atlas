@@ -1,6 +1,6 @@
 # ZhiningLiu1998/awesome-machine-learning-resources
 
-⭐ 855 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
+⭐ 856 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
 
 **机器学习各主题的 awesome 资源清单汇总（380+ 条）**
 

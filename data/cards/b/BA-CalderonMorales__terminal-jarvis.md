@@ -1,6 +1,6 @@
 # BA-CalderonMorales/terminal-jarvis
 
-⭐ 138 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BA-CalderonMorales/terminal-jarvis) · [官网](https://terminal-jarvis.com) · 个人维护
+⭐ 138 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BA-CalderonMorales/terminal-jarvis) · [官网](https://terminal-jarvis.com) · 个人维护
 
 **统一终端界面管理多个 AI 编码 agent 工具的切换与调用**
 

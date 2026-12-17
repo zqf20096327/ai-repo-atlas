@@ -1,6 +1,6 @@
 # kpshinnik/docs_masked
 
-⭐ 24 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/kpshinnik/docs_masked) · [官网](https://github.com/kpshinnik/docs_masked#readme) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/kpshinnik/docs_masked) · [官网](https://github.com/kpshinnik/docs_masked#readme) · 个人维护 · 中文 README
 
 **本地文档脱敏工具：发给 LLM 前替换个人信息，回答后还原**
 

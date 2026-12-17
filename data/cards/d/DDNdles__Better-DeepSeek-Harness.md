@@ -1,6 +1,6 @@
 # DDNdles/Better-DeepSeek-Harness
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/DDNdles/Better-DeepSeek-Harness) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/DDNdles/Better-DeepSeek-Harness) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 用户的 21 插件一站式合集包**
 

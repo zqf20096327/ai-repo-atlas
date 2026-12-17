@@ -1,6 +1,6 @@
 # cboxdk/statamic-mcp
 
-⭐ 42 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cboxdk/statamic-mcp) · [官网](https://cbox.dk/packages/statamic-mcp) · 个人维护
+⭐ 43 · PHP · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cboxdk/statamic-mcp) · [官网](https://cbox.dk/packages/statamic-mcp) · 个人维护
 
 **让 AI 助手结构化操作 Statamic CMS 内容的 MCP 服务器**
 

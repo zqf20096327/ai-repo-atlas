@@ -1,6 +1,6 @@
 # notque/vexjoy-agent
 
-⭐ 454 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/notque/vexjoy-agent) · [官网](https://vexjoy.com) · 个人维护
+⭐ 454 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/notque/vexjoy-agent) · [官网](https://vexjoy.com) · 个人维护
 
 **为 AI 编码 CLI 提供技能路由、验证门与安全钩子的工具包**
 

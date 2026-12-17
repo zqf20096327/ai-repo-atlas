@@ -1,6 +1,6 @@
 # MadPonyInteractive/Cubric-Studio
 
-⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/MadPonyInteractive/Cubric-Studio) · [官网](https://cubric.studio) · 组织维护
+⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/MadPonyInteractive/Cubric-Studio) · [官网](https://cubric.studio) · 组织维护
 
 **本地 PC 上生成图像/视频/音频的桌面应用，仓库为最终免费版**
 

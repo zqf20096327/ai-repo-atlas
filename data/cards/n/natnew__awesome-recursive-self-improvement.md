@@ -1,6 +1,6 @@
 # natnew/awesome-recursive-self-improvement
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/natnew/awesome-recursive-self-improvement) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/natnew/awesome-recursive-self-improvement) · 个人维护
 
 **AI 递归自我改进主题的资源策展清单**
 

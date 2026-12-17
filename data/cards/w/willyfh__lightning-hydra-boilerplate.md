@@ -1,6 +1,6 @@
 # willyfh/lightning-hydra-boilerplate
 
-⭐ 11 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/willyfh/lightning-hydra-boilerplate) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/willyfh/lightning-hydra-boilerplate) · 个人维护
 
 **面向深度学习科研的项目模板：管理配置、训练、评估与调参**
 

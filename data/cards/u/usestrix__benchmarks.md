@@ -1,6 +1,6 @@
 # usestrix/benchmarks
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/usestrix/benchmarks) · [官网](https://strix.ai) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/usestrix/benchmarks) · [官网](https://strix.ai) · 组织维护
 
 **Strix 安全 agent 的基准评测框架**
 

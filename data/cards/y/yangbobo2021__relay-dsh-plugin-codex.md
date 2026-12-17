@@ -1,6 +1,6 @@
 # yangbobo2021/relay-dsh-plugin-codex
 
-⭐ 24 · JavaScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/yangbobo2021/relay-dsh-plugin-codex) · [官网](https://www.npmjs.com/package/relay-dsh-plugin-codex) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/yangbobo2021/relay-dsh-plugin-codex) · [官网](https://www.npmjs.com/package/relay-dsh-plugin-codex) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 接入 Codex 对话后端的插件**
 

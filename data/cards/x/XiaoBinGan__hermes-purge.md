@@ -1,6 +1,6 @@
 # XiaoBinGan/hermes-purge
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XiaoBinGan/hermes-purge) · [官网](https://xiaobingan.github.io/hermes-purge/) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XiaoBinGan/hermes-purge) · [官网](https://xiaobingan.github.io/hermes-purge/) · 个人维护 · 中文 README
 
 **对 Hermes Agent 做三层安全机制清洗的补丁工具**
 

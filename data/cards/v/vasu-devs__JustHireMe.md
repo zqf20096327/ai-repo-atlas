@@ -1,6 +1,6 @@
 # vasu-devs/JustHireMe
 
-⭐ 2,291 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/vasu-devs/JustHireMe) · [官网](https://www.JustHireMe.ai) · 个人维护
+⭐ 2,292 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/vasu-devs/JustHireMe) · [官网](https://www.JustHireMe.ai) · 个人维护
 
 **本地优先的求职工作台：抓取职位、匹配打分并生成定制应聘材料**
 

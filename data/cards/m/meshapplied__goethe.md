@@ -1,6 +1,6 @@
 # meshapplied/goethe
 
-⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 组织维护
+⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 组织维护
 
 **自托管模型推理网关：三步把自有机器变成 API 服务**
 

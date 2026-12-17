@@ -1,6 +1,6 @@
 # shardreel/clipforge
 
-⭐ 6 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/shardreel/clipforge) · [官网](https://shardreel.com) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/shardreel/clipforge) · [官网](https://shardreel.com) · 个人维护
 
 **本地把长游戏录像切成 9:16 竖版短视频的工具**
 

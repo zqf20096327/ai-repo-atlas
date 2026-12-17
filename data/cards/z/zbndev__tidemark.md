@@ -1,6 +1,6 @@
 # zbndev/tidemark
 
-⭐ 63 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zbndev/tidemark) · [官网](https://tidemark.zbndev.com) · 个人维护
+⭐ 63 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zbndev/tidemark) · [官网](https://tidemark.zbndev.com) · 个人维护
 
 **面向 Linux/Windows 用户的 AI 订阅与 API 配额用量追踪桌面应用**
 

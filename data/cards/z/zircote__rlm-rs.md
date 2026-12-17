@@ -1,6 +1,6 @@
 # zircote/rlm-rs
 
-⭐ 63 · Rust · MIT · 推送 2026-10-29 · [GitHub](https://github.com/zircote/rlm-rs) · [官网](https://zircote.com/rlm-rs/) · 个人维护
+⭐ 64 · Rust · MIT · 推送 2026-10-29 · [GitHub](https://github.com/zircote/rlm-rs) · [官网](https://zircote.com/rlm-rs/) · 个人维护
 
 **面向 Claude Code 的 Rust CLI：分块+递归子 LLM 处理超长文档**
 

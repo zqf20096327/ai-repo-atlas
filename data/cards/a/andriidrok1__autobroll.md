@@ -1,6 +1,6 @@
 # andriidrok1/autobroll
 
-⭐ 30 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/andriidrok1/autobroll) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/andriidrok1/autobroll) · 个人维护
 
 **浏览器内 AI 短视频剪辑器：自动排序、去静音、字幕与 B-roll**
 

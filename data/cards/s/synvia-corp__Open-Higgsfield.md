@@ -1,6 +1,6 @@
 # synvia-corp/Open-Higgsfield
 
-⭐ 300 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/synvia-corp/Open-Higgsfield) · [官网](https://videorouter.sh/open-higgsfield/docs) · 组织维护 · 中文 README
+⭐ 312 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/synvia-corp/Open-Higgsfield) · [官网](https://videorouter.sh/open-higgsfield/docs) · 组织维护 · 中文 README
 
 **开源的 AI 图像/视频/音频生成工作室，含 240+ 模型与四个工作室**
 

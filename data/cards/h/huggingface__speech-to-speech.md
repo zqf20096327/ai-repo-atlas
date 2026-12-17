@@ -1,22 +1,22 @@
 # huggingface/speech-to-speech
 
-⭐ 13,980 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/speech-to-speech) · 组织维护
+⭐ 13,982 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/speech-to-speech) · 组织维护
 
-**面向开发者的本地全开源语音 agent 管线与 Realtime 服务器**
+**本地运行的低延迟开源语音助手流水线**
 
-用开源模型搭建低延迟语音对话 agent：默认管线为 Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS，四个阶段各有多个可互换后端，通过 CLI 标志选择。服务器以 WebSocket/WebRTC 提供 OpenAI Realtime 协议，面向 OpenAI Realtime API 的客户端可改为指向本地服务器；README 称该管线在生产中作为 Reachy Mini 机器人的对话后端。首次运行下载模型后可完全离线工作，无需 API key。macOS 需 16GB 统一内存，NVIDIA Linux/Windows 需 24GB VRAM。
+由开源模型组成的低延迟语音 Agent，可在本地完整运行：一条命令启动对话，无需 API key 或云服务。默认流水线为 Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS，四个阶段均为线程级级联，每个阶段可经 CLI 参数换用多种后端。服务端以 WebSocket/WebRTC 提供 OpenAI Realtime 协议，面向 OpenAI Realtime API 构建的应用可指向本地服务。提供麦克风客户端、浏览器 demo 及 Open WebUI、LiveKit 等接入方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 单命令启动本地语音对话，无需 API key 与云服务
-- VAD/STT/LLM/TTS 四阶段后端均可通过 CLI 标志互换（支持表中列出 30+ 后端）
-- 服务器实现 OpenAI Realtime 协议，兼容 OpenAI Agents SDK 与 LiveKit Agents
-- 可选语音转 viseme 输出与流式说话人分离（diarization）
+- 默认四级流水线（VAD/STT/LLM/TTS），每阶段多后端可换
+- 服务端实现 OpenAI Realtime 协议（WebSocket/WebRTC），兼容现有 Realtime 客户端
+- 一条命令本地运行，首次下载模型后可完全离线
+- 可选说话人分离与口型（viseme）输出，用于头像/机器人客户端
 
 ## 适用场景
 
-- 在自己的电脑上与本地模型进行语音对话
-- 把面向 OpenAI Realtime API 的应用切换到自托管服务器
-- 为机器人或虚拟形象客户端搭建语音交互后端
-- 按平台与硬件选择组合不同 STT/LLM/TTS 后端
+- 在自己电脑上与本地语音助手实时对话
+- 把依赖 OpenAI Realtime API 的应用切换到自托管服务器
+- 为 Reachy Mini 等机器人提供对话后端
+- 为头像/机器人客户端生成同步口型
 
 ## 场景标签
 
@@ -47,7 +47,6 @@
 
 > L11: A low-latency voice agent built from open models that **runs entirely on your computer**. One command starts a conv
 > L13: The default pipeline is **Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS**, and every stage is swappable. The s
-> L94: - LiveKit Agents, as the agent's realtime model
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `d2a3fd33aa37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `43a14bc156da` · [字段定义](../../DATASET.md)*

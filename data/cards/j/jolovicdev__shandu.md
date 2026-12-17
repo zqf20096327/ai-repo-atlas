@@ -1,6 +1,6 @@
 # jolovicdev/shandu
 
-⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://pypi.org/project/shandu/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://shandu.app) · 个人维护
 
 **开源深度研究 agent：LLM 多智能体搜索网络并写出带引用报告**
 

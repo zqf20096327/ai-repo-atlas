@@ -1,6 +1,6 @@
 # MykhailoDav/Plugin.Maui.AiChat
 
-⭐ 3 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MykhailoDav/Plugin.Maui.AiChat) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MykhailoDav/Plugin.Maui.AiChat) · 个人维护
 
 **给 .NET MAUI 开发者的 AI 聊天视图控件库**
 

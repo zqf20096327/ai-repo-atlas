@@ -1,6 +1,6 @@
 # danielmeppiel/genesis
 
-⭐ 98 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/danielmeppiel/genesis) · [官网](https://danielmeppiel.github.io/genesis/) · 个人维护
+⭐ 100 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/danielmeppiel/genesis) · [官网](https://danielmeppiel.github.io/genesis/) · 个人维护
 
 **为 AI 编码 agent 系统做架构设计的 Markdown 技能库**
 

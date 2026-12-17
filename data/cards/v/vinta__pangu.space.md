@@ -1,6 +1,6 @@
 # vinta/pangu.space
 
-⭐ 31 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/vinta/pangu.space) · [官网](https://pangu.space) · 个人维护 · 中文 README
+⭐ 29 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/vinta/pangu.space) · [官网](https://pangu.space) · 个人维护 · 中文 README
 
 **中日韩与西文间自动加空格的网站及 HTTP API 服务**
 

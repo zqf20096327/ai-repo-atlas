@@ -1,6 +1,6 @@
 # karanb192/awesome-claude-skills
 
-⭐ 627 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/karanb192/awesome-claude-skills) · 个人维护
+⭐ 631 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/karanb192/awesome-claude-skills) · 个人维护
 
 **面向 Claude Code/claude.ai/API 用户的 Claude Skills 社区策展目录**
 

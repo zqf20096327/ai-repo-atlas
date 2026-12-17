@@ -1,10 +1,10 @@
 # huggingface/trl
 
-⭐ 20,027 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/trl) · [官网](http://hf.co/docs/trl) · 组织维护
+⭐ 20,033 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/trl) · [官网](http://hf.co/docs/trl) · 组织维护
 
-**面向开发者的基础模型后训练库：支持 SFT/DPO/GRPO 等方法**
+**开发者用强化学习等方法后训练语言模型的库**
 
-构建于 🤗 Transformers 生态之上的后训练库，提供 SFTTrainer、DPOTrainer、GRPOTrainer、KTOTrainer、RewardTrainer 等多种训练器用于微调与对齐语言模型。借助 Accelerate 支持从单卡到多节点集群的 DDP、DeepSpeed、FSDP 分布式训练；与 PEFT 集成支持量化与 LoRA/QLoRA 训练；集成 Unsloth 优化内核加速训练；提供 CLI 无需写代码即可执行 SFT/DPO/KTO。另设 trl.experimental 实验区域存放不稳定特性。以 Python 包形式通过 pip 安装，源码采用 Apache-2.0 许可。
+TRL 是基于 🤗 Transformers 构建的后训练（post-training）库，通过 SFTTrainer、GRPOTrainer、DPOTrainer、KTOTrainer、RewardTrainer 等 trainer 提供监督微调与偏好对齐算法；借助 Accelerate 支持从单 GPU 到多节点集群的 DDP/DeepSpeed/FSDP 分布式训练，集成 PEFT 做量化与 LoRA/QLoRA 训练，集成 Unsloth 加速内核；提供无需写代码的 CLI。Apache-2.0 许可，按 pip 或源码安装。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 提供 SFT/DPO/GRPO/KTO/Reward 等多种后训练 trainer
-- 支持 DDP、DeepSpeed ZeRO、FSDP 分布式训练，可扩展至多节点
-- CLI 无需写代码即可执行 SFT/DPO/KTO 微调
-- AsyncGRPOTrainer 用 vLLM 服务器生成 rollout，与训练重叠执行
+- SFT/GRPO/DPO/KTO/Reward 等多种后训练 trainer
+- AsyncGRPOTrainer 用 vLLM 服务器流式产出 rollout，生成与训练重叠
+- CLI 免代码执行 SFT/DPO/KTO 训练
+- 基于 Accelerate/PEFT/DeepSpeed 的分布式与低资源训练
 
 ## 适用场景
 
-- 对自定义数据集做监督微调训练自己的模型
-- 用偏好数据做 DPO/KTO 对齐训练
-- 用 GRPO 强化学习方法后训练推理模型
-- 在资源有限硬件上用 LoRA/QLoRA 微调大模型
+- 在自定义数据集上对语言模型做监督微调
+- 用偏好数据（DPO/KTO）对模型做对齐后训练
+- 训练用于 DeepSeek-R1 类流程的 GRPO 奖励驱动模型
+- 不用写代码、通过命令行快速跑微调实验
 
 ## 场景标签
 
@@ -44,8 +44,8 @@
 
 ## 证据(README 行号)
 
-> L7:  A comprehensive library to post-train foundation models
 > L20: TRL is a cutting-edge library designed for post-training foundation models using advanced techniques like Supervise
+> L24: - **Trainers**: Various fine-tuning methods are easily accessible via trainers like `SFTTrainer`, `GRPOTrainer`, `A
 > L31: - **Command Line Interface (CLI)**: A simple interface lets you fine-tune with models without needing to write code
 
 ## 星数曲线
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `491c4547dde9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `13c054ed1f2b` · [字段定义](../../DATASET.md)*

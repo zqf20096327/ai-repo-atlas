@@ -1,6 +1,6 @@
 # PinkR1ver/vibe-roast
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PinkR1ver/vibe-roast) · [官网](https://www.npmjs.com/package/vibe-roast) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PinkR1ver/vibe-roast) · [官网](https://www.npmjs.com/package/vibe-roast) · 个人维护 · 中文 README
 
 **读取本地 AI 编码历史，生成 16 型编程人格画像与吐槽报告**
 

@@ -1,6 +1,6 @@
 # nullgen-inc/ai-blocklist
 
-⭐ 13 · JavaScript · CC0-1.0 · 推送 2026-10-15 · [GitHub](https://github.com/nullgen-inc/ai-blocklist) · [官网](https://nullgen.ai) · 组织维护
+⭐ 14 · JavaScript · CC0-1.0 · 推送 2026-10-15 · [GitHub](https://github.com/nullgen-inc/ai-blocklist) · [官网](https://nullgen.ai) · 组织维护
 
 **给家长/管理员屏蔽生成式 AI 站点与 API 的每日更新封锁清单**
 

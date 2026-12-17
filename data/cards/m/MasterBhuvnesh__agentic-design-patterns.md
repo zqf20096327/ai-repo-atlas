@@ -1,6 +1,6 @@
 # MasterBhuvnesh/agentic-design-patterns
 
-⭐ 13 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/MasterBhuvnesh/agentic-design-patterns) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/MasterBhuvnesh/agentic-design-patterns) · 个人维护
 
 **面向 agent 开发者的 21 种 agentic 设计模式教程文档**
 

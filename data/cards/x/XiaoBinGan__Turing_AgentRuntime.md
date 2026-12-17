@@ -1,6 +1,6 @@
 # XiaoBinGan/Turing_AgentRuntime
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/XiaoBinGan/Turing_AgentRuntime) · [官网](https://xiaobingan.github.io/Turing_AgentRuntime/) · 个人维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/XiaoBinGan/Turing_AgentRuntime) · [官网](https://xiaobingan.github.io/Turing_AgentRuntime/) · 个人维护 · 中文 README
 
 **生产形态的 LLM Agent 运行时，团队可共享的骨架**
 

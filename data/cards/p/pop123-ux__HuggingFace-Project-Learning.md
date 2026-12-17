@@ -1,6 +1,6 @@
 # pop123-ux/HuggingFace-Project-Learning
 
-⭐ 17 · Jupyter Notebook · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/pop123-ux/HuggingFace-Project-Learning) · 个人维护
+⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/pop123-ux/HuggingFace-Project-Learning) · 个人维护
 
 **Hugging Face 课程实践笔记本集：38 个可运行的 NLP/LLM 学习路径**
 

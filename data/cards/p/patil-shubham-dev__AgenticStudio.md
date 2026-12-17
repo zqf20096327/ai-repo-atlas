@@ -1,6 +1,6 @@
 # patil-shubham-dev/AgenticStudio
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/patil-shubham-dev/AgenticStudio) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/patil-shubham-dev/AgenticStudio) · 个人维护 · 中文 README
 
 **为开发者复刻 Claude Desktop 界面的开源桌面 AI 工作台，可接自有模型核**
 

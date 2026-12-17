@@ -1,6 +1,6 @@
 # izzzzzi/agent-assh
 
-⭐ 22 · Go · MIT · 推送 2026-11-09 · [GitHub](https://github.com/izzzzzi/agent-assh) · 个人维护 · 中文 README
+⭐ 23 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/izzzzzi/agent-assh) · 个人维护 · 中文 README
 
 **为 LLM agent 准备的 SSH 工作流工具，节省上下文**
 

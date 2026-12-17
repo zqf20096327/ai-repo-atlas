@@ -1,6 +1,6 @@
 # deepvariance/tensorfactory-integrations
 
-⭐ 15 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/deepvariance/tensorfactory-integrations) · [官网](https://tensorfactory.ai/docs/) · 组织维护
+⭐ 15 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/deepvariance/tensorfactory-integrations) · [官网](https://tensorfactory.ai/docs/) · 组织维护
 
 **一条命令把 TensorFactory 模型接入各编程 Agent 工具**
 

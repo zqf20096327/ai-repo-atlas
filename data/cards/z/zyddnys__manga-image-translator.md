@@ -1,6 +1,6 @@
 # zyddnys/manga-image-translator
 
-⭐ 10,774 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/zyddnys/manga-image-translator) · [官网](https://cotrans.touhou.ai/) · 个人维护
+⭐ 10,787 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/zyddnys/manga-image-translator) · [官网](https://cotrans.touhou.ai/) · 个人维护
 
 **一键翻译漫画等各类图片内文字的工具**
 

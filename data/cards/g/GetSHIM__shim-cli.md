@@ -1,6 +1,6 @@
 # GetSHIM/shim-cli
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/GetSHIM/shim-cli) · [官网](https://getshim.tech/products/shim-cli) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/GetSHIM/shim-cli) · [官网](https://getshim.tech/products/shim-cli) · 组织维护
 
 **给编码代理的本地流量审计与隐私脱敏工具**
 

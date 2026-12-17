@@ -1,6 +1,6 @@
 # Wind-Alice/AliceMarket
 
-⭐ 275 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Wind-Alice/AliceMarket) · [官网](https://market.windalice.com) · 组织维护 · 中文 README
+⭐ 279 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Wind-Alice/AliceMarket) · [官网](https://market.windalice.com) · 组织维护 · 中文 README
 
 **把万得金融数据与专家分析能力接入各类 AI Agent 的 Skill 市场**
 

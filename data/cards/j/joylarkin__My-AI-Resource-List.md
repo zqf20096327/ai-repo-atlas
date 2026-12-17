@@ -1,6 +1,6 @@
 # joylarkin/My-AI-Resource-List
 
-⭐ 23 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joylarkin/My-AI-Resource-List) · 个人维护
+⭐ 23 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/joylarkin/My-AI-Resource-List) · 个人维护
 
 **AI 生态资源策展清单：活动日历、论文、榜单、政策等链接汇编**
 

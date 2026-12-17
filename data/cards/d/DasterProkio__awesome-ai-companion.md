@@ -1,6 +1,6 @@
 # DasterProkio/awesome-ai-companion
 
-⭐ 1,393 · HTML · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 组织维护 · 中文 README
+⭐ 1,402 · HTML · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 组织维护 · 中文 README
 
 **长期 AI 伴侣/桌面宠物开源项目策展清单**
 

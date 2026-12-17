@@ -1,6 +1,6 @@
 # HKUDS/Vibe-Trading
 
-⭐ 40,105 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 40,188 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
 **个人量化交易 Agent：研究、回测与模拟交易**
 

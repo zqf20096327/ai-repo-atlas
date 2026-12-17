@@ -1,6 +1,6 @@
 # ThinkOffApp/tensorfold-android
 
-⭐ 157 · Java · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
+⭐ 160 · Java · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
 **安卓离线语音文字聊天应用：在手机 GPU 上本地运行 35B 模型**
 

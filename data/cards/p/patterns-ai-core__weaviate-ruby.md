@@ -1,6 +1,6 @@
 # patterns-ai-core/weaviate-ruby
 
-⭐ 59 · Ruby · MIT · 推送 2026-10-21 · [GitHub](https://github.com/patterns-ai-core/weaviate-ruby) · [官网](https://rubydoc.info/gems/weaviate-ruby) · 个人维护
+⭐ 60 · Ruby · MIT · 推送 2026-10-21 · [GitHub](https://github.com/patterns-ai-core/weaviate-ruby) · [官网](https://rubydoc.info/gems/weaviate-ruby) · 个人维护
 
 **Weaviate 向量数据库 API 的 Ruby 客户端库**
 

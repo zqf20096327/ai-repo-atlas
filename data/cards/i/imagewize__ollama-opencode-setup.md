@@ -1,6 +1,6 @@
 # imagewize/ollama-opencode-setup
 
-⭐ 14 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/imagewize/ollama-opencode-setup) · 个人维护
+⭐ 14 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/imagewize/ollama-opencode-setup) · 个人维护
 
 **Apple Silicon 上用本地 Ollama 模型运行 OpenCode CLI 的配置与文档集**
 

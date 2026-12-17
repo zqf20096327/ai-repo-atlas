@@ -1,6 +1,6 @@
 # Podwarden/leanprompt
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Podwarden/leanprompt) · [官网](https://github.com/Podwarden/leanprompt) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Podwarden/leanprompt) · [官网](https://github.com/Podwarden/leanprompt) · 组织维护
 
 **审计 LLM 应用 token 浪费的编码 agent 技能集**
 

@@ -1,6 +1,6 @@
 # Bc408/BeCoder-IDE
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Bc408/BeCoder-IDE) · [官网](https://ide.becoder.tech/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Bc408/BeCoder-IDE) · [官网](https://ide.becoder.tech/) · 个人维护 · 中文 README
 
 **面向 OI/ICPC 的 Windows C/C++ 竞赛编程编辑器**
 

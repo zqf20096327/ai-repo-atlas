@@ -1,6 +1,6 @@
 # aviaryan/awesome-ai-games
 
-⭐ 53 · 推送 2026-11-29 · [GitHub](https://github.com/aviaryan/awesome-ai-games) · 个人维护
+⭐ 54 · 推送 2026-11-29 · [GitHub](https://github.com/aviaryan/awesome-ai-games) · 个人维护
 
 **浏览器可玩的 AI 制作游戏清单（复刻与原创）**
 

@@ -1,6 +1,6 @@
 # kr-colab/ReLERNN
 
-⭐ 76 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/kr-colab/ReLERNN) · 组织维护
+⭐ 77 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/kr-colab/ReLERNN) · 组织维护
 
 **用循环神经网络从测序数据推断全基因组重组率图谱的工具**
 

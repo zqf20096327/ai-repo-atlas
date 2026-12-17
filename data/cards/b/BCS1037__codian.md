@@ -1,6 +1,6 @@
 # BCS1037/codian
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/BCS1037/codian) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/BCS1037/codian) · 个人维护 · 中文 README
 
 **Obsidian 多本地编码 Agent 工作区插件**
 

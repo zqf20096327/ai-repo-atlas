@@ -1,6 +1,6 @@
 # jaykwok/jav-sub
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
 
 **给日语视频一键生成日文/中文/双语 SRT 字幕的 Windows 桌面工具**
 

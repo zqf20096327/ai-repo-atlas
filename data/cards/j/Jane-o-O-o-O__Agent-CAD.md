@@ -1,6 +1,6 @@
 # Jane-o-O-o-O/Agent-CAD
 
-⭐ 15 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Jane-o-O-o-O/Agent-CAD) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Jane-o-O-o-O/Agent-CAD) · 个人维护 · 中文 README
 
 **把机械设计需求转成参数化3D实体与可编辑2D工程图的 AI CAD agent**
 

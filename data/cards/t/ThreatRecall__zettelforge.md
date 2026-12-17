@@ -1,6 +1,6 @@
 # ThreatRecall/zettelforge
 
-⭐ 73 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ThreatRecall/zettelforge) · [官网](https://docs.threatrecall.ai/) · 组织维护
+⭐ 74 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ThreatRecall/zettelforge) · [官网](https://docs.threatrecall.ai/) · 组织维护
 
 **给 CTI 分析师与 Agent 提供本地带出处的威胁情报记忆库**
 

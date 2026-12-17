@@ -1,6 +1,6 @@
 # blackurd/gemini-jailbreak
 
-⭐ 42 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/blackurd/gemini-jailbreak) · [官网](https://gemini-jailbreak.online) · 个人维护
+⭐ 41 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/blackurd/gemini-jailbreak) · [官网](https://gemini-jailbreak.online) · 个人维护
 
 **面向学习者的 Gemini 越狱与提示注入教育指南**
 

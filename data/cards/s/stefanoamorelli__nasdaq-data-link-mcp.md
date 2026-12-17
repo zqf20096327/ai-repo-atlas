@@ -1,6 +1,6 @@
 # stefanoamorelli/nasdaq-data-link-mcp
 
-⭐ 68 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/stefanoamorelli/nasdaq-data-link-mcp) · [官网](https://amorelli.tech/open-source/nasdaq-data-link-mcp) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/stefanoamorelli/nasdaq-data-link-mcp) · [官网](https://amorelli.tech/open-source/nasdaq-data-link-mcp) · 个人维护
 
 **让 LLM 通过 MCP 访问 Nasdaq 金融数据的服务器**
 

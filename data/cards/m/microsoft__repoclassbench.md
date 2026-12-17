@@ -1,6 +1,6 @@
 # microsoft/repoclassbench
 
-⭐ 18 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/repoclassbench) · [官网](https://arxiv.org/abs/2405.01573) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/repoclassbench) · [官网](https://arxiv.org/abs/2405.01573) · 组织维护
 
 **仓库级类代码生成基准与 RRR 评测框架（ICML'24 DMLR）**
 

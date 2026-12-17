@@ -1,6 +1,6 @@
 # roymasad/ArchiCode
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/roymasad/ArchiCode) · [官网](https://archicode.pixel-hat.com) · 个人维护
+⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/roymasad/ArchiCode) · [官网](https://archicode.pixel-hat.com) · 个人维护
 
 **图优先的本地 AI 编码工作台：架构图作为人与 agent 的共享真相**
 

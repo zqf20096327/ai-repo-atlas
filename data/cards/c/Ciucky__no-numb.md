@@ -1,6 +1,6 @@
 # Ciucky/no-numb
 
-⭐ 34 · Shell · 推送 2026-06-19 · [GitHub](https://github.com/Ciucky/no-numb) · 个人维护
+⭐ 35 · Shell · 推送 2026-06-19 · [GitHub](https://github.com/Ciucky/no-numb) · 个人维护
 
 **Claude Code 插件：对刚写的代码提问并闸住会话直到答对**
 

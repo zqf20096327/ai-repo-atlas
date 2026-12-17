@@ -1,6 +1,6 @@
 # ychenfen/dafeiyu-qq-companion
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/ychenfen/dafeiyu-qq-companion) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/ychenfen/dafeiyu-qq-companion) · 个人维护 · 中文 README
 
 **在 QQ 里部署 AI 恋人角色扮演机器人的提示词架构与插件工程**
 

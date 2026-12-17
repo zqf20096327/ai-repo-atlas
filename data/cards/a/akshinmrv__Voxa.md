@@ -1,6 +1,6 @@
 # akshinmrv/Voxa
 
-⭐ 27 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 个人维护
 
 **单文件 Python CLI：将视频配音到另一语言且保持同步**
 

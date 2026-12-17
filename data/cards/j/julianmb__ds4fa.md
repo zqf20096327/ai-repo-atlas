@@ -1,6 +1,6 @@
 # julianmb/ds4fa
 
-⭐ 21 · C · MIT · 推送 2026-08-28 · [GitHub](https://github.com/julianmb/ds4fa) · 个人维护
+⭐ 22 · C · MIT · 推送 2026-08-28 · [GitHub](https://github.com/julianmb/ds4fa) · 个人维护
 
 **在 AMD Strix Halo 上本地推理 DeepSeek V4 Flash 的引擎 fork**
 

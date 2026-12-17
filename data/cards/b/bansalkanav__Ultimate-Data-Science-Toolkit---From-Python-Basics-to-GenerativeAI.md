@@ -1,6 +1,6 @@
 # bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI
 
-⭐ 973 · Jupyter Notebook · GPL-3.0 · 推送 2026-04-08 · [GitHub](https://github.com/bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI) · 个人维护
+⭐ 972 · Jupyter Notebook · GPL-3.0 · 推送 2026-04-08 · [GitHub](https://github.com/bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI) · 个人维护
 
 **数据科学与生成式 AI 学习课程仓库，含 MLOps 与案例**
 

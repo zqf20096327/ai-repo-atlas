@@ -1,6 +1,6 @@
 # Airavat-Research/cascaide-ts
 
-⭐ 19 · TypeScript · MIT · 推送 2026-05-27 · [GitHub](https://github.com/Airavat-Research/cascaide-ts) · [官网](https://www.cascaide-ts.com) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Airavat-Research/cascaide-ts) · [官网](https://www.cascaide-ts.com) · 个人维护
 
 **TypeScript 全栈 agent 运行时与编排框架，跨 JS 运行时部署**
 

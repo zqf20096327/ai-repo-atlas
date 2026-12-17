@@ -1,6 +1,6 @@
 # laresbernardo/lares
 
-⭐ 241 · R · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/laresbernardo/lares) · [官网](https://laresbernardo.github.io/lares/) · 个人维护
+⭐ 240 · R · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/laresbernardo/lares) · [官网](https://laresbernardo.github.io/lares/) · 个人维护
 
 **R 分析师的机器学习与日常分析自动化工具包**
 

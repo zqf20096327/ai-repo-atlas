@@ -1,6 +1,6 @@
 # genai-io/san
 
-⭐ 148 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
+⭐ 148 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
 
 **单 Go 二进制的终端 agent 运行时，多模型接入**
 

@@ -1,6 +1,6 @@
 # pugport/pugport
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/pugport/pugport) · [官网](https://pugport.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pugport/pugport) · [官网](https://pugport.com) · 个人维护 · 中文 README
 
 **把多个 AI 订阅账号聚合在一个聊天里，自动按用量路由任务**
 

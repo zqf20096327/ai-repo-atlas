@@ -1,6 +1,6 @@
 # santoshpremi/KathaGPT
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/santoshpremi/KathaGPT) · [官网](https://santoshpremi.github.io/KathaGPT/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/santoshpremi/KathaGPT) · [官网](https://santoshpremi.github.io/KathaGPT/) · 个人维护
 
 **本地运行的私有 AI 桌面聊天应用，无需 API key**
 

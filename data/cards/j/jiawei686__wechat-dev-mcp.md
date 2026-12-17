@@ -1,6 +1,6 @@
 # jiawei686/wechat-dev-mcp
 
-⭐ 21 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/jiawei686/wechat-dev-mcp) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/jiawei686/wechat-dev-mcp) · 个人维护 · 中文 README
 
 **让 AI 客户端自动调试微信小程序/小游戏的 MCP 服务器**
 

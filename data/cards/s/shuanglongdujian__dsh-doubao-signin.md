@@ -1,6 +1,6 @@
 # shuanglongdujian/dsh-doubao-signin
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
 
 **把豆包网页账号封装为 DSH 插件与本地 API 网关的工具**
 

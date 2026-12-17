@@ -1,6 +1,6 @@
 # Atomic-man007/Awesome_Multimodel_LLM
 
-⭐ 378 · 推送 2026-11-08 · [GitHub](https://github.com/Atomic-man007/Awesome_Multimodel_LLM) · 个人维护
+⭐ 377 · 推送 2026-11-08 · [GitHub](https://github.com/Atomic-man007/Awesome_Multimodel_LLM) · 个人维护
 
 **多模态大语言模型资源策展清单，供研究者追踪进展**
 

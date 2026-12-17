@@ -1,6 +1,6 @@
 # rokbenko/roboglot
 
-⭐ 305 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://pypi.org/project/roboglot/) · 个人维护
+⭐ 305 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://pypi.org/project/roboglot/) · 个人维护
 
 **用 LLM 当大脑、以自然语言指挥和互联机器人的通信层**
 

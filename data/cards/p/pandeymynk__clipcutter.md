@@ -1,6 +1,6 @@
 # pandeymynk/clipcutter
 
-⭐ 32 · Python · 推送 2026-11-30 · [GitHub](https://github.com/pandeymynk/clipcutter) · [官网](https://clipcutter-nine.vercel.app) · 个人维护
+⭐ 33 · Python · 推送 2026-11-30 · [GitHub](https://github.com/pandeymynk/clipcutter) · [官网](https://clipcutter-nine.vercel.app) · 个人维护
 
 **为创作者把长视频/直播自动切为带钩子与字幕的竖屏短视频**
 

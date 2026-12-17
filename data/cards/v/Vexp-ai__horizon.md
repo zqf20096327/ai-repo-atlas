@@ -1,6 +1,6 @@
 # Vexp-ai/horizon
 
-⭐ 12 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/Vexp-ai/horizon) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/Vexp-ai/horizon) · 组织维护
 
 **让 16GB 本地小模型做可验证代码/数学的验证层研究项目**
 

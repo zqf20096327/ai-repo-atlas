@@ -1,6 +1,6 @@
 # urmzd/incipit
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/urmzd/incipit) · [官网](https://urmzd.com/projects/incipit) · 个人维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/urmzd/incipit) · [官网](https://urmzd.com/projects/incipit) · 个人维护
 
 **结构化简历数据转多格式文档的 CLI，附可管道化的 AI 提示词**
 

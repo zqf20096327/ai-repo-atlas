@@ -1,6 +1,6 @@
 # mnkz/pocket-super-agent-station
 
-⭐ 3 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mnkz/pocket-super-agent-station) · [官网](https://mnkz.github.io/pocket-super-agent-station/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mnkz/pocket-super-agent-station) · [官网](https://mnkz.github.io/pocket-super-agent-station/) · 个人维护
 
 **桌面编排站：隔离运行多个编码 agent CLI 并计量配额成本**
 

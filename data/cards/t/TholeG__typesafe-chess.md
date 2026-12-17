@@ -1,6 +1,6 @@
 # TholeG/typesafe-chess
 
-⭐ 11 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/TholeG/typesafe-chess) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/TholeG/typesafe-chess) · 个人维护
 
 **让两个 Jev 模型对弈国际象棋的演示项目**
 

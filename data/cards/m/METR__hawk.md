@@ -1,6 +1,6 @@
 # METR/hawk
 
-⭐ 128 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/METR/hawk) · [官网](https://hawk.metr.org) · 组织维护
+⭐ 129 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/METR/hawk) · [官网](https://hawk.metr.org) · 组织维护
 
 **在 AWS 上部署与运行 Inspect AI 评测的云平台**
 

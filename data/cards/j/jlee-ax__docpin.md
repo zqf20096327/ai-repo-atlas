@@ -1,6 +1,6 @@
 # jlee-ax/docpin
 
-⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/jlee-ax/docpin) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向研究者的 PDF 论文问答 agent，答案可溯源到原文段落**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

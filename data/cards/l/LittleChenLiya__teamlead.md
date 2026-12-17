@@ -1,6 +1,6 @@
 # LittleChenLiya/teamlead
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
+⭐ 75 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
 **为编码 agent 提供目标拆分、并行任务线与可恢复运行记录的编排 CLI**
 

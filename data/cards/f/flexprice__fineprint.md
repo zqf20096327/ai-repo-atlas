@@ -1,6 +1,6 @@
 # flexprice/fineprint
 
-⭐ 13 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/flexprice/fineprint) · [官网](fineprint.flexprice.io) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/flexprice/fineprint) · [官网](fineprint.flexprice.io) · 组织维护
 
 **面向企业的 LLM 合同账单数据抽取基准与排行榜**
 

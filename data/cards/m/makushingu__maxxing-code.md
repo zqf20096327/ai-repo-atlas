@@ -1,6 +1,6 @@
 # makushingu/maxxing-code
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/makushingu/maxxing-code) · [官网](https://maxxing-code.com) · 组织维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/makushingu/maxxing-code) · [官网](https://maxxing-code.com) · 组织维护
 
 **终端里的开源编码 Agent：接任意 API key 辅助写代码**
 

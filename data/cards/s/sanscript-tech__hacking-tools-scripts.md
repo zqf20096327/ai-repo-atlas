@@ -1,6 +1,6 @@
 # sanscript-tech/hacking-tools-scripts
 
-⭐ 73 · Jupyter Notebook · GPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/sanscript-tech/hacking-tools-scripts) · 组织维护
+⭐ 72 · Jupyter Notebook · GPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/sanscript-tech/hacking-tools-scripts) · 组织维护
 
 **面向初学者的黑客工具与脚本合集（开源活动项目）**
 

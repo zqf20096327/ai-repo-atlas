@@ -1,6 +1,6 @@
 # superlinked/sie
 
-⭐ 3,600 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
+⭐ 3,603 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
 
 **自托管推理引擎：一个集群伺服 agent 所需的 100+ 开源模型**
 

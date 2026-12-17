@@ -1,6 +1,6 @@
 # kevinelliott/agentmanager
 
-⭐ 45 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kevinelliott/agentmanager) · [官网](https://kevinelliott.github.io/agentmanager/) · 个人维护
+⭐ 47 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kevinelliott/agentmanager) · [官网](https://kevinelliott.github.io/agentmanager/) · 个人维护
 
 **检测、安装与管理 AI Agent CLI 工具的 CLI/TUI 应用**
 

@@ -1,6 +1,6 @@
 # yuri-os/awesome-agentic-ai-waifus
 
-⭐ 10 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/yuri-os/awesome-agentic-ai-waifus) · [官网](https://yurios.org/resources.html) · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/yuri-os/awesome-agentic-ai-waifus) · [官网](https://yurios.org/resources.html) · 个人维护
 
 **开源 AI 伴侣（AI waifu）项目策展清单**
 

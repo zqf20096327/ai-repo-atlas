@@ -1,6 +1,6 @@
 # abdallahmagdy15/mudriknow
 
-⭐ 46 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/abdallahmagdy15/mudriknow) · [官网](https://abdallahmagdy15.github.io/mudriknow/) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/abdallahmagdy15/mudriknow) · [官网](https://abdallahmagdy15.github.io/mudriknow/) · 个人维护
 
 **读屏桌面 AI 代理：快捷键捕获窗口上下文，回答/操作/分步引导**
 

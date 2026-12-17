@@ -1,6 +1,6 @@
 # thePM001/AEP-agent-element-protocol
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/thePM001/AEP-agent-element-protocol) · [官网](https://aep.newlisbon.agency) · 个人维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/thePM001/AEP-agent-element-protocol) · [官网](https://aep.newlisbon.agency) · 个人维护
 
 **给 AI agent 加确定性零信任输出管控的治理协议**
 

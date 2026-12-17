@@ -1,6 +1,6 @@
 # Lauricamphoric300/Termux-Commands
 
-⭐ 17 · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lauricamphoric300/Termux-Commands) · 个人维护
+⭐ 18 · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lauricamphoric300/Termux-Commands) · 个人维护
 
 **在 Android Termux 上一键安装常用 Linux 包的脚本工具**
 

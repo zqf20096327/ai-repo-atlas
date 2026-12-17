@@ -1,6 +1,6 @@
 # ricber/digital-agriculture-datasets
 
-⭐ 128 · GPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/ricber/digital-agriculture-datasets) · 个人维护
+⭐ 130 · GPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/ricber/digital-agriculture-datasets) · 个人维护
 
 **农业与野外机器人 AI 数据集策展清单**
 

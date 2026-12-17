@@ -1,6 +1,6 @@
 # hsq2004815-oss/resource-hub-desktop
 
-⭐ 12 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/hsq2004815-oss/resource-hub-desktop) · [官网](https://github.com/hsq2004815-oss/resource-hub-desktop/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hsq2004815-oss/resource-hub-desktop) · [官网](https://github.com/hsq2004815-oss/resource-hub-desktop/releases/latest) · 个人维护 · 中文 README
 
 **Windows 快捷启动器：一键呼出面板管理网站、文件夹收藏**
 

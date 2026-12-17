@@ -1,6 +1,6 @@
 # NVIDIA/nv-embedding-cache
 
-⭐ 33 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/nv-embedding-cache) · 组织维护
+⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/nv-embedding-cache) · 组织维护
 
 **推荐系统的高性能分层 embedding 查找缓存 SDK**
 

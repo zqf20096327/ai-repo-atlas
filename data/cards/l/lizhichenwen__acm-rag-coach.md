@@ -1,6 +1,6 @@
 # lizhichenwen/acm-rag-coach
 
-⭐ 4 · Python · 推送 2026-11-21 · [GitHub](https://github.com/lizhichenwen/acm-rag-coach) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-16 · [GitHub](https://github.com/lizhichenwen/acm-rag-coach) · 个人维护 · 中文 README
 
 **面向 ACM 竞赛学生的 RAG 智能陪练与代码诊断系统**
 

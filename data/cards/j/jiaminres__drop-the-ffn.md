@@ -1,6 +1,6 @@
 # jiaminres/drop-the-ffn
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jiaminres/drop-the-ffn) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/jiaminres/drop-the-ffn) · 个人维护 · 中文 README
 
 **用列注意力替换 FFN 的 107M TinyStories 语言模型及训练工具**
 

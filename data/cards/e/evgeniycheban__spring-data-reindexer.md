@@ -1,6 +1,6 @@
 # evgeniycheban/spring-data-reindexer
 
-⭐ 24 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/evgeniycheban/spring-data-reindexer) · 个人维护
+⭐ 24 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/evgeniycheban/spring-data-reindexer) · 个人维护
 
 **面向 Reindexer 数据库的 Spring Data 访问模块**
 

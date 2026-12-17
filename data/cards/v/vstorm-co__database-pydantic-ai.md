@@ -1,6 +1,6 @@
 # vstorm-co/database-pydantic-ai
 
-⭐ 22 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/vstorm-co/database-pydantic-ai) · [官网](https://vstorm-co.github.io/database-pydantic-ai/) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/vstorm-co/database-pydantic-ai) · [官网](https://vstorm-co.github.io/database-pydantic-ai/) · 组织维护
 
 **给 Pydantic AI agent 的 SQL 数据库工具集：查库表与执行查询**
 

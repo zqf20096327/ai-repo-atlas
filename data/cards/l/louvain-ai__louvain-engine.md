@@ -1,6 +1,6 @@
 # louvain-ai/louvain-engine
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/louvain-ai/louvain-engine) · [官网](https://louvain.ai/engine) · 组织维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/louvain-ai/louvain-engine) · [官网](https://louvain.ai/engine) · 组织维护
 
 **企业 AI agent 的带权限围栏混合检索引擎**
 

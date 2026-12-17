@@ -1,6 +1,6 @@
 # kartikksandhu/ClipApp
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kartikksandhu/ClipApp) · [官网](https://kartikksandhu.github.io/ClipApp/) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kartikksandhu/ClipApp) · [官网](https://kartikksandhu.github.io/ClipApp/) · 个人维护
 
 **本地 AI 帮创作者把长视频切成 9:16 短视频**
 

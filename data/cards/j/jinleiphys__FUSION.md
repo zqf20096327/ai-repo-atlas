@@ -1,6 +1,6 @@
 # jinleiphys/FUSION
 
-⭐ 28 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/jinleiphys/FUSION) · [官网](https://vibeinscience.com/) · 组织维护 · 中文 README
+⭐ 29 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/jinleiphys/FUSION) · [官网](https://vibeinscience.com/) · 组织维护 · 中文 README
 
 **核物理 AI 代理技能插件：驱动 28 个科学代码与 6.1 万页离线文献**
 

@@ -1,6 +1,6 @@
 # Elfonie/TypePatchLLM
 
-⭐ 158 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
+⭐ 186 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
 
 **逆向工程师用本地 LLM 在 Ghidra 恢复剥离二进制的 C/C++ 类型**
 

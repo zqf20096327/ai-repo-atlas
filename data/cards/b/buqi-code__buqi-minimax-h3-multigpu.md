@@ -1,6 +1,6 @@
 # buqi-code/buqi-minimax-h3-multigpu
 
-⭐ 40 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/buqi-code/buqi-minimax-h3-multigpu) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/buqi-code/buqi-minimax-h3-multigpu) · 个人维护 · 中文 README
 
 **ComfyUI 节点：MiniMax H3 多卡 Ulysses 序列并行推理**
 

@@ -1,6 +1,6 @@
 # Dongbumlee/ontosmith
 
-⭐ 321 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Dongbumlee/ontosmith) · [官网](https://dongbumlee.github.io/ontosmith/) · 个人维护
+⭐ 324 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Dongbumlee/ontosmith) · [官网](https://dongbumlee.github.io/ontosmith/) · 个人维护
 
 **从文档构建受治理知识图谱的本体驱动工具，每条事实可溯源**
 
