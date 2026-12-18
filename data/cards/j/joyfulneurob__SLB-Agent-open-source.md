@@ -1,6 +1,6 @@
 # joyfulneurob/SLB-Agent-open-source
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joyfulneurob/SLB-Agent-open-source) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joyfulneurob/SLB-Agent-open-source) · 个人维护 · 中文 README
 
 **本地运行的桌面 AI Agent，接入多厂商模型读写文件执行命令**
 

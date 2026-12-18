@@ -1,6 +1,6 @@
 # kaykavous-ai/tesla-p40-dell-precision-5820
 
-⭐ 11 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/kaykavous-ai/tesla-p40-dell-precision-5820) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/kaykavous-ai/tesla-p40-dell-precision-5820) · 个人维护
 
 **Dell 5820 上 Tesla P40 无法 POST 的根因分析与免刷写 UEFI 修复指南**
 

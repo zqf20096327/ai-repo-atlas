@@ -1,6 +1,6 @@
 # Popcornnnnnnnn/wechat-mcp
 
-⭐ 41 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Popcornnnnnnnn/wechat-mcp) · 个人维护 · 中文 README
+⭐ 43 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Popcornnnnnnnn/wechat-mcp) · 个人维护 · 中文 README
 
 **macOS 微信数据的 MCP 服务器：解密数据库供 AI 客户端查询**
 

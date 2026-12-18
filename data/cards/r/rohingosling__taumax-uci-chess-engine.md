@@ -1,6 +1,6 @@
 # rohingosling/taumax-uci-chess-engine
 
-⭐ 19 · Rust · MIT · 推送 2026-09-22 · [GitHub](https://github.com/rohingosling/taumax-uci-chess-engine) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-09-22 · [GitHub](https://github.com/rohingosling/taumax-uci-chess-engine) · 个人维护
 
 **基于因果熵方程 F=T∇Sτ 的 UCI 国际象棋引擎**
 

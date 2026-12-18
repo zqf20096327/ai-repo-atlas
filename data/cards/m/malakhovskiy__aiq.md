@@ -1,6 +1,6 @@
 # malakhovskiy/aiq
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/malakhovskiy/aiq) · [官网](https://github.com/malakhovskiy/aiq#readme) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/malakhovskiy/aiq) · [官网](https://github.com/malakhovskiy/aiq#readme) · 个人维护
 
 **终端一行命令询问 AI 模型的零依赖 CLI 工具**
 

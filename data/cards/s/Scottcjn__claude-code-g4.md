@@ -1,6 +1,6 @@
 # Scottcjn/claude-code-g4
 
-⭐ 74 · C · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Scottcjn/claude-code-g4) · [官网](https://rustchain.org) · 个人维护
+⭐ 73 · C · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Scottcjn/claude-code-g4) · [官网](https://rustchain.org) · 个人维护
 
 **在 PowerPC G4/G5 老 Mac 上运行 Claude Code 的移植项目**
 

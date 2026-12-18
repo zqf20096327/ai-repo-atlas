@@ -1,6 +1,6 @@
 # AgentBull/open-ankole
 
-⭐ 234 · Elixir · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AgentBull/open-ankole) · [官网](https://ankole.agentbull.com/) · 组织维护 · 中文 README
+⭐ 235 · Elixir · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AgentBull/open-ankole) · [官网](https://ankole.agentbull.com/) · 组织维护 · 中文 README
 
 **自托管企业 Agent Harness：在 Slack/Teams/飞书等渠道运行持久化 AI Agent**
 

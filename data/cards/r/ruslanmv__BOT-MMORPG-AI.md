@@ -1,6 +1,6 @@
 # ruslanmv/BOT-MMORPG-AI
 
-⭐ 328 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
+⭐ 329 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
 
 **观看并学习你的操作、自动代玩 MMORPG/RPG 的 AI 助手**
 

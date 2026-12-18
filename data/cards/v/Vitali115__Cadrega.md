@@ -1,6 +1,6 @@
 # Vitali115/Cadrega
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Vitali115/Cadrega) · [官网](https://cadrega.ai) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Vitali115/Cadrega) · [官网](https://cadrega.ai) · 个人维护
 
 **给编码 Agent 用的 macOS 桌面工作台：多 Provider 会话与工作工具**
 

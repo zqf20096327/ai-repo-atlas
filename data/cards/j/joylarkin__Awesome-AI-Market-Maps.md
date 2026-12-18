@@ -1,6 +1,6 @@
 # joylarkin/Awesome-AI-Market-Maps
 
-⭐ 358 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joylarkin/Awesome-AI-Market-Maps) · 个人维护
+⭐ 358 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/joylarkin/Awesome-AI-Market-Maps) · 个人维护
 
 **面向 AI 从业者的 500+ 风投/分析师 AI 市场地图清单**
 

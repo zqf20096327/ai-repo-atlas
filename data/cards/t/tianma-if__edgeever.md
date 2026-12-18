@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,417 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,438 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 组织维护 · 中文 README
 
-**开源三栏笔记与知识库应用，支持多端同步与 AI Agent 接入**
+**AI 原生笔记应用：个人知识库与多端同步**
 
-EdgeEver 是一个开源的笔记与知识库工作区，保留树视图·笔记列表·编辑器的三栏工作流，提供富文本/Markdown 双模式编辑、白板、思维导图、多维表格、网页剪藏（20+ 平台解析器）、Notion 与飞书双向同步、IMAP 邮件采集，以及从 Evernote/Obsidian/Notion 等的一键导入。AI 部分包括侧边栏助手（BYOK，兼容 OpenAI/Anthropic/Gemini 及自定义端点）、对话式生成思维导图/图表/信息图、音视频转写，以及内置 Remote MCP 与桌面 ACP 供外部 Agent 读写笔记。可在 Cloudflare 免费额度内 Serverless 部署，或经 Docker 自托管。
+开源的三栏式（树视图·笔记列表·编辑器）笔记与知识库工作区，支持富文本/Markdown 双模式编辑、白板、思维导图、Mermaid 图表与海报笔记。可部署在 Cloudflare 免费额度（无服务器）或通过 Docker 自托管，提供 macOS/Windows/Linux/Android/iOS 客户端与浏览器剪藏扩展。AI 部分：侧边栏助手（BYOK，兼容 OpenAI/Anthropic/Gemini 端点）、对话式生成表格/思维导图/信息图、音视频转录，以及内置 Remote MCP 与桌面 ACP 协议供外部 Agent 读写笔记。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ EdgeEver 是一个开源的笔记与知识库工作区，保留树视图·笔记
 
 ## 能力要点
 
-- 三栏工作流 + 富文本/Markdown 双模式编辑器，支持 10,000+ 笔记规模的全文检索
-- 内置 Remote MCP（白名单权限）与桌面 ACP，可驱动 Codex、Claude Code 等本地 Agent
-- 20+ 平台结构化网页剪藏解析器（小红书、X、知乎、飞书、B站等）
-- 一键迁移 Evernote/Obsidian/Notion/SiYuan/Joplin 等，支持 CSV/XLSX 导入
+- Cloudflare 免费额度无服务器部署，或 Docker 自托管
+- 内置 Remote MCP 与桌面 ACP，跨设备 AI Agent 可直接读写笔记
+- BYOK 侧边栏助手：摘要、校对、翻译、长文续写
+- 一键导入 Evernote/Obsidian/Notion/SiYuan/Joplin 等，支持 20+ 平台剪藏解析
 
 ## 适用场景
 
-- 在 Cloudflare 免费额度上自托管个人知识库，多端即时同步
-- 用浏览器剪藏把网页/社交平台文章存入自己的笔记实例
-- 通过 MCP 让 AI Agent 读写我的笔记库
-- 从 Evernote/Obsidian 迁移笔记并保留层级与附件
+- 自托管个人知识库并多设备即时同步
+- 网页内容剪藏并解析为干净的 Markdown 笔记
+- 让外部 AI Agent 通过 MCP 直接读写笔记
+- 将笔记本一键发布为静态知识库站点
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ EdgeEver 是一个开源的笔记与知识库工作区，保留树视图·笔记
 ## 证据(README 行号)
 
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
+> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
 > L83: |**AI & Agent Collaboration**|• **Companion AI Assistant & BYOK**: Sidebar AI for summaries, proofreading, translat
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `463d80f2022b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7a1b23d35cc9` · [字段定义](../../DATASET.md)*

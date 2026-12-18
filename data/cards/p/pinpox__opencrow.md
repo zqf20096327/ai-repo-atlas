@@ -1,6 +1,6 @@
 # pinpox/opencrow
 
-⭐ 55 · Go · 推送 2026-11-17 · [GitHub](https://github.com/pinpox/opencrow) · 个人维护
+⭐ 56 · Go · 推送 2026-11-17 · [GitHub](https://github.com/pinpox/opencrow) · 个人维护
 
 **通过 Matrix/Nostr/Signal 聊天使用个人 AI 编码助手的桥接机器人**
 

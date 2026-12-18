@@ -1,6 +1,6 @@
 # sahilsethi0105/scope-mri
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2025-12-22 · [GitHub](https://github.com/sahilsethi0105/scope-mri) · [官网](https://www.nature.com/articles/s44387-025-00043-5) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **肩部 MRI 影像数据集配套的深度学习入门代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

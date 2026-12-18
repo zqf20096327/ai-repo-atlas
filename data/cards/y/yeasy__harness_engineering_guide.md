@@ -1,6 +1,6 @@
 # yeasy/harness_engineering_guide
 
-⭐ 167 · Python · 推送 2026-12-15 · [GitHub](https://github.com/yeasy/harness_engineering_guide) · [官网](https://yeasy.gitbook.io/harness_engineering_guide) · 个人维护 · 中文 README
+⭐ 168 · Python · 推送 2026-12-18 · [GitHub](https://github.com/yeasy/harness_engineering_guide) · [官网](https://yeasy.gitbook.io/harness_engineering_guide) · 个人维护 · 中文 README
 
 **面向工程师的智能体 Harness 工程开源书籍**
 

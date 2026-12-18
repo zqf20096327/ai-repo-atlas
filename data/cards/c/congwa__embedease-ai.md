@@ -1,6 +1,6 @@
 # congwa/embedease-ai
 
-⭐ 88 · Python · 推送 2026-12-12 · [GitHub](https://github.com/congwa/embedease-ai) · [官网](https://embedease-ai.sub2.org/) · 个人维护 · 中文 README
+⭐ 89 · Python · 推送 2026-12-12 · [GitHub](https://github.com/congwa/embedease-ai) · [官网](https://embedease-ai.sub2.org/) · 个人维护 · 中文 README
 
 **给电商网站接入 AI 客服：商品推荐、FAQ 答复与人工接管**
 

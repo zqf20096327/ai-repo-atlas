@@ -1,6 +1,6 @@
 # vertica/VerticaPy
 
-⭐ 225 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vertica/VerticaPy) · [官网](https://www.vertica.com/python/) · 组织维护
+⭐ 225 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vertica/VerticaPy) · [官网](https://www.vertica.com/python/) · 组织维护
 
 **面向 Vertica 数据库的 scikit-learn 风格 Python 数据科学库**
 

@@ -1,6 +1,6 @@
 # IgniteUI/ai-repo-structure
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/IgniteUI/ai-repo-structure) · [官网](https://igniteui.github.io/ai-repo-structure/) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/IgniteUI/ai-repo-structure) · [官网](https://igniteui.github.io/ai-repo-structure/) · 组织维护
 
 **面向开发者的 AI-ready 仓库结构指南与模板**
 

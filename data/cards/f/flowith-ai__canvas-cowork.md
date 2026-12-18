@@ -1,6 +1,6 @@
 # flowith-ai/canvas-cowork
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/flowith-ai/canvas-cowork) · [官网](https://flowith.io/agent) · 组织维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/flowith-ai/canvas-cowork) · [官网](https://flowith.io/agent) · 组织维护
 
 **让各类 coding agent 接入 Flowith 画布生成图片/音视频/3D 的插件与 CLI**
 

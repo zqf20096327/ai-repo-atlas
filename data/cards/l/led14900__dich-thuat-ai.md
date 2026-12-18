@@ -1,6 +1,6 @@
 # led14900/dich-thuat-ai
 
-⭐ 30 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/led14900/dich-thuat-ai) · [官网](https://tapgo10ngon.com) · 个人维护
+⭐ 30 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/led14900/dich-thuat-ai) · [官网](https://tapgo10ngon.com) · 个人维护
 
 **Windows 桌面 PDF 翻译工具：AI 逐页翻译并保留排版**
 

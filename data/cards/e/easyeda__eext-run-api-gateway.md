@@ -1,6 +1,6 @@
 # easyeda/eext-run-api-gateway
 
-⭐ 147 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/easyeda/eext-run-api-gateway) · 组织维护 · 中文 README
+⭐ 150 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/easyeda/eext-run-api-gateway) · 组织维护 · 中文 README
 
 **为 AI 编程工具提供 WebSocket 网关桥接嘉立创EDA 专业版**
 

@@ -1,6 +1,6 @@
 # LIUFelix2004/dsh-workbuddy
 
-⭐ 284 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LIUFelix2004/dsh-workbuddy) · 个人维护 · 中文 README
+⭐ 285 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/LIUFelix2004/dsh-workbuddy) · 个人维护 · 中文 README
 
 **把 WorkBuddy 账号接入 DeepSeek Harness 的插件**
 

@@ -1,6 +1,6 @@
 # sanbuphy/nanoAgent
 
-⭐ 797 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/sanbuphy/nanoAgent) · 个人维护 · 中文 README
+⭐ 798 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/sanbuphy/nanoAgent) · 个人维护 · 中文 README
 
 **约百行 Python 的极简 AI agent 参考实现，供学习 agent 原理**
 

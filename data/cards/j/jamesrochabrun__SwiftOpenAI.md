@@ -1,6 +1,6 @@
 # jamesrochabrun/SwiftOpenAI
 
-⭐ 663 · Swift · MIT · 推送 2026-10-05 · [GitHub](https://github.com/jamesrochabrun/SwiftOpenAI) · 个人维护
+⭐ 664 · Swift · MIT · 推送 2026-10-05 · [GitHub](https://github.com/jamesrochabrun/SwiftOpenAI) · 个人维护
 
 **Swift 开发者调用 OpenAI API 的开源 SDK 包**
 

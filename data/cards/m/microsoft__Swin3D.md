@@ -1,6 +1,6 @@
 # microsoft/Swin3D
 
-⭐ 298 · Cuda · MIT · 推送 2026-08-25 · [GitHub](https://github.com/microsoft/Swin3D) · 组织维护
+⭐ 297 · Cuda · MIT · 推送 2026-08-25 · [GitHub](https://github.com/microsoft/Swin3D) · 组织维护
 
 **3D 室内场景理解的预训练 Transformer 骨干网络**
 

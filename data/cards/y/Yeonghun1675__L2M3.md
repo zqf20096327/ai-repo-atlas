@@ -1,6 +1,6 @@
 # Yeonghun1675/L2M3
 
-⭐ 60 · Jupyter Notebook · MIT · 推送 2026-03-21 · [GitHub](https://github.com/Yeonghun1675/L2M3) · [官网](https://pubs.acs.org/doi/10.1021/jacs.4c11085) · 组织维护
+⭐ 61 · Jupyter Notebook · MIT · 推送 2026-03-21 · [GitHub](https://github.com/Yeonghun1675/L2M3) · [官网](https://pubs.acs.org/doi/10.1021/jacs.4c11085) · 组织维护
 
 **用 LLM 链从文献中提取 MOF 材料数据的文本挖掘工具**
 

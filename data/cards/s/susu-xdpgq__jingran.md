@@ -1,6 +1,6 @@
 # susu-xdpgq/jingran
 
-⭐ 3 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/susu-xdpgq/jingran) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/susu-xdpgq/jingran) · 个人维护 · 中文 README
 
 **Mac 应用：把会议记录/聊天/录音理成待办，勾选核对后才入清单**
 

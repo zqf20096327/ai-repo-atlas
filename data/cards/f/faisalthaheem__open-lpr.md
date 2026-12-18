@@ -1,6 +1,6 @@
 # faisalthaheem/open-lpr
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/faisalthaheem/open-lpr) · 个人维护
+⭐ 240 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/faisalthaheem/open-lpr) · 个人维护
 
 **对图片做车牌检测与文字识别的开源 Web 应用**
 

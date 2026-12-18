@@ -1,6 +1,6 @@
 # Lniosy/coolapk-mcp
 
-⭐ 53 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lniosy/coolapk-mcp) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lniosy/coolapk-mcp) · 个人维护 · 中文 README
 
 **把酷安社区接进 Cursor/Claude 的 MCP Server 与 CLI**
 

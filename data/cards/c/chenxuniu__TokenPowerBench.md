@@ -1,6 +1,6 @@
 # chenxuniu/TokenPowerBench
 
-⭐ 20 · Python · 推送 2026-09-14 · [GitHub](https://github.com/chenxuniu/TokenPowerBench) · 组织维护
+⭐ 21 · Python · 推送 2026-09-14 · [GitHub](https://github.com/chenxuniu/TokenPowerBench) · 组织维护
 
 **测量 LLM 推理功耗/能耗/吞吐的基准测试库**
 

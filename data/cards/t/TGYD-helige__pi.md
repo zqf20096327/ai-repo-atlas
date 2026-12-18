@@ -1,6 +1,6 @@
 # TGYD-helige/pi
 
-⭐ 99 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/TGYD-helige/pi) · 组织维护
+⭐ 99 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/TGYD-helige/pi) · 组织维护
 
 **Pi agent 运行时的可插拔 MCP 工具扩展包集合**
 

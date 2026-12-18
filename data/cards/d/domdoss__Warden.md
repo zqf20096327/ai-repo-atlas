@@ -1,6 +1,6 @@
 # domdoss/Warden
 
-⭐ 175 · 推送 2026-12-17 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
+⭐ 175 · HTML · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
 
 **本地优先的桌面个人 AI 助手，可直接操作电脑**
 
@@ -11,7 +11,7 @@ Warden 是一个运行在本机的个人 AI 助手（dockbox.dev 的 fork），�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Magic-Resume/Magic-Resume
 
-⭐ 105 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Magic-Resume/Magic-Resume) · [官网](https://www.magic-resume.cn) · 组织维护 · 中文 README
+⭐ 107 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Magic-Resume/Magic-Resume) · [官网](https://www.magic-resume.cn) · 组织维护 · 中文 README
 
 **本地优先的简历编辑器，AI 以逐条 diff 提议修改**
 

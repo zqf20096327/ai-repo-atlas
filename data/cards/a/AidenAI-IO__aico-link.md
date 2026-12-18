@@ -1,6 +1,6 @@
 # AidenAI-IO/aico-link
 
-⭐ 88 · C · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AidenAI-IO/aico-link) · [官网](https://aico.link/) · 组织维护 · 中文 README
+⭐ 89 · C · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/AidenAI-IO/aico-link) · [官网](https://aico.link/) · 组织维护 · 中文 README
 
 **让 AI Agent 通过 HDMI 采集+USB HID 操作手机的硬件**
 

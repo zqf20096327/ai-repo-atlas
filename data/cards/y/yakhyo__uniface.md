@@ -1,10 +1,10 @@
 # yakhyo/uniface
 
-⭐ 2,407 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yakhyo/uniface) · [官网](https://yakhyo.github.io/uniface/) · 组织维护 · 中文 README
+⭐ 2,412 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yakhyo/uniface) · [官网](https://yakhyo.github.io/uniface/) · 个人维护 · 中文 README
 
-**Python 人脸分析统一库：15 类人脸任务一个接口**
+**面向开发者的 Python 人脸分析库，覆盖 15 类任务**
 
-面向 Python 开发者的人脸分析库，通过统一的 FaceAnalyzer 接口在单次调用中完成检测、对齐与识别，覆盖 15 类任务：检测、识别、跟踪、关键点、人脸网格、解析、人像抠图、视线估计、头部姿态、年龄性别、表情、人脸状态、质量评估、活体防伪与匿名化。每个任务关联多个预训练模型（如 RetinaFace、AdaFace、MODNet 等）。权重在首次使用时下载，支持 CPU、Apple Silicon 和 CUDA；属性类模型需显式传入 predictor 才启用。
+UniFace 是一个 Python 人脸分析库，整合多种开源模型提供 15 类能力：检测（RetinaFace/SCRFD 等 6 种）、识别（AdaFace/ArcFace 等 7 种）、跟踪、关键点与人脸网格、解析与人像抠图、视线与头部姿态估计、年龄性别等属性、情绪、质量评估、活体反欺诈及 5 种模糊匿名化。FaceAnalyzer 一次调用完成检测、对齐与识别；属性模型需显式启用。权重首次使用时下载，MIT 许可但部分预训练权重需另行核查商用条款。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 15 类人脸任务、统一 FaceAnalyzer 一次调用完成检测/对齐/识别
-- 每类任务提供多个可选模型（检测 6 种、识别 7 种等）
-- 支持 CPU、Apple Silicon 与 CUDA，权重首次使用时下载
-- 内置 FAISS 向量库的 embedding 检索
+- 15 类人脸任务统一 API，FaceAnalyzer 一次调用完成检测/对齐/识别
+- 支持 CPU、Apple Silicon 与 CUDA 运行
+- 内置 FAISS 向量库的人脸嵌入检索
+- 属性（年龄/性别/情绪/状态）为 opt-in 可选模型
 
 ## 适用场景
 
-- 从视频流中检测、跟踪并提取人脸特征向量
-- 做人脸质量评估与活体防伪校验
-- 对人脸图像做匿名化模糊处理
-- 分析年龄、性别、表情、头部姿态等面部属性
+- 人脸识别与活体检测系统的原型与部署
+- 视频人脸跟踪与关键点/网格分析
+- 人脸图像匿名化处理
+- 人脸质量评估与属性分析
 
 ## 场景标签
 
-`人脸识别` `图像视频处理` · 领域:感知与多模态
+`人脸识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L15:  UniFace is a lightweight, production-ready Python library for face detection, recognition,
 > L16:  tracking, landmarks, face mesh, parsing, gaze, attributes, anti-spoofing and more.
-> L53: |Task|Models|
+> L71: Runs on CPU, Apple Silicon and CUDA. Weights download on first use.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bcdf8649f78b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dce1ee74c695` · [字段定义](../../DATASET.md)*

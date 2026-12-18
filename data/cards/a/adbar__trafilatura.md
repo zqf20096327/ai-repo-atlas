@@ -1,6 +1,6 @@
 # adbar/trafilatura
 
-⭐ 7,349 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/adbar/trafilatura) · [官网](https://trafilatura.readthedocs.io) · 个人维护
+⭐ 7,353 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/adbar/trafilatura) · [官网](https://trafilatura.readthedocs.io) · 个人维护
 
 **面向研究者的网页正文抓取与结构化提取 Python 工具**
 

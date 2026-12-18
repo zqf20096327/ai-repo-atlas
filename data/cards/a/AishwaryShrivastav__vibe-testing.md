@@ -1,6 +1,6 @@
 # AishwaryShrivastav/vibe-testing
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AishwaryShrivastav/vibe-testing) · [官网](https://testing.tfgstudio.com/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AishwaryShrivastav/vibe-testing) · [官网](https://testing.tfgstudio.com/) · 个人维护
 
 **给 AI 编程代理的代码感知浏览器测试 MCP 工具集**
 

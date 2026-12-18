@@ -1,6 +1,6 @@
 # dean-plude/NovaOS
 
-⭐ 11 · C · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dean-plude/NovaOS) · 个人维护
+⭐ 11 · C · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dean-plude/NovaOS) · 个人维护
 
 **从零编写的操作系统：原生直接运行 Windows 程序**
 

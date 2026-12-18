@@ -1,6 +1,6 @@
 # zhimaAi/ChatClaw
 
-⭐ 318 · Go · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/zhimaAi/ChatClaw) · [官网](https://ichatclaw.com) · 组织维护 · 中文 README
+⭐ 319 · Go · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/zhimaAi/ChatClaw) · [官网](https://ichatclaw.com) · 组织维护 · 中文 README
 
 **本地知识库个人 AI 智能体桌面应用，接入多聊天渠道**
 

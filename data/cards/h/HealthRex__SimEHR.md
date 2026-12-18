@@ -1,6 +1,6 @@
 # HealthRex/SimEHR
 
-⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/HealthRex/SimEHR) · [官网](https://healthrex.github.io/SimEHR/) · 组织维护
+⭐ 75 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/HealthRex/SimEHR) · [官网](https://healthrex.github.io/SimEHR/) · 组织维护
 
 **为计算机操作 agent 提供高保真电子病历模拟评测环境**
 

@@ -1,6 +1,6 @@
 # ccf/agentcairn
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ccf/agentcairn) · [官网](https://agentcairn.dev) · 组织维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ccf/agentcairn) · [官网](https://agentcairn.dev) · 组织维护
 
 **给 AI 编程 agent 的跨项目长期记忆层，Markdown 为唯一事实源**
 

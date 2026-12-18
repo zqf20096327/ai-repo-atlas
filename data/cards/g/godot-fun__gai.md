@@ -1,6 +1,6 @@
 # godot-fun/gai
 
-⭐ 252 · GDScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/godot-fun/gai) · 个人维护
+⭐ 253 · GDScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/godot-fun/gai) · 个人维护
 
 **用 Godot 引擎构建的桌面 AI 编码代理**
 

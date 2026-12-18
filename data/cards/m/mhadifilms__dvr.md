@@ -1,6 +1,6 @@
 # mhadifilms/dvr
 
-⭐ 16 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/mhadifilms/dvr) · [官网](https://mhadifilms.github.io/dvr) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/mhadifilms/dvr) · [官网](https://mhadifilms.github.io/dvr) · 个人维护
 
 **DaVinci Resolve 自动化工具：CLI、Python 库与 MCP 服务器**
 

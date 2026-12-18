@@ -1,6 +1,6 @@
 # QwenAudio/Fun-ASR
 
-⭐ 1,636 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
+⭐ 1,639 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
 
 **端到端语音识别模型家族：转写中英日及31语言音频**
 

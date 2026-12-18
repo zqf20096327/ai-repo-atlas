@@ -1,6 +1,6 @@
 # alesaccoia/VoiceStreamAI
 
-⭐ 963 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/alesaccoia/VoiceStreamAI) · 个人维护
+⭐ 962 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/alesaccoia/VoiceStreamAI) · 个人维护
 
 **自托管 Whisper 的近实时流式语音转录服务（Python 服务端 + JS 客户端）**
 

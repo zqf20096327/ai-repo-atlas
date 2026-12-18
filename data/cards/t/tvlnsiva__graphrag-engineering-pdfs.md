@@ -1,6 +1,6 @@
 # tvlnsiva/graphrag-engineering-pdfs
 
-⭐ 32 · Python · 推送 2026-01-03 · [GitHub](https://github.com/tvlnsiva/graphrag-engineering-pdfs) · 个人维护
+⭐ 33 · Python · 推送 2026-01-03 · [GitHub](https://github.com/tvlnsiva/graphrag-engineering-pdfs) · 个人维护
 
 **面向工程 PDF 的 GraphRAG 流水线：本体归纳与知识图谱检索**
 

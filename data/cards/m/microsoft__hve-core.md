@@ -1,10 +1,10 @@
 # microsoft/hve-core
 
-⭐ 1,694 · PowerShell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
+⭐ 1,699 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
 
-**给 GitHub Copilot 项目用的 agentic SDLC 框架组件集**
+**为开发团队提供的 GitHub Copilot 工程 skills 插件集**
 
-Microsoft 维护的 agentic 软件开发生命周期（SDLC）框架，以插件形式分发领域技能、斜杠命令、专家子代理和工作流指令，将约 80 项标准、安全/合规流程、架构评审等组织实践编码进工作流。核心理念是 "AI carries the rules, humans keep the judgment"。通过 VS Code Customizations、Copilot CLI 插件市场或 VS Code 扩展安装，提供 /rpi、/code-review、/hve-setup 等命令。README 明确标注其处于快速演化阶段，不向后兼容，建议作为模式来源而非生产依赖。
+一组以插件形式分发的 Copilot 组件（instructions、prompts、agents、skills），按 plugins/ 目录组织为 hve-core 全量包及 hve-base、hve-delivery、hve-planning、hve-trust-and-safety 等聚焦插件，用于在 GitHub Copilot 中起草需求、规划变更、执行威胁建模、可访问性审计、代码评审、PR 与文档工作流。安装途径包括 Copilot CLI marketplace 命令、Copilot App、VS Code 插件面板与 VS Code Marketplace 扩展；README 提示其变更较快，源码安装无 release attestation。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ Microsoft 维护的 agentic 软件开发生命周期（SDLC）框架，以插件
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 /rpi、/code-review、/hve-setup 等斜杠命令与 RPI 工作流画布
-- Guard 隔离的只读子代理覆盖安全、隐私、负责任 AI、供应链等工作流
-- 8 个自动应用于匹配文件的工作流/文档/治理指令
-- 按 hve-base/delivery/planning/trust-and-safety 拆分核心插件可单独安装
+- 按域拆分的插件体系：hve-base/delivery/planning/trust-and-safety 及可选 hve-experimentation
+- RPI 工作流（Plan→Implement→Review→Follow-up）与 Code Review、Session Log 画布
+- 示例覆盖 PRD 起草、ADR 编写、STRIDE 威胁建模、WCAG 审计、issue 分解等 skills
+- 支持 Copilot CLI、Copilot App、VS Code 与 VS Code 扩展四种安装途径
 
 ## 适用场景
 
-- 为团队落地统一的安全、合规与架构评审流程
-- 用 /rpi 命令跑完整的 Research-Plan-Implement-Review 会话
-- 对本地改动或 PR 运行 /code-review 自动审查
-- Fork 后改造为团队自有的 agentic SDLC
+- 团队在 Copilot 中按统一标准起草需求与架构决策
+- 对代码分支执行安全、隐私、可访问性检查工作流
+- 用 /rpi 以 Plan-first 方式推进多步工程变更
+- 通过 settings.json 向团队统一分发同一组插件
 
 ## 场景标签
 
-`代码审查` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L26: HVE Core is a highly opinionated agentic software development lifecycle (SDLC) framework. Its core value lies in co
-> L34: * Consolidated domain skills that add reusable workflows, slash commands, and tool capabilities (`/rpi`, `/code-rev
-> L47: 1. Choose All (`hve-core`) or core focused plugins. All (`hve-core`) includes the four core plugins (`hve-base`, `h
+> L21: Use HVE Core in GitHub Copilot to draft requirements, plan changes, and review the results against your team's stan
+> L33: On `main`, HVE Core groups capabilities into focused plugins under `plugins/` so teams can install the full `hve-co
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `96c625e4cccb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `01b6b02621c6` · [字段定义](../../DATASET.md)*

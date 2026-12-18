@@ -1,6 +1,6 @@
 # liulangjietou/customer_work
 
-⭐ 183 · Java · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/liulangjietou/customer_work) · 个人维护 · 中文 README
+⭐ 184 · Java · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/liulangjietou/customer_work) · 个人维护 · 中文 README
 
 **基于 AgentScope Java 的企业级智能客服与 Agent 平台**
 

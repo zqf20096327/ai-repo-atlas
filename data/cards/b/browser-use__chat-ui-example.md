@@ -1,6 +1,6 @@
 # browser-use/chat-ui-example
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/browser-use/chat-ui-example) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/browser-use/chat-ui-example) · 组织维护
 
 **浏览器操作 AI agent 的聊天界面示例应用**
 

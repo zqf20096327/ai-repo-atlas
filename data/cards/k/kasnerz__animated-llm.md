@@ -1,6 +1,6 @@
 # kasnerz/animated-llm
 
-⭐ 30 · JavaScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/kasnerz/animated-llm) · [官网](https://animatedllm.github.io) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/kasnerz/animated-llm) · [官网](https://animatedllm.github.io) · 组织维护
 
 **交互式可视化讲解 LLM 工作原理的教学网页应用**
 

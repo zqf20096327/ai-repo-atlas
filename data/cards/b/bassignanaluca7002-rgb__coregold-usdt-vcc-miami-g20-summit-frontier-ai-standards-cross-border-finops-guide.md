@@ -1,6 +1,6 @@
 # bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide
 
-⭐ 36 · 推送 2026-12-15 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 42 · 推送 2026-12-15 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向跨境团队的 CoreGold USDT 虚拟卡开卡与用卡教程**
 

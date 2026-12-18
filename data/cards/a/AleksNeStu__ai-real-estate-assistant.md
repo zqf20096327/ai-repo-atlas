@@ -1,6 +1,6 @@
 # AleksNeStu/ai-real-estate-assistant
 
-⭐ 334 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://demo.propvectorai.com) · 个人维护
+⭐ 334 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://demo.propvectorai.com) · 个人维护
 
 **开源 AI 房产问答助手：自然语言检索自有房源并做财务分析**
 

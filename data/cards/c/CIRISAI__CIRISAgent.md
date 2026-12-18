@@ -1,6 +1,6 @@
 # CIRISAI/CIRISAgent
 
-⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 组织维护
+⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 组织维护
 
 **可审计的伦理 AI 助手：签名决策与人工叫停**
 

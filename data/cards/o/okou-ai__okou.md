@@ -1,6 +1,6 @@
 # okou-ai/okou
 
-⭐ 1,169 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/okou-ai/okou) · [官网](https://www.okou.ai) · 组织维护
+⭐ 1,169 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/okou-ai/okou) · [官网](https://www.okou.ai) · 组织维护
 
 **面向团队执行多步骤工作的 AI 协作助手**
 

@@ -1,6 +1,6 @@
 # awaescher/OllamaSharp
 
-⭐ 1,421 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/awaescher/OllamaSharp) · [官网](https://www.nuget.org/packages/OllamaSharp) · 个人维护
+⭐ 1,422 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/awaescher/OllamaSharp) · [官网](https://www.nuget.org/packages/OllamaSharp) · 个人维护
 
 **给 .NET 开发者提供 Ollama API 的客户端绑定库**
 

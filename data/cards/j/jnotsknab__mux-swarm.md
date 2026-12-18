@@ -1,6 +1,6 @@
 # jnotsknab/mux-swarm
 
-⭐ 11 · C# · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/jnotsknab/mux-swarm) · [官网](https://www.muxswarm.dev) · 个人维护
+⭐ 11 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/jnotsknab/mux-swarm) · [官网](https://www.muxswarm.dev) · 个人维护
 
 **面向 .NET 开发者的单二进制多智能体编排运行时**
 

@@ -1,6 +1,6 @@
 # basicScandal/claude-skins
 
-⭐ 19 · Shell · MIT · 推送 2026-05-11 · [GitHub](https://github.com/basicScandal/claude-skins) · [官网](https://basicscandal.github.io/claude-skins/) · 个人维护
+⭐ 20 · Shell · MIT · 推送 2026-05-11 · [GitHub](https://github.com/basicScandal/claude-skins) · [官网](https://basicscandal.github.io/claude-skins/) · 个人维护
 
 **给 Claude Code CLI 用户：终端视觉主题皮肤合集**
 

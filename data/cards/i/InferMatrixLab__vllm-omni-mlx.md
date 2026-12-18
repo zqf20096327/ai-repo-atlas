@@ -1,6 +1,6 @@
 # InferMatrixLab/vllm-omni-mlx
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/InferMatrixLab/vllm-omni-mlx) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/InferMatrixLab/vllm-omni-mlx) · 组织维护
 
 **Apple Silicon 上的全模态模型推理服务器，OpenAI/Anthropic 兼容 API**
 

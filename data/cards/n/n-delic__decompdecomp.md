@@ -1,6 +1,6 @@
 # n-delic/decompdecomp
 
-⭐ 293 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/n-delic/decompdecomp) · [官网](http://decomp.ndelic.com/) · 组织维护
+⭐ 295 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/n-delic/decompdecomp) · [官网](http://decomp.ndelic.com/) · 组织维护
 
 **AI agent 辅助反编译自有游戏为可逐字节重建的 C/C++ 的桌面应用**
 

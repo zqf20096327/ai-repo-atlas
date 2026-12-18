@@ -1,6 +1,6 @@
 # aazif2914/zeno
 
-⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aazif2914/zeno) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aazif2914/zeno) · 个人维护
 
 **本地优先的个人 AI 代理：屏幕感知、来源记忆、审批式自动化**
 

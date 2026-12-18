@@ -1,6 +1,6 @@
 # easyeda/eext-easyeda-api-agent
 
-⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/easyeda/eext-easyeda-api-agent) · 组织维护 · 中文 README
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/easyeda/eext-easyeda-api-agent) · 组织维护 · 中文 README
 
 **嘉立创EDA专业版用户：自然语言/语音调用EDA扩展API的AI助手**
 

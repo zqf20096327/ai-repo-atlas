@@ -1,6 +1,6 @@
 # nietzsci/AiContestInfo
 
-⭐ 5 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/nietzsci/AiContestInfo) · [官网](https://aicontest.info) · 个人维护 · 中文 README
+⭐ 6 · Python · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/nietzsci/AiContestInfo) · [官网](https://aicontest.info) · 个人维护 · 中文 README
 
 **给参赛者汇总当前可报名的 AI 竞赛、黑客松与 Kaggle 挑战**
 

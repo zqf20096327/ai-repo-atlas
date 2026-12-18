@@ -1,6 +1,6 @@
 # Zimpi/DRYL.Components
 
-⭐ 10 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Zimpi/DRYL.Components) · [官网](https://components.dryl.dev) · 个人维护
+⭐ 10 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zimpi/DRYL.Components) · [官网](https://components.dryl.dev) · 个人维护
 
 **面向 Blazor 开发者的带 AI 状态视觉语言的 UI 组件库**
 

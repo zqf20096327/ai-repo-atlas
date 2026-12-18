@@ -1,6 +1,6 @@
 # tak-bro/aicommit2
 
-⭐ 532 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://tak-bro.github.io/aicommit2/) · 个人维护
+⭐ 531 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://tak-bro.github.io/aicommit2/) · 个人维护
 
 **多 AI 生成 Git/Jujutsu 提交信息的响应式 CLI**
 

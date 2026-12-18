@@ -1,6 +1,6 @@
 # XMUDeepLIT/Self-Context
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/XMUDeepLIT/Self-Context) · [官网](https://self-context.github.io/) · 组织维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/XMUDeepLIT/Self-Context) · [官网](https://self-context.github.io/) · 组织维护 · 中文 README
 
 **面向长程 agent 的图式上下文自管理框架**
 

@@ -1,6 +1,6 @@
 # sendbird/delight-ai-agent
 
-⭐ 22 · Swift · 推送 2026-12-16 · [GitHub](https://github.com/sendbird/delight-ai-agent) · [官网](https://sendbird.com/ai-agent) · 组织维护
+⭐ 22 · Swift · 推送 2026-12-18 · [GitHub](https://github.com/sendbird/delight-ai-agent) · [官网](https://sendbird.com/ai-agent) · 组织维护
 
 **Sendbird Delight AI agent 的客户端集成 SDK 与示例工程**
 

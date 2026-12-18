@@ -1,10 +1,10 @@
 # Tencent/ncnn
 
-⭐ 24,208 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tencent/ncnn) · 组织维护 · 中文 README
+⭐ 24,212 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Tencent/ncnn) · 组织维护 · 中文 README
 
 **面向移动/嵌入式/桌面部署的神经网络推理框架**
 
-腾讯开源的神经网络推理框架，针对移动端、嵌入式和桌面端部署优化。无第三方运行时依赖，支持 CPU（含 ARM NEON 优化与多核调度）与 Vulkan GPU 后端，提供 pnnx 工具将 PyTorch 和 ONNX 模型转换为 ncnn 格式，并保留 Caffe/MXNet/Darknet 旧格式兼容转换器。纯 C++ 实现，带 C API 和 Python 绑定，支持 fp16、int8 量化推理与自定义层。已在 QQ、微信、天天 P 图等腾讯应用中使用；覆盖 Android/iOS/macOS/Linux/Windows/WebAssembly/HarmonyOS 等多平台构建指南。
+ncnn 是一个针对移动端、嵌入式和桌面端部署优化的神经网络推理框架，纯 C++ 实现，无第三方运行时依赖，支持 CPU（ARM NEON、多核调度）与 Vulkan GPU 后端。提供 pnnx 工具将 PyTorch、ONNX、Caffe 模型转换为 ncnn 格式，支持 fp16/int8 量化推理。已在腾讯 QQ、微信等多款应用中使用；覆盖分类、检测、分割、OCR、语音识别等模型类型。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 无第三方运行时依赖，支持 CPU 与 Vulkan GPU 双后端
-- pnnx 工具转换 PyTorch/ONNX 模型，兼容 Caffe/MXNet/Darknet 旧格式
-- 覆盖分类、检测、分割、OCR 等 CNN 模型（YOLO 系列等）
-- 支持 fp16/int8 量化推理与自定义层扩展
+- 无第三方运行时依赖，纯 C++ 实现并提供 C API 与 Python 绑定
+- CPU 优化（ARM NEON、多核调度）与 Vulkan GPU 加速
+- pnnx 工具转换 PyTorch/ONNX/Caffe 模型，支持 int8 量化推理
+- 支持 Android、iOS、WebAssembly、HarmonyOS 等多平台构建
 
 ## 适用场景
 
-- 将深度学习模型部署到手机、浏览器和边缘设备
-- 在 ARM 移动处理器上做量化推理加速
-- 为 Android/iOS 应用集成检测或分割模型
-- 将 PyTorch/ONNX 模型转换为轻量推理格式
+- 在手机和边缘设备上部署检测、分类、分割等视觉模型
+- 将 PyTorch/ONNX 模型转换为移动端可运行的 ncnn 格式
+- 在无第三方依赖要求的环境中做本地推理部署
 
 ## 场景标签
 
@@ -47,7 +46,7 @@
 
 > L9: ncnn is a high-performance neural network inference framework optimized for mobile, embedded, and desktop deployment
 > L10: It has no third-party runtime dependencies, runs across CPU and Vulkan GPU backends, and provides tools such as pnn
-> L185: - No third-party runtime dependencies and no BLAS / NNPACK requirement.
+> L15: ncnn 无第三方运行时依赖，支持 CPU 和 Vulkan GPU 后端，并提供 pnnx 等工具将 PyTorch、ONNX 和 Caffe 模型转换为 ncnn 模型。
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `26ac87bd838e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `04d3ae2014f7` · [字段定义](../../DATASET.md)*

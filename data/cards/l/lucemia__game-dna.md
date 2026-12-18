@@ -1,6 +1,6 @@
 # lucemia/game-dna
 
-⭐ 61 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucemia/game-dna) · [官网](https://game-dna.pages.dev) · 个人维护 · 中文 README
+⭐ 61 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lucemia/game-dna) · [官网](https://game-dna.pages.dev) · 个人维护 · 中文 README
 
 **给编码 agent 用的 100+ 浏览器游戏元素库：模块+提示词+可玩 demo**
 

@@ -1,6 +1,6 @@
 # clarkai966/telegram-cn-search-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/clarkai966/telegram-cn-search-mcp) · [官网](https://souluo.org) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/clarkai966/telegram-cn-search-mcp) · [官网](https://souluo.org) · 个人维护 · 中文 README
 
 **中文 Telegram 检索 MCP Server：让 AI 助手搜群/频道/网盘帖**
 

@@ -1,10 +1,10 @@
 # redis/mcp-redis
 
-⭐ 651 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
+⭐ 651 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
 
-**给 AI agent 提供的 Redis 自然语言管理接口（MCP 服务器）**
+**给 AI Agent 提供自然语言管理 Redis 数据的官方 MCP 服务器**
 
-Redis 官方 MCP 服务器：将 Redis 数据操作封装为 MCP 工具，供 MCP 客户端中的 AI agent 以自然语言方式管理 Redis。工具覆盖 string/hash/list/set/sorted set/pub-sub/streams/JSON，另含向量索引与搜索、服务器信息查询、Redis 文档检索。支持 stdio 与 streamable-http 两种传输（远程模式带 token 认证与 DNS rebinding 防护），可通过 Redis ACL 与工具 allowlist 限制暴露能力。通过 PyPI（uvx）、GitHub 源码或官方 Docker 镜像部署，配置示例覆盖 Claude Desktop、VS Code 等客户端。
+Redis 官方维护的 MCP Server，为 agentic 应用提供以自然语言管理 Redis 数据的接口：覆盖 string、hash、list、set、sorted set、pub/sub、streams、JSON 等数据类型的读写工具，另含向量索引与检索、文档搜索、服务器信息查询工具。支持 stdio（默认）与 streamable-http 两种传输方式，远程模式提供共享 token 与 JWT 校验认证，原生支持 EntraID 认证。以 PyPI 包、GitHub 源码和官方 Docker 镜像分发，需连接到已有 Redis 实例运行。
 
 ## 筛选速览
 
@@ -20,21 +20,19 @@ Redis 官方 MCP 服务器：将 Redis 数据操作封装为 MCP 工具，供 MC
 
 ## 能力要点
 
-- 覆盖 8 类 Redis 数据结构操作工具与向量搜索工具
-- 支持 stdio 与 streamable-http 传输，远程模式带 token 认证
-- MCP_REDIS_ALLOWED_TOOLS 允许白名单控制暴露的工具
-- 提供 PyPI 包、GitHub 直装与官方 Docker 镜像（mcp/redis）
+- 覆盖 hash/list/set/sorted set/streams/JSON 的完整 Redis 数据工具集
+- 向量索引管理与向量检索工具
+- stdio 与 streamable-http 双传输，远程模式支持 token 与 JWT 认证
+- 支持 stdio（默认）与 streamable-http 两种传输方式
 
 ## 适用场景
 
-- 让 AI agent 用自然语言存取与检索 Redis 数据
-- 为对话系统存储会话/缓存/流式消息
-- 通过 agent 执行 Redis 向量索引与相似度搜索
-- 远程部署 MCP 服务器供多个客户端接入 Redis
+- 让 Claude Desktop 等 MCP 客户端用自然语言存取 Redis 数据
+- 在 agentic 工作流中管理 Redis 中的缓存、会话、流与向量数据
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8429f899c8ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ac70b07f51bd` · [字段定义](../../DATASET.md)*

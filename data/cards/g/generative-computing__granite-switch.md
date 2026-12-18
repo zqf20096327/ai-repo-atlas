@@ -1,6 +1,6 @@
 # generative-computing/granite-switch
 
-⭐ 142 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/generative-computing/granite-switch) · [官网](https://huggingface.co/ibm-granite/granite-switch-4.1-3b-preview) · 组织维护
+⭐ 145 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/generative-computing/granite-switch) · [官网](https://huggingface.co/ibm-granite/granite-switch-4.1-3b-preview) · 组织维护
 
 **面向 AI 开发者的 LoRA 适配器函数组合与部署工具链**
 

@@ -1,6 +1,6 @@
 # redis/redis-vl-python
 
-⭐ 437 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/redis/redis-vl-python) · [官网](https://docs.redisvl.com) · 组织维护
+⭐ 437 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/redis/redis-vl-python) · [官网](https://docs.redisvl.com) · 组织维护
 
 **构建 RAG 与 AI 应用的 Redis 向量检索 Python 客户端**
 

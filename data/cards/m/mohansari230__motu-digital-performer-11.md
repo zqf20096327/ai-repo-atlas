@@ -1,6 +1,6 @@
 # mohansari230/motu-digital-performer-11
 
-⭐ 102 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/mohansari230/motu-digital-performer-11) · [官网](https://mohansari230.github.io/motu-digital-performer-11/) · 个人维护
+⭐ 228 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/mohansari230/motu-digital-performer-11) · [官网](https://mohansari230.github.io/motu-digital-performer-11/) · 个人维护
 
 **面向 Windows 用户的 Motu Digital Performer 11 参考资料页**
 

@@ -1,6 +1,6 @@
 # axel-labs-inc/prism
 
-⭐ 11 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/axel-labs-inc/prism) · [官网](https://axel-labs.com/prism) · 组织维护
+⭐ 11 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/axel-labs-inc/prism) · [官网](https://axel-labs.com/prism) · 组织维护
 
 **面向开发者的 MoE/混合注意力 LLM 推理遥测 3D 可视化浏览器**
 

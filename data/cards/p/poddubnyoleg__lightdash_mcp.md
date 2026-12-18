@@ -1,6 +1,6 @@
 # poddubnyoleg/lightdash_mcp
 
-⭐ 25 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/poddubnyoleg/lightdash_mcp) · [官网](https://pypi.org/project/lightdash-mcp/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/poddubnyoleg/lightdash_mcp) · [官网](https://pypi.org/project/lightdash-mcp/) · 个人维护
 
 **连接 AI 助手与 Lightdash 分析平台的 MCP 服务器**
 

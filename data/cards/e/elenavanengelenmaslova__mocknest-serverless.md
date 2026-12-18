@@ -1,6 +1,6 @@
 # elenavanengelenmaslova/mocknest-serverless
 
-⭐ 19 · Kotlin · MIT · 推送 2026-12-08 · [GitHub](https://github.com/elenavanengelenmaslova/mocknest-serverless) · 个人维护
+⭐ 19 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elenavanengelenmaslova/mocknest-serverless) · 个人维护
 
 **部署在自己 AWS 账号的 WireMock 兼容 serverless mock 服务器**
 

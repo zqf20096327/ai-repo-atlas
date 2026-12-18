@@ -1,6 +1,6 @@
 # jenh/epub-ocr-and-translate
 
-⭐ 45 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jenh/epub-ocr-and-translate) · [官网](https://sevenminuteserver.com/post/2019-10-17-machine-translation-on-a-budget-google-colab-and-aws-spot-instances-with-opennmt-py/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jenh/epub-ocr-and-translate) · [官网](https://sevenminuteserver.com/post/2019-10-17-machine-translation-on-a-budget-google-colab-and-aws-spot-instances-with-opennmt-py/) · 个人维护
 
 **本地优先的 PDF/EPUB OCR、翻译与双语电子书构建工具包**
 

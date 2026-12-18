@@ -1,6 +1,6 @@
 # KyujinHan/DBL-Diffusion
 
-⭐ 14 · 推送 2026-10-03 · [GitHub](https://github.com/KyujinHan/DBL-Diffusion) · 组织维护
+⭐ 14 · 推送 2026-12-18 · [GitHub](https://github.com/KyujinHan/DBL-Diffusion) · 组织维护
 
 **视频物体插入与图层分解的双分支扩散模型（附 TriLayer 数据集）**
 

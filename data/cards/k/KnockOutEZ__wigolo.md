@@ -1,10 +1,10 @@
 # KnockOutEZ/wigolo
 
-⭐ 5,706 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/KnockOutEZ/wigolo) · [官网](https://wigolo.app) · 个人维护
+⭐ 5,718 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/KnockOutEZ/wigolo) · [官网](https://wigolo.app) · 个人维护
 
-**面向 AI 编码 agent 的本地化联网工具层：搜索/抓取/爬取/研究经 MCP 提供**
+**给 AI 编码代理用的本地化网页搜索/抓取/研究 MCP 服务器**
 
-wigolo 以 MCP 服务器、REST 端点或 SDK 形式为 AI agent 提供联网能力：多引擎搜索（18 个直连适配器）、分页抓取（含反爬升级到无头浏览器）、整站爬取、结构化抽取、本地缓存、相似页发现、引用式研究报告与自主收集循环。核心工具无需 API key，缓存与模型数据存于 ~/.wigolo/ 本地目录。research/agent 工具需配置 LLM（可用 Gemini 免费层或本地 Ollama）才能生成综合答案，否则返回原始素材。要求 Node ≥ 22，约 1.5 GB 磁盘，提供 npx init 一键安装并写入各 agent 的 MCP 配置。
+以 MCP 服务器、REST API 和 TypeScript/Python SDK 形式提供 search、fetch、crawl、extract、cache、find_similar、research、agent、diff、watch 十个工具，供编码代理与自托管代理调用。核心工具无需 API key，缓存与模型存于 ~/.wigolo/。搜索走多引擎适配器并做排名融合，抓取经分级路由自动升级到无头浏览器。research/agent 的答案合成可用外部 LLM（含本地 ollama），无 LLM 时返回原始简报与证据。要求 Node ≥ 22，约 1.5 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ wigolo 以 MCP 服务器、REST 端点或 SDK 形式为 AI agent 提供联网能
 
 ## 能力要点
 
-- search/fetch/crawl/extract/cache/find_similar 六个核心工具完全免 API key
-- fetch 经分层路由自动升级到无头浏览器处理反爬与 SPA 页面
-- 返回逐字节定位的原文摘录、可解释评分与引擎级遥测
-- npm init --agents 一条命令完成安装并接入 9 个编码 agent 的 MCP 配置
+- 十个工具通过 MCP、REST、CLI、交互 shell 与 SDK 暴露
+- search 支持 18 个直接引擎适配器、排名融合与可解释逐结果评分
+- fetch 分级路由：普通 HTTP 自动升级到无头浏览器应对反爬与 SPA
+- research/agent 可配 Gemini/Anthropic/OpenAI/Groq/ollama 做答案合成
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等编码 agent 直接联网搜索并读取网页
-- 自托管 agent 经 REST/OpenAPI 接口调用十种联网工具
-- 对指定页面做变更监控并通过 webhook 推送差异
-- 在无云依赖前提下为 agent 提供可复用的本地网页缓存与语义检索
+- 让 Claude Code、Cursor 等编码代理在本地直接搜索和读取网页
+- 为 n8n 或自托管代理提供 REST 网页搜索与抓取接口
+- 对站点做增量监控：diff 检测变更并通过 webhook 送达
+- 本地缓存已见页面，离线复用查询结果
 
 ## 场景标签
 
-`网页抓取` `RAG` `语义搜索` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L34: wigolo gives an AI agent one surface for everything web-related: **search, fetch, crawl, extract, cache, find-simil
-> L99: The MCP server lists the first four by default, to keep your agent's context small; set `WIGOLO_TOOLS=all` (or `wig
+> L48: - **Any other setup** — any MCP client, agent framework, or self-hosted agent registers `npx -y wigolo` in its own 
+> L70: Any provider works (`anthropic` · `openai` · `groq`), or stay fully local and keyless with `WIGOLO_LLM_PROVIDER=oll
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `4027a1760fc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `84cb4e897d45` · [字段定义](../../DATASET.md)*

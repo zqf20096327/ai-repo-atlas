@@ -1,6 +1,6 @@
 # RubixML/Tensor
 
-⭐ 279 · PHP · MIT · 推送 2026-10-07 · [GitHub](https://github.com/RubixML/Tensor) · 组织维护
+⭐ 280 · PHP · MIT · 推送 2026-10-07 · [GitHub](https://github.com/RubixML/Tensor) · 组织维护
 
 **PHP 科学计算库：提供矩阵与张量运算对象**
 

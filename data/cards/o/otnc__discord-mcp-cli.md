@@ -1,6 +1,6 @@
 # otnc/discord-mcp-cli
 
-⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/otnc/discord-mcp-cli) · 个人维护
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/otnc/discord-mcp-cli) · 个人维护
 
 **从命令行与 MCP 操作 Discord，支持 bot/webhook/OAuth2 认证**
 

@@ -1,6 +1,6 @@
 # JsonShare/PrismClaw
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JsonShare/PrismClaw) · [官网](https://jsonshare.github.io/PrismClaw/) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JsonShare/PrismClaw) · [官网](https://jsonshare.github.io/PrismClaw/) · 组织维护
 
 **企业私有化部署的多用户多 Agent 平台，任务产出可交付文件**
 

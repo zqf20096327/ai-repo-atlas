@@ -1,6 +1,6 @@
 # myccarl/ai-shortVideo-pipeline
 
-⭐ 871 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · 个人维护 · 中文 README
+⭐ 871 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · 个人维护 · 中文 README
 
 **自托管 AI 短视频生产线：一个选题生成可发布视频**
 

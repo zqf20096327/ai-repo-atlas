@@ -1,6 +1,6 @@
 # slow-stack/mneme
 
-⭐ 277 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/slow-stack/mneme) · [官网](https://www.npmjs.com/package/@modusensus/dsh-mneme) · 组织维护 · 中文 README
+⭐ 279 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/slow-stack/mneme) · [官网](https://www.npmjs.com/package/@modusensus/dsh-mneme) · 组织维护 · 中文 README
 
 **给 AI agent 提供跨会话长期记忆的本地存储插件**
 

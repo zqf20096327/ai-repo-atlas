@@ -1,6 +1,6 @@
 # joyzhang14-14/STBLarge
 
-⭐ 147 · Cuda · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
+⭐ 160 · Cuda · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
 
 **在小内存机器上以 SSD 流式推理运行大模型的引擎**
 

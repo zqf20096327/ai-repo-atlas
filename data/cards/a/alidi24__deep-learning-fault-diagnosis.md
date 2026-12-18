@@ -1,6 +1,6 @@
 # alidi24/deep-learning-fault-diagnosis
 
-⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/alidi24/deep-learning-fault-diagnosis) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/alidi24/deep-learning-fault-diagnosis) · 个人维护
 
 **风电传动链轴承故障的 PCA-CNN 分类模型实现**
 

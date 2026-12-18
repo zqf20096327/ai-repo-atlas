@@ -1,6 +1,6 @@
 # merlinwarage/LlamaC
 
-⭐ 18 · C · MIT · 推送 2026-12-16 · [GitHub](https://github.com/merlinwarage/LlamaC) · [官网](https://merlinw.org) · 个人维护
+⭐ 17 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/merlinwarage/LlamaC) · [官网](https://merlinw.org) · 个人维护
 
 **Windows 本地模型聊天客户端：纯 C 单文件 exe 接入 llama-server**
 

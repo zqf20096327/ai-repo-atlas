@@ -1,10 +1,10 @@
 # bytechefhq/bytechef
 
-⭐ 1,069 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/bytechefhq/bytechef) · [官网](https://www.bytechef.io) · 组织维护
+⭐ 1,071 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/bytechefhq/bytechef) · [官网](https://www.bytechef.io) · 组织维护
 
-**开源 AI agent 与工作流自动化平台，可自托管或嵌入 SaaS**
+**自托管/嵌入 SaaS 的开源 AI agent 与工作流自动化平台**
 
-低代码工作流自动化平台：拖拽式可视化编辑器（底层 JSON），将 AI Agent 作为工作流步骤运行完整 agent 循环（模型、工具选择、执行、观察、下一步），配合 250+ 连接器、Webhook/轮询/定时触发器、GraalVM 多语言代码节点、基于 Atlas 运行时的持久化执行（失败或暂停的运行从断点恢复）。面向需要自托管自动化或在自己的 SaaS 中嵌入集成能力的开发者与企业，核心为 Apache 2.0，另含企业版目录（EE）。
+以工作流自动化为核心的 Java 平台，AI Agent 作为工作流中的一等步骤运行完整 agent 循环（模型选择、工具调用、执行、观察、下一步），支持持久化执行与中断恢复。提供可视化编辑器、250+ 连接器（同时作为 agent 工具与 MCP 工具）、13 个 LLM 提供商接入、12 种护栏、8 种记忆后端与 14 种向量存储。核心为 Apache 2.0，EE 版提供 Workflows-as-APIs、Git-native、AI Copilot、嵌入式 iPaaS 等能力。需 Docker 部署；知识库与 Copilot 需 PostgreSQL+pgvector，H2 仅用于评估且无迁移路径。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- AI Agent 作为一等工作流步骤，支持人审批暂停后从断点恢复
-- 250+ 连接器，每个连接器同时是 agent 工具与 MCP 工具
-- 13 个 LLM 提供商直连组件及 4 个聚合网关，支持本地 Ollama 免 key 接入
-- 12 种 guardrails、8 种聊天记忆后端、14 个向量库及内置 RAG 组件
+- AI Agent 作为一等工作流步骤，运行完整 agent 循环，失败/暂停可从该步骤恢复
+- 250+ 连接器同时充当 agent 工具与 MCP 工具，支持双向 MCP（消费与暴露）
+- 13 个内置 LLM 提供商与 4 个聚合网关组件
+- 12 种护栏（PII、越狱、NSFW、自定义规则等）与 14 种向量存储
 
 ## 适用场景
 
-- 自托管替代方案搭建 SaaS 应用间的自动化流程
-- 在自己的 SaaS 产品中嵌入集成与 AI agent 能力（embedded iPaaS）
-- 编排带人工审批与重试的业务流程 agent
-- 将自有工作流通过 MCP server 暴露给 Claude Desktop/Cursor 等调用
+- 自托管搭建 AI agent 与工作流自动化，替代订阅制 SaaS 方案
+- 将集成与 AI agent 嵌入自己的 SaaS 产品（嵌入式 iPaaS）
+- 用 MCP 将自有工作流暴露给 Claude Desktop、Cursor 等客户端调用
+- 构建带人工审批、中断恢复的长流程业务自动化
 
 ## 场景标签
 
-`工作流自动化` `RAG` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d52b69441f05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `afe370c8fe5d` · [字段定义](../../DATASET.md)*

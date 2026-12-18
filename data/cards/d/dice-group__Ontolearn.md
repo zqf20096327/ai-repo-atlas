@@ -1,6 +1,6 @@
 # dice-group/Ontolearn
 
-⭐ 81 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dice-group/Ontolearn) · [官网](https://ontolearn-docs-dice-group.netlify.app/index.html) · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dice-group/Ontolearn) · [官网](https://ontolearn-docs-dice-group.netlify.app/index.html) · 组织维护
 
 **从正负例中学习 OWL 类表达式的 Python 机器学习库**
 

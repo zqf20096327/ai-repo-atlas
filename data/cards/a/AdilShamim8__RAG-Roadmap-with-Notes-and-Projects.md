@@ -1,6 +1,6 @@
 # AdilShamim8/RAG-Roadmap-with-Notes-and-Projects
 
-⭐ 13 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects) · 个人维护
 
 **面向工程师的 RAG 端到端学习路线：从文档处理到 Agentic RAG 与生产部署**
 

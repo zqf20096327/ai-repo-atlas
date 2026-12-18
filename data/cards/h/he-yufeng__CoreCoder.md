@@ -1,10 +1,10 @@
 # he-yufeng/CoreCoder
 
-⭐ 1,996 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
+⭐ 1,998 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**千行级可读 Python 编码 agent 教学参考实现，供学习与 fork**
+**约千行 Python 的极简 AI 编码代理，供阅读与分叉学习**
 
-以约 2,122 行引擎、共 4,734 行 Python 实现的极简编码 agent：主循环加 8 个工具（bash、文件读写、glob、grep、todo、子 agent），支持 plan mode、hooks、三级上下文压缩、模型回退链与本地花费上限。默认走 OpenAI 兼容 API，可选 LiteLLM 后端接入百余 provider。README 定位为理解与 fork 的活参考，配套 8 篇双语源码解读文章，明确不以替代生产工具为目标。
+以教学为定位的极简编码代理实现：引擎（主循环、模型接口、上下文管理、工具、会话）约 2,165 行，全包 28 个文件可在一个下午读完。提供 bash、read_file、write_file、edit_file、glob、grep、todo_write、agent 八个工具，支持子代理、计划模式、hooks、检查点、三级上下文压缩、令牌成本统计与本地花费上限。默认说 OpenAI 兼容 API，换供应商通常只需两个环境变量，另提供可选 LiteLLM 后端。安装走 git clone 可编辑安装或 pip。定位是理解编码代理原理的可运行参考，而非日常生产工具。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 引擎约 2,122 行、全库 4,734 行可一次读完
-- 8 个工具实现完整 agent 循环，含子 agent 生成
-- 三级上下文压缩（机械裁剪→摘要→最紧形式）
-- 回退链、花费预算上限与 MCP 服务器接入
+- 主循环为围绕大模型加 8 个工具的 while 循环，全部代码可断点调试
+- 三级上下文压缩（裁剪超长工具输出→摘要旧轮次→紧急全量压缩）
+- edit_file 基于唯一片段锚点的搜索替换并返回 diff
+- 支持计划模式、hooks、检查点、子代理与本地花费预算
 
 ## 适用场景
 
-- 通过通读源码理解编码 agent 的实际工作机制
-- 在可运行的最小实现上改动、做自己的 fork
-- 用少量代码跑通读写文件、执行命令、报告结果的完整 agent 流程
+- 读源码理解编码代理（如 Claude Code 类工具）的工作原理
+- 在其基础上分叉开发自己的编码代理
+- 用任意 OpenAI 兼容模型跑通读文件—改代码—运行—汇报的完整循环
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L33: I've always felt coding agents get talked about as if they were arcane. Strip a tool like Claude Code or Cursor all
+> L3: **The nanoGPT of coding agents. A 2.2k-line engine inside 4,897 readable lines of pure Python: understand how a codi
 > L37: And it really runs: reads and writes files, executes shell, spawns sub-agents, compacts context in three tiers, and
+> L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bdf948f46503` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `da0bf0ae8702` · [字段定义](../../DATASET.md)*

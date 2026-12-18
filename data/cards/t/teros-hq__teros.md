@@ -1,6 +1,6 @@
 # teros-hq/teros
 
-⭐ 136 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/teros-hq/teros) · [官网](https://teros.ai) · 组织维护
+⭐ 143 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/teros-hq/teros) · [官网](https://teros.ai) · 组织维护
 
 **开源 AI Agent 操作系统：构建、运行和扩展具备工具能力的智能体**
 

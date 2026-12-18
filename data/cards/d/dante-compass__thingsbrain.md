@@ -1,6 +1,6 @@
 # dante-compass/thingsbrain
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/dante-compass/thingsbrain) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dante-compass/thingsbrain) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
 
 **基于 Dante Cloud 构建的企业级物联网平台，兼容阿里云物联网平台标准**
 

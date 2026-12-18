@@ -1,6 +1,6 @@
 # richardr1126/openreader
 
-⭐ 624 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/richardr1126/openreader) · [官网](https://openreader.richardr.dev) · 个人维护
+⭐ 627 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/richardr1126/openreader) · [官网](https://openreader.richardr.dev) · 个人维护
 
 **自托管 TTS 文档阅读器：EPUB/PDF 等随读高亮并导出有声书**
 

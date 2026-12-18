@@ -1,6 +1,6 @@
 # wehnsdaefflae/llmsectest
 
-⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wehnsdaefflae/llmsectest) · [官网](https://llmsec.dev) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wehnsdaefflae/llmsectest) · [官网](https://llmsec.dev) · 个人维护
 
 **对运行中的 LLM 应用做黑盒安全测试的 pytest 插件**
 

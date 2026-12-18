@@ -1,6 +1,6 @@
 # ysichov/Smart-Debugger
 
-⭐ 69 · ABAP · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
+⭐ 69 · ABAP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
 
 **给 SAP ABAP 开发者的多窗口变量追踪与回放调试器脚本**
 

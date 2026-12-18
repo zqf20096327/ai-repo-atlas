@@ -1,6 +1,6 @@
 # tarun922/horrorxUAKS
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tarun922/horrorxUAKS) · [官网](https://tarun922.github.io/horrorxUAKS/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tarun922/horrorxUAKS) · [官网](https://tarun922.github.io/horrorxUAKS/) · 个人维护
 
 **给 AI agent 的统一密钥网关：轮换与降级路由不断线**
 

@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-ai-image-models
 
-⭐ 95 · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Anil-matcha/awesome-ai-image-models) · 个人维护
+⭐ 96 · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Anil-matcha/awesome-ai-image-models) · 个人维护
 
 **开发者选型的 AI 图像生成模型对比清单：模型、API、价格**
 

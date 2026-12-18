@@ -1,6 +1,6 @@
 # anthropics/axt-verify
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/anthropics/axt-verify) · 组织维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/anthropics/axt-verify) · 组织维护
 
 **企业自验 Anthropic Access Transparency 日志与事件的合规校验工具**
 

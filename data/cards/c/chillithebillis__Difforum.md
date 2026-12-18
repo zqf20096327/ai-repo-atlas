@@ -1,6 +1,6 @@
 # chillithebillis/Difforum
 
-⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chillithebillis/Difforum) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chillithebillis/Difforum) · 个人维护
 
 **用时间轴绘制镜头并调用模型渲染动画的 ComfyUI 节点包**
 

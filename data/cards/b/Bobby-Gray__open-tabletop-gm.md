@@ -1,6 +1,6 @@
 # Bobby-Gray/open-tabletop-gm
 
-⭐ 76 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Bobby-Gray/open-tabletop-gm) · [官网](https://neuralinitiative.ai) · 个人维护
+⭐ 76 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Bobby-Gray/open-tabletop-gm) · [官网](https://neuralinitiative.ai) · 个人维护
 
 **面向桌面RPG玩家的LLM无关跑团GM框架，本地持久化战役**
 

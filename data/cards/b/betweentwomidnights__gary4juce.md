@@ -1,6 +1,6 @@
 # betweentwomidnights/gary4juce
 
-⭐ 124 · C++ · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
+⭐ 124 · C++ · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
 
 **把 8 个开源 AI 音乐模型装进 DAW 的 VST3/AU 插件**
 

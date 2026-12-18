@@ -1,6 +1,6 @@
 # java-ai-tech/spring-ai-summary
 
-⭐ 376 · Java · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/java-ai-tech/spring-ai-summary) · [官网](http://www.glmapper.com/) · 个人维护 · 中文 README
+⭐ 377 · Java · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/java-ai-tech/spring-ai-summary) · [官网](http://www.glmapper.com/) · 个人维护 · 中文 README
 
 **Spring AI 框架的模块化示例工程与学习资源集合**
 

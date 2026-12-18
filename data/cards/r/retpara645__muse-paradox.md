@@ -1,6 +1,6 @@
 # retpara645/muse-paradox
 
-⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/retpara645/muse-paradox) · [官网](https://muse.ai) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/retpara645/muse-paradox) · [官网](https://muse.ai) · 个人维护 · 中文 README
 
 **为 Muse AI agent 提供 333 个即装即用技能与 72 个专家 agent 的技能包**
 

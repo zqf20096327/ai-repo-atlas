@@ -1,6 +1,6 @@
 # milvus-io/milvus.io
 
-⭐ 52 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/milvus-io/milvus.io) · [官网](https://milvus.io) · 组织维护
+⭐ 52 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/milvus-io/milvus.io) · [官网](https://milvus.io) · 组织维护
 
 **Milvus 官网的 Next.js 网站源码仓库**
 

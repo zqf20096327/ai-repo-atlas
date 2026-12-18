@@ -1,6 +1,6 @@
 # stared/interactive-machine-learning-list
 
-⭐ 458 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/stared/interactive-machine-learning-list) · [官网](https://p.migdal.pl/interactive-machine-learning-list/) · 个人维护
+⭐ 459 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/stared/interactive-machine-learning-list) · [官网](https://p.migdal.pl/interactive-machine-learning-list/) · 个人维护
 
 **交互式机器学习/深度学习/统计网站协作清单**
 

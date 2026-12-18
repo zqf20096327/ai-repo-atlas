@@ -1,6 +1,6 @@
 # vijaydeepsinha/harbor
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/vijaydeepsinha/harbor) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vijaydeepsinha/harbor) · 个人维护
 
 **MCP 网关：让 AI 客户端无需改代码接入现有后端 API**
 

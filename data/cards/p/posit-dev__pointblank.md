@@ -1,10 +1,10 @@
 # posit-dev/pointblank
 
-⭐ 595 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
+⭐ 596 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护 · 中文 README
 
-**给数据团队用的数据质量校验与监控工具包**
+**给数据团队的多后端数据质量校验与报告库**
 
-Python 数据校验库：以校验计划描述数据应满足的规则，对 Polars/Pandas DataFrame、数据库表（DuckDB、PostgreSQL、Snowflake、BigQuery 等）和 PySpark 执行检查，输出可分享的报告，并支持失败行抽取、通过/失败行拆分、阈值分级（warning/error/critical）与超阈动作（如 Slack 通知）。另提供 YAML 工作流、CLI（可接入 CI/CD 的退出码）、LLM 起草校验计划、MCP server、合成测试数据生成，以及面向模型训练数据的检查（数据泄漏、分布漂移、消融实验）。
+Pointblank 是 Python 数据校验库：用户以验证步骤计划声明数据应满足的条件，库对每个值执行检查并输出可读报告，供编写检查者、数据负责人与使用者共同查看。同一计划可运行于 Polars、Pandas、PySpark 及 DuckDB、PostgreSQL、Snowflake、BigQuery 等数据库表。提供阈值与告警、YAML 与 pb 命令行（含 CI 退出码）、表对比、训练数据检查、合成测试数据生成，以及 LLM 起草/修改验证计划的附加功能。需 Python 3.10+ 及至少一个 DataFrame 后端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 数据校验库：以校验计划描述数据应满足的规则，对 Pol
 
 ## 能力要点
 
-- 同一校验计划覆盖 Polars/Pandas/PySpark 与多种数据库后端
-- 阈值分级与超阈动作（如 Slack 消息）
-- LLM 起草校验计划与 AI 校验编辑器（可选 extra `generate`）
-- check_splits/check_synthetic 检查训练数据泄漏与分布漂移
+- 68 个验证方法，支持多列、分组与转换后检查
+- 同一计划跨 Polars/Pandas/PySpark 与多种数据库运行
+- YAML 工作流与 pb 命令行，退出码可接入 CI
+- 报告支持 40 种语言，含质量评分与数据卡
 
 ## 适用场景
 
-- 在 CI/CD 流水线中运行数据质量检查
-- 为数据管道设置阈值告警与可分享的校验报告
-- 训练模型前检查数据集的重复、泄漏与标签分布
-- 从 schema 生成可复现的合成测试数据
+- 为数据管道设置质量阈值、告警与 CI 校验
+- 管道重构或表迁移后对比两表差异
+- 检查模型训练数据的泄漏、分布与文本质量
+- 从 schema 生成含真实感字段的测试数据
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Python 数据校验库：以校验计划描述数据应满足的规则，对 Pol
 
 ## 证据(README 行号)
 
-> L93: Pointblank is a data validation library for Python. You describe what your data should look like in a validation pl
-> L144: Other extras add optional features, such as `generate` (for drafting plans with an LLM), `mcp` (the MCP server), a
-> L181: If you're not sure where to start with a table, `DraftValidation` can have an LLM draft a plan for you. It sends t
+> L31: **Pointblank** is a data validation library for Python. You write down what your data should look like as a plan of
+> L253: ## Validation with an LLM
+> L120: Other extras turn on features: `generate` (plans drafted by an LLM), `mcp` (the MCP server), `otel` (OpenTelemetry
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eebb8a6b88b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `682b198e0707` · [字段定义](../../DATASET.md)*

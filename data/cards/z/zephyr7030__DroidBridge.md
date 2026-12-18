@@ -1,6 +1,6 @@
 # zephyr7030/DroidBridge
 
-⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
+⭐ 51 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
 
 **安卓设备上的 MCP 服务器：让 AI agent 直接操作手机**
 

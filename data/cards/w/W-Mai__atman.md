@@ -1,6 +1,6 @@
 # W-Mai/atman
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/W-Mai/atman) · [官网](https://atman.run) · 个人维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/W-Mai/atman) · [官网](https://atman.run) · 个人维护
 
 **为开发者提供流驱动的 AI 编码 Agent 运行时与 .at 工作流 DSL**
 

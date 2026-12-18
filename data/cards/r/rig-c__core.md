@@ -1,6 +1,6 @@
 # rig-c/core
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 组织维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 组织维护
 
 **让 AI agent 编写并自校验 2D 骨骼绑定的 rig 编译器**
 

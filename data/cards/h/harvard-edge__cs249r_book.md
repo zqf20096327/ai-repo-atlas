@@ -1,10 +1,10 @@
 # harvard-edge/cs249r_book
 
-⭐ 30,538 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护
+⭐ 30,566 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护 · 中文 README
 
-**哈佛 CS249r 机器学习系统开放教材（四卷）及配套教学工具**
+**哈佛 CS249r 机器学习系统开源教材系列（四卷）配套教学工具**
 
-一个开源教材系列，讲解机器学习系统如何构建及其设计原理，覆盖单机执行、集群扩展、Agent 系统与物理 AI 四卷。仓库同时包含配套教学组件：TinyTorch（20 个模块从零构建 ML 框架）、MLSys·im 模拟器、硬件套件（Arduino/Raspberry Pi 等）、学习表、9,000+ 道系统设计题的 StaffML、教师大纲与讲义幻灯片。第一卷由 MIT Press 出版印刷版；第三、四卷为开放草稿，作者声明尚未定稿、请勿引用或据此授课。
+哈佛 CS249r 课程衍生的开源机器学习系统教材系列，分四卷覆盖单机执行、集群扩展、Agentic 系统与物理 AI，第一卷由 MIT Press 出版，第二卷预览、三四卷为开放草稿。仓库围绕教材提供配套工具：TinyTorch（20 个模块从零构建 ML 框架）、MLSys·im 模拟器、硬件套件、学习单、StaffML 题库（9000+ 题）、讲义幻灯片与教师中心。面向学生、自学者与授课教师，材料经从业者评审与多所高校课堂使用。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -26,17 +26,18 @@
 
 ## 能力要点
 
-- 四卷结构：单机执行、集群扩展、Agentic 系统、Physical AI
-- TinyTorch：20 个渐进模块从零构建 ML 框架（张量到 transformer）
-- MLSys·im 模拟器对内存、算力、网络与能耗建模
-- StaffML 提供 9,000+ 道云/边缘/移动/TinyML 系统设计题
+- 四卷本教材覆盖从单机、集群到智能体与物理 AI 的系统问题
+- TinyTorch 以 20 个渐进模块让学生从零构建 ML 框架
+- MLSys·im 模拟器与硬件套件（Arduino/Seeed/Raspberry Pi）支持实测约束
+- StaffML 提供 9000+ 系统设计题与练习
+- 提供多语言翻译版本与章节学习单
 
 ## 适用场景
 
-- 自学机器学习系统的构建原理与工程约束
-- 大学课程直接采用其大纲、幻灯片与实验套件授课
-- 练习系统设计面试题（StaffML）
-- 通过 TinyTorch 动手实现自己的 ML 框架
+- 系统学习机器学习系统的原理与工程实践
+- 教师开设 ML 系统、TinyML 或 Edge AI 课程
+- 自学者从零构建 ML 框架以理解底层机制
+- 准备系统设计方向的技术面试
 
 ## 场景标签
 
@@ -45,8 +46,8 @@
 ## 证据(README 行号)
 
 > L10:  An open textbook series on how machine learning systems are built and why they are built that way, with companion 
-> L52: ## Why This Curriculum Exists
-> L161: ## What's in the Repository
+> L159: > ⚠️ *Volumes III and IV are open drafts. Chapters are added, reorganized, and rewritten as my understanding grows
+> L163: Around the textbook sit the companion tools that let students build, measure, and practice what they read. The pie
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `94909333c011` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7a8a69cdc251` · [字段定义](../../DATASET.md)*

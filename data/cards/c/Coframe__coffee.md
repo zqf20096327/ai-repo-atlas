@@ -1,6 +1,6 @@
 # Coframe/coffee
 
-⭐ 1,526 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Coframe/coffee) · [官网](https://twitter.com/coframe_ai) · 组织维护
+⭐ 1,527 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Coframe/coffee) · [官网](https://twitter.com/coframe_ai) · 组织维护
 
 **在 IDE 内用 AI 生成与迭代 React UI 组件的 Docker 工具**
 

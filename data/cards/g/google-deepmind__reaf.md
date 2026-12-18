@@ -1,6 +1,6 @@
 # google-deepmind/reaf
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/reaf) · [官网](https://reaf.readthedocs.io) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/reaf) · [官网](https://reaf.readthedocs.io) · 组织维护
 
 **机器人环境编写框架：简化创建符合 GDM 接口的环境**
 

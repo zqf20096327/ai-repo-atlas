@@ -1,6 +1,6 @@
 # AllenReder/CLIProxyAPI-Quota-Inspector
 
-⭐ 32 · Go · MIT · 推送 2026-04-17 · [GitHub](https://github.com/AllenReder/CLIProxyAPI-Quota-Inspector) · 个人维护 · 中文 README
+⭐ 32 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AllenReder/CLIProxyAPI-Quota-Inspector) · 个人维护 · 中文 README
 
 **CLIProxyAPI 用户查看各提供商配额用量的终端工具**
 

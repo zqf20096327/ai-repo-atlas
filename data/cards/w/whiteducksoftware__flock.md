@@ -1,6 +1,6 @@
 # whiteducksoftware/flock
 
-⭐ 130 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/whiteducksoftware/flock) · [官网](https://whiteducksoftware.github.io/flock/) · 组织维护
+⭐ 130 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/whiteducksoftware/flock) · [官网](https://whiteducksoftware.github.io/flock/) · 组织维护
 
 **声明式黑板多智能体编排框架，用类型契约替代提示图**
 

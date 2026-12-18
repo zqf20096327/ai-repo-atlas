@@ -1,6 +1,6 @@
 # nimvorodev/quill-browser
 
-⭐ 5 · TypeScript · MPL-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/nimvorodev/quill-browser) · [官网](https://nimvorodev.github.io/quill-browser/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **注重隐私的桌面浏览器，可将网页重排为纸面阅读模式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MPL-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # gokayfem/ComfyUI-fal-API
 
-⭐ 234 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gokayfem/ComfyUI-fal-API) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/gokayfem/ComfyUI-fal-API) · 个人维护
 
 **将 fal.ai 全量模型接入 ComfyUI 的自定义节点包**
 

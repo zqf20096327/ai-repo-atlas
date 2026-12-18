@@ -1,6 +1,6 @@
 # langfuse/langfuse-terraform-gcp
 
-⭐ 34 · HCL · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-terraform-gcp) · 组织维护
+⭐ 34 · HCL · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langfuse/langfuse-terraform-gcp) · 组织维护
 
 **在 GCP 上一键部署 Langfuse 可观测平台的 Terraform 模块**
 

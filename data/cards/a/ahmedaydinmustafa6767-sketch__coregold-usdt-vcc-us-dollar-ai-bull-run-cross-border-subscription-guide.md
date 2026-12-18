@@ -1,6 +1,6 @@
 # ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide
 
-⭐ 10 · 推送 2026-12-17 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-12-17 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境用户的美元虚拟卡订阅付费教程（CoreGold + USDT 充值）**
 

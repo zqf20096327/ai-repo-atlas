@@ -1,6 +1,6 @@
 # langman650/score-analyzer
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langman650/score-analyzer) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langman650/score-analyzer) · 个人维护 · 中文 README
 
 **给家长拍照分析孩子成绩单与试卷错题的工具**
 

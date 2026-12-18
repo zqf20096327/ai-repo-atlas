@@ -1,6 +1,6 @@
 # tisankanj/slop-check
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/tisankanj/slop-check) · [官网](https://www.npmjs.com/package/@tisankan/slop-check) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tisankanj/slop-check) · [官网](https://www.npmjs.com/package/@tisankan/slop-check) · 个人维护
 
 **检查 git diff 中 AI 生成代码残留物的零依赖 Linter**
 

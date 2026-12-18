@@ -1,6 +1,6 @@
 # MehranMarxian/OpenLayer
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MehranMarxian/OpenLayer) · [官网](https://mehran-ahmadi.com/OpenLayer/) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MehranMarxian/OpenLayer) · [官网](https://mehran-ahmadi.com/OpenLayer/) · 个人维护
 
 **把本地 ComfyUI 生成结果带回 Photoshop 图层的免费插件**
 

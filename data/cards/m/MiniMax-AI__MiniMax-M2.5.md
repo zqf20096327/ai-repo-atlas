@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M2.5
 
-⭐ 587 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.5) · 组织维护
+⭐ 588 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.5) · 组织维护
 
 **MiniMax 面向编码与 Agent 任务的旗舰大模型发布说明**
 

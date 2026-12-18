@@ -1,6 +1,6 @@
 # sumikaapp/sumika
 
-⭐ 10 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sumikaapp/sumika) · 个人维护
+⭐ 10 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sumikaapp/sumika) · 个人维护
 
 **Windows 本地离线语音助手：语音数据不出本机**
 

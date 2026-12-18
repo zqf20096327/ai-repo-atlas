@@ -1,6 +1,6 @@
 # vbcherepanov/total-agent-memory
 
-⭐ 80 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vbcherepanov/total-agent-memory) · [官网](https://totalmemory.dev) · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vbcherepanov/total-agent-memory) · [官网](https://totalmemory.dev) · 个人维护 · 中文 README
 
 **为 AI 编码智能体提供本地持久记忆的 MCP 服务器**
 

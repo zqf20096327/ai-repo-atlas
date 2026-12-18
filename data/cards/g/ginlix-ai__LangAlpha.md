@@ -1,10 +1,10 @@
 # ginlix-ai/LangAlpha
 
-⭐ 2,420 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ginlix-ai/LangAlpha) · [官网](https://langalpha.ai) · 组织维护 · 中文 README
+⭐ 2,421 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ginlix-ai/LangAlpha) · [官网](https://langalpha.ai) · 组织维护
 
-**面向个人交易者的 agentic trading 框架：研究、建仓、盯盘一体化**
+**面向投资者的代理式交易研究工作台**
 
-以投资研究为中心的 agent 工作环境：每个论点对应一个 workspace，研究、估值、下单与盯盘在循环中互相反哺。多 agent 并行读取 SEC 文件、行情与宏观数据并运行代码；支持定时与价格触发的自动化任务；产出 Excel 模型、PDF/HTML 报告与交互式 dashboard。订单在主机端受权限约束，经统一受控路径送达券商。支持托管版与自托管（桌面应用或 Docker 源码部署），需 Python 3.13+。
+开源的代理式交易 harness：将投资研究组织为"论点—证据—信念"的循环，问题会拆分给并行分析师子代理，读取财报、拉取价格/期权/宏观数据并运行代码分析。每个论点对应一个持久化 workspace（文件、对话、代理笔记留存），支持定时与价格触发的自动化监控、DCF/可比公司等内置技能产出 Excel/PDF/HTML/仪表盘交付物，并提供 Sources 面板展示每轮调用的证据来源。订单经主机端权限管控的单一路径下达，接入四家券商（Robinhood、Interactive Brokers、moomoo、Webull），权限从只读到实盘由用户设置。提供托管 beta、桌面应用自托管、源码 Docker 部署与 Kubernetes 清单。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 agent 并行研究：读文件、拉行情、跑代码，可中途追加指令
-- workspace 持久化文件、对话与 agent 笔记，会话间延续
-- 定时与价格触发自动化，结果可投递到 Slack/Discord/Telegram/飞书/iMessage
-- 券商连接权限由主机端强制执行，订单走单一受控路径
+- 并行分析师子代理拆分研究问题，可中途追加指令改向
+- workspace 持久化文件/对话/代理笔记，会话间累积
+- 定时任务与价格触发自动化，结果可推送 Slack/Discord/Telegram/飞书/iMessage
+- 订单走主机端管控路径，权限在宿主侧强制执行
 
 ## 适用场景
 
-- 围绕一只股票建立研究论点并随新证据更新仓位
-- 让 agent 定期检查模型假设并在价格突破时提醒我
-- 生成卖方风格的首评报告、DCF 工作簿与交互式图表
+- 围绕一个投资论点开展多轮累积式基本面研究
+- 让代理定时盯盘并在价格异动时按模型假设汇报
+- 生成 DCF 模型、 initiation report 等卖方风格交付物
+- 在自设权限边界内让代理操作自己的券商账户
 
 ## 场景标签
 
-`金融量化` `多智能体` · 领域:Agent 开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3:  The harness for agentic trading.
 > L5:  Open-source AI agents that research the market, build the thesis,
-> L6:  and trade your own brokerage account within the permissions you set.
-> L110: - **Limits that hold whatever the model does.** What each connection may do, which orders wait for your approval, 
+> L44: Ask a question and LangAlpha splits it across parallel analysts that read filings, pull prices, options and macro d
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `a74d6a62ec28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `932c07a889bd` · [字段定义](../../DATASET.md)*

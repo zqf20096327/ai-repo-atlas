@@ -1,6 +1,6 @@
 # guanmo-ai/awesome-agent-mcp
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/guanmo-ai/awesome-agent-mcp) · [官网](https://guanmo-ai.github.io/awesome-agent-mcp/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/guanmo-ai/awesome-agent-mcp) · [官网](https://guanmo-ai.github.io/awesome-agent-mcp/) · 个人维护 · 中文 README
 
 **国内厂商官方 MCP/Skill/CLI 索引，供 Agent 检索接入**
 

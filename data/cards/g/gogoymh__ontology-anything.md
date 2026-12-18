@@ -1,10 +1,10 @@
 # gogoymh/ontology-anything
 
-⭐ 1,159 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护
+⭐ 1,237 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护
 
-**给开发者用：把任意数据转成带出处校验的本体知识图谱**
+**把各类数据转成带出处本体的无状态 Rust 引擎**
 
-无状态的 Rust 微服务/CLI：读取文件、文件夹或 URL，按用户 schema 抽取实体与关系，每条事实附带出处（页码、单元格、时间戳等），未被原文支持的引用进入 held 列表并给出理由。表格、代码、聊天记录等格式零模型调用即可离线读取；散文、图像、音视频走 LLM 或本地模型，支持 17 种策略与多种校验器，输出 property_graph、JSON-LD、neo4j_csv、GraphML、Mermaid 等格式。提供 HTTP（:8080）与 gRPC（:50051）服务、512 MB 异步任务，以及面向 Claude Code 等 agent 的 skill 安装。基准显示自定义 schema 下关系 F1 降至 0.25–0.30。
+单一无状态 Rust 微服务，读取文本、PDF、Office、HWP、图像、音视频等输入，按用户 schema 抽取实体与关系，并为每条事实保留出处（页码、单元格、时间戳等）；LLM 产出的事实需经 Rust 在源文中找到引文才保留，否则进入 held 队列。支持 17 种内置抽取策略、自定义插件脚本、7 种图输出格式，可经 CLI、HTTP 或 gRPC 使用，并可向编码 agent 安装技能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每条事实带源内出处（页/单元格/时间戳），不支持的引用进 held 并附理由
-- 表格、代码、聊天等格式零模型调用离线抽取，其余交本地或 OpenRouter 模型
-- 支持 LinkML、OWL、SHACL、Neo4j OGS 等 schema 输入与 7 种输出格式
-- HTTP 与 gRPC 服务端点，以及可安装到多种 agent 的 skill
+- 每条实体与关系保留源出处：PDF 页、单元格、视频帧、音频时间戳
+- 证据校验：LLM 事实仅在源文中找到引文才输出，其余进入 held
+- 无需模型即读取表格、JSON/YAML/XML、代码、聊天、日历与媒体标签
+- 输入、算法、输出格式三者可独立替换；--base-url 可指向本地推理服务器
 
 ## 适用场景
 
-- 把团队文档、邮件、聊天导出合并成一张可查询的知识图谱
-- 为 RAG 或 agent 记忆提供带出处的实体关系数据
-- 用 Neo4j CSV 直接导入图数据库
-- 校验自有 schema 下抽取事实的可靠性与损失报告
+- 把文档、聊天记录与音视频批量抽取为知识图谱供 agent 查询
+- 为 RAG 提供带出处校验的结构化上下文
+- 在本地离线环境下做无 API key 的数据抽取
+- 给编码 agent 安装技能后用自然语言请求生成图谱
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: ### Turn any data into a verified ontology
-> L8: with provenance for every fact, from one stateless Rust microservice.
-> L32: An ontology gives a domain one shared model: what kinds of things exist, how they relate, and which rules they foll
+> L9: Reads what it can with zero model calls, sends the rest to an LLM, and keeps only the facts it finds in the source.
+> L52: An ontology gives a domain one shared model: what kinds of things exist, how they relate, and which rules they foll
+> L74: |**Proof before output**|A model's fact stays only if Rust finds its quote in the cited source. Anything else goes 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `194ba6ad7e49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `439cce06596f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # NVlabs/Sana
 
-⭐ 10,043 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/docs/) · 组织维护
+⭐ 10,045 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/docs/) · 组织维护
 
 **面向研究者的高效图像/视频生成模型与训练推理代码库**
 

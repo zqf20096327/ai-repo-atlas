@@ -1,6 +1,6 @@
 # caralhoa5de5-blip/Gemini-Canvas-Proxy
 
-⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy) · 个人维护
 
 **把免费 Gemini Canvas 会话转为本地 OpenAI 兼容 API 端点**
 

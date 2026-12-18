@@ -1,6 +1,6 @@
 # SugarMGP/study.skill
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/SugarMGP/study.skill) · 组织维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SugarMGP/study.skill) · 组织维护 · 中文 README
 
 **Agent 技能包：让 AI 助手备课、带学并安排复习**
 

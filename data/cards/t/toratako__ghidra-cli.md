@@ -1,6 +1,6 @@
 # toratako/ghidra-cli
 
-⭐ 18 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/toratako/ghidra-cli) · 个人维护
+⭐ 17 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/toratako/ghidra-cli) · 个人维护
 
 **面向 AI agent 的 Ghidra 无头逆向 CLI，输出结构化 JSON**
 

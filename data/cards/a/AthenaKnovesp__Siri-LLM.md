@@ -1,6 +1,6 @@
 # AthenaKnovesp/Siri-LLM
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AthenaKnovesp/Siri-LLM) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AthenaKnovesp/Siri-LLM) · 个人维护 · 中文 README
 
 **让 iPhone Siri 对话/绘图/写作/识图可自选大模型的代理脚本**
 

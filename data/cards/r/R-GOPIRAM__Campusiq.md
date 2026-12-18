@@ -1,6 +1,6 @@
 # R-GOPIRAM/Campusiq
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/R-GOPIRAM/Campusiq) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/R-GOPIRAM/Campusiq) · 个人维护
 
 **面向大学生的课表/出勤/GPA 追踪应用，支持 AI 导入**
 

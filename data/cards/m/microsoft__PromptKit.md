@@ -1,6 +1,6 @@
 # microsoft/PromptKit
 
-⭐ 120 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/PromptKit) · 组织维护
+⭐ 123 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/PromptKit) · 组织维护
 
 **可组合、版本化提示词组件库，覆盖工程任务全流程**
 

@@ -1,6 +1,6 @@
 # GGZ14/BetterBench
 
-⭐ 103 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/GGZ14/BetterBench) · [官网](https://discord.gg/launch80) · 个人维护
+⭐ 106 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/GGZ14/BetterBench) · [官网](https://discord.gg/launch80) · 个人维护
 
 **面向 LLM 推理服务器的实测百分位基准工具**
 

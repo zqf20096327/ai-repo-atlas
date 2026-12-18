@@ -1,6 +1,6 @@
 # microsoft/skills-for-fabric
 
-⭐ 1,439 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/skills-for-fabric) · 组织维护
+⭐ 1,443 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/skills-for-fabric) · 组织维护
 
 **为 Copilot CLI/Claude 等工具提供 Microsoft Fabric 操作技能包**
 

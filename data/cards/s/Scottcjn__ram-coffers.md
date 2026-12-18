@@ -1,6 +1,6 @@
 # Scottcjn/ram-coffers
 
-⭐ 164 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Scottcjn/ram-coffers) · [官网](https://rustchain.org) · 个人维护
+⭐ 163 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Scottcjn/ram-coffers) · [官网](https://rustchain.org) · 个人维护
 
 **自托管 LLM 推理的 NUMA 内存路由架构，面向企业旧硬件**
 

@@ -1,6 +1,6 @@
 # epam/statgpt
 
-⭐ 43 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/epam/statgpt) · [官网](https://statgpt.dialx.ai) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/epam/statgpt) · [官网](https://statgpt.dialx.ai) · 组织维护
 
 **面向官方统计数据的自然语言问答平台（Talk-To-Your-Data）**
 

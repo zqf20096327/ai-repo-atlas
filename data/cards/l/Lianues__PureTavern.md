@@ -1,6 +1,6 @@
 # Lianues/PureTavern
 
-⭐ 48 · JavaScript · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/Lianues/PureTavern) · 个人维护 · 中文 README
+⭐ 49 · JavaScript · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/Lianues/PureTavern) · 个人维护 · 中文 README
 
 **无需后端的 SillyTavern 第三方纯前端角色扮演客户端**
 

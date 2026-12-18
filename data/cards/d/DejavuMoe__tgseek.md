@@ -1,6 +1,6 @@
 # DejavuMoe/tgseek
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/DejavuMoe/tgseek) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DejavuMoe/tgseek) · 组织维护 · 中文 README
 
 **自托管多平台 AI 社群助手与机器人，注重安全边界**
 

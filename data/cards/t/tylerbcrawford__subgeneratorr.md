@@ -1,6 +1,6 @@
 # tylerbcrawford/subgeneratorr
 
-⭐ 11 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tylerbcrawford/subgeneratorr) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tylerbcrawford/subgeneratorr) · 个人维护
 
 **为 Plex/Jellyfin/Emby 生成并翻译字幕的 Docker 工具**
 

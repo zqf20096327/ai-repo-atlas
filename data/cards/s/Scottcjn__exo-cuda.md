@@ -1,6 +1,6 @@
 # Scottcjn/exo-cuda
 
-⭐ 91 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Scottcjn/exo-cuda) · [官网](https://rustchain.org) · 个人维护
+⭐ 90 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Scottcjn/exo-cuda) · [官网](https://rustchain.org) · 个人维护
 
 **exo 的 CUDA 分支：用 tinygrad 在多块 NVIDIA GPU 上分布式运行 LLM**
 

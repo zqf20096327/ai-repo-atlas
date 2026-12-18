@@ -1,6 +1,6 @@
 # Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP
 
-⭐ 63 · CC0-1.0 · 推送 2026-03-19 · [GitHub](https://github.com/Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP) · 个人维护
+⭐ 64 · CC0-1.0 · 推送 2026-03-19 · [GitHub](https://github.com/Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP) · 个人维护
 
 **免费在线教材《演化计算：现代视角》，面向学习与研究者**
 

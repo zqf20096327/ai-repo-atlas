@@ -1,6 +1,6 @@
 # kaerozhi/ComfyUI-Waxa-Studio
 
-⭐ 8 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kaerozhi/ComfyUI-Waxa-Studio) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kaerozhi/ComfyUI-Waxa-Studio) · 个人维护 · 中文 README
 
 **ComfyUI 资产管理插件：检索打标、多版本与一键发布**
 

@@ -1,6 +1,6 @@
 # AnirudhDabas/shelf
 
-⭐ 10 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/AnirudhDabas/shelf) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AnirudhDabas/shelf) · 个人维护
 
 **为 Shopify 店铺自动优化商品目录以进入 AI 搜索引用**
 

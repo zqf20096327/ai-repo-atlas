@@ -1,6 +1,6 @@
 # zzjas/anypoc
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/zzjas/anypoc) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/zzjas/anypoc) · 组织维护
 
 **AI agent 驱动的漏洞发现与可复现 PoC 自动生成工具**
 

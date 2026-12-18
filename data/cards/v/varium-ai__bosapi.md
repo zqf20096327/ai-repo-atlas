@@ -1,6 +1,6 @@
 # varium-ai/bosapi
 
-⭐ 107 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/varium-ai/bosapi) · [官网](https://bosapi.net/) · 组织维护 · 中文 README
+⭐ 109 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/varium-ai/bosapi) · [官网](https://bosapi.net/) · 组织维护 · 中文 README
 
 **自托管 AI 网关：托管上游密钥、下发团队配额密钥并脱敏**
 

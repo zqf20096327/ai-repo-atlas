@@ -1,6 +1,6 @@
 # nullpointexception-i/agent-sphere
 
-⭐ 76 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nullpointexception-i/agent-sphere) · [官网](https://as.buukle.top) · 个人维护 · 中文 README
+⭐ 79 · Java · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nullpointexception-i/agent-sphere) · [官网](https://as.buukle.top) · 个人维护 · 中文 README
 
 **企业 AI Agent 托管平台：配置实例即可运行对话与任务**
 

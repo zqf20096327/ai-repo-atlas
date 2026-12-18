@@ -1,6 +1,6 @@
 # TheStreamCode/hermes-muse-code
 
-⭐ 10 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/TheStreamCode/hermes-muse-code) · [官网](https://github.com/TheStreamCode/hermes-muse-code/releases/latest) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TheStreamCode/hermes-muse-code) · [官网](https://github.com/TheStreamCode/hermes-muse-code/releases/latest) · 个人维护
 
 **让 Hermes Agent 用 Muse Code 订阅调用 Meta 模型的 provider 插件**
 

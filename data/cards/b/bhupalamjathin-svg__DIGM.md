@@ -1,6 +1,6 @@
 # bhupalamjathin-svg/DIGM
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bhupalamjathin-svg/DIGM) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bhupalamjathin-svg/DIGM) · 个人维护
 
 **vLLM 内的 KV 缓存驱逐层：在内存紧张时保留 25% 缓存提升吞吐**
 

@@ -1,6 +1,6 @@
 # micro/mu
 
-⭐ 445 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/micro/mu) · [官网](https://micro.mu) · 组织维护
+⭐ 446 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/micro/mu) · [官网](https://micro.mu) · 组织维护
 
 **自托管的个人 AI 工作台：运行应用、Agent 与工作流**
 

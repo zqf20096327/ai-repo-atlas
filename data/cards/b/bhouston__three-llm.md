@@ -1,6 +1,6 @@
 # bhouston/three-llm
 
-⭐ 30 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/bhouston/three-llm) · [官网](https://three-llm.ben3d.ca) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/bhouston/three-llm) · [官网](https://three-llm.ben3d.ca) · 个人维护
 
 **浏览器内基于 Three.js/WebGPU 运行 LLM 推理的开源引擎**
 

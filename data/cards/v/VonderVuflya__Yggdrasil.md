@@ -1,6 +1,6 @@
 # VonderVuflya/Yggdrasil
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/VonderVuflya/Yggdrasil) · 个人维护
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/VonderVuflya/Yggdrasil) · 个人维护
 
 **给 AI 编程 agent 的本地持久记忆层（MCP，零依赖）**
 

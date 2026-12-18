@@ -1,6 +1,6 @@
 # mingti-org/phyai
 
-⭐ 172 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mingti-org/phyai) · [官网](https://phyai.mintlify.app/) · 组织维护 · 中文 README
+⭐ 173 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mingti-org/phyai) · [官网](https://phyai.mintlify.app/) · 组织维护 · 中文 README
 
 **面向机器人开发者的 Physical AI 模型低延迟推理服务引擎**
 

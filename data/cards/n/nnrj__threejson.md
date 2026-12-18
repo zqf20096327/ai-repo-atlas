@@ -1,6 +1,6 @@
 # nnrj/threejson
 
-⭐ 40 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/nnrj/threejson) · [官网](https://threejson.org/) · 组织维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nnrj/threejson) · [官网](https://threejson.org/) · 组织维护 · 中文 README
 
 **JSON 驱动的 Three.js 声明式场景运行时，供人与 Agent 构建 3D 世界**
 

@@ -1,6 +1,6 @@
 # candle-org/step_into_llm
 
-⭐ 480 · Jupyter Notebook · Apache-2.0 · 推送 2025-12-22 · [GitHub](https://github.com/candle-org/step_into_llm) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **昇思MindSpore大模型技术公开课：课件与代码开源的课程仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

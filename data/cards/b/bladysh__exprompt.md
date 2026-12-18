@@ -1,6 +1,6 @@
 # bladysh/exprompt
 
-⭐ 15 · Go · MIT · 推送 2026-05-17 · [GitHub](https://github.com/bladysh/exprompt) · [官网](https://exprompt.app) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-05-17 · [GitHub](https://github.com/bladysh/exprompt) · [官网](https://exprompt.app) · 个人维护
 
 **本地词典驱动的提示词压缩 CLI，为 LLM 用户缩减输入**
 

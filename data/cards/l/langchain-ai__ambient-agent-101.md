@@ -1,6 +1,6 @@
 # langchain-ai/ambient-agent-101
 
-⭐ 35 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/ambient-agent-101) · 组织维护
+⭐ 36 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/ambient-agent-101) · 组织维护
 
 **通过构建环境邮件助手学习 LangGraph 基础的教程仓库**
 

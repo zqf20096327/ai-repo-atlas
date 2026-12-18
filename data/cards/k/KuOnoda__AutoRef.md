@@ -1,6 +1,6 @@
 # KuOnoda/AutoRef
 
-⭐ 37 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
 
 **面向研究者的图像生成 harness 自动优化方法官方实现**
 

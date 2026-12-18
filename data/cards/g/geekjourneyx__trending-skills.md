@@ -1,6 +1,6 @@
 # geekjourneyx/trending-skills
 
-⭐ 67 · Python · 推送 2026-01-24 · [GitHub](https://github.com/geekjourneyx/trending-skills) · [官网](https://skills.sh/) · 个人维护 · 中文 README
+⭐ 68 · Python · 推送 2026-01-24 · [GitHub](https://github.com/geekjourneyx/trending-skills) · [官网](https://skills.sh/) · 个人维护 · 中文 README
 
 **每日抓取 skills.sh 排行榜并用 AI 分析的趋势邮件报告工具**
 

@@ -1,6 +1,6 @@
 # MiXaiLL76/auto_ai_router
 
-⭐ 61 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MiXaiLL76/auto_ai_router) · [官网](https://mixaill76.github.io/auto_ai_router/) · 个人维护
+⭐ 61 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/MiXaiLL76/auto_ai_router) · [官网](https://mixaill76.github.io/auto_ai_router/) · 个人维护
 
 **面向 LLM API 的代理路由网关：负载均衡、限流与封禁保护**
 

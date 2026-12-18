@@ -1,6 +1,6 @@
 # mozihe/moxin
 
-⭐ 15 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/mozihe/moxin) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/mozihe/moxin) · 个人维护 · 中文 README
 
 **从零实现的中文 LLM/VLM/VLA 模型项目，含完整训练流程**
 

@@ -1,10 +1,10 @@
 # WNLUO/dsh-mobile-plugin
 
-⭐ 993 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
+⭐ 1,016 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
 
-**手机远程操控 DeepSeek Harness 的移动端插件**
+**DSH 插件与手机 App：远程查看会话、审批、传文件**
 
-DeepSeek Harness 的移动端插件，提供 iOS/Android/鸿蒙 App 与手机 API（/api/mobile/v1），可在手机上查看会话、继续对话、点审批卡、传文件、管理插件与模型渠道。连接上支持 relay v2 公网隧道、局域网直连、IPv6/TCP/点对点等多条线路自动选路，无需公网 IP；会话密钥逐请求加密，中转只转发密文。移动 API 只开放有限端点，不暴露 shell 与任意文件写入。插件经 DSH 插件市场安装，支持自动更新与 Ed25519 签名校验，可无头部署。
+DeepSeek Harness（DSH）的移动端插件，配合 iOS/Android/鸿蒙 App 使用，将电脑上运行的 DSH 会话延伸到手机：查看与续聊会话、点击权限审批卡、排队插话、浏览/上传文件、Git 操作、管理插件与模型渠道、控制定时任务与子代理。连接不要求公网 IP，支持 relay 隧道、局域网直连、IPv6/点对点等多条线路自动选路；移动 API 仅开放 `/api/mobile/v1/*`，不暴露 shell 与任意文件写入，配对设备按完整档授权，权限收回依赖解绑。插件经 DSH 插件市场安装并自动更新。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ DeepSeek Harness 的移动端插件，提供 iOS/Android/鸿蒙 App 与手机 AP
 
 ## 能力要点
 
-- 手机端审批、插话、Git、文件上传与模型渠道切换
-- relay v2 隧道与局域网多线路自动选路，不要求公网 IP
-- 移动 API 仅开放 /api/mobile/v1/*，不暴露 shell 与任意文件写入
-- 桌面完整包 OTA 更新带 Ed25519 签名校验
+- 手机端审批/提问/插话/Git/文件/插件/模型/子代理全量操作
+- relay v2 出站隧道、局域网直连、IPv6、P2P 等多线路自动选路，无需公网 IP
+- 移动 API 仅开放 `/api/mobile/v1/*`，不暴露 shell 与任意文件写入
+- 协议 v2 逐请求加密，桌面完整包 OTA 更新带 Ed25519 签名校验
 
 ## 适用场景
 
-- 离开电脑后查看 AI 任务进度并远程点审批
-- 手机上继续与自托管 Harness 的会话并同步文件
-- 在无屏幕服务器上远程管理 DeepSeek Harness
+- 出门在外用手机查看并续聊电脑上跑的 DSH 任务
+- 手机上直接点掉 agent 卡住的权限审批与提问
+- 无公网 IP 的家庭网络里远程访问自己的自托管实例
+- 在没有屏幕的服务器上无头部署 DSH 并用手机操控
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: **这是DeepSeek Harness 的插件。** 装上之后，可以通过网络链接你的 DeepSeek Harness —— 看会话、接着聊、管理文件和工作区，进度实时同步。提高你的生产力，让你摆脱生产环境的束缚。
-> L57: 移动 API 只开手机需要的口子（`/api/mobile/v1/*`）—— 不暴露 shell、系统设置与任意文件写入。
-> L85: 在 DeepSeek Harness 的 **设置 → 插件** 里搜索并安装 `dsh-mobile-plugin` 进行安装，然后打开 **设置 → 移动端 → 打开配置页面** 做配对。配对二维码、当前监听地址和中转状态都在
+> L46: - 连法有好几条，手机自己挨个试、挑能通的那条：经 relay v2 隧道从公网连回来、同一个 Wi-Fi 下走局域网直连，也能用自建穿透的直连地址、IPv6 直连、TCP 直连和点对点直连。
+> L84: 在 DeepSeek Harness 的 **设置 → 插件** 里搜索并安装 `dsh-mobile-plugin` 进行安装，然后打开 **设置 → 移动端 → 打开配置页面** 做配对。配对二维码、当前监听地址和中转状态都在
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `94eed86f557b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1074e2b185eb` · [字段定义](../../DATASET.md)*

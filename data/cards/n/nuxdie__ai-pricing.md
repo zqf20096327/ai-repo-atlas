@@ -1,6 +1,6 @@
 # nuxdie/ai-pricing
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/nuxdie/ai-pricing) · [官网](https://ai.tsatsin.com/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nuxdie/ai-pricing) · [官网](https://ai.tsatsin.com/) · 个人维护
 
 **对比各厂商 AI 模型价格与性能的交互式 Web 应用**
 

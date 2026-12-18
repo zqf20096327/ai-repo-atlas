@@ -1,10 +1,10 @@
 # Shubhamsaboo/awesome-llm-apps
 
-⭐ 148,355 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://www.theunwindai.com) · 个人维护
+⭐ 148,488 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://www.theunwindai.com) · 个人维护
 
-**为开发者提供的 100+ 开源 AI Agent 与 RAG 应用模板合集**
+**面向开发者的开源 AI Agent 与 RAG 应用模板合集**
 
-按类别组织的开源模板集合，收录 100+ 个 AI Agent、Agent Skills 与 RAG 应用，分为 Agent Skills、编码代理插件、独立应用、入门级 Agent、高级 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent 等板块。每个模板附带源码，入门级模板仅需 API key 即可运行；技能条目经安全与评测 CI 检查，通过 npx 命令安装到编码代理。许可证为 Apache-2.0。
+收录 100+ 个开源 AI agent、agent skills 与 RAG 应用的仓库合集，按 Agent Skills、编码 agent 插件、入门/进阶 agent、常驻 agent、多 agent 团队、语音 agent、生成式 UI、游戏 agent、MCP agent 等类别组织，Apache-2.0 许可。每个模板提供可克隆运行的代码，入门类单文件 agent 仅需 API key 即可运行；agent skills 通过 npx 一条命令安装到编码 agent。README 另提供 quick start 命令与 Unwind AI 教程链接。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 100+ 模板按 11 个板块分类组织，均附源码
-- Agent Skills 通过 npx 一条命令安装，兼容 Claude Code、Codex、Cursor 等编码代理
-- 入门级单文件 Agent 仅需 API key 即可运行
-- Apache-2.0 许可，允许克隆与商用
+- 100+ 个 agent/RAG 模板，按 10+ 类别组织，Apache-2.0 许可
+- Agent Skills 可经 npx skills add 一条命令安装到编码 agent
+- 入门 agent 为单文件结构，仅需 API key 运行
+- 支持 Claude、Gemini、GPT、DeepSeek、Llama、Qwen 等模型接入
 
 ## 适用场景
 
-- 给编码代理安装现成的 Agent Skill
-- 克隆模板作为自己 Agent 项目的起点
-- 学习多 Agent 团队、MCP、语音 Agent 等模式的实现方式
+- 克隆模板快速搭建一个旅行规划或数据分析 agent
+- 为自己的编码 agent 安装现成的 skills
+- 学习多 agent 团队与 MCP 集成的实现方式
 
 ## 场景标签
 
-`精选清单` `多智能体` `RAG` `编码 Agent` · 领域:Agent 开发
+`多智能体` `数据分析` `RAG` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: # Awesome LLM Apps
 > L3: **100+ open-source AI agents, agent skills, and RAG apps. Hand-built, tested end-to-end, Apache-2.0.**
-> L54: ## 📂 Browse all templates
+> L56: ### 🧩 Agent Skills
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `72a0efc52aca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `f89edce001c6` · [字段定义](../../DATASET.md)*

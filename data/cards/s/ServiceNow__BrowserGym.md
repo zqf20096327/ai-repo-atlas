@@ -1,10 +1,10 @@
 # ServiceNow/BrowserGym
 
-⭐ 1,464 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/ServiceNow/BrowserGym) · 组织维护
+⭐ 1,463 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ServiceNow/BrowserGym) · 组织维护
 
-**面向网页任务自动化的 Gym 环境：web agent 研究基准集合**
+**Web agent 研究的 Gym 环境框架：统一基准与任务接口**
 
-由 ServiceNow 维护的 Gymnasium 风格网页 agent 评测环境，内置 MiniWoB、WebArena、VisualWebArena、WorkArena、AssistantBench、TimeWarp、Knows 等 10 个基准；通过继承 AbstractBrowserTask 类可定义新基准任务。依赖 Playwright/Chromium 驱动浏览器，各基准有各自的额外配置步骤。附带使用 OpenAI 后端的 demo agent（默认 gpt-4o-mini，需 OPENAI_API_KEY），配套 AgentLab 用于运行与评估。README 声明面向 web agent 研究、非消费级产品。
+面向 web 任务自动化研究的 Gym 环境框架，将 MiniWoB、WebArena、WorkArena、AssistantBench 等多个基准统一为 gymnasium 环境接口，研究者可通过继承 AbstractBrowserTask 类自行设计新基准。提供 browsergym-core/experiments 等分层 pip 包，需安装 playwright chromium；各基准有独立额外安装步骤。明确声明定位为研究框架而非消费者产品。配套演示 agent 以 openai 为后端，AgentLab 用于在基准上实现、测试与评估 agent。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 内置 10 个网页任务基准（MiniWoB/WebArena/WorkArena 等）
-- 继承 AbstractBrowserTask 即可创建新基准
-- Gymnasium 接口注册任务，提供 openended 交互任务
-- demo agent 使用 OpenAI 后端（默认 gpt-4o-mini，支持换模型与截图输入）
+- 将 MiniWoB、WebArena、WorkArena 等 10 个基准统一为 gymnasium 环境
+- 继承 AbstractBrowserTask 类即可设计新 web 基准
+- 分层 pip 包：core（仅开放任务）/experiments（实验工具）/全量安装
+- 提供 demo agent 与 AgentLab 评估框架
 
 ## 适用场景
 
-- 在标准环境中训练和评测网页操作 agent
-- 将多个网页基准统一到同一 Gym 接口下比较
-- 为自建网页任务构建可复现的评测基准
+- 在同一接口下测试自己的 web agent 于多个基准
+- 为研究需求定制新的 web 任务基准
+- 用 demo agent 快速上手 web 任务自动化实验
 
 ## 场景标签
 
-`浏览器自动化` `模型评测` · 领域:效率与自动化
+`模型评测` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L24: > BrowserGym is meant to provide an open, easy-to-use and extensible framework to accelerate the field of web agent
+> L29: > A seamless framework to implement, test, and evaluate your web agents on all BrowserGym benchmarks.
 > L35: BrowserGym includes the following benchmarks by default:
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `72ceb4f70d43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `01c4a1fdc599` · [字段定义](../../DATASET.md)*

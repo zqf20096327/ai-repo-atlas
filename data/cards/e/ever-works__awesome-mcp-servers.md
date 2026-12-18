@@ -1,6 +1,6 @@
 # ever-works/awesome-mcp-servers
 
-⭐ 142 · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
+⭐ 143 · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
 
 **面向开发者的 MCP 服务器目录：4,301 条分 184 类收录**
 

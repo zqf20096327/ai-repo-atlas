@@ -1,6 +1,6 @@
 # pymc-devs/ptgp
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/pymc-devs/ptgp) · 组织维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pymc-devs/ptgp) · 组织维护
 
 **基于 PyTensor 的高斯过程建模库，面向实际问题的 GP 建模者**
 

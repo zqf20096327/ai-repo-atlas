@@ -1,6 +1,6 @@
 # yksanjo/deepseek-code
 
-⭐ 20 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/yksanjo/deepseek-code) · [官网](https://platform.deepseek.com/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yksanjo/deepseek-code) · [官网](https://platform.deepseek.com/) · 个人维护
 
 **基于 DeepSeek-V3 的开源命令行 AI 编程助手**
 

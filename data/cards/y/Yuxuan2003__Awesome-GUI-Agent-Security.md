@@ -1,6 +1,6 @@
 # Yuxuan2003/Awesome-GUI-Agent-Security
 
-⭐ 62 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Yuxuan2003/Awesome-GUI-Agent-Security) · 个人维护 · 中文 README
+⭐ 62 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Yuxuan2003/Awesome-GUI-Agent-Security) · 个人维护 · 中文 README
 
 **GUI/Computer-Use/Browser Agent 安全论文清单，按攻防轴组织**
 

@@ -1,6 +1,6 @@
 # AndrewDryga/coop
 
-⭐ 100 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 个人维护
+⭐ 100 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 个人维护
 
 **在沙箱容器中安全运行编程 agent 并管理任务队列的工具**
 

@@ -1,6 +1,6 @@
 # huggingface/pi-swarm
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/pi-swarm) · 组织维护
+⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/pi-swarm) · 组织维护
 
 **Pi 编码代理扩展：协调者-工作者-验证者团队协作完成编码任务**
 

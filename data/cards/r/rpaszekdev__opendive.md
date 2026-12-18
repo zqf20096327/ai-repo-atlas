@@ -1,6 +1,6 @@
 # rpaszekdev/opendive
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rpaszekdev/opendive) · [官网](https://opendive.sh) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rpaszekdev/opendive) · [官网](https://opendive.sh) · 个人维护
 
 **macOS 语音+屏幕 AI 代理：看屏代操作或示范**
 

@@ -1,6 +1,6 @@
 # ayvazyan10/engram
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ayvazyan10/engram) · [官网](https://engram.am) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ayvazyan10/engram) · [官网](https://engram.am) · 个人维护
 
 **为 AI 模型提供跨会话持久记忆的通用后端**
 

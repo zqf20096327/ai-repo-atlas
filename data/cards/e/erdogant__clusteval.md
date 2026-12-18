@@ -1,6 +1,6 @@
 # erdogant/clusteval
 
-⭐ 70 · Jupyter Notebook · NOASSERTION · 推送 2026-02-21 · [GitHub](https://github.com/erdogant/clusteval) · [官网](https://erdogant.github.io/clusteval) · 个人维护
+⭐ 70 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/erdogant/clusteval) · [官网](https://erdogant.github.io/clusteval) · 个人维护
 
 **无监督聚类验证的 Python 库：评估簇质量并返回最优簇标签**
 

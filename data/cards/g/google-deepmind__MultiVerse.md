@@ -1,6 +1,6 @@
 # google-deepmind/MultiVerse
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google-deepmind/MultiVerse) · [官网](https://multiverse-benchmark.com) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google-deepmind/MultiVerse) · [官网](https://multiverse-benchmark.com) · 组织维护
 
 **DeepMind 的工具调用 Agent 真实任务委派评测基准**
 

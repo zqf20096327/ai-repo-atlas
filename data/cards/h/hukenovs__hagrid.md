@@ -1,6 +1,6 @@
 # hukenovs/hagrid
 
-⭐ 1,109 · Python · 推送 2026-10-30 · [GitHub](https://github.com/hukenovs/hagrid) · [官网](https://arxiv.org/abs/2206.08219) · 组织维护
+⭐ 1,108 · Python · 推送 2026-10-30 · [GitHub](https://github.com/hukenovs/hagrid) · [官网](https://arxiv.org/abs/2206.08219) · 组织维护
 
 **大规模手部手势识别图像数据集 HaGRIDv2（108万张，33类）**
 

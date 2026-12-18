@@ -1,6 +1,6 @@
 # kinka/mindwire
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kinka/mindwire) · [官网](https://kinka.github.io/mindwire/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kinka/mindwire) · [官网](https://kinka.github.io/mindwire/) · 个人维护 · 中文 README
 
 **让 AI 智能体调用网页函数而非点击像素的前端 SDK**
 

@@ -1,6 +1,6 @@
 # Abhiix0/Spawn
 
-⭐ 38 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Abhiix0/Spawn) · [官网](https://spawnio.pages.dev) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Abhiix0/Spawn) · [官网](https://spawnio.pages.dev) · 个人维护
 
 **Python 项目脚手架 CLI：创建、检查、诊断仓库并生成 agent 上下文**
 

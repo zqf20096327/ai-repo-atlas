@@ -1,6 +1,6 @@
 # Feloguarin/ai-fluency
 
-⭐ 87 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Feloguarin/ai-fluency) · [官网](https://feloguarin.github.io/ai-fluency/) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Feloguarin/ai-fluency) · [官网](https://feloguarin.github.io/ai-fluency/) · 个人维护
 
 **本地分析 AI 编码工具会话日志，生成个人 AI 使用习惯报告**
 

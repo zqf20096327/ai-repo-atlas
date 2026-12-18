@@ -1,6 +1,6 @@
 # cursorvoice/cursor-voice
 
-⭐ 27 · Swift · MIT · 推送 2026-06-10 · [GitHub](https://github.com/cursorvoice/cursor-voice) · [官网](https://cursorvoice.app) · 组织维护
+⭐ 28 · Swift · MIT · 推送 2026-06-10 · [GitHub](https://github.com/cursorvoice/cursor-voice) · [官网](https://cursorvoice.app) · 组织维护
 
 **macOS 原生语音助手：看到屏幕、操控电脑并语音回答**
 

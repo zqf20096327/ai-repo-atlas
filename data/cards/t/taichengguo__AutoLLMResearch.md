@@ -1,6 +1,6 @@
 # taichengguo/AutoLLMResearch
 
-⭐ 16 · Python · 推送 2026-05-12 · [GitHub](https://github.com/taichengguo/AutoLLMResearch) · [官网](https://arxiv.org/abs/2605.11518) · 个人维护
+⭐ 17 · Python · 推送 2026-05-12 · [GitHub](https://github.com/taichengguo/AutoLLMResearch) · [官网](https://arxiv.org/abs/2605.11518) · 个人维护
 
 **训练可自动提出 LLM 实验配置的强化学习 agent 研究代码**
 

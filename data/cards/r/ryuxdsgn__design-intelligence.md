@@ -1,6 +1,6 @@
 # ryuxdsgn/design-intelligence
 
-⭐ 268 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ryuxdsgn/design-intelligence) · [官网](https://ryux.design) · 个人维护
+⭐ 269 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ryuxdsgn/design-intelligence) · [官网](https://ryux.design) · 个人维护
 
 **给 AI agent 补设计流程能力的技能包：先问后做、可批判可验证**
 

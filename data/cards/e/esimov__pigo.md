@@ -1,10 +1,10 @@
 # esimov/pigo
 
-⭐ 4,751 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/esimov/pigo) · 个人维护
+⭐ 4,753 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/esimov/pigo) · 个人维护
 
-**Go 原生人脸/五官/目标检测计算机视觉库**
+**Go 原生视觉库：人脸/瞳孔/关键点检测与目标识别**
 
-基于 Pixel Intensity Comparison 论文实现的 Go 原生视觉库，提供人脸检测、瞳孔/眼睛定位（v1.2.0 起）、面部特征点检测（v1.3.0 起）与 ORB 目标识别（v1.6.0 起）。级联文件直接嵌入生成的二进制，安装时无需额外第三方模块或图像预处理。通过 go install 安装，提供内置 CLI（支持 stdin/stdout 管道与 JSON 输出）、WASM 版本、发布页预编译二进制及 snapcraft 包，并可将库编译为共享对象供 Python 等语言嵌入。
+以 Go 实现的计算机视觉库，提供人脸检测、瞳孔/眼睛定位、面部关键点检测与基于 ORB 的目标识别。人脸检测基于 Pixel Intensity Comparison 论文实现，不依赖 OpenCV 或 cgo 绑定，级联文件嵌入生成的二进制文件。支持编译为 WASM 在浏览器中运行实时检测，可经 cgo 编译为共享对象嵌入 Python 等语言，提供 CLI 工具与实时摄像头演示。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 级联文件直接嵌入二进制，无需安装 OpenCV 或第三方模块
-- 支持瞳孔/眼睛定位与面部特征点检测
-- WASM 支持，实时人脸检测约 60 FPS
-- 基于 ORB 的目标识别能力（v1.6.0 起）
+- 无需 OpenCV 或第三方模块，级联文件嵌入二进制
+- 支持人脸检测、瞳孔定位、面部关键点与 ORB 目标识别
+- 支持 WASM 编译，浏览器实时检测演示
+- 提供 CLI 工具与 stdin/stdout 管道、JSON 输出
 
 ## 适用场景
 
-- 在照片或摄像头画面中检测人脸并定位瞳孔与面部特征点
-- 以 CLI 管道方式对图片批量检测并输出 JSON 坐标
-- 在浏览器中通过 WASM 运行实时人脸检测
-- 嵌入 Python 程序作为共享库进行人脸检测
+- 在 Go 项目中做人脸与面部关键点检测
+- 浏览器端实时人脸检测（WASM）
+- 通过共享对象在 Python 程序中调用检测能力
+- 命令行批量处理图片检测并输出 JSON 坐标
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: Pigo is a **native computer vision library** featuring face detection, pupil/eyes localization, facial landmark poin
-> L11: Starting from **v1.6.0** the library has been enhanced with **object recognition** capabilities, using ORB as base 
-> L42: - [x] **Webassembly support**
+> L9: Pigo is a **native computer vision library** featuring object recognition, face detection, pupil/eyes localization a
+> L31: - [x] Does not require OpenCV or any 3rd party modules to be installed
+> L40: - [x] **Webassembly support**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a0d2e8844d7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2824ece3c284` · [字段定义](../../DATASET.md)*

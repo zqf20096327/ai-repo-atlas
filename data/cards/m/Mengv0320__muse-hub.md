@@ -1,6 +1,6 @@
 # Mengv0320/muse-hub
 
-⭐ 55 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Mengv0320/muse-hub) · [官网](https://linux.do/) · 个人维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mengv0320/muse-hub) · [官网](https://github.com/Mengv0320/muse-hub#readme) · 个人维护 · 中文 README
 
 **自托管多智能体工作台：群聊协作、任务看板与 VM 接管**
 

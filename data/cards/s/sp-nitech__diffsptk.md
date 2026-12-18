@@ -1,6 +1,6 @@
 # sp-nitech/diffsptk
 
-⭐ 202 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sp-nitech/diffsptk) · [官网](http://sp-tk.sourceforge.net) · 组织维护
+⭐ 202 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sp-nitech/diffsptk) · [官网](http://sp-tk.sourceforge.net) · 组织维护
 
 **语音信号处理研究者的可微分 DSP 工具箱**
 

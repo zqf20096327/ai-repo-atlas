@@ -1,6 +1,6 @@
 # alegrey91/vex8s
 
-⭐ 45 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alegrey91/vex8s) · 个人维护
+⭐ 46 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alegrey91/vex8s) · 个人维护
 
 **结合 Kubernetes 上下文判定 CVE 可利用性并生成 VEX 文档的扫描工具**
 

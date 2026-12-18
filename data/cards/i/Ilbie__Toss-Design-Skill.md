@@ -1,6 +1,6 @@
 # Ilbie/Toss-Design-Skill
 
-⭐ 130 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/Ilbie/Toss-Design-Skill) · 个人维护
+⭐ 131 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/Ilbie/Toss-Design-Skill) · 个人维护
 
 **为 AI 编码代理提供 Toss 设计准则知识的技能包**
 

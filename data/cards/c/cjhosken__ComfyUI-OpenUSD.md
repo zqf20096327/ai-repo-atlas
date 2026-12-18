@@ -1,6 +1,6 @@
 # cjhosken/ComfyUI-OpenUSD
 
-⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-09-24 · [GitHub](https://github.com/cjhosken/ComfyUI-OpenUSD) · [官网](https://registry.comfy.org/publishers/cjhosken/nodes/ComfyUI-OpenUSD) · 个人维护
+⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-09-24 · [GitHub](https://github.com/cjhosken/ComfyUI-OpenUSD) · [官网](https://registry.comfy.org/publishers/cjhosken/nodes/ComfyUI-OpenUSD) · 个人维护
 
 **ComfyUI 的 OpenUSD 3D 场景集成节点包**
 

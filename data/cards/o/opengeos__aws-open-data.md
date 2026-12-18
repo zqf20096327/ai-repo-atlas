@@ -1,6 +1,6 @@
 # opengeos/aws-open-data
 
-⭐ 71 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/opengeos/aws-open-data) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/opengeos/aws-open-data) · 个人维护
 
 **AWS 开放数据集清单：以 TSV/JSON 形式每日更新的数据集目录**
 

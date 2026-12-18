@@ -1,6 +1,6 @@
 # ZhangShenao/harness9
 
-⭐ 156 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ZhangShenao/harness9) · [官网](https://zhangshenao.github.io/harness9/) · 个人维护 · 中文 README
+⭐ 156 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ZhangShenao/harness9) · [官网](https://zhangshenao.github.io/harness9/) · 个人维护 · 中文 README
 
 **给 Go 开发者的本地优先 Agent 框架：沙箱、MCP、可观测一体**
 

@@ -1,6 +1,6 @@
 # Joanium/Personas
 
-⭐ 15 · Apache-2.0 · 推送 2026-05-25 · [GitHub](https://github.com/Joanium/Personas) · [官网](https://www.joanium.com/marketplace) · 组织维护
+⭐ 15 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Joanium/Personas) · [官网](https://www.joanium.com/marketplace) · 组织维护
 
 **AI 人格（personas）合集：为聊天机器人和助手提供性格设定**
 

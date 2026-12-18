@@ -1,6 +1,6 @@
 # hubooooooo/chaichai
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/hubooooooo/chaichai) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/hubooooooo/chaichai) · 个人维护 · 中文 README
 
 **把 AI 助手接入 189 个软件拆解工具，帮你用中文看懂软件运作**
 

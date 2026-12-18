@@ -1,6 +1,6 @@
 # AgentSwarms-fyi/agentswarms
 
-⭐ 315 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
+⭐ 317 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
 
 **自托管的 Agent 构建与数据平台：AI agents、RAG、ETL、lakehouse 与 BI 一体**
 

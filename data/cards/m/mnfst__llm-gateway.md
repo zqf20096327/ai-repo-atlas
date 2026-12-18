@@ -1,6 +1,6 @@
 # mnfst/llm-gateway
 
-⭐ 7,713 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
+⭐ 7,712 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
 
 **面向 AI 应用与 agent 的开源自托管 LLM 网关**
 

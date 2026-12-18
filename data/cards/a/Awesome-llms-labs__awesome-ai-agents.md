@@ -1,6 +1,6 @@
 # Awesome-llms-labs/awesome-ai-agents
 
-⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
+⭐ 11 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
 
 **AI agent 生态目录：框架、平台、协议、评测等分类收录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

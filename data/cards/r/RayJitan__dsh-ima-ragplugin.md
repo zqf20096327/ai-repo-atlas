@@ -1,6 +1,6 @@
 # RayJitan/dsh-ima-ragplugin
 
-⭐ 8 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/RayJitan/dsh-ima-ragplugin) · [官网](https://github.com/RayJitan/dsh-ima-ragplugin) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/RayJitan/dsh-ima-ragplugin) · [官网](https://github.com/RayJitan/dsh-ima-ragplugin) · 个人维护 · 中文 README
 
 **DSH 插件：把 IMA 知识库接入 DSH 供模型检索**
 

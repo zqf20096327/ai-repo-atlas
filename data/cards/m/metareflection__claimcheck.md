@@ -1,6 +1,6 @@
 # metareflection/claimcheck
 
-⭐ 37 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/metareflection/claimcheck) · 个人维护
+⭐ 37 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/metareflection/claimcheck) · 个人维护
 
 **为 Dafny 引理与自然语言需求的语义一致性提供 LLM 审计的 CLI**
 

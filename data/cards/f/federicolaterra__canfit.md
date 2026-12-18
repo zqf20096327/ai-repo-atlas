@@ -1,6 +1,6 @@
 # federicolaterra/canfit
 
-⭐ 14 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/federicolaterra/canfit) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/federicolaterra/canfit) · [官网](https://canfit.space) · 个人维护
 
 **本地 LLM 用户的 top 命令：判断模型和应用能否在当前内存中运行**
 

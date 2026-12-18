@@ -1,6 +1,6 @@
 # Luxshan2000/ielts-prep
 
-⭐ 24 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Luxshan2000/ielts-prep) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Luxshan2000/ielts-prep) · 个人维护
 
 **离线优先的雅思全项备考桌面应用，带 AI 语音考官与评分**
 

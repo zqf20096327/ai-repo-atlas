@@ -1,6 +1,6 @@
 # melandlabs/openloomi
 
-⭐ 1,045 · TypeScript · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/melandlabs/openloomi) · [官网](https://openloomi.ai/) · 组织维护 · 中文 README
+⭐ 1,046 · TypeScript · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/melandlabs/openloomi) · [官网](https://openloomi.ai/) · 组织维护 · 中文 README
 
 **开源桌面 AI 同事：连接工作工具，汇总上下文并主动提醒待办**
 

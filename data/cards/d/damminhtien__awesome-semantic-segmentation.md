@@ -1,6 +1,6 @@
 # damminhtien/awesome-semantic-segmentation
 
-⭐ 25 · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/damminhtien/awesome-semantic-segmentation) · 个人维护
+⭐ 26 · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/damminhtien/awesome-semantic-segmentation) · 个人维护
 
 **语义分割论文与模型策展清单：按时代梳理入门到前沿**
 

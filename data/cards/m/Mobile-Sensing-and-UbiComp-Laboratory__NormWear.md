@@ -1,6 +1,6 @@
 # Mobile-Sensing-and-UbiComp-Laboratory/NormWear
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/Mobile-Sensing-and-UbiComp-Laboratory/NormWear) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/Mobile-Sensing-and-UbiComp-Laboratory/NormWear) · 组织维护
 
 **面向可穿戴生理信号的基础模型，支持下游评估与零样本推理**
 

@@ -1,6 +1,6 @@
 # tamim2vv-creator/coregold-usdt-vcc-physical-ai-industrial-automation-86-percent-cloud-cad-guide
 
-⭐ 64 · 推送 2026-12-11 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-physical-ai-industrial-automation-86-percent-cloud-cad-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 70 · 推送 2026-12-11 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-physical-ai-industrial-automation-86-percent-cloud-cad-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向工程采购团队的 USDT 充值虚拟卡支付服务使用指南**
 

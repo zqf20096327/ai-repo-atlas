@@ -1,6 +1,6 @@
 # subev/libratory
 
-⭐ 152 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
+⭐ 153 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
 
 **把自有 PDF 制作为带章节标记的有声书与双语书的本机工作台**
 

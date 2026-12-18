@@ -1,6 +1,6 @@
 # adwarp-dev/adwarp
 
-⭐ 25 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/adwarp-dev/adwarp) · [官网](https://adwarp.dev) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/adwarp-dev/adwarp) · [官网](https://adwarp.dev) · 组织维护
 
 **对话式操作 LinkedIn/Google 广告的开源 agent（MCP + CLI）**
 

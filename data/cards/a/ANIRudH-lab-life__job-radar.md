@@ -1,6 +1,6 @@
 # ANIRudH-lab-life/job-radar
 
-⭐ 14 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/ANIRudH-lab-life/job-radar) · [官网](https://anirudh-lab-life.github.io/job-radar/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/ANIRudH-lab-life/job-radar) · [官网](https://anirudh-lab-life.github.io/job-radar/) · 个人维护
 
 **本地 LLM 打分的求职搜索 CLI，聚合 8 个免费职位源**
 

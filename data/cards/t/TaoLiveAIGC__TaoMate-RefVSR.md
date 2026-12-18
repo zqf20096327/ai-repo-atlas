@@ -1,6 +1,6 @@
 # TaoLiveAIGC/TaoMate-RefVSR
 
-⭐ 52 · Python · 推送 2026-12-17 · [GitHub](https://github.com/TaoLiveAIGC/TaoMate-RefVSR) · [官网](https://taoliveaigc.github.io/TaoMate-RefVSR/) · 组织维护 · 中文 README
+⭐ 65 · Python · 推送 2026-12-17 · [GitHub](https://github.com/TaoLiveAIGC/TaoMate-RefVSR) · [官网](https://taoliveaigc.github.io/TaoMate-RefVSR/) · 组织维护 · 中文 README
 
 **用参考照片把 480p 视频两步超分到 2K 的开源工具**
 

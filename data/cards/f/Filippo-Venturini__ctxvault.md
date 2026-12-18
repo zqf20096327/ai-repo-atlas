@@ -1,6 +1,6 @@
 # Filippo-Venturini/ctxvault
 
-⭐ 71 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Filippo-Venturini/ctxvault) · [官网](https://filippo-venturini.github.io/ctxvault/) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Filippo-Venturini/ctxvault) · [官网](https://filippo-venturini.github.io/ctxvault/) · 个人维护
 
 **AI agent 的本地记忆基础设施库：按类型组织的 vault 存储**
 

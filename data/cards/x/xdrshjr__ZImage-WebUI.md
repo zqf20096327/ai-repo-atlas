@@ -1,6 +1,6 @@
 # xdrshjr/ZImage-WebUI
 
-⭐ 12 · Python · 推送 2025-12-22 · [GitHub](https://github.com/xdrshjr/ZImage-WebUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Z-Image-Turbo 的文生图系统，前后端分离并含 AI 幻灯片生成**
 

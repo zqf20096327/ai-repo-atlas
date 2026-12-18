@@ -1,6 +1,6 @@
 # ek15072809/Swap-MoE
 
-⭐ 11 · C++ · MIT · 推送 2026-10-20 · [GitHub](https://github.com/ek15072809/Swap-MoE) · 个人维护
+⭐ 12 · C++ · MIT · 推送 2026-10-20 · [GitHub](https://github.com/ek15072809/Swap-MoE) · 个人维护
 
 **低内存 PC 上按需从 SSD 加载 MoE 大模型专家权重的 llama.cpp 补丁**
 

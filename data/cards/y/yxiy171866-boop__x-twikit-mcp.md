@@ -1,6 +1,6 @@
 # yxiy171866-boop/x-twikit-mcp
 
-⭐ 41 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yxiy171866-boop/x-twikit-mcp) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yxiy171866-boop/x-twikit-mcp) · 个人维护 · 中文 README
 
 **为 AI 助手提供 X (Twitter) 全流程操作工具的 MCP 服务端**
 

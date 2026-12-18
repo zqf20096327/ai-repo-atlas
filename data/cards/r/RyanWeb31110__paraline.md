@@ -1,6 +1,6 @@
 # RyanWeb31110/paraline
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/RyanWeb31110/paraline) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/RyanWeb31110/paraline) · 个人维护 · 中文 README
 
 **自备 API key 的浏览器双语翻译与多语言写作扩展**
 

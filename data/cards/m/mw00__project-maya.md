@@ -1,10 +1,10 @@
 # mw00/project-maya
 
-⭐ 4,166 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
+⭐ 4,216 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://huggingface.co/peasantsmith) · 个人维护
 
-**在自有 GPU 上本地运行多款开源大模型并提供 OpenAI/Anthropic 兼容 API 的推理引擎**
+**在自有 GPU 上本地运行多个超大 MoE 模型的推理引擎**
 
-Project Maya 为多款大模型（GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-Flash、Hy4-Flash、Ling-3.2-air、Inkling 2、Qwen4 等）提供本地推理运行时：每个模型有专属引擎，按对话热度把专家权重在 GPU、RAM 与 NVMe SSD 间调度，并按机器硬件自动调优。提供浏览器内聊天界面、模型下载/加载/删除管理页、基准测试命令，以及带工具调用的 OpenAI 与 Anthropic 兼容 API。通过 git clone 后运行 setup.sh（Windows 为 START-MAYA.bat）安装启动。
+Project Maya 为 GLM、DeepSeek、MiniMax、Qwen 等多个大参数 MoE 模型各构建专用引擎，采用专家分层放置策略（常用专家驻留 GPU、其余放入 RAM 与 NVMe 并随对话移动），并按 GPU/CPU/RAM/SSD 实测自动调优。提供 OpenAI 与 Anthropic 兼容 API（含工具调用）、浏览器内聊天与监控、模型下载管理页与并发请求。数据不出本机。通过 git clone 后运行 setup.sh（Windows 为 START-MAYA.bat）完成下载、编译与启动。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Project Maya 为多款大模型（GLM-5.3、DeepSeek-V4.1-Flash、MiniMax-M3.1-F
 
 ## 能力要点
 
-- 每个模型有专属引擎，权重在 GPU/RAM/SSD 间按对话调度
-- OpenAI 与 Anthropic 兼容 API，支持工具调用
-- 最多 8 个请求并发（部分 Flash 模型）
-- 内置聊天界面、模型管理页与 --bench 基准测试
+- 每个模型配备专属引擎，专家在 GPU/RAM/SSD 间动态移动
+- OpenAI 与 Anthropic 兼容 API，支持工具调用与并发请求（最多 8 个）
+- 浏览器内聊天、实时监控与模型下载/加载/删除管理页
+- 各模型提供按显存+内存分级的多档量化（XS/S/M/L）
 
 ## 适用场景
 
-- 在自己的 NVIDIA/AMD/Intel Arc 显卡上本地运行超大参数量模型
-- 给编码 agent 提供本地 OpenAI/Anthropic 兼容接口
-- 多人或多个 agent 会话共用一台机器的推理服务
+- 在单张 8GB 起的消费级 GPU 上本地运行百亿到千亿参数模型
+- 为编码 agent 提供本地 OpenAI/Anthropic 兼容 API 端点
+- 离线/隐私场景下跑大模型对话与图片理解
+- 一台 PC 上多人或多个 agent 会话共用本地模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L31: **GLM-5.3**, **GLM-5.3-Flash**, **DeepSeek-V4.1-Flash-1214** and **-1017**, **MiniMax-M3.1-Flash**, **Hy4-Flash**, 
-> L40: - **Plugs into your tools:** OpenAI- and Anthropic-compatible API with tool calls, ready for coding agents.
-> L44:  levels, a Models page that downloads, loads and deletes models, a Turbo button, a one-command setup.
+> L31: Models this size usually need a datacenter. Maya runs eight of them on the hardware you already have:
+> L41: - **Plugs into your tools:** OpenAI- and Anthropic-compatible API with tool calls, ready for coding agents.
+> L56: git clone https://github.com/mw00/project-maya.git && cd project-maya
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5cc86baa38df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7570cf9af038` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # startGalway/gemini-bridge
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/startGalway/gemini-bridge) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/startGalway/gemini-bridge) · 个人维护
 
 **把已登录的 Gemini/ChatGPT 网页会话挂载为本地编码 Agent 的异步子代理**
 

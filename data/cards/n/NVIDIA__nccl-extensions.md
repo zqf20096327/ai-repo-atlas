@@ -1,6 +1,6 @@
 # NVIDIA/nccl-extensions
 
-⭐ 87 · Cuda · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
+⭐ 90 · Cuda · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
 
 **为 AI 训练工作负载提供基于 NCCL 的通信原语库**
 

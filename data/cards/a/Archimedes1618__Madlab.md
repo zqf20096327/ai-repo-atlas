@@ -1,6 +1,6 @@
 # Archimedes1618/Madlab
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-02-08 · [GitHub](https://github.com/Archimedes1618/Madlab) · [官网](https://discord.gg/reBPqyhkdU) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-02-08 · [GitHub](https://github.com/Archimedes1618/Madlab) · [官网](https://discord.gg/reBPqyhkdU) · 个人维护
 
 **本地 LLM 微调工作室：导入数据集、训练、导出 GGUF**
 

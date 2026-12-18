@@ -1,10 +1,10 @@
 # openai/openai-cli
 
-⭐ 1,210 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-cli) · 组织维护
+⭐ 1,211 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openai/openai-cli) · 组织维护
 
-**OpenAI 官方 CLI：通过命令行调用 Responses、图像、语音等 API**
+**OpenAI 官方命令行工具：调用 REST API 完成生成/图像/语音等任务**
 
-OpenAI REST API 的官方命令行工具，命令按 API 资源组织，覆盖 responses、chat completions、images、files、batches、vector stores、audio、admin 等。提供离线命令浏览、shell 补全、多输出格式（text/json/jsonl/yaml）、本地 token 计数，以及供 coding agent 使用的 skill 安装方式。认证依赖 OPENAI_API_KEY；升级默认手动，需重新执行安装步骤。
+OpenAI 官方发布的命令行工具，将 REST API 的资源映射为命令组，支持 responses、chat completions、图像生成、文件上传、批处理、向量库、语音等操作。提供 Homebrew、预编译二进制（Linux/Windows/macOS）和 Go 源码三种安装方式。离线可用的 explore 命令检索命令目录，`--format json/jsonl/yaml` 支持脚本解析，admin 命令通过独立的 OPENAI_ADMIN_KEY 管理组织用量。另提供可选 skill 安装包，供 shell 编码 agent 选择命令与解读输出。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ OpenAI REST API 的官方命令行工具，命令按 API 资源组织，覆盖 r
 
 ## 能力要点
 
-- 覆盖 Responses/图像/文件/批量/向量库/语音等 API 资源的命令
-- explore 命令目录与 help 无需 API key、可离线使用
-- 支持 --format json/jsonl/yaml 与 GJSON --transform 字段提取
-- 提供 skill 可装进 Codex、Claude Code、Cursor 等 coding agent
+- openai explore 离线浏览/搜索命令目录，不执行所选命令
+- --format json/jsonl/yaml 与 --transform GJSON 字段提取，便于脚本处理
+- 批处理（batches）提交、等待与结果下载一体化命令
+- 提供 openai-cli skill 供 Codex/Claude Code 等 agent 安装使用
 
 ## 适用场景
 
-- 在 shell 脚本中调用 OpenAI API 并解析 JSON 结果
-- 上传 JSONL 文件批量提交请求并下载结果
-- 管理员预览和创建项目、查看组织用量
-- 让 coding agent 借助 skill 选用正确的 API 命令
+- 在终端或脚本中调用 OpenAI API 生成文本、图像与语音
+- 用批处理提交大量请求并下载结果
+- 管理员查看组织用量与项目配置
+- 让编码 agent 通过 skill 正确调用 OpenAI CLI 命令
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 工具
+`图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  The official command-line tool for the OpenAI REST API.
-> L159: Commands follow the API's resources:
+> L107: openai responses create --input "Say this is a test"
+> L286: The optional OpenAI CLI skill helps a shell agent choose API commands and interpret their output.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `85921c20a9ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bbebe2117af7` · [字段定义](../../DATASET.md)*

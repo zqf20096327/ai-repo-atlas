@@ -1,6 +1,6 @@
 # zapier/AutomationBench
 
-⭐ 456 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/zapier/AutomationBench) · [官网](https://zapier.com/benchmarks) · 组织维护
+⭐ 457 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/zapier/AutomationBench) · [官网](https://zapier.com/benchmarks) · 组织维护
 
 **面向开发者在真实商业工作流上评测 AI agent 的基准**
 

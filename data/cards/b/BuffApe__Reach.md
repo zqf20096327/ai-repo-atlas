@@ -1,6 +1,6 @@
 # BuffApe/Reach
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/BuffApe/Reach) · [官网](https://buffape.com) · 组织维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/BuffApe/Reach) · [官网](https://buffape.com) · 组织维护
 
 **给创始人和小团队的共享收件箱邮件工具，带 AI 分拣与草稿**
 

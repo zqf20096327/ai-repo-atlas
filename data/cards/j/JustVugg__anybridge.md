@@ -1,6 +1,6 @@
 # JustVugg/anybridge
 
-⭐ 33 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/JustVugg/anybridge) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/JustVugg/anybridge) · 个人维护
 
 **把任意网站变成 MCP 工具供 AI agent 调用的桥接器**
 

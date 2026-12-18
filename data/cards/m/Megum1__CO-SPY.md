@@ -1,6 +1,6 @@
 # Megum1/CO-SPY
 
-⭐ 56 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Megum1/CO-SPY) · [官网](https://www.cs.purdue.edu/homes/cheng535/) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Megum1/CO-SPY) · [官网](https://www.cs.purdue.edu/homes/cheng535/) · 组织维护
 
 **AI 生成图像检测模型实现：组合语义与像素特征判别合成图**
 

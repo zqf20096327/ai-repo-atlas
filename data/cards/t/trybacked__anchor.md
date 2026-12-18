@@ -1,6 +1,6 @@
 # trybacked/anchor
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/trybacked/anchor) · [官网](https://backed.app/) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/trybacked/anchor) · [官网](https://backed.app/) · 组织维护
 
 **组织数据的治理本体层：对象/关系/逻辑/动作的版本化与审计**
 

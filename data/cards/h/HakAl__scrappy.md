@@ -1,6 +1,6 @@
 # HakAl/scrappy
 
-⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HakAl/scrappy) · [官网](https://pypi.org/project/scrappy-ai/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HakAl/scrappy) · [官网](https://pypi.org/project/scrappy-ai/) · 个人维护
 
 **免费 LLM 编排的代码库感知 AI 编程助手（CLI）**
 

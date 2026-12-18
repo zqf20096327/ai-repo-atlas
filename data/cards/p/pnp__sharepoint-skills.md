@@ -1,6 +1,6 @@
 # pnp/sharepoint-skills
 
-⭐ 175 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pnp/sharepoint-skills) · [官网](https://pnp.github.io/sharepoint-skills/) · 组织维护
+⭐ 175 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pnp/sharepoint-skills) · [官网](https://pnp.github.io/sharepoint-skills/) · 组织维护
 
 **面向 SharePoint Copilot 的 AI 技能策展库，技能可直接安装**
 

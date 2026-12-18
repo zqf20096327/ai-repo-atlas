@@ -1,6 +1,6 @@
 # charlesakl/agentic-ai-sre-transformation
 
-⭐ 4 · Python · 推送 2026-11-02 · [GitHub](https://github.com/charlesakl/agentic-ai-sre-transformation) · [官网](https://agentic-ai-sre-transformation.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 SRE 的 Agentic AI 运维转型演示应用**
 

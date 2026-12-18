@@ -1,6 +1,6 @@
 # Joanium/Skills
 
-⭐ 13 · Apache-2.0 · 推送 2026-05-17 · [GitHub](https://github.com/Joanium/Skills) · [官网](https://www.joanium.com/marketplace) · 个人维护
+⭐ 13 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Joanium/Skills) · [官网](https://www.joanium.com/marketplace) · 个人维护
 
 **Joanium 桌面助手的可复用技能仓库，聚合开发与自动化技能**
 

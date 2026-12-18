@@ -1,6 +1,6 @@
 # Scottcjn/claude-code-monterey
 
-⭐ 82 · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/claude-code-monterey) · [官网](https://rustchain.org) · 个人维护
+⭐ 81 · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/claude-code-monterey) · [官网](https://rustchain.org) · 个人维护
 
 **在 macOS Monterey 上安装运行 Claude Code 的兼容性文档**
 

@@ -1,6 +1,6 @@
 # mostwanted7/ygo-agent
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/mostwanted7/ygo-agent) · [官网](www.rebel7.no) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/mostwanted7/ygo-agent) · [官网](www.rebel7.no) · 个人维护
 
 **连接 LLM 到 EDOPro 的游戏王 AI 对手、教练与测试环境**
 

@@ -1,6 +1,6 @@
 # 1ceve/pawpress
 
-⭐ 5 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/1ceve/pawpress) · 个人维护 · 中文 README
+⭐ 9 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/1ceve/pawpress) · 个人维护 · 中文 README
 
 **让服务器上的 AI agent 远程按下 Mac Xcode 的构建键并装机**
 

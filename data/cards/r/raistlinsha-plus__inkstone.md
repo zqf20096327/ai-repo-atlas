@@ -1,6 +1,6 @@
 # raistlinsha-plus/inkstone
 
-⭐ 8 · HTML · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/raistlinsha-plus/inkstone) · [官网](https://raistlinsha-plus.github.io/inkstone/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 macOS 用户的本地优先 Markdown 工作台，支持带引用的文档问答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

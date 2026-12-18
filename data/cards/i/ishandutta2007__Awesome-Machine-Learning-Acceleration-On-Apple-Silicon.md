@@ -1,6 +1,6 @@
 # ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon
 
-⭐ 12 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon) · 个人维护
+⭐ 13 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon) · 个人维护
 
 **Apple Silicon 上机器学习加速开源资源的策展清单**
 

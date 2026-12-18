@@ -1,6 +1,6 @@
 # superhailburst/Ollama-GPU-VRAM-Monitor
 
-⭐ 98 · 推送 2026-12-16 · [GitHub](https://github.com/superhailburst/Ollama-GPU-VRAM-Monitor) · 个人维护
+⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/superhailburst/Ollama-GPU-VRAM-Monitor) · 个人维护
 
 **Ollama 用户的 GPU 显存与生成速度终端监控工具**
 

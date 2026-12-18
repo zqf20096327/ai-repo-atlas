@@ -1,6 +1,6 @@
 # maragudk/gai
 
-⭐ 55 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/maragudk/gai) · [官网](https://gai.maragu.dev) · 组织维护
+⭐ 55 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/maragudk/gai) · [官网](https://gai.maragu.dev) · 组织维护
 
 **帮助 Go 开发者接入和使用 LLM 与其他 AI 模型的库**
 

@@ -1,6 +1,6 @@
 # HughesCuit/heventure-search-mcp
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-05-13 · [GitHub](https://github.com/HughesCuit/heventure-search-mcp) · [官网](https://github.com/HughesCuit/heventure-search-mcp#readme) · 个人维护 · 中文 README
 
 **免 API key 的 MCP 网页搜索服务器，供 MCP 客户端调用**
 

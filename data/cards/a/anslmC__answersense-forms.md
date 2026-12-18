@@ -1,6 +1,6 @@
 # anslmC/answersense-forms
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/anslmC/answersense-forms) · [官网](https://answersense.pages.dev) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/anslmC/answersense-forms) · [官网](https://answersense.pages.dev) · 个人维护
 
 **面向 Google Forms 的 AI 答题与自动填写浏览器扩展**
 

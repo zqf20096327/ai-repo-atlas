@@ -1,6 +1,6 @@
 # nearmap/nmaipy
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nearmap/nmaipy) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nearmap/nmaipy) · 组织维护
 
 **从 Nearmap 航拍影像 API 提取建筑、屋顶、灾害等 AI 特征的 Python 库**
 

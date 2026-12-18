@@ -1,6 +1,6 @@
 # agentcathq/webmcp-react
 
-⭐ 92 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/agentcathq/webmcp-react) · 组织维护
+⭐ 92 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/agentcathq/webmcp-react) · 组织维护
 
 **把 React 应用功能暴露为 WebMCP 工具的 hooks 库**
 

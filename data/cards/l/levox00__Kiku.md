@@ -1,6 +1,6 @@
 # levox00/Kiku
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/levox00/Kiku) · [官网](https://github.com/levox00/Kiku/blob/main/control/docs/UI.md) · 个人维护
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/levox00/Kiku) · [官网](https://github.com/levox00/Kiku/blob/main/control/docs/UI.md) · 个人维护
 
 **Windows 自托管 Discord AI 语音伴侣：本地语音识别、对话与语音合成**
 

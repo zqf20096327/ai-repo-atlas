@@ -1,10 +1,10 @@
 # google-deepmind/robotics-antigravity-plugin
 
-⭐ 582 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin) · [官网](https://deepmind.google/models/gemini-robotics/) · 组织维护
+⭐ 588 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin) · [官网](https://deepmind.google/models/gemini-robotics/) · 组织维护
 
-**为 Google Antigravity 提供机器人仿真与实机操作的技能插件**
+**给 Antigravity agent 加机器人仿真与真机技能的插件集**
 
-Google DeepMind 发布的机器人技能插件，将空间推理、多模态感知与代码生成接入机器人实时控制回路：agent 编写控制器代码，在 MuJoCo 仿真中测试，并可在真实机械臂上运行同一代码；也可仅用仿真、无需机器人硬件。通过 agy plugin install、git clone 手动复制或 npx skills add 三种方式安装，含七个 MuJoCo API 技能；调用 Gemini 感知模型的技能需设置 GEMINI_API_KEY。
+Google DeepMind 发布的五款 Google Antigravity agent 插件：Robotics Overview（导览与 demo 打包分享）、Robotics Simulation (MuJoCo)（建场景、训练策略、测试控制器）、Robotics Planning & Control（机械臂校准、运动规划，含 SO-101、I2RT YAM、XLeRobot、Franka Research 3 Duo 安装指南）、Human-Robot Interaction（从视频教手势，Gemini 对比动作）、Robotics Hardware Design（设计可 3D 打印零件）。经 agy CLI、npx 或 git clone 安装；调用 Gemini API 的技能需设置 GEMINI_API_KEY；无实体机器人也可使用仿真部分。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Google DeepMind 发布的机器人技能插件，将空间推理、多模态感�
 
 ## 能力要点
 
-- 同一控制器代码可在 MuJoCo 仿真与真实机械臂上运行
-- 支持纯仿真工作流，无需机器人硬件
-- 含七个 MuJoCo API 技能（python/spec-editing/rendering 等）
-- 覆盖感知、规划、控制、sim2real 与机器人 bring-up
+- 五个插件覆盖仿真、规划控制、人机交互与硬件设计
+- MuJoCo Studio 实时查看器（需 Python 3.11+ 与 mujoco>=4.0.1）
+- real-to-sim-to-real：同一控制器先在 MuJoCo 验证再部署真机
+- 支持 agy CLI、npx 单技能安装与 git clone 手动安装三种途径
 
 ## 适用场景
 
-- 在 MuJoCo 中生成并测试机器人操作任务的仿真
-- 为真实机械臂做快速硬件 bring-up 与闭环控制
-- 用自然语言描述任务并让 agent 生成控制代码
+- 在 MuJoCo 中迭代机械臂控制器后部署到真实机械臂
+- 让 agent 根据视频片段教 Nao 机器人模仿手势
+- 设计并仿真验证可 3D 打印的夹具与机器人零件
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: The Robotics plugin brings frontier spatial reasoning, multimodal perception,
-> L63: 2. Install the plugin directly from GitHub, or clone it into your local plugins
-> L120:     └── robotics/                # Unified robotics plugin (perception, planning, control, sim2real, MuJoCo Studio
+> L10: for your 3D printer. These five plugins give your agent the skills and scripts
+> L14: Robotics Overview helps you choose plugins and share demos. Robotics Simulation (MuJoCo) tests controllers, Robotic
+> L108: Set `GEMINI_API_KEY` in your environment for the video comparison and other
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b526301ffa66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e17f4f2399f2` · [字段定义](../../DATASET.md)*

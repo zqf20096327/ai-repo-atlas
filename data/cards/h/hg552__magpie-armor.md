@@ -1,6 +1,6 @@
 # hg552/magpie-armor
 
-⭐ 231 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://www.npmjs.com/package/@maimaimai/opencode-armor-auth) · 个人维护 · 中文 README
+⭐ 276 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
 
 **Magpie 用户的安全评测插件：改写请求、重试拒答与评测统计**
 

@@ -1,6 +1,6 @@
 # nazmijavier/uistacks
 
-⭐ 121 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
+⭐ 121 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
 
 **面向 AI agent/仪表盘/结账界面的动画 React 组件库**
 

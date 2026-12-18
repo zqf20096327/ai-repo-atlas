@@ -1,6 +1,6 @@
 # PsychologistHose/Local-Uncensored-LLM-AI-Studio
 
-⭐ 98 · 推送 2026-12-16 · [GitHub](https://github.com/PsychologistHose/Local-Uncensored-LLM-AI-Studio) · 个人维护
+⭐ 101 · 推送 2026-12-18 · [GitHub](https://github.com/PsychologistHose/Local-Uncensored-LLM-AI-Studio) · 个人维护
 
 **离线运行本地 LLM 与图像/视频生成模型的桌面应用**
 

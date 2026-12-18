@@ -1,10 +1,10 @@
 # NousResearch/hermes-official-plugins
 
-⭐ 959 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NousResearch/hermes-official-plugins) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 组织维护
+⭐ 966 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NousResearch/hermes-official-plugins) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 组织维护
 
-**Hermes Agent 的官方插件合集：接入智能家居、消息平台与模型订阅**
+**为 Hermes Agent 提供官方插件合集与插件目录**
 
-Nous Research 维护的 Hermes Agent 官方插件仓库，每个插件一个目录，经 Hermes 插件目录以固定 commit 安装。覆盖多类插件：网关平台（Home Assistant、个人微信、QQ Bot、X 加密私信）、模型 provider（Google Gemini、Claude 订阅）、MCP 服务器（Blender、Snyk、TouchDesigner、REA 逆向）、终端沙箱后端（Bubblewrap、Singularity/Apptainer）、可观测性（Langfuse）、agent 迁移导入器，以及将 Hermes 暴露为 MCP 服务器的 mcp-serve。各插件独立发布，可按需安装。
+Nous Research 维护的 Hermes Agent 官方插件仓库，一个目录收录全部一方插件，通过 hermes plugins 命令从插件目录检索、安装与更新，每个条目固定到已审核的 commit。插件分 official（本仓库）与 community（各作者仓库）两级，覆盖模型提供方（Gemini、Claude 订阅）、消息平台网关（Home Assistant、微信、QQ、X）、MCP 服务器接入（Blender、Snyk、REA）、终端沙箱后端与桌面扩展等。Hermes Agent 本体需另行用安装脚本安装。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Nous Research 维护的 Hermes Agent 官方插件仓库，每个插件一个目�
 
 ## 能力要点
 
-- 包含 Home Assistant、个人微信、QQ Bot、X Chat 等网关平台插件
-- Claude 订阅 DirectSDK 插件可经 Claude Code CLI 使用 Claude Pro/Max 订阅驱动 agent 回合
-- 提供 OpenClaw/Claude Code/Codex/Cursor 等其他 agent 配置的一键导入
-- 提供 Bubblewrap 与 Singularity/Apptainer 两种终端沙箱后端
+- hermes plugins search/info/install/update 一行命令管理插件
+- 目录条目固定到已审核 commit，更新需通过审核
+- 插件覆盖模型提供方、消息网关、MCP 接入与终端沙箱后端
+- agent-importers 支持从 OpenClaw、Claude Code、Cursor 等迁移配置
 
 ## 适用场景
 
-- 让 Hermes Agent 通过 REST API 控制 Home Assistant 设备并推送通知
-- 用 Claude Pro/Max 订阅而非按 token 计费来运行 Hermes
-- 在 HPC 或共享机器上把 agent 终端命令跑在无 root 的容器沙箱里
-- 把已有的 Claude Code 或 Cursor 配置迁移到 Hermes
+- 让 Hermes Agent 控制智能家居设备并接收通知
+- 用 Claude Pro/Max 订阅驱动 Hermes 而无需单独 API key
+- 将现有 Cursor/Claude Code 配置迁移到 Hermes
+- 在 HPC 集群上用 Apptainer 容器沙箱运行 agent 终端命令
 
 ## 场景标签
 
- · 领域:AI Agent 生态/插件
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `dc3b097d2a6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `30e6002809ef` · [字段定义](../../DATASET.md)*

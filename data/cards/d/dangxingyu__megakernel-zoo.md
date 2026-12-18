@@ -1,6 +1,6 @@
 # dangxingyu/megakernel-zoo
 
-⭐ 74 · Cuda · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/dangxingyu/megakernel-zoo) · [官网](https://dangxingyu.github.io/megakernel/) · 个人维护
+⭐ 74 · Cuda · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dangxingyu/megakernel-zoo) · [官网](https://dangxingyu.github.io/megakernel/) · 个人维护
 
 **针对特定模型与GPU的 megakernel LLM 解码推理引擎合集**
 

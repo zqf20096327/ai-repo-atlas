@@ -1,6 +1,6 @@
 # runtypelabs/persona
 
-⭐ 271 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runtypelabs/persona) · [官网](https://persona-chat.dev) · 组织维护
+⭐ 274 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runtypelabs/persona) · [官网](https://persona-chat.dev) · 组织维护
 
 **网站嵌入式 AI 聊天 widget：零框架依赖、WebMCP 原生**
 

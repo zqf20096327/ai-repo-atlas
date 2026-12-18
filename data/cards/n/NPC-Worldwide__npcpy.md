@@ -1,6 +1,6 @@
 # NPC-Worldwide/npcpy
 
-⭐ 1,539 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
+⭐ 1,539 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
 
 **面向开发者的 Python 库：构建多模态 LLM、Agent 与知识图谱应用**
 

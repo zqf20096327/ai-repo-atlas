@@ -1,6 +1,6 @@
 # Ratnesh-181998/LLMOps-and-AIOps-Work
 
-⭐ 30 · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
+⭐ 29 · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
 
 **个人作品集：10 个 GenAI/Agentic AI 项目展示与技能清单**
 

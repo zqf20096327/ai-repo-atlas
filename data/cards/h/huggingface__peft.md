@@ -1,6 +1,6 @@
 # huggingface/peft
 
-⭐ 22,031 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/peft) · [官网](https://huggingface.co/docs/peft) · 组织维护
+⭐ 22,033 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/peft) · [官网](https://huggingface.co/docs/peft) · 组织维护
 
 **给开发者用少量参数微调大型预训练模型的库**
 

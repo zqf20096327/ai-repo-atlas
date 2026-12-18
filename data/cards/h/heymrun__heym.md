@@ -1,10 +1,10 @@
 # heymrun/heym
 
-⭐ 1,534 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 组织维护
+⭐ 1,534 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 个人维护
 
-**自托管 agentic 系统运行时：编排、运行、观测并保持人工控制**
+**自托管的 agent 编排运行时平台：构建、运行并审计 agentic 系统**
 
-Heym 是部署在用户自有基础设施（k8s/Docker）上的自托管 agentic 运行时与平台，覆盖 Build→Orchestrate→Run→Observe→Evaluate→Control→Expose 全周期。用户可可视化组合或由 AI 生成工作流，连接模型、工具、MCP、知识库与内部系统；执行器协调子代理、并行分支与重试，记录执行历史、traces、token 与模型成本，支持人工审核检查点与 OpenTelemetry 导出。依赖 Bun、Python 3.11+、UV 与 Docker，通过 run.sh 启动 PostgreSQL、后端与前端。
+Heym 提供一个可部署在自有基础设施（Docker/k8s）上的 agentic 运行时与平台，覆盖 Build → Orchestrate → Run → Observe → Evaluate → Control → Expose 全生命周期。用户可在画布上可视化编排 agent 与确定性工作流，或用 AI Assistant 从自然语言生成；运行时以图方式执行，支持并行分支、重试、人类审批检查点，并记录执行历史、traces、token 与模型成本。工作流可通过 REST/SSE/MCP/聊天 Portal 调用。依赖 Bun、Python 3.11+、UV 与 Docker。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Heym 是部署在用户自有基础设施（k8s/Docker）上的自托管 agentic
 
 ## 能力要点
 
-- 可视化画布与 AI 助手创建/修订工作流，支持模板与 SKILL.md 技能
-- 多代理编排：子代理与子工作流可并发执行，含重试、回退与错误路径
-- 执行历史、traces、token/USD 成本观测，可导出 OpenTelemetry
-- Agent 检查点暂停执行，人工决策后从保存快照恢复
+- 可视化画布与 AI 生成工作流，支持多 agent 编排与并行子 agent 调用
+- 人类审批检查点：暂停 agent 执行，人工决策后从快照恢复
+- 执行历史、traces、token/USD 成本统计与 OpenTelemetry 导出
+- 跨模型 prompt 评测与工作流分析报告
 
 ## 适用场景
 
-- 在自有基础设施上编排多代理系统并自动化业务流程
-- 对生产执行加人工审核检查点与 guardrails
-- 跨模型运行可重复的 prompt 评测并对比结果
-- 把工作流发布为 REST/SSE/MCP 工具或聊天界面
+- 把多个 agent 与内部工具编排成带审批环节的业务流程
+- 将工作流发布为 MCP 工具或聊天界面供应用调用
+- 对 prompt 和模型组合做可复现评测并对比结果
+- 在自有基础设施上运行并监控 agent 执行成本
 
 ## 场景标签
 
-`工作流自动化` `多智能体` `模型评测` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Heym is a self-hosted runtime and platform for building, orchestrating, running, observing, evaluating, and control
-> L45: **Build → Orchestrate → Run → Observe → Evaluate → Control → Expose**
-> L195: **Prerequisites:** Bun, Python 3.11+, UV, and Docker. For containers, use the deployment options below. See ENVIRO
+> L37: In Heym, a workflow defines how agents, deterministic steps, tools, and data work together. The runtime executes th
+> L43: ## One Runtime for the Agent Lifecycle
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `96f3b5fd62a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d1e661b57745` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # devag7/linkedin-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/devag7/linkedin-mcp) · [官网](https://devshipit.com/work/linkedin-mcp/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/devag7/linkedin-mcp) · [官网](https://devshipit.com/work/linkedin-mcp/) · 个人维护
 
 **让 AI 助手通过 LinkedIn API 结构化读写资料的 MCP 服务器**
 

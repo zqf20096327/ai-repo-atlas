@@ -1,6 +1,6 @@
 # tusKANNy/seismic
 
-⭐ 145 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tusKANNy/seismic) · 组织维护
+⭐ 146 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tusKANNy/seismic) · 组织维护
 
 **面向学习型稀疏向量的检索引擎，供开发者索引与检索**
 

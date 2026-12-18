@@ -1,6 +1,6 @@
 # qwdwqfwq/topconf-paper-figure-gallery
 
-⭐ 2,987 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) · [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · 个人维护
+⭐ 3,006 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) · [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · 个人维护
 
 **顶会论文主图灵感画廊：为科研人员提供 Figure 1 排版参考**
 

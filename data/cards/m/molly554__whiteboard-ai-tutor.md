@@ -1,10 +1,10 @@
 # molly554/whiteboard-ai-tutor
 
-⭐ 627 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 组织维护 · 中文 README
+⭐ 634 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 组织维护 · 中文 README
 
-**开源白板 AI 助教：模型边画边讲、学生可打断，附 LLM 基准**
+**开源白板 AI 教学协议与基准：边画边讲、可打断**
 
-项目包含两部分：一个教学协议的参考实现——LLM 以 JSON 流式输出六种绘图指令（write/line/rect/ellipse/path/erase），浏览器播放器将其渲染为手写白板动画，学生打断时应用把当前板面状态回传模型继续生成；以及一个基准——同一冻结提示词、八个学科场景、六个模型、288 次运行、64 块盲评板面，输出排行榜、延迟与成本指标。非托管应用，板面为录制回放，生成新课需自带 API key 运行 runner。
+项目定义一个小协议：LLM 以 JSON 流式输出绘图指令，浏览器播放器逐步呈现为手写板书，学生打断时应用把当前板面回传给模型继续作答。仓库含该循环的参考实现（协议、播放器、Claude/Gemini/DeepSeek 三家 runner）和一个基准：同一冻结提示、8 个场景、6 个模型、288 次生成、64 块经盲审的板书，附带排行榜、模型对比页、课次 PDF 导出。录播课次可直接回放；生成新课次需自备 API key 运行 benchmark runner，不是托管教学应用。
 
 ## 筛选速览
 
@@ -13,33 +13,35 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型输出 JSON 绘图指令、浏览器播放为手写白板的开源协议
-- 学生打断时把板面所有对象（id/类型/包围框/文本）回传模型续画
-- 6 模型 288 次运行、盲评 64 块板面的基准与排行榜
-- 板面可导出 A4 横版 PDF，无需 API key 或服务端
+- 模型仅输出 JSON 绘图指令，播放器渲染为手写板书（6 种操作，1600×900 画布）
+- 学生可打断，应用将板面对象（id/类型/边界框/文本）回传模型续写
+- 6 模型 × 8 场景 × 288 次运行的基准，64 块盲审板书可回放与对比
+- 实验性 widget 操作（协议 v1.1 草案）支持学生拖拽图形作答
 
 ## 适用场景
 
-- 回放与对比不同 LLM 讲解同一问题的白板课程
-- 研究教学场景中模型图形输出与文本的一致性
-- 用自有 API key 生成并复现新的白板教学课程
+- 回放并对比不同 LLM 在同一问题上的白板讲解
+- 用 benchmark runner 和自己的 API key 生成新课次
+- 把完整课次导出为 A4 横向 PDF 用于复习
+- 复现或扩展该教学协议的评测方法
 
 ## 场景标签
 
-`模型评测` `教程课程` `AI 助手` · 领域:对话与助手
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L30: in — looks like a model capability. It isn't. It is a small protocol: the model streams drawing instructions as JSO
-> L35: - **A reference implementation** of that loop: the protocol, a whiteboard player, and a runner for Claude, Gemini a
-> L37: - **A benchmark** of how well they teach: same prompt, same eight scenarios (science, maths, economics), six models
+> L31: An AI tutor (or AI teacher) that writes, draws and erases on a whiteboard while it talks — and lets the student cut
+> L32: in — looks like a model capability. It isn't. It is a small protocol: the model streams drawing instructions as JSO
+> L37: - **A reference implementation** of that loop: the protocol, a whiteboard player, and a runner for Claude, Gemini a
+> L39: - **A benchmark** of how well they teach: same prompt, same eight scenarios (science, maths, economics), six models
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d77e21632cb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2a39072f1b47` · [字段定义](../../DATASET.md)*

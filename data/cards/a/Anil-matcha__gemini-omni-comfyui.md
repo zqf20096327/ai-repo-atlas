@@ -1,6 +1,6 @@
 # Anil-matcha/gemini-omni-comfyui
 
-⭐ 23 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Anil-matcha/gemini-omni-comfyui) · [官网](https://anil-matcha.github.io/gemini-omni-comfyui/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Anil-matcha/gemini-omni-comfyui) · [官网](https://anil-matcha.github.io/gemini-omni-comfyui/) · 个人维护
 
 **在 ComfyUI 中调用 Gemini Omni API 的视频生成节点集**
 

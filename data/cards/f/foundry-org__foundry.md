@@ -1,6 +1,6 @@
 # foundry-org/foundry
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
 
 **持久化 CUDA 图状态到磁盘，加速 LLM 推理引擎冷启动**
 

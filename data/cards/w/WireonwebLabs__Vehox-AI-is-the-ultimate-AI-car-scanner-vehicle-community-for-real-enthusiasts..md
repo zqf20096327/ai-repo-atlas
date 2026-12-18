@@ -1,6 +1,6 @@
 # WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts.
 
-⭐ 14 · 推送 2026-12-17 · [GitHub](https://github.com/WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts.) · [官网](https://wireonweblabs.netlify.app/app/vehox) · 组织维护
+⭐ 15 · 推送 2026-12-17 · [GitHub](https://github.com/WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts.) · [官网](https://wireonweblabs.netlify.app/app/vehox) · 组织维护
 
 **拍照片识别车辆型号参数的 Android 应用，附短视频社区**
 

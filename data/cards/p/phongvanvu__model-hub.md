@@ -1,6 +1,6 @@
 # phongvanvu/model-hub
 
-⭐ 5 · 推送 2026-12-16 · [GitHub](https://github.com/phongvanvu/model-hub) · 个人维护
+⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/phongvanvu/model-hub) · 个人维护
 
 **为用户提供去审查化模型的 API 推理平台**
 

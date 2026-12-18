@@ -1,6 +1,6 @@
 # hecatehq/hecate
 
-⭐ 25 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
 **面向操作者的个人 AI 工作台与运行时：网关、聊天、任务、监督外部 agent**
 

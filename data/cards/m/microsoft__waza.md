@@ -1,10 +1,10 @@
 # microsoft/waza
 
-⭐ 1,554 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
+⭐ 1,555 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
-**微软的 AI agent 工作流与技能评测 CLI**
+**微软的 AI agent 工作流评测 CLI：可重复场景、评分与证据**
 
-Go 编写的命令行工具，用于评测技能、提示词、agent 工作流与自定义 agent：编写仓库、CLI 与 MCP 场景，运行带评分的试验并检查证据。机制包括可复现场景、grader 评分器、证据留存、durable 执行（attempt/lineage/checkpoint）、OpenTelemetry 遥测导出与 CI 回归门禁。提供独立二进制、源码构建与 azd 扩展三种获取方式；场景编写、assurance profile、可选 dashboard Lab 等自 v0.39.0 起包含。Mock success 仅检查 harness 本身，不检验 agent 质量或线上服务安全。
+Go 编写的命令行工具，用于对 skills、prompts、agent 工作流与自定义 agent 做评测：编写仓库、CLI 与 MCP 场景，运行带评分器的试验，检查证据，并可集成 CI 作为回归门槛。支持持久化执行（checkpoint/lineage）、OpenTelemetry 遥测导出、Harbor 互操作，内置 copilot-sdk 执行器。可安装预编译二进制、从源码构建或作为 azd 扩展使用；源码构建需 Go、Git LFS、Make、Node.js 与 npm。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Go 编写的命令行工具，用于评测技能、提示词、agent 工作流�
 
 ## 能力要点
 
-- 场景化评测：场景编写、预检、评分试验与证据检查
-- durable 执行：attempt/lineage 记录、checkpoint 创建与恢复、独立聚合
-- runner telemetry 从执行文档导出 OTLP/JSON 或推送 OTLP/HTTP collector
-- 提供独立 CLI、源码构建与 azd 扩展，含自动更新通知
+- 编写场景并运行带评分器的试验，输出证据供检查
+- 持久化执行：checkpoint 创建/恢复与执行 lineage 记录
+- runner telemetry 导出 OTLP/JSON 或推送 OTLP/HTTP collector
+- Harbor 导出/导入与 --engine harbor 互操作，提供 azd 扩展形态
 
 ## 适用场景
 
-- 为 agent 工作流建立可复现的评测场景与评分标准
-- 在 CI 中设置回归门禁拦截性能退化
-- 通过 runner telemetry 导出执行追踪与指标做运行分析
+- 为 agent 工作流建立可重复的评测场景与回归门槛
+- 在 CI 中通过评分结果拦截质量回退
+- 记录并审查每次评测运行的证据与执行血缘
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: A Go CLI for evaluating skills, prompts, agent workflows, and custom agents — author repository, CLI, and MCP scenar
-> L16: → CI regression gates.
+> L126: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `7d1223f3cd60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d3a9aa1031ad` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # rhysha/claude-security-research-skill
 
-⭐ 23 · Shell · MIT · 推送 2026-04-08 · [GitHub](https://github.com/rhysha/claude-security-research-skill) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-04-08 · [GitHub](https://github.com/rhysha/claude-security-research-skill) · 个人维护
 
 **给 Claude Code 的安全研究技能：结构化渗透测试工作流编排**
 

@@ -1,6 +1,6 @@
 # jangtrinh/design-os-3d-blender
 
-⭐ 149 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jangtrinh/design-os-3d-blender) · [官网](https://jangtrinh.github.io/design-os-3d-blender/) · 个人维护
+⭐ 150 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/jangtrinh/design-os-3d-blender) · [官网](https://jangtrinh.github.io/design-os-3d-blender/) · 个人维护
 
 **让编码 agent 在 Blender 5.2 中建模、渲染并校验机械零件的 MCP 服务器与技能**
 

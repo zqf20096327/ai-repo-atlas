@@ -1,6 +1,6 @@
 # Sudharsanselvaraj/Token-Print
 
-⭐ 233 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Sudharsanselvaraj/Token-Print) · [官网](https://tokenprint.in/) · 个人维护
+⭐ 233 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Sudharsanselvaraj/Token-Print) · [官网](https://tokenprint.in/) · 个人维护
 
 **开发者的 Transformer 3D 可视化调试器：实时检查注意力与推理过程**
 

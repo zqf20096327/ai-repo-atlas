@@ -1,6 +1,6 @@
 # InternScience/GraphGen
 
-⭐ 1,237 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/InternScience/GraphGen) · [官网](https://chenzihong.gitbook.io/graphgen-cookbook/) · 组织维护 · 中文 README
+⭐ 1,238 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/InternScience/GraphGen) · [官网](https://chenzihong.gitbook.io/graphgen-cookbook/) · 组织维护 · 中文 README
 
 **基于知识图谱的合成数据生成框架：为 LLM 训练生成 QA 数据**
 

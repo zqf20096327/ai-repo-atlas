@@ -1,6 +1,6 @@
 # theagentplane/tokenops
 
-⭐ 85 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
 **面向多 Agent 系统的运行级 Token 预算治理库**
 

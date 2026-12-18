@@ -1,6 +1,6 @@
 # jamditis/tools
 
-⭐ 16 · HTML · 推送 2026-11-12 · [GitHub](https://github.com/jamditis/tools) · [官网](http://tools.amditis.tech/) · 个人维护
+⭐ 16 · HTML · 推送 2026-12-18 · [GitHub](https://github.com/jamditis/tools) · [官网](http://tools.amditis.tech/) · 个人维护
 
 **面向记者与开发者的 AI 工具、模板与指南资源合集**
 

@@ -1,10 +1,10 @@
 # rociiu/talorys
 
-⭐ 1,503 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护
+⭐ 1,505 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
 
-**部署在你自己 Cloudflare 账户中的个人 AI 助手**
+**部署到自己 Cloudflare 账户的个人 AI 助手**
 
-运行于用户自有 Cloudflare 账户的开源单用户 AI 助手，提供流式聊天、可编辑记忆与记忆历史、任务/笔记/项目管理、Durable Object 定时提醒与自动化、加密 Web Push 通知，并支持 GitHub/Home Assistant webhook 事件接入与远程 MCP 工具调用。数据全部存于账户内的 SQLite Durable Object，无遥测；Workers AI 日额度用尽后非 AI 功能仍可用。一条 npx 命令完成引导式部署，适配 Cloudflare 免费套餐。
+开源的单用户个人 AI 助手，完全运行在用户自己的 Cloudflare 账户内，无开发者运营的服务器、数据库或账号。功能覆盖流式聊天、可检索编辑的持久记忆、任务/笔记/项目管理、基于 Durable Object 定时提醒与自动化、Webhook 事件接入、可选远程 MCP 服务器与网页搜索。聊天模型使用 Workers AI 的 glm-4.7-flash，按免费额度每日分配，AI 不可用时任务、笔记、提醒等基础功能仍可运行。通过 npx 一条命令引导部署，MIT 许可，无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一条 npx create-talorys 命令部署到自有 Cloudflare 账户
-- 可检查/编辑/删除的持久记忆与记忆历史追踪
-- 确定性 Trigger→Conditions→Actions webhook 自动化，可选 AI 分类默认关闭
-- 端到端加密 Web Push 推送与按日 AI 用量护栏
+- 一条 npx 命令引导部署到自有 Cloudflare 账户，数据存于自己的 Durable Object
+- 持久记忆可查看/搜索/编辑/删除，可选语义召回（默认关闭）
+- 聊天操作带审批卡片，破坏性或外部动作需用户确认
+- 适配 Cloudflare 免费套餐，每日 AI 配额用尽后其余功能不受影响
 
 ## 适用场景
 
-- 在个人 Cloudflare 账户中自托管一个私人 AI 助手
-- 用聊天管理任务、笔记与项目并接收定时提醒
-- 通过 webhook 把 GitHub、Home Assistant 等事件接入自动化
+- 搭建一个数据完全归自己掌控的个人 AI 助手
+- 用自然语言管理个人任务、笔记与日程提醒
+- 通过 Webhook 接入 GitHub、Home Assistant 等触发自动化
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20:  Talorys is a free, open-source personal AI assistant that runs entirely inside
-> L43: - **Interactive AI task planning** — describe a goal (*"Plan the tasks to launch my iOS app next month"*) and Talor
-> L100: |**Workers AI**|Chat model (`@cf/zai-org/glm-4.7-flash`)|Yes, daily allocation|
+> L41: - **Private chat** — streaming SSE responses, Markdown rendering, clickable tool activity chips, and explicit appro
+> L101: |**Workers AI**|Chat model (`@cf/zai-org/glm-4.7-flash`)|Yes, daily allocation|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d6f90d8038b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c797b5b90551` · [字段定义](../../DATASET.md)*

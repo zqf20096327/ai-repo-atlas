@@ -1,6 +1,6 @@
 # TadMSTR/homelab-agent
 
-⭐ 47 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TadMSTR/homelab-agent) · 个人维护
+⭐ 48 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TadMSTR/homelab-agent) · 个人维护
 
 **单服务器自托管多 Agent 平台参考构建：持久记忆与任务协作**
 

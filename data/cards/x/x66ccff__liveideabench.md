@@ -1,6 +1,6 @@
 # x66ccff/liveideabench
 
-⭐ 42 · Jupyter Notebook · MIT · 推送 2026-04-21 · [GitHub](https://github.com/x66ccff/liveideabench) · [官网](https://liveideabench.com/) · 组织维护
+⭐ 43 · Jupyter Notebook · MIT · 推送 2026-04-21 · [GitHub](https://github.com/x66ccff/liveideabench) · [官网](https://liveideabench.com/) · 组织维护
 
 **评测 LLM 科学创造力与观点生成能力的基准框架**
 

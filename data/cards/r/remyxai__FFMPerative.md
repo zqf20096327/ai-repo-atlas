@@ -1,6 +1,6 @@
 # remyxai/FFMPerative
 
-⭐ 207 · Python · MIT · 推送 2026-06-07 · [GitHub](https://github.com/remyxai/FFMPerative) · [官网](https://remyx.ai) · 组织维护
+⭐ 208 · Python · MIT · 推送 2026-06-07 · [GitHub](https://github.com/remyxai/FFMPerative) · [官网](https://remyx.ai) · 组织维护
 
 **用自然语言对话生成 ffmpeg 命令的视频编辑工具**
 

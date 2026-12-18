@@ -1,6 +1,6 @@
 # PFund-Software-Ltd/pfund
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
 
 **面向个人交易者的机器学习算法交易框架**
 

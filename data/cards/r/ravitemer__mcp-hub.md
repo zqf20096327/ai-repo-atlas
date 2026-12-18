@@ -1,10 +1,10 @@
 # ravitemer/mcp-hub
 
-⭐ 531 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ravitemer/mcp-hub) · [官网](https://www.npmjs.com/package/mcp-hub) · 个人维护
+⭐ 530 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ravitemer/mcp-hub) · [官网](https://www.npmjs.com/package/mcp-hub) · 个人维护
 
-**MCP 服务器的本地集中管理与监控协调器**
+**MCP 服务器集中管理器：统一启停、监控与接入**
 
-在本地回环地址运行单个协调进程，管理多个本地（stdio）与远程（streamable-http/sse）MCP 服务器，提供管理 REST/SSE API 与统一的 `/mcp` 端点两条接口；外部客户端通过一次连接即可聚合使用所有服务器的工具/资源/提示能力，避免重复启动服务器进程。支持 JSON/JSON5 配置、多文件合并、工具过滤、OAuth 2.1，默认仅绑定 127.0.0.1 并使用 0600 令牌文件认证。通过 npm 全局安装，要求 Node.js >= 22，另提供 Neovim 插件与 NixOS flake。
+运行在 127.0.0.1 的本地协调器，管理多个本地 stdio 与远程 streamable-http/SSE MCP 服务器，并提供两类分离接口：管理 REST/SSE API（启停/刷新服务器、调用工具、查询市场、流式事件日志）与统一 MCP 端点 /mcp 及 --stdio 桥，将多服务器能力以命名空间聚合，供 Claude Desktop、Cursor、VS Code 等客户端单次连接。支持 OAuth 2.1+PKCE、本地角色分离令牌、多配置文件合并与工具过滤。要求 Node.js ≥22。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一 `/mcp` 端点与 `--stdio` 桥接，将多服务器能力聚合为单一带命名空间的连接
-- 管理 REST/SSE API：启动/停止/刷新服务器、调用工具、事件与日志流
-- 仅绑定回环地址，使用角色分离的 0600 令牌与秘密脱敏
-- 通用 `${}`/`${cmd:}` 占位符替换与多配置文件合并
+- 聚合多 MCP 服务器能力到单一命名空间连接（/mcp 与 --stdio 桥）
+- 本地环回认证：角色分离 0600 令牌、OAuth 2.1+PKCE、自动密钥脱敏
+- 市场注册表提供服务器目录搜索与分类过滤
+- 多配置文件合并、热重载与工作区自动关停
 
 ## 适用场景
 
-- 为 Claude Desktop、Cursor、VS Code 等 MCP 客户端集中管理 MCP 服务器，避免重复进程
-- 在 Neovim 中通过 mcphub.nvim 查询与调用 MCP 工具
-- 远程 VM 上通过 HTTPS 反向代理统一暴露 MCP 服务器
+- 让 Claude Desktop/Cursor 等客户端只连一次即可访问所有 MCP 服务器
+- 集中启停和监控本地与远程 MCP 服务器进程
+- 按团队需求对大型工具集做服务端允许/禁止列表过滤
+- 通过 NixOS/Home Manager 声明式部署 mcp-hub
 
 ## 场景标签
 
@@ -37,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L3: **A lightweight, security-hardened coordinator for Model Context Protocol (MCP) servers and clients**
 > L14: MCP Hub runs a single local coordinator (`127.0.0.1`) that manages multiple local (`stdio`) and remote (`streamable
 > L17: 2. **Unified MCP Server Endpoint (`/mcp` & `--stdio` bridge)** — Aggregates capabilities from all connected servers
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e4fa93fa40b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fbe244b31b3b` · [字段定义](../../DATASET.md)*

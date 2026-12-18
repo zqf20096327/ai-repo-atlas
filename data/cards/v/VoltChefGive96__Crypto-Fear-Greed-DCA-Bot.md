@@ -1,6 +1,6 @@
 # VoltChefGive96/Crypto-Fear-Greed-DCA-Bot
 
-⭐ 98 · 推送 2026-12-17 · [GitHub](https://github.com/VoltChefGive96/Crypto-Fear-Greed-DCA-Bot) · 个人维护
+⭐ 99 · 推送 2026-12-18 · [GitHub](https://github.com/VoltChefGive96/Crypto-Fear-Greed-DCA-Bot) · 个人维护
 
 **按恐惧贪婪指数动态调整 BTC/SOL 定投金额的自动交易机器人**
 

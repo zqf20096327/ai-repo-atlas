@@ -1,6 +1,6 @@
 # tenhkspark/langguard
 
-⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tenhkspark/langguard) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tenhkspark/langguard) · 个人维护
 
 **让日语用户保持 LLM 输出为日文表记的检查与钩子工具**
 

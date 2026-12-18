@@ -1,6 +1,6 @@
 # awslabs/gluonts
 
-⭐ 5,274 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/awslabs/gluonts) · [官网](https://ts.gluon.ai) · 组织维护
+⭐ 5,274 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/awslabs/gluonts) · [官网](https://ts.gluon.ai) · 组织维护
 
 **Python 概率时间序列建模库：训练模型生成概率预测**
 

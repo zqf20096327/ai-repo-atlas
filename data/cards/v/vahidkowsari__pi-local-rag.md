@@ -1,6 +1,6 @@
 # vahidkowsari/pi-local-rag
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vahidkowsari/pi-local-rag) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vahidkowsari/pi-local-rag) · 个人维护
 
 **Pi coding agent 的本地混合 RAG 扩展：索引本地文件供检索**
 

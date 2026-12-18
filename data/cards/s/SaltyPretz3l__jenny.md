@@ -1,6 +1,6 @@
 # SaltyPretz3l/jenny
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
+⭐ 47 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
 
 **本地优先的桌面 AI 编码助手，用本地模型聊天、改码**
 

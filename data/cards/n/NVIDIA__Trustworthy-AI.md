@@ -1,6 +1,6 @@
 # NVIDIA/Trustworthy-AI
 
-⭐ 75 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/NVIDIA/Trustworthy-AI) · 组织维护
+⭐ 75 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/Trustworthy-AI) · 组织维护
 
 **NVIDIA 可信 AI 治理文档模板与社区工具集合**
 

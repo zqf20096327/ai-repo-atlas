@@ -1,6 +1,6 @@
 # MicrosoftDocs/mcp
 
-⭐ 2,052 · TypeScript · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/MicrosoftDocs/mcp) · [官网](https://learn.microsoft.com) · 组织维护
+⭐ 2,054 · TypeScript · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/MicrosoftDocs/mcp) · [官网](https://learn.microsoft.com) · 组织维护
 
 **让 AI 助手实时检索微软官方文档的 MCP 服务器与 CLI**
 

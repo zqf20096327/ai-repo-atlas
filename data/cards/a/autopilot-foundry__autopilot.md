@@ -1,6 +1,6 @@
 # autopilot-foundry/autopilot
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/autopilot-foundry/autopilot) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让编码 agent 夜间自动消化 backlog 的桌面编排器**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，以循环方式驱动编码 agent CLI：每次迭代从 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

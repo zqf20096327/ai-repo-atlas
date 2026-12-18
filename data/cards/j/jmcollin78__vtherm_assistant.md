@@ -1,6 +1,6 @@
 # jmcollin78/vtherm_assistant
 
-⭐ 6 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/jmcollin78/vtherm_assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Versatile Thermostat 用户提供的对话式诊断与操作助手**
 
@@ -11,7 +11,7 @@ Home Assistant 应用，通过 HA 的 MCP 服务器动态发现 VTherm 温控器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

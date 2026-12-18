@@ -1,6 +1,6 @@
 # rickiepark/math4ds
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2026-09-06 · [GitHub](https://github.com/rickiepark/math4ds) · [官网](https://tensorflow.blog/math4ds/) · 个人维护
+⭐ 20 · Jupyter Notebook · MIT · 推送 2026-09-06 · [GitHub](https://github.com/rickiepark/math4ds) · [官网](https://tensorflow.blog/math4ds/) · 个人维护
 
 **《개발자를 위한 필수 수학》图书配套代码仓库**
 

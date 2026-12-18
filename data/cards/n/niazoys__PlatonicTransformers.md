@@ -1,6 +1,6 @@
 # niazoys/PlatonicTransformers
 
-⭐ 66 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/niazoys/PlatonicTransformers) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/niazoys/PlatonicTransformers) · 组织维护
 
 **给科研人员提供具几何等变性的 Transformer 研究实现**
 

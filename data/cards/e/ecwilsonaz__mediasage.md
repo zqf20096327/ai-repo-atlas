@@ -1,6 +1,6 @@
 # ecwilsonaz/mediasage
 
-⭐ 148 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ecwilsonaz/mediasage) · 个人维护
+⭐ 149 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ecwilsonaz/mediasage) · 个人维护
 
 **自托管 Plex/Jellyfin 音乐库的 AI 歌单与专辑推荐工具**
 

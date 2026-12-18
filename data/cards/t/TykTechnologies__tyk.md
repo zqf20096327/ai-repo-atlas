@@ -1,6 +1,6 @@
 # TykTechnologies/tyk
 
-⭐ 10,911 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/TykTechnologies/tyk) · [官网](https://tyk.io/docs/getting-started/quick-start) · 组织维护
+⭐ 10,912 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/TykTechnologies/tyk) · [官网](https://tyk.io/docs/getting-started/quick-start) · 组织维护
 
 **面向企业与云原生场景的 API 与 AI 网关，支持 MCP**
 

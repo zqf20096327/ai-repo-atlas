@@ -1,6 +1,6 @@
 # captivus/chrome-agent
 
-⭐ 317 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/captivus/chrome-agent) · [官网](https://pypi.org/project/chrome-agent/) · 个人维护
+⭐ 318 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/captivus/chrome-agent) · [官网](https://pypi.org/project/chrome-agent/) · 个人维护
 
 **让 AI 编码代理通过 CDP 直接操作 Chrome 的 CLI**
 

@@ -1,6 +1,6 @@
 # willcoliveira/qualiow-playwright-skills
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/willcoliveira/qualiow-playwright-skills) · [官网](https://www.npmjs.com/package/wico-playwright-agent-skills) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/willcoliveira/qualiow-playwright-skills) · [官网](https://www.npmjs.com/package/wico-playwright-agent-skills) · 个人维护
 
 **为 AI 编码助手生成 Playwright E2E 测试技能的脚手架 CLI**
 

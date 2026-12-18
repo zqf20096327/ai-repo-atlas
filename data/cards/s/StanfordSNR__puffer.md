@@ -1,6 +1,6 @@
 # StanfordSNR/puffer
 
-⭐ 926 · C++ · 推送 2026-11-08 · [GitHub](https://github.com/StanfordSNR/puffer) · [官网](https://puffer.stanford.edu) · 组织维护
+⭐ 926 · C++ · 推送 2026-12-18 · [GitHub](https://github.com/StanfordSNR/puffer) · [官网](https://puffer.stanford.edu) · 组织维护
 
 **斯坦福研究项目：免费直播电视流媒体网站，用 ML 改进视频流**
 

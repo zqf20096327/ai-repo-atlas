@@ -1,6 +1,6 @@
 # gitstore-dev/GitStore
 
-⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/gitstore-dev/GitStore) · [官网](https://gitstore.dev) · 组织维护
+⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/gitstore-dev/GitStore) · [官网](https://gitstore.dev) · 组织维护
 
 **面向 AI agent 的 Git 驱动无头电商目录引擎**
 

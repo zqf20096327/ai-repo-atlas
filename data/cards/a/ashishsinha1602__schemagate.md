@@ -1,6 +1,6 @@
 # ashishsinha1602/schemagate
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
 
 **Text-to-SQL 的按权限裁剪 schema 的选择器库**
 

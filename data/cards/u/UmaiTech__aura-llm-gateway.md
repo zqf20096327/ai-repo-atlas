@@ -1,6 +1,6 @@
 # UmaiTech/aura-llm-gateway
 
-⭐ 12 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/UmaiTech/aura-llm-gateway) · [官网](https://aura-llm.dev) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/UmaiTech/aura-llm-gateway) · [官网](https://aura-llm.dev) · 组织维护
 
 **Rust 实现的 LLM 网关：统一 Open Responses API 接入多家提供商**
 

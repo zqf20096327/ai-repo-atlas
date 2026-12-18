@@ -1,10 +1,10 @@
 # vanloctech/youwee
 
-⭐ 1,731 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/vanloctech/youwee) · 组织维护 · 中文 README
+⭐ 1,731 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vanloctech/youwee) · 组织维护 · 中文 README
 
-**跨平台视频下载器 GUI：下载 1800+ 站点视频并提供 AI 摘要**
+**跨平台视频下载器：支持 1800+ 站点下载与 AI 视频总结**
 
-基于 Tauri（Rust + React）构建的 yt-dlp 图形界面下载器，覆盖 YouTube、TikTok、Instagram、Bilibili 等 1800+ 站点，提供播放列表批量下载、音频提取、字幕嵌入、直播流下载与 SponsorBlock 跳过等处理。AI 部分：调用 Gemini、OpenAI 或 Ollama 生成视频摘要，自然语言驱动的视频剪辑/转码/提取音频，以及字幕的 AI 翻译、语法修复与 Whisper 生成。提供 Windows/macOS/Linux 安装包，可从源码构建（需 Bun、Rust、Tauri CLI）。
+基于 Tauri（Rust + React）构建的 yt-dlp 图形界面下载器，覆盖 YouTube、TikTok、Instagram 等 1800+ 站点的视频下载、播放列表批量下载、直播流录制与音频提取。内置浏览器扩展桥接、Telegram 远程控制、频道关注自动下载、字幕工坊（含 AI 翻译与 Whisper 生成）以及自然语言视频剪辑等后处理功能。AI 总结为可选功能，需自行配置 Gemini、OpenAI 或 Ollama。提供各平台安装包，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- yt-dlp GUI，支持 1800+ 站点与播放列表批量下载
-- AI 视频摘要（Gemini/OpenAI/Ollama）与自然语言视频处理
-- 字幕工作台：AI Translate、AI Grammar Fix、Whisper 生成
-- 浏览器扩展一键发送下载、Telegram 远程控制、签名插件扩展
+- 支持 YouTube、TikTok 等 1800+ 站点的视频下载与播放列表批量下载
+- AI 视频总结可接入 Gemini、OpenAI 或 Ollama
+- 字幕工坊支持 SRT/VTT/ASS 编辑、AI 翻译与 Whisper 生成
+- 浏览器扩展一键发送下载任务，Telegram 远程控制下载
 
 ## 适用场景
 
-- 从 YouTube/TikTok/Instagram 等站点批量下载视频或整季播放列表
-- 用 AI 生成视频内容摘要以快速了解长视频
-- 为视频制作和翻译字幕并自动嵌入元数据
-- 通过 Telegram 远程向家中运行的 Youwee 添加下载任务
+- 批量下载和管理各平台视频、播放列表与字幕
+- 自动总结下载的视频内容
+- 跟进喜欢的频道并自动下载新视频
+- 对视频做剪辑、转码、音频提取等后处理
 
 ## 场景标签
 
-`语音识别` `图像视频处理` · 领域:感知与多模态
+ · 领域:多媒体工具/视频下载
 
 ## 证据(README 行号)
 
 > L19:  **Beautiful and Ultimate yt-dlp GUI & Video Downloader - Processing - Free & Open Source**
 > L36: - **AI Video Summary** — Summarize videos with Gemini, OpenAI, or Ollama
-> L87: ## Installation
+> L37: - **AI Video Processing** — Edit videos using natural language (cut, convert, resize, extract audio)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a4c3de9da70f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cdc5bc731d28` · [字段定义](../../DATASET.md)*

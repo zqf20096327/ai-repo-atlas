@@ -1,6 +1,6 @@
 # dzianisv/opencode-mobile
 
-⭐ 383 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dzianisv/opencode-mobile) · [官网](https://agentlabs.cc/opencode) · 组织维护
+⭐ 384 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dzianisv/opencode-mobile) · [官网](https://agentlabs.cc/opencode) · 组织维护
 
 **Android 手机客户端：远程操控自建 opencode AI 编码 agent**
 

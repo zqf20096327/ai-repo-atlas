@@ -1,16 +1,16 @@
 # nteract/semiotic
 
-⭐ 2,721 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
+⭐ 2,721 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
 
-**面向 AI 辅助开发的 React 数据可视化组件库**
+**面向 AI 辅助开发的 React 数据可视化库**
 
-Semiotic 是 React 数据可视化库，提供 XY、分类、网络、地理、实时、物理等约 90 个图表组件，支持流式数据 canvas 渲染、LinkedCharts 联动视图与 Vega-Lite 规格转换。库内置面向 AI 辅助开发的机制：schema 化的组件能力目录、MCP 服务器、CLI 配置校验工具、反模式诊断与数据预检函数，以及 AGENTS.md/llms.txt 等机器可读文档。依赖 React 18.1+ 或 19，经 npm 安装。
+Semiotic 是一个 React 数据可视化库，覆盖 XY 图、分类图、网络图、地理图、实时流数据图等约 80 个图表组件，采用 accessor 驱动的统一 prop API。针对 AI 辅助开发场景提供机器可读的组件 schema、能力清单、诊断函数（diagnoseConfig/auditData）、命令行校验工具以及 MCP server，供编码助手生成、检查和修复图表配置。需 React 18.1+ 或 19，通过 npm 安装；地理图需可选的 world-atlas peer 依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Semiotic 是 React 数据可视化库，提供 XY、分类、网络、地理、�
 
 ## 能力要点
 
-- 约 90 个图表组件，覆盖 XY、网络、地理、实时、物理等类别
-- semiotic/ai 提供 schema 支撑的图表能力目录，针对 LLM 代码生成优化
-- semiotic-mcp MCP 服务器支持在 MCP 客户端中做工具化图表渲染
-- diagnoseConfig/auditData 提供配置反模式检测与数值预检
+- 约 80 个图表组件分 XY/分类/网络/地理/实时/物理等家族，统一 accessor API
+- 面向 AI 辅助开发的 schema、能力目录与诊断工具（diagnoseConfig、auditData、CLI doctor）
+- 提供 MCP server 供 MCP 客户端进行工具化图表渲染
+- 实时图表 canvas 60fps 渲染，ref 推送 API，支持衰减与过期标记
 
 ## 适用场景
 
-- 在 React 应用中渲染折线、柱状、桑基图等标准图表
-- 构建实时监控仪表盘，处理流式指标数据
-- 让编码助手按 schema 生成并校验图表配置
-- 将 Vega-Lite 规格转换为 Semiotic 图表组件
+- 在 React 应用中渲染折线、柱状、网络、地理等图表
+- 监控仪表盘中消费流式实时数据
+- 让编码助手依据 schema 与诊断工具生成并校验图表代码
 
 ## 场景标签
 
- · 领域:前端开发/数据可视化
+ · 领域:前端/数据可视化
 
 ## 证据(README 行号)
 
 > L12: A React data visualization library designed for AI-assisted development and streaming data.
-> L207: - **`semiotic/ai`** — a single import with the schema-backed chart capability catalog (XY, ordinal, network, realt
+> L205: Semiotic provides a workflow for generating, checking and repairing chart
+> L211: - **`npx -y -p semiotic semiotic-mcp`** — an MCP server for tool-based chart rendering in any MCP client
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `942dd4ee3fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c37e0d91d9de` · [字段定义](../../DATASET.md)*

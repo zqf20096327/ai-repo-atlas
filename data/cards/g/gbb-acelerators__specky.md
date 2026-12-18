@@ -1,6 +1,6 @@
 # gbb-acelerators/specky
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/gbb-acelerators/specky) · [官网](https://getspecky.ai) · 组织维护
+⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/gbb-acelerators/specky) · [官网](https://getspecky.ai) · 组织维护
 
 **面向 AI IDE 的规格驱动开发 CLI 工具包：13 agent+58 MCP 工具**
 

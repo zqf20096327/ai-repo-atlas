@@ -1,10 +1,10 @@
 # pipecat-ai/pipecat
 
-⭐ 17,880 · Python · BSD-2-Clause · 推送 2026-12-17 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
+⭐ 17,912 · Python · BSD-2-Clause · 推送 2026-12-18 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
 
-**语音与多模态实时 AI Agent 的 Python 构建框架**
+**面向开发者的实时语音与多模态 AI agent 构建框架**
 
-开源 Python 框架，用于构建实时语音与多模态对话 Agent：编排语音识别、TTS、LLM、传输层与会话管线，支持单 Agent 或多 Agent（移交、并行扇出、共享总线、跨进程/机器分布式部署）。以插件化服务接入数十家 STT/TTS/LLM 供应商，传输支持 WebRTC/WebSocket。提供 JavaScript/React/Swift/Kotlin 等客户端 SDK、CLI 脚手架与部署工具，由 Daily 与社区维护。Python 3.11–3.14 运行。
+开源 Python 框架，用于构建实时语音与多模态对话 agent，支持单 agent 与多 agent 系统（handoff、并行 fan-out、共享总线、跨进程分布式部署）。编排音频/视频、AI 服务、传输与对话管线；接入语音识别、TTS、LLM 等多类服务，传输层支持 WebRTC/WebSocket。核心框架默认轻量，第三方服务通过 extras 安装。由 Daily 与社区维护，提供多平台客户端 SDK 与 CLI 工具。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 提供 STT、LLM、TTS、Speech-to-Speech 等 10 余类服务的插件化集成
-- 多 Agent 编排：handoff、并行扇出、sidecar、分布式部署
-- 官方多平台客户端 SDK（JS/React/Swift/Kotlin/C++/ESP32）
-- CLI 脚手架、Pipecat Flows 结构化对话与调试工具链
+- 语音优先管线：集成语音识别、TTS 与对话处理
+- 多 agent 架构：handoff/并行 fan-out/sidecar/分布式部署
+- 支持 WebSocket、WebRTC 等低延迟传输（Daily、LiveKit 等）
+- 多平台客户端 SDK：JavaScript/React/Swift/Kotlin/C++/ESP32
 
 ## 适用场景
 
-- 构建电话客服或外呼语音 Agent
-- 搭建带语音与视频的多模态助手应用
-- 实现多 Agent 协作或移交的复杂对话系统
+- 构建电话客服与外呼语音 agent
+- 搭建语音助手与 AI 陪伴类应用
+- 构建语音、视频多模态交互界面
+- 设计结构化多步骤对话流程（Pipecat Flows）
 
 ## 场景标签
 
-`语音 Agent` `Agent 框架` `多模态` · 领域:Agent 开发
+`语音 Agent` `Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Pipecat** is an open-source Python framework for building real-time voice and multimodal conversational agents. Bu
-> L24: - **Pluggable**: Supports many AI services and tools
-> L92: |LLMs|Anthropic, AWS, Azure, Baseten, Cerebras, Crusoe, Deepgram, DeepSeek, Fireworks AI, Gemini, Grok, Groq, Incep
+> L23: - **Voice-first**: Integrates speech recognition, text-to-speech, and conversation handling
+> L95: |Transport|Daily (WebRTC), FastAPI Websocket, LiveKit (WebRTC), SmallWebRTCTransport, Vonage (WebRTC), WebSocket Se
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d42246ecf294` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5014f8feb4c6` · [字段定义](../../DATASET.md)*

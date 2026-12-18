@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 40,188 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 40,245 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
-**个人交易 Agent：LLM 驱动的行情研究、回测与模拟交易**
+**给个人交易者的 LLM 交易 Agent：研究、回测与模拟交易**
 
-以 Python 包和 Web UI 形式提供的个人交易 Agent，覆盖市场数据查询、财务报表检索、策略回测、Paper/Shadow 账户模拟与研究项目管理。采用 duplex 双工 Agent 架构，可在运行中接收指令；Desk 支持多 Agent 分工研究，主 Agent 分派专家、引用证据。内存以本地文件（USER.md、theses/）组织跨会话记忆，工具按需加载以降低上下文占用；支持 MCP 接入、Telegram/Discord/邮件通知，明确不授予实盘下单权限。
+以 Python 包（vibe-trading-ai）与 CLI/Web 界面提供的个人交易 Agent：Agent 可执行因子研究、Alpha Zoo 因子排名、按成交量与滑点模拟成交的回测、Paper 与 Shadow 账户跟踪、多 Agent 研究工作台（Desk）、跨会话记忆（用户规则、投资论文、会话日志）与研究报告导出；支持接入行情数据源与券商连接器、Telegram/Discord/邮件通知，并提供 API/MCP 接口。面向希望让 AI 代为执行量化研究与交易流程的个人用户。技术报告以 arXiv 形式发布。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- duplex 架构支持运行中插入指令，长任务转入后台并回传结果
-- Paper 与 Shadow 账户模拟，自动结算日常更新不消耗模型 token
-- 跨会话记忆文件化：用户规则、投资论文与 1/3/6 个月回顾
-- 87 个技能目录与按需加载的工具目录，支持外部 MCP 服务器
+- Agent 覆盖研究、回测、Paper/Shadow 账户到券商连接的完整流程
+- 跨会话记忆：USER.md 规则、逐标的投资论文与定期回顾
+- Desk 多 Agent 研究模式，主导 Agent 分派专家并引用证据
+- 工具按需加载与外部 MCP 服务器集成，支持只读工具重试
 
 ## 适用场景
 
-- 把交易日志转成策略并做回测与模拟盘验证
-- 多 Agent 协作完成个股基本面与宏观研究
-- 按事件触发（回撤、外部消息）自动启动研究流程
+- 把交易日志交给 Agent 转成策略并回测验证
+- 用 Paper/Shadow 账户在不真实下单的情况下跟踪策略表现
+- 在 Research Lab 中做滑点、费用敏感性分析
+- 让多 Agent 团队协作完成一份带证据引用的研究报告
 
 ## 场景标签
 
-`多智能体` `金融量化` · 领域:Agent 开发
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Vibe-Trading: Your Personal Trading Agent
-> L59: - **2026-12-15** 🔄 **Duplex agent architecture and event-driven research** — Web chat and `vibe-trading duplex` acc
-> L65: - **2026-12-13** 📊 **Paper trading and shadow accounts** — Ask the agent to turn your trade journal into a strategy
+> L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
+> L50:  pip install vibe-trading-ai
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fe3e69681494` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bb7765a0ba58` · [字段定义](../../DATASET.md)*

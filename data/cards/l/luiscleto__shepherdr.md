@@ -1,6 +1,6 @@
 # luiscleto/shepherdr
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
 **手机网页端监控与操作 Herdr 编码 agent 的界面**
 

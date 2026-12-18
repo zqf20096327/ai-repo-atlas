@@ -1,6 +1,6 @@
 # luohui1/PDDPPT
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/luohui1/PDDPPT) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/luohui1/PDDPPT) · 个人维护 · 中文 README
 
 **面向学术/路演场景的原生可编辑 PPTX 生成引擎与 Agent 技能**
 

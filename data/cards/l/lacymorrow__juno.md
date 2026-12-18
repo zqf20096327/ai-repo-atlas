@@ -1,6 +1,6 @@
 # lacymorrow/juno
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/lacymorrow/juno) · [官网](https://junebug.ai) · 个人维护
+⭐ 13 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/lacymorrow/juno) · [官网](https://junebug.ai) · 个人维护
 
 **让 AI 控制你 Mac 的桌面自动化应用：描述任务即可自动执行**
 

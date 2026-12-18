@@ -1,6 +1,6 @@
 # shanraisshan/gemini-cli-hooks
 
-⭐ 13 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/shanraisshan/gemini-cli-hooks) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/shanraisshan/gemini-cli-hooks) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
 **为 Gemini CLI 各钩子事件添加语音提醒的工具**
 

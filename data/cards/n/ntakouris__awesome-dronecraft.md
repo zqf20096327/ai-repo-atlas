@@ -1,6 +1,6 @@
 # ntakouris/awesome-dronecraft
 
-⭐ 240 · 推送 2026-06-18 · [GitHub](https://github.com/ntakouris/awesome-dronecraft) · 个人维护
+⭐ 241 · 推送 2026-06-18 · [GitHub](https://github.com/ntakouris/awesome-dronecraft) · 个人维护
 
 **自主旋翼机/无人机方向的学习路线资源清单**
 

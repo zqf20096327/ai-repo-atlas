@@ -1,6 +1,6 @@
 # SysAdminDoc/project-nomad-desktop
 
-⭐ 17 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/SysAdminDoc/project-nomad-desktop) · [官网](https://github.com/SysAdminDoc/project-nomad-desktop/releases/latest) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/SysAdminDoc/project-nomad-desktop) · [官网](https://github.com/SysAdminDoc/project-nomad-desktop/releases/latest) · 个人维护
 
 **离线优先的个人应急备灾桌面工作台，可选本地 AI 助手**
 

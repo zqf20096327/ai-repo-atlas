@@ -1,6 +1,6 @@
 # Hulupeep/Specflow
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Hulupeep/Specflow) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Hulupeep/Specflow) · 个人维护
 
 **把项目规格转成契约测试，拦截 LLM 编码漂移**
 

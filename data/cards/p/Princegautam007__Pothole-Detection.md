@@ -1,6 +1,6 @@
 # Princegautam007/Pothole-Detection
 
-⭐ 12 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/Princegautam007/Pothole-Detection) · 个人维护
+⭐ 13 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/Princegautam007/Pothole-Detection) · 个人维护
 
 **用 YOLOv8 检测路面坑洞图像/视频并分级严重度**
 

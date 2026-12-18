@@ -1,6 +1,6 @@
 # Atmosphere/atmosphere
 
-⭐ 3,844 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Atmosphere/atmosphere) · [官网](https://async-io.live) · 组织维护
+⭐ 3,844 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Atmosphere/atmosphere) · [官网](https://async-io.live) · 组织维护
 
 **面向 JVM 团队的实时 AI Agent 运行时框架**
 

@@ -1,6 +1,6 @@
 # Nativu5/Gemini-FastAPI
 
-⭐ 727 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Nativu5/Gemini-FastAPI) · 个人维护 · 中文 README
+⭐ 726 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Nativu5/Gemini-FastAPI) · 个人维护 · 中文 README
 
 **把 Gemini 网页版封装成 OpenAI 兼容 API 的服务**
 

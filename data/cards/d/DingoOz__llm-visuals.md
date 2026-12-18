@@ -1,6 +1,6 @@
 # DingoOz/llm-visuals
 
-⭐ 249 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DingoOz/llm-visuals) · 个人维护
+⭐ 251 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DingoOz/llm-visuals) · 个人维护
 
 **终端仪表盘：实时监控本机运行的 LLM 推理服务器**
 

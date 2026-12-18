@@ -1,6 +1,6 @@
 # fishaudio/fish-audio-hermes
 
-⭐ 365 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
+⭐ 366 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
 
 **让 Hermes agent 接入 Fish Audio 语音合成与转写的官方插件**
 

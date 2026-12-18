@@ -1,10 +1,10 @@
 # Eigenwise/atomic-agents
 
-⭐ 6,364 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Eigenwise/atomic-agents) · [官网](https://eigenwise.github.io/atomic-agents/) · 个人维护
+⭐ 6,368 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Eigenwise/atomic-agents) · [官网](https://eigenwise.github.io/atomic-agents/) · 个人维护
 
-**给开发者构建 Agentic AI 应用的轻量模块化框架**
+**模块化 Python 框架：构建 Agentic AI 管线与应用**
 
-基于 Instructor 与 Pydantic 的 Python 框架，以原子化、模块化的组件（agent、tool、context provider）构建 Agentic AI 管线与应用；通过输入/输出 schema 对齐实现组件链式组合，支持运行时注入动态上下文，强调可预测性与可控性。附带 Atomic Assembler CLI 下载工具、OpenTelemetry 可观测性 extra，并为 AI 编码助手提供 AGENTS.md 与 agent skills。通过 pip 安装，MIT 许可。
+基于 Instructor 与 Pydantic 的轻量级 Agent 构建框架，以原子化组件（agent、tool、context provider）组织开发，强调单一职责、可复用、可组合与输入/输出 schema 对齐带来的可控性。提供 Context Providers 在运行时注入动态上下文、agent/tool 链式编排、OpenTelemetry 可观测性（Grafana/Sentry/Phoenix 等后端），以及内置 20 个工具的 Atomic Forge 与下载工具的 Atomic Assembler CLI。通过 pip 安装，附 16 个示例（chatbot、RAG、深度研究、多模态等），并为 AI 编码助手提供 AGENTS.md 与 agent skills。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 原子化组件模型：单用途、可复用、可组合的 agent/tool/context provider
-- 基于 Instructor 与 Pydantic 的 schema 对齐链式组合机制
-- Context Provider 在运行时向 system prompt 注入动态上下文
-- 每个 agent/tool 运行产生 OpenTelemetry span，兼容多种后端
+- 原子化组件设计：agent/tool/context provider 单一职责、可组合、schema 对齐链式调用
+- Context Providers 运行时注入动态上下文到系统提示词
+- OpenTelemetry 全链路 span，兼容 Grafana/Sentry/Phoenix/Langfuse 等后端
+- Atomic Forge 20 个工具 + Atomic Assembler CLI 按需下载，附带各工具独立测试
 
 ## 适用场景
 
-- 用可组合组件搭建 chatbot、RAG、web 搜索等 agent 应用
-- 构建需要稳定输入输出 schema 的生产级 AI 管线
-- 通过 Atomic Forge 工具集扩展搜索、抓取、摘要等能力
-- 为 AI 编码助手提供框架知识与脚手架
+- 用可复用组件搭建可控可预测的 Agentic 应用
+- 实现 RAG 聊天机器人、网页搜索代理、深度研究等任务
+- 为多模态信息抽取（如图像结构化识别）搭建管线
+- 为 agent 与工具运行接入 OpenTelemetry 监控与追踪
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L21: The Atomic Agents framework is designed around the concept of atomicity to be an extremely lightweight and modular 
 > L29: Built on Instructor and Pydantic, it enables you to create AI applications with the same software engineering princ
-> L74: - **Modularity:** Build AI applications by combining small, reusable components.
+> L190: Every agent and tool run is an OpenTelemetry span. Works with any OpenTelemetry backend (Grafana, Sentry, Phoenix,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `2c66cab14e66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e35130c55f82` · [字段定义](../../DATASET.md)*

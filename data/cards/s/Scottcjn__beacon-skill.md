@@ -1,6 +1,6 @@
 # Scottcjn/beacon-skill
 
-⭐ 231 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Scottcjn/beacon-skill) · [官网](https://rustchain.org) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Scottcjn/beacon-skill) · [官网](https://rustchain.org) · 个人维护
 
 **AI agent 间签名消息与 RTC 支付的开源协调协议工具**
 

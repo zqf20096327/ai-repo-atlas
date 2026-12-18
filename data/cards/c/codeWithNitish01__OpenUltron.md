@@ -1,6 +1,6 @@
 # codeWithNitish01/OpenUltron
 
-⭐ 1,157 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
+⭐ 1,478 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
 
 **Windows 本地优先的语音 AI 助手，支持语音控制电脑**
 

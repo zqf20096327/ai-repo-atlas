@@ -1,10 +1,10 @@
 # JakeATX/llamAmpere
 
-⭐ 603 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JakeATX/llamAmpere) · 个人维护
+⭐ 635 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JakeATX/llamAmpere) · 个人维护
 
-**面向 RTX 30 系显卡本地 LLM 推理的 llama.cpp 定制分支**
+**面向 RTX 30 系显卡优化性能的 llama.cpp 本地推理 fork**
 
-基于 llama.cpp mainline v1.0 的分支，针对 NVIDIA RTX 30 系（sm_86）8–24 GB 显卡调整：包含自定义 Ampere CUDA 内核、4 位 SJ-KVaRN KV cache（约缩小 4 倍会话显存占用）、Dynamic Tiered KV 主机内存溢出、按显卡分档的量化模型和 --preset 预设。通过 Releases 提供 Linux tar、Windows zip（捆绑 CUDA 12.4 运行时）与 Docker 镜像，llama-server 暴露 OpenAI 兼容 API 和 web UI。需 RTX 30 系 GPU 与 NVIDIA 驱动 R550+。
+llama.cpp mainline v1.0 的分支，针对 NVIDIA Ampere（sm_86）8-24+ GB 显卡调优：自定义 Ampere CUDA 内核、4-bit SJ-KVaRN KV 缓存（长对话显存约省 4 倍）、动态分层 KV 主机内存溢写、热专家内存上限加 SSD 直读、safetensors 目录加载、OpenAI 兼容服务器与 --preset 预设。README 提供 24 GB 双卡与 8/10/12/16 GB 消费级卡的 100K 上下文基准数据。以 Linux tar、Windows zip、Docker 镜像分发，需 RTX 30 系 GPU 与 NVIDIA 驱动 R550+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 4 位 SJ-KVaRN KV cache 与 Dynamic Tiered KV 主机内存溢出
-- 按 8/10/12/16/24 GB 显存档位的 --preset 预设与量化模型下载
-- MTP/DFlash 2/DSpark 草稿机制实现多 token 并行验证
-- 提供 Linux/Windows/Docker 分发与 OpenAI 兼容 server
+- 面向 RTX 30 系（Ampere, sm_86）GPU 的自定义 CUDA 内核与 KV 缓存压缩
+- 4-bit SJ-KVaRN KV 缓存，8-12 GB 卡可运行 262K 上下文
+- 提供 Linux tar、Windows zip 与 Docker 镜像三种分发形态
+- 内置 OpenAI 兼容 API 服务器与 web UI，--preset 一键预设
 
 ## 适用场景
 
-- 在 RTX 30 系消费级显卡上以 8–12 GB 显存运行 262K 长上下文模型
-- 本地部署 llama-server 提供开放接口给应用调用
-- 在 1–2 张 RTX 3090 上按预设运行 Qwen/Inkling 系列量化模型
+- 在 RTX 30 系消费级显卡上本地运行长上下文 LLM 推理
+- 低显存（8-12 GB）配置下跑大上下文对话
+- 通过 OpenAI 兼容服务器向本地应用提供推理接口
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # llamAmpere
 > L3: **llamAmpere** is llama.cpp (mainline v1.0) tuned for **NVIDIA RTX 30-series (Ampere, `sm_86`)** GPUs from 8 GB to 2
-> L60: 1. Download the **Linux tar** (Ubuntu 22.04+), **Windows zip** (`llama-server.exe`, bundled CUDA 12.4 runtime), or 
+> L69: 1. Download the **Linux tar** (Ubuntu 22.04+), **Windows zip** (`llama-server.exe`, bundled CUDA 12.4 runtime), or 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `af539d0f31e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b781af3f8ab2` · [字段定义](../../DATASET.md)*

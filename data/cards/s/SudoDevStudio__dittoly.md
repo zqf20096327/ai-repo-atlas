@@ -1,6 +1,6 @@
 # SudoDevStudio/dittoly
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/SudoDevStudio/dittoly) · [官网](https://sudodevstudio.github.io/dittoly/) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/SudoDevStudio/dittoly) · [官网](https://sudodevstudio.github.io/dittoly/) · 组织维护
 
 **自托管工作流编排：AI 起草流程，人工审批后以个人权限运行**
 

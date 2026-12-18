@@ -1,6 +1,6 @@
 # O-imperador/futuretrack
 
-⭐ 11 · TypeScript · 推送 2025-12-22 · [GitHub](https://github.com/O-imperador/futuretrack) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向求职者的 AI 职业指导 Web 应用**
 

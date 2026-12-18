@@ -1,6 +1,6 @@
 # rupakraj/DeepLearning
 
-⭐ 24 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/rupakraj/DeepLearning) · 个人维护
+⭐ 25 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/rupakraj/DeepLearning) · 个人维护
 
 **课堂教学用深度学习 Jupyter notebook 集合（12 个主题）**
 

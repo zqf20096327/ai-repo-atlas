@@ -1,6 +1,6 @@
 # hekmon/comfyui-openai-api
 
-⭐ 61 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hekmon/comfyui-openai-api) · [官网](https://registry.comfy.org/nodes/openai-api) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hekmon/comfyui-openai-api) · [官网](https://registry.comfy.org/nodes/openai-api) · 个人维护
 
 **ComfyUI 节点包：在工作流中调用 OpenAI 兼容 API 的 LLM/VLM**
 

@@ -1,6 +1,6 @@
 # gael-vanderlee/whai
 
-⭐ 37 · Python · MIT · 推送 2026-04-30 · [GitHub](https://github.com/gael-vanderlee/whai) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-04-30 · [GitHub](https://github.com/gael-vanderlee/whai) · 个人维护
 
 **开发者的终端 AI 助手：在 shell 中按需调用 LLM 诊断错误、生成命令**
 

@@ -1,6 +1,6 @@
 # SlashSci/slashsci-library
 
-⭐ 4 · 推送 2026-12-16 · [GitHub](https://github.com/SlashSci/slashsci-library) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-12-18 · [GitHub](https://github.com/SlashSci/slashsci-library) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
 
 **给科研人员的本地文献管理工具：块级解析、译读批注、Agent 可检索**
 

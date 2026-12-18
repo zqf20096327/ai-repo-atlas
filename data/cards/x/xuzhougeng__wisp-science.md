@@ -1,6 +1,6 @@
 # xuzhougeng/wisp-science
 
-⭐ 1,059 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/xuzhougeng/wisp-science) · [官网](http://wispscience.com/) · 个人维护 · 中文 README
+⭐ 1,062 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/xuzhougeng/wisp-science) · [官网](http://wispscience.com/) · 个人维护 · 中文 README
 
 **科研人员的本地优先桌面 AI 研究工作台**
 

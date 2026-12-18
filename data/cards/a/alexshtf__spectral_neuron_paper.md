@@ -1,6 +1,6 @@
 # alexshtf/spectral_neuron_paper
 
-⭐ 23 · Jupyter Notebook · BSD-3-Clause · 推送 2026-09-05 · [GitHub](https://github.com/alexshtf/spectral_neuron_paper) · [官网](https://arxiv.org/abs/2608.08003) · 个人维护
+⭐ 23 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/alexshtf/spectral_neuron_paper) · [官网](https://arxiv.org/abs/2608.08003) · 个人维护
 
 **谱神经元论文的实验代码：可解释标量模型的训练与扩展性研究**
 

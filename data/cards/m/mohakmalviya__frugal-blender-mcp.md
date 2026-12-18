@@ -1,6 +1,6 @@
 # mohakmalviya/frugal-blender-mcp
 
-⭐ 20 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/mohakmalviya/frugal-blender-mcp) · [官网](https://pypi.org/project/frugal-blender-mcp/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/mohakmalviya/frugal-blender-mcp) · [官网](https://pypi.org/project/frugal-blender-mcp/) · 个人维护
 
 **让 AI 代理用 4 个 MCP 工具操控 Blender 建场景**
 

@@ -1,6 +1,6 @@
 # anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide
 
-⭐ 53 · 推送 2026-12-12 · [GitHub](https://github.com/anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 60 · 推送 2026-12-12 · [GitHub](https://github.com/anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向东南亚出海团队的 CoreGold 虚拟卡开卡用卡操作指南**
 

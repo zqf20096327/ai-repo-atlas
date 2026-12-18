@@ -1,6 +1,6 @@
 # sous-labs/songe
 
-⭐ 1,348 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sous-labs/songe) · [官网](https://souslabs.ai/songe) · 组织维护
+⭐ 1,351 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sous-labs/songe) · [官网](https://souslabs.ai/songe) · 组织维护
 
 **利用闲置 GPU 在本地微调你本地模型的训练引擎**
 

@@ -1,6 +1,6 @@
 # jiripolasek/RegistryEditor
 
-⭐ 32 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jiripolasek/RegistryEditor) · [官网](http://registryeditor.jiripolasek.com/) · 个人维护
+⭐ 33 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jiripolasek/RegistryEditor) · [官网](http://registryeditor.jiripolasek.com/) · 个人维护
 
 **面向 Windows 管理员的现代化注册表编辑器，含 AI 代理聊天**
 

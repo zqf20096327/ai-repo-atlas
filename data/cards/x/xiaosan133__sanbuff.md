@@ -1,6 +1,6 @@
 # xiaosan133/sanbuff
 
-⭐ 25 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/xiaosan133/sanbuff) · [官网](https://www.sanbuff.cn) · 个人维护 · 中文 README
+⭐ 27 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/xiaosan133/sanbuff) · [官网](https://www.sanbuff.cn) · 个人维护 · 中文 README
 
 **免 root 安卓多开沙盒 SDK 与手机端 AI Agent 运行环境**
 

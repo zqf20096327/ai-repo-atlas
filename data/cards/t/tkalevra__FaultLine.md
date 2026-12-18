@@ -1,6 +1,6 @@
 # tkalevra/FaultLine
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/tkalevra/FaultLine) · 个人维护
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/tkalevra/FaultLine) · 个人维护
 
 **给本地 AI 用的可校验知识图谱记忆层，经 MCP 共享**
 

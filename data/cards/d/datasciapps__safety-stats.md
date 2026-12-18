@@ -1,6 +1,6 @@
 # datasciapps/safety-stats
 
-⭐ 35 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/datasciapps/safety-stats) · 组织维护
+⭐ 43 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/datasciapps/safety-stats) · 组织维护
 
 **为 pass/fail 式 LLM 评估计算置信区间与判定结论**
 

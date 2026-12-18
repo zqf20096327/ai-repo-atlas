@@ -1,6 +1,6 @@
 # ozerozdas/sprigo
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ozerozdas/sprigo) · [官网](https://mehmetozer.dev/sprigo) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ozerozdas/sprigo) · [官网](https://mehmetozer.dev/sprigo) · 个人维护
 
 **本地优先的桌面语言学习应用，用本地模型生成课程与对话练习**
 

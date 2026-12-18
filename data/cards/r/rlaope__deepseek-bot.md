@@ -1,6 +1,6 @@
 # rlaope/deepseek-bot
 
-⭐ 302 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rlaope/deepseek-bot) · 个人维护 · 中文 README
+⭐ 304 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rlaope/deepseek-bot) · 个人维护 · 中文 README
 
 **带跨会话记忆的终端与聊天渠道 agent 网关**
 

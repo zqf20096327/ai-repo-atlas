@@ -1,6 +1,6 @@
 # fischerf/aar
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
 **开源命令行编码代理框架，支持多提供商与 IDE 集成**
 

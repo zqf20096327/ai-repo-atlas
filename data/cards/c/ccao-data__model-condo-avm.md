@@ -1,6 +1,6 @@
 # ccao-data/model-condo-avm
 
-⭐ 14 · R · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/ccao-data/model-condo-avm) · 组织维护
+⭐ 14 · R · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ccao-data/model-condo-avm) · 组织维护
 
 **库克县公寓自动估价模型：为全部公寓生成初步评估值**
 

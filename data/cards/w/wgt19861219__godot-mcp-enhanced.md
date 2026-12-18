@@ -1,6 +1,6 @@
 # wgt19861219/godot-mcp-enhanced
 
-⭐ 108 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/wgt19861219/godot-mcp-enhanced) · [官网](https://godotengine.org/asset-library/asset?user=wgt19861219) · 个人维护 · 中文 README
+⭐ 108 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/wgt19861219/godot-mcp-enhanced) · [官网](https://godotengine.org/asset-library/asset?user=wgt19861219) · 个人维护 · 中文 README
 
 **给 Godot 开发者的 MCP 工具层：让 AI 读写运行并验证游戏项目**
 

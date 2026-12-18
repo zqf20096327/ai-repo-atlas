@@ -1,6 +1,6 @@
 # rickiepark/nlp-with-transformers
 
-⭐ 145 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-08 · [GitHub](https://github.com/rickiepark/nlp-with-transformers) · [官网](https://bit.ly/transformer-home) · 个人维护
+⭐ 146 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-08 · [GitHub](https://github.com/rickiepark/nlp-with-transformers) · [官网](https://bit.ly/transformer-home) · 个人维护
 
 **《트랜스포머를 활용한 자연어 처리》一书配套示例代码库**
 

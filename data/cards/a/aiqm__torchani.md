@@ -1,6 +1,6 @@
 # aiqm/torchani
 
-⭐ 568 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/aiqm/torchani) · [官网](https://aiqm.github.io/torchani/) · 组织维护
+⭐ 568 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aiqm/torchani) · [官网](https://aiqm.github.io/torchani/) · 组织维护
 
 **训练与研究 ANI 型神经网络原子间势的开源库**
 

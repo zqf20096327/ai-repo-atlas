@@ -1,6 +1,6 @@
 # systems-mechanobiology/DeTime
 
-⭐ 54 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-04 · [GitHub](https://github.com/systems-mechanobiology/DeTime) · [官网](https://systems-mechanobiology.github.io/DeTime/) · 组织维护
+⭐ 54 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/systems-mechanobiology/DeTime) · [官网](https://systems-mechanobiology.github.io/DeTime/) · 组织维护
 
 **给研究人员/开发者的统一 Python 时序分解库（API+CLI）**
 

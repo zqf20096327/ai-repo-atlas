@@ -1,6 +1,6 @@
 # aw-121-wa/openmv-lite
 
-⭐ 3 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aw-121-wa/openmv-lite) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aw-121-wa/openmv-lite) · 个人维护 · 中文 README
 
 **AI 代理可经 MCP 控制的 OpenMV 相机调试客户端**
 

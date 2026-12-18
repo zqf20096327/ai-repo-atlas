@@ -2,9 +2,9 @@
 
 ⭐ 1,828 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Roy3838/Observer) · [官网](https://observer-ai.com/) · 个人维护
 
-**让 AI 代理免等待监控屏幕任务的本地微代理框架**
+**给 AI agent 做屏幕监控与唤醒提醒的本地微 agent 框架**
 
-Observer 是一个运行在本地模型上的微代理框架，通过小决策模型每 10 秒检查屏幕指定区域，状态变化时唤醒外部代理，避免代理空耗 token 等待。提供桌面应用（macOS/Windows/Linux，内置 llama.cpp）、浏览器 Web 应用与 MCP 服务器三种形态；微代理按 Sensors → Model → Code 循环运行，支持截图/摄像头/剪贴板/麦克风等传感器、通知工具（Discord/Telegram/邮件/短信等）与决策模型（yes/no 概率、JSON 多问题）。自托管 Docker 方案已标记弃用。
+以 MCP 服务器与桌面/Web 应用的形式，为 Claude Code、OpenCode、Codex 等任意 MCP 客户端提供屏幕监控能力：agent 调用 wait_for 提出判断问题，本地小模型每 10 秒检查指定区域，条件满足即唤醒 agent，并通过语音电话、WhatsApp、SMS、Telegram、Discord、邮件等渠道通知用户。内置 Sensors（截图/摄像头/剪贴板/音频转写）与通知工具，支持 decision models 以概率回答问题，桌面应用自带 llama.cpp 可运行 GGUF 模型。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Observer 是一个运行在本地模型上的微代理框架，通过小决策�
 
 ## 能力要点
 
-- MCP 服务器接入 Claude Code、OpenCode、Codex 等任意 MCP 客户端
-- 本地决策模型每 10 秒检查屏幕区域，唤醒等待中的代理
-- 桌面应用内置 llama.cpp，可运行 GGUF+mmproj 模型，也支持 OpenAI 兼容端点
-- Sensors → Model → Code 循环的微代理框架，含 8 类传感器与通知/录像工具
+- 本地 decision model 每 10 秒检查屏幕区域，条件变化时唤醒 agent
+- 以 MCP 服务器接入任意 MCP 客户端，支持 HTTP 连接（含移动端）
+- 7 类通知渠道工具：电话、WhatsApp、SMS、Telegram、Discord、邮件、pushover
+- Sensors 覆盖截图、摄像头、剪贴板、麦克风与音频转写（Whisper）
 
 ## 适用场景
 
-- 训练或仿真跑完/崩溃时自动唤醒代理去处理并通知我
-- 监控应用新 UI 上线自动截图发到 Slack
-- 用摄像头传感器判断房间是否有人并触发通知
+- 让 Claude Code 监控 Colab 训练，崩溃时自动修复并 Telegram 通知我
+- Ansys/COMSOL 仿真跑完后自动导出结果并短信报告
+- 应用新 UI 上线时自动截图并发到 Slack
+- 长时间任务不再让 agent 空转烧 token 等待
 
 ## 场景标签
 
-`Agent 框架` `GUI 自动化` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: It works with Claude Code, OpenCode, Codex, OpenClaw, Hermes or any MCP client.
-> L60: 2. A small local decision model checks that box every 10 seconds.
-> L75: Each micro-agent runs in a loop: **Sensors → Model → Code**.
+> L61: 1. Your agent calls `wait_for("Is the training still running?")`, with a box around the part that matters.
+> L69: **Desktop app (recommended):** download the latest release for macOS, Windows or Linux. It ships with llama.cpp, so
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ebccb2c9f556` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3c544dfb46e2` · [字段定义](../../DATASET.md)*

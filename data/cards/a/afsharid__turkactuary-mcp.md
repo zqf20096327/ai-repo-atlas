@@ -1,6 +1,6 @@
 # afsharid/turkactuary-mcp
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/afsharid/turkactuary-mcp) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/afsharid/turkactuary-mcp) · 个人维护
 
 **面向土耳其保险/精算从业者的 MCP 服务器：法规检索与精算计算**
 

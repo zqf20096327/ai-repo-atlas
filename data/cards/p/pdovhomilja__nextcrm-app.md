@@ -1,6 +1,6 @@
 # pdovhomilja/nextcrm-app
 
-⭐ 756 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
+⭐ 756 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
 
 **可自托管的 CRM：内置 MCP 服务器供 AI agent 操作数据**
 

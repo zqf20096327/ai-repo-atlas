@@ -1,6 +1,6 @@
 # NOTWINT/Vibes
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/NOTWINT/Vibes) · 个人维护
+⭐ 6 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/NOTWINT/Vibes) · 个人维护
 
 **Windows 离线语音视觉桌面操作助手，本地运行**
 

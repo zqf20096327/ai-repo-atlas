@@ -1,6 +1,6 @@
 # jarvist0254/herizon-linux
 
-⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jarvist0254/herizon-linux) · [官网](https://jehorizon.com/herizon-linux/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jarvist0254/herizon-linux) · [官网](https://jehorizon.com/herizon-linux/) · 个人维护
 
 **本地离线私有 AI 助手的 Debian 发行版**
 

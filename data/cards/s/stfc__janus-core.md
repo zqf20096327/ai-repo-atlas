@@ -1,6 +1,6 @@
 # stfc/janus-core
 
-⭐ 54 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/stfc/janus-core) · [官网](https://stfc.github.io/janus-core/) · 组织维护
+⭐ 54 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/stfc/janus-core) · [官网](https://stfc.github.io/janus-core/) · 组织维护
 
 **给材料/计算化学研究者：运行机器学习原子间势的计算工具集**
 

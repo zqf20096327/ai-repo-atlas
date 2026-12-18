@@ -1,6 +1,6 @@
 # heypandax/pairlet
 
-⭐ 164 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heypandax/pairlet) · [官网](https://pairlet.org/) · 个人维护 · 中文 README
+⭐ 163 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heypandax/pairlet) · [官网](https://pairlet.org/) · 个人维护 · 中文 README
 
 **让开发者从手机/平板远程掌控本机命令行编码代理**
 

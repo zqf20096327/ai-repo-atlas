@@ -1,6 +1,6 @@
 # microsoft/aspire-samples
 
-⭐ 1,209 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/aspire-samples) · [官网](https://aspire.dev/reference/samples/) · 组织维护
+⭐ 1,209 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/aspire-samples) · [官网](https://aspire.dev/reference/samples/) · 组织维护
 
 **微软 Aspire 的多语言集成示例集：覆盖前端、API、容器、数据库与 AI 场景**
 

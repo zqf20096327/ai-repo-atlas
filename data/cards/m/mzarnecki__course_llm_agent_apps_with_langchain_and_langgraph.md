@@ -1,6 +1,6 @@
 # mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph
 
-⭐ 13 · Jupyter Notebook · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph) · 个人维护
+⭐ 13 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph) · 个人维护
 
 **LangChain/LangGraph LLM 应用与 Agent 开发教程笔记本集**
 

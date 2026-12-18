@@ -1,6 +1,6 @@
 # dongjb741280/ai-call-center
 
-⭐ 114 · Java · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/dongjb741280/ai-call-center) · [官网](https://dongjb741280.github.io/ai-call-center/) · 个人维护
+⭐ 114 · Java · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/dongjb741280/ai-call-center) · [官网](https://dongjb741280.github.io/ai-call-center/) · 个人维护
 
 **基于 FreeSWITCH 的企业呼叫中心系统**
 

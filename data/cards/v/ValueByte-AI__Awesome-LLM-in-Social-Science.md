@@ -1,6 +1,6 @@
 # ValueByte-AI/Awesome-LLM-in-Social-Science
 
-⭐ 657 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) · 组织维护
+⭐ 658 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) · 组织维护
 
 **面向社科研究者的 LLM 论文与数据集策展清单**
 

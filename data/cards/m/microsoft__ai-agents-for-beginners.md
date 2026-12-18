@@ -1,6 +1,6 @@
 # microsoft/ai-agents-for-beginners
 
-⭐ 83,424 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/ai-agents-for-beginners) · [官网](https://aka.ms/ai-agents-beginners) · 组织维护
+⭐ 83,492 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/ai-agents-for-beginners) · [官网](https://aka.ms/ai-agents-beginners) · 组织维护
 
 **面向初学者的 18 课 AI Agent 构建教程课程**
 

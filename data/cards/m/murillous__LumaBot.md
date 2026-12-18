@@ -1,6 +1,6 @@
 # murillous/LumaBot
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/murillous/LumaBot) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/murillous/LumaBot) · 个人维护
 
 **基于 Bridger 的 WhatsApp 个人助理机器人：多模型对话与群聊工具**
 

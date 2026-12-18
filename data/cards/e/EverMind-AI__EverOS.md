@@ -1,10 +1,10 @@
 # EverMind-AI/EverOS
 
-⭐ 14,109 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护
+⭐ 14,111 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
 
-**给 AI agent 的便携本地记忆层，Markdown 存储**
+**为 AI agent 提供本地优先的持久记忆层**
 
-Python 库与本地优先记忆运行时：把对话、文件、agent 轨迹存为可读 Markdown，并同步本地 SQLite 与 LanceDB 索引以供检索。支持按 user_id/agent_id/app_id 等多维检索、离线反思（合并 episode、精炼 profile 与 skills）、可编辑知识 Wiki。一个 OpenRouter key 即可启动核心流程；嵌入/重排/多模态为可选配置，办公文档解析需系统安装 LibreOffice。提供 MCP 服务器（uvx everos-mcp）接入 Claude Code、Codex、Cursor 等编码助手，并有 Dify 等平台集成指南。
+EverOS 是面向 AI agent 与设备的本地优先、Markdown 原生的长期记忆库：对话、文件与 agent 轨迹以 .md 文件存储，可经 Git 查看历史；本地栈由 Markdown + SQLite + LanceDB 组成并通过文件监视器同步，关键词搜索仅需一个 LLM key。支持按 app_id/project_id 隔离记忆，可摄入文本、图片、PDF、音频与 Office 文件，后台反思合并相关片段。提供 pip 安装、本地 HTTP 服务与 MCP 服务器，面向构建 agent 与设备应用的开发者。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@ Python 库与本地优先记忆运行时：把对话、文件、agent 轨迹存�
 
 ## 能力要点
 
-- Markdown 为事实源：可读、可编辑、可 diff、可 Git 版本化，编辑后级联 watcher 同步索引
-- 本地三件套 Markdown+SQLite+LanceDB，不需要 MongoDB/Elasticsearch/Redis
-- 用户侧 episodes/profile 与 agent 侧 cases/skills 作为独立一等表面
-- 离线反思：会话间合并 episode 簇、精炼 profile 与 skills
+- 记忆以可编辑的 Markdown 文件存储，本地优先且 Git 友好
+- Markdown + SQLite + LanceDB 本地栈，无需外部向量集群
+- 支持文本、图片、PDF、音频、Office 文件的多模态摄入
+- 通过 MCP 服务器（uvx everos-mcp）接入多种 coding agent 与工作流平台
 
 ## 适用场景
 
-- 给编码助手接入跨会话持久记忆
-- 为 agent 平台统一管理对话与轨迹记忆
-- 摄取图片/PDF/音频/办公文档到记忆库
-- 需要 Git 版本化、可人工编辑的记忆存储
+- 给 coding agent 或聊天 agent 加跨会话长期记忆
+- 多用户设备（车载/穿戴/机器人）按说话人隔离各自记忆
+- 把对话与 agent 轨迹以 Markdown 形式本地留存、用 Git 管理
 
 ## 场景标签
 
@@ -45,9 +44,9 @@ Python 库与本地优先记忆运行时：把对话、文件、agent 轨迹存�
 
 ## 证据(README 行号)
 
-> L16: EverOS is a Python library and local-first memory runtime for agents and
-> L78: EverOS adds durable memory to the agent and workflow platforms below—and comes
-> L325: Plug EverOS memory into Claude Code, Codex, Claude Desktop or Cursor with `uvx everos-mcp`. Works with EverOS Clou
+> L1: EverOS brings persistent memory to AI agents
+> L10: **EverOS is a top-performing, open-source, local-first memory library for AI agents and devices.**
+> L256: One memory for every agent: Claude Code, Claude Desktop, Codex, Cursor, Devin, OpenCode, Kimi Code, DeepSeek Harne
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `bdee5c770f85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c738635771d0` · [字段定义](../../DATASET.md)*

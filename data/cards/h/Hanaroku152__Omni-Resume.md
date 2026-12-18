@@ -1,6 +1,6 @@
 # Hanaroku152/Omni-Resume
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Hanaroku152/Omni-Resume) · [官网](https://hanaroku152.github.io/Omni-Resume/) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Hanaroku152/Omni-Resume) · [官网](https://hanaroku152.github.io/Omni-Resume/) · 个人维护 · 中文 README
 
 **面向求职者的本地优先简历编辑器，带 AI 逐句测评**
 

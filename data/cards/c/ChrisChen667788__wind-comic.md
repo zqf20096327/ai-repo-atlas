@@ -1,10 +1,10 @@
 # ChrisChen667788/wind-comic
 
-⭐ 796 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
+⭐ 796 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
 
 **一句话生成完整短剧的多 Agent AI 创作工作室**
 
-基于 Next.js（Node 20+）的 Web 应用，将一句话文本经 8 角色多 Agent 流水线（Writer/Director/Producer/Character Designer/Storyboard 等）转化为完整短剧：剧本、角色设定、多镜头分镜、配音、BGM、口型同步与最终 mp4。带导演控片台（3D 机位/走位）、实时多人时间线协作、长篇小说自动分集、片段重拍与逐帧检查。LLM 网关支持自带模型（BYO LLM）并可无代码切换 DeepSeek→MiniMax 回退；12+ 媒体引擎经统一路由接入；数据层为 SQLite⇄PostgreSQL 双驱动。MIT 许可，提供 npm/docker 等安装途径。
+基于 Next.js 的多 Agent AI 创作管线，用户输入一句话文本，产出剧本、角色设定、分镜、配音、时间线与 mp4 成片。核心机制是 Writer/Director/Producer 等 8 个专职 Agent 通过一致性契约交接，配合 LLM 网关（DeepSeek→MiniMax 自动回退）与 12+ 媒体引擎路由；提供实时多人协作时间线、导演级 3D 摆位控片台、逐帧检查与片段重拍、Vision-Audit 重试循环。采用 BYO LLM 模式，媒体引擎调用为付费 API；部分引擎集成在 README 中标注尚未经实际生成验证。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 角色多 Agent 流水线：一句话产出剧本、分镜、配音与 mp4
-- LLM 网关自带模型（BYO LLM），DeepSeek→MiniMax 无代码回退
-- 导演控片台：3D 机位/走位几何推导镜头景别与角度
-- 片段级重拍与逐帧检查，视觉审计低于 70 分自动重生成
+- 8 个专职 Agent 通过一致性契约交接的多 Agent 管线
+- LLM 网关支持 DeepSeek→MiniMax 无代码修改回退
+- 导演控片台：3D 摆位生成 staging 指令与 layout sketch
+- 片段重拍与逐帧检查，全片时长与音频轨不变
 
 ## 适用场景
 
-- 一句话生成竖屏短剧并直接导出 mp4
-- 团队多人协作编辑短片时间线
-- 将长篇小说自动拆分为多集短剧
+- 从一句话生成带配音与口型同步的竖屏短剧
+- 多人实时协作编辑影片时间线
+- 长篇小说自动分集改编为短剧系列
+- 对单个镜头做框选重拍而不重新生成整段
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5:  One sentence in. A finished short-form drama out — script, cast, storyboards, voiceover, timeline, mp4.
+> L6:  Multi-agent AI studio · reusable characters · novel→season splitting · director's control room · real-time collab ·
+> L59:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
 > L44: It works because it doesn't try to be one giant model. It's an **honest multi-agent pipeline** where each role (Wri
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ec8a3f05dc55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2f8a6528af84` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # getdummie/dummie
 
-⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/getdummie/dummie) · [官网](https://dummie.dev) · 组织维护
+⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/getdummie/dummie) · [官网](https://dummie.dev) · 组织维护
 
 **自托管 microVM 沙箱：隔离运行不可信与 AI 生成代码**
 

@@ -1,6 +1,6 @@
 # Nikhil-creat/aegis-gateway
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Nikhil-creat/aegis-gateway) · [官网](https://aegis-gateway-web.vercel.app) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Nikhil-creat/aegis-gateway) · [官网](https://aegis-gateway-web.vercel.app) · 个人维护
 
 **LLM 网关：按请求自动路由到最便宜的可用模型并记录成本**
 

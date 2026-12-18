@@ -1,6 +1,6 @@
 # brave-experiments/AgentStop
 
-⭐ 17 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brave-experiments/AgentStop) · [官网](https://brave.com/blog/agentstop/) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/brave-experiments/AgentStop) · [官网](https://brave.com/blog/agentstop/) · 组织维护
 
 **本地 AI agent 提前终止的节能研究代码与数据集**
 

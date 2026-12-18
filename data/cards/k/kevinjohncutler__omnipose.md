@@ -1,6 +1,6 @@
 # kevinjohncutler/omnipose
 
-⭐ 166 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/kevinjohncutler/omnipose) · [官网](https://omnipose.readthedocs.io) · 个人维护
+⭐ 166 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kevinjohncutler/omnipose) · [官网](https://omnipose.readthedocs.io) · 个人维护
 
 **Omnipose 细胞分割库的精简重构版（进行中）**
 

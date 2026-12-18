@@ -1,6 +1,6 @@
 # runzhliu/deepseek-harness-docker
 
-⭐ 216 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
+⭐ 218 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness Agent 运行时打包为 Docker/Kubernetes 可部署环境，面向企业云上 Agent 化**
 

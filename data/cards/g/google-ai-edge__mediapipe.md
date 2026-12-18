@@ -1,6 +1,6 @@
 # google-ai-edge/mediapipe
 
-⭐ 38,210 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google-ai-edge/mediapipe) · [官网](https://ai.google.dev/edge/mediapipe) · 组织维护
+⭐ 38,232 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google-ai-edge/mediapipe) · [官网](https://ai.google.dev/edge/mediapipe) · 组织维护
 
 **端侧实时流媒体 ML 解决方案库：移动/桌面/IoT 部署**
 

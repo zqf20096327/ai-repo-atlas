@@ -1,6 +1,6 @@
 # techysy/hermes-fry-cards
 
-⭐ 22 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/techysy/hermes-fry-cards) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/techysy/hermes-fry-cards) · 个人维护 · 中文 README
 
 **Hermes Agent 网关的飞书流式卡片输出插件**
 

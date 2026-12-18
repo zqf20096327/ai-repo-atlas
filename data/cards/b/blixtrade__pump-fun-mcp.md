@@ -1,6 +1,6 @@
 # blixtrade/pump-fun-mcp
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/blixtrade/pump-fun-mcp) · [官网](https://blixvip.com/pump-fun-mcp) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/blixtrade/pump-fun-mcp) · [官网](https://blixvip.com/pump-fun-mcp) · 组织维护
 
 **给 Claude/Cursor 等 AI 助手提供 Solana memecoin 链上研究工具的 MCP server**
 

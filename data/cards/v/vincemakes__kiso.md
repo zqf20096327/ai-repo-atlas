@@ -1,6 +1,6 @@
 # vincemakes/kiso
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
+⭐ 99 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
 
 **可崩溃恢复的终端/浏览器编码 agent 框架**
 

@@ -1,6 +1,6 @@
 # adaline/gateway
 
-⭐ 609 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/adaline/gateway) · [官网](https://www.adaline.ai/docs) · 组织维护
+⭐ 609 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/adaline/gateway) · [官网](https://www.adaline.ai/docs) · 组织维护
 
 **本地运行的 TypeScript SDK：统一接口调用 300+ LLM**
 

@@ -1,6 +1,6 @@
 # Robelob/Ambar-AI-Video-Editor-Plugin-For-Premiere-Pro
 
-⭐ 21 · JavaScript · 推送 2026-05-21 · [GitHub](https://github.com/Robelob/Ambar-AI-Video-Editor-Plugin-For-Premiere-Pro) · 个人维护
+⭐ 22 · JavaScript · 推送 2026-05-21 · [GitHub](https://github.com/Robelob/Ambar-AI-Video-Editor-Plugin-For-Premiere-Pro) · 个人维护
 
 **Premiere Pro AI 插件：自动剪辑口播视频并加字幕**
 

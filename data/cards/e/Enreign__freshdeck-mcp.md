@@ -1,6 +1,6 @@
 # Enreign/freshdeck-mcp
 
-⭐ 12 · TypeScript · 推送 2026-10-21 · [GitHub](https://github.com/Enreign/freshdeck-mcp) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-10-21 · [GitHub](https://github.com/Enreign/freshdeck-mcp) · 个人维护
 
 **接入 Freshdesk API v2 的 MCP 服务器，供 AI 客户端管理工单等资源**
 

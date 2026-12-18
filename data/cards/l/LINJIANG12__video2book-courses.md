@@ -1,6 +1,6 @@
 # LINJIANG12/video2book-courses
 
-⭐ 510 · 推送 2026-12-16 · [GitHub](https://github.com/LINJIANG12/video2book-courses) · 个人维护 · 中文 README
+⭐ 512 · 推送 2026-12-16 · [GitHub](https://github.com/LINJIANG12/video2book-courses) · 个人维护 · 中文 README
 
 **由 Video2Book 从网课音频生成的教材、笔记与逐字稿合辑**
 

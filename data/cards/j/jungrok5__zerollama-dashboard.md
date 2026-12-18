@@ -1,6 +1,6 @@
 # jungrok5/zerollama-dashboard
 
-⭐ 39 · HTML · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/jungrok5/zerollama-dashboard) · [官网](https://jungrok5.github.io/zerollama-dashboard/) · 个人维护
+⭐ 40 · HTML · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/jungrok5/zerollama-dashboard) · [官网](https://jungrok5.github.io/zerollama-dashboard/) · 个人维护
 
 **单 HTML 文件的 llama.cpp 服务器监控面板，带聊天面板**
 

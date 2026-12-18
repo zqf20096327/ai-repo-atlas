@@ -1,10 +1,10 @@
 # rocketride-org/rocketride-server
 
-⭐ 19,845 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
+⭐ 19,843 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
 
-**C++ 运行时的开源 agent 编排引擎：构建、测试、部署生产级 agent**
+**给企业与开发者的开源 AI agent 编排运行时与流水线框架**
 
-自称为开源 AI meta-harness，覆盖 AI 开发生命周期：构建、暂存、测试、发布、维护。以 .pipe（JSON）文件定义 agent 管线，由 C++ 引擎进程运行；提供 VS Code/IDE 扩展的可视化画布、MCP 服务器、CLI 与 Python/TypeScript SDK 四种接入方式。内置节点库覆盖 LLM provider、向量/图/SQL 数据库、OCR、NER、PII 匿名化、chunking 等，节点可 Python 扩展。支持 Docker/本地自托管或其 Cloud 部署；MIT 许可，无企业付费版。
+RocketRide 是一个开源 AI meta-harness，覆盖构建、暂存、测试、发布与维护的完整 AI 开发生命周期。核心机制是以 `.pipe` JSON 文件定义流水线，将 agent、模型、向量/图/SQL 数据库、OCR、NER 等节点连接成可运行流程，运行在 C++ 引擎进程之上，可通过 IDE 扩展、MCP 编码代理、CLI 或 Python/TypeScript SDK 驱动。MIT 许可，可自托管（Docker/独立进程）或部署到官方云；agent 暂不支持引擎停止后恢复或人工暂停。
 
 ## 筛选速览
 
@@ -27,21 +27,21 @@
 
 ## 能力要点
 
-- .pipe JSON 管线格式，可在 IDE 画布、CLI、SDK、MCP 中运行
-- 内置 CrewAI、LangChain、LlamaIndex、Deep Agents 多 agent 工作流支持
-- C++ 引擎进程独立运行，自管理 Python/Java/Tika 等节点依赖
-- 实时可观测性跟踪 token 用量、LLM 调用与延迟
+- `.pipe` JSON 流水线文件，可版本控制、可移植到本地/自托管/云
+- 内置 MCP server，可由 Claude Code、Cursor 等编码代理以自然语言构建与运行流水线
+- 节点库含 LLM 提供商、向量数据库、OCR、NER、PII 匿名化等，可用 Python 扩展
+- 多 agent 工作流内置 CrewAI、LangChain、LlamaIndex、Deep Agents 支持
 
 ## 适用场景
 
-- 用 .pipe 文件编排带记忆与工具的多 agent 工作流
-- 在编码 agent（Claude Code/Cursor）里通过 MCP 用自然语言构建并部署管线
-- 对文档做 RAG 问答，本地运行 Qdrant 与 LLM
-- 搭建支持工单自动分派到专科 agent 的管线
+- 用可视画布和 .pipe 文件构建并部署多 agent 工作流
+- 在编码代理里通过 MCP 让 AI 助手搭建和调试流水线
+- 搭建对文档做 RAG 问答或 PII 匿名化的流水线
+- 将流水线以 SDK 调用形式嵌入 Python/TypeScript 应用
 
 ## 场景标签
 
-`Agent 框架` `LLM 可观测性` `RAG` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `17ac37db7983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5b5e28df262a` · [字段定义](../../DATASET.md)*

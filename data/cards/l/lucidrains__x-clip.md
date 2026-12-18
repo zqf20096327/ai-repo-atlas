@@ -1,10 +1,10 @@
 # lucidrains/x-clip
 
-⭐ 727 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/lucidrains/x-clip) · 个人维护
+⭐ 727 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lucidrains/x-clip) · 个人维护
 
-**PyTorch 实现的 CLIP 库，含多篇论文的对比学习改进**
+**面向研究者的 CLIP 对比学习模型实现库**
 
-lucidrains 维护的多模态对比学习库：提供 CLIP 的 PyTorch 实现，支持接入外部图像编码器与文本编码器（需返回指定形状的嵌入）、DeCLIP 提出的多视图对比损失，以及多种可选附加损失项（相似度统计正则、谱对比损失、非对称 InfoNCE 等，默认关闭）。支持通过 visual_ssl 关键字传入自定义视觉自监督模块（如 SimSiam）。面向深度学习研究者与开发者，以 pip 包形式分发。
+以 PyTorch 实现的 CLIP（图文对比学习）模型库，提供完整训练与嵌入计算代码，并集成多篇论文的实验性改进：DeCLIP 多视图对比损失、五种可选附加损失项、Plato's Key 可学习旋转缩放对齐、多种距离函数（含双曲测地线）以及自定义视觉自监督模块。支持外部替换图像/文本编码器，附带基于 HuggingFace accelerate 的 CLIPTrainer。面向需要实现或实验 CLIP 变体的研究者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ lucidrains 维护的多模态对比学习库：提供 CLIP 的 PyTorch 实现，
 
 ## 能力要点
 
-- CLIP 的 PyTorch 实现，含近年论文的实验性改进
-- 可接入外部图像/文本编码器
-- 支持 DeCLIP 式多视图对比学习损失
-- 6 种可选附加损失项（默认关闭）
+- CLIP 的 PyTorch 实现，支持外部图像/文本编码器替换
+- 支持 DeCLIP 多视图对比损失与 5 种可选附加损失项
+- 提供包括双曲测地线在内的多种距离函数
+- CLIPTrainer 基于 HuggingFace accelerate，自适应调整编码器学习率
 
 ## 适用场景
 
-- 在自有数据上训练 CLIP 风格的图文对比模型
-- 复现或试验论文中的对比学习改进（DeCLIP、谱对比损失等）
-- 搭配 vit_pytorch 等外部编码器构建多模态模型
+- 训练自己的图文对比学习模型
+- 实验不同 CLIP 论文中的改进损失
+- 用自定义自监督视觉模块做对比学习实验
 
 ## 场景标签
 
-`多模态` · 领域:感知与多模态
+`多模态` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: A concise but complete implementation of CLIP with various experimental improvements from recent papers
-> L46: ## Multiview CL Losses
+> L48: This repository also supports multiview contrastive learning loss, as proposed in DeCLIP. Pass in augmented text an
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `ff613233c8fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7ccde3e48ca4` · [字段定义](../../DATASET.md)*

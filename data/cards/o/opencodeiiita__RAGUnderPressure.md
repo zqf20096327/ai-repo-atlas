@@ -1,6 +1,6 @@
 # opencodeiiita/RAGUnderPressure
 
-⭐ 3 · Python · 推送 2026-12-17 · [GitHub](https://github.com/opencodeiiita/RAGUnderPressure) · 组织维护
+⭐ 4 · Python · 推送 2026-12-18 · [GitHub](https://github.com/opencodeiiita/RAGUnderPressure) · 组织维护
 
 **教学项目：基于 NCERT 生物教材构建并评估 RAG 检索**
 

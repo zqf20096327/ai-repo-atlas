@@ -1,10 +1,10 @@
 # Sagargupta16/awesome-mcp-servers
 
-⭐ 617 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
+⭐ 646 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
-**经过 CI 校验的 MCP 服务器精选清单，面向 AI 应用用户**
+**面向 AI 应用开发者的 MCP 服务器策展清单**
 
-Model Context Protocol 服务器、工具、框架与资源的精选清单：收录条目需满足真实实现 MCP、含开源许可、180 天内有提交且未归档、有安装配置文档、不重复收录等规则，且这些规则由 CI 强制检查，另每月复审剔除失效条目。托管无源码的远程服务器标注 Remote 并单独约定。清单按数据/数据库、开发者工具等分类组织，并提供每小时重建的可搜索站点（带分类与语言过滤）。作者提示收录是过滤而非审计，配置前应阅读源码。
+收录 Model Context Protocol 服务器、工具、框架与资源的策展清单。收录标准由 CI 强制执行：条目须真实实现 MCP、声明开源许可、180 天内有提交且未归档、文档可安装运行，并在单一类别中出现一次；无公开源码的托管服务器标记为 Remote 并单独审核，每月复审剔除失效条目。另提供由 README 每小时重建的可搜索站点，支持搜索、类别与语言过滤及实时 star 展示。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Model Context Protocol 服务器、工具、框架与资源的精选清单：收
 
 ## 能力要点
 
-- 收录规则由 CI 强制执行：格式、死链、无许可仓库的 PR 未过检查不合并
-- 每月复审已收录仓库并归档失效条目
-- 每小时重建的可搜索站点，带分类与语言过滤及实时 star 数据
-- 条目唯一收录：每个项目只出现在一个分类
+- 条目经 CI 校验：真实实现、开源许可、180 天内活跃、可安装文档
+- Remote 类托管服务器需提供运营商文档且 CI 检查端点可达
+- 配套可搜索站点，支持类别/语言过滤与实时 stars，每小时重建
+- 每月审计复审全部条目并移除失效仓库
 
 ## 适用场景
 
-- 为 Claude、Cursor 等 AI 客户端查找可接入的 MCP 服务器
-- 按数据源或开发者工具类别检索官方 MCP 实现
-- 将自己的 MCP 服务器提交收录
-- 查看某 MCP 服务器使用的编程语言后再选用
+- 为 Claude/Cursor 等 AI 客户端查找可接入的 MCP 服务器
+- 浏览数据库、开发者工具等分类下的 MCP 生态条目
+- 将自己维护的 MCP 服务器提交收录进清单
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Model Context Protocol 服务器、工具、框架与资源的精选清单：收
 
 ## 证据(README 行号)
 
+> L1: # Awesome MCP Servers Awesome
 > L7: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that 
-> L17: Those rules are enforced by CI, not by good intentions: a pull request that breaks the format, adds a dead link, or
-> L21: ## Contents
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `02ee5b692071` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `27e62375bbfd` · [字段定义](../../DATASET.md)*

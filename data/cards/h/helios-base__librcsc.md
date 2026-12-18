@@ -1,6 +1,6 @@
 # helios-base/librcsc
 
-⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/helios-base/librcsc) · 个人维护
+⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/helios-base/librcsc) · 个人维护
 
 **RoboCup 2D 仿真足球队开发基础 C++ 库**
 

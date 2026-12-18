@@ -1,6 +1,6 @@
 # oracle/locus
 
-⭐ 25 · Python · UPL-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
+⭐ 26 · Python · UPL-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
 
 **给开发者用的多 Agent 编排 SDK，每个关键动作前设准入门**
 

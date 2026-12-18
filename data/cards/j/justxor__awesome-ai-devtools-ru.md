@@ -1,6 +1,6 @@
 # justxor/awesome-ai-devtools-ru
 
-⭐ 32 · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/justxor/awesome-ai-devtools-ru) · 组织维护
+⭐ 31 · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/justxor/awesome-ai-devtools-ru) · 组织维护
 
 **俄语 AI 开发者工具目录：IDE、代理、MCP、LLMOps 分类清单**
 

@@ -1,6 +1,6 @@
 # jedarden/NEEDLE
 
-⭐ 33 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jedarden/NEEDLE) · [官网](https://jedarden.com/projects/needle/) · 个人维护
+⭐ 33 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jedarden/NEEDLE) · [官网](https://jedarden.com/projects/needle/) · 个人维护
 
 **headless 编码 agent 的任务队列编排器**
 

@@ -1,6 +1,6 @@
 # The-Vibe-Company/quivr
 
-⭐ 39,703 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/The-Vibe-Company/quivr) · [官网](https://www.thevibecompany.co/en/portfolio/quivr) · 组织维护
+⭐ 39,707 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/The-Vibe-Company/quivr) · [官网](https://www.thevibecompany.co/en/portfolio/quivr) · 组织维护
 
 **将文档与图像流转化为搜索和警报的开源引擎**
 

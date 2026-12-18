@@ -1,6 +1,6 @@
 # myfear/the-main-thread
 
-⭐ 16 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/myfear/the-main-thread) · [官网](https://www.the-main-thread.com/) · 个人维护
+⭐ 16 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/myfear/the-main-thread) · [官网](https://www.the-main-thread.com/) · 个人维护
 
 **企业 Java 与 AI 集成文章的配套示例代码集合**
 

@@ -1,6 +1,6 @@
 # drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide
 
-⭐ 21 · 推送 2026-12-16 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 27 · 推送 2026-12-16 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向视频创作者的虚拟卡订阅支付操作指南**
 

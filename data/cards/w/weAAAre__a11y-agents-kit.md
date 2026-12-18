@@ -1,6 +1,6 @@
 # weAAAre/a11y-agents-kit
 
-⭐ 35 · TypeScript · MIT · 推送 2026-04-20 · [GitHub](https://github.com/weAAAre/a11y-agents-kit) · 组织维护
+⭐ 36 · TypeScript · MIT · 推送 2026-04-20 · [GitHub](https://github.com/weAAAre/a11y-agents-kit) · 组织维护
 
 **为 AI 编程 agent 提供无障碍检查的 MCP 服务器与技能套件**
 

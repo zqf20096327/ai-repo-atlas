@@ -1,10 +1,10 @@
 # googleapis/mcp-toolbox
 
-⭐ 17,284 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/googleapis/mcp-toolbox) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ 17,299 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/googleapis/mcp-toolbox) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
 
-**连接 AI agent/IDE 与企业数据库的开源 MCP 服务器**
+**连接 AI 代理/IDE 与企业数据库的开源 MCP 服务器**
 
-googleapis 维护的开源 MCP 服务器，将 AI agent、IDE 与应用直接接入企业数据库。提供两种用途：内置通用工具（如 list_tables、execute_sql）让 MCP 客户端即时连接数据库做数据探索与代码生成；以及通过 tools.yaml 配置文件构建自定义工具框架，定义结构化查询、语义搜索与 NL2SQL 能力。内置连接池、IAM 认证与 OpenTelemetry 可观测性，支持 PostgreSQL、MySQL、BigQuery 等多种数据库。可通过二进制、容器镜像、Homebrew、npm 或 Go 源码安装运行。
+googleapis 维护的开源 MCP 服务器，让 AI 代理、IDE 和应用直接连接数据库。提供两种用法：内置通用工具（list_tables、execute_sql 等）供 Gemini CLI、Claude Code 等 MCP 客户端即插即用；以及通过 tools.yaml 定义结构化查询、语义搜索、NL2SQL 的自定义工具框架。内置连接池、IAM 认证与 OpenTelemetry 可观测性。支持 AlloyDB、BigQuery、PostgreSQL、MySQL、MongoDB、Redis、Elasticsearch 等多款数据库。提供 npm/binary/docker/brew/源码多种安装方式。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ googleapis 维护的开源 MCP 服务器，将 AI agent、IDE 与应用直接接
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,26 +27,26 @@ googleapis 维护的开源 MCP 服务器，将 AI agent、IDE 与应用直接接
 
 ## 能力要点
 
-- 预置通用工具（list_tables、execute_sql 等）供 MCP 客户端即时使用
-- 通过 tools.yaml 定义 sources/tools/toolsets/prompts/resources 的自定义工具框架
-- 支持 Google Cloud 与 PostgreSQL、MongoDB、Redis、Elasticsearch 等多种数据库
-- 内置连接池、IAM 认证与 OpenTelemetry 端到端可观测性
+- 预置通用工具（list_tables、execute_sql）可即开即用连接数据库
+- tools.yaml 框架定义结构化查询、语义搜索、NL2SQL 工具与 toolsets/prompts/resources
+- 内置连接池、IAM 集成认证与 OpenTelemetry 端到端可观测性
+- 支持 AlloyDB、BigQuery、PostgreSQL、MongoDB、Redis、Elasticsearch 等数据库
 
 ## 适用场景
 
-- 在 IDE/CLI 中通过自然语言查询和探索数据库
-- 为生产环境 agent 构建带安全约束的数据库工具
-- 用少于 10 行代码将工具集成进 ADK/LangChain/LlamaIndex agent
-- 在 MCP 兼容客户端中配置后即连数据库
+- 让 IDE/CLI 中的 AI 助手用自然语言查询数据库并发现 schema
+- 为生产环境 Agent 构建带受限访问的数据库工具
+- 以少于 10 行代码把工具集成进 ADK/LangChain/LlamaIndex 代理
 
 ## 场景标签
 
-`Agent 框架` `数据分析` · 领域:Agent 开发
+`Agent 框架` `数据分析` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: MCP Toolbox for Databases is an open source Model Context Protocol (MCP) server that connects your AI agents, IDEs,
-> L24: 2. **Custom Tools Framework (Run-Time):** A robust framework to build specialized, highly secure AI tools for your 
+> L22: It serves a **dual purpose**:
+> L41: - **Simplified Development:** Integrate tools into your Agent Development Kit (ADK), LangChain, LlamaIndex, or cust
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `0f67978e31a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `445084c61561` · [字段定义](../../DATASET.md)*

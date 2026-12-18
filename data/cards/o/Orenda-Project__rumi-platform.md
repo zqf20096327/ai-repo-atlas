@@ -1,6 +1,6 @@
 # Orenda-Project/rumi-platform
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Orenda-Project/rumi-platform) · [官网](https://hellorumi.ai) · 组织维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Orenda-Project/rumi-platform) · [官网](https://hellorumi.ai) · 组织维护
 
 **运行在 WhatsApp 上的开源 AI 教学助手：辅导、阅读测评与备课**
 

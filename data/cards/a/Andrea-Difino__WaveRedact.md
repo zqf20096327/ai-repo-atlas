@@ -1,6 +1,6 @@
 # Andrea-Difino/WaveRedact
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Andrea-Difino/WaveRedact) · [官网](https://andrea-difino.github.io/WaveRedact/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Andrea-Difino/WaveRedact) · [官网](https://andrea-difino.github.io/WaveRedact/) · 个人维护
 
 **本地运行的音频转录与 PII 消隐流水线，数据不出机器**
 

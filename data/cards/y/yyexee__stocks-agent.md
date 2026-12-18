@@ -1,6 +1,6 @@
 # yyexee/stocks-agent
 
-⭐ 9 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yyexee/stocks-agent) · 个人维护 · 中文 README
+⭐ 103 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yyexee/stocks-agent) · 个人维护 · 中文 README
 
 **美股 LLM 交易智能体的基准测试与排行榜工具包**
 

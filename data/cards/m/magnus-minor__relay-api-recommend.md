@@ -1,6 +1,6 @@
 # magnus-minor/relay-api-recommend
 
-⭐ 4 · 推送 2026-12-05 · [GitHub](https://github.com/magnus-minor/relay-api-recommend) · [官网](https://folkbench.com/?utm_source=github&utm_medium=repo&utm_campaign=relay-recommend) · 个人维护 · 中文 README
+⭐ 5 · 推送 2026-12-05 · [GitHub](https://github.com/magnus-minor/relay-api-recommend) · [官网](https://folkbench.com/?utm_source=github&utm_medium=repo&utm_campaign=relay-recommend) · 个人维护 · 中文 README
 
 **帮开发者挑选 Claude/GPT/Gemini API 中转站的选站指南**
 

@@ -1,6 +1,6 @@
 # Leonlee114514/dsh-local-trim
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Leonlee114514/dsh-local-trim) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给本地小模型提供轻量裁剪的 DSH 插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，面向本地模型场景：通过工具白�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zhangpanda/gomcp
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/zhangpanda/gomcp) · [官网](https://modelcontextprotocol.io) · 个人维护 · 中文 README
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zhangpanda/gomcp) · [官网](https://modelcontextprotocol.io) · 个人维护 · 中文 README
 
 **Go 语言 MCP 服务器构建框架：struct-tag 自动生成 schema**
 

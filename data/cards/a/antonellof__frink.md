@@ -1,6 +1,6 @@
 # antonellof/frink
 
-⭐ 75 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
+⭐ 75 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
 
 **纯 Rust 实现的 GGUF 推理引擎，CPU/Metal/CUDA 运行本地模型**
 

@@ -1,6 +1,6 @@
 # jin-bo/agentao
 
-⭐ 317 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
+⭐ 317 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
 
 **Python 嵌入式治理型 AI agent 运行时：权限、MCP、记忆、审计回放内置**
 

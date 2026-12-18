@@ -1,6 +1,6 @@
 # discourselab/scrapai-cli
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/discourselab/scrapai-cli) · [官网](https://docs.scrapai.dev) · 组织维护
+⭐ 117 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/discourselab/scrapai-cli) · [官网](https://docs.scrapai.dev) · 组织维护
 
 **用自然语言描述需求、由 AI agent 生成可复用 Scrapy 爬虫的 CLI**
 

@@ -1,6 +1,6 @@
 # PensiveFei/deep-read-summarize
 
-⭐ 93 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · 个人维护 · 中文 README
+⭐ 94 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · 个人维护 · 中文 README
 
 **DSH 精读插件：将书籍/论文/视频/网页转为结构化 Markdown 笔记**
 

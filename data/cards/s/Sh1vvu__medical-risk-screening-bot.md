@@ -1,6 +1,6 @@
 # Sh1vvu/medical-risk-screening-bot
 
-⭐ 163 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/Sh1vvu/medical-risk-screening-bot) · 个人维护
+⭐ 163 · HTML · 推送 2026-12-18 · [GitHub](https://github.com/Sh1vvu/medical-risk-screening-bot) · 个人维护
 
 **面向普通用户的 Telegram 糖尿病/心脏病早期风险筛查机器人**
 

@@ -1,6 +1,6 @@
 # aloth/awesome-ai-agents
 
-⭐ 124 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/aloth/awesome-ai-agents) · [官网](https://aloth.github.io/awesome-ai-agents/) · 个人维护
+⭐ 125 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/aloth/awesome-ai-agents) · [官网](https://aloth.github.io/awesome-ai-agents/) · 个人维护
 
 **面向 AI agent 开发者的框架、工具与论文策展清单**
 

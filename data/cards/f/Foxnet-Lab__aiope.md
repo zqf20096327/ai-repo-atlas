@@ -1,6 +1,6 @@
 # Foxnet-Lab/aiope
 
-⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Foxnet-Lab/aiope) · [官网](https://foxnet.live) · 组织维护
+⭐ 11 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Foxnet-Lab/aiope) · [官网](https://foxnet.live) · 组织维护
 
 **Android 端 70+ 工具的开源 AI Agent：终端/语音/浏览器/SSH/RAG**
 

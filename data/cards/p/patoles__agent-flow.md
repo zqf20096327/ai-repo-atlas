@@ -1,6 +1,6 @@
 # patoles/agent-flow
 
-⭐ 1,851 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/patoles/agent-flow) · [官网](https://marketplace.visualstudio.com/items?itemName=simon-p.agent-flow) · 个人维护
+⭐ 1,852 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/patoles/agent-flow) · [官网](https://marketplace.visualstudio.com/items?itemName=simon-p.agent-flow) · 个人维护
 
 **可视化 Claude Code/Codex agent 编排过程的调试工具**
 

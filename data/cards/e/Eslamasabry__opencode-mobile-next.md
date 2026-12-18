@@ -1,6 +1,6 @@
 # Eslamasabry/opencode-mobile-next
 
-⭐ 241 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Eslamasabry/opencode-mobile-next) · [官网](https://eslamasabry.github.io/opencode-mobile-next/) · 个人维护
+⭐ 243 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Eslamasabry/opencode-mobile-next) · [官网](https://eslamasabry.github.io/opencode-mobile-next/) · 个人维护
 
 **在 Android 手机上运行与操控 AI 编码 Agent 的客户端**
 

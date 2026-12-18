@@ -1,6 +1,6 @@
 # 777genius/review-router-ai
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/777genius/review-router-ai) · [官网](https://reviewrouter.org) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/777genius/review-router-ai) · [官网](https://reviewrouter.org) · 组织维护
 
 **在自家 CI/CD 里用自有 AI 账号运行 GitHub PR 代码评审**
 

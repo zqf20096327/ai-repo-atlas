@@ -1,6 +1,6 @@
 # docling-project/docling.rs
 
-⭐ 190 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
+⭐ 193 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
 **文档转 Markdown/JSON 的 Rust 引擎，供 LLM 与 RAG 使用**
 

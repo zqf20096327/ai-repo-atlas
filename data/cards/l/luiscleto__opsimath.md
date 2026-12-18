@@ -1,6 +1,6 @@
 # luiscleto/opsimath
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/luiscleto/opsimath) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/luiscleto/opsimath) · 个人维护
 
 **多角色 AI agent 自学工具：教务规划、导师授课、考官检验**
 

@@ -1,6 +1,6 @@
 # tigerless-labs/agent-memory
 
-⭐ 3,068 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tigerless-labs/agent-memory) · 组织维护
+⭐ 3,087 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tigerless-labs/agent-memory) · 组织维护
 
 **为 AI agent 提供本地长期记忆运行时：Markdown 为源、本地检索**
 

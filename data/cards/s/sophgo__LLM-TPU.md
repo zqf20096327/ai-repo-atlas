@@ -1,6 +1,6 @@
 # sophgo/LLM-TPU
 
-⭐ 324 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sophgo/LLM-TPU) · 组织维护 · 中文 README
+⭐ 324 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/sophgo/LLM-TPU) · 组织维护 · 中文 README
 
 **在 SOPHGO TPU 芯片上一键部署主流 LLM/VLM 的开源工程**
 

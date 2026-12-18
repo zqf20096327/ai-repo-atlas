@@ -1,6 +1,6 @@
 # Amcrumbs/research-for-me
 
-⭐ 10 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Amcrumbs/research-for-me) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Amcrumbs/research-for-me) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex 编码代理用的实现方案调研技能与知识库**
 

@@ -1,6 +1,6 @@
 # CYFARE/Mariana-Studio
 
-⭐ 64 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
 
 **本地一体化语言模型研发工作室：训练/微调/对话/Agent/导出**
 

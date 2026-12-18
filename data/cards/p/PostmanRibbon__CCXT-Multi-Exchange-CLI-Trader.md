@@ -1,6 +1,6 @@
 # PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader
 
-⭐ 98 · 推送 2026-12-17 · [GitHub](https://github.com/PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader) · 个人维护
+⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader) · 个人维护
 
 **面向加密货币交易者的多交易所统一 CLI 交易终端**
 

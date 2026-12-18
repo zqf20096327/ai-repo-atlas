@@ -1,6 +1,6 @@
 # slwang-ustc/nano-vllm-v1
 
-⭐ 107 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/slwang-ustc/nano-vllm-v1) · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/slwang-ustc/nano-vllm-v1) · 个人维护
 
 **从零实现的轻量 vLLM 复刻，复现 v1 调度与 Chunked Prefill**
 

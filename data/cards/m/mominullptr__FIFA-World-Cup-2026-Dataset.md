@@ -1,6 +1,6 @@
 # mominullptr/FIFA-World-Cup-2026-Dataset
 
-⭐ 75 · Python · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset) · [官网](https://mominullptr.github.io/FIFA-World-Cup-2026-Dataset/) · 个人维护
+⭐ 75 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset) · [官网](https://mominullptr.github.io/FIFA-World-Cup-2026-Dataset/) · 个人维护
 
 **覆盖 2026 世界杯全部 104 场比赛的 3NF 关系型数据集**
 

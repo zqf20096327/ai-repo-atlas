@@ -1,17 +1,17 @@
 # adhikasp/mcp-client-cli
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 676 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/adhikasp/mcp-client-cli) · 个人维护
 
-**终端里运行 LLM 提示词并连接 MCP 服务器的 CLI 客户端**
+**终端里运行 LLM 提示与 MCP 服务器的命令行客户端**
 
-用 Python 编写的命令行程序，可在终端向任意 LLM 提问（OpenAI、Groq 或经 llama 使用的本地模型），并作为 Model Context Protocol（MCP）客户端调用任意 MCP 兼容服务器，作为 Claude Desktop 之外的客户端使用。支持管道输入文本与图片（多模态）、提示词模板、工具调用与确认、会话续接（c 前缀）、剪贴板读取及 bash 脚本模式。通过 pip 安装，以 ~/.llm/config.json 配置 LLM 与 MCP 服务器，API key 也可经环境变量注入。剪贴板功能依赖各平台工具（Linux 需 xclip）。
+一个 Python 编写的 CLI 程序，用于在终端运行 LLM 提示并实现 MCP（Model Context Protocol）客户端，可连接任意 MCP 兼容服务器。定位为 Claude Desktop 之外的替代客户端，支持配置 OpenAI、Groq 等云端模型或本地 LLM。功能覆盖管道输入、图像多模态分析、提示模板、工具调用（可配置需确认的工具）、会话续接、剪贴板内容读取；提供 --list-tools/--list-prompts 等自检命令，非交互 stdin 下的工具审批默认拒绝执行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 实现 MCP 客户端，可连接任意 MCP 兼容服务器
-- 支持多模态：管道输入图片由多模态 LLM 分析
-- 提示词模板、工具调用确认、--no-intermediates 脚本模式
-- c 前缀续接上次会话，cb 命令读取剪贴板文本/图片
+- 实现 MCP 客户端，支持本地与远程（Streamable HTTP/SSE）MCP 服务器
+- 支持管道输入文本与图像，多模态 LLM 分析
+- 工具调用可配置 requires_confirmation 人工确认
+- 提示模板、会话续接（c 前缀）与剪贴板内容处理
 
 ## 适用场景
 
-- 在终端快速向 LLM 提问并用管道喂入命令输出或文件
-- 在 Claude Desktop 之外使用 MCP 服务器的工具能力
-- 在 bash 脚本中调用 LLM 并只取最终回答
+- 在终端直接向 LLM 提问并调用 MCP 工具获取结果
+- 用管道把文件、图像、剪贴板内容交给多模态模型分析
+- 在 bash 脚本中集成 LLM 调用（--no-intermediates）
+- 需要 Claude Desktop 之外的 MCP 客户端时使用
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:LLM 基础设施/客户端工具
 
 ## 证据(README 行号)
 
 > L3: A simple CLI program to run LLM prompt and implement Model Context Protocol (MCP) client.
-> L5: You can use any MCP-compatible servers from the convenience of your terminal.
 > L7: This act as alternative client beside Claude Desktop. Additionally you can use any LLM provider like OpenAI, Groq, o
+> L13: 1. With Python 3.12 or newer, install via pip:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `831baef6b94b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `63ede3900b0e` · [字段定义](../../DATASET.md)*

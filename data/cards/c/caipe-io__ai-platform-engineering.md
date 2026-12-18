@@ -1,6 +1,6 @@
 # caipe-io/ai-platform-engineering
 
-⭐ 460 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/caipe-io/ai-platform-engineering) · [官网](https://caipe.io) · 组织维护
+⭐ 460 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/caipe-io/ai-platform-engineering) · [官网](https://caipe.io) · 组织维护
 
 **构建/治理/运营 AI agent 与工作流的开源平台**
 

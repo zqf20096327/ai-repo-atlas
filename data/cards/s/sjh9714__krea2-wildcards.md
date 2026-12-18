@@ -1,6 +1,6 @@
 # sjh9714/krea2-wildcards
 
-⭐ 37 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sjh9714/krea2-wildcards) · [官网](https://sjh9714.github.io/krea2-wildcards/) · 个人维护
+⭐ 38 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sjh9714/krea2-wildcards) · [官网](https://sjh9714.github.io/krea2-wildcards/) · 个人维护
 
 **给 AI 图像创作者的 514 条 Krea 2 Turbo 提示词合集**
 

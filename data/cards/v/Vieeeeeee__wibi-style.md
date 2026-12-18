@@ -1,6 +1,6 @@
 # Vieeeeeee/wibi-style
 
-⭐ 191 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Vieeeeeee/wibi-style) · [官网](https://style.abdc.design) · 个人维护 · 中文 README
+⭐ 191 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Vieeeeeee/wibi-style) · [官网](https://style.abdc.design) · 个人维护 · 中文 README
 
 **给 AI agent 用的 71 款照片转艺术风格技能包**
 

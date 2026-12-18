@@ -1,6 +1,6 @@
 # Sia-Archer/read-together
 
-⭐ 14 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Sia-Archer/read-together) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Sia-Archer/read-together) · 个人维护 · 中文 README
 
 **人和 AI 共读电子书的共享书房：同书库多入口与页边批注**
 

@@ -1,10 +1,10 @@
 # sgl-project/sglang-omni
 
-⭐ 2,234 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
+⭐ 2,260 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
 
-**面向全模态/语音/TTS 模型的多阶段推理服务运行时**
+**面向全模态/语音/TTS 模型的多阶段服务运行时**
 
-多阶段模型服务运行时，将生成过程建模为预处理、编码器、自回归引擎、talker、解码器、vocoder 等协调阶段，负责流水线拓扑、阶段生命周期、阶段间传输（shared-memory/NCCL/NIXL/Mooncake）与 OpenAI 兼容 API 面，并组合 SGLang 执行自回归调度。服务对象包括全双工对话、级联语音助手、语音生成/转录/翻译、音乐与图像视频生成等模型。默认后端为 NVIDIA CUDA，Intel GPU 与 Apple Silicon 亦有支持路径。
+SGLang-Omni 是一个多阶段模型服务运行时，服务对象为 omni、语音与 TTS 模型。它将生成过程建模为协调的多个阶段（预处理、编码器、自回归引擎、talker、解码器、vocoder 等），为各阶段提供专用调度，通过控制面与数据面在共享内存、NCCL、NIXL、Mooncake 后端间传输张量，并暴露 OpenAI 兼容端点（多模态聊天、语音生成、转录等）。自回归调度与模型执行在适用场景下与 SGLang 组合完成。面向部署与推理系统的开发者与生产环境。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- Stage–Process–GPU（SPG）拓扑在不改模型的情况下分组部署阶段到 GPU
-- OpenAI 兼容端点覆盖多模态聊天、语音生成、流式语音与转录
-- 级联语音助手编排（ASR→LLM→TTS）含 VAD、打断与对话历史
-- 支持全双工实时对话模型经 /v1/realtime 服务
+- 多阶段运行时：建模为预处理/编码器/自回归引擎/talker/解码器/vocoder 等协调阶段
+- Stage–Process–GPU（SPG）拓扑可在不改模型的情况下分组阶段并放置到 GPU
+- OpenAI 兼容 API：多模态聊天、语音生成、流式语音、转录、全双工 /v1/realtime
+- 支持级联语音助手（ASR→LLM→TTS）与全双 duplex 对话模型
 
 ## 适用场景
 
-- 为语音助手部署 ASR、LLM、TTS 的流式级联服务
-- 以 OpenAI 兼容接口提供 TTS 与语音转录能力
-- 在 Intel Arc GPU 上端到端服务全模态与语音模型
-- 构建支持打断与全双工的实时语音对话应用
+- 部署 TTS/ASR/全模态模型并提供 OpenAI 兼容 API
+- 构建支持打断与轮次管理的流式语音助手
+- 多说话人语音合成、歌词生成歌曲与语音翻译服务
 
 ## 场景标签
 
-`推理引擎` `语音 Agent` `语音识别` `语音合成` · 领域:对话与助手
+`推理引擎` `语音合成` `语音识别` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f7a109bf2b83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8565bc3622c` · [字段定义](../../DATASET.md)*

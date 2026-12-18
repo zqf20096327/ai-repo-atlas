@@ -1,6 +1,6 @@
 # mikael447/uncensored-llm
 
-⭐ 6 · 推送 2026-12-16 · [GitHub](https://github.com/mikael447/uncensored-llm) · 个人维护
+⭐ 15 · 推送 2026-12-16 · [GitHub](https://github.com/mikael447/uncensored-llm) · 个人维护
 
 **面向研究者的去审查模型 API 服务**
 

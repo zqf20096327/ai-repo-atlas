@@ -1,6 +1,6 @@
 # wippyai/framework
 
-⭐ 70 · Lua · MPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/wippyai/framework) · [官网](https://wippy.ai) · 组织维护
+⭐ 70 · Lua · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wippyai/framework) · [官网](https://wippy.ai) · 组织维护
 
 **为开发者在 Wippy 运行时上构建 AI agent 应用的 Lua 组件库**
 

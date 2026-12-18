@@ -1,6 +1,6 @@
 # Valtora/Nojoin
 
-⭐ 89 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
+⭐ 89 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
 
 **自托管会议记录服务：浏览器录制会议、本地转写、MCP 供 AI 读写**
 

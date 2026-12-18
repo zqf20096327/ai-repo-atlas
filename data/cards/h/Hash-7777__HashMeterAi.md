@@ -1,6 +1,6 @@
 # Hash-7777/HashMeterAi
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/Hash-7777/HashMeterAi) · [官网](https://hashmeterai.com) · 个人维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/Hash-7777/HashMeterAi) · [官网](https://hashmeterai.com) · 个人维护
 
 **本地离线的 AI 编程工具用量统计仪表盘**
 

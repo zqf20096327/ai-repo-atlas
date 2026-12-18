@@ -1,6 +1,6 @@
 # aarora79/my-ai-assets
 
-⭐ 24 · HTML · MIT-0 · 推送 2026-11-18 · [GitHub](https://github.com/aarora79/my-ai-assets) · 个人维护
+⭐ 24 · HTML · MIT-0 · 推送 2026-12-18 · [GitHub](https://github.com/aarora79/my-ai-assets) · 个人维护
 
 **面向 Claude 等 LLM 的提示词模板与 Agent 技能合集**
 

@@ -1,6 +1,6 @@
 # Amery2010/open-builder
 
-⭐ 118 · TypeScript · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/Amery2010/open-builder) · [官网](https://builder.u14.app) · 个人维护 · 中文 README
+⭐ 117 · TypeScript · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/Amery2010/open-builder) · [官网](https://builder.u14.app) · 个人维护 · 中文 README
 
 **开源 AI 网页应用生成器：对话式构建、编辑与预览**
 

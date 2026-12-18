@@ -1,6 +1,6 @@
 # Seren0721/Biaz
 
-⭐ 306 · Go · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Seren0721/Biaz) · 个人维护 · 中文 README
+⭐ 311 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Seren0721/Biaz) · 个人维护 · 中文 README
 
 **面向安全测试人员的 Android 应用与 API 本地审查工作台**
 

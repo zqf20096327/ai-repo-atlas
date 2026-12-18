@@ -1,6 +1,6 @@
 # ai-process/ktms
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ai-process/ktms) · [官网](https://ai-process.dev) · 组织维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ai-process/ktms) · [官网](https://ai-process.dev) · 组织维护
 
 **自托管 LLM 网关：统一端点、密钥托管与规则路由**
 

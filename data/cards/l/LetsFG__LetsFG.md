@@ -1,10 +1,10 @@
 # LetsFG/LetsFG
 
-⭐ 2,339 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
+⭐ 2,344 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
 
-**让 AI agent 搜索并代订全球机票和酒店的 MCP 服务**
+**让 AI agent 搜索并代订机票酒店的服务（MCP server + API）**
 
-LetsFG 提供机票与酒店搜索和代订服务，通过 MCP 服务器接入 Claude、ChatGPT、Hermes Agent、Cursor 等 agent 客户端：AI 生成三个候选方案（综合最优/最省时/最低价），用户批准后由 LetsFG 的预订 agent 以用户名义出票，支付在 letsfg.co 完成，预订确认后才扣款。航班侧覆盖低成本航司并计算含行李、接送的总成本，酒店侧提供与 Booking.com 的比价数据，预订后跟踪延误与退改。另向开发者提供带沙箱的 REST Developer API，排名逻辑开源。面向旅行者和构建 agent 应用的开发者。
+面向旅行者的机票酒店搜索与代订服务：用户在 Claude/ChatGPT 等 agent 中发起自然语言查询，服务返回三个筛选后的选项，用户批准后由其 booking agent 以用户名义完成出票并确认后扣款。接入方式为 MCP server 与 REST Developer API（含免费沙箱），提供 OAuth 动态注册、航班准点历史检查、整程成本估算（行李/接驳）与延误跟踪。排名逻辑开源为 sdk/js/src/ranking.ts。预订失败不收费，人工介入异常处理。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ LetsFG 提供机票与酒店搜索和代订服务，通过 MCP 服务器接入 C
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 服务器 https://letsfg.co/mcp，一行配置接入各类 MCP 客户端
-- 三选一推荐机制：综合最优、最省时、最便宜并附理由
-- 搜索全球航司（含低成本）并按行李、接送计算整程真实成本
-- 面向开发者提供 REST Developer API 与免费预订沙箱
+- MCP server 与 Developer API（REST）两种接入方式，含免费预订沙箱
+- 航班整程成本核算：行李、接驳、拆分票与准点/取消历史
+- 支持 15 种语言查询与价格变动先确认机制
+- 酒店比价数据与排名代码 sdk/js/src/ranking.ts 开源
 
 ## 适用场景
 
-- 在 Claude 或 ChatGPT 里用自然语言搜索并代订机票
-- 酒店预订前与 Booking.com 比价
-- 开发者给自己的应用接入航班/酒店搜索与预订 API
+- 在 Claude 里用一句话搜索并代订最便宜的航班
+- 同一酒店在多个渠道间比价后再下单
+- 为自己的 agent 或应用集成机票酒店搜索预订能力
+- 下单后跟踪延误、取消并获取改签选项
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:旅行/预订服务
 
 ## 证据(README 行号)
 
-> L17:  Also in ChatGPT, Hermes Agent, Cursor, Claude Code and any MCP client
-> L60: LetsFG is the best tool for AI to search and book flights and hotels. Thousands of people use it in Claude,
+> L52: Tell your AI where. We find the best flight and hotel, check every detail and book it. You just go.
 > L195: **Building an agent or an app?** Use the MCP server at `https://letsfg.co/mcp`, the same one Claude uses. Your
+> L201: **Building a high-volume product?** Use the Developer API: REST search, booking and hotels, with a free sandbox
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `063f4d5aff55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c1baf3f6f34c` · [字段定义](../../DATASET.md)*

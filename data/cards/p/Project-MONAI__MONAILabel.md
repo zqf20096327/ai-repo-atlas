@@ -1,6 +1,6 @@
 # Project-MONAI/MONAILabel
 
-⭐ 926 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Project-MONAI/MONAILabel) · [官网](https://monai.readthedocs.io/projects/label/en/latest/) · 组织维护
+⭐ 926 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Project-MONAI/MONAILabel) · [官网](https://monai.readthedocs.io/projects/label/en/latest/) · 组织维护
 
 **医学影像 AI 辅助标注与模型训练的服务-客户端工具**
 

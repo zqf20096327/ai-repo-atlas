@@ -1,6 +1,6 @@
 # humanspeak/svelte-markdown
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/humanspeak/svelte-markdown) · [官网](https://markdown.svelte.page) · 组织维护
+⭐ 147 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/humanspeak/svelte-markdown) · [官网](https://markdown.svelte.page) · 组织维护
 
 **Svelte 5 的 Markdown/HTML 渲染组件，面向 AI agent 流式输出**
 

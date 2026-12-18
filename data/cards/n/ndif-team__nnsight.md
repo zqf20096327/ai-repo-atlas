@@ -1,6 +1,6 @@
 # ndif-team/nnsight
 
-⭐ 1,195 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ndif-team/nnsight) · [官网](https://nnsight.net/) · 组织维护
+⭐ 1,198 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ndif-team/nnsight) · [官网](https://nnsight.net/) · 组织维护
 
 **为研究人员提供模型内部状态解释与干预的 Python 库**
 

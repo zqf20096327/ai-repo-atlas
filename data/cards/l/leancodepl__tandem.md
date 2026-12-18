@@ -1,6 +1,6 @@
 # leancodepl/tandem
 
-⭐ 15 · Dart · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/leancodepl/tandem) · [官网](https://pub.dev/packages/tandem) · 组织维护
+⭐ 15 · Dart · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/leancodepl/tandem) · [官网](https://pub.dev/packages/tandem) · 组织维护
 
 **Flutter 包：让 AI agent 与用户在同一屏幕协作操作应用**
 

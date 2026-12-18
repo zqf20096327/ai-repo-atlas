@@ -1,6 +1,6 @@
 # Scottcjn/power8-projects
 
-⭐ 56 · Shell · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/power8-projects) · [官网](https://rustchain.org) · 个人维护
+⭐ 55 · Shell · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/power8-projects) · [官网](https://rustchain.org) · 个人维护
 
 **面向 POWER8 等 CPU 的多架构 Linux 发行版，预装 AI 推理工具**
 

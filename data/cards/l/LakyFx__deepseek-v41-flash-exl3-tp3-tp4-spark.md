@@ -1,6 +1,6 @@
 # LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark) · 个人维护
 
 **在 3-4 台 DGX Spark 上运行 DeepSeek 1017 EXL3 的推理配方与基准仓库**
 

@@ -1,6 +1,6 @@
 # alirezariahi/dirouter
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/alirezariahi/dirouter) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/alirezariahi/dirouter) · 个人维护 · 中文 README
 
 **自托管 LLM 网关：多提供商路由、回退、限流与用量计费**
 

@@ -1,6 +1,6 @@
 # sQUlearn/squlearn
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/sQUlearn/squlearn) · [官网](https://squlearn.github.io) · 组织维护
+⭐ 107 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sQUlearn/squlearn) · [官网](https://squlearn.github.io) · 组织维护
 
 **面向 NISQ 量子机器学习的 Python 库，兼容 scikit-learn 接口**
 

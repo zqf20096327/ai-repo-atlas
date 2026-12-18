@@ -1,6 +1,6 @@
 # meshy-dev/meshy-3d-agent
 
-⭐ 167 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/meshy-dev/meshy-3d-agent) · 组织维护
+⭐ 169 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/meshy-dev/meshy-3d-agent) · 组织维护
 
 **为 agent 提供 Meshy 3D 生成与 3D 打印技能集**
 

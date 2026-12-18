@@ -1,10 +1,10 @@
 # modelsphere/modelsphere
 
-⭐ 674 · Shell · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
+⭐ 675 · Shell · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
 
-**面向企业的开源 LLM 推理服务基础设施平台**
+**面向企业的 LLM 推理部署与运维平台**
 
-运行在 Kubernetes 上的 LLM 推理基础设施，覆盖部署、路由、扩缩容与可观测性。组件包括 OpenAI 兼容入口 higress、会话亲和路由 llm-openresty、前缀匹配路由 CART、基于 KV 缓存压力与队列深度等信号的自动扩缩 llm-operator、卡死检测 sidecar hang-watcher，以及 sglang/vllm 的 Helm 图表与社区门户 console。支持 NVIDIA GPU 与华为昇腾等异构加速器，提供 Docker 无 Kubernetes 部署路径与离线安装文档。
+ModelSphere 是一个开源 LLM 推理基础设施，在 Kubernetes 上部署和运维模型服务：通过 helmfile 安装路由层、自动伸缩组件与 sglang/vllm 引擎 charts，支持基于 TTFT 等实时指标的动态限流、Prefill/Decode 分离、L3 KV cache 共享、生成中断恢复与空闲算力 AutoTune。适配 NVIDIA GPU、华为昇腾等异构加速器，提供 GUI 控制台部署模型，并支持 Docker 无 Kubernetes 部署路径与离线安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 基于 TTFT、输出速度等实时指标的动态限流
-- Prefill/Decode 分离与统一 L3 KV 缓存池架构
-- 服务中断时将请求迁移至健康实例并续写
-- 支持 NVIDIA GPU、昇腾等多类加速器统一服务栈
+- 基于 TTFT/输出速度等服务质量指标的动态限流
+- Prefill/Decode 分离与统一 L3 KV cache 池
+- 生成中断时迁移请求到健康实例并续写
+- 覆盖 NVIDIA GPU、华为昇腾、Iluvatar CoreX 等异构加速器
 
 ## 适用场景
 
-- 在 Kubernetes 集群上部署和管理多模型推理服务
-- 混合 NVIDIA 与昇腾环境的统一模型服务
-- 需要按服务质量动态限流与自动扩缩的推理平台
+- 在 Kubernetes 集群上生产化部署和扩缩 LLM 服务
+- 混合使用 NVIDIA GPU 与昇腾加速器统一推理运维
+- 通过控制台一键部署新发布模型
+- 离线/内网环境部署 LLM 服务
 
 ## 场景标签
 
-`推理引擎` `LLM 可观测性` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L13: ModelSphere is an open-source LLM inference platform designed to make production-grade model serving simple, effici
 > L23: - **Broad Heterogeneous Accelerator Support.** Provides a unified serving stack across NVIDIA GPUs, Huawei Ascend, 
-> L105: |sglang, vllm charts|The engine binaries are upstream; the charts are what makes them serve: shutdown that drains 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `6ba10005b5dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `57fa0d6f3ba5` · [字段定义](../../DATASET.md)*

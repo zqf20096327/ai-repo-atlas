@@ -1,6 +1,6 @@
 # maruakshay/miii-cli
 
-⭐ 45 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/maruakshay/miii-cli) · [官网](https://miii.in/) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/maruakshay/miii-cli) · [官网](https://miii.in/) · 个人维护
 
 **开发者终端 AI 编码 agent：规划、编辑、运行、测试代码**
 

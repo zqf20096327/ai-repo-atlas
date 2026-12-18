@@ -1,6 +1,6 @@
 # sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era
 
-⭐ 20 · 推送 2026-12-16 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 27 · 推送 2026-12-16 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手的 CoreGold 虚拟卡使用教程（USDT 充值开卡）**
 

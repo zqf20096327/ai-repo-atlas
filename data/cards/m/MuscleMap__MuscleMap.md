@@ -1,6 +1,6 @@
 # MuscleMap/MuscleMap
 
-⭐ 154 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MuscleMap/MuscleMap) · [官网](https://musclemap.github.io/MuscleMap/) · 组织维护
+⭐ 155 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MuscleMap/MuscleMap) · [官网](https://musclemap.github.io/MuscleMap/) · 组织维护
 
 **面向科研人员的全身肌肉 MRI/CT 自动分割与指标提取工具箱**
 

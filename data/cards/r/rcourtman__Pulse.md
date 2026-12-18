@@ -1,6 +1,6 @@
 # rcourtman/Pulse
 
-⭐ 7,365 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rcourtman/Pulse) · [官网](https://pulserelay.pro) · 个人维护
+⭐ 7,372 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rcourtman/Pulse) · [官网](https://pulserelay.pro) · 个人维护
 
 **面向 Proxmox 等自托管基础设施的实时监控告警面板**
 

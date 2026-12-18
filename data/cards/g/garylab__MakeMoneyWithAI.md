@@ -1,10 +1,10 @@
 # garylab/MakeMoneyWithAI
 
-⭐ 1,325 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
+⭐ 1,335 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
 
-**可变现开源 AI 项目策展清单（54 个项目）**
+**为想用开源 AI 项目变现的人整理的工具清单（53 项）**
 
-以表格形式收录 54 个开源 AI 项目，每条附 star 数与该项目的变现思路（SaaS、自动化服务、内容生成、咨询等），覆盖 agent 框架、工作流平台、图像/视频/语音生成、爬虫、RAG、LLM 推理等类别。README 含 MIT 许可声明，条目含 GitHub stars/forks/issues/last commit 元信息位。本体为清单类资源，不含自身安装与运行说明。
+以表格形式收录 53 个开源 AI 项目，每条附 GitHub stars 与一段变现途径说明，涵盖 agent 框架、工作流平台、本地推理、图像/语音生成、爬虫、RAG 等类别。README 未提供安装步骤或代码，仅为清单+描述；说明各项目可用于自动化服务、SaaS、内容生成、API 集成等收入方向。License 标注为 MIT。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录 54 个开源 AI 项目并逐条给出变现路径描述
-- 条目按编号组织，含 star 数与项目一句话说明
-- 覆盖 agent、工作流、图像/视频/语音、爬虫、RAG、推理服务等多类别
+- 收录 53 个开源 AI 项目并附 stars 与变现说明
+- 类别覆盖 agent、工作流、本地 LLM 推理、图像/语音、爬虫、RAG
+- MIT 许可
 
 ## 适用场景
 
-- 浏览有哪些开源 AI 项目及其商业化方向
-- 为选择开源 AI 技术栈收集候选项目名单
-- 按类别（爬虫/语音/视频/RAG 等）检索项目
+- 浏览有哪些可商用的开源 AI 项目
+- 为变现方向寻找合适的开源工具
+- 了解各类 AI 项目的热度（stars）
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `78e0fbd2335b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5e861dd19d71` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # margelo/ai-chat-demo
 
-⭐ 193 · TypeScript · 推送 2026-08-05 · [GitHub](https://github.com/margelo/ai-chat-demo) · [官网](https://margelo.com/blog/building-native-llm-chat-app-with-rag) · 组织维护
+⭐ 195 · TypeScript · 推送 2026-08-05 · [GitHub](https://github.com/margelo/ai-chat-demo) · [官网](https://margelo.com/blog/building-native-llm-chat-app-with-rag) · 组织维护
 
 **React Native 的 ChatGPT 式移动聊天 demo，带 Margelo 知识库 RAG**
 

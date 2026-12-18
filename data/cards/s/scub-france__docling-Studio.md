@@ -1,6 +1,6 @@
 # scub-france/docling-Studio
 
-⭐ 285 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护
+⭐ 286 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护
 
 **PDF 结构化解析与检查工具，让 AI agent 按需读取并引用文档段落**
 

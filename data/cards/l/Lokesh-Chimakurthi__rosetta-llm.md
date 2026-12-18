@@ -1,6 +1,6 @@
 # Lokesh-Chimakurthi/rosetta-llm
 
-⭐ 13 · Python · 推送 2026-12-13 · [GitHub](https://github.com/Lokesh-Chimakurthi/rosetta-llm) · [官网](https://pypi.org/project/rosetta-llm/) · 个人维护
+⭐ 13 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Lokesh-Chimakurthi/rosetta-llm) · [官网](https://pypi.org/project/rosetta-llm/) · 个人维护
 
 **多格式 LLM API 翻译代理网关，兼容 Claude Code**
 

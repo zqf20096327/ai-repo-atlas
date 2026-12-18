@@ -1,10 +1,10 @@
 # martian56/redcell
 
-⭐ 524 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/martian56/redcell) · 个人维护
+⭐ 526 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**AI agent 在 Kali 容器中端到端执行渗透测试并生成报告**
+**AI agent 平台：在 Kali 容器内自主完成渗透测试并生成报告**
 
-面向授权安全测试者的多 agent 渗透测试平台：orchestrator 通过 LangGraph plan/act 循环规划任务，executor agent 在 Kali 容器内运行 nmap、nuclei、Metasploit 等真实工具，记录 hosts、漏洞与 findings。操作员通过 React 控制台以聊天驱动运行、查看实时 agent 浏览器与 reverse shell 终端，并支持 findings 人工核验去重。模型经 LiteLLM 可插拔，支持断点恢复，报告导出 PDF/JSON/SARIF。技术栈为 FastAPI + PostgreSQL + Redis + MinIO。
+REDCELL 编排一组 LLM agent 执行渗透测试：orchestrator 通过 LangGraph plan/act 循环分配目标，executor agent 在 Kali 容器内经 docker exec 运行 nmap、nuclei、Metasploit、sqlmap 等真实工具并记录发现；模型经 LiteLLM 可插拔，支持 OpenAI、Anthropic、DeepSeek、Ollama 等。操作台提供聊天驱动、agent 浏览器直播、reverse shell 终端、findings 分诊，报告由模型生成并导出 PDF/JSON/SARIF。运行按检查点续跑，可用 REDCELL_RUN_MODE=sim 干跑。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - LangGraph plan/act 多 agent 引擎，orchestrator 委派 executor 运行 shell 工具
-- Kali 容器内真实执行，支持 docker exec 本地或 SSH 远程服务器
-- LiteLLM 模型可插拔（OpenAI/Anthropic/Google/DeepSeek/Ollama 等），运行中途 checkpoint 恢复
-- findings 三角验证/去重，报告导出 PDF、JSON、SARIF
+- 工具经 docker exec 在 Kali 容器内真实执行，支持本地或 SSH 远程服务器
+- 模型经 LiteLLM 可插拔，每个 run 带检查点可崩溃续跑
+- 报告导出 PDF/JSON/SARIF，代码扫描会话可将发现映射到文件与行
 
 ## 适用场景
 
-- 对自己的系统或实验环境执行授权的自动化渗透测试
-- 用 DVWA、Juice Shop、WebGoat 等靶场练习
+- 对自有系统或授权范围执行端到端渗透测试
+- 用 DVWA、Juice Shop、WebGoat 等本地靶场练习
 - 对公开 git 仓库或本地目录做源码安全审查
-- 生成带执行摘要与修复建议的渗透测试报告
+- 生成含执行摘要与修复建议的渗透测试报告
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `408ee5220ca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `43db776a124e` · [字段定义](../../DATASET.md)*

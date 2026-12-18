@@ -1,6 +1,6 @@
 # Jane-o-O-o-O/grok-build-desktop
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/Jane-o-O-o-O/grok-build-desktop) · [官网](https://github.com/Jane-o-O-o-O/grok-build-desktop/releases/latest) · 个人维护 · 中文 README
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/Jane-o-O-o-O/grok-build-desktop) · [官网](https://github.com/Jane-o-O-o-O/grok-build-desktop/releases/latest) · 个人维护 · 中文 README
 
 **xAI Grok Build / grok CLI 的开源 Electron 桌面客户端**
 

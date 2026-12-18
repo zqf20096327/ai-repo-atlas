@@ -1,6 +1,6 @@
 # nicholasglazer/gnosis-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/nicholasglazer/gnosis-mcp) · [官网](https://gnosismcp.com) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/nicholasglazer/gnosis-mcp) · [官网](https://gnosismcp.com) · 个人维护
 
 **零配置的本地文档搜索 MCP 服务器，供 AI agent 检索自有文档**
 

@@ -1,6 +1,6 @@
 # Ian-Tharp/CORE
 
-⭐ 17 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Ian-Tharp/CORE) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Ian-Tharp/CORE) · 个人维护
 
 **自托管多智能体编排平台：认知流水线与桌面 UI**
 

@@ -1,6 +1,6 @@
 # advenimus/conduit-desktop
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
 
 **供 AI agent（Claude Code/Codex）驱动的跨平台远程连接管理器**
 

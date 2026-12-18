@@ -1,10 +1,10 @@
 # mflux-community/mflux
 
-⭐ 2,740 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
+⭐ 2,747 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
 
-**Mac 本地运行的 MLX 生成图像/视频模型集合**
+**Mac 本地原生 MLX 运行多种开源图像生成模型**
 
-将 Huggingface Diffusers/Transformers 中的多个生成图像模型从零移植为 Apple MLX 原生实现，以 CLI 与 Python API 提供文本生成图像、图像编辑、LoRA 微调、ControlNet、放大与深度估计等功能，支持量化、本地模型加载与多 LoRA。面向在 Mac 上本地运行这些模型的用户；通过 uv 安装，也提供 DGX/NVIDIA 的安装路径，模型权重首次运行时自动下载。
+将多个 Hugging Face Diffusers/Transformers 生态的生成图像模型逐行移植为 Apple MLX 原生实现，全部从零编写、仅复用 Transformers 的 tokenizer。提供 CLI（uv tool 安装）与 Python API，支持文生图、图生图、LoRA 微调与多 LoRA、ControlNet、图像编辑、放大、深度估计等功能，并支持量化与本地模型加载。另设 mflux.web 命名空间包机制供第三方构建 UI，mflux.extras 提供可选插件扩展。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多模型家族的 MLX 从零实现（Z-Image、FLUX.2、Qwen Image 等）
-- 支持 LoRA/LyCORIS、ControlNet、inpainting、放大与深度图提取
-- 提供 CLI 与 Python API，支持量化与本地模型加载
-- mflux.web 命名空间与 mflux.extras 插件扩展机制
+- 支持 20+ 模型家族（FLUX.1/.2、Z-Image、Qwen Image、SeedVR2、Depth Pro 等）的 MLX 原生实现
+- LoRA 多加载、LyCORIS LoKr、LoRA 微调训练支持
+- ControlNet、深度条件、inpainting、放大与多图编辑
+- 量化、本地模型加载与 Apple M1 系列 GPU Float16 计算
 
 ## 适用场景
 
-- 在 Mac 上本地生成图像而不依赖云端服务
-- 对扩散模型做 LoRA 微调训练
-- 做图像编辑、inpainting 与放大处理
-- 基于 mflux.web 或插件构建自己的 UI/API
+- 在 Mac 上无需 GPU 服务器本地生成图像
+- 为图像生成模型做 LoRA 微调训练
+- 对图像做深度估计或放大处理
+- 基于 mflux.web 命名空间构建自己的图像生成 UI
 
 ## 场景标签
 
-`图像生成` `微调` `模型量化` · 领域:内容生成
+`图像生成` `微调` `模型量化` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10: Run the latest state-of-the-art generative image models locally on your Mac in native MLX!
 > L16: MFLUX is a line-by-line MLX port of several state-of-the-art generative image models from the Huggingface Diffusers
+> L85: |Z-Image|Nov 2025|6B|Distilled & Base|Yes|Fast, small, very good quality and realism.|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e08a2113bc7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a11f40aaedea` · [字段定义](../../DATASET.md)*

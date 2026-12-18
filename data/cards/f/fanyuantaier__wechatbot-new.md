@@ -1,6 +1,6 @@
 # fanyuantaier/wechatbot-new
 
-⭐ 129 · HTML · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/fanyuantaier/wechatbot-new) · [官网](https://pypi.org/project/wechatbot-new/) · 个人维护 · 中文 README
+⭐ 131 · HTML · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/fanyuantaier/wechatbot-new) · [官网](https://pypi.org/project/wechatbot-new/) · 个人维护 · 中文 README
 
 **微信聊天机器人：接入 LLM 自动收发拟人化消息**
 

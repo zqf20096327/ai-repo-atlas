@@ -1,6 +1,6 @@
 # stufently/gpt-web-gateway
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护
 
 **把 ChatGPT 网页会话封装成 OpenAI 兼容 API 的自托管网关**
 

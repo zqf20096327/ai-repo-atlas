@@ -1,6 +1,6 @@
 # kac89/vulnrepo
 
-⭐ 591 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kac89/vulnrepo) · [官网](https://vulnrepo.com) · 个人维护
+⭐ 591 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kac89/vulnrepo) · [官网](https://vulnrepo.com) · 个人维护
 
 **面向安全人员的端到端加密漏洞报告生成与管理工具**
 

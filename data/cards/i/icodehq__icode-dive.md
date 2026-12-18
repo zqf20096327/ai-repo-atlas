@@ -1,44 +1,44 @@
 # icodehq/icode-dive
 
-⭐ 536 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
+⭐ 561 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
-**语音驱动的开源桌面操作编排器，可调起多款编码 Agent**
+**语音优先的桌面操作编排工具：用语音驱动桌面动作与编码 Agent**
 
-开源语音优先的 computer-use 框架：浮动 Dive Bar、Console 工作区、目标锚定 Overlay 与 Confirm Pill，由 Go sidecar 提供桌面桥接、策略与 JSON-RPC。单个 realtime 模型（Qwen-Omni-Realtime 或 Gemini Live）在同一会话内处理麦克风音频、屏幕帧与工具调用；有副作用操作经 dry-run/review/auto 策略与审批流程，历史以 JSONL 本地记录并可逐步回放。可在同一循环内调起 Claude Code、Codex、Gemini CLI 等编码 Agent。Electron 仅作 UI 壳，无账号与遥测。
+开源的语音优先 computer-use harness，由浮动 Dive Bar、Console 工作区、目标 Overlay 和 Confirm Pill 组成，运行时逻辑位于 Go sidecar（JSON-RPC 2.0 over NDJSON），Electron 仅作 UI 壳。单个 realtime 模型（Qwen-Omni-Realtime 或 Gemini Live）在同一会话处理麦克风音频、屏幕帧与工具调用；默认只捕获活动窗口，副作用操作经 dry-run/review/auto 策略与批准流程，历史以 JSONL 本地记录并可回放；无账号与遥测，API key 经 OS 安全存储加密。v0.3.13 已移除 whisper.cpp 与文本规划模型路径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 realtime 模型端到端处理语音、屏幕帧与工具调用
-- dry-run/review/auto 三档策略与目标锚定的 Confirm Pill 审批
-- 一次语音调用可在同一循环内路由到桌面操作或多款编码 Agent
-- 本地 JSONL 历史记录与仅渲染层的会话回放
+- 单 realtime 模型端到端处理语音、屏幕帧与工具调用
+- 副作用操作支持 dry-run/review/auto 策略与目标锚定批准（Confirm Pill）
+- 本地 JSONL 运行历史、步骤化回放且回放不执行任何操作
+- 同一语音循环可调用 Claude Code、Codex、Gemini CLI 等编码 Agent
 
 ## 适用场景
 
-- 用语音指挥桌面点击、输入等操作并逐步审批
-- 在同一个语音循环里把编码任务派给 Claude Code/Codex 等 Agent
-- 需要带审计日志与回放的可追溯自动化执行
+- 用语音指令让工具代替我点击、输入完成桌面任务
+- 在编码 Agent 执行任务时用语音下达并审批操作
+- 需要本地记录并逐步回放审查自动化操作过程
 
 ## 场景标签
 
-`GUI 自动化` `编码 Agent` `语音 Agent` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L73: **Say it. Dive does it.** iCode Dive is an open-source, voice-first computer-use harness: a floating Dive Bar, an o
-> L77: **Status: v0.3.2.** iCode Dive is a realtime-only computer-use harness: one realtime model (Qwen-Omni-Realtime or G
+> L77: **Status: v0.3.13.** iCode Dive is a realtime-only computer-use harness: one realtime model (Qwen-Omni-Realtime or 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8d81840893a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f0443dcc6f91` · [字段定义](../../DATASET.md)*

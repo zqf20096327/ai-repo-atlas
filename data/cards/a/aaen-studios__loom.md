@@ -1,6 +1,6 @@
 # aaen-studios/loom
 
-⭐ 10 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aaen-studios/loom) · [官网](https://loom.rip) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aaen-studios/loom) · [官网](https://loom.rip) · 组织维护
 
 **自托管应用：在电脑与手机上与自己的 AI agents 对话**
 

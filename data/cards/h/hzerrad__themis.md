@@ -1,6 +1,6 @@
 # hzerrad/themis
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/hzerrad/themis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 提议的 Kubernetes 修复提供治理与审批的引擎**
 
@@ -11,7 +11,7 @@ Themis 将 Kubernetes 告警转为事件，从集群收集证据，并对修复�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

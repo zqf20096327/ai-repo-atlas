@@ -1,6 +1,6 @@
 # LeDat98/NexusRAG
 
-⭐ 540 · Python · 推送 2026-12-12 · [GitHub](https://github.com/LeDat98/NexusRAG) · 个人维护
+⭐ 540 · Python · 推送 2026-12-18 · [GitHub](https://github.com/LeDat98/NexusRAG) · 个人维护
 
 **面向文档知识库的混合 RAG 系统：上传文档，获得带引用的回答**
 

@@ -1,6 +1,6 @@
 # kubernetes-sigs/agent-sandbox
 
-⭐ 4,943 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kubernetes-sigs/agent-sandbox) · [官网](https://agent-sandbox.sigs.k8s.io) · 组织维护
+⭐ 4,949 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kubernetes-sigs/agent-sandbox) · [官网](https://agent-sandbox.sigs.k8s.io) · 组织维护
 
 **给开发者提供管理 AI agent 隔离运行环境的 Kubernetes 沙箱编排器**
 

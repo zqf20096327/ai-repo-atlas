@@ -1,6 +1,6 @@
 # lobu-ai/lobu
 
-⭐ 243 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
+⭐ 243 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
 
 **给企业与个人 agent 提供共享记忆与受管数据层的开源平台**
 

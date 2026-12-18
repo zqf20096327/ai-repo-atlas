@@ -1,6 +1,6 @@
 # DTUComputeStatisticsAndDataAnalysis/MBPLS
 
-⭐ 33 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/DTUComputeStatisticsAndDataAnalysis/MBPLS) · [官网](https://mbpls.readthedocs.io) · 组织维护
+⭐ 33 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/DTUComputeStatisticsAndDataAnalysis/MBPLS) · [官网](https://mbpls.readthedocs.io) · 组织维护
 
 **供数据科学家做多块 PLS 回归预测建模的 Python 包**
 

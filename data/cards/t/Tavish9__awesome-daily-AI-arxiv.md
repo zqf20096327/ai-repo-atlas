@@ -1,6 +1,6 @@
 # Tavish9/awesome-daily-AI-arxiv
 
-⭐ 128 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tavish9/awesome-daily-AI-arxiv) · 个人维护
+⭐ 128 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Tavish9/awesome-daily-AI-arxiv) · 个人维护
 
 **每日 arXiv AI 论文摘要清单：按领域分类追踪研究动态**
 

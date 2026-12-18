@@ -1,10 +1,10 @@
 # autowarefoundation/vision_pilot
 
-⭐ 944 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/autowarefoundation/vision_pilot) · [官网](https://autoware.org/) · 组织维护
+⭐ 945 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/autowarefoundation/vision_pilot) · [官网](https://autoware.org/) · 组织维护
 
-**面向车企与开发者的开源 L2 级端到端 AI 辅助驾驶栈**
+**开源端到端 AI 驱动的 L2 ADAS 驾驶辅助栈**
 
-由 Autoware Foundation 提供的开源 L2 ADAS 软件栈，包含 ACC、FCW、AEB、LKAS、LDW、ISA 与单车道高速公路 Autopilot 等功能实现。核心采用混合端到端 AI 架构，并行运行感知模型与端到端模型，内置 AutoSpeed、AutoSteer、AutoDrive 三个开源模型及权重，无需高精地图即可实时循线行驶。以 C++/CMake 构建，支持 CPU 或 NVIDIA GPU（CUDA/TensorRT）推理，可选 ROS 2 接口，提供源码构建、预编译 DEB 包与 Docker 三种运行方式，Apache 2.0 许可。
+由 Autoware Foundation 发布的 L2 级驾驶辅助（ADAS）开源软件栈，采用混合端到端 AI 架构：感知模型（AutoSpeed）与端到端模型（AutoSteer、AutoDrive）并行处理，支持 ACC、FCW、AEB、LKAS、LDW、ISA 及单车道免手扶高速 Autopilot。仅需单个前视单目摄像头（52–55° 水平 FOV、1–2MP），不依赖高精地图。提供 ONNX Runtime 推理，CPU/GPU/ROS 2 三条构建路线，附 Apache 2.0 许可与 AI 模型权重。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 混合端到端 AI 架构：感知模型与端到端模型并行处理
-- 内置 AutoSpeed/AutoSteer/AutoDrive 三个开源模型及权重
-- 无高精地图的 mapless 模式实时循线
-- 单目前视摄像头（52-55° 水平 FOV、1-2MP）即可运行
+- 混合端到端 AI 架构：三个开源模型 AutoSpeed/AutoSteer/AutoDrive
+- 单目前视摄像头即可运行，无高精地图依赖
+- CPU/GPU/ROS 2 三条构建路线，含预构建 DEB 包与 Docker 容器
+- Apache 2.0 许可并开放 AI 模型权重
 
 ## 适用场景
 
-- 为量产乘用车集成入门级 L2 辅助驾驶功能
-- 在开放数据视频上做开环场景测试与可视化评估
-- 扩展到巴士、卡车等运输物流场景
-- 基于 ROS 2 接口做自动驾驶研究与开发
+- 为量产乘用车集成入门级 L2 驾驶辅助功能
+- 在测试数据视频上做开环场景验证与可视化
+- 面向客车、卡车的运输物流场景适配
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L51: We utilize a **Hybrid End-to-End AI Architecture** as the core of Vision Pilot in which data is processed in parall
 > L56: 1. AutoSpeed - Closest in-path object detection
-> L63: **Vision Pilot does not require 3D high definition maps** and operates in a 'mapless' mode to follow the road in
+> L29: We offer the complete codebase as free and fully open-source, including AI model weights to help democratize access
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `9dbb8cfb9c8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5fc1e6e2d687` · [字段定义](../../DATASET.md)*

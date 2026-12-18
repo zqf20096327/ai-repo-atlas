@@ -1,6 +1,6 @@
 # cosmicjs/cosmic-sdk-js
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cosmicjs/cosmic-sdk-js) · [官网](https://www.cosmicjs.com/docs) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cosmicjs/cosmic-sdk-js) · [官网](https://www.cosmicjs.com/docs) · 组织维护
 
 **Cosmic 无头 CMS 的官方 JavaScript SDK，取内容、管媒体并调用 AI 生成**
 

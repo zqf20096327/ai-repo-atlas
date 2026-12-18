@@ -1,6 +1,6 @@
 # lemconn/openlynx
 
-⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lemconn/openlynx) · 个人维护 · 中文 README
+⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lemconn/openlynx) · 个人维护 · 中文 README
 
 **自托管 LLM 与 MCP 网关：让各类客户端接入任意模型提供商**
 

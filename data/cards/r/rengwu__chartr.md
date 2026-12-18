@@ -1,6 +1,6 @@
 # rengwu/chartr
 
-⭐ 356 · Rust · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/rengwu/chartr) · [官网](https://chartr.dev) · 个人维护
+⭐ 356 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/rengwu/chartr) · [官网](https://chartr.dev) · 个人维护
 
 **面向开发者的终端优先 agentic 工作区，用空间组织终端与 agent**
 

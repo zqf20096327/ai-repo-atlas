@@ -1,6 +1,6 @@
 # birdnet-team/BirdBox
 
-⭐ 52 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
+⭐ 52 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
 
 **给声学研究者：用目标检测模型识别音频中的鸟鸣**
 

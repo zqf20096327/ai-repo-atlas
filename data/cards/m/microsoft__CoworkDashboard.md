@@ -1,6 +1,6 @@
 # microsoft/CoworkDashboard
 
-⭐ 15 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/CoworkDashboard) · [官网](https://aka.ms/CoworkDashboard) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/CoworkDashboard) · [官网](https://aka.ms/CoworkDashboard) · 组织维护
 
 **Copilot Cowork 技能对：把团队省时数据汇成匿名 ROI 报表**
 

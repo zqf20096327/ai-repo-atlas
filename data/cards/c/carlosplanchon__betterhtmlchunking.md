@@ -1,6 +1,6 @@
 # carlosplanchon/betterhtmlchunking
 
-⭐ 57 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/carlosplanchon/betterhtmlchunking) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/carlosplanchon/betterhtmlchunking) · 个人维护
 
 **给开发者把 HTML 按 DOM 结构切成尺寸受限的语义块**
 

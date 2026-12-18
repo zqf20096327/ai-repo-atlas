@@ -1,6 +1,6 @@
 # steve228uk/metro-mcp
 
-⭐ 89 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/steve228uk/metro-mcp) · [官网](https://metromcp.dev/) · 个人维护
+⭐ 90 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/steve228uk/metro-mcp) · [官网](https://metromcp.dev/) · 个人维护
 
 **面向 AI agent 的 React Native 运行时调试 MCP 服务器**
 

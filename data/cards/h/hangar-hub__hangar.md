@@ -1,6 +1,6 @@
 # hangar-hub/hangar
 
-⭐ 15 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/hangar-hub/hangar) · [官网](https://hangar.page) · 组织维护
+⭐ 16 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/hangar-hub/hangar) · [官网](https://hangar.page) · 组织维护
 
 **自托管模型与数据集仓库：私有 Hugging Face Hub 替代与镜像**
 

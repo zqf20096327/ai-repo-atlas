@@ -1,6 +1,6 @@
 # online-ml/river
 
-⭐ 6,149 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/online-ml/river) · [官网](https://riverml.xyz) · 组织维护
+⭐ 6,150 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/online-ml/river) · [官网](https://riverml.xyz) · 组织维护
 
 **Python 在线机器学习库：流式数据上逐样本训练与预测**
 

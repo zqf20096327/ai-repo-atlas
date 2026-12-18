@@ -1,6 +1,6 @@
 # AlysisAi/AlysisCode
 
-⭐ 246 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AlysisAi/AlysisCode) · [官网](https://alysiscode.com/) · 组织维护
+⭐ 245 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/AlysisAi/AlysisCode) · [官网](https://alysiscode.com/) · 组织维护
 
 **桌面 AI 助手：编码、文档与自动任务代理**
 

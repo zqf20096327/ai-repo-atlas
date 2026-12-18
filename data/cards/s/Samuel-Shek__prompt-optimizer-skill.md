@@ -1,6 +1,6 @@
 # Samuel-Shek/prompt-optimizer-skill
 
-⭐ 11 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Samuel-Shek/prompt-optimizer-skill) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Samuel-Shek/prompt-optimizer-skill) · 个人维护 · 中文 README
 
 **让任意 AI agent 把粗糙请求改写成可复制提示词的 Skill**
 

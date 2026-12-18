@@ -1,6 +1,6 @@
 # PrasannaPulakurthi/really-awesome-sfda
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/PrasannaPulakurthi/really-awesome-sfda) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/PrasannaPulakurthi/really-awesome-sfda) · 个人维护
 
 **面向研究者的源Free域适应论文清单：收录论文/代码/基准**
 

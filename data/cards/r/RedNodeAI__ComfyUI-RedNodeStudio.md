@@ -1,6 +1,6 @@
 # RedNodeAI/ComfyUI-RedNodeStudio
 
-⭐ 20 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/RedNodeAI/ComfyUI-RedNodeStudio) · [官网](https://civitai.red/user/RedNodeAI) · 个人维护
+⭐ 21 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/RedNodeAI/ComfyUI-RedNodeStudio) · [官网](https://civitai.red/user/RedNodeAI) · 个人维护
 
 **ComfyUI 图像全流程工作室节点包：单面板出图、编辑、上色与后期**
 

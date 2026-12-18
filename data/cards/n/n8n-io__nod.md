@@ -1,6 +1,6 @@
 # n8n-io/nod
 
-⭐ 7,679 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/n8n-io/nod) · [官网](https://nod.n8n.io/) · 组织维护
+⭐ 7,740 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/n8n-io/nod) · [官网](https://nod.n8n.io/) · 组织维护
 
 **本机运行的个人 AI 代理：代办真实网页任务，行动前先征得同意**
 

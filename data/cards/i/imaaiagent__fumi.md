@@ -1,6 +1,6 @@
 # imaaiagent/fumi
 
-⭐ 21 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/imaaiagent/fumi) · [官网](https://fumi.codes/) · 个人维护
+⭐ 22 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/imaaiagent/fumi) · [官网](https://fumi.codes/) · 个人维护
 
 **桌搭开源 AI 伙伴：ESP32-S3 实体电子宠物，可对话**
 

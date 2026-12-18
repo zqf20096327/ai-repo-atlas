@@ -1,6 +1,6 @@
 # BuFuuu/shiftgrid
 
-⭐ 50 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
 **给渗透测试 agent 提供结构化工作流的 harness**
 

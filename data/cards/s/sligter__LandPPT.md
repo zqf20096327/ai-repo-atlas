@@ -1,10 +1,10 @@
 # sligter/LandPPT
 
-⭐ 3,671 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 组织维护 · 中文 README
+⭐ 3,673 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 组织维护 · 中文 README
 
-**基于LLM的PPT生成平台：文档转可编辑演示文稿**
+**基于 LLM 的 PPT 生成平台：文档一键转演示文稿**
 
-FastAPI 构建的 Web 平台，将主题描述或 PDF/Word/Markdown 等文档经大纲生成、HTML 幻灯片产出、AI 配图、讲稿与讲解视频合成、多格式导出整合为一条工作流。支持按角色（大纲/幻灯片/讲稿）路由不同模型以控成本；本地默认 SQLite+内存缓存，一条命令试用；生产推荐 docker compose 编排 Web+Worker+PostgreSQL+Valkey+RustFS+PPTX 渲染器。基础生成至少需一个 AI Provider Key；图像服务默认关闭，旧版二进制 Office 格式不支持解析。
+面向需要制作演示文稿的用户，输入主题或上传 PDF/Word/Excel/PPT/Markdown/图片文档，按「大纲 → HTML 幻灯片 → 讲稿/配音 → 导出」工作流生成可编辑 PPT。支持多 AI 提供商与按角色路由模型，配图可来自本地图库、网络图库或 AI 生成，深度研究通过 Tavily/SearXNG 补充网络信息。本地默认 SQLite 一条命令试用，生产用 Docker Compose 编排 Web/Worker/PostgreSQL/Valkey/RustFS；提供 MCP、OpenAI 兼容与 REST API 自动化接口。基础生成必需至少一个 AI Provider Key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ FastAPI 构建的 Web 平台，将主题描述或 PDF/Word/Markdown 等文档经
 
 ## 能力要点
 
-- 主题/文档→大纲→HTML PPT→讲稿/讲解视频/多格式导出的完整工作流
-- 多 AI 提供商：OpenAI/Anthropic/Gemini/Azure 与 OpenAI 协议接口、Ollama 本地模型
-- 三源智能配图（本地图库/网络图库/AI 生成）与 Tavily+SearXNG 深度研究
-- OpenAI 兼容 API + REST API，API Key 鉴权，可接入 CI/脚本/n8n
+- 主题/文档到大纲再到 HTML PPT 的全流程生成，支持并行与快速模式模板包
+- 多 AI 提供商与按角色（大纲/幻灯片/编辑/讲稿）路由模型
+- 讲稿 + Edge-TTS 逐页讲解，可导出 1080p 讲解视频与 PDF/HTML/PPTX/图片/DOCX/Markdown 多格式
+- MCP（Streamable HTTP）、OpenAI 兼容 API 与 REST API 支持 Key 鉴权自动化
 
 ## 适用场景
 
-- 把报告或 Markdown 文档快速转成可编辑 PPT
-- 批量生成带讲稿和讲解视频的培训材料
-- 用 Ollama 在离线环境生成本地演示文稿
-- 通过 API 把 PPT 生成嵌入自动化流程
+- 把现有文档快速转成可编辑的演示文稿
+- 给项目汇报自动生成大纲、配图和逐页讲解音频
+- 通过 API/MCP 把 PPT 生成接入脚本或智能体工作流
+- 内网环境接 Ollama 本地模型离线生成 PPT
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ FastAPI 构建的 Web 平台，将主题描述或 PDF/Word/Markdown 等文档经
 ## 证据(README 行号)
 
 > L19: **一句话：** LandPPT 是基于大语言模型的智能演示文稿平台——输入主题或上传文档，自动生成可编辑的专业 PPT，并支持讲稿、讲解视频与多格式导出。
-> L43: LandPPT 将「写大纲 → 做版式 → 配图 → 写讲稿 → 导出」整合成一条 AI 工作流：
+> L45: 1. **输入**：主题描述，或 PDF / Word / Excel / PowerPoint / Markdown / 图片等文档
+> L56: ### 多 AI 提供商
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `019e8aa5bddb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5f14bd8ff9df` · [字段定义](../../DATASET.md)*

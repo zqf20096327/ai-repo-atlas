@@ -1,6 +1,6 @@
 # hermes-labs-ai/hermes-jailbench
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://github.com/hermes-labs-ai/hermes-jailbench/blob/main/docs/synthetic-release-decision.md) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://github.com/hermes-labs-ai/hermes-jailbench/blob/main/docs/synthetic-release-decision.md) · 组织维护
 
 **面向 LLM 端点的越狱回归基准：重放已知攻击并评分**
 

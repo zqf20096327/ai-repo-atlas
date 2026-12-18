@@ -1,6 +1,6 @@
 # sinespgit/mjsp_hermes
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/sinespgit/mjsp_hermes) · [官网](https://sinespgit.github.io/mjsp_hermes) · 组织维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/sinespgit/mjsp_hermes) · [官网](https://sinespgit.github.io/mjsp_hermes) · 组织维护
 
 **给应急呼叫中心：实时 VoIP 通话转写并提取关键信息**
 

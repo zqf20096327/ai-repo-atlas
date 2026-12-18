@@ -1,6 +1,6 @@
 # vortico/flama
 
-⭐ 306 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vortico/flama) · [官网](https://flama.dev) · 组织维护
+⭐ 307 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vortico/flama) · [官网](https://flama.dev) · 组织维护
 
 **把预测与生成模型打包为生产 API 的 Python 服务框架**
 

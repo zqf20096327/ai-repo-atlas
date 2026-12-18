@@ -1,6 +1,6 @@
 # neonwatty/machine-learning-refined
 
-⭐ 2,318 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/neonwatty/machine-learning-refined) · [官网](https://www.mlrefined.com/) · 组织维护
+⭐ 2,319 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/neonwatty/machine-learning-refined) · [官网](https://www.mlrefined.com/) · 组织维护
 
 **从零用 Python 学机器学习/深度学习/优化的配套教材资源库**
 

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HunyuanVideo-I2V
 
-⭐ 1,860 · Python · NOASSERTION · 推送 2026-04-07 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) · [官网](https://video.hunyuan.tencent.com/) · 组织维护 · 中文 README
+⭐ 1,861 · Python · NOASSERTION · 推送 2026-04-07 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) · [官网](https://video.hunyuan.tencent.com/) · 组织维护 · 中文 README
 
 **腾讯混元图生视频模型：基于参考图生成视频并支持 LoRA 定制训练**
 

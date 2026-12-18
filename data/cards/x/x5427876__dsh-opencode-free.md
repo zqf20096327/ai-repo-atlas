@@ -1,6 +1,6 @@
 # x5427876/dsh-opencode-free
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/x5427876/dsh-opencode-free) · [官网](https://www.npmjs.com/package/dsh-opencode-free) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/x5427876/dsh-opencode-free) · [官网](https://www.npmjs.com/package/dsh-opencode-free) · 个人维护
 
 **DSH 插件：匿名或带密钥使用 OpenCode Zen 免费模型**
 

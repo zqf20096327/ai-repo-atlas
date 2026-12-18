@@ -1,6 +1,6 @@
 # Alexey-Popov/awesome-ai-architect
 
-⭐ 260 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Alexey-Popov/awesome-ai-architect) · 个人维护
+⭐ 261 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Alexey-Popov/awesome-ai-architect) · 个人维护
 
 **面向解决方案架构师的 AI 系统设计学习资源清单**
 

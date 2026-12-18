@@ -1,6 +1,6 @@
 # alloy-ex/alloy
 
-⭐ 94 · Elixir · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alloy-ex/alloy) · [官网](https://alloylabs.dev) · 组织维护
+⭐ 95 · Elixir · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alloy-ex/alloy) · [官网](https://alloylabs.dev) · 组织维护
 
 **Elixir 开发者的极简 OTP 原生 agent 循环库**
 

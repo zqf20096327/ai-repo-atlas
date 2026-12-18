@@ -1,6 +1,6 @@
 # wycocoyu/cococv
 
-⭐ 193 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wycocoyu/cococv) · [官网](https://cococv.cn) · 个人维护 · 中文 README
+⭐ 195 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wycocoyu/cococv) · [官网](https://cococv.cn) · 个人维护 · 中文 README
 
 **给求职者用 AI 从简历材料生成可编辑的高清 LaTeX PDF 简历**
 

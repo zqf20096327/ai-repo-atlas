@@ -1,6 +1,6 @@
 # wdm0006/elote
 
-⭐ 36 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
 
 **统一 Python 接口下比较多种评分排序算法的库**
 

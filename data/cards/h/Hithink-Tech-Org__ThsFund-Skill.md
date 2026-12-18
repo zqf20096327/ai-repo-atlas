@@ -1,6 +1,6 @@
 # Hithink-Tech-Org/ThsFund-Skill
 
-⭐ 67 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Hithink-Tech-Org/ThsFund-Skill) · 组织维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Hithink-Tech-Org/ThsFund-Skill) · 组织维护 · 中文 README
 
 **同花顺爱基金官方交易 Skill：让 AI 查持仓、买卖基金**
 

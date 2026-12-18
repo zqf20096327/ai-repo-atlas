@@ -1,6 +1,6 @@
 # xieyuschen/gopls-mcp
 
-⭐ 61 · Go · BSD-3-Clause · 推送 2026-11-10 · [GitHub](https://github.com/xieyuschen/gopls-mcp) · [官网](https://gopls-mcp.org) · 个人维护
+⭐ 62 · Go · BSD-3-Clause · 推送 2026-11-10 · [GitHub](https://github.com/xieyuschen/gopls-mcp) · [官网](https://gopls-mcp.org) · 个人维护
 
 **为 AI 编码代理提供 Go 语义分析能力的 MCP 服务器**
 

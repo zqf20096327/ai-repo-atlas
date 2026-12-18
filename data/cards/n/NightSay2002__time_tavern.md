@@ -1,6 +1,6 @@
 # NightSay2002/time_tavern
 
-⭐ 13 · JavaScript · WTFPL · 推送 2026-12-11 · [GitHub](https://github.com/NightSay2002/time_tavern) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · WTFPL · 推送 2026-12-18 · [GitHub](https://github.com/NightSay2002/time_tavern) · 个人维护 · 中文 README
 
 **小白可用的本地角色对话工具，支持破甲与 QQ/Discord 聊天**
 

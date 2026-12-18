@@ -1,6 +1,6 @@
 # Johell1NS/browser-search
 
-⭐ 559 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
+⭐ 558 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
 
 **给 AI agent 提供自托管网页搜索与浏览能力的技能包**
 

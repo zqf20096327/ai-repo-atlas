@@ -1,6 +1,6 @@
 # PerryLink/dsh-lsp-actions
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness agent 接入真实语言服务器的 LSP 动作插件**
 

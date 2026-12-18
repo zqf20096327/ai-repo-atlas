@@ -1,6 +1,6 @@
 # MarcoYou/open-esg-korea
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MarcoYou/open-esg-korea) · [官网](https://github.com/MarcoYou/open-esg-korea/releases/latest) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MarcoYou/open-esg-korea) · [官网](https://github.com/MarcoYou/open-esg-korea/releases/latest) · 个人维护
 
 **让 AI 客户端用自然语言查询韩国上市公司 ESG 数据的 MCP 服务器**
 

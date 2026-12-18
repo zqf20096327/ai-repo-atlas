@@ -1,6 +1,6 @@
 # Anjos2/recursive-research
 
-⭐ 56 · MIT · 推送 2026-04-22 · [GitHub](https://github.com/Anjos2/recursive-research) · 个人维护 · 中文 README
+⭐ 57 · MIT · 推送 2026-04-22 · [GitHub](https://github.com/Anjos2/recursive-research) · 个人维护 · 中文 README
 
 **Claude Code 插件：跨领域递归式深度研究技能**
 

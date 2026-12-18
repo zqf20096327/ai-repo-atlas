@@ -1,6 +1,6 @@
 # A79-ai/ampup-memory
 
-⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
+⭐ 67 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
 
 **从成功运行中学习的 AI agent 记忆服务：给下次运行递建议**
 

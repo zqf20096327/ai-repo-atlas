@@ -1,6 +1,6 @@
 # GaurPeeyush/GoodFoods-Agent
 
-⭐ 23 · Python · 推送 2025-12-22 · [GitHub](https://github.com/GaurPeeyush/GoodFoods-Agent) · [官网](https://www.loom.com/share/ccc0c71369494d50b03bffd3359e5178) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对话式 AI 餐厅查询订位助手（OpenAI 函数调用）**
 

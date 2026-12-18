@@ -1,10 +1,10 @@
 # weavon/weavon
 
-⭐ 1,343 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 1,360 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**给文档转换用户的 Pandoc 单文件替代品，支持 56 入/83 出格式**
+**Pandoc 3.14 的单二进制替代品：56 输入/83 输出格式文档转换器**
 
-用 Rust 编写的单二进制文档转换与发布工具，可在兼容模式下作为 Pandoc 3.14 的替代运行（自述通过 67,041 项基准测试），原生模式提供内置 PDF 引擎（无需 TeX）、HTML 书籍、RAG 分块、语义 diff、Word 修订、邮件合并、MCP/HTTP 服务器、LSP 及 Lua/WASM 过滤器。安装途径覆盖安装脚本、Homebrew、Scoop、mise、deb/rpm、crates.io、GitHub Actions 与容器镜像；GNU Linux 预编译版要求 GLIBC 2.35+，另提供静态 musl 版本。
+用 Rust 编写的单二进制文档转换与发布工具，读取 56 种格式、写出 83 种格式，可按 Pandoc 3.14 兼容模式运行（67,041 项一致性测试全部通过）。原生模式提供无需 TeX 的内置 PDF 引擎、HTML 书籍、RAG 分块、语义 diff、Word redlines、邮件合并、MCP 与 HTTP 服务器、Lua 5.4 与沙箱 WASM 过滤器等。提供 macOS/Linux/Windows 预编译二进制、Homebrew/Scoop/mise/.deb/.rpm、cargo 安装、GitHub Actions 与 GHCR 容器镜像；源码构建需 Rust 1.88 与 C 编译器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 读取 56 种格式、写出 83 种格式（原生模式）
-- 内置 PDF 引擎，无需安装 TeX
-- 支持 Lua 5.4、JSON 与沙箱 WebAssembly 过滤器及 citeproc 引用处理
-- 提供 RAG 分块、MCP/HTTP 服务器与 LSP
+- 单二进制 10.19 MB，无需 TeX 的内置 PDF 引擎
+- 以 `pandoc` 名义或 `--compat=pandoc` 作为 Pandoc 3.14 替代运行
+- 原生功能：RAG 分块、语义 diff、Word redlines、MCP/HTTP 服务器、Lua 5.4 与沙箱 WASM 过滤器
+- 多渠道分发：安装脚本、Homebrew、Scoop、mise、deb/rpm、cargo、GitHub Actions、GHCR 容器
 
 ## 适用场景
 
-- 在已有 Pandoc 工作流中原样替换 pandoc 命令
-- Markdown/Word/LaTeX/PDF 等格式间批量转换与发布为 HTML 书籍
-- 为 RAG 流水线生成分块
-- 在 CI 或容器中转换文档并输出 PDF
+- 在现有 Pandoc/Quarto 工作流中原位替换文档转换步骤
+- Markdown/Word/HTML/LaTeX/PDF 等格式互转并直接产出 PDF
+- 为 LLM 管道把文档切分成 RAG 分块
+- CI 中通过容器镜像或 GitHub Action 批量构建文档
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L22: into each other, and it works as a drop-in replacement for Pandoc 3.14 . In
+> L20: Weavon is a fast, single-binary document converter and publishing tool written
+> L29: as `weavon` to unlock native features like a built-in PDF engine with no TeX,
 > L30: HTML books, RAG chunking, semantic diff and Word redlines, redaction, mail
-> L264: Weavon has two modes. The name of the program and the `--compat` option
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c7cf6da57b2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `bc93e46cbb5e` · [字段定义](../../DATASET.md)*

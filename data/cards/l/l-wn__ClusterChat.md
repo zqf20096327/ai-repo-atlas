@@ -1,6 +1,6 @@
 # l-wn/ClusterChat
 
-⭐ 65 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
+⭐ 69 · JavaScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
 
 **把大模型切分到多人 GPU 上、在浏览器里共同运行聊天**
 

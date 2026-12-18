@@ -1,6 +1,6 @@
 # The-Martyr/Awesome-Multimodal-Reasoning
 
-⭐ 111 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/The-Martyr/Awesome-Multimodal-Reasoning) · 个人维护
+⭐ 111 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/The-Martyr/Awesome-Multimodal-Reasoning) · 个人维护
 
 **面向研究者的多模态推理论文聚合清单**
 

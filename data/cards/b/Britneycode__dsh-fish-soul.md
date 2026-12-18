@@ -1,6 +1,6 @@
 # Britneycode/dsh-fish-soul
 
-⭐ 75 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/Britneycode/dsh-fish-soul) · 个人维护 · 中文 README
+⭐ 75 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/Britneycode/dsh-fish-soul) · 个人维护 · 中文 README
 
 **DSH 插件：让 QQ/B站/抖音 小号共享同一人格与按人记忆**
 

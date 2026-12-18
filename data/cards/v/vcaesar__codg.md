@@ -1,6 +1,6 @@
 # vcaesar/codg
 
-⭐ 46 · Go · 推送 2026-11-26 · [GitHub](https://github.com/vcaesar/codg) · [官网](https://atomai.cc) · 个人维护 · 中文 README
+⭐ 47 · Go · 推送 2026-11-26 · [GitHub](https://github.com/vcaesar/codg) · [官网](https://atomai.cc) · 个人维护 · 中文 README
 
 **终端 AI agent 编排 CLI：多 provider 接入、异步并发多代理**
 

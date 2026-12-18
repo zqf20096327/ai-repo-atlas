@@ -1,6 +1,6 @@
 # vipshop/cache-dit
 
-⭐ 1,318 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vipshop/cache-dit) · [官网](https://cache-dit.readthedocs.io) · 组织维护 · 中文 README
+⭐ 1,319 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vipshop/cache-dit) · [官网](https://cache-dit.readthedocs.io) · 组织维护 · 中文 README
 
 **为 DiT 扩散模型提供缓存/量化/并行的推理引擎**
 

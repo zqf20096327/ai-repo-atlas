@@ -1,6 +1,6 @@
 # sgInnora/sentinel-reverse
 
-⭐ 86 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/sgInnora/sentinel-reverse) · [官网](https://innora.ai) · 组织维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/sgInnora/sentinel-reverse) · [官网](https://innora.ai) · 组织维护 · 中文 README
 
 **面向 Apple Silicon 的本地 LLM 二进制逆向分析 CLI**
 

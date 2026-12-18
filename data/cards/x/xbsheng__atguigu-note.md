@@ -1,10 +1,10 @@
 # xbsheng/atguigu-note
 
-⭐ 640 · Jupyter Notebook · 推送 2026-12-17 · [GitHub](https://github.com/xbsheng/atguigu-note) · [官网](https://xbsheng.github.io/atguigu-note/) · 个人维护 · 中文 README
+⭐ 642 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/xbsheng/atguigu-note) · [官网](https://ai-note.quarkcode.cn/) · 组织维护 · 中文 README
 
 **面向学习者的 AI 课程配套课件与代码笔记站**
 
-尚硅谷系列 AI 课程的配套资料整理仓库，覆盖 Python 入门到进阶、LangChain 1.2 入门与 Agent/RAG 实战、LangGraph 智能体部署、Vibe Coding（Claude Code/Skills/Codex）以及企业级 Agent 应用与 Skills 开发等五门课程。以 VitePress 构建在线文档站点，站点直接复用各课程目录下的课件 Markdown，并提供 B 站视频链接与 Notebook 在线跟练入口。仓库声明仅供学习交流使用。
+尚硅谷 AI 课程（Python / LangChain / LangGraph / AI Coding / Agent Skills）的配套课件与代码整理仓库，基于 VitePress 构建在线文档站点，站点直接复用各课程目录下的课件 Markdown，无需复制文件。每个课程附 B 站在线视频链接与课程 README，LangChain / LangGraph 课程提供可在浏览器打开的配套 Notebook，AI Coding 与 Agent Skills 课程含实战项目代码路径。仓库声明仅供学习交流使用。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 五门 AI 课程（Python/LangChain/LangGraph/AI Coding/Agent Skills）的课件与代码整理
-- VitePress 在线站点，直接复用课程目录下的课件 Markdown
-- 提供 B 站课程视频链接与浏览器内 Notebook 跟练页面
+- 覆盖 Python、LangChain、LangGraph、AI Coding、Agent Skills 五门课程
+- VitePress 站点直接复用各课程下的课件 Markdown
+- 附 B 站在线视频与浏览器内可打开的配套 Notebook
+- 含 AI Coding 与电商 Agent 实战项目代码
 
 ## 适用场景
 
-- 按分 P 观看 B 站课程后对照课件复习笔记
-- 在浏览器中打开配套 Notebook 跟练 LangChain/LangGraph 内容
-- 按技术篇到实战篇顺序练习企业级 Agent 应用开发
+- 跟着视频课程配套课件复习 AI 开发知识
+- 在浏览器中打开 Notebook 跟练 LangChain / LangGraph
+- 按实战项目代码练习 Vibe Coding 与 Agent Skills 开发
 
 ## 场景标签
 
@@ -36,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L1: # AI 课程笔记
 > L8: Python / LangChain / LangGraph / AI Coding / Agent Skills 课程配套课件与代码整理
 > L21: ## 课程目录
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `d2bc46d4f85f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `01f71b95a7f0` · [字段定义](../../DATASET.md)*

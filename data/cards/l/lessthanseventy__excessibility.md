@@ -1,6 +1,6 @@
 # lessthanseventy/excessibility
 
-⭐ 43 · Elixir · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lessthanseventy/excessibility) · [官网](https://hexdocs.pm/excessibility) · 个人维护
+⭐ 43 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lessthanseventy/excessibility) · [官网](https://hexdocs.pm/excessibility) · 个人维护
 
 **Phoenix LiveView 无障碍快照测试库，支持 AI 调试**
 

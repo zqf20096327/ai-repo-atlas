@@ -1,10 +1,10 @@
 # openchamber/openchamber
 
-⭐ 13,818 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openchamber/openchamber) · [官网](https://openchamber.dev/) · 组织维护 · 中文 README
+⭐ 13,849 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openchamber/openchamber) · [官网](https://openchamber.dev/) · 组织维护
 
-**为开发者提供的 AI 编码 Agent 工作区：启动、跟踪、审查并交付 Agent 工作**
+**AI 编程 agent 的工作区：多设备接管会话与多 agent 协同**
 
-基于 OpenCode AI Agent 的开源工作区，覆盖桌面、Web/PWA、VS Code 与移动端。核心机制包括：Session Goals 让 Agent 每轮检查结果并持续推进到目标完成；Multi-run 将同一任务发给最多五个模型并行会话并可 Fusion 合并结果；Changes Walkthrough 将大 diff 转为分步讲解；Preview 将应用界面元素截图与浏览器错误回传给 Agent；支持从 GitHub issue/PR 启动会话；跨设备通过 QR 配对与端到端加密的 Private Relay 访问，另有定时任务与成本/用量统计。依赖 OpenCode 运行时（桌面与 CLI/Web 已捆绑），CLI 方式需 Node.js 24.14+，采用 MIT 许可。
+面向 AI 编程 agent 的开源工作区，覆盖桌面、Web/PWA、VS Code 与移动端。核心机制包括：lead agent 调度其他 agent 并检查产出、Session Goals 逐轮检查结果直至目标完成或达到上限、Multi-run 将同一任务发给最多五个模型并可用 Fusion 合并结果、Preview 截取页面元素与浏览器错误回传给 agent、从 GitHub issue/PR 发起会话并回传检查结果。依赖 OpenCode 运行 agent；可接入已有 Claude Code 本地 CLI。CLI/Web 需 Node.js 24.14+。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Session Goals 机制使 Agent 持续工作至目标完成或受限
-- Multi-run 最多五个模型并行会话，Fusion 合并各结果
-- 跨桌面/Web/VS Code/iOS/Android 同步项目与会话
-- QR 配对 + Private Relay 端到端加密远程访问
+- Multi-run 同任务最多发给五个模型，Fusion 合并最优结果
+- Session Goals 逐轮检查结果，关闭应用后可继续
+- Desktop/Web/VS Code/iOS/Android 多端接管同一会话
+- Private Relay QR 配对远程访问，端到端加密
 
 ## 适用场景
 
-- 远程在手机上检查并推进服务器上的 Agent 编码任务
-- 同一任务跑多个模型对比结果后择优或合并
-- 从 GitHub issue 直接触发会话并回推失败检查结果
-- 定时以 cron 计划运行提示词处理周期性工作
+- 让 lead agent 调度并检查多个子 agent 的分工
+- 同一任务对比多个模型产出后择优或合并
+- 手机上查看进度、回答问题、审查改动
+- 按 cron 计划定时运行提示词任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: **OpenChamber is an open-source workspace for running and reviewing AI coding work on desktop, web, VS Code, and mo
-> L170: OpenChamber uses OpenCode to run coding agents. We chose it because it is open source, has a solid API, and is eas
-> L117: Requires Node.js 24.14+. CLI/Web bundles the matching OpenCode server (no separate OpenCode installation required)
+> L12: ## The home for coding agents
+> L176: OpenChamber uses OpenCode to run coding agents. We chose it because it is open source, has a solid API, and is eas
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e8acd46be226` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c1cd839e24a1` · [字段定义](../../DATASET.md)*

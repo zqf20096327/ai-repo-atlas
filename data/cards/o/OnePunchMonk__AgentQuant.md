@@ -1,6 +1,6 @@
 # OnePunchMonk/AgentQuant
 
-⭐ 244 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/OnePunchMonk/AgentQuant) · 个人维护
+⭐ 243 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/OnePunchMonk/AgentQuant) · 个人维护
 
 **量化研究 agent 的可信评测治理框架：验证改进是否真实**
 

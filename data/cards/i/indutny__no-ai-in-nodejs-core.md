@@ -1,6 +1,6 @@
 # indutny/no-ai-in-nodejs-core
 
-⭐ 158 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/indutny/no-ai-in-nodejs-core) · 个人维护 · 中文 README
+⭐ 158 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/indutny/no-ai-in-nodejs-core) · 个人维护 · 中文 README
 
 **呼吁 Node.js TSC 拒绝接受 LLM 生成代码的请愿书**
 

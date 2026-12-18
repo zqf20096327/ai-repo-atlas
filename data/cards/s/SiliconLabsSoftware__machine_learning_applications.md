@@ -1,6 +1,6 @@
 # SiliconLabsSoftware/machine_learning_applications
 
-⭐ 13 · C · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/SiliconLabsSoftware/machine_learning_applications) · 组织维护
+⭐ 12 · C · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/SiliconLabsSoftware/machine_learning_applications) · 组织维护
 
 **Silicon Labs 设备的嵌入式 TinyML 应用示例合集**
 

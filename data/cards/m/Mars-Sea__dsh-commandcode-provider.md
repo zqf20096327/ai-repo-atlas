@@ -1,10 +1,10 @@
 # Mars-Sea/dsh-commandcode-provider
 
-⭐ 515 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护 · 中文 README
+⭐ 519 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护
 
-**为 dsh 接入 Command Code 模型的 provider 插件**
+**为 DeepSeek Harness 接入 Command Code 模型的 provider 插件**
 
-非官方的 DeepSeek Harness（dsh）LLM provider 插件，从 pi-commandcode-provider 移植（MIT）。通过一条 `dsh plugin add` 命令注册 commandcode 供应商路由与实时模型目录，提供套餐/免费标识/峰谷/图像支持等标注的模型选择器、多账号轮换、用量仪表盘 /commandcode、会话成本估算、推理力度与图像输入、经 Command Code 的 web search、可选 ZDR 路由。要求 dsh 特定版本与 Node.js >=24.9，需用户自备 Command Code 账号与 API key。
+非官方的 DeepSeek Harness（dsh）LLM provider 插件，从 pi-commandcode-provider 移植，需自备 Command Code 账号与 API key。一条 dsh plugin add 命令注册 commandcode 路由并拉取实时模型目录；提供多账号轮换、套餐配额面板、会话成本估算、用量仪表盘、浏览器授权登录、ZDR 可选路由、推理力度与图像输入等能力。支持 Web 与终端 UI 两种 profile，各自独立安装插件；要求 dsh 特定版本区间与 Node.js ≥24.9。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 一条 `dsh plugin add` 安装 provider 路由与实时模型目录
-- 多账号轮换：账号用量耗尽自动切换到下一个
-- 模型选择器标注套餐层级、FREE 徽章、峰谷时段、图像支持与上下文窗口
-- /commandcode 用量仪表盘与按会话/日期的成本分析
+- 一条 dsh plugin add 安装 commandcode provider 路由与实时模型目录
+- 多账号轮换：额度耗尽自动切换下一账号
+- /commandcode 用量仪表盘与套餐/配额/成本估算面板
+- 浏览器授权登录与 ZDR（零数据保留）可选路由
 
 ## 适用场景
 
-- 在 dsh 的 web 或终端 UI 中接入 Command Code 模型
-- 持有多个 Command Code 订阅时自动轮换账号
-- 跟踪各账号配额与单次请求成本估算
+- 在 dsh 中通过 Command Code 订阅使用其模型目录
+- 多个 Command Code 账号间自动轮换以避免额度中断
+- 在终端 UI 中按套餐档位筛选和选择模型
+- 跟踪每会话与每轮次的 token 用量与费用估算
 
 ## 场景标签
 
-`模型网关` `编码 Agent` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Unofficial DeepSeek Harness LLM provider plugin for **Command Code**, ported from pi-commandcode-provider (MIT).
-> L23: |Install — web|`dsh plugin --profile web add @mars-sea/dsh-commandcode-provider@latest`|
 > L31: - **Plugin bundle** — one `dsh plugin add` installs a `commandcode` provider route with the live model catalog.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `33013048da4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `359dc5632a03` · [字段定义](../../DATASET.md)*

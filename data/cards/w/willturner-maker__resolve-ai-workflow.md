@@ -1,6 +1,6 @@
 # willturner-maker/resolve-ai-workflow
 
-⭐ 45 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
+⭐ 45 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
 **在 Mac 上用本地 LLM 经 MCP 驱动 DaVinci Resolve 的脚本化后期工作流**
 

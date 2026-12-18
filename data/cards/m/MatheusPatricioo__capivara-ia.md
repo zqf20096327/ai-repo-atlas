@@ -1,6 +1,6 @@
 # MatheusPatricioo/capivara-ia
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MatheusPatricioo/capivara-ia) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MatheusPatricioo/capivara-ia) · 个人维护
 
 **在 Godot 3D 世界中生活的自主 AI Agent 水豚**
 

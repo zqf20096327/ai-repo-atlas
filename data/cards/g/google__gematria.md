@@ -1,6 +1,6 @@
 # google/gematria
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google/gematria) · 组织维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google/gematria) · 组织维护
 
 **面向机器码的机器学习框架：预测基本块反向吞吐量**
 

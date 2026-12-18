@@ -1,6 +1,6 @@
 # NVIDIA/cuda-q-academic
 
-⭐ 431 · Jupyter Notebook · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/cuda-q-academic) · 组织维护
+⭐ 431 · Jupyter Notebook · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/cuda-q-academic) · 组织维护
 
 **面向高校量子计算课程的 CUDA-Q 交互式教学模块合集**
 

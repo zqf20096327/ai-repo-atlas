@@ -1,6 +1,6 @@
 # 1picassoai/orochi
 
-⭐ 5 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
+⭐ 13 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
 
 **在 8 GB 单显卡上运行大型稠密与 MoE 模型的本地推理引擎**
 

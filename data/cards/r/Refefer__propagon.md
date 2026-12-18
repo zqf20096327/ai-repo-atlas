@@ -1,6 +1,6 @@
 # Refefer/propagon
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Refefer/propagon) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Refefer/propagon) · 个人维护
 
 **从比较数据计算排名的 Rust 库与 CLI 工具**
 

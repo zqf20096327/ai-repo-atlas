@@ -1,6 +1,6 @@
 # A16Nights/antigravity-azure-orbit
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/A16Nights/antigravity-azure-orbit) · [官网](https://github.com/A16Nights/antigravity-azure-orbit) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/A16Nights/antigravity-azure-orbit) · [官网](https://github.com/A16Nights/antigravity-azure-orbit) · 个人维护 · 中文 README
 
 **把外部模型挂载进 Antigravity 原生菜单的插件**
 

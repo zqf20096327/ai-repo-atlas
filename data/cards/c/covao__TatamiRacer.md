@@ -1,6 +1,6 @@
 # covao/TatamiRacer
 
-⭐ 28 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/covao/TatamiRacer) · [官网](https://github.com/covao/TatamiRacer) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/covao/TatamiRacer) · [官网](https://github.com/covao/TatamiRacer) · 个人维护
 
 **基于田宫迷你四驱套件的迷你自动驾驶小车硬件项目**
 

@@ -1,10 +1,10 @@
 # xbtlin/ai-berkshire
 
-⭐ 17,492 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xbtlin/ai-berkshire) · [官网](https://xbtlin.github.io/ai-berkshire/) · 个人维护 · 中文 README
+⭐ 17,506 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xbtlin/ai-berkshire) · [官网](https://xbtlin.github.io/ai-berkshire/) · 个人维护 · 中文 README
 
-**个人投资者用 Claude Code/Codex 里的价值投研 Skill 合集**
+**在 Claude Code/Codex 中运行的价值投研 Skill 框架**
 
-可在 Claude Code、Codex、WorkBuddy 中运行的 22 个投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四大师方法论结构化为命令入口。关键机制包括：Team Lead 调度 4 个 Agent 并行独立搜索与评分、信息丰富度 A/B/C 评级、快速否决清单与芒格式逆向检验、Python decimal 精确计算与多源交叉验证。依赖外部 AI 客户端，需联网获取行情财报；token 消耗较高，维护者建议高风险判断用更强模型。另附 2328 份研究报告索引与互动财报课程源码。
+一套可在 Claude Code、Codex、WorkBuddy 中安装的投资研究 Skill 合集，共 22 个入口，覆盖公司深度研究、财报精读、行业筛选、持仓管理与思维工具五类。核心机制包括：将巴菲特、芒格、段永平、李录四家方法论拆为并行运行的四个 Agent（/investment-team），Team Lead 综合研判；内置信息丰富度评级、逆向检验、快速否决清单等反偏见流程；通过 tools/ 下的 Python 脚本以 Decimal 精确计算并交叉校验市值等关键数据。安装依赖先装客户端，再经 git clone 与脚本复制 skill 文件；投研功能需联网权限。README 强调不收费、不荐股。
 
 ## 筛选速览
 
@@ -26,27 +26,27 @@
 
 ## 能力要点
 
-- 22 个 Skill 覆盖深度研究、财报精读、行业筛选、持仓管理、思维工具五类
-- /investment-team 启动 4 个 Agent 并行研究并由 Team Lead 综合研判
-- 内置反偏见机制：信息丰富度评级、逆向检验、快速否决清单、反共识检查
-- Python decimal 精确十进制计算，关键数据至少 2 个独立来源交叉验证
+- 22 个 Skill 入口，覆盖研究、财报、筛选、持仓、思维工具五类
+- /investment-team 以 4 个独立 Agent 并行研究并由 Team Lead 综合
+- Python Decimal 精确计算与关键数据多源交叉验证脚本
+- 同时提供 Claude Code commands、Codex skills 与可选 slash prompts 三套入口
 
 ## 适用场景
 
-- 对一家上市公司做四大师视角的深度投研报告
-- 财报发布后用 /earnings-review 精读原始年报
-- 行业漏斗从全市场筛出 3 家公司深入分析
-- 持仓期用 thesis-tracker 跟踪买入论文是否被证伪
+- 对一家上市公司做四大师视角的深度投资研究
+- 财报发布后快速精读并跟踪买入论文是否被证伪
+- 从全市场按硬指标批量排除非一流公司
+- 把研究结果整理成可发布的公众号文章
 
 ## 场景标签
 
-`金融量化` `教程课程` · 领域:学习与行业
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **AI Berkshire** 是一套可在 Claude Code、Codex 和 WorkBuddy 中使用的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agen
 > L164: - **Skill 层**：把"你要做什么"抽象成 22 个明确入口——深度研究、财报分析、行业筛选、持仓管理、思维工具，按场景选用
-> L149: `/investment-team` 启动4个独立Agent**同时**研究一家公司。每个Agent各自搜索网络、交叉验证数据、独立给出结论。这不是把一个prompt拆成四段——是4个"分析师"各自做了完整的研究，Team Le
+> L165: - **Agent 层**：团队型 skill（如 `/investment-team`、`/earnings-team`）由 Team Lead 并行调度 4 个大师视角 Agent——各自独立搜索、独立判断、互相挑战，最后综
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `58e2c78975e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d7660c533468` · [字段定义](../../DATASET.md)*

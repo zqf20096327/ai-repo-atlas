@@ -1,6 +1,6 @@
 # microsoft/wiqd
 
-⭐ 51 · PowerShell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/wiqd) · 组织维护
+⭐ 52 · PowerShell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/wiqd) · 组织维护
 
 **为开发者提供构建与发布 Microsoft 365 Copilot 插件的命令行与引导式体验**
 

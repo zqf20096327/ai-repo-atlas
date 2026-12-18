@@ -1,6 +1,6 @@
 # microsoft/azure-devops-copilot-plugin
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/azure-devops-copilot-plugin) · 组织维护
+⭐ 16 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/azure-devops-copilot-plugin) · 组织维护
 
 **让 GitHub Copilot App 中查看和操作 Azure DevOps 工作的插件**
 

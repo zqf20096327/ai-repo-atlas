@@ -1,10 +1,10 @@
 # DaoSword/Time-Series-Forecasting-and-Deep-Learning
 
-⭐ 815 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning) · 个人维护
+⭐ 815 · Python · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning) · [官网](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) · 个人维护
 
-**时序预测与深度学习论文及资源策展清单（641 篇）**
+**时间序列预测深度学习论文策展清单（641 篇，可搜索）**
 
-聚焦时间序列预测的研究资源聚合清单，收录 641 篇论文（2017–2026）并按年份组织，每条附作者、日期与官方代码链接；范围以时序预测为主，兼及异常检测、分类、插补、生成与表示学习等相邻任务，另设应用（TimeGPT）、基准（FinTSB/GIFT-Eval/TIME/QuitoBench）栏目，并预告竞赛、数据集、课程、博客等资源类型。以 Markdown 目录组织，便于按年份浏览检索。
+收录 2017 年至今 641 篇时间序列预测相关深度学习论文，按年份组织，标注作者、日期、发表会议与官方代码链接。配套网站支持关键词搜索及按年份、会议、代码可用性过滤；提供阅读路径引导新手了解领域奠基论文，另附基准、库、数据集、课程、书籍、竞赛与教程资源。论文清单以 data/papers.yaml 单文件开放，同时提供 JSON，新增论文自动去重，链接每周校验。覆盖异常检测、分类、插补、生成与表示学习等相邻任务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 641 篇时序预测相关论文，按年份分节排列
-- 每条论文条目附官方代码仓库链接
-- 覆盖异常检测、分类、插补、生成、表示学习等相邻任务
-- 收录 FinTSB、GIFT-Eval、TIME、QuitoBench 等基准与排行榜
+- 641 篇论文（2017–2026），每条含作者、日期、会议与官方代码
+- 配套网站按关键词搜索、按年份/会议/代码可用性过滤
+- data/papers.yaml 单文件开放数据，另提供 JSON
+- 链接每周自动校验，新增论文自动去重
 
 ## 适用场景
 
-- 按年份浏览时序预测方向的论文与官方代码
-- 为模型评估挑选合适的时序预测基准
-- 了解时序基础模型等子方向的最新研究条目
+- 入门时间序列预测时按阅读路径系统了解领域奠基论文
+- 按会议、年份或代码可用性筛选研究论文
+- 查找时间序列基准、数据集与库资源
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: List of research papers focus on time series forecasting and deep learning, as well as other resources like competit
-> L15: This collection primarily focuses on time series forecasting. It also covers adjacent time series tasks, including 
-> L43: **Paper count:** **641**
+> L3: A curated, searchable list of deep learning papers and resources for time series forecasting.
+> L23: - **A website** that searches the papers by keyword and filters them by year, venue and code availability.
+> L34: This collection primarily focuses on time series forecasting. It also covers adjacent time series tasks, including 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a1eca30a172f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5ee5af81d7d8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ant-research/awesome-mllm-guardrails
 
-⭐ 47 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ant-research/awesome-mllm-guardrails) · 组织维护 · 中文 README
+⭐ 47 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ant-research/awesome-mllm-guardrails) · 组织维护 · 中文 README
 
 **面向从业者的 LLM/MLLM 安全护栏资源清单**
 

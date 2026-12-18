@@ -1,6 +1,6 @@
 # madlopt/ai_skills_and_commands
 
-⭐ 4 · Python · 推送 2026-12-04 · [GitHub](https://github.com/madlopt/ai_skills_and_commands) · 个人维护
+⭐ 5 · Python · 推送 2026-12-04 · [GitHub](https://github.com/madlopt/ai_skills_and_commands) · 个人维护
 
 **给 Claude Code/Codex/Gemini 用户的七个长周期任务命令**
 

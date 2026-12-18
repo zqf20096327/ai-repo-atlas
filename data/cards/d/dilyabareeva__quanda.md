@@ -1,6 +1,6 @@
 # dilyabareeva/quanda
 
-⭐ 61 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dilyabareeva/quanda) · [官网](https://quanda.readthedocs.io) · 个人维护
+⭐ 60 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dilyabareeva/quanda) · [官网](https://quanda.readthedocs.io) · 个人维护
 
 **训练数据归因（TDA）方法的定量评测工具包**
 

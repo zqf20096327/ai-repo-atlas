@@ -1,6 +1,6 @@
 # tensorflow/metadata
 
-⭐ 111 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/tensorflow/metadata) · 组织维护
+⭐ 111 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tensorflow/metadata) · 组织维护
 
 **TensorFlow 模型训练相关元数据的标准化表示库**
 

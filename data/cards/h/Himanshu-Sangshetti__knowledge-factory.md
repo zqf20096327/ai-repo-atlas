@@ -1,6 +1,6 @@
 # Himanshu-Sangshetti/knowledge-factory
 
-⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Himanshu-Sangshetti/knowledge-factory) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Himanshu-Sangshetti/knowledge-factory) · 个人维护
 
 **让团队 agent 从每次纠正中沉淀知识的 LangChain 工厂**
 

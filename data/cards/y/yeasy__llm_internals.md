@@ -1,6 +1,6 @@
 # yeasy/llm_internals
 
-⭐ 147 · Python · 推送 2026-12-17 · [GitHub](https://github.com/yeasy/llm_internals) · [官网](https://yeasy.gitbook.io/llm_internals/) · 个人维护 · 中文 README
+⭐ 148 · Python · 推送 2026-12-18 · [GitHub](https://github.com/yeasy/llm_internals) · [官网](https://yeasy.gitbook.io/llm_internals/) · 个人维护 · 中文 README
 
 **面向大模型学习者讲解 Transformer 原理、训练与部署的开源书**
 

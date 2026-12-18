@@ -1,6 +1,6 @@
 # kesimeg/awesome-turkish-language-models
 
-⭐ 103 · 推送 2026-11-15 · [GitHub](https://github.com/kesimeg/awesome-turkish-language-models) · 个人维护
+⭐ 104 · 推送 2026-11-15 · [GitHub](https://github.com/kesimeg/awesome-turkish-language-models) · 个人维护
 
 **面向土耳其语 AI 使用者的模型、数据集与论文精选清单**
 

@@ -1,6 +1,6 @@
 # SmartMobileHouse/fraud-decision-lab
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/SmartMobileHouse/fraud-decision-lab) · [官网](https://smartmobilehouse.com/research/fraud-decision-lab/) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/SmartMobileHouse/fraud-decision-lab) · [官网](https://smartmobilehouse.com/research/fraud-decision-lab/) · 组织维护
 
 **支付欺诈甄别场景的 AI 决策模型与 XGBoost 可复现基准测试框架**
 

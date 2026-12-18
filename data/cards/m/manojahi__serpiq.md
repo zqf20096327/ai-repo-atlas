@@ -1,6 +1,6 @@
 # manojahi/serpiq
 
-⭐ 34 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/manojahi/serpiq) · [官网](https://manojahi.github.io/serpiq/) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/manojahi/serpiq) · [官网](https://manojahi.github.io/serpiq/) · 个人维护
 
 **面向开发者站点的 SEO 审计 CLI：读代码库并接入真实 GSC 数据**
 

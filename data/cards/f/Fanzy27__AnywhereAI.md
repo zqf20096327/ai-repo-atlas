@@ -1,6 +1,6 @@
 # Fanzy27/AnywhereAI
 
-⭐ 193 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Fanzy27/AnywhereAI) · 组织维护 · 中文 README
+⭐ 210 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Fanzy27/AnywhereAI) · 组织维护 · 中文 README
 
 **自托管个人 AI 工作台：统一调度多编码 Agent 并汇总审阅**
 

@@ -1,6 +1,6 @@
 # ariannamethod/notorch
 
-⭐ 30 · C · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ariannamethod/notorch) · [官网](https://ariannamethod.com) · 个人维护
+⭐ 30 · C · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ariannamethod/notorch) · [官网](https://ariannamethod.com) · 个人维护
 
 **纯 C 实现的神经网络框架：训练并运行 LLM 等模型**
 

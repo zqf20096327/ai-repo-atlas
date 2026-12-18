@@ -1,6 +1,6 @@
 # babyvibe/deplao-builder
 
-⭐ 288 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/babyvibe/deplao-builder) · [官网](https://deplaoapp.com/) · 个人维护 · 中文 README
+⭐ 289 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/babyvibe/deplao-builder) · [官网](https://deplaoapp.com/) · 个人维护 · 中文 README
 
 **多平台 IM 账号统一管理的本地桌面工作台**
 

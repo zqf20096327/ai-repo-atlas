@@ -1,6 +1,6 @@
 # agentscope-ai/QwenPaw-Data
 
-⭐ 287 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/agentscope-ai/QwenPaw-Data) · 组织维护 · 中文 README
+⭐ 309 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/agentscope-ai/QwenPaw-Data) · 组织维护 · 中文 README
 
 **面向企业的 agentic 数据分析系统：语义接地+受控执行+独立审查**
 

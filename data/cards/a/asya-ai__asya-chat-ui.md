@@ -1,6 +1,6 @@
 # asya-ai/asya-chat-ui
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/asya-ai/asya-chat-ui) · 组织维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/asya-ai/asya-chat-ui) · 组织维护
 
 **自托管多提供商 LLM 聊天平台，带组织管理与 OpenAI 兼容 API**
 

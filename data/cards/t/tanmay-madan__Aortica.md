@@ -1,6 +1,6 @@
 # tanmay-madan/Aortica
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tanmay-madan/Aortica) · [官网](https://aortica-heart.streamlit.app/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tanmay-madan/Aortica) · [官网](https://aortica-heart.streamlit.app/) · 个人维护
 
 **给医研人员做可解释心血管风险评分的原型系统**
 

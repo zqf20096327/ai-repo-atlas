@@ -1,6 +1,6 @@
 # sanjin587/info-collector
 
-⭐ 14 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sanjin587/info-collector) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sanjin587/info-collector) · 个人维护 · 中文 README
 
 **把 X 帖文和抖音/小红书视频转为 Markdown 逐字稿并归档的工作流**
 

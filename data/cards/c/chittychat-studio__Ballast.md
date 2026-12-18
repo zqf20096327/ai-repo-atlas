@@ -1,6 +1,6 @@
 # chittychat-studio/Ballast
 
-⭐ 6 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/chittychat-studio/Ballast) · [官网](https://github.com/chittychat-studio/Ballast#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 编码代理按指令清理 AI 工具遗留的磁盘与显存占用**
 
@@ -11,7 +11,7 @@ Ballast 本体是一组 Markdown 指令文件，由用户自己的 AI 编码代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # octopusreview/octopus
 
-⭐ 118 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/octopusreview/octopus) · [官网](https://octopus-review.ai) · 组织维护
+⭐ 119 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/octopusreview/octopus) · [官网](https://octopus-review.ai) · 组织维护
 
 **面向 PR 的 AI 代码审查工具，产出摘要、分级问题与修复建议**
 

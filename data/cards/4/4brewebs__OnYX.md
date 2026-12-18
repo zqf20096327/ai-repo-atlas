@@ -1,6 +1,6 @@
 # 4brewebs/OnYX
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/4brewebs/OnYX) · [官网](https://4brewebs.github.io/OnYX/) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/4brewebs/OnYX) · [官网](https://4brewebs.github.io/openonyx-web/) · 个人维护
 
 **给编码 agent 使用者的确定性 Rust 微内核与单二进制 harness**
 

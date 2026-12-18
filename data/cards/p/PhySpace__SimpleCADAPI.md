@@ -1,6 +1,6 @@
 # PhySpace/SimpleCADAPI
 
-⭐ 211 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PhySpace/SimpleCADAPI) · [官网](physpace.dev) · 组织维护 · 中文 README
+⭐ 212 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/PhySpace/SimpleCADAPI) · [官网](physpace.dev) · 组织维护 · 中文 README
 
 **面向语言模型 agent 的参数化 CAD SDK，生成可编辑 3D 模型**
 

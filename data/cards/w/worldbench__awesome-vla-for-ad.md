@@ -1,6 +1,6 @@
 # worldbench/awesome-vla-for-ad
 
-⭐ 537 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/worldbench/awesome-vla-for-ad) · [官网](https://worldbench.github.io/vla4ad) · 组织维护
+⭐ 538 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/worldbench/awesome-vla-for-ad) · [官网](https://worldbench.github.io/vla4ad) · 组织维护
 
 **自动驾驶 VLA 模型综述与论文清单，面向研究者**
 

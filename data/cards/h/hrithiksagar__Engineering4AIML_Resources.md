@@ -1,6 +1,6 @@
 # hrithiksagar/Engineering4AIML_Resources
 
-⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hrithiksagar/Engineering4AIML_Resources) · 个人维护
+⭐ 13 · HTML · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hrithiksagar/Engineering4AIML_Resources) · 个人维护
 
 **机器学习学习资源合集：笔记、论文、书籍与专业建议**
 

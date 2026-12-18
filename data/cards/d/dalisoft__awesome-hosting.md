@@ -1,10 +1,10 @@
 # dalisoft/awesome-hosting
 
-⭐ 984 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dalisoft/awesome-hosting) · 个人维护
+⭐ 986 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dalisoft/awesome-hosting) · 个人维护
 
-**按最低套餐价格排序的主机服务商清单**
+**按最低套餐价格排序的云托管平台清单**
 
-一份以「最低套餐价格」为主轴排序的托管平台聚合清单，覆盖 Web 服务平台、BaaS、容器服务、Serverless(Lambda)、Node.js 托管、静态站点、WordPress 托管与 VPS 等分类。每条条目列出最低套餐价、试用、免费额度、是否开源、类型与 Lambda 支持等字段，并用作者自定义的信任徽章（✅/⚠️/⛔️/🛑）标注验证状态与停服状态。纯目录性质，不含安装或使用说明。
+以表格形式收录各托管平台并按最低套餐价格排序，覆盖 Web 服务平台、BaaS、容器托管、Lambda/Serverless、Node.js、静态站点、WordPress 与 VPS 八类。每个条目列出最低价格、试用/免费额度、是否开源与 Lambda 支持等字段，作者用 ✅/⚠️/⛔️/🛑 徽标标注个人信任状态。纯信息清单，不提供安装或运行方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按最低套餐价格排序的 8 类托管平台表格
-- 每条含最低价、试用、免费额度、开源与否等字段
-- 作者信任徽章体系标记验证状态与 End of life 项
-- 分类覆盖 BaaS、容器、Lambda、Node.js、静态、WordPress、VPS
+- 按最低套餐价格对托管平台排序
+- 8 个托管类别：Web 平台、BaaS、容器、Lambda、Node.js、静态站点、WordPress、VPS
+- 作者信任徽标体系（验证/不推荐/停止服务等）
+- 标注各平台免费额度与试用信用
 
 ## 适用场景
 
-- 挑选最低成本的静态站点或 Node.js 托管方案
-- 比较各 BaaS/容器平台的免费额度与试用政策
-- 寻找低价 VPS 并参考作者的信任标注
+- 为项目挑选最低成本的托管方案
+- 查找提供免费额度或试用信用的平台
+- 比较各 VPS 供应商的入门价格
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: List of awesome hosting sorted by minimal plan price
 > L25: ## Contents
+> L31: |Name|Minimal plan|Trial|Free|Open Source|Type|Lambda|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8048f3177bf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `f0027bc751e0` · [字段定义](../../DATASET.md)*

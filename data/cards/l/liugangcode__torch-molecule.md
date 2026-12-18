@@ -1,6 +1,6 @@
 # liugangcode/torch-molecule
 
-⭐ 342 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/liugangcode/torch-molecule) · 组织维护
+⭐ 342 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/liugangcode/torch-molecule) · 组织维护
 
 **分子发现的 sklearn 风格深度学习库**
 

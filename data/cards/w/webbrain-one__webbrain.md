@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,903 · HTML · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
+⭐ 1,906 · HTML · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
 
-**浏览器扩展 AI agent：对话页面、代操作浏览器、多步任务**
+**浏览器扩展形式的 AI 网页代理：读页、操作与多步工作流**
 
-WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏放置一个 AI agent：可读取当前页面（经无障碍树解析文本、表单、PDF）、代用户点击/输入/导航/填表，并按 Ask/Act/Dev 三种模式控制权限。模型可自选：本地 OpenAI 兼容服务器（llama.cpp、Ollama、vLLM 等）、云 API，或无需配置的托管默认模型。提供多步工具循环（可配至 195 步）、保存工作流、定时与轮询任务、技能加载、上下文自动压缩与逐站点权限确认。
+WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏提供 AI 代理：可读取当前页面内容并回答问题，也可执行点击、输入、导航、上传下载、填表等操作，并支持多步自主工具循环（可配置至多 195 步）。模型可自选：默认托管模型 WebBrain Compass 1.0 免配置，也可指向本地 llama.cpp/Ollama/vLLM 等 OpenAI 兼容服务器或多家云端 API。提供 Ask/Act/Dev 三种权限模式、斜杠命令、保存工作流、定时任务与页面监视。默认许可为 GPL-3.0-or-later。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏放置一个 AI a
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式控制 agent 权限边界
-- 支持本地 OpenAI 兼容服务器与内置 159 张云服务商卡片
-- 多步 agent 循环（默认 130 步）与 Act 前计划审批
-- 保存工作流、/schedule、/watch 定时轮询与 /teach 演示学习
+- Ask/Act/Dev 三种模式控制代理可执行的操作范围
+- 支持本地 OpenAI 兼容服务器（llama.cpp/Ollama/vLLM/sglang 等）与 159 张内置云端 provider 卡片
+- Vision 模式以截图坐标驱动点击、输入与滚动
+- 保存工作流、/schedule 定时任务与 /watch 页面轮询
 
 ## 适用场景
 
-- 让 AI 总结当前页面或抽取页面中的链接
-- 用自然语言让 agent 填表、搜索、跨站点导航
-- 设置 /watch 轮询页面并在条件满足时执行动作
+- 让 AI 总结当前打开的网页并提取相关链接
+- 自动填写表单、点击导航完成多步网页操作
+- 定时监视某个页面，满足条件时自动执行动作
+- 接本地模型在浏览器内使用 AI 代理而不上传数据
 
 ## 场景标签
 
-`浏览器自动化` `聊天机器人` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
-> L26: type, and navigate its way through. It runs on the model you choose — a local
+> L66: |**Ask**|Read-only. Reads the page, answers questions, fetches URLs.|
+> L67: |**Act**|Clicks, types, navigates, uploads, downloads, fills forms.|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `19eea7ad0111` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d59ad1004546` · [字段定义](../../DATASET.md)*

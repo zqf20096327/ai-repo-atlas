@@ -1,6 +1,6 @@
 # raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide
 
-⭐ 8 · 推送 2026-12-17 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-12-17 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向科研人员讲解用 CoreGold 虚拟卡支付海外科研工具的指南**
 

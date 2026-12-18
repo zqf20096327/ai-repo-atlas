@@ -1,6 +1,6 @@
 # theo-kirby/ouroboros
 
-⭐ 32 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/theo-kirby/ouroboros) · [官网](https://borris.dev) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/theo-kirby/ouroboros) · [官网](https://borris.dev) · 个人维护
 
 **长时程自主 agent 循环框架：以章程驱动三角色循环运行数小时**
 

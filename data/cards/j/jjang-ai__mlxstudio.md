@@ -1,10 +1,10 @@
 # jjang-ai/mlxstudio
 
-⭐ 1,010 · 推送 2026-12-17 · [GitHub](https://github.com/jjang-ai/mlxstudio) · [官网](https://mlx.studio) · 组织维护
+⭐ 1,009 · 推送 2026-12-18 · [GitHub](https://github.com/jjang-ai/mlxstudio) · [官网](https://mlx.studio) · 组织维护
 
-**Apple Silicon 上运行本地 LLM 的 macOS 桌面应用与推理 API 服务**
+**Mac 上运行本地 LLM 的原生桌面客户端与推理引擎封装**
 
-为 vMLX 推理引擎提供原生 macOS 图形界面，可在 Apple Silicon Mac 上离线运行大语言模型、视觉语言模型、29+ 图像生成/编辑模型与本地视频生成模型。内置 OpenAI、Responses、Anthropic、Ollama 兼容 API 端点，可对接 Claude Code、Cursor、Cline 等客户端；提供 20 个内置 MCP 工具、前缀缓存控制、多 Mac 分布式推理、GGUF→MLX 转换与 JANG 量化。通过签名的 DMG 安装包分发，也可从源码构建；要求 macOS 14+ 与 Apple Silicon 芯片。
+面向 Apple Silicon Mac 的原生 macOS 桌面应用，为 vMLX 推理引擎提供图形界面，支持本地离线运行 LLM、视觉语言模型、29+ 图像生成模型与本地视频生成，并内置 OpenAI/Responses/Anthropic/Ollama 兼容 API 端点供外部工具接入。功能包括 20 个 MCP 内置工具、前缀缓存控制、GGUF 转 MLX 与量化、多 Mac 分布式推理。通过 DMG 安装包分发，源码在另一仓库维护；运行需 macOS 14+ 与 Apple Silicon 芯片。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 OpenAI/Responses/Anthropic/Ollama 兼容 API 端点
-- 20 个内置 MCP 工具（文件、shell、git、web 等）
-- 支持文本、视觉、29+ 图像生成与本地视频生成模型
-- 多 Mac 分布式推理与 Pure-SSD/线性 RAM+SSD 前缀缓存
+- 内置 OpenAI、Anthropic、Ollama 兼容 API 端点
+- 20 个内置 MCP 工具（文件、shell、git、web 搜索等）
+- Pure-SSD 与 RAM+SSD 前缀缓存控制
+- 跨 Thunderbolt 5/以太网/WiFi/Tailscale 的多 Mac 分布式推理
 
 ## 适用场景
 
-- 在 Mac 上离线运行本地大语言模型和视觉模型
-- 把本地模型以 OpenAI/Anthropic 兼容 API 提供给 Claude Code、Cursor 等工具
-- 在 Mac 上本地生成和编辑图片、生成视频
-- 把多台 Apple Silicon Mac 组成分布式推理池
+- 在 Mac 上本地离线运行大模型聊天与推理
+- 为 Claude Code、Cursor 等工具提供本地 API 后端
+- 本地生成图像和视频
+- 将多台 Apple Silicon Mac 组成推理池
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` `模型量化` · 领域:内容生成
+`图像生成` `视频生成` `推理引擎` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  Native macOS app for the vMLX inference engine on Apple Silicon (M1–M5)
 > L11: **MLX Studio** is the native macOS desktop app for vMLX — run frontier LLMs, vision-language models, 29+ image gene
-> L51: - **Full API Parity** — OpenAI (`/v1/chat/completions`, `/v1/responses`, `/v1/images/*`, `/v1/videos/*`), Anthropic
+> L63: - **Full API Parity** — OpenAI (`/v1/chat/completions`, `/v1/responses`, `/v1/images/*`, `/v1/videos/*`), Anthropic
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `0570f7fbe943` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7be7c7f9474e` · [字段定义](../../DATASET.md)*

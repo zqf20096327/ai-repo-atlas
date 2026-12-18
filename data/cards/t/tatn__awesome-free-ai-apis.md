@@ -1,6 +1,6 @@
 # tatn/awesome-free-ai-apis
 
-⭐ 10 · 推送 2026-04-18 · [GitHub](https://github.com/tatn/awesome-free-ai-apis) · 个人维护
+⭐ 11 · 推送 2026-04-18 · [GitHub](https://github.com/tatn/awesome-free-ai-apis) · 个人维护
 
 **免费 AI/LLM API 资源清单：列出限额与定价**
 

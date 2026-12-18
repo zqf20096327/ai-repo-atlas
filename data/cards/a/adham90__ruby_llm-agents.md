@@ -1,6 +1,6 @@
 # adham90/ruby_llm-agents
 
-⭐ 139 · Ruby · MIT · 推送 2026-10-09 · [GitHub](https://github.com/adham90/ruby_llm-agents) · [官网](https://rubygems.org/gems/ruby_llm-agents) · 个人维护
+⭐ 140 · Ruby · MIT · 推送 2026-10-09 · [GitHub](https://github.com/adham90/ruby_llm-agents) · [官网](https://rubygems.org/gems/ruby_llm-agents) · 个人维护
 
 **Rails 引擎：构建并监控 LLM AI agent，含成本与预算管理**
 

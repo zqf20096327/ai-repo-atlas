@@ -1,6 +1,6 @@
 # 0xdeadf1sh/polyphemus-ai
 
-⭐ 91 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/0xdeadf1sh/polyphemus-ai) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/0xdeadf1sh/polyphemus-ai) · 个人维护
 
 **个人血糖预测模型动物园：35 个预测器在自有与公开数据上训练评测**
 

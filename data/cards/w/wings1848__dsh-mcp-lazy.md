@@ -1,6 +1,6 @@
 # wings1848/dsh-mcp-lazy
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wings1848/dsh-mcp-lazy) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wings1848/dsh-mcp-lazy) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的惰性 MCP 网关插件：单工具代理省 token**
 

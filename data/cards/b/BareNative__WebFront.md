@@ -1,6 +1,6 @@
 # BareNative/WebFront
 
-⭐ 55 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
+⭐ 55 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
 **C++23 头文件 UI 框架：用 TypeScript/React 界面驱动桌面与嵌入式 C++ 程序**
 

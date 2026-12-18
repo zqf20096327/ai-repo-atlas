@@ -1,10 +1,10 @@
 # NVIDIA/dgx-spark-playbooks
 
-⭐ 1,554 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/NVIDIA/dgx-spark-playbooks) · 组织维护
+⭐ 1,554 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/dgx-spark-playbooks) · 组织维护
 
-**为 DGX Spark 用户提供 AI/ML 工作负载部署的分步操作手册集**
+**为 DGX Spark 设备提供 AI/ML 工作负载搭建的分步手册集**
 
-NVIDIA 维护的手册合集，为搭载 Blackwell 架构的 DGX Spark 设备提供部署 AI/ML 工作负载的逐步指南。每份手册包含前置条件、步骤说明、故障排查与示例代码，主题覆盖框架安装配置、优化模型推理、开发环境搭建、多设备分布式连接、LLM 微调与本地部署（llama.cpp/vLLM/SGLang/Ollama）、Agent 搭建及远程访问等，另附文档、开发者论坛与许可说明链接。
+NVIDIA 维护的官方手册集合，面向拥有 DGX Spark（Blackwell 架构）设备的用户，提供搭建 AI/ML 工作负载的分步指南，内容涵盖 AI 框架安装配置、优化模型推理、开发环境搭建、设备连接管理、多机分布式组网、LLM 微调与本地部署等。每篇手册包含前置条件、步骤说明、故障排查与示例代码。手册本身不实现模型，属于指南/教程型资源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA 维护的手册合集，为搭载 Blackwell 架构的 DGX Spark 设备提
 
 ## 能力要点
 
-- 约 60 份分步手册，含前置条件、排障指引与示例代码
-- 覆盖本地 LLM 推理、微调、多设备分布式与量化部署主题
-- 包含多模态推理、RAG、知识图谱构建等应用手册
+- 覆盖框架安装、推理运行、开发环境与设备管理的分步手册
+- 包含多台 DGX Spark 分布式组网与多节点通信（NCCL）指南
+- 包含本地 LLM 部署（llama.cpp/vLLM/SGLang/Ollama）与微调（Unsloth/NeMo/LLaMA Factory）手册
+- 每篇含前置条件、步骤、故障排查与示例代码
 
 ## 适用场景
 
-- 在 DGX Spark 上从零部署本地 LLM 推理服务
-- 按手册搭建多设备分布式工作负载
-- 参考手册微调专属 LLM 或图像生成模型
-- 配置开发环境与远程访问
+- 在 DGX Spark 上从零搭建 LLM 本地推理服务
+- 按手册配置多台设备的分布式训练/推理环境
+- 查找设备远程访问与监控的设置步骤
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ NVIDIA 维护的手册合集，为搭载 Blackwell 架构的 DGX Spark 设备提
 
 > L5: Collection of step-by-step playbooks for setting up AI/ML workloads on NVIDIA DGX Spark devices with Blackwell archi
 > L9: These playbooks provide detailed instructions for:
-> L17: ## Available Playbooks
+> L15: Each playbook includes prerequisites, step-by-step instructions, troubleshooting guidance, and example code.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e05e31fb5bae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `44871c09c063` · [字段定义](../../DATASET.md)*

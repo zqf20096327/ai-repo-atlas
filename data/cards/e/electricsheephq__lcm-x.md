@@ -1,10 +1,10 @@
 # electricsheephq/lcm-x
 
-⭐ 905 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
+⭐ 905 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
 
-**为 Hermes Agent 提供无损本地记忆与可检索上下文的插件**
+**Hermes Agent 的无损上下文记忆插件：本地保存每轮对话并可检索**
 
-LCM-X 是 Hermes Agent 的上下文引擎插件，用本地 SQLite 存储保留全部原始消息，将旧上下文压缩为层次化摘要 DAG，并提供一组召回工具（lcm_grep、lcm_recall、lcm_expand 等）让 agent 在压缩后仍能检索精确细节。默认本地运行无需 API key，语义检索默认用进程内 FastEmbed，可选 Voyage、OpenAI 兼容或 Ollama 后端。要求 Hermes ≥1.0.3；另有面向 Claude Code 的独立发布版本。敏感信息脱敏与消息忽略等删除功能默认关闭。
+以 Hermes 插件形式安装的上下文引擎，将一次性压缩替换为 SQLite 存储加 DAG 摘要的机制：原始消息持久化在插件本地库中，旧上下文折叠为分层摘要节点，代理可通过一组 lcm_* 工具搜索、检视和展开被压缩的内容。提供 FTS 元数据、语义检索（本地 FastEmbed 或可选 Voyage/OpenAI 兼容/Ollama）、敏感信息脱敏、大载荷外置与诊断命令。要求 Hermes 1.0.3+，默认本地路径无需 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ LCM-X 是 Hermes Agent 的上下文引擎插件，用本地 SQLite 存储保留�
 
 ## 能力要点
 
-- SQLite + FTS 本地存储保留原始消息，摘要形成层次化 DAG
-- 16 个声明工具中的 13 个默认提供给 agent 做检索与下钻
-- 默认本地 FastEmbed 语义检索，可选 Voyage/OpenAI 兼容/Ollama 后端
-- 默认无需 API key；敏感模式脱敏、消息忽略均为 opt-in
+- SQLite 原始消息存储 + 分层摘要 DAG 的上下文引擎
+- 16 个声明工具（默认广播 13 个）供代理检索压缩前内容
+- 本地 FastEmbed 语义检索，可选 Voyage/OpenAI 兼容/Ollama
+- 敏感模式脱敏、载荷外置、备份优先的修复路径
 
 ## 适用场景
 
-- 长会话 agent 压缩后仍需回溯原始消息细节
-- 多会话记忆按日/周/月汇总并按自然时间召回
-- 需要大体积工具输出外置并在之后展开的场景
+- 长会话中让代理找回早期被压缩的对话细节
+- 按 glob 模式忽略噪声会话或设为只读
+- 压缩前脱敏 API key、bearer token 等敏感信息
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ LCM-X 是 Hermes Agent 的上下文引擎插件，用本地 SQLite 存储保留�
 ## 证据(README 行号)
 
 > L3: Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent
-> L16: hermes plugins install hermes-lcm-x --enable
 > L80: LCM-X replaces one-shot active-context compression with a SQLite-backed,
+> L121: 1. **Persists messages** in a plugin-local SQLite store with FTS metadata.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `af2a8e9c14b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `93c2dc20f06e` · [字段定义](../../DATASET.md)*

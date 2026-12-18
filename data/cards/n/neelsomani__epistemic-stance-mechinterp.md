@@ -1,6 +1,6 @@
 # neelsomani/epistemic-stance-mechinterp
 
-⭐ 10 · Python · 推送 2025-12-22 · [GitHub](https://github.com/neelsomani/epistemic-stance-mechinterp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究语言模型内部认知立场表征的可解释性实验代码库**
 

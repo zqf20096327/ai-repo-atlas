@@ -1,10 +1,10 @@
 # NeuralNomadsAI/CodeNomad
 
-⭐ 2,691 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
+⭐ 2,711 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
 
-**开发者的 OpenCode 原生 Rust 桌面客户端**
+**给开发者的 OpenCode 原生 Rust 客户端/工作区**
 
-OpenCode 的原生 Rust 客户端，提供桌面、WebAssembly 浏览器与移动端工作区：通过 `codenomad-rs` 服务器与 OpenCode V2 引擎通信，覆盖多项目标签页、会话全历史检索、Git worktree 管理、递归 Mission 任务树、面板扩展（SideCar）、语音输入与远程配对。一套 Rust 代码面向 Windows/macOS/Linux/Android/iOS/Web 打包，运行时不需要 Node.js 或 npm。要求系统装有 OpenCode 2.4.2+，Linux 需 GTK 3 与 WebKitGTK 4.1 运行库，Git 为仓库功能所必需。
+以 Rust 编写的 OpenCode 桌面/网页/移动工作区，一个代码库覆盖 Windows、macOS、Linux、WebAssembly 浏览器、Android 与 iOS，运行时不含 Electron/Chromium/Node.js。核心机制：桌面包内捆绑 codenomad-rs 服务器与 OpenCode 插件，通过共享 OpenCode 服务管理会话与消息；提供递归 Missions 任务树、全历史搜索、Git worktree 管理、面板扩展（SideCars）、语音输入，以及经 OpenTunnel 中继或直连 HTTPS 的远程配对。要求 OpenCode V2 2.4.2+，Git 需对后端可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenCode 的原生 Rust 客户端，提供桌面、WebAssembly 浏览器与移�
 
 ## 能力要点
 
-- 单一代码库产出 Windows/macOS/Linux/WebAssembly/Android/iOS 客户端，无需 Node.js 运行时
-- 一个窗口内同时打开本地项目与多台配对远程服务器，支持 OpenTunnel 中继免开入站端口
-- 递归 Missions 任务树：协调器向原生 OpenCode 会话委派有界任务，支持定时与事件驱动
-- 沙箱 JS/TS 面板扩展与 SideCar，可嵌入第三方 Web 工具与 WebView 预览
+- 一个 Rust 代码库构建桌面/WebAssembly/Android/iOS 多端，运行时无 Node.js 依赖
+- 递归 Missions 任务树，协调器将任务委派给原生 OpenCode 会话
+- 单窗口内混合本地与多个配对远程服务器的多后端工作区
+- OpenTunnel 中继远程配对，无需开放入站端口或 SSH 隧道
 
 ## 适用场景
 
-- 为 OpenCode 编码代理找一个原生桌面/移动工作区
-- 在本地与远程服务器之间统一管理多个项目会话
-- 用任务树把长时开发工作委派给无头代理执行
-- 通过手机或浏览器远程接入开发机上的代理会话
+- 在一个工作区里管理多个项目的编码 Agent 会话与 Git worktree
+- 把长任务拆解给 Missions 任务树无头执行
+- 通过手机或浏览器远程连接家里的开发服务器
+- 在右侧面板嵌入 VSCode 等可信 Web 工具作为 SideCar
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ OpenCode 的原生 Rust 客户端，提供桌面、WebAssembly 浏览器与移�
 
 ## 证据(README 行号)
 
-> L5: ## The Native Rust OpenCode Client for Developers
 > L7: **CodeNomad 2.0** is a native **Rust** desktop, web, and mobile workspace for OpenCode, combining a GPU-accelerated 
-> L103: CodeNomad requires **OpenCode V2 2.4.2 or later** (**2.5.1** recommended). Newer or custom version labels undergo 
+> L103: CodeNomad requires **OpenCode V2 2.4.2 or later** (**2.6.4** recommended). Newer or custom version labels undergo 
+> L105: - **One shared OpenCode service** owns sessions and messages. Closing a CodeNomad tab, window, or backend leaves t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c0ba22e37dc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3a9a6eea935f` · [字段定义](../../DATASET.md)*

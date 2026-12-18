@@ -1,6 +1,6 @@
 # karthikrshet/NeuroSymbolic-AI
 
-⭐ 3 · Python · 推送 2026-11-04 · [GitHub](https://github.com/karthikrshet/NeuroSymbolic-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向金融合规决策的神经符号多智能体平台**
 

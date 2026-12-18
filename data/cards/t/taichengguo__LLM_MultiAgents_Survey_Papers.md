@@ -1,6 +1,6 @@
 # taichengguo/LLM_MultiAgents_Survey_Papers
 
-⭐ 1,342 · 推送 2026-12-15 · [GitHub](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) · [官网](https://arxiv.org/abs/2402.01680) · 组织维护
+⭐ 1,343 · 推送 2026-12-15 · [GitHub](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) · [官网](https://arxiv.org/abs/2402.01680) · 组织维护
 
 **面向研究者的 LLM 多智能体论文分类清单（IJCAI 2024 综述配套）**
 

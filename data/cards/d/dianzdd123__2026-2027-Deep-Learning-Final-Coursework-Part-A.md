@@ -1,6 +1,6 @@
 # dianzdd123/2026-2027-Deep-Learning-Final-Coursework-Part-A
 
-⭐ 3 · Python · 推送 2026-11-30 · [GitHub](https://github.com/dianzdd123/2026-2027-Deep-Learning-Final-Coursework-Part-A) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **帝国理工深度学习期末课程作业材料与触觉数据集**
 

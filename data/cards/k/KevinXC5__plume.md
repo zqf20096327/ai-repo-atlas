@@ -1,6 +1,6 @@
 # KevinXC5/plume
 
-⭐ 10 · Go · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
+⭐ 10 · Go · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
 
 **给需要多邮箱管理的用户一款轻量原生桌面邮件客户端**
 

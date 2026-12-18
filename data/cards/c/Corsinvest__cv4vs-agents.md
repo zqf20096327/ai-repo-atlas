@@ -1,6 +1,6 @@
 # Corsinvest/cv4vs-agents
 
-⭐ 19 · C# · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Corsinvest/cv4vs-agents) · [官网](https://marketplace.visualstudio.com/items?itemName=Corsinvest.cv4vs-agents) · 组织维护 · 中文 README
+⭐ 19 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Corsinvest/cv4vs-agents) · [官网](https://marketplace.visualstudio.com/items?itemName=Corsinvest.cv4vs-agents) · 组织维护 · 中文 README
 
 **把 Claude Code CLI 嵌入 Visual Studio 的 IDE 扩展**
 

@@ -1,6 +1,6 @@
 # halt95/merlin-engine
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
 
 **在消费级 Ampere/Ada GPU 上以原生上下文窗口服务开源模型的推理引擎**
 

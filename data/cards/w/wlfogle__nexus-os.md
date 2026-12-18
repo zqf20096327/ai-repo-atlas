@@ -1,6 +1,6 @@
 # wlfogle/nexus-os
 
-⭐ 14 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/wlfogle/nexus-os) · 个人维护
+⭐ 14 · Rust · 推送 2026-12-18 · [GitHub](https://github.com/wlfogle/nexus-os) · 个人维护
 
 **面向 AI/ML 工作负载的自研 Rust 微内核操作系统**
 

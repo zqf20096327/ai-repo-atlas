@@ -1,10 +1,10 @@
 # langchain-ai/langchain-skills
 
-⭐ 1,396 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langchain-ai/langchain-skills) · 组织维护
+⭐ 1,397 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langchain-ai/langchain-skills) · 组织维护
 
-**为编程 Agent 提供 LangChain/LangGraph 开发技能包**
+**为编码 Agent 提供 LangChain/LangGraph/LangSmith 开发技能包**
 
-LangChain 官方发布的技能插件：为支持 Agent Skills 规范的编程 Agent（Claude Code、Codex、Cursor、Windsurf、Deep Agents Code）提供使用 Deep Agents、LangGraph、LangChain 构建应用、用 LangSmith 做评测、编写 Harbor 基准的指导内容。安装方式包括 Claude Code/Codex/Deep Agents Code 插件市场、npx skills 单技能安装、克隆仓库后运行 install.sh/install.ps1；插件安装额外注册 langchain-docs 与 langchain-reference 两个文档 MCP 服务器，仅装技能时不注册 MCP。构建出的应用运行时需自行配置模型提供方凭证。
+LangChain 官方发布的技能插件仓库，为 Deep Agents、LangGraph、LangChain 应用开发及 LangSmith 评测、Harbor 基准工程提供指导性技能，并通过 MCP 连接官方文档与 API 参考。支持 Claude Code、Codex、Cursor、Windsurf、Deep Agents Code 等符合 Agent Skills 规范的编码 Agent，安装方式包括插件市场、npx skills、克隆仓库运行 install.sh/install.ps1。项目声明处于早期开发阶段，API 与技能内容可能变化。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LangChain 官方发布的技能插件：为支持 Agent Skills 规范的编程 A
 
 ## 能力要点
 
-- 以插件/技能形式为多种编程 Agent 提供 LangChain 生态开发指导
-- 插件安装捆绑官方文档与 API 参考 MCP 连接
-- 支持 npx skills、marketplace、克隆仓库三种安装路径
-- 自带的 langsmith setup 可将技能复制到 Cursor/Codex 目录
+- 插件安装注册 langchain-docs 与 langchain-reference 两个文档 MCP 服务器
+- 支持 Claude Code/Codex/Deep Agents Code 插件市场及 npx skills 多种安装路径
+- 可选配置 LangSmith CLI 以查询和管理授权工作区
+- 自带从旧版独立技能（langsmith-skills 等）迁移的流程
 
 ## 适用场景
 
-- 让 Claude Code 等 Agent 按 LangChain 官方最佳实践编写应用
-- 开发时让 Agent 查询官方文档与 API 参考
-- 用 LangSmith 技能做 Agent 追踪与评测实验
+- 在 Claude Code 等编码 Agent 中获得 LangChain/LangGraph 官方开发指导
+- 让 Agent 直接查阅 LangChain 官方文档与 API 参考
+- 通过技能指导完成 LangSmith 追踪与评测工程
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Opinionated skills for building applications with Deep Agents, LangGraph, and
+> L13: ## Supported Coding Agents
 > L16: including Deep Agents Code, Claude Code, Cursor, and Windsurf, the skills can
-> L109: Plugin installation registers two documentation MCP servers:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a8fbb93eac33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d12d3ed2bde9` · [字段定义](../../DATASET.md)*

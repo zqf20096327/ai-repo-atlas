@@ -1,10 +1,10 @@
 # gufo-org/gufo
 
-⭐ 1,616 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,642 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
-**面向 AMD Strix Halo 单机的开源推理引擎，提供多模态模型服务**
+**面向 AMD Strix Halo 单机的多模态模型推理引擎**
 
-Gufo 是一个开源推理引擎，专为 AMD Strix Halo（Ryzen AI MAX+ 395，gfx1151）单机设计，利用其最高 128 GiB 统一内存。单个二进制内提供文本、嵌入、语音、图像与视频模型服务，暴露 OpenAI 兼容 API，缓存机制面向重发长对话的编码 agent，扩展机制允许用户接入自己的模型。支持 Linux 与 Windows。模型经质量报告与独立参照对比后方可优化。Gufo 代码为 MIT 许可，各模型权重沿用发布方条款，部分为非商业许可。
+为 AMD Strix Halo（Ryzen AI MAX+ 395，gfx1151，最高 128 GiB 统一内存）定制的开源推理引擎：单一二进制内提供文本、嵌入、语音（ASR/TTS）、图像与视频模型的推理服务，通过 OpenAI 兼容 API 暴露。内置面向 coding agents 长对话复用的缓存机制，支持模型扩展注册表、两台机器经 USB4 跨机运行；每个模型经与独立参照的对比质量报告后优化。Linux 发行版为主（提供 Debian/Arch 包、Nix、源码构建），Windows 原生支持；引擎代码 MIT，模型权重遵循各自发布方条款（部分为非商业许可）。
 
 ## 筛选速览
 
@@ -13,33 +13,31 @@ Gufo 是一个开源推理引擎，专为 AMD Strix Halo（Ryzen AI MAX+ 395，g
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一二进制提供文本、嵌入、语音、图像与视频模型，OpenAI 兼容 API
-- 缓存机制面向重发长对话的编码 agent
-- 扩展注册表可在不改动引擎的情况下加装模型（gufo extension install）
-- 模型可经 USB4 跨两台 Strix Halo 机器运行
+- 单一二进制同时服务文本、嵌入、ASR、TTS、图像与视频模型，OpenAI 兼容 API
+- 针对 Strix Halo 芯片调优内核，支持两台机器经 USB4 跨机运行模型
+- 为 coding agents 长对话重发场景设计的缓存
+- 扩展注册表可在不改动引擎的情况下添加自有模型
 
 ## 适用场景
 
-- 在 Ryzen AI MAX+ 395 工作站上本地部署文本与图像模型服务
-- 为本地编码 agent 提供带长对话缓存的推理后端
-- 通过 OpenAI 兼容 API 接入 Open WebUI、OpenAI SDK、Codex 等客户端
-- 本地运行语音识别、TTS 与视频生成模型
+- 在 Strix Halo 单机上本地运行 LLM、语音与图像视频模型
+- 为本地 coding agents 提供带缓存的 OpenAI 兼容推理端点
+- 用扩展机制接入自定义模型权重
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L14: Gufo is an open-source inference engine for one machine: AMD Strix Halo, the
-> L16: unified memory. It serves text, embedding, speech, image and video models over
 > L17: OpenAI-compatible APIs, from a single binary with kernels tuned for that chip.
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `91b5b01b93f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5e7b82b48f8a` · [字段定义](../../DATASET.md)*

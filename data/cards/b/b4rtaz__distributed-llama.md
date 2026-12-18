@@ -1,6 +1,6 @@
 # b4rtaz/distributed-llama
 
-⭐ 3,158 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/b4rtaz/distributed-llama) · 个人维护
+⭐ 3,159 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/b4rtaz/distributed-llama) · 个人维护
 
 **把家用设备组成集群加速 LLM 推理的运行时**
 

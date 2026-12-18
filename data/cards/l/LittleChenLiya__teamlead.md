@@ -1,6 +1,6 @@
 # LittleChenLiya/teamlead
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
+⭐ 74 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
 **为 coding agent 编排并行任务线的 CLI/MCP 调度器**
 

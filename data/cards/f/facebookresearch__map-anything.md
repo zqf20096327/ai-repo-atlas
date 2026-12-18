@@ -1,6 +1,6 @@
 # facebookresearch/map-anything
 
-⭐ 4,096 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/facebookresearch/map-anything) · 组织维护
+⭐ 4,109 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/facebookresearch/map-anything) · 组织维护
 
 **面向研究者的通用前馈度量三维重建框架**
 

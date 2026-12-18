@@ -1,6 +1,6 @@
 # plastic-labs/openclaw-honcho
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/plastic-labs/openclaw-honcho) · [官网](https://honcho.dev) · 组织维护
+⭐ 97 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/plastic-labs/openclaw-honcho) · [官网](https://honcho.dev) · 组织维护
 
 **为 OpenClaw 代理接入 Honcho 记忆服务的插件**
 

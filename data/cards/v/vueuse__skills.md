@@ -1,6 +1,6 @@
 # vueuse/skills
 
-⭐ 412 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vueuse/skills) · 组织维护
+⭐ 413 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/vueuse/skills) · 组织维护
 
 **帮助 AI agent 准确使用 VueUse 的技能包**
 

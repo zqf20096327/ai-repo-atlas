@@ -1,6 +1,6 @@
 # nxtg-ai/forge-orchestrator
 
-⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
+⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
 
 **为 Claude Code 等多 AI 编码工具在共享仓库上提供编排与文件锁**
 

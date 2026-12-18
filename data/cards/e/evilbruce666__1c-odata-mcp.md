@@ -1,6 +1,6 @@
 # evilbruce666/1c-odata-mcp
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护 · 中文 README
 
 **把 Claude/ChatGPT/Cursor 等 AI 客户端接入 1C ERP 数据库的 MCP 服务器**
 

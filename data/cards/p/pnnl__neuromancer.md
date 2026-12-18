@@ -1,6 +1,6 @@
 # pnnl/neuromancer
 
-⭐ 1,402 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/pnnl/neuromancer) · [官网](https://pnnl.github.io/neuromancer/) · 组织维护
+⭐ 1,404 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/pnnl/neuromancer) · [官网](https://pnnl.github.io/neuromancer/) · 组织维护
 
 **科研可微编程库：解参数化约束优化、系统辨识与预测控制**
 

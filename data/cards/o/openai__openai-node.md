@@ -1,10 +1,10 @@
 # openai/openai-node
 
-⭐ 11,317 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
+⭐ 11,320 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
 
-**开发者调用 OpenAI REST API 的官方 TypeScript/JavaScript SDK**
+**给 JS/TS 开发者的 OpenAI API 官方 SDK 库**
 
-OpenAI 官方 JavaScript/TypeScript 库，由 OpenAPI 规范生成，封装 REST API 的完整访问。覆盖 Responses API 文本生成、图像分析、SSE 流式响应、文件上传、Webhook 签名验证、自动分页、WebSocket 实时多模态会话，以及 Kubernetes/Azure/GCP 工作负载身份认证与 X.509 证书。内置错误分类、指数退避重试（默认 2 次）、超时配置、请求取消与请求 ID 记录。支持 Azure OpenAI 端点。
+OpenAI 官方发布的 JavaScript / TypeScript 库，由 OpenAPI 规范生成，提供对 OpenAI REST API 的访问。覆盖 Responses API 调用、多轮对话状态管理、工具结果中的音频处理、图像理解、流式响应（SSE）、文件上传、Webhook 签名验证、自动重试与超时配置、请求取消、请求 ID 记录和自动分页。支持 workload identity 认证（Kubernetes/Azure/GCP/X.509 证书），通过 npm 安装，也可在 Deno 中直接从 npm 导入。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@ OpenAI 官方 JavaScript/TypeScript 库，由 OpenAPI 规范生成，封装 REST
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 由 OpenAPI 规范生成，访问 OpenAI REST API 的完整接口
-- SSE 流式响应与 WebSocket Realtime 实时多模态会话
-- Kubernetes/Azure/GCP 工作负载身份与 X.509 证书认证
-- 自动重试、超时、取消、分页与请求 ID 调试支持
+- Responses API 调用与多轮对话历史管理辅助方法
+- SSE 流式响应与自动分页
+- Kubernetes/Azure/GCP/X.509 workload identity 认证
+- Webhook 签名验证、自动重试、超时与请求取消
 
 ## 适用场景
 
-- 在 Node.js/Deno 项目中调用 OpenAI 模型生成文本
-- 构建低延迟语音/文本实时对话应用
-- 为云端自动化环境配置短期令牌认证
-- 验证并处理 OpenAI Webhook 事件
+- 在 Node.js/Deno 后端接入 OpenAI API 生成文本或分析图像
+- 构建带流式输出与多轮对话的 LLM 应用
+- 在云托管环境中用短期令牌替代长期 API key 做认证
+- 验证 OpenAI Webhook 事件并解析载荷
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API SDK
+ · 领域:LLM 基础设施/客户端 SDK
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `25f84c582327` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6c037ce83886` · [字段定义](../../DATASET.md)*

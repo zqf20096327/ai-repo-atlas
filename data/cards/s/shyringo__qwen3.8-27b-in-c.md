@@ -1,6 +1,6 @@
 # shyringo/qwen3.8-27b-in-c
 
-⭐ 25 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/qwen3.8-27b-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
+⭐ 26 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/qwen3.8-27b-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
 
 **纯 C 实现：在单颗笔记本 CPU 上运行 Qwen3.8-27B 对话**
 

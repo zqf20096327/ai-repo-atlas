@@ -1,6 +1,6 @@
 # lei-ctyh/MacroHardTodo
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · [官网](https://lei-ctyh.github.io/MacroHardTodo/) · 个人维护 · 中文 README
+⭐ 64 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · [官网](https://lei-ctyh.github.io/MacroHardTodo/) · 个人维护 · 中文 README
 
 **本地优先的开源待办应用：微软 To Do 一键迁移与 AI Agent 接入**
 

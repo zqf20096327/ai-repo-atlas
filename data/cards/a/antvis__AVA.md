@@ -1,6 +1,6 @@
 # antvis/AVA
 
-⭐ 1,740 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/antvis/AVA) · [官网](https://ava.antv.vision) · 组织维护 · 中文 README
+⭐ 1,739 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/antvis/AVA) · [官网](https://ava.antv.vision) · 组织维护 · 中文 README
 
 **AI 原生可视化分析框架：为应用与 agent 提供自然语言数据分析**
 

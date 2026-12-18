@@ -1,6 +1,6 @@
 # ultralytics/yolo26
 
-⭐ 212 · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/yolo26) · [官网](https://platform.ultralytics.com/ultralytics/yolo26) · 组织维护
+⭐ 216 · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/yolo26) · [官网](https://platform.ultralytics.com/ultralytics/yolo26) · 组织维护
 
 **为开发者提供 YOLO26 视觉模型的检测、分割、跟踪等任务入口**
 

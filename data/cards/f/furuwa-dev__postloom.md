@@ -1,6 +1,6 @@
 # furuwa-dev/postloom
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/furuwa-dev/postloom) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/furuwa-dev/postloom) · 组织维护 · 中文 README
 
 **自托管的多平台社交媒体内容制作工作台**
 

@@ -1,6 +1,6 @@
 # velo4705/awesome-free-byok-models
 
-⭐ 110 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/velo4705/awesome-free-byok-models) · 个人维护
+⭐ 110 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/velo4705/awesome-free-byok-models) · 个人维护
 
 **面向开发者的免信用卡免费 LLM API 清单（BYOK 模式）**
 

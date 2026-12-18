@@ -1,6 +1,6 @@
 # dmMaze/BallonsTranslator
 
-⭐ 5,385 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/dmMaze/BallonsTranslator) · 个人维护 · 中文 README
+⭐ 5,386 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/dmMaze/BallonsTranslator) · 个人维护 · 中文 README
 
 **深度学习辅助的漫画翻译工具，支持一键机翻与图文编辑**
 

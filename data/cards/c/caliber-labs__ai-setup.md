@@ -1,6 +1,6 @@
 # caliber-labs/ai-setup
 
-⭐ 1,329 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/caliber-labs/ai-setup) · [官网](https://trycaliber.ai) · 组织维护
+⭐ 1,330 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/caliber-labs/ai-setup) · [官网](https://trycaliber.ai) · 组织维护
 
 **为 AI 编码 agent 统一同步生成配置、技能与 MCP 的 CLI**
 

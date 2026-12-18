@@ -1,6 +1,6 @@
 # ritankarsaha/AgentReplay
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ritankarsaha/AgentReplay) · [官网](https://agentreplay.space) · 个人维护
+⭐ 120 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ritankarsaha/AgentReplay) · [官网](https://agentreplay.space) · 个人维护
 
 **为 AI Agent 提供工具调用确定性回放并生成回归测试**
 

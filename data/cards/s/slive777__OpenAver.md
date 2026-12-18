@@ -1,6 +1,6 @@
 # slive777/OpenAver
 
-⭐ 391 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/slive777/OpenAver) · [官网](https://openaver.slive.uk/about) · 个人维护 · 中文 README
+⭐ 392 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/slive777/OpenAver) · [官网](https://openaver.slive.uk/about) · 个人维护 · 中文 README
 
 **JAV 元数据刮削与片库浏览桌面应用，为 Jellyfin/Emby/Kodi 生成 NFO 和封面**
 

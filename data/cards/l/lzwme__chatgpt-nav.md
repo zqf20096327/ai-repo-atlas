@@ -1,6 +1,6 @@
 # lzwme/chatgpt-nav
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lzwme/chatgpt-nav) · [官网](https://lzw.me/x/chatgpt-sites/) · 个人维护 · 中文 README
+⭐ 76 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lzwme/chatgpt-nav) · [官网](https://lzw.me/x/chatgpt-sites/) · 个人维护 · 中文 README
 
 **在线 AI 聊天/绘图/智能体应用网址导航清单（917 站点）**
 

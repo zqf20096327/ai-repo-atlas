@@ -1,6 +1,6 @@
 # jeanzxiang-xjz/my-cfo-agent
 
-⭐ 111 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jeanzxiang-xjz/my-cfo-agent) · [官网](https://www.jeanzcfo.cn/) · 个人维护 · 中文 README
+⭐ 111 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jeanzxiang-xjz/my-cfo-agent) · [官网](https://www.jeanzcfo.cn/) · 个人维护 · 中文 README
 
 **自托管私人财务 Agent：截图自动入账并对话分析现金流**
 

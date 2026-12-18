@@ -1,6 +1,6 @@
 # KegangWangCCNU/FacePhys-Demo
 
-⭐ 66 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/KegangWangCCNU/FacePhys-Demo) · [官网](https://kegangwangccnu.github.io/FacePhys-Demo/) · 个人维护
+⭐ 67 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/KegangWangCCNU/FacePhys-Demo) · [官网](https://kegangwangccnu.github.io/FacePhys-Demo/) · 个人维护
 
 **浏览器端摄像头 rPPG 实时心率监测 Web 应用**
 

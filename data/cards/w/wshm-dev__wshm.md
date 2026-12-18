@@ -1,6 +1,6 @@
 # wshm-dev/wshm
 
-⭐ 98 · Rust · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/wshm-dev/wshm) · [官网](https://wshm.dev) · 组织维护
+⭐ 98 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wshm-dev/wshm) · [官网](https://wshm.dev) · 组织维护
 
 **自托管仓库 Agent：为多平台 Git 仓库自动化 issue 分诊与 PR 分析**
 

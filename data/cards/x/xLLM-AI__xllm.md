@@ -1,6 +1,6 @@
 # xLLM-AI/xllm
 
-⭐ 1,643 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/xLLM-AI/xllm) · [官网](https://xllm-ai.com/) · 组织维护 · 中文 README
+⭐ 1,644 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/xLLM-AI/xllm) · [官网](https://xllm-ai.com/) · 组织维护 · 中文 README
 
 **面向中国 AI 加速器的 LLM/VLM/DiT 推理引擎**
 

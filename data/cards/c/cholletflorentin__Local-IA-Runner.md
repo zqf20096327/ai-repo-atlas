@@ -1,6 +1,6 @@
 # cholletflorentin/Local-IA-Runner
 
-⭐ 3 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/cholletflorentin/Local-IA-Runner) · 个人维护
+⭐ 3 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cholletflorentin/Local-IA-Runner) · 个人维护
 
 **Windows 桌面应用：本地运行 GGUF 对话与图像生成**
 

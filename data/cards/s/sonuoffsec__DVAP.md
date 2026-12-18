@@ -1,6 +1,6 @@
 # sonuoffsec/DVAP
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/sonuoffsec/DVAP) · 个人维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/sonuoffsec/DVAP) · 个人维护
 
 **本地自托管 AI 安全训练与测试平台：含漏洞靶场、CTF 与基准**
 

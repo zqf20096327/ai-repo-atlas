@@ -1,6 +1,6 @@
 # baguvics/langleak-bench
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/baguvics/langleak-bench) · [官网](https://baguvics.github.io/langleak-bench/) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/baguvics/langleak-bench) · [官网](https://baguvics.github.io/langleak-bench/) · 个人维护 · 中文 README
 
 **LLM 多语言回答语言混杂（中文/英文混入）评测基准**
 

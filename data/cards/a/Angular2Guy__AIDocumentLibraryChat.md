@@ -1,6 +1,6 @@
 # Angular2Guy/AIDocumentLibraryChat
 
-⭐ 31 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Angular2Guy/AIDocumentLibraryChat) · 个人维护
+⭐ 31 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Angular2Guy/AIDocumentLibraryChat) · 个人维护
 
 **演示用 Spring AI 与 Ollama 实现文档库对话及多模态检索的应用**
 

@@ -1,6 +1,6 @@
 # yamadashy/repomix
 
-⭐ 29,988 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yamadashy/repomix) · [官网](https://repomix.com) · 个人维护
+⭐ 30,006 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yamadashy/repomix) · [官网](https://repomix.com) · 个人维护
 
 **把整个代码仓库打包为单个 AI 友好文件的工具**
 

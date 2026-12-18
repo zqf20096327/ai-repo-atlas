@@ -1,6 +1,6 @@
 # excalimate/excalimate
 
-⭐ 119 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/excalimate/excalimate) · [官网](https://excalimate.com) · 个人维护
+⭐ 120 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/excalimate/excalimate) · [官网](https://excalimate.com) · 个人维护
 
 **把 Excalidraw 手绘图变成关键帧动画，并带 AI 驱动创建的 MCP 服务器**
 

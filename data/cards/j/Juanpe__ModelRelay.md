@@ -1,6 +1,6 @@
 # Juanpe/ModelRelay
 
-⭐ 11 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Juanpe/ModelRelay) · [官网](https://juanpecatalan.com) · 个人维护
+⭐ 12 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Juanpe/ModelRelay) · [官网](https://juanpecatalan.com) · 个人维护
 
 **Swift 开发者的多步 AI 工作流编排库：分步选型、类型化传递**
 

@@ -1,10 +1,10 @@
 # We5ter/Scanners-Box
 
-⭐ 9,277 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/We5ter/Scanners-Box) · [官网](https://we5ter.github.io/ai-tools/) · 个人维护 · 中文 README
+⭐ 9,280 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/We5ter/Scanners-Box) · [官网](https://we5ter.github.io/ai-tools/) · 个人维护 · 中文 README
 
-**面向极客、企业与 AI 智能体的开源网络安全工具清单**
+**为极客、企业与AI智能体编目的开源网络安全工具清单**
 
-以分类清单形式收录开源网络安全工具与框架，按 AI 红队框架与 Agent、LLM 驱动的漏洞扫描器、面向 AI 系统的安全审计、AI 基础设施暴露面发现、Agent 运行时管控、Agent 技能安全审计、漏洞发现与修复技能包、Agentic 工作流安全工具包、AI 安全基准与评测等章节组织，每个条目附 GitHub 链接与功能简介，并提供每日 AI 工具精选栏目。本身不提供工具实现，仅做收录与导航。
+以分类目录形式聚合面向 AI 时代的开源安全工具，按 AI 红队框架与 Agent、LLM 驱动的漏洞扫描器、AI 应用安全审计、AI 基础设施攻击面发现、Agent 运行时管控、Agent 技能包安全审计、漏洞发现技能包、Agentic 工作流安全工具箱、AI 安全基准评测等板块组织；每个条目为一段英文摘要加 GitHub 仓库链接，并附提交活跃度与 star 徽章，另提供 Daily AI Tool Picks 日常推荐入口。README 未给出本产品自身的安装与运行方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 9 个安全子领域组织收录条目，每条附 GitHub 链接与简介
-- 覆盖 LLM 红队、prompt injection 扫描、MCP 服务器风险检测等 AI 安全方向
-- 提供每日 AI 工具精选（Daily AI Tool Picks）栏目
-- 提供英文/中文/西语三语 README
+- 按 9 个板块组织的 AI 安全工具分类目录
+- 覆盖 LLM 红队、Agent 沙箱/策略引擎、MCP 服务器扫描等 AI 特有安全领域
+- 每条目附 GitHub 活跃度与 star 徽章
+- 提供 Daily AI Tool Picks 日常推荐
 
 ## 适用场景
 
-- 为安全团队查找开源渗透测试与漏洞扫描工具
-- 为 AI 应用查找 prompt injection 与 LLM 漏洞检测方案
-- 为 AI agent 查找沙箱、审批与治理类运行时管控工具
+- 为 AI agent 红队演练挑选开源工具
+- 评估 AI 基础设施与 agent 技能包的安全风险时找扫描器
+- 为 autonomous agent 选型沙箱与审批管控组件
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: - **EN** The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents
 > L22: ### AI Red Teaming Frameworks & Agents
-> L100: ### AI Infrastructure Attack Surface Discovery
+> L81: ### Security Auditing for AI Agents & Apps
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c31115659a7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `52557544c11f` · [字段定义](../../DATASET.md)*

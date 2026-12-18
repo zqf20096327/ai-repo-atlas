@@ -1,6 +1,6 @@
 # vicentereig/whatsapp-cli
 
-⭐ 211 · Go · 推送 2026-08-08 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
+⭐ 212 · Go · 推送 2026-08-08 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
 
 **供人类与 LLM agent 使用的 WhatsApp 命令行工具**
 

@@ -1,6 +1,6 @@
 # yooroh/Ai-Manus
 
-⭐ 9 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yooroh/Ai-Manus) · 个人维护
+⭐ 8 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yooroh/Ai-Manus) · 个人维护
 
 **给个人用户的沙箱环境通用 AI Agent，可执行代码与控制浏览器**
 

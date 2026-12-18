@@ -1,6 +1,6 @@
 # apache/airflow
 
-⭐ 47,967 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/apache/airflow) · [官网](https://airflow.apache.org/) · 组织维护
+⭐ 47,983 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/apache/airflow) · [官网](https://airflow.apache.org/) · 组织维护
 
 **数据工程师用代码编排、调度、监控工作流的平台**
 

@@ -1,6 +1,6 @@
 # upgundecha/applied-ai
 
-⭐ 17 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/upgundecha/applied-ai) · 个人维护
+⭐ 17 · TypeScript · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/upgundecha/applied-ai) · [官网](https://unmesh.dev/applied-ai/) · 个人维护
 
 **收录企业 AI/ML 落地案例与工程实践的策展知识库**
 

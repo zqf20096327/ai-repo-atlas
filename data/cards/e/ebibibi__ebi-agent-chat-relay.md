@@ -1,6 +1,6 @@
 # ebibibi/ebi-agent-chat-relay
 
-⭐ 68 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 组织维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 组织维护 · 中文 README
 
 **为开发者提供统一控制台，并行运行和管理多个编码 agent**
 

@@ -1,6 +1,6 @@
 # anneschuth/claude-threads
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anneschuth/claude-threads) · [官网](https://claude-threads.run) · 个人维护
+⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/anneschuth/claude-threads) · [官网](https://claude-threads.run) · 个人维护
 
 **在 Slack/Mattermost 中运行 Claude Code 会话的团队聊天机器人**
 

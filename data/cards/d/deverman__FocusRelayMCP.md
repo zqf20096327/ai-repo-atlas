@@ -1,6 +1,6 @@
 # deverman/FocusRelayMCP
 
-⭐ 64 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deverman/FocusRelayMCP) · 个人维护
+⭐ 65 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deverman/FocusRelayMCP) · 个人维护
 
 **给 OmniFocus 用户的 AI 助手桥：安全读写任务与项目**
 

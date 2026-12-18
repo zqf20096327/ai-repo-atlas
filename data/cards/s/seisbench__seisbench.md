@@ -1,6 +1,6 @@
 # seisbench/seisbench
 
-⭐ 433 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/seisbench/seisbench) · 组织维护
+⭐ 434 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/seisbench/seisbench) · 组织维护
 
 **为地震学研究者提供机器学习统一工具箱**
 

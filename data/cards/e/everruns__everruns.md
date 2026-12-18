@@ -1,6 +1,6 @@
 # everruns/everruns
 
-⭐ 79 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/everruns/everruns) · [官网](https://everruns.com/) · 个人维护
+⭐ 79 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/everruns/everruns) · [官网](https://everruns.com/) · 个人维护
 
 **给 Rust 开发者的 AI agent 框架与持久化运行时**
 

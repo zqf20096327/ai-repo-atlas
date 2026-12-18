@@ -1,6 +1,6 @@
 # facebookresearch/swe-sweep
 
-⭐ 284 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/facebookresearch/swe-sweep) · [官网](https://swesweep.com) · 组织维护
+⭐ 285 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/facebookresearch/swe-sweep) · [官网](https://swesweep.com) · 组织维护
 
 **评测 LM 在真实仓库中发现并修复 bug 数量的基准**
 

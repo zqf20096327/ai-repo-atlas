@@ -1,6 +1,6 @@
 # sadia-sigma-lab/BLINDSPOT
 
-⭐ 16 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/sadia-sigma-lab/BLINDSPOT) · [官网](https://arxiv.org/abs/2609.16305) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/sadia-sigma-lab/BLINDSPOT) · [官网](https://arxiv.org/abs/2609.16305) · 组织维护
 
 **长程工具调用 agent 的安全与拒绝校准基准**
 

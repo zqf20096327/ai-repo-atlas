@@ -1,6 +1,6 @@
 # LexCraft-IT/mcp-legal-it
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
 
 **面向意大利律师的 MCP 服务器：在 Claude 中直接查法条、算利息、做 GDPR 合规**
 

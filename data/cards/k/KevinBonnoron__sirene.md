@@ -1,6 +1,6 @@
 # KevinBonnoron/sirene
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KevinBonnoron/sirene) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/KevinBonnoron/sirene) · 个人维护
 
 **自托管多后端文字转语音平台，含语音克隆与 Web UI**
 

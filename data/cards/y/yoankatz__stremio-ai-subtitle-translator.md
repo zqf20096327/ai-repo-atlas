@@ -1,6 +1,6 @@
 # yoankatz/stremio-ai-subtitle-translator
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/yoankatz/stremio-ai-subtitle-translator) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yoankatz/stremio-ai-subtitle-translator) · 个人维护
 
 **自托管 Stremio 插件：用 AI 翻译字幕并处理语法性别**
 

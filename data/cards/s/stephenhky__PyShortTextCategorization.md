@@ -1,6 +1,6 @@
 # stephenhky/PyShortTextCategorization
 
-⭐ 474 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stephenhky/PyShortTextCategorization) · [官网](https://pypi.org/project/shorttext/) · 个人维护
+⭐ 474 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/stephenhky/PyShortTextCategorization) · [官网](https://pypi.org/project/shorttext/) · 个人维护
 
 **短文本分类与挖掘的 Python 机器学习库**
 

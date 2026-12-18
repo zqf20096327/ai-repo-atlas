@@ -1,6 +1,6 @@
 # agent-next/video-agent
 
-⭐ 128 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/agent-next/video-agent) · [官网](https://open-video.ai) · 组织维护
+⭐ 127 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/agent-next/video-agent) · [官网](https://open-video.ai) · 组织维护
 
 **本地视频生成运行时：在自己 GPU 上跑 MiniMax H3**
 

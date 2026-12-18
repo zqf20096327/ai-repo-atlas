@@ -1,6 +1,6 @@
 # mishafyi/OpenDesign-MCP
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mishafyi/OpenDesign-MCP) · [官网](https://www.npmjs.com/package/@mishafyi/opendesign-mcp) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mishafyi/OpenDesign-MCP) · [官网](https://www.npmjs.com/package/@mishafyi/opendesign-mcp) · 个人维护
 
 **为 AI agent 提供跨三个 UI 组件源搜索的 MCP server**
 

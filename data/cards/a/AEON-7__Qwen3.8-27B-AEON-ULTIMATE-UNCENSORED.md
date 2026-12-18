@@ -1,6 +1,6 @@
 # AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED) · [官网](https://huggingface.co/AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED-NVFP4-MIXED) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED) · [官网](https://huggingface.co/AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED-NVFP4-MIXED) · 个人维护
 
 **去审查 Qwen3.8-27B 模型权重及配套 DGX Spark/RTX 部署配方**
 

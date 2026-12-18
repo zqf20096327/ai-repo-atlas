@@ -1,6 +1,6 @@
 # cjinhuo/blazwitcher
 
-⭐ 108 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/cjinhuo/blazwitcher) · [官网](https://blazwitcher.vercel.app/) · 个人维护 · 中文 README
+⭐ 109 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/cjinhuo/blazwitcher) · [官网](https://blazwitcher.vercel.app/) · 个人维护 · 中文 README
 
 **Chrome/Edge 扩展：拼音模糊搜索标签、书签与历史，AI 分组标签**
 

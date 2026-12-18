@@ -1,6 +1,6 @@
 # xsoway/auto-api-test-harness
 
-⭐ 16 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xsoway/auto-api-test-harness) · [官网](https://xsoway.github.io/auto-api-test-harness/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xsoway/auto-api-test-harness) · [官网](https://xsoway.github.io/auto-api-test-harness/) · 个人维护 · 中文 README
 
 **面向 Agent 的 API 测试与用例演化框架：契约转用例、失败转演化**
 

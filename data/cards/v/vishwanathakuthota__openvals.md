@@ -1,6 +1,6 @@
 # vishwanathakuthota/openvals
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 个人维护
+⭐ 58 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 个人维护
 
 **面向企业的 LLM 评测与信任基准框架**
 

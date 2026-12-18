@@ -1,6 +1,6 @@
 # llm-ring/lmring
 
-⭐ 204 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/llm-ring/lmring) · [官网](https://lmring.com) · 组织维护 · 中文 README
+⭐ 204 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/llm-ring/lmring) · [官网](https://lmring.com) · 组织维护 · 中文 README
 
 **可自托管的开源 LLM 竞技场：多模型对比、投票与排行榜**
 

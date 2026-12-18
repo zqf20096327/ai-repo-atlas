@@ -1,6 +1,6 @@
 # dnotitia/akb
 
-⭐ 170 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dnotitia/akb) · 组织维护
+⭐ 170 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/dnotitia/akb) · 组织维护
 
 **供 AI agent 读写组织知识的 MCP 知识库**
 

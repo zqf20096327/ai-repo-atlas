@@ -1,6 +1,6 @@
 # HoffmannAlex/Hack-WiFi-Password-With-AI
 
-⭐ 12 · Python · 推送 2026-11-15 · [GitHub](https://github.com/HoffmannAlex/Hack-WiFi-Password-With-AI) · [官网](https://www.passwordrevelator.net/en/passwifi) · 个人维护
+⭐ 13 · Python · 推送 2026-11-15 · [GitHub](https://github.com/HoffmannAlex/Hack-WiFi-Password-With-AI) · [官网](https://www.passwordrevelator.net/en/passwifi) · 个人维护
 
 **AI 生成候选密码的 WiFi 握手包破解工具**
 

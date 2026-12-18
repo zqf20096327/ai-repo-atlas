@@ -1,6 +1,6 @@
 # Haozhe-Xing/agent_learning
 
-⭐ 857 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Haozhe-Xing/agent_learning) · [官网](https://haozhe-xing.github.io/agent_learning/) · 个人维护 · 中文 README
+⭐ 858 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Haozhe-Xing/agent_learning) · [官网](https://haozhe-xing.github.io/agent_learning/) · 个人维护 · 中文 README
 
 **面向开发者的系统化 AI Agent 开发开源教程书（26 章，中英双语）**
 

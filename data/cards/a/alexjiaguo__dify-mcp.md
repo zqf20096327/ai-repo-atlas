@@ -1,6 +1,6 @@
 # alexjiaguo/dify-mcp
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/alexjiaguo/dify-mcp) · [官网](https://github.com/alexjiaguo/dify-mcp) · 个人维护
+⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/alexjiaguo/dify-mcp) · [官网](https://github.com/alexjiaguo/dify-mcp) · 个人维护
 
 **面向 AI agent 的 Dify 工作流自动化 MCP 服务器与 CLI**
 

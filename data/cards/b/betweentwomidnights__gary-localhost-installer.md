@@ -1,6 +1,6 @@
 # betweentwomidnights/gary-localhost-installer
 
-⭐ 13 · Python · 推送 2026-12-16 · [GitHub](https://github.com/betweentwomidnights/gary-localhost-installer) · [官网](https://thecollabagepatch.com) · 个人维护
+⭐ 13 · Python · 推送 2026-12-18 · [GitHub](https://github.com/betweentwomidnights/gary-localhost-installer) · [官网](https://thecollabagepatch.com) · 个人维护
 
 **一键安装并管理 7 个本地音乐生成模型的 Windows 控制中心**
 

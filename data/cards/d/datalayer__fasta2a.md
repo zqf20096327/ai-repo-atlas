@@ -1,6 +1,6 @@
 # datalayer/fasta2a
 
-⭐ 229 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/datalayer/fasta2a) · 组织维护
+⭐ 230 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/datalayer/fasta2a) · 组织维护
 
 **将任意 AI Agent 封装为 A2A 协议服务器的 Python 库**
 

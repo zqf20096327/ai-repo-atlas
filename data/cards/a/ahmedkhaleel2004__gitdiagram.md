@@ -1,6 +1,6 @@
 # ahmedkhaleel2004/gitdiagram
 
-⭐ 20,240 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) · [官网](https://gitdiagram.com) · 个人维护
+⭐ 20,293 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) · [官网](https://gitdiagram.com) · 个人维护
 
 **给开发者把 GitHub 仓库转成交互式架构图与讲解视频**
 

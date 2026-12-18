@@ -1,6 +1,6 @@
 # Windsland52/create-maa-project
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Windsland52/create-maa-project) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Windsland52/create-maa-project) · 个人维护 · 中文 README
 
 **MaaFW 项目脚手架 CLI 与 MCP Server，生成并维护 Pipeline/Agent 项目**
 

@@ -1,6 +1,6 @@
 # 2nd1st/api-log
 
-⭐ 15 · Go · MIT · 推送 2026-06-06 · [GitHub](https://github.com/2nd1st/api-log) · 个人维护 · 中文 README
+⭐ 16 · Go · MIT · 推送 2026-06-06 · [GitHub](https://github.com/2nd1st/api-log) · 个人维护 · 中文 README
 
 **LLM 网关流量录制代理：透明记录并索引 OpenAI/Anthropic/Gemini trace**
 

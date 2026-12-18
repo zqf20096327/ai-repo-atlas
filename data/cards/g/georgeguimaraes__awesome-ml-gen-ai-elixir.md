@@ -1,6 +1,6 @@
 # georgeguimaraes/awesome-ml-gen-ai-elixir
 
-⭐ 297 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir) · 个人维护
+⭐ 297 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir) · 个人维护
 
 **Elixir 机器学习与生成式 AI 库的策展清单**
 

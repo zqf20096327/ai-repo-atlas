@@ -1,6 +1,6 @@
 # dreamcatchered/pyaterochka-mcp-tool
 
-⭐ 12 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/dreamcatchered/pyaterochka-mcp-tool) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/dreamcatchered/pyaterochka-mcp-tool) · 个人维护
 
 **把 Pyaterochka 超市目录变成 LLM 可调用的 MCP 工具**
 

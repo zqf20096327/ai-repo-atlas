@@ -1,6 +1,6 @@
 # Lxcardoza993/LLMDOG
 
-⭐ 12 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Lxcardoza993/LLMDOG) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Lxcardoza993/LLMDOG) · 个人维护 · 中文 README
 
 **LLM 驱动的本机服务看门狗：探活、诊断、自动修复**
 

@@ -1,6 +1,6 @@
 # google/cameratrapai
 
-⭐ 603 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google/cameratrapai) · 组织维护
+⭐ 603 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/cameratrapai) · 组织维护
 
 **保护研究者用 AI 识别红外相机图像中的野生动物物种**
 

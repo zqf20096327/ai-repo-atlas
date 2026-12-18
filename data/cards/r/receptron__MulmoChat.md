@@ -1,6 +1,6 @@
 # receptron/MulmoChat
 
-⭐ 181 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/receptron/MulmoChat) · 组织维护 · 中文 README
+⭐ 181 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/receptron/MulmoChat) · 组织维护 · 中文 README
 
 **多模态语音聊天研究原型：对话时画布上生成图像/地图/游戏**
 

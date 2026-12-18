@@ -1,6 +1,6 @@
 # LangGOAP/LangGOAP
 
-⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LangGOAP/LangGOAP) · [官网](https://langgoap.dev) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LangGOAP/LangGOAP) · [官网](https://langgoap.dev) · 组织维护
 
 **为 LangGraph agent 提供确定性目标导向规划层的 Python 库**
 

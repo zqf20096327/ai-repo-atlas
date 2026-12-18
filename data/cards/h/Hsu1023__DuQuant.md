@@ -1,6 +1,6 @@
 # Hsu1023/DuQuant
 
-⭐ 191 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Hsu1023/DuQuant) · [官网](https://arxiv.org/abs/2406.01721) · 组织维护
+⭐ 192 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Hsu1023/DuQuant) · [官网](https://arxiv.org/abs/2406.01721) · 组织维护
 
 **面向研究者的 LLM 4-bit 权重-激活量化代码库**
 

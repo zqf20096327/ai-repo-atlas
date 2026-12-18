@@ -1,6 +1,6 @@
 # PalenaAI/litellm-operator
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/PalenaAI/litellm-operator) · [官网](https://litellm-operator.palena.ai/) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/PalenaAI/litellm-operator) · [官网](https://litellm-operator.palena.ai/) · 组织维护
 
 **在 Kubernetes 上声明式部署与管理 LiteLLM AI 网关的 Operator**
 

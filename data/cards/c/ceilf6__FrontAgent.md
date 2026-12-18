@@ -1,6 +1,6 @@
 # ceilf6/FrontAgent
 
-⭐ 125 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ceilf6/FrontAgent) · [官网](https://marketplace.visualstudio.com/items?itemName=ceilf6.frontagent) · 个人维护 · 中文 README
+⭐ 125 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ceilf6/FrontAgent) · [官网](wangjinghong.com/creation/online/harness-study) · 个人维护 · 中文 README
 
 **面向前端工程的 AI 编码 Agent 平台（CLI/VS Code/桌面/MCP）**
 

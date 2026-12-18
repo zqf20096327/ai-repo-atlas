@@ -1,6 +1,6 @@
 # lyracode-app/Lyra-Code
 
-⭐ 66 · Kotlin · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 组织维护 · 中文 README
+⭐ 68 · Kotlin · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 组织维护 · 中文 README
 
 **把 Android 设备变成 AI 编程开发环境的终端应用**
 

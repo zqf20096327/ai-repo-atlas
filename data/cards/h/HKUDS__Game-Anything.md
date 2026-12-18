@@ -1,10 +1,10 @@
 # HKUDS/Game-Anything
 
-⭐ 8,202 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 8,362 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**把想学的知识变成可玩浏览器游戏的 AI 生成平台**
+**把想学的知识点转成可玩的浏览器小游戏（AI 生成）**
 
-Game-Anything 通过编码代理将任意学习主题转化为交互式浏览器游戏，内置 22 款覆盖数学、物理、生命科学等 10 个领域的教学游戏，并提供 GameHub 游戏目录。生成流程含设计评审、美术生成（ga art）、自动化验收测试（ga verify，可模拟键盘/触控游玩并检查音频）；同时提供 PettingZoo/VecEnv 接口与 ga arena 用于在相同游戏上训练和评估 RL 策略。安装通过 npm 一条命令完成，要求 Node.js 20.10+ 与 Python 3.10+，支持 native/guided 两种生成模式。
+通过 npx 一条命令初始化的项目脚手架，配合编码助手由 agent 生成互动式教育游戏：用户给出学习主题，agent 按 Native（自主设计玩法）或 Guided（用户逐步确认机制与美术）两种模式产出可玩场景，并提供 ga verify（真实试玩校验键盘/触控/音频）、ga art（素材生成与组装）、ga arena（多策略对比评测）、ga export（单文件导出）等 CLI。安装器自动配置 Chromium、隔离 Python 环境、音频检查与 FFmpeg。要求 Node.js 20.10+ 与 Python 3.10+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Game-Anything 通过编码代理将任意学习主题转化为交互式浏览器
 
 ## 能力要点
 
-- npx 一条命令初始化项目，自动配置 Chromium、Python 环境与 FFmpeg
-- ga verify 自动化验收：模拟键鼠/触控游玩、监听音频、检查关卡决策差异
-- 提供 PettingZoo/VecEnv 接口与 ga arena，可在游戏上训练并对比 RL 策略
-- ga art 提供离线美术资产库与 sprite sheet 生成，可选图像/视频生成服务
+- 一条 npx 命令初始化，自动配置 Chromium、Python 环境与 FFmpeg
+- Native / Guided 两种 agent 生成模式，含早期试玩链接预览
+- ga verify 以真实试听试玩校验游戏，ga arena 支持 agent 策略对比评测
+- 附 22 个浏览器游戏组成的 GameHub 目录与离线素材库
 
 ## 适用场景
 
-- 把算法、乐理、法学等课程概念做成互动小游戏辅助教学
-- 教师用 ga export 把游戏打包成单文件离线分发给学生
-- 在生成的游戏环境中训练和对比强化学习策略
-- 用编码代理按 native/guided 模式自制学科游戏并上架 GameHub
+- 把算法、乐理、法学等知识点做成可试玩的课堂小游戏
+- 教师一键导出单文件游戏分发给学生离线游玩
+- 用 PettingZoo/VecEnv 接口在相同游戏环境里训练与对比 RL 策略
+- 社区共建学科游戏目录并发布模组
 
 ## 场景标签
 
-`强化学习` `编码 Agent` · 领域:编码与开发
+`代码生成` `强化学习` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L46: Explore these subjects in 22 browser games.
-> L82:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new f
+> L86:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new f
+> L103: - **2026-12-10** 🎨 **Design before templates, generated art by default, and three more coding agents** — A one-lin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9626153e5857` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0e090305b83a` · [字段定义](../../DATASET.md)*

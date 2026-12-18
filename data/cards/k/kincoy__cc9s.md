@@ -1,6 +1,6 @@
 # kincoy/cc9s
 
-⭐ 67 · Go · MIT · 推送 2026-04-27 · [GitHub](https://github.com/kincoy/cc9s) · 个人维护 · 中文 README
+⭐ 68 · Go · MIT · 推送 2026-04-27 · [GitHub](https://github.com/kincoy/cc9s) · 个人维护 · 中文 README
 
 **管理 Claude Code 会话的 k9s 风格终端 TUI/CLI**
 

@@ -1,6 +1,6 @@
 # TopCited/topcited-skills
 
-⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/TopCited/topcited-skills) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TopCited/topcited-skills) · 组织维护
 
 **教 AI 代理做 SEO/GEO 的技能包：知识库、CLI 驱动与可见性工作流**
 

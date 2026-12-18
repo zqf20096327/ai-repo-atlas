@@ -1,6 +1,6 @@
 # Vaultite/vaultite
 
-⭐ 284 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Vaultite/vaultite) · [官网](https://vaultite.com) · 个人维护
+⭐ 285 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Vaultite/vaultite) · [官网](https://vaultite.com) · 个人维护
 
 **本地 Markdown 知识库，让用户与 AI agent 共同读写维护**
 

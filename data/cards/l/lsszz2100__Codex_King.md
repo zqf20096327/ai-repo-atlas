@@ -1,6 +1,6 @@
 # lsszz2100/Codex_King
 
-⭐ 52 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lsszz2100/Codex_King) · 个人维护
+⭐ 52 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsszz2100/Codex_King) · 个人维护
 
 **面向韩语初学者到开发者的 Codex CLI 教程书（100 课）**
 

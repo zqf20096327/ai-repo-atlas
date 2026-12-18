@@ -1,6 +1,6 @@
 # Zcode-CE/Zcode-CE
 
-⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zcode-CE/Zcode-CE) · 中文 README
+⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zcode-CE/Zcode-CE) · 中文 README
 
 **给开发者用的开源 AI 编程工作台：桌面/网页/终端三形态**
 

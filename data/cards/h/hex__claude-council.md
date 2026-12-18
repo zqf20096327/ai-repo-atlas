@@ -1,6 +1,6 @@
 # hex/claude-council
 
-⭐ 994 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hex/claude-council) · 个人维护
+⭐ 996 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hex/claude-council) · 个人维护
 
 **Claude Code 插件：并行询问多个 AI 编码代理并排比较答案**
 

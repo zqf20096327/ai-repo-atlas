@@ -1,6 +1,6 @@
 # ThousandBirdsInc/chidori
 
-⭐ 1,372 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ThousandBirdsInc/chidori) · [官网](https://thousandbirdsinc.github.io/chidori/) · 组织维护
+⭐ 1,371 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ThousandBirdsInc/chidori) · [官网](https://thousandbirdsinc.github.io/chidori/) · 组织维护
 
 **面向开发者的可持久化、可回放、可恢复的 TypeScript agent 框架**
 

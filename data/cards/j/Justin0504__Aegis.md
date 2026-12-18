@@ -1,6 +1,6 @@
 # Justin0504/Aegis
 
-⭐ 509 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Justin0504/Aegis) · [官网](https://aegistraces.com) · 个人维护
+⭐ 510 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Justin0504/Aegis) · [官网](https://aegistraces.com) · 个人维护
 
 **为 AI agent 提供执行前策略拦截与审计的安全网关**
 

@@ -1,6 +1,6 @@
 # itential/itential-mcp
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/itential/itential-mcp) · 组织维护
+⭐ 36 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/itential/itential-mcp) · 组织维护
 
 **面向平台工程师的 MCP 服务器：让 LLM 操作 Itential 网络自动化平台**
 

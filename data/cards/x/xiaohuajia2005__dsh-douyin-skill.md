@@ -1,6 +1,6 @@
 # xiaohuajia2005/dsh-douyin-skill
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xiaohuajia2005/dsh-douyin-skill) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xiaohuajia2005/dsh-douyin-skill) · 个人维护 · 中文 README
 
 **在 Edge 中自动刷抖音与回私信的 DSH 插件**
 

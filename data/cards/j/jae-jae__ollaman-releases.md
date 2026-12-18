@@ -1,6 +1,6 @@
 # jae-jae/ollaman-releases
 
-⭐ 30 · 推送 2026-12-15 · [GitHub](https://github.com/jae-jae/ollaman-releases) · [官网](https://ollaman.com) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-12-15 · [GitHub](https://github.com/jae-jae/ollaman-releases) · [官网](https://ollaman.com) · 个人维护 · 中文 README
 
 **Ollama 的原生桌面工作台：管理本地模型、VRAM 与聊天**
 

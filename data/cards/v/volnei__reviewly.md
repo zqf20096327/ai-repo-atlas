@@ -1,6 +1,6 @@
 # volnei/reviewly
 
-⭐ 34 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/volnei/reviewly) · 个人维护
+⭐ 35 · TypeScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/volnei/reviewly) · 个人维护
 
 **本地优先的 GitHub PR 审查桌面应用，可在本机运行私有 AI**
 

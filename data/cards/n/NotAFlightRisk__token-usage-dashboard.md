@@ -1,6 +1,6 @@
 # NotAFlightRisk/token-usage-dashboard
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NotAFlightRisk/token-usage-dashboard) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NotAFlightRisk/token-usage-dashboard) · 个人维护
 
 **为 Claude Code/Codex/OpenCode 用户可视化本地 token 用量与成本**
 

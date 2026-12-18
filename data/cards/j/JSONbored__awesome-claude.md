@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 308 · MDX · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
+⭐ 309 · MDX · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
 **Claude 与 AI 工作流资源的策展目录与分发渠道**
 

@@ -1,6 +1,6 @@
 # 1Panel-dev/MaxKB
 
-⭐ 23,413 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/1Panel-dev/MaxKB) · [官网](https://maxkb.cn) · 组织维护 · 中文 README
+⭐ 23,425 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/1Panel-dev/MaxKB) · [官网](https://maxkb.cn) · 组织维护 · 中文 README
 
 **企业级智能体搭建平台：RAG 知识库+工作流编排**
 

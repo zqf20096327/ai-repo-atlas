@@ -1,6 +1,6 @@
 # steventheworker/scripts
 
-⭐ 15 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/steventheworker/scripts) · 个人维护
+⭐ 15 · Shell · 推送 2026-12-18 · [GitHub](https://github.com/steventheworker/scripts) · 个人维护
 
 **个人 macOS/zsh 配套的零散脚本集合**
 

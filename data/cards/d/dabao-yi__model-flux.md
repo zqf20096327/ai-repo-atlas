@@ -1,6 +1,6 @@
 # dabao-yi/model-flux
 
-⭐ 24 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/dabao-yi/model-flux) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/dabao-yi/model-flux) · 个人维护 · 中文 README
 
 **面向 Codex 等客户端的 OpenAI 兼容流量路由与密钥池网关**
 

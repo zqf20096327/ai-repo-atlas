@@ -1,6 +1,6 @@
 # int2t05/rag-engine
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/int2t05/rag-engine) · [官网](https://rag.int2t.com) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/int2t05/rag-engine) · [官网](https://rag.int2t.com) · 个人维护 · 中文 README
 
 **开发者的 RAG 全栈工程模板：认证到评估闭环**
 

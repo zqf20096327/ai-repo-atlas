@@ -1,6 +1,6 @@
 # mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-09-13 · [GitHub](https://github.com/mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT) · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-09-13 · [GitHub](https://github.com/mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT) · 个人维护
 
 **用 PyTorch 微调 BERT 做推特 6 类情绪分类的教学项目**
 

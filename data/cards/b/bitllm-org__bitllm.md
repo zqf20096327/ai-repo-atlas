@@ -1,6 +1,6 @@
 # bitllm-org/bitllm
 
-⭐ 53 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bitllm-org/bitllm) · [官网](https://bitllm.org) · 组织维护 · 中文 README
+⭐ 56 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bitllm-org/bitllm) · [官网](https://bitllm.org) · 组织维护 · 中文 README
 
 **本地 LLM 的 P2P 共享网络：分享你的模型，使用他人的**
 

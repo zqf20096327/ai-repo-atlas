@@ -1,6 +1,6 @@
 # zylen-det/really-light-agent
 
-⭐ 3 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zylen-det/really-light-agent) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zylen-det/really-light-agent) · 个人维护
 
 **轻量级终端编码 agent：多前端共享会话，支持 MCP 与 ACP**
 

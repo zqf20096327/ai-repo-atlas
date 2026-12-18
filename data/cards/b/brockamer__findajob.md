@@ -1,6 +1,6 @@
 # brockamer/findajob
 
-⭐ 20 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brockamer/findajob) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/brockamer/findajob) · 个人维护
 
 **自托管求职管道：LLM 筛选职位并生成定制简历与求职信**
 

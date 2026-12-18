@@ -1,6 +1,6 @@
 # nekocode/agent-worktree
 
-⭐ 286 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nekocode/agent-worktree) · 个人维护 · 中文 README
+⭐ 287 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nekocode/agent-worktree) · 个人维护 · 中文 README
 
 **面向 AI 编码代理的 Git worktree 并行工作流工具**
 

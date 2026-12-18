@@ -1,6 +1,6 @@
 # nicia-ai/typegraph
 
-⭐ 102 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
 
 **嵌入 SQLite/PostgreSQL 的 TypeScript 知识图谱库，供 Agent 记忆与 RAG 建模**
 

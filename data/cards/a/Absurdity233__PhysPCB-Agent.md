@@ -1,6 +1,6 @@
 # Absurdity233/PhysPCB-Agent
 
-⭐ 6 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Absurdity233/PhysPCB-Agent) · [官网](https://absurdity233.github.io/PhysPCB-Agent/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Absurdity233/PhysPCB-Agent) · [官网](https://absurdity233.github.io/PhysPCB-Agent/) · 个人维护 · 中文 README
 
 **面向嘉立创EDA工程的物理场感知PCB自动精修Agent**
 

@@ -1,6 +1,6 @@
 # KwanWaiPang/Awesome-Transformer-based-SLAM
 
-⭐ 319 · 推送 2026-12-02 · [GitHub](https://github.com/KwanWaiPang/Awesome-Transformer-based-SLAM) · [官网](https://kwanwaipang.github.io/Transformer_SLAM/) · 个人维护 · 中文 README
+⭐ 320 · 推送 2026-12-02 · [GitHub](https://github.com/KwanWaiPang/Awesome-Transformer-based-SLAM) · [官网](https://kwanwaipang.github.io/Transformer_SLAM/) · 个人维护 · 中文 README
 
 **面向 SLAM 研究者的 Transformer 方法论文清单**
 

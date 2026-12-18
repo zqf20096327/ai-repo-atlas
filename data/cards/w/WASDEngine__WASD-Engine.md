@@ -1,6 +1,6 @@
 # WASDEngine/WASD-Engine
 
-⭐ 46 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
+⭐ 48 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
 
 **AI agent 游戏开发 harness：整合 Godot/Blender 等供 agent 做完整游戏**
 

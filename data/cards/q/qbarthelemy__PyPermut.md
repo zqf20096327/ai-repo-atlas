@@ -1,6 +1,6 @@
 # qbarthelemy/PyPermut
 
-⭐ 28 · Python · 推送 2026-12-16 · [GitHub](https://github.com/qbarthelemy/PyPermut) · 个人维护
+⭐ 28 · Python · 推送 2026-12-18 · [GitHub](https://github.com/qbarthelemy/PyPermut) · 个人维护
 
 **给统计与机器学习用户的多变量置换检验 Python 库**
 

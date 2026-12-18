@@ -1,6 +1,6 @@
 # tensorlakeai/tensorlake
 
-⭐ 1,054 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tensorlakeai/tensorlake) · [官网](https://tensorlake.ai) · 组织维护
+⭐ 1,055 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tensorlakeai/tensorlake) · [官网](https://tensorlake.ai) · 组织维护
 
 **面向 AI agent 的 MicroVM 沙箱云运行时，供隔离执行工具与代码**
 

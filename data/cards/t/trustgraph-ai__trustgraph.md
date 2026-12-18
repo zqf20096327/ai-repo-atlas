@@ -1,6 +1,6 @@
 # trustgraph-ai/trustgraph
 
-⭐ 3,574 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/trustgraph-ai/trustgraph) · [官网](https://TrustGraph.ai) · 组织维护
+⭐ 3,595 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/trustgraph-ai/trustgraph) · [官网](https://TrustGraph.ai) · 组织维护
 
 **面向企业的本体驱动 AI 基础设施平台：从数据摄取到应用交付**
 

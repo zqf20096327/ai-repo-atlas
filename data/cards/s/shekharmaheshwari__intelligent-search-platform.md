@@ -1,6 +1,6 @@
 # shekharmaheshwari/intelligent-search-platform
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
 
 **自托管的电商站内 AI 搜索后端：混合检索+RAG 问答，控制 LLM 成本**
 

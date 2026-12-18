@@ -1,6 +1,6 @@
 # runpod/serverless-workers
 
-⭐ 62 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/runpod/serverless-workers) · [官网](https://github.com/runpod-workers) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/runpod/serverless-workers) · [官网](https://github.com/runpod-workers) · 组织维护
 
 **RunPod 官方 Serverless Worker 容器集合（已归档）**
 

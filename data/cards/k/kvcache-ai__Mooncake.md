@@ -1,10 +1,10 @@
 # kvcache-ai/Mooncake
 
-⭐ 7,301 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kvcache-ai/Mooncake) · [官网](https://kvcache-ai.github.io/Mooncake/) · 组织维护 · 中文 README
+⭐ 7,315 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kvcache-ai/Mooncake) · [官网](https://kvcache-ai.github.io/Mooncake/) · 组织维护 · 中文 README
 
-**为 LLM 推理/训练提供 KVCache 分布式缓存池与传输引擎的平台**
+**为 Kimi 等大规模 LLM 推理与训练提供 KVCache 为中心的分离式服务平台**
 
-Mooncake 是面向大规模 LLM 推理与训练的基础设施项目，采用以 KVCache 为中心的 PD 分离架构，利用 GPU 集群中的 CPU、DRAM、SSD 资源构建分布式 KV cache 池。包含三个组件：跨异构网络与加速器的低延迟数据传输框架 Transfer Engine（支持 RDMA/TCP 等多协议、拓扑感知路由、多 NIC 带宽聚合、自动故障切换）、分布式 KV cache 与模型权重管理层 Mooncake Store，以及弹性 MoE 服务的 Mooncake EP & PG。以 PyPI 包分发，含 CUDA/NPU/ROCm 等多种构建变体，并提供 Docker 镜像。
+Mooncake 是面向大规模 LLM 推理与训练的基础设施项目，采用以 KVCache 为中心的分离式架构，将 prefill 与 decode 集群分离，并利用 GPU 集群中闲置的 CPU、DRAM 与 SSD 资源构建分离式 KVCache 池。包含三个组件：Transfer Engine 提供跨异构网络与加速器的低延迟数据传输，支持多 RDMA NIC、拓扑感知路由与自动故障切换；Mooncake Store 提供分布式 KV cache 与模型权重管理；Mooncake EP & PG 支持弹性 MoE serving。以 PyPI 包形式分发，提供 CUDA、NPU、MUSA、ROCm 等多种构建变体。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Mooncake 是面向大规模 LLM 推理与训练的基础设施项目，采用以
 
 ## 能力要点
 
-- Transfer Engine 统一接口支持 TCP/RDMA/NVLink 等多种传输协议与自动故障切换
-- 多 RDMA NIC 带宽聚合与基于 NUMA 拓扑的路径选择
-- 与 SGLang、vLLM 等推理引擎深度集成，支持跨实例 KV cache 共享
-- 提供 PyPI 的 CUDA/NPU/MUSA/ROCm 等多硬件构建版本及 Docker 镜像
+- Transfer Engine 支持多 RDMA NIC 带宽聚合与拓扑感知路径选择
+- 分离式架构将 prefill 与 decode 集群解耦并构建分布式 KVCache 池
+- 与 SGLang、vLLM、TensorRT-LLM、LMDeploy 等推理引擎集成
+- 提供 CUDA/NPU/MUSA/ROCm 多硬件平台的 PyPI 分发
 
 ## 适用场景
 
-- 为大规模 LLM 推理部署搭建 PD 分离与分布式 KV cache 池
-- 在多节点集群间高速传输 KV cache、权重与嵌入数据
-- 分布式 RL 训练中 rollout 与训练端之间的数据/权重同步
-- 弹性 MoE 推理的专家并行部署
+- 为多节点 LLM 推理集群搭建分布式 KVCache 池
+- 在 vLLM/SGLang 中启用 PD 分离式部署
+- 大规模 RL 训练中在 rollout 与 trainer 之间同步权重
+- 跨推理实例复用 prefix cache 以降低重复计算
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Mooncake 是面向大规模 LLM 推理与训练的基础设施项目，采用以
 
 ## 证据(README 行号)
 
-> L83: Mooncake is an infrastructure project for large-scale LLM inference and training. It features a KV cache-centric di
-> L85: Mooncake includes a high-performance Transfer Engine for low-latency data movement across heterogeneous networks an
+> L87: Mooncake is an infrastructure project for large-scale LLM inference and training. It features a KV cache-centric di
+> L89: Mooncake includes a high-performance Transfer Engine for low-latency data movement across heterogeneous networks an
+> L61: - **Dec 19, 2025**: Mooncake Transfer Engine has been directly integrated into vLLM v1 as a KV Connector in PD-disa
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `407d3f0eff7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0eb478361e87` · [字段定义](../../DATASET.md)*

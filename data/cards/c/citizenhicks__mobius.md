@@ -1,6 +1,6 @@
 # citizenhicks/mobius
 
-⭐ 702 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/citizenhicks/mobius) · [官网](https://mobius.thinkingsand.dev) · 个人维护
+⭐ 701 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/citizenhicks/mobius) · [官网](https://mobius.thinkingsand.dev) · 个人维护
 
 **面向嵌入式 agent 的前端中立 Rust 运行时框架**
 

@@ -1,6 +1,6 @@
 # gitDew/waspinator
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/gitDew/waspinator) · [官网](https://betterask.erni) · 组织维护
+⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/gitDew/waspinator) · [官网](https://betterask.erni) · 组织维护
 
 **用 AI 识别并诱捕入侵黄脚胡蜂、避免误伤本地胡蜂的陷阱工具**
 

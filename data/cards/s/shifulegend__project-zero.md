@@ -1,6 +1,6 @@
 # shifulegend/project-zero
 
-⭐ 62 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
+⭐ 62 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
 
 **纯 C 编写的 CPU LLM 推理引擎，无需 GPU 与 Python**
 

@@ -1,6 +1,6 @@
 # kendryte/nncase
 
-⭐ 906 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kendryte/nncase) · 组织维护 · 中文 README
+⭐ 905 · C# · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kendryte/nncase) · 组织维护 · 中文 README
 
 **面向 Kendryte AI 加速器的神经网络编译器，供 K210/K510/K230 部署模型**
 

@@ -1,6 +1,6 @@
 # robertlmann02/nextcloud-talk-hermes-bridge
 
-⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
 
 **把 Hermes Agent 接入 Nextcloud Talk 的自托管桥接**
 

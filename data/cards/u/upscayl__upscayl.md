@@ -1,6 +1,6 @@
 # upscayl/upscayl
 
-⭐ 54,475 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/upscayl/upscayl) · [官网](https://upscayl.org) · 组织维护
+⭐ 54,530 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/upscayl/upscayl) · [官网](https://upscayl.org) · 组织维护
 
 **面向普通用户的免费开源 AI 图像放大与增强桌面应用**
 

@@ -1,6 +1,6 @@
 # lusor-ai/lusor
 
-⭐ 256 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
+⭐ 261 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
 
 **把 iOS/Android 应用变成 agent 可用数据的自动化工具**
 

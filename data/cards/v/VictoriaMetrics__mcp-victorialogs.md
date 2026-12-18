@@ -1,6 +1,6 @@
 # VictoriaMetrics/mcp-victorialogs
 
-⭐ 117 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VictoriaMetrics/mcp-victorialogs) · [官网](https://victoriametrics.com/) · 组织维护
+⭐ 118 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/VictoriaMetrics/mcp-victorialogs) · [官网](https://victoriametrics.com/) · 组织维护
 
 **为 VictoriaLogs 提供 MCP 协议接入的服务器**
 

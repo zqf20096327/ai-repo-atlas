@@ -1,6 +1,6 @@
 # t-kuha/meta-ml
 
-⭐ 17 · BitBake · 推送 2026-12-07 · [GitHub](https://github.com/t-kuha/meta-ml) · 个人维护
+⭐ 17 · BitBake · MIT · 推送 2026-12-18 · [GitHub](https://github.com/t-kuha/meta-ml) · 个人维护
 
 **为 Zynq 嵌入式设备提供机器学习库的 Yocto 配方层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

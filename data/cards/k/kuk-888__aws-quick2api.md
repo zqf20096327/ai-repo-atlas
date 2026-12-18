@@ -1,6 +1,6 @@
 # kuk-888/aws-quick2api
 
-⭐ 141 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kuk-888/aws-quick2api) · 个人维护 · 中文 README
+⭐ 142 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kuk-888/aws-quick2api) · 个人维护 · 中文 README
 
 **自托管网关：把自有 AWS Quick 账号适配为 OpenAI/Anthropic 标准 API**
 

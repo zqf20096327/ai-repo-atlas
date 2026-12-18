@@ -1,6 +1,6 @@
 # xiaomoBoy/pi-bluebook
 
-⭐ 358 · Markdown · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xiaomoBoy/pi-bluebook) · [官网](https://pi.xiaomovps.com) · 个人维护 · 中文 README
+⭐ 358 · Markdown · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xiaomoBoy/pi-bluebook) · [官网](https://pi.xiaomovps.com) · 个人维护 · 中文 README
 
 **中文初学者的 Pi Coding Agent 学习手册**
 

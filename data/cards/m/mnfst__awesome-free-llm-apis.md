@@ -1,10 +1,10 @@
 # mnfst/awesome-free-llm-apis
 
-⭐ 15,404 · JavaScript · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
+⭐ 15,449 · JavaScript · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
 
-**为开发者整理提供永久免费层的 LLM API 清单**
+**开发者可长期免费使用的 LLM API 服务清单**
 
-一份 Awesome 风格的清单，收录提供永久免费层文本推理的 LLM API 及其 API Key 获取入口。条目分为模型公司自营 API（Aion Labs、Cohere、Google Gemini、Z AI）与第三方推理托管平台（Groq、OpenRouter、Cloudflare Workers AI 等）两类，每个条目列出 Base URL、可用模型、上下文长度、最大输出、模态与速率限制，并标注是否需要信用卡或实名验证。多数服务提供 OpenAI 兼容端点，清单由赞助商支持维护。
+收录提供永久免费额度的 LLM 文本推理 API，分「模型厂商自营 API」与「第三方推理平台」两类组织，每条列出 base URL、模型名、上下文长度、最大输出、模态与限流配额，链接直达各家的 API key 申请页。多数条目标注 OpenAI 兼容端点。清单由 manifest.build 赞助维护并引流至该平台，各条目附脚注说明注册要求（信用卡核验、实名认证等）与额度细节。
 
 ## 筛选速览
 
@@ -13,23 +13,22 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 Provider APIs 与 Inference providers 两类组织免费 LLM API
-- 每个条目列出 Base URL、模型上下文/输出长度、模态与速率限制
-- 标注各免费层的获取条件（信用卡验证/实名验证/无需注册）
-- 注明多数服务提供 OpenAI 兼容端点
+- 按厂商自营与第三方推理平台两类组织条目
+- 每条列出 base URL、模型上下文/输出/模态/限流表
+- 标注 OpenAI 兼容端点与注册门槛（信用卡、实名等）
 
 ## 适用场景
 
-- 给个人项目或原型找一个免费额度的 LLM API
-- 对比各免费层的速率限制与模型上下文长度
-- 查找无需信用卡即可调用的推理服务
+- 为个人项目找无需付费的 LLM API 入口
+- 对比各免费 API 的模型、模态与限流配额
+- 按地区（EU 托管、中国大陆服务等）筛选推理端点
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `fd05be94d212` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `670426bf53e2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # pluja/sasayaki
 
-⭐ 15 · Kotlin · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/pluja/sasayaki) · [官网](https://pluja.github.io/sasayaki/) · 个人维护
+⭐ 16 · Kotlin · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/pluja/sasayaki) · [官网](https://pluja.github.io/sasayaki/) · 个人维护
 
 **安卓语音听写应用：连接自选后端把语音转成文字**
 

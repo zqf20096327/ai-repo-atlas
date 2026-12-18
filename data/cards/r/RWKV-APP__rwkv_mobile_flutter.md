@@ -1,6 +1,6 @@
 # RWKV-APP/rwkv_mobile_flutter
 
-⭐ 20 · Dart · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/RWKV-APP/rwkv_mobile_flutter) · 组织维护 · 中文 README
+⭐ 20 · Dart · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RWKV-APP/rwkv_mobile_flutter) · 组织维护 · 中文 README
 
 **连接 Flutter 应用与 rwkv-mobile 本地推理引擎的 FFI 桥接层**
 

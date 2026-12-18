@@ -1,6 +1,6 @@
 # LongxingTan/Time-series-prediction
 
-⭐ 893 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LongxingTan/Time-series-prediction) · [官网](https://time-series-prediction.readthedocs.io/en/latest/) · 个人维护 · 中文 README
+⭐ 894 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LongxingTan/Time-series-prediction) · [官网](https://time-series-prediction.readthedocs.io/en/latest/) · 个人维护 · 中文 README
 
 **面向开发者与研究者的 TensorFlow 时间序列深度学习库**
 

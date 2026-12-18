@@ -1,6 +1,6 @@
 # Anil-matcha/open-character-ai
 
-⭐ 68 · JavaScript · 推送 2026-09-29 · [GitHub](https://github.com/Anil-matcha/open-character-ai) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=open-character-ai) · 个人维护
+⭐ 69 · JavaScript · 推送 2026-09-29 · [GitHub](https://github.com/Anil-matcha/open-character-ai) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=open-character-ai) · 个人维护
 
 **自托管的 AI 角色对话门户，可预设或自建角色并按对话调参**
 

@@ -1,6 +1,6 @@
 # fazxes/Claude-code
 
-⭐ 248 · TypeScript · 推送 2026-04-03 · [GitHub](https://github.com/fazxes/Claude-code) · 个人维护
+⭐ 249 · TypeScript · 推送 2026-04-03 · [GitHub](https://github.com/fazxes/Claude-code) · 个人维护
 
 **从泄露源码重建的 Claude Code 终端 AI 编程助手 CLI**
 

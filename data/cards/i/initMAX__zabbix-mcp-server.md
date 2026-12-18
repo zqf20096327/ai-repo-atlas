@@ -1,6 +1,6 @@
 # initMAX/zabbix-mcp-server
 
-⭐ 264 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/initMAX/zabbix-mcp-server) · [官网](https://www.initmax.com) · 组织维护
+⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/initMAX/zabbix-mcp-server) · [官网](https://www.initmax.com) · 组织维护
 
 **给运维团队用的 Zabbix API 全量 MCP 服务器**
 

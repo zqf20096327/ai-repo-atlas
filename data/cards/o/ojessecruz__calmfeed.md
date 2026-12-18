@@ -1,6 +1,6 @@
 # ojessecruz/calmfeed
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ojessecruz/calmfeed) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ojessecruz/calmfeed) · 个人维护
 
 **X/Twitter 时间线过滤浏览器扩展：AI 按兴趣隐藏推文**
 

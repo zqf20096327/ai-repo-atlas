@@ -1,6 +1,6 @@
 # sysnet4admin/_Book_k8sInfra
 
-⭐ 532 · Shell · 推送 2026-12-07 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 组织维护
+⭐ 534 · Shell · 推送 2026-12-07 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 组织维护
 
 **韩国 Kubernetes/Docker 图书配套的动手实验代码库**
 

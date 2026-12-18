@@ -1,6 +1,6 @@
 # redmaplewww/easy-resume-review
 
-⭐ 10 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/redmaplewww/easy-resume-review) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/redmaplewww/easy-resume-review) · 个人维护 · 中文 README
 
 **私有部署的 AI 技术简历审查平台：七维评分+两轮复核**
 

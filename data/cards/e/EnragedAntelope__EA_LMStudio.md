@@ -1,6 +1,6 @@
 # EnragedAntelope/EA_LMStudio
 
-⭐ 27 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/EnragedAntelope/EA_LMStudio) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/EnragedAntelope/EA_LMStudio) · 个人维护
 
 **ComfyUI 节点：经 LM Studio 调用本地 LLM/VLM 生成提示词与图像描述**
 

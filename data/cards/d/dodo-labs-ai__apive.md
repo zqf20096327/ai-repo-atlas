@@ -1,6 +1,6 @@
 # dodo-labs-ai/apive
 
-⭐ 97 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dodo-labs-ai/apive) · [官网](https://apive.dev) · 组织维护
+⭐ 97 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/dodo-labs-ai/apive) · [官网](https://apive.dev) · 组织维护
 
 **为编码 agent 提供团队知识库检索的 MCP 记忆层**
 

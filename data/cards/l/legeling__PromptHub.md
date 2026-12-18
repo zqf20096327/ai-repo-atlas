@@ -1,6 +1,6 @@
 # legeling/PromptHub
 
-⭐ 1,849 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/legeling/PromptHub) · [官网](https://prompthub.click) · 个人维护 · 中文 README
+⭐ 1,850 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/legeling/PromptHub) · [官网](https://prompthub.click) · 个人维护 · 中文 README
 
 **给 AI 编程用户的一站式 Prompt/Skill/Agent 资产管理工作台**
 

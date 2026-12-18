@@ -1,6 +1,6 @@
 # midudev/isbetter.ai
 
-⭐ 64 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/midudev/isbetter.ai) · [官网](https://isbetter.ai) · 个人维护
+⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/midudev/isbetter.ai) · [官网](https://isbetter.ai) · 个人维护
 
 **在浏览器中盲测对比多个 AI 模型输出的对决式竞技场**
 

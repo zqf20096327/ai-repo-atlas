@@ -1,10 +1,10 @@
 # amitshekhariitbhu/forward-deployed-engineer-roadmap
 
-⭐ 1,647 · Markdown · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,667 · Markdown · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI 转型工程师（FDE）的分步学习路线图，每步配博客**
+**面向 AI Forward Deployed Engineer 的分步学习路线图**
 
-由 Outcome School 创始人 Amit Shekhar 维护的前线部署工程师学习路线图，按客户交付生命周期组织为 13+ 个步骤（Step 0 至 Step 13），每步列出配套免费博客与视频链接。内容覆盖机器学习基础、LLM 原理、模型选型、提示与上下文工程、RAG、Agent 与工具集成、评测与可观测性、安全与成本等主题。面向零 AI 背景读者按顺序阅读，README 声明会持续更新新主题与博客。
+由 Outcome School 创始人 Amit Shekhar 维护的学习路线图，按 FDE 项目生命周期（发现→原型→验证→加固→部署）组织为 Step 0 至 Step 13 的有序步骤，每步附免费博客（部分配视频），内容覆盖 ML 基础、LLM 原理、模型选型、提示与上下文工程、RAG、AI Agent、评测可观测性、安全与延迟成本等主题。面向零 AI 背景也可按序阅读的学习者，README 声明将持续更新新主题与博客。仓库本身不含代码，为内容清单。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 FDE 客户交付生命周期（发现→原型→验证→加固→部署）排序的学习步骤
-- 每步配套免费博客与视频，面向无 AI 背景的读者
-- 覆盖 RAG、Agent、评测、安全、延迟与成本等客户现场常见主题
+- 路线图顺序对应 FDE 项目生命周期（Discover→Prototype→Prove→Harden→Deploy）
+- 每个主题配有免费博客，部分主题附带视频
+- 覆盖从 ML 基础到评测、安全、延迟成本的完整主题链
+- 声明零背景可按序学习，无前置 AI 知识要求
 
 ## 适用场景
 
-- 想成为 Forward Deployed Engineer 的工程师按步骤系统学习
-- 准备 FDE 岗位面试时复习各主题概念
-- 从零背景了解 LLM、RAG、Agent 等核心概念
+- 我想转岗成为面向客户的 AI 交付工程师并寻找系统学习路径
+- 按 FDE 工作流程逐主题查漏补缺阅读对应博客
+- 为客户现场工作准备 LLM/RAG/Agent/评测方面的知识储备
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: > Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with
-> L60: This roadmap is designed so that anyone can follow it in the given order, even without any prior background in AI.
 > L63: - Inside each step, read the blogs in the given order. Every blog explains one concept in simple words with example
+> L66: - Every blog is free to read and is written for beginners. No jargon. No assumptions.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f585182ad2a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e3fb880758a5` · [字段定义](../../DATASET.md)*

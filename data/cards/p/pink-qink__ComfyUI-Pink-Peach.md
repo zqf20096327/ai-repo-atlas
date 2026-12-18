@@ -1,6 +1,6 @@
 # pink-qink/ComfyUI-Pink-Peach
 
-⭐ 18 · JavaScript · 推送 2026-10-28 · [GitHub](https://github.com/pink-qink/ComfyUI-Pink-Peach) · 个人维护
+⭐ 17 · JavaScript · 推送 2026-10-28 · [GitHub](https://github.com/pink-qink/ComfyUI-Pink-Peach) · 个人维护
 
 **面向 Krea 2 Turbo 的 ComfyUI 节点包：补齐生成全流程**
 

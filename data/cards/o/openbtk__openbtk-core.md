@@ -1,6 +1,6 @@
 # openbtk/openbtk-core
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openbtk/openbtk-core) · [官网](http://www.openbtk.ai/openbtk-core/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openbtk/openbtk-core) · [官网](http://www.openbtk.ai/openbtk-core/) · 组织维护
 
 **给开发生物医学 AI 应用的人提供临床数据处理与 RAG 构建工具**
 

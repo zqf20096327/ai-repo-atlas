@@ -1,6 +1,6 @@
 # thyeff/dsh-unity-mcp
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/thyeff/dsh-unity-mcp) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/thyeff/dsh-unity-mcp) · 个人维护 · 中文 README
 
 **DSH 插件：让 AI Agent 通过 MCP 直接操控 Unity 编辑器**
 

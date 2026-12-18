@@ -1,6 +1,6 @@
 # aws/deep-learning-containers
 
-⭐ 1,213 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/aws/deep-learning-containers) · [官网](https://aws.github.io/deep-learning-containers/) · 组织维护
+⭐ 1,214 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/aws/deep-learning-containers) · [官网](https://aws.github.io/deep-learning-containers/) · 组织维护
 
 **面向 AWS 用户的预构建 AI/ML Docker 镜像集**
 

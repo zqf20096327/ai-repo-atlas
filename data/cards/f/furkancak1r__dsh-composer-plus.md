@@ -1,6 +1,6 @@
 # furkancak1r/dsh-composer-plus
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/furkancak1r/dsh-composer-plus) · [官网](https://www.npmjs.com/package/dsh-composer-plus) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/furkancak1r/dsh-composer-plus) · [官网](https://www.npmjs.com/package/dsh-composer-plus) · 个人维护 · 中文 README
 
 **DeepSeek Harness (dsh) 的社区插件：为 coding agent 界面补足一批操作功能**
 

@@ -1,6 +1,6 @@
 # Manho/Panelize
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Manho/Panelize) · [官网](https://panelize.dev) · 个人维护 · 中文 README
+⭐ 98 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Manho/Panelize) · [官网](https://panelize.dev) · 个人维护 · 中文 README
 
 **浏览器扩展：一次向多家 AI 发同一提问并排比较回答**
 

@@ -1,6 +1,6 @@
 # gptme/gptme-agent-template
 
-⭐ 59 · Python · 推送 2026-12-14 · [GitHub](https://github.com/gptme/gptme-agent-template) · [官网](https://gptme.org) · 组织维护
+⭐ 59 · Python · 推送 2026-12-18 · [GitHub](https://github.com/gptme/gptme-agent-template) · [官网](https://gptme.org) · 组织维护
 
 **gptme 持久化自主 agent 工作区模板，fork 即创建专属 agent**
 

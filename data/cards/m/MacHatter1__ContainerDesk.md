@@ -1,6 +1,6 @@
 # MacHatter1/ContainerDesk
 
-⭐ 42 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MacHatter1/ContainerDesk) · [官网](https://www.containerdesk.dev) · 个人维护
+⭐ 42 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MacHatter1/ContainerDesk) · [官网](https://www.containerdesk.dev) · 个人维护
 
 **给 macOS 开发者的 Apple/Docker 容器原生图形管理台**
 

@@ -1,6 +1,6 @@
 # molML/CycPepNet
 
-⭐ 3 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/molML/CycPepNet) · [官网](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15011871/v1) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/molML/CycPepNet) · [官网](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15011871/v1) · 组织维护
 
 **面向科研人员的环肽性质预测基准框架，比较分子表征与ML模型**
 

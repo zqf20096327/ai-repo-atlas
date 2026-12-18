@@ -1,6 +1,6 @@
 # feritzcan2/AutoJob
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/feritzcan2/AutoJob) · [官网](https://feritzcan2.github.io/AutoJob/) · 个人维护
+⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/feritzcan2/AutoJob) · [官网](https://feritzcan2.github.io/AutoJob/) · 个人维护
 
 **求职者桌面应用：抓取职位、评分匹配并自动投递**
 

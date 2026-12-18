@@ -1,10 +1,10 @@
 # mlfoundations/open_clip
 
-⭐ 14,338 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
+⭐ 14,340 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
 
-**给研究者的 CLIP 对比学习模型开源训练与推理实现**
+**给 CV/多模态研究者的 CLIP 类对比学习模型开源实现与训练库**
 
-OpenAI CLIP 的开源 PyTorch 实现，支持创建预训练或未训练模型、加载本地与 Hugging Face Hub 权重、零样本评测与线性探针脚本，另含 CLAP 音频-文本模型。提供预训练模型清单（LAION-2B、DataComp-1B 等训练数据），训练路径需额外安装 training 依赖并通过 open_clip_train 模块运行。要求 Python 3.9+ 与 PyTorch 2.6+；下游分类微调指向另一仓库 WiSE-FT。
+OpenAI CLIP 的开源 PyTorch 实现，除图像-文本对比模型外还包含语言-音频（CLAP 2）模型与生成式模型。用该代码库在 LAION-400M、LAION-2B、DataComp-1B 等数据集上训练了多种规模模型，提供预训练权重加载、零样本评估、线性探针脚本，以及从单进程到 FSDP2 的训练栈。需要 Python 3.9+ 与 PyTorch 2.6+，pip 安装；训练另有 extras 依赖。微调已训练模型需转用其 WiSE-FT 仓库。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@ OpenAI CLIP 的开源 PyTorch 实现，支持创建预训练或未训练模型�
 
 ## 能力要点
 
-- 提供 CLIP 系列模型的开源训练与推理实现
-- 包含 CLAP 2 音频-文本模型与生成式 captioning 训练配置
-- 支持从本地路径或 Hugging Face Hub 加载 checkpoint
-- 附带多标签零样本评测与线性探针脚本
+- CLIP 类对比模型的 PyTorch 开源实现，含训练与推理代码
+- 提供多组预训练权重（LAION/DataComp/DFN/SigLIP/MetaCLIP 等）与零样本评估
+- 4.x 新增 CLAP 2 变长音频-文本模型与 NaFlex 变分辨率图像塔
+- 零样本多标签评估与线性探针的辅助脚本
 
 ## 适用场景
 
-- 对图像-文本对比模型做预训练或复现训练
-- 加载预训练 CLIP 权重做零样本分类与嵌入计算
-- 训练音频-文本嵌入模型（CLAP）
-- 基于 webdataset 大规模数据训练多模态模型
+- 加载预训练 CLIP 模型做零样本图像分类
+- 在自己的图文/音频-文本数据上训练对比学习模型
+- 计算图像与文本嵌入用于检索下游系统
+- 复现对比学习 scaling laws 相关研究
 
 ## 场景标签
 
-`多模态` `模型训练` `模型评测` · 领域:评测与运维
+`多模态` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L12: Welcome to an open source implementation of OpenAI's CLIP (Contrastive Language-Image Pre-training). OpenCLIP also 
 > L14: Using this codebase, we have trained several models on a variety of data sources and compute budgets, ranging from 
+> L71: OpenCLIP requires Python 3.9+ and PyTorch 2.6+. Python 3.14 and 3.15 have been validated with PyTorch 2.15 for infe
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4914eabdaad0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a5cc4852711c` · [字段定义](../../DATASET.md)*

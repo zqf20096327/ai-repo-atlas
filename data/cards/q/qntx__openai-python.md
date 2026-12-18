@@ -1,6 +1,6 @@
 # qntx/openai-python
 
-⭐ 262 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/qntx/openai-python) · [官网](https://pypi.org/project/x402-openai/) · 个人维护
+⭐ 262 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/qntx/openai-python) · [官网](https://pypi.org/project/x402-openai/) · 个人维护
 
 **支持 x402 透明支付的 OpenAI Python 客户端替代库**
 

@@ -1,6 +1,6 @@
 # Kaval-AI/kavalai
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Kaval-AI/kavalai) · [官网](http://docs.kaval.ai/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Kaval-AI/kavalai) · [官网](http://docs.kaval.ai/) · 组织维护
 
 **构建类型化、可测试 agentic 工作流的 Python 库**
 

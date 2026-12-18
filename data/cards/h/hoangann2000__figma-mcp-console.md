@@ -1,6 +1,6 @@
 # hoangann2000/figma-mcp-console
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hoangann2000/figma-mcp-console) · [官网](https://www.npmjs.com/package/figma-mcp-console) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hoangann2000/figma-mcp-console) · [官网](https://www.npmjs.com/package/figma-mcp-console) · 个人维护
 
 **让 AI 助手通过 MCP 实时读写 Figma 的本地服务器**
 

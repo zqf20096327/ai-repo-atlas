@@ -1,6 +1,6 @@
 # RISys-Lab/RedSage
 
-⭐ 74 · Python · 推送 2026-12-01 · [GitHub](https://github.com/RISys-Lab/RedSage) · [官网](https://risys-lab.github.io/RedSage/) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RISys-Lab/RedSage) · [官网](https://risys-lab.github.io/RedSage/) · 组织维护
 
 **网络安全领域 8B 开源助手模型，可本地私有化部署**
 
@@ -11,7 +11,7 @@ ICLR 2026 论文的官方仓库，发布 RedSage 系列 8B 模型（基于 Qwen3
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

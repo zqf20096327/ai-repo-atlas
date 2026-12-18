@@ -1,6 +1,6 @@
 # ritaxavier765-prog/coregold-usdt-vcc-perplexity-35b-valuation-nvidia-usage-based-agent-billing-guide
 
-⭐ 33 · 推送 2026-12-15 · [GitHub](https://github.com/ritaxavier765-prog/coregold-usdt-vcc-perplexity-35b-valuation-nvidia-usage-based-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 39 · 推送 2026-12-15 · [GitHub](https://github.com/ritaxavier765-prog/coregold-usdt-vcc-perplexity-35b-valuation-nvidia-usage-based-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **研究团队用 CoreGold 虚拟卡为按量计费的 AI agent 支出设置上限**
 

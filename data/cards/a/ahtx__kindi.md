@@ -1,6 +1,6 @@
 # ahtx/kindi
 
-⭐ 254 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
+⭐ 254 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
 
 **在低价 GPU、Arm 板卡和 CPU 上运行本地 LLM 的推理引擎**
 

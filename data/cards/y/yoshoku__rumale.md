@@ -1,6 +1,6 @@
 # yoshoku/rumale
 
-⭐ 922 · Ruby · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/yoshoku/rumale) · [官网](https://rubygems.org/gems/rumale) · 个人维护
+⭐ 923 · Ruby · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/yoshoku/rumale) · [官网](https://rubygems.org/gems/rumale) · 个人维护
 
 **Ruby 机器学习库：提供类 Scikit-Learn 接口的算法集合**
 

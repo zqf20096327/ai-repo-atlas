@@ -1,6 +1,6 @@
 # huggingface/pwc-cli
 
-⭐ 228 · Python · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/pwc-cli) · 组织维护
+⭐ 229 · Python · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/pwc-cli) · 组织维护
 
 **面向 agent 与人的 Papers with Code 目录 CLI/Skill/MCP**
 

@@ -1,6 +1,6 @@
 # Sarthzk/internship-tracker
 
-⭐ 228 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Sarthzk/internship-tracker) · [官网](https://t.me/tech_internships) · 个人维护
+⭐ 230 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Sarthzk/internship-tracker) · [官网](https://t.me/tech_internships) · 个人维护
 
 **面向印度学生的科技公司实习信息自动追踪清单，附 Telegram 提醒**
 

@@ -1,6 +1,6 @@
 # cskwork/pet-mochi
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/cskwork/pet-mochi) · [官网](https://cskwork.github.io/pet-mochi/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/cskwork/pet-mochi) · [官网](https://cskwork.github.io/pet-mochi/) · 个人维护
 
 **桌面本地电子宠物：无 LLM 也能陪伴，聊天为可选**
 

@@ -1,6 +1,6 @@
 # shumanhi/nullion
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/shumanhi/nullion) · [官网](https://www.nullion.ai) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/shumanhi/nullion) · [官网](https://www.nullion.ai) · 个人维护
 
 **本地运行的个人 AI 助手：浏览器研究、文件与定时任务**
 

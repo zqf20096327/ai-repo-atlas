@@ -1,6 +1,6 @@
 # AkagawaTsurunaki/KonekoMinecraftBot
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2025-12-22 · [GitHub](https://github.com/AkagawaTsurunaki/KonekoMinecraftBot) · [官网](https://github.com/AkagawaTsurunaki/KonekoMinecraftBot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于有限状态机与机器学习算法的 Minecraft 游戏机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

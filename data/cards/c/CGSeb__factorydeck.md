@@ -1,6 +1,6 @@
 # CGSeb/factorydeck
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CGSeb/factorydeck) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/CGSeb/factorydeck) · 个人维护
 
 **AI 软件工厂的自托管仪表盘：按 issue 与角色展示成本与摩擦**
 

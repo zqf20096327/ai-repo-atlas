@@ -1,6 +1,6 @@
 # bf2harven/Sample-and-Fuse
 
-⭐ 17 · 推送 2026-12-14 · [GitHub](https://github.com/bf2harven/Sample-and-Fuse) · [官网](https://bf2harven.github.io/Sample-and-Fuse/) · 组织维护
+⭐ 19 · 推送 2026-12-14 · [GitHub](https://github.com/bf2harven/Sample-and-Fuse) · [官网](https://bf2harven.github.io/Sample-and-Fuse/) · 组织维护
 
 **3DGS 前馈渲染增强方法页：代码待发布**
 

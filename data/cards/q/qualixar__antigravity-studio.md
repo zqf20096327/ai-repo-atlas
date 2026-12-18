@@ -1,6 +1,6 @@
 # qualixar/antigravity-studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/qualixar/antigravity-studio) · [官网](https://qualixar.com) · 组织维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/qualixar/antigravity-studio) · [官网](https://qualixar.com) · 组织维护 · 中文 README
 
 **为 AI agent 提供影视/品牌片制作编排的 MCP 服务器**
 

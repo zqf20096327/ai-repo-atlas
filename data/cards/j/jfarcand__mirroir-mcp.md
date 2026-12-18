@@ -1,10 +1,10 @@
 # jfarcand/mirroir-mcp
 
-⭐ 587 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
+⭐ 594 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
 
-**让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
+**让 MCP agent 通过 iPhone Mirroring 操控真实 iPhone 的服务器**
 
-面向 Claude、Codex、Cursor 等 MCP 客户端的 MCP 服务器：通过 macOS iPhone Mirroring 驱动真实 iPhone，提供 47 个工具（tap/type/swipe/读屏/听音/run_steps），手机端无需安装任何东西。探索过程可由 generate_skill 固化为 Markdown 技能，技能编译为无模型参与的回放用于 CI 测试（pass/fail/DRIFT）。默认只读、权限白名单、无遥测、可即时暂停；读屏默认用本地 OCR，也可换 agent 的视觉模型。
+一个 MCP 服务器，运行在 macOS 15+ 上，借助系统自带的 iPhone Mirroring 让 Claude、Codex、Cursor 等 MCP 客户端对真实 iPhone 执行点击、输入、滑动和读屏，手机端无需安装任何东西。提供 47 个 MCP 工具，默认仅暴露 15 个只读工具，读屏默认走本地 OCR；agent 的探索可固化为 SKILL.md 技能并编译为不依赖模型的回放用于 CI。默认无遥测，含密码不代输与 kill switch 等安全机制；另有 2027 年 1 月上线的远程 Relay 功能。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 47 个 MCP 工具驱动 iPhone：点按、输入、滑动、读屏、监听
-- 探索固化为 SKILL.md 技能，编译为无 LLM 的回放跑 CI（DRIFT 判定）
-- 默认只读 15 个工具，permissions.json 与 blockedApps 控制权限
-- 支持 VNC 协议与浏览器串流，供无法直连 MCP 的客户端使用
+- 47 个 MCP 工具（tap/type/swipe/读屏/listen/run_steps），默认只开放 15 个只读工具
+- 探索固化为 SKILL.md，编译为无模型回放，输出 pass/fail/DRIFT 供 CI 使用
+- 读屏默认本地 OCR，可选 agent 视觉模型
+- 标准 VNC（RFB 3.3–3.8）实时查看器，浏览器与 VNC 客户端均可接入
 
 ## 适用场景
 
-- 让编码 agent 代我在 iPhone 上操作 Spotify、邮件、日历等应用
-- 对 iOS 应用登录页等界面做自动化测试并产出 DRIFT 报告
-- 一个场景横跨 iPhone、浏览器与 HTTP 的自动化执行
+- 让 agent 在已登录的真实手机应用上代做日常事务（邮件/提醒/日程/发帖）
+- 在 CI 中对登录页等界面做自动化测试
+- 跨 iPhone、浏览器与 HTTP 跑同一场景并检测行为漂移
+- 从远程网络通过浏览器查看并控制自己的手机
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `OCR` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: Claude, Codex, Cursor or any MCP agent taps, types, swipes and reads your iPhone through macOS iPhone Mirroring, wi
-> L57: ## How it works
-> L69: - **Tools.** 47 MCP tools: tap, type, swipe, read the screen, listen, and `run_steps` for a sequence in one call.
+> L60: your agent ──MCP──▶ mirroir ──iPhone Mirroring──▶ your iPhone
+> L94: - **Tools.** 47 MCP tools: tap, type, swipe, read the screen, listen, and `run_steps` for a sequence in one call.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8e7d682f7929` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `99a34256fd9b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # black-roland/homeassistant-yandexgpt
 
-⭐ 48 · Python · MPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/black-roland/homeassistant-yandexgpt) · 个人维护
+⭐ 47 · Python · MPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/black-roland/homeassistant-yandexgpt) · 个人维护
 
 **将 YandexGPT 接入 Home Assistant 的社区集成**
 

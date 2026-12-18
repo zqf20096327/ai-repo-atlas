@@ -1,6 +1,6 @@
 # tendaikuznetsov/audio-imperia-talos-vol-1
 
-⭐ 97 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/tendaikuznetsov/audio-imperia-talos-vol-1) · [官网](https://tendaikuznetsov.github.io/audio-imperia-talos-vol-1/) · 个人维护
+⭐ 230 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/tendaikuznetsov/audio-imperia-talos-vol-1) · [官网](https://tendaikuznetsov.github.io/audio-imperia-talos-vol-1/) · 个人维护
 
 **面向预告片/电影配乐用户的铜管采样库 Windows 参考文档**
 

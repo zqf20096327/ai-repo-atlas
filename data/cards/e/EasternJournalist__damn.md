@@ -1,6 +1,6 @@
 # EasternJournalist/damn
 
-⭐ 13 · Python · 推送 2025-12-22 · [GitHub](https://github.com/EasternJournalist/damn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把自然语言指令转换为 Linux 命令的 shell 工具**
 

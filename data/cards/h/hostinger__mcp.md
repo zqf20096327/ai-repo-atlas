@@ -1,6 +1,6 @@
 # hostinger/mcp
 
-⭐ 184 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hostinger/mcp) · [官网](https://developers.hostinger.com) · 组织维护
+⭐ 184 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hostinger/mcp) · [官网](https://developers.hostinger.com) · 组织维护
 
 **面向 MCP 客户端的 Hostinger API 服务器：用 AI 管理域名/VPS 等**
 

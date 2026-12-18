@@ -1,6 +1,6 @@
 # gugujiao953-ship-it/banbu-gomoku
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gugujiao953-ship-it/banbu-gomoku) · [官网](https://gugujiao953-ship-it.github.io/banbu-gomoku/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gugujiao953-ship-it/banbu-gomoku) · [官网](https://gugujiao953-ship-it.github.io/banbu-gomoku/) · 个人维护 · 中文 README
 
 **五子棋/连珠爱好者的移动优先打谱、做题与本地 AI 分析工具**
 

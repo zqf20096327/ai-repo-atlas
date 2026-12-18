@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-codex-plugins
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langchain-ai/langsmith-codex-plugins) · [官网](https://langchain.com) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/langsmith-codex-plugins) · [官网](https://langchain.com) · 组织维护
 
 **把 OpenAI Codex 的会话与工具调用发送到 LangSmith 的追踪插件**
 

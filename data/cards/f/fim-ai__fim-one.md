@@ -1,10 +1,10 @@
 # fim-ai/fim-one
 
-⭐ 1,592 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/fim-ai/fim-one) · [官网](https://one.fim.ai) · 组织维护 · 中文 README
+⭐ 1,592 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/fim-ai/fim-one) · [官网](https://one.fim.ai) · 组织维护 · 中文 README
 
-**面向全球化×中国企业的一体化 agent 平台，自托管接入任意 LLM**
+**面向全球×中国企业的自托管一体化 AI agent 平台**
 
-FIM One 是一个 source-available 的 agent 平台，通过统一的 agent core 把企业已有系统（API、数据库、MCP 服务器）接入为 agent 工具，提供 Standalone / Copilot / Hub 三种交付模式。核心机制包括运行时 LLM 生成的动态 DAG 规划、ReAct 循环、LLM 循环外的 Hook 系统做敏感操作审批、三层内容护栏、RAG 管道（Jina embedding + LanceDB）、多租户与市场模块。支持任意 OpenAI 兼容 provider。Docker 快速启动，也可本地开发运行（Python 3.11+/Node 18+）。另有 cloud.fim.ai 托管版（标注 Early access）。
+将企业已有系统（ERP、CRM、数据库、IM 等）接入统一 agent 核心的自托管平台，提供 Standalone 助手、嵌入式 Copilot、中央 Hub 三种交付模式。核心机制包括运行时 LLM 动态 DAG 规划、ReAct 循环、Hook 系统的 LLM 循环外敏感操作审批、连接器自动注册为工具、RAG 管线（Jina 嵌入 + LanceDB）与评测中心。支持任意 OpenAI 兼容 LLM 提供方，Docker 部署，另提供托管云版本（Early access）。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ FIM One 是一个 source-available 的 agent 平台，通过统一的 agent core
 
 ## 能力要点
 
-- 任意 OpenAI 兼容 LLM 接入，含本地 Ollama
-- 动态 DAG 规划、ReAct agent 与自动路由两种执行模式
-- 数据库连接器覆盖 PostgreSQL/MySQL 及达梦、人大金仓等中国数据库
-- Hook 系统在 LLM 循环外做审批、审计与限流；三层内容护栏
+- 连接 API/数据库/MCP 服务器并自动注册为 agent 工具
+- 运行时 LLM 动态 DAG 规划，独立步骤并行执行并自动重规划
+- Hook 系统在 LLM 循环外强制执行敏感工具调用的人工审批
+- 多租户 JWT 认证、市场、Stripe 计费与评测中心
 
 ## 适用场景
 
-- 把企业 ERP/CRM/IM 系统统一接到一个 agent core 做编排
-- 需要人审批敏感工具调用的企业 agent 落地
-- 搭建覆盖全球 SaaS 与中国技术栈的跨区自动化
-- 自托管部署多租户 AI 助手并配置 RAG 知识库
+- 把飞书、企业微信、钉钉与全球 SaaS 接入同一个 agent 核心
+- 通过自然语言查询 PostgreSQL/MySQL 及国产数据库
+- 为敏感工具调用配置群内人工审批卡片的合规流程
+- 自托管部署企业级 AI 助手并按租户隔离管理
 
 ## 场景标签
 
-`RAG` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `RAG` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: Global enterprises run a sprawl of systems that don't talk to each other — ERP, CRM, OA, HR, finance, databases, IM
-> L106: - **Three delivery modes** — Standalone assistant, embedded Copilot, or central Hub; same agent core.
-> L164: FIM One works with **any OpenAI-compatible provider**:
+> L26: Global enterprises run a sprawl of systems that don't talk to each other — ERP, CRM, OA, HR, finance, databases, IM
+> L166: FIM One works with **any OpenAI-compatible provider**:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `202d3b04f612` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `286965d358ee` · [字段定义](../../DATASET.md)*

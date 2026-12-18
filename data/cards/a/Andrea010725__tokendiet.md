@@ -1,6 +1,6 @@
 # Andrea010725/tokendiet
 
-⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Andrea010725/tokendiet) · [官网](https://andrea010725.github.io/tokendiet/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Andrea010725/tokendiet) · [官网](https://andrea010725.github.io/tokendiet/) · 个人维护
 
 **为 Python/ML 编码代理提供上下文蒸馏与数值验证门禁的 CLI**
 

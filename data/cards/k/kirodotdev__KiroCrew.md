@@ -1,45 +1,46 @@
 # kirodotdev/KiroCrew
 
-⭐ 5,409 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
+⭐ 5,415 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
 
-**开发者本地/远程运行的持久化 agent 开发工作区**
+**可持续运行的本地 agent 开发工作区：任务跨会话延续并自我改进**
 
-运行在本机或自有远程硬件上的开源开发工作区：会话、记忆、计划任务与检查点跨 Gateway 重启持久保存；纠错与失败固化为可编辑的 lessons，重复模式沉淀为可复用 skills。任务以检查点方式无人值守执行，支持定时任务、消息事件触发与并行子代理委派。提供桌面应用、Web 控制台、CLI 与 Slack/Discord 接入面，默认 agent 经 KAS 引擎或 kiro-cli 中继运行，含审批、OS 沙箱与凭据脱敏等安全控制。
+一个可在本地或远程硬件上持续运行的 agent 工作区，提供持久会话、记忆、定时任务与无人值守执行。关键机制包括：把纠错与失败转化为可持久化的 lessons、从重复模式合成可编辑的 skills、以检查点方式恢复长任务、通过子代理并行分工。Gateway 与前端分离，桌面应用/Web 仪表盘/CLI/Slack/Discord 均可接入；工具审批、OS 沙箱、敏感路径检查等构成多层安全控制。默认代理引擎为 KAS 或 kiro-cli 中继，桌面安装包覆盖 macOS/Linux/Windows，也可用 Docker 或源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 会话/记忆/调度跨重启持久，任务从检查点恢复
-- 纠错与失败转为 durable lessons，重复模式合成为 skills
-- 桌面应用、Web 控制台、CLI 与 Slack/Discord 共享同一 Gateway 状态
-- MCP 服务器、markdown skills 与 hooks 扩展工具
+- 持久会话、记忆与任务检查点跨 Gateway 重启保留
+- 自我学习：纠错与任务失败转为 durable lessons（支持 repo 作用域）
+- 自我演化：重复模式合成为可检视、可编辑的 skills
+- 无人值守：定时任务、webhook 触发与子代理并行委派
 
 ## 适用场景
 
-- 把多步迁移/重构任务交给 agent 无人值守执行并逐步校验
-- 定时聚合待审工作并推送到 Slack/Discord
-- 让纠正与经验在多次开发会话之间累积复用
+- 提交迁移计划等多步骤开发任务，中断后从检查点续跑
+- 每天定时汇总待 review 的工作并推送到指定渠道
+- 把反复出现的工作流程沉淀为可复用 skill
+- 从桌面端开始、在 Slack/Discord 继续同一工作
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  Kiro Crew is an open source development workspace that runs locally or remotely on
+> L130: Most agent sessions end when the chat closes. Kiro Crew runs continuously on
 > L158: |**Long-running tasks**|Give Kiro Crew a task spec and walk away. It plans steps, executes them, validates results
-> L180:     A["Agent sessions<br/>ACP runtime · selected harness · MCP tools · models"]
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e4878e1c2de2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1c2ced3c3cfd` · [字段定义](../../DATASET.md)*

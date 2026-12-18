@@ -1,6 +1,6 @@
 # meetpateltech/AI-Infinity
 
-⭐ 572 · CC0-1.0 · 推送 2026-02-17 · [GitHub](https://github.com/meetpateltech/AI-Infinity) · [官网](https://ai-infinity.vercel.app/) · 个人维护
+⭐ 573 · CC0-1.0 · 推送 2026-02-17 · [GitHub](https://github.com/meetpateltech/AI-Infinity) · [官网](https://ai-infinity.vercel.app/) · 个人维护
 
 **1600+ AI 工具的分类策展目录（含 Notion 数据库）**
 

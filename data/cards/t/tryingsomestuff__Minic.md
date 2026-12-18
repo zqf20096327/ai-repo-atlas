@@ -1,6 +1,6 @@
 # tryingsomestuff/Minic
 
-⭐ 139 · C++ · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/tryingsomestuff/Minic) · 个人维护
+⭐ 138 · C++ · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/tryingsomestuff/Minic) · 个人维护
 
 **支持 UCI/CECP 协议的国际象棋引擎，含 NNUE 评估**
 

@@ -1,6 +1,6 @@
 # milanglacier/minuet-ai.nvim
 
-⭐ 1,484 · Lua · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/milanglacier/minuet-ai.nvim) · 个人维护
+⭐ 1,483 · Lua · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/milanglacier/minuet-ai.nvim) · 个人维护
 
 **Neovim 插件：接入多家 LLM 提供边打字边出现的代码补全**
 

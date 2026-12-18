@@ -1,6 +1,6 @@
 # for-real-labs/brickbuilder-ai
 
-⭐ 44 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
 
 **给玩家和创作者：文本/图片提示生成可搭建的 LEGO 模型**
 

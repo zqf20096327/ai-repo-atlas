@@ -1,6 +1,6 @@
 # dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide
 
-⭐ 26 · 推送 2026-12-16 · [GitHub](https://github.com/dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 33 · 推送 2026-12-16 · [GitHub](https://github.com/dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 开发者的 USDT 充值美区虚拟卡开卡流程指南**
 

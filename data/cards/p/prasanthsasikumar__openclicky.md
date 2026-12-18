@@ -1,6 +1,6 @@
 # prasanthsasikumar/openclicky
 
-⭐ 78 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/prasanthsasikumar/openclicky) · [官网](https://openclicky.org) · 组织维护
+⭐ 78 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/prasanthsasikumar/openclicky) · [官网](https://openclicky.org) · 组织维护
 
 **macOS 开源语音助手：指向屏幕答案、本地听写、任务交给 Codex**
 

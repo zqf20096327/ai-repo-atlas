@@ -1,6 +1,6 @@
 # anthropics/life-sciences
 
-⭐ 683 · Python · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/life-sciences) · 组织维护
+⭐ 685 · Python · 推送 2026-12-18 · [GitHub](https://github.com/anthropics/life-sciences) · 组织维护
 
 **面向生命科学研究者的 Claude Code 技能插件市场清单**
 

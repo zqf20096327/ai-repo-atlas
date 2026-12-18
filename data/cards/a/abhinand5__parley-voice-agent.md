@@ -1,6 +1,6 @@
 # abhinand5/parley-voice-agent
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/abhinand5/parley-voice-agent) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/abhinand5/parley-voice-agent) · 个人维护
 
 **单卡 32GB GPU 本地全双工语音代理与聊天应用**
 

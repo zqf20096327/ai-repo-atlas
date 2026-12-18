@@ -1,10 +1,10 @@
 # BitterSecurity/Decepticon
 
-⭐ 18,968 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
+⭐ 19,859 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
-**自主红队渗透测试 Agent，执行真实攻击链**
+**面向红队的自主渗透测试 AI Agent**
 
-面向红队运营者的自主渗透测试 Agent：读取 OPPLAN 后按攻击链阶段编排 16 个专职 agent，执行侦察、利用、提权、横向移动与 C2；所有命令在隔离的 Kali 沙箱网络中以持久 tmux 会话运行，支持交互式攻击工具（msfconsole、sliver-client 等）。通过 Docker Compose 启动 LiteLLM、PostgreSQL、Neo4j、LangGraph 等本地服务，提供终端 CLI、MCP server、Python SDK 三种使用方式，按凭据声明构建多提供商回退链。
+Decepticon 是一个开源的自主红队 Agent，按杀伤链阶段组织 16 个专项 Agent，执行侦察、漏洞利用、提权、横向移动、C2 等攻击链；命令在 Kali Linux 沙箱（sandbox-net 独立网络）内的持久 tmux 会话中运行，Neo4j 保存发现结果。通过 Docker Compose 启动本地核心服务（LiteLLM、PostgreSQL、LangGraph 等），支持 MCP 接入 Claude Code/Codex，另提供 PyPI 客户端 SDK。使用需目标授权（RoE）。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 16 个按攻击链阶段组织的专职 agent，每个目标独立上下文窗口
-- Kali 沙箱双网络隔离（management plane / sandbox-net），tmux 持久会话处理交互式工具
-- 基于凭据的分级模型回退链（eco/max/test 三档 profile）
-- 提供 CLI、MCP server（接入 Claude Code/Codex）与 pip SDK 三种接入方式
+- 16 个按杀伤链阶段组织的专项 Agent，每个目标独立上下文窗口
+- 命令在 Kali 沙箱持久 tmux 会话中运行，支持交互式工具自动跟进
+- 基于凭据的分层模型回退链，经 LiteLLM 路由多个提供商
+- 提供终端 CLI、MCP 服务器与 pip 客户端 SDK 三种使用方式
 
 ## 适用场景
 
-- 在授权范围内让 agent 执行端到端红队攻击链
-- 接入 Claude Code 或 Codex 作为编码 agent 的渗透工具
-- 以 SDK 形式构建自定义编排器或安全研究集成
+- 在授权红队演练中执行 OPPLAN 攻击链
+- 将 Decepticon 作为 MCP 工具接入 Claude Code/Codex 编码代理
+- 基于 SDK 构建自定义编排或研究集成
+- 以攻击→防御→验证闭环改进防御（规划中的 Offensive Vaccine）
 
 ## 场景标签
 
-`网络安全` `多智能体` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L190: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
-> L216: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
+> L184: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
+> L196: **Hardened sandbox isolation.** All commands run inside a Kali Linux sandbox on a dedicated operational network (`
+> L226: **Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia N
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2c7d6722b370` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5ea1ed2baf70` · [字段定义](../../DATASET.md)*

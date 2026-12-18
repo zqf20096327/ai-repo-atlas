@@ -1,6 +1,6 @@
 # midudev/yearin.ai
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/midudev/yearin.ai) · [官网](https://yearin.ai) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/midudev/yearin.ai) · [官网](https://yearin.ai) · 个人维护
 
 **CLI：把编程 agent 的使用历史生成年度统计与可分享视频**
 

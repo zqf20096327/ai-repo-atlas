@@ -1,6 +1,6 @@
 # paralleliq/piqc
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
 
 **扫描 Kubernetes 推理集群的 GPU 浪费的只读工具**
 

@@ -1,6 +1,6 @@
 # rpoteau/pyPhysChem
 
-⭐ 16 · Jupyter Notebook · 推送 2026-12-14 · [GitHub](https://github.com/rpoteau/pyPhysChem) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-12-17 · [GitHub](https://github.com/rpoteau/pyPhysChem) · 个人维护
 
 **物理化学教学用 Jupyter notebook 集合，含化学 ML 示例**
 

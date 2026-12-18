@@ -1,10 +1,10 @@
 # zhouxiaoka/autoclip
 
-⭐ 24,429 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
+⭐ 24,501 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
 
-**给内容创作者的开源本地视频切片工具，长视频一键出短视频**
+**开源本地优先的 AI 长视频切片工具，一键生成可发布短视频**
 
-桌面端 AI 视频剪辑工具：输入链接、本地文件或直播回放，自动找高光片段、追踪说话人、烧录字幕、生成封面与发布文案，导出适配 TikTok/Shorts/Reels/抖音/小红书/B站 的成品短视频。本地优先，切割与渲染在本机执行；可自带云 API key，也可用 Ollama/LM Studio + Whisper/SenseVoice 完全离线运行。另提供 CLI 与 MCP server（uvx autoclip-mcp）供 AI 编码代理调用，以及 Docker Web 部署，MIT 许可。
+AutoClip 是 MIT 许可的 AI 视频剪辑桌面工具：输入视频链接、本地文件或直播回放，自动选取片段、追踪说话人、烧录字幕、生成封面与发布文案，导出适配 TikTok、Shorts、Reels、抖音、小红书、B 站等平台的成片。剪辑与渲染在本地完成，无上传队列与订阅费；LLM 调用自带 API key 或配合 Ollama/LM Studio + Whisper/SenseVoice 完全离线运行。提供桌面安装包、uvx/pip 的 MCP/CLI 模式（供 Claude Code、Cursor 等代理调用）、Docker/Web 三种运行方式，支持 20 种语言界面与 100+ 字幕样式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地优先：切割渲染在本机运行，无上传队列与订阅费
-- 支持 100% 离线：Ollama/LM Studio + Whisper/SenseVoice
-- 内置 MCP server，供 Claude Code/Cursor 等代理直接调用
-- Style Cloner 参考视频复刻字幕样式，附发布日历排期
+- 粘贴链接/本地文件/直播回放自动切成短视频，含字幕、封面与文案
+- 本地优先：剪辑渲染在本机完成，可用 Ollama/LM Studio + Whisper/SenseVoice 离线运行
+- MCP server 供 Claude Code/Cursor 等 AI 代理从终端调用剪辑能力
+- 100+ 字幕样式库、Style Cloner 风格克隆与发布日历排期
 
 ## 适用场景
 
-- 把播客/访谈/课程剪成竖屏短视频发布到抖音和小红书
-- 游戏直播回放自动切高光并生成字幕
-- 通过 MCP 让终端里的 AI 代理代为执行切片任务
-- 多语言翻译字幕触达第二受众
+- 把播客、访谈、课程长视频批量切成多平台短视频
+- 为直播回放快速生成高光切片并排期发布
+- 通过 MCP 让 AI 编码代理在终端完成视频剪辑任务
+- 无订阅费离线环境下本地处理视频切片
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7: **The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** 
+> L26: Drop in a link, local video, or **live stream replay** — AutoClip finds the best moments, tracks the speaker, burns
 > L28: **Local-first by design:** cutting and rendering run directly on your computer with no upload queues and no monthly
-> L199: ### 2. CLI &amp; MCP (Claude Code, Cursor, Codex, OpenCode &amp; scripts)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eed8be478a04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a690ac9f2e7d` · [字段定义](../../DATASET.md)*

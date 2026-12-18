@@ -1,10 +1,10 @@
 # zereight/gitlab-mcp
 
-⭐ 2,162 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
+⭐ 2,160 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
 
-**面向 AI 客户端接入 GitLab 的 MCP 服务器（294 工具）**
+**面向 AI 客户端操作 GitLab 的 MCP 服务器（294 个工具）**
 
-以 MCP 服务器形式把 GitLab 项目、合并请求、issue、流水线、wiki、release、milestone 等操作暴露给 AI 客户端，共 294 个工具，默认仅加载 38 个 core 工具以控制 tools/list 的 token 开销，可通过 discover_tools 按会话激活更多类别。支持 stdio、SSE、Streamable HTTP 三种传输，PAT/本地 OAuth2/MCP OAuth/远程授权四种认证，提供 JMESPath 结果过滤、压缩回复、Skill+CLI 等价路径与只读模式。MIT 许可，需 Node.js >=20。
+一个连接 GitLab 的 MCP 服务器，通过 REST/GraphQL API 提供项目、合并请求、issue、流水线、wiki、发布等 294 个工具。默认仅加载 40 个核心工具以控制 token 开销，可用 discover_tools 按会话激活其他类别；提供 stdio、SSE、Streamable HTTP 三种传输方式，支持 PAT、本地 OAuth2、MCP OAuth 代理与远程授权四种认证。另提供不依赖 MCP 的 Skill + CLI 路径，以及 jmespath 结果过滤与压缩输出选项。需 Node.js >=20。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 默认 40 工具、按需 discover_tools 激活以控制 token 预算
-- 四种认证方式：PAT、本地 OAuth2、MCP OAuth、远程授权
-- stdio/SSE/Streamable HTTP 三种传输与自托管 GitLab 支持
-- 内置 Agent Skill 与无需 MCP 的 Skill + CLI 等价路径
+- 294 个工具覆盖项目、MR、issue、流水线、wiki、发布、标签、里程碑
+- 默认 40 工具 + discover_tools 按需激活以控制 token 预算
+- stdio/SSE/Streamable HTTP 三种传输，四种认证方式
+- 等价的 Skill + CLI 路径，可在终端直接调用
 
 ## 适用场景
 
-- 在 Claude Code/Cursor 等客户端里用自然语言管理 MR 与流水线
-- 让 agent 批量读取 MR 变更文件并分步审查 diff
-- 团队部署共享 HTTP MCP 服务，多用户各自携带 PAT
+- 让 Claude Code/Cursor 等 AI 客户端查看与操作 GitLab 合并请求
+- 在对话中读取失败的流水线作业日志
+- 团队通过远程 HTTP 部署共享的 MCP 接入点
+- 不注册 MCP 时用 CLI 在终端执行 GitLab 工作流
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L3: # GitLab MCP Server
-> L139: **Agent-workflow-optimized GitLab MCP** — manage projects, merge requests, issues, pipelines, wiki, releases, tags
-> L150: - **Client-friendly setup** — examples for Claude Code, Codex, Antigravity, OpenCode, Copilot, Cline, Roo Code, Cu
+> L141: **Agent-workflow-optimized GitLab MCP** — manage projects, merge requests, issues, pipelines, wiki, releases, tags
+> L20: **Default: 40 tools** (38 `core` + `discover_tools` + `help`). 294 tools exist in total (291 in toolsets + `execute
+> L163: |**Node.js**|>=20.0.0|Often >=24|Node.js 20+ for stdio via `mcp-remote`|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4005a34bf82f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `db24e467adbd` · [字段定义](../../DATASET.md)*

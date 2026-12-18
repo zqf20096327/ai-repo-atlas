@@ -1,6 +1,6 @@
 # priyanshusaini105/paraglide
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/priyanshusaini105/paraglide) · [官网](https://priyanshusaini105.github.io/paraglide/) · 个人维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/priyanshusaini105/paraglide) · [官网](https://priyanshusaini105.github.io/paraglide/) · 个人维护
 
 **开源语音电脑操作 agent：说话即控制 Linux/Windows 桌面**
 

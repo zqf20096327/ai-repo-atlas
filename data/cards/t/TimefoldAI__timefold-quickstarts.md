@@ -1,6 +1,6 @@
 # TimefoldAI/timefold-quickstarts
 
-⭐ 617 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/TimefoldAI/timefold-quickstarts) · [官网](https://solver.timefold.ai) · 组织维护
+⭐ 618 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/TimefoldAI/timefold-quickstarts) · [官网](https://solver.timefold.ai) · 组织维护
 
 **Java/Kotlin 约束求解器 Timefold 的用例快速上手示例集**
 

@@ -1,6 +1,6 @@
 # XXiaer/source-first
 
-⭐ 209 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/XXiaer/source-first) · 个人维护 · 中文 README
+⭐ 212 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/XXiaer/source-first) · 个人维护 · 中文 README
 
 **写前先查证的 AI Agent 技能：文献检索与项目查重**
 

@@ -1,6 +1,6 @@
 # microsoft/foldingdiff
 
-⭐ 567 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/foldingdiff) · [官网](https://www.nature.com/articles/s41467-024-45051-2) · 组织维护
+⭐ 568 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/foldingdiff) · [官网](https://www.nature.com/articles/s41467-024-45051-2) · 组织维护
 
 **科研者用的蛋白质骨架生成扩散模型（PyTorch 实现）**
 

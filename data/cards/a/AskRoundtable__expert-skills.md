@@ -1,6 +1,6 @@
 # AskRoundtable/expert-skills
 
-⭐ 56 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/AskRoundtable/expert-skills) · 组织维护 · 中文 README
+⭐ 57 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/AskRoundtable/expert-skills) · 组织维护 · 中文 README
 
 **给 Claude 类工具加载专家思维模型（Munger/Feynman 等）的技能模块集**
 

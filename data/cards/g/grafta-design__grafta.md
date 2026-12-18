@@ -1,6 +1,6 @@
 # grafta-design/grafta
 
-⭐ 3 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/grafta-design/grafta) · [官网](https://grafta.design) · 组织维护
+⭐ 3 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/grafta-design/grafta) · [官网](https://grafta.design) · 组织维护
 
 **让 Claude/ChatGPT/Cursor 等 AI 直接读写 Figma 文件的 MCP 工具**
 

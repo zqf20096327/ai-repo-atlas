@@ -1,6 +1,6 @@
 # wlmosv-png/apk-index
 
-⭐ 15 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/wlmosv-png/apk-index) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/wlmosv-png/apk-index) · 个人维护 · 中文 README
 
 **零依赖 Python 的 APK/AAR/DEX 静态索引 MCP Server，供 Agent 逆向查询**
 

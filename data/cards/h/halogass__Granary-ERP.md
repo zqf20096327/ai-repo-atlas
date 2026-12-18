@@ -1,6 +1,6 @@
 # halogass/Granary-ERP
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/halogass/Granary-ERP) · [官网](https://github.com/halogass/Granary-ERP/wiki) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/halogass/Granary-ERP) · [官网](https://github.com/halogass/Granary-ERP/wiki) · 个人维护
 
 **面向中小企业的自托管开源 ERP，内置 AI 助手**
 

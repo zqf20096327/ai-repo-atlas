@@ -1,6 +1,6 @@
 # iamjameskeane/realpolitik
 
-⭐ 45 · TypeScript · MIT · 推送 2026-02-21 · [GitHub](https://github.com/iamjameskeane/realpolitik) · [官网](https://realpolitik.world) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-02-21 · [GitHub](https://github.com/iamjameskeane/realpolitik) · [官网](https://realpolitik.world) · 个人维护
 
 **实时地缘政治事件监测仪表盘，AI 增强分析配 3D 地球**
 

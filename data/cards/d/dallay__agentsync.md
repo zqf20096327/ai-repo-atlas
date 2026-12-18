@@ -1,6 +1,6 @@
 # dallay/agentsync
 
-⭐ 91 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dallay/agentsync) · [官网](https://dallay.github.io/agentsync/) · 个人维护
+⭐ 91 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dallay/agentsync) · [官网](https://dallay.github.io/agentsync/) · 个人维护
 
 **为多 AI 编码助手统一同步 agent 配置的 CLI 工具**
 

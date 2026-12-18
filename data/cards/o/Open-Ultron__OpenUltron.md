@@ -1,6 +1,6 @@
 # Open-Ultron/OpenUltron
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Open-Ultron/OpenUltron) · [官网](https://github.com/Open-Ultron/OpenUltron/releases/download/ultron-v1.1.0/OpenUltron-v1.1.0.zip) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Open-Ultron/OpenUltron) · [官网](https://github.com/Open-Ultron/OpenUltron/releases/download/ultron-v1.1.0/OpenUltron-v1.1.0.zip) · 个人维护
 
 **本地优先的声纹锁定桌面语音 AI 助手，带 WebGL2 HUD**
 

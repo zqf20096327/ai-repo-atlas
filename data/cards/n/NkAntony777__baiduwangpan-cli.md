@@ -1,6 +1,6 @@
 # NkAntony777/baiduwangpan-cli
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NkAntony777/baiduwangpan-cli) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NkAntony777/baiduwangpan-cli) · 个人维护 · 中文 README
 
 **面向 AI Agent 的百度网盘命令行工具，全盘读写免下载**
 

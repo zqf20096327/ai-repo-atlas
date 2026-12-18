@@ -1,10 +1,10 @@
 # leonickson1/Swiftlet
 
-⭐ 672 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/leonickson1/Swiftlet) · 个人维护
+⭐ 679 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/leonickson1/Swiftlet) · 个人维护
 
-**在 Apple 设备低内存运行大 MoE Qwen 模型的运行时**
+**在 Apple 设备本地运行大型 Qwen MoE 模型的 Swift+Metal 运行时**
 
-Swift + Metal 编写的 Qwen3-Next / Qwen3.5/3.6 MoE 混合模型本地推理运行时：常驻约 1.3 GB 稠密核心，将路由专家权重打包为 .qpack 容器按需从 SSD 读取，配合 LRU 专家缓存，使 35B/80B 4-bit 模型可在低内存设备（含 iPhone）上运行。提供 Swift 包、CLI、回环 OpenAI 兼容服务器与 iPhone 应用四种使用方式；每层前向传播与 mlx-lm 参考实现做逐层验证。要求 Apple Silicon、macOS 14+/iOS 17+ 与足够 SSD 空间；仅约 3B 参数激活，作者声明事实召回能力受限于激活参数量。
+Swiftlet 是面向 Qwen3-Next / Qwen3.5/3.6 / Qwen4 MoE 混合架构的 Swift + Metal 推理运行时，机制是仅常驻约 1.3 GB 的稠密核心，把数万个路由专家打包为 .qpack 容器按需从 SSD 流式读取，配合 LRU 专家缓存与运行时编译的 Metal 着色器，使 35B/80B 模型在低内存设备（含 iPhone）上运行。提供四种使用方式：Swift 包（SwiftletCore）、CLI（chat/generate/repack）、兼容 OpenAI chat-completions API 的本地服务器、以及嵌入 SwiftletCore 的开源 iPhone 应用。要求 Apple Silicon、macOS 14+/iOS 17+，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@ Swift + Metal 编写的 Qwen3-Next / Qwen3.5/3.6 MoE 混合模型本地推理运
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 稠密核心常驻内存，专家权重从 SSD 按 pread 流式读取，无 mmap
-- 8 GB LRU 专家缓存命中 92%（35B）/ 83%（80B）的专家加载
-- swiftlet-server 提供回环 OpenAI chat-completions 兼容 API
-- 逐层对照 mlx-lm 参考实现的正确性测试套件
+- 稠密核心常驻 + 专家权重从 SSD 按需流式读取，35B 模型峰值内存 3.5 GiB
+- 专家打包为 .qpack 固定步长容器，单个专家读取恰为一次 pread，无 mmap
+- swiftlet-server 提供本地 OpenAI 兼容 chat-completions API
+- 每层前向传播对照 mlx-lm 参考实现做验证测试
 
 ## 适用场景
 
-- 在内存不足的 Mac 或 iPhone 上本地运行 35B/80B Qwen MoE 模型
-- 为 OpenAI 兼容的聊天前端提供本地流式推理后端
-- 把 SwiftletCore 嵌入 macOS/iOS 应用实现本地聊天与流式输出
-- 从 MLX/HF 检查点重打包 .qpack 容器并跑基准测试
+- 在内存有限的 Mac 或 iPhone 上本地运行 35B/80B 级别 Qwen 模型
+- 给支持 OpenAI 兼容端点的聊天界面接入本地流式模型
+- 在 macOS/iOS 应用中嵌入 SwiftletCore 做本地推理
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ Swift + Metal 编写的 Qwen3-Next / Qwen3.5/3.6 MoE 混合模型本地推理运
 
 ## 证据(README 行号)
 
-> L17: Swiftlet is a Swift + Metal runtime for the Qwen3-Next and Qwen3.5/3.6 MoE
-> L143: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
+> L21: Swiftlet is a Swift + Metal runtime for the Qwen3-Next, Qwen3.5/3.6 and Qwen4
+> L161: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
+> L42: That is also where Swiftlet beats a general-purpose runtime. The 35B on the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `25f01967a28a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cad3654a0e69` · [字段定义](../../DATASET.md)*

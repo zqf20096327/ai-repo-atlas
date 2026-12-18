@@ -1,10 +1,10 @@
 # civitai/civitai
 
-⭐ 7,340 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/civitai/civitai) · [官网](https://civitai.com) · 组织维护
+⭐ 7,340 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/civitai/civitai) · [官网](https://civitai.com) · 组织维护
 
-**Stable Diffusion 模型分享平台：上传、浏览与交流**
+**Stable Diffusion 模型分享社区平台的开源代码**
 
-Civitai 的开源平台代码：面向想要分享和获取 Stable Diffusion 相关模型（textual inversion、hypernetwork、aesthetic gradients、VAE 等）的用户，提供账号注册、模型上传、浏览他人模型、评论与反馈等功能。技术栈为 Next.js + tRPC + Prisma/Postgres，存储使用 Cloudflare。README 主要面向贡献者的本地开发部署：通过 Docker Compose 运行数据库、Redis、MinIO 等服务容器。本地环境无法运行需要外部输入的服务，包括生成与训练等编排功能。
+Civitai 是一个模型分享平台的源码仓库：用户可注册账号、上传 Stable Diffusion 相关模型（textual inversion、hypernetwork、aesthetic gradients、VAE 等），浏览他人分享的模型并留言协作。技术栈为 Next.js（前后端）、tRPC（API）、Prisma + Postgres（数据库）、Mantine（UI）、Cloudflare（存储）。本地部署依赖 Docker Compose 运行 Postgres、Redis、MinIO、Meilisearch、ClickHouse 等容器；README 说明编排类服务（生成、训练）、Signals、Buzz 在本地环境不工作，部分服务镜像仅限内部成员。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Civitai 的开源平台代码：面向想要分享和获取 Stable Diffusion 相
 
 ## 能力要点
 
-- 用户可上传、浏览、评论 Stable Diffusion 相关模型资源
-- Next.js + tRPC + Prisma/Postgres + Cloudflare 存储的技术栈
-- 提供 Docker Compose、Nix flake、devcontainers 三种本地开发环境方案
-- 本地部署不包含生成、训练等编排服务
+- 支持上传与浏览 Stable Diffusion 模型、textual inversion、hypernetwork、VAE 等
+- 技术栈：Next.js + tRPC + Prisma/Postgres + Mantine + Cloudflare
+- 提供 Docker Compose、Nix flake、devcontainers 三种本地部署路径
+- 容器化依赖：Postgres、Redis、MinIO、Meilisearch、ClickHouse
 
 ## 适用场景
 
-- 搭建自己的模型分享社区站点
-- 参与 Civitai 平台代码的本地开发与贡献
-- 自托管环境研究平台的数据库结构与服务组成
+- 自托管一个模型分享社区站点
+- 为 Stable Diffusion 模型提供上传、浏览与评论功能
+- 参与 Civitai 平台的贡献与二次开发
 
 ## 场景标签
 
- · 领域:AI 模型社区/平台
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `862b5bc3bd21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `53c4b44374f2` · [字段定义](../../DATASET.md)*

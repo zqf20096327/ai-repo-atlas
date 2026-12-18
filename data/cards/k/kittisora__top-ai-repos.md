@@ -1,6 +1,6 @@
 # kittisora/top-ai-repos
 
-⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/kittisora/top-ai-repos) · [官网](https://topairepos.com) · 个人维护
+⭐ 130 · TypeScript · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/kittisora/top-ai-repos) · [官网](https://topairepos.com) · 个人维护
 
 **开源 AI 仓库发现与追踪站点：按趋势与质量双维度排名**
 

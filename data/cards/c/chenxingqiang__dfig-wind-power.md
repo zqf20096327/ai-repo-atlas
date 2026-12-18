@@ -1,6 +1,6 @@
 # chenxingqiang/dfig-wind-power
 
-⭐ 25 · MATLAB · MIT · 推送 2025-12-22 · [GitHub](https://github.com/chenxingqiang/dfig-wind-power) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **含储能的 DFIG 风电系统 MATLAB/Simulink 仿真与控制实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

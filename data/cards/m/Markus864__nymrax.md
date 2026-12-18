@@ -1,6 +1,6 @@
 # Markus864/nymrax
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Markus864/nymrax) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Markus864/nymrax) · 个人维护
 
 **在本地机器运行 19 个 AI 专员的自托管个人 AI 团队**
 

@@ -1,6 +1,6 @@
 # pinecone-io/pinecone-ts-client
 
-⭐ 278 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pinecone-io/pinecone-ts-client) · [官网](https://www.pinecone.io) · 组织维护
+⭐ 278 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/pinecone-io/pinecone-ts-client) · [官网](https://www.pinecone.io) · 组织维护
 
 **Pinecone 向量数据库的官方 TypeScript/Node 客户端 SDK**
 

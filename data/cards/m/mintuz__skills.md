@@ -1,6 +1,6 @@
 # mintuz/skills
 
-⭐ 38 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mintuz/skills) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mintuz/skills) · 个人维护
 
 **面向开发者的 Claude Code/Codex/OMP/Antigravity Agent 技能合集**
 

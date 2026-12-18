@@ -1,6 +1,6 @@
 # max9159/system-design
 
-⭐ 32 · HTML · MIT · 推送 2026-06-24 · [GitHub](https://github.com/max9159/system-design) · 个人维护 · 中文 README
+⭐ 32 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/max9159/system-design) · 个人维护 · 中文 README
 
 **系统设计图表与 AI agent 工作流教程集合（Mermaid/draw.io）**
 

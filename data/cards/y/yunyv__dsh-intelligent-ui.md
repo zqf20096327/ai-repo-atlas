@@ -1,6 +1,6 @@
 # yunyv/dsh-intelligent-ui
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yunyv/dsh-intelligent-ui) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yunyv/dsh-intelligent-ui) · 个人维护
 
 **让模型直接生成可交互界面的 DeepSeek Harness 插件**
 

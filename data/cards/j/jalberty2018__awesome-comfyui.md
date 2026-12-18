@@ -1,6 +1,6 @@
 # jalberty2018/awesome-comfyui
 
-⭐ 58 · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护
+⭐ 58 · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护
 
 **ComfyUI 自定义节点聚合清单：按日更新的编目目录**
 

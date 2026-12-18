@@ -1,6 +1,6 @@
 # OxSci-AI/awesome-ai4review
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/OxSci-AI/awesome-ai4review) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/OxSci-AI/awesome-ai4review) · 组织维护
 
 **学术同行评审 AI 研究资源的策展清单**
 

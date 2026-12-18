@@ -1,6 +1,6 @@
 # zJay26/douyin-skills
 
-⭐ 60 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zJay26/douyin-skills) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zJay26/douyin-skills) · 个人维护 · 中文 README
 
 **面向 agent 的抖音网页操作技能包：本地浏览器执行、人工确认**
 

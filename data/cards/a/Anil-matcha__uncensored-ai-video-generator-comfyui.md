@@ -1,6 +1,6 @@
 # Anil-matcha/uncensored-ai-video-generator-comfyui
 
-⭐ 12 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Anil-matcha/uncensored-ai-video-generator-comfyui) · [官网](https://muapi.ai/ai-spicy-video-generator) · 组织维护
+⭐ 12 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Anil-matcha/uncensored-ai-video-generator-comfyui) · [官网](https://muapi.ai/ai-spicy-video-generator) · 组织维护
 
 **在 ComfyUI 中无 GPU 运行低过滤视频模型的 Muapi 节点使用指南**
 

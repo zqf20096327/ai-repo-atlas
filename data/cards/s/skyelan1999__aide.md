@@ -1,6 +1,6 @@
 # skyelan1999/aide
 
-⭐ 581 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/skyelan1999/aide) · [官网](https://skyelan1999.github.io/aide/) · 个人维护 · 中文 README
+⭐ 607 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/skyelan1999/aide) · [官网](https://skyelan1999.github.io/aide/) · 个人维护 · 中文 README
 
 **开发者自托管 AI 工程工作台：项目、模型与工具同区执行**
 

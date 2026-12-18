@@ -1,6 +1,6 @@
 # DeltaRAG-Studio/DeltaRAG
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/DeltaRAG-Studio/DeltaRAG) · [官网](https://app.deltarag.org) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向频繁修订文档的确定性增量检索知识引擎**
 
@@ -11,7 +11,7 @@ DeltaRAG 是面向持续修订语料的知识引擎与研究平台：摄取阶�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

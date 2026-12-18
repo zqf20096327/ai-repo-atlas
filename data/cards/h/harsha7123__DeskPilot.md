@@ -1,6 +1,6 @@
 # harsha7123/DeskPilot
 
-⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/harsha7123/DeskPilot) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/harsha7123/DeskPilot) · 个人维护
 
 **Windows 桌面 AI 代理：输入或语音驱动 Claude 操作电脑**
 

@@ -1,6 +1,6 @@
 # dengxuezhao/TypeFree
 
-⭐ 147 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/dengxuezhao/TypeFree) · [官网](https://typefree.xuezhao.space) · 个人维护 · 中文 README
+⭐ 149 · Kotlin · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/dengxuezhao/TypeFree) · [官网](https://typefree.xuezhao.space) · 个人维护 · 中文 README
 
 **Android 本地优先双引擎输入法：Rime 打字加离线/BYOK AI 语音**
 

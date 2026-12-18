@@ -1,6 +1,6 @@
 # HeWhenJay/better-quiet-computer-use
 
-⭐ 4 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/HeWhenJay/better-quiet-computer-use) · 个人维护 · 中文 README
+⭐ 4 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HeWhenJay/better-quiet-computer-use) · 个人维护 · 中文 README
 
 **面向 MCP AI agent 的无打扰静默桌面与浏览器自动化工具套件**
 

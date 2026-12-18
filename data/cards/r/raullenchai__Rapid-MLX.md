@@ -1,6 +1,6 @@
 # raullenchai/Rapid-MLX
 
-⭐ 4,268 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/raullenchai/Rapid-MLX) · [官网](https://rapidmlx.com) · 个人维护
+⭐ 4,271 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/raullenchai/Rapid-MLX) · [官网](https://rapidmlx.com) · 个人维护
 
 **面向 Apple Silicon 编码 agent 的本地 LLM 推理服务器**
 

@@ -1,6 +1,6 @@
 # alexiosus/KOTfor1C
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 组织维护
 
 **在 VS Code 中编写、运行和维护 1С 测试的测试工作台扩展**
 

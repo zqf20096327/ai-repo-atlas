@@ -1,6 +1,6 @@
 # XHToken/Spark-X2.6
 
-⭐ 963 · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/XHToken/Spark-X2.6) · [官网](https://xhtoken.ai/) · 组织维护
+⭐ 964 · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/XHToken/Spark-X2.6) · [官网](https://xhtoken.ai/) · 组织维护
 
 **面向端侧部署的开源小模型系列（4B/1.7B），面向 agent 与编码任务**
 

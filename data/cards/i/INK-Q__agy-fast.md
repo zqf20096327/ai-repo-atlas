@@ -1,10 +1,10 @@
 # INK-Q/agy-fast
 
-⭐ 5,876 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/INK-Q/agy-fast) · 个人维护 · 中文 README
+⭐ 5,947 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/INK-Q/agy-fast) · 个人维护
 
-**给 Google Antigravity 提速的本地 MCP 插件：降低延迟与 token 消耗**
+**给 Google Antigravity 编码代理提速省额度的本地 MCP 插件**
 
-面向 Google Antigravity（CLI/Desktop/IDE）的零依赖本地 MCP 插件，通过将高频搜索、多语言符号概要、多文件原子编辑与构建/测试检查合并为批量本地调用，并在会话启动时注入一次工作区快照，减少 LLM 回合数、计费 token 配额与上传流量。README 给出基于 55 个真实会话（8,446 回合）的瓶颈分析与 10 天清洗后转录的基准数据。提供一键安装脚本、npm 安装、git clone、纯 stdio MCP 模式与按仓库团队安装；更新默认仅通知、需手动执行。
+零依赖的本地 MCP 插件，运行于 Google Antigravity（CLI agy、Desktop 2.0、IDE），通过把高频搜索、多语言符号轮廓、原子多文件编辑、构建/测试检查合并为批量本地调用，并在会话开始时注入一次工作区快照，减少 LLM 回合数、计费额度与上传流量。安装路径写入 ~/.gemini/config/plugins/，更新默认仅通知需手动执行，也可独立作为纯 MCP stdio 服务器挂载到其他 MCP host。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 批量 MCP 工具：单次调用平均合并 4.89 个逻辑操作
-- SessionStart 钩子在 35–50ms 内注入 ≤1.5KB 工作区快照
-- ≤8.8KB 内联上限，0 磁盘溢出、不修改客户端二进制
-- 支持任意标准 MCP 宿主以纯 stdio 服务器方式挂载
+- 合并高频搜索/多文件编辑/构建测试为批量本地 MCP 调用
+- SessionStart 钩子每次会话注入 ≤1.5 KB 工作区快照（约 35–50 ms）
+- 8.8 KB UTF-8 内联硬上限，零磁盘溢出
+- 可脱离 Antigravity 作为标准 MCP stdio 服务器被任意 host 挂载
 
 ## 适用场景
 
-- 在 Antigravity 中运行大型多文件重构时减少回合等待
-- 为团队按仓库安装统一的 agent 工具插件
-- 在第三方 MCP 宿主中复用同一套批量搜索/编辑/检查工具
-- 用离线基准 CLI 对比接入前后的转录表现
+- 使用 Antigravity 编码代理时减少工具调用回合与等待时间
+- 团队共享每仓库级插件配置以统一代理行为
+- 在第三方 MCP host 中挂载批量搜索与批量编辑工具
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L23: **`agy-fast`** is a zero-dependency, policy-compliant local MCP plugin for **Google Antigravity** (CLI `agy`, Deskt
-> L86: #### Standalone Pure MCP Server (Any Standard MCP Host)
+> L87: `agy-fast` is built Antigravity-first (full plugin with `SessionStart` hook, `rules/AGENTS.md`, and auto-updater). 
 > L158: |**Local Stdio MCP Server**|`mcp_config.json` → `dist/mcp-server.mjs`|Persistent local process exposing 5 eagerly 
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `9ff0c11aad9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `448d1476682e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # michielhdoteth/awesome-ai-agent-tools
 
-⭐ 95 · JavaScript · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
+⭐ 96 · JavaScript · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
 
 **为 AI 编码助手收录 agent 工具的分类清单（848 条，9 类）**
 

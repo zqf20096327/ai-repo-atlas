@@ -1,6 +1,6 @@
 # jammaru/sakutto
 
-⭐ 342 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jammaru/sakutto) · [官网](https://chrome.google.com/webstore/detail/mhlbjjijfkoghmcjndgdimhdlfkhadfl) · 个人维护
+⭐ 342 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jammaru/sakutto) · [官网](https://chrome.google.com/webstore/detail/mhlbjjijfkoghmcjndgdimhdlfkhadfl) · 个人维护
 
 **浏览器本地翻译扩展：PLaMo 在设备端翻译网页/PDF/视频字幕**
 

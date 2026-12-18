@@ -1,6 +1,6 @@
 # worldbench/awesome-ai-auto-research
 
-⭐ 591 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/worldbench/awesome-ai-auto-research) · [官网](https://worldbench.github.io/awesome-ai-auto-research) · 组织维护
+⭐ 592 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/worldbench/awesome-ai-auto-research) · [官网](https://worldbench.github.io/awesome-ai-auto-research) · 组织维护
 
 **AI 自动化科研综述论文的配套论文清单，覆盖研究全流程八个阶段**
 

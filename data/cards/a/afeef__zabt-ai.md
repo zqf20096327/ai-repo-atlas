@@ -1,6 +1,6 @@
 # afeef/zabt-ai
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/afeef/zabt-ai) · [官网](https://zabt.ai) · 个人维护
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/afeef/zabt-ai) · [官网](https://zabt.ai) · 个人维护
 
 **自托管 AI 会议智能：转录、说话人分离与 LLM 纪要**
 

@@ -1,6 +1,6 @@
 # saidtech-forge/ai-provider-router
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/saidtech-forge/ai-provider-router) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/saidtech-forge/ai-provider-router) · 个人维护
 
 **本地 AI 账户路由网关：一个端点自动切换多账户并故障转移**
 

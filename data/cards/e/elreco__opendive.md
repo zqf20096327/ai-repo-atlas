@@ -1,6 +1,6 @@
 # elreco/opendive
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 个人维护
+⭐ 68 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 个人维护
 
 **开源桌面语音/文本 Agent：跨应用执行操作，替代 OpenAI Skydive**
 

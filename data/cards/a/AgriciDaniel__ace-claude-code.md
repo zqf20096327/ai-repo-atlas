@@ -1,6 +1,6 @@
 # AgriciDaniel/ace-claude-code
 
-⭐ 29 · PowerShell · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/ace-claude-code) · [官网](https://agricidaniel.com) · 个人维护
+⭐ 30 · PowerShell · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/ace-claude-code) · [官网](https://agricidaniel.com) · 个人维护
 
 **Claude Code 的多 agent 编排层：并行执行与会话持久化**
 

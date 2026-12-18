@@ -1,6 +1,6 @@
 # Programmergyt/ai-career-copilot
 
-⭐ 29 · Python · 推送 2026-05-03 · [GitHub](https://github.com/Programmergyt/ai-career-copilot) · [官网](http://8.153.79.69:3001) · 个人维护 · 中文 README
+⭐ 28 · Python · 推送 2026-05-03 · [GitHub](https://github.com/Programmergyt/ai-career-copilot) · [官网](http://8.153.79.69:3001) · 个人维护 · 中文 README
 
 **面向求职者的多 Agent 求职辅助系统：JD 分析、简历生成、模拟面试**
 

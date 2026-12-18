@@ -1,6 +1,6 @@
 # logic-star-ai/swt-bench
 
-⭐ 93 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/logic-star-ai/swt-bench) · [官网](https://swtbench.com/) · 组织维护
+⭐ 95 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/logic-star-ai/swt-bench) · [官网](https://swtbench.com/) · 组织维护
 
 **评测 LLM 仓库级测试生成能力的基准与 Docker 评测框架**
 

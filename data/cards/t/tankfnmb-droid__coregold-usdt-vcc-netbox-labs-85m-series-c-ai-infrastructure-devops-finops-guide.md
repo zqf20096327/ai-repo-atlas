@@ -1,6 +1,6 @@
 # tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide
 
-⭐ 32 · 推送 2026-12-15 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 40 · 推送 2026-12-15 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 DevOps 与运维团队的云服务支出分级控费指南**
 

@@ -1,6 +1,6 @@
 # scarletkc/agents
 
-⭐ 233 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/scarletkc/agents) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/scarletkc/agents) · 个人维护
 
 **面向 Claude Code/Codex CLI 等 coding agent 的可复用技能集合**
 

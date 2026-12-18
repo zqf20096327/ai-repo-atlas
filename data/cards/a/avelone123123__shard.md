@@ -1,6 +1,6 @@
 # avelone123123/shard
 
-⭐ 9 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/avelone123123/shard) · [官网](https://avelone123123.github.io/shard/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨机器聚合显存/内存的分布式本地 LLM 推理引擎**
 
@@ -11,7 +11,7 @@ SHARD 是一个开源分布式本地 LLM 推理引擎（Python/FastAPI/PyTorch�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

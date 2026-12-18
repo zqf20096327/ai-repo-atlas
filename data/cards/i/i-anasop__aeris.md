@@ -1,6 +1,6 @@
 # i-anasop/aeris
 
-⭐ 4 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/i-anasop/aeris) · [官网](https://getaeris.vercel.app) · 个人维护
+⭐ 6 · HTML · 推送 2026-12-18 · [GitHub](https://github.com/i-anasop/aeris) · [官网](https://getaeris.vercel.app) · 个人维护
 
 **基于 ESP32 Wi-Fi CSI 的无接触活动识别研究原型**
 

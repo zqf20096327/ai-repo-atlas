@@ -1,6 +1,6 @@
 # zenoyang-ai/nihaixia-knowledge-graph
 
-⭐ 106 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/zenoyang-ai/nihaixia-knowledge-graph) · [官网](https://www.nihaixia-knowledge.xyz) · 个人维护 · 中文 README
+⭐ 107 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/zenoyang-ai/nihaixia-knowledge-graph) · [官网](https://www.nihaixia-knowledge.xyz) · 个人维护 · 中文 README
 
 **给中医学习者与 AI 用户的倪海厦人纪/天纪知识图谱资料库**
 

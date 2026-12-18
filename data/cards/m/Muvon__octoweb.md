@@ -1,6 +1,6 @@
 # Muvon/octoweb
 
-⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Muvon/octoweb) · [官网](https://octoweb.xyz) · 个人维护
+⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Muvon/octoweb) · [官网](https://octoweb.xyz) · 个人维护
 
 **键盘优先的 macOS AI 浏览器，内置 AI 侧边栏与 MCP 服务**
 

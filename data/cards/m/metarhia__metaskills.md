@@ -1,6 +1,6 @@
 # metarhia/metaskills
 
-⭐ 61 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/metarhia/metaskills) · [官网](https://metarhia.com) · 组织维护
+⭐ 60 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/metarhia/metaskills) · [官网](https://metarhia.com) · 组织维护
 
 **为 AI 编码助手与 IDE 提供的 Metarhia 技术栈技能包**
 

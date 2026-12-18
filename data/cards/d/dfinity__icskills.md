@@ -1,6 +1,6 @@
 # dfinity/icskills
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dfinity/icskills) · [官网](https://skills.internetcomputer.org) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dfinity/icskills) · [官网](https://skills.internetcomputer.org) · 组织维护
 
 **面向 ICP 开发的 Agent 可读技能文件库，减少 AI 幻觉**
 

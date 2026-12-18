@@ -1,6 +1,6 @@
 # mohitagw15856/pm-claude-skills
 
-⭐ 1,699 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
+⭐ 1,709 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
 **1,868 个面向专业任务的 Agent Skills 清单，供多款 AI 助手安装**
 

@@ -1,6 +1,6 @@
 # kyegomez/GPT4o
 
-⭐ 33 · Shell · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/GPT4o) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
+⭐ 33 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kyegomez/GPT4o) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
 
 **GPT-4o 的社区 PyTorch 复现实现：多模态模型代码**
 

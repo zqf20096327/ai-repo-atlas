@@ -1,6 +1,6 @@
 # google-deepmind/mujoco_menagerie
 
-⭐ 4,631 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/mujoco_menagerie) · 组织维护
+⭐ 4,637 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/mujoco_menagerie) · 组织维护
 
 **为 MuJoCo 物理引擎提供社区精选的机器人仿真模型库**
 

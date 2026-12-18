@@ -1,6 +1,6 @@
 # siromermer/CS2-CSGO-Yolov8-Yolov7-ObjectDetection
 
-⭐ 61 · Jupyter Notebook · 推送 2026-02-19 · [GitHub](https://github.com/siromermer/CS2-CSGO-Yolov8-Yolov7-ObjectDetection) · 个人维护
+⭐ 62 · Jupyter Notebook · 推送 2026-02-19 · [GitHub](https://github.com/siromermer/CS2-CSGO-Yolov8-Yolov7-ObjectDetection) · 个人维护
 
 **CSGO 游戏内实时目标检测与自动瞄准的 YOLOv8 扩展**
 

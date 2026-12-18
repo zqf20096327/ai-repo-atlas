@@ -1,6 +1,6 @@
 # XvHaoR/paper-translation-master
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/XvHaoR/paper-translation-master) · 个人维护 · 中文 README
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/XvHaoR/paper-translation-master) · 个人维护 · 中文 README
 
 **Zotero 论文阅读插件：OCR 识别与大模型翻译段落对照**
 

@@ -1,6 +1,6 @@
 # arm-education/AI-on-Arm
 
-⭐ 34 · Jupyter Notebook · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/arm-education/AI-on-Arm) · [官网](https://github.com/arm-education/AI-on-Arm/tree/main?tab=readme-ov-file#optimizing-generative-ai-on-arm-processors) · 组织维护
+⭐ 35 · Jupyter Notebook · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/arm-education/AI-on-Arm) · [官网](https://github.com/arm-education/AI-on-Arm/tree/main?tab=readme-ov-file#optimizing-generative-ai-on-arm-processors) · 组织维护
 
 **Arm 处理器上生成式 AI 优化部署的实操课程**
 

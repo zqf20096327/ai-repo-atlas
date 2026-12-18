@@ -1,6 +1,6 @@
 # AppVerk/av-marketplace
 
-⭐ 12 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AppVerk/av-marketplace) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AppVerk/av-marketplace) · 组织维护
 
 **为 Claude Code 与 Oh My Pi 提供的插件化开发流程 harness**
 

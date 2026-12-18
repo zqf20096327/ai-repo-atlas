@@ -1,6 +1,6 @@
 # youming-ai/umuo
 
-⭐ 7 · Swift · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/youming-ai/umuo) · [官网](https://umuo.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 macOS 用户的 BYOK 划词/截图/语音翻译工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # timothywarner-org/prompt-pro
 
-⭐ 50 · PowerShell · MIT · 推送 2026-06-16 · [GitHub](https://github.com/timothywarner-org/prompt-pro) · [官网](https://techtrainertim.com) · 个人维护
+⭐ 51 · PowerShell · MIT · 推送 2026-06-16 · [GitHub](https://github.com/timothywarner-org/prompt-pro) · [官网](https://techtrainertim.com) · 个人维护
 
 **面向商业人士的 AI 提示词工程课程讲义（O'Reilly）**
 

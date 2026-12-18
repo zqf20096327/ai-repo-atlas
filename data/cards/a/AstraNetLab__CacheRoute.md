@@ -1,6 +1,6 @@
 # AstraNetLab/CacheRoute
 
-⭐ 301 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AstraNetLab/CacheRoute) · 组织维护
+⭐ 302 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AstraNetLab/CacheRoute) · 组织维护
 
 **跨 LLM 系统复用 KV cache 的调度框架，面向知识密集型服务**
 

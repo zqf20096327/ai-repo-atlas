@@ -1,6 +1,6 @@
 # Edison0621/AiNativeERP
 
-⭐ 10 · C# · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Edison0621/AiNativeERP) · 个人维护 · 中文 README
+⭐ 11 · C# · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Edison0621/AiNativeERP) · 个人维护 · 中文 README
 
 **自然语言驱动企业运营的开源 AI-Native ERP 参考实现**
 

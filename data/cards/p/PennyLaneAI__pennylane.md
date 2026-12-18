@@ -1,6 +1,6 @@
 # PennyLaneAI/pennylane
 
-⭐ 3,563 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/PennyLaneAI/pennylane) · [官网](https://pennylane.ai) · 组织维护
+⭐ 3,564 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/PennyLaneAI/pennylane) · [官网](https://pennylane.ai) · 组织维护
 
 **面向量子计算、量子机器学习与量子化学的开源软件平台**
 

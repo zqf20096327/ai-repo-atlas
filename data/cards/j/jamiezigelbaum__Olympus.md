@@ -1,6 +1,6 @@
 # jamiezigelbaum/Olympus
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jamiezigelbaum/Olympus) · [官网](https://olympusplugin.ai) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jamiezigelbaum/Olympus) · [官网](https://olympusplugin.ai) · 个人维护
 
 **本地优先的个人知识库：让 AI 应用安全引用你的私密数据**
 

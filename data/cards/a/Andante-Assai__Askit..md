@@ -1,6 +1,6 @@
 # Andante-Assai/Askit.
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/Andante-Assai/Askit.) · 个人维护 · 中文 README
+⭐ 12 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Andante-Assai/Askit.) · 个人维护 · 中文 README
 
 **AI 驱动的交互式数学/物理动画教学软件**
 

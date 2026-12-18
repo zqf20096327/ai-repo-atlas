@@ -1,6 +1,6 @@
 # corefense-security/trowl
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/corefense-security/trowl) · 组织维护
+⭐ 22 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/corefense-security/trowl) · 组织维护
 
 **为嵌入式 Linux 镜像扫描安全加固缺口、CVE 与 SBOM 差异**
 

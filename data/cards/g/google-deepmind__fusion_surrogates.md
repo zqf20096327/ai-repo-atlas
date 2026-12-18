@@ -1,6 +1,6 @@
 # google-deepmind/fusion_surrogates
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/fusion_surrogates) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google-deepmind/fusion_surrogates) · 组织维护
 
 **托卡马克聚变模拟的输运替代模型库（含权重与推理代码）**
 

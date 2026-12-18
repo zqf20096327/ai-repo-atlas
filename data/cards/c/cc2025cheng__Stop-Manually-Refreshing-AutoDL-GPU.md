@@ -1,6 +1,6 @@
 # cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU
 
-⭐ 57 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cc2025cheng/Stop-Manually-Refreshing-AutoDL-GPU) · 个人维护 · 中文 README
 
 **AutoDL 用户抢 GPU 的本地监控工具：空卡出现自动创建并开机**
 

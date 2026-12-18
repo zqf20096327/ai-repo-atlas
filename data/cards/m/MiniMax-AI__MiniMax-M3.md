@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M3
 
-⭐ 505 · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M3) · 组织维护 · 中文 README
+⭐ 506 · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M3) · 组织维护 · 中文 README
 
 **428B 参数原生多模态大模型：1M 上下文文本/图像/视频处理**
 

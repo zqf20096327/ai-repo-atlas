@@ -1,10 +1,10 @@
 # Kentucky-ai/opentakeoff
 
-⭐ 1,177 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
+⭐ 1,184 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
 
-**给建筑投标团队的开源图纸算量与估价桌面软件**
+**本地运行的建筑算量、估价与投标软件，可选 AI 读图**
 
-本地运行的施工算量（takeoff）、估价与投标应用：对图纸做测量、计数与条件标注，结果直接流入估算、投标书与报价单，全程同一应用内完成。AI 部分包括从 Kentucky AI 市场添加读取图纸的模型（墙体、门、窗识别，识别结果作为建议需人工确认才计入）、带引用出处的 Assistant，以及 MCP 服务器把 188 个工具开放给外部 AI agent。本地功能免费，市场模型按次付费。
+在本地电脑上运行的施工算量（takeoff）与估价投标工具：支持标定比例下的面积/长度/数量测量、估价单与投标书生成、增补与 RFI 管理、投标看板与团队协作。核心机制是从图纸测量直接流入估价再到投标，无需重录；市场模型（墙/门/窗识别等）的识别结果仅作为待确认的建议，需人工保留才计数。离线免费使用全部手动工具，AI 模型与团队中继等按用量经 Kentucky AI 账户计费；通过 MCP 服务器可让自有 agent 调用其 188 个工具。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 测量→估算→投标书/报价单在同一应用内流转，无需重新录入
-- MCP 服务器连接 Claude Code、Cursor、ChatGPT 等 MCP 客户端，复用全部 Assistant 工具
-- 模型识别结果以建议形式呈现，保留前不计入，低置信度发现会询问用户
-- 支持导入价格表、人工费率、供应商报价（含 PDF），自动处理增补与 RFI
+- 本地优先：图纸、项目与价格数据留在本机，手动工具免账户使用
+- 市场模型读图（墙/门/窗识别），识别结果以待确认建议呈现，人工保留后才计数
+- MCP 服务器将 188 个工具开放给 Claude Code、Cursor 等 MCP 客户端
+- 测量→估价→投标同应用内贯通，支持 3D 检查与版本留存的投标记录
 
 ## 适用场景
 
-- 投标前对电气、地板、暖通、框架等分项做图纸算量
-- 把测量数量直接转成估价与投标文件
-- 用自有 AI agent 通过 MCP 在图纸上执行算量任务
-- 管理投标日期、中标签记录与招标邮件导入
+- 对公共招标图纸做电气、地板、HVAC、墙体等分项算量
+- 从测量量直接生成估价单、投标书与 RFI 并跟踪投标结果
+- 让自有 AI agent 通过 MCP 代为在图纸上放置构件并人工复核
+- 团队实时共享项目并按语言切换界面（英/西/法）
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+ · 领域:建筑工程/造价估算
 
 ## 证据(README 行号)
 
-> L30: A **takeoff** is the measuring every construction bid starts with: how much wall, how much floor, how many doors an
-> L129: OpenTakeoff's MCP server connects **Claude Code, Codex, Cursor, Claude Desktop, ChatGPT** or any MCP client to the
+> L4:  Measure plans, build estimates, send bids. Let AI from the marketplace read the drawings when you want it.
+> L170: **Free on your computer, no account needed:**
 > L186: |**AI models**|The Assistant and automatic takeoffs, on the language model you choose (Claude, GPT, Gemini, DeepSe
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `aeba0b12c5b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `00c89908cb05` · [字段定义](../../DATASET.md)*

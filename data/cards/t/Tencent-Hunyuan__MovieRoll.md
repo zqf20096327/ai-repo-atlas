@@ -1,10 +1,10 @@
 # Tencent-Hunyuan/MovieRoll
 
-⭐ 837 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://tencent-hunyuan.github.io/MovieRoll/) · 组织维护 · 中文 README
+⭐ 861 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://tencent-hunyuan.github.io/MovieRoll/) · 组织维护 · 中文 README
 
-**长时序视频生成框架：文/图生视频，支持单/多事件控制**
+**长视频生成框架：单/多事件控制的文生视频与图生视频模型**
 
-MovieRoll 是腾讯混元与北京大学等机构发布的长时序视频生成框架，包含从 Base 到少步 Distilled 的模型体系，支持文生视频（T2V）与图生视频（I2V）。训练侧采用窗口教师强制、ODE 初始化与 CuLT-DMD；推理侧通过联合窗口去噪、分层 KV 缓存与缓存重计算支持持续滚动生成，并支持按事件序列的多提示词控制。提供消费级 GPU 的显存分档（12 GB 起）、流式播放、SGLang Diffusion 与 vLLM-Omni 后端集成，附带面向 coding agent 的技能文件夹。
+腾讯混元与北大的长视频生成框架，提供 Base 与少步数 Distilled 两类模型，支持文生视频（T2V）与图生视频（I2V）及有序多事件提示序列控制。通过窗口化训练、层级 KV 缓存、CuLT-DMD 蒸馏与 AnnealCFG 降低长程生成退化。Distilled 版经 INT8、SpargeAttn、流式 VAE 等优化后支持 8 GB 显存消费级 GPU 生成 1 分钟视频，支持 SGLang 与 vLLM-Omni 部署，并提供面向编码 Agent 的技能文件夹。权重托管在 Hugging Face 与 ModelScope，需接受门控访问条件。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MovieRoll 是腾讯混元与北京大学等机构发布的长时序视频生成�
 
 ## 能力要点
 
-- Base（50 步 AnnealCFG）与 Distilled（5 步无 CFG）双模型体系，均含 T2V/I2V 权重
-- 分层 KV 缓存与联合窗口去噪支持长时序滚动生成与多事件提示词序列
-- 消费级 GPU 支持：12 GB+ 显存运行 Distilled 模型，--vram-mode 自动分档与注意力后端自动回退
-- 提供 agent/SKILL.md 技能目录及 SGLang、vLLM-Omni 后端接入文档
+- T2V 与 I2V 检查点，支持单提示或多事件提示序列生成
+- 层级 KV 缓存与窗口去噪支持连续长视频滚动生成
+- MovieRoll-Distilled 支持 8 GB+ 显存消费级 GPU（RTX 5090/4090/4070 Ti 等）
+- 提供 agent/ 技能文件夹供编码 Agent 阅读并执行推理、训练、移植任务
 
 ## 适用场景
 
-- 从单条提示词生成最长约 1 分钟的 480p 视频
-- 按事件提示词序列编排多段情节的视频
-- 在 RTX 4070 Ti 等消费级显卡上进行低显存推理
-- 通过 SGLang/vLLM-Omni 后端部署推理服务
+- 从一个或有序多个事件提示生成 1 分钟左右的长视频
+- 在 8–32 GB 显存的单卡上运行 480p 视频生成
+- 用 SGLang Diffusion 或 vLLM-Omni 部署推理服务
+- 让编码 Agent 依据 SKILL.md 代为运行推理或移植方法
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ MovieRoll 是腾讯混元与北京大学等机构发布的长时序视频生成�
 
 ## 证据(README 行号)
 
-> L46: MovieRoll is a systematic framework for rolling out long-form videos, from a supervised Base model to a few-step Di
-> L50: - **Single- and multi-event control:** generate from one prompt or an ordered sequence of event prompts, with relea
-> L163: python generate_movieroll.py \
+> L47: MovieRoll is a systematic framework for rolling out long-form videos, from a supervised Base model to a few-step Di
+> L51: - **Single- and multi-event control:** generate from one prompt or an ordered sequence of event prompts, with relea
+> L40: - [x] Support consumer GPUs (RTX 5090 / 4090 / 4070 Ti and **8 GB+ VRAM** GPUs for `MovieRoll-Distilled`, including
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `73ce8b81f081` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2b6a4887bb1c` · [字段定义](../../DATASET.md)*

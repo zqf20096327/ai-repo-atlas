@@ -1,6 +1,6 @@
 # prasanthj/duckdb-jev
 
-⭐ 15 · C++ · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/prasanthj/duckdb-jev) · [官网](https://docs.typesafe.ai/) · 个人维护
+⭐ 16 · C++ · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/prasanthj/duckdb-jev) · [官网](https://docs.typesafe.ai/) · 个人维护
 
 **DuckDB 原生扩展：从 SQL 调用 TypeSafe/Jev 做分类与语义判定**
 

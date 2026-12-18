@@ -1,10 +1,10 @@
 # conorbronsdon/avoid-ai-writing
 
-⭐ 6,778 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
+⭐ 6,797 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
 
-**给 AI agent 用的英文去 AI 腔改写技能**
+**供 AI agent 审计并改写文本、去除 AI 写作痕迹的技能**
 
-以目录式技能（SKILL.md + 规则目录）发布的写作工具，供 Claude Code、Codex、OpenClaw、Hermes 等 agentskills.io 兼容 agent 加载。提供 Rewrite/Detect/Edit/Structure 四种模式：检测 78 类 AI 写作模式（含 116 条词替换表、分 severity 分级），改写默认最多两轮并返回单一定稿与验证报告；支持 --iterate、--receipt 与可选 voice profile。规则与内置检测器按英文校准，明确声明其判定是信号而非作者归属证据。安装方式为 git clone 到各 agent 的技能目录或插件安装。
+一个目录式 agent 技能（SKILL.md + 规则目录），用于检测并改写英文文本中的 AI 写作模式。内置检测器按 13 类模式打分（0-100），规则覆盖 78 个模式类别与 116 词条替换表，分 4 种模式：rewrite（默认，最多两轮编辑并验证）、detect（仅标记）、edit（原位最小编辑）、structure（只审结构不出分）。支持 5 种语气 voice profile 与 --receipt 编辑记录。仅适用于英文，声明为'信号而非证明'，不得单独用于对人的判定。
 
 ## 筛选速览
 
@@ -13,28 +13,27 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种模式：Rewrite（默认，最多两轮改写并验证）、Detect、Edit（就地编辑）、Structure（只审计结构不改写）
-- 78 个模式类别与 116 条三档词替换表，目录在 CI 中强制校验
-- 跨平台安装路径：Claude Code、Cowork、Codex、OpenClaw、Antigravity、Cursor 及单文件方式
-- 可选 voice profile（casual/professional/technical/warm/blunt）与 --receipt 编辑记录
+- 4 种模式：rewrite/detect/edit/structure，编辑轮数上限可用 --iterate 控制
+- 116 词条三级替换表 + 78 个模式类别，目录在 CI 中强制核对
+- 5 种语气 voice profile，支持 Write Like Me 自定义样例
+- 可安装到 Claude Code、Codex、OpenClaw、Cursor、Hermes 等多个 agent 平台
 
 ## 适用场景
 
-- 发布前扫描并清除博客或文档里的 AI 写作痕迹
-- 只检测不改写，审计不愿被改动的存量内容
-- 对文章结构（论点重复、跑题次数）做专项审计
-- 在多个 agent 环境间复用同一份改写规则集
+- 发布博客或 newsletter 前去除草稿中的 AI 腔
+- 只扫描不改动地审计既有文案中的 AI 痕迹
+- 按语气档案让改写后的文字保持特定风格
 
 ## 场景标签
 
-`AI 写作` `提示工程` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `69d4a2260268` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1fdcf7dba7a9` · [字段定义](../../DATASET.md)*

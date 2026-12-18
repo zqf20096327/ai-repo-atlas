@@ -1,6 +1,6 @@
 # clulab/gentlenlp
 
-⭐ 29 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/clulab/gentlenlp) · 组织维护
+⭐ 28 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/clulab/gentlenlp) · 组织维护
 
 **《Deep Learning for NLP》配套代码与数据集仓库**
 

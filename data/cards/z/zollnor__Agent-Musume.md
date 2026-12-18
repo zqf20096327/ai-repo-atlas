@@ -1,6 +1,6 @@
 # zollnor/Agent-Musume
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/zollnor/Agent-Musume) · [官网](https://github.com/zollnor/Agent-Musume/blob/main/README.md#user-content-%E5%8A%A8%E7%94%BB%E6%BC%94%E7%A4%BA) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows AI娘桌宠：随本机 AI Agent 工作状态作出反应和互动演出**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

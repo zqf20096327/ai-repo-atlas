@@ -1,6 +1,6 @@
 # rasidi3112/learn-artificial-intelligence
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rasidi3112/learn-artificial-intelligence) · [官网](https://rasidi3112.github.io/learn-artificial-intelligence/) · 个人维护
+⭐ 33 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rasidi3112/learn-artificial-intelligence) · [官网](https://rasidi3112.github.io/learn-artificial-intelligence/) · 个人维护
 
 **面向初学者/学生/教师的免费开源 AI 课程静态网站**
 

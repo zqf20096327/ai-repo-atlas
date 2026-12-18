@@ -1,6 +1,6 @@
 # contriboss/no_fly_list
 
-⭐ 25 · Ruby · MIT · 推送 2026-10-19 · [GitHub](https://github.com/contriboss/no_fly_list) · 组织维护
+⭐ 26 · Ruby · MIT · 推送 2026-10-19 · [GitHub](https://github.com/contriboss/no_fly_list) · 组织维护
 
 **Rails 8.1+ 应用的标签系统 gem：多态标签与作用域标签**
 

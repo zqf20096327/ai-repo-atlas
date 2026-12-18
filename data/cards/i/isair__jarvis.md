@@ -1,6 +1,6 @@
 # isair/jarvis
 
-⭐ 2,500 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/isair/jarvis) · [官网](https://barissencan.com/jarvis/) · 个人维护
+⭐ 2,503 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/isair/jarvis) · [官网](https://barissencan.com/jarvis/) · 个人维护
 
 **本地优先的桌面 AI 语音助手，语音/文字对话**
 

@@ -1,6 +1,6 @@
 # alanchenchen/suna
 
-⭐ 20 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alanchenchen/suna) · 个人维护 · 中文 README
+⭐ 20 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alanchenchen/suna) · 个人维护 · 中文 README
 
 **本地优先的终端 AI Agent 运行时，支持任务委派与安全审查**
 

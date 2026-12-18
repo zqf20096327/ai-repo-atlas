@@ -1,6 +1,6 @@
 # xxynet/KiraAI
 
-⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/xxynet/KiraAI) · [官网](https://docs.kira-ai.top/) · 个人维护 · 中文 README
+⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/xxynet/KiraAI) · [官网](https://docs.kira-ai.top/) · 个人维护 · 中文 README
 
 **模块化多平台 AI 数字生命框架，接入 LLM 与聊天平台**
 

@@ -1,10 +1,10 @@
 # elie222/rakazo
 
-⭐ 12,030 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/elie222/rakazo) · [官网](https://rakazo.com) · 个人维护 · 中文 README
+⭐ 12,077 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/elie222/rakazo) · [官网](https://rakazo.com) · 个人维护 · 中文 README
 
-**自托管开源 AI 智能体平台：给每个 bot 分配任务与电脑**
+**自托管开源 AI 团队代理平台：给每个 Bot 一台机器**
 
-开源、自托管的 AI 智能体（bot）平台，自称是 Grok Bot 等多款产品的替代品。每个 bot 拥有独立记忆、例程、应用与一台可观察、可接管的虚拟电脑（浏览器、终端、文件、桌面）；支持群聊协作、定时/邮件/webhook 触发的例程、bot 生成可分享的仪表盘与文档、语音通话、数千应用集成与 MCP。模型由用户自选并使用自己的 API key。通过 Docker Compose 发布镜像安装，或 Node.js 24+/pnpm 从源码运行，提供 Web、Electron 桌面与 iOS/Android 客户端。
+Rakazo 是一个自托管的开源 AI 代理平台，定位为 Grok Bot 的替代方案，同时列为 Meta Muse、OpenAI Dots、OpenClaw 等的替代。每个 Bot 拥有独立的记忆、例程、应用和一台带浏览器、终端、文件与桌面的"计算机"，支持群聊协作、子代理委派、定时/邮件/webhook 触发的例程、语音通话，以及可分享的仪表盘与文档。通过 Docker Compose 发布镜像安装，或 Node.js + pnpm 源码运行；沙箱可选本地 Docker 或多家云供应商，模型由用户自带 API key 接入。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每个 bot 配备独立虚拟电脑（浏览器/终端/桌面），可观看与接管
-- 群聊中 @mention 多个 bot 分工协作，支持子代理委派
-- 沙箱支持本地 Docker、云端或自有机器（e2b/daytona/railway 等可选）
-- 任意模型自选 key，兼容 MCP 与 OpenAPI 工具
+- 每个 Bot 配备独立沙箱计算机（浏览器、终端、文件、完整桌面）
+- 支持群聊协作、子代理委派与定时/邮件/webhook 触发的例程
+- 沙箱可选本地 Docker 或 e2b/daytona/railway 等云供应商
+- Web、Electron 桌面、iOS/Android 多端接入同一服务器
 
 ## 适用场景
 
-- 在自有服务器上运行持续在线的定时任务型 AI bot
-- 让多个 bot 群聊协作完成并互相检查工作
-- 让 bot 操作浏览器和终端完成自动化操作
-- 用 Gmail/Slack/GitHub/Notion 等应用集成构建个人 AI 助理
+- 自托管多个有独立记忆和例程的 AI 代理
+- 让多个 Bot 在群聊中分工协作并互相检查
+- 通过例程定时或 webhook 自动运行 Bot 任务
+- 在私有服务器上用自己的模型 key 运行 AI 助手
 
 ## 场景标签
 
-`AI 助手` `多智能体` `浏览器自动化` · 领域:Agent 开发
+`AI 助手` `聊天机器人` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: Rakazo is an open source, self-hosted alternative to Grok Bot.
+> L14: Give each AI bot a job. Each one has its own memory, routines, apps, and computer. Run it on your
 > L36: - Any model, with your own keys
-> L90: Local Docker computers are on by default. Optional remote providers: `e2b`, `novita`, `daytona`, `createos`, `boat`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ed9471cd4cfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `22f7a6d45486` · [字段定义](../../DATASET.md)*

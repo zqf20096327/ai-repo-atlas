@@ -1,6 +1,6 @@
 # dzotyara/aukalo
 
-⭐ 4 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/dzotyara/aukalo) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/dzotyara/aukalo) · 个人维护 · 中文 README
 
 **用 Discord/Telegram 远程批准并引导 Claude Code/Codex 会话**
 

@@ -1,6 +1,6 @@
 # papotelabs/papote
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/papotelabs/papote) · [官网](https://papotelabs.com/) · 组织维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/papotelabs/papote) · [官网](https://papotelabs.com/) · 组织维护
 
 **通过对话搭建工具的 AI 工作区，面向开发者的仓库 AI IDE**
 

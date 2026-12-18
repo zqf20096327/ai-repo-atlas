@@ -1,6 +1,6 @@
 # last9/gpu-telemetry
 
-⭐ 79 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
 
 **节点级 GPU 遥测 agent：把硬件指标归属到 K8s/Slurm 工作负载**
 

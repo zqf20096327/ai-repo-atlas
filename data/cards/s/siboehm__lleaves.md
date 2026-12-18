@@ -1,6 +1,6 @@
 # siboehm/lleaves
 
-⭐ 488 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/siboehm/lleaves) · [官网](https://lleaves.readthedocs.io/en/latest/) · 个人维护
+⭐ 489 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/siboehm/lleaves) · [官网](https://lleaves.readthedocs.io/en/latest/) · 个人维护
 
 **将训练好的 LightGBM 模型编译为机器码以加速预测**
 

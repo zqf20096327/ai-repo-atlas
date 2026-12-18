@@ -1,6 +1,6 @@
 # ferretgeek/prokbot-plus
 
-⭐ 201 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/ferretgeek/prokbot-plus) · 个人维护 · 中文 README
+⭐ 201 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ferretgeek/prokbot-plus) · 个人维护 · 中文 README
 
 **自托管 Grok Bot 服务端，可自选模型的多端客户端**
 

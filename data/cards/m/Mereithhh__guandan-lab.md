@@ -1,6 +1,6 @@
 # Mereithhh/guandan-lab
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Mereithhh/guandan-lab) · [官网](https://guandan.mereith.com) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Mereithhh/guandan-lab) · [官网](https://guandan.mereith.com) · 个人维护 · 中文 README
 
 **零基础掼蛋训练器：15分钟课程+公平AI陪练+记牌复盘**
 

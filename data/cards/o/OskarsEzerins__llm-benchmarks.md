@@ -1,6 +1,6 @@
 # OskarsEzerins/llm-benchmarks
 
-⭐ 77 · Ruby · MIT · 推送 2026-11-16 · [GitHub](https://github.com/OskarsEzerins/llm-benchmarks) · [官网](https://benchmarks.oskarsezerins.site/) · 个人维护
+⭐ 78 · Ruby · MIT · 推送 2026-11-16 · [GitHub](https://github.com/OskarsEzerins/llm-benchmarks) · [官网](https://benchmarks.oskarsezerins.site/) · 个人维护
 
 **面向 Ruby 代码生成的 LLM 基准测试套件与结果网站**
 

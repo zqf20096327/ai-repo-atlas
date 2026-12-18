@@ -1,6 +1,6 @@
 # Scottcjn/claude-code-power8
 
-⭐ 86 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Scottcjn/claude-code-power8) · [官网](https://rustchain.org) · 个人维护
+⭐ 85 · Shell · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Scottcjn/claude-code-power8) · [官网](https://rustchain.org) · 个人维护
 
 **在 IBM POWER8/ppc64le 上安装运行 Claude Code CLI 的移植与安装指南**
 

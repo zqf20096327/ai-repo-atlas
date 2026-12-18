@@ -1,6 +1,6 @@
 # auenger/Olo
 
-⭐ 3 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/auenger/Olo) · 个人维护 · 中文 README
+⭐ 3 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/auenger/Olo) · 个人维护 · 中文 README
 
 **把手机变成带动画眼睛的桌面 AI 陪伴设备**
 

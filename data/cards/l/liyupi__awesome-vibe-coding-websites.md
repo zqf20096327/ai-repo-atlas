@@ -1,10 +1,10 @@
 # liyupi/awesome-vibe-coding-websites
 
-⭐ 534 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护
+⭐ 542 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
 
-**为 AI 网站开发者提供 757 个带提示词的网站模板清单**
+**给建站者的 vibe coding 网站模板库：附提示词与设计文档**
 
-一个 awesome 类开放模板库：收录 757 个由 16 个 AI 模型生成的原创网站模板与 1,603 个在线演示，每个条目附完整提示词与 DESIGN.md 文件。用户复制提示词粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具中复现同类网站。按落地页、SaaS、游戏 3D、作品集、电商等 10 个类别组织，并支持按模型对比同一提示词的生成结果。前端技术栈为 React、Tailwind CSS、Motion、Vite、Three.js 与纯 HTML。许可证为 CC BY-NC 4.0，含非商业限制。
+收录 757 个由 16 个 AI 模型生成的原创网站模板与 1,603 个在线演示，每条附生成它的完整提示词与 DESIGN.md；用户替换模板中的 [VARIABLES] 后粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具即可复现同类站点。按落地页、SaaS、作品集、电商、3D 场景、浏览器游戏等 10 个类别组织，提供同一提示词跨模型的对比页。许可为 CC BY-NC 4.0，模板使用 React、Tailwind CSS、Vite、Three.js 等真实前端栈。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 757 个模板均附精确提示词与 DESIGN.md
-- 1,603 个在线演示按 10 个类别组织浏览
-- 同一提示词的跨模型生成结果对比（75 组）
-- 前端使用 React/Tailwind/Vite/Three.js 等真实技术栈
+- 757 个模板各附生成提示词与 DESIGN.md
+- 同一提示词由两个模型生成的对比展示（共 75 组）
+- 按 10 个站点类别组织，全部 1,603 个演示可在线预览
 
 ## 适用场景
 
-- 找一个已经过提示词测试的落地页作为起点
-- 对比不同 AI 模型处理同一前端提示词的效果
-- 快速复现 SaaS、作品集、电商类网站原型
+- 为落地页/SaaS 站找一个已验证可用的起始提示词
+- 对比不同 AI 模型在同一前端提示词下的输出差异
+- 快速搭建作品集、商店或仪表盘原型
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Awesome Vibe Coding Websites
 > L9:  757 original website templates and 1,603 live demos built by AI coding agents — each with the exact prompt and a DE
 > L22: **Awesome Vibe Coding Websites** is a free, open library of 757 original vibe coding website templates and 1,603 li
+> L26: **Categories:** Landing Pages & Product Launches 18 · SaaS, AI & App Sites 197 · Games, 3D & Interactive Toys 88 · 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1ef61d2688a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `847bbc0af777` · [字段定义](../../DATASET.md)*

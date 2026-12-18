@@ -1,6 +1,6 @@
 # PKU-Alignment/safe-rlhf
 
-⭐ 1,629 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PKU-Alignment/safe-rlhf) · [官网](https://pku-beaver.github.io) · 组织维护 · 中文 README
+⭐ 1,630 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PKU-Alignment/safe-rlhf) · [官网](https://pku-beaver.github.io) · 组织维护 · 中文 README
 
 **面向约束价值对齐研究的 Safe RLHF 训练框架与数据集**
 

@@ -1,6 +1,6 @@
 # getzipzi/zipzi-2d
 
-⭐ 256 · Rust · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/getzipzi/zipzi-2d) · [官网](https://zipzi2d.com) · 个人维护 · 中文 README
+⭐ 261 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/getzipzi/zipzi-2d) · [官网](https://zipzi2d.com) · 个人维护 · 中文 README
 
 **与 AI Agent 协作的 Live2D/Spine 类 2D 建模与动画桌面工具**
 

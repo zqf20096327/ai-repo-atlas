@@ -1,6 +1,6 @@
 # JS-banana/anychat
 
-⭐ 45 · TypeScript · MIT · 推送 2026-04-27 · [GitHub](https://github.com/JS-banana/anychat) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · MIT · 推送 2026-04-27 · [GitHub](https://github.com/JS-banana/anychat) · 个人维护 · 中文 README
 
 **多 AI 聊天服务聚合的桌面客户端，统一入口切换使用**
 

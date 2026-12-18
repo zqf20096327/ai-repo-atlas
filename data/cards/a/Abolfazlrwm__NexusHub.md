@@ -1,6 +1,6 @@
 # Abolfazlrwm/NexusHub
 
-⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Abolfazlrwm/NexusHub) · [官网](https://nexushub-docs.vercel.app) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Abolfazlrwm/NexusHub) · [官网](https://nexushub-docs.vercel.app) · 个人维护
 
 **自托管 AI agent 平台：构建、运行与追踪 agent，含 FastAPI 网关**
 

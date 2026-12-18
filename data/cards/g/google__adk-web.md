@@ -1,10 +1,10 @@
 # google/adk-web
 
-⭐ 1,087 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/google/adk-web) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 1,089 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/adk-web) · [官网](https://adk.dev) · 组织维护
 
-**ADK 内置的 agent 开发调试 Web UI**
+**为 ADK agent 开发者提供的内置调试与开发 Web UI**
 
-Google Agent Development Kit 的内置开发者界面，以 Angular 前端形式随 ADK 提供，用于 agent 的开发与调试。界面功能覆盖事件查看、Tracing 追踪、Artifacts 与 Evaluations 评估等模块。前端通过 dev server 将 API 调用代理到后端，前后端端口可分离配置（ADK_BACKEND/--port），支持连接远程后端。需 Node.js/npm/Angular CLI 环境及 Python 或 Java 版 google-adk 配合运行。当前为 Pre-GA 阶段功能。
+ADK Web 是随 Google Agent Development Kit 附带的开发者界面，用于 agent 的开发与调试，界面展示事件（Events）、追踪（Tracing）、工件（Artifacts）与评估（Evaluations）等模块。前端为 Angular 工程，通过 npm 安装依赖并启动开发服务器，后端通过 `adk web` 命令运行 Python/Java 版 google-adk，开发服务器将 API 调用代理到后端实现同源访问，可自定义前后端端口并指向远程后端。另提供 v2 分支的 Agent Command Center（2.0 alpha），由 Agents CLI 驱动。项目处于 Pre-GA 阶段，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Google Agent Development Kit 的内置开发者界面，以 Angular 前端形式
 
 ## 能力要点
 
-- 与 ADK 集成的内置开发调试 UI
-- 提供事件、Tracing、Artifacts、Evaluations 等界面模块
-- dev server 代理 API 调用，前后端端口可分离并支持远程后端
+- Events/Tracing/Artifacts/Evaluations 等调试界面
+- dev server 将 API 调用代理到后端，浏览器侧同源
+- 支持自定义前后端端口与远程后端（ADK_BACKEND）
+- v2 分支提供基于 Agents CLI 的 Agent Command Center
 
 ## 适用场景
 
-- 本地开发 ADK agent 时进行交互调试
-- 通过 tracing 查看 agent 执行链路
-- 对 agent 运行做事件与评估检查
+- 本地开发与调试 ADK agent 并查看事件与追踪
+- 对 agent 运行结果做评估
+- 连接远程工作机上运行的后端进行开发
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L8:  Agent Development Kit Web is the built-in developer UI that integrated with Google Agent Development Kit for easier
-> L16: Agent Development Kit (ADK) is a flexible and modular framework for developing and deploying AI agents. While optim
-> L18: ADK web is the built-in dev UI that comes along with adk for easier development and debug.
+> L11:  Agent Development Kit Web is the built-in developer UI that integrated with Google Agent Development Kit for easie
+> L19: Agent Development Kit (ADK) is a flexible and modular framework for developing and deploying AI agents. While optim
+> L21: ADK web is the built-in dev UI that comes along with adk for easier development and debug.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `762178e5d92f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `18a1d9f9f9c4` · [字段定义](../../DATASET.md)*

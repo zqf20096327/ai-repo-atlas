@@ -1,6 +1,6 @@
 # microsoft/frontier-agentic-modernization-rvas
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/frontier-agentic-modernization-rvas) · [官网](https://microsoft.github.io/frontier-agentic-modernization-rvas/) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/frontier-agentic-modernization-rvas) · [官网](https://microsoft.github.io/frontier-agentic-modernization-rvas/) · 组织维护
 
 **用 GitHub Copilot 与 Azure 评估和改造遗留应用的工作坊工具链**
 

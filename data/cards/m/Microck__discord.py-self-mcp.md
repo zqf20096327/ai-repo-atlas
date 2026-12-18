@@ -1,6 +1,6 @@
 # Microck/discord.py-self-mcp
 
-⭐ 84 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Microck/discord.py-self-mcp) · [官网](https://www.npmjs.com/package/discord-selfbot-mcp) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Microck/discord.py-self-mcp) · [官网](https://www.npmjs.com/package/discord-selfbot-mcp) · 个人维护
 
 **让 AI 助手以本人身份操作 Discord 账号的 MCP 服务器**
 

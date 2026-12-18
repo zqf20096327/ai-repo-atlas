@@ -1,10 +1,10 @@
 # xixihhhh/hotclip
 
-⭐ 586 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
+⭐ 595 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
 
-**给内容创作者的本地 AI 切片工具：长视频一键切竖屏短视频**
+**本地运行的 AI 切片工具：长视频/直播回放一键切竖屏短视频**
 
-基于 Electron 的桌面应用，将长视频、直播回放和播客切为 9:16 竖屏短视频。核心机制：本地词级转写（SenseVoice/Paraformer/FireRedASR2 等三档 CPU 引擎，可选云端 BYOK）、9 信号多模态高光检测（ASR+弹幕热度+响度+镜头边界+表情+VLM+OCR+审阅反馈）、多段拼接、多机位说话人自动切换、动态词级字幕。全流程本地运行，无水印、无积分制。提供 Windows 安装包/便携版、macOS DMG、Linux AppImage，以及 headless CLI 和 10 工具 MCP 服务器供 agent 调用。许可证为 AGPL-3.0。
+HotClip 是一个 AGPL-3.0 开源的桌面 AI 剪辑应用（Electron，Win/macOS/Linux），把长视频、直播回放、播客切成 9:16 竖屏短片。核心机制：本地词级 ASR（SenseVoice/Paraformer/FireRedASR2/Whisper，可选 BYOK 云端）+ 10 信号多模态证据（弹幕/直播聊天、YouTube 热力图、响度、镜头检测、VLM、OCR 等）选高光，附传播分与理由；支持 12 种动效字幕模板、横转竖重构图、 Jianying/CapCut 草稿与 FCPXML/EDL 导出，全程本地处理不上传。另提供 12 工具 MCP server 供 agent 调用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 9 信号多模态高光检测（含弹幕/直播聊天热度加权与反刷屏上限）
-- 三种本地 ASR 引擎可选，支持导入已有 SRT/WebVTT
-- 一键导出竖屏片段、封面、发布文案及可编辑剪映/CapCut 草稿、CMX3600 EDL
-- 10 工具零克隆 MCP 服务器，可通过 npx 注册到 Claude Code 等客户端
+- 10 信号多模态高光检测，含直播聊天/弹幕热度加权
+- 三档本地离线 ASR（SenseVoice/Paraformer/FireRedASR2 等，100% 离线）
+- 12 工具零克隆 MCP server + Claude Code 插件/技能清单
+- 导出剪映/CapCut 草稿、FCPXML v1.10、CMX3600 EDL 与 review.html
 
 ## 适用场景
 
-- 把播客和直播回放批量切成竖屏短视频直接发布
-- 在本地处理未公开素材，不上传云端
-- 通过 MCP 让 coding agent 自动跑切片任务队列
-- 导出剪映草稿或 EDL 在剪辑软件里继续精修
+- 把播客和直播回放批量切成竖屏短视频直接分发
+- 素材敏感、要求全本地处理不云上传的剪辑工作流
+- 让 Claude Code/Cursor 等 agent 通过 MCP 自动批量出片
+- 导出时间线到 DaVinci/FCP/Premiere 做精修
 
 ## 场景标签
 
-`语音识别` `多模态` `图像视频处理` · 领域:感知与多模态
+`语音识别` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: # HotClip — Free Open-Source AI Video Clipper: Long Videos → Viral Vertical Shorts
 > L48: - **Your footage never leaves your machine**: Transcription, multimodal analysis, reframing, captions, compliance l
-> L59: 2. **Pick highlights**: Local word-level transcription (or import existing SRT/WebVTT) + 9-signal multimodal eviden
+> L93: Use HotClip's **12-tool local MCP server** directly from Claude Code, Claude Desktop, Cursor, or any MCP-compatible
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `193d5b7e89b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e12154a6c33f` · [字段定义](../../DATASET.md)*

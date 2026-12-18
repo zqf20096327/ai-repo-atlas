@@ -1,6 +1,6 @@
 # tingaicompass/AI-Compass
 
-⭐ 1,016 · Python · 推送 2026-12-14 · [GitHub](https://github.com/tingaicompass/AI-Compass) · [官网](https://blog.csdn.net/sinat_39620217?spm=1011.2124.3001.5343) · 个人维护 · 中文 README
+⭐ 1,017 · Python · 推送 2026-12-14 · [GitHub](https://github.com/tingaicompass/AI-Compass) · [官网](https://blog.csdn.net/sinat_39620217?spm=1011.2124.3001.5343) · 个人维护 · 中文 README
 
 **持续周更的中文 AI 技术导航知识库，可挂载为 Coding Agent 本地知识库**
 

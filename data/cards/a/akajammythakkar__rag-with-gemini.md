@@ -1,6 +1,6 @@
 # akajammythakkar/rag-with-gemini
 
-⭐ 27 · Jupyter Notebook · 推送 2026-09-03 · [GitHub](https://github.com/akajammythakkar/rag-with-gemini) · 个人维护
+⭐ 28 · Jupyter Notebook · 推送 2026-09-03 · [GitHub](https://github.com/akajammythakkar/rag-with-gemini) · 个人维护
 
 **单笔记本 RAG 教学：用 Gemini 对 PDF 做有据问答**
 

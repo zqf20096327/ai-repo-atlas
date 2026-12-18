@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/when2tool
 
-⭐ 30 · Python · 推送 2026-11-05 · [GitHub](https://github.com/Trustworthy-ML-Lab/when2tool) · [官网](https://lilywenglab.github.io/when2tool/) · 组织维护
+⭐ 31 · Python · 推送 2026-11-05 · [GitHub](https://github.com/Trustworthy-ML-Lab/when2tool) · [官网](https://lilywenglab.github.io/when2tool/) · 组织维护
 
 **研究 LLM 何时需要调用工具的基准与探针框架**
 

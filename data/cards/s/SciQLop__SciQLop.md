@@ -1,6 +1,6 @@
 # SciQLop/SciQLop
 
-⭐ 30 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/SciQLop/SciQLop) · [官网](https://sciqlop.github.io/) · 组织维护
+⭐ 30 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SciQLop/SciQLop) · [官网](https://sciqlop.github.io/) · 组织维护
 
 **给空间物理研究者的原位等离子体卫星数据浏览、标注与分析 IDE**
 

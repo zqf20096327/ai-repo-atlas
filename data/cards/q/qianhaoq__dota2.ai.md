@@ -1,6 +1,6 @@
 # qianhaoq/dota2.ai
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
 
 **AI 赛后复盘教练：解析 .dem 录像给 Dota 2 玩家逐条举证的复盘**
 

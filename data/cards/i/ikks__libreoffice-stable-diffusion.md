@@ -1,6 +1,6 @@
 # ikks/libreoffice-stable-diffusion
 
-⭐ 16 · Python · MPL-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/ikks/libreoffice-stable-diffusion) · 个人维护
+⭐ 15 · Python · MPL-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/ikks/libreoffice-stable-diffusion) · 个人维护
 
 **LibreOffice 扩展：通过 AIHorde 生成 stable-diffusion 图像**
 

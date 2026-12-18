@@ -1,10 +1,10 @@
 # web-casa/divemakeup
 
-⭐ 170 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/web-casa/divemakeup) · 个人维护 · 中文 README
+⭐ 674 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
-**开源跨平台实时桌面视觉教学与可控 AI Computer Use 伴侣**
+**开源跨平台桌面实时视觉指导与 AI Computer Use 伴生工具**
 
-以 100% Go 与 MyGo Native GPU 编写的桌面 AI 伴侣：默认以只读模式提供屏幕标注与语音引导的实时视觉教学，用户显式确认后才解锁 OS 写入控制。采用多进程隔离架构（launcher/只读 UI/SafetyBroker/独立审批窗口/watchdog），双击 Esc 或触碰鼠标键即撤销写租约。支持三层 BYOK 模型配置（Realtime/L1 Decision/L3 Planner）、OS Keychain 隔离、8 种系统语言跟随，并通过官方 Go MCP SDK 向 Claude Desktop、Cursor、Codex 暴露桌面工具。提供 macOS/Windows/Linux 预编译安装包与离线沙箱、Replay 时间线。
+以 100% Go 编写的桌面应用，定位为 OpenAI Skydive 的开源替代，覆盖 macOS 14+、Windows 10/11 与 Linux（Wayland/X11）。核心机制：实时屏幕标注（LiveBar/白板笔画）、语音交互、AX/UIA+SoM+VLM 的视觉定位、L0–L3 分层模型路由与独立 STT/TTS；默认只读权限（M1），写操作需隔离审批窗口确认，内置 S01–S32 安全矩阵、操作日志回放与离线沙盒练习。BYOK 模式接入 Qwen、Gemini Live、OpenAI、豆包及本地 llama-server/Ollama，并提供 MCP 2.0 互操作；安装包约 30 MB，无 Electron/WebView。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 默认只读教学模式，写操作需 UI 内双重确认，多进程 HMAC 隔离与毫秒级人工接管
-- 三层 BYOK 模型（Qwen Omni/Gemini Live/OpenAI Realtime、Gemini/Cloudflare/DeepSeek/Claude/Ollama）
-- 零 Electron 零 WebView 的约 30MB 原生 GPU UI 与透明点击穿透标注
-- 官方 Go MCP SDK stdio 服务器向外部编码 agent 暴露桌面工具；内置零网络离线沙箱与 Replay
+- 实时屏幕标注与语音指导，默认只读，写操作需隔离审批
+- 4 层 BYOK 模型路由（Realtime/L1 Decision/L2 Grounding/L3 Planner）与独立 STT/TTS
+- 内置 llama-server GGUF 本地引擎，自动探测 Ollama/LM Studio
+- MCP 2.0（stdio + loopback HTTP/SSE）与 Observe-First 守卫、<15ms 抢占式停止
 
 ## 适用场景
 
-- 需要跨平台实时屏幕标注与语音引导的桌面教学伴侣
-- 在默认只读、可审计的前提下让 AI 受控操作电脑
-- 让 Claude Desktop/Cursor/Codex 通过 MCP 调用安全桌面工具
-- 无网络环境下用离线沙箱练习视觉标注
+- 在桌面上获得逐步视觉指导与实时圈注讲解
+- 让 AI 代理以最小权限代为操作桌面任务并可随时接管
+- 用本地模型离线练习标注、无需 API key
+- 通过 MCP 将桌面观察能力接入其他代理框架
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Open-source, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor &amp; 
-> L47:  Four-step safe visual tutoring and takeover workflow: Observe Privately, Guide Visually, Approve Writes, Takeover 
+> L3:  Dive Makeup — Open-source cross-platform Skydive alternative, real-time visual desktop tutor and controllable AI Co
+> L25: If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need 
+> L112: - **Zero Self-Pollution**: Excludes its own floating LiveBar and annotation windows via native OS capture filters 
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `403265f041e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `dd187b8365a4` · [字段定义](../../DATASET.md)*

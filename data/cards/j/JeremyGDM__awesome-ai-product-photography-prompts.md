@@ -1,6 +1,6 @@
 # JeremyGDM/awesome-ai-product-photography-prompts
 
-⭐ 11 · CC0-1.0 · 推送 2026-08-09 · [GitHub](https://github.com/JeremyGDM/awesome-ai-product-photography-prompts) · [官网](https://pixonara.com) · 个人维护
+⭐ 12 · CC0-1.0 · 推送 2026-08-09 · [GitHub](https://github.com/JeremyGDM/awesome-ai-product-photography-prompts) · [官网](https://pixonara.com) · 个人维护
 
 **电商产品摄影 AI 提示词模板清单，可直接复制使用**
 

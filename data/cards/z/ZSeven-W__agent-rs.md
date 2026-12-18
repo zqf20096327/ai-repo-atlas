@@ -1,6 +1,6 @@
 # ZSeven-W/agent-rs
 
-⭐ 21 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/ZSeven-W/agent-rs) · [官网](https://github.com/ZSeven-W/agent-rs) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/ZSeven-W/agent-rs) · [官网](https://github.com/ZSeven-W/agent-rs) · 个人维护
 
 **纯 Rust 异步 LLM agent 运行时库，供开发者构建 agent**
 

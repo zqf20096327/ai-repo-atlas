@@ -1,6 +1,6 @@
 # yandex-cloud/mcp
 
-⭐ 54 · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yandex-cloud/mcp) · 组织维护
+⭐ 52 · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yandex-cloud/mcp) · 组织维护
 
 **Yandex Cloud 官方 MCP 服务器集：让 AI 应用接入并管理云资源**
 

@@ -1,6 +1,6 @@
 # royshil/obs-localvocal
 
-⭐ 1,696 · C++ · GPL-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/royshil/obs-localvocal) · [官网](https://obsproject.com/forum/resources/localvocal-live-stream-ai-assistant.1769/) · 个人维护
+⭐ 1,698 · C++ · GPL-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/royshil/obs-localvocal) · [官网](https://obsproject.com/forum/resources/localvocal-live-stream-ai-assistant.1769/) · 个人维护
 
 **OBS 本地语音转写与实时字幕/翻译插件**
 

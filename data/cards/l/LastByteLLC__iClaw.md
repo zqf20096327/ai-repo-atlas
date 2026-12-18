@@ -1,6 +1,6 @@
 # LastByteLLC/iClaw
 
-⭐ 48 · Swift · AGPL-3.0 · 推送 2026-04-27 · [GitHub](https://github.com/LastByteLLC/iClaw) · [官网](https://geticlaw.com) · 组织维护
+⭐ 49 · Swift · AGPL-3.0 · 推送 2026-04-27 · [GitHub](https://github.com/LastByteLLC/iClaw) · [官网](https://geticlaw.com) · 组织维护
 
 **macOS 本地原生 AI agent，用 Apple Intelligence 或 Ollama 设备端运行**
 

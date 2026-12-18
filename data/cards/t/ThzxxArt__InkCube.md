@@ -1,6 +1,6 @@
 # ThzxxArt/InkCube
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ThzxxArt/InkCube) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ThzxxArt/InkCube) · 个人维护 · 中文 README
 
 **多智能体流水线驱动的长篇小说创作桌面应用**
 

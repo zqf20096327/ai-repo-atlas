@@ -1,6 +1,6 @@
 # jrswab/axe
 
-⭐ 919 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
+⭐ 919 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
 
 **面向开发者的 TOML 定义式单用途 LLM agent CLI 运行器**
 

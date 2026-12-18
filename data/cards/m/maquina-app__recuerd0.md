@@ -1,6 +1,6 @@
 # maquina-app/recuerd0
 
-⭐ 28 · Ruby · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/maquina-app/recuerd0) · [官网](https://recuerd0.ai) · 个人维护
+⭐ 29 · Ruby · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/maquina-app/recuerd0) · [官网](https://recuerd0.ai) · 个人维护
 
 **自托管 Web 应用：保存、版本化并组织 AI 对话中的知识**
 

@@ -1,6 +1,6 @@
 # SiliconLabsSoftware/sisdk-release
 
-⭐ 12 · C · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/SiliconLabsSoftware/sisdk-release) · 组织维护
+⭐ 13 · C · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/SiliconLabsSoftware/sisdk-release) · 组织维护
 
 **Silicon Labs Simplicity SDK 发布镜像仓库，仅供文档链接引用**
 

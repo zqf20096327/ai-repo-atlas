@@ -1,6 +1,6 @@
 # impel-intelligence/Minna
 
-⭐ 21 · Swift · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/impel-intelligence/Minna) · [官网](https://tryminna.com) · 组织维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/impel-intelligence/Minna) · [官网](https://tryminna.com) · 组织维护
 
 **Mac 上的本地优先文档搜索与 AI 问答助手**
 

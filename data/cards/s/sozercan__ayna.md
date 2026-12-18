@@ -1,6 +1,6 @@
 # sozercan/ayna
 
-⭐ 35 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sozercan/ayna) · 个人维护
+⭐ 35 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sozercan/ayna) · 个人维护
 
 **Apple 三平台的原生多模型 AI 聊天客户端**
 

@@ -1,6 +1,6 @@
 # emergencescience/histrategy
 
-⭐ 41 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/emergencescience/histrategy) · [官网](https://emergence.science/play/histrategy) · 组织维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/emergencescience/histrategy) · [官网](https://emergence.science/play/histrategy) · 组织维护 · 中文 README
 
 **面向玩家的 LLM 驱动历史叙事策略游戏**
 

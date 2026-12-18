@@ -1,6 +1,6 @@
 # tidymodels/skills
 
-⭐ 15 · Python · 推送 2026-08-28 · [GitHub](https://github.com/tidymodels/skills) · [官网](https://skills.tidymodels.org/) · 组织维护
+⭐ 16 · Python · 推送 2026-08-28 · [GitHub](https://github.com/tidymodels/skills) · [官网](https://skills.tidymodels.org/) · 组织维护
 
 **面向 Tidymodels 生态的官方 Claude Code 技能集**
 

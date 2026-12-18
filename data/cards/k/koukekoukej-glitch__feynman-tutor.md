@@ -1,6 +1,6 @@
 # koukekoukej-glitch/feynman-tutor
 
-⭐ 38 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/koukekoukej-glitch/feynman-tutor) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/koukekoukej-glitch/feynman-tutor) · 个人维护 · 中文 README
 
 **基于费曼学习法的 AI 教学 Skill：让用户讲解、暴露盲点**
 

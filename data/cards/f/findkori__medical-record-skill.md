@@ -1,6 +1,6 @@
 # findkori/medical-record-skill
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/findkori/medical-record-skill) · [官网](https://findkori.com) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/findkori/medical-record-skill) · [官网](https://findkori.com) · 个人维护 · 中文 README
 
 **把家庭医疗记录整理为可溯源报告的 agent 技能**
 

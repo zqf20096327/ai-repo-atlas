@@ -1,6 +1,6 @@
 # google-deepmind/gemma
 
-⭐ 5,945 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google-deepmind/gemma) · [官网](https://gemma-llm.readthedocs.io) · 组织维护
+⭐ 5,949 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/gemma) · [官网](https://gemma-llm.readthedocs.io) · 组织维护
 
 **Google DeepMind 的 Gemma 开放权重 LLM 的 JAX 使用与微调库**
 

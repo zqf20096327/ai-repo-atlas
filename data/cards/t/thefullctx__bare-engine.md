@@ -1,6 +1,6 @@
 # thefullctx/bare-engine
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/thefullctx/bare-engine) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/thefullctx/bare-engine) · 组织维护
 
 **面向 NVIDIA DGX Spark/GB10 的单二进制本地 LLM 推理引擎**
 

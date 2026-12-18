@@ -1,6 +1,6 @@
 # holtwood/awesome-cursorrules-zh
 
-⭐ 243 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/holtwood/awesome-cursorrules-zh) · [官网](https://holtwood.github.io/awesome-cursorrules-zh/) · 个人维护 · 中文 README
+⭐ 243 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/holtwood/awesome-cursorrules-zh) · [官网](https://holtwood.github.io/awesome-cursorrules-zh/) · 个人维护 · 中文 README
 
 **中文开发者的 Cursor AI 编程规则精选集（132 条）**
 

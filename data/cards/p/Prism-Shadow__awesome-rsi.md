@@ -1,6 +1,6 @@
 # Prism-Shadow/awesome-rsi
 
-⭐ 732 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/Prism-Shadow/awesome-rsi) · [官网](https://prism-shadow.github.io/awesome-rsi/) · 组织维护 · 中文 README
+⭐ 736 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/Prism-Shadow/awesome-rsi) · [官网](https://prism-shadow.github.io/awesome-rsi/) · 组织维护 · 中文 README
 
 **递归自我改进（RSI）领域的论文索引与调研清单**
 

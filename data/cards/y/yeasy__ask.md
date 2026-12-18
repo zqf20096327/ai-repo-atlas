@@ -1,6 +1,6 @@
 # yeasy/ask
 
-⭐ 28 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yeasy/ask) · 个人维护 · 中文 README
+⭐ 28 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yeasy/ask) · 个人维护 · 中文 README
 
 **跨 19 种 Agent 的技能包管理 CLI：搜索、安装、同步、安全扫描**
 

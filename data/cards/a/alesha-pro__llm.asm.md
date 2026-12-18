@@ -1,6 +1,6 @@
 # alesha-pro/llm.asm
 
-⭐ 8,833 · Assembly · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 8,910 · Assembly · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
 **裸机 UEFI Ring-0 AI 操作系统：单卡 RTX 3090 本地推理 Qwen MoE 模型**
 

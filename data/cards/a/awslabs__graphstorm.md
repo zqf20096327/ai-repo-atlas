@@ -1,6 +1,6 @@
 # awslabs/graphstorm
 
-⭐ 461 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/awslabs/graphstorm) · 组织维护
+⭐ 461 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/awslabs/graphstorm) · 组织维护
 
 **面向 ML 科学家的十亿级图机器学习训练框架**
 

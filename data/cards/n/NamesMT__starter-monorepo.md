@@ -1,6 +1,6 @@
 # NamesMT/starter-monorepo
 
-⭐ 192 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/NamesMT/starter-monorepo) · [官网](https://starter-monorepo.isthe.top) · 个人维护
+⭐ 192 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NamesMT/starter-monorepo) · [官网](https://starter-monorepo.isthe.top) · 个人维护
 
 **带自托管 LLM Chat 的全栈 Monorepo 启动模板**
 

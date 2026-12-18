@@ -1,6 +1,6 @@
 # diceframe/diceframe
 
-⭐ 197 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/diceframe/diceframe) · [官网](https://diceframe.com) · 组织维护 · 中文 README
+⭐ 198 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/diceframe/diceframe) · [官网](https://diceframe.com) · 组织维护 · 中文 README
 
 **可自部署的 AI 跑团引擎：AI 当 GM 带多人游玩 TRPG**
 

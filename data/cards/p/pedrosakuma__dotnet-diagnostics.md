@@ -1,6 +1,6 @@
 # pedrosakuma/dotnet-diagnostics
 
-⭐ 28 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/pedrosakuma/dotnet-diagnostics) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pedrosakuma/dotnet-diagnostics) · 个人维护
 
 **面向 .NET 应用的 LLM 驱动性能诊断 MCP 服务器**
 

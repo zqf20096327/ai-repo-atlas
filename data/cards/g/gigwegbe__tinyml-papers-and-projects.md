@@ -1,6 +1,6 @@
 # gigwegbe/tinyml-papers-and-projects
 
-⭐ 1,034 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gigwegbe/tinyml-papers-and-projects) · 个人维护
+⭐ 1,033 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gigwegbe/tinyml-papers-and-projects) · 个人维护
 
 **面向嵌入式开发者的 TinyML 论文与项目清单**
 

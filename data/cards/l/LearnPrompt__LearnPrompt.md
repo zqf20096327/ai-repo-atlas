@@ -1,6 +1,6 @@
 # LearnPrompt/LearnPrompt
 
-⭐ 2,800 · MDX · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/LearnPrompt/LearnPrompt) · [官网](https://www.learnprompt.pro/) · 个人维护 · 中文 README
+⭐ 2,802 · MDX · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/LearnPrompt/LearnPrompt) · [官网](https://www.learnprompt.pro/) · 个人维护 · 中文 README
 
 **给 AI 初学者的免费开源中文实战教程与 Agent Skills 合集**
 

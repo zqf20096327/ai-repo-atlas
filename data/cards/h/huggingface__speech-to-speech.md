@@ -1,6 +1,6 @@
 # huggingface/speech-to-speech
 
-⭐ 13,982 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/speech-to-speech) · 组织维护
+⭐ 13,987 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/speech-to-speech) · 组织维护
 
 **本地运行的低延迟开源语音助手流水线**
 

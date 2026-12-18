@@ -1,16 +1,16 @@
 # NeptuneHub/AudioMuse-AI-NV-plugin
 
-⭐ 589 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-NV-plugin) · 组织维护
+⭐ 591 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-NV-plugin) · 组织维护
 
-**Navidrome 插件：接入 AudioMuse-AI 声学分析实现实时相似歌曲队列**
+**将 AudioMuse-AI 声学相似功能接入 Navidrome 的插件**
 
-将 AudioMuse-AI 的核心功能集成到 Navidrome 前端的插件，提供 Instant Mix（歌曲相似度）、Radio（歌手相似度）与歌手信息三类接口，移动端/前端通过 getSimilarSongs2/getArtistInfo API 映射这些能力。安装方式为下载 release 附带的 .ndp 文件放入 Navidrome 插件目录并配置 ENV 与 API URL；Instant Mix 可在多种引擎（Similar Song、Lyrics、Hyperbolic、DCLAP、Song Alchemy）间选择。构建需 Go 与 TinyGo，版本需与 Navidrome、AudioMuse-AI 核心对齐。
+Navidrome 插件（audiomuseai.ndp），把 AudioMuse-AI 核心服务的功能接入 Navidrome 前端，提供 Instant Mix（歌曲相似）、Radio（艺人相似）与艺人信息查询三类接口，通过 getSimilarSongs2/getArtistInfo 等 Subsonic API 暴露给客户端。安装需配置 Navidrome 的 ND_PLUGINS_ENABLED 等 ENV，将发布附件放入插件目录并指向 AudioMuse-AI API URL；可选五种相似引擎（Similar Song、Lyrics by Song、Hyperbolic、DCLAP、Song Alchemy）。版本需与 Navidrome 及 AudioMuse-AI 核心对齐，否则可能报错。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- Instant Mix 支持五种相似度引擎（Similar Song/Lyrics/Hyperbolic/DCLAP/Song Alchemy）
-- 已测试 Navidrome Web 前端及 Substreamer、Tempus、Symfonium 等多款客户端
-- 以 .ndp 插件文件形式从 release 分发，make build/package 产出 wasm 与 ndp
+- 通过 Subsonic API（getSimilarSongs2/getSimilarSongs/getArtistInfo）向前端提供相似歌曲与相似艺人
+- 可选五种 Instant Mix 引擎：Similar Song、Lyrics by Song、Hyperbolic Similarity、DCLAP、Song Alchemy
+- 已测试多款前端：Navidrome Web、Substreamer、Tempus、Symfonium、Feishin、Wavio、Vumi
+- 源码构建需 Go 与 TinyGo，经 make build/package 生成 wasm 与 ndp 包
 
 ## 适用场景
 
-- 在 Navidrome 上基于声学分析生成实时混播队列
-- 让第三方 Subsonic 客户端调用相似歌曲与歌手信息 API
-- 按配置切换基于歌词或音频分析的不同相似度引擎
+- 在 Navidrome 上对某首歌一键生成 Instant Mix 播放队列
+- 在移动/桌面客户端里基于声学相似度开启电台式连续播放
+- 查询并展示某艺人的相似艺人信息
 
 ## 场景标签
 
-`推荐系统` · 领域:学习与行业
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `64150f87e6ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `cf9df78726ac` · [字段定义](../../DATASET.md)*

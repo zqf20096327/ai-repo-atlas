@@ -1,10 +1,10 @@
 # Anil-matcha/AI-Youtube-Shorts-Generator
 
-⭐ 6,821 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) · [官网](https://www.vadoo.tv/ai-youtube-shorts-generator) · 个人维护
+⭐ 6,826 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) · [官网](https://www.vadoo.tv/ai-youtube-shorts-generator) · 个人维护
 
-**把长 YouTube 视频转为 9:16 短视频切片的开源工具**
+**开源 AI 短视频切片工具：长 YouTube 视频自动生成竖屏 shorts**
 
-输入长视频 URL 或本地文件，经下载、Whisper 转录、LLM 依传播性框架排序高光片段、去重合并后自动裁切为竖版 mp4。提供 API 模式（经 MuAPI 云端完成全流程）与本地模式（yt-dlp、faster-whisper、ffmpeg/OpenCV 在本机执行，仅 LLM 调用远端，可选 OpenAI 或 Gemini）。以 CLI 和 Python 库形式提供，支持 JSON 输出与批量处理；30 分钟以上视频自动分块。API 模式需 MuAPI key，本地模式需 ffmpeg 与 LLM key。
+将长篇 YouTube 视频转为 9:16 竖屏短视频的 Python CLI 与库：下载视频→Whisper 转录→LLM 按病毒式传播框架（钩子、情绪峰值、冲突等）对片段评分排序→去重→自动竖屏裁剪。提供两种模式：默认 API 模式经 MuAPI 完成；本地模式用 yt-dlp、faster-whisper、ffmpeg/OpenCV 在本机运行，仅 LLM 调用远程。MIT 许可，支持批量处理、JSON 输出与白标嵌入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两种运行模式：MuAPI API 模式（默认）与本地离线模式
-- LLM 按传播性框架给片段打分并输出 hook 句与理由
-- 本地模式支持 faster-whisper（CPU/CUDA）与 OpenCV 人脸跟踪裁切
-- CLI + Python 库 + JSON 输出，支持 xargs 批量处理
+- LLM 高光检测：按病毒式传播框架输出评分、钩子句与理由
+- 双模式：MuAPI API 模式或本地模式（yt-dlp + faster-whisper + ffmpeg/OpenCV）
+- 长视频自动分块与重叠高光去重
+- CLI + Python 库 + JSON 输出，支持任意宽高比
 
 ## 适用场景
 
-- 把播客/访谈等长视频切成多个竖版短视频发布到 TikTok/Reels
-- 自托管处理大量视频且不按条计费
-- 在自有流水线中导入 generate_shorts 函数做切片自动化
+- 把播客/访谈长视频批量切成短视频发布到 TikTok/Reels
+- 自建剪辑流水线，导入 generate_shorts() 库函数
+- 无水印、无按条计费地处理自有视频内容
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: **The open-source alternative to Opus Clip, Vidyo.ai, Klap, SubMagic, 2short.ai, and other AI clipping tools.** Drop
 > L40: - **🔀 Two Modes — API (fast) or Local (offline)**: Default `--mode api` uses MuAPI for download/transcription/cropp
-> L43: - **🎤 Whisper Transcription, Your Choice**: Cloud (`/openai-whisper` via MuAPI) or local (`faster-whisper`, CPU or 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5ee155104cd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a0b7f0993dfb` · [字段定义](../../DATASET.md)*

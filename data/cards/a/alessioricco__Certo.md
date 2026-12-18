@@ -1,6 +1,6 @@
 # alessioricco/Certo
 
-⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/alessioricco/Certo) · [官网](https://github.com/alessioricco/certo/blob/main/docs/README.md) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alessioricco/Certo) · [官网](https://github.com/alessioricco/certo/blob/main/docs/README.md) · 个人维护
 
 **不绑定单一模型的编码 Agent 运行层：按任务选模型并自验结果**
 

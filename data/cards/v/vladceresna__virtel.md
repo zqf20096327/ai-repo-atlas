@@ -1,6 +1,6 @@
 # vladceresna/virtel
 
-⭐ 18 · Rust · AGPL-3.0 · 推送 2025-12-22 · [GitHub](https://github.com/vladceresna/virtel) · [官网](https://virtel.netlify.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨平台应用执行环境：浏览器+OS 混合形态，运行超轻量 Wren 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

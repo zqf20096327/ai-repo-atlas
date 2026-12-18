@@ -1,6 +1,6 @@
 # ColtM1873/multi-agent-studio
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ColtM1873/multi-agent-studio) · 个人维护 · 中文 README
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ColtM1873/multi-agent-studio) · 个人维护 · 中文 README
 
 **Windows 本地多智能体工作台，主 agent 可接管操作 Chrome/Edge 浏览器**
 

@@ -1,6 +1,6 @@
 # canonical/inference-snaps
 
-⭐ 57 · Go · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/canonical/inference-snaps) · [官网](https://documentation.ubuntu.com/inference-snaps) · 组织维护
+⭐ 58 · Go · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/canonical/inference-snaps) · [官网](https://documentation.ubuntu.com/inference-snaps) · 组织维护
 
 **把本地 AI 推理模型打包成 snap 一键安装运行的工具集**
 

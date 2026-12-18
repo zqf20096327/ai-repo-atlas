@@ -1,10 +1,10 @@
 # shinthink/blitzstrike
 
-⭐ 563 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
+⭐ 564 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
 
-**MCP 安全审计工具服务器：给 AI agent 提供侦察、分析与验证工具**
+**面向 MCP agent 的渗透测试方法论工具带：侦察-分析-验证三阶段审计**
 
-以 MCP 服务器形式交付的三层渗透测试方法论（TypeScript/Bun 实现）：BLITZ 枚举攻击面，EAGLE-EYE 做 source-to-sink 污点追踪，STRIKE 做带标记反射与阴性对照的活体验证，一次 run_engagement 调用完成全流程并强制 scope 检查。另含 Web3 Solidity 审计与 Foundry PoC、CWE/CVE 情报层、130 工具目录、317 工具手册与 17 个 playbooks。由接入的 LLM agent（Claude/Cursor 等 MCP 客户端）驱动规划和路由，本产品提供确定性工具与守护栏。
+以 MCP server（TypeScript/Bun）形式交付的三层安全审计方法论：BLITZ 枚举攻击面，EAGLE-EYE 做 source-to-sink 数据流追踪与污点分析，STRIKE 对每个发现做带标记反射与阴性对照的在线验证后才输出。LLM 负责规划与路由，本工具提供确定性执行与护栏（scope 强制、预算上限、SSRF-safe 出站请求、审计日志哈希链）。附带 Web3 审计、CWE/CVE 情报、317+ 工具手册、17 本实战 playbook 与报告生成。通过 npx/bunx 零安装运行，install 命令自动写入检测到的 MCP 客户端配置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三层方法论：BLITZ 侦察→EAGLE-EYE 污点分析→STRIKE 活体验证，验证后才报告
-- run_engagement 单次调用完成 scope 门控→分诊→链路富化→findings
-- Web3 审计：13 类 Solidity 缺陷检测 + 可执行 Foundry PoC
-- 130 工具目录、317+ 手册、17 playbooks，情报数据来自 PayloadsAllTheThings/nuclei-templates
+- 三层审计流水线（BLITZ/EAGLE-EYE/STRIKE），发现须经在线验证后报告
+- run_engagement 单调用完成全流程审计，自动附加漏洞利用工具手册
+- 130 个安全工具目录与 317+ 深度手册、17 本实战 playbook 知识库
+- SSRF-safe 出站请求、预算限制、动作日志与防篡改审计链
 
 ## 适用场景
 
-- 让接入的 AI agent 对源码目录或 URL 运行结构化安全审计
-- 在报告漏洞前通过活体验证与 scope 检查消除误报
-- 对智能合约做确定性审计并生成可执行的 Foundry 证明
-- 查询 CVE、WAF 签名、payload 与 nuclei 模板等安全情报
+- 让 Claude Code/Cursor 等 agent 对源码目录或在线站点执行结构化渗透测试
+- 渗透测试中过滤模式匹配误报，仅报告经在线验证的发现
+- 对 MCP server 自身做只读安全审计
+- 按 CVSS v3.1 生成带 SHA-256 哈希的可复现审计报告
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: source analysis, and validation — delivered as a universal MCP server. It
 > L30: Blitz Strike is a Model Context Protocol (MCP) server (TypeScript / Bun) that
 > L58: Blitz Strike is driven by the LLM — Claude, Hermes, OpenCode, Codex, or any
+> L33: Claude Code, Cursor, Hermes, OpenCode, Claude Desktop, Gemini, or any MCP client.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `0e2db9a99a62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5960d037f048` · [字段定义](../../DATASET.md)*

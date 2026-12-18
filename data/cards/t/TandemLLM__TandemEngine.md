@@ -1,6 +1,6 @@
 # TandemLLM/TandemEngine
 
-⭐ 104 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
+⭐ 104 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
 **在 DGX Spark 上本地运行大模型的推理引擎，提供 OpenAI 兼容 API**
 

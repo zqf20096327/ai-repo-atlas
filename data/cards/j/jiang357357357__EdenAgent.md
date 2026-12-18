@@ -1,6 +1,6 @@
 # jiang357357357/EdenAgent
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/jiang357357357/EdenAgent) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jiang357357357/EdenAgent) · 个人维护 · 中文 README
 
 **本地优先的桌面角色智能体应用：对话、记忆与工具执行**
 

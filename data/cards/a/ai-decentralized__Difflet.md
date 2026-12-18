@@ -1,6 +1,6 @@
 # ai-decentralized/Difflet
 
-⭐ 166 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ai-decentralized/Difflet) · 组织维护
+⭐ 178 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ai-decentralized/Difflet) · 组织维护
 
 **多加速器上的扩散 Transformer 推理引擎，提供 CLI 与 OpenAI 兼容服务**
 

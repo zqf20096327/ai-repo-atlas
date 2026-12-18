@@ -1,10 +1,10 @@
 # NVIDIA/aicr
 
-⭐ 506 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/aicr) · [官网](https://docs.nvidia.com/aicr/) · 组织维护
+⭐ 506 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/aicr) · [官网](https://docs.nvidia.com/aicr/) · 组织维护
 
-**为平台团队生成并验证 GPU 加速 K8s AI 运行时配置**
+**NVIDIA 的 Kubernetes GPU 集群 AI 运行时配置生成与验证工具**
 
-NVIDIA 开源的 Kubernetes AI 集群运行时工具：将已验证的驱动、算子、内核与系统配置组合固化为版本锁定的 recipe，按目标环境（云、加速器、OS、工作负载意图）渲染成 Helm、Argo CD、Flux、Terraform 等部署产物，并对部署结果做多阶段验证与漂移检测。提供 aicr CLI、REST API 服务（aicrd）、Go SDK 与集群快照 Agent。自身不是 K8s 发行版或集群生命周期管理器，仅生成与验证配置。
+NVIDIA 开源的 AI Cluster Runtime：为 Kubernetes 上的 GPU 加速集群提供发现集群能力、匹配配方、生成部署产物与验证基础设施的统一工作流。核心机制是把经验证的驱动、算子、内核、系统配置组合固化为版本锁定的 recipe，并渲染为 Helm、Argo CD、Flux、Terraform 等既有部署工具的产物；支持多阶段验证（部署、性能、一致性）、快照对比的漂移检测，以及基于 SLSA/Cosign 的目录签名与证据验证。提供 CLI 单二进制、REST API 服务端（aicrd）、Go SDK 与集群内快照 Agent。定位为集群配置生成器，本身不是发行版或供应器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ NVIDIA 开源的 Kubernetes AI 集群运行时工具：将已验证的驱动、�
 
 ## 能力要点
 
-- recipe 引擎：版本锁定的已知良好配置组合，渲染为多种 GitOps 部署产物
-- 多阶段验证：部署、性能（训练与推理）、符合性，可分步运行
-- 快照 Agent 捕获集群实时状态用于校验，aicr diff 做漂移检测
-- 供应链安全：SLSA Build Level 3 溯源、SBOM 签名、Cosign 证明与离线验证
+- 将已知可用配置固化为版本锁定 recipe 并渲染为 Helm/Argo CD/Flux/Terraform/Fleet 等产物
+- 多阶段验证：部署、性能（训练与推理）与一致性检查
+- SLSA Build Level 3 溯源、签名 SBOM 与 Cosign 离线验证
+- CLI 单二进制 + REST API 服务端 + Go SDK 三种接入形态
 
 ## 适用场景
 
-- 为 GPU 加速的 Kubernetes 集群生成可复现的部署配置
-- 上线前对 AI 基础设施做部署与性能验证
-- 对比不同集群或不同时间的配置快照以发现漂移
-- 以自维护目录发布带签名验证证据的配置配方
+- 为不同云/OS/GPU 组合批量生成可复现的 K8s GPU 集群部署配置
+- 对已有集群做快照比对，检测配置漂移
+- 平台团队发布并签名自己环境下的验证证据
 
 ## 场景标签
 
- · 领域:AI 基础设施/云原生运维
+ · 领域:云基础设施/MLOps 基础设施
 
 ## 证据(README 行号)
 
 > L7: AI Cluster Runtime (AICR) is an open source project created by NVIDIA. It provides a common workflow for discovering
 > L17: AICR captures known-good combinations of drivers, operators, kernels, and system configurations as version-locked *
-> L48: |**`aicr` CLI**|Single binary for the full workflow: snapshot, recipe, bundle, validate, verify, diff, and trust ma
+> L100: At its core, AICR is a cluster configuration generator. You bring your GPU-accelerated Kubernetes cluster and your
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ab725def9128` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f1e686983e97` · [字段定义](../../DATASET.md)*

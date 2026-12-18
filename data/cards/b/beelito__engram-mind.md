@@ -1,6 +1,6 @@
 # beelito/engram-mind
 
-⭐ 8 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/beelito/engram-mind) · [官网](https://beelito.github.io/engram-mind/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/beelito/engram-mind) · [官网](https://beelito.github.io/engram-mind/) · 个人维护
 
 **为 AI 编码 agent 提供本地长期记忆的 MCP 服务器与 Python 库**
 

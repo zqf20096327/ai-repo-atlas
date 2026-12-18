@@ -1,6 +1,6 @@
 # terrizoaguimor/celiums-memory
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/terrizoaguimor/celiums-memory) · [官网](https://celiums.ai) · 个人维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/terrizoaguimor/celiums-memory) · [官网](https://celiums.ai) · 个人维护
 
 **供 AI agent 嵌入的认知记忆引擎：持久记忆+日志+伦理引擎**
 

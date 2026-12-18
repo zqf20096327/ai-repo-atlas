@@ -1,6 +1,6 @@
 # sclass53/TIOL-Image-Manager
 
-⭐ 18 · Rust · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/sclass53/TIOL-Image-Manager) · [官网](https://tiol.netlify.app) · 个人维护 · 中文 README
+⭐ 19 · Rust · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/sclass53/TIOL-Image-Manager) · [官网](https://tiol.netlify.app) · 个人维护 · 中文 README
 
 **本地离线 AI 照片管理器：自动打标并按语义描述搜图**
 

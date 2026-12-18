@@ -1,6 +1,6 @@
 # gravion-ux/mcp-shield
 
-⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gravion-ux/mcp-shield) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gravion-ux/mcp-shield) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **给 MCP 服务器做安全审计的 CLI：检测工具投毒与配置漂移**
 

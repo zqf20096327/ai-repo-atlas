@@ -1,6 +1,6 @@
 # UfoMiao/zcf
 
-⭐ 6,060 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/UfoMiao/zcf) · [官网](http://zcf.ufomiao.com/) · 个人维护 · 中文 README
+⭐ 6,061 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/UfoMiao/zcf) · [官网](http://zcf.ufomiao.com/) · 个人维护 · 中文 README
 
 **为 AI 编码工具统一安装与写入各自配置的 CLI**
 

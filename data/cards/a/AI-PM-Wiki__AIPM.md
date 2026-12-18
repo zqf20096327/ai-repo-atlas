@@ -1,6 +1,6 @@
 # AI-PM-Wiki/AIPM
 
-⭐ 57 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/AI-PM-Wiki/AIPM) · [官网](https://aipm.ac/) · 组织维护 · 中文 README
+⭐ 58 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/AI-PM-Wiki/AIPM) · [官网](https://aipm.ac/) · 组织维护 · 中文 README
 
 **AI 产品经理知识 wiki：方法论/提示词/Agent 学习站点**
 

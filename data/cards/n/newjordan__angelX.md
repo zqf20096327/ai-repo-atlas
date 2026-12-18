@@ -1,6 +1,6 @@
 # newjordan/angelX
 
-⭐ 55 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
+⭐ 55 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
 
 **面向编程与研究 agent 的 Rust 终端驾驶舱，本地模型优先**
 

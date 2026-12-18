@@ -1,6 +1,6 @@
 # nodetool-ai/nodetool
 
-⭐ 716 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护 · 中文 README
+⭐ 723 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护 · 中文 README
 
 **面向创作者的开源 AI 创作工作室：从一句话生成影片并可在节点工作流中重做每个镜头**
 

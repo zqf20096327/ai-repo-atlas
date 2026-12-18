@@ -1,6 +1,6 @@
 # BetaVersionHQ/beta-version-silhouette-studio
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/BetaVersionHQ/beta-version-silhouette-studio) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/BetaVersionHQ/beta-version-silhouette-studio) · 组织维护
 
 **让 AI 编码助手把故事变成配音剪影动画电影的工具包**
 

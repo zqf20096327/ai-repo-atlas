@@ -1,6 +1,6 @@
 # 0x-elfateh1/claude-code-deepseek
 
-⭐ 29 · Vim Snippet · MIT · 推送 2026-06-05 · [GitHub](https://github.com/0x-elfateh1/claude-code-deepseek) · 个人维护
+⭐ 30 · Vim Snippet · MIT · 推送 2026-06-05 · [GitHub](https://github.com/0x-elfateh1/claude-code-deepseek) · 个人维护
 
 **用 DeepSeek 的 Anthropic 兼容 API 运行 Claude Code 的配置指南**
 

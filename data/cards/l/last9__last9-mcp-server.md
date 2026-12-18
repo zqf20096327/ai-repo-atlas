@@ -1,6 +1,6 @@
 # last9/last9-mcp-server
 
-⭐ 64 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/last9/last9-mcp-server) · [官网](https://last9.io/mcp) · 组织维护
+⭐ 64 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/last9/last9-mcp-server) · [官网](https://last9.io/mcp) · 组织维护
 
 **把可观测性数据接入 AI 助手的 MCP 服务器**
 

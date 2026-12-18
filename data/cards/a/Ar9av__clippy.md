@@ -1,6 +1,6 @@
 # Ar9av/clippy
 
-⭐ 12 · Swift · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Ar9av/clippy) · [官网](https://github.com/Ar9av/clippy/releases/latest) · 个人维护
+⭐ 12 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Ar9av/clippy) · [官网](https://github.com/Ar9av/clippy/releases/latest) · 个人维护
 
 **macOS 桌面 AI 代理：读取屏幕并代你点击、输入完成操作**
 

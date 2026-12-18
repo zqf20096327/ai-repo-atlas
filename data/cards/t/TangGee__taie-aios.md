@@ -1,6 +1,6 @@
 # TangGee/taie-aios
 
-⭐ 3 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/TangGee/taie-aios) · 个人维护 · 中文 README
+⭐ 3 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/TangGee/taie-aios) · 个人维护 · 中文 README
 
 **面向 Pixel 8 Pro 的定制 AOSP 15 AI 原生移动操作系统**
 

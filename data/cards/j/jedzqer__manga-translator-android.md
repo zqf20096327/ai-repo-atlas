@@ -1,10 +1,10 @@
 # jedzqer/manga-translator-android
 
-⭐ 620 · Kotlin · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/jedzqer/manga-translator-android) · 个人维护 · 中文 README
+⭐ 622 · Kotlin · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jedzqer/manga-translator-android) · 个人维护 · 中文 README
 
-**给漫画读者的安卓翻译 App：气泡检测、OCR 与 AI 译文覆盖原图**
+**安卓端 AI 漫画翻译与阅读 App，需自备翻译 API**
 
-面向 Android 的漫画翻译与阅读应用：自动检测气泡与游离文字，用本地 OCR（TFLite/ONNX，GPU 失败回退 CPU）或 API OCR 提取文本，经文字模型翻译或 VL 视觉直译后将译文覆盖原图。提供漫画库批量处理、条漫阅读、跨应用悬浮窗屏幕翻译、译名表与剧情概览维护。翻译需用户自备 AI 服务 API（OpenAI 兼容 Chat/Responses/Gemini 接口）；本地检测模型随仓库分发，部分 OCR 模型需构建前自行下载。提供 APK 下载与源码构建路径（JDK 17 + Android SDK 37）。
+面向 Android 的漫画翻译与阅读应用：自动检测气泡与游离文字，本地 OCR（TFLite/ONNX，GPU 失败回退 CPU）或 API OCR 配合 AI 翻译，或交由视觉模型直译，译文覆盖回原图。功能覆盖漫画库批量处理、条漫阅读、跨页上下文合并请求、悬浮窗屏幕翻译、自定义提示词与备份。需 Android 7.0+，翻译需用户自行配置 AI 服务接口；提供 APK 下载与源码构建路径（JDK 17 + Android SDK）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三种翻译方式：标准 OCR+文字模型、VL 视觉直译、带译名与剧情概览的全文速译
-- 跨页上下文合并请求（1–500 页）与滚动维护的译名表/剧情概览
-- 悬浮窗屏幕翻译：截屏叠加译文，支持半透明穿透与清屏手势
-- 漫画库管理支持 CBZ/ZIP/PDF 导入导出与批量翻译
+- 本地气泡/文字分割模型随仓库分发（YOLO26s-seg 训练的 TFLite FP16）
+- 三种翻译管线：标准 OCR+文字模型、VL 视觉直译、全文速译
+- 跨应用悬浮窗屏幕翻译与自定义清屏手势
+- 支持 OpenAI 兼容 Chat、Responses 与 Gemini 接口及自定义提示词
 
 ## 适用场景
 
-- 批量翻译日文漫画或条漫为中文/英文等目标语言
-- 阅读外文漫画时通过悬浮窗翻译任意应用中的页面
-- 自定义提示词与文风控制不同作品的翻译风格
+- 批量翻译漫画文件夹或 CBZ/ZIP/PDF 并在应用内阅读
+- 阅读外文漫画时悬浮截屏即时翻译
+- 配置自定义提示词与文风翻译到指定语言变体
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: 面向 Android 的漫画翻译与阅读 App。自动检测气泡和游离文字，使用本地 OCR 或云端 OCR 配合 AI 翻译，也可直接交给视觉模型翻译，再将译文覆盖到原图上。支持漫画库批量处理、条漫阅读和跨应用悬浮窗翻译。
 > L7: **需要自备翻译 API。** 本地检测和 OCR 可在设备上运行，翻译仍需要配置 AI 服务。
-> L26: - **AI 配置**：支持 OpenAI 兼容 Chat、OpenAI Responses 和 Gemini 接口，可保存多个供应商与统一模型目录，分别指定文字翻译、VL 和 OCR 模型；支持自定义请求参数、提示词与翻译文风；
+> L20: - **多种翻译方式**：本地 OCR、API OCR、低置信度 AI OCR 补充、VL 视觉直译和全文速译；支持文件夹、集合及批量翻译。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `7dbc2a2091c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d99ce18fd8ce` · [字段定义](../../DATASET.md)*

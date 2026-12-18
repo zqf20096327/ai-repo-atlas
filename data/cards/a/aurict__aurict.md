@@ -1,6 +1,6 @@
 # aurict/aurict
 
-⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/aurict/aurict) · [官网](https://aurict.com/) · 组织维护
+⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/aurict/aurict) · [官网](https://aurict.com/) · 组织维护
 
 **终端原生 AI 编码 agent：多模型接入与沙箱化工具执行**
 

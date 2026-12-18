@@ -1,6 +1,6 @@
 # vizuh/sabi
 
-⭐ 19 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/vizuh/sabi) · [官网](https://www.npmjs.com/package/@vizuh/sabi) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/vizuh/sabi) · [官网](https://www.npmjs.com/package/@vizuh/sabi) · 个人维护 · 中文 README
 
 **编码 agent 的逐轮自适应推理路由层：按轮选模型与提供商**
 

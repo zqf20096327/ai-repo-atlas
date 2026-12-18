@@ -1,6 +1,6 @@
 # shaneconner/fold
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
 
 **Pi 编码代理的无损上下文折叠插件：旧上下文换摘要原文留盘**
 

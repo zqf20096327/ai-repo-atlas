@@ -1,6 +1,6 @@
 # probcomp/Gen.jl
 
-⭐ 1,856 · Julia · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/probcomp/Gen.jl) · [官网](https://gen.dev) · 组织维护
+⭐ 1,857 · Julia · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/probcomp/Gen.jl) · [官网](https://gen.dev) · 组织维护
 
 **Julia 嵌入的通用概率编程系统，支持可编程推断**
 

@@ -1,6 +1,6 @@
 # Multimedia-Semantic-Analytics-Lab/SAMTok-v2
 
-⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2) · [官网](https://samtok-v2.harboryuan.workers.dev/) · 组织维护
+⭐ 18 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2) · [官网](https://samtok-v2.harboryuan.workers.dev/) · 组织维护
 
 **把图像区域编码为 token 的多模态分割模型库**
 

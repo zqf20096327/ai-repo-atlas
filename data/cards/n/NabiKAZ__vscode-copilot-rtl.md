@@ -1,6 +1,6 @@
 # NabiKAZ/vscode-copilot-rtl
 
-⭐ 33 · JavaScript · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/NabiKAZ/vscode-copilot-rtl) · 个人维护
+⭐ 34 · JavaScript · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/NabiKAZ/vscode-copilot-rtl) · 个人维护
 
 **给 VS Code Copilot Chat 面板加 RTL 排版的扩展**
 

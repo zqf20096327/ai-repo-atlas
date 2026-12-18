@@ -1,6 +1,6 @@
 # canyonroad/agentsh
 
-⭐ 418 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/canyonroad/agentsh) · [官网](https://www.agentsh.org) · 个人维护
+⭐ 419 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/canyonroad/agentsh) · [官网](https://www.agentsh.org) · 个人维护
 
 **为 AI agent 提供策略强制的 shell 执行网关与审计**
 

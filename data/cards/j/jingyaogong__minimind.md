@@ -1,6 +1,6 @@
 # jingyaogong/minimind
 
-⭐ 77,329 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jingyaogong/minimind) · [官网](https://jingyaogong.github.io/minimind) · 个人维护 · 中文 README
+⭐ 77,425 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jingyaogong/minimind) · [官网](https://jingyaogong.github.io/minimind) · 个人维护 · 中文 README
 
 **从0训练64M小语言模型的开源复现项目与教程**
 

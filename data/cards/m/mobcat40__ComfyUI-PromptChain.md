@@ -1,6 +1,6 @@
 # mobcat40/ComfyUI-PromptChain
 
-⭐ 37 · Python · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/mobcat40/ComfyUI-PromptChain) · 个人维护
+⭐ 38 · Python · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/mobcat40/ComfyUI-PromptChain) · 个人维护
 
 **ComfyUI 可视化提示词工程与图像迭代节点套件**
 

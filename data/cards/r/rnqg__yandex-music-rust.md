@@ -1,6 +1,6 @@
 # rnqg/yandex-music-rust
 
-⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/rnqg/yandex-music-rust) · 个人维护
+⭐ 7 · Rust · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/rnqg/yandex-music-rust) · 个人维护
 
 **非官方 Yandex Music 桌面播放器，带节奏混音与本地音轨分离**
 

@@ -1,6 +1,6 @@
 # lab-cosmo/upet
 
-⭐ 254 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/lab-cosmo/upet) · [官网](https://lab-cosmo.github.io/upet/latest) · 组织维护
+⭐ 255 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/lab-cosmo/upet) · [官网](https://lab-cosmo.github.io/upet/latest) · 组织维护
 
 **面向材料模拟研究者的通用机器学习原子间势模型包**
 

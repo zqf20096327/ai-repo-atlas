@@ -1,6 +1,6 @@
 # gaur-avvv/AI-Story-Weaver
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gaur-avvv/AI-Story-Weaver) · [官网](https://ai-story-weaver-rosy.vercel.app/) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gaur-avvv/AI-Story-Weaver) · [官网](https://ai-story-weaver-rosy.vercel.app/) · 个人维护
 
 **生成式多模态互动故事书创作与发布工作台**
 

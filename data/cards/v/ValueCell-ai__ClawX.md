@@ -1,10 +1,10 @@
 # ValueCell-ai/ClawX
 
-⭐ 7,584 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ValueCell-ai/ClawX) · [官网](https://claw-x.com) · 组织维护 · 中文 README
+⭐ 7,582 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ValueCell-ai/ClawX) · [官网](https://claw-x.com) · 组织维护 · 中文 README
 
-**为 OpenClaw AI agent 提供桌面图形界面的客户端**
+**OpenClaw AI 代理的桌面图形界面，无需终端即可编排**
 
-基于 Electron + React 的桌面应用，内嵌 OpenClaw 运行时，把命令行方式的 AI agent 编排转为图形界面操作：聊天多会话与流式 Markdown、定时任务、技能管理、多渠道接入（含微信/钉钉连接器）、统一的多 provider 配置面板、凭据存入系统钥匙串。提供安装包与源码构建两种途径，支持 Windows、macOS、Linux 与多语言界面。另提供企业版咨询渠道。
+基于 Electron/React 的桌面应用，为 OpenClaw CLI 代理提供图形界面：内嵌 OpenClaw 运行时，提供向导式配置、可视化设置、多会话聊天、定时任务、多渠道管理（微信/钉钉）、本地技能管理与 Gateway 生命周期管理。支持 Windows/macOS/Linux 安装包，界面多语言。企业版与专属服务需另行联系获取；高级配置需开启开发者模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内嵌 OpenClaw 运行时，向导式图形配置，无需终端与配置文件
-- 聊天界面支持多会话、流式 Markdown、@agent 路由与 /skill 卡片
-- 多渠道管理：多账号、按账号绑定 agent，内置微信与钉钉连接器
-- Cron 定时任务与本地优先的技能管理（含 pdf/xlsx/docx/pptx 处理技能）
+- 内嵌 OpenClaw 运行时，向导式安装与可视化配置替代 CLI
+- 多渠道管理：Tencent 微信插件与钉钉连接器
+- 定时任务调度与可扩展本地技能系统（pdf/xlsx/docx/pptx 技能）
+- 本地 Computer Use（macOS 13+/Windows x64，内置 CUA CLI）
 
 ## 适用场景
 
-- 不熟命令行也能在桌面配置和运行 OpenClaw agent
-- 给个人 agent 安排定时任务并把结果推送到微信等渠道
-- 把 AI 接入开发流程做代码评审与文档生成
-- 通过桌面界面统一管理多个模型 provider 的凭据
+- 不想用终端的普通用户配置和管理 AI 代理
+- 定时监控新闻/价格并推送到通知渠道
+- 接入微信/钉钉的多账号代理通道
+- 开发者将 AI 代理纳入代码审查与文档生成流程
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`GUI 自动化` `代码审查` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  The Desktop Interface for OpenClaw AI Agents
 > L26: **ClawX** bridges the gap between powerful AI agents and everyday users. Built on top of OpenClaw, it transforms co
 > L47: Building AI agents shouldn't require mastering the command line. ClawX was designed with a simple philosophy: **pow
+> L55: |Multiple AI providers|Unified provider configuration panel|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c4b83db55f9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4da73e699725` · [字段定义](../../DATASET.md)*

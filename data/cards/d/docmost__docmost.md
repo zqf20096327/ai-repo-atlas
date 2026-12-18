@@ -1,6 +1,6 @@
 # docmost/docmost
 
-⭐ 22,682 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/docmost/docmost) · [官网](https://docmost.com) · 组织维护
+⭐ 22,690 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/docmost/docmost) · [官网](https://docmost.com) · 组织维护
 
 **团队协作的开源 wiki 与文档软件，对标 Confluence 和 Notion**
 

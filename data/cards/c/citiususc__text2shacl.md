@@ -1,6 +1,6 @@
 # citiususc/text2shacl
 
-⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/citiususc/text2shacl) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/citiususc/text2shacl) · [官网](https://w3id.org/citius-kg/shard) · 组织维护
 
 **面向铁路本体的多 agent 系统：从文本自动生成 SHACL 约束**
 

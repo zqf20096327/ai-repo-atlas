@@ -1,6 +1,6 @@
 # wizrads/MouseSeg
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/wizrads/MouseSeg) · [官网](https://mouseseg.joeyschulz.com) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/wizrads/MouseSeg) · [官网](https://mouseseg.joeyschulz.com) · 个人维护
 
 **小鼠 CT 器官与皮下肿瘤 3D 分割命令行工具，CPU 十秒内完成**
 

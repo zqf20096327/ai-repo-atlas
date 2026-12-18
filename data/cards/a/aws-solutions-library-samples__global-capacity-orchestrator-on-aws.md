@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/global-capacity-orchestrator-on-aws
 
-⭐ 59 · Python · MIT-0 · 推送 2026-12-17 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
+⭐ 60 · Python · MIT-0 · 推送 2026-12-18 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
 
 **在多 Region EKS 集群统一调度 AI/ML 与 HPC 加速算力的 AWS 平台**
 

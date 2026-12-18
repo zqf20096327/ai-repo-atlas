@@ -1,6 +1,6 @@
 # topmindspace/awesome-ai-recreations
 
-⭐ 9 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/topmindspace/awesome-ai-recreations) · [官网](https://topmindspace.github.io/awesome-ai-recreations/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **把真实机械做成可拆解 3D 互动页的 AI 复刻案例集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

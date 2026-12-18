@@ -1,6 +1,6 @@
 # QSong-github/DrugClaw
 
-⭐ 121 · Python · 推送 2026-08-25 · [GitHub](https://github.com/QSong-github/DrugClaw) · [官网](https://qsong-github.github.io/DrugClaw/) · 组织维护 · 中文 README
+⭐ 122 · Python · 推送 2026-08-25 · [GitHub](https://github.com/QSong-github/DrugClaw) · [官网](https://qsong-github.github.io/DrugClaw/) · 组织维护 · 中文 README
 
 **面向药物知识问答的 Agentic RAG 命令行工具：证据溯源回答**
 

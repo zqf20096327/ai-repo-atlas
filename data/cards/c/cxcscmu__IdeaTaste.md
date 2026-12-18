@@ -1,6 +1,6 @@
 # cxcscmu/IdeaTaste
 
-⭐ 35 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/cxcscmu/IdeaTaste) · [官网](https://cxcscmu.github.io/IdeaTaste) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cxcscmu/IdeaTaste) · [官网](https://cxcscmu.github.io/IdeaTaste) · 组织维护
 
 **评测 LLM agent 科研品味的研究基准：以次年真实论文对照打分**
 

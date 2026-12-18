@@ -1,6 +1,6 @@
 # akira-init1/ChannelTerm
 
-⭐ 508 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/akira-init1/ChannelTerm) · 个人维护
+⭐ 513 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/akira-init1/ChannelTerm) · 个人维护
 
 **人与 AI agent 共享串口/SSH 终端的调试工具**
 

@@ -1,6 +1,6 @@
 # santiagodaglio/uncensored-api
 
-⭐ 7 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/uncensored-api) · 个人维护
+⭐ 15 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/uncensored-api) · 个人维护
 
 **面向研究者的无审查模型 API 服务**
 

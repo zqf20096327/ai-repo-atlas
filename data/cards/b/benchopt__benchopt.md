@@ -1,6 +1,6 @@
 # benchopt/benchopt
 
-⭐ 370 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
+⭐ 371 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
 
 **为科研与 ML 社区提供可复现、可对比的基准测试框架**
 

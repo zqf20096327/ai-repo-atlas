@@ -1,16 +1,16 @@
 # vastsa/PI-Desktop
 
-⭐ 8,618 · TypeScript · LGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/vastsa/PI-Desktop) · [官网](https://www.aiuo.net) · 组织维护 · 中文 README
+⭐ 8,632 · TypeScript · LGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/vastsa/PI-Desktop) · [官网](https://www.aiuo.net) · 组织维护 · 中文 README
 
 **给 AI 编码 agent 的本地优先插件化桌面工作区**
 
-基于 Electron 与 Rust 主机核心的桌面应用，为 AI agent 提供独立持久的工作区，不依赖特定 IDE 或终端。核心提供 Session 管理（钉住/归档/分支/搜索）、Agent/Plan/Goal 三种工作模式、Subagent 与 Worker Session 两级委派编排、权限层与 LAN WebUI 远程接入；工作流通过插件扩展（命令、面板、工具、MCP 服务器等），插件以 .piplug 包或市场分发。模型无关，本地数据默认不离开本机。基于 pi 生态运行时构建，LGPL v3.0 许可。
+基于 Electron + Rust 宿主核心 + pi Agent Harness 的桌面应用，将项目、会话、模型与插件收纳进一个持久化工作环境。内置 Agent/PTC/Plan/Goal 四种执行模式，支持 Subagents 与 Worker Session 两级多 agent 委派编排；通过插件系统扩展命令、面板、浮窗、工具、MCP 服务器与后台服务，插件可发布为 .piplug 包或经 marketplace 安装。数据默认本地存储，凭据存于 OS Keychain，无强制账号与中继；LAN WebUI 默认关闭。发布版面向 macOS/Windows/Linux，源码运行需 Node.js 22.19+、pnpm 10+ 与 Rust。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Agent/Plan/Goal 三种工作模式与权限层管控
-- Subagent 与 Worker Session 的多智能体编排
-- 插件系统：命令/面板/浮窗/工具/MCP 服务器等 11 类扩展点
-- LAN WebUI：手机浏览器扫码配对继续会话
+- Agent/PTC/Plan/Goal 四种内置模式与权限层审批
+- Subagents 与 Session Orchestrator 两级多 agent 委派
+- 插件系统覆盖面板/浮窗/工具/MCP 服务器/后台服务
+- 会话可导入 Claude Code、Codex、OpenCode、Pi 的本地会话
 
 ## 适用场景
 
-- 在独立桌面环境里运行编码 agent 完成日常开发
-- 将复杂任务拆给多个并行 worker session 分工完成
-- 通过插件把工作区改造成语音 agent、DevOps 控制台等形态
-- 在局域网内用手机继续桌面上的 agent 会话
+- 在独立于 IDE 的桌面环境里跑编码 agent 任务
+- 把长任务拆给多个并行 Worker Session 分工完成
+- 通过 Ollama 等本地模型在离线环境使用 agent
+- 基于插件系统搭建自己的 agent 产品宿主
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: ### A modular desktop workspace for AI agents
-> L64: ### It is a desktop platform for agent workflows.
-> L279: **OpenAI · Anthropic · OpenAI-Compatible APIs · Custom Gateways · Ollama · LM Studio · Local Models**
+> L153: Read code, edit files, run commands, test, and iterate.
+> L316: ## Local-first
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c253baff35de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f6703e015cd0` · [字段定义](../../DATASET.md)*

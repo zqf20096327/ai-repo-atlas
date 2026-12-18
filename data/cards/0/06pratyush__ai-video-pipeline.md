@@ -1,6 +1,6 @@
 # 06pratyush/ai-video-pipeline
 
-⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/06pratyush/ai-video-pipeline) · [官网](https://06pratyush.github.io/ai-video-pipeline/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/06pratyush/ai-video-pipeline) · [官网](https://06pratyush.github.io/ai-video-pipeline/) · 个人维护
 
 **本地 GPU 文本转视频生成器：脚本一键生成成片 MP4**
 

@@ -1,10 +1,10 @@
 # TianZerL/Anime4KCPP
 
-⭐ 2,053 · C++ · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/TianZerL/Anime4KCPP) · 个人维护
+⭐ 2,054 · C++ · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/TianZerL/Anime4KCPP) · 个人维护
 
-**面向动漫图像/视频的 CNN 超分辨率放大工具**
+**面向动画图像的 CNN 高性能放大工具**
 
-基于 CNN 算法的动漫画面放大器，以 C++ 实现，定位为简单高效。核心以库形式构建，附带 CLI、Qt GUI、视频模块，以及 AviSynth/VapourSynth/DirectShow 滤镜和 Python/C 绑定；支持 OpenCL 与 CUDA 加速及多种 CPU SIMD 指令集，并提供 WebAssembly 的浏览器端 Playground。全部通过 CMake 从源码构建，各模块可按 CMake 选项裁剪；视频模块采用 GPLv3 许可，其余模块为 MIT。
+Anime4KCPP v3 是基于 CNN 算法的动画图像放大工具，定位为简单高效。提供 CLI、GUI、视频模块及 AviSynth/VapourSynth/DirectShow 滤镜和 Python/C 绑定，可在浏览器通过 WebAssembly（Playground）放大图像。核心支持 OpenCL、CUDA、多指令集（SSE/AVX/NEON/RVV 等）加速，通过 CMake 从源码构建，可选编译模块众多。视频模块采用 GPLv3，其余为 MIT。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CNN 算法的动漫超分辨率放大，支持图像与视频
-- 支持 OpenCL/CUDA GPU 加速与 x86/ARM/RISC-V 等多种 SIMD 指令集
-- 提供 CLI、GUI、AviSynth/VapourSynth/DirectShow 滤镜、Python/C 绑定多种形态
-- 浏览器端 WebAssembly Playground 可直接放大图像
+- 基于 CNN 的动画放大算法，CLI/GUI/视频模块/滤镜多形态构建
+- 支持 OpenCL 与 CUDA GPU 加速及 x86/ARM/RISC-V 等多架构指令集自动检测
+- 提供 AviSynth、VapourSynth、DirectShow 滤镜与 Python/C 绑定
+- 浏览器端 WebAssembly Playground 在线放大图像
 
 ## 适用场景
 
-- 放大动漫图片和视频画面
-- 在播放器中通过 AviSynth/VapourSynth/DirectShow 滤镜实时放大
-- 在浏览器里直接对图片做放大处理
+- 放大动画图片或视频以提升分辨率
+- 在视频处理管线中通过 AviSynth/VapourSynth 滤镜调用放大
+- 在浏览器中快速对图片进行放大处理
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5b4d69c81e55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8ea112d9e98` · [字段定义](../../DATASET.md)*

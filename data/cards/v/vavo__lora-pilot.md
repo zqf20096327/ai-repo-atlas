@@ -1,6 +1,6 @@
 # vavo/lora-pilot
 
-⭐ 94 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vavo/lora-pilot) · [官网](https://www.lorapilot.com) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vavo/lora-pilot) · [官网](https://www.lorapilot.com) · 个人维护
 
 **给创作者的浏览器端一站式 LoRA 训练与图像/视频生成工作台**
 

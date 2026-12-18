@@ -1,6 +1,6 @@
 # rawmemory/raw-memory
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rawmemory/raw-memory) · [官网](https://rawmemory.app) · 组织维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rawmemory/raw-memory) · [官网](https://rawmemory.app) · 组织维护 · 中文 README
 
 **为 AI Agent 提供本地优先记忆引擎与 macOS 客户端**
 

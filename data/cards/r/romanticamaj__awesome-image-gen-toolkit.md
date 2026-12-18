@@ -1,6 +1,6 @@
 # romanticamaj/awesome-image-gen-toolkit
 
-⭐ 5 · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/romanticamaj/awesome-image-gen-toolkit) · [官网](https://github.com/romanticamaj/awesome-hub-gh) · 个人维护 · 中文 README
+⭐ 8 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/romanticamaj/awesome-image-gen-toolkit) · [官网](https://github.com/romanticamaj/awesome-hub-gh) · 个人维护 · 中文 README
 
 **按任务索引的开源图像生成/编辑工具清单，供开发者与 agent 检索**
 

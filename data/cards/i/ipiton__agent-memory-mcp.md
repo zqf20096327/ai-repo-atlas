@@ -1,6 +1,6 @@
 # ipiton/agent-memory-mcp
 
-⭐ 47 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ipiton/agent-memory-mcp) · 个人维护
+⭐ 48 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ipiton/agent-memory-mcp) · 个人维护
 
 **给编码 Agent 提供持久记忆与文档语义检索的本地 MCP server**
 

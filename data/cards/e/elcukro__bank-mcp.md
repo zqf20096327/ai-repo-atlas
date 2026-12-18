@@ -1,6 +1,6 @@
 # elcukro/bank-mcp
 
-⭐ 56 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/elcukro/bank-mcp) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/elcukro/bank-mcp) · 个人维护
 
 **让 AI 助手安全只读访问银行账户的 MCP 服务器**
 

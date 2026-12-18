@@ -1,6 +1,6 @@
 # langchain-ai/smithtune
 
-⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langchain-ai/smithtune) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/smithtune) · 组织维护
 
 **从 LangSmith 轨迹微调模型的 CLI 工具**
 

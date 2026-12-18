@@ -1,6 +1,6 @@
 # smartcomputer-ai/lightspeed
 
-⭐ 288 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/smartcomputer-ai/lightspeed) · [官网](https://ls.bot/) · 组织维护
+⭐ 289 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/smartcomputer-ai/lightspeed) · [官网](https://ls.bot/) · 组织维护
 
 **在 Temporal 上运行大规模持久化 agent 舰队的基础设施**
 

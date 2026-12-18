@@ -1,6 +1,6 @@
 # Lourdle/cosyvoice.cpp
 
-⭐ 67 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护 · 中文 README
+⭐ 67 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护 · 中文 README
 
 **CosyVoice TTS 的 C++/GGML 推理实现，供本地语音合成**
 

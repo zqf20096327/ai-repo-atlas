@@ -1,6 +1,6 @@
 # aallan/vera
 
-⭐ 430 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aallan/vera) · [官网](https://veralang.dev/) · 个人维护
+⭐ 430 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aallan/vera) · [官网](https://veralang.dev/) · 个人维护
 
 **为 LLM 编写而设计的编程语言：契约强制、编译到 WebAssembly**
 

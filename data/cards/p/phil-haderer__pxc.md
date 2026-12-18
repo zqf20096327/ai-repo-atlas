@@ -1,6 +1,6 @@
 # phil-haderer/pxc
 
-⭐ 312 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
+⭐ 316 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
 **给 PhotoCraft 用户接入本地 ComfyUI 生成式图像模型**
 

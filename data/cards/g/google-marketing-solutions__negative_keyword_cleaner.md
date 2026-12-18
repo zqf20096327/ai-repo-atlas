@@ -1,6 +1,6 @@
 # google-marketing-solutions/negative_keyword_cleaner
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/google-marketing-solutions/negative_keyword_cleaner) · 组织维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/google-marketing-solutions/negative_keyword_cleaner) · 组织维护
 
 **用 LLM 识别并清理 Google Ads 账户中的否定关键词**
 

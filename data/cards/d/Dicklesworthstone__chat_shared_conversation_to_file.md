@@ -1,6 +1,6 @@
 # Dicklesworthstone/chat_shared_conversation_to_file
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Dicklesworthstone/chat_shared_conversation_to_file) · 个人维护
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Dicklesworthstone/chat_shared_conversation_to_file) · 个人维护
 
 **把 AI 聊天分享链接转为 Markdown/HTML 转录的 CLI 工具**
 

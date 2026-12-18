@@ -1,6 +1,6 @@
 # SurgePix/agent-skills
 
-⭐ 12 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/SurgePix/agent-skills) · [官网](https://surgepix.ai/) · 组织维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SurgePix/agent-skills) · [官网](https://surgepix.ai/) · 组织维护 · 中文 README
 
 **为 AI agent 提供图像处理技能：抠图、生成海报/PPT、翻译图片**
 

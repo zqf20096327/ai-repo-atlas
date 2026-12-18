@@ -1,6 +1,6 @@
 # opensolon/solon
 
-⭐ 2,808 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/opensolon/solon) · [官网](https://solon.noear.org) · 组织维护 · 中文 README
+⭐ 2,807 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/opensolon/solon) · [官网](https://solon.noear.org) · 组织维护 · 中文 README
 
 **Java 企业应用开发框架，含 AI 与 MCP 相关子生态**
 

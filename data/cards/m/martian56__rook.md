@@ -1,6 +1,6 @@
 # martian56/rook
 
-⭐ 35 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/martian56/rook) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/martian56/rook) · 个人维护
 
 **终端内运行的编程 agent：读写文件、跑命令，多 LLM 接入**
 

@@ -1,6 +1,6 @@
 # namanbnsl/eduvids
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/namanbnsl/eduvids) · [官网](https://eduvids.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/namanbnsl/eduvids) · [官网](https://eduvids.app) · 个人维护
 
 **输入主题即可生成 Manim 旁白动画教学视频**
 

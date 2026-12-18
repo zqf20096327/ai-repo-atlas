@@ -1,6 +1,6 @@
 # geezerrrr/motive
 
-⭐ 120 · Swift · MIT · 推送 2026-10-10 · [GitHub](https://github.com/geezerrrr/motive) · [官网](https://motivework.app) · 个人维护
+⭐ 121 · Swift · MIT · 推送 2026-10-10 · [GitHub](https://github.com/geezerrrr/motive) · [官网](https://motivework.app) · 个人维护
 
 **macOS 菜单栏后台运行 AI agent 并在需要时弹窗找你的应用**
 

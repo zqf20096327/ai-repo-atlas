@@ -1,6 +1,6 @@
 # voxmastery/FluctlightDB
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/voxmastery/FluctlightDB) · [官网](https://github.com/voxmastery/FluctlightDB) · 组织维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/voxmastery/FluctlightDB) · [官网](https://github.com/voxmastery/FluctlightDB) · 组织维护
 
 **面向 AI agent 的嵌入式记忆数据库引擎：写入、按线索回忆、溯源**
 

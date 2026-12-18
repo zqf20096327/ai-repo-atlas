@@ -1,6 +1,6 @@
 # eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide
 
-⭐ 3 · 推送 2026-12-17 · [GitHub](https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 11 · 推送 2026-12-17 · [GitHub](https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向视频创作者的教程：用 USDT 虚拟卡支付 Runway Gen-4 API 并限额**
 

@@ -1,6 +1,6 @@
 # thinkwee/AgentsMeetRL
 
-⭐ 1,919 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/thinkwee/AgentsMeetRL) · [官网](https://thinkwee.top/amr/) · 个人维护
+⭐ 1,920 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/thinkwee/AgentsMeetRL) · [官网](https://thinkwee.top/amr/) · 个人维护
 
 **用强化学习训练 LLM Agent 的开源仓库汇总清单**
 

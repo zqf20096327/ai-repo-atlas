@@ -1,6 +1,6 @@
 # wudahua/MCP_CREO_MechDog
 
-⭐ 71 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
+⭐ 72 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
 
 **让 AI 客户端经 MCP 在 Creo 中一句话生成可编辑特征树**
 

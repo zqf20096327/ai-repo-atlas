@@ -1,6 +1,6 @@
 # NightFrost42/dsh-compaction-weave
 
-⭐ 148 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave) · 个人维护 · 中文 README
+⭐ 151 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 长对话提供上下文压缩与历史回查的插件**
 

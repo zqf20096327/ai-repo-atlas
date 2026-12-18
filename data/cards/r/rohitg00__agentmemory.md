@@ -1,10 +1,10 @@
 # rohitg00/agentmemory
 
-⭐ 30,974 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
+⭐ 30,992 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
 
-**给 AI 编码 agent 提供跨工具持久化本地记忆的服务**
+**为 AI 编码 agent 提供本地持久记忆的服务与 MCP 工具集**
 
-AgentMemory 是一个本地优先的 agent 记忆服务：通过 hooks、MCP 与 REST 捕获编码会话，把决策与修复记录存入本地存储，并支持跨工具召回（如在 Claude Code 保存、在 Codex 检索）。核心机制包括 54 个 MCP 工具、12 个自动 hooks、四级记忆层与混合检索；无 embedding provider 时退化为 BM25 关键词搜索，可选本地模型实现设备端语义召回。默认数据留在机器本地，API 与 viewer 仅绑定 loopback。以 npm 包分发，需 Node.js 20+。
+AgentMemory 在本地运行一个记忆服务器，通过 hooks、MCP 和 REST 捕获编码 agent 的会话事件，使决策与修复记录可被检索；数据默认留在本机，支持 Claude Code、Codex CLI 等约 30 个 agent 宿主的连接配置。关键词检索无需 API key（BM25），可选本地或远程嵌入实现语义搜索，观察压缩为可选功能。自带实时查看器可浏览、编辑、导出与删除记忆，另提供 HotpotQA/LoCoMo 检索基准对比。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ AgentMemory 是一个本地优先的 agent 记忆服务：通过 hooks、MCP 与
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -27,16 +27,16 @@ AgentMemory 是一个本地优先的 agent 记忆服务：通过 hooks、MCP 与
 
 ## 能力要点
 
-- 54 个 MCP 工具与 12 个自动 hooks，跨 agent 共享单一记忆库
-- 无 API key 的 BM25 关键词搜索；EMBEDDING_PROVIDER=local 启用本地语义召回
-- 支持 20+ 编码客户端接入（Claude Code/Codex/Copilot CLI 等），含 REST API 与实时 viewer
-- 秘密信息擦除、离线重放、文件级工作区与崩溃恢复
+- 54 个 MCP 工具、12 个自动捕获 hooks，跨 agent 共享同一记忆库
+- keyless 模式下 BM25 关键词检索，本地嵌入（all-MiniLM-L6-v2）实现设备端语义召回
+- 记忆数据默认存于本机平台目录，支持 --data-dir 与多实例隔离
+- 提供 Docker Sandboxes kit 与自托管镜像两种容器化形态
 
 ## 适用场景
 
-- 在多个编码 agent 之间共享项目决策与修复历史
-- 本地保存会话记录并按 token 预算检索上下文
-- 通过 viewer 浏览、编辑、导出与删除已存记忆
+- 让 Claude Code 中保存的决策在 Codex 中被召回
+- 多个编码 agent 连接同一守护进程共享项目历史
+- 在无 API key 的离线环境下进行关键词记忆检索
 
 ## 场景标签
 
@@ -46,7 +46,7 @@ AgentMemory 是一个本地优先的 agent 记忆服务：通过 hooks、MCP 与
 
 > L18:  AgentMemory gives AI agents persistent, local-first memory.
 > L96: AgentMemory captures coding sessions, makes decisions and fixes searchable, and lets your agents recall them later.
-> L286: The iii engine is written in Rust and routes calls between workers by namespace and function name. AgentMemory shi
+> L171: Browse agent and client setup guides or use the JSON catalog to find the right command and where to run it. The co
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b1c622c63f1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `279b42bda7d1` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # OpenDataBox/awesome-data-llm
 
-⭐ 843 · 推送 2026-12-09 · [GitHub](https://github.com/OpenDataBox/awesome-data-llm) · [官网](https://arxiv.org/pdf/2505.18458)
+⭐ 844 · 推送 2026-12-09 · [GitHub](https://github.com/OpenDataBox/awesome-data-llm) · [官网](https://arxiv.org/pdf/2505.18458)
 
 **LLM 与数据方法论文与项目清单：研究选读目录**
 

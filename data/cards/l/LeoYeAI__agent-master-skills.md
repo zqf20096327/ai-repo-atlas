@@ -1,10 +1,10 @@
 # LeoYeAI/agent-master-skills
 
-⭐ 2,272 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护
+⭐ 2,274 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
 
-**面向 agent 用户的 3236+ 技能策展清单，每日更新、跨运行时可用**
+**给 AI agent 用户聚合 3000+ 技能的策展清单**
 
-由 MyClaw.ai 维护的 Agent Skills 聚合清单：收录 3236+ 个符合 Agent Skills 规范的 SKILL.md 技能文件夹，涵盖 AI/LLM 工具、搜索、办公效率等类别（README 索引标注 388 个策展技能）。采用 harness-agnostic 设计：通过 clawhub 一键安装整包，或 git clone 后将技能复制到各运行时（Claude Code、Codex、Cursor、Gemini CLI、OpenClaw、Devin 等）的项目或全局技能目录；README 列出 13+ 个运行时对应的技能读取路径，任何读取 skills/<name>/SKILL.md 的运行时均可消费。清单每日更新，提供 8 种语言说明。
+由 MyClaw.ai 维护的 Agent Skills 策展集合，每日更新，收录 AI、编码、营销、设计、财务等类别的 SKILL.md 技能条目。采用 harness 无关设计：每条技能为遵循 Agent Skills 规范的文件夹，可被任何读取该格式的 agent 运行时加载。README 提供 ClawHub 整体安装命令、git clone 源码方式，并列出十余种工具（Claude Code、Cursor、Gemini CLI 等）读取技能的项目级与全局目录路径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3236+ 技能、每日更新，索引按类别组织（如 AI & LLM Tools 50 个、Search & Web 21 个）
-- harness-agnostic：标准 SKILL.md 格式，任何 Agent Skills 运行时可读取
-- 列出 Claude Code/Codex/Cursor/Gemini CLI/OpenClaw 等 13+ 运行时的项目与全局技能目录路径
-- 支持 clawhub 一键安装整包或 git clone 复制单个技能
+- 收录 3250+ 技能，每日更新，支持 8 种语言描述
+- harness 无关：标准 SKILL.md 格式兼容任意 Agent Skills 运行时
+- 提供 12+ 种 harness 的项目级/全局技能目录对照表
+- 覆盖 AI 工具、搜索、生产力等多个类别的技能索引
 
 ## 适用场景
 
-- 为 Claude Code/Cursor 等 agent 运行时快速扩充可用技能
-- 按类别浏览并挑选浏览器自动化、搜索、文档处理类技能安装
-- 用 clawhub 一条命令获取整包技能集合
+- 为 Claude Code 或 Cursor 等 agent 工具批量扩充可用技能
+- 按目录查找适合特定任务（搜索、文档处理等）的现成技能
+- 为团队统一分发 agent 技能集合
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L14: **MyClaw.ai** is an AI personal assistant platform that gives every user a fully-featured AI agent running on a ded
 > L20: This is a **harness-agnostic** collection: every skill is a plain `SKILL.md`
-> L21: folder following the Agent Skills spec, so it runs in any agent runtime that
+> L64: ## 📦 Skill Index (388 curated skills)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `6e01a65c9699` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2a0b196fba8e` · [字段定义](../../DATASET.md)*

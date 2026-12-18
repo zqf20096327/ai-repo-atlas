@@ -1,6 +1,6 @@
 # zhaoyufei122/Principal
 
-⭐ 102 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/zhaoyufei122/Principal) · [官网](https://zhaoyufei122.github.io/Principal/docs/demo/) · 个人维护 · 中文 README
+⭐ 111 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/zhaoyufei122/Principal) · [官网](https://zhaoyufei122.github.io/Principal/docs/demo/) · 个人维护 · 中文 README
 
 **Linux 桌面应用：把多个 AI CLI 组成多智能体实验室协作**
 

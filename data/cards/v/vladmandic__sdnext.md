@@ -1,10 +1,10 @@
 # vladmandic/sdnext
 
-⭐ 7,399 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
+⭐ 7,400 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
 
-**面向生成图像/视频创作者的一体化 Diffusion WebUI**
+**多后端扩散模型的图像视频生成 WebUI**
 
-SD.Next 是一个开源 Web 界面，用于使用多种扩散模型生成与编辑图像和视频，支持文生图、图生图、文生视频、图生视频等工作流，并提供 LoRA、ControlNet、IP-Adapter、提示词增强等引导手段，以及打标、放大、插帧、上色等处理功能。内置安装器负责依赖管理与更新，支持 SDNQ 量化与 CPU/GPU 显存调配，可在 NVIDIA、AMD、Intel、Apple Silicon 及 CPU 等多种硬件配置上运行，提供桌面与移动端界面、多主题和多语言。
+SD.Next 是用于扩散模型图像与视频生成、编辑和处理的一体化 Web 界面。工作流覆盖文生图、图生图、文生视频、inpaint/outpaint、LoRA/ControlNet 引导、打标与放大插值等；内置安装器自动管理依赖与更新，模型可从参考目录自动下载并自动检测。通过 SDNQ 量化与 CPU/GPU offloading 适配显存；支持 REST API 与 Python/JavaScript CLI 自动化，提供 Chat 会话与快照。安装方式为 git clone 后运行启动脚本，另有 Windows Launcher exe。基于 AUTOMATIC1111 WebUI 与 HuggingFace Diffusers 代码库。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ SD.Next 是一个开源 Web 界面，用于使用多种扩散模型生成与编�
 
 ## 能力要点
 
-- 支持文生图、图生图、文生视频、图生视频及 inpaint/outpaint 等编辑工作流
-- 跨硬件运行：CUDA、ROCm、ZLUDA、Intel IPEX、OpenVINO、Apple MPS 与 CPU-only
-- 内置安装器管理依赖与更新，支持 SDNQ 量化与显存 offloading
-- 支持 LoRA、ControlNet、IP-Adapter 与自定义脚本扩展
+- 支持文本/图像到图像与视频的生成、编辑、打标、放大等完整工作流
+- 覆盖 NVIDIA CUDA、AMD ROCm/ZLUDA、Intel OneAPI、OpenVINO、Apple MPS 与 CPU 多平台后端
+- 内置安装器管理依赖更新，模型参考目录支持自动下载与自动检测
+- 提供 REST API 与 Python/JavaScript CLI 自动化及 Chat 会话功能
 
 ## 适用场景
 
-- 用文本或图像生成图片和视频并进行编辑精修
-- 给图像批量打标、放大、插帧、上色
-- 在 AMD/Intel/Apple 等非 CUDA 环境下运行扩散模型
-- 通过队列调度批量生成任务
+- 在本地多种 GPU 或 CPU 环境运行扩散模型生成图像视频
+- 需要 inpaint/outpaint、ControlNet 引导等图像精修流程
+- 批量打标、放大、插值、上色等图像处理任务
+- 通过 REST API 将图像生成集成到自动化流程
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` `图像视频处理` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: SD.Next is a state-of-the-art open-source web interface for generating and editing images and video with a wide rang
 > L35: - **Generate and edit:** Create **images** or **videos** from text or images; *edit, inpaint, outpaint, refine, det
-> L70: SD.Next supports a range of hardware, with GPU acceleration and CPU-only execution. Supported platforms include:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `202cc2416343` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d05f0c57e81c` · [字段定义](../../DATASET.md)*

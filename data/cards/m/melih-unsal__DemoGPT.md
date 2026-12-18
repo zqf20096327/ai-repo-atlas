@@ -1,6 +1,6 @@
 # melih-unsal/DemoGPT
 
-⭐ 1,907 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/melih-unsal/DemoGPT) · 个人维护 · 中文 README
+⭐ 1,908 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/melih-unsal/DemoGPT) · 个人维护 · 中文 README
 
 **从提示词生成 LangChain 应用的 Python 库，含 Agent 工具库**
 

@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-signal
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/anak1n-twelf/rune-signal) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anak1n-twelf/rune-signal) · 个人维护
 
 **OpenCode Rune 插件：在首页与新会话页展示用量、节奏与点阵动效**
 

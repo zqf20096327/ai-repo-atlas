@@ -1,10 +1,10 @@
 # amazon-science/chronos-forecasting
 
-⭐ 6,571 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/amazon-science/chronos-forecasting) · [官网](https://amazon-science.github.io/chronos-forecasting/) · 组织维护
+⭐ 6,586 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amazon-science/chronos-forecasting) · [官网](https://amazon-science.github.io/chronos-forecasting/) · 组织维护
 
-**时间序列预测预训练模型库：直接产出概率预测**
+**时间序列预测预训练模型库：直接生成概率预测**
 
-提供 Chronos 系列预训练时间序列预测模型的推理接口。Chronos-3 提供 5 个尺寸，支持单变量、多变量与协变量预测，上下文最长 32K 步，输出 103 个分位水平的概率预测，并可通过自然语言描述引导预测（经 Amazon Bedrock 调用 Claude 将文本转译为模型可读语句）。同时兼容 Chronos-2、Chronos-Bolt 与原始 Chronos 模型。通过 pip 安装，提供 quick-start notebook。模型按参数量给出 CPU/GPU 适用建议。
+提供 Chronos 系列预训练时间序列预测模型的推理接口。Chronos-3 有 5 个尺寸，支持单变量、多变量与协变量预测，上下文最长 32K 步，输出 103 个分位数的概率预测，并可用自然语言描述引导预测（通过 LLM 转译文本）。包内还支持 Chronos-2、Chronos-Bolt 与原始 Chronos-T5 等前代模型。通过 pip 安装，模型托管于 Hugging Face，亦可在 Amazon SageMaker JumpStart 上部署端点；base/large 尺寸需要 GPU。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Chronos-3 支持 32K 步上下文与 103 个分位水平的概率预测
-- 支持用自然语言描述引导预测（文本转译需 Bedrock 调用 Claude）
-- 兼容 Chronos-2、Chronos-Bolt、Chronos 全系列预训练模型
-- 可直接预测序列在预测区间上的和/最大/最小值
+- Chronos-3 五种尺寸模型，支持单变量/多变量/协变量预测
+- 输出 103 个分位数（0.001-0.999）的概率预测
+- 文本引导预测：LLM 转译自然语言后参与预测
+- 支持对序列求和/最大/最小值的聚合预测（predict_df）
 
 ## 适用场景
 
-- 对单变量或多变量时间序列做零样本概率预测
-- 预测已知事件的未来指标（如故障切换后的 CPU 需求）
-- 在 CPU 边缘设备上运行小尺寸模型做低延迟推理
+- 对时间序列做零样本概率预测
+- 预测未来时段的峰值/总量等聚合指标
+- 通过 SageMaker 部署实时预测端点
+- 用自然语言描述已知事件来引导预测
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L20: This package provides an interface to the Chronos family of **pretrained time series forecasting models**.
-> L22: **Chronos-3** is our latest model and comes in 5 sizes. It supports univariate, multivariate, and covariate-informe
+> L15: This package provides an interface to the Chronos family of **pretrained time series forecasting models**.
+> L17: **Chronos-3** is our latest model and comes in 5 sizes. It supports univariate, multivariate, and covariate-informe
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `de1877771721` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e462e7f9c267` · [字段定义](../../DATASET.md)*

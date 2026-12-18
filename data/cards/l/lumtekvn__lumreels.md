@@ -1,6 +1,6 @@
 # lumtekvn/lumreels
 
-⭐ 900 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护 · 中文 README
+⭐ 925 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护 · 中文 README
 
 **文字生成 9:16 竖屏视频：AI 编码场景并渲染带配音 MP4**
 

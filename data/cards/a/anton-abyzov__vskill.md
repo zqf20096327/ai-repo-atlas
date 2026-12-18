@@ -1,6 +1,6 @@
 # anton-abyzov/vskill
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anton-abyzov/vskill) · [官网](https://verified-skill.com) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anton-abyzov/vskill) · [官网](https://verified-skill.com) · 个人维护
 
 **给 AI agent 平台安装技能的 CLI 包管理器，安装前先安全扫描**
 

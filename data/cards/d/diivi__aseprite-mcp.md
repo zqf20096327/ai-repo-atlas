@@ -1,6 +1,6 @@
 # diivi/aseprite-mcp
 
-⭐ 1,207 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/diivi/aseprite-mcp) · 个人维护
+⭐ 1,215 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/diivi/aseprite-mcp) · 个人维护
 
 **让 AI 助手控制 Aseprite 制作像素画的 MCP 服务器**
 

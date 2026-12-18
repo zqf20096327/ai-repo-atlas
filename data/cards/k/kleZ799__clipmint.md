@@ -1,6 +1,6 @@
 # kleZ799/clipmint
 
-⭐ 86 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kleZ799/clipmint) · [官网](https://clipmint.dev) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kleZ799/clipmint) · [官网](https://clipmint.dev) · 个人维护
 
 **本地运行的开源 AI 长视频切 Shorts 工具，面向内容创作者**
 

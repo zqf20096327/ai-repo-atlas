@@ -1,6 +1,6 @@
 # Anil-matcha/AI-B-roll
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/AI-B-roll) · [官网](https://www.vadoo.tv/b-roll) · 个人维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/AI-B-roll) · [官网](https://www.vadoo.tv/b-roll) · 个人维护
 
 **用 AI 为视频生成 B-roll 素材的工具，依赖 MuAPI**
 

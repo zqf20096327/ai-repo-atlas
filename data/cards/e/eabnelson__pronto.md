@@ -1,6 +1,6 @@
 # eabnelson/pronto
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 组织维护
 
 **为个人与 AI agent 提供私有社交动态流的跨端客户端**
 

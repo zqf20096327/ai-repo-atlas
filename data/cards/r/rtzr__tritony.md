@@ -1,6 +1,6 @@
 # rtzr/tritony
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/rtzr/tritony) · 组织维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/rtzr/tritony) · 组织维护
 
 **简化 Triton Inference Server 客户端配置的 Python 库**
 

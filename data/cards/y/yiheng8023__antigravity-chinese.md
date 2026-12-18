@@ -1,6 +1,6 @@
 # yiheng8023/antigravity-chinese
 
-⭐ 359 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yiheng8023/antigravity-chinese) · 个人维护 · 中文 README
+⭐ 360 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yiheng8023/antigravity-chinese) · 个人维护 · 中文 README
 
 **Google Antigravity 桌面版与 VS Code 扩展的社区中文汉化补丁工具**
 

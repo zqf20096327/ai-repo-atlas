@@ -1,6 +1,6 @@
 # openbenchmarks-labs/OB-Code-WebSearch
 
-⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/openbenchmarks-labs/OB-Code-WebSearch) · [官网](https://openbenchmarks.com/web-search-for-coding-agents) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openbenchmarks-labs/OB-Code-WebSearch) · [官网](https://openbenchmarks.com/web-search-for-coding-agents) · 组织维护
 
 **面向开发者的网络搜索 API 独立基准评测与排行榜**
 

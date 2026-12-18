@@ -1,6 +1,6 @@
 # AgentlyHQ/aixyz
 
-⭐ 81 · TypeScript · 推送 2026-07-17 · [GitHub](https://github.com/AgentlyHQ/aixyz) · [官网](https://aixyz.sh) · 组织维护
+⭐ 82 · TypeScript · 推送 2026-07-17 · [GitHub](https://github.com/AgentlyHQ/aixyz) · [官网](https://aixyz.sh) · 组织维护
 
 **构建可部署 AI Agent 服务的 Next.js 式框架，内置支付与链上身份**
 

@@ -1,6 +1,6 @@
 # Microqian2th/dsh-codex-effort-slider
 
-⭐ 313 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Microqian2th/dsh-codex-effort-slider) · 个人维护 · 中文 README
+⭐ 314 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Microqian2th/dsh-codex-effort-slider) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 客户端添加 Codex 风格推理等级滑条的插件**
 

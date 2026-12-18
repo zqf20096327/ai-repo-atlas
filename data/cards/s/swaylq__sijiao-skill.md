@@ -1,6 +1,6 @@
 # swaylq/sijiao-skill
 
-⭐ 22 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/swaylq/sijiao-skill) · [官网](https://swaylq.github.io/sijiao-skill/) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/swaylq/sijiao-skill) · [官网](https://swaylq.github.io/sijiao-skill/) · 个人维护 · 中文 README
 
 **元 skill：输入想学的技能，蒸馏出带你从 0 学会的有状态私教**
 

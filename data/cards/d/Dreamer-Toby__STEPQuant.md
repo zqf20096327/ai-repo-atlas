@@ -1,6 +1,6 @@
 # Dreamer-Toby/STEPQuant
 
-⭐ 107 · Python · 推送 2026-12-17 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护
+⭐ 108 · Python · 推送 2026-12-17 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护
 
 **Delta-rule 模型循环状态量化的论文代码库（ICLR 2027）**
 

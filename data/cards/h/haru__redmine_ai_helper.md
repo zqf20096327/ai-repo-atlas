@@ -1,6 +1,6 @@
 # haru/redmine_ai_helper
 
-⭐ 113 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/haru/redmine_ai_helper) · [官网](https://www.redmine.org/plugins/redmine_ai_helper) · 个人维护
+⭐ 113 · Ruby · MIT · 推送 2026-12-18 · [GitHub](https://github.com/haru/redmine_ai_helper) · [官网](https://www.redmine.org/plugins/redmine_ai_helper) · 个人维护
 
 **为 Redmine 项目管理加 AI 聊天、MCP 与向量搜索的插件**
 

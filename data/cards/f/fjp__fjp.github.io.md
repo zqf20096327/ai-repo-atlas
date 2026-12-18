@@ -1,6 +1,6 @@
 # fjp/fjp.github.io
 
-⭐ 15 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/fjp/fjp.github.io) · [官网](https://fjp.github.io) · 个人维护
+⭐ 15 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/fjp/fjp.github.io) · [官网](https://fjp.github.io) · 个人维护
 
 **个人 Jekyll 博客仓库，基于 minimal-mistakes 主题托管于 GitHub Pages**
 

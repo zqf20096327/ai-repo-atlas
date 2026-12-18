@@ -1,6 +1,6 @@
 # AriOliv/ifood-mcp
 
-⭐ 18 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/AriOliv/ifood-mcp) · [官网](https://github.com/AriOliv/ifood-mcp) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/AriOliv/ifood-mcp) · [官网](https://github.com/AriOliv/ifood-mcp) · 个人维护
 
 **非官方 iFood MCP 服务器：让 AI 助手浏览搜索并下单外卖**
 

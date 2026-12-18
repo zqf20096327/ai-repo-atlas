@@ -1,6 +1,6 @@
 # PRITHIVSAKTHIUR/FLUX.2-Klein-LoRA-Studio
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/PRITHIVSAKTHIUR/FLUX.2-Klein-LoRA-Studio) · [官网](https://huggingface.co/spaces/prithivMLmods/FLUX.2-Klein-LoRA-Studio) · 个人维护
+⭐ 24 · HTML · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/PRITHIVSAKTHIUR/FLUX.2-Klein-LoRA-Studio) · [官网](https://huggingface.co/spaces/prithivMLmods/FLUX.2-Klein-LoRA-Studio) · 个人维护
 
 **基于 FLUX.2-klein-9B 的图生图编辑与风格迁移工作台**
 

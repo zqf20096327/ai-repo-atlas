@@ -1,6 +1,6 @@
 # apache/maka
 
-⭐ 6,043 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/apache/maka) · 组织维护 · 中文 README
+⭐ 6,048 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/apache/maka) · [官网](https://maka.apache.org) · 组织维护 · 中文 README
 
 **本地优先的 agent 工作区：记录每次执行与工具回执**
 

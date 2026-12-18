@@ -1,6 +1,6 @@
 # kzari/Ai-Manus
 
-⭐ 8 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kzari/Ai-Manus) · 个人维护
+⭐ 7 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kzari/Ai-Manus) · 个人维护
 
 **沙箱环境中执行代码与操控浏览器的通用 AI Agent**
 

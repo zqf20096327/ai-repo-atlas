@@ -1,6 +1,6 @@
 # epam/ai-dial-rag
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/epam/ai-dial-rag) · [官网](https://dialx.ai) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/epam/ai-dial-rag) · [官网](https://dialx.ai) · 组织维护
 
 **面向 Dial 环境的多检索方式文档问答系统**
 

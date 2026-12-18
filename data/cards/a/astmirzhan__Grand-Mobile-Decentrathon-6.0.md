@@ -1,6 +1,6 @@
 # astmirzhan/Grand-Mobile-Decentrathon-6.0
 
-⭐ 4 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/astmirzhan/Grand-Mobile-Decentrathon-6.0) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Flutter ARB 文件的本地化 QA 工具：代码检查加 LLM 分析**
 
@@ -11,7 +11,7 @@ locqa 对 Flutter ARB 翻译文件做质量检查：与源文件逐键对比，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

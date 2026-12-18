@@ -1,6 +1,6 @@
 # VapiAI/mcp-server
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/VapiAI/mcp-server) · [官网](https://vapi.ai/) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/VapiAI/mcp-server) · [官网](https://vapi.ai/) · 组织维护
 
 **让任意 MCP 客户端通过 Vapi 构建与管理语音助手**
 

@@ -1,10 +1,10 @@
 # 0xPlaygrounds/rig
 
-⭐ 9,485 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
+⭐ 9,491 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
 
-**面向 Rust 开发者的 LLM 应用库与终端编码 agent**
+**Rust 库与终端编码 agent，用于构建模块化 LLM 应用**
 
-Rig 是一个 Rust 库（rig-core）与基于该库的终端编码 agent：库部分提供模型调用、工具注册、嵌入与向量检索、agent 构建、流式输出、语音会话等接口，模型提供方可通过改一行代码切换；编码 agent 将工具、命令、会话、登录和终端视图实现为 Bevy 插件，各部分可关闭、替换或新增，支持 /reload 热重建，并可通过 rig-bridge 插件复用其他编码 agent 的登录作为模型提供方。安装用 cargo，运行需 Rust 1.97.1+，支持 Linux/macOS 与 WASM。
+包含两部分：一个 Rust 库（rig-core），支持直接提问、对话、工具调用、嵌入与向量检索、结构化抽取、流式输出、语音会话等；以及基于该库的终端编码 agent，其工具、命令、会话与终端视图均实现为 Bevy 插件，可拆卸替换，支持 /reload 热重建、JSON 行协议供脚本驱动、可选子 agent，并可通过 rig-bridge 插件接入其他编码 agent 作为模型提供方。库与 agent 均通过 cargo 分发，支持 WASM 构建。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Rig 是一个 Rust 库（rig-core）与基于该库的终端编码 agent：库�
 
 ## 能力要点
 
-- Rust 库提供补全、嵌入、转录、音频与图像模型接口
-- 终端编码 agent 的组件均为 Bevy 插件，可拆卸替换
-- rig-bridge 插件可复用 Claude Code/Codex 等的登录作为模型提供方
-- rig-core 与 rig-agent 支持 WASM 构建
+- Rust 库形式提供 LLM 应用构建：chat、工具调用、嵌入索引、类型化抽取
+- 终端编码 agent 以 Bevy 插件架构组织，组件可开关/替换/热重载
+- JSON 行 stdin/stdout 协议可供脚本或其他 agent 驱动
+- 支持 completion、embedding、transcription、audio、image 多类模型接口
 
 ## 适用场景
 
-- 在 Rust 项目中构建带工具调用与向量检索的 LLM 应用
-- 在终端中运行可定制插件编码 agent
-- 用脚本或另一 agent 通过 stdin/stdout 驱动 rig
+- 在 Rust 项目中接入多家模型提供商构建 agent 应用
+- 在终端里运行可定制插件化编码 agent
+- 通过脚本或另一个 agent 以 JSON 协议驱动编码任务
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Rig is a harness: a Rust library for writing AI agents, and a coding agent built on top of it.
-> L19: A terminal coding agent you can take apart. Its tools, commands, sessions,
-> L72: Start with a model. Ask one question directly, keep a transcript with
+> L61: Switch providers by changing the model line.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `02b0c177306a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bbfe9d500e49` · [字段定义](../../DATASET.md)*

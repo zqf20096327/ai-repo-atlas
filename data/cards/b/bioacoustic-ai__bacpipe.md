@@ -1,6 +1,6 @@
 # bioacoustic-ai/bacpipe
 
-⭐ 85 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/bioacoustic-ai/bacpipe) · [官网](bacpipe.siriusly.me) · 组织维护
+⭐ 85 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bioacoustic-ai/bacpipe) · [官网](bacpipe.siriusly.me) · 组织维护
 
 **给生物声学研究者一键运行深度学习模型生成嵌入与预测**
 

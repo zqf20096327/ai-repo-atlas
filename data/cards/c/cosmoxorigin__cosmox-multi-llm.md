@@ -1,6 +1,6 @@
 # cosmoxorigin/cosmox-multi-llm
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cosmoxorigin/cosmox-multi-llm) · [官网](https://cosmoxorigin.github.io/cosmox-multi-llm/) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cosmoxorigin/cosmox-multi-llm) · [官网](https://cosmoxorigin.github.io/cosmox-multi-llm/) · 个人维护
 
 **Windows 桌面 LLM API 网关：一键接入多提供商并路由请求**
 

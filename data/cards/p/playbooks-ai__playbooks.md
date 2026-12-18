@@ -1,6 +1,6 @@
 # playbooks-ai/playbooks
 
-⭐ 94 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/playbooks-ai/playbooks) · [官网](https://runplaybooks.ai) · 组织维护
+⭐ 95 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/playbooks-ai/playbooks) · [官网](https://runplaybooks.ai) · 组织维护
 
 **用英文自然语言编写 AI agent 程序的编程系统与运行时**
 

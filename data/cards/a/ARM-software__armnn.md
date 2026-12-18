@@ -1,6 +1,6 @@
 # ARM-software/armnn
 
-⭐ 1,319 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ARM-software/armnn) · [官网](https://developer.arm.com/products/processors/machine-learning/arm-nn) · 组织维护
+⭐ 1,318 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ARM-software/armnn) · [官网](https://developer.arm.com/products/processors/machine-learning/arm-nn) · 组织维护
 
 **面向 Arm CPU/GPU/NPU 的开源 ML 推理引擎 SDK（已停止维护）**
 

@@ -1,10 +1,10 @@
 # openai/openai-java
 
-⭐ 1,581 · Kotlin · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-java) · 组织维护
+⭐ 1,581 · Kotlin · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
-**OpenAI 官方 Java SDK：在 Java 应用中调用 OpenAI REST API**
+**OpenAI 官方 Java SDK：在 Java 应用中接入 OpenAI REST API**
 
-OpenAI 官方发布的 Java 库，为 Java 应用提供对 OpenAI REST API 的访问，发布于 Maven Central。支持 Gradle/Maven 引入，提供仅覆盖 Responses API 的独立构件，以及可选的 Amazon Bedrock 构件用于以 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API。支持系统属性/环境变量配置客户端、云环境工作负载身份认证（K8s/Azure/GCP）、同步与异步客户端、SSE 流式响应、会话历史归一化及 JSON schema 结构化输出。要求 Java 8 或更高。
+OpenAI 官方发布的 Java 库，通过 Maven Central 分发，提供对 OpenAI REST API 的访问。以 Responses API 为主要接口，支持同步/异步客户端、SSE 流式响应及累积助手、结构化输出（从 Java 类派生 JSON Schema）、工作负载身份认证（Kubernetes/Azure/GCP/X.509 证书换取短期令牌）、系统属性与环境变量配置。提供可选的 openai-java-bedrock artifact 用于经 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容 API。要求 Java 8 或更高。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenAI 官方发布的 Java 库，为 Java 应用提供对 OpenAI REST API 的�
 
 ## 能力要点
 
-- 官方 Java SDK，经 Maven Central 与 Gradle 分发，需 Java 8+
-- 可选 openai-java-bedrock 构件以 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API
-- 工作负载身份认证：Kubernetes 服务账户、Azure Managed Identity、GCP ID token、X.509 证书
-- 流式响应、ResponseAccumulator 流累加与 JSON schema 结构化输出
+- 同步与异步客户端，支持 SSE/JSONL 流式响应与 ResponseAccumulator 累积
+- 结构化输出：从 Java 类派生 JSON Schema 并反序列化为实例
+- 工作负载身份认证：K8s 服务账户、Azure Managed Identity、GCP ID token、X.509 证书
+- 可选 openai-java-bedrock artifact，用 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在 Java 后端服务中接入 OpenAI API 生成文本
-- 在 AWS Bedrock 上以 AWS 凭证调用 OpenAI 兼容模型
-- 需要结构化 JSON 输出的 Java 应用
-- 云环境（K8s/Azure/GCP）中用短期令牌替代长期 API key 认证
+- 在 Java 后端应用中调用 OpenAI 模型生成文本
+- 在 Kubernetes/Azure/GCP 云环境中用短期令牌替代长期 API key 认证
+- 需要流式输出与结构化 JSON 响应的 Java 应用
+- 通过 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容接口
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3967c41cf0fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8ea6cf57caf4` · [字段定义](../../DATASET.md)*

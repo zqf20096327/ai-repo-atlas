@@ -1,6 +1,6 @@
 # patforna/auto-task
 
-⭐ 11 · Shell · MIT · 推送 2026-09-08 · [GitHub](https://github.com/patforna/auto-task) · [官网](https://github.com/patforna/writing) · 个人维护
+⭐ 12 · Shell · MIT · 推送 2026-09-08 · [GitHub](https://github.com/patforna/auto-task) · [官网](https://github.com/patforna/writing) · 个人维护
 
 **面向资深工程师的 Claude Code 自主编码工作流插件**
 

@@ -1,6 +1,6 @@
 # sisinflab/warprec
 
-⭐ 20 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sisinflab/warprec) · [官网](https://warprec.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sisinflab/warprec) · [官网](https://warprec.readthedocs.io/en/latest/index.html) · 组织维护
 
 **面向研究者的推荐系统训练评估框架（87 个模型）**
 

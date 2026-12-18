@@ -1,6 +1,6 @@
 # countingticks/openvatra
 
-⭐ 3 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/countingticks/openvatra) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 本地 AI 工作台桌面应用：本地模型+聊天+编码与自动化 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # moelsaka01/datasetvet
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/moelsaka01/datasetvet) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/moelsaka01/datasetvet) · 个人维护
 
 **训练前核查 Hugging Face 数据集事实的本地 CLI**
 

@@ -1,6 +1,6 @@
 # qcri/cvscan
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/qcri/cvscan) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/qcri/cvscan) · 组织维护
 
 **自托管的简历筛选工具：LLM 抽取+透明评分生成候选名单**
 

@@ -1,10 +1,10 @@
 # SciSharp/LLamaSharp
 
-⭐ 3,835 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SciSharp/LLamaSharp) · [官网](https://scisharp.github.io/LLamaSharp) · 组织维护 · 中文 README
+⭐ 3,835 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SciSharp/LLamaSharp) · [官网](https://scisharp.github.io/LLamaSharp) · 组织维护 · 中文 README
 
-**在本地设备运行 LLaMA 等模型的 C#/.NET 库**
+**C#/.NET 开发者在本地设备运行 LLaMA 类 LLM 的库**
 
-基于 llama.cpp 的跨平台 .NET 库，通过高级 API 在本地 CPU 与 GPU 上执行 LLM 推理。提供 NuGet 包与预编译 backend 包（CPU/CUDA/Metal/Vulkan），无需用户自行编译 C++；模型使用 GGUF 格式文件，可从 Huggingface 搜索或用 llama.cpp 脚本转换。支持聊天会话、多模态（LLaVA）与 RAG，另有 BotSharp、Langchain、MaIN.NET 集成及 Unity、WPF、Blazor、ASP.NET 等示例。MIT 许可，社区含 Discord 与 QQ 群。
+基于 llama.cpp 的跨平台 .NET 库，通过 NuGet 分发主包与预编译后端包（CPU/CUDA/Metal/Vulkan），无需自行编译 C++。提供高层 API 与 RAG 支持，模型需使用 GGUF 格式文件（可从 PyTorch/Huggingface 格式转换或从 Huggingface 下载已转换版本）。README 给出聊天会话示例、GPU 未启用与推理速度等 FAQ 排查指引，并维护与 llama.cpp commit 的版本对应表；若无匹配的预编译后端，可按指南自行编译。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 基于 llama.cpp 的本地推理，提供 CPU、CUDA、Metal、Vulkan 预编译 backend 包
-- 使用 GGUF 格式模型文件，可自行转换或从 Huggingface 获取
-- 支持 LLaVA 多模态与 RAG，提供 BotSharp、Langchain、MaIN.NET 集成
-- 提供 Unity、WPF、Blazor、ASP.NET 等多种示例项目
+- 提供 CPU/CUDA/Metal/Vulkan 预编译后端包，无需编译 C++
+- 高层 API 与 RAG 支持，便于在应用中部署 LLM
+- 使用 GGUF 格式模型文件，附版本与 llama.cpp commit 对应表
+- BotSharp、Langchain、MaIN.NET 等第三方集成与多类应用示例
 
 ## 适用场景
 
-- 在 .NET 应用中嵌入本地 LLM 聊天功能
-- 在 Unity 或桌面应用中运行本地模型
-- 在不编译 C++ 的前提下按硬件选择 CUDA/Vulkan/Metal 后端
+- 在 .NET 应用中集成本地 LLM 聊天能力
+- 在 Windows/Linux/Mac 的 CPU 或 GPU 上运行 GGUF 模型
+- 结合 BotSharp/Langchain 构建应用，或参考 Unity/ASP.NET/Blazor 示例开发
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` `RAG` `多模态` · 领域:对话与助手
+`聊天机器人` `RAG` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: **LLamaSharp is a cross-platform library to run 🦙LLaMA model (and others) on your local device. Based on llama.cpp,
-> L67: To gain high performance, LLamaSharp interacts with native libraries compiled from c++, these are called `backends`
+> L44: There are integrations for the following libraries, making it easier to develop your APP. These integrations are de
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `6b8a79c8e745` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f2947219fb4d` · [字段定义](../../DATASET.md)*

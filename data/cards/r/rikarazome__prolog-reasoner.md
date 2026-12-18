@@ -1,6 +1,6 @@
 # rikarazome/prolog-reasoner
 
-⭐ 12 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/rikarazome/prolog-reasoner) · [官网](https://pypi.org/project/prolog-reasoner/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/rikarazome/prolog-reasoner) · [官网](https://pypi.org/project/prolog-reasoner/) · 个人维护
 
 **给 LLM 用的 SWI-Prolog 逻辑计算器：MCP 服务器 + Python 库**
 

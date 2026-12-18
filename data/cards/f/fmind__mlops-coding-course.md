@@ -1,6 +1,6 @@
 # fmind/mlops-coding-course
 
-⭐ 749 · CC-BY-4.0 · 推送 2026-12-10 · [GitHub](https://github.com/fmind/mlops-coding-course) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
+⭐ 748 · CC-BY-4.0 · 推送 2026-12-10 · [GitHub](https://github.com/fmind/mlops-coding-course) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
 **MLOps 编码课程：以 Python 项目实践 ML 工程开发全流程**
 

@@ -1,6 +1,6 @@
 # Valen-Team/open-skydive
 
-⭐ 273 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
+⭐ 370 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
 
 **语音/文字控制桌面的开源代理，逐击确认，支持中文**
 

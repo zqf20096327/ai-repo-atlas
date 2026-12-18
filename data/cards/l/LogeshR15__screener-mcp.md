@@ -1,6 +1,6 @@
 # LogeshR15/screener-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LogeshR15/screener-mcp) · [官网](https://logeshr15.github.io/screener-mcp/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LogeshR15/screener-mcp) · [官网](https://logeshr15.github.io/screener-mcp/) · 个人维护
 
 **把 Claude 接入印度股票数据的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # quinnjr/threads-mcp
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/quinnjr/threads-mcp) · [官网](https://quinnjr.github.io/threads-mcp/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/quinnjr/threads-mcp) · [官网](https://quinnjr.github.io/threads-mcp/) · 个人维护
 
 **Threads.com API 的 MCP 服务器：让 AI 助手读写 Threads 内容**
 

@@ -1,6 +1,6 @@
 # arc-labs-ai/brain-db
 
-⭐ 93 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/arc-labs-ai/brain-db) · [官网](https://docs.arc-labs.ai) · 组织维护
+⭐ 95 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/arc-labs-ai/brain-db) · [官网](https://docs.arc-labs.ai) · 组织维护
 
 **为 AI agent 提供带溯源与时间有效性的记忆数据库**
 

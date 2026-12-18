@@ -1,6 +1,6 @@
 # Ltamann/ComfyUI-TBG-ETUR
 
-⭐ 163 · Python · 推送 2026-09-11 · [GitHub](https://github.com/Ltamann/ComfyUI-TBG-ETUR) · [官网](https://www.patreon.com/c/TB_LAAR) · 组织维护
+⭐ 164 · Python · 推送 2026-09-11 · [GitHub](https://github.com/Ltamann/ComfyUI-TBG-ETUR) · [官网](https://www.patreon.com/c/TB_LAAR) · 组织维护
 
 **ComfyUI 平铺放大与精修节点集：面向 100MP+ 高分辨率生成**
 

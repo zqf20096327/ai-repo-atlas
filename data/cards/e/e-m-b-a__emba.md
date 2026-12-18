@@ -1,10 +1,10 @@
 # e-m-b-a/emba
 
-⭐ 3,805 · Shell · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/e-m-b-a/emba) · [官网](https://www.securefirmware.de) · 组织维护
+⭐ 3,808 · Shell · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/e-m-b-a/emba) · [官网](https://www.securefirmware.de) · 组织维护
 
-**给渗透测试与安全团队的嵌入式固件分析与SBOM工具**
+**给渗透测试与产品安全团队的嵌入式固件分析与 SBOM 工具**
 
-面向渗透测试人员、产品安全团队、开发者和产品负责人的固件安全分析命令行工具，覆盖固件提取、静态分析、基于仿真的动态分析、SBOM 构建到生成 Web 漏洞报告的完整流程。可自动发现固件中的不安全二进制、过时软件组件、潜在漏洞脚本和硬编码密码等弱点，结果由测试者负责验证与解释。通过安装脚本安装依赖，提供默认扫描、SBOM 和系统仿真三种扫描配置档。
+面向渗透测试人员、产品安全团队、开发者与产品负责人的固件安全分析命令行工具，覆盖固件提取、静态分析、基于仿真的动态分析、SBOM 构建与 Web 漏洞报告生成全流程。自动发现固件中的弱点与漏洞，如不安全二进制、过期软件组件、可疑脚本与硬编码密码。工具以命令行运行，结果以 Web 报告呈现；最终验证与解读由测试人员负责。通过 git clone 后运行安装脚本安装依赖，提供默认扫描、SBOM、系统仿真三种快速启动配置。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 固件提取→静态/动态分析→SBOM→Web 报告的全流程
-- 基于仿真的动态分析与系统仿真扫描配置档
-- 自动发现不安全二进制、过时组件、硬编码密码
-- 命令行工具加可视化 Web 报告输出
+- 固件提取、静态/动态分析（仿真）、SBOM 构建到 Web 报告的全流程
+- 自动发现不安全二进制、过期组件与硬编码密码等弱点
+- 提供 default-scan、default-sbom、default-scan-emulation 三种扫描配置
+- 命令行工具，输出易于使用的 Web 漏洞报告
 
 ## 适用场景
 
-- 对 IoT/嵌入式设备固件做渗透测试前的静态与动态分析
-- 为固件生成 SBOM 并排查过时软件组件
-- 扫描固件镜像中的硬编码密码与不安全脚本
+- 对嵌入式设备固件镜像做安全测试与弱点识别
+- 为固件构建 SBOM
+- 通过仿真运行动态分析固件行为
+- 生成漏洞报告供团队进一步分析
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L4: *EMBA* is designed as the central firmware analysis and SBOM tool for penetration testers, product security teams, d
-> L41: Before running *EMBA* make sure, that you have installed all dependencies with the installation script and met the 
+> L6: *EMBA* assists the penetration testers, product security teams and developers in the identification of weak spots an
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `e31ea60d7d99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5a89fb6cb8d3` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # pollinations/pollinations
 
-⭐ 5,382 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
+⭐ 5,384 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
 
-**生成式 AI 平台：一个 API 生成图像、文本、视频、音频与 3D**
+**开源生成式 AI 平台：一个 API 接入图像/文本/视频/音频/3D 模型**
 
-Pollinations.ai 是一个开源生成式 AI 平台，通过一个 OpenAI 兼容 API 提供图像、文本、视频、音频、3D、实时与嵌入模型，并附 playground、SDK、CLI 与 MCP server，按用量付费。平台支持社区模型接入（发布者自托管端点并定价，可获 75% 分成）、社区 agent 发布与调用、Linux 沙箱、静态站点托管，以及 prompt 安全检查（付费项）。仓库包含网站、API 路由、认证计费、SDK/CLI 等子项目。
+Pollinations.ai 是开源生成式 AI 平台，提供统一的 OpenAI 兼容 API，覆盖图像、文本、视频、音频、3D、实时与嵌入模型，并附带 playground、SDK、CLI 与 MCP server。平台支持社区模型接入（发布者定价并获得 75% 消费分成）、托管 agent 发布、Linux 沙箱、静态站点托管，以及按余额付费的 Pollinations Pay 机制。仓库含 API 路由、认证、计费、媒体存储与 GPU 运维等子系统代码。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ Pollinations.ai 是一个开源生成式 AI 平台，通过一个 OpenAI 兼容 
 
 ## 能力要点
 
-- 单一 OpenAI 兼容 API 覆盖图像/文本/视频/音频/3D/实时/嵌入
-- 社区模型与 agent 发布：自托管端点接入目录并自主定价，发布者获 75% 收入分成
-- SDK、CLI（polli）、MCP server 与 coding assistant 接入方式
-- Playground 与 Linux 沙箱（SSH/VS Code 连接）
+- 单一 OpenAI 兼容 API 接入图像/文本/视频/音频/3D/嵌入/实时模型
+- 社区模型与 agent 发布机制：自带端点接入目录，平台负责发现、认证与计费
+- 提供 SDK、polli CLI、MCP server 与 React hooks 多种接入方式
+- Pollinations Pay 余额机制与应用开发者收益分成
 
 ## 适用场景
 
-- 在应用中通过一个 API key 调用官方与社区生成模型
-- 发布自托管的模型或 agent 并向调用者计费
-- 在终端或编辑器中通过 CLI/SDK 使用生成模型
-- 托管静态站点并分享生成的媒体文件
+- 为应用接入统一的生成式 AI API（文生图、文本、语音等）
+- 发布自己托管的模型或 agent 到平台目录并设定价格
+- 在 playground 中试用与切换不同生成模型
+- 通过 MCP server 为 agent 提供工具调用
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`模型网关` `图像生成` `视频生成` `语音合成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4:  Pollinations.ai is an open-source AI platform: one OpenAI-compatible API for image, text, video, audio, 3D, realtim
+> L52: Try a model in the playground, build it into an app, or publish your own model or agent. This repository holds the 
 > L56: |Models|Create text, images, video, audio, and 3D assets. Use embeddings for search or realtime models for live con
-> L100: Give an agent instructions, a base model, and tools, or write it in a single `agent.ts` file. Pollinations can run
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3c3399999af6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1345bccfab67` · [字段定义](../../DATASET.md)*

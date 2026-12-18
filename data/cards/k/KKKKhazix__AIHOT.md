@@ -1,6 +1,6 @@
 # KKKKhazix/AIHOT
 
-⭐ 12,292 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KKKKhazix/AIHOT) · [官网](https://aihot.news) · 个人维护 · 中文 README
+⭐ 12,323 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/KKKKhazix/AIHOT) · [官网](https://aihot.news) · 个人维护 · 中文 README
 
 **自建行业 AI 热点日报网站的开源框架**
 

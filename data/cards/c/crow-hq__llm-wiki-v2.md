@@ -1,6 +1,6 @@
 # crow-hq/llm-wiki-v2
 
-⭐ 360 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/crow-hq/llm-wiki-v2) · [官网](https://crowllmwiki.com/llm-wiki/) · 组织维护
+⭐ 361 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/crow-hq/llm-wiki-v2) · [官网](https://crowllmwiki.com/llm-wiki/) · 组织维护
 
 **为文档与 agent 记忆生成可编辑的关联 Markdown 笔记库**
 

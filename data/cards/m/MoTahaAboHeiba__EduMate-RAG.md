@@ -1,6 +1,6 @@
 # MoTahaAboHeiba/EduMate-RAG
 
-⭐ 13 · Python · 推送 2026-09-06 · [GitHub](https://github.com/MoTahaAboHeiba/EduMate-RAG) · [官网](https://mo-taha-aboheiba-edumate-rag.hf.space) · 个人维护
+⭐ 14 · Python · 推送 2026-09-06 · [GitHub](https://github.com/MoTahaAboHeiba/EduMate-RAG) · [官网](https://mo-taha-aboheiba-edumate-rag.hf.space) · 个人维护
 
 **面向大学课程教材的 RAG 问答微服务，回答带来源归属**
 

@@ -1,6 +1,6 @@
 # zmxhot/InstantCaption
 
-⭐ 44 · Java · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/zmxhot/InstantCaption) · [官网](https://github.com/zmxhot/InstantCaption/releases/tag/v1.20.1-beta.1) · 个人维护 · 中文 README
+⭐ 45 · Java · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/zmxhot/InstantCaption) · [官网](https://github.com/zmxhot/InstantCaption/releases/tag/v1.20.1-beta.1) · 个人维护 · 中文 README
 
 **Android 离线 AI 同声传译应用：本地大模型实时翻译字幕**
 

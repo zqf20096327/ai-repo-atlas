@@ -1,6 +1,6 @@
 # volga-project/volga
 
-⭐ 165 · Rust · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/volga-project/volga) · [官网](https://volgaai.substack.com) · 组织维护
+⭐ 165 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/volga-project/volga) · [官网](https://volgaai.substack.com) · 组织维护
 
 **统一实时数据引擎：一份 SQL 支持流式、批处理与请求服务三种模式**
 

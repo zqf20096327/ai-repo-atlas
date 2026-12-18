@@ -1,6 +1,6 @@
 # Michaelzhao9/cms-harness
 
-⭐ 208 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Michaelzhao9/cms-harness) · 个人维护 · 中文 README
+⭐ 219 · Rust · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Michaelzhao9/cms-harness) · 个人维护 · 中文 README
 
 **让 AI 搭建、由人发布的单文件自托管应用/CMS 环境**
 

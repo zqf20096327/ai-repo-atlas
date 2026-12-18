@@ -1,10 +1,10 @@
 # lmcinnes/umap
 
-⭐ 8,356 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/lmcinnes/umap) · [官网](https://umap-learn.readthedocs.io) · 个人维护
+⭐ 8,356 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/lmcinnes/umap) · [官网](https://umap-learn.readthedocs.io) · 个人维护
 
-**给科研与开发者的非线性降维与可视化库（UMAP）**
+**给数据科研工作者的通用非线性降维与可视化 Python 库**
 
-UMAP（Uniform Manifold Approximation and Projection）是通用非线性降维技术实现，可用于可视化及作为其他机器学习任务的预处理步骤。算法基于黎曼流形与模糊拓扑结构假设建模，通过搜索保持拓扑结构的低维投影得到嵌入。继承 sklearn 类接口，支持 fit_transform 与 transform，可嵌入 sklearn pipeline；支持有监督/半监督降维、稀疏矩阵、多种距离度量、新样本加入已有嵌入，并集成 densMAP 与 UMATO 变体。
+UMAP 是一个流形学习降维库，可用于可视化及一般非线性降维，基于黎曼流形与模糊拓扑结构假设建模，通过搜索保持拓扑结构的低维投影得到嵌入。API 继承 sklearn 类，可作为预处理 transformer 嵌入 sklearn 管线；支持监督/半监督降维、稀疏矩阵、多种距离度量（含 cosine/correlation）、transform 增量添加新点、inverse transform 等实验特性，并集成 densMAP 与 UMATO 算法。依赖 Python 3.10+、numba、pynndescent 等，经 conda-forge 或 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ UMAP（Uniform Manifold Approximation and Projection）是通用非线性降维�
 
 ## 能力要点
 
-- 继承 sklearn transformer 接口，可作 pipeline 预处理步骤
-- 支持有监督/半监督降维与稀疏矩阵输入
-- 支持余弦、相关等非度量距离及逆变换、双曲嵌入等实验特性
-- 内置 densMAP 与 UMATO 算法支持
+- 降维与可视化双重用途，继承 sklearn 类，fit_transform 一行调用
+- 支持监督/半监督降维、稀疏矩阵输入与 transform 添加新点
+- 多种距离度量包括 cosine 与 correlation 等非度量距离
+- 包内提供 densMAP（密度保持）与 UMATO（全局结构保持）算法支持
 
 ## 适用场景
 
-- 高维数据（如 MNIST、单细胞转录组）的二维可视化
-- 聚类前用 UMAP 做降维预处理并配合 hdbscan
-- 词向量等需要余弦距离的嵌入可视化
-- 为监督降维任务利用已有标签信息
+- 高维数据降到二维做可视化探索
+- 作为聚类等下游 ML 任务的降维预处理步骤
+- 用 cosine 距离嵌入词向量
+- 处理百万级维度的稀疏数据集
 
 ## 场景标签
 
- · 领域:机器学习/数据降维与可视化
+ · 领域:机器学习/数据科学
 
 ## 证据(README 行号)
 
 > L45: Uniform Manifold Approximation and Projection (UMAP) is a dimension reduction
+> L55: topological structure. The embedding is found by searching for a low dimensional
 > L210: The umap package inherits from sklearn classes, and thus drops in neatly
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9fbde4c13111` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `253ed716a996` · [字段定义](../../DATASET.md)*

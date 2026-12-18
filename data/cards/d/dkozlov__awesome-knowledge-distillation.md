@@ -1,6 +1,6 @@
 # dkozlov/awesome-knowledge-distillation
 
-⭐ 3,926 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dkozlov/awesome-knowledge-distillation) · 个人维护
+⭐ 3,927 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dkozlov/awesome-knowledge-distillation) · 个人维护
 
 **知识蒸馏论文清单：供研究者按方法与年份查阅**
 

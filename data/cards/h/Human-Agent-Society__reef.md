@@ -1,6 +1,6 @@
 # Human-Agent-Society/reef
 
-⭐ 7,615 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
+⭐ 7,617 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
 
 **让 AI agent 从使用反馈中持续自我改进的基础设施**
 

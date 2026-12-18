@@ -1,6 +1,6 @@
 # systempromptio/awesome-ai-agent-governance
 
-⭐ 62 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 组织维护
+⭐ 63 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 组织维护
 
 **生产级 AI Agent 治理资源清单：策略执行、审计与合规**
 

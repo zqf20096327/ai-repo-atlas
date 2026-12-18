@@ -1,6 +1,6 @@
 # AkihikoWatanabe/paper_notes
 
-⭐ 192 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AkihikoWatanabe/paper_notes) · [官网](https://AkihikoWatanabe.github.io/paper_notes) · 个人维护
+⭐ 192 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AkihikoWatanabe/paper_notes) · [官网](https://AkihikoWatanabe.github.io/paper_notes) · 个人维护
 
 **AI 研究论文的人工策展笔记集（GitHub Issue 形式）**
 

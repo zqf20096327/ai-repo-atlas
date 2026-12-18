@@ -1,10 +1,10 @@
 # openai/openai-python
 
-⭐ 32,396 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
+⭐ 32,407 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
 
-**给 Python 开发者的 OpenAI API 官方访问库**
+**OpenAI 官方 Python SDK：从 Python 应用访问 OpenAI REST API**
 
-OpenAI 官方 Python SDK，从 Python 3.10+ 应用访问 OpenAI REST API，由 OpenAPI 规范生成。提供全部请求/响应的类型定义、同步与异步客户端（默认 HTTPX2，可选 aiohttp 传输）、SSE 流式响应、Realtime WebSocket API、分页迭代、文件上传、Webhook 签名验证与统一错误类型。支持 API key 与多种工作负载身份认证（Kubernetes 服务账户、Azure 托管标识、GCP、X.509 mTLS）。
+OpenAI 官方维护的 Python 3.10+ 库，由 OpenAPI 规范自动生成，封装对 OpenAI REST API 的访问。提供同步与异步（HTTPX2，可选 aiohttp 传输）客户端、全量请求/响应类型定义、SSE 流式响应、Realtime API 的 WebSocket 连接、文件上传、分页迭代与 Webhook 签名校验。支持 API key 与云环境工作负载身份认证（Kubernetes/Azure/GCP/X.509 mTLS）。通过 PyPI 安装，API 参考见 api.md。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ OpenAI 官方 Python SDK，从 Python 3.10+ 应用访问 OpenAI REST API，由 O
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,17 @@ OpenAI 官方 Python SDK，从 Python 3.10+ 应用访问 OpenAI REST API，由 O
 
 ## 能力要点
 
-- 同步与异步双客户端，默认 HTTPX2，可选 aiohttp 传输
-- 多种工作负载身份认证：K8s 服务账户、Azure 托管标识、GCP、X.509 mTLS
-- SSE 流式响应与 Realtime WebSocket API
-- Webhook 签名验证与统一异常体系
+- 同步与异步客户端，默认 HTTPX2 传输，可切换 aiohttp
+- Responses API、Vision、流式响应与 Realtime WebSocket 支持
+- Kubernetes/Azure/GCP/X.509 多种工作负载身份认证方式
+- Webhook 签名校验与 TypedDict/Pydantic 类型定义
 
 ## 适用场景
 
-- 在 Python 应用中调用 OpenAI 模型生成文本或理解图像
-- 构建低延迟多模态实时语音对话应用
-- 云端自动化环境中用短期令牌替代长期 API key
+- 在 Python 应用中调用 OpenAI 模型生成文本或分析图像
+- 构建需要音频输入输出的低延迟多模态对话应用
+- 在云托管环境中用短期令牌替代长期 API key 进行认证
+- 接收并校验 OpenAI Webhook 事件回调
 
 ## 场景标签
 
@@ -44,8 +45,9 @@ OpenAI 官方 Python SDK，从 Python 3.10+ 应用访问 OpenAI REST API，由 O
 
 ## 证据(README 行号)
 
+> L1: # OpenAI Python API library
 > L5: The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+
-> L9: It is generated from our OpenAPI specification.
+> L26: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
 
 ## 星数曲线
 
@@ -61,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bbde4db8fae8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `10d7d6176e59` · [字段定义](../../DATASET.md)*

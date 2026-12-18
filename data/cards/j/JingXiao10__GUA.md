@@ -1,6 +1,6 @@
 # JingXiao10/GUA
 
-⭐ 18 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/JingXiao10/GUA) · [官网](https://arxiv.org/abs/2609.01558) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JingXiao10/GUA) · [官网](https://arxiv.org/abs/2609.01558) · 组织维护
 
 **修正梯度手术与优化器不一致的 PINN 无冲突训练方法**
 

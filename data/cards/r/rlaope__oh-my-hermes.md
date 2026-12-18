@@ -1,10 +1,10 @@
 # rlaope/oh-my-hermes
 
-⭐ 6,765 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护 · 中文 README
+⭐ 6,773 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护 · 中文 README
 
-**为 Hermes Agent 加装多模型并行协作与工作流管理层**
+**为 Hermes Agent 提供多通道并行技能与模型路由的操作层**
 
-oh-my-hermes 是 Hermes Agent 之上的操作层：按工作类别（深度推理、视觉工程、快速任务等）为每条并行 lane 分配模型链与推理强度，provider 拒绝模型时自动切换下一环。核心机制包括 /dag-ulw 将目标拆为并行节点图并单独验证、百余个按需加载的 omh-* 专家技能、LSP 辅助重构、长期记忆候选审核机制，以及状态仅在测试/审查/CI 实际通过时才算 verified 的证据规则。以 CLI 形式分发，另有 Tauri 桌面应用整合 bots 与终端；不修改 Hermes 本体。
+oh-my-hermes 是构建在 Hermes Agent 之上的插件/技能操作层，不修改或替换 Hermes 本体。它按工作类别（ultrabrain、deep、visual-engineering 等）为每条并行通道分配模型链与推理强度，模型被拒绝时自动切换到链中下一个；/dag-ulw 将目标拆成并行节点图并由独立节点验证；内置百余个 omh-* 专家技能由路由器按需加载。提供 omh local-setup 检测本地运行时并生成 local-only/hybrid 预设，附带 omher 桌面应用与多渠道安装（curl/brew/npm/bun/Hermes skill tap）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ oh-my-hermes 是 Hermes Agent 之上的操作层：按工作类别（深度推�
 
 ## 能力要点
 
-- 按工作类别选择模型链与推理强度，失败自动切换下一模型
-- /dag-ulw 将目标拆为并行节点图，节点间写作用域隔离
-- 百余个 omh-* 专家技能由 router 按需加载为工具调用
-- omh local-setup 探测本地运行时并给出 local-only/hybrid 预设
+- 按类别分配模型链与推理强度，拒绝时自动切换下一模型
+- /dag-ulw 目标拆为并行节点图，独立节点验证后才报告完成
+- 百余个 omh-* 专家技能由路由器按需加载为工具调用
+- omh local-setup 检测 Ollama/llama.cpp/LM Studio/vLLM/MLX 并生成本地预设
 
 ## 适用场景
 
-- 把大型开发任务拆成并行 lane 交给不同模型协作完成
-- 在本地 Ollama/llama.cpp/vLLM 环境下运行调优过的 agent 会话
-- 通过 ulw- 系列工作流执行从访谈到验证的完整开发流程
+- 让多个 agent 通道并行处理同一目标的子任务
+- 在本地模型上运行经过调优的工作流预设
+- 为不同工作类别指定并切换模型与推理强度
+- 在桌面应用中集中管理 Hermes bot 与编码 CLI
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`模型网关` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **oh-my-hermes** is an operating layer for Hermes Agent.
 > L17: You keep talking to Hermes. OMH puts a coworker with its own skill and model on each lane, in parallel.
-> L97: > Hermes Agent by Nous Research The agent OMH runs on. OMH is an independent, unofficial layer on top.
+> L94: > Hermes Agent by Nous Research The self-improving agent OMH runs on — independent plugin and skill layer with zero
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7025a1c799b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b481d4af0517` · [字段定义](../../DATASET.md)*

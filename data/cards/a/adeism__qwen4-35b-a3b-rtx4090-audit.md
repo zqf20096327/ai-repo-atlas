@@ -1,6 +1,6 @@
 # adeism/qwen4-35b-a3b-rtx4090-audit
 
-⭐ 4 · PowerShell · 推送 2026-12-09 · [GitHub](https://github.com/adeism/qwen4-35b-a3b-rtx4090-audit) · 个人维护
+⭐ 5 · PowerShell · 推送 2026-12-09 · [GitHub](https://github.com/adeism/qwen4-35b-a3b-rtx4090-audit) · 个人维护
 
 **单张 RTX 4090 上 Qwen4-35B-A3B 的实测审计与调优配置**
 

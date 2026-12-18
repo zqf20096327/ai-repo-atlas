@@ -1,6 +1,6 @@
 # dovvnloading/Graphite
 
-⭐ 147 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dovvnloading/Graphite) · [官网](https://github.com/dovvnloading/Graphlink) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dovvnloading/Graphite) · [官网](https://github.com/dovvnloading/Graphlink) · 个人维护
 
 **节点画布式本地 LLM 对话工作区，供思考与创作**
 

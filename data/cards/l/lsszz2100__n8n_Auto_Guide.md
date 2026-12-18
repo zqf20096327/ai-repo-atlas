@@ -1,6 +1,6 @@
 # lsszz2100/n8n_Auto_Guide
 
-⭐ 17 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lsszz2100/n8n_Auto_Guide) · 个人维护
+⭐ 17 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsszz2100/n8n_Auto_Guide) · 个人维护
 
 **面向自动化入门者的韩文 n8n AI 实战教程书（101页）**
 

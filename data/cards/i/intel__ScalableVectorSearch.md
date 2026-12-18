@@ -1,6 +1,6 @@
 # intel/ScalableVectorSearch
 
-⭐ 246 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/intel/ScalableVectorSearch) · [官网](https://intel.github.io/ScalableVectorSearch/) · 组织维护
+⭐ 246 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/intel/ScalableVectorSearch) · [官网](https://intel.github.io/ScalableVectorSearch/) · 组织维护
 
 **面向十亿级高维向量的相似度检索性能库**
 

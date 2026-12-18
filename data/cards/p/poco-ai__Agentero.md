@@ -1,6 +1,6 @@
 # poco-ai/Agentero
 
-⭐ 3,283 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/poco-ai/Agentero) · [官网](https://agentero.app) · 组织维护 · 中文 README
+⭐ 3,308 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/poco-ai/Agentero) · [官网](https://agentero.app) · 组织维护 · 中文 README
 
 **为研究者与 AI Agent 打造的一站式科研工作台**
 

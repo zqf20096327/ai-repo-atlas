@@ -1,6 +1,6 @@
 # truss-agent/truss-harness
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/truss-agent/truss-harness) · [官网](https://truss-agent.com) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/truss-agent/truss-harness) · [官网](https://truss-agent.com) · 组织维护
 
 **本地优先的编码 Agent 平台，跨 CLI/TUI/编辑器/桌面端运行**
 

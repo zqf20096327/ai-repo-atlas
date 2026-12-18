@@ -1,6 +1,6 @@
 # raold/second-brain
 
-⭐ 40 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/raold/second-brain) · [官网](https://raold.github.io/second-brain/) · 个人维护
+⭐ 41 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/raold/second-brain) · [官网](https://raold.github.io/second-brain/) · 个人维护
 
 **本地自托管的个人 AI 知识管理系统，多模态存取与检索**
 

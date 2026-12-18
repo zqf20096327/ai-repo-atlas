@@ -1,6 +1,6 @@
 # chatvia/chatvia
 
-⭐ 53 · PHP · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/chatvia/chatvia) · [官网](https://chatvia.ai) · 组织维护
+⭐ 53 · PHP · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/chatvia/chatvia) · [官网](https://chatvia.ai) · 组织维护
 
 **自托管 AI 聊天 agent 平台：基于自有知识库回答，多渠道部署**
 

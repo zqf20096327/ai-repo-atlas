@@ -1,6 +1,6 @@
 # notGOKU/uncensored-ai
 
-⭐ 8 · 推送 2026-12-16 · [GitHub](https://github.com/notGOKU/uncensored-ai) · 个人维护
+⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/notGOKU/uncensored-ai) · 个人维护
 
 **面向开发者的无审查模型托管 API 服务**
 

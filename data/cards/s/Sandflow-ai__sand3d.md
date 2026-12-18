@@ -1,16 +1,16 @@
 # Sandflow-ai/sand3d
 
-⭐ 2,757 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Sandflow-ai/sand3d) · [官网](https://sandflow.ai/sand3d/) · 组织维护
+⭐ 2,777 · HTML · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Sandflow-ai/sand3d) · [官网](https://sandflow.ai/sand3d/) · 组织维护
 
-**面向 LLM 的 Python 3D 建模库：用短程序描述物体**
+**供 LLM 生成程序化 3D 模型的 Python 库**
 
-基于 Blender bpy 的 Python 库，将 3D 物体写成简短程序：轮廓、实体、编辑、关节与装配，以及自然形态（草木、水体、岩石）。与 Blender Python 等写法相比，每部件 token 数更少；部件按命名访问，避免手工计算坐标；同一程序在相同环境下确定性重建网格。一次调用导出 GLB、URDF、USD、IFC、OBJ、STL，并在 Hugging Face 提供六个 CC BY 4.0 数据集。Python 3.11/3.13，不支持 3.12 与 5.2 起的 Intel Mac。
+基于 Blender bpy 的 Python 库，以短程序形式描述 3D 对象：轮廓、实体、编辑、关节与装配，以及自然形态（草、苔藓、树、水、岩石）。每个零件以命名方式访问，程序确定性可复现，token 用量较 Blender Python/CadQuery 更少。一次调用导出 GLB、URDF、USD、IFC、OBJ、STL 六种格式；docs/api.md 可放入系统提示供 LLM 使用，另在 Hugging Face 提供 6 个 CC BY 4.0 数据集。通过 pip 安装，需 Python 3.11 或 3.13 配 bpy 4.5/5.2。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 以 flat s3d.<verb> API 提供 70+ 动词：轮廓、实体、编辑、关节、装配等
-- 一次调用导出 GLB/URDF/USDA/IFC/OBJ/STL 六种格式
-- 每个部件 2-6× 更少 token，部件按命名访问，程序确定性重建
-- Hugging Face 提供六个 sand3d 程序数据集（CC BY 4.0）
+- 以短程序描述 3D 对象，零件命名访问、确定性构建
+- 一次调用导出 GLB/URDF/USD/IFC/OBJ/STL
+- 提供 docs/api.md 与 llms.txt 供 LLM 在提示中读取
+- Hugging Face 提供 6 个程序化 3D 数据集（CC BY 4.0）
 
 ## 适用场景
 
-- 让 LLM 以少量 token 生成可读、可复现的 3D 物体程序
-- 为 ROS/仿真管线导出带关节的 URDF 或 USD 资产
-- 将零件程序导出 IFC 供 BIM 工作流（Revit/ArchiCAD）使用
+- 让 LLM 按文字描述生成可导出的 3D 模型程序
+- 为机器人仿真生成带关节的 URDF/USD 资产
+- 生成 BIM 工作流可用的 IFC 几何
+- 批量构建程序化的自然场景元素（植被、岩石）
 
 ## 场景标签
 
- · 领域:3D 建模/程序化生成
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `495fca99311c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `35b83c874ace` · [字段定义](../../DATASET.md)*

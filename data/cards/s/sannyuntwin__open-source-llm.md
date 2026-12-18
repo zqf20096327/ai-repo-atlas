@@ -1,6 +1,6 @@
 # sannyuntwin/open-source-llm
 
-⭐ 8 · 推送 2026-12-16 · [GitHub](https://github.com/sannyuntwin/open-source-llm) · 个人维护
+⭐ 18 · 推送 2026-12-16 · [GitHub](https://github.com/sannyuntwin/open-source-llm) · 个人维护
 
 **去审查语言模型集合，经 OpenAI 兼容 API 提供**
 

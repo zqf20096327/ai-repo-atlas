@@ -1,6 +1,6 @@
 # coleleavitt/jsbeautify
 
-⭐ 12 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coleleavitt/jsbeautify) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coleleavitt/jsbeautify) · 个人维护
 
 **给 AI agent 用的 Rust JS 反混淆器**
 

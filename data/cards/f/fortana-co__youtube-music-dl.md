@@ -1,6 +1,6 @@
 # fortana-co/youtube-music-dl
 
-⭐ 17 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/fortana-co/youtube-music-dl) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/fortana-co/youtube-music-dl) · 组织维护
 
 **面向 AI agent 的 YouTube 音乐下载与打标 CLI 工具**
 

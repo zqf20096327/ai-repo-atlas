@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-engineering-interview-questions
 
-⭐ 3,946 · Markdown · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 3,951 · Markdown · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI 工程师岗位面试题库：LLM/RAG/Agent 等问答清单**
+**AI 工程面试问答备忘单：覆盖 LLM 到 Agent 的题库**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，面向 AI Engineer、LLM Engineer、MLOps Engineer 等 12 类岗位。内容按主题分节组织：LLM 基础（Transformer、注意力、KV Cache、采样策略）、Prompt Engineering 等，每条问题附对应讲解视频链接。README 声明会持续更新新增问答。纯文档型仓库，无代码与安装步骤。
+由 Outcome School 创始人 Amit Shekhar 维护的面试题集，面向 AI Engineer、LLM Engineer、MLOps 等 12 类岗位，按 LLM 基础、Prompt Engineering 等主题组织题目；每题的答案以外部视频或文章链接形式给出，题目涵盖 Transformer 架构、注意力机制、KV Cache、RLHF/DPO/GRPO、量化与场景式故障排查等，并声明会持续更新新题。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 LLM 基础、Prompt Engineering、微调、量化、MCP、Agent 等主题的问题列表
-- 每条问题附外部讲解视频链接作为答案
-- 面向 12 类 AI 工程相关岗位的备考定位
-- README 声明持续更新
+- 覆盖 LLM Fundamentals 与 Prompt Engineering 等主题的题库组织
+- 每题配套外部视频/文章作为答案出处
+- 包含场景式问题（KV Cache 内存、幻觉、重复输出等）
+- 面向 12 类 AI 工程岗位的备考定位
 
 ## 适用场景
 
-- 准备 AI/LLM 工程师岗位的面试问答
-- 自查对 Transformer、注意力机制、KV Cache 等概念的掌握程度
-- 按主题清单系统梳理 AI 工程知识点
+- 准备 AI Engineer / LLM Engineer 岗位面试
+- 按主题自查 LLM、RAG、Agent 知识盲区
+- 查漏补缺注意力机制与训练对齐相关概念
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: # AI Engineering Interview Questions and Answers
+> L5: > AI Engineering Interview Questions and Answers - Your Cheat Sheet For AI Engineering Interviews
+> L21: ## Table of Contents
 > L55: ### LLM Fundamentals
-> L221: ### Prompt Engineering
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `71e3dc1dd746` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `57f76bc1578b` · [字段定义](../../DATASET.md)*

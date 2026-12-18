@@ -1,6 +1,6 @@
 # TheCoder30ec4/agent-orchestrator-skill
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/TheCoder30ec4/agent-orchestrator-skill) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TheCoder30ec4/agent-orchestrator-skill) · 个人维护
 
 **让 Claude Code 按任务动态组建子代理团队并并行执行的插件**
 

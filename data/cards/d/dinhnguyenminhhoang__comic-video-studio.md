@@ -1,6 +1,6 @@
 # dinhnguyenminhhoang/comic-video-studio
 
-⭐ 3 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dinhnguyenminhhoang/comic-video-studio) · [官网](https://github.com/dinhnguyenminhhoang/comic-video-studio-/releases/latest) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dinhnguyenminhhoang/comic-video-studio) · [官网](https://github.com/dinhnguyenminhhoang/comic-video-studio-/releases/latest) · 个人维护
 
 **给越南语内容创作者：将漫画章节转为完整解说的 YouTube 视频**
 

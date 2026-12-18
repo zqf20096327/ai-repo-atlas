@@ -1,6 +1,6 @@
 # IFCA-Advanced-Computing/frouros
 
-⭐ 263 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/IFCA-Advanced-Computing/frouros) · [官网](https://frouros.readthedocs.io) · 组织维护
+⭐ 263 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/IFCA-Advanced-Computing/frouros) · [官网](https://frouros.readthedocs.io) · 组织维护
 
 **ML 系统漂移检测 Python 库：监测概念漂移与数据漂移**
 

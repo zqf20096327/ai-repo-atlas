@@ -1,6 +1,6 @@
 # GramosoftAI/GcrawlAI
 
-⭐ 59 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GramosoftAI/GcrawlAI) · [官网](https://gcrawlai.com) · 组织维护
+⭐ 60 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GramosoftAI/GcrawlAI) · [官网](https://gcrawlai.com) · 组织维护
 
 **为 LLM/RAG 管道抓取网站并输出干净 Markdown 的爬虫引擎**
 

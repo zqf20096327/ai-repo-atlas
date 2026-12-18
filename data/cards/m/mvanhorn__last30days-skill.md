@@ -1,16 +1,16 @@
 # mvanhorn/last30days-skill
 
-⭐ 85,331 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
+⭐ 85,603 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
-**AI agent 技能：跨 20+ 社交平台搜索近30天热点并合成简报**
+**面向 AI agent 的社交平台聚合搜索技能：生成近30天主题简报**
 
-以 Agent Skills 规范（SKILL.md）分发的社交搜索技能：并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket 等来源，按点赞、浏览、赔率等互动数据打分，由 agent judge 合成一份近30天简报。零配置即可用 Reddit/HN/Polymarket/GitHub，其余来源通过 setup wizard 配置 API key 或浏览器会话解锁；部分来源依赖本地 PATH 上的配套 CLI 工具。通过 Claude Code 插件市场或 npx 安装到 50+ 兼容宿主。
+以 Agent Skill 形式分发的搜索研究工具：并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket、GitHub 等 20+ 来源，按点赞、浏览、市场赔率等真实参与数据打分，再由 AI agent 合成一份简报。零配置即用 Reddit/HN/Polymarket/GitHub，其余来源需用户自备 API key 或浏览器会话，通过首次运行的设置向导解锁。支持 Claude Code 插件市场与 npx 安装，兼容 50+ Agent Skills 宿主。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 并行检索 20+ 来源并按真实用户互动数据打分
-- 零配置：Reddit、HN、Polymarket、GitHub 即刻可用
-- 支持 50+ Agent Skills 宿主（Claude Code、Codex、Cursor 等）
-- 发现模式：输出按增速排序的 5-10 个新兴话题
+- 跨 20+ 社交/数据平台并行搜索并按真实参与度打分
+- AI agent judge 将多源结果合成为单一简报
+- 零配置即用 Reddit/HN/Polymarket/GitHub/专利/招聘页
+- 支持发现模式输出按速度排序的热门话题清单
 
 ## 适用场景
 
-- 重要会议前查某人/某公司最近30天的动态
-- 公司发布产品前了解其招聘与专利信号
-- 调研某话题在 AI 圈的新兴讨论热点
+- 见面前调研某人最近 30 天的动态与社区评价
+- 公司考察：看招聘岗位、专利申请与市场情绪
+- 发现正在升温的 AI 话题并获取后续查询入口
+- 某事件/产品发布后汇集各平台真实反馈
 
 ## 场景标签
 
- · 领域:AI 基础设施/Agent 工具
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is th
-> L29: **Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:**
+> L19: **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
+> L39: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
 > L31: npx skills add mvanhorn/last30days-skill -g
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `615c5177b14f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ac00d5174705` · [字段定义](../../DATASET.md)*

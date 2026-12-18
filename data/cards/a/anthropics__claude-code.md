@@ -1,6 +1,6 @@
 # anthropics/claude-code
 
-⭐ 159,514 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/claude-code) · [官网](https://code.claude.com/docs/en/overview) · 组织维护
+⭐ 159,599 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/anthropics/claude-code) · [官网](https://code.claude.com/docs/en/overview) · 组织维护
 
 **终端里的 agentic 编码工具，用自然语言辅助编码与 git 工作流**
 

@@ -1,6 +1,6 @@
 # BaaRai/ARTEX
 
-⭐ 44,888 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
+⭐ 45,957 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
 
 **自托管多智能体渗透测试平台：规划-执行-证据闭环**
 

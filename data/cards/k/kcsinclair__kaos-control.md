@@ -1,6 +1,6 @@
 # kcsinclair/kaos-control
 
-⭐ 19 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/kcsinclair/kaos-control) · [官网](https://kaos-control.io) · 个人维护
+⭐ 19 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kcsinclair/kaos-control) · [官网](https://kaos-control.io) · 个人维护
 
 **自托管的 Claude Code agent 编排器，按角色门控驱动 SDLC 流程**
 

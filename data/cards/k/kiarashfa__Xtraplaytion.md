@@ -1,6 +1,6 @@
 # kiarashfa/Xtraplaytion
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/kiarashfa/Xtraplaytion) · [官网](https://kiarashfa.github.io/Xtraplaytion/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器内实时观看模型拟合曲线并观察外推失败的教学工具**
 
@@ -11,7 +11,7 @@ Xtraplayation 是一个在浏览器中运行的可视化学习工具：用户输
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

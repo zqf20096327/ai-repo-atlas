@@ -1,6 +1,6 @@
 # Vedantgitbot/booth
 
-⭐ 36 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
 
 **LLM 输出的零依赖校验检查点层，供开发者把关模型响应**
 

@@ -1,10 +1,10 @@
 # laolaoshiren/claude-code-skills-zh
 
-⭐ 945 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
+⭐ 945 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
-**中文开发者的 Claude Code Skills 精选集与原创技能包**
+**面向中文开发者的 Claude Code 技能精选与原创中文技能库**
 
-面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：收录 477+ 个第三方技能，按平台运营、开发效率、内容创作、学术科研、AI Agent、金融/商业、中文专属等场景分类；另含 22 个原创中文技能（skill-translator、zh-code-reviewer、zh-readme、api-tester 等）。安装方式包括 Claude Code 插件市场命令、npx skills 单装、git clone 复制到对应客户端技能目录；同一 SKILL.md 兼容 Codex、Cursor、Gemini CLI、OpenClaw 等工具路径。MIT 许可，持续核验与更新。
+以 awesome-list 形式收录 479+ 个经人工核验的 Claude Code / Codex / Cursor / Gemini CLI 技能资源，按 8 个分类组织（含中文专属、平台运营、开发效率、学术科研等），每条附中文场景说明与星数。仓库另提供 22 个 MIT 许可的原创中文技能（翻译器、代码审查、文档生成、API 测试等），可通过 Claude Code 插件市场一键安装、npx skills 单装或 git clone 手动拷贝到各客户端技能目录，并给出跨工具目录路径对照表与交互式官网检索入口。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 477+ 第三方技能按场景分类，每条附中文说明与限制
-- 22 个原创中文技能，插件市场一条命令安装
-- skill-translator 可将英文 SKILL.md 无损转中文触发版
-- 提供 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 技能目录路径速查表
+- 收录 479+ 人工核验的第三方技能，按 8 大分类组织并标注中文文档情况
+- 提供 22 个仓库独有的 MIT 开源原创中文技能及独立中文详解页
+- 支持 Claude Code 插件市场、npx skills CLI 与 git clone 三种安装方式
+- 给出 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的技能目录路径对照
 
 ## 适用场景
 
-- 为 Claude Code 快速补齐代码审查、测试、重构等技能
-- 查找公众号、小红书、飞书、企微等国内平台相关技能
-- 把英文技能汉化为中文触发版后复用
-- 按需单装一两个技能试用而不污染上下文
+- 为 Claude Code 查找经过核验、带中文说明的现成技能
+- 把英文 SKILL.md 汉化为中文触发版并做 Windows 兼容预检
+- 给提交 PR 前的代码审查接入中文分级报告技能
+- 按公众号/小红书等中文运营场景挑选平台技能
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 477+ | 按场景分类 | 复制即装 | 持续更新
-> L47: **claude-code-skills-zh（Claude Code Skills 中文精选集）** 是面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：**477+** 个
+> L3:  Claude Code Skills 中文精选集 — 面向中文开发者的 AI 编程技能与原创技能库
+> L20: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 479+ | 按场景分类 | 复制即装 | 持续更新
+> L114: 以下技能由本仓库专为中文开发者打磨，开箱即装、全部 MIT 开源，且每个技能都配有独立中文详解页。**首次使用推荐先看这 6 个王牌技能：**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `85e6ec573d75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1891e9e934aa` · [字段定义](../../DATASET.md)*

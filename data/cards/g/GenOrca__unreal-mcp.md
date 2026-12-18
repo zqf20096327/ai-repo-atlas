@@ -1,6 +1,6 @@
 # GenOrca/unreal-mcp
 
-⭐ 154 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/GenOrca/unreal-mcp) · 个人维护
+⭐ 153 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/GenOrca/unreal-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 直接操作虚幻编辑器的服务器**
 

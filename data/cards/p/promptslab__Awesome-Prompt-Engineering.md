@@ -1,10 +1,10 @@
 # promptslab/Awesome-Prompt-Engineering
 
-⭐ 6,492 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/promptslab/Awesome-Prompt-Engineering) · [官网](https://discord.gg/m88xfYMbK6) · 组织维护
+⭐ 6,492 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/promptslab/Awesome-Prompt-Engineering) · [官网](https://discord.gg/m88xfYMbK6) · 组织维护
 
-**提示工程（Prompt Engineering）学习资源策展清单**
+**提示工程资源策展清单：论文、工具、课程与社区汇总**
 
-面向学习与使用大语言模型的开发者与研究者，收录提示工程与上下文工程领域的论文、工具、课程与社区资源。内容按类别组织：综述、自动提示优化、提示压缩、推理技术（CoT/ToT）、上下文学习、多智能体提示、多模态提示、提示注入安全及文本到图像/音乐生成应用等。README 同时提供入门学习路径（免费课程、DAIR.AI 指南、OpenAI/Anthropic 官方文档），并配套一个课程网站。
+手工维护的 Prompt Engineering 与 Context Engineering 资源集合，按论文（综述、提示优化、压缩、推理、上下文学习、Agent 提示、多模态、安全注入等子类）、工具、模型、API、基准、课程与社区分类组织。附新手学习路径（课程、DAIR.AI 指南、OpenAI/Anthropic 官方文档）与配套课程站点。本体为清单而非软件，无安装运行步骤；内容由收录条目构成，持续通过 PR 更新。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 10+ 主题分类的提示工程论文清单（综述、优化、压缩、推理、安全等）
-- 提供新手入门学习路径：课程、指南、厂商官方文档与系统综述
-- 覆盖提示注入攻击与防御的专门文献分类
-- 含文本到图像、音乐/音频生成的提示研究条目
+- 覆盖综述/优化/压缩/推理/多模态/安全等 10+ 论文子类的分类目录
+- 提供新手五步学习路径与官方 provider 文档指引
+- 配套课程站点 promptslab.github.io
+- 接受 PR 持续更新（PRs Welcome）
 
 ## 适用场景
 
-- 系统学习提示工程的基础概念与前沿论文
-- 为 LLM 应用研究查找相关综述与基准
-- 了解提示注入安全与防御的研究进展
+- 系统学习提示工程时按路径查找课程与指南
+- 做提示优化或 CoT 研究时检索相关论文
+- 调研提示注入攻防的安全基准文献
 
 ## 场景标签
 
-`提示工程` `精选清单` `教程课程` · 领域:Agent 开发
+`提示工程` `教程课程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  A hand-curated collection of resources for Prompt Engineering and Context Engineering — covering papers, tools, mod
 > L28: ## Papers
+> L18: New to prompt engineering? Follow this path:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `952d13819b6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `9d3d6ea45273` · [字段定义](../../DATASET.md)*

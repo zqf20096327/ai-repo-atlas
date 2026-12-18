@@ -1,16 +1,16 @@
 # pyg-team/pytorch_geometric
 
-⭐ 24,190 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pyg-team/pytorch_geometric) · [官网](https://pyg.org) · 组织维护
+⭐ 24,192 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pyg-team/pytorch_geometric) · [官网](https://pyg.org) · 组织维护
 
-**基于 PyTorch 的图神经网络库，面向结构化数据**
+**基于 PyTorch 的图神经网络库，面向科研人员训练 GNN**
 
-构建在 PyTorch 之上的库，用于编写和训练图神经网络（GNN），覆盖结构化数据相关应用。收录来自多篇已发表论文的图与不规则结构深度学习方法（几何深度学习）；提供小图与巨型图的 mini-batch 加载器、多 GPU 支持、torch.compile 与 DataPipe 支持、常见基准数据集接口，以及面向任意图、3D 网格与点云的变换。架构分为 engine、storage、operators、models 四层，GNN 层基于 nn.MessagePassing 接口实现，面向机器学习研究者与初学者。
+PyTorch Geometric（PyG）是构建于 PyTorch 之上的库，用于为结构化数据相关的应用编写和训练图神经网络（GNN）。它汇集多篇论文的图与非规则结构深度学习方法，提供小图批量加载器、多 GPU、torch.compile、DataPipe 支持、常见基准数据集接口与变换，覆盖任意图、3D 网格与点云学习。架构分层为 engine/storage/operators/models，GNN 层经 nn.MessagePassing 接口实现。面向机器学习研究者及首次使用 ML 工具包的用户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 通过 MessagePassing 接口实现数十种论文发表的 GNN 层（GCN、GAT、SAGE、GIN 等）
-- 支持大规模图训练：百万级节点图、动态图、异构图，提供多种采样方案
-- 多 GPU、torch.compile、TorchScript 与 DataPipe 支持
-- 10-20 行代码即可完成一个 GNN 模型训练，附带 Colab 笔记本与 OGB 示例
+- 通过 nn.MessagePassing 接口实现大量 GNN 层（GCNConv、GATConv、SAGEConv 等）
+- 支持大规模图学习：百万节点可扩展 GNN、动态图、异构图
+- mini-batch 加载器、多 GPU、torch.compile 与 DataPipe 支持
+- 内置常见基准数据集与创建自定义数据集的接口
 
 ## 适用场景
 
-- 在引文网络等图结构数据上做节点分类等机器学习研究
-- 复现或扩展论文中的图神经网络架构
-- 处理 3D 网格与点云的深度学习任务
-- 在异构图数据上构建预测模型
+- 在引用图等图结构数据上训练图神经网络做分类预测
+- 对 3D 网格或点云做深度学习
+- 在百万节点的大图上训练可扩展 GNN
+- 扩展现有模型实现自定义 GNN 架构做研究
 
 ## 场景标签
 
- · 领域:机器学习/图深度学习
+ · 领域:机器学习/深度学习（图数据）
 
 ## 证据(README 行号)
 
 > L13: **PyG** *(PyTorch Geometric)* is a library built upon PyTorch to easily write and train Graph Neural Networks (GNNs
-> L84: - The PyG **engine** utilizes the powerful PyTorch deep learning framework with full `torch.compile` and TorchScrip
+> L15: It consists of various methods for deep learning on graphs and other irregular structures, also known as *geometric
 > L94: All Graph Neural Network layers are implemented via the **`nn.MessagePassing`** interface.
 
 ## 星数曲线
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `2da1cea7a3dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f85624cc0471` · [字段定义](../../DATASET.md)*

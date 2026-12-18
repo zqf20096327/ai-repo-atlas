@@ -1,6 +1,6 @@
 # Guepard-Corp/qwery-core
 
-⭐ 136 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Guepard-Corp/qwery-core) · [官网](https://agent.qwery.run) · 组织维护
+⭐ 136 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Guepard-Corp/qwery-core) · [官网](https://agent.qwery.run) · 组织维护
 
 **终端里的 AI 数据分析代理：自然语言查询多种数据源**
 

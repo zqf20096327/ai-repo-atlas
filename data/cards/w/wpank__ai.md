@@ -1,6 +1,6 @@
 # wpank/ai
 
-⭐ 12 · Python · 推送 2026-02-10 · [GitHub](https://github.com/wpank/ai) · 个人维护
+⭐ 13 · Python · 推送 2026-02-10 · [GitHub](https://github.com/wpank/ai) · 个人维护
 
 **面向 Claude Code 与 Cursor 的技能/代理/命令策展合集（115+16+48）**
 

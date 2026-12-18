@@ -1,6 +1,6 @@
 # Hash-7777/HashNotch
 
-⭐ 10 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Hash-7777/HashNotch) · 个人维护
+⭐ 11 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Hash-7777/HashNotch) · 个人维护
 
 **MacBook 刘海处显示音乐、系统状态与 AI 用量的面板应用**
 

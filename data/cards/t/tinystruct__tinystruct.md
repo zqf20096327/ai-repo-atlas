@@ -1,6 +1,6 @@
 # tinystruct/tinystruct
 
-⭐ 369 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护
+⭐ 368 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护
 
 **Java Web/CLI 应用框架，支持 AI 集成与插件架构**
 

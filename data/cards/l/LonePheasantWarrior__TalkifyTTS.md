@@ -1,6 +1,6 @@
 # LonePheasantWarrior/TalkifyTTS
 
-⭐ 436 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LonePheasantWarrior/TalkifyTTS) · [官网](https://talkify.private-cloud.site) · 个人维护 · 中文 README
+⭐ 439 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LonePheasantWarrior/TalkifyTTS) · [官网](https://talkify.private-cloud.site) · 个人维护 · 中文 README
 
 **安卓系统级 TTS 引擎：在任意朗读应用中用云端大模型发音**
 

@@ -1,10 +1,10 @@
 # t8y2/dbx
 
-⭐ 33,766 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
+⭐ 33,916 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 组织维护 · 中文 README
 
-**面向开发者的轻量级跨平台数据库管理客户端，内置 AI 与 MCP**
+**面向开发者与DBA的轻量跨平台数据库管理工具，内置AI助手与MCP**
 
-DBX 是一个约 25 MB 的单二进制跨平台数据库客户端，支持 100+ 数据库（MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等）及 Kafka、RocketMQ 等消息队列与中间件控制台。提供桌面端（macOS/Windows/Linux）、Docker/Web 与 CLI 三种形态。AI 部分包括：自然语言生成 SQL、查询解释与优化、SQL 安全检查，以及独立的 Rust MCP Server 供 Claude Code、Cursor 等 AI 编码代理通过已配置连接查询数据库，并支持连接白名单与只读/读写权限模式。插件商店可扩展 S3、Kubernetes、LDAP 等能力。
+约 25 MB 的单二进制数据库客户端，无 JRE/Python/Chromium 依赖，覆盖 MySQL、PostgreSQL、Redis、MongoDB、达梦等 100+ 数据库及 Kafka 等消息队列与中间件控制台。核心功能包括 SQL 编辑器、数据网格、模式工具（ER 图、结构 diff、执行计划）、数据导入/迁移/对比，以及插件商店（Go/TypeScript SDK）。AI 部分提供自然语言生成 SQL、查询解释与优化、AI SQL 安全检查，并独立分发 Rust 实现的 MCP Server 供 AI 编码代理查询数据库。提供桌面端、Docker、Web 与 CLI 形态。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@ DBX 是一个约 25 MB 的单二进制跨平台数据库客户端，支持 100+ 
 
 ## 能力要点
 
-- 单二进制约 25 MB，无 JRE/Python/Chromium 依赖
-- 内置 AI SQL 助手：自然语言生成 SQL、解释、优化与运行前安全检查
-- 独立分发的 Rust MCP Server，供 AI 编码代理查询数据库，带权限模式控制
-- 覆盖 100+ 数据库与消息队列/中间件控制台，支持插件扩展
+- 单二进制约 25 MB，无 JRE/Python/Chromium 运行时
+- 内置 AI SQL 助手：生成/解释/优化 SQL 并带安全检查，支持 Claude、OpenAI、本地模型及 OpenAI 兼容端点
+- 独立分发的 Rust MCP Server，供 Claude Code、Cursor 等 AI 代理复用 DBX 连接查询数据库
+- 支持 100+ 数据库及 Kafka/RocketMQ/RabbitMQ 等消息队列控制台
 
 ## 适用场景
 
 - 用一个工具连接和管理多种数据库与消息队列
-- 用自然语言生成并执行 SQL，由内置安全检查把关
-- 让 Claude Code/Cursor 等 AI 代理通过 MCP 访问已配置的数据库连接
-- Docker 自托管为团队提供 Web 数据库访问
+- 自然语言描述需求直接生成并执行 SQL
+- 让 AI 编码代理通过 MCP 查询已配置的数据库连接
+- 团队通过 Docker/Web 自托管共享数据库访问
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L111:  🪶 25 MB, zero runtime bloat
-> L117:  🔌 MCP: your databases, AI-ready
-> L195: DBX provides a separate Rust-powered MCP server that lets AI coding agents query databases using connections confi
+> L1: 100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.
+> L128:  🤖 AI that lives in your editor
+> L131:  🔌 MCP: your databases, AI-ready
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d3ce6b50566b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `55de15e8dc0f` · [字段定义](../../DATASET.md)*

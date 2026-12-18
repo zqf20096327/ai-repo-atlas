@@ -1,6 +1,6 @@
 # qdrant/qdrant-dotnet
 
-⭐ 233 · C# · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/qdrant/qdrant-dotnet) · 组织维护
+⭐ 233 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/qdrant/qdrant-dotnet) · 组织维护
 
 **Qdrant 向量数据库的 .NET 官方客户端 SDK**
 

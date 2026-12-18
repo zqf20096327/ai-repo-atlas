@@ -1,6 +1,6 @@
 # DannylydST/sorftime-seller-agent
 
-⭐ 56 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com) · 组织维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 组织维护 · 中文 README
 
 **面向电商卖家的 MCP 服务器：让 AI Agent 查询亚马逊等平台数据**
 

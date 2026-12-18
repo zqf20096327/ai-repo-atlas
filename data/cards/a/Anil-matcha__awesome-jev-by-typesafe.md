@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-jev-by-typesafe
 
-⭐ 10 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Anil-matcha/awesome-jev-by-typesafe) · [官网](https://typesafe.ai/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Anil-matcha/awesome-jev-by-typesafe) · [官网](https://typesafe.ai/) · 个人维护 · 中文 README
 
 **面向开发者的 Jev 决策模型用例、模式与示例代码集合**
 

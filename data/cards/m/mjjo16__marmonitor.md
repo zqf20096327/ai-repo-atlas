@@ -1,6 +1,6 @@
 # mjjo16/marmonitor
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mjjo16/marmonitor) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mjjo16/marmonitor) · 个人维护 · 中文 README
 
 **tmux 状态栏监控器：实时追踪 Claude/Codex/Gemini 编码会话**
 

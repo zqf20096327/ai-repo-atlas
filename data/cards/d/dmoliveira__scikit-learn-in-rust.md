@@ -1,6 +1,6 @@
 # dmoliveira/scikit-learn-in-rust
 
-⭐ 105 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dmoliveira/scikit-learn-in-rust) · [官网](https://dmoliveira.github.io/scikit-learn-in-rust/) · 个人维护
+⭐ 106 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dmoliveira/scikit-learn-in-rust) · [官网](https://dmoliveira.github.io/scikit-learn-in-rust/) · 个人维护
 
 **用 Rust 逐步实现 scikit-learn 算法的实验性学习项目**
 

@@ -1,6 +1,6 @@
 # Interlect-ai/interlect
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Interlect-ai/interlect) · [官网](https://interlect.ai) · 组织维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Interlect-ai/interlect) · [官网](https://interlect.ai) · 组织维护
 
 **给投资团队的 AI 分析师：按投资论点筛选与深度分析**
 

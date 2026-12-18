@@ -1,16 +1,16 @@
 # Soodok/Deepseek-Harness-Local-Android
 
-⭐ 629 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Soodok/Deepseek-Harness-Local-Android) · 个人维护 · 中文 README
+⭐ 634 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Soodok/Deepseek-Harness-Local-Android) · 组织维护 · 中文 README
 
-**在 Android 手机免 Root 免 Termux 本地运行 DeepSeek Agent**
+**在 Android 手机免 Root 本地运行 DeepSeek Harness AI agent 的运行时 App**
 
-将 DeepSeek Harness AI agent 以 Android APK 形式本地运行的应用：Node.js 运行时编译为 bionic 原生二进制预置进 APK，免 Root、免 Termux、装完即用；另含自研免 root 用户态 Linux 容器（Alpine/Ubuntu 双 rootfs）以兼容 glibc 程序。扩展中心提供 57 个条目、20 套编译工具链（clang、JDK 17、gradle 等）。Agent 通过 176 条 HTTP 路由接入手机能力：屏幕感知、触控执行、传感器、通知、蓝牙、防火墙等，21 个独立开关逐项授权。不提供 X11/Wayland 桌面，图形结果经本地 HTTP + WebView 预览。
+将 DeepSeek Harness agent 以 Android 原生（bionic）Node.js 运行时打进 APK，提供两条执行路线：原生 bionic 直接运行，以及可选的自研免 root 用户态容器（seccomp+SIGSYS，Alpine/Ubuntu 双 rootfs）。内置 20 套编译工具链（clang、JDK 17、gradle、cmake、rustc、go 等）与 57 条目的扩展中心，并通过 176 条 HTTP 路由、42 条自描述目录项、21 个独立开关把手机能力（无障碍、截图、传感器、通知、控制、个人数据）接入 agent；支持 Shizuku 与 Root 三档身份，Root 模式含 dry-run 默认与关键进程保护。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 原生 bionic 运行时预置进 APK，冷启动 2.3 秒，断网可启动
-- 手机端一键安装 20 套编译工具链（clang/JDK 17/gradle/rustc/go 等）
-- 176 条设备路由 / 42 条目录项 / 21 个独立能力开关接入手机操控
-- 自研 seccomp+SIGSYS 免 root Linux 容器，Alpine 与 Ubuntu 双 rootfs
+- 原生 bionic 运行时与免 root Linux 容器双路线，共用同一引擎与工作区
+- 20 套编译工具链一键安装，支持手机端编译 C/C++、Java/APK 及多语言
+- 176 条设备路由将手机操作能力接入 agent，逐项独立授权开关
+- MCP 工具表从自描述目录自动派生（42 个工具）
 
 ## 适用场景
 
-- 在无电脑场景下让 Agent 编译代码、起开发服务并预览
-- 让 Agent 代为操作手机：点按、读通知、查日历联系人
-- 免 Root 在手机上跑 glibc CLI 工具与完整编译链
+- 在没有电脑的情况下用手机运行 coding agent 编译和调试项目
+- 让 agent 代为操作手机：点按、截图、读通知、查日程
+- 免 Root 在手机上跑 glibc CLI 与 apt/apk 装软件
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` `AI 助手` · 领域:效率与自动化
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d2d902a1e64e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3271be35e681` · [字段定义](../../DATASET.md)*

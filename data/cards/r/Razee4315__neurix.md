@@ -1,6 +1,6 @@
 # Razee4315/neurix
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Razee4315/neurix) · [官网](https://razee4315.github.io/neurix/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Razee4315/neurix) · [官网](https://razee4315.github.io/neurix/) · 个人维护
 
 **手机/桌面离线运行本地大模型的聊天应用**
 

@@ -1,6 +1,6 @@
 # zr9959/auto-xhs
 
-⭐ 38 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/zr9959/auto-xhs) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zr9959/auto-xhs) · 个人维护 · 中文 README
 
 **让云端 AI agent 全自动运营小红书等多平台账号的开源系统**
 

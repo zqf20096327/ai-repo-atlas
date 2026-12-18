@@ -1,6 +1,6 @@
 # PhilipSchmid/textwarden
 
-⭐ 60 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PhilipSchmid/textwarden) · [官网](https://textwarden.io) · 个人维护
+⭐ 61 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PhilipSchmid/textwarden) · [官网](https://textwarden.io) · 个人维护
 
 **macOS 全系统离线语法检查器，本地保护写作隐私**
 

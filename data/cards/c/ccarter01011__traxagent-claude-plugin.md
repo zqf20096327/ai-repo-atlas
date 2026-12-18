@@ -1,6 +1,6 @@
 # ccarter01011/traxagent-claude-plugin
 
-⭐ 247 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向团队的 AI 支出审计：MCP 服务器+Claude Code 插件**
 
@@ -11,7 +11,7 @@ TraxAgent 的只读 MCP 服务器与 Claude Code 插件：每晚汇总 Anthropic
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

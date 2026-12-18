@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/labs-molt
 
-⭐ 1,432 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
+⭐ 1,435 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
 
 **面向研究者的 Hugging Face 原生多轮智能体 RL 训练框架**
 

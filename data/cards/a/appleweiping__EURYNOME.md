@@ -1,6 +1,6 @@
 # appleweiping/EURYNOME
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/appleweiping/EURYNOME) · 个人维护
+⭐ 131 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/appleweiping/EURYNOME) · 个人维护
 
 **仓库级自主编码 Agent 运行时：抑制过拟合补丁与线性轨迹崩塌**
 

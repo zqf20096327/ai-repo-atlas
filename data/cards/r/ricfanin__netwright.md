@@ -1,6 +1,6 @@
 # ricfanin/netwright
 
-⭐ 25 · C# · MIT · 推送 2026-11-01 · [GitHub](https://github.com/ricfanin/netwright) · [官网](https://www.nuget.org/packages/Netwright) · 个人维护
+⭐ 26 · C# · MIT · 推送 2026-11-01 · [GitHub](https://github.com/ricfanin/netwright) · [官网](https://www.nuget.org/packages/Netwright) · 个人维护
 
 **MCP 服务器：让 AI agent 查看并操作 .NET 桌面应用**
 

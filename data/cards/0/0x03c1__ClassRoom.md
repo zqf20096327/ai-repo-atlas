@@ -1,6 +1,6 @@
 # 0x03c1/ClassRoom
 
-⭐ 19 · C · 推送 2026-10-23 · [GitHub](https://github.com/0x03c1/ClassRoom) · 个人维护
+⭐ 18 · C · 推送 2026-10-23 · [GitHub](https://github.com/0x03c1/ClassRoom) · 个人维护
 
 **高校多门课程的授课资料汇编（按学校/课程组织）**
 

@@ -1,6 +1,6 @@
 # dcc123456/browser-copilot
 
-⭐ 61 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
 
 **浏览器 AI 侧边栏助手：对话操控网页并把任务录成可复用工作流**
 

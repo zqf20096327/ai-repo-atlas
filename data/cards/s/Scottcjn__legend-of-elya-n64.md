@@ -1,6 +1,6 @@
 # Scottcjn/legend-of-elya-n64
 
-⭐ 138 · C · MIT · 推送 2026-08-30 · [GitHub](https://github.com/Scottcjn/legend-of-elya-n64) · [官网](https://hackaday.io/project/206401-transformers-on-retro-game-consoles) · 个人维护
+⭐ 137 · C · MIT · 推送 2026-08-30 · [GitHub](https://github.com/Scottcjn/legend-of-elya-n64) · [官网](https://hackaday.io/project/206401-transformers-on-retro-game-consoles) · 个人维护
 
 **在 N64 主机 CPU 上实时运行 transformer 的 AI NPC 游戏 ROM**
 

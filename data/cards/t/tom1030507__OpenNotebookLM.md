@@ -1,6 +1,6 @@
 # tom1030507/OpenNotebookLM
 
-⭐ 146 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tom1030507/OpenNotebookLM) · 个人维护
+⭐ 147 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tom1030507/OpenNotebookLM) · 个人维护
 
 **自托管 NotebookLM 替代品：多源导入+带引用问答**
 

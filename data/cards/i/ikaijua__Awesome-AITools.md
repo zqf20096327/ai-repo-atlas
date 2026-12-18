@@ -1,6 +1,6 @@
 # ikaijua/Awesome-AITools
 
-⭐ 6,448 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/ikaijua/Awesome-AITools) · [官网](https://ikaijua.github.io/Awesome-AITools-Site/) · 个人维护 · 中文 README
+⭐ 6,450 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/ikaijua/Awesome-AITools) · [官网](https://ikaijua.github.io/Awesome-AITools-Site/) · 个人维护 · 中文 README
 
 **AI 工具聚合清单：按分类收录并持续更新条目**
 

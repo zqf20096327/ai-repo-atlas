@@ -1,6 +1,6 @@
 # lujih/webnovel-writer-opencode
 
-⭐ 232 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/lujih/webnovel-writer-opencode) · [官网](https://wnw.cszxorx.dpdns.org) · 个人维护 · 中文 README
+⭐ 232 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/lujih/webnovel-writer-opencode) · [官网](https://wnw.cszxorx.dpdns.org) · 个人维护 · 中文 README
 
 **让网文作者在 OpenCode 中进行 200 万字级长篇连载创作**
 

@@ -1,6 +1,6 @@
 # open-speaker-llm/xiaomi_ai_llm
 
-⭐ 105 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/open-speaker-llm/xiaomi_ai_llm) · 个人维护 · 中文 README
+⭐ 108 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/open-speaker-llm/xiaomi_ai_llm) · 个人维护 · 中文 README
 
 **让旧款小爱音箱直连大模型回答，同时保留小爱原生家电控制**
 

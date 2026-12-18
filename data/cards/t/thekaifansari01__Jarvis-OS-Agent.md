@@ -1,6 +1,6 @@
 # thekaifansari01/Jarvis-OS-Agent
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/thekaifansari01/Jarvis-OS-Agent) · [官网](https://jarvis-os-agent.vercel.app/) · 个人维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/thekaifansari01/Jarvis-OS-Agent) · [官网](https://jarvis-os-agent.vercel.app/) · 个人维护
 
 **Windows 开源自主 AI 助理：语音控制 PC、安卓与通讯应用**
 

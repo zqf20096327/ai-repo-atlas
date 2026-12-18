@@ -1,6 +1,6 @@
 # DepressionCenter/AI-prompt-database
 
-⭐ 18 · CSS · GPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/DepressionCenter/AI-prompt-database) · [官网](https://teamdynamix.umich.edu/TDClient/210/DepressionCenter/KB/Article/10725/Tips-for-using-U-M-Generative-AI-Tools) · 组织维护
+⭐ 19 · CSS · GPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/DepressionCenter/AI-prompt-database) · [官网](https://teamdynamix.umich.edu/TDClient/210/DepressionCenter/KB/Article/10725/Tips-for-using-U-M-Generative-AI-Tools) · 组织维护
 
 **密歇根大学维护的可复用 AI 提示词模板库**
 

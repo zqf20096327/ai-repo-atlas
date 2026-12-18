@@ -1,6 +1,6 @@
 # anovruzov/NeuralGraph
 
-⭐ 84 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anovruzov/NeuralGraph) · [官网](https://myceliclabs.com) · 个人维护
+⭐ 85 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anovruzov/NeuralGraph) · [官网](https://myceliclabs.com) · 个人维护
 
 **本地优先的记忆引擎，为 AI 助手提供可溯源的长期记忆**
 

@@ -1,6 +1,6 @@
 # apisec-inc/AI-Surface
 
-⭐ 148 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/apisec-inc/AI-Surface) · [官网](https://apisec.ai) · 组织维护
+⭐ 150 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/apisec-inc/AI-Surface) · [官网](https://apisec.ai) · 组织维护
 
 **扫描代码库中 AI 攻击面的静态审计 CLI 与 MCP 服务器**
 

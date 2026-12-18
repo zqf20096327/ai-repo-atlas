@@ -1,6 +1,6 @@
 # GalieJJ/accounti
 
-⭐ 14 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GalieJJ/accounti) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GalieJJ/accounti) · 个人维护
 
 **面向德国中小企业的自托管开源会计记账自动化系统**
 

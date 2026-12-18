@@ -1,6 +1,6 @@
 # todoforai/cli
 
-⭐ 125 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/todoforai/cli) · [官网](https://todofor.ai) · 组织维护
+⭐ 129 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/todoforai/cli) · [官网](https://todofor.ai) · 组织维护
 
 **终端内创建并管理 TODOforAI AI 任务的 CLI 工具**
 

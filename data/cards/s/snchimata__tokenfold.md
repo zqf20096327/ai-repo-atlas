@@ -1,6 +1,6 @@
 # snchimata/tokenfold
 
-⭐ 779 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/snchimata/tokenfold) · 个人维护
+⭐ 789 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/snchimata/tokenfold) · 个人维护
 
 **本地可逆压缩 LLM 日志与 JSON 的 CLI/代理，减少上下文 token**
 

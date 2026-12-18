@@ -1,6 +1,6 @@
 # yuvrajangadsingh/brandmd
 
-⭐ 75 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yuvrajangadsingh/brandmd) · [官网](https://www.npmjs.com/package/brandmd) · 个人维护
+⭐ 76 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yuvrajangadsingh/brandmd) · [官网](https://www.npmjs.com/package/brandmd) · 个人维护
 
 **CLI 工具：为 AI 编码代理提取网站设计系统生成 DESIGN.md**
 

@@ -1,6 +1,6 @@
 # sectr-dev/sectr
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sectr-dev/sectr) · [官网](https://sectr.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI agent 前端与计算之间提供会话存储、流式与恢复的协调服务**
 
@@ -11,7 +11,7 @@ Sectr 定位为 agent 前端与计算之间的数据库与协调器：为基于 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

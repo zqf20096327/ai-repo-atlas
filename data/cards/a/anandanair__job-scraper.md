@@ -1,6 +1,6 @@
 # anandanair/job-scraper
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anandanair/job-scraper) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/anandanair/job-scraper) · 个人维护
 
 **自托管求职工具：抓取职位、AI 改写简历并生成 ATS PDF**
 

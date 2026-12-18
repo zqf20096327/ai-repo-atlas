@@ -1,6 +1,6 @@
 # deloist/deloist
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/deloist/deloist) · [官网](https://deloist.com) · 组织维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/deloist/deloist) · [官网](https://deloist.com) · 组织维护
 
 **Windows/Linux 本地优先多 Agent 桌面应用：用自有模型与订阅组建 AI 团队**
 

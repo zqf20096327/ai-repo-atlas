@@ -1,10 +1,10 @@
 # AgileRL/AgileRL
 
-⭐ 976 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AgileRL/AgileRL) · [官网](https://agilerl.com) · 组织维护
+⭐ 976 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AgileRL/AgileRL) · [官网](https://agilerl.com) · 组织维护
 
-**终端里训练并部署专用 LLM agent 的 CLI 与 SDK**
+**给开发者的 LLM 后训练平台 CLI/SDK：训练并部署专用 agent**
 
-agilerl 是 Arena 后训练平台的命令行工具与 Python SDK：通过 YAML manifest 提交监督微调、偏好调优、蒸馏与单/多轮强化学习任务，平台自动配置训练规模，训练后的 agent 可部署为推理服务。支持上传自有数据集与环境（遵循 OpenEnv reset/step API），提供显存预估、环境校验、实验追踪等 CLI 命令，并可注册自有集群或通过 Snowflake 原生应用训练。支持 Python 3.10–3.14，Apache 2.0 许可。
+agilerl 是 AgileRL 后训练平台 Arena 的命令行工具与 Python SDK。Arena 将开源权重 LLM/VLM 训练成任务专用 agent，覆盖监督微调、偏好调优、教师模型蒸馏及单轮/多轮强化学习，并提供推理服务。用户上传自有数据集或以 Python 代码上传强化学习环境（兼容 OpenEnv reset/step API，可转换 gym 风格环境）；平台自动决定训练超参与算力配置，可用平台 GPU 或自有集群。以 agent 为工作单元，一个 URL 管理密钥、数据集、训练与评估，支持部署版本提升与回滚。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ agilerl 是 Arena 后训练平台的命令行工具与 Python SDK：通过 YAML 
 
 ## 能力要点
 
-- arena experiments submit 以 YAML manifest 提交实验，实验即代码
-- arena memory estimate 在启动前预估显存占用与最长可训练上下文
-- 支持 OpenEnv reset/step API 环境，并可转换 gym 风格环境
-- 提供 Python SDK（ArenaClient）用于脚本、notebook 与 CI
+- CLI 与 Python SDK（ArenaClient）两种接入方式，训练清单每个字段均可作为命令行 flag，支持 --dry-run 预检
+- 支持 supervised、preference、distillation、reinforcement 四类训练，平台自动选择超参数与训练配置
+- 兼容 OpenEnv reset/step API 的任意环境，自动转换 gym 风格环境
+- 同一 URL 下完成 serve、evaluate、promote/roll back，支持自有集群（arena targets）
 
 ## 适用场景
 
-- 把开源权重 LLM 微调成特定任务的 agent 并部署推理
-- 训练前预估显存，判断任务能否在自己的 GPU 上运行
-- 用自有对话数据（含工具调用）做监督微调或强化学习
+- 把开源权重 LLM 用自有对话数据做 SFT/DPO 训成领域客服 agent
+- 上传 Python 强化学习环境做多轮 agentic RL 训练
+- 在自有云集群上运行训练、评估与专属推理服务
+- 在脚本/Notebook/CI 中通过 SDK 调用训练与部署流程
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ agilerl 是 Arena 后训练平台的命令行工具与 Python SDK：通过 YAML 
 
 > L5: `agilerl` is the command-line tool and Python SDK for Arena, AgileRL's post-training platform.
 > L9: Arena turns open-weight LLMs and VLMs into task-specific agents. It covers supervised fine-tuning, preference tuning
+> L25: - **A Python SDK.** Use `from agilerl import ArenaClient` in scripts, notebooks and CI.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `6739b010a247` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c34432991432` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # hugohe3/ppt-master
 
-⭐ 85,314 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
+⭐ 85,498 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
 
-**让 AI 把文档或主题生成原生可编辑的 PowerPoint 演示文稿**
+**让 AI 从文档或主题生成本地可编辑的 PowerPoint 幻灯片**
 
-以工作流（skill）形式运行于任何具备 agent 能力的 AI 工具中的本地管线：接收主题或源文件（PDF、DOCX、网页等），在本地完成分析、结构与逐页设计，生成原生可编辑的 .pptx，含幻灯片母版、原生形状、数据驱动的图表与表格、切换与动画，并支持从演讲者备注生成旁白音频、从参考材料提炼可复用模板。作者为财务背景个人开发者；仅依赖 Python 3.10–3.14 与 requirements.txt，数据默认留在本地，token 成本由用户自付，高 token 消耗是其声明的设计权衡。
+以 Python 工具包形式运行于具备 agent 能力的 AI 工具（如 Claude Code、Cursor）内部：用户提供主题或源文件（PDF、DOCX、网页等），AI 在本地完成分析、排版与导出，生成含母版、原生形状、Excel 数据图表和表格、切换动画及旁白配音的 .pptx。数据默认留在本机，仅 AI 模型调用及可选的搜索、图像、语音服务走外部。安装仅需 Python 3.10–3.14 与 requirements.txt，无需编程。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 生成真实 PowerPoint 对象模型的原生形状、母版与数据图表
-- 从演讲者备注生成音频旁白
-- 支持用户自有 .pptx 模板并保留原设计填充新内容
-- 在任意 agent 型 AI 工具（Claude Code、Gemini CLI、Cursor 等）内运行
+- 生成保留 PowerPoint 原生对象模型的 .pptx（母版/形状/图表/表格）
+- 支持从自有 .pptx 模板填充内容并保留设计
+- 本地 Python 工具计算 39 种信息图布局并测量中英文文本
+- 除模型调用外整条流水线在本机运行，无平台绑定
 
 ## 适用场景
 
-- 把论文或报告 PDF 一句话转成可继续编辑的演示文稿
-- 按公司自有 .pptx 模板批量填充新内容
-- 为成稿添加原生切换、动画与旁白
+- 把 PDF 或 Word 文档转成可在 PowerPoint 中继续编辑的幻灯片
+- 按自有品牌模板批量生成汇报用 PPT
+- 为成稿演示文稿添加原生切换、动画和旁白配音
 
 ## 场景标签
 
- · 领域:办公自动化/演示文稿生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L45: > **Editable is already table stakes — what sets PPT Master apart is native depth.** It delivers a real PowerPoint:
-> L70: In practice, it runs as a workflow ("skill") inside any agent-capable AI tool: ask in chat — "make a deck from this
-> L126: **All you need to install is Python 3.10–3.14.** Everything else comes with one line — `pip install -r requirement
+> L80: In practice, it runs as a workflow ("skill") inside any agent-capable AI tool: ask in chat — "make a deck from this
+> L136: **All you need to install is Python 3.10–3.14.** Everything else comes with one line — `pip install -r requirement
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7676ea1c9456` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0454f51b6d5d` · [字段定义](../../DATASET.md)*

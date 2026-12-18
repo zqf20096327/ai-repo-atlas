@@ -1,6 +1,6 @@
 # NVIDIA/raft
 
-⭐ 1,059 · Cuda · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NVIDIA/raft) · [官网](https://docs.nvidia.com/raft/) · 组织维护
+⭐ 1,059 · Cuda · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/raft) · [官网](https://docs.nvidia.com/raft/) · 组织维护
 
 **给开发者提供 CUDA 加速的机器学习与信息检索基础算法库**
 

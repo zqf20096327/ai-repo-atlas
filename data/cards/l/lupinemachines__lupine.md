@@ -1,6 +1,6 @@
 # lupinemachines/lupine
 
-⭐ 2,484 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lupinemachines/lupine) · [官网](https://lupine.sh) · 组织维护
+⭐ 2,483 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lupinemachines/lupine) · [官网](https://lupine.sh) · 组织维护
 
 **GPU over IP 桥：让无 GPU 机器挂载远端 GPU**
 

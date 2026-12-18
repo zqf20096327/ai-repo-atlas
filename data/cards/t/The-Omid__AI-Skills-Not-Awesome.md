@@ -1,6 +1,6 @@
 # The-Omid/AI-Skills-Not-Awesome
 
-⭐ 49 · JavaScript · 推送 2026-11-15 · [GitHub](https://github.com/The-Omid/AI-Skills-Not-Awesome) · 个人维护
+⭐ 49 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/The-Omid/AI-Skills-Not-Awesome) · 个人维护
 
 **面向 LLM 助手的 16 个系统提示词技能集合**
 

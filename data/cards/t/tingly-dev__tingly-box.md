@@ -1,6 +1,6 @@
 # tingly-dev/tingly-box
 
-⭐ 392 · Go · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
+⭐ 392 · Go · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
 
 **团队共享的 LLM 网关：统一接入任意 Agent 与模型**
 

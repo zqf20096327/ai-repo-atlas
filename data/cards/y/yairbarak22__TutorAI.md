@@ -1,6 +1,6 @@
 # yairbarak22/TutorAI
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yairbarak22/TutorAI) · [官网](https://yairbarak22.github.io/TutorAI/) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yairbarak22/TutorAI) · [官网](https://yairbarak22.github.io/TutorAI/) · 个人维护
 
 **大学生本地优先学习伴侣：概念图、掌握度追踪与苏格拉底式辅导**
 

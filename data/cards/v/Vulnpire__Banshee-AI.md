@@ -1,6 +1,6 @@
 # Vulnpire/Banshee-AI
 
-⭐ 10 · Go · MIT · 推送 2026-03-08 · [GitHub](https://github.com/Vulnpire/Banshee-AI) · [官网](https://vulnpire.github.io/Banshee-AI/) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-03-08 · [GitHub](https://github.com/Vulnpire/Banshee-AI) · [官网](https://vulnpire.github.io/Banshee-AI/) · 个人维护
 
 **面向安全研究者的 AI 辅助搜索引擎 dorking/OSINT 工具**
 

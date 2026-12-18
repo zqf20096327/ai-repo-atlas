@@ -1,6 +1,6 @@
 # januspluto/ComfyUI-Krea2-Regional
 
-⭐ 21 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/januspluto/ComfyUI-Krea2-Regional) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/januspluto/ComfyUI-Krea2-Regional) · 个人维护
 
 **ComfyUI 的 Krea 2 区域提示与区域 LoRA 自定义节点包**
 

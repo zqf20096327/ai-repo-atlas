@@ -1,6 +1,6 @@
 # visoire/workcraft
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护
 
 **本地优先的统一工作区，内置可私有的 AI 助手**
 

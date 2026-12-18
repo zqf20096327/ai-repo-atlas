@@ -1,6 +1,6 @@
 # lucidrains/mimic-video
 
-⭐ 125 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/lucidrains/mimic-video) · 个人维护
+⭐ 125 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucidrains/mimic-video) · 个人维护
 
 **Mimic-Video 机器人控制模型实现：视频生成动作**
 

@@ -1,10 +1,10 @@
 # areal-project/AReaL
 
-⭐ 5,975 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/areal-project/AReaL) · [官网](https://areal-ai.io) · 组织维护 · 中文 README
+⭐ 5,978 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/areal-project/AReaL) · [官网](https://areal-ai.io) · 组织维护 · 中文 README
 
-**面向 LLM Agent 应用的强化学习训练基础设施**
+**面向 LLM Agent 应用的异步强化学习训练系统**
 
-AReaL 是一个面向 Agent 应用的异步强化学习训练系统，连接基础模型训练与现代 Agent 应用。采用全异步 RL 训练范式，2.0 版本重构为微服务架构，包含独立的训练、推理、Agent 与权重更新服务。支持 GRPO/PPO/DAPO/DPO 等多种算法，提供数学推理、编码 Agent、客服 Agent、VLM 等示例。训练后端支持 Megatron 与 PyTorch FSDP/Archon，推理后端支持 vLLM 与 SGLang。提供 AReaL-lite 轻量版用于快速原型。支持 Ray 集群与华为昇腾 NPU。
+AReaL 是一个大规模异步强化学习系统，连接基础模型训练与 Agent 类应用，定位为面向开发者和研究者的 RL 基础设施。采用全异步训练范式，2.0 版本重构为微服务架构，划分训练、推理、Agent 与权重更新服务。支持 GRPO/PPO/DAPO/DPO/SFT 等 16 种算法，Qwen 等模型家族与 Megatron/FSDP 训练后端及 vLLM/SGLang 推理后端。通过替换 base_url 即可接入黑盒 Agent 应用；提供轻量版 AReaL-lite 与 Huawei Ascend NPU 分支。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AReaL 是一个面向 Agent 应用的异步强化学习训练系统，连接基�
 
 ## 能力要点
 
-- 全异步 RL 训练范式，2.0 版采用微服务架构（训练/推理/Agent/权重更新独立服务）
-- 内置多种 RL 算法（GRPO、PPO、DAPO、DPO、REINFORCE++ 等）的文档与示例配置
-- 训练后端 Megatron/FSDP/Archon，推理后端 vLLM/SGLang
-- 通过替换 base_url 即可接入黑盒 Agent 应用，提供 AReaL-lite 轻量版
+- 全异步 RL 训练范式，支持 16 种算法（GRPO/PPO/DAPO/DPO/SFT 等）
+- 黑盒 Agent 应用接入：替换 base_url 即可，无需改代码
+- 支持 Megatron/FSDP/Archon 训练后端与 vLLM/SGLang 推理后端
+- 提供 AReaL-lite 轻量版与 Huawei Ascend NPU 支持分支
 
 ## 适用场景
 
-- 为数学推理、编码等任务对 LLM 做 RL 后训练
-- 在自有 Agent 应用上做在线 RL 训练而无需改代码
-- 在 Ray 集群或多节点 GPU 环境训练推理/Agent 模型
-- 在华为昇腾 NPU 设备上运行 RL 训练
+- 训练数学推理、代码生成、搜索类 Agent 模型
+- 将现有 agentic 框架接入 RL 训练流程
+- 在 Ray 集群或云环境（SkyPilot/GCP/AWS）上运行大规模 RL 实验
+- 进行 RLHF 奖励建模与 VLM 视觉推理训练
 
 ## 场景标签
 
-`强化学习` `模型训练` · 领域:训练与推理
+`模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: **AReaL** is a reinforcement learning (RL) infrastructure designed to bridge foundation
-> L12: Built on a **fully asynchronous RL training paradigm**, AReaL is optimized for
 > L16: AReaL’s mission is to make building AI agents **accessible, efficient, and
+> L36: **\[2026/07/01\]** 🎉 We release **AReaL 2.0**, a major architectural milestone. This
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `33de2626f655` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `99ad5388b0f6` · [字段定义](../../DATASET.md)*

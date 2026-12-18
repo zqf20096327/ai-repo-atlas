@@ -1,6 +1,6 @@
 # Hector-xue/ivyea-translate
 
-⭐ 14 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Hector-xue/ivyea-translate) · [官网](https://translate.ivyea.com) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Hector-xue/ivyea-translate) · [官网](https://translate.ivyea.com) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 翻译工具：划词/截图/反向写作三合一**
 

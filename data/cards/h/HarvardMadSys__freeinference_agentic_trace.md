@@ -1,6 +1,6 @@
 # HarvardMadSys/freeinference_agentic_trace
 
-⭐ 22 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HarvardMadSys/freeinference_agentic_trace) · [官网](https://agent-traces.freeinference.org/) · 组织维护
+⭐ 24 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HarvardMadSys/freeinference_agentic_trace) · [官网](https://agent-traces.freeinference.org/) · 组织维护
 
 **人类驱动 Agent 工作负载的大规模追踪数据集与论文复现工件**
 

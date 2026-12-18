@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-dsh-plugin
 
-⭐ 20 · Python · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/awesome-dsh-plugin) · 个人维护 · 中文 README
+⭐ 21 · Python · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/awesome-dsh-plugin) · 个人维护 · 中文 README
 
 **DeepSeek Harness 社区插件策展清单，按类别一行一述**
 

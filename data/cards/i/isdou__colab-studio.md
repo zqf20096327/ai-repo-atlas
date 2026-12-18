@@ -1,6 +1,6 @@
 # isdou/colab-studio
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/isdou/colab-studio) · [官网](https://colab.isdou.dev/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/isdou/colab-studio) · [官网](https://colab.isdou.dev/) · 个人维护 · 中文 README
 
 **macOS 桌面端 Google Colab 图形化工作台：零代码运行 18 个 AI 任务**
 

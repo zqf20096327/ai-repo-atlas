@@ -1,6 +1,6 @@
 # DingyangLyu/MatOS
 
-⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/DingyangLyu/MatOS) · [官网](https://github.com/bjzgcai) · 组织维护 · 中文 README
+⭐ 50 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/DingyangLyu/MatOS) · [官网](https://github.com/bjzgcai) · 组织维护 · 中文 README
 
 **材料科研的 agent 操作系统：组合科学资产执行可核查研究工作流**
 

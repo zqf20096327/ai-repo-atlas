@@ -1,10 +1,10 @@
 # openclaw/openclaw
 
-⭐ 396,361 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openclaw/openclaw) · [官网](https://openclaw.ai) · 组织维护
+⭐ 396,403 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openclaw/openclaw) · [官网](https://openclaw.ai) · 组织维护
 
-**自托管开源 AI 助手：在自己设备上接入聊天渠道运行**
+**运行在自有设备上的开源 AI 助手，接入常用聊天渠道**
 
-开源 AI 助手，运行在用户自己的设备上，通过 Gateway 连接 Discord、iMessage、Slack、Teams、Telegram、WhatsApp 等 20+ 聊天渠道，并提供 macOS/iOS/Android/Windows/Linux 原生应用。状态、记忆与凭证存放在用户本地硬件；模型与 agent harness（Claude、Codex、本地模型）以可插拔方式接入。Gateway 为本地控制平面，管理会话、工具、事件与渠道连接，支持个人或多人共享部署。由 OpenClaw Foundation（独立 501(c)(3)）维护，无付费层与托管服务；默认开启每日更新检查，可配置关闭遥测。
+开源 AI 助手框架，Gateway 作为本地控制面管理会话、工具、事件与频道连接，接入 Discord、iMessage、Slack、Teams、Telegram、WhatsApp 等 20+ 消息服务，并提供 macOS/iOS/Android/Windows/Linux 原生应用。状态、记忆与凭据保存在用户自己的硬件上；模型与 agent harness（Claude、Codex、本地模型）以可替换插件形式接入。默认开启每日更新检查，可通过配置关闭更新遥测。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 接入 20+ 聊天渠道与五平台原生应用
-- 本地 Gateway 控制平面，状态/记忆/凭证留在用户硬件
-- 模型与 agent harness 以可替换插件接入（含本地模型）
-- 支持沙箱、发件人配对等安全机制
+- Gateway 本地控制面：会话、工具、事件与频道连接管理
+- 接入 20+ 消息渠道并提供多平台原生应用
+- 模型与 agent harness 以插件形式可替换
+- 状态、记忆与凭据存于用户自有硬件
 
 ## 适用场景
 
-- 在自有设备上运行不依赖托管服务的个人 AI 助手
-- 让助手出现在 WhatsApp/Telegram/Discord 等日常聊天工具里
-- 一台笔记本个人使用或多用户共享同一个助手实例
+- 在自有电脑上运行个人 AI 助手并通过聊天软件对话
+- 让助手在多人共享环境作为 shared multiplayer claw 运行
+- 配置本地模型作为后端的自托管助手
 
 ## 场景标签
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `709776ee4a4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7bba58774bba` · [字段定义](../../DATASET.md)*

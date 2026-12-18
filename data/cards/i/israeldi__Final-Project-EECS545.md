@@ -1,6 +1,6 @@
 # israeldi/Final-Project-EECS545
 
-⭐ 79 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/israeldi/Final-Project-EECS545) · [官网](https://israeldi.github.io/projects/pairs-trading-machine-learning/) · 个人维护
+⭐ 80 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/israeldi/Final-Project-EECS545) · [官网](https://israeldi.github.io/projects/pairs-trading-machine-learning/) · 个人维护
 
 **密歇根大学 EECS 545 配对交易课程项目的报告与笔记本存档**
 

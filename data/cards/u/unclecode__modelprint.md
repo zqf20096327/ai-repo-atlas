@@ -1,6 +1,6 @@
 # unclecode/modelprint
 
-⭐ 139 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/unclecode/modelprint) · 个人维护
+⭐ 140 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/unclecode/modelprint) · 个人维护
 
 **在浏览器中对 OpenAI 兼容端点做指纹探测，核验 API 背后模型**
 

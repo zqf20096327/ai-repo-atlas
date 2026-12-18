@@ -1,6 +1,6 @@
 # engrshoaibh/owasp-security-audit-skill
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/engrshoaibh/owasp-security-audit-skill) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/engrshoaibh/owasp-security-audit-skill) · 个人维护
 
 **供 AI 编码代理执行的 OWASP 安全审计技能与漏洞扫描工具集**
 

@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M2.7
 
-⭐ 369 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.7) · 组织维护
+⭐ 370 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.7) · 组织维护
 
 **MiniMax 开源的 Agent/编程任务大语言模型 M2.7**
 

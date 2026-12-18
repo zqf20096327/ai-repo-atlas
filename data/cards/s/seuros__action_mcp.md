@@ -1,6 +1,6 @@
 # seuros/action_mcp
 
-⭐ 125 · Ruby · MIT · 推送 2026-12-17 · [GitHub](https://github.com/seuros/action_mcp) · 组织维护
+⭐ 128 · Ruby · MIT · 推送 2026-12-18 · [GitHub](https://github.com/seuros/action_mcp) · 组织维护
 
 **为 Rails 应用添加 MCP 协议服务器能力的 Engine**
 

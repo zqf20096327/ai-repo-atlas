@@ -1,6 +1,6 @@
 # adenaufal/anti-slop-writing
 
-⭐ 154 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/adenaufal/anti-slop-writing) · 个人维护
+⭐ 155 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/adenaufal/anti-slop-writing) · 个人维护
 
 **消除 AI 写作风格痕迹的可复用提示词指南**
 

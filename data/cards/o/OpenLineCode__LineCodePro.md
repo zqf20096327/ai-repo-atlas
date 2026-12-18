@@ -1,6 +1,6 @@
 # OpenLineCode/LineCodePro
 
-⭐ 121 · Java · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/OpenLineCode/LineCodePro) · 个人维护 · 中文 README
+⭐ 122 · Java · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/OpenLineCode/LineCodePro) · 个人维护 · 中文 README
 
 **装进口袋的 Android AI 编程工作台**
 

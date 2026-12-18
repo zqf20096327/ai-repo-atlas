@@ -1,6 +1,6 @@
 # yohasebe/wp2txt
 
-⭐ 196 · Ruby · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yohasebe/wp2txt) · 个人维护
+⭐ 197 · Ruby · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yohasebe/wp2txt) · 个人维护
 
 **从 Wikipedia dump 提取纯文本与分类数据的命令行语料工具**
 

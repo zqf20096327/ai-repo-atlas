@@ -1,6 +1,6 @@
 # BrightRaider/universal-gpu-unlock
 
-⭐ 122 · C · GPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/BrightRaider/universal-gpu-unlock) · [官网](https://www.igorslab.de/community/threads/community-projekt-universal-1-klick-uefi-booter-ada-4090-rate-limiter-unlock-40-tensor-compute-212-tflops-%E2%80%93-ram-only-kein-vbios-flash.15158/) · 个人维护 · 中文 README
+⭐ 125 · C · GPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/BrightRaider/universal-gpu-unlock) · [官网](https://www.igorslab.de/community/threads/community-projekt-universal-1-klick-uefi-booter-ada-4090-rate-limiter-unlock-40-tensor-compute-212-tflops-%E2%80%93-ram-only-kein-vbios-flash.15158/) · 个人维护 · 中文 README
 
 **RTX 20/30/40 显卡的 UEFI 开机前 Tensor 速率解锁工具**
 

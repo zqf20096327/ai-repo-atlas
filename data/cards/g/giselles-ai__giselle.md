@@ -1,6 +1,6 @@
 # giselles-ai/giselle
 
-⭐ 563 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/giselles-ai/giselle) · [官网](https://giselles.ai) · 组织维护
+⭐ 564 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/giselles-ai/giselle) · [官网](https://giselles.ai) · 组织维护
 
 **开源 AI agent 工作流构建工具，支持本地/自托管运行**
 

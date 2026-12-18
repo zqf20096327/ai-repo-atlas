@@ -1,6 +1,6 @@
 # yuchanns/copilot-openai-api
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/yuchanns/copilot-openai-api) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/yuchanns/copilot-openai-api) · 个人维护
 
 **把 GitHub Copilot 能力转为 OpenAI 兼容 API 的 FastAPI 代理服务**
 

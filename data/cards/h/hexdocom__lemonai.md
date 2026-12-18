@@ -1,6 +1,6 @@
 # hexdocom/lemonai
 
-⭐ 1,575 · JavaScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/hexdocom/lemonai) · [官网](https://lemonai.cc) · 组织维护 · 中文 README
+⭐ 1,576 · JavaScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/hexdocom/lemonai) · [官网](https://lemonai.cc) · 组织维护 · 中文 README
 
 **本地全栈通用 AI Agent，可替代 Manus/Genspark 类平台**
 

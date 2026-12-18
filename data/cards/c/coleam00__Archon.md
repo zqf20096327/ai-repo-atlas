@@ -1,10 +1,10 @@
 # coleam00/Archon
 
-⭐ 24,135 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/coleam00/Archon) · [官网](https://archon.diy) · 个人维护
+⭐ 24,147 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/coleam00/Archon) · [官网](https://archon.diy) · 个人维护
 
-**AI 编码工作流编排工具：用 YAML 固化流程并运行编码代理**
+**给 AI 编码流程构建可复用 YAML 工作流的运行引擎**
 
-一个面向 AI 编码的 harness/factory 构建工具：用户以 YAML 描述工作流图（节点可为 agent 提示、bash 命令、脚本、循环、人工等待或子工作流），Archon 负责运行，代理在各步骤内提供判断。内置 SDLC 工作流包覆盖从 issue 到合并 PR 的流程，含构建队列、合并队列、审批门与事件日志。自托管运行，默认 SQLite、可选 PostgreSQL。自身不替代编码代理，而是通过各代理的 CLI/SDK 运行 Claude Code、Codex 和 Pi，使用用户已有的账号。
+Archon 是一个开源的 AI 编码 harness 构建器：用户以 YAML 描述工作流（节点可为 agent 提示、bash 命令、脚本、循环、人工等待），引擎通过既有编码 agent 的 CLI/SDK（Claude Code、Codex、Pi）执行，自带 SDLC 工作流包实现从 issue 到合并 PR 的流程。内置队列、人工决策点（attention item）、事件日志与费用记录，数据存于本地 SQLite/PostgreSQL。MIT 许可，支持 macOS/Linux/Windows 安装脚本、Homebrew、源码与 Docker 部署，提供 CLI 与 Web 控制台，可接入 Slack 与 GitHub。
 
 ## 筛选速览
 
@@ -13,10 +13,10 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,25 +27,26 @@
 
 ## 能力要点
 
-- YAML 工作流图编排 agent/脚本/人工决策节点
-- 审批门、完整事件日志与每次运行的成本记录存于自有数据库
-- 插件体系：工作流包、Provider、Forge、Chat 四类，GitHub 作为插件注册表
-- 每次运行默认获得独立 git worktree，可多运行并行
+- YAML 图结构工作流引擎，支持 agent/脚本/循环/人工审批节点
+- 以插件方式接入 Claude Code、Codex、Pi 等 agent 运行时
+- 每次运行留存事件日志、转录与费用记录，SQLite/PostgreSQL 自托管
+- 插件以 GitHub 为注册中心，archon plugin add 安装
 
 ## 适用场景
 
-- 把团队的规划-实现-审查-提交流程固化为可重复的工作流
-- issue 自动流转到待合并 PR，人工只处理需要决策的事项
-- 将非编码流程（内容生产、研究、运维）写成工作流由代理执行
+- 把团队编码流程固化为可复用的工作流
+- 让 AI agent 在审批门控下从 issue 走到合并 PR
+- 将内容生产、调研、运维等流程纳入同一工作流引擎
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: Archon is a factory builder. You describe how work should get done as YAML workflows, and Archon runs them with AI 
 > L27: - **Your agents, your subscriptions.** Archon is not another coding agent. It runs Claude Code, Codex and Pi throug
+> L82: |Provider|An agent runtime|Claude Code, Codex, Pi|
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7c2c46ce8ec9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `43374e81b578` · [字段定义](../../DATASET.md)*

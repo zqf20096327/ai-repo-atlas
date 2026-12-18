@@ -1,6 +1,6 @@
 # FennelFetish/qapyq
 
-⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
+⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
 
 **大型图像/视频数据集的 AI 辅助整理工具，服务 LoRA 训练**
 

@@ -1,10 +1,10 @@
 # khoj-ai/khoj
 
-⭐ 38,466 · Python · AGPL-3.0 · 推送 2026-08-02 · [GitHub](https://github.com/khoj-ai/khoj) · [官网](https://khoj.dev) · 组织维护
+⭐ 38,484 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/khoj-ai/khoj) · [官网](https://khoj.dev) · 组织维护
 
-**自托管的个人 AI 第二大脑：检索文档与网络、构建自定义 agent**
+**自托管的个人 AI 第二大脑：问答、定制 agent 与自动化研究**
 
-Khoj 是一个可自托管的个人 AI 应用，支持接入本地或在线 LLM，从互联网和本地文档（PDF、Markdown、Notion、Word、org-mode 等）中检索并回答问题；可创建带有自定义知识、persona、聊天模型与工具的 agent，支持定时自动化研究与通知。可通过浏览器、Obsidian、Emacs、桌面、手机或 WhatsApp 访问，提供云端版本供免安装使用，另有面向企业的云/本地/混合部署形态。
+Khoj 是面向个人的 AI 应用，可从本地单机扩展到云端企业部署。核心机制：接入本地或在线 LLM（llama3、qwen、gpt、claude 等），对互联网与用户文档（PDF、Markdown、Notion、org-mode 等）做检索问答，支持创建带自定义知识库、人设与工具的 agent，并可安排自动化研究与通知。客户端覆盖浏览器、Obsidian、Emacs、桌面、手机与 WhatsApp，提供语义搜索、图像生成与语音对话。可自托管，也可直接使用官方云服务；企业版提供云/本地/混合部署。
 
 ## 筛选速览
 
@@ -25,26 +25,26 @@ Khoj 是一个可自托管的个人 AI 应用，支持接入本地或在线 LLM�
 
 ## 能力要点
 
-- 支持 llama3、qwen、mistral、gpt、claude、gemini、deepseek 等本地或在线 LLM
-- 读取 PDF、Markdown、Notion、Word、org-mode 等多种文档并做语义搜索
-- 创建自定义知识、persona、模型与工具的 agent，支持自动化研究任务
-- 支持自托管，也提供云端直接使用入口
+- 接入本地或在线 LLM（llama3、qwen、gpt、claude、gemini、deepseek 等）
+- 检索互联网与本地文档（PDF、Markdown、Notion、Word、org-mode 等）
+- 创建带自定义知识、人设、模型与工具的 agent
+- 语义搜索、图像生成、语音对话与定时自动化任务
 
 ## 适用场景
 
-- 在 Obsidian/Emacs 中对个人笔记与文档提问
-- 自托管私有 AI 助手并接入本地模型
-- 让 agent 定时执行研究并推送通知
+- 把个人文档和笔记变成可问答的知识库
+- 搭建带专属知识与工具的自定义 AI agent
+- 自动化重复性的资料调研并接收通知
+- 在 Obsidian/Emacs 等工具内直接对话查询
 
 ## 场景标签
 
-`AI 助手` `RAG` `图像生成` · 领域:对话与助手
+`AI 助手` `文档问答` `RAG` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L28: Khoj is a personal AI app to extend your capabilities. It smoothly scales up from an on-device personal AI to a clo
-> L30: - Chat with any local or online LLM (e.g llama3, qwen, gemma, mistral, gpt, claude, gemini, deepseek).
-> L37: - Khoj is open-source, self-hostable. Always.
+> L33: - Create agents with custom knowledge, persona, chat model and tools to take on any role.
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `c0e986472ac6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a00a959686d5` · [字段定义](../../DATASET.md)*

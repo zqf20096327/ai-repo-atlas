@@ -1,6 +1,6 @@
 # yushui2022/Moltskin-Browser
 
-⭐ 86 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
+⭐ 100 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
 
 **面向多账号管理与 AI Agent 的开源反指纹浏览器**
 

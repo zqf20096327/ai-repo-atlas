@@ -1,6 +1,6 @@
 # lfnovo/esperanto
 
-⭐ 230 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护 · 中文 README
+⭐ 230 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护 · 中文 README
 
 **统一多种 AI 模型服务商接口的轻量 Python 库**
 

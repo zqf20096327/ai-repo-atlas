@@ -1,6 +1,6 @@
 # gravion-ux/TRISHUL
 
-⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gravion-ux/TRISHUL) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gravion-ux/TRISHUL) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向授权安全测试者的 AI 驱动漏洞扫描平台**
 

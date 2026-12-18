@@ -1,6 +1,6 @@
 # MaxMiksa/Autonomous-Company
 
-⭐ 3,237 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MaxMiksa/Autonomous-Company) · 个人维护 · 中文 README
+⭐ 3,237 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MaxMiksa/Autonomous-Company) · 个人维护 · 中文 README
 
 **在本地 PC 上持续运行的多 Agent AI 公司框架**
 

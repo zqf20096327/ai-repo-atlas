@@ -1,6 +1,6 @@
 # andreasMazur/geoconv
 
-⭐ 38 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/andreasMazur/geoconv) · 个人维护
+⭐ 38 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/andreasMazur/geoconv) · 个人维护
 
 **给研究者在3D曲面上做端到端深度学习的Python库**
 

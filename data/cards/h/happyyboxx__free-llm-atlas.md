@@ -1,6 +1,6 @@
 # happyyboxx/free-llm-atlas
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/happyyboxx/free-llm-atlas) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/happyyboxx/free-llm-atlas) · 个人维护
 
 **免费 LLM API 平台的策展清单：每日自动探测额度与可用性**
 

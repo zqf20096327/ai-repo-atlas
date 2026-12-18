@@ -1,6 +1,6 @@
 # seqeralabs/rewrites.bio
 
-⭐ 62 · Astro · MIT · 推送 2026-10-26 · [GitHub](https://github.com/seqeralabs/rewrites.bio) · [官网](https://rewrites.bio) · 组织维护
+⭐ 64 · Astro · MIT · 推送 2026-10-26 · [GitHub](https://github.com/seqeralabs/rewrites.bio) · [官网](https://rewrites.bio) · 组织维护
 
 **生物信息软件 AI 辅助现代化改造的宣言站点**
 

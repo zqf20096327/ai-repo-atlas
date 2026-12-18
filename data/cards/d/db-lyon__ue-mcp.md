@@ -1,6 +1,6 @@
 # db-lyon/ue-mcp
 
-⭐ 548 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/db-lyon/ue-mcp) · [官网](https://ue-mcp.com/) · 个人维护
+⭐ 550 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/db-lyon/ue-mcp) · [官网](https://ue-mcp.com/) · 个人维护
 
 **让 AI 助手通过 MCP 操作 Unreal 编辑器的工具服务器**
 

@@ -1,6 +1,6 @@
 # xolo-gateway/xolo
 
-⭐ 10 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/xolo-gateway/xolo) · [官网](https://xolo-gateway.org/) · 组织维护
+⭐ 10 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/xolo-gateway/xolo) · [官网](https://xolo-gateway.org/) · 组织维护
 
 **企业级 LLM 网关：认证、代理、配额与用量监控**
 

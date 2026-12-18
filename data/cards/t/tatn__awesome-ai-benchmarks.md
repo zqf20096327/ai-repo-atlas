@@ -1,6 +1,6 @@
 # tatn/awesome-ai-benchmarks
 
-⭐ 13 · 推送 2026-10-06 · [GitHub](https://github.com/tatn/awesome-ai-benchmarks) · 个人维护
+⭐ 14 · 推送 2026-10-06 · [GitHub](https://github.com/tatn/awesome-ai-benchmarks) · 个人维护
 
 **面向 AI 使用者的模型基准测试与排行榜精选清单**
 

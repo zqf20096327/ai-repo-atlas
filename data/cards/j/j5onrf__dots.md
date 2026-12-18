@@ -1,6 +1,6 @@
 # j5onrf/dots
 
-⭐ 121 · CSS · 推送 2026-12-17 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
+⭐ 121 · CSS · 推送 2026-12-18 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
 
 **面向 Hyprland/Omarchy 用户的桌面 dotfiles 与本地 AI 配置合集**
 

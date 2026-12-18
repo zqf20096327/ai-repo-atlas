@@ -1,6 +1,6 @@
 # griddynamics/rosetta
 
-⭐ 385 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/griddynamics/rosetta) · [官网](https://griddynamics.github.io/rosetta/) · 组织维护
+⭐ 385 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/griddynamics/rosetta) · [官网](https://griddynamics.github.io/rosetta/) · 组织维护
 
 **为 AI 编码代理注入团队共享指令与治理流程的指令层**
 

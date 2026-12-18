@@ -1,6 +1,6 @@
 # stoyan-stoyanov/openbotpolice
 
-⭐ 8 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stoyan-stoyanov/openbotpolice) · [官网](https://openbotpolice.com) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stoyan-stoyanov/openbotpolice) · [官网](https://openbotpolice.com) · 个人维护
 
 **后台监控 Claude Code/Codex 的桌面应用：提醒 agent 违规行为**
 

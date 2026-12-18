@@ -1,6 +1,6 @@
 # leomaurodesenv/game-datasets
 
-⭐ 1,155 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/leomaurodesenv/game-datasets) · 个人维护
+⭐ 1,156 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/leomaurodesenv/game-datasets) · 个人维护
 
 **游戏 AI 与数据挖掘领域的数据集/工具精选清单**
 

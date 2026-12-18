@@ -1,6 +1,6 @@
 # pochenai/llm-inference-calculator
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pochenai/llm-inference-calculator) · [官网](https://llm-inference-calculator-delta.vercel.app) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pochenai/llm-inference-calculator) · [官网](https://llm-inference-calculator-delta.vercel.app) · 个人维护 · 中文 README
 
 **给 LLM 推理部署者的静态性能估算计算器**
 

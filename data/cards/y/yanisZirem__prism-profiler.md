@@ -1,6 +1,6 @@
 # yanisZirem/prism-profiler
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/yanisZirem/prism-profiler) · [官网](https://prism-profiler.univ-lille.fr/) · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yanisZirem/prism-profiler) · [官网](https://prism-profiler.univ-lille.fr/) · 组织维护
 
 **本地离线运行的多组学数据分析桌面平台**
 

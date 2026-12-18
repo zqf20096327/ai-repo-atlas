@@ -1,6 +1,6 @@
 # VirtusLab/orca
 
-⭐ 211 · Scala · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VirtusLab/orca) · [官网](https://orca.virtuslab.com) · 组织维护
+⭐ 212 · Scala · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/VirtusLab/orca) · [官网](https://orca.virtuslab.com) · 组织维护
 
 **让开发者为 AI 编码 agent 编排确定性工作流的 CLI 框架**
 

@@ -1,6 +1,6 @@
 # AlignTrue/aligntrue
 
-⭐ 26 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AlignTrue/aligntrue) · [官网](https://aligntrue.ai) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AlignTrue/aligntrue) · [官网](https://aligntrue.ai) · 组织维护
 
 **面向 AI agent 的记录与审计平台：留存证据、支持回放**
 

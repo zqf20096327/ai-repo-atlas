@@ -1,6 +1,6 @@
 # PsycherosAI/Psycheros
 
-⭐ 64 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
+⭐ 64 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
 
 **开源 AI 伴侣实体运行框架：持久身份与记忆跨接口共存**
 

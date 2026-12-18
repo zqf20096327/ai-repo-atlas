@@ -1,10 +1,10 @@
 # microsoft/playwright-mcp
 
-⭐ 41,169 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
+⭐ 41,214 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
 
-**给 LLM 提供浏览器自动化能力的 MCP 服务器**
+**给 LLM 客户端提供 Playwright 浏览器自动化能力的 MCP 服务器**
 
-基于 Playwright 的 Model Context Protocol 服务器，让 LLM 通过结构化无障碍快照与网页交互，无需截图或视觉模型。README 列出与 Amp、Antigravity、Claude Code/Desktop、Cline、Codex、Copilot、Cursor、Factory、Gemini CLI、Goose、Grok、Junie、Kiro、LM Studio、opencode、Qodo Gen、VS Code、Warp、Windsurf 等 MCP 客户端的接入配置。依赖 Node.js 20+，通过 npx 运行，并提供 --browser、--headless、--codegen、CDP 连接等配置参数。
+微软维护的 MCP 服务器，通过 Playwright 让 LLM 以结构化无障碍树快照操作网页，无需截图或视觉模型。支持 chrome/firefox/webkit/msedge 浏览器、CDP 端点连接、移动设备模拟、代码生成（typescript/python/java/csharp）、无头模式及主机/来源白名单等 40 余项配置。要求 Node.js 20+，通过 npx 以 stdio 形式接入各 MCP 客户端；另提供 CLI+SKILLS 路线供编码 agent 选择。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 通过无障碍树（accessibility tree）驱动浏览器，不依赖视觉模型
-- 支持 chrome/firefox/webkit/msedge 浏览器与 CDP 端点连接
-- 提供 codegen 代码生成（typescript/python/java/csharp）与移动设备模拟
-- 列出十余种 MCP 客户端的标准接入配置
+- 基于 Playwright 无障碍树的确定性浏览器操作，不依赖视觉模型
+- 支持 chrome/firefox/webkit/msedge 与 CDP 端点、浏览器扩展接入
+- 代码生成可选 typescript/python/java/csharp
+- 40+ 命令行配置项及对应环境变量
 
 ## 适用场景
 
-- 让 MCP 客户端中的 agent 操作网页完成自动化流程
-- 探索性自动化与自愈测试等需要持续浏览器上下文的 agentic 流程
-- 在受限上下文预算下用结构化快照代替截图交互
+- 在 MCP 客户端（如 Claude Desktop、VS Code Copilot）中让 agent 自动操作网页
+- 探索性浏览器自动化与自愈测试等需要持续浏览器上下文的工作流
+- 以 iPhone/Pixel 设备模拟跑移动端页面任务
 
 ## 场景标签
 
@@ -45,8 +45,7 @@
 ## 证据(README 行号)
 
 > L3: A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright. This server en
-> L20: - Node.js 20 or newer
-> L21: - VS Code, Cursor, Windsurf, Claude Desktop, Goose, Grok, Junie or any other MCP client
+> L7: This package provides MCP interface into Playwright. If you are using a **coding agent**, you might benefit from usi
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5ea95fed94d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f0f27f353567` · [字段定义](../../DATASET.md)*

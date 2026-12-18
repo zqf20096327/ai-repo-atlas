@@ -1,6 +1,6 @@
 # deokwons9004dev/Canto-Releases
 
-⭐ 29 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/deokwons9004dev/Canto-Releases) · [官网](https://lonelyduck.io/canto) · 个人维护 · 中文 README
+⭐ 29 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/deokwons9004dev/Canto-Releases) · [官网](https://lonelyduck.io/canto) · 个人维护 · 中文 README
 
 **在 Mac 本地运行 AI 的私人笔记本：带引用问答、研究与会议记录**
 

@@ -1,10 +1,10 @@
 # viveknaskar/everything-ai-ml
 
-⭐ 528 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
+⭐ 527 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
-**AI/ML 学习资源策展清单（33 类、319 条资源）**
+**AI/ML 学习资源聚合清单：生成式 AI、Agentic AI、MLOps 等 320 条**
 
-面向 AI/ML 学习者的资源聚合仓库：收录 Generative AI、Agentic AI、RAG、Fine-tuning、MLOps 等 33 个章节、26 个子章节共 319 条资源，其中 91 条标记为 NEW，含 59 个 GitHub 仓库；条目包括课程、认证、书籍、论文、博客、YouTube 频道、面试准备等。资源正文托管在网站上，README 通过 resources.ts 自动生成，经 GitHub Actions 部署到 GitHub Pages 和 Cloudflare Workers。仓库采用 MIT 许可，声明仅用于教育目的，链接内容版权归原所有者。
+以清单形式组织的 AI/ML 学习资源集合，覆盖 33 个主题与 26 个子主题，共收录 320 条资源，其中 92 条标注 NEW、60 条为 GitHub 仓库，主题包括生成式 AI、Prompt 工程、RAG、微调、Agentic AI、n8n 工作流自动化、MLOps、安全、云平台及课程/书籍/论文/认证等。资源主体托管于外部网站，仓库通过 resources.ts 生成 README 并以 Next.js 静态构建，经 GitHub Actions 部署到 GitHub Pages 与 Cloudflare Workers。仅用于教育目的，链接内容归属原所有者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 33 个章节、319 条资源的分类策展（Agentic AI 47 条为最大类）
-- resources.ts 自动生成 README 并驱动 Next.js 静态站点
-- 91 条资源标记 NEW，覆盖课程/认证/论文/面试准备等多类型
-- 提供在线交互 cheatsheet 与 Newsletter
+- 33 个主题、320 条资源，含 60 个 GitHub 仓库与 92 条 NEW 标注
+- 覆盖 RAG、微调、Agentic AI、MLOps、安全等方向
+- resources.ts 自动生成 README，Next.js 静态站点部署至 GitHub Pages 与 Cloudflare Workers
+- 提供交互式 cheatsheet 与在线站点
 
 ## 适用场景
 
-- 按主题查找 GenAI、RAG、微调等方向的学习资料
-- 准备 AI/ML 面试时查找练习题与准备资源
-- 追踪标注 NEW 的新增学习资源
+- 按主题查找生成式 AI、RAG、Agentic AI 的学习资料
+- 准备 AI/ML 面试与认证时检索练习题与课程
+- 浏览 AI 相关课程、书籍与研究论文清单
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps
-> L28: |Sections|33|
-> L30: |Resources|319|
+> L26: |Included|Count|
+> L76: Architecture diagram: resources.ts generates the README and feeds a Next.js static build that GitHub Actions deploy
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ac878fe55a48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b8a99bafbb91` · [字段定义](../../DATASET.md)*

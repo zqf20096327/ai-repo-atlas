@@ -1,6 +1,6 @@
 # QuantumBFS/Yao.jl
 
-⭐ 1,050 · Julia · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/QuantumBFS/Yao.jl) · [官网](https://yaoquantum.org) · 组织维护 · 中文 README
+⭐ 1,051 · Julia · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/QuantumBFS/Yao.jl) · [官网](https://yaoquantum.org) · 组织维护 · 中文 README
 
 **面向量子信息研究者的 Julia 量子算法设计框架**
 

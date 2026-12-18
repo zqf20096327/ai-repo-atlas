@@ -1,6 +1,6 @@
 # amagimedia/avplumber
 
-⭐ 53 · C++ · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/amagimedia/avplumber) · 组织维护
+⭐ 53 · C++ · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/amagimedia/avplumber) · 组织维护
 
 **基于 libav 的实时图式音视频处理框架，供流媒体开发者构建转码/滤波链**
 

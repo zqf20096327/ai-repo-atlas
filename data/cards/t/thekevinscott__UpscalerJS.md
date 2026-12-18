@@ -1,6 +1,6 @@
 # thekevinscott/UpscalerJS
 
-⭐ 911 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/thekevinscott/UpscalerJS) · [官网](https://upscalerjs.com) · 个人维护
+⭐ 911 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/thekevinscott/UpscalerJS) · [官网](https://upscalerjs.com) · 个人维护
 
 **JavaScript 图像超分辨率与增强库，浏览器/Node 均可用**
 

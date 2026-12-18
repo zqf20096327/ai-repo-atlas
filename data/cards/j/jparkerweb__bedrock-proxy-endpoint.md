@@ -1,6 +1,6 @@
 # jparkerweb/bedrock-proxy-endpoint
 
-⭐ 17 · JavaScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/jparkerweb/bedrock-proxy-endpoint) · 组织维护
+⭐ 18 · JavaScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/jparkerweb/bedrock-proxy-endpoint) · 组织维护
 
 **自建 OpenAI 兼容端点，代理调用 AWS Bedrock 做文本推理**
 

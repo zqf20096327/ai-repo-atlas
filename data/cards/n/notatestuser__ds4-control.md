@@ -1,10 +1,10 @@
 # notatestuser/ds4-control
 
-⭐ 729 · Swift · MIT · 推送 2026-10-26 · [GitHub](https://github.com/notatestuser/ds4-control) · [官网](https://github.com/antirez/ds4) · 个人维护
+⭐ 729 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/notatestuser/ds4-control) · [官网](https://github.com/antirez/ds4) · 个人维护
 
-**macOS 菜单栏应用：启动、监控本地 DeepSeek V4 服务并管理模型下载**
+**在 macOS 菜单栏启动、监控本地 DeepSeek V4 服务**
 
-面向 macOS 用户的 DeepSeek V4/V4.1 本地运行管理面板：通过 dwarfstar（antirez/ds4）启动并监督 ds4-server 子进程，提供 Pro/Flash 模型选择（最高 1M 上下文）、RAM 可行性门槛检查、内置并行下载器（断点续传、SHA-256 校验、分片组装）、统一内存/GPU/CPU/功耗小部件，并可拉起 Chat 或 Claude Code/Pi 等 CLI 做本地编码。无内嵌推理，全部委托 ds4-server。仅支持 Apple Silicon，各量化变体要求 96–512 GiB 内存不等。
+面向 Apple Silicon Mac 用户的菜单栏应用，通过封装 antirez/ds4 的 ds4-server 子进程运行本地 DeepSeek V4/V4.1 模型。功能包括进程启停与健康轮询、V4 Pro/Flash 变体选择（最高 1M 上下文）、内置可断点续传的模型并行下载器、统一内存/GPU/CPU/功耗资源小组件、内嵌聊天，以及一键启动 Pi/Claude Code/BYOC 做本地 agentic 编码。应用自身不含推理，全部推理委托给 ds4-server；启动前按 RAM 做可行性检查，低内存档位依赖 SSD 流式加载且速度受限。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 启动/停止/监督本地 ds4-server：stderr 就绪检测、健康轮询、崩溃检测
-- 内置并行模型下载器，支持分片 SHA-256 校验与断点续传
-- 按 RAM 做 Pro/Flash 变体可行性门槛与默认上下文推导
-- 菜单栏展示统一内存、GPU、CPU、功耗指标
+- 管理 ds4-server 子进程：就绪检测、健康轮询、优雅停止与崩溃检测
+- 内置并行模型下载器，支持断点续传与 SHA-256 校验分片装配
+- 按 RAM 分级（≥96/256/512 GiB）做启动可行性与上下文预算判定
+- 菜单栏直览统一内存、GPU、CPU、功耗指标
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上一键管理 DeepSeek V4 本地服务与模型权重
-- 配合 Claude Code/Pi 等 CLI 做本地 agentic 编码
-- 根据机器内存选择合适的量化变体与上下文长度
+- 在 Apple Silicon Mac 上本地运行 DeepSeek V4 并随时启停
+- 为 Claude Code/Pi 等 CLI 配置本地模型做 agentic 编码
+- 根据机器内存选择合适的 V4 Pro/Flash 量化变体
 
 ## 场景标签
 
- · 领域:LLM 基础设施/本地推理管理
+ · 领域:本地 LLM 运行管理工具
 
 ## 证据(README 行号)
 
 > L5: A macOS menu bar pane for **DeepSeek V4** and **V4.1** via `dwarfstar`.
-> L7: It launches, supervises, and monitors a local ds4 server, lets you pick **V4.1 Flash 1017**, **V4 Pro (0813)**, or *
 > L43: - No embedded inference — all inference is delegated to `ds4-server`.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `0a29ceff7299` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d86fda8f2c59` · [字段定义](../../DATASET.md)*

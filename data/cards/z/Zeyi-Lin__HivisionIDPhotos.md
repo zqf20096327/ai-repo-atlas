@@ -1,10 +1,10 @@
 # Zeyi-Lin/HivisionIDPhotos
 
-⭐ 21,859 · Python · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/Zeyi-Lin/HivisionIDPhotos) · [官网](https://modelscope.cn/studios/SwanLab/HivisionIDPhotos) · 组织维护 · 中文 README
+⭐ 21,864 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Zeyi-Lin/HivisionIDPhotos) · [官网](https://modelscope.cn/studios/SwanLab/HivisionIDPhotos) · 组织维护 · 中文 README
 
-**AI 证件照制作工具：抠图、换底、排版一站式生成**
+**个人与开发者：AI 制作标准证件照与排版照**
 
-基于 AI 模型工作流的证件照制作工具：对人像照片进行离线抠图（仅需 CPU 推理），按尺寸规格生成标准证件照与六寸排版照，支持自定义底色、美颜与裁剪。提供 Gradio Demo、Python 推理脚本与 FastAPI 服务三种使用形态，支持纯离线或端云推理（Face++ 在线人脸检测为可选项）。Apache-2.0 许可，支持 Docker 部署，社区有 ComfyUI、微信小程序、Windows GUI 等扩展。
+提供离线证件照生成流水线：人像抠图、按规格生成标准/高清证件照、换底色、六寸及多种尺寸排版照、裁剪与美颜。抠图支持 MODNet/hivision_modnet/rmbg-1.4/birefnet-v1-lite 等模型，人脸检测支持 MTCNN/RetinaFace/Face++。可用 CPU 推理，birefnet 可选英伟达 GPU 加速。提供 Gradio Demo、Python 推理脚本、FastAPI 服务与 Docker 部署。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 轻量级人像抠图，纯离线且仅需 CPU 即可推理
-- 多种抠图模型可选（MODNet、hivision_modnet、rmbg-1.4、birefnet-v1-lite）
-- 生成标准证件照、六寸排版照，支持五种排版尺寸与 HEX 自定义底色
-- 提供 Gradio Demo、Python CLI 与 API 服务，支持 Docker 部署
+- 轻量级人像抠图，纯离线 CPU 可快速推理
+- 生成标准证件照、高清照、六寸排版照，支持多种尺寸与 HEX 自定义底色
+- Gradio Demo、Python 推理、FastAPI 服务、Docker 四种使用方式
+- 可选 Face++ 在线人脸检测 API 与 GPU 加速
 
 ## 适用场景
 
-- 离线批量制作标准证件照并排版打印
-- 为应用集成证件照生成 API 服务
-- 对人像照片做抠图与背景替换
+- 本地批量生成不同尺寸规格的证件照
+- 通过 API 服务把证件照功能接入小程序或网页
+- 对人像照片做透明底抠图与换底色
 
 ## 场景标签
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `20fa8c375ca0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6116c884f96d` · [字段定义](../../DATASET.md)*

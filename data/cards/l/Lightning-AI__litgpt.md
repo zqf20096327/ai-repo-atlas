@@ -1,6 +1,6 @@
 # Lightning-AI/litgpt
 
-⭐ 13,792 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Lightning-AI/litgpt) · [官网](https://lightning.ai) · 组织维护
+⭐ 13,791 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Lightning-AI/litgpt) · [官网](https://lightning.ai) · 组织维护
 
 **为开发者提供 20+ LLM 的从零实现与预训练、微调、部署配方**
 

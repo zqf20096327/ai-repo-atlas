@@ -1,6 +1,6 @@
 # synthetic-recon/pi-fusion
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 个人维护
 
 **pi 多模型评审扩展：多模型并行作答后由 judge 综合**
 

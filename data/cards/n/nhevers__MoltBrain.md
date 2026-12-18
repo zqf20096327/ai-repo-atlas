@@ -1,6 +1,6 @@
 # nhevers/MoltBrain
 
-⭐ 253 · TypeScript · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/nhevers/MoltBrain) · 个人维护
+⭐ 252 · TypeScript · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/nhevers/MoltBrain) · 个人维护
 
 **为 Claude Code/OpenClaw 等 agent 提供长期记忆层的插件**
 

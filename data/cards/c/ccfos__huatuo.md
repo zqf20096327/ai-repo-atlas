@@ -1,6 +1,6 @@
 # ccfos/huatuo
 
-⭐ 1,159 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ccfos/huatuo) · [官网](https://huatuo.tech/) · 组织维护 · 中文 README
+⭐ 1,157 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ccfos/huatuo) · [官网](https://huatuo.tech/) · 组织维护 · 中文 README
 
 **面向云原生/Linux 内核的 eBPF 可观测性平台**
 

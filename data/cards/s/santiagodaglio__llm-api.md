@@ -1,6 +1,6 @@
 # santiagodaglio/llm-api
 
-⭐ 6 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/llm-api) · 个人维护
+⭐ 14 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/llm-api) · 个人维护
 
 **托管无审查消融模型的 OpenAI 兼容 API 服务**
 

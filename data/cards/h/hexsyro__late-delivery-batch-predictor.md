@@ -1,6 +1,6 @@
 # hexsyro/late-delivery-batch-predictor
 
-⭐ 47 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hexsyro/late-delivery-batch-predictor) · 个人维护
+⭐ 51 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hexsyro/late-delivery-batch-predictor) · 个人维护
 
 **批量预测电商订单是否会延迟送达，结果存回 PostgreSQL**
 

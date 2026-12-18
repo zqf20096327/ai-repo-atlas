@@ -1,6 +1,6 @@
 # lpaiu-cs/osk-system
 
-⭐ 165 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
+⭐ 165 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
 **给 AI agent 提供本地 Markdown 长期记忆的 MCP 系统**
 

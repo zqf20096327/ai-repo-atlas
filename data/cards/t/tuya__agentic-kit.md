@@ -1,6 +1,6 @@
 # tuya/agentic-kit
 
-⭐ 58 · C · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tuya/agentic-kit) · [官网](https://agentic-kit.tuya.com) · 组织维护 · 中文 README
+⭐ 58 · C · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tuya/agentic-kit) · [官网](https://agentic-kit.tuya.com) · 组织维护 · 中文 README
 
 **IoT 设备接入涂鸦 AI 平台的多模态端侧 SDK**
 

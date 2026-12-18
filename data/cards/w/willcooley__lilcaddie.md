@@ -1,6 +1,6 @@
 # willcooley/lilcaddie
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/willcooley/lilcaddie) · [官网](https://willcooley.github.io/lilcaddie/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/willcooley/lilcaddie) · [官网](https://willcooley.github.io/lilcaddie/) · 个人维护
 
 **为编程 agent 提供循环状态、门禁与记忆的控制平面**
 

@@ -1,6 +1,6 @@
 # camlab-ethz/TensorMesh
 
-⭐ 241 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/camlab-ethz/TensorMesh) · [官网](https://www.tensor-mesh.com/) · 组织维护
+⭐ 242 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/camlab-ethz/TensorMesh) · [官网](https://www.tensor-mesh.com/) · 组织维护
 
 **基于 PyTorch 的可微分有限元求解库，面向 PDE 求解**
 

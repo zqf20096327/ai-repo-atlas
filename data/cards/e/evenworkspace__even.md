@@ -1,6 +1,6 @@
 # evenworkspace/even
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/evenworkspace/even) · [官网](https://even.dev) · 组织维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/evenworkspace/even) · [官网](https://even.dev) · 组织维护
 
 **给用户与 AI agent 共用的桌面工作区应用**
 

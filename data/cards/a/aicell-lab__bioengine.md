@@ -1,6 +1,6 @@
 # aicell-lab/bioengine
 
-⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/aicell-lab/bioengine) · [官网](https://bioimage.io/#/bioengine) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aicell-lab/bioengine) · [官网](https://bioimage.io/#/bioengine) · 组织维护
 
 **生物图像 AI 的可扩展执行与适配平台**
 

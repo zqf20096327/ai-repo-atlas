@@ -1,6 +1,6 @@
 # ueberdosis/ai-toolkit-demos
 
-⭐ 26 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/ueberdosis/ai-toolkit-demos) · [官网](https://tiptap.dev/docs/content-ai/capabilities/ai-toolkit/overview) · 组织维护
+⭐ 26 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/ueberdosis/ai-toolkit-demos) · [官网](https://tiptap.dev/docs/content-ai/capabilities/ai-toolkit/overview) · 组织维护
 
 **Tiptap AI Toolkit 功能演示集：AI 读写文档的示例工程**
 

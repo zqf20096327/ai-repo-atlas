@@ -1,6 +1,6 @@
 # sagarxmodder/opencode-unlimited-termux
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sagarxmodder/opencode-unlimited-termux) · [官网](https://kuru-vanthex-production.up.railway.app) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sagarxmodder/opencode-unlimited-termux) · [官网](https://kuru-vanthex-production.up.railway.app) · 个人维护
 
 **Termux/Android 上绕过 opencode 免费模型每日限额的轮换工具**
 

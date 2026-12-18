@@ -1,6 +1,6 @@
 # bitbytelabio/raijin
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/bitbytelabio/raijin) · 组织维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/bitbytelabio/raijin) · 组织维护
 
 **给 AI agent 操作 Burp Suite 的 MCP 服务器扩展**
 

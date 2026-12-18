@@ -1,6 +1,6 @@
 # unclecode/toolshrink
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-19 · [GitHub](https://github.com/unclecode/toolshrink) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-08-19 · [GitHub](https://github.com/unclecode/toolshrink) · 个人维护
 
 **按内容语义裁剪 agent 工具输出的库：13 种 reducer 加 Harness 插件**
 

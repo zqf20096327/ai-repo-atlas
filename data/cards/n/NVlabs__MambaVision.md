@@ -1,6 +1,6 @@
 # NVlabs/MambaVision
 
-⭐ 2,257 · Python · NOASSERTION · 推送 2026-03-11 · [GitHub](https://github.com/NVlabs/MambaVision) · [官网](https://arxiv.org/abs/2407.08083) · 组织维护
+⭐ 2,258 · Python · NOASSERTION · 推送 2026-03-11 · [GitHub](https://github.com/NVlabs/MambaVision) · [官网](https://arxiv.org/abs/2407.08083) · 组织维护
 
 **混合 Mamba-Transformer 视觉骨干的 PyTorch 官方实现**
 

@@ -1,16 +1,16 @@
 # cogwheel0/conduit
 
-⭐ 2,636 · Dart · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cogwheel0/conduit) · [官网](https://conduit.mobile) · 组织维护
+⭐ 2,643 · Dart · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/cogwheel0/conduit) · [官网](https://conduit.mobile) · 组织维护
 
-**面向自托管 LLM 用户的原生 iOS/Android/桌面聊天客户端**
+**自托管 LLM 服务的 iOS/Android/桌面原生客户端**
 
-基于 Flutter 的原生移动与桌面客户端，用于连接 Open WebUI、LibreChat 自托管服务器，或直接连 OpenAI 兼容端点、Ollama、OpenRouter、Apple 本地模型与 Hermes agent 服务器。提供 WebSocket 流式回复、代码/数学/Mermaid 渲染、语音输入与语音通话、文件夹与置顶管理、桌面小组件，以及反向代理认证、LDAP/SSO 等多种登录路径。聊天数据优先保存在设备本地，不经过维护者运营的后端。iOS 16+/Android 7.0+，可从应用商店安装或从源码构建。
+用 Flutter 构建的移动端与桌面端聊天客户端，连接 Open WebUI、LibreChat 自托管服务器、OpenAI 兼容端点、Ollama、OpenRouter 与 Hermes agent 服务器。聊天记录优先存储在设备本地，不经维护者后端。支持 WebSocket 流式输出、多模态输入、语音输入与语音通话、桌面小组件、反向代理认证（Authelia/Authentik 等）、凭证存于 Keychain/Keystore。从 App Store 或 Google Play 安装，也可从源码构建；依赖所连接服务器暴露的功能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持 Open WebUI、LibreChat、Direct（OpenAI 兼容/Ollama/OpenRouter）、Apple 本地/云模型、Hermes 六种连接方式
-- 聊天记录优先存于设备本地，凭据存于 Keychain/Keystore
-- 本地渲染代码高亮、Mermaid、LaTeX、推理与工具调用区块
-- 语音输入、语音通话模式及 iOS/Android 桌面小组件
+- 连接 Open WebUI/LibreChat/Ollama/OpenRouter/Apple 端模型/Hermes 六类接入方式
+- 设备本地优先的聊天存储，凭证存于平台安全存储
+- WebSocket 流式输出、原生渲染 Mermaid/LaTeX/代码块
+- 覆盖 Open WebUI 全部认证路径与常见反向代理方案
 
 ## 适用场景
 
-- 在手机上使用自托管的 Open WebUI 或 LibreChat 服务
-- 直连本地 Ollama 或 LM Studio 模型聊天
-- 在移动端查看并运行 Hermes agent 的定时任务
-- 通过 Tailscale 从外部访问家中的服务器
+- 在手机上访问自托管的 Open WebUI/LibreChat 实例
+- 直连本地 Ollama 或 OpenAI 兼容端点聊天
+- 通过 Hermes 服务器运行和审批定时 agent 任务
+- 经反向代理或 Tailscale 访问家中的服务器
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10:  A native iOS and Android client for Open WebUI, LibreChat, your own model endpoints, and Hermes agents, with a des
-> L84: screen. Conduit is a real Flutter app built to close that gap, and as of 4.0 it
+> L101: |**Open WebUI**|Your self-hosted server|Full feature set: chats, folders, notes, channels, workspace, tools, web s
+> L103: |**Direct**|OpenAI-compatible, Ollama, OpenRouter|Talk straight to a provider or a model on your own machine. No O
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c7bf1d6b409a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fda5213dcdd4` · [字段定义](../../DATASET.md)*

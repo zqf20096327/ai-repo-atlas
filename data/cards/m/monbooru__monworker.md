@@ -1,6 +1,6 @@
 # monbooru/monworker
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/monbooru/monworker) · 个人维护
+⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/monbooru/monworker) · 个人维护
 
 **monbooru 的机器学习打标 worker，CPU/GPU 运行 ONNX 自动打标模型**
 

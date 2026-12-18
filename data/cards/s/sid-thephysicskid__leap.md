@@ -1,6 +1,6 @@
 # sid-thephysicskid/leap
 
-⭐ 70 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/sid-thephysicskid/leap) · [官网](https://askleap.ai/) · 个人维护
+⭐ 71 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/sid-thephysicskid/leap) · [官网](https://askleap.ai/) · 个人维护
 
 **AI 教育动画生成器：把任意问题生成为带解说的动画**
 

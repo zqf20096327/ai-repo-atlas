@@ -1,6 +1,6 @@
 # sofiakholina/sofiakholina-3D-Generation
 
-⭐ 33 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sofiakholina/sofiakholina-3D-Generation) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
+⭐ 34 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/sofiakholina/sofiakholina-3D-Generation) · [官网](https://sofiakholina.taplink.ws/) · 个人维护
 
 **ComfyUI 单图/多视图生成无纹理 3D 模型的工作流合集**
 

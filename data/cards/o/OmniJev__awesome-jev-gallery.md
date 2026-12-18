@@ -1,6 +1,6 @@
 # OmniJev/awesome-jev-gallery
 
-⭐ 470 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/OmniJev/awesome-jev-gallery) · [官网](https://omnijev.github.io/awesome-jev-gallery/) · 组织维护
+⭐ 469 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/OmniJev/awesome-jev-gallery) · [官网](https://omnijev.github.io/awesome-jev-gallery/) · 组织维护
 
 **System One/Jev 决策模型生态的论文、开源项目与评测清单**
 

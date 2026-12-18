@@ -1,10 +1,10 @@
 # youichi-uda/godot-mcp-pro
 
-⭐ 658 · GDScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
+⭐ 657 · GDScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
 
-**让 AI 助手在 Godot 4 编辑器内搭场景、写脚本、试玩游戏的 MCP 服务器**
+**MCP 服务器+Godot 4 插件：让 AI 助手构建场景、写脚本、试玩游戏**
 
-面向 Godot 4.4+ 的 MCP 服务器与编辑器插件组合：AI 客户端通过 63 个工具操作打开的 Godot 工程，覆盖场景与节点编辑、GDScript/C# 脚本、瓦片地图、动画、输入模拟与截图读取错误并修复。提供修改前的检查点与 History 面板回滚、check_connection 连接诊断。发行包内置 Node.js 免预装；另有 $15 一次性付费完整版（207 工具），增加 bug 重放、测试与项目分析。
+面向 Godot 4.4+ 的 MCP 服务器与编辑器插件组合：AI 助手可在打开的编辑器中创建场景与节点、读写 GDScript/C#、启动游戏并用模拟输入试玩、读取截图与错误日志并修复问题。免费版提供 63 个工具，覆盖场景、脚本、tilemap、动画、输入模拟等；带 History 撤销面板与连接诊断命令。通过 setup 脚本安装到项目并写入 MCP 客户端配置，服务器本地运行、仅监听本机。另有 $15 一次性付费完整版，含 208 个工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 63 个 MCP 工具覆盖场景、节点、脚本、瓦片地图、动画与运行中游戏
-- AI 修改前的检查点与 History 面板逐行回滚
+- 63 个免费工具覆盖场景/节点/脚本/输入模拟/错误读取
+- History 面板记录 AI 改动并支持文件级回滚
 - check_connection 与 setup.cmd doctor 诊断连接问题
-- Windows 包内置 Node.js，无需 Python/uv/npm install
+- 服务器本地运行，无账号无遥测，支持多个客户端并发
 
 ## 适用场景
 
-- 用 Claude Code/Cursor 等客户端对话式搭建 Godot 关卡与脚本
-- 让 AI 自动试玩并读取报错后修复游戏问题
-- 对 AI 在工程中的改动做检查点回滚
+- 让 AI 助手在 Godot 中搭建关卡并自动试玩验证
+- 让 AI 读取编辑器报错并修复脚本与场景
+- 多客户端（Claude Code/Cursor 等）同时连接同一编辑器
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: A free MCP server and editor plugin for Godot 4.4 and later. Your AI assistant works in the Godot editor you have op
 > L9: - Works with Claude Code, Codex, Claude Desktop, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Junie, OpenCode
+> L97: How it works: the client starts the server (stdio). The server listens on the first free port from 6505 to 6509 on 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4048240a4c5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `be73903319c8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # bruc3van/dsh-market-pro
 
-⭐ 98 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
+⭐ 102 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的 AI 插件/技能/MCP 市场与选型插件**
 

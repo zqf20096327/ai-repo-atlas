@@ -1,6 +1,6 @@
 # iAmAjayTeli/claude-code-android
 
-⭐ 15 · Shell · MIT · 推送 2026-08-02 · [GitHub](https://github.com/iAmAjayTeli/claude-code-android) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-08-02 · [GitHub](https://github.com/iAmAjayTeli/claude-code-android) · 个人维护
 
 **在未 root 的 Android 手机上运行 Claude Code 的教程与脚本**
 

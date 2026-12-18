@@ -1,6 +1,6 @@
 # vllm-project/vllm-xpu-kernels
 
-⭐ 91 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
+⭐ 91 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
 
 **为 vLLM 提供 Intel GPU 上加速 LLM 推理的自定义内核**
 

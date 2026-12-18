@@ -1,6 +1,6 @@
 # abdul-haadi/glidewise
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/abdul-haadi/glidewise) · [官网](https://abdul-haadi.github.io/glidewise/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/abdul-haadi/glidewise) · [官网](https://abdul-haadi.github.io/glidewise/) · 个人维护
 
 **Windows 开源语音+屏幕 AI 电脑操作代理（OpenAI Skydive 替代）**
 

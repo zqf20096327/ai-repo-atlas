@@ -1,6 +1,6 @@
 # FMXExpress/PasClaw
 
-⭐ 73 · Pascal · MIT · 推送 2026-12-17 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护
+⭐ 73 · Pascal · MIT · 推送 2026-12-18 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护
 
 **面向 Pascal 开发者的轻量命令行 AI Agent 框架**
 

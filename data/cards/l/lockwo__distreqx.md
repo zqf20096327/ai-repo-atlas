@@ -1,6 +1,6 @@
 # lockwo/distreqx
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/lockwo/distreqx) · [官网](https://lockwo.github.io/distreqx/) · 个人维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lockwo/distreqx) · [官网](https://lockwo.github.io/distreqx/) · 个人维护
 
 **基于 JAX/Equinox 的概率分布与双射器库，供开发者构建概率机器学习**
 

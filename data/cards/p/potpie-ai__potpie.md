@@ -1,6 +1,6 @@
 # potpie-ai/potpie
 
-⭐ 5,816 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/potpie-ai/potpie) · [官网](https://potpie.ai) · 组织维护
+⭐ 5,817 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/potpie-ai/potpie) · [官网](https://potpie.ai) · 组织维护
 
 **为开发者提供本地代码上下文图的 CLI，供编码 agent 读写**
 

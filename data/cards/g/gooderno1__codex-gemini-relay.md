@@ -1,6 +1,6 @@
 # gooderno1/codex-gemini-relay
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gooderno1/codex-gemini-relay) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gooderno1/codex-gemini-relay) · 个人维护 · 中文 README
 
 **Codex 桌面插件：Gemini 聊需求定计划，Codex 执行并验收**
 

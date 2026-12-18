@@ -1,6 +1,6 @@
 # PhonePe/arnold
 
-⭐ 49 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/PhonePe/arnold) · [官网](https://phonepe.github.io/arnold/) · 组织维护
+⭐ 49 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/PhonePe/arnold) · [官网](https://phonepe.github.io/arnold/) · 组织维护
 
 **自托管代码评审平台：为 GitLab/GitHub MR/PR 提供 AI 评审**
 

@@ -1,6 +1,6 @@
 # evilayman/opencode-raven
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/evilayman/opencode-raven) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/evilayman/opencode-raven) · 个人维护
 
 **OpenCode 插件：把嘈杂工具输出代理到子会话，保护主模型上下文**
 

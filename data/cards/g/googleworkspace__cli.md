@@ -1,6 +1,6 @@
 # googleworkspace/cli
 
-⭐ 32,809 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/googleworkspace/cli) · [官网](https://developers.google.com/workspace/guides/workspace-cli)
+⭐ 32,821 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/googleworkspace/cli) · [官网](https://developers.google.com/workspace/guides/workspace-cli)
 
 **给人类与 AI 代理统一访问 Google Workspace API 的 CLI**
 

@@ -1,6 +1,6 @@
 # joychin/LingYan-Bid-Suite
 
-⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/joychin/LingYan-Bid-Suite) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/joychin/LingYan-Bid-Suite) · 个人维护 · 中文 README
 
 **给投标人员用的 Agent 技能：招标文件进，标书 Word 出**
 

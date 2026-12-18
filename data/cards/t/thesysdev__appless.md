@@ -1,6 +1,6 @@
 # thesysdev/appless
 
-⭐ 582 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/thesysdev/appless) · 组织维护
+⭐ 583 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/thesysdev/appless) · 组织维护
 
 **无 App 手机概念演示：用 LLM 实时生成原生界面**
 

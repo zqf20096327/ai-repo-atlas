@@ -1,6 +1,6 @@
 # NHLOCAL/ZeKal
 
-⭐ 20 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/NHLOCAL/ZeKal) · [官网](https://ze-kal.top) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NHLOCAL/ZeKal) · [官网](https://ze-kal.top) · 个人维护
 
 **希伯来语技术与电脑术语学习网站（Jekyll 静态站）**
 

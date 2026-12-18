@@ -1,6 +1,6 @@
 # NadeenAhmad/AccessGuruLLM
 
-⭐ 19 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/NadeenAhmad/AccessGuruLLM) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/NadeenAhmad/AccessGuruLLM) · 组织维护
 
 **面向无障碍研究者的 HTML 违规检测/修正系统与基准数据集**
 

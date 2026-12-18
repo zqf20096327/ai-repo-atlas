@@ -1,6 +1,6 @@
 # TianyuDu/posterior
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TianyuDu/posterior) · [官网](https://tianyudu.github.io/posterior/) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TianyuDu/posterior) · [官网](https://tianyudu.github.io/posterior/) · 个人维护
 
 **macOS 应用：向多个 AI agent 提同一问题并生成对比报告**
 

@@ -1,10 +1,10 @@
 # Th0rgal/orb
 
-⭐ 738 · Lean · 推送 2026-12-17 · [GitHub](https://github.com/Th0rgal/orb) · [官网](https://orb.thomas.md) · 个人维护
+⭐ 738 · Lean · 推送 2026-12-18 · [GitHub](https://github.com/Th0rgal/orb) · [官网](https://orb.thomas.md) · 个人维护
 
-**面向开发者的多代理编排客户端：统一连接 AI 供应商、机器与代理框架**
+**从桌面与 Android 统一编排 AI agent 运行环境与模型接入的客户端**
 
-Orb 是一个多代理编排平台的客户端，配合后端 Core（原 sandboxed.sh）运行。用户可将订阅账号、API key 与本地硬件接入，在本地电脑、自有服务器或云端代理（Hermes/Grok Bot/Cursor Cloud）三种模式下运行 Claude Code、Codex、Antigravity、OpenCode、Grok 等代理框架，并从桌面端或 Android 端继续与监督对话。机制上支持实时转向、/btw 侧边代理、任务唤醒与中断恢复、工作区跨机迁移；后端用 Lean 4 编写并带形式化验证的决策内核。iOS 客户端已停止。
+Orb 是多 agent 编排平台的客户端，后端为 Core（原 sandboxed.sh）。用户可将本地机器、自有服务器或托管云 agent 作为执行环境，选择 Claude Code、Codex、OpenCode、Grok 等 harness 及模型发起任务；通过 Providers 页签登录订阅账号或经 CLIProxyAPI Plus 代理完成推理路由与多账号轮换。桌面端基于 SolidJS 与原生 WebKit shell，后端用 Lean 4 编写并带形式化决策内核。iOS 客户端已停用，仅提供 Desktop 与 Android。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Orb 是一个多代理编排平台的客户端，配合后端 Core（原 sandbox
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种执行模式：本地电脑、自有服务器/远程机器、云端代理
-- 接入订阅账号与 API key，经 CLIProxyAPI Plus 做路由与轮换
-- Lean 4 形式化验证决策内核，MCP 控制面可供协调器使用
-- 桌面端不用 Chromium/Node.js，以原生 WebKit shell 与 Lean 4 daemon 构建
+- 支持本地电脑、私有云机器、云 agent 三种执行模式
+- 支持 Claude Code/Codex/Antigravity/OpenCode/Grok 等 harness 与实时模型/effort 控制
+- 通过订阅账号或 CLIProxyAPI Plus 代理接入模型推理并做账号轮换
+- Lean 4 形式化决策内核；桌面端不打包 Chromium/Node.js
 
 ## 适用场景
 
-- 在本地与远程机器间统一调度多个编码代理
-- 用订阅账号或 API key 为代理配置模型推理路由
-- 从桌面或 Android 继续和监督长时间运行的任务
+- 在桌面与 Android 上统一管理多个编码 agent 任务
+- 把自有服务器注册为远程执行机并隔离容器运行 agent
+- 用订阅账号经代理为编码 agent 路由模型推理
+- 长任务跨机器迁移与中断后自动恢复
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  All your AI providers, machines, and agent harnesses in one place.
+> L6:  Connect your subscriptions, API keys, and local hardware to your machines, and orchestrate every agent harness from
 > L84: **Orb is the client; Core is its backend.**
-> L87: formal Lean 4 decision kernel (`lean/Orb/Kernel.lean`, `lean/Orb/Spec.lean`) for orchestration, proxy and mission l
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b6e15a64872a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6791b900bdb8` · [字段定义](../../DATASET.md)*

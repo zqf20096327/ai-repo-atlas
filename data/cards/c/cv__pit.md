@@ -1,6 +1,6 @@
 # cv/pit
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cv/pit) · [官网](https://github.com/cv/pit/tree/main/docs/case_study) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cv/pit) · [官网](https://github.com/cv/pit/tree/main/docs/case_study) · 个人维护
 
 **把 Pi 编码 agent 的工具箱替换为单一 TypeScript 工具的扩展**
 

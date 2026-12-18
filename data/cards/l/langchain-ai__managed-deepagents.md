@@ -1,6 +1,6 @@
 # langchain-ai/managed-deepagents
 
-⭐ 26 · 推送 2026-11-30 · [GitHub](https://github.com/langchain-ai/managed-deepagents) · [官网](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview) · 组织维护
+⭐ 26 · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/managed-deepagents) · [官网](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview) · 组织维护
 
 **帮助开发者在 LangSmith 托管基础设施上构建与部署深度 agent 的 SDK/CLI**
 

@@ -1,6 +1,6 @@
 # DaoCloud/DaoCloud-docs
 
-⭐ 206 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/DaoCloud/DaoCloud-docs) · [官网](https://docs.daocloud.io) · 组织维护 · 中文 README
+⭐ 206 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DaoCloud/DaoCloud-docs) · [官网](https://docs.daocloud.io) · 组织维护 · 中文 README
 
 **DaoCloud 云原生与 AI 服务官方文档站仓库**
 

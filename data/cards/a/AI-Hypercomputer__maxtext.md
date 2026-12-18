@@ -1,10 +1,10 @@
 # AI-Hypercomputer/maxtext
 
-⭐ 2,505 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
+⭐ 2,506 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
 
-**面向研究/生产团队的 JAX 大模型训练与后训练库**
+**面向 LLM 研究与生产的 JAX 训练与后训练库**
 
-MaxText 是纯 Python/JAX 编写的开源 LLM 库与参考实现，针对 Google Cloud TPU 和 GPU 进行预训练与后训练。提供 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型库，支持数万芯片规模的预训练及 SFT、GRPO、GSPO 等后训练技术。构建于 Flax、Tunix、Orbax、Optax、Grain 等 JAX 生态组件之上，从单主机扩展到大型集群。推荐 Python 3.12，支持 PyPI 安装或预构建容器镜像，另提供无 GCP 依赖的解耦模式。
+纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 和 GPU 提供预训练（可达数万芯片）与可扩展后训练（SFT、GRPO、GSPO 等强化学习技术）。内置 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型库，基于 JAX 与 XLA 编译器在单机到超大规模集群上运行。提供 vLLM 解码、评估框架（lm-eval、evalchemy）及多模态 VLM 训练支持，训练后可经 vLLM 部署服务。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ MaxText 是纯 Python/JAX 编写的开源 LLM 库与参考实现，针对 Google
 
 ## 能力要点
 
-- 支持多种主流开源模型（Gemma/Llama/DeepSeek/Qwen/Mistral 等）的预训练与后训练
-- 基于 JAX 与 XLA 编译器，单主机至大型集群运行
-- 支持 SFT、GRPO、GSPO 等后训练技术，RL 采样经由 vLLM
-- 提供 agent skills 库（model-bringup、maxtext-goodput 等工作流）供 AI 编码助手使用
+- 支持预训练（最高数万 TPU 芯片）与 SFT/GRPO/GSPO 后训练
+- 内置 Gemma、Llama、DeepSeek、Qwen、Mistral 等多厂商模型库
+- 支持 Gemma 3/4、Llama 4 多模态 VLM 训练
+- 提供 agent skills 库供 AI 编码助手使用（model-bringup、remat 估算等）
 
 ## 适用场景
 
-- 在 TPU/GPU 上从零预训练自定义 LLM 或 MoE 模型
-- 对开源或专有模型做 SFT/RL 后训练
-- 以参考实现为基础 fork 修改开展大规模训练研究
-- 将后训练后的模型通过 vLLM 部署服务
+- 在 TPU/GPU 上从零预训练或实验大模型架构
+- 对开源或私有模型做可扩展的 SFT 与 RL 后训练
+- 将 Hugging Face 模型移植为 JAX 参考实现并做 checkpoint 转换
+- 跨多 TPU slice 与低带宽网络做分布式训练
 
 ## 场景标签
 
-`微调` `模型训练` `强化学习` · 领域:训练与推理
+`模型训练` `微调` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: MaxText is a high performance, highly scalable, open-source LLM library and reference implementation written in pure
 > L11: MaxText provides a library of high performance models to choose from, including Gemma, Llama, DeepSeek, Qwen, and M
-> L104: If you are post-training a model, whether it is proprietary or open source, MaxText provides a scalable framework 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `0ed3dcf7a50a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c2af51397640` · [字段定义](../../DATASET.md)*

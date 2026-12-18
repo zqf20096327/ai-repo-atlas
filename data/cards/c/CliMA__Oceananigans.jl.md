@@ -1,10 +1,10 @@
 # CliMA/Oceananigans.jl
 
-⭐ 1,466 · Julia · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
+⭐ 1,466 · Julia · MIT · 推送 2026-12-18 · [GitHub](https://github.com/CliMA/Oceananigans.jl) · [官网](https://clima.github.io/OceananigansDocumentation/stable) · 组织维护
 
-**面向海洋流体模拟研究者的 Julia 有限体积求解器**
+**海洋流体力学模拟 Julia 库：CPU/GPU 上求解 Boussinesq 方程**
 
-Oceananigans 是 Julia 编写的海洋流体动力学软件包，用有限体积法求解非静力与静力 Boussinesq 方程，支持笛卡尔与球壳域的不可压缩流动模拟，可在 CPU 与 GPU 上运行。提供 NonhydrostaticModel、HydrostaticFreeSurfaceModel 等模型，WENO 等平流格式，以及多种垂向混合参数化方案；社区由学术界与工业界贡献者共同维护，附带文档、教程、示例脚本与性能基准面板，采用 MIT 许可。
+基于 Julia 的有限体积海洋流体模拟软件包，求解非静力与静力 Boussinesq 方程，支持直角坐标与球壳域，可在 CPU 与 NVIDIA GPU（经 CUDA.jl）上运行。面向科研与教学用户，通过注册 Julia 包安装，附稳定版与开发版文档、教程、示例脚本、性能基准面板与社区讨论渠道。开发由学界与工业界贡献者社区驱动，测试基础设施由 atdepth 与 Climate Modeling Alliance 提供。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Oceananigans 是 Julia 编写的海洋流体动力学软件包，用有限体积
 
 ## 能力要点
 
-- 有限体积法求解非静力/静力 Boussinesq 方程
-- 同一份代码通过 CPU()/GPU() 切换在 Nvidia GPU 上运行
-- 提供文档、教程、示例脚本与持续更新的性能基准
-- 支持可微分工作流（Enzyme.jl/Reactant.jl 相关论文描述）
+- 有限体积求解非静力/静力 Boussinesq 方程，支持 Cartesian 与球壳域
+- 改 CPU() 为 GPU() 即可在 CUDA 支持的 NVIDIA GPU 上运行
+- WENO 平流等方案与多种参数化闭合方案（CATKE、ML 增强的 NORi）
+- 提供文档、教程、示例库与持续运行的性能基准面板
 
 ## 适用场景
 
-- 运行二维/三维湍流与海洋对流的数值模拟实验
-- 开展公里级全球海洋气候仿真研究
-- 教学与科研中演示地球流体动力学数值方法
+- 运行二维/三维湍流与海洋对流数值模拟
+- 开展公里级分辨率全球海洋气候模拟
+- 海洋边界层混合等参数化方案的训练与测试
+- 科研与教学中使用 GPU 加速流体动力学仿真
 
 ## 场景标签
 
- · 领域:气候/海洋科学计算
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L44: Oceananigans is a fast, friendly, flexible software package for finite volume simulations of the nonhydrostatic
+> L45: and hydrostatic Boussinesq equations on CPUs and GPUs.
 > L86: But there's more: loading CUDA.jl (via `using CUDA`) and changing `CPU()` to `GPU()` makes this code run on a CUDA-
-> L144: * **Lee et al. (2026), "NORi: An ML-augmented ocean boundary layer parameterization".**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `56eea01b5b39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ad9cbb34b515` · [字段定义](../../DATASET.md)*

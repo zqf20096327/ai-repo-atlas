@@ -1,6 +1,6 @@
 # avifenesh/glide-mq
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/avifenesh/glide-mq) · [官网](https://www.glidemq.dev) · 个人维护
+⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/avifenesh/glide-mq) · [官网](https://www.glidemq.dev) · 个人维护
 
 **给 Node.js 开发者提供带 AI 原语的 Valkey/Redis 消息队列**
 

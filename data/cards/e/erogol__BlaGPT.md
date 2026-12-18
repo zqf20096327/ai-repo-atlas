@@ -1,6 +1,6 @@
 # erogol/BlaGPT
 
-⭐ 124 · Python · 推送 2026-12-17 · [GitHub](https://github.com/erogol/BlaGPT) · 个人维护
+⭐ 124 · Python · 推送 2026-12-18 · [GitHub](https://github.com/erogol/BlaGPT) · 个人维护
 
 **小预算下基准测试 LM 架构、层与训练技巧的实验场**
 

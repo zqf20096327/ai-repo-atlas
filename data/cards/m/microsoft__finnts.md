@@ -1,6 +1,6 @@
 # microsoft/finnts
 
-⭐ 284 · R · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/finnts) · [官网](https://microsoft.github.io/finnts) · 组织维护
+⭐ 284 · R · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/finnts) · [官网](https://microsoft.github.io/finnts) · 组织维护
 
 **为财务时间序列生成自动化预测的 R 包**
 

@@ -1,6 +1,6 @@
 # GoatGit/super-survey
 
-⭐ 85 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GoatGit/super-survey) · [官网]( https://github.com/GoatGit/super-survey) · 个人维护 · 中文 README
+⭐ 85 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GoatGit/super-survey) · [官网]( https://github.com/GoatGit/super-survey) · 个人维护 · 中文 README
 
 **面向 agent 的多轮调研技能：把模糊问题转为循证研究报告**
 

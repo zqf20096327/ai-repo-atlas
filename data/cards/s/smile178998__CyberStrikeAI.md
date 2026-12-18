@@ -1,6 +1,6 @@
 # smile178998/CyberStrikeAI
 
-⭐ 37 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/smile178998/CyberStrikeAI) · 个人维护 · 中文 README
+⭐ 38 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/smile178998/CyberStrikeAI) · 个人维护 · 中文 README
 
 **授权安全测试的 AI Agent 工作台：意图转为受控执行**
 

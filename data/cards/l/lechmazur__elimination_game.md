@@ -1,6 +1,6 @@
 # lechmazur/elimination_game
 
-⭐ 297 · 推送 2026-01-07 · [GitHub](https://github.com/lechmazur/elimination_game) · 个人维护
+⭐ 296 · 推送 2026-01-07 · [GitHub](https://github.com/lechmazur/elimination_game) · 个人维护
 
 **多智能体淘汰赛式 LLM 社交推理/策略/欺骗评测基准**
 

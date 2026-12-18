@@ -1,6 +1,6 @@
 # leamariek/desktop-control
 
-⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/leamariek/desktop-control) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/leamariek/desktop-control) · 个人维护
 
 **用 Claude/Codex/Grok 操控 Windows/Linux 桌面应用的开源工具**
 

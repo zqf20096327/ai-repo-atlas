@@ -1,10 +1,10 @@
 # liyupi/ai-guide
 
-⭐ 23,010 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/liyupi/ai-guide) · [官网](https://ai.codefather.cn) · 个人维护 · 中文 README
+⭐ 23,035 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/liyupi/ai-guide) · [官网](https://ai.codefather.cn) · 个人维护 · 中文 README
 
-**免费 AI 知识库 + Vibe Coding 零基础教程，面向大众学习**
+**面向程序员与零基础者的 AI 资源与 Vibe Coding 教程知识库**
 
-程序员鱼皮维护的免费开放 AI 知识共享平台，以 Markdown 教程文档 + VuePress 建站形式组织内容。主体是《Vibe Coding 零基础入门教程》，覆盖 AI 编程工具选择、项目实战、经验技巧、产品变现与编程进阶；另含 AI 知识库导航（DeepSeek 上手与本地部署、Cursor/Claude Code 技巧、Spring AI 框架、工具测评、办公/视频等应用场景）。提供在线阅读站与 B 站视频教程，支持中英繁翻译，接受社区共建。教程文档为 CC BY-NC-SA 协议，禁止商业使用。
+免费开放的 AI 知识共享平台，以教程与资源汇总为主：包含一套 Vibe Coding 零基础入门教程（含基础必读、编程工具、项目实战、经验技巧、产品变现、编程学习、资源宝库等板块），以及按新手入门、AI 编程、工具测评、应用场景组织的导航清单，收录 Cursor、Claude Code、DeepSeek、Spring AI 等工具与框架的教程链接，并录制配套 B 站视频课程。内容以 Markdown 组织，配合 VuePress 建站在线阅读；教程文档采用 CC BY-NC-SA 4.0（禁商业使用），建站代码采用 MIT。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 零基础 Vibe Coding 教程，含工具选择、项目实战、变现路径
-- AI 知识库导航：DeepSeek 本地部署、Cursor/Claude Code 技巧、MCP 开发
-- 提供在线阅读站与配套 B 站视频课程
-- 教程文档 CC BY-NC-SA、建站代码 MIT 的双协议结构
+- Vibe Coding 零基础教程：涵盖工具选择、项目实战、变现与学习路线
+- AI 知识库导航：新手入门 / AI 编程 / 工具测评 / 应用场景分区
+- 提供 B 站配套视频教程与在线阅读站点
+- 教程内容 CC BY-NC-SA 4.0，建站代码 MIT 的双协议结构
 
 ## 适用场景
 
 - 零基础学习用 AI 编程工具做出并上线自己的产品
-- 查找 DeepSeek、Cursor 等工具的中文上手指南
-- 了解 AI 工具测评与变现思路
+- 按场景查找 Cursor、Claude Code、DeepSeek 等工具的中文教程
+- 了解 AI 编程学习路线与提示词、MCP 等概念资料
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5:  完全免费开放的 AI 知识共享平台 | 减少信息差，让每个人都能享受技术红利
 > L12: 这是一个 **完全免费开放** 的 AI 知识共享平台，汇总整合目前热门的 AI 工具相关信息，包括产品介绍、使用指南、工具测评、技巧分享、应用场景、AI 变现、行业资讯、教程资源等一系列内容。
-> L114: ├── 🔥 Vibe Coding 零基础教程/     # 重磅教程，强烈推荐
+> L20: ## 🔥 鱼皮的 Vibe Coding 零基础入门教程
+> L39: - 编程学习：为想深入学习编程的同学准备的进阶内容，包括学习路线、知识百科、资源大全、MCP 开发、面试刷题等
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4bfbf49f2272` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a5fc66513df0` · [字段定义](../../DATASET.md)*

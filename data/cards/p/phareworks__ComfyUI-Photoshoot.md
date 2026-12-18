@@ -1,6 +1,6 @@
 # phareworks/ComfyUI-Photoshoot
 
-⭐ 309 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phareworks/ComfyUI-Photoshoot) · 个人维护
+⭐ 310 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phareworks/ComfyUI-Photoshoot) · 个人维护
 
 **ComfyUI 节点套件：一次定义人物，批量生成系列提示词**
 

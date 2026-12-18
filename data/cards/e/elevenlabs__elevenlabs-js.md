@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-js
 
-⭐ 456 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
+⭐ 456 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
 
 **Node 开发者接入 ElevenLabs 语音 API 的官方 SDK**
 

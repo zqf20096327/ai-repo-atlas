@@ -1,6 +1,6 @@
 # EndoTheDev/omega
 
-⭐ 13 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EndoTheDev/omega) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/EndoTheDev/omega) · 个人维护
 
 **自托管 AI agent 平台：单二进制 CLI+WebUI，多 LLM 路由**
 

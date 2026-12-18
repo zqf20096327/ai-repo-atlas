@@ -1,6 +1,6 @@
 # llmmanorg/llmman
 
-⭐ 632 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 组织维护
+⭐ 632 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 组织维护
 
 **一条命令让任意 agent 跑在本地或托管模型上，模型以 OCI 镜像分发**
 

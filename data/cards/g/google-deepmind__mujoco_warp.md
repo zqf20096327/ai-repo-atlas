@@ -1,10 +1,10 @@
 # google-deepmind/mujoco_warp
 
-⭐ 1,715 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
+⭐ 1,718 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
 
-**面向机器人研究的 GPU 加速 MuJoCo 物理仿真器**
+**面向 NVIDIA GPU 的 MuJoCo 物理仿真加速版，服务机器人研究**
 
-MuJoCo 物理仿真器的 GPU 加速实现，由 Google DeepMind 与 NVIDIA 在 Newton 项目下维护，面向机器人研究提供高吞吐仿真。覆盖刚体接触、软体、布料、符号距离场等物理系统；提供与 MuJoCo 的 API 兼容（部分求解器/积分器/执行器特性除外），可作为 drop-in 替换使用；内置 GPU 批量渲染器支持光线追踪、鱼眼相机与多相机异构配置。需要 NVIDIA GPU 以获得快速仿真，CPU 仅用于开发调试。
+MuJoCo 物理仿真器的 GPU 加速实现，由 Google DeepMind 与 NVIDIA 在 Newton 项目下维护，面向机器人研究提供高吞吐仿真。支持刚体接触、软体、布料、符号距离场等系统；提供 PyPI 安装、浏览器教程与本地人形机器人示例；可作为 MuJoCo 的 drop-in 替代使用，并与 PyTorch（Playground、Isaac Lab、mjlab）和 JAX（MJX）生态集成。附批量渲染器与 nightly 基准测试；部分求解器、积分器与 Flex 特性尚不支持。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ MuJoCo 物理仿真器的 GPU 加速实现，由 Google DeepMind 与 NVIDIA 在 
 
 ## 能力要点
 
-- 面向 NVIDIA GPU 的高吞吐物理仿真，CPU 模式用于开发调试
-- 与 MuJoCo API 兼容，可作为 drop-in 替换（有部分特性例外清单）
-- GPU 批量渲染器支持光线追踪、鱼眼投影、多相机异构配置
-- 支持通过 Warp 进行实验性可微分仿真
+- GPU 加速物理仿真，支持刚体/软体/布料/SDF 等系统
+- 可作为 MuJoCo 的 drop-in 替代（有特性差异清单）
+- GPU 批量渲染器：多相机、鱼眼畸变、高斯泼溅渲染
+- 与 PyTorch（Isaac Lab/Playground/mjlab）和 JAX（MJX）生态集成
 
 ## 适用场景
 
-- 机器人研究中的大规模并行物理仿真与 RL 训练环境
-- 渲染多并行仿真世界的相机画面用于数据采集
-- 将现有 MuJoCo 工程迁移到 GPU 加速后端
+- 机器人 RL 训练中的 GPU 并行物理仿真
+- 批量渲染大量并行仿真世界的相机画面
+- 用 nightly 基准评估仿真吞吐
+- 将现有 MuJoCo 项目迁移到 GPU 运行
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+ · 领域:机器人/物理仿真
 
 ## 证据(README 行号)
 
 > L8: MJWarp is a GPU-accelerated version of the MuJoCo physics simulator, designed for NVIDIA hardware. MJWarp delivers h
-> L14: MuJoCo Warp requires an NVIDIA GPU for fast simulation but supports CPU for development and debugging.
+> L95: There are many ways to use MuJoCo Warp in your projects. In many cases, you can directly install and use MJWarp as 
+> L99: * MuJoCo Playground and reaf-sim are the official first-party PyTorch simulation frameworks built by the MuJoCo tea
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8f02db4a961f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8a19b365110` · [字段定义](../../DATASET.md)*

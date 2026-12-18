@@ -1,6 +1,6 @@
 # maplexrain/unyra
 
-⭐ 163 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/maplexrain/unyra) · 个人维护 · 中文 README
+⭐ 163 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/maplexrain/unyra) · 个人维护 · 中文 README
 
 **本地优先的 AI 探索式学习桌面应用：把问题变成可管理的知识节点**
 

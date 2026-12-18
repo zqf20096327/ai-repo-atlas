@@ -1,6 +1,6 @@
 # Koloyaaa/academic-translation-toolkit
 
-⭐ 169 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Koloyaaa/academic-translation-toolkit) · 个人维护 · 中文 README
+⭐ 172 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Koloyaaa/academic-translation-toolkit) · 个人维护 · 中文 README
 
 **把外文讲义翻译成中文网页学案的 AI Skills 工具包**
 

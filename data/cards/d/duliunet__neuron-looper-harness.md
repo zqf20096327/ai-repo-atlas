@@ -1,6 +1,6 @@
 # duliunet/neuron-looper-harness
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/duliunet/neuron-looper-harness) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/duliunet/neuron-looper-harness) · 个人维护 · 中文 README
 
 **面向 AI 辅助开发的术语门控 agent 技能套件**
 

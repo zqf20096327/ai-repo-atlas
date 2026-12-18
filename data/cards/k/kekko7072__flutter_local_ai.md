@@ -1,6 +1,6 @@
 # kekko7072/flutter_local_ai
 
-⭐ 53 · Dart · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
+⭐ 53 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
 
 **Flutter 插件：调系统原生 AI API 实现本地推理，无需打包模型**
 

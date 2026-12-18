@@ -1,6 +1,6 @@
 # aadityansha06/vecdb
 
-⭐ 18 · C · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aadityansha06/vecdb) · 个人维护
+⭐ 17 · C · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aadityansha06/vecdb) · 个人维护
 
 **C 从零实现的磁盘级 ANN 向量数据库，含延迟删除安全架构**
 

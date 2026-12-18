@@ -1,6 +1,6 @@
 # ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide
 
-⭐ 57 · 推送 2026-12-12 · [GitHub](https://github.com/ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 64 · 推送 2026-12-12 · [GitHub](https://github.com/ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向高校师生的 CoreGold 虚拟卡跨境订阅支付指南**
 

@@ -1,6 +1,6 @@
 # kennethlaw325/awesome-llm-knowledge-systems
 
-⭐ 98 · HTML · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kennethlaw325/awesome-llm-knowledge-systems) · 个人维护 · 中文 README
+⭐ 99 · HTML · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kennethlaw325/awesome-llm-knowledge-systems) · 个人维护 · 中文 README
 
 **面向工程师的 LLM 知识工程统一指南（14 章，含 RAG/记忆/技能等）**
 

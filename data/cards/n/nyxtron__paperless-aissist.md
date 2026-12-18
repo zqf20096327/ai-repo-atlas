@@ -1,6 +1,6 @@
 # nyxtron/paperless-aissist
 
-⭐ 86 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nyxtron/paperless-aissist) · [官网](https://nyxtron.github.io/paperless-aissist/) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nyxtron/paperless-aissist) · [官网](https://nyxtron.github.io/paperless-aissist/) · 个人维护
 
 **为 Paperless-ngx 提供可控的 LLM 文档元数据处理与视觉 OCR**
 

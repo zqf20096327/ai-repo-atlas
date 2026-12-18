@@ -1,10 +1,10 @@
 # spmallick/learnopencv
 
-⭐ 23,289 · Jupyter Notebook · 推送 2026-12-14 · [GitHub](https://github.com/spmallick/learnopencv) · [官网](https://www.learnopencv.com/) · 组织维护
+⭐ 23,289 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/spmallick/learnopencv) · [官网](https://www.learnopencv.com/) · 组织维护
 
-**面向 CV/深度学习学习者的教程博客配套代码集**
+**计算机视觉/深度学习博客文章配套代码示例合集，供开发者学习**
 
-LearnOpenCV.com 博客的文章代码合集，覆盖计算机视觉、深度学习与 AI 研究主题，条目以博客文章与对应代码链接的清单形式组织，涉及 OpenCV（C++/Python）、目标检测、图像分割、3D 重建、SLAM、VLM、RAG、模型微调与边缘部署等内容。仓库由计算机视觉咨询公司 BigVision.AI 维护。本仓库为教程示例代码的索引集合，按 README 不含产品安装命令与运行说明。
+LearnOpenCV.com 博客的配套代码仓库，收录计算机视觉、深度学习与 AI 研究文章对应的 C++ 与 Python 示例，按博客文章列表组织，条目以表格形式列出文章链接与代码入口，覆盖目标检测、图像分割、深度估计、SLAM、3D 重建、OCR、姿态估计、微调训练、边缘部署等主题。仓库本身由计算机视觉咨询公司 BigVision.AI 维护，不以产品形式发布，需按各文章说明安装 OpenCV、PyTorch 等对应依赖运行示例。
 
 ## 筛选速览
 
@@ -26,26 +26,25 @@ LearnOpenCV.com 博客的文章代码合集，覆盖计算机视觉、深度学�
 
 ## 能力要点
 
-- 汇总博客文章与对应示例代码的索引清单
-- 主题覆盖 OpenCV 经典视觉算法与深度学习、多模态模型
-- 含边缘设备部署（Jetson、Raspberry Pi、Arduino）文章条目
-- 由计算机视觉咨询公司 BigVision.AI 维护
+- 收录博客文章的 C++ 与 Python 配套代码示例
+- 主题覆盖 OpenCV 基础操作到 3D 重建、SLAM、VLM 等方向
+- 按博客文章列表组织，含文章链接与代码入口
 
 ## 适用场景
 
-- 按主题查找计算机视觉算法的示例代码
-- 学习 OpenCV C++ 与 Python 的具体用法
-- 查找目标检测、分割、3D 重建等论文复现教程
+- 按文章学习 OpenCV 图像处理与视频处理的基础用法
+- 查找目标检测、分割、深度估计等任务的示例代码
+- 参考 VLM、RAG、边缘部署等主题的实践代码
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `图像视频处理` `目标检测` `OCR` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This repository contains code for Computer Vision, Deep learning, and AI research articles shared on our blog LearnO
-> L11:  LearnOpenCV is maintained by BigVision.AI , a computer vision and AI consulting company. We help organizations des
 > L19: ## List of Blog Posts
+> L21: |Blog Post|Code|
 
 ## 星数曲线
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3b4a83c16ab0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `320ebc159953` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # FudanDISC/J1Bench
 
-⭐ 17 · Python · 推送 2026-04-07 · [GitHub](https://github.com/FudanDISC/J1Bench) · [官网](https://j1bench.github.io/) · 组织维护 · 中文 README
+⭐ 18 · Python · 推送 2026-04-07 · [GitHub](https://github.com/FudanDISC/J1Bench) · [官网](https://j1bench.github.io/) · 组织维护 · 中文 README
 
 **法律 LLM 智能体交互式评测基准（环境+数据+评测）**
 

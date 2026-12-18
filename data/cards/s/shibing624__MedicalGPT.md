@@ -1,6 +1,6 @@
 # shibing624/MedicalGPT
 
-⭐ 5,925 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/shibing624/MedicalGPT) · 个人维护 · 中文 README
+⭐ 5,926 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/shibing624/MedicalGPT) · 个人维护 · 中文 README
 
 **面向医疗场景的四阶段大模型训练框架（PT/SFT/RLHF/DPO）**
 

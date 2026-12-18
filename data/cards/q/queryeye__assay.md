@@ -1,6 +1,6 @@
 # queryeye/assay
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/queryeye/assay) · [官网](https://queryeye.jp/en/assay.html) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/queryeye/assay) · [官网](https://queryeye.jp/en/assay.html) · 个人维护
 
 **派生 LLM 权重的入货检查工具：不加载模型即可核对改动**
 

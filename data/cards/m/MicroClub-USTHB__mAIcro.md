@@ -1,6 +1,6 @@
 # MicroClub-USTHB/mAIcro
 
-⭐ 41 · Python · MIT · 推送 2026-03-30 · [GitHub](https://github.com/MicroClub-USTHB/mAIcro) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MicroClub-USTHB/mAIcro) · 组织维护
 
 **面向社区与组织的 RAG 知识问答服务（基于 Discord）**
 

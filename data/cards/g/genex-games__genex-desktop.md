@@ -1,16 +1,16 @@
 # genex-games/genex-desktop
 
-⭐ 960 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/genex-games/genex-desktop) · [官网](https://genex.games/desktop) · 组织维护
+⭐ 962 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/genex-games/genex-desktop) · [官网](https://genex.games/desktop) · 组织维护 · 中文 README
 
-**AI 原生游戏开发桌面应用：Agent 自动搭建引擎并构建、试玩游戏**
+**给游戏开发者用 AI agent 搭建并测试游戏的桌面应用**
 
-开源桌面应用，面向用 AI 做游戏开发的用户：Agent 负责安装配置引擎（Unreal、Unity、Godot、Roblox Studio、Three.js）、构建游戏并自主试玩测试。可接入多种云端编码 Agent（Claude Code、Codex 等），也可配合 Ollama、LM Studio、llama.cpp 等本地模型运行；支持多 Agent 混合编排（主 Agent、worker、reviewer）。内置 Genex Tools 统一 CLI/MCP 服务路由资产生成模型（Tripo、Meshy、ElevenLabs 等），提供插件系统与 Marketplace。限制：README 自述处于早期阶段；Windows 版为未签名预览版。
+开源桌面应用，面向游戏开发场景：agent 自主完成引擎配置、游戏构建与试玩测试，支持 Unreal Engine、Unity、Godot、Roblox Studio、Three.js 等引擎。可接入 Claude Code、Codex、Cursor 等 AI 或 Ollama、LM Studio、llama.cpp 本地模型，支持多 agent 混合模型分工。内置 Genex Tools 通过统一 CLI 与 MCP server 调用 Tripo、Meshy、ElevenLabs 等资产生成工具，支持插件系统与 Marketplace 分发，可发布到 Web/Mac/Windows/Linux。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Agent 自主完成引擎搭建、游戏构建与试玩测试
-- 支持云端与本地模型（Ollama/LM Studio/llama.cpp）多 Agent 混合编排
-- Genex Tools 通过单一 CLI 与 MCP 服务路由 3D/动画/音频/图像资产生成工具
-- 插件系统支持本地加载与 GitHub 安装，经 Marketplace 分发
+- agent 自主完成引擎搭建、游戏构建与试玩测试
+- 接入云端 AI 与本地模型（Ollama/LM Studio/llama.cpp），多 agent 可混用模型
+- Genex Tools 统一 CLI 与 MCP server 路由资产生成工具
+- 插件系统与 Marketplace，支持从 GitHub 安装插件
 
 ## 适用场景
 
-- 用自然语言让 Agent 在主流游戏引擎中构建游戏
-- 在本地模型上运行游戏开发 Agent 而不依赖云端
-- 通过统一 CLI/MCP 接口为游戏生成 3D 模型、音效等资产
-- 开发并发布 Genex 插件扩展 Agent 工具能力
+- 用自然语言让 agent 在多引擎中搭建游戏
+- 本地模型驱动的离线游戏开发流程
+- 一个 CLI 调用多种 3D/音频/图像资产生成工具
+- 开发并分发游戏开发类插件
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8:  Open-source desktop app for AI-native game dev. Agents set up the engine, build your game and play-test it by thems
-> L14:  Genex, a desktop app for game dev with AI: Unreal Engine, Unity, Godot, Roblox and Three.js, with built-in game de
-> L48: → Or local models: Ollama, LM Studio, llama.cpp\
+> L50: → Any AI: Claude Code, Codex (ChatGPT), Antigravity, Cursor, Grok, OpenCode and OpenRouter\
+> L51: → Or local models: Ollama, LM Studio, llama.cpp\
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c6102b565ca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `206a1b52b1a0` · [字段定义](../../DATASET.md)*

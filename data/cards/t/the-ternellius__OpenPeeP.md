@@ -1,6 +1,6 @@
 # the-ternellius/OpenPeeP
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/the-ternellius/OpenPeeP) · [官网](https://the-ternellius.github.io/OpenPeeP/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/the-ternellius/OpenPeeP) · [官网](https://the-ternellius.github.io/OpenPeeP/) · 个人维护
 
 **macOS 语音控制电脑工具：说话即可驱动 Mac 完成操作**
 

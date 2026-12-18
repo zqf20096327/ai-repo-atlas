@@ -1,6 +1,6 @@
 # YanivZalach/IceGraph
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/YanivZalach/IceGraph) · [官网](https://yanivzalach.github.io/IceGraph-Site/) · 个人维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/YanivZalach/IceGraph) · [官网](https://yanivzalach.github.io/IceGraph-Site/) · 个人维护
 
 **Apache Iceberg 元数据调试与图可视化平台，面向数据工程师**
 

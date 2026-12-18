@@ -1,6 +1,6 @@
 # erick-hj010/muse-self-guide
 
-⭐ 174 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/erick-hj010/muse-self-guide) · 个人维护 · 中文 README
+⭐ 181 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/erick-hj010/muse-self-guide) · 个人维护 · 中文 README
 
 **给 Muse 个人智能体的中文搭建指南技能：逐步搭出个人班子**
 

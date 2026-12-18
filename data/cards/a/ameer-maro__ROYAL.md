@@ -1,6 +1,6 @@
 # ameer-maro/ROYAL
 
-⭐ 5 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/ameer-maro/ROYAL) · [官网](https://royal-x-ten.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多合一个人工作空间：计划、笔记、搜索、翻译与工具整合**
 

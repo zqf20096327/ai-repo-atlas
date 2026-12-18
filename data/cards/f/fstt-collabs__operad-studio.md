@@ -1,6 +1,6 @@
 # fstt-collabs/operad-studio
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/fstt-collabs/operad-studio) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地可视化画布：为个人构建和运行数据与机器学习流水线**
 
@@ -11,7 +11,7 @@ Operad Studio 是运行在本地的桌面式应用，通过浏览器连接本地
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # langgraph4j/langgraph4j
 
-⭐ 2,144 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
+⭐ 2,147 · Java · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 组织维护
 
 **Java 版有状态多智能体图编排库，兼容 Langchain4j 与 Spring AI**
 

@@ -1,6 +1,6 @@
 # thetahealth/ironm
 
-⭐ 498 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/thetahealth/ironm) · [官网](https://ironm.mirobody.ai) · 组织维护 · 中文 README
+⭐ 525 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/thetahealth/ironm) · [官网](https://ironm.mirobody.ai) · 组织维护 · 中文 README
 
 **面向健身用户的 AI 教练：整合训练、饮食与睡眠数据生成计划**
 

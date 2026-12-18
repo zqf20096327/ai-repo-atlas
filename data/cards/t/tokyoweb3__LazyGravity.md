@@ -1,6 +1,6 @@
 # tokyoweb3/LazyGravity
 
-⭐ 246 · TypeScript · MIT · 推送 2026-09-06 · [GitHub](https://github.com/tokyoweb3/LazyGravity) · 个人维护
+⭐ 245 · TypeScript · MIT · 推送 2026-09-06 · [GitHub](https://github.com/tokyoweb3/LazyGravity) · 个人维护
 
 **通过 Discord/Telegram 远程操控本机 Antigravity IDE 的本地机器人**
 

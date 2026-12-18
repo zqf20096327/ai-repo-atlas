@@ -1,6 +1,6 @@
 # shawntabrizi/polkadot-chat-agents
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/shawntabrizi/polkadot-chat-agents) · [官网](https://www.shawntabrizi.com/polkadot-chat-agents/) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shawntabrizi/polkadot-chat-agents) · [官网](https://www.shawntabrizi.com/polkadot-chat-agents/) · 个人维护
 
 **在 Polkadot 应用中运行并对话自建 AI 代理的部署工具**
 

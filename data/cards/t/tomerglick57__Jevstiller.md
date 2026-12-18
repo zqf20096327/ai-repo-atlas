@@ -1,6 +1,6 @@
 # tomerglick57/Jevstiller
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
 
 **把重复的分类调用蒸馏成本地小模型的 Jev 兼容代理**
 

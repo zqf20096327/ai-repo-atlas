@@ -1,6 +1,6 @@
 # instavm/coderunner
 
-⭐ 905 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 组织维护
+⭐ 905 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 组织维护
 
 **本地运行的沙箱 AI 助手，可托管其他 coding agent**
 

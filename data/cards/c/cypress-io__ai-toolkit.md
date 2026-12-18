@@ -1,6 +1,6 @@
 # cypress-io/ai-toolkit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cypress-io/ai-toolkit) · [官网](https://www.cypress.io) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cypress-io/ai-toolkit) · [官网](https://www.cypress.io) · 组织维护
 
 **为 AI 编码工具提供 Cypress 专属技能与上下文的工具包**
 

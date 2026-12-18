@@ -1,6 +1,6 @@
 # xgwangdl/AI-Interview
 
-⭐ 271 · Java · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/xgwangdl/AI-Interview) · 个人维护 · 中文 README
+⭐ 270 · Java · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/xgwangdl/AI-Interview) · 个人维护 · 中文 README
 
 **面向求职开发者的 AI 模拟面试训练系统：录答、追问、逐题评分**
 

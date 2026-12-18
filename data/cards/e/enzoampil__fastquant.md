@@ -1,6 +1,6 @@
 # enzoampil/fastquant
 
-⭐ 1,767 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/enzoampil/fastquant) · 组织维护
+⭐ 1,766 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/enzoampil/fastquant) · 组织维护
 
 **量化交易者用 3 行代码回测与优化交易策略**
 

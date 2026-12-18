@@ -1,6 +1,6 @@
 # tanbro/uiautomator2-mcp-server
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tanbro/uiautomator2-mcp-server) · 个人维护 · 中文 README
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tanbro/uiautomator2-mcp-server) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 控制 Android 设备的服务器**
 

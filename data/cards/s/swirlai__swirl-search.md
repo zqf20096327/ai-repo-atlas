@@ -1,16 +1,16 @@
 # swirlai/swirl-search
 
-⭐ 3,045 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/swirlai/swirl-search) · [官网](https://swirlaiconnect.com/) · 组织维护
+⭐ 3,045 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/swirlai/swirl-search) · [官网](https://swirlaiconnect.com/) · 组织维护
 
-**联邦式 AI 搜索与 RAG 引擎：不搬数据直连 100+ 应用问答**
+**企业知识联邦 AI 搜索与 RAG 引擎：数据不动即取答案**
 
-SWIRL Community 是 Apache 2.0 开源的联邦搜索与 RAG 系统：以用户自身权限实时查询 100+ 数据源，就地重排结果（余弦向量相似性，spaCy+NLTK），可选用自己的 OpenAI key 生成带引用的回答，无需向量数据库与 ETL。提供 Galaxy UI、REST API、Pipeline Processor 架构，结果可存 SQLite 或 Postgres。Docker 一条命令部署，约两分钟启动；另存在商业版 SWIRL Enterprise 提供三遍重排、MCP server 等能力。
+自托管的联邦搜索与 RAG 平台：向用户的 100+ 应用源发起实时查询，按用户权限取回结果，经余弦相似度重排（spaCy+NLTK）、去重与结果混合后，可用自己的 OpenAI key 生成带引用的回答。无需向量数据库与 ETL，数据留在原处；结果可存入 SQLite 或 Postgres。提供 Galaxy UI 与 REST API，Docker 约 2 分钟启动；默认 admin 密码公开，需自行替换。Docker 版关停后不保留配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@ SWIRL Community 是 Apache 2.0 开源的联邦搜索与 RAG 系统：以用户�
 
 ## 能力要点
 
-- 联邦搜索 100+ 连接器，数据留在原地不复制
-- 实时 RAG 带可点击引用，使用用户自己的 OpenAI key
-- 余弦向量相似性重排、去重与结果混合器
-- Docker 单命令部署，默认即可搜索 Arxiv/European PMC/Google News
+- 联邦搜索+RAG 覆盖 100+ 连接器，数据留在原处，无需向量库与 ETL
+- 按用户源端权限实时查询并重排（spaCy 余弦相似度+NLTK）
+- 用自己的 OpenAI key 做带引用的实时 RAG
+- Apache 2.0，提供 Galaxy UI、REST API 与可扩展的 Connector/Mixer
 
 ## 适用场景
 
 - 跨 SharePoint、Confluence、Drive 做带来源链接的知识库搜索
-- 客服助手检索文档与工单并生成有据回答
-- 开发者跨 GitHub、Jira 与文档做统一搜索
+- 搭建检索文档与工单并起草有据回复的客服助手
+- 跨团队工具做统一搜索且沿用现有权限
+- 基于 GitHub、Jira 与文档的开发者助手
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: Ask a question. SWIRL searches your apps live, ranks the results, and returns an answer with sources you can click t
 > L22: Most "AI search" asks you to copy everything into a vector database first, then govern that copy forever. SWIRL ski
+> L68: - Federated search and RAG across 100+ connectors, with your data left in place.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `06e81ba8460d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b28dbdbbc0b9` · [字段定义](../../DATASET.md)*

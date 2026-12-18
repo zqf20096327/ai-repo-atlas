@@ -1,6 +1,6 @@
 # ShinRalexis/DeepLocal
 
-⭐ 19 · C# · 推送 2026-10-15 · [GitHub](https://github.com/ShinRalexis/DeepLocal) · [官网](https://www.elecktrastudio.com) · 个人维护
+⭐ 20 · C# · 推送 2026-10-15 · [GitHub](https://github.com/ShinRalexis/DeepLocal) · [官网](https://www.elecktrastudio.com) · 个人维护
 
 **Windows 离线桌面翻译器：通过本地 Ollama 模型做 DeepL 式翻译**
 

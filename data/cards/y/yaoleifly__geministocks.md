@@ -1,6 +1,6 @@
 # yaoleifly/geministocks
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yaoleifly/geministocks) · [官网](https://monk.party/invest/) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yaoleifly/geministocks) · [官网](https://monk.party/invest/) · 个人维护 · 中文 README
 
 **自带模型（BYOM）的 AI 投研工具：把财经新闻生成结构化分析报告**
 

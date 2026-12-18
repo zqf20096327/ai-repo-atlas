@@ -1,6 +1,6 @@
 # wfondrie/mokapot
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/wfondrie/mokapot) · [官网](https://mokapot.readthedocs.io) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/wfondrie/mokapot) · [官网](https://mokapot.readthedocs.io) · 组织维护
 
 **蛋白质组学肽段检测的半监督学习 Python 库**
 

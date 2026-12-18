@@ -1,6 +1,6 @@
 # henderson-01/Ollama-uninstall-guides
 
-⭐ 18 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/henderson-01/Ollama-uninstall-guides) · 个人维护
+⭐ 19 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/henderson-01/Ollama-uninstall-guides) · 个人维护
 
 **Ollama 卸载指南与脚本：覆盖 macOS/Windows/Linux 清理**
 

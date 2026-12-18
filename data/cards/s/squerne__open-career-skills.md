@@ -1,6 +1,6 @@
 # squerne/open-career-skills
 
-⭐ 34 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/squerne/open-career-skills) · [官网](https://jobmentis.com/?ref=oss-prompts) · 组织维护
+⭐ 35 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/squerne/open-career-skills) · [官网](https://jobmentis.com/?ref=oss-prompts) · 组织维护
 
 **求职者的 Claude Code 技能集：基于真实履历改简历、模拟面试**
 

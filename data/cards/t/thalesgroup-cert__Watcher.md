@@ -1,10 +1,10 @@
 # thalesgroup-cert/Watcher
 
-⭐ 1,537 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/thalesgroup-cert/Watcher) · [官网](https://thalesgroup-cert.github.io/Watcher/) · 组织维护
+⭐ 1,538 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/thalesgroup-cert/Watcher) · [官网](https://thalesgroup-cert.github.io/Watcher/) · 组织维护
 
-**AI 驱动的网络威胁情报与狩猎平台**
+**给安全团队的自托管威胁情报与狩猎平台，AI 生成简报**
 
-基于 Django 与 React 的威胁情报平台，用于发现和监测新兴网络安全威胁。功能覆盖：LLM 驱动的威胁情报分析（支持多种 LLM 提供商，含默认 AI、回退机制与本地模型）、CVE 与勒索软件情报聚合（cve.circl.lu、ransomware.live）、CERT 公告 RSS 趋势监测、合法域名管理、信息泄露监控（Pastebin、GitHub 等）、恶意域名监控（TLSH 模糊哈希）与可疑域名检测（dnstwist、certstream）。支持 Docker 部署，集成 TheHive 与 MISP。
+由 Thales Group CERT 开发的自托管平台：每 30 分钟读取 CERT 与安全情报源，跟踪新闻、漏洞（CISA KEV/EPSS）、仿冒域名、证书透明度、数据泄露与恶意网站监控，检测结果可导出至 TheHive、Cortex、MISP 并支持 Slack/邮件通知。AI 部分用于撰写周报与突发新闻，可配置 OpenAI、Anthropic、Gemini、Ollama 等任意 OpenAI 兼容端点及回退顺序。基于 Django 与 React，单进程运行（无 Celery/Redis），通过 Docker Compose 部署。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLM 驱动的威胁情报摘要，支持多提供商回退与本地模型（Qwen2.5-0.5B via llama.cpp）
-- CVE/勒索软件情报：CISA KEV 在野利用标记与 EPSS 评分
-- 证书透明度监控（certstream）与 DGA 域名检测（dnstwist）
-- TheHive 全量同步与 MISP IOC 导出集成
+- 30 分钟周期聚合 CERT 与安全情报源，按严重性聚类生成 AI 简报
+- 仿冒域名监测（dnstwist、Certificate Transparency、子域名接管）
+- 数据泄露搜索附页面截图，恶意网页版本化 diff 追踪
+- 集成 TheHive/Cortex/MISP，支持 LDAP 与 OIDC 单点登录
 
 ## 适用场景
 
-- 监测针对组织的可疑/仿冒域名
-- 聚合多 CERT 来源的威胁趋势并生成周报
-- 监控代码托管与 Pastebin 上的凭据/API key 泄露
-- 将 IOC 导出至 MISP 或同步至 TheHive
+- 每天自动跟踪与本组织相关的安全新闻与漏洞动态
+- 监控品牌仿冒域名与子域名接管风险
+- 在 paste 站点与代码托管平台上搜索本组织泄露数据
+- 将威胁指标导出到 MISP 或推送 TheHive 告警
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L31: Watcher is a Django & React JS platform designed to discover and monitor emerging cybersecurity threats with **AI-p
-> L39: - **AI-Driven Threat Intelligence** - Transform raw threat data into actionable intelligence with the LLM of your c
-> L76: - **llama.cpp** - Runs the small local model (Qwen2.5-0.5B) in its own container, used when no LLM provider answers
+> L28: Watcher is a self-hosted platform, built by the Thales Group CERT, that keeps an eye on the threats aimed at your o
+> L87: - **AI**: OpenAI, Anthropic, Gemini, Ollama or any OpenAI-compatible endpoint, with a default and a fallback order;
+> L83: Watcher's modular architecture ensures scalability, reliability, and easy integration with your existing security s
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `9bffd6189cf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4b9e1f2c8fb6` · [字段定义](../../DATASET.md)*

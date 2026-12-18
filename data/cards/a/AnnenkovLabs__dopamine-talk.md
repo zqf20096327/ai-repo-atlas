@@ -1,6 +1,6 @@
 # AnnenkovLabs/dopamine-talk
 
-⭐ 16 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AnnenkovLabs/dopamine-talk) · [官网](https://dopamine.annenkov.me) · 个人维护
+⭐ 17 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AnnenkovLabs/dopamine-talk) · [官网](https://dopamine.annenkov.me) · 个人维护
 
 **给 AI 编码代理去说教腔的 SKILL.md 提示词包**
 

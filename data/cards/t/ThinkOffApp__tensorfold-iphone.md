@@ -1,6 +1,6 @@
 # ThinkOffApp/tensorfold-iphone
 
-⭐ 432 · Swift · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护
+⭐ 432 · Swift · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护
 
 **在 8 GB iPhone 上离线运行 35B 模型的语音/文字聊天应用**
 

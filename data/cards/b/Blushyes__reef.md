@@ -1,6 +1,6 @@
 # Blushyes/reef
 
-⭐ 83 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Blushyes/reef) · [官网](https://blushyes.github.io/reef-site) · 个人维护 · 中文 README
+⭐ 82 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Blushyes/reef) · [官网](https://blushyes.github.io/reef-site) · 个人维护 · 中文 README
 
 **面向 AI 编码时代的精简终端工作台：浏览、审查与交付代码**
 

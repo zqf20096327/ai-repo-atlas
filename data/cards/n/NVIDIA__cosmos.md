@@ -1,10 +1,10 @@
 # NVIDIA/cosmos
 
-⭐ 12,636 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/cosmos) · [官网](https://www.nvidia.com/en-us/ai/cosmos/) · 组织维护
+⭐ 12,644 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/cosmos) · [官网](https://www.nvidia.com/en-us/ai/cosmos/) · 组织维护
 
-**面向 Physical AI 开发者的世界模型与数据平台**
+**为物理 AI 开发者提供世界模型、数据集与工具的开放平台**
 
-NVIDIA Cosmos 是构建物理 AI 应用的开放平台，覆盖机器人、自动驾驶、智能基础设施、制造、医疗、农业等行业。当前模型族 Cosmos 3 为基于统一 Mixture-of-Transformers 架构的 omnimodal 世界模型，分 Reasoner（文本/视觉输入→文本）与 Generator（多模态输入→视觉/音频/动作）两类，提供 Super/Nano/Edge 三档规模。仓库提供 cookbook 形式的 agent 可运行配方、快速上手示例，以及配套的训练、数据整理与评估工具（Cosmos Framework/Curator/Evaluator）。需先申请 Guardrail 门控仓库访问权，首跑下载 16B checkpoint，扩散步骤计算量大。
+NVIDIA Cosmos 是面向物理 AI 应用的开放平台，覆盖机器人、自动驾驶、智能基础设施等行业。当前模型家族 Cosmos 3 基于 Mixture-of-Transformers 架构，含 Reasoner（世界理解与任务规划）与 Generator（世界模拟、未来预测、合成数据）两类。仓库提供 quickstart 示例、推理与后训练配方、Cookbook，以及训练框架 Cosmos Framework、数据策展 Cosmos Curator、评测系统 Cosmos Evaluator。模型按部署规模分 Super/Nano/Edge 三档，运行需 Hugging Face gated access，输出默认带 guardrails。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ NVIDIA Cosmos 是构建物理 AI 应用的开放平台，覆盖机器人、自�
 
 ## 能力要点
 
-- Cosmos 3 三个基础模型：Super 64B、Nano 16B、Edge 4B，按部署层级划分
-- Reasoner 与 Generator 双塔：世界理解/规划与模拟/预测/合成数据生成
-- 配套 Cosmos Framework（SFT/LoRA/RL/蒸馏）、Curator、Evaluator 平台组件
-- 默认开启 guardrail；发布 FP8 静态 checkpoint 与后训练示例 checkpoint
+- Cosmos 3 双塔架构：Reasoner（文本理解/规划）与 Generator（视频/音频/动作生成）
+- 三档基础模型：64B Super、16B Nano、4B Edge，覆盖数据中心到 Jetson 边缘部署
+- 平台配套 Cosmos Framework（SFT/LoRA/RL/蒸馏）、Curator（数据策展）与 Evaluator（评测）
+- 支持 vLLM、SGLang、TensorRT-LLM、NIM 等多种服务后端
 
 ## 适用场景
 
-- 生成合成驾驶数据并构建自动驾驶仿真
-- 运行机器人策略的实时视觉推理与闭环仿真
-- 在自有数据上做 SFT/LoRA/蒸馏后训练
-- 通过 OpenAI 兼容 API 部署世界模型推理服务
+- 为机器人生成合成训练数据与闭环策略仿真
+- 生成自动驾驶多视角仿真视频与场景迁移数据
+- 后训练定制世界模型用于视觉推理与任务规划
 
 ## 场景标签
 
-`多模态` `微调` · 领域:感知与多模态
+`模型评测` `微调` `视频生成` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L37: NVIDIA Cosmos is an open platform for building physical AI applications, supporting industry verticals such as robo
-> L39: **Cosmos 3**, the current model family, is a suite of omnimodal world models built on a unified Mixture-of-Transfor
-> L50: The recipes are supported by the Cosmos platform, including Cosmos Framework for training infra (SFT, LoRA, RL, dis
+> L46: |**Generator**|text, vision, audio, action|vision, audio, action|world simulation, future prediction, synthetic dat
+> L130: Cosmos 3 runs on Diffusers, Transformers, vLLM, vLLM-Omni, SGLang, TensorRT-LLM, and NIM. Pick a backend in the en
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e3b54664438c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `806d5d717089` · [字段定义](../../DATASET.md)*

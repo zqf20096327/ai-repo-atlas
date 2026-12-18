@@ -1,6 +1,6 @@
 # pragatidev/AIAgentsBootcamp
 
-⭐ 38 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
 
 **Udemy AI Agent 课程配套实验室仓库：从零构建三个 agent 项目**
 

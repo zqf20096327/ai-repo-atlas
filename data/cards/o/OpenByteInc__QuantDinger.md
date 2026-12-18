@@ -1,10 +1,10 @@
 # OpenByteInc/QuantDinger
 
-⭐ 14,481 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/OpenByteInc/QuantDinger) · [官网](https://ai.quantdinger.com) · 组织维护 · 中文 README
+⭐ 14,505 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/OpenByteInc/QuantDinger) · [官网](https://ai.quantdinger.com) · 组织维护 · 中文 README
 
-**自托管的 AI 量化交易研究与实盘执行平台**
+**自托管量化交易 OS：AI 研究加策略回测与实盘执行**
 
-QuantDinger 定位为面向独立交易者、Python 策略作者与小团队的量化研究平台，功能覆盖 AI 研究、Python 指标与 Strategy API V2 开发、因子研究、服务端回测、参数优化、模拟/实盘多资产执行、风控与审计日志。部署以 Docker Compose 为主，提供预构建镜像、源码部署与 AWS Marketplace 三条路径；支持 Web、移动 H5、Human API、Agent Gateway 与 MCP 多端接入。社区可维护指标与策略文件库；架构基于 Python 3.12、PostgreSQL、Redis、Kafka 与 Celery worker 分工。
+面向独立交易者、Python 策略作者与小团队的自托管量化交易平台：提供多供应商 AI 研究（对话分析、基本面、公告与新闻）、Python 指标与 Strategy API V2 开发、因子实验（含 IC 保持与 FDR 控制）、参数优化回测（walk-forward 与盲测试集）、模拟与实盘多市场执行、信号型虚拟账户与风控审计。通过 Docker Compose 部署，后端拆分为交易、策略评估、回测等多个 worker 进程；另提供桌面启动器、移动 H5、Agent Gateway、MCP 与 CLI 接入，并给出 AWS Marketplace 部署路径。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ QuantDinger 定位为面向独立交易者、Python 策略作者与小团队的�
 
 ## 能力要点
 
-- Factor Lab 支持 40 类因子并含 IC 保持、FDR 控制等检验机制
-- 策略进化支持随机/网格/TPE 优化与 walk-forward 验证
-- Web、移动 H5、Human API、Agent Gateway、MCP 多种接入方式
-- PostgreSQL+Redis+Kafka 的容器化架构，含沙箱执行不可信策略代码
+- 多供应商 AI 研究：对话分析、基本面、公告与新闻
+- Factor Lab 基准最多 40 个技术/基本面/TA-Lib/Qlib 因子，含 out-of-sample IC 与 Benjamini-Hochberg FDR 控制
+- 策略演化支持随机/网格/TPE 优化、walk-forward 验证、PBO、Deflated Sharpe 与 Monte Carlo 压力测试
+- 单后端镜像拆分为 trading-worker、strategy-evaluator、celery 等多个 Compose 进程
 
 ## 适用场景
 
-- 本地部署一套私人量化研究工作流（数据、策略、回测、执行）
-- 给小型交易团队搭建带风控与审计日志的模拟/实盘执行栈
-- 通过 MCP 或 Agent Gateway 让 agent 调用回测与因子研究任务
+- 自托管管理加密交易所与券商账户的模拟及实盘交易
+- 用 Python 编写指标与策略并做服务端回测和参数优化
+- 用 AI 代理生成基本面、公告与新闻研究内容
+- 通过信号型虚拟账户在不连券商的情况下验证信号并累计权益曲线
 
 ## 场景标签
 
@@ -38,9 +39,8 @@ QuantDinger 定位为面向独立交易者、Python 策略作者与小团队的�
 ## 证据(README 行号)
 
 > L202: QuantDinger is an **open-source AI Trading OS** for independent traders, Python
-> L203: strategy authors, and small teams. Its local-first, self-hosted design keeps
 > L207: - multi-provider AI research, including conversational analysis, fundamentals, filings, and news;
-> L212: - web, mobile H5, human API, Agent Gateway, and MCP access;
+> L211: - paper and live execution across crypto exchanges and traditional brokers;
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a405419ce737` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `fe7d9f172e63` · [字段定义](../../DATASET.md)*

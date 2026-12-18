@@ -1,6 +1,6 @@
 # Ontheia/ontheia
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Ontheia/ontheia) · [官网](https://ontheia.ai/) · 组织维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Ontheia/ontheia) · [官网](https://ontheia.ai/) · 组织维护
 
 **自托管多用户 AI agent 平台：多模型接入、MCP、记忆与治理**
 

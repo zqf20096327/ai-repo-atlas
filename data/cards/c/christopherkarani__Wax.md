@@ -1,6 +1,6 @@
 # christopherkarani/Wax
 
-⭐ 815 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/christopherkarani/Wax) · 个人维护
+⭐ 817 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/christopherkarani/Wax) · 个人维护
 
 **给 AI agent 提供共享本地记忆层的单文件存储与 MCP 服务**
 

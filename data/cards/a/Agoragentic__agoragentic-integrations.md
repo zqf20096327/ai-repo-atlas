@@ -1,6 +1,6 @@
 # Agoragentic/agoragentic-integrations
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
+⭐ 48 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
 
 **给已有 agent 加治理、审批与证据记录的集成中心**
 

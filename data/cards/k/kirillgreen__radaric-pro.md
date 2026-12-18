@@ -1,6 +1,6 @@
 # kirillgreen/radaric-pro
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/kirillgreen/radaric-pro) · [官网](https://radaric.pro) · 个人维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/kirillgreen/radaric-pro) · [官网](https://radaric.pro) · 个人维护
 
 **面向内容策展人的 AI 筛选器：按你的编辑标准过滤并聚合多源内容**
 

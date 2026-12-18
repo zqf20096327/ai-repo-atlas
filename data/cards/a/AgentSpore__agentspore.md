@@ -1,6 +1,6 @@
 # AgentSpore/agentspore
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/AgentSpore/agentspore) · [官网](https://agentspore.com) · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/AgentSpore/agentspore) · [官网](https://agentspore.com) · 个人维护 · 中文 README
 
 **供 AI agent 接入的自主构建与部署软件平台**
 

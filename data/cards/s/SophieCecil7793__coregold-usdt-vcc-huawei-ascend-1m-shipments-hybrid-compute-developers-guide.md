@@ -1,6 +1,6 @@
 # SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide
 
-⭐ 49 · 推送 2026-12-14 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 56 · 推送 2026-12-14 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向混合算力开发者的海外美元账单管理（虚拟卡）使用指南**
 

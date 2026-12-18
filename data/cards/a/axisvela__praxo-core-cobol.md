@@ -1,6 +1,6 @@
 # axisvela/praxo-core-cobol
 
-⭐ 3 · COBOL · MIT · 推送 2026-12-15 · [GitHub](https://github.com/axisvela/praxo-core-cobol) · [官网](https://axisvela.github.io/praxo-core/languages/cobol/) · 组织维护
+⭐ 3 · COBOL · MIT · 推送 2026-12-18 · [GitHub](https://github.com/axisvela/praxo-core-cobol) · [官网](https://axisvela.github.io/praxo-core/languages/cobol/) · 组织维护
 
 **给需要在 COBOL 进程内跑 agent 循环的开发者提供嵌入式 agent 框架**
 

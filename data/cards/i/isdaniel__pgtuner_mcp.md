@@ -1,6 +1,6 @@
 # isdaniel/pgtuner_mcp
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/isdaniel/pgtuner_mcp) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/isdaniel/pgtuner_mcp) · 个人维护
 
 **PostgreSQL 性能调优的 MCP 服务器：供 AI 客户端分析慢查询与索引**
 

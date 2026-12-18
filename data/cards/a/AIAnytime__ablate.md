@@ -1,6 +1,6 @@
 # AIAnytime/ablate
 
-⭐ 19 · HTML · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/AIAnytime/ablate) · [官网](https://aianytime.github.io/ablate/) · 组织维护
+⭐ 19 · HTML · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AIAnytime/ablate) · [官网](https://aianytime.github.io/ablate/) · 组织维护
 
 **本地聊天的开源 SLM 及其 abliteration 去审查工具包**
 

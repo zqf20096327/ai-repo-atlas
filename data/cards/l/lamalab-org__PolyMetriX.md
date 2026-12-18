@@ -1,6 +1,6 @@
 # lamalab-org/PolyMetriX
 
-⭐ 53 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/lamalab-org/PolyMetriX) · [官网](https://lamalab-org.github.io/PolyMetriX/) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/lamalab-org/PolyMetriX) · [官网](https://lamalab-org.github.io/PolyMetriX/) · 组织维护
 
 **聚合物信息学的机器学习全流程 Python 库**
 

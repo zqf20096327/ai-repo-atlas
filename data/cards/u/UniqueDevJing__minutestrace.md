@@ -1,6 +1,6 @@
 # UniqueDevJing/minutestrace
 
-⭐ 4 · Python · 推送 2026-12-17 · [GitHub](https://github.com/UniqueDevJing/minutestrace) · [官网](http://182.92.240.104/minutestrace/) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-18 · [GitHub](https://github.com/UniqueDevJing/minutestrace) · [官网](http://182.92.240.104/minutestrace/) · 个人维护 · 中文 README
 
 **给团队用的循证 AI 会议纪要与行动项协作工作台**
 

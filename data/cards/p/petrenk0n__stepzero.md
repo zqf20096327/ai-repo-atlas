@@ -1,6 +1,6 @@
 # petrenk0n/stepzero
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/petrenk0n/stepzero) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/petrenk0n/stepzero) · 个人维护
 
 **在本地硬件上训练小型 LLM 的教程代码库与实时仪表盘**
 

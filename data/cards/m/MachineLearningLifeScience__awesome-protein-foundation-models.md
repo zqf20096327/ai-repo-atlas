@@ -1,6 +1,6 @@
 # MachineLearningLifeScience/awesome-protein-foundation-models
 
-⭐ 12 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MachineLearningLifeScience/awesome-protein-foundation-models) · [官网](https://www.sciencedirect.com/science/article/pii/S0959440X25000223) · 个人维护
+⭐ 12 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MachineLearningLifeScience/awesome-protein-foundation-models) · [官网](https://www.sciencedirect.com/science/article/pii/S0959440X25000223) · 个人维护
 
 **蛋白质基础模型与生成模型的论文策展清单**
 

@@ -1,6 +1,6 @@
 # HetPatel-0209/AuraMatrix
 
-⭐ 11 · JavaScript · 推送 2025-12-22 · [GitHub](https://github.com/HetPatel-0209/AuraMatrix) · [官网](https://aura-matrix.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 LLM 分析人格特质的 Web 应用**
 

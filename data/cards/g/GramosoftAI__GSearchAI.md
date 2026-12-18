@@ -1,6 +1,6 @@
 # GramosoftAI/GSearchAI
 
-⭐ 28 · Python · 推送 2026-12-17 · [GitHub](https://github.com/GramosoftAI/GSearchAI) · [官网](https://gsearchai.com/) · 组织维护
+⭐ 28 · Python · 推送 2026-12-18 · [GitHub](https://github.com/GramosoftAI/GSearchAI) · [官网](https://gsearchai.com/) · 组织维护
 
 **自托管企业 AI 搜索与 Graph RAG 平台，面向多租户场景**
 

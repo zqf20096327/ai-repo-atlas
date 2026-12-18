@@ -1,45 +1,46 @@
 # Marker-Inc-Korea/AutoRAG
 
-⭐ 6,335 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · [官网](dazziapp.com) · 组织维护 · 中文 README
+⭐ 6,367 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · [官网](https://dazziapp.com) · 组织维护 · 中文 README
 
-**本地优先的个人文件检索 agent：跨 PDF/邮件/聊天语义搜索并给出带引用回答**
+**本地索引文件/邮件/聊天，供 AI agent 检索引用**
 
-本仓库提供 AutoRAG 2.0：本地运行的 agentic RAG 引擎，含 CLI、MCP 服务器与 TypeScript SDK（@autorag/librarian），在本地对 PDF、Office、邮件、消息应用、编码会话等文件做混合关键词+语义检索与重排，并生成带证据引用的两阶段回答；索引与嵌入（EmbeddingGemma 2）在本机运行，默认只读沙箱。桌面应用 Dazzi 为官方发行版。原 Python 版 RAG AutoML 工具移入 legacy/ 目录，仅维护模式。
+提供 MCP 服务器、CLI 与 TypeScript SDK 的本地检索引擎：将 PDF/Office/音视频/Gmail/Slack/Discord/编码会话等来源预解析为本地镜像，增量索引后以 SPLADE 稀疏检索、本地向量、重排序与镜像 grep 组合返回带引用的答案。无需 Docker 与云端上传，可经一条提示词接入 Claude Code、Cursor、Gemini CLI 等 MCP 客户端，也可独立运行；另提供 Dazzi 桌面应用与 legacy Python AutoRAG（RAG AutoML）。要求 Node>=24 或 Bun>=1.2、8GB 内存。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地混合检索：CDC 分块 + SPLADE 稀疏检索 + 本地 EmbeddingGemma 2 向量
-- 两阶段验证回答与 EvidenceLedger 证据账本
-- MCP 服务器可接入 Claude Code、Codex、Cursor 等编码 agent
-- 检索日志（ranking.db）可导出训练 LightGBM/XGBoost 排序器
+- 一条提示词安装并注册 AutoRAG Lite MCP 服务器，接入任意 MCP 客户端
+- 覆盖文档、电子表格、音视频、邮件、云盘、聊天与编码会话等来源（见 L41-47 格式表）
+- SPLADE+本地 EmbeddingGemma 2 向量+重排序+镜像 grep 的混合检索
+- macOS/Linux/Windows 三平台 OS 级只读沙箱运行，默认禁写
 
 ## 适用场景
 
-- 在本地文档、邮件和聊天记录中做带引用的语义问答
-- 给编码 agent 提供无模型的本地文件搜索 MCP 服务器
-- 把检索日志导出训练 Learning-to-Rank 排序模型
+- 让编码 agent 直接检索本地 PDF/Office/邮件/聊天内容
+- 跨本地幻灯片、Gmail 与 Slack 联合检索并给出引用出处
+- 在音视频中按时间戳定位讨论片段
+- 为个人或企业语料构建离线本地 RAG 检索
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: **Your personal librarian agent: an open-source (Apache-2.0), local-first, no-Docker agentic RAG harness, CLI, and M
-> L120: Everything behind Dazzi's search and curation is **Apache-2.0** in `@autorag/librarian` — runnable standalone on *
-> L123: - **Two-phase verified answers & evidence ledger:** Streams a fast first answer, then verifies claims in place (`r
+> L9:  Works standalone or connects to almost any AI agent — Claude Code, Claude Duet, OpenCode, Codex, Cursor, Gemini CLI
+> L136: |**MCP Server**|Give Claude Code, Claude Duet, OpenCode, Codex, Cursor, Gemini CLI &amp; Hermes eyes on your files
+> L53: Works on **macOS, Linux, and Windows** (`>= 8 GB RAM`, Node `>= 24` or Bun `>= 1.2`). **No Docker. No cloud upload.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6b2cebc5e034` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5abbb0c196d5` · [字段定义](../../DATASET.md)*

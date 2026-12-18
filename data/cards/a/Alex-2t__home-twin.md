@@ -1,6 +1,6 @@
 # Alex-2t/home-twin
 
-⭐ 33 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
+⭐ 40 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
 
 **为 Home Assistant 生成实时 3D 户型平面图与可视化控制面板**
 

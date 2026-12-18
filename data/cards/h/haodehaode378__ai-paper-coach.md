@@ -1,6 +1,6 @@
 # haodehaode378/ai-paper-coach
 
-⭐ 44 · Python · 推送 2026-07-29 · [GitHub](https://github.com/haodehaode378/ai-paper-coach) · 个人维护 · 中文 README
+⭐ 45 · Python · 推送 2026-07-29 · [GitHub](https://github.com/haodehaode378/ai-paper-coach) · 个人维护 · 中文 README
 
 **给学生和研究者的 AI 论文阅读与复现助手**
 

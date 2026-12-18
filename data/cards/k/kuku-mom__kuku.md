@@ -1,6 +1,6 @@
 # kuku-mom/kuku
 
-⭐ 238 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/kuku-mom/kuku) · [官网](https://www.kuku.mom) · 组织维护
+⭐ 239 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/kuku-mom/kuku) · [官网](https://www.kuku.mom) · 组织维护
 
 **面向 macOS 的本地优先 Markdown 知识库应用，含 AI 编辑与加密同步**
 

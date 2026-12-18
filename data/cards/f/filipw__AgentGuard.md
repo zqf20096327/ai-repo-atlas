@@ -1,6 +1,6 @@
 # filipw/AgentGuard
 
-⭐ 26 · C# · MIT · 推送 2026-11-12 · [GitHub](https://github.com/filipw/AgentGuard) · [官网](https://filipw.github.io/AgentGuard/) · 个人维护
+⭐ 26 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/filipw/AgentGuard) · [官网](https://filipw.github.io/AgentGuard/) · 个人维护
 
 **.NET AI agent 的声明式安全护栏与防护规则库**
 

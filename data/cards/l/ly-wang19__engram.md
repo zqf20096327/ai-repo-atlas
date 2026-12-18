@@ -1,6 +1,6 @@
 # ly-wang19/engram
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ly-wang19/engram) · [官网](https://ly-wang19.github.io/engram/) · 个人维护 · 中文 README
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ly-wang19/engram) · [官网](https://ly-wang19.github.io/engram/) · 个人维护 · 中文 README
 
 **给 LLM agent 提供双时轴长期记忆的引擎**
 

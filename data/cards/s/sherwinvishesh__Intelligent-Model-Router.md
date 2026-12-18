@@ -1,6 +1,6 @@
 # sherwinvishesh/Intelligent-Model-Router
 
-⭐ 836 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
+⭐ 940 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
 
 **本地给提示词打分，自动路由到最便宜的可用模型以省费**
 

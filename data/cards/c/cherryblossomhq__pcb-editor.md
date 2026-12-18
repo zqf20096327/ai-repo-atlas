@@ -1,6 +1,6 @@
 # cherryblossomhq/pcb-editor
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/cherryblossomhq/pcb-editor) · [官网](https://www.trycherryblossom.com) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cherryblossomhq/pcb-editor) · [官网](https://www.trycherryblossom.com) · 组织维护 · 中文 README
 
 **浏览器内开源 PCB 编辑器，可让 AI 经 MCP 设计电路板**
 

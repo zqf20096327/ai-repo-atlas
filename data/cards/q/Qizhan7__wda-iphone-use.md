@@ -1,6 +1,6 @@
 # Qizhan7/wda-iphone-use
 
-⭐ 36 · Python · 推送 2026-11-20 · [GitHub](https://github.com/Qizhan7/wda-iphone-use) · 个人维护 · 中文 README
+⭐ 36 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Qizhan7/wda-iphone-use) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 控制真实 iPhone 的服务器**
 

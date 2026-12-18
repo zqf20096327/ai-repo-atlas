@@ -1,6 +1,6 @@
 # huizhi-ai/AI-IAM
 
-⭐ 447 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/huizhi-ai/AI-IAM) · 组织维护 · 中文 README
+⭐ 667 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/huizhi-ai/AI-IAM) · 组织维护 · 中文 README
 
 **面向人类与 AI Agent 的多租户身份、RBAC 与网关治理平台**
 

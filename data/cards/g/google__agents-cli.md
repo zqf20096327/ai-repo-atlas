@@ -1,10 +1,10 @@
 # google/agents-cli
 
-⭐ 6,599 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google/agents-cli) · [官网](https://google.github.io/agents-cli/) · 组织维护
+⭐ 6,600 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/agents-cli) · [官网](https://google.github.io/agents-cli/) · 组织维护
 
-**让编码助手成为在 Google Cloud 上构建、评估、部署 AI Agent 的专家的 CLI**
+**给编码助手加装技能与命令，在 Google Cloud 上构建、评估、部署 agent**
 
-面向使用编码助手的开发者提供 CLI 命令与 Agent 技能集：覆盖 ADK（Python/Go 等）项目脚手架、代码规范、评估方法（指标、数据集、LLM-as-judge）、部署到 Google Cloud（Agent Runtime/Cloud Run/GKE）、Gemini 注册与可观测性。可被 Claude Code、Codex、Antigravity 等编码代理加载技能调用，也可独立在终端运行全部命令。前置要求 Python 3.11+、uv 与 Node.js；云部署需 Google Cloud 项目，本地开发可用 AI Studio API key。默认发送遥测，可用环境变量关闭。
+agents-cli 提供 CLI 命令与 Agent Skills 两类能力：技能文件让编码助手掌握 ADK（Python/Go 等）开发规范、项目脚手架、评估方法（指标、数据集、LLM-as-judge）、部署（Agent Runtime、Cloud Run、GKE）与可观测性知识；CLI 本身也可独立使用，覆盖 create、run、eval、deploy、publish 等全生命周期命令。目标用户是使用编码 agent 的开发者。需 Python 3.11+、uv、Node.js；本地开发可用 AI Studio key，部署需 Google Cloud。默认向用户自己的 GCP 项目写入使用遥测，可用环境变量关闭。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 以技能包形式让编码代理掌握 ADK 开发、评估、部署生命周期
-- CLI 可脱离编码代理独立运行 scaffold/eval/deploy 等命令
-- 评估工具链含数据集合成、对比、失败模式聚类与 prompt 自动调优
-- 支持通过扩展机制添加第三方技能套件
+- 为编码助手（Antigravity CLI/Claude Code/Codex 等）注入 agent 开发技能
+- CLI 可脱离编码助手独立运行 scaffold、eval、deploy 等命令
+- 评估子命令覆盖生成、评分、对比、失败聚类与 prompt 自动调优
+- 2.0 alpha 提供 Agent Command Center 可视化工作台
 
 ## 适用场景
 
-- 在 Google Cloud 上从零创建并部署 ADK agent 项目
-- 为已有 agent 项目补充评估与 CI/CD 流程
-- 用 eval 命令对 agent 推理结果进行评分与失败分析
+- 用熟悉的编码助手快速搭建 ADK agent 项目
+- 对 agent 做数据集评估、指标打分与失败模式分析
+- 把 agent 部署到 Google Cloud 并接入 CI/CD 与日志追踪
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  The CLI and skills for building agents on Gemini platform.
-> L16: **Agents CLI in Gemini platform** (`agents-cli`) gives your coding agent the skills and commands to build, scale, g
-> L118: No. **`agents-cli` is a tool *for* coding agents, not a coding agent itself.** It provides the CLI commands and sk
+> L19: **Agents CLI in Gemini platform** (`agents-cli`) gives your coding agent the skills and commands to build, scale, g
+> L123: No. **`agents-cli` is a tool *for* coding agents, not a coding agent itself.** It provides the CLI commands and sk
+> L135: Yes. The CLI works standalone — you can run `agents-cli scaffold`, `eval`, `deploy`, and every other command direc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1fc189cfec68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ae73a256f5b1` · [字段定义](../../DATASET.md)*

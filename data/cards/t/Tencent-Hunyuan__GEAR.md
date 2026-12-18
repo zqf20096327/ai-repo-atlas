@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/GEAR
 
-⭐ 68 · Python · NOASSERTION · 推送 2026-08-07 · [GitHub](https://github.com/Tencent-Hunyuan/GEAR) · 组织维护 · 中文 README
+⭐ 69 · Python · NOASSERTION · 推送 2026-08-07 · [GitHub](https://github.com/Tencent-Hunyuan/GEAR) · 组织维护 · 中文 README
 
 **端到端共训 VQ tokenizer 与自回归生成器的图像合成方法**
 

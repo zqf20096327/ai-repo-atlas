@@ -1,10 +1,10 @@
 # google/ax
 
-⭐ 15,364 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
+⭐ 15,369 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
 
-**Google 开源的 agent 编排运行时：集群中声明式运行海量 agent 任务**
+**谷歌开源的 agent 工作负载编排运行时：声明式调度集群内自主 agent**
 
-AX 是一个声明式的 agentic 编排运行时，以 ax.io/v1alpha1 YAML 清单定义 Task、Workspace、Model、Gateway 四类原语，在 Agent Substrate 计算层之上对 agent 工作负载做沙箱隔离、凭证注入、网络出站策略与暂停/恢复调度，目标规模为单集群数百万任务。提供 kubectl 风格的 CLI（create/get/describe/ssh/suspend/resume）、本地运行模式与 Kind→GKE 集群迁移路径，另有 AX Studio 本地 Web 应用。README 标明项目处于活跃开发期，稳定版前可能出现重大破坏性变更。
+AX 是 Google 开源的声明式编排器，用于在集群上运行大规模自主 agent 工作负载，底层依赖 Agent Substrate 提供沙箱执行、调度与网络隔离。核心原语为 Task（隔离沙箱运行不可信 agent 代码）、Workspace（预接 Git 仓库、MCP 服务器与技能包）、Model（配置平台所用 LLM 凭据），全部以 ax.io/v1alpha1 YAML 清单表达，CLI 为 kubectl 风格，支持本地运行或部署到 GKE 等已有集群。项目处于早期开发，README 明确提示将出现破坏性变更。
 
 ## 筛选速览
 
@@ -27,27 +27,26 @@ AX 是一个声明式的 agentic 编排运行时，以 ax.io/v1alpha1 YAML 清�
 
 ## 能力要点
 
-- Task/Workspace/Model/Gateway 四个声明式原语覆盖沙箱、预热、模型配置与出站管控
-- kubectl 风格 CLI，支持 ssh 进入运行中的 agent 查看状态
-- 任务可挂起并以 /workspace 完整状态恢复
-- 镜像按 digest 固定，提供 Antigravity 等预构建 agent 镜像
+- Task/Workspace/Model 三个原语以 YAML 清单声明 agent 任务
+- 沙箱隔离运行不可信 agent 代码，支持 CPU/内存限制与凭据注入
+- ax suspend/resume 支持暂停并恢复 agent 的 /workspace
+- kubectl 风格 CLI，兼容 kubectx 切换集群
 
 ## 适用场景
 
-- 在集群中大规模运行不可信的 agent 代码并做资源隔离
-- 把模型 API key 保存在沙箱外、通过 Gateway 注入凭证
-- 暂停闲置 agent、稍后带着工作区恢复
-- 从本地 Kind 环境无缝迁移任务到 GKE 集群
+- 在集群上批量运行 agent 工作负载并做隔离与资源限制
+- 管理 agent 对外网络访问并注入凭据而不暴露给 agent
+- 从本地 Kind 起步再迁移到远程 GKE 集群运行任务
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `模型网关` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: AX is a highly efficient, declarative orchestrator to run millions of autonomous agent workloads in a cluster. It r
 > L31: Agents are a new kind of workload. They are neither stateless microservices nor run-to-completion batch jobs. They 
-> L147: AX is aiming to grow into an agentic platform that covers session management, memory, multi-task coordination, inp
+> L37: |Configure which LLM the platform itself uses, with credentials from a Kubernetes secret|**`Model`**|
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `13c36ea19a32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `df6f137137d7` · [字段定义](../../DATASET.md)*

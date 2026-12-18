@@ -1,6 +1,6 @@
 # woniuniuniu/four-up-ppt-generator
 
-⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/woniuniuniu/four-up-ppt-generator) · [官网](https://4ppt.vercel.app) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/woniuniuniu/four-up-ppt-generator) · [官网](https://4ppt.vercel.app) · 个人维护 · 中文 README
 
 **四路并行生成 HTML 演示文稿的中文 PPT 生成器**
 

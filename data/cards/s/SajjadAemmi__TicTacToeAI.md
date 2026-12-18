@@ -1,6 +1,6 @@
 # SajjadAemmi/TicTacToeAI
 
-⭐ 20 · JavaScript · 推送 2025-12-22 · [GitHub](https://github.com/SajjadAemmi/TicTacToeAI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **带 AI 对手的井字棋游戏，提供多语言多版本实现**
 

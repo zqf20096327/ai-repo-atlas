@@ -1,6 +1,6 @@
 # Yzmblog/DMAD
 
-⭐ 277 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/Yzmblog/DMAD) · 组织维护
+⭐ 277 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Yzmblog/DMAD) · [官网](https://yzmblog.github.io/projects/DMAD/) · 组织维护
 
 **少步蒸馏的音频-视频生成模型权重与训练/推理代码库**
 

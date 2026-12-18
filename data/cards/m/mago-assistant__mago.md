@@ -1,6 +1,6 @@
 # mago-assistant/mago
 
-⭐ 31 · PHP · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mago-assistant/mago) · [官网](https://askmago.com) · 组织维护
+⭐ 31 · PHP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mago-assistant/mago) · [官网](https://askmago.com) · 组织维护
 
 **Magento 2 / Mage-OS 商店管理员的 AI 聊天助手**
 

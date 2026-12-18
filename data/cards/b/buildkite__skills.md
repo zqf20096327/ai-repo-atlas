@@ -1,6 +1,6 @@
 # buildkite/skills
 
-⭐ 22 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/buildkite/skills) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/buildkite/skills) · 组织维护
 
 **Buildkite 官方为 AI 编程 agent 提供的技能包集合**
 

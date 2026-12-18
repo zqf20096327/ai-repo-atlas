@@ -1,6 +1,6 @@
 # hatchlight/hatchlight
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hatchlight/hatchlight) · [官网](https://hatchlight.app/) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hatchlight/hatchlight) · [官网](https://hatchlight.app/) · 组织维护
 
 **在本机 GPU 或自有 API key 上并排对比多个 AI 图像/视频模型**
 

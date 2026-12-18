@@ -1,6 +1,6 @@
 # steveyeow/Feynman
 
-⭐ 164 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/steveyeow/Feynman) · [官网](https://feynman.wiki) · 个人维护
+⭐ 164 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/steveyeow/Feynman) · [官网](https://feynman.wiki) · 个人维护
 
 **与书籍和名家智能体对话的知识网络应用**
 

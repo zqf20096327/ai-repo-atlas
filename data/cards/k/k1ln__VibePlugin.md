@@ -1,6 +1,6 @@
 # k1ln/VibePlugin
 
-⭐ 11 · HTML · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/k1ln/VibePlugin) · [官网](https://k1ln.github.io/VibePlugin/) · 个人维护
+⭐ 11 · HTML · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/k1ln/VibePlugin) · [官网](https://k1ln.github.io/VibePlugin/) · 个人维护
 
 **让音乐人用一句话提示词生成可用 VST3 插件的工具**
 

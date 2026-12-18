@@ -1,6 +1,6 @@
 # muleyprasad/weaviate-studio
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/muleyprasad/weaviate-studio) · [官网](https://marketplace.visualstudio.com/items?itemName=prasadmuley.weaviate-studio) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/muleyprasad/weaviate-studio) · [官网](https://marketplace.visualstudio.com/items?itemName=prasadmuley.weaviate-studio) · 个人维护
 
 **在 VS Code 内管理 Weaviate 向量库的扩展：查询、浏览、备份**
 

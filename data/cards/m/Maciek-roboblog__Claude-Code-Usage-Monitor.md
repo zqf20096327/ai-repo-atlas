@@ -1,6 +1,6 @@
 # Maciek-roboblog/Claude-Code-Usage-Monitor
 
-⭐ 8,836 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · 个人维护
+⭐ 8,835 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · 个人维护
 
 **终端里的 Claude Code 用量实时监控与预测工具**
 

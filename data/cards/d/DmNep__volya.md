@@ -1,6 +1,6 @@
 # DmNep/volya
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/DmNep/volya) · [官网](https://pypi.org/project/volya/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DmNep/volya) · [官网](https://pypi.org/project/volya/) · 个人维护
 
 **Windows 上的极简 LLM agent 运行壳：PowerShell 单工具驱动**
 

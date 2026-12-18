@@ -1,6 +1,6 @@
 # xerk/openInstinct
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/xerk/openInstinct) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/xerk/openInstinct) · 个人维护
 
 **可自托管的个人 AI 助手：自带浏览器与终端，密码对模型保密**
 

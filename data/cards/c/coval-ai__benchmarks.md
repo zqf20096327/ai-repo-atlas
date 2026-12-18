@@ -1,6 +1,6 @@
 # coval-ai/benchmarks
 
-⭐ 107 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/coval-ai/benchmarks) · [官网](https://benchmarks.coval.ai) · 组织维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/coval-ai/benchmarks) · [官网](https://benchmarks.coval.ai) · 组织维护
 
 **给开发者的语音 AI 模型可复现基准测试**
 

@@ -2,15 +2,15 @@
 
 ⭐ 1,924 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
 
-**ComfyUI 的 837 节点扩展包：图像/视频/3D/语言模型流水线**
+**ComfyUI 的 838 节点工具包：图像/视频/3D/语言模型全流程**
 
-为 ComfyUI 提供的节点套件，包含 837 个节点与 175 个示例工作流，覆盖图像生成与采样、图像编辑、调色与 HDR、遮罩与区域、滤镜与图层、视频生成与剪辑、Three.js 3D 场景、提示词与文本、语言模型与 LlamaIndex、文件与文档、逻辑循环等类别。通过 git clone 或 Open Manager 安装到 ComfyUI custom_nodes 目录运行，要求 ComfyUI 0.14.0+ 与 Python 3.10+。五个可选功能组（llm、vector_stores 等）需另装依赖并在 config.yaml 中开启。MIT 许可。
+面向 ComfyUI 用户的节点套件，提供 838 个节点覆盖图像生成与采样、图像编辑、调色与 HDR、蒙版、滤镜图层、视频生成与剪辑、Three.js 3D 场景、提示词文本、语言模型与文档处理等，并附带 177 个示例工作流。通过 ComfyUI 原生模型加载运行 MiniMax H3、Kandinsky 6 等模型，默认不安装额外包、不发起网络请求，五个可选功能组需手动开启。安装要求 ComfyUI 0.14.0+ 与 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 837 个节点、175 个示例工作流，覆盖图像/视频/3D/语言模型流水线
-- 原生运行于 ComfyUI，不经过 Diffusers 包装
-- 语言模型、嵌入与工具节点可接十余家托管 API 与本地服务器（Ollama/LM Studio/vLLM/llama.cpp）
-- 默认零安装零联网，可选组需手动开启
+- 838 个节点覆盖图像、视频、3D、语言模型与工作流编排
+- 177 个示例工作流，加载时按需提示下载缺失模型文件
+- 本地与托管语言模型接入，含 Ollama/vLLM/llama.cpp 服务器与 OpenAI 兼容端点
+- MIT 许可，默认无网络请求、文件访问经 allowlist 检查
 
 ## 适用场景
 
-- 在 ComfyUI 内完成从提示词到视频成片的完整流水线
-- 用本地语言模型在工作流中做文档问答与聊天
-- 图像后期：调色、LUT、遮罩、图层与 ControlNet 预处理
-- Three.js 节点中渲染生成的 3D 模型与场景
+- 在 ComfyUI 中一站式完成文生图、编辑、调色、生成视频与剪辑出片
+- 用节点图搭建带记忆、检索与工具的语言模型对话应用
+- 通过 Three.js 节点在 ComfyUI 里搭建 3D 场景与 blockout
+- 从文档与素材构建带训练集校验的数据处理流程
 
 ## 场景标签
 
-`图像生成` `视频生成` `文档问答` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **837 nodes for ComfyUI. Image, video, 3D, language models and the plumbing between them.**
+> L3: **838 nodes for ComfyUI. Image, video, 3D, language models and the plumbing between them.**
 > L126: The pack's language model, embedding and tool nodes reach hosted APIs with a key read from an
 > L141: ## Install
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cd1eab3c42b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `49fedfd9fcca` · [字段定义](../../DATASET.md)*

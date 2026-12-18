@@ -1,6 +1,6 @@
 # Oxid15/cascade
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Oxid15/cascade) · [官网](https://oxid15.github.io/cascade/en/latest) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Oxid15/cascade) · [官网](https://oxid15.github.io/cascade/en/latest) · 个人维护
 
 **本地优先的轻量 MLOps 库：用 Python 与文件系统跟踪实验/数据/模型**
 

@@ -1,6 +1,6 @@
 # staticroostermedia-arch/engram
 
-⭐ 22 · Rust · AGPL-3.0 · 推送 2026-08-07 · [GitHub](https://github.com/staticroostermedia-arch/engram) · [官网](https://glama.ai/mcp/servers/staticroostermedia-arch/engram) · 个人维护
+⭐ 23 · Rust · AGPL-3.0 · 推送 2026-08-07 · [GitHub](https://github.com/staticroostermedia-arch/engram) · [官网](https://glama.ai/mcp/servers/staticroostermedia-arch/engram) · 个人维护
 
 **给 AI agent 的本地持久几何记忆后端，经 MCP 接入**
 

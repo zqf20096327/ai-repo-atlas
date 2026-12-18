@@ -1,6 +1,6 @@
 # sambuddha001/cyberqwen-2b
 
-⭐ 9 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sambuddha001/cyberqwen-2b) · 个人维护
+⭐ 10 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sambuddha001/cyberqwen-2b) · 个人维护
 
 **离线运行的 2B 网络安全小模型：漏洞分诊、CTF 与载荷分析**
 

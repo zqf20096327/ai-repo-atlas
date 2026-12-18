@@ -1,6 +1,6 @@
 # Nishok-Rajkumar/market-dashboard
 
-⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Nishok-Rajkumar/market-dashboard) · [官网](https://nishok-rajkumar.github.io/market-dashboard/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **免费自动更新的印度股市仪表盘，含 AI 每日简报**
 
@@ -11,7 +11,7 @@ StockVerse 是一个面向印度股市的自更新仪表盘：每个交易日通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

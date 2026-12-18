@@ -1,6 +1,6 @@
 # henrydaum/second-brain
 
-⭐ 696 · Python · 推送 2026-12-17 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
+⭐ 696 · Python · 推送 2026-12-18 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
 
 **自托管插件化 AI agent 框架，接入 LLM 执行多模态任务**
 

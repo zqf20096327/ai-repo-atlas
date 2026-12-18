@@ -1,6 +1,6 @@
 # google/elephant-goldfish-model
 
-⭐ 27,481 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
+⭐ 27,578 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
 
 **AI 编码助手的插件：用“大象/金鱼”角色分工设计与评审软件方案**
 

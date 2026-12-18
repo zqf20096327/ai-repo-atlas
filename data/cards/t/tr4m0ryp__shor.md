@@ -1,6 +1,6 @@
 # tr4m0ryp/shor
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/tr4m0ryp/shor) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/tr4m0ryp/shor) · 个人维护
 
 **自主 Web 应用渗透测试引擎：多 agent 流水线产出经验证的漏洞**
 

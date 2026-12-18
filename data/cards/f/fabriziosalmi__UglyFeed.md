@@ -1,6 +1,6 @@
 # fabriziosalmi/UglyFeed
 
-⭐ 325 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/fabriziosalmi/UglyFeed) · [官网](https://fabriziosalmi.github.io/UglyFeed/) · 个人维护
+⭐ 325 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/fabriziosalmi/UglyFeed) · [官网](https://fabriziosalmi.github.io/UglyFeed/) · 个人维护
 
 **用 LLM 抓取、聚合、改写并重新发布 RSS 源的应用**
 

@@ -1,6 +1,6 @@
 # Irsyadmr354/Lyceum
 
-⭐ 122 · 推送 2026-12-17 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
+⭐ 123 · 推送 2026-12-17 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
 **为任意语言模型提供统一系统提示词框架的 91 行提示词文件**
 

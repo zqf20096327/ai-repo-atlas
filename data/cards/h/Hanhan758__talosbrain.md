@@ -1,6 +1,6 @@
 # Hanhan758/talosbrain
 
-⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Hanhan758/talosbrain) · [官网](https://hanhan758.github.io/haaper-starlink-portal/) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Hanhan758/talosbrain) · [官网](https://hanhan758.github.io/haaper-starlink-portal/) · 个人维护 · 中文 README
 
 **个人第二外脑一键部署包：Obsidian+本地MCP+跨AI接入**
 

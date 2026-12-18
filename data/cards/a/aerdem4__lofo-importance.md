@@ -1,6 +1,6 @@
 # aerdem4/lofo-importance
 
-⭐ 872 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aerdem4/lofo-importance) · 个人维护
+⭐ 872 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aerdem4/lofo-importance) · 个人维护
 
 **机器学习特征重要性计算库：留一特征法评估各特征贡献**
 

@@ -1,6 +1,6 @@
 # smg-project/smg
 
-⭐ 781 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/smg-project/smg) · [官网](https://lightseek.org/smg) · 组织维护
+⭐ 782 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/smg-project/smg) · [官网](https://lightseek.org/smg) · 组织维护
 
 **面向大规模 LLM 部署的 Rust 模型路由网关**
 

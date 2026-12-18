@@ -1,10 +1,10 @@
 # shanraisshan/claude-code-best-practice
 
-⭐ 72,257 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 73,310 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**Claude Code 使用最佳实践与工作流编目仓库**
+**面向 Claude Code 用户的最佳实践与工作流编目清单**
 
-该仓库汇总 Claude Code 的功能条目、开发工作流与使用技巧：按 Subagents/Commands/Skills/Hooks/MCP 等 feature 分类并指向对应配置位置；收录多个开发工作流方法论与跨模型工作流方案（Plugin/MCP/Router 三种机制）；附带 84 条提示、规划与上下文管理技巧列表，以及技能与子代理集合仓库清单。面向使用 Claude Code 进行开发流程编排的工程师，以文档与清单形式提供，无自身安装步骤。
+收录 Claude Code 的特性说明与最佳实践：以表格整理 Subagents、Commands、Skills、Hooks、MCP、Memory 等特性的文件位置与文档来源；汇总社区开发工作流（Research→Plan→Execute→Review→Ship 模式及 13 个工作流仓库）、跨模型协作机制（Plugin/MCP/Router 三种方式）、Skill 与 Agent 收集清单，以及 84 条来自 Boris Cherny 等人的提示词与上下文管理技巧。使用方式为在 Claude Code 中运行 /weather-orchestrator 等命令。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,16 +26,17 @@
 
 ## 能力要点
 
-- 按 Subagents/Commands/Skills/Hooks/MCP 等分类整理配置位置
-- 收录 13 个开发工作流方法论（Command→Agent→Skill 模式）
-- 跨模型工作流：Plugin/MCP/Router 三种接入其他模型的方式
-- 84 条提示、规划与上下文管理技巧
+- 按特性表格化整理 Claude Code 配置文件位置与文档链接
+- 汇总 13 个社区开发工作流方法论及其步骤链
+- 列出跨模型协作的三种机制：Plugin、MCP、Router
+- 84 条提示词、规划与上下文管理技巧，标注来源
 
 ## 适用场景
 
-- 为 Claude Code 配置 subagents、hooks 与 skills 时查找最佳实践
-- 为团队挑选一套开发工作流方法论
-- 查找将其他模型（Codex/DeepSeek/本地模型）接入 Claude Code 的桥接方案
+- 查找某项 Claude Code 功能的配置位置与官方文档
+- 为团队挑选合适的 agentic 开发工作流方法论
+- 了解如何让 Claude Code 配合其他模型使用
+- 学习提示词与上下文窗口管理的实践技巧
 
 ## 场景标签
 
@@ -43,9 +44,9 @@
 
 ## 证据(README 行号)
 
-> L20: ## 🧠 CONCEPTS
-> L100: All major workflows converge on the same architectural pattern: **Research → Plan → Execute → Review → Ship**
-> L178: ## 💡 TIPS AND TRICKS (84)
+> L22: |Feature|Location|Description|
+> L102: All major workflows converge on the same architectural pattern: **Research → Plan → Execute → Review → Ship**
+> L133: Use Claude Code together with other models — Codex, Gemini, GPT, Kimi, DeepSeek, local — via three mechanisms:
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2673dc0d4604` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c9157f0d9035` · [字段定义](../../DATASET.md)*

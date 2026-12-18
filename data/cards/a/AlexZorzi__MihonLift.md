@@ -1,6 +1,6 @@
 # AlexZorzi/MihonLift
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/AlexZorzi/MihonLift) · 个人维护
+⭐ 5 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/AlexZorzi/MihonLift) · 个人维护
 
 **为 Mihon 下载的漫画在手机端 AI 超分重写的 Android 应用**
 

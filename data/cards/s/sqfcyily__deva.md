@@ -1,6 +1,6 @@
 # sqfcyily/deva
 
-⭐ 2,418 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sqfcyily/deva) · [官网](https://deva.chat) · 个人维护 · 中文 README
+⭐ 2,444 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sqfcyily/deva) · [官网](https://deva.chat) · 个人维护 · 中文 README
 
 **对话入口的本机 AI Agent，多角色协作完成调研到交付**
 

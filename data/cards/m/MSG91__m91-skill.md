@@ -1,6 +1,6 @@
 # MSG91/m91-skill
 
-⭐ 46 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MSG91/m91-skill) · [官网](https://m91.msg91.com) · 组织维护
+⭐ 46 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MSG91/m91-skill) · [官网](https://m91.msg91.com) · 组织维护
 
 **让 AI 助手触发全员手机强提醒告警的技能包**
 

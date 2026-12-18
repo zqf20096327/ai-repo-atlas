@@ -1,10 +1,10 @@
 # aimeos/pagible
 
-⭐ 615 · PHP · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aimeos/pagible) · [官网](https://pagible.com) · 组织维护
+⭐ 615 · PHP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aimeos/pagible) · [官网](https://pagible.com) · 组织维护
 
-**面向 Laravel 应用的 AI 驱动 API-first CMS 软件包**
+**Laravel 应用内安装的 AI 驱动 CMS 包：写、译、发布内容与生成图片**
 
-可安装进任意 Laravel 应用的 API-first 内容管理系统：结构化内容、页面树、版本管理、多语言、多域名与多租户，前端走 JSON:API、管理端走 GraphQL，另提供 40+ MCP 工具供 AI agent 管理内容。AI 部分通过 PHP Prisma 接入各 LLM 提供商，用于生成/翻译/发布内容与图像编辑，各 AI 功能需单独配置 API key，无共享回退。要求 PHP 8.2+、GD 扩展及 SQLite/MySQL/PostgreSQL/SQL Server 之一，需运行 Laravel 调度器与队列 worker。
+可装入任意 Laravel 应用的 API-first 内容管理系统：结构化内容、页面树与版本历史、多语言、多域名与多租户；AI 用于撰写/润色/翻译/发布内容与生成编辑图片，通过 PHP Prisma 接入 LLM 提供商，各 AI 功能需单独配置 API key。后端 PHP 8.2+ 与 Laravel 11-13，管理面板为 Vue.js 3，前端走 JSON:API、管理端走 GraphQL，另提供 40+ MCP 工具供 AI agent 操作内容。以 composer 包分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 40+ MCP 工具供 Claude/ChatGPT/Cursor 等 agent 搜索、创建、编辑、翻译、发布内容
-- AI 经 PHP Prisma 接入任意支持的提供商，覆盖内容生成、图像、转录与翻译
-- JSON:API 只读前端 API + GraphQL 管理 API + Laravel Scout 全文检索
-- 多域名/多租户、版本历史、付费页面访问（Stripe/Paddle/Mollie）
+- AI 生成/润色草稿与图片，AI Chat 可创建、翻译并发布页面
+- JSON:API（前端只读）+ GraphQL（管理端）+ 40+ MCP 工具
+- 多域名、多租户与版本化内容（草稿/发布/回滚）
+- 从 WordPress、TYPO3、Statamic、Drupal、Joomla 导入
 
 ## 适用场景
 
-- 在现有 Laravel 应用中加入带 AI 写作与翻译的 CMS
-- 一套应用托管多客户多域名的多租户站点
-- 让 AI agent 通过 MCP 工具代为管理页面内容
-- 从 WordPress/TYPO3/Drupal 等平台迁移内容
+- 在已有 Laravel 应用中添加 CMS 与多语言内容管理
+- 用 AI agent 通过 MCP 工具自动创建和翻译页面
+- 一套应用承载多客户多域名的多租户站点
 
 ## 场景标签
 
-`AI 写作` `图像生成` · 领域:内容生成
+`AI 写作` `图像生成` `知识库管理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: PagibleAI CMS is an API-first content management system you can install into any Laravel
-> L19: * **AI-Powered** - AI generates and enhances drafts and images
+> L11: and uses AI to write, translate and publish content and to create and edit images.
 > L25: * **APIs** - Fast JSON:API for the frontend, GraphQL for the admin and 40+ MCP tools for AI agents
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `3b1f6c4a5292` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1cf12828cbb7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Scognamiglio1969/radar-intelligence
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-09-17 · [GitHub](https://github.com/Scognamiglio1969/radar-intelligence) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-09-17 · [GitHub](https://github.com/Scognamiglio1969/radar-intelligence) · 个人维护 · 中文 README
 
 **可自托管的开源媒体情报与社媒监听平台，替代 Talkwalker/Brandwatch**
 

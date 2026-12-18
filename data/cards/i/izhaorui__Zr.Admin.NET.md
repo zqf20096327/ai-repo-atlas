@@ -1,10 +1,10 @@
 # izhaorui/Zr.Admin.NET
 
-⭐ 1,665 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/izhaorui/Zr.Admin.NET) · [官网](http://www.izhaorui.cn) · 个人维护 · 中文 README
+⭐ 1,665 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/izhaorui/Zr.Admin.NET) · [官网](http://www.izhaorui.cn) · 个人维护 · 中文 README
 
-**基于 .NET + Vue3 的企业级 RBAC 后台管理框架，内置 AI 助手**
+**.NET+Vue3 前后端分离 RBAC 后台管理框架，内置 AI 助手**
 
-前后端分离的通用权限管理框架：用户/角色/菜单/部门等 RBAC 模块、SaaS 多租户（一租户一库）、TOTP 双因子与登录安全、可视化工作流引擎、Quartz.NET 任务调度、代码生成、商城模块等。AI 部分内置办公助手（对话/工具编排/发图）、业务页 AI 与工作流 AI，配套额度管控与调用审计，模型走 OpenAI 兼容协议可配置多家供应商。安装通过仓库源码以 dotnet 命令运行并提供数据库初始化 CLI。
+基于 .NET 10 + SqlSugar + Vue 3 的前后端分离通用权限管理框架，内置 RBAC、SaaS 多租户（一租户一库）、可视化工作流引擎、一键代码生成、Quartz.NET 任务调度、Redis 缓存、SignalR 实时通知、TOTP 双因子登录、SSO 单点登录与商城模块等企业级能力。AI 部分为内置的办公助手、业务页 AI、工作流 AI 与知识库检索，统一走 OpenAI 兼容协议接入多个模型供应商，并配套额度与用量治理。面向有一定 .NET 与 Vue 基础的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置 SaaS 多租户（DB-per-tenant）与套餐菜单授权
-- AI 助手：对话、工具编排、业务页 AI 与工作流 AI，配套额度与审计治理
-- 可视化审批流引擎与 Quartz.NET 任务调度
-- 一键代码生成前后端代码，支持整表 AI 推断配置
+- 内置 SaaS 多租户（DB-per-tenant 独立数据库架构）与套餐菜单授权
+- AI 助手：对话/工具编排/发图，走 OpenAI 兼容协议接入 openai/deepseek/qwen/ollama
+- 可视化工作流引擎：流程版本管理、驳回策略、会签模型、超时自动处理
+- 一键生成前后端代码（.cs/.vue/.js/.sql/uniapp）
 
 ## 适用场景
 
-- 快速搭建带权限管理的企业后台系统
-- 需要多租户隔离的 SaaS 业务后台
-- 在管理系统中引入可控额度的 AI 助手与审批流
+- 快速搭建带权限管理的企业后台管理系统
+- 搭建多租户 SaaS 应用
+- 在后台系统中集成 AI 助手与工作流审批
+- 搭建电商商城后端
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4d162e8db508` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `acc3b84630c1` · [字段定义](../../DATASET.md)*

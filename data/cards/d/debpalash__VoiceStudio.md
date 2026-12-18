@@ -1,10 +1,10 @@
 # debpalash/VoiceStudio
 
-⭐ 129,429 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/debpalash/VoiceStudio) · [官网](https://voicestudio.sh) · 组织维护
+⭐ 129,769 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/debpalash/VoiceStudio) · [官网](https://voicestudio.sh) · 组织维护 · 中文 README
 
-**全本地语音工作室：克隆、配音、转写与有声书制作**
+**全本地语音工作室：克隆、配音、转写、有声书**
 
-VoiceStudio 是运行在本地设备上的开源语音应用（AGPL-3.0），提供语音克隆、语音设计、视频配音翻译、听写与本地转写、有声书与批量语音生成，支持 646 种语言。默认引擎为 k2-fsa/OmniVoice，Model Manager 中可选用其他引擎并按需下载模型。覆盖 macOS/Windows/Linux/Android/iOS 桌面与移动端，提供 Docker 镜像、本地 API、MCP、CLI 与 watch folders 自动化。可选的 Pro 版提供商业许可，Cloud 为未上线的托管 API。
+开源（AGPL-3.0）的本地语音应用，提供声音克隆、语音设计、视频翻译配音、听写、语音转文字、批量叙述与有声书制作，支持 646 种语言，默认引擎为 k2-fsa/OmniVoice，可在 Model Manager 中选择数十个其他引擎并按需下载模型。桌面端覆盖 macOS/Windows/Linux，另有 Android/iOS 预览版、Docker 镜像、本地 API 与 MCP 集成。可纯 CPU 运行，GPU 加速支持 CUDA、ROCm（实验性）与 Vulkan；另有可选的商业授权 Pro 版与尚未上线的 Cloud 版。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ VoiceStudio 是运行在本地设备上的开源语音应用（AGPL-3.0），提
 
 ## 能力要点
 
-- 语音克隆、语音设计、视频配音、听写转写、有声书生成（646 种语言）
-- 默认引擎 k2-fsa/OmniVoice，Model Manager 按需下载模型
-- 本地 API、MCP、CLI、recipes 与 watch folders 自动化
-- 覆盖 macOS/Windows/Linux/Android/iOS 及 Docker，CPU 可运行
+- 本地完成语音克隆、语音设计、视频配音、转写与有声书制作，支持 646 种语言
+- Model Manager 按需下载引擎与模型，默认 OmniVoice，可选用 whisper.cpp 等 ASR 引擎
+- 本地 API、MCP、CLI、recipes 与 watch folders 自动化集成
+- 跨平台分发：Homebrew/DMG、EXE/Microsoft Store、AUR/DEB/Snap/AppImage/Nix、APK/IPA、Docker
 
 ## 适用场景
 
-- 在本地设备上克隆声音并生成语音
-- 给视频做多语言配音
-- 离线转写录音或制作有声书
-- 通过本地 API 批量自动化语音任务
+- 用参考录音本地克隆声音并生成语音
+- 为视频生成与原音对齐的翻译配音
+- 把故事或文章批量转成有声书
+- 无网络环境下的本地听写与语音转文字
 
 ## 场景标签
 
@@ -46,9 +46,8 @@ VoiceStudio 是运行在本地设备上的开源语音应用（AGPL-3.0），提
 ## 证据(README 行号)
 
 > L5:  AI voice studio. On your device.
-> L6:  Clone, design, dub, dictate, transcribe and narrate in 646 languages.
-> L46:  Voice cloning
-> L51:  Translate and dub videos with speech timed to the original.
+> L69: - **Dictate & transcribe** — A floating dictation widget and local transcription
+> L89:  Closed-source build, account required, 7-day full refund. The AGPL-3.0 app stays free, including commercial use un
 
 ## 星数曲线
 
@@ -64,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f996b2ebc67e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c07302678334` · [字段定义](../../DATASET.md)*

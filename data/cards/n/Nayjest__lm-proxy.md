@@ -1,6 +1,6 @@
 # Nayjest/lm-proxy
 
-⭐ 178 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Nayjest/lm-proxy) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Nayjest/lm-proxy) · 个人维护
 
 **统一多家 LLM 提供商与本地推理的 OpenAI 兼容 HTTP 网关**
 

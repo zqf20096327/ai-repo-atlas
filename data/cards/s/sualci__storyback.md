@@ -1,6 +1,6 @@
 # sualci/storyback
 
-⭐ 5 · C · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sualci/storyback) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sualci/storyback) · 个人维护
 
 **为 PocketBook 阅读器生成无剧透读书进度摘要的应用**
 

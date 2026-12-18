@@ -1,6 +1,6 @@
 # ethqnol/strata-mojo
 
-⭐ 14 · Mojo · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ethqnol/strata-mojo) · [官网](https://strata-ml.dev/) · 个人维护
+⭐ 14 · Mojo · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ethqnol/strata-mojo) · [官网](https://strata-ml.dev/) · 个人维护
 
 **纯 Mojo 编写的机器学习与线性代数库，接口仿 scikit-learn**
 

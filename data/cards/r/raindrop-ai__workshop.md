@@ -1,6 +1,6 @@
 # raindrop-ai/workshop
 
-⭐ 1,139 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/raindrop-ai/workshop) · [官网](https://www.raindrop.ai/workshop/) · 组织维护
+⭐ 1,140 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/raindrop-ai/workshop) · [官网](https://www.raindrop.ai/workshop/) · 组织维护
 
 **给编码 agent 用的本地调试器：实时追踪与写评测**
 

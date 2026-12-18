@@ -1,6 +1,6 @@
 # milad-raeisi/senior-skills
 
-⭐ 5 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/milad-raeisi/senior-skills) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/milad-raeisi/senior-skills) · 个人维护
 
 **为编码 Agent 安装 15 条资深工程师判断技能的命令行工具**
 

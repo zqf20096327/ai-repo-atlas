@@ -1,6 +1,6 @@
 # enkhbold470/bci-mcp
 
-⭐ 25 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/enkhbold470/bci-mcp) · [官网](https://enkhbold470.github.io/bci-mcp/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/enkhbold470/bci-mcp) · [官网](https://enkhbold470.github.io/bci-mcp/) · 个人维护
 
 **把 EEG 脑状态数据接入 MCP 客户端的脑机接口服务器**
 

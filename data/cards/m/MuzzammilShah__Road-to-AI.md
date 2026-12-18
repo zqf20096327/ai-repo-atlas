@@ -1,6 +1,6 @@
 # MuzzammilShah/Road-to-AI
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MuzzammilShah/Road-to-AI) · [官网](https://docs.muhammedshah.com) · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MuzzammilShah/Road-to-AI) · [官网](https://docs.muhammedshah.com) · 个人维护
 
 **个人 GPT/神经网络学习路径的文档站与知识笔记**
 

@@ -1,6 +1,6 @@
 # scalattice/scalattice-agent
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/scalattice/scalattice-agent) · [官网](https://scalattice.com) · 组织维护
+⭐ 11 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/scalattice/scalattice-agent) · [官网](https://scalattice.com) · 组织维护
 
 **GPU 提供者的接入代理：把本地 GPU 接入 Scalattice 推理网络接单**
 

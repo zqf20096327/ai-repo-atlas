@@ -1,6 +1,6 @@
 # BoardUI/boardui
 
-⭐ 1,604 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BoardUI/boardui) · [官网](https://www.boardui.com) · 组织维护
+⭐ 1,621 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BoardUI/boardui) · [官网](https://www.boardui.com) · 组织维护
 
 **面向 AI agent 界面的 React 设计系统，含可部署聊天应用**
 

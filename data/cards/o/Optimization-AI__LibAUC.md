@@ -1,6 +1,6 @@
 # Optimization-AI/LibAUC
 
-⭐ 325 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/Optimization-AI/LibAUC) · [官网](https://libauc.org/) · 组织维护
+⭐ 325 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Optimization-AI/LibAUC) · [官网](https://libauc.org/) · 组织维护
 
 **面向 X-Risk 优化的深度学习损失与优化器库**
 

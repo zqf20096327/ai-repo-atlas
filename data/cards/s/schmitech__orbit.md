@@ -1,6 +1,6 @@
 # schmitech/orbit
 
-⭐ 375 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
+⭐ 378 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
 **自托管 AI 网关：私有 RAG、自然语言查数据、工具调用 agent**
 

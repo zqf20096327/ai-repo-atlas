@@ -1,6 +1,6 @@
 # Enricko/RAST
 
-⭐ 109 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
+⭐ 109 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
 
 **把 Linux 服务器变为自托管网页桌面的单二进制工具箱**
 

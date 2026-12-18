@@ -1,6 +1,6 @@
 # openclaw/Peekaboo
 
-⭐ 5,637 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openclaw/Peekaboo) · [官网](http://www.peekaboo.boo) · 个人维护
+⭐ 5,644 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openclaw/Peekaboo) · [官网](http://www.peekaboo.boo) · 个人维护
 
 **macOS 屏幕捕获与 UI 自动化 CLI/MCP 服务器，供 AI 代理调用**
 

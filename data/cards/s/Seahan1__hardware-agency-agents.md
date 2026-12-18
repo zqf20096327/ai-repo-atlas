@@ -1,6 +1,6 @@
 # Seahan1/hardware-agency-agents
 
-⭐ 49 · PowerShell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
+⭐ 51 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
 
 **硬件工程师角色技能库：为 AI agent 提供 PCB/电源/EMC 等领域技能文档**
 

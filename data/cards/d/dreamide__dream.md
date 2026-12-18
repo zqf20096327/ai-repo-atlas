@@ -1,6 +1,6 @@
 # dreamide/dream
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamdream.ai) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamdream.ai) · 个人维护
 
 **桌面 IDE：统一管理多个 AI 编码代理 CLI**
 

@@ -1,10 +1,10 @@
 # jjang-ai/vmlx
 
-⭐ 940 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 组织维护
+⭐ 941 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
 
-**Apple Silicon 本地推理引擎，兼容多种 API 格式运行 MLX 模型**
+**Apple Silicon 本地 LLM/VLM/图像视频推理引擎与 Studio**
 
-面向 Apple Silicon 的自托管推理引擎：加载 MLX 格式的 LLM/VLM、图像生成/编辑与本地视频生成模型，提供 OpenAI、Responses、Anthropic、Ollama 兼容的 HTTP API，100% 离线运行。内建连续批处理、多级 KV/磁盘缓存、投机解码、跨 Mac 分布式流水线并行与工具调用/推理解析器；另提供 MLX Studio 桌面应用（聊天 UI、模型管理、API 网关）。仅支持 M1–M5 的 Mac，依赖 Python/uv 安装。
+面向 Apple Silicon 的自托管推理引擎，运行 MLX 格式的 LLM、VLM、图像生成/编辑与本地视频生成模型，提供 OpenAI、Responses、Anthropic、Ollama 兼容的 HTTP API，100% 离线。支持 Metal 3/4 内核、JANG 混合精度量化、推测解码、分层 KV/磁盘前缀缓存，以及跨多台 Mac 的流水线并行分布式推理。可通过 pip/uv 安装为服务器，另提供带聊天界面的 macOS 桌面应用 MLX Studio（DMG 下载）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI/Responses/Anthropic/Ollama 兼容 API，100% 离线
-- 跨多台 Mac 的流水线并行分布式推理（TB5/以太网/WiFi/Tailscale）
-- 5 层缓存架构：prefix cache、paged KV、KV 量化、SSD 持久缓存
-- 文本/视觉/音频/图像生成/视频生成多模态端点
+- OpenAI/Responses/Anthropic/Ollama 四种兼容 API，无需云端 key
+- Pure-SSD 前缀缓存：回合间 KV 驻留内存为 0 B
+- 跨多台 Mac 的流水线并行分布式推理（TB5/以太网/WiFi）
+- 图像生成/编辑、Kokoro TTS 与 Whisper STT 集成
 
 ## 适用场景
 
-- 在 Mac 上离线运行 LLM 并用现有 OpenAI/Anthropic SDK 客户端调用
-- 单台 Mac 内存不够时用多台 Mac 分层加载大模型
-- 本地生成与编辑图像、生成视频与语音（TTS/STT）
-- 通过一个网关端口同时管理多个已加载模型
+- 在 Mac 上离线运行 MLX 模型并接入 OpenAI SDK 工作流
+- 单机内存放不下的大模型拆到多台 Mac 上跑
+- 本地文生图/多参考图编辑与语音转写
+- 搭建本地推理服务器管理多模型并发请求
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3:  MLX Inference Engine &amp; Studio for Apple Silicon
 > L5:  Self-hosted inference engine for LLMs, VLMs, multi-reference image generation/editing, and local video generation o
 > L6:  OpenAI, Responses, Anthropic, and Ollama compatible HTTP APIs — 100% offline, no cloud API keys required.
-> L233: The desktop app runs an **API Gateway** on a single port (default `8080`) that routes requests to all loaded model
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `02846cf4c587` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `416ccb0edccb` · [字段定义](../../DATASET.md)*

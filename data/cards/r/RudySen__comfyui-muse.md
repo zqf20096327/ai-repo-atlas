@@ -1,6 +1,6 @@
 # RudySen/comfyui-muse
 
-⭐ 41 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/RudySen/comfyui-muse) · [官网](https://ko-fi.com/rudysen) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/RudySen/comfyui-muse) · [官网](https://ko-fi.com/rudysen) · 个人维护
 
 **嵌入 ComfyUI 的本地 LLM 多会话聊天面板节点**
 

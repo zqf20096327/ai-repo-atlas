@@ -1,6 +1,6 @@
 # XiaoConstantine/dspy-go
 
-⭐ 206 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/XiaoConstantine/dspy-go) · [官网](https://xiaoconstantine.github.io/dspy-go/) · 个人维护
+⭐ 206 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/XiaoConstantine/dspy-go) · [官网](https://xiaoconstantine.github.io/dspy-go/) · 个人维护
 
 **DSPy 框架的 Go 实现：构建 LLM 应用与 agent 的模块化库**
 

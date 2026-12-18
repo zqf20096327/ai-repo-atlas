@@ -1,6 +1,6 @@
 # MoYuSOwO/stintegy-evo
 
-⭐ 12 · C# · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/MoYuSOwO/stintegy-evo) · 个人维护 · 中文 README
+⭐ 13 · C# · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/MoYuSOwO/stintegy-evo) · 个人维护 · 中文 README
 
 **为策略开发者提供的实时赛车模拟核心，AI 从外部接入**
 

@@ -1,6 +1,6 @@
 # noobieisgod/Synsemble
 
-⭐ 15 · C++ · MIT · 推送 2026-10-04 · [GitHub](https://github.com/noobieisgod/Synsemble) · [官网](https://noobieisgod.github.io/Synsemble/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多 AI 代理协作 Android 应用：多角色共同规划与产出结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

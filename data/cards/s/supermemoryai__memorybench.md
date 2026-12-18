@@ -1,6 +1,6 @@
 # supermemoryai/memorybench
 
-⭐ 344 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
+⭐ 344 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
 
 **评测记忆与上下文系统的可插拔基准框架**
 

@@ -1,6 +1,6 @@
 # synpse-hq/synpse
 
-⭐ 21 · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/synpse-hq/synpse) · [官网](https://synpse.com) · 组织维护
+⭐ 21 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/synpse-hq/synpse) · [官网](https://synpse.com) · 组织维护
 
 **服务器与 IoT 设备集群管理平台：声明式部署、SSH 隧道与 OTA 更新**
 

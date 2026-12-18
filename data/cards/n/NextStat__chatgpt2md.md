@@ -1,6 +1,6 @@
 # NextStat/chatgpt2md
 
-⭐ 20 · Rust · MIT · 推送 2026-03-01 · [GitHub](https://github.com/NextStat/chatgpt2md) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-03-01 · [GitHub](https://github.com/NextStat/chatgpt2md) · 个人维护
 
 **把 ChatGPT 导出记录转成 Markdown 并供 Claude 检索的 CLI 工具**
 

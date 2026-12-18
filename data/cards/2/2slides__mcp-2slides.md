@@ -1,6 +1,6 @@
 # 2slides/mcp-2slides
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/2slides/mcp-2slides) · [官网](https://2slides.com) · 组织维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/2slides/mcp-2slides) · [官网](https://2slides.com) · 组织维护
 
 **面向 MCP 客户端的 2slides 幻灯片生成服务接入包**
 

@@ -1,10 +1,10 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,349 · Jupyter Notebook · 推送 2026-12-17 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ 2,349 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**面向初学者的 Python/数据科学/机器学习教程合集**
+**从零学 Python、数据科学与机器学习的教程仓库**
 
-以 Jupyter Notebook 形式组织的学习资料库，内容分三大板块：Python 编程（基础语法、内置函数、NumPy/Pandas 等库、API 调用、练习与测验、面试题、设计原则）、数据科学（数据加载、网页抓取、EDA、25 个数据分析问题）、机器学习（回归分类、神经网络、MLOps、11 个端到端实战项目）。面向零基础到进阶学习者，推荐 VS Code、Jupyter、Google Colab 作为运行工具，接受社区贡献。
+以 Jupyter/Colab 笔记本组织的编程学习资料库，分 Python 编程与数据科学/机器学习两大板块。Python 部分覆盖基础语法、内置函数、NumPy/Pandas 等库、API 使用、练习题、测验、面试准备与设计原则；机器学习部分按数学基础、回归分类、聚类降维、神经网络、模型部署监控及多个端到端项目（房价预测、欺诈检测、情感分析等）编排，另含数据抓取与 EDA 内容。内容为笔记本教程集合，非可安装运行的软件产品。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 9 章 Python 教程覆盖基础到设计原则，含练习、测验与面试题
-- 机器学习板块含 11 个端到端实战项目（房价预测、欺诈检测、MNIST 等）
-- 数据科学板块含网页抓取、EDA 与 25 个带答案的数据分析题
-- 支持 Gitpod 在线运行，推荐 Google Colab 云端环境
+- 9 章 Python 教程：语法、内置函数、库、API、练习、测验、面试题、设计原则
+- 机器学习路径：回归/分类、聚类降维、神经网络、MLOps 部署监控
+- 十余个端到端项目（房价预测、信用卡欺诈检测、MNIST 手写数字识别等）
+- 推荐 VS Code / Jupyter Notebook / Google Colab 作为运行环境
 
 ## 适用场景
 
-- 从零开始系统学习 Python 基础与内置函数
-- 备赛 Python/机器学习面试刷题
-- 找带完整代码的机器学习入门项目练手
-- 在 Google Colab 上直接运行教程 notebook
+- 零基础自学 Python 语法与内置函数
+- 按路线图入门机器学习并复现实战项目
+- 准备 Python/ML 相关的面试问答
+- 在 Google Colab 云端直接运行笔记本练习
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3:  The Best Place to Learn Python, Data Science and Machine Learning!
 > L130: #### 4. Machine Learning Materials
-> L405: ## Machine Learning
+> L162: * **Novices** - Explore the fundamentals of Python programming.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ed2ca4a1274a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9e33e079ce36` · [字段定义](../../DATASET.md)*

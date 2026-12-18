@@ -1,6 +1,6 @@
 # sanbuphy/nanoMCP
 
-⭐ 80 · Python · 推送 2026-03-12 · [GitHub](https://github.com/sanbuphy/nanoMCP) · 个人维护 · 中文 README
+⭐ 81 · Python · 推送 2026-03-12 · [GitHub](https://github.com/sanbuphy/nanoMCP) · 个人维护 · 中文 README
 
 **给开发者的 MCP 协议最小可读示例集（约 200 行 Python）**
 

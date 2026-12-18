@@ -1,6 +1,6 @@
 # swedishembedded/brain
 
-⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/swedishembedded/brain) · [官网](https://swedishembedded.com/products/brain) · 组织维护
+⭐ 77 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/swedishembedded/brain) · [官网](https://swedishembedded.com/products/brain) · 组织维护
 
 **Rust 编写的本地 AI 训练与推理引擎：训练、微调、量化并部署模型**
 

@@ -1,6 +1,6 @@
 # phineas-pta/comfyui-auto-nodes-layout
 
-⭐ 74 · JavaScript · Unlicense · 推送 2026-05-19 · [GitHub](https://github.com/phineas-pta/comfyui-auto-nodes-layout) · [官网](https://registry.comfy.org/nodes/comfyui-auto-nodes-layout) · 个人维护
+⭐ 75 · JavaScript · Unlicense · 推送 2026-05-19 · [GitHub](https://github.com/phineas-pta/comfyui-auto-nodes-layout) · [官网](https://registry.comfy.org/nodes/comfyui-auto-nodes-layout) · 个人维护
 
 **ComfyUI 工作流节点自动布局扩展，改善可视化连线**
 

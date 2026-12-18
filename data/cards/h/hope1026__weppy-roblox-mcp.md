@@ -1,6 +1,6 @@
 # hope1026/weppy-roblox-mcp
 
-⭐ 96 · PowerShell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
+⭐ 96 · PowerShell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
 
 **连接 AI agent 与 Roblox Studio 的 MCP server 与插件**
 

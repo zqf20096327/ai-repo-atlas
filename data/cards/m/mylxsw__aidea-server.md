@@ -1,6 +1,6 @@
 # mylxsw/aidea-server
 
-⭐ 1,771 · Go · 推送 2026-12-14 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
+⭐ 1,770 · Go · 推送 2026-12-14 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
 
 **开源个人 AI Agent 应用的后端服务（Go 实现）**
 

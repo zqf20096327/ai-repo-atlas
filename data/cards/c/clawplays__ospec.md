@@ -1,6 +1,6 @@
 # clawplays/ospec
 
-⭐ 382 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/clawplays/ospec) · [官网](https://ospec.ai) · 个人维护
+⭐ 382 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/clawplays/ospec) · [官网](https://ospec.ai) · 个人维护
 
 **为 AI 编码 CLI 提供规格驱动工作流的本地工作台**
 

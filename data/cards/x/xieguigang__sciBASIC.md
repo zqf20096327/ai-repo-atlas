@@ -1,6 +1,6 @@
 # xieguigang/sciBASIC
 
-⭐ 80 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/xieguigang/sciBASIC) · [官网](http://sciBASIC.NET/) · 个人维护
+⭐ 80 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/xieguigang/sciBASIC) · [官网](http://sciBASIC.NET/) · 个人维护
 
 **面向科研数据计算的 VisualBasic(.NET) 语言内核与运行时**
 

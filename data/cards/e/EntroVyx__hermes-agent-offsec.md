@@ -1,6 +1,6 @@
 # EntroVyx/hermes-agent-offsec
 
-⭐ 12 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/EntroVyx/hermes-agent-offsec) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/EntroVyx/hermes-agent-offsec) · 个人维护
 
 **面向授权渗透测试与漏洞赏金的 AI 安全操作 agent**
 

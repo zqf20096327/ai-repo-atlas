@@ -1,6 +1,6 @@
 # wangdali-dev/FreeClaw
 
-⭐ 19 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/wangdali-dev/FreeClaw) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/wangdali-dev/FreeClaw) · 个人维护 · 中文 README
 
 **Windows 一键部署 OpenClaw+Ollama 的便携启动器**
 

@@ -1,6 +1,6 @@
 # looplj/axonhub
 
-⭐ 5,557 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/looplj/axonhub) · [官网](https://axonhub.reveric.app) · 组织维护 · 中文 README
+⭐ 5,561 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/looplj/axonhub) · [官网](https://axonhub.reveric.app) · 组织维护 · 中文 README
 
 **给开发者的 AI 网关：任意 SDK 调用 100+ 模型**
 

@@ -1,6 +1,6 @@
 # MrLesk/agents-council
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MrLesk/agents-council) · [官网](https://agents-council.com) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MrLesk/agents-council) · [官网](https://agents-council.com) · 个人维护
 
 **在浏览器或命令行中同时运行多个编码 Agent CLI 并比较回答**
 

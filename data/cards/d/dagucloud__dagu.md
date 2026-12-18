@@ -1,6 +1,6 @@
 # dagucloud/dagu
 
-⭐ 4,848 · Go · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
+⭐ 4,853 · Go · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
 
 **给非编排团队用的自托管工作流引擎：YAML 声明脚本任务**
 

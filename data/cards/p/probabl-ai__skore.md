@@ -1,6 +1,6 @@
 # probabl-ai/skore
 
-⭐ 690 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/probabl-ai/skore) · [官网](https://docs.skore.probabl.ai) · 组织维护
+⭐ 690 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/probabl-ai/skore) · [官网](https://docs.skore.probabl.ai) · 组织维护
 
 **加速 ML 模型开发的 Python 库：结构化实验与自动评估报告**
 

@@ -1,6 +1,6 @@
 # mozanunal/sllm.nvim
 
-⭐ 114 · Lua · Apache-2.0 · 推送 2026-02-08 · [GitHub](https://github.com/mozanunal/sllm.nvim) · 个人维护
+⭐ 113 · Lua · Apache-2.0 · 推送 2026-02-08 · [GitHub](https://github.com/mozanunal/sllm.nvim) · 个人维护
 
 **Neovim 内与 LLM 聊天与补全的 lua 插件**
 

@@ -1,6 +1,6 @@
 # argmaxinc/argmax-oss-swift
 
-⭐ 6,495 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/argmaxinc/argmax-oss-swift) · 组织维护
+⭐ 6,494 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/argmaxinc/argmax-oss-swift) · 组织维护
 
 **Apple 芯片端侧语音 AI SDK：语音识别、说话人分离与语音合成**
 

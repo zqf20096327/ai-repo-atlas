@@ -1,6 +1,6 @@
 # askvalet/valet
 
-⭐ 251 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/askvalet/valet) · [官网](https://askvalet.dev) · 组织维护
+⭐ 251 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/askvalet/valet) · [官网](https://askvalet.dev) · 组织维护
 
 **自托管的家庭服务器 AI 门户主页：聚合 185 个集成并可对话操作**
 

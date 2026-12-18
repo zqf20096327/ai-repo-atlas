@@ -1,16 +1,16 @@
 # im-xiangda-li/ProxmoxMCP-Plus
 
-⭐ 703 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) · [官网](https://github.com/RekklesNA/ProxmoxMCP-Plus#readme) · 个人维护
+⭐ 703 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) · [官网](https://github.com/RekklesNA/ProxmoxMCP-Plus#readme) · 个人维护
 
-**让 LLM/AI agent 通过 MCP 与 OpenAPI 安全管理 Proxmox VE**
+**让 AI 客户端经 MCP/OpenAPI 安全操作 Proxmox VE 虚拟机与容器**
 
-一个位于 AI 客户端与 Proxmox VE 之间的控制平面，通过 MCP 与 OpenAPI 两条入口暴露同一套运维能力：VM 与 LXC 生命周期、快照、备份恢复、ISO、存储与集群检查、SSH 容器命令执行及持久化异步任务跟踪。安全机制包括 API token、bearer 认证、命令策略、审批令牌、TLS 校验、工具白/黑名单过滤，以及可选的 OAuth（PKCE）浏览器授权，OAuth 状态存于 PostgreSQL。面向 homelab 与运维人员，经 PyPI 或 Docker 部署。
+面向 Proxmox VE 运维者的 MCP 服务器与 OpenAPI 桥接层：通过统一入口暴露 VM/LXC 生命周期、快照、备份恢复、ISO、存储与集群巡检、SSH 容器命令等工具，供 Claude Desktop、Cursor、VS Code、Codex、Open WebUI 等 MCP 客户端及 HTTP 自动化调用。安全机制包括 API token、bearer 认证、命令策略、审批令牌、TLS 校验与工具暴露过滤；长任务提供 job_id/UPID 跟踪与审计。提供 PyPI 安装与 Docker 部署，OAuth 模式依赖 PostgreSQL。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- MCP 与 OpenAPI 双入口暴露同一套 Proxmox 运维操作
-- 持久化任务跟踪：job_id、UPID、轮询、重试、取消与审计历史
-- 安全控制：命令策略、审批令牌、TLS 校验、工具 allow/denylist 过滤
-- 可选 OAuth 授权码流（PKCE），OAuth 状态持久化于 PostgreSQL
+- MCP 与 OpenAPI 双入口覆盖同一套 Proxmox 运维工具面
+- 审批门、命令策略、API token 与 TLS 校验的执行防护
+- 持久化任务跟踪：job_id、UPID、轮询、取消与审计历史
+- 可选 Code Mode：沙箱内脚本调用工具，带内存/调用数/时限限制
 
 ## 适用场景
 
-- 在 Claude Desktop/Cursor 等 MCP 客户端中对话式管理 VM 与 LXC
-- 用 HTTP 自动化或 no-code 工具触发备份、快照等运维流程
-- 运维团队为 AI agent 执行宿主机操作加审批与策略门禁
+- 在 Claude Desktop 中用自然语言管理虚拟机、快照和备份
+- 通过 HTTP API 把 Proxmox 操作接入内部面板或无代码流程
+- 对异步 Proxmox 任务做轮询、重试与审计追踪
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` · 领域:效率与自动化
+ · 领域:基础设施运维/虚拟化管理
 
 ## 证据(README 行号)
 
 > L5:  Operate Proxmox VE from MCP clients, AI agents, and OpenAPI tooling through one security-conscious control plane fo
 > L35: - `MCP` for Claude Desktop, Cursor, VS Code, Open WebUI, Codex, and other MCP-capable agents
-> L36: - `OpenAPI` for HTTP automation, dashboards, internal tools, and no-code workflows
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `da3a88152e44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f83c88e39554` · [字段定义](../../DATASET.md)*

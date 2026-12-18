@@ -1,6 +1,6 @@
 # francordel/myrtia
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
 
 **面向 LLM 与 AI agent 的多智能体红队测试框架**
 

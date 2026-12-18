@@ -1,6 +1,6 @@
 # termide/termide
 
-⭐ 200 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护
+⭐ 201 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护
 
 **面向桌面与服务器的多合一终端工作台，内置编码 agent**
 

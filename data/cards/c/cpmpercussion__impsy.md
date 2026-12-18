@@ -1,6 +1,6 @@
 # cpmpercussion/impsy
 
-⭐ 36 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cpmpercussion/impsy) · [官网](http://charlesmartin.au/impsy/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cpmpercussion/impsy) · [官网](http://charlesmartin.au/impsy/) · 个人维护
 
 **创建智能乐器的平台：MDRNN 预测演奏者下一步输入**
 

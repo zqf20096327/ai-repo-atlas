@@ -1,6 +1,6 @@
 # p10node/aot-llm
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/p10node/aot-llm) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/p10node/aot-llm) · 个人维护
 
 **把量化 GGUF 模型编译成单一本地二进制的 AOT 编译器**
 

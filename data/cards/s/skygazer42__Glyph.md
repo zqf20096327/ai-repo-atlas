@@ -1,6 +1,6 @@
 # skygazer42/Glyph
 
-⭐ 17 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/skygazer42/Glyph) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/skygazer42/Glyph) · 个人维护 · 中文 README
 
 **面向政务服务的多智能体政策咨询与补贴测算系统**
 

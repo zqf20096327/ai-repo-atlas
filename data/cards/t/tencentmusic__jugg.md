@@ -1,10 +1,10 @@
 # tencentmusic/jugg
 
-⭐ 613 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
+⭐ 614 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
 
-**给 Android 开发者的秒级增量编译与热部署工具**
+**Android 秒级增量编译与热部署插件，供 IDE 与 AI agent 调用**
 
-腾讯音乐开源的 Android 增量构建与部署工具，以独立 CLI + AI Agent Skills 和 Android Studio/IntelliJ IDEA 插件两种形态提供。工作原理是在完整 Gradle 构建后复用 APK、classes、依赖等产物建立基线，后续只检测变更、做影响传播分析、调用 Java/Kotlin/D8/定制 AAPT2 增量编译并部署到设备，日常小改动可在约 3 秒内上屏；构建脚本等基线输入变更时自动回退 Gradle。无需修改 Gradle 脚本或集成 SDK。
+腾讯音乐团队开源的 Android 增量构建与部署工具，以独立 CLI + AI Agent Skills（无需 IDE）和 Android Studio / IntelliJ IDEA 插件两种形态提供。复用最近一次 Gradle 基线构建的可信产物，仅编译当前改动及其影响范围，通过直接调用 Java、Kotlin、D8 与定制 AAPT2 跳过 Gradle 启动与配置开销，再选择热更新、热修复、增量 APK 或重装；增量路径外的改动自动回退 Gradle 并刷新基线，无需修改 Gradle 脚本或集成 SDK，可随时切回原生 Gradle。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 复用 Gradle 基线产物，仅编译变更及受影响代码，日常改动约 3 秒可见
-- 提供 jugg CLI、MCP 服务与 Agent Skills，供 AI 编码助手驱动完整编辑-编译-部署-验证流程
-- 支持 Java/Kotlin/Compose/KMP、热重载、热修复、增量 APK、多设备部署
-- 覆盖 Android Studio 2021 至今、AGP 3.4–9.1、Gradle 5.4.1–9.2.1 的兼容范围
+- 复用 Gradle 基线，仅增量编译改动及其影响（调用者/子类/内联常量）
+- 支持热更新、热修复、增量 APK、多设备与 Dynamic Feature 部署
+- 提供 CLI、MCP 与 Agent Skills，可被 Codex、Claude Code、Cursor 等 agent 驱动
+- 支持 Java/Kotlin 混编、Compose、KMP 及 Android Test 增量
 
 ## 适用场景
 
-- 大型 Android 代码库中避免每行改动等待完整 Gradle 构建
-- 通过 Codex/Claude Code/Cursor 等 AI 编码助手完成编辑-编译-部署闭环
-- Android Studio 内以 Jugg Run Configuration 日常开发，随时切回原生 Gradle 流程
+- 大型 Android 工程日常改动想在数秒内部署到设备验证
+- 让 AI coding agent 完成编辑-编译-部署-验证循环
+- 不修改构建脚本的前提下加速增量构建，必要时回退原生 Gradle
 
 ## 场景标签
 
- · 领域:开发工具/移动端构建
+ · 领域:开发者工具/构建加速
 
 ## 证据(README 行号)
 
-> L11: Jugg is an open-source incremental build and deployment tool from the Tencent Music engineering team, designed to b
-> L80: Requires Python 3.7+ and JDK 11+. Installs the `jugg` standalone CLI along with skills and hooks for installed AI c
-> L123: ## AI Agent Skill and CLI
+> L10: Jugg is an open-source incremental build and deployment tool from the Tencent Music engineering team, available as 
+> L18: ### Option 1: Standalone CLI & AI Agent Skills (Recommended, no IDE required)
+> L47: Jugg does not replace Gradle—after a baseline build, it skips unrelated Gradle startup and configuration overhead b
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `974c45f4d0d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ebf231748b40` · [字段定义](../../DATASET.md)*

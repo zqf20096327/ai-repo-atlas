@@ -1,6 +1,6 @@
 # ombharatiya/ai-system-design-guide
 
-⭐ 5,034 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ombharatiya/ai-system-design-guide) · [官网](https://www.aidaddy.tech) · 个人维护
+⭐ 5,041 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ombharatiya/ai-system-design-guide) · [官网](https://www.aidaddy.tech) · 个人维护
 
 **面向工程师的生产级 AI 系统设计与面试指南**
 

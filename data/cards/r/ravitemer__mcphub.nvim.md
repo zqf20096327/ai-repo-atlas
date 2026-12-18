@@ -1,6 +1,6 @@
 # ravitemer/mcphub.nvim
 
-⭐ 1,796 · Lua · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ravitemer/mcphub.nvim) · [官网](https://ravitemer.github.io/mcphub.nvim/) · 个人维护
+⭐ 1,794 · Lua · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ravitemer/mcphub.nvim) · [官网](https://ravitemer.github.io/mcphub.nvim/) · 个人维护
 
 **Neovim 的 MCP 客户端与服务器管理器，接入聊天插件工作流**
 

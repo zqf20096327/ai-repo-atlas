@@ -1,6 +1,6 @@
 # snkii/awesome-spoken-dialogue-systems
 
-⭐ 11 · CC0-1.0 · 推送 2026-08-07 · [GitHub](https://github.com/snkii/awesome-spoken-dialogue-systems) · 个人维护
+⭐ 12 · CC0-1.0 · 推送 2026-08-07 · [GitHub](https://github.com/snkii/awesome-spoken-dialogue-systems) · 个人维护
 
 **口语对话系统研究论文与工具的策展清单**
 

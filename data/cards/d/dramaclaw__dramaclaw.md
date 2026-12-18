@@ -1,10 +1,10 @@
 # dramaclaw/dramaclaw
 
-⭐ 5,584 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dramaclaw/dramaclaw) · [官网](https://dramaclaw.ai) · 组织维护 · 中文 README
+⭐ 5,586 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/dramaclaw/dramaclaw) · [官网](https://dramaclaw.ai) · 组织维护 · 中文 README
 
-**自托管的 AI 剧集成片流水线，从剧本到成片**
+**自托管的 AIGC 视频生产线：从剧本到成片一条流水线**
 
-DramaClaw 是可自托管的 AI 剧集/短视频生产流水线，覆盖剧本结构化、分镜、首帧生成、配音、剪辑与导出。核心组件包括 Agent 助手 Xia Director（将自然语言需求规划为画布工作流并执行）、无限画布 XiaHua（图像/视频/音频/3D 节点生成与编辑）与系列流水线 XiaJi（小说或剧本入库后分段推进，支持断点续跑）。模型经 OpenAI 兼容网关接入，推理不在本地运行，无需 GPU 与数据库，状态存于本地磁盘。采用 Elastic License 2.0，独立版可商用但禁止托管 SaaS 转售。
+DramaClaw 是可自托管的 AI 短剧/视频生产引擎，包含三个核心模块：Xia Director 内置 agent（自然语言简报生成并执行画布工作流）、XiaHua 无限画布（图像/视频/音频/3D/交互故事节点化生成与编辑）、Series 流水线（从小说或剧本结构化解析、分集规划、分镜、配音到成片导出）。模型经 OpenAI 兼容网关接入或本机运行，素材保留在本地。Docker Compose 部署，无需 GPU、数据库或消息队列，本地开发需 Python 3.11-3.12、uv、Node/pnpm 与 ffmpeg。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@ DramaClaw 是可自托管的 AI 剧集/短视频生产流水线，覆盖剧本�
 
 ## 能力要点
 
-- Xia Director 将一句话需求规划为画布节点工作流并确认后执行
-- XiaHua 无限画布支持图像、视频、音频、3D 场景、交互故事等 17 类节点
-- Series 流水线支持 Fountain 剧本摄取、分集规划与断点续跑
-- 经 OpenAI 兼容网关接入任意模型，Agent 可经 MCP 暴露给外部客户端
+- 内置 Xia Director agent：自然语言简报→画布工作流→生成资产→合成视频
+- 无限画布支持图像、视频、音频、3D 全景、交互故事与网页节点，各节点保留生成历史
+- Series 流水线：剧本结构化解析、分镜、情感感知配音、成片与字幕导出
+- 经 OpenAI 兼容网关接入任意模型，亦通过 MCP 向 Codex/Claude Code 等外部 agent 暴露工作流
 
 ## 适用场景
 
-- 把小说或剧本批量做成带配音字幕的短剧成片
-- 在画布上生成和编辑图片、视频、配音等素材并组装成片
-- 制作电商广告、IP 角色广告等预设工作流内容
-- 用 3D Previz 先确定场景与机位再生成视频
+- 从一部小说或剧本批量生产短剧成片
+- 电商广告与 IP 角色广告的视频内容制作
+- 制作带分支选择与多结局的交互式故事
+- 在画布上生成与编辑图像、视频、配音等资产
 
 ## 场景标签
 
-`工作流自动化` `视频生成` `语音合成` · 领域:效率与自动化
+`工作流自动化` `视频生成` `语音合成` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L61: DramaClaw is a **self-hostable production line for AI drama**: from manuscript to finished episodes, and from a one
+> L63: - **Xia Director** — the built-in agent. Describe what you want; it plans the workflow, lays out the nodes and runs
 > L65: - **Series (XiaJi)** — the pipeline. Drop in a novel or screenplay; DramaClaw structures the story, writes scripts,
-> L202: - **Video tools** — text / image / keyframe to video, omni-reference generation with file, web-link and on-canvas 
+> L67: Bring any model through an OpenAI-compatible gateway, run it on your own machine, and keep your material.
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dffdd10dedbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5622d3e044a9` · [字段定义](../../DATASET.md)*

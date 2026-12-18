@@ -1,6 +1,6 @@
 # manticore-projects/aurscan
 
-⭐ 165 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/manticore-projects/aurscan) · [官网](https://manticore-projects.com/aurscan/README.html) · 组织维护
+⭐ 166 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/manticore-projects/aurscan) · [官网](https://manticore-projects.com/aurscan/README.html) · 组织维护
 
 **AUR 包安装前的恶意 PKGBUILD 扫描器**
 

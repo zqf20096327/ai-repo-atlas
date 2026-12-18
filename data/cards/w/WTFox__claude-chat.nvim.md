@@ -1,6 +1,6 @@
 # WTFox/claude-chat.nvim
 
-⭐ 23 · Lua · 推送 2026-03-27 · [GitHub](https://github.com/WTFox/claude-chat.nvim) · [官网](https://www.afox.dev/posts/claude-chat-nvim) · 个人维护
+⭐ 24 · Lua · 推送 2026-03-27 · [GitHub](https://github.com/WTFox/claude-chat.nvim) · [官网](https://www.afox.dev/posts/claude-chat-nvim) · 个人维护
 
 **在 Neovim 中包装 Claude Code CLI 的对话插件**
 

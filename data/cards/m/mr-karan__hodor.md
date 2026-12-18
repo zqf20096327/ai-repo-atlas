@@ -1,6 +1,6 @@
 # mr-karan/hodor
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
+⭐ 120 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
 
 **给 GitHub PR/GitLab MR 提供 LLM 代理代码审查的 CLI 工具**
 

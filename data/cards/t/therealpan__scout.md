@@ -1,6 +1,6 @@
 # therealpan/scout
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/therealpan/scout) · [官网](https://scout.pallanca.net) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/therealpan/scout) · [官网](https://scout.pallanca.net) · 个人维护 · 中文 README
 
 **对话式 B2B 线索发现工具：从官方工商登记查找并排名企业**
 

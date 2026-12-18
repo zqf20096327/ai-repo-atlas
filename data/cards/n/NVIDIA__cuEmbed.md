@@ -1,6 +1,6 @@
 # NVIDIA/cuEmbed
 
-⭐ 51 · Cuda · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/NVIDIA/cuEmbed) · 组织维护
+⭐ 51 · Cuda · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/cuEmbed) · 组织维护
 
 **NVIDIA 的 header-only CUDA embedding lookup 内核库，加速嵌入查表**
 

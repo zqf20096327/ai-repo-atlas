@@ -1,6 +1,6 @@
 # Zuehlke/labview-mcp
 
-⭐ 221 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zuehlke/labview-mcp) · 组织维护
+⭐ 227 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Zuehlke/labview-mcp) · 组织维护
 
 **让 AI 助手读写运行本机 LabVIEW 代码的 MCP 服务器**
 

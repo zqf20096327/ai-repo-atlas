@@ -1,6 +1,6 @@
 # uucz/moyu
 
-⭐ 325 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/uucz/moyu) · [官网](https://uucz.github.io/moyu/) · 个人维护 · 中文 README
+⭐ 326 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/uucz/moyu) · [官网](https://uucz.github.io/moyu/) · 个人维护 · 中文 README
 
 **给 AI 编码助手的反过度工程规则、Hook 与 PR Linter**
 

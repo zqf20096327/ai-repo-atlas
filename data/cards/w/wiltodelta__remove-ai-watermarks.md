@@ -1,10 +1,10 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,786 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,793 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**清除自生成图像/视频/音频中 AI 水印与溯源元数据的工具**
+**移除自生成图像/视频/音频中 AI 水印与溯源元数据的 CLI 工具**
 
-面向用户自有内容的 AI 溯源标记清理工具，提供 Python 库、CLI 与 agent skill 三种形态。功能覆盖：可见水印（如 Gemini sparkle、Sora/Veo/Kling 等视频标记）移除、C2PA/EXIF/XMP/IPTC 元数据剥离、兼容公开音频水印（AudioSeal 等）检测与清理，以及经扩散重生成破坏不可见像素水印（需 CUDA）。按功能拆分为多个 pip extras，作者另以 raiw.cc 提供托管服务（免费档限 12 MP，高级功能付费），并声明仅限对自己拥有内容合法使用。
+面向自己生成内容的用户，提供 Python 库、CLI 与 agent skill 三种形态：识别与移除可见 AI 标记（Gemini 星标、Sora/Veo/Kling 等视频标记）、剥离 C2PA/EXIF/XMP/IPTC 元数据、对兼容的公开音频水印做检测与清理；不可见像素水印通过扩散重生成（需 CUDA）处理。按功能拆分为多个 extras 安装档，默认安装仅含元数据能力。声明为研究项目，注明部分地区（含中国）限制移除 AI 标签，另提供付费托管服务版。
 
 ## 筛选速览
 
@@ -14,23 +14,22 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持移除 Sora/Veo/Kling 等 15+ 视频平台的可见 AI 标记，含选择性 GOP 流拷贝
-- 剥离 C2PA、EXIF、XMP、IPTC 及 TC260 AIGC 标签等溯源元数据
-- 音频水印检测支持 audioseal/wavmark/perth/silentcipher 多方案
-- 提供 agent skill 形式，可被 Claude Code、Codex、Cursor 等 agent 调用
+- 支持图像、视频（MP4/MOV/WebM/MKV 等）、音频三类载体的元数据剥离与可见标记清理
+- 提供 agent skill 安装方式（npx skills add），可在 Claude Code/Codex/Cursor 等 agent 中调用
+- 按能力拆分 extras：visible/video/audio/detect/qwen-zimage 等十余种安装档
+- 含 10 提供商来源分类器（61MB ONNX，CPU 可运行）与本地/MLX/Ollama 文本重写后端
 
 ## 适用场景
 
-- 清理我自己用 Gemini/Sora 生成图片上的可见水印
-- 批量剥离视频文件里的 AI 生成溯源元数据
-- 检测并清理音频文件中兼容的公开水印方案
-- 让 agent 通过 skill 自动执行水印清理流程
+- 清理自己生成的 AI 图像上的可见水印与元数据
+- 批量检查视频文件中的 AIGC 标签并剥离
+- 检测音频文件中的公开模型水印并验证输出
 
 ## 场景标签
 
@@ -38,9 +37,10 @@
 
 ## 证据(README 行号)
 
+> L1: # Remove AI Watermarks
 > L5: Remove AI provenance marks from images, video, and audio you generated yourself:
 > L17: uv tool install "remove-ai-watermarks[visible]"   # CLI for visible marks and metadata
-> L82: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
+> L18: npx skills add wiltodelta/remove-ai-watermarks    # agent skill for Claude Code, Codex, Cursor, and other agents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `061fd172b37c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7477c2eb5998` · [字段定义](../../DATASET.md)*

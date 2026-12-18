@@ -1,6 +1,6 @@
 # laxmimerit/MCP-Mastery-with-Claude-and-Langchain
 
-⭐ 34 · HTML · 推送 2026-04-16 · [GitHub](https://github.com/laxmimerit/MCP-Mastery-with-Claude-and-Langchain) · [官网](https://www.udemy.com/course/mcp-mastery-build-ai-apps-with-claude-langchain-and-ollama/?referralCode=31C17C306A59601B8689) · 组织维护
+⭐ 33 · HTML · 推送 2026-04-16 · [GitHub](https://github.com/laxmimerit/MCP-Mastery-with-Claude-and-Langchain) · [官网](https://www.udemy.com/course/mcp-mastery-build-ai-apps-with-claude-langchain-and-ollama/?referralCode=31C17C306A59601B8689) · 组织维护
 
 **AI/ML 付费课程合集目录：MCP、LangChain、RAG、深度学习等**
 

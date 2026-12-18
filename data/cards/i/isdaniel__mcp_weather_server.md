@@ -1,6 +1,6 @@
 # isdaniel/mcp_weather_server
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/isdaniel/mcp_weather_server) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/isdaniel/mcp_weather_server) · 个人维护
 
 **基于 Open-Meteo 的天气 MCP 服务器，供 AI 客户端调用**
 

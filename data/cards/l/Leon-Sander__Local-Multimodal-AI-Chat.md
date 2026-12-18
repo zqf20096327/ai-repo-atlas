@@ -1,6 +1,6 @@
 # Leon-Sander/Local-Multimodal-AI-Chat
 
-⭐ 209 · Python · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/Leon-Sander/Local-Multimodal-AI-Chat) · 个人维护
+⭐ 208 · Python · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/Leon-Sander/Local-Multimodal-AI-Chat) · 个人维护
 
 **自托管本地多模态聊天应用：文字/图像/PDF/语音对话**
 

@@ -1,6 +1,6 @@
 # beam-cloud/airstore
 
-⭐ 189 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/beam-cloud/airstore) · [官网](https://www.airstore.ai/) · 组织维护
+⭐ 190 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/beam-cloud/airstore) · [官网](https://www.airstore.ai/) · 组织维护
 
 **把 Gmail/GitHub 等数据源挂载为虚拟文件系统供 AI agent 读取**
 

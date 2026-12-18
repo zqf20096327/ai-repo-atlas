@@ -1,6 +1,6 @@
 # Morrowmake/fitq
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
+⭐ 98 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
 
 **开源权重压缩格式与量化转换工具，面向 LLM 推理部署者**
 

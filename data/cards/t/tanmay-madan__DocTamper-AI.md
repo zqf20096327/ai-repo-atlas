@@ -1,6 +1,6 @@
 # tanmay-madan/DocTamper-AI
 
-⭐ 5 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tanmay-madan/DocTamper-AI) · [官网](https://github.com/tanmay-madan/DocTamper-AI/releases/tag/v1.0) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tanmay-madan/DocTamper-AI) · [官网](https://github.com/tanmay-madan/DocTamper-AI/releases/tag/v1.0) · 个人维护
 
 **文档伪造检测工具：上传扫描件或 PDF，输出篡改判定与像素级定位图**
 

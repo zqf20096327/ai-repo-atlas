@@ -1,6 +1,6 @@
 # kyegomez/MambaTransformer
 
-⭐ 231 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MambaTransformer) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 232 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MambaTransformer) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **融合 Mamba 与 Transformer 的序列建模 PyTorch 架构库**
 

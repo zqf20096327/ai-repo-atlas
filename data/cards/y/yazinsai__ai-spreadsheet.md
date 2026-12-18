@@ -1,6 +1,6 @@
 # yazinsai/ai-spreadsheet
 
-⭐ 10 · TypeScript · 推送 2026-11-10 · [GitHub](https://github.com/yazinsai/ai-spreadsheet) · [官网](https://spreadsheet.yaz.in) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/yazinsai/ai-spreadsheet) · [官网](https://spreadsheet.yaz.in) · 个人维护
 
 **给需要批量处理表格数据的人用的 AI 公式电子表格**
 

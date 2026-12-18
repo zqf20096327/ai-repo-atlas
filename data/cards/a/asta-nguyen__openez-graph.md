@@ -1,6 +1,6 @@
 # asta-nguyen/openez-graph
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asta-nguyen/openez-graph) · [官网](https://openez.astalife.co) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/asta-nguyen/openez-graph) · [官网](https://openez.astalife.co) · 个人维护
 
 **为编码 agent 提供本地代码索引与检索的 MCP 运行时**
 

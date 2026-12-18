@@ -1,6 +1,6 @@
 # toffu-ai/playbooks
 
-⭐ 15 · 推送 2026-12-14 · [GitHub](https://github.com/toffu-ai/playbooks) · [官网](https://toffu.ai/playbooks?utm_source=github&utm_medium=referral&utm_campaign=playbooks-repo) · 组织维护
+⭐ 15 · 推送 2026-12-18 · [GitHub](https://github.com/toffu-ai/playbooks) · [官网](https://toffu.ai/playbooks?utm_source=github&utm_medium=referral&utm_campaign=playbooks-repo) · 组织维护
 
 **供 AI Agent 执行的营销策略手册集合（Markdown 格式）**
 

@@ -1,6 +1,6 @@
 # trustabl/agent-reliability-skills
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/trustabl/agent-reliability-skills) · 组织维护
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/trustabl/agent-reliability-skills) · 组织维护
 
 **为 agent 仓库生成编码前可靠性技能的 MCP 服务器**
 

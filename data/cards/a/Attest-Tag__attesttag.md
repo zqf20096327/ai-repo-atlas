@@ -1,6 +1,6 @@
 # Attest-Tag/attesttag
 
-⭐ 21 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Attest-Tag/attesttag) · [官网](https://attesttag.com) · 组织维护
+⭐ 21 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Attest-Tag/attesttag) · [官网](https://attesttag.com) · 组织维护
 
 **面向 Slack/Teams 的可自托管 AI 队友，跑开源权重模型**
 

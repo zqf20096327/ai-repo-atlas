@@ -1,6 +1,6 @@
 # SyntheticAutonomicMind/SAM
 
-⭐ 133 · Swift · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/SyntheticAutonomicMind/SAM) · 个人维护
+⭐ 133 · Swift · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SyntheticAutonomicMind/SAM) · 个人维护
 
 **给非开发者的本地优先 macOS AI 助手：文档问答/研究/图像/语音**
 

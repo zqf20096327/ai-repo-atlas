@@ -1,10 +1,10 @@
 # helixnow/deep-student
 
-⭐ 512 · TypeScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/helixnow/deep-student) · [官网](https://www.deepstudent.cn) · 组织维护 · 中文 README
+⭐ 513 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/helixnow/deep-student) · [官网](https://www.deepstudent.cn) · 组织维护 · 中文 README
 
-**面向学习者的本地优先 AI 学习工作台：13 个学习应用由自治学习代理驱动**
+**本地优先的 AI 学习工作台：学习 agent 驱动 13 个学习应用**
 
-DeepStudent 是一个 Electron 桌面端（另有移动端与 WebUI）的本地优先学习工作台，将文档阅读、笔记、思维导图、题库、抽认卡、作文批改、翻译等 13 个原生应用统一在同一工作区，由自治学习代理直接在应用内写入结构化输出。关键机制包括：Ask/Plan/Craft 分级权限审批与按轮次 diff 撤销、基于 FSRS-6 的间隔重复调度、SQLite+LanceDB 本地存储与来源回链（PDF 页码/时间戳引用）。移动端 Android 为 WebDAV 单一同步后端；iOS 需经 Xcode 源码构建。
+面向学习者的桌面/移动工作台，用自主 agent 统一文档阅读、笔记、思维导图、题库、抽认卡、作文批改与翻译等 13 个原生应用，输出直接写入目标应用。关键机制包括目标模式多步执行与并行子 agent、Ask/Plan/Craft 分级审批与 diff 回滚、答案回溯到 PDF 页码/时间戳的引用、FSRS-6 间隔复习，以及 SQLite+LanceDB 本地存储与 WebDAV/S3 加密同步。默认本地存储无需账号，AGPL-3.0-or-later 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ DeepStudent 是一个 Electron 桌面端（另有移动端与 WebUI）的本地�
 
 ## 能力要点
 
-- 13 个原生学习应用由代理直接操作，输出落入目标应用
-- FSRS-6 间隔重复与 .apkg 双向导入/AnkiConnect 同步，无需外部 Anki
-- 15 个预设模型提供商、9 个搜索引擎、6 个 OCR 引擎可配置
-- 本地 SQLite/LanceDB 存储无需账号，支持 WebDAV/S3 加密同步
+- 13 个原生学习应用由 agent 直接写入（笔记/思维导图/题库/抽认卡等）
+- 分级审批与 diff 审查、一键撤销的可逆编辑机制
+- FSRS-6 调度与 .apkg 双向导入、AnkiConnect 同步
+- 本地存储（SQLite/LanceDB）+ QR 配对加密云同步
 
 ## 适用场景
 
-- 把课件 PDF、录播课、B 站课程导入同一工作区进行阅读与问答
-- 整理笔记与思维导图并按考试日期安排每日复习队列
-- 用 AI 批改作文并按雅思/考研等评分标准给出逐句标注
-- 在本地离线环境下管理学习资料且不依赖云账号
+- 把 PDF/讲义/课程视频导入一个工作台完成阅读与提问
+- 用间隔复习队列准备考试（含错题本与薄弱知识点）
+- 拍照导入题目并让 AI 多模态批改手写作答
+- 按雅思等评分细则批改作文并追踪薄弱点
 
 ## 场景标签
 
-`知识库管理` `RAG` `文档问答` · 领域:知识与检索
+`知识库管理` `RAG` `多模态` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cebd11de0cf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `50386c55e109` · [字段定义](../../DATASET.md)*

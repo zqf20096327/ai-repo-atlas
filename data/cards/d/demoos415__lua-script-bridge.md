@@ -1,6 +1,6 @@
 # demoos415/lua-script-bridge
 
-⭐ 70 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/demoos415/lua-script-bridge) · 个人维护
+⭐ 70 · HTML · 推送 2026-12-18 · [GitHub](https://github.com/demoos415/lua-script-bridge) · 个人维护
 
 **MCP 服务器：让 AI 助手接入运行中的 Roblox Luau 环境**
 

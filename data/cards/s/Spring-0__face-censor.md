@@ -1,6 +1,6 @@
 # Spring-0/face-censor
 
-⭐ 64 · Python · GPL-3.0 · 推送 2026-05-26 · [GitHub](https://github.com/Spring-0/face-censor) · [官网](https://huggingface.co/spaces/Spring-0/face-censor) · 个人维护
+⭐ 65 · Python · GPL-3.0 · 推送 2026-05-26 · [GitHub](https://github.com/Spring-0/face-censor) · [官网](https://huggingface.co/spaces/Spring-0/face-censor) · 个人维护
 
 **检测图像/视频中人脸并打码（模糊/表情/文字）的 Python 系统**
 

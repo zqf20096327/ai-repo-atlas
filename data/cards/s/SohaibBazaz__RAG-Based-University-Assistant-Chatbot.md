@@ -1,6 +1,6 @@
 # SohaibBazaz/RAG-Based-University-Assistant-Chatbot
 
-⭐ 15 · Python · 推送 2025-12-22 · [GitHub](https://github.com/SohaibBazaz/RAG-Based-University-Assistant-Chatbot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向大学生的 PDF 问答聊天机器人（RAG + Gemini）**
 

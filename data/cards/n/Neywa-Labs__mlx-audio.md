@@ -1,6 +1,6 @@
 # Neywa-Labs/mlx-audio
 
-⭐ 8,454 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
+⭐ 8,459 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
 
 **给 Apple Silicon 用户提供本地语音生成识别的 MLX 库**
 

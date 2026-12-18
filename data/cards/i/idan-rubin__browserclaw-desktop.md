@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw-desktop
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/idan-rubin/browserclaw-desktop) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/idan-rubin/browserclaw-desktop) · 个人维护
 
 **给编码 agent 的桌面浏览器：共享登录页或独立窗口受控操作**
 

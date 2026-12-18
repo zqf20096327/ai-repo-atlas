@@ -1,6 +1,6 @@
 # chohangul91-hash/kr-investigator-skills
 
-⭐ 11 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/chohangul91-hash/kr-investigator-skills) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chohangul91-hash/kr-investigator-skills) · 个人维护
 
 **面向韩国公共机构调查审计人员的离线 AI 技能包与验证 CLI**
 

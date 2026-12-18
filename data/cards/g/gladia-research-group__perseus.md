@@ -1,6 +1,6 @@
 # gladia-research-group/perseus
 
-⭐ 43 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
+⭐ 43 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
 
 **单 GPU 上全同态加密运行 transformer 推理的框架**
 

@@ -1,6 +1,6 @@
 # FXTD-Studios/radiance
 
-⭐ 264 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/FXTD-Studios/radiance) · [官网](https://www.fxtdstudios.com) · 组织维护
+⭐ 265 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/FXTD-Studios/radiance) · [官网](https://www.fxtdstudios.com) · 组织维护
 
 **给 ComfyUI 加 HDR/色彩管理与 VFX 审片交付能力的节点套件**
 

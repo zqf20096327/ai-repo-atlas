@@ -1,6 +1,6 @@
 # rzeldent/esp32-cam-ai
 
-⭐ 35 · C++ · MIT · 推送 2026-09-29 · [GitHub](https://github.com/rzeldent/esp32-cam-ai) · [官网](https://github.com/rzeldent/ESP32-CAM-AI) · 个人维护
+⭐ 36 · C++ · MIT · 推送 2026-09-29 · [GitHub](https://github.com/rzeldent/esp32-cam-ai) · [官网](https://github.com/rzeldent/ESP32-CAM-AI) · 个人维护
 
 **让 LLM/AI 助手通过 MCP 远程控制 ESP32-CAM 的固件**
 

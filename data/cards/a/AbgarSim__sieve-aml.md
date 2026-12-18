@@ -1,6 +1,6 @@
 # AbgarSim/sieve-aml
 
-⭐ 23 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AbgarSim/sieve-aml) · [官网](https://sieveaml.org) · 个人维护
+⭐ 24 · Java · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AbgarSim/sieve-aml) · [官网](https://sieveaml.org) · 个人维护
 
 **开源制裁与反洗钱名单筛查平台：聚合45个官方名单供合规筛查**
 

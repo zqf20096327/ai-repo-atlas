@@ -1,6 +1,6 @@
 # SALT-NLP/collaborative-gym
 
-⭐ 173 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/SALT-NLP/collaborative-gym) · [官网](https://cogym.saltlab.stanford.edu/) · 组织维护
+⭐ 174 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/SALT-NLP/collaborative-gym) · [官网](https://cogym.saltlab.stanford.edu/) · 组织维护
 
 **人机协作 agent 的构建与评测框架（Co-Gym）**
 

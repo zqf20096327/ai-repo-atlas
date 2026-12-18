@@ -1,6 +1,6 @@
 # ibrahimqureshae/mdflux
 
-⭐ 603 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ibrahimqureshae/mdflux) · [官网](https://ibrahimqureshae.github.io/mdflux/) · 个人维护
+⭐ 604 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ibrahimqureshae/mdflux) · [官网](https://ibrahimqureshae.github.io/mdflux/) · 个人维护
 
 **本地桌面工具：把文档批量转成供 LLM 使用的 Markdown**
 

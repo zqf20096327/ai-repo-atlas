@@ -1,6 +1,6 @@
 # nishankk18/glide
 
-⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nishankk18/glide) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nishankk18/glide) · 个人维护
 
 **macOS 语音+屏幕 AI 代理：说话即操作电脑，支持任意模型**
 

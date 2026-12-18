@@ -1,6 +1,6 @@
 # panelalpha/panelalpha-single-server
 
-⭐ 8 · PHP · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/panelalpha/panelalpha-single-server) · [官网](https://www.panelalpha.com/documentation/single-server-edition/) · 组织维护
+⭐ 9 · PHP · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/panelalpha/panelalpha-single-server) · [官网](https://www.panelalpha.com/documentation/single-server-edition/) · 组织维护
 
 **自托管 VPS 的网站托管面板：WordPress、Git 部署、域名、备份与暂存**
 

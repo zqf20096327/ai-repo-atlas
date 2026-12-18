@@ -1,6 +1,6 @@
 # runzhliu/aik8s
 
-⭐ 70 · Python · 推送 2026-12-17 · [GitHub](https://github.com/runzhliu/aik8s) · [官网](https://aik8s.run/) · 个人维护 · 中文 README
+⭐ 70 · Python · 推送 2026-12-18 · [GitHub](https://github.com/runzhliu/aik8s) · [官网](https://aik8s.run/) · 个人维护 · 中文 README
 
 **AI/LLM on Kubernetes 基础设施的工程师笔记知识库**
 

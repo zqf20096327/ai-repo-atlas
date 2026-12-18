@@ -1,10 +1,10 @@
 # microsoft/agent-lightning
 
-⭐ 19,118 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/agent-lightning) · [官网](https://microsoft.github.io/agent-lightning/) · 组织维护 · 中文 README
+⭐ 19,122 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/agent-lightning) · [官网](https://microsoft.github.io/agent-lightning/) · 组织维护 · 中文 README
 
-**以 RL 训练 AI agent 的轻量框架，agent 无需改代码**
+**让开发者以强化学习训练 AI agent 的轻量框架**
 
-微软开源的约 3,500 行代码的 agentic RL 训练框架。agent 通过其 API 代理与模型交互，保持原有工具、上下文、控制流与环境不变的情况下捕获交互转为训练数据，用 verl 与 vLLM 更新策略。架构由 Trainer、API Gateway、Rollout Controller 三组件组成，支持将 agent 作为 Kubernetes Job 运行。提供 Search R1、LLM-in-Sandbox、Coding Agent 等示例及完整训练流水线。需要 CUDA GPU 环境，通过 uv sync 与 verl 安装脚本部署。
+约 3,500 行代码的 agentic 强化学习训练框架：agent 通过其 API 代理以零代码修改接入训练回路，保留工具、上下文与控制流，交互被转为训练数据用于策略更新。架构由 Trainer（运行 verl 与 vLLM）、API Gateway、Rollout Controller 三组件构成，支持以 Kubernetes Job 方式运行 agent。提供数学推理、检索推理、编程 agent 等示例及完整训练管线（数据清洗、reward-hacking 防护）。安装依赖 CUDA 环境与 verl GPU 栈。
 
 ## 筛选速览
 
@@ -26,25 +26,25 @@
 
 ## 能力要点
 
-- ~3,500 行代码的轻量 RL 训练框架
-- agent 经代理接入，零代码修改即可参与训练
+- agent 经代理接入训练回路，零代码修改
+- 三组件架构：Trainer / API Gateway / Rollout Controller
 - 原生支持 Kubernetes Job 运行 agent
-- 提供含数据清洗与 reward-hacking 防护的完整训练示例
+- 提供 7 个示例场景（GSM8K、Search-R1、Coding Agent 等）
 
 ## 适用场景
 
-- 用强化学习提升现有 coding agent 的基准成绩
-- 训练多轮检索推理类 agent
-- 在 Kubernetes 集群上开展 agent RL 训练
+- 用强化学习训练自己的编程 agent 并在 SWE-bench 类基准上评估
+- 在不改动 agent 代码的情况下接入 RL 训练
+- 在 Kubernetes 集群中规模化运行 agent 训练
 
 ## 场景标签
 
-`编码 Agent` `强化学习` · 领域:编码与开发
+`强化学习` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  3,500-Line Lightweight Agentic RL Framework for Training Agents with Real Harnesses!
-> L21: - 🧩 **Train with real agent harnesses:** Agents interact with the model through the Agent Lightning v1.0 proxy with
+> L43: - **Trainer:** Runs `verl` and vLLM, builds training samples, and updates the policy.
 > L44: - **API Gateway:** Proxies model requests and captures training data.
 
 ## 星数曲线
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `50f49f797d46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9e89f8476a44` · [字段定义](../../DATASET.md)*

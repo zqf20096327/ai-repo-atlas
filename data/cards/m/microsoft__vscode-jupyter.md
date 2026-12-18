@@ -1,6 +1,6 @@
 # microsoft/vscode-jupyter
 
-⭐ 1,547 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/vscode-jupyter) · [官网](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) · 组织维护
+⭐ 1,547 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/vscode-jupyter) · [官网](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) · 组织维护
 
 **VS Code 的 Jupyter 笔记本扩展：编辑与运行多语言内核笔记本**
 

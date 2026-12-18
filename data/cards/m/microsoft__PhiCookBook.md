@@ -1,6 +1,6 @@
 # microsoft/PhiCookBook
 
-⭐ 3,914 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/PhiCookBook) · 组织维护
+⭐ 3,913 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/PhiCookBook) · 组织维护
 
 **微软 Phi 系列小模型的上手示例教程集**
 

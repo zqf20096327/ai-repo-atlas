@@ -1,6 +1,6 @@
 # jm4teo26/Ai-Manus
 
-⭐ 8 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jm4teo26/Ai-Manus) · 个人维护
+⭐ 7 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jm4teo26/Ai-Manus) · 个人维护
 
 **沙箱环境运行的通用 AI Agent，代用户执行代码与控制浏览器**
 

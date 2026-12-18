@@ -1,6 +1,6 @@
 # voyage-ai/ilogs
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) · 组织维护
 
 **AI 日志压缩工具：更快地无损压缩海量 agent 日志**
 

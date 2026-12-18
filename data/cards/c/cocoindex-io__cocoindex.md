@@ -1,6 +1,6 @@
 # cocoindex-io/cocoindex
 
-⭐ 12,059 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/cocoindex-io/cocoindex) · [官网](https://cocoindex.io) · 组织维护 · 中文 README
+⭐ 12,062 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/cocoindex-io/cocoindex) · [官网](https://cocoindex.io) · 组织维护 · 中文 README
 
 **面向 AI agent 的增量数据索引/RAG 流水线 Python 框架**
 

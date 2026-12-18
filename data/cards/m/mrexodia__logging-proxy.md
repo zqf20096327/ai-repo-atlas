@@ -1,6 +1,6 @@
 # mrexodia/logging-proxy
 
-⭐ 24 · Go · 推送 2026-12-13 · [GitHub](https://github.com/mrexodia/logging-proxy) · 个人维护
+⭐ 24 · Go · 推送 2026-12-17 · [GitHub](https://github.com/mrexodia/logging-proxy) · 个人维护
 
 **记录 LLM 流量的反向/正向代理，附只读 Web 查看器**
 

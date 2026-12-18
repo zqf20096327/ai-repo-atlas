@@ -1,6 +1,6 @@
 # WecoAI/weco-cli
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/WecoAI/weco-cli) · [官网](https://weco.ai) · 组织维护
+⭐ 130 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/WecoAI/weco-cli) · [官网](https://weco.ai) · 组织维护
 
 **LLM 驱动的自动代码优化 CLI：按评估指标迭代改进代码**
 

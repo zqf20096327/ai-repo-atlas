@@ -1,6 +1,6 @@
 # HengXin666/HX-CF-Drive
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/HengXin666/HX-CF-Drive) · [官网](https://hengxin666.github.io/HX-CF-Drive/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/HengXin666/HX-CF-Drive) · [官网](https://hengxin666.github.io/HX-CF-Drive/) · 个人维护 · 中文 README
 
 **自托管者：在 Cloudflare 免费额度上用 Telegram 频道搭建网盘**
 

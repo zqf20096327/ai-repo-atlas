@@ -1,6 +1,6 @@
 # cabbage2000-lab/paper-tutor-skills
 
-⭐ 57 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/cabbage2000-lab/paper-tutor-skills) · 个人维护 · 中文 README
+⭐ 58 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/cabbage2000-lab/paper-tutor-skills) · 个人维护 · 中文 README
 
 **中文研究生全流程学术辅导 skill 套件，强调引用核验与诚信边界**
 

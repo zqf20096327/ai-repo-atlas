@@ -1,6 +1,6 @@
 # icon-lab/MedTrim
 
-⭐ 15 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/icon-lab/MedTrim) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/icon-lab/MedTrim) · 组织维护
 
 **医学影像-报告视觉语言模型对齐的官方 PyTorch 实现**
 

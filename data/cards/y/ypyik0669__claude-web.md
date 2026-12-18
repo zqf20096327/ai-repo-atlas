@@ -1,6 +1,6 @@
 # ypyik0669/claude-web
 
-⭐ 83 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ypyik0669/claude-web) · [官网](https://psycioxyxs.my) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ypyik0669/claude-web) · [官网](https://psycioxyxs.my) · 个人维护 · 中文 README
 
 **给 Claude Code 等 CLI agent 提供网页/桌面可视化工作台**
 

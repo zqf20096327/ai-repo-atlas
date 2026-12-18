@@ -1,6 +1,6 @@
 # EtienneLescot/muse-desktop
 
-⭐ 26 · JavaScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/EtienneLescot/muse-desktop) · 个人维护
+⭐ 28 · JavaScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/EtienneLescot/muse-desktop) · 个人维护
 
 **Meta Muse Code 编码代理的桌面客户端，含可选电脑操作**
 

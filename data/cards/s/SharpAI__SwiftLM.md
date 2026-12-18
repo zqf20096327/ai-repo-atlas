@@ -1,10 +1,10 @@
 # SharpAI/SwiftLM
 
-⭐ 811 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SharpAI/SwiftLM) · 组织维护
+⭐ 812 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SharpAI/SwiftLM) · 组织维护
 
-**Apple Silicon 上的 MLX LLM 推理服务器，提供 OpenAI 兼容 API**
+**Apple Silicon 原生 Swift MLX 推理服务器，OpenAI 兼容 API**
 
-Swift 编写的原生推理服务器，服务 MLX 模型，暴露严格的 OpenAI 兼容 API。无需 Python 运行时，编译为单个二进制，预构建包内捆绑 mlx.metallib。支持 SSD 流式读取超大型 MoE 专家层（--stream-experts）、KV 缓存压缩（--turbo-kv）、MTP 投机解码、视觉模型加载与分块 prefill。README 用 Mac mini M6 32GB 与 M5 Pro 64GB 的基准表说明各量化模型的吞吐与内存占用，并记录已知 bug 与修复情况。面向 Apple Silicon 用户的本地模型部署。
+以单一二进制发布的 Swift 原生推理服务器，运行 MLX 格式模型并通过 OpenAI 兼容 API 对外服务，无 Python 运行时依赖。针对超大 MoE 模型提供 --stream-experts 从 NVMe SSD 直接流式读取专家层，提供 --turbo-kv KV 缓存压缩与 MTP 投机解码选项。README 附带 Mac mini M6 32GB 与 M5 Pro 64GB 的多组吞吐/显存基准数据及修复记录。支持 macOS 预编译二进制与源码构建，另含 iOS iPhone 应用（SwiftBuddy）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Swift 编写的原生推理服务器，服务 MLX 模型，暴露严格的 OpenA
 
 ## 能力要点
 
-- OpenAI 兼容 API 的原生 Swift 推理服务器，单二进制、无 Python 运行时
-- --stream-experts 从 NVMe SSD 流式读取 MoE 专家层以绕过内存交换
-- TurboQuant KV 缓存压缩与 MTP 投机解码支持
-- 附带 iOS 端 SwiftBuddy 应用与测试引导脚本
+- OpenAI 兼容 API 的本地 MLX 模型推理服务器，编译为单一二进制
+- --stream-experts 支持 100B+ MoE 模型从 SSD 流式读取专家层
+- TurboQuant KV 缓存压缩与 MTP 投机解码选项
+- 附带 M6/M5 硬件基准脚本与复现命令
 
 ## 适用场景
 
-- 在 Mac 上以 OpenAI 兼容 API 本地服务 MLX 模型
-- 内存有限的 32GB 机器上运行 20GB+ 量化 MoE 模型
-- 通过 SSD 流式在 iPhone/iOS 设备运行大模型
+- 在 Apple Silicon Mac 上本地部署兼容 OpenAI API 的模型服务
+- 在 32GB 统一内存设备上运行超大 MoE 模型
+- 为 iOS 设备提供端侧模型推理（SwiftBuddy 应用）
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Swift 编写的原生推理服务器，服务 MLX 模型，暴露严格的 OpenA
 
 > L3: A blazingly fast, native Swift inference server that serves MLX models with a strict **OpenAI-compatible API**.
 > L20: ./SwiftLM --model mlx-community/Qwen2.5-3B-Instruct-4bit --port 5413
-> L157: 3. **An auto-detected VLM that failed to load exited the server.** `Qwen3.6-35B-A3B-UD-MLX-4bit` ships a `preproce
+> L46: *(Add `--stream-experts` when running oversized MoE models to bypass macOS virtual memory swapping and stream exper
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `a7166f217868` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bc1f9abdd4dd` · [字段定义](../../DATASET.md)*

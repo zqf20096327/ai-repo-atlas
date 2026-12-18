@@ -1,6 +1,6 @@
 # rosasynthesiz/logic-pro-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rosasynthesiz/logic-pro-mcp) · [官网](https://rosasynthesiz.com/products/logic-pro-mcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rosasynthesiz/logic-pro-mcp) · [官网](https://rosasynthesiz.com/products/logic-pro-mcp) · 个人维护
 
 **让 AI agent 在 macOS 上操控 Logic Pro 的 MCP 服务器**
 

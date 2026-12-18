@@ -1,6 +1,6 @@
 # griver/Q-RAG
 
-⭐ 73 · Jupyter Notebook · 推送 2026-09-04 · [GitHub](https://github.com/griver/Q-RAG) · 组织维护
+⭐ 74 · Jupyter Notebook · 推送 2026-09-04 · [GitHub](https://github.com/griver/Q-RAG) · 组织维护
 
 **ICLR 2026 论文官方库：RL 训练嵌入器实现多步检索的 RAG 方法**
 

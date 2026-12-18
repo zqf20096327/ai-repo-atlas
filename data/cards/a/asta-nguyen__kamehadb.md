@@ -1,6 +1,6 @@
 # asta-nguyen/kamehadb
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/asta-nguyen/kamehadb) · [官网](https://kamehadb.astalife.co) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/asta-nguyen/kamehadb) · [官网](https://kamehadb.astalife.co) · 个人维护
 
 **连接 10 种数据库的本地优先桌面 GUI，含 AI 对话与 MCP 服务**
 

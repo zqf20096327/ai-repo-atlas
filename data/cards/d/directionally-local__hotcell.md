@@ -1,6 +1,6 @@
 # directionally-local/hotcell
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/directionally-local/hotcell) · [官网](https://directionallylocal.com/hotcell/) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/directionally-local/hotcell) · [官网](https://directionallylocal.com/hotcell/) · 组织维护
 
 **自托管的 AI agent 沙箱管理工具：硬件上批量隔离运行 agent**
 

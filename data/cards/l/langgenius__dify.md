@@ -1,6 +1,6 @@
 # langgenius/dify
 
-⭐ 163,236 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
+⭐ 163,289 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
 
 **团队构建 AI agent 与 RAG 应用的可视化工作区平台**
 

@@ -1,6 +1,6 @@
 # microsoft/SecRL
 
-⭐ 168 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/SecRL) · [官网](https://arxiv.org/abs/2507.14201) · 组织维护
+⭐ 168 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/SecRL) · [官网](https://arxiv.org/abs/2507.14201) · 组织维护
 
 **评测 LLM agent 网络威胁调查能力的基准**
 

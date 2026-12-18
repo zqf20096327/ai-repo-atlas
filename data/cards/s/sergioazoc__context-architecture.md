@@ -1,6 +1,6 @@
 # sergioazoc/context-architecture
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/sergioazoc/context-architecture) · [官网](https://context-architecture.dev/) · 个人维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/sergioazoc/context-architecture) · [官网](https://context-architecture.dev/) · 个人维护
 
 **让仓库结构对 AI 编码代理可读的架构规范站点**
 

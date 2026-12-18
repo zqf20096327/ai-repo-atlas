@@ -1,6 +1,6 @@
 # we-are-singular/aml
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/we-are-singular/aml) · [官网](http://agent-markup-language.com/) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/we-are-singular/aml) · [官网](http://agent-markup-language.com/) · 组织维护
 
 **用 TypeScript+JSX 编排多 Agent 工作流的运行时框架**
 

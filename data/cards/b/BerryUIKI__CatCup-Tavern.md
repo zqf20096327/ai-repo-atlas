@@ -1,6 +1,6 @@
 # BerryUIKI/CatCup-Tavern
 
-⭐ 74 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/BerryUIKI/CatCup-Tavern) · [官网](https://berryuiki.github.io/CatCup-Tavern/) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/BerryUIKI/CatCup-Tavern) · [官网](https://berryuiki.github.io/CatCup-Tavern/) · 个人维护 · 中文 README
 
 **兼容 SillyTavern 格式的本地优先 AI 角色扮演客户端**
 

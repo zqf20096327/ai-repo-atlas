@@ -1,6 +1,6 @@
 # liliu-z/stashbase
 
-⭐ 1,527 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/liliu-z/stashbase) · [官网](https://stashbase.ai) · 个人维护
+⭐ 1,530 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/liliu-z/stashbase) · [官网](https://stashbase.ai) · 个人维护
 
 **本地优先 AI 工作区：沉淀指令模板与历史成果，供 coding agent 复用**
 

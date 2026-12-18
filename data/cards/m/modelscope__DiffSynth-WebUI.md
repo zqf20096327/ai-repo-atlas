@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-WebUI
 
-⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/modelscope/DiffSynth-WebUI) · 组织维护 · 中文 README
+⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/modelscope/DiffSynth-WebUI) · 组织维护 · 中文 README
 
 **面向开发者的浏览器端 Diffusion 模型 LoRA 训练工作台**
 

@@ -1,6 +1,6 @@
 # xiaominli1020/ReNeg
 
-⭐ 35 · Python · 推送 2025-12-22 · [GitHub](https://github.com/xiaominli1020/ReNeg) · [官网](https://arxiv.org/pdf/2412.19637) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为文生图/文生视频模型学习全局负向嵌入的研究代码**
 

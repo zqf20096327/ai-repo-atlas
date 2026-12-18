@@ -1,6 +1,6 @@
 # geeklee/whiteboard-mask-animation
 
-⭐ 20 · HTML · MIT · 推送 2026-07-26 · [GitHub](https://github.com/geeklee/whiteboard-mask-animation) · 个人维护 · 中文 README
+⭐ 19 · HTML · MIT · 推送 2026-07-26 · [GitHub](https://github.com/geeklee/whiteboard-mask-animation) · 个人维护 · 中文 README
 
 **把静态线稿做成白板手绘遮罩动画的 Agent Skill**
 

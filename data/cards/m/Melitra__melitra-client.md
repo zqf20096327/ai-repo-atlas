@@ -1,6 +1,6 @@
 # Melitra/melitra-client
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Melitra/melitra-client) · [官网](https://www.melitra.com) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Melitra/melitra-client) · [官网](https://www.melitra.com) · 组织维护
 
 **把专家判断接入终端与编码助手的 CLI/SDK**
 

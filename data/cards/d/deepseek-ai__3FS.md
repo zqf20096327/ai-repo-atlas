@@ -1,10 +1,10 @@
 # deepseek-ai/3FS
 
-⭐ 10,564 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/deepseek-ai/3FS) · 组织维护 · 中文 README
+⭐ 10,742 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/deepseek-ai/3FS) · 组织维护
 
 **面向 AI 训练/推理工作负载的高性能分布式文件系统**
 
-由 DeepSeek 开源的高性能分布式文件系统，利用现代 SSD 与 RDMA 网络为分布式应用提供共享存储层。采用分解式架构聚合数千 SSD 与数百存储节点的吞吐，以 CRAQ 链式复制实现强一致性，元数据服务依托事务型 KV 存储（如 FoundationDB）。支持数据准备、随机访问 Dataloader、高吞吐并行 checkpoint 及替代 DRAM 缓存的 KVCache。需从源码编译部署，依赖 libfuse、FoundationDB 与 Rust 工具链，并提供 Docker 构建镜像。
+3FS 是一个分布式文件系统，结合大量 SSD 与 RDMA 网络提供共享存储层，采用分解式架构与 CRAQ 强一致性设计，通过 FoundationDB 支撑的无状态元数据服务提供标准文件接口，并提供 FUSE、USRBIO 及原生客户端。面向数据预处理、跨节点随机访问 dataloader、高吞吐并行 checkpoint、以及替代 DRAM 的推理 KVCache 缓存等场景。vnext 分支新增纠删码支持与直接访问 chunk API 的 KVCache 客户端。构建需 Docker 构建环境或 Clang-18/CMake/Rust 原生工具链，全量构建约需 32GiB 内存。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- CRAQ 链式复制实现强一致性
-- 180 节点集群压测聚合读吞吐约 6.6 TiB/s
-- KVCache 提供高吞吐、大容量的推理缓存方案
-- 提供 fio for USRBIO 基准测试引擎与 GraySort 评测结果（3.66 TiB/min）
+- 分解式架构聚合数千 SSD 吞吐与数百存储节点带宽
+- CRAQ 强一致性与标准文件接口（FUSE/USRBIO/原生客户端）
+- KVCache 客户端直接经 chunk API 访问存储服务
+- 提供 Docker 构建环境与组件运行时镜像构建脚本
 
 ## 适用场景
 
-- 大规模训练中随机访问数据集，免预取与打乱
-- 高吞吐并行保存训练 checkpoint
-- 以 SSD 缓存替代 DRAM 方案存放 LLM 推理 KVCache
+- 为大规模训练提供高吞吐 checkpoint 存储
+- 跨计算节点随机访问训练样本而无需预取/打乱数据集
+- 作为 LLM 推理的 KVCache 缓存层替代 DRAM 缓存
+- 组织数据分析管道的海量中间输出
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+ · 领域:AI 基础设施/存储
 
 ## 证据(README 行号)
 
-> L6: The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of
-> L16:  - **Checkpointing** Supports high-throughput parallel checkpointing for large-scale training.
-> L17:  - **KVCache for Inference** Provides a cost-effective alternative to DRAM-based caching, offering high throughput 
+> L9: The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of
+> L17: - Diverse Workloads
+> L21:  - **KVCache for Inference**: Provides a cost-effective alternative to DRAM-based caching, offering high throughput
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `c154512305e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `af3aa1fd8b0b` · [字段定义](../../DATASET.md)*

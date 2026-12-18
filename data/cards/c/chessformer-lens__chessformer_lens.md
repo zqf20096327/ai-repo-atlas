@@ -1,6 +1,6 @@
 # chessformer-lens/chessformer_lens
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/chessformer-lens/chessformer_lens) · [官网](https://pypi.org/project/chessformer_lens/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/chessformer-lens/chessformer_lens) · [官网](https://pypi.org/project/chessformer_lens/) · 个人维护
 
 **面向机制可解释性研究者的国际象棋 transformer 分析与可视化库**
 

@@ -1,10 +1,10 @@
 # respanai/respan-gateway
 
-⭐ 1,533 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/respanai/respan-gateway) · [官网](https://respan.ai/ai-gateway) · 组织维护
+⭐ 1,550 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/respanai/respan-gateway) · [官网](https://respan.ai/ai-gateway) · 组织维护
 
-**Rust 编写的 LLM 网关：一个端点接入多家 AI 提供商**
+**Rust 编写的开源 LLM 网关：一个端点接入各家 AI API**
 
-用 Rust 实现的开源 AI 网关，以单个二进制部署在用户代码与各家 AI API 之间，覆盖聊天、实时语音、图像、视频、语音、嵌入与工具调用。同一 SDK 经 base_url 指向网关即可调用 31 家内置提供商及任意 OpenAI 兼容端点；内置故障回退、重试、对冲请求与路由策略（first/cheapest/fastest 等），支持 MCP 服务器与 14 家内置工具厂商的服务端工具循环，Web UI 记录每次调用的成本、延迟与 token。插件以 Rust trait 提供，README 给出 p50 0.07ms 附加延迟、56,734/s 吞吐等基准数字。
+以单个 Rust 二进制形式部署在用户代码与各 AI API 之间，提供聊天、实时语音、图像、视频、语音、嵌入、分割与工具调用的统一转发，兼容 OpenAI/Anthropic/Gemini 等既有 SDK，双向翻译请求格式。内置失败回退、重试、对冲请求、服务端工具循环（MCP 与内置工具）、插件扩展（单 trait 四个钩子）以及记录成本/延迟/token 的 Web UI。37 个内置模型提供商，另支持任意 OpenAI 兼容端点；同一网关由 Respan 以托管服务运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 31 家内置提供商，另支持任意 OpenAI 兼容端点
-- 回退、重试、对冲请求与 cheapest/fastest 等路由策略
-- 服务端工具循环：MCP 服务器与 14 家内置工具厂商
-- Web UI 内置观测：每次调用的成本、延迟、token 与链路追踪
+- 单二进制网关，翻译 OpenAI/Anthropic/Gemini 三类 SDK 格式并可互调任意聊天模型
+- 内置回退、重试、对冲请求与按 first/cheapest/fastest 等策略选路
+- 服务端运行 MCP 工具循环，附 14 个内置工具厂商
+- Web UI 记录每次调用的成本、延迟与 token
 
 ## 适用场景
 
-- 用现有 OpenAI/Anthropic SDK 调用任意已配置模型
-- 为多提供商配置故障回退与降级路由
-- 通过 MCP 或内置工具给普通聊天调用附加检索、浏览器等能力
-- 统一记录 AI 调用的成本与延迟日志
+- 不改代码地让现有 SDK 调用其他提供商的模型
+- 为多提供商配置故障回退与对冲请求
+- 把 web 搜索、浏览器、沙箱等工具通过 MCP 提供给任意模型
+- 集中记录并查看所有 LLM 调用的成本与延迟
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: **Respan Gateway** is an open-source AI gateway: a single Rust binary between
-> L191: **Model providers**: 31 built in, plus any OpenAI-compatible endpoint. What each supports →
-> L217: ||Respan Gateway|Bifrost|Portkey|LiteLLM (1 worker)|
+> L24: Point the SDK you already use at it, and call any of them, with fallback, tools
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d8ed4a03b722` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bb698e30cbaa` · [字段定义](../../DATASET.md)*

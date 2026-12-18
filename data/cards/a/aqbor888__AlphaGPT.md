@@ -1,6 +1,6 @@
 # aqbor888/AlphaGPT
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/aqbor888/AlphaGPT) · [官网](https://aqbor888.github.io) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/aqbor888/AlphaGPT) · [官网](https://aqbor888.github.io) · 个人维护
 
 **面向交易者的金融因子挖掘桌面应用：用符号回归挖掘 A 股与加密市场因子**
 

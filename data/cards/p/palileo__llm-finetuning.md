@@ -1,6 +1,6 @@
 # palileo/llm-finetuning
 
-⭐ 8 · 推送 2026-12-16 · [GitHub](https://github.com/palileo/llm-finetuning) · 个人维护
+⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/palileo/llm-finetuning) · 个人维护
 
 **向开发者提供去审查 LLM 推理的 API 服务**
 

@@ -1,6 +1,6 @@
 # obvirm/ComfyUI-WhisperCPP
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/obvirm/ComfyUI-WhisperCPP) · [官网](https://github.com/obvirm/ComfyUI-WhisperCPP) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/obvirm/ComfyUI-WhisperCPP) · [官网](https://github.com/obvirm/ComfyUI-WhisperCPP) · 个人维护
 
 **ComfyUI 的 whisper.cpp 语音转文字节点**
 

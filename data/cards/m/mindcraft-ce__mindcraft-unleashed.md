@@ -1,6 +1,6 @@
 # mindcraft-ce/mindcraft-unleashed
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mindcraft-ce/mindcraft-unleashed) · [官网](https://docs.mindcraft-ce.com/unleashed/) · 组织维护
+⭐ 5 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mindcraft-ce/mindcraft-unleashed) · [官网](https://docs.mindcraft-ce.com/unleashed/) · 组织维护
 
 **让 AI 玩家运行在真实 Minecraft 客户端内的 Fabric/NeoForge 模组**
 

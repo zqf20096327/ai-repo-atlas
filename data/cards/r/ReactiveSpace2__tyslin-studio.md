@@ -1,6 +1,6 @@
 # ReactiveSpace2/tyslin-studio
 
-⭐ 7 · TypeScript · 推送 2026-11-17 · [GitHub](https://github.com/ReactiveSpace2/tyslin-studio) · [官网](https://tyslin.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI agent 团队桌面管理面板：Lead 规划任务并派发给多个 CLI agent**
 

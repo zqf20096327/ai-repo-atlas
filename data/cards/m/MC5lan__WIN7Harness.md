@@ -1,6 +1,6 @@
 # MC5lan/WIN7Harness
 
-⭐ 15 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MC5lan/WIN7Harness) · [官网](https://mc5lan.github.io/) · 个人维护 · 中文 README
+⭐ 16 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MC5lan/WIN7Harness) · [官网](https://mc5lan.github.io/) · 个人维护 · 中文 README
 
 **Win7 SP1 老机器上的本地 AI 编程智能体，单 exe 零依赖**
 

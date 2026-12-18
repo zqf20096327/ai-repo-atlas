@@ -1,6 +1,6 @@
 # MWDLH/kaleidosec-dsh
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MWDLH/kaleidosec-dsh) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MWDLH/kaleidosec-dsh) · 个人维护 · 中文 README
 
 **给 dsh Agent 注入渗透测试决策协议的插件**
 

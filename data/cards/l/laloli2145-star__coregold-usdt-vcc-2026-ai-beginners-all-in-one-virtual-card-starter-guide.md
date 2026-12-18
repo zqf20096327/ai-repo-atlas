@@ -1,6 +1,6 @@
 # laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide
 
-⭐ 16 · 推送 2026-12-17 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 24 · 推送 2026-12-17 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **写给小白的 CoreGold 虚拟卡注册充值开卡教程**
 

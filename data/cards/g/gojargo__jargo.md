@@ -1,6 +1,6 @@
 # gojargo/jargo
 
-⭐ 153 · Go · BSD-2-Clause · 推送 2026-12-17 · [GitHub](https://github.com/gojargo/jargo) · [官网](https://gojargo.dev/) · 个人维护
+⭐ 153 · Go · BSD-2-Clause · 推送 2026-12-18 · [GitHub](https://github.com/gojargo/jargo) · [官网](https://gojargo.dev/) · 个人维护
 
 **给 Go 开发者的实时语音 AI Agent 框架（Pipecat 的 Go 移植）**
 

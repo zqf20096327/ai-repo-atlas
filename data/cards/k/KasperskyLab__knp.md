@@ -1,6 +1,6 @@
 # KasperskyLab/knp
 
-⭐ 60 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/KasperskyLab/knp) · 组织维护
+⭐ 60 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/KasperskyLab/knp) · 组织维护
 
 **给开发者在多种硬件上构建、训练和执行脉冲神经网络**
 

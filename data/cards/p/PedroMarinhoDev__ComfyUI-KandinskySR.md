@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-KandinskySR
 
-⭐ 101 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-KandinskySR) · [官网](https://huggingface.co/PedroMarinhoDev/Kandinsky-SR-ComfyUI) · 个人维护
+⭐ 102 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-KandinskySR) · [官网](https://huggingface.co/PedroMarinhoDev/Kandinsky-SR-ComfyUI) · 个人维护
 
 **在 ComfyUI 内原生运行 Kandinsky 视频/图像超分辨率**
 

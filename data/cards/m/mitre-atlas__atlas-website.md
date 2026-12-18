@@ -1,6 +1,6 @@
 # mitre-atlas/atlas-website
 
-⭐ 22 · Vue · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/mitre-atlas/atlas-website) · [官网](https://atlas.mitre.org) · 组织维护
+⭐ 23 · Vue · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/mitre-atlas/atlas-website) · [官网](https://atlas.mitre.org) · 组织维护
 
 **MITRE ATLAS 网站源码：展示 AI 系统威胁知识库的静态站点**
 

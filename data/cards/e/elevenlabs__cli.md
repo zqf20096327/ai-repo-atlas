@@ -1,6 +1,6 @@
 # elevenlabs/cli
 
-⭐ 116 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
+⭐ 116 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
 
 **面向 ElevenLabs 平台用户的命令行客户端与语音 Agent 配置管理工具**
 

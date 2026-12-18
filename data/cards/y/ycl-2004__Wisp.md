@@ -1,6 +1,6 @@
 # ycl-2004/Wisp
 
-⭐ 150 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ycl-2004/Wisp) · 个人维护 · 中文 README
+⭐ 151 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ycl-2004/Wisp) · 个人维护 · 中文 README
 
 **读取屏幕与浏览器上下文的 macOS 菜单栏 AI 问答助手**
 

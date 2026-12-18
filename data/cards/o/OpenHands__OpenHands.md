@@ -1,10 +1,10 @@
 # OpenHands/OpenHands
 
-⭐ 95,775 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 95,833 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
-**面向开发者的自托管编码 agent 控制中心**
+**面向开发者的自托管编码 Agent 控制中心**
 
-自托管的开发者控制中心：在统一前端启动对话与自动化，驱动 OpenHands、Claude Code、Codex、Gemini CLI、Pi、OpenCode 或任何 ACP 兼容 agent。后端可本地运行、Docker 容器、VM 或 OpenHands Cloud/Enterprise 基础设施，且可在不丢失焦点的情况下切换。核心机制包括 Agent Server（单机多 agent 的 REST API）与 Automation Server（按计划或 webhook 触发任务），并集成 Slack、GitHub、Linear、Notion 等服务。提供无沙箱、Docker 沙箱、多沙箱与源码四种安装路径。
+Agent Canvas 是一个自托管的前端控制中心，用于启动和管理编码 agent 及自动化任务：默认内置开源 OpenHands agent，也可接入 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等任何符合 ACP 协议的第三方 agent。后端可在本地、Docker、VM、云服务器之间切换，agent 可在调度或 webhook 事件触发下运行，并与 Slack、GitHub、Linear、Notion 等第三方服务集成。由 OpenHands Agent Server（REST API）驱动，支持按仓库分工的多仓库架构。
 
 ## 筛选速览
 
@@ -26,27 +26,26 @@
 
 ## 能力要点
 
-- 接入 OpenHands、Claude Code、Codex、Gemini CLI、Pi、OpenCode 及任何 ACP 兼容 agent
-- 支持本地、Docker、VM、云等多种 agent 后端并可切换
-- Automation Server 支持按计划或 webhook 事件运行自动化
-- Bring your own model：可配置任意 LLM
+- 支持 OpenHands、Claude Code、Codex、Gemini CLI、Pi、OpenCode 及任意 ACP 兼容 agent
+- 后端可切换：本地、Docker 容器、VM、远程 Agent Server 或 OpenHands Cloud
+- 自动化工作流按计划或 webhook 触发，集成 Slack/GitHub/Linear 等
+- 提供 npm 包安装与 Docker 沙箱两种启动方式，支持每会话独立容器隔离
 
 ## 适用场景
 
-- 把 GitHub issue 自动分解为任务
-- 生成报告并自动发布到 Slack
-- 团队共享一个 Agent Server 做代码评审与依赖更新
-- 多容器隔离并行运行多个编码 agent
+- 在自托管环境中统一管理多个编码 agent 会话与后端
+- 把 GitHub issue 自动分解为任务或定时生成报告推送到 Slack
+- 为团队部署共享的代码审查/依赖更新 agent 服务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4:  The self-hosted developer control center for coding agents and automations.
+> L28: Agent Canvas runs the open source OpenHands agent out-of-the-box, but can use third-party agents such as Claude Cod
 > L197: Agent Canvas is powered by the OpenHands Agent Server, a REST API for running multiple agents on a single machine.
-> L216: |`OpenHands/OpenHands`|Agent Canvas frontend, user-facing control center, backend selection, and local-stack orche
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `8e4cd28a83a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `abf2e7e9e2ea` · [字段定义](../../DATASET.md)*

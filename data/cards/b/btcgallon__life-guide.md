@@ -1,6 +1,6 @@
 # btcgallon/life-guide
 
-⭐ 4 · HTML · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/btcgallon/life-guide) · 个人维护 · 中文 README
+⭐ 5 · HTML · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/btcgallon/life-guide) · 个人维护 · 中文 README
 
 **离线知识库网页：检索两本生活指南并分层给出结论与忠告**
 

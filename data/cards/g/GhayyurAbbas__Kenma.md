@@ -1,6 +1,6 @@
 # GhayyurAbbas/Kenma
 
-⭐ 3 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/GhayyurAbbas/Kenma) · [官网](https://github.com/GhayyurAbbas/Kenma/releases/latest) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GhayyurAbbas/Kenma) · [官网](https://github.com/GhayyurAbbas/Kenma/releases/latest) · 个人维护
 
 **Windows 托盘应用：把粗糙提示词改写成结构化提示词**
 

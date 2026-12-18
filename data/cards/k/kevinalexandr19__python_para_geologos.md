@@ -1,6 +1,6 @@
 # kevinalexandr19/python_para_geologos
 
-⭐ 260 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kevinalexandr19/python_para_geologos) · [官网](https://kevinalexandr19.github.io/python_para_geologos/lab/index.html) · 个人维护
+⭐ 260 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kevinalexandr19/python_para_geologos) · [官网](https://kevinalexandr19.github.io/python_para_geologos/lab/index.html) · 个人维护
 
 **面向地质学者与学生的 Python 地质编程教程笔记本集**
 

@@ -1,10 +1,10 @@
 # radareorg/r2ai
 
-⭐ 555 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/radareorg/r2ai) · [官网](https://www.radare.org) · 组织维护
+⭐ 555 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/radareorg/r2ai) · [官网](https://www.radare.org) · 组织维护
 
-**radare2 的 LLM 插件：逆向分析中直接问答与任务执行**
+**radare2 的 LLM 逆向分析插件，解释代码与解答问题**
 
-为 radare2 提供两个 AI 插件：r2ai（原生插件）与 decai（r2js 插件，侧重反编译）。在 r2 shell 中注入 r2ai 命令，支持自定义角色与提示词、CLI 或 r2 提示符下的 repl/批处理模式、ReAct 函数调用自动解题，可接本地与远程语言模型，并支持对本地 Markdown 文档做检索问答（默认关闭）。通过 r2pm 安装，API key 经环境变量或配置文件设置。
+radare2 逆向工程框架的 AI 插件集，包含原生插件 r2ai 与侧重反编译的 r2js 插件 decai。在 radare2 shell 中以 r2ai 命令运行，提供 repl 与批处理两种模式，支持自定义角色与提示词、ReAct 自动模式（函数调用解任务）、通过 r2pipe 脚本化调用，并可嵌入 r2 命令输出提问。可接入本地与远程语言模型，支持基于本地 Markdown 文档的检索问答（默认关闭）。经 r2pm 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- r2ai 与 decai 两个 radare2 插件，decai 侧重反编译
-- ReAct 自动模式通过函数调用完成任务
-- 支持本地与远程语言模型（ollama、openai、grok、anthropic 等）
-- 本地 Markdown 文档检索问答，可自定义 data.path
+- 在 radare2 shell 内以 r2ai 命令调用 LLM，支持 repl 与批处理模式
+- 支持 ReAct 自动模式，通过函数调用解决任务
+- 可接入本地与远程模型（ollama、openai、grok、anthropic 等）
+- 基于本地 Markdown/文本文档的检索问答（默认关闭，可开启）
 
 ## 适用场景
 
-- 逆向分析中直接向模型询问当前函数的行为
-- 用自动模式让模型调用工具完成分析任务
-- 基于本地文档离线查询 r2ai 与 radare2 用法
+- 逆向分析时解释当前函数或设备用途
+- 对 r2 命令输出内容进行提问分析
+- 自动化 radare2 逆向工作流任务
 
 ## 场景标签
 
-`网络安全` `AI 助手` `编码 Agent` · 领域:编码与开发
+`网络安全` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L17: * **r2ai** - native AI plugin for radare2
-> L33: * Support Automatic (ReAct) mode to solve tasks using function calling
 > L34: * Use local and remote language models (ollama, openai, grok, anthropic, ..)
+> L60: - Adds the **r2ai** command to the radare2 shell: `r2 -qc r2ai`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5f564fa41e1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f9f90c3e7d9e` · [字段定义](../../DATASET.md)*

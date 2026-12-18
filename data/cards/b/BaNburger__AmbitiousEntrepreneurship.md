@@ -1,6 +1,6 @@
 # BaNburger/AmbitiousEntrepreneurship
 
-⭐ 28 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/BaNburger/AmbitiousEntrepreneurship) · [官网](https://ambitiouseship.vercel.app) · 个人维护
+⭐ 30 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/BaNburger/AmbitiousEntrepreneurship) · [官网](https://ambitiouseship.vercel.app) · 个人维护
 
 **面向创始人的 AI 时代创业验证开源课程（12 模块）**
 

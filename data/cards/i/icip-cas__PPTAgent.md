@@ -1,10 +1,10 @@
 # icip-cas/PPTAgent
 
-⭐ 5,325 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/icip-cas/PPTAgent) · [官网](https://arxiv.org/abs/2501.03936) · 组织维护 · 中文 README
+⭐ 5,326 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/icip-cas/PPTAgent) · [官网](https://arxiv.org/abs/2501.03936) · 组织维护 · 中文 README
 
-**面向编程 Agent 的 PPT 生成技能：创建并审阅可编辑幻灯片**
+**让编码 agent 生成并可视化审校可编辑 PPT 的技能/框架**
 
-PPTAgent 是一个以 Agent 方式生成 PowerPoint 的项目，现以 Skill 形式注册到 Claude Code、Codex CLI 与 OpenCode 等编码 Agent 中使用。用户在会话中下发自然语言请求，Agent 生成幻灯片并渲染图像，可接入多模态视觉模型（如 deepseek-v4-flash-vision）作为审阅者，最终导出可编辑的 PPTX、HTML 源文件与审阅报告。运行依赖 uv、npm、LibreOffice（及 macOS 上的 Chrome）。项目含 EMNLP 2025 论文 PPTAgent 与 ACL 2026 论文 DeepPresenter，旧版本提供论文复现路径。
+以 Claude Code、Codex CLI、OpenCode 技能形式安装的演示文稿生成框架：agent 撰写幻灯片、渲染为图像后由视觉模型审校并修订，输出可编辑的 answer.pptx 与 HTML 源文件、预览及审校报告。提供两种配置：原生多模态模型同时担任撰写与审校，或文本模型搭配外部视觉模型审校。依赖 uv、npm、LibreOffice、Playwright Chromium；旧版运行时经 pip 安装（v1.1.39），另有 MCP server 支持。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PPTAgent 是一个以 Agent 方式生成 PowerPoint 的项目，现以 Skill 形
 
 ## 能力要点
 
-- 以 Skill 形式注册到 Claude Code、Codex CLI 与 OpenCode
-- 多模态视觉模型作为审阅者对渲染幻灯片做视觉检查
-- 导出可编辑 PPTX、HTML 源文件、预览与审阅报告
-- 提供 MCP server 支持（v1.1.37 起）与沙箱 Agent 环境（DeepPresenter）
+- 作为 Skill 注册到 Claude Code / Codex CLI / OpenCode 使用
+- 撰写-渲染-视觉审校-修订的闭环流程，输出可编辑 PPTX
+- 原生多模态与外部视觉审校两种模式，经 config.yaml 切换
+- 提供 doctor 自检命令与 MCP server 支持
 
 ## 适用场景
 
-- 让编程 Agent 根据需求生成并迭代修改演示文稿
-- 复现 PPTAgent/DeepPresenter 论文的实验结果
-- 接入自有多模态模型做幻灯片的视觉审阅
+- 在编码 agent 会话中直接生成并迭代修改演示文稿
+- 需要产出可编辑 PPTX 而非图片式幻灯片的场景
+- 用外部视觉模型对渲染后的幻灯片做版式审校
 
 ## 场景标签
 
- · 领域:办公文档自动化/LLM Agent
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: > **PPTAgent Skill for Claude Code, Codex & OpenCode Now Available!**
 > L10: > Create, revise, and visually review editable PowerPoint decks with your coding agent.
-> L127: Atria writes the slides through the text workflow; `deepseek-v4-flash-vision` reviews the rendered images. The ski
+> L14: |Setup|Who writes the slides?|Who reviews the rendered slides?|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e3dc543c6d4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6730967d8491` · [字段定义](../../DATASET.md)*

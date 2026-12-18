@@ -1,6 +1,6 @@
 # 24KaratAu/openhub
 
-⭐ 22 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/24KaratAu/openhub) · [官网](https://github.com/24KaratAu/openhub) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/24KaratAu/openhub) · [官网](https://github.com/24KaratAu/openhub) · 个人维护
 
 **终端 TUI 的 AI 编码工具发现与安装中心**
 

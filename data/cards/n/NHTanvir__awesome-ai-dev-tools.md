@@ -1,6 +1,6 @@
 # NHTanvir/awesome-ai-dev-tools
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NHTanvir/awesome-ai-dev-tools) · 个人维护
+⭐ 82 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NHTanvir/awesome-ai-dev-tools) · 个人维护
 
 **面向开发者的 AI 开发工具清单：150 个条目附许可证与链接检查**
 

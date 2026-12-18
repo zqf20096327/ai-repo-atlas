@@ -1,6 +1,6 @@
 # mrdimosthenis/gleam_synapses
 
-⭐ 42 · Gleam · 推送 2026-12-17 · [GitHub](https://github.com/mrdimosthenis/gleam_synapses) · [官网](https://hexdocs.pm/gleam_synapses/) · 个人维护
+⭐ 42 · Gleam · 推送 2026-12-17 · [GitHub](https://github.com/mrdimosthenis/gleam_synapses) · [官网](https://hexdocs.pm/gleam_synapses) · 个人维护
 
 **Gleam 语言的即插即用神经网络库**
 

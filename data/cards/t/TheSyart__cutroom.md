@@ -1,6 +1,6 @@
 # TheSyart/cutroom
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TheSyart/cutroom) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TheSyart/cutroom) · 个人维护 · 中文 README
 
 **macOS 开源 AI 原生视频剪辑工作台，Agent 代写代剪**
 

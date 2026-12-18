@@ -1,6 +1,6 @@
 # OptimalScale/LMFlow
 
-⭐ 8,475 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/OptimalScale/LMFlow) · [官网](https://optimalscale.github.io/LMFlow/) · 组织维护 · 中文 README
+⭐ 8,474 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/OptimalScale/LMFlow) · [官网](https://optimalscale.github.io/LMFlow/) · 组织维护 · 中文 README
 
 **面向社区的大模型微调与推理工具箱，支持全量/LoRA/LISA/DPO**
 

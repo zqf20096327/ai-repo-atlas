@@ -1,6 +1,6 @@
 # OmniJev/OneJev
 
-⭐ 329 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/OmniJev/OneJev) · [官网](https://omnijev.github.io/OneJev/) · 组织维护 · 中文 README
+⭐ 330 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/OmniJev/OneJev) · [官网](https://omnijev.github.io/OneJev/) · 组织维护 · 中文 README
 
 **多模态决策模型：对屏幕/图片/视频/文本问题输出校准概率**
 

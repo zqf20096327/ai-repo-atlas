@@ -1,6 +1,6 @@
 # xerrors/Yuxi
 
-⭐ 7,850 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xerrors/Yuxi) · [官网](https://xerrors.github.io/Yuxi/) · 个人维护 · 中文 README
+⭐ 7,855 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xerrors/Yuxi) · [官网](https://xerrors.github.io/Yuxi/) · 个人维护 · 中文 README
 
 **可私有部署的企业智能体基座：RAG、知识图谱与多智能体**
 

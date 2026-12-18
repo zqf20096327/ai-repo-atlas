@@ -1,6 +1,6 @@
 # zi-yue-1129/PheroPath
 
-⭐ 10 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/zi-yue-1129/PheroPath) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/zi-yue-1129/PheroPath) · 个人维护
 
 **给 AI Agent 的文件信息素协调协议与 VS Code 可视化**
 

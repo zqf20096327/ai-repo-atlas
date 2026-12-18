@@ -1,6 +1,6 @@
 # tajirhas9/pdf2epub-ai
 
-⭐ 384 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/tajirhas9/pdf2epub-ai) · 个人维护
+⭐ 387 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/tajirhas9/pdf2epub-ai) · 个人维护
 
 **把数字版/扫描版 PDF 转成可重排 EPUB3 的转换器**
 

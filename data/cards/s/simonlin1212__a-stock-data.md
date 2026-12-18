@@ -1,16 +1,16 @@
 # simonlin1212/a-stock-data
 
-⭐ 12,577 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/a-stock-data) · 个人维护 · 中文 README
+⭐ 12,599 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/simonlin1212/a-stock-data) · 个人维护 · 中文 README
 
-**给 AI 编程助手用的 A 股全市场数据技能包**
+**A股数据 Skill 文件：让 AI 编程助手直接查询 37 个数据源**
 
-以自包含 Skill 文件（结构化 Markdown + 内嵌 Python）形式提供的 A 股数据工具集，整合 37 个数据源的行情 K 线、研报、资金面、新闻、财务、公告、打板、期权、宏观、期货、可转债、公募基金等 16 层共 106 个端点。除 iwencai 语义检索需 API Key 外均零鉴权；内置备用源速查与降级策略，主源被封时可切换。安装方式为把 SKILL.md 放入 Claude Code 技能目录，或贴入其他助手上下文。
+一个自包含的 SKILL.md（结构化 Markdown + 内嵌 Python），将 37 个数据源的 A 股及相关市场数据封装为 AI 编程助手可用的工具集，覆盖行情 K 线、研报、资金面、新闻、财务、公告、打板、期权、宏观、期货、可转债、公募基金等 16 层共 106 个端点。除 iwencai 语义搜索需 API Key 外其余源零鉴权；内置备用源速查与降级策略应对主源被封。通过创建 skill 目录或贴入系统 prompt 的方式接入 Claude Code、Codex 等助手，README 未提供 pip 安装途径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 16 层架构、106 个端点、37 个数据源的 A 股及相关市场数据
-- 除 iwencai 外全部数据源免 API Key、零鉴权
-- 内置 12 个备胎端点与主源被封时的降级策略
+- 16 层架构、106 个端点、37 个数据源，除 iwencai 外免 Key
+- 12 个备用源与降级策略，主源被封时可切换
 - 兼容 Claude Code、Codex、OpenClaw 等支持上下文注入的 AI 编程助手
+- 覆盖沪深北三市及期货、基金、宏观利率数据
 
 ## 适用场景
 
-- 在 AI 编程助手里直接查询个股估值、资金流向、龙虎榜
-- 让助手检索研报、公告、新闻并做题材归因分析
-- 拉取宏观指标（CPI/GDP/M2）、利率曲线与期货数据辅助研究
+- 让 AI 编程助手直接查询个股估值、资金流向与龙虎榜
+- 通过自然语言检索研报、公告与互动易问答
+- 取宏观利率、期货与基金净值数据辅助投研
+- 全市场选股与题材归因筛选
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `34dfbd6eb568` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `029e19ce127c` · [字段定义](../../DATASET.md)*

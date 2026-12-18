@@ -1,6 +1,6 @@
 # cognizant-ai-lab/neuro-san
 
-⭐ 171 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/cognizant-ai-lab/neuro-san) · [官网](https://decisionai.ml/neuro-san) · 组织维护
+⭐ 171 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cognizant-ai-lab/neuro-san) · [官网](https://decisionai.ml/neuro-san) · 组织维护
 
 **数据驱动的多智能体网络构建库，供开发者编排协作 agent**
 

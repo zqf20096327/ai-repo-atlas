@@ -1,6 +1,6 @@
 # grasponcrypto/venice_ai
 
-⭐ 16 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/grasponcrypto/venice_ai) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/grasponcrypto/venice_ai) · 个人维护
 
 **Home Assistant 对话集成：接入 Venice AI 控制智能家居**
 

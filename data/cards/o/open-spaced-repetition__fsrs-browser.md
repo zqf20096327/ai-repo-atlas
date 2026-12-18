@@ -1,6 +1,6 @@
 # open-spaced-repetition/fsrs-browser
 
-⭐ 60 · Rust · BSD-3-Clause · 推送 2026-06-14 · [GitHub](https://github.com/open-spaced-repetition/fsrs-browser) · [官网](https://www.npmjs.com/package/fsrs-browser) · 组织维护
+⭐ 60 · Rust · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/open-spaced-repetition/fsrs-browser) · [官网](https://www.npmjs.com/package/fsrs-browser) · 组织维护
 
 **在浏览器中运行 FSRS 间隔重复算法并训练参数的 WASM 库**
 

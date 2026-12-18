@@ -1,10 +1,10 @@
 # huggingface/huggingface.js
 
-⭐ 2,645 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/huggingface.js) · [官网](https://hf.co/docs/huggingface.js) · 组织维护
+⭐ 2,646 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/huggingface.js) · [官网](https://hf.co/docs/huggingface.js) · 组织维护
 
-**JavaScript 库集合：调用 Hugging Face Hub 与推理 API**
+**面向 JS/TS 开发者的 Hugging Face API 客户端库集合**
 
-面向 JavaScript/TypeScript 开发者的 Hugging Face API 客户端库集合，含 TS 类型。包含 hub（仓库创建/删除、文件上传下载）、inference（调用 Inference Providers 或专用推理端点访问 10 万+ 模型）、gguf/dduf/lerobot 解析器、任务定义与 Jinja 模板等子包。支持现代浏览器、Node.js >= 18、Bun、Deno 运行，通过 NPM 或 CDN 安装，使用时需配置 HF access token。
+Hugging Face 官方维护的 JS 库集合，含 TypeScript 类型定义：@huggingface/hub 管理 Hub 仓库（创建/删除、提交与下载文件），@huggingface/inference 通过 Inference Providers 或专用 Inference Endpoints 调用 100,000+ 机器学习模型，另有 GGUF/DDUF/LeRobot 数据集解析器、OpenUSD 网页查看器、Jinja 模板引擎等子包。仅支持现代浏览器与 Node.js >= 18 / Bun / Deno，通过 NPM、CDN 或 esm.sh 安装。
 
 ## 筛选速览
 
@@ -13,31 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- @huggingface/inference 支持 serverless Inference Providers 与专用推理端点
-- @huggingface/hub 提供仓库创建/删除与文件提交/下载操作
-- 支持浏览器、Node.js >= 18、Bun、Deno 多运行时
-- 提供 GGUF、DDUF、LeRobot 数据集等格式的 JS 解析器
+- @huggingface/inference 接入 Inference Providers 与专用 Inference Endpoints，调用 100,000+ 模型
+- @huggingface/hub 支持仓库创建/删除、文件提交与下载
+- 远程 GGUF 解析器与 LeRobot 数据集解析（基于 ranged HTTP 请求）
+- 内置 TS 类型，无需 polyfill 与额外依赖，支持 Node/Bun/Deno/现代浏览器
 
 ## 适用场景
 
-- 在 JS/TS 项目中上传下载 Hugging Face Hub 模型与数据集文件
-- 从浏览器或 Node 服务端调用 Hugging Face 托管模型推理
-- 解析远程托管的 GGUF 模型文件或 LeRobot 机器人数据集
+- 在 JS/TS 项目中直接调用 Hugging Face 托管的推理模型
+- 以代码方式管理 Hugging Face Hub 上的仓库与文件
+- 在网页中解析 GGUF 模型文件或渲染 OpenUSD 资产
 
 ## 场景标签
 
- · 领域:AI 生态/SDK 与 API 客户端
+ · 领域:AI 开发工具/SDK
 
 ## 证据(README 行号)
 
 > L12: This is a collection of JS libraries to interact with the Hugging Face API, with TS types included.
+> L14: - @huggingface/hub: Interact with huggingface.co to create or delete repos and commit / download files
 > L15: - @huggingface/inference: Use all supported (serverless) Inference Providers or switch to Inference Endpoints (dedi
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6d79b260beba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ae61d3068b31` · [字段定义](../../DATASET.md)*

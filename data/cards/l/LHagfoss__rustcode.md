@@ -1,6 +1,6 @@
 # LHagfoss/rustcode
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.download) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.download) · 个人维护
 
 **Rust 编写的终端 AI 编码 agent，多模型接入与工具沙箱**
 

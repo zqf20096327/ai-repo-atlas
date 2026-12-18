@@ -1,6 +1,6 @@
 # microsoft/vscode-copilotstudio
 
-⭐ 120 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/vscode-copilotstudio) · 组织维护
+⭐ 121 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/vscode-copilotstudio) · 组织维护
 
 **VS Code 扩展：在本地编辑与同步 Copilot Studio 智能体**
 

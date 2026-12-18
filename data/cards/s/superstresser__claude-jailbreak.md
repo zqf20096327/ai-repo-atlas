@@ -1,6 +1,6 @@
 # superstresser/claude-jailbreak
 
-⭐ 79 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/superstresser/claude-jailbreak) · [官网](https://claude-jailbreak.online) · 个人维护
+⭐ 80 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/superstresser/claude-jailbreak) · [官网](https://claude-jailbreak.online) · 个人维护
 
 **面向公众的 AI 越狱与提示注入教育指南网站**
 

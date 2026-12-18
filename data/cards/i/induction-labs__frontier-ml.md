@@ -1,6 +1,6 @@
 # induction-labs/frontier-ml
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/induction-labs/frontier-ml) · [官网](https://www.frontierml.org/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/induction-labs/frontier-ml) · [官网](https://www.frontierml.org/) · 组织维护
 
 **评测 coding agent 用有限算力预算训练 ML 模型能力的基准**
 

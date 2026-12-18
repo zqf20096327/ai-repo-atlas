@@ -1,6 +1,6 @@
 # deployhq/review-council
 
-⭐ 10 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/deployhq/review-council) · [官网](https://www.deployhq.com/free-tools/review-council) · 组织维护
+⭐ 10 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/deployhq/review-council) · [官网](https://www.deployhq.com/free-tools/review-council) · 组织维护
 
 **多模型交叉复核的 AI 代码审查插件**
 

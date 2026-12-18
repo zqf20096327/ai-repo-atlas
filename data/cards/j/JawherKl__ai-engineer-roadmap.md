@@ -1,6 +1,6 @@
 # JawherKl/ai-engineer-roadmap
 
-⭐ 12 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/JawherKl/ai-engineer-roadmap) · 个人维护
+⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/JawherKl/ai-engineer-roadmap) · 个人维护
 
 **6个月从零到 AI 工程师的学习路线图与项目仓库**
 

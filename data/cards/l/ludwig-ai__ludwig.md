@@ -1,6 +1,6 @@
 # ludwig-ai/ludwig
 
-⭐ 11,795 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
+⭐ 11,796 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
 
 **声明式低代码深度学习框架：YAML 配置训练与微调模型**
 

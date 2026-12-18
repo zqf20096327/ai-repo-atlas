@@ -1,6 +1,6 @@
 # amdnaji/WhatsApp-Agent
 
-⭐ 3 · TypeScript · 推送 2026-11-02 · [GitHub](https://github.com/amdnaji/WhatsApp-Agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **可定制的 WhatsApp AI Agent 框架与起步套件**
 

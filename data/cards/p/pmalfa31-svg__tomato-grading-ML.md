@@ -1,6 +1,6 @@
 # pmalfa31-svg/tomato-grading-ML
 
-⭐ 18 · C · MIT · 推送 2026-08-06 · [GitHub](https://github.com/pmalfa31-svg/tomato-grading-ML) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pmalfa31-svg/tomato-grading-ML) · 个人维护
 
 **光学分选线的番茄成熟度/尺寸分级 ML 流水线**
 

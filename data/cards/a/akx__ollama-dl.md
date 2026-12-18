@@ -1,6 +1,6 @@
 # akx/ollama-dl
 
-⭐ 154 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/akx/ollama-dl) · 个人维护
+⭐ 153 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/akx/ollama-dl) · 个人维护
 
 **免装 Ollama 直接从其模型库下载 GGUF 模型的工具**
 

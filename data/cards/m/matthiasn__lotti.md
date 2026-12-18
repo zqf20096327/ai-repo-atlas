@@ -1,16 +1,16 @@
 # matthiasn/lotti
 
-⭐ 1,215 · Dart · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/matthiasn/lotti) · [官网](https://matthiasn.github.io/lotti/) · 个人维护
+⭐ 1,215 · Dart · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/matthiasn/lotti) · [官网](https://matthiasn.github.io/lotti/) · 个人维护
 
-**端到端加密的个人日志/任务应用，带需确认的 AI 助手**
+**本地优先的个人任务/时间/日志应用，内置多个提案式 AI 助手**
 
-Lotti 是个人任务管理、时间追踪与日志应用：数据存于各设备本地 SQLite，通过自选 Matrix homeserver 做端到端加密同步，中继只见密文。AI 机制为多类 agent（任务/项目/目标/事件/关系）读取记录并提议修改，用户逐条确认后生效；语音可转写。产品本身无推理后端，用户自带各家 API key 或接本地模型，也可完全关闭 AI 使用。支持 iOS/macOS/Android/Linux 安装包，Windows 需源码构建。GPL-3.0 许可，非 Linux 平台部分高级 agent 功能未来可能收费。
+Lotti 是一款个人任务管理、时间追踪与日志应用：语音记录可转为带清单的任务，任务/项目/目标/事件/关系等 agent 读取你的记录并提议修改，每条建议需用户确认后生效。数据存于各设备本地 SQLite，经 Matrix homeserver 做 Megolm 端到端加密同步，服务器只见密文。应用本身无推理后端，用户自带各厂商 API key 或本地模型，可按类别路由到不同 provider，也可完全关闭 AI 使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@ Lotti 是个人任务管理、时间追踪与日志应用：数据存于各设�
 
 ## 能力要点
 
-- agent 提议、用户确认的写入模式（少量白名单例外如转写）
-- 经 Matrix/Vodozemac 的端到端加密同步，emoji 比对验证设备
-- 按类别路由不同 AI provider，支持 OpenAI 兼容端点与本地模型
-- sherpa-onnx 端上语音识别；同步协议与 agent 运行时以 TLA+ 建模并每晚模型检查
+- 多类 agent（任务/项目/目标/事件/关系）提案、用户逐条确认的工作方式
+- 本地 SQLite 存储与经 Matrix/Vodozemac 的端到端加密同步，emoji 校验配对设备
+- 语音在设备内经 sherpa-onnx 转写，桌面端也可接本地 Whisper/Voxtral
+- 按类别路由到不同 provider，Usage & Impact 统计每次云调用的 token、成本与能耗
 
 ## 适用场景
 
-- 在自有设备间加密同步地管理任务、时间与日志
-- 语音口述后由 agent 整理成带清单的任务
-- 按生活类别分别路由到不同 AI 服务或本地模型
-- 不接受云厂商读取个人记录的隐私敏感用户
+- 在自己的多台设备间加密同步任务与日志，不经第三方可读存储
+- 口述语音便签，自动整理为带清单的任务再逐条确认
+- 按生活类别把不同数据路由到不同 AI provider 或完全不接 AI
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Lotti 是个人任务管理、时间追踪与日志应用：数据存于各设�
 
 ## 证据(README 行号)
 
+> L8: Lotti is a personal task manager, time tracker and journal. Speak a rambling
 > L43: - **Your AI, your choice — or none.** Lotti has no inference backend. You bring
-> L46:  provider. Lotti is a complete task manager, time tracker and journal with AI
-> L46:  provider. Lotti is a complete task manager, time tracker and journal with AI
+> L164: - **Local:** speech recognition runs inside the app on every platform with
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `f6e20f9690a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `28c787f0704f` · [字段定义](../../DATASET.md)*

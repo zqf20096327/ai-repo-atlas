@@ -1,6 +1,6 @@
 # Babyhamsta/Yoable
 
-⭐ 79 · C# · 推送 2026-03-17 · [GitHub](https://github.com/Babyhamsta/Yoable) · 个人维护 · 中文 README
+⭐ 80 · C# · 推送 2026-03-17 · [GitHub](https://github.com/Babyhamsta/Yoable) · 个人维护 · 中文 README
 
 **带 AI 自动标注的 YOLO 图像标注桌面工具**
 

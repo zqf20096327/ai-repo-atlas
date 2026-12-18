@@ -1,6 +1,6 @@
 # JuchiaLu/Multi-Supplier-MT-Plugin
 
-⭐ 81 · C# · MIT · 推送 2026-05-13 · [GitHub](https://github.com/JuchiaLu/Multi-Supplier-MT-Plugin) · 个人维护 · 中文 README
+⭐ 82 · C# · MIT · 推送 2026-05-13 · [GitHub](https://github.com/JuchiaLu/Multi-Supplier-MT-Plugin) · 个人维护 · 中文 README
 
 **memoQ 多提供商机器翻译插件：接入上百家翻译服务与 LLM**
 

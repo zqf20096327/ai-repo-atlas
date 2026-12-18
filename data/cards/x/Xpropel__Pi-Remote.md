@@ -1,6 +1,6 @@
 # Xpropel/Pi-Remote
 
-⭐ 341 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Xpropel/Pi-Remote) · 个人维护 · 中文 README
+⭐ 342 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Xpropel/Pi-Remote) · 个人维护 · 中文 README
 
 **在手机/浏览器远程查看与控制 pi 编码代理会话的工具**
 

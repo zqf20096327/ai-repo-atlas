@@ -1,6 +1,6 @@
 # LeafOwO/BridgeStudio
 
-⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LeafOwO/BridgeStudio) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LeafOwO/BridgeStudio) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的本机素材管理与创作提交工作台**
 

@@ -1,6 +1,6 @@
 # agnilem/parley-astro
 
-⭐ 24 · CSS · MIT · 推送 2026-12-15 · [GitHub](https://github.com/agnilem/parley-astro) · [官网](https://parley.startfrom.co) · 组织维护
+⭐ 24 · CSS · MIT · 推送 2026-12-18 · [GitHub](https://github.com/agnilem/parley-astro) · [官网](https://parley.startfrom.co) · 组织维护
 
 **面向 AI/SaaS 初创的网站模板（Astro 与 Next.js 双版本）**
 

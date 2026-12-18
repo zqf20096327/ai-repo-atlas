@@ -1,6 +1,6 @@
 # starlitxiling/starfane
 
-⭐ 7 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/starlitxiling/starfane) · [官网](https://github.com/starlitxiling/starfane/releases) · 个人维护 · 中文 README
+⭐ 7 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/starlitxiling/starfane) · [官网](https://github.com/starlitxiling/starfane/releases) · 个人维护 · 中文 README
 
 **单二进制 Rust 控制平面，统一管理多个编码 Agent 会话**
 

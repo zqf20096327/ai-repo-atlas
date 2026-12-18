@@ -1,6 +1,6 @@
 # optuna/optunahub-registry
 
-⭐ 61 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/optuna/optunahub-registry) · [官网](https://hub.optuna.org) · 组织维护
+⭐ 62 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/optuna/optunahub-registry) · [官网](https://hub.optuna.org) · 组织维护
 
 **Optuna 优化包的共享与发现注册表服务**
 

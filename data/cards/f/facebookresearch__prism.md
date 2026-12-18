@@ -1,6 +1,6 @@
 # facebookresearch/prism
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/facebookresearch/prism) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/facebookresearch/prism) · 组织维护
 
 **评测 AI 研究负载下共享 POSIX 文件系统的基准套件**
 

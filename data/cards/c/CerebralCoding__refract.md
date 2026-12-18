@@ -1,6 +1,6 @@
 # CerebralCoding/refract
 
-⭐ 26 · Zig · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/CerebralCoding/refract) · 个人维护
+⭐ 26 · Zig · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/CerebralCoding/refract) · 个人维护
 
 **面向 Apple Silicon 的纯 Zig + Metal 4 本地 LLM 推理引擎**
 

@@ -1,6 +1,6 @@
 # MeganSuen/GovWriter
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MeganSuen/GovWriter) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MeganSuen/GovWriter) · 个人维护 · 中文 README
 
 **面向体制内机构的公文写作智能体：证据核验、可续写、可审校**
 

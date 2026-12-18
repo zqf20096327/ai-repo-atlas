@@ -1,6 +1,6 @@
 # AutomatosAI/automatos-ai
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AutomatosAI/automatos-ai) · [官网](https://automatos.app) · 组织维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AutomatosAI/automatos-ai) · [官网](https://automatos.app) · 组织维护
 
 **自托管的多智能体运行平台：一个助手调度一支 AI 代理团队**
 

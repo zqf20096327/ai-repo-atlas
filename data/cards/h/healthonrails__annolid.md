@@ -1,6 +1,6 @@
 # healthonrails/annolid
 
-⭐ 63 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
+⭐ 63 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
 
 **多动物行为标注与追踪的桌面/CLI 平台，供行为研究者使用**
 

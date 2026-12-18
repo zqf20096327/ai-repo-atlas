@@ -1,10 +1,10 @@
 # volcengine/OpenViking
 
-⭐ 43,800 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
+⭐ 43,839 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
 
-**AI Agent 的上下文数据库：统一记忆、知识 RAG 与技能**
+**给 AI Agent 统一管理记忆、知识与技能的上下文数据库**
 
-面向 AI Agent 的开源上下文数据库，将知识、记忆与技能组织为 `viking://` 虚拟文件系统，Agent 可用 ls/read/write/grep 等文件操作浏览与检索；目录带 L0 摘要/L1 概览/L2 全文三级加载层，会话可提交为可检查的 Markdown 记忆。服务端需 uv、Python 3.10+ 及提供 embedding 模型与 VLM 的模型供应商，开源版采用 AGPLv3，另有火山引擎/BytePlus 托管版与商业自管版。提供 CLI、Python/Go/TypeScript SDK、HTTP API 与桌面应用。
+OpenViking 以虚拟文件系统（viking:// URI）的形式组织 Agent 的知识、记忆与技能，支持 ls/read/write/grep 式浏览与目录级语义检索，目录带 L0/L1 摘要供 Agent 先判断相关性再读取全文；会话提交后抽取为可编辑的 Markdown 记忆。以 uv 安装的服务器形式提供，附 ov CLI、Python/Go/TypeScript SDK、HTTP API、桌面应用及面向 Claude Code、Cursor 等编码 Agent 的插件安装器。开源版采用 AGPLv3，另有火山引擎/BytePlus 托管版与 BYOC 商业版。
 
 ## 筛选速览
 
@@ -26,25 +26,25 @@
 
 ## 能力要点
 
-- 以 viking:// 虚拟文件系统统一存储知识、记忆与技能
-- L0/L1/L2 三级上下文分层，先读摘要再决定读全文
-- 插件安装器覆盖 14+ 编码 Agent（Claude Code、Cursor、Codex 等）
-- 提供 Desktop 应用、Docker 镜像与 Python/Go/TypeScript SDK
+- 以 viking:// 虚拟文件系统统一知识、记忆与技能
+- L0/L1/L2 三层上下文加载，先读摘要再读全文
+- 提供 ov CLI、Python/Go/TS SDK、HTTP API 与桌面应用
+- 插件安装器覆盖 Claude Code、Cursor 等多款编码 Agent
 
 ## 适用场景
 
-- 为编码 Agent 提供跨会话的上下文与记忆存取
-- 把项目文档、仓库、网页导入为可语义检索的知识库
-- 把会话归档为可检查、可编辑的记忆文件
-- 自托管生产级上下文服务并做多用户隔离
+- 给编码 Agent 增加跨会话的长期记忆
+- 把项目文档、代码库导入为可语义检索的知识库
+- 自托管部署为团队共享的 Agent 上下文服务
 
 ## 场景标签
 
-`Agent 记忆` `RAG` `向量数据库` · 领域:Agent 开发
+`Agent 记忆` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L31: OpenViking is an open-source context database for AI agents — one filesystem for everything an agent knows: knowled
+> L91: Set up an OpenViking server first; if you already have one, skip to Use it with your agent. Deploying your own need
 > L139: Connect your coding agent to OpenViking for cross-session context. The OpenViking plugin installer covers Claude C
 
 ## 星数曲线
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bb0d184d11f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `60425a68e374` · [字段定义](../../DATASET.md)*

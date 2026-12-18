@@ -1,6 +1,6 @@
 # Sh1fuIs/urPal
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
 
 **Windows 端 Gemini 驱动的个人 AI 助手：研究、规划并执行任务**
 

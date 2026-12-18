@@ -1,6 +1,6 @@
 # itallstartedwithaidea/google-ads-api-agent
 
-⭐ 33 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/itallstartedwithaidea/google-ads-api-agent) · [官网](https://itallstartedwithaidea.com/work/buddy-google-ads-agent/) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/itallstartedwithaidea/google-ads-api-agent) · [官网](https://itallstartedwithaidea.com/work/buddy-google-ads-agent/) · 个人维护 · 中文 README
 
 **广告投放者的 Claude 驱动 Google Ads 管理 Agent**
 

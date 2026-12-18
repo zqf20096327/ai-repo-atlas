@@ -1,6 +1,6 @@
 # howznguyen/pi-delegate-mcp
 
-⭐ 25 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/howznguyen/pi-delegate-mcp) · [官网](https://www.npmjs.com/package/pi-delegate-mcp) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/howznguyen/pi-delegate-mcp) · [官网](https://www.npmjs.com/package/pi-delegate-mcp) · 个人维护
 
 **把 pi coding agent 变成可中途转向的 MCP 后台委派工人的服务器**
 

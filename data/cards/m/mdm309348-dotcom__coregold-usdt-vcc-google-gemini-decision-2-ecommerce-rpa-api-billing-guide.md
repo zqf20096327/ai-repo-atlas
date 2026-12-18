@@ -1,6 +1,6 @@
 # mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide
 
-⭐ 29 · 推送 2026-12-16 · [GitHub](https://github.com/mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 35 · 推送 2026-12-16 · [GitHub](https://github.com/mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向电商/RPA开发者的 CoreGold 虚拟卡开户与计费隔离教程**
 

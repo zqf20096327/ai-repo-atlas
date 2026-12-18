@@ -1,6 +1,6 @@
 # Yashparmar1125/EduAI
 
-⭐ 13 · JavaScript · 推送 2025-12-31 · [GitHub](https://github.com/Yashparmar1125/EduAI) · [官网](https://eduai-learn.vercel.app/) · 组织维护
+⭐ 14 · JavaScript · 推送 2025-12-31 · [GitHub](https://github.com/Yashparmar1125/EduAI) · [官网](https://eduai-learn.vercel.app/) · 组织维护
 
 **面向学生的 AI 驱动在线学习平台：课程、测评与游戏化**
 

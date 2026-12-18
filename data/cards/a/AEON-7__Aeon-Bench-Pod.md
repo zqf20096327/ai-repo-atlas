@@ -1,6 +1,6 @@
 # AEON-7/Aeon-Bench-Pod
 
-⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/AEON-7/Aeon-Bench-Pod) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AEON-7/Aeon-Bench-Pod) · 组织维护
 
 **本地 LLM 基准测试套件：自硬件评测并签名提交排行榜**
 

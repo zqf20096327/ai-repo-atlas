@@ -1,6 +1,6 @@
 # skyvanguard/Kryon
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/skyvanguard/Kryon) · [官网](https://www.skyvanguard.com.py) · 个人维护
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/skyvanguard/Kryon) · [官网](https://www.skyvanguard.com.py) · 个人维护
 
 **本地优先的自主攻防安全 agent：一条提示词完成侦察与合规审计**
 

@@ -1,6 +1,6 @@
 # l1ngzi/pi-prime
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/l1ngzi/pi-prime) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/l1ngzi/pi-prime) · 个人维护 · 中文 README
 
 **Pi 编码代理的核心 harness 强化扩展：更低成本、更快执行**
 

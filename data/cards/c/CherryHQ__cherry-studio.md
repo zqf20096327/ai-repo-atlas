@@ -1,6 +1,6 @@
 # CherryHQ/cherry-studio
 
-⭐ 54,509 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/CherryHQ/cherry-studio) · [官网](https://cherryai.com) · 组织维护 · 中文 README
+⭐ 54,536 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/CherryHQ/cherry-studio) · [官网](https://cherryai.com) · 组织维护 · 中文 README
 
 **面向个人与团队的跨平台 AI 工作站客户端**
 

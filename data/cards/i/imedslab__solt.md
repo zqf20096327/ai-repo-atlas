@@ -1,6 +1,6 @@
 # imedslab/solt
 
-⭐ 269 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/imedslab/solt) · [官网](https://imedslab.github.io/solt/) · 组织维护
+⭐ 269 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/imedslab/solt) · [官网](https://imedslab.github.io/solt/) · 组织维护
 
 **深度学习数据增强库：图像/掩码/关键点等同步变换**
 

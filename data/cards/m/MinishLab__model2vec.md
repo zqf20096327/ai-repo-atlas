@@ -1,6 +1,6 @@
 # MinishLab/model2vec
 
-⭐ 2,319 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/model2vec) · [官网](https://minish.ai/packages/model2vec/introduction) · 组织维护
+⭐ 2,321 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MinishLab/model2vec) · [官网](https://minish.ai/packages/model2vec/introduction) · 组织维护
 
 **静态嵌入库：为CPU上的检索、分类提供向量生成**
 

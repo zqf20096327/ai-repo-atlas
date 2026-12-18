@@ -1,6 +1,6 @@
 # Horace-Maxwell/Easy-SillyTavern
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Horace-Maxwell/Easy-SillyTavern) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Horace-Maxwell/Easy-SillyTavern) · 个人维护 · 中文 README
 
 **给非技术用户的 SillyTavern 一键安装与维护工具**
 

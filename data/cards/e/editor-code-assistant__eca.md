@@ -1,6 +1,6 @@
 # editor-code-assistant/eca
 
-⭐ 1,077 · Clojure · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/editor-code-assistant/eca) · [官网](http://eca.dev) · 组织维护
+⭐ 1,078 · Clojure · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/editor-code-assistant/eca) · [官网](http://eca.dev) · 组织维护
 
 **为任意编辑器接入 LLM 的 AI 结对编程服务端**
 

@@ -1,6 +1,6 @@
 # yequ172672/dsh-codex-subscription
 
-⭐ 30 · JavaScript · 推送 2026-11-08 · [GitHub](https://github.com/yequ172672/dsh-codex-subscription) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · 推送 2026-11-08 · [GitHub](https://github.com/yequ172672/dsh-codex-subscription) · 个人维护 · 中文 README
 
 **DSH 插件：复用 Codex CLI 登录凭证在 DSH 中使用 ChatGPT 订阅模型**
 

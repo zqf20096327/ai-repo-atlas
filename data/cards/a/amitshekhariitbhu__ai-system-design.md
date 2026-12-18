@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-system-design
 
-⭐ 1,215 · Markdown · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,218 · Markdown · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **面向工程师的 AI 系统设计分步学习指南**
 
-由 Outcome School 创始人 Amit Shekhar 编写的 AI System Design 教程：覆盖 LLM 推理（prefill/decode、KV Cache）、GPU 与推理服务器、扩展与负载均衡、缓存与路由、RAG、AI Agent、多智能体、语音 AI、Guardrails、评估与可观测性等主题，并给出面试解题框架。以清单加链接形式组织，每个主题配套深度博客，内容持续更新。无安装运行步骤，属纯学习资料。
+由 Outcome School 创始人维护的教程型知识库，围绕 LLM 系统设计组织内容：覆盖推理基础（prefill/decode、KV Cache）、扩展与负载均衡、缓存与路由、RAG、AI Agent、多智能体、语音 AI、安全护栏、评测与可观测性、推理优化等主题。每个章节面向初学者书写，术语先解释后使用，并链接到更深入的博客文章；另提供面试解题框架。内容持续增长，不含可运行的代码工程或安装步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖推理、GPU、KV Cache、缓存、RAG、Agent、MCP、多智能体、评估、可观测性等主题的目录式指南
-- 每个主题链接到详细深度博客
-- 提供 AI System Design 面试的逐步解题框架
-- 面向零基础读者，术语先解释后使用
+- 覆盖从 GPU 推理、KV Cache 到 RAG、Agent、评测的完整主题清单
+- 每节链接深入博客，从零解释单一概念
+- 提供 AI 系统设计面试的分步解题框架
+- 学习路径以 mermaid 流程图组织
 
 ## 适用场景
 
-- 准备 AI System Design / AI Engineer 面试
-- 从软件工程转入 AI 工程方向学习
-- 了解 AI 产品生产化的系统设计要素
+- 准备 AI System Design 相关面试
+- 后端开发者转入 AI 工程方向时系统学习
+- 了解生产环境 LLM 系统的架构组件与权衡
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: **AI System Design - A complete guide to learn AI System Design step by step - from LLM inference, GPUs, KV Cache, a
 > L48: In this guide, we will learn about AI System Design, the discipline of putting GPUs, inference servers, caches, vec
-> L44: ## Table of Contents
+> L85: ## What Will We Learn in This AI System Design Guide?
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb15137d839e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `05f550286696` · [字段定义](../../DATASET.md)*

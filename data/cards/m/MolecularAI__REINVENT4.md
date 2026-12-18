@@ -1,6 +1,6 @@
 # MolecularAI/REINVENT4
 
-⭐ 932 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MolecularAI/REINVENT4) · 组织维护
+⭐ 933 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MolecularAI/REINVENT4) · 组织维护
 
 **面向药物化学家的生成式分子设计与优化工具**
 

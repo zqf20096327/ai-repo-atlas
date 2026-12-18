@@ -1,6 +1,6 @@
 # orobsonn/segundo-cerebro
 
-⭐ 25 · TypeScript · 推送 2026-04-21 · [GitHub](https://github.com/orobsonn/segundo-cerebro) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · 推送 2026-04-21 · [GitHub](https://github.com/orobsonn/segundo-cerebro) · 个人维护 · 中文 README
 
 **自托管个人知识图谱 MCP 服务器，供 Claude 捕获与关联概念**
 

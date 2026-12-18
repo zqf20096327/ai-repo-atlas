@@ -1,10 +1,10 @@
 # zenstory-ai/video-recap-skills
 
-⭐ 695 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/zenstory-ai/video-recap-skills) · [官网](https://zenstory.ai/zh/video-recap) · 组织维护 · 中文 README
+⭐ 698 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zenstory-ai/video-recap-skills) · [官网](https://zenstory.ai/zh/video-recap) · 组织维护 · 中文 README
 
-**给编程 Agent 用的视频解说剪辑技能包：切镜、配音、成片**
+**给编程 Agent 用的视频解说剪辑技能包，导出剪映草稿**
 
-包含 video-recap 与 video-reference 两个自包含技能，供 Claude Code、Codex CLI、OpenCode、OpenClaw、Google Antigravity 等编程 Agent 调用，完成抽帧拉片、叙事剪辑方案、TTS 配音、混音、字幕包装、物理质检与剪映/CapCut 草稿导出。核心链路仅依赖 Python 3.10+ 标准库与 ffmpeg，默认本地运行、零第三方 Python 依赖、无需必填 API Key；剪辑经验沉淀为规范文档，交付物围绕 timeline.json 组织。云端转写与配音需显式配置环境变量。
+包含 video-recap 与 video-reference 两个技能的插件包：由多模态 Agent 看抽帧拼图拉片、写分镜与旁白，本地 Python 脚本负责切镜、配音测时、混音、包装、质检与成片渲染，并可导出剪映/CapCut 多轨草稿。核心链路只需 Python 3.10+ 与 ffmpeg，零第三方 Python 依赖，默认纯本地运行、无必填 API Key；仅在显式配置云端转写或云端配音时发起外部请求。安装方式覆盖 Claude Code、Antigravity、Codex CLI、OpenCode、OpenClaw。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两个技能（video-recap/video-reference）+ 6 支核心原子 CLI，交付 timeline.json 与成片
-- 默认纯本地运行：零第三方 Python 依赖、无需必填 API Key
-- 支持导出剪映/CapCut 多轨草稿与本地审片台逐句核对
-- 物理质检区分硬性错误与人工复核提示
+- 两个自包含技能：通用剪辑解说与参考成片拆解
+- 默认纯本地运行：仅 Python 3.10+ 标准库与 ffmpeg，无需 pip install 与必填 API Key
+- Markdown 方案文件 + timeline.json 交付契约，单镜头可局部重跑
+- 导出原片/解说/BGM/音效/字幕分轨的剪映草稿
 
 ## 适用场景
 
-- 让编程 Agent 自动把剧集剪成带旁白解说的短视频
-- 导出剪映草稿后继续人工精修
-- 拆解参考成片的镜头节奏与响度，整理可复用剪辑笔记
+- 把电视剧/电影素材做成一分钟到三分钟的剧情解说成片
+- 在剪映或 CapCut 中继续精修 Agent 生成的多轨草稿
+- 拆解参考成片的镜头节奏与响度，整理可复用的剪辑笔记
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `3941cd420f31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ef472121d181` · [字段定义](../../DATASET.md)*

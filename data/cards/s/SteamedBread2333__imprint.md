@@ -1,6 +1,6 @@
 # SteamedBread2333/imprint
 
-⭐ 10 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/SteamedBread2333/imprint) · [官网](https://steamedbread2333.github.io/imprint-online-test) · 个人维护 · 中文 README
+⭐ 11 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/SteamedBread2333/imprint) · [官网](https://steamedbread2333.github.io/imprint-online-test) · 个人维护 · 中文 README
 
 **为 AI 编码代理持久化项目规则的 CLI+MCP 记忆库**
 

@@ -1,6 +1,6 @@
 # iridia-ulb/references
 
-⭐ 11 · TeX · 推送 2026-12-16 · [GitHub](https://github.com/iridia-ulb/references) · [官网](https://iridia-ulb.github.io/references/) · 组织维护
+⭐ 11 · TeX · 推送 2026-12-18 · [GitHub](https://github.com/iridia-ulb/references) · [官网](https://iridia-ulb.github.io/references/) · 组织维护
 
 **IRIDIA 实验室共享的 BibTeX 参考文献库：供论文引用**
 

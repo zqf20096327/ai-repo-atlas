@@ -1,10 +1,10 @@
 # egeominotti/bunqueue
 
-⭐ 603 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 603 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
-**给 AI 应用与 GPU worker 提供的后台任务队列与工作流引擎**
+**面向后台任务与 AI 应用的任务队列和工作流引擎**
 
-MIT 许可的任务队列与工作流引擎，默认使用 SQLite WAL 存储，可扩展至 PostgreSQL 多 broker 主主部署。功能覆盖重试、cron、DLQ、加权 TPM 速率限制、SSE 实时流式输出、标签路由、持久化工作流、S3 备份，并提供 79 个 MCP 工具与 BullMQ 兼容 API。服务端需 Bun >= 1.4.0；客户端 SDK 支持 Node.js、Deno、Python、Go、Rust，可通过 npm、pip、docker 或安装脚本部署。
+MIT 许可的作业队列与工作流引擎，用于后台任务、AI 应用与 GPU worker。默认存储为 SQLite WAL，扩展时可切换 PostgreSQL 17-19 多代理（SKIP LOCKED 认领、围栏租约、自动故障转移）。提供重试、cron、DLQ、S3 备份、Saga 工作流、LLM TPM 速率限制、SSE 流式传输、标签路由与 79 个 MCP 工具，并提供 BullMQ 兼容 API。通过 Bun 内嵌、Docker、单二进制或 bunx 运行，官方 SDK 覆盖 Node/Deno/Bun/Cloudflare Workers/Python/Go/Rust。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MIT 许可的任务队列与工作流引擎，默认使用 SQLite WAL 存储，�
 
 ## 能力要点
 
-- SQLite 默认存储，PostgreSQL 17-19 多 broker HA 部署
-- 79 个 MCP 工具，支持 stdio 与 Streamable HTTP 接入
-- 加权 TPM 速率限制与 H100/A100 等标签路由
-- BullMQ 兼容 API 及迁移指南
+- SQLite WAL 默认存储，PostgreSQL 17-19 多代理高可用
+- 加权 TPM 速率限制与按 H100/A100、区域、热模型标签路由 GPU worker
+- job.stream() 将 LLM token 流式推送至 SDK 或浏览器，含 Last-Event-ID 回放
+- 79 个 MCP 工具与 BullMQ 兼容 API
 
 ## 适用场景
 
-- 为 LLM 应用调度后台任务并按 token 预算限流
-- 将 GPU worker 按型号/区域路由到同一队列
-- 把 BullMQ 项目迁移到 SQLite/PostgreSQL 存储
-- 通过 MCP 让 AI agent 管理队列任务
+- 为 AI 应用调度 LLM 调用并按 TPM 预算限流
+- 在共享队列上路由 GPU worker 处理推理任务
+- 替代 Redis 依赖，用 SQLite 持久化后台作业
+- 通过 cron 与重试策略运行定时与易错任务
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ MIT 许可的任务队列与工作流引擎，默认使用 SQLite WAL 存储，�
 
 > L11:  MIT job queue and workflow engine for background jobs, AI apps, and GPU workers.
 > L12:  Queues, retries, cron, LLM TPM rate limits, live SSE streaming, tag routing, workflows, and 79 MCP tools on SQLite
-> L114: - **Stateless GPU & Capability Routing (`tags`, `minWaitMs`, `minWaiting`):** route H100/A100, region, or warm-mod
+> L116: - **Complete Queue & Saga Stack:** retries with jittered backoff, priorities, cron, FIFO groups & batches (`QueueP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `87d2f7ad93ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c2ac3827c5c5` · [字段定义](../../DATASET.md)*

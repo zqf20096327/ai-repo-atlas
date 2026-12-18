@@ -1,6 +1,6 @@
 # KristjanPikhof/Pi-Agents-Team
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KristjanPikhof/Pi-Agents-Team) · [官网](https://npmjs.com/package/pi-agents-team) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/KristjanPikhof/Pi-Agents-Team) · [官网](https://npmjs.com/package/pi-agents-team) · 个人维护
 
 **Pi 编辑器的多 agent 扩展：主会话编排后台 RPC 工作进程**
 

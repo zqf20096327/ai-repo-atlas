@@ -1,6 +1,6 @@
 # Pilotager/T-Note
 
-⭐ 3 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/Pilotager/T-Note) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/Pilotager/T-Note) · 个人维护 · 中文 README
 
 **macOS 本地优先 Markdown 笔记应用，内置供 AI Agent 读取的 MCP 服务**
 

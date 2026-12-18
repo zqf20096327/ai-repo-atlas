@@ -1,6 +1,6 @@
 # mancingr21-creator/telegram-channel-forwarder-ai
 
-⭐ 163 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mancingr21-creator/telegram-channel-forwarder-ai) · 个人维护
+⭐ 163 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mancingr21-creator/telegram-channel-forwarder-ai) · 个人维护
 
 **Windows 用户的 Telegram 频道转发工具，带 AI 改写**
 

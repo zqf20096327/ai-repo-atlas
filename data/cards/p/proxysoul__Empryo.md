@@ -1,10 +1,10 @@
 # proxysoul/Empryo
 
-⭐ 1,686 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/proxysoul/Empryo) · [官网](https://empryo.com/) · 组织维护
+⭐ 1,690 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/proxysoul/Empryo) · [官网](https://empryo.com/) · 组织维护
 
-**面向开发者桌面、终端与 CI 的 AI 编程 harness**
+**给开发者的 AI 编码代理：基于仓库地图与 AST/LSP 编辑代码**
 
-Empryo 是一个 AI 编码 harness，覆盖桌面应用、终端与无头 CI 三种运行形态。机制上先映射仓库结构，通过 AST 与 LSP 按符号（函数/类）精确编辑代码，再自动检测并运行 typecheck、lint 与测试命令验证改动，并按项目记录决策与历史 bug。安装方式为脚本一键安装（macOS/Linux/Windows）。限制：仓库仅含 SoulForge v2 核心与引擎代码，v3 及之后的桌面应用为私有专有开发，使用 Empryo License 1.0。
+一个 AI coding harness，覆盖桌面、终端与无头 CI 三种形态：先构建仓库的代码地图并自动安装所需语言服务器，再按函数/类符号精确替换编辑代码，同一回合内运行类型检查、lint 与测试并自我修复。按项目记录决策与历史 bug。支持接入任意模型或已有订阅的 plan。安装走 curl/irm 脚本，桌面安装包仅从官网下载。注意：本仓库仅含 SoulForge 许可下的 v2 核心与引擎代码，v3 起的完整产品为闭源专有软件。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Empryo 是一个 AI 编码 harness，覆盖桌面应用、终端与无头 CI 三
 
 ## 能力要点
 
-- 基于仓库地图先读后改，通过 AST 与 LSP 按符号编辑代码
-- 自动安装语言服务器并检测项目的测试/lint/typecheck 命令
-- 同一 agent 与代码地图在桌面、终端、无头 CI 三种形态运行
-- 同回合内自行运行检查并修复
+- 先读代码地图再编辑：按函数/类符号精确替换
+- 同一回合内自动运行 typecheck/lint/测试并修复
+- 后台自动安装语言服务器并检测测试/lint/类型检查命令
+- 同一 agent 与记忆在桌面、终端、无头 CI 通用
 
 ## 适用场景
 
-- 在终端或 CI 中让 agent 按符号精确重构代码
-- 让 AI 改动后自动跑 typecheck/lint/测试并修复
-- 跨项目保存决策与 bug 记忆辅助后续开发
+- 让 AI 代理在本地仓库执行带验证的代码修改
+- 在 CI 中无头运行编码代理完成自动化改动
+- 希望代理理解跨文件引用关系后再动手编辑
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L29: Then connect a model and prompt. Code intelligence works out of the box: Empryo maps your code, installs the langua
-> L33: - **It reads the map first.** It knows what an edit will touch before it makes it.
-> L56: This repository contains the public SoulForge v2 core and engine code under its existing license. It is not the ful
+> L56: This repository contains the public SoulForge v2 core and engine code under its existing SoulForge license. It is n
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fb80accbb3aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `42ff5c4094cb` · [字段定义](../../DATASET.md)*

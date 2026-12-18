@@ -1,6 +1,6 @@
 # Pipe5linger/ComfyUI-Dataset-Workstation
 
-⭐ 19 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) · [官网](https://registry.comfy.org/nodes/comfyui-dataset-workstation) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) · [官网](https://registry.comfy.org/nodes/comfyui-dataset-workstation) · 个人维护
 
 **为角色 LoRA 训练生成与筛选数据集的 ComfyUI 节点套件**
 

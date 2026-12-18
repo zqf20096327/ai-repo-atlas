@@ -1,6 +1,6 @@
 # hoppscotch/hoppscotch-mcp-server
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hoppscotch/hoppscotch-mcp-server) · [官网](https://docs.hoppscotch.io/documentation/clients/mcp-server) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hoppscotch/hoppscotch-mcp-server) · [官网](https://docs.hoppscotch.io/documentation/clients/mcp-server) · 组织维护
 
 **让 AI agent 操作 Hoppscotch API 工作区的 MCP 服务器**
 

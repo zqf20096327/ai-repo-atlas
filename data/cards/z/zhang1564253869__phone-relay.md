@@ -1,6 +1,6 @@
 # zhang1564253869/phone-relay
 
-⭐ 53 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhang1564253869/phone-relay) · 个人维护 · 中文 README
+⭐ 53 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zhang1564253869/phone-relay) · 个人维护 · 中文 README
 
 **让 AI 助手在聊天会话中远程操作安卓手机的中继工具**
 

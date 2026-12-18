@@ -1,6 +1,6 @@
 # agentscope-ai/ReMe
 
-⭐ 3,937 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护 · 中文 README
+⭐ 3,940 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护 · 中文 README
 
 **AI agent 的本地记忆管理工具包：Markdown 知识库+主动运行时**
 

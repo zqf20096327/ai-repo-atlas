@@ -1,6 +1,6 @@
 # prpcabsr/CourseNoteStudio
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/prpcabsr/CourseNoteStudio) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/prpcabsr/CourseNoteStudio) · 个人维护 · 中文 README
 
 **把大学课程视频转成结构化可打印 PDF 笔记的本地工具**
 

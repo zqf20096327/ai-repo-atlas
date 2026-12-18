@@ -1,6 +1,6 @@
 # PerfectionFormer/Claude-Codex-Multi-Agent-Runner
 
-⭐ 96 · 推送 2026-12-16 · [GitHub](https://github.com/PerfectionFormer/Claude-Codex-Multi-Agent-Runner) · 个人维护
+⭐ 98 · 推送 2026-12-18 · [GitHub](https://github.com/PerfectionFormer/Claude-Codex-Multi-Agent-Runner) · 个人维护
 
 **并行运行多个 AI 编码代理的桌面启动器**
 

@@ -1,10 +1,10 @@
 # intel/auto-round
 
-⭐ 1,726 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/intel/auto-round) · 组织维护
+⭐ 1,727 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/intel/auto-round) · 组织维护
 
-**面向 LLM/VLM 开发者的低比特训练后量化工具包**
+**面向 LLM/VLM 的训练后量化工具包，产出低比特量化模型**
 
-AutoRound 是针对大语言模型与视觉语言模型的训练后量化（PTQ）工具包，核心算法为 SignRoundV1/V2，支持 WNA16、MXFP4、NVFP4、FP8 等数据类型及 GGUF 导出格式，提供 auto-round-best/light/opt-rtn/rtn 多种配方与 AutoScheme 混合比特方案生成。CLI 与 Python API 双入口，7B 模型单卡约 10 分钟完成量化。已集成进 Transformers、vLLM、SGLang，支持 Intel CPU/XPU、Gaudi 与 NVIDIA GPU 部署。
+AutoRound 是 Intel 维护的训练后量化（PTQ）工具包，面向大语言模型与视觉语言模型，支持 SignRoundV1/V2 等低比特与自适应比特算法及 WNA16、MXFP4、NVFP4、FP8 等数据类型，可导出 AutoRound、AutoAWQ、AutoGPTQ、GGUF 格式。提供 CLI 与 Python API、5 种预设 recipe（best/light/opt-rtn/rtn 等）、混合比特方案生成与 10+ 运行后端集成。可通过 pip 安装或源码构建，单 GPU 约 10 分钟量化 7B 模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ AutoRound 是针对大语言模型与视觉语言模型的训练后量化（PTQ�
 
 ## 能力要点
 
-- SignRoundV1/V2 量化算法与 AutoScheme 混合比特方案生成
-- 支持 AutoRound、AutoAWQ、AutoGPTQ、GGUF 多格式导出
-- 已集成进 Transformers、vLLM、SGLang 生态
-- 支持 10+ 视觉语言模型量化与 10+ 运行时后端
+- 支持 SignRoundV1/V2、AWQ、RTN 等多种量化算法及算法组合
+- 导出 AutoRound、AutoAWQ、AutoGPTQ、GGUF 多种格式
+- 集成 Transformers、vLLM、SGLang，支持 10+ 运行后端
+- 提供 5 种预设 recipe 与 AutoScheme 混合比特方案生成
 
 ## 适用场景
 
-- 将 LLM/VLM 量化到 2-4 比特以降低部署成本
-- 为 vLLM/SGLang/Transformers 推理生成量化模型
-- 导出 GGUF 格式用于本地推理
-- 在 Intel CPU/XPU、Gaudi 或 NVIDIA GPU 上部署量化模型
+- 把 LLM/VLM 量化为 W4A16、W2A16、MXFP4 等低比特格式用于部署
+- 导出 GGUF 格式模型供本地推理
+- 生成混合比特量化方案以平衡精度与体积
+- 在 Intel CPU/GPU、Gaudi 或 NVIDIA GPU 上量化模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ AutoRound 是针对大语言模型与视觉语言模型的训练后量化（PTQ�
 
 > L20: AutoRound is an easy-to-use post-training quantization toolkit for Large Language Models (LLMs) and Vision-Language
 > L23: It integrates with popular ecosystems including Transformers, vLLM, and SGLang, and supports deployment across Inte
-> L47: * [2026/06] **Community adoption update.** AutoRound is now fully integrated into vLLM-Omni *vLLM blog*, following 
+> L69: Seamlessly works with **Transformers, vLLM, SGLang** and more.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `26ea228f5c0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2b1d23ca51d6` · [字段定义](../../DATASET.md)*

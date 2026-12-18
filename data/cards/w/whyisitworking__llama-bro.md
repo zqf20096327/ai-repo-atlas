@@ -1,6 +1,6 @@
 # whyisitworking/llama-bro
 
-⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/whyisitworking/llama-bro) · [官网](https://whyisitworking.github.io/llama-bro/) · 个人维护
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/whyisitworking/llama-bro) · [官网](https://whyisitworking.github.io/llama-bro/) · 个人维护
 
 **Android 离线运行 GGUF 模型的 Kotlin SDK**
 

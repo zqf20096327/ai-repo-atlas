@@ -1,6 +1,6 @@
 # Starysoor/career-barrier-cli
 
-⭐ 4 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Starysoor/career-barrier-cli) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为职规大赛学生自动完成生涯闯关答题的 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

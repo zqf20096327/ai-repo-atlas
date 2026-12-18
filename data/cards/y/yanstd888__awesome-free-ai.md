@@ -1,6 +1,6 @@
 # yanstd888/awesome-free-ai
 
-⭐ 47 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://yanstd888.github.io/awesome-free-ai/) · 组织维护
+⭐ 53 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://yanstd888.github.io/awesome-free-ai/) · 组织维护
 
 **免费 AI 服务策展清单：免费 LLM API、聊天应用与生成工具**
 

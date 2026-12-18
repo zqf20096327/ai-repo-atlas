@@ -1,6 +1,6 @@
 # superfang-119/DirectCut
 
-⭐ 6 · C++ · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 个人维护 · 中文 README
+⭐ 11 · C++ · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 控制全部功能的本地视频剪辑器**
 

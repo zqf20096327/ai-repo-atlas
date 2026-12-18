@@ -1,6 +1,6 @@
 # artcc/freelingo
 
-⭐ 382 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 组织维护 · 中文 README
+⭐ 385 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 组织维护 · 中文 README
 
 **自托管开源语言学习平台，AI 导师语音对话+CEFR 课程**
 

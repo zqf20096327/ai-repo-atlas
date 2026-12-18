@@ -1,6 +1,6 @@
 # Eliot5566/paper-radar
 
-⭐ 49 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/JEV-Paper-Radar/try/) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/JEV-Paper-Radar/try/) · 个人维护 · 中文 README
 
 **给研究者把 arXiv 论文流筛成带理由和来源的排序阅读清单**
 

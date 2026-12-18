@@ -1,6 +1,6 @@
 # maxed4you/Maxedcode
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/maxed4you/Maxedcode) · [官网](https://www.npmjs.com/package/maxedcode) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/maxed4you/Maxedcode) · [官网](https://www.npmjs.com/package/maxedcode) · 个人维护
 
 **Windows 优先的本地模型编码 Agent：CLI、应用窗口与浏览器扩展**
 

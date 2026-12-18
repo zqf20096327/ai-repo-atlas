@@ -1,6 +1,6 @@
 # mazulo/leis-mcp
 
-⭐ 85 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mazulo/leis-mcp) · [官网](https://citalei.app) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mazulo/leis-mcp) · [官网](https://citalei.app) · 个人维护
 
 **给 AI 助手接入 120 万条巴西法规原文检索的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # qixing-jk/all-api-hub
 
-⭐ 5,138 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
+⭐ 5,142 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
 
 **浏览器扩展：一站式管理多个 AI 中转站账号与密钥**
 

@@ -1,6 +1,6 @@
 # AI-sandbox/ADAMIXTURE
 
-⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/AI-sandbox/ADAMIXTURE) · [官网](https://ai-sandbox.github.io/adamixture-showcase/) · 组织维护
+⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/AI-sandbox/ADAMIXTURE) · [官网](https://ai-sandbox.github.io/adamixture-showcase/) · 组织维护
 
 **给生物银行做大规模遗传群体聚类（ADMIXTURE 兼容）的工具**
 

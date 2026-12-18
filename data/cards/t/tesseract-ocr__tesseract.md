@@ -1,6 +1,6 @@
 # tesseract-ocr/tesseract
 
-⭐ 77,961 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tesseract-ocr/tesseract) · [官网](https://tesseract-ocr.github.io/) · 组织维护
+⭐ 77,969 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tesseract-ocr/tesseract) · [官网](https://tesseract-ocr.github.io/) · 组织维护
 
 **OCR 引擎：识别 100+ 种语言的图片文字**
 

@@ -1,6 +1,6 @@
 # wousp112/awesome-justin-sun-ideas-to-ai-howto
 
-⭐ 223 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto) · 个人维护 · 中文 README
+⭐ 223 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto) · 个人维护 · 中文 README
 
 **把孙宇晨观点做成 27 篇可动手 AI 教程的中文手册**
 

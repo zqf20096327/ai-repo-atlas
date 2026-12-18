@@ -1,6 +1,6 @@
 # Drix10/ai-resources
 
-⭐ 139 · JavaScript · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
+⭐ 141 · JavaScript · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
 
 **面向 AI 从业者的 10 万+ 条 AI 资讯简报存档，41 类可检索**
 

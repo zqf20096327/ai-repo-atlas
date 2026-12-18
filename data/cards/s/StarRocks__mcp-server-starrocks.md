@@ -1,6 +1,6 @@
 # StarRocks/mcp-server-starrocks
 
-⭐ 199 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/StarRocks/mcp-server-starrocks) · 组织维护
+⭐ 200 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/StarRocks/mcp-server-starrocks) · 组织维护
 
 **连接 AI 助手与 StarRocks 数据库的 MCP 服务器**
 

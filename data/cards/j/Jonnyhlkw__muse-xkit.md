@@ -1,10 +1,10 @@
 # Jonnyhlkw/muse-xkit
 
-⭐ 480 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
+⭐ 518 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
 
-**给 AI Agent 免费只读访问 X 的零依赖 CLI 技能包**
+**让 AI Agent 免登录免费读取 X 数据的 CLI/MCP 工具包**
 
-以 Python 标准库实现的 X（Twitter）只读工具包，提供 15 条 CLI 命令：读帖、读评论、扒时间线、多语言搜索、趋势榜、中文平台热榜、媒体下载、批量读帖等；每条能力背后是多通道回退链（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa、RSSHub、浏览器兜底），通道失败自动落下一条，status 命令一键探测全部通道。同时提供 stdio MCP server 形态（15 个工具），可接入 Claude Code/Codex/Cursor；可作为 Muse 等支持技能目录的 Agent 框架的技能包安装。运行要求 Python 3.8+ 与 curl，Tor/SearXNG 等为可选通道。
+面向 AI Agent 的只读 X 工具包，覆盖读帖、评论、时间线抓取、多语言搜索、趋势榜、中文平台热榜等十五条命令，每条能力建立在多通道回退链上（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa、RSSHub、浏览器兜底）。零外部依赖，仅用 Python 3 标准库；所有命令支持 --json 结构化输出，并提供 stdio MCP server（15 个工具）供 Claude Code/Codex/Cursor 接入。维护者称 PyPI 发布待账号，当前以 git clone 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 15 条 CLI 命令覆盖读帖、评论、时间线、搜索、趋势、热榜
-- 多通道回退链架构，status 命令输出通道健康矩阵
-- 零依赖 stdio MCP server，提供 15 个 MCP 工具
-- 中文专项搜索（变体查询、互动数据回填、72 小时优先排序）
+- 无 X API 密钥、无账号 cookie 的只读访问
+- 每条命令带多通道回退链与 status 健康探针
+- 十五命令统一 --json 信封输出（v3.0）
+- 零依赖 stdio MCP server，15 个工具可接入主流 coding agent
 
 ## 适用场景
 
-- 让 AI Agent 无 API Key 地读取 X 帖子与评论
-- 跟踪 X 上关键词热度与涨速变化
-- 抓取账号时间线与媒体内容做分析
-- 查看微博/知乎/B站等中文平台热榜
+- 让 Agent 读指定 X 帖子与评论
+- 跟踪关键词涨速与 X 趋势榜
+- 抓取账号时间线与媒体内容
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8: 让你的 AI Agent 免费读 X：不用 X API 密钥、不用账号 cookie。读帖全文、看评论、扒账号时间线、关键词搜索，一条命令一个入口；每条能力背后是多通道回退链（FxEmbed、Nitter 公开实例、本地 SearX
-> L10: **English summary:** xkit gives an AI agent free, read-only access to X (Twitter) without an X API key and without 
-> L88: `mcp/server.py` 是零依赖 stdio MCP server（Python 标准库手写 JSON-RPC，不用 pip 装 mcp 包），把十五条命令包成 `xkit_read` / `xkit_search` / 
+> L45: muse-xkit 是给 Muse 用的技能包（Muse 实测可用），其他支持技能目录的 Agent 框架同样可按 SKILL.md 使用。脚本文件名为 `scripts/xkit.py`，命令名仍是 xkit。
+> L90: `mcp/server.py` 是零依赖 stdio MCP server（Python 标准库手写 JSON-RPC，不用 pip 装 mcp 包），把十五条命令包成 `xkit_read` / `xkit_search` / 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9aabf3891061` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8f4a0a6b6d9f` · [字段定义](../../DATASET.md)*

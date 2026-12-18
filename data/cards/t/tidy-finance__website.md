@@ -1,6 +1,6 @@
 # tidy-finance/website
 
-⭐ 123 · HTML · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/tidy-finance/website) · [官网](https://tidy-finance.org) · 组织维护
+⭐ 124 · HTML · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/tidy-finance/website) · [官网](https://tidy-finance.org) · 组织维护
 
 **Tidy Finance 两本量化金融书籍与博客的网站源码**
 

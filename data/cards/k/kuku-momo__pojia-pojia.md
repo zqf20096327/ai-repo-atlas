@@ -1,6 +1,6 @@
 # kuku-momo/pojia-pojia
 
-⭐ 6 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/kuku-momo/pojia-pojia) · [官网](https://kuku-momo.github.io/ai-relay/) · 个人维护 · 中文 README
+⭐ 8 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/kuku-momo/pojia-pojia) · [官网](https://kuku-momo.github.io/ai-relay/) · 个人维护 · 中文 README
 
 **为开发者提供多模型统一 base_url 的 API 中转站**
 

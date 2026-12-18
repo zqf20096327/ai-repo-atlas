@@ -1,10 +1,10 @@
 # bilibili/Index-Translate
 
-⭐ 2,322 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bilibili/Index-Translate) · [官网](https://index-translate.bilibili.com) · 组织维护 · 中文 README
+⭐ 2,326 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bilibili/Index-Translate) · [官网](https://index-translate.bilibili.com) · 组织维护 · 中文 README
 
-**B 站开源的多语种多模态翻译模型家族**
+**面向多语翻译场景的多语言多模态翻译模型家族**
 
-哔哩哔哩发布的多语种多模态翻译模型家族，基于 Qwen3.5 构建，文本模型覆盖 150 种语言，支持术语/格式/内容保留类翻译指令。家族含 Omni（图文+中英语音识别与语音翻译）、Index-Echo（语音转字幕与音色克隆配音）、Index-Homura（音节控制配音）、Index-NativeLong（长文档）四个方向，发布 2B/9B/35B-A3B 权重及 GGUF/FP8/FP4 量化版本，支持 llama.cpp 本地推理与 vLLM 部署，并提供免费 OpenAI 兼容 API。
+Bilibili 发布的翻译模型家族，基于 Qwen3.5 构建，覆盖文本、图像、语音三类模态：文本模型支持 150 种语言并遵循术语、格式等翻译指令；Omni 版本提供中英语音识别与双向语音到文本翻译；另有音节受控配音（Index-Homura）与长文档翻译（Index-NativeLong）分支。提供 2B/9B/35BA3B 三种规模，权重发布在 Hugging Face 与 ModelScope，并提供 GGUF、FP8、NVFP4 量化版本，以及免费在线 API 和在线 Demo。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 文本翻译覆盖 150 种语言并遵循翻译指令
-- 原生图像翻译（内置视觉编码器，零 OCR 依赖）
-- 语音转字幕（S2TT）与音色克隆配音（S2ST）
-- 发布 GGUF/FP8/FP4 量化版并提供免费 OpenAI 兼容 API
+- 文本翻译覆盖 150 种语言并支持翻译指令遵循
+- Omni 版本支持图像翻译、中英 ASR 与中英语音到文本翻译
+- 提供 GGUF（llama.cpp）、FP8/NVFP4（vLLM）量化版本
+- 提供 OpenAI 兼容的免费在线 API 与零依赖调用脚本 call_api.py
 
 ## 适用场景
 
-- 多语言长文档翻译并保持术语一致
-- 为视频生成字幕或跨语言音色克隆配音
-- 图片内文字的端到端翻译
-- 通过免费 API 快速接入翻译能力
+- 长文档与术语一致性要求的多语言翻译
+- 语音转字幕与跨语言克隆配音
+- 图片翻译且需保留版式、不依赖外部 OCR
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3:  Index-Translate
-> L4:  A Multilingual, Multimodal Translation Model Family Multimodal Translation (Vision & Audio), Controlled Dubbing, an
+> L82: Index-Translate is a family of multilingual, multimodal translation models built on Qwen3.5. The text models cover 
+> L84: - **Index-Translate (Text & Multimodal Vision)**: Covers 150 languages for text translation, with native support fo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a119823b3766` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `50d32419a0c3` · [字段定义](../../DATASET.md)*

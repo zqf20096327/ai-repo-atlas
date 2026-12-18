@@ -1,6 +1,6 @@
 # Ishabdullah/Aigentik-CLI
 
-⭐ 16 · JavaScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Ishabdullah/Aigentik-CLI) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Ishabdullah/Aigentik-CLI) · 个人维护
 
 **跑在手机/迷你主机上的本地邮件 AI 助理，自动回复 Gmail**
 

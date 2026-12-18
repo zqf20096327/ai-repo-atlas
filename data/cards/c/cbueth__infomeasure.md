@@ -1,6 +1,6 @@
 # cbueth/infomeasure
 
-⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/cbueth/infomeasure) · [官网](https://infomeasure.org/) · 组织维护
+⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/cbueth/infomeasure) · [官网](https://infomeasure.org/) · 组织维护
 
 **面向研究者计算熵、互信息、传递熵等信息度量的 Python 包**
 

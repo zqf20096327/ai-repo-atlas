@@ -1,6 +1,6 @@
 # stilla-maris/dsh-quote-ask
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stilla-maris/dsh-quote-ask) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH Desktop 的引用提问插件：选中文本开临时侧聊提问**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Armorys/MEIS
 
-⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Armorys/MEIS) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Armorys/MEIS) · 个人维护 · 中文 README
 
 **给 AI Agent 的本地优先记忆与技能进化层**
 

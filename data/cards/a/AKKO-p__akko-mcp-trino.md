@@ -1,6 +1,6 @@
 # AKKO-p/akko-mcp-trino
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AKKO-p/akko-mcp-trino) · [官网](https://akko-ai.com) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AKKO-p/akko-mcp-trino) · [官网](https://akko-ai.com) · 组织维护
 
 **给 AI agent 提供只读、按用户身份受控访问 Trino 的 MCP 服务器**
 

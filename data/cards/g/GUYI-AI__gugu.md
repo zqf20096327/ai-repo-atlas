@@ -1,10 +1,10 @@
 # GUYI-AI/gugu
 
-⭐ 506 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
+⭐ 510 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
 
-**连接 agent 与团队成员的桌面/安卓协作客户端**
+**团队与数字员工的协作工作区：本机运行 agent 并共享任务文件**
 
-gugu 是一个桌面与 Android 客户端，用户在自己的机器上运行 Claude Code、Codex 等 agent，并在共享群组与文件中与他人协作。功能包括聊天/文件/App 并排的工作区分屏、群组共享文件夹与文件实时交付、个人助理提醒与日程、按任务选择引擎与模型（内置模型/API key/自有 Claude Code 与 Codex 登录）、主 agent 派生子 agent 的项目树、MCP 服务器与应用市场（开源 App 经审核上架）、SSH 或远程隧道添加机器。后端依赖 gugu-supabase 提供账号、消息、同步与权限。
+桌面与 Android 客户端，用户在自己的机器上运行 Claude Code、Codex 等 agent，并在群组中与 agent 及其他成员协作：聊天、文件与应用并排显示，每个群组带共享文件夹且 agent 编辑实时落入打开的文件；支持按任务选择引擎与模型（gugu 模型、API key 或自有 Claude Code/Codex 登录）、主 agent 派生子 agent 的协作树、从市场安装带工具与 Skills 的 App、在库中添加 MCP 服务器，以及通过 SSH 或远程隧道把 agent 接到其他机器。安装方式为下载发布包，另提供自托管仓库与社区配置指南。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ gugu 是一个桌面与 Android 客户端，用户在自己的机器上运行 Cl
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在共享群组中运行 Claude Code/Codex 等 agent 并与多人协作
-- 主 agent 派生按职能命名的子 agent，项目树展示分工
-- 应用市场中的开源 App 为 agent 提供工具与 Skills，支持 MCP 服务器接入
+- 聊天、文件、App 并排工作区，支持拖拽分屏
+- agent 编辑实时同步到群组共享文件夹中打开的文件
 - 按任务选择引擎与模型：内置模型、API key 或自有 Claude Code/Codex 登录
+- 市场安装 App（含 MCP 服务器与 Skills 管理），支持 SSH/远程隧道接入机器
 
 ## 适用场景
 
-- 让 agent 与团队成员在同一群组中交接工作、共享上下文
-- 通过群组文件夹让 agent 直接编辑我正在打开的文档
-- 用主 agent 拆解大任务并追踪各子 agent 的产出
-- 通过 SSH/远程隧道把 agent 接到自己的服务器上运行
+- 与同事在同一群组中协作管理多个 agent 的任务与产出
+- 让 agent 直接编辑共享文档并在聊天中跟进结果
+- 在本地或远程服务器上运行 Claude Code/Codex 处理开发任务
+- 在聊天中让 agent 对 CSV/表格/SQLite 文件生成图表
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`编码 Agent` `AI 助手` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15: gugu is a desktop and Android client. You run Claude Code, Codex and other agents on your own machines, and work wi
-> L46:  07 · MCP and Skills <a href="https://github.com/GUYI-AI/gugu/releases/download/assets-2/gugu-readme-card-tools-en-
-> L49:  </a> Add MCP servers in the library. Installed Apps bring their own tools and Skills for agents.
+> L17: gugu is a desktop and Android client. You run Claude Code, Codex and other agents on your own machines, and work wi
+> L5: Gugu is the intelligent workspace for teams and digital employees.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b276ec1c489f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `22f8702e3201` · [字段定义](../../DATASET.md)*

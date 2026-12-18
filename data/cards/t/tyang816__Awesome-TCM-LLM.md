@@ -1,6 +1,6 @@
 # tyang816/Awesome-TCM-LLM
 
-⭐ 160 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tyang816/Awesome-TCM-LLM) · 个人维护 · 中文 README
+⭐ 160 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tyang816/Awesome-TCM-LLM) · 个人维护 · 中文 README
 
 **中医大模型/数据/论文/专利/导师资源合集清单**
 

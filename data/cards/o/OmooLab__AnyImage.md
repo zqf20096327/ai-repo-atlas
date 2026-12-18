@@ -1,6 +1,6 @@
 # OmooLab/AnyImage
 
-⭐ 411 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/OmooLab/AnyImage) · [官网](https://docs.omoolab.xyz/anyimage/latest/) · 组织维护 · 中文 README
+⭐ 413 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/OmooLab/AnyImage) · [官网](https://docs.omoolab.xyz/anyimage/latest/) · 组织维护 · 中文 README
 
 **Blender 图像创作扩展：贴图、参考图建模、场景搭建**
 

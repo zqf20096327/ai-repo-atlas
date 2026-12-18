@@ -1,6 +1,6 @@
 # suwuee/atlas
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/suwuee/atlas) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/suwuee/atlas) · 个人维护 · 中文 README
 
 **为开发者与 AI agent 提供架构文档编写与同步的技能包**
 

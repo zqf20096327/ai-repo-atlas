@@ -1,6 +1,6 @@
 # awslabs/unified-kg-rag-on-aws
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护
 
 **给团队的 AWS 知识图谱 RAG 框架：一个索引跑四种方法**
 

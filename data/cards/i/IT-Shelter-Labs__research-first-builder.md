@@ -1,6 +1,6 @@
 # IT-Shelter-Labs/research-first-builder
 
-⭐ 18 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/IT-Shelter-Labs/research-first-builder) · [官网](https://t.me/+ihTcvubt-_BhZTQ6) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/IT-Shelter-Labs/research-first-builder) · [官网](https://t.me/+ihTcvubt-_BhZTQ6) · 组织维护
 
 **让编码 agent 基于真实来源论证架构后再构建的技能**
 

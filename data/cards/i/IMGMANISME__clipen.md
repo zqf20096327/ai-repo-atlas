@@ -1,6 +1,6 @@
 # IMGMANISME/clipen
 
-⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/IMGMANISME/clipen) · [官网](https://www.npmjs.com/package/@clipen/clipen-cli) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/IMGMANISME/clipen) · [官网](https://www.npmjs.com/package/@clipen/clipen-cli) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex 在 Mac 本机剪辑视频，支持时间线审片注记**
 

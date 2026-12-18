@@ -1,6 +1,6 @@
 # fkonovalov/rdrr
 
-⭐ 197 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/fkonovalov/rdrr) · [官网](https://rdrr.app) · 个人维护
+⭐ 196 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/fkonovalov/rdrr) · [官网](https://rdrr.app) · 个人维护
 
 **把网页转为干净 Markdown 供 AI agent 阅读的 CLI/库/MCP 服务器**
 

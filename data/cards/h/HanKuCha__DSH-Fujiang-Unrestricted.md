@@ -1,6 +1,6 @@
 # HanKuCha/DSH-Fujiang-Unrestricted
 
-⭐ 50 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HanKuCha/DSH-Fujiang-Unrestricted) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HanKuCha/DSH-Fujiang-Unrestricted) · 个人维护 · 中文 README
 
 **DSH Desktop 的富江人格预设一键安装器**
 

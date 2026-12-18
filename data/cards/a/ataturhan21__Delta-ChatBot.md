@@ -1,6 +1,6 @@
 # ataturhan21/Delta-ChatBot
 
-⭐ 24 · Python · 推送 2026-12-15 · [GitHub](https://github.com/ataturhan21/Delta-ChatBot) · 个人维护
+⭐ 24 · Python · 推送 2026-12-18 · [GitHub](https://github.com/ataturhan21/Delta-ChatBot) · 个人维护
 
 **基于 Streamlit 的本地 PDF/文本文档问答聊天机器人**
 

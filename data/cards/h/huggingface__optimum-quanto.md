@@ -1,6 +1,6 @@
 # huggingface/optimum-quanto
 
-⭐ 1,058 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/optimum-quanto) · 组织维护
+⭐ 1,059 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/optimum-quanto) · 组织维护
 
 **为 PyTorch/Hugging Face 模型提供量化后端的 Python 库**
 

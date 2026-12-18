@@ -1,6 +1,6 @@
 # MrFadiAi/kino-seedance-studio
 
-⭐ 13 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/MrFadiAi/kino-seedance-studio) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/MrFadiAi/kino-seedance-studio) · 个人维护
 
 **自托管 AI 电影工作室：导演 Agent 生成视频并剪辑导出**
 

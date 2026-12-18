@@ -1,6 +1,6 @@
 # openbotx/openbotx
 
-⭐ 104 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/openbotx/openbotx) · [官网](https://openbotx.ai) · 个人维护
+⭐ 105 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/openbotx/openbotx) · [官网](https://openbotx.ai) · 个人维护
 
 **浏览器内编排 AI agent 的开源平台，一条命令启动**
 

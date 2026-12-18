@@ -1,6 +1,6 @@
 # guoliang1114-boop/AriaAI
 
-⭐ 41 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/guoliang1114-boop/AriaAI) · [官网](https://aria.d2cgo.co/) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guoliang1114-boop/AriaAI) · [官网](https://aria.d2cgo.co/) · 个人维护 · 中文 README
 
 **面向专业知识工作的开源 Agentic 工作区，含项目/客户记忆与技能工作流**
 

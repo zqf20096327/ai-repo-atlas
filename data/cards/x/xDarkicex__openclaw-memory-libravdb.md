@@ -1,6 +1,6 @@
 # xDarkicex/openclaw-memory-libravdb
 
-⭐ 10 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/xDarkicex/openclaw-memory-libravdb) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/xDarkicex/openclaw-memory-libravdb) · 个人维护
 
 **为 OpenClaw 提供本地持久记忆内核与上下文生命周期管理**
 

@@ -1,17 +1,17 @@
 # RustXNG/RustXNG
 
-⭐ 1,011 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/RustXNG/RustXNG) · 个人维护
+⭐ 1,029 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 组织维护
 
-**自托管元搜索引擎：为 AI agent 提供检索与页面抓取**
+**面向 AI agent 的自托管元搜索与网页抓取服务**
 
-基于 SearXNG 设计、以 Rust 编写的自托管元搜索引擎，聚合多个外部搜索源的结果，不维护网络级索引（可经 rustxng-index 建本地索引并导入 Wikipedia dump）。通过 JSON API 与内置 MCP 服务器向 AI agent 暴露 search、read_page、scrape_page 三个只读工具，另有 /scrape、/crawl、/map、/extract 等面向 agent 的端点。分 standard/full/clean 三种 provider 配置，页面抓取遵守 robots.txt 并过滤非公网地址。发布 Linux/macOS/Windows 二进制，也可用 Cargo 或 Docker 安装；PDF 提取需 Poppler，JS 渲染页需可选 Firefox 渲染器。
+以 Rust 编写的单二进制元搜索与网页内容抽取基础设施：将多个搜索源结果合并为统一排序列表，并通过 /scrape、/crawl、/map、/extract 端点将页面转为 Markdown、链接、记录与元数据。同时提供 HTTP JSON API 与只读 MCP 工具（search/read_page/scrape_page），支持 Tantivy 本地索引与 Wikipedia dump 导入。默认绑定回环地址、遵守 robots.txt，提供 standard/clean/full 三种搜索档位配置。基于 SearXNG 的设计与引擎行为构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- MCP 服务器提供 search/read_page/scrape_page 三个只读工具
-- JSON API 支持 CSV/RSS/HTML 输出及 /scrape、/crawl、/map、/extract 端点
-- standard/clean/full 三种搜索配置，standard 为 35 个免密钥条目
-- 抓取检查非公网地址并遵循 robots.txt（RFC 9309）
+- 多源结果合并为统一排序列表，含每引擎状态与挂起报告
+- 提供 HTTP 与 MCP（stdio/Streamable HTTP）两种接口，只读 search/read_page/scrape_page 工具
+- Tantivy 本地索引支持无外部请求的离线搜索（clean 档位）
+- 隐私机制：回环绑定、无外呼、遵守 robots.txt（RFC 9309）、公网地址检查
 
 ## 适用场景
 
-- 给 AI agent 接入自托管的网络检索与页面阅读工具
-- 在本地用 clean 配置只搜索自建索引与 Wikipedia dump
-- 为 RAG 流程抓取页面正文并提取结构化记录
+- 为 AI agent 提供带 MCP 接口的搜索与网页读取工具
+- 自托管搜索服务并将网页内容转为结构化文本用于 RAG
+- 仅依赖本地爬取索引与 Wikipedia dump 做离线搜索
 
 ## 场景标签
 
-`RAG` `语义搜索` `网页抓取` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: RustXNG is a self-hosted metasearch engine written in Rust, based on SearXNG. It combines results from external sear
-> L39: ## Use from an AI agent
-> L43: Start the built-in MCP server:
+> L11: RustXNG merges results from independent search providers into one ranked list, then fetches and extracts page conte
+> L20: |MCP|Read-only `search`, `read_page` and `scrape_page` tools over stdio or Streamable HTTP.|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d2b56106d31e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b399a23ca034` · [字段定义](../../DATASET.md)*

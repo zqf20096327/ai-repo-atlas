@@ -1,6 +1,6 @@
 # paname-lib/paname
 
-⭐ 78 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护 · 中文 README
+⭐ 78 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护 · 中文 README
 
 **隐私审计库：评估 AI 模型对训练数据的记忆与泄露**
 

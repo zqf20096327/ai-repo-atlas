@@ -1,6 +1,6 @@
 # debatelab/argunauts-starter
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/debatelab/argunauts-starter) · 组织维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/debatelab/argunauts-starter) · 组织维护
 
 **用 AI agents 分析文本论证结构的多智能体项目模板**
 

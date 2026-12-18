@@ -1,6 +1,6 @@
 # lowcache/mcp-box
 
-⭐ 16 · Go · MIT · 推送 2026-11-06 · [GitHub](https://github.com/lowcache/mcp-box) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lowcache/mcp-box) · 个人维护
 
 **用 Docker 沙箱隔离运行 MCP server 的 Go CLI 工具**
 

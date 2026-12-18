@@ -1,6 +1,6 @@
 # victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide
 
-⭐ 5 · 推送 2026-12-17 · [GitHub](https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 13 · 推送 2026-12-17 · [GitHub](https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手用 USDT 开美国虚拟卡支付 AI 订阅的教程**
 

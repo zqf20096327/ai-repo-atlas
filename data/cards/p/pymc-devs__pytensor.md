@@ -1,17 +1,17 @@
 # pymc-devs/pytensor
 
-⭐ 659 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/pymc-devs/pytensor) · [官网](https://pytensor.readthedocs.io) · 组织维护
+⭐ 659 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/pymc-devs/pytensor) · [官网](https://pytensor.readthedocs.io) · 组织维护
 
-**多维数组数学表达式的定义、优化与求值 Python 库**
+**多维数组数学表达式的定义、优化与编译求值库**
 
-Python 库，用于定义、优化并求值涉及多维数组的数学表达式：以符号变量构建计算图，通过 pytensor.function 编译为可调用对象，编译时移除冗余运算并将点积等替换为 BLAS 函数。维护静态计算图并支持原地修改以做优化，可经 C、JAX、Numba 编译。它是 PyMC 的计算后端，由 Aesara（Theano 的分支）fork 而来。提供 pip/conda-forge/GitHub 安装方式。
+纯 Python 的可扩展计算图框架：以符号方式声明数学表达式，自动求导（pytensor.grad），在编译时对图做优化（删除冗余运算、替换为 BLAS 等高效实现），并提供 C、JAX、Numba 三种编译后端的图转译框架。与 PyTorch/TensorFlow 不同，其静态图可就地修改以支持高级优化。作为 PyMC 的计算后端，服务概率编程与统计计算场景，通过 pip/conda 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | BSD-3-Clause |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@ Python 库，用于定义、优化并求值涉及多维数组的数学表达式�
 
 ## 能力要点
 
-- 符号计算图定义与自动求梯度
-- 编译时图优化：去除冗余运算、替换为 BLAS 函数
-- 支持经 C、JAX、Numba 的图编译
-- 作为 PyMC 的计算后端
+- 可扩展符号计算图框架，支持自定义算子与图优化
+- 图转译框架：C / JAX / Numba 三种编译路径
+- 静态图可就地修改，支持高级优化
+- 自动求导与 BLAS 替换等编译期优化
 
 ## 适用场景
 
-- 为贝叶斯建模框架提供底层张量计算与求值
-- 构建并优化多维数组符号表达式
-- 用不同后端（C/JAX/Numba）编译同一计算图
+- 为贝叶斯推断模型提供高效计算后端
+- 定义并编译涉及多维数组的数学表达式
+- 对科学计算图做自动求导与性能优化
 
 ## 场景标签
 
- · 领域:科学计算/机器学习库
+ · 领域:科学计算/统计计算基础设施
 
 ## 证据(README 行号)
 
 > L8: |Project Name| is a Python library that allows one to define, optimize, and
 > L10: It provides the computational backend for `PyMC <https://github.com/pymc-devs/pymc>`__.
-> L16: - Implements an extensible graph transpilation framework that currently provides
+> L15: - Extensible graph framework suitable for rapid development of custom operators and symbolic optimizations
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b3529414a347` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `79af66bcf650` · [字段定义](../../DATASET.md)*

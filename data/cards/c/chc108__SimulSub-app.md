@@ -1,6 +1,6 @@
 # chc108/SimulSub-app
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/chc108/SimulSub-app) · [官网](https://chc108.github.io/SimulSub-app/) · 个人维护 · 中文 README
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chc108/SimulSub-app) · [官网](https://chc108.github.io/SimulSub-app/) · 个人维护 · 中文 README
 
 **Mac 即时翻译字幕应用：撷取系统音频，为直播与课程生成译文字幕**
 

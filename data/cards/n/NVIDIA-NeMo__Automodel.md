@@ -1,10 +1,10 @@
 # NVIDIA-NeMo/Automodel
 
-⭐ 1,165 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
+⭐ 1,167 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
 
-**基于 PyTorch 分布式的 LLM/VLM 微调训练库，原生支持 Hugging Face 模型**
+**LLM/VLM 的 PyTorch 分布式微调训练库**
 
-NVIDIA 维护的 PyTorch 原生分布式训练库，面向 LLM 与 VLM 的微调场景：支持全参数 SFT、LoRA/PEFT、预训练、128K 长上下文打包序列、专家并行（EP）、流水线并行（PP）、上下文并行（CP）与 FSDP2，并提供 SFT/LoRA recipe、模型覆盖页与评估教程；包含 speculative decoding drafter 训练与 REINFORCE-Zero 类 RL 训练一致性支持。面向需要微调大模型的开发者与科研人员。
+NeMo AutoModel 是面向 LLM 与 VLM 的 PyTorch 分布式训练库，宣称原生分布式并提供对 Hugging Face 模型的开箱即用支持。README 的 News 区持续记录新增模型的微调支持：覆盖稠密与 MoE 架构的 SFT、LoRA/PEFT、文本生成与文生图模型，以及专家/流水线/上下文并行、128K 打包长序列、推测解码 drafter 训练（EAGLE/DFlash）等能力，每条记录附对应 recipe 与模型覆盖页。Python 3.11+，项目由 NVIDIA 维护并接受社区贡献。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ NVIDIA 维护的 PyTorch 原生分布式训练库，面向 LLM 与 VLM 的微调
 
 ## 能力要点
 
-- 支持 SFT、LoRA、全参数微调与预训练 recipe
-- 支持专家/流水线/上下文并行与 FSDP2、打包长上下文序列
-- 支持 EAGLE/DFlash 等 speculative decoding drafter 端到端训练
-- 覆盖文本、视觉语言、图像生成与全模态（文本·图像·音频）模型
+- 支持稠密与 MoE 模型的 SFT 与 LoRA 微调
+- 提供专家并行、流水线并行、上下文并行（FSDP2）
+- 支持 128K/256K 打包长序列训练
+- 支持推测解码 drafter 的端到端训练与导出
 
 ## 适用场景
 
-- 在自己数据上微调 LLM/VLM（SFT 或 LoRA）
-- 多节点 GPU 集群上做大规模 MoE 模型微调
-- 长上下文（128K/256K）打包序列训练
-- 训练 speculative decoding 的 drafter 模型
+- 在自己准备的模型上做全参数或 LoRA 微调
+- 按官方 recipe 在多 GPU/多节点上跑长上下文打包训练
+- 为 RL 训练保持训练与推理 logprob 一致（REINFORCE-Zero 场景）
 
 ## 场景标签
 
-`微调` `模型训练` · 领域:训练与推理
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L1: # 🚀 NeMo AutoModel
 > L9: 📖 Documentation • 🔥 Ready-to-Use Recipes • 💡 Examples • Model Coverage • Performance • 🤝 Contributing
-> L19: - [11/04/2026]**REINFORCE-Zero** We added a train-inference consistency skill: the trainer calls the rollout engine
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7aa95ec37d1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `551b161d8ae5` · [字段定义](../../DATASET.md)*

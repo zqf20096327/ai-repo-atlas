@@ -1,6 +1,6 @@
 # waybarrios/dgx-spark-finetune-llm
 
-⭐ 22 · Python · MIT · 推送 2025-12-22 · [GitHub](https://github.com/waybarrios/dgx-spark-finetune-llm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 DGX Spark/Blackwell 上用 LoRA+NVFP4/MXFP8 微调 LLM 的训练流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

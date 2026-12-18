@@ -1,6 +1,6 @@
 # Alekla0126/alchemist-coder
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Alekla0126/alchemist-coder) · [官网](https://coder.alekla.com) · 组织维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Alekla0126/alchemist-coder) · [官网](https://coder.alekla.com) · 组织维护
 
 **管理 Claude Code/Codex 等 coding agent 的桌面客户端**
 

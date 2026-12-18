@@ -1,6 +1,6 @@
 # microsoft/TimeCraft
 
-⭐ 1,101 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/TimeCraft) · 组织维护
+⭐ 1,101 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/TimeCraft) · 组织维护
 
 **面向真实应用的扩散模型时间序列生成框架**
 

@@ -1,6 +1,6 @@
 # worldbank/pcn
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-07-07 · [GitHub](https://github.com/worldbank/pcn) · [官网](https://worldbank.github.io/pcn/) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-07-07 · [GitHub](https://github.com/worldbank/pcn) · [官网](https://worldbank.github.io/pcn/) · 组织维护
 
 **给 LLM 应用提供数字保真核验的渲染层协议库**
 

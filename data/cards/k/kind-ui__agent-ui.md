@@ -1,6 +1,6 @@
 # kind-ui/agent-ui
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kind-ui/agent-ui) · [官网](https://kindui.dev/docs/agent-ui/) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kind-ui/agent-ui) · [官网](https://kindui.dev/docs/agent-ui/) · 组织维护
 
 **面向 React/Web Components 的 agent 界面组件库**
 

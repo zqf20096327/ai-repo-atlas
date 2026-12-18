@@ -1,6 +1,6 @@
 # grepleaks/grepleaks
 
-⭐ 44 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/grepleaks/grepleaks) · [官网](https://grepleaks.com) · 个人维护
+⭐ 45 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/grepleaks/grepleaks) · [官网](https://grepleaks.com) · 个人维护
 
 **终端里的 AI 渗透测试 agent，面向授权安全测试**
 

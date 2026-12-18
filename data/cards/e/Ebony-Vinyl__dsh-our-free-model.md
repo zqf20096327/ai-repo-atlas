@@ -1,6 +1,6 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 99,326 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
+⭐ 99,666 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
 
 **DSH 免费模型插件/本地网关：免 Key 接入多家模型**
 

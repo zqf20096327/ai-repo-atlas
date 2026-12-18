@@ -1,6 +1,6 @@
 # lightly-ai/lightly-studio
 
-⭐ 917 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lightly-ai/lightly-studio) · [官网](https://docs.lightly.ai/studio/) · 组织维护
+⭐ 918 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lightly-ai/lightly-studio) · [官网](https://docs.lightly.ai/studio/) · 组织维护
 
 **面向多模态 ML 团队的图像数据管理与标注平台**
 

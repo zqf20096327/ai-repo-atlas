@@ -1,6 +1,6 @@
 # makerjackie/the-big-one
 
-⭐ 19 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/makerjackie/the-big-one) · [官网](https://makerjackie.com) · 个人维护 · 中文 README
+⭐ 20 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/makerjackie/the-big-one) · [官网](https://makerjackie.com) · 个人维护 · 中文 README
 
 **由 Claude 编写代码生成的 39 秒动画短片（单 HTML 文件）**
 

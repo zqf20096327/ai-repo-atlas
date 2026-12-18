@@ -1,6 +1,6 @@
 # nanless/audio-research-workbench
 
-⭐ 53 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nanless/audio-research-workbench) · [官网](https://nanless.github.io/audio-research-portal/) · 个人维护 · 中文 README
+⭐ 53 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nanless/audio-research-workbench) · [官网](https://nanless.github.io/audio-research-portal/) · 个人维护 · 中文 README
 
 **面向语音/音频/音乐 AI 研究者的论文日更与中文精读生产引擎**
 

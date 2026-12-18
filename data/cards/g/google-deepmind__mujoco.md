@@ -1,6 +1,6 @@
 # google-deepmind/mujoco
 
-⭐ 19,059 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/google-deepmind/mujoco) · [官网](https://mujoco.org) · 组织维护
+⭐ 19,079 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/mujoco) · [官网](https://mujoco.org) · 组织维护
 
 **面向机器人与机器学习研究者的通用物理仿真引擎**
 

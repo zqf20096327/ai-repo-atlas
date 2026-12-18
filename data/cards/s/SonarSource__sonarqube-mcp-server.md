@@ -1,10 +1,10 @@
 # SonarSource/sonarqube-mcp-server
 
-⭐ 703 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
+⭐ 703 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
 
-**给 AI agent 接入 SonarQube 代码质量与安全数据的 MCP 服务器**
+**让 AI agent 接入 SonarQube 代码质量与安全数据的 MCP 服务器**
 
-SonarSource 官方发布的 Model Context Protocol 服务器，将 SonarQube Server 或 Cloud 的代码质量与安全信息接入各类 AI agent 客户端，并支持在 agent 上下文中直接分析代码片段。运行方式为 OCI 容器镜像（sonarsource/sonarqube-mcp），通过环境变量传入 SonarQube token、组织键与 URL；README 给出 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、GitHub Copilot、Kiro、VS Code、Windsurf、Zed 等客户端的逐步配置说明，并提供交互式配置生成器；token 管理章节强调不硬编码、不入版本控制。
+SonarSource 官方的 Model Context Protocol 服务器，将 AI agent 客户端连接到 SonarQube Server 或 Cloud，供 agent 在上下文中获取代码质量与安全信息，并支持直接分析代码片段。以容器镜像分发（支持版本固定与跟随 SonarQube Server 版本的标签），提供交互式配置生成器，并为 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、GitHub Copilot、Kiro、VS Code、Windsurf、Zed 等客户端给出逐个配置说明；使用需提供 SonarQube 用户令牌，README 强调令牌的安全保管实践。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SonarSource 官方发布的 Model Context Protocol 服务器，将 SonarQube Ser
 
 ## 能力要点
 
-- 官方 MCP 服务器，连接 SonarQube Server 与 Cloud
+- 官方 MCP 服务器，连接 SonarQube Server 或 Cloud
 - 支持在 agent 上下文中直接分析代码片段
-- 提供 10 余个 AI 客户端的逐步安装配置
-- 配置生成器一键产出客户端配置
+- 提供交互式配置生成器与多种 AI 客户端的配置示例
+- 容器镜像支持版本固定与 SonarQube Server 对齐标签
 
 ## 适用场景
 
-- 在 AI 编码助手中查询项目的质量门与安全告警
-- 让 agent 在对话中分析代码片段的问题
+- 在 Cursor、VS Code 等 AI 编程客户端中查询代码质量问题
 - 在 GitHub Copilot coding agent 的 CI/CD 流程中接入 SonarQube
+- 让 AI agent 基于代码质量与安全数据进行修复建议
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `7745a0637867` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b25149650b6a` · [字段定义](../../DATASET.md)*

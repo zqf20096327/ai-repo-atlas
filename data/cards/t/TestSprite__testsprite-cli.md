@@ -1,6 +1,6 @@
 # TestSprite/testsprite-cli
 
-⭐ 5,207 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/TestSprite/testsprite-cli) · [官网](https://www.testsprite.com) · 组织维护
+⭐ 5,209 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/TestSprite/testsprite-cli) · [官网](https://www.testsprite.com) · 组织维护
 
 **给编码 agent 与开发者做自动化测试的官方 CLI**
 

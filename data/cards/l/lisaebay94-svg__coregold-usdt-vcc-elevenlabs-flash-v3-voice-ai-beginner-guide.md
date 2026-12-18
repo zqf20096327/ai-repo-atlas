@@ -1,6 +1,6 @@
 # lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide
 
-⭐ 4 · 推送 2026-12-17 · [GitHub](https://github.com/lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 12 · 推送 2026-12-17 · [GitHub](https://github.com/lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向创作者的教程：用 CoreGold 虚拟卡支付 AI 配音订阅费用**
 

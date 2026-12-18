@@ -1,10 +1,10 @@
 # kaishi00/hermes-conduit
 
-⭐ 864 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
+⭐ 883 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
 
-**自托管 Hermes Agent 的原生 iOS/iPadOS/Watch 客户端**
+**连接自托管 Hermes Agent 的原生 iOS/Apple Watch 客户端**
 
-Conduit 是面向自托管 Hermes Agent 的原生 SwiftUI 客户端，覆盖 iPhone、iPad、Apple Watch，另有 Mac/Windows/Linux 桌面版本。用户登录自己运行的 Hermes dashboard，跨设备共享会话、机器人、工具与定时任务（同一数据库）。功能包括流式 Markdown/代码/数学/Mermaid 渲染、diff 与富卡片、文件浏览与 Artifacts、Gemini/Qwen/GPT/Grok/本地多路 Live 语音通话、CallKit 来电与 CarPlay。App 通过 App Store 与 TestFlight 分发；通知、实时语音等手机功能需在主机安装免费的 Hermes Conduit Notifier 插件。
+为运行在自有主机上的 Hermes Agent 提供原生 iPhone、iPad 与 Apple Watch 客户端：登录用户自建的 Hermes dashboard，与桌面端共享同一会话、bot、任务与数据库。聊天支持流式回复、Markdown/Mermaid/数学渲染、工具调用步骤展示、diff 审核卡片、文件附件与文件夹浏览；语音部分提供 Gemini Live、Qwen Live、GPT-Live、Grok Live 及本地语音服务器五种实时通话通道，支持 CallKit 呼入、CarPlay、Siri 与桌面端配套应用。基础功能无需插件，通知与语音通话等需在主机安装免费的 Notifier 插件。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Conduit 是面向自托管 Hermes Agent 的原生 SwiftUI 客户端，覆盖 iPh
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 SwiftUI 客户端覆盖 iPhone/iPad/Apple Watch 与桌面端，跨设备同步同一 dashboard 会话
-- 支持 Gemini Live、Qwen Live、GPT-Live、Grok Live 与本地语音服务器多种实时语音通道
-- 聊天内渲染 Mermaid、diff 卡片、交互式 HTML 页面与 Live Pages
-- 支持任务看板、Artifacts 文件浏览、CallKit 来电与 CarPlay
+- 多通道实时语音通话：Gemini Live、Qwen Live、GPT-Live、Grok Live 或自建语音服务器
+- 通过 CallKit/Siri/CarPlay 在手机与手表上呼入与拨出 agent
+- 聊天内渲染 diff 审核、HTML 页面、Live Pages 与任务看板
+- 与桌面端及自建 dashboard 共享同一会话数据库
 
 ## 适用场景
 
-- 在手机和手表上与自托管的 Hermes Agent 实时语音对话
-- 在外出时审批或查看 agent 的文件改动与任务进度
-- 在 CarPlay 或锁屏状态下继续与 agent 的通话
+- 在外出时用手机或手表与自托管 Hermes Agent 实时语音对话
+- 在通勤路上通过 CarPlay 听取 agent 的收件箱报告并逐条处理
+- 在手机上审批 agent 提交的代码 diff 或配置变更
+- 在手表上接收任务完成通知并批准命令
 
 ## 场景标签
 
-`语音 Agent` `聊天机器人` · 领域:对话与助手
+`语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6: A native iPhone, iPad and Apple Watch app for Hermes Agent. Free, no ads, no tracking.
 > L32: Conduit is a touch-first app for your own Hermes agent on iPhone, iPad and Apple Watch, with CarPlay, widgets and L
-> L34: The app works with any Hermes dashboard on its own. The free Hermes Conduit Notifier plugin on your host adds notif
+> L56: - Live voice calls with Gemini Live, Qwen Live, GPT-Live (ChatGPT subscription or API key), Grok Live, or Local Liv
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `93e2c963fd60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `b6b4eb6da346` · [字段定义](../../DATASET.md)*

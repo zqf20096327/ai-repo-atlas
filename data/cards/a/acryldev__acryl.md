@@ -1,10 +1,10 @@
 # acryldev/acryl
 
-⭐ 557 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/acryldev/acryl) · [官网](https://acryl.dev) · 组织维护
+⭐ 658 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/acryldev/acryl) · [官网](https://acryl.dev) · 组织维护
 
-**让用户用编程 agent 构建插件的 agentic 应用平台**
+**插件化构建 agentic 应用的开源平台与框架**
 
-ACRYL 是构建 agentic 应用的开放平台与框架：应用由 Cordis 插件拼装，每个应用内置 agent，终端用户用自然语言驱动 agent（内置聊天、Claude Code、Codex、Pi）在运行中的应用内增改功能。核心模型由 App、Host、Plugin、Surface、Driver 五个概念组成，用户改动以 Blend 形式作为可版本化层保存、回滚并分享到 GitHub 与商店。应用可运行于桌面（Electron）、Web、CLI-TUI，或部署到 WebBoxes 云端。构建需 Node.js 22.19+、npm 与 git。
+ACRYL 提供一个构建 agentic 应用（Blend）的平台与框架：应用由可热替换的 Cordis 插件（UI、数据、服务）组装，内置聊天 agent 及 Claude Code、Codex、Pi 等驱动在应用文件夹内构建应用；用户修改以版本化 Blend 层保存、回滚并分享到 GitHub 与商店。以 acryl CLI 提供，Control Center 可运行于终端、桌面、Web 或 TUI，应用可部署到自有 WebBoxes。开发需 Node.js 22.19+、npm 与 git。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ ACRYL 是构建 agentic 应用的开放平台与框架：应用由 Cordis 插件
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 应用由可热插拔的 Cordis 插件拼装，运行中可安装/更新/卸载并回滚
-- 内置 agent 驱动构建，支持 Claude Code、Codex、Pi 等 ACP/终端驱动接入
-- 用户改动保存为版本化 Blend 层，可分享到商店并随基础版本更新合并
-- 同一应用可运行于桌面、Web、CLI-TUI 并部署至 WebBoxes
+- 应用由可热替换插件组成，每个应用内含可对话操作的 agent
+- 支持 Claude Code、Codex、Pi、ACP 协议 agent 及内置 PTY 终端作为驱动
+- 修改以版本化 Blend 层保存，可回滚、分享至 GitHub 并列入商店
+- 同一应用可作为桌面（Electron）、Web、TUI 运行或部署到 WebBoxes
 
 ## 适用场景
 
-- 向客户提供可自行扩展的产品底座，让用户用对话添加功能
-- 从商店 Blend 生成应用并保留自己的修改层持续迭代
-- 把插件发布为可复用的独立能力供他人应用引用
+- 用插件拼装一个可由用户通过对话持续改造的应用
+- 将应用发布为 Blend 供他人复制并保留其自有修改层
+- 在同一框架下以桌面、Web 或终端形式交付应用
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L45: Build agentic apps from plugins. Start blank, grow with an agent, share what you make. ACRYL is the open platform a
-> L69: 1. **Building blocks, not source code.** Every app is assembled from Cordis plugins: UI, data and actions behind st
-> L100: The reusable building blocks of the platform: the framework (`framework/`: `@acryldev/blends`, `@acryldev/create-b
+> L47: Build agentic apps from plugins. Start blank, grow with an agent, share what you make. ACRYL is the open platform a
+> L71: 1. **Building blocks, not source code.** Every app is assembled from Cordis plugins: UI, data and actions behind st
+> L72: 2. **The agent builds with those blocks.** ACRYL's chat, and Claude Code, Codex or Pi, operate the app through its 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1f68035d89ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7ece9a1abcb3` · [字段定义](../../DATASET.md)*

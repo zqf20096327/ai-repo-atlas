@@ -1,6 +1,6 @@
 # sidiangongyuan/codex-skills-library
 
-⭐ 46 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sidiangongyuan/codex-skills-library) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sidiangongyuan/codex-skills-library) · 个人维护 · 中文 README
 
 **给 Codex 用户的 21 个可安装研究/论文/开发工作流技能库**
 

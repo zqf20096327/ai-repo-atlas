@@ -1,6 +1,6 @@
 # Kuloka/openconstructor
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Kuloka/openconstructor) · [官网](https://openconstructor.pw) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Kuloka/openconstructor) · [官网](https://openconstructor.pw) · 个人维护
 
 **浏览器端 AI 界面搭建器：拖放组件+AI 生成导出 HTML**
 

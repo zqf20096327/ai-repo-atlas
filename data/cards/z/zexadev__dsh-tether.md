@@ -1,6 +1,6 @@
 # zexadev/dsh-tether
 
-⭐ 120 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 组织维护 · 中文 README
+⭐ 121 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 组织维护 · 中文 README
 
 **手机远程使用电脑上的 DSH 编码代理，点对点直连**
 

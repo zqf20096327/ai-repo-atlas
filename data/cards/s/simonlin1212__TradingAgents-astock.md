@@ -1,10 +1,10 @@
 # simonlin1212/TradingAgents-astock
 
-⭐ 4,236 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonlin1212/TradingAgents-astock) · [官网](https://arxiv.org/pdf/2412.20138) · 个人维护 · 中文 README
+⭐ 4,238 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/simonlin1212/TradingAgents-astock) · [官网](https://arxiv.org/pdf/2412.20138) · 个人维护 · 中文 README
 
-**面向A股投资者的多Agent投研分析框架**
+**A股多Agent投研框架：7位分析师辩论生成个股研究报告**
 
-基于 TauricResearch/TradingAgents 深度改造的 A 股多 Agent 投研框架：7 个分析师角色（市场/舆情/新闻/基本面 + A股特化的政策/游资/解禁）产出报告，经 Bull/Bear 辩论与三方风险辩论后给出 Buy/Hold/Sell 信号。数据源全部免费直连（mootdx/东财/新浪/同花顺/腾讯/财联社/百度），东财请求内置节流防封。内置 Streamlit Web UI 与 CLI，支持决策绩效统计。README 声明面向研究与教学，不构成投资建议。每次分析需 30-50 次 LLM 调用，默认按 API Key 计费。
+基于 TradingAgents 深度改造的 A 股投研框架：7 个分析师（市场/舆情/新闻/基本面+政策/游资/解禁）产出报告，经多空辩论与三方风险辩论后输出 Buy/Hold/Sell 信号与 Markdown/PDF 报告。数据层用 mootdx、东财、新浪、腾讯等免费直连源替代美股数据接口，交易规则按 T+1、涨跌停、手数等 A 股约束实现。默认走 API Key 计费，每次分析约 30-50 次 LLM 调用；内置 Streamlit Web UI 与 CLI，另有决策方向正确率统计（声明非回测、非投资建议）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 7 个分析师角色，含政策/游资/解禁 3 个 A 股特化角色
-- 数据源全免费直连：mootdx/东财/新浪/同花顺等，无需 API Key
-- Bull/Bear 辩论 + 三方风险辩论的决策链路，12 阶段 pipeline
-- 决策绩效统计：方向正确率按 alpha 口径判定，含样本量噪音提示
+- 7 个分析师角色含 A 股特化的政策/游资/解禁 3 角色
+- 多免费数据源直连（mootdx/东财/新浪/腾讯等，无需 API Key）
+- Web UI 支持 10 个 LLM 供应商切换与 OpenAI 兼容自定义网关
+- 决策绩效统计：alpha 口径的方向正确率与评级区分度检验
 
 ## 适用场景
 
-- 输入 A 股代码一键生成多空辩论与风控评估的完整研报
-- 用个人 Claude Pro/Max 订阅额度跑部分或全部节点分析
-- 统计历史分析记录的方向正确率与跑赢沪深300占比
-- 给多空辩手配置不同厂商模型以产生真实反驳
+- 输入 A 股代码一键生成多分析师研究报告
+- 给多空辩手配置不同厂商模型以获得真实反驳
+- 统计过往分析判断的方向正确率与跑赢沪深300比例
+- 通过 Docker 或 Streamlit 在本地/服务器部署分析服务
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8:  ⚠️ 本项目是 TradingAgents 论文框架的工程实现与研究复现，面向研究与教学。
-> L84: 所有 7 个 Analyst 的报告会流入后续的 Bull/Bear 辩论和三方风险辩论，确保 A 股特色因素贯穿整条决策链。
-> L197: - **模型自选**：侧边栏支持 10 个 LLM 供应商切换（MiniMax/DeepSeek/Qwen/GLM/OpenAI/Anthropic/Google/xAI/OpenRouter/Ollama），外加 **「Ope
+> L30: **本 Fork 的目标**：把 TradingAgents 的多 Agent 辩论架构真正落地到 A 股，不是简单翻译，而是从数据层、Agent 角色、交易规则三个维度做深度特化。
+> L56: │                    7 Analyst 研报生成                      │
+> L200: - **一键分析**：输入 6 位 A 股代码 + 分析日期 +「数据起始日期」（默认本月第一天，可自定义技术分析回溯区间，支持按月/自定义时段分析），点击「开始分析」
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `463c0a67361d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2f516475b554` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # chgblog/AIHelper
 
-⭐ 38 · C# · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/chgblog/AIHelper) · 个人维护 · 中文 README
+⭐ 38 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chgblog/AIHelper) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 助手：划词/快捷键调用网页大模型处理文本**
 

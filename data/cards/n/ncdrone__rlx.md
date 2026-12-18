@@ -1,6 +1,6 @@
 # ncdrone/rlx
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ncdrone/rlx) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ncdrone/rlx) · 个人维护
 
 **面向 DGX Spark 的 Rust+CUDA 微调与推理引擎**
 

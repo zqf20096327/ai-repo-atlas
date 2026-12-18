@@ -1,6 +1,6 @@
 # TseringYuu/anyviz
 
-⭐ 87 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/TseringYuu/anyviz) · [官网](https://anyviz.aiware.store) · 个人维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TseringYuu/anyviz) · [官网](https://anyviz.aiware.store) · 个人维护 · 中文 README
 
 **为编码 agent 提供数据可视化技能与模板的 npm 包**
 

@@ -1,6 +1,6 @@
 # aning0922/chat2pcb
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aning0922/chat2pcb) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aning0922/chat2pcb) · 个人维护 · 中文 README
 
 **让 AI agent 为嘉立创 EDA 生成可编辑原理图与 PCB 布线**
 

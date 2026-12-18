@@ -1,6 +1,6 @@
 # openyida/openyida
 
-⭐ 238 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 组织维护 · 中文 README
+⭐ 238 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 组织维护 · 中文 README
 
 **给开发者用 AI 编码代理创建宜搭应用的 CLI 桥接工具**
 

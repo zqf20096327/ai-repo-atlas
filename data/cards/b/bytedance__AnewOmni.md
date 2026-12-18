@@ -1,6 +1,6 @@
 # bytedance/AnewOmni
 
-⭐ 116 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/bytedance/AnewOmni) · [官网](https://www.biorxiv.org/content/10.64898/2026.03.12.711044) · 组织维护
+⭐ 117 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/bytedance/AnewOmni) · [官网](https://www.biorxiv.org/content/10.64898/2026.03.12.711044) · 组织维护
 
 **全原子生成模型：面向靶蛋白设计与生成分子/多肽/抗体结合物**
 

@@ -1,6 +1,6 @@
 # walidboulanouar/freefall
 
-⭐ 24,865 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
+⭐ 29,952 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
 
 **macOS/Win/Linux 语音+屏幕操作 agent，任意模型驱动**
 

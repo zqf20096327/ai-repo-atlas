@@ -1,6 +1,6 @@
 # Aeroscience-Computations-Analysis-Lab/underPINN
 
-⭐ 42 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Aeroscience-Computations-Analysis-Lab/underPINN) · [官网](http://docs.underpinn.dev/) · 组织维护
+⭐ 42 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Aeroscience-Computations-Analysis-Lab/underPINN) · [官网](http://docs.underpinn.dev/) · 组织维护
 
 **面向科研的 JAX 物理信息神经网络（PINN）可扩展求解框架**
 

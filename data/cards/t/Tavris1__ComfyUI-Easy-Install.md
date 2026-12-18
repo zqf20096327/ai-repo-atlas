@@ -1,6 +1,6 @@
 # Tavris1/ComfyUI-Easy-Install
 
-⭐ 2,180 · PowerShell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tavris1/ComfyUI-Easy-Install) · 组织维护 · 中文 README
+⭐ 2,186 · PowerShell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tavris1/ComfyUI-Easy-Install) · 组织维护 · 中文 README
 
 **一键安装便携版 ComfyUI 的 Windows 安装与管理工具**
 

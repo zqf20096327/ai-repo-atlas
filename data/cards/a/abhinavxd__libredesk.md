@@ -1,6 +1,6 @@
 # abhinavxd/libredesk
 
-⭐ 5,408 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/abhinavxd/libredesk) · [官网](https://libredesk.io) · 个人维护
+⭐ 5,441 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/abhinavxd/libredesk) · [官网](https://libredesk.io) · 个人维护
 
 **开源自托管客服系统：单二进制提供邮件/在线聊天/WhatsApp 工单**
 

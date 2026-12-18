@@ -1,6 +1,6 @@
 # terence-lim/financial-data-science-notebooks
 
-⭐ 78 · Jupyter Notebook · MIT · 推送 2026-06-20 · [GitHub](https://github.com/terence-lim/financial-data-science-notebooks) · [官网](https://terence-lim.github.io/docs/financial-data-science-notebooks/) · 个人维护
+⭐ 79 · Jupyter Notebook · MIT · 推送 2026-06-20 · [GitHub](https://github.com/terence-lim/financial-data-science-notebooks) · [官网](https://terence-lim.github.io/docs/financial-data-science-notebooks/) · 个人维护
 
 **金融数据科学 Python 笔记本教程：统计、时序、图分析与机器学习示例**
 

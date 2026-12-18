@@ -1,10 +1,10 @@
 # OleksandrChekhovskyi/hax
 
-⭐ 1,090 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/OleksandrChekhovskyi/hax) · [官网](https://usehax.dev) · 个人维护
+⭐ 1,097 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OleksandrChekhovskyi/hax) · [官网](https://usehax.dev) · 个人维护
 
-**面向终端开发者的极简 C 语言终端编程 Agent**
+**终端原生极简编码 Agent：单个 C 二进制接入多种模型**
 
-单个原生 C 二进制构成的终端编程 agent，提供交互 REPL 与一次性 `-p` 模式，支持流式 Markdown 输出、实时工具输出、可审查的传输记录视图（Ctrl+T）与可选 wire protocol 追踪。接入 OpenAI/Anthropic/DeepSeek/OpenRouter 等云端 provider 及 llama.cpp/Ollama 本地运行时，后者可自动发现模型。刻意不内置 MCP 市场、插件运行时、IDE 面板与逐命令权限提示。支持 Linux/macOS/BSD，Windows 经 WSL 运行。
+以单个原生 C 二进制形式提供的终端编码 Agent，设计目标为轻量（数 MB 内存占用、即时启动）。支持流式 Markdown 输出与工具执行展示、Ctrl+T 交互记录查看，REPL 与 -p 一次性模式两种运行方式。接入 OpenAI、Anthropic、OpenRouter、DeepSeek、Codex、llama.cpp、Ollama 等提供商及自定义兼容端点，本地 llama.cpp 模型可自动发现。明确不提供 MCP 市场、插件运行时与 IDE 面板。面向长期在终端工作、运行本地模型、审计工具行为或为发行版打包的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一原生 C 二进制，小依赖集，启动快且仅占数 MB 内存
-- llama.cpp/Ollama 本地模型为一等公民，自动发现模型与运行时能力
-- 可查看发送与回复的完整记录视图，可选协议级追踪
-- 提供 hax-web 网页抓取与 hax-mcp 两个可选 Python 伴生工具
+- 单个 C 二进制，即时启动、数 MB 内存占用
+- llama.cpp 本地模型自动发现，无需配置块
+- OpenAI/Anthropic/OpenRouter/DeepSeek/llama.cpp/Ollama 等多提供商接入
+- REPL 与 -p 一次性模式，清晰的 stdout/stderr 分离便于管道组合
 
 ## 适用场景
 
-- 在终端中以本地模型辅助阅读和修改代码
-- 对发送给模型的内容做审计与调试
-- 在资源受限环境下运行编程 agent
+- 在终端里用本地模型跑编码 Agent
+- 为发行版打包一个依赖少的编码工具
+- 需要查看发给模型的完整请求与回复做审计
+- 资源受限环境下运行编码助手
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L3: **A minimalist, terminal-native coding agent written in C.**
 > L20: - **Broad provider support** — OpenAI (+compatible), Anthropic (+compatible), Codex (via a ChatGPT
-> L27: Developers who live in the terminal, run local models, audit what their tools do, package
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e0d5b86c8866` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fbb15ddc6a2a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jostrm/azure-enterprise-scale-ml
 
-⭐ 53 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jostrm/azure-enterprise-scale-ml) · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jostrm/azure-enterprise-scale-ml) · 组织维护
 
 **面向企业团队的 Azure AI 着陆区与 MLOps/GenAIOps 工厂模板**
 

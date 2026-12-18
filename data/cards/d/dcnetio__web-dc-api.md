@@ -1,10 +1,10 @@
 # dcnetio/web-dc-api
 
-⭐ 509 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
+⭐ 509 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
 
-**面向浏览器开发的去中心化 Web 应用 SDK，无需自建服务器**
+**给前端开发者的去中心化应用 SDK，无需服务器即可构建应用**
 
-web-dc-api 是一个面向浏览器的去中心化应用 SDK，将钱包身份登录、用户私有数据库（ThreadDB）、共享 KeyValue 存储、加密文件、评论、消息箱、实时通信、音视频、白板、支付和缓存等能力整合在单一 DC 实例中。运行目标是现代浏览器，要求 ES2020、Web Crypto、IndexedDB 与 WebSocket；包入口依赖 window，SSR 框架须从客户端组件加载。通过 npm/pnpm/yarn 安装，也提供 CDN 版本，文档给出 React/Next.js/Nuxt 接入示例与错误返回、生命周期约定。
+面向浏览器的去中心化应用 SDK，将钱包身份、用户数据库、共享 KeyValue、加密文件、评论、消息、AI 代理、实时通信、白板与支付统一在一个 DC 实例中。主要运行目标是现代浏览器（需 ES2020、Web Crypto、IndexedDB、WebSocket），不支持服务端顶层导入，SSR 项目需从客户端组件加载。通过 npm/CDN 分发，提供 ESM、CommonJS 与 TypeScript 类型，附 React 接入示例与三类数据能力的选择指南。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ web-dc-api 是一个面向浏览器的去中心化应用 SDK，将钱包身份�
 
 ## 能力要点
 
-- 钱包登录与用户私有 ThreadDB、共享 KeyValue、加密文件等数据能力统一在 DC 实例
-- 提供 AI 代理模块（dc.aiproxy）：流式模型调用、MCP、异步资源、实时语音
-- 支持 RTM 在线消息、RTC 音视频会议与协作白板，配合 Token 服务使用
-- 提供 ESM/CommonJS/TypeScript 类型及 Service Worker 文件流读取
+- 统一 DC 实例提供认证、数据库、KeyValue、文件、消息、RTC、白板、支付等模块
+- AI 代理模块（dc.aiproxy）支持流式模型调用、MCP、异步资源与实时语音
+- ThreadDB 用户数据库与共享 KeyValue 提供细粒度权限模型（ThemePermission 枚举）
+- 文件模块支持加密上传、CID 下载、可 seek 流与 Service Worker 媒体访问
 
 ## 适用场景
 
-- 无需自建后端开发带用户账号与数据存储的 DApp
-- 在去中心化应用中接入流式 AI 模型调用与 MCP
-- 构建带实时聊天、音视频或协作白板的网页应用
-- 通过钱包实现免服务器托管账号的登录体系
+- 不搭建服务器就开发带用户登录和数据的 DApp
+- 构建需要评论、私信、实时音视频的社区类应用
+- 在去中心化存储上管理加密文件与多人共享数据
 
 ## 场景标签
 
- · 领域:Web3/去中心化应用开发
+ · 领域:去中心化 Web 开发/SDK
 
 ## 证据(README 行号)
 
 > L3: `web-dc-api` 是面向浏览器的去中心化应用 SDK。它把钱包身份、用户私有数据库、共享 KeyValue、文件、评论、消息、AI 代理、实时通信、白板和支付能力统一在一个 `DC` 实例中。
 > L21: |AI 与 MCP|`dc.aiproxy`|流式模型调用、MCP、异步资源、实时语音|`DoAIProxyCall`、`GenerateAndPollAIResource`|服务配置和用户授权|
+> L40: - SDK 的主要运行目标是现代浏览器，而不是纯 Node.js 服务端。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4f9f744cb04a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5f4f84b25848` · [字段定义](../../DATASET.md)*

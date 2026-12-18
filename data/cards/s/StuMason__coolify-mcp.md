@@ -1,6 +1,6 @@
 # StuMason/coolify-mcp
 
-⭐ 630 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/StuMason/coolify-mcp) · [官网](https://coolify-mcp.stumason.dev) · 个人维护
+⭐ 630 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/StuMason/coolify-mcp) · [官网](https://coolify-mcp.stumason.dev) · 个人维护
 
 **让 AI 客户端用自然语言管理自托管 PaaS Coolify 的 MCP 服务器**
 

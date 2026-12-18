@@ -1,6 +1,6 @@
 # fotoetienne/gru
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/fotoetienne/gru) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/fotoetienne/gru) · 个人维护
 
 **把 GitHub issue 自动变成合并 PR 的本地多 agent 编排 CLI**
 

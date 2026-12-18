@@ -1,6 +1,6 @@
 # fazer-ai/agents
 
-⭐ 151 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
+⭐ 151 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
 
 **自助托管的客服 AI Agent 平台：接入 WhatsApp 自动接待客户**
 

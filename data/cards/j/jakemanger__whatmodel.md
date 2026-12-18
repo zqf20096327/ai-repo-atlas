@@ -1,6 +1,6 @@
 # jakemanger/whatmodel
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jakemanger/whatmodel) · [官网](https://whatmodel.sh) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jakemanger/whatmodel) · [官网](https://whatmodel.sh) · 个人维护
 
 **按统一评分整合基准成绩的 AI 模型排行榜，按硬件/预算筛选**
 

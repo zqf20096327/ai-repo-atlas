@@ -1,6 +1,6 @@
 # ggml-org/Llama-Windows
 
-⭐ 693 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ggml-org/Llama-Windows) · [官网](https://llama.app) · 组织维护
+⭐ 697 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ggml-org/Llama-Windows) · [官网](https://llama.app) · 组织维护
 
 **Windows 11 托盘应用：一键在本地运行 llama.cpp 模型**
 

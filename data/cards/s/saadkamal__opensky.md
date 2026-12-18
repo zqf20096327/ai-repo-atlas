@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 4,598 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 5,569 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**语音/文本控制桌面操作的开源 AI agent，支持本地运行**
+**语音/文本操控桌面的开源 AI 桌面 Agent（macOS/Win/Linux）**
 
-跨 macOS、Windows、Linux 的免费 AI 桌面 agent：用户以语音或文本下达指令，它打开应用、指向按钮、点击、滚动和输入。提供四种接入方式：ChatGPT 账号登录、本地模型（约 1.9 GB 下载，数据不出本机）、自有 API key（OpenAI/Google/OpenRouter 等）、连接自建服务器（Ollama/vLLM 等兼容 OpenAI API 的后端）。执行发送、购买、删除等操作前需确认，支持按数字选择控件、保存重复工作流。以签名安装包分发，含自动更新与 74 种语言文档。
+Electron 桌面应用，用户通过语音或文本指示其打开应用、指向按钮、点击、滚动和输入，覆盖 macOS、Windows 与 Linux。接入方式四种：ChatGPT 账号登录、本地模型（约 1.9GB 下载）、OpenAI/Google/OpenRouter/DeepSeek 等 API key、或自建 OpenAI 兼容服务器（Ollama、LM Studio、vLLM 等）。内置本地命令识别、敏感操作前确认、按编号选控、可保存的重复工作流，MIT 许可提供三平台安装包并支持自动更新。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 语音或文本控制桌面：打开应用、指向按钮、点击、滚动、输入
-- 四种 AI 接入：ChatGPT 登录/本地模型/API key/自建 OpenAI 兼容服务器
-- 本地优先：语音转文字在本机完成，本地命中控件时可不发送截图
-- 执行敏感操作前确认机制，可逐次批准每次点击与按键
+- 四种模型接入：ChatGPT 登录 / 本地模型 / API key / 自建 OpenAI 兼容服务器
+- 付款与删除等敏感操作前强制确认，可配置逐次批准
+- 支持 Hyprland/GNOME Wayland/niri/Sway 等 Linux 桌面环境
 
 ## 适用场景
 
-- 不碰鼠标键盘，用语音完成购物比价、加购物车等桌面操作
-- 隐私场景下用本地模型离线控制电脑
-- 把每天重复的本地命令序列保存为工作流一键复现
+- 用语音指挥电脑完成购物、比价等浏览器操作
+- 在离线环境下用本地模型控制桌面保护隐私
+- 把每日重复的本地操作序列保存为工作流一键执行
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a7103e8e3d80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bb1cd3a6edc6` · [字段定义](../../DATASET.md)*

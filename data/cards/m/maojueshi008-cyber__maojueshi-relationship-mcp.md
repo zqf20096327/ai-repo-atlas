@@ -1,6 +1,6 @@
 # maojueshi008-cyber/maojueshi-relationship-mcp
 
-⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp) · [官网](https://fsdyj.cc/knowledge/theories) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp) · [官网](https://fsdyj.cc/knowledge/theories) · 个人维护 · 中文 README
 
 **给 AI 客户端用户接入猫爵士情感关系分析 MCP 的指南**
 

@@ -1,6 +1,6 @@
 # skforecast/skforecast
 
-⭐ 1,556 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/skforecast/skforecast) · [官网](https://skforecast.org) · 组织维护
+⭐ 1,556 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/skforecast/skforecast) · [官网](https://skforecast.org) · 组织维护
 
 **时间序列预测 Python 库：统一 API 使用 ML/统计/基础模型**
 

@@ -1,6 +1,6 @@
 # lmxhappy/step-by-step-learning-ai
 
-⭐ 53 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lmxhappy/step-by-step-learning-ai) · 个人维护 · 中文 README
+⭐ 53 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lmxhappy/step-by-step-learning-ai) · 个人维护 · 中文 README
 
 **给推荐/广告/搜索工程师读工业界论文的笔记库（300+篇）**
 

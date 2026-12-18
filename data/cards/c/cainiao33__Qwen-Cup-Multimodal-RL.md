@@ -1,6 +1,6 @@
 # cainiao33/Qwen-Cup-Multimodal-RL
 
-⭐ 13 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/cainiao33/Qwen-Cup-Multimodal-RL) · 组织维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/cainiao33/Qwen-Cup-Multimodal-RL) · 组织维护 · 中文 README
 
 **千问杯多模态推理赛获奖方案：Qwen3.5-0.8B 蒸馏 SFT + GRPO 小剂量 RL**
 

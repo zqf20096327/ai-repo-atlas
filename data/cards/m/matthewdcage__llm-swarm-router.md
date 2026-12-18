@@ -1,6 +1,6 @@
 # matthewdcage/llm-swarm-router
 
-⭐ 29 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/matthewdcage/llm-swarm-router) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/matthewdcage/llm-swarm-router) · 个人维护
 
 **局域网多机本地 LLM 后端的 mesh 路由器：聚合分发推理请求**
 

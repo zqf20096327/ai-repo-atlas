@@ -1,10 +1,10 @@
 # NVIDIA/Megatron-LM
 
-⭐ 18,799 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/Megatron-LM) · [官网](https://docs.nvidia.com/megatron/quickstart) · 组织维护
+⭐ 18,811 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/Megatron-LM) · [官网](https://docs.nvidia.com/megatron/quickstart) · 组织维护
 
-**面向研究团队与框架开发者的分布式大模型训练库**
+**大规模分布式训练 transformer 模型的 GPU 优化训练框架**
 
-仓库含两个组件：Megatron-LM 为附带预配置训练脚本的参考实现，适合研究团队做分布式训练学习与快速实验；Megatron Core 为可组合的 GPU 优化构件库，提供 transformer 构件、五种并行策略（TP/PP/DP/EP/CP）与 FP16/BF16/FP8/FP4 混合精度支持。Megatron Bridge 提供 Hugging Face 与 Megatron 检查点的双向转换及训练配方。通过 PyPI 或源码安装，兼容 Python 3.12+ 与 PyTorch 2.6.0+，另提供 NGC 容器。
+NVIDIA 维护的分布式训练框架，含两个组件：Megatron-LM 是带预配置训练脚本的参考实现，面向研究团队做分布式训练学习与快速实验；Megatron Core 是可组合库，提供 transformer 构件、TP/PP/DP/EP/CP 并行策略、FP16/BF16/FP8/FP4 混合精度与模型架构，面向构建自定义训练流水线的框架开发者。Megatron Bridge 提供 Hugging Face 与 Megatron 的双向 checkpoint 转换。安装支持 PyPI 或源码编译，要求 Python 3.12+ 与 PyTorch 2.6.0+，源码编译内存不足时可用 MAX_JOBS 限制并行编译任务。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@
 
 ## 能力要点
 
-- TP、PP、DP、EP、CP 五种并行策略
-- FP16/BF16/FP8/FP4 混合精度支持
-- Hugging Face ↔ Megatron 检查点双向转换
-- 覆盖 MoE、多模态、强化学习等架构
+- 五种并行策略（TP/PP/DP/EP/CP）与 FP16/BF16/FP8/FP4 混合精度
+- Hugging Face ↔ Megatron 双向 checkpoint 转换（Megatron Bridge）
+- PyPI 与源码两种安装方式，NGC 容器支持
+- 发布含吞吐量与系统配置的性能基准数据
 
 ## 适用场景
 
-- 在多 GPU 集群上预训练大语言模型
-- 构建自定义分布式训练框架
-- 学习分布式训练并进行快速实验
-- 将 Hugging Face 模型转入 Megatron 训练流程
+- 研究团队训练大规模 transformer 语言模型
+- 框架开发者基于 Megatron Core 构件搭建自定义训练流水线
+- 将 Hugging Face 模型转换后做分布式预训练或后训练
+- 复现官方发布的训练吞吐量基准
 
 ## 场景标签
 
-`模型训练` `强化学习` `多模态` · 领域:感知与多模态
+`模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L13: **Megatron-LM** is a reference example that includes Megatron Core plus pre-configured training scripts, ideal for 
+> L3:  GPU-optimized library for training transformer models at scale
 > L15: **Megatron Core** is a composable library with GPU-optimized building blocks for custom training frameworks. It pro
+> L13: **Megatron-LM** is a reference example that includes Megatron Core plus pre-configured training scripts, ideal for 
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `d68c714c1205` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5b5f337261ca` · [字段定义](../../DATASET.md)*

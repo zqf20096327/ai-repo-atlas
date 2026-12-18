@@ -1,6 +1,6 @@
 # axisvela/praxo-core-ruby
 
-⭐ 3 · Ruby · MIT · 推送 2026-12-14 · [GitHub](https://github.com/axisvela/praxo-core-ruby) · [官网](https://axisvela.github.io/praxo-core/languages/ruby/) · 组织维护 · 中文 README
+⭐ 3 · Ruby · MIT · 推送 2026-12-18 · [GitHub](https://github.com/axisvela/praxo-core-ruby) · [官网](https://axisvela.github.io/praxo-core/languages/ruby/) · 组织维护 · 中文 README
 
 **给 Ruby 应用嵌入带策略与检查点的 agent 循环框架**
 

@@ -1,6 +1,6 @@
 # RabbittuX/purrge
 
-⭐ 632 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/RabbittuX/purrge) · [官网](https://static.yellowrabbit.online/purrge/index.html) · 个人维护 · 中文 README
+⭐ 636 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/RabbittuX/purrge) · [官网](https://static.yellowrabbit.online/purrge/index.html) · 个人维护 · 中文 README
 
 **给 macOS/Windows 用户的 AI 辅助磁盘清理工具**
 

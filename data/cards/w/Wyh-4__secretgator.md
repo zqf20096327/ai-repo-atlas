@@ -1,6 +1,6 @@
 # Wyh-4/secretgator
 
-⭐ 39 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Wyh-4/secretgator) · [官网](https://github.com/Wyh-4/secretgator) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Wyh-4/secretgator) · [官网](https://github.com/Wyh-4/secretgator) · 个人维护 · 中文 README
 
 **给把日志/配置粘贴给 LLM 的人本地脱敏的桌面应用**
 

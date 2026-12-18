@@ -1,6 +1,6 @@
 # glincker/glin-profanity
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/glincker/glin-profanity) · [官网](https://www.glincker.com/tools/glin-profanity) · 组织维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/glincker/glin-profanity) · [官网](https://www.glincker.com/tools/glin-profanity) · 组织维护
 
 **离线运行的脏话/PII/密文检测库，含 MCP server 与多语言词典**
 

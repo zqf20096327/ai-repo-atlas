@@ -1,6 +1,6 @@
 # ThinkFlowLab/belle
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/ThinkFlowLab/belle) · [官网](https://thinkflowlab.ai/belle/) · 组织维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ThinkFlowLab/belle) · [官网](https://thinkflowlab.ai/belle/) · 组织维护
 
 **团队聊天中的 AI 同事：回答团队知识、欢迎新人、按需发言**
 

@@ -1,6 +1,6 @@
 # Anionex/treeAI
 
-⭐ 49 · TypeScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Anionex/treeAI) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Anionex/treeAI) · 个人维护 · 中文 README
 
 **本地优先的树状 LLM 对话可视化工作区，支持分支探索与导出**
 

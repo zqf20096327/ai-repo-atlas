@@ -1,6 +1,6 @@
 # zebbern/agent-collab
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/zebbern/agent-collab) · 个人维护
+⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/zebbern/agent-collab) · 个人维护
 
 **在 Claude Code 内调度 Codex/Cursor 后台干活的插件市场**
 

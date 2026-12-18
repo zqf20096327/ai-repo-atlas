@@ -1,6 +1,6 @@
 # weaviate/recipes
 
-⭐ 955 · Jupyter Notebook · 推送 2026-12-17 · [GitHub](https://github.com/weaviate/recipes) · 组织维护
+⭐ 955 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/weaviate/recipes) · 组织维护
 
 **面向开发者的 Weaviate 功能与集成端到端示例集**
 

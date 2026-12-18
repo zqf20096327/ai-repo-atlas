@@ -1,6 +1,6 @@
 # Mattbusel/tokio-prompt-orchestrator
 
-⭐ 61 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护
+⭐ 61 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护
 
 **面向 Agent 集群的 Rust LLM 代理：重复提示去重、按美元限额控制重试**
 

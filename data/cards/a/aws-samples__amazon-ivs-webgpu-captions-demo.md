@@ -1,6 +1,6 @@
 # aws-samples/amazon-ivs-webgpu-captions-demo
 
-⭐ 11 · JavaScript · MIT-0 · 推送 2026-11-27 · [GitHub](https://github.com/aws-samples/amazon-ivs-webgpu-captions-demo) · [官网](https://ivs.rocks) · 组织维护
+⭐ 11 · JavaScript · MIT-0 · 推送 2026-12-18 · [GitHub](https://github.com/aws-samples/amazon-ivs-webgpu-captions-demo) · [官网](https://ivs.rocks) · 组织维护
 
 **在浏览器端为 Amazon IVS 直播流生成实时字幕的演示应用**
 

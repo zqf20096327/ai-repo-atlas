@@ -1,6 +1,6 @@
 # MohitGupta0123/Fashion-Sense-AI
 
-⭐ 15 · Jupyter Notebook · 推送 2026-04-27 · [GitHub](https://github.com/MohitGupta0123/Fashion-Sense-AI) · [官网](https://fashion-sense-ai.streamlit.app/) · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-04-27 · [GitHub](https://github.com/MohitGupta0123/Fashion-Sense-AI) · [官网](https://fashion-sense-ai.streamlit.app/) · 个人维护
 
 **AI 时尚视觉搜索与穿搭推荐助手（CLIP+FAISS+Gemma）**
 

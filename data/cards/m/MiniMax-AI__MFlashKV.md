@@ -1,6 +1,6 @@
 # MiniMax-AI/MFlashKV
 
-⭐ 3,317 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护 · 中文 README
+⭐ 3,333 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护 · 中文 README
 
 **GPU 发起 NVMe SSD 4KiB 块读写的多加速器 C++/CUDA 库**
 

@@ -1,10 +1,10 @@
 # nachifur/MulimgViewer
 
-⭐ 1,414 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/zh-cn/latest/) · 个人维护 · 中文 README
+⭐ 1,414 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/zh-cn/latest/) · 个人维护 · 中文 README
 
-**多图与视频查看器：并排对比、同步播放与拼接**
+**给研究者和工程师做多图并排对比与同步播放的查看器**
 
-MulimgViewer 是一款多图像与视频查看器，核心机制是按 Page、Per source、Algorithms 等多层网格参数将多个来源的图像/视频帧排列在同一页面上，支持并排对比、同步播放、放大镜查看同一局部、索引表双向定位到源文件，以及选中图像保存与 Stitch 拼接导出。提供 Windows 免安装 ZIP、Setup 安装器和 macOS/Linux 软件包，桌面版与网页版均无需另装 Python；通过 Language 菜单切换多语言界面。
+基于 Python 的桌面图像查看器，支持多路图像与视频的并排对比、同步播放、放大镜细节查看和图像拼接。提供五层网格布局（算法/页面/来源/图像单元/放大框逐层设置）、索引表双向定位、选中样本批量保存、Custom Functions 应用自定义算法并与原图对照。Windows 提供免安装 ZIP 或 Setup 安装器，含桌面版与网页版，均无需另装 Python；其他平台按源码安装。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ MulimgViewer 是一款多图像与视频查看器，核心机制是按 Page、Pe
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多来源图像/视频的并排对比与同步播放
-- 放大镜功能在多张图上同步查看同一局部
-- 索引表与主窗口双向定位、追溯源文件路径
-- 五层独立网格（算法/页面/来源/图像单元/放大框）组织多维数据
+- 五层网格布局，一页排列多算法、多来源、多帧、多局部
+- 视频 Parallel auto 模式两路同步播放
+- 放大镜框选在多来源间同步检查同一细节
+- Custom Functions 支持对照原图与自定义算法结果
 
 ## 适用场景
 
-- 并排对比多路视频或连续帧
-- 检查多张超高清图像同一区域的像素差异
-- 对照原图与算法处理结果并导出对比图
-- 成组挑选并保存多个来源中对应位置的图像
+- 对比深度学习模型输出与原图差异
+- 多路视频逐帧同步检查
+- 超分辨率/插值算法的像素级对比
+- 从大样本集中成组挑选对应图像并导出
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ MulimgViewer 是一款多图像与视频查看器，核心机制是按 Page、Pe
 
 ## 证据(README 行号)
 
-> L7: **MulimgViewer 是一款多图像与视频查看器，支持并排对比、同步播放、细节查看和图像拼接。**
-> L17: 在 GitHub Releases 下载 `4.0.0b1`。Windows 可选免安装 ZIP 或 Setup 安装器：`MulimgViewer.exe` 打开桌面版，`MulimgViewer-Web.exe` 打开网页版，
-> L51: 在 **Custom Functions** 选择 **Gaussian Blur**，勾选 **Selected** 和 **Show original panel**，将 **Algorithms** 设为 `1,2` 后刷新
+> L9: **MulimgViewer 是一款多图像与视频查看器，支持并排对比、同步播放、细节查看和图像拼接。**
+> L53: 在 **Custom Functions** 选择 **Gaussian Blur**，勾选 **Selected** 和 **Show original panel**，将 **Algorithms** 设为 `1,2` 后刷新
+> L13: **双重授权 / Dual licensing** · GPLv3 · 商业许可（另签协议）/ Separate commercial license
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e5a68fbec7b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e8f4fecc958d` · [字段定义](../../DATASET.md)*

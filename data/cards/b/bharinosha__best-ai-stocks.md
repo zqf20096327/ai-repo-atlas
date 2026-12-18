@@ -1,6 +1,6 @@
 # bharinosha/best-ai-stocks
 
-⭐ 6 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bharinosha/best-ai-stocks) · [官网](https://bharinosha.github.io/best-ai-stocks/) · 个人维护
+⭐ 102 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bharinosha/best-ai-stocks) · [官网](https://bharinosha.github.io/best-ai-stocks/) · 个人维护
 
 **量化选股 CLI：按四因子给美国 AI 股打分排名**
 

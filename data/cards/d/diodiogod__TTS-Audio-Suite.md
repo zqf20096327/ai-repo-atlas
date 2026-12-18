@@ -1,10 +1,10 @@
 # diodiogod/TTS-Audio-Suite
 
-⭐ 1,305 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
+⭐ 1,305 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
 
 **ComfyUI 多引擎本地 TTS/语音转换节点套件**
 
-为 ComfyUI 提供统一节点的多引擎扩展，源自 ChatterBox Voice 项目。集成 22 个引擎（ChatterBox、F5-TTS、Higgs Audio 2/3、IndexTTS-2、CosyVoice3、Qwen3-TTS、MOSS-TTS、RVC 等），功能覆盖文本转语音、语音转换、ASR 转录、SRT 字幕时间轴生成与分段缓存、RVC 模型训练及音频后处理。主环境基于 Transformers 5，脆弱旧引擎走隔离运行时；Audio.cpp 运行时为可选安装，提供 105 个模型家族的本地模型目录。
+以 ComfyUI 自定义节点形式提供的统一语音套件，聚合 24 个引擎实现文本转语音、语音转换、ASR 转写、音频编辑与 RVC 模型训练；支持 SRT 字幕驱动的配音工作流（分段缓存、时间轴对齐）、角色/语言切换与逐段参数控制。可选接入 Audio.cpp 运行时以加载 GGUF 本地模型。架构上采用 Transformers 5 主环境加旧栈隔离运行时，面向使用 ComfyUI 做语音生成与视频配音的用户。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 22 个引擎统一节点接入，覆盖 TTS/VC/ASR/音效任务
-- SRT 字幕工作流：转写、时间轴对齐与分段级缓存
-- Transformers 5 主环境 + 旧引擎隔离运行时架构
-- 可选 Audio.cpp 运行时提供 105 个本地模型家族（GGUF）
+- 统一节点接入 24 个 TTS/ASR/VC 引擎（F5-TTS、ChatterBox、Higgs Audio、Qwen3-TTS、RVC 等）
+- SRT 字幕驱动配音：转写、按编辑稿重建字幕、smart_natural 时间轴与分段级缓存
+- 内置 RVC 模型训练工作流与 Voice Designer 声音设计
+- 可选 Audio.cpp 多引擎：105 个模型家族、368 个 GGUF 包
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成多语言配音
-- 按 SRT 字幕时间轴批量生成并同步语音
-- 训练 RVC 模型并做语音转换
-- 为视频项目转写并重建字幕时间轴
+- 在 ComfyUI 里用本地引擎批量生成配音
+- 按 SRT 字幕给视频做多角色配音并保持时间轴同步
+- 克隆声音并训练 RVC / LoRA 模型
+- 把语音或音频转写为带时间戳的 SRT
 
 ## 场景标签
 
-`语音合成` `语音识别` · 领域:内容生成
+`语音合成` `语音识别` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L11: *Universal multi-engine TTS extension for ComfyUI - evolved from the original ChatterBox Voice project.*
 > L15: A comprehensive ComfyUI extension providing unified Text-to-Speech, Voice Conversion, Audio Editing, and integrated
-> L109: - 🎤 **Multi-Engine TTS**
+> L116: - ✏️ **ASR Transcription**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `4dfa2da36268` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `ca40056264d3` · [字段定义](../../DATASET.md)*

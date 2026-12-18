@@ -1,6 +1,6 @@
 # langchain-ai/google-adk-realtime-deepagents-example
 
-⭐ 33 · Python · 推送 2026-06-29 · [GitHub](https://github.com/langchain-ai/google-adk-realtime-deepagents-example) · 组织维护
+⭐ 34 · Python · 推送 2026-06-29 · [GitHub](https://github.com/langchain-ai/google-adk-realtime-deepagents-example) · 组织维护
 
 **Google ADK + Gemini Live + deepagents 的实时语音研究 agent 示例**
 

@@ -1,6 +1,6 @@
 # tonone-ai/elephant
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tonone-ai/elephant) · [官网](http://elephant.tonone.ai/) · 组织维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tonone-ai/elephant) · [官网](http://elephant.tonone.ai/) · 组织维护
 
 **给 Claude Code 提供跨会话持久记忆的插件**
 

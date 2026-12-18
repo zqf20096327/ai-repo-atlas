@@ -1,6 +1,6 @@
 # huggingface/optimum-onnx
 
-⭐ 167 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/huggingface/optimum-onnx) · [官网](https://huggingface.co/docs/optimum-onnx/en/quickstart) · 组织维护
+⭐ 166 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/huggingface/optimum-onnx) · [官网](https://huggingface.co/docs/optimum-onnx/en/quickstart) · 组织维护
 
 **将 Hugging Face 模型导出为 ONNX 并用 ONNX Runtime 推理的扩展库**
 

@@ -1,6 +1,6 @@
 # ykyritsis/ChatGPT-code-preview
 
-⭐ 117 · JavaScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/ykyritsis/ChatGPT-code-preview) · 个人维护
+⭐ 117 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ykyritsis/ChatGPT-code-preview) · 个人维护
 
 **在 ChatGPT 页面内实时预览代码块的 Chrome 扩展**
 

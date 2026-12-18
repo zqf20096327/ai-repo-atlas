@@ -1,6 +1,6 @@
 # oguzeldereli/ttf-ternary
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/oguzeldereli/ttf-ternary) · 个人维护
+⭐ 54 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/oguzeldereli/ttf-ternary) · 个人维护
 
 **TTF 训练器：低显存训练/转换三元 LLM，权重无需主权重**
 

@@ -1,6 +1,6 @@
 # zhurudong/andrej-karpathy-llm-wiki
 
-⭐ 35 · Shell · 推送 2026-10-16 · [GitHub](https://github.com/zhurudong/andrej-karpathy-llm-wiki) · 个人维护 · 中文 README
+⭐ 36 · Shell · 推送 2026-10-16 · [GitHub](https://github.com/zhurudong/andrej-karpathy-llm-wiki) · 个人维护 · 中文 README
 
 **单文件 CLAUDE.md 模板：把任意 LLM CLI 变成个人知识库**
 

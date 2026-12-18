@@ -1,6 +1,6 @@
 # gigaverse-app/dry-lint
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/gigaverse-app/dry-lint) · [官网](https://dry-lint.readthedocs.io/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向代码仓库的重复逻辑检测器：用 LLM 评审 PR 中的重复实现**
 
@@ -11,7 +11,7 @@ dry-lint 在 Python、TypeScript、Lua/Luau（含 Roblox）和 Lean 4 代码库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

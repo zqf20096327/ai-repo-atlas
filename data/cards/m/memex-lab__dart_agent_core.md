@@ -1,6 +1,6 @@
 # memex-lab/dart_agent_core
 
-⭐ 48 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/memex-lab/dart_agent_core) · [官网](https://memexlab.ai) · 组织维护 · 中文 README
+⭐ 49 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/memex-lab/dart_agent_core) · [官网](https://memexlab.ai) · 组织维护 · 中文 README
 
 **给 Flutter/Dart 开发者的有状态 AI Agent 构建库**
 

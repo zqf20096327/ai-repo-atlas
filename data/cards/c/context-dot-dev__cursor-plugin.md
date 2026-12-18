@@ -1,6 +1,6 @@
 # context-dot-dev/cursor-plugin
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/context-dot-dev/cursor-plugin) · [官网](https://context.dev) · 组织维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/context-dot-dev/cursor-plugin) · [官网](https://context.dev) · 组织维护
 
 **给 Cursor 接入实时网页搜索、抓取与结构化提取的 MCP 插件**
 

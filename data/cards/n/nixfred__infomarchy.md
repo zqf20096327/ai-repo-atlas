@@ -1,6 +1,6 @@
 # nixfred/infomarchy
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nixfred/infomarchy) · 个人维护
+⭐ 151 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nixfred/infomarchy) · 个人维护
 
 **把 Omarchy 桌面壁纸变成实时 AI 代理会话监控仪表盘**
 

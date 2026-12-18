@@ -1,6 +1,6 @@
 # Heek1/pulse
 
-⭐ 3 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Heek1/pulse) · [官网](https://heek1.github.io/pulse/) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Heek1/pulse) · [官网](https://heek1.github.io/pulse/) · 个人维护
 
 **面向 LLM 应用的开源可观测平台：追踪、成本、预算与隐私**
 

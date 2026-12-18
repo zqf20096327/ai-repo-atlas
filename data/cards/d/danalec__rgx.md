@@ -1,6 +1,6 @@
 # danalec/rgx
 
-⭐ 33 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/danalec/rgx) · 个人维护
+⭐ 33 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/danalec/rgx) · 个人维护
 
 **开发者CLI：深入文档、归档和模型文件内部进行兼容 ripgrep 的全文搜索**
 

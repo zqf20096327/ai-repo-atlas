@@ -1,6 +1,6 @@
 # AbsoluteMode/whytap
 
-⭐ 49 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AbsoluteMode/whytap) · [官网](https://whytap.ai) · 个人维护
+⭐ 55 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AbsoluteMode/whytap) · [官网](https://whytap.ai) · 个人维护
 
 **Mac 刘海区集成语音听写、会议纪要与 AI Agent 的效率应用**
 
