@@ -40,6 +40,18 @@ TechFest 2026（IIT Bombay）的动手教学工作坊仓库，分三个递进部
 > L7: No frameworks, no `pip install`, no magic. Just Python's standard library and
 > L16: |**1**|🔎 **RAG from Scratch**|A chatbot that answers questions about private documents: chunking, TF-IDF embeddings
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vinayakgavariya/techfest-2026-iitb-workshop 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-17 14 → 2026-12-18 16（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `65c607658c59` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Strata v0.2.12 的非官方分支，保留并调优其 DeepSeek-V4.1-Flash 引�
 ```mermaid
 xychart-beta
     title "midokino/kuu-Strata-fork 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-16", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-17 3（+0）
+2026-12-16 3 → 2026-12-18 3（+0）
 
 
 ---

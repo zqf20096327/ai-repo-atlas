@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "phibrowser/phibrowser-linux 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "phibrowser/phibrowser-linux 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 7]
 ```
 
-2026-12-16 4 → 2026-12-17 5（+1）
+2026-12-16 4 → 2026-12-18 7（+3）
 
 
 ---

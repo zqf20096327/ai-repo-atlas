@@ -44,13 +44,13 @@ Oracle DevRel 出品的教学型 Hands-On Labs 项目：通过 Riot Games 官方
 
 ```mermaid
 xychart-beta
-    title "oracle-devrel/leagueoflegends-optimizer 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-17"]
-    y-axis "stars" 157 --> 161
-    line [160, 159, 158, 159, 158, 159, 159]
+    title "oracle-devrel/leagueoflegends-optimizer 星数(近 6 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-18"]
+    y-axis "stars" 157 --> 160
+    line [159, 158, 159, 158, 159, 159]
 ```
 
-2026-11-18 160 → 2026-12-17 159（-1）
+2026-11-19 159 → 2026-12-18 159（+0）
 
 
 ---

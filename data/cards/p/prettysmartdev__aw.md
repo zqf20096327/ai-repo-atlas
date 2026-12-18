@@ -41,6 +41,18 @@ aw 是一个 agent harness，将 agent loop、模型客户端、工具、上下�
 > L40: aw's agent loop, model client, tools, context builder, approval gates, output, etc. are all WASI v0.3 components th
 > L62: |`model`|calls an LLM, streams events|`aw-model-anthropic`, `aw-model-openai`, `aw-model-retry`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "prettysmartdev/aw 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `384867825fae` · [字段定义](../../DATASET.md)*

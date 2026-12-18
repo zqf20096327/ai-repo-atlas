@@ -41,6 +41,18 @@
 > L99: |🤖 **Skills Templates/README.md**|**20 Blue Team Agent Skills**|Role playbooks (`SKILL.md`) + 26 Bash CLI helper sc
 > L118: Copy-ready AI assistant skills (`blue-team-*`) containing YAML frontmatter, role workflows, and **26 Bash CLI scri
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ak-cybe/soc-roadmap-2026-27 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 285 --> 293
+    line [286, 292]
+```
+
+2026-12-17 286 → 2026-12-18 292（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `59713994d03e` · [字段定义](../../DATASET.md)*

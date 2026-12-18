@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BradMoonUESTC/finite-monkey-engine 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 359 --> 362
-    line [360, 361, 361]
+    title "BradMoonUESTC/finite-monkey-engine 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 360 --> 362
+    line [361, 361]
 ```
 
-2026-11-18 360 → 2026-12-17 361（+1）
+2026-11-19 361 → 2026-12-18 361（+0）
 
 
 ---

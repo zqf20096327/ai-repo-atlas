@@ -45,12 +45,12 @@ WiMLDS 波兰分部成员于 2020 年创建的训练项目：从 xeno-canto.org 
 ```mermaid
 xychart-beta
     title "m-kortas/Sound-based-bird-species-detection 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-18 102 → 2026-12-17 102（+0）
+2026-11-19 102 → 2026-12-18 102（+0）
 
 
 ---

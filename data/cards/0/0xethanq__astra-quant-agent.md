@@ -1,10 +1,10 @@
 # 0xethanq/astra-quant-agent
 
-⭐ 434 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护
+⭐ 434 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护 · 中文 README
 
 **自托管的 OKX V5 永续合约 AI 量化决策与执行终端**
 
-面向 OKX USDT 本位永续合约的自托管算法交易系统：后端 FastAPI、前端 Vue 3，提供实时权益与保证金遥测、K 线图叠加入场/止损/两段止盈、AI 决策时间线与思维链审计、交易账本。管理面含对话式 AI 助手（只读诊断、Key-Value Diff 提案、应用前策略快照与一键回滚）、6 页签策略配置（多 Playbook 路由、62 条 fail-closed 风险闸门、模型议会、模块化提示词）、回测工作台（Deflated Sharpe、CSCV PBO、Shadow Runner）。LLM 推理为可选项，另有确定性 quant_pure 路径。通过 Docker Compose 部署，需配置 OKX V5 API 凭据。
+面向 OKX USDT 本位永续合约的自托管算法交易系统：公开工作台提供权益/保证金遥测、K 线与 SL/TP 覆盖层、AI 决策时间线与思维链审计、净 PnL 台账；管理端提供只读诊断的 AI 助手、62 条 fail-closed 风控门、多 playbook 策略路由、V3 策略工作台（含 Deflated Sharpe/CSCV PBO 反过拟合评估、Shadow Runner、回放审计）及 Key-Value Diff 提案与一键回滚。LLM 推理为可选，需 OpenAI 兼容 API key；未配置 OKX 三元组时执行保持 fail-closed。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 62 条 fail-closed 风险闸门，demo 与 live 模式共享
-- AI 配置变更以 Key-Value Diff 提案交付，带应用前快照与一键回滚
-- 回测工作台含 Deflated Sharpe、CSCV PBO、周块 bootstrap 置信区间等抗过拟合评估
-- 独立的单交易所版本：OKX V5、Gate V4、Binance USDⓈ-M
+- 62 条 fail-closed 风险门与保守/平衡/激进风险预设
+- AI 助手以只读工具诊断仓位、漏斗流失、决策轨迹，配置变更以 Diff 提案+预应用快照+一键回滚交付
+- 策略工作台含反过拟合评估（Deflated Sharpe、CSCV PBO、块自助法）、Shadow Runner 与实盘-回放一致性审计
+- 可选多席位模型委员会（Macro/Tech/Risk/CIO）与主模型自动回退
 
 ## 适用场景
 
-- 自托管运行 OKX 永续合约的量化策略与风控
-- 回测并审计策略的过拟合风险后再实盘
-- 通过对话式助手检查持仓、决策链路与运行日志
+- 自托管部署一套 OKX 永续合约的量化决策与执行终端
+- 在实盘前用回测工作台做反过拟合策略评估与影子运行
+- 通过 AI 助手只读审计仓位、风控冲突与决策链路
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L19: **AstraQuant** is a self-hosted algorithmic trading and operations system built natively for **OKX USDT-Margined Pe
-> L38:  - **Risk & Orders**: Risk presets (`conservative`, `balanced`, `aggressive`), `limit` / `market` / `smart` hybrid 
+> L37:  - **Strategy Workbench**: New drafts default to `candidate_portfolio_v3`. Upgraded instances retain the `llm_portf
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "0xethanq/astra-quant-agent 星数(近 15 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17"]
+    title "0xethanq/astra-quant-agent 星数(近 16 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 421 --> 436
-    line [422, 423, 424, 425, 426, 427, 429, 430, 431, 432, 433, 432, 433, 434, 435]
+    line [422, 423, 424, 425, 426, 427, 429, 430, 431, 432, 433, 432, 433, 434, 435, 434]
 ```
 
-2026-11-18 422 → 2026-12-17 435（+13）
+2026-11-19 422 → 2026-12-18 434（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `36712140eca6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `117f214b8bfc` · [字段定义](../../DATASET.md)*

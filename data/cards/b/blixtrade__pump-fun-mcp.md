@@ -40,6 +40,18 @@
 > L3: An MCP server that gives Claude, Cursor and other AI assistants six Solana memecoin research tools: token info, rug 
 > L68: - Speaks MCP over stdio (newline-delimited JSON-RPC 2.0) with no SDK and no dependencies. Supports protocol version
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blixtrade/pump-fun-mcp 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-17 3 → 2026-12-18 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3d70fa367281` · [字段定义](../../DATASET.md)*

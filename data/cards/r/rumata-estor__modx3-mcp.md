@@ -45,13 +45,13 @@ MCP server 与 MODX Revolution 2.8.x/3.x 组件，向 AI agent 提供以 MODX �
 
 ```mermaid
 xychart-beta
-    title "rumata-estor/modx3-mcp 星数(近 4 点)"
-    x-axis ["2026-10-19", "2026-10-29", "2026-11-06", "2026-11-08"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 3, 5]
+    title "rumata-estor/modx3-mcp 星数(近 5 点)"
+    x-axis ["2026-10-19", "2026-10-29", "2026-11-06", "2026-11-08", "2026-12-18"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 3, 5, 10]
 ```
 
-2026-10-19 3 → 2026-11-08 5（+2）
+2026-10-19 3 → 2026-12-18 10（+7）
 
 
 ---

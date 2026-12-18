@@ -46,13 +46,13 @@ ablitmodels API 的可运行 Python 示例仓库：基于官方 openai 与 anthr
 
 ```mermaid
 xychart-beta
-    title "MultipleAIModels/multimodels-python-script 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 7 --> 88
-    line [13, 29, 47, 57, 75, 82]
+    title "MultipleAIModels/multimodels-python-script 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 6 --> 96
+    line [13, 29, 47, 57, 75, 82, 89]
 ```
 
-2026-12-10 13 → 2026-12-17 82（+69）
+2026-12-10 13 → 2026-12-18 89（+76）
 
 
 ---

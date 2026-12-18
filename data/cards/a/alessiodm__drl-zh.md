@@ -2,9 +2,9 @@
 
 ⭐ 2,294 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alessiodm/drl-zh) · [官网](https://drlzh.ai) · 个人维护
 
-**动手实现深度强化学习算法的课程（含 AI 答疑助手）**
+**从零构建到实战的深度强化学习课程（笔记本式教程）**
 
-从 MDP 与表格 RL 开始，直至 AlphaZero 式规划、RLHF/DPO/GRPO、Decision Transformers、世界模型 Dreamer 与元学习的深度强化学习实践课程。根目录 notebook 为带引导 TODO 的练习版，solution/ 提供完整可运行版本；Docker 工作区内置 VS Code 扩展形式的 AI Companion，按当前 TODO 提供苏格拉底式提示（自带 LLM key，默认 Gemini，支持 OpenAI/Anthropic/Groq）。要求 Python 3.13.x、PyTorch 基础与相关数学背景。
+一套动手式深度强化学习课程：从 MDP 与表格 RL 起步，逐步实现 DQN、PPO、SAC、AlphaZero、Dreamer、RLHF、Decision Transformer 等算法，覆盖 19 个编号 notebook。练习版代码以 TODO 形式挖空，solution/ 目录提供完整可运行版本；AGENTS.md 约束 AI 编码助手只给提示不代写。推荐以 Docker 提供可复现环境（code-server + Jupyter），另有 CPU/GPU 镜像与原生 uv 安装路径。前置要求熟悉 Python、PyTorch 与 ML 数学基础。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 19 组 notebook 覆盖 DQN/PPO/SAC 到 RLHF、Dreamer、MAML
-- 练习 notebook 为 TODO 填空式，solution/ 提供完整可运行版本
-- Docker 工作区内置 AI Companion（文本/语音、多 LLM 提供方）
-- 提供 GPU、CPU-only 与原生（Poetry）三种安装方式
+- 练习版 TODO 挖空 + solution 完整实现的双轨 notebook
+- 课程覆盖 RLHF/DPO/GRPO 在小型语言模型上的微调（12_LLM）
+- AGENTS.md 指导 AI 助手作为辅导工具，先提示后答案
+- Docker/ghcr 镜像提供 amd64 与 arm64 可复现环境
 
 ## 适用场景
 
-- 系统学习并亲手实现深度强化学习算法
-- 在带 AI 提示的 Docker 工作区中做 RL 练习
-- 进阶学习 RLHF、世界模型与元学习并完成课程 capstone
+- 从零实现主流深度强化学习算法
+- 理解语言模型 RLHF 微调背后的 RL 原理
+- 为机器人控制与世界模型方向建立实践基础
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `微调` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: Welcome to drlzh.ai: a hands-on deep reinforcement learning course where you
-> L14: The root notebooks are the exercise track: code is intentionally replaced with guided `TODO`
+> L22: ## Curriculum
+> L41: The recommended setup is Docker: it gives you code-server, the notebooks, Python `>=3.14,<3.15`, the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "alessiodm/drl-zh 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-18"]
     y-axis "stars" 2291 --> 2295
     line [2293, 2292, 2293, 2294, 2293, 2294, 2294]
 ```
 
-2026-11-18 2,293 → 2026-12-17 2,294（+1）
+2026-11-19 2,293 → 2026-12-18 2,294（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `869684746de7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e0b762e61a38` · [字段定义](../../DATASET.md)*

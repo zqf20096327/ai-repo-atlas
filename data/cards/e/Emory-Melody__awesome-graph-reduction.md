@@ -44,13 +44,13 @@ IJCAI 2024 综述配套的论文清单，收录图缩减领域论文，按图浓
 
 ```mermaid
 xychart-beta
-    title "Emory-Melody/awesome-graph-reduction 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-06", "2026-12-17"]
-    y-axis "stars" 188 --> 192
-    line [191, 190, 189, 189]
+    title "Emory-Melody/awesome-graph-reduction 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-06", "2026-12-18"]
+    y-axis "stars" 188 --> 191
+    line [190, 189, 189]
 ```
 
-2026-11-18 191 → 2026-12-17 189（-2）
+2026-11-19 190 → 2026-12-18 189（-1）
 
 
 ---

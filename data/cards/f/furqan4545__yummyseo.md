@@ -40,6 +40,18 @@
 > L3: **A free SEO site audit with AI analysis. Type your website, see every problem on every page, then let your own AI f
 > L59: YummySEO never asks for your WordPress, Webflow or Shopify login. It finds and explains the problems. Your own AI m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "furqan4545/yummyseo 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-17 3 → 2026-12-18 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `ae341315e782` · [字段定义](../../DATASET.md)*

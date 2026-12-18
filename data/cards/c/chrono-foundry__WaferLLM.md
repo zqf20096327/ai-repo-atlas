@@ -41,6 +41,18 @@
 > L11: We introduce WaferLLM, the first wafer-scale LLM inference system. WaferLLM is guided by a novel PLMR model (pronou
 > L52: 1. **`run_sim.sh`** - Compile and run on the Cerebras SDK 2.10.0 simulator (use small configs)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chrono-foundry/WaferLLM 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
+```
+
+2026-12-17 131 → 2026-12-18 131（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `38d1e9d7c472` · [字段定义](../../DATASET.md)*

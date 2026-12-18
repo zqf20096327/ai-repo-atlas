@@ -45,13 +45,13 @@ README 以量子位智库《2026 年度 AI 十大趋势》报告为引子，主�
 
 ```mermaid
 xychart-beta
-    title "SophieCecil7793/coregold-usdt-vcc-qbitai-2026-top-10-ai-trends-organizational-intelligence-finops-guide 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 17 --> 22
-    line [18, 21]
+    title "SophieCecil7793/coregold-usdt-vcc-qbitai-2026-top-10-ai-trends-organizational-intelligence-finops-guide 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 16 --> 49
+    line [18, 21, 47]
 ```
 
-2026-12-16 18 → 2026-12-17 21（+3）
+2026-12-16 18 → 2026-12-18 47（+29）
 
 
 ---

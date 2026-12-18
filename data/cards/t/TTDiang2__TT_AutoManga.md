@@ -42,6 +42,18 @@
 > L26: (36 MCP tools, 42 REST endpoints, a CLI and an agent skill), so an LLM agent
 > L127: **Image generation needs SwarmUI** (optional, but it is the only way to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TTDiang2/TT_AutoManga 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
+```
+
+2026-12-17 10 → 2026-12-18 13（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `ed01d72164e8` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "game-difficulty/2048EndgameTablebase 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-12-17"]
-    y-axis "stars" 163 --> 166
-    line [164, 165, 164, 164]
+    title "game-difficulty/2048EndgameTablebase 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-11-25", "2026-12-18"]
+    y-axis "stars" 163 --> 167
+    line [165, 164, 166]
 ```
 
-2026-11-18 164 → 2026-12-17 164（+0）
+2026-11-19 165 → 2026-12-18 166（+1）
 
 
 ---

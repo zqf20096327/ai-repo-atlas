@@ -45,13 +45,13 @@ README 是 CoreGold 虚拟卡平台的使用指南：介绍以 USDT（TRON/TRC20
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 13 --> 18
-    line [14, 17]
+    title "lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 12 --> 45
+    line [14, 17, 43]
 ```
 
-2026-12-16 14 → 2026-12-17 17（+3）
+2026-12-16 14 → 2026-12-18 43（+29）
 
 
 ---

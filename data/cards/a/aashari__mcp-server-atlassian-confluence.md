@@ -45,12 +45,12 @@ Node.js/TypeScript 实现的 MCP server，把 Atlassian Confluence 的 REST API�
 ```mermaid
 xychart-beta
     title "aashari/mcp-server-atlassian-confluence 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-18 63 → 2026-12-17 63（+0）
+2026-11-19 63 → 2026-12-18 63（+0）
 
 
 ---

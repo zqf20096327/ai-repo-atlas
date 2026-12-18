@@ -45,12 +45,12 @@ Android 平台的 AI Agent 宿主应用（Flutter 构建，仅 arm64，APK 分�
 ```mermaid
 xychart-beta
     title "haothtrteen/deepforge-harness 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
+    x-axis ["2026-12-13", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-17 3（+0）
+2026-12-13 3 → 2026-12-18 3（+0）
 
 
 ---

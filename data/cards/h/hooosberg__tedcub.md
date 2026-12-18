@@ -45,13 +45,13 @@ SOP.md 协议的桌面参考实现：以群聊形式编排多个 AI 智能体，
 
 ```mermaid
 xychart-beta
-    title "hooosberg/tedcub 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 8 --> 13
-    line [9, 12]
+    title "hooosberg/tedcub 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 8 --> 16
+    line [9, 12, 15]
 ```
 
-2026-12-16 9 → 2026-12-17 12（+3）
+2026-12-16 9 → 2026-12-18 15（+6）
 
 
 ---

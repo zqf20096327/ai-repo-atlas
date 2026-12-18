@@ -41,6 +41,18 @@
 > L25: It is a single Node process plus a React interface. It talks to ComfyUI over its
 > L202: (Ollama, vLLM, LM Studio, llama.cpp, a hosted API): the model writes the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BTekV4/comfyui-imagine 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `957d51a648d4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,539 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
 
-**构建 LLM、多智能体与知识图谱应用的 Python 库**
+**面向开发者的 Python 库：构建多模态 LLM、Agent 与知识图谱应用**
 
-npcpy 为多模态语言模型、智能体与知识图谱的研发提供基础原语：NPC 人格定义、Agent/ToolAgent/CodingAgent、多智能体团队与辩论（NPCArray）、JSON/Pydantic 结构化输出、图像/音频/视频生成，以及带 sleep/dream 生命周期的知识图谱。通过 NPC Context-Agent-Tool 数据层做上下文工程，支持本地（llama.cpp、LM Studio、ollama、omlx）与云端多家 provider，并可经 Flask 提供服务、接入 MCP server 获取外部工具。以 PyPI 包形式分发，pip 即可安装。
+npcpy 提供 NPC（persona）、Agent、ToolAgent、CodingAgent、Team 等原语，用于构建多智能体应用；支持通过 .npc/.jinx/team.ctx 文件定义团队，集成 MCP 服务器获取外部工具，内置知识图谱生命周期（sleep/dream 处理）与类型化决策模块（choice/noul/score）。支持本地后端（llama.cpp、LM Studio、ollama、omlx）与云厂商，经 pip 安装，可用 Flask 服务化，支持流式、JSON/Pydantic 结构化输出及图像/音频/视频生成。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ npcpy 为多模态语言模型、智能体与知识图谱的研发提供基础�
 
 ## 能力要点
 
-- 支持本地（llama.cpp/LM Studio/ollama/omlx）与云上多家 LLM provider 统一调用
-- NPC/Agent/ToolAgent/CodingAgent 与多智能体团队、辩论（NPCArray）
-- typed 决策模块返回 choice/yes-no/score 及置信度概率
-- .npc/.jinx/team.ctx 文件格式定义团队，支持 MCP server 集成
+- NPC/Agent/Team 多智能体原语，团队可用 .npc/.jinx/.ctx 文件定义并直接执行
+- MCP 服务器集成，NPC 自动获得外部工具
+- 类型化决策模块：choice/noul/score 输出带置信度概率
+- 知识图谱带 sleep/dream 生命周期处理函数
 
 ## 适用场景
 
-- 用 Python 快速搭建多智能体协作流水线
-- 本地运行开源模型并接入自定义工具构建 agent
-- 为文本分类/打分等任务获取带置信度的结构化决策结果
-- 构建并演化领域知识图谱
+- 用多个 persona 组建团队并行处理研究或分析任务
+- 通过 ollama 本地模型免 API key 快速试验 LLM 调用与决策
+- 为 agent 接入 MCP 外部工具（数据库、搜索、发布）
+- 构建文本到图像/音频/视频的生成流程
 
 ## 场景标签
 
-`多智能体` `知识图谱` `视频生成` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 框架` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: `npcpy` is a library that provides key primitives for research and development with multimodal language models, age
 > L131: ### Agent with tools
-> L252: ### Multi-agent team
+> L322:  MCP server integration
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NPC-Worldwide/npcpy 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-17"]
+    title "NPC-Worldwide/npcpy 星数(近 10 点)"
+    x-axis ["2026-11-19", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18"]
     y-axis "stars" 1528 --> 1540
-    line [1530, 1529, 1530, 1532, 1533, 1534, 1535, 1536, 1538, 1539, 1539]
+    line [1529, 1530, 1532, 1533, 1534, 1535, 1536, 1538, 1539, 1539]
 ```
 
-2026-11-18 1,530 → 2026-12-17 1,539（+9）
+2026-11-19 1,529 → 2026-12-18 1,539（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `60243b7cdfea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3534b7c31b57` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ DIRA 是微软出品的遥感影像标注与制图工具：以 MCP 服务器形�
 > L11: Given the broad set of annotation tasks in Earth Observation, DIRA provides flexible tools for the Labelers to inte
 > L60: Once `dira --help` lists the available commands, register DIRA as a Model Context Protocol
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/DIRA 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 14 --> 33
+    line [15, 32]
+```
+
+2026-12-17 15 → 2026-12-18 32（+17）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `aaae38d03bb7` · [字段定义](../../DATASET.md)*

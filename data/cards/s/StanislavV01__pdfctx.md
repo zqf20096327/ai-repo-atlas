@@ -45,13 +45,13 @@ pdfctx 将 PDF、Word、PowerPoint、HTML 与 Markdown 文档解析为带页码�
 
 ```mermaid
 xychart-beta
-    title "StanislavV01/pdfctx 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 169 --> 562
-    line [201, 211, 530]
+    title "StanislavV01/pdfctx 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 149 --> 781
+    line [201, 211, 530, 729]
 ```
 
-2026-12-14 201 → 2026-12-17 530（+329）
+2026-12-14 201 → 2026-12-18 729（+528）
 
 
 ---

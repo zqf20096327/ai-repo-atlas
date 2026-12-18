@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nekodificador/ComfyUI-NKD-Reroutes 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-28", "2026-12-06", "2026-12-17"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 18, 18]
+    title "Nekodificador/ComfyUI-NKD-Reroutes 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-28", "2026-12-06", "2026-12-18"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 18, 18]
 ```
 
-2026-11-18 14 → 2026-12-17 18（+4）
+2026-11-19 15 → 2026-12-18 18（+3）
 
 
 ---

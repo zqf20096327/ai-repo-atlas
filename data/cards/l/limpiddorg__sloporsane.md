@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "limpiddorg/sloporsane 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-11-18 8 → 2026-12-17 8（+0）
+2026-11-19 8 → 2026-12-18 9（+1）
 
 
 ---

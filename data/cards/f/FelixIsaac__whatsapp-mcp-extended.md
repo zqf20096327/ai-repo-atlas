@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FelixIsaac/whatsapp-mcp-extended 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-12", "2026-12-17"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47]
+    title "FelixIsaac/whatsapp-mcp-extended 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-12", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 44 --> 50
+    line [45, 46, 47, 49]
 ```
 
-2026-11-18 45 → 2026-12-17 47（+2）
+2026-11-19 45 → 2026-12-18 49（+4）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 254 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/lab-cosmo/upet) · [官网](https://lab-cosmo.github.io/upet/latest) · 组织维护
 
-**覆盖全元素周期表的通用原子间势模型包，用于材料/分子模拟**
+**面向材料模拟研究者的通用机器学习原子间势模型包**
 
-UPET 提供基于 Point Edge Transformer (PET) 架构的通用机器学习原子间势家族（PET-MAD、PET-OAM、PET-OMat、PET-OMATPES、PET-SPICE），跨周期表预测体系能量与原子力，另含预测电子态密度、费米能级与带隙的 PET-MAD-DOS 模型。检查点托管于 HuggingFace，首次调用自动下载并本地缓存。通过 pip 安装，提供 ASE 计算器接口，并支持 LAMMPS（含 KOKKOS GPU）、i-PI、TorchSim、GROMACS 及 NVIDIA ALCHEMI Toolkit 集成与微调。面向材料模拟与分子动力学领域的科研用户。
+UPET 是基于 Point Edge Transformer 架构、在多种原子级数据集上训练的通用原子间势模型集合，覆盖元素周期表范围的材料建模，可预测复杂原子工作流中的能量与力；另含预测电子态密度、费米能级与带隙的 PET-MAD-DOS 模型。随包附带多组预训练模型（PET-MAD、PET-OAM 等）与多种尺寸，提供 ASE 兼容计算器接口，checkpoint 首次调用时从 HuggingFace 下载并本地缓存，并支持 LAMMPS、i-PI、GROMACS 等模拟软件接口与微调。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ UPET 提供基于 Point Edge Transformer (PET) 架构的通用机器学习原子
 
 ## 能力要点
 
-- 多家族预训练通用原子间势，PET-MAD-1.6 覆盖 102 种元素
-- PET-MAD-DOS 预测电子态密度、费米能级与带隙
-- ASE 计算器接口与 LAMMPS/i-PI/TorchSim/GROMACS/ALCHEMI 等多模拟器集成
-- 检查点自动从 HuggingFace 下载并本地缓存
+- 基于 PET 架构的预训练通用原子间势，预测能量与力
+- PET-MAD-DOS 模型输出态密度、费米能级与带隙
+- ASE 兼容计算器及 LAMMPS/i-PI/GROMACS/TorchSim 接口
+- checkpoint 从 HuggingFace 自动下载并缓存
 
 ## 适用场景
 
-- 在 ASE/LAMMPS 等工作流中做分子动力学与结构弛豫
-- 预测材料的电子态密度、费米能级与带隙
-- 材料发现筛选中批量评估能量与力
+- 跑分子动力学模拟时用机器学习势计算能量与力
+- 做材料筛选与发现时批量评估候选结构
+- 预测材料的电子态密度与带隙
+- 在预训练势基础上微调出领域专用模型
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`微调` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L30: **UPET** is a family of universal interatomic potentials for advanced materials
 > L33: and they are capable of predicting energies and forces in complex atomistic
-> L34: workflows. The package also ships **PET-MAD-DOS**, a universal model for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lab-cosmo/upet 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-18"]
     y-axis "stars" 250 --> 255
     line [251, 252, 253, 254, 254]
 ```
 
-2026-11-18 251 → 2026-12-17 254（+3）
+2026-11-19 251 → 2026-12-18 254（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `b9dfba064ba6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fbd04f68f905` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fabianmartinelli-fm/harness-audit 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-07"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-10-18", "2026-12-18"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
 ```
 
-2026-10-18 7 → 2026-11-07 7（+0）
+2026-10-18 7 → 2026-12-18 10（+3）
 
 
 ---

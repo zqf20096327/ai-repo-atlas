@@ -40,6 +40,18 @@
 > L71: The skill is instruction-only: `SKILL.md` plus on-demand `references/` and `prompts/`. Clone it straight into your 
 > L10: **An agent skill for building a GitHub profile README as a stack of animated SVG cards — every portrait, logo, char
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mostafaibrahem847-sudo/Professional-Github-profile-skill 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-17 5 → 2026-12-18 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `cda54fbb2669` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L37: |ИИ и голос|Запустите мастер подключения через `connect.cmd` в Windows или `python scripts/connect.py`. Выберите Op
 > L68: |**RAG сценариста**|`services/broll-engine/tools/writer_rag.py`|Локальные эмбеддинги MiniLM (ONNX), SQLite-индекс, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vadimlitvimov-spec/ai-video-factory 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-17 4 → 2026-12-18 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `86be3a572182` · [字段定义](../../DATASET.md)*

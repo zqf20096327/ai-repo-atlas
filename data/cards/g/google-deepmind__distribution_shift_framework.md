@@ -46,12 +46,12 @@ DeepMind 论文 A Fine-Grained Analysis on Distribution Shift (Wiles et al., 202
 ```mermaid
 xychart-beta
     title "google-deepmind/distribution_shift_framework 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-18 91 → 2026-12-17 91（+0）
+2026-11-19 91 → 2026-12-18 91（+0）
 
 
 ---

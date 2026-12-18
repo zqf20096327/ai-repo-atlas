@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Illuminus7/ComfyUI-AppleSilicon-int8-Fast 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04", "2026-12-10", "2026-12-17"]
-    y-axis "stars" 6 --> 12
-    line [7, 9, 10, 11, 11]
+    title "Illuminus7/ComfyUI-AppleSilicon-int8-Fast 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-10", "2026-12-18"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11, 11]
 ```
 
-2026-11-08 7 → 2026-12-17 11（+4）
+2026-11-10 9 → 2026-12-18 11（+2）
 
 
 ---

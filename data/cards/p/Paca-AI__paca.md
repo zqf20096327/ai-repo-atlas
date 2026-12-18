@@ -1,58 +1,58 @@
 # Paca-AI/paca
 
-⭐ 2,205 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org) · 组织维护
+⭐ 2,205 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org)
 
-**AI 原生自托管项目管理平台：人与 AI agent 同板协作**
+**人机同板的 AI 原生开源项目管理平台，自托管可插件扩展**
 
-自托管、Apache 2.0 开源的敏捷项目管理平台，定位为 Jira/Trello/ClickUp/Monday 的开源替代。核心机制：AI agent 作为 Scrum 团队成员加入看板，参与 sprint 规划、认领任务、协作编写 BDD/Gherkin 规范；工作流/数据模型/UI 全部可通过配置文件与 WASM 插件（沙箱+能力权限模型）定制扩展，内置插件市场。附带 MCP Server、Git 集成（GitHub 优先）、IAM 式角色权限与 Jev AI 决策引擎（BYOK）。
+Paca 是一个自托管的开源项目管理平台（Apache 2.0，Go 编写），核心机制是让 AI agent 与人类在同一 Scrum/Kanban 看板上以同等方式协作：agent 可被分配进 sprint、领取任务、参与编写 BDD/Gherkin 规格与系统设计文档，并通过 MCP 读写文档与任务。工作流、状态、字段、看板布局与 agent 行为均由项目级配置文件驱动，后端插件编译为 WASM 在沙箱中按能力权限运行，前端插件为标准模块包，UI 内置插件市场一键安装。适用于想以 Scrum 流程纳入 AI agent 作为团队成员的团队。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI agent 作为一等 Scrum 队友：认领任务、实时更新状态、协作写 BDD 规范
-- WASM 插件系统：沙箱运行、能力声明式权限，UI 内一键安装社区插件
-- Git 集成：在 PR/issue 中 @ agent，回复、提交、评审、修 CI（GitHub 优先，SPI 可扩展）
-- IAM 式角色授权与 Jev AI 任务自动填充/自动分配（BYOK，opt-in）
+- AI agent 作为一等 Scrum 成员：进 sprint、领任务、实时更新状态
+- MCP 服务器支持：Claude Code 等可将项目文档作为本地 Markdown 编辑后回推
+- 配置驱动的流程与 WASM 沙箱插件系统（含插件市场）
+- Git 集成：agent 可在 pull request 上回复、提交、审查并修复 CI
 
 ## 适用场景
 
-- Scrum 团队想让 AI agent 与人同板协作而不是外挂聊天机器人
-- 需要自托管、可深度插件化定制的项目管理工具
-- 在 PR/issue 中指派 agent 处理代码评审与 CI 修复
+- 团队希望 AI agent 以成员身份参与 sprint 规划与任务执行
+- 通过 MCP 让编辑器/agent 直接读写项目文档
+- 自托管替代商业项目管理工具并按插件定制流程
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`工作流自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L45: Paca is a **non-profit, community-driven** project: a **self-hosted project management platform** where AI agents a
-> L55: |**AI integration**|Chatbot add-ons, peripheral automation|AI agents as first-class Scrum teammates|
-> L61: |**Source**|Closed / proprietary|**100% open-source (Apache 2.0)**|
+> L141: - **Edit documents as files over MCP** — let Claude Code or any editor work on your project docs as local Markdown
+> L96: **Plugin system:** extend or replace any part of Paca via plugins. Plugins are compiled to **WebAssembly (WASM)** f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Paca-AI/paca 星数(近 24 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 2067 --> 2214
-    line [2079, 2082, 2085, 2089, 2092, 2097, 2102, 2109, 2112, 2116, 2119, 2122, 2123, 2135, 2145, 2150, 2160, 2170, 2179, 2183, 2185, 2189, 2195, 2202]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 2070 --> 2217
+    line [2082, 2085, 2089, 2092, 2097, 2102, 2109, 2112, 2116, 2119, 2122, 2123, 2135, 2145, 2150, 2160, 2170, 2179, 2183, 2185, 2189, 2195, 2202, 2205]
 ```
 
-2026-11-18 2,079 → 2026-12-17 2,202（+123）
+2026-11-19 2,082 → 2026-12-18 2,205（+123）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6c2d7510f29c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `883548f0b7eb` · [字段定义](../../DATASET.md)*

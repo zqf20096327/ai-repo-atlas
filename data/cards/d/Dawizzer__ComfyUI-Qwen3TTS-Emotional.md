@@ -46,12 +46,12 @@ ComfyUI 自定义节点，基于 Qwen3-TTS 做声音克隆并叠加情绪控制�
 ```mermaid
 xychart-beta
     title "Dawizzer/ComfyUI-Qwen3TTS-Emotional 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-18 28 → 2026-12-17 28（+0）
+2026-11-19 28 → 2026-12-18 28（+0）
 
 
 ---

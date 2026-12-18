@@ -45,12 +45,12 @@ GitSense Chat 是一个自托管的 LLM 对话平台，面向开发者构建与�
 ```mermaid
 xychart-beta
     title "gitsense/chat-experiment 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-18 26 → 2026-12-17 26（+0）
+2026-11-19 26 → 2026-12-18 26（+0）
 
 
 ---

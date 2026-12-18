@@ -45,13 +45,13 @@ LightMIS 是一个用于 2D 二值医学图像分割的超轻量神经网络结�
 
 ```mermaid
 xychart-beta
-    title "AndreiiArhire/LightMIS 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "AndreiiArhire/LightMIS 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 33 --> 38
+    line [34, 37]
 ```
 
-2026-11-18 33 → 2026-12-17 34（+1）
+2026-11-19 34 → 2026-12-18 37（+3）
 
 
 ---

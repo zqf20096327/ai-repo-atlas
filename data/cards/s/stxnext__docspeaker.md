@@ -45,13 +45,13 @@ DocSpeaker 是一个模块化 RAG 平台，将 Parsing、Chunking、Retrieval、
 
 ```mermaid
 xychart-beta
-    title "stxnext/docspeaker 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 8 --> 15
-    line [9, 12, 13, 14]
+    title "stxnext/docspeaker 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 8 --> 16
+    line [9, 12, 13, 14, 15]
 ```
 
-2026-12-12 9 → 2026-12-17 14（+5）
+2026-12-12 9 → 2026-12-18 15（+6）
 
 
 ---

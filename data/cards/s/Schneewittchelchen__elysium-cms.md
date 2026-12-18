@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Schneewittchelchen/elysium-cms 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-16", "2026-12-17"]
+    title "Schneewittchelchen/elysium-cms 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-07 3 → 2026-12-17 5（+2）
+2026-12-07 3 → 2026-12-18 5（+2）
 
 
 ---

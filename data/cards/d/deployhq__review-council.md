@@ -40,6 +40,18 @@
 > L3: Multi-agent code review for Claude Code. Multiple AI models review your PR, code, or plan independently; a cross-fam
 > L14: The result: fewer false positives, broader coverage, and a clear priority order. Review Council is orchestrated loc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deployhq/review-council 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `adc12a164fbc` · [字段定义](../../DATASET.md)*

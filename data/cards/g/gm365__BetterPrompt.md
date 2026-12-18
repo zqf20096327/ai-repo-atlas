@@ -45,12 +45,12 @@ Chrome 浏览器扩展，调用 Google Gemini API（Flash Lite 或 Flash）对�
 ```mermaid
 xychart-beta
     title "gm365/BetterPrompt 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-22", "2026-12-18"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-18 38 → 2026-12-17 39（+1）
+2026-11-19 38 → 2026-12-18 39（+1）
 
 
 ---

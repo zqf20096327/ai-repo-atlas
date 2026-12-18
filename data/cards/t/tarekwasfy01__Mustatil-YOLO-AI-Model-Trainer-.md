@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tarekwasfy01/Mustatil-YOLO-AI-Model-Trainer- 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-03", "2026-12-10", "2026-12-17"]
-    y-axis "stars" 18 --> 22
-    line [21, 20, 19, 20, 20]
+    title "tarekwasfy01/Mustatil-YOLO-AI-Model-Trainer- 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-03", "2026-12-10", "2026-12-18"]
+    y-axis "stars" 18 --> 21
+    line [20, 19, 20, 20]
 ```
 
-2026-11-18 21 → 2026-12-17 20（-1）
+2026-11-19 20 → 2026-12-18 20（+0）
 
 
 ---

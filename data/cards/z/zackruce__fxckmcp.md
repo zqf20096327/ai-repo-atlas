@@ -41,6 +41,18 @@
 > L30: **FxckMcp v2.0.0** pairs a **zero-dependency Node.js MCP server** with an optional **zero-crate Rust acceleration c
 > L57: 2. **Connect remotely or locally:** Use a free **Tailscale Funnel** / **Cloudflare Quick** HTTPS URL for browser AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zackruce/fxckmcp 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 38 --> 64
+    line [40, 62]
+```
+
+2026-12-17 40 → 2026-12-18 62（+22）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8cb55a779d02` · [字段定义](../../DATASET.md)*

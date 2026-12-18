@@ -2,9 +2,9 @@
 
 ⭐ 5,818 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/Model-Optimizer) · [官网](https://nvidia.github.io/Model-Optimizer/) · 组织维护
 
-**模型压缩优化库：量化/剪枝/蒸馏后导出部署**
+**模型压缩与量化库：为部署框架导出优化后的模型**
 
-NVIDIA 提供的 Python 库，输入支持 Hugging Face、PyTorch 或 ONNX 模型，通过 Python API 组合量化、剪枝、蒸馏、NAS、投机解码、稀疏化等技术，生成优化后的量化检查点，并可导出至 TensorRT-LLM、TensorRT、vLLM、SGLang 等推理框架部署。同时提供预量化检查点下载、各技术支持矩阵与 deprecation 政策，并附带 Claude Code/Codex 可安装的 agent 技能。
+NVIDIA 提供的 Python 库，包含量化、剪枝、蒸馏、神经架构搜索、投机解码、稀疏化等模型优化技术。输入 Hugging Face、PyTorch 或 ONNX 模型，通过 Python API 组合优化技术并导出量化后的 checkpoint，可直接部署到 TensorRT-LLM、TensorRT、vLLM、SGLang 等推理框架。与 Megatron-Bridge、Megatron-LM、Hugging Face Accelerate 集成以支持需要训练的优化技术，另提供预量化 checkpoint 下载。当前仍处于 pre-1.0（0.x）阶段，弃用特性约有 1 个版本的迁移期。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ NVIDIA 提供的 Python 库，输入支持 Hugging Face、PyTorch 或 ONNX 模�
 
 ## 能力要点
 
-- 支持 PTQ、QAT/蒸馏、剪枝、NAS、投机解码、稀疏化六类优化技术
-- 输入支持 Hugging Face、PyTorch、ONNX 模型，统一 HF 导出 API 覆盖 transformers 与 diffusers
-- 量化检查点可导出至 TensorRT-LLM、TensorRT、vLLM、SGLang 部署
-- 提供预量化检查点合集与各技术支持矩阵
+- 量化（PTQ/QAT）、剪枝、蒸馏、NAS、投机解码、稀疏化技术通过 Python API 组合
+- 支持 Hugging Face、PyTorch、ONNX 模型输入，统一 HF 导出 API 覆盖 transformers 与 diffusers
+- 量化 checkpoint 可导出部署到 TensorRT-LLM、TensorRT、vLLM、SGLang
+- 提供 Claude Code 与 Codex 的 agent skills 插件安装方式
 
 ## 适用场景
 
-- 部署前将大模型量化压缩以减小体积并提升推理速度
-- 通过剪枝与蒸馏训练更小的部署模型
-- 生成 FP8/NVFP4 检查点供 vLLM 或 TensorRT-LLM 加载
+- 将 LLM/VLM 量化为 FP8/NVFP4 后部署到 vLLM 或 TensorRT-LLM 加速推理
+- 用剪枝加蒸馏压缩大模型以降低显存占用
+- 训练投机解码的 draft 模块降低推理延迟
+- 科研中使用 PTQ/QAT 并引用其 BibTeX
 
 ## 场景标签
 
@@ -38,21 +39,21 @@ NVIDIA 提供的 Python 库，输入支持 Hugging Face、PyTorch 或 ONNX 模�
 ## 证据(README 行号)
 
 > L13: **NVIDIA Model Optimizer** (referred to as **Model Optimizer**, or **ModelOpt**) is a library comprising state-of-t
-> L17: **[Optimize]** Model Optimizer provides Python APIs for users to easily compose the above model optimization techni
 > L20: **[Export for deployment]** Seamlessly integrated within the NVIDIA AI software ecosystem, the quantized checkpoint
+> L17: **[Optimize]** Model Optimizer provides Python APIs for users to easily compose the above model optimization techni
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/Model-Optimizer 星数(近 26 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 5600 --> 5822
-    line [5618, 5629, 5637, 5643, 5646, 5651, 5655, 5667, 5679, 5684, 5685, 5690, 5701, 5709, 5718, 5726, 5731, 5737, 5750, 5763, 5772, 5777, 5780, 5787, 5793, 5804]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5611 --> 5836
+    line [5629, 5637, 5643, 5646, 5651, 5655, 5667, 5679, 5684, 5685, 5690, 5701, 5709, 5718, 5726, 5731, 5737, 5750, 5763, 5772, 5777, 5780, 5787, 5793, 5804, 5818]
 ```
 
-2026-11-18 5,618 → 2026-12-17 5,804（+186）
+2026-11-19 5,629 → 2026-12-18 5,818（+189）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `97a273bd6947` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2f2c14ae7ed3` · [字段定义](../../DATASET.md)*

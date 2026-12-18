@@ -45,12 +45,12 @@ Softlandia 团队发布的 Vision RAG 架构演示：将 PDF 页面转为图像�
 ```mermaid
 xychart-beta
     title "Softlandia-Ltd/vision-is-all-you-need 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 401 --> 403
     line [402, 402]
 ```
 
-2026-11-18 402 → 2026-12-17 402（+0）
+2026-11-19 402 → 2026-12-18 402（+0）
 
 
 ---

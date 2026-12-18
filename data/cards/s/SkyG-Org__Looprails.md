@@ -44,13 +44,13 @@ Looprails 将 agent 技能从『模型自行遵循的指令文件』转为『由
 
 ```mermaid
 xychart-beta
-    title "SkyG-Org/Looprails 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "SkyG-Org/Looprails 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-16 4 → 2026-12-17 5（+1）
+2026-12-16 4 → 2026-12-18 5（+1）
 
 
 ---

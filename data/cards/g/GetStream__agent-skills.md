@@ -44,13 +44,13 @@ Stream 官方发布的 agent 技能仓库：以 SKILL.md 形式提供路由技�
 
 ```mermaid
 xychart-beta
-    title "GetStream/agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-09", "2026-12-17"]
-    y-axis "stars" 20 --> 35
-    line [21, 22, 34]
+    title "GetStream/agent-skills 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-09", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 20 --> 37
+    line [21, 22, 34, 36]
 ```
 
-2026-11-18 21 → 2026-12-17 34（+13）
+2026-11-19 21 → 2026-12-18 36（+15）
 
 
 ---

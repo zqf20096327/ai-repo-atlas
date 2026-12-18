@@ -45,13 +45,13 @@ HumeAI 官方发布的 Agent Skills 技能包，让 Claude Code、Codex、Cursor
 
 ```mermaid
 xychart-beta
-    title "HumeAI/hume-audio-decisions-skills 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "HumeAI/hume-audio-decisions-skills 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-18 3 → 2026-12-17 4（+1）
+2026-11-19 4 → 2026-12-18 4（+0）
 
 
 ---

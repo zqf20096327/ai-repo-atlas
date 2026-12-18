@@ -2,57 +2,58 @@
 
 ⭐ 380 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bgdnvk/clanker) · [官网](https://clankercloud.ai/) · 个人维护
 
-**面向多云环境的自主系统工程 CLI 代理**
+**面向云环境的 CLI 基础设施巡检/管理 agent 工具**
 
-开源基础设施 CLI，属 Clanker Cloud 云运维工作流的终端部分：通过 AI 对话（ask）检查 AWS/GCP/Azure/Cloudflare 等现有环境，经 maker 流程生成基础设施执行计划（JSON）并可用 --apply 应用。复用本地云商 CLI 凭证（如 AWS CLI profile/SSO），支持 OpenAI/Gemini/Cohere 作为 AI 后端，自带 MCP 服务（含 Kubernetes 管理工具集），可部署单文件 HTML 应用到 Clanker Cloud，并提供 onboarding 扫描检测缺失的云商 CLI。
+开源命令行工具，用于巡检与管理云基础设施，支持 AWS、GCP、Azure、Cloudflare、Kubernetes、Fly.io 等提供方。机制上分为静态只读 list 命令（无需 AI 解释）与 ask 流程（调用 OpenAI/Gemini/Cohere API 解答基础设施问题、生成部署计划并通过 maker/apply 应用）；onboarding 子命令扫描本地凭据与缺失的提供方 CLI 并给出官方安装指引；同时提供 MCP server（HTTP/stdio）、Clanker Cloud 托管工作区、单文件 HTML 应用部署与一次性沙箱任务。安装支持 Homebrew 与源码 make install（需 Go）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多云资源清点与只读 list 命令（AWS/GCP/Azure/Cloudflare 等）
-- maker/deploy 流程生成并应用基础设施执行计划
-- 内建 MCP 服务，暴露 20+ 工具含 Kubernetes 原生管理
-- onboarding scan 检测本地凭证与缺失的云商 CLI
+- ask 流程生成基础设施变更计划（maker）并经 --apply 应用
+- 静态 list 命令提供无需 AI 的只读资源清单
+- 内置 MCP server，暴露 k8s 管理等 20+ 工具
+- onboarding 扫描本地凭据与缺失提供方 CLI
 
 ## 适用场景
 
-- 在终端用自然语言查询和检查云基础设施状态
-- 生成并应用跨云商的基础设施变更计划
-- 通过 MCP 把云运维与 Kubernetes 管理能力接入 agent 客户端
+- 用自然语言查询账号下的云资源状态
+- 为团队部署单文件 HTML 应用并分享链接
+- 通过 MCP 让其他 agent 调用 clanker 的云与 K8s 操作
+- 生成并执行基础设施变更计划
 
 ## 场景标签
 
- · 领域:云运维/基础设施自动化
+ · 领域:云基础设施/DevOps 工具
 
 ## 证据(README 行号)
 
-> L15: Ask questions about your infra (and optionally GitHub/etc). Clanker can inspect existing environments and also gene
-> L5: Open-source infrastructure CLI for Clanker DevOps, the cloud-operations workflow within Clanker Cloud.
-> L342: - `--maker`: generate a provider execution plan (JSON) for infrastructure changes
+> L5: Clanker CLI is an open-source command-line tool for inspecting and managing cloud infrastructure. See the CLI docume
+> L13: Ask questions about your infra (and optionally GitHub/etc). Clanker can inspect existing environments and also gene
+> L146: Use static `list` commands for read-only inventory without AI interpretation:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bgdnvk/clanker 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
     y-axis "stars" 379 --> 382
     line [381, 380, 380]
 ```
 
-2026-11-18 381 → 2026-12-17 380（-1）
+2026-11-19 381 → 2026-12-18 380（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `7a5ee2376faa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `68d0f0c4765e` · [字段定义](../../DATASET.md)*

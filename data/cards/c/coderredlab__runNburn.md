@@ -46,12 +46,12 @@ Rust 编写的 GGUF 量化模型卸载推理运行时：权重保持 file-backed
 ```mermaid
 xychart-beta
     title "coderredlab/runNburn 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-18 28 → 2026-12-17 28（+0）
+2026-11-19 28 → 2026-12-18 28（+0）
 
 
 ---

@@ -46,12 +46,12 @@ CodeGrok MCP 是一个 Model Context Protocol 服务器，供 Claude、Cursor、
 ```mermaid
 xychart-beta
     title "dondetir/CodeGrok_mcp 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-15", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-15", "2026-12-18"]
     y-axis "stars" 13 --> 16
     line [15, 14, 14]
 ```
 
-2026-11-18 15 → 2026-12-17 14（-1）
+2026-11-19 15 → 2026-12-18 14（-1）
 
 
 ---

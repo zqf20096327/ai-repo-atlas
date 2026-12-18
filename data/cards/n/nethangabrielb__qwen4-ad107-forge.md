@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nethangabrielb/qwen4-ad107-forge 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 5 --> 15
-    line [6, 12, 14]
+    title "nethangabrielb/qwen4-ad107-forge 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 17
+    line [6, 12, 14, 16]
 ```
 
-2026-12-14 6 → 2026-12-17 14（+8）
+2026-12-14 6 → 2026-12-18 16（+10）
 
 
 ---

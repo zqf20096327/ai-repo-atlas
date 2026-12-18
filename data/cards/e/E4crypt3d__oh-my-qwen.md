@@ -41,6 +41,18 @@
 > L5: Uses Qwen Code's **native subagent system** (`~/.qwen/agents/*.md` with YAML frontmatter) to give you **12 specializ
 > L198: 1. **Subagents** are `.md` files with YAML frontmatter (`name`, `description`, `tools`). Qwen Code loads them auto
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "E4crypt3d/oh-my-qwen 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-17 12 → 2026-12-18 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2600387d3798` · [字段定义](../../DATASET.md)*

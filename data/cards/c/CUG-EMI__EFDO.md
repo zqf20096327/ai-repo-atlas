@@ -44,13 +44,13 @@ EFDO 是扩展 Fourier DeepONet 神经算子网络，用于复杂连续介质中
 
 ```mermaid
 xychart-beta
-    title "CUG-EMI/EFDO 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    title "CUG-EMI/EFDO 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
 ```
 
-2026-11-18 76 → 2026-12-17 77（+1）
+2026-11-19 77 → 2026-12-18 77（+0）
 
 
 ---

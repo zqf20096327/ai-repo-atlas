@@ -43,13 +43,13 @@ ACB 是叠加在未修改的 llama.cpp server 之上的轻量控制层：每次�
 
 ```mermaid
 xychart-beta
-    title "SaiDheeraj-19/Adaptive-Cognitive-Budgeting-GPU-Free-LLMs 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-21", "2026-12-17"]
+    title "SaiDheeraj-19/Adaptive-Cognitive-Budgeting-GPU-Free-LLMs 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-21", "2026-12-17", "2026-12-18"]
     y-axis "stars" 8 --> 12
-    line [9, 10, 11]
+    line [9, 10, 11, 11]
 ```
 
-2026-11-02 9 → 2026-12-17 11（+2）
+2026-11-06 9 → 2026-12-18 11（+2）
 
 
 ---

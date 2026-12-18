@@ -47,12 +47,12 @@ Grantex 是面向 AI agent 的委托授权协议与参考实现：为每个 agen
 ```mermaid
 xychart-beta
     title "mishrasanjeev/grantex 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-18 34 → 2026-12-17 34（+0）
+2026-11-19 34 → 2026-12-18 34（+0）
 
 
 ---

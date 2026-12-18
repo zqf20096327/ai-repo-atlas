@@ -42,6 +42,18 @@ FaustBot 是一个 AI 驱动的 Vtuber / 桌面伙伴应用，Python 后端基�
 > L50: FaustBot 的底层是基于 Langgraph 构建的代理,架构设计与主流Coding Agent接近：
 > L162: |Backend|Python 为主体，基于 LangChain / LangGraph|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucss76/FaustBot-Llm-Vtuber 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-17 8 → 2026-12-18 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `cb9399daa214` · [字段定义](../../DATASET.md)*

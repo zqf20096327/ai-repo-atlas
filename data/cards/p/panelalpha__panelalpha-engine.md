@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "panelalpha/panelalpha-engine 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40]
+    title "panelalpha/panelalpha-engine 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-13", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 37 --> 44
+    line [38, 39, 40, 43]
 ```
 
-2026-11-18 38 → 2026-12-17 40（+2）
+2026-11-19 38 → 2026-12-18 43（+5）
 
 
 ---

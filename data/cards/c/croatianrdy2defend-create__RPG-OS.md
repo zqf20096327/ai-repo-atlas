@@ -40,6 +40,18 @@ RPG OS 是一组指令与战役记录文件的集合，不是独立应用程序�
 > L4: **Persistent solo role-playing with an AI game master.** Build a world, choose your character, play through conversa
 > L16: **New to GitHub or AI agents? Start here. No programming is required.** RPG OS is a folder of instructions and camp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "croatianrdy2defend-create/RPG-OS 星数(近 2 点)"
+    x-axis ["2026-10-18", "2026-12-18"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-10-18 7 → 2026-12-18 10（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8ccd6414a18d` · [字段定义](../../DATASET.md)*

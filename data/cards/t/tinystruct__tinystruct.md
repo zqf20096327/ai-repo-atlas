@@ -1,10 +1,10 @@
 # tinystruct/tinystruct
 
-⭐ 369 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护 · 中文 README
+⭐ 369 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护
 
-**Java 开发者的 AI 集成与插件化应用框架**
+**Java Web/CLI 应用框架，支持 AI 集成与插件架构**
 
-面向 Java 17+ 的模块化应用框架，支持 Web 与 CLI 双模式开发，内置 HTTP 服务器、注解路由（@Action）、无需 main() 方法的启动方式。通过 archetype 脚手架或一条 curl 脚本可快速创建 basic/web/mcp/workflow/agent 等类型的项目，定位为 AI 集成与插件化架构的开发底座。安装方式包括 Maven 依赖引入或打包为独立 jar 运行。框架本体是通用应用框架，AI 相关内容体现为面向 AI 集成的设计目标与 agent/mcp 项目模板。
+基于 Java 17+ 的轻量级模块化应用框架，统一支持 Web 与 CLI 两种运行模式：通过 bin/dispatcher 命令行直接启动应用，无需 main() 方法，内置 HTTP 服务器（可集成 Netty/Tomcat 生命周期），提供 @Action 注解路由与最小化配置。README 提到项目类型可选 basic、web、mcp、workflow 或 agent，定位为面向 AI 集成与插件式架构的开发框架；开发者用 Maven 引入依赖或通过 curl 脚本一键创建项目。性能测试展示约每秒 86,000 请求的处理能力。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CLI 与 Web 统一设计，同一代码库支持两种运行形态
-- 内置轻量 HTTP 服务器，无需外部容器
-- @Action 注解路由，无 XML/YAML 配置
-- archetype 一条命令创建 basic/web/mcp/workflow/agent 项目
+- CLI 与 Web 统一设计，通过 dispatcher 命令启动应用无需 main()
+- 内置轻量 HTTP 服务器，集成 Netty/Tomcat 生命周期
+- @Action 注解路由与最小化配置，无 XML/YAML
+- 提供 mcp/workflow/agent 等项目原型模板
 
 ## 适用场景
 
-- 用 Java 构建同时支持命令行和 Web 的应用
-- 搭建 AI agent 或 MCP 相关的 Java 项目
-- 需要轻量级、少配置的 Java Web 服务框架
+- 用 Java 快速搭建 Web 与 CLI 混合应用
+- 创建含 MCP 或 agent 模板的 AI 相关 Java 项目
+- 脚本自动化与轻量 HTTP 服务开发
 
 ## 场景标签
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "tinystruct/tinystruct 星数(近 8 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-17"]
+    title "tinystruct/tinystruct 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18"]
     y-axis "stars" 364 --> 370
-    line [365, 366, 365, 366, 367, 368, 369, 369]
+    line [366, 365, 366, 367, 368, 369, 369]
 ```
 
-2026-11-18 365 → 2026-12-17 369（+4）
+2026-11-19 366 → 2026-12-18 369（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `a8b5f783da80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `66241de07f61` · [字段定义](../../DATASET.md)*

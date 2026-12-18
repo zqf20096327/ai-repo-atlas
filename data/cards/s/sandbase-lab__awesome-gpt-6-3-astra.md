@@ -41,6 +41,18 @@
 > L9: A curated list of **GPT-6.3 Astra examples**: videos, prompts and demos made with GPT-6.3 Astra, OpenAI's code-gener
 > L11: **386 videos** from **323 creators** · **43** with the creator's prompt · synced daily from SandBase Lab
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sandbase-lab/awesome-gpt-6-3-astra 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-17 3 → 2026-12-18 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9b4e307c8a6a` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "giuliocsr/better-prompt 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-17"]
+    title "giuliocsr/better-prompt 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-17", "2026-12-18"]
     y-axis "stars" 12 --> 15
-    line [14, 13]
+    line [14, 13, 14]
 ```
 
-2026-12-10 14 → 2026-12-17 13（-1）
+2026-12-10 14 → 2026-12-18 14（+0）
 
 
 ---

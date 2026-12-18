@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TirendazAcademy/Awesome-Data-Science-Resources 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 120 --> 122
     line [121, 121]
 ```
 
-2026-11-18 121 → 2026-12-17 121（+0）
+2026-11-19 121 → 2026-12-18 121（+0）
 
 
 ---

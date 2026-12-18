@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SeraphimSerapis/tool-eval-bench 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    title "SeraphimSerapis/tool-eval-bench 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 445 --> 450
-    line [446, 448, 449]
+    line [446, 448, 449, 449]
 ```
 
-2026-12-14 446 → 2026-12-17 449（+3）
+2026-12-14 446 → 2026-12-18 449（+3）
 
 
 ---

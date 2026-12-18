@@ -45,12 +45,12 @@ Devinterview.io 维护的卷积神经网络（CNN）面试题仓库：以问答�
 ```mermaid
 xychart-beta
     title "Devinterview-io/cnn-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-18 42 → 2026-12-17 42（+0）
+2026-11-19 42 → 2026-12-18 42（+0）
 
 
 ---

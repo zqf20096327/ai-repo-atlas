@@ -41,6 +41,18 @@
 > L42: A Q-learning / Watkins Q(λ) core learns in a 9×9 GridWorld family. Around it:
 > L51:  (TEK01.6, lessons drawn from Soar / ACT-R / OpenCog / Nengo);
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TEKAweb/TEKA-BRAIN 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a59df03cc081` · [字段定义](../../DATASET.md)*

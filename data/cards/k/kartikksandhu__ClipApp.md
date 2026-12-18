@@ -41,6 +41,18 @@ Windows 桌面应用：粘贴 YouTube/Kick 链接或本地视频，经下载→�
 > L9: Paste a YouTube or Kick link (or drop a local video file) and ClipApp finds the best moments, crops them to 9:16, bu
 > L41: You can switch tiers anytime in **Settings**. For **Basic** and above, ClipApp uses Ollama locally (automatically d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kartikksandhu/ClipApp 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 15
+    line [10, 14]
+```
+
+2026-12-17 10 → 2026-12-18 14（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3819a543fd32` · [字段定义](../../DATASET.md)*

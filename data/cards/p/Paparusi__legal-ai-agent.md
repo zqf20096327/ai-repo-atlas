@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Paparusi/legal-ai-agent 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 212 --> 215
-    line [213, 214, 214]
+    title "Paparusi/legal-ai-agent 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 213 --> 215
+    line [214, 214]
 ```
 
-2026-11-18 213 → 2026-12-17 214（+1）
+2026-11-19 214 → 2026-12-18 214（+0）
 
 
 ---

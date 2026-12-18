@@ -2,9 +2,9 @@
 
 ⭐ 285 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anandapurva55/agentic-claims-adjudication-aws) · [官网](https://anandapurva55.github.io/agentic-claims-adjudication-aws/) · 个人维护
 
-**面向车险理赔审核员的多 Agent 辅助理赔系统（AWS）**
+**面向保险理算员的车险理赔多智能体裁定系统（AWS）**
 
-部署在 AWS 上的全栈车险理赔裁决系统：四个由 Strands Agents 编排的 Agent 运行在 Bedrock 的 Claude 与 Nova 模型上，通过 MCP 做保单与记录查询、RAG 检索保单条款、AgentCore Memory 记住审核员纠正，Bedrock Guardrails 隔离注入指令；规则引擎（非模型）产出赔付建议，每单必由人工做最终决定并留审计记录。前端 React，后端 FastAPI 于 ECS Fargate，用 CDK 部署；README 另提供无 AI 的 GitHub Pages 演示。
+部署在 AWS 上的全栈应用，辅助车险理算员处理理赔：Strands Agents 编排四个各司其职的 agent，经 Amazon Bedrock 运行 Claude 与 Nova 模型，通过 MCP 做记录与保单查询，用 RAG（Bedrock Knowledge Bases/S3 Vectors）检索保单条款，AgentCore Memory 记录理算员的纠偏经验。关键机制：规则引擎而非模型产出赔付决定与金额，每笔理赔必须有人工最终决定；Bedrock Guardrails 扫描注入指令。测试用合成理赔数据，作者声明未覆盖理赔支付、欺诈裁定等场景。前端 React、后端 FastAPI、部署用 CDK。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- Strands Agents 编排四 Agent：Intake、Coverage、Investigator、Adjudicator，各带限定工具
-- 确定性规则引擎产出决定与计算，模型仅写备忘录；每单必有人工决定
-- QLoRA 微调 Qwen2.5-3B 于 SageMaker，未见措辞集准确率 65%→88%
-- 含 Guardrails 注入隔离、MCP 工具接入与 RAG 条款检索（Bedrock Knowledge Bases/S3 Vectors）
+- 四 agent 编排：MCP 工具调用 + RAG 条款检索 + AgentCore 长期记忆
+- 确定性规则引擎产出决定与金额，模型仅写 memo
+- Bedrock Guardrails 隔离声明文本中的注入指令
+- QLoRA 微调 Qwen2.5-3B（SageMaker）与 78 条留出集评测数据
 
 ## 适用场景
 
-- 车险理赔审核中自动读理赔包并比对保单排除条款
-- 需要每单留人工决定与审计痕迹的保险理赔流程
-- 多 Agent 加 MCP/RAG/记忆的参考架构搭建
+- 车险理赔中自动读取索赔表单、维修估价单与照片并给出建议
+- 保单条款检索与除外责任判定辅助
+- 带人工审批与审计追踪的理赔决策流程
+- 红队测试与 prompt 攻击防护验证
 
 ## 场景标签
 
-`RAG` `微调` · 领域:知识与检索
+`多智能体` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "anandapurva55/agentic-claims-adjudication-aws 星数(近 12 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18"]
     y-axis "stars" 0 --> 311
     line [22, 23, 46, 97, 144, 160, 159, 284, 283, 284, 285, 285]
 ```
 
-2026-11-25 22 → 2026-12-17 285（+263）
+2026-11-25 22 → 2026-12-18 285（+263）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8ef18ed61b24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0924048942d2` · [字段定义](../../DATASET.md)*

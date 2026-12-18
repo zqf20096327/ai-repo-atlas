@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RageAgainstThePixel/com.rest.elevenlabs 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-18 109 → 2026-12-17 109（+0）
+2026-11-19 109 → 2026-12-18 109（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: A small inference engine for language models on ordinary PCs: C11 plus a Vulkan GPU backend, one ~1 MB program (`bin
 > L118: `bin\vkllm.exe -m qwen3.5-4b.vklm --serve` starts an HTTP server on `127.0.0.1:8080` (`--serve 0.0.0.0:9000`, `--p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Topurrra/vkllm 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `57ed62a64064` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L74: Minomeet helps you record live calls or import audio/video recordings, transcribe locally on your device, structure
 > L88:  Live Transcript Draft: Parakeet or Whisper shows timestamped recognized words during recording, then settles each 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shareefmx/Minomeet 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-17 3 → 2026-12-18 7（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `87df6c654ff6` · [字段定义](../../DATASET.md)*

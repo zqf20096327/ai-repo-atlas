@@ -2,9 +2,9 @@
 
 ⭐ 695 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/hybridgroup/yzma) · [官网](https://yzma.ai) · 组织维护
 
-**Go 库：直接集成 llama.cpp 实现本地推理**
+**在 Go 应用中直接集成 llama.cpp 做本地推理的库**
 
-yzma 让 Go 开发者通过绑定 llama.cpp 在应用内实现完全本地的大模型与视觉语言模型推理，覆盖 Linux/macOS/Windows，并可通过 TinyGo 与 WebAssembly 在浏览器运行。采用 purego/ffi，无需 CGo 与 C 编译器；命令行工具按平台下载 llama.cpp 预编译库并校验 SHA-256，支持 CUDA/Metal/OpenVINO/Vulkan 等硬件加速。模型使用 GGUF 格式，附 VLM 多模态、交互聊天、WASM 等示例。需自行获取 llama.cpp 库文件并注意版本兼容表。
+yzma 提供 Go 语言绑定，让开发者把 llama.cpp 库直接嵌入 Go 程序进行本地大模型与视觉语言模型推理，同进程调用、无外部服务器。通过 purego/ffi 避免 CGo，无需 C 编译器即可 go build。提供 CLI 下载预编译 llama.cpp 库与 GGUF 模型，附 SHA-256 校验，支持 CUDA/Metal/OpenVINO/Vulkan 等加速，并有 TinyGo + WebAssembly 的浏览器运行路径。维护 llama.cpp 版本兼容表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ yzma 让 Go 开发者通过绑定 llama.cpp 在应用内实现完全本地的大
 
 ## 能力要点
 
-- 无需 CGo，purego/ffi 直接同进程调用 llama.cpp，无外部服务器
-- 支持 CUDA、Metal、OpenVINO、Vulkan 硬件加速与跨平台编译
-- TinyGo + WebAssembly 在浏览器运行文本与图像推理，模型不出本机
-- 命令行工具下载 GGUF 模型与 llama.cpp 预编译库，SHA-256 校验
+- Go 直接调用 llama.cpp 同进程推理，无需外部模型服务器
+- purego/ffi 实现，CGo 与 C 编译器均不需要
+- 支持 CUDA、Metal、OpenVINO、Vulkan 硬件加速与自动检测
+- TinyGo + WebAssembly 浏览器运行，含 WebGPU/CPU 多构建
 
 ## 适用场景
 
-- 在 Go 应用中直接嵌入本地 LLM/VLM 推理
-- 在浏览器端实现无需服务器的本地模型聊天与图像问答
-- 在 Raspberry Pi、Jetson 等设备上用 Go 做本地推理
+- 在 Go 服务中内置本地 LLM/VLM 推理
+- 跨 Linux/macOS/Windows/树莓派/Jetson 部署本地推理应用
+- 用 WebAssembly 在浏览器中离线运行模型
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ yzma 让 Go 开发者通过绑定 llama.cpp 在应用内实现完全本地的大
 
 > L7: `yzma` lets you write Go applications that directly integrate `llama.cpp` for fully local inference using hardware a
 > L12: - `yzma` uses the `purego` and `ffi` packages so CGo is not needed.
-> L48: The `yzma` command line tool downloads the `llama.cpp` prebuilt libraries for your platform. Your application can a
+> L220: The idea is to make it easier for Go developers to use language models as part of "normal" applications without ha
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hybridgroup/yzma 星数(近 17 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 675 --> 696
-    line [676, 677, 678, 679, 681, 682, 683, 685, 683, 684, 685, 686, 688, 691, 692, 695, 695]
+    title "hybridgroup/yzma 星数(近 16 点)"
+    x-axis ["2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 676 --> 696
+    line [677, 678, 679, 681, 682, 683, 685, 683, 684, 685, 686, 688, 691, 692, 695, 695]
 ```
 
-2026-11-18 676 → 2026-12-17 695（+19）
+2026-11-19 677 → 2026-12-18 695（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d5e3d89f0137` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c9260e82af48` · [字段定义](../../DATASET.md)*

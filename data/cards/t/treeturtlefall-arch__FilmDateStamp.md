@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "treeturtlefall-arch/FilmDateStamp 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-17"]
+    x-axis ["2026-11-12", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-11 3 → 2026-12-17 3（+0）
+2026-11-12 3 → 2026-12-18 3（+0）
 
 
 ---

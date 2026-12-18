@@ -2,9 +2,9 @@
 
 ⭐ 4,634 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
 
-**为 LLM 应用与 agent 提供本地持久化记忆引擎**
+**为 LLM 应用与 AI Agent 提供本地持久化记忆的存储引擎**
 
-面向 LLM 应用与自主 agent 的认知记忆引擎，提供 SQLite 本地持久化存储、不可变内容与来源溯源、时间性真值（记录时间与有效时间分离）以及多模式召回（strict/historical/associative/grounded）。以 TypeScript 引擎形式通过 npm 库、CLI、自托管 HTTP 服务、MCP、dashboard 和 VS Code 扩展提供，Python 通过零依赖 HTTP SDK 调用服务。内置项目记忆、Skills、Chat Memory、LLM-Wiki、CodeGraph 等受治理资产，召回受权限、矛盾检测与 token 预算约束。
+面向 LLM 应用与自主 Agent 的认知记忆引擎，基于 SQLite 提供本地持久化存储，记录内容、来源与时间真值，支持严格/历史/联想/多语言等召回模式与 token 预算约束的证据选择。以 TypeScript 引擎形态提供，覆盖 npm 库、CLI、HTTP 服务、MCP、Dashboard 与 VS Code 扩展；通过 MCP 接入 Claude Code、Codex、Cursor、Copilot 等宿主，提供项目记忆、团队共享空间、生命周期衰减与治理策略。嵌入式使用无需外部数据库或服务。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- SQLite 本地持久化，库模式下无需外部服务或数据库
-- 五种召回模式，含时间真值与矛盾门控
-- 通过 MCP 接入 Claude Code、Codex、Cursor、Windsurf、n8n、Dify 等工具
-- Embeddings 支持经 OpenAI 兼容 API、Gemini、AWS Bedrock、Ollama 等调用
+- SQLite 本地持久化存储，记录不可变内容、来源与时间真值
+- 多种召回模式：严格、历史、联想、接地与多语言召回
+- 通过 MCP 接入 Claude Code、Codex、Cursor、Copilot、n8n、Dify 等
+- 提供 npm 库、CLI、HTTP 服务、Docker、Dashboard 与 VS Code 扩展
 
 ## 适用场景
 
-- 让 AI 编码助手跨会话记住项目决策、架构与历史故障
-- 团队共享持久化项目记忆，避免每人重复交代上下文
-- 在 n8n/Dify/Flowise 工作流中为 agent 接入可控召回
-- 自托管记忆服务替代纯向量检索管道
+- 让 AI 编程助手跨会话记住项目决策、架构与历史问题
+- 团队共享项目记忆与决策审计追踪
+- 为 Agent 工作流添加受治理的长期记忆
+- 记忆需要时间真值与来源溯源的应用
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L15: LongMemory is a cognitive memory engine for LLM applications and autonomous agents.
-> L174: LongMemory connects to your entire AI stack through **Model Context Protocol (MCP)**, the open standard for agent-
 > L22: - One TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code
+> L174: LongMemory connects to your entire AI stack through **Model Context Protocol (MCP)**, the open standard for agent-
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "CaviraOSS/LongMemory 星数(近 21 点)"
-    x-axis ["2026-11-18", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 4580 --> 4635
-    line [4585, 4584, 4585, 4587, 4589, 4591, 4597, 4601, 4603, 4606, 4610, 4613, 4612, 4614, 4616, 4622, 4625, 4626, 4629, 4630, 4631]
+    title "CaviraOSS/LongMemory 星数(近 22 点)"
+    x-axis ["2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 4579 --> 4639
+    line [4585, 4584, 4585, 4587, 4589, 4591, 4597, 4601, 4603, 4606, 4610, 4613, 4612, 4614, 4616, 4622, 4625, 4626, 4629, 4630, 4631, 4634]
 ```
 
-2026-11-18 4,585 → 2026-12-17 4,631（+46）
+2026-11-19 4,585 → 2026-12-18 4,634（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `9df6333bfb56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fe712cd49350` · [字段定义](../../DATASET.md)*

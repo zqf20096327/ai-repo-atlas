@@ -2,9 +2,9 @@
 
 ⭐ 19,117 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lidge-jun/opencodex) · [官网](https://opencodex.me/) · 个人维护
 
-**本地网关代理：让 Codex/Claude Code 等编码工具使用任意 LLM**
+**本地 AI 网关：让 Codex/Claude Code 等编码工具使用任意模型**
 
-opencodex 是运行在本地的协议转换网关，接收 Responses、Chat Completions 和 Anthropic Messages 三类 API，将请求翻译为各提供商的格式，透传流式、工具调用、推理与图像。面向使用 Codex、Claude Code、Claude Desktop、Grok Build 等编码工具并希望更换底层模型的开发者。机制上支持 40+ 内置提供商、provider/model 路由语法、跨提供商的 failover/加权轮询 Combo、子代理路由，以及 OAuth 免 API key 登录。CLI 经 npm 安装（Node 18+），另提供 macOS/Windows/Linux 桌面包；`ocx stop` 可恢复 Codex 原始配置。
+opencodex 是一个本地代理网关，位于编码工具与模型提供商之间：接受 Responses、Chat Completions 和 Anthropic Messages 三种 API，把请求翻译为各提供商的协议，并透传流式、工具调用、推理与图像内容。通过 npm 安装 CLI 或下载桌面安装包运行，在 localhost:10100 提供代理与 Web 仪表盘；支持 provider/model 路由语法、Combo 故障转移/加权轮询、子代理路由、xAI/Anthropic/Kimi 的 OAuth 登录，以及内存上限管理。支持 macOS/Linux/Windows，CLI 需 Node 18+。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@ opencodex 是运行在本地的协议转换网关，接收 Responses、Chat Comp
 
 ## 能力要点
 
-- 本地网关翻译 Responses/Chat Completions/Anthropic Messages 三类 API
-- 40+ 内置提供商与任意 OpenAI 兼容端点
-- provider/model 路由语法与跨提供商 failover/加权轮询 Combo
-- Web dashboard 显示提供商状态、OAuth 与实时请求日志
+- 接受 Responses/Chat Completions/Anthropic Messages API 并翻译为各提供商协议，透传流式、工具调用、推理与图像
+- 40+ 内置提供商与任意 OpenAI 兼容端点，provider/model 路由语法与 Combo 故障转移/加权轮询
+- OAuth 登录（xAI/Anthropic/Kimi）、web 搜索与视觉 sidecar、实时请求日志仪表盘
+- 提供 macOS/Windows/Linux 桌面安装包，CLI 需 Node 18+，Bun 运行时随 npm 安装打包
 
 ## 适用场景
 
-- 让 Codex CLI 改用 Claude、Gemini 或本地 Ollama 模型
-- 统一管理多个模型提供商的账号与 API key
-- 为非 OpenAI 模型补充网页搜索与图像理解
-- 在代理层做故障切换与多模型轮询
+- 让 Codex CLI 或 Claude Code 改用 Claude/Gemini/Ollama 等模型而保留原生界面
+- 在多个提供商间做故障转移或加权轮询的虚拟模型
+- 本地仪表盘查看请求日志、OAuth 状态与用量
 
 ## 场景标签
 
@@ -53,13 +52,13 @@ opencodex 是运行在本地的协议转换网关，接收 Responses、Chat Comp
 ```mermaid
 xychart-beta
     title "lidge-jun/opencodex 星数(近 26 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 18566 --> 19132
-    line [18613, 18637, 18666, 18685, 18697, 18709, 18728, 18750, 18765, 18775, 18776, 18790, 18829, 18855, 18868, 18879, 18891, 18893, 18913, 18959, 18988, 19012, 19024, 19040, 19071, 19085]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 18589 --> 19165
+    line [18637, 18666, 18685, 18697, 18709, 18728, 18750, 18765, 18775, 18776, 18790, 18829, 18855, 18868, 18879, 18891, 18893, 18913, 18959, 18988, 19012, 19024, 19040, 19071, 19085, 19117]
 ```
 
-2026-11-18 18,613 → 2026-12-17 19,085（+472）
+2026-11-19 18,637 → 2026-12-18 19,117（+480）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ee9c2bffc738` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d978285dfb5b` · [字段定义](../../DATASET.md)*

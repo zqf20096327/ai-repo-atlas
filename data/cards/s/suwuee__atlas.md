@@ -42,6 +42,18 @@ Atlas 以 SKILL.md 形式分发的 agent 技能，帮助开发者与 AI agent �
 > L9: Start with SKILL.md. Consult the baseline and synchronization guide, examples, adoption guide, or drift checks and a
 > L26: Developers and AI agents use Atlas to create and synchronize architecture documentation. Maintainers edit the instr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "suwuee/atlas 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-17 3 → 2026-12-18 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6f62739a9d98` · [字段定义](../../DATASET.md)*

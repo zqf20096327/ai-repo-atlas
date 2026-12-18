@@ -4,7 +4,7 @@
 
 **把 Google AI Studio 网页转成 OpenAI/Anthropic/Gemini 兼容 API 的代理服务**
 
-基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build）的网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容接口，支持多账户轮询、函数调用、流式输出、TTS、图片与视频生成、Deep Research 等。通过 SpiderMonkey 或 Camoufox 后端生成官方 WAA proof，提供网页管理界面管理账户、用量与配置。提供 Windows/macOS/Linux 桌面版、命令行版与 Docker 部署。
+基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build 通道）的网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容接口，供 Claude Code、Codex 等 Agent 客户端及 Cherry Studio 等前端接入。关键机制：多账户按权益轮询、双 WAA 后端（默认进程内 SpiderMonkey，可选 Camoufox）生成官方 proof、反指纹固定。提供 Web 管理页与 Windows/macOS/Linux 桌面版；源码构建需 Go、Node.js 与 C/C++ 编译器及预编译静态库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四套 API 协议兼容：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
-- 多账户高并发，识别 Free/Pro/Ultra/Plus 权益并按实时模型目录轮询
-- SpiderMonkey（默认）与 Camoufox 两种 WAA 后端
-- 网页管理界面：账户、日志、用量统计、模型目录与在线更新
+- 四套 API 协议：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
+- 多账户高并发：识别 Free/Pro/Ultra/Plus 权益并轮询或优先复用
+- Camoufox 与 SpiderMonkey 双 WAA 后端，默认运行时不启动浏览器
+- 支持函数调用、Google 搜索工具、TTS、图片/视频生成与 Live WebSocket
 
 ## 适用场景
 
-- 把 AI Studio 账户接入 Claude Code、Codex 等 Agent 客户端
-- 为 SillyTavern 等前端提供 OpenAI 兼容接口
-- 在本地统一管理多个 Google 账户的 API 用量与额度
+- 让只支持 OpenAI 接口的客户端调用 AI Studio 中的 Gemini 模型
+- 为 Claude Code、Codex 等 Agent 客户端提供本地 API 端点
+- 管理多个 Google 账户的用量与请求日志
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "Mag1cFall/AIStudio2API 星数(近 26 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 932 --> 1533
-    line [982, 1003, 1038, 1081, 1106, 1135, 1165, 1203, 1219, 1226, 1239, 1256, 1277, 1287, 1302, 1315, 1330, 1353, 1370, 1412, 1434, 1450, 1461, 1472, 1481, 1483]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 954 --> 1550
+    line [1003, 1038, 1081, 1106, 1135, 1165, 1203, 1219, 1226, 1239, 1256, 1277, 1287, 1302, 1315, 1330, 1353, 1370, 1412, 1434, 1450, 1461, 1472, 1481, 1483, 1501]
 ```
 
-2026-11-18 982 → 2026-12-17 1,483（+501）
+2026-11-19 1,003 → 2026-12-18 1,501（+498）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `db6eb754d5a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3a3206610881` · [字段定义](../../DATASET.md)*

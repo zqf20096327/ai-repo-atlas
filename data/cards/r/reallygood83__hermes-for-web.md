@@ -46,12 +46,12 @@ Hermes WebUI 的 workflow 方向 fork，面向已使用 Hermes CLI 的个人用�
 ```mermaid
 xychart-beta
     title "reallygood83/hermes-for-web 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-18 82 → 2026-12-17 82（+0）
+2026-11-19 82 → 2026-12-18 82（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L27: Usage Harbor is a free desktop app for macOS, Windows and Linux. It reads the usage logs your AI coding tools alrea
 > L92: |**About 45 tools**|35 sources, from Claude Code, Codex and Gemini CLI to Cline, Roo Code, Kilo Code, Zed, Antigrav
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Arittra-Bag/UsageHarbor 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `11b96dd7d0eb` · [字段定义](../../DATASET.md)*

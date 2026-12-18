@@ -46,12 +46,12 @@ CVPR2026 论文的官方 PyTorch 实现，来自 ANU 与 ByteDance Seed。LeapAl
 ```mermaid
 xychart-beta
     title "RockeyCoss/LeapAlign_Code 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63]
 ```
 
-2026-11-18 61 → 2026-12-17 62（+1）
+2026-11-19 61 → 2026-12-18 63（+2）
 
 
 ---

@@ -41,6 +41,18 @@
 > L25: Sundew fills that gap. It exposes the surfaces AI agents actually interact with -- MCP servers, OpenAPI specs, AI p
 > L101: The persona is generated using an LLM (local via Ollama or cloud API) at deploy time. Responses are pre-generated,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sundew-sh/sundew 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e6afdc92c69f` · [字段定义](../../DATASET.md)*

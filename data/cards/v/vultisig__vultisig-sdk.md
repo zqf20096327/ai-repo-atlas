@@ -46,12 +46,12 @@ TypeScript SDK 与 CLI，提供自托管 MPC 钱包能力：密钥分片、无�
 ```mermaid
 xychart-beta
     title "vultisig/vultisig-sdk 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-18 15 → 2026-12-17 15（+0）
+2026-11-19 15 → 2026-12-18 15（+0）
 
 
 ---

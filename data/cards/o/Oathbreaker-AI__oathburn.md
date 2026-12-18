@@ -2,9 +2,9 @@
 
 ⭐ 523 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
-**为开发者自动去除开源权重 LLM 拒答行为的工具**
+**自动去除开源权重 LLM 拒绝行为的本地工具**
 
-Oathburn 是 Heretic 的维护分支，对本地可运行的语言模型做免训练的行为修改：默认抑制拒答与审查，也可通过内置配置减少冗词、谄媚、幽默或缩短回答，用户可编写 scorer 插件定义优化目标。机制为可插拔 modifier（ARA 与方向消融）加 Optuna TPE 优化器，默认 100 次试验并按拒答率与 KL 散度打分。支持多数稠密、多模态、MoE 与混合架构模型，提供量化选项降低内存需求，可生成带复现清单的模型卡并上传 Hugging Face。维护方同时提供按 token 计费的托管 API。
+Oathburn 是 Heretic 的维护分支，自动对语言模型做 abliteration 处理：无需训练，通过 ARA 或方向消融修改器结合 Optuna 的 TPE 优化器搜索参数，移除模型拒绝行为，也可通过配置降低冗词、谄媚、幽默或缩短回复。用户需自备 Python 3.10+ 与 PyTorch 2.6+ 环境运行，修改的是自己硬件上可运行的模型；无 GPU 时可通过维护方 Oathbreaker 的 OpenAI 兼容付费 API 调用已处理模型。支持 scorer 插件自定义优化目标，并可生成可复现模型清单。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Oathburn 是 Heretic 的维护分支，对本地可运行的语言模型做免�
 
 ## 能力要点
 
-- 免训练自动消融：定位拒答相关参数并以 ARA/abliteration 修改模型
-- scorer 插件机制支持自定义优化目标，可多分数共同优化
-- 可复现模型：9 KB manifest 可按需逐字节重建模型
+- 无需训练的自动 abliteration，ARA 与方向消融两种修改器
+- scorer 插件系统可自定义行为优化目标（拒绝率、KL 散度等）
+- 可复现模型：9 KB manifest 重建逐字节一致的结果
 - 与 Heretic 2.x 配置、插件、环境变量向后兼容
 
 ## 适用场景
 
-- 在自己的 GPU 上把开源模型加工为无拒答版本
-- 通过配置减少模型冗词、谄媚或缩短回答
-- 为公开的消融模型生成复现清单以便重建
-- 无 GPU 时经托管 API 直接调用消融模型
+- 在本地 GPU 上对 Hugging Face 开源模型做拒绝行为移除
+- 按配置批量调整模型风格，如减少冗词或缩短回复
+- 无需本地 GPU，直接调用已 abliterated 模型的托管 API
+- 重建或收集社区已发布模型的复现清单
 
 ## 场景标签
 
- · 领域:LLM 工具/模型后处理
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: **Oathburn removes refusals and censorship from LLMs automatically**, and can steer
-> L18: Oathburn is a maintained fork of Heretic,
-> L40: Oathburn modifies any language model you can run on your own hardware.[^1]
+> L115: Oathburn is free and runs on your own hardware, but a run needs a capable GPU,
+> L222: Oathburn combines a pluggable modifier (interface in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Oathbreaker-AI/oathburn 星数(近 15 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 43 --> 554
-    line [85, 120, 161, 183, 205, 213, 302, 356, 394, 416, 449, 469, 482, 499, 512]
+    title "Oathbreaker-AI/oathburn 星数(近 16 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 42 --> 566
+    line [85, 120, 161, 183, 205, 213, 302, 356, 394, 416, 449, 469, 482, 499, 512, 523]
 ```
 
-2026-11-30 85 → 2026-12-17 512（+427）
+2026-11-30 85 → 2026-12-18 523（+438）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fe6549a15b03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `588f0b1124fe` · [字段定义](../../DATASET.md)*

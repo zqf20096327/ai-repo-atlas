@@ -44,13 +44,13 @@ Social-Transmotion 是 ICLR 2024 论文的官方实现：基于 Transformer 的�
 
 ```mermaid
 xychart-beta
-    title "vita-epfl/social-transmotion 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    title "vita-epfl/social-transmotion 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
 ```
 
-2026-11-18 64 → 2026-12-17 65（+1）
+2026-11-19 65 → 2026-12-18 65（+0）
 
 
 ---

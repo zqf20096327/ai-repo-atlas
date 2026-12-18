@@ -40,6 +40,18 @@
 > L21: JustLikeMe reads what you have said to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Kilo Code,
 > L52: You need **Claude Code**, **Codex** or **Gemini CLI** installed and signed in: learning runs through the one you ch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zestworks-io/justlikeme 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cfa5aef3176f` · [字段定义](../../DATASET.md)*

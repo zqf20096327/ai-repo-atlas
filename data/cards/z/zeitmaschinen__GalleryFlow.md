@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeitmaschinen/GalleryFlow 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    title "zeitmaschinen/GalleryFlow 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-11-18 38 → 2026-12-17 39（+1）
+2026-11-19 39 → 2026-12-18 39（+0）
 
 
 ---

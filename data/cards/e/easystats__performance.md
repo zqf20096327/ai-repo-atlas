@@ -2,16 +2,16 @@
 
 ⭐ 1,162 · R · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/easystats/performance) · [官网](https://easystats.github.io/performance/) · 组织维护
 
-**R 包：统一计算回归模型质量与拟合指标**
+**给统计/回归模型使用者计算拟合质量指标的 R 包**
 
-easystats 生态中的 R 包，把分散在各包中的模型质量评估功能收拢到统一接口：提供 r2() 计算 R²（含混合模型与贝叶斯模型的边际/条件 R²）、icc() 计算组内相关系数、model_performance() 汇总 AIC/BIC/RMSE/LOOIC 等指标，以及检查过离散、零膨胀、奇异拟合、异方差等假设的诊断函数，并支持多模型比较排名。发布于 CRAN，开发版在 R-universe。
+easystats 生态中的 R 包，提供模型质量与拟合优度指标的统一计算入口：R2（含混合模型的 conditional/marginal 变体）、ICC、RMSE、AIC/BIC、LOOIC 等，并可检查过离散、零膨胀、奇异拟合、异方差等诊断问题。支持线性、广义线性、混合效应及 Bayesian（rstanarm/brms）模型对象，提供 model_performance() 汇总、compare_performance() 比较与排名、check_model() 综合诊断图。通过 CRAN 安装，可视化依赖 see 包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,38 +20,40 @@ easystats 生态中的 R 包，把分散在各包中的模型质量评估功能�
 
 ## 能力要点
 
-- r2() 对多种模型类型返回适配的 R²，含混合模型的边际/条件 R²
-- check_overdispersion()/check_zeroinflation()/check_singularity()/check_heteroscedasticity() 等模型诊断
-- model_performance() 汇总 R²/AIC/BIC/RMSE/ICC/LOOIC 指标
-- compare_performance() 与 test_performance() 支持多模型比较与检验
+- 统一 r2()/icc() 接口覆盖线性、混合效应与 Bayesian 模型
+- check_model() 输出六类诊断面板（后验预测、共线性、残差正态性等）
+- compare_performance() 支持跨类型模型比较、排名与可视化
+- test_performance()/test_bf 按嵌套与否自动选择检验方式
 
 ## 适用场景
 
-- 回归建模后评估拟合优度并选择报告哪些拟合指标
-- 诊断混合模型是否过离散、零膨胀或奇异拟合
-- 对多个候选模型比较性能并排序
+- 论文中报告混合模型的 marginal/conditional R2 与 ICC
+- 检查计数模型是否存在过离散或零膨胀
+- 多个候选模型间用 AIC/BIC/R2 汇总表比较择优
+- 回归建模后可视化检验模型假设
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L16: The primary goal of the **performance** package is to fill this gap and
-> L224: **performance** provides many functions to check model assumptions, like
+> L17: to provide utilities for computing **indices of model quality** and
+> L243: `model_performance()` computes indices of model performance for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "easystats/performance 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-17"]
+    title "easystats/performance 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 1159 --> 1164
-    line [1161, 1160, 1161, 1162, 1163, 1162]
+    line [1161, 1160, 1161, 1162, 1163, 1162, 1162]
 ```
 
-2026-11-18 1,161 → 2026-12-17 1,162（+1）
+2026-11-19 1,161 → 2026-12-18 1,162（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `5c16f5193b5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a8be2fc95dbf` · [字段定义](../../DATASET.md)*

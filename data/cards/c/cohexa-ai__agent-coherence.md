@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cohexa-ai/agent-coherence 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "cohexa-ai/agent-coherence 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-18 15 → 2026-12-17 16（+1）
+2026-11-19 15 → 2026-12-18 16（+1）
 
 
 ---

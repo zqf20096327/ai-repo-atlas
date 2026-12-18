@@ -40,6 +40,18 @@
 > L9:  Open-source fine-tuning and model-hosting platform.
 > L19: Use powerful but expensive LLMs to fine-tune smaller and cheaper models suited to your exact needs. Query your past
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenPipe/OpenPipe 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2838 --> 2840
+    line [2839, 2839]
+```
+
+2026-12-17 2,839 → 2026-12-18 2,839（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e675f30609bf` · [字段定义](../../DATASET.md)*

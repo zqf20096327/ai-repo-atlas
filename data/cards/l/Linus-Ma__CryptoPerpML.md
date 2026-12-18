@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Linus-Ma/CryptoPerpML 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 81 --> 177
-    line [89, 169]
+    title "Linus-Ma/CryptoPerpML 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 73 --> 265
+    line [89, 169, 249]
 ```
 
-2026-12-16 89 → 2026-12-17 169（+80）
+2026-12-16 89 → 2026-12-18 249（+160）
 
 
 ---

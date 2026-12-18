@@ -45,12 +45,12 @@ Microsoft Research 的研究项目代码库：将 GSM8K、BIRD-SQL、BrowseComp+
 ```mermaid
 xychart-beta
     title "microsoft/evolving-intent 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-12-10", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-22", "2026-12-10", "2026-12-18"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-18 30 → 2026-12-17 32（+2）
+2026-11-19 30 → 2026-12-18 32（+2）
 
 
 ---

@@ -42,13 +42,13 @@ Rockpool 是一个用于开发脉冲神经网络（SNN）信号处理应用的 P
 
 ```mermaid
 xychart-beta
-    title "synsense/rockpool 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 92 --> 95
-    line [93, 94, 94]
+    title "synsense/rockpool 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 93 --> 95
+    line [94, 94]
 ```
 
-2026-11-18 93 → 2026-12-17 94（+1）
+2026-11-19 94 → 2026-12-18 94（+0）
 
 
 ---

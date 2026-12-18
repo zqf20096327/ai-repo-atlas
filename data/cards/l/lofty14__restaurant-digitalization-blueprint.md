@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lofty14/restaurant-digitalization-blueprint 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-02", "2026-12-17"]
-    y-axis "stars" 70 --> 73
-    line [71, 72, 72]
+    x-axis ["2026-11-19", "2026-12-02", "2026-12-18"]
+    y-axis "stars" 67 --> 73
+    line [71, 72, 68]
 ```
 
-2026-11-18 71 → 2026-12-17 72（+1）
+2026-11-19 71 → 2026-12-18 68（-3）
 
 
 ---

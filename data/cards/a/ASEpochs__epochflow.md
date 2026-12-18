@@ -44,13 +44,13 @@ EpochFlow（纪流）是 Vue 工作台 + FastAPI 后端的多 Agent 工程项目
 
 ```mermaid
 xychart-beta
-    title "ASEpochs/epochflow 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "ASEpochs/epochflow 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-18 16 → 2026-12-17 17（+1）
+2026-11-19 16 → 2026-12-18 17（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gagolews/genieclust 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 73 --> 76
-    line [75, 74, 74]
+    title "gagolews/genieclust 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-18 75 → 2026-12-17 74（-1）
+2026-11-19 74 → 2026-12-18 74（+0）
 
 
 ---

@@ -42,6 +42,18 @@ AI Manus 是一个自主运行的通用 AI Agent 系统：用户描述需求后�
 > L17: - **Autonomous code execution:** the agent runs code to complete tasks.
 > L18: - **Browser control:** the agent navigates websites, fills in forms, and gathers information.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kzari/Ai-Manus 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-17 8 → 2026-12-18 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `bf94fc72b922` · [字段定义](../../DATASET.md)*

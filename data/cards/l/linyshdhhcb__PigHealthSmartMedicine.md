@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "linyshdhhcb/PigHealthSmartMedicine 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-17"]
-    y-axis "stars" 197 --> 202
-    line [198, 199, 200, 201, 201]
+    title "linyshdhhcb/PigHealthSmartMedicine 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-23", "2026-11-26", "2026-12-18"]
+    y-axis "stars" 198 --> 202
+    line [199, 200, 201, 201]
 ```
 
-2026-11-18 198 → 2026-12-17 201（+3）
+2026-11-19 199 → 2026-12-18 201（+2）
 
 
 ---

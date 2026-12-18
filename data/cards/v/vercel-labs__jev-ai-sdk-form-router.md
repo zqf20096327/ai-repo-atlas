@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vercel-labs/jev-ai-sdk-form-router 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-27", "2026-12-17"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    title "vercel-labs/jev-ai-sdk-form-router 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-11-27", "2026-12-18"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 20]
 ```
 
-2026-11-18 18 → 2026-12-17 20（+2）
+2026-11-19 19 → 2026-12-18 20（+1）
 
 
 ---

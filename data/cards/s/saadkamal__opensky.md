@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 4,598 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护 · 中文 README
+⭐ 4,598 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**用语音或文本控制桌面操作的 AI 桌面 Agent 应用**
+**语音/文本控制桌面操作的开源 AI agent，支持本地运行**
 
-面向 macOS/Windows/Linux 的免费桌面 Agent：用户通过语音或文本下达指令，应用可打开应用、指向按钮、点击、滚动和跨窗口输入。模型连接可选 ChatGPT（经 Codex 登录）、Gemini Live 屏幕串流、OpenRouter、OpenAI 兼容 API，或用 Ollama 加 Whisper 完全离线运行。提供各平台安装包与源码构建；本地优先在活动窗口匹配控件，可避免重复发送截图。限制：Windows 无法控制提权窗口，部分 Linux 桌面环境需源码构建或功能受限。
+跨 macOS、Windows、Linux 的免费 AI 桌面 agent：用户以语音或文本下达指令，它打开应用、指向按钮、点击、滚动和输入。提供四种接入方式：ChatGPT 账号登录、本地模型（约 1.9 GB 下载，数据不出本机）、自有 API key（OpenAI/Google/OpenRouter 等）、连接自建服务器（Ollama/vLLM 等兼容 OpenAI API 的后端）。执行发送、购买、删除等操作前需确认，支持按数字选择控件、保存重复工作流。以签名安装包分发，含自动更新与 74 种语言文档。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 语音/文本驱动的桌面控制：打开应用、指向按钮、点击、滚动、输入
-- 多模型连接：ChatGPT(Codex)、Gemini Live、OpenRouter、OpenAI 兼容 API
-- Ollama + Whisper 离线运行，本地语音与视觉处理
-- 本地控件匹配可零截图零模型调用执行命令
+- 语音或文本控制桌面：打开应用、指向按钮、点击、滚动、输入
+- 四种 AI 接入：ChatGPT 登录/本地模型/API key/自建 OpenAI 兼容服务器
+- 本地优先：语音转文字在本机完成，本地命中控件时可不发送截图
+- 执行敏感操作前确认机制，可逐次批准每次点击与按键
 
 ## 适用场景
 
-- 用语音让 AI 帮我操作桌面完成任务
-- 离线环境下用本地模型控制电脑
-- 通过语音浏览商品并完成购物流程
+- 不碰鼠标键盘，用语音完成购物比价、加购物车等桌面操作
+- 隐私场景下用本地模型离线控制电脑
+- 把每天重复的本地命令序列保存为工作流一键复现
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can ope
-> L52: |Control your desktop offline|Run a vision model in Ollama or MonstarX Studio and add Whisper for voice.|
-> L112: |Access|Free under the MIT license. Built-in commands need no account. Hosted models can cost extra.|Eligible Chat
+> L64: |**Use an API key**|Paste a key from OpenAI, Google, OpenRouter, Vercel, DeepSeek or TrustedRouter. Opensky recogni
+> L65: |**Connect your own server**|Enter the address of Ollama, MonstarX Studio, LM Studio, vLLM, Azure OpenAI or anythin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "saadkamal/opensky 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 248 --> 1418
-    line [345, 1321]
+    title "saadkamal/opensky 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 5023
+    line [345, 1321, 4598]
 ```
 
-2026-12-16 345 → 2026-12-17 1,321（+976）
+2026-12-16 345 → 2026-12-18 4,598（+4,253）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5de4c393fa72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a7103e8e3d80` · [字段定义](../../DATASET.md)*

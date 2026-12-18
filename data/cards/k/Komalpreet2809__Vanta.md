@@ -41,6 +41,18 @@
 > L6: It returns only that person — plus a residue track of everything it removed.
 > L18: **`+9.28 dB`** median SI-SDR on unseen speakers &nbsp;·&nbsp; **`9.5M`** parameters &nbsp;·&nbsp; **`0`** pretraine
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Komalpreet2809/Vanta 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e130b8650c49` · [字段定义](../../DATASET.md)*

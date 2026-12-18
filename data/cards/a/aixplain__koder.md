@@ -47,12 +47,12 @@ aixplain 出品的 AI 编程 agent，以桌面应用（含 Koder/Design/Omni 三
 ```mermaid
 xychart-beta
     title "aixplain/koder 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-18 34 → 2026-12-17 34（+0）
+2026-11-19 34 → 2026-12-18 34（+0）
 
 
 ---

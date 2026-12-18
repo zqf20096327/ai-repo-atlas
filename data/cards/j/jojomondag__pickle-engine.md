@@ -46,12 +46,12 @@ qwengine 的研究分支（Apache-2.0），用 C++20/CUDA 实现，在单张 NVI
 ```mermaid
 xychart-beta
     title "jojomondag/pickle-engine 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-17"]
+    x-axis ["2026-12-09", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-17 3（+0）
+2026-12-09 3 → 2026-12-18 3（+0）
 
 
 ---

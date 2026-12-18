@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "backpropagation6/claude-linkedin-automation 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-11-29", "2026-12-15", "2026-12-17"]
+    title "backpropagation6/claude-linkedin-automation 星数(近 6 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-11-29", "2026-12-15", "2026-12-17", "2026-12-18"]
     y-axis "stars" 32 --> 38
-    line [33, 34, 35, 36, 37]
+    line [33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-18 33 → 2026-12-17 37（+4）
+2026-11-19 33 → 2026-12-18 37（+4）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DaxingVFX/UE-VFX-Skill 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 15 --> 24
-    line [16, 23]
+    title "DaxingVFX/UE-VFX-Skill 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 56
+    line [16, 23, 53]
 ```
 
-2026-12-16 16 → 2026-12-17 23（+7）
+2026-12-16 16 → 2026-12-18 53（+37）
 
 
 ---

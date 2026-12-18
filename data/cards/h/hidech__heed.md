@@ -41,6 +41,18 @@
 > L25: - **Nothing leaves your machine.** Speech recognition, diarization, and AI notes all run locally. No account, no AP
 > L105: - **AI notes with templates**: summary, 1-on-1, standup, interview, brainstorm, customer call, or your own. They r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hidech/heed 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-17 21 → 2026-12-18 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ea20434f3728` · [字段定义](../../DATASET.md)*

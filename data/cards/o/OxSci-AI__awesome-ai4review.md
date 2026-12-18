@@ -41,6 +41,18 @@
 > L40:  - **Scope.** AI for the assessment of scholarly work: referee-report generation, desk screening, reviewer assignme
 > L126: _Ordered by the number of GitHub stars. Products with fewer than 100 stars continue the list inside the collapsed 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OxSci-AI/awesome-ai4review 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1041b36b98e5` · [字段定义](../../DATASET.md)*

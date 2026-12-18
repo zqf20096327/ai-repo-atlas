@@ -41,6 +41,18 @@
 > L5: Progress, settings, answers, essays, flashcards, and chat history are persisted locally in SQLite. Features that req
 > L47: The application can open and use its local exercise library without an AI key, but writing evaluation, flashcard ge
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iFralex/IELTS-Study 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c67cd85c0d1d` · [字段定义](../../DATASET.md)*

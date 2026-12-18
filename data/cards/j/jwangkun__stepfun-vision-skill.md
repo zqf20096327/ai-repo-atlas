@@ -45,12 +45,12 @@ Codex Skill 脚本：当主模型（如 DeepSeek deepseek-v4-flash）不支持�
 ```mermaid
 xychart-beta
     title "jwangkun/stepfun-vision-skill 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-18 16 → 2026-12-17 17（+1）
+2026-11-19 16 → 2026-12-18 17（+1）
 
 
 ---

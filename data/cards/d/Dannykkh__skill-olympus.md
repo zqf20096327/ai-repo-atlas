@@ -41,6 +41,18 @@
 > L49: |**Memory across sessions**|`mnemo` recalls conversational context from tags and evidence, keeps existing memories 
 > L122: Requires Git and Node.js LTS. The target AI CLI can be installed before or after Olympus; rerun the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dannykkh/skill-olympus 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f5273276a816` · [字段定义](../../DATASET.md)*

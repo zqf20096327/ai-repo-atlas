@@ -47,12 +47,12 @@ Python 3.12+ 的实验性开源 CLI：读取 Jira epic/故事/自定义字段（
 ```mermaid
 xychart-beta
     title "engmetrics-ai/engmetrics-ai 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-18 10 → 2026-12-17 10（+0）
+2026-11-19 10 → 2026-12-18 10（+0）
 
 
 ---

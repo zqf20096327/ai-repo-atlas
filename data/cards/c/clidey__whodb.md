@@ -2,9 +2,9 @@
 
 ⭐ 5,084 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/clidey/whodb) · [官网](https://whodb.com) · 组织维护
 
-**自托管数据库管理工作区，AI 可选提供自然语言问答**
+**自托管数据库工作台：浏览、编辑、查询并支持自然语言问答**
 
-WhoDB Community 是一个自托管的数据库工作区，在浏览器中运行，也提供桌面应用和终端 CLI。核心功能包括表格样式浏览编辑数据、交互式 schema 图、多单元格查询暂存板（含自动补全与历史）、数据导入导出与 mock 数据生成，支持 PostgreSQL、MySQL、SQLite、MongoDB、Redis、ClickHouse 等多种数据库。AI 功能为可选项：接入 Ollama、OpenAI、Anthropic、Gemini、LM Studio 或 OpenAI 兼容提供商后可用自然语言提问，本地默认地址为 localhost:11434（Ollama）与 localhost:1234（LM Studio）。
+WhoDB Community 是一个轻量级自托管数据库工作区，运行于浏览器，另提供桌面应用与终端 CLI。功能包括表格风格的数据浏览与内联编辑、交互式 schema 关系图、多格查询暂存板（自动补全与历史）、导入导出与 mock 数据生成。AI 聊天为可选功能：可接入 Ollama、LM Studio 等本地模型或 OpenAI、Anthropic、Gemini 等托管 provider，用自然语言提问。支持约 19 种数据库，社区版为 Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ WhoDB Community 是一个自托管的数据库工作区，在浏览器中运行�
 
 ## 能力要点
 
-- 支持 20 种左右数据库源的连接与管理
-- 交互式 schema 图与表格样式数据编辑
-- CLI 内置终端 UI 与 MCP 服务器（whodb mcp serve）
-- AI 提供商可在界面内直接添加，本地支持 Ollama 与 LM Studio
+- 支持 PostgreSQL、MySQL、MongoDB、Redis、ClickHouse、Elasticsearch 等 19 种数据源
+- 可选 AI provider：本地（Ollama/LM Studio）与托管（OpenAI/Anthropic/Gemini/OpenAI 兼容）
+- 内置 MCP 服务器，CLI 提供 `whodb mcp serve` 命令供 AI 工具接入
+- 提供 Docker、桌面应用（macOS/Windows/Snap）与 npm CLI 多种分发方式
 
 ## 适用场景
 
-- 在网页或终端中统一管理本地和远程数据库连接
-- 通过 schema 图理解表结构与表间关系
-- 接入本地 Ollama 用自然语言查询数据库
-- 开发测试时导入导出数据或生成 mock 数据
+- 在一个界面里浏览、编辑和查询多种数据库
+- 通过交互式关系图理解表之间的 schema 结构
+- 用自然语言向数据库提问（本地或托管 AI provider）
+- 通过 CLI 与 MCP server 在终端操作数据库并供 AI 工具调用
 
 ## 场景标签
 
@@ -40,19 +40,20 @@ WhoDB Community 是一个自托管的数据库工作区，在浏览器中运行�
 
 > L36: WhoDB gives you one place to explore your databases, edit data, run queries, and understand how a schema fits toget
 > L38: Use it when you want to inspect a local database, help a teammate explore unfamiliar data, or work without installi
+> L60: - **Ask questions in plain English** using a local or hosted AI provider that you choose.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "clidey/whodb 星数(近 19 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17"]
-    y-axis "stars" 5058 --> 5086
-    line [5060, 5063, 5064, 5065, 5066, 5069, 5070, 5071, 5074, 5077, 5076, 5079, 5080, 5081, 5082, 5084, 5081, 5083, 5083]
+    title "clidey/whodb 星数(近 18 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18"]
+    y-axis "stars" 5061 --> 5086
+    line [5063, 5064, 5065, 5066, 5069, 5070, 5071, 5074, 5077, 5076, 5079, 5080, 5081, 5082, 5084, 5081, 5083, 5084]
 ```
 
-2026-11-18 5,060 → 2026-12-17 5,083（+23）
+2026-11-19 5,063 → 2026-12-18 5,084（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fc9bde0ada70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0e332745a02b` · [字段定义](../../DATASET.md)*

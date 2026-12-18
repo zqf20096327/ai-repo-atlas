@@ -45,12 +45,12 @@ Distributed Networks Institute (DNI) 是华盛顿特区非营利孵化器 BlockS
 ```mermaid
 xychart-beta
     title "1712n/dn-institute 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-18 48 → 2026-12-17 48（+0）
+2026-11-19 48 → 2026-12-18 49（+1）
 
 
 ---

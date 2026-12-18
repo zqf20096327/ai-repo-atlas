@@ -45,12 +45,12 @@ Crabforge 在本地暴露单一带鉴权的 HTTP 端点，客户端通过 provid
 ```mermaid
 xychart-beta
     title "blueokanna/Crabforge 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
+    x-axis ["2026-12-14", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-17 3（+0）
+2026-12-14 3 → 2026-12-18 3（+0）
 
 
 ---

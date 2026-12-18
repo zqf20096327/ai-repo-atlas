@@ -41,6 +41,18 @@
 > L25: - **AI and agent UI.** Chat composers, streaming answers, agent plans, run graphs and traces, tool calls, approval 
 > L64: - **Built for AI products.** Feed a run store from your agent stream and show it as a graph, lanes, a plan, a water
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuocHuannn/some-uiux 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `a3d89c8b67fb` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ MemoHood 是面向 hermes-agent 的记忆提供方插件（memory.provider），
 ```mermaid
 xychart-beta
     title "maximskorohod/memohood 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-18 27 → 2026-12-17 27（+0）
+2026-11-19 27 → 2026-12-18 27（+0）
 
 
 ---

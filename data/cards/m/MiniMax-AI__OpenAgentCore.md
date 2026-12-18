@@ -2,9 +2,9 @@
 
 ⭐ 374 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MiniMax-AI/OpenAgentCore) · [官网](https://openagentcore.dev/) · 组织维护 · 中文 README
 
-**自托管的 Managed Agents 开源实现：长会话运行调用工具的 agent**
+**自托管的开源 Managed Agents 运行时：定义一次、沙箱长会话运行**
 
-用 Go 编写的 agent 运行时基础设施，实现 Managed Agents：一次定义 agent，在长会话中调用工具并在独立沙箱中工作。控制平面、Runner、Dispatcher 为同一二进制的角色，事件持久化到 MySQL，会话可在服务器重启后存活、中断时插入新消息并可回读或流式读取。沙箱支持容器、microVM 或 E2B，空闲时停止但保留 /workspace 文件。提供 Console（英/中）、CLI 与 API 三种访问方式，支持 Feishu/Lark 接入，MIT 许可。
+以 Go 实现的开源 Managed Agents 基础设施：定义一次 agent，即可在自有机器上、使用自有模型的隔离沙箱中运行长会话，会话中调用工具、读写工作区文件。提供 Web Console 管理界面与 `oac` CLI，覆盖模型接入、agent/环境/会话管理、凭据管理、模板分发、权限控制，并支持与 Feishu/Lark 对接及多机部署模式。Linux 下经 Docker 安装脚本部署，也可从源码构建。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 会话事件持久化到 MySQL，重启后可恢复并可随时流式读取
-- 每会话独立沙箱（容器/microVM/E2B），空闲沙箱停止但文件保留
-- 兼容 Anthropic Messages 与 OpenAI Chat Completions 端点，含 Ollama 等本地端点
-- Console（中英双语）、CLI 与 API 提供同一套操作，按 Space 隔离权限
+- agent 定义一次后在独立沙箱中运行长会话并调用工具
+- 提供 Console 网页界面与 oac CLI 两种使用方式
+- 支持凭据管理、模板分发、多机部署模式
+- 可对接 Feishu/Lark 与 agent 对话
 
 ## 适用场景
 
-- 在自己服务器上自托管长时运行的 agent 会话
-- 让 agent 在隔离沙箱中执行命令和编辑文件
-- 通过 API 或 CLI 从脚本和其他 agent 调用 agent
-- 从飞书/Lark 与 agent 对话
+- 自托管运行调用工具完成任务的 agent
+- 让其他脚本或 agent 通过 CLI 调用 agent
+- 把可复用的 agent 配置打包成模板交给他人
 
 ## 场景标签
 
@@ -39,20 +38,20 @@
 ## 证据(README 行号)
 
 > L5: An open-source implementation of Managed Agents. Define an agent once, then run it in long sessions that call tools 
-> L49: |Control plane|Serves the API and the Console, and writes every event to MySQL|
+> L21: Open the Console address it prints, create the account, and follow the three steps: connect a model, create an agen
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/OpenAgentCore 星数(近 16 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 326 --> 376
-    line [330, 331, 344, 346, 351, 352, 354, 357, 358, 360, 361, 362, 365, 366, 367, 372]
+    title "MiniMax-AI/OpenAgentCore 星数(近 17 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 326 --> 378
+    line [330, 331, 344, 346, 351, 352, 354, 357, 358, 360, 361, 362, 365, 366, 367, 372, 374]
 ```
 
-2026-11-18 330 → 2026-12-17 372（+42）
+2026-11-19 330 → 2026-12-18 374（+44）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `164443855240` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fc504bb25ef6` · [字段定义](../../DATASET.md)*

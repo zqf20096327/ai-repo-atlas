@@ -42,6 +42,18 @@
 > L148:     C["OpenAI / Anthropic client"] --> H["HTTP server<br/>/v1/chat/completions<br/>/v1/messages"]
 > L153: The server is OpenAI- and Anthropic-compatible at the edge and single-provider underneath. A request either restor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BlackRiver-AI/DeepRiver-Flash-Server 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-17 5 → 2026-12-18 7（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `217e41e09d4f` · [字段定义](../../DATASET.md)*

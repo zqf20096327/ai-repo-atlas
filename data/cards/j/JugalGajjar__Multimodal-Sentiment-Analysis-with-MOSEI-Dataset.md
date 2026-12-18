@@ -45,12 +45,12 @@ X-MoFE 是一个多模态融合架构项目，针对情感与情绪理解任务�
 ```mermaid
 xychart-beta
     title "JugalGajjar/Multimodal-Sentiment-Analysis-with-MOSEI-Dataset 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-16", "2026-12-18"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-16 15 → 2026-12-17 15（+0）
+2026-12-16 15 → 2026-12-18 15（+0）
 
 
 ---

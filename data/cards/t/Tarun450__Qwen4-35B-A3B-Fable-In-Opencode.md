@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tarun450/Qwen4-35B-A3B-Fable-In-Opencode 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 5 --> 9
-    line [6, 8]
+    title "Tarun450/Qwen4-35B-A3B-Fable-In-Opencode 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-12-16 6 → 2026-12-17 8（+2）
+2026-12-16 6 → 2026-12-18 9（+3）
 
 
 ---

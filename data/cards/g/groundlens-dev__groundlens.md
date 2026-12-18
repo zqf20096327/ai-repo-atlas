@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "groundlens-dev/groundlens 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-16", "2026-12-18"]
+    y-axis "stars" 33 --> 59
+    line [35, 57]
 ```
 
-2026-12-16 35 → 2026-12-17 35（+0）
+2026-12-16 35 → 2026-12-18 57（+22）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 4,539 · Zig · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/zml/zml) · [官网](https://zml.ai) · 组织维护
 
-**跨硬件 AI 推理编译栈：一份代码编译到 NVIDIA/AMD/Intel/TPU/Trainium**
+**面向多硬件加速器的生产级 AI 推理栈**
 
-用 Zig 语言、MLIR 与 Bazel 构建的生产推理栈，将 AI 工作负载编译到 NVIDIA CUDA、AMD ROCm、Intel OneAPI、Google TPU 与 AWS Trainium/Inferentia 2 等加速器，无需改写代码。通过 bazel 构建与运行，提供 LLM CLI（支持 Llama 3.1/3.2、Qwen、LFM）、MNIST、分片、IO 与基准测试示例；模型可从 Hugging Face、本地目录或 S3 加载。构建唯一前置依赖是 bazel，源码方式安装运行，Apache 2.0 许可。
+ZML 是一个用 Zig、MLIR 和 Bazel 构建的推理栈，目标是把 AI 工作负载与专有硬件解耦：同一份代码可编译到 NVIDIA、AMD、Intel、TPU、Trainium 等加速器，通过平台开关切换目标。内置 LLM 示例 CLI 支持 Llama 3.1/3.2、Qwen 3.5、LFM 2.5，模型可从 Hugging Face、本地目录或 S3 加载。构建依赖 bazel（经 bazelisk 安装），无 pip/docker 安装路径。采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一份代码编译到 NVIDIA/AMD/Intel/TPU/Trainium 多种加速器
-- 统一 LLM CLI，支持从 hf://、本地目录、S3 加载模型
-- 逻辑网格、切分与分片本地执行的 sharding 示例
-- 基于 Zig/MLIR/Bazel 构建，唯一前置依赖为 bazel
+- 同一代码库编译到 NVIDIA/AMD/Intel/TPU/Trainium 多种加速器
+- 统一 LLM CLI 示例支持 Llama、Qwen、LFM 模型
+- 支持 hf://、本地目录、s3:// 多来源模型加载
+- 提供 MNIST、sharding、benchmark 等示例与测试入口
 
 ## 适用场景
 
-- 在多种加速器硬件上部署同一模型而无需改写代码
-- 通过 CLI 直接运行 Llama/Qwen 等开源 LLM 推理
-- 测量模型加载与执行性能，探索张量切分部署
+- 在多种加速器硬件上部署同一套推理代码
+- 本地运行 Llama/Qwen 模型的交互式对话
+- 学习模型分片与 profiler 输出机制
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L9: ZML is a production inference stack, purpose-built to decouple AI workloads from proprietary hardware.
-> L13: Compiled directly to NVIDIA, AMD, INTEL, TPU, Trainium for peak hardware performance on any accelerator. No rewriti
-> L83: ## Running Models on GPU / TPU
+> L51: The main LLM example is `//examples/llm`. It currently supports:
+> L22: We use `bazel` to build ZML and its dependencies. The only prerequisite is
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zml/zml 星数(近 23 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 4234 --> 4564
-    line [4261, 4263, 4273, 4295, 4309, 4325, 4342, 4347, 4350, 4351, 4355, 4361, 4370, 4509, 4518, 4522, 4526, 4530, 4533, 4535, 4534, 4537, 4536]
+    title "zml/zml 星数(近 24 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 4234 --> 4566
+    line [4261, 4263, 4273, 4295, 4309, 4325, 4342, 4347, 4350, 4351, 4355, 4361, 4370, 4509, 4518, 4522, 4526, 4530, 4533, 4535, 4534, 4537, 4536, 4539]
 ```
 
-2026-11-18 4,261 → 2026-12-17 4,536（+275）
+2026-11-19 4,261 → 2026-12-18 4,539（+278）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `46051c1f7983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ed3303b9dca1` · [字段定义](../../DATASET.md)*

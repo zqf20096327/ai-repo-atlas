@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kleinicke/fastforks 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 65 --> 68
-    line [66, 67]
+    title "kleinicke/fastforks 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 65 --> 69
+    line [66, 67, 68]
 ```
 
-2026-12-16 66 → 2026-12-17 67（+1）
+2026-12-16 66 → 2026-12-18 68（+2）
 
 
 ---

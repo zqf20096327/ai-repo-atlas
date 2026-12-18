@@ -2,9 +2,9 @@
 
 ⭐ 555 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/radareorg/r2ai) · [官网](https://www.radare.org) · 组织维护
 
-**radare2 逆向工程工具的 LLM 插件，辅助反编译与分析**
+**radare2 的 LLM 插件：逆向分析中直接问答与任务执行**
 
-为 radare2 提供的两个插件：r2ai（原生 AI 插件）与 decai（侧重反编译的 r2js 插件），将 LLM 接入逆向工作流。支持自定义角色与提示词、r2pipe 脚本化、REPL 与批处理模式、ReAct 函数调用自动执行任务，内置向量数据库支持对 markdown/代码/文本文件做 RAG，并可将 r2 命令输出嵌入后提问。通过 r2pm 安装，API key 经环境变量或配置文件设置。
+为 radare2 提供两个 AI 插件：r2ai（原生插件）与 decai（r2js 插件，侧重反编译）。在 r2 shell 中注入 r2ai 命令，支持自定义角色与提示词、CLI 或 r2 提示符下的 repl/批处理模式、ReAct 函数调用自动解题，可接本地与远程语言模型，并支持对本地 Markdown 文档做检索问答（默认关闭）。通过 r2pm 安装，API key 经环境变量或配置文件设置。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- ReAct 模式通过函数调用自动解决任务
-- 本地与远程模型均可接入（ollama、openai、anthropic 等）
-- 内置向量数据库，对 markdown/代码/文本做 RAG
-- 经 r2pm 安装，提供 r2ai 命令与 r2pipe 脚本化接口
+- r2ai 与 decai 两个 radare2 插件，decai 侧重反编译
+- ReAct 自动模式通过函数调用完成任务
+- 支持本地与远程语言模型（ollama、openai、grok、anthropic 等）
+- 本地 Markdown 文档检索问答，可自定义 data.path
 
 ## 适用场景
 
-- 在 radare2 中用自然语言解释当前分析的函数
-- 借助 LLM 辅助反编译与去混淆分析
-- 对恶意软件样本做 AI 辅助分析
-- 将 r2 命令输出交给模型回答问题
+- 逆向分析中直接向模型询问当前函数的行为
+- 用自动模式让模型调用工具完成分析任务
+- 基于本地文档离线查询 r2ai 与 radare2 用法
 
 ## 场景标签
 
-`RAG` `编码 Agent` · 领域:编码与开发
+`网络安全` `AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: * **r2ai** - native AI plugin for radare2
+> L33: * Support Automatic (ReAct) mode to solve tasks using function calling
 > L34: * Use local and remote language models (ollama, openai, grok, anthropic, ..)
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "radareorg/r2ai 星数(近 10 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-17"]
-    y-axis "stars" 543 --> 555
-    line [544, 545, 546, 547, 548, 549, 551, 552, 553, 554]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 544 --> 556
+    line [545, 546, 547, 548, 549, 551, 552, 553, 554, 555]
 ```
 
-2026-11-18 544 → 2026-12-17 554（+10）
+2026-11-19 545 → 2026-12-18 555（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9ed9d52cf969` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5f564fa41e1a` · [字段定义](../../DATASET.md)*

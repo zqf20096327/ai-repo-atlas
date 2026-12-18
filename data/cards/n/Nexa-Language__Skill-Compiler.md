@@ -46,12 +46,12 @@ SkCC 是用 Rust 实现的 LLM Agent 技能编译框架：通过 Syntax Parser �
 ```mermaid
 xychart-beta
     title "Nexa-Language/Skill-Compiler 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-18 25 → 2026-12-17 25（+0）
+2026-11-19 25 → 2026-12-18 25（+0）
 
 
 ---

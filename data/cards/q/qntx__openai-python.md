@@ -2,9 +2,9 @@
 
 ⭐ 262 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/qntx/openai-python) · [官网](https://pypi.org/project/x402-openai/) · 个人维护
 
-**带 x402 透明支付支持的 OpenAI Python 客户端替换库**
+**支持 x402 透明支付的 OpenAI Python 客户端替代库**
 
-以 MIT 许可发布的 Python 客户端库，定位为 OpenAI 官方 Python 客户端的 drop-in 替代品，在保持原有接口的同时加入 x402 协议的透明支付支持，主题标签涉及 agent、ethereum、solana、web3 等。README 仅含一句定位描述与许可声明，未给出安装命令、使用示例或支付机制细节，具体功能与限制无法从现有内容核验。
+一个 Python 客户端库，以 drop-in 方式替换 OpenAI 官方 Python SDK，并在请求过程中透明地加入 x402 支付支持，相关主题标签涉及 ethereum、solana、web3。用户文档位于 docs/ 目录，贡献者规则位于 AGENTS.md。README 内容简短，具体支付机制、支持的网络细节与安装方式未在可见部分说明，采用 MIT 许可证。
 
 ## 筛选速览
 
@@ -20,13 +20,14 @@
 
 ## 能力要点
 
-- OpenAI Python 客户端的 drop-in 替代
-- 内置 x402 透明支付支持
+- 以 drop-in 方式兼容 OpenAI Python 客户端用法
+- 在客户端层面透明加入 x402 支付支持
+- 采用 MIT 许可证
 
 ## 适用场景
 
-- 在 OpenAI API 调用中接入 x402 支付通道
-- 为 web3/加密支付场景的 LLM 应用提供客户端
+- 在 Python 中调用 OpenAI 兼容接口并使用 x402 支付
+- 为 agent 应用接入按请求付费的 API 支付能力
 
 ## 场景标签
 
@@ -41,13 +42,13 @@
 ```mermaid
 xychart-beta
     title "qntx/openai-python 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 261 --> 263
     line [262, 262]
 ```
 
-2026-11-18 262 → 2026-12-17 262（+0）
+2026-11-19 262 → 2026-12-18 262（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 low · 依据 README sha `e31aaa1ebfc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `989f765772ed` · [字段定义](../../DATASET.md)*

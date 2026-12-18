@@ -1,10 +1,10 @@
 # jjang-ai/vmlx
 
-⭐ 940 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
+⭐ 940 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 组织维护
 
-**Apple Silicon 上的自托管 MLX 推理服务器，兼容 OpenAI/Anthropic/Ollama API**
+**Apple Silicon 本地推理引擎，兼容多种 API 格式运行 MLX 模型**
 
-面向 Apple Silicon 的自托管推理服务器，运行 MLX 格式的 LLM、VLM 与图像生成/编辑、TTS/STT、嵌入与重排序模型，模型可指向 HuggingFace 仓库或本地路径。提供 OpenAI、Anthropic、Ollama 三种兼容线格式的 HTTP API，内置连续批处理、前缀/分页 KV 缓存、KV 缓存量化、投机解码等推理引擎特性，并支持跨多台 Mac 的流水线并行分布式推理。随附 PyPI 包与 macOS 桌面应用 MLX Studio；运行不依赖第三方 API key。
+面向 Apple Silicon 的自托管推理引擎：加载 MLX 格式的 LLM/VLM、图像生成/编辑与本地视频生成模型，提供 OpenAI、Responses、Anthropic、Ollama 兼容的 HTTP API，100% 离线运行。内建连续批处理、多级 KV/磁盘缓存、投机解码、跨 Mac 分布式流水线并行与工具调用/推理解析器；另提供 MLX Studio 桌面应用（聊天 UI、模型管理、API 网关）。仅支持 M1–M5 的 Mac，依赖 Python/uv 安装。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 兼容 OpenAI + Anthropic + Ollama 线格式的 HTTP API，无需第三方 API key
-- 推理引擎含连续批处理、前缀/分页 KV 缓存、KV 量化、投机与 Prompt Lookup 解码
+- OpenAI/Responses/Anthropic/Ollama 兼容 API，100% 离线
 - 跨多台 Mac 的流水线并行分布式推理（TB5/以太网/WiFi/Tailscale）
-- 桌面应用 MLX Studio：聊天、服务器管理、图像生成、模型转换与诊断
+- 5 层缓存架构：prefix cache、paged KV、KV 量化、SSD 持久缓存
+- 文本/视觉/音频/图像生成/视频生成多模态端点
 
 ## 适用场景
 
-- 在 Mac 上本地运行 MLX 模型并暴露 OpenAI/Anthropic 兼容 API
-- 用 Ollama CLI 或 OpenAI SDK 接入本地自托管模型
-- 单台 Mac 显存不够时跨多台 Mac 分层运行大模型
-- 本地生成与编辑图像、运行 TTS/STT/嵌入/重排序
+- 在 Mac 上离线运行 LLM 并用现有 OpenAI/Anthropic SDK 客户端调用
+- 单台 Mac 内存不够时用多台 Mac 分层加载大模型
+- 本地生成与编辑图像、生成视频与语音（TTS/STT）
+- 通过一个网关端口同时管理多个已加载模型
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` · 领域:内容生成
+`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5:  Self-hosted inference server for LLMs, VLMs, and image generation on Apple Silicon.
-> L6:  OpenAI + Anthropic + Ollama compatible HTTP API. Self-hosted; no third-party API keys required.
-> L63: The vMLX inference server is now running at `http://0.0.0.0:8000` with an OpenAI + Anthropic compatible API. Works 
+> L5:  Self-hosted inference engine for LLMs, VLMs, multi-reference image generation/editing, and local video generation o
+> L6:  OpenAI, Responses, Anthropic, and Ollama compatible HTTP APIs — 100% offline, no cloud API keys required.
+> L233: The desktop app runs an **API Gateway** on a single port (default `8080`) that routes requests to all loaded model
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jjang-ai/vmlx 星数(近 15 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 921 --> 937
-    line [922, 923, 924, 925, 927, 928, 930, 929, 928, 929, 930, 933, 935, 936, 936]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18"]
+    y-axis "stars" 921 --> 941
+    line [922, 923, 924, 925, 927, 928, 930, 929, 928, 929, 930, 933, 935, 936, 940]
 ```
 
-2026-11-18 922 → 2026-12-17 936（+14）
+2026-11-19 922 → 2026-12-18 940（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `115f30546281` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `02846cf4c587` · [字段定义](../../DATASET.md)*

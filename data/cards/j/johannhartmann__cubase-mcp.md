@@ -42,6 +42,18 @@
 > L44: cubase-mcp is a VST3 plug-in that Cubase loads as an extension. It drives Cubase's own internal project and
 > L37:  `claude mcp add --scope user --transport http cubase-mcp http://127.0.0.1:7720/mcp`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "johannhartmann/cubase-mcp 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6a0835e724db` · [字段定义](../../DATASET.md)*

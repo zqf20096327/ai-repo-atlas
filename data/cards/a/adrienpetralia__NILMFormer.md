@@ -46,12 +46,12 @@ ACM SIGKDD 2025 论文 NILMFormer 的官方 PyTorch 代码库，提供序列到�
 ```mermaid
 xychart-beta
     title "adrienpetralia/NILMFormer 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-18 57 → 2026-12-17 57（+0）
+2026-11-19 57 → 2026-12-18 57（+0）
 
 
 ---

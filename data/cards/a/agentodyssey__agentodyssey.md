@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentodyssey/agentodyssey 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-12-17"]
+    title "agentodyssey/agentodyssey 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-17", "2026-12-18"]
     y-axis "stars" 56 --> 60
-    line [57, 58, 59]
+    line [57, 58, 59, 59]
 ```
 
-2026-11-18 57 → 2026-12-17 59（+2）
+2026-11-19 57 → 2026-12-18 59（+2）
 
 
 ---

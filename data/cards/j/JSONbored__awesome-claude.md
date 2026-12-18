@@ -2,9 +2,9 @@
 
 ⭐ 308 · MDX · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**面向 Claude 开发者的资源目录：收录 1500+ 条 agents/MCP/skills 条目**
+**Claude 与 AI 工作流资源的策展目录与分发渠道**
 
-HeyClaude 是一个人工策展的 Claude 生态资源目录，收录 MCP 服务器（559）、agents（106）、skills（203）、rules、commands、hooks、guides 等分类条目，每条带来源链接、安装说明与安全备注。收录标准要求可复现的工作流示例、来源与费用披露，拒绝联盟链接与纯推广页。项目含 npm MCP 包、Raycast 扩展、静态数据导出与只读 MCP 服务器等分发形式，内容经 pnpm 校验流程与维护者人工审核。
+HeyClaude 收录 MCP 服务器、技能、钩子、代理、规则、命令、指南等资源条目，共 1495+ 条，附来源链接、安装说明与安全提示。面向使用 Claude 构建应用的开发者。通过 npx 命令安装目录条目，支持 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 等编码代理；在 Claude Code 中兼作插件市场。收录流程由维护者审核，拒绝联盟链接与无可用工作流的推广内容。提供只读 MCP 服务器、Raycast 扩展与静态数据导出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HeyClaude 是一个人工策展的 Claude 生态资源目录，收录 MCP 服务
 
 ## 能力要点
 
-- 1501+ 条文件化条目，按 11 个分类组织（MCP 服务器 559、agents 106、skills 203 等）
-- 收录规则要求来源链接、安装步骤、费用与数据共享披露，拒绝联盟返利链接
-- 提供 npm MCP 包、Raycast 扩展、registry feed 与 LLM 文本导出多种访问方式
-- 赞助位与收录分离，声明不接受注册分成
+- 1495+ 文件化条目，覆盖 10 类资源（代理 105、MCP 服务器 555、工具 210、技能 203 等）
+- npx -y @heyclaude/mcp install 一条命令安装任意条目
+- 兼容 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 五种编码代理
+- 在 Claude Code 中兼作插件市场（/plugin marketplace add）
 
 ## 适用场景
 
-- 为 Claude Code 或 Claude Desktop 查找可用的 MCP 服务器与 skills
-- 按分类浏览社区 agent 提示词与 hook 配置方案
-- 提交自己的 Claude 工作流资源进入目录
+- 为 Claude 工作流查找 MCP 服务器与技能包
+- 在终端用一条命令安装代理、规则或 MCP 服务器条目
+- 将常用条目组合为一个链接分享给团队
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ HeyClaude 是一个人工策展的 Claude 生态资源目录，收录 MCP 服务
 ## 证据(README 行号)
 
 > L3: HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explor
-> L55: Directory listings are free. We review free and paid tools on the same terms. No free tier is required.
-> L106: 2. For direct content PRs, run `pnpm validate:content:strict` and do not commit generated output.
+> L11: ## Explore The Directory
+> L53: ## Install From The Terminal
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "JSONbored/awesome-claude 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-17"]
+    title "JSONbored/awesome-claude 星数(近 8 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-17", "2026-12-18"]
     y-axis "stars" 307 --> 311
-    line [310, 309, 310, 309, 308, 309, 308]
+    line [310, 309, 310, 309, 308, 309, 308, 308]
 ```
 
-2026-11-18 310 → 2026-12-17 308（-2）
+2026-11-19 310 → 2026-12-18 308（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `853e584229b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b2b4d5fae386` · [字段定义](../../DATASET.md)*

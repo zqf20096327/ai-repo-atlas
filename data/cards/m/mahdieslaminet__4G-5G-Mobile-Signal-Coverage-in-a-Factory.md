@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mahdieslaminet/4G-5G-Mobile-Signal-Coverage-in-a-Factory 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
+    x-axis ["2026-12-13", "2026-12-18"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-13 25 → 2026-12-17 25（+0）
+2026-12-13 25 → 2026-12-18 25（+0）
 
 
 ---

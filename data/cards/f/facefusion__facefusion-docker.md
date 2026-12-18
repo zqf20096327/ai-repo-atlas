@@ -2,9 +2,9 @@
 
 ⭐ 560 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/facefusion/facefusion-docker) · [官网](https://facefusion.io) · 组织维护
 
-**面部替换与唇形同步平台的 Docker 部署镜像**
+**FaceFusion 人脸换脸/口型同步平台的 Docker 部署镜像**
 
-FaceFusion 的 Docker 封装，提供 CPU、CUDA、TensorRT、ROCm 四种 compose 配置，git clone 后用 docker compose 一键启动，通过 Web UI（不同后端对应不同本地端口）访问主平台的换脸、唇形同步等功能。README 本身不含功能说明，细节需查阅主项目文档。适合不想自行配置 Python 环境与 GPU 依赖的用户。
+facefusion-docker 提供 FaceFusion 平台的容器化分发：通过 docker compose 分别启动 CPU、CUDA、TensorRT、ROCm 四种配置的容器，各容器在固定端口提供 Web 界面访问。安装路径为 git clone 本仓库后按硬件选择 compose 文件运行，文档指向主项目页面。README 未展开具体人脸处理功能细节，需查阅上游文档。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ FaceFusion 的 Docker 封装，提供 CPU、CUDA、TensorRT、ROCm 四种 compos
 
 ## 能力要点
 
-- 提供 CPU/CUDA/TensorRT/ROCm 四种 docker compose 运行配置
-- git clone 后 docker compose 即可启动
-- Web UI 经本地端口访问（7865/7870/7875/7880）
+- 提供 CPU/CUDA/TensorRT/ROCm 四种 docker compose 配置
+- 容器内置 Web 界面（localhost 各端口）
+- git clone + docker compose 即可运行
 
 ## 适用场景
 
-- 在容器中运行换脸与唇形同步工具
-- 按 GPU 类型（CUDA/TensorRT/ROCm）选择镜像部署
-- 避免本地配置依赖，用 Docker 隔离环境
+- 用 Docker 容器方式部署 FaceFusion 人脸处理平台
+- 在 NVIDIA GPU 环境下以 CUDA/TensorRT 容器运行
+- 在 AMD ROCm 环境下运行人脸换脸与口型同步功能
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: > Industry leading face manipulation platform.
-> L23: docker compose -f docker-compose.cpu.yml up
+> L20: Run the `CPU` container:
 > L26: Run the `CUDA` container:
 
 ## 星数曲线
@@ -45,13 +45,13 @@ FaceFusion 的 Docker 封装，提供 CPU、CUDA、TensorRT、ROCm 四种 compos
 ```mermaid
 xychart-beta
     title "facefusion/facefusion-docker 星数(近 8 点)"
-    x-axis ["2026-11-17", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-16", "2026-12-18"]
     y-axis "stars" 557 --> 561
     line [560, 559, 558, 559, 560, 559, 560, 560]
 ```
 
-2026-11-17 560 → 2026-12-17 560（+0）
+2026-11-18 560 → 2026-12-18 560（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `2085abc8b358` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dcfb9a0f21c9` · [字段定义](../../DATASET.md)*

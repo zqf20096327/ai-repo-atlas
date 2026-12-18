@@ -47,12 +47,12 @@ unslop 是一个面向编码 agent（Claude Code 及任何读取 SKILL.md 的 ag
 ```mermaid
 xychart-beta
     title "SalvatoreCampagnese/unslop-skill 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-18 12 → 2026-12-17 12（+0）
+2026-11-19 12 → 2026-12-18 13（+1）
 
 
 ---

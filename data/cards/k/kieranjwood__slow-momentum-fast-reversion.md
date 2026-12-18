@@ -44,13 +44,13 @@ Oxford 研究者论文《Slow Momentum with Fast Reversion: A Trading Strategy U
 
 ```mermaid
 xychart-beta
-    title "kieranjwood/slow-momentum-fast-reversion 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-27", "2026-11-30", "2026-12-17"]
+    title "kieranjwood/slow-momentum-fast-reversion 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-11-27", "2026-11-30", "2026-12-17", "2026-12-18"]
     y-axis "stars" 277 --> 282
-    line [278, 279, 280, 281]
+    line [278, 279, 280, 281, 281]
 ```
 
-2026-11-18 278 → 2026-12-17 281（+3）
+2026-11-19 278 → 2026-12-18 281（+3）
 
 
 ---

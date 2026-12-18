@@ -45,12 +45,12 @@ DesysFlow OSS 读取代码库与产品目标，通过 LangGraph 多 agent 流水
 ```mermaid
 xychart-beta
     title "kmeanskaran/desysflow-oss 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-18 22 → 2026-12-17 22（+0）
+2026-11-19 22 → 2026-12-18 22（+0）
 
 
 ---

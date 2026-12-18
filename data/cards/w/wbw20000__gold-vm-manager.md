@@ -41,6 +41,18 @@
 > L14: 在 Apple Silicon Mac 上，为 Claude Desktop 和 Claude Code 准备一台独立的 Debian 桌面。也可以创建完整的 macOS 虚拟机。每台机器独立配置代理和共享目录，项目目录默认只读。
 > L64: 免费的开源底座 **Gold VM Manager** 永久完整可用。如果你希望让宿主机上的 AI 总控（Antigravity、Codex CLI、DeepSeekHarness、Claude Code、Orca、Cursor 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wbw20000/gold-vm-manager 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
+```
+
+2026-12-17 17 → 2026-12-18 18（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `19c4cfbadc99` · [字段定义](../../DATASET.md)*

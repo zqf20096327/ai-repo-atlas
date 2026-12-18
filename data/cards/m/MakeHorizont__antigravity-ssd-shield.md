@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MakeHorizont/antigravity-ssd-shield 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "MakeHorizont/antigravity-ssd-shield 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 3 --> 8
-    line [4, 7]
+    line [4, 7, 7]
 ```
 
-2026-12-16 4 → 2026-12-17 7（+3）
+2026-12-16 4 → 2026-12-18 7（+3）
 
 
 ---

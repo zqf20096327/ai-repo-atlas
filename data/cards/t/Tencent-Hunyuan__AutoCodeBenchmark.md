@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/AutoCodeBenchmark 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
+    title "Tencent-Hunyuan/AutoCodeBenchmark 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-17", "2026-12-18"]
     y-axis "stars" 436 --> 440
-    line [439, 437, 438]
+    line [439, 437, 438, 438]
 ```
 
-2026-11-18 439 → 2026-12-17 438（-1）
+2026-11-19 439 → 2026-12-18 438（-1）
 
 
 ---

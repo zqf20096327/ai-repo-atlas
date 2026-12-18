@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "egemenozen1/pytorch-forecasting-tft 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-17"]
+    x-axis ["2026-12-02", "2026-12-18"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-02 21 → 2026-12-17 21（+0）
+2026-12-02 21 → 2026-12-18 21（+0）
 
 
 ---

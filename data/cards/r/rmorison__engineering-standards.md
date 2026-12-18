@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmorison/engineering-standards 星数(近 2 点)"
-    x-axis ["2026-11-17", "2026-12-17"]
+    x-axis ["2026-11-18", "2026-12-18"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-17 14 → 2026-12-17 14（+0）
+2026-11-18 14 → 2026-12-18 14（+0）
 
 
 ---

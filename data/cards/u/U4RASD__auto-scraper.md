@@ -41,6 +41,18 @@
 > L11: On a cache miss, a **strong agent** fetches the page, searches large responses through an on-disk doc store, writes
 > L18: Both call OpenRouter (OpenAI-compatible API), so you can configure `STRONG_MODEL` and `MODERATE_MODEL` independentl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "U4RASD/auto-scraper 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `46abc98be278` · [字段定义](../../DATASET.md)*

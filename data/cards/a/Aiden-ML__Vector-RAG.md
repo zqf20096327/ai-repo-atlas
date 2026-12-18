@@ -45,13 +45,13 @@ Vector RAG 是面向私有化部署的 Agentic RAG 工作台，处理需同时�
 
 ```mermaid
 xychart-beta
-    title "Aiden-ML/Vector-RAG 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "Aiden-ML/Vector-RAG 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 12
+    line [3, 6, 11]
 ```
 
-2026-12-16 3 → 2026-12-17 6（+3）
+2026-12-16 3 → 2026-12-18 11（+8）
 
 
 ---

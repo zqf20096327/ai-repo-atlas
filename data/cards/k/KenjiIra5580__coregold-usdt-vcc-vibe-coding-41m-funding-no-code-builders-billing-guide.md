@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 19 --> 24
-    line [20, 23]
+    title "KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 17 --> 53
+    line [20, 23, 50]
 ```
 
-2026-12-16 20 → 2026-12-17 23（+3）
+2026-12-16 20 → 2026-12-18 50（+30）
 
 
 ---

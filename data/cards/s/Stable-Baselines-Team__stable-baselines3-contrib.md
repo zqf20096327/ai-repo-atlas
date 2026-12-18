@@ -45,13 +45,13 @@ sb3-contrib 是 stable-baselines3 的 contrib 包，收录被认为实验性的 
 
 ```mermaid
 xychart-beta
-    title "Stable-Baselines-Team/stable-baselines3-contrib 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-12-02", "2026-12-17"]
-    y-axis "stars" 744 --> 748
-    line [747, 746, 745, 746, 746]
+    title "Stable-Baselines-Team/stable-baselines3-contrib 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-12-02", "2026-12-18"]
+    y-axis "stars" 744 --> 747
+    line [746, 745, 746, 746]
 ```
 
-2026-11-18 747 → 2026-12-17 746（-1）
+2026-11-19 746 → 2026-12-18 746（+0）
 
 
 ---

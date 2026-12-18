@@ -46,12 +46,12 @@ Go 编写的反向代理，通过伪造第一方 CLI 请求头（默认 opencode
 ```mermaid
 xychart-beta
     title "trefeon/agentrouter-spoof-proxy 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
+    x-axis ["2026-12-13", "2026-12-18"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-12-13 72 → 2026-12-17 72（+0）
+2026-12-13 72 → 2026-12-18 72（+0）
 
 
 ---

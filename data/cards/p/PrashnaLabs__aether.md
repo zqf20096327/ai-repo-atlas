@@ -41,6 +41,18 @@
 > L35: Aether drives agent CLIs but does not install them. Install at least one
 > L63:  child agents through Aether's built-in MCP server.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PrashnaLabs/aether 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-17 9 → 2026-12-18 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `02abf2b4abeb` · [字段定义](../../DATASET.md)*

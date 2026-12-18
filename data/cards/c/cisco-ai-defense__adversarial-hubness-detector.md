@@ -45,12 +45,12 @@ Cisco AI Defense 维护的开源安全扫描器，审计向量索引与嵌入，
 ```mermaid
 xychart-beta
     title "cisco-ai-defense/adversarial-hubness-detector 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-03", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-03", "2026-12-18"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-18 19 → 2026-12-17 20（+1）
+2026-11-19 19 → 2026-12-18 20（+1）
 
 
 ---

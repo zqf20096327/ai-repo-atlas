@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XXm222/ecommerce-batch-listing 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-16", "2026-12-18"]
+    y-axis "stars" 41 --> 45
+    line [42, 44]
 ```
 
-2026-12-16 42 → 2026-12-17 42（+0）
+2026-12-16 42 → 2026-12-18 44（+2）
 
 
 ---

@@ -46,13 +46,13 @@ lionagi 定位为受治理的多智能体编排框架：以 Python API（Branch/
 
 ```mermaid
 xychart-beta
-    title "ohdearquant/lionagi 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
+    title "ohdearquant/lionagi 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 411 --> 414
-    line [412, 413, 413]
+    line [413, 412]
 ```
 
-2026-11-18 412 → 2026-12-17 413（+1）
+2026-11-19 413 → 2026-12-18 412（-1）
 
 
 ---

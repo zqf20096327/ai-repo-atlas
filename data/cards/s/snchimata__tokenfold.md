@@ -2,9 +2,9 @@
 
 ⭐ 779 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/snchimata/tokenfold) · 个人维护
 
-**给开发者用的本地无第三方调用的 LLM 上下文压缩 SDK/代理**
+**本地可逆压缩 LLM 日志与 JSON 的 CLI/代理，减少上下文 token**
 
-Tokenfold 提供可逆的无损压缩，将 JSON schema、日志与 provider 请求折叠到 token 预算内，全部在本机完成、零第三方调用；核心用 Rust 实现，Python/TypeScript SDK、CLI、MCP 服务器与 OpenAI 兼容本地代理为可选入口。默认路径离线且不加载模型；可选的 Select 组件提供查询感知的相关性排序（149.6M 参数评分器），需单独获取模型文件并按次授权，作者标注其为实验性。另有可恢复剪枝选项，省略行存于本地引用句柄。
+Tokenfold 在本地对工具结果中的重复日志字段与结构化 JSON 做可逆压缩，默认不调用额外 LLM，解码可恢复原始字节。它以 CLI、本地代理与 Python/Node.js/Rust SDK 形式提供：代理拦截 Claude Code、Codex 等客户端的请求并压缩符合条件的工具结果，也可通过 MCP 向 agent 暴露压缩工具，或经 OpenAI 兼容 drop-in 代理接入。提供 Select v3 可选模型按查询对段落排序选择。限制： savings 因数据而异，本地节省不等于账单节省。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Tokenfold 提供可逆的无损压缩，将 JSON schema、日志与 provider 请
 
 ## 能力要点
 
-- 无损结构压缩：两个 fixture 上 45.6-63.9% 压缩且精确恢复 JSON 值
-- fit() 统一处理文本、JSON、分组上下文与 provider 请求，附可核验回执
-- stdio MCP 服务器提供压缩/检查/检索/统计四工具，预置 Git、构建与测试日志过滤器
-- 本地回环代理转发 OpenAI 兼容请求并在转发前应用无损变换
+- 本地可逆压缩，默认零额外 LLM 调用、无第三方调用
+- CLI/本地代理/Python/Node.js/Rust SDK 多种接入形式
+- MCP 工具注册与 Claude Code、Codex、Gemini CLI、Cursor 等客户端路由
+- Select v3 可选 CPU/GPU 模型按查询选择段落
 
 ## 适用场景
 
-- 编码代理读取大体积 shell 输出时压缩内容以适配上下文窗口
-- 给现有 OpenAI 兼容客户端挂本地代理降低 prompt token 用量
-- 在本地按 token 预算装填工具 schema 与 API 日志等上下文分组
+- 为 agent 会话压缩重复工具结果以降低 token 消耗
+- 通过 OpenAI 兼容代理为自有应用接入压缩
+- 用 dashboard 和 gain 报告度量本地 token 节省
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发者工具
+ · 领域:LLM 基础设施/上下文管理
 
 ## 证据(README 行号)
 
-> L7:  Tokenfold Select brings query-aware relevance ranking to your LLM context. Fit complete context groups to a token b
-> L161: Coding agents can exhaust context limits on large shell outputs. Tokenfold runs as a
-> L187: Start the local proxy once, then point an existing client at it. The proxy
+> L10: **Use fewer tokens for logs and JSON in Claude Code and Codex.** Tokenfold
+> L124: Claude Code or Codex sends a request through the local Tokenfold proxy to your configured provider.
+> L221: **Use MCP when you want the agent to choose.** Registering `tokenfold mcp serve`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "snchimata/tokenfold 星数(近 23 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 244 --> 799
-    line [290, 319, 349, 378, 395, 414, 440, 472, 492, 514, 479, 495, 573, 631, 636, 662, 694, 708, 724, 735, 740, 744, 753]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 273 --> 825
+    line [319, 349, 378, 395, 414, 440, 472, 492, 514, 479, 495, 573, 631, 636, 662, 694, 708, 724, 735, 740, 744, 753, 779]
 ```
 
-2026-11-18 290 → 2026-12-17 753（+463）
+2026-11-19 319 → 2026-12-18 779（+460）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `58ec01d13069` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9cd157d69e63` · [字段定义](../../DATASET.md)*

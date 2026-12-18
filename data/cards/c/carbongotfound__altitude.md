@@ -41,6 +41,18 @@
 > L19: It works with any model:
 > L21: - **Local:** Ollama, LM Studio, llama.cpp or MLX.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "carbongotfound/altitude 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 71
+    line [3, 65]
+```
+
+2026-12-17 3 → 2026-12-18 65（+62）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `801166139954` · [字段定义](../../DATASET.md)*

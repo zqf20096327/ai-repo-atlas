@@ -2,9 +2,9 @@
 
 ⭐ 670 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/run-llama/ParseBench) · [官网](https://arxiv.org/abs/2604.08538) · 组织维护
 
-**评测文档解析工具的基准：检验 PDF 解析结果能否供 AI agent 使用**
+**评测文档解析工具能否产出 AI 代理可用的结构化 PDF 输出的基准**
 
-ParseBench 是一个文档解析评测基准，衡量各解析工具将 PDF 转为结构化输出时是否保留 agent 决策所需的结构与含义。v1 覆盖约 2,000 页经人工核验的企业文档（保险、金融、政府），按表格、图表、内容忠实性、语义格式、视觉定位五个维度组织；ParseBench 2 扩展至 4,317 个测试用例并新增表单维度，采用严重度感知计分。提供 pip/uv 安装的 parse-bench CLI，一条命令下载数据集、运行 180+ 条流水线并输出分数；维护公开排行榜，支持提交自研解析器评分。
+ParseBench 是一个面向文档解析工具的评测基准：测试解析器将 PDF 转为结构化输出时，是否保留 AI 代理自主决策所需的结构与语义。v1 覆盖约 2,000 页人工核验的企业文档（保险/金融/政府），分表格、图表、内容忠实性、语义格式、视觉定位五个维度；ParseBench 2 扩展为六维度、4,317 个测试用例，并引入按严重程度计分的指标。提供 CLI（parse-bench）、180+ 预置 pipeline、HF 数据集与可提交结果的排行榜。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ParseBench 是一个文档解析评测基准，衡量各解析工具将 PDF 转�
 
 ## 能力要点
 
-- 六个能力维度（文本/格式/表格/图表/布局/表单）与严重度感知计分
-- 180+ 条解析流水线可用一条命令运行并打分
-- 数据集托管于 HuggingFace，运行流水线时自动下载
-- 支持将自研解析器输出按结果布局提交评分
+- 六个能力维度与严重度感知计分（内容恢复分与严重度封顶取低）
+- 180+ 预置评测 pipeline，含 LlamaParse、OpenAI、Anthropic、Azure、AWS 等解析工具
+- 支持将自有解析器输出写入指定目录后用 parse-bench 打分
+- 数据集托管于 HuggingFace，运行时自动下载
 
 ## 适用场景
 
-- 选型前比较各家 PDF 解析工具在表格与图表抽取上的表现
-- 为自己的文档解析器跑分并检查幻觉、漏读等失败模式
-- 评估解析输出是否满足 agent 工作流的可审计要求
+- 上线前对比多个文档解析器在表格/图表/格式上的表现
+- 用自己的解析器输出跑官方计分器获取六维分数
+- 为代理工作流选型时核查解析错误类型与严重度
 
 ## 场景标签
 
@@ -38,21 +38,20 @@ ParseBench 是一个文档解析评测基准，衡量各解析工具将 PDF 转�
 ## 证据(README 行号)
 
 > L15: **ParseBench** is a benchmark for evaluating how well document parsing tools convert PDFs into structured output th
-> L17: The original benchmark (ParseBench v1) covers ~2,000 human-verified pages from real enterprise documents (insurance
-> L109: A **pipeline** is a document parsing tool or configuration that you want to evaluate. There are 180+ pipelines ava
+> L10: > **New: ParseBench 2** — 4,317 test cases in six dimensions (now with forms), scored with
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "run-llama/ParseBench 星数(近 16 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 641 --> 672
-    line [643, 646, 648, 650, 652, 658, 659, 660, 661, 664, 665, 666, 668, 667, 668, 670]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 644 --> 672
+    line [646, 648, 650, 652, 658, 659, 660, 661, 664, 665, 666, 668, 667, 668, 670, 670]
 ```
 
-2026-11-18 643 → 2026-12-17 670（+27）
+2026-11-19 646 → 2026-12-18 670（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `674fce73c4fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `11660f16de15` · [字段定义](../../DATASET.md)*

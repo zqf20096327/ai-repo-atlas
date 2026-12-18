@@ -45,12 +45,12 @@ Primitive（收发邮件平台，面向 AI agent）官方 SDK 的 monorepo，由
 ```mermaid
 xychart-beta
     title "primitivedotdev/sdks 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-18 13 → 2026-12-17 13（+0）
+2026-11-19 13 → 2026-12-18 13（+0）
 
 
 ---

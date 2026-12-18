@@ -2,9 +2,9 @@
 
 ⭐ 3,068 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tigerless-labs/agent-memory) · 组织维护
 
-**AI agent 的长期记忆运行时：Markdown 为源，本地检索，多宿主共享**
+**为 AI agent 提供本地长期记忆运行时：Markdown 为源、本地检索**
 
-为 AI agent 提供长期记忆运行时：以单个存储中的 Markdown 文件为唯一事实源，SQLite 索引仅为可随时删除重建的缓存。检索在本地完成并排序，返回路径与分级摘要（L0 列表→大纲→全文）而非粘贴文本。写入在会话边界触发蒸馏，独立的 sleep-time Manage 层按自身时钟做合并与按价值遗忘，删除仅以提案形式由用户确认。库内不含 LLM 客户端，无需 API key。面向运行 shell 命令的 agent（Claude Code、Codex CLI、Muse Code、Hermes），需 Python 3.12+ 与 uv，目前未发布 PyPI，仅可从源码安装。
+以 Markdown 文件为唯一事实源、SQLite 索引为可重建缓存，为各类 agent 提供会话间长期记忆。读取路径为本地 BM25（可选向量插件融合），召回返回路径列表而非粘贴文本；写入在会话边界触发蒸馏，另有独立 sleep-time Manage 层做整合与按值遗忘（删除仅以提案确认）。库内无 LLM 客户端，判断借用宿主 agent CLI，无需 API key。需 Python 3.12+ 与 uv，尚未发布到 PyPI，需从源码检出安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Markdown 文件为事实源，索引可 rm -rf 后 mem rebuild 重建
-- 三级读取轨道：MEMORY.md 注入、BM25/FTS5 召回（可选向量插件 RRF 融合）、目录树 ls/grep 兜底
-- sleep-time Manage 层：无监督通过只能增改，删除仅为待确认提案；recall --as-of 按日期回溯
-- mem setup 一条命令接入 Claude Code/Codex/Muse Code，可经 --mcp 提供 9 个 MCP 工具
+- Markdown 文件为源、索引可 rm 重建且零知识丢失（有测试保障）
+- 本地排序召回返回 L0 路径列表，读取路径不调模型不走网络
+- sleep-time Manage 层带权威分级，删除仅以提案形式确认
+- 通过 mem setup 接入 Claude Code/Codex CLI/Muse Code，同一 store 跨宿主共享
 
 ## 适用场景
 
-- 给 Claude Code 或 Codex 加上跨会话保留的长期记忆
-- 多个 agent 宿主共享同一个记忆存储
-- 不想引入 API key 和向量数据库的本地优先记忆方案
+- 让编码 agent 关闭会话后仍保留学到的项目决策与事实
+- 多宿主（Claude Code 与 Codex）共享同一份记忆存储
+- 需要可 grep、可 git 化的可迁移 agent 记忆而非黑盒向量库
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L1: ### agent-memory: the long-term memory runtime for AI agents
-> L11: Retrieval is local and ranked, and it answers with paths rather than pasted text — the agent
-> L14: forgets by value, on its own clock. None of it needs an API key.
+> L5: An agent that closes its session forgets everything it learned in it. agent-memory is the
+> L160: mem setup --host claude-code
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tigerless-labs/agent-memory 星数(近 23 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 2943 --> 4451
-    line [4323, 4320, 4321, 4323, 4326, 4323, 4319, 4320, 3962, 3964, 3966, 3969, 3971, 4050, 4052, 4053, 4049, 4051, 4053, 3731, 3732, 3068, 3069]
+    line [4320, 4321, 4323, 4326, 4323, 4319, 4320, 3962, 3964, 3966, 3969, 3971, 4050, 4052, 4053, 4049, 4051, 4053, 3731, 3732, 3068, 3069, 3068]
 ```
 
-2026-11-18 4,323 → 2026-12-17 3,069（-1,254）
+2026-11-19 4,320 → 2026-12-18 3,068（-1,252）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `9a512dd9baf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ebf9e03bd872` · [字段定义](../../DATASET.md)*

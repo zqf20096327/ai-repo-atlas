@@ -41,6 +41,18 @@
 > L30: Given a campaign objective, available budget, evidence cutoff and safety constraints, the agent recommends which ad
 > L44: The Responses API proposes investigations and decisions. Local tools query SQLite, inspect media, calculate metrics
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NITISH-R-G/campaign-intelligence-agent 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-17 5 → 2026-12-18 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f97314cefd74` · [字段定义](../../DATASET.md)*

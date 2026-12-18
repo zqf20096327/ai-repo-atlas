@@ -2,17 +2,17 @@
 
 ⭐ 528 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Vasco0x4/AIDA) · 个人维护
 
-**把任意 LLM 变成自主渗透测试 agent 的安全评估平台**
+**将 LLM 变成自主渗透测试 Agent 的安全评估平台**
 
-面向安全从业者的自动化渗透测试 agent 框架：用户定义测试范围，由外部 LLM（Claude Code、Codex CLI、Kimi 等，模型无关，支持任意工具调用型 LLM 与 OpenAI 兼容 API）驱动，在隔离的 Docker 容器（内置 aida-pentest 或 Exegol，含 nmap/sqlmap/ffuf 等工具）中执行扫描、Python 脚本生成执行、HTTP 请求操控与凭据注入，并以持久化笔记记录攻击路径与发现（CVSS 4.0 自动评分），支持暂停/恢复、PDF 报告导出与多渠道通知。通过 start.sh 部署，提供 localhost:31337 的 Dashboard。
+一个自主渗透测试平台：以 Claude Code 作为 Agent 核心，对 Web 应用、API 和基础设施执行端到端安全评估。每次评估在独立 Docker 容器内运行，内置 nmap、sqlmap、ffuf、nuclei 等渗透工具；Agent 可动态生成并执行 Python 脚本、直接操作 HTTP 请求、维护持久化笔记，产出带 CVSS 4.0 评分与复现步骤的发现记录。模型经 AIDA 的 LLM 网关接入 Anthropic、OpenRouter、DeepInfra 或任意 Anthropic 兼容端点，容器内不持有 API key。面向定义测试范围并复核结果的安全从业者。README 警告仅限本地或局域网运行，勿公开暴露仪表盘。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 模型无关：支持 Claude Code、Codex CLI、Kimi CLI、OpenAI 兼容 API 与 MCP 桌面客户端
-- 隔离容器内执行命令，内置工具缺失时 agent 可自行安装，支持切换 Exegol（400+ 工具）
-- 持久化笔记记录攻击路径与发现，CVSS 4.0 自动评分，可暂停后数日恢复重测
-- 凭据占位符 {{PLACEHOLDER}} 自动注入 HTTP 请求
+- 每次评估独立 Docker 容器，预装 nmap、sqlmap、ffuf、nuclei 等渗透工具
+- Lead Agent 拆分任务并由 worker 子 Agent 并行执行，超范围攻击即时告警
+- 发现记录自动 CVSS 4.0 评分，支持 PDF 报告导出与攻击时间线
+- LLM 网关支持 Anthropic/OpenRouter/DeepInfra 及任意 Anthropic 兼容端点，容器不持密钥
 
 ## 适用场景
 
-- 在授权范围内对 Web 应用、API 与基础设施做端到端安全评估
-- 让 LLM agent 自动执行侦察、扫描与自定义漏洞利用，人工仅负责复核发现
-- 跨多次评估聚合查看与过滤漏洞发现并导出 PDF 报告
+- 对授权范围内的 Web 应用与 API 执行自主渗透测试并复核发现
+- 用 AI Chatbot 模板对聊天机器人做 prompt 注入与数据泄露探测
+- 中断渗透任务后恢复会话继续复测或交接
+- 跨评估聚合查看与筛选所有发现
 
 ## 场景标签
 
-`Agent 框架` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L23: AIDA turns any LLM into an autonomous pentester capable of assessing web
-> L112: AIDA is model-agnostic. Any LLM with tool-calling support works.
-> L174: - Anthropic MCP — the tool-calling protocol powering agent actions
+> L23: AIDA runs Claude Code as an autonomous pentester for web applications, APIs,
+> L129: The agent is Claude Code. It reaches the model through AIDA's LLM gateway, which speaks the Anthropic Messages for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Vasco0x4/AIDA 星数(近 15 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18"]
     y-axis "stars" 514 --> 530
-    line [515, 516, 517, 519, 522, 523, 522, 523, 524, 525, 526, 529, 526, 527, 527]
+    line [515, 516, 517, 519, 522, 523, 522, 523, 524, 525, 526, 529, 526, 527, 528]
 ```
 
-2026-11-18 515 → 2026-12-17 527（+12）
+2026-11-19 515 → 2026-12-18 528（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3f23dbde36a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `a5341f73f100` · [字段定义](../../DATASET.md)*

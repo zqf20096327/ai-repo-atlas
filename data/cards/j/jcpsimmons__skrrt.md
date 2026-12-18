@@ -41,6 +41,18 @@
 > L210: Four stages. Each writes its output into the run dir. No person and no LLM agent makes a decision in
 > L234: `--out DIR`, `--backend auto|hf|llamacpp|mock`, `--backend-arg key=value`, `--judge auto|jev|self`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jcpsimmons/skrrt 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-17 5 → 2026-12-18 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e3c698a6f26d` · [字段定义](../../DATASET.md)*

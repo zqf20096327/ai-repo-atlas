@@ -40,6 +40,18 @@
 > L3: Six short scripts that switch off refusals in Google's Gemma 4 12B at runtime, without changing a single weight. The
 > L7: Built for The Dr. J Show. The method follows Brad Lishman's write-up, How to Abliterate Modern Models Without Touchi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jcpsimmons/refusal-dimmer 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 55 --> 61
+    line [56, 60]
+```
+
+2026-12-17 56 → 2026-12-18 60（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fef1faff558f` · [字段定义](../../DATASET.md)*

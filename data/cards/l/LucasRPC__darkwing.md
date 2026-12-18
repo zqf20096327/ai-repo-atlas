@@ -46,12 +46,12 @@ Darkwing 是一个终端 CLI 形态的 AI 编码 agent 运行壳（harness），
 ```mermaid
 xychart-beta
     title "LucasRPC/darkwing 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-16", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-17 3（+0）
+2026-12-16 3 → 2026-12-18 3（+0）
 
 
 ---

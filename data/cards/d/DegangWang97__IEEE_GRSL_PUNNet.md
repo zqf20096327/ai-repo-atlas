@@ -44,12 +44,12 @@ IEEE GRSL 2024 论文 PUNNet 的官方实现：将 patch-shuffle 下采样与带
 ```mermaid
 xychart-beta
     title "DegangWang97/IEEE_GRSL_PUNNet 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-18 10 → 2026-12-17 10（+0）
+2026-11-19 10 → 2026-12-18 10（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L40: This gateway provides a bridge between OpenAI’s API format and watsonx.ai, allowing you to:
 > L193: This gateway mimics the OpenAI `/v1/completions` endpoint while forwarding requests to IBM watsonx.ai. It supports
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aseelert/watsonx-openai-api 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-17 14 → 2026-12-18 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4fd4703d3770` · [字段定义](../../DATASET.md)*

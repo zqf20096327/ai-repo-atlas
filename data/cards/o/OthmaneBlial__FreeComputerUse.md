@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OthmaneBlial/FreeComputerUse 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 8 --> 46
-    line [11, 43]
+    title "OthmaneBlial/FreeComputerUse 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 6 --> 74
+    line [11, 43, 69]
 ```
 
-2026-11-18 11 → 2026-12-17 43（+32）
+2026-11-19 11 → 2026-12-18 69（+58）
 
 
 ---

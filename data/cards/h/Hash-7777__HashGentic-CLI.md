@@ -41,6 +41,18 @@
 > L30:  Any model Free local models through Ollama or LM Studio, or ten cloud providers with your key. A backup takes over
 > L29:  Proven, not promised Done means your own tests pass, and it names the command that proved it. If they still fail, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hash-7777/HashGentic-CLI 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-17 6 → 2026-12-18 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `12f1c70df661` · [字段定义](../../DATASET.md)*

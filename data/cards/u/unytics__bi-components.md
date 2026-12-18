@@ -45,12 +45,12 @@ BI Components 以标准 Web Components 形式提供 `<score-card>`、`<bar-chart
 ```mermaid
 xychart-beta
     title "unytics/bi-components 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-18"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-04 13 → 2026-12-17 14（+1）
+2026-12-04 13 → 2026-12-18 14（+1）
 
 
 ---

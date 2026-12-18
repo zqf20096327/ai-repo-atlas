@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "falcoschaefer99-eng/muse-brain 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "falcoschaefer99-eng/muse-brain 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-11-18 18 → 2026-12-17 19（+1）
+2026-11-19 18 → 2026-12-18 19（+1）
 
 
 ---

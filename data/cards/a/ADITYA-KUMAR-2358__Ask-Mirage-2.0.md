@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ADITYA-KUMAR-2358/Ask-Mirage-2.0 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 78 --> 81
-    line [80, 79, 79]
+    title "ADITYA-KUMAR-2358/Ask-Mirage-2.0 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 78 --> 80
+    line [79, 79]
 ```
 
-2026-11-18 80 → 2026-12-17 79（-1）
+2026-11-19 79 → 2026-12-18 79（+0）
 
 
 ---

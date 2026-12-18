@@ -40,6 +40,18 @@
 > L11:  Agent skill for Claude Code
 > L188: written in Chinese; the assistant replies in your language, and stage 1 records are in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "findkori/medical-record-skill 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-17 3 → 2026-12-18 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e5fe902e02bd` · [字段定义](../../DATASET.md)*

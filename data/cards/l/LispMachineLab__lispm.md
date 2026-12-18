@@ -46,12 +46,12 @@ LispM 是构建在 GNU Emacs 之上的 AI agent harness 与桌面环境：agent 
 ```mermaid
 xychart-beta
     title "LispMachineLab/lispm 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 8 --> 36
+    line [10, 11, 34]
 ```
 
-2026-12-14 10 → 2026-12-17 11（+1）
+2026-12-14 10 → 2026-12-18 34（+24）
 
 
 ---

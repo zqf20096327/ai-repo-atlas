@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YanivZalach/IceGraph 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    title "YanivZalach/IceGraph 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-11-18 25 → 2026-12-17 26（+1）
+2026-11-19 26 → 2026-12-18 26（+0）
 
 
 ---

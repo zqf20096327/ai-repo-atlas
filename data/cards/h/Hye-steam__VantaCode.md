@@ -42,6 +42,18 @@
 > L66: - **AI Agent**：内置文件读写编辑、shell 执行、后台终端、代码与网页搜索、图片识别、待办清单等工具；流式输出、Markdown 实时渲染、上下文自动压缩
 > L79: - **协议支持**：兼容 OpenAI / Anthropic / Gemini 协议，含 Responses，预置多家官方供应商并支持自定义；模型列表与价格可自定义
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hye-steam/VantaCode 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
+```
+
+2026-12-17 20 → 2026-12-18 21（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bbc106e5b6a8` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L10: Deep-research agents that crawl hundreds of sources, synthesize financial reports, and execute multi-step web workf
 > L36: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ritaxavier765-prog/coregold-usdt-vcc-perplexity-35b-valuation-nvidia-usage-based-agent-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 35
+    line [4, 33]
+```
+
+2026-12-17 4 → 2026-12-18 33（+29）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `2d1176ef59ea` · [字段定义](../../DATASET.md)*

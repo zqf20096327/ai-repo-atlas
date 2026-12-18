@@ -2,9 +2,9 @@
 
 ⭐ 874 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yungSNAT/reformed-agent) · 个人维护
 
-**Rust 实现的自主 Agent 运行时：CLI 与聊天平台运行，免 Python/Node.js**
+**面向 CLI 与聊天平台的 Rust 自主 agent 运行时，无需 Python/Node.js**
 
-基于 Hermes Agent 的 Rust 移植，目标与上游 NousResearch/hermes-agent 功能对齐；以 Rust 二进制形式分发，运行无需 Python 或 Node.js（上游源码安装器需 Python 3.14、Node.js、ripgrep、FFmpeg 等）。提供 CLI、容器镜像、桌面应用（MSI/DMG/AppImage）多种形态，支持树莓派等单板机，并内置发布物签名校验（cosign）、SHA256 校验、构建溯源验证与带签名验证的就地更新机制。
+基于 Hermes Agent 的 Rust 重写版自主 agent 运行时，通过命令行或聊天平台使用，以功能性对齐 NousResearch/hermes-agent 为目标，包含可靠性、安全与运维监督控制。以 Rust 二进制分发，安装脚本校验 SHA256 与 cosign 签名，支持内置二进制、Homebrew、deb/rpm、容器镜像、桌面应用（MSI/DMG/AppImage）等多种安装方式，并提供 `reformed update` 就地更新机制。主题标签含 local-first 与 mcp，标明无遥测。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 单二进制运行，免 Python/Node.js 运行时依赖
-- 发布物带 SHA256SUMS、cosign 签名与构建溯源验证
-- 支持 CLI、容器镜像与桌面应用（MSI/DMG/AppImage）
-- 覆盖 x86_64/aarch64 及 armv7、riscv64 等多架构
+- 安装为 Rust 二进制，运行无需 Python 或 Node.js 运行时
+- 支持 Linux/macOS/Windows 多架构（x86_64/aarch64/armv7/i686/riscv64）安装
+- 安装包经 SHA256SUMS 与 cosign 签名验证，支持构建来源证明
+- 提供 CLI 网关与桌面应用两种运行形态
 
 ## 适用场景
 
-- 在单板机或低依赖环境运行自主 Agent
-- 通过聊天平台接入 Agent 网关
-- 需要发布物签名与溯源校验的部署场景
+- 在无 Python/Node.js 环境的机器上运行自主 agent
+- 在树莓派等单板计算机上部署 agent 网关
+- 通过桌面应用发起并保持长任务运行
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: Reformed Agent is a Rust-first autonomous agent runtime based on Hermes Agent that you run from the command line or
-> L14: ## Install
-> L172: ### Desktop app
+> L10: Install · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentatio
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yungSNAT/reformed-agent 星数(近 12 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 0 --> 932
-    line [6, 7, 8, 241, 298, 329, 364, 529, 530, 531, 572, 848]
+    title "yungSNAT/reformed-agent 星数(近 13 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 960
+    line [6, 7, 8, 241, 298, 329, 364, 529, 530, 531, 572, 848, 874]
 ```
 
-2026-11-25 6 → 2026-12-17 848（+842）
+2026-11-25 6 → 2026-12-18 874（+868）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `e34e1278e2df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `5c612e502896` · [字段定义](../../DATASET.md)*

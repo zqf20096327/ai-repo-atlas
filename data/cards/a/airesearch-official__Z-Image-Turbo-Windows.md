@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "airesearch-official/Z-Image-Turbo-Windows 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-02", "2026-12-10", "2026-12-17"]
+    title "airesearch-official/Z-Image-Turbo-Windows 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-02", "2026-12-10", "2026-12-18"]
     y-axis "stars" 126 --> 129
-    line [127, 128, 127, 128, 128]
+    line [128, 127, 128, 128]
 ```
 
-2026-11-18 127 → 2026-12-17 128（+1）
+2026-11-19 128 → 2026-12-18 128（+0）
 
 
 ---

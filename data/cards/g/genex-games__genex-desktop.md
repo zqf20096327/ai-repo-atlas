@@ -2,9 +2,9 @@
 
 ⭐ 960 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/genex-games/genex-desktop) · [官网](https://genex.games/desktop) · 组织维护
 
-**AI 原生游戏开发的桌面应用：Agent 自动搭引擎、写游戏并试玩**
+**AI 原生游戏开发桌面应用：Agent 自动搭建引擎并构建、试玩游戏**
 
-Genex 是一款开源桌面应用，让用户在 Unreal Engine、Unity、Godot、Roblox Studio 或 Three.js 中借助 AI Agent 进行游戏开发：Agent 负责设置引擎、构建游戏并自主试玩。支持接入 Claude Code、Codex、Cursor、OpenRouter 等云端 AI，也可用 Ollama、LM Studio、llama.cpp 本地模型；支持多 Agent 混合不同模型。内置 Genex Tools 统一调用 Tripo、Meshy、ElevenLabs 等资产生成工具，支持插件系统与 Marketplace 分发。提供 macOS/Linux/Windows 安装包，MIT 许可，README 自述产品尚处早期。
+开源桌面应用，面向用 AI 做游戏开发的用户：Agent 负责安装配置引擎（Unreal、Unity、Godot、Roblox Studio、Three.js）、构建游戏并自主试玩测试。可接入多种云端编码 Agent（Claude Code、Codex 等），也可配合 Ollama、LM Studio、llama.cpp 等本地模型运行；支持多 Agent 混合编排（主 Agent、worker、reviewer）。内置 Genex Tools 统一 CLI/MCP 服务路由资产生成模型（Tripo、Meshy、ElevenLabs 等），提供插件系统与 Marketplace。限制：README 自述处于早期阶段；Windows 版为未签名预览版。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Genex 是一款开源桌面应用，让用户在 Unreal Engine、Unity、Godot�
 
 ## 能力要点
 
-- 支持五大引擎：Unreal、Unity、Godot、Roblox、Three.js
-- 云端与本地模型均可接入：Claude Code、Codex、OpenRouter 或 Ollama、LM Studio、llama.cpp
-- 内置 Genex Tools：经一个 CLI/MCP server 路由到 Tripo、Meshy、ElevenLabs 等资产生成工具
-- 插件系统：本地加载或从 GitHub 安装，经 Marketplace 分发
+- Agent 自主完成引擎搭建、游戏构建与试玩测试
+- 支持云端与本地模型（Ollama/LM Studio/llama.cpp）多 Agent 混合编排
+- Genex Tools 通过单一 CLI 与 MCP 服务路由 3D/动画/音频/图像资产生成工具
+- 插件系统支持本地加载与 GitHub 安装，经 Marketplace 分发
 
 ## 适用场景
 
-- 用 AI Agent 自动搭建游戏项目并自行试玩迭代
-- 在无云端 API 的环境下用本地模型做 AI 辅助游戏开发
-- 一句话生成服务器权威的多人与Web发布
+- 用自然语言让 Agent 在主流游戏引擎中构建游戏
+- 在本地模型上运行游戏开发 Agent 而不依赖云端
+- 通过统一 CLI/MCP 接口为游戏生成 3D 模型、音效等资产
+- 开发并发布 Genex 插件扩展 Agent 工具能力
 
 ## 场景标签
 
@@ -39,20 +40,20 @@ Genex 是一款开源桌面应用，让用户在 Unreal Engine、Unity、Godot�
 
 > L8:  Open-source desktop app for AI-native game dev. Agents set up the engine, build your game and play-test it by thems
 > L14:  Genex, a desktop app for game dev with AI: Unreal Engine, Unity, Godot, Roblox and Three.js, with built-in game de
-> L31: → Or local models: Ollama, LM Studio, llama.cpp\
+> L48: → Or local models: Ollama, LM Studio, llama.cpp\
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "genex-games/genex-desktop 星数(近 25 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 871 --> 964
-    line [878, 890, 895, 900, 902, 906, 910, 912, 916, 918, 917, 918, 919, 920, 925, 924, 928, 931, 941, 942, 947, 951, 953, 955, 957]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 883 --> 967
+    line [890, 895, 900, 902, 906, 910, 912, 916, 918, 917, 918, 919, 920, 925, 924, 928, 931, 941, 942, 947, 951, 953, 955, 957, 960]
 ```
 
-2026-11-18 878 → 2026-12-17 957（+79）
+2026-11-19 890 → 2026-12-18 960（+70）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `7b105bc72546` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c6102b565ca8` · [字段定义](../../DATASET.md)*

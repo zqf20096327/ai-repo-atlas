@@ -44,13 +44,13 @@ Python 库形式的 AI 推理框架：对每个论题生成对立论题，展开
 
 ```mermaid
 xychart-beta
-    title "dialexity/dialectical-framework 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "dialexity/dialectical-framework 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 22 --> 25
-    line [23, 24]
+    line [23, 24, 24]
 ```
 
-2026-11-18 23 → 2026-12-17 24（+1）
+2026-11-19 23 → 2026-12-18 24（+1）
 
 
 ---

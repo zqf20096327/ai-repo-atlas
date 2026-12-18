@@ -45,13 +45,13 @@ OpenKnowledge 是一个用于知识库、wiki、规格文档和笔记的 Markdow
 
 ```mermaid
 xychart-beta
-    title "inkeep/openknowledge 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 5004 --> 5013
-    line [5005, 5012]
+    title "inkeep/openknowledge 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5003 --> 5030
+    line [5005, 5012, 5028]
 ```
 
-2026-12-16 5,005 → 2026-12-17 5,012（+7）
+2026-12-16 5,005 → 2026-12-18 5,028（+23）
 
 
 ---

@@ -42,6 +42,18 @@
 > L7: DeltaCanvas-VAE ships two unified, zero-retraining modes using exact stock weights and fused Triton kernels:
 > L97: - **Tested scope:** Verified on `batch_size=1`, BF16, CUDA + Triton, and resolutions divisible by 32 px (`480×832`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "premantchaudhari/deltacanvas-vae 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0f6413039fa1` · [字段定义](../../DATASET.md)*

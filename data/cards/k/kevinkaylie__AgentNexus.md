@@ -46,12 +46,12 @@ AgentNexus 定义独立运营的 Agent 如何发现彼此、建立 DID 身份、
 ```mermaid
 xychart-beta
     title "kevinkaylie/AgentNexus 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-18 10 → 2026-12-17 10（+0）
+2026-11-19 10 → 2026-12-18 10（+0）
 
 
 ---

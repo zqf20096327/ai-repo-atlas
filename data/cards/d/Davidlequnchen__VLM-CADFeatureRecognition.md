@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Davidlequnchen/VLM-CADFeatureRecognition 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-12-17"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    x-axis ["2026-11-19", "2026-11-21", "2026-12-18"]
+    y-axis "stars" 83 --> 87
+    line [84, 85, 86]
 ```
 
-2026-11-18 84 → 2026-12-17 85（+1）
+2026-11-19 84 → 2026-12-18 86（+2）
 
 
 ---

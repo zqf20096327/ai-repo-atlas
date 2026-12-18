@@ -41,6 +41,18 @@ Syntha（前身为 Lumilo）是一款运行于 macOS 菜单栏的开源应用，
 > L18: Syntha (formerly Lumilo) manages Splash
 > L24: Switch engines in Settings. Syntha runs one engine at a time and can
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kotuke/syntha 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-17 11 → 2026-12-18 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fa510936ac9a` · [字段定义](../../DATASET.md)*

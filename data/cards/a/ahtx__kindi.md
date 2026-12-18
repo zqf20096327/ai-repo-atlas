@@ -2,9 +2,9 @@
 
 ⭐ 254 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
 
-**低配 GPU 与 CPU 上的本地 LLM 推理引擎，提供 OpenAI 兼容服务**
+**在低价 GPU、Arm 板卡和 CPU 上运行本地 LLM 的推理引擎**
 
-Kindi 是一个自研的语言模型推理引擎，面向低价显卡（1 GB Quadro K420 到 RTX 50 系列）、AMD Radeon 与 x86-64/Apple CPU。内置 OpenAI 兼容服务器，提供提示缓存、工具调用、思考模式、投机解码与 MTP 头草拟，输出与 llama.cpp 逐 token 一致（exact head 路径）。以 shell 脚本安装，自动检测显卡、下载模型并启动 127.0.0.1:8093 服务；README 以大量同卡同文件对比基准作为主要内容。AGPL-3.0 许可，另有商业许可。
+Kindi 是一个面向低价硬件的语言模型推理引擎，覆盖从 1 GB 显存的 Quadro K420 到 RTX 50 系列、CMP 170HX、AMD Radeon 780M/840M/8060S 以及 x86-64 与 Apple CPU。内置 OpenAI 兼容服务器，提供 prompt 缓存、tool calls、thinking 模式、投机解码（MTP head）与多请求并发；`kindi use` 下载并选择模型，`kindi verify` 对照参考运行时校验。README 以大量同卡同模型同上下文的测量表格给出与 llama.cpp、ik_llama.cpp 的逐项数据。安装方式为 Linux/Windows 官方脚本（Windows 走 WSL2）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kindi 是一个自研的语言模型推理引擎，面向低价显卡（1 GB Qua
 
 ## 能力要点
 
-- OpenAI 兼容服务器：提示缓存、工具调用、思考模式、投机解码
-- 支持 NVIDIA Kepler 至 Blackwell、AMD Radeon 780M/840M/8060S、无 AVX 的 x86-64 CPU 与 Apple silicon
-- MTP 头草拟默认开启，贪心输出与 plain 解码逐 token 一致
-- kindi verify 对照 Prism 运行时参考校验模型
+- OpenAI 兼容服务器，含 prompt 缓存、tool calls、thinking 模式与投机解码
+- 支持 NVIDIA Kepler 至 RTX 50、AMD Radeon 780M/840M/8060S、x86-64 与 Apple CPU
+- `kindi use` 下载选型、`kindi verify` 对照 Prism runtime 校验模型文件
+- README 提供 262 组同卡对比测量的设置与数据（docs/BENCHMARKS.md）
 
 ## 适用场景
 
-- 在旧款或低价 NVIDIA 卡上本地运行大语言模型
-- 在没有独显的 CPU 上运行小型与 MoE 模型
-- 通过 OpenAI 兼容 API 在本地接入现有应用
+- 在只有 1-8 GB 显存的旧卡或核显上运行 MoE 与量化模型
+- 在无显卡的 x86-64 CPU 或 Apple silicon 上跑 Bonsai/A3B 模型
+- 需要 OpenAI 兼容本地服务端并使用 tool calls 与结构化输出
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ Kindi 是一个自研的语言模型推理引擎，面向低价显卡（1 GB Qua
 
 > L12: Kindi is a custom inference engine for language models on low-cost GPUs. It runs Prism ML's ternary
 > L16: supports AMD Radeon 780M, 840M and 8060S graphics, and x86-64 CPUs. The OpenAI-compatible server has a prompt
-> L18: the output of llama.cpp for the same model file, token for token. Version 0.7.0 adds Qwen3.8-Flash-Next, a 125B mix
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ahtx/kindi 星数(近 24 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 184 --> 259
-    line [190, 191, 196, 197, 199, 203, 208, 210, 212, 211, 213, 216, 218, 228, 230, 232, 235, 241, 243, 247, 248, 251, 252, 253]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 185 --> 260
+    line [191, 196, 197, 199, 203, 208, 210, 212, 211, 213, 216, 218, 228, 230, 232, 235, 241, 243, 247, 248, 251, 252, 253, 254]
 ```
 
-2026-11-18 190 → 2026-12-17 253（+63）
+2026-11-19 191 → 2026-12-18 254（+63）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `dfc9a602390b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c76e8f52f987` · [字段定义](../../DATASET.md)*

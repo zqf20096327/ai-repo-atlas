@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ditectrev/Amazon-Web-Services-Certified-AWS-Certified-Machine-Learning-MLS-C01-Practice-Tests-Exams-Question 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-05", "2026-12-17"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    title "Ditectrev/Amazon-Web-Services-Certified-AWS-Certified-Machine-Learning-MLS-C01-Practice-Tests-Exams-Question 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-05", "2026-12-18"]
+    y-axis "stars" 84 --> 87
+    line [85, 86, 86]
 ```
 
-2026-11-18 84 → 2026-12-17 86（+2）
+2026-11-19 85 → 2026-12-18 86（+1）
 
 
 ---

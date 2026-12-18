@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "calebl/ynab-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 173 --> 176
-    line [174, 175]
+    title "calebl/ynab-mcp-server 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 173 --> 177
+    line [174, 175, 176]
 ```
 
-2026-12-16 174 → 2026-12-17 175（+1）
+2026-12-16 174 → 2026-12-18 176（+2）
 
 
 ---

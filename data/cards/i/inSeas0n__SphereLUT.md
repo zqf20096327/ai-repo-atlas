@@ -40,6 +40,18 @@
 > L14: **SphereLUT** is a dequantization-free lattice-native LLM architecture, QAT pipeline, and standalone zero-Python C+
 > L33: # 1. Build standalone zero-Python C++20 runtime (or download prebuilt binaries from v2.0.0 Release)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inSeas0n/SphereLUT 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-17 4 → 2026-12-18 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6a05a9fb6054` · [字段定义](../../DATASET.md)*

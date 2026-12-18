@@ -46,12 +46,12 @@ pnpm monorepo，包含 React Web UI、Cloudflare Worker API 与定时任务三�
 ```mermaid
 xychart-beta
     title "valuecodes/Rehoboam-UI 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-11-18 42 → 2026-12-17 42（+0）
+2026-11-19 42 → 2026-12-18 43（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 3,659 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
 
-**面向 AI 模型的本地推理引擎，支持多语言 SDK 与服务端部署**
+**给开发者的本地模型推理引擎与 CLI/服务端**
 
-基于 Rust 的推理引擎，以 Rust crate 为核心，通过 uniffi-rs、pyo3、napi-rs 提供 Swift、Kotlin、Python、TypeScript 绑定。附带 mirai 桌面应用与 CLI，可浏览、下载模型并对话；`mirai server` 提供 OpenAI 兼容的 HTTP 服务，支持流式输出、图像输入，并为决策模型提供 TypeSafe System One API。使用自研 Mirai 量化格式（含 Mirai-M/L/S 档位），checkpoint 存放于 Hugging Face collections。运行平台为 Apple Silicon（Metal）、Linux/Windows（Vulkan，实验性）与 Android（arm64 + Vulkan 1.3）。Vulkan 后端质量与稳定性尚未与 Metal 对齐。
+uzu 是一个用于运行 AI 模型的 Rust 推理引擎，提供 mirai 命令行工具（浏览、下载、聊天）和 OpenAI 兼容的 HTTP 服务端（/v1/chat/completions，支持流式与图片输入），并为决策类模型提供 System One API。通过 uniffi-rs/pyo3/napi-rs 提供Swift、Python、TypeScript、Kotlin 绑定。运行平台为 Apple Silicon（Metal）、Linux/Windows x86-64（Vulkan，实验性）与 Android；采用自研 Mirai 量化格式，检查点经 lalamo 导出。MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 提供 Rust、Python、Swift、TypeScript、Kotlin 五种语言 SDK 绑定
-- OpenAI 兼容 HTTP 服务端，支持流式、图像输入与结构化决策问答 API
-- 自研 Mirai 量化格式（M/L/S 档位），为解码性能做了硬件友好取舍
-- Metal / Vulkan / CPU 后端，支持 macOS、Linux、Windows 与 Android
+- OpenAI 兼容服务端，支持流式、图片输入与决策模型专用 API
+- Rust 引擎提供 Swift/Python/TypeScript/Kotlin 多语言绑定
+- 自研 Mirai 量化格式，面向解码性能设计
+- 支持 Metal、Vulkan（实验性）与 CPU 后端，覆盖桌面与 Android
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行并对话大语言模型
-- 通过 OpenAI 兼容 API 在本地集成模型推理
-- 在移动端（Android）应用中嵌入本地推理能力
-- 用决策模型对状态文本做结构化判断问答
+- 在 Apple Silicon Mac 上本地运行并对话开源模型
+- 通过 OpenAI 兼容 API 将本地模型接入现有应用
+- 在 Swift/Kotlin/Python/TypeScript 项目中嵌入推理引擎
+- 在 Android 设备上部署端侧模型推理
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: A high-performance inference engine for AI models.
+> L42: <blockquote>
 > L242: `uzu` is a Rust crate with bindings for Swift and Kotlin (uniffi-rs), Python (pyo3) and TypeScript (napi-rs). It r
-> L44: `mirai server` runs an OpenAI-compatible HTTP server:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "trymirai/uzu 星数(近 25 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 3337 --> 3680
-    line [3365, 3369, 3372, 3375, 3379, 3382, 3380, 3382, 3383, 3392, 3394, 3398, 3410, 3472, 3482, 3498, 3553, 3574, 3607, 3623, 3629, 3632, 3635, 3648, 3652]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 3340 --> 3688
+    line [3369, 3372, 3375, 3379, 3382, 3380, 3382, 3383, 3392, 3394, 3398, 3410, 3472, 3482, 3498, 3553, 3574, 3607, 3623, 3629, 3632, 3635, 3648, 3652, 3659]
 ```
 
-2026-11-18 3,365 → 2026-12-17 3,652（+287）
+2026-11-19 3,369 → 2026-12-18 3,659（+290）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9a022a1b6e94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `86fa2d2a1ba5` · [字段定义](../../DATASET.md)*

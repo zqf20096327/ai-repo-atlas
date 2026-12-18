@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vllm-project/zero-mismatch-rl 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 60 --> 64
-    line [61, 63]
+    title "vllm-project/zero-mismatch-rl 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 60 --> 65
+    line [61, 63, 64]
 ```
 
-2026-12-16 61 → 2026-12-17 63（+2）
+2026-12-16 61 → 2026-12-18 64（+3）
 
 
 ---

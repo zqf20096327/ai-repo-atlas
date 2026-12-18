@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "atomistic-machine-learning/schnetpack 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-12-17"]
+    title "atomistic-machine-learning/schnetpack 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-17", "2026-12-18"]
     y-axis "stars" 944 --> 947
-    line [945, 946, 945]
+    line [945, 946, 945, 946]
 ```
 
-2026-11-18 945 → 2026-12-17 945（+0）
+2026-11-19 945 → 2026-12-18 946（+1）
 
 
 ---

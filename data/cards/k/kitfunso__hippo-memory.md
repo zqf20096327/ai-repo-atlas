@@ -2,9 +2,9 @@
 
 ⭐ 809 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
-**给多编码 Agent 共享本地记忆库，避免换工具重头教**
+**给编程 Agent 的本地共享记忆库：一次纠正，多端可用**
 
-Hippo 以 npm 包形式为编码 Agent 提供共享记忆层：session 结束的 hook 捕获用户以 always/never/must 表述的规则与错误，写入项目内 `.hippo/` SQLite 存储，并生成可提交、可 grep 的 markdown 镜像；检索默认走关键词匹配，零模型调用、零运行时依赖，可选本地 Transformers.js 嵌入器（约 480 MB）做语义召回。配套 daily 定时学习 git 提交、dashboard 面板、MCP server（13 个工具）及对 Claude Code/Codex/Cursor 等多 agent 的 hook/插件接入。预注册基准显示重复错误率下降；商业版（SSO/托管）处于规划阶段。
+npm 安装的 CLI 工具，在仓库内建 .hippo/ 记忆库（SQLite + 可提交的 markdown 镜像）。会话结束时用词模式捕捉用户以 always/never/must 说出的规则与错误，下次会话自动加载；默认存储路径零模型调用，检索为无网络的关键词+可选本地嵌入混合搜索。hippo init 为 Claude Code/Codex/Cursor 等装 hooks 或插件，并提供 13 工具的 MCP server。Node.js 22.16+，零运行时依赖；hippo sleep 在设置 key 时调用 Anthropic 或自建 OpenAI 兼容端点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hippo 以 npm 包形式为编码 Agent 提供共享记忆层：session 结束的
 
 ## 能力要点
 
-- 默认路径零 LLM 调用存取记忆，SQLite + markdown 镜像可 git 提交与 PR 评审
-- 单一存储被所有 agent 读取：支持 Claude Code、Codex、Cursor、Gemini CLI、任意 MCP 客户端等
-- 记忆衰减机制：错误标记削弱、supersede 替换、未用记忆随时间淡化
-- hippo sleep 可选外发 LLM，支持 HIPPO_LLM_BASE_URL 指向 OpenAI 兼容自托管端点
+- 会话结束 hook 用词模式捕捉规则与错误，默认零模型调用
+- 多 Agent 共读一个 .hippo/ 库，支持导入 CLAUDE.md/.cursorrules/ChatGPT 笔记
+- 13 工具的 MCP server 与本地 dashboard、markdown 镜像可 grep/提交
+- 记忆衰减/supersede/pin 机制与 outcome 反馈弱化错误记忆
 
 ## 适用场景
 
-- 同时使用多个编码 agent 时让修正一次的规则在所有会话生效
-- 把团队 agent 规则作为 markdown 提交进仓库做代码评审
-- 在内网自托管模型端点上做 agent 记忆抽取，数据不出机器
+- 在 Claude Code、Codex、Cursor 等多个编程 Agent 间共享学到的项目规则
+- 把团队编码规范沉淀进仓库并在 PR 里评审
+- 让纠正过的错误不再在后续会话中重复
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ Hippo 以 npm 包形式为编码 Agent 提供共享记忆层：session 结束的
 ## 证据(README 行号)
 
 > L5: Inspired by the human hippocampus, hippo saves what you teach one coding agent in your repo, and your other agents r
-> L152: |Any MCP client|`hippo mcp`, 13 tools|
-> L23: Works with:    Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Pi, OpenClaw, OpenCode,
+> L26: Storage:       SQLite with markdown mirrors you can read and commit
+> L58: `hippo init` creates a `.hippo/` store in the project, adds a short block to an existing `CLAUDE.md` or `AGENTS.md`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kitfunso/hippo-memory 星数(近 14 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17"]
+    title "kitfunso/hippo-memory 星数(近 15 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18"]
     y-axis "stars" 792 --> 810
-    line [794, 795, 794, 793, 795, 796, 799, 801, 802, 803, 805, 807, 808, 809]
+    line [794, 795, 794, 793, 795, 796, 799, 801, 802, 803, 805, 807, 808, 809, 809]
 ```
 
-2026-11-18 794 → 2026-12-17 809（+15）
+2026-11-19 794 → 2026-12-18 809（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d156221cb29e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `38ce8138f11a` · [字段定义](../../DATASET.md)*

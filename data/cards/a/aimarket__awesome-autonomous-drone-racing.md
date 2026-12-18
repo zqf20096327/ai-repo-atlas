@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "aimarket/awesome-autonomous-drone-racing 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-29", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 119 --> 124
-    line [120, 121, 122, 123, 123]
+    title "aimarket/awesome-autonomous-drone-racing 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-29", "2026-12-13", "2026-12-18"]
+    y-axis "stars" 120 --> 124
+    line [121, 122, 123, 123]
 ```
 
-2026-11-18 120 → 2026-12-17 123（+3）
+2026-11-19 121 → 2026-12-18 123（+2）
 
 
 ---

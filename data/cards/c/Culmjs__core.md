@@ -40,6 +40,18 @@ Culm 是一个面向 agent 构建网站的 JavaScript 框架：站点表现为�
 > L3:  The JavaScript framework for websites that an agent builds.
 > L35: - **Agents already know how to talk to it.** `culm mcp` serves the site over MCP: `describe`, `write`, `find`, `mea
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Culmjs/core 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8b124c85fd24` · [字段定义](../../DATASET.md)*

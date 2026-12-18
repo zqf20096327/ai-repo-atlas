@@ -42,6 +42,18 @@ WPF + .NET 8 构建的 Windows 视觉小说开发应用，包含可视化剧情�
 > L104: - 右侧「结构诊断」：可达场景、死路、最长路线、结局；未连接 / 死路 / 长段落问题可直接点击跳到对应场景；「AI 检查结构」按当前结构给出 3 条修改建议（使用 AI 编剧页配置的接口）
 > L315: AI 页面调用任意 **OpenAI Chat Completions 兼容接口**：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "passlife02/adv-studio 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e1ee56774ff4` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Fatih Nayebi 所著《Foundations of Agentic AI for Retail》（第三版，2026
 ```mermaid
 xychart-beta
     title "gradient-divergence/agentic-retail-foundations 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-16", "2026-12-18"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-18 26 → 2026-12-17 27（+1）
+2026-11-19 26 → 2026-12-18 27（+1）
 
 
 ---

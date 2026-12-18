@@ -45,12 +45,12 @@ FRAME 为单人使用 Claude Code 开发产品的场景提供流程框架：以 
 ```mermaid
 xychart-beta
     title "andrey-chmerev/the-frame-ai 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-18 19 → 2026-12-17 19（+0）
+2026-11-19 19 → 2026-12-18 19（+0）
 
 
 ---

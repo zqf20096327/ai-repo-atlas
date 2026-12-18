@@ -45,13 +45,13 @@ Rust 编写的本地 CLI，通过 MITM 代理拦截或伪造 agent 与 LLM 提�
 
 ```mermaid
 xychart-beta
-    title "runtypelabs/rsim 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 6 --> 9
-    line [7, 8]
+    title "runtypelabs/rsim 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 10]
 ```
 
-2026-12-16 7 → 2026-12-17 8（+1）
+2026-12-16 7 → 2026-12-18 10（+3）
 
 
 ---

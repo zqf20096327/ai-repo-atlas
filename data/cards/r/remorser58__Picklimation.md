@@ -40,6 +40,18 @@ Picklimation 将 Pickle 应用连接为本地 OpenAI 兼容 API（Chat Completio
 > L7: **Picklimation (핔동화)** connects Pickle to a local OpenAI-compatible API for Chat Completions and Responses, a Python
 > L46: ## Owner HTTP API & OpenAI Clients (`http://127.0.0.1:8085/v1`)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "remorser58/Picklimation 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-17 14 → 2026-12-18 15（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `07c3c131221c` · [字段定义](../../DATASET.md)*

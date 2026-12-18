@@ -2,9 +2,9 @@
 
 ⭐ 847 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ls1intum/Artemis) · [官网](https://docs.artemis.tum.de) · 组织维护
 
-**高校可自托管的交互式学习平台，提供自动反馈与评估**
+**面向高校的自托管交互式学习平台，提供自动反馈与评估**
 
-面向高校的开源交互式学习平台，支持编程、建模、测验、文本和文件上传等练习类型，提交自动构建、测试与评估，内置版本控制（LocalVC）与持续集成（LocalCI），无需外部 VCS/CI。支持考试模式、查重、能力图谱与学习路径。AI 部分（Iris 导师、Athena 反馈建议、Hyperion 出题）为可选、按配置开启，教师保留评估决策权。架构为 Angular 客户端 + Spring Boot 服务端，数据存 PostgreSQL，MIT 许可，由慕尼黑工业大学发起维护。
+面向高校与学校的开源教学平台：支持编程、建模、测验、文本、文件上传五类练习的自动与人工评估，内置版本控制与持续集成（LocalVC/LocalCI），提供考试模式、抄袭检测、自适应学习路径与学习分析。可选启用 Iris（LLM 虚拟导师）、Athena（反馈建议）、Hyperion（AI 辅助出题）等配置门控的 AI 集成。通过 Docker Compose、Ansible 或 Gradle 构建 WAR 部署，可接入 Moodle（LTI）。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 编程提交自动构建、测试与静态代码分析，内置 LocalVC/LocalCI
-- 20 种语言模板，可在构建容器中运行的语言均可添加
-- 考试模式：逐生变体、试运行、查重与学生复审
-- Iris/Athena/Hyperion 可选 AI 服务，配置门控
+- 编程提交自动构建、测试与分析，测验提交即时评估
+- 内置版本控制与 CI，无需外部 VCS/CI 系统
+- 可选 AI 集成：Iris 虚拟导师、Athena 反馈建议、Hyperion 辅助出题
+- 20 种编程语言模板，任何可在构建容器运行的语言均可添加
 
 ## 适用场景
 
-- 高校为大规模编程课程提供自动评分与个别反馈
-- 组织在线考试与练习变体、防抄袭
-- 接入 Moodle 等已有 LMS（LTI）
-- 学生获得提示式 AI 导学（Iris）
+- 高校为编程课程提供规模化自动评分与反馈
+- 组织在线考试并检测抄袭
+- 将既有 LMS（如 Moodle）接入课程平台
 
 ## 场景标签
 
- · 领域:教育/学习管理平台
+ · 领域:教育/学习管理
 
 ## 证据(README 行号)
 
 > L5: Artemis is an open-source platform for interactive learning with individual feedback. It enables
 > L34: - **Responsible AI support.** Iris, Athena, and Hyperion are optional, configuration-gated
-> L35:  integrations; instructors and tutors stay responsible for assessment decisions.
+> L190: Artemis is decomposed into an application client (Angular) and an application server (Spring Boot).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ls1intum/Artemis 星数(近 16 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 831 --> 847
-    line [832, 833, 834, 835, 836, 838, 837, 838, 840, 839, 841, 842, 843, 844, 845, 846]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 832 --> 848
+    line [833, 834, 835, 836, 838, 837, 838, 840, 839, 841, 842, 843, 844, 845, 846, 847]
 ```
 
-2026-11-18 832 → 2026-12-17 846（+14）
+2026-11-19 833 → 2026-12-18 847（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `893fb2fa740b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `adddae32ba7b` · [字段定义](../../DATASET.md)*

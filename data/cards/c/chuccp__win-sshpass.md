@@ -45,13 +45,13 @@ Go 编写的跨平台 SSH 客户端（Windows/Linux/macOS），支持密码、�
 
 ```mermaid
 xychart-beta
-    title "chuccp/win-sshpass 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-14", "2026-12-17"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    title "chuccp/win-sshpass 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-14", "2026-12-18"]
+    y-axis "stars" 22 --> 25
+    line [23, 24, 24]
 ```
 
-2026-11-18 22 → 2026-12-17 24（+2）
+2026-11-19 23 → 2026-12-18 24（+1）
 
 
 ---

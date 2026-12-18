@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gaetanosettembre/BrainTumor_clf_TDA 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
+    x-axis ["2026-12-14", "2026-12-18"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-14 13 → 2026-12-17 13（+0）
+2026-12-14 13 → 2026-12-18 13（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/small-gpu 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "FareedKhan-dev/small-gpu 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 75 --> 79
-    line [76, 78]
+    line [76, 78, 78]
 ```
 
-2026-11-18 76 → 2026-12-17 78（+2）
+2026-11-19 76 → 2026-12-18 78（+2）
 
 
 ---

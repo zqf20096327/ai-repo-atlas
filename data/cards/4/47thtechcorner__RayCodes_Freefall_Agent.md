@@ -40,6 +40,18 @@ Freefall（walidboulanouar/freefall）的 MIT 许可开源语音与屏幕 comput
 > L8: > **Freefall (`walidboulanouar/freefall`)** is an MIT-licensed, open-source voice and screen computer-use agent that
 > L40: - ⚡ **Two-Brain Latency Optimization**: Filter out harmless or risky requests in 736ms with a tiny Decider before w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "47thtechcorner/RayCodes_Freefall_Agent 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-17 5 → 2026-12-18 10（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b230abce415c` · [字段定义](../../DATASET.md)*

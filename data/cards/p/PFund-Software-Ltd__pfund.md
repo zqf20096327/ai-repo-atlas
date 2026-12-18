@@ -45,13 +45,13 @@ pfund 是基于 Polars 的 Python 算法交易框架，覆盖向量化和事件�
 
 ```mermaid
 xychart-beta
-    title "PFund-Software-Ltd/pfund 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "PFund-Software-Ltd/pfund 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 68 --> 71
-    line [69, 70]
+    line [69, 70, 69]
 ```
 
-2026-11-18 69 → 2026-12-17 70（+1）
+2026-11-19 69 → 2026-12-18 69（+0）
 
 
 ---

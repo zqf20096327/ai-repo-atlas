@@ -42,6 +42,18 @@
 > L34: - **Answers come from your checkout, not from memory.** Glowfin searches the code you have on disk,
 > L97: 3. **Answer.** The language model writes from those numbered excerpts only, citing one for every
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "glowfin-dev/Glowfin 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 29 --> 33
+    line [30, 32]
+```
+
+2026-12-17 30 → 2026-12-18 32（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8ab576ace869` · [字段定义](../../DATASET.md)*

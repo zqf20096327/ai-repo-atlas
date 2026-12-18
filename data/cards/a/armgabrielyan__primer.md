@@ -45,13 +45,13 @@ Rust 编写的 primer CLI 面向用 AI 编程代理（Claude Code、Codex、Open
 
 ```mermaid
 xychart-beta
-    title "armgabrielyan/primer 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
+    title "armgabrielyan/primer 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 15]
+    line [15, 14, 15, 15]
 ```
 
-2026-11-18 15 → 2026-12-17 15（+0）
+2026-11-19 15 → 2026-12-18 15（+0）
 
 
 ---

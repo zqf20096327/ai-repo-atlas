@@ -46,12 +46,12 @@ Python/Flask 后端加 HTML/CSS/JS 前端的全栈 Web 应用：学生可浏览 
 ```mermaid
 xychart-beta
     title "AditixAnand/EduBridge 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-18 17 → 2026-12-17 17（+0）
+2026-11-19 17 → 2026-12-18 17（+0）
 
 
 ---

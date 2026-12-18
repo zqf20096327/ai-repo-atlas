@@ -46,12 +46,12 @@ Terraform 模块，在 AWS 上部署 OpenClaw AI agent 网关：EC2 后端挂 AL
 ```mermaid
 xychart-beta
     title "infrahouse/terraform-aws-openclaw 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-18 20 → 2026-12-17 20（+0）
+2026-11-19 20 → 2026-12-18 20（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L19: - **Slack and Mattermost** - Connect multiple workspaces at once. Mattermost support means this also works where ch
 > L59: npm install -g claude-threads   # with npm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "igitcode20/Claude-Threads 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 8 --> 12
+    line [11, 9]
+```
+
+2026-12-17 11 → 2026-12-18 9（-2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b76b09d29607` · [字段定义](../../DATASET.md)*

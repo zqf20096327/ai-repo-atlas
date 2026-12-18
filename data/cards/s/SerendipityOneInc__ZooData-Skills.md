@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SerendipityOneInc/ZooData-Skills 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 79 --> 82
-    line [81, 80]
+    title "SerendipityOneInc/ZooData-Skills 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 79 --> 83
+    line [81, 80, 82]
 ```
 
-2026-11-18 81 → 2026-12-17 80（-1）
+2026-11-19 81 → 2026-12-18 82（+1）
 
 
 ---

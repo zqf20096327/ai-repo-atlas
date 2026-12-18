@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "off-grid-ai/qwen4-phone 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 48 --> 54
-    line [49, 53]
+    title "off-grid-ai/qwen4-phone 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 48 --> 61
+    line [49, 53, 60]
 ```
 
-2026-12-16 49 → 2026-12-17 53（+4）
+2026-12-16 49 → 2026-12-18 60（+11）
 
 
 ---

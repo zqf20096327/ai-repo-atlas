@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Hazrat-Ali9/AI-Coding-Agent-Fundamentals 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-12-14", "2026-12-18"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-12-14 56 → 2026-12-17 56（+0）
+2026-12-14 56 → 2026-12-18 57（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 320 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
 
-**为 AI 编程智能体提供任务包工作流与 Git 门禁管理**
+**给 AI 编程智能体提供任务包工作流与 Git 门禁的 CLI**
 
-以 Skill/插件形式安装到多种智能体宿主的 CLI 工作流工具：用 /spec 单一入口把长期改动拆为两相任务包——先冻结目标与验收，再按证据执行、恢复、交付；子命令覆盖规划、续跑、修复、复验、Git 推送、诊断与状态报告。安装器支持多宿主自动探测与国内镜像更新。需要 Python 3.9+、Git、Bash。代码采用 PolyForm Noncommercial 1.0.0，商业使用需另行书面授权。
+两相任务包工作流工具：先冻结目标与验收标准，再按证据执行、恢复和交付，通过 Git 门禁约束长期改动。提供单一 /spec 技能入口（plan/run/repair/check/push/doctor/status/purge/learn 子意图），支持多宿主安装（原生插件包、npx skills、uv tool install）与自动探测宿主 hook，更新 CLI 支持国内镜像。需要 Python 3.9+、Git、Bash。代码采用 PolyForm Noncommercial 1.0.0，商业使用需另行授权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- /spec 单一技能入口：plan/run/repair/check/push/doctor/status 子意图
-- 任务包冻结目标与验收，凭证据与 Git 门禁交付
-- 支持 Claude Code、Gemini CLI、Codex CLI 等多宿主插件包安装
-- update 命令支持 GitHub 失败时回落国内镜像
+- /spec 单一入口覆盖规划、执行、修复、交付与维护子命令
+- 安装器自动探测宿主并只写入自身 hook，支持 DRY_RUN 预览
+- update 命令支持 GitHub 与国内镜像双源及发布包校验
+- 运行态临时文件写入 .git/info/exclude，不改写提交历史
 
 ## 适用场景
 
-- 让编程智能体按可验证范围执行长周期改动
-- 任务中断后按证据恢复并复验交付
-- 需要商业授权约束的开源工作流工具选型
+- 让 AI 编程智能体按冻结的验收标准执行长期改动
+- 对智能体交付做证据与 Git 门禁校验
+- 多宿主（Claude Code/Gemini CLI/Codex 等）统一安装与更新任务包工作流
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L3: 面向 AI 编程智能体的两相任务包工作流：先冻结目标和验收，再按证据执行、恢复和交付。
 > L25: - **原生插件包**（适合 Claude Code / Gemini CLI / Codex CLI / Pi / Agent Plugins 1.0 / dsh）：从 GitHub Releases 下载对应插件压缩包，或在源
-> L109: 软件代码采用 PolyForm Noncommercial 1.0.0；商业使用需另行书面授权。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MicTx/spec-harness 星数(近 8 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-17"]
-    y-axis "stars" 311 --> 321
-    line [312, 313, 314, 316, 317, 318, 320, 320]
+    title "MicTx/spec-harness 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-18"]
+    y-axis "stars" 312 --> 321
+    line [313, 314, 316, 317, 318, 320, 320]
 ```
 
-2026-11-18 312 → 2026-12-17 320（+8）
+2026-11-19 313 → 2026-12-18 320（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `5fce2ffd13db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3307b16f2ccf` · [字段定义](../../DATASET.md)*

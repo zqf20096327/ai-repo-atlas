@@ -2,9 +2,9 @@
 
 ⭐ 5,903 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ForeactLabs/OpenExecutive) · [官网](https://openexecutive.ai) · 组织维护
 
-**企业高管的虚拟高管团队：8 专家 Agent 代拟邮件与执行事务**
+**给管理者提供可授权审批的 AI 虚拟高管团队**
 
-由 ForeAct Labs 开发的开源虚拟高管系统：一个统一高管人设背后由 9 个职能专家 Agent（战略、财务、人力、法务、运营、营销、产品、销售、董事会沟通）与一个分诊 Agent 支持。内置 MBA 级知识库与公司文档双层 RAG（ChromaDB）、跨会话情景记忆（SQLite）、调度器、审批分级与支出额度治理。可代拟 Gmail/Outlook 邮件、通过 Chrome 扩展操作网页，集成 Slack、Discord、Telegram、Notion、Confluence 等。后端 FastAPI + Next.js，托管云版在 openexecutive.ai 提供。
+由 ForeAct Labs 开发的开源虚拟高管团队应用：一个统一的高管形象背后是九个专家 agent（战略/财务/人事/法务/运营/营销/产品/销售/董事会），由编排器分发任务，用户只看到一个声音。支持审批分级与金额范围、情景记忆（SQLite）、双层 RAG 知识（内置 + 企业文档入 ChromaDB）、内置定时任务调度器、Chrome 扩展浏览器操作，以及 Slack/Discord/Telegram/邮件/Notion 等集成。后端 FastAPI + uv，前端 Next.js 16，Apache 2.0，另有云端托管版。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 9 个职能专家 Agent 与统一高管人设输出，内部架构不暴露
-- 双层 RAG：内置知识库 + 公司文档 ChromaDB 集合
-- 情景记忆：后台 Claude Haiku 通道抽取决策存入 SQLite
-- Careful/Balanced/Hands-off 三级审批与按金额/人员/公司自定义规则
+- 一个统一高管声音 + 九个专家 agent + 分诊 agent 的多 agent 架构
+- Approvals 审批机制：Careful/Balanced/Hands-off 与按金额/人员自定义规则
+- 双层 RAG（内置 MBA 知识 + 企业文档）与跨会话情景记忆
+- Chrome 扩展让 agent 操作浏览器完成任务，不输入密码/卡号
 
 ## 适用场景
 
-- 让 AI 以统一高管口吻回答业务咨询并跟进后续事项
-- 按审批额度代发邮件、订会议、回复客户
-- 同步公司知识库（Drive/OneDrive/Notion/Confluence）供问答引用
+- 让虚拟高管按审批范围代发邮件、订会议、答复客户
+- 把企业文档接入知识库做组织级问答与跟进提醒
+- 作为busy领导者的数字分身起草其口吻的邮件回复
 
 ## 场景标签
 
-`多智能体` `RAG` `AI 助手` · 领域:Agent 开发
+`多智能体` `RAG` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L8: Open Executive is designed to transform leadership and management. Highly configurable, it can be deployed at any ma
 > L22: Developed by ForeAct Labs, Open Executive provides a single coherent executive voice backed by nine specialist AI a
 > L58: **Knowledge** — Two retrieval layers per specialist call: (1) built-in MBA-level Markdown (`packages/core/openexecu
-> L72: **Bring your own model.** Open Executive runs on Claude, on any model OpenRouter offers (GPT, Gemini, Llama, DeepSe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ForeactLabs/OpenExecutive 星数(近 24 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 5817 --> 5903
-    line [5824, 5829, 5834, 5837, 5836, 5833, 5834, 5841, 5844, 5847, 5849, 5853, 5856, 5860, 5862, 5866, 5873, 5875, 5881, 5884, 5891, 5893, 5895, 5896]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5822 --> 5910
+    line [5829, 5834, 5837, 5836, 5833, 5834, 5841, 5844, 5847, 5849, 5853, 5856, 5860, 5862, 5866, 5873, 5875, 5881, 5884, 5891, 5893, 5895, 5896, 5903]
 ```
 
-2026-11-18 5,824 → 2026-12-17 5,896（+72）
+2026-11-19 5,829 → 2026-12-18 5,903（+74）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7e4ae2fa7c1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1b2a2afd02a7` · [字段定义](../../DATASET.md)*

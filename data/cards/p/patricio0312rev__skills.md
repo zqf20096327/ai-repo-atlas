@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "patricio0312rev/skills 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 62 --> 65
-    line [63, 64, 64]
+    title "patricio0312rev/skills 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
 ```
 
-2026-11-18 63 → 2026-12-17 64（+1）
+2026-11-19 64 → 2026-12-18 64（+0）
 
 
 ---

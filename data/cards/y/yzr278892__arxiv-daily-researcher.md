@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yzr278892/arxiv-daily-researcher 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 318 --> 321
-    line [319, 320, 320]
+    title "yzr278892/arxiv-daily-researcher 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 319 --> 321
+    line [320, 320]
 ```
 
-2026-11-18 319 → 2026-12-17 320（+1）
+2026-11-19 320 → 2026-12-18 320（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RizwanMunawar/yolov7-object-tracking 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "RizwanMunawar/yolov7-object-tracking 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 652 --> 655
-    line [653, 654]
+    line [653, 654, 654]
 ```
 
-2026-11-18 653 → 2026-12-17 654（+1）
+2026-11-19 653 → 2026-12-18 654（+1）
 
 
 ---

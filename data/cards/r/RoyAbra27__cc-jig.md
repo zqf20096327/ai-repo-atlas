@@ -40,6 +40,18 @@
 > L3: **A Claude Code harness that turns your corrections into enforced rules.**
 > L5: A repeated correction moves from chat to a `CLAUDE.md` rule to a hook that blocks it. It lives in `~/.claude` on Win
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RoyAbra27/cc-jig 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ec45b77528f8` · [字段定义](../../DATASET.md)*

@@ -41,13 +41,13 @@ beam-cloud 维护的官方示例仓库，README 仅说明 examples 文件夹包�
 
 ```mermaid
 xychart-beta
-    title "beam-cloud/examples 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 24 --> 27
-    line [26, 25, 25]
+    title "beam-cloud/examples 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-18 26 → 2026-12-17 25（-1）
+2026-11-19 25 → 2026-12-18 25（+0）
 
 
 ---

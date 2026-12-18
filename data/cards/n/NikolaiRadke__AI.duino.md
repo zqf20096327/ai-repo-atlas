@@ -44,13 +44,13 @@ AI.duino 是 Arduino IDE 2.X 的插件，将 Claude、ChatGPT、Gemini、Mistral
 
 ```mermaid
 xychart-beta
-    title "NikolaiRadke/AI.duino 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-25", "2026-11-30", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 62 --> 68
-    line [63, 64, 65, 66, 67]
+    title "NikolaiRadke/AI.duino 星数(近 6 点)"
+    x-axis ["2026-11-19", "2026-11-25", "2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 62 --> 69
+    line [63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-18 63 → 2026-12-17 67（+4）
+2026-11-19 63 → 2026-12-18 68（+5）
 
 
 ---

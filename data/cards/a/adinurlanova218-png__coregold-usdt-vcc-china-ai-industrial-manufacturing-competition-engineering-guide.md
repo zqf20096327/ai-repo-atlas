@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 22 --> 60
-    line [25, 32, 55, 57]
+    title "adinurlanova218-png/coregold-usdt-vcc-china-ai-industrial-manufacturing-competition-engineering-guide 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 21 --> 75
+    line [25, 32, 55, 57, 71]
 ```
 
-2026-12-13 25 → 2026-12-17 57（+32）
+2026-12-13 25 → 2026-12-18 71（+46）
 
 
 ---

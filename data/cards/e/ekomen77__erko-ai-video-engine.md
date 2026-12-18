@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ekomen77/erko-ai-video-engine 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-11-18 6 → 2026-12-17 6（+0）
+2026-11-19 6 → 2026-12-18 7（+1）
 
 
 ---

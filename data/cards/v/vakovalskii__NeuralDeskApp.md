@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vakovalskii/NeuralDeskApp 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 330 --> 333
-    line [331, 332, 332]
+    title "vakovalskii/NeuralDeskApp 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 331 --> 333
+    line [332, 332]
 ```
 
-2026-11-18 331 → 2026-12-17 332（+1）
+2026-11-19 332 → 2026-12-18 332（+0）
 
 
 ---

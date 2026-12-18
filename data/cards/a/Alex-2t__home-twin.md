@@ -41,6 +41,18 @@
 > L30: - **A plan in minutes**: trace rooms, walls, doors and windows over a photo of your floor plan, or let AI read the 
 > L33: - **Runs locally**: the plan lives in Home Assistant and in its backups. No account and no cloud, unless you choose
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alex-2t/home-twin 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 26 --> 34
+    line [27, 33]
+```
+
+2026-12-17 27 → 2026-12-18 33（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fb0fd533a81d` · [字段定义](../../DATASET.md)*

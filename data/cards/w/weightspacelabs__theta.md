@@ -2,9 +2,9 @@
 
 ⭐ 806 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/weightspacelabs/theta) · [官网](weightspacelabs.ai/theta) · 组织维护
 
-**把神经网络权重编入潜空间并解码还原的基础模型**
+**将神经网络权重编码为潜空间并解码还原的基础模型**
 
-Theta 提供 200M/1B/3B 三个 transformer 检查点，以条件 VAE 架构将 PyTorch 模型权重编码为可微潜表示，并可解码回功能网络；3B 检查点在 5 万个开源模型上训练（源自 Hugging Face 320 万模型）。支持 LAPE 层级条件与文本描述条件、管线本地保存/加载、经 Transformers 加载核心模型，附可复现实验 notebook 与评测模型 zoo，代码 MIT 许可。
+Theta 是一个以模型权重为数据模态的条件 VAE 模型：将 PyTorch 模型权重压缩进潜空间，再解码回可运行的神经网络，支持潜空间精修（refinement）与潜空间优化以加速训练。提供 200M/1B/3B 三个 Hugging Face 检查点，最大模型在 5 万个开源权重模型上训练。以 pip 包形式发布，提供 WeightSpacePipeline 编码/解码接口、LAPE 与文本描述条件控制、本地 pipeline 保存/加载，并附带可复现实验的 Colab 笔记本与评估模型动物园。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Theta 提供 200M/1B/3B 三个 transformer 检查点，以条件 VAE 架构将 P
 
 ## 能力要点
 
-- 将模型权重编码进紧凑可微潜空间并可解码还原
-- 200M/1B/3B 三个检查点在 Hugging Face 提供
-- 支持 LAPE 层级条件与文本描述条件（可选 Qwen3-Embedding-8B 向量）
-- 提供 Embed/Refine/Train 三个 Colab notebook 与评测模型 zoo
+- 权重↔潜空间的双向编码/解码（WeightSpacePipeline roundtrip）
+- 三个规模检查点：200M、1B、3B，基于 Hugging Face 5 万开源模型训练
+- LAPE 层级条件与文本描述条件引导解码
+- notebooks/ 提供博客实验的可运行复现（Embed/Refine/Train）
 
 ## 适用场景
 
-- 为 PyTorch 模型获取权重潜空间嵌入用于比较分析
-- 在潜空间中对权重做精炼或优化以减少训练步数
-- 复现论文中的重建与潜空间优化实验
+- 把已有 PyTorch 模型编码为潜空间嵌入做比较或检索
+- 对解码权重做精修以恢复/提升模型精度
+- 用潜空间优化替代 Adam 初始化加速小模型训练
 
 ## 场景标签
 
@@ -45,14 +45,14 @@ Theta 提供 200M/1B/3B 三个 transformer 检查点，以条件 VAE 架构将 P
 
 ```mermaid
 xychart-beta
-    title "weightspacelabs/theta 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 468 --> 817
-    line [497, 625, 684, 716, 743, 769, 788]
+    title "weightspacelabs/theta 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 467 --> 836
+    line [497, 625, 684, 716, 743, 769, 788, 806]
 ```
 
-2026-12-10 497 → 2026-12-17 788（+291）
+2026-12-10 497 → 2026-12-18 806（+309）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `886cf7ab36fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `533c080fa8e8` · [字段定义](../../DATASET.md)*

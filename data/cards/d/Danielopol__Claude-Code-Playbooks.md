@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Danielopol/Claude-Code-Playbooks 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-04", "2026-12-10", "2026-12-17"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72, 72]
+    title "Danielopol/Claude-Code-Playbooks 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-04", "2026-12-10", "2026-12-18"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 72, 72]
 ```
 
-2026-11-18 69 → 2026-12-17 72（+3）
+2026-11-19 70 → 2026-12-18 72（+2）
 
 
 ---

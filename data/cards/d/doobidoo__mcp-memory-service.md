@@ -1,10 +1,10 @@
 # doobidoo/mcp-memory-service
 
-⭐ 2,216 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · 组织维护
+⭐ 2,216 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · 个人维护
 
-**为 AI agent 管线提供自托管持久记忆的服务**
+**为 AI agent 与 Claude 提供自托管持久记忆的服务**
 
-以 MCP 服务器与 REST API 两种形态提供的开源持久记忆后端：agent 将决策与上下文写入共享知识图谱，支持带类型因果边的语义/关键词混合检索、按 agent 身份与标签的分级检索、自动压缩与矛盾处理的整合机制。嵌入通过本地 ONNX 运行；后端可选 SQLite、Cloudflare、Hybrid 或 Milvus。面向构建 agent 管线（LangGraph/CrewAI/AutoGen）及使用 Claude 等客户端的用户，Apache 2.0 许可。
+自托管的 agent 记忆后端：通过 REST API 与 MCP 两种传输方式，让 agent 存储决策、检索上下文并共享带类型边的因果知识图。核心机制包括 X-Agent-ID 按身份隔离检索、基于 ONNX 的本地嵌入、自主整合（聚类/压缩/遗忘）与矛盾检测。支持 SQLite、Cloudflare、Hybrid、Milvus 四种后端，提供 Web 仪表盘、备份与 mem0 导入迁移。Apache 2.0 许可，经 PyPI、uv 或源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 框架无关 REST API、MCP、OAuth、CLI、dashboard 多种接入方式
-- 带类型因果边的知识图谱与实体抽取
-- 本地 ONNX 嵌入，记忆不离开自托管基础设施
+- REST API 与 MCP 双传输，配 OAuth 2.0 与 SSE 事件
+- 因果知识图与实体抽取（@mentions/#tags/URL/文件路径）
 - 自主整合：聚类、压缩、关联发现与受控遗忘
+- 本地 ONNX 嵌入，数据不出自建基础设施
 
 ## 适用场景
 
-- 让 LangGraph/CrewAI/AutoGen 多 agent 共享项目决策上下文
-- Claude Desktop/Code 跨会话记住架构决策与代码模式
-- 自托管部署避免云端记忆服务的锁定与 API 费用
+- 让 LangGraph/CrewAI/AutoGen 流水线中的多个 agent 共享记忆
+- 为 Claude Desktop/Code 提供跨会话的持久记忆
+- 自托管场景下替代云端记忆服务以避免 API 成本
+- 用知识图维护项目决策与因果链知识
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L5: Open-source memory backend for AI agents — **REST API, MCP, OAuth, CLI, dashboard**. One self-hosted service, every 
+> L9: **Works with LangGraph · CrewAI · AutoGen · any HTTP client · Claude Desktop · OpenCode**
 > L45: - **Framework-agnostic REST API** — no MCP client library needed; the live endpoint list is at `/api/docs`
-> L174: - **Agent frameworks (REST):** LangGraph · CrewAI · AutoGen · OpenClaw/Nanobot · any HTTP client
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "doobidoo/mcp-memory-service 星数(近 24 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 2128 --> 2221
-    line [2135, 2136, 2137, 2138, 2140, 2151, 2155, 2157, 2161, 2166, 2168, 2174, 2179, 2181, 2186, 2187, 2190, 2193, 2202, 2204, 2206, 2207, 2209, 2214]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 2128 --> 2224
+    line [2136, 2137, 2138, 2140, 2151, 2155, 2157, 2161, 2166, 2168, 2174, 2179, 2181, 2186, 2187, 2190, 2193, 2202, 2204, 2206, 2207, 2209, 2214, 2216]
 ```
 
-2026-11-18 2,135 → 2026-12-17 2,214（+79）
+2026-11-19 2,136 → 2026-12-18 2,216（+80）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `5ffa5a887a67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ab7269c084f2` · [字段定义](../../DATASET.md)*

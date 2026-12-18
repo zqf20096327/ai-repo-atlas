@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Diffusion-Model-Leiden/awesome-diffusion-models-for-tabular-data 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 99 --> 101
-    line [100, 100]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 99 --> 102
+    line [100, 101]
 ```
 
-2026-11-18 100 → 2026-12-17 100（+0）
+2026-11-19 100 → 2026-12-18 101（+1）
 
 
 ---

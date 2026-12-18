@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ptsochantaris/emeltal 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "ptsochantaris/emeltal 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 189 --> 192
-    line [191, 190]
+    line [191, 190, 190]
 ```
 
-2026-11-18 191 → 2026-12-17 190（-1）
+2026-11-19 191 → 2026-12-18 190（-1）
 
 
 ---

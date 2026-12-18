@@ -42,6 +42,18 @@
 > L11: It runs on its own local model: Sophro, Zynkbot's own 4B model, is downloaded at first run on phones and computers 
 > L23: The memory system is the core. Every conversation is processed into structured memories — facts, preferences, conte
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MSkill1/zynkbot 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7a3910a2e12d` · [字段定义](../../DATASET.md)*

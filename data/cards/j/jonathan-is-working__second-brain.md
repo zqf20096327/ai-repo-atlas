@@ -47,12 +47,12 @@ Rust 编写的 local-first 个人知识工具：用自然语言写每日笔记�
 ```mermaid
 xychart-beta
     title "jonathan-is-working/second-brain 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-16", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-17 3（+0）
+2026-12-16 3 → 2026-12-18 3（+0）
 
 
 ---

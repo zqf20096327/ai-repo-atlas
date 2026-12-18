@@ -46,13 +46,13 @@ FrontMCP 是用于构建 MCP（Model Context Protocol）服务器的 TypeScript 
 
 ```mermaid
 xychart-beta
-    title "agentfront/frontmcp 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-27", "2026-12-06", "2026-12-17"]
-    y-axis "stars" 151 --> 156
-    line [152, 153, 154, 155, 155]
+    title "agentfront/frontmcp 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-27", "2026-12-06", "2026-12-18"]
+    y-axis "stars" 152 --> 156
+    line [153, 154, 155, 155]
 ```
 
-2026-11-18 152 → 2026-12-17 155（+3）
+2026-11-19 153 → 2026-12-18 155（+2）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: **100% Native Zero-Distillation Register-Level CUDA, AMD ROCm/HIP & Triton Kernels for LLMs (vLLM), 1-Bit MoE + MTP,
 > L25: **WarpBit v0.6** is a **Cross-Platform (NVIDIA CUDA + AMD ROCm/HIP + Hygon DCU) Data-Free QTIP-Style TCQ & H4 Regis
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lishu-Technologies/WarpBit 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `1ebf51d6f69b` · [字段定义](../../DATASET.md)*

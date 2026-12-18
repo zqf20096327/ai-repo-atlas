@@ -42,6 +42,18 @@
 > L9: free and open source (MIT), runs on Windows, and works with any model:
 > L13: > **Status: alpha (v0.5.0).** 181 unit tests pass. v0.5.0 makes the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PrabhashNandan78/winfall 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-17 3 → 2026-12-18 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b5dba9a73078` · [字段定义](../../DATASET.md)*

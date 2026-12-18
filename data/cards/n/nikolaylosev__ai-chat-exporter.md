@@ -44,13 +44,13 @@ Chrome 扩展，通过各平台网页版自身的内部接口读取会话，将�
 
 ```mermaid
 xychart-beta
-    title "nikolaylosev/ai-chat-exporter 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 2 --> 12
-    line [3, 10, 11]
+    title "nikolaylosev/ai-chat-exporter 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 13
+    line [3, 10, 11, 12]
 ```
 
-2026-11-27 3 → 2026-12-17 11（+8）
+2026-11-27 3 → 2026-12-18 12（+9）
 
 
 ---

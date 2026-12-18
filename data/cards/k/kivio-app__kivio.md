@@ -1,16 +1,16 @@
 # kivio-app/kivio
 
-⭐ 697 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
+⭐ 697 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
 
-**本地多 CLI 编排桌面工作台：统一调度编码 CLI 并附屏幕 AI 工具**
+**统一编排本机编码 CLI 的桌面工作台，内置 Rust Agent 与屏幕工具**
 
-基于 Tauri 的 macOS/Windows 桌面应用，把本机已有的 Claude Code、Codex、OpenCode 等 10 款编码 CLI 收进统一工作台，提供顶栏切换、跨代理派工、Git Worktree 隔离与行级 Diff 审查；内置纯 Rust Agent 引擎，支持 32 路并发子代理。另提供常驻托盘的翻译、截图 OCR 与 Lens 视觉问答，以及数字员工、IM 渠道接入、节点自动化与论文精读扩展。数据保存在本机，需自带 API Key 或订阅。
+基于 Tauri/Rust 的桌面应用：自动探测本机已装的 10 款编码 CLI（Claude Code、Codex、Gemini CLI、OpenCode 等），在同一工作台切换调用、导入原生会话、跨代理派工审查，并通过内置 MCP 服务与 Git Worktree 隔离并行修改；另含自研 kivio-agent-sdk 引擎（支持 API Key、中转与本地模型，32 路并发子代理）、四模式翻译、系统/离线双 OCR、Lens 视觉问答、数字员工与 13 平台 IM 接入。macOS/Windows 提供安装包，数据保存在本机，无需注册账号。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 自动探测并调度 10 款本地编码 CLI，支持导入原生会话续聊
-- 纯 Rust 内置 Agent 引擎，最高 32 路并发子代理
-- 托盘常驻的翻译、截图 OCR 与 Lens 视觉问答
-- 13 大 IM 平台消息渠道接入与节点自动化画布
+- 自动探测并编排 10 款本地编码 CLI，支持跨 CLI 派工与会话导入
+- 纯 Rust 内置 Agent 引擎，单进程内 32 路并发子代理
+- 四重翻译模式与系统/离线双 OCR（RapidOCR 可选安装）
+- 数字员工可挂载 13 个 IM 平台，含 n8n 式自动化画布
 
 ## 适用场景
 
-- 在同一个工作台切换使用已装的多个编码 CLI 并互相派工
-- 用全局热键对屏幕内容做翻译、OCR 或视觉提问
-- 通过飞书/微信/Telegram 等渠道远程接入数字员工
+- 在同一个桌面界面管理并切换本机多个编码 CLI 代理
+- 让不同 CLI 互相审查代码并按 Worktree 隔离并行修改
+- 全局热键调用屏幕翻译、截图 OCR 与视觉问答
+- 通过飞书/微信/QQ 等 IM 渠道远程接入数字员工
 
 ## 场景标签
 
-`编码 Agent` `OCR` `AI 助手` · 领域:编码与开发
+`编码 Agent` `OCR` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L20: 不必替换本机已装好的 Claude Code、Codex 或 Antigravity——Kivio 用一个 **~33 MiB** 的原生桌面应用，把 **10+ 本地编码 CLI 调度与跨代理派工**、**纯 Rust 内置 A
+> L42: - **支持 10 款外部 CLI 代理** — 自动探测本机 `Claude Code`、`Codex CLI`、`Antigravity`、`Gemini CLI`、`OpenCode`、`Grok CLI`、`Kimi CL
 > L49: 除编排外部 CLI 代理外，Kivio 内置自研纯 Rust 引擎 `kivio-agent-sdk`。直接使用 API Key、中转服务或本地模型（Ollama / vLLM / LM Studio）时，内置运行时的工具循环与最
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kivio-app/kivio 星数(近 8 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 611 --> 695
-    line [618, 642, 644, 651, 657, 672, 679, 688]
+    title "kivio-app/kivio 星数(近 9 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 611 --> 704
+    line [618, 642, 644, 651, 657, 672, 679, 688, 697]
 ```
 
-2026-12-09 618 → 2026-12-17 688（+70）
+2026-12-09 618 → 2026-12-18 697（+79）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bebe6f567add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `576a25463be8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 715 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/Optima-CityU/LLM4AD_Next) · [官网](https://llm4ad-next.cn) · 组织维护 · 中文 README
 
-**让研究者用一条命令从问题描述生成可运行的进化算法搜索**
+**让研究者在一条命令内从问题描述得到可运行的演化算法搜索**
 
-基于 LLM 与进化优化的自动算法设计平台：用户提供自然语言问题描述，平台通过交互式对话生成可运行的评估器、算法骨架、配置与调试器，并支持 EoH、ReEvo、IslandGA、MCTS-AHD 等多种搜索方法编排器。提供在线演示、Web UI、Python 包与 CLI（llm4ad chat/run）、Evolve-Block 代码块推荐、长期记忆模块及 AlphaEvolve 数学基准套件。本地运行需 Python 3.12+，通过 uv 或 pip 安装，另有 Docker 部署镜像。面向算法设计与优化研究者。
+以 Python 包与 CLI 形式提供的自动算法设计平台：用户输入自然语言问题描述，内置 AI 顾问（llm4ad chat）访谈需求并自动生成可运行管线（evaluator、算法骨架、配置与调试器），再通过 EoH、MEoH、ReEvo、MCTS-AHD、Diverse Island GA 等搜索方法驱动 LLM 演化代码。支持将任意仓库中的代码块定位为演化目标，提供 AlphaEvolve 数学基准套件（11 个案例）、长期记忆（全局/项目/任务范围）与算法设计技能文件供 coding agent 使用。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 交互式 llm4ad chat 从自然语言问题生成完整可运行搜索项目
-- 提供 EoH、MEoH、ReEvo、MCTS-AHD 等已实现的 AHD 搜索方法编排器
-- 面向 coding agent 的算法设计技能（SKILL.md）与任务包打包流程
-- 附带 AlphaEvolve 数学基准套件与在线演示站点
+- llm4ad chat 交互式顾问自动生成完整可运行管线
+- 多种已实现搜索方法：EoH/MEoH/ReEvo/MCTS-AHD/DyCA/Diverse Island GA 等
+- Evolve-Block Advisor 扫描并推荐仓库中最值得演化的代码块
+- 面向 coding agent 的算法设计技能（SKILL.md）与任务包工作流
 
 ## 适用场景
 
-- 为组合优化问题（如 TSP）自动演化启发式算法
-- 在研究工作流中对代码关键块进行进化改进
-- 复现或扩展 AlphaEvolve 数学优化基准实验
+- 把一段优化问题描述快速变成可运行的演化算法搜索项目
+- 对已有仓库定位适合算法演化的代码块并启动改进
+- 在 AlphaEvolve 数学基准上复现或运行数学优化案例
+- 让 coding agent 按技能文件自主设计求解算法
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L4:  LLM-driven automated algorithm design with evolutionary optimization
-> L55: Our built-in AI-powered consultant will interview you, instantly understand your requirements, and automatically ge
-> L194: Requires **Python 3.12+** (pinned in `.python-version`) and uv (recommended) or pip. A plain `uv sync` sets up eve
+> L3:  From problem description to runnable evolutionary algorithm search — in one command.
+> L59: * 🧠 **LLM-Powered Design** & 🧬 **Evolutionary Optimization** combined to automatically evolve top-performing code.
+> L60: * 💬 **Interactive Configuration (`llm4ad chat`)** — Your conversational AI consultant that generates the entire run
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Optima-CityU/LLM4AD_Next 星数(近 14 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
+    title "Optima-CityU/LLM4AD_Next 星数(近 13 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18"]
     y-axis "stars" 713 --> 732
-    line [720, 721, 722, 724, 725, 723, 725, 728, 730, 729, 730, 731, 714, 714]
+    line [721, 722, 724, 725, 723, 725, 728, 730, 729, 730, 731, 714, 715]
 ```
 
-2026-11-18 720 → 2026-12-17 714（-6）
+2026-11-19 721 → 2026-12-18 715（-6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3d573cb0fb2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7234387cfae6` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L5: A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a 
 > L52: - **Gemma 4 Hybrid Attention** — Interleaves local sliding-window attention and global full attention at a `5:1` ra
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kyegomez/Open-Neon 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 103
+    line [4, 94]
+```
+
+2026-12-17 4 → 2026-12-18 94（+90）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `575f24e73017` · [字段定义](../../DATASET.md)*

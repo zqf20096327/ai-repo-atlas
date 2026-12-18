@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "coordinate-lab/qifei-proposal-skill 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "coordinate-lab/qifei-proposal-skill 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 138 --> 141
-    line [139, 140]
+    line [139, 140, 140]
 ```
 
-2026-12-16 139 → 2026-12-17 140（+1）
+2026-12-16 139 → 2026-12-18 140（+1）
 
 
 ---

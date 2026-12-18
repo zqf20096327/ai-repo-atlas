@@ -40,6 +40,18 @@
 > L7: Behind it is a Python pipeline over ten matches from the open SoccerTrack v2 dataset, and a model that predicts whet
 > L21: - **Expected threat (xT).** A trained model estimates the chance of a shot within 10 seconds of each ball action. A
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ivan-chongmx/SoccerMap 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 18 --> 54
+    line [21, 51]
+```
+
+2026-12-17 21 → 2026-12-18 51（+30）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0ea3bb42da49` · [字段定义](../../DATASET.md)*

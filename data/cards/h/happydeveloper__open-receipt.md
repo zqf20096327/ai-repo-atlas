@@ -41,6 +41,18 @@
 > L61: 핵심 기능인 세 에이전트(지출, 마감 점검, 묶음)가 Liner Model API와 Liner Search API로 동작합니다. 호출은 모두 서버의 `lib/liner.ts`를 거칩니다.
 > L65: |영수증 읽기|Model API (이미지 입력)|가린 영수증 사진에서 일자, 금액, 가맹점, 항목, 결제 방식을 읽어 기록을 채웁니다|`lib/agent.ts`의 `update_record`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "happydeveloper/open-receipt 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4255aa83a57f` · [字段定义](../../DATASET.md)*

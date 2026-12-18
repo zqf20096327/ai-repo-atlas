@@ -45,12 +45,12 @@ TensorBoardLogger.jl 是 Julia 原生库，扩展 Julia 标准 Logging 框架，
 ```mermaid
 xychart-beta
     title "JuliaLogging/TensorBoardLogger.jl 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-18 114 → 2026-12-17 114（+0）
+2026-11-19 114 → 2026-12-18 114（+0）
 
 
 ---

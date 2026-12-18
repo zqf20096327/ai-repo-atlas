@@ -46,12 +46,12 @@ RIFT 是 MIT 许可的 OpenCode 分支，在终端中运行的 AI 编程代理�
 ```mermaid
 xychart-beta
     title "Datum-Collective/RIFT-coding-agent 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-18 12 → 2026-12-17 12（+0）
+2026-11-19 12 → 2026-12-18 12（+0）
 
 
 ---

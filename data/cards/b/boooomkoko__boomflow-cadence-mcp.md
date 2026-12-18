@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "boooomkoko/boomflow-cadence-mcp 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 9, 10]
+    title "boooomkoko/boomflow-cadence-mcp 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 9, 10, 11]
 ```
 
-2026-12-12 5 → 2026-12-17 10（+5）
+2026-12-12 5 → 2026-12-18 11（+6）
 
 
 ---

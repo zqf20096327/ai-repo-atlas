@@ -44,12 +44,12 @@ ICCV 2025 论文 Vamba 的官方代码：提出混合 Mamba-Transformer 架构�
 ```mermaid
 xychart-beta
     title "TIGER-AI-Lab/Vamba 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-18 110 → 2026-12-17 110（+0）
+2026-11-19 110 → 2026-12-18 110（+0）
 
 
 ---

@@ -45,13 +45,13 @@ chipformer 是一个作为 CHIP-8 计算机运行的 transformer：游戏 ROM �
 
 ```mermaid
 xychart-beta
-    title "divagr18/chipformer 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
+    title "divagr18/chipformer 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-18 11 → 2026-12-17 13（+2）
+2026-11-19 11 → 2026-12-18 13（+2）
 
 
 ---

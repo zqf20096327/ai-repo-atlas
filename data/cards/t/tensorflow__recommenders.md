@@ -44,12 +44,12 @@ TensorFlow Recommenders 是构建推荐系统模型的 TensorFlow 库，覆盖�
 ```mermaid
 xychart-beta
     title "tensorflow/recommenders 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 2039 --> 2041
     line [2040, 2040]
 ```
 
-2026-11-18 2,040 → 2026-12-17 2,040（+0）
+2026-11-19 2,040 → 2026-12-18 2,040（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L16: ckksml evaluates trained models on encrypted data. The client encrypts its samples, the server computes the
 > L20: Every ckksml model is a scikit-learn estimator with the class name and the parameters of the model it wraps.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ckksml/ckksml 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 15
+    line [3, 14]
+```
+
+2026-12-17 3 → 2026-12-18 14（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `49872e275953` · [字段定义](../../DATASET.md)*

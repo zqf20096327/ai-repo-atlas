@@ -41,6 +41,18 @@
 > L7: **Final Year Project** - Real-time landslide detection and early warning system using satellite imagery and deep lea
 > L46: * **End-to-End Deep Learning System** using DeepLabV3+ to detect landslides from Sentinel-2 satellite imagery
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-17 14 → 2026-12-18 16（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `85654b88d5dc` · [字段定义](../../DATASET.md)*

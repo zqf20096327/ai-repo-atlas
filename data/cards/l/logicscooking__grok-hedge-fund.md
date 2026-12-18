@@ -41,6 +41,18 @@
 > L29: about 2,000 lines of Python you can read in one sitting. Grok is the brain. The risk manager is plain code
 > L118: |**Risk manager**|Plain Python|Hard rules: stop required and on the right side, max stop distance, max 1% equity r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "logicscooking/grok-hedge-fund 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-17 5 → 2026-12-18 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `85bd5d13b9bf` · [字段定义](../../DATASET.md)*

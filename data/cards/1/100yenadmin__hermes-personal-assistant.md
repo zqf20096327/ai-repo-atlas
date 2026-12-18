@@ -2,9 +2,9 @@
 
 ⭐ 407 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
 
-**Hermes agent 的个人事务插件：代填表单、停在最后一步等你确认**
+**Hermes 代理的个人事务插件：代填表单并在最后一步等待确认**
 
-面向 Hermes agent 平台的插件，将日常事务（订餐、行程、收件箱、日历、家务、购物、旅行）交给 agent 在真实网站上执行：搜索页面、填写字段，并在最终提交按钮前停下，向用户展示包含地点、时间、价格、取消条款与证据的审批包。核心机制包括持久化上下文、可重放的安全动作、工作流对账、精确动作授权与可选证据投递；数据存于 Hermes profile 内的 SQLite 账本。README 声明尚未在真实账户上完成过一次实际预订，电话功能为回环模拟。
+Hermes 的持久化个人事务层插件（v0.11.0，要求 Hermes >= 0.21.1）。代理在真实网站上执行跑腿任务、填写全部字段并停在最后的提交按钮，生成包含地点、时间、价格、取消条款及所读证据的审批包，仅在用户明确批准该具体操作后才继续。机制包括持久上下文、可重放安全动作、工作流对账、精确动作授权与可选证据投递；数据存于 SQLite 台账。README 声明尚无真实账户完成的预订，电话为模拟拨号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在真实站点填写到最后一页并停止，输出审批包后由用户确认
-- 精确动作授权：工作流将单个工具调用绑定到完整参数与受信运行时身份
-- SQLite 持久账本保存动作、收据、来源修订与对账状态
-- 通过 hermes plugins install 一行命令安装，无需 API key 即可启动
+- 真实站点代填表单，停在最终提交按钮等待用户批准
+- 审批包含价格、取消条款与所读证据
+- SQLite 台账持久化动作、回执与对账状态
+- 精确动作授权：工作流绑定单个工具调用及其完整参数
 
 ## 适用场景
 
-- 让 agent 帮我在真实网站预订餐厅或填写表单，最后一步由我确认
-- 管理日历、收件箱跟进与家庭事务的跨会话待办
-- 出行前集中管理行程事实与准备动作
+- 让代理在真实网站预订餐厅或服务并人工确认提交
+- 日历、收件箱、家务行政与旅行等个人事务的跨会话跟进
+- 需要留存动作证据与回执的个人运营管理
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: Your Hermes agent runs errands on the real sites, fills every field, and stops at the last button until you say yes.
+> L3: Personal Assistant for Hermes
 > L27: 3. **See the prepared result.** PA searches the real site, fills every field, and stops at the final button. It sho
-> L56: - **Exact-action authorization:** an explicitly scoped PA workflow can bind one
+> L31: Personal Assistant is a persistent personal-operations layer for Hermes. It helps
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "100yenadmin/hermes-personal-assistant 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17"]
+    title "100yenadmin/hermes-personal-assistant 星数(近 10 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18"]
     y-axis "stars" 0 --> 448
-    line [6, 8, 10, 160, 159, 160, 224, 406, 408]
+    line [6, 8, 10, 160, 159, 160, 224, 406, 408, 407]
 ```
 
-2026-11-18 6 → 2026-12-17 408（+402）
+2026-11-19 6 → 2026-12-18 407（+401）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `6c7edd0ac1ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `13a40001ddf6` · [字段定义](../../DATASET.md)*

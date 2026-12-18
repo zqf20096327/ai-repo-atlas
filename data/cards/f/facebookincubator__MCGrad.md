@@ -45,12 +45,12 @@ Python 多校准（multicalibration）工具库：在全局校准之外，自动
 ```mermaid
 xychart-beta
     title "facebookincubator/MCGrad 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-18 53 → 2026-12-17 53（+0）
+2026-11-19 53 → 2026-12-18 53（+0）
 
 
 ---

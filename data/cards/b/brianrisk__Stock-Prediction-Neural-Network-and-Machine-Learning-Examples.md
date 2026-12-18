@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
-    y-axis "stars" 273 --> 276
-    line [274, 275, 275]
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    y-axis "stars" 272 --> 276
+    line [274, 275, 273]
 ```
 
-2026-11-18 274 → 2026-12-17 275（+1）
+2026-11-19 274 → 2026-12-18 273（-1）
 
 
 ---

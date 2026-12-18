@@ -45,13 +45,13 @@ aws-samples 出品的自学式工作坊，含六个实验共约 4 小时：pgvec
 
 ```mermaid
 xychart-beta
-    title "aws-samples/aurora-postgresql-pgvector 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
+    title "aws-samples/aurora-postgresql-pgvector 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-18"]
     y-axis "stars" 72 --> 75
-    line [73, 74]
+    line [73, 74, 74]
 ```
 
-2026-12-14 73 → 2026-12-17 74（+1）
+2026-12-14 73 → 2026-12-18 74（+1）
 
 
 ---

@@ -46,12 +46,12 @@ aws-samples 维护的代码样例仓库，收录三类内容：Blueprints（含 
 ```mermaid
 xychart-beta
     title "aws-samples/generative-ai-ml-latam-samples 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-18 64 → 2026-12-17 64（+0）
+2026-11-19 64 → 2026-12-18 64（+0）
 
 
 ---

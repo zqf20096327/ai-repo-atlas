@@ -40,6 +40,18 @@
 > L7: openscienceAI is an independent portfolio of applied engineering, operational research, enterprise architecture, pro
 > L15: 3. **Engineering laboratories** — reproducible synthetic implementations
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "juntosvamosA-CEO/openscienceAI 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5ae237963c82` · [字段定义](../../DATASET.md)*

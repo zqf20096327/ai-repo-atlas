@@ -40,6 +40,18 @@
 > L3: **Zero-dependency, local-first web dashboard, CLI, and MCP server to monitor token usage, cache efficiency, 5-hour q
 > L25: - **AI-Native by Design**: Ships with a zero-dependency **stdio MCP server** (`agent-usage --mcp`), ready-to-paste 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huizhi-ai/Auto-Agent-Monitor 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-17 8 → 2026-12-18 9（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9b8da5b55ab7` · [字段定义](../../DATASET.md)*

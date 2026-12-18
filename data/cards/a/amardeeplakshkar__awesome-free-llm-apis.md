@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amardeeplakshkar/awesome-free-llm-apis 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 248 --> 250
-    line [249, 249]
+    x-axis ["2026-12-16", "2026-12-18"]
+    y-axis "stars" 248 --> 252
+    line [249, 251]
 ```
 
-2026-12-16 249 → 2026-12-17 249（+0）
+2026-12-16 249 → 2026-12-18 251（+2）
 
 
 ---

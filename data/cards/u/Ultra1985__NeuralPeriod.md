@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ultra1985/NeuralPeriod 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
+    title "Ultra1985/NeuralPeriod 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-18"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-14 3 → 2026-12-17 6（+3）
+2026-12-14 3 → 2026-12-18 6（+3）
 
 
 ---

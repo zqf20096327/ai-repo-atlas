@@ -41,6 +41,18 @@
 > L5: Give it one picture of a character and one short video of someone moving. The character from the picture performs th
 > L24: - **An NVIDIA graphics card.** Tested on an RTX 5070 Ti (16 GB VRAM) with 32 GB of RAM.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheBeast-Spec/minimax-h3-tara-motion-transfer-comfyui 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `da6c6865d642` · [字段定义](../../DATASET.md)*

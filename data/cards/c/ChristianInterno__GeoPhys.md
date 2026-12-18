@@ -45,13 +45,13 @@ GeoPhys 用冻结图像编码器（DINOv2/DINOv3/CORnet-S/VOneNet）把视频帧
 
 ```mermaid
 xychart-beta
-    title "ChristianInterno/GeoPhys 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-12-02", "2026-12-06", "2026-12-17"]
+    title "ChristianInterno/GeoPhys 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-12-02", "2026-12-06", "2026-12-17", "2026-12-18"]
     y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40]
+    line [37, 38, 39, 40, 40]
 ```
 
-2026-11-18 37 → 2026-12-17 40（+3）
+2026-11-19 37 → 2026-12-18 40（+3）
 
 
 ---

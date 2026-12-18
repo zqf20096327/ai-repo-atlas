@@ -42,6 +42,18 @@ Fooocus（mashb1t 1-Up Edition）的继续维护分支，定位为文生图与�
 > L11: - **Compose with Boxes** lets you draw boxes on the canvas and write a prompt in each one to guide where subjects a
 > L25: - **Optional external image models via fal.ai or Replicate**, including Krea 2, FLUX.1 Krea, FLUX.2 Klein, Nano Ban
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "micha42-dot/Fooocus_Advanced 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-17 17 → 2026-12-18 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `cd46ddfc0a85` · [字段定义](../../DATASET.md)*

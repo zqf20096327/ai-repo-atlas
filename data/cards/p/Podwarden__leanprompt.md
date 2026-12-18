@@ -41,6 +41,18 @@
 > L23: leanprompt is pre-release. It needs Node 20.19 or newer, shows every file it will write and asks before writing. Wo
 > L25: Your app calls an LLM on every request, and the bill grows with traffic. Somewhere a timestamp sits on the first li
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Podwarden/leanprompt 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f41a5dc8b2c2` · [字段定义](../../DATASET.md)*

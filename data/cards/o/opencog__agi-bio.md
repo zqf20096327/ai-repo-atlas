@@ -40,6 +40,18 @@ AGI-Bio 将 OpenCog 组件（MOSES 学习算法、PLN、模式挖掘）应用于
 > L4: This includes experiments in applying MOSES, PLN, pattern mining
 > L34:  models; such models distinguish binary phenotype categories based
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opencog/agi-bio 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-17 29 → 2026-12-18 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b40253329ad8` · [字段定义](../../DATASET.md)*

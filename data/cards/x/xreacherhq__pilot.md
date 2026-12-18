@@ -41,6 +41,18 @@
 > L55: - the agent core in `src/core/`, the code the Xreacher cloud imports from this package to run Pilot (`docs/core.md`
 > L63: - what plugs into the core: Pilot's cloud tools and prompts, the rules for what needs your yes, where chats are sto
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xreacherhq/pilot 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `82ab9d7287fb` · [字段定义](../../DATASET.md)*

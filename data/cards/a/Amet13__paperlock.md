@@ -46,12 +46,12 @@ Rust 编写的命令行工具，属于 paper pipeline（paperlock → overfull �
 ```mermaid
 xychart-beta
     title "Amet13/paperlock 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
+    x-axis ["2026-12-13", "2026-12-18"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-13 58 → 2026-12-17 58（+0）
+2026-12-13 58 → 2026-12-18 58（+0）
 
 
 ---

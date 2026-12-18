@@ -2,9 +2,9 @@
 
 ⭐ 1,390 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/renezander030/capcut-cli) · [官网](https://renezander.com/projects/capcut-cli) · 个人维护
 
-**让 CLI 与 LLM agent 直接编辑剪映/CapCut 草稿的工具**
+**供编辑者与 LLM agent 直接读写剪映/CapCut 草稿的 CLI**
 
-独立、非官方的 Node 命令行工具，直接读取本地剪映/CapCut 草稿（draft_content.json 等），提供检查、创建、字幕导入导出、裁剪、变速、模板、长视频切条等约 40 个命令，输出仍为可编辑草稿而非成片。零内置依赖、无服务器与 API。可作为 CLI、JS 库、stdin JSONL 队列运行器使用，并提供 Claude Code 插件与 `capcut-edit` agent 技能安装器；另有实验性 Wasm 只读 MCP 工具与云端字幕转写。需 Node ≥18，部分命令依赖可选的 Whisper/FFmpeg。
+独立的非官方命令行工具，直接读取本地剪映/CapCut 草稿文件（draft_content.json 等）进行编辑：字幕导入导出、剪辑调速、音量、转场、模板、长视频切短视频等，输出仍可在 CapCut/剪映中打开继续编辑。零依赖、无服务器、JSON 进 JSON 出，无需 CapCut API。提供 CLI、Node 库、JSONL 队列运行器三种使用方式，并可把技能安装进 Claude Code、Codex、Cursor 等 agent。翻译需 ANTHROPIC_API_KEY，caption/翻译等功能为实验性。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 直接读写本地草稿文件，无需 API、上传或 MCP 服务器
-- 一条命令为 Claude Code/Codex/Cursor 等 agent 安装 capcut-edit 技能
-- 四种使用方式：CLI、JS 库、JSONL 队列、实验性 Wasm 只读工具
-- 字幕、配音、翻译、长视频切条等约 40 个命令
+- 直接读写本地草稿 JSON，无需 API、MCP 服务器或上传（caption --cloud 例外）
+- 一条命令向 Claude Code/Codex/Cursor 等 agent 安装 capcut-edit 技能
+- 支持 CLI、typed Node 库、stdin JSONL 队列（n8n/Make/Coze）三种驱动方式
+- 实验性 Wasm 只读工具：inspect/diff/lint 供 AI 低权限查看草稿
 
 ## 适用场景
 
-- 用命令行批量剪辑剪映/CapCut 项目并保留可编辑轨道
-- 让 AI agent 自动生成草稿、字幕或把长视频切成短视频
-- 把录屏/口播素材经静音切分与样式化字幕生成草稿
+- 让 AI agent 自动给视频加字幕并生成可继续编辑的剪映草稿
+- 批量把长视频切成带样式的短视频
+- 把 SRT 字幕、TTS 配音、多语言翻译整合进剪映工程
+- 自动化流水线中检查与修复草稿时间线
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+ · 领域:视频创作/自动化工具
 
 ## 证据(README 行号)
 
-> L92: **An independent CLI for CapCut / JianYing that any LLM agent can drive — zero dependencies, no server, both namesp
-> L13: **Create and edit real CapCut / JianYing projects from the terminal — or any LLM agent.**
-> L103: ### Give your agent the skill
+> L15: Open the result in CapCut with every track still editable. capcut-cli works directly on the local draft store: JSON
+> L94: JSON in, JSON out: every command reads and writes the local draft store directly, with no MCP server or HTTP daemon
+> L105: One command installs the `capcut-edit` skill into Claude Code, Codex, Cursor, OpenCode and the other agents the `s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "renezander030/capcut-cli 星数(近 25 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 1215 --> 1395
-    line [1230, 1232, 1236, 1244, 1248, 1251, 1254, 1260, 1263, 1264, 1272, 1274, 1285, 1288, 1295, 1297, 1313, 1323, 1336, 1342, 1350, 1356, 1362, 1373, 1380]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 1217 --> 1405
+    line [1232, 1236, 1244, 1248, 1251, 1254, 1260, 1263, 1264, 1272, 1274, 1285, 1288, 1295, 1297, 1313, 1323, 1336, 1342, 1350, 1356, 1362, 1373, 1380, 1390]
 ```
 
-2026-11-18 1,230 → 2026-12-17 1,380（+150）
+2026-11-19 1,232 → 2026-12-18 1,390（+158）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5da349fdebef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ad0fe0bcd34d` · [字段定义](../../DATASET.md)*

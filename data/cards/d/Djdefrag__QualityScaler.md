@@ -2,9 +2,9 @@
 
 ⭐ 3,269 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Djdefrag/QualityScaler) · 个人维护
 
-**Windows 图像/视频 AI 超分与降噪桌面应用**
+**Windows 图像/视频 AI 放大与降噪桌面应用**
 
-面向普通用户的 Windows 桌面应用，基于 ONNX Runtime DirectML 对照片和视频进行 AI 放大、增强与降噪，内置 BSRGAN / Real-ESRGAN / IRCNN / SRVGGNetCompact 等模型，支持任意 DirectX12 兼容 GPU（AMD/Intel/NVIDIA）。提供图像自动分块以规避显存限制、视频暂停/恢复、多 GPU、硬件加速编码（nvenc/amf/qsv）等功能；全程离线运行无需联网。通过 itch.io 与 Steam 分发，也可从源码自行构建。
+基于 Python 的 Windows 应用，用 AI 对照片和视频做增强、放大与去噪。支持多 GPU、图像自动分块管理显存、放大前缩放、AI 锐化、视频磁盘/内存两种处理管线（磁盘管线支持暂停续跑）、硬件加速视频编码（nvenc/amf/qsv）。AI 引擎为 onnxruntime-directml，支持 AMD/Intel/Nvidia 的 DirectX12 GPU。处理本地运行，联网仅用于下载模型与 FFmpeg。普通用户可下载安装版，开发者可按文档从源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 图像/视频 AI 放大、增强与降噪，多格式输入输出
-- 任意 DirectX12 GPU 支持（AMD/Intel/NVIDIA）与多 GPU
-- 自动图像分块规避显存限制，视频支持 STOP & RESUME
-- 离线运行，无需网络连接
+- 图像与视频 AI 放大、去噪、压缩伪影修复
+- onnxruntime-directml 引擎，兼容任意 DirectX12 GPU（AMD/Intel/Nvidia）
+- 自动图像分块管理 GPU 显存，多 GPU 支持
+- 视频放大支持暂停/续跑与硬件加速编码
 
 ## 适用场景
 
-- 放大老照片或低分辨率图片并去除噪点
-- 提升视频分辨率，可暂停续跑批量处理
-- 在 AMD/Intel/NVIDIA 显卡上本地离线处理素材
+- 放大老照片或动漫图片并降噪
+- 把低分辨率视频放大到更高分辨率
+- 无高端 N 卡的用户用 AMD/Intel GPU 做本地超分
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L28: QualityScaler is a Windows app powered by AI to enhance, upscale and de-noise photographs and videos.
 > L115:  - [x] New AI engine powered by onnxruntime-directml (https://github.com/microsoft/onnxruntime))
+> L91: |GPU|Any DirectX12 compatible GPU with ≥ 4GB VRAM|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Djdefrag/QualityScaler 星数(近 18 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 3243 --> 3270
-    line [3245, 3251, 3253, 3254, 3259, 3261, 3262, 3263, 3262, 3265, 3266, 3265, 3266, 3265, 3266, 3267, 3268, 3268]
+    title "Djdefrag/QualityScaler 星数(近 17 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 3250 --> 3270
+    line [3251, 3253, 3254, 3259, 3261, 3262, 3263, 3262, 3265, 3266, 3265, 3266, 3265, 3266, 3267, 3268, 3269]
 ```
 
-2026-11-18 3,245 → 2026-12-17 3,268（+23）
+2026-11-19 3,251 → 2026-12-18 3,269（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `f35b0fb0557c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `12df3473f826` · [字段定义](../../DATASET.md)*

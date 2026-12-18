@@ -47,12 +47,12 @@ Pneuma Skills 构建在 Claude Code、Codex、Kimi Code 等主流代码 agent �
 ```mermaid
 xychart-beta
     title "pandazki/pneuma-skills 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
     y-axis "stars" 160 --> 163
     line [161, 162, 162]
 ```
 
-2026-11-18 161 → 2026-12-17 162（+1）
+2026-11-19 161 → 2026-12-18 162（+1）
 
 
 ---

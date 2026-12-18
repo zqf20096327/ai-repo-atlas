@@ -40,6 +40,18 @@ Gatekeeper 是面向 AI agent 的数据库 harness，以 Beekeeper Studio 插件
 > L14: Gatekeeper is a database harness for AI agents. A coding harness like Claude Code checks the commands an agent runs
 > L16: An agent proposes a query over MCP. Gatekeeper classifies it and checks it against the mode you armed. The query ru
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gldywn/gatekeeper 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fcb9b518aebc` · [字段定义](../../DATASET.md)*

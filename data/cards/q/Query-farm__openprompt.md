@@ -46,12 +46,12 @@ DuckDB 社区扩展 open_prompt：提供 open_prompt() SQL 函数，向兼容 /v
 ```mermaid
 xychart-beta
     title "Query-farm/openprompt 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-18 62 → 2026-12-17 62（+0）
+2026-11-19 62 → 2026-12-18 62（+0）
 
 
 ---

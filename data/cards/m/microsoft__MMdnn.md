@@ -46,13 +46,13 @@ MMdnn（model management + deep neural network）是微软发布的跨框架深�
 
 ```mermaid
 xychart-beta
-    title "microsoft/MMdnn 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "microsoft/MMdnn 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 5798 --> 5801
-    line [5800, 5799]
+    line [5800, 5799, 5799]
 ```
 
-2026-12-16 5,800 → 2026-12-17 5,799（-1）
+2026-12-16 5,800 → 2026-12-18 5,799（-1）
 
 
 ---

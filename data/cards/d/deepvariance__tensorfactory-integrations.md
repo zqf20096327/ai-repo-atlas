@@ -41,6 +41,18 @@ TensorFactory 通过 OpenAI 兼容端点提供 DeepSeek、Qwen、Kimi、GLM 等�
 > L11:  The setup command finds the coding tools on a computer, signs in, sets each one up, then shows their status
 > L67: A sandbox is an isolated microVM with its own kernel and OpenCode inside, set up to use TensorFactory models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deepvariance/tensorfactory-integrations 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-17 15 → 2026-12-18 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6beec246ca84` · [字段定义](../../DATASET.md)*

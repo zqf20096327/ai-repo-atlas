@@ -46,12 +46,12 @@ tkr 是一个 Rust 编写的命令行包装器，置于 gh、curl、wget 之前�
 ```mermaid
 xychart-beta
     title "devxdh/tokrim 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-16", "2026-12-18"]
+    y-axis "stars" 6 --> 15
+    line [7, 14]
 ```
 
-2026-12-16 7 → 2026-12-17 7（+0）
+2026-12-16 7 → 2026-12-18 14（+7）
 
 
 ---

@@ -46,12 +46,12 @@ JurisForce 维护的巴西约束性判例数据集，收录 68 个法院的 17,2
 ```mermaid
 xychart-beta
     title "JurisForce/jurisforce-precedentes-vinculantes 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-17 4（+1）
+2026-12-14 3 → 2026-12-18 4（+1）
 
 
 ---

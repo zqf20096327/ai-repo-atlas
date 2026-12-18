@@ -46,12 +46,12 @@ MakerAI Suite 是一个以 Delphi（及 Free Pascal/Lazarus、C++Builder）原�
 ```mermaid
 xychart-beta
     title "gustavoeenriquez/MakerAi 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-27", "2026-11-28", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-27", "2026-11-28", "2026-12-18"]
     y-axis "stars" 217 --> 221
     line [218, 219, 220, 220]
 ```
 
-2026-11-18 218 → 2026-12-17 220（+2）
+2026-11-19 218 → 2026-12-18 220（+2）
 
 
 ---

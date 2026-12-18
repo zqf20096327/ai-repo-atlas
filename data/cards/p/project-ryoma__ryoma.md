@@ -45,13 +45,13 @@ Ryoma 是一个 Python AI 数据 Agent 框架，提供 SQL Agent 等能力：连
 
 ```mermaid
 xychart-beta
-    title "project-ryoma/ryoma 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-09", "2026-12-17"]
-    y-axis "stars" 402 --> 406
-    line [405, 404, 403, 403]
+    title "project-ryoma/ryoma 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-09", "2026-12-18"]
+    y-axis "stars" 402 --> 405
+    line [404, 403, 403]
 ```
 
-2026-11-18 405 → 2026-12-17 403（-2）
+2026-11-19 404 → 2026-12-18 403（-1）
 
 
 ---

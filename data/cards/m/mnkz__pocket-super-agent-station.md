@@ -41,6 +41,18 @@
 > L36: - **One orchestrator, several CLIs.** An orchestrator agent delegates work to Claude Code, Codex, Antigravity and G
 > L49: |CLI detection|Finds `claude`, `codex`, `agy` (Antigravity) and `grok` on the PATH, with version and login status. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mnkz/pocket-super-agent-station 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `bba5fe15d3c9` · [字段定义](../../DATASET.md)*

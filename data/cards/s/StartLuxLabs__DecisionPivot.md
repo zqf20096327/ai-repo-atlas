@@ -45,13 +45,13 @@ DecisionPivot（原名 DecideBench）是评测 LLM 系统控制点上决策模�
 
 ```mermaid
 xychart-beta
-    title "StartLuxLabs/DecisionPivot 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 153 --> 157
-    line [154, 155, 156, 156]
+    title "StartLuxLabs/DecisionPivot 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 154 --> 157
+    line [155, 156, 156]
 ```
 
-2026-11-18 154 → 2026-12-17 156（+2）
+2026-11-19 155 → 2026-12-18 156（+1）
 
 
 ---

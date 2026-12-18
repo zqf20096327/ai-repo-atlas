@@ -42,6 +42,18 @@
 > L16: 两张图均来自内置模拟示例。启动后无需配置模型就能复现。本文对应开发分支与草稿 PR #1。
 > L117: **按需连接模型**。在「模型设置」填写兼容 OpenAI 的接口地址、模型名和所需密钥。以宿主机上的 LM Studio 为例，本机运行填 `http://127.0.0.1:1234/v1`，Docker 运行填 `http
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "suncityldp/TrueIntent 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `a0bbc0cb67d7` · [字段定义](../../DATASET.md)*

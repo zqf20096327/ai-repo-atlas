@@ -2,9 +2,9 @@
 
 ⭐ 852 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/swapperfinance/swapper-toolkit) · [官网](https://swapper.finance) · 组织维护
 
-**供 AI agent 调用的 DeFi 支付技能包：充值、兑换与钱包管理**
+**为 AI agent 提供加密资金入金技能的 DeFi 工具包**
 
-面向 AI agent 与编码助手的技能（skills）工具包，遵循开放技能标准，可装入 Claude Code、Cursor、Windsurf、CrewAI、AutoGPT 等框架。提供三个技能：/swapper-deposit（充值与跨链桥接，支持法币入金 170+ 国家）、/swapper-trade（跨链兑换，标注 Coming Soon）、/swapper-wallet（智能钱包管理，标注 Coming Soon）。底层依赖 Chainlink CRE/CCIP 与 Mastercard；另提供 npm SDK 供应用嵌入充值流程。每笔交易需用户显式确认，私钥不被存储。
+一套面向 AI agent 与编码助手的开源技能（skills）工具包：核心能力是生成 Swapper 入金链接，经用户确认后向任意钱包或交易账户充值，支持法币入金（卡支付 170+ 国家）、跨链桥（Chainlink CCIP）与加密转账，覆盖 Ethereum、Base、Solana、Bitcoin 等 60+ 链。兼容支持开放 skills 标准的 agent 框架。每个交易需用户明确批准，私钥不被存储。Token Swap 与钱包管理技能标注为 Coming Soon。另提供 TypeScript SDK 用于在应用中嵌入入金组件。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 三个技能：充值/桥接、代币兑换、智能钱包管理
-- 支持 Ethereum、Base、Solana 等 10 条链，CCIP 跨链
-- 法币入金支持 Mastercard/Visa/Apple Pay/Google Pay（170+ 国家）
-- 提供 @swapper-finance/deposit-sdk 供应用嵌入充值流程
+- /swapper-deposit 技能：法币入金、加密转账、跨链桥接与账户充值
+- 支持 Ethereum、Base、Arbitrum、Solana、Bitcoin、Tron 等多链，Bitcoin/Tron 可作支付来源
+- 安全机制：交易需用户批准、费用透明、私钥不被存储或访问
+- 提供 @swapper-finance/deposit-sdk 供开发者嵌入入金流程
 
 ## 适用场景
 
-- 让编码助手或 agent 直接为钱包充值并注入 DeFi 协议
-- agent 执行策略前自动补足钱包资金
-- 在自有应用中嵌入带法币入金的充值弹窗
+- agent 执行交易前检测到钱包余额不足，自动生成入金链接补足资金
+- 用户想用信用卡法币入金并转入 DeFi 钱包
+- 在自建应用中嵌入支持多种支付方式的入金组件
 
 ## 场景标签
 
- · 领域:区块链/DeFi 支付工具
+ · 领域:区块链/DeFi 基础设施
 
 ## 证据(README 行号)
 
-> L3: The payment layer for AI agents. Deposit funds, swap tokens, and manage wallets — directly from your AI agent or cod
-> L5: Works with Claude Code, Cursor, Windsurf, OpenClaw, GitHub Copilot, CrewAI, AutoGPT, and any AI agent framework that
+> L5: ## Now for your AI agent
+> L7: Before an agent can trade, place a bet, or open a position, its account needs funds. This toolkit gives your agent a
+> L9: Works with Claude Code, Cursor, Windsurf, OpenClaw, GitHub Copilot, CrewAI, AutoGPT, and any AI agent framework that
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "swapperfinance/swapper-toolkit 星数(近 8 点)"
-    x-axis ["2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-18"]
     y-axis "stars" 849 --> 855
     line [854, 853, 852, 850, 852, 853, 852, 852]
 ```
 
-2026-11-18 854 → 2026-12-17 852（-2）
+2026-11-19 854 → 2026-12-18 852（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b047cbfe5e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a7aa09a4fc4b` · [字段定义](../../DATASET.md)*

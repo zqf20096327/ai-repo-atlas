@@ -2,9 +2,9 @@
 
 ⭐ 480 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
 
-**给 AI Agent 免登录免 Key 读 X 的零依赖 Python 工具包**
+**给 AI Agent 免费只读访问 X 的零依赖 CLI 技能包**
 
-面向 AI Agent 的只读 X 访问工具集：读帖/评论、扒时间线、多语言搜索、趋势榜、涨速跟踪等 15 条 CLI 命令，并打包成 Muse 技能（SKILL.md）与 15 工具的 stdio MCP server。每条能力挂在多通道回退链上（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa、RSSHub 等），通道故障自动切换，status 命令探活全部通道。仅依赖 Python 3.8+ 标准库与 curl，无需 API 密钥和账号 cookie；Tor 与各搜索腿均可选配置。
+以 Python 标准库实现的 X（Twitter）只读工具包，提供 15 条 CLI 命令：读帖、读评论、扒时间线、多语言搜索、趋势榜、中文平台热榜、媒体下载、批量读帖等；每条能力背后是多通道回退链（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa、RSSHub、浏览器兜底），通道失败自动落下一条，status 命令一键探测全部通道。同时提供 stdio MCP server 形态（15 个工具），可接入 Claude Code/Codex/Cursor；可作为 Muse 等支持技能目录的 Agent 框架的技能包安装。运行要求 Python 3.8+ 与 curl，Tor/SearXNG 等为可选通道。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 15 条 CLI 命令 + MCP server 15 个工具（Claude Code/Codex/Cursor 接入示例）
-- 每条能力多通道回退链，通道故障自动切换，status 一键探活
-- 零依赖：Python 3 标准库 + curl，免 X API 密钥与 cookie
-- 可选通道：SearXNG 自托管、Tor 直连腿、Exa 语义索引、Grok x_search 兜底
+- 15 条 CLI 命令覆盖读帖、评论、时间线、搜索、趋势、热榜
+- 多通道回退链架构，status 命令输出通道健康矩阵
+- 零依赖 stdio MCP server，提供 15 个 MCP 工具
+- 中文专项搜索（变体查询、互动数据回填、72 小时优先排序）
 
 ## 适用场景
 
-- 让 Agent 读 X 帖子全文、评论和账号时间线
-- 多语言关键词搜索 X 并按来源通道合并去重
-- 跟踪关键词涨速与趋势榜做持续监测
-- 不用付费 X API 搭建只读数据获取脚本
+- 让 AI Agent 无 API Key 地读取 X 帖子与评论
+- 跟踪 X 上关键词热度与涨速变化
+- 抓取账号时间线与媒体内容做分析
+- 查看微博/知乎/B站等中文平台热榜
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L8: 让你的 AI Agent 免费读 X：不用 X API 密钥、不用账号 cookie。读帖全文、看评论、扒账号时间线、关键词搜索，一条命令一个入口；每条能力背后是多通道回退链（FxEmbed、Nitter 公开实例、本地 SearX
-> L44: muse-xkit 是给 Muse 用的技能包（Muse 实测可用），其他支持技能目录的 Agent 框架同样可按 SKILL.md 使用。脚本文件名为 `scripts/xkit.py`，命令名仍是 xkit。
-> L86: `mcp/server.py` 是零依赖 stdio MCP server（Python 标准库手写 JSON-RPC，不用 pip 装 mcp 包），把十五条命令包成 `xkit_read` / `xkit_search` / 
+> L10: **English summary:** xkit gives an AI agent free, read-only access to X (Twitter) without an X API key and without 
+> L88: `mcp/server.py` 是零依赖 stdio MCP server（Python 标准库手写 JSON-RPC，不用 pip 装 mcp 包），把十五条命令包成 `xkit_read` / `xkit_search` / 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Jonnyhlkw/muse-xkit 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 69 --> 410
-    line [97, 290, 329, 346, 377, 382]
+    title "Jonnyhlkw/muse-xkit 星数(近 7 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 59 --> 518
+    line [97, 290, 329, 346, 377, 382, 480]
 ```
 
-2026-12-12 97 → 2026-12-17 382（+285）
+2026-12-12 97 → 2026-12-18 480（+383）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5bbe6d3895ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9aabf3891061` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Strikethroo 以 npm CLI 形式为支持 Agent Skills 格式的 AI 编码助手�
 ```mermaid
 xychart-beta
     title "e0ipso/strikethroo 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-18 61 → 2026-12-17 61（+0）
+2026-11-19 61 → 2026-12-18 61（+0）
 
 
 ---

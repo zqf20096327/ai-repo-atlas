@@ -44,12 +44,12 @@ BentoML Yatai 生态的 Kubernetes 组件：作为 BentoRequest CRD 的 operator
 ```mermaid
 xychart-beta
     title "bentoml/yatai-image-builder 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-18 17 → 2026-12-17 17（+0）
+2026-11-19 17 → 2026-12-18 17（+0）
 
 
 ---

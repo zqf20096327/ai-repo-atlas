@@ -46,12 +46,12 @@ Weaver 是一个自托管的 agent 控制平面（Java + PostgreSQL + Node），
 ```mermaid
 xychart-beta
     title "CoooderSan/weaver 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-17"]
+    x-axis ["2026-12-04", "2026-12-18"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-04 7 → 2026-12-17 7（+0）
+2026-12-04 7 → 2026-12-18 7（+0）
 
 
 ---

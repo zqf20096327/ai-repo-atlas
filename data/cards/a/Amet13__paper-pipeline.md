@@ -40,6 +40,18 @@ paper-pipeline 是 paperlock、overfull、proofback 三个论文处理工具共�
 > L13: |`pipeline-core`|`crates/pipeline-core`|Rust crate: a LaTeX reader (comments, `{...}` groups, `\cmd{arg}` calls, no
 > L30: pipeline-core = { version = "0.3.0", git = "https://github.com/Amet13/paper-pipeline", rev = "<commit>" }
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Amet13/paper-pipeline 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-17 27 → 2026-12-18 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d446fdb1e265` · [字段定义](../../DATASET.md)*

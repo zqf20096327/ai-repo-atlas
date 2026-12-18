@@ -42,6 +42,18 @@
 > L14: answer shows the query behind it, so you can check it.
 > L56: **LLM providers:** Anthropic, Amazon Bedrock, OpenAI and any OpenAI-compatible
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stackblitz/query-new 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 36 --> 54
+    line [37, 53]
+```
+
+2026-12-17 37 → 2026-12-18 53（+16）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `76b8f29ea074` · [字段定义](../../DATASET.md)*

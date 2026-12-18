@@ -40,6 +40,18 @@
 > L28: - **Three memory tiers.** A CUDA, C++17 and Rust core overlaps striped NVMe reads with execution and promotes frequ
 > L32: - **Two native APIs.** OpenAI `/v1/chat/completions` and Anthropic `/v1/messages` support streaming and parallel to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kea9997/QALT 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-17 6 → 2026-12-18 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `475b167f7641` · [字段定义](../../DATASET.md)*

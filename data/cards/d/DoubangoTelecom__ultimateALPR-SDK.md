@@ -2,9 +2,9 @@
 
 ⭐ 756 · C++ · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/DoubangoTelecom/ultimateALPR-SDK) · [官网](https://www.doubango.org/webapps/alpr/) · 组织维护
 
-**离线车牌识别（ANPR/ALPR）SDK，覆盖多芯片多系统**
+**面向嵌入式与服务器的离线车牌识别（ANPR/ALPR）SDK**
 
-UltimateALPR 是一个面向嵌入式设备与服务器的车牌识别 SDK，可离线运行，无需注册、许可密钥或联网。核心机制是量化模型（QUINT8）配合多后端深度学习框架（TensorFlow Lite、OpenVINO、TensorRT、Hailo、RKNPU2、ONNX Runtime），针对 ARM64、x86_64 与多种 GPU/NPU 优化。除车牌识别外还提供夜间图像增强、车牌国家识别、车辆颜色/品牌型号/车身样式识别、方向追踪与车速估计。提供 C++、C#、Java、Python API 与预构建示例。
+UltimateALPR 是 DoubangoTelecom 的 ANPR/ALPR SDK，设计为在嵌入式设备（摄像头、ARM64 移动设备）与 X86_64 服务器上离线运行，使用量化模型（QUINT8）控制内存占用。支持 TensorFlow Lite、OpenVINO、NVIDIA TensorRT、Hailo SDK、RKNPU2、ONNX Runtime 等多个深度学习框架以适配 GPU/NPU。提供 C++、C#、Java、Python API，samples 目录含预构建应用。除车牌识别外还提供夜间图像增强（IENV）、车牌国家识别（LPCI）、车辆颜色/品牌型号/车身风格识别、方向跟踪与车速估计。无需注册或许可密钥，代码克隆即可测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ UltimateALPR 是一个面向嵌入式设备与服务器的车牌识别 SDK，可
 
 ## 能力要点
 
-- 多框架后端：TensorFlow Lite、OpenVINO、TensorRT、Hailo、RKNPU2、ONNX Runtime
-- 多字符集支持：Latin、Korean、Chinese
-- 量化模型（QUINT8）低内存占用，离线运行不上传数据
-- 附带 IENV、LPCI、VCR、VMMR、VBSR、VDT、VSE 等扩展识别能力
+- 多后端：TensorFlow Lite、OpenVINO、TensorRT、Hailo、RKNPU2、ONNX Runtime
+- 量化模型（QUINT8）在 ARM64 与 x86_64 设备上离线运行
+- C++/C#/Java/Python 四种语言 API 与预构建示例应用
+- 附带功能：夜间增强、车牌国家识别、车辆颜色/品牌型号/车身风格识别、方向跟踪与车速估计
 
 ## 适用场景
 
-- 在嵌入式摄像头/边缘设备上离线识别车牌
-- 在 Jetson、树莓派等 ARM64 设备上做实时车牌识别
-- 需要车牌国家、车辆颜色、车型等扩展信息识别的项目
+- 在 Jetson、树莓派、Orange Pi 等边缘设备上做离线车牌识别
+- 在 Android 设备上集成车牌识别功能
+- 需要车辆附加信息（颜色、品牌型号、车速）的停车场/交通场景
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ UltimateALPR 是一个面向嵌入式设备与服务器的车牌识别 SDK，可
 ## 证据(README 行号)
 
 > L17: **UltimateALPR** is a highly optimized ANPR / ALPR (Automatic Number/License Plate Recognition) SDK designed to run
-> L35: In addition to License Plate Recognition (LPR) we support Image Enhancement for Night-Vision (IENV), License Plate 
+> L19: The SDK supports multiple deeplearning frameworks (Tensorflow Lite, OpenVINO, NVIDIA TensorRT, Hailo SDK, RKNPU2, O
+> L23:  - NVIDIA GPUs (Desktop, Jetson...) via ONNX Runtime (cuda) and TensorRT
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "DoubangoTelecom/ultimateALPR-SDK 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    title "DoubangoTelecom/ultimateALPR-SDK 星数(近 12 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 748 --> 757
-    line [750, 751, 749, 750, 751, 752, 754, 753, 754, 755, 756]
+    line [750, 751, 749, 750, 751, 752, 754, 753, 754, 755, 756, 756]
 ```
 
-2026-11-18 750 → 2026-12-17 756（+6）
+2026-11-19 750 → 2026-12-18 756（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `22126b38cbbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ba2b3040acd8` · [字段定义](../../DATASET.md)*

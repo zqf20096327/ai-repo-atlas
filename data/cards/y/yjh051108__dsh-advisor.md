@@ -41,6 +41,18 @@
 > L51:  - **On demand (`tool`)** — the main model calls the zero-argument `advisor` tool when it wants a second opinion.
 > L59: - **Native DSH surfaces, light and dark.** Settings, model-menu entry and pane, advisor tool row, composer activity
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yjh051108/dsh-advisor 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 9
+    line [3, 8]
+```
+
+2026-12-17 3 → 2026-12-18 8（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a3fbbac6d2a3` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Foundry 是一个以 Nuxt layer 形式发布的网站模板，作者通过 exten
 ```mermaid
 xychart-beta
     title "incubrain/foundry 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-18 79 → 2026-12-17 79（+0）
+2026-11-19 79 → 2026-12-18 79（+0）
 
 
 ---

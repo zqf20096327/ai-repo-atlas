@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Project-MONAI/monai-deploy-app-sdk 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 145 --> 147
-    line [146, 146]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 145 --> 148
+    line [146, 147]
 ```
 
-2026-11-18 146 → 2026-12-17 146（+0）
+2026-11-19 146 → 2026-12-18 147（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L24: The agent is openJiuwen computer-use. It reads each app's
 > L134: - **Any model.** OpenRouter, Anthropic, OpenAI, Google, Ollama, LM Studio, or any OpenAI-compatible server.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ThinkFlowLab/openSkydive 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 98
+    line [12, 91]
+```
+
+2026-12-17 12 → 2026-12-18 91（+79）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `619c82a02c78` · [字段定义](../../DATASET.md)*

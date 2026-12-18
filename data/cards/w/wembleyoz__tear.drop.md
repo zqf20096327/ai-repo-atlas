@@ -44,13 +44,13 @@ Web 沉思应用：用户与基于 Claude 的「见证者」agent 对话，agent
 
 ```mermaid
 xychart-beta
-    title "wembleyoz/tear.drop 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 5 --> 11
-    line [6, 10]
+    title "wembleyoz/tear.drop 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 14
+    line [6, 10, 13]
 ```
 
-2026-12-16 6 → 2026-12-17 10（+4）
+2026-12-16 6 → 2026-12-18 13（+7）
 
 
 ---

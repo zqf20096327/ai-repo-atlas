@@ -41,6 +41,18 @@ AI Manus 是在沙箱环境中运行工具与操作的自主 Agent 系统：可�
 > L9: AI Manus is an autonomous AI agent designed to run code and control a browser on your behalf. It supports running va
 > L13: Manus is a focused helper for home, study, and small tasks. It is not a heavy studio suite or an enterprise platfor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jm4teo26/Ai-Manus 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-17 8 → 2026-12-18 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `4c518253fbb5` · [字段定义](../../DATASET.md)*

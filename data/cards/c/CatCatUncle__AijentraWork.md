@@ -1,10 +1,10 @@
 # CatCatUncle/AijentraWork
 
-⭐ 468 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 个人维护 · 中文 README
+⭐ 468 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 组织维护 · 中文 README
 
-**企业团队的本地 AI 办公 Agent，交付可编辑办公文件**
+**本地 AI 办公智能体，交付可编辑的 PPT/Word/Excel**
 
-运行于 Mac/Windows 的桌面 AI Agent，也支持 Docker 私有化自托管：用户一句话下达任务，系统规划、执行、验收，输出 PPTX/DOCX/XLSX/HTML 等真实文件。支持接入云模型 API、本机模型或已有的 Claude Code/Codex CLI 作为执行引擎，内置命令审批、文件黑名单、URL 白名单、审计日志与四档权限。多租户部署支持席位与额度管理。PolyForm Noncommercial 许可，商用需购买授权。
+桌面版与服务端形态的 AI 办公智能体：接收一句自然语言任务后自行规划、调用工具并验收，交付 PPTX/DOCX/XLSX/HTML 等真实文件而非聊天回复。个人可下载 Mac/Windows 安装包直接使用；企业提供多租户、席位与私有化部署（Docker+HTTPS）。模型可接云 API（DeepSeek/通义/智谱/Kimi/OpenRouter/Ollama 等）或本机 Claude Code/Codex CLI；技能以 Markdown 文件形式挂载，内置命令审批、沙箱、四档权限与审计日志。许可为 PolyForm Noncommercial，商用需单独购买授权。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 一句话生成可继续编辑的 PPT/Word/Excel/网页文件
-- 可接入 DeepSeek/通义/Kimi/智谱/Ollama 等，本机 Claude Code/Codex 可直接作为引擎
-- Markdown 文件形式添加技能，存盘即生效
-- 多租户私有化部署，成员隔离企业 Key，Linux 部署用 bubblewrap 沙箱
+- 一句话任务直接产出可编辑的 PPTX/DOCX/XLSX/HTML 文件
+- 支持云 API、Ollama 本地模型及本机 Claude Code/Codex 作执行引擎
+- 技能通过 skills/<名字>/skill.md 纯 Markdown 挂载，存盘即生效
+- Docker 一键部署多租户服务端，含审批、沙箱与审计日志
 
 ## 适用场景
 
-- 读项目资料、整理表格、写周报并交付可编辑文档
-- 团队自托管 AI Agent 平台做办公自动化
-- 定时任务抓取新闻生成晨报并推送飞书
-- AI 短剧、图片、视频的创作画布工作流
+- 把会议纪要、表格数据整理成能继续编辑的汇报 PPT/Word
+- 定时抓取新闻或天气生成晨报并推送到飞书
+- 企业内网私有化部署，团队成员带账号协同跑办公任务
+- 给 DeepSeek 等模型配一个能交付文件的 agent 外壳
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` · 领域:效率与自动化
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L4:  一款运行在 Mac 和 Windows 上的本地桌面 AI Agent，也支持团队自托管。
-> L94:  一句话进去，Aijentra Work 自己规划、动手、验收，出来的是 PPTX / DOCX / XLSX / HTML 文件
-> L185: 多租户、席位、额度、离职一键收权限都有。**起来先注册管理员**——第一个注册的就是超管，密码自己记牢。成员碰不到企业 Key，能否自带模型由后台决定；Linux 上直接部署要先装 bubblewrap。
+> L5: 读项目资料、整理表格、写周报，交付能继续编辑的 PPT、Word 和 Excel。
+> L104:  一句话进去，Aijentra Work 自己规划、动手、验收，出来的是 PPTX / DOCX / XLSX / HTML 文件
+> L293: > **公司自用、为客户部署，还是集成到 SaaS？** 商业许可按使用方式约定。个人非商用、学校与公益机构等许可用途免费。企业未投入实际业务时可免费评估最长 30 天；一旦正式使用，即使只在内网，也需商业授权。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "CatCatUncle/AijentraWork 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    title "CatCatUncle/AijentraWork 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 461 --> 469
-    line [464, 462, 464, 467, 468]
+    line [464, 462, 464, 467, 468, 468]
 ```
 
-2026-12-10 464 → 2026-12-17 468（+4）
+2026-12-10 464 → 2026-12-18 468（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3907070f7fc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `538af4f40cd3` · [字段定义](../../DATASET.md)*

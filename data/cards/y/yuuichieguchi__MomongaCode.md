@@ -44,13 +44,13 @@ MomongaCode 是运行于终端的开源 AI 编码 agent，核心围绕可验证�
 
 ```mermaid
 xychart-beta
-    title "yuuichieguchi/MomongaCode 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-14", "2026-12-17"]
+    title "yuuichieguchi/MomongaCode 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-14", "2026-12-17", "2026-12-18"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-05 3 → 2026-12-17 5（+2）
+2026-12-05 3 → 2026-12-18 5（+2）
 
 
 ---

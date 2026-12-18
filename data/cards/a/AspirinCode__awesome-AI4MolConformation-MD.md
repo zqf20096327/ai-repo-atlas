@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AspirinCode/awesome-AI4MolConformation-MD 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-17"]
-    y-axis "stars" 307 --> 313
-    line [308, 310, 311, 312, 312]
+    title "AspirinCode/awesome-AI4MolConformation-MD 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-03", "2026-12-05", "2026-12-18"]
+    y-axis "stars" 309 --> 313
+    line [310, 311, 312, 312]
 ```
 
-2026-11-18 308 → 2026-12-17 312（+4）
+2026-11-19 310 → 2026-12-18 312（+2）
 
 
 ---

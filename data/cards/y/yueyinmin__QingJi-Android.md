@@ -41,6 +41,18 @@
 > L26: - **AI 用你自己的 Key**：照片直接发给你选的服务商，轻记不中转、不代付、不留副本。不配 Key 也能用，654 条本地食物库 + 手动录入覆盖同样的记录流程。
 > L55: 3. **想用 AI，先配 Key**：「设置 → 设备与数据 → AI 服务配置」，内置 DeepSeek、通义千问、Kimi、智谱、硅基流动、豆包、OpenAI 七家预设 + 自定义 OpenAI 兼容接口。Key 用硬件加密
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yueyinmin/QingJi-Android 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-17 6 → 2026-12-18 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f7508ed7f8a7` · [字段定义](../../DATASET.md)*

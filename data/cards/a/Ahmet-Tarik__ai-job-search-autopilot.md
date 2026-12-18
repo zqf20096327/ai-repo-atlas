@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ahmet-Tarik/ai-job-search-autopilot 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
+    x-axis ["2026-12-14", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-17 3（+0）
+2026-12-14 3 → 2026-12-18 3（+0）
 
 
 ---

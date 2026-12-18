@@ -40,6 +40,18 @@
 > L14: OpenSkydive is an independent, open-source alternative to OpenAI Skydive for macOS. The native SwiftUI app lets you
 > L69: |Model and privacy|No inference or access to other apps|Exclude apps from capture. Visual requests send the front w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UllrAI/OpenSkydive 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 7 --> 45
+    line [10, 42]
+```
+
+2026-12-17 10 → 2026-12-18 42（+32）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ea774d990a6b` · [字段定义](../../DATASET.md)*

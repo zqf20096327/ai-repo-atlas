@@ -45,13 +45,13 @@ TensorFlow Transform（tf.Transform）是用于 TensorFlow 数据预处理的 Py
 
 ```mermaid
 xychart-beta
-    title "tensorflow/transform 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-12-09", "2026-12-17"]
+    title "tensorflow/transform 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-09", "2026-12-18"]
     y-axis "stars" 991 --> 994
-    line [992, 993, 992, 993, 993]
+    line [993, 992, 993, 993]
 ```
 
-2026-11-18 992 → 2026-12-17 993（+1）
+2026-11-19 993 → 2026-12-18 993（+0）
 
 
 ---

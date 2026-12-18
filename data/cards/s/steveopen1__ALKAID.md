@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "steveopen1/ALKAID 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-12"]
-    y-axis "stars" 21 --> 25
-    line [22, 24]
+    title "steveopen1/ALKAID 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-18"]
+    y-axis "stars" 1 --> 26
+    line [22, 24, 3]
 ```
 
-2026-12-10 22 → 2026-12-12 24（+2）
+2026-12-10 22 → 2026-12-18 3（-19）
 
 
 ---

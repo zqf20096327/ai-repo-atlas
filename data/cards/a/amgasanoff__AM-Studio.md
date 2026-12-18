@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "amgasanoff/AM-Studio 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 45 --> 48
-    line [46, 47]
+    title "amgasanoff/AM-Studio 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 45 --> 50
+    line [46, 47, 49]
 ```
 
-2026-12-16 46 → 2026-12-17 47（+1）
+2026-12-16 46 → 2026-12-18 49（+3）
 
 
 ---

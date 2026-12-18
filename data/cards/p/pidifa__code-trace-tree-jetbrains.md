@@ -45,13 +45,13 @@ JetBrains（兼 VS Code 描述）IDE 插件，以嵌套追踪点（行、文件�
 
 ```mermaid
 xychart-beta
-    title "pidifa/code-trace-tree-jetbrains 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-17"]
-    y-axis "stars" 12 --> 17
-    line [16, 15, 14, 13, 13]
+    title "pidifa/code-trace-tree-jetbrains 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-03", "2026-12-18"]
+    y-axis "stars" 12 --> 16
+    line [15, 14, 13, 13]
 ```
 
-2026-11-18 16 → 2026-12-17 13（-3）
+2026-11-19 15 → 2026-12-18 13（-2）
 
 
 ---

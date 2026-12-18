@@ -42,6 +42,18 @@
 > L35: 因此，我们把这套完整自研的 **Web 刷题与模拟考试系统 + 全部 600 道题库 JSON（400 全章核心 + 200 后五章高阶强化）+ 10 套官方比例全真模拟卷 + 10 章高频考点速记笔记** 以最宽松的 **MIT
 > L47: |**⚡ 零外部依赖 · 一键部署**|基于 **Node.js 22 原生 `node:sqlite`** + React 18 + Tailwind CSS v4，无需安装 MySQL/Redis；首次启动自动灌入 600 题
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "corpdock-ai/tencent-fde-tccp-prep 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-17 51 → 2026-12-18 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9a01baf0e2ad` · [字段定义](../../DATASET.md)*

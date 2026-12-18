@@ -45,13 +45,13 @@ Python 工具箱，将线性回归、逻辑回归、贝叶斯网络、相关性�
 
 ```mermaid
 xychart-beta
-    title "AdaptInfer/Contextualized 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    title "AdaptInfer/Contextualized 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
 ```
 
-2026-11-18 76 → 2026-12-17 77（+1）
+2026-11-19 77 → 2026-12-18 77（+0）
 
 
 ---

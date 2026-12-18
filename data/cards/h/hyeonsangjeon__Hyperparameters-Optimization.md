@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hyeonsangjeon/Hyperparameters-Optimization 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-17"]
+    x-axis ["2026-12-03", "2026-12-18"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-03 17 → 2026-12-17 17（+0）
+2026-12-03 17 → 2026-12-18 17（+0）
 
 
 ---

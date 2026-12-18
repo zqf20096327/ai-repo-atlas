@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pemiamos/Photo-Aiid-system 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-12-17"]
-    y-axis "stars" 14 --> 31
-    line [15, 29, 30, 30]
+    title "pemiamos/Photo-Aiid-system 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-11-25", "2026-12-18"]
+    y-axis "stars" 28 --> 31
+    line [29, 30, 30]
 ```
 
-2026-11-18 15 → 2026-12-17 30（+15）
+2026-11-19 29 → 2026-12-18 30（+1）
 
 
 ---

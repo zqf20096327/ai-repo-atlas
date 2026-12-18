@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Pilgrimagecoding/obsidian-handnote-public 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-16", "2026-12-18"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-16 22 → 2026-12-17 22（+0）
+2026-12-16 22 → 2026-12-18 23（+1）
 
 
 ---

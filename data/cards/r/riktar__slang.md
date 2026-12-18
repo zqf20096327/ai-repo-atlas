@@ -46,12 +46,12 @@ SLANG（Super Language for Agent Negotiation & Governance）是一种以 .slang 
 ```mermaid
 xychart-beta
     title "riktar/slang 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-12-04", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-11-19", "2026-12-04", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-18 30 → 2026-12-17 32（+2）
+2026-11-19 30 → 2026-12-18 33（+3）
 
 
 ---

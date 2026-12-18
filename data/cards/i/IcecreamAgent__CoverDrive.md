@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IcecreamAgent/CoverDrive 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "IcecreamAgent/CoverDrive 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 8]
 ```
 
-2026-12-16 8 → 2026-12-17 9（+1）
+2026-12-16 8 → 2026-12-18 8（+0）
 
 
 ---

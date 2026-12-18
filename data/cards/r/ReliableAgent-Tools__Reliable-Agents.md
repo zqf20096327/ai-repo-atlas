@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ReliableAgent-Tools/Reliable-Agents 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-17"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-12-10", "2026-12-18"]
+    y-axis "stars" 27 --> 32
+    line [28, 31]
 ```
 
-2026-12-10 28 → 2026-12-17 28（+0）
+2026-12-10 28 → 2026-12-18 31（+3）
 
 
 ---

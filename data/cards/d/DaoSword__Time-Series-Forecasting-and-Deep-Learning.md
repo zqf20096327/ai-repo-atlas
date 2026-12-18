@@ -2,16 +2,16 @@
 
 ⭐ 815 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning) · 个人维护
 
-**时间序列预测与深度学习论文及资源清单（650 篇）**
+**时序预测与深度学习论文及资源策展清单（641 篇）**
 
-以清单形式整理时间序列预测与深度学习相关资源：收录 650 篇按年份（2017–2026）组织的论文条目，多数附官方代码链接；范围覆盖预测为主，兼及异常检测、分类、插补、生成与表示学习；另设基准（FinTSB、GIFT-Eval、TIME、QuitoBench）、应用（TimeGPT）等板块，目录页提及竞赛、数据集、课程、博客等资源类型。面向科研与工程人员检索文献与代码，仓库本身不提供模型或运行功能。
+聚焦时间序列预测的研究资源聚合清单，收录 641 篇论文（2017–2026）并按年份组织，每条附作者、日期与官方代码链接；范围以时序预测为主，兼及异常检测、分类、插补、生成与表示学习等相邻任务，另设应用（TimeGPT）、基准（FinTSB/GIFT-Eval/TIME/QuitoBench）栏目，并预告竞赛、数据集、课程、博客等资源类型。以 Markdown 目录组织，便于按年份浏览检索。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | CC-BY-4.0 |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 650 篇论文，按 2017–2026 年份组织
-- 多数条目附官方代码仓库链接
-- 覆盖预测、异常检测、分类、插补、生成、表示学习等任务
-- 收录 4 个时间序列预测基准
+- 收录 641 篇时序预测相关论文，按年份分节排列
+- 每条论文条目附官方代码仓库链接
+- 覆盖异常检测、分类、插补、生成、表示学习等相邻任务
+- 收录 FinTSB、GIFT-Eval、TIME、QuitoBench 等基准与排行榜
 
 ## 适用场景
 
-- 查找时间序列预测方向的相关论文与官方代码
-- 了解可用的时间序列预测基准与排行榜
-- 调研时序基础模型的研究进展
+- 按年份浏览时序预测方向的论文与官方代码
+- 为模型评估挑选合适的时序预测基准
+- 了解时序基础模型等子方向的最新研究条目
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L9: List of research papers focus on time series forecasting and deep learning, as well as other resources like competit
-> L41: ## Papers
-> L43: **Paper count:** **650**
+> L15: This collection primarily focuses on time series forecasting. It also covers adjacent time series tasks, including 
+> L43: **Paper count:** **641**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DaoSword/Time-Series-Forecasting-and-Deep-Learning 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-25", "2026-12-17"]
-    y-axis "stars" 811 --> 815
-    line [812, 813, 814, 814]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-25", "2026-12-18"]
+    y-axis "stars" 811 --> 816
+    line [812, 813, 814, 815]
 ```
 
-2026-11-18 812 → 2026-12-17 814（+2）
+2026-11-19 812 → 2026-12-18 815（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0a45ca92d289` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a1eca30a172f` · [字段定义](../../DATASET.md)*

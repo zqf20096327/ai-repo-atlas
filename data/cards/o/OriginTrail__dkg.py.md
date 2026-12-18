@@ -46,12 +46,12 @@ OriginTrail 官方提供的 Python SDK，用于与运行在 OriginTrail 去中�
 ```mermaid
 xychart-beta
     title "OriginTrail/dkg.py 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-18 23 → 2026-12-17 23（+0）
+2026-11-19 23 → 2026-12-18 23（+0）
 
 
 ---

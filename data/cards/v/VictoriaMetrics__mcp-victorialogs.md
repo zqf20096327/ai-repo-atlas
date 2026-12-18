@@ -45,13 +45,13 @@ VictoriaLogs 的 Model Context Protocol 服务器实现，向 MCP 客户端暴�
 
 ```mermaid
 xychart-beta
-    title "VictoriaMetrics/mcp-victorialogs 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-05", "2026-12-07", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 110 --> 117
-    line [111, 112, 114, 115, 116, 116]
+    title "VictoriaMetrics/mcp-victorialogs 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-12-05", "2026-12-07", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 111 --> 118
+    line [112, 114, 115, 116, 117]
 ```
 
-2026-11-18 111 → 2026-12-17 116（+5）
+2026-11-19 112 → 2026-12-18 117（+5）
 
 
 ---

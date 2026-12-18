@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "matiasbarrios/magical-mixing-mcp 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-17"]
+    title "matiasbarrios/magical-mixing-mcp 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18"]
     y-axis "stars" 10 --> 17
-    line [11, 15, 16]
+    line [11, 15, 16, 16]
 ```
 
-2026-12-12 11 → 2026-12-17 16（+5）
+2026-12-12 11 → 2026-12-18 16（+5）
 
 
 ---

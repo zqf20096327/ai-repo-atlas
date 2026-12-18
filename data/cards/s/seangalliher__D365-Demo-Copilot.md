@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "seangalliher/D365-Demo-Copilot 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "seangalliher/D365-Demo-Copilot 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-18 11 → 2026-12-17 12（+1）
+2026-11-19 11 → 2026-12-18 12（+1）
 
 
 ---

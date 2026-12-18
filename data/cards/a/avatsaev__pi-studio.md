@@ -41,6 +41,18 @@ Pi Studio 是 Pi 终端编码 agent 的客户端/管理工具，采用 tmux 式�
 > L10: Pi Studio drives **Pi** — the terminal coding agent by Earendil — **locally or
 > L11: remotely**. It works like tmux: a headless daemon runs the agents, and the apps are clients that attach
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "avatsaev/pi-studio 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
+```
+
+2026-12-17 18 → 2026-12-18 17（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `32d586ba4c34` · [字段定义](../../DATASET.md)*

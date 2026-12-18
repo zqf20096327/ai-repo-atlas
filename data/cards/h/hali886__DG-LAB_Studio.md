@@ -43,6 +43,18 @@
 > L18: - **AI 控制**（v0.2.5 增强）：MCP 风格工具集（15 个工具）+ 离线规则引擎（无需 API Key）/ 兼容 18 家模型服务的自定义 API，Agent 聊天式界面、Token 自动获取模型、自定义人设，附 
 > L173: - 默认使用**离线规则引擎**（`local`），无需 API Key；也可接入**任意自定义 API**（OpenAI 兼容端点，见下节）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hali886/DG-LAB_Studio 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `562bf55c16f3` · [字段定义](../../DATASET.md)*

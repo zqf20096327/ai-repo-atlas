@@ -41,6 +41,18 @@ IIIT Allahabad GeekHaven OpenCode 面向初学者的 RAG 实践项目：参与�
 > L11: ## Dataset
 > L19: The Python 3.12.10 utilities extract page text, validate passages and ranked results, and measure **Page Recall@K**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opencodeiiita/RAGUnderPressure 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `74c5fc00dbd5` · [字段定义](../../DATASET.md)*

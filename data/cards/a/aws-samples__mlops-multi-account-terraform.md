@@ -44,13 +44,13 @@ AWS 官方示例仓库，演示如何用 Terraform 与 GitHub Actions 构建多�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/mlops-multi-account-terraform 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-05", "2026-12-16", "2026-12-17"]
+    title "aws-samples/mlops-multi-account-terraform 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-05", "2026-12-16", "2026-12-18"]
     y-axis "stars" 47 --> 52
-    line [49, 48, 50, 51, 51]
+    line [48, 50, 51, 51]
 ```
 
-2026-11-18 49 → 2026-12-17 51（+2）
+2026-11-19 48 → 2026-12-18 51（+3）
 
 
 ---

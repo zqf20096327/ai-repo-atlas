@@ -44,13 +44,13 @@ DeepSeek Harness（dsh）的 Cordis 插件，将「玄枢」中华传统智慧 S
 
 ```mermaid
 xychart-beta
-    title "dhicoc/dsh-chinese-traditional-wisdom-skill 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-17"]
-    y-axis "stars" 64 --> 72
-    line [65, 66, 67, 69, 70, 71]
+    title "dhicoc/dsh-chinese-traditional-wisdom-skill 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 64 --> 73
+    line [65, 66, 67, 69, 70, 71, 72]
 ```
 
-2026-11-18 65 → 2026-12-17 71（+6）
+2026-11-19 65 → 2026-12-18 72（+7）
 
 
 ---

@@ -45,12 +45,12 @@ Python 版 PocketFlow 的 Zig 移植：以节点图组织 LLM 工作流，节点
 ```mermaid
 xychart-beta
     title "The-Pocket/PocketFlow-Zig 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-18 17 → 2026-12-17 17（+0）
+2026-11-19 17 → 2026-12-18 17（+0）
 
 
 ---

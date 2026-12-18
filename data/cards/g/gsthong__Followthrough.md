@@ -41,6 +41,18 @@
 > L11: FOLLOWTHROUGH is an **open-source, MIT-licensed, Vietnamese-first** AI commitment & execution workspace. It turns n
 > L19: - **100% Open-Source Self-Hostable AI Stack:** Run completely offline with **zero paid API keys** using `compose.os
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gsthong/Followthrough 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2f5b0c7425a0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,439 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/skills-for-fabric) · 组织维护
 
-**为 AI 编码工具提供操作 Microsoft Fabric 的技能与 MCP 集合**
+**为 Copilot CLI/Claude 等工具提供 Microsoft Fabric 操作技能包**
 
-微软官方维护的可复用 AI 助手指令集：让 GitHub Copilot CLI、Claude Code、Cursor 等兼容 AI 编码工具理解 Fabric 工作负载、API、查询模式与运维实践。以 Copilot CLI 插件市场分发 fabric-skills、powerbi-authoring、fabric-iq 三个 bundle，覆盖 SQL 数据仓库、Spark/Lakehouse、Power BI 语义模型、Eventhouse/KQL、Eventstreams、Dataflows Gen2、迁移与 medallion 架构等场景；通过 APM 可单技能安装；技能提供指引，MCP 服务器提供对数据源与 API 的实时工具访问。多数操作需 Azure 认证（az login），缺失前置 CLI 会阻塞对应工作流。
+微软官方发布的 AI 助手指令与 MCP 配置集合，帮助 GitHub Copilot CLI、Claude Code、Cursor 等兼容编码工具理解 Fabric 工作负载、API、查询模式与运维实践。通过 Copilot CLI 的插件市场安装 fabric-skills、powerbi-authoring、fabric-iq 等捆绑包，支持自动更新检查、APM 单技能安装（--target/--skill/--global 标志）与五个内置 agent 部署。多数操作需 Azure 认证（az login）；部分工作流依赖 eventhouse-cli 等外部 CLI，缺失时阻塞。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个插件 bundle：fabric-skills（完整集）、powerbi-authoring、fabric-iq（聚焦包）
-- APM（Agent Package Manager）支持按单技能安装并注册 MCP 服务器
-- 包含 CLAUDE.md/AGENTS.md/GEMINI.md，克隆后可被多种 AI 编码工具自动读取
-- skills 提供指引模式，MCP 服务器提供实时数据源/API 工具访问
+- 三个捆绑包：fabric-skills、powerbi-authoring、fabric-iq，另有 preview 插件
+- APM 支持单技能安装并部署至 copilot/claude/cursor/codex 等目标工具
+- 捆绑 MCP 服务器提供对 Fabric 数据源与 API 的实时工具访问
+- 根目录 CLAUDE.md/AGENTS.md/GEMINI.md 克隆后自动被各工具识别
 
 ## 适用场景
 
-- 让 Copilot CLI 按 Fabric 最佳实践设计 medallion 架构或编写查询
-- 在 VS Code/Claude Code 中管理 Power BI 语义模型与 PBIP 工作流
-- 为团队分发统一的 Fabric 操作指引与 MCP 配置
+- 让 Copilot CLI 帮我设计 Fabric medallion 架构或编写 KQL 查询
+- 在 VSCode/Claude Code 中操作 Power BI 语义模型与 PBIP 工作流
+- 通过 agent 完成 Fabric 工作区文档化与迁移任务
 
 ## 场景标签
 
@@ -38,19 +38,20 @@
 ## 证据(README 行号)
 
 > L3: Microsoft Fabric Skills are reusable AI assistant instructions for working with Microsoft Fabric. They help GitHub C
+> L241: GitHub Copilot CLI plugin installation is the recommended path. This repository also includes root-level configura
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/skills-for-fabric 星数(近 24 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 1353 --> 1443
-    line [1360, 1364, 1368, 1371, 1377, 1379, 1384, 1389, 1395, 1398, 1401, 1402, 1406, 1410, 1412, 1413, 1415, 1416, 1423, 1428, 1430, 1432, 1436, 1436]
+    title "microsoft/skills-for-fabric 星数(近 23 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 1357 --> 1446
+    line [1364, 1368, 1371, 1377, 1379, 1384, 1389, 1395, 1398, 1401, 1402, 1406, 1410, 1412, 1413, 1415, 1416, 1423, 1428, 1430, 1432, 1436, 1439]
 ```
 
-2026-11-18 1,360 → 2026-12-17 1,436（+76）
+2026-11-19 1,364 → 2026-12-18 1,439（+75）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ceb950270c7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `498486325fc8` · [字段定义](../../DATASET.md)*

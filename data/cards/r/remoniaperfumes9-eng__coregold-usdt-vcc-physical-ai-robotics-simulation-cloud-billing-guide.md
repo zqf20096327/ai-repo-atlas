@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide 星数(近 10 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    title "remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide 星数(近 11 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 11 --> 95
-    line [18, 32, 41, 51, 52, 60, 81, 88, 83, 82]
+    line [18, 32, 41, 51, 52, 60, 81, 88, 83, 82, 84]
 ```
 
-2026-12-03 18 → 2026-12-17 82（+64）
+2026-12-03 18 → 2026-12-18 84（+66）
 
 
 ---

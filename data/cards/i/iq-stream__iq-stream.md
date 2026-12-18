@@ -40,6 +40,18 @@
 > L3: IQ-Stream relays the output of an AI agent from your application backend to your users' browsers as it is generated.
 > L5: This guide explains how to build the server, run it in each of its modes, connect your apps, and operate it. Client 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iq-stream/iq-stream 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-17 3 → 2026-12-18 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `65353bf365ac` · [字段定义](../../DATASET.md)*

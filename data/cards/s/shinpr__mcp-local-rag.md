@@ -2,15 +2,15 @@
 
 ⭐ 444 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shinpr/mcp-local-rag) · 个人维护 · 中文 README
 
-**给开发者的本地 RAG 服务器：私密检索代码与技术文档**
+**给开发者的本地优先 RAG 服务器：MCP/CLI 检索私有文档**
 
-面向开发者的本地优先 RAG 服务器：索引本机 PDF、DOCX、Markdown 与文本文件，结合语义相似度与关键词匹配检索 API 名称、类名、错误码等精确术语，结果附带原文段落及标题、行号或页码供溯源。通过 MCP 客户端或 CLI 使用，不将文档发送到外部嵌入 API；无需 API key、Docker、Python 或外部数据库，首次下载约 90 MB 嵌入模型后可离线运行。支持外部重排序命令、Hugging Face 镜像端点与多文档根配置。
+面向开发者的本地 RAG 服务器，索引本机 PDF、DOCX、Markdown、TXT 文件，检索结合语义相似度与关键词匹配，命中 API 名、类名、错误码等精确术语，结果附来源片段及标题/行号/页码供核对。通过 MCP 客户端或 npx CLI 使用，提供 9 个 MCP 工具与 sync/ingest/query/read-neighbors 等命令，支持自定义嵌入模型、混合权重、外部重排。需 Node.js 22.20+；首次联网下载约 90MB 模型后可离线运行，文档不发送到嵌入 API。不支持 Excel/PPT/图片/源码文件扩展名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语义+关键词混合检索，支持 --scope 路径前缀过滤与外部重排序
-- 支持 9 个 MCP 工具与 CLI（ingest/sync/query/read-neighbors/relocate/skills）
-- BASE_DIR 即安全边界，文件操作限制在配置的文档根内
-- 提供 Agent Skills 安装命令（Claude Code/Codex）
+- 本地嵌入模型索引，文档不发送到嵌入 API，下载模型后可离线运行
+- 语义相似度+关键词加权混合检索，支持 --scope 路径前缀过滤
+- 9 个 MCP 工具与 CLI 双入口，query 输出 JSON 可管道给其他工具
+- 支持自定义 Hugging Face 嵌入模型、外部重排命令与 Agent Skills 安装
 
 ## 适用场景
 
-- 在终端或 MCP 客户端中检索本地代码与技术文档
-- 不联网上传文档的前提下对私有资料做语义问答
-- 将 JSON 查询结果通过管道接入其他工具
+- 让 Claude Code/Cursor 等 MCP 客户端检索本地技术文档并引用原文
+- 在终端用 CLI 索引和查询项目文档，输出接入其他工具
+- 离线或隐私敏感环境下对 PDF/Markdown 做语义搜索
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L21: Search private documents from an MCP client or the terminal without sending them to an
 > L24: mcp-local-rag indexes PDF, DOCX, Markdown, and text files on your machine. Search combines
-> L44: Use one of the examples below, or register `npx -y mcp-local-rag` and set `BASE_DIR` using your
+> L160: |`query_documents`|Search with semantic matching and keyword boost|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "shinpr/mcp-local-rag 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 433 --> 444
-    line [434, 436, 437, 439, 440, 439, 440, 442, 443]
+    title "shinpr/mcp-local-rag 星数(近 10 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 433 --> 445
+    line [434, 436, 437, 439, 440, 439, 440, 442, 443, 444]
 ```
 
-2026-11-18 434 → 2026-12-17 443（+9）
+2026-11-19 434 → 2026-12-18 444（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `aa978862917d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e60e5b7298c7` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brunocampos01/porto-seguro-safe-driver-prediction 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
+    x-axis ["2026-12-13", "2026-12-18"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-13 12 → 2026-12-17 12（+0）
+2026-12-13 12 → 2026-12-18 12（+0）
 
 
 ---

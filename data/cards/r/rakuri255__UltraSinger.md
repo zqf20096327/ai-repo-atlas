@@ -2,9 +2,9 @@
 
 ⭐ 576 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rakuri255/UltraSinger) · 个人维护
 
-**从音乐自动生成 UltraStar 歌词音符与 MIDI 的卡拉OK制作工具**
+**从音乐自动生成 UltraStar 歌词、音高与 MIDI 的卡拉OK工具**
 
-UltraSinger 是命令行工具，从本地音频/视频文件或 YouTube 链接自动生成 UltraStar.txt、MIDI 与乐谱：先用人声分离提取 vocals，再用 Whisper 转写歌词（支持多语言、可接 Hugging Face 上的音素 ASR 模型），用 SwiftF0 模型检测音高，并自动打拍、连字、按调性量化音符。还可对现有 UltraStar 文件重新定音并计算游戏内可能得分。生成乐谱需系统安装 MuseScore；GPU 加速需 NVIDIA CUDA。项目声明仍在开发中，部分选项尚不可用。
+命令行工具，输入本地音视频文件、YouTube 链接或已有 UltraStar.txt，自动分离人声、用 Whisper 转录歌词、用 SwiftF0 模型检测音高，生成 UltraStar.txt、MIDI、乐谱与卡拉OK文件，并可对现有 UltraStar 文件重新定音与计算游戏得分。安装需 Python 3.12 与 ffmpeg，提供各 OS 安装脚本，可选 NVIDIA CUDA GPU 加速；large 模型需 8GB 以上显存。项目自述仍在开发中，部分选项尚未完成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ UltraSinger 是命令行工具，从本地音频/视频文件或 YouTube 链接�
 
 ## 能力要点
 
-- Whisper 转写歌词 + SwiftF0 音高检测的多模型流水线
-- 输入支持本地文件（读取 ID3 标签并查 MusicBrainz）与 YouTube 链接
-- 自动人声分离、打拍、连字与调性量化
-- 支持重新定音现有 UltraStar 文件并计算游戏得分
+- Whisper 转录歌词并支持多语言对齐模型，可从 Hugging Face 自动下载
+- SwiftF0 模型检测音高并按歌曲调性量化
+- 从 ID3 标签或文件名检索 MusicBrainz 元数据
+- 支持 Docker/Podman 容器化运行
 
 ## 适用场景
 
 - 把自己喜欢的歌曲自动做成 UltraStar 卡拉OK文件
-- 为现有 UltraStar 文件重新检测音高并生成 MIDI 和乐谱
-- 通过 yt-dlp 处理 YouTube 音源并生成歌词音符
+- 为现有 UltraStar 文件重新标注音高并计算得分
+- 从 YouTube 视频生成带歌词与音符的 MIDI/乐谱
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ UltraSinger 是命令行工具，从本地音频/视频文件或 YouTube 链接�
 ```mermaid
 xychart-beta
     title "rakuri255/UltraSinger 星数(近 11 点)"
-    x-axis ["2026-11-17", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18"]
     y-axis "stars" 562 --> 577
     line [563, 566, 568, 570, 571, 572, 573, 574, 575, 576, 576]
 ```
 
-2026-11-17 563 → 2026-12-17 576（+13）
+2026-11-18 563 → 2026-12-18 576（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c32158fd4516` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `20647775f314` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L16: |Runtime|Unsloth's pre-built llama.cpp ROCm bundle, release `b12966-mix-e49c75f`, asset `linux-x64-rocm-gfx1151` (l
 > L36: Needs a Strix Halo machine (Ryzen AI Max+ 395, `gfx1151`) with about 120 GB of RAM, 70 GB of free disk, systemd, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smfworks/qwen4-strix-halo 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7a0a36cf8a38` · [字段定义](../../DATASET.md)*

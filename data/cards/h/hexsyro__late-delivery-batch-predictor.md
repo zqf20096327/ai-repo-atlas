@@ -40,6 +40,18 @@
 > L5: The system reads order data from PostgreSQL, validates each row, estimates the probability that an order will arrive
 > L7: This project demonstrates a practical batch-ML workflow: data loading, model training, scheduled inference, validati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hexsyro/late-delivery-batch-predictor 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 20 --> 49
+    line [22, 47]
+```
+
+2026-12-17 22 → 2026-12-18 47（+25）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fe5e96db55fa` · [字段定义](../../DATASET.md)*

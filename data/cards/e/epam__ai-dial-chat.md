@@ -2,9 +2,9 @@
 
 ⭐ 499 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/epam/ai-dial-chat) · [官网](https://chat.dialx.ai) · 组织维护
 
-**AI DIAL 平台的默认全栈聊天界面**
+**给企业开发者的 AI DIAL 平台全栈聊天界面**
 
-AI DIAL Chat 是 EPAM AI DIAL 平台的聊天应用，前端为 React 19 + TypeScript + Vite，后端为 NestJS REST API，前端不直接访问 DIAL Core，而由 chat-api 承担认证、配置与上游调用。界面由 libs/ 下的库组合而成，可通过 props 定制样式与行为；支持 iframe 嵌入（chat-overlay）、多语言与 RTL、九种身份提供方配置。旧版 0.x 分支维护至 2026 年底，1.0 为重写，无原地升级路径。
+EPAM AI DIAL 的默认聊天 UI，React 19 前端 + NestJS 后端，通过 BFF 层（chat-api）统一处理认证、配置与对 DIAL Core 的上游调用。界面由 libs/ 下的包（消息列表、目录、侧边栏、面板等）组合而成，可通过 props 换肤与重排；支持 iframe 嵌入（overlay，postMessage 协议）、主题 CSS 变量定制、九种身份提供方、多语言与 RTL。1.0 为重写版本，无原地升级路径，旧版在 development-0.x 分支维护至 2026 年底。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AI DIAL Chat 是 EPAM AI DIAL 平台的聊天应用，前端为 React 19 + TypeS
 
 ## 能力要点
 
-- React + NestJS 全栈架构，chat-api 作为 backend-for-frontend 承担认证与上游调用
-- 界面拆分为 libs/ 下的可复用库，通过 props 定制与替换
-- chat-overlay 支持以 iframe + postMessage 协议嵌入宿主页面
-- 模板内置 Auth0、Azure AD、Keycloak、Okta 等九种身份提供方配置
+- 由 libs/ 包组合的界面，可按 props 换肤/重排/替换组件
+- BFF 架构：认证、配置与 DIAL Core 调用集中在 chat-api
+- iframe overlay 嵌入协议，附 Chat Overlay Sandbox 演练页
+- 模板内置九种身份提供方（Auth0、Azure AD、Keycloak、Okta 等）
 
 ## 适用场景
 
-- 为 AI DIAL 平台部署一套聊天前端与后端 API
-- 将聊天界面以 iframe 形式嵌入企业自有页面
-- 基于 libs/ 中的界面库定制自己的聊天应用
+- 为 AI DIAL 平台部署统一的聊天入口界面
+- 把聊天窗口以 iframe 方式嵌入自有宿主页面
+- 基于 libs/ 包定制企业专属的聊天前端
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ AI DIAL Chat 是 EPAM AI DIAL 平台的聊天应用，前端为 React 19 + TypeS
 ```mermaid
 xychart-beta
     title "epam/ai-dial-chat 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18"]
     y-axis "stars" 498 --> 503
-    line [502, 501, 500, 499, 500, 500]
+    line [502, 501, 500, 499, 500, 499]
 ```
 
-2026-11-18 502 → 2026-12-17 500（-2）
+2026-11-19 502 → 2026-12-18 499（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `1041b2e99c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b36fc5c079b0` · [字段定义](../../DATASET.md)*

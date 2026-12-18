@@ -42,6 +42,18 @@
 > L165: This repository currently publishes a curated AI resource directory through its README.
 > L167: It is a collection of external resources, not an installable AI application.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "unforgound/Ethical-Uncensored-AI 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-17 5 → 2026-12-18 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7efb5f9f8640` · [字段定义](../../DATASET.md)*

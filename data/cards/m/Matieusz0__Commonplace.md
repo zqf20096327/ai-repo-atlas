@@ -41,6 +41,18 @@
 > L31: A phone is too slow to read Wikipedia for every question. So a desktop computer does the reading once: it splits th
 > L40: You see the best passage and its source in under a second. The written answer follows, and you can open each cited 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Matieusz0/Commonplace 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 19 --> 23
+    line [20, 22]
+```
+
+2026-12-17 20 → 2026-12-18 22（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `61e139ad9c54` · [字段定义](../../DATASET.md)*

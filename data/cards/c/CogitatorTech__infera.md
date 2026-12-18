@@ -46,12 +46,12 @@ Infera 是一个用 Rust 编写的 DuckDB 扩展，以 Tract 为后端推理引�
 ```mermaid
 xychart-beta
     title "CogitatorTech/infera 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 137 --> 139
     line [138, 138]
 ```
 
-2026-11-18 138 → 2026-12-17 138（+0）
+2026-11-19 138 → 2026-12-18 138（+0）
 
 
 ---

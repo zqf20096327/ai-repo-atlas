@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "roydonsequeira/CORTEX-Private-Intelligence-Framework 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-17"]
+    x-axis ["2026-12-10", "2026-12-18"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-17 10（+0）
+2026-12-10 10 → 2026-12-18 10（+0）
 
 
 ---

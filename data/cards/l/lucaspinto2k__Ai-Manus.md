@@ -40,6 +40,18 @@
 > L3: Manus is an autonomous AI agent that runs code and controls a browser on your behalf, in a sandbox environment.
 > L9: AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox enviro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucaspinto2k/Ai-Manus 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-17 6 → 2026-12-18 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `ef477c850487` · [字段定义](../../DATASET.md)*

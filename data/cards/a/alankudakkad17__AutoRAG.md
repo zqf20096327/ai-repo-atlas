@@ -41,6 +41,18 @@
 > L171: |6|`check_relevance`|**Relevance gate** — blocks generation if docs not relevant|
 > L291: All scoring uses **local Ollama** as judge — no OpenAI API, no cloud calls.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alankudakkad17/AutoRAG 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 19
+    line [14, 18]
+```
+
+2026-12-17 14 → 2026-12-18 18（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3e8c77c36345` · [字段定义](../../DATASET.md)*

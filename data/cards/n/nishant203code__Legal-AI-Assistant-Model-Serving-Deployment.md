@@ -41,6 +41,18 @@
 > L3: The **Legal AI Assistant** is an AI-powered chatbot and tool designed to assist users with legal queries, document d
 > L7: - 🧠 Ask legal questions and receive AI-generated answers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nishant203code/Legal-AI-Assistant-Model-Serving-Deployment 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-17 14 → 2026-12-18 16（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `3ea58d397989` · [字段定义](../../DATASET.md)*

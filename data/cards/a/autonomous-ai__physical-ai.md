@@ -2,9 +2,9 @@
 
 ⭐ 617 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
-**给 AI agent 加上感知、语音与机器人身体的物理 AI SDK/OS**
+**为 AI agent 提供机器人身体的具身机器人操作系统**
 
-面向物理 AI agent 的开源操作系统与 Python SDK（physical-ai-sdk），通过 `pai` CLI 发现局域网内机器人、读取传感器（topics）、调用服务（services）与动作（actions），并支持将 Physical Skill 或 Python 程序推送到机器人本体运行。兼容 Claude Code、Codex、OpenClaw、Hermes 等 coding agent 作为机器人的控制端，支持 Lamp、Intern、Reachy Mini、Unitree Go2-W 等机器人，并内置本地模拟器 `pai sim` 供无硬件时使用。需 Python 3.10+ 虚拟环境，注意有同名 `pai` 包需隔离安装。
+PhysicalAI 定位为连接 AI agent 与机器人的开源操作系统：向 agent 提供视觉、听觉、语音与关节控制能力，向机器人提供感知、对话与行动的运行环境。架构由 pai-eyes/pai-voice/pai-body 等常驻程序通过 topics/services/actions 通信，程序可经 WebSocket 从笔记本或部署到机器人本体运行。支持 Claude Code、Codex、OpenClaw、Hermes 等 agent 与 Lamp、Reachy Mini、Unitree Go2-W 等硬件，并提供无硬件的虚拟灯模拟器。
 
 ## 筛选速览
 
@@ -20,28 +20,38 @@
 
 ## 能力要点
 
-- 通过 topics/services/actions 三种通信原语读写机器人传感器与执行器
-- 内置本地模拟器 `pai sim` 与浏览器 3D 镜像，无硬件可运行
-- 支持无代码 Physical Skills 与 Python 程序推送到机器人部署（`pai deploy`）
-- 兼容 Claude Code、Codex、OpenClaw、Hermes 作为机器人的 agent，也支持 WebSocket+JSON 直接对接
+- 支持 4 种 agent（Claude Code/Codex/OpenClaw/Hermes）接入机器人
+- pai CLI 提供模拟器 pai sim，无需硬件即可开发
+- Python 与 JavaScript SDK，支持任意语言经 WebSocket 通信
+- 程序可部署到机器人本体运行（pai deploy）
 
 ## 适用场景
 
-- 为桌面机器人（如 Reachy Mini、台灯）编写感知与动作程序
-- 无硬件时用模拟器学习机器人开发流程
-- 让 coding agent 通过语音或任务指令控制机器人的身体
-- 把 Python 程序部署到机器人上脱离笔记本独立运行
+- 给桌面机器人编写感知、语音与动作程序
+- 没有硬件时用虚拟灯学习机器人开发
+- 把技能和程序部署到机器人上离线运行
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`语音 Agent` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: **The "Android" for physical AI agents.** Give Hermes, Claude Code, Codex and other AI agents eyes, ears, a voice an
-> L23: Use `pai` to discover your robot, read its sensors and call its services.
-> L106: - Give longer tasks to the robot’s agent (OpenClaw or Hermes). By voice, you can also use Claude Code, Codex or Op
+> L19: **PhysicalAI** is the open-source operating system that brings them together. **Give any agent a body**: eyes, ears
+> L108: **Programs** are the robot's apps, one job each: `pai-eyes` sees, `pai-voice` listens and speaks, `pai-body` moves
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "autonomous-ai/physical-ai 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 613 --> 618
+    line [614, 617]
+```
+
+2026-12-17 614 → 2026-12-18 617（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `1ae69e707b7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `82bc9a27041d` · [字段定义](../../DATASET.md)*

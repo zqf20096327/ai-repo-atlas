@@ -45,13 +45,13 @@ Bitrefill 官方发布的 Agent Skills 技能包，为 AI 编码 agent（Claude 
 
 ```mermaid
 xychart-beta
-    title "bitrefill/agents 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-22", "2026-12-14", "2026-12-17"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    title "bitrefill/agents 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-12-14", "2026-12-18"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31, 31]
 ```
 
-2026-11-18 28 → 2026-12-17 31（+3）
+2026-11-19 29 → 2026-12-18 31（+2）
 
 
 ---

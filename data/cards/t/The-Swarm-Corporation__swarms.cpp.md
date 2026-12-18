@@ -41,6 +41,18 @@
 > L5: Every model call goes through a single router, so an agent moves between Claude, GPT, Gemini, Llama on Groq, a local
 > L127: ## Providers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "The-Swarm-Corporation/swarms.cpp 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-17 3 → 2026-12-18 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5c8f43ced7bd` · [字段定义](../../DATASET.md)*

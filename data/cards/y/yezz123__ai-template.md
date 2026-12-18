@@ -2,9 +2,9 @@
 
 ⭐ 257 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yezz123/ai-template) · 个人维护
 
-**多租户 SaaS 模板：FastAPI+authx+Next.js，AI 功能可选**
+**多租户 SaaS 脚手架：FastAPI+Next.js，AI 为可选模块**
 
-基于 FastAPI、authx、SQLAlchemy 与 Next.js 16 的多租户 SaaS 脚手架：提供组织/工作区数据隔离、Owner/Admin/Member 角色映射 authx scopes（含通配符）、按 org 签发的 JWT、每组织 API key、邮件邀请。可选模块由 FEATURE_* 环境变量开关，包括 OAuth（Google/GitHub）、magic-link、Resend/SMTP 邮件、Stripe 订阅、Pydantic AI + LLM Gateway（聊天与 agent 模板、golden-transcript 评测）、Logfire 可观测性与审计日志。Docker Compose 一键运行，含 Nginx 网关、健康探针与迁移流程；面向构建 SaaS 的开发者。
+基于 FastAPI + authx + Next.js 的多租户 SaaS 起步模板，包含租户前端、管理门户与 FastAPI 后端，核心覆盖组织/工作区数据隔离、角色映射 authx scopes、按组织的 JWT 与 API key、邮箱邀请等。所有可选模块（OAuth、邮件、Stripe 计费、AI 聊天、Logfire、审计日志、限流）通过 FEATURE_* 环境变量开关，禁用时零运行时开销。提供 Docker Compose 与本地开发两种启动方式，含健康检查与迁移流程。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 共享库共享 schema 的多租户模型，org_id 贯穿所有仓储函数
-- 全部可选模块经 FEATURE_* 环境变量开关，关闭时零运行时开销
-- Docker Compose + Make 全栈启动，含 Nginx 网关与健康/就绪探针
-- 可选 Pydantic AI + LLM Gateway：聊天、demo agent 与生产 agent 模板及 golden-transcript 评测
+- 组织/工作空间行级 org_id 数据隔离与 JWT org 切换
+- 全部可选功能由 FEATURE_* 环境变量门控，禁用零开销
+- 可选 Pydantic AI + LLM Gateway 模块（聊天、agent 模板与评测）
+- Docker 一键启动含 Nginx 网关、Mailpit、健康检查端点
 
 ## 适用场景
 
-- 快速搭建带多租户与权限体系的生产级 SaaS
-- 需要 Stripe 订阅、OAuth、审计日志等可开关功能的团队
-- 在 SaaS 中加入 AI 聊天与 agent 能力的项目
+- 周末内搭建一个带组织隔离与计费的多租户 SaaS 原型
+- 按需开启 AI 聊天/计费/OAuth 等模块构建产品底座
+- 以 FastAPI+Next.js 技术栈快速启动前后端+管理端项目
 
 ## 场景标签
 
- · 领域:Web 开发/SaaS 脚手架
+ · 领域:Web 开发/SaaS 模板
 
 ## 证据(README 行号)
 
 > L3: > Multi-tenant SaaS boilerplate built on FastAPI + authx + Next.js. Every feature toggleable via env vars; ship a pr
-> L24: - Optional, all gated by `FEATURE_*` env vars: OAuth (Google/GitHub), magic-link, real email delivery (Resend/SMTP)
+> L24: - Optional, all gated by `FEATURE_*` env vars: OAuth (Google/GitHub), magic-link, real email delivery (Resend/Seque
 > L142: |`FEATURE_AI_CHAT`|`false`|Pydantic AI + LLM Gateway|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yezz123/ai-template 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-09", "2026-12-17"]
+    title "yezz123/ai-template 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-09", "2026-12-17", "2026-12-18"]
     y-axis "stars" 256 --> 260
-    line [259, 258, 257]
+    line [259, 258, 257, 257]
 ```
 
-2026-11-18 259 → 2026-12-17 257（-2）
+2026-11-19 259 → 2026-12-18 257（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `c5f7ff4e1250` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `30aaacbdb820` · [字段定义](../../DATASET.md)*

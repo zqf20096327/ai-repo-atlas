@@ -45,13 +45,13 @@ Gradio 应用将自然语言拆解指令转为经校验的 Kinova Gen3 机械臂
 
 ```mermaid
 xychart-beta
-    title "olivia0401/battery-disassembly-llm-planning 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 10 --> 17
-    line [11, 13, 14, 16]
+    title "olivia0401/battery-disassembly-llm-planning 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 10 --> 20
+    line [11, 13, 14, 16, 19]
 ```
 
-2026-12-10 11 → 2026-12-17 16（+5）
+2026-12-10 11 → 2026-12-18 19（+8）
 
 
 ---

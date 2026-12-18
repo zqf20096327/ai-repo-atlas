@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rullerzhou-afk/memoria-chat 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-10", "2026-12-17"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47, 47]
+    title "rullerzhou-afk/memoria-chat 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    y-axis "stars" 45 --> 48
+    line [46, 47, 47]
 ```
 
-2026-11-18 45 → 2026-12-17 47（+2）
+2026-11-19 46 → 2026-12-18 47（+1）
 
 
 ---

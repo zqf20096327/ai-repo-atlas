@@ -45,12 +45,12 @@ lucidrains 维护的 RIN（Recurrent Interface Network）PyTorch 实现，用于
 ```mermaid
 xychart-beta
     title "lucidrains/recurrent-interface-network-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 209 --> 211
     line [210, 210]
 ```
 
-2026-11-18 210 → 2026-12-17 210（+0）
+2026-11-19 210 → 2026-12-18 210（+0）
 
 
 ---

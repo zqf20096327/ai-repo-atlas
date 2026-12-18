@@ -41,6 +41,18 @@ TaoLiveAIGC 团队（淘宝天猫集团）发布的开源视频超分辨率工�
 > L108: Use Linux, Python 3.10+, NVIDIA GPUs, and a CUDA-enabled PyTorch installation. Install **FFmpeg and FFprobe** and 
 > L74: A learned 3D latent upsampler restores spatial resolution directly in latent space, followed by a RAW generator LoR
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TaoLiveAIGC/TaoMate-RefVSR 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 30 --> 54
+    line [32, 52]
+```
+
+2026-12-17 32 → 2026-12-18 52（+20）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `da2f7635942e` · [字段定义](../../DATASET.md)*

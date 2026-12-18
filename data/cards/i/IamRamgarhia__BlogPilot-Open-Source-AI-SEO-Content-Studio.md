@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-17"]
+    title "IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-17", "2026-12-18"]
     y-axis "stars" 35 --> 42
-    line [36, 37, 38, 39, 40, 41]
+    line [36, 37, 38, 39, 40, 41, 41]
 ```
 
-2026-11-18 36 → 2026-12-17 41（+5）
+2026-11-19 36 → 2026-12-18 41（+5）
 
 
 ---

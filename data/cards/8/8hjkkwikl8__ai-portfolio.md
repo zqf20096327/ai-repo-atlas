@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "8hjkkwikl8/ai-portfolio 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    title "8hjkkwikl8/ai-portfolio 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 105 --> 107
+    line [106, 106]
 ```
 
-2026-11-18 105 → 2026-12-17 106（+1）
+2026-11-19 106 → 2026-12-18 106（+0）
 
 
 ---

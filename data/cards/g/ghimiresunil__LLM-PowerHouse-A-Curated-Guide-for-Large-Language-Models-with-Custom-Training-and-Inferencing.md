@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-12-12", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 732 --> 737
-    line [736, 735, 734, 735, 734, 733]
+    x-axis ["2026-11-19", "2026-11-21", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 732 --> 736
+    line [735, 734, 735, 734, 733, 734]
 ```
 
-2026-11-18 736 → 2026-12-17 733（-3）
+2026-11-19 735 → 2026-12-18 734（-1）
 
 
 ---

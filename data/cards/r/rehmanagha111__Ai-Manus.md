@@ -40,6 +40,18 @@
 > L9: AI Manus is an autonomous AI agent that runs code and controls a browser on your behalf. It does not only answer que
 > L19: Manus is meant for home, study, and small tasks. It is not a heavy studio suite or an enterprise platform. Typical 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rehmanagha111/Ai-Manus 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-17 9 → 2026-12-18 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `1450993a4a3a` · [字段定义](../../DATASET.md)*

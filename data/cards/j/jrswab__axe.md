@@ -2,9 +2,9 @@
 
 ⭐ 919 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
 
-**给开发者的单用途 LLM agent 命令行执行器**
+**面向开发者的 TOML 定义式单用途 LLM agent CLI 运行器**
 
-以 Go 编写的 CLI 工具，用 TOML 文件声明式定义 LLM agent，每个 agent 有独立的系统提示词、模型选择、技能文件、上下文、工作目录与持久记忆，可委托子 agent。定位为执行器而非调度器，通过与 cron、git hooks、管道等 Unix 工具组合触发运行；支持 stdin 管道输入、JSON 输出、token 预算、MCP 工具接入与 Docker 隔离运行。需 Go 1.26.11+ 源码构建或使用预编译二进制。
+Axe 用 Go 编写，以 Unix 工具哲学组织 LLM agent：每个 agent 在 TOML 文件中声明系统提示词、模型选择、skill 文件、上下文文件、工作目录与持久记忆，通过命令行运行并可被子 agent 委托。它定位为执行器而非调度器，可与 cron、git hooks、管道、CI 组合使用；内置文件操作（沙盒限定工作目录）、shell 执行、URL 抓取、web search 工具，支持 MCP 外部工具、token 预算、重试退避与 JSON 输出。提供预编译二进制、go install、源码构建及 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- TOML 声明式 agent 配置，支持子 agent 委托（深度限制与并行执行）
-- 多提供商支持：Anthropic、OpenAI、Ollama、OpenCode、AWS Bedrock
-- stdin 管道输入与 JSON 结构化输出，便于脚本化组合
-- 持久记忆与 LLM 辅助的记忆垃圾回收（axe gc）
+- TOML 声明式 agent 配置，可版本管理
+- 子 agent 委托（深度限制与并行执行）与时间戳 markdown 持久记忆及 LLM 辅助 GC
+- stdin 管道输入与 JSON 结构化输出，便于脚本化
+- 支持 MCP 工具（SSE / streamable-HTTP）与 token 预算、SSRF 防护
 
 ## 适用场景
 
-- 用 git hooks 触发 agent 做提交前代码审查
-- 把 git diff 或日志通过管道喂给 agent 分析
-- 用 cron 定时运行单用途 agent 处理重复任务
-- 在 Docker 容器中隔离运行本地或云端模型的 agent
+- 把代码审查、commit message 生成等任务封装成可管道调用的 agent
+- 在 git hooks 或 cron 中触发定时/自动化 LLM 任务
+- 通过 Docker 加固容器隔离运行 agent，配合本地 Ollama 模型
 
 ## 场景标签
 
-`代码审查` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "jrswab/axe 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-18"]
     y-axis "stars" 911 --> 920
     line [912, 913, 914, 915, 918, 919, 919]
 ```
 
-2026-11-18 912 → 2026-12-17 919（+7）
+2026-11-19 912 → 2026-12-18 919（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ffa56c57f6a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `30b4682431e7` · [字段定义](../../DATASET.md)*

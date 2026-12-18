@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bozdemir/claude-usage-widget 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "bozdemir/claude-usage-widget 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 87 --> 91
-    line [88, 90]
+    line [88, 90, 90]
 ```
 
-2026-12-16 88 → 2026-12-17 90（+2）
+2026-12-16 88 → 2026-12-18 90（+2）
 
 
 ---

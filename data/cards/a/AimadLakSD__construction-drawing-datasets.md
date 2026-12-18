@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AimadLakSD/construction-drawing-datasets 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-17"]
+    x-axis ["2026-12-10", "2026-12-18"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-10 7 → 2026-12-17 7（+0）
+2026-12-10 7 → 2026-12-18 7（+0）
 
 
 ---

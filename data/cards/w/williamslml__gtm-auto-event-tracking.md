@@ -40,6 +40,18 @@ Argoz 部署在用户自己的 Cloudflare 账户（含免费计划），使用�
 > L3: **Una herramienta que, con IA, observa tu sitio, propone eventos de GA4 y envía al `dataLayer` los que apruebas.**
 > L32: Navega tu sitio con el script puesto: cada 10 minutos Argoz analiza las acciones nuevas y te las propone como event
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "williamslml/gtm-auto-event-tracking 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7ad223e2c4b0` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Claix Core 部署在数据库与 AI Agent 之间，提供三层机制：Guard �
 ```mermaid
 xychart-beta
     title "claix-dev/claix-core 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-18"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-16 3 → 2026-12-17 3（+0）
+2026-12-16 3 → 2026-12-18 6（+3）
 
 
 ---

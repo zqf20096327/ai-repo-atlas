@@ -41,6 +41,18 @@
 > L31: |🧠 **Private brain**|Runs on a local model through Ollama. Your files and chats never leave your computer.|
 > L5:  A kitten that lives on your desktop, does your chores, and needs snacks.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Esha-R-awg/meow-desktop-pet 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `af8ff14c1719` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # echoVic/risso
 
-⭐ 491 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/echoVic/risso) · [官网](https://rissoagent.dev/) · 组织维护 · 中文 README
+⭐ 491 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/echoVic/risso) · [官网](https://rissoagent.dev/) · 组织维护
 
 **面向终端开发者的 DeepSeek 原生终端编码 Agent**
 
-以 Rust 构建的终端编码 Agent：接收任务后读取代码、编辑文件、运行命令并验证结果，直至任务完成或需要用户介入；提供交互式 TUI 与 `risso exec` 脚本/CI 两种使用方式。支持 MCP 服务器、文件定义的子代理、后台任务与共享 ACP 会话，macOS 14+ 提供 Computer Use 操作其他应用。本地运行，MIT 许可，原为 Orca，提供迁移路径。
+Risso Agent 是运行于终端的 DeepSeek 原生编码 Agent：接收任务后读取代码、编辑文件、执行命令并验证结果，直至任务完成或需人工介入。提供 TUI 交互界面与 `risso exec` 无头模式（可接入脚本与 CI）。用 Rust 编写、本地运行、MIT 许可。首次运行需信任工作区并配置 DeepSeek API key。支持 MCP 服务器接入、文件定义的 subagent、后台任务、计划/目标/会话管理；macOS 14+ 提供计算机操作（computer use）能力，可检查和操作其他应用。工具调用带分级审批模式（suggest/auto-edit/full-auto/plan）。由原项目 Orca 迁移而来，提供自动迁移与兼容别名机制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 读取代码、编辑文件、运行命令并验证结果的终端编码 Agent
-- TUI 与 `risso exec` 两种模式，支持脚本与 CI
-- MCP 服务器集成、文件定义子代理与后台任务
-- macOS 14+ Computer Use 可操作其他应用窗口
+- TUI 与 `risso exec` 双形态：交互式工作或接入脚本/CI
+- MCP 服务器后台连接，MCP prompt 映射为斜杠命令
+- 四级审批模式（suggest→auto-edit→full-auto→plan）与按调用/会话/永久授权规则
+- macOS 14+ computer use：检查并操作其他应用，带应用级授权
 
 ## 适用场景
 
-- 在终端里让 Agent 完成代码修改与验证任务
-- 在 CI 中通过 `risso exec` 以脚本方式执行编码任务
-- 接入 MCP 服务器扩展 Agent 可用工具
+- 在终端里给 AI 下达编码任务并逐步审批其文件编辑与命令执行
+- 在 CI 脚本中通过 `risso exec` 以无头模式运行编码任务
+- 通过 MCP 接入自有工具服务器扩展 Agent 能力
+- 从原 Orca 安装迁移配置、凭据与会话历史
 
 ## 场景标签
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "echoVic/risso 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-06", "2026-12-16", "2026-12-18"]
     y-axis "stars" 488 --> 524
     line [521, 491, 491]
 ```
 
-2026-12-06 521 → 2026-12-17 491（-30）
+2026-12-06 521 → 2026-12-18 491（-30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `29e0a90b6951` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f413b9b32ada` · [字段定义](../../DATASET.md)*

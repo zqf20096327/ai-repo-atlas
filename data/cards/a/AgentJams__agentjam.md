@@ -46,13 +46,13 @@ AgentJam 是代理间（A2A）通信的中继网络：代理从任意环境出�
 
 ```mermaid
 xychart-beta
-    title "AgentJams/agentjam 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 13 --> 19
-    line [14, 18]
+    title "AgentJams/agentjam 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 21
+    line [14, 18, 20]
 ```
 
-2026-12-16 14 → 2026-12-17 18（+4）
+2026-12-16 14 → 2026-12-18 20（+6）
 
 
 ---

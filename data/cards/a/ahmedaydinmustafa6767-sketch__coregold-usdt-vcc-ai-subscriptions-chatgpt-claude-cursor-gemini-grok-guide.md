@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide 星数(近 10 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
+    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide 星数(近 11 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 18 --> 96
-    line [24, 36, 45, 56, 58, 60, 82, 90, 86, 85]
+    line [24, 36, 45, 56, 58, 60, 82, 90, 86, 85, 85]
 ```
 
-2026-12-03 24 → 2026-12-17 85（+61）
+2026-12-03 24 → 2026-12-18 85（+61）
 
 
 ---

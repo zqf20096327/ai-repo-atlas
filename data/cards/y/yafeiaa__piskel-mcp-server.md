@@ -44,13 +44,13 @@ Piskel 像素画编辑器的 MCP（Model Context Protocol）服务器，供 AI �
 
 ```mermaid
 xychart-beta
-    title "yafeiaa/piskel-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 18 --> 37
-    line [19, 20, 35, 36]
+    title "yafeiaa/piskel-mcp-server 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 18 --> 38
+    line [19, 20, 35, 36, 37]
 ```
 
-2026-11-18 19 → 2026-12-17 36（+17）
+2026-11-19 19 → 2026-12-18 37（+18）
 
 
 ---

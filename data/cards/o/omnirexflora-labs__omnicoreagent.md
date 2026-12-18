@@ -2,9 +2,9 @@
 
 ⭐ 255 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 组织维护
 
-**Python 智能体运行时：策略管控、崩溃可续、全程留痕**
+**Python agent 运行时：策略管控、崩溃可恢复、全程留痕**
 
-OmniCoreAgent 是面向 Python 的智能体运行时，围绕模型提供 harness（工具、上下文、记忆、工作区、子智能体）及运行真实任务所需的管控层：每个动作前的策略门（allow/ask/deny）、沙箱执行边界、美元/令牌预算、崩溃后从检查点恢复且不重复执行副作用、每步可读 trace 并导出至 OTLP/LangSmith/Opik/JSONL。可通过 Python、CLI（含 Harbor 基准与无头运行）或 OmniServe HTTP 服务使用。要求 Python 3.12–3.14。
+面向 Python 开发者的 agent 运行时，围绕模型提供 harness（工具循环、MCP、记忆、子 agent）、治理层（每个动作前的 allow/ask/deny 策略、预算、沙箱）、持久化运行（暂停恢复、崩溃后从检查点继续、幂等防重复执行）与全程轨迹记录（导出至 OTLP/LangSmith/Opik/JSONL）。可通过 Python、CLI 或 OmniServe REST/SSE 服务器使用；支持 Harbor 基准测试运行。需 Python 3.12–3.14，LLM API key 由 model_config 指定的 provider 提供。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ OmniCoreAgent 是面向 Python 的智能体运行时，围绕模型提供 harnes
 
 ## 能力要点
 
-- 每个动作前策略门控（allow/ask/deny）与人工审批暂停
-- 运行崩溃后从检查点恢复，非幂等调用不静默重做
-- 每次运行生成完整 trace，可导出 OTLP/LangSmith/Opik/JSONL
-- 沙箱执行（Docker/E2B/Modal/Daytona/Vercel 等）与预算控制
+- 每个动作前置策略检查：allow、人工审批或拒绝
+- 运行崩溃后从检查点恢复，非幂等调用不重复执行
+- 每次运行生成完整可读轨迹，可导出 OTLP/LangSmith/Opik/JSONL
+- 美元/Token/调用数/沙箱秒数多维度预算控制
 
 ## 适用场景
 
-- 让智能体执行退款、修测试等真实操作并保留人工审批环节
-- CI 中无头运行智能体任务并产出可审计轨迹
-- 把智能体部署为后台定时/事件驱动任务并控制花费
-- 在 Terminal-Bench/Harbor 上对智能体做可复现评测
+- 构建需要人工审批敏感操作的无人值守 agent
+- 带预算与审计记录的后台任务 agent 服务
+- 在 Terminal-Bench/Harbor 上运行 agent 评测
+- 为评估或训练导出运行轨迹与训练记录
 
 ## 场景标签
 
-`多智能体` `模型评测` `Agent 框架` · 领域:Agent 开发
+`模型评测` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L27: OmniCoreAgent is an **agent runtime** for Python. It includes the **harness**,
-> L31: of every step. You use it from Python, from the command line, or as an HTTP
-> L38: |**Control**|decided before every action|a policy (allow, ask a person, or refuse), approvals, budgets, a sandbox t
+> L28: OmniCoreAgent is an **agent runtime** for Python. It includes the **harness**,
+> L39: |**Control**|decided before every action|a policy (allow, ask a person, or refuse), approvals, budgets, a sandbox t
+> L102: Works with OpenAI, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "omnirexflora-labs/omnicoreagent 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-12-17"]
-    y-axis "stars" 252 --> 255
-    line [254, 253, 254, 254]
+    title "omnirexflora-labs/omnicoreagent 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-12-18"]
+    y-axis "stars" 252 --> 256
+    line [253, 254, 255]
 ```
 
-2026-11-18 254 → 2026-12-17 254（+0）
+2026-11-19 253 → 2026-12-18 255（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `08504ea35db9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a97fc2e369e8` · [字段定义](../../DATASET.md)*

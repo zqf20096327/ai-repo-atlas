@@ -2,9 +2,9 @@
 
 ⭐ 1,010 · 推送 2026-12-17 · [GitHub](https://github.com/jjang-ai/mlxstudio) · [官网](https://mlx.studio) · 组织维护
 
-**Mac 用户本地运行 LLM 的原生推理服务应用**
+**Apple Silicon 上运行本地 LLM 的 macOS 桌面应用与推理 API 服务**
 
-面向 Apple Silicon 的原生 macOS 应用，封装 vMLX 推理服务器：通过应用内界面浏览并下载 Hugging Face 模型，提供聊天、视觉问答、工具调用、图像生成、语音转写（Whisper）与文字转语音（Kokoro），并在 localhost 暴露 OpenAI 兼容 HTTP API。基于 Apple MLX 框架做 GPU 加速推理，内置 Python 3.12 环境与全部依赖，DMG 安装即用；需 macOS 14+ 与 Apple Silicon 芯片，另提供源码构建与 PyPI CLI 版本。
+为 vMLX 推理引擎提供原生 macOS 图形界面，可在 Apple Silicon Mac 上离线运行大语言模型、视觉语言模型、29+ 图像生成/编辑模型与本地视频生成模型。内置 OpenAI、Responses、Anthropic、Ollama 兼容 API 端点，可对接 Claude Code、Cursor、Cline 等客户端；提供 20 个内置 MCP 工具、前缀缓存控制、多 Mac 分布式推理、GGUF→MLX 转换与 JANG 量化。通过签名的 DMG 安装包分发，也可从源码构建；要求 macOS 14+ 与 Apple Silicon 芯片。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容本地 API 服务器（/v1/chat/completions、/v1/responses）
-- 应用内直接浏览下载 Hugging Face 模型，无需 Python 与终端配置
-- 支持视觉模型、推理模型、工具调用与扩散模型图像生成
-- 引擎特性：连续批处理、投机解码、KV 缓存量化、前缀缓存
+- 内置 OpenAI/Responses/Anthropic/Ollama 兼容 API 端点
+- 20 个内置 MCP 工具（文件、shell、git、web 等）
+- 支持文本、视觉、29+ 图像生成与本地视频生成模型
+- 多 Mac 分布式推理与 Pure-SSD/线性 RAM+SSD 前缀缓存
 
 ## 适用场景
 
-- 在 Mac 上以图形界面本地运行大语言模型
-- 为兼容 OpenAI API 的客户端提供本地推理服务
-- 本地进行多模态（图像输入/图像生成/语音）任务
-- 对模型做格式转换、量化与诊断检查
+- 在 Mac 上离线运行本地大语言模型和视觉模型
+- 把本地模型以 OpenAI/Anthropic 兼容 API 提供给 Claude Code、Cursor 等工具
+- 在 Mac 上本地生成和编辑图片、生成视频
+- 把多台 Apple Silicon Mac 组成分布式推理池
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音识别` `模型量化` · 领域:内容生成
+`推理引擎` `图像生成` `视频生成` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L12: MLX Studio is a full-featured macOS app that wraps the vMLX inference server — large language models, vision models
-> L49: - **OpenAI-Compatible API** -- HTTP server on `localhost` for any compatible client
-> L79: |**Server**|OpenAI-compatible API server (`/v1/chat/completions`, `/v1/responses`)|
+> L3:  Native macOS app for the vMLX inference engine on Apple Silicon (M1–M5)
+> L11: **MLX Studio** is the native macOS desktop app for vMLX — run frontier LLMs, vision-language models, 29+ image gene
+> L51: - **Full API Parity** — OpenAI (`/v1/chat/completions`, `/v1/responses`, `/v1/images/*`, `/v1/videos/*`), Anthropic
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jjang-ai/mlxstudio 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17"]
-    y-axis "stars" 990 --> 1010
-    line [991, 992, 993, 994, 996, 998, 1000, 1002, 1004, 1007, 1008, 1009]
+    title "jjang-ai/mlxstudio 星数(近 13 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 990 --> 1011
+    line [991, 992, 993, 994, 996, 998, 1000, 1002, 1004, 1007, 1008, 1009, 1010]
 ```
 
-2026-11-18 991 → 2026-12-17 1,009（+18）
+2026-11-19 991 → 2026-12-18 1,010（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `68a5996292a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `0570f7fbe943` · [字段定义](../../DATASET.md)*

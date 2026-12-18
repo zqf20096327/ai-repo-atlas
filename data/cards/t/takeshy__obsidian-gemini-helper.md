@@ -46,13 +46,13 @@ Obsidian 的免费开源 AI 助手插件，基于 Google Gemini API 提供 AI �
 
 ```mermaid
 xychart-beta
-    title "takeshy/obsidian-gemini-helper 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-12-05", "2026-12-10", "2026-12-17"]
+    title "takeshy/obsidian-gemini-helper 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-18"]
     y-axis "stars" 116 --> 122
-    line [117, 119, 120, 121]
+    line [117, 119, 120, 121, 121]
 ```
 
-2026-11-18 117 → 2026-12-17 121（+4）
+2026-11-19 117 → 2026-12-18 121（+4）
 
 
 ---

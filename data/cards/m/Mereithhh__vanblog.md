@@ -2,9 +2,9 @@
 
 ⭐ 3,580 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
 
-**自托管 AI 原生博客与无头 CMS，供博主用 AI 辅助写作与管理**
+**自托管 AI 原生博客与无头 CMS：AI 编辑草稿与对话管理站点**
 
-开源、自托管的博客与无头 CMS 系统：编辑器内支持选中段落由 AI 缩写/翻译并逐行对比修改，内置 VanBlog Agent 可通过对话查找旧文、整理标签、管理评论（编辑/发布/审核前默认询问）。通过 MCP 可接入外部 AI 客户端操作博客（当前提供 50 个工具）；公开文章提供 Markdown 版本与 /llms.txt、feed.json 等索引。支持 DeepSeek、OpenAI、Anthropic 或本地 Ollama 模型，也可完全不用模型。新站可单容器 + SQLite 运行，已有 MongoDB 站点可保留数据库；提供 12 主题与 12 内置插件。
+VanBlog 是可自托管的开源博客/无头 CMS：编辑器内选段让模型缩写或翻译并逐行对比修改，内置 VanBlog Agent 可按指令整理标签、管理评论（默认改动前询问），并通过 MCP 暴露 50 个工具供 Claude Code、Cursor 等外部客户端操作博客。支持 DeepSeek、OpenAI、Anthropic 或本地 Ollama 模型，也可不接模型纯手写。新站可单容器 + SQLite 运行，已有 MongoDB 站点可保留数据库；公开文章提供 Markdown 版本与 /llms.txt。
 
 ## 筛选速览
 
@@ -20,41 +20,40 @@
 
 ## 能力要点
 
-- 编辑器内 AI 修改逐行对比，草稿保存后 ⌘J/Ctrl+J 唤起 Agent 讨论
-- VanBlog Agent 对话式管理标签、评论，默认编辑前询问
-- MCP 服务器提供 50 个工具，可接入 Claude Code/Cursor/Codex 等客户端
-- 公开文章输出 Markdown 版本并支持 /llms.txt 供 AI 工具读取
+- 编辑器内选段生成修改并逐行对比草稿
+- 内置 Agent 对话管理文章、标签与评论，改动前默认询问
+- 内置 MCP server 提供 50 个工具供外部 AI 客户端接入
+- 单 Docker 容器 + SQLite 即可运行，兼容已有 MongoDB
 
 ## 适用场景
 
-- 搭建个人博客并让 AI 辅助写作、翻译和整理标签
-- 把已有前端接为无头 CMS，通过 API 导出文章
-- 用外部 MCP 客户端以对话方式管理站点设置与评论审核
-- 让搜索引擎和 AI 工具通过 llms.txt 与 Markdown 订阅读取文章
+- 搭建个人博客并用 AI 协助写作与排版
+- 把已有前端接成无头 CMS，通过 API 拉取文章
+- 用 Claude Code/Cursor 等客户端通过 MCP 管理博客内容
+- 公开文章以 Markdown 和 llms.txt 供 AI 工具读取
 
 ## 场景标签
 
-`AI 写作` `AI 助手` · 领域:对话与助手
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7:  An open-source, self-hosted AI-native blog and headless CMS.
-> L25: ## What makes VanBlog AI-native?
 > L32: Use DeepSeek, OpenAI, Anthropic or a local Ollama model. You can also write in Markdown or rich text without a mode
-> L37: 2. Start your blog. A new site can run in one Docker container with a local SQLite database. Existing MongoDB sites
+> L128: - **Keep your frontend.** Enable pure headless CMS mode under `/admin/site/setting?tab=cms` (or `VAN_BLOG_CMS_ONLY
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Mereithhh/vanblog 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 3581 --> 3584
-    line [3582, 3583]
+    title "Mereithhh/vanblog 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 3579 --> 3584
+    line [3582, 3583, 3580]
 ```
 
-2026-12-16 3,582 → 2026-12-17 3,583（+1）
+2026-12-16 3,582 → 2026-12-18 3,580（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `489c48e8902f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `25a6d34fe614` · [字段定义](../../DATASET.md)*

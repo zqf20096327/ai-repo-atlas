@@ -42,6 +42,18 @@
 > L17: - **Autonomous code execution:** the agent runs code on its own to complete tasks.
 > L43: |**Memory (RAM)**|4 GB|8 GB or more for heavy autonomous tasks|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nomad183/Ai-Manus 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-17 11 → 2026-12-18 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e007a3fc06ce` · [字段定义](../../DATASET.md)*

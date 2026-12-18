@@ -44,13 +44,13 @@ deepseek-ai 维护、DeepSeek Harness 使用的内部组件：以 Node-API v9 �
 
 ```mermaid
 xychart-beta
-    title "deepseek-ai/dsh-node-addon-require-builtin 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-12-03", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 23 --> 29
-    line [24, 25, 26, 27, 28, 28]
+    title "deepseek-ai/dsh-node-addon-require-builtin 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-13", "2026-12-18"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-18 24 → 2026-12-17 28（+4）
+2026-11-19 25 → 2026-12-18 29（+4）
 
 
 ---

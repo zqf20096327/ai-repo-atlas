@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "koukekoukej-glitch/feynman-tutor 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-06", "2026-12-15", "2026-12-17"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 38, 38]
+    title "koukekoukej-glitch/feynman-tutor 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-06", "2026-12-15", "2026-12-18"]
+    y-axis "stars" 37 --> 40
+    line [38, 39, 38, 38]
 ```
 
-2026-11-18 37 → 2026-12-17 38（+1）
+2026-11-19 38 → 2026-12-18 38（+0）
 
 
 ---

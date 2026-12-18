@@ -2,9 +2,9 @@
 
 ⭐ 354 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/zhaoyang97/Paper-Notes-en) · [官网](https://en.papernotes.org) · 组织维护 · 中文 README
 
-**面向 AI 研究者的 33000+ 篇顶会论文结构化笔记合集**
+**面向研究者的顶会 AI 论文结构化笔记库（30k+ 条）**
 
-收录 NeurIPS、ICLR、CVPR、ICML、ACL、EMNLP、ECCV、AAAI、ICCV 等会议论文的结构化笔记，共 33000+ 条，按 55 个研究方向（LLM Reasoning、VLM、Agent、RLHF、RAG、AIGC、机器人等）组织，并提供跨会议各主题 Top 100 列表。以网站（en.papernotes.org，含全文搜索）与仓库 Markdown 文档两种形式提供，持续按会议更新。许可为 CC BY-NC-SA 4.0，禁止商业用途，另有中文版仓库 papernotes.org。
+结构化论文笔记聚合库：覆盖 ACL、CVPR、ICLR、NeurIPS、ICML、ECCV、EMNLP、AAAI 等会议共 24,000+ 条 AI/LLM/NLP/CV 论文笔记，按 62 个研究方向（LLM 推理、Agent、RLHF、RAG、多模态等）组织目录，另提供每方向跨会议 Top 100 清单与配套网站（含全文检索）。通过版本发布持续追加新会议届次的笔记，并接受增删改笔记的 issue 反馈。内容为阅读资料而非工具，无安装运行环节。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 33000+ 篇覆盖 9 个顶会年份的论文笔记
-- 按 55 个研究方向组织，含各领域跨会议 Top 100
-- 网站提供全文搜索与按主题浏览
-- 提供中英双语版本（en.papernotes.org / papernotes.org）
+- 覆盖 8+ 顶会、24,000+ 条结构化论文笔记，按 62 个研究方向组织
+- 提供每方向跨会议 Top 100 清单与在线网站全文检索
+- 版本化持续更新并公布后续会议收录路线图
 
 ## 适用场景
 
-- 5 分钟内快速了解一篇顶会 AI 论文要点
-- 按研究方向追踪多个会议的最新进展
-- 寻找特定主题（如多智能体、幻觉检测）的代表性论文清单
+- 快速浏览某顶会某研究方向的论文笔记
+- 跟踪 LLM/多模态/Agent 等方向的最新进展
+- 按研究方向查找跨会议的高关注论文
 
 ## 场景标签
 
@@ -37,22 +36,21 @@
 
 ## 证据(README 行号)
 
-> L12: - 📖 **33000+** AI · LLM · NLP · CV top-venue paper notes
-> L14: - 🔬 Spans LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics and 55 research areas
-> L86: |Folder|Area|Notes|
+> L10: **Read a top-tier AI paper in 5 minutes — one repo to keep up with the latest AI progress.**
+> L14: - 🔬 Spans LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics and 62 research areas
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zhaoyang97/Paper-Notes-en 星数(近 14 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 328 --> 355
-    line [330, 331, 332, 335, 337, 338, 340, 341, 345, 347, 348, 350, 353, 353]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 328 --> 356
+    line [330, 331, 332, 335, 337, 338, 340, 341, 345, 347, 348, 350, 353, 354]
 ```
 
-2026-11-18 330 → 2026-12-17 353（+23）
+2026-11-19 330 → 2026-12-18 354（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `6b2892b23265` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `da2572f95a5e` · [字段定义](../../DATASET.md)*

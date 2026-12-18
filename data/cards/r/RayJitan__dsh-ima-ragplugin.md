@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）插件，将用户 IMA 账号可访问/已订阅的知�
 
 ```mermaid
 xychart-beta
-    title "RayJitan/dsh-ima-ragplugin 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    title "RayJitan/dsh-ima-ragplugin 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-11-18 7 → 2026-12-17 8（+1）
+2026-11-19 8 → 2026-12-18 8（+0）
 
 
 ---

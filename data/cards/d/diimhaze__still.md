@@ -41,6 +41,18 @@
 > L5: **Still is a free, open-source system cleaner and PC care app for Windows, macOS (Apple Silicon and Intel) and Linux
 > L25: |Duplicate Finder|Finds identical files (blake3). Manual, Select All, or Smart Recommendation (local AI); always ke
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "diimhaze/still 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-17 3 → 2026-12-18 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7cca5e48373d` · [字段定义](../../DATASET.md)*

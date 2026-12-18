@@ -2,9 +2,9 @@
 
 ⭐ 1,394 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
-**开发者的后训练工具链：把生产数据训练成专用小模型**
+**给开发者的开源后训练工具链：训练、评测并部署任务专用小模型**
 
-grad 是一个开源后训练（post-training）工具链，围绕小参数量（100M-27B）任务专用模型的训练、评估与部署展开：提供 CLI 管理训练任务，内置 Router、DecisionModel、SFT、DPO、GRPO 等配方（recipes），可从 jsonl/parquet、Hugging Face 或 Langfuse/LangSmith/Braintrust/PostHog 等轨迹源导入数据。支持本地训练（CPU/MPS/CUDA/ROCm 设备选择）、Kubernetes 自托管或使用托管云；导出 LoRA 适配器、合并权重或 Ollama 格式。当前处于 beta，API 与配方可能变动。
+grad 是一个开源后训练栈，提供 CLI 管理训练任务，并通过 recipe（路由、决策模型、SFT LoRA 微调、GRPO 等）把生产 trace 数据转成 100M-27B 参数的任务专用模型。可在本地运行（grad local）、Kubernetes 自托管或使用托管云；下载 LoRA 权重后可用 vLLM/SGLang 自行部署，或导出为 gguf/ollama 格式。提供 Python/TypeScript/Go/Rust 四种 SDK，支持断点续训与训练成本预估。当前处于 beta，API 与 CLI 参数可能变动。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ grad 是一个开源后训练（post-training）工具链，围绕小参数量�
 
 ## 能力要点
 
-- CLI 管理训练任务，8 种预定义配方（Router/SFT/DPO/GRPO 等）
-- Trainer API 支持自定义训练循环，GRPO/DAPO/GKD 等方法已实现
-- 本地运行可选 cpu/mps/cuda/rocm 设备，支持 --qlora 4-bit 训练与断点恢复
-- 多语言 SDK（Python/TypeScript/Go/Rust）与自托管（Postgres+S3）
+- CLI + 多语言 SDK（Python/TypeScript/Go/Rust）管理训练、部署与导出
+- Recipe 覆盖路由、决策模型、SFT/DPO/GRPO 等后训练场景
+- 支持本地训练（cpu/mps/cuda/rocm 设备）、Kubernetes 自托管与云托管三种形态
+- 导出 peft/gguf/ollama/merged_hf 等格式，支持 vLLM/SGLang 部署
 
 ## 适用场景
 
-- 把生产环境的 LLM 调用轨迹训练成路由或决策小模型
-- 对自有数据做 LoRA 微调并在自己的 GPU 上用 vLLM 部署
-- 在 CI 中用 SDK 自动化训练流水线
-- 在本地队列与仪表盘中管理训练、评估和产物下载
+- 把生产 LLM trace 数据训成小型路由或安全分类模型
+- 在自有 GPU 上微调 LoRA 适配器并部署
+- 无需自建训练基础设施，通过 Trainer API 跑自定义训练循环
 
 ## 场景标签
 
-`微调` `强化学习` `MLOps` · 领域:训练与推理
+`微调` `模型评测` `强化学习` `MLOps` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@ grad 是一个开源后训练（post-training）工具链，围绕小参数量�
 
 ```mermaid
 xychart-beta
-    title "Gradiated/grad 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 0 --> 1240
-    line [8, 9, 829, 1128]
+    title "Gradiated/grad 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 1532
+    line [8, 9, 829, 1128, 1394]
 ```
 
-2026-12-10 8 → 2026-12-17 1,128（+1,120）
+2026-12-10 8 → 2026-12-18 1,394（+1,386）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0ffb62b60b1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d39d25b87a4f` · [字段定义](../../DATASET.md)*

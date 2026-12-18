@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JumenEngels/sap_analytics_cloud_mcp 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-04", "2026-12-17"]
-    y-axis "stars" 19 --> 24
-    line [20, 22, 23, 23]
+    title "JumenEngels/sap_analytics_cloud_mcp 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-04", "2026-12-18"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-11-18 20 → 2026-12-17 23（+3）
+2026-11-19 22 → 2026-12-18 23（+1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L11: - **边干活边自生长，写歪了一句话撤回**：日常项目落地、发版、写论文、教课、客户交付的真实成果，通过本地对话钩子或 MCP 直接进化写入个人档案 `private/profile.json`，同时自动记录**项目名、Harne
 > L58: |**云端常驻与在线连接器**|Muse、豆包桌面端、ChatGPT Dots（Secure MCP Tunnel）、Coze、Dify、ChatGPT Actions|`docker compose up -d` 或 `agen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuchen486/targeted-resume 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c4bd1d4d856f` · [字段定义](../../DATASET.md)*

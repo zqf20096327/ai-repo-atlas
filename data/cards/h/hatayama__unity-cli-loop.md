@@ -2,9 +2,9 @@
 
 ⭐ 617 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hatayama/unity-cli-loop) · 个人维护
 
-**让 AI Agent 经 CLI 编译、测试并操作 Unity 项目的工具**
+**让 AI Agent 通过 CLI 驱动 Unity 编辑器完成编译测试与运行**
 
-Unity 集成工具，供 Claude Code、Codex、Antigravity 等 LLM 工具通过 CLI 驱动 Unity 项目：AI 可执行编译、运行测试、读取日志、编辑场景、截图验证 UI，并在 PlayMode 中模拟鼠标键盘操作与回放输入。提供 pause-point（不停机断点读变量）与 hot-reload（运行中即时应用方法体修改）。以 Unity 包加 CLI 形式分发，V3 起无需 Node.js 与端口管理，CLI 按项目自动匹配版本下载。支持 Unity 2022.3+，仅限 Editor 内运行。
+一个 Unity 集成工具，通过 CLI 和 MCP 让 LLM 工具（Claude Code、Codex 等）在 Unity 项目内自主执行编译、运行 Test Runner、读取日志、编辑场景、截图验证 UI 布局、PlayMode 输入模拟等任务。核心机制包括 hot-reload（免重编译应用方法修改）、pause-point（不修改代码在源行暂停并读取变量）、execute-dynamic-code（在编辑器内运行 C# 语句）。要求 Unity 2022.3+，V3 起按项目自动下载匹配版本的 CLI runner，无需 Node.js 设置或端口管理。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Unity 集成工具，供 Claude Code、Codex、Antigravity 等 LLM 工具通过 
 
 ## 能力要点
 
-- compile/run-tests/get-logs/clear-console 构成自托管开发循环
-- pause-point 不改代码停在源码行并读取当时变量
-- hot-reload 无需属性标记即可应用方法体与新成员修改
-- PlayMode 输入模拟：鼠标点击/拖拽/键盘，并支持录制回放
+- AI 自主开发循环：compile/run-tests/get-logs/pause-point/hot-reload
+- 编辑器操作：场景构建、对象操作、基于截图的 UI 修改（execute-dynamic-code、screenshot）
+- PlayMode 自动化测试：模拟鼠标键盘、输入回放、行为验证
+- 与官方 Unity CLI（unity）覆盖不同分工，可同时使用
 
 ## 适用场景
 
-- 让 AI Agent 自主完成 Unity 项目的编译-测试-修复循环
-- 通过截图与 UI 模拟操作验证界面布局和新功能
-- PlayMode 自动化测试与游戏行为验证
-- 编辑器内查看场景层级并执行 C# 代码操作对象
+- 让 AI Agent 自主完成 Unity 项目的编译-测试-修错循环
+- 通过自然语言工具驱动编辑器搭建场景和调整 UI
+- 对刚实现的功能用 AI 模拟输入做 PlayMode 验证
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -46,13 +45,13 @@ Unity 集成工具，供 Claude Code、Codex、Antigravity 等 LLM 工具通过 
 ```mermaid
 xychart-beta
     title "hatayama/unity-cli-loop 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18"]
     y-axis "stars" 600 --> 618
     line [601, 602, 603, 605, 606, 609, 612, 610, 614, 615, 617, 617]
 ```
 
-2026-11-18 601 → 2026-12-17 617（+16）
+2026-11-19 601 → 2026-12-18 617（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `4b59f8f7e992` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `580edbdd751c` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 548 · JavaScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Bytedesk/bytedesk) · [官网](https://www.bytedesk.com/en/) · 组织维护 · 中文 README
 
-**给企业的 AI 全渠道客服与团队 IM 一体化平台**
+**面向企业的开源 IM+知识库+客服+AI Agent 平台**
 
-开源客服平台，整合团队 IM（多级组织/角色/权限）、全渠道客服（多渠道路由策略、坐席工作台）、知识库（内部文档/帮助中心/FAQ）、工单管理与 SLA 统计、AI Agent（对接 Ollama/DeepSeek 等本地与 API 模型，支持 RAG 知识库问答、function calling 与 MCP）、基于 FreeSwitch 的呼叫中心与 WebRTC 视频客服。提供 RESTful API 与多语言 SDK，桌面/移动/Web 等客户端，通过 Docker Compose 部署，依赖 MySQL、Redis、Elasticsearch、Artemis 等中间件。
+Bytedesk（微语）是一个客服与团队 IM 一体化平台，包含多级组织架构的团队 IM、多渠道客服工单、知识库（FAQ/帮助中心/内部文档）、SLA 工单管理、基于 FreeSwitch 的呼叫中心和 WebRTC 视频客服。AI Agent 部分支持与 Ollama/DeepSeek/ZhipuAI 等对话、结合知识库的 RAG 问答、function calling 和 MCP。通过 Docker Compose 部署，提供 RESTful API 与多语言 SDK，附带 iOS/Android/Web/Flutter 等客户端示例。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- AI Agent 支持 Ollama/DeepSeek 等模型、RAG 知识库问答、function calling 与 MCP
-- 全渠道客服：多渠道路由策略、坐席工作台与考核指标
-- 工单管理与 SLA 统计、知识库/帮助中心/FAQ
+- AI Agent 支持 Ollama/DeepSeek/ZhipuAI 对话与知识库 RAG
+- 多渠道客服、路由策略与坐席工作台
 - 基于 FreeSwitch 的呼叫中心与 WebRTC 视频客服
+- 提供 RESTful API 与多语言 SDK 及多端客户端
 
 ## 适用场景
 
-- 搭建带 AI 机器人辅助的全渠道在线客服系统
-- 企业内部团队 IM 与工单支持一体化管理
-- 构建内部文档知识库并接入 RAG 问答
-- 部署语音/视频客服与呼叫中心
+- 搭建企业多渠道在线客服系统
+- 内部团队沟通与知识库文档管理
+- 工单与 SLA 流程管理
+- 自建 AI 客服机器人结合企业知识库问答
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
+`聊天机器人` `文档问答` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: AI powered Omnichannel customer service With Team IM
-> L58: - Chat with Ollama/DeepSeek/ZhipuAI/...
-> L96: ### Option 1: Docker Compose Only (Quick Verification)
+> L56: ### AI Agent
+> L59: - Chat with Knowledge base(RAG)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Bytedesk/bytedesk 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18"]
     y-axis "stars" 538 --> 549
     line [540, 539, 540, 541, 542, 543, 545, 548, 548]
 ```
 
-2026-11-18 540 → 2026-12-17 548（+8）
+2026-11-19 540 → 2026-12-18 548（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `3caf5b9e7d4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `99fdd44283bd` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ JavaScript 库，为 TalkingHead 形象提供表情与动作驱动：句子经�
 
 ```mermaid
 xychart-beta
-    title "lhupyn/motion-engine 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-12-17"]
+    title "lhupyn/motion-engine 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-12-17", "2026-12-18"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41]
+    line [39, 40, 41, 41]
 ```
 
-2026-11-18 39 → 2026-12-17 41（+2）
+2026-11-19 39 → 2026-12-18 41（+2）
 
 
 ---

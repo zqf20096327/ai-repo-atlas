@@ -40,6 +40,18 @@
 > L17: GPTMock runs a local protocol adapter in front of the ChatGPT Codex backend. OpenAI SDKs, OpenAI-compatible fronten
 > L19: GPTMock adapts client requests to the backend's supported format while preserving model identity, instruction text,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rapidrabbit76/GPTMock 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-17 34 → 2026-12-18 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9e072af7f895` · [字段定义](../../DATASET.md)*

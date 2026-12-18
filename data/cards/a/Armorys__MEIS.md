@@ -45,13 +45,13 @@ MEIS 以 Python 标准库与本地 SQLite 实现的 Agent 配套层，提供带�
 
 ```mermaid
 xychart-beta
-    title "Armorys/MEIS 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "Armorys/MEIS 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-16 5 → 2026-12-17 6（+1）
+2026-12-16 5 → 2026-12-18 6（+1）
 
 
 ---

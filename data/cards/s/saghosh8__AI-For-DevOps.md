@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "saghosh8/AI-For-DevOps 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "saghosh8/AI-For-DevOps 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-18 40 → 2026-12-17 41（+1）
+2026-11-19 41 → 2026-12-18 41（+0）
 
 
 ---

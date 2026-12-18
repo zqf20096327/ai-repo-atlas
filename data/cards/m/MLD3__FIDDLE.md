@@ -46,12 +46,12 @@ FIDDLE 读取四列格式（ID/t/variable_name/variable_value）的结构化电�
 ```mermaid
 xychart-beta
     title "MLD3/FIDDLE 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-18 102 → 2026-12-17 102（+0）
+2026-11-19 102 → 2026-12-18 102（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: **A free, private ChatGPT-style AI that runs on your phone, iPhone and Android.**
 > L35: Models are GGUF files run by llama.cpp through
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fjenn/antichat 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-17 4 → 2026-12-18 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `76a41aa2a53b` · [字段定义](../../DATASET.md)*

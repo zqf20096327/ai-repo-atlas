@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZJTM-Studio/dshgo-CNminecraft-add-on-Development 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-14", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-14", "2026-12-18"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-18 3 → 2026-12-17 4（+1）
+2026-11-19 3 → 2026-12-18 4（+1）
 
 
 ---

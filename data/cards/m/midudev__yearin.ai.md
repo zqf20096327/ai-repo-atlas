@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "midudev/yearin.ai 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 11 --> 15
-    line [12, 14]
+    title "midudev/yearin.ai 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 11 --> 16
+    line [12, 14, 15]
 ```
 
-2026-12-16 12 → 2026-12-17 14（+2）
+2026-12-16 12 → 2026-12-18 15（+3）
 
 
 ---

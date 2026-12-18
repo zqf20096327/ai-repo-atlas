@@ -41,6 +41,18 @@ PARTHA 将单个仓库版本解析为不可变的快照（ri.v1），所有功�
 > L97: - Safety-conscious AI usage: optional AI is downstream from repository intelligence; it does not become a second in
 > L133: > If a feature needs a repository fact, it belongs in the shared engine — never a second parser inside a consumer.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Second-Origin/PARTHA 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1b4b81d5b6cf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,579 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agentconnect-md/agentconnect) · [官网](https://www.agentconnect.md) · 组织维护
 
-**让 AI 代理团队接入 Slack/GitHub 等平台协同工作的开源平台**
+**多智能体协作平台：让 AI 代理接入团队的聊天与代码工作流**
 
-开源多代理协作平台，将 Claude Code、Codex、DeepSeek 等 ACP 兼容代理接入 Slack、Teams、Telegram、微信等消息平台及 GitHub、GitLab、Linear 等工作系统。用户给每个代理分配角色，人与代理在共享会话中协作，代理可互相调用并保留记忆；通过 Jev 做代理路由与模型选择，支持定时任务、webhook 触发、权限边界与知识发布。架构分 Daemon、Relay、Control Plane 三层，支持自托管。
+开源自托管平台，将 Claude Code、Codex、DeepSeek 等 ACP 兼容代理接入 Slack、Teams、Telegram、微信等消息渠道以及 GitHub/GitLab/Linear 等工作系统，支持多代理共享会话、互相调用、角色与权限配置、记忆与知识共享。Jev 组件负责代理路由与模型选择；架构分 Daemon、Relay 与 Control Plane，消息流留在数据面。默认栈仅监听 127.0.0.1，以本地无鉴权模式供评估。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 支持 Slack/Teams/Telegram/微信/QQ 等 20+ 消息与代码平台的代理接入
-- 多代理可在共享会话中互相调用并携带记忆与技能
-- 通过 Jev 的 Decisions 机制决定代理响应时机、路由与运行时/模型选择
-- Daemon/Relay/Control Plane 架构支持 Docker Compose 与 Kubernetes Helm 自托管
+- 接入 Slack/Teams/Telegram/微信等消息平台与 GitHub/GitLab 等代码平台
+- 多代理共享会话，代理可互相调用并保留记忆
+- ACP 兼容运行时并列运行，逐代理配置运行时、模型、工具与沙箱
+- Docker Compose 与官方 Helm Chart 两种部署方式
 
 ## 适用场景
 
-- 在 Slack/Telegram 共享会话中让人与多个 AI 代理一起分诊和处理 issue
-- 为 GitHub 新 PR 按角色配置多个代码审查代理（架构/安全等）
-- 通过定时任务或 webhook 启动自动化运维流程并保留人工决策环节
-- 在受信任的工作区之间跨平台流转支持工单
+- 在 Slack 或 Telegram 线程中让团队成员与多个 AI 代理协作处理支持工单
+- 为 GitHub 拉取请求配置不同角色的自动化代码审查代理
+- 通过定时任务或 webhook 启动代理执行例行运维
+- 让代理跟踪上游仓库变更并准备更新供团队评审
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L68: AgentConnect is an open-source platform where teams and multiple AI agents work
-> L71: Linear, and email. Bring Claude Code, Codex, Grok Build, DeepSeek, Pi, or any ACP-compatible
-> L73: for agent routing and model selection.
+> L59: AgentConnect is an open-source platform where teams and multiple AI agents work
+> L64: for agent routing and model selection.
+> L130: - **Stay in control.** Self-host the Apache-2.0 stack and keep agent execution
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "agentconnect-md/agentconnect 星数(近 21 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 1538 --> 1587
-    line [1542, 1545, 1546, 1549, 1550, 1552, 1554, 1556, 1557, 1558, 1562, 1565, 1571, 1572, 1574, 1573, 1578, 1582, 1583, 1577, 1577]
+    title "agentconnect-md/agentconnect 星数(近 20 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 1542 --> 1586
+    line [1545, 1546, 1549, 1550, 1552, 1554, 1556, 1557, 1558, 1562, 1565, 1571, 1572, 1574, 1573, 1578, 1582, 1583, 1577, 1579]
 ```
 
-2026-11-18 1,542 → 2026-12-17 1,577（+35）
+2026-11-19 1,545 → 2026-12-18 1,579（+34）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8b7ff18f7b99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f39462b78bc6` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件，解决 Clash/Surge/v2rayN 等代理软件�
 ```mermaid
 xychart-beta
     title "lightrivers/dsh-proxy-switch 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-17"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-18"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-23 3 → 2026-12-17 4（+1）
+2026-11-23 3 → 2026-12-18 5（+2）
 
 
 ---

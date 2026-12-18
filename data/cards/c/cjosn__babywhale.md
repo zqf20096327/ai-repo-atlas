@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cjosn/babywhale 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 6 --> 9
-    line [7, 8]
+    title "cjosn/babywhale 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9]
 ```
 
-2026-12-16 7 → 2026-12-17 8（+1）
+2026-12-16 7 → 2026-12-18 9（+2）
 
 
 ---

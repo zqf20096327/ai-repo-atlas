@@ -1,10 +1,10 @@
 # simplexai-labs/linger
 
-⭐ 6,955 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护
+⭐ 6,955 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](https://heylinger.com) · 组织维护 · 中文 README
 
-**全本地运行的个人 AI Agent：让普通 PC/Mac 跑本地大模型助手**
+**完全运行在个人电脑上的本地个人 Agent 桌面应用**
 
-开源个人 Agent，本地推理引擎 PolyStrata 将 MoE 模型的活跃专家留在 GPU、其余放入内存或 SSD，使 125B 模型可在 12 GB GPU + 64 GB 内存上运行，无云端费用。提供 Model Autopilot 一条命令检测硬件、推荐并安装模型；内置 Wiki/记忆系统，夜间将邮件、聊天、会议整理为可被各 Agent 检索的 wiki 图谱；Another Me 主动跟进事务并通过 Dreaming 夜间改写决策规则。支持 Windows/Linux CUDA 与 Apple Silicon Metal。
+开源本地个人 Agent：内置 MoE 推理引擎 PolyStrata，将模型高频专家留在 GPU、其余放入 RAM/SSD，使 125B 级模型在 12 GB GPU + 64 GB RAM 上运行；安装时检测 GPU/内存/带宽并推荐匹配模型（Model Autopilot）。功能包括跨 Gmail/Outlook/Slack/日历的夜间知识库整理（wiki 记忆）、主动触达用户的 Another Me 代理、夜间规则自学习（Dreaming），以及 36 项日常任务的本地 Agent 基准。面向使用消费级 Mac/PC 的终端用户，本地推理无 token 费用。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- PolyStrata 引擎将 MoE 专家分层置于 GPU/RAM/SSD，125B 模型可跑在 12 GB GPU
-- Model Autopilot 检测 GPU/内存/带宽后自动推荐并安装模型
-- Wiki/记忆系统夜间将邮件、Slack、会议整理为各 Agent 共享的 wiki 图谱
-- Another Me 主动跟进收件箱/日历，夜间依反馈改写决策规则
+- PolyStrata MoE 推理引擎：专家分级驻留 GPU/RAM/SSD，支持 BasinKV 长上下文 KV 卸载
+- Model Autopilot：检测硬件并自动推荐、安装、验证模型
+- 邮件/聊天/会议夜间整理为个人 wiki，全 Agent 共享检索
+- Another Me 主动代理与夜间规则自学习（无需重训练）
 
 ## 适用场景
 
-- 在日常电脑上零 token 费用运行个人 AI 助手
-- 让 Agent 记住邮件、聊天和会议中的业务信息
-- 让 Agent 主动跟进任务并在需要时提醒我
-- 长对话（128K–256K）在消费级显卡上运行
+- 在消费级显卡笔记本上本地运行个人 AI 助理
+- 让 Agent 自动整理邮箱、聊天与会议记录为知识库
+- 让 Agent 主动跟进收件箱与日程中的待办事项
 
 ## 场景标签
 
-`AI 助手` `推理引擎` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` `推理引擎` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3:  Linger is an open-source personal agent with a Claude-class brain running locally on your PC.
 > L34: Efficient AI model–harness co-design brings a full local agent to consumer Macs and PCs. Our MoE inference engine, 
-> L19: - **A Claude-class brain, running locally.** A 125B model on a 12 GB GPU, on everyday Macs and PCs.
+> L104: Tell one agent, and every agent knows. Another Me reads back through your inbox, then each night files your mail, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "simplexai-labs/linger 星数(近 26 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 0 --> 7731
-    line [421, 454, 1396, 2820, 3337, 3796, 4196, 4675, 4871, 5101, 5251, 5419, 5628, 5821, 5979, 6104, 6188, 6292, 6372, 6488, 6529, 6691, 6783, 6884, 6933, 7067]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 7728
+    line [454, 1396, 2820, 3337, 3796, 4196, 4675, 4871, 5101, 5251, 5419, 5628, 5821, 5979, 6104, 6188, 6292, 6372, 6488, 6529, 6691, 6783, 6884, 6933, 7067, 6955]
 ```
 
-2026-11-18 421 → 2026-12-17 7,067（+6,646）
+2026-11-19 454 → 2026-12-18 6,955（+6,501）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e42cbeb1ed53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6fe807e52285` · [字段定义](../../DATASET.md)*

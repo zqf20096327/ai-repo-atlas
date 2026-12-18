@@ -45,12 +45,12 @@ Active-Monitor 是一个 Kubernetes 自定义资源控制器，以 HealthCheck C
 ```mermaid
 xychart-beta
     title "keikoproj/active-monitor 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 186 --> 188
     line [187, 187]
 ```
 
-2026-11-18 187 → 2026-12-17 187（+0）
+2026-11-19 187 → 2026-12-18 187（+0）
 
 
 ---

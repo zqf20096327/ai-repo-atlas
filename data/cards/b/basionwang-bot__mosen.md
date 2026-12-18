@@ -45,13 +45,13 @@ Mosen 是覆盖 Web、桌面（macOS/Windows/Linux）、移动（iOS/Android）�
 
 ```mermaid
 xychart-beta
-    title "basionwang-bot/mosen 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 3 --> 14
-    line [4, 9, 12, 13]
+    title "basionwang-bot/mosen 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 16
+    line [4, 9, 12, 13, 15]
 ```
 
-2026-12-12 4 → 2026-12-17 13（+9）
+2026-12-12 4 → 2026-12-18 15（+11）
 
 
 ---

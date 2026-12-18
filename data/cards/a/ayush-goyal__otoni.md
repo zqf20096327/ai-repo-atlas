@@ -40,6 +40,18 @@ Otoni 由 iOS/iPadOS 客户端与 Mac 宿主组成：用户在手机上说话，
 > L7: Say what you need on your iPhone. Skydive by OpenAI takes over your Mac, clicking, typing and switching apps until i
 > L21: - **Your Mac moves.** Skydive by OpenAI opens apps, clicks and types for you.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayush-goyal/otoni 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `bb552750bd1c` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ magic-dash 是一个 CLI 脚手架工具，通过 pip 安装后可用 magic-dash
 ```mermaid
 xychart-beta
     title "HogaStack/magic-dash 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 121 --> 123
-    line [122, 122]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 120 --> 123
+    line [122, 121]
 ```
 
-2026-11-18 122 → 2026-12-17 122（+0）
+2026-11-19 122 → 2026-12-18 121（-1）
 
 
 ---

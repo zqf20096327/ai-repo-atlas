@@ -41,6 +41,18 @@
 > L20: Everything runs on your own PC. The writer can be Ollama (offline), Gemini, or any NVIDIA / OpenAI-compatible servi
 > L24: - ComfyUI, running (default `http://127.0.0.1:8188`), with the workflows you want to use: a MiniMax H3 video workfl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ratneshjha/local-director 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 35 --> 65
+    line [37, 63]
+```
+
+2026-12-17 37 → 2026-12-18 63（+26）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `48a634578676` · [字段定义](../../DATASET.md)*

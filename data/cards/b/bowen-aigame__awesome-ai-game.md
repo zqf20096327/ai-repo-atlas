@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bowen-aigame/awesome-ai-game 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 110 --> 113
-    line [111, 112, 112]
+    title "bowen-aigame/awesome-ai-game 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
 ```
 
-2026-11-18 111 → 2026-12-17 112（+1）
+2026-11-19 112 → 2026-12-18 112（+0）
 
 
 ---

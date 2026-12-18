@@ -40,6 +40,18 @@ Genesia 提供 Python SDK 与 CLI，将 Persona Agents、产品环境与研究�
 > L15: Its Python SDK and CLI connect **Persona Agents, product environments and research tasks**
 > L51: - Run the complete A/B case locally: let Persona Agents operate the bundled prototype, answer the comparison questi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/Genesia 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-17 10 → 2026-12-18 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2b54974f87f5` · [字段定义](../../DATASET.md)*

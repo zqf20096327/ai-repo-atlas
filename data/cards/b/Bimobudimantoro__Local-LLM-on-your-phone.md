@@ -41,6 +41,18 @@
 > L86: |Agent|Pi in Termux with read, write, edit, bash, grep, find, and ls tools|
 > L87: |Main brain|Qwen3.6-35B-A3B phone GGUF through a patched smolmaxxing llama-server on port `8090`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Bimobudimantoro/Local-LLM-on-your-phone 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-17 5 → 2026-12-18 7（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `9755755c0a92` · [字段定义](../../DATASET.md)*

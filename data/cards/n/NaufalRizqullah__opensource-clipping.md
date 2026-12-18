@@ -2,9 +2,9 @@
 
 ⭐ 653 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
 
-**把长视频/播客自动切条成带字幕的短视频的 AI 工具**
+**把长视频/播客自动剪辑成短片的 AI 管道工具**
 
-面向视频与播客创作者的开源 AI 切条管线：读取 YouTube/TikTok 等来源视频，用 Faster-Whisper 做词级转写，由 AI 提供者（Gemini 默认，可选 NVIDIA NIM、自托管 vLLM、LiteLLM）挑选亮点并生成元数据，再经 MediaPipe 人脸追踪自动取景、生成卡拉OK式逐词字幕、B-Roll 混剪、缩略图与 BGM，并可自动上传到 YouTube 与 Facebook Reels。运行依赖 Python 3.10+、FFmpeg，推荐 CUDA GPU，另提供 Colab/Kaggle 笔记本与浏览器 Studio 前端。
+面向视频创作者的开源自动剪辑管道：用 Faster-Whisper 做词级转录，由 LLM（默认 Gemini，可切换 NVIDIA NIM、自托管 vLLM、LiteLLM）从完整转录中选取最多 30 个不重叠高光片段，再经 FFmpeg 合成竖屏短片，包含 MediaPipe 人脸追踪取景、卡拉OK式逐词字幕、Pexels B-roll、Pyannote 说话人分屏、edge-tts 旁白，并支持自动上传 YouTube/Facebook。可通过 Colab/Kaggle 笔记本或本地 Python 运行，另提供 GitHub Pages 的浏览器控制台连接远程 GPU 后端。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- Faster-Whisper 词级转写与 Pyannote 说话人分离，支持播客分屏/镜头切换
-- AI 亮点挑选与元数据生成，支持 Gemini/NVIDIA NIM/vLLM/LiteLLM 多后端
-- MediaPipe BlazeFace 人脸追踪自动取景与防抖算法
-- GitHub Pages 浏览器 Studio 连接 Kaggle/Colab 后端，无需本地部署
+- Faster-Whisper 词级转录 + LLM 高光选取与元数据生成
+- MediaPipe BlazeFace 人脸追踪智能取景与防抖
+- Pyannote 说话人分离支持播客分屏/镜头切换
+- 自动上传 YouTube 与 Facebook Reels 并支持定时发布
 
 ## 适用场景
 
-- 把播客长视频批量切条为 9:16 短视频
-- 生成带逐词卡拉OK字幕和自动缩略图的短视频
-- 自动上传剪辑片段到 YouTube 并定时发布
-- 无本地 GPU 时用 Colab 跑通整条切条流程
+- 把长视频和播客批量切成竖屏短视频
+- 为 YouTube Shorts/TikTok 自动生成字幕与缩略图
+- 无本地 GPU 时在 Colab/Kaggle 上运行剪辑管道
+- 剪辑完成后自动定时发布到 YouTube/Facebook
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L41: |**AI Transcriber**|Word-level transcription using **Faster-Whisper** (large-v3)|
-> L42: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
-> L225: |`--ai-provider`|`gemini`|AI provider for analysis (`gemini`, `nvidia`, `vllm`, or `litellm`). See provider settin
+> L5:  Ultimate AI Auto-Clipper &amp; Teaser Generator
+> L6:  Turn long-form videos into cinematic short clips with AI-powered highlights, karaoke subtitles, and auto-thumbnails
+> L48: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NaufalRizqullah/opensource-clipping 星数(近 25 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 275 --> 684
-    line [309, 370, 450, 479, 499, 516, 525, 539, 544, 553, 563, 568, 580, 589, 595, 604, 609, 616, 627, 631, 634, 636, 640, 646, 650]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 342 --> 681
+    line [370, 450, 479, 499, 516, 525, 539, 544, 553, 563, 568, 580, 589, 595, 604, 609, 616, 627, 631, 634, 636, 640, 646, 650, 653]
 ```
 
-2026-11-18 309 → 2026-12-17 650（+341）
+2026-11-19 370 → 2026-12-18 653（+283）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2440dd3eab3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b677b3df832b` · [字段定义](../../DATASET.md)*

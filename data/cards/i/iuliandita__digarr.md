@@ -2,15 +2,15 @@
 
 ⭐ 347 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://github.com/iuliandita/digarr#readme) · 个人维护
 
-**自托管音乐发现工具：基于收听历史生成可审批的推荐**
+**自托管音乐发现工具：从听歌历史找艺人专辑并推送**
 
-自托管的音乐发现服务：连接 ListenBrainz/Last.fm/Spotify 等收听来源或媒体服务器，扫描后按评分生成艺人与专辑建议，用户可预听、批准、拒绝或屏蔽，再将推荐发送到 Lidarr、slskd 或生成播放列表。AI 推荐可接入 Anthropic、OpenAI、Gemini、Ollama 或 OpenAI 兼容端点。内嵌 PGlite 数据库，单容器运行；支持多用户、OIDC/SSO、15 种语言。不含下载器或完整播放器，Lidarr 为可选。
+面向自建音乐库的单容器音乐发现应用：连接 ListenBrainz、Last.fm、Spotify、Plex、Jellyfin 等收听与媒体库来源，按评分生成艺人与专辑建议，支持试听、批准/拒绝/屏蔽，并将批准结果发送到 Lidarr 或 slskd，或生成播放列表（Spotify、Navidrome、Jellyfin 等目标，可导出 M3U/XSPF）。内嵌 PGlite 数据库，支持多用户隔离、OIDC/SSO、审批策略与调度运行。AI 推荐为可选：自带 Anthropic/OpenAI/Gemini/Ollama/OpenAI 兼容端点，也可跳过仅依赖收听数据。不含下载器与完整播放器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于收听历史的评分推荐与 Release Radar/Library Gap-Fill 模式
-- 接入 Lidarr、slskd 或导出播放列表（Spotify/Navidrome 等）
-- 自选 AI 提供商或本地模型，本地模型时 AI 请求不出服务器
-- 多用户实例：独立队列与偏好，本地账户与 OIDC/SSO
+- 从收听历史或心情出发生成评分建议，含 Release Radar 与专辑补缺模式
+- 批准结果发送到 Lidarr/slskd，或生成/刷新播放列表并支持 M3U/XSPF 导出
+- AI 推荐为可选，支持 Ollama 等本地模型使 AI 请求本地化
+- 内嵌 PGlite 数据库单容器运行，多用户隔离与 OIDC/SSO、15 种语言
 
 ## 适用场景
 
-- 从收听历史中发现缺失的专辑并送入 Lidarr
-- 用本地模型做推荐，保持 AI 请求本地化
-- 为 Spotify 或 Navidrome/Jellyfin 等媒体服务器生成播放列表
-- 多人共用一个实例，各用各的推荐队列
+- 为家庭媒体服务器（Plex/Jellyfin/Emby）发现新发行和缺失专辑
+- 用 Lidarr 或 slskd 补齐音乐库并先行人工审核建议
+- 生成并同步到 Spotify/Navidrome 等的发现类播放列表
+- 多人共享实例，各用户独立队列与目标
 
 ## 场景标签
 
@@ -40,19 +40,20 @@
 
 > L11: **Self-hosted music discovery for your library.** Digarr finds artists and albums from your listening history or a 
 > L42: |AI recommendations|Anthropic, OpenAI, Gemini, Ollama, OpenAI-compatible endpoints|
+> L59: You need Docker and access to an AI provider or local model. Digarr includes an embedded PostgreSQL database (PGlit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "iuliandita/digarr 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-17", "2026-12-18"]
     y-axis "stars" 335 --> 348
-    line [336, 337, 336, 337, 338, 339, 340, 341, 342, 344, 347]
+    line [337, 336, 337, 338, 339, 340, 341, 342, 344, 347, 347]
 ```
 
-2026-11-18 336 → 2026-12-17 347（+11）
+2026-11-19 337 → 2026-12-18 347（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a94324b626d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dcb477f6f219` · [字段定义](../../DATASET.md)*

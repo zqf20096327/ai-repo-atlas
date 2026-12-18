@@ -41,6 +41,18 @@
 > L21: Worker to one cloud region. So the proxy is a small router plus five Workers
 > L44:  your own key (BYOK), a model allowlist, regions, a rate limit, a monthly
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "playxoft/ai-proxy 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `517578f224d4` · [字段定义](../../DATASET.md)*

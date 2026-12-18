@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "innightwolfsleep/llm_telegram_bot 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 134 --> 136
-    line [135, 135]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 134 --> 137
+    line [135, 136]
 ```
 
-2026-11-18 135 → 2026-12-17 135（+0）
+2026-11-19 135 → 2026-12-18 136（+1）
 
 
 ---

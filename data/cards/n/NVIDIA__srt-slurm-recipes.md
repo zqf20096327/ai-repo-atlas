@@ -46,12 +46,12 @@ NVIDIA 官方维护的 srt-slurm sweep 配置源仓库：基准执行逻辑在�
 ```mermaid
 xychart-beta
     title "NVIDIA/srt-slurm-recipes 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-18 10 → 2026-12-17 10（+0）
+2026-11-19 10 → 2026-12-18 10（+0）
 
 
 ---

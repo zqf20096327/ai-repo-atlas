@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "swiss-ai/apertus-finetuning-recipes 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-16", "2026-12-17"]
+    title "swiss-ai/apertus-finetuning-recipes 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 39 --> 43
-    line [40, 41, 42]
+    line [40, 41, 42, 42]
 ```
 
-2026-11-18 40 → 2026-12-17 42（+2）
+2026-11-19 40 → 2026-12-18 42（+2）
 
 
 ---

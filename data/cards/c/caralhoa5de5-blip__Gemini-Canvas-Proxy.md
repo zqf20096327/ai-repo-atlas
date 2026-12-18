@@ -39,6 +39,18 @@
 > L9: Gemini Canvas Proxy turns a free Gemini Canvas session into a local OpenAI-compatible endpoint at `http://127.0.0.1:
 > L14: - Compatible with Hermes Agent, OpenClaw, Opencode, OMP, the OpenAI SDK, curl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caralhoa5de5-blip/Gemini-Canvas-Proxy 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-17 13 → 2026-12-18 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `679a52b9e0ba` · [字段定义](../../DATASET.md)*

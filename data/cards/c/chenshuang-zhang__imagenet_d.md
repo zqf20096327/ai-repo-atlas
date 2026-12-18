@@ -44,12 +44,12 @@ CVPR 2024 Highlight 论文的官方代码与数据仓库：ImageNet-D 利用扩�
 ```mermaid
 xychart-beta
     title "chenshuang-zhang/imagenet_d 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-18 47 → 2026-12-17 47（+0）
+2026-11-19 47 → 2026-12-18 47（+0）
 
 
 ---

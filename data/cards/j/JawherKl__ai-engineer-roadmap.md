@@ -40,6 +40,18 @@
 > L5: > A structured, hands-on 6-month curriculum and project repository covering the full spectrum of AI Engineering: fro
 > L9: |Phase|Focus Area|Key Topics & Resources|Status|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JawherKl/ai-engineer-roadmap 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 7 --> 13
+    line [8, 12]
+```
+
+2026-12-17 8 → 2026-12-18 12（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `49143a0d464a` · [字段定义](../../DATASET.md)*

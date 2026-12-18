@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsthecsguy/loopy 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 23 --> 39
-    line [24, 38]
+    title "itsthecsguy/loopy 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 23 --> 41
+    line [24, 38, 40]
 ```
 
-2026-12-16 24 → 2026-12-17 38（+14）
+2026-12-16 24 → 2026-12-18 40（+16）
 
 
 ---

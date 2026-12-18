@@ -40,6 +40,18 @@ Turing 接收 AI agent（OpenClaw、Codex、Claude Code 等）对代码库、协
 > L24: Turing turns an AI agent's explanation of a codebase, protocol, paper, or workflow into an interactive, hand-drawn 
 > L38: The agent drafts the diagram JSON, checks schema/layout quality with `turing validate --strict`, starts a local pre
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "turing-draw/turing 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-17 3 → 2026-12-18 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `da6f24ebf5b9` · [字段定义](../../DATASET.md)*

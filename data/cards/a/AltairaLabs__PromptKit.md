@@ -46,12 +46,12 @@ PromptKit 是一个 Go 库，提供多 provider 流式调用、带界压控制�
 ```mermaid
 xychart-beta
     title "AltairaLabs/PromptKit 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-18 12 → 2026-12-17 12（+0）
+2026-11-19 12 → 2026-12-18 12（+0）
 
 
 ---

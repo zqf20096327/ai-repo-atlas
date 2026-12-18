@@ -46,12 +46,12 @@ GOT 以本地方式运行于 Claude Code、Codex CLI/app 和 OpenCode 中，通�
 ```mermaid
 xychart-beta
     title "tonylee2016/guardians_of_the_token 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-18"]
     y-axis "stars" 73 --> 84
     line [83, 74, 74]
 ```
 
-2026-12-10 83 → 2026-12-17 74（-9）
+2026-12-10 83 → 2026-12-18 74（-9）
 
 
 ---

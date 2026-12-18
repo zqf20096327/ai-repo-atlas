@@ -1,10 +1,10 @@
 # taxueseek/argo
 
-⭐ 294 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/taxueseek/argo) · 组织维护 · 中文 README
+⭐ 294 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/taxueseek/argo) · 个人维护 · 中文 README
 
-**为 AI agent 提供多引擎搜索与证据核验的工具**
+**给 AI agent 用的多引擎搜索与证据核验工具**
 
-Argo 是面向 AI agent 的本地+网页搜索、网页抓取与证据核验引擎，运行于 Claude Code、Codex、Cursor、DSH 等 MCP/CLI/Skill 宿主环境中。按查询的领域与语言路由到数百个来源（学术、金融、代码、新闻），API key 缺失时回退到免 key 引擎；对候选结果按来源权威性与全文可读密度评分，支持 --verify 抓取原文与 --numverify 数值交叉核对。提供 3 个 Skill、19 个 MCP 工具与浏览器 Workbench。需 Python 3.9+ 与 Node.js 18+。
+面向 AI agent 的本地+网页搜索、网页抓取与证据核验引擎，以 CLI、MCP 服务器和 Agent Skill 三种形态提供，可直接装入 Claude Code、Codex、Cursor、DeepSeek Harness 等宿主。按查询的领域与语言路由到学术、金融、代码等数百个来源，支持 18 种语言；无 API key 时回退到免密钥引擎。内置 argo-rank 排序库做 RRF 融合与证据评分，--verify 抓取全文打分，--numverify 做数字交叉核验，并默认启用 SSRF 防护、密钥脱敏与提示注入隔离。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Argo 是面向 AI agent 的本地+网页搜索、网页抓取与证据核验引�
 
 ## 能力要点
 
-- 免 key 引擎回退，API key 可选自动跳过
-- 按领域（学术/金融/代码/AI 搜索）与 18 种语言做查询路由
-- --verify 全文抓取评分与 --numverify 数值交叉核对
-- 19 个 MCP 工具与 agent 紧凑输出（--yaml/--agent）
+- 无 key 可用的多引擎回退搜索，覆盖学术/金融/代码/新闻等领域路由
+- 20 个 MCP 工具与 3 个 Agent Skill（argo、argo-wide-research、local-seek）
+- --verify 全文证据评分与 --numverify 数字交叉核验
+- 内置 local-seek 支持 BM25F+FTS5 本地笔记与代码搜索
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 里的 agent 调用多引擎搜索并核验事实
-- 生成带来源与质量门控的深度研究 dossier
-- 搜索本地笔记、markdown 与代码（local-seek）
+- 给 Claude Code/Cursor 等 agent 加装联网搜索与证据核验能力
+- 生成带来源引用与质量门的深度研究档案（dossier）
+- 检索本地笔记、Markdown 与代码库
+- 无人值守批处理场景下按配额控制的搜索任务
 
 ## 场景标签
 
-`网页抓取` `科研工具` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L33: **Argo** is an open-source **local + web search**, web-fetch, and evidence-verification engine **purpose-built for 
 > L38: > - **Built for Agent Context**: Self-describing offline flags (`argo search --schema`), lossless compact `--yaml` 
+> L36: > - **Runs in**: XiaoDou (小豆), Grok bot, Claude Code, Codex, Cursor, WorkBuddy, Antigravity, DeepSeek Harness (DSH)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "taxueseek/argo 星数(近 14 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17"]
-    y-axis "stars" 268 --> 297
-    line [270, 271, 281, 283, 284, 285, 286, 287, 291, 292, 293, 294, 293, 295]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 269 --> 297
+    line [271, 281, 283, 284, 285, 286, 287, 291, 292, 293, 294, 293, 295, 294]
 ```
 
-2026-11-18 270 → 2026-12-17 295（+25）
+2026-11-19 271 → 2026-12-18 294（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e67b58c29595` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8c98974e4aab` · [字段定义](../../DATASET.md)*

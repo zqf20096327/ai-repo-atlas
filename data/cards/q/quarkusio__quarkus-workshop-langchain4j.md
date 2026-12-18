@@ -43,13 +43,13 @@ Quarkus 官方 LangChain4j 工作坊教程：通过分步骤的练习，教 Java
 
 ```mermaid
 xychart-beta
-    title "quarkusio/quarkus-workshop-langchain4j 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-17"]
-    y-axis "stars" 113 --> 120
-    line [114, 116, 117, 118, 119, 119]
+    title "quarkusio/quarkus-workshop-langchain4j 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-18"]
+    y-axis "stars" 115 --> 120
+    line [116, 117, 118, 119, 118]
 ```
 
-2026-11-18 114 → 2026-12-17 119（+5）
+2026-11-19 116 → 2026-12-18 118（+2）
 
 
 ---

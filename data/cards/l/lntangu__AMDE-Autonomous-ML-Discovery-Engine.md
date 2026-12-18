@@ -46,12 +46,12 @@ AMDE 是一个 Python AutoML 工具包，提供兼容 scikit-learn 接口的表�
 ```mermaid
 xychart-beta
     title "lntangu/AMDE-Autonomous-ML-Discovery-Engine 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-17 4（+1）
+2026-12-14 3 → 2026-12-18 4（+1）
 
 
 ---

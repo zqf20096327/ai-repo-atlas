@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Normahub/dictator-liberated 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 2 --> 11
-    line [3, 10]
+    title "Normahub/dictator-liberated 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 18
+    line [3, 10, 17]
 ```
 
-2026-12-16 3 → 2026-12-17 10（+7）
+2026-12-16 3 → 2026-12-18 17（+14）
 
 
 ---

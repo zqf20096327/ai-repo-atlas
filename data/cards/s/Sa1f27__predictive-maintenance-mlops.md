@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sa1f27/predictive-maintenance-mlops 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-17"]
+    x-axis ["2026-11-28", "2026-12-18"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-28 15 → 2026-12-17 15（+0）
+2026-11-28 15 → 2026-12-18 15（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L14: mikropml is an R package for supervised machine learning pipelines.
 > L27: This workflow preprocesses the example dataset, calls `mikropml::run_ml()`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SchlossLab/mikropml-snakemake-workflow 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-17 13 → 2026-12-18 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7a724e8c25cc` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Vstorm 开发的开源 AI 调试分析工具：以 Chrome 扩展形式嵌入 Log
 ```mermaid
 xychart-beta
     title "vstorm-co/logfire-assistant 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-18 18 → 2026-12-17 18（+0）
+2026-11-19 18 → 2026-12-18 18（+0）
 
 
 ---

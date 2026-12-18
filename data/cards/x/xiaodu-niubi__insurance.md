@@ -41,6 +41,18 @@
 > L43: |Agent|LangChain、LangGraph、DeepSeek|对话编排、工具调用、会话状态与方案生成|
 > L32: |条款知识库|PDF 条款解析、父子分块、向量与关键词混合检索、检索结果重排|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaodu-niubi/insurance 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cb9fb3e806f3` · [字段定义](../../DATASET.md)*

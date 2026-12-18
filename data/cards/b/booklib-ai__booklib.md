@@ -45,12 +45,12 @@ booklib 是一个上下文工程 CLI 工具，面向使用 Claude Code、Cursor�
 ```mermaid
 xychart-beta
     title "booklib-ai/booklib 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-18 40 → 2026-12-17 40（+0）
+2026-11-19 40 → 2026-12-18 40（+0）
 
 
 ---

@@ -41,6 +41,18 @@ Melitra 的客户端工具，提供 CLI 与 Python SDK，用于在开发流程�
 > L3: A **Melitra Multi** brings a person’s judgment into a decision. Use Multis from your terminal, coding assistant, or 
 > L46: **3. Bring a Multi into Claude Code.** In the project where you want advice, run the commands below. Connect asks p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Melitra/melitra-client 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
+```
+
+2026-12-17 4 → 2026-12-18 9（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7d9d60beecfb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,673 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pixeltable/pixeltable) · [官网](https://www.pixeltable.com) · 组织维护
 
-**给 AI 应用开发者的多模态数据库：编排、存储与服务合一**
+**面向生成式 AI 应用的多模态数据库与编排系统**
 
-从 Python 使用的开源多模态数据库：在 app.py 中声明表、计算列和 HTTP 路由，插入一行即自动运行计算（如提取音频、转录、摘要、建索引）并存储结果。视频、图像、音频、文档的处理结果与文件引用同表存放，嵌入索引由表维护。提供 pxt CLI 进行初始化、schema 更新、服务启动、错误重算与版本回退。需 Python 3.11+，模型调用依赖外部 provider 的 API key；不改变模型本身的质量，评估由用户自行管理。
+Pixeltable 是一个面向生成式 AI 与机器学习的数据库和编排系统：以 Python 类声明数据表，将模型推理和媒体转换作为计算列，数据写入时自动运行并存结果，通过 FastAPI 路由以 HTTP 提供服务。内置 PostgreSQL 实例本地运行，亦有云端托管版本；嵌入索引内建，无需单独向量库。需要 Python 3.11+，示例场景需 ffmpeg。面向构建聊天、Agent、图像/视频生成等 AI 应用后端的开发者，以及做数据集整理与模型评测的 ML 团队。
 
 ## 筛选速览
 
@@ -15,45 +15,44 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 声明式表与计算列：插入行即触发模型调用、存储与索引更新
-- 工具调用与结果作为行内列存储，支持跨会话记忆表
-- 失败单元格保留错误并可用 pxt recompute --errors-only 重算
-- 每次变更为版本，支持 history() 与 pxt revert 回退
+- 计算列机制：模型推理与媒体转换写入数据 schema，数据到达即自动执行
+- 物化视图与内建 embedding 索引自动同步，无需独立向量数据库
+- 预置多家推理服务集成与 Hugging Face 模型类库
+- 提供 Python 与 TypeScript SDK、CLI，以及面向 Claude Code/Codex/Cursor 的 skill
 
 ## 适用场景
 
-- 对文档集合做 RAG，文档增删时自动更新分块与嵌入
-- 搭建视频/图像流水线，管理帧、转录与检测结果
-- 构建 agent 应用，把工具调用与结果存为可查询的列
-- 替换自维护的 bucket+元数据库+向量库同步脚本
+- 为视频/文档/PDF 问答应用搭建带索引与 HTTP 服务的后端
+- 构建带工具与记忆的 Agent 应用后端
+- 做模型与 prompt 评测、生产轨迹 golden set 与训练数据版本管理
+- 对图像集做自动描述、切块索引并以文本查询检索
 
 ## 场景标签
 
-`RAG` `多模态` `图像视频处理` · 领域:知识与检索
+`模型评测` `RAG` `图像视频处理` `多模态` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7: Pixeltable is an open-source multimodal database you use from Python. Build AI apps on video, images, audio and docu
-> L29: You declare tables, computed columns and HTTP routes in `app.py`. Insert a row and Pixeltable runs the computations
-> L93: |Let an agent call tools|An agent loop that keeps its state in memory|A computed column runs the tools the model pi
+> L3: # Pixeltable: a database and orchestration system for generative AI and ML
+> L40:  What is Pixeltable. Multi-user, transactional database management system: tables, transactions, atomicity and quer
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pixeltable/pixeltable 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 1662 --> 1672
-    line [1664, 1663, 1664, 1666, 1667, 1668, 1669, 1670, 1671, 1670, 1671, 1671]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 1662 --> 1674
+    line [1664, 1663, 1664, 1666, 1667, 1668, 1669, 1670, 1671, 1670, 1671, 1673]
 ```
 
-2026-11-18 1,664 → 2026-12-17 1,671（+7）
+2026-11-19 1,664 → 2026-12-18 1,673（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `bfad1d7b2041` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c2a4589ac11f` · [字段定义](../../DATASET.md)*

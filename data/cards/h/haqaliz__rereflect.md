@@ -42,6 +42,18 @@
 > L29: (optionally) an LLM to classify sentiment, surface pain points and feature requests,
 > L46: |🧠 **AI feedback analysis**|Sentiment, pain points, feature requests, urgency and topic clustering — local (VADER d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haqaliz/rereflect 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1bdf41426d76` · [字段定义](../../DATASET.md)*

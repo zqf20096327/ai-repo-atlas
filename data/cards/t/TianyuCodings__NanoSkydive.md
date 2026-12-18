@@ -41,6 +41,18 @@ NanoSkydive 是一个约 900 行 Python 的 computer-use 框架：两个现成�
 > L5: NanoSkydive: one tiny loop driving macOS apps, a browser page, and a MuJoCo robot
 > L87: |**Decision model**|Gets one screenshot and one instruction; writes `click X Y`, `double X Y`, `right X Y`, `move X
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TianyuCodings/NanoSkydive 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 102 --> 143
+    line [105, 140]
+```
+
+2026-12-17 105 → 2026-12-18 140（+35）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1a6303d65abc` · [字段定义](../../DATASET.md)*

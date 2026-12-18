@@ -41,6 +41,18 @@
 > L19: **2 · Watch** — A 10-stage pipeline runs live on a durable queue — intent → requirements → page plan → design syste
 > L69: |`server/`|Node 24 · Express · `node:sqlite` · z-ai-web-dev-sdk|The live runtime: full `/api/v1` REST contract, AI 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TEKAweb/TEKA-UNIVERSE 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `52a32e483dcd` · [字段定义](../../DATASET.md)*

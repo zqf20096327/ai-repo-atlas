@@ -44,13 +44,13 @@ IPLoop 公司的住宅代理平台客户端：提供 Python/Node.js SDK、curl �
 
 ```mermaid
 xychart-beta
-    title "Iploop/proxyclaw 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "Iploop/proxyclaw 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 11 --> 14
-    line [13, 12]
+    line [13, 12, 13]
 ```
 
-2026-11-18 13 → 2026-12-17 12（-1）
+2026-11-19 13 → 2026-12-18 13（+0）
 
 
 ---

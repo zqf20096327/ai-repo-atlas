@@ -4,7 +4,7 @@
 
 **OpenAI 官方 Java SDK：在 Java 应用中调用 OpenAI REST API**
 
-OpenAI 官方发布的 Java 库，提供对 OpenAI REST API 的便捷访问。以 Gradle/Maven 依赖形式发布到 Maven Central，要求 Java 8 及以上。支持 Responses API 生成文本、SSE/JSONL 流式响应、结构化输出（JSON Schema 映射到 Java 类）、同步/异步客户端、Responses 历史归一化，以及通过系统属性或环境变量配置 API key、baseUrl 等选项。另提供可选的 openai-java-bedrock 模块，可用 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容 API；支持工作负载身份认证（Kubernetes、Azure、GCP）。
+OpenAI 官方发布的 Java 库，为 Java 应用提供对 OpenAI REST API 的访问，发布于 Maven Central。支持 Gradle/Maven 引入，提供仅覆盖 Responses API 的独立构件，以及可选的 Amazon Bedrock 构件用于以 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API。支持系统属性/环境变量配置客户端、云环境工作负载身份认证（K8s/Azure/GCP）、同步与异步客户端、SSE 流式响应、会话历史归一化及 JSON schema 结构化输出。要求 Java 8 或更高。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenAI 官方发布的 Java 库，提供对 OpenAI REST API 的便捷访问。�
 
 ## 能力要点
 
-- 提供 Responses API 文本生成与 SSE/JSONL 流式响应（含 ResponseAccumulator 累积助手）
-- 结构化输出：从 Java 类派生 JSON Schema 并反序列化为类型实例
-- 支持同步与异步客户端、系统属性/环境变量双通道配置
-- 可选 Bedrock 模块以 AWS 凭证签名调用，支持 K8s/Azure/GCP 工作负载身份认证
+- 官方 Java SDK，经 Maven Central 与 Gradle 分发，需 Java 8+
+- 可选 openai-java-bedrock 构件以 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API
+- 工作负载身份认证：Kubernetes 服务账户、Azure Managed Identity、GCP ID token、X.509 证书
+- 流式响应、ResponseAccumulator 流累加与 JSON schema 结构化输出
 
 ## 适用场景
 
-- 在 Java 后端应用中接入 OpenAI 模型生成文本
-- 用 Java 类定义 JSON Schema 获取结构化模型输出
-- 在 Kubernetes/Azure/GCP 云环境中用短期令牌认证调用 API
-- 通过 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API
+- 在 Java 后端服务中接入 OpenAI API 生成文本
+- 在 AWS Bedrock 上以 AWS 凭证调用 OpenAI 兼容模型
+- 需要结构化 JSON 输出的 Java 应用
+- 云环境（K8s/Azure/GCP）中用短期令牌替代长期 API key 认证
 
 ## 场景标签
 
@@ -46,14 +46,14 @@ OpenAI 官方发布的 Java 库，提供对 OpenAI REST API 的便捷访问。�
 
 ```mermaid
 xychart-beta
-    title "openai/openai-java 星数(近 15 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-17"]
-    y-axis "stars" 1565 --> 1582
-    line [1566, 1569, 1570, 1571, 1573, 1571, 1570, 1573, 1574, 1575, 1574, 1577, 1579, 1581, 1581]
+    title "openai/openai-java 星数(近 14 点)"
+    x-axis ["2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18"]
+    y-axis "stars" 1568 --> 1582
+    line [1569, 1570, 1571, 1573, 1571, 1570, 1573, 1574, 1575, 1574, 1577, 1579, 1581, 1581]
 ```
 
-2026-11-18 1,566 → 2026-12-17 1,581（+15）
+2026-11-19 1,569 → 2026-12-18 1,581（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b95982842071` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3967c41cf0fb` · [字段定义](../../DATASET.md)*

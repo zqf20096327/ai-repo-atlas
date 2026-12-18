@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "words-with-agents/vite-doctor 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-17"]
+    title "words-with-agents/vite-doctor 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2026-12-18"]
     y-axis "stars" 35 --> 42
-    line [36, 37, 41]
+    line [36, 37, 41, 41]
 ```
 
-2026-12-02 36 → 2026-12-17 41（+5）
+2026-12-02 36 → 2026-12-18 41（+5）
 
 
 ---

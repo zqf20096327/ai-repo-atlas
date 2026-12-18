@@ -46,13 +46,13 @@ React Native/Expo + TypeScript 的校园伴侣应用：管理周一至周日课�
 
 ```mermaid
 xychart-beta
-    title "priyanshusharan-cmd/campusiq 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-17"]
+    title "priyanshusharan-cmd/campusiq 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-11-23", "2026-12-18"]
     y-axis "stars" 45 --> 49
-    line [47, 48, 47, 46, 46]
+    line [48, 47, 46, 46]
 ```
 
-2026-11-18 47 → 2026-12-17 46（-1）
+2026-11-19 48 → 2026-12-18 46（-2）
 
 
 ---

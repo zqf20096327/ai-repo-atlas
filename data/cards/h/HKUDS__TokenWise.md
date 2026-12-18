@@ -2,9 +2,9 @@
 
 ⭐ 2,304 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
-**为 9 种编程 Agent 压缩上下文、统计并节省 token 的插件**
+**为 9 个 AI Agent 压缩工具输出、节省 token 的上下文优化插件**
 
-以插件形式接入 Claude Code、Codex、GitHub Copilot CLI 等九种编程 Agent 及任意 shell，在工具输出进入模型前裁剪冗余内容，支持从被裁剪输出中回读原文的召回机制，并通过学习真实工作流生成自定义过滤规则。每次回答末尾展示节省的 token 数与百分比，提供 dashboard、report、teach、learn 等命令。所有数据留在本地，原始记录 14 天后删除。需 Node.js 22 与 pnpm，可用 npm 全局安装后逐 Agent 接入。
+以 drop-in 插件与 CLI 形式运行的上下文优化工具：在 Claude Code、Codex、GitHub Copilot CLI、OpenCode 等 9 个 agent 及任意 shell 中裁剪工具输出、压缩上下文并支持按 id 召回被裁剪的原文；从真实使用中学习过滤规则并跨 agent 共享策略；每次回答展示节省的 token 数量与百分比，提供 dashboard、report、doctor 等命令。数据默认留在本地，原文 14 天后删除。要求 Node.js 22 与 pnpm，支持 macOS 与 Linux。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 裁剪工具输出并保留原文召回（tokenwise recall）
-- 从真实工作流中学习过滤规则（tokenwise teach/learn）
-- 每次回答展示节省的 token 数与百分比
-- 覆盖 pi、OpenCode 等在内的九种 Agent 与任意 shell
+- 支持 9 个 agent 与任意 shell 的 drop-in 集成（hooks、in-process、MCP 等方式）
+- 压缩后的输出可按 id 召回原文，本地保存 14 天
+- 从真实工作流学习过滤规则，可用 tokenwise teach/learn 管理
+- 每次回答展示 token 节省数与百分比，含 saved/dashboard/report 统计命令
 
 ## 适用场景
 
-- 长周期软件工程中降低 Agent 的 token 开销
-- 长文档问答场景压缩上下文
-- 统计各 Agent、各会话的 token 节省明细
+- 在多 agent 编码工作流中减少重复文件读取与日志带来的 token 消耗
+- 长上下文问答场景下压缩历史与文档内容
+- 跨团队共享已验证的上下文优化规则
 
 ## 场景标签
 
-`编码 Agent` `文档问答` · 领域:编码与开发
+ · 领域:LLM 基础设施/上下文优化
 
 ## 证据(README 行号)
 
-> L44: - ✂️ **Read less. Keep what matters.**
-> L56: ## 🤖 Drop-In Plugin for the Agents You Already Use
-> L153: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L57: ## 🤖 Drop-In Plugin for the Agents You Already Use
+> L154: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L175: |`tokenwise run -c '<command>'`|run any command through TokenWise|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HKUDS/TokenWise 星数(近 14 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 2289 --> 2304
-    line [2290, 2292, 2293, 2295, 2296, 2295, 2294, 2295, 2296, 2295, 2296, 2297, 2299, 2303]
+    title "HKUDS/TokenWise 星数(近 15 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 2289 --> 2305
+    line [2290, 2292, 2293, 2295, 2296, 2295, 2294, 2295, 2296, 2295, 2296, 2297, 2299, 2303, 2304]
 ```
 
-2026-11-25 2,290 → 2026-12-17 2,303（+13）
+2026-11-25 2,290 → 2026-12-18 2,304（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `2c3a586259ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b17daa3bfcd8` · [字段定义](../../DATASET.md)*

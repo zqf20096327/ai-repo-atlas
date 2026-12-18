@@ -41,6 +41,18 @@
 > L19: 3. A model points at each identifying value where it stands: this file and line, or this box on this page.
 > L22: 6. When you ask for it, verify runs. One model hunts the output for leaks, and a judge model reviews every replacem
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kairosagents-ai/obliviate 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-17 3 → 2026-12-18 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4f9fe00b0352` · [字段定义](../../DATASET.md)*

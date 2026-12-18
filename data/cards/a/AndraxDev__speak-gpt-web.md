@@ -46,12 +46,12 @@ SpeakGPT 的 Web/桌面版本，用 ReactJS 与 Material Design 3 构建，作�
 ```mermaid
 xychart-beta
     title "AndraxDev/speak-gpt-web 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-18 33 → 2026-12-17 33（+0）
+2026-11-19 33 → 2026-12-18 33（+0）
 
 
 ---

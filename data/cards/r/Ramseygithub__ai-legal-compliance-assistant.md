@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ramseygithub/ai-legal-compliance-assistant 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-12-17"]
-    y-axis "stars" 340 --> 344
-    line [341, 342, 343, 342, 342]
+    title "Ramseygithub/ai-legal-compliance-assistant 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-25", "2026-11-27", "2026-12-18"]
+    y-axis "stars" 341 --> 344
+    line [342, 343, 342, 342]
 ```
 
-2026-11-18 341 → 2026-12-17 342（+1）
+2026-11-19 342 → 2026-12-18 342（+0）
 
 
 ---

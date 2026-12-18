@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sjq148632-ai/vizor-hermes-suite 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 5 --> 11
-    line [6, 10]
+    title "sjq148632-ai/vizor-hermes-suite 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 20
+    line [6, 10, 19]
 ```
 
-2026-12-16 6 → 2026-12-17 10（+4）
+2026-12-16 6 → 2026-12-18 19（+13）
 
 
 ---

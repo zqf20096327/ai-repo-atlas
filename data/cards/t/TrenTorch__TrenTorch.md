@@ -2,9 +2,9 @@
 
 ⭐ 1,020 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
 
-**让 ML 学习者用 NumPy 从零构建框架并做题的课程项目**
+**用 NumPy 从零构建 ML 框架的学习平台与题库**
 
-提供两条学习路径：Web 版含 2197 道浏览器内判题的编程题（Pyodide/WASM 运行，无需安装）；CLI 版含 20 个模块，从张量到 autograd、transformers 再到量化与推理，全部用 NumPy 实现、不 import torch，并在本机 CPU 上运行。面向已使用 PyTorch 想了解底层机制的人及准备 ML 面试的人。课程基于哈佛 TinyTorch（CS249r）重建扩展；许可为 PolyForm Noncommercial 1.0.0，商业用途未授权、需另行联系。
+提供两条学习路径：浏览器端 2197 道编程题（Pyodide 在浏览器内运行 Python 并即时判题，进度存到账号）与 CLI 端 20 个模块（在本地用 NumPy 逐步构建从张量到 capstone 的框架，含里程碑复现）。课程覆盖数学、经典 ML、深度学习、Transformer/LLM、推理、视觉、系统性能、分布式、强化学习与生产 ML 等 12 个领域。每题带题面、理论、起始文件、测试与参考解。CLI 为 Harvard TinyTorch 课程的重新实现，许可为 PolyForm 非商业 1.0.0，商业用途需另行联系。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Web 版 2197 道题在浏览器内经 Pyodide 运行并即时判题
-- CLI 版 20 个模块逐步构建一个 NumPy ML 框架
-- 解锁 Perceptron 至 MLPerf 等里程碑结果的复现
-- 课程不 import torch，无需 GPU，CPU 上运行
+- 浏览器端 2197 道编程题，Pyodide 即时判题，无需安装
+- CLI 端 20 模块用 NumPy 从零构建框架，含 6 个历史里程碑复现
+- 12 个主题领域，覆盖推理、量化、分布式与生产 ML
+- 每题含理论讲解、测试与可查看的参考解
 
 ## 适用场景
 
-- 想理解 PyTorch 底层实现机制的开发者自学
-- 准备 ML 面试时通过刷编程题巩固概念
-- 在无 GPU 环境下学习推理、量化、训练等系统主题
+- 想理解 PyTorch 底层实现原理的 ML 使用者
+- 准备 ML 面试时刷真实编程题
+- 在浏览器中零安装练习机器学习编程
+- 按模块在本地用 NumPy 亲手实现框架组件
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3:  A machine learning framework you build yourself in NumPy, and 2197 coding problems that run in your browser.
 > L23: Most people learn ML frameworks by importing them. TrenTorch goes the other way: every operation traces back to raw
-> L40: > The CLI curriculum is our implementation of TinyTorch (Harvard CS249r), rebuilt and extended in our own style. Th
+> L25: It is for people who already use PyTorch and want to know what happens underneath, and for people preparing for ML 
+> L100: |Area|Tracks|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TrenTorch/TrenTorch 星数(近 25 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 840 --> 1024
-    line [855, 860, 861, 867, 868, 872, 875, 877, 882, 884, 885, 886, 903, 921, 933, 935, 940, 950, 952, 969, 973, 979, 984, 994, 1009]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 844 --> 1036
+    line [860, 861, 867, 868, 872, 875, 877, 882, 884, 885, 886, 903, 921, 933, 935, 940, 950, 952, 969, 973, 979, 984, 994, 1009, 1020]
 ```
 
-2026-11-18 855 → 2026-12-17 1,009（+154）
+2026-11-19 860 → 2026-12-18 1,020（+160）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c4b78d59c160` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2532ee033f37` · [字段定义](../../DATASET.md)*

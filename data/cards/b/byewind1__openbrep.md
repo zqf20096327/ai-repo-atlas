@@ -45,13 +45,13 @@ OpenBrep 是面向 ArchiCAD 高阶用户与 GDL 开发者的全栈桌面 AI 工�
 
 ```mermaid
 xychart-beta
-    title "byewind1/openbrep 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "byewind1/openbrep 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-18 27 → 2026-12-17 28（+1）
+2026-11-19 27 → 2026-12-18 28（+1）
 
 
 ---

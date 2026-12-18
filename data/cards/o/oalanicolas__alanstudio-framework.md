@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oalanicolas/alanstudio-framework 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-02", "2026-12-17"]
-    y-axis "stars" 54 --> 58
-    line [55, 56, 57, 57]
+    title "oalanicolas/alanstudio-framework 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-02", "2026-12-18"]
+    y-axis "stars" 55 --> 59
+    line [56, 57, 58]
 ```
 
-2026-11-18 55 → 2026-12-17 57（+2）
+2026-11-19 56 → 2026-12-18 58（+2）
 
 
 ---

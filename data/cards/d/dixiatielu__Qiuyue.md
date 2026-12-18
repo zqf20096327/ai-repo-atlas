@@ -41,6 +41,18 @@
 > L21: **Qiuyue OS** is the operating-system runtime; the **digital life (Agent)** defined in `persona.md` is the resident
 > L24: - **Single stream of attention:** Events from every connected App flow into one stream, letting the resident decide
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dixiatielu/Qiuyue 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6db97d3acb15` · [字段定义](../../DATASET.md)*

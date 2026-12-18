@@ -2,15 +2,15 @@
 
 ⭐ 398 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
-**面向实证研究者与 AI Agent 的 Python 因果推断/计量库**
+**面向实证研究者的 Agent 原生因果推断与计量经济学 Python 工具包**
 
-StatsPAI 是 Stanford REAP 团队维护、经 JOSS 发表的 Python 库，将 Stata/R 常用计量与因果推断工作流（OLS、IV、高维固定效应、错时 DiD、RD、合成控制、PSM、DML 等）纳入统一 Python API，输出 .tidy()/.to_latex()/.to_agent_summary() 等结构化结果。全部公开函数带机器可读 schema，并通过 statspai-mcp server 暴露给 MCP 客户端；附带 14 个离线数据集。限制：README 明确说明数值证据 uneven，各函数以 validation_status 标注是否经 Stata/R 数值对齐校验。
+提供覆盖 Stata/R 日常计量工作流的 Python 工具包，包含回归、DID、IV、断点回归、合成控制、双重机器学习等估计器（2,274 个函数、99 个子模块）。人机共用同一 API：每个函数带机器可读 schema，并捆绑 MCP 服务器供 Agent 直接调用；研究协议文件使 Agent 运行可核验。从 PyPI 安装，Python 3.10–3.13，支持 Linux/macOS，内置 15 个离线数据集。Stata/R 数值一致性按函数分等级标注，非全部逐位一致。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@ StatsPAI 是 Stanford REAP 团队维护、经 JOSS 发表的 Python 库，将 St
 
 ## 能力要点
 
-- 2,266 个注册函数、98 个子模块，覆盖 Stata/R 常用计量工作流
-- 每个函数带机器可读 schema 与 validation_status（certified/validated/API-stable）
-- statspai-mcp server 将估计器暴露给 MCP 客户端
-- 内置 14 个离线数据集；29 个估计器的标准误与 Stata 18 按 1e-6 预算对齐
+- 人机共用同一 API，函数自带机器可读 schema，捆绑 statspai-mcp 服务器
+- 研究协议：估计前落盘、运行记录完整性与可复现性核验命令
+- Stata 风格 vce 语法与 29 个估计器对 Stata 18 的 1e-6 数值锚定
+- 15 个离线内置数据集及 5 个首次使用时校验 SHA-256 的真实数据集
 
 ## 适用场景
 
-- 把 Stata/R 回归、DiD、RD 分析迁移到 Python
-- 让 AI Agent 通过 MCP 调用计量估计函数
-- 把现有 Stata do 文件命令行翻译为 Python 调用
-- 教学场景中用附带数据集演示因果推断方法
+- 让 AI Agent 执行计量分析并保留可核查的运行记录
+- 从 Stata/R 迁移到 Python 做实证研究
+- 发表前核验估计结果的可复现性与协议一致性
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ StatsPAI 是 Stanford REAP 团队维护、经 JOSS 发表的 Python 库，将 St
 
 ## 证据(README 行号)
 
-> L24: StatsPAI is for empirical researchers who would normally jump between Stata, R,
-> L43: - Agent-native access: every public function is registered with a
-> L45:  `sp.function_schema()`), and the bundled `statspai-mcp` server exposes the
+> L24: StatsPAI is an agent-native Python toolkit for empirical researchers. One `import statspai
+> L29: machine-readable schema, and the bundled MCP server lets an agent call it
+> L82: - Agent-native access: every public function is registered with a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "brycewang-stanford/StatsPAI 星数(近 16 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17"]
-    y-axis "stars" 373 --> 400
-    line [375, 376, 377, 378, 379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 397]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 374 --> 400
+    line [376, 377, 378, 379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 397, 398]
 ```
 
-2026-11-18 375 → 2026-12-17 397（+22）
+2026-11-19 376 → 2026-12-18 398（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `237f8983d475` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8ad74c6dc86` · [字段定义](../../DATASET.md)*

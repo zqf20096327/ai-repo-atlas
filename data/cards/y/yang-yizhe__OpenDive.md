@@ -41,6 +41,18 @@
 > L30: OpenDive is a **100% native Swift 6 macOS desktop operator**. It combines an on-device voice cascade, semantic end-
 > L68: |**Cloud CUA**|Full AX summary + latest Set-of-Mark image are sent to DeepSeek. Actions stream back as NDJSON and e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yang-yizhe/OpenDive 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 13 --> 23
+    line [14, 22]
+```
+
+2026-12-17 14 → 2026-12-18 22（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `92d038a2a0ee` · [字段定义](../../DATASET.md)*

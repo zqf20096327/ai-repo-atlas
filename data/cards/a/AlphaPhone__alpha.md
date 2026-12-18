@@ -45,13 +45,13 @@ Alpha 是由 Alpha Compute 构建的开源移动 agentic 操作系统：内置�
 
 ```mermaid
 xychart-beta
-    title "AlphaPhone/alpha 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "AlphaPhone/alpha 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 25 --> 29
-    line [26, 28]
+    line [26, 28, 28]
 ```
 
-2026-12-16 26 → 2026-12-17 28（+2）
+2026-12-16 26 → 2026-12-18 28（+2）
 
 
 ---

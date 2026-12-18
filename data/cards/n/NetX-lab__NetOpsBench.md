@@ -45,13 +45,13 @@ NetOpsBench 是面向 agentic 网络故障排查的开源基准竞技场：在 S
 
 ```mermaid
 xychart-beta
-    title "NetX-lab/NetOpsBench 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 35 --> 38
-    line [36, 37]
+    title "NetX-lab/NetOpsBench 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-18 36 → 2026-12-17 37（+1）
+2026-11-19 36 → 2026-12-18 38（+2）
 
 
 ---

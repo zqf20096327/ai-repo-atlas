@@ -44,13 +44,13 @@ Data-Centric AI Community 维护的 awesome 清单，收录以训练数据（而
 
 ```mermaid
 xychart-beta
-    title "Data-Centric-AI-Community/awesome-data-centric-ai 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-12-05", "2026-12-10", "2026-12-17"]
+    title "Data-Centric-AI-Community/awesome-data-centric-ai 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-18"]
     y-axis "stars" 359 --> 364
-    line [360, 361, 362, 363]
+    line [360, 361, 362, 363, 362]
 ```
 
-2026-11-18 360 → 2026-12-17 363（+3）
+2026-11-19 360 → 2026-12-18 362（+2）
 
 
 ---

@@ -45,13 +45,13 @@ deepseek-ai 维护的 clangd 定制版本，面向华为昇腾 AscendC 算子（
 
 ```mermaid
 xychart-beta
-    title "deepseek-ai/clangd-ascend 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-17"]
-    y-axis "stars" 37 --> 42
-    line [38, 39, 40, 41, 41]
+    title "deepseek-ai/clangd-ascend 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-28", "2026-12-02", "2026-12-18"]
+    y-axis "stars" 38 --> 43
+    line [39, 40, 41, 42]
 ```
 
-2026-11-18 38 → 2026-12-17 41（+3）
+2026-11-19 39 → 2026-12-18 42（+3）
 
 
 ---

@@ -45,12 +45,12 @@ DeepMind 发布的科研代码：将'混合 RNN'（结合循环网络与认知�
 ```mermaid
 xychart-beta
     title "google-deepmind/hybrid_rnns_reward_learning 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-18 23 → 2026-12-17 23（+0）
+2026-11-19 23 → 2026-12-18 23（+0）
 
 
 ---

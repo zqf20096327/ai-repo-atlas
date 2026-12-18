@@ -41,6 +41,18 @@
 > L5: Awaken 是一个本地优先的桌面智能体产品。它以 Awaken Desktop 为唯一产品使用面，在用户选择的工作区中组织多轮任务，由本地 `awaken-core` 完成模型调用、工具执行、事件记录与恢复，再把可验证的过程和交付
 > L73: 当前主产品是 Electron + React 的 Awaken Desktop，主界面为 Run Workbench：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NolanGrant556/Awaken 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `7bafd51e89b8` · [字段定义](../../DATASET.md)*

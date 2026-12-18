@@ -42,6 +42,18 @@
 > L56: The AI model only proposes an action. It cannot run it. Every action goes through this path:
 > L91: Electron desktop app, Python agent, Pydantic, Windows UI Automation, and OpenAI and Google Gemini models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mikilezen/arsidesk 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 14
+    line [5, 13]
+```
+
+2026-12-17 5 → 2026-12-18 13（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6aac05ef66e0` · [字段定义](../../DATASET.md)*

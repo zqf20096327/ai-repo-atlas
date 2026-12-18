@@ -44,13 +44,13 @@ TypeScript 编写的 MCP 网关/代理，位于 MCP 客户端与上游 MCP 服�
 
 ```mermaid
 xychart-beta
-    title "igiamronit/justbetter-mcp 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "igiamronit/justbetter-mcp 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 64 --> 67
-    line [66, 65]
+    line [66, 65, 65]
 ```
 
-2026-11-18 66 → 2026-12-17 65（-1）
+2026-11-19 66 → 2026-12-18 65（-1）
 
 
 ---

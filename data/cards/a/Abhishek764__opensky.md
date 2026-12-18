@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abhishek764/opensky 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 1 --> 26
-    line [3, 24]
+    title "Abhishek764/opensky 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 70
+    line [3, 24, 64]
 ```
 
-2026-12-16 3 → 2026-12-17 24（+21）
+2026-12-16 3 → 2026-12-18 64（+61）
 
 
 ---

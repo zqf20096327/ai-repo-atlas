@@ -40,6 +40,18 @@
 > L53: |Orchestration|n8n (self-hosted, 71 nodes)|
 > L55: |LLM|Groq — `openai/gpt-oss-120b` and `gpt-oss-20b`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Likhithasamala/automated-job-application-agent 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-17 5 → 2026-12-18 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d76e3ba3f888` · [字段定义](../../DATASET.md)*

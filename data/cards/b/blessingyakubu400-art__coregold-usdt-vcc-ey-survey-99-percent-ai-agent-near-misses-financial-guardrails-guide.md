@@ -41,6 +41,18 @@ README 围绕 CoreGold 虚拟卡服务展开：引用一项 EY 高管调查（1,
 > L10: Prompts and application-level rate limits can occasionally be bypassed when an autonomous agent hits an edge case—r
 > L38: ### Step 1: Register on CoreGold
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 36
+    line [3, 33]
+```
+
+2026-12-17 3 → 2026-12-18 33（+30）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `46f897bd5a9f` · [字段定义](../../DATASET.md)*

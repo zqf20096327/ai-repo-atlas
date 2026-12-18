@@ -2,9 +2,9 @@
 
 ⭐ 677 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/muellerberndt/cadence) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
-**类脑实时平衡网络 Python 库：边运行边本地学习**
+**给研究者的生物学启发在线学习神经网络 Python 库**
 
-Cadence 是一个 Python 库，实现受生物学启发的实时稳定（settling）神经网络：信号在双向连接的区域间往复直至活动收敛，动作从收敛状态读出；每个突触从两次稳定之差中局部更新，无反向传播、无固定权重、无上下文窗口。记忆先写入多头召回窗口，再巩固进突触权重。面向机器学习研究者与强化/在线学习实验者，通过 Brain.compose 组装大脑，支持 live/step 两种交互循环、奖励学习、教师标签、记忆增长与嫁接、私有想象推演。
+Cadence 是一个 Python 库，实现持续运行的平衡态神经网络：神经元相互驱使至状态收敛（settle）后输出动作，学习采用自由相与推动相之间的局部对比更新，无反向传播、无冻结权重；记忆先存入多头 recall 窗口，再 consolidation 进突触权重。通过 pip 安装（cadence-net），需 Python 3.11+ 与 NumPy，可选 Numba/SciPy、MLX 或 PyTorch 加速后端。README 明确其为 alpha 阶段研究软件，System 2 递归区域为实验性。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Cadence 是一个 Python 库，实现受生物学启发的实时稳定（settlin
 
 ## 能力要点
 
-- 无反向传播的局部学习：自由相与扰动相的对比给出突触更新（equilibrium propagation 式机制）
-- 运行时持续学习与记忆：工作痕迹、听觉历史、召回存储四种记忆，可 grow/graft 扩展
-- 可选 Apple MLX 与 NVIDIA PyTorch GPU 后端，Web 端经 Pyodide 以 WebAssembly 运行
-- 提供浏览器 Web demos、完整文档、API 参考与论文
+- 局部可塑性在线学习，无反向传播与时间回传
+- 平衡态收敛机制：自由相与推动相的对比作为学习信号
+- recall 记忆窗口与 consolidation 进突触权重
+- 可选后端：Numba/SciPy、Apple MLX、NVIDIA PyTorch、Pyodide/WebAssembly
 
 ## 适用场景
 
-- 研究在线/持续学习与平衡传播类学习算法
-- 构建随交互终身学习的具身小大脑（感知—联想—动作）
-- 在同一任务上对比本库与反向传播网络的习得行为与总计算量
+- 研究平衡传播与局部学习规则的机制
+- 在连续交互流中训练带记忆与奖励的智能体
+- 在生命过程中测试习得、保持与恢复
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+ · 领域:机器学习/神经网络研究
 
 ## 证据(README 行号)
 
-> L12: Cadence is a Python library for brains that learn while they live. Animal and human brains learn
-> L34: The brain settles: its neurons drive each other until their activity comes to rest, the action
-> L162: `Brain.compose(..., arousal=True)`, then `brain.live(observation, reward=...)` for
+> L12: Cadence is a Python library for brains that learn during interaction. It draws on biological
+> L33: The neurons drive each other until the state meets the settling tolerance. The brain chooses
+> L227: |Hardware|GPU tensors|NumPy float64 on the CPU, with Numba where installed; a new brain takes a CUDA (torch) or Ap
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "muellerberndt/cadence 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 634 --> 672
-    line [637, 642, 643, 644, 643, 645, 646, 647, 648, 666, 668, 669]
+    title "muellerberndt/cadence 星数(近 13 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 633 --> 681
+    line [637, 642, 643, 644, 643, 645, 646, 647, 648, 666, 668, 669, 677]
 ```
 
-2026-11-18 637 → 2026-12-17 669（+32）
+2026-11-19 637 → 2026-12-18 677（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f5e01ccac92c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `44667c27b79f` · [字段定义](../../DATASET.md)*

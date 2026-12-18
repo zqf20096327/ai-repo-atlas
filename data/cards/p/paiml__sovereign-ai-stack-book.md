@@ -46,12 +46,12 @@ Pragmatic AI Labs 出品的技术书籍，用 mdBook 组织 23 章 6 部分，�
 ```mermaid
 xychart-beta
     title "paiml/sovereign-ai-stack-book 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-18 15 → 2026-12-17 15（+0）
+2026-11-19 15 → 2026-12-18 15（+0）
 
 
 ---

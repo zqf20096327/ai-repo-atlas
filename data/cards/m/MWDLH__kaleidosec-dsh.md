@@ -40,6 +40,18 @@
 > L8: Kaleidosec-dsh 是给 dsh Agent 的**渗透测试决策模式**。它不提供扫描器、不编排工具、不预置 payload 库；它注入的是一套决策协议——如何评估目标、如何取舍路径、如何用证据支撑每一步、何时收手。执行始
 > L12: 本仓库是 Kaleidosec 的 dsh 适配版（`@deepseek-ai/dsh` 0.2.2-rc.5）：以 npm bundle 分发，一条预设行把写进 `persona.prefix` 的完整协议装进 dsh——**选
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MWDLH/kaleidosec-dsh 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-17 5 → 2026-12-18 8（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `41511638be41` · [字段定义](../../DATASET.md)*

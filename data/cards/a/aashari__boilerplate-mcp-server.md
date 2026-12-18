@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aashari/boilerplate-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-10", "2026-12-17"]
+    title "aashari/boilerplate-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
     y-axis "stars" 72 --> 75
-    line [74, 73, 74, 74]
+    line [73, 74, 74]
 ```
 
-2026-11-18 74 → 2026-12-17 74（+0）
+2026-11-19 73 → 2026-12-18 74（+1）
 
 
 ---

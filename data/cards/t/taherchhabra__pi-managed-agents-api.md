@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taherchhabra/pi-managed-agents-api 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-10", "2026-12-17"]
+    title "taherchhabra/pi-managed-agents-api 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
     y-axis "stars" 3 --> 6
-    line [4, 5, 4, 4]
+    line [5, 4, 4]
 ```
 
-2026-11-18 4 → 2026-12-17 4（+0）
+2026-11-19 5 → 2026-12-18 4（-1）
 
 
 ---

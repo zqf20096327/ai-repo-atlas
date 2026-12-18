@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neural-dreamer/ND-ComfyUI-Launcher 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-17"]
-    y-axis "stars" 11 --> 20
-    line [12, 15, 17, 19, 19]
+    title "neural-dreamer/ND-ComfyUI-Launcher 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-12-18"]
+    y-axis "stars" 14 --> 21
+    line [15, 17, 19, 20]
 ```
 
-2026-11-18 12 → 2026-12-17 19（+7）
+2026-11-19 15 → 2026-12-18 20（+5）
 
 
 ---

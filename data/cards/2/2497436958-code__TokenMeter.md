@@ -41,6 +41,18 @@ Electron 桌面应用，自动扫描本机 AI 编程工具日志（Claude Code�
 > L96: |工具|默认日志路径|统计说明|
 > L16: - **细粒度 Token 与成本统计**：完整区分 `Input`、`Output`、`Cache Read`、`Cache Write` 与缓存命中率；内置主流模型官方 API 费率估算总成本；自动合并同模型大小写及不同思考强
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "2497436958-code/TokenMeter 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3d086048ba3b` · [字段定义](../../DATASET.md)*

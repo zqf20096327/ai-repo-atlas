@@ -2,9 +2,9 @@
 
 ⭐ 1,439 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/LING71671/open-reverselab) · [官网](https://ling71671.github.io/open-reverselab/) · 个人维护 · 中文 README
 
-**面向逆向工程人员的 AI 分析工作台，覆盖红/蓝双视角**
+**AI 逆向工程工作区：桌面应用编排红/蓝分析与 MCP 工具**
 
-提供桌面端工作区，用户指定文件、目录或 URL 目标与 Goal，由配置的 OpenAI 兼容端点驱动任务执行，画布展示执行分支并保留日志与报告等证据。支持 red/blue/both 三种分析策略、无数量限制的并发 Goal、工作区隔离。内置安全知识库（Web/CTF、Android/APK、Windows/PE 等）经 kb 子模块引入，通过 MCP 连接 Ghidra、Frida、x64dbg、Rizin 等外部工具。桌面包仅限 Windows x64，macOS/Linux 走 CLI/MCP 源码流程；Python 3.11+ 与 MCP 服务器需单独安装配置。
+面向目标驱动逆向工程的开源工作区，提供 Windows 桌面应用与 CLI/MCP 两条使用路径。桌面端支持 red/blue/both 三种分析策略（独立策略、执行中交换证据）、无应用层限制的并发 Goals、运行中追加指令与停止控制，以及活动/日志/报告视图留存证据。知识库经 `kb` Git 子模块引入，覆盖 Web/CTF、Android/APK、Windows/PE 与密码学等主题；MCP 支持 stdio 与 Streamable HTTP，工具适配 Ghidra、Frida、x64dbg、Rizin。桌面包不含知识库与 MCP 服务器，需通过 Extensions 单独安装；模型端点由用户自行配置。作者声明将暂停维护一段时间。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- red/blue/both 独立分析策略，both 模式下交换证据并独立校验
-- 并发 Goal 无应用层数量限制，可运行中追加指令或停止
-- 知识库经 Git 子模块与 Extensions 页导入，支持 MCP stdio 与 Streamable HTTP
-- MCP 工具对接 Ghidra、Frida、x64dbg、Rizin
+- red/blue/both 独立策略与并发 Goals，运行中可追加指令或停止
+- MCP 工具接入 Ghidra、Frida、x64dbg、Rizin，支持 stdio 与 Streamable HTTP
+- 知识库覆盖 Web/CTF、Android/APK、Windows/PE 与密码学主题，经 Git 子模块分发
+- Windows x64 安装包与便携 ZIP，SHA256 校验可在无模型时本地运行
 
 ## 适用场景
 
-- 对二进制样本或 APK 做红队/蓝队视角的 AI 辅助分析
-- CTF 题目解包、密码题求解与 Web 探测
-- 整理恶意软件分析工作流并留存执行证据
+- 对文件、目录或 URL 目标执行红/蓝双向逆向分析
+- CTF 解题中检索配套知识并调用工具链
+- 接入已装好的 Ghidra/Frida/x64dbg 作为 AI 可调用工具
+- 在源码工作区中让外部 AI 客户端按 boards 任务路由执行分析
 
 ## 场景标签
 
-`工作流自动化` `网络安全` · 领域:效率与自动化
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Open ReverseLab — AI reverse engineering workspace
-> L37: 3. Open Settings and configure an OpenAI-compatible chat-completions endpoint and model, then enter a target and ob
-> L49: The knowledge base covers Web/CTF, Android/APK, Windows/PE, and general topics such as cryptography and protocols. 
+> L29: Select `red / blue / both` in the upper-left corner, choose a workspace, and enter a file, directory, or URL target
+> L45: 3. Open Settings and configure an OpenAI-compatible chat-completions endpoint and model, then enter a target and ob
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LING71671/open-reverselab 星数(近 22 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 1371 --> 1439
-    line [1376, 1379, 1382, 1385, 1386, 1388, 1391, 1397, 1401, 1405, 1406, 1408, 1413, 1416, 1418, 1420, 1422, 1425, 1429, 1431, 1434, 1433]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 1373 --> 1445
+    line [1379, 1382, 1385, 1386, 1388, 1391, 1397, 1401, 1405, 1406, 1408, 1413, 1416, 1418, 1420, 1422, 1425, 1429, 1431, 1434, 1433, 1439]
 ```
 
-2026-11-18 1,376 → 2026-12-17 1,433（+57）
+2026-11-19 1,379 → 2026-12-18 1,439（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `3c3cbe3d020b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a50f10ac1353` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "clawdotnet/SharpClawCode 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "clawdotnet/SharpClawCode 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 109 --> 112
-    line [110, 111]
+    line [110, 111, 111]
 ```
 
-2026-11-18 110 → 2026-12-17 111（+1）
+2026-11-19 110 → 2026-12-18 111（+1）
 
 
 ---

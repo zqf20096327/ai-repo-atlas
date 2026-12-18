@@ -46,12 +46,12 @@ BYOK（自带密钥）的 Python SDK 与 CLI，通过同一接口接入 OpenAI�
 ```mermaid
 xychart-beta
     title "sreenathmmenon/llmswap 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-18 36 → 2026-12-17 36（+0）
+2026-11-19 36 → 2026-12-18 36（+0）
 
 
 ---

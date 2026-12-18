@@ -40,6 +40,18 @@
 > L18: - **开发 / 修脚本阶段（AI 辅助）**：当你要针对复杂网站（尤其是中文创作者后台）写或修自动化脚本时，让编码 Agent 查阅这里的 `GUIDE.md` 避坑手册和 `sites/` 定位器，直接复用 `core/dom
 > L33: 1. **`sites/` 站点避坑手册与定位器地图（三件套）**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wllzhang/WebsiteGPS 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3126625e9ca1` · [字段定义](../../DATASET.md)*

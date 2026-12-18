@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Strategic-Automation/dspy-compounding-engineering 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-15", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-15", "2026-12-18"]
     y-axis "stars" 74 --> 77
     line [76, 75, 75]
 ```
 
-2026-11-18 76 → 2026-12-17 75（-1）
+2026-11-19 76 → 2026-12-18 75（-1）
 
 
 ---

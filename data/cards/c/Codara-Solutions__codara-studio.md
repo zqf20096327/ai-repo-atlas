@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Codara-Solutions/codara-studio 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 70 --> 85
-    line [71, 84]
+    title "Codara-Solutions/codara-studio 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 69 --> 99
+    line [71, 84, 97]
 ```
 
-2026-12-16 71 → 2026-12-17 84（+13）
+2026-12-16 71 → 2026-12-18 97（+26）
 
 
 ---

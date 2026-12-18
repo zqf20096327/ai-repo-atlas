@@ -40,6 +40,18 @@
 > L3: **Una aplicación de escritorio que crea, prueba y publica el tracking de tu sitio en Google Tag Manager y GA4.**
 > L29: Pide en el chat lo que quieres medir, por ejemplo "mide los clics del botón Comprar en la portada". La app prepara 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "williamslml/gtm-tracking-agent 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `96a8c4412fe6` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L11: It lets an agent running in a cloud container work with your machine as a remote terminal:
 > L28: - **Direct Arena.ai integration:** the agent connects over a secure HTTPS tunnel and can write
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "foursecondfivefour/NerveForge 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bc43f61649ed` · [字段定义](../../DATASET.md)*

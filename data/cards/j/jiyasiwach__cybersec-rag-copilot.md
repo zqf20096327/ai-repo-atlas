@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jiyasiwach/cybersec-rag-copilot 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-17"]
+    title "jiyasiwach/cybersec-rag-copilot 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-12-17", "2026-12-18"]
     y-axis "stars" 7 --> 11
-    line [8, 10]
+    line [8, 10, 10]
 ```
 
-2026-10-28 8 → 2026-12-17 10（+2）
+2026-10-29 8 → 2026-12-18 10（+2）
 
 
 ---

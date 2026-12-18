@@ -46,12 +46,12 @@ Embervy 把 agent 的记忆、身份、排序上下文与逐字历史放在模�
 ```mermaid
 xychart-beta
     title "Embervy-ai/embervy 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-14", "2026-12-18"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
 ```
 
-2026-12-14 4 → 2026-12-17 4（+0）
+2026-12-14 4 → 2026-12-18 9（+5）
 
 
 ---

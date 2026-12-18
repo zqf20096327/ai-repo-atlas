@@ -42,13 +42,13 @@ Anthropic 发布的密码分析研究产物，包含三个独立组件：AES、H
 
 ```mermaid
 xychart-beta
-    title "anthropics/cryptography-research-demo 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-03", "2026-12-17"]
+    title "anthropics/cryptography-research-demo 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-03", "2026-12-17", "2026-12-18"]
     y-axis "stars" 73 --> 77
-    line [74, 75, 76]
+    line [74, 75, 76, 76]
 ```
 
-2026-11-18 74 → 2026-12-17 76（+2）
+2026-11-19 74 → 2026-12-18 76（+2）
 
 
 ---

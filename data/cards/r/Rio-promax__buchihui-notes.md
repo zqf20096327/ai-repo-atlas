@@ -42,6 +42,18 @@
 > L66: ### 04 · AI 溯源问答：忘了在哪看过？直接问你的知识库
 > L85: 1. **双击安装**：自带 Python 运行时、FFmpeg/FFprobe 与自包含 .NET 桌面运行环境，Windows 10 / 11（x64）无需预装任何开发环境；后续覆盖升级会完整保留本地笔记与配置。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rio-promax/buchihui-notes 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5b6a8a9aa99e` · [字段定义](../../DATASET.md)*

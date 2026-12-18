@@ -40,6 +40,18 @@
 > L4: Hugging Face Diffusers API to JavaScript,
 > L46: Use `DiffusionPipeline` to select a standard pipeline by
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/diffusers.js 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 57 --> 177
+    line [67, 167]
+```
+
+2026-12-17 67 → 2026-12-18 167（+100）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f363ed480f5d` · [字段定义](../../DATASET.md)*

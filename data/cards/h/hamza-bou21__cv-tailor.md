@@ -46,12 +46,12 @@ CV Tailor 读取主 CV（PDF 提取为 master_cv.yaml）与职位描述，产出
 ```mermaid
 xychart-beta
     title "hamza-bou21/cv-tailor 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-18 6 → 2026-12-17 6（+0）
+2026-11-19 6 → 2026-12-18 6（+0）
 
 
 ---

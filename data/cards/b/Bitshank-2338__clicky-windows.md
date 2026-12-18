@@ -2,9 +2,9 @@
 
 ⭐ 339 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Bitshank-2338/clicky-windows) · 个人维护
 
-**Windows 离屏屏 AI 学习助手：读屏、听问题、语音作答并指屏引导**
+**Windows 屏幕感知离线 AI 助手：提问即指点讲解**
 
-基于 Python 3.11+ 与 PyQt6 的桌面 AI 助手（farzaa/clicky 的 Windows 移植），常驻光标旁：按住快捷键提问，应用截屏交由视觉 LLM 解答，以光标飞行、白板标注、语音讲解逐步引导。支持 Ollama/LM Studio 本地运行，零 API key 即可使用（默认 qwen2.5vl:3b），也可接入 Claude/OpenAI/Gemini/GitHub Copilot。含语音唤醒、Tesseract OCR、逐应用记忆、SQLite 学习日志与 SM-2 间隔复习、课程录制、可扩展技能系统。
+farzaa/clicky 的 Windows 移植版，基于 Python 3.11+ 与 PyQt6 的桌面应用。按住 Ctrl+Win 语音提问，应用截取屏幕交给所选视觉 LLM，通过两级网格定位在屏幕上指点目标并配箭头/圆圈标注，TTS 语音回答；支持多 Provider 运行时切换（Claude/OpenAI/Copilot/Gemini/Ollama/LM Studio），离线路径用 Ollama 与本地 whisper.cpp/Faster-Whisper；另有按应用记忆、SQLite 知识日志与间隔复习、文档拖拽上下文、OCR 兜底、课程录制与白板标注。安装版为 Windows 10/11 64 位，源码运行需克隆并 pip 安装依赖。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 两阶段网格定位实现像素级指向，兼容任意视觉 LLM
-- 支持 Ollama/LM Studio 全离线运行，无需 API key
-- 多 Provider 运行时切换：Claude/OpenAI/Copilot/Gemini/本地
-- 本地知识日志 + SM-2 间隔复习与测验模式
+- 两级网格视觉定位：12×8 粗格 + 6×6 细格，兼容任意视觉 LLM
+- 多 Provider 运行时切换（托盘秒切）与自动优先级链
+- 本地 STT/TTS（whisper.cpp、Windows SAPI）实现 100% 离线运行
+- Per-app 记忆、知识日志与固定间隔复习、课程 MP4+转录录制
 
 ## 适用场景
 
-- 学习新软件时让助手指屏并逐步讲解操作
-- 完全离线环境下用本地模型获得屏幕问答
-- 整理学习内容并通过间隔复习巩固知识点
+- 学新软件时对屏幕提问，让助手指点按钮并分步讲解
+- 完全离线环境（本地 Ollama + whisper.cpp）使用语音助手
+- 跨多个文档拖拽提问、按应用保留对话上下文
+- 录制带语音讲解的课程视频并生成文字转录
 
 ## 场景标签
 
-`AI 助手` `语音识别` `语音 Agent` `OCR` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L16: Clicky is a little AI buddy that **lives next to your cursor**. Hold a hotkey, ask it something about your screen, 
+> L8: Clicky is a Windows port of farzaa/clicky (originally macOS/SwiftUI). Built with **Python 3.11+ and PyQt6**, runs fu
 > L20: Works **100% offline** with Ollama or LM Studio, or plug in your Claude / OpenAI / Gemini / GitHub Copilot key for 
-> L74: |**Ollama** (local)|Run `ollama serve` — free, always available|
+> L16: Clicky is a little AI buddy that **lives next to your cursor**. Hold a hotkey, ask it something about your screen, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Bitshank-2338/clicky-windows 星数(近 16 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 313 --> 341
-    line [315, 316, 317, 322, 323, 325, 327, 328, 330, 331, 332, 333, 334, 336, 338, 339]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 314 --> 341
+    line [316, 317, 322, 323, 325, 327, 328, 330, 331, 332, 333, 334, 336, 338, 339, 339]
 ```
 
-2026-11-18 315 → 2026-12-17 339（+24）
+2026-11-19 316 → 2026-12-18 339（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `571e67eb2298` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `db047f3d40a5` · [字段定义](../../DATASET.md)*

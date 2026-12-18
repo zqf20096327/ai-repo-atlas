@@ -44,13 +44,13 @@ MintFlow 是一个 Python 包，基于流匹配与图神经网络，从空间转
 
 ```mermaid
 xychart-beta
-    title "Lotfollahi-lab/mintflow 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "Lotfollahi-lab/mintflow 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-11-18 29 → 2026-12-17 30（+1）
+2026-11-19 30 → 2026-12-18 30（+0）
 
 
 ---

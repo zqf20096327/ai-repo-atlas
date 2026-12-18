@@ -2,9 +2,9 @@
 
 ⭐ 255 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Khalidabdi1/design-ai) · 个人维护
 
-**面向 AI 编码代理的 DESIGN.md 设计系统文件库**
+**AI 编码 agent 用的 DESIGN.md 设计系统文件库**
 
-从公开网站提取的 DESIGN.md 文件策展库，覆盖 Apple、Stripe、Figma、Netflix 等 300 余个品牌，按社交、创作、商业、开发工具、金融、AI、企业基础设施等类别组织。每份文件采用统一 9 段格式（视觉主题、色彩语义、排版、组件样式、布局、阴影层级、Do's 与 Don'ts、响应式行为、Agent 提示指南），供 AI 编码/设计代理读取以生成贴近目标设计系统的 UI。使用方式为从 design-md/ 目录复制文件到项目根目录，并在提示中让代理以该文件为设计依据；仓库另含 llms.txt 供 AI 解析，采用 MIT 许可。
+从真实公开网站提取的可复用 DESIGN.md 文件集合，覆盖多个品类的知名网站与品牌，每份文件按 9 节固定格式描述视觉主题、颜色语义、排版、组件、布局、响应式行为及 agent 提示指南。使用方式为选取品牌文件复制到项目根目录，让 AI 编码或设计 agent 依据该文件生成 UI。附带 llms.txt 供 AI 解析摘要，MIT 许可，通过 GitHub issue 请求新增品牌。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 300+ 品牌的 DESIGN.md 文件，按 10 余个类别组织
-- 每份文件统一 9 段结构，含 Agent Prompt Guide 提示片段
-- 提供 llms.txt 机器可读项目摘要
-- 通过 GitHub issue 可申请新增公司/网站条目
+- 每份 DESIGN.md 采用统一的 9 节结构（主题/颜色/排版/组件/布局/层次/约束/响应式/提示指南）
+- 覆盖社交、电商、金融、开发者工具、AI 等多个品类品牌的设计系统文件
+- 附带 llms.txt 机器可读摘要，便于 AI 检索解析
 
 ## 适用场景
 
-- 让 AI 编码代理按已知品牌的设计系统生成前端
-- 收集结构化的网站设计系统参考用于研究
-- 团队以 DESIGN.md 作为可移植的 AI 设计契约做实验
+- 用 AI 编码 agent 生成前端时提供具体视觉系统参考
+- 以熟悉品牌风格快速搭建原型界面
+- 以结构化 markdown 格式研究公开设计系统
 
 ## 场景标签
 
@@ -38,21 +37,21 @@
 ## 证据(README 行号)
 
 > L5: This repository is a curated library of `DESIGN.md` files extracted from real public websites so AI agents can gener
-> L21: `Design AI Systems` is a searchable collection of reusable `DESIGN.md` files for popular websites and product brand
-> L35: `DESIGN.md` is a plain-text design system document that AI agents can read to generate consistent UI. It is lightwe
+> L59: Every file follows a consistent 9-section format:
+> L450: - developers using AI coding agents to generate frontends
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Khalidabdi1/design-ai 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-30", "2026-12-05", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-30", "2026-12-05", "2026-12-18"]
     y-axis "stars" 252 --> 256
     line [253, 254, 255, 255]
 ```
 
-2026-11-18 253 → 2026-12-17 255（+2）
+2026-11-19 253 → 2026-12-18 255（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `061a47837887` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a647533503a9` · [字段定义](../../DATASET.md)*

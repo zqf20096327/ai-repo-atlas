@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/typo3-extension-upgrade-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-17"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-05", "2026-12-18"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-05 13 → 2026-12-17 13（+0）
+2026-12-05 13 → 2026-12-18 14（+1）
 
 
 ---

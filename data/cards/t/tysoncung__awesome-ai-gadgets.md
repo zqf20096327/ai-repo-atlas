@@ -40,6 +40,18 @@
 > L3: > A curated list of AI-powered gadgets, devices, and hardware for consumers, developers, and makers.
 > L16: ## Consumer AI Devices
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tysoncung/awesome-ai-gadgets 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-17 10 → 2026-12-18 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c084d8a18144` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L10: **Unified AI Subscription & API Quota Monitor** — a lightweight, privacy-first, cross-platform desktop app for Wind
 > L12: Track rolling 5-hour and weekly subscription windows, coding plans, and pay-as-you-go API credit balances across 14
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "canyrtcn/QuotaDeck 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `07c0b0726bcc` · [字段定义](../../DATASET.md)*

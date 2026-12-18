@@ -40,6 +40,18 @@
 > L3:  Pick up where you left off. Study ML with a course map, a lecture player, Jupyter labs, and progress that lives on 
 > L49: - **Four course libraries.** Machine Learning Specialization, Deep Learning Specialization, MIT 6.S191, and both fa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sickboydroid/mlp-study 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `82e0dc6f0804` · [字段定义](../../DATASET.md)*

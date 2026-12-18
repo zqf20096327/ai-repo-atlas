@@ -4,7 +4,7 @@
 
 **面向 MIR 与音乐 AI 研究者的多乐器 MIDI 数据集与资源目录**
 
-仓库提供自有的规范化多乐器 MIDI 数据集（Tegridy MIDI Dataset、Tegridy Piano、Tegridy Piano-Violin、Tegridy Children Songs 等，采用 CC BY-NC-SA 许可），同时作为中心目录汇总链接外部数据集（如 Discover 超 674 万 MIDI、Godzilla 超 580 万 MIDI、MAESTRO、GiantMIDI、LAKH 等）、软件工具（FluidSynth、MIDI 编辑器）、soundfont 以及音频转 MIDI、MIDI 描述、生成等在线与 Colab 工具。安装方式为 git clone 克隆仓库。
+仓库提供多个原始、归一化的 MIDI 数据集（Tegridy MIDI Dataset、Tegridy Piano、Tegridy Children Songs 等），以 CC BY-NC-SA 许可发布，通过 git clone 获取。同时作为中心目录收录并链接大量外部数据集（Discover、Godzilla、MAESTRO、GiantMIDI、Groove 等）、软件工具、soundfont 以及 Colab 在线工具，覆盖 audio-to-MIDI 转录、MIDI 标注、生成等任务。自身核心内容是数据集与资源清单。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 自有规范化多乐器 MIDI 数据集，CC BY-NC-SA 许可
-- 汇总链接数百万级外部 MIDI 数据集与元数据说明
-- 附带软件工具、soundfont 与音频转 MIDI、生成等 AI 工具目录
+- 提供多个原创、归一化的多乐器 MIDI 数据集（CC BY-NC-SA）
+- 编目外部大规模语料：Discover（674 万+）、Godzilla（580 万+）
+- 链接 MAESTRO、GiantMIDI、Groove 等专业研究数据集
+- 汇集 MIDI 编辑软件、soundfont 与 Colab 音乐 AI 工具
 
 ## 适用场景
 
-- 为符号音乐生成模型下载训练用 MIDI 语料
-- MIR 研究中查找带对齐标注的钢琴数据集
-- 寻找音频转 MIDI、MIDI 描述等处理工具
+- 为符号音乐 AI 模型训练查找合适的 MIDI 数据集
+- 音乐信息检索研究中的大规模语料来源
+- 查找 audio-to-MIDI 转录或 MIDI 标注工具
 
 ## 场景标签
 
@@ -37,20 +38,20 @@
 ## 证据(README 行号)
 
 > L3: ## Ultimate Multi-Instrumental MIDI Dataset for MIR and Music AI purposes
-> L17: > The Tegridy MIDI Dataset is a comprehensive, multi-instrumental symbolic music resource specifically designed for
+> L23: > The Tegridy MIDI Dataset is a comprehensive, multi-instrumental symbolic music resource specifically designed for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "asigalov61/Tegridy-MIDI-Dataset 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17"]
-    y-axis "stars" 301 --> 308
-    line [302, 303, 304, 305, 306, 307, 307]
+    title "asigalov61/Tegridy-MIDI-Dataset 星数(近 6 点)"
+    x-axis ["2026-11-19", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18"]
+    y-axis "stars" 302 --> 309
+    line [303, 304, 305, 306, 307, 308]
 ```
 
-2026-11-18 302 → 2026-12-17 307（+5）
+2026-11-19 303 → 2026-12-18 308（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a9728564598a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `da022552594b` · [字段定义](../../DATASET.md)*

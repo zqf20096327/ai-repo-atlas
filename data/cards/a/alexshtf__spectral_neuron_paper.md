@@ -45,12 +45,12 @@ arXiv 论文 Spectral Neuron 的配套实验仓库：实现 x↦λₖ(A₀+x₁A
 ```mermaid
 xychart-beta
     title "alexshtf/spectral_neuron_paper 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-18 23 → 2026-12-17 23（+0）
+2026-11-19 23 → 2026-12-18 23（+0）
 
 
 ---

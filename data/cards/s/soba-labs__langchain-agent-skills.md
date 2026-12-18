@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "soba-labs/langchain-agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-17"]
+    title "soba-labs/langchain-agent-skills 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-17", "2026-12-18"]
     y-axis "stars" 105 --> 109
-    line [106, 107, 108]
+    line [106, 107, 108, 108]
 ```
 
-2026-11-18 106 → 2026-12-17 108（+2）
+2026-11-19 106 → 2026-12-18 108（+2）
 
 
 ---

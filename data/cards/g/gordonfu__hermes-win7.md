@@ -46,12 +46,12 @@ Hermes Agent（NousResearch，MIT 许可）的非官方便携移植版，面向�
 ```mermaid
 xychart-beta
     title "gordonfu/hermes-win7 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-17"]
+    x-axis ["2026-12-10", "2026-12-18"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-10 5 → 2026-12-17 5（+0）
+2026-12-10 5 → 2026-12-18 5（+0）
 
 
 ---

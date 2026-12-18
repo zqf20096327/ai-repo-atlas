@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeremiebergel/context-manager-intelligence 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-23", "2026-12-10", "2026-12-15", "2026-12-17"]
+    title "jeremiebergel/context-manager-intelligence 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-11-23", "2026-12-10", "2026-12-15", "2026-12-18"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 10, 11, 12, 12]
+    line [11, 10, 11, 12, 12]
 ```
 
-2026-11-18 10 → 2026-12-17 12（+2）
+2026-11-19 11 → 2026-12-18 12（+1）
 
 
 ---

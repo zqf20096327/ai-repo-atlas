@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 20 --> 25
-    line [21, 24]
+    title "lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 18 --> 54
+    line [21, 24, 51]
 ```
 
-2026-12-16 21 → 2026-12-17 24（+3）
+2026-12-16 21 → 2026-12-18 51（+30）
 
 
 ---

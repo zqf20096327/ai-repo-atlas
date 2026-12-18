@@ -45,12 +45,12 @@ Martin Doff-Sotta 维护的研究代码，实现基于学习的非线性鲁棒 t
 ```mermaid
 xychart-beta
     title "martindoffsotta/DC-NN-MPC 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-18 12 → 2026-12-17 12（+0）
+2026-11-19 12 → 2026-12-18 12（+0）
 
 
 ---

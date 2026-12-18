@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "L-Trunks/ai-film-skills 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "L-Trunks/ai-film-skills 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-18 31 → 2026-12-17 32（+1）
+2026-11-19 32 → 2026-12-18 32（+0）
 
 
 ---

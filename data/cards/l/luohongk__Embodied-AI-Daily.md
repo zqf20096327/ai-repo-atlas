@@ -2,9 +2,9 @@
 
 ⭐ 528 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
 
-**每日自动收录具身智能相关 arXiv 论文的清单**
+**研究者每日聚合 arXiv 具身智能相关论文的清单**
 
-该仓库按预设关键词自动抓取 arXiv 上 VLN、VLA、World Model、SLAM、Gaussian Splatting、非线性优化等主题的论文，每日更新，issue 区发布最新 10 篇。README 按关键词分节展示论文（每关键词最多 20 篇），完整列表（每关键词最多 80 篇）存放在 papers/ 目录；提供 Web 页面访问，可通过 Watch 订阅每日邮件通知。论文附 AI 深度总结，该功能调用付费的 DeepSeek API 生成，作者通过赞助码募集 API 与服务器开销。项目借鉴了 Research-Paper-Skills 的总结 prompt 结构与 cv-arxiv-daily 的自动抓取工作流。
+该仓库按预设关键词（VLN、VLA、SLAM、3D、World Model 等）自动抓取 arXiv 最新论文，每日更新；README 各分区对应单个关键词（每个最多 20 篇），完整列表（每个最多 80 篇）存于 papers/ 目录，最新 10 篇发布在 issue 区，另有网页版站点。每篇论文附 AI 深度总结，该功能调用 DeepSeek API（付费），维护者通过赞助二维码募集服务器与 API 开销。面向关注具身智能方向的论文追踪需求。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按关键词自动抓取 arXiv 论文，每日更新
-- README 分节展示 + papers/ 目录存完整列表
-- 论文 AI 深度总结基于 DeepSeek API 生成
-- 支持 Web 页面访问与 Watch 邮件订阅
+- 按关键词自动抓取 arXiv 论文并每日更新
+- README 分区每关键词最多 20 篇，papers/ 目录存完整 80 篇
+- 每篇论文附调用 DeepSeek API 生成的中文 AI 深度总结
+- Watch 仓库可获取每日邮件通知
 
 ## 适用场景
 
-- 每天追踪 VLN/VLA/SLAM 等方向的新论文
-- 通过邮件订阅获取每日具身智能论文更新
-- 阅读论文的中文 AI 深度总结
+- 每日跟踪具身智能方向的最新 arXiv 论文
+- 阅读论文的中文 AI 结构化总结以快速筛选
+- 通过邮件订阅获取每日更新提醒
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L3: _Automatically fetches the latest arXiv papers on **VLN · VLA · SLAM · 3D · Embodied AI**_
 > L29: This project automatically fetches the latest papers from **arXiv** based on predefined keywords.
-> L31: - The full list (up to **80 per keyword**) is available in the `papers/` directory.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "luohongk/Embodied-AI-Daily 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 506 --> 526
-    line [507, 509, 510, 512, 513, 516, 518, 519, 520, 522, 525, 525]
+    title "luohongk/Embodied-AI-Daily 星数(近 11 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 508 --> 529
+    line [509, 510, 512, 513, 516, 518, 519, 520, 522, 525, 528]
 ```
 
-2026-11-18 507 → 2026-12-17 525（+18）
+2026-11-19 509 → 2026-12-18 528（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `13940f3848b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `56be6cd1802b` · [字段定义](../../DATASET.md)*

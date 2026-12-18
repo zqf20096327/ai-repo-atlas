@@ -41,6 +41,18 @@ Piwork 将 AI 生成应用后的运行、集成、修改与分享整合到一个
 > L47: A **Work** is a self-contained AI workspace connecting three things:
 > L49: - **Harness** — The AI agent runtime, built on Pi Agent SDK and extensible through Skills and Pi Packages.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pphboy/piwork 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 57 --> 62
+    line [58, 61]
+```
+
+2026-12-17 58 → 2026-12-18 61（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0478212411b7` · [字段定义](../../DATASET.md)*

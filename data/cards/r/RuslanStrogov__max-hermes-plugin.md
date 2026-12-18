@@ -41,6 +41,18 @@
 > L12:  Подключает мессенджер MAX через Bot API — полная интеграция с AI-агентом
 > L207: 4. Остальные сообщения передаются в Hermes Agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RuslanStrogov/max-hermes-plugin 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8e427408c677` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lmy0830-commits/Safety-ai-helper 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
-    y-axis "stars" 53 --> 60
-    line [54, 59]
+    title "lmy0830-commits/Safety-ai-helper 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 53 --> 62
+    line [54, 59, 61]
 ```
 
-2026-12-13 54 → 2026-12-17 59（+5）
+2026-12-13 54 → 2026-12-18 61（+7）
 
 
 ---

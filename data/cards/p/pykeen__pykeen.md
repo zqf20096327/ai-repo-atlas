@@ -2,9 +2,9 @@
 
 ⭐ 2,057 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pykeen/pykeen) · [官网](https://pykeen.readthedocs.io/en/stable/) · 组织维护
 
-**知识图谱嵌入模型的训练与评测 Python 库**
+**面向研究者训练与评估知识图谱嵌入模型的 Python 库**
 
-PyKEEN 是用于训练和评测知识图谱嵌入模型（支持多模态信息）的 Python 包，面向知识图谱补全与链接预测研究。内置 37 个数据集（另含 5 个归纳式数据集）、40 个模型、34 种交互函数与 22 种表示方法，统一 API 可互换。提供 pipeline 高级入口，默认使用 sLCWA 训练方式与基于排名的评测；集成 Optuna 超参优化与 PyTorch Lightning。要求 Python 3.11+，经 PyPI 安装。
+PyKEEN 是用于训练和评估知识图谱嵌入模型的 Python 包，支持多模态信息融合。内置 37 个数据集、5 个归纳式数据集、22 种表示、34 种交互函数与 40 种模型，通过 pipeline 函数提供高层入口，默认采用 sLCWA 训练与基于排名的评估。各模型、训练循环、TriplesFactory 遵循统一 API，可扩展替换；需 Python 3.11+，可从 PyPI 或 GitHub 源码安装，文档含自定义数据集与链接预测教程。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ PyKEEN 是用于训练和评测知识图谱嵌入模型（支持多模态信息�
 
 ## 能力要点
 
-- 内置 37 个数据集与 40 个知识图谱嵌入模型
-- pipeline() 高级入口统一训练、评测与结果管理
-- 22 种节点表示方法（含 NodePiece、R-GCN、文本/视觉编码）
-- 集成 Optuna 超参优化与 PyTorch Lightning
+- 内置 37 个数据集与 5 个归纳式数据集
+- 实现 40 种模型与 34 种交互函数
+- pipeline 函数提供训练与评估的高层入口
+- 模型、训练循环、TriplesFactory 遵循统一可替换 API
 
 ## 适用场景
 
-- 在标准数据集上训练 TransE/ComplEx 等链接预测模型
-- 用统一 API 对比多种知识图谱嵌入方法
-- 使用自带数据集（含生物医学 KG）做知识图谱补全实验
+- 在标准 KG 数据集上训练 TransE 等嵌入模型并做链接预测评估
+- 用自带数据加载自定义三元组数据集做知识图谱补全实验
+- 对比不同交互函数/表示方法在链接预测任务上的表现
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`知识图谱` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L32:  PyKEEN ( P ython K nowl E dge E mbeddi N gs) is a Python package designed to
-> L68: The following example shows how to train and evaluate the TransE
+> L33:  train and evaluate knowledge graph embedding models (incorporating multi-modal information).
+> L234: The following 40 models are implemented by PyKEEN.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pykeen/pykeen 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-17"]
-    y-axis "stars" 2048 --> 2057
-    line [2050, 2049, 2051, 2053, 2054, 2055, 2056, 2055, 2055]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-18"]
+    y-axis "stars" 2048 --> 2058
+    line [2050, 2049, 2051, 2053, 2054, 2055, 2056, 2055, 2057]
 ```
 
-2026-11-18 2,050 → 2026-12-17 2,055（+5）
+2026-11-19 2,050 → 2026-12-18 2,057（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b0b12da56996` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e48322aa0028` · [字段定义](../../DATASET.md)*

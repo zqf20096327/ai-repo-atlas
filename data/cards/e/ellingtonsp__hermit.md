@@ -45,13 +45,13 @@ Hermit 是 Hermes Agent 的原生客户端，覆盖 iPhone、iPad 与 Mac（Mac 
 
 ```mermaid
 xychart-beta
-    title "ellingtonsp/hermit 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 5 --> 10
-    line [6, 9]
+    title "ellingtonsp/hermit 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 11
+    line [6, 9, 10]
 ```
 
-2026-12-16 6 → 2026-12-17 9（+3）
+2026-12-16 6 → 2026-12-18 10（+4）
 
 
 ---

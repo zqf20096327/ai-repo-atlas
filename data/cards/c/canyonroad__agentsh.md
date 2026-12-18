@@ -2,9 +2,9 @@
 
 ⭐ 418 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/canyonroad/agentsh) · [官网](https://www.agentsh.org) · 个人维护
 
-**面向 AI agent 的策略强制执行 shell 网关与审计层**
+**为 AI agent 提供策略强制的 shell 执行网关与审计**
 
-agentsh 是运行在 agent/工具之下的执行层安全网关：拦截文件、网络、进程、信号及子进程树的操作，按策略做出 allow/deny/approve/redirect/audit/soft_delete 决策，并输出结构化审计事件。提供内嵌 PostgreSQL 代理做 SQL 语句级策略、HTTP 服务出站路由、MCP 安全（工具白名单、rug pull 检测、限流）、环境变量策略与人工审批（TOTP/WebAuthn/API）。Linux 全量强制，macOS ESF+NE 处于 Alpha，Windows 推荐 WSL2。安装提供 Homebrew cask、.deb/.rpm/.apk 包、源码编译与 Docker 镜像示例。
+agentsh 是面向 AI agent 的执行层安全网关：拦截 agent 命令及其子进程树的文件、网络、进程、信号与 LLM API 活动，按声明的策略执行 allow/deny/approve/redirect 等决策，并输出结构化审计事件。核心机制包括 shell shim 劫持、seccomp/Landlock/FUSE/eBPF 等内核原语探测（agentsh detect）、PostgreSQL 代理与 MCP 工具白名单/限流。策略以 YAML 规则定义，支持 OIDC/API key 认证与 TOTP/WebAuthn 人工审批。Linux 提供完整强制执行，macOS 原生强制处于 Alpha，Windows 目前仅 WSL2 模式可用于生产。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ agentsh 是运行在 agent/工具之下的执行层安全网关：拦截文件�
 
 ## 能力要点
 
-- 对文件/网络/进程/信号及子进程树的逐操作策略决策与审计事件
-- redirect 决策：拦截后替换命令并把写入重定向回工作区
-- 内嵌 PostgreSQL 代理做 SQL 语句分类与策略，HTTP 服务出站管控
-- MCP 安全：工具白名单、版本固定检测、跨服务器数据外传检测
+- 拦截子进程树的文件/网络/进程/信号活动并生成结构化审计事件
+- redirect 决策可将错误命令替换为引导路径而非仅拒绝
+- agentsh detect 探测宿主内核强制原语并生成适配配置
+- MCP 工具白名单、版本钉扎（rug pull 检测）与跨服务器数据外泄检测
 
 ## 适用场景
 
-- 让 agent 的每条命令及子进程在策略与审计之下执行
-- 对 agent 的数据库与 HTTP API 调用做语句级/路径级管控
-- 需要人工审批（TOTP/WebAuthn）的高风险操作场景
+- 让 coding agent 通过 agentsh exec 运行 shell 命令并保留完整审计
+- 在容器/CI 中以 sidecar 方式为构建测试流程加策略与审批
+- 限制 agent 对数据库与外部 HTTP API 的访问范围
+- 对 MCP 工具调用做白名单、限流与数据外泄检测
 
 ## 场景标签
 
@@ -37,6 +38,7 @@ agentsh 是运行在 agent/工具之下的执行层安全网关：拦截文件�
 
 ## 证据(README 行号)
 
+> L7: **Secure, policy-enforced execution gateway for AI agents.**
 > L9: agentsh sits *under* your agent/tooling—intercepting **file**, **network**, **process**, and **signal** activity (in
 > L15: - **Drop-in shell/exec endpoint** that turns every command (and its subprocesses) into auditable events.
 
@@ -45,13 +47,13 @@ agentsh 是运行在 agent/工具之下的执行层安全网关：拦截文件�
 ```mermaid
 xychart-beta
     title "canyonroad/agentsh 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18"]
     y-axis "stars" 410 --> 419
     line [411, 412, 411, 412, 413, 414, 413, 414, 415, 416, 418, 418]
 ```
 
-2026-11-18 411 → 2026-12-17 418（+7）
+2026-11-19 411 → 2026-12-18 418（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `12cb5adffc37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `728030049f83` · [字段定义](../../DATASET.md)*

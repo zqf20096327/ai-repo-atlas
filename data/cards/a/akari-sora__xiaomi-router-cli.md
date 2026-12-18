@@ -41,6 +41,18 @@
 > L13: `xiaomi-router` is a zero-dependency Python CLI (standard library only, Python 3.8+) and stdio MCP server for Xiaom
 > L25: Paste this into Claude Code, Codex, Cursor, Gemini CLI or any tool-using agent, on a machine on the router's LAN:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akari-sora/xiaomi-router-cli 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-17 6 → 2026-12-18 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1b3ea844e702` · [字段定义](../../DATASET.md)*

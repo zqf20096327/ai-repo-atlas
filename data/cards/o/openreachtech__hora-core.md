@@ -46,12 +46,12 @@ Hora Kit 的核心模块包，承载 skills 与 agents 两种定义文件，通�
 ```mermaid
 xychart-beta
     title "openreachtech/hora-core 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-18 56 → 2026-12-17 56（+0）
+2026-11-19 56 → 2026-12-18 56（+0）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phibrowser/phibrowser-win 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-12-16", "2026-12-18"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-12-16 73 → 2026-12-17 73（+0）
+2026-12-16 73 → 2026-12-18 74（+1）
 
 
 ---

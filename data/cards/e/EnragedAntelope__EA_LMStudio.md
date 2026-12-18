@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EnragedAntelope/EA_LMStudio 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-06", "2026-12-17"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    title "EnragedAntelope/EA_LMStudio 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-06", "2026-12-18"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-11-18 25 → 2026-12-17 27（+2）
+2026-11-19 26 → 2026-12-18 27（+1）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cryndal-software/cryndal-browser 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-17"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-12", "2026-12-18"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-12 4 → 2026-12-17 4（+0）
+2026-12-12 4 → 2026-12-18 6（+2）
 
 
 ---

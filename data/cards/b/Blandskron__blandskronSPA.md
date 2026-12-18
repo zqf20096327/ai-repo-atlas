@@ -41,6 +41,18 @@ BLANDSKRON SpA 的商业官网，基于 Django 6.0 与 Python 3.13 构建，采�
 > L5: Construido con **Django 6.0** y **Python 3.13**, diseñado bajo una arquitectura **Agent-First & Human-Friendly**: do
 > L23: - **Portada corporativa (`/`):** hero con diagrama de arquitectura *Agente + RAG*, 8 líneas de solución, pilares y 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Blandskron/blandskronSPA 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-17 4 → 2026-12-18 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `06b31552d2fb` · [字段定义](../../DATASET.md)*

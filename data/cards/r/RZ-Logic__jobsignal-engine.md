@@ -41,6 +41,18 @@
 > L105: |**Bring your own AI**|GPT-5 mini, Gemma 4 (free), LM Studio, Ollama, OpenRouter — one credential swap|✅|
 > L190: |Orchestration|n8n (self-hosted, Cloud, or Desktop)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RZ-Logic/jobsignal-engine 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-17 10 → 2026-12-18 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `920e4fc392e0` · [字段定义](../../DATASET.md)*

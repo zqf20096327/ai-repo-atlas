@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Manishkatel/Digital-Twin-LoRA 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "Manishkatel/Digital-Twin-LoRA 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 12
+    line [4, 6, 11]
 ```
 
-2026-12-16 4 → 2026-12-17 6（+2）
+2026-12-16 4 → 2026-12-18 11（+7）
 
 
 ---

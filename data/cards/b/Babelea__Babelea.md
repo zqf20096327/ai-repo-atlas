@@ -41,6 +41,18 @@ Babelea 是以 Rust 编写的知识检索系统，自称面向 LLM agent 的下�
 > L24: - Native integration with harnesses: CLI, MCP, Rust library, Hermes Agent, Claude Code, Codex, T3 code, and more
 > L31: cargo install babelea   # CLI / MCP server
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Babelea/Babelea 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-17 6 → 2026-12-18 8（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a67330d904b3` · [字段定义](../../DATASET.md)*

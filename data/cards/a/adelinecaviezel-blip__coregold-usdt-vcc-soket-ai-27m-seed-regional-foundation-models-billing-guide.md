@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 0 --> 39
-    line [3, 11, 33, 36]
+    title "adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 0 --> 69
+    line [3, 11, 33, 36, 63]
 ```
 
-2026-12-13 3 → 2026-12-17 36（+33）
+2026-12-13 3 → 2026-12-18 63（+60）
 
 
 ---

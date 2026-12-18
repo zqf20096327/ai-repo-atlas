@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucifertrj/xqcstack 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 17 --> 21
-    line [18, 20]
+    title "lucifertrj/xqcstack 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 17 --> 30
+    line [18, 20, 29]
 ```
 
-2026-12-16 18 → 2026-12-17 20（+2）
+2026-12-16 18 → 2026-12-18 29（+11）
 
 
 ---

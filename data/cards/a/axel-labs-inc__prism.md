@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "axel-labs-inc/prism 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 7 --> 11
-    line [8, 10]
+    title "axel-labs-inc/prism 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 7 --> 12
+    line [8, 10, 11]
 ```
 
-2026-12-16 8 → 2026-12-17 10（+2）
+2026-12-16 8 → 2026-12-18 11（+3）
 
 
 ---

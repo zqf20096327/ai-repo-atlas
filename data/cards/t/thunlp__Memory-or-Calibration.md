@@ -41,6 +41,18 @@
 > L60: `scripts/reproduce.sh` recomputes all four cells directly from the per-sample files. Don't compare absolute NLLs ac
 > L84:   audit/          NLL scoring, five-arm construction, decomposition
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thunlp/Memory-or-Calibration 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-17 7 → 2026-12-18 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8f653f249fda` · [字段定义](../../DATASET.md)*

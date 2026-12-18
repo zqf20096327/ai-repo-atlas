@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ziui1008/agent-edge-bridge 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
-    y-axis "stars" 6 --> 10
-    line [7, 9]
+    title "ziui1008/agent-edge-bridge 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-12-13 7 → 2026-12-17 9（+2）
+2026-12-13 7 → 2026-12-18 10（+3）
 
 
 ---

@@ -45,13 +45,13 @@ Engine 是 Darkroom Engineering 团队的编码代理配置包：通过安装器
 
 ```mermaid
 xychart-beta
-    title "darkroomengineering/engine 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-17"]
+    title "darkroomengineering/engine 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-18"]
     y-axis "stars" 56 --> 59
-    line [58, 57]
+    line [58, 57, 58]
 ```
 
-2026-12-13 58 → 2026-12-17 57（-1）
+2026-12-13 58 → 2026-12-18 58（+0）
 
 
 ---

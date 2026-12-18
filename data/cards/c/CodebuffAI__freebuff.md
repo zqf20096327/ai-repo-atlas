@@ -45,13 +45,13 @@ Freebuff 提供多个入口使用 AI 编码 Agent：桌面应用（macOS/Windows
 
 ```mermaid
 xychart-beta
-    title "CodebuffAI/freebuff 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 14716 --> 14745
-    line [14718, 14743]
+    title "CodebuffAI/freebuff 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 14709 --> 14818
+    line [14718, 14743, 14809]
 ```
 
-2026-12-16 14,718 → 2026-12-17 14,743（+25）
+2026-12-16 14,718 → 2026-12-18 14,809（+91）
 
 
 ---

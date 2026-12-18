@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LeoTheAIDev/Altiverse 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-17"]
-    y-axis "stars" 24 --> 28
-    line [25, 27, 27]
+    title "LeoTheAIDev/Altiverse 星数(近 2 点)"
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-18 25 → 2026-12-17 27（+2）
+2026-11-19 27 → 2026-12-18 27（+0）
 
 
 ---

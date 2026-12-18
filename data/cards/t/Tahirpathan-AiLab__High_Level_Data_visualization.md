@@ -45,12 +45,12 @@ Python 脚本集合，处理 MetaMotion 可穿戴设备的加速度计与陀螺�
 ```mermaid
 xychart-beta
     title "Tahirpathan-AiLab/High_Level_Data_visualization 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-18 24 → 2026-12-17 24（+0）
+2026-11-19 24 → 2026-12-18 25（+1）
 
 
 ---

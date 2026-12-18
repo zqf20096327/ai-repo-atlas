@@ -46,12 +46,12 @@ pnpm workspaces + Turborepo 的 monorepo GitHub 模板，用 Next.js 16 Web 应�
 ```mermaid
 xychart-beta
     title "jamesjlundin/full-stack-web-and-mobile-template 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-18 35 → 2026-12-17 35（+0）
+2026-11-19 35 → 2026-12-18 35（+0）
 
 
 ---

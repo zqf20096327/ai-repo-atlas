@@ -42,6 +42,18 @@
 > L132: `PromotionGate` is a set of rules a model must satisfy before it reaches production
 > L174: **No runtime dependencies.** Everything is JDK built-ins. A control plane that is itself a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caelangleason-spec/Privacy-Preserving-Control-Plane 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-17 9 → 2026-12-18 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `692858a46674` · [字段定义](../../DATASET.md)*

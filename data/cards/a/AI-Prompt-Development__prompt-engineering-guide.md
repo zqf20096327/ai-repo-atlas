@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AI-Prompt-Development/prompt-engineering-guide 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17"]
+    title "AI-Prompt-Development/prompt-engineering-guide 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 10 --> 24
-    line [11, 12, 13, 15, 23]
+    line [11, 12, 13, 15, 23, 23]
 ```
 
-2026-12-04 11 → 2026-12-17 23（+12）
+2026-12-04 11 → 2026-12-18 23（+12）
 
 
 ---

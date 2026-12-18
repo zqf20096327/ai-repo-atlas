@@ -41,6 +41,18 @@
 > L15: This **browser example** uses SkydiveKit’s Rust planner with DeepSeek Flash to locate controls in Squoosh. The mode
 > L99: OpenAI's launch post describes continuous desktop video, streaming voice, in-flight steering and real-time safeguar
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weishuyue/SkydiveKit 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 24 --> 44
+    line [25, 43]
+```
+
+2026-12-17 25 → 2026-12-18 43（+18）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6b4f764fe22d` · [字段定义](../../DATASET.md)*

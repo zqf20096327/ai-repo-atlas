@@ -2,9 +2,9 @@
 
 ⭐ 1,356 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ShinMegamiBoson/lookatmyquant) · [官网](https://lookatmyquant.com) · 个人维护
 
-**量化编译器与 Apple Silicon/CUDA/iOS 本地 LLM 运行时**
+**为 Apple Silicon 与 NVIDIA GPU 压缩并运行大模型的量化编译器与运行时**
 
-LookAtMyQuant 提供一个面向低比特量化的编译器，以 KL 散度衡量压缩每块权重的输出损伤并按字节预算分配码本，同时提供 MLX（Apple Silicon）、CUDA（NVIDIA）与 Swift（iOS/macOS）三套运行时。README 给出 DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Inkling-2-Mini 三组已发布模型的量化档位表、内存/磁盘占用与速度/评测数据，支持磁盘流式读取专家与 n-gram 表、投机解码与 4 档视觉编码器。以 Python 包形式安装（pip install -e），模型检查点发布在 Hugging Face，MIT 许可。
+提供量化编译器与多平台推理运行时：按 KL 散度衡量每段权重的压缩损失，在尺寸预算内选择编码，支持 MLX、CUDA 与 Swift/iOS 目标。发布 DeepSeek、Qwen、Inkling 等模型的多个量化档位表，含磁盘流式专家、 speculative decoding 与视觉编码器的多精度变体；服务器暴露 /v1/models 与 /v1/chat/completions 接口，通过 pip 从源码安装，代码采用 MIT 许可。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ LookAtMyQuant 提供一个面向低比特量化的编译器，以 KL 散度衡�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 KL 散度最小化的量化编译器与三阶段字节分配器
-- MLX/CUDA/Swift 三平台运行时与本地推理服务（/v1/chat/completions）
-- 磁盘流式移动端切分（3.5 GB 峰值内存档）与共享 n-gram 表 FullTable 版
-- 原生 MTP 3-bit 投机解码草稿头与 4 档量化视觉编码器
+- 基于 KL 散度的逐段量化分配编译器，另有思考轨迹校准模式
+- 支持 MLX（Apple Silicon）、CUDA（NVIDIA）与 Swift（iOS/macOS）运行时
+- 兼容 OpenAI 风格 /v1/chat/completions 接口的服务器
+- 内置 3-bit 投机解码 MTP 头与 4 档视觉编码器
 
 ## 适用场景
 
-- 在 Mac 或 NVIDIA GPU 上本地运行压缩后的量化模型
-- 为移动设备生成低内存占用的磁盘流式模型切分
-- 本地启动 OpenAI 兼容 API 服务进行推理与评测
+- 在显存或统一内存预算内选档运行大模型推理
+- 在 Apple Silicon 或 NVIDIA GPU 上自托管模型服务
+- 将 MoE 模型压缩到移动端可运行的体积
 
 ## 场景标签
 
@@ -45,14 +45,14 @@ LookAtMyQuant 提供一个面向低比特量化的编译器，以 KL 散度衡�
 
 ```mermaid
 xychart-beta
-    title "ShinMegamiBoson/lookatmyquant 星数(近 10 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 731 --> 1320
-    line [780, 803, 813, 837, 970, 1060, 1099, 1152, 1248, 1271]
+    title "ShinMegamiBoson/lookatmyquant 星数(近 11 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 723 --> 1413
+    line [780, 803, 813, 837, 970, 1060, 1099, 1152, 1248, 1271, 1356]
 ```
 
-2026-12-06 780 → 2026-12-17 1,271（+491）
+2026-12-06 780 → 2026-12-18 1,356（+576）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e1b60a3a76f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2925c79540a8` · [字段定义](../../DATASET.md)*

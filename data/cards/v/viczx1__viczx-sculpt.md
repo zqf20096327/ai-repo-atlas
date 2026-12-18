@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "viczx1/viczx-sculpt 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 5 --> 8
-    line [6, 7]
+    title "viczx1/viczx-sculpt 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 16
+    line [6, 7, 15]
 ```
 
-2026-12-16 6 → 2026-12-17 7（+1）
+2026-12-16 6 → 2026-12-18 15（+9）
 
 
 ---

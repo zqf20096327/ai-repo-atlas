@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Koloyaaa/academic-translation-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 166 --> 169
-    line [167, 168]
+    title "Koloyaaa/academic-translation-toolkit 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 166 --> 170
+    line [167, 168, 169]
 ```
 
-2026-12-16 167 → 2026-12-17 168（+1）
+2026-12-16 167 → 2026-12-18 169（+2）
 
 
 ---

@@ -42,13 +42,13 @@ npm 包，将 Convex 后端函数自动翻译为标准 MCP 服务器，使 Claud
 
 ```mermaid
 xychart-beta
-    title "vibeflowing-inc/convex-mcp 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-28", "2026-12-17"]
+    title "vibeflowing-inc/convex-mcp 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-28", "2026-12-17", "2026-12-18"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-18 12 → 2026-12-17 14（+2）
+2026-11-19 12 → 2026-12-18 14（+2）
 
 
 ---

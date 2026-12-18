@@ -2,9 +2,9 @@
 
 ⭐ 512 · HTML · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
-**面向 AI 使用者的 500+ 工具/模型/平台分类目录清单**
+**AI 工具与模型目录：收录 500+ 条目按 40+ 类组织**
 
-以 awesome-list 形式维护的 AI 工具编目仓库，收录 500+ 条目、覆盖 40+ 类别（文生图、聊天助手、LLM、写作、教育、开发工具、娱乐等），每条附免费/付费/免费增值等标记；提供 GitHub Pages 在线站点支持搜索与筛选；维护者自述通过浏览网络手动收录，更新周期不定。仓库本身不提供代码或可安装产品，仅提供清单内容与贡献指南。
+以清单形式收录 500+ 个 AI 工具、平台与资源，按文生图、助手与聊天、LLM、内容写作等 40+ 个类别组织，每条附免费/付费/freemium 等标签。提供 GitHub Pages 在线站点支持搜索与筛选，接受社区 PR 贡献。作者自述为本人上网浏览时收集，更新周期不定；README 声称首个提交时间为 2023 年 6 月 30 日。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 500+ AI 工具条目，40+ 分类组织
+- 500+ 条目按 40+ 类别组织，附免费/付费标签图例
 - GitHub Pages 在线站点支持搜索与筛选
-- 条目带 Free/Paid/Freemium/New/Popular 图例标记
-- 开放 PR 贡献维护
+- 含商业 LLM、开源 LLM 与自托管方案三类分组
+- 开放 PR 贡献并维护 GitHub Discussions
 
 ## 适用场景
 
-- 按类别查找某类 AI 工具或模型
-- 对比同类别下的免费/付费选项
-- 浏览自托管/开源 LLM 方案列表
+- 查找某类用途（如图像生成、视频总结）的可用 AI 工具
+- 浏览开源可自托管的 LLM 运行与界面选项
+- 关注各 AI 模型与工具的最新版本动态
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L3: > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 > L59: Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** ac
+> L222: - **Ollama** 🆓 - Run LLMs locally with ease
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mehmetkahya0/AI-Catalog 星数(近 8 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 503 --> 510
-    line [505, 504, 505, 504, 505, 507, 508, 509]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 503 --> 513
+    line [504, 505, 504, 505, 507, 508, 509, 512]
 ```
 
-2026-11-18 505 → 2026-12-17 509（+4）
+2026-11-19 504 → 2026-12-18 512（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `acc799178f91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b07cffed059c` · [字段定义](../../DATASET.md)*

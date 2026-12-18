@@ -44,12 +44,12 @@ Hugo Medeiros 教授整理的课程材料仓库：以 R 语言为工具，将数
 ```mermaid
 xychart-beta
     title "hugoavmedeiros/ciencia_politica_com_r 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-18 27 → 2026-12-17 27（+0）
+2026-11-19 27 → 2026-12-18 27（+0）
 
 
 ---

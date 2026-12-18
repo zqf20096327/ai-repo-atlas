@@ -2,9 +2,9 @@
 
 ⭐ 359 · Lean · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
 
-**libsignal 编译后机器码安全性的 Lean 4 机器检验证明**
+**用 Lean 4 形式化验证 Signal 机器码安全性的研究证明库**
 
-包含两套独立的 Lean 4 机器检验安全证明，对象为 libsignal（v0.105.4 + spqr v1.6.0）编译后的 AArch64 机器码及 libsignal-cli 封装：一套基于符号（Dolev–Yao）模型，一套基于计算（博弈）模型，共 23 条核心定理，零 sorry、仅依赖 Lean 三个标准公理。仓库提供 lake 构建验证流程、comparator 内核重放校验脚本，以及可信基与偏差文档。面向需要审计或复现该证明的形式化验证研究者；验证工具需 Linux 加 bubblewrap 沙箱。
+包含两套针对 libsignal（v0.105.4 + spqr）AArch64 机器码的机器检验安全证明（Dolev–Yao 符号模型与计算博弈模型各一套），共 23 个 headline 定理、零 sorry，覆盖密码学原语、protobuf 编解码、I/O、内存分配与 Rust panic 路径。附带 CLI 验证工具链：通过 lake comparator 校验定理与可信挑战声明一致、从导出声明流在 Lean 内核重放，并提供 trusted-closure 脚本审计公理与可信基础。构建需固定版本的 Lean 4、Rust、protoc、lld 与 Zig，验证工具要求 Linux 与 bubblewrap。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 23 条核心定理（9 计算 + 14 符号）零 sorry，仅依赖 Lean 三个标准公理
-- 端到端验证链接后的 ELF 二进制，含密码学原语、protobuf 编解码、mallocng 分配与 Rust panic 路径
-- comparator 独立内核重放（leanchecker / con-ron）核验定理与可信挑战陈述一致
-- BugInjection 目录含 33 条 bug 注入反证
+- 23 个 headline 定理（9 计算模型 + 14 符号模型）零 sorry，仅依赖 Lean 三条标准公理
+- 端到端验证链接后的 AArch64 二进制，无外部 hook 与指令覆盖
+- comparator 支持内核级重放与定理声明比对
+- 提供可信基础分级文档与公理审计脚本
 
 ## 适用场景
 
-- 复现或审计 libsignal 机器码级安全证明的可信基与公理依赖
-- 在本地用 Lean 4 内核重新核验 23 条核心定理
-- 查阅论文到 Lean 声明的逐节映射（PAPER_MAP）
+- 审计 libsignal 编译产物的机器码级安全证明
+- 查看论文各章节与 Lean 声明的对应关系
+- 复现或扩展密码协议的形式化验证流程
 
 ## 场景标签
 
- · 领域:形式化验证/安全研究
+ · 领域:形式化验证/安全
 
 ## 证据(README 行号)
 
 > L7: This repository contains two independent, machine-checked Lean 4 security proofs for compiled AArch64 machine code o
-> L69: Lean 4.35's `lake comparator` (`comparator/run.sh`) checks that all 23 headline theorems match their trusted challe
+> L11: All **23 headline theorems** (9 computational and 14 symbolic) are proved with zero `sorry`s and only Lean's three 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "google-deepmind/code-verification 星数(近 25 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 260 --> 363
-    line [268, 281, 288, 289, 291, 294, 297, 300, 307, 312, 316, 319, 324, 328, 329, 330, 333, 336, 337, 345, 349, 350, 351, 354, 355]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 274 --> 366
+    line [281, 288, 289, 291, 294, 297, 300, 307, 312, 316, 319, 324, 328, 329, 330, 333, 336, 337, 345, 349, 350, 351, 354, 355, 359]
 ```
 
-2026-11-18 268 → 2026-12-17 355（+87）
+2026-11-19 281 → 2026-12-18 359（+78）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `b7f909f6de5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `003caa642d58` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Flint 将多个 agent 所使用的 skills 集中到本地文件系统管理：�
 > L9: Flint (`local-skills-hub`) centralizes the skills used by all of your agents. It provides unified tagging, filtering
 > L38: - **Stay close to the open ecosystem.** Tags are written as a top-level `tags` field in the frontmatter of each `SK
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ming1091/Flint 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 24 --> 32
+    line [25, 31]
+```
+
+2026-12-17 25 → 2026-12-18 31（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `c4655bd6c976` · [字段定义](../../DATASET.md)*

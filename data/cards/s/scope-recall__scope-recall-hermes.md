@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "scope-recall/scope-recall-hermes 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
+    title "scope-recall/scope-recall-hermes 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
     y-axis "stars" 541 --> 544
-    line [543, 542]
+    line [543, 542, 543]
 ```
 
-2026-12-16 543 → 2026-12-17 542（-1）
+2026-12-16 543 → 2026-12-18 543（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L25: 把一条爆款短视频反推成可直接使用的视频生成提示词：读画面、听台词、拆镜头，输出能直接喂给 Seedance / 可灵 / Runway 等视频模型的提示词。
 > L39: 3. 确认结构为 `…/.user_skills/doubao-reverse-video-prompt/SKILL.md`（SKILL.md 不能再多套一层），重开会话说一句「反推提示词」验证能否触发。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhengzhentao86/doubao-reverse-video-prompt 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0f03cd726828` · [字段定义](../../DATASET.md)*

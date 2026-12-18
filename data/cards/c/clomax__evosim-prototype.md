@@ -39,6 +39,18 @@
 > L2: #####A three-dimensional, real time simulation of natural selection.
 > L6: This is a proof of concept with the intention of testing how capable today's consumer computing power is simulating 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "clomax/evosim-prototype 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-17 38 → 2026-12-18 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f9825a8ddc6e` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Python 库形式的自动化时间序列预测流水线，整合 SKLearn、AutoG
 ```mermaid
 xychart-beta
     title "TsLu1s/tsforecasting 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-18 31 → 2026-12-17 31（+0）
+2026-11-19 31 → 2026-12-18 31（+0）
 
 
 ---

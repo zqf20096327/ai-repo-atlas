@@ -1,10 +1,10 @@
 # yilewang/llm-for-zotero
 
-⭐ 3,770 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/yilewang/llm-for-zotero) · [官网](https://yilewang.github.io/llm-for-zotero) · 个人维护
+⭐ 3,770 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/yilewang/llm-for-zotero) · [官网](https://yilewang.github.io/llm-for-zotero) · 个人维护 · 中文 README
 
-**让研究者在 Zotero 内直接与文献对话、做笔记的 LLM 插件**
+**在 Zotero 阅读器内提问、总结论文并管理文献库的 LLM 插件**
 
-以 Zotero 插件（.xpi）形式安装的文献研究助手：在 Zotero 阅读器侧边栏中与当前 PDF、选中文本、图表截图或上传文件对话，回答带可点击引用并可跳回原文段落；支持多论文对比、摘要、把答案保存为 Zotero 笔记或写入本地 Markdown 目录（Obsidian/Logseq），笔记使用 Pandoc 引用语法。可选开启 Agent 模式（默认关闭），通过读/写工具执行库内检索、打标签、改元数据、导入文献等操作，写入需确认且可撤销。需自行配置 provider 的 base URL、key 与模型。
+以 Zotero 插件（.xpi）形式将大语言模型接入 Zotero 阅读器：可在侧边栏对当前 PDF、选中文本、图片截图与上传文档提问，生成带引文的回答并点击跳转原文，保存回答与笔记到 Zotero 或本地 Markdown 目录（Obsidian/Logseq）。支持多种 provider 协议（responses_api、openai_chat_compat、anthropic_messages、gemini_native）与本地 OpenAI 兼容模型。Agent Mode（默认关闭，beta）提供约 30 个工具，可搜索/读取库、改元数据与标签、导入文献、写笔记，写入需确认且可撤销。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 与当前 PDF、选中文本、图表截图及上传文档（PDF/DOCX/PPTX/TXT/Markdown）对话
-- 引用可点击跳回原文段落，支持多论文以 / 斜杠命令交叉引用
-- Agent 模式提供约 30 类工具：文献库读写、OpenAlex/arXiv/Europe PMC 检索、Tavily 网页搜索、写入确认与撤销
-- 笔记写入 Zotero 或本地 Markdown 目录，保留引用、高亮与图片占位符
+- 引文可点击跳回 PDF 原文段落，多论文可用 / 命令交叉引用
+- Agent Mode 提供读库/写库/文献发现/文件脚本等工具，写入可确认可撤销
+- 支持 API key、本地 OpenAI 兼容模型、WebChat、Codex App-Server、Claude Code 多种后端
+- 笔记保存到 Zotero 内部或本地 Markdown 目录，使用 Pandoc 引用语法
 
 ## 适用场景
 
-- 读论文时直接向 PDF 提问并生成带引用的摘要
-- 把论文笔记整理进 Obsidian/Logseq 知识库
-- 在 Zotero 中对比多篇论文并导入相关文献
-- 让 Agent 批量打标签、整理文献库元数据
+- 读 PDF 时直接向模型提问并保存带引文的研究笔记
+- 让 Agent 批量整理文献库的标签与元数据
+- 通过 OpenAlex/arXiv/Europe PMC 查找相关论文并导入 Zotero
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L13: **LLM-for-Zotero** brings Large Language Models into the Zotero reader, so
-> L43: - Get grounded answers with citations that jump back to the source passage.
-> L210: ## Agent Mode (beta)
+> L47: - Enable Agent Mode for library-wide read, search, tagging, metadata, import,
+> L219: When enabled, the LLM can act on your Zotero library with read tools, write
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yilewang/llm-for-zotero 星数(近 25 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 3564 --> 3781
-    line [3582, 3585, 3592, 3597, 3605, 3608, 3610, 3627, 3631, 3642, 3643, 3659, 3673, 3684, 3697, 3706, 3712, 3714, 3723, 3738, 3739, 3743, 3746, 3756, 3763]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 3567 --> 3788
+    line [3585, 3592, 3597, 3605, 3608, 3610, 3627, 3631, 3642, 3643, 3659, 3673, 3684, 3697, 3706, 3712, 3714, 3723, 3738, 3739, 3743, 3746, 3756, 3763, 3770]
 ```
 
-2026-11-18 3,582 → 2026-12-17 3,763（+181）
+2026-11-19 3,585 → 2026-12-18 3,770（+185）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `3c1b003d862b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0e78af16b3ce` · [字段定义](../../DATASET.md)*

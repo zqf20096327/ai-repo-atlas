@@ -2,9 +2,9 @@
 
 ⭐ 277 · Python · BSD-2-Clause · 推送 2026-12-17 · [GitHub](https://github.com/aceHubert/newapi-ai-check-in) · [官网](https://anyrouter.top/register?aff=ZXtq) · 个人维护 · 中文 README
 
-**newapi.ai 站点多账号自动签到脚本，跑在 GitHub Actions**
+**基于 NewAPI 的公益站多账号每日自动签到脚本**
 
-面向 newapi.ai 类公益 API 站点的自动签到工具：Fork 仓库后通过 GitHub Environment Secrets 配置多账号（支持 linux.do、GitHub OAuth（含 OTP）、站点账号密码、cookies、system_access_token 多种认证方式），由 GitHub Actions 每 8 小时定时执行。内置浏览器模式（browser/auto）可处理验证码与 Cloudflare 防护，支持 http/socks5 代理与自定义 PROVIDERS 扩展站点，签到结果可经邮箱、钉钉、飞书、企业微信、PushPlus、Server酱、Telegram 等渠道通知。附带纯 HTML 的 secret JSON 生成器，本地开发使用 uv。
+以 GitHub Actions 形式运行的自动签到脚本：通过 cookies、system_access_token、linux.do/GitHub OAuth 或站点账号密码四种方式完成 NewAPI 类站点（内置 7 个 provider）的登录签到，支持多账号配置、每 8 小时定时执行、代理配置与 Camoufox 浏览器模式回退，并提供邮箱、钉钉、飞书、企业微信、Telegram 等 7 种结果通知。配置通过 GitHub Environment Secret 注入，另附本地 HTML 生成器生成配置 JSON。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | BSD-2-Clause |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 单/多账号定时签到，GitHub Actions 每 8 小时执行
-- 支持 linux.do / GitHub(OTP) / 站点账密 / cookies / 系统令牌多种认证
-- 浏览器模式处理 Cloudflare bypass 与验证码场景
-- 七种通知渠道与 http/socks5 代理支持
+- 四种登录认证方式：cookies、system_access_token、OAuth（linux.do/GitHub）与站点账号密码
+- 多账号配置，支持全局共享 OAuth 账号与自动添加自定义 provider
+- 7 种通知渠道（邮箱/钉钉/飞书/企微/PushPlus/Server酱/Telegram）
+- API 登录失败自动回退到 Camoufox 浏览器登录，支持无头/有头模式控制
 
 ## 适用场景
 
-- 我有多个 newapi.ai 类站点账号，想自动完成每日签到
-- 通过钉钉/飞书/TG 等机器人接收签到结果通知
-- 站点启用验证码防护时用浏览器模式登录签到
+- 为多个公益站账号设置每日定时签到
+- 通过钉钉或 Telegram 接收签到结果通知
+- 在 Docker 或青龙面板环境低配运行签到任务
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L1: # newapi.ai 多账号自动签到
 > L3: 用于公益站多账号每日签到。
+> L133: - `provider` (可选)：供应商，内置 `anyrouter`、`wong`、`huan666`、`x666`、`kfc`、`elysiver`、`hotaru`默认使用 `anyrouter`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "aceHubert/newapi-ai-check-in 星数(近 10 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 272 --> 278
-    line [273, 274, 275, 274, 275, 274, 275, 276, 277, 277]
+    title "aceHubert/newapi-ai-check-in 星数(近 9 点)"
+    x-axis ["2026-11-19", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 273 --> 278
+    line [274, 275, 274, 275, 274, 275, 276, 277, 277]
 ```
 
-2026-11-18 273 → 2026-12-17 277（+4）
+2026-11-19 274 → 2026-12-18 277（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 low · 依据 README sha `f2a92e2ff9b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0c71d941b837` · [字段定义](../../DATASET.md)*

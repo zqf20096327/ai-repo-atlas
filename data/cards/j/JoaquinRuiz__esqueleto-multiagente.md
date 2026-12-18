@@ -41,6 +41,18 @@ Python 多 agent 系统骨架：七个 agent 共用单个 SQLite 状态库，其
 > L9: La idea que lo sostiene es que los agentes no se hablan entre sí. Cada uno lee del estado lo que le toca, hace su tr
 > L31: Mientras no exista `esqueleto.toml`, la configuración sale de `esqueleto.toml.example`, que usa el proveedor falso 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JoaquinRuiz/esqueleto-multiagente 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `68c0592ac360` · [字段定义](../../DATASET.md)*

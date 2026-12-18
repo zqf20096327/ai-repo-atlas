@@ -45,12 +45,12 @@ CesiumGS 维护的参考集成集合：提供 MCP 服务器、agent skills、检
 ```mermaid
 xychart-beta
     title "CesiumGS/cesium-ai-integrations 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-21", "2026-12-18"]
     y-axis "stars" 93 --> 96
     line [94, 95, 95]
 ```
 
-2026-11-18 94 → 2026-12-17 95（+1）
+2026-11-19 94 → 2026-12-18 95（+1）
 
 
 ---

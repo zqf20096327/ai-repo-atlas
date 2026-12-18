@@ -41,6 +41,18 @@ ICLR 2025 论文 Stable Hadamard Memory 的官方源码，提供作为独立 PyT
 > L39: >title={Stable Hadamard Memory: Revitalizing Memory-Augmented Agents for Reinforcement Learning},
 > L86: SHM can be used as an independent Pytorch module:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DA2I2-SLM/SHM 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-17 23 → 2026-12-18 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f5681e9e6a78` · [字段定义](../../DATASET.md)*

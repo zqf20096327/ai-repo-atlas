@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CONSTELLATION-ENGINE/constellation-engine 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-17"]
+    title "CONSTELLATION-ENGINE/constellation-engine 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-12-18"]
     y-axis "stars" 70 --> 73
-    line [71, 72, 71, 72, 72]
+    line [72, 71, 72, 72]
 ```
 
-2026-11-18 71 → 2026-12-17 72（+1）
+2026-11-19 72 → 2026-12-18 72（+0）
 
 
 ---

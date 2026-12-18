@@ -42,6 +42,18 @@
 > L12: **sans aucune dépendance pip** (stdlib uniquement). Il parle Ollama en local, les API
 > L13: compatibles OpenAI et l'API Anthropic, et il **propose les commandes shell avant de les
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ck526438-lgtm/k-deck 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5b3f92db706c` · [字段定义](../../DATASET.md)*

@@ -48,12 +48,12 @@ Codjiva 是用 Tauri 和 Svelte 构建的桌面应用（macOS/Windows/Linux）�
 ```mermaid
 xychart-beta
     title "aayushch/codjiva 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-18 4 → 2026-12-17 5（+1）
+2026-11-19 4 → 2026-12-18 5（+1）
 
 
 ---

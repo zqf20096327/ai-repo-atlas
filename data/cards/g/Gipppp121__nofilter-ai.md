@@ -42,6 +42,18 @@ Python CLI 工具，提供两条使用路径：通过 AI Horde 众包网络免�
 > L25: - **Local, offline.** It reads your GPU, RAM and free disk, picks the strongest model from a verified catalog of 23
 > L69: nofilter chat            # chat now on the free cloud, no key
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gipppp121/nofilter-ai 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-12-17 3 → 2026-12-18 9（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1121722772e8` · [字段定义](../../DATASET.md)*

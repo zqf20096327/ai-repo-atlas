@@ -41,6 +41,18 @@
 > L38: 2. **零门槛跑起来**：纯 Python 3.9+ 标准库 + SQLite，**不用 `pip install`、不用 API Key**，5 秒拉真实净值出结果。
 > L71: ### 方式一：一句话让 AI Agent 帮你自动装（WorkBuddy / 豆包桌面端 / Claude Code / Cursor / OpenClaw）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cp3hxc/daily-100-fund 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 1 --> 25
+    line [3, 23]
+```
+
+2026-12-17 3 → 2026-12-18 23（+20）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f38466e47325` · [字段定义](../../DATASET.md)*

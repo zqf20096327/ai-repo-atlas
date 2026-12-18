@@ -41,6 +41,18 @@
 > L15: 2. **Hidden AI Workspaces for Any MCP or CLI Agent** — Claude Code, Codex, Cursor, Windsurf, Antigravity, Gemini CL
 > L131: - **macOS 13+ Apple Silicon (`arm64`) only** — no Windows, Linux, or Intel Mac builds.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PBJ-2/tabripple-desktop 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-17 4 → 2026-12-18 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `bc36f1494cf3` · [字段定义](../../DATASET.md)*

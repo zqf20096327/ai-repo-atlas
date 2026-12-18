@@ -46,12 +46,12 @@ Android 原生应用，把 edge0-infer 作为子进程拉起，对外提供 Open
 ```mermaid
 xychart-beta
     title "azure5100/huahua-edge0-manager 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-17"]
+    x-axis ["2026-12-14", "2026-12-18"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-17 3（+0）
+2026-12-14 3 → 2026-12-18 3（+0）
 
 
 ---

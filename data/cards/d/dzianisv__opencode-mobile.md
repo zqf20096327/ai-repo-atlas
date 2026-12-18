@@ -2,9 +2,9 @@
 
 ⭐ 383 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dzianisv/opencode-mobile) · [官网](https://agentlabs.cc/opencode) · 组织维护
 
-**自托管 opencode 编码 agent 的开源安卓客户端，手机上运行 AI 编码会话**
+**Android 手机客户端：远程操控自建 opencode AI 编码 agent**
 
-React Native/Expo 构建的 Android 应用，作为 opencode AI 编码 agent 的瘦客户端：通过 opencode 的 HTTP + SSE API 列出/创建/恢复编码会话、流式发送消息、查看文件变更 diff，并在 agent 执行工具调用前审批。支持多服务器连接（局域网、Cloudflare Tunnel、ngrok、Tailscale），凭据存于 Android Keystore，支持生物识别解锁。模型调用由用户自托管的服务器处理，应用不代理代码或对话。提供离线演示模式。需自行运行 opencode 服务器；无 iOS 版本。
+面向 opencode AI 编码 agent 的开源 Android 客户端（React Native/Expo 构建，MIT 许可）。本身是瘦客户端，通过 opencode 的 HTTP+SSE API 实现会话列表、消息发送、token 流式回复与文件变更事件订阅；所有模型调用由用户自建服务器处理，API key 由服务器持有。支持多服务器连接（局域网、Cloudflare Tunnel、ngrok、Tailscale），提供 diff 查看、工具调用审批、生物识别解锁、离线演示模式。安装渠道为 Google Play、F-Droid 自托管仓库与直接 APK，仅支持 Android 7.0+，无 iOS 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ React Native/Expo 构建的 Android 应用，作为 opencode AI 编码 agent 的
 
 ## 能力要点
 
-- 多连接管理：局域网、Cloudflare Tunnel、ngrok、Tailscale 接入自托管 opencode 服务器
-- token 级流式聊天与文件变更 diff 查看
-- 工具调用审批 UI：执行前批准或拒绝
-- 离线演示模式无需服务器即可观看 bug 修复流程
+- 通过 opencode HTTP+SSE API 流式展示 agent 回复与文件变更
+- 工具调用执行前的审批/拒绝 UI 与逐文件 diff 查看
+- 多服务器连接管理：局域网、Cloudflare Tunnel、ngrok、Tailscale
+- 离线演示模式无需服务器即可回放完整 bug 修复流程
 
 ## 适用场景
 
-- 在手机上通过 Tailscale 连接自己的 opencode 服务器继续编码会话
-- 远程审批 agent 的工具调用并查看代码 diff
-- 离线演示了解 AI 编码 agent 的工作流程
+- 在手机上查看并批准自建 opencode agent 的代码修改
+- 通过 Tailscale 从外部网络远程操控家里/公司的编码会话
+- 向团队成员演示 AI agent 修复 bug 的完整过程
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ React Native/Expo 构建的 Android 应用，作为 opencode AI 编码 agent 的
 
 > L3: **The open-source Android client for the opencode AI coding agent.**
 > L99: OpenCode Mobile is a thin client. It speaks the opencode HTTP + SSE API: listing sessions, sending messages, stream
+> L103: │         OpenCode Mobile             │
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dzianisv/opencode-mobile 星数(近 23 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17"]
-    y-axis "stars" 312 --> 388
-    line [318, 319, 322, 325, 326, 327, 332, 336, 341, 350, 353, 354, 357, 359, 363, 365, 368, 369, 374, 379, 380, 382, 382]
+    title "dzianisv/opencode-mobile 星数(近 22 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18"]
+    y-axis "stars" 313 --> 389
+    line [319, 322, 325, 326, 327, 332, 336, 341, 350, 353, 354, 357, 359, 363, 365, 368, 369, 374, 379, 380, 382, 383]
 ```
 
-2026-11-18 318 → 2026-12-17 382（+64）
+2026-11-19 319 → 2026-12-18 383（+64）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e85b0b39e1d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ba895a52e861` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Manishkatel/Freedom_LoRA 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-17"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "Manishkatel/Freedom_LoRA 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 11]
 ```
 
-2026-12-16 5 → 2026-12-17 6（+1）
+2026-12-16 5 → 2026-12-18 11（+6）
 
 
 ---

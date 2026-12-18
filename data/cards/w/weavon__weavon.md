@@ -2,9 +2,9 @@
 
 ⭐ 1,343 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**给写作者与开发者的 Pandoc 替代文档转换器，含 RAG 分块**
+**给文档转换用户的 Pandoc 单文件替代品，支持 56 入/83 出格式**
 
-用 Rust 编写的单文件文档转换与发布工具，以 drop-in 方式替代 Pandoc 3.14：原生模式读取 56 种、写入 83 种格式；兼容模式下通过 67,041 项 Pandoc 基线测试。原生功能包括无需 TeX 的内置 PDF 引擎、HTML 书籍、面向 RAG 的分块、语义 diff 与 Word 修订、MCP 与 HTTP 服务、Lua 5.4 与沙箱 WebAssembly 过滤器。提供 macOS/Linux/Windows 安装脚本、Homebrew/Scoop/mise、deb/rpm、crates.io 与容器镜像。
+用 Rust 编写的单二进制文档转换与发布工具，可在兼容模式下作为 Pandoc 3.14 的替代运行（自述通过 67,041 项基准测试），原生模式提供内置 PDF 引擎（无需 TeX）、HTML 书籍、RAG 分块、语义 diff、Word 修订、邮件合并、MCP/HTTP 服务器、LSP 及 Lua/WASM 过滤器。安装途径覆盖安装脚本、Homebrew、Scoop、mise、deb/rpm、crates.io、GitHub Actions 与容器镜像；GNU Linux 预编译版要求 GLIBC 2.35+，另提供静态 musl 版本。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 单二进制替代 Pandoc 3.14，兼容模式通过 67,041 项基线测试
+- 读取 56 种格式、写出 83 种格式（原生模式）
 - 内置 PDF 引擎，无需安装 TeX
-- 支持 56 种输入/83 种输出格式，Lua 5.4 与 WebAssembly 过滤器
-- 提供 RAG 分块、语义 diff、MCP/HTTP 服务等原生功能
+- 支持 Lua 5.4、JSON 与沙箱 WebAssembly 过滤器及 citeproc 引用处理
+- 提供 RAG 分块、MCP/HTTP 服务器与 LSP
 
 ## 适用场景
 
-- 在现有 Pandoc/Quarto 工作流中直接替换为单二进制转换器
-- Markdown 转 HTML/Word/PDF 而不依赖 TeX 环境
-- 为 LLM 检索流程对文档做 RAG 分块
-- CI 中通过 GitHub Actions 或容器镜像批量转换文档
+- 在已有 Pandoc 工作流中原样替换 pandoc 命令
+- Markdown/Word/LaTeX/PDF 等格式间批量转换与发布为 HTML 书籍
+- 为 RAG 流水线生成分块
+- 在 CI 或容器中转换文档并输出 PDF
 
 ## 场景标签
 
- · 领域:文档处理/发布工具链
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L20: Weavon is a fast, single-binary document converter and publishing tool written
-> L29: as `weavon` to unlock native features like a built-in PDF engine with no TeX,
+> L22: into each other, and it works as a drop-in replacement for Pandoc 3.14 . In
 > L30: HTML books, RAG chunking, semantic diff and Word redlines, redaction, mail
+> L264: Weavon has two modes. The name of the program and the `--compat` option
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "weavon/weavon 星数(近 11 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 81 --> 1437
-    line [194, 608, 774, 893, 975, 1095, 1155, 1214, 1271, 1307, 1324]
+    title "weavon/weavon 星数(近 12 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    y-axis "stars" 80 --> 1457
+    line [194, 608, 774, 893, 975, 1095, 1155, 1214, 1271, 1307, 1324, 1343]
 ```
 
-2026-12-05 194 → 2026-12-17 1,324（+1,130）
+2026-12-05 194 → 2026-12-18 1,343（+1,149）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e000e6afb1bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c7cf6da57b2b` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L30: **RustScrapling** (`rustscrapling`, short alias `rscr`) is a single-binary web fetcher, AI research engine, and ext
 > L42: |Connect to AI coding agents & MCP clients|`rustscrapling mcp` / `rscr skills get --compact`|Runs the 16 MCP tools 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iiinno/RustScrapling 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 128 --> 135
+    line [129, 134]
+```
+
+2026-12-17 129 → 2026-12-18 134（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5890f0a5ceed` · [字段定义](../../DATASET.md)*

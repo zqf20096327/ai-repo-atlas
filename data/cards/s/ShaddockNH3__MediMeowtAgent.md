@@ -41,6 +41,18 @@
 > L47: 1. **LLM推理**: 基于zhipuGLM模型，结合检索结果生成结构化病历内容。
 > L79: - **zhipuGLM**: 智谱GLM大语言模型
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShaddockNH3/MediMeowtAgent 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-17 31 → 2026-12-18 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ae37ba3fed17` · [字段定义](../../DATASET.md)*

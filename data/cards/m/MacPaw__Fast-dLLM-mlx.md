@@ -46,12 +46,12 @@ MacPaw 发布的 MLX 推理实现，将 NVLabs/Fast-dLLM 的免训练加速思�
 ```mermaid
 xychart-beta
     title "MacPaw/Fast-dLLM-mlx 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-12-18"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-18 14 → 2026-12-17 14（+0）
+2026-11-19 14 → 2026-12-18 14（+0）
 
 
 ---

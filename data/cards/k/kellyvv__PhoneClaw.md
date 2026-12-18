@@ -4,7 +4,7 @@
 
 **把 iPhone 变成本地 AI agent 运行时的 iOS 应用**
 
-面向 iPhone 用户的本地 AI agent 应用：通过 LiteRT 在设备端运行 Gemma 4 E2B/E4B 与 MiniCPM-V 4.6，用自然语言调用原生 iOS Skills（日历、提醒、通讯录、剪贴板、HealthKit 健康数据、翻译、剪贴板中继），支持 LIVE 实时语音与相机多模态交互，以及灵动岛入口 LiveLand。推理默认全程离线在本机完成；可选经 LAN 配对 Mac Gateway，将请求转发到 Mac 端的 Ollama 或 CLI 模型。技能以单个 SKILL.md 文件定义，可自行编写。分发渠道为 TestFlight 与源码自编译（需 Xcode 16、iOS 17+）。
+PhoneClaw 是面向手机与边缘设备的本地优先 AI agent 框架：在设备上通过 LiteRT 运行 Gemma 4 E2B/E4B 与 MiniCPM-V 4.6 模型，执行日历、提醒、联系人、剪贴板、健康数据、图像理解、语音等原生 iOS Skill。能力以 Markdown 文件（SKILL.md）定义，支持 LiveLand 灵动岛交互、LIVE 实时语音与摄像头识别；Web 搜索与局域网 Mac Gateway 远程推理需用户显式触发。默认零遥测、全离线路径，模型经 TestFlight 分发或 Xcode 源码构建安装。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 设备端运行 Gemma 4 E2B/E4B（LiteRT）与 MiniCPM-V 4.6 多模态模型
-- 原生 iOS Skills：日历/提醒/通讯录/剪贴板/HealthKit/翻译，数据本地处理
-- LIVE 实时语音模式（支持相机输入与打断）及灵动岛 LiveLand 入口
-- 技能由单个 SKILL.md 文件定义，可自行添加与分享
+- SKILL.md 文件驱动的原生移动 Skill 系统（日历/提醒/联系人/健康等）
+- 设备端模型管理：下载/暂停/切换 Gemma 4、MiniCPM-V 与语音模型
+- LAN 内 Mac Gateway 可接入 Ollama、Codex CLI、Antigravity CLI 等远程推理
+- LiveLand 从灵动岛/小组件触发本地 agent 任务
 
 ## 适用场景
 
-- 在 iPhone 上离线用自然语言管理日程、提醒、联系人与健康数据
-- 实时语音问答与拍照识物的免手操作交互
-- 算力不足时把推理转发到同一局域网内 Mac 上的 Ollama 模型
+- 在 iPhone 上用自然语言管理日程、提醒和联系人
+- 离线环境下使用本地模型进行语音对话和图像问答
+- 通过配对 Mac 获得更强的远程推理同时保持本地 Skill 体验
 
 ## 场景标签
 
-`Agent 框架` `语音 Agent` `多模态` · 领域:Agent 开发
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: PhoneClaw is a local AI agent framework for phones and edge devices. It runs Gemma 4 E2B / E4B via LiteRT and MiniC
-> L130: **Private Local Agent**: Run inference and Skill calls directly on device. Use natural language to work with Calen
+> L14: PhoneClaw is a local-first AI agent framework for phones and edge devices. It runs Gemma 4 E2B / E4B (via LiteRT) a
+> L126: **Private Local Agent**: Run inference and Skill calls directly on device. Use natural language to handle Calendar
+> L202: Recommended install: TestFlight. After installing, download a model in `Model Settings`, then enable the Skill per
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kellyvv/PhoneClaw 星数(近 17 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 1291 --> 1308
-    line [1292, 1293, 1294, 1295, 1296, 1297, 1299, 1302, 1303, 1305, 1306, 1304, 1306, 1304, 1306, 1307, 1307]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 1291 --> 1311
+    line [1292, 1293, 1294, 1295, 1296, 1297, 1299, 1302, 1303, 1305, 1306, 1304, 1306, 1304, 1306, 1307, 1310]
 ```
 
-2026-11-18 1,292 → 2026-12-17 1,307（+15）
+2026-11-19 1,292 → 2026-12-18 1,310（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `f45db8ee7d6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8bf21cbe8dd7` · [字段定义](../../DATASET.md)*

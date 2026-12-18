@@ -45,13 +45,13 @@ TSDB（Time Series Data Beans）是开源 Python 工具箱，通过统一 API �
 
 ```mermaid
 xychart-beta
-    title "WenjieDu/TSDB 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-12-17"]
-    y-axis "stars" 241 --> 245
-    line [242, 243, 244, 244]
+    title "WenjieDu/TSDB 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
+    y-axis "stars" 242 --> 245
+    line [243, 244, 244]
 ```
 
-2026-11-18 242 → 2026-12-17 244（+2）
+2026-11-19 243 → 2026-12-18 244（+1）
 
 
 ---

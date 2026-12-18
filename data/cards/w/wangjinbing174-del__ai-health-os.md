@@ -41,6 +41,18 @@ Local-First 的个人健康与减脂记录工具：核心是仅依赖 Python 标
 > L23: - **对话即记录（AI-Native）**：内置 `AGENTS.md` 协作规范，搭配 Antigravity / Claude Code / Cursor / Codex 等 AI 助手使用时，发一句“午餐吃了煎鸡胸肉 20
 > L28: - **零外部依赖、100% 本地私密**：核心 CLI（近 2000 行 `scripts/health_db.py`）仅依赖 Python 标准库，所有体重、照片与记录全部保存在本地硬盘。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangjinbing174-del/ai-health-os 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-17 6 → 2026-12-18 8（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c086a3186016` · [字段定义](../../DATASET.md)*

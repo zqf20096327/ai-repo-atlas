@@ -2,9 +2,9 @@
 
 ⭐ 317 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
 
-**Python 本地优先的受治理 AI agent 运行时，可嵌入/CLI/ACP**
+**Python 嵌入式治理型 AI agent 运行时：权限、MCP、记忆、审计回放内置**
 
-面向 Python 开发者的本地优先 agent 运行时，支持三种形态：以 Agentao 构造器嵌入宿主应用、以 CLI REPL 运行、以 ACP JSON-RPC 服务器提供完整 agent。三大支柱：权限治理（工具确认、四种权限模式、macOS sandbox-exec）、连接（MCP 三种传输、ACP、插件、hooks）、可观测（实时思考显示、LLM 全量日志、JSONL 会话重放）。SQLite 持久记忆含中文分词，技能可从 GitHub 安装。要求 Python 3.10+ 并显式配置 API 环境变量。
+面向 Python 宿主的 agent 运行时，可嵌入应用，也可作为 CLI 或 ACP 服务器运行。治理机制包括工具确认、四种权限模式（read-only/workspace-write/full-access/plan）与 macOS sandbox-exec；协议层支持 MCP（stdio/Streamable HTTP/SSE）与 ACP；持久记忆基于 SQLite 并用 rjieba 做中文分词；会话逐轮保存，LLM 调用记录为 JSONL 可回放。要求 Python 3.10+，启动需配置 API key、base URL 与模型三个环境变量。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种权限模式加 macOS sandbox-exec 的工具确认治理
-- MCP（stdio/HTTP/SSE）与 ACP JSON-RPC 双协议支持
-- SQLite 持久记忆（用户/项目双作用域，rjieba 中文分词）
-- JSONL 会话录制与重放、多会话恢复/克隆
+- 权限治理：工具确认与四种权限模式，macOS 支持 sandbox-exec
+- MCP（stdio/Streamable HTTP/SSE）与 ACP（JSON-RPC）双协议支持
+- SQLite 持久记忆（用户/项目双作用域），含中文分词 rjieba
+- JSONL 会话录制与回放、全量 LLM 日志
 
 ## 适用场景
 
-- 在自己的 Python 应用里嵌入一个带权限控制的 agent
-- 终端里用 CLI REPL 驱动本地编码/文件任务
-- 需要审计每个 LLM 调用与工具调用记录的场景
+- 在自己的 Python 应用中嵌入一个有权限管控的 agent
+- 在终端用 REPL/CLI 驱动 agent 完成代码与文件任务
+- 需要会话恢复与审计回放的本地 agent 工作流
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "jin-bo/agentao 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-17"]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-18"]
     y-axis "stars" 312 --> 318
     line [313, 314, 315, 316, 317, 317]
 ```
 
-2026-11-18 313 → 2026-12-17 317（+4）
+2026-11-19 313 → 2026-12-18 317（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c0103aaf54a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ebd20adc6f28` · [字段定义](../../DATASET.md)*

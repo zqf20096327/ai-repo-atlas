@@ -44,13 +44,13 @@ Kommunicate 提供开源的网站聊天挂件插件：企业通过 Kompose 无�
 
 ```mermaid
 xychart-beta
-    title "Kommunicate-io/Kommunicate-Web-SDK 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
+    title "Kommunicate-io/Kommunicate-Web-SDK 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
     y-axis "stars" 40 --> 43
-    line [42, 41]
+    line [42, 41, 41]
 ```
 
-2026-11-18 42 → 2026-12-17 41（-1）
+2026-11-19 42 → 2026-12-18 41（-1）
 
 
 ---

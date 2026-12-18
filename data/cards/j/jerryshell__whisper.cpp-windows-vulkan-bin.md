@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jerryshell/whisper.cpp-windows-vulkan-bin 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-19", "2026-12-18"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-18 25 → 2026-12-17 25（+0）
+2026-11-19 25 → 2026-12-18 26（+1）
 
 
 ---

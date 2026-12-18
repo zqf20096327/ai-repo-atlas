@@ -42,6 +42,18 @@
 > L7: 打通「选区智能抓取 → 68 条修图预设 / 提示词 → 多渠道并行生图 & 本地 ComfyUI → 精确对齐回贴 + 融合校色 + 白色蒙版组」全流程；
 > L57: |🌐 **7 大云端渠道 + 自定义模型名**|原生接入 **GRS（17 个图片模型）、Google AI Studio、xAI、火山方舟 SeeDream、Vertex AI、OpenAI 兼容、New API 中转**；各渠
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shengmojiaogexing/ZHUANG-AI 星数(近 2 点)"
+    x-axis ["2026-12-17", "2026-12-18"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-17 3 → 2026-12-18 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0b9473b2bda0` · [字段定义](../../DATASET.md)*

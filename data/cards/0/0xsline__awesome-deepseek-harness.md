@@ -1,10 +1,10 @@
 # 0xsline/awesome-deepseek-harness
 
-⭐ 1,444 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/0xsline/awesome-deepseek-harness) · [官网](https://deepseekdocs.com/) · 个人维护
+⭐ 1,444 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/0xsline/awesome-deepseek-harness) · [官网](https://deepseekdocs.com/) · 个人维护 · 中文 README
 
-**DeepSeek Harness (DSH) 插件与工具的策展清单**
+**DeepSeek Harness (DSH) 插件与工具生态的策展清单**
 
-面向 DeepSeek Harness (DSH) 生态的 curated 清单，条目来自 dsh-external/hub 目录与公开的 GitHub dsh-plugin 主题。内容覆盖安装方式、核心与 bundle 类插件（配置安装器、深度研究、工作流引擎、插件市场）、Agent 与编排类插件（多智能体协作、任务监督、双模型评测、子代理调度、自动恢复等）。部分 dsh-external 仓库链接仍需组织权限；插件仅当声明 dsh.bundle.patch 时才成为活动 profile 层。
+以 awesome-list 形式收录 DeepSeek Harness (DSH) 生态的插件、工具与基础设施，来源为 dsh-external/hub 目录与公开的 GitHub dsh-plugin 主题。README 提供官方运行时的 npx 安装命令、基于 pnpm 的外部 profile 包安装方式，并按 Core & Bundles、Agents & Orchestration 等分类罗列条目，覆盖插件管理器、多智能体编排、任务调度、会话迁移、故障恢复等方向。部分 dsh-external 仓库链接需要组织访问权限。面向 DSH 用户的插件查找与选型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 条目来源为 dsh-external/hub 目录与公开 dsh-plugin 主题
-- 提供 npx 安装官方运行时与 pnpm 驱动的插件包安装流程
-- 覆盖多智能体编排、任务监督、双模型评测、会话恢复等插件类别
-- 含从 Claude Code/Codex/Cursor 等 14 个平台迁移技能的工具
+- 收录 dsh-external/hub 目录与公开 dsh-plugin 主题的生态条目
+- 提供官方运行时 npx 安装与 pnpm 插件包安装流程
+- 条目按 Core & Bundles、Agents & Orchestration 等类别组织
+- 含插件管理器/marketplace（静态索引 500+ 插件/300 skills）等工具条目
 
 ## 适用场景
 
-- 为 DSH 查找可安装的插件与技能包
-- 搭建多智能体协作或任务编排工作流
-- 将其他 agent 平台的技能与配置迁移到 DSH
+- 为 DeepSeek Harness 查找和选择插件与技能包
+- 了解 DSH 生态中多智能体编排与任务监督工具的分布
+- 将 Claude Code、Cursor 等平台的会话与技能迁移到 DSH
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L4:  Awesome DeepSeek Harness
 > L15:  Curated DeepSeek Harness (DSH) ecosystem: plugins, tools &amp; infrastructure. Sources: dsh-external/hub catalog a
+> L21: ## Install
+> L43: - DeepSeek Harness Ultimate - Community-maintained reproducible profile installer: deduplicated defaults across cod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "0xsline/awesome-deepseek-harness 星数(近 24 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 1375 --> 1449
-    line [1381, 1383, 1385, 1387, 1389, 1393, 1401, 1402, 1407, 1409, 1414, 1416, 1420, 1422, 1427, 1429, 1433, 1432, 1436, 1438, 1441, 1442, 1443, 1443]
+    title "0xsline/awesome-deepseek-harness 星数(近 23 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18"]
+    y-axis "stars" 1377 --> 1450
+    line [1383, 1385, 1387, 1389, 1393, 1401, 1402, 1407, 1409, 1414, 1416, 1420, 1422, 1427, 1429, 1433, 1432, 1436, 1438, 1441, 1442, 1443, 1444]
 ```
 
-2026-11-18 1,381 → 2026-12-17 1,443（+62）
+2026-11-19 1,383 → 2026-12-18 1,444（+61）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `21eb6ac7ff2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1f67ef2eb627` · [字段定义](../../DATASET.md)*
