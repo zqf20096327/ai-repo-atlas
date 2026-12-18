@@ -2,15 +2,15 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
-**给终端用户的单二进制 LLM CLI：对话、编码代理与质量校验**
+**终端里的多模型 LLM CLI：一个二进制接入 15 家模型提供商**
 
-用 Go 编写的命令行 LLM 客户端，一个二进制覆盖终端、编辑器（ACP）、聊天应用、webhook、gRPC 服务器与 Kubernetes 等运行面，会话、记忆与工具跨界面共享。内置 15 个 LLM provider 接入与故障转移链；/coder 提供带 52 个工具、allow/ask/deny 策略与检查点回滚的 ReAct 编码代理；含 MoA 交叉评审、七种质量模式、实时运行仪表盘、定时 bot 与 YAML 评测套件。安装方式为 Homebrew、go install 及 Helm chart。
+用 Go 编写的命令行 AI 客户端，单二进制运行于终端、编辑器、聊天应用、gRPC 服务器与 Kubernetes。核心机制：统一接口接入 15 家 LLM 提供商并支持会话中途切换与自动故障转移；内置 ReAct 循环的 coder agent（52 个工具、allow/ask/deny 策略、影子仓库检查点）；七种质量模式（Self-Refine、CoVe、Reflexion、RAG+HyDE、Mixture-of-Agents 等）对模型输出交叉验证；长期记忆以 Obsidian vault 形式存储。安装方式为 Homebrew，更新由签名校验保障。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 内置 15 个 LLM provider，单一接口切换、故障转移与提示缓存
-- ReAct 编码代理：52 个内置工具、安全策略门控、shadow 仓库检查点
-- 七种质量模式（Self-Refine、CoVe、Reflexion、RAG+HyDE、MoA 等）
-- MCP 客户端/服务端、ACP、插件系统与 Telegram/Slack/Discord/WhatsApp 网关
+- 15 个内置提供商统一接口，含 fallback 链与 prompt 缓存
+- coder agent：ReAct 循环 + 52 个内置工具 + 策略门控与检查点回滚
+- Mixture-of-Agents 多模型互审与七种可组合质量模式
+- MCP 客户端/服务器、ACP 编辑器接入、Telegram/Slack/Discord/WhatsApp 网关
 
 ## 适用场景
 
-- 在终端与代码仓库交互式对话并让代理读写、测试代码
-- 通过 Telegram/Slack 等聊天渠道运行同一个代理会话
-- 在 Kubernetes 中以 operator 形式运行并生成事件处置建议
-- 用 YAML 评测套件对代理输出做回归检测
+- 在终端里与多个 LLM 交互并按成本/时延切换模型
+- 让 agent 在安全策略下读写、测试代码
+- 通过 Telegram/Slack 等聊天应用使用同一个 agent
+- 在 Kubernetes 上以 operator 运行 AIOps 任务
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` `模型评测` · 领域:编码与开发
+`编码 Agent` `聊天机器人` `模型网关` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `73d244db47c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f4df3a40e0d6` · [字段定义](../../DATASET.md)*

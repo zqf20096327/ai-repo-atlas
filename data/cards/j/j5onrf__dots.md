@@ -2,9 +2,9 @@
 
 ⭐ 121 · CSS · 推送 2026-12-17 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
 
-**Hyprland 桌面 dotfiles 与本地 AI 配置的截图档案**
+**面向 Hyprland/Omarchy 用户的桌面 dotfiles 与本地 AI 配置合集**
 
-以截图档案形式组织的 Hyprland dotfiles 展示仓库，按时间线收录 Waybar、Quickshell（Noctalia/Caelestia/DankMaterialShell 等 shell）、Omarchy 主题与 Rofi 配置的历史版本，并含 Waybar 与 Noctalia-Shell 的使用记录。AI 部分：RailBot（基于 rs-agent 的 Rust 单二进制本地 Agent UI，主题 JSON 化）、Qwen 模型在 Zed Local 中的运行截图及 GGUF 量化模型记录，定位为作者自用的定制集成，MIT 许可。
+个人 dotfiles 展示仓库，收录 2024-2026 年间的 Hyprland 桌面配置与主题存档，涵盖 Waybar、Quickshell（Noctalia/Caelestia/DankMaterialShell 等 shell）、Rofi 主题、配色方案与截图归档。另含 local-ai 部分：基于 rs-agent CLI 构建的 RailBot Rust UI（单二进制内嵌网页界面，支持 ChatGPT/Claude/AI Studio 主题 JSON），以及 Qwen 模型在本地运行的截图记录。MIT 许可，README 说明需自行适配系统。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- RailBot：rs-agent 基础上的 ~7.8 MiB Rust 单二进制本地 UI，UI 内嵌无外部依赖
-- 多套 Quickshell shell（Noctalia/Caelestia/DankMaterialShell）与 Waybar 主题存档
-- Qwen GGUF 模型与 Zed Local 本地推理配置记录
-- 按年份归档的截图与配置演变时间线
+- Hyprland 桌面多年度主题与配置存档（Waybar/Quickshell/Rofi）
+- RailBot：rs-agent CLI 构建的约 7.8 MiB Rust 单二进制聊天 UI
+- 主题以独立 .json 文件组织，可自定义颜色、圆角、字体等
+- 包含 Noctalia/Caelestia/DankMaterialShell 等 Quickshell shell 配置
 
 ## 适用场景
 
-- 参考 Hyprland 桌面主题与 shell 配置的定制方式
-- 为本地 LLM 桌面集成（Zed Local）寻找配置示例
-- 了解 Noctalia/Caelestia 等 shell 的实际效果
+- 为 Hyprland/Omarchy 桌面寻找现成主题与 bar/shell 配置
+- 参考本地运行 LLM 的桌面端聊天 UI 方案
+- 借鉴 Rofi 主题与 Matugen 配色模板
 
 ## 场景标签
 
- · 领域:桌面环境/系统定制
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L1: # Hyprdots
-> L247: # Ai local-ai
-> L392:  - These are custom integrated. Adapt to your system. MIT license
+> L254: # Ai local-ai
+> L401:  - These are custom integrated. Adapt to your system. MIT license
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0f8c41d29ba6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `cb0dc4160684` · [字段定义](../../DATASET.md)*

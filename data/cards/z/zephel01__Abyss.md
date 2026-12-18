@@ -2,9 +2,9 @@
 
 ⭐ 85 · Cuda · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**在单张消费级 GPU 上运行 50-280 GB MoE 大模型的推理引擎**
+**在单张消费级 GPU 上运行 50-280 GB MoE 大模型的本地推理引擎**
 
-面向单机本地部署的 MoE 模型推理引擎（llama.cpp 派生），按使用频率把专家权重分层放置于 VRAM、锁页内存与 NVMe SSD 并随对话动态搬运，使超出显存的模型可运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考链与工具调用。setup 脚本检查硬件、编译引擎（无编译器时下载预编译版）、下载并校验模型，按 GPU+RAM 尺寸自动选择量化文件；支持 NVIDIA/AMD（HIP/DGX Spark），带 CPU lane 校准与基准测试工具。
+Abyss 是面向单机的 MoE 大模型推理引擎：将专家权重按热度分层放置于 VRAM、锁定 RAM 与 NVMe SSD，并随对话动态迁移，使超出显存的模型可运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持 thinking 与工具调用。通过 setup 脚本选择按 PC 规格命名的 GGUF 文件，自动下载、校验 SHA-256 并针对 GPU 编译；无编译器时可下载预构建引擎（RTX 30/40/50）。支持 Linux 与 Windows 11，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 专家权重分层放置于 VRAM/RAM/NVMe 并动态换入换出
-- 浏览器聊天 + OpenAI/Anthropic 兼容 API，支持工具调用
-- setup 按 GPU+RAM 自动匹配量化文件并校验 SHA-256
-- 支持 CUDA、ROCm/HIP 与 DGX Spark；无编译器可用预编译引擎
+- 专家分层卸载：VRAM + pinned RAM + NVMe SSD，随对话动态搬运
+- OpenAI/Anthropic 兼容 API 与浏览器聊天，支持 thinking 与工具调用
+- 按 GPU/RAM 规格一键 setup：下载 GGUF、校验哈希、针对 GPU 编译引擎
+- 支持 CUDA、ROCm（AMD HIP）与 DGX Spark，并提供 CPU 车道校准工具
 
 ## 适用场景
 
-- 单张消费级 GPU 的 PC 上本地运行超大 MoE 模型
+- 消费级显卡本地运行 DeepSeek/GLM/Qwen 等 50-280 GB MoE 模型
 - 本地起 OpenAI 兼容 API 供其他应用接入
-- 按自家硬件（显存/内存/SSD）选择合适的 GGUF 量化档位
+- 无网络依赖的私有化聊天部署
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L23: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
 > L25: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
-> L124: 3. compiles the engine for your GPU (`120a` on RTX 50)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f300f84c9e80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1d3244269210` · [字段定义](../../DATASET.md)*

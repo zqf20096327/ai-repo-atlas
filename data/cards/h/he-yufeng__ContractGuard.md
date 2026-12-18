@@ -2,9 +2,9 @@
 
 ⭐ 155 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
 
-**面向普通人的合同风险 AI 审查 CLI：上传合同即出红旗条款与公平评分**
+**面向个人用户的合同 AI 审查 CLI：标出风险条款并解释**
 
-命令行 AI agent：读取 PDF/DOCX/TXT 等格式合同，解析文本后交由 LLM 自动识别合同类型（租约、NDA、雇佣、SaaS 条款、借贷等），将发现归类为红旗、警告、保护条款与缺失保护四类，并给出 A+ 至 F 的公平评分。另并行运行确定性的法条核查清单，支持按管辖区（cn / us-ca）检查试用期、违约金、押金上限等规则。通过 OpenAI 兼容 API 接入任意 LLM，支持 Ollama 本地运行。README 明确声明其输出不构成法律意见。
+CLI 与 Python 库形式的合同分析 agent：解析 PDF/DOCX/TXT 等文档，用 LLM 检测合同类型，将条款分为红旗/警告/保护/缺失保护四类，并给出公平性评分与修改建议。内置按司法辖区（中国/加州）运行的确定性法规清单校验，输出终端报告或导出 Markdown/JSON/HTML。通过 OpenAI 兼容 API 接入任意 LLM，支持本地 Ollama 保证数据不出本机；上限约 3 万 token，文档过长会被截断；明确声明非法律建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四类结构化输出：红旗/警告/保护/缺失保护，附公平评分（A+–F）
-- 确定性法条清单与 LLM 并行核查，管辖区自动检测（cn / us-ca）
+- 四类条款分类（红旗/警告/保护/缺失保护）与 A+~F 公平性评分
+- 司法辖区感知的确定性法规清单校验（PRC 劳动法/民法典、加州民法典）
 - 支持 PDF/DOCX/TXT/MD/RTF，扫描版 PDF 走 OCR
-- --json 输出 Pydantic 结构化结果，可接入 CI/CD
+- --json 输出 Pydantic 结构化结果，可嵌入 CI/CD
 
 ## 适用场景
 
-- 签租约或 NDA 前快速查看红旗条款和谈判建议
-- 审查雇佣合同中的竞业限制与知识产权归属
-- 本地 Ollama 模式下离线审查涉密合同
+- 签约前检查租房合同里的隐形罚则
+- 审查雇佣合同中的竞业限制与知识产权归属条款
+- 本地模型模式下私密分析合同不上传云端
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L16: **ContractGuard** changes that. It's an open-source AI agent that reads every clause of your contract, flags proble
 > L130: 3. **Analyze** — The AI agent reviews every clause and categorizes findings into four groups:
-> L146: ContractGuard uses the OpenAI-compatible API format, so it works with virtually any LLM provider:
+> L138: 5. **Verify** — A deterministic statute checklist runs alongside the LLM, checking the rules where a wrong answer 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `004c6c3566cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `47b47e5b755e` · [字段定义](../../DATASET.md)*

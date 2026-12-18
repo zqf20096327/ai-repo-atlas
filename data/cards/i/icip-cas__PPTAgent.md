@@ -2,9 +2,9 @@
 
 ⭐ 5,325 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/icip-cas/PPTAgent) · [官网](https://arxiv.org/abs/2501.03936) · 组织维护 · 中文 README
 
-**让编码 agent 生成并视觉审校可编辑 PPT 的技能框架**
+**面向编程 Agent 的 PPT 生成技能：创建并审阅可编辑幻灯片**
 
-PPTAgent 是一个以 agent 方式生成演示文稿的框架，当前形态为面向 Claude Code、Codex CLI、OpenCode 的技能包：由编码 agent 编写幻灯片，外部多模态视觉模型对渲染结果进行审校，最终导出可编辑的 PPTX、HTML 源文件、预览与审阅报告。依赖 uv、npm、LibreOffice 与 Chrome（macOS）完成渲染转换，提供 doctor 命令检查安装。项目源自 EMNLP 2025 论文，另有 DeepPresenter 代码版本与 MCP server 支持。
+PPTAgent 是一个以 Agent 方式生成 PowerPoint 的项目，现以 Skill 形式注册到 Claude Code、Codex CLI 与 OpenCode 等编码 Agent 中使用。用户在会话中下发自然语言请求，Agent 生成幻灯片并渲染图像，可接入多模态视觉模型（如 deepseek-v4-flash-vision）作为审阅者，最终导出可编辑的 PPTX、HTML 源文件与审阅报告。运行依赖 uv、npm、LibreOffice（及 macOS 上的 Chrome）。项目含 EMNLP 2025 论文 PPTAgent 与 ACL 2026 论文 DeepPresenter，旧版本提供论文复现路径。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@ PPTAgent 是一个以 agent 方式生成演示文稿的框架，当前形态为�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以 Claude Code/Codex/OpenCode 技能形式注册使用
-- 多模态视觉模型作为审校者对渲染幻灯片做视觉评审
-- 导出可编辑 PPTX 与 HTML 源文件，输出审阅报告
-- 提供 MCP server 支持（v1.1.37）
+- 以 Skill 形式注册到 Claude Code、Codex CLI 与 OpenCode
+- 多模态视觉模型作为审阅者对渲染幻灯片做视觉检查
+- 导出可编辑 PPTX、HTML 源文件、预览与审阅报告
+- 提供 MCP server 支持（v1.1.37 起）与沙箱 Agent 环境（DeepPresenter）
 
 ## 适用场景
 
-- 在编码 agent 会话中生成并迭代修改演示文稿
-- 将研究论文或资料整理为可编辑幻灯片
-- 复现 PPTAgent/DeepPresenter 论文实验
+- 让编程 Agent 根据需求生成并迭代修改演示文稿
+- 复现 PPTAgent/DeepPresenter 论文的实验结果
+- 接入自有多模态模型做幻灯片的视觉审阅
 
 ## 场景标签
 
-`编码 Agent` `多模态` · 领域:编码与开发
+ · 领域:办公文档自动化/LLM Agent
 
 ## 证据(README 行号)
 
 > L8: > **PPTAgent Skill for Claude Code, Codex & OpenCode Now Available!**
-> L30: - **[2026/09]** 🧩 Released **PPTAgent Skill** for **Claude Code, Codex & OpenCode** — create, visually review, and 
-> L167: Use the pptagent skill to create a 6-slide presentation about how our
+> L10: > Create, revise, and visually review editable PowerPoint decks with your coding agent.
+> L127: Atria writes the slides through the text workflow; `deepseek-v4-flash-vision` reviews the rendered images. The ski
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0835454ac0d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e3dc543c6d4a` · [字段定义](../../DATASET.md)*

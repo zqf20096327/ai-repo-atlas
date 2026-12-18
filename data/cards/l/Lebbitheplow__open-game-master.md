@@ -2,9 +2,9 @@
 
 ⭐ 117 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Lebbitheplow/open-game-master) · [官网](https://opengamemaster.com) · 个人维护
 
-**本地运行的 AI 5e 跑团应用：AI 当 DM，服务器管规则**
+**本地运行的 AI 主持 5e 战役的多人跑团服务器与应用**
 
-在用户自己的机器上运行多人（或单人）5e 战役：AI Game Master 负责叙述与推进秘密故事线，服务端引擎负责骰子、生命值、法术位、状态等规则计算与校验，模型只能通过服务器验证的工具改动游戏状态。叙事模型可选本地模型（llama.cpp、Ollama、LM Studio、vLLM）、OpenAI/OpenRouter 等兼容 API，或已有订阅的 CLI agent（Codex、Claude Code 等）。提供 Docker 与源码两种服务器部署方式，桌面与 Android 应用可自行托管世界。本地模型要求至少 16 GB 显存。
+在自有机器上运行 5e（SRD 5.1）多人/单人战役的服务端与桌面/Android 应用：AI 主持叙事与扮演 NPC，服务器端约五十个引擎强制执行规则，骰点、生命值、法术位等数值由后端计算并审计，模型仅通过经校验的服务端工具修改游戏状态。叙事者可选本地模型、OpenAI 兼容 API 或 CLI agent 订阅；本地模型要求至少 16 GB 显存与 64K 上下文窗口。提供角色卡、战争迷雾地图、语音聊天、工坊内容编辑与插件/Addon 机制。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 叙事模型可选本地模型、OpenAI 兼容 API 或 CLI agent 订阅
-- 服务端引擎强制执行 5e 规则，模型数值被钳制并写入审计日志
-- 秘密故事线、战争迷雾战斗地图、实时多人协作（SSE）
-- 语音聊天、TTS、像素蓝牙骰子、加密本地 SQLite 存储
+- 叙事者可选本地模型（llama.cpp/Ollama/LM Studio/vLLM）、API key 或 CLI agent 订阅
+- 服务器端引擎强制执行 5e 规则，AI 无法直接改数值
+- 隐藏故事主线、滚动摘要记忆与程序化迷雾战图
+- 加密本地 SQLite 存储，无云端账户与遥测
 
 ## 适用场景
 
-- 和朋友在线上跑一场 5e 战役，AI 出 DM
-- 断网环境下用本地模型进行私人跑团
-- 真人当 DM 时用应用管理角色卡、骰子和地图
-- 用自己的 Codex/Claude Code 订阅驱动叙事和配图
+- 朋友间用 AI 主持人开 5e 多人线上团
+- 本地图形卡上离线私密跑团
+- 人类 GM 用它管规则、骰子和战图
+- 自建战役世界包与自创职业、NPC、遭遇
 
 ## 场景标签
 
- · 领域:游戏/TTRPG 工具
+ · 领域:游戏/TRPG 虚拟跑团工具
 
 ## 证据(README 行号)
 
 > L17: **Open Game Master** runs multiplayer (and solo) 5e
-> L19: AI you already have: **a local model** (llama.cpp, Ollama, LM Studio, vLLM), **an
-> L107: You need **Node 22.18+, 24 or 26+** (or Docker) and **a storyteller**: a local
+> L24: and narrator; a stack of server-side engines enforces the 5e rules for both the
+> L64:  A local model (llama.cpp, Ollama, LM Studio, vLLM; gpt-oss-20b on a 16 GB gaming card), an API key (OpenAI, OpenRo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cd3f09399a41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `657aaee32f5d` · [字段定义](../../DATASET.md)*

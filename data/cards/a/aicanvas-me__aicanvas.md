@@ -2,9 +2,9 @@
 
 ⭐ 82 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aicanvas-me/aicanvas) · [官网](https://aicanvas.me) · 组织维护
 
-**为 AI 编码代理提供的 React 设计系统与 78 个 MIT 组件库**
+**面向 AI 编码 agent 的 React 设计系统与 78 个 MIT 组件库**
 
-提供一套 React 设计系统与 78 个 MIT 许可的成品组件，通过 shadcn CLI 或 MCP server 安装为项目内的真实源码而非依赖。组件按 Cards/Glass/Backgrounds 等 11 类组织，要求 Tailwind CSS v4、React 19 与 Framer Motion。面向使用 Claude Code、Codex、Cursor 等 AI 代理的开发者：目录配有 AI Brain 规则文件、llms.txt 纯文本接口与 remix prompts，代理可自行搜索、读取并安装组件。另有 Premium 专有产品线（更多组件、可安装 Brain、agent skills），需免费账号才能使用 CLI 一键安装。
+提供一套 React 设计系统与 78 个免费 MIT 组件/区块，通过 shadcn CLI 或 MCP server 安装为真实源码（非依赖包），并包含免费的 Andromeda Legacy 设计系统（39 组件、4 模板）与 820 个 Line 图标。安装 CLI 需免费账号 token 认证；另有闭源 Premium 目录（含 AI Agent UI 组件、可安装 AI Brain 规则文件与 agent skills）。运行要求 Tailwind CSS v4、React 19 与 Framer Motion。仓库同时承载 aicanvas.me 网站源码，克隆后本地可运行完整免费目录。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 78 个 MIT 组件与 Andromeda Legacy 免费设计系统（39 组件）安装为项目内源码
-- MCP server 让 Claude Code/Codex/Cursor 等代理自主搜索、读取、安装组件
-- 提供 llms.txt、.md 页面与 remix prompts 等无 MCP 的纯文本接入方式
-- 每个设计系统附带 AI Brain 规则文件供代理在构建前读取
+- 78 个 MIT 组件按 11 个类别组织，含玻璃拟态、WebGL 背景、3D 着色器等
+- 通过 shadcn CLI 或 MCP server 安装为项目内真实源码
+- 提供 /llms.txt、组件页 .md 等 AI 可读的纯文本接口
+- 每个设计系统附带 AI Brain 规则文件供 agent 构建前读取
 
 ## 适用场景
 
-- 让 AI 编码代理基于统一设计系统生成整屏界面
-- 在 React/Next.js 项目中直接复制成品动画组件源码
-- 为 AI 代理接入组件目录（MCP 或纯文本清单）
+- 用 Claude Code/Cursor 等 agent 检索并安装成品 React 组件
+- 为新项目引入带动画的完整设计系统
+- 通过 MCP 让 agent 自主搜索、读取组件目录
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:前端开发/组件库
 
 ## 证据(README 行号)
 
 > L8:  A complete React design system for Claude, Codex, Cursor or any AI agent, plus
-> L67: Tailwind CSS **v4**, React 19, and Framer Motion for most components. Written against
+> L9:  78 free MIT components and blocks that fit it or any other
+> L148: Each system has an **AI Brain**: the written rules an agent reads before it
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `16e8684216a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `070137baa50c` · [字段定义](../../DATASET.md)*

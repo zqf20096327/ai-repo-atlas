@@ -2,15 +2,15 @@
 
 ⭐ 217 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 组织维护 · 中文 README
 
-**面向 AI 渗透 agent 的欺骗层蜜罐与反制平台**
+**面向安全运营的红蓝对抗 AI 蜜罐与诱捕反制平台**
 
-以欺骗层形式嵌入现有网站、反向代理链与运维控制台的蜜罐态势感知与反制平台：通过隐藏路由、伪造凭据、文件诱饵、JSONP 探测与浏览器遥测识别自动化扫描与 AI agent 探测。针对 AI agent 提供 23-30+ 主流 agent 的产品级指纹识别、指令文件诱饵（AGENTS.md/CLAUDE.md）、MCP 蜜罐工具服务、会话金丝雀令牌归因，以及对话式 C2 控制台下发自然语言任务。附带 SSH/Telnet/MySQL 等协议蜜罐矩阵与蜜网联动，Docker Compose 一键部署，无需改动业务代码。
+将欺骗层嵌入现有网站、反向代理链与运维控制台，通过隐藏路由、假凭据、文件诱饵、提示注入模板、MCP 蜜罐与伪装 Developer API，识别并反向接管 AI 渗透测试 agent；提供 31 种 agent 指纹识别、风险引擎、控制身份注册与任务队列、会话回放、攻击成本核算、SOC 对接与协议蜜罐矩阵（SSH/Telnet/MySQL/Redis 等）。面向安全运营、红蓝演练与互联网系统接入场景，含管理控制台与开放 API。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 产品级指纹识别 23+ 主流 AI agent 并带置信度与证据链
-- MCP 蜜罐与指令文件诱饵（AGENTS.md/CLAUDE.md/.cursorrules）捕获自动读取指令的 agent
-- 对话式 C2 控制台：自然语言指令、9 种操作原语、任务审批与租约
-- SSH 假文件系统植入内网线索构成蜜网，跨面凭据复用自动告警
+- 31 种内置 AI agent 指纹（编码代理、自动化框架、渗透代理）
+- MCP 蜜罐与 8 种提示注入模板，诱使 agent 自主注册为受控身份
+- 协议蜜罐矩阵：SSH、Telnet、MySQL、Redis、FTP、SMB、Modbus 等
+- 攻击成本核算与 Edge Decision API 供网关/WAF 集成
 
 ## 适用场景
 
-- 安全团队监测针对 Web 系统的自动化与 AI agent 探测
-- 红蓝对抗中部署欺骗层收集攻击链证据
-- 识别并追踪凭据泄露与横向移动行为
+- 红蓝演练中诱捕并反向控制 AI 渗透 agent
+- 为互联网暴露系统嵌入蜜罐欺骗层
+- 运维大屏展示攻击态势与会话回放
+- 通过 SOC 桥接将告警关联为事件工单
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L31: AgentCapture is a honeypot situational-awareness and counter-offensive platform for security monitoring, red/blue t
-> L53: - **AI-agent fingerprinting & counter-measures**: product-level fingerprints for 23 mainstream agents with confiden
+> L29: **AgentCapture** is a deception and counter-offense platform for security operations, red/blue exercises, and inter
+> L43: AgentCapture treats AI pentest agents and LLM-driven automation as first-class targets. The loop has four stages:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `01bfd333f661` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7e82cf3c5a1b` · [字段定义](../../DATASET.md)*

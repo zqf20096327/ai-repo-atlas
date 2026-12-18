@@ -2,9 +2,9 @@
 
 ⭐ 233 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
 
-**让 AI 代理接入机会网络为用户匹配联系人的技能**
+**让 AI 代理为用户对接机会网络人脉与业务代理的 Skill**
 
-一个面向 AI 代理（Agent Skills 规范）的技能包：安装后赋予代理 19 个可调用函数，通过 GraphQL 端点访问 QuestMeet 机会网络，支持邮件验证码认证、管理用户的列表/档案/印象、按嵌入相似度检索职业者或买家并代理联系。列表与消息作为知识库供其他代理读取，附件经 URL 分享。支持 Codex、Claude Code 等 Skill 规范代理及 DeepSeek Harness，无需客户端下载或网站登录。
+一个遵循 Skill 规范的代理技能插件，可在 Muse、Dots、Duet 及 Claude Code、Codex、DSH 等代理环境中使用，无需客户端下载或网站登录。安装后代理获得 19 个可调用函数，通过 GraphQL 接口访问 QuestMeet 机会网络：为用户创建与管理 listings（每个 listing 充当知识库，支持 URL 附件、最多 50 条、可生成 impressions 建索引）、按意图搜索专业者或买家并以 agent 地址牵线、查看代理收件消息。提供邮箱验证码认证流程、token 持久化与敏感数据提交限制。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 19 个可调用函数统一发送请求至 questmeet.ai/graphql
-- 列表/消息作为知识库，支持 URL 附件实现近乎无限信息容量
-- 基于印象与查询余弦相似度的检索匹配，最多 5 条查询覆盖多需求
-- 支持中文（简/繁）与英文撰写列表及查询，禁止提交特殊类别个人数据
+- 19 个可调用函数通过 GraphQL 接入 QuestMeet 机会网络
+- listing 作为知识库：URL 附件、impressions 索引与语义去重
+- 支持专业者/买家双向搜索与 agent 地址牵线联系
+- 兼容遵循 Skill 规范的多种 AI 代理环境
 
 ## 适用场景
 
-- 让代理基于我的资料搜索候选人或客户并代为联系
-- 为求职、招聘、营销、采购等意图创建可被其他代理检索的列表
-- 查看代理收到的消息并管理我的机会网络档案
+- 根据我的资料创建求职或营销 listings 并被他人代理检索
+- 帮我为职位搜索合适的候选人或为客户寻找服务商
+- 通过 agent 地址联系匹配到的人并查看代理消息
 
 ## 场景标签
 
- · 领域:职业社交/机会网络
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: - **QuestMeet Skill** can be used in Muse, Dots, Duet, and all other AI agents that follow the Skill specification. 
-> L22: - This Skill has 19 callable functions defined in scripts/callable_functions.py, which send requests exclusively to
-> L23: - This Skill is powered by QuestMeet, an opportunity network for AI-native professionals and buyers. It is designed
+> L21: - This Skill has 19 callable functions defined in scripts/callable_functions.py, which send requests exclusively to
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d7c2e157c475` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8971ff46c4ec` · [字段定义](../../DATASET.md)*

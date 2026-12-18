@@ -2,9 +2,9 @@
 
 ⭐ 117 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/Necolizer/awesome-rl-for-agents) · 个人维护
 
-**面向研究者的强化学习训练 LLM Agent 论文资源清单**
+**面向研究者的 Agent 强化学习论文与资源精选清单**
 
-个人维护的持续更新清单，收录将强化学习应用于训练或调优 LLM/MLLM Agent 的论文、工具与演示。按主题组织：GUI/计算机使用 Agent、深度研究 Agent、工具使用、自我博弈、Agent 记忆、多模态 Agent、技能增强与 RL 扩展等类别，每条附 arXiv 链接，多数附代码仓库或博客链接。作者声明该清单不与任何综述关联，属个人资源集合。
+个人维护的精选清单（awesome list），收集将强化学习应用于训练或调优 LLM/MLLM agent 的论文、工具与演示，按主题分为计算机使用 agent、研究/搜索 agent、工具使用、自博弈、记忆、多模态等类别。每条目提供 arXiv 链接，多数附代码仓库、模型权重或博客链接。作者声明与任何综述无关，属个人持续更新的资源集合，无安装或运行内容。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 8+ 主题分类收录 RL for Agents 论文（GUI Agent、深度研究、工具使用、自我博弈、记忆等）
-- 多数条目附 arXiv 预印本、代码仓库与博客链接
-- 覆盖 UI-TARS、Search-R1、Kimi-Researcher、Tongyi DeepResearch 等代表性工作
+- 收集 RL 训练 LLM agent 的论文、工具与演示
+- 按 Computer-using / Research / Tool-using / Self-play / Memory / 多模态等主题分类
+- 多数条目附代码仓库、模型权重或博客链接
+- 作者声明为个人持续更新的活文档
 
 ## 适用场景
 
-- 查找用强化学习训练 LLM Agent 的相关论文
-- 调研 GUI/计算机使用 Agent 的 RL 训练方法
-- 了解深度研究型 Agent 与工具集成 RL 的研究进展
+- 查找用强化学习训练 LLM agent 的相关论文
+- 调研 GUI/计算机操作 agent 的 RL 训练方法
+- 了解工具使用与搜索类 agent 的 RL 研究进展
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L3: A curated list of reinforcement learning (RL) for agents.
 > L5: > This list collects papers, tools, and demos that demonstrate how reinforcement learning can be applied to train or
+> L9: ## 📚 Papers & Research
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4ddbf99e5663` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `95eed7dcda2f` · [字段定义](../../DATASET.md)*

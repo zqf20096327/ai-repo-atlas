@@ -2,9 +2,9 @@
 
 ⭐ 106 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Scottcjn/awesome-agents) · [官网](https://rustchain.org) · 个人维护
 
-**面向开发者的 AI agent 平台与框架策展清单**
+**AI agent 平台/框架/协议/工具的策展清单**
 
-一份按类别组织的 AI agent 生态资源清单，收录托管平台、编程框架、agent 间通信协议、可观测工具等条目，每个条目附一句事实性简介与仓库/官网链接。覆盖多 agent 框架、inter-agent 协议（A2A、MCP）、区块链激励系统与沙箱运行时等内容。清单本身不含安装步骤或代码，属于导航型知识聚合，适合需要了解 agent 生态全景并按类别检索资源的读者。
+以 awesome list 形式收录 AI agent 生态资源的目录，覆盖托管平台（AutoGPT、Dify 等）、编程式框架（LangChain、CrewAI 等）、agent 间通信协议以及可观测性、区块链激励等基础设施类别。条目为一句话描述的链接集合，面向希望了解或选型 agent 基础设施的读者；README 本身不包含安装命令与运行说明，内容按章节目录组织并持续更新。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Platforms / Frameworks / Agent-to-Agent Protocols 等类别组织条目
-- 收录 A2A、MCP、Agent Protocol 等互操作协议条目
-- 条目覆盖托管平台、代码库、IDE、沙箱运行时与可观测工具
+- 按 Platforms / Frameworks / Agent-to-Agent Protocols 等章节分类组织条目
+- 覆盖多智能体框架、通信协议、社交平台、区块链激励与可观测性工具
+- 每条为链接加一句话功能描述的纯目录形式
 
 ## 适用场景
 
-- 为项目选型时按类别浏览 agent 框架与平台
-- 了解 agent 间通信协议生态有哪些开放标准
-- 查找沙箱运行时、可观测性等 agent 基础设施资源
+- 为构建 agent 应用寻找合适的框架或托管平台
+- 了解 agent 间通信协议与基础设施生态现状
+- 对比不同编码 agent 与桌面 agent 工具的定位
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `81f02ef291b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5cd7414975b5` · [字段定义](../../DATASET.md)*

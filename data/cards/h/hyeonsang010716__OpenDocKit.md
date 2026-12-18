@@ -1,16 +1,16 @@
 # hyeonsang010716/OpenDocKit
 
-⭐ 88 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护 · 中文 README
 
-**为开发者将 PDF/Office/HWP 等文档转为 LLM 可用的 Markdown**
+**把 PDF/Office/HWP 等文档转成 LLM 可用的 Markdown 的 Python 库**
 
-一个 Python 文档转换库：通过单个 convert_file 函数把 PDF、DOCX、PPTX、XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件和图片转换为 Markdown，保留合并单元格、多栏 PDF、脚注、公式（转 LaTeX）等结构。无需 GPU、无需下载模型，离线确定性运行；图片与扫描页可接入 OpenAI/Anthropic/Gemini 视觉模型描述或转录。提供 LangChain/LlamaIndex/LightRAG 加载器、MCP server、CLI 及 Dify、Open WebUI 等集成。MIT 许可，需 Python 3.11.5+。
+单一 Python 函数的文档解析库：将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件和图片转为结构保留的 Markdown，处理合并单元格、多栏 PDF、无边框表格、公式转 LaTeX 等边角情况。自带从零实现的 HWP 5.x 解析器，按内容而非扩展名识别文件类型，针对不可信上传有资源限制与独立工作进程隔离。无 GPU、无模型下载，转换离线且确定性；图片描述需自行接入视觉模型。提供 CLI、LangChain/LlamaIndex/LightRAG 加载器、MCP server 及 Dify、Claude Code 等插件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 从零实现的 HWP 5.x/HWPX 解析器，支持韩文办公文档
-- 按内容而非扩展名检测格式，对不可信上传有内存/时间限制的隔离 worker 进程
-- 提供 LangChain、LlamaIndex、LightRAG、MCP server、Dify、Open WebUI 等集成
-- max_chars 字符预算在超限时直接停止而非事后截断
+- 覆盖 HWP/HWPX 等韩式办公文档的自研解析器，含 CP949 检测与 NFC 归一化
+- 按内容而非扩展名识别文件类型并给出警告
+- 图片/扫描页可接入 OpenAI、Claude 或 Gemini 描述或转写
+- 提供 LangChain、LlamaIndex、LightRAG 加载器、MCP server 与 Dify/Claude Code/OpenClaw 插件
 
 ## 适用场景
 
-- 把韩文 HWP 报告或 Excel 表格转成 Markdown 供 RAG 系统索引
-- 给 agent（MCP/Claude Code/Dify）提供本地文档的读取能力
-- 批量将混合格式文档库统一转为 LLM 训练或检索用文本
+- 为 RAG / 知识库预处理上传的各类文档
+- 批量转换韩文 HWP 报告为 Markdown
+- 通过 MCP 让本地 agent 读取机器上的文档
+- 部署文档转换服务并隔离恶意上传文件
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  Turn any document into clean, LLM-ready Markdown.
-> L5:  One Python function. No GPU, no model to download, MIT licensed.
-> L46: - **At home in Python.** One `pip install` and one function. There are loaders for LangChain, LlamaIndex and
+> L143: opendockit-mcp --root ~/Documents     # MCP server: Claude, Cursor and other agents read your documents as Markdow
+> L175: Installed next to Langflow 1.13 or later, OpenDocKit adds an **OpenDocKit**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ea70e7581d58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b2357abb081f` · [字段定义](../../DATASET.md)*

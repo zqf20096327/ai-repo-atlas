@@ -2,9 +2,9 @@
 
 ⭐ 238 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
-**开发者可自托管的浏览器 agent：页面控件驱动、逐句引用出处的任务执行**
+**给 agent 一个浏览器：执行网页任务，每条结论附页面引文**
 
-以 Python 库、CLI、Node/Go SDK、MCP server 与 Electron 桌面应用形态提供的浏览器 agent：把页面索引为编号控件交给 LLM 选择动作（无可维护选择器），回答中每条声明附页面原文引用与定位链接；提交、支付、删除等不可逆动作与密钥输入由代码门控，支持步骤/时间/金额限额。默认经 OpenRouter 调用模型，也可指向 ollama/lmstudio/vllm 等本地端点免 API key 运行；另有官方托管 Cloud API 可选。
+一个浏览器 agent：将页面索引为可执行控件并由编号呈现给 LLM 选择动作，无法点击页面上不存在的元素；完整回答中每条声明附页面原文引文与可跳转链接，可传 schema 返回校验后的数据。提交、支付、删除等不可逆动作默认由代码拦截，密钥仅按声明来源输入、模型只见其名。提供 CLI、Python 库、Node/Go SDK、MCP server 与扩展，可自托管或调用托管 API。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 页面控件编号索引驱动 LLM 选动作，无需选择器维护
-- 回答每条声明附页面逐字引用与滚动定位链接
-- 不可逆动作与密钥由代码门控，模型仅见密钥名
-- CLI/Python/Node/Go SDK/MCP server/桌面应用多接口
+- 页面控件索引驱动动作选择，无需维护选择器
+- 每条回答声明附页面原文引文与定位链接
+- 代码级门控不可逆动作与密钥来源限制
+- CLI/Python/Node/Go SDK/MCP 多接口，本地或云端浏览器均可运行
 
 ## 适用场景
 
-- 让 agent 用自己已登录的 Chrome 完成下单、登录等网页任务
-- 要求答案每句话都能回溯到页面原文的网页信息提取
-- 本地模型端点下不泄漏数据到云端的浏览器自动化
+- 让 agent 在我已登录的 Chrome 里完成下单、填表等网页任务
+- 抓取页面信息并要求返回带引文可核验的答案
+- 内网自托管模型跑浏览器任务，数据不出内网
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: A browser agent that picks from the controls a page has, cites the page for every claim, and keeps
-> L59: |**Keys and billing**|Bring your own model key (`OPENROUTER_API_KEY`), or point both models at local endpoints with
-> L117: export FASTBROWSE_LLM_PROVIDER=ollama          # or lmstudio, vllm, custom
+> L15: - **It acts on what the page has.** Each page is indexed into the controls it has, and an LLM is shown them by numb
+> L22: - **Answers you can check.** Every claim in a complete answer cites a verbatim quote from the page, with a link
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fae16b96fcb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bb45a3904d2b` · [字段定义](../../DATASET.md)*

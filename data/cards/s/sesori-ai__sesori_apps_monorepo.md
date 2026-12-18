@@ -2,9 +2,9 @@
 
 ⭐ 148 · Dart · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
-**在手机上远程监控并操控本机 AI 编码 agent 的应用**
+**从手机远程监控与操控本机 AI 编码 Agent 的配套应用**
 
-Sesori 由手机端 App（iOS/Android）、桌面端 Bridge CLI 与中继服务器组成：Bridge 与本机运行的 AI 编码助手（Claude Code、Codex CLI、Copilot CLI、Cursor、OpenCode 等 12 种）建立本地连接，经 WebSocket 中继与手机配对；用户可在手机上浏览项目与会话、回答提问、批准步骤、启停任务并接收实时通知。流量经 X25519 密钥交换与 XChaCha20-Poly1305 端到端加密，中继只转发不透明的加密帧。许可为 FSL-1.1-ALv2（source-available）。
+Sesori 由手机端应用（iOS/Android）、桌面端（macOS/Linux）与 Bridge CLI 组成：Bridge 在本机与各编码助手对接，经 WebSocket 连接中继服务器，手机接入同一中继查看项目、会话与通知，并可在手机上回答问题、批准步骤、停止或重启任务。传输采用 X25519 密钥交换与 XChaCha20-Poly1305 端到端加密，中继只路由加密帧。Bridge 以 Functional Source License（FSL-1.1-ALv2）发布，凭据仅保存在本机。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Sesori 由手机端 App（iOS/Android）、桌面端 Bridge CLI 与中继服务�
 
 ## 能力要点
 
-- 支持 12 种 AI 编码助手的接入（原生协议与 ACP 两种集成方式），可在同一 Bridge 上并行运行
-- 手机端浏览会话、回答提问、批准步骤、启停任务，并推送实时通知
-- 端到端加密：X25519 临时密钥交换 + XChaCha20-Poly1305，中继不见明文数据
-- 提供 App Store / Google Play 安装包与 Bridge CLI 安装脚本
+- 支持 12 种编码助手的接入（OpenCode、Codex CLI、Copilot CLI、Claude Code、Cursor、Grok Build 等），多种基于 ACP 协议
+- 手机端远程批准、答复与停止/重启任务，含语音输入
+- X25519 + XChaCha20-Poly1305 端到端加密，中继不接触应用数据
+- Bridge 为 source-available（FSL-1.1-ALv2），可审计本机运行代码
 
 ## 适用场景
 
-- 离开电脑后继续在手机上推进 AI 编码任务
-- 长时间运行的编码任务完成或需要批准时即时收到通知
-- 多人/多设备场景下以端到端加密方式远程访问本机 agent 会话
+- 离开电脑后继续监控和推进 AI 编码会话
+- 长时间运行的任务完成或需要批准时在手机上收到通知并响应
+- 在同一台机器上并行管理多个编码助手的会话
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Sesori 由手机端 App（iOS/Android）、桌面端 Bridge CLI 与中继服务�
 
 > L7:  Sesori is the mobile cockpit for your AI coding sessions — OpenCode, OpenAI Codex CLI, GitHub Copilot CLI, Google A
 > L92: A lightweight Bridge runs on your laptop alongside your AI coding assistant. It connects to a relay server over Web
-> L119: |OpenCode|Deep native integration with a bridge-managed runtime.|
+> L111: - **Source-available license.** Released under the Functional Source License, Version 1.1, Apache 2.0 Future Licen
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8b216c4edc0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b0c6a816bc80` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 91 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
 
-**把 SSH 远程运维封装为 Agent 可调用的 CLI 工具**
+**给 AI Agent 用的 SSH 命令行工具：远程执行与文件传输**
 
-参考 ssh-mcp-server 能力设计改写的独立 CLI，支持列出本机 SSH 连接配置、在远端执行命令、上传/下载文件（含临时文件、断点续传、失败重试）、跳板机与 SOCKS5 代理、sudo/su 提权，以及命令黑白名单限制可执行命令。附带仅监听本机回环地址的可视化配置编辑器，凭据加密存储于 secrets.json，known_hosts 指纹校验。通过 SKILL.md 集成到 AI agent，JSON 输出便于脚本和 AI 解析。
+参考 classfang/ssh-mcp-server 的能力设计改写为独立 CLI（agentsshcli），把 SSH 远程执行、上传下载、连接配置管理封装为 Agent 可调用的本地命令。上传支持临时文件、断点续传与失败重试；通过命令白/黑名单正则限制可执行命令；内置仅监听本机的可视化配置编辑器，支持分组、标签、跳板机、SOCKS5 代理；凭据加密写入 secrets.json，并按 known_hosts 核对服务器公钥指纹。需 Node.js ≥18 与 npm ≥8，提供 macOS/Linux/Windows 预编译包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 远程执行、文件上传/下载、连接复用，封装为 agentsshcli 命令
-- 命令黑白名单（JS RegExp）限制 agent 可执行命令
-- 上传断点续传与大小校验；--json 输出真实退出码
-- known_hosts 指纹校验与凭据加密存储
+- 远程执行、上传（断点续传）、下载、连接列表管理等子命令
+- 命令白名单/黑名单正则限制与 --json 结构化输出
+- known_hosts 指纹核对、密码加密存储与 sudo/su 提权支持
+- 本地回环地址的可视化配置编辑器与 Agent Skill（SKILL.md）集成
 
 ## 适用场景
 
-- 让 AI agent 自动运维服务器、部署和更新 docker
-- 批量管理多台 SSH 服务器连接、分组与标签
-- 给 agent 配置命令白名单后执行受限远端操作
-- 在浏览器可视化编辑 SSH 连接配置并测试连接
+- 让 AI Agent 代为执行服务器运维命令与部署
+- 通过黑白名单约束 Agent 可在远端运行的命令
+- 管理多台 SSH 服务器的连接、分组与标签配置
+- 上传部署包到远端并支持中断续传
 
 ## 场景标签
 
- · 领域:开发者工具/远程运维
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `af8722cebcd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1ac23f51c88f` · [字段定义](../../DATASET.md)*

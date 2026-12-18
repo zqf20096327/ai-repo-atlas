@@ -2,9 +2,9 @@
 
 ⭐ 74 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Zonghang-FU/Meeting-Me) · [官网](https://github.com/Zonghang-FU/Meeting-Me/releases/latest) · 个人维护 · 中文 README
 
-**macOS 原生 Swift 会议助手：本地双语实时翻译、转录与 RAG 问答**
+**macOS 原生 Swift 会议助手：本地双语翻译、转录与 RAG 问答**
 
-面向 Mac 用户的会议辅助应用，约 19 MB 原生 Swift/SwiftUI 应用包，功能包括实时双语字幕、GPU 转录、本地 Micro-RAG 知识库与联网搜索问答，全部栈可离线运行。翻译引擎基于 macOS NaturalLanguage 句边界检测与流式句拼接；转录支持 Apple Speech、MLX、Core ML 及多家云 STT；RAG 使用 SQLite3 FTS5 与 vDSP 余弦检索，支持本地 GGUF/Ollama/在线 API 三种嵌入后端，并带三层重排。翻译模型 Hy-MT3 1.8B 通过 Metal llama-server 按需加载。需要 macOS 15.0+（部分功能要求 26.0+）与 Apple Silicon。
+纯 Swift/SwiftUI 编写的 macOS 会议悬浮面板应用：系统音频+麦克风双轨采集（含 WebRTC AEC3 回声消除）、实时双语字幕与流式翻译、GPU 转录（Apple Speech/MLX/Core ML/多家云端 STT/本地 whisper.cpp）、本地 Micro-RAG（Qwen3-Embedding GGUF、Ollama 或在线 API，SQLite FTS5 + vDSP 检索、三级重排）与基于全上下文的 AI 回答草拟。会后保存分轨音频、时间戳转录与结构化摘要。含隐身窗口保护（共享屏防截获、Dock 伪装、全局快捷键）。整个栈可 100% 离线运行；约 19 MB，无 Electron、按需下载模型与依赖。面向参加双语会议、需要字幕与当场作答的用户。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地流式翻译引擎：句拼接、子句切分、单句实时预览，Hy-MT3 1.8B 经 Metal GPU 运行
-- 14 种 STT 引擎可选（Apple Speech/MLX/Core ML/whisper.cpp 及多家云服务），并带本地回退切换机制
-- 模块化本地 Micro-RAG：按项目隔离的 SQLite 数据库、手动文件变更扫描、三层重排
-- 隐身窗口保护（屏幕共享屏蔽、全局快捷键、Dock 图标伪装）与单 Keychain 密钥库
+- 本地流式翻译引擎 + Hy-MT3 1.8B Metal GPU 原生翻译（102 语言自动检测）
+- 14 种 STT 引擎：Apple Speech、MLX（Nemotron/Qwen3-ASR）、Core ML、10 家云端及本地 whisper.cpp，带自动故障切换
+- 模块化本地 Micro-RAG：索引本地文档与历史会议，3 级重排、按会议手动开关、引用片段可查
+- 隐身模式：共享屏防截获、点击穿透、Dock 伪装、自定义全局快捷键
 
 ## 适用场景
 
-- 参加外语会议时获取实时双语字幕与滚动回看
-- 发言前基于本地文档与历史会议记录生成参考回答
-- 观看外语直播/讲座时使用独立双语字幕模式
-- 离线环境下进行会议转录、翻译与摘要
+- 跨语言会议中获取实时双语字幕，回看漏掉的句子
+- 轮到自己发言时一键生成基于本地笔记和会议上下文的回答
+- 将本地技术文档、简历、代码库索引进项目级知识库供会议问答
+- 观看演讲或外语直播时使用独立双语字幕模式
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Ultra-fast, near-human local bilingual translation & AI meeting sidekick for Mac — pure native Swift, zero subscri
 > L22: Jump into a two-hour call in another language with smooth live captions, scroll back anytime you miss a sentence, a
 > L24: **The entire stack can run 100% offline and free!** Pair **Apple Speech** or **MLX GPU transcription** with **nativ
+> L43: |📚 Local Micro-RAG knowledge base|**Built-in & optional!** Index entire local folders (PDF/DOCX/MD/Code) + past mee
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `067dd81c9c98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f76ce7d3eb32` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 81 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/adrianliechti/wingman) · 个人维护
 
-**统一接入多家模型供应商的 LLM 推理网关**
+**面向开发者的大模型推理网关：统一 API 接入多厂商**
 
-开源推理枢纽，将各模型供应商与本地运行时收拢在单一 OpenAI/Anthropic/Gemini 兼容 API 之后；以 YAML 配置声明供应商、模型、凭据、文档处理管线、工具与 Agent。内置 RAG（文档抽取、分段、检索）、工具与函数调用、MCP 服务端/客户端、路由与负载均衡、按供应商/模型的速率限制、令牌与 OIDC 认证、OpenTelemetry 可观测。以 Go 源码运行（task server 或 go run），优雅关闭支持请求排空。
+开源推理枢纽，把 OpenAI、Anthropic、Gemini、AWS Bedrock、Ollama、LLAMA.CPP 等厂商与本地运行时置于一个兼容 OpenAI/Anthropic/Gemini 的 API 之后，通过 YAML 配置即可启用 RAG、Agent、工具调用、MCP、路由、限流与 OpenTelemetry。提供轮询负载均衡、模型回退、每提供者/模型限流、静态令牌与 OIDC 认证。以 Go 实现，`task server` 或 `go run .` 启动；采样参数（temperature 等）不可配置。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单一入口提供 OpenAI/Anthropic/Gemini/Tavily/Exa/MCP 兼容端点
-- 支持 Ollama、LLAMA.CPP 本地运行时与 gRPC 自定义插件接入
-- 内置 RAG 管线、Agent 链、MCP server/client 与函数调用
-- 路由/负载均衡/速率限制/OIDC 认证/OpenTelemetry 集成
+- 单一入口兼容 OpenAI/Anthropic/Gemini/Tavily/Exa/MCP 多种 API 家族
+- 通过 gRPC 插件接入自定义模型、嵌入器、抽取器与工具
+- 内置 RAG 文档抽取/分段/检索管线与 Agent 工具链
+- 路由、负载均衡、限流与 OpenTelemetry 可观测性由配置驱动
 
 ## 适用场景
 
-- 统一网关管理多个模型供应商与本地部署
-- 搭建企业级 RAG 与知识检索应用
-- 为多步推理 Agent 工作流提供工具与函数调用
-- 高并发部署下做负载均衡与故障转移
+- 企业内用一个统一 API 聚合多家模型服务
+- 搭建文档问答的 RAG 管线
+- 高并发部署中的负载均衡与故障回退
+- 让现有 OpenAI/Anthropic 客户端直接复用后端任意模型
 
 ## 场景标签
 
-`RAG` `模型网关` · 领域:Agent 开发
+`模型网关` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Wingman is an open-source inference hub that simplifies building and deploying large language model (LLM) applicatio
+> L109: Developers can define providers, models, credentials, document processing pipelines, tools, and advanced AI workfl
 > L109: Developers can define providers, models, credentials, document processing pipelines, tools, and advanced AI workfl
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `398750ed088f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f4e7d2344f40` · [字段定义](../../DATASET.md)*

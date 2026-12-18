@@ -2,9 +2,9 @@
 
 ⭐ 146 · JavaScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://wool.softsky.site/?sort=new) · 个人维护 · 中文 README
 
-**把 Gemini 等云端 AI 接入本地电脑的 MCP 中枢，提供 53 个本地工具**
+**MCP 服务器：让 Gemini 等云端 AI 直接操作本地电脑**
 
-一个本地 MCP 服务器（npm 包，Node 运行），把 Gemini 网页/桌面/手机端及其他云端 AI（Meta Muse、Today、Manus Cue、Claude、ChatGPT、Open WebUI 等）通过远程 MCP 或 OpenAPI 3.1 接口连到本机，提供 53 个工具、9 大分组：文件批量读写与校验失败自动回滚、持久中文终端（PowerShell/Bash/Python/Node）、浏览器调试与 CUA 操控、桌面控制与离线 OCR、向本机 Claude Code/Codex/Gemini CLI 等派活。带 127.0.0.1 回环的可视控制台、OAuth 2.1 PIN 门禁、目录白名单与审计日志。支持 Windows/macOS/Linux。
+本地运行的 MCP 服务器，将 53 个本地工具（9 大功能组）通过远程 MCP 接口接入 Gemini 网页/桌面/手机端，并支持给 Meta Muse、Today、Manus Cue、Claude、ChatGPT 等云端 AI 开独立链接，每条链接可单独勾选工具分组。工具覆盖文件读写与代码修改（验证失败自动回滚）、持久中文终端、浏览器 DevTools 与桌面操控、多 Agent 派单。自带本机控制台（127.0.0.1 回环）、OAuth 2.1 PIN 门禁、目录白名单与审计日志。支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 53 个本地工具分 9 组，支持按客户端独立勾选与权限隔离
-- 多步流水线（最多 15 步）与改码验证失败自动回滚
-- 多端标签页隔离、桌面操作排队防冲突、共享本地记忆
-- 本机 Mission Control 控制台：实时执行视图、P95 耗时看板、一键熔断
+- 53 个本地工具按 9 大功能组开关，可按客户端细粒度授权
+- 代码修改带自动检查与回滚（检查点一键还原）
+- 浏览器与桌面操控：DevTools 调试、CUA 操作、离线 OCR
+- 可派活给本机 Claude Code/Codex/Gemini CLI 等工具
 
 ## 适用场景
 
-- 让网页版/手机端 Gemini 直接读写本机代码并跑测试
-- 多个云端 AI 同时操控同一台电脑而不互相抢工具
-- 给本机的 Claude Code/Codex 等 CLI 派发后台任务
-- 浏览器自动化中遇到扫码登录时转人工接力
+- 在手机或网页版 Gemini 里远程查文件、改代码、跑脚本
+- 让云端 AI 操作浏览器完成填表、调试等本机任务
+- 多款云端 AI 共用一台电脑并隔离各自工具权限
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`多智能体` `浏览器自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: *支持 Windows / macOS / Linux · 内置 53 个本地工具（9 大功能组按需开关）· 开箱即用可视控制台 · 免费永久公网直连*
-> L52: **Gemini Local Master Hub（v2.10.1）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
-> L57: - **当「总指挥」，把电脑里所有 AI 和工具串起来**：遇到大工程，可以让 Gemini 直接派活给你自己勾选的本机 AI（Claude Code / Codex / Cline / OpenCode / Aider / DS
+> L52: **Gemini Local Master Hub（v2.11.0）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
+> L91: |**Gemini（网页版 / 桌面端 / 手机端）**|远程 MCP（主力推荐）|默认链接粘贴进 Gemini「关联应用」就能直连；电脑开对话后手机 App 也能继续用，手机浏览器网页版可直接新开对话 ✅|
+> L98: |**本地 IDE / 桌面端（Cursor / Claude Desktop / VS Code / Antigravity）**|标准本地模式（`--stdio`）|一行命令 `npx -y gemini-local-mast
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d906c2e67d76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e17ff08c9cc7` · [字段定义](../../DATASET.md)*

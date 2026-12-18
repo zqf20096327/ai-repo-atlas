@@ -2,9 +2,9 @@
 
 ⭐ 248 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/uncbiag/uniGradICON) · 组织维护
 
-**医学图像配准基础模型：跨数据集预训练，供研究人员使用**
+**医学影像配准基础模型：跨数据集/模态对齐医学图像**
 
-基于 GradICON 在 COPDGene、OAI、HCP、L2R-Abdomen 等多数据集上训练的深度学习医学图像配准模型，支持 MRI/CT/CBCT 多模态，发布 uniGradICON 与多模态 multiGradICON 两个模型。提供 CLI（unigradicon-register/warp/finetune）、Colab notebook 与 3D Slicer 5.7.0 官方扩展三种使用方式，模型权重自动下载；实例优化支持 LNCC/lncc2/MIND SSC 相似度、Dice 损失、强度守恒损失（CT）与掩码输入，并可在自有数据上微调。对应 MICCAI 2024 与 WBIR 2024 论文。
+基于 GradICON 在多个数据集（肺部/膝关节/脑部/腹部 CT 与 MRI）上训练的深度学习配准模型，输出图像间的变换与配准后图像。提供三种使用途径：pip 安装的 CLI（unigradicon-register / unigradicon-warp / unigradicon-finetune）、Colab notebook、3D Slicer 扩展（需 Slicer >=5.7.0 及 PyTorch 扩展）。支持实例优化及其迭代次数/相似度度量（LNCC、MIND 等）调节、掩码、Dice loss、CT 强度守恒损失，可在自有数据上微调，模型权重自动下载。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 跨 4 个训练数据集（肺/膝/脑/腹部，CT 与 MRI）预训练的配准基础模型
-- CLI/Colab/3D Slicer 扩展三种推理途径，权重自动下载
-- 实例优化支持三种相似度度量、Dice 损失与 CT 强度守恒损失
-- 提供在自有数据上微调的 finetune 命令与指南
+- CLI 一条命令完成配准，权重自动下载
+- 支持实例优化、掩码、Dice loss、CT 强度守恒损失
+- 提供 3D Slicer 官方扩展与 Colab notebook 两种图形化途径
+- 支持在自有数据上微调并加载自定义权重
 
 ## 适用场景
 
-- 研究者对脑/肺/膝/腹部 CT-MRI 图像做配准
-- 在 3D Slicer 中直接调用预训练配准模型
+- 把不同患者或同一患者不同时间的 CT/MRI 影像对齐
+- 通过 3D Slicer 界面可视化配准结果与变换
 - 在自有医学影像数据上微调配准模型
 
 ## 场景标签
 
- · 领域:医学图像分析/配准
+`微调` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L12: `uniGradICON` is based on GradICON but trained on several different datasets (see details below).
-> L19: **uniGradICON: A Foundation Model for Medical Image Registration**
-> L28: The pre-trained uniGradICON and multiGradICON can be used via CLI, colab notebook, and Slicer Extension. The model 
+> L13: `uniGradICON` is based on GradICON but trained on several different datasets (see details below).
+> L14: The result is a deep-learning-based registration model that works well across datasets. More results can be found h
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `373414441087` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `849975a4313d` · [字段定义](../../DATASET.md)*

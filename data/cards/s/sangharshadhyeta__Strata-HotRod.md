@@ -2,9 +2,9 @@
 
 ⭐ 116 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
 
-**在 RTX 3060 + 30GB 内存上从 SSD 流式运行 125B MoE 模型的推理引擎**
+**在 12GB 显卡和低内存 PC 上以 SSD 分层加载运行大 MoE 模型的推理引擎**
 
-Strata 的分支（MIT），面向愿意动手调优的本地部署爱好者：将 MoE 模型的专家权重分层放置在显卡、内存与 SSD 上并预读热专家，从而在 12 GB VRAM / 30 GB RAM 的消费级机器上运行 78-111 GB 的 Qwen3.8-Flash-Next（50-70 tok/s）与 Qwen4-35B-A3B（MTP 草稿下 140+ tok/s，262K 上下文）。CMake+CUDA 源码编译，Python 工具打包模型索引，通过 server.py 提供 HTTP 服务，数据不出本机。仅作者自己的 NVIDIA 卡测试过。
+Strata 的分支（MIT 许可），是一个本地推理引擎：将 MoE 模型的专家权重分层放置在 VRAM、RAM 与 SSD 上，并预判读取专家，从而在单张 RTX 3060（12GB）与约 30GB 内存的 PC 上运行 78-111GB 的 GGUF 量化模型，README 报告 15-140+ tokens/s、最高 262K 上下文。通过 cmake 从源码编译构建，依赖 CUDA 与 GGUF 模型文件，经 stdin 引擎或附带 Python 服务器对外提供生成服务。仅作者自己的 NVIDIA 硬件经过测试，面向愿意自行调优的本地部署用户。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Strata 的分支（MIT），面向愿意动手调优的本地部署爱好者：�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家热/温/冷分层：显卡→内存→SSD，并预读即将路由的专家
-- 同一引擎运行 Qwen3.8-Flash-Next 与 Qwen4-35B-A3B，架构从模型文件读取
-- MTP 草稿、VRAM 专家缓存（命中率 92-95%）、int8 KV 缓存
-- VRAM 安全线参数为其他程序保留显存（默认 512 MiB）
+- 专家分层：VRAM 热、RAM 温、SSD 冷，支持 111GB 模型跑在 30GB 内存 PC
+- MTP 草稿与预读机制，README 报告 Qwen4-35B-A3B 140+ tokens/s、262K 上下文
+- 附带 serve/server.py 以配置文件启动引擎并提供 HTTP 服务
+- 支持 int8 KV 缓存与 VRAM 安全余量设置
 
 ## 适用场景
 
-- 在一张 RTX 3060 游戏卡上本地运行百亿级 MoE 大模型
-- 内存有限的机器上以 SSD 换内存跑大模型
-- 搭建本地推理服务，数据不离开本机
+- 在没有云服务和高端显卡的家用 PC 上本地运行大型 MoE 模型
+- 为本地 LLM 服务搭一个可调参的推理后端
+- 研究 MoE 专家卸载与 SSD 分层加载的实现方式
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `98560f18752b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `84215b172a35` · [字段定义](../../DATASET.md)*

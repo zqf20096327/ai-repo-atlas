@@ -2,9 +2,9 @@
 
 ⭐ 176 · Python · 推送 2026-12-17 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
-**ComfyUI 插件：通过 Tela 运行时生成 MiniMax H3 图像与带音轨视频**
+**ComfyUI 插件：调用 Tela 运行时生成带音频的视频与图像**
 
-在 ComfyUI 中接入官方 Tela 运行时的自定义节点包，调用 MiniMax H3 模型生成图像与带音频的视频。功能覆盖 FL2VA 文本/首尾帧生视频、Ref2VA 多参考输入（最多九图、一参考视频、三个音频参考）、帧定位 pin、加速 LoRA 六步采样、原生与两段式 AV Latent 放大、分段长视频续写与指令式图像编辑。提供运行时版本管理与 Windows/Linux 安装恢复，性能控制含 VRAM 与系统内存预算、模型驻留与采样预览。
+在 ComfyUI 中接入官方 Tela 运行时的自定义节点包：生成带音频的视频、按指令编辑图像、替换视频中的主体、对已有图像与视频做升采样。支持 FL2VA 文本/首尾帧生视频、Ref2VA 多参考图与音频参考、帧钉控制、六步采样加速 LoRA、原生与两段式 AV Latent 升采样、长视频分段续写，以及 Tela Check Runtime 对 FFprobe/FFmpeg 与运行时版本的检查与在线更新。提供 Windows 与 Linux 安装路径、10+ 示例工作流，README 含简体中文版。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- FL2VA 文本/首帧/首尾帧生成带音频视频；Ref2VA 支持九图+参考视频+多音频参考
-- 加速 LoRA 六步 Pika 采样，多适配器堆叠且各自独立强度与应用模式
-- 原生与两段式 AV Latent 上采样，支持分段长视频与逐段换提示词
-- Tela Check Runtime 管理运行时版本，支持 cu128/cu134 与官方包导入
+- FL2VA 从文本、起始图像或首尾帧生成带音频的视频；Ref2VA 组合最多 9 张参考图、1 个引导视频与 3 路音频参考
+- 帧钉（Frame pins）在指定帧号放置图像引导内容；支持自动或手动窗口的长视频分段续写
+- 加速 LoRA 支持六步采样，可在单个节点堆叠多个适配器并独立设置强度
+- Tela Check Runtime 分别检查 FFmpeg/FFprobe，支持在线安装或导入验证档案及运行时升级
 
 ## 适用场景
 
-- 在 ComfyUI 工作流里从文本或参考素材生成带音频的视频
-- 用参考图和参考视频合成指定角色或动作的视频片段
-- 对已生成的视频片段做高分辨率放大与分段续写
-- 用指令编辑已有图片或从文本生成图像
+- 在 ComfyUI 里用文本或参考图生成带音频的视频
+- 替换视频中的角色或物体，保持动作与时间同步
+- 对已有图像和视频做独立升采样
+- 按分段提示词续写生成长视频
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L13: Generate MiniMax H3 images and video with audio in ComfyUI using the official Tela runtime. **New Windows and Linux
-> L17: - **FL2VA** generates video with audio from text, a starting image or a pair of first and last frames.
+> L11: ## What this plugin implements
+> L13: Use the official Tela runtime in ComfyUI to generate videos with audio, edit images, replace a subject in a clip, o
+> L34: ### Key Features
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0aba4e358542` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `13f34770c6b9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
-**面向研究者的对比强化学习 PyTorch 实现库**
+**研究者的对比强化学习 PyTorch 实现库**
 
-实现 Eysenbach 等人 2022 年起的对比强化学习研究路线的 PyTorch 训练库：提供 ContrastiveRLTrainer 训练器，支持多时间尺度 discount conditioning、正交转移 critic（C-Slerp）、时间距离正则化与基于 Gymnasium 存活信号的 safe CRL，附带 cartpole、lunar、公寓导航等训练脚本，可直接用 uv 运行实验，并附 20 余篇相关论文引用。以 pip 包发布，面向复现与跟进该研究线的使用者。
+lucidrains 维护的 PyTorch 研究代码库，跟随 Eysenbach 等人 2022 年起的目标条件对比强化学习研究线。提供 pip 包 contrastive-rl-pytorch 与 ContrastiveRLTrainer 训练器，实现多时间尺度折扣条件、正交转移 critic（C-Slerp）、时间距离正则化、安全 CRL 生存预测等模块，附 CartPole、LunarLander、双目视觉导航训练脚本，用 uv 运行测试。面向研究者复现与实验，引用文献达 20 余篇。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 提供 ContrastiveRLTrainer 及多个扩展 critic（正交转移/时间正则/安全存活预测）
-- pip 发布 contrastive-rl-pytorch，uv 运行训练脚本
-- 支持多时间尺度 discount conditioning 与连续/离散控制示例
-- 附 20 余篇相关论文的 BibTeX 引用
+- 提供 ContrastiveRLTrainer 训练器与多模块扩展实现
+- 支持多时间尺度折扣条件（Geometric Horizon Models）
+- 安全 CRL：生存预测器与 survival-mass 加权 InfoNCE
+- 附 train_cartpole/train_lunar/train_microduck_apartment 等训练脚本
 
 ## 适用场景
 
-- 复现对比强化学习相关论文实验
-- 在 cartpole/lunar 等环境上跑 goal-conditioned RL 基线
-- 研究 RL 与自监督表征统一的机制
+- 复现对比强化学习论文实验
+- 研究目标条件 RL 的表示学习机制
+- 测试安全约束下的目标到达策略
+- 进行双目视觉导航类强化学习实验
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: This is important not because of contrastive learning, but because it happens to be a special case where the RL and 
-> L21: from contrastive_rl_pytorch import ContrastiveRLTrainer
+> L5: For following a new line of research that started in 2022 from Eysenbach et al.
+> L14: $ pip install contrastive-rl-pytorch
+> L20: import torch
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bd83e474ec0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `48e6f4c178eb` · [字段定义](../../DATASET.md)*

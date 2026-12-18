@@ -2,9 +2,9 @@
 
 ⭐ 3,152 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rafska/awesome-local-llm) · 个人维护
 
-**本地运行 LLM 的平台、工具与资源清单**
+**本地运行 LLM 的平台、引擎、模型与工具策展清单**
 
-一个 awesome 类策展清单，收录帮助在本地运行大语言模型的平台、推理引擎、用户界面、模型资源与基准测试条目。按类别组织：推理平台、推理引擎（ollama、llama.cpp、vllm 等）、前端界面、通用/代码/多模态/图像/音频等具体模型，以及基准与模型提供方。条目均为带一句话简介的外链，README 本身不包含代码、安装命令或运行说明，仅面向寻找本地 LLM 生态资源的读者。
+按本地化运行 LLM 主题组织的策展清单，条目分为推理平台、推理引擎、用户界面和模型资源等类别：平台类收录 LM Studio、LocalAI、jan 等桌面/本地服务，引擎类收录 ollama、llama.cpp、vllm、sglang 等，模型部分按通用、代码、多模态、图像、音频等子类列出开源模型及基准/排行榜资源。面向希望在本地硬件上运行大模型的用户，本身不提供软件安装或运行方式，仅以链接列表形式维护目录。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录推理平台、推理引擎、UI 前端、模型与基准等多类条目
-- 按用途分类：通用、Coding、Decision、Multimodal、Image、Audio
-- 覆盖 Apple Silicon、AMD、Intel、NPU 等本地运行相关条目
-- 纯策展清单，条目为一句话简介加外链
+- 覆盖推理平台、推理引擎、用户界面三大工具类别
+- 模型条目按通用/代码/决策/多模态/图像/音频分类组织
+- 附带基准、排行榜与模型供应商资源链接
 
 ## 适用场景
 
-- 挑选适合自己硬件的本地 LLM 推理引擎
-- 查找可离线运行的开源模型与语音/图像模型
-- 了解本地 LLM 生态有哪些平台和前端界面
+- 为本地部署挑选合适的推理引擎或桌面客户端
+- 按任务类别查找可本地运行的开源模型
+- 了解本地 LLM 生态中的基准与评测资源
 
 ## 场景标签
 
@@ -37,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome local LLM
 > L2: A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally
+> L17: ## Inference engines
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f29dbff45cae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ad0802f42026` · [字段定义](../../DATASET.md)*

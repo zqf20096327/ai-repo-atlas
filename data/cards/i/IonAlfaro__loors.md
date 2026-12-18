@@ -2,9 +2,9 @@
 
 ⭐ 236 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/IonAlfaro/loors) · [官网](https://loors.dev) · 个人维护
 
-**本地优先的 AI agent 平台：桌面工作台、CLI 与自托管面板**
+**本地优先的 AI agent 与可复用工作流平台（桌面/CLI/自托管）**
 
-以 Tauri + Rust 构建的本地优先平台，提供桌面 Studio、CLI 与自托管 Web 面板三种形态，面向需要在本地运行 agent 与可重复工作流的开发者。核心机制：Agent Mode 提供文件树、Git diff、共享浏览器、子 agent 与四级权限控制；Workflow Studio 用可视化画布编排带检查与重试上限的工作流；模型侧支持内嵌 llama.cpp 运行本地 GGUF（CUDA/Vulkan/Metal/CPU）或接入多家 API。项目处于 alpha 阶段，macOS 版本未签名需手动处理 Gatekeeper。
+本地优先的 AI agent 与工作流平台，提供桌面 Studio、命令行与自托管 Web 面板三种形态。Agent Mode 可读取、编辑和测试项目，带实时 diff、共享浏览器、子 agent、后台命令与四级权限；Workflow Studio 以可视化方式定义带检查与重试上限的工作流，也可用自然语言描述由 Workflow Designer 生成。模型可选用内嵌 llama.cpp 运行本地 GGUF，或接入云端 provider；同一引擎可在终端、CI/CD 或服务器以 cron、webhook、Telegram、email 触发。处于 alpha 阶段，版本间可能有变动。
 
 ## 筛选速览
 
@@ -15,32 +15,31 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Agent Mode：读写并测试项目代码，含子 agent、共享浏览器与四级权限
-- Workflow Studio 可视化画布，支持 Loop Guard 重试与多种触发器（cron/webhook/Telegram/email）
-- 一键安装 llama.cpp 并自动检测 GPU，可浏览下载 Hugging Face GGUF 模型
-- Headless CLI + 自托管面板，含 per-token 角色、JSONL 审计日志与 Prometheus 指标
+- Agent Mode：读写测试项目，带 live diff、子 agent、后台命令与四级权限
+- Workflow Studio：可视化工作流，检查不过自动重试，支持自然语言生成
+- 内嵌 llama.cpp 运行本地 GGUF（CUDA/Vulkan/Metal/CPU），或接云端 provider
+- 同一引擎支持 CLI、CI/CD、HTTP API 与 cron/webhook/Telegram/email 触发
 
 ## 适用场景
 
-- 让 agent 修复失败测试并循环重试直到检查通过
-- 把发票 PDF 批量转成 Excel 与汇总 PDF 的工作流
-- 在 CI/CD 中按 webhook 或 cron 触发无人值守 agent 任务
-- 本地推理处理不愿外发的代码与文档
+- 让 agent 自动修复项目中的失败测试直到通过
+- 把可复用工作流以一次点击或 CI 中重复运行
+- 本地模型下让推理不出机器，兼顾隐私
+- 在服务器上以 daemon/webhook 托管触发式工作流
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`工作流自动化` `编码 Agent` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  A local-first platform for AI agents and repeatable workflows, with a desktop studio, CLI and self-hosted web panel
-> L36: |**Your models**|Local GGUF models on an embedded `llama.cpp` (CUDA, Vulkan, Metal or CPU), or OpenAI, Anthropic, G
-> L37: |**Headless**|`loors-cli` runs agents, one-shot CI workflows and background services triggered by cron, intervals, 
+> L2:  Local-first AI agents and repeatable workflows.
+> L19: - **Your models.** GGUF models on an embedded `llama.cpp` (CUDA, Vulkan, Metal or CPU), or OpenAI, Anthropic, Gemin
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4d4510f25c51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e08a5ceb8882` · [字段定义](../../DATASET.md)*

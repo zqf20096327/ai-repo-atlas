@@ -2,9 +2,9 @@
 
 ⭐ 166 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
-**本地 LLM 推理监控工具：定位慢的原因**
+**本地 LLM 推理性能监控工具：诊断慢因并给出建议**
 
-类 top 的终端仪表盘，读取 Ollama、LM Studio、llama.cpp、vLLM、MLX 等 17 个本地推理引擎的本地 API，将内存压力、换页、GPU 负载与引擎自身的 tokens/s 并排显示，输出一行健康判定与瓶颈说明。支持多会话/Agent 共享模型时的逐会话行、首 token 等待时间与 KV 缓存展示；对安静引擎提供本机代理模式采集速度计数。单二进制、无需 sudo，数据留在本机。
+面向本地推理引擎的终端监控仪表盘：读取 Ollama、LM Studio、llama.cpp、vLLM、MLX 等 17 个引擎的本地 API，在同一屏幕展示内存、换页、GPU 负载与引擎自身的 tokens/s，并用一行文字指出当前瓶颈（如换页、首 token 等待）。提供 Advisor 视图按量化/上下文/KV cache 组合给出适配建议；对不输出运行时指标的引擎提供代理模式统计实时速度。单二进制、无需 sudo，数据留在本机。macOS 需 Apple Silicon，不支持 Intel Mac；Windows 不报换页。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 读取 17 个推理引擎的本地 API，显示 tokens/s、队列与缓存
-- 内存/GPU/换页与引擎指标同屏，输出瓶颈判定与修改建议
-- 代理模式为本机回环转发，仅保留计数不存储对话
-- JSON 导出、Prometheus/Grafana 端点与录制回放
+- 读取 17 个本地推理引擎的本地 API 并显示运行时指标
+- 诊断视角：一行判定瓶颈（内存换页、GPU 占满、首 token 延迟等）
+- Advisor 视图枚举可用的量化、上下文窗口与 KV cache 组合
+- 代理模式为安静引擎补齐实时速度与请求计数，仅监听回环地址
 
 ## 适用场景
 
-- 排查本地模型为什么变慢（内存不足、换页、GPU 满载）
-- 监控多个 Agent 会话共享一个模型时的排队与首 token 延迟
-- 把推理指标接入 Prometheus/Grafana 或自建脚本
+- 诊断本地 LLM 为何变慢以及该改什么参数
+- 多个 agent 会话共享一个模型时观察排队与首 token 等待
+- 确认 prefix caching 是否生效
+- 通过 JSON 导出接入脚本与仪表盘
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: The `top` for local inference. It shows memory, paging and the GPU next to
-> L147: ## Supported inference engines
-> L175: mlxtop monitors one server at a time and finds its port from the engine's
+> L7: model back. It reads Ollama, LM Studio, llama.cpp, vLLM, MLX and more: 17
+> L161: mlxtop finds a running engine by its process and reads its local API. The
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `09cd3b4eb0c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `93f4bf963c21` · [字段定义](../../DATASET.md)*

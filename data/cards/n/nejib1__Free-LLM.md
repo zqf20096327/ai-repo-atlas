@@ -1,46 +1,45 @@
 # nejib1/Free-LLM
 
-⭐ 1,356 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
+⭐ 1,356 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
 
-**为开发者聚合免费 LLM API 清单并提供本地路由端点**
+**汇总83家免费LLM API与480+免费模型并提供本地路由的开发者资源**
 
-该仓库每晚从 free-llm.com 数据库重建表格，收录 83 个提供免费额度的 LLM API 提供方与 480+ 免费模型，标注是否需要信用卡/手机号/邮箱及速率限制，并跟踪免费政策的每日变动。附带 Free-LLM Router：在本机暴露一个 OpenAI/Anthropic 兼容地址，将多个免费 key 堆叠，配额耗尽时自动切换下一提供方。提供 npm/脚本安装、15 个框架的接入模板、JSON 数据源与 Agent Skill。
+该仓库包含两部分：一是每日从 free-llm.com 数据库重建的免费 LLM API 清单，按永久免费层、免费试用等类别组织 83 家提供商与 480+ 免费模型，标注各家的注册门槛（是否需要信用卡/手机号/邮箱）与速率限制；二是 Free-LLM Router，一个本地运行的路由程序，把多个免费 key 挂在同一个 OpenAI/Anthropic 兼容端点后面，单提供商限流时自动切换。面向需要零成本接入 LLM API 的开发者，附 Claude Code/Codex/Cursor 配置指南、15 个框架示例与 JSON 数据源。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 83 个免费 API 提供方、480+ 免费模型的目录，含注册门槛与速率限制
-- 提供方每日测试验证，政策变动记入 changelog 与 STATUS
-- Free-LLM Router 在本地合并多 key，暴露 OpenAI/Anthropic/Ollama/MCP 兼容端点
-- 提供 15 个框架接入模板、10 个免费应用示例与 JSON 数据源
+- 83 家免费 API 提供商清单，每日校验并标注注册门槛与速率限制
+- Free-LLM Router 提供单一 OpenAI/Anthropic 兼容本地端点，多 key 故障切换
+- 附 Claude Code、Codex、Cursor、OpenCode 四类编码工具的接入指南
+- 提供 15 个框架（LangChain、CrewAI、Vercel AI SDK 等）的示例与 JSON 数据源
 
 ## 适用场景
 
-- 为个人项目寻找无需信用卡的免费 LLM API
-- 把 Claude Code、Codex、Cursor 等编码代理接到免费模型上
-- 用路由器聚合多个免费 key 避免速率限制中断
-- 查询某开源模型当前在哪些提供方免费可用
+- 为个人项目寻找无需信用卡的免费 LLM API 并比较限额
+- 用本地路由聚合多个免费 key 给编码 Agent 供流量分摊
+- 某家免费层失效时快速切换到提供相同模型的其他提供商
 
 ## 场景标签
 
-`模型网关` `精选清单` · 领域:Agent 开发
+`精选清单` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
-> L22: - 🔎 **Find**: which providers give free access, to which models, with what limits
 > L94: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
+> L107: - **One address, every free key**: OpenAI, Anthropic Messages, Codex Responses, Ollama and MCP APIs
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `a0ff319b7088` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3dd5ac198f2b` · [字段定义](../../DATASET.md)*

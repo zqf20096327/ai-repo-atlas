@@ -2,15 +2,15 @@
 
 ⭐ 252 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/open-nvr/open-nvr) · [官网](https://opennvr.org) · 组织维护
 
-**面向已有摄像头的自托管视觉 AI 平台：录像+可插拔模型**
+**自托管视频 AI 平台：在自有硬件上为摄像头接入任意模型**
 
-开源视频基础设施，对接 ONVIF/RTSP 摄像头、Android 手机或本机摄像头，提供录像、直播流与常开检测器；任何模型经 REST/WebSocket 端点通过统一契约注册为能力，附带 14 个应用（车牌、PPE、入侵、按描述搜索、可对话的摄像头 agent）与 ROS 2 桥。默认本地运行，支持双网卡隔离与离线部署，模型权重以 SHA-256 指纹并审计。通过 git clone 加 start.sh 的 Docker 栈运行，另在 PyPI 提供两个 Apache-2.0 SDK 供编写应用与适配器。
+OpenNVR 将 NVR 录像与 AI 推理结合：接入 ONVIF/RTSP 摄像头、Android 手机或本机摄像头进行录制与实时查看，通过统一契约让任意模型（检测、车牌、人脸、VLM）成为可热插拔的适配器，并附带 14 个应用（周界入侵、PPE、按描述搜索、可对话的摄像头 agent 等）。通过 git clone 加 start.sh 脚本以 Docker 部署，支持离线/气隙部署、模型指纹审计、MQTT discovery 集成 Home Assistant，并提供两个 PyPI SDK 供开发应用与适配器。AGPL v3 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 任何模型经统一契约成为可热插拔、指纹追踪的适配器
-- 14 个预置应用与可对话摄像头 agent，支持 ROS 2 桥接机器人
-- DEPLOYMENT_MODE=offline 与 AI_SOVEREIGNTY=local_only 双默认拒绝门
-- Tier-0 低帧率子流检测按需唤醒重型模型，可跑在树莓派上
+- 统一模型契约：任意模型经适配器接入，权重 SHA-256 指纹审计
+- Tier-0 低帧率检测门控，仅在值得细看时唤醒重型模型
+- 双网卡模式支持摄像头网络无外联路由，默认拒绝云出站
+- ROS 2 桥接使机器人读取摄像头所见
 
 ## 适用场景
 
-- 把已有 ONVIF/RTSP 摄像头接入本地 AI 检测与告警
-- 在隔离网络内自托管视频监控并保持模型可审计
-- 给机器人/无人机接入 ROS 2 视觉能力
-- 用 SDK 为自己的模型编写适配器接入平台
+- 在自有硬件上为现有摄像头添加车牌、安全帽、入侵检测能力
+- 气隙环境下部署不可外传视频的监控与 AI 系统
+- 通过 Home Assistant MQTT discovery 接入家庭自动化
+- 让机器人通过 ROS 2 获取视觉感知
 
 ## 场景标签
 
-`目标检测` `语义搜索` `图像视频处理` `多模态` · 领域:知识与检索
+`语义搜索` `目标检测` `图像视频处理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: OpenNVR is open-source video infrastructure for organisations and people who cannot hand their cameras to a vendor. 
-> L114: |📼|**A complete NVR**|ONVIF and RTSP cameras in, recording and live view out, a detector always on. Works on day o
 > L115: |🧠|**An AI platform for cameras**|Any model behind a REST or WebSocket endpoint becomes a capability through a pub
+> L116: |🛠️|**A product you build on**|Two Apache-2.0 SDKs on PyPI. Write a server-side application or an adapter for your
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `4233c817d0a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `496ac6ad5353` · [字段定义](../../DATASET.md)*

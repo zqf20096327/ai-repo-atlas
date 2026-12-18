@@ -2,9 +2,9 @@
 
 ⭐ 144 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mizchi/jev-lint) · 个人维护
 
-**用 Jev 分类模型对代码做语义 lint 的 CLI 工具**
+**用分类模型给代码做语义 lint 的 CLI 工具**
 
-基于 Node.js 的 lint 工具：每条规则是一句自然语言问题，由 ast-grep 匹配器选取代码片段，模型对该片段回答一个校准概率，超过阈值即报 finding。内置 121 条规则（68 个规则 ID），覆盖名称与行为一致性、注释与代码矛盾、测试承诺、shell 脚本对机器的操作、commit message 与 diff 的对应等编译器和 ESLint 无法判定的内容。通过 npx 运行，被判定代码会发送到 API；无 API key 时可离线预览规则与定价。
+一个 npm 发布的 lint CLI：规则是一句话断言，由 ast-grep 匹配器选取代码位置，再把代码发给分类模型（Jev 或 OpenRouter/Gemini 上的决策模型），模型以校准概率回答，超过阈值即产出 finding。内置 121 条规则（68 个规则 ID），覆盖命名与实现矛盾、注释与代码不符、测试名与行为不符、shell 脚本隐蔽行为等。需要 Node.js 24+ 与 API key，匹配器本地运行、代码判定走 API；CI 可用提交的缓存免 key 运行。明确不覆盖编译器、类型检查器或 ESLint 已能判定的问题。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 121 条规则以一句自然语言问题驱动，模型以校准概率回答并按阈值报 finding
-- ast-grep 匹配器决定检查范围，本地仅运行匹配器
-- 支持 diff 范围 review、commit message 对照 diff、AGENTS.md 规则校验
-- 离线 --dry-run 预览请求与成本，CI 可用提交缓存无 key 运行
+- 121 条规则，每条为一个自然语言问题，模型以校准概率作答并按 cutoff 判定
+- ast-grep 匹配器本地选取代码，仅匹配结果发送 API，支持 jev-lint-ignore 抑制并省 token
+- 支持 CI 与 git hooks：review --base 标注 PR、init --pre-commit/--pre-push 写钩子
+- 无 key 时 --dry-run 可离线预览文件与候选规则并估算费用
 
 ## 适用场景
 
-- 在 CI 中检查 PR 注释、命名与实际代码行为的矛盾
-- 用自然语言写自定义 lint 规则检查自家代码约定
-- 审查 shell 脚本是否做了读者不可见的危险操作
-- 校验 commit message 与 diff、仓库自写指令的一致性
+- 检查注释/命名承诺与代码实际行为是否一致
+- 审查提交信息与其 diff 是否相符、变更是否遵守仓库 AGENTS.md 指令
+- 在 CI 中按 diff 行做增量 lint 以降低成本
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A lint tool that uses Jev -- a fast classifier that
-> L47: A jev-lint rule is one sentence. An ast-grep
-> L51: sent to an API**, which is what the key pays for; nothing runs locally except
+> L19: npx -y jev-lint --model openrouter:perplexity/pplx-decider-v1.3:free
+> L74: Sixty-eight distinct rule IDs ship, most of them asked in several languages -- 121
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `d5d530ab73dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `807a4bc084cf` · [字段定义](../../DATASET.md)*

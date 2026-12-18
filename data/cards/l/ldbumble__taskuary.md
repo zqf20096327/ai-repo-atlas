@@ -1,16 +1,16 @@
 # ldbumble/taskuary
 
-⭐ 157 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
+⭐ 157 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
 
-**把邮件、聊天、工单合并为一个任务清单并交 AI agent 处理**
+**将邮件/聊天/工单合为一个任务列表、由 agent 处理且经人工批准的本地工作台**
 
-本地运行的桌面工作管理工具：将邮件、Teams/Gmail/WhatsApp 等渠道消息按来源、发件人、会话与用户规则路由为任务，可合并相关消息、归档例行更新到 FYI；通用与编码 agent 可自动或手动接手任务，回复发送与关闭任务需用户分开批准，并保留审批与权限撤销机制。支持 Windows 安装包或 pip 安装，内置无需账号与 AI key 的演示数据。当前版本 v0.5.0.15，1.0 前可能有破坏性变更。
+开源的本地优先工作台：把邮件、聊天与工单聚合为统一任务列表，按来源、发件人与规则路由消息——可并入既有任务、自动启动 agent、留给人处理或归入 FYI。agent 可执行调查、生成草稿、修复代码并运行测试，发送回复与关闭任务由用户分别批准；未知发件人或疑似操纵 AI 的消息会暂停自动处理。Windows 提供安装包，其余平台以 Python 3.10+ 运行；可选 Claude Code、Codex、Gemini、API provider 或本地模型，Linux 仅支持收件箱与报告。当前为 v0.5.0.25 早期版本，1.0 前可能有破坏性变更。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多渠道消息合并为任务并解释路由原因（Came from）
-- agent 工作需用户审批后才能对外发送（human-in-the-loop）
-- 内置演示数据，无需账号或 AI key 即可体验
-- agent 可等待指定人员回复或定时回查任务
+- 邮件、聊天、工单聚合为统一任务列表并按规则路由
+- 人工批准后才发送：回复与关闭是分开的决策
+- agent 可跨回合等待并延续同一任务上下文
+- 支持 Claude Code/Codex/Gemini、API provider 或本地模型
 
 ## 适用场景
 
-- 把六个渠道的邮件与工单整理成一张待办清单
-- 让 agent 先做例行调查，代码改动留给人工交接
-- 审批 agent 生成的回复草稿后再对外发送
+- 将多渠道工作消息自动整理并委派 agent 起草回复
+- 让 agent 自动处理 GitHub issue 并在开启 PR 前人工审批
+- 本地运行、无需 AI key 的演示与试用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L12: Taskuary brings email, chats and tickets into one work list. It groups related messages, sets aside routine updates
-> L27: |An agent can do the work|General and coding agents have separate auto-start settings. Eligible work can begin whil
-> L69: pip install taskuary
+> L79: Choose **Claude Code, Codex, Gemini**, an API provider or a local model. Agents run on Windows and macOS. Linux sup
+> L31: |An agent can do the work|General and coding agents have separate auto-start settings. Eligible work can begin whil
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3fabb167c3eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5a5825d199f5` · [字段定义](../../DATASET.md)*

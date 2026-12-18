@@ -2,9 +2,9 @@
 
 ⭐ 134 · Cuda · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
-**在两张退役 Tesla P100 上运行大 MoE 模型的自研推理引擎集**
+**在两块退役 Tesla P100 上运行大型 MoE 模型的自研推理引擎集**
 
-针对 NVIDIA Tesla P100（Pascal, sm_60）双卡环境的本地 LLM 推理项目：包含三个从零编写的 CUDA 引擎（q4e、ink2、engine-hy4）以及 Strata 分层引擎的 P100 移植版，读取 GGUF/NVFP4 格式模型，通过 Strata v0.2.9 服务器提供 OpenAI 兼容 API。支持多路并发聊天、MTP 草稿层与 prompt lookup 投机解码、图片输入。运行前提为 Linux、两张 P100 16 GB、CUDA 12 及 64-96 GB 内存；提供 setup.sh/run.sh 脚本与调优检测工具。
+针对 2×Tesla P100 16GB（sm_60、无 NVLink、纯 PCIe）环境打包的一组 LLM 推理引擎与运行指南：自研 q4e、ink2、hy4 引擎及 Strata 分层引擎的 P100 移植版，支持 Qwen4-35B-A3B、Inkling 2 Mini、Flash-Next 125B 等模型的本地推理，提供 MTP 草稿与 prompt lookup 双草稿、多聊天并发批处理、图片读取、最高 768k 上下文，经 Strata v0.2.9 服务器暴露 OpenAI 兼容 API。附带 setup.sh/tune 调优脚本与逐模型详细文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个从零编写的 CUDA 引擎（q4e/ink2/engine-hy4）与 Strata 分层引擎 P100 移植版
-- MTP 草稿层加 prompt lookup 的投机解码，支持四路并发聊天
-- 通过 Strata v0.2.9 服务器提供 OpenAI 兼容 API 与图片读取
-- tune/check.py 与 tune/tune.py 提供瓶颈检测与参数测量
+- q4e 引擎支持单聊天与四聊天并发两种配置，数字按位一致
+- MTP 草稿层加 prompt lookup（最多 15 token）的草稿机制
+- 专家权重不进 VRAM 时经 PCIe 从 RAM 流式读取
+- 提供 tune/check.py 与 tune/tune.py 测量本机瓶颈与开关
 
 ## 适用场景
 
-- 在两张 Tesla P100 上本地运行 35B-145B 级 MoE 模型
-- 本地搭建 OpenAI 兼容 API 服务多路并发聊天
-- 验证旧卡（sm_60）上的推理内核与投机解码方案
+- 用两块旧 Tesla P100 在本地跑 35B–145B 的 MoE 模型
+- 在一台推理机上同时服务多个聊天或编码代理会话
+- 在 sm_60 老卡上复现或调优这套引擎配置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: API: OpenAI-compatible
+> L5: Scream P100 on two Tesla P100 16 GB: Qwen4-35B-A3B on q4e, our own engine, at 155.7 tok/s writing, 300-312 on code e
 > L60: |**`q4e`** (`engine-q4e/`)|**Not a Strata fork.** We wrote it from scratch for Qwen4-35B-A3B, for one conversation 
-> L134: - 🖼️ **Pictures, contexts of 524,288 tokens (786,432 for Qwen4-35B-A3B) and an OpenAI-compatible API** through Str
+> L144: You need Linux, two Tesla P100 16 GB and CUDA 12 (requirements). Each `/data/...` below is any folder.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c77036fc4150` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0fbe0c803d76` · [字段定义](../../DATASET.md)*

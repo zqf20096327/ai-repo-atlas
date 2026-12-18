@@ -1,10 +1,10 @@
 # litegraphdb/litegraph
 
-⭐ 135 · C# · 推送 2026-12-16 · [GitHub](https://github.com/litegraphdb/litegraph) · [官网](https://litegraphdb.com) · 组织维护
+⭐ 135 · C# · 推送 2026-12-16 · [GitHub](https://github.com/litegraphdb/litegraph) · [官网](https://litegraphdb.com) · 个人维护
 
-**面向应用的属性图数据库：图+向量+MCP 一体化持久层**
+**面向 AI 应用的多模态属性图数据库：图/向量/MCP 一体**
 
-属性图数据库，将节点边关系、标签、JSON 数据与向量搜索集中在同一持久层。可作为 .NET 库嵌入进程，或以 REST 服务器运行，配套 C#/Python/JavaScript 官方 SDK、Next.js 仪表盘与 MCP 服务器（HTTP/TCP/WebSocket）。存储后端为 SQLite（内置 HnswLite 向量索引）或 PostgreSQL+pgvector（支持多节点集群）。内置原生图查询语言、图算法、全文检索，以及基于图数据的 LLM 聊天工具循环。需 .NET SDK 从源码运行，或发布为 Native AOT 原生可执行文件免运行时。
+一个属性图数据库，将图关系、标签、JSON 数据与向量搜索合并在同一持久层。可内嵌于 .NET 进程（SQLite/HnswLite）、独立 REST 服务器（PostgreSQL/pgvector）或无状态集群运行，提供原生图查询语言、图算法（PageRank/社区检测等）、全文检索、REST API、C#/Python/JavaScript SDK、Next.js 仪表盘、五种 provider 的图上 LLM 对话，以及 HTTP/TCP/WebSocket 三种传输的 MCP server 供 AI agent 调用。要求 .NET 8/10 SDK 或原生可执行文件；升级到 v10 后 PostgreSQL 部署强制要求 pgvector。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 图、向量、全文搜索与 JSON 数据在同一持久层
-- SQLite 嵌入模式与 PostgreSQL+pgvector 多节点集群两种后端
-- 内置 MCP 服务器，AI 代理可通过工具调用读写图数据
-- 提供 C#/Python/JavaScript 官方 SDK 与 Docker Compose 部署
+- 属性图与向量搜索合一持久层，SQLite（HnswLite）与 PostgreSQL（pgvector）两种后端
+- MCP server 提供 HTTP/TCP/WebSocket 传输，供 AI agent 读取与操作图数据
+- 图算法（centrality、PageRank、连通分量、社区检测）及 rustworkx/NetworkX 导出-计算-导入路径
+- 提供 Docker Compose 部署：SQLite 单节点、PostgreSQL 单节点、多节点集群，含 Prometheus/Loki/Grafana
 
 ## 适用场景
 
-- 为 LLM 应用提供图结构与向量的持久化与检索
-- 让 AI 代理通过 MCP 直接操作知识图谱
-- 部署带认证、RBAC 与可观测性的图数据库服务
+- 为 RAG 应用持久化知识图谱并做向量检索
+- 让 AI agent 通过 MCP 查询和修改图数据
+- 需要图遍历、标签/JSON 属性与向量混合查询的应用后端
+- 带仪表盘与监控的多节点图数据库集群部署
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c0db95a92c70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `de635cfe8fc8` · [字段定义](../../DATASET.md)*

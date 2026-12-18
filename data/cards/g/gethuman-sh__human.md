@@ -2,9 +2,9 @@
 
 ⭐ 68 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gethuman-sh/human) · [官网](https://gethuman.sh) · 组织维护
 
-**面向团队的 AI 开发一体化工作台：接入追踪器与文档并安全运行编码代理**
+**AI 开发工作台 CLI：把需求到代码审查整成一条安全流水线**
 
-开源的 AI 开发装备套件：把 Jira/GitHub/Linear 等问题追踪器、Notion 文档、Figma 设计、Amplitude 分析通过统一连接器接入，配合代码索引与跨源搜索供 AI 使用；以守护进程+devcontainer 客户端架构运行 Claude Code 于隔离沙箱，提供出站防火墙、密钥脱敏文件系统、凭据保管与审计日志。CLI 支持工单读写，另含 Wails 桌面流水线看板与 Claude Code 技能安装。面向希望统一装配并管控 AI 编码代理的团队。
+以 Go 编写的开源 CLI 与守护进程，将问题跟踪器、文档、设计、分析与安全沙箱整合为一套安装：通过 devcontainer 运行隔离的 AI 开发代理，配套出站防火墙、密钥遮蔽文件系统、凭据保管与审计日志；提供跨源全文索引、代码导航索引、生命周期技能（ideate 到 review）与策略规则治理。面向使用 Claude Code 的开发团队，支持 Homebrew、curl 脚本、Go install 与 devcontainer Feature 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 统一连接 7+ 问题追踪器与 Notion/Figma/Amplitude，跨源全文搜索
-- daemon+devcontainer 分体架构，凭据留在宿主机，代理运行于隔离容器
-- 出站防火墙（SNI 域名过滤）、密钥脱敏文件系统、审计与破坏性操作日志
-- 结构化代码导航与信号提取，宣称最多节省 95% token
+- 守护进程/客户端模式：宿主持凭据、容器内代理转发命令
+- 出站 HTTPS 代理按域名过滤（allowlist/blocklist），无需解密流量
+- 生命周期技能覆盖 ideate→sprint→plan→execute→review
+- 审计与破坏性操作日志持久化且守护进程不删除
 
 ## 适用场景
 
-- 为编码代理统一接入工单、文档、设计与分析数据源
-- 在隔离沙箱中运行 Claude Code 并管控其凭据与出站访问
-- 用桌面看板驱动从创意到评审的流水线并跟踪成本
+- 在隔离沙箱中让 AI 代理处理 issue 并提交 PR
+- 将 Jira/Linear/Notion/Figma/Amplitude 数据统一供给编码代理
+- 按团队策略控制代理操作并保留完整审计记录
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: **human is your team's AI dev rig** — everything your AI development needs, best of breed, already wired. Trackers,
 > L115: - AI Developer Agents — run Claude Code in isolated containers
+> L166: AI agents running inside devcontainers need access to issue trackers, Notion, Figma, and Amplitude, but credential
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4292f4d1d6d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7d5fa340d447` · [字段定义](../../DATASET.md)*

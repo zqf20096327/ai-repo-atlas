@@ -2,9 +2,9 @@
 
 ⭐ 67 · Kotlin · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/xemantic/anthropic-sdk-kotlin) · 个人维护
 
-**非官方 Kotlin 多平台 Anthropic SDK：用 Kotlin 开发 Claude 应用**
+**Anthropic API 的非官方 Kotlin 多平台 SDK**
 
-面向 Kotlin 开发者的非官方 Anthropic SDK，Kotlin 多平台实现，可在 Android、JVM、JavaScript、macOS、iOS、WebAssembly 等环境运行。提供 Messages API 调用、流式响应、从类定义自动生成工具 JSON schema 的 tool use 支持、用量成本计算，以及可自定义 ktor HttpClient（引擎、超时、网关路由、代理与自托管网关的 baseUrl 覆盖）。通过 Gradle 依赖引入，内置重试与 API key 日志脱敏。README 注明处于早期开发阶段，API 仍可能变动。
+面向 Kotlin 开发者的非官方 Anthropic SDK，Kotlin multiplatform 实现，同一套代理代码可运行于 Android、JVM、JavaScript、macOS、iOS、WebAssembly 等环境。基于 ktor HttpClient，提供消息请求 DSL、流式响应、工具定义（从类定义自动提取 JSON schema）、成本计算，支持自定义 HTTP 客户端、网关与代理场景下的 baseUrl 覆盖与自定义 Authorization 头。通过 Maven Central 分发，处于早期阶段，API 仍可能变动。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- Kotlin 多平台：Android/JVM/JS/iOS/WebAssembly 等目标
-- 从 Kotlin 类定义自动提取工具 JSON schema，减少 agent 样板代码
-- 流式响应与用量成本计算（costOf/pricedBy）
-- 可自定义 ktor HttpClient，支持代理、自托管网关与自定义重试策略
+- Kotlin multiplatform：覆盖 Android/JVM/JS/macOS/iOS/WebAssembly 等目标
+- 工具调用：从 data class 自动提取 JSON schema，减少样板代码
+- 流式响应与请求 DSL，支持成本计算聚合
+- 可定制 ktor HttpClient：网关路由、代理、重试与日志配置
 
 ## 适用场景
 
-- 用 Kotlin/Android 开发接入 Claude API 的应用
-- 构建带工具调用的 Kotlin AI agent
-- 通过自托管网关或代理路由 Anthropic API 请求
+- 用 Kotlin 编写调用 Claude API 的 AI agent
+- 一套代码在 Android、iOS、JVM 等多平台复用 agent 逻辑
+- 需要通过自托管网关或代理访问 Anthropic API
 
 ## 场景标签
 
-`Agent 框架` `模型网关` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L37: This library is a Kotlin multiplatform
-> L134: If you want to write AI agents, you need tools, and this is where this library shines, while removing any boilerpl
 > L44: > This SDK is in the early stage of development, so still a subject to API changes,
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6a2e345263f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4f3d8b150c05` · [字段定义](../../DATASET.md)*

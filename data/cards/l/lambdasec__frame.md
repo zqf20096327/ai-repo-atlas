@@ -2,9 +2,9 @@
 
 ⭐ 147 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lambdasec/frame) · [官网](https://lambdasec.github.io/) · 组织维护
 
-**面向现代应用的统一开源 SAST 安全扫描工具**
+**面向应用安全团队的统一 SAST 扫描工具：代码、依赖、密钥、IaC 与 AI 调用一体扫描**
 
-以 Python 包发布的静态/动态安全分析工具，通过跟踪攻击者数据在代码中的流向并使用 Z3 求解器证明可达性来报告漏洞。扫描范围覆盖代码（5 种语言、121 个框架包）、依赖（OSV 离线匹配）、密钥（含 git 历史）、基础设施（Kubernetes/Terraform/CloudFormation）、容器、AI 应用（prompt injection、MCP）与运行中的应用。可选 LLM 层支持任意 OpenAI 兼容端点用于业务逻辑类缺陷的检测、分诊与修复建议，输出 SARIF/JSON/Markdown 等格式，可离线运行。
+以 Python 包分发的静态应用安全测试（SAST）工具，通过污点数据流跟踪定位漏洞，并用基于 Z3 的分离逻辑引擎证明可达性，输出 SARIF/JSON/Markdown/GitLab SAST 等报告。扫描范围覆盖五种语言的代码、11 个生态的依赖、git 历史中的密钥、Kubernetes/Dockerfile/Terraform/CloudFormation 的 IaC、容器镜像内 OS 包，以及提示注入与 MCP 服务器等 AI 应用安全问题。可选 LLM 层补充业务逻辑与授权缺陷的检测与修复建议，支持任意 OpenAI 兼容端点包括本地模型，可完全离线运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 五语言跨文件污点分析，100+ 漏洞类型，Z3 求解器证明可达性
-- 依赖按可达性排序匹配 OSV，支持 SBOM/VEX 与自动升级验证
-- AI 应用安全：prompt injection、模型输出到 sink、MCP 工具元数据
-- 可选 LLM 层支持任意 OpenAI 兼容模型，含本地端点
+- 基于 Z3 分离逻辑引擎的求解器证明，证据分级 ladder（matched→runtime-confirmed）
+- 五语言跨文件污点分析、100+ 漏洞类型、121 个框架包
+- 依赖按可达性排序并自动升级验证，附 SBOM/VEX 与许可证策略
+- 可选 LLM 层（--ai/--hunt）与 OpenAI 兼容模型配合，MCP 服务器供编码代理调用
 
 ## 适用场景
 
-- 在 CI 中只对已被证明的发现阻断流水线
-- 扫描依赖并判断攻击者数据是否真的到达脆弱函数
-- 检测 AI 应用中的 prompt injection 与 MCP 工具隐藏指令
-- 对运行中的应用做带认证的授权测试与漏洞复现
+- 在 CI 中扫描代码注入、SSRF、IDOR 等漏洞并只对已证明的发现拦截
+- 审计依赖、密钥与 git 历史中的凭证泄露
+- 检查 Kubernetes/Terraform 等基础设施代码的合规策略
+- 检测 LLM 应用中的提示注入与 MCP 工具元数据隐患
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L11: Frame finds vulnerabilities by **following attacker data through your code**, across functions, files and layers, a
+> L49: - **AI applications**: prompt injection, model output reaching a sink, and MCP servers, including hidden instructio
 > L58: - **Runs on open models, local or hosted**: an optional LLM layer adds recall for business-logic and authorization 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f839d9db445c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `263b5bf26163` · [字段定义](../../DATASET.md)*

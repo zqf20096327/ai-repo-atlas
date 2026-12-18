@@ -2,15 +2,15 @@
 
 ⭐ 80 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
 
-**让 AI Agent 直接操作 KiCad 的 99 工具 MCP 服务与内置聊天面板**
+**KiCad 9/10 的 55 工具 MCP 服务器与内置 AI 聊天插件，辅助 PCB/原理图编辑**
 
-面向 PCB 与原理图设计的 MCP 工具集：通过 KiCad 9/10 IPC API 提供 99 个工具，覆盖布局、布线、差分对调谐、铺铜、原理图编辑、DRC/ERC 检查与数据手册约束提取，可接入 Claude Code、Cursor、OpenAI Codex 等 MCP 客户端，也可作为 KiCad 内置停靠 AI Chat 面板使用，带逐变更 Accept/Reject 审查与快照回滚。所有编辑在 KiCad RAM 中进行，不直接覆写磁盘文件。
+面向 KiCad 9/10 的硬件工程工具集：一是 55 个 MCP 工具（布局、布线、通道复制、阻抗分析、检查点回滚、原理图同步、JLCPCB 导出等），纯走 KiCad IPC API，默认无 pcbnew/SWIG 依赖；二是停靠在 PCB 与原理图编辑器内的原生 AI Chat 面板，带逐项 Accept/Reject 的变更评审与暂存 diff。改动在 KiCad 内存中非破坏进行，可撤销。可接入 Claude Code、Cursor、OpenAI Codex、Antigravity 或直连 API（BYOK）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 99 个 MCP 工具覆盖布局/布线/铺铜/原理图/审查流程
-- 纯 IPC API 运行（--mcp-only 无 SWIG/pcbnew 依赖）
-- 逐变更 Accept/Reject 审查与原子快照回滚
-- 自动抓取组件数据手册并提取引脚约束
+- 55 个合并的 MCP 工具，纯 KiCad IPC API 运行（--mcp-only 零 SWIG）
+- 停靠 AI Chat 面板与 Cursor 风格 Tab Assist / Cmd+K 内联编辑，逐项 Accept/Reject diff
+- Rust A* 与 Dubins 差分对自动布线（预编译 wheel，无需 Rust 工具链）
+- 数据手册优先的 MCU 引脚交换与约束提取
 
 ## 适用场景
 
-- 在 KiCad 中用对话方式移动元件并自动重布线
-- 多通道电路的铜线克隆复制
-- MCU 引脚交换前按数据手册约束核对
-- 整板 floorplan 规划与分阶段执行
+- 在 KiCad 中通过对话移动/复制/布线元件并逐项评审改动
+- 接入 Claude Code 或 Cursor 等 MCP 客户端驱动 PCB 编辑流程
+- 整板 floorplan 规划与信号完整性审计
+- 导出 JLCPCB 制造文件
 
 ## 场景标签
 
- · 领域:EDA/硬件设计工具
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **A 99-tool KiCad 9/10 MCP Engineering Harness + Native Docked `AI Chat` Plugin for PCB & Schematic Editors.**
-> L100: You can use the 99-tool MCP server directly inside any MCP client — with or without the docked KiCad plugin.
+> L3: **Cursor-style Tab Autocomplete, `Cmd+K` Inline Edits, Stamp-and-Chain Channel Replication, and a 55-Tool KiCad 9/10
+> L77: - **KiCad 9.0 or 10.0** with IPC API enabled (`Preferences -> Plugins -> [x] Enable KiCad API`)
+> L117: You can use the 55-tool MCP server directly inside any MCP client — with or without the docked KiCad plugin.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `059500809d48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1cdb2233fa85` · [字段定义](../../DATASET.md)*

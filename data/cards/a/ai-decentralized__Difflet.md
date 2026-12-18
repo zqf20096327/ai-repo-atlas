@@ -2,9 +2,9 @@
 
 ⭐ 166 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ai-decentralized/Difflet) · 组织维护
 
-**面向多加速器的扩散 Transformer 推理引擎：统一 CLI/API/服务器**
+**多加速器上的扩散 Transformer 推理引擎，提供 CLI 与 OpenAI 兼容服务**
 
-Difflet 提供在 NVIDIA GPU、AWS Trainium 及实验性 Cloud TPU 上运行扩散 Transformer 模型（FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3）的推理引擎，覆盖模型下载、按硬件编译、内容寻址缓存与多设备执行。提供三个入口：difflet CLI、OpenAI 兼容 HTTP 服务器、镜像 diffusers 的 Python API。模型代码面向后端中立的 difflet.ops 编写，各加速器提供各自实现；支持 TP/CP/SP/DP/CFG-parallel 等并行方式与 TeaCache 步跳过。
+Difflet 提供扩散 Transformer（FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3）从下载、编译、缓存到多设备执行的完整生命周期，支持 NVIDIA GPU、AWS Trainium（AOT 与原生 PyTorch 两后端）和实验性 Cloud TPU。核心机制是后端中立算子层 difflet.ops，各加速器各自实现；提供 CLI、OpenAI 兼容常驻服务与镜像 diffusers 的 Python API 三个入口，支持 TP/CP/SP/CFG-parallel/DP 等并行方式与 TeaCache 步跳过。ROCm 为 Planned；CPU 后端仅用于测试。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Difflet 提供在 NVIDIA GPU、AWS Trainium 及实验性 Cloud TPU 上运行扩�
 
 ## 能力要点
 
-- CUDA/Trainium/TPU 三后端统一引擎，自动检测加速器
-- CLI、OpenAI 兼容服务器、Python API 三个共享入口
-- 支持 TP、CP（all-gather/ring/ulysses）、SP、DP、CFG-parallel 与 JSONL 批处理
-- AOT 编译产物缓存与多 shape 桶化编译
+- 一套 CLI/API/服务运行于 GPU、Trainium 与 TPU 三类加速器
+- 后端中立算子层 difflet.ops，一次编写多后端执行
+- 支持 TP、CP（all-gather/ring/ulysses）、SP、CFG-parallel、DP 多种并行
+- OpenAI 兼容常驻服务器与 JSONL 批量推理、内容寻址编译缓存
 
 ## 适用场景
 
-- 在 AWS Trainium 上批量生成文生图/文生视频内容
-- 用 OpenAI 兼容服务器常驻提供图像与视频生成服务
-- 跨加速器复用同一套模型推理代码
+- 在 AWS Trainium 上运行文生图/文生视频模型的推理
+- 用一条命令在 NVIDIA GPU 上生成图像或视频
+- 部署 OpenAI 兼容的图像/视频生成 HTTP 服务
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4: **Run diffusion transformers on NVIDIA GPUs, AWS Trainium and (experimentally) Cloud TPU: FLUX, Qwen-Image, Wan, Hun
-> L50: - **`difflet` CLI** — `run` for one-shot generation, or `download → compile → generate` staged.
-> L56: |Backend|`DIFFLET_BACKEND`|Status|Models|Parallelism|Details|
+> L35: Difflet handles the full lifecycle of a diffusion model: model download, compilation where the
+> L48: Three entry points share one engine:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `59005f2fe48f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `95ac3667752b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 193 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
 
-**在本地 PC 生成短片的 AI 电影工作室桌面应用**
+**在本机运行的 AI 短片制作工作室：复现角色、生成镜头并可剪辑导出**
 
-Infinite Variance 出品的桌面应用，用于在自有电脑上制作短片：为 recurring 角色设定形象与声音，编写镜头、预览并全尺寸渲染，配合剪辑与导出。视频生成基于 MiniMax H3 及 MAGI-2、Seedance 2.5、LTX 2.5，可驱动本地 ComfyUI 或 RunPod/Modal/Comfy Cloud 云端 GPU。内置 247 个 MCP 工具，可由 Claude Code、Codex 或 Hermes 驱动，聊天与语音识别在本机运行。渲染计费按用量付费，付费渲染需确认。
+基于 Electron 的桌面应用，覆盖短片制作全流程：给角色固定面孔与声音以实现跨镜头一致性，用 MiniMax H3 及 MAGI-2、Seedance 2.5、LTX 2.5 等模型生成视频镜头、图片、台词与音乐，并提供带时间线的编辑器完成修剪、配乐、字幕与导出。渲染可在本地 ComfyUI 完成，也可接入 RunPod、Modal、Comfy Cloud 或用户自己的 fal.ai/Higgsfield/OpenRouter 账户。内置 247 个 MCP 工具，可由 Claude Code、Codex、Hermes 或本地 Ollama 模型驱动操作。Mac 只能在云端渲染。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Infinite Variance 出品的桌面应用，用于在自有电脑上制作短片�
 
 ## 能力要点
 
-- recurring 角色的形象与声音一致性管理，多模型镜头渲染
-- 247 个 MCP 工具，Claude Code/Codex/Hermes 可驱动应用
-- 内置 Whisper 语音输入与配音、音乐生成和剪辑器
-- 渲染走本地 ComfyUI 或自有 RunPod/Modal 云端账户
+- 复现角色机制：角色面孔与声音跨镜头、跨整部影片保持一致
+- 247 个 MCP 工具，Claude Code/Codex/Hermes 可在应用内或外部驱动
+- 本地 ComfyUI 渲染或自带云 GPU 账户按秒计费
+- 带 Source/Program 监视器的编辑器与 overnight 批量渲染队列
 
 ## 适用场景
 
-- 在本地制作有固定角色的短片、广告片与音乐视频
-- 通过对话让 agent 自动完成镜头编写、渲染与剪辑
-- 没有强显卡时用自有云 GPU 账户按秒计费渲染
+- 制作角色贯穿多镜头的 AI 短片
+- 为产品网页生成带品牌素材的商业短片
+- 通过对话让 agent 完成写脚本、生成镜头到粗剪的流程
+- 无独立显卡时用云 GPU 账户渲染
 
 ## 场景标签
 
-`视频生成` `图像生成` `语音合成` `语音识别` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L19: A free Infinite Variance desktop app for making short films with
-> L22: pictures, songs and spoken lines, cut it all together and export. IV Studio drives your own
-> L118: - **Chat.** The **Chat** button in the title bar opens a conversation with your own Claude Code, Codex or Hermes, 
+> L19: **A free, open-source AI film studio that runs on your own PC.** Give an actor a face and a voice, write their
+> L35: - **Your agent can drive it.** 247 MCP tools, so Claude Code, Codex or Hermes can make, edit and fix things for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9630c0791fe5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ba2f52873dcd` · [字段定义](../../DATASET.md)*

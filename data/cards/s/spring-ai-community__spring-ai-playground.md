@@ -2,9 +2,9 @@
 
 ⭐ 149 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/spring-ai-community/spring-ai-playground) · [官网](https://spring-ai-community.github.io/spring-ai-playground/) · 组织维护
 
-**本地安全构建与运行 MCP 工具的桌面应用**
+**本地 MCP 工具安全执行层：构建、审核、托管并监控 agent 工具**
 
-跨平台桌面应用，聚焦 MCP 工具的本地构建、测试与受控执行：工具需先通过 Local Pass 测试运行才会暴露给内置 MCP server；提供 Tool Studio（JavaScript 编写工具）、沙箱执行与 L0-L5 风险分级、敏感调用的人工确认、内置可观测性面板（日志/追踪/成本）与 RAG 流水线编排。无需 Java/Spring 知识，通过 GitHub Releases 安装包分发，覆盖 macOS、Windows、Linux。
+基于 Spring AI 的跨平台桌面应用，将 MCP 工具的构建与运行放入本地安全流程：工具编写后须经测试通过才可上线（no pass, no run），外部 MCP 服务器经代理做风险评分、扫描与指纹记录，变更的工具默认扣留等待人工批准。内置 MCP 服务器、Agentic Chat（含可检视的 RAG 流水线）、247 个默认工具、14 个可观测性仪表盘与审计轨迹，可将工具打包为独立 MCP 服务器部署到本地或远程 Docker。提供 Windows/macOS/Linux 安装包，无需 Java 或 Spring 知识。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- No pass, no run：工具须本地测试通过才可被 agent 调用
-- deny-first 允许列表沙箱、SSRF 防护与按工具 L0-L5 风险分级
-- 内置 MCP server 与外部 MCP 服务器代理聚合（Gmail/Notion/Slack 等）
-- Shipyard 将已验证工具导出为独立 MCP server 并在 Docker 上运行
+- 工具测试通过后才可被 agent 调用，并按 L0-L5 标注风险等级
+- 外部 MCP 服务器经单一 /mcp 代理：风险评分、隐藏指令扫描、变更扣留待批准
+- 247 个默认工具与 61 个预设外部 MCP 服务器目录
+- 14 个内置仪表盘记录每次调用，可经 OpenTelemetry 输出到 Grafana
 
 ## 适用场景
 
-- 为 Claude Desktop、Cursor 等 MCP 客户端构建并验证可复用工具
-- 让 AI 编写/发布工具时逐步人工审批风险操作
-- 把文档建成可检视的 RAG 知识并发布为搜索工具
+- 在让 AI 运行工具前集中审核与批准每次发布、删除与暴露变更
+- 用 JavaScript 编写 MCP 工具并测试后发布为可复用的 MCP 服务器
+- 为团队提供带调用记录、成本与延迟审计的本地工具集
+- 作为 Spring AI 框架的端到端参考实现进行学习
 
 ## 场景标签
 
-`LLM 可观测性` `RAG` · 领域:评测与运维
+`LLM 可观测性` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: **Safe Local Execution Layer for AI Agent Tools**
-> L5: Spring AI Playground is a cross-platform desktop app for building, testing, validating, and executing MCP tools in a
-> L97: - **Built-In MCP Server**: Publish tools directly from the app and expose them immediately through the built-in MCP
+> L5: A desktop app that runs on your machine. Connect your AI once over MCP: it builds tools here and reaches other MCP s
+> L21: You do not need to know Java or Spring. If you can install a desktop app and write a small JavaScript function, you
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `dd9b5f01535f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `15a0d26643d4` · [字段定义](../../DATASET.md)*

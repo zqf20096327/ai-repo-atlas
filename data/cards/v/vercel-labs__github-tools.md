@@ -2,9 +2,9 @@
 
 ⭐ 147 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vercel-labs/github-tools) · [官网](https://github-tools.com) · 组织维护
 
-**给 agent 接入 GitHub API 的 TypeScript 工具层 SDK**
+**给 agent 接入 GitHub API 的类型化工具层（101 个工具+审批）**
 
-将 GitHub API 封装为 97 个可插拔的 AI SDK 工具，覆盖仓库、PR、issue、release、workflow 等，提供 10 个按任务划分的可组合预设。写操作默认要求人工审批，支持 guardrails 限制调用范围、dryRun 影子模式与含密钥输入的拦截；配合 Vercel Workflow 可实现持久化步骤执行。安装方式为 pnpm/npm 安装 npm 包，ai 与 zod 为 peer dependencies，面向构建 GitHub agent 或机器人的 TypeScript 开发者。
+TypeScript 编写的 GitHub 工具层，将 GitHub API 封装为 AI SDK 工具供 agent 调用：101 个工具覆盖仓库、分支、PR、issue、讨论、通知、提交、release、checks、搜索、gist 与 workflows。提供 10 个内置可组合 preset 按任务裁剪工具面、写操作默认人工审批、guardrails 在请求到达 GitHub 前拦截、dryRun 影子模式不落写，且通过 "use step" 步骤函数支持在 Vercel Workflow 中持久化重试。与 eve、AI SDK、TanStack AI、Vercel Workflow、Chat SDK 配合使用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 97 个类型化工具与 10 个内置可组合预设
-- 写操作默认人工审批，支持 auto 自动审批低风险写
-- guardrails 在请求到达 GitHub 前拦截，含密钥输入默认失败
-- dryRun 影子模式可在真实数据上试运行写操作
+- 101 个类型化 GitHub 工具，写操作默认需人工审批
+- 10 个内置可组合 preset（code-review、issue-triage、ci-ops 等）按场景裁剪工具集
+- guardrails 在请求发出前拦截越权与疑似凭据输入
+- dryRun 影子模式与 "use step" 持久化执行
 
 ## 适用场景
 
-- 构建可操作 GitHub 仓库的代码审查或 issue 分诊 agent
-- 为 Slack/Discord 的 GitHub 机器人提供工具层
-- 在生产环境中以人工审批与 guardrails 控制写操作风险
-- 在持久化工作流中让 agent 任务可跨重启恢复
+- 为开源仓库搭建自动代码审查或 issue 分拣 agent
+- 构建需人工审批后才执行写操作的 GitHub 机器人
+- 在 Vercel Workflow 中运行可从崩溃/重启恢复的长任务 agent
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: **Give any agent GitHub access.** A typed tool layer for GitHub AI agents, with presets, human approval, and durabl
-> L37: 97 tools cover repositories, branches, pull requests, issues, reactions, discussions, notifications, commits, relea
-> L92: For an agent that handles open-ended requests, `createGithubAgent({ model, preset: 'auto' })` asks a fast evaluatio
+> L16: They all reach the GitHub API, but none of them were built as an agent's tool layer. An agent still needs a schema 
+> L37: 101 tools cover repositories, branches, pull requests and their artifacts, issues, reactions, discussions, notifica
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `588678320fa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fc79a22ea570` · [字段定义](../../DATASET.md)*

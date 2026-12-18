@@ -2,9 +2,9 @@
 
 ⭐ 392 · Go · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
 
-**给个人与团队的 AI 网关：让任意 agent 接任意模型**
+**团队共享的 LLM 网关：统一接入任意 Agent 与模型**
 
-以 Go 编写的 AI 网关与工作台：将各模型提供商统一到单一端点，协议双向转换，支持 Claude Code、OpenCode、Codex、Xcode 等客户端一键配置；提供智能路由（按成本/速度/自定义策略）、团队共享端点与按成员密钥及用量统计、Image API、以及经 Telegram/钉钉/飞书等 IM 远程控制 agent。通过 npm、npx 或 Docker 分发，附带 Web 管理界面。
+用 Go 与 Node 构建的 AI 网关与工作台：以统一端点桥接多个模型提供方，协议双向转换，支持按成本、速度或自定义策略的路由；内置团队共享端点、成员独立密钥与按人用量统计，另提供 MCP 工具与配置、图像生成 API、经 Telegram/钉钉/飞书/企业微信等 IM 的远程控制，以及可视化 Web 管理界面。通过 npm、npx 或 Docker 分发，运行后监听 12580 端口。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 统一端点连接任意 agent 与任意模型，协议双向转换
-- 团队管理：共享端点、按成员密钥与用量追踪
-- 智能路由按成本、速度或自定义策略跨模型分发
-- 经 Telegram/微信/企业微信/飞语/钉钉等 IM 远程控制 agent
+- 统一端点桥接任意 Agent 与模型，协议双向转换（Anthropic/OpenAI）
+- 团队共享端点：成员独立密钥、数据隔离与按人用量追踪
+- DeepSeek 专项适配：协议转换、缓存命中优化、视觉代理、1M 上下文
+- 经 Telegram/DingTalk/Feishu/Lark/Weixin/WeCom 远程控制 Agent
 
 ## 适用场景
 
-- 为团队提供统一模型端点并按成员追踪用量
-- 让 Claude Code 等编码 agent 在多个模型间切换
-- 把自托管推理服务器接入统一网关
-- 通过手机 IM 远程查看和操控 agent 任务
+- 为个人或团队部署一个统一管理多模型密钥与路由的网关
+- 让 Claude Code 等编码 Agent 在不同场景下切换模型
+- 用统一的 OpenAI 兼容端点接入自托管推理服务器
+- 通过 IM 机器人在手机上远程操控 Agent 任务
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `编码 Agent` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a5040906aff1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `16903efad015` · [字段定义](../../DATASET.md)*

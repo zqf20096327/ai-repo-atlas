@@ -2,9 +2,9 @@
 
 ⭐ 4,309 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Open-Less/openless) · [官网](https://openless.top) · 组织维护 · 中文 README
 
-**开源 AI 语音输入工具：按住说话，松开得润色文字**
+**六平台开源 AI 语音输入：按住说话即得润色文本或结构化提示词**
 
-基于 Tauri/Rust 的跨平台语音输入应用，覆盖 macOS、Windows、Linux、Android、iOS 与 HarmonyOS。流程为两阶段（ASR 转录 + LLM 润色），也支持单步多模态模型；可将口语转写为结构化长提示词。支持约 30 种语音引擎与 20+ LLM（含本地离线引擎）组合，提供风格包市场、按应用自动切换风格、个人词典与纠错规则、连续听写与最长 1 小时录音、手机局域网遥控输入、端到端加密同步。桌面端提供安装包与 Homebrew cask，使用需自配 ASR/LLM API key 或本地引擎。
+跨平台语音输入工具，覆盖 macOS、Windows、Linux、Android、iOS 与 HarmonyOS：按住快捷键说话，松开后经 ASR + LLM 两级流水线（或多模态单步）去除口头冗词、处理句中改口，在光标处输出结构化文本或提示词。支持约 30 种语音引擎与 20+ LLM（含本地离线模型）、风格包与按应用自动切换、个人词典与纠错规则、连续 10–20 段后台队列与最长 1 小时录音、手机经局域网向 PC 远程输入。声明不收集用户数据，请求直连用户配置的提供商；模型服务需自备 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 两阶段（ASR+LLM）与单步多模态两种转写路径，支持本地离线引擎
-- 风格包与按应用类别的 Auto Style 自动切换（编码/聊天/邮件等）
-- 连续 10–20 段后台排队听写与最长 1 小时录音
-- 手机浏览器经局域网遥控向电脑光标处口述输入
+- ASR + LLM 两级后处理：去填充词、处理句中改口、生成结构化提示词
+- 混搭约 30 种语音引擎与 20+ LLM，支持纯本地离线运行
+- 风格包市场与按应用/类别自动切换风格
+- 10–20 段连续输入后台排队，最长 1 小时录音；手机远程向 PC 光标输入
 
 ## 适用场景
 
-- 向 AI 编码代理口述长篇需求并自动整理为结构化提示词
-- 在任意应用中按快捷键语音输入润色后的文字
-- 会议/长篇口述录音的后台转写整理
-- 用母语口述并实时输出目标语言文本到邮件或文档
+- 向 AI coding agent 口述长功能需求并生成结构化提示词
+- 在任意应用中用语音替代键盘输入并自动润色
+- 口述中文实时译成英文写入邮件或 PR
+- 会议长录音后台转写整理
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L7:  Hold a hotkey and talk. Turn complete spoken thoughts into clean, structured text or ready-to-run AI prompts straig
+> L132: - **~30 Speech Engines + 20+ LLMs — Including Pure Local Offline**
 > L40: OpenLess is a cross-platform, open-source AI voice-input app covering **macOS, Windows, Linux, Android, iOS, and Ha
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7650819cd55c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `da3b32af4077` · [字段定义](../../DATASET.md)*

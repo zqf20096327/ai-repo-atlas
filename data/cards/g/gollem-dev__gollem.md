@@ -2,9 +2,9 @@
 
 ⭐ 203 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gollem-dev/gollem) · 组织维护
 
-**Go 开发者的 LLM Agent 应用框架，内置工具与 MCP**
+**Go 的 LLM agentic 应用框架：统一接口接多家模型与 MCP 工具**
 
-面向 Go 开发者的 LLM 应用框架：统一接口调用 Gemini、Claude、OpenAI、Ollama 等服务，提供文本生成、流式输出与嵌入向量生成；内置 Agent 框架支持自定义工具与 MCP 服务器接入、会话与历史管理、历史压缩、中间件、ReAct/Plan & Execute 等执行策略、OpenTelemetry 追踪。支持多模态输入（图片/PDF）、服务端 Web 搜索与 JSON Schema 结构化输出。安装通过 go get，采用 Apache 2.0 许可。
+面向 Go 开发者的 LLM 应用框架：提供统一的 Generate/Stream/Embedding 接口接入 Gemini、Claude、OpenAI、Ollama 等服务；Agent 层内置会话管理、可移植对话历史、自动历史压缩、工具调用（自定义工具与 MCP）、中间件、ReAct/Plan & Execute 策略切换、OpenTelemetry 追踪及 JSON Schema 结构化输出。通过 go get 安装，Apache 2.0 许可。Decision API 为实验性功能，可能破坏性变更。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一接口接入 Gemini/Claude/OpenAI/Ollama，含生成、流式与嵌入
-- 通过 MCP 服务器与自定义工具构建 Agent，自动会话管理
-- 可移植会话历史与自动历史压缩，适配无状态/分布式应用
-- 中间件系统与可插拔追踪后端（内存、OpenTelemetry）
+- 统一接口接入 Gemini/Claude/OpenAI/Ollama，含生成、流式与 embedding
+- Agent 框架：会话管理、MCP 与自定义工具、中间件、可插拔策略（ReAct/Plan & Execute）
+- 可移植对话历史与自动历史压缩，支持无状态/分布式应用
+- JSON Schema 结构化输出与 OpenTelemetry 追踪
 
 ## 适用场景
 
-- 用 Go 构建带工具调用的对话式 Agent
-- 为团队已有 LLM 服务抽象统一调用接口
-- 在分布式服务中持久化与恢复会话历史
-- 接入 MCP 服务器扩展工具能力
+- 用 Go 构建对话式 agent 并接入多家具名 LLM 服务
+- 通过 MCP 或自定义工具扩展 agent 能力
+- 在分布式服务间持久化与复用对话历史
+- 需要结构化 JSON 输出的 LLM 调用
 
 ## 场景标签
 
-`Agent 框架` `模型网关` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L6: - **Common interface** to query prompt to Large Language Model (LLM) services
 > L9: - **Framework for building agentic applications** of LLMs with
-> L10:  - Tools by MCP (Model Context Protocol) server and your built-in tools
 > L16: ## Supported LLMs
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a6247456fe5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ff1258fae57f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 142 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sixb-ai/sixb) · [官网](https://docs.sixb.ai) · 组织维护
 
-**面向开发者的本体驱动 TypeScript 框架，支撑人与 AI agent 共用一套数据模型**
+**给开发者的本体驱动 TypeScript 框架，构建人和 AI agent 共用的业务软件**
 
-TypeScript 框架，按 Connect/Prepare/Model/Build 四层组织项目：通过连接器接入 Pipedrive、QuickBooks、Excel 等业务系统，将同步的数据集投影到 TypeScript 定义的本体类型，再在其上构建应用、agent 与工作流，动作可回写源系统并校验调用者权限。内置 agent 读取同一模型，经 CLI 在沙箱中查询与请求操作，运行于用户配置的语言模型。本地运行无需数据库与 API key。项目处于 0.1.x 活跃开发期，升级可能含破坏性变更。
+TypeScript 框架，按 Connect/Prepare/Model/Build 四层组织项目目录：连接 Pipedrive、PandaDoc、QuickBooks 等业务系统，将原始表清洗为版本化数据集，再用 projection 映射到 TypeScript 定义的本体类型。内置应用含 Agent、Console、Settings 页面；内置 agent 读取同一模型、经 Sixb CLI 在沙箱中请求数据与动作，权限沿用提问者或由 workflow 配置，运行在用户配置的语言模型上。全部本地运行，无需数据库与 API key。0.1.x 版本可能包含破坏性变更。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ TypeScript 框架，按 Connect/Prepare/Model/Build 四层组织项目：通过�
 
 ## 能力要点
 
-- Connect/Prepare/Model/Build 四层结构，按文件夹约定发现
-- TypeScript 定义本体类型，源系统变更时对象跟随更新
-- 内置 agent 与应用共享同一模型，经 CLI 在沙箱中操作
-- 本地运行，无需设置数据库与 API key
+- TypeScript 单一定义业务本体，数据变更时对象跟随更新
+- 内置 agent 基于同一本体模型查询数据并经 CLI 沙箱请求动作
+- 动作带类型检查与调用者权限校验，可回写到源系统
+- 本地运行，无需配置数据库和 API key
 
 ## 适用场景
 
-- 将 CRM、ERP 等业务系统数据整合为统一领域模型
-- 在业务数据模型上构建内部运营应用
-- 让 AI agent 基于同一业务模型查询数据并执行操作
+- 将 CRM、财务等业务系统数据接入统一模型并构建管理应用
+- 让 AI agent 基于企业业务数据问答并执行带权限的动作
+- 围绕客户、设备、工单等实体搭建服务型企业的数字化运营系统
 
 ## 场景标签
 
-`Agent 框架` `数据分析` · 领域:Agent 开发
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A TypeScript framework for ontology-powered apps and AI.
 > L86: The built-in agent works from the same model. It reads your types,
+> L89: workflow, you decide its access. It runs on the language models
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `204bc2a6e1f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fab0d879217d` · [字段定义](../../DATASET.md)*

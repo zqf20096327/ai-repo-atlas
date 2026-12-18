@@ -1,10 +1,10 @@
 # evilbruce666/1c-odata-mcp
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护 · 中文 README
 
-**让 Claude/ChatGPT/Cursor 经 OData 查询 1C 企业数据的 MCP 服务器**
+**把 Claude/ChatGPT/Cursor 等 AI 客户端接入 1C ERP 数据库的 MCP 服务器**
 
-一个运行在本地电脑上的 MCP 服务器，通过 1C:Enterprise 标准发布的 OData 接口，把 Claude Desktop、ChatGPT（Codex）、Cursor、VS Code、LM Studio 等 MCP 客户端接入 1C 数据库（Бухгалтерия 3.0、УТ 11 等）。默认只读，写入需两个独立开关且带预览确认机制；数字由 1C 计算，模型负责转述。提供 95 个工具与 4 个预设场景（早报、销售分析、月结检查、对账单），1C 侧无需任何扩展或改造，只需发布 OData。
+运行在本机的 MCP 服务器，通过 1C:Enterprise 标准 OData 接口让 AI 客户端查询 1C 会计（Бухгалтерия 3.0）与贸易管理（УТ 11）等配置的数据库，回答应收款、店铺库存、月结检查等问题；无需修改 1C 配置，只需发布 OData。默认只读，写入需两个独立开关并默认先预览待执行的变更；数字由 1C 计算，模型转述。共 98 个工具（48 读 + 50 写），支持多数据库与多组织，附晨报、销售分析等预置场景提示词。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 95 个 MCP 工具（47 读 + 48 写），全部声明 outputSchema
-- 默认只读，写入经双开关与 confirm=true 预览确认，文档以未过账状态创建
-- 支持多配置自动识别：Бухгалтерия 3.0、УТ 11、КА 2、ERP 2、白俄罗斯版等
-- 一行 npx 安装，支持多数据库多组织同时连接
+- 通过标准 OData 接入 1C，无需扩展或修改配置
+- 98 个 MCP 工具，写入默认预览并需确认
+- 默认只读，写入需 READ_ONLY 与 ODATA_WRITABLE 双开关
+- 支持 Claude Desktop、Codex、Cursor、VS Code 等多种 MCP 客户端
 
 ## 适用场景
 
-- 问 AI「谁还欠我们钱」「各门店库存余额」并得到数据库里的数字
-- 结账前让 AI 检查月度结转的未过账凭证和异常科目余额
-- 为管理层生成晨间资金与应收汇总
-- 通过本地模型（Ollama/LM Studio）让数据不出内网
+- 让管理者每天早上用自然语言询问账上资金与逾期应收
+- 会计让 AI 检查月结问题并逐单定位
+- 在贸易管理中询问门店库存、销量与毛利
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8e963d6eec69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `438055387d77` · [字段定义](../../DATASET.md)*

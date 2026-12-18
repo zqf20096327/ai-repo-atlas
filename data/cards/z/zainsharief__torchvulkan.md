@@ -2,9 +2,9 @@
 
 ⭐ 69 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zainsharief/torchvulkan) · [官网](https://zainsharief.github.io/torchvulkan/) · 个人维护
 
-**为 PyTorch 注册 Vulkan 设备：任意 GPU 上无 CUDA 训练推理**
+**为 PyTorch 注册 Vulkan 设备后端，在任意 Vulkan 1.3 GPU 上训练运行模型**
 
-torchvulkan 是 PyTorch 的后端扩展，向 PyTorch 注册原生 'vulkan' 设备，使模型可在任何 Vulkan 1.3 GPU（AMD、Intel Arc、NVIDIA、Apple Silicon）上训练和运行，无需安装 CUDA、ROCm 或厂商工具包。用法与 cuda 设备一致：.to("vulkan")、"vulkan:1" 选卡、torch.autocast 混合精度。提供 Linux/Windows/macOS 轮子，macOS 捆绑修改版 MoltenVK；含自动调优、管线缓存与 VRAM 预算控制。限制：不支持 torch.distributed，Inductor 不可用。
+向 PyTorch 注册原生 'vulkan' 设备，使模型可在支持 Vulkan 1.3 的 GPU（AMD、Intel Arc、NVIDIA、Apple Silicon）上训练与推理，无需安装 CUDA、ROCm 或厂商工具包。用法与 cuda 设备一致：.to("vulkan") 迁移张量与模块，支持多卡选择、autocast 混合精度与逐算子自动调优。以 pip 包分发，提供 Linux/Windows/macOS(Apple Silicon) 轮子，需 PyTorch 2.15；macOS 捆绑修改版 MoltenVK。限制包括不支持 Inductor 编译与 torch.distributed。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ torchvulkan 是 PyTorch 的后端扩展，向 PyTorch 注册原生 'vulkan' 设�
 
 ## 能力要点
 
-- 注册 'vulkan' 设备，API 与 torch.cuda 镜像
-- 支持 AMD/Intel Arc/NVIDIA/Apple Silicon 的 Vulkan 1.3 GPU，无需 CUDA/ROCm
-- 含逐操作自动调优与管线/调优缓存机制
-- macOS 捆绑修改版 MoltenVK
+- 注册原生 'vulkan' 设备，API 与 torch.cuda 镜像（torch.vulkan）
+- 覆盖 AMD、Intel Arc、NVIDIA 与 Apple Silicon GPU，无需 CUDA/ROCm 工具包
+- 内置逐算子自动调优与 pipeline 缓存，可通过环境变量配置
+- 提供 MLP、decoder-only transformer、ResNet-50 三个训练示例
 
 ## 适用场景
 
-- 在没有 CUDA/ROCm 工具链的机器上训练 PyTorch 模型
-- 在 Apple Silicon 或 Intel Arc 上跑训练与推理
-- 多品牌 GPU 环境下统一用一套 PyTorch 后端
+- 在无 CUDA 环境的 GPU（如 Intel Arc、Apple Silicon）上训练 PyTorch 模型
+- 用统一后端在不同厂商 GPU 上复现基准实验
+- 为旧有 AMD/Intel GPU 提供深度学习训练路径
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L10: **torchvulkan** registers a native 'vulkan' device with PyTorch. It lets you train and run models on any Vulkan 1.3
 > L61: `torchvulkan` mirrors `torch.cuda` and is also available as `torch.vulkan`:
+> L15: pip install torchvulkan
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3495e37b31fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3feeb21ee656` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 97 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/wave) · [官网](https://ultralytics.com) · 组织维护
 
-**用深度学习读出全波形 ToF 粒子探测器信号的代码库**
+**粒子物理探测器的深度学习波形信号读出与重建库**
 
-Ultralytics WAVE（WAveform Vector Exploitation）提供用深度学习对全波形飞行时间粒子探测器进行信号读出与重构的代码，面向粒子物理研究人员。同时提供 PyTorch 与 TensorFlow 实现（后者基于 TensorFlow 1.x API），支持在 Google Cloud Platform 上运行实验脚本，训练脚本可自动下载示例数据文件。安装方式为从仓库 requirements.txt 用 pip 安装依赖（numpy/scipy/torch/tensorflow 等），论文发表于 arXiv。
+Ultralytics WAVE（Waveform Vector Exploitation）为全波形飞行时间粒子探测器提供基于深度学习的信号读出与重建，面向粒子物理研究者。同一方法提供 PyTorch 与 TensorFlow 两种实现（train.py 与 train_tf.py），需 Python 环境及 requirements.txt 中的依赖，输入为 data/wavedata25ns.mat 数据文件（其 GCS 自动下载已失效），另含在 Google Cloud Platform 上运行的脚本。随附 arXiv 论文引用要求。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Ultralytics WAVE（WAveform Vector Exploitation）提供用深度学习对全波
 
 ## 能力要点
 
-- PyTorch 与 TensorFlow 双实现（TF 版基于 1.x API）
-- 训练脚本自动下载 wavedata25ns.mat 示例数据
-- 提供 GCP 部署脚本 gcp/wave_pytorch_gcp.py
-- plotly 可选增强可视化
+- 同时提供 PyTorch 与 TensorFlow 两种实现
+- 支持在 Google Cloud Platform 上运行实验
+- 配套示例图像展示波形分析与训练过程
+- 关联 arXiv:1811.05875 论文
 
 ## 适用场景
 
-- 全波形 ToF 探测器信号的深度学习读出与重构
-- 粒子物理实验中的波形数据处理研究
-- 在 Google Cloud 上运行 WAVE 训练实验
+- 对飞行时间粒子探测器的全波形数据做机器学习信号重建
+- 在粒子物理研究中复现 WAVE 方法的训练流程
+- 在 GCP 上运行波形模型实验
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Ultralytics WAVE（WAveform Vector Exploitation）提供用深度学习对全波
 
 > L7: Here, we introduce **WA**veform **V**ector **E**xploitation (WAVE), a novel approach leveraging Deep Learning to rea
 > L16: The primary goal of this project is to develop and share advanced Machine Learning techniques applicable to full-wa
+> L48: - **PyTorch Implementation**: Run `python train.py --epochs 5000 --var 3` for the PyTorch-based model. The script e
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `9737750322f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d5b33c122756` · [字段定义](../../DATASET.md)*

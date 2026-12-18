@@ -2,15 +2,15 @@
 
 ⭐ 356 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
-**给 AI 助手提供 PoE2 可验证数据的 MCP/CLI 引擎**
+**面向 AI 助手与玩家的 PoE2 数据与计算引擎**
 
-面向 AI 客户端与玩家的 Path of Exile 2 数据引擎，通过 63 个 MCP 工具（poe2brain-mcp）与 139 条 CLI 命令输出 JSON 结果。核心机制包括：headless LuaJIT 运行 PathOfBuilding-PoE2 计算真实 DPS、同步的离线 SQLite+FTS5 数据库（918 条 GGG 关键词、1,352 颗宝石等）、官方 trade2 价格接入、制造概率精确求解与七类陷阱 loot filter 编译器。不请求 POESESSID，Windows 无需 C 编译器；README 附自建 22 题 75 检查项的 PoE2Bench 离线基准与结果复现脚本。
+以 Python 3.12+ 引擎实现的 Path of Exile 2 数据与计算工具，通过 64 个 MCP 工具与 148 条 JSON-first CLI 命令，向 Claude Code、Cursor 等 AI 客户端提供 PoE2 机制知识库、无头 LuaJIT PoB2 构建审计、官方 trade2 价格、制作概率求解与 loot filter 编译校验。数据来自本地 SQLite+FTS5 离线库，不需要 POESESSID，Windows 上免 C 编译。附 22 题 75 检的 PoE2Bench 基准与可复现评分脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 63 个 MCP 工具 + 139 条 JSON-first CLI 命令
-- headless LuaJIT PoB2 守护进程做可持续 DPS 审计
-- 离线 SQLite+FTS5 数据库覆盖 PoE2 1.0 数据并支持中文名
-- 零 POESESSID，采用 GGG OAuth 2.1 PKCE
+- 64 个 MCP 工具与 148 条 CLI 命令（JSON 输出）
+- 无头 LuaJIT PoB2 守护进程，支持构建审计与 what-if 沙箱
+- SQLite+FTS5 离线知识库（921 条 GGG 弹窗、158 张机制卡、EN/zh-CN 等多语言）
+- 7-trap loot filter 编译器与 Filter Doctor 校验，支持 EN/ZH 语音提示
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等助手回答 PoE2 机制问题而不混入 PoE1 说法
-- 对比 unfinished 装备的真实 DPS 升级并列出购买链接
-- 估算制造配方的 p50/p80/p95 成本分布
-- 生成与校验 PoE2 loot filter 规则
+- 让 AI 助手基于 PoE2 1.0 数据回答机制与数值问题
+- 在 PoB2 中审计构建 DPS 并诊断升级瓶颈
+- 比较购买与自制装备的期望成本
+- 生成并校验不崩溃的 PoE2 loot filter
 
 ## 场景标签
 
- · 领域:游戏数据/AI Agent 工具
+ · 领域:游戏/数据工具
 
 ## 证据(README 行号)
 
 > L1: poe2brain — Agent-Native Path of Exile 2 Intelligence Engine
-> L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **63 MCP tools** (`poe2brain-mc
+> L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **64 MCP tools** (`poe2brain-mc
 > L99:     A["AI Agents & Players<br/>Claude Code · Cursor · Antigravity · Codex · Devin · Terminal"]
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `621a8f131519` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `07cc78438596` · [字段定义](../../DATASET.md)*

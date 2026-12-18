@@ -2,9 +2,9 @@
 
 ⭐ 225 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
 
-**把已有的 M365 Copilot 许可证封装为 OpenAI 兼容后端供编码 agent 使用**
+**把已有 M365 Copilot 许可当作 OpenAI 兼容后端供编码 agent 使用**
 
-将 Microsoft 365 Copilot 的 SignalR WebSocket 协议翻译为 OpenAI 兼容的 /v1/chat/completions 与 /v1/models 接口，面向 pi、OpenClaw 等 OpenAI 兼容编码 agent。核心机制：通过 Copilot Studio agent 注入服务端系统提示、以 Markdown fence 格式模拟 tool_calls、并借助 shell 路由利用模型自发生成 bash 块的行为实现多轮工具调用；每会话复用同一 M365 会话以节省每会话 600 条的消息配额。限制：仅支持工作/学校 Entra ID 账户，个人账户不可用；登录需 TOTP 种子或一次性交互审批。
+以 TypeScript 实现的代理：将 M365 Copilot 的 SignalR WebSocket 私有协议翻译为 OpenAI 兼容接口（/v1/chat/completions、/v1/models、Responses、Anthropic Messages），供 pi、OpenClaw、Codex、Claude Code 等编码 agent 调用。工具调用通过 Markdown 围栏格式模拟，并借助 Copilot Studio agent 与 shell 块路由实现多轮循环；复用会话以节省 600 条/会话配额。需企业 Entra 账户与 TOTP 种子或交互式登录，不支持个人账户。从源码经 pnpm 构建安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 将 M365 Copilot WebSocket/SignalR API 封装为 OpenAI 兼容接口，支持 /v1/chat/completions 与 /v1/models
-- 以 Markdown fence + shell 路由模拟 OpenAI tool_calls，无需额外许可证或 MCP
-- 经 PowerPlatform API 自动创建 Copilot Studio agent 作为服务端系统提示
-- 返回模型思维链为 reasoning_content，支持流式 delta 与 pi/opencode 的思考展示
+- 将 M365 Copilot WebSocket/SignalR API 封装为 OpenAI 兼容接口，另提供 Responses 与 Anthropic Messages 端点
+- 通过 Markdown 围栏格式模拟 tool_calls，并注入 Copilot Studio agent 与 shell 块路由实现多轮工具循环
+- 会话复用使 600 条消息限制按会话计算以节省配额
+- 返回 reasoning_content 思维链，pi 与 opencode 无需配置即可显示
 
 ## 适用场景
 
-- 用已有的 M365 Copilot 企业许可证作为编码 agent 的 LLM 后端
-- 让 pi、OpenClaw 等 OpenAI 兼容客户端接入 M365 Copilot
-- 企业内 MFA 受限租户下配置无头登录
+- 用已有企业 Copilot 许可驱动 pi/OpenClaw 等编码 agent
+- 为 OpenAI 兼容客户端提供 M365 Copilot 后端
+- 在无额外许可证的条件下获得工具调用能力
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: Use Microsoft 365 Copilot as an LLM backend for OpenAI-compatible coding agents like pi and OpenClaw. Wraps M365 Cop
-> L9: M365 Copilot uses a SignalR WebSocket protocol, not the OpenAI API. This project translates between the two:
 > L11: 1. **Standalone proxy** — HTTP server with `/v1/chat/completions` and `/v1/models` endpoints. Works with any OpenAI
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8e10133748fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d73d7ff76d5d` · [字段定义](../../DATASET.md)*

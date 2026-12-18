@@ -2,9 +2,9 @@
 
 ⭐ 92 · Swift · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Mantux775/NVAI-open) · [官网](https://github.com/Mantux775/NVAI-open/releases) · 个人维护
 
-**本地生成视频/图像/语音/音乐/3D 的个人创作工作室**
+**本地全流程生成工作室：在自己电脑上做视频、图像、语音、音乐与 3D 模型**
 
-面向在自有 PC 或 Mac 上制作内容的个人创作者：从场景编排到导出一条龙的 Studio，调用本地模型生成带声音的整段视频、图像、语音、音乐与 GLB 3D 模型，全部在本机显卡上运行，无需账号或云服务。通过下载所需模型按需扩展，支持 FLUX、LTX、TRELLIS 等引擎，并通过 MCP 暴露接口供 AI agent 生成素材。MIT 许可，模型运行不做过滤。作者自述为 vibe-coded 的自用工具，有全职工作，反馈响应可能较慢。
+NVAI-open 是一个运行在本地显卡上的媒体生成工作室：从场景组合到剪辑导出整段视频（含人声、音乐、音效），并生成图像、语音、音乐与 GLB 3D 模型。核心机制包括多场景 Studio 时间线与步骤引导、保持人物/载具一致性的 character sheet、FLUX/LTX-2.5 等本地模型按需下载、通过 MCP 供 Claude Code 等 agent 调用生成资源。MIT 许可、无云端依赖；Windows 提供安装包，macOS 需 Apple Silicon（15+）。部分模型（如 MiniMax H3）在部分国家需另行许可。
 
 ## 筛选速览
 
@@ -14,27 +14,27 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Studio 支持场景编排、剪辑与显卡编码导出的完整视频流程
-- MCP 接口允许 Claude Code、Cursor 等 agent 在项目中生成素材
-- 角色卡机制保证人物/载具在多镜头间的外观一致
-- 支持 LoRA（Hugging Face/Civitai/自训）并读取文件头提示适配模型
+- Studio 从场景组合到显卡编码器导出的整视频流程
+- character sheet 机制保持人物、载具跨镜头一致
+- 图像（FLUX 3、Qwen-Image 等）、视频、语音（22 种语言）、音乐、3D（TRELLIS.2）全本地生成
+- 通过 MCP 供 Claude Code、Cursor 等 agent 调用生成资源
 
 ## 适用场景
 
-- 在自己的电脑上生成带配音配乐的短片或音乐视频
-- 从照片生成会说话的口播头像或换脸视频
-- 把 Blender 灰模动画渲染成成品镜头
-- 为游戏项目本地生成图像、音效和 3D 模型
+- 在自己电脑上整段制作带配音和音乐的短视频
+- 为游戏项目生成图像、音效与 3D 模型而不上云
+- 让照片中的人物开口说话生成口型视频
+- 用 agent 在项目工作中自动生成素材
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `26771a3a0fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `686d2ee95abb` · [字段定义](../../DATASET.md)*

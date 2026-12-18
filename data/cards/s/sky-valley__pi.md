@@ -1,10 +1,10 @@
 # sky-valley/pi
 
-⭐ 100 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sky-valley/pi) · 组织维护
+⭐ 100 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sky-valley/pi) · 个人维护
 
-**pi 的纯 Go 移植：多提供商 LLM API 与编码 agent，无 Node.js**
+**pi 多提供商 LLM API 与编码 Agent 的纯 Go 移植**
 
-将 pi（统一多提供商 LLM API、pi-agent-core agent 循环、pi-coding-agent CLI）移植为纯 Go 实现，无需 Node.js 运行时。包含四个模块：`ai`（多提供商消息/流式/工具类型与提供商注册）、`agent`（AgentLoop 与状态化 Agent）、`coding`（8 个内置编码工具、AGENTS.md/CLAUDE.md 上下文、JSONL 会话持久化）与 `pi` CLI（print 模式、交互 REPL、会话恢复）。另含 difftest 差分对照真实 pi 请求体验证一致性，及 SSH 远程执行环境模块。TUI、扩展运行时与部分提供商 wire API 尚未移植。
+将 pi（统一多提供商 LLM API、agent 循环运行时与编码 Agent CLI）完整移植为惯用 Go，无需 Node.js 运行时。包含 ai（消息/工具/模型目录与 SSE 提供商实现）、agent（AgentLoop、工具调度、steering 队列）、coding（8 个内置编码工具、会话 JSONL 持久化、AGENTS.md 上下文）与 pi CLI（REPL、会话恢复）。面向 Go 技术栈的开发者，提供 SDK 门面以嵌入自有应用；TUI 与部分提供商 API 尚未移植。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 统一多提供商 LLM API：内置 Anthropic、OpenAI（Chat Completions + Responses）、Google 提供商
-- agent 循环支持工具调用、steering/follow-up 队列、串行+并行工具执行
-- 编码 agent 含 read/write/edit/bash/grep 等 8 个内置工具与 JSONL 会话持久化
-- difftest 差分测试对照真实 pi 构建的 HTTP 请求体
+- 统一多提供商 LLM API，内置 1,599 个聊天模型目录（42 提供商）
+- Anthropic/OpenAI（双 API）/Google 提供商的 SSE 请求构造与解析
+- Agent 循环运行时：顺序/并行工具执行、hooks、steering/follow-up 队列
+- 编码 Agent 的 8 个内置工具与 JSONL 会话持久化、会话恢复
 
 ## 适用场景
 
-- 在 Go 技术栈中嵌入多提供商 LLM 调用与 agent 循环
-- 构建不依赖 Node.js 的编码助手 CLI
-- 以 SDK 方式为应用添加可持久化、可恢复的 agent 会话
+- 在 Go 项目中嵌入多提供商 LLM 调用与 Agent 会话
+- 在无 Node.js 环境运行 pi 式编码 Agent
+- 通过 difftest 差分基准核验与上游 pi 的行为一致性
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > **A pure-Go (golang) port of pi** — the `@earendil-works/pi-ai`
-> L22: |`agent`|`@earendil-works/pi-agent-core`|The agent runtime: low-level `AgentLoop`, the stateful `Agent` with tool c
+> L20: |`ai`|`@earendil-works/pi-ai`|Unified multi-provider LLM API: message/content/tool/model types, the channel-based `
 > L23: |`coding`|`@earendil-works/pi-coding-agent`|The coding agent: the eight built-in tools (`read`, `write`, `edit`, `b
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f3cfa0a202e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `89d38dbfee7e` · [字段定义](../../DATASET.md)*

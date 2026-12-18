@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
-**给 AI 编码代理装上可验证底座：核验其声称是否属实**
+**为 AI 编码代理提供声明与实际改动核验的审计工具**
 
-Xenon 是一个面向 AI 编码代理的可验证执行框架（harness）：将代理会话日志的声明与 Git 工作区实际改动对照，输出 matched/contradicted/unverifiable 判定；同时以单循环内核（LoopRuntime + ToolGateway + Finalizer）运行任务，交付前做预检审计、账本记录与哈希链取证，不可验证项标记为 abstain。提供 Audit CLI 与只读 fail-closed 的 MCP 服务器（5 个工具），可注册到 Claude Code 等代理。审计与 MCP 默认检查不调用模型。README 声明为研究 beta，v1.2.0 后未在 SWE-bench 重测，勿用于生产。
+Xenon 以审计与 MCP 服务器两种形态运行：读取 Claude Code、Codex、DeepSeek Harness、Pi、OpenHands、SWE-agent 等代理的会话日志，与 Git 工作区对比，区分声明与实测改动，输出 matched/contradicted/out_of_scope 判定。机制上采用单一 LoopRuntime 内核、追加式账本、证据哈希链与确定性校验，不用 LLM 评审；默认只读且 fail-closed。需 Python 3.10–3.12 与 Node.js 20+，声明为 research beta，不可用于生产。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Xenon 是一个面向 AI 编码代理的可验证执行框架（harness）：将
 
 ## 能力要点
 
-- 将代理日志声明与工作区实测改动对照，输出冲突清单与结构化 JSON 报告
-- 单一 LoopRuntime 内核：账本为唯一事实源，七条不变式，回放字节一致
-- fail-closed 安全策略：写范围契约、一次性授权、git push 需显式人工批准
-- 以 MCP 服务器暴露 xenon_verify/xenon_audit 等 5 个工具，可接入多种代理
+- 审计外部代理日志：将声明与工作区实测改动对比并输出冲突清单
+- 以 MCP 服务器形式提供 xenon_verify/xenon_evidence/xenon_audit 等 5 个工具
+- 追加式账本+哈希链，同一账本前缀重放得到字节一致的投影
+- 确定性策略与审批控制副作用，git push 与破坏性命令需人工批准
 
 ## 适用场景
 
-- 审计 Claude Code/Codex/OpenHands 等代理会话日志与实际改动是否一致
-- 作为 MCP 服务器在其他代理回答前核验文件改动
-- 需要可回放、可取证的任务交付与崩溃恢复流程
+- 核对编码代理声称的文件改动是否真实发生在工作区
+- 在代理回答前通过 MCP 校验文件变更
+- 需要可重放审计证据的代理工作流
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 编码工具/代理基础设施
 
 ## 证据(README 行号)
 
-> L12:  Your agent says it's done. Xenon checks.
-> L14: Use **Audit** to compare a session log with Git, or call **MCP** to check file changes before an agent answers.
-> L48: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
+> L49: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
+> L85: xenon mcp-serve --workspace /path/to/repo --permission read-only
+> L209: Requires **Python 3.10–3.12** and **Node.js 20+** (the interactive UI is a TypeScript front-end; the wheel ships i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `45ab76201c30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d0f0110216f8` · [字段定义](../../DATASET.md)*

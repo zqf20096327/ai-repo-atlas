@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/omnesis-dev/Omnesis) · [官网](https://omnesis.dev) · 组织维护
 
-**本地优先的个人数据索引与搜索网关，支持 AI 问答**
+**自托管个人数据索引：聚合40+来源，本地搜索并供 agent 查询**
 
-自托管网关+采集器架构：同步 email、消息、笔记、日历、文件、健康、财务等 40+ 数据源到自有机器上的统一索引，提供关键词+语义混合搜索、结构化过滤与 SQL 查询，并构建人物图与引用图。内置 Agent 基于数据回答问题并附引用，也可经 MCP 端点接入外部 Agent（Claude、ChatGPT 等），按连接审批并限定访问级别，支持隐私审查。数据留在本地，账户可选。当前处于 alpha 阶段。
+在自有机器上运行的数据网关，将邮件、消息、笔记、日历、文件、健康、财务等 40 多类来源同步为统一搜索索引，支持关键词与语义混合检索、结构化过滤及对数值数据的 SQL 查询。内置人物图谱与引用图谱实现跨平台同人合并与文档关联。提供沙盒化内置 agent（带引用回答）和通过 MCP/OAuth 接入外部 agent（Claude、ChatGPT 等）的通道，每个连接可限定数据范围，答案可经隐私审查。安装器支持 macOS/Linux，提供 Docker 部署路径，AGPL v3 许可，数据不上传至 Omnesis 服务。
 
 ## 筛选速览
 
@@ -13,31 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 40+ 数据源同步为单一混合搜索索引（关键词+语义+SQL）
-- 人物图跨平台归并同一联系人，引用图关联线程/附件/文档
-- 内置沙箱 Agent 带引用作答，外部 Agent 经 OAuth MCP 接入并可配隐私审查
-- 静态加密、设备级 scoped token、数据不出自有机器
+- 40+ 数据来源同步为单一索引，混合关键词/语义检索与 SQL
+- 人物图谱与引用图谱跨平台合并联系人与文档关联
+- 沙盒内置 agent 带引用回答，外部 agent 经 MCP/OAuth 限权接入
+- 数据与索引留在自有网关，静态加密，远程推理需显式允许
 
 ## 适用场景
 
-- 用一个问题跨邮件/消息/健康/账单数据源检索与统计
-- 让 AI 基于个人历史数据回答问题并给出处
-- 将自有 Agent（Claude Code/Codex 等）接入个人数据并控制其读取范围
+- 用一个搜索框查询我的邮件、聊天记录和笔记
+- 让 agent 回答跨来源的问题，如支出、健康趋势
+- 把 ChatGPT/Claude 连到我自己的数据并审计共享内容
+- 在本地/私有服务器上管理个人生活数据
 
 ## 场景标签
 
-`知识库管理` `语义搜索` `文档问答` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L13:  Index, search, and reason about your entire digital life. On machines you own, with the models you choose.
+> L15: Omnesis syncs your email, messages, notes, calendars, tasks, contacts, files, health data, finances, meetings, phot
+> L21: On top sits a built-in **agent**, in the web portal and the iOS and Android apps, that answers questions from your 
 > L113: **The built-in agent** is off until you give it a model. It can run entirely on a local model, on a cloud provider
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `e07076b35bce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e7bf67fc8f57` · [字段定义](../../DATASET.md)*

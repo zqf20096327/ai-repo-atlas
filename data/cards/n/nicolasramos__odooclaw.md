@@ -2,9 +2,9 @@
 
 ⭐ 82 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
 
-**在 Odoo Discuss 内对话的本地运行 AI ERP 智能体**
+**给 Odoo 用户的本地 AI agent：在 Discuss 内处理 ERP 操作**
 
-面向 Odoo ERP 用户的本地 AI 智能体：驻留在 Odoo Discuss 中，继承 Odoo 用户权限并按记录规则执行 ORM 操作，覆盖发票 OCR 入账、销售订单创建、考勤工时、银行对账等业务工具，以及语音转写/合成、知识库检索、会话记忆与自我改进技能存储。模型可本地运行（llama.cpp/oMLX）或指向任意 OpenAI 兼容端点；安装采用一键脚本，Mac 上使用 MLX，Linux 使用 llama.cpp。
+以 Go 编写的本地 AI agent，嵌入 Odoo Discuss 对话中，通过 odoo-mcp 桥接执行 Odoo ORM 工具（创建销售订单、记账、银行对账等），并动态继承 Odoo 用户权限以防越权。默认使用作者自训练并发布于 HuggingFace 的微调模型（Light/Medium/Vision），也可通过 OpenAI 兼容网关接入任意本地或云端端点；带 4 层 OCR 发票管道、双层记忆、技能自我改进存储与语音转写/合成。MIT 许可，v1.2 提供一键本地安装脚本。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 odoo-mcp 桥提供权限继承的 Odoo ORM 工具（含 denylist/allowlist 控制）
-- 自训练开源权重模型（Light 1.2B / Medium 2.6B / Vision）发布在 HuggingFace
-- 4 层模型无关 OCR 管线处理 PDF 发票并生成供应商账单
-- 自我改进技能机制：skill_write/patch/rollback 存于版本化 SQLite
+- 在 Odoo Discuss 中对话操作 ERP，权限动态继承用户 Security Rights/Record Rules
+- 自训练微调模型（Light 1.2B/Medium 2.6B/Vision）发布于 HuggingFace，开放权重
+- odoo-mcp 桥提供 100+ 工具，含 OCR 发票管道、语音 STT/TTS 与 MCP 服务器
+- 一键本地安装脚本自动检测 OS 并选择 llama.cpp/oMLX 运行时
 
 ## 适用场景
 
-- 在 Odoo 聊天里直接让 AI 建销售单、录账单
-- 本地扫描 PDF 发票自动生成供应商账单
-- 员工发送语音便签并自动转写为业务记录
+- 在 Odoo 聊天里用自然语言创建销售订单、记账、核对账期
+- 把 PDF 发票附件自动转成 vendor bill 并做 OCR 校验
+- 在本地硬件上运行 ERP AI 助手而不把数据发给云端
+- 员工通过语音消息与 ERP 助手交互（转写与合成）
 
 ## 场景标签
 
-`语音识别` `OCR` `文档解析` · 领域:知识与检索
+`AI 助手` `OCR` `语音识别` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L21: - **LFM3 (recommended base family)**: LFM3-1.7B for chat and native tool calling, LFM3-Omni-2B for multimodal work 
 > L103: - 🤝 **Odoo Discuss Integration**: Talk to the AI directly from your Odoo chat.
-> L104: - 🔐 **Native Permission Inheritance**: Secure by default. The AI dynamically assumes Odoo user permissions, preven
 > L105: - 🧠 **Intelligent ORM Bridge**: High-precision tool execution. The `odoo-mcp` bridge provides modular tools with s
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `00308877551c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d2778c2cdd63` · [字段定义](../../DATASET.md)*

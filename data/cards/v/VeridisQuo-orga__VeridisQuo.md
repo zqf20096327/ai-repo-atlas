@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VeridisQuo-orga/VeridisQuo) · [官网](https://huggingface.co/spaces/Gazeux33/veridisquo-deepfake-detection) · 组织维护
 
-**检测深伪视频并标注篡改区域的可解释深度学习模型**
+**检测深度伪造视频并高亮篡改区域的混合模型与 API 应用**
 
-混合架构（空间流 EfficientNet-B4 + 频率流）的深伪视频检测模型与应用：输入 224×224 人脸图像，输出 FAKE/REAL 二分类与置信度，并用 GradCAM 生成篡改区域可视化。模型在 FaceForensics++ (C23) 预处理后数据集（716,438 张图像）上训练，参数量 25.05M。提供 FastAPI 后端（视频上传、逐帧分析、分数聚合、可视化下载）与 Node.js 前端，通过 git clone 与脚本启动，另有 HuggingFace 在线演示。
+提供空间流（EfficientNet-B4）+ 频率流的混合检测系统，对视频逐帧输出 FAKE/REAL 二分类与置信度，并支持生成 GradCAM 可视化标示篡改区域。训练数据基于 Kaggle 的 FaceForensics++ (C23) 数据集预处理为 71.6 万张人脸图像。项目提供 REST API（/api/v1/analyze）、Web 前端与 HuggingFace 在线 Demo，通过 git clone 源码 + uv 管理器运行，CUDA 为可选加速项。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 空间+频率双流混合检测架构，输出二分类结果与置信度
-- GradCAM 可解释性可视化，标注每帧被篡改区域
-- REST API 支持上传 MP4/AVI/MOV/MKV/WEBM 视频并逐帧分析
-- 在 FaceForensics++ (C23) 派生的 716,438 张图像数据集上训练
+- 空间+频率双流混合架构，共 25.05M 参数
+- GradCAM 可视化标示每帧篡改区域
+- REST API 接受 MP4/AVI/MOV/MKV/WEBM 视频输入
+- 提供 HuggingFace Space 在线试用与模型权重下载
 
 ## 适用场景
 
-- 上传视频检测是否为深伪并查看篡改区域热图
-- 通过 API 集成深伪检测到自己的应用
-- 复现训练流程或使用预训练模型做研究实验
+- 检测视频是否存在深度伪造并获取置信度
+- 查看 GradCAM 高亮的篡改区域辅助取证分析
+- 通过 API 将深度伪造检测集成到自有系统
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3e9caaa300e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a63ff06228df` · [字段定义](../../DATASET.md)*

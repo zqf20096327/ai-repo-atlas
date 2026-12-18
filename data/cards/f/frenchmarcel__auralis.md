@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/frenchmarcel/auralis) · [官网](https://auralis.readthedocs.io) · 个人维护
 
-**混合声学可听化引擎：模拟房间与户外场景的声音供聆听**
+**把房间/户外3D模型转为脉冲响应与双耳音频的声学引擎**
 
-Auralis 用波动求解器处理低频、光线追踪处理高频，对室内或户外场景做声学仿真并渲染出可听结果（双耳渲染示例含维也纳音乐厅的莫扎特交响曲）。提供 Python API、命令行（ISO 3382 参数计算、材料库检索）与浏览器 Web 应用。安装时需 C++ 编译器构建原生库，检测到 nvcc 时构建 GPU 库。仿真结果对照 TU Berlin 的 BRAS 基准与真实测量验证，数据来自 BRAS 且不针对测量调参。代码 MIT 许可，数据另有许可条款。
+Auralis 将房间与户外空间的 3D 模型转换为脉冲响应与双耳音频：低频采用波动模拟，高频采用光线追踪的混合机制，主题标签含 FDTD、ambisonics、CUDA。README 提供基于 git clone 与 pip 的源码安装方式，附文档站点、MCP server 页面与示例 notebooks，并给出与 Treble 在 BRAS 七个场景上的实测对比表及复现入口。仓库内不包含需 Odeon 许可的模型文件与 FABIAN 头部数据。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Auralis 用波动求解器处理低频、光线追踪处理高频，对室内或
 
 ## 能力要点
 
-- 低频波动求解 + 高频光线追踪的混合仿真路径
-- 提供 Python API、命令行工具与浏览器 Web 应用
-- 对照 BRAS 基准验证并公布各场景误差与复现命令
-- 内置材料库检索（auralis materials）
+- 低频波动模拟+高频光线追踪的混合引擎
+- 输出脉冲响应与双耳音频
+- 提供 MCP server 与示例 notebooks
+- 基于 BRAS 七场景的实测对比及复现脚本入口
 
 ## 适用场景
 
-- 设计前预听房间或音乐厅的声学效果
-- 计算任意冲激响应的 ISO 3382 声学参数
-- 检索与评估声学材料的吸声数据
-- 在 CPU 上以教程笔记本学习声学仿真
+- 从房间 3D 模型生成可戴耳机试听的声学渲染
+- 对比不同声学模拟方法与商业工具的预测结果
+- 为厅堂或户外空间做可听化研究
 
 ## 场景标签
 
- · 领域:声学/科学仿真
+ · 领域:声学/科学计算
 
 ## 证据(README 行号)
 
-> L8: Auralis simulates how a room or an outdoor scene sounds, and lets you listen
-> L9: to it. A wave solver handles the low frequencies and ray tracing the high ones.
+> L16: Auralis turns 3D models of rooms and outdoor spaces into impulse responses and binaural audio.
+> L17: It combines wave simulation at low frequencies with ray tracing at high frequencies.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `065f9270c768` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b1117196d766` · [字段定义](../../DATASET.md)*

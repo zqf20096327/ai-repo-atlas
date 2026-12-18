@@ -2,9 +2,9 @@
 
 ⭐ 204 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/chattermate/chattermate.chat) · [官网](https://chattermate.chat) · 组织维护
 
-**开源 AI 客服聊天机器人平台：人工接管与全渠道支持**
+**开源 AI 客服聊天机器人平台，支持人工接管与多渠道接入**
 
-面向企业的开源 AI 客服平台：基于知识库 24/7 回答客户问题，复杂对话转人工的共享收件箱覆盖 Web、WhatsApp、Instagram、Messenger、Telegram、Slack、SMS 与邮件等多渠道。提供 AI 线索捕获（可推送 HubSpot/Pipedrive）、AI 生成帮助中心、MCP 工具调用、AI 工单（分阶段自治 L1-L3，SQL 连接器在代码层强制只读与行级隔离），并支持自选模型（OpenAI、Claude、Gemini、Mistral、Grok、DeepSeek、Groq 或任意 OpenAI 兼容端点）。可用免费托管服务或自托管，作为 Intercom、Zendesk 等的开源替代。
+基于 FastAPI 的自托管客服平台：AI 机器人从知识库回答客户咨询，复杂对话在共享收件箱中转交人工，渠道覆盖网站、WhatsApp、Instagram、Messenger、Telegram、Slack、SMS 与邮件。核心机制包括可视化工作流编排、对话中采集并量化销售线索并推送 HubSpot/Pipedrive、AI 生成可审核的公开帮助中心、通过 MCP 服务器调用外部工具，以及分级自治（L1-L3）的 AI 工单调查，配只读 SQL 连接器等代码级护栏。模型自选（OpenAI/Claude/Gemini 等）或任意 OpenAI 兼容端点，可使用免费托管服务或自行部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 人工接管共享收件箱，覆盖 WhatsApp/Instagram/Messenger/Slack/邮件等全渠道
-- AI 工单分阶段自治（L1 调查/L2 提议/L3 关单），SQL 连接器结构化只读+行级隔离
-- 接入任意 MCP 服务器（HTTP/SSE/stdio），Agent 可在对话中调用工具
-- 自带模型（BYOM）：支持 OpenAI/Claude/Gemini/Mistral/Grok/DeepSeek/Groq 或任意 OpenAI 兼容端点
+- 共享收件箱统一管理 AI 与人工对话，支持 @提及内部备注与上下文感知转人工
+- MCP 工具接入：agent 可在对话中查询订单、调用内部 API，平台本身也可经 MCP 管理
+- AI 工单调查分三级自治（记录/建议/执行），SQL 连接器结构上只读并强制 LIMIT
+- 多模型自选并支持任意 OpenAI 兼容端点，可随时切换不需改代码
 
 ## 适用场景
 
-- 电商/Shopify 店铺自动回答订单、物流、产品咨询
-- 客服团队通过共享收件箱接管 AI 处理不了的对话
-- 把知识库变成 AI 生成、SEO 友好的公开帮助中心
-- 对话中自动捕获并qualify销售线索同步到 CRM
+- 电商/Shopify 店铺用机器人自动回答订单与物流咨询
+- SaaS 团队将 AI 无法处理的对话转人工并统一在收件箱跟进
+- 从知识库自动生成公开 FAQ 帮助中心
+- 客服对话中采集销售线索并同步到 CRM
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L11: > **Open-source AI customer support platform with human handoff.** ChatterMate is an open source AI chatbot that an
-> L49: |🧠 **Multi-Model AI Support**|Choose your AI provider — **OpenAI**, **Anthropic (Claude)**, **Google Gemini**, **Mi
+> L33: ChatterMate is a **no-code AI customer support platform** that enables businesses to provide **24/7 customer servic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `278a40a47b94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `36a5dc78fdbe` · [字段定义](../../DATASET.md)*

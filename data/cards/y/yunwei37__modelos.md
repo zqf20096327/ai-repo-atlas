@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
 
-**直接启动并经 HTTP 提供 LLM 推理的裸金属操作系统**
+**面向 LLM 推理与训练的裸机操作系统，启动即提供 HTTP 模型服务**
 
-用 Rust 编写的面向模型的操作系统：无进程、无用户空间、无文件系统，内核以 ring 0 直接驱动 GPU，管理权重、KV 缓存、专家与 GPU 程序等对象，替代通用 OS 的分页/进程/调度器/套接字/文件等抽象。机器启动后即以 HTTP/SSE 提供推理服务，支持单卡多模型与显存共享预算；训练部分对象已就位但前反向 Step 仍在开发。需 Python 3.11+、预置权重与 KVM/VFIO 环境，支持 RTX 5090 等 NVIDIA GPU。
+用 Rust 编写的专用操作系统，无进程、用户空间与文件系统，内核直接管理模型权重、KV 缓存、专家与 GPU 程序，并从 ring 0 驱动 GPU。HTTP/SSE 服务的分词、批处理与 GPU 启动在单核上完成；GPU 内核直接取自生产二进制（cuBLAS、SGLang 等）。通过 VFIO 将整卡 GPU 交给 KVM 虚拟机中的内核，支持多模型共享一张卡、模型停放与唤醒。训练路径已有对象与接口，前向/反向 Step 仍在开发。当前仅支持 README 列出的 Qwen 系列模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内核 ring 0 直接驱动 GPU，复用 cuBLAS/SGLang 等生产二进制的 GPU kernel
-- 以对象组/镜像/实例/Step 替代分页、进程、调度器、文件等 OS 抽象
-- HTTP/SSE 服务，支持 JSON 与 SSE 流式补全及就绪探针
-- OS 级显存预算：模型按需求借用显存，空闲模型驻留 RAM 可 1.19 秒恢复
+- 无进程/无文件系统的模型专用内核，从 ring 0 驱动 GPU
+- HTTP/SSE 推理服务，支持 OpenAI JSON 与 SSE chat completions
+- 多模型共享单卡，含 VRAM/RAM 全机预算与模型停放机制
+- 附带 smoke 测试与 watchdog 监督工具
 
 ## 适用场景
 
-- 在 GPU 裸金属或 GPU 直通的 KVM 虚拟机上直接提供模型推理服务
-- 在单张 32GB 卡上同时服务多个模型并共享显存
-- 对冷启动时间敏感的模型服务场景
+- 在单张 GPU 机器上以裸机/KVM 直通方式启动模型服务
+- 在同一 GPU 上并行服务多个模型
+- 需要低冷启动延迟的模型服务场景
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `911ff1f79a1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `adc2fd01c5d3` · [字段定义](../../DATASET.md)*

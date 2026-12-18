@@ -2,9 +2,9 @@
 
 ⭐ 85 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GentlemanHu/Tabby-MCP) · [官网](https://www.npmjs.com/package/tabby-mcp-server) · 个人维护 · 中文 README
 
-**让 AI 助手通过 MCP 接口控制 Tabby 终端的插件**
+**为 Tabby 终端提供 MCP 接口的插件：让 AI 客户端控制终端**
 
-以 Tabby 终端插件形式提供的 MCP server，通过 Streamable HTTP/SSE 或 STDIO 桥接向 AI 客户端暴露 37 个工具：终端命令执行与输出捕获、交互输入、标签页与分屏管理、Profile/SSH 连接，以及 12 个 SFTP 文件操作工具（依赖 tabby-ssh）。安全机制包括 Pair Programming 确认对话框、默认仅绑定 127.0.0.1、可选 API key 认证（非回环地址强制）与日志。支持插件管理器、预构建脚本、源码构建三种安装方式。
+作为 Tabby 终端的插件运行，通过 Streamable HTTP 在 127.0.0.1:3001 提供 MCP 服务，向 AI 客户端暴露 37 个工具：终端命令执行与交互输入、标签页与分屏管理、配置文件与 SSH 快连、SFTP 文件读写与上传下载。安全机制包括 Pair Programming 模式的非阻塞审批对话框（两分钟超时自动拒绝）、默认仅绑定环回地址、Host/Origin 校验、非环回绑定时强制 API key 认证。可通过 Tabby 插件管理器、安装脚本或源码构建安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 37 个 MCP 工具覆盖终端控制、标签页、Profile 与 SFTP
-- 支持 Streamable HTTP/SSE 与 STDIO 两种客户端接入模式
-- Pair Programming 确认对话框与 API key（SHA-256 存储）安全机制
-- 按会话自动识别 bash/zsh/PowerShell/cmd/RouterOS 等执行模式
+- 37 个 MCP 工具：终端控制、标签管理、Profile/SSH、SFTP 四类
+- 同时支持新旧两代 MCP 协议的 Streamable HTTP 端点，多客户端并行会话
+- Pair Programming 审批模式与 API key 认证（SHA-256 存储）
+- 支持 SFTP 同步/异步传输与传输进度查询
 
 ## 适用场景
 
-- 让 AI 助手在 Tabby 终端中代为执行命令并读取输出
-- 通过对话方式管理标签页、分屏和 SSH 连接
-- AI 辅助进行远程文件的 SFTP 上传下载与编辑
+- 让 Claude Code / Cursor 等 AI 客户端执行终端命令并读取输出
+- 通过 AI 助手管理远程服务器文件（SFTP 上传下载）
+- 在本地保持 AI 操作终端的审批确认与日志审计
 
 ## 场景标签
 
- · 领域:开发者工具/终端
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: **A Comprehensive MCP Server Plugin for Tabby Terminal**
 > L19: > 🚀 **Tabby-MCP** is a powerful plugin for Tabby Terminal, bridging the gap between AI agents and your terminal env
-> L60: > **Safety model (v1.8.0):** Pair Programming Mode gates `exec_command`, `send_input`, keyboard-interactive authent
+> L133: Tabby MCP serves MCP over **Streamable HTTP** at `http://127.0.0.1:3001/mcp`. The endpoint speaks both protocol ge
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `691c4a346265` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b92ed1a4d8fa` · [字段定义](../../DATASET.md)*

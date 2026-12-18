@@ -1,10 +1,10 @@
 # cuihuan/awesome-ai-gateway
 
-⭐ 171 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护
+⭐ 171 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
 
-**为工程师提供 AI 网关选型清单与原理手册**
+**为开发者提供 280+ AI 网关的选型决策树与手册**
 
-一份 awesome 类清单项目：对 280+ 个 AI 网关（托管式如 OpenRouter/Vercel/Cloudflare，自托管开源如 LiteLLM/Bifrost/new-api/Kong/Higress）按需求场景（路由、成本、可观测性、合规、缓存、K8s、MCP/agent）组织决策树，并附九章手册讲解网关工作原理与失败模式。成本数据由开源脚本计算并经 CI 每日刷新，声称无厂商赞助、CC0 许可、提供中英双语。定位为选型参考资料而非可运行软件。
+AI 网关选型清单：以决策树覆盖 280+ 网关（托管型如 OpenRouter/Vercel/Cloudflare，自托管开源如 LiteLLM/Bifrost/new-api/Kong/Higress），按成本、路由、合规、可观测性等需求给出一键式推荐，附五轴评分与可复现的成本基准脚本。配 9 章手册讲解网关的工作机制与失败模式（协议转换、缓存经济、计量、故障转移）。声明无厂商赞助、无返利链接、CC0 许可，中英双语，CI 每日刷新星标数据。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 280+ 网关的决策树与按需求场景的快速推荐表
-- 九章在线手册讲解网关路由、缓存、计费、故障转移等机制
-- 成本基准由单元测试脚本计算，stars 经 CI 每日刷新
-- 中英双语、CC0 许可
+- 280+ AI 网关的决策树与按需求快速推荐
+- 可复现成本基准：由单元测试脚本从公开定价计算
+- 9 章手册讲解网关机制与失败模式（附来源与日期）
+- 中英双语，CC0 许可，CI 每日刷新数据
 
 ## 适用场景
 
-- 为我的项目挑选一个 AI 网关并对比成本
-- 了解网关在缓存、计费、协议兼容上容易出问题的地方
-- 给 Claude Code / Cursor 选一个路由到其他模型的网关
+- 为多模型接入选择托管或自托管网关
+- 评估网关引入的延迟、协议兼容与缓存折扣损失
+- 控制 Claude Code / Cursor 等编码代理的模型调用成本
+- 审计网关的数据保留与提示词可见性策略
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 280+ gateways, 
-> L26:  Decision tree: which AI gateway should you use? Hosted (OpenRouter, Vercel, Cloudflare, Bedrock, Azure, Vertex, Po
-> L59: > **Why this matters:** the same task can cost **up to ~55× more** depending on the model behind your gateway (2026
+> L20:  How this list works, in four steps: pick by requirement (routing, cost, observability, compliance, supply-chain, c
+> L101: _The list tells you **which** gateway; these chapters teach you **how they work and why they fail** — same evidenc
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `04920068bdaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `a2f4ec346ace` · [字段定义](../../DATASET.md)*

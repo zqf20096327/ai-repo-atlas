@@ -2,9 +2,9 @@
 
 ⭐ 104 · C · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
-**本地推理引擎：在 Vulkan/Metal 设备运行特定 Qwen 模型**
+**面向 AMD BC-250 与 Apple Silicon 的特定模型本地推理引擎**
 
-QuarkStar 是一个自包含、模型专用的本地推理引擎，主要面向 Qwen4-35B-A3B，也运行 Qwen3.8-27B、Qwen3.6-35B-A3B 与 Inkling Mini 2，使用项目自带的 GGUF 权重。提供 Vulkan（Linux，主要在 AMD BC-250 上调优）与 Metal（Apple Silicon M1+）两条原生图执行路径，以及 CPU 参考运行时。随附交互式 CLI、内置文件/搜索/shell/网络工具的原生 coding agent、兼容 OpenAI/Anthropic API 的 HTTP 服务器与能力回归测试器，支持 SSD 流式加载、MTP 投机解码与视觉输入（仅 Vulkan）。需从源码构建，Windows 暂非构建目标，作者声明处于 alpha 质量阶段。
+QuarkStar（q36）是自包含、针对少数固定开源模型（Qwen4-35B-A3B、Qwen3.8-27B、Inkling 2 Mini 等）的本地推理引擎，明确非通用 GGUF 运行时。主路径为模型专用 Vulkan（Linux，主要在 AMD BC-250 上调优）与 Metal（Apple Silicon M1+）图执行器，包含加载、提示渲染、工具调用、KV 状态、HTTP 服务器与编码 agent。使用项目提供的 GGUF 权重，支持 SSD 流式、推测解码与视觉输入。CPU 后端仅作参考调试路径；当前 alpha 质量，不构建 Windows 目标。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ QuarkStar 是一个自包含、模型专用的本地推理引擎，主要面向 
 
 ## 能力要点
 
-- 模型专用 Vulkan/Metal 图执行器，CPU 作为参考运行时
-- 原生 coding agent 内置文件、搜索、shell、进程、网络工具，支持会话保存与恢复
-- 服务器暴露 OpenAI 兼容与 Anthropic 兼容 API，支持流式与磁盘 KV 检查点
-- 支持 SSD 流式加载、MTP 投机解码与 --vision 图像输入
+- 模型专用 Vulkan/Metal 图执行器，CPU 作参考运行时
+- 内置 q36-agent：覆盖文件、搜索、shell、进程、网络的编码工具
+- q36-server 提供 OpenAI 兼容 Chat/Responses 与 Anthropic 兼容 Messages API
+- SSD 流式与压缩 KV 缓存，支持 8/16 GB 内存设备
 
 ## 适用场景
 
-- 在 150 美元的 BC-250 或 16GB Mac 上本地运行 35B 级模型
-- 本地运行自带 coding agent 检查测试并修复失败
-- 通过兼容 API 的本地服务器接入既有客户端或 UI
+- 在约 $150 的 BC-250 设备上本地运行大模型
+- Apple Silicon 上运行同一套 CLI/agent/服务器栈
+- 接入 Pi、OpenCode、Claude Code 等客户端进行本地推理
+- 非交互模式下用 agent 检查测试并修复失败
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **QuarkStar** is a small native inference engine for **Qwen4-35B-A3B**.
 > L8: The main paths are model-specific Vulkan and Metal graph executors with
-> L9: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
-> L264: `q36-server` exposes OpenAI-compatible chat and Responses APIs and an
+> L266: `q36-server` exposes OpenAI-compatible chat and Responses APIs and an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bb36f85bddea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3a2252472dda` · [字段定义](../../DATASET.md)*

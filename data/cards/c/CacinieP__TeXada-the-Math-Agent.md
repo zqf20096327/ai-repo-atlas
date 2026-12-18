@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/CacinieP/TeXada-the-Math-Agent) · 个人维护 · 中文 README
 
-**本地运行的数学公式 Agent：自然语言/图像/残缺 TeX 转 LaTeX**
+**本地运行的数学公式识别排版桌面应用：转写为 LaTeX 并预览**
 
-本地优先的桌面工具，将自然语言描述、公式截图或残缺 TeX 转成可检查的 LaTeX 并预览。采用 Planner-Agent 架构，配六个独立测试的确定性 TeX 工具（解析、编译、修复、语义 diff、渲染、导出），并用 MiniCPM-V 4.7 1B 检查点同时承担文本生成与 OCR。明确不做计算、化简、求值与证明；手写体与扫描页未经独立验收，历史测试记录包含错误提交结果。提供 macOS/Windows/Linux 安装包，支持内置 llama-server 或本地 Ollama 后端。
+面向终端用户的本地公式工具：接受自然语言描述、公式截图或残缺 TeX 输入，产出结构化 LaTeX 并提供校验、修复、渲染、语义 diff 与导出。内置 MiniCPM-V-4.7-1B 检查点同时承担文本生成与 OCR 两种角色，也可切换到 Ollama 或 OpenAI 兼容云端点。架构为 Planner 加六个确定性 TeX 工具的循环，并带有边界执行与算子漂移守卫。明确不做计算、求解、化简与证明；手写与扫描页尚未经独立验收，需人工比对转写结果。提供 macOS/Windows/Linux 安装包，无需 Python 或源码。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自然语言、公式截图、残缺 TeX 三类输入转 LaTeX 并本地渲染预览
-- 单 MiniCPM-V-4.7-1B 检查点同时承担规划与 OCR 两个角色
-- 六种确定性 TeX 工具（parse/compile/repair/semantic_diff/render/export）独立可测
-- 矩阵预设支持 1–20 维参数化生成，零模型 token 本地运行
+- 自然语言/截图/残缺 TeX → 可复制 LaTeX，含预览与校验
+- Planner + 六个确定性 TeX 工具（parse/compile/repair/diff/render/export）
+- 内置 MiniCPM-V-4.7-1B 单检查点兼任文本与 OCR，支持切换 Ollama 后端
+- 矩阵预设（7 类参数化）、历史记录与可观测运行日志
 
 ## 适用场景
 
-- 把论文截图里的公式转成可复制的 LaTeX
-- 用自然语言描述生成参数化矩阵等结构化公式
-- 修复缺括号等残缺 TeX 表达式并预览编译结果
+- 把公式截图或口述描述转成可粘贴的 LaTeX
+- 修复残缺 TeX 表达式并本地渲染预览
+- 生成指定尺寸与结构的矩阵 LaTeX 代码
+- 离线环境下完成公式录入与桌面光标插入
 
 ## 场景标签
 
-`OCR` `代码生成` · 领域:编码与开发
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L15:  Recognize, transcribe and typeset math formulas locally.
-> L41: It has two model roles: planning/text generation and image understanding/OCR.
-> L90: |Desktop insertion|Native cursor insertion on macOS/Windows and copying for manual paste on Linux. Target-text acce
+> L42: It has two model roles: planning/text generation and image understanding/OCR.
+> L207:  - **New to TeXada? Choose `Built-in llama-server`** (new-install default). Follow the built-in setup: download th
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9684ff0c2aaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `283454a8abc3` · [字段定义](../../DATASET.md)*

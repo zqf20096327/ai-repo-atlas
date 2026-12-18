@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/nekyialabs/resonant) · 个人维护
 
-**自托管的常驻 Web UI：在浏览器/手机上继续 Claude Code 会话**
+**自托管 Web UI：在浏览器和手机上接管 Claude Code 会话**
 
-一个 Node 进程内运行 Claude Agent SDK 的 Web 界面，复用 claude CLI 的同一引擎、系统提示与 CLAUDE.md。自动发现本机 ~/.claude/projects 下的会话并在浏览器或手机上恢复（resume），支持分叉（fork）避免并发覆盖、工具调用逐条审批、文件检查点回退编辑、上下文窗口用量展示与压缩标记、Markdown/HTML 导出；围绕聊天提供 Home 页、Routines、Keep，以及 Diff/Terminal/Files/Preview/Agents 等工作台面板。仅面向 Claude Code 生态，无该生态时不可用。
+自托管的常驻 Web UI，驱动本机已装的 Claude Code：发现计算机上已有的会话，在浏览器或手机上继续对话，会话在其进程内保持运行。围绕聊天提供 Home 页面、定时 routines、语音留言、工作台（Diff、终端、文件、实时预览）、Git 操作（提交/推送/PR/worktrees）与多机配对。需本机已登录 Claude Code，Node.js 20.12+，Apache 2.0 许可，提供 Windows/Linux 安装脚本。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 发现并恢复本机 Claude Code 会话，支持浏览器与手机接入
-- 基于文件检查点的消息回退编辑，可保留或回滚文件改动
-- 上下文窗口用量可视化与压缩标记，/context 级明细
-- 工作台面板：Diff 评论回传、终端、子代理监控、开发服务器预览
+- 在浏览器或手机上接管本机已有的 Claude Code 会话，含 MCP 服务器与插件配置
+- 定时 prompts、计时器与 watcher 的 routines 机制
+- 工作台提供 Diff 评论、终端、文件与实时预览，Git 提交/推送/PR/worktrees
+- 语音留言：在本机监听语音并可针对用户声音调优
 
 ## 适用场景
 
-- 在手机或另一台电脑上接着电脑上未完成的 Claude Code 会话
-- 查看并审计 Claude 的每条工具调用、文件 diff 与子代理执行
-- 通过 Tailscale 在外网访问家里机器上的编码会话
+- 从手机继续家里的 Claude Code 会话
+- 为 Claude Code 设置定时任务和触发器
+- 在网页上审查 Diff、跑终端并提交 PR
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: A self-hosted home for you and Claude. Resonant is an always-on web UI that drives Claude Code: it finds the Claude 
-> L28: - **One Node process** runs the Claude Agent SDK in-process, the same engine as the `claude` CLI, with the same sys
+> L12:  A self-hosted home for you and Claude: an always-on web UI for Claude Code, on your computer and your phone.
+> L17: Resonant is an always-on web UI that drives Claude Code: it finds the Claude Code sessions already on your computer
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ba64e9e7e18b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0f083fb2a8ed` · [字段定义](../../DATASET.md)*

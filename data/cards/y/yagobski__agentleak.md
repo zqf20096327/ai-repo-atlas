@@ -2,9 +2,9 @@
 
 ⭐ 170 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
 
-**为 LLM Agent 与多 Agent 系统做隐私泄露检测的测试工具**
+**给 LLM agent 做隐私泄漏测试的 Python SDK/CLI/MCP 工具**
 
-提供 Python SDK、CLI 与 MCP 工具，审计 Agent 执行轨迹中 8 类通道（工具调用、共享内存、Agent 间消息、日志、生成文件等）的敏感数据泄露。内置 9 个检测器（6 个正则/词典常开），可识别 base64/ROT13/拆分等编码泄露，输出 AgentRisk 风险指数、脱敏报告与泄露路径。核心本地运行、无需 LLM 与网络；可选 Presidio NER 与自带 key 的 LLM judge。支持 pytest 标记、GitHub Action、SARIF 与 PR 评论等 CI 门禁，并带本地 Web 平台。
+审计 agent 执行轨迹的隐私测试工具：将运行事件归一化到 8 个通道（工具调用/响应、共享内存、agent 间消息、日志、生成文件等），用 9 类检测器（PII、密钥、医疗、财务等）定位泄漏路径，输出确定性 AgentRisk 风险指数（0–1，闭式公式）与脱敏报告。核心本地运行、无 LLM、无网络；内置 491 个测试场景与 62 个红队插件，提供 pytest 标记、GitHub Action、SARIF 等 CI 门禁，以及本地 Web 平台与 MCP 工具。需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 审计 8 类执行通道并输出确定性 AgentRisk 风险指数（[0,1]，闭式计算）
-- 9 个检测器覆盖 PII、密钥、医疗、财务、HR 数据及编码/拆分泄露
-- 491 个内置场景与 62 个红队插件 ID，附 ASR/ELR/CLR 指标
-- pytest 标记、GitHub Action、SARIF 与 MCP 工具接入 CI 与编码 Agent
+- 8 通道全轨迹审计，避免仅检查最终答案漏掉内部泄漏
+- AgentRisk 确定性评分，依据 GDPR Art. 9 与 Québec Law 25 分级
+- 识别 base64/ROT13/拆分等编码与混淆泄漏，含泄漏路径拓扑追踪
+- 支持 pytest 标记、GitHub Action、SARIF 与 PR 评论等 CI 门禁形式
 
 ## 适用场景
 
-- 在 CI 中为 Agent 项目设置隐私泄露门禁
-- 审计 Agent 执行轨迹，找出通过内存、日志、工具调用泄露的敏感数据
-- 让编码 Agent 通过 MCP 自测并修复隐私问题
-- 对 promptfoo/garak/PyRIT 等工具的输出做逐通道评分
+- 把隐私检查接入 CI，让带泄漏的 agent 变更在合并前失败
+- 审计多 agent 系统中数据经由内存、消息、日志的流向
+- 让编码 agent 通过 MCP 自测并修复自己代码中的泄漏
+- 用内置 491 个场景对 agent 做隐私基准测试
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+`模型评测` `网络安全` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7:  Privacy testing for LLM agents and multi-agent systems
 > L38: AgentLeak audits the **whole execution trace**, channel by channel, and tells you
-> L106: |**CI gate**|Declarative privacy policy, GitHub Action, SARIF, sticky PR comment, baselines.|
+> L45: |Where it runs|often a hosted API|on your machine: no LLM, no network, no telemetry in the core|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `00e1460c2ff5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `39d5113302de` · [字段定义](../../DATASET.md)*

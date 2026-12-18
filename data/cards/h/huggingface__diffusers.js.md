@@ -2,15 +2,15 @@
 
 ⭐ 167 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/diffusers.js) · 组织维护
 
-**在浏览器本地生成图像/视频/音乐的 JS 扩散模型库**
+**在浏览器中本地运行扩散模型生成图像/视频/音乐**
 
-将 Hugging Face Diffusers API 带入 JavaScript 的库，借助 WebGPU 与 @huggingface/kernels 的自定义内核，在浏览器本地运行扩散模型，覆盖文本生成图像、图像编辑、超分辨率、文本生成视频（Wan 2.1）与文本生成音乐（ACE-Step 1.5）。通过 from_pretrained 从 Hub 加载 checkpoint，支持按 checkpoint 选择标准 pipeline 或直接导入特定 pipeline 类，可替换组件、复用 pipeline 并释放 GPU 内存。运行需 WebGPU 浏览器，首次运行需下载数 GB 权重。开发要求 Node.js 22.14+。
+将 Hugging Face Diffusers API 移植到 JavaScript 的库，通过 WebGPU 在浏览器端本地运行扩散模型，支持文生图、图像编辑、图像超分、文生视频与文生音乐任务，提供按 checkpoint 选取的标准 pipeline 与可替换组件的模块化 pipeline。权重默认流式加载至 WebGPU，缺失权重经 IndexedDB 缓存校验；提供 checkAvailability 设备支持检查、cpu device_map 与 cpu offload 控制显存占用。通过 npm 安装，运行需 WebGPU 浏览器与 HTTPS/localhost 环境。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 浏览器本地运行，基于 WebGPU 与自定义内核
-- 覆盖图像生成/编辑、视频、音乐、超分多种任务管线
-- 支持按 checkpoint 选择 pipeline、替换组件并检查设备可用性
+- 浏览器端 WebGPU 本地推理，无需服务器后端
+- 覆盖文生图、图像编辑、超分、文生视频、文生音乐五类 pipeline
+- 权重流式加载与 IndexedDB 缓存校验，首跑可下载数 GB
+- checkAvailability 轻量检查设备支持
 
 ## 适用场景
 
-- 在网页应用中离线生成图像
-- 在浏览器端生成短视频或音乐
-- 检测用户设备是否支持某模型后加载运行
+- 在网页应用中让用户本地生成图像或视频
+- 为浏览器端提供文本生成音乐功能
+- 在客户端对图像做放大超分处理
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L1: # Diffusers.js: local image, video and music generation in your browser
 > L3: Run diffusion models locally with WebGPU. Diffusers.js brings the
-> L4: Hugging Face Diffusers API to JavaScript,
-> L46: Use `DiffusionPipeline` to select a standard pipeline by
+> L37: |Text to image|Flux2KleinPipeline|Bonsai FLUX.2 Klein|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f363ed480f5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `33f76343157b` · [字段定义](../../DATASET.md)*

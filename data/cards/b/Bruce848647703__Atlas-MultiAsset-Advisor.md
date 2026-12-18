@@ -2,9 +2,9 @@
 
 ⭐ 212 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
 
-**面向个人投资者的多资产研究配置 DeepSeek Agent**
+**面向个人投资者的多资产投研与配置 DeepSeek Agent**
 
-以 DeepSeek tool-calling 驱动的个人投资顾问 Agent：通过问卷与对话推断投资者适当性（C1–C5），在适当性硬约束下做 ETF 核心+A股股票卫星的多资产配置，支持回测、蒙特卡洛模拟、glide path、持仓分析与每日简报。量化核心为确定性实现，LLM 仅作为对话界面通过 27 个工具调用；工具参数校验、调用预算与提示注入清洗构成安全边界。提供 Streamlit 仪表盘与 FastAPI，Apache 2.0。
+以 DeepSeek 工具调用 Agent 为对话界面、量化核心完全确定性的多资产投研系统：通过问卷与对话推断 C1–C5 适当性等级，在硬约束下生成 ETF 核心+A 股个股卫星配置方案，提供 28 个工具覆盖回测、蒙特卡洛模拟、滑行路径、风险归因、因子库与每日简报，前端为 Streamlit 仪表盘并提供 FastAPI 接口。输出声明不构成投资建议，可选集成兄弟项目 Kairos 与 factor-forge。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- C1–C5 适当性分层与优化器/报告双门槛约束
-- 27 个工具的 tool-calling 循环，量化核心无 LLM 亦可运行
-- 回测、蒙特卡洛、风险归因与 glide path 工具集
-- 工具参数 schema 校验、调用预算与 prompt-injection 清洗
+- 28 个 LLM 工具驱动确定性量化核心（无 LLM 也可运行）
+- C1–C5 适当性双门槛校验（优化器层+报告层）
+- 回测、蒙特卡洛财富路径、风险归因与目标滑行路径
+- 双向工具流量安全边界：参数校验、调用预算、提示注入清洗
 
 ## 适用场景
 
-- 按个人资金规模与风险等级生成多资产配置方案
-- 对现有持仓做 X-Ray 分析与再平衡建议
-- 用蒙特卡洛模拟估算目标达成概率
+- 按资金分层与适当性等级生成多资产配置方案
+- 对持仓做 X-Ray 分析、漂移与再平衡交易建议
+- 用蒙特卡洛模拟估算目标达成概率与回撤压力
+- 从券商研报文本锻造因子并做截面打分
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L10: > A DeepSeek tool-calling agent for personal investing across **equities/funds,
 > L44: Key principle: **the quant core is fully deterministic** (plans work with no LLM —
-> L46: interface**, driving the core through **27 tools**:
+> L45: easy to unit-test and generate training data). **The LLM is the conversational
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `711171b981f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `60878326e553` · [字段定义](../../DATASET.md)*

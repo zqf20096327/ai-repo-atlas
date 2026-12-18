@@ -2,9 +2,9 @@
 
 ⭐ 76 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
 
-**给 AI agent 与不可信负载提供 KVM microVM 沙箱运行时**
+**给 AI agent 提供微虚拟机沙箱运行的运行时**
 
-KumaBox 在单台 Linux 主机上以 Cloud Hypervisor 驱动 KVM 隔离的 microVM 运行 agent 工作负载，通过 CLI 与 HTTP API 管理镜像、沙箱生命周期、客户机操作、网络、存储与快照。架构上由常驻守护进程经 Unix socket 接收指令并监管 VMM 进程，元数据存于 SQLite，每个沙箱有独立内核与可写磁盘。运行需 Linux、/dev/kvm 与 root 权限，提供 systemd 单元，可从 Releases 下载或以 Go 1.24.4+ 源码构建。
+KumaBox 是一个基于 KVM 与 Cloud Hypervisor 的 Linux microVM 运行时，将 agent 工作负载隔离在微虚拟机中执行。单机管理镜像、沙箱生命周期、客户机操作、网络（TAP/eBPF）、存储与快照，通过 CLI 和 HTTP API 使用；架构上由常驻守护进程管理元数据（SQLite）与 VMM 进程，Rust guest init 监督处理 vsock 命令的 Go agent。运行需 Linux、/dev/kvm 与 root 权限，可用 Go 1.24.4+ 从源码构建，提供 systemd 单元与 SDK 目录，并支持 E2B 兼容 API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ KumaBox 在单台 Linux 主机上以 Cloud Hypervisor 驱动 KVM 隔离的 micro
 
 ## 能力要点
 
-- 镜像支持从 registry 拉取及导入 Docker/OCI 归档
-- 快照保存、恢复、克隆、休眠与跨主机迁移
-- TAP/eBPF 网络、cgroup v2 资源限制、VFIO PCI 直通
-- 提供 E2B 兼容的对外 HTTP API 与 SDK 客户端库
+- 快照保存/恢复/克隆与休眠，支持增量内存捕获（mmap restore + Delta capture）
+- 镜像管理：从 registry 拉取，导入 Docker archive 与 OCI layout
+- TAP/eBPF 网络、cgroup v2 资源隔离、VFIO PCI 直通与 virtio-fs 共享
+- CLI + HTTP API 双入口，daemon 经 Unix socket 接收命令
 
 ## 适用场景
 
-- 为 AI agent 执行的代码提供 microVM 级隔离沙箱
-- 在单机上批量创建、克隆和回收自动化任务沙箱
-- 运行来源不可信的工作负载并隔离其文件与网络
+- 为 agent 自动化任务提供隔离的执行沙箱
+- 在单机上运行不受信任的工作负载并控制 CPU/内存配额
+- 用快照克隆快速批量创建同构沙箱环境
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ KumaBox 在单台 Linux 主机上以 Cloud Hypervisor 驱动 KVM 隔离的 micro
 
 > L3:  A Linux microVM runtime for AI agents.
 > L9: KumaBox runs agent workloads in KVM-isolated microVMs backed by Cloud Hypervisor.
+> L166: External HTTP APIs, E2B compatibility, and reverse proxying are owned by
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7929e746639b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0e1b5ef71a67` · [字段定义](../../DATASET.md)*

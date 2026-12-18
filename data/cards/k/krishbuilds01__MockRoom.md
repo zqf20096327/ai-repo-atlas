@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/krishbuilds01/MockRoom) · [官网](https://beta-mockroom.vercel.app) · 个人维护
 
-**面向 CS 学生与应届生的免费 AI 模拟面试网站**
+**面向计算机专业学生和应届生的免费 AI 模拟面试网站**
 
-MockRoom 是一个免费网页应用，用户打开即可练习技术面试，无需下载安装。提供两个 AI 面试官（Maya 与 Rohan），支持语音面试（5 题、追问、评分反馈）、带编辑器与测试用例的编码面试、基于简历的提问、公司模式（Google/Amazon 等）以及 44 题的题库与进度记录（分数、连胜、薄弱项）。默认无需 API key，运行在本地引擎与浏览器语音上；可选配置 Gemini key 获取回复与语音。技术栈为 Next.js/TypeScript/Tailwind/Monaco/Judge0/Edge TTS。
+MockRoom 是一个免费网站，无需下载安装，浏览器打开即可练习面试。与 AI 面试官 Maya 对话：追问薄弱回答、观察写代码过程、结束时评分。功能覆盖语音面试（5 题、追问、评分反馈）、带编辑器与测试用例的技术面、基于简历的提问，以及 Google/Amazon 等公司模式，内置 44 题题库与进度记录（分数、连胜、薄弱项）。本地引擎运行，无需 API key；可选配置 Gemini key。开发者可 git clone 后 npm 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ MockRoom 是一个免费网页应用，用户打开即可练习技术面试，�
 
 ## 能力要点
 
-- 两个 AI 面试官：提问、追问答案薄弱处、观察代码并评分
-- 语音面试、编码面试、简历面试与公司模式四种练习形式
-- 默认无需 API key，可选 Gemini 增强
-- 题库 44 题，进度按账号跨设备保存
+- AI 面试官 Maya 提供追问、代码观察与结束评分
+- 三种面试形式：语音面试、编码房间、简历提问
+- 公司模式覆盖 Google/Amazon/Microsoft 等 9 家公司
+- 44 题题库与账号内进度追踪
 
 ## 适用场景
 
-- 求职前自己在家做模拟面试练习
-- 按目标公司（如 Google/Amazon）针对性准备面试问题
-- 根据自己简历生成面试问题进行演练
-- 查看分数与薄弱项追踪复习进度
+- 正式面试前练习技术问答并得到评分反馈
+- 上传简历生成针对性面试问题
+- 初次接触开源的学生提交第一个 PR
 
 ## 场景标签
 
- · 领域:教育/求职准备
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L13: You practice with two AI interviewers, Maya and Rohan. They ask questions, push back when your answer is thin, watc
-> L17: - Live voice interview - 5 questions, follow-ups, scored feedback
+> L13: You practice with Maya, your AI interviewer. They ask questions, push back when your answer is thin, watch your cod
+> L47: No API key is needed. The app runs fully on its local engine and browser voice.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `2dd291c42543` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1b2e4b21878b` · [字段定义](../../DATASET.md)*

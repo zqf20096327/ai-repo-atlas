@@ -2,9 +2,9 @@
 
 ⭐ 146 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tom1030507/OpenNotebookLM) · 个人维护
 
-**自托管的 NotebookLM 替代品：导入资料做带引用的问答**
+**自托管 NotebookLM 替代品：多源导入+带引用问答**
 
-自托管的研究工作区应用：导入 PDF、网页、YouTube、音频、Obsidian 仓库等来源，对所选来源提问并生成带回引内联引用的回答；采用稠密检索加 BM25 的混合检索，数据存于本地 SQLite。提供笔记、报告、思维导图、双主持人音频、旁白幻灯片、闪卡测验等 Studio 生成功能，支持项目共享与权限管理。后端 FastAPI、前端 Next.js，通过 Docker Compose 部署；可选 Claude、OpenAI 兼容 provider 或本地 Ollama，无 LLM 时提供抽取式回退回答。
+自托管的资料问答工作台：导入 PDF、网页、YouTube、音频、Obsidian 仓库等来源，本地 SQLite 存储，混合稠密向量+BM25 检索后生成带行内引用的回答，可点击引用回溯原文段落；不支持引用会被标记待复核。FastAPI 后端加 Next.js 前端，Docker Compose 一键部署；LLM 可选 Claude、任意 OpenAI 兼容服务或本机 Ollama，也支持无 LLM 的纯抽取模式。音频转写、OCR、语音合成均在本地运行。上传默认限 50MB/文件。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 混合稠密 + BM25 检索，回答带内联引用并可溯源到原文段落
-- 来源支持 PDF/docx/音视频/YouTube/Obsidian/Git 仓库等，OCR 与 Whisper 转录本地运行
-- Studio 生成引用报告、思维导图、双主持人音频、旁白幻灯片、闪卡与测验
-- 多模型选择：Claude、OpenAI 兼容 provider 或本地 Ollama，支持抽取式无模型回退
+- 混合稠密向量+BM25 检索，回答带可回溯原文的行内引用
+- 支持 Claude、OpenAI 兼容 API 与本地 Ollama 三类模型接入
+- Studio 生成双主持人音频概览、思维导图、带引用的报告与幻灯片
+- 本地 Whisper 音频转写与 OCR，数据留在自托管服务器
 
 ## 适用场景
 
-- 把论文和资料导入后做带引用的问答与笔记整理
-- 在本地私有化部署一个资料问答与研究工作区
-- 从资料生成学习指南、思维导图、播客式音频和幻灯片
-- 把文档转成闪卡和测验进行复习
+- 自托管管理个人论文与文档，问答时核验引用出处
+- 把 YouTube 视频或网页转成笔记、抽认卡和测验
+- 团队内共享项目并按 viewer/editor 权限协作
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L6:  A self-hosted alternative to Google NotebookLM for reading, asking questions,
-> L23: Import a paper, a spreadsheet, a recording, or a set of links. Ask questions
-> L55: |**Choose your model**|Use Claude, OpenAI, another OpenAI-compatible provider, or a local server such as Ollama. Se
+> L5:  A self-hosted alternative to Google NotebookLM.
+> L113: |**Collect sources**|Upload documents, images, or audio; import web pages, PDF URLs, YouTube videos or playlists, 
+> L121: |**Choose your model**|Use Claude, OpenAI, another OpenAI-compatible provider, or a local server such as Ollama. S
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8b0ebcf994d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c34f92a341a6` · [字段定义](../../DATASET.md)*

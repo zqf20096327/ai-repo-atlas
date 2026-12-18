@@ -4,7 +4,7 @@
 
 **React Native 端侧 LLM 推理库，基于 LiteRT-LM 与 Nitro Modules**
 
-为 React Native/Expo 应用提供端侧 LLM 推理的桥接库，底层使用 Google LiteRT-LM 引擎，通过 Nitro JSI 传输 token 与多媒体数据。核心机制包括：加载前的内存预估与拒绝加载、运行时 RSS 跟踪与 OS 内存压力回调、确定性 unload()；支持 Metal/OpenCL GPU 加速与 Android NPU 路径、投机解码、JSON Schema/正则约束解码、单引擎多会话、EmbeddingGemma 2 端侧向量生成与工具调用事件。仅支持 ARM 设备，运行 .litertlm 格式模型包。
+面向 React Native 开发者的端侧大模型推理绑定库：通过 Nitro JSI 调用 Google LiteRT-LM 引擎，支持加载 .litertlm 模型包（Gemma 4/3n/3、Qwen、Phi-4 Mini、LFM2.5）在 iOS/Android 手机本地运行。核心机制包括加载前内存预估与拒绝、实时 RSS 跟踪与 OS 压力回调、typed 流式事件、JSON Schema/正则约束解码、工具调用事件、EmbeddingGemma 向量嵌入、GPU（Metal/OpenCL）与 Android NPU 后端。仅支持 ARM 设备，iOS 15.1+/Android API 26+，大于约 2GB 模型需 iOS entitlement。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 加载前内存预估、OS 压力警告与确定性 unload()，防止 OOM 杀进程
-- GPU 加速（iOS Metal / Android OpenCL）及 Android NPU 路径，CPU 自动回退
-- JSON Schema / 正则约束解码，输出保证符合结构
-- token/toolCall/thinking 类型化流式事件与 ArrayBuffer 多模态输入
+- 加载前内存预估、实时跟踪与确定性 unload()，防止 OOM 杀死应用
+- JSON Schema/正则约束解码，双平台保证结构化输出
+- GPU（Metal/OpenCL）与 Android NPU 后端，自动 CPU 回退，支持投机解码
+- 工具调用 typed 事件与 EmbeddingGemma 端侧嵌入，支持单引擎多会话
 
 ## 适用场景
 
-- 在中端 Android 手机上运行 2-4 GB 模型做聊天助手而不被系统杀掉
-- 把收据、表单内容按自定义 schema 做端侧结构化抽取
-- 不依赖服务器地对应用内容做语义搜索/RAG
-- 在带 NPU 的设备上跑对功耗敏感的推理负载
+- 在中端 Android 上运行 2–4GB 模型做聊天助手而不被系统杀死
+- 对接收据/表单做符合自有 schema 的结构化抽取
+- 在无服务器条件下对应用内容做语义搜索和 RAG
+- 构建带工具调用和可见推理过程的端侧 Agent 应用
 
 ## 场景标签
 
-`语义搜索` `推理引擎` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L1: # react-native-litert-lm
 > L3: **Gemma 4 on iPhone and Android from React Native.** On-device inference with LiteRT-LM and Nitro Modules, with firs
-> L33: - 🔍 **Knows a model before loading it** — `inspectModel()` reads a bundle's type, modalities, context limit and pre
+> L41: - 🏎️ **GPU acceleration** — Metal (iOS), OpenCL delegate (Android), with automatic CPU fallback.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ace4b24d1bc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `198b7295c909` · [字段定义](../../DATASET.md)*

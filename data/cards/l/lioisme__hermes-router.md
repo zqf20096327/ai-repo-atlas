@@ -2,9 +2,9 @@
 
 ⭐ 96 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lioisme/hermes-router) · [官网](https://hermesrouter.org) · 个人维护 · 中文 README
 
-**自托管 OpenAI 兼容的多提供商 AI 网关，单一 Rust 二进制**
+**自托管 OpenAI 兼容多供应商 AI 网关：单 Rust 二进制**
 
-以单一 Rust 二进制形式提供的自托管 AI 网关：在多个上游提供商前暴露一个 OpenAI 兼容端点，内置计量钱包计费、按用户 API 密钥、路由策略（优先级权重/轮询/故障转移等 6 种）与嵌入的 Vue 3 Web 控制台。提供 12 个第一方驱动和 4 种入口协议适配器（OpenAI Chat/Responses、Anthropic Messages、Gemini），未知参数透明转发。支持 Docker、8 平台预编译二进制、Android Magisk 模块与源码构建。
+面向自托管运营者的 AI 网关，在多个上游供应商前提供统一的 OpenAI 兼容端点，附带钱包计费、按用户 API key、路由策略与嵌入式 Web 控制台。以单个 Rust 二进制交付（内置 rustls 与 SQLite），支持 Linux/Windows/macOS/Android（含 Magisk 模块）。关键机制：5 个第一方驱动加 18 个厂商驱动包、4 种入口协议适配、六种路由策略、凭证健康状态机、不可绕过的统一计费调用器。许可为 AGPL-3.0-only。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一 Rust 二进制，内嵌 SQLite 与 Web 控制台，Linux 静态 musl 构建
-- 12 个第一方驱动 + 4 种入口协议适配器（OpenAI/Anthropic/Gemini）
-- 6 种路由策略与每凭证健康状态管理（active/cooling/disabled）
-- 钱包计费、按用户 sk- 密钥、用量分析与强制计费调用链
+- 统一 OpenAI 兼容端点，支持 OpenAI/Anthropic Messages/Gemini 等四种入口协议
+- 5 个第一方驱动 + 18 个厂商驱动包（含 Ollama、OpenRouter、Moonshot 等）
+- 钱包计费、按用户 sk- key、六种路由策略与凭证健康状态机
+- 单 Rust 二进制内置 SQLite 与 Vue 3 Web 控制台，五语言界面
 
 ## 适用场景
 
-- 将多个 LLM 提供商统一为一个 OpenAI 兼容端点供应用调用
-- 对内分发按用户计费和额度管理的 API 密钥
-- 在 Linux/Windows/macOS/Android 设备上自托管网关服务
+- 自托管统一网关接入多个 LLM 供应商
+- 向团队或客户分发按用户计费的 API key
+- 跨供应商配置模型路由、故障转移与成本策略
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **A self-hosted, OpenAI-compatible multi-provider AI gateway — one Rust binary.**
-> L24: AI providers ship incompatible APIs, quotas and billing models. Hermes Router puts
-> L26: per-user keys, routing policies and a web console — while shipping as a **single
+> L54: - **5 first-party drivers** — anthropic, custom, deepseek, gemini and openai.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `eca532d18340` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `46cc47d51361` · [字段定义](../../DATASET.md)*

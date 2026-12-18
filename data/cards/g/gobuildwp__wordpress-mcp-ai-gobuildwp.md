@@ -2,9 +2,9 @@
 
 ⭐ 68 · PHP · GPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp) · [官网](https://gobuildwp.com) · 组织维护
 
-**把 WordPress 变成 MCP 服务器的插件，供 AI 客户端构建和编辑站点**
+**把 WordPress 站点变成 MCP 服务器，供 AI 客户端安全建站与运维**
 
-自托管的 WordPress MCP 服务器插件，基于 WordPress Abilities API 与官方 MCP Adapter，将 283 个类型化 abilities 通过三工具接口暴露给 Claude、ChatGPT、Cursor、Codex 等 MCP 客户端，用于构建编辑页面、Elementor 布局、Gutenberg 块、菜单、媒体、SEO 元数据，检查 PageSpeed 与安全，读取 WooCommerce。内置人工审批、可撤销变更账本、审计日志与安全配置文件。本体不捆绑 AI 模型，模型接入由客户端提供。免费版为完整 MCP 服务器，Pro 增加写入类能力，Cloud 为可选多站点托管链路。
+自托管的 WordPress 插件，将站点转换为 MCP 服务器，基于 WordPress Abilities API 注册 283 个类型化能力（读写文章、Elementor、Gutenberg、菜单、媒体、SEO、PageSpeed 检查、WooCommerce 读取等），供 Claude、ChatGPT、Cursor 等 MCP 客户端发现与调用。内置人工审批、撤销账本、安全配置档、批量调用与速率限制；Pro 版增加 WooCommerce 写入、安全更新、备份等，Cloud 为可选多站托管链接。需 WordPress 与 PHP 运行环境。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 283 个类型化 WordPress abilities，最多 20 个一批调用
-- 每次写入可撤销（单条/批量/整个会话），带人工审批与哈希链变更账本
-- 免费即含 Elementor MCP 服务器与无 Google key 的 PageSpeed 检查
-- 内置 Chat 支持多提供商（Ollama/LM Studio/DeepSeek/Kimi/Z.ai 等）
+- 283 个类型化 WordPress 能力，通过三工具接口供 MCP 客户端调用
+- 每次写入可撤销，带审批流程与变更账本
+- 免费版含完整 WordPress MCP 服务器与 Elementor MCP 服务器
+- 支持批量调用（单次最多 20 个能力）与 MCP 工具预设权限集
 
 ## 适用场景
 
-- 用 Claude Code 或 Cursor 直接对话式改 WordPress 页面
-- 批量做 SEO 审计、无障碍检查与站点健康巡检
-- 给 AI 代理设只读/SEO/设计等工具预设并留存审计日志
-- 通过 GoBuildWP Cloud 集中管理多个站点
+- 用 Claude Code 或 Cursor 通过对话搭建和修改 WordPress 页面
+- 对站点做可撤销的批量内容、SEO 与可访问性整改
+- 集中管理多个站点并控制 agent 可执行的操作范围
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:网站开发/CMS 工具
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a1fb941a7c60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7bbfb1d51fc4` · [字段定义](../../DATASET.md)*

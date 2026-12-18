@@ -2,9 +2,9 @@
 
 ⭐ 165 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/satellite-image-deep-learning/software) · 个人维护
 
-**卫星/航空影像机器学习软件清单：按任务分类收录工具**
+**卫星与航空影像机器学习软件清单，标注可用性**
 
-面向处理卫星与航空影像的机器学习工作者的资源清单，按深度学习框架、影像数据集创建、影像切片/拼接与预测合并等类别组织条目，每个条目附一句话说明与可选的 YouTube 讲解链接。使用方式为在页面或原始 markdown 中检索特定论文或工具名。条目标注了维护状态，如部分项目注明自某年起无更新或不再维护。
+围绕卫星与航空影像机器学习工作流的软件目录，按深度学习框架、影像数据集创建等章节组织条目。每条附可用性标记（🟢/🟡/🔴），由 LLM 审阅各条目的安装说明、依赖、许可证与维护状态后评定，未标记条目为未评级；维护方声明未实际运行这些软件。条目附论文、视频与局限说明，供按需检索（Control+F）查找。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录遥感深度学习框架（TorchGeo、rastervision、PaddleRS、mmrotate 等）
-- 收录影像数据集创建工具（地图切片下载、Sentinel/Landsat 检索下载等）
-- 条目标注维护状态（无更新/不再维护）
-- 部分条目附 YouTube 讲解链接
+- 按深度学习框架、数据集创建等主题组织的软件条目清单
+- 三级可用性标记：🟢 Ready to try / 🟡 Extra steps / 🔴 Blocked
+- LLM 审阅安装说明、依赖、许可证与维护状态，并注明未实际运行
+- 条目附局限说明（如依赖版本、凭据要求、是否停更）
 
 ## 适用场景
 
-- 按论文或工具名检索卫星影像 ML 软件
-- 为遥感影像分割/检测任务挑选框架
-- 寻找卫星影像下载与训练数据集构建工具
+- 为遥感影像深度学习任务挑选合适的框架或工具
+- 查某个已知论文或工具是否收录及其实际可用状态
+- 为构建卫星影像数据集寻找下载与预处理工具
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Software for working with satellite & aerial imagery ML datasets.
 > L9: **How to use this repository:** if you know exactly what you are looking for (e.g. you have the paper name) you can 
+> L11: **Software usability** · 🟢 Ready to try · 🟡 Extra steps or uncertainty · 🔴 Blocked
+> L13: An LLM reviewed setup instructions, dependencies, licences and maintenance. We haven’t run the software. Unmarked e
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2630ba2cd5a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0fa20c2cc453` · [字段定义](../../DATASET.md)*

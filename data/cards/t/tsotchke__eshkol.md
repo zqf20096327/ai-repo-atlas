@@ -2,9 +2,9 @@
 
 ⭐ 185 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
 
-**给科学计算与 AI 开发者的原生自动微分 Lisp 语言**
+**面向科学计算与 AI 的 Scheme 方言语言，内置自动微分**
 
-基于 Scheme 的编程语言，将自动微分作为编译器原语，提供精确的符号、前向与反向模式微分及向量微积分算子；编译到 LLVM 原生代码，也提供 73 操作码字节码 VM 与 WebAssembly 浏览器运行路径。内存管理采用区域回收，无独立垃圾回收调度；类型系统以 Homotopy Type Theory 为基础，支持编译期检查。源码构建需 CMake 3.14+、LLVM 与 C17/C++20 编译器，也可通过网站 Playground 免安装试用。
+基于 Scheme 的编程语言，将函数式编程与编译器原生的自动微分结合，定位为梯度优化、数值模拟与机器学习的数学计算基础。编译到本地代码（LLVM 后端）与字节码 VM，支持 WebAssembly/WebGPU、精确有理数运算、区域化无 GC 内存管理、能力策略与 seccomp/Landlock 沙箱。提供浏览器 Playground、在线教程与安装脚本；v1.4.0 发布说明中的发布日期标注为 2026 年。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自动微分作为编译器原语：前向、反向、符号三种模式及任意阶 Taylor 展开
-- LLVM 原生编译与 WebAssembly/WebGPU 后端，内置 PNG/JPEG 等零依赖编解码器
-- 无垃圾回收的区域内存管理与所有权/类型注解静态检查
-- 提供能力策略、seccomp/Landlock 沙箱与资源 typestate 编译期检查
+- 自动微分作为语言原语：符号、前向、反向三种模式及任意阶 Taylor 展开
+- LLVM 本地编译与 WebAssembly 编译（含 97 绑定的浏览器 API 与 WebGPU 张量调度）
+- 区域化内存管理，无独立垃圾回收器，O(1) 分配
+- macOS/Linux/Windows 官方安装脚本，SHA-256 校验
 
 ## 适用场景
 
-- 用 Lisp 语法做梯度优化与数值模拟
-- 在浏览器 REPL 中直接试用自动微分与神经网络示例
-- 需要确定性性能与精确数学计算的科学编程
+- 需要精确可微分的梯度优化与数值模拟程序开发
+- 在浏览器中通过 WebAssembly REPL 学习与试验 Lisp 数学编程
+- 构建对资源与内存行为有确定性要求的机器学习程序
 
 ## 场景标签
 
- · 领域:编程语言/科学计算与 AI 基础设施
+ · 领域:编程语言/科学计算
 
 ## 证据(README 行号)
 
 > L5: Eshkol is a Scheme-based programming language that unifies functional programming with native automatic differentiat
-> L88: # Prerequisites: CMake 3.14+, LLVM, C17/C++20 compiler
-> L117: Automatic differentiation is not a library feature—it is intrinsic to the language semantics. Eshkol provides thre
+> L34: - **True automatic differentiation** - Not numerical approximation. Exact symbolic, forward-mode, and reverse-mode 
+> L148: Automatic differentiation is not a library feature—it is intrinsic to the language semantics. Eshkol provides thre
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f393f434d6e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b7a8f1a9db25` · [字段定义](../../DATASET.md)*

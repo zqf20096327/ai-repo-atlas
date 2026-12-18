@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MehranMarxian/OpenLayer) · [官网](https://mehran-ahmadi.com/OpenLayer/) · 个人维护
 
-**本地跑 ComfyUI 的 Photoshop 插件：生成/修补/分层结果直接落回图层**
+**把本地 ComfyUI 生成结果带回 Photoshop 图层的免费插件**
 
-运行于 Photoshop 2024+ 的 UXP 面板插件，通过连接本机 ComfyUI 服务器调用本地模型，提供 16 个工具：文生图、指令编辑、 inpaint/outpaint、4x 放大与 SeedVR2 修复、背景移除、文本选择（SAM 3.1）、深度/线稿/法线贴图读取，以及把扁平图片拆回多图层的实验性 Unflatten。所有结果以真实命名图层写回文档，图像不上传云端。经 Adobe Exchange 或 .ccx 安装，另有 MCP Agent Bridge 可让 Claude/Codex 驱动面板。要求 8 GB+ 显存，目前为 beta，macOS 尚未测试。
+面向 Photoshop 用户的 UXP 面板插件，连接本机 ComfyUI 服务器：提供文本生成图像、指令编辑、局部重绘、扩图、放大、去背景、文字选区、深度/线稿提取等 16 个工具，结果以命名、可编辑的图层形式写回打开的文档，不经云端上传。Setup 提供一键下载 FLUX.2 Klein 模型到 ComfyUI，支持粘贴自定义 workflow 运行，部分生成工具可经 Model Context Protocol 供外部 Agent 驱动。当前为 beta，需 Photoshop 2024+ 与 8 GB 以上显存 GPU。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 16 个工具覆盖生成、编辑、修补、放大、分割图层，结果以真实可编辑图层写回
-- 全程本地运行：模型与 ComfyUI 在用户自己的 GPU 上，无账号/订阅/上传
-- Start here 卡片一键下载 FLUX.2 Klein 4B 并直接出图；支持 Qwen-Image 2.1（opt-in 研究许可）
-- v0.50 支持粘贴自定义 ComfyUI 工作流并校验节点完整性；各工具经 MCP 暴露给 AI 助手
+- 16 个工具（生成/编辑/重绘/放大/选区/Unflatten 等），结果写回为真实图层
+- 本地运行：ComfyUI 在用户机器上执行，不上传图像、无订阅与账号
+- Setup 一键下载 FLUX.2 Klein（Apache-2.0）并直接用于 Text to Image
+- v0.50 支持粘贴自定义 ComfyUI workflow（普通导出或 API 格式）并校验节点
 
 ## 适用场景
 
-- 在 Photoshop 里直接文生图/局部重绘，图层不压平
-- 把单张照片拆成多个带透明度的图层便于后期编辑
-- 离线环境用自有 GPU 做 AI 图像工作流
+- 在 Photoshop 内直接生成或编辑图层，无需把图传到云端
+- 把扁平照片拆分回带透明度的多个图层
+- 用文字把物体变成活动选区或删除选区中的对象
+- 用已有线稿或参考层引导生图与换风格
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  The free, open-source ComfyUI plugin for Photoshop.
-> L62: **How it fits together:** ComfyUI is a free app that runs AI image models on your own graphics card.
-> L77: |**Text to Image**|Generate a new layer from a prompt — or a transparent cut-out|
+> L61: **You need:** Photoshop 2024+ · a local ComfyUI server ·
+> L64: **How it fits together:** ComfyUI is a free app that runs AI image models on your own graphics card.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `aa750dec073c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1abb11dd0362` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护
 
-**开源桌面语音/文本代理：任意模型操控你的电脑**
+**开源桌面代理：语音/文本/MCP 让任意模型操作你的电脑**
 
-以屏幕顶部悬浮条形式提供的桌面自动化应用：按快捷键后用语音或文字下达任务，由 openJiuwen computer-use agent 读取应用的无障碍树与截图，通过原生驱动点击与输入完成操作。提供 Act/Dry run/Guide 三种模式，风险步骤前询问确认，Esc Esc 随时停止。通过 OpenAI 兼容端点接入任意模型，内置 MCP server 供 Claude Code、Cursor 等 MCP 客户端发起任务。当前为 alpha（0.1.0），支持 macOS 14+（Apple silicon）、Windows x64 与 Linux X11。
+openSkydive 是开源的桌面代理应用，覆盖 macOS、Windows 与 Linux X11。用户按快捷键说出或输入任务，代理读取应用的无障碍树与截图，通过原生驱动点击和输入来执行，支持 Act/Dry run/Guide 三种模式、风险步骤前询问、Esc Esc 停止、单应用私有模式与本地任务历史。默认模型经 OpenRouter 调用，也可接入 Ollama、LM Studio 等本地模型；提供 MCP server，可被 Claude Code、Codex、Cursor 等客户端驱动。安装为未签名安装包，源码运行需 uv、Rust、Node.js。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语音或文字输入，agent 通过无障碍树与截图操控应用
-- Act/Dry run/Guide 三种模式，发送/删除/支付前询问确认
-- 接入 OpenRouter、Anthropic、OpenAI、Google、Ollama、LM Studio 及任意 OpenAI 兼容端点
-- 内置 MCP server，Claude Code/Codex/Cursor 等 MCP 客户端可发起任务
+- 基于 openJiuwen computer-use，读取无障碍树与截图驱动桌面操作
+- 支持 OpenRouter/Anthropic/OpenAI/Google/Ollama/LM Studio 及任意 OpenAI 兼容服务
+- 提供 MCP server，可被 Claude Code、Codex、Cursor 等客户端调用
+- 风险步骤前询问、Dry run/Guide 模式与私有模式
 
 ## 适用场景
 
-- 用一句话让 agent 填写报销单、同步表格等桌面流程
-- 让 agent 读取图纸在 FreeCAD 中建模并导出 STEP
-- 在 MCP 客户端中把桌面任务委托给 openSkydive
+- 用语音或一句话让代理在多个应用里完成报销、填表等长流程
+- 用本地模型（Ollama/LM Studio）在无网络密钥的情况下自动化桌面操作
+- 通过 MCP 让 Claude Code 等客户端发起桌面任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: say or type a task, and an agent clicks and types through your apps to do it. The pill shows each step as it
-> L24: The agent is openJiuwen computer-use. It reads each app's
-> L134: - **Any model.** OpenRouter, Anthropic, OpenAI, Google, Ollama, LM Studio, or any OpenAI-compatible server.
+> L5: **openSkydive is a free desktop agent for macOS, Windows and Linux.** Say or type a task, and an agent clicks
+> L47: The agent is openJiuwen computer-use. It reads each app's
+> L184: - **Any model.** OpenRouter, Anthropic, OpenAI, Google, Ollama, LM Studio, or any OpenAI-compatible server.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `619c82a02c78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `af33df0e14f6` · [字段定义](../../DATASET.md)*

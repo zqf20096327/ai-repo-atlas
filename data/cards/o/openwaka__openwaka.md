@@ -1,10 +1,10 @@
 # openwaka/openwaka
 
-⭐ 235 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护 · 中文 README
+⭐ 235 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护
 
-**团队共享的开源 AI 员工：接入 Slack/WhatsApp/Telegram 执行任务**
+**面向团队的自托管 AI 员工：接收任务并交付结果**
 
-面向团队的开源 AI 员工系统，以单一实例服务整个团队而非个人机器人：成员在 Slack、WhatsApp、Telegram 或网页端与 Waka 对话，Waka 执行任务后将结果送回同一会话。机制上包含审批门控（发送、删除、付费等破坏性操作需成员确认）、团队/个人/频道三级记忆、定时任务、沙箱脚本运行，以及经 OpenConnector 的 1,700+ 应用集成与 6,000+ 外部数据 API。自托管需 OOMOL 与 AIsa 的 API key，生产部署仅支持 Vercel，本地可经 Docker Compose 试用。
+开源的团队级 AI 员工应用：通过 Slack、WhatsApp、Telegram、iMessage 与网页聊天接收成员任务，产出报告、表格、文档等结果并回传同一会话。机制上按团队配置共享技能、文档与 1700+ 应用集成（OpenConnector），成员会话相互隔离；发送、删除、付费等不可逆操作需成员审批，支持定时任务与三级记忆。部署方式为 Vercel 或 Docker Compose；自托管多团队需商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 审批门控：发送、删除、付费与定时任务默认等待成员确认
+- 团队共享技能/文档/集成，成员会话相互隔离
+- 不可逆操作需成员审批，定时任务不可代审批
 - 1,700+ 应用集成（OpenConnector）与 6,000+ 外部数据 API
-- 团队/个人/频道三级记忆与团队技能系统
-- 支持网页、Slack、WhatsApp、Telegram 四端会话
+- 支持 Vercel AI Gateway 上的任意模型，可自设 OpenAI 兼容端点
 
 ## 适用场景
 
-- 每周一自动生成 Stripe 收入与 Google Ads 支出对比报告到 Slack
-- 客服团队匹配 Zendesk 工单与 Shopify 订单并起草回复
-- 市场团队做品牌与竞品的价格、广告素材调研
+- 每周一自动汇总 Stripe 与 Google Ads 数据并回帖到 Slack
+- 客服在回复前核对订单、退货政策与历史会话
+- 把客户启动流程沉淀为团队技能并生成 30 天计划
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Hi, I’m Waka, your team’s AI employee. Hire me where your team works and connect your apps.
 > L22: - **One AI employee per team, not one bot per person.** Skills, Docs, files and connected apps are set up once, and
-> L122: App integrations are powered by OpenConnector, the open source connector gateway from OOMOL. OpenWaka uses OOMOL's
+> L40: Mention Waka in a Slack thread or send a direct message on WhatsApp, Telegram or iMessage. Waka brings the result b
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b6d5e1a994c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `33823e46c09d` · [字段定义](../../DATASET.md)*

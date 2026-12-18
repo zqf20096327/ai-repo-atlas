@@ -2,15 +2,15 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
-**自托管企业 AI 助手运行时：沙箱执行、凭据隔离与审批治理**
+**自托管企业 AI 助手运行时：沙箱执行、凭据隔离与审批控制**
 
-以 Node.js 网关服务为核心的自托管 AI 助手运行时，捆绑 CRM、营销、财务、办公等业务技能包，内置 eval 场景、审批分级与 SecretRef 凭据隔离（密钥不进入模型上下文）。多通道接入 Discord/Slack/Teams/Telegram/邮件/语音等，本地代理与可信对等实例间支持端到端加密 A2A 通信。提供 Web 聊天、TUI、管理控制台与 OpenAI 兼容 API，支持 Apple silicon 上 MLX 本地模型，可选用 HybridAI 云平台托管。
+HybridClaw 是一个可自托管的 AI 助手运行时，以 npm 包、macOS DMG 安装包和一键脚本形式分发，内置网关、Web 聊天、TUI、管理控制台与 OpenAI 兼容 API。内置 CRM、营销、分析、财务等业务技能助手，凭据保存在加密存储中、执行时经 SecretRef 解析，敏感操作走审批策略并记录审计事件。支持本地代理、托管代理与对等实例间的加密 A2A 通信，业务技能以 Qwen3.6-27B-FP8 为小模型基线验证。要求 Node.js ≥22.23.4，默认沙箱建议 Docker。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- SecretRef 凭据隔离：密钥存于加密存储，模型上下文不含原始 API key
-- 多代理 A2A 加密通信与审批感知的通道路由
-- 捆绑带 eval 场景的业务技能，以 Qwen3.6-27B-FP8 作为小模型验证基线
-- 一个运行时覆盖 web/TUI/Discord/Slack/Teams/邮件/语音/API 多种接入面
+- 加密运行时凭据存储与 SecretRef 执行时解析，密钥不进入模型上下文
+- 多渠道接入：Discord、Slack、Teams、Telegram、邮件、语音、Web 等
+- Apple silicon 上托管 MLX 本地模型，含内存感知模型检查
+- 本地/托管/对等实例间的端到端加密 A2A 信封通信与审批路由
 
 ## 适用场景
 
-- 企业自托管部署可审批、可审计的 AI 助手团队
-- 让小模型在结构化护栏下操作 Salesforce/HubSpot/Microsoft 365 等业务工具
-- 在 Mac 上本地运行模型驱动助手，凭据不出本机
-- 跨实例组织多个角色化代理协作并交换加密消息
+- 自托管企业助手处理 CRM、财务、办公文档等业务流程
+- 在 Mac 上用本地模型运行助手并保持凭据不出上下文
+- 多渠道（Slack/Teams/Telegram）接入同一套助手运行时
+- 多智能体实例间加密协作并保留审计轨迹
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: HybridClaw - Enterprise-ready self-hosted AI assistant runtime
 > L68: |Assistants that can act, not just chat|A gateway, web chat, Apps gallery, TUI, admin console, scheduler, tools, an
-> L133: |Runtime|Gateway service, TUI client, web chat with Ideas, Outputs and notifications, Apps gallery, searchable adm
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ae3d871f6b67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `36599044de98` · [字段定义](../../DATASET.md)*

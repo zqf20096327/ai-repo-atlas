@@ -2,15 +2,15 @@
 
 ⭐ 71 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
 
-**MCP 服务：让 AI 客户端直接在 Creo 中参数化建模**
+**让 AI 客户端经 MCP 在 Creo 中一句话生成可编辑特征树**
 
-运行于本机 Windows 的本地 stdio MCP 服务，将 Creo 官方 C/C++ Toolkit 封装为 120 个公开工具，供 Claude Desktop、Cursor 等支持 MCP 的 AI 客户端调用，从一句需求生成带草图、尺寸、约束与特征树的原生可编辑 .prt/.asm。每次修改后保存、重载并比对特征与尺寸；提供 revision 保护与失败回滚。要求真实 Creo 9/10/12 及 Toolkit SDK、MSVC 构建工具与 PTC 许可，不覆盖自由曲面与专业模块。
+本地 stdio MCP 服务，把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 WorkBuddy、Claude Desktop、Cursor 等 AI 客户端以自然语言驱动 Creo 生成带草图、尺寸、约束与特征树的 .prt/.asm。每次修改后自动保存并从磁盘重载核对特征、尺寸与体积；内置 revision 版本保护与失败自动回滚。限制：需本机真实 Creo 与许可，Toolkit 为串行单通道，不支持复杂自由曲面造型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 封装 Creo 官方 Toolkit 为 120 个 MCP 工具（以 creo_capabilities 返回为准）
-- 保存即校验：保存后重载比对特征、尺寸、体积与参数
-- revision 保护、失败自动回滚，几何计算全在 Creo 进程内
-- 覆盖草图、拉伸、旋转、孔、钣金、装配、工程图、放样与翼型
+- 封装官方 Toolkit 为 130 个工具，生成原生可编辑参数化特征
+- 保存即自动重载校验特征、尺寸、体积与参数
+- revision 版本保护与失败自动回滚
+- 几何计算全部在本机 Creo 进程内完成
 
 ## 适用场景
 
-- 让 Claude Desktop/Cursor 一句话生成可编辑的参数化零件
-- 批量生成与修改零件、装配等重复性建模任务
-- 接管已有 Creo 模型继续做参数化修改
+- 参数化零件快速建模与批量改尺寸出变体
+- AI 驱动的草图到实体/钣金到装配/工程图工作流
+- 接管已有 Creo 模型继续修改
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:机械设计/CAD 自动化
 
 ## 证据(README 行号)
 
-> L9: MCP_CREO_MechDog 是运行在你自己 Windows 电脑上的本地 MCP 服务（stdio）。它把 Creo 官方 C/C++ Toolkit 封装成公开工具（数量以 `creo_capabilities` 的 `to
-> L7: > 让 AI 客户端通过 MCP，直接在 Creo Parametric 里创建**原生可编辑的参数化特征**——不是导出网格，也不是脚本模拟。
+> L9: **MCP_CREO_MechDog** 是由 **机械狗社区** 发起并开源的本地 MCP 服务（stdio）。它把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装成标准工具（当前 130 个公开工具，完整清单以
+> L7: > 让 AI 客户端通过 MCP，直接在 Creo Parametric 里创建**原生可编辑的参数化特征**——不是导出死网格，也不是脚本录屏模拟。
+> L11: - **适合**：参数化零件快速建模、批量改尺寸/出变体、AI 驱动的「草图 → 实体/钣金 → 孔/圆角 → 装配 → 工程图」工作流、接管已有模型继续修改。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f7042aa1e57b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c4f678c532b9` · [字段定义](../../DATASET.md)*

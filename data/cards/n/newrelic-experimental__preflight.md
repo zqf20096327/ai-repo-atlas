@@ -2,9 +2,9 @@
 
 ⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/newrelic-experimental/preflight) · [官网](https://newrelic-experimental.github.io/preflight/) · 组织维护
 
-**给 AI 编码助手做成本追踪与效率观测的本地工具**
+**为 AI 编码助手提供成本、效率与反模式观测的本地工具**
 
-面向 agentic coding 的观测工具：捕获 AI 编码助手的工具调用、文件读写与命令执行，输出会话/日/周的美元成本、按模型与缓存的分解、0–100 效率评分、反模式检测与周度报告。默认本地模式，数据不出机器，提供 localhost:7777 实时仪表盘；可选接入 New Relic 账户获得团队聚合、告警与跨会话历史，并提供 8 个预置仪表盘。通过 hooks + MCP server 接入各 AI 工具，覆盖程度因平台而异。README 明确其信号不衡量开发者生产力，ROI 估算基于固定假设。
+Preflight 以 hooks 与 MCP server 方式接入 AI 编码助手，自动捕获工具调用，统计会话/日/周的美元成本、按模型与缓存拆分、预算告警与月度开销预测；对任务计算 0–100 效率分，检测重复读取、盲改、卡死循环等反模式并生成周报。本地仪表盘运行在 localhost:7777，默认数据不出本机；可选连接 New Relic 账户获得团队聚合、告警与 9 个预置仪表盘。运行要求 Node.js 22+，支持 npm、Homebrew、源码及 Claude Code 插件安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地优先：默认数据不出本机，localhost:7777 离线实时仪表盘
-- 成本追踪：按会话/日/周、按模型与缓存的 USD 分解、预算告警与月度预测
-- 效率评分与反模式检测：重读、盲改、卡循环，附个人化建议与周报
-- 可选 New Relic 接入：8 个预置仪表盘、告警与团队聚合视图
+- 捕获文件读取、编辑、命令、搜索等每类工具调用
+- USD 成本追踪、按模型/缓存拆分、预算告警与开销预测
+- 效率评分与反模式检测（重读、盲改、卡死循环）
+- 本地仪表盘 localhost:7777 离线可用，New Relic 为可选云模式
 
 ## 适用场景
 
-- 追踪团队使用 AI 编码助手的模型开销与预算
-- 发现 AI 会话中的反模式（重读文件、盲改、循环）并优化工作流
-- 工程管理者查看各平台（Claude Code/Cursor/Windsurf 等）的使用与成本对比
+- 追踪自己使用 AI 编码助手的成本与用量
+- 团队汇总多个开发者的 AI 使用与花费
+- 审查助手是否陷入重复读取或卡死循环等低效模式
 - 审计敏感文件访问记录
 
 ## 场景标签
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L16: **Preflight is observability for agentic coding** — the actions, cost, and efficiency of your AI coding assistant a
-> L18: **Local-first by design.** Preflight runs entirely on your machine and sends your data nowhere by default. A live d
+> L123: ## Works With
+> L173: - **Node.js v22 or higher** (get it or use nvm)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d334fe84343d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `672693591022` · [字段定义](../../DATASET.md)*

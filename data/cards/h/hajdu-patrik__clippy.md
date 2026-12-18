@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/hajdu-patrik/clippy) · [官网](https://clippyai.vercel.app) · 个人维护
 
-**本地 AI 视频切片工具：长视频一键生成带字幕的竖屏 9:16 短片**
+**本地 AI 视频切片器：长视频一键生成带字幕竖屏剪辑**
 
-在本地电脑上把视频、播客或直播（YouTube、TikTok、Twitch 等）转换为竖屏 9:16 短片：用本地 LLM（Qwen3-14B via Ollama）挑选高吸引力片段、切掉空话与填充词、虚拟相机跟拍说话者、逐词动画字幕、手机端响度处理。提供 ChatGPT 风格的聊天界面与 CLI 两种入口，剪辑操作通过自然语言对话完成，每次修改生成新版本并支持撤销。无订阅、不上传；推荐 NVIDIA GPU，也可在 CPU 上运行。
+本地运行的 AI 剪辑工具：输入视频、播客或直播链接，用本地 LLM（经 Ollama 的 Qwen3-14B）挑选高吸引力片段，结合 Whisper 转录、人脸跟踪虚拟摄像机、逐词动画字幕与响度处理，输出 9:16 竖屏剪辑。以聊天应用与 CLI 两种形式提供，剪辑编辑通过自然语言对话完成，支持活动与批量剪辑工作流。默认本地运行，也可切换 OpenRouter、Claude 等云端 LLM；推荐 NVIDIA RTX GPU，也可在 CPU 上运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地 LLM（Qwen3-14B via Ollama）挑选片段并全局重排
-- 虚拟相机：镜头检测、人脸跟踪、活跃说话者识别
-- 逐词动画字幕 + 语音 EQ/压缩/两遍 −14 LUFS 响度处理
-- 聊天式编辑：自然语言转为经校验的剪辑操作，先 dry run 再执行
+- 本地 LLM 挑选片段并全局排序，配合说话人跟踪虚拟摄像机
+- Whisper 多语言转录与逐词动画字幕，字幕可翻译
+- 聊天式编辑：自然语言请求转为经过验证的剪辑操作，带撤销
+- 支持手机/平板通过局域网配对访问
 
 ## 适用场景
 
-- 把播客和直播流切成 TikTok/Shorts/Reels 竖屏短片
-- 通过对话让 AI 帮我改字幕、加文字、调速度
-- 剪片代理 campaign：按 brief 批量切片并读取播放量结算
-- 本地离线处理，不想把视频上传到云端
+- 把播客和直播切成短视频平台可发的竖屏片段
+- 运营剪辑活动，追踪多个剪辑者的发布效果
+- 用自己的素材视频生成带品牌元素的剪辑
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` `语音识别` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L20: **Clippy** turns a video, podcast or stream (YouTube, TikTok, Instagram, Twitch, Kick, Facebook…) into vertical **9
 > L23: * **picks the moments with the strongest hooks** with a local LLM (Qwen3-14B through Ollama), ranked against each o
-> L67: |`clippy llm [mode]`|show or change the AI (`ollama`, `openrouter`, `claude`, `codex`, `none`); `--model`, `--test`
+> L86: link ─► yt-dlp (≤4K SDR + Opus) ─► Demucs voice isolation ─► Whisper large-v3-turbo, the clips again with large-v3 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `cda2c104d811` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5ae21a793e1b` · [字段定义](../../DATASET.md)*

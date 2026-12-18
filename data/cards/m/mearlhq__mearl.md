@@ -2,9 +2,9 @@
 
 ⭐ 90 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
 
-**让 AI Agent 跨网页/桌面/手机执行实景验证的接入工具**
+**让 AI Agent 操作与验证网页、桌面与手机应用的接入工具**
 
-Mearl 让 AI Agent 复用日常已登录的 Chrome 进行实景操作与验证：基于交互快照读取页面、点击填表、上传下载、截屏，查看网络请求与控制台日志，实时 Mock 接口验证空态/异常分支，并可复用 Cookie 免开标签页直发 HTTP 请求。通过 CLI、Skill、`mearl run` 脚本、TypeScript SDK 与可选 MCP Server 接入 Agent；按需安装官方 Provider 可延伸到 macOS/Windows/Linux 原生 App 与 iOS/Android 真机、模拟器。需 Node.js 20.18+，源码构建需 Node 22.23.4+ 与 pnpm。
+Mearl 提供一套 CLI、Skill 与可选 MCP 接入，让 AI Agent 复用用户已登录的 Chrome 配置与登录态：操作页面元素、读取网络请求与控制台日志、实时 Mock 接口响应、免开标签页带 Cookie 发送 HTTP 请求，并可将重复检查流程封装为 Skill。通过按需安装官方 Provider，同一套命令可延伸到 macOS/Windows/Linux 原生桌面应用与 Android/iOS 真机及模拟器。安装需 Node.js 20.18.0+，Chrome 扩展方式要求 Chrome 120+，源码构建需 Node.js 22.23.4+ 与 pnpm。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Mearl 让 AI Agent 复用日常已登录的 Chrome 进行实景操作与验证�
 
 ## 能力要点
 
-- 复用已登录 Chrome 的标签页与登录态，Agent 直接操作页面
-- 网络诊断与实时响应 Mock，验证空态和异常分支
-- 同一套命令经 Provider 延伸到桌面原生 App 与手机真机/模拟器
-- CLI / Skill / TS SDK / 可选 MCP 多种 Agent 接入方式
+- 复用已登录 Chrome 的标签页与登录态，免额外下载浏览器
+- 检查点抓包与实时 Mock 验证空态/异常分支，免标签页带 Cookie 直发请求
+- 官方 Provider 延伸到桌面原生 App 与 Android/iOS 真机（Android 免 APK、零 adb Wi-Fi 直连）
+- CLI、Skill、mearl run 脚本、TypeScript SDK 与可选 MCP 多种接入方式
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等 Agent 实际操作网页完成验证
-- 调试页面网络请求并 Mock 响应测试异常分支
-- 同一工作流覆盖已登录 Chrome、桌面 App 与手机真机
-- 把重复检查流程沉淀为可复用的 Skill
+- 让编码 Agent 在真实浏览器里操作页面并验证功能
+- 验证页面的空态和异常分支而不用改后端数据
+- 一套流程同时覆盖网页、桌面原生 App 与手机真机测试
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ Mearl 让 AI Agent 复用日常已登录的 Chrome 进行实景操作与验证�
 
 > L19: 从你日常已登录的 Chrome 起步——运行 `npx @mearl/setup` 即可通过 CLI、Skill 或可选 MCP 接入，无需额外下载浏览器。Agent 可直接复用现有标签页与登录态，操作页面、查看网络请求与控制台日
 > L30: - **低上下文接入与流程复用**。默认支持 CLI、Skill 与 `mearl run` 批量脚本，也提供 TypeScript SDK 与可选 MCP Server；重复任务可封装为带命令或工具箱界面的 Skill。
-> L155: |`packages/agent-runtime` · `packages/daemon-core`|模型、任务和进程运行时|
+> L29: - **控制桌面 App 与手机**。按需安装官方 Provider，免扩展操作 macOS / Windows / Linux 原生 App，或通过 USB / Wi-Fi 无线连接 Android（免辅助 APK、支持零 `a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c8c7be4a2c72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `005c4b900598` · [字段定义](../../DATASET.md)*

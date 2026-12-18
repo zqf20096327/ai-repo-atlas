@@ -2,9 +2,9 @@
 
 ⭐ 179 · Nix · MIT · 推送 2026-12-16 · [GitHub](https://github.com/utensils/comfyui-nix) · [官网](https://flakehub.com/flake/utensils/comfyui) · 个人维护
 
-**用 Nix 打包运行 ComfyUI 的 flake，含精选节点**
+**以 Nix flake 打包运行 ComfyUI 的可复现环境**
 
-一个面向 Nix/NixOS 用户的 ComfyUI 打包方案：通过 nix run 一条命令启动图像/视频生成环境，提供 CUDA、ROCm、Intel XPU 三种 GPU 构建及 macOS Apple Silicon 支持，依赖使用预编译 PyTorch wheels。附带 NixOS module 可作为系统服务运行，内置若干精选自定义节点（SAM、GGUF、LTXVideo、Florence2 等）与自带异步模型下载节点；自定义节点额外 Python 依赖安装到运行时 venv 以保持 Nix store 只读。
+一个用于运行 ComfyUI（Stable Diffusion 图像生成前端）的 Nix flake，提供 Python 3.13 环境与一批预置 custom nodes，通过 `nix run` 直接启动，支持 CUDA、ROCm 与 Intel XPU 三类 GPU 后端，使用预编译 PyTorch wheel 避免本机编译。提供 NixOS 模块可将 ComfyUI 声明式部署为系统服务；custom nodes 依赖装入数据目录下的 venv 以保持 Nix store 只读。捆绑节点包括 Model Downloader、Impact Pack、GGUF 量化支持、LTXVideo 视频生成、Florence2 视觉语言等。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单条 nix run 命令启动，提供 #cuda/#rocm/#xpu 三种 GPU 构建变体
-- NixOS module 声明式配置，可作为 systemd 服务运行
-- 内置精选自定义节点：SAM/SAM2、GGUF 量化、LTXVideo、Florence2、MMAudio 等
-- 自带异步模型下载节点，提供 WebSocket 进度的 API 端点
+- `nix run` 一条命令启动，支持 CUDA/ROCm/Intel XPU 后端
+- 预编译 PyTorch wheel，无需数小时编译或 30-60GB 编译内存
+- NixOS 声明式模块，可运行 ComfyUI 为 systemd 服务
+- 捆绑 Model Downloader、GGUF、LTXVideo、Florence2 等 custom nodes
 
 ## 适用场景
 
 - 在 NixOS 上以声明式方式运行 ComfyUI
-- 不同 NVIDIA/AMD/Intel GPU 机器上复现一致的图像生成环境
-- 开箱即用获得 SAM 分割、GGUF 量化、视频生成等节点组合
+- 在 Apple Silicon macOS 或 NVIDIA/AMD/Intel GPU 的 Linux 上复现部署 ComfyUI
+- 作为系统服务托管 ComfyUI 并统一管理 custom nodes
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: A slightly opinionated, pure Nix flake for [ComfyUI] with Python 3.13 (3.12 on macOS) and curated custom nodes. Supp
+> L16: nix run github:utensils/comfyui-nix -- --open
 > L155: - **NixOS compatibility**: A first-class option for NixOS users who previously had no clean way to run ComfyUI
-> L158: - **Declarative configuration**: NixOS module for running ComfyUI as a system service with declarative custom node
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b101a1888a29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `55c8319f16c2` · [字段定义](../../DATASET.md)*

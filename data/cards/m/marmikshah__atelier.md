@@ -2,9 +2,9 @@
 
 ⭐ 111 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
-**供终端与编码 Agent 使用的像素画与动画制作工具**
+**给游戏开发者与 AI agent 的离线像素画编辑器与动画工具**
 
-Atelier 是一个以命令行为主的像素画与动画工作室：通过纯文本 recipe 描述精灵图与多图层多帧动画，提交到 Git 后可离线逐层重放构建；支持导出 GIF 与 aseprite 分层文件，浏览器端提供 Remix 示例（改调色板、隐藏图层、调节时序）。安装脚本会自动连接检测到的编码 Agent，也可通过 MCP 接入编辑器让 Agent 修改画面，并支持监听文件变化、生成调色板变体与纹理图集打包。
+Atelier 是一款可从终端或编码 agent 操作的像素画编辑器：用纯文本 recipe 描述绘制过程，可提交到 Git 并离线逐层重放；支持图层与帧动画、调色板替换、导出 GIF 与 aseprite 格式，并为 Godot、Unity、Bevy 打包 texture atlas、生成 Tiled 地图。通过 CLI 与 MCP server 接入编辑器内的 agent，实现 agent 驱动的绘制与预览（--watch）。提供 macOS/Linux（Intel/ARM64）与 Windows 安装脚本，也支持 Docker、浏览器版与源码构建；README 注明代码由 AI 在人类指导下编写，未经逐行人审。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Atelier 是一个以命令行为主的像素画与动画工作室：通过纯文
 
 ## 能力要点
 
-- 纯文本 recipe 提交 Git，可离线逐层重放构建
-- 通过 MCP 连接编码 Agent，由 Agent 修改画面
-- 导出 GIF 与可编辑的 aseprite 分层文件
-- 监听文件变化、生成调色板变体、打包纹理图集
+- 纯文本 recipe 提交 Git 并离线重放的绘制工作流
+- CLI 与 MCP server 接入编码 agent 进行绘制
+- 导出 aseprite 格式并打包 Godot/Unity/Bevy 的 texture atlas
+- 提供浏览器 Remix 与内置 demo（atelier demo train）
 
 ## 适用场景
 
-- 在终端或让编码 Agent 代为生成与修改像素精灵图
-- 为游戏项目制作调色板变体并打包纹理图集
-- 将 GIF 与 recipe 分享给他人进行 Remix
+- 为游戏项目绘制与动画化 sprite 并打包 texture atlas
+- 让编码 agent 通过 MCP 修改像素画场景
+- 用文本 recipe 在 Git 中追踪和重放美术改动
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+ · 领域:游戏开发/美术工具
 
 ## 证据(README 行号)
 
-> L40: The installer checks the archive, updates your PATH and connects detected agents. Set `ATELIER_NO_MODIFY_PATH=1` or
+> L1: Atelier
 > L56: - **Pair with an agent.** Connect your editor over MCP and run `atelier preview train --watch`. Ask the agent to tu
+> L60: Atelier’s code was written by AI under human direction and hasn’t had line-by-line human review. Work on copies of 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e7f6d7cd7e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `70d5073573fe` · [字段定义](../../DATASET.md)*

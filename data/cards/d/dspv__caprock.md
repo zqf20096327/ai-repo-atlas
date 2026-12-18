@@ -1,10 +1,10 @@
 # dspv/caprock
 
-⭐ 67 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 组织维护
+⭐ 67 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
 
-**本地桌面应用：并排运行多个编码 Agent 并追踪会话与成本**
+**让开发者在一处运行并跟踪多个编码 agent 的桌面应用**
 
-Caprock 是 Apache-2.0 的开源桌面应用（macOS/Windows/Linux），在标签页中并排运行 Claude Code、Codex、OpenCode、Gemini CLI 等编码 Agent，聚合展示每个会话的等待/卡住状态、权限审批、按仓库统计的 API 列价成本估算与套餐额度余量，并把 PR 从 Agent 到发布的 CI 状态集中呈现。本地运行：数据存于一个 SQLite 文件、仅回环访问，无账号、无遥测；支持 QR 配对的手机远程审批，以及 `caprock mcp` 只读接口与 Claude Code 插件。安装提供 Homebrew cask/formula、各平台安装包、Go 安装与 shell 脚本。
+Caprock 是一个 Apache-2.0 许可的开源桌面应用，支持 macOS、Windows 和 Linux，用于在同一界面内运行和跟踪 Claude Code、Codex、OpenCode、Gemini CLI 等编码 agent 会话。机制包括：每个 agent 独立终端标签页与 git worktree 隔离、待审批权限提示置顶并可通过手机端远程批准（端到端加密中继）、按仓库统计 API 牌价成本与订阅计划限额预警、PR 从 agent 到发布的检查与花费跟踪（Fix CI with agent）、会话历史持久化检索、caprock mcp 只读接口。本地运行，无账号与遥测；另有 Caprock Teams 供 5 人以下免费团队使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Caprock 是 Apache-2.0 的开源桌面应用（macOS/Windows/Linux），在标�
 
 ## 能力要点
 
-- 在一个窗口中运行并追踪 Claude Code、Codex、OpenCode、Gemini CLI 等多个 Agent 会话
-- 按仓库以 API 列价估算成本，展示套餐额度余量与预警
-- 权限审批可从卡片、通知、菜单栏或手机完成；手机经加密中继仅传输密文
-- 本地 SQLite 存储，无账号与遥测；提供只读 MCP 接口与 Claude Code 插件
+- 多 agent 并行运行：独立终端标签、分屏与 per-project git worktree
+- 成本与限额跟踪：按仓库按 API 牌价估算花费，计划限额到期前预警
+- PR 流水线：显示每个检查与 agent 花费，支持 Fix CI with agent
+- 手机配对与 Telegram 通知，可远程批准 agent 的命令请求
 
 ## 适用场景
 
-- 同时开多个编码 Agent，集中查看谁在等待审批、谁卡住
-- 追踪每个仓库的 Agent 花费，避免超出订阅套餐额度
-- 从手机远程批准或拒绝 Agent 的命令请求
-- 查看从 Agent 提交到发布的每个 PR 的 CI 状态与开销
+- 同时运行多个编码 agent 并统一查看谁在等我审批
+- 按仓库跟踪 agent 花费并避免触顶订阅计划限额
+- 在手机上远程回复 agent 的权限请求
+- 保留并检索超过 Claude Code 30 天清理窗口的会话记录
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Caprock 是 Apache-2.0 的开源桌面应用（macOS/Windows/Linux），在标�
 
 ## 证据(README 行号)
 
-> L5: Caprock is a free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs and tracks every
-> L76: Claude Code, Codex, OpenCode and Gemini CLI in tabs and split panes, per
-> L122: Caprock is a desktop app; under it runs a local daemon that also serves a
+> L151: > **TL;DR:** Caprock is a free, open-source desktop app that brings Claude Code, Codex, OpenCode and Gemini CLI se
+> L156: Caprock is a free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs and tracks
+> L7: Works with **Claude Code, Codex, OpenCode, Gemini CLI, Cursor** and more.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `3307f27299f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3c781c66211c` · [字段定义](../../DATASET.md)*

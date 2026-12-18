@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/METR/hawk) · [官网](https://hawk.metr.org) · 组织维护
 
-**在 AWS 上部署与运行 Inspect AI 评测的云平台**
+**面向 METR 社区：在 AWS 上运行 Inspect AI 评测的平台**
 
-METR 开发的评测平台，通过 CLI（hawk eval-set）向云端提交 Inspect AI 评测任务，任务以隔离 Kubernetes pod 运行，结果存入 Aurora PostgreSQL 并可经 Web viewer 浏览与检索 transcript。内置 Middleman LLM 代理统一托管多家模型密钥、沙箱默认无网络并可选 gVisor/Kata 加固运行时，提供模型与代码的访问控制。CLI 经 PyPI 安装；自建实例需 AWS 账户、域名、Pulumi、Docker 等。
+Hawk 是 METR 的评测平台，用于在 AWS 上运行 Inspect AI 评测。用户提供 eval-set YAML，CLI 提交后平台在 EKS 隔离 pod 中运行任务组合，结果写入 Aurora PostgreSQL 与 S3；内置 Middleman LLM 代理托管 Anthropic/OpenAI/Google 等密钥并按各家 API 格式转发，沙箱默认无网络并可运行于 gVisor/Nitro/Kata 加固运行时。使用需 AWS 账户、域名、Pulumi、Docker、Python、Node.js。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ METR 开发的评测平台，通过 CLI（hawk eval-set）向云端提交 Inspec
 
 ## 能力要点
 
-- 一个 YAML 定义 Inspect 任务/agent/模型组合，hawk 运行全部组合
-- Middleman LLM 代理托管 Anthropic/OpenAI/Google 等密钥并按各厂商 API 格式转发
-- 沙箱默认无互联网，可运行于 gVisor/AWS Nitro/Kata microVM 加固运行时
-- Web viewer 实时查看运行状态、搜索 transcript，Scout 扫描器可对 transcript 跑扫描
+- YAML 定义 eval-set，枚举 Inspect 任务×agent×模型组合运行
+- 沙箱默认无互联网，支持 gVisor / Nitro / Kata 加固运行时
+- Middleman 代理统一托管密钥并按各家 API 格式转发
+- Web viewer 浏览评测集、搜索转录并实时查看运行状态
 
 ## 适用场景
 
-- 用 YAML 配置批量运行 AI agent 评测集
-- 在云端隔离沙箱中安全运行不可信的 agent 任务
-- 对已完成的评测 transcript 做人工基线评测与扫描分析
+- 部署自有 Hawk 实例运行 agent 评测
+- 对任务与模型组合批量运行 Inspect 评测
+- 对已完成的评测转录运行 Inspect Scout 扫描
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Run AI agent evaluations on AWS
-> L69: - **Eval sets**: one YAML file names Inspect tasks, agents and models, and Hawk runs every combination.
 > L73: - **LLM proxy**: Middleman holds the keys for Anthropic, OpenAI, Google and others, and forwards calls in each prov
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `57858f2f50ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c273300f182a` · [字段定义](../../DATASET.md)*

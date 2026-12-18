@@ -2,9 +2,9 @@
 
 ⭐ 69 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ozerozdas/sprigo) · [官网](https://mehmetozer.dev/sprigo) · 个人维护
 
-**本地运行的桌面语言学习应用，AI 导师生成课程与对话练习**
+**本地优先的桌面语言学习应用，用本地模型生成课程与对话练习**
 
-开源（MIT）的桌面语言学习应用，覆盖英语、西班牙语、法语、德语、土耳其语等语言的 A1–C2 课程，内容（练习、故事、对话）由本机运行的本地模型生成，支持 Ollama 或 LM Studio 作为模型服务端，语音部分使用 whisper.cpp 本地语音识别与 Piper/Kokoro 本地语音合成。数据存于本地 SQLite，无需账号与订阅；也可在设置中改用 OpenAI/Anthropic/Gemini/OpenRouter 云端 API。提供 macOS（Homebrew/脚本）、Windows 安装包及 .deb/.rpm。
+免费开源的桌面语言学习应用，提供 A1–C2 多语言课程、故事/角色扮演与视频通话式 AI 会话练习，内容由本机运行的模型生成（Ollama 或 LM Studio），也支持 OpenAI/Anthropic/Gemini/OpenRouter 云端 API。语音链路为本地 whisper.cpp 识别加 Piper/Kokoro 语音；数据存于本地 SQLite，密钥入系统钥匙串，无需账号与订阅。通过 Homebrew cask、安装脚本或 Releases 页安装包分发，MIT 许可，macOS 手动安装 .dmg 需自行移除隔离标志。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 课程、故事与对话练习由本机本地模型生成，数据不离开设备
-- 视频通话式 AI 导师对话，带实时字幕，可随时打断
-- whisper.cpp 本地语音识别与 Piper/Kokoro 本地语音
-- A1–C2 课程、游戏化（连续打卡/XP/任务/商店）与本地 SQLite 存储
+- 课程、故事与对话练习由本地模型生成，支持 A1–C2 多语言课程
+- 本地语音链路：whisper.cpp 识别 + Piper/Kokoro 语音，免手动免提模式
+- 本地 SQLite 存储、系统钥匙串管理密钥，无需账号与订阅
+- 可切换本地（Ollama/LM Studio）或云端（OpenAI/Anthropic/Gemini/OpenRouter）提供商
 
 ## 适用场景
 
-- 在本机离线练习外语口语与听力对话
-- 按 A1–C2 路径系统学习多门语言
-- 不想注册账号或订阅付费的语言学习
-- 通过 Tailscale 在手机上使用学习内容
+- 在不上传个人数据的前提下用 AI 课程和会话练习学外语
+- 通过对话式 AI 导师练习口语并获得实时纠正
+- 离线或局域网环境（含手机经 Tailscale 连回电脑）做听说训练
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5:  A free, open-source Duolingo alternative that runs on your own computer. Lessons, stories and live conversation pra
-> L24: - **Live lessons** with an animated AI tutor: a video-call style conversation with live captions, and you can inter
-> L62: - **Cloud:** you can also use OpenAI, Anthropic, Gemini or OpenRouter with your own API key. Pick one in **Settings
+> L23: - **Courses from A1 to C2** in English, Spanish, French, German, Turkish and Hungarian, Dutch A1 to C1, and starter
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a00b3b5da39f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3ad512b64459` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 232 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://ghostbot.lmms-lab.com) · 组织维护 · 中文 README
 
-**驻留本机的自治 agent 框架：记忆、技能与本地自动化**
+**随用户共同成长的常驻自治 agent 及其运行框架**
 
-LMMs-Lab 开发的自治 agent 运行框架，核心是四层架构：语言模型按需推理、本地程序与自测技能执行重复任务、Git 支持的行为树反应层零 token 处理事件、worker 执行的安全层。Ghost Bot 身份具有持久记忆（本地 Markdown 与 Git 文件），支持事件驱动自动化、自主日程与技能自建。可通过 Claude Code、Codex 等 coding agent 或任意云端/本地 LLM 驱动，提供桌面安装包与 npm/pip/uv 安装的 CLI。
+由 LMMs-Lab 维护的开源常驻自治 agent（Ghost Bot）与其运行框架 The Harness：以事件驱动的四层架构协调语言模型与本地反应层，重复任务编译为零 token 本地规则与自测技能，记忆以本地 Markdown/Git 文件持久化。桌面应用支持 macOS/Windows/Linux，另提供 npm/pip 安装的 CLI；通过 ACP 委托 Claude Code、Codex 等编码代理，或接入多种云端/本地 LLM。内置权限边界、审批、预算上限与桌面让位等安全层。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ LMMs-Lab 开发的自治 agent 运行框架，核心是四层架构：语言模�
 
 ## 能力要点
 
-- 四层架构：按需调用语言模型，重复任务编译为 0-token 本地规则
-- 持久记忆以本地 Markdown 与 Git 文件存储，可随时切换模型
-- 四类硬边界防护：权限、显式批准、每日预算上限、桌面让渡
-- 以 MCP server 或 ACP agent 形式接入编辑器与应用
+- 事件驱动本地反应层（Git-backed Behavior Tree），已知事件零 token 处理
+- 本地 Markdown/Git 持久记忆与自建技能，可随时切换模型
+- 四层架构：语言模型、已学习策略、反应层、安全层
+- 包化能力：浏览器、桌面控制、GitHub、飞书、QQ、Discord、MCP/ACP 等
 
 ## 适用场景
 
-- 让 agent 驻留本机处理仓库、桌面与频道事件
-- 在现有 Claude Code/Codex 套餐下运行自动化任务
-- 将 agent 接入飞书、QQ、Discord、Slack 等聊天渠道
-- 编辑器（如 Zed）中通过 ACP 使用该 agent
+- 让常驻 agent 处理重复性仓库与桌面自动化任务
+- 以 Claude Code/Codex 等现有登录运行自治代理而不需额外 API key
+- 把 GitHub 通知、邮件、聊天频道统一为 agent 可响应的事件空间
+- 在 Zed 等编辑器中以 ACP agent 方式接入 The Harness
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `浏览器自动化` `GUI 自动化` · 领域:Agent 开发
+`Agent 记忆` `浏览器自动化` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16:  Ghost Bot on The Harness : persistent memory, self-built skills, and local automation with Claude Code , Codex , o
-> L56: - **`0 API keys` needed with coding agents:** Delegate to or run under Claude Code, Codex, Cursor, Gemini CLI, or A
-> L57: - **`1` lightweight core dependency:** `src/harness` stays standard-library Python 3.11 (`+ agent-space-protocol`);
+> L15:  An autonomous agent that lives and grows with you.
+> L70: Ghost Bot runs on The Harness's four-layer architecture. A shared `tick` coordinates the four layers without callin
+> L103: the-harness mcp             # run The Harness as an MCP server
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6cef455e2482` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dc057422d7a4` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # matheusmongarde/pagecraft
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
+⭐ 84 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护
 
-**在 Claude Code/Codex 内运行的落地页可视化编辑器**
+**在 Claude Code/Codex 内运行的可视化落地页编辑器，鼠标编辑不耗 token**
 
-在 Claude Code 或 Codex 终端内以 /pagecraft 命令启动的落地页可视化编辑器，浏览器中用鼠标直接编辑文本、布局、248 个预制区块、194 组配色、42 种动效与滚动视频，编辑过程不消耗 token；仅在用户主动请求时才让模型改写单个元素，且模型只看到该元素上下文。产出为纯 HTML，无外部运行时库依赖。安装需 Node 18+ 与 Claude Code 或 Codex，通过 git clone 源码后执行安装脚本；不接受 Pull Request，仅接受 issue。
+以 /pagecraft 技能形式装载到 Claude Code 或 Codex 的落地页可视化编辑器：页面在浏览器中打开后可鼠标直接编辑（文本、拉伸、旋转、对齐、撤销等），编辑操作不消耗 token；仅当用户主动请求时代替其改写元素，AI 在独立进程中运行且只看到该元素。内置 248 个现成区块、194 组配色、42 种效果与 9161 个图标。保存输出为无外部库依赖的原生 HTML。要求 Node 18+ 且已安装 Claude Code 或 Codex；不接受 Pull Request。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 248 个预制区块、194 配色、42 种动效与 9,161 个图标库
-- 编辑不消耗 token，AI 按需介入且仅读取单个元素上下文
-- 32 条规则批量去除 AI 生成痕迹
-- 滚动视频转码在本机用 ffmpeg 完成，无需 AI
+- 鼠标直接编辑落地页，编辑操作不消耗 token，AI 仅按需介入
+- 248 个现成区块（18 个分类）、194 组配色、61 组字体对
+- 42 种效果与动效引擎、滚动视频（本地 ffmpeg 转码）
+- 32 条"去除 AI 感"规则与一键修正
 
 ## 适用场景
 
-- 在终端工作流中用鼠标可视化编辑落地页
-- 为零依赖的静态落地页添加滚动视频与动效
-- 检查并批量修正页面的 AI 生成痕迹
+- 用鼠标可视化搭建和调整落地页而不写代码
+- 在 Claude Code/Codex 工作流中按需让 AI 改写单个页面元素
+- 为落地页套用配色与字体并添加动效
+- 检查并修正页面中"看起来像 AI 生成"的痕迹
 
 ## 场景标签
 
- · 领域:开发工具/页面构建
+ · 领域:网页开发工具
 
 ## 证据(README 行号)
 
 > L5:  Editor visual de landing page dentro do Claude Code e do Codex. Editar é de graça; a IA só entra quando você pede.
-> L18: Editor visual de landing page que abre dentro do **Claude Code** ou do **Codex**.
 > L20: estilo Canva/Figma/Elementor. **Editar não gasta token nenhum.** A IA só entra quando você pede
+> L53: Precisa de Node 18+ e do Claude Code ou do Codex instalado. O `dist/` já vem pronto.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cb9d7561b1e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `7c546716ef9c` · [字段定义](../../DATASET.md)*

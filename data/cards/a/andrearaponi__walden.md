@@ -2,9 +2,9 @@
 
 ⭐ 67 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
 
-**给开发团队提供规格驱动开发与发布门禁的 Go CLI**
+**给开发团队以规格驱动的可验证交付流程 CLI**
 
-Walden 是一个确定性 Go CLI，将功能从意图推进到认证发布：需求以 EARS 验收标准编写并带稳定 ID，设计覆盖每条标准，每个叶子任务附可执行验证证明；完成任务后记录绑定规格链与代码的证据，文档或代码变更会触发过期提示，`walden release check` 作为 CI 发布门禁。多数团队经编码代理使用：AI 技能负责提问、起草需求、设计架构，CLI 强制阶段顺序与证据新鲜度，人工审批不可代行。
+Go 编写的确定性 CLI，将功能开发约束在 Requirements→Design→Tasks→Execute 四阶段审批门内：需求以 EARS 验收标准书写，设计须覆盖全部条目，每个任务附带可执行验证证明，完成后记录绑定规范与代码的证据；变更后通过新鲜度指纹暴露失效项，walden release check 作为 CI 发布门。多数团队通过编码代理使用其 AI 技能（草拟需求、设计架构、驱动 CLI），人工审批保留给用户。二进制零外部依赖，提供 GitHub Releases 安装脚本、go install 源码安装及 Windows 下载。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Walden 是一个确定性 Go CLI，将功能从意图推进到认证发布：需
 
 ## 能力要点
 
-- 四阶段门禁流程：Requirements→Design→Tasks→Execute，逐阶段审批
-- EARS 验收标准 + 100% 覆盖的可追溯性与可执行验证证明
-- 变更后过期检测与 `walden release check` 发布门禁，严格模式绑定提交
-- 纯 Go 标准库实现，零外部依赖，提供 AI 技能供编码代理驱动
+- 四阶段审批门工作流与 EARS 验收标准（100% 可追溯覆盖）
+- staleness 机制：规范或代码变更后标记不再成立的证明
+- walden release check 作为 CI 发布门，Strict 模式绑定提交
+- AI 技能经 Skills CLI 安装到 Claude Code/Codex/Copilot/OpenCode
 
 ## 适用场景
 
-- 在 CI 中对声明范围做发布前门禁检查
-- 用编码代理起草 EARS 需求并逐任务执行验证证明
-- 长期仓库中对既有规格做棕地采纳与契约整合
+- 功能开发从需求到发布走规范化审批流程
+- CI 中阻止规范与代码不一致的功能发布
+- 存量仓库用 walden adopt 检查并补跑既有规范的证明
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:软件开发工具/需求工程
 
 ## 证据(README 行号)
 
+> L8: Walden proves that your code meets its spec, and shows what is no longer proven when either one changes. It is an op
 > L31: Most teams run Walden through a coding agent. The AI skill handles the non-deterministic half — asking clarifying q
-> L173: Prefer to drive the CLI directly? The Quickstart walks one real feature from `walden repo init` to a releasable ve
+> L163: |The skill authors|The CLI enforces|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `69b1591e4526` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `15161f0f0a83` · [字段定义](../../DATASET.md)*

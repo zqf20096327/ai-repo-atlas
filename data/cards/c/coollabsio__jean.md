@@ -1,10 +1,10 @@
 # coollabsio/jean
 
-⭐ 1,486 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/coollabsio/jean) · [官网](https://jean.build) · 组织维护
+⭐ 1,486 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/coollabsio/jean) · [官网](https://jean.build) · 个人维护
 
-**为 AI 编程 agent 提供并行开发环境：worktree 隔离+集成工作流**
+**AI agent 的开发环境：多 CLI 并行各占 git worktree**
 
-Jean 是一个 AI agent 工作区应用：每个任务分配独立 git worktree，支持并行运行多个 agent 会话，并整合 git 操作、diff 评审、终端、GitHub/Linear/Sentry 集成于同一界面。可作桌面应用（macOS/Windows/Linux）或 Linux 无头服务器运行，桌面端可同时管理本地与远程项目。使用用户自有的各 CLI 安装与订阅，不提供模型托管；桌面依赖系统 webview，服务器版提供 Web Access 与 token 认证。
+Jean 将多个 agent CLI（Claude Code、Codex、Cursor、OpenCode 等）整合进统一工作区：每个任务分配独立 git worktree，agent 可并行运行，git 操作、代码评审、终端与 GitHub/Linear/Sentry 集成在同一流程内完成。它复用用户已安装的 CLI 与订阅，在用户自控的机器上运行。提供 macOS/Windows/Linux 桌面应用、无头 Linux 服务器模式、浏览器/手机 Web 访问与 iOS 应用；Linux 需 WebKitGTK 4.1，Windows 需 WebView2 Runtime。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Jean 是一个 AI agent 工作区应用：每个任务分配独立 git worktree�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Jean 是一个 AI agent 工作区应用：每个任务分配独立 git worktree�
 
 ## 能力要点
 
-- 每个任务独立 git worktree，多 agent 并行会话与 recap
-- 支持 Claude/Codex/Cursor/OpenCode 等 10 种 AI CLI 后端，含模型选择与 MCP 支持
-- GitHub/Linear/Sentry/CodeRabbit 集成，可从 issue/PR 启动会话
-- 桌面应用、无头服务器（含 systemd 安装脚本与 Docker 镜像）、手机浏览器访问三种形态
+- 多个 AI agent 并行运行，各占独立 git worktree
+- Magic commands：代码评审、commit 信息、PR、冲突解决、issue 调查
+- 桌面应用 + 无头 Linux 服务器 + 浏览器/手机 Web 访问 + iOS 应用
+- GitHub、Linear、Sentry、CodeRabbit 集成
 
 ## 适用场景
 
-- 同时让多个 AI agent 在不同 worktree 并行改代码
-- 从 GitHub issue 自动建 worktree 出计划并执行
-- 在自有服务器上远程管理 AI 编码会话并从手机查看
+- 同时开多个 agent 会话并行处理不同任务
+- 从一个 GitHub issue/PR 或 Linear/Sentry 条目发起 agent 会话
+- 在自有 Linux 服务器上跑 agent，从手机或浏览器远程访问
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: A dev environment for AI agents. Run Claude, Codex, Cursor, OpenCode, Pi, Command Code, Grok, Kimi Code, Antigravity
-> L11: Jean is an opinionated AI agent workspace. It has strong opinions about how AI-assisted development should work: ev
-> L39: - **AI Backends** - Claude, Codex, Cursor, OpenCode, Pi, Command Code, Grok, Kimi Code, Antigravity (beta), and Mus
+> L5: A dev environment for AI agents. Run Claude, Codex, Cursor, OpenCode, Pi, Command Code, Grok, Kimi Code, and more in
+> L11: Jean is an opinionated AI agent workspace: every task gets its own git worktree, agents run in parallel, and git, r
+> L33: - Run many AI agents in parallel, each in its own git worktree
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `e6831aa7ea87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a64735d968a6` · [字段定义](../../DATASET.md)*

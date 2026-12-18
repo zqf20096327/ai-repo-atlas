@@ -2,9 +2,9 @@
 
 ⭐ 232 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/LinearBoost/linearboost-classifier) · 个人维护
 
-**给需要快速分类建模的用户提供基于 SEFR 的 boosting 分类器**
+**基于 SEFR 线性分类器的快速 boosting 分类 Python 库**
 
-以 scikit-learn 估计器形式提供的 Python 包：LinearBoostClassifier 在线性分类器 SEFR 上做 boosting，支持梯度提升（log-loss）与 AdaBoost 式样本重加权（SAMME/SAMME.R）两种模式，可选线性、多项式、RBF、sigmoid 核，并通过 RFF/Nyström 核近似将训练降到线性时间。另含 SEFRBoostClassifier/Regressor（树节点用 SEFR 超平面分裂的 oblique GBDT）。支持 class_weight、自定义损失、subsampling/shrinkage、早停（含 OOB 评估）。需注意 SEFR 要求非负特征，SEFRBoost 官方建议配 MinMaxScaler。
+提供 LinearBoostClassifier 与 SEFRBoost（含 SEFRBoostRegressor）两个 scikit-learn 风格的估计器：以快速线性分类器 SEFR 为基学习器，通过 log-loss 梯度提升或 AdaBoost 式（SAMME/SAMME.R）样本重加权序列训练，可选核特征（RBF/多项式）与 RFF/Nyström 核近似。支持 class_weight、自定义损失、子采样、shrinkage、早停（验证集或 OOB）。通过 PyPI 分发，提供 Jupyter 演示 notebook 与 Optuna 调参示例；v0.2.0 前版本存在已修复的安全问题。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 基于 SEFR 线性分类器的 gradient/AdaBoost 双模式 boosting
-- RFF 与 Nyström 核近似支持线性时间训练
-- 完全遵循 scikit-learn API，可进 pipeline 与网格搜索
-- SEFRBoost 提供树节点 SEFR 超平面分裂的分类与回归
+- 梯度提升与 AdaBoost（SAMME/SAMME.R）两种提升方式可选
+- RFF/Nyström 核近似将核方法映射到低维特征空间
+- 支持 class_weight、F1 优化、子采样与早停（含 OOB）
+- SEFRBoost 提供树节点 SEFR 斜超平面分裂，含特征筛选参数
 
 ## 适用场景
 
-- 在表格数据上快速训练分类模型
-- 处理类别不平衡的二分类任务
-- 需要自定义损失函数的优化目标建模
+- 在中小规模表格数据上做二分类/回归建模
+- 在 scikit-learn Pipeline 中替换现有分类器进行交叉验证实验
+- 类别不平衡数据需要 F1 优先的模型训练
+- 非线性核分类但希望避免 O(n²) 核矩阵内存开销
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L27: LinearBoost is a boosting classifier built on the linear classifier SEFR: it trains SEFR classifiers in sequence, b
-> L227: - Both SEFR and LinearBoostClassifier classes are refactored to fully adhere to Scikit-learn's conventions and API
+> L117: from linearboost import SEFRBoostClassifier, SEFRBoostRegressor
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `18e8d71701a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `71924e692d03` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 221 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**给 AI agent 记忆投毒提供运行时防护的安全库**
+**为 AI agent 记忆提供运行时防投毒防护的安全库**
 
-OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）的参考实现：位于 agent 与其记忆存储之间，通过检测器流水线与 YAML 声明式策略筛查每次记忆写入，动作支持 allow/redact/quarantine/block；内置提示注入、敏感数据泄漏、受保护键篡改、尺寸异常与自我强化循环检测，SHA-256 基线校验完整性，每次决策输出结构化 SecurityEvent 供取证与回滚。以 Python 库形式发布，pip 安装，本地运行无需 API key 与网络调用，提供 LangChain/OpenAI Agents/AutoGen/mem0/CrewAI 集成示例及独立基准 amg-bench。
+OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）的参考实现：位于 agent 与记忆存储之间，通过检测器管线与声明式 YAML 策略筛查每次记忆写入操作，输出 allow/redact/quarantine/block 四种动作。内置提示注入、敏感数据泄漏、受保护键篡改、尺寸异常与自我强化循环检测，SHA-256 基线校验完整性，每次决策生成结构化 SecurityEvent 供 SIEM 关联。无需 API key、无外部调用、本地运行，中位延迟 62 µs。提供 LangChain 中间件与 OpenAI Agents/AutoGen/mem0/CrewAI 集成示例，附带 amg-bench 基准工具。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）的参考实
 
 ## 能力要点
 
-- 运行时拦截记忆投毒，含上下文重置后仍存活的攻击
-- YAML 策略映射四种处置动作：allow/redact/quarantine/block
-- 内置检测器覆盖提示注入、PII 泄漏、受保护键篡改、自我强化循环
-- 附 AMSB 基准（amg-bench）可对任意记忆系统打分评级
+- 运行时拦截记忆投毒，包括上下文重置后仍存活的延迟激活攻击
+- 声明式 YAML 策略映射到 allow/redact/quarantine/block 动作
+- source_class 来源追溯与 OpenTelemetry 导出、快照回滚
+- 框架无关的 MemoryStore 协议与三方法适配器基准（amg-bench）
 
 ## 适用场景
 
-- 给生产环境的 agent 记忆层加装投毒防护中间件
-- 按 NIST AI RMF / EU AI Act 做合规映射时落地记忆安全控制
-- 用 amg-bench 给自家记忆系统做韧性评级
-- SIEM 中按 source_class 来源分级做安全事件关联
+- 给持久化记忆的 agent 加一层记忆写入防护
+- 按团队策略保护 system/identity 等受保护键不被覆盖
+- 用 amg-bench 给自有记忆系统打弹性评分
+- 满足 NIST AI RMF / EU AI Act 相关控制映射要求
 
 ## 场景标签
 
-`Agent 记忆` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d3f32bd6e0b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9f0f599a30a4` · [字段定义](../../DATASET.md)*

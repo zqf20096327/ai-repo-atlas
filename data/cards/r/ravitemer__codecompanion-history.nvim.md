@@ -2,9 +2,9 @@
 
 ⭐ 192 · Lua · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ravitemer/codecompanion-history.nvim) · 个人维护
 
-**codecompanion.nvim 的会话历史管理扩展：保存、浏览、恢复 AI 聊天**
+**Neovim 开发者的 codecompanion.nvim 聊天历史保存/浏览/恢复扩展**
 
-Neovim Lua 插件，作为 codecompanion.nvim 的扩展运行：自动或手动保存聊天会话，保存并恢复完整上下文（消息历史、系统提示词、LLM 适配器与设置、工具 schema 与输出、引用等），提供历史浏览器与摘要系统（手动 gcs 生成、gbs 浏览），支持按项目过滤、聊天复制与可选过期清理。可选安装 VectorCode CLI 后提供 @memory 工具，对摘要建索引供 LLM 检索过往对话。标题与摘要生成复用聊天当前的适配器和模型，README 提示可配置更便宜的模型。通过 lazy.nvim 安装并加入 CodeCompanion 配置的 extensions 段。
+为 codecompanion.nvim（v20+）提供历史与会话管理的扩展插件：将 AI 聊天无损持久化为本地 JSON（原子写入），支持 telescope/snacks/fzf-lua/mini.pick 等 5 种选择器浏览、批量删除、重命名、去重，可按项目目录过滤与存储；通过后台 LLM 请求自动生成聊天标题与跨聊天摘要，可选接入 VectorCode 做语义检索与长期记忆；对 ACP 适配器（Codex、Gemini CLI、Claude Code 等）持久化 session_id 以恢复会话。要求 Neovim >= 0.12.0 且已安装 codecompanion.nvim >= 20。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Neovim Lua 插件，作为 codecompanion.nvim 的扩展运行：自动或手动�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 保存/恢复完整聊天状态：消息、系统提示词、适配器设置、工具 schema 与输出、引用
-- 摘要系统：分块摘要生成、摘要浏览器、可插入当前聊天
-- 可选 VectorCode 集成的 @memory 工具，支持向量检索过往聊天摘要
-- 标题自动生成与按 N 条提示刷新（可限制刷新次数）
+- 无损 v20 持久化：消息、工具输出、适配器/模型、token、cwd 与 ACP session_id
+- 5 种选择器带 mtime 校验的 LRU 预览缓存，选择器内完成增删改
+- 后台 LLM 自动生成标题与跨聊天摘要，支持多 HTTP 适配器
+- 纯 vim.uv 原子文件写入，无需 plenary.nvim
 
 ## 适用场景
 
-- 在 Neovim 中保存并恢复与 AI 的编程对话会话
-- 跨项目浏览、检索过往 AI 聊天与摘要
-- 让新聊天引用以往对话摘要中的上下文
+- 在 Neovim 里保存并按项目检索 AI 编程聊天记录
+- 多轮会话关闭后恢复上下文继续对话
+- 为历史聊天生成摘要并做语义搜索
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Neovim Lua 插件，作为 codecompanion.nvim 的扩展运行：自动或手动�
 
 ## 证据(README 行号)
 
-> L9: A history management extension for codecompanion.nvim that enables saving, browsing and restoring chat sessions.
-> L64: > [!NOTE]
-> L70: - codecompanion.nvim
+> L9: A full-featured history, session management, and long-term memory extension for codecompanion.nvim (`v20+`).
+> L24: - **Lossless v20 Persistence:** Atomic `0600` temp+rename writes via `vim.uv`, preserving messages (including PDFs,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `7a8c18c5d91c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8553eeebb51f` · [字段定义](../../DATASET.md)*

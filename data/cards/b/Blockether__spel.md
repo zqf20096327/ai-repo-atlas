@@ -2,9 +2,9 @@
 
 ⭐ 76 · Clojure · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Blockether/spel) · [官网](https://blockether.github.io/spel/) · 组织维护
 
-**终端控制浏览器的单二进制 CLI，基于 Playwright Java 的 Clojure 封装**
+**终端浏览器自动化 CLI：命令行控制真实浏览器与 E2E 测试**
 
-spel 是一个命令行工具，可在终端打开页面、点击、填表、截图、抓取内容并运行 E2E 测试，底层封装 Playwright Java 并以 Clojure 提供。后台守护进程保持浏览器会话在多条命令间持续；页面以结构化无障碍快照呈现并按编号引用元素；支持录制会话生成 Clojure 测试、Allure 报告与网络流量检查。发布为约 71 MB 单文件原生二进制（macOS/Linux，通过 GitHub Releases 下载），同时以 Clojure 库形式发布到 Clojars；二进制未经 Apple 签名，macOS 需移除隔离属性。
+基于 Playwright Java 的 Clojure 封装，以单个自包含二进制（约 71MB）提供，无需 Node.js 与 npm 依赖。通过 shell 命令打开页面、点击、填表、截图、读取内容并生成 Markdown；后台守护进程保持浏览器会话跨命令持久化；提供带编号引用的可访问性快照、会话录制转 Clojure 测试生成、Allure 报告含网络检查、API 测试与多会话并行，支持 Chromium/Firefox/WebKit 三引擎及 iOS Appium 控制。亦作为 Clojure 库发布于 Clojars。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ spel 是一个命令行工具，可在终端打开页面、点击、填表、截
 
 ## 能力要点
 
-- 单文件二进制，无需 Node.js 与 node_modules
-- 后台守护进程维持持久浏览器会话，多会话可并行
-- 无障碍快照按编号引用元素，支持录制会话自动生成 Clojure 测试
-- 支持 Chromium/Firefox/WebKit 三引擎、Allure 报告与 API 流量断言
+- 单二进制免 Node.js 环境，后台守护进程保持浏览器会话持久
+- 可访问性快照按编号引用元素，避免脆弱 CSS 选择器
+- 录制浏览器会话自动生成 Clojure E2E 测试与 Allure 报告
+- 内置 API 测试：拦截并检查 HTTP 流量
 
 ## 适用场景
 
-- 在终端或脚本中自动化浏览器操作与页面抓取
-- 编写并运行 E2E 测试并在 CI 中以 headless 模式出报告
-- 从命令行访问企业代理（Zscaler 等）环境下的浏览器安装
-- 自动化 iOS 模拟器上的应用或可检视的 WKWebView
+- 从终端或脚本自动化浏览器操作与页面抓取
+- 生成并在 CI 中以 headless 模式运行 E2E 测试
+- 为 AI agent 提供浏览器控制命令行工具
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ spel 是一个命令行工具，可在终端打开页面、点击、填表、截
 
 ## 证据(README 行号)
 
-> L3:  spel - A command-line tool that lets you control a browser from the terminal.
 > L26: **spel is a command-line tool that controls a real browser.** You type commands in your terminal, and spel opens pa
+> L39: - **No Node.js, no `node_modules`, no 100 MB binary downloads.** spel is a single self-contained binary (~71 MB). I
 > L67: spel wraps Playwright Java with idiomatic Clojure: maps for options, anomaly maps for errors, `with-*` macros for l
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2a69cccdd313` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `e2c9c48ddeda` · [字段定义](../../DATASET.md)*

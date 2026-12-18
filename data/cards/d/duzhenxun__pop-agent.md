@@ -2,9 +2,9 @@
 
 ⭐ 168 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
 
-**给本地编码 Agent 提供网页工作台的 UI，可旁观推理并中途插话**
+**为本地编码 Agent 提供网页 UI：查看推理流、中途纠正、管理模型与工具**
 
-PopAgent 是一个面向已安装编码 Agent 引擎的本地 Web 前端：左侧会话列表、中间流式展示思考块、工具调用、改动文件与 token/成本，用户可在回合中途插话纠正；会话直接读取引擎自身的 JSONL/线程文件，无数据库、无账号。支持 pi、Codex、Claude Code、OpenCode、DeepSeek Harness 等引擎，各自走原生循环；提供多引擎交叉审校、回合级 fork/跨引擎切换、12 种画布视图、免费中继远程访问、会话分享、语音、定时任务、桌面控制与手机推送。macOS 提供 .dmg，命令行经 npm 全局安装。
+一个本地优先的 Web 前端，为已安装的编码 Agent 引擎（pi、Codex、Claude Code、OpenCode、DSH 等 13 个引擎）提供可视化界面：展示思考块、工具调用、变更文件、token 与成本，支持回合中途插入纠正。会话沿用引擎自身的 JSONL/threads 文件，无数据库、无账号。以 npm 包与 macOS 安装包分发，监听 127.0.0.1:9090，内置免费公共中继实现远程访问，能力以引擎实际支持为准（能力矩阵）。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ PopAgent 是一个面向已安装编码 Agent 引擎的本地 Web 前端：左�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 流式展示思考块/工具调用/成本，并支持回合中途插话
-- 多引擎并行只读审校与 PK（@codex @claude 等）
-- 回合级 fork、cherry-pick 与跨引擎交接
-- 免费公共中继实现无公网 IP 的远程 HTTPS 访问
+- 原生接入 13 个引擎，跨引擎 @委派、并行只读审计与多引擎 PK
+- 常驻 Bots 与多 Bot 群聊（4 种派发模式、5 条防循环护栏）
+- 会话即引擎自有文件，无数据库、无账号
+- 12 种布局的无限画布与 Commander 模式指挥室
 
 ## 适用场景
 
-- 在网页里实时旁观编码 Agent 的推理与文件改动并随时纠正
-- 让两个引擎对同一问题并行作答并比对结论
-- 在手机上远程查看和操控本机 Agent 会话
-- 把 Agent 会话以链接或离线 HTML 分享给他人
+- 在浏览器里观察编码 Agent 的推理与工具调用过程
+- 回合进行中插入纠正而不打断任务
+- 多引擎交叉验证同一问题的回答
+- 手机上远程查看与控制本机 Agent 会话
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ PopAgent 是一个面向已安装编码 Agent 引擎的本地 Web 前端：左�
 ## 证据(README 行号)
 
 > L19: **What it is**: a front end that lays an agent's *process* open — thinking blocks, tool calls, changed files, token
-> L122: |**pi** (default)|native SDK|full plugin / skill ecosystem, lazy tool loading, approval gate, subagents, **native 
+> L21: **What it isn't**: not another agent engine, and not a SaaS that moves your sessions to the cloud. It doesn't rewri
+> L25: |01|**No database**|Sessions are the engine's own JSONL / threads. The web UI reads them, renames them, deletes the
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `860a7b452dc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8d88ca74ffdf` · [字段定义](../../DATASET.md)*

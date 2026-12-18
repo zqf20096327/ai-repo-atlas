@@ -2,15 +2,15 @@
 
 ⭐ 167 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/meshy-dev/meshy-3d-agent) · 组织维护
 
-**让 AI agent 驱动 Meshy CLI 生成 3D 资产与准备 3D 打印的技能包**
+**为 agent 提供 Meshy 3D 生成与 3D 打印技能集**
 
-为 Claude Code、Codex、Cursor、OpenClaw、Hermes Agent 等宿主提供的 agent 技能集，包含 meshy-3d-generation 与 meshy-3d-printing 两个工作流，以指令与参考文档形式驱动 Meshy CLI 1.x 与 Meshy v2 API，本体不含运行时脚本。覆盖文本/图像转 3D、纹理、重拓扑、骨骼绑定动画，以及白模、多色 3MF、模型修复与切片器对接。需要付费 Meshy 计划（Pro 及以上），生成消耗 Meshy 积分；本地打印预处理无需账号。
+驱动 Meshy CLI（npm 安装的原生二进制）与 Meshy v2 API 的一组 agent 技能（SKILL.md 指令与参考，不含运行时脚本），覆盖两个工作流：3D 生成（文本/图像/2D/动作输入、贴图、重网格、UV、绑定与动画、格式转换）与 3D 打印（白模、多色 3MF、分析修复、切片器准备）。会话中若存在 Meshy 托管 MCP 服务器工具则优先调用。要求付费 Meshy 计划，生成消耗 credits；本地打印处理无需账号。提供 Claude Code/Cursor/Codex 等主机安装方式与浏览器 OAuth 登录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 两个 SKILL.md 工作流：3D 生成与 3D 打印准备
-- 浏览器 OAuth 登录，无 API key（Creative Lab 打印品除外）
-- 支持 Claude Code/Cursor/Codex 目录安装与 Cursor 插件形式
-- 写盘限定在工作区边界内，不覆盖已有文件
+- 两个技能工作流：3D 生成与 3D 打印准备，基于 Meshy CLI 与 v2 API
+- 支持托管 MCP 服务器与 CLI 的自动分工（SKILL.md 内 How to run it 规则）
+- 浏览器 OAuth 登录，凭据加密存储，技能不读取或打印令牌
+- 仓库兼作 Cursor 插件，含内嵌预览规则
 
 ## 适用场景
 
-- 用自然语言让 agent 把照片转成带纹理的 GLB 模型
-- 准备可打印的多色 3MF 并调用切片器
-- 批量生成 LOD、格式转换与尺寸调整
+- 通过 Claude Code 等对话把照片转成带贴图的 GLB 模型
+- 为 3D 打印准备白模或多色 3MF 并接入切片器
+- 在 agent 会话中查询余额、估算 credits 并在预算内执行生成任务
 
 ## 场景标签
 
- · 领域:3D 内容生成/agent 技能
+ · 领域:3D 生成/AI agent 技能
 
 ## 证据(README 行号)
 
 > L3: Meshy skills for creating digital assets and preparing 3D prints. The skills drive
-> L6: and reading what it prints. They are instructions and references only — no bundled runtime scripts.
-> L74: |meshy-3d-generation|Text/image/2D/motion, textures, remesh, conversion, sizing, UV, rigging and animation|
+> L4: **Meshy CLI 1.x** (1.1.1 or later, `meshy`), a native binary installed with npm, and the Meshy v2
+> L20: Paste this into Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, Meta Muse or another agent:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `536ccf86afb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `7879323432db` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · [官网](https://www.npmjs.com/package/clinicaltrialsgov-mcp-server) · 个人维护
 
-**供 MCP 客户端检索 ClinicalTrials.gov 并做患者入组匹配的服务器**
+**面向 MCP 客户端的 ClinicalTrials.gov 试验检索与患者匹配服务器**
 
-封装 ClinicalTrials.gov（美国国家医学图书馆试验注册库，60 万+ 研究）的 MCP 服务器，提供 7 个工具：全文与字段级检索、按 NCT ID 读取完整方案记录、查询计数、字段值/字段定义发现、读取已发布结果（结局、不良事件、参与者流向、基线），以及按年龄/性别/条件/地理位置匹配正在招募的试验。无需 API key，支持 STDIO 与 Streamable HTTP 两种传输，提供 npm 包与 Docker 镜像，并附公共托管端点。
+以 MCP 协议封装 ClinicalTrials.gov 注册库的服务器：提供 7 个工具（研究检索、按 NCT ID 取完整记录、计数、字段值/定义发现、已发布结果获取、患者资格匹配）、1 个资源、1 个提示模板与 1 个技能文件。支持 STDIO 与 Streamable HTTP 两种传输，提供公共托管端点，无需 API key。分页、字段选择与结果分段均有大小上限与截断披露机制，错误以类型化错误码返回。通过 npm 包、Docker 镜像或源码分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 个 MCP 工具覆盖检索、记录读取、结果获取与患者匹配
-- 无需 API key，支持 STDIO 与 Streamable HTTP 传输
-- 提供 1 个资源、1 个 prompt 与 1 个查询语法 skill
-- 提供公共托管服务器端点
+- 7 个 MCP 工具覆盖检索、记录获取、计数、字段发现、结果与患者匹配
+- 患者按年龄/性别/条件/地理位置（含距离半径）匹配招募中的试验
+- 支持 STDIO 与 Streamable HTTP 传输，并提供公共托管端点
+- 分页、结果分段与字段裁剪带截断披露与类型化错误码
 
 ## 适用场景
 
-- 让支持 MCP 的客户端直接检索临床试验数据
-- 按患者人口学与条件信息筛选候选招募试验
-- 开展临床试验领域的数据驱动分析（含引导 prompt）
+- 让 Claude Desktop、Codex、Copilot 等 MCP 客户端检索临床试验数据
+- 按患者画像查找正在招募的候选试验及站点联系方式
+- 分析某治疗领域的试验格局与已发布结果
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L2:  Search ClinicalTrials.gov trials, retrieve study details and results, and match patients to candidate trials via MC
-> L3:  7 Tools • 1 Resource • 1 Prompt • 1 Skill
 > L15: Search 600K+ studies on ClinicalTrials.gov, the US National Library of Medicine's trial registry. Fetch full study 
+> L11: **Public Hosted Server:** https://clinicaltrials.caseyjhand.com/mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `68bf52353bb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9b4d1b1653ea` · [字段定义](../../DATASET.md)*

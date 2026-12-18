@@ -2,9 +2,9 @@
 
 ⭐ 102 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/ItsJazii/pane) · [官网](https://trypane.xyz) · 个人维护 · 中文 README
 
-**把 24 个 AI 订阅用量聚合到 Windows 托盘的追踪器**
+**Windows 托盘聚合各 AI 订阅用量与限额的追踪器**
 
-OpenUsage 的 Windows 移植版，用 Tauri v2（Rust 核心 + TypeScript UI）实现的系统托盘应用。它读取本机已有的 CLI 登录凭据文件（如 Claude Code、Codex CLI 的 token 文件）或用户粘贴的 API key，定期调用各家厂商的用量 API，展示会话余量、周窗口重置、额度余额与消耗节奏投影，并扫描本地请求日志按实时模型价格折算今日/30 天花费。数据全部本地处理，无账号；自动更新带签名校验。安装提供 winget、PowerShell 脚本、.exe 安装包与源码构建（Node.js 20+、Rust、VS C++ Build Tools）。
+OpenUsage 的 Windows 移植版，以 Tauri v2（Rust 核心 + TypeScript UI）实现的系统托盘应用。读取本机已有 CLI/编辑器的登录凭证文件或用户粘贴的 API key，定期调用各厂商自身的 usage API，展示会话余量、周窗口、余额与重置时间；扫描本地请求日志按实时模型单价计算花费，并按消耗速率给出用尽前的 pace 预警与 Windows 通知。数据全部留在本地，无账号，仅上报匿名更新检查与每日统计。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ OpenUsage 的 Windows 移植版，用 Tauri v2（Rust 核心 + TypeScript UI）�
 
 ## 能力要点
 
-- 读取本机 CLI 凭据文件自动发现已登录的 AI 工具账户，支持多账户分卡
-- 定期调用各厂商官方用量端点，带重置窗口消耗速率投影与 Windows 通知
-- 扫描本地请求日志并按实时价格表（LiteLLM / models.dev / OpenRouter 等）折算美元/token 花费
-- 提供英文/中文/俄文界面与签名自动更新
+- 支持 24 个 provider 的凭证发现与用量 API 接入，多账号各自成卡
+- 扫描本地 CLI 日志，按每日刷新的模型价格表计算 Today/30 天花费
+- 基于重置窗口的 pace 投影与 amber/red 状态条、一次性 Windows 通知
+- Claude 与 Codex 支持银行化重置额度的一键领取
 
 ## 适用场景
 
-- 同时订阅多个 AI 编码工具时统一查看剩余额度与重置时间
-- 追踪各模型今日/30 天的 token 与美元消耗
-- 在额度耗尽前收到节奏告警，避免任务中断
+- 同时订阅多个 AI 编码工具时在一个托盘查看各自余量与重置时间
+- 在额度用尽前收到 pace 预警，避免任务中途撞墙
+- 按模型查看今天/30 天的本地请求花费与 token 量
 
 ## 场景标签
 
- · 领域:开发者工具/AI 用量管理
+ · 领域:开发者工具/AI 用量监控
 
 ## 证据(README 行号)
 
-> L5: **Pane tracker: all your AI plans and subscriptions in one Windows tray.**
 > L11: Pane is the OpenUsage port for Windows: a free
+> L100: Pane is a small Tauri v2 app: a Rust core doing the data work, a vanilla
 > L112: **2. Asking the vendors.** Every few minutes, each provider's token is sent
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ce014bff274b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8d1a65ca8aed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 184 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://www.npmjs.com/package/agy-byom) · 个人维护 · 中文 README
 
-**把自有模型/订阅接入 Google Antigravity 的本地网关插件**
+**为 Google Antigravity 接入自有模型与订阅的本地网关插件**
 
-agy-byom 以官方 sidecar 插件方式为 Google Antigravity（App/IDE/CLI）提供本地网关，运行在 127.0.0.1:24180，将用户的 API key 或订阅（ChatGPT 多账号池、Kiro、Anthropic、OpenAI/Anthropic 兼容端点）以及本地运行时引入模型选择器、Orchestrator 与 /swarm。不修改 Antigravity 应用文件，不读取 Google OAuth token；提供 verify/fix/report 自检链路、BYOM Studio 配置界面，并可解锁免费档位的 Orchestrator（默认关闭）。支持 Linux/macOS/Windows。
+以官方 sidecar 插件方式运行的本地网关，将用户的 API key 或订阅接入 Antigravity App/IDE/CLI 的模型选择器：支持 ChatGPT 订阅多账号池、Kiro、Anthropic 及任意 OpenAI/Anthropic 兼容端点（托管或本地）。不修改 Antigravity 应用文件，全部监听 127.0.0.1:24180，安装经 SHA-256 校验，可随应用更新存活。另可将自有模型接入 Orchestrator 与 /swarm（默认关闭），并提供 verify/fix/doctor 等诊断命令。前置条件是已安装并登录 Google Antigravity。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ agy-byom 以官方 sidecar 插件方式为 Google Antigravity（App/IDE/CLI）�
 
 ## 能力要点
 
-- 本地网关接入 OpenAI/Anthropic 兼容 API、ChatGPT 订阅多账号池与本地运行时
-- 不 patch 应用文件、仅监听 127.0.0.1:24180，随 Antigravity 更新保持可用
-- verify/doctor/fix/report 全链路自检与修复
-- 可用自有模型解锁 Orchestrator 与 /swarm（默认关闭）
+- 本地网关接入 OpenAI/Anthropic 兼容 API 与 ChatGPT 订阅多账号池
+- 不 patch 应用文件，通过 shell hook + 官方 sidecar 插件集成，随更新存活
+- 一条命令安装（npx/curl/PowerShell），SHA-256 校验，支持 verify/fix/doctor 诊断
+- 可将自有模型接入 Orchestrator 与 /swarm，默认关闭
 
 ## 适用场景
 
-- 在 Antigravity 模型选择器中使用自己的 API key 或 ChatGPT 订阅
-- 让 Orchestrator//swarm 跑在自有模型上而不占 Google 配额
-- 接入 Ollama 等本地模型到 Antigravity
+- 在 Antigravity 模型选择器中使用自己的 API key 或本地运行时模型
+- 让 ChatGPT 订阅账号在 Antigravity 中可用并查看各账号配额
+- 免费账户层级下用自有模型运行 Orchestrator 与 /swarm 工作流
 
 ## 场景标签
 
@@ -37,6 +37,7 @@ agy-byom 以官方 sidecar 插件方式为 Google Antigravity（App/IDE/CLI）�
 
 ## 证据(README 行号)
 
+> L5:  Bring your own model to Google Antigravity.
 > L57: **agy-byom is a plugin for Antigravity**, used the official way as a sidecar plugin. It runs a local gateway that b
 > L71: |**Unlock Orchestrator and `/swarm`, even on free tiers**|Adds an Orchestrator backed by your own models, so Orches
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a4936740268e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ac0847cb41c3` · [字段定义](../../DATASET.md)*

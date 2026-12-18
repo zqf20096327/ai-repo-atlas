@@ -2,9 +2,9 @@
 
 ⭐ 72 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
 
-**以代码方式管理 Anthropic 组织与 Claude Managed Agents 资源的 Terraform Provider**
+**用 Terraform 以代码方式管理 Anthropic 组织与 Claude 资源**
 
-Anthropic 官方发布的 Terraform Provider（公开 beta），用于将 Anthropic 组织及 Claude Managed Agents 资源以基础设施即代码方式管理。通过 terraform init 从 Terraform Registry 安装，源地址为 anthropics/anthropic；运行需设置 ANTHROPIC_API_KEY（Admin API key），要求 Terraform 1.0+（写只读密钥需 1.11+）。examples 目录提供完整配置示例，文档在 platform.claude.com 与 Terraform Registry。项目处于 beta 阶段，README 提示后续可能存在破坏性变更。
+Anthropic 官方 Terraform provider，处于公开 beta 阶段，用于将 Anthropic 组织与 Claude Managed Agents 资源以基础设施即代码方式管理。通过 Terraform Registry 分发，配置中指定 source = "anthropics/anthropic" 后由 terraform init 安装；使用时需设置 ANTHROPIC_API_KEY（Admin API key），examples 目录提供完整配置示例。要求 Terraform 1.0 及以上（write-only secrets 需 1.11+）。README 提示 beta 期间可能存在破坏性变更。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Anthropic 官方发布的 Terraform Provider（公开 beta），用于将 Anthro
 
 ## 能力要点
 
+- 通过 Terraform Registry 分发，terraform init 自动安装
 - 以代码方式管理 Anthropic 组织与 Claude Managed Agents 资源
-- 通过 Terraform Registry 分发（terraform init 自动安装）
 - examples 目录提供完整配置示例
-- 支持 write-only secrets（需 Terraform 1.11+）
+- 要求 Terraform 1.0+，write-only secrets 需 1.11+
 
 ## 适用场景
 
-- 用 Terraform 管理团队的 Anthropic 组织资源配置
-- 将 Claude Managed Agents 纳入基础设施即代码流程
-- 对组织资源变更做版本化与代码审查
+- 用 Terraform 声明式管理 Anthropic 组织资源
+- 在 IaC 流水线中纳入 Claude 资源的配置与变更
+- 团队统一管理 Claude Managed Agents 的配置
 
 ## 场景标签
 
- · 领域:开发运维/基础设施即代码
+ · 领域:开发工具/基础设施即代码
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9f5d2b21f383` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e9e2f52e9234` · [字段定义](../../DATASET.md)*

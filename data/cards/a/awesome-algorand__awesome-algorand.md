@@ -2,9 +2,9 @@
 
 ⭐ 217 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/awesome-algorand/awesome-algorand) · [官网](https://awesomealgo.com) · 组织维护
 
-**面向 Algorand 区块链开发者的资源策展清单**
+**面向 Algorand 开发者的区块链资源策展清单**
 
-收录 Algorand 生态的资源清单，按 AlgoKit 开发套件、后量子密码库、AI 与 agentic 基础设施、SDK、钱包、节点与索引器、DeFi 应用等分类组织。条目为链接列表并附一句话说明，含官方工具与社区项目；清单声明审计与协议信息仅供参考、非背书。本身不含代码或安装流程，仅供检索生态资源。
+围绕 Algorand 区块链的资源索引，按 AlgoKit 开发套件、后量子密码与安全、AI 与 Agentic 基础设施、开发工具、SDK、钱包与浏览器、基础设施与 DeFi 应用等章节组织条目。每条为名称加一句功能描述的链接列表，声明仅供信息参考、不构成背书；本身不提供安装步骤或运行代码，使用方式为按类别查阅生态资源。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 AlgoKit、编译器、SDK、测试与调试工具的 Algorand 开发资源分类
-- 包含 MCP server、Agent Skills、x402 支付工具等 AI/agentic 基础设施条目
-- 收录 Falcon-1024 后量子签名库的多语言绑定
-- 含钱包、浏览器扩展、DID 与 DeFi 协议等生态应用链接
+- 覆盖官方工具链 AlgoKit、SDK、测试与本地环境等开发资源
+- 设 AI & Agentic Infrastructure 章节，收录 MCP 服务器与 x402 支付工具
+- 收录后量子密码 Falcon 签名的多语言绑定库
+- 含钱包、浏览器、索引器与 DeFi 生态条目
 
 ## 适用场景
 
-- 为 Algorand 智能合约开发寻找 SDK 与测试工具
-- 查找 Algorand 上的 AI agent 与 MCP 相关项目
-- 了解 Algorand 生态钱包、索引器与 DeFi 协议的全貌
+- 查找 Algorand 官方 SDK 与开发工具链
+- 为 AI agent 接入 Algorand 寻找 MCP/x402 相关资源
+- 对比选择 Algorand 钱包与区块浏览器
+- 检索后量子密码库与智能合约安全参考
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome Algorand Awesome
 > L5: A curated list of production-grade Algorand tools, Post-Quantum security libraries, AlgoKit packages, AI & agentic i
-> L76: ## AI & Agentic Infrastructure
+> L79: > Protocols, MCP servers, Agent Skills, and x402 payment tooling built for autonomous AI agents operating on Algora
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eb7c6bfcf8df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b9684789c7d9` · [字段定义](../../DATASET.md)*

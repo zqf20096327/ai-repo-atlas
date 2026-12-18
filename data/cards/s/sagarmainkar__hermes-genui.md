@@ -2,9 +2,9 @@
 
 ⭐ 210 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sagarmainkar/hermes-genui) · 个人维护
 
-**Hermes Agent 的生成式 UI 插件：聊天中直接绘出图表/表格/计算器**
+**为 Hermes Agent 生成式 UI 的插件：聊天内绘制图表与交互组件**
 
-面向 Hermes Agent 的插件，在 Hermes Desktop 与 Webapp 的聊天回复中渲染交互式 UI 面板：图表、表格、日程计划、带实时图表的计算器、表单、可记住勾选状态的清单和分步讲解图。模型决定展示什么内容，插件决定呈现样式，支持浅色/深色主题与本地化数字格式。0.4 版引入可持续编辑的画板、全屏与 PNG/CSV/Markdown 导出、追问建议，并通过精简模型指南降低 token 消耗。需 Hermes Agent 0.22.5+，通过 hermes plugins install 安装；Telegram/CLI 场景自动回退为文本。
+Hermes Agent 的插件，让 Hermes Desktop 与 Webapp 的聊天回复中直接绘制图表、表格、逐日计划、照片墙、带实时图表的计算器、可记忆勾选状态的清单和分步讲解等交互面板；模型决定展示内容，插件统一渲染样式并适配明暗主题与本地数字格式。0.4 版支持面板就地修改、全屏、导出 PNG/CSV/Markdown、跟进建议；通过精简的模型指南降低 token 消耗以适配小型与本地模型。需 Hermes 0.22.5 及以上，Telegram/CLI 等环境回退为纯文本。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 聊天回复内渲染图表、表格、计划、计算器、表单等交互式 UI 块
-- 画板可就地更新，保留勾选/滑块等状态，支持全屏与 PNG/CSV/Markdown 导出
-- 精简版指南使小模型与本地模型渲染成功率提升（评估集 17→28/34）
-- 照片块默认无 key 可用（Wikimedia/Openverse），可选接 Unsplash/Pexels/Tavily
+- 聊天回复内绘制图表、表格、计划、计算器、表单、清单与讲解面板
+- 面板可就地更新、全屏展示，并导出为 PNG、CSV 与 Markdown
+- 精简模型指南使小型与本地模型渲染更可靠（评估中 Gemma 31B 好板率 17/34 提升到 28/34）
+- 支持 Hermes Desktop、Webapp（含手机浏览器），其他渠道回退文本
 
 ## 适用场景
 
-- 让 Hermes Agent 用图表和仪表盘回答行情、账单等数据问题
-- 在聊天中生成可交互的旅行计划、清单并持续修改
-- 把解释类问题（如 transformer 原理）呈现为分步图解
+- 让 Hermes agent 用交互图表回答行情对比类提问
+- 在聊天中生成并持续修改旅行计划或待办清单
+- 把个人邮件日历数据渲染成 Today 页与仪表盘
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: **Ask "How's the market?" and get a chart, not a paragraph.** Hermes GenUI lets your Hermes agent answer with
+> L1: Hermes GenUI: charts, tables, timelines, photos, calculators, forms and explainers drawn right in the chat
 > L35: The model decides **what** to show. The plugin decides **how** it looks, so every answer comes out in one
 > L71: hermes plugins install sagarmainkar/hermes-genui --enable   # add -p <profile> for a profile other than default
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `716fba01d574` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `688c872b2eed` · [字段定义](../../DATASET.md)*

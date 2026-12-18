@@ -1,10 +1,10 @@
 # JuiceBoxxGames/utsuwa
 
-⭐ 172 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/JuiceBoxxGames/utsuwa) · [官网](https://www.utsuwa.ai) · 组织维护
+⭐ 172 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/JuiceBoxxGames/utsuwa) · [官网](https://www.utsuwa.ai) · 个人维护
 
-**开源虚拟 AI 伴侣应用：3D VRM 形象陪你聊天、成长**
+**开源虚拟 AI 伴侣平台：3D VRM 形象+聊天+养成系统**
 
-自称 Grok Companion 的开源替代品：以 3D VRM 头像为载体的 AI 伴侣应用，提供聊天（流式输出、3D 气泡）、情绪表达、语音输入/输出、拍照模式、AR 展示、恋爱养成式关系系统（8 个关系阶段、多轴关系值、语义记忆）。数据经 IndexedDB 本地存储；支持 8 个 LLM 提供方（含 Ollama/LM Studio 本地模型）与 MCP 工具接入；可整体离线运行（本地 LLM+本地 STT+本地 TTS）。提供浏览器版与基于 Tauri 的 macOS/Windows/Linux 桌面版（beta，未签名），需 Node.js 22+ 环境。
+Utsuwa 是一个开源 AI 伴侣应用，以 3D VRM 虚拟形象呈现，用户可与之聊天、语音对话并伴随养成机制（ affection/trust 等多轴关系、8 个关系阶段、语义记忆）。技术栈为 SvelteKit，可选 Tauri 桌面端（macOS/Windows/Linux）。支持 8 个 LLM 提供商与本地模型，语音链路可全本地（Whisper STT+本地 TTS）；数据以 IndexedDB 存于本地。自带可选的日式恋爱模拟玩法（视觉小说事件、姿势库、AR 模式）。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 3D VRM 头像：触控反应、情绪表情、口型同步、AR/拍照模式
-- 支持 8 个 LLM 提供方，含 Ollama/LM Studio 本地模型发现与 OpenAI 兼容端点
-- 语音输入经本地 Whisper 服务器、Groq 或浏览器 Web Speech API；TTS 支持 ElevenLabs/OpenAI/Fish Audio/本地 OmniVoice
-- 恋爱养成系统：8 个关系阶段、多轴关系值、Transformers.js 本地语义记忆
+- 8 个 LLM 提供商支持及本地模型发现（Ollama/LM Studio）
+- 全本地运行选项：本地 LLM+本地 TTS+本地 Whisper STT
+- VRM 3D 形象：口型同步、触摸反应、情绪表情、AR 模式与照片模式
+- MCP 工具接入（Home Assistant、SearXNG 图片搜索等）
 
 ## 适用场景
 
-- 在本地设备上运行一个隐私优先的虚拟 AI 伴侣
-- 用 Ollama/LM Studio 本地模型跑通全离线的陪伴对话与语音
-- 通过 MCP 让伴侣调用 Home Assistant、网页搜索等外部工具
+- 想要一个可本地运行、数据不出设备的 AI 虚拟伴侣
+- 给 VRM 形象配聊天、语音和口型同步
+- 在聊天中加入 MCP 工具让伴侣查询图片或控制家居
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L41: **Utsuwa is an open-source AI companion with 3D VRM avatars.** A platform where you can have a virtual companion th
 > L66: - **LLM Integration**: Support for 8 LLM providers: OpenAI, Anthropic, Google, xAI, DeepSeek, Ollama, LM Studio, an
-> L82: - **Desktop App** *(beta)*: Native desktop app for macOS, Windows, and Linux with transparent overlay mode, so your
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `40bf7a4f785f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cbb20cb1e540` · [字段定义](../../DATASET.md)*

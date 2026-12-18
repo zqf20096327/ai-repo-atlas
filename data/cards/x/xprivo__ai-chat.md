@@ -2,9 +2,9 @@
 
 ⭐ 140 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/xprivo/ai-chat) · [官网](https://www.xprivo.com/) · 组织维护
 
-**可自托管的隐私优先 AI 聊天界面，自带 API key 即用**
+**自托管的隐私优先 AI 聊天与搜索界面**
 
-开源 AI 聊天界面，README 自称 ChatGPT/Perplexity 的替代品。数据存储在浏览器本地，无需账号；可接入任意 OpenAI 兼容 API 端点（本地或外部模型），也提供 xprivo.com 托管版（免费层带广告、PRO 付费无广告）。功能含流式对话、文件上传（PDF/CSV/Excel/DOC，上限 10MB）、工作区、AI 专家助手、网页搜索、多语言界面。自托管需 Node.js 18+，克隆仓库 npm 安装运行；React 18 + Vite + Tailwind 技术栈，AGPLv3 许可。外部端点可能遇 CORS 问题，需自建后端代理。
+开源的 AI 聊天界面与独立搜索引擎，自称可作为 ChatGPT、Perplexity 等的替代。核心机制：聊天默认存储在浏览器本地，跨设备同步采用端到端加密，Private Mode 提供基于机密计算远程证明的加密推理；支持接入任意 OpenAI 兼容 API 端点（自带 API key 或本地模型），提供工作区、可分享的 AI Experts、文件上传（PDF/CSV/Excel/Word，可选 OCR）、带来源引用的网页搜索等功能。技术栈为 React 18 + TypeScript + Vite，采用 AGPL-3.0-or-later 许可，同时提供托管版（免费额度+PRO 付费层）。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 数据全部本地存储于浏览器，无需账号
-- 接入任意 OpenAI 兼容 API 端点（本地或外部模型）
-- 文件上传讨论（PDF/CSV/Excel/DOC，默认 10MB 上限）与工作区组织
-- 支持自托管或使用 xprivo.com 托管版
+- 接入任意 OpenAI 兼容 API 端点，支持本地或外部模型
+- 浏览器端加密的多设备同步与机密计算上的加密推理（远程证明）
+- 文件处理（PDF/CSV/Excel/Word/图片）与 @mention 系统
+- 无账号要求，聊天默认本地存储，Private Mode 下提示词在浏览器内加密
 
 ## 适用场景
 
-- 用自己的 API key 进行私密 AI 对话，不在服务商处留存聊天记录
-- 自托管部署一个可自定义品牌的聊天界面给团队使用
-- 在同一界面中切换多个本地或外部模型
+- 自托管一个无账号、不上传聊天记录的 AI 对话界面
+- 用自有 API key 接入多家模型并按工作区组织对话
+- 团队共享加密文件夹与专用 AI 助手
+- 需要带来源引用的 AI 网页搜索
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: xPrivo is an open-source AI chat interface and an alternative to ChatGPT/Perplexity that prioritises privacy and con
-> L34: - **Privacy-First**: All data stored locally in your browser. No servers, no tracking
-> L45: - **Modern chat interface** with real-time streaming responses
+> L7: xPrivo is an open-source AI chat interface and an independent privacy-first search engine. Use it as a ChatGPT, Perp
+> L60: - **Provider agnostic**: Connect any OpenAI-compatible API endpoint.
+> L65: Whether you are a developer, researcher, team or privacy-conscious user, xPrivo gives you a clean, modern interface
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `0e60e389cc1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `32ee7c45d04a` · [字段定义](../../DATASET.md)*

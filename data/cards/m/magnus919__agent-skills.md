@@ -2,9 +2,9 @@
 
 ⭐ 236 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/magnus919/agent-skills) · 个人维护
 
-**面向 Hermes 等 agent 框架的可复用 AI agent 技能合集**
+**面向 Hermes 等 agent 框架的 AI agent 技能合集**
 
-遵循 Agent Skills 开放格式的技能合集，收录软件交付、架构决策、AI 治理、生产运维、多 agent 协作等领域的工作流、协议与知识包，可安装整套或按任务选择性安装。README 以任务路由表帮助用户按具体工作（如代码评审、事件诊断、迁移规划）定位对应技能，并为每个技能标注边界说明。作者同时借此沉淀 agent 可控性、可观测性与治理方面的实践模式。
+按 Agent Skills 开放格式组织的技能集合，包含可复用的工作流、协议与知识包，兼容任何支持该标准的 agent 框架。技能覆盖软件交付、敏捷、架构决策、调试、AI 治理、agent 评测与生产运维、多 agent 协作等场景，并按任务目标提供路由表指引选用。作者同时在此沉淀 agent 能力、治理、可观测性与多 agent 协作的实践经验。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 技能遵循 Agent Skills 开放格式，兼容支持该标准的任意 agent 框架
-- 按任务路由组织：从具体决策/工作出发定位技能并说明边界
-- 覆盖 AI 治理、评估与可观测性、生产运维、多 agent 协作等主题
-- 支持安装完整目录或按需选择性安装
+- 技能遵循 Agent Skills 开放格式，兼容支持该标准的框架
+- 按决策/任务目标组织的路由表，指向对应技能及边界说明
+- 含 agent-council 等以 pip 包形式发布的技能（基于 PydanticAI + PydanticGraph）
+- 覆盖评测与可观测性、生产运维控制面、AI 治理等运维主题
 
 ## 适用场景
 
-- 为支持 Agent Skills 标准的 agent 框架补充领域工作流
-- 搭建组织的 AI 治理与 agent 生产运维流程
-- 按任务查找架构决策、迁移规划、代码评审等方法论技能
+- 为支持 Agent Skills 标准的 agent 框架扩充可复用工作流
+- 按具体任务（代码评审、调试、架构决策）查找对应技能
+- 为 agent 系统建立评测、发布门禁与可观测性实践
+- 开展组织级 AI 治理与运营经济性评估
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L5: A collection of AI agent skills — reusable workflows, protocols, and knowledge packs for agentic systems. Skills fol
-> L68: ## Skills
+> L13: Start with the decision or job you have. These are links to existing skills, not
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `c83216d1ffc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d25fde1620eb` · [字段定义](../../DATASET.md)*

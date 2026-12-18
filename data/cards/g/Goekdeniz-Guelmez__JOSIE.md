@@ -2,9 +2,9 @@
 
 ⭐ 78 · 推送 2026-12-17 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
 
-**macOS 本地全双工语音助手：听声辨人并操作 Apple 应用**
+**给 Mac 用户一个本地实时全双工语音助手**
 
-基于 SwiftUI 与 MLX Swift 的原生 Mac 应用，提供语音与聊天双模式。语音链路在本地运行：VAD/轮次检测（Silero VAD、Smart Turn）、语音识别（默认 Qwen3-ASR，共 11 种引擎）、声纹识别（WeSpeaker）、语言模型（默认 Ollama 上的 qwen3.5:0.8b，可换 Claude/OpenAI 兼容服务/Apple Intelligence）、语音合成（默认 Qwen3-TTS，共 15 种引擎，支持声音克隆）。除语言模型外均在 Apple Silicon 上运行；另提供 10 个实验性单模型语音到语音引擎。可操作提醒事项、日历、地图、信息（草稿需用户点击发送），支持 MCP 工具、Agent 模式与项目文件夹操作。
+面向 macOS（Apple Silicon）的语音与聊天助手应用：语音识别、声纹区分、语音合成均在本机运行，默认级联管线串联 VAD、ASR、说话人识别、本地语言模型（Ollama）与 TTS，另提供 11 个实验性 speech-to-speech 引擎。可操作 Apple 提醒事项、日历、地图与信息草稿（需用户点发送），支持唤醒词、语音克隆、MCP 服务器接入与项目文件夹读写。通过 Releases 提供 DMG 安装包；EdgeIn-Omni 引擎权重仅限非商业用途。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 级联管线与 10 个实验性全双工/半双工 speech-to-speech 引擎可选
-- 15 种 TTS 引擎（含声音克隆/声音描述）与 11 种 ASR 引擎
-- 通过 Reminders/Calendar/Maps/Messages 实际执行操作，逐项需授权
-- 支持 MCP 服务器、Agent 模式、项目文件夹读写与命令执行
+- 级联管线 + 11 个原生全双工 speech-to-speech 引擎可选
+- 本机声纹识别（WeSpeaker/MLX）区分说话人并生成人物卡
+- 接入 Apple 提醒事项/日历/地图/信息并执行真实操作
+- 语音克隆、语音设计与 15 个语音合成引擎
 
 ## 适用场景
 
-- 在 Mac 上全双工语音对话并让助手添加提醒和日历事件
-- 用 Apple Watch 通过麦克风直接呼叫 Mac 上的助手
-- 本地运行语音识别与合成，语音数据不出设备
-- 语音控制项目文件夹中的代码修改并后台执行
+- 在 Mac 上用语音直接添加提醒事项和日历事件
+- 开会或双手忙碌时用唤醒词与助手对话
+- iPhone/Apple Watch 远程连到 Mac 发起通话
+- 把通话录音导出为 OpenAI 微调数据
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` `语音识别` `语音合成` · 领域:对话与助手
+`语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6:  A voice and chat assistant that listens, knows who's speaking, talks back with a natural voice, and takes real acti
-> L77: Josie is a native Mac app built with SwiftUI and MLX Swift. Pick a call engine per call: the cascaded pipeline chai
+> L55: |**Native call engines**|Eleven experimental speech-to-speech engines: LFM3, Nemotron VoiceChat, Moshi, Realtime Ve
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `03bb4eeb1e0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `509cdf4ba41a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 170 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/team-telnyx/telnyx-code-examples) · [官网](https://developers.telnyx.com) · 组织维护
 
-**为 Telnyx 平台开发者提供可运行的多语言 API 代码示例集**
+**为开发者提供 Telnyx 语音 AI/通信 API 的示例代码集**
 
-Telnyx 官方维护的代码示例仓库，每个示例为自包含项目，含代码、文档与环境配置，clone 后配置即可运行。覆盖 Voice AI（162+ 例）、SMS、SIP、IoT 等 API，示例按语言提供 Quick Start 安装/运行命令、API.md 类型化端点参考与 GUIDE.md 走读文档。示例涉及 IVR 菜单、呼叫录音、会议、WebRTC、AI 呼叫路由、STT/TTS 转写、AI Inference 分类等场景，支持 Node.js/Python/Go/PHP/Ruby/Java/C#/Typescript 多语言。
+Telnyx 平台的官方示例代码仓库，每个示例为自包含项目，含可运行代码、文档与环境配置，克隆后配置即可运行。内容覆盖 Voice AI（160+ 示例）、IVR、外呼、会议、呼叫转接、STT/TTS、AI Inference 路由、合成语音检测、语音摘要短信推送等场景，提供 Node.js/Python/Go/Ruby/PHP/Java/C# 多语言版本。每个示例附 Quick Start、API.md 端点参考与 GUIDE.md 指南；使用需 Telnyx API 凭据。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Telnyx 官方维护的代码示例仓库，每个示例为自包含项目，含�
 
 ## 能力要点
 
-- 每个示例自包含：代码+文档+环境配置，clone 即运行
-- 162+ 个 Voice AI 示例，覆盖 IVR、会议、呼叫路由、转写等
-- 每个示例附 API.md 端点参考与 GUIDE.md 走读
-- 覆盖 8 种编程语言的示例实现
+- Voice AI 方向 160+ 个自包含示例项目
+- 覆盖 Node.js、Python、Go、Ruby、PHP、Java、C# 多语言实现
+- 示例涵盖呼叫意图分类、实时转录、deepfake 语音检测、语音修改等能力调用
+- 每个示例带 Quick Start、API.md 与 GUIDE.md
 
 ## 适用场景
 
-- 查找 Telnyx Voice API 实现外呼/IVR 的参考代码
-- 为呼叫中心搭建 AI 语音助手或实时转写流程
-- 学习在 Telnyx Edge Compute 上部署语音 Agent
+- 查找 Telnyx Call Control/SMS/SIP API 的调用写法
+- 参考示例搭建电话语音 AI 客服或外呼系统
+- 按业务场景（酒店客服、招聘热线、合规监控）定制语音应用
 
 ## 场景标签
 
-`语音 Agent` `语音识别` · 领域:对话与助手
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Production-ready code examples for the Telnyx platform. Each example is a self-contained project with working code, 
 > L18:  Voice AI (162 examples)
-> L16: Each example's README has a Quick Start with the exact install/run commands for its language, an `API.md` typed end
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `47e71bd1adcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `689f28fce9b1` · [字段定义](../../DATASET.md)*

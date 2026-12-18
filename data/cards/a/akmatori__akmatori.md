@@ -2,9 +2,9 @@
 
 ⭐ 74 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/akmatori/akmatori) · [官网](https://akmatori.com) · 组织维护
 
-**给 SRE 团队的自托管 AIOps 平台：LLM agent 调查告警并辅助修复**
+**面向 SRE 团队的自托管 AI 事件管理平台**
 
-自托管的 AI 驱动 AIOps 平台：从 Alertmanager、PagerDuty、Grafana、Datadog、Zabbix webhook 或 Slack 频道接入告警，为每条告警运行完整 LLM agent 会话，通过网关工具（SSH、Kubernetes、监控、数据库、Git 仓库、Google Drive 等）查询基础设施并检索 runbook 与跨事件记忆，风险操作以提案形式经 UI 或 Slack 审批后才执行，结果回写到仪表盘。部署方式为 Docker Compose 预构建镜像或 Helm chart，需配置 LLM API key；SSH 主机默认只读，可按连接器白名单允许特定命令。
+自托管的 AIOps 平台：接收 Alertmanager、PagerDuty、Grafana、Datadog、Zabbix 等 webhook 及 Slack 频道的告警，启动 LLM agent 会话，通过网关工具（SSH、Kubernetes、Grafana、VictoriaMetrics 等）查询基础设施，并结合 runbook 与跨事件记忆检索生成根因结论；高风险修复操作转为提案，经 UI 或 Slack 审批后执行。多 LLM 供应商可选，含预合并代码审查、Git 仓库只读镜像、Google Drive 读取、Cron 定时调查等连接器，数据不出自建环境。提供 Web 仪表盘与 Docker Compose/Helm 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多源告警接入：Alertmanager/PagerDuty/Grafana/Datadog/Zabbix webhook 及 Slack 频道监控
-- 每条告警运行完整 agent 会话，通过 SSH/K8s/监控等网关工具查询基础设施
-- 审批门控修复：风险操作先成提案，UI 或 Slack 批准后执行
-- 支持 Cron 定时调查与 Agent Skills 开放规范
+- 多源告警接入（Alertmanager/PagerDuty/Grafana/Datadog/Zabbix webhook、Slack 频道监控）
+- LLM agent 通过 SSH/Kubernetes/监控网关工具调查事件，产出根因分析
+- 审批门控的修复执行与受控 SSH（默认只读、可按命令白/黑名单）
+- 多 LLM 支持：OpenAI、Anthropic、Google、OpenRouter 及任意 OpenAI 兼容本地端点
 
 ## 适用场景
 
-- 生产环境 HTTP 502 等告警触发后自动调查根因
-- 让 agent 在执行重启服务、reboot 等风险命令前先经人工审批
-- 定时 Cron 任务巡检并把结果发到 Slack 频道
-- 合并前让 agent 审查基础设施变更的 pull request
+- 为自托管监控栈自动调查告警根因
+- 在审批门控下执行基础设施修复动作
+- 将 agent 调查结果回流到 Slack 与仪表盘
+- 定时运行 agent 巡检并把结果发布到频道
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **Self-hosted, AI-powered AIOps platform for SRE teams.**
 > L5: Ingests alerts from your monitoring stack, investigates them with LLM agents that reach your
-> L6: infrastructure through real tools, and executes remediation behind approval gates.
+> L25: 2. **An agent investigates** — a full LLM agent session queries your infrastructure through gateway tools (SSH, Kub
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c61d8fb0eade` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `805d86b4b0ac` · [字段定义](../../DATASET.md)*

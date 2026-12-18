@@ -2,9 +2,9 @@
 
 ⭐ 207 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mnardit/beetroot-releases) · [官网](https://max.nardit.com/beetroot) · 个人维护
 
-**Windows 剪贴板管理器：AI 文本变换、OCR 与模糊搜索**
+**给 Windows 用户的开源剪贴板管理器：可搜索历史、标签、OCR 与可选 AI**
 
-Tauri/Rust 编写的 Windows 桌面剪贴板管理器：不限量且重启后保留的剪贴板历史、5 阶段模糊与正则搜索、来源应用追踪、本机 OCR（Windows 原生引擎、离线）、图片历史与可搜索备注。AI 部分支持 4 家云厂商（OpenAI/Gemini/Claude/DeepSeek）及本地模型（LM Studio/Ollama），提供 10 个文本与 5 个视觉内置提示词、最多 20 个自定义提示词、BYOK，密钥存于 Windows Credential Manager。通过 GitHub Releases、Microsoft Store 或 winget 安装，Apache 2.0 开源，仅支持 Windows 10/11。
+基于 Tauri/Rust 的 Windows 10/11 剪贴板管理器：保存可搜索的剪贴历史（重启后保留），支持模糊搜索、正则、按来源应用/标签过滤、片段合并粘贴、星标与自动清理（默认 500 条，可调至 1000 或不限）。内置离线文本工具（排序/去重）与 Windows OCR 提取截图文字；AI 功能需用户自备 API key（OpenAI/Gemini/Anthropic/DeepSeek）或本地模型（Ollama/LM Studio）。提供 26 种界面语言与 9 个主题，经 WinGet/安装包/Microsoft Store 分发，数据本地存储、不上传使用统计。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Tauri/Rust 编写的 Windows 桌面剪贴板管理器：不限量且重启后保
 
 ## 能力要点
 
-- 不限量剪贴板历史，重启持久化，5 阶段模糊+正则搜索
-- AI 变换支持 OpenAI/Gemini/Claude/DeepSeek 及本地 LM Studio/Ollama，一键切换
-- 本机 OCR（Windows 原生引擎，完全离线）与 AI 视觉（读文字/描述/提取数据）
-- 来源应用追踪：每个剪贴条目记录应用图标、名称与窗口标题
+- 可搜索剪贴历史：容错搜索、正则、标签过滤、按来源应用过滤，重启后保留
+- 右键截图用 Windows OCR 离线提取文字，Alt+T 菜单提供离线文本变换
+- BYOK AI：OpenAI/Gemini/Anthropic/DeepSeek API key 或 Ollama/LM Studio 本地模型，支持图像理解
+- 密码掩码、按应用排除保存、本地不加密数据库存储，26 种语言 9 主题
 
 ## 适用场景
 
-- 在长期剪贴板历史中模糊搜索找回顾内容
-- 用 AI 一键修语法、翻译、摘要剪贴板文本或读取图片文字
-- 纯本地运行：OCR 与本地 LLM 均不联网上传
+- 找回上周复制过的命令或文本片段并快速粘贴
+- 给剪贴内容打标签分类，按 #标签检索素材
+- 从截图离线提取文字，或离线排序/去重文本
+- 用自己的 API key 或本地模型翻译、总结剪贴内容
 
 ## 场景标签
 
@@ -37,10 +38,8 @@ Tauri/Rust 编写的 Windows 桌面剪贴板管理器：不限量且重启后保
 
 ## 证据(README 行号)
 
-> L1: Beetroot clipboard manager for Windows
-> L8:  AI transforms, OCR, and fuzzy search across your full history — one shortcut away.
-> L30: |AI transforms|No|4 cloud providers + local models, 10 text + 5 vision built-in + custom|
-> L33: |OCR|No|Native Windows engine, on-device|
+> L17: I missed Paste when I moved from Mac to Windows, so I built Beetroot, a free, open-source clipboard manager for Win
+> L63: For translations, summaries or your own prompts, set up a model in **Settings > AI**. Bring your own API key for Op
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `009e1c02c0f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `437cf1d999e6` · [字段定义](../../DATASET.md)*

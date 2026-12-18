@@ -2,9 +2,9 @@
 
 ⭐ 139 · JavaScript · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
 
-**面向 AI 用户的 AI 新闻简报档案：10 万+条可溯源简报**
+**面向 AI 从业者的 10 万+ 条 AI 资讯简报存档，41 类可检索**
 
-每日读取人工筛选的 X 列表，按 41 个类别自动生成带日期的简报（Markdown，10 万+条），每条经事实门核验数字/版本/名称后附原文链接；旧简报无来源链接。通过 npm 上的 MCP server、Agent Skill、JSON API、RSS、博客与 Hugging Face 数据集供读取，也可 git clone 全量档案用于 RAG、评测或离线索引。管道与博客代码在仓库内以 MIT 许可提供，简报内容为 CC BY 4.0。
+一个开放 AI 新闻存档：每日流水线读取人工挑选的 X 列表，为 41 个类别各写入一条简短简报，并通过事实门（fact gate）核对数字、版本与名称是否来自原帖，被拒简报不予收录。自 2024 年 11 月起累积 100,000+ 条带日期简报，纯 Markdown，CC BY 4.0 许可。提供 npm 上的 MCP 服务器（search_briefings 等 6 个工具）、Agent Skill、JSON API、llms.txt、RSS 及 Hugging Face 数据集，供 Claude Code、Cursor、VS Code 等 agent 客户端接入。流水线与博客代码在本仓库内以 MIT 许可开源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 41 个类别、100,000+ 条带日期简报，每条新简报对照原文核验并附链接
-- MCP server 提供 search_briefings/latest/trending 等 6 个工具，无需 key 或账号
-- git clone 全量档案可用于 RAG、评测或离线索引
-- SIGNALS.md 统计哪些名称本周覆盖度高于常规水平
+- 100,000+ 条带日期简报，41 个类别，纯 Markdown，CC BY 4.0
+- 事实门机制：数字/版本/名称不在原帖中的草稿被退回
+- MCP 服务器提供 6 个检索工具，结果末尾附来源链接保持可引用
+- SIGNALS.md 每日统计哪些名字的覆盖率高于常态
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等代理检索最新 AI 产品发布与融资数据
-- 为 RAG 或评测构建离线 AI 新闻索引
-- 按主题订阅 RSS 追踪某类 AI 资讯
+- 让 agent 客户端检索某公司/实验室近期发布了什么
+- 取整个存档做 RAG、评测或离线索引
+- 按主题订阅 RSS 跟踪单一类别的 AI 动态
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L14: An open archive of AI news. A pipeline reads hand-picked X lists for 41 categories every day, writes one short brie
-> L61:  The pipeline: read hand-picked X lists for 41 categories, write one briefing per strong post, check it against the
+> L42:  An agent with the ai-resources MCP server answers what shipped with Nano Banana 3 this week: one search_briefings 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e46106c8cdc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ff4121c5e989` · [字段定义](../../DATASET.md)*

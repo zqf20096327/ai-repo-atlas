@@ -2,9 +2,9 @@
 
 ⭐ 96 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KochC/opencode-llm-proxy) · [官网](https://www.npmjs.com/package/opencode-llm-proxy) · 个人维护
 
-**本地 LLM 网关插件：让多种 API 格式的工具复用 OpenCode 已配置的模型**
+**本地 LLM 网关插件：让任意 API 格式的工具复用 OpenCode 已配置的模型**
 
-以 OpenCode 插件形式运行，启动本地 HTTP 服务器（默认 127.0.0.1:4010），在调用方使用的 API 格式与 OpenCode 已配置的 LLM 提供方之间做格式转换，支持四种 API 格式（OpenAI Chat Completions、OpenAI Responses、Anthropic Messages、Gemini），均支持流式与工具/函数调用（含并行工具调用）。通过 npm 安装或下载单文件加载，非独立服务器，必须经 OpenCode 加载启动；提供令牌认证、CORS、并发与超时、Prometheus 指标等环境变量配置。
+OpenCode 插件，启动本地 HTTP 服务（默认 127.0.0.1:4010），在工具所讲的 API 方言（OpenAI Chat Completions/Responses、Anthropic Messages、Gemini）与 OpenCode 已配置的 LLM 提供方之间做格式转换，支持流式输出与并行 tool/function calling。附 Web 仪表盘（Playground、请求检查与重放、模型别名、诊断）与 TUI 命令。依赖 OpenCode 运行，无独立 npm start 入口；需 Node/npm 环境，通过插件方式加载。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四种 API 格式端点（OpenAI/Responses/Anthropic/Gemini），支持流式与并行工具调用
-- 格式互译：工具无需改代码即可切换底层模型
-- 模型别名与回退列表、令牌认证、CORS 与局域网暴露配置
-- 可选 Prometheus 指标端点与多模态输入（图像/文档/文件，data URL 内嵌）
+- 支持四种 API 格式端点，全部含流式与 tool/function calling（含并行工具调用）
+- 内置自包含 Web 仪表盘：Playground、请求检查/重放、别名与诊断
+- 统一 JSON 配置文件支持热重载、环境变量优先级与 token 轮换
+- 面向 n8n/LangChain/Continue/Zed 等客户端的对接配方
 
 ## 适用场景
 
-- 让只接受 OpenAI 兼容 URL 的工具使用 GitHub Copilot 订阅的模型
-- 本地 Ollama 模型通过 OpenAI SDK 直接调用
-- 在 OpenCode 配置中统一切换模型而无需改动应用代码
-- 局域网内团队成员共享已认证的模型访问
+- 让只接受 OpenAI 兼容 URL 的工具（Open WebUI、Chatbox 等）用上 GitHub Copilot 订阅里的模型
+- 本地 Ollama 模型直接以 OpenAI SDK base_url 方式调用
+- 不改动代码即可统一切换各工具使用的模型
+- 为需要真实工具调用的 coding agent 提供代理端点
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L10: opencode-llm-proxy is an OpenCode plugin that starts a local HTTP server on `http://127.0.0.1:4010`. It translates 
 > L65: Most LLM tools speak exactly one API dialect. OpenCode already manages connections to every provider you use. This 
-> L99: This package is an OpenCode plugin, not a standalone server. It intentionally has no `npm start` command; load it t
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `08bce068f80d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d491d6b6f4a8` · [字段定义](../../DATASET.md)*

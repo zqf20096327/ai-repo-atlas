@@ -1,10 +1,10 @@
 # lulu-sk/CodexFlow
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护
 
-**统一桌面工作台：按项目管理多个 AI 编程 Agent CLI 会话**
+**统一管理多个 AI 编码 CLI 代理的桌面工作台**
 
-基于 Electron + React 的桌面 GUI，用于统一管理 Codex/Claude/Gemini/Antigravity CLI/Grok Build 等编程 Agent 命令行工具：按项目目录组织会话、顶部栏一键切换引擎、通过 Git Worktree 并行运行多个 Agent 任务、提供完整 Git 面板做审查与提交。功能还包括跨引擎会话历史的只读增量索引与全文搜索、带图片粘贴/@文件引用的图形化输入框、一键恢复历史会话、引擎用量监控与完成通知。支持 WSL 与 PowerShell 等多种执行环境，提供 Windows 安装包与本地构建方式。
+基于 Electron + React 的桌面应用，把多个 AI 编码代理 CLI（Codex / Claude / Gemini / Antigravity CLI / Grok Build 及自定义引擎）集中到一个图形工作台：按项目目录组织会话、通过 Git Worktree 并行运行任务、提供完整 Git 面板做审查与提交、跨引擎历史记录索引与一键续聊，输入框支持粘贴图片/拖拽文件/@项目文件。仅支持 Windows 与 WSL 环境，需至少一个可运行的代理 CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个界面切换并管理多种 AI 编程 Agent CLI（支持自定义引擎命令）
-- Git Worktree 并行工作流：创建→运行→合并→清理
-- 跨引擎历史索引：搜索、收藏、Markdown 渲染、一键恢复会话
-- 图形化输入增强：粘贴图片、拖入文件、@项目文件引用
+- 一键切换多个引擎，各自可配置启动命令与执行环境（WSL/PowerShell 7/CMD）
+- 跨引擎历史记录只读增量索引，支持摘要与全文搜索、Markdown 渲染
+- 基于 Git Worktree 的多引擎并行工作流，含进度面板与合并回收
+- 图形化输入框：粘贴图片、拖拽文件、@ 项目文件、定时与重复消息
 
 ## 适用场景
 
-- 同时使用多个 AI 编程 CLI 并按项目目录归类会话
-- 用 Git Worktree 让多个 Agent 在不同分支并行改代码
-- 在一处搜索、回看并继续之前的 Agent 对话历史
-- 在图形界面里完成 diff 审查、暂存与提交
+- 在多个 AI 编码 CLI 之间切换并按项目统一管理会话与历史
+- 用 Git Worktree 让多个代理并行处理不同任务后合并结果
+- 在 GUI 中编写富提示词（图片、文件引用）驱动编码代理
+- 不离开应用完成代理输出的 diff 审查、暂存与提交
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L13: > A "Unified Workbench" crafted for **AI Coding Agents** — switch between **Codex / Claude / Gemini / Antigravity C
 > L22: 1. **Unified Multi-Engine Workbench (Codex / Claude / Gemini / Antigravity CLI / Grok Build / Terminal + Custom)**
-> L29:  Work with local changes without leaving CodexFlow: review side-by-side diffs, stage precise changes, write commits
+> L65: - At least one AI Programming Agent CLI runnable in WSL or PowerShell (for example `codex`, `claude`, `gemini`, `ag
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f5a04ae1e7c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23899ada15b1` · [字段定义](../../DATASET.md)*

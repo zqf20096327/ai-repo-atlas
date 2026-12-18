@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MetcalfSolutions/Satori) · [官网](https://metcalf.solutions/satori/) · 个人维护
 
-**面向成年人内省对话的 Claude Code 技能：反思式陪伴而非建议**
+**给 AI agent 装上的心理哲学反思对话技能，供开发者与终端用户使用**
 
-以 Claude Code 技能形式分发的反思式对话配置：聚合 18 种哲学与心理传统的视角，按每轮最多一种视角（One Lens Per Turn）+ 一个开放问题的方式回应，内省主题之外（纯代码/DevOps）保持不激活。记忆为本地 SQLite vault（~/.satori/memory/），另设三层危机风险门与 9 条地区危机转介。通过 npx 安装于 CLI/IDE agent，也提供 zip 用于网页聊天、Compact 版用于本地模型。声明为治疗的辅助而非替代。
+Satori 是一个 SKILL.md 形式的开源 AI 技能（v6.8.0，Apache 2.0），在 Claude Code、Cursor、Gemini CLI、Codex 等 CLI/IDE 环境及网页聊天中作为心理/哲学陪伴角色运行。整合 18 个哲学与冥想传统、6 步反思模型、9 条行为准则，本地 SQLite 记忆库（~/.satori/memory/）保存用户记忆且无云端遥测。内置三级风险门控区分危机与存在性困扰；通过 350 案例基准验证触发与安全边界。明确声明不替代治疗、不做诊断。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- One Lens Per Turn：每轮最多一个哲学/心理学视角且零建议
-- 纯代码提示 200 例 98.0% 不激活（350 例触发基准）
-- 本地 SQLite 记忆库，零云端遥测，POSIX 权限限制
-- 三层风险门区分存在性绝望与急性危机并转介
+- 覆盖 18 个哲学与冥想传统的反思对话技能，每轮最多一个视角加一个开放问题
+- 本地 SQLite 记忆库（0700/0600 权限），零云端遥测
+- 三级风险门控区分急性危机与存在性困扰，附 9 个地区转介
+- 350 案例触发基准：纯代码提示 98.0% 不激活率
 
 ## 适用场景
 
-- 在 CLI/IDE 中与 AI 对话时不打断编码工作流
-- 写代码之余处理职业倦怠、丧失或关系冲突话题
-- 在本地/开源自托管模型上运行紧凑版反思技能
+- 在代码编辑器里聊工作倦怠而不干扰编码工作流
+- 深夜存在性困扰时希望 AI 不堆砌安慰话术
+- 在本地模型（Ollama/LM Studio）上私下使用反思对话
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12:  Psychologically Grounded Wisdom Companion for Inner Life
-> L13:  18 Philosophical &amp; Contemplative Traditions · 6-Step Reflective Model · 9 Immovables · Local SQLite Memory Vau
-> L14:  Built to be outgrown: Satori helps you see clearly enough to return to human relationships and human care. If it w
+> L13:  Psychologically Grounded Wisdom Companion for Inner Life
+> L14:  18 Philosophical &amp; Contemplative Traditions · 6-Step Reflective Model · 9 Immovables · Local SQLite Memory Vau
+> L19: npx skills add metcalfsolutions/satori
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `61d858566154` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0af5f8ba3441` · [字段定义](../../DATASET.md)*

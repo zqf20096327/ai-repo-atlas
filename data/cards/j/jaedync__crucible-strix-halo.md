@@ -2,9 +2,9 @@
 
 ⭐ 90 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
-**面向 AMD Strix Halo 的本地 EXL3 推理引擎，提供 OpenAI/Anthropic API**
+**面向 AMD Strix Halo 的本地 EXL3 LLM 推理引擎与 API 服务器**
 
-运行在 AMD Ryzen AI Max+ 395（gfx1151）上的本地 LLM 推理引擎：Rust 二进制加载 C++20/HIP 编写的 EXL3 模型插件，支持精确投机解码（MTP/DFlash2）与内存/SSD 分层 KV 缓存，对外暴露 OpenAI Chat/Responses 与 Anthropic Messages API，含流式、工具、视觉、LoRA 与最多 16 路会话；附 Kiln 多模型仪表盘/网关。需 96–128 GB 统一内存、ROCm 10.2 与 Linux x86_64，README 自述为研究软件，仅面向单一 GPU 架构。
+面向 AMD Ryzen AI Max+ 395（gfx1151）单 GPU 架构的推理引擎，用 Rust 主程序加载 C++20 ROCm/HIP 的 EXL3 插件，将量化模型以 OpenAI 与 Anthropic 兼容 API 提供服务。支持精确投机解码（MTP/DFlash2）、分层内存/SSD KV 缓存、最多 16 路并发会话，附多模型网关仪表盘 Kiln。安装脚本写入 ~/crucible，源码构建需系统 ROCm 10.2；README 声明为面向单一 GPU 架构的研究软件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 OpenAI Chat/Responses 与 Anthropic Messages API（流式、工具、--vision、--lora）
-- 精确投机解码（MTP/DFlash2），目标模型逐一验证草稿 token
-- 内存/SSD 分层 KV 缓存，跨重启恢复多轮会话
-- Kiln 多模型仪表盘与网关，服务监听 127.0.0.1 且支持密钥保护
+- OpenAI Chat/Responses 与 Anthropic Messages API，支持流式、tools、reasoning effort、vision 与 LoRA
+- 精确投机解码（MTP 与 DFlash2），目标模型逐 token 验证
+- 分层内存与 SSD KV 缓存，跨重启恢复多轮会话
+- Kiln 多模型仪表盘与网关
 
 ## 适用场景
 
-- 在 Strix Halo APU 上本地运行 EXL3 量化大模型并通过 API 访问
-- 用本地推理服务替代云端 API 做多路并发对话
-- 利用分层 KV 缓存快速恢复长上下文多轮会话
+- 在 Strix Halo APU 上本地运行量化大模型并提供 API 服务
+- 多模型切换与本地推理网关/仪表盘管理
+- 长上下文多轮对话场景的 KV 缓存续接
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` `模型量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A native C++/HIP and Rust EXL3 inference engine for AMD Strix Halo (`gfx1151`).
-> L4: It serves OpenAI and Anthropic APIs with exact speculative decoding and a tiered memory/SSD KV cache.
-> L47: - **Hardware:** AMD Ryzen AI Max+ 395 (Radeon 8060S, `gfx1151`). Use 96 or 128 GB as shown above.
+> L14: ## Install and serve
+> L112: - OpenAI Chat, OpenAI Responses, and Anthropic Messages APIs with streaming, tools, reasoning effort, `--vision`, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e2b542527aca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `342ed0feac10` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 218 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sgl-kernel-npu) · 组织维护 · 中文 README
 
-**为 SGLang 提供 NPU 推理算子的内核库**
+**为 SGLang 在华为 NPU 上提供推理算子的 kernel 库**
 
-SGLang-Kernel-NPU 提供 SGLang 在 NPU 上使用的推理算子，覆盖注意力、MoE 路由、归一化与采样，按域从 sgl_kernel_npu.operators 导入。基于仓库根目录 setup.py 构建 wheel，需 Linux 环境配置 CANN 工具链、C++17 编译器、CMake 3.20+ 及匹配的 PyTorch 与 torch_npu，支持 arch 2201/3510 两种目标架构；releases 页提供预构建包，legacy kernels 打包方式已标记废弃。另含 DeepEP、Torch Memory Saver 等独立组件的构建。
+面向 SGLang 的 NPU 算子库，提供注意力、MoE 路由、归一化、采样等推理算子，通过 `sgl_kernel_npu.operators` 按域导入公开 API。构建依赖 Linux 上的 CANN 工具链、CMake 3.20+、匹配版本的 PyTorch 与 torch_npu，宿主编译器需支持 C++17/20；按架构 2201/3510 选目标编译，releases 页提供预编译包。仓库另含 DeepEP（MoE token 分发）与 Torch Memory Saver 组件，各自产出独立 wheel。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SGLang-Kernel-NPU 提供 SGLang 在 NPU 上使用的推理算子，覆盖注意�
 
 ## 能力要点
 
-- 提供注意力、MoE 路由、归一化、采样等 NPU 推理算子
-- 支持 arch 2201 与 3510 两种架构目标，可按算子 ID 单独编译
-- releases 页提供预构建包，需匹配 NPU/CPU 架构/CANN/PyTorch/Python 版本
-- 另含 DeepEP 与 Torch Memory Saver 独立组件
+- 提供 attention、MoE 路由、归一化、采样等 NPU 推理算子
+- 公开算子 API 经 `sgl_kernel_npu.operators` 导入，impl="auto" 自动选择实现
+- 支持 arch 2201/3510 两种 NPU 架构，可单算子编译（--ops）
+- 仓库另含 DeepEP 与 Torch Memory Saver 独立组件包
 
 ## 适用场景
 
-- 在华为 NPU 环境下运行 SGLang 推理
-- 为特定 NPU 架构构建定制算子 wheel
-- MoE 模型的专家间 token 分发与合并（DeepEP 组件）
+- 在 Ascend NPU 上运行 SGLang 推理所需算子
+- 为 MoE 模型提供跨专家 token 分发与合并
+- 管理 PyTorch 区域内的 NPU 显存分配
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `861791235bba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a808263036dd` · [字段定义](../../DATASET.md)*

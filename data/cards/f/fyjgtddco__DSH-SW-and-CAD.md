@@ -1,10 +1,10 @@
 # fyjgtddco/DSH-SW-and-CAD
 
-⭐ 95 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/fyjgtddco/DSH-SW-and-CAD) · [官网](https://space.bilibili.com/3537104783018949?spm_id_from=333.1007.0.0) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/fyjgtddco/DSH-SW-and-CAD) · [官网](https://space.bilibili.com/3537104783018949?spm_id_from=333.1007.0.0) · 个人维护 · 中文 README
 
-**面向机械设计的 DeepSeek Harness Agent 预设，带门禁出工图**
+**面向 SolidWorks 机械设计的 DeepSeek Harness 工程模式预设**
 
-这是 DeepSeek Harness（DSH）0.2.x 的「工程模式」预设插件，把 CAD/SolidWorks 机械设计流程组织为需求访谈→三维建模→有限元校核→出图交付的长流程。核心机制是代码级门禁：材料/物理/领域三大防线、宿主签名凭据、看图证据，未通过则流程拒绝交付。通过 win32com 驱动 SolidWorks 2018~2025 建模，自带纯 Python FEA 与疲劳校核（可降级到 Gmsh/CalculiX 等外部求解器），支持多子代理分房间并行建模，由外部监控器对单实例 SW 发放使用权。仅支持 Windows，需 Python+pywin32+numpy。
+面向 CAD / SolidWorks 机械设计的 DeepSeek Harness（0.2.x）Agent 预设，以从需求到出图交付为目标：需求访谈 → 三维建模 → 有限元校核 → 工程图输出，关键闸门以 Python 脚本强制执行。通过 win32com 驱动 SolidWorks 建模，内置纯 Python/numpy 有限元与疲劳校核，支持多子代理并行建模与 SW 进程监控排队，凭据由宿主进程 HMAC 签名防伪造。仅支持 Windows，需本地 SolidWorks 与 Python 环境。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- win32com 驱动 SolidWorks 建模，导出 .SLDDRW/.DWG/.DXF/.PDF 工程图
-- 材料/物理/领域三大防线门禁，HMAC-SHA256 宿主签名凭据防伪造
-- 纯 Python+numpy FEA（CST/CTE）与 Basquin S-N+Miner 疲劳校核，可降级链到外部求解器
-- 多房间子代理并行建模，外部监控器 FIFO 管理单实例 SW 使用权
+- 通过 Python win32com 驱动 SolidWorks 2018~2025 建模与出图
+- 纯 Python + numpy 有限元（2D CST / 3D CTE）与疲劳寿命校核，可选 Gmsh/CalculiX 等后端
+- 多子代理分房间并行建模，SW 使用权由外部监控器 FIFO 排队
+- 材料/物理/领域三大防线门禁，凭据宿主 HMAC-SHA256 签名、fail-closed
 
 ## 适用场景
 
-- 让 AI 从一句需求生成可交付的机械工程图
-- 装配体多零件并行建模与总装
-- 对 AI 生成的设计做材料、有限元与国标规范校核
+- 从一句需求出发生成零件或装配体的 SolidWorks 模型与工程图
+- 对设计方案进行有限元静力与疲劳寿命校核
+- 多零件装配任务的并行子代理建模与统一验证
 
 ## 场景标签
 
-`工作流自动化` `多智能体` · 领域:Agent 开发
+`多智能体` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4: > **面向 CAD / SolidWorks 机械设计的 DeepSeek Harness Agent 预设。**
-> L5: > 以「完成工图」为唯一目标：需求访谈 → 三维建模 → 有限元校核 → 出图交付，
-> L56: |自己算有限元|纯 Python + numpy（2D CST / 3D CTE），可选 Gmsh / CalculiX / Code_Aster / SW Simulation|
+> L15: |目标平台|DeepSeek Harness **0.2.x**（Electron 桌面版 / `dsh web`）|
+> L55: |真的驱动 SolidWorks 建模|Python `win32com`，SW 2018 ~ 2025，单位 mm|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2883a2c8330d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `0af3c859b5be` · [字段定义](../../DATASET.md)*

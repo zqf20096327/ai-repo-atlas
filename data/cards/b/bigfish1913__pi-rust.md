@@ -1,10 +1,10 @@
 # bigfish1913/pi-rust
 
-⭐ 422 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
+⭐ 422 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护
 
-**Rust 编写的库优先编码 Agent 运行时与终端 CLI**
+**面向开发者的 Rust 编码 agent 运行时与终端 CLI**
 
-rpi 是以 Rust 编写的库优先 coding-agent 运行时，附基于其上的终端 Agent。由 11 个可组合 crate 组成，覆盖 provider 适配器、崩溃可恢复的持久 Agent 循环、可复用运行时、终端 UI 与稳定插件 ABI，同一代码可作为嵌入式 SDK 或可执行命令使用。提供脚本安装、npm、crates.io、Homebrew/Scoop 与源码等多种安装方式；会话以 JSONL 持久化并在崩溃后从最近提交帧恢复。项目始于对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重实现，现已包含自有插件 ABI 与执行基础设施。
+以 Rust 编写的 library-first 编码 agent 运行时，附终端 agent CLI，最初是对 Pi TypeScript SDK 的 Rust 重实现，后发展出自有的插件 ABI。由 11 个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的持久 agent 循环、运行时、终端 UI 与稳定插件 ABI，同一实现可作为嵌入式 SDK、cdylib 插件或 rpi 命令使用。会话以 JSONL 持久化并支持崩溃后从最后提交帧恢复；提供 Host 模式在单进程中运行多个持久 agent，支持终端 TUI/Console、Web 服务端与桌面预览三种界面。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ rpi 是以 Rust 编写的库优先 coding-agent 运行时，附基于其上的�
 
 ## 能力要点
 
-- 11 个可组合 crate，可作为嵌入式 SDK 或终端 CLI 运行
-- 会话持久化为 JSONL，崩溃后从最近提交帧恢复
-- 支持自定义 OpenAI/Anthropic 兼容网关的 models.json 配置
-- 稳定的插件 ABI，工具/提供方一次构建即可加载到全局会话
+- 11 个可组合 crate，覆盖 provider 适配、agent 循环、运行时与插件 ABI
+- JSONL 会话持久化，崩溃后从最后提交帧恢复
+- Host 模式单进程运行多个 agent，实测 1,000 个空闲 agent 占用约 58–61 MiB
+- 支持 TUI、Console、Web 服务端与 GPUI 桌面预览多种界面
 
 ## 适用场景
 
-- 在项目目录中运行终端编码 Agent 完成读写与测试
-- 在自己的进程中嵌入 Agent 构建自定义应用
-- 开发扩展所有会话的工具或 provider 插件
-- 通过 OpenAI 兼容网关接入自有模型服务
+- 在项目目录中运行终端编码 agent 完成读取、修改与测试
+- 在自己的 Rust 进程中嵌入 agent（rpi-agent SDK）
+- 编写工具或 provider 插件扩展所有会话
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
 > L20: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
+> L23: rpi began as a Rust reimplementation of the Pi TypeScript SDK
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2e54ca24c08a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `62c5101c71cc` · [字段定义](../../DATASET.md)*

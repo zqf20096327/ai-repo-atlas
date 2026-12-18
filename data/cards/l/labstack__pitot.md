@@ -2,9 +2,9 @@
 
 ⭐ 201 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/labstack/pitot) · [官网](https://pitot.dev) · 组织维护
 
-**单二进制可观测平台：接收 OTLP、存 Parquet、用 DuckDB 查询**
+**单二进制可观测性平台：摄取 OTLP，存 Parquet，用 DuckDB 查询**
 
-用 Go 编写的单二进制可观测性平台：通过 gRPC 和 HTTP 接收 OpenTelemetry 的 traces、logs、metrics，本地存储为 Parquet，以 DuckDB 做分析查询，提供内置查询语言 PitotQL、仪表盘与错误率/延迟告警。内置自然语言调查 agent，并暴露 MCP 服务器供外部 agent 使用。运行时不依赖外部存储服务，但为单节点设计，无集群与复制。预发布阶段，接口变更不保证迁移路径。
+单二进制可观测性平台，将 OpenTelemetry 的 traces、logs、metrics 经 OTLP gRPC/HTTP 摄取到本地 Parquet 存储，用 DuckDB 做分析，提供 Explore 与 PitotQL 查询、仪表盘与告警。附带调查 agent（以自然语言回答遥测问题，需配置 Anthropic/OpenAI 密钥）与 MCP 服务器供外部 agent 接入。无 AI 提供商时聊天禁用，其余功能照常。单节点架构，无集群与复制。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单进程集成 OTLP 接收、Parquet 存储、DuckDB 查询、告警与 Web 客户端
-- 内置调查 agent 与 MCP 服务器，共享同一套类型化查询工具
-- 无 AI provider 时 PitotQL 查询、仪表盘等功能仍可运行
-- 基准测试在 8 vCPU/32GB 机器上每秒接收 507,311 条遥测项
+- OTLP 摄取 + 本地 Parquet 存储 + DuckDB 分析，单进程单数据目录
+- 内置调查 agent 支持自然语言问答，亦可经 MCP 接入外部 agent
+- 无需 AI 提供商即可用 Explore/PitotQL 查询遥测
+- 架构部分含异常检测与 webhook 告警
 
 ## 适用场景
 
-- 为微服务收集 traces、logs、metrics 并排查事故
-- 让 AI agent 通过 MCP 查询和调查遥测数据
-- 在单机自托管场景替代多组件存储栈
+- 在单台机器上自托管采集并查询服务 traces/logs/metrics
+- 排查线上事故时用自然语言提问遥测数据
+- 通过 MCP 让自己的 agent 查询团队遥测
 
 ## 场景标签
 
- · 领域:可观测性/监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L27: - Explore and PitotQL for querying telemetry without an AI provider.
-> L97: requires its key at startup. With no provider, chat is disabled and the other features still work.
-> L29: - An MCP server for external agents using the same typed query tools.
+> L5: **Observability your agents can operate.** Send OpenTelemetry to one binary, then investigate with
+> L26: - OTLP ingest over gRPC and HTTP, with local Parquet storage and DuckDB analytics.
+> L28: - An investigation agent that answers questions about your telemetry in plain language.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d216060e0e8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3c9344bbdd03` · [字段定义](../../DATASET.md)*

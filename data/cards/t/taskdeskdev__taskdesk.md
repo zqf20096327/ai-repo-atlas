@@ -2,9 +2,9 @@
 
 ⭐ 190 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/taskdeskdev/taskdesk) · [官网](https://taskdesk.dev/) · 组织维护
 
-**自托管后台 AI agent 运行平台：任务代跑，只回报需要你决定的事**
+**自托管后台 AI agent 运行平台：代理持续干活，只在需要你时提醒**
 
-把每个聊天作为后台 agent 会话运行（Claude Code、Codex、Antigravity 或自选模型），在本机或自托管服务器上持续执行；每次停止由编排器决定继续、自行回答或向用户发出卡片提问。提供 Web、桌面、iOS/Android 客户端，登录凭据经密码管理器按需授权，agent 不接触明文密钥。桌面端安装包内置欢迎引导，服务器端一行脚本安装；需自备模型账号（订阅或 API key）。
+把每个聊天作为后台 agent 会话运行（Claude Code、Codex、Antigravity 或自选模型），跑在用户自己的电脑或服务器上；停止时由编排器决定继续、代答还是向用户提问，需要人的事项以卡片形式汇总到一个列表，通过 web、桌面、手机和 WhatsApp 触达。集成密码管理器取登录凭据、MCP 连接器、定时聊天与长驻 Bots，支持多用户团队与配额间自动切换。MIT 许可，无遥测，数据留在本机。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 后台持久运行 agent 会话，编排器处理中断并仅在需要时请示用户
-- 密码管理器授权登录（1Password/Bitwarden/KeePassXC/内置 vault），agent 不可见密钥
-- 多引擎切换：Claude Code、Codex、Antigravity、OpenRouter、Ollama、LM Studio
-- 支持定时任务、长驻 Bots、多用户团队与 MCP 连接器
+- 后台持续运行的 agent 会话，编排器在每次停止后决定下一步
+- 凭据来自密码管理器（1Password/Bitwarden/KeePassXC），逐次指纹/面容审批，agent 不接触密钥
+- 支持 Claude Code、Codex、Antigravity、OpenRouter、Ollama、LM Studio 等引擎，按聊天可切换
+- 覆盖 web、macOS/Linux/Windows 桌面、iPhone 与 Android 应用
 
 ## 适用场景
 
-- 让 agent 带着我的登录凭据在后台跑完交付类任务
-- 合上电脑后任务在自有服务器上继续执行
-- 团队共用一台服务器，各自账号隔离使用 agent
+- 让 agent 带着真实登录和工具在服务器上通宵跑任务
+- 把需要人工决策的事项收进一个待办卡片列表
+- 团队共用一台服务器，各用各的账号与配额
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d7a83cd87095` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f9ef9ec65bb5` · [字段定义](../../DATASET.md)*

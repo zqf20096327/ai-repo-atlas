@@ -2,9 +2,9 @@
 
 ⭐ 147 · Cuda · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
 
-**小内存机器上高速运行大模型的 SSD 流式推理引擎**
+**在小内存机器上以 SSD 流式推理运行大模型的引擎**
 
-面向 NVIDIA DGX Spark 的本地推理引擎，通过 SSD 流式与 I/O 调度在不量化官方权重的前提下运行数百 GB 的大模型，输出与官方实现逐位对齐。提供 stblarge run（下载、转换、终端聊天）、list、doctor 与 serve 等子命令；serve 暴露 /v1/chat/completions 等 OpenAI 风格 HTTP 端点，支持流式、工具调用与 --parallel 多槽位。当前仅支持 CUDA 13 的 DGX Spark，Python 3.12+，从源码安装。
+面向单台 NVIDIA DGX Spark（131 GB 内存）等小内存设备的推理引擎，通过 SSD 流式读取专家权重、I/O 调度与 GPU 工程减少磁盘等待，不依赖量化而保持官方权重精度输出。提供 stblarge run 一条命令完成模型下载、转换与终端聊天，stblarge serve 提供 /v1/chat/completions 等 OpenAI 风格 HTTP API（含流式与工具调用），支持并行槽位、专家缓存与前缀复用等参数。主要在 DGX Spark 上开发测试，也展示了两机集群的基准。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SSD 流式推理，131 GB 内存运行 510 GB 级模型，解码均值 28.1 tokens/s（双机）
-- 不量化优先：保留权重原始比特，输出与官方实现逐位对比
-- stblarge serve 提供 /v1/chat/completions 等端点，支持流式、工具与并行槽位
-- run/convert/list/doctor 全流程命令与断点续传下载
+- SSD 流式推理，单卡 131 GB 内存可运行 328–510 GB 下载量的模型
+- stblarge run 一步完成下载、转换、断点续传与聊天
+- serve 提供 /v1/chat/completions、/v1/responses、/v1/messages 等端点，含流式与工具调用
+- 以官方权重逐位对齐验证输出质量，不量化
 
 ## 适用场景
 
-- 在 DGX Spark 上以全精度运行 DeepSeek、Qwen、GLM 等大模型
-- 本地起一个 OpenAI 兼容的 HTTP 推理服务
-- 终端内直接与本地大模型对话或管道式单轮问答
+- 在小内存工作站上以完整精度运行数百 GB 的大模型
+- 通过本地 HTTP API 接入自己的应用或客户端
+- 将两台机器连成集群提高解码速度
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  SSD-streaming inference engine that eliminates waiting on the disk and pushes the machine to its limit.
-> L60: It needs an NVIDIA DGX Spark (CUDA 13) and Python 3.12 or later.
-> L165: `stblarge serve MODEL` serves an HTTP API (`/v1/chat/completions`, `/v1/completions`, `/v1/responses`, `/v1/messag
+> L76: It needs an NVIDIA DGX Spark (CUDA 13) and Python 3.12 or later.
+> L87: `stblarge serve MODEL` starts an HTTP API server on port 8008. It has `/v1/chat/completions`, `/v1/completions`, `/
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `51eefd0c55c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6dc33a63e0d1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # chyinan/Kokoro-Engine
 
-⭐ 204 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chyinan/Kokoro-Engine) · 个人维护
+⭐ 204 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chyinan/Kokoro-Engine) · 个人维护 · 中文 README
 
-**桌面 AI 虚拟角色引擎：形象+语音+长期记忆的本地对话**
+**给普通用户和角色创作者的桌面 AI 虚拟角色运行时，支持长期记忆对话**
 
-基于 Tauri v2（React + Rust + SQLite）的跨平台桌面虚拟角色运行时：支持 Live2D 形象渲染、TTS/STT 语音链路、视觉输入、长期记忆（embedding + FTS5 BM25 + RRF 混合检索）与情感状态，用户可导入 SillyTavern 角色卡、连接本地或云端 LLM 服务。扩展方式为 MOD（HTML/CSS/JS + QuickJS 沙箱）与 MCP Server 接入，另内置 QQ/Telegram/Discord/LINE/Webhook 五种 Bot 服务。发布版提供安装包下载；核心代码 MIT，但依赖的 Live2D Cubism SDK 需遵守其专有许可条款。
+基于 Tauri v2 + Rust + React 的跨平台桌面应用：导入或选择 Live2D/VRM 角色，连接本地或云端 LLM，进行文本、语音、图片与视觉多模态对话，记忆以 SQLite 底座的本地优先记忆层持久化并通过混合检索提供长期上下文。支持 SillyTavern 角色卡导入、MOD 扩展（QuickJS 沙箱）、MCP 工具调用，以及 QQ/Telegram/Discord 等 Bot 接入。限制：Live2D Core 需用户自行从 Cubism SDK 下载并接受协议；社区版与 Steam 版在 Live2D 模型与审核行为上不同。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Live2D 渲染 + TTS/STT/视觉输入的多模态对话闭环
-- 本地优先记忆层：embedding + BM25 + RRF 混合检索与梦境整理
-- MOD 框架与 MCP Server 外部工具调用
-- 内置 QQ/Telegram/Discord/LINE/Webhook Bot 服务
+- 集成 Live2D、VRM、LLM、TTS 和 STT 的桌面角色运行时
+- MOD 系统（HTML/CSS/JS + QuickJS）与 MCP Server 工具调用
+- SQLite + embedding + FTS5 BM25 + RRF 的本地长期记忆层
+- 内置 QQ、Telegram、Discord、LINE、Webhook 五种 Bot 服务
 
 ## 适用场景
 
-- 在桌面上养一个有长期记忆、能语音对话的 AI 角色
-- 导入 SillyTavern 角色卡，多人格分别延续对话
-- 通过 Telegram/QQ 等平台远程与角色交互
-- 用 MOD 和 MCP 自定义角色能力与界面
+- 在桌面上养一个能记住我、有形象有声音的 AI 角色
+- 导入 SillyTavern 角色卡，用不同人格延续各自的对话
+- 把 AI 角色接到 QQ 或 Telegram 上做 Bot
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L6:  在桌面上运行有形象、有声音、有长期记忆的 AI 角色。
-> L118: - 支持 Ollama 、llama.cpp 与 OpenAI 、Anthropic 兼容协议API接口
+> L31: Kokoro Engine 不是“聊天壳子 + 桌宠皮肤”。它是一个完整的桌面角色运行时：
+> L43: |交互能力|文本、语音、图片、视觉输入、多模态对话|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eb7fde34e9c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9f17abfda8a9` · [字段定义](../../DATASET.md)*

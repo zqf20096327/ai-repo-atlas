@@ -2,9 +2,9 @@
 
 ⭐ 68 · Elixir · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agentjido/llmdb) · [官网](https://llmcatalog.dev) · 组织维护
 
-**LLM 模型元数据目录库：按能力查询模型信息**
+**LLM 模型元数据目录库：按能力检索与校验模型信息**
 
-Elixir（另有 npm 包）形式的 LLM 模型元数据库：以 "provider:model" 或 "model@provider" 字符串规格查询，返回经过校验的 Provider/Model 结构体，支持按能力（工具调用、rerank、evaluate 等）选择模型。内置打包快照，默认离线工作，首次查询时惰性加载，可通过 `LLMDB.load/0` 在应用启动时预载；支持运行时过滤器、别名解析、自定义私有 provider，元数据按 CalVer 版本随库刷新。
+面向 Elixir/Node.js 开发者的 LLM 模型元数据库：以 "provider:model" 或 "model@provider" 字符串规格查询，返回经校验的 Provider/Model 结构体，并可按能力（工具调用、rerank、evaluate 等）筛选模型。Hex 包内置离线编译的 CDB 目录（MessagePack 记录），版本遵循 CalVer 随上游模型元数据定期刷新；npm 包提供同源类型化访问。支持本地安装新发布模型条目与快照历史重建。不执行推理，仅为下游运行时（如 ReqLLM）提供元数据。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Elixir（另有 npm 包）形式的 LLM 模型元数据库：以 "provider:model
 
 ## 能力要点
 
-- 两种模型规格格式（provider:model / model@provider）自动识别互换
-- 通过 :persistent_term 提供 O(1) 读取，最小依赖
-- 按能力（tools/rerank/evaluate）select 与 candidates 查询
-- 内置离线快照，支持过滤、自定义 provider 与历史事件 API
+- 双格式 model_spec（provider:model / model@provider）解析与校验
+- 离线索引读取：Hex 包内含编译好的 catalog.cdb
+- 按能力 select/candidates 匹配模型，区分描述性与执行性元数据
+- 同时提供 Elixir（Hex）与 Node.js/TypeScript（npm）包
 
 ## 适用场景
 
-- 在应用启动时预载模型目录，按能力筛选可用模型
-- 管理多 provider 模型别名与过时版本的元数据
-- 为私有/本地模型在目录中登记自定义条目
+- 应用中按能力（如支持工具调用）动态选择模型
+- 离线查询模型定价、模态与别名等元数据
+- 为 LLM 客户端库提供稳定的模型目录数据源
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/模型目录
 
 ## 证据(README 行号)
 
 > L12: LLM model metadata catalog with fast, capability-aware lookups. Use simple `"provider:model"` or `"model@provider"`
-> L29: LLM DB gives that moving catalog a refreshable snapshot pattern: pull upstream
-> L238: If you use LLMDB with ReqLLM, use a provider ID that ReqLLM supports (for local OpenAI-compatible servers, use `:v
+> L284: ## Using with ReqLLM
+> L286: Designed to power ReqLLM, but fully standalone. Use `model_spec` + `model/1` to retrieve metadata for API calls.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bec90b93b87c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cced5603add4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mauripsale/doc-adk-training) · 个人维护
 
-**开发者学 Google ADK 构建 AI Agent 的实战训练课程**
+**面向开发者的 Google ADK 50 模块 AI Agent 实战课程**
 
-面向开发者的 Google Agent Development Kit（ADK）多模块训练课程，v2.0.0 覆盖 8 个部分、49 个模块，从首个 Agent 到多 Agent 系统、Cloud Run/GKE 部署、AgentOps 可观测性与企业级 Capstone。提供自学与讲师两种课时估算、知识测验、进度追踪、结业证书与自动评分器；支持 GitHub Codespaces、Cloud Shell、DevContainer 一键启动或本地 uv 环境学习。
+由 Google Cloud 授权讲师/GDE Maurizio Ipsale 维护的 Google Agent Development Kit（ADK）培训课程，v2.0 为 50 个模块、8 个架构部分的教学平台：从首个 Agent 到多 Agent 系统、评估、回调、可观测性、MCP、google-agents-cli 企业 AgentOps、Cloud Run/GKE/Agent Runtime 部署，并含两个端到端毕业项目。平台机制包括文档内知识测验、进度追踪、结业证书 PDF 导出、自动评分器（adk-student-evaluator）。提供 GitHub Codespaces、Cloud Shell、DevContainers 一键启动（预配 Python 3.11 与 uv），另有 1/2/3 天课堂教学变体。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 49 个模块覆盖 ADK 2.0 课程：工具、多 Agent、评估、MCP、云部署
-- 交互式知识测验、进度追踪与应用内结业证书
-- adk-student-evaluator 自动评分器对照真实 ADK 运行时审计代码
-- 支持 Codespaces/Cloud Shell/DevContainer 零配置启动
+- 50 模块 / 8 部分的 ADK 2.0 课程，覆盖多 Agent、评估、部署与 AgentOps
+- 文档内知识测验、进度追踪与结业证书（PDF 导出）
+- 自动评分器对照真实 ADK 运行时校验代码
+- GitHub Codespaces / Cloud Shell / DevContainers 一键云端启动
 
 ## 适用场景
 
-- 从零系统学习用 Google ADK 构建 AI Agent
-- 企业内训或讲师课堂开展 ADK 培训（含 1 天/2 天变体）
-- 准备将 Agent 部署到 Cloud Run/GKE 等生产环境
+- 自学从零掌握 Google ADK 构建、测试与部署 AI Agent
+- 企业培训团队使用 instructor-led 课堂变体授课
+- 作为端到端多 Agent 与 AgentOps 教学素材用于课程设计
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L6: Welcome! This repository contains a comprehensive, multi-module training course for the **Google Agent Development K
+> L10: This course was born from a specific need: to create a complete learning path that takes a developer from the found
 > L20: This repository is now a **fully interactive, gamified Learning Management Platform & Training Course** for the Goo
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a472888c0910` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6f72fb317802` · [字段定义](../../DATASET.md)*

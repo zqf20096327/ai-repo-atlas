@@ -2,9 +2,9 @@
 
 ⭐ 195 · Dart · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
-**连接 OpenCode 服务器的跨平台原生 AI 编程客户端**
+**跨平台 OpenCode/Codex 客户端：手机桌面远程跟随与操控 AI 编码代理**
 
-CodeWalk 是 OpenCode 服务器的原生客户端，支持 Android、Linux、Windows、macOS（Apple Silicon）及浏览器访问，通过二维码/配对链接或手动输入 URL 连接自建服务器。功能覆盖实时 AI 聊天（流式输出）、工具调用与子代理活动时间线、项目会话标签、权限审批提示处理、上下文用量与多提供商配额监控、文件浏览与微型编辑器、语音输入与朗读（本地 Parakeet 识别或云端 TTS）、14 种语言界面。二进制安装脚本分发，源码构建需 Flutter SDK。
+用 Flutter 构建的 OpenCode 与 Codex 原生客户端，覆盖 Android、Linux、macOS、Windows 与 Web。代理在用户的电脑或服务器上运行，CodeWalk 让用户从任意设备跟进任务：流式阅读回复、批准命令、发送下一条提示。提供 Mermaid/LaTeX/图表原生渲染、语音听写（系统识别、本地 tinyasr/Parakeet 模型或在线服务）、上下文配额显示、对话撤回/分叉、项目文件浏览与终端。需 OpenCode 2.0.20+ 或 Codex 0.166+；iOS 尚未支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CodeWalk 是 OpenCode 服务器的原生客户端，支持 Android、Linux、Win
 
 ## 能力要点
 
-- 多服务器配置与二维码配对，浏览器端直连服务器
-- 工具调用、子代理与 shell 的活动时间线及实时输出查看
-- 上下文窗口用量与 ChatGPT/Copilot/OpenRouter/DeepSeek/Claude 等账户配额监控
-- 本地语音识别（Parakeet）与多种 TTS 通道
+- 五端原生客户端（Android/Linux/macOS/Windows/Web），QR 码配对连接服务器
+- 本地语音听写（tinyasr 78 语言约 35 MB / Parakeet v3），语音不出设备
+- 显示 ChatGPT/Claude/Gemini 等订阅配额与 OpenRouter/DeepSeek 余额
+- 对话支持撤回、倒回、分叉、/btw 侧问与目标驱动的连续运行
 
 ## 适用场景
 
-- 在手机或桌面上远程操控自己的 OpenCode agent 会话
-- 通过浏览器访问私有服务器上的编程代理
-- 在移动端审批 agent 权限请求并查看工具调用过程
+- 在手机上远程跟进和操控电脑上运行的编码代理任务
+- 多设备审批代理的命令执行请求
+- 在小屏设备上原生查看代理生成的图表与代码回复
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ CodeWalk 是 OpenCode 服务器的原生客户端，支持 Android、Linux、Win
 
 ## 证据(README 行号)
 
-> L8: A fast, native cross-platform client for OpenCode servers — built for mobile and desktop.
-> L10: > **CodeWalk 2.0** connects directly to **OpenCode 2** servers on Android, Linux, Windows, macOS (Apple Silicon), a
+> L5: **A native client for OpenCode and Codex, on your phone, desktop, and browser.**
+> L11: Your computer or server runs the agents; CodeWalk lets you follow and steer them from any device. Start a task at y
+> L201: The Flutter app lives in `lib/`. The domain model and the harness adapters are separate Dart packages in `packages
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c3b7bba0aa7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `897d25463cdc` · [字段定义](../../DATASET.md)*

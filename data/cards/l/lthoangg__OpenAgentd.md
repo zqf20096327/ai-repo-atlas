@@ -2,9 +2,9 @@
 
 ⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
 
-**本地运行的桌面编码 agent，可视化每次工具调用与改动**
+**本地运行的编码 Agent 桌面应用：全程展示工具调用与 diff**
 
-开源桌面应用，在本机运行编码 agent：给定文件夹和任务后由 agent 规划、读改代码并运行测试，过程展示每次工具调用、代码 diff 与每轮花费。支持计划审批流程、把子任务交给其他 agent 副本（含独立 worktree）、Usage 页按模型/工具拆解开销、/btw 侧问不进入 agent 上下文。模型自带：API key、ChatGPT 登录、GitHub Copilot/Grok Build 订阅或本地 Ollama/LM Studio。macOS（Apple Silicon）与 Debian/Ubuntu 提供安装脚本，Windows 有 PowerShell 安装，另有 CLI/后端模式与手机端查看控制。
+在用户自己电脑上运行的编码 Agent 桌面应用：给定文件夹和任务后进行计划、读取、编辑代码并运行测试，用户可查看每次工具调用、每次 diff 及每轮成本。模型接入采用自带模型方式：API key、ChatGPT 登录、GitHub Copilot 或 Grok Build 订阅，或本地服务器（Ollama、LM Studio），key 留在本机。提供 Plan 审批、子 Agent 分工、Usage 成本统计、/btw 侧边提问，并有手机 App 通过 QR 连接同一会话；另有 CLI 后端可用于 CI 与无桌面机器。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 可视化每次工具调用、diff 与每轮 token/费用明细
-- 计划生成与逐段批注审批工作流
-- 多 agent 协作：子任务派发给自身副本或 worktree
-- 自带模型接入：API key、ChatGPT/Copilot/Grok 登录或本地 Ollama/LM Studio
+- Agent 计划、编辑代码、运行测试，工具调用/diff/成本全程可见
+- Plan 标签中审批计划并可对段落批注
+- 子 Agent 分工：本文件夹、worktree 或其他仓库，报告回传对话
+- Usage 标签按工作区/会话/模型/工具统计花费、token 与缓存命中
 
 ## 适用场景
 
-- 让 agent 在本地仓库改代码并全程监督过程
-- 在手机上跟踪并批准 agent 的执行步骤
-- 按模型/工具统计编码 agent 的花费与效率
+- 让 Agent 修改代码并逐项审查其工具调用与 diff 后再提交
+- 通过手机 App 跟进并批准 Agent 的工作进度
+- 用 CLI 在 CI 中让 Agent 审查 git diff
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: **OpenAgentd is an open-source coding agent that runs on your own computer and shows its work.** Give it a folder a
 > L23: Open OpenAgentd, connect a model (an API key, a ChatGPT sign-in, a GitHub Copilot or Grok Build sign-in with a devi
+> L49:  Connect the providers you already use; each agent names the model it runs on. Keys stay on this computer.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8d19338ae724` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9d319642e7b7` · [字段定义](../../DATASET.md)*

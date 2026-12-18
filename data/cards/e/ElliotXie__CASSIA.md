@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护 · 中文 README
 
-**多智能体 LLM 单细胞细胞类型注释框架，供生信研究者使用**
+**用多智能体 LLM 对单细胞测序数据做细胞类型注释**
 
-CASSIA 用多智能体大语言模型对单细胞 RNA 测序数据做细胞类型注释：读取 Seurat FindAllMarkers 输出的 marker 数据，通过注释、质量评分与 AnnotationBoost（针对难注释簇）等智能体生成注释结果，并支持批量运行、聚类级别自动合并与自动基准评测。提供 Python 包（pip/CLI）、R 包（GitHub 安装）与在线 Web UI 三种使用方式。API 密钥仅需一个（推荐 OpenRouter），支持 OpenAI 兼容端点与 Ollama/LM Studio 本地模型；CLI 另可接入 Codex、Claude Code 等本地编码智能体后端。论文发表于 Nature Communications。
+CASSIA（Collaborative Agent System for Single-cell Interpretable Annotation）以多智能体 LLM 流水线对单细胞 marker 数据进行细胞类型注释，核心功能包括批量注释、质量评分、AnnotationBoost 难聚类处理、亚聚类与自动合并、自动基准评测。提供 Python 包与 CLI、R 包及 Web UI（cassia.bio）三种使用方式。任何 OpenAI 兼容 API 端点均可接入，也支持本地 LLM；首次使用需配置 API key。结果以带完整分析历史的 HTML 报告输出。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ CASSIA 用多智能体大语言模型对单细胞 RNA 测序数据做细胞类�
 
 ## 能力要点
 
-- 多智能体 LLM 注释流程，含质量评分与 AnnotationBoost 难簇优化
-- 同时提供 R 包、Python 包/CLI 与 Web UI（cassia.bio）
-- 支持 OpenRouter/OpenAI/Anthropic/DeepSeek 及 Ollama/LM Studio 本地模型
-- 自动单细胞注释基准评测平台（准确率与成本）
+- 多智能体 LLM 单细胞注释流水线，含批量注释、质量评分与 AnnotationBoost 难聚类增强
+- 支持任意 OpenAI 兼容 API 端点及本地 LLM（localhost 免 API key）
+- 提供 Python 包+CLI、R 包、Web UI 三种使用方式
+- 内置自动注释基准评测，用 LLM 自动评估结果
 
 ## 适用场景
 
-- 我用 Seurat 做完聚类后，让 LLM 智能体自动注释细胞类型
-- 对多个聚类/子聚类批量注释并合并不同层级的结果
-- 数据隐私敏感或无 API 预算时，用本地 Ollama 模型跑注释
-- 比较不同 LLM 在单细胞注释任务上的表现与成本
+- 对 Seurat/Scanpy 输出的 marker 数据做细胞类型自动注释
+- 对注释置信度低的聚类运行 AnnotationBoost 深入分析
+- 批量评测不同 LLM 在单细胞注释任务上的准确率与成本
 
 ## 场景标签
 
-`多智能体` `模型评测` · 领域:Agent 开发
+`多智能体` `模型评测` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **CASSIA** (Collaborative Agent System for Single-cell Interpretable Annotation) is a tool that enhances cell type a
-> L141: runCASSIA_batch(
+> L115: **You only need one API key to use CASSIA.** We recommend OpenRouter since it provides access to most models (Open
+> L204: Xie, E., Cheng, L., Shireman, J. et al. CASSIA: a multi-agent large language model for automated and interpretable
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `313d0d33488d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `359a890b6036` · [字段定义](../../DATASET.md)*

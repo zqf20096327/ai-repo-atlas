@@ -2,15 +2,15 @@
 
 ⭐ 86 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
 
-**开源代码分析工作台：检测 bug、解释代码并给出改进建议**
+**开发者粘贴代码即获得 bug 检测、解释与改进建议的分析工具**
 
-基于 FastAPI 的 Web 代码分析平台：粘贴代码或上传 ZIP 项目，返回语言检测、纯英文解释、复杂度估计、45+ 种 bug 模式检查（Python/JavaScript/TypeScript/Java/C++ 专用，Python 另有 AST 深度分析）、0-100 质量评分与修改 diff。核心引擎为规则驱动（qyverix-engine-v3），可完全离线运行、无需账号与 API key；可选接入 OpenAI/Groq/Ollama 等 LLM 升级 /chat 问答。另含 WebSocket 实时多人协作、匿名/账号历史、分享链接、GitHub Action PR 机器人与 VS Code 扩展。运行需 Python 3.11/3.12 与 Node.js v18+，本地源码启动，无桌面安装包。
+基于 FastAPI 的代码分析工作区：粘贴代码或上传 .zip 项目后返回解释（语言检测、复杂度、函数清单）、45+ 模式的 bug 检测（含行号与修复建议）、0-100 质量评分与 A-F 等级、改进建议与前后 diff 视图；支持 SSE 流式分析、WebSocket 多人协作、AI 聊天（配置 LLM 时使用，否则回退内置规则引擎）、分享链接与匿名历史。核心分析无需账号与 API key，可离线运行；LLM 通过环境变量接入，带重试与回退机制。提供 VS Code 扩展与 GitHub Action PR 机器人。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 45+ 种 bug 模式检查覆盖 5 种语言，Python 含 AST 深度分析
-- 规则引擎驱动，无 API key 可完全离线运行，可选切换 LLM
-- ZIP 项目级分析、SSE 流式输出与 0-100 评分/前后 diff 视图
-- WebSocket 实时多人协作、GitHub Action PR 分析与 VS Code 扩展
+- 5 种语言专用 bug 模式检查，Python 另含 AST 深度分析
+- LLM 可选：接入 OpenAI/Groq/Ollama 等 OpenAI 兼容 provider，未配置时回退规则引擎
+- 核心分析无需账号与 API key，可完全离线运行
+- ZIP 项目模式返回聚合评分与逐文件分解
 
 ## 适用场景
 
-- 粘贴或上传项目快速获得 bug 检测与改进建议
-- 在 PR 中自动分析变更文件并评论结果
-- 无 API key 环境下用规则引擎做离线代码审查
-- 多人实时协作阅读与评注同一段代码
+- 提交前检查代码中的常见 bug 模式与安全隐患
+- 初学者获取代码的通俗解释与改进方向
+- 通过 GitHub Action 在 PR 上自动评论分析结果
+- 多人实时协作审阅同一段代码
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L44: No account required for the core analysis. No API key needed. Works fully offline. Fully open source. An optional a
-> L60: |**AI Chat Assistant**|Ask follow-up questions about your code at `/chat` - uses your configured LLM if enabled, ot
-> L139: The app can still run without external AI providers when `LLM_ENABLED=false`. Accounts, history, favorites, and li
+> L5:  An open-source AI-powered developer assistant that detects bugs, explains code in plain English, gives actionable i
+> L39: |**Debug**|45+ pattern checks across 5 languages (plus AST-based deep analysis for Python), with exact line numbers
+> L73: |**LLM-Ready**|Plug in OpenAI, Groq, Ollama, or any OpenAI-compatible provider via env vars - with retry/backoff an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `0cd5b4cf21db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2f7eaa1c64e1` · [字段定义](../../DATASET.md)*

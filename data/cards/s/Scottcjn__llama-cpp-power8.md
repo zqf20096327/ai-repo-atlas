@@ -2,15 +2,15 @@
 
 ⭐ 124 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Scottcjn/llama-cpp-power8) · [官网](https://rustchain.org) · 个人维护
 
-**为 IBM POWER8 服务器提供 llama.cpp LLM 推理优化补丁集**
+**为 IBM POWER8 服务器提供 llama.cpp 推理优化补丁集**
 
-面向 IBM POWER8 架构的 llama.cpp 优化补丁集，提供 vec_perm 非618双源折叠内核、PSE 硬件熵、DCBT 缓存驻留预取等头文件，并包含 POWER9 兼容路径与 AltiVec/VSX 基准测试程序。通过 clone llama.cpp 源码加 CMake 指定 -mcpu=power8 编译使用，可选接入 IBM MASS 数学库。README 记录了 S824 上的 llama-bench 数据，并注明性能数字的测量条件与部分数据未在真实 POWER8 上运行的限制。属于 Proof of Physical AI 技术栈的推理层。
+针对 IBM POWER8 的 llama.cpp 优化补丁集，包含 vec_perm 非双射折叠内核、PSE 硬件熵、dcbt 缓存预取辅助头文件及 POWER9 路径回退兼容层，另附 VSX 基准测试程序。构建需 Ubuntu 20.04、支持 POWER8 的 GCC 与 CMake 3.14+，可选接入 IBM MASS 数学库。README 声明性能数据来自 IBM S824 实测，同时注明部分早期结果缺少原始输出记录，且折叠内核的对比测量在 POWER9 上完成、未在真实 POWER8 上运行。属于 Proof of Physical AI 栈的推理层组件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 vec_perm 折叠内核、DCBT 缓存预取、PSE 熵等多个优化头文件
-- 支持 POWER9 ISA 3.0 路径并回退到 POWER8
-- 可选启用 IBM MASS 数学库编译
-- 输出与 POWER8 内核位一致（随机试验校验）
+- vec_perm 折叠内核与精确 VSX top-4 阈值网络（ISA 2.06，POWER8/9 通用）
+- POWER9 ISA 3.0 路径，按编译器 _ARCH_PWR9 自动选择并回退到 POWER8 头文件
+- 输出与 POWER8 内核位级一致（每核 100 万随机样本校验）
+- 附带实验性 POWER10 MMA Q4_K/MXFP4 补丁
 
 ## 适用场景
 
-- 在 POWER8 服务器上本地运行 GGUF 格式 LLM 推理
-- 为 POWER8/POWER9 构建 llama.cpp 时获得向量化内核
-- 对 AltiVec/VSX 指令做性能基准测试
+- 在 IBM POWER8 服务器上本地运行 GGUF 格式大模型推理
+- 为 POWER8/9/10 架构构建优化的 llama.cpp
+- 测量 AltiVec/VSX 向量指令性能
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: **AltiVec/VSX Optimized LLM Inference for POWER8**
 > L10: Run your own models on your own hardware. This provides POWER8-specific optimizations for llama.cpp, enabling effic
-> L67: ## Building llama.cpp for POWER8
+> L143: ## Running Inference
+> L147: ./bin/llama-cli -m ~/models/llama-7b-q4.gguf -p "Hello world" -n 64
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7e25ec2b304b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `790f185c42b5` · [字段定义](../../DATASET.md)*

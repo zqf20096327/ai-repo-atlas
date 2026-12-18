@@ -2,9 +2,9 @@
 
 ⭐ 92 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
 
-**在 RTX 4090 上本地运行 Qwen4-35B-A3B 的推理引擎**
+**RTX 4090 上运行 Qwen4-35B 本地推理，提供 OpenAI 兼容 API**
 
-面向 RTX 4090（SM89，24 GB）的 C++/CUDA 原生推理运行时，是 NInfer-all 的独立维护分支。提供 GGUF 格式转换、MTP 投机解码、可选 DFlash2、视觉输入、量化 KV 缓存与长上下文服务，并暴露 OpenAI 兼容的本地 API。支持 Windows/Linux、CUDA 12.9/13.4，通过 npm/PyPI 安装轻量启动器后下载校验过的原生二进制；发布说明中记录了基准测量范围与限制（如部分配置未经锁定卡独立验证）。
+面向 RTX 4090（24 GB）的 C++/CUDA 本地 LLM 推理引擎，为 NInfer-all 的独立维护分支，支持 Windows/Linux、SM89、CUDA 12.9/13.4，提供 GGUF 模型转换、MTP 与 DFlash2 投机解码、量化 KV cache、视觉权重流式加载与最长约 20 万 token 上下文；通过 ninfer-serve 暴露 OpenAI 兼容本地 API。提供 npm/PyPI 启动器下载校验过的预编译二进制、GHCR Docker 镜像及发布页归档。README 附带逐模型的吞吐基准与数值验证记录，并注明部分实验性开关与 Linux/锁定 GPU 场景尚未完全认证。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Qwen4-35B-A3B 原生支持：GGUF 转换、MTP、DFlash2、视觉
-- OpenAI 兼容本地 API（默认 127.0.0.1:8080/v1）
-- npm/PyPI 启动器下载免编译的原生 SM89 构建
-- 提供 RTX 4090 可选硬件解锁相关实验性内核开关（默认关闭）
+- 在 RTX 4090 24 GB 上原生支持 Qwen4-35B-A3B（GGUF 转换、MTP、DFlash2、视觉）
+- OpenAI 兼容本地 API（http://127.0.0.1:8080/v1），兼容 Qwen Code 等客户端
+- 多通道分发：npm/PyPI 启动器、GHCR Docker、Scoop/Chocolatey/WinGet、归档二进制
+- 附带逐上下文长度的 prefill/decode 吞吐基准与数值验证记录
 
 ## 适用场景
 
-- 在一块 RTX 4090 上本地服务 Qwen4 大模型
-- 为 Qwen Code 等 OpenAI 兼容客户端提供本地后端
-- 需要长上下文（最高 204,800 位置）的本地推理部署
+- 在单张 RTX 4090 上本地运行 Qwen4-35B-A3B 做推理服务
+- 为本地编码 agent 提供 OpenAI 兼容的模型端点
+- 需要 200K 级长上下文的本地推理实验与吞吐测试
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Native C++/CUDA inference for **Qwen4-35B-A3B on NVIDIA RTX 4090 (24 GB)**.
 > L5: long-context serving and an OpenAI-compatible local API. An independently maintained
-> L145: **No local compilation.** Install a lightweight launcher with npm or PyPI, then let it download the checksum-verif
-> L191: ninfer-serve.exe .\Qwen4-35B-A3B-Heretic-V2-UD-IQ4_XS-MTP1207-Q5_K-DFlash2-Q8_0-Vision.ninfer --ngram-table .\Qwen
+> L205: Qwen Code and other OpenAI-compatible clients use **http://127.0.0.1:8080/v1**,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c96aaf27aa3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8361570cbe38` · [字段定义](../../DATASET.md)*

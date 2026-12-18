@@ -2,9 +2,9 @@
 
 ⭐ 251 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · [官网](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · 个人维护
 
-**面向开发者整理 39 个永久免费 LLM API 的策展清单**
+**面向开发者的42家永久免费 LLM API 编目清单**
 
-一条以条目表形式组织的免费 LLM API 目录，收录 39 个声明为永久免费的提供商，分为第一方模型方 API 与第三方推理托管两类；每个条目按统一字段记录免费模型清单、RPM/RPD 速率限制、是否可通过改 base_url 使用 OpenAI SDK、官方 SDK 列表与速度档位，并声明条目已对照官方文档核验。以 Markdown 清单发布，采用 CC0 许可，接受 PR 更新；README 本身不含安装或运行步骤。
+Awesome 格式的免费 LLM API 目录：收录 42 家声明为永久免费档的 API 提供方，分为第一方提供商 API 与第三方推理托管两类。每条目按统一表格记录免费模型、速率限制（RPM/RPD/TPM）、OpenAI SDK 兼容端点、官方 SDK 与速度档位，并标注地区限制（如 EU/UK 不可用）等注意事项，条目声称对照官方文档核验。以 CC0 许可发布，接受 PR 更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 39 个免费 LLM API 条目，分第一方与第三方推理托管两类
-- 每条目统一记录速率限制、OpenAI 兼容端点、SDK 与速度档位
-- 声明条目对照官方提供商文档核验
-- CC0 许可并接受 PR 更新
+- 42 家免费 LLM API 提供方的结构化条目（模型/速率限制/SDK/速度档位）
+- 每条目标注 OpenAI 兼容端点 base_url
+- 区分第一方模型 API 与第三方开源权重托管两类
+- 条目标注地区限制与核验时间
 
 ## 适用场景
 
-- 为个人 AI 应用找一个无需信用卡的免费 LLM API
-- 对比各免费档位的速率限制与模型可用性后再注册
-- 查找支持 OpenAI SDK 直接替换 base_url 的免费端点
+- 为 AI 应用寻找无需信用卡的免费 LLM API
+- 比较各提供方的速率限制与 SDK 支持
+- 按 OpenAI 兼容端点切换不同免费后端
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: > A curated list of 39 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed
-> L13: ## Why This List - The Most Detailed Free LLM API Directory
+> L3: > A curated list of 42 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed
+> L27:  ## Provider APIs — First-Party Free LLM APIs
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `67ab459300e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3e80212f9d1a` · [字段定义](../../DATASET.md)*

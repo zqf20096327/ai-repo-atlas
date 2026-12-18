@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
 
-**面向 AI agent/仪表盘界面的动画 React 组件库（72 个免费组件）**
+**面向 AI agent/仪表盘/结账界面的动画 React 组件库**
 
-UI Stacks 是一套用 TypeScript、Tailwind CSS 4 和 Motion 编写的动画 React 组件库，面向 AI 聊天、agent 流程、仪表盘、表单与结算等界面。本仓库提供 MIT 许可的 72 个免费组件，每个组件为单个 .tsx 文件，含浅色/深色主题、键盘可访问性与 reduced motion 降级。安装方式包括复制文件、shadcn CLI、以及让编码 agent 通过提示词、agent skill 或 MCP 服务器查找并添加组件。另有付费的 UI Stacks Pro（401 个组件、166 个 block、21 个应用模板），代码不在本仓库。
+UI Stacks 的免费开源组件集：73 个 MIT 许可的 TypeScript React 组件，基于 Tailwind CSS 4 与 Motion 实现，覆盖 AI 聊天、agent 流程、仪表盘图表、表单与结账等界面，含明暗两套主题与可访问性支持、reduced-motion 回退。组件以单文件 .tsx 形式提供，可复制文件、经 shadcn CLI 安装，或通过内置 prompt、agent skill 与 MCP server 让编码 agent 按名查找并安装。Pro 付费版另有 401 个组件不在本仓库内。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ UI Stacks 是一套用 TypeScript、Tailwind CSS 4 和 Motion 编写的动画 Re
 
 ## 能力要点
 
-- 72 个免费组件，MIT 许可，每个为单个 .tsx 文件
-- 提供 shadcn registry、MCP 服务器与 agent skill 供编码 agent 查找和添加组件
-- 浅色/深色主题内置，支持键盘操作与屏幕阅读器标签
-- 动画由 Motion 驱动，系统要求 reduced motion 时回退为静态版本
+- 73 个 MIT 许可组件，每组件一个 .tsx 文件，明暗主题与键盘/屏幕阅读器支持
+- 提供 shadcn registry、MCP server 与 agent skill 供编码 agent 查找安装组件
+- 每个组件在站点附实时 demo、props 表与可粘贴的 agent prompt
+- 设计 token 集中在 styles/tokens.css，组件源码进入用户仓库可任意修改
 
 ## 适用场景
 
 - 为 AI 聊天或 agent 界面添加审批请求、生成进度等组件
-- 用 shadcn CLI 将组件直接加入 React/Next.js 项目
-- 让 Claude Code/Cursor 等编码 agent 通过 MCP 自动查找并安装组件
+- 搭建带动画的仪表盘、图表与统计展示界面
+- 让 Claude Code/Cursor 等编码 agent 自动检索并安装 UI 组件
 
 ## 场景标签
 
- · 领域:前端组件库/开发工具
+ · 领域:前端开发/UI 组件
 
 ## 证据(README 行号)
 
 > L26: **UI Stacks components for AI agents.** Animated React components for the screens people build most: AI chat and ag
 > L32: - **Built to be used by agents.** Each component page has a prompt you can paste into Claude Code, Cursor, Codex or
-> L188: The free set is a slice of the full library. **UI Stacks Pro** adds 401 more components, 166 blocks and 21 full ap
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `58c51aa25ddb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cd71b216e26b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 196 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
-**为开发者和安全研究者提供终端内编码 agent**
+**给终端装一个 Rust 编写的编码 agent，兼顾安全研究与自动化**
 
-Rust 编写的开源终端 AI 编码 agent，受 Claude Code 与 Codex CLI 启发，直接在项目内读取文件、编辑、运行命令并检查结果。核心聚焦编码，可扩展用于安全研究、技术调查与日常自动化。通过订阅、API key 或本地服务器接入模型；可添加 subagents、技能、hooks 和 MCP 服务器扩展。以单二进制分发，支持脚本安装、npm、cargo 源码构建，并提供 Kali 容器镜像。
+Alter Zero 是用 Rust 编写的开源终端 AI 编码 agent，受 Claude Code 与 Codex CLI 启发，直接在项目目录内读取文件、修改代码、运行命令并检查结果；同样一套工具可用于网络安全研究、技术调查与日常自动化。关键机制包括权限模式与变更审批、任务清单跟踪、子代理/技能/钩子/MCP 扩展点、持久会话与内联图片，主打单一二进制与低内存占用（自测空闲 RSS 12.45 MiB）。安装支持 Linux/macOS 一行脚本、Windows PowerShell 脚本、npm、AUR 与源码编译，另提供 Kali 容器镜像。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的开源终端 AI 编码 agent，受 Claude Code 与 Codex CLI 启�
 
 ## 能力要点
 
-- Rust 单二进制，README 给出与其他编码 agent 的空闲内存对比数据
-- 支持多种模型接入：订阅、API key、Ollama/LM Studio 本地模型、OpenAI 兼容自定义 provider
-- 可扩展 subagents、技能、生命周期 hooks、MCP 服务器
-- 提供 Kali Linux 容器运行方式，面向安全研究场景
+- 单 Rust 二进制，自测空闲内存 12.45 MiB 并给出与 OpenCode/Claude Code/Codex CLI 的对比基准
+- 支持订阅登录、API key、本地模型（Ollama/LM Studio）及任意 OpenAI 兼容 provider 配置文件扩展
+- 权限模式、变更审批、任务清单与后台命令等执行控制机制
+- 支持子代理、可复用技能、生命周期钩子与 MCP 服务器扩展
 
 ## 适用场景
 
-- 在终端里让 agent 读代码、改代码、调试并运行测试
-- 对代码仓库做安全漏洞审查与技术调查
-- 通过本地模型在离线/私有环境运行编码 agent
-- 编写自动化脚本处理日志等日常任务
+- 让 agent 定位并修复失败测试、审查代码变更
+- 审查仓库中的安全漏洞并追踪到具体代码
+- 梳理陌生项目的认证流程等机制
+- 编写自动化脚本处理日志并标记重复错误
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ Rust 编写的开源终端 AI 编码 agent，受 Claude Code 与 Codex CLI 启�
 
 ## 证据(README 行号)
 
+> L7: Read, build, debug, and review code with an agent that works alongside you.
 > L36: Alter Zero is an open-source AI coding agent written in Rust, inspired by Claude Code and Codex CLI. It works direc
 > L42: |**Your choice of model**|Connect with a supported subscription or API key, run local models with Ollama or LM Stud
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `60e14d70ba26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fbdde36cbfee` · [字段定义](../../DATASET.md)*

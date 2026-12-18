@@ -2,9 +2,9 @@
 
 ⭐ 71 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/it-at-m/mucgpt) · [官网](https://ki.muenchen.de/ki-systeme/mucgpt) · 组织维护
 
-**面向公共行政部门的 LLM 网页助手平台，支持创建与分享助手**
+**面向公共行政的 LLM 网页助手平台，可创建共享助手**
 
-慕尼黑市 it@M 开发的面向公共行政的 LLM 网页界面：用户与一个可调用工具（含 MCP）的 agent 系统对话，在共享画布上协作，并创建、分享可复用的 assistants（含自有系统提示词与启用工具的 agent 配置）。架构为微服务：React 前端经 Java RefArch API 网关接 OpenID Connect 单点登录，两个 Python FastAPI 服务（LangGraph 编排的核心服务、助手配置服务），配合 PostgreSQL、Redis/Valkey 与 Keycloak。镜像发布于 GitHub Container Registry 并镜像至 openCode registry。MIT 许可。
+由慕尼黑市政府 it@M 团队构建的面向公共行政的 LLM Web 界面。用户与具备工具调用（含 MCP）、共享画布的 agentic 系统对话，并可创建和分享带独立系统提示与启用工具的可复用助手配置。架构为微服务：React 前端（AG-UI 事件流）、Java RefArch API 网关（OIDC 单点登录）、两个 Python FastAPI 服务（LangGraph 编排核心与助手服务）、PostgreSQL、Redis/Valkey 与 Keycloak。容器镜像发布于 GitHub Container Registry 并镜像至 openCode registry；详细配置与运行说明在独立文档站点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- agentic 对话系统，支持工具调用与 MCP
-- 可创建并分享带系统提示词的 assistants
-- 基于 LangGraph 的核心服务与 AG-UI 事件流前端
-- 经 OpenID Connect 提供者做角色与权限管理
+- 面向公共行政的 LLM Web 界面，含角色与权限管理（经 OpenID Connect）
+- Agentic 系统：工具调用（含 MCP）、共享画布协作
+- 可创建并分享可复用的助手配置（系统提示+启用工具）
+- 微服务架构：React + FastAPI(LangGraph) + Java 网关 + PostgreSQL/Redis/Keycloak
 
 ## 适用场景
 
-- 为政府/公共部门搭建内部 LLM 问答平台
-- 为不同业务岗位配置并共享专属助手
-- 需要 SSO 与权限管理的组织内 LLM 部署
+- 为政府部门部署受控的 LLM 对话与助手平台
+- 按业务场景创建并共享定制助手
+- 通过 OIDC/Keycloak 集成组织内部的登录与权限管理
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7c5155b24370` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bec29ead72a3` · [字段定义](../../DATASET.md)*

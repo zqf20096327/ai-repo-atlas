@@ -2,9 +2,9 @@
 
 ⭐ 145 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
-**本地优先的浏览器 AI 摘要扩展：文章/视频/PDF 就地总结**
+**本地优先的浏览器 AI 摘要扩展：在页面内总结文章/视频/PDF**
 
-受 Mozilla Orbit 启发的浏览器扩展，对文章、网页、YouTube/Bilibili 视频、PDF、DOCX 与粘贴文本生成摘要与问答。推理默认在设备端完成：Chromium 走 WebGPU（GPU），Firefox 默认 WebAssembly（CPU）；可选连接本机 Ollama 或 llama.cpp 的 llama-server（仅限 127.0.0.1 回环）；远程 OpenRouter/OpenCode 生成需用户单独勾选同意。功能含句子级溯源高亮、智能检索问答、37 种语言翻译输出、仅提取文本模式。通过 Chrome Web Store 与 Firefox Add-ons 安装，MIT 许可，无遥测后端。
+一款离线优先的浏览器扩展，对网页文章、YouTube/Bilibili 视频、PDF、DOCX、邮件和粘贴文本生成摘要与问答。默认在本机运行：Chromium 下用 WebGPU 走 GPU，Firefox 及回退场景用 WebAssembly 走 CPU；高级用户可连本机 127.0.0.1 上的 Ollama 或 llama-server。本地生成无需账号、后端或 API key；OpenRouter/OpenCode 远程生成需单独同意。支持 37 种输出语言翻译、来源句高亮定位、敏感站点排除缓存。通过 Chrome Web Store 与 Firefox Add-ons 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地优先：分词、推理、检索、缓存均在设备端，无需 API key 或账号
-- WebGPU/WebAssembly 浏览器内推理，可连本机 Ollama 与 llama-server（仅回环地址）
-- 摘要要点点击后滚动定位到源句子的溯源高亮
-- 37 种输出语言翻译，默认 Helsinki-NLP Opus-MT 引擎
+- WebGPU/WebAssembly 浏览器内推理，本地生成无需 API key 与账号
+- 本机 loopback 接入 Ollama 与 llama.cpp llama-server
+- 摘要要点点击跳转页面来源句（grounding 高亮）
+- 37 种输出语言翻译与敏感站点排除缓存
 
 ## 适用场景
 
-- 阅读长文章或论文时在浏览器内直接生成本地摘要
-- 看 YouTube/Bilibili 视频时生成交互式时间轴并跳转关键片段
-- 对 PDF/DOCX 等本地文档提问并保持上下文检索
-- 无网络或注重隐私的环境下离线总结网页内容
+- 阅读长文章或 arXiv 论文时生成摘要并定位原文
+- 总结 YouTube/Bilibili 视频并跳转关键时间点
+- 本地解析 PDF/DOCX 并就内容提问
+- 需要隐私本地推理的邮件与讨论帖摘要
 
 ## 场景标签
 
-`AI 助手` `文档问答` · 领域:对话与助手
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: A local-by-default AI summarizer in your browser for articles, videos, PDFs, DOCX files, and pasted text. It runs on
-> L19: Apogee is an AI browser assistant for articles, videos, emails, and more. In-browser generation uses your GPU with 
+> L53: - **Local by default**: Tokenization, inference, retrieval, and caching happen on your device.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `5401eaf30395` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2126bfc5da6b` · [字段定义](../../DATASET.md)*

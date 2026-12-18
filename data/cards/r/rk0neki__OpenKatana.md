@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/rk0neki/OpenKatana) · 个人维护
 
-**让 AI agent 用代码驱动视频剪辑的开源剪辑引擎**
+**AI agent 驱动的代码化视频剪辑引擎：素材进成片出**
 
-OpenKatana 是一个开源视频剪辑引擎：输入照片、素材与音乐，由用户的 AI agent 调用其 75 个 CLI/MCP 工具生成时间线并完成剪辑，输出保持可编辑项目而非成品片段。提供 ComfyUI Apps、Studio、CLI 与 MCP 四种入口，共享同一项目文件并带版本检查。引擎在无头 Chrome 中逐帧渲染效果，FFmpeg 编码。需要 Python 3.11+ 与 Git，FFmpeg 与受支持浏览器另行安装；生成模型可选、单独安装。
+OpenKatana 是一个开源剪辑引擎，用户的 AI agent 通过 83 个 CLI/MCP 工具操作时间线、排版、转场、相机、音频、3D 与特效，把照片、素材和音乐组装为成片，结果保留为可编辑项目而非扁平视频。提供 ComfyUI Apps、Studio、CLI 与 MCP 四个入口，共用同一项目文件并带版本检查。时间线为 JSON，帧在 headless Chrome 中绘制，FFmpeg 编码。需 Python 3.11+ 与 Git，FFmpeg 与浏览器另行安装；模型可选、单独安装。受 Higgsfield Katana 启发，基于 Comfy 开发者平台构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenKatana 是一个开源视频剪辑引擎：输入照片、素材与音乐，
 
 ## 能力要点
 
-- 75 个 CLI/MCP 工具，agent 写时间线、引擎本地渲染
-- ComfyUI Apps/Studio/CLI/MCP 四入口共享同一项目与修订检查
-- 37 个代码化合成效果（扭曲/光效/时间/模糊/风格化/生成器）
-- analyze_reference 按 60fps 分析参考剪辑并转为时间线设置
+- 83 个工具供 AI agent 驱动剪辑，项目保持可编辑状态
+- ComfyUI Apps/Studio/CLI/MCP 四入口共用同一项目文件
+- 37 个代码定义的合成特效包，全部支持关键帧
+- 本地运行无账号，Apache-2.0，模型可选且单独安装
 
 ## 适用场景
 
-- 把照片文件夹做成有节奏的故事短片
-- 让 agent 按参考视频的节奏剪辑自己的素材配乐
-- 用代码创作 3D 场景产品片与动态文字图形
+- 让 agent 把照片文件夹剪成带节奏的故事片
+- 把实拍素材按音乐自动卡点剪辑
+- 用代码创作 3D 动画产品片与动态图形
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ OpenKatana 是一个开源视频剪辑引擎：输入照片、素材与音乐，
 ## 证据(README 行号)
 
 > L5: OpenKatana is an independent, open-source **editing engine your AI agent drives: your photos, footage and music in, 
-> L144: OpenKatana offers **75 CLI/MCP tools** (see them all). Your agent supplies the creative
-> L218: **Can I use it in ComfyUI without an agent?** Yes, through the Apps.
+> L35: - **Your agent edits, with real tools.** Instead of one prompt-to-video model, your own AI agent cuts real footage
+> L167: OpenKatana offers **75 CLI/MCP tools** (see them all). Your agent supplies the creative
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3843bf70a1f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `40580d4b50b6` · [字段定义](../../DATASET.md)*

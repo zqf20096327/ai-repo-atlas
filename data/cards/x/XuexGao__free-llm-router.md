@@ -2,9 +2,9 @@
 
 ⭐ 82 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/XuexGao/free-llm-router) · 个人维护 · 中文 README
 
-**把 15 家大模型账号池聚合为一个 OpenAI/Anthropic 兼容 API 网关**
+**聚合 15 家供应商账号池的 OpenAI/Anthropic 兼容 LLM 网关**
 
-部署在 Cloudflare Workers（Free 计划即可）的 LLM 网关：聚合 15 家供应商账号池，提供 OpenAI Chat/Responses 与 Anthropic Messages 兼容端点，含流式、工具调用、聚合路由与失败换号；凭据 AES-GCM 加密存 Durable Object，带自动续期、签到与成长任务自动化、子密钥限额（请求数/Token/IP/模型）与用量统计；附带 ChatGPT 式聊天应用与管理面板。需 Node.js 与 Cloudflare 账号，npm 安装后 wrangler 部署。
+部署在 Cloudflare Workers 上的 LLM 网关：把 15 家供应商的账号池聚合为 OpenAI Chat Completions、Responses 与 Anthropic Messages 三种兼容入口，按 provider/model 前缀路由，含账号池选号、失败换号、凭据自动续期、AES-GCM 加密落盘。附带管理面板（供应商/任务/用量/密钥等 7 个视图）、一键签到与成长任务自动化，以及一个 ChatGPT 式聊天应用。需 Cloudflare 账号（Free 计划）与 Node.js/wrangler 部署；不支持 previous_response_id 等有状态特性。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- OpenAI 兼容网关与 Anthropic Messages API（含 count_tokens），给 Claude Code / Codex CLI 等客户端接入
-- 15 家供应商账号池，聚合路由按积分到期顺序选渠道，失败自动换号
-- 凭据 AES-GCM 加密存 Durable Object SQLite，12 家支持自动续期
-- 子密钥可限请求数、Token、来源 IP 与可用模型，只能调 /v1/*
+- 统一 Provider 接口接入 15 家供应商，模型名前缀路由与 aggregate 聚合选路
+- 提供 OpenAI、Responses、Anthropic Messages 三种兼容 API 与 count_tokens 本地估算
+- 子密钥可限制用量、模型、来源 IP（CIDR），仅可调 /v1/*
+- 凭据 AES-GCM 加密存 Durable Object SQLite，每小时 cron 过期前自动续期
 
 ## 适用场景
 
-- 把多家供应商账号聚合成一个 API 基址给本地 CLI 客户端用
-- 给团队成员签发带用量与模型限制的子密钥
-- 在 Cloudflare Workers 免费计划上自托管 LLM 网关与聊天界面
-- 自动完成各供应商的签到与成长任务
+- 为 Claude Code / Codex CLI 等客户端提供统一的免费账号池入口
+- 给团队签发受限子密钥并统计各模型用量
+- 自动化完成多家供应商的签到与成长任务
 
 ## 场景标签
 
-`模型网关` `聊天机器人` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6a16d2b46157` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `637d7aa92e1f` · [字段定义](../../DATASET.md)*

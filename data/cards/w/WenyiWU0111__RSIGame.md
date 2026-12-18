@@ -1,10 +1,10 @@
 # WenyiWU0111/RSIGame
 
-⭐ 182 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/WenyiWU0111/RSIGame) · [官网](https://huggingface.co/spaces/RSIGame/rsigame-page) · 组织维护 · 中文 README
+⭐ 182 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/WenyiWU0111/RSIGame) · [官网](https://huggingface.co/spaces/RSIGame/rsigame-page) · 个人维护 · 中文 README
 
-**用智能体循环自主开发并迭代改进生成式游戏的框架**
+**给研究者的代理式游戏开发框架：自迭代改进生成的游戏**
 
-RSIGame 是一个自主智能体游戏开发框架：内层每轮执行探索-诊断-修改-验证，由智能体实际运行游戏并记录证据，修复智能体据单一目标改代码，独立智能体回放验证；外层由全局质量监控保存最佳检查点并检测饱和或回归。支持 Godot 与 Phaser 两种引擎，依赖 GameCraft-Bench 提供任务与评分。要求 Linux/macOS，需配置模型 API key、Node 20+ 修复智能体及 Godot 等运行环境；数据与评分产物发布在 Hugging Face 数据集。
+以「探索-诊断-编辑-验证」内循环加全局质量监控外循环组织的自主游戏开发框架：代理运行可执行游戏收集日志、截图等证据，定位改进目标并修订代码，独立代理回放验证改动，外循环保留最佳检查点并在连续饱和时停止或接受高层引导开启新阶段。支持 Godot 与 Phaser 两类引擎，提供 GameCraft-Bench 回放评分、令牌成本记账，并包含将开发经验内化到生成模型的训练管线。需 Linux/macOS、模型 API key 及 Godot、Node 等依赖，面向复现论文实验的游戏生成研究者。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ RSIGame 是一个自主智能体游戏开发框架：内层每轮执行探索-�
 
 ## 能力要点
 
-- 探索-诊断-修改-验证的本地循环与全局质量监控/饱和检测的外层循环
-- 支持 Godot 与 Phaser 两种游戏引擎的统一评分（GameCraft-Bench rubric）
-- 通过回环代理记录全部模型调用的 token 与成本账目
-- 提供经验内化训练的数据管线与训练代码（data_pipeline/、training/）
+- 内循环四阶段：探索、诊断、编辑、验证，逐轮改进可执行游戏
+- 外循环全局质量监控：保留最佳检查点，检测饱和与回归
+- 回环代理统计全部模型调用的 token 与成本明细
+- 提供经验内化训练管线与数据构建脚本，可复现论文结果
 
 ## 适用场景
 
-- 对已生成的游戏基础版本做长期自动迭代改进
-- 在 GameCraft-Bench 任务上复现论文中的基准实验
-- 按预算控制开发轮数并自动在饱和时停止
+- 复现论文中 140 个 GameCraft-Bench 任务的游戏改进实验
+- 让代理在固定预算内多轮迭代改进已生成的 Godot/Phaser 游戏
+- 用评分脚本按 GameCraft-Bench 规则对生成的游戏打分
+- 从回放记录构建监督语料并训练生成模型
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` `模型评测` `微调` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L38: >We introduce **RSIGame**, an autonomous agentic game development framework with recursive self-improvement. **RSIG
-> L63: **The inner loop**, once per round:
-> L92: **GameCraft-Bench** supplies the tasks, rubrics and replay harness. It is a
+> L40: >We introduce **RSIGame**, an autonomous agentic game development framework with recursive self-improvement. **RSIG
+> L91: pip install -e .
+> L196: Both engines are scored by the same GameCraft-Bench rubric,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `0e373fb7d5d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c5523cd68c96` · [字段定义](../../DATASET.md)*

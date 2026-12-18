@@ -2,9 +2,9 @@
 
 ⭐ 113 · TypeScript · ISC · 推送 2026-12-16 · [GitHub](https://github.com/moonrunnerkc/swarm-orchestrator) · [官网](https://github.com/moonrunnerkc/swarm-orchestrator#readme) · 个人维护
 
-**本地模型驱动的编码 agent：改代码并附签名验证证据**
+**本地编码 agent：改代码并用独立验证器签名证据**
 
-运行于本地模型的编码 agent：接收 git 仓库中的工程任务，在树的副本上修改代码，用模型未编写的测试逐条核验需求，失败则修复，最终返回补丁与完成情况报告。依赖 Node 22.13+、Ollama 或 OpenAI 兼容端点、Docker 守护进程（容器无网络隔离运行，`--host` 可本机运行）。草拟的检查需用户批准，验证记录带签名以实现防篡改。面向希望在本地用 AI 完成编码任务的开发者。
+面向在 git 仓库中执行工程任务的开发者：本地模型在副本树上修改代码，独立包 Swarm Verify（不含语言模型）在干净 checkout 上于基线与变更两端重跑项目检查，逐项判定需求并签名，返回 patch 与报告。编码模型不可代写检查结论，无执行证据的需求标记为 unverified。机制上依赖 Node 22.13+、git、Ollama 或 OpenAI 兼容端点，默认在无网络容器中执行命令与检查，--host 可宿主运行但报告会标注非隔离。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在代码副本上修改并返回补丁与逐条需求状态报告
-- 每次验证生成签名记录，补丁或报告被改动后不再匹配
-- 草拟检查在终端中供批准/编辑/拒绝，未经审阅的草稿会在报告中标注
-- 支持从代码示例学习约定规则并作为后续运行的要求
+- 验证器独立于语言模型，重跑基线与变更两端检查并签名结果
+- 检查用例由另一次模型调用起草，用户可批准、编辑或拒绝
+- 仓库规范（swarm init --learn）经审批后成为每次运行的检查需求
+- 对触碰单次令牌等场景自动加入安全需求，用真实请求从独立容器检查
 
 ## 适用场景
 
-- 让本地模型按任务描述自动修改代码并拿到可核验的补丁
-- 为每个任务需求补充独立于模型的测试检查
-- 在容器隔离环境下运行 AI 编码任务，避免接触凭证与网络
+- 让本地模型完成带测试验证的代码修改任务
+- 为仓库沉淀团队规范并在每次运行中自动检查
+- 对涉及单次令牌等安全敏感变更做请求级检查
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: Swarm is a coding agent that runs on a local model. Give it an engineering task in a git
-> L15: - Ollama with at least one model installed, or any OpenAI-compatible
-> L24: npm install -g swarm-orchestrator
+> L6: Swarm is a coding agent whose results are judged by a verifier it cannot influence.
+> L13: `swarm run` is the loop around the verifier. Give it an engineering task in a git repository:
+> L25: - Node 22.13 or newer, and git.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2fa93e4c61de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6c11283666c9` · [字段定义](../../DATASET.md)*

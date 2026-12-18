@@ -2,9 +2,9 @@
 
 ⭐ 205 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**团队自托管运行多个编码 agent 的控制平面**
+**在自有基础设施上批量运行与管理编码 agent 的控制平面**
 
-pi-dispatch 是一个在用户自己的电脑或服务器上后台运行 pi 编码 agent 的控制平面。每个任务在一次性密封容器中执行，到达支出上限即停止，并在网页控制台上实时展示。支持三种监督模式（in/near/out of the loop）：从跟随执行、agent 提问暂停等待答复，到定时/标签/评论触发并由第二个 agent 审查变更。在 GitHub/GitLab 项目上默认停在待审变更，由人决定是否合入。安装依赖 Docker 与 Node.js 22.19+，通过 npm 分发。
+pi-dispatch 让用户从陪伴单个编码 agent 转向在后台同时运行多个：作业由触发器（定时、issue 标签、评论）启动，运行在用后即弃的隔离容器中，受花费上限约束，进度在本地网页控制台实时展示。GitHub/GitLab 项目上默认停在提案变更处，由人决定是否合入；可选第二个 agent 做评审。本身免费开源，模型调用费用由用户自己的 AI provider key 或订阅承担。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ pi-dispatch 是一个在用户自己的电脑或服务器上后台运行 pi 编�
 
 ## 能力要点
 
-- 在自有基础设施上后台运行多个编码 agent，支持定时、issue 标签、评论等触发方式
-- 每个任务在用后即弃的密封容器中运行，支持支出上限控制
-- 第二 agent 审查机制与 Zero touch 指标（按项目统计需要人工介入的频率）
-- 本地网页控制台实时查看任务，支持受信任浏览器与 token 登录
+- 作业在一次性密封容器中运行，到期自动停止
+- 支持 in loop / near loop / out of loop 三级参与度，按工作类型分别设置
+- 标签、评论、定时等触发器自动启动作业，附带排队与合流机制
+- Zero touch 指标按项目统计 7/30/90 天内需要人工介入的频率
 
 ## 适用场景
 
-- 夜间定时批量修复 issue 并由 AI 预审后人工合入
-- 给仓库 issue 打标签自动触发修复任务
-- 在自有服务器上管理一组并行工作的编码 agent 并控制预算
+- 给 issue 打标签自动触发修复作业并人工审核变更
+- 夜间定时批量整理代码
+- 在自有服务器上以预算上限托管多个编码 agent
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
 > L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
+> L74: npm install --save-exact @edgehero/pi-dispatch@5.7.7 @edgehero/pi-dispatch-admin@5.7.7 @earendil-works/pi-coding-ag
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a712b58d1f52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `bce7b49da390` · [字段定义](../../DATASET.md)*

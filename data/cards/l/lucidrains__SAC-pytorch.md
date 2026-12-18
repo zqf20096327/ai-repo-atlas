@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucidrains/SAC-pytorch) · 个人维护
 
-**Soft Actor-Critic 强化学习算法的 PyTorch 实现**
+**PyTorch 实现的 Soft Actor-Critic 及多种改进算法库**
 
-以 PyTorch 实现的 Soft Actor-Critic 及其多项改进：基础 SAC 之外还提供 Soft Mellowmax 单 critic 变体（仅在恰好一个 critic 时支持）和 DAMPER 回报优先梯度控制。使用方式为导入 SAC 类并传入 actor 与 critics 构造智能体，附带 LunarLander 训练脚本，用 uv 运行。README 大部分篇幅为约 20 篇所引论文的 BibTeX 引文。未提供安装包或文档站。
+以 PyTorch 实现强化学习算法 Soft Actor Critic（SAC），并集成多项论文改进：Soft Mellowmax 单 critic 插值、DAMPER 回报优先梯度控制、按 horizon 分组的 critic 集成与归一化 actor 更新。以 Python 包形式提供，附 LunarLander 训练脚本，可用 uv 直接运行玩具训练；README 主体为算法使用示例与 25 篇参考文献的 BibTeX 引文。面向需要使用或研究 SAC 类连续控制算法的开发者与科研人员。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SAC 基础算法的 PyTorch 实现，通过构造 actor/critic 使用
-- 支持 Soft Mellowmax 单 critic 变体（仅限一个 critic）
-- 支持 DAMPER 回报优先梯度控制，含命令行开关
-- 附 LunarLander 训练脚本，可用 uv 运行
+- PyTorch 实现 Soft Actor Critic 算法
+- 支持 Soft Mellowmax 算子（仅单 critic 时）
+- 支持 DAMPER 回报优先梯度控制
+- 支持 Horizon Split 多 horizon critic 集成
 
 ## 适用场景
 
-- 在连续控制任务上训练 SAC 智能体
-- 实验 Soft Mellowmax、DAMPER 等 SAC 改进
-- 机器人或游戏环境中做 model-free 强化学习研究
+- 训练连续动作空间的强化学习智能体
+- 复现或对比 SAC 及其改进论文的算法效果
+- 在机器人控制类任务中做模型-free RL 实验
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L1: ## SAC (Soft Actor Critic) - Pytorch
 > L3: Implementation of Soft Actor Critic and some of its improvements in Pytorch. Interest comes from watching this lectu
+> L20: Single-critic soft mellowmax (Gan et al.) smoothly interpolates between the mean and the min across reward lanes. I
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `28adcefdf2b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2eecac579574` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # woodti/noda
 
-⭐ 141 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 个人维护 · 中文 README
+⭐ 141 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 组织维护 · 中文 README
 
-**让 Claude Code/Codex 画架构图并在 macOS 原生白板中精修**
+**让 Claude Code/Codex 生成并可本地精修的 macOS 原生白板绘图应用**
 
-纯 Swift 编写的 macOS 白板应用（约 3.5 MB，无 Electron），提供 `noda` CLI 与 Agent Skill，供 Claude Code、Codex 等编码 agent 创建、检查、增量修补和导出图表；用户随后在画布上拖拽、改线、调样式，agent 修改支持热重载与单步撤销。支持手绘/建筑双视觉引擎、7 主题、多页工作簿、思维导图、结构化表格、Mermaid 与 .excalidraw 双向转换。画布功能 100% 离线可用，AI Studio 为可选项。要求 macOS 26+ 与 Apple Silicon。
+纯 Swift 编写的本地优先 macOS 白板/图表应用，无需 Electron，附 noda CLI 与 Agent Skill。AI 编码代理（Claude Code、Codex、Cursor、OpenCode）扫描代码库后生成或热更新 .noda 架构图，用户可拖拽布局、切换手绘/工程蓝图双风格、撤销代理编辑。支持架构图、思维导图、结构化表格、Markdown/Mermaid/.excalidraw 双向转换与 2× PNG/SVG 导出。文件存于本地 JSON，无云锁定。限制：仅 macOS 26+ Apple Silicon，暂无实时多人协作。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- `noda` CLI 支持 create/patch/mermaid 命令，agent 编辑画布热重载并可 ⌘Z 撤销
-- 手绘（Excalidraw 风格）与建筑（Draw.io 风格）双引擎一键切换，7 主题 5 网格背景
-- 本地 JSON 文件存储（~/Documents/Noda/），支持全文搜索、拼音检索与 Spotlight 索引
-- AI Studio 可接 DeepSeek、Apple Intelligence、OpenAI 兼容端点或本地 Ollama
+- noda CLI 支持 create/patch/mermaid 命令，画布热重载并记录 ⌘Z 撤销快照
+- Excalidraw 手绘风与 Draw.io 工程蓝图风一键切换，含 7 主题 5 网格背景
+- 本地 JSON 文件 + Finder/Git/iCloud 兼容，全文搜索支持中文拼音首字母
+- 内置 AI Studio 支持 DeepSeek、Apple Intelligence、OpenAI 兼容端点与本地 Ollama
 
 ## 适用场景
 
-- 让编码 agent 扫描仓库并生成服务架构图
+- 让编码代理扫描仓库后自动绘制服务架构图
+- 在 PR 中导出 2× PNG 架构图到 docs 目录
 - 把 RFC 文档转成思维导图与对比表格
-- 为 PR 导出高分辨率架构图 PNG
-- 离线管理与 Git 版本化本地图表文件
+- 本地维护可 Git 版本化的图表工作簿
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/图表绘制
 
 ## 证据(README 行号)
 
-> L50: > Noda gives **Claude Code**, **Codex**, and other coding agents a native CLI (`noda`) and Agent Skill to create, i
-> L174: All canvas, CLI, mind map, table, gallery, and export features work 100% offline with no API key. If you also want
+> L38: > **Noda** is a local-first, **pure Swift macOS whiteboard and diagramming app** (zero Electron, zero third-party d
+> L114: - **Built-In AI & Skills Studio (`⇧⌘A`)**: Generate diagrams, mind maps, tables, or surgical patches inside the ap
+> L163: - **Do I need an API key to use Noda or the `noda` CLI with Claude Code / Codex?**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dc9c89d6c897` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b92e6513d544` · [字段定义](../../DATASET.md)*

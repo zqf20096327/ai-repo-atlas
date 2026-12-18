@@ -2,9 +2,9 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GZX2211/dsh-Visual-Workflow) · 个人维护 · 中文 README
 
-**基于 DeepSeek Harness 的可视化 Agent 编排平台**
+**基于 DeepSeek Harness 的可视化 Agent 编排平台插件**
 
-以 DSH 插件形式运行的可视化 Agent 编排平台，将工作流、Agent Team、元编排、人类在环与组织记忆组合在同一工作台。支持固定 Workflow 与 Agent 自主调整组织结构两种方式，运行中可实时干预、断点续跑；子代理节点可独立配置 system prompt、模型、工具组合与迭代上限；可一键发布为 OpenAI 兼容 REST API 服务；数据库节点支持 SQLite 与 MySQL/PostgreSQL 及向量检索；提供定时触发、经验入库与召回机制。需 DeepSeek Harness 0.2.1-rc.2 宿主，经 dsh plugin 命令安装。
+以 DeepSeek Harness 插件形式安装的可视化编排工作台，将固定 Workflow、Agent Team、元编排、人类在环与组织记忆组合在同一画布中。节点分为父代理、子代理、任务、数据库、阶段、团队等类型，支持独立配置 system prompt、模型、工具组合与迭代上限；父代理通过 wf_run_node 等工具自主推进流程。提供流程编排与 API 服务两种模式，后者可发布为 OpenAI 兼容的 REST 服务。数据持久化于 ~/.dsh/visual-workflow/，仅提供 Windows 安装流程，且要求宿主版本 0.3.0-rc.3。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Agent 元编排：根据任务生成、调整组织结构并通过反馈持续演化
-- 人类在环实时调整：编排器实时感知拓扑变化，运行中可观察可纠偏
-- 双模式：流程编排模式与 OpenAI 兼容 REST API 服务模式
-- 经验入库/召回/评价工具（wf_experience_*）与组织资产管理
+- Agent 元编排：根据任务生成、调整组织结构，并通过经验反馈入库（wf_experience_* 工具）
+- 人类在环：运行中修改流程后编排器实时感知并动态调整，画布与编排保持一致
+- 双模式：流程编排模式支持断点续跑；API 服务模式一键发布 OpenAI 兼容 REST 服务
+- 数据库节点支持 SQLite/MySQL/PostgreSQL，内置向量检索并降级 BM25
 
 ## 适用场景
 
-- 设计并运行多 Agent 协作的长流程工作流
-- 把工作流一键发布为 API 服务接入外部应用
-- 通过暂停节点在关键步骤进行人工审查
-- 连接知识库做检索增强的任务编排
+- 拖拽节点设计多 Agent 工作流并在运行中实时干预纠偏
+- 把编排好的流程发布为 API 服务接入外部应用
+- 将多个角色节点组成 Agent Team 协作完成任务
+- 连接本地或服务器数据库作为知识库供代理检索
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `RAG` · 领域:Agent 开发
+`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: 可视化 Agent 编排平台
 > L3:  基于 DeepSeek Harness 打造的可视化 Agent 编排平台
-> L20: 项目将 **工作流（Workflow）、智能体团队（Agent Team）、元编排（Meta-Orchestration）、人类在环（Human-in-the-loop）和组织记忆（Organizational Memory）**
+> L54:  - 将多个角色节点拖入团队卡片，连通官方 Agent team 机制，将自定义配置连通 teammate，可精确控制其协作行为，使用模型，工具组等，runtime 和协调工具由官方机制负责。
+> L199: dsh plugin --profile web add "github:GZX2211/dsh-Visual-Workflow#main"
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `07dc9c9cb489` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6efd587d8bee` · [字段定义](../../DATASET.md)*

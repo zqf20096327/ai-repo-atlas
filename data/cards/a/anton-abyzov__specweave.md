@@ -2,9 +2,9 @@
 
 ⭐ 179 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anton-abyzov/specweave) · [官网](https://spec-weave.com) · 个人维护
 
-**给 AI 编码代理用的规格驱动 CLI：交接与完成证明存于 git**
+**让多个 AI 编码代理通过 git 规格接力交接的 CLI**
 
-以 npm 包分发的 CLI 工具，把规格（spec.md）、任务与完成证明（ledger.jsonl）以增量文件夹形式存入 git；提供 handoff/pickup 命令在不同工具、账号、机器或云会话间交接任务，task done 需通过测试命令并记录证据，verify/review 运行测试与跨模型审查。init 写入 AGENTS.md 与 CLAUDE.md，技能以插件或项目副本暴露给代理；可选技能支持 GitHub、Jira、Azure DevOps 同步。需 Node.js 20.12.0+，无后台常驻进程。
+以 CLI 形式提供的规格驱动开发工具：将规格（spec.md）、任务与完成证据（ledger.jsonl）存于 git，供 Claude Code、Codex、Cursor、Copilot 等编码代理接力使用。核心机制包括 handoff/pickup 跨工具交接、auto-handoff 用量阈值自动交接、task done 命令拒绝失败测试并记录证据、七项核心加四项可选技能（术语表、Jira/Azure DevOps 同步等）。需 Node.js 20.12.0+，npm 全局安装，MIT 许可，另有配套桌面应用 Persi。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- hand off / pick up 两词完成跨工具、账号、机器的任务交接
-- task done 拒绝失败测试并把退出码与输出尾部存入 append-only 账本
-- 7 个核心技能 + 4 个可选技能，同一技能覆盖 Claude Code、Codex、Grok
-- auto-handoff 在接近用量上限时自动交接；report 生成 HTML 时间线
+- "hand off"/"pick up" 两个词实现跨工具、跨账号、跨机器的任务交接
+- task done --run 拒绝失败测试，退出码与输出尾部存入 ledger 作为完成证据
+- 七项核心技能 + 四项可选技能，通过插件或项目副本暴露给编码代理
+- 可选同步 GitHub（一等支持）、Jira 与 Azure DevOps
 
 ## 适用场景
 
-- 在同一功能开发中把工作从 Claude Code 交接到 Codex 继续
-- 多代理并行开发时通过账本文件协调任务认领与关闭
-- 需要合规审计轨迹的开发团队记录每个增量的证据
+- 会话 token 用尽时把任务交接给另一个 AI 工具或账号继续
+- 多个代理并行开发不同任务，通过提交的文件协调
+- 团队需要合规审计轨迹与规格化的验收标准
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6:  Intent-first development: settle what you want before the code, hand the work between Claude, Codex, Grok and any o
-> L21: `init` writes `AGENTS.md` (read by Codex, Grok, Cursor, Gemini and Copilot), a two-line `CLAUDE.md` that imports it
+> L79: The CLI is the product and runs in any tool or in CI. The skills expose it to coding agents: the plugin answers to 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bbfc2228ff3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cf2b3215497a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kesha-antonov/react-native-chat) · [官网](https://kesha-antonov.com/react-native-chat) · 个人维护
 
-**React Native/Web 聊天 UI 组件库，支持流式 AI 消息**
+**React Native 与 Web 应用的聊天 UI 组件库**
 
-面向 React Native 与 Web 开发者的聊天界面组件库，提供消息列表、表情回应、滑动回复、快捷回复、图片/视频/语音消息、链接预览、深色模式主题、i18n 等功能，并支持逐 token 的流式 AI 回复展示（带打字光标与停止控件）。TypeScript 编写、兼容 Expo，可作为 react-native-gifted-chat 的直接替换，附 codemod 迁移命令。安装通过 npx expo install 一条命令完成，需搭配 reanimated 等同伴库。AI 能力限于消息的流式渲染，模型接入由开发者自行实现。
+面向 React Native 与 react-native-web 应用的聊天界面组件库，提供聊天列表、表情回应、滑动回复、语音/视频消息、图片查看器、链接预览、暗色主题与 i18n 等 UI 能力；内置流式 AI 消息渲染（逐 token 显示、停止控件），由开发者自行接入后端与模型。通过 npm/Expo 安装，提供从 react-native-gifted-chat 迁移的 codemod 与 Expo Snack 在线示例。MIT 许可，TypeScript 编写。
 
 ## 筛选速览
 
@@ -21,19 +21,19 @@
 ## 能力要点
 
 - 流式 AI 消息渲染：逐 token 显示、打字光标与停止控件
-- 消息列表/表情回应/滑动回复/图片查看器/语音视频录制等完整聊天 UI
-- gifted-chat 的 drop-in 替换，提供 codemod 一键迁移
-- TypeScript 定义完整，支持 Expo 与 react-native-web
+- 聊天列表、表情回应、滑动回复、语音/视频消息、图片查看器等 UI 功能集
+- 兼容 Expo 与 react-native-web，提供 gifted-chat 迁移 codemod
+- 组件可完全自定义覆盖，暗色主题支持运行时切换
 
 ## 适用场景
 
-- 为 React Native 应用搭建聊天界面并接入自己的 LLM 后端
-- 从 react-native-gifted-chat 迁移升级
-- 构建带表情回应、语音消息的客服或社区聊天
+- 为 React Native 应用快速搭建聊天界面
+- 在应用内渲染 AI 对话的流式回复
+- 从 react-native-gifted-chat 迁移现有聊天代码
 
 ## 场景标签
 
- · 领域:移动开发/前端组件库
+ · 领域:移动/Web 开发组件库
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `759f0dc69e91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fa13b685ec6a` · [字段定义](../../DATASET.md)*

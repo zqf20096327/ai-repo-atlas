@@ -2,15 +2,15 @@
 
 ⭐ 178 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss) · [官网](https://registry.comfy.org/nodes/ausboss-nodes) · 个人维护
 
-**面向图像与视频 ComfyUI 工作流的作者自用节点包**
+**ComfyUI 图像与视频自定义节点包：点选/文字打码、扩图修补与放大**
 
-作者为自己 ComfyUI 工作流编写的自定义节点集合，持续更新。覆盖交互式遮罩（点击或按名称）、拖拽手柄的裁剪/旋转/填充、修复与外绘后用 stitcher 保留原始像素、分块放大、视频剪辑时间线、文件夹批处理、布局框与 LoRA 栈等。依赖 ComfyUI 自带的 Pillow、NumPy、Torch、PyAV，不自动下载权重；通过 ComfyUI-Manager、comfy CLI 或 git clone 安装，并提供 skill 文件供 AI agent 学习其视频工作流。
+作者为自己 ComfyUI 工作流编写的自定义节点集合，持续更新。图像侧提供点击或按名称生成蒙版、拖拽手柄完成裁剪/旋转/填充、Stitch Inpaint 保留原始像素的修补与外扩、分块放大、文件夹批量处理、A/B 对比与 LoRA 堆叠加载；视频侧提供时间线裁剪、变换与帧率调整。节点通过 ComfyUI-Manager 或 git clone 安装，依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，不自行下载权重，并附带 agent 技能文件供 Claude Code 等编码代理学习使用其工作流。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Mask by Touch 点击取掩码，Mask by Name 按文字描述取掩码
-- 裁剪/旋转/填充输出 stitcher，配合 Stitch Inpaint 恢复未被修改的原始像素
-- Upscale 节点支持 SeedVR2、Kandinsky SR 与放大模型，一次运行中多方案对比
-- npx skills add 提供 SKILL.md，供 Claude Code/Codex/Cursor 等 agent 学习使用
+- Mask by Touch 点击取蒙版、Mask by Name 文字描述取蒙版与抠图
+- Stitch Inpaint：修补/外扩后未要求修改的像素恢复为原图
+- SeedVR2、Kandinsky SR 或放大模型可一次运行内对比输出
+- 提供 npx skills add 安装的 agent 技能文件与示例工作流
 
 ## 适用场景
 
-- 为局部重绘和外绘工作流准备画布并保留原图像素
-- 批量勾选文件夹中的图片跑同一工作流
-- 在节点内比较多个放大模型的效果后选用
-- 让 AI agent 按文档帮自己配置和运行视频工作流
+- 为局部重绘快速生成物体蒙版并保留原图其余部分
+- 把照片旋转、填充到新比例后外扩补全背景
+- 批量对文件夹里的图片运行同一工作流
+- 让编码代理读取技能文件后帮忙搭建视频工作流
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L2:  ComfyUI nodes for image and video work.
-> L12: I made these nodes for my own ComfyUI workflows, mostly because I wanted features I couldn't find in other packs. I
-> L22: - **Upscale:** make a picture or a video larger and sharper with SeedVR2, Kandinsky SR or an upscale model, and com
+> L13: I made these nodes for my own ComfyUI workflows, mostly because I wanted features I couldn't find in other packs. I
+> L39: In **ComfyUI-Manager**, open the Custom Nodes Manager, search for **AusBoss** and install it. From the command line
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `852812875300` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `50d0685f03cb` · [字段定义](../../DATASET.md)*

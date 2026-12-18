@@ -1,10 +1,10 @@
 # Sma1lboy/rove
 
-⭐ 202 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
+⭐ 202 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
 
-**统一终端工作区：并行管理多个编程 Agent 会话**
+**在一个终端工作区并排运行多个编程 agent CLI**
 
-一个终端内的 Agent 编排工作区（ADE）：在同一窗口并排运行 Claude Code、Codex、Copilot 等多个编码 Agent CLI，每个任务独立 git worktree 与分支，断开后会话继续运行。提供任务切换引擎、Agent 间直接通信（rove api）、Kanban 工作看板、定时/触发式例程、SSH 多机接入，并可通过 TUI、桌面应用、浏览器和手机访问同一会话。基于 Bun ≥ 1.3.11 运行，MIT 许可，由个人 Jackson Chen 维护。
+Rove 是面向终端的 agentic 开发环境：把任务分派给 Claude Code、Codex、Copilot 等 agent CLI，每个任务在独立的 git worktree 与分支中运行，断开后 agent 仍在主机继续执行并可在终端/浏览器/桌面应用/手机重新接入。要求用户 PATH 中已有至少一个 agent CLI；支持 agent 间通过 `rove api` 互派任务、定时/CI 触发的例程、Kanban 看板（mod 安装）、SSH 多机注册、WeChat/Lark 收发消息。安装依赖 Bun ≥ 1.3.11，原生 Windows 额外需要 Node.js 与 Git Bash。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 每任务独立 git worktree 与分支，多 Agent 并行互不覆盖
-- 配额耗尽时将任务切换到另一引擎并接续同一分支
-- rove api 提供脚本与 Agent 可调用的任务模型
-- 同一会话可在终端、桌面应用、浏览器、手机访问
+- 一个 agent 可将任务拆分并交给其他 agent CLI，结果回传到对应标签页
+- 每任务独立 git worktree 与分支，会话可在终端退出/SSH 断开后继续
+- 同一会话可在 TUI、浏览器（rove --web）、桌面应用与手机 QR 扫码查看
+- Mods 机制（rove-mod.toml）可扩展面板、命令与引擎，支持 npm/bun/npx 安装
 
 ## 适用场景
 
-- 在多个编码 Agent 间分配和切换开发任务
-- 断开 SSH 后让 Agent 在主机上继续工作
-- 从手机或聊天应用查看和回复 Agent 会话
-- 用 Kanban 和定时例程管理例行开发工作
+- 一个 agent 用量耗尽时把任务切给另一个 agent 继续同一分支
+- 并行跑重构、修 bug、代码审查等多个任务互不覆盖文件
+- 从手机或聊天应用查看并回复正在运行的编码 agent
+- 用 Rove API 把任务编排接入脚本或让 agent 驱动任务循环
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Rove is an agentic development environment (ADE) for your terminal. Claude Code, Codex, Copilot and a dozen more wor
+> L3:  Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Antig
 > L37:  Any agent CLI. Pick one per task. Built in: Claude Code, Codex, GitHub Copilot, Kimi Code, Pi, OMP, IBM Bob. From 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f87fd27501db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8da64fc86b45` · [字段定义](../../DATASET.md)*

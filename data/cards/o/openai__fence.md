@@ -2,9 +2,9 @@
 
 ⭐ 193 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/openai/fence) · 组织维护
 
-**给 GitHub Actions 加出口过滤与 runner 锁定的安全 Action**
+**GitHub Action：为 CI 作业做出站流量过滤与运行器锁定**
 
-一个 GitHub Action，用作 GitHub 托管 Linux runner 的出口过滤与锁定：默认阻断未允许的出站连接、关闭免密 sudo、关闭 Docker 访问，并在 job 摘要与日志中报告网络活动。支持 allowlist（域名/IP/端口/协议/CIDR/通配符，上限 64 条）、audit 模式先行观察、Artifacts/Pages 存储端点放行选项。仅支持 GitHub 托管 x64 runner（ubuntu-24.04/26.04/latest），要求运行在经审核的 Azure 或 AWS 宿主上，GCP 等平台会中止；README 说明其并非完整沙箱。
+Fence 是一个 GitHub Action，用于 GitHub 托管 Linux 运行器的出站过滤与锁定。默认阻止未在允许清单中的出站连接、关闭无密码 sudo、默认禁用 Docker，并在作业摘要与日志中输出网络活动报告；提供 audit 模式在不阻断的情况下列出会被阻止的流量以辅助生成允许清单。仅支持 Azure/AWS 托管的 x64 Ubuntu 运行器，GCP 等不受支持平台会停止；使用时需按验证版本的完整 commit SHA 固定引用。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 默认阻断出站连接、关闭免密 sudo 与 Docker 访问
-- audit 模式先行观察并自动建议 allowlist 条目
-- job 结束输出网络活动报告（表格与 FENCE_REPORT_JSON）
-- hostnames 后台刷新 DNS 并在返回新地址前校验防火墙规则
+- 出站连接默认阻断，允许清单支持 IPv6、自定义端口、TCP/UDP、CIDR 与主机名通配符（上限 64 条）
+- audit 模式在不阻断的前提下报告将被阻止的活动并建议允许清单条目
+- 阻止模式在返回地址前校验防火墙规则，并在作业生命周期内持续检查
+- 作业结束后生成网络活动表与 FENCE_REPORT_JSON 报告
 
 ## 适用场景
 
-- CI 工作流中防止后续步骤把数据发往未知目的地
-- 先跑 audit 模式摸清依赖再收紧为 block 模式
-- 供应链安全场景下锁定 GitHub 托管 runner
+- 限制 CI 工作流步骤向意外目的地发送数据
+- 先跑 audit 模式摸清工作流所需的出站目标，再切换到阻止模式
+- 在托管运行器上默认关闭 Docker 与 sudo 访问
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L12: A GitHub Action for egress filtering and runner lockdown.
 > L29: By default, Fence:
-> L126: - Supported runners must run on a reviewed Azure or AWS host. An Ubuntu label does not identify the cloud. Fence s
+> L130: - Supported runners must run on a reviewed Azure or AWS host. An Ubuntu label does not identify the cloud. Fence s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8c371bcce7d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fdabcf4fb1f0` · [字段定义](../../DATASET.md)*

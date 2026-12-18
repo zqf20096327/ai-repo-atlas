@@ -2,9 +2,9 @@
 
 ⭐ 76 · Shell · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
 
-**一键向 AWS 账户部署自托管 AI 编码 Agent 的安装器**
+**向 AWS 账户自托管部署全栈 AI 编码 Agent 的部署器**
 
-通过 shell 安装器与 CloudFormation 模板，将多种 AI Agent 运行时（OpenClaw、Claude Code、Hermes、NemoClaw、Kiro CLI、Codex CLI 等 pack）部署到用户自己的 AWS 账户 EC2 实例上。提供三种权限 profile（builder/account_assistant/personal_assistant）控制 IAM 权限，附带 bedrockify 基础 pack 提供 OpenAI 兼容代理访问 Bedrock，并内置 CloudWatch 告警、内存搜索、Telegram 集成等引导脚本。要求专用沙箱 AWS 账户与 AWS CLI 管理权限。
+提供一键安装脚本与 CloudFormation 模板，将多种 AI agent 运行时（OpenClaw、Claude Code、Hermes、NemoClaw、Kiro CLI、Codex CLI、Pi、IronClaw、Troika、Roundhouse）部署到用户自己的 AWS 账户中的 EC2 实例。安装器交互式选择 pack、权限 profile（builder/account_assistant/personal_assistant）与实例规格；通过 bedrockify 代理为多个 pack 提供 OpenAI 兼容的 Bedrock 模型接入；配套 essential/optional/telegram 三组 bootstrap 脚本配置监控、编码规范、记忆搜索、浏览器自动化、消息通道等。要求专用 sandbox AWS 账户与 AWS CLI 管理员权限。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条 curl 命令交互式部署，支持 bash/zsh/AWS CloudShell
-- 9+ 个 Agent pack 与 3 种 IAM 权限 profile 组合
-- bedrockify 基础 pack 提供 OpenAI 兼容的 Amazon Bedrock 代理
-- 内置 essential/optional/telegram 三组引导脚本与卸载命令
+- 一键 curl 安装器，支持 bash/zsh/AWS CloudShell
+- 多种 agent pack（OpenClaw/Claude Code/Codex CLI 等 10 个）按需部署
+- 三级权限 profile 控制实例的 IAM 权限范围
+- bedrockify systemd 代理将 Amazon Bedrock 暴露为 OpenAI 兼容接口
 
 ## 适用场景
 
-- 在自己的 AWS 账户里搭建 24/7 在线运行的 AI 编码 Agent
-- 以只读权限部署账户助手做成本分析与架构审查
-- 通过 Telegram 与自托管 Agent 交互
+- 在自己的 AWS 账户里部署 24/7 运行的个人 AI agent
+- 为团队搭建带权限分级的 AWS 账户助手（成本分析、架构审查）
+- 一键部署 Claude Code/Codex CLI 等编码 agent 的云上工作区
+- 通过 Telegram/Discord/Slack 与自托管 agent 交互
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L51: Run `curl -sfL install.lowkey.run | bash` — the installer walks you through **pack**, **profile**, **instance size*
+> L1: # LowKey Deployer: Self-Hosted AI Coding Agents on AWS — KiroCrew, OpenClaw, Claude Code, Codex, NemoClaw, Hermes
 > L64: |`--pack <name>`|Agent pack: `openclaw`, `claude-code`, `hermes`, `nemoclaw`, `kiro-cli`, `codex-cli`, `pi`, `ironc
 > L164: Lowkey uses a **pack-based architecture** for deploying different AI agent runtimes. Each pack is a self-contained
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `05cf2e094ed9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2f25f687d65e` · [字段定义](../../DATASET.md)*

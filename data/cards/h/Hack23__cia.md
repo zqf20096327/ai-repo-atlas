@@ -2,9 +2,9 @@
 
 ⭐ 246 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Hack23/cia) · [官网](https://hack23.com/cia-docs.html) · 组织维护
 
-**瑞典政治OSINT分析平台：追踪议会、政府与公共机构数据**
+**面向公民/记者/研究者的瑞典政治活动 OSINT 数据分析平台**
 
-面向公民、记者、研究者与政策制定者的开源情报（OSINT）平台，监控瑞典议会、政府与公共机构，数据回溯至1971年。基于官方开放数据（Riksdagen、Valmyndigheten、World Bank、ESV）生成财务绩效指标、50条行为风险检测规则（Drools规则引擎）、110个数据库视图与6类分析框架（时序、对比、模式识别、预测、网络、决策情报）。技术栈为 Java 26 / Spring / Vaadin / PostgreSQL 18，共49个Maven模块，Apache 2.0 许可，声称不收集终端用户PII。
+Citizen Intelligence Agency 是一个开源 OSINT 平台，监控瑞典议会、政府与公共机构，数据覆盖 1971 年至今的官方开放数据源（Riksdagen API、选举署、世界银行、ESV）。核心机制包括 50 条行为风险检测规则、110 个数据库视图、6 种分析框架（时间、比较、模式识别、预测、网络、决策），以及政客记分板与趋势分析，每项指标可回溯至原始议会数据。技术栈为 Java/Spring/Vaadin/PostgreSQL，49+ Maven 模块，Apache 2.0 许可，受 Hack23 公开 ISMS 治理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 50条行为风险检测规则（政客/政党/委员会/部委/决策6类）
-- 110个数据库视图与6个分析框架
-- 4个官方OSINT数据源，数据回溯至1971年
-- 49个Maven模块、1300+ Java文件，含完整C4架构与威胁模型文档
+- 50 条行为风险规则覆盖政客、政党、委员会、部委与决策
+- 110 个数据库视图与 6 种分析框架
+- 聚合 4 个官方 OSINT 数据源（Riksdagen/选举署/世界银行/ESV）
+- 每个指标可回溯至原始议会来源
 
 ## 适用场景
 
-- 查看瑞典政客与政党的绩效记分板与排名
-- 分析议会投票、动议与决策的趋势与风险
-- 追踪政府部委与公共机构的财政与问责指标
+- 查询政客与政党的长期表现与记分板数据
+- 对瑞典议会决策与政府财务做趋势与风险分析
+- 记者或研究者追溯指标对应的原始议会文件
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L66: - 📈 **Political trend analysis** — temporal, comparative, pattern-recognition, predictive, network and decision int
-> L192: |⚙️ Drools Risk Rules|Engine|Drools rules engine documentation|
-> L108: |⚠️ **Risk Rules**|**50**|24 politician · 10 party · 4 committee · 4 ministry · 5 decision · 3 other|
+> L60: The **Citizen Intelligence Agency (CIA)** is an independent, volunteer-driven, open-source-intelligence (OSINT) pla
+> L65: - ⚠️ **Risk assessment analytics** — 50 behavioral detection rules across politicians, parties, committees, ministr
+> L79: |🕵️ **Citizen Intelligence Agency (this repo)**|Sweden — full data backbone, 110 DB views, 50 risk rules, JSON expo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `769cfb14c2bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `cd2566cf9a8c` · [字段定义](../../DATASET.md)*

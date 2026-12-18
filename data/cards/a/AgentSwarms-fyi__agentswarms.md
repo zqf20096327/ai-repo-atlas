@@ -2,15 +2,15 @@
 
 ⭐ 315 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
 
-**自托管智能体与数据一体化平台：agent、RAG、ETL、湖仓与 BI**
+**自托管的 Agent 构建与数据平台：AI agents、RAG、ETL、lakehouse 与 BI 一体**
 
-自托管的 agentic AI 与数据平台，包含 agent 聊天、多智能体 swarm 画布、RAG 知识库与 MCP、ETL 管道、DuckDB-Parquet 湖仓、BI 仪表盘、AI 分析师和无代码机器学习。统一语义层、数据目录、IAM 与哈希链审计贯穿全部模块；分析师输出附 SQL 引用，模型输出附指标与漂移报告。需一个 Supabase 项目与一条 Docker 命令部署，使用用户自己的模型密钥。许可证为 Elastic License 2.0。
+source-available 的自托管平台，两侧能力合于一体：一侧是 agent 聊天、多 agent 工作流画布、RAG 知识库与 MCP；另一侧是 ETL 管道、DuckDB/Parquet lakehouse、BI 仪表盘、展示 SQL 出处的 AI 分析师，以及基于自身表的无代码机器学习。统一由语义层、带血缘的 catalog、IAM 与哈希链审计日志治理。模型走用户自己的 key，运行依赖一个 Supabase 项目和一条 Docker 命令。许可为 Elastic License 2.0，另有 hosted 版本划分。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 多智能体 swarm 画布：图式编排 agent/路由/条件/循环/审批节点，支持 API 与定时运行
-- 40 个数据连接器（22 数据库/仓库 + 18 SaaS 应用）与内置 DuckDB-Parquet 湖仓
-- 无代码 ML：自动训练、指标/排行榜/漂移报告，模型可作为 agent 工具与评分 API
-- RAG 知识库支持 pgvector 或 Qdrant、定时同步 Google Drive/Notion/SharePoint 等来源
+- 多 agent 工作流以图形式编排，可从画布、API 或定时任务运行，支持人工审批节点
+- AI 分析师将问题规划为步骤、生成并执行 SQL，每个数字可溯源到步骤
+- 40 个数据连接器（22 数据库/仓库 + 18 SaaS 应用）与自建 lakehouse
+- 无代码 ML：自动训练、评估、注册、打分回写并报告漂移
 
 ## 适用场景
 
-- 在自己基础设施上搭建数据分析与 BI 仪表盘
-- 编排多智能体工作流并接入企业数据源
-- 通过 AI 分析师用自然语言查询数据并获得可核查的 SQL
-- 在湖仓表上做无代码的预测/聚类/异常检测训练
+- 在企业自有基础设施上搭建多 agent 工作流与 RAG 知识库
+- 把散落的数据库与 SaaS 数据接入统一 lakehouse 并做 BI 分析
+- 用自然语言问数并核对生成的 SQL
+- 对业务表训练预测/聚类/异常检测模型并纳入注册管理
 
 ## 场景标签
 
-`数据分析` `RAG` `多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `聊天机器人` `RAG` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `789b28a9a9c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a295d9a58941` · [字段定义](../../DATASET.md)*

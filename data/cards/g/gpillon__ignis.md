@@ -2,9 +2,9 @@
 
 ⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
-**单张 RTX 显卡上的本地 LLM/图像推理引擎，服务编码 agent**
+**单卡 RTX 上的 Qwen 系列推理引擎，面向编码 Agent 场景**
 
-面向 NVIDIA RTX 显卡（30 系起、12GB 起）的专用推理引擎，服务 Qwen3.8-27B、Flash-Next 125B MoE 与 Qwen-Image-2.1-Turbo，定位为编码 agent 主代理加子代理同时访问一张卡的负载形态。提供 OpenAI 兼容 HTTP API、Playground、Monitor 与 Prometheus 指标，全部打包在单个二进制中；模型可在不重启的情况下切换，空闲五分钟后卸载。Rust 负责调度与服务，前向计算在 C++/CUDA 库中。发布物面向 compute capability 8.6 与 12.0，NVFP4 构建仅限 Blackwell 32GB 以上。
+用 Rust 与 C++/CUDA 编写的单 GPU 推理引擎，专门服务 Qwen4-35B-A3B、Qwen3.8-27B、Qwen3.8-Flash-Next 与 Qwen-Image-2.1-Turbo，通过 OpenAI 兼容 API 提供流式与非流式补全、图像生成/编辑与 /v1/decide 路由。围绕一个主 Agent 加多个子 Agent 并发访问同一张卡的负载设计：最多八个常驻解码 lane、按字节预算的分页 KV 缓存、会话状态跨请求保留、MTP 投机解码。内置 Playground、Monitor 与 Prometheus 指标。仅支持 RTX 30 系列起的 NVIDIA 卡（12 GB 起），部分模型仅限 Blackwell 32 GB 以上。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API、Playground、Monitor、Prometheus 指标打包在单个二进制
-- 支持 8 条常驻解码 lane 的批量轮次与分页 KV 缓存
-- 服务器可在不重启的情况下切换模型，空闲模型 5 分钟后自动卸载
-- 支持 DFlash2 投机解码、YaRN 上下文扩展与图像输入/生成路由
+- 一个二进制内含 OpenAI 兼容 HTTP API、Playground、Monitor 与 Prometheus 指标
+- 无需重启即可在 Qwen 模型间切换，空闲模型五分钟后卸载
+- 权重文件按显卡档位自动选择，12 GB 起可运行 Qwen4-35B-A3B
+- 支持 1M 上下文、图像输入、MTP/DFlash2 投机解码与零 token 决策
 
 ## 适用场景
 
-- 在一张 RTX 5090 上本地运行 Qwen3.8 服务编码 agent
-- 通过 OpenAI 兼容 API 接入本地代码助手客户端
-- 在同一台机器上按需在文本模型与图像生成模型间切换
+- 在单张 RTX 卡上本地运行 Qwen 模型供编码 Agent 调用
+- 主 Agent 与子 Agent 并发访问同一 GPU 的本地推理服务
+- 本地生成与编辑图像（Qwen-Image-2.1-Turbo）
+- 通过 OpenAI 兼容端点接入现有客户端
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7:  OpenAI-compatible HTTP API &nbsp;·&nbsp; Rust core &nbsp;·&nbsp; C++/CUDA kernel leaf &nbsp;·&nbsp; one RTX card
-> L60: completions over the OpenAI v1 API, and is shaped around the workload a
-> L129: Take a build from **Releases** — a
+> L56: Ignis is a deliberately specialized engine: **Qwen models, on NVIDIA RTX
+> L58: non-streaming completions over the OpenAI v1 API, and is shaped around the
+> L139: Rust owns everything above the *step* — scheduling, admission, KV accounting,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `064cff5cd9ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3968394bcfb6` · [字段定义](../../DATASET.md)*

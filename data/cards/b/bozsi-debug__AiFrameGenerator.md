@@ -2,9 +2,9 @@
 
 ⭐ 70 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bozsi-debug/AiFrameGenerator) · [官网](https://github.com/bozsi-debug/AiFrameGenerator/releases/latest) · 个人维护
 
-**给 Windows 任意窗口做本地 RIFE 补帧的桌面工具**
+**Windows 上对任意窗口做 RIFE 实时补帧的本地工具**
 
-通过 Windows Graphics Capture 读取所选窗口画面，在显卡上用 RIFE 模型（4.6–4.26 共九个版本）生成中间帧，以点击穿透覆盖层在同位置显示，输出速率支持自动 2×/3×/4× 或固定 48–200 FPS。推理后端可选 TensorRT（NVIDIA RTX，一键下载）或 DirectML（任意 DirectX 12 卡），全部本地运行，含场景切换检测与画面裁剪功能。提供便携版 exe 下载与 PowerShell 源码构建脚本，未签名的 exe 会触发 Windows 提示。
+通过 Windows Graphics Capture 读取选定的窗口画面，用 RIFE 模型（4.6–4.26 共 9 个版本）在显卡上生成中间帧，以点击穿透 overlay 在原位置显示，最高 200 FPS，全程本地运行。推理引擎可选 TensorRT（NVIDIA RTX，一键下载）或 DirectML（任意 DirectX 12 显卡）。附带场景切换检测、FSR 1 锐化与放大、HDR 支持、基准测试、25 种界面语言。提供 portable zip 直接运行，也支持 .NET 10 SDK 便携目录从源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- RIFE 4.6–4.26 九个模型版本可选，支持 48–200 FPS 输出
-- TensorRT 与 DirectML 双推理后端，全本地运行
-- 场景切换检测避免跨镜头混帧，支持黑边裁剪与 RTX Video 放大
-- 真实 FPS/GPU 负载/显存/温度来自采集与驱动计数器
+- RIFE 4.6–4.26 共 9 个模型版本可选，最高 200 FPS 输出
+- TensorRT（NVIDIA RTX）或 DirectML（任意 DX12 显卡）双推理后端
+- 场景切换检测、FSR 1 锐化/放大、HDR 支持
+- 内置基准测试并可分享结果
 
 ## 适用场景
 
-- 在浏览器看电影时把 24 FPS 片源补到高帧率
-- 给不支持补帧的本地播放器或串流画面加插帧
-- 在 DirectML 卡上无 TensorRT 也能运行插帧
-- 录像或直播前对任意窗口做实时插帧处理
+- 在浏览器播放视频时实时补帧提升流畅度
+- 检测视频中的场景切换避免帧混合伪影
+- 测量不同显卡运行各推理引擎的帧率表现
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: AI frame generation for any window on Windows. Play a film in your browser, pick its window, and RIFE adds the in-be
-> L13: - **TensorRT or DirectML.** NVIDIA RTX cards run the network with TensorRT after a one-click download from NVIDIA. 
-> L22: 1. Download `AIVideoFrameGeneration-portable.zip` from the releases and extract the whole file to a normal folder.
+> L20: - **RIFE 4.6 to 4.26.** Nine versions to choose from, including two lite ones. RIFE 4.6 is the default.
+> L21: - **TensorRT or DirectML.** NVIDIA RTX cards run the network with TensorRT after a one-click download from NVIDIA. 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ff7cb6213d4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d40da40b96a3` · [字段定义](../../DATASET.md)*

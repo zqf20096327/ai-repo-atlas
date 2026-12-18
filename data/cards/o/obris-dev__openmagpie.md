@@ -2,15 +2,15 @@
 
 ⭐ 128 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管的开源社交监听工具：监控社交媒体并按自然语言标准筛选提及**
+**自托管社交聆听工具：LLM 过滤社媒提及并推送匹配**
 
-OpenMagpie 是可自托管的开源社交监听工具，扫描 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等平台的对话。用户策展来源为 feed，用自然语言描述相关性标准，由经 OpenAI 兼容端点运行的本地 LLM 对每条新帖打分，命中项通过 webhook、OpenBower 信号或日志送达。架构为 Feed/Watch/动作链模型，semantic_filter 门控后接 webhook/log 投递，支持即时或摘要模式、回填与后台调度。提供 magpie CLI，UI 尚未发布。运行需 Docker 与 uv，LLM 端点自备。
+自托管的开源社交聆听系统：将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用户用自然语言描述关注标准，由通过 OpenAI 兼容端点运行的本地或托管 LLM 对每条新帖打分，匹配项经 webhook、OpenBower 信号或日志送达。核心机制为 Feed/Watch 两级结构与 action chain（semantic_filter 门槛+投递动作），支持回填、后台调度与 make upgrade 原地升级（数据保留）。需 Docker 与 uv，LLM 端点自备。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,24 +20,23 @@ OpenMagpie 是可自托管的开源社交监听工具，扫描 X/Twitter、YouTu
 
 ## 能力要点
 
-- 扫描 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源
-- 自然语言相关性描述 + 本地 LLM 对新帖语义打分（semantic_filter）
-- BYO LLM：支持任意 OpenAI 兼容端点（Ollama/vLLM/llama.cpp/LM Studio/托管 API）
-- Feed/Watch 动作链架构，webhook/OpenBower/日志投递，CLI 驱动
+- 自然语言标准 + 本地 LLM 对新帖语义打分过滤
+- Feed/Watch 结构与 action chain（semantic_filter→webhook/log）
+- 支持 Ollama/vLLM/llama.cpp/LM Studio 等 OpenAI 兼容端点
+- magpie CLI 管理 feed/watch/令牌/回填，后台调度可 cron 化
 
 ## 适用场景
 
-- 监控各社交平台上关于我产品或行业的讨论与提问
-- 本地 LLM 按自定义标准过滤信息流，只读命中项
-- 将命中的帖子通过 webhook 推送到自有系统或 OpenBower
+- 监控 Reddit/HN 等社区里对产品的讨论与提问
+- 在用户表达痛点当天发现并回复相关提及
+- 把匹配的帖子推送到自有 webhook 或 OpenBower 信号做富化
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:营销/舆情监控
 
 ## 证据(README 行号)
 
-> L19: You scan social platforms and community sites (X/Twitter, YouTube, Reddit, Hacker News, RSS feeds, and more) lookin
 > L21: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
 > L67: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b09284d90f43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `aa9a2851c918` · [字段定义](../../DATASET.md)*

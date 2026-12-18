@@ -1,10 +1,10 @@
 # notadev-iamaura/OneRAG
 
-⭐ 127 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/notadev-iamaura/OneRAG) · [官网](https://demo-frontend-production-3c93.up.railway.app/playground) · 个人维护 · 中文 README
+⭐ 127 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/notadev-iamaura/OneRAG) · [官网](https://demo-frontend-production-3c93.up.railway.app/playground) · 个人维护
 
-**可换组件的生产级 RAG 框架：检索对比与引文核验**
+**面向开发者的 RAG 管线构建与评测对比平台**
 
-Python/FastAPI 实现的 RAG 框架，提供两种形态：Docker 运行的 Full API 服务器（Weaviate 混合检索 + REST/OpenAI 兼容接口 + Swagger UI）与免 Docker 的本地 CLI 聊天（ChromaDB 本地文件）。向量库、LLM、重排器、缓存、查询路由均可经环境变量或 YAML 一行切换；流水线覆盖查询路由/扩展/检索/缓存/重排/生成/PII 掩码，含 GraphRAG、Agent（工具与 MCP）与韩语检索配置。Playground 支持最多三套检索配置并排对比，并核对答案引文是否在原文中出现。
+基于 FastAPI 的开源 RAG 项目，核心流程为 Build（配置检索方式、分块、重排）→ Compare（最多三个配置并排对比，支持固定检索仅对比模型）→ Verify（核对答案的原文引用位置与检索排名、答案拒答与回归项）。检索管线包含查询路由、扩展、混合检索、缓存、重排、生成与 PII 后处理，各组件可经环境变量或 YAML 替换。提供 Docker 全功能 API 服务器（Weaviate）与免 Docker 的本地 CLI 聊天（ChromaDB）两种运行方式，另含 React Web UI、OpenAI 兼容 API 与 Playground 在线体验。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Python/FastAPI 实现的 RAG 框架，提供两种形态：Docker 运行的 Full
 
 ## 能力要点
 
-- 6 种 Vector DB 与 6 种 LLM 经环境变量一行切换
-- OpenAI 兼容 API（/v1/chat/completions，流式支持）
-- Playground 三配置并排对比与原文引文核验
-- 分级配置（Basic/Standard/Advanced）与 GraphRAG、Agent 模块
+- Build-Compare-Verify 工作流：多配置并排对比与原文引用核验
+- 检索 Provider、LLM、重排器、缓存等组件均可一行环境变量/YAML 替换
+- 提供 OpenAI 兼容 API（/v1/chat/completions、/v1/models）与 React Web UI
+- easy-start CLI 支持 4 种语言且可经 Ollama 免 API key 本地运行
 
 ## 适用场景
 
-- 用自己文档对比不同检索方式与模型，并核对答案出处
-- 搭建可替换后端组件的文档问答 API 服务
-- 无 Docker 环境下快速跑通本地 RAG 聊天体验
-- 构建含 GraphRAG 与工具调用 Agent 的高级问答系统
+- 用自己的文档对比不同检索方案与模型的效果
+- 上线前核验回答引用是否对应原文并发现回归
+- 搭建韩语场景的客户支持或产品规格问答系统
 
 ## 场景标签
 
-`RAG` `文档问答` `语义搜索` · 领域:知识与检索
+`RAG` `模型评测` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L147: |**검색 Provider**|Weaviate, Chroma, Pinecone, Qdrant, pgvector, MongoDB, Grok Collections|환경변수 1줄|
-> L148: |**LLM**|Google Gemini, OpenAI, Anthropic Claude, OpenRouter, Ollama, Requesty|환경변수 1줄|
-> L155: |**Agent**|도구 실행, MCP 프로토콜|YAML 설정|
+> L42: - **Build** · 문서와 질문을 넣고 검색 방식, 구절 길이, 후보 수, 재정렬을 설정합니다.
+> L159: |카테고리|선택지|변경 방법|
+> L171: ## RAG 파이프라인
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `100d8ae43e46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4d28240e23d3` · [字段定义](../../DATASET.md)*

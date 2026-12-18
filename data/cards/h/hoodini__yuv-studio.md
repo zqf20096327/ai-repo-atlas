@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
 
-**给视频创作者与 AI Agent 的浏览器端视频编辑器**
+**AI agent 可通过 MCP 驱动的浏览器视频编辑器**
 
-本地运行的浏览器视频编辑器，把每个编辑操作同时暴露为编辑器界面、REST API 和 63 个 MCP 工具，使 Claude、Codex、Cursor 等 Agent 能实时驱动剪辑、字幕、配音与导出，剪辑结果在时间线上可见且可逐步撤销。支持希伯来语和英语字幕（本地 faster-whisper 或云端转录）、竖屏人脸跟随重构图、GPU 背景移除、AI 选取 Shorts 片段、品牌套件与模板，导出 MP4。需 Node.js 22+、ffmpeg/ffprobe 与 Chrome/Edge。
+本地运行的浏览器视频编辑器，覆盖剪切、去静音、文本剪辑、希伯来语/英语逐词高亮字幕、翻译字幕、配音与声音克隆、竖屏跟随人脸重构图、背景移除、模板与品牌套件、MP4 导出。核心机制是把全部编辑操作同时暴露为 REST API 与 63 个 MCP 工具，Claude Code/Codex/Cursor 等 agent 可实时驱动编辑器并逐步回放变更；也可用编辑器内置聊天，需自备模型 key 或接 Ollama/LM Studio。依赖 Node.js 22+、ffmpeg、Chrome/Edge。AGPL-3.0，另有商业许可与付费 Pro 版计划。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 编辑器、REST API 与 63 个 MCP 工具共享同一套操作，Agent 可实时驱动剪辑
-- 希伯来语与英语字幕：本地 faster-whisper 转录、逐词高亮、9 种样式
-- 竖屏重构图跟随人脸、GPU 背景移除、AI Shorts 片段选取
-- 编辑器内置 AI 聊天，支持 Claude/OpenAI/Grok/Groq 等或本地 Ollama/LM Studio
+- 63 个 MCP 工具与 REST API 暴露同一套编辑操作，agent 可实时驱动编辑器
+- 希伯来语与英语字幕：本地 faster-whisper 转录、逐词高亮、9 种样式、翻译双语层
+- Shorts finder 选取长视频片段、竖屏跟随人脸重构图、本地 GPU 背景移除
+- 本地运行于 127.0.0.1，素材不离开本机，无水印与导出限制
 
 ## 适用场景
 
-- 让 Claude Code 等 Agent 按指令自动剪辑、加字幕并导出短视频
-- 为 Reels/TikTok/Shorts 批量从长视频选取片段并转竖屏
-- 本地处理希伯来语/英语视频字幕与配音，素材不出本机
+- 让 Claude Code/Cursor 等 agent 帮我剪视频、加字幕并导出
+- 为长视频自动生成 Reels/TikTok 竖屏短片并加双语字幕
+- 在本地离线处理素材，不把视频上传云端
 
 ## 场景标签
 
-`编码 Agent` `语音合成` `语音识别` · 领域:编码与开发
+`视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L25: YUV.AI Studio makes **every edit an API call**. The same operations sit behind the editor, a REST API and 63 MCP to
-> L87: |🔌 **MCP + REST**|63 MCP tools and a REST API over the same operations. Claude Code, Claude Desktop, Codex, Cursor,
+> L28: - **Agent-native.** Not a chat bolted onto an editor: the editor *is* the API.
+> L70: No agent? The editor has its own AI chat: bring a key for Claude, OpenAI, Grok, Groq, OpenRouter or Together, or ru
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `e9c7999497d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `847dcdaa40c6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 176 · Dart · Unlicense · 推送 2026-12-17 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护
 
-**离线运行 Gemini Nano 的 Android 端私人 AI 助手应用**
+**Android 离线运行 Gemini Nano 的私人 AI 聊天应用**
 
-面向 Android 用户的端侧 AI 界面应用：通过 Google AI Core / ML Kit GenAI Prompt API 在设备上运行 Gemini Nano，推理全程离线，提示词、对话与附件留在手机本地，在线扩展默认关闭。提供多模型管理（Stable/Preview 通道）、思考模式、可作为系统数字助理并读取屏幕上下文，支持图片输入、RAG 与最多 6 轮的工具链调用。限制方面依赖特定芯片与 8GB+ RAM，端侧输出有 256 token 上限，通过自动续写缓解。安装途径为 Google Play 与 GitHub Releases。
+面向 Android 设备的第三方界面应用，通过 Google AI Core/ML Kit GenAI Prompt API 在本机离线运行 Gemini Nano，聊天、附件与提示全程保留在手机上，在线扩展默认关闭。功能包括多模型通道管理、思维模式、图片输入、屏幕上下文助手、6 轮工具链调用，以及在本机 11435 端口提供 OpenAI 兼容的 LAN API 与自托管离线 Web UI。要求 Android 14+、8GB+ 内存、锁定引导加载程序及支持的芯片组。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 端侧离线推理，对话与附件不上传（在线扩展默认关闭）
-- 多模型管理器：Stable/Preview 通道切换与思考模式
-- 可设为 Android 数字助理并读取屏幕上下文
-- 工具调用模块与 RAG，附带 23 页离线 GenAI 文档浏览器
+- 通过 Google AI Core 100% 离线运行 Gemini Nano，数据留在本机
+- 本地 HTTP 服务器暴露 OpenAI 兼容 /v1/chat/completions 等 API（端口 11435）
+- 支持多模型通道切换、思维模式与图片/屏幕上下文输入
+- 自托管离线 Flutter Web UI，支持 6 种语言
 
 ## 适用场景
 
-- 在不联网的手机上使用 AI 对话与文档问答
-- 把 Gemini Nano 设为系统助理并读取屏幕上下文
-- 拍照或相册图片的端侧识别描述
+- 在无网络环境下在手机上使用本地 AI 对话
+- 把手机作为局域网内的 OpenAI 兼容推理服务器
+- 需要聊天记录不上传云端时的隐私场景
 
 ## 场景标签
 
-`AI 助手` `文档问答` `RAG` · 领域:对话与助手
+`聊天机器人` `AI 助手` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L26: - **100% Offline & Private by design**: Inference runs on-device with Gemini nano (`Google AI Core`). Prompts, chat
-> L48: Google AI Core / ML Kit GenAI Prompt API is now in **Beta**, powering `gemini-nano-v3` (Stable) and `gemini-nano-v4
+> L40:  - On-device HTTP server on port `11435` exposing `/v1/chat/completions`, `/v1/completions`, and `/v1/models` with 
+> L55: - **Device & OS Requirements**: Requires **Android 14+ (`minSdk 34`)**, **8 GB+ RAM**, a **locked bootloader**, and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e0d8a5b74902` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `81919f9fdd58` · [字段定义](../../DATASET.md)*

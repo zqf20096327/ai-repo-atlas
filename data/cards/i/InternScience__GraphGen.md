@@ -2,9 +2,9 @@
 
 ⭐ 1,237 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/InternScience/GraphGen) · [官网](https://chenzihong.gitbook.io/graphgen-cookbook/) · 组织维护 · 中文 README
 
-**知识图谱引导的 LLM 训练合成数据生成框架**
+**基于知识图谱的合成数据生成框架：为 LLM 训练生成 QA 数据**
 
-面向 LLM 微调场景的合成数据生成框架：从源文本构建细粒度知识图谱，用期望校准误差识别 LLM 知识缺口，优先针对长尾高价值知识生成 QA 对；支持多跳邻域采样与风格控制生成，输出原子、聚合、CoT、多选、填空、判断、VQA 等多种题型。支持 vLLM/SGLang/HF 推理后端、Ollama/OpenAI 客户端，数据源覆盖文件、数据库与搜索引擎；生成后可配合 LLaMA-Factory、xtuner 微调。提供 PyPI、源码与 Docker 三种运行方式及 Gradio 演示。
+GraphGen 是一个由知识图谱引导的合成数据生成框架：从源文本构建细粒度知识图谱，用期望校准误差识别 LLM 的知识缺口，优先生成针对高价值长尾知识的 QA 对；结合多跳邻域采样与风格控制生成以多样化输出，支持 atomic/aggregated/CoT/multi-hop/VQA 及选择题、填空、判断等题型。安装方式包括 uv 环境、PyPI、源码与 Docker，生成后可配合 LLaMA-Factory 和 xtuner 微调模型。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 知识图谱+校准误差定位 LLM 知识缺口，优先生成长尾知识 QA
-- 支持 CoT/原子/聚合/多跳/VQA/多选/填空/判断等多题型合成
-- 推理后端覆盖 vLLM、SGLang、HF、Ollama、OpenAI 等
-- 数据源支持文件、UniProt/NCBI/RNAcentral 数据库与搜索引擎
+- 知识图谱引导，基于期望校准误差识别知识缺口并定向生成 QA 对
+- 支持多种数据类型：atomic/aggregated/CoT/multi-hop/VQA/多选/填空/判断
+- 多种推理后端与客户端：HF Transformers、SGLang、vllm、Ollama、HTTP
+- 提供 Gradio Demo（Hugging Face/ModelScope）与 Docker 部署
 
 ## 适用场景
 
-- 为自己的 LLM 微调合成领域 QA 训练数据
-- 针对模型长尾知识缺口定向生成训练样本
-- 教育场景合成选择题、填空题等测评数据
-- 知识密集领域构造 RLVR 可验证数据
+- 为 SFT/预训练/RLVR 批量生成训练用 QA 数据
+- 从 PDF、CSV、数据库等来源构建领域知识问答数据集
+- 生成教育场景的客观题（选择题/填空/判断）语料
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L32: GraphGen is a framework for synthetic data generation guided by knowledge graphs. Please check the **paper** and be
 > L37: After data generation, you can use LLaMA-Factory and xtuner to finetune your LLMs.
+> L98: We support various LLM inference servers, API servers, inference clients, input file formats, data modalities, outp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2263c5e6551e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0ba1c114de4f` · [字段定义](../../DATASET.md)*

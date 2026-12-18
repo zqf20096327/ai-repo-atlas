@@ -2,9 +2,9 @@
 
 ⭐ 1,432 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
 
-**面向科研的 Hugging Face 原生智能体 RL 训练框架**
+**面向研究者的 Hugging Face 原生多轮智能体 RL 训练框架**
 
-以智能体强化学习研究为目标的框架：模型保持 Hugging Face/PyTorch 原生格式，Ray 负责进程编排与异步队列，vLLM 生成 rollout，NeMo AutoModel + FSDP2 训练单一 actor，一套 checkpoint 同时服务推理与训练。提供 Gymnasium 风格的 Env/ChatAgent 接口定义奖励，支持多轮工具调用、VLM 环境与 LLM-as-judge。RL 路径约 9.2K 行代码，通过 TP/EP/CP 扩展至 1T 级 MoE，同一入口点覆盖 4B 到 753B 模型。需 CUDA 13 环境，官方推荐容器方式运行，PyPI 包声明为不受支持的安装路径。
+NVIDIA NeMo 旗下的开源 RL 研究框架，RL 路径约 9.2K 行代码。核心组件为 Ray 负责进程编排、vLLM 生成 rollout、NeMo AutoModel + FSDP2 训练单一 actor；模型保持 PyTorch/HF 布局，一份 checkpoint 同时服务推理与训练。支持 TP/EP/CP 并行、全异步训练、共置模式（vLLM 与训练器分时复用 GPU）、多轮工具调用与 VLM 环境，奖励以 Python 编写。提供 Docker 镜像与本地 pip 安装，要求 CUDA 13。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Ray + vLLM + NeMo AutoModel/FSDP2 的全异步智能体 RL 运行时
-- Env/ChatAgent 的 Gymnasium 风格 API，Python 函数即可作为奖励
-- 一个 checkpoint 目录同时服务 vLLM 与训练器，无需权重转换
-- TP/EP/CP 并行与 Adam CPU offload，扩展至 1T 级 MoE
+- Ray + vLLM + NeMo AutoModel 的全异步 agentic RL 栈
+- Hugging Face 原生布局，checkpoint 无需转换即可双端使用
+- TP/EP/CP 并行支持，最高验证到 1T 级 MoE
+- 奖励即 Python：grader、多轮工具循环、VLM 环境、LLM judge
 
 ## 适用场景
 
-- 为多轮工具调用或 VLM 任务训练智能体策略
-- 对 4B 到百亿级参数 MoE 模型做 RLVR/RLHF 实验
-- 在单节点或 Slurm 集群上复现论文中的 RL 训练配方
+- 对多轮工具调用 agent 做 RLVR 训练研究
+- 在单节点上调试后扩展到大规模 MoE 训练
+- 用自定义 Python 环境与奖励函数做 RL 实验
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **A Hugging Face-native, minimal, and scalable framework for agentic RL research.**
 > L40: multi-turn tool loop, a VLM environment, or an LLM judge. Three components do the rest. **Ray**
-> L44: to write and no weights to convert. The whole RL path is **~9.2K lines, and it scales to 1T-class
+> L41: places the processes and runs the async queues, **vLLM** generates the rollouts, and **NeMo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `eac5ce140dd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `154081e8c46a` · [字段定义](../../DATASET.md)*

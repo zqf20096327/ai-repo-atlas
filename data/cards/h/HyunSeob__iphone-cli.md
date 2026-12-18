@@ -1,10 +1,10 @@
 # HyunSeob/iphone-cli
 
-⭐ 228 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护
+⭐ 228 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护 · 中文 README
 
 **让 AI agent 通过无障碍树读取并操作真实 iPhone 的 CLI/MCP 工具**
 
-Rust 编写的单文件 CLI（iph），通过 USB/Wi-Fi/VPN 连接真实 iPhone，直接访问 Apple 的 accessibility 与 HID 服务，无需 Xcode、签名或 WebDriverAgent。提供读屏（结构化 JSON）、点击/滑动/捏合/输入文本、截屏录屏、启动应用、读取系统日志等命令，内嵌 QuickJS 引擎支持多步脚本（iph script）与批量执行（iph batch），并内置 MCP server（iph mcp）供 Claude Code、Codex 等 agent 调用。主机支持 macOS 与 Windows，设备要求 iOS 27+；命令输出统一 JSON 并带 done/pending/not_sent/unknown 安全结果约定。
+用 Rust 编写的单二进制 CLI（`iph`），通过 USB/Wi-Fi 连接真实 iPhone（iOS 27+），读取屏幕无障碍树并执行点按、滑动、输入、启动应用、截屏录屏等操作。提供 MCP server（`iph mcp`）供 Claude Code、Codex 等 agent 调用，内置 QuickJS 引擎支持多步脚本，每步返回 done/pending/not_sent/unknown 的安全结果契约。无需 Xcode、WebDriverAgent 或代码签名；主机支持 macOS 与 Windows 10/11。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的单文件 CLI（iph），通过 USB/Wi-Fi/VPN 连接真实 iPhone�
 
 ## 能力要点
 
-- 通过 accessibility tree 读取结构化 UI 元素，不依赖截图与 OCR
-- 内置 MCP server（iph mcp）供 AI agent 调用，命令输出 JSON
-- 内嵌 QuickJS 引擎支持一次调用执行多步操作流（iph script/batch）
-- 单原生二进制（macOS/Windows），无需 Python、Node.js 或 Appium 运行时
+- 读取结构化无障碍树而非截图，单次调用执行多步流程（内置 QuickJS）
+- 提供 MCP server（iph mcp）与安全结果契约（done/pending/not_sent/unknown）
+- 无需 Xcode、WebDriverAgent 或手机端安装应用，支持 macOS 与 Windows 主机
+- iph setup/doctor 提供配对、开发者模式、输入等逐项检查
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 在终端中操作真实 iPhone 完成多步任务
-- 在无 Xcode 的 Windows 主机上自动化 iOS 设备测试流程
-- 通过脚本批量执行 App 的 UI 操作并录制屏幕/采集日志
+- 让 Claude Code 等 AI agent 代为操作真实 iPhone 上的应用
+- 在 Windows 主机上做无 Xcode 签名的 iOS 真机自动化
+- 通过脚本批量执行多步 UI 流程并录屏存档
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5b5dda559994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb6af39cc5a7` · [字段定义](../../DATASET.md)*

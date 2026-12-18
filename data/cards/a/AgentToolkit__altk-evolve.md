@@ -2,9 +2,9 @@
 
 ⭐ 146 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AgentToolkit/altk-evolve) · [官网](https://agenttoolkit.github.io/altk-evolve/) · 组织维护
 
-**让 AI agent 从历史轨迹学习可复用准则的记忆中间件**
+**让 AI agent 从历史轨迹中沉淀可复用经验指南的记忆层**
 
-Evolve 将 agent 的过往执行轨迹转化为可复用的 guideline，在新任务中检索注入，不改变模型权重。Lite 版嵌入 Claude Code、Codex 等现有助手；完整版提供 MCP 服务器、向量存储记忆与基于 LLM 的冲突消解，支持 guideline 合并与聚类，保留来源与支持计数。安装方式包括 PyPI 包与源码构建，存储后端可选文件系统、pgvector、Milvus，文本嵌入需安装 fastembed 或 sentence-transformers 额外依赖。README 给出 AppWorld 与 τ²-bench 上的自报评测结果。
+Evolve 将 agent 过往执行轨迹转换为可复用的 guideline，供后续任务检索使用，不改变模型权重。提供两种形态：Lite 版以插件形式接入 Claude Code、Codex 等既有 agent 助手；完整版通过 MCP server 集成工具，使用向量存储做记忆、LLM 做冲突消解，并支持 guideline 归并与聚类。README 列出 AppWorld、τ²-bench 上的基准结果。需 Python 3.12+，向量检索需安装 fastembed 或 pgvector 等可选后端，API 无鉴权仅建议本地运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Evolve 将 agent 的过往执行轨迹转化为可复用的 guideline，在新�
 
 ## 能力要点
 
-- 将历史轨迹转为 guideline 并在新任务中自动检索应用
-- MCP 服务器提供轨迹保存、guideline 检索、保留策略等 20+ 工具
-- LLM 冲突消解与 guideline 聚类合并，保留支持计数与来源
-- 多后端存储：文件系统（默认）、pgvector、Milvus
+- 将轨迹转为可复用 guideline，通过 MCP server 提供检索类工具
+- LLM 冲突消解与 guideline 归并，保留支持计数与来源溯源
+- Lite 版以插件形态接入 Claude Code 与 Codex
+- 向量后端可选 pgvector、Milvus，默认文件系统文本匹配
 
 ## 适用场景
 
-- 为 Claude Code 或 Codex 助手挂载经验记忆
-- 为自建 agent 系统接入 MCP 记忆服务
-- 跨命名空间发布共享 guideline 给其他 agent
+- 为客服类 agent 积累可检索的任务经验指南
+- 在不微调模型的前提下提升 agent 任务完成率
+- 为多命名空间团队管理共享与私有的 agent 记忆
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Evolve 将 agent 的过往执行轨迹转化为可复用的 guideline，在新�
 
 ## 证据(README 行号)
 
-> L11: Evolve helps AI agents learn from experience. It turns past trajectories into reusable guidelines that help agents 
-> L13: The Lite version is designed to effortlessly slot into existing agent assistants like Claude Code and Codex. The fu
+> L12: Evolve helps AI agents learn from experience. It turns past trajectories into reusable guidelines that help agents 
+> L14: The Lite version is designed to effortlessly slot into existing agent assistants like Claude Code and Codex. The fu
+> L170: **Available tools:**
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `46423fd19aae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `647afc61d284` · [字段定义](../../DATASET.md)*

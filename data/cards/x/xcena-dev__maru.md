@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
 
-**基于 CXL 共享内存的 LLM 推理 KV cache 存储引擎**
+**LLM 推理的 KV 缓存存储引擎，基于 CXL/RDMA 共享内存池**
 
-Maru 将可复用的 KV cache 存入共享内存（DRAM、本地 CXL 或远程内存池）供 LLM 推理引擎复用。提供 node 与 cxl 两类后端，通过 RDMA READ/WRITE 直接传输 KV payload，内存节点以共享 LRU 管理远端页面。提供原生 vLLM connector（MaruKVConnector）与 LMCache 存储后端两种接入方式，附带 marutop 监控与设备管理工具、插件机制（MARU_PLUGINS 软加载）。需 Ubuntu 24.04+、Python 3.12+，CXL 场景需 DAX 设备或仿真环境，远程存储需 RDMA NIC。
+Maru 是面向 LLM 推理的 KV 缓存存储引擎：一个引擎计算 prompt 的 KV 并存入共享内存池，其他引擎直接加载而不重算前缀。支持三种池——经 CXL 交换机直接映射的 CXL 池、单 GPU 节点内共享的本地 DRAM/CXL 池、经单向 RDMA 访问内存节点的 RDMA 池。提供 vLLM 原生连接器（MaruKVConnector），也可作为 LMCache 与 SGLang 的存储后端；核心保持厂商中立，厂商行为通过插件包注册。附带 marutop 监控与 DAX 设备管理工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Maru 将可复用的 KV cache 存入共享内存（DRAM、本地 CXL 或远程�
 
 ## 能力要点
 
-- 原生 vLLM connector（MaruKVConnector）与 LMCache 存储后端集成
-- KV payload 经 RDMA READ/WRITE 直传，绕过元数据服务
-- cxl 后端零拷贝直接映射共享 CXL 内存，GPU/内存节点间共享
-- marutop 一体化监控：DAX 池、实例用量、延迟/吞吐面板
+- 共享 KV 池避免跨引擎重复计算前缀
+- 三种池后端：CXL 直接映射、节点本地 DRAM/CXL、RDMA 内存节点
+- MaruKVConnector 原生接入 vLLM（v0.14+），LMCache/SGLang 走 cxl 后端
+- 插件机制（maru.handler_plugins 入口点）实现厂商中立扩展
 
 ## 适用场景
 
-- 单 GPU 节点上两个 vLLM 引擎间共享 KV cache
-- 部署 CXL 内存池做推理 KV cache 的分离式存储
-- P2P KV cache 共享与 disaggregated prefill 场景
+- 多个 vLLM 引擎共享同一前缀的 KV 缓存以减少重复计算
+- 无 CXL 的 GPU 节点通过 RDMA 读写内存节点上的 KV 池
+- 监控与运维 DAX 内存池及各实例用量
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Maru 将可复用的 KV cache 存入共享内存（DRAM、本地 CXL 或远程�
 
 ## 证据(README 行号)
 
-> L8: **Maru** stores reusable KV cache in shared memory for LLM inference. The native vLLM connector supports the node ba
-> L124: ## vLLM Integration
+> L8: **Maru** is a KV cache storage engine for LLM inference, built on shared memory pools. One engine computes the KV of
 > L126: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
+> L19: - **Local and remote pools** — Workers map a node-owned DRAM or CXL store, or a shared CXL pool, directly. GPU node
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `563ca55d88dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0bdeea03d7fb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 123 · C · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/jaywyawhare/C-ML) · [官网](https://jaywyawhare.github.io/C-ML/) · 个人维护
 
-**C11 编写的从零实现机器学习库，含 LLM 推理与 GPU 编译器**
+**纯 C11 编写的机器学习库：张量、训练与 LLM 推理**
 
-纯 C11 实现的机器学习库，零必需依赖，覆盖张量、autograd、28 种层、11 种优化器、分布式训练；自带编译器将融合算子生成 PTX/SPIR-V/WGSL/MSL GPU 内核；支持 GGUF/ONNX/SafeTensors 模型读写与量化，含 LLaMA 7B–70B 推理路径与连续批处理服务端；提供 PyTorch 风格 Python 绑定。GPU 后端中 CUDA/ROCm 等状态为 build-verified（未经真实硬件验证），CPU 后端为 Stable。采用非商业许可。
+从零用 C11 实现的机器学习库，覆盖张量与 autograd、28 种层、11 种优化器、13 种损失与分布式训练（DDP、流水线/张量并行），内置融合算子并生成 PTX/SPIR-V/WGSL/MSL GPU 内核的编译器，以及 LLaMA 7B–70B 的推理能力（LoRA/QLoRA、Flash Attention、KV cache、投机解码、连续批处理服务器），支持 GGUF/ONNX/SafeTensors 模型读写与 int8/int4/NF4 量化。无必需依赖，提供 CFFI Python 绑定与 PyTorch 风格 API；非商业许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 从零实现的 C11 库，零必需依赖
-- 编译器将融合算子生成 PTX/SPIR-V/WGSL/MSL 内核
-- GGUF/ONNX/SafeTensors 模型读写与 int8/int4/NF4 量化
-- CFFI Python 绑定与 PyTorch 风格 API
+- 28 种层与 11 种优化器、13 种损失、8 种学习率调度器
+- 编译器支持算子融合与代码生成到 C/PTX/SPIR-V/WGSL/MSL，含 AOT 与 JIT
+- LLaMA 7B–70B 推理：LoRA/QLoRA、Flash Attention、MoE、投机解码、连续批处理服务器
+- GGUF/ONNX/SafeTensors 模型 I/O 与 int8/int4/NF4 量化
 
 ## 适用场景
 
-- 在无 Python 依赖的 C 环境中训练与推理模型
-- 加载 GGUF/ONNX 模型进行 LLM 推理
-- 学习张量、autograd 与 GPU 内核编译的实现
+- 在无依赖约束的 C 环境中训练和推理神经网络
+- 加载 GGUF/ONNX/SafeTensors 模型做本地 LLM 推理
+- 通过 Python 绑定用 PyTorch 风格 API 做实验
 
 ## 场景标签
 
-`模型量化` `推理引擎` `模型训练` · 领域:训练与推理
+`微调` `模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L24: C-ML is a machine learning library written from scratch in C11. It covers
-> L66: |**LLMs**|LLaMA 7B–70B · LoRA / QLoRA · Flash Attention · GQA · ALiBi · RoPE scaling · paged and sliding-window KV 
+> L26: fuses ops and emits GPU kernels (PTX, SPIR-V, WGSL, MSL), distributed training,
+> L27: LLM inference, and model I/O for GGUF, ONNX and SafeTensors. It has no required
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `bfef68b961a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c24353bfbb8f` · [字段定义](../../DATASET.md)*

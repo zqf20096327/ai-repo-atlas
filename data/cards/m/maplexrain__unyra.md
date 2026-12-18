@@ -2,9 +2,9 @@
 
 ⭐ 163 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/maplexrain/unyra) · 个人维护 · 中文 README
 
-**面向学习者的本地优先 AI 探索式学习桌面应用**
+**本地优先的 AI 探索式学习桌面应用：把问题变成可管理的知识节点**
 
-Electron + React 构建的桌面应用：把问题建成目标，用大纲拆成知识节点，由导师、助理、做题、设计四个智能体角色分派 work 协作产出讲义、试卷与可播放课堂。数据（用户、文档、对话、附件）存本机 YAML/JSON 文件；模型请求按用户配置的提供商发出，主进程按地址白名单转发。正式安装包面向 Windows 10/11 x64，安装包未签名；macOS/Linux 保留打包脚本但自动更新仅 Windows 启用。本地开发需 Node.js 24 以上。
+Electron 桌面应用，将想理解的问题转化为目标，由四个角色组成的 agent 团队（导师、助手、测验、设计）生成大纲、知识节点、教学文档与考试。文档支持公式、图表、交互组件；数据以本地 YAML/JSON 文件存储，模型请求仅发往用户配置的服务商。安装包目前面向 Windows 10/11 x64，从 Releases 下载。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Electron + React 构建的桌面应用：把问题建成目标，用大纲拆成
 
 ## 能力要点
 
-- 四角色智能体团队分派 work，长任务后台执行且独立上下文
-- 讲义支持 KaTeX、Mermaid、函数图像与 15 个文档组件，可导出 Markdown/HTML/PDF
-- 考试闭环：全屏窗口作答、客观题本地判分、主观题导师批阅与错题讲解
-- 每个智能体可单独配置模型、提示词、MCP 服务器与 skills
+- 四个角色的 agent 团队：角色层对话、工作层在独立上下文执行任务
+- 目标→大纲→节点→文档的学习结构，节点依赖构成图
+- 本地优先：数据存为本地 YAML/JSON，API key 留在本机
+- 支持 MCP 服务器与 SKILL.md 格式技能扩展
 
 ## 适用场景
 
-- 把想弄懂的问题建成长期学习目标，AI 持续写讲义和练习
-- 阅读 PDF/网页/视频材料时划词解释并生成知识节点
-- 出卷后全屏考试、扫码上传手写答卷并得到错题讲解
-- 接入本地 Ollama/vLLM 让模型请求不出本机
+- 围绕一个问题展开系统性长期学习
+- 一次性任务如「读懂这个代码库」或「解释这个报错」
+- 生成可重考的考试并用 AI 撰写错题讲解
+- 阅读 PDF/网页/视频并做标注与笔记
 
 ## 场景标签
 
- · 领域:教育/学习工具
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  **本地优先的 AI 探索式学习桌面应用**
-> L30: - **AI 直接动笔**。智能体通过唯一的 `execute` 工具，在 Worker 沙箱里调用文档、节点、考试、网页等 API；讲解写进教学文档，而不是只停在聊天气泡。
-> L122: - **模型**：默认 DeepSeek 官方；内置 DeepSeek、Kimi、智谱 GLM、阿里云百炼、火山方舟、硅基流动、OpenRouter、OpenAI、Gemini、xAI、Command Code 等十余家。自定义
+> L5:  **A local-first AI desktop app for exploratory learning**
+> L119: - **Models**: DeepSeek is the default; built-in providers include DeepSeek, Kimi, Zhipu GLM, Alibaba Cloud Bailian
+> L31: - **Local-first**. Users, goals, documents, conversations, and attachments live on your machine; model requests go 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4d1ac82569c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8a64c213f029` · [字段定义](../../DATASET.md)*

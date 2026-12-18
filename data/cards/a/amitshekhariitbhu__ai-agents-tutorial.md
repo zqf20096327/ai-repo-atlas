@@ -2,9 +2,9 @@
 
 ⭐ 235 · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI Agent 从零起步的分步学习教程集**
+**AI Agent 从零到进阶的图文视频教程系列清单**
 
-由 Outcome School 创始人 Amit Shekhar 撰写并持续更新的博客/视频教程系列，按从零学习 AI Agent 的路径组织：先覆盖 LLM、RAG、MCP、微调等基础，再依次讲解 Agent 定义、函数调用、Agent Loop、ReAct/Reflection/Plan-and-Execute 模式、Agent 记忆、上下文工程、Agentic RAG、GraphRAG、多智能体系统、SubAgents、MCP 协议、编排与 Agent 通信。每篇以博客加视频形式提供，内容为概念讲解而非可运行代码库。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI Agent 学习教程索引：按主题组织博客与视频链接，覆盖 LLM/RAG/MCP 基础、Function Calling、Agent Loop、ReAct/Reflection/Plan-and-Execute 模式、Agent Memory、Context Engineering、Agentic RAG、GraphRAG、多智能体系统与 MCP 协议等。README 本身不含代码，每节给出要点目录与外链，作者声明系列会持续更新。面向希望系统学习 Agent 构建的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 覆盖函数调用到多智能体系统到评测的完整教程路径
-- ReAct、Reflection、Plan-and-Execute 三种 Agent 模式各有专篇
-- 含 MCP、Agentic RAG、GraphRAG、上下文工程等专题
-- 以博客+视频形式持续更新（作者声明系列会继续增长）
+- 按 Function Calling→Agent Loop→ReAct→多智能体的学习路径组织教程
+- 覆盖 ReAct、Reflection、Plan-and-Execute 等 Agent 模式专篇
+- 包含 Agent Memory、Context Engineering、Agentic RAG、GraphRAG 专题
+- 每节附要点目录与博客/视频外链
 
 ## 适用场景
 
-- 从零开始系统学习 AI Agent 的核心概念与模式
-- 理解函数调用、Agent Loop 的逐步工作原理
-- 学习 MCP 协议及其与 API 的区别
-- 了解多智能体系统的通信与协调方式
+- 从零开始系统学习 AI Agent 的概念与构建方法
+- 理解 Function Calling 与 Agent Loop 的逐步工作机制
+- 学习 Agentic RAG 与 GraphRAG 的原理与适用场景
+- 了解 MCP 协议及其与 API 的关系
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: **Learn AI Agents step by step, from scratch - from function calling to agent loops to multi-agent systems, orchestr
-> L7: Prepared and maintained by the **Founder** of Outcome School: Amit Shekhar
-> L41: ## AI Agent Explained
+> L9: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f96a3e842c03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `08e3a8ad53d4` · [字段定义](../../DATASET.md)*

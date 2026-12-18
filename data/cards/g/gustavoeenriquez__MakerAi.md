@@ -2,9 +2,9 @@
 
 ⭐ 220 · Pascal · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gustavoeenriquez/MakerAi) · [官网](https://www.youtube.com/@cimamaker3945) · 个人维护
 
-**面向 Delphi 开发者的原生 AI 应用框架：RAG、Agent、MCP 接入**
+**给 Delphi/FPC 开发者的原生 AI 应用框架：RAG、Agent、MCP**
 
-MakerAI Suite 是一个以 Delphi（及 Free Pascal/Lazarus、C++Builder）原生组件形式提供的 AI 应用框架：提供各厂商专属 API 组件与运行时通用连接器，内置向量/图 RAG（VQL/GQL 查询语言）、图编排的自主 Agent（含检查点与人工审批）、MCP 服务端与客户端、A2A 协议、SKILL.md 技能加载、OpenTelemetry 追踪与 FMX 多模态聊天 UI。支持 Delphi 10.4+（部分支持），Delphi 12 起完整支持；FPC 需 3.2+ 且在 fpc 分支。
+面向 Delphi 与 Free Pascal 开发者的 AI 应用框架：提供 RAG 流水线（向量与图、VQL/GQL 查询语言）、带检查点与人工审批的自主 Agent 编排、MCP 服务器/客户端、SKILL.md 技能、A2A 协议、OpenTelemetry 追踪及 FMX 可视化聊天组件。通过专属驱动组件接入各 LLM 提供商，支持运行时切换提供商。要求 Delphi 10.4+（有限支持）、Delphi 12 起完整支持，另有 FPC 3.2+ 移植分支与 C++Builder 演示。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ MakerAI Suite 是一个以 Delphi（及 Free Pascal/Lazarus、C++Builder）原�
 
 ## 能力要点
 
-- 向量与图 RAG，配套 SQL 风格查询语言 VQL/GQL
-- 图编排的自主 Agent，支持检查点与人工审批（human-in-the-loop）
-- MCP 服务端/客户端与 A2A Agent 间协议
-- 运行时通用连接器，切换 Provider 不改应用代码
+- RAG 流水线带 SQL 风格查询语言 VQL/GQL，支持内存、SQLite、PostgreSQL 后端
+- 自主 Agent 图编排，含检查点与 human-in-the-loop 审批
+- MCP 服务器/客户端与 A2A 协议，暴露或调用远端 Agent
+- 通用连接器可在运行时切换提供商而不改应用代码
 
 ## 适用场景
 
-- 在 Delphi/FPC 应用中集成多厂商 LLM 能力
-- 构建带检索增强的多 Agent 生产系统
-- 给模型暴露本地工具（PDF/视觉/语音/Shell 等）与知识图谱查询
+- 在 Delphi 桌面/企业应用中接入多家 LLM 提供商
+- 用 Pascal 构建带审批流程的多 Agent 生产系统
+- 为 Delphi 应用添加向量检索与知识图谱问答能力
 
 ## 场景标签
 
-`RAG` `Agent 框架` `多智能体` · 领域:Agent 开发
+`RAG` `多智能体` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: Yes, MakerAI includes **native, provider-specific components** that give you direct, full-fidelity access to each p
 > L21: But on top of that, MakerAI is a **complete AI application ecosystem** that lets you build production-grade intelli
 > L24: - **Autonomous Agents** with graph orchestration, checkpoints, and human-in-the-loop approval
+> L31: - **Universal Connector** — switch providers at runtime without changing your application code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `42712d842bbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `55eb598d1433` · [字段定义](../../DATASET.md)*

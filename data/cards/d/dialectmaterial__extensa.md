@@ -2,9 +2,9 @@
 
 ⭐ 234 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
 
-**面向 8GB 消费级 GPU 的 C++/CUDA 本地 LLM 推理引擎**
+**在 8GB 消费级 GPU 上以交互速度运行 35B MoE 大模型的推理引擎**
 
-以 C++20 与 CUDA 从零实现的推理引擎，直接读取 Hugging Face safetensors 权重，无需 Python 运行时与权重转换；将 GPU、系统内存、CPU 与 NVMe 协调为单一流水线。内置 OpenAI 与 Anthropic 兼容 API 服务、流式工具调用、结构化 JSON 输出、NVMe 前缀缓存、硬件自动配置与空闲释放显存。支持 Pascal 至 Blackwell 的 NVIDIA GPU。构建需 CUDA Toolkit、g++、ninja、liburing 等工具，目标平台为 Linux x86_64 与 Windows x64。README 全文以 8GB RTX 5060 Laptop 的自测基准数据为主要内容。
+Extensa 是用 C++20 与 CUDA 从零编写的本地 LLM 推理引擎，面向 8GB 及以上的消费级 NVIDIA GPU（Pascal 到 Blackwell），无 Python 运行时、无权重转换，直接读取 Hugging Face safetensors。它将 GPU、系统内存、CPU 核与 NVMe SSD 协调为单条流水线，支持最高 1M 原生上下文、弹性 INT4/INT8 KV 缓存与 NVMe 前缀缓存、闲置时释放全部显存。内置 OpenAI 与 Anthropic 兼容的服务器，支持流式工具调用与结构化 JSON 输出。构建需 CUDA Toolkit、g++、ninja 等工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- C++20/CUDA 单二进制，直接读取原始 HF safetensors，无 Python 运行时与权重转换
-- OpenAI + Anthropic 兼容服务端，支持流式工具调用与 json_schema 结构化输出
-- 1M 弹性上下文：INT4 KV、NVMe 冷 KV 溢出与惰性前缀缓存
-- --idle-sleep 释放全部 VRAM 与专家内存，/health 保持响应
+- 单文件原生二进制，直接读取原始 safetensors，无需 Python 与权重转换
+- 1M 原生上下文，支持弹性 KV 缓存与 NVMe 冷页溢出
+- OpenAI + Anthropic 兼容服务器，流式工具调用与 json_schema 输出
+- 闲置时通过 cudaDeviceReset 释放全部显存并保持 /health 响应
 
 ## 适用场景
 
-- 在 8GB 笔记本 GPU 上以交互速度运行 35B 级 MoE 模型
-- 作为 OpenAI 兼容本地推理服务接入现有应用
-- 需要超长上下文（最长 1M token）的本地推理任务
+- 在 8GB 显存的笔记本 GPU 上本地运行 35B 级 MoE 模型
+- 为本地模型提供 OpenAI/Anthropic 兼容 API 供工具接入
+- 需要超长上下文（数十万 token）的本地推理场景
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L12: **Extensa** is a C++20 and CUDA inference engine built from scratch for everyday 8 GB+ consumer GPUs (from Pascal G
 > L22: Most high-speed LLM engines assume a 24–128 GB datacenter card. Extensa is engineered to live smoothly on the lapto
-> L28: - **Drop-in OpenAI + Anthropic-compatible server + Streaming Tool Calling & Structured JSON Outputs:** Streaming SS
+> L46: - **Linux x86_64** or **Windows 10/11 x64 (native MSVC + Ninja + IOCP)** with an **NVIDIA GPU** from **Blackwell (`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `203d08afaa8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a80852504a8e` · [字段定义](../../DATASET.md)*

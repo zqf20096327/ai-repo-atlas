@@ -2,9 +2,9 @@
 
 ⭐ 319 · 推送 2026-12-17 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
 
-**AI 模型、工具与学习资源的策展清单**
+**AI 模型与工具的入门资料清单：LLM、AI 编程、绘画等**
 
-一份人工整理的 AI 资源指南，按大语言模型、AI 编程、AI 图像/音频/视频、AI 网站与工具四类组织条目。每条提供模型/工具的官网、Web 应用入口、API 文档与定价链接，覆盖 OpenAI GPT、Claude、Gemini、DeepSeek、智谱 GLM、Kimi、通义、文心等国内外模型，以及 Codex、Claude Code、GitHub Copilot 等编程助手。以 Markdown 清单形式提供，作者声明定期更新，页面支持 Ctrl+F 检索。
+一份以链接汇编为主的策展清单，按四个板块组织：大语言模型（OpenAI GPT/ChatGPT、Claude、Gemini、DeepSeek、智谱 GLM、Kimi、通义、文心等中外模型及其 API 文档、定价、Web 入口）、AI 编程（Codex、Claude Code、GitHub Copilot 等）、AI 音视频绘画，以及相关工具站（排行榜、成本计算、免费额度目录）。面向想选用 AI 模型与工具的读者提供导航，不提供可安装运行的产品本体，内容持续更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四类条目组织：LLM、AI Coding、AI Art/Audio/Video、AI Websites and Tools
-- 覆盖国内外模型家族的官网、API 文档与定价链接
-- 包含第三方辅助资源（排行榜、API 免费额度目录、延迟测试工具等）
-- 中英双语说明，声明定期更新
+- 收录中外主流大模型的官网、API 文档与定价链接
+- AI Coding 板块覆盖 Codex、Claude Code、GitHub Copilot 等多种使用方式
+- 附模型对比榜单、推理成本计算器、免费 API 额度目录等工具站
+- 中英双语版本
 
 ## 适用场景
 
-- 查找某个 LLM 的官网、API 文档与定价入口
-- 了解 AI 编程助手有哪些可用形态（CLI/IDE/云端）
-- 浏览 AI 绘画、音频、视频工具的资源目录
+- 选型时查找各模型的 API 文档与定价入口
+- 了解 AI 编程工具的不同使用形态（CLI/IDE/云端）
+- 寻找免费或试用额度的模型 API
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: A curated guide to using and building with AI, covering large language models (LLMs), AI coding, image generation, a
 > L7: > ### Contents
-> L17: ## Large Language Models
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `cfa98f57750f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6a1317488127` · [字段定义](../../DATASET.md)*

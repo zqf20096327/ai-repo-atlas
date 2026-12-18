@@ -2,9 +2,9 @@
 
 ⭐ 149 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA-NeMo/Anonymizer) · [官网](https://nvidia-nemo.github.io/Anonymizer/latest/) · 组织维护
 
-**文本 PII 匿名化工具库：检测并用 LLM 改写敏感信息**
+**面向开发者的 PII 检测与匿名化文本处理库**
 
-NeMo Framework 下的 Python 库与 CLI，用 GLiNER-PII 本地端点检测实体，配合 OpenRouter 托管的文本 LLM 做增强与校验，并提供 4 种替换策略：LLM 生成替身、删除、标注、确定性本地哈希。支持预览、typed records 内存输入、自定义 provider YAML；README 说明多语言质量尚未系统评估，主要在英文数据上测试。依赖 Python 3.11 与 NeMo Data Designer，Apache 2.0 许可，匿名运行级遥测可关闭。
+NVIDIA NeMo 框架下的文本匿名化工具：通过 GLiNER-PII 加 LLM 增强校验检测文本中的敏感实体，提供 substitute、redact、annotate、hash 四种替换策略，另有 rewrite 模式。提供 CLI 与 Python API，可在完整运行前用 preview 预览结果，支持自定义模型端点的 providers YAML 配置，仓库附带 Agent Skill 与本地模型部署工具。以英文数据测试为主，多语言质量未系统评估。匿名运行级遥测可关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NeMo Framework 下的 Python 库与 CLI，用 GLiNER-PII 本地端点检测实�
 
 ## 能力要点
 
-- GLiNER-PII 本地检测 + LLM 增强校验的两段式流水线
-- 4 种替换策略：LLM 替身、redact、annotate、确定性哈希
-- CLI、Python API 与内存 typed records 输入
-- 附带 Agent Skill（npx skills add 安装）辅助起草脚本
+- GLiNER-PII 与 LLM 增强校验的实体检测
+- substitute/redact/annotate/hash 四种替换策略
+- CLI 与 Python API 双入口，preview 预览与 trace 诊断
+- providers YAML 支持自定义模型端点
 
 ## 适用场景
 
-- 在把文本数据交给下游模型训练前清除个人敏感信息
-- 服务内存中文本记录的批量脱敏处理
-- 对非美区格式的电话/地址/证件号做匿名化实验
+- 发布数据集或日志前脱敏文本中的个人身份信息
+- 为合成数据生成管线准备匿名化文本
+- 在服务中对内存中的文本记录做匿名化处理
 
 ## 场景标签
 
- · 领域:数据隐私/文本匿名化
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L6: **Detect and replace sensitive entities in text using LLM-powered workflows.**
 > L10: - **Detect entities** using GLiNER-PII and LLM-based augmentation and validation
-> L11: - **Replace with 4 strategies** — LLM-generated substitute, redact, annotate, or hash (deterministic, local)
+> L194: - Python 3.11+
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `4b0de2c3daa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ed6dd1475d44` · [字段定义](../../DATASET.md)*

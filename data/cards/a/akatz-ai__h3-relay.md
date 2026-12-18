@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/akatz-ai/h3-relay) · 个人维护
 
-**为 ComfyUI 用户提供 MiniMax H3 分镜视频生成的可控工作流**
+**ComfyUI 节点包：分阶段生成、审阅并精修 MiniMax H3 视频**
 
-H3 Relay 是一组 ComfyUI 自定义节点，将 MiniMax H3 分镜生成拆分为源素材准备、窗口规划、历史管理、掩码转换、组装与审阅等独立节点，并把原生生成与可选的 H3 Ultimate/LTX 2.5 增强及帧插值分开，使用户可在付费精修前审阅镜头。提供分阶段有界内存执行（Run staged），从磁盘清单恢复已接受状态，各阶段使用内容寻址的磁盘记录实现可续跑与缓存失效控制。要求 ComfyUI 0.37.0+，验证环境为 Linux + RTX 4090；FastH3/H3 Ultimate 路径为实验性，Windows GPU 推理未验证。
+面向 ComfyUI 的自定义节点包，将 MiniMax H3 镜头生成拆分为源准备、窗口规划、历史管理、掩码转换、装配与审阅等独立节点；用户可在 480p 原始生成阶段审阅并重掷镜头，再决定是否运行 H3 Ultimate/LTX 2x 精修与 RIFE 帧插值。提供分阶段有界内存执行模式，按镜头逐个排队任务、以磁盘清单恢复状态，内存占用随单镜头而非序列长度增长。要求 ComfyUI 0.37.0+，测试目标为 Linux 与 RTX 4090（24 GB）；FastH3/H3 Ultimate 路径为实验性，Windows GPU 推理未验证。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ H3 Relay 是一组 ComfyUI 自定义节点，将 MiniMax H3 分镜生成拆分�
 
 ## 能力要点
 
-- 节点化拆分：生成、增强、插值、组装可分别审阅与重跑
-- 分阶段有界内存执行，内存需求由单镜头而非镜头数决定
-- 磁盘内容寻址缓存：变更仅失效派生产物，输入不变则返回已接受产物
-- 包含 Character Swap 与 Person Removal 两个 LoRA 工作流预设
+- 镜头生成与精修分离，原始镜头审阅通过后再付费级精修
+- 分阶段 Run staged·bounded RAM 模式，内存占用由单镜头决定
+- 内容寻址磁盘缓存与完整性校验清单，失败阶段终止序列
+- 提供 Character Swap 与 Person Removal LoRA 工作流
 
 ## 适用场景
 
-- 在 ComfyUI 中用 MiniMax H3 生成多镜头连续视频
-- 先审阅 480p 原生镜头再决定是否执行增强与插值
-- 长序列生成时控制内存占用、失败阶段自动停止排队
-- 角色替换或人物移除的短视频自动化处理
+- 在 ComfyUI 中生成可续写、可审阅的多镜头 H3 视频
+- 长序列视频生成时控制内存占用、逐镜头重掷
+- 对已审阅的 H3 镜头做 2x 超分与帧插值精修
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ H3 Relay 是一组 ComfyUI 自定义节点，将 MiniMax H3 分镜生成拆分�
 
 > L3: H3 Relay provides steerable, resumable MiniMax H3 shot generation for ComfyUI.
 > L23: These graphs require ComfyUI 0.37.0 or later. The qualified target is commit
-> L44: without model weights. It does not replace the separate GPU generation and
+> L26: on the tested 24 GB GPU. They preserve explicit high-VRAM mode; the tested
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a56ea8003b15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2522bf132ac9` · [字段定义](../../DATASET.md)*

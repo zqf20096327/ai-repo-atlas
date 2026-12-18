@@ -1,10 +1,10 @@
 # scope-recall/scope-recall-hermes
 
-⭐ 543 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/scope-recall/scope-recall-hermes) · 组织维护
+⭐ 543 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/scope-recall/scope-recall-hermes) · 个人维护 · 中文 README
 
-**为 AI 编码助手提供本地长期记忆的 SQLite 存储与召回工具**
+**为 AI 编码助手提供本地长期记忆库：可溯源、可修改、可删除**
 
-本地优先的 AI 助手长期记忆层：对话捕获写入本地 SQLite 存储，结构化声明附带来源修订与文本片段引用；召回结合词法、结构化声明、日期与向量多通道，可选本地 ONNX 交叉编码器重排。支持 Hermes、Codex、Claude Code 等八个宿主接入单一存储，含作用域隔离、隐私脱敏、本地 Web UI 与导入导出备份。Python 3.11–3.14，PyPI 安装，捕获与词法检索无需模型 key。
+以本地 SQLite 为唯一事实存储的长期记忆系统，为 Hermes、Codex、Claude Code、WorkBuddy 等 8 个 AI 代理宿主提供对话捕获与召回。结构化声明引用精确来源版本与文本片段，支持词法、结构化声明、日期、向量多通道检索，可选本地 ONNX 交叉编码器重排。含隐私脱敏、作用域隔离、导入导出备份，通过 hooks 与 MCP 接入宿主，提供本地 web UI 供检查、修正与删除记忆。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多通道召回：词法 + 结构化声明 + 日期 + 向量，可选本地 ONNX 重排
-- 声明引用确切来源修订与文本片段，未验证复述不覆盖所有者决策
-- 八个宿主共享一个存储，各条目保持受众作用域与项目/worktree 边界
-- 捕获与词法检索零 API 成本，含内联脱敏、定时隐私模式与机密清洗
+- 单 SQLite 存储跨 8 个宿主共享，带作用域与项目边界隔离
+- 多通道检索（词法/结构化声明/日期/向量）+ 可选本地 ONNX 重排（hs-rerank-1）
+- 捕获与词法搜索无需模型密钥，零 API 成本起步
+- 本地 web UI（scope-recall ui）可浏览证据、修订或静默记忆
 
 ## 适用场景
 
-- 让多个本地 AI 编码代理共享同一份长期记忆存储
-- 要求回答附带可验证来源引用的知识召回
-- 本地隐私优先的记忆管理：脱敏、修正与删除
+- 让多个本地 AI 编码代理共享同一份长期记忆
+- 需要每条记忆可溯源、防止未验证复述覆盖原有决定
+- 隐私敏感场景下本地保存对话记忆并脱敏私有信息
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: **Local-first, source-backed long-term memory for AI coding and desktop assistants.**
 > L20: - **One store across eight hosts, strict isolation.** Connect Hermes, Codex, Claude Code, MiniMax Code, Antigravity
-> L57:     I["Native Provider / Hooks / MCP"]
+> L100: |**Hermes**|Native memory provider + hooks|Full capture, automatic recall, tools, remote client|Setup and local id
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `359b83e09fc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a5ecc04257c7` · [字段定义](../../DATASET.md)*

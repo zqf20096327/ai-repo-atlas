@@ -2,9 +2,9 @@
 
 ⭐ 72 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ai-swiss/base) · [官网](https://a-i.swiss/en/base) · 组织维护
 
-**用自然语言定义可移植工作方法的 AI 协作框架与开放标准**
+**让个人与团队在 Markdown 中自有、验证并传承与 AI 协作的方法知识**
 
-BASE 是一个开放框架与提议标准，包含 base.resource.v1 规范和参考实现：通过对话把工作方式（意图、程序、知识、权威来源、检查、人类保留决策）固化为可读、可编辑、可版本化的 Markdown 文件，使方法定义独立于执行平台。面向希望在不同模型与工具间保留同一参考方法的组织与个人。提供 base init 预览式初始化、确定性路由器、结构校验、两阶段确认写入、资源过滤、MCP 服务器、Studio 与场景回放系统。BASE 免费但执行成本取决于所选模型；不保证指令被模型一致执行，仅机制层经代码保证。
+BASE 是一个开放框架与标准提案：用户以自有 UTF-8 Markdown 文件（AGENTS.md/SKILL.md）承载规则、工作方法与知识，配套 npm 分发的 `base` 程序做确定性校验（规则范围、无缺口/无冲突决策表、变更预览 witness、工具授权门控），`base find`/`base at` 按任务精准投递上下文，`base serve` 提供本地浏览器 Studio 或只读 MCP 服务器。需 Node.js 22+，本地运行无遥测无自有网络调用。文档与格式关键词提供英/法/德/意语。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ BASE 是一个开放框架与提议标准，包含 base.resource.v1 规范和参
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ BASE 是一个开放框架与提议标准，包含 base.resource.v1 规范和参
 
 ## 能力要点
 
-- base.resource.v1 开放规范声明资源及其引用与关系
-- 参考实现含确定性路由器、结构校验、两阶段确认写入
-- 对外发模型前按配置过滤不可传输资源
-- 提供 MCP 服务器、Studio 审阅工作台与场景回放检查系统
+- 确定性代码校验规则、决策表与声明动作，与语言模型灵活性结合
+- 基于标准 AGENTS.md/SKILL.md，兼容 Claude Code、Codex、Gemini CLI、Copilot 等工具
+- 两阶段编辑：base change 输出 diff 与 witness，base keep 以 witness 验证后落盘
+- 本地运行、无遥测、无自有网络调用；base run 默认阻止未授权工具
 
 ## 适用场景
 
-- 把团队工作流程与保留决策写成跨工具可复用的方法文件
-- 更换模型或平台时不必在新界面重定义全部工作方式
-- 在 ERP 内置 AI 与更高级工具中共享同一份参考方法
+- 把公司商业政策（折扣规则、审批条件）结构化为 AI 可查证的决策表
+- 团队将资深员工的工作方法沉淀为可传承、可审计的 Markdown 知识库
+- 在多家 AI 编码工具之间复用同一套规则与流程，不被单一供应商锁定
 
 ## 场景标签
 
-`知识库管理` `Agent 框架` · 领域:Agent 开发
+`知识库管理` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: **BASE is an open framework for shaping, documenting and evolving the method that guides how AI tools work with you
-> L135: In BASE, an **agent** is an entry point and a **process** describes a procedure. The open, versioned `base.resourc
-> L175: - an MCP server for integrations, a Studio workshop for review and a system that replays scenarios and checks expl
+> L11: **BASE** (Build Assistants with a Structure of Expertise) is a free framework and open standard proposal from Switz
+> L49: - **Combine language-model flexibility with deterministic verification.** Language models excel at open-ended dialo
+> L52: - **Unify your AI tools while staying independent, even from BASE.** BASE builds directly on standard `AGENTS.md` a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2425660768a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f4f777b695cc` · [字段定义](../../DATASET.md)*

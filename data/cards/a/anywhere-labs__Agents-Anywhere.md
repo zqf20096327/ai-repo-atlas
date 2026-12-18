@@ -2,9 +2,9 @@
 
 ⭐ 4,141 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/anywhere-labs/Agents-Anywhere) · [官网](https://agents-anywhere.com) · 组织维护 · 中文 README
 
-**跨设备统一管理编码 Agent 的工作台客户端**
+**跨设备统一驱动与审批编码 Agent 的工作台**
 
-提供桌面、移动端、Web 与 CLI 多形态客户端，接入 Claude Code、Codex 等 19 款编码 Agent，基于自研 AAP 协议并内置 ACP v1/v2 桥接，外部遵循协议的 Agent 可直接接入。功能覆盖会话时间线、高风险命令审批、计划审阅、文件与终端跨设备浏览、Orches 多 Agent 编排。Agent 任务在用户自己的工作设备上本地执行；支持官方云、自托管 Docker 与局域网直连三种通道，提供标准加密、端到端加密与本地直连等隐私级别。
+提供桌面、手机、平板与 Web 客户端，用于在远端工作设备上管理、驱动和审批 19 款内置编码 Agent（Claude Code、Codex、OpenCode 等），任务在用户自有设备本地执行。基于自研 AAP 协议并内置 ACP v1/v2 桥接，任何遵循协议的外部 Agent 可接入。支持高风险命令审批、计划审阅、跨设备 @ 协同编排、原生模型网关配置写入；客户端可经云端中转、本地直连或端到端加密连接。服务器端支持 Docker 自托管。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置接入 19 款编码 Agent，兼容 ACP v1/v2 与自研 AAP 协议
-- iOS/Android/Web/桌面多端管理，支持高风险审批推送与灵动岛进度
-- Orches CLI 支持 @ 跨设备跨对话引用与多 Agent 接力
-- 本地执行 + 可选端到端加密与局域网离线直连
+- 内置兼容 19 款编码 Agent，兼容 ACP v1/v2 与自研 AAP 协议接入
+- 移动端推送审批高风险命令、灵动岛进度与计划审阅
+- Orches CLI 实现跨设备 @ 引用与多 Agent 编排，纯 Go 零依赖
+- 支持本地直连（同 Wi-Fi/Tailscale）与端到端加密，服务器可 Docker 自托管
 
 ## 适用场景
 
-- 离开工位后在手机上审批编码 Agent 的高风险命令
-- 在多台设备间接力管理同一批编码 Agent 会话
-- 让两台机器上的 Agent 通过 @ 引用互相协作跑构建测试
+- 在手机上远程查看、审批和引导工作电脑上的编码 Agent 任务
+- 统一管理多台设备上的多个编码 Agent 会话
+- 让不同设备上的 Agent 通过 @ 引用接力完成构建与测试
+- 自托管控制面，在私有服务器上部署整套服务
 
 ## 场景标签
 
- · 领域:开发工具/Agent 基础设施
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  连接工作设备，在桌面、手机、平板和 Web 管理你的所有 AI Agent。
-> L23:  Agents Anywhere 内置兼容的 19 款主流编码 Agent 图标阵列（Claude Code、Codex、Antigravity、DeepSeek Harness、Pi、WorkBuddy、Oh My Pi、Ope
 > L25: Agents Anywhere 基于我们开源的 **AAP（Anywhere Agent Protocol）**——面向跨设备、多客户端工作台设计的统一协议，覆盖会话历史、实时流式时间线、高风险审批、计划审阅、子代理与能力协商，并
+> L16: 在工作电脑上安装桌面端或运行 `anywhere-cli`，即可在 macOS、Windows、Linux、iOS、iPadOS、Android 与 Web 统一驱动你的编码 Agent，随时审阅计划、审批操作、浏览工作区与终端。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6fa0e6944913` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `90804673ce60` · [字段定义](../../DATASET.md)*

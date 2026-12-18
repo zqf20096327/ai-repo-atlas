@@ -4,7 +4,7 @@
 
 **OpenCode 插件：自动发现 OpenAI 兼容提供商的模型并注入**
 
-面向 OpenCode 用户的插件，从 OpenAI 兼容提供商的模型列表端点（默认 /v1/models）动态查询模型，经可选过滤后自动注入 OpenCode 配置。支持 v2 与 v1 两代配置适配、提供商级开关/端点覆盖/超时/模型过滤、人性化模型名与可选的元数据增强（限速、工具调用、模态等），并提供刷新命令、缓存与模型控制台。需 OpenCode 插件支持和至少一个本地或远程 OpenAI 兼容提供商。
+面向 OpenCode 用户的插件，通过查询提供商的模型列表端点（默认 /v1/models）动态发现模型，应用过滤规则后注入 OpenCode 配置。支持 OpenCode v2 为主集成路径，保留 v1 旧版适配器；提供刷新与浏览命令、可选的元数据丰富（支持 15 种格式）、凭据通过 /connect 原生管理且不落盘。以 npm 包分发，本地开发需编译。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 从 /v1/models 或自定义端点动态发现模型并注入 OpenCode
-- 提供商级启用、端点覆盖、超时与模型过滤
-- 可选元数据增强，支持 14 种格式（litellm/ollama/vllm 等）
-- v2 提供 /connect 凭据管理、刷新命令与模型控制台
+- 提供商级启用、端点覆盖、超时与模型过滤配置
+- 可选元数据丰富，支持 15 种格式（models.dev、litellm、ollama、vllm 等）
+- v2 /connect 凭据内存使用，不写入配置、缓存或日志
 
 ## 适用场景
 
-- 让 OpenCode 自动接入本地 Ollama/LM Studio 等提供商的全部模型
-- 统一管理多个 OpenAI 兼容网关的模型清单
-- 为发现的模型补充限制、工具调用等元数据
+- 让 OpenCode 自动接入自托管 LLM 提供商的模型列表
+- 统一管理多个 OpenAI 兼容端点的模型发现与过滤
+- 为发现的模型补充上下文长度、工具支持等元数据
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: > Discover models from OpenAI-compatible providers and add them to OpenCode automatically.
 > L12: This plugin queries a provider's model endpoint, applies optional filters, and injects the discovered models into O
+> L22: - Works with any provider that returns an OpenAI-compatible model-list response
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b121cc6c09a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `81e3e74e4acb` · [字段定义](../../DATASET.md)*

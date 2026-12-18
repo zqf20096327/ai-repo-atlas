@@ -2,43 +2,44 @@
 
 ⭐ 67 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
 
-**面向 NVIDIA GPU 的本地推理引擎，支撑 TinyCoder 扩展与 API**
+**面向 NVIDIA GPU 的本地 AI 推理引擎（C++/CUDA）**
 
-用 C++/CUDA 从零实现的本地推理引擎，仓库只含引擎本体（核心、头文件、测试与基准），作为 TinyCoder AI VS Code 扩展与 TinyCoder OpenAI API 的底层。读取 GGUF 与 EXL3 检查点，运行 Qwen2.5/Qwen3.x、Gemma 4、GigaChat3.1 等模型族，支持混合量化、AMX/AVX-512/AVX2 CPU 加速与 CUDA GPU offload。限制：仅支持 Linux 上 GCC/Clang（不支持 MSVC），无 CUDA Toolkit 时仅能 CPU 运行且速度显著下降；不依赖任何第三方推理库。
+TinyCoder AI VS Code 扩展与 OpenAI API 背后的本地推理引擎，本仓库仅含引擎本体：C++/CUDA 核心、头文件、测试与基准。支持从 GGUF 与 EXL3 检查点加载 Qwen、Gemma、GigaChat3.1 等多个模型家族并生成推理结果，提供混合量化、AMX/AVX-512/AVX2 CPU 加速与 CUDA GPU offload，支持混合部分卸载与 MoE 专家流式加载以适配显存不足场景。通过 build.sh 或 CMake 从源码构建，也可经 FetchContent 作为静态库嵌入。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从零实现的 C++/CUDA 内核，不链接 llama.cpp/ggml 等推理运行时
-- CUDA GPU offload 覆盖 Turing 至 Blackwell/Rubin 架构，含 PTX JIT 前向兼容与 CPU 回退
-- 支持 GGUF 与 EXL3 检查点及混合量化
-- AMX/AVX-512/AVX2 运行时 SIMD 分发与 OpenMP 并行
+- 从零实现的 C++/CUDA 内核，不链接 llama.cpp/ggml/PyTorch 等推理运行时
+- 支持 GGUF 与 EXL3 检查点加载及混合量化
+- 运行时 SIMD 调度（AMX/AVX-512/AVX2/标量回退）与 CUDA GPU offload
+- 超显存模型的混合部分卸载与 MoE 专家流式加载
 
 ## 适用场景
 
-- 为 TinyCoder VS Code 扩展提供本地模型推理能力
-- 在 NVIDIA 消费级/数据中心 GPU 上本地运行 GGUF/EXL3 模型
-- 将引擎以静态库形式嵌入自己的 C++ 项目（FetchContent）
+- 在 NVIDIA RTX/数据中心 GPU 上本地运行 Qwen、Gemma 等 GGUF/EXL3 模型
+- 将推理引擎以静态库形式嵌入自己的应用
+- 在 8 GB 显存级别设备上通过部分卸载运行超显存模型
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L1: # ⚡ TinyCoder Inference Engine for NVIDIA GPUs (Turing / Ampere / Ada / Hopper / Blackwell)
 > L3: **High-performant local inference engine** behind the TinyCoder AI VS Code extension and the TinyCoder OpenAI API. T
-> L11: call llama.cpp, ggml, Candle, PyTorch, ExLlamaV3, or any other inference
+> L5: The engine runs the **Qwen2.5** (`qwen2`), **Qwen3.5**, **Qwen3.6** and **Qwen3.8** (`qwen35` dense, `qwen35moe` mix
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `22b5603aa521` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b7f6437cbbf7` · [字段定义](../../DATASET.md)*

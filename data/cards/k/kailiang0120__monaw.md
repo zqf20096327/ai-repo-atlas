@@ -1,10 +1,10 @@
 # kailiang0120/monaw
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护 · 中文 README
 
-**开源 Windows 桌面 AI 助手：文件、浏览器与桌面任务自动化**
+**面向 Windows 用户的文件/浏览器/桌面自动化 AI Agent 应用**
 
-基于 Electron+React+Python 后端的 Windows 桌面 Agent，用户通过聊天界面让模型读写项目文件、执行 shell 命令、经 Chrome 扩展自动化浏览器，并通过 Windows UI Automation 操控桌面应用；成功工作流可编译为 playbook 并在权限校验下重放。支持工作区隔离、全局/工作区两级记忆、MCP 工具接入、任务调度与 Telegram 远程提交。数据默认存于本地 %USERPROFILE%\.monaw，提供四种权限模式与沙箱设置。仅提供 Windows 10/11 x64 版本，安装包未签名。
+基于 Electron+React+Python 3.11 的 Windows 桌面 AI Agent：在聊天中处理项目文件与 shell 命令，通过 Chrome 扩展做浏览器自动化，经 UI Automation 树读取 Windows 应用控件；支持后台任务、playbook 保存、定时任务、MCP 工具接入与 Telegram 远程提交。数据（聊天/记忆/工件）本地存储，密钥用 Windows 数据保护加密；模型由用户自选 OpenAI/ChatGPT/Gemini 连接。安装包未签名，需核对 SHA-256；浏览器自动化要求 Chrome 125+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 后台工作流与 playbook 重放：无焦点 Chrome 窗口与 UI Automation 控件，Phantom Live View 查看运行帧
-- 四种权限模式（Default/Full Access/Auto Review/Custom）与独立沙箱设置
-- MCP 工具接入（stdio 与 Streamable HTTP）、任务调度、Telegram 远程任务
-- 本地数据存储于 %USERPROFILE%\.monaw，密钥经 Windows 数据保护加密
+- 文件/浏览器/Windows 桌面三类自动化任务，支持后台 Chrome 只读预览
+- 权限分级（Default/Full Access/Auto Review/Custom）与沙箱设置
+- 本地存储聊天/记忆/工件，密钥经 Windows 数据保护加密
+- 支持 MCP 工具、定时任务与 Telegram 远程提交
 
 ## 适用场景
 
-- 让 AI 助手读写项目文件、执行 shell 命令并审查 Git 变更
-- 通过 Chrome 扩展与 Windows UI Automation 自动化日常浏览器和桌面操作
-- 把验证过的工作流保存为 playbook 定时或重复执行
-- 通过 Telegram 远程向桌面助手提交任务
+- 在对话中让 Agent 读写项目文件并执行 shell 命令
+- 自动化 Chrome 浏览器与 Windows 应用操作流程
+- 本地 CSV/XLSX 库存报表按 SKU 比对并保存为可复用工作流
+- 通过 MCP 或 Telegram 接入额外工具与远程任务入口
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Your AI assistant for files, browsers, and Windows apps.
-> L27: Monaw can open an unfocused Chrome window for a task and use Windows UI Automation controls without moving the poin
-> L44: Monaw runs on your PC. Chat history, settings, memory, and artifacts are stored locally; model requests go to your 
+> L5:  A Windows assistant for files, browsers, and desktop workflows.
+> L63: |**Work with files and code**|Read and edit project files, run shell commands, and give each conversation its own w
+> L65: |**Choose your model**|Connect an OpenAI API key, sign in with your ChatGPT account, or use a Google Gemini API key
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5cca572e4b46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `29871d0ca0ab` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/TaewoooPark/Motifcode) · 个人维护
 
-**为 Motif-3 模型定制的终端编码 agent 客户端**
+**专为 Motif-3 模型打造的终端编码 agent harness**
 
-以 Claude Code 的交互形态为参照构建的终端编码 agent：上方 transcript、下方带边框提示符、`/` 命令、`@` 提及、权限确认与 `.motif/` 目录，其工具集、提示布局、解析器与失败处理针对 Motif-3（256K context）逐项实测调校。通过 OpenRouter、Infron 或 Morphfactory 接入 API key；支持 MCP 服务器（stdio/HTTP/SSE）、八个内置预设、skills 安装与从 Codex/Claude 导入配置。需 Node 20.3+，单文件包、无运行时依赖。
+Motifcode 是一个 TypeScript 编写的终端编码 agent，交互形态对齐 Claude Code：对话转写、边框提示符、`/` 命令、`@` 提及、权限确认与 `.motif/` 配置目录。其工具集、提示词布局、解析器与失败恢复按 Motif-3 的实测行为定制。支持 OpenRouter（默认）、Infron、Morphfactory 三个 provider，可切换；支持 MCP 服务器（stdio/HTTP/SSE）、内置 8 个 MCP 预设、skills 安装与从 Codex/Claude 导入 MCP 配置。需 Node 20.3+，通过 npx 或 npm 全局安装运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 针对 Motif-3 定制的工具集、提示布局与 tool-call 解析器
-- MCP 支持：stdio/Streamable HTTP/SSE，八个内置预设（context7、github、playwright 等）
-- skills/插件安装，可从 Codex 与 Claude 客户端导入 MCP 配置
-- 交互、单任务（-p）与脚本管道三种运行模式
+- 针对 Motif-3（256K 上下文）定制的工具调用解析与失败恢复
+- MCP 支持：stdio/HTTP/SSE、8 个内置预设、OAuth 登录与离线注册
+- 从 Codex 或 Claude 客户端导入 MCP 配置（预览后写入）
+- skills 安装（本地/Git/Claude/Codex/marketplace）与会话续接
 
 ## 适用场景
 
-- 在终端用 Motif-3 进行编码任务
-- 为 Motif-3 注册并管理 MCP 服务器与 OAuth 登录
-- 复用已有 Codex/Claude 的 MCP 配置接入本工具
+- 在终端用 Motif-3 执行编码任务与会话续接
+- 为编码 agent 接入文档、GitHub、浏览器等 MCP 工具
+- 从其他编码客户端迁移已有 MCP 配置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  A coding agent harness built for one model: Motif-3.
 > L31: Motifcode is a terminal coding agent in the shape of Claude Code — a transcript
-> L93: Needs **Node 20.3+**. The package is one file with no runtime dependencies.
+> L33: a `.motif/` directory behind it — whose tool set, prompt layout, parser and
+> L100: The first session offers **OpenRouter** (default), **Infron**, and **Morphfactory (BETA)**. It asks for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `85c00d4eba05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `39055aff16ee` · [字段定义](../../DATASET.md)*

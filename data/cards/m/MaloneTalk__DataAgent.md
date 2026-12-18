@@ -2,9 +2,9 @@
 
 ⭐ 87 · Java · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 组织维护 · 中文 README
 
-**面向业务人员的自然语言问数智能体，中文提问生成 SQL 分析**
+**面向业务人员的中文自然语言数据分析智能体**
 
-Data Agent 是一个自然语言数据分析智能体：用户用中文提问，系统通过 LLM + ReAct 工具调用将问题转为 SQL 或 Python 分析代码并执行，以流式对话返回结果与交互图表（ECharts）。核心机制是内置语义层，按领域组织表、列、关系与指标口径，把业务语言映射到数据表示，不使用向量索引。数据源接入基于 JDBC 抽象，覆盖 MySQL/PostgreSQL/Oracle/ClickHouse 等八种类型（默认仅内置 MySQL 驱动）。提供角色权限、表白名单、数据证据记录与 OpenTelemetry 可观测性。面向业务人员与数据团队，通过 Docker Compose 部署或经 CLI/Skill 接入外部 Agent。
+用户用中文提问，系统将问题转为 SQL 或 Python 分析代码，在 JDBC 接入的业务库上执行查询与统计计算，以流式对话返回结果与图表。内置语义层按领域组织表、列、关系与指标口径，使 LLM 将业务语言映射到数据表示，不使用向量索引。支持 MySQL/PostgreSQL/Oracle/ClickHouse 等 8 种数据库、同一会话多数据源、角色与表列级权限、OpenTelemetry 可观测性，并可通过 CLI 与 SKILL.md 接入 Codex、Cursor 等外部 Agent。Docker Compose 一键部署，前端维护模型与数据源配置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Data Agent 是一个自然语言数据分析智能体：用户用中文提问，
 
 ## 能力要点
 
-- 语义层将业务语言映射到表、列、关系与指标口径，不使用向量索引
-- JDBC 多数据源支持 MySQL/PostgreSQL/Oracle/ClickHouse/达梦等八种类型
-- 自然语言转 SQL 与 Python 统计分析，流式输出并生成交互图表
-- 支持 OpenCode、Codex、Cursor 等外部 Agent 通过 CLI 与 Skill 接入
+- 语义层将业务语言映射到表、列、关系与指标口径，不依赖向量检索
+- 基于 JDBC 抽象的多数据源支持（内置 8 种数据库类型）与同一会话多数据源查询
+- 自然语言转 SQL 执行 + Python 统计分析（相关性、回归、分布检验），结果以 result_id 完整快照保存
+- 通过 npm CLI 输出 SKILL.md，可接入 Codex/Cursor/OpenCode 等外部 Agent
 
 ## 适用场景
 
-- 业务人员用中文直接查询数据库获取销售额等统计结果
-- 在企业内网部署问数服务，按角色和表白名单控制数据权限
-- 通过语义层统一维护指标口径，让 LLM 理解业务术语
-- 将 DataAgent 作为 Skill 接入本地 Agent 进行问数操作
+- 业务人员用中文直接查询数据库，无需写 SQL
+- 对查询结果做相关性、回归等统计分析并生成图表
+- 企业内按角色和表列权限管控数据访问的问数平台
+- 将问数能力通过 SKILL.md 接入本地编码类 Agent
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Data Agent 是一个自然语言数据分析智能体：用户用中文提问，
 ## 证据(README 行号)
 
 > L7: **Data Agent** 是一个面向业务人员的自然语言数据分析智能体：你用中文提问，它把问题理解成 SQL 或 Python 分析代码、执行查询与统计计算，并以流式对话的方式把结果与分析返回给你。它内置**语义层**，把"业务语
-> L85: - **语义层**：按领域组织表、列、关系与指标口径，LLM 通过工具查找业务问题对应的数据对象。
-> L78: - **自然语言查数**：基于 LLM + ReAct 工具调用，把自然语言转为 SQL 并在目标库执行；完整有界结果保存为 `result_id`，对话只展示最多 100 行预览，全程流式输出。
+> L80: - **多模型可切换**：内置 OpenAI 兼容接口 / Ollama / 通义 DashScope / Anthropic / Gemini 等提供商，可在前端维护接入点与模型配置、测试连接并按会话选择模型，换底座模型不影响已
+> L81: - **多数据源（JDBC 抽象）**：连接与元数据读取基于 JDBC 标准 API，内置类型覆盖 MySQL / PostgreSQL / Oracle / ClickHouse / SQL Server / 达梦 / Ocea
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bfe69ced13f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4443e90ec5d7` · [字段定义](../../DATASET.md)*

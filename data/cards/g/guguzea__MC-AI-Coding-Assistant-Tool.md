@@ -2,15 +2,15 @@
 
 ⭐ 153 · HTML · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/guguzea/MC-AI-Coding-Assistant-Tool) · 个人维护 · 中文 README
 
-**让 AI 编程助手更好编写 Minecraft 模组的 MCP 知识/工具库**
+**给 AI 编程助手用的 Minecraft 模组开发 MCP 知识/工具库**
 
-以本地 MCP 服务器与 CLI 形式运行的知识/工具库，供 Cursor、Claude Code 等 AI 编程助手接入，覆盖 8 个模组加载器与 Paper/Spigot 服务端面的逐版本规则、官方文档向量检索、六层映射互转、崩溃日志分析、脚手架与代码生成工作流、跨版本移植及游戏内自测（输出截图、qa.log、state.json）。安装需 Node.js ≥ 22.5（部分版本需 --experimental-sqlite 启动），提供 Agent 引导安装与手动安装说明；写盘等高风险操作要求用户确认（人在环）。
+本地运行的 MCP 服务器（stdio，89 个工具）与 Skill 库，供 Cursor、Claude Code 等 AI 编程助手在编写 Minecraft 模组时调用。覆盖 8 个加载器（Forge/Fabric/NeoForge/Quilt/LiteLoader/Rift/ModLoader/基岩）与 2 个服务端面（Paper/Spigot），提供逐版本规则树、官方文档向量检索、六层映射互转、崩溃日志分析、脚手架、Gradle 诊断、移植工作流、反编译与游戏内自测等工具。前置要求 Node.js >= 22.5；写盘等操作经用户确认。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 8 个加载器 + 2 个服务端面的逐版本规则与 89 个 MCP 工具
-- 官方文档按版本向量检索与六层映射互转（mojang/mcp/yarn/parchment 等）
-- 崩溃日志分析、跨版本移植路径分析与移植工作流
-- 游戏内自测流程，出截图、qa.log、state.json 才算通过
+- 8 加载器 + 2 服务端面的逐版本规则与官方文档向量检索
+- 六层映射互转（mojang/mcp/yarn/parchment/obfuscated/intermediary）与崩溃日志分析
+- 移植工作流：先分析路径与风险再执行 Forge↔Fabric 移植
+- 游戏内自测 driver：输出截图、qa.log、state.json 作为验收凭据
 
 ## 适用场景
 
-- 用 AI 编程助手从零编写 Forge/Fabric/NeoForge 模组
-- 把只有 Forge 版的模组移植到 Fabric
+- 让 AI 编程助手按目标 Minecraft 版本的正确 API 生成模组代码
 - 把 crash-report 交给 AI 解析可能原因
-- 开发 Paper/Spigot 服务端插件时检索 API 签名
+- 把只有 Forge 版的模组移植到 Fabric
+- 构建前做资源审计与发布前检查
 
 ## 场景标签
 
-`代码生成` `编码 Agent` `语义搜索` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7999907ae1d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `08cc358c8499` · [字段定义](../../DATASET.md)*

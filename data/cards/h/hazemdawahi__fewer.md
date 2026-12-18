@@ -2,9 +2,9 @@
 
 ⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
 
-**降低 Claude Code 长输出 token 消耗的本地 CLI 工具**
+**Claude Code 的本地 token 节省工具：长输出只读摘要**
 
-面向 Claude Code 用户的本地 CLI 工具：长输出（测试日志、文件、网页）以短版本进入聊天，全文保留在本机，Claude 需要时按需取回。机制包括短版本替换、预读消息中提到的文件、聊天重读达 80K token 后自动开启新会话、长运行助手交接给新助手以丢弃历史。自测基准在 GitHub 的 Linux/Windows 机器上跑 9 项任务，共 216 次运行并自动核对答案。提供 fewer tokens/analyze/memory 等命令及 1.3 版的十余个配置开关；依赖本机已安装 Claude Code。
+面向 Claude Code 用户的本地 CLI 工具：长输出（测试日志、文件、网页）以短版本进入对话，全文保留在本机，Claude 需要时可按段取回。通过短版本、预读文件、长对话自动换新会话、辅助代理移交历史四种机制降低每轮重复读取的 token。安装时展示全部改动并询问确认，提供 fewer tokens/analyze/off 等命令与 1.3 版多项配置开关，含 9 项日常任务的基准脚本可自行复现。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 长输出以短版本进入聊天，全文留在本机可按需取回
-- 聊天重读 80K token 后自动转移到新会话接续上下文
-- 提供 fewer tokens/analyze 等命令统计与定位 token 消耗
-- 1.3 版提供十余个可选配置开关（remember/pick/safe_skills 等）
+- 长输出短版本化，全文留在本机可按需取回
+- 长对话重读超 80K token 时自动转新会话延续上下文
+- 提供 fewer tokens --why、fewer analyze 等用量统计命令
+- 基准脚本 python3 bench/bench.py 可自行复现结果
 
 ## 适用场景
 
-- 在 Claude Code 长会话中减少重复读入日志和文件消耗的 token
-- 统计并分析自己的 token 花在哪里
-- 为 README 生成基于自己实测节省量的 badge
+- 长时间使用 Claude Code 做开发，降低会话 token 消耗
+- 需要查看日志、读大文件、网页查询等日常编码任务
+- 想统计并展示自己实际节省的 token 数
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+ · 领域:开发者工具/LLM 用量管理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `cf99a8e3aad4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b7c81009c5bc` · [字段定义](../../DATASET.md)*

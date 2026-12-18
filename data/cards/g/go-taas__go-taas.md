@@ -1,10 +1,10 @@
 # go-taas/go-taas
 
-⭐ 106 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护 · 中文 README
+⭐ 106 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护
 
-**面向企业的 Kubernetes 上 LLM 部署、计量与计费平台**
+**面向运营者的 Kubernetes 上 LLM 部署、计量与计费平台**
 
-构建在 Kubernetes 上的开源 LLM 推理与计费平台：管理员在异构加速卡上按模型与卡型定价部署开源模型，租户通过 OpenAI 兼容 API（/v1/chat/completions）消费，网关层做认证、token 计量与结算。核心机制包括 KServe LLMInferenceService 分布式推理、HAMI vGPU 切片池、控制面/数据面分离（Envoy + Wasm 插件）、两级路由与故障转移、预付/后付账户模式。README 状态为 Enterprise-ready 且处于建设期（微信 SSO 未实现），提供终端用户与管理员两个控制台，支持 Docker Compose 与 Helm 部署。
+Go TaaS 是一个部署在 Kubernetes 上的开源 LLM 推理与计量计费平台。管理员将开源模型（Qwen、DeepSeek、LLaMA 等）部署到多种异构加速卡上，按模型×卡型定价；Agent 与 SDK 通过 OpenAI 兼容 API 消费模型，平台在网关侧按 API Key 做隔离、token 计量与结算。推理服务以 KServe LLMInferenceService 运行，控制面与数据面网关分离，计量与路由由 Wasm 插件承担；附带用户/管理双控制台、批推理、压测与成本优化建议。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- OpenAI 兼容推理网关，认证/计量/路由在 Wasm 插件中执行
-- 模型×卡型价格矩阵，token 计量凭证与异步结算
-- HAMI vGPU 切片与 KServe 分布式推理（prefill/decode）
-- 路由组智能路由（加权/成本/延迟优先）与外部提供商接入
+- OpenAI 兼容 /v1/chat/completions 网关，认证、计量、路由在 Wasm 插件内执行
+- 按模型×卡型的价格矩阵，token 计量以防篡改凭证记录并按 API Key 异步结算
+- 基于 HAMI 的 vGPU 切片池，多小推理任务共调度到单卡（binpack/spread）
+- 路由组提供加权/成本优先/延迟优先策略与关键词意图规则
 
 ## 适用场景
 
-- 在企业内部搭建多租户 LLM 推理与计量计费服务
-- 按模型与 GPU 卡型统一定价并出具用量账单
-- 管理异构加速卡上的模型部署与扩缩容
-- 为 API Key 提供租户隔离、配额与模型授权控制
+- 在企业内部搭建统一的 LLM 网关并按租户计量计费
+- 将多个异构 GPU 集群上的模型统一注册、定价与发布
+- 对推理服务做批量异步推理与吞吐/延迟压测
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`模型网关` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Token as a Service — an open-source LLM inference and metering/billing platform for AI agents and applications, bu
 > L10: **Go TaaS** is an open-source platform for serving and billing large language models on Kubernetes. Administrators 
-> L40: |OpenAI-compatible API|`/v1/chat/completions` is the public data-plane endpoint (streaming included) served by an E
+> L98: - The **gRPC Server's single Deployment hosts all 26 microservices** — `auth`, `tenancy`, `account`, `model`, `imag
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ec13ebf2225c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cb12008afc85` · [字段定义](../../DATASET.md)*

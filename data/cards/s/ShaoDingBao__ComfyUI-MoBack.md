@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ShaoDingBao/ComfyUI-MoBack) · [官网](https://orange-3dv-team.github.io/MoBack/) · 组织维护
 
-**给视频换背景并保光照一致性的 ComfyUI 节点包**
+**ComfyUI 节点：4 步无掩码替换视频背景并重新打光**
 
-为 MoBack-Turbo 提供的官方 ComfyUI 自定义节点，实现 4 步、免蒙版的视频背景替换与前景重打光，基于 Wan2.2 与 Qwen3-VL。提供三种编辑模式：文本引导、背景参考图、关键帧编辑传播至全视频。提供 BF16/FP8 单文件权重与自动显存卸载，12–24 GB 显存 GPU 可运行，支持 Linux 与 Windows。权重需从 Hugging Face 或 ModelScope 另行下载。
+MoBack-Turbo 模型的官方 ComfyUI 节点插件，提供文本引导背景替换、参考图背景替换、关键帧传播三种视频编辑工作流（Task A/B/C），4 步内完成且无需掩码。提供 5 个节点：模型加载器（分片/单文件）、视频编辑、锚帧提取、内存缓存清理；支持 FP8 与 BF16 权重、auto 内存模式按 GPU 显存分层（12GB 起可跑，建议搭配 FP8）。通过 ComfyUI-Manager 或 git clone 手动安装，依赖 Qwen3-VL 与 Wan 2.1 VAE 组件。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | `gpu-24g` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 免蒙版、免绿幕的 4 步视频背景替换与前景重打光
-- 单节点含三种编辑模式：文本引导 / 背景参考图 / 关键帧传播
-- FP8/BF16 单文件权重，12–24 GB GPU 可运行并自动显存卸载
-- 5 个节点覆盖模型加载、视频编辑、锚帧提取与缓存清理
+- 4 步无掩码完成视频背景替换与主体重新打光
+- 三种编辑模式：文本引导、参考图背景、关键帧传播
+- FP8/BF16 双精度权重，auto 内存模式适配 12GB 起的多档显存
+- 提供 3 个即用工作流与 FP8 权重校验脚本
 
 ## 适用场景
 
-- 给实拍视频替换背景而无需绿幕或手动抠像
-- 用 1-3 张参考图把主体置入指定场景
-- 编辑几帧后把修改传播到整段视频
+- 给实拍视频换背景并重新给主体打光
+- 用 1–3 张参考图替换视频背景
+- 剪辑关键帧后让效果传播到整段视频
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: **ComfyUI Custom Nodes for MoBack-Turbo**
-> L24: - **Mask-Free Background Replacement & Relighting**: Replace video backgrounds in **4 steps** with consistent foreg
-> L29: - **FP8 & BF16 Single-File Checkpoints**: Ready-to-use Scaled-FP8 checkpoints run on **12–24 GB GPUs** with automat
+> L12:  Replace video backgrounds and relight subjects in four steps, without a mask.
+> L93: |**`MoBack-Turbo Video Edit`**|Runs 4-step Task A, B, or C video background replacement. Accepts and outputs both `
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `fffe08a8a198` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a7e7edc10067` · [字段定义](../../DATASET.md)*

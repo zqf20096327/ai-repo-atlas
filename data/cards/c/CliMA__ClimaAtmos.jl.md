@@ -2,9 +2,9 @@
 
 ⭐ 134 · Julia · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/CliMA/ClimaAtmos.jl) · [官网](https://clima.github.io/ClimaAtmos.jl/dev/) · 组织维护
 
-**面向科研的大气模式组件：支持GPU、可校准的全球大气模拟**
+**面向科研的 GPU 全球大气模拟模型，支持数据同化与机器学习校准**
 
-CliMA 地球系统模式中的大气分量，以 Julia 包形式发布。在立方球网格与柱状网格上求解可压缩大气运动方程，包含湍流与对流参数化（PROPHET/EDMF）、云微物理与辐射（RRTMGP），支持 ERA5 初边值条件、NetCDF/HDF5 诊断输出与断点续算。同一代码库可运行于 CPU 与 NVIDIA GPU，提供脚本与 YAML 两种配置方式，可配置全局或单柱模拟。设计目标为结合数据同化与机器学习进行参数校准。
+CliMA 地球系统模型中的大气分量：在立方球网格与单柱网格上求解可压缩大气运动方程，包含湍流与对流参数化（PROPHET/EDMF）、云微物理（0 至 2 矩方案）与 RRTMGP 辐射传输，支持 ERA5 初始条件与强迫、NetCDF/HDF5 诊断输出、断点续算与检查点。以注册的 Julia 包形式分发，同一代码库可运行于 CPU 与 NVIDIA GPU，通过脚本或 YAML 配置仿真。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ CliMA 地球系统模式中的大气分量，以 Julia 包形式发布。在立�
 
 ## 能力要点
 
-- 同一代码库运行于 CPU 与 NVIDIA GPU
-- PROPHET（扩展 prognostic EDMF）湍流对流方案，支持数据同化与机器学习校准
-- 0-moment 至 2-moment 云微物理方案及 P3 冰相方案
-- YAML 配置接口与 NetCDF/HDF5 可配置诊断输出
+- 同一代码库运行 CPU 与 NVIDIA GPU
+- 全局立方球与单柱配置（BOMEX、DYCOMS、RICO 等标准个例）
+- YAML/脚本可组合配置，NetCDF 与 HDF5 诊断输出
+- 作为 CliMA 地球系统模型组件，与 ClimaCore.jl、ClimaCoupler.jl 等集成
 
 ## 适用场景
 
-- 运行全球或单柱大气模拟实验（如 BOMEX、DYCOMS、RICO 标准算例）
-- 利用 ERA5 数据驱动的初始条件做模拟研究
-- 在 GPU 上开展高分辨率气候模拟
-- 作为 CliMA 地球系统模式的组件参与海陆冰耦合模拟
+- 运行全球或单柱大气模拟实验
+- 结合数据同化与机器学习进行参数校准
+- 基于 ERA5 初始条件进行过程研究
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ CliMA 地球系统模式中的大气分量，以 Julia 包形式发布。在立�
 ## 证据(README 行号)
 
 > L5: The atmosphere model of the CliMA Earth System Model: a GPU-capable global atmosphere model designed for calibration
-> L25:  - **Turbulence and convection**: TKE-based eddy diffusion and the PROPHET scheme (an extended, prognostic eddy-dif
-> L31:  - **GPU support**: runs on CPUs and NVIDIA GPUs from the same codebase
+> L7: ClimaAtmos.jl solves the compressible equations of atmospheric motion on cubed-sphere and column grids, with physics
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ddede904249c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a7be3a14073f` · [字段定义](../../DATASET.md)*

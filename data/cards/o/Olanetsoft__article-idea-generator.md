@@ -2,9 +2,9 @@
 
 ⭐ 236 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/Olanetsoft/article-idea-generator) · [官网](https://www.articleideagenerator.com/) · 个人维护
 
-**输入主题生成文章标题的 Web 工具站，附多项免费在线工具**
+**面向创作者的 AI 文章标题/摘要生成器，附 8 个浏览器工具**
 
-基于 Next.js 13 的 Web 应用：核心功能为输入主题后调用 OpenAI GPT-4o-mini 生成 4 个文章标题建议，支持 SEO 与 Clickbait 模式切换、摘要生成、字符数 SEO 指示与最近搜索记录。另附免费工具集：字数统计、二维码生成（17+ 类型、批量、可选扫描统计）、PDF 签署（浏览器本地处理）、大小写转换、JSON 格式化、短链服务 aigl.ink（含登录后分析）、封面图生成与浏览器本地 AI 抠图。本地运行需 Node.js 14+ 与 OPENAI_API_KEY，可选 Supabase 支持短链分析。
+基于 Next.js 14 + React 18 的 Web 应用：输入主题或关键词后调用 OpenAI GPT-4o-mini 以流式输出 4 条标题建议，可一键起草摘要、切换 SEO/标题党模式、统计 SEO 字符数，并将结果保存至账户工作区（含 JSON 导出/导入）。内置 8 个纯浏览器端工具（标题大小写转换、字数统计、封面图生成、抠图、短链、二维码、PDF 签名、JSON 格式化）。AI 功能需自备 OpenAI API key；8 个客户端工具无需 key 即可使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- GPT-4o-mini 生成 4 个标题建议，含 SEO/Clickbait 模式与摘要生成
-- 17+ 类型二维码生成，支持批量与 ZIP 下载
-- PDF 签署与 AI 抠图均在浏览器本地处理，文件不上传
-- 短链服务 aigl.ink，登录后提供点击与访问分析
+- GPT-4o-mini 流式生成 4 条标题建议，支持语音输入
+- SEO/点击诱饵双模式与 50–60 字符 SEO 计数器
+- 8 个纯客户端工具（PDF 签名、抠图、封面图、二维码等）
+- Saved Workspace 收藏与 JSON 导出/导入备份
 
 ## 适用场景
 
-- 写作前快速获得文章标题与摘要灵感
-- 一站式使用二维码、PDF 签署、封面图等在线工具
-- 为文章生成社交平台封面图
+- 写文章前快速生成标题和摘要
+- 为博客批量设计封面图
+- 在浏览器本地签署 PDF 与生成二维码
 
 ## 场景标签
 
-`AI 写作` `图像生成` `图像视频处理` · 领域:内容生成
+`AI 写作` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9: Generate article ideas using GPT-4o-mini. Enter a topic, get 4 title suggestions with optional SEO optimization.
-> L182: Uses OpenAI GPT-4o-mini:
+> L5: Turn a rough topic into publish-ready article titles, abstracts, cover images, and shareable links — completely free
+> L7: Powered by **OpenAI GPT-4o-mini** and bundled with **8 browser-powered creator & developer tools** plus a **Saved Wo
+> L15: - **GPT-4o-mini Title Generation** — Enter any topic or keyword (or use voice input) to stream 4 fresh title sugges
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `7ac3ae56d663` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bc30cff3c1f8` · [字段定义](../../DATASET.md)*

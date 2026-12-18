@@ -2,9 +2,9 @@
 
 ⭐ 208 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/stevereiner/flexible-graphrag) · [官网](https://stevereiner.github.io/flexible-graphrag/) · 个人维护
 
-**开源 AI 上下文平台：文档入图+混合检索+AI 问答**
+**面向企业的 GraphRAG/RAG 上下文平台：文档入图谱、混合检索与 AI 问答**
 
-Flexible GraphRAG 是一个 Python 后端 + TypeScript 前端的开源 AI 上下文平台：支持 14 种数据源（含 Alfresco、Nuxeo、SharePoint、Box、S3 等，10 种可增量自动同步），经 Docling/LlamaParse/LiteParse 解析后自动构建知识图谱（15 个属性图库、4 个 RDF 三元组库、10 个向量库），提供全文+向量+图+RDF 的混合检索、AI 查询与 AI 聊天。LlamaIndex 为默认框架，可按阶段切换 LangChain；API 为 FastAPI REST 服务，附带 MCP 服务器与 React/Vue/Angular 三套前端，提供 Docker Compose 部署，可选 Langflow 可视化流与 CocoIndex 管道。
+开源自托管的知识上下文平台：以 Python 后端加 LlamaIndex/LangChain 双框架构建文档处理流水线（Docling/LlamaParse/LiteParse），自动抽取实体关系构建知识图谱，支持本体与 schema。一次摄入可同时写入 15 种属性图、4 种 RDF 库、10 种向量库与 BM25 搜索；混合检索与 AI 聊天回答附带来源文档链接。14 种数据源（Alfresco、SharePoint、Box、S3 等），10 种支持增量自动同步。提供 REST FastAPI、MCP 服务器与 React/Vue/Angular 前端，Docker Compose 部署，另有 Tauri 桌面应用。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Flexible GraphRAG 是一个 Python 后端 + TypeScript 前端的开源 AI 上下
 
 ## 能力要点
 
-- 14 种数据源（10 种增量自动同步），15 属性图库+4 RDF+10 向量库+3 搜索引擎
-- LlamaIndex/LangChain 双框架按阶段可选，12 个自定义 Langflow 组件，可选 CocoIndex 管道
-- REST FastAPI API 与 MCP 服务器，React/Vue/Angular 三套 TypeScript 前端
-- Tauri 桌面应用支持本地文件/文件夹浏览与入库，并可联邦检索多个后端
+- 一次摄入同时写入向量、搜索、属性图与 RDF 四类存储
+- 14 种数据源，其中 10 种支持增量自动同步
+- LlamaIndex 与 LangChain 双框架，各流水线阶段可独立配置
+- 可选 Langflow 可视化流水线与 CocoIndex Rust 摄入引擎
 
 ## 适用场景
 
-- 把企业内容库（Alfresco/SharePoint/Box 等）同步入知识图谱并做权限感知的问答检索
-- 一次入库同时写入向量、搜索和图数据库，做混合语义搜索
-- 用 Langflow 可视化流定制文档摄取与 AI 查询流程
-- 本地桌面端对个人文件/文件夹建图并检索
+- 把企业文档库（Alfresco/SharePoint/Box）建成知识图谱并保持实时同步
+- 跨向量、全文、图数据库做混合语义检索并追溯答案出处
+- 用 MCP 服务器或 REST API 向其他系统提供图检索与问答能力
 
 ## 场景标签
 
-`RAG` `知识图谱` `语义搜索` `文档问答` · 领域:知识与检索
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L30: **Flexible GraphRAG** is an open source AI context platform supporting a document processing pipeline (Docling, Lla
-> L62: **New:** Flexible GraphRAG now supports RDF-based ontologies for both property graph databases and RDF triple store
-> L64: **New:** Flexible GraphRAG supports **automatic incremental updates** (Optional) from most data sources, keeping yo
+> L34: **New 11/10/26 — v0.10.0 release:** a **Graph tab** in the React, Vue and Angular UIs showing the entities and rela
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `b4373cc92fe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0aa4266ce2bd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 125 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/todoforai/cli) · [官网](https://todofor.ai) · 组织维护
 
-**终端里创建并管理 TODOforAI AI 任务、本地执行工具调用的 CLI**
+**终端内创建并管理 TODOforAI AI 任务的 CLI 工具**
 
-tfa-cli 是 TODOforAI 平台的命令行客户端：从终端以 prompt、stdin 管道或模板创建 todo，由本地 bridge 进程通过 WebSocket 与后端通信，shell 执行、文件 I/O 与工具调用都在本机完成；CLI 退出后 bridge 保持运行，任务可 --resume 重连。提供只读检查、JSONL 审计日志导出、站内通知与团队聊天命令、云机器规格调整，并经 ACP 协议接入 Zed、JetBrains、VS Code 等编辑器。需 Node.js 20+，MIT 许可。
+TODOforAI 平台的命令行客户端，可在终端创建、续跑、检查云端 AI agent 任务；本地通过 bridge 进程执行 shell、文件 I/O 与工具调用（Linux/macOS 自动安装，可自管如 systemd）。支持从模板创建任务、导出 JSONL 审计日志、团队通知与聊天、云机器扩容，并通过 ACP 协议接入 Zed、JetBrains、VS Code 等编辑器。需 Node.js 20+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ tfa-cli 是 TODOforAI 平台的命令行客户端：从终端以 prompt、stdin 
 
 ## 能力要点
 
-- 本地 bridge 执行 shell、文件 I/O 与工具调用，任务脱离 CLI 存活并可 resume
-- 审计日志导出：每个工具调用/审批/权限变更一行 JSON 事件
-- ACP 协议接入 Zed、JetBrains、VS Code 等编辑器驱动 agent
-- 站内通知、团队聊天与云机器规格/计费管理命令
+- 本地 bridge 进程执行 shell/文件/工具调用，CLI 退出后任务继续运行
+- 审计日志导出：每次工具调用、审批、权限变更一行 JSON 事件
+- ACP 协议接入 Zed/JetBrains/VS Code，编辑器内驱动 agent
+- 团队通知与聊天命令，含每日条数上限
 
 ## 适用场景
 
-- 在终端把自己的任务交给 AI agent 在本机执行
-- 导出 JSONL 审计日志核查 agent 的每次工具调用
-- 在 Zed/JetBrains/VS Code 中把本地 agent 作为自定义 agent 接入
-- 团队协作中给成员发通知或以 agent 身份发消息
+- 在终端创建并管理运行在云端的 AI agent 任务
+- 让编辑器（Zed/JetBrains/VS Code）通过 ACP 驱动本地 agent
+- 导出任务审计日志用于合规或排查
+- 团队协作场景下由 agent 发送通知与聊天消息
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Create and manage TODOforAI tasks from your terminal.
-> L28: The CLI talks to the backend over WebSocket; **shell execution, file I/O, and tool calls happen in the bridge** run
+> L7: Create and manage TODOforAI tasks from your terminal.
+> L32: The CLI talks to the backend over WebSocket; **shell execution, file I/O, and tool calls happen in the bridge** run
+> L129: `tfa-cli acp` speaks the Agent Client Protocol over stdio, so any ACP-capable editor can drive your agent: prompts
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0f748f12aef4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `294e64b8ddd2` · [字段定义](../../DATASET.md)*

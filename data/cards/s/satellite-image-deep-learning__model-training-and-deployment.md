@@ -2,9 +2,9 @@
 
 ⭐ 75 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/satellite-image-deep-learning/model-training-and-deployment) · 个人维护
 
-**面向遥感影像的深度学习训练与部署教程链接清单**
+**卫星与航拍影像深度学习训练与部署的资源清单**
 
-卫星与航空影像深度学习主题的策展清单：汇总训练最佳实践（多波段数据适配、迁移学习、大图切分、数据增广）、评价指标定义、大图滑窗推理与拼接方案、云端 GPU 环境（Colab/Kaggle/lightning.ai/AWS），以及 REST API、gRPC、TorchServe 等模型部署方式的项目与教程链接。内容以条目列表组织，多数条目指向外部教程或第三方开源项目；文中声明 TorchServe 已不再活跃维护。
+面向卫星与航空影像领域的深度学习资源目录，按训练准备、大图与流式读取、评估、托管笔记本与 GPU、模型部署、服务与优化、追踪监控、AWS 等章节组织条目。每条资源附实用度标注（文档化工作流/需配置许可/确认阻塞），由 LLM 在未运行负载的情况下审查文档与源码。以背景知识短文加链接列表的形式提供，不含可安装的软件本体。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 覆盖多波段影像训练适配、迁移学习、数据增广等训练实践条目
-- 整理 precision/recall/IoU/mAP 等指标定义及适用范围
-- 列出滑窗推理、预测拼接与 sahi 边界框合并方案
-- 按 REST API、gRPC、TorchServe 分类汇总部署项目链接
+- 条目按训练/评估/部署/监控等生命周期阶段组织
+- 每条资源附 🟢/🟡/🔴 实用度评估与来源说明
+- 由 LLM 审查文档与源码但未运行负载，欢迎社区补充
 
 ## 适用场景
 
-- 入门卫星影像深度学习时查找训练实践教程
-- 为大图推理选择切分与预测合并方案
-- 选型遥感模型的云端 GPU 训练环境
-- 查找将训练好的模型封装为 API 部署的参考项目
+- 为卫星影像分割/检测项目查找训练教程与工具
+- 部署遥感模型时选型推理服务与优化方案
+- 规划遥感深度学习项目的数据准备与评估流程
 
 ## 场景标签
 
@@ -38,9 +36,8 @@
 
 ## 证据(README 行号)
 
-> L5:  Training and deployment of deep learning models applied to satellite and aerial imagery.
-> L9: # Model training best practice
-> L88: # Model deployment
+> L11: An LLM reviewed documentation and source code without running workloads. Background reading is unmarked. See the as
+> L13: ## Contents
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a6ad873c02de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a49b646563bd` · [字段定义](../../DATASET.md)*

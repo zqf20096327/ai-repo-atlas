@@ -2,9 +2,9 @@
 
 ⭐ 228 · JavaScript · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
 
-**Grok Bot 分享页的可检索目录（8716 条，双语指南）**
+**面向 Grok Bot 用户的公开分享页可检索目录（8729 条）**
 
-社区维护的非官方目录，索引 x.ai/bot 的公开 live share 页面：按工作职能分为 8 类共 8716 条条目，提供可过滤搜索站点、featured 精选清单与双语文档。share 被定义为 recipe——复制名称、技能、例程与工作流记忆，不携带个人文件、密钥或自定义 MCP；添加后需自行重连插件。附真实使用案例（多 bot 编排、家庭/企业 roster）与 computer-use 实例。目录每日增量更新并记录 HTTP 200 检查日志，维护者 verified 标记与社区报告分离。
+社区维护的双语目录，索引 x.ai/bot 的公开 live share 页面：按工作任务分 8 类（编码、收件箱、研究、销售、财务、内容、个人事务、团队协作）组织 8729 条条目，提供可检索站点按类别与 shelf 过滤，并收录实际使用者的 writeup 与多机器人 roster 案例。条目为 recipe 式模板，Add 后需自行重连插件与密钥；维护者另有 verified 标记机制，且明确声明与 xAI 无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8716 条 live share 目录，按 8 个工作类别组织，含可搜索站点
-- share 以 recipe 机制复制配置，不含个人文件与 API 密钥
-- 双语（英文/中文）指南与 featured 精选起步清单
-- 收录多 bot roster 与 computer-use 实战案例
+- 索引 8729 条公开 live share 页，按 8 个工作类别分组
+- 提供可检索站点，支持按类别与 shelf 过滤
+- 收录真实使用 writeup 与多机器人 roster 案例（13+ 个）
+- 双语内容，catalog 每日更新并记录链接可达性检查
 
 ## 适用场景
 
-- 为 Grok Bot 查找并一键添加特定职能的现成 bot 模板
-- 参考他人多 bot 编排方案搭建自己的工作 roster
-- 了解 agent 分享页生态的类别覆盖与可用性状态
+- 查找适合自己工作流的 Grok Bot 分享模板
+- 参考他人多机器人团队的组织方式搭建自己的 roster
+- 了解 Grok Bot 在购物、邮件、招聘等任务上的实际运行案例
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L19: Grok Bot is an always-on AI teammate on a shared cloud computer. This bilingual catalog indexes public **live share
-> L88: |**Total**|**8716**|
-> L15: Catalog snapshot · 2026-12-16 · **0 verified / 8716 listed**
+> L78: |Category|Listed|
+> L88: |**Total**|**8729**|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6d7a487be1f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d6d4aab720dd` · [字段定义](../../DATASET.md)*

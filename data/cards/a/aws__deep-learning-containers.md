@@ -2,9 +2,9 @@
 
 ⭐ 1,213 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/aws/deep-learning-containers) · [官网](https://aws.github.io/deep-learning-containers/) · 组织维护
 
-**为 AWS 用户提供预构建的 AI/ML 运行 Docker 镜像集**
+**面向 AWS 用户的预构建 AI/ML Docker 镜像集**
 
-AWS 官方发布的深度学习容器镜像集合：每个镜像内置匹配的框架、CUDA、NCCL 与 Python 栈，免去驱动与依赖调试；内置 EFA 多节点训练/推理、SageMaker AI 服务集成与 S3 权重流式读取。镜像发布前在 EC2 上运行功能、模型与基准测试，支持版本约每周重建并按 SLA 修复 CVE。用途覆盖 LLM 推理（vLLM/SGLang/llama.cpp 等）、多模态与语音、经典 ML 服务、训练与 RL 后训练。面向在 AWS（EC2/EKS/ECS/SageMaker）上部署 AI/ML 的用户。
+AWS 官方维护的深度学习容器镜像仓库：提供内置匹配 CUDA/NCCL/Python 环境的 Docker 镜像，覆盖 LLM 推理（vLLM/SGLang/llama.cpp）、多模态与语音、经典模型服务、分布式训练与 RL 后训练等场景，可在 EC2/EKS/SageMaker AI 上运行，支持 Graviton（ARM64）。镜像发布前在 EC2 上做功能与基准测试，约每周重建并按 SLA 修复 CVE。从 ECR Public 拉取无需 AWS 凭证。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ AWS 官方发布的深度学习容器镜像集合：每个镜像内置匹配的�
 
 ## 能力要点
 
-- 镜像预置框架与匹配的 CUDA/NCCL/Python 栈
-- ECR Public 无 AWS 凭据即可拉取，docker run 直接部署 LLM 服务
-- 覆盖推理、多模态、经典 ML 服务、训练与 RL 后训练场景
-- CVE 修复 SLA：Critical 14 天、High 28 天
+- 预构建镜像固定框架与 CUDA/NCCL/Python 栈，免去驱动与 wheel 匹配调试
+- 内置 EFA 多节点训练推理、SageMaker AI 服务集成与 S3 权重流式读取
+- 支持 EC2/EKS/SageMaker AI 与 Graviton（ARM64），浮动标签加固定版本标签
+- 约每周重建镜像，CVE 修复按 14/28/180 天 SLA 分级处理
 
 ## 适用场景
 
-- 在 EC2 GPU 机器上一条 docker run 命令启动 vLLM 服务
-- 将模型部署到 SageMaker AI 端点
-- 在 EKS 上进行多节点分布式训练与推理
-- 基于基础镜像自行构建定制深度学习环境
+- 在 EC2/EKS/SageMaker 上快速部署 LLM 推理服务
+- 在 AWS 上做分布式模型训练与 RL 后训练
+- 需要安全补丁与版本固定的生产级 ML 镜像
+- 基于基础镜像自建定制深度学习环境
 
 ## 场景标签
 
- · 领域:云计算/AI 基础设施
+`推理引擎` `模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8151b2843541` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `82b16291afc2` · [字段定义](../../DATASET.md)*

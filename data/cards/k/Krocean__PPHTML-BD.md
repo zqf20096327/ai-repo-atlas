@@ -2,9 +2,9 @@
 
 ⭐ 187 · PowerShell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
 
-**把网页 HTML 嵌入 PowerPoint 幻灯片放映的 AI agent 技能**
+**让 AI 在 PowerPoint 幻灯片内嵌入可交互网页的 agent 技能**
 
-以 Claude Code / Codex / Gemini CLI 技能形式提供的工具：AI 读取用户文字、数字、表格后生成网页式幻灯片，打包为单个 .pptm 文件，放映时通过宏调起 WebView2（Edge 引擎）在幻灯片位置渲染可滚动、动画、3D、输入框的实时网页；同时打包 Microsoft 365 交互式内容与纯浏览器版 .html，供无宏环境回放。含 23 种示例页、17 种主题、5 种演示结构模板，支持把现有 HTML 嵌入既有 PPT、把 .pptx 转成单文件网页、把 HTML 重绘为可编辑形状的 .pptx，并内置自动放映检查脚本。
+以 SKILL.md 形式安装到 Claude Code、Codex、Gemini CLI 的技能：将文字内容写成 HTML 页面并打包为 .pptm，放映时通过宏在幻灯片窗口内以 WebView2 引擎运行网页，支持滚动、动画、Canvas、输入框；另提供 PPTX 转 HTML、HTML 转可编辑形状、放映中修改文字等脚本。Windows 制作需 PowerPoint 桌面版，Mac 制作需 Python 3.9+，可脱离 AI 直接用 PowerShell 脚本运行。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 放映中通过 WebView2 宏在幻灯片内运行实时网页，兼容降级到 IE11 引擎或静态图
-- 同一 .pptm 跨 Windows/Mac 播放，附带宏受限环境的 Microsoft 365 交互内容与浏览器版 .html
-- 支持 .pptx→单文件网页转换、HTML→可编辑形状 .pptx、现有 HTML 嵌入指定幻灯片位置
-- 自动在隐藏 PowerPoint 中跑放映逐页检查，并附 doctor.ps1 环境自检
+- 幻灯片放映中通过 WebView2 引擎在原位运行 HTML 页面
+- 支持 Claude Code / Codex / Gemini CLI 三种 agent 安装途径，也可纯 PowerShell 脚本使用
+- 同时输出 Windows 版与 Mac 版 .pptm 及可独立打开的 .html 网页版
+- 自动播放隐藏 PowerPoint 放映以逐页检查运行错误
 
 ## 适用场景
 
-- 需要交付 PPT 文件但希望页面像网页一样可滚动交互
-- 把已有的 React/Vue 构建产物或成品 HTML 嵌入现有演示文稿指定位置
-- 无服务器、单文件分发带字体嵌入的交互式演示给未装插件的接收者
-- 把旧 .pptx 转成浏览器可直接打开的单页网页
+- 需要在 PPT 文件里展示可交互网页内容的演示
+- 用自然语言让 AI 生成并修改演示文稿
+- 把已有 HTML 页面（含 React/Vue 构建产物）嵌入现有 PPT
+- 将 PPTX 转换为可在浏览器打开的单文件 HTML
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `AI 写作` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: AI(Claude Code·Codex·Gemini CLI)에게 "이 내용을 눌러 볼 수 있는 발표 자료로 만들어 줘"라고 말하면 `.pptm` 이 나옵니다.
-> L106: - 슬라이드 쇼가 시작되면 파일 안의 작은 매크로가 **Microsoft Edge 의 엔진(WebView2)** 을 슬라이드 쇼 창 안, HTML 자리 위에 정확히 띄웁니다. 페이지는 파일 안에 들어 있습
 > L126: |AI|쓰는 프로그램|
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `28b476262353` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1280b92a7a39` · [字段定义](../../DATASET.md)*

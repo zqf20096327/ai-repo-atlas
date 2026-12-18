@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Echoxiawan/echobench) · 个人维护 · 中文 README
 
-**面向 QA 与开发者的本机优先移动端录制回放测试工作台**
+**给 QA 和开发者的本机优先移动 App 测试工作台**
 
-本机优先的 Android/iOS 移动测试工作台：在浏览器中操作设备镜像，通过 Appium UI 树识别目标，将点击、输入、滑动等操作录制为可编辑、可回放的 YAML DSL。提供多设备同步（一端操作多端执行）、定位器候选实时校验、断言编辑、批量 YAML 回放与 webhook 报告，并可导出 WebdriverIO/Python/Java 脚本。AI 功能为可选的测试用例 CSV 导出，需自行配置 OpenAI 兼容端点。从源码运行或打包为 Electron 桌面应用，数据保留在本地。
+EchoBench 是一款本机优先的 Android/iOS 移动测试工作台：在浏览器中操作设备镜像，通过 Appium UI 树识别目标，把点击、输入、滑动、返回录制为可编辑回放的 YAML DSL，并支持定位器候选实时校验、断言、批量回放（矩阵/分片调度与 webhook 报告）、一机操作多机执行。脚本可导出为 WebdriverIO/Python/Java 在外部运行。AI 功能为可选：配置 OpenAI 兼容端点（含本地模型）后按标题导出 CSV 测试用例。以源码浏览器模式或 Electron 桌面版运行，数据保留在本机，无账号与云端依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 操作录制为可回放的 YAML DSL，支持定位器优先与相对坐标
-- 多设备同步：操作一台，其余设备执行相同动作
-- 定位器候选生成与实时唯一性校验，失败时回退到安全候选
-- 导出可在 EchoBench 外运行的 WebdriverIO/Python/Java 脚本
+- 录制为可编辑回放的 YAML DSL，并支持 WebdriverIO/Python/Java 多语言导出
+- 多设备同步：操作一台，动作广播到所有参与设备
+- 定位器候选生成与实时唯一性校验，失败时回退安全候选
+- 可选 AI 用例导出，支持任意 OpenAI 兼容端点包括本地模型
 
 ## 适用场景
 
-- 为 Appium 手工调试录制并生成可维护的测试脚本
-- 在多台 Android/iOS 设备上同步执行兼容性操作
-- 本机环境下做定位器校验与单步调试回放
+- 在本地为 Android/iOS App 录制并回放自动化测试步骤
+- 一台设备操作、多台设备同步执行做兼容性比对
+- 把手工操作步骤导出为 WebdriverIO/Python/Java 脚本
+- 配置 OpenAI 兼容端点从测试标题生成 CSV 用例
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `93d06bfd7d81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `74bc4618ec5e` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 150 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/virtuehearts/HiveMind) · [官网](https://labs.darknet.ca/) · 个人维护
 
-**本地优先的 Agentic RAG 架构：可热插拔的记忆胶囊 EMU**
+**本地优先的 agentic RAG 协议：EMU 记忆胶囊+模板化构建+签名账本**
 
-本地优先、隐私保护的 Agentic RAG 协议：将知识封装为可 Git 分享、可热插拔的 EMU（Encapsulated Memory Unit）目录（内含 LanceDB 向量文件与元数据），替代单一大型向量库。三层架构：本地 SLM（Ollama 运行 Qwen2.5 1.5B/Phi-3.5）做意图分类、PII 脱敏与上下文压缩，LanceDB 做本地文件存储，云端 LLM（OpenRouter/Gemini/Claude/GPT）仅做最终推理。基于 LangGraph 构建，含 Node.js 后端与 Vite Web UI，面向消费级 CPU（8-16GB RAM）与 6GB 显存 GPU。
+HiveMind SEAR 是一个本地优先的 agentic RAG 系统：知识以可挂载/卸载的 EMU（Encapsulated Memory Unit）文件形式存储，模型仅作中继，只能向经审批的模板填充类型化槽位，由 Python 确定性重建源码并执行，stdout 匹配回执后经 secp256k1 签名写入 regula_core 账本。提供 Web 界面、终端模式与浏览器版（Wllama+Pyodide，无云端推理）。限制：仅十个审批模板，不支持任意代码生成；浏览器版运行时未独立审计。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- EMU 记忆胶囊：便携、可版本控制、可热插拔挂载
-- 本地 SLM 路由 + PII 脱敏 + 上下文压缩后再调云端 LLM
-- LanceDB 文件式向量存储，无需独立向量数据库
-- 面向 8-16GB RAM 消费级硬件，量化 SLM 达 40-50 tokens/sec
+- EMU 记忆胶囊本地检索，不经云端数据库
+- 模板槽位填充+确定性源码重建+stdout 回执校验
+- secp256k1 签名账本，与 CETI 家族各 chamber 跨语言互验
+- 浏览器版 WebGPU/WASM 运行 Qwen3.5-0.8B，不捆绑模型权重
 
 ## 适用场景
 
-- 在低配笔记本/旧电脑上本地运行隐私优先的 RAG 问答
-- 以 Git/文件方式分享和复用模块化知识库
-- 在本地过滤敏感信息后再调用云端 LLM 生成回答
+- 本地保存可携带的 agent 知识记忆单元
+- 对每次代码构建生成可验证的签名回执
+- 在无云端推理的环境下运行模板化任务
 
 ## 场景标签
 
-`RAG` `知识库管理` `文档问答` · 领域:知识与检索
+`RAG` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: HiveMind is a **local-first, edge-augmented RAG protocol** that treats memory as **portable, hot-swappable artifacts
-> L142: # 🧩 The HiveMind Pipeline (LangGraph Implementation)
-> L188: |Workflow Engine|**LangGraph**|Agentic DAG pipeline|
+> L11: HiveMind began in 2025 as a local-first protocol for agentic memory — portable EMUs instead of monolithic vector si
+> L19: Ask for a build. The EMU drive retrieves an approved template, the model (or the deterministic planner) fills typed
+> L71: HiveMind was founded in November 2025 as the **HiveMind Protocol**: a local-first, privacy-preserving architecture 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `25e43697c41a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dfaeb42e3efc` · [字段定义](../../DATASET.md)*

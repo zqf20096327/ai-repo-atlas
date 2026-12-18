@@ -2,9 +2,9 @@
 
 ⭐ 71 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/modfin/bellman) · 组织维护
 
-**统一接口调用多家 LLM 的 Go 库与代理服务**
+**Golang 库与代理服务：统一接口调用多家 LLM 供应商**
 
-Bellman 由两部分组成：Go 库直接对接多家 LLM 厂商，bellmand 服务以 HTTP API 形式提供代理，用一个 API key 接入所有厂商，便于在模型与厂商之间切换。接口覆盖聊天、结构化输出、工具调用、二进制输入（图片/PDF）、嵌入、决策模型及推理级别控制，支持 Go struct 注解生成 JSON schema，并提供简单 agent 辅助库。需准备各厂商 API key，本地模型需安装 Ollama。
+Bellman 由两部分组成：Go 库直接对接各 LLM 供应商，bellmand 服务通过 HTTP API 以单一 API key 代理所有供应商请求。支持对话、结构化输出、工具调用、二进制输入（图像/PDF）、嵌入模型与决策模型（概率型分类/路由），并提供 reasoning level 控制、provider 特定配置与 agent 辅助库。定位是降低在不同模型/供应商之间切换的成本，属于模型接入层，不产出面向终端用户的 AI 内容。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Bellman 由两部分组成：Go 库直接对接多家 LLM 厂商，bellmand 服�
 
 ## 能力要点
 
-- Go 库与 bellmand 代理服务双形态，单一 API key 接入所有厂商
-- 支持聊天、结构化输出（struct 注解转 JSON schema）、工具调用、图片/PDF 输入
-- 覆盖嵌入（含 VoyageAI 上下文感知嵌入）与概率式决策模型
-- 推理级别抽象（none–max），各厂商自动映射到自身设置
+- Go 库与 bellmand 代理服务双层架构，单一 API key 接入多家供应商
+- 支持 VertexAI/Gemini、OpenAI、Anthropic、VoyageAI、Ollama、vLLM、TypeSafe
+- 覆盖对话、结构化输出、工具、图像/PDF 输入、嵌入与决策模型
+- 统一 reasoning level 接口，各供应商自行映射到对应设置
 
 ## 适用场景
 
-- 在多个 LLM 厂商之间切换而不改动业务代码
-- 为团队搭建统一的模型访问代理并按 API key 统计用量
-- Go 项目中做结构化输出、工具调用或分类/路由类决策任务
+- Go 项目中在多家 LLM 供应商之间切换而不改业务代码
+- 用 bellmand 代理统一管理团队的多供应商 API key 与用量标签
+- 为分类/路由/打分场景调用概率型决策模型
+- 调用嵌入模型构建检索或向量化流程
 
 ## 场景标签
 
@@ -40,7 +41,6 @@ Bellman 由两部分组成：Go 库直接对接多家 LLM 厂商，bellmand 服�
 > L5: It tries to be a unified interface to interact with LLMs and embedding models.
 > L10: Bellman consists of two parts. The library and the service.
 > L11: The go library enables you to interact with the different LLM vendors directly while the service,
-> L62: The library provides clients for Anthropic, Ollama, OpenAI, VertexAI, VoyageAI, vLLM, TypeSafe and Bellman itself.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c565e6f79ded` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8a9a820d150f` · [字段定义](../../DATASET.md)*

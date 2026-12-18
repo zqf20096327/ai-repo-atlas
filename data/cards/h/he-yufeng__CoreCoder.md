@@ -2,9 +2,9 @@
 
 ⭐ 1,996 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**千行级 Python 编码 agent 参考实现：读懂原理后 fork 自用**
+**千行级可读 Python 编码 agent 教学参考实现，供学习与 fork**
 
-受 Claude Code 启发的极简编码 agent，引擎约 1,968 行、全包 27 文件 4,379 行纯 Python，定位为可通读、可断点调试的活参考而非日用工具。核心是包着大模型的 while 循环加八个工具（bash、文件读写、glob、grep、todo、子 agent），支持 plan 模式、hooks、检查点、三级上下文压缩、令牌成本统计与本地花费上限。默认走 OpenAI 兼容 API，可选 LiteLLM 后端接入更多提供方。安装方式为 pip 或 git clone 后可编辑安装。
+以约 2,122 行引擎、共 4,734 行 Python 实现的极简编码 agent：主循环加 8 个工具（bash、文件读写、glob、grep、todo、子 agent），支持 plan mode、hooks、三级上下文压缩、模型回退链与本地花费上限。默认走 OpenAI 兼容 API，可选 LiteLLM 后端接入百余 provider。README 定位为理解与 fork 的活参考，配套 8 篇双语源码解读文章，明确不以替代生产工具为目标。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 约 1,968 行引擎 + 4,379 行全包纯 Python，可一个下午通读
-- 八个工具构成完整 agent 循环，写盘与执行命令前需用户确认
-- OpenAI 兼容 API 默认接入，环境变量切换提供方，可选 LiteLLM 后端
-- 三级上下文压缩、模型回退链、本地花费预算控制
+- 引擎约 2,122 行、全库 4,734 行可一次读完
+- 8 个工具实现完整 agent 循环，含子 agent 生成
+- 三级上下文压缩（机械裁剪→摘要→最紧形式）
+- 回退链、花费预算上限与 MCP 服务器接入
 
 ## 适用场景
 
-- 通读源码理解编码 agent 的工作机制
-- fork 一份改造出自己的编码 agent
-- 用 DeepSeek/OpenAI/Ollama 等模型在终端完成修 bug、加功能的小任务
+- 通过通读源码理解编码 agent 的实际工作机制
+- 在可运行的最小实现上改动、做自己的 fork
+- 用少量代码跑通读写文件、执行命令、报告结果的完整 agent 流程
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L33: I've always felt coding agents get talked about as if they were arcane. Strip a tool like Claude Code or Cursor all
 > L37: And it really runs: reads and writes files, executes shell, spawns sub-agents, compacts context in three tiers, and
-> L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8b0b8d754afa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bdf948f46503` · [字段定义](../../DATASET.md)*

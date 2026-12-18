@@ -2,9 +2,9 @@
 
 ⭐ 95 · JavaScript · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
 
-**AI 编码助手的技能、MCP、循环等组件聚合清单（762 项）**
+**为 AI 编码助手收录 agent 工具的分类清单（848 条，9 类）**
 
-从真实开源项目收录 762 个可安装组件，按 9 类组织：Skills、MCP 服务器、Agent Loops、Subagents、Hooks、Plugins、Prompts、CLI 工具与 Claude Code Mods。每类提供目录与 catalog.json 机器可读目录，README 内展示各类 Top 5 条目及数量分布。声明兼容 Claude Code、OpenCode、Codex、Cursor、Gemini CLI、Copilot 等 30+ AI 编码助手。README 未含安装与运行说明。
+一个 awesome 型聚合清单，收录 848 个可安装组件，按 skills（124）、MCP servers（287）、agent loops（103）、subagents（32）、hooks（28）、plugins（67）、prompts（85）、tools（121）、Claude Code mods（1）九个类别组织，每条目均标注来源开源项目并附 catalog.json 机器可读目录。面向使用 Claude Code、Cursor、Codex、Gemini CLI 等 30+ AI 编码助手的开发者，用于查找与发现生态中的工具资源。README 未给出自身安装命令。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 762 个组件分 9 类收录，每条注明来源仓库
-- 各类提供 catalog.json 机器可读目录
-- 兼容 Claude Code、Cursor、Codex、Gemini CLI 等 30+ 编码助手
+- 848 个条目分 9 类，每条均注明来源开源项目
+- 每个类别提供 catalog.json 机器可读目录
+- 声明兼容 Claude Code、Cursor、Codex、Gemini CLI 等 30+ 助手
 
 ## 适用场景
 
-- 为我的编码助手查找可安装的技能或 MCP 服务器
-- 了解 AI 编码 agent 生态里有哪些 hooks、插件与工具
-- 按类别检索提示词和子代理定义
+- 为 Claude Code 或 Cursor 查找可安装的 skills 与 MCP servers
+- 发现社区中的 agent loops 与 subagent 定义
+- 按安全、DevOps 等类别浏览 hooks 与插件
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L8: Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI cod
-> L10: **762** installable components across **9** categories. Every entry is sourced from a real open-source project. Wor
-> L18: **Browse all 113 skills in skills/** · catalog.json
+> L10: **848** installable components across **9** categories. Every entry is sourced from a real open-source project. Wor
+> L18: 124 skills across 9 categories: Development (36) · Productivity (22) · Design (14) · Content (13) · Marketing (12) 
+> L34: 287 mcps across 20 categories: Research & Data (41) · Developer Tools (33) · Search (23) · Marketing (22) · Communi
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6fae99c47505` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d03a41da9489` · [字段定义](../../DATASET.md)*

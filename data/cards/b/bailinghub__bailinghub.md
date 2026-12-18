@@ -2,9 +2,9 @@
 
 ⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
 
-**让 Agent 经治理通道操作商城/CRM/ERP 后台的自托管中枢**
+**自托管 Agent 业务执行中枢：让 Agent 安全操作现有后台**
 
-BailingHub 是面向已有商城、SaaS、CRM、ERP 的自托管 Agent 业务执行中枢：业务系统通过 OpenAPI/SDK/ACC 契约声明可调用动作，用户经网页聊天、本地智能体或 Dify/n8n/MCP 入口用自然语言触发真实业务操作。中枢负责身份绑定、能力裁剪、风险分级、限流、审批与审计留痕，业务后端保留最终权限裁决。服务端为 Node.js/TypeScript，提供 Docker Demo 与一键安装脚本，不读取业务数据库，也不自动把任意网站变成可操作系统。
+面向已有商城、SaaS、CRM、ERP 的开源 Agent 业务执行中枢：业务系统声明可开放接口，Agent 从网页聊天窗、本地智能体或 Dify/n8n/MCP 入口用自然语言调用。中枢负责身份绑定、能力范围裁剪、白名单、风险分级、审批冻结、限流与审计 trace；业务系统保留最终权限裁决。服务端 Node.js/TypeScript，控制台 Vue，需 MySQL 持久化，Apache 2.0。要求业务提供可调用接口，不做浏览器 RPA。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ BailingHub 是面向已有商城、SaaS、CRM、ERP 的自托管 Agent 业务执
 
 ## 能力要点
 
-- 业务系统经 ACC/OpenAPI 声明能力，中枢做白名单、审批与限流治理
-- 高风险写操作冻结调用快照并进入审批，批准后仅执行一致请求
-- 三类入口共用同一套业务身份、工具范围与审计记录
-- 内置订单查询、退款审批、工单与 trace 的确定性 Demo fixture
+- A2B 场景治理：能力声明、风险分级、审批冻结、幂等与限流
+- 三种入口（聊天组件/本地智能体/Client API）共享同一套业务配置与审计
+- ACC 契约把 OpenAPI/SDK 编译为统一工具定义（x-agent-capability）
+- 高风险写操作先冻结调用快照，批准后只执行获批请求
 
 ## 适用场景
 
-- 给商城/SaaS 后台加一个能查订单、办业务的 AI 助手
-- 本地 Agent 或 Dify/n8n 复用统一业务身份与审计
-- 退款等高风险操作接入审批与留痕流程
+- 给现有商城后台加一个能查订单、发退款审批的 AI 助手
+- 让本地 Agent 通过授权操作 CRM/ERP 且保留原有权限与审计
+- 统一管理多个 Agent 入口的工具范围与执行留痕
+- 退款、删除等高风险操作走审批流后执行
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **BailingHub（百灵中枢）**是一个面向现有商城、SaaS、CRM、ERP 和内部管理系统的开源 Agent 业务执行中枢。
-> L93: ACC（Agent Capability Contract） 是 A2B 场景下的开放能力声明契约，独立规范仓库位于 agent-capability/agent-capability-contract。BailingHub 使用
-> L164: BailingHub Core 是独立服务，只通过稳定网络契约与业务系统协作。BailingHub MCP Server 是独立生态适配层；dsh-bailinghub 是 DeepSeek Harness 的独立社区插件。它们
+> L7: 把“查订单、改资料、创建工单、发起审批”等你主动开放的后台能力接进来，用户就能从网页聊天窗、本地智能体或 Dify / n8n / MCP 等入口，用自然语言完成真实业务操作。BailingHub 负责身份绑定、能力范围、风险控制和
+> L76: 4. **BailingHub 执行治理**：白名单、风险等级、限流、确认、审批和幂等规则在调用前生效。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0e2be5b36f8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `63428bc8707f` · [字段定义](../../DATASET.md)*

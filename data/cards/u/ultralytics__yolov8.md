@@ -2,9 +2,9 @@
 
 ⭐ 89 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolov8) · [官网](https://platform.ultralytics.com/ultralytics/yolov8) · 组织维护
 
-**面向视觉任务用户的 YOLOv8 快速入门与发现页**
+**面向计算机视觉开发者的目标检测等六任务模型入口页**
 
-该仓库是 YOLOv8 的轻量发现页，规范实现维护于 ultralytics/ultralytics。YOLOv8 通过 ultralytics Python 包提供目标检测、实例分割、图像分类、姿态估计、旋转框检测与跟踪六类任务，支持 Python 与 CLI 两种工作流，模型权重在首次使用时自动从 Ultralytics assets 发布版下载。README 给出 pip 安装、CLI 与 Python 用法示例、模型列表及 TensorRT/ONNX/CoreML/TFLite 导出格式说明。
+Ultralytics YOLOv8 的发现页，正式实现与 issue 维护在 ultralytics/ultralytics 仓库。模型支持目标检测、实例分割、图像分类、姿态估计、旋转框检测与跟踪六类任务，通过 ultralytics Python 包与 CLI 使用，预训练权重在首次使用时自动下载，支持训练、验证、预测与导出（TensorRT/ONNX/CoreML/TFLite）。许可为 AGPL-3.0 与企业许可双轨，商业生产部署需企业授权。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 六类视觉任务：检测、实例分割、分类、姿态估计、旋转框检测、跟踪
-- Python 与 CLI 双工作流，CLI 单命令即可预测
-- 提供 n/s/m/l/x 五档模型权重，训练/验证/预测/导出全支持
-- 支持导出到 TensorRT、ONNX、CoreML、TFLite 等格式
+- 六类任务：检测、实例分割、分类、姿态估计、旋转框检测、跟踪
+- pip install ultralytics 安装，Python 与 CLI 两种使用方式
+- 预训练权重首次使用时自动下载
+- 支持导出 TensorRT、ONNX、CoreML、TFLite 等格式
 
 ## 适用场景
 
-- 对图像做目标检测或实例分割
-- 训练自定义检测/分类/姿态模型并导出部署格式
-- 在边缘设备上运行视觉模型推理
+- 在图像中检测、分割或跟踪目标
+- 训练自定义视觉模型并部署到边缘设备
+- 用 CLI 快速对图片跑预训练模型推理
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`目标检测` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L17: through the official Ultralytics YOLO package. It supports object
-> L21: This repository is a lightweight discovery page for YOLOv8. The canonical implementation, package releases, model
-> L75: YOLOv8 models are available for detection, segmentation, classification, pose estimation, and oriented object detec
+> L79: YOLOv8 models are available for detection, segmentation, classification, pose estimation, and oriented object detec
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5ceaf505e0cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `54a427a9cfee` · [字段定义](../../DATASET.md)*

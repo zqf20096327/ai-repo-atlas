@@ -1,10 +1,10 @@
 # 1038lab/ComfyUI-RMBG
 
-⭐ 2,290 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/1038lab/ComfyUI-RMBG) · [官网](https://1038lab.github.io/ComfyUI-RMBG/) · 个人维护
+⭐ 2,290 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/1038lab/ComfyUI-RMBG) · [官网](https://1038lab.github.io/ComfyUI-RMBG/) · 组织维护
 
-**ComfyUI 抠图与分割节点包：去除背景/物体/人脸/服装分割**
+**ComfyUI 背景去除与分割节点集：抠图、matting、视频去背**
 
-一个 ComfyUI 自定义节点集合，利用 RMBG-2.0/3.0、BEN 系列、BiRefNet、SAM/SAM2/SAM3、Florence-2、YOLO、GroundingDINO 等多种模型提供图像背景去除与分割能力，覆盖物体、人脸（19 类面部特征）、服装（18 类）与时尚元素分割，并支持文本提示分割、实时背景替换、透明层提取（AlphaAnything）、视频背景去除（VRMBG）与显存即时卸载。面向使用 ComfyUI 进行图像处理的用户，模型在首次使用时自动下载。50 个节点，UI 提供多语言翻译。
+面向 ComfyUI 用户的自定义节点包，提供图像与视频背景去除、alpha matting 与目标分割功能，集成 BiRefNet V2、RMBG-2.0/3.0、SAM/SAM2/SAM3、Florence-2、YOLO、GroundingDINO、AlphaAnything 等多类模型，共约 50 个节点。支持文本提示分割（标签式与自然语言）、批量处理、实时背景替换、VRAM 即时卸载、macOS MPS 加速，并提供 7 语言 UI 翻译；模型文件在首次使用时自动下载。安装需满足 requirements.txt 依赖。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 集成 20+ 种模型：RMBG、BEN 系列、BiRefNet、SAM/SAM2/SAM3、Florence-2、YOLO 等
-- 人脸分割支持 19 类面部特征，服装分割支持 18 类别
-- 文本提示分割，支持标签与自然语言两种输入
-- 支持 VRAM 即时卸载与 Apple Silicon (MPS) 加速
+- 集成 BiRefNet、RMBG、SAM3、YOLO、Florence-2 等多类分割与 matting 模型
+- 支持文本提示分割（标签式与自然语言）与批量处理
+- 提供视频背景去除（VRMBG）与逐帧 matting 节点
+- 支持 unload_model 即时释放 GPU VRAM 与 macOS MPS 加速
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中批量去除图片背景
-- 对人像进行人脸/服装/时尚元素的精细分割
-- 通过文本提示分割指定物体并生成遮罩
-- 视频逐帧去背景（去闪烁序列抠像）
+- 为 Stable Diffusion 工作流批量去除图像背景
+- 对人像头发、玻璃、烟雾等半透明主体做精细 matting
+- 按文本提示分割图像中的特定对象或服装/人脸区域
+- 对视频序列做去背并生成透明素材
 
 ## 场景标签
 
-`图像视频处理` `目标检测` · 领域:感知与多模态
+`目标检测` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L11: A sophisticated ComfyUI custom node engineered for advanced image background removal and precise segmentation of ob
-> L217: - Background Removal (RMBG & RMBG-3.0 Nodes)
-> L226:  - All-in-one `AlphaAnything (RMBG)` node supporting 4 adapters: extract fine hairs, glass, smoke, or clean backgr
+> L225: - Background Removal (RMBG, BiRefNet V2 & RMBG-3.0 Nodes)
+> L237:  - Text-prompted object detection
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `7dd96ee8fa05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8de601e88ac` · [字段定义](../../DATASET.md)*

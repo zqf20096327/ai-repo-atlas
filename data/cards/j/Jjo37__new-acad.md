@@ -2,9 +2,9 @@
 
 ⭐ 82 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Jjo37/new-acad) · 个人维护 · 中文 README
 
-**把 AI 工程助手装进 AutoCAD / Civil 3D，用自然语言建模出图**
+**把 AI 工程助手装进 AutoCAD / Civil 3D，用自然语言操作 CAD**
 
-由 C# 插件、Node relay 与 MCP 服务器三部分组成：插件运行于 AutoCAD / Civil 3D 进程内执行绘图与建模 API，relay 将自然语言转成插件调用并回推结果，另暴露 274 个 MCP 工具供外部客户端接入。内置 Agent 只开放 2 个工具（调插件、调 MCP），448 个 CAD 方法由工程判断层分发，含 TCP 常驻通道与文件通道。默认 llm 模式下用户自填 API Key，不依赖外部平台；仅支持 Windows 与 AutoCAD 2025-2027，非 Autodesk 官方产品。
+由三块组成：C# 插件跑在 AutoCAD/Civil 3D 进程内执行绘图与建模 API（TCP JSON-RPC），Node relay 把自然语言转成插件调用，另有 274 个 MCP 工具供 Claude Desktop/Cursor 等 MCP 客户端接入。内置 Agent 自带 LLM 代理、上下文压缩与长期记忆，用户填自己的 API Key（可选 DeepSeek/OpenAI/通义/Kimi/智谱等），不依赖外部平台。仅支持 Windows 与 AutoCAD 2025-2027，通过 setup.exe 或 install.bat 安装；支持位图描摹、土方计算、知识库索引、回放断言等功能，部分 C3D 方法走命令通道无同步结果。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
+- 内置 Agent 只暴露 2 个工具，448 个 CAD 方法由工程判断层分派
 - 274 个 MCP 工具，任何 MCP 客户端可直接接入
-- Agent 仅暴露 2 个工具，448 个 CAD 方法经通道分发
-- 位图转 CAD 描摹与图纸尺寸标注分诊（v1.6.0）
-- 曲面、路线、廊道、管网、放坡等 Civil 3D 专业域操作
+- 位图→CAD 描摹（色块/圆弧拟合/骨架细线）与图纸尺寸分诊
+- 结构化调用日志与 dry-run 回放，决策链可验证
 
 ## 适用场景
 
-- 用自然语言在 Civil 3D 里完成路线、曲面、廊道建模
-- 把图片或手绘线稿描摹成 CAD 矢量线条
-- 将规范文档放入知识库供建模时引用
-- 用 Claude Desktop / Cursor 等 MCP 客户端操作 CAD
+- 在 Civil 3D 里用自然语言创建曲面、路线、廊道、管网
+- 批量编辑图元属性与图层
+- 把手绘或扫描图纸描成 CAD 矢量线条
+- 把规范文档放进知识库供 AI 建模时引用
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `图像视频处理` · 领域:效率与自动化
+ · 领域:工程设计/CAD 工具
 
 ## 证据(README 行号)
 
 > L3: > AutoCAD / Civil 3D 里的**内置 AI 工程助手**：自带大脑、直连 CAD，用户只需要一个自己的模型 Key
-> L28: |**C3D 插件**（C#）|`plugin/AcBridge-v24/`|跑在 AutoCAD / Civil 3D 进程内，执行真实的绘图与 C3D 建模 API；对外是 TCP JSON-RPC 服务（默认 `:8080`
-> L36: |`llm`（**默认**）|relay 自带 LLM 代理（OpenAI 兼容协议）。填自己的 API Key 就能跑，**不依赖任何外部平台**。安装向导里可选 DeepSeek / OpenAI / 通义 / Kimi / 
+> L15: 不是"给 AI 加一堆 CAD 工具"，而是**把一个懂 C3D 工程实践的 Agent 装进 CAD 里**。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fa3bd2e0b040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `7ccd4eb59cc6` · [字段定义](../../DATASET.md)*

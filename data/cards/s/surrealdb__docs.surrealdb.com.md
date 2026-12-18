@@ -2,9 +2,9 @@
 
 ⭐ 124 · MDX · 推送 2026-12-17 · [GitHub](https://github.com/surrealdb/docs.surrealdb.com) · [官网](https://surrealdb.com/docs/surrealdb) · 组织维护
 
-**SurrealDB 与 Agent Memory 的官方文档站点源码**
+**SurrealDB 与 SurrealDB Agent Memory 的官方文档站点源码**
 
-该仓库是 surrealdb.com/docs 文档站点的构建源码，内容覆盖 SurrealDB 与 SurrealDB Agent Memory。站点以 Vike + React + Mantine 构建，页面为 src/content 下的 Markdown/MDX 文件。仓库提供一套内容质量检查命令，包括内部链接检查、SurrealQL 示例测试配置核对、CLI 参考与版本历史比对、多语言 SDK 代码片段类型检查（Python/Go/Rust/PHP/JS）以及重复页面检测。构建需要 Bun 1.3+ 与 Node.js 24。
+SurrealDB 官方文档站点，部署于 surrealdb.com/docs，内容覆盖 SurrealDB 及 SurrealDB Agent Memory。站点用 Vike、React 与 Mantine 构建，页面为 src/content 下的 Markdown/MDX 文件。仓库内置大量质检命令：链接检查、SurrealQL 示例测试配置校验、CLI 参考与版本数据比对、多语言 SDK 代码片段类型检查（JS/Python/Go/Rust/PHP）、写作规范检查等。贡献前需阅读 AGENTS.md 中的风格指南与约定。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 文档站以 Vike 与 React 构建，页面为 Markdown/MDX 文件
-- 内置多类内容质量检查命令（链接、SurrealQL 示例、CLI 参考、SDK 片段类型检查等）
-- Python/PHP 片段检查依赖 Pyright 与 Composer Docker 镜像
-- AGENTS.md 提供风格指南与贡献约定，支持人工或编码代理贡献
+- 页面为 Markdown/MDX 文件，用 Vike + React 构建，需 Bun 1.3+ 与 Node.js 24
+- 内置 check:links、check:doc-tests、check:cli-reference 等多条文档质检命令
+- 对 JS/Python/Go/Rust/PHP 五种 SDK 的文档代码片段做类型检查或编译校验
+- check:content 按机械写作规则检查分支新增内容
 
 ## 适用场景
 
-- 为 SurrealDB 文档贡献或修改页面
-- 在本地运行文档站预览修改效果
-- 用检查命令核对文档与发布版本的一致性
+- 为 SurrealDB 文档站点贡献或修订页面
+- 在本地运行文档开发服务器预览改动
+- 校验 SurrealQL 示例与 SDK 片段的正确性
 
 ## 场景标签
 
- · 领域:数据库/开发者文档
+ · 领域:数据库/文档
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e8322af35377` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23225b246772` · [字段定义](../../DATASET.md)*

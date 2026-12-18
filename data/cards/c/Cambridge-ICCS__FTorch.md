@@ -2,9 +2,9 @@
 
 ⭐ 213 · Fortran · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Cambridge-ICCS/FTorch) · [官网](https://cambridge-iccs.github.io/FTorch/) · 组织维护
 
-**让 Fortran 代码直接调用 PyTorch 模型的互操作库**
+**让 Fortran 代码直接调用 PyTorch ML 模型的库**
 
-由剑桥 ICCS 维护的 Fortran 库，通过 LibTorch 将 PyTorch 训练的模型以 TorchScript 形式耦合进 Fortran 代码运行。用户流程：将模型保存为 TorchScript、用 FTorch 的 Fortran 绑定调用、编译链接该库。支持 CPU 与多种 GPU 后端（CUDA/HIP/MPS/XPU），在 UNIX 与 Windows 上测试。需 CMake≥3.18 及 Fortran 2008、C++20、C 编译器，从源码构建安装，附示例与测试套件。
+FTorch 提供 Fortran 绑定，使用户将 Python/PyTorch 训练的模型以 TorchScript 格式导出后在 Fortran 代码中直接运行，覆盖模型加载与推理调用。支持 CPU 与多种 GPU 后端（CUDA、HIP、MPS、XPU）及多设备运行，在 UNIX 和 Windows 上测试。通过 CMake 从源码构建安装，要求 Fortran 2008、C++20 编译器及 LibTorch/PyTorch ≤2.15（因依赖 TorchScript）。由剑桥 ICCS 维护，附示例与 JOSS 论文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 Fortran 直接调用 PyTorch TorchScript 模型
-- 支持 CUDA/HIP/MPS/XPU 多种 GPU 后端与多设备
-- 在 UNIX 与 Windows 系统上测试
-- 提供示例目录与 pFUnit 单元/集成测试
+- Fortran 绑定直接调用 TorchScript 导出的 PyTorch 模型
+- 支持 CUDA/HIP/MPS/XPU 多 GPU 后端与多设备
+- 提供可修改、构建、运行的耦合示例
+- CMake 构建可配置静态/共享库与测试套件
 
 ## 适用场景
 
-- Fortran 科学计算代码中嵌入 PyTorch 训练的模型做推理
-- 将已有 ML 模型耦合到 Fortran 数值模拟流程
-- 在 GPU 集群上运行 Fortran 调用的深度学习模型
+- 在 Fortran 气候/物理模拟代码中嵌入训练好的 PyTorch 模型推理
+- 混合 Fortran 遗留代码与 Python 训练的 ML 模型
+- 在 HPC 环境（含 GPU）中运行耦合后的模型
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: This repository contains code, utilities, and examples for directly using PyTorch ML
 > L31: FTorch is a library enabling users to directly couple their PyTorch models to Fortran code.
+> L122: FTorch supports running on multiple GPU hardwares including CUDA (NVIDIA),
+> L168: *FTorch* is written and maintained by the ICCS
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `eafdd3693937` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5c61fd432d7b` · [字段定义](../../DATASET.md)*

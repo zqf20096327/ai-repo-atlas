@@ -2,9 +2,9 @@
 
 ⭐ 99 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vayungodara/cliproxy-rs) · 个人维护
 
-**本地代理端点：让 Codex CLI 与 Claude Code 使用 DeepSeek/GLM/Kimi 等 API**
+**为 Codex CLI 与 Claude Code 提供统一本地端点的 API 翻译与密钥故障转移代理**
 
-用 Rust 重写的 CLIProxyAPI：在本地启动单一 HTTP 端点，将 Codex CLI 的 Responses 请求与 Claude Code 的 Messages 请求翻译为各提供商的 Chat Completions 等格式，并在多密钥间做 429 冷却与故障转移。读取 CLIProxyAPI 的 config.yaml 与凭据文件，实现 v8.0.35 的部分契约。内置仪表盘展示密钥流量、请求历史与工具设置；单一二进制，含 CLI 与 AI-SETUP.md 供编码 agent 自动安装。对 CLIProxyAPI 的覆盖为部分（1,053/1,951 契约）。
+用 Rust 重写的 CLIProxyAPI，读取相同的 config.yaml 与凭据格式，实现客户端路由与 v8 管理 API。核心机制：将 Codex CLI 的 Responses 请求与 Claude Code 的 Messages 请求翻译为各家 Chat Completions 格式；多个密钥与提供方挂在同一模型别名下，429 时冷却该密钥并切换到下一个。单个二进制内置仪表盘，可查看密钥流量、请求历史与工具设置。与 CLIProxyAPI v8.0.35 为部分对等（1,053/1,951 契约覆盖）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Responses/Messages/Chat Completions 三种格式间的 API 请求翻译
-- 多密钥故障转移：429 冷却后切换同别名下的其他密钥或提供商
-- 单一 Rust 二进制内置仪表盘，读取 CLIProxyAPI 的 config.yaml 与凭据
-- 支持 llama.cpp/Ollama/vLLM 等本地模型作为上游
+- Responses/Messages/Chat Completions 三种格式间双向翻译
+- 429 冷却与同别名密钥/提供方自动故障转移
+- 单二进制内置仪表盘，兼容 CLIProxyAPI 配置与凭据文件
+- 默认 soonest-reset 路由，支持 llama.cpp/Ollama/vLLM 本地模型
 
 ## 适用场景
 
-- 在 Codex CLI 中使用 DeepSeek/GLM/Kimi 等 API key
-- 让 Claude Code 通过本地端点调用非 Anthropic 模型
-- 管理多个提供商密钥并在限流时自动切换
-- 把本地 llama.cpp/Ollama/vLLM 模型接入编码 agent
+- 让 Codex CLI 与 Claude Code 使用 DeepSeek/GLM/Kimi 等自己的 API key
+- 多个密钥之间自动切换以应对限流
+- 统一管理多个提供方的接入与请求监控
+- 将编码代理指向本地 llama.cpp/Ollama/vLLM 服务
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L23: cliproxy-rs is a Rust rewrite of CLIProxyAPI. It reads the same `config.yaml` and credential formats and implements
 > L25: - **API translation.** Codex CLI sends Responses requests, and the proxy sends Chat Completions to providers that o
-> L119: |Any OpenAI Chat Completions-compatible API: DeepSeek, GLM (Z.ai), Kimi (Moonshot), OpenRouter, OpenCode Go, your 
+> L130: Clients can send OpenAI (Chat Completions, Responses), Anthropic (Messages) or Gemini requests, and the proxy tran
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `49e73e0a32df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8e5c52fe95cf` · [字段定义](../../DATASET.md)*

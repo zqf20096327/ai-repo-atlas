@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**自托管的常驻 Claude Code Agent 插件，可自定义**
+**自托管的 Claude Code 常驻 Agent 插件，可定制可多用户**
 
-以 Claude Code 插件形式运行的常驻 agent：在本地机器或 Docker 中运行，使用用户的 Claude 订阅或 API key，支持通过 Discord、Telegram、iMessage 等聊天渠道分配任务并接收结果。提供心跳检查、定时例程、页面监视、持久会话状态与外部 watchdog 恢复、自带托管浏览器、权限与审批策略、用量上限与暂停控制，并可添加 skills、hooks、MCP servers 等扩展及运行自定义 evals。运行于 Linux、macOS 或 WSL2。
+hermitd 是以 Claude Code 插件形式分发的常驻 Agent 运行环境：在用户自己的机器和 Claude 订阅上运行，无独立包装层，可继续使用 Claude Code 的会话、插件、Artifacts 与 evals。提供持续性状态与看门狗恢复、心跳/例程/监视等主动工作机制，接入 Discord、Telegram、iMessage 等聊天渠道，并支持自管浏览器、技能/MCP/hooks 扩展与 Docker 部署。安装支持插件市场、bootstrap 脚本与 Docker Compose。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 以 Claude Code 插件运行，无需新封装，可继续原会话
-- 心跳、定时例程与页面监视实现主动式任务跟进
-- 多用户聊天渠道接入，支持按渠道的权限与审批策略
-- 可复用 OpenClaw/Hermes 的 skills 与工具插件（经 MCP）
+- 作为 Claude Code 插件运行，复用其会话、插件、Artifacts 与 evals
+- 心跳、例程、监视实现主动式任务，Monitor 与 prechecks 可在模型外运行
+- 多用户聊天渠道接入与聊天级权限、审批策略
+- 自管 agent-browser，重复查询可保存为可重放流程
 
 ## 适用场景
 
-- 在团队聊天渠道中给常驻 agent 分配开发与运维任务
-- 定时例程与页面监视自动跟进重复性工作
-- 在本地数据库、SSH、局域网设备所在机器上运行 agent
+- 在团队聊天渠道中部署常驻助手分配与跟踪任务
+- 把定时例程、页面监视和提醒交给本地 Agent 执行
+- 从 OpenClaw/Hermes 等其他 Agent 迁移配置与插件
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L2:  Claude Code Plugin
 > L8: # Always-on Claude Code agent, local, fully customizable.
 > L12: Make it yours: change its prompt and container, add skills, routines, hooks, MCP servers and mods, and build your o
+> L18: **It's Claude Code.** No new harness, no wrapper. Continue the same session in your terminal or the Claude app via 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9491e958f7af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cfcc3ed35f2f` · [字段定义](../../DATASET.md)*

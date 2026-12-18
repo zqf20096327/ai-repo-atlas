@@ -2,9 +2,9 @@
 
 ⭐ 135 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
 
-**本地运行的 AI 照片选片工具，为摄影师提供六轴评分与理由**
+**面向职业摄影师的本地 AI 选片工具：打分并给出理由**
 
-面向职业摄影师的照片选片（culling）工具：将一次拍摄分为 keep/maybe/cull，对每帧在技术、主体、构图、光线、瞬间、美学六个轴上打 1–5 星并生成可读理由与出处引用。RAW 解码、评分、人脸聚类、GPS 聚类全部在本机运行，可选的 DeepSeek 元评审使用用户自己的 API token。结果以 XMP sidecar 输出供 Lightroom 与 Capture One 读取，另含 IPTC 说明、HTML 画廊、Lightroom 插件、iOS 配套应用、活动学习队列与多机同步。以 Python 包形式提供（pip install pixcull）。
+在本地机器上运行的摄影选片（culling）工具：将照片分为保留/待定/淘汰，按技术、主体、构图、光线、瞬间、美学六轴打分并给出可读的理由与建议。强调本地优先——RAW 文件不上传，可选 DeepSeek 云评审使用用户自己的 API token。输出 XMP sidecar 供 Lightroom 与 Capture One 原生读取，支持 IPTC 说明、HTML 画廊、本地人脸聚类、GPS 聚类、连拍峰值排序、iOS 配套应用与视频选片。MIT 许可，Python 实现，PyPI 分发。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 六轴评分规则（技术/主体/构图/光线/瞬间/美学）并给出每轴理由
-- 本地人脸聚类（InsightFace ArcFace 嵌入 + DBSCAN）与 GPS 位置聚类
-- XMP sidecar 导出，Lightroom 与 Capture One 原生读取；含 tether 实时评审模式
-- 10 种题材垂直分类调整保留阈值；支持突发连拍峰值排序与视频选片
+- 六轴评分体系，每轴 1–5 星并附理由与引典建议
+- 本地运行：RAW 解码、评分、人脸、GPS 均在本地执行，照片不上传
+- InsightFace ArcFace 嵌入 + DBSCAN 跨批次人脸库
+- XMP sidecar 导出，Lightroom 与 Capture One 原生识别
 
 ## 适用场景
 
-- 婚礼摄影师在不上传客户照片的前提下批量筛选上千张照片
-- 需要向客户解释选片决策并获得评分理由的商业拍摄流程
-- 连拍素材自动挑选峰值帧，同时保留连拍序列
-- 将选片结果以 XMP 直接接入 Lightroom / Capture One 工作流
+- 婚礼/活动摄影师批量选片且需向客户解释淘汰理由
+- 受 NDA 或 IP 合同约束不能上传客户照片的场景
+- 连拍同一场景自动挑选峰值帧并保留前后帧
+- 通过修正反馈学习个人选片偏好（主动学习队列）
 
 ## 场景标签
 
-`人脸识别` · 领域:感知与多模态
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L28:  PixCull sorts a shoot into keep, maybe and cull, scores every frame on six
-> L70: - **Local-first.** RAW decode, scoring, faces, GPS — everything runs
+> L78: - **Local-first.** RAW decode, scoring, faces, GPS — everything runs
+> L110: 1. **6-axis rubric scoring.** Technical, subject, composition, light,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `b1e92bf0b966` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fb1f378dfd10` · [字段定义](../../DATASET.md)*

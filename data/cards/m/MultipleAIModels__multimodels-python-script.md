@@ -2,9 +2,9 @@
 
 ⭐ 89 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MultipleAIModels/multimodels-python-script) · [官网](https://www.ablitmodels.com) · 组织维护
 
-**为开发者提供统一 API 接入多家模型并附 Python 示例**
+**开发者通过统一 API 调用多家 LLM 的 Python 示例集**
 
-ablitmodels API 的可运行 Python 示例仓库：基于官方 openai 与 anthropic 包，通过更换 base URL 与 key 即可调用 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi 等模型，支持流式输出、工具调用与异步客户端。平台还提供移除拒答行为的 abliterated 模型，按 token 计费，并给出在 Cline/Continue/Claude Code 等编程工具中的接入配置。需从 ablitmodels.com 获取 API key。
+ablitmodels 统一 AI API 平台的可运行 Python 示例仓库：复用官方 openai/anthropic 包，仅改 base URL 与 key 即可访问 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi 等模型。提供 6 个示例脚本（聊天、流式、列模型、多轮、工具调用、Anthropic Messages）。需 Python 3.8+ 与平台 API key，按 token 计费，新 key 有试用额度。另提供 abliterated（去除拒答行为）模型系列。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ablitmodels API 的可运行 Python 示例仓库：基于官方 openai 与 anthr
 
 ## 能力要点
 
-- OpenAI 兼容接口，仅改 base URL 与 key 即可接入
-- 提供 OpenAI 与 Anthropic 两种 API 格式，任意模型 id 通用
-- 提供 abliterated（移除拒答行为）模型线
-- 覆盖聊天、流式、多轮、工具调用等 6 个示例脚本
+- OpenAI 兼容接口，改 base URL 与 key 即接入
+- 支持 Anthropic Messages 与 OpenAI 两种 API 格式，模型 id 通用
+- 6 个带注释示例：流式、工具调用、多轮对话、async 并发
+- 提供 abliterated 去拒答模型（GLM 5.3、DeepSeek V4.1）
 
 ## 适用场景
 
-- 用一个 API key 在多个模型间切换调用
-- 在 FastAPI/Django/Jupyter 等项目中集成 LLM 调用
-- 在 Cline/Continue 等编程扩展中配置自定义 API
-- 获取去拒答的 abliterated 模型用于创作或安全研究
+- 用一个 key 在 Python 项目中切换多家 LLM
+- 为 AI Agent 应用接入工具调用与流式输出
+- 在 VS Code 的 Cline/Continue/Roo Code 中接入自有 API
+- 获取去除拒答行为的模型用于虚构写作与安全研究
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ ablitmodels API 的可运行 Python 示例仓库：基于官方 openai 与 anthr
 
 ## 证据(README 行号)
 
+> L3: Runnable **Python** examples for the ablitmodels API,
 > L149: AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.
-> L15: ablitmodels is OpenAI-compatible, so you reuse the `openai` package and change
-> L78: - **OpenAI** — base URL `https://ablitmodels.com/v1`, `Authorization: Bearer sk-…`.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `35e6a7fc5acd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `44f935813abe` · [字段定义](../../DATASET.md)*

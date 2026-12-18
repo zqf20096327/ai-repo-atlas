@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/YZXBiz/copytrading) · [官网](https://github.com/YZXBiz/copytrading/releases) · 个人维护 · 中文 README
 
-**macOS 本地应用：把 Discord 交易信号按风控限额复制到 Alpaca 账户**
+**macOS 应用：将 Discord 交易信号按风控限制跟单到 Alpaca 账户**
 
-Electron+React 桌面应用监督一个本地 Python 引擎：读取 Discord 频道帖子，由用户选择的模型逐条解析出订单，在下单前核对每日亏损、单笔、单标的与总敞口限额，再通过 Alpaca 账户执行，全程数据存于本地 SQLite。支持多 guru 多账户并行复制、持仓批次溯源到原帖、需人工确认的信号暂存待批；另带可交易前审批的 AI 助手、CLI 与 MCP server。当前为 developer preview，未用于实盘验证，需 Apple silicon Mac。
+本地运行的 macOS 桌面应用（Electron+React 前端加 Python 引擎），读取 Discord 频道中交易者发布的股票指令，由用户选择的模型解析为具体订单，逐笔检查每账户的日亏损、单笔、单标的与总敞口限制后下单到 Alpaca。每笔买入以 lot 关联原帖可单独卖出，支持多 guru 并行跟多账户、跟进止损单、guru 战绩对比、CLI 与 MCP server 无窗口配置。含不自主下单的助手。开发者预览，未通过实盘验证，建议先用纸面账户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Electron+React 桌面应用监督一个本地 Python 引擎：读取 Discord 频
 
 ## 能力要点
 
-- 模型读帖生成订单，每个价格与股数须出现在原帖中
-- 下单前检查每账户的日亏损/单笔/单标的/总敞口限额
-- 持仓批次（lot）溯源到触发帖子，可单独卖出
-- CLI 与 MCP server 支持脚本或编码代理读取与暂停应用
+- 模型解析帖子时要求每个代码、价格、比例均出现在原帖文本中，不得编造数字
+- 每账户独立风控限制，复制买入前逐单检查
+- CLI/MCP server 支持脚本与 agent 读取、暂停应用，交易动作需应用内批准
+- 密钥经 Keychain 加密存于本地，引擎与 broker 崩溃或休眠后对账
 
 ## 适用场景
 
-- 用 Alpaca paper 账户跟单自己关注的 Discord 交易者
-- 设置风控限额后自动复制多个 guru 的帖子
-- 通过命令行或编码代理管理正在运行的跟单应用
+- 用自己的限额跟随 Discord 交易者的股票指令
+- 在多个 Alpaca 纸面/实盘账户并行跟多位交易者
+- 用脚本或 coding agent 通过 CLI 配置与控制跟单进程
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Electron+React 桌面应用监督一个本地 Python 引擎：读取 Discord 频
 ## 证据(README 行号)
 
 > L15: CopyTrading is a macOS app that reads the stock calls traders post on Discord, turns each one into an exact order, 
-> L40: - **Posts become exact orders.** A model you choose reads each post, and every ticker, price, and fraction must app
 > L50: - **An assistant that cannot trade on its own.** ⌘J answers from your real posts and accounts. Anything that could 
+> L99: A desktop app (Electron and React) supervises one local Python engine. The engine owns every decision, keeps it in 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c97d0ef08552` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8b96bea9303` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # Kai-Jungsthoefel/SOMA
 
-⭐ 636 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kai-Jungsthoefel/SOMA) · [官网](https://somacad.app/) · 个人维护 · 中文 README
+⭐ 636 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kai-Jungsthoefel/SOMA) · [官网](https://somacad.app/) · 个人维护
 
-**与编码 agent 协作设计参数化 3D 模型的桌面 CAD 应用**
+**与 AI 代理协作设计参数化 3D 模型的桌面 CAD 应用**
 
-面向 maker 和爱好者的桌面 CAD 应用：用户描述或手绘草图，AI agent 用 CadQuery 编写 Python 代码生成参数化模型，SOMA 实时重建并在 3D 视图中展示，用户点击、测量、在视图上标注反馈后 agent 迭代修改。内置 SOMA AI（可用 ChatGPT/Copilot 订阅或各家 API key），也支持在终端运行 Claude Code、Codex CLI、Gemini CLI 等任意 CLI agent，并提供 MCP 服务器供外部 agent 驱动。打包 Python、CadQuery、Git 和 CalculiX，支持 FEM 分析、装配爆炸、动画、技术图纸，导出 STL/3MF/STEP 等格式。
+SOMA 是一款桌面应用，用户用自然语言、语音或草图照片描述零件，代理生成 CadQuery Python 代码，SOMA 负责构建并在 3D 视图中实时重建模型。内置 SOMA AI 聊天代理，也可在应用内终端运行 Claude Code、Codex CLI 等外部 CLI 代理，或通过 MCP 让外部代理直接驱动 SOMA。面向需要结构件的 makers/tinkers，无需掌握 CadQuery。安装包内置 Python、CadQuery、Git 与 CalculiX；FEM 分析依赖 CalculiX。按 GPLv3+ 发布，SOMA 免费但 SOMA AI 需订阅或 API key 登录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 模型即代码：agent 编写 CadQuery Python 代码，每次修改实时重建 3D 视图
-- 三种 agent 接入方式：内置 SOMA AI、终端内 CLI agent、外部 agent 经 MCP 服务器驱动
-- 内置 FEM 分析（CalculiX）、悬垂与壁厚检查、动画渲染与技术图纸生成
-- 导出 STEP/STL/3MF/DXF，支持标准件库与 STEP 采购件导入
+- 代理生成 CadQuery Python 代码，每次修改自动重建 3D 模型
+- 内置 SOMA AI，也支持 Claude Code/Codex CLI 等 CLI 代理与 MCP 外部代理
+- 提供 soma build/analyze/render 命令行工具与 AGENTS.md 项目规则
+- FEM 强度分析（CalculiX）、过悬/壁厚检查，导出 STEP/STL/3MF/DXF
 
 ## 适用场景
 
-- 为 3D 打印项目快速生成外壳、支架、固定件等参数化零件
-- 不懂 CadQuery 但需要定制结构件的爱好者，通过对话描述需求获得模型
-- 在模型上点选、测量、画图标注后让 agent 迭代修改直至合适
-- 对模型做 FEM 强度分析和悬垂、壁厚等打印可行性检查
+- 为 Raspberry Pi 等项目描述并生成外壳、支架、固定件
+- 3D 打印前做过悬、壁厚与 FEM 强度检查
+- 导出 STL/3MF 或技术图纸（PDF/DXF）用于打印与加工
 
 ## 场景标签
 
-`代码生成` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **Solid Object Modeling with Agents.** A desktop app for designing parametric 3D models together with an AI agent.
 > L9: You tell the agent what you need. It writes the model as Python code with CadQuery, SOMA builds it and shows the res
+> L13: A CAD program where the AI does the CAD and you are the designer. SOMA brings together the three parts this needs: 
 > L17: SOMA brings its own agent, SOMA AI: a chat next to the model, no coding agent needed. Describe the part in your own
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d7dc0e67bfea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e9fc44829759` · [字段定义](../../DATASET.md)*

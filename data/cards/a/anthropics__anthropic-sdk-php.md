@@ -2,9 +2,9 @@
 
 ⭐ 204 · PHP · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/anthropic-sdk-php) · 组织维护
 
-**在 PHP 应用中接入 Claude API 的官方 SDK**
+**PHP 开发者接入 Claude API 的官方 SDK**
 
-Anthropic 官方维护的 PHP SDK，让 PHP 应用调用 Claude API。通过 Composer 安装，要求 PHP 8.1.0+ 及 PSR-18 HTTP 客户端（未安装时可加 Guzzle）。README 提供安装命令、快速开始示例代码，完整文档托管在 platform.claude.com。许可证为 Apache 2.0，此前以 MIT 许可发布的旧版本仍按 MIT。
+官方 PHP SDK，封装 Anthropic API 的调用，使 PHP 应用可直接使用 Claude 模型。通过 Composer 安装，要求 PHP 8.1.0+ 与 PSR-18 HTTP 客户端（未安装时可用 Guzzle 补齐）。采用 Apache-2.0 许可，早前以 MIT 许可发布的版本仍按 MIT 条款保留，文档位于 platform.claude.com。
 
 ## 筛选速览
 
@@ -20,23 +20,23 @@ Anthropic 官方维护的 PHP SDK，让 PHP 应用调用 Claude API。通过 Com
 
 ## 能力要点
 
-- 通过 Composer 一条命令安装
-- 要求 PSR-18 HTTP 客户端，缺省可配 Guzzle
-- 提供 PHP 快速开始示例代码
+- 以 Composer 包形式分发，提供 PHP 对 Claude API 的访问
+- 依赖 PSR-18 HTTP 客户端接口，缺省可配 Guzzle
+- 同时包含 Apache-2.0 与历史版本的 MIT 许可条款
 
 ## 适用场景
 
-- 在 PHP/Laravel 项目中调用 Claude API
-- 为现有 PHP 后端接入 Claude 文本生成能力
+- 在 PHP Web 应用中调用 Claude API
+- 为 PHP 后端服务接入 Anthropic 模型能力
 
 ## 场景标签
 
- · 领域:AI 基础设施/SDK
+ · 领域:LLM 接入/客户端库
 
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for PHP provides access to the Claude API from PHP applications.
-> L14: composer require "anthropic-ai/sdk:^1.21.0"
+> L14: composer require "anthropic-ai/sdk:^1.22.0"
 
 ## 星数曲线
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `25af7702d275` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fb29219c2623` · [字段定义](../../DATASET.md)*

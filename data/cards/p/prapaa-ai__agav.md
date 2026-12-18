@@ -2,9 +2,9 @@
 
 ⭐ 210 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
 
-**终端内的 AI 编码助手：读代码、改文件、跑测试**
+**终端内运行的多模型 AI 编码助手，可读写代码、跑测试**
 
-Agav 是一款以终端为主要界面的自主编码 agent，能在真实仓库中检查代码、编辑文件、运行测试并验证改动，支持交互式与非交互式（CI/脚本）两种运行方式。安装为自包含单文件二进制，无需 Node.js。机制上通过缓存复用、中断无效修复循环、限制重试与预算来控制调用成本，支持会话恢复、子代理隔离、跨会话记忆、按动作权限控制及 macOS/Linux 沙箱执行。当前为 preview 阶段，Apache 2.0 许可。
+以自包含二进制分发的终端编码 Agent：可在真实仓库中检查代码、编辑文件、运行测试并验证变更，支持交互式与会话式（CI 脚本）两种运行方式。机制上通过缓存上下文复用、限制重复工作、约束重试与预算来控制模型调用成本；会话可恢复/分支/导出，破坏性操作需人工批准，工具按动作授权，macOS/Linux 可沙盒执行命令。Apache 2.0 许可，不依赖 Node.js。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Agav 是一款以终端为主要界面的自主编码 agent，能在真实仓库
 
 ## 能力要点
 
-- 自包含单命令安装，无需 Node.js
-- 支持交互与非交互模式，print 模式支持 JSON Schema 输出
-- 会话可恢复/分支/搜索/导出，含跨会话项目记忆
-- 本地优先运行，API key 加密，工具按动作授权
+- 一条命令安装的自包含二进制，无需 Node.js
+- 支持 Anthropic/OpenAI/OpenRouter/NVIDIA NIM/Gemini/Ollama 等多 provider，可 /model 中途切换
+- 非交互模式供脚本与 CI 使用，print 模式支持 JSON Schema 输出
+- 通过缓存复用与重试/预算控制降低调用成本
 
 ## 适用场景
 
-- 在终端里让 agent 检查和修改真实项目代码
-- 在 CI 脚本中非交互式运行代码分析任务
-- 通过本地推理服务器搭配本地模型进行编码辅助
+- 在终端里让 AI 检查仓库结构、解释代码或排查报错
+- 让 Agent 修改代码并运行测试验证变更
+- 在 CI 流水线中以非交互模式运行编码任务
+- 通过 Ollama/llama.cpp/LM Studio 在本地模型上运行 Agent
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Agav 是一款以终端为主要界面的自主编码 agent，能在真实仓库
 ## 证据(README 行号)
 
 > L3: **Terminal-native autonomous agent for real repositories and projects**
-> L69: Agav can connect to a local inference server using `--provider openai --openai-api chat`. For example, serve a GGUF
+> L47: agav --provider openai --model gpt-4o
+> L92: In a Terminal-Bench 2.1 cost study using GPT-5.6 Luna at the same rates, Agav had a 15.2¢ median estimated trial co
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ee221f3a1b00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e0dd5c9f2ac6` · [字段定义](../../DATASET.md)*

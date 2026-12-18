@@ -2,16 +2,16 @@
 
 ⭐ 87 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
 
-**为编码 agent 提供本地化聊天记忆索引与跨工具检索**
+**为编码 agent 提供本地聊天记录记忆索引的插件/MCP 服务**
 
-memhole 是一个编码 agent 的本地记忆层：将用户与 Claude Code、Codex、Antigravity、pi、opencode 等工具的原始对话在本地索引（非 LLM 摘要），任何接入的 agent 可通过 MCP 搜索同一数据库。机制包括混合检索（语义+关键词）、按时间戳排列决策、会话开场时间线、重复提问转为规则/技能，并自报 LongMemEval-S 基准成绩。安装需 Node 22+，首次启动下载本地模型，本地运行无需账号与 API key。许可为个人/小公司/学校/慈善免费，大公司另有条款。
+memhole 在本地索引 Claude Code、Codex、Antigravity、pi、opencode 等编码 agent 的原始对话（非 LLM 摘要），通过 MCP 服务器和 hooks 让 agent 在新会话中检索历史：按语义与关键词混合搜索、保留日期与决策顺序、过滤工具输出噪音、将重复请求沉淀为规则/技能，还可扩展索引笔记与 PDF。索引数据留在本机，无账号无 API key；多个 agent 共享同一本地数据库。通过插件市场或 npm 安装，需 Node 22+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@ memhole 是一个编码 agent 的本地记忆层：将用户与 Claude Code、Co
 
 ## 能力要点
 
-- 本地索引原始对话（非 LLM 摘要），检索结果带日期与原文
-- 多个编码 agent 与 MCP 客户端共享同一本地记忆库
-- 混合检索：按含义与精确关键词同时匹配
-- 自托管 sync server 可跨机器同步聊天记录
+- 本地索引原始对话而非摘要，检索结果附日期与上下文
+- 多 agent 共享同一记忆：一个 agent 修复、另一个可查询
+- 混合搜索 + 决策时序检查，避免新问题覆盖旧决定
+- 自建同步服务器可跨机器同步聊天索引
 
 ## 适用场景
 
-- 隔了一周回来让 agent 接续上次进度
-- 在 Codex 里修的 bug 到 Claude Code 里提问
-- 新会话丢失上下文时找回被摘要丢弃的搜索结果
-- 把反复口头要求沉淀为规则或技能
+- 隔了一段时间回来，让 agent 回忆上次做到哪、失败原因
+- 在 Codex 里修的 bug，到 Claude Code 里问修复方式
+- 长对话被压缩摘要后，找回被丢掉的检索结果
+- 把反复口头交代的要求固化为规则/技能
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ memhole 是一个编码 agent 的本地记忆层：将用户与 Claude Code、Co
 
 ## 证据(README 行号)
 
-> L14:  memhole indexes your chats locally as the original conversations, not LLM-written summaries. When a summary drops 
-> L167: 2. **Works across all your agents.** Claude Code's files only have Claude Code chats in them. memhole indexes
-> L169:  about it in Claude Code. Any MCP client can search it too. Agents
+> L12:  If you switch from Claude Code to Codex, or open a new chat the next day, your agent starts from scratch. You end 
+> L29: The first start takes a few minutes while it downloads the local models. After that, it indexes all the chats you a
+> L83:     "memhole": { "command": "memhole", "args": ["mcp"] }
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `81b88dbe0a20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9f4939553bb9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 128 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护
+⭐ 128 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**本地优先的编码 Agent 终端工作台，支持手机远程接管**
+**本地终端工作台：为多个编码 Agent 提供终端管理与手机重连**
 
-基于 Tauri 2 与 Angular 22 构建的本地终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等八个编码 Agent 各提供一个终端，支持会话恢复、跨 Agent 任务交接、浮动 HUD 提示待处理终端、通过自建 relay 或局域网/VPN 从手机重连续发指令，并可经本地 MCP 让一个 AI 操作另一个 Agent。不含模型订阅，需自行安装 Agent CLI 并配置模型访问。
+基于 Tauri 2 与 Angular 构建的本地优先终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 八个编码 Agent 各分配一个项目终端，支持会话恢复、跨 Agent 任务交接、浮动状态提示、MCP 本地控制（让一个 AI 操作另一个 Agent 的终端）、通过自建 relay 或局域网/VPN 从手机重连，另有配套的 Fleet 多机任务路由应用。MIT 许可，不包含模型订阅，需自行安装各 Agent CLI 与模型访问。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 同时管理多个编码 Agent 终端并支持会话搜索与恢复
-- 本地 MCP 服务器让 AI 用自然语言列出/操作工作台终端与任务
-- 通过自托管 relay、可信局域网或 VPN 从手机重连终端，AES-256-GCM 加密
-- Termexo Fleet 伴侣应用按任务难度在多机节点间分配任务
+- 八个编码 Agent 的并列终端管理与原生会话恢复
+- MCP 本地服务器：用自然语言让 AI 列出/操作工作区与终端
+- termexo-relay 手机远程重连，会话帧 AES-256-GCM 加密
+- Termexo Fleet 按任务难度在多机节点间路由任务
 
 ## 适用场景
 
-- 让 Claude Code 写代码同时用 Codex 审查 diff
-- 长任务离开电脑后用手机查看进度并回复审批
-- 在多个 Agent 间交接任务上下文继续工作
-- 在多台机器间路由分配编码任务并跟踪成本
+- 同时运行多个编码 Agent 分工实现、测试与审查
+- 离开电脑后从手机查看进度并回复批准请求
+- 在多个项目间用工作区组织终端、布局与配置
+- 多台机器之间按模型与账户分配任务
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  A local terminal workbench for your coding agents.
 > L25: Let Claude Code implement a change while Codex reviews the diff beside it. Termexo gives each agent a terminal in y
-> L87: MCP connects AI to Termexo. **Ask in everyday language; no tool names or code required.** Install and sign in to th
+> L85: ## Let one AI operate another: start in three steps
+> L89: 1. Open **Settings → AI control (MCP)**. Enable the local server, keep automatic connection checked, and allow term
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6876144bbf8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dc6db359c4a6` · [字段定义](../../DATASET.md)*

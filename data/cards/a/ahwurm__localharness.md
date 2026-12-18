@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
 
-**面向本地 LLM 的开源自托管 agent 运行框架**
+**本地 LLM 的开源编码 agent 运行框架，自托管、零遥测**
 
-LocalHarness 是一个自托管的 agent harness，通过 OpenAI 兼容 API 连接用户本地运行的模型（也可代为启动模型服务器），用 YAML 定义 agent，配备工具、MCP 服务器、权限门与各自独立上下文的辅助 agent。核心为小型 agent 循环，记忆、手机端、Discord、图像生成、自改进循环与无头浏览器均为可一键启停的插件。需要 Python 3.12+ 与 uv，事件流与日志留在本地，声明不收集遥测，MIT 许可。
+LocalHarness 是自托管的 agent harness，通过 OpenAI 兼容 API 接入本地模型（vLLM、llama.cpp、Ollama、LM Studio），也可代为启动模型服务。YAML 定义 agent 与工具、MCP 服务器，每次工具调用前设权限门；内存、手机端、Discord、图像生成、自改进循环、无头浏览器均为可开关插件。按模型文件尺寸适配上下文窗口，无原生工具调用的模型提供 XML 回退。需 Python 3.12+ 与 uv，会话数据存本地，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ LocalHarness 是一个自托管的 agent harness，通过 OpenAI 兼容 API 连�
 
 ## 能力要点
 
-- 支持 vLLM、llama.cpp、Ollama、LM Studio 四种本地运行时，统一经 OpenAI 兼容客户端接入
-- 每个工具调用前置权限门，读入不可信内容的 agent 不被授予改动本机的工具
-- agent 以 YAML 定义，支持元任务流水线（计划+分步+critic）
-- Claude Code 插件布局的插件可安装并生成适配报告
+- 支持 vLLM/llama.cpp/Ollama/LM Studio 四种运行时，统一 OpenAI 兼容客户端
+- 每次工具调用前的权限门与不可信内容隔离（fail closed）
+- metaharness 将大任务拆为多 agent 流水线，每步后接 critic
+- 插件化架构：memory/mobile/dispatch/browser/image 等一条命令开关
 
 ## 适用场景
 
-- 在自己机器上用本地模型运行编程与研究 agent
-- 无遥测、无账号的本地 agent 会话与日志管理
-- 通过手机页面或 Discord 远程驱动本地 agent
+- 在没有账号与遥测的本机运行编码/研究 agent
+- 在消费级硬件上按模型文件自动匹配上下文窗口启动服务
+- 通过手机或 Discord 在自有网络内驱动 agent 会话
+- 安装 Claude Code 布局的开源插件并查看适配报告
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `多智能体` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: LocalHarness is an open-source, self-hosted agent harness for local LLMs. It connects to a model you serve over an O
-> L44: Agents are YAML. A project's agents live in its `.localharness/agents/` and yours in `~/.localharness/agents/`, the
+> L48: Point it at vLLM, llama.cpp, Ollama or LM Studio; the agents, tools, permission gate and plugins are the same on al
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d4d84dfd0a68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b7431a59abc0` · [字段定义](../../DATASET.md)*

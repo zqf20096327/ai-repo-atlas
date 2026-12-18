@@ -2,9 +2,9 @@
 
 ⭐ 143 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/decionis/docker) · [官网](https://www.decionis.com) · 组织维护
 
-**在 Docker 中治理 AI agent 敏感操作的执行授权层**
+**给 AI agent 的敏感操作加确定性授权门与人工审批**
 
-面向在容器、Dev Container、CI/CD 与 MCP 工具链中运行的 AI agent 的执行授权控制面：agent 提出敏感动作（如部署、改生产数据、发布包、调用特权 MCP 工具）时，先对照确定性版本化策略评估，输出 PROCEED/HOLD/BLOCK 决定；HOLD 可触发 Presence 人工审批（passkey/受信设备），每次决策可生成 Ed25519 签名的 Decision Dossier 作为可验证证据。本仓库提供 MCP Server、Docker Desktop 扩展与 Dev Container 集成，组件将随 Docker 开发体验分阶段发布。Decionis 本身不执行下游动作。
+该仓库是 Decionis 的 Docker 集成层，在 agent 意图与后果性执行之间建立授权边界：agent 提议敏感操作（如基础设施部署、数据库修改、包发布）时，先按版本化确定性策略评估，返回 ALLOW/ESCALATE/BLOCK 三种裁决。ESCALATE 可经 Presence 请求 passkey 等可验证的人工批准；每次裁决可产出 Ed25519 签名的 Decision Dossier。提供容器化 MCP Server、Docker Desktop 扩展（默认 shadow 模式只记录不拦截）与 Dev Container Feature。本体不执行动作。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 动作执行前的确定性策略评估（PROCEED/HOLD/BLOCK）
-- Presence 人工审批：passkey 与受信设备的动作绑定验证
-- Ed25519 签名、可独立验证的 Decision Dossier
-- 以容器化 MCP Server 与 Docker Desktop 扩展形式提供
+- 执行前确定性策略评估，输出 ALLOW/ESCALATE/BLOCK 裁决
+- Presence 人工审批（passkey/可信设备）与签名 Decision Dossier（Ed25519）
+- Docker Desktop 扩展默认 shadow 模式：仅记录决策不拦截
+- MCP Server 形式接入兼容 MCP 的 agent 环境
 
 ## 适用场景
 
-- 生产部署、基础设施变更等敏感 agent 操作前做授权决策
-- 团队为 AI 辅助开发建立统一的执行权限边界
-- 审计 agent 被授权执行的原因并留存密码学证据
+- 生产部署和基础设施变更前要求人工审批
+- 治理 agent 在 CI/CD 和开发容器中的敏感工具调用
+- 为受治理决策留存可本机验证的签名证据
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:AI 安全/agent 治理基础设施
 
 ## 证据(README 行号)
 
+> L66: Run **Decionis Execution Authority** as a containerized MCP service for compatible agent environments and MCP clien
+> L12: **Deterministic execution authority for AI agents and automated workflows running with Docker.**
 > L14: Decionis adds an explicit authority boundary between an AI agent's intent and consequential execution.
-> L166: Decionis is an **execution-authorization control plane**.
-> L68: Run **Decionis Execution Authority** as a containerized MCP service for compatible agent environments and MCP clien
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `292fe494e35a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `061f251a6ca2` · [字段定义](../../DATASET.md)*

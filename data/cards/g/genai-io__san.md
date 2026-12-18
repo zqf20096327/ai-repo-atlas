@@ -2,9 +2,9 @@
 
 ⭐ 148 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
 
-**单 Go 二进制的终端 agent 运行时，多模型接入**
+**终端 AI agent 运行时：单 Go 二进制、低上下文开销、多供应商**
 
-用 Go 编写的终端 agent 运行时，以单个原生二进制分发，无需 Node.js 或 Python。提供系统提示、personas、skills、tools 等接口配置 agent 行为，支持 subagents、跨会话消息与 Flow 协作蓝图，可配置执行权限并查看模型上下文与工具调用。运行 san 后选择模型并添加 API key 即可使用，支持交互、one-shot、print 管道模式与会话恢复，自带自动更新机制。README 附与 Claude Code 的资源占用对比基准。
+以单一原生 Go 二进制分发的终端 agent 运行时，无需 Node.js 或 Python。提供模型无关的 harness 接口，通过系统提示词、persona、技能与工具塑造 agent 行为；支持子 agent、跨会话消息与 Flow 协作蓝图，并可配置执行权限、查看模型上下文与工具调用。运行 `san` 后选择模型并填入 API key 即可使用，支持交互、一次性执行、print 模式与会话恢复。维护者自称的基准数据与 Claude Code 对比见 README。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单个原生 Go 二进制，无 Node.js/Python 依赖
-- model-agnostic 运行时，通过 system prompts/personas/skills/tools 塑造 agent 行为
-- subagents、跨会话消息与 Flow 协作蓝图的多 agent 协调
-- 交互/one-shot/print 三种运行模式，支持会话恢复与自动更新
+- 单一原生 Go 二进制，无需 Node.js/Python 运行时
+- 模型无关 runtime：系统提示词、persona、skills、tools 统一接口
+- 多 agent 协作：subagents、跨会话消息、Flow 蓝图
+- 执行权限配置与模型上下文/工具调用检查
 
 ## 适用场景
 
-- 在终端里接入不同模型运行 coding agent
-- 通过权限配置与上下文检查控制 agent 执行行为
-- 用 subagents 与跨会话消息组织多 agent 协作
+- 在终端运行编程/任务 agent，替代重量级客户端
+- 通过统一接口在不同模型供应商间切换
+- 编排多个子 agent 与跨会话协作流程
+- 对 agent 的权限与上下文做精细化管控
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L23: - **Small and fast** — A single native Go binary with minimal context overhead. No Node.js or Python required.
-> L24: - **A less opinionated harness** — A model-agnostic runtime with a consistent interface for shaping agent behavior 
-> L87: Run `san`, then choose a model and add its API key when prompted.
+> L24: - **Small and fast** — A single native Go binary with minimal context overhead. No Node.js or Python required.
+> L25: - **A less opinionated harness** — A model-agnostic runtime with a consistent interface for shaping agent behavior 
+> L26: - **Multi-agent coordination** — Subagents, cross-session messaging, and Flow collaboration blueprints.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5b828019574b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f707a91a2816` · [字段定义](../../DATASET.md)*

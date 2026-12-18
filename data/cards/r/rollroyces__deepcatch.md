@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
 
-**基于 cfDNA 的多癌早检开源方法基准：供科研人员复现与验证**
+**面向科研者的 cfDNA 多癌早检开放数据基准与流程库**
 
-面向多癌早期检测（MCED）研究的开源计算框架与开放数据基准：将肿瘤变异 panel 与肿瘤无关的片段组学通道结合，用贝叶斯 Kalman 滤波做纵向追踪并预测组织起源，采用两阶段 CET 流水线。所有数字运行于公开数据（FinaleDB/TCGA/GEO），每个结果可溯源到已提交的 JSON 工件；声明仅限研究用途，未经临床验证，不具备医疗器械地位，目前缺少配对纵向标本与前瞻验证数据。
+DeepCatch 是一个开源计算框架，基于无细胞 DNA（cfDNA）做多癌早期检测（MCED）：组合肿瘤知情突变 panel 与肿瘤无关片段组学通道，用贝叶斯 Kalman 滤波做纵向追踪，预测组织起源，采用两阶段 CET（Capture→Enhance→Triage）流程。所有数字运行于公开数据（FinaleDB、TCGA、GEO）并可追溯到提交的 JSON 工件；跨研究基准带每研究协调化与两种混杂控制，提供留一研究外推测量。项目明确声明仅供方法研究、未经临床验证、非医疗器械，并公开征集带临床血浆队列的湿实验室合作者。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 变异 panel + 肿瘤无关片段组学双通道的两阶段 CET 流水线
-- 跨研究基准与留一研究法迁移测量，附带混杂对照
-- 5 通道 DELFI 特征提取器与正则化后期融合/贝叶斯模型平均
-- FastAPI 服务提供 POST /predict，含浏览器实录演示与 notebook 快速上手
+- 突变 panel LLR 与肿瘤无关片段组学通道的两阶段 CET 流程
+- 跨研究基准含每研究协调化与两种混杂控制（GC 校正/逐样本归一化对比）
+- 留一研究外推测量与公开外部队列评分协议
+- 所有结果数字可追溯到提交的 JSON 工件
 
 ## 适用场景
 
-- 在公开血浆队列上复现多癌早检基准结果
-- 为 cfDNA 方法研究做跨研究迁移与混杂因素评估
-- 寻找外部临床队列做验证合作的课题组入手现成分析基线
+- 在公开 cfDNA 队列上复现多癌早检基准结果
+- 为自有癌症/对照血浆队列跑同一外部验证协议
+- 评估不同归一化通道的跨研究迁移表现
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L18: **DeepCatch** is an open-source computational framework for multi-cancer early detection (MCED) from cell-free DNA 
-> L1: > **⚠️ STATUS: research-use-only software benchmark.** NOT clinically validated. NOT a medical device. NOT FDA-appro
-> L2: > Headline: open-data cross-study AUC **0.9770 ± 0.0013** on FinaleDB publications 6+8 (n=627), on the per-sample-no
+> L42: **This project has the analysis pipeline; it does not have the clinical plasma.** Everything published here runs on
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5cb7ada703df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3e1db6ac50d2` · [字段定义](../../DATASET.md)*

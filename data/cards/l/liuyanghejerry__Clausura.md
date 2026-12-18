@@ -1,10 +1,10 @@
 # liuyanghejerry/Clausura
 
-⭐ 205 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护
+⭐ 205 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护 · 中文 README
 
-**在 CI 流水线中以确定性规则把关 LLM agent 审查结果的 CLI**
+**给 CI/CD 流水线做确定性门禁的 agent CLI 工具**
 
-面向 CI/CD 流水线的 agent CLI：对代码库运行有界的 LLM agent 任务，提取结构化 findings，再由确定性规则引擎评估并输出 0/1/2/3 退出码与 SARIF v2.1.0 报告。提供迭代次数、超时、token 预算等运行上限，缺省 fail-closed；支持复用社区 skill 文件作为审查提示，并可选 LLM-as-a-Judge 或决策模型对 findings 二次核验。单一静态二进制，无运行时依赖，支持 OpenAI 兼容、Anthropic 兼容及自定义三类供应商接入。
+面向 CI/CD 流水线的 agent CLI：在代码库上运行有边界的 LLM agent 任务，抽取结构化 findings，再由确定性规则引擎评估并输出 0/1/2/3 退出码与 SARIF v2.1.0 报告。支持迭代数、超时、token 与美元成本预算等运行上限，未完成运行默认 fail-closed。可复用社区 Markdown skill 文件作评审提示词（渐进式披露加载），findings 可经 System One 决策模型或 LLM-as-a-Judge 二次核验。以 Rust 单静态二进制分发，无运行时依赖。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- LLM 产出 findings、规则引擎判定、流水线获得二进制结果的三段式闭环
-- max_iterations/timeout_secs/token_budget 等运行边界，缺省 fail-closed
-- 兼容 OpenAI 与 Anthropic 两类 API 及企业自定义端点
-- 可复用社区 SKILL.md，采用渐进式披露节省 token 预算
+- 确定性门禁：规则引擎决定 pass/fail，退出码 + SARIF v2.1.0 输出
+- 运行边界控制：max_iterations/timeout/token_budget/max_cost_usd，fail-closed 默认
+- 兼容 OpenAI-compatible、Anthropic 与自定义企业端点三类 LLM 供应商
+- 支持社区 Markdown skill 复用与 findings 二次核验（决策模型或 LLM-as-a-Judge）
 
 ## 适用场景
 
-- 在 PR 合并前对代码审查违规设置流水线门禁
-- 跨仓库强制执行编码规范的一致性检查
-- 按 findings 阈值决定流水线是否失败
-- 扫描源码验证 i18n 词条覆盖与架构约束
+- 在 PR 合并前用 LLM 做代码评审并通过阈值控制流水线是否通过
+- 跨多个仓库强制执行团队编码约定
+- 扫描源码校验 i18n 词条覆盖情况
+- 按项目约定检查代码架构合规性
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L11: Clausura is a platform-agnostic agent CLI tool built for CI/CD pipelines. It runs bounded LLM agent tasks against y
 > L13: **Key philosophy: closed-loop execution with deterministic gating.** The LLM finds issues. The rule engine decides 
-> L31: If you are building an interactive coding agent, use a generic harness. If you need a *deterministic gate in CI* — 
+> L82: ## Supported LLM Providers
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5160ce555ebb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9d6602e0ccd8` · [字段定义](../../DATASET.md)*

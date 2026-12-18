@@ -2,9 +2,9 @@
 
 ⭐ 70 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
-**pi 编码 agent 的 Rust 移植版，实现与上游 1:1 对等**
+**pi 编码代理的 Rust 1:1 移植，单二进制 CLI**
 
-将 TypeScript 版 pi 编码 agent 移植为 Rust 单二进制，包含多 provider 的流式 LLM API、工具调用 agent 循环与 pi CLI。复用上游的 ~/.pi/agent 配置，会话文件、设置键与 RPC/JSON 事件与上游逐字节一致；TypeScript 扩展、技能、提示模板在嵌入式 QuickJS 引擎上运行，无需 Node.js（也可切换到 Node 22+）。每日运行 Parity 工作流对比上游并发布差异报告，文档列出了 SDK 尚存的差异与限制。
+将 TypeScript 版 pi 编码代理移植为 Rust 的单二进制实现，声称与上游 1:1 对等：读取相同的 `~/.pi/agent` 配置，会话文件、设置键、RPC 与 JSON 事件逐字节一致，TypeScript 扩展、技能、提示模板可直接运行（内嵌 QuickJS，无需 Node.js）。包含多提供商 LLM 流式 API、工具调用 agent 循环与 CLI；每日运行对等性对比并发布报告，文档列出与上游的既定差异与 SDK 限制。安装提供脚本、Homebrew 与源码构建。
 
 ## 筛选速览
 
@@ -13,23 +13,22 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制提供 CLI、agent 循环与多 provider 流式 API
-- 与上游 pi 共用一套配置与会话格式，可互换使用
-- 扩展运行于嵌入式 QuickJS，无需 Node.js 运行时
-- 每日 Parity 报告跟踪与上游的差异
+- 单二进制包含多提供商流式 API、agent 工具循环与 pi CLI
+- 读取上游 pi 相同配置，会话/设置/事件逐字节兼容
+- TypeScript 扩展经内嵌 QuickJS 运行，无需 Node.js
+- 每日对比上游 pi 并更新对等性报告
 
 ## 适用场景
 
-- 在终端用 pi 编码 agent 处理代码任务
-- 在无 Node.js 环境运行 pi 及其 TypeScript 扩展
-- 为 pi 编写或安装扩展并连接 MCP 服务器
+- 在不用 Node.js 的环境运行 pi 编码代理
+- 与上游 pi 共用同一套扩展、技能与会话配置
 - 通过 ACP 模式接入 Zed 等编辑器
 
 ## 场景标签
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `948e3a2100b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a384c09daff5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AIAnytime/Awesome-MCP-Servers) · [官网](https://mcp.aianytime.net) · 组织维护
 
-**面向 MCP 使用者的服务器目录：每晚实测可用性并附 Python 示例**
+**MCP 服务器目录与 Python 参考实现教学仓库**
 
-该仓库包含两部分：一是按类别组织的 MCP 服务器社区目录，托管在 mcp.aianytime.net，每晚对每个托管服务器发送真实 MCP 握手检测，展示在线状态、是否需要鉴权、工具数量及工具定义占用的上下文 token，并提供上下文预算计算器与免账号零配置服务器清单；二是 Python 编写的参考实现教学仓库（weather、pubmed、wiki、SSE 模板等 7 个），可本地克隆运行。MIT 许可，由 AI Anytime 维护，社区贡献条目，设有付费 Spotlight 展位（不影响检测与排序）。
+分两部分：一是 MCP（Model Context Protocol）服务器的社区分类目录，托管服务器每晚接受真实 MCP 握手检查，站点展示在线状态、需鉴权与否、工具数量及工具定义占用的上下文 token，提供复制即用的安装命令与 context budget 计算器；二是 Python 编写的可运行参考实现（weather、PubMed、Wikipedia、HTTP/SSE 模板等），可 clone 运行与复制。附付费 Spotlight 展示位。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每晚对每个托管服务器执行真实 MCP 握手检测，附在线历史与状态分类
-- 展示每个服务器的工具名称、描述、输入 schema 及上下文 token 成本
-- 提供上下文预算计算器与免账号零配置服务器列表
-- 含 7 个可本地运行的 Python 参考实现与 SSE 远程服务器模板
+- 每晚对每个托管服务器执行真实 MCP 握手的可用性检查与 uptime 历史
+- 展示各服务器工具名称、描述、输入 schema 及上下文 token 开销，含 context budget 计算器
+- 7 个可本地运行的 Python 参考实现（stdio/SSE/Streamlit host）
+- community 目录按类别组织，区分 stdio/http/sse 部署方式
 
 ## 适用场景
 
-- 为 AI 助手挑选 MCP 服务器前先查看其在线状态与工具清单
-- 评估一套 MCP 配置会占用多少 prompt 上下文
-- 克隆 weather 等示例学习如何编写 MCP 服务器
-- 在 MCP 客户端中直接搜索本目录内的服务器（directory-mcp）
+- 为 MCP 客户端挑选当前可用、工具开销可控的服务器
+- clone weather 等示例学习如何编写自己的 MCP 服务器
+- 查找无账号零配置即可接入的 MCP 服务器
 
 ## 场景标签
 
@@ -38,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L21: The Model Context Protocol is the open standard for connecting AI
 > L24: 1. **A directory** — a categorized list of MCP servers the community has built and shipped. Every hosted server is 
 > L25: 2. **A teaching repo** — small, readable server implementations in Python you can clone, run, and copy from.
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `379373345729` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `9881e092064e` · [字段定义](../../DATASET.md)*

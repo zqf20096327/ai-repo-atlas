@@ -1,10 +1,10 @@
 # ailinone/collective-intelligence
 
-⭐ 238 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护 · 中文 README
+⭐ 238 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护
 
-**让大量 AI 模型以 32 种策略协同生成结果的集体智能引擎**
+**通过多策略协调十余万模型生成可审计结果的集体智能引擎**
 
-Ailin¹ 是一个开源集体智能引擎：通过持续发现引擎索引约 90 个 provider 集成的模型池，按 32 种注册策略（共识、盲辩、专家小组、best-of-N 等）对请求实时组队协调，并记录每次决策的审计溯源。对外提供 OpenAI 兼容 API（仅需替换 base_url），支持按请求成本上限、租户隔离与多模态输出及确定性文件生成。README 顶部声明其对比前沿模型的基准已被撤回待重测，自有模型权重尚未训练，多个层级仍在成熟中。
+以 OpenAI 兼容 API 形式提供的服务：不将请求路由到单一模型，而是通过 32 种注册策略（共识、盲辩、专家小组、成本级联、best-of-N 验证等）协调多个模型协作。内置持续发现引擎自动扫描并索引约 10 万个模型（约 90 个 provider 集成），按任务语义实时选择模型团队；每次请求输出 ailin_metadata 溯源（策略、模型、裁决者、分项成本），并支持每请求 max_cost 上限与租户隔离。客户端仅需替换 base_url。README 声明部分层尚在成熟中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Ailin¹ 是一个开源集体智能引擎：通过持续发现引擎索引约 90
 
 ## 能力要点
 
-- 32 种注册协调策略，含共识、盲辩、专家小组、cost-cascade、best-of-N
-- 发现引擎自动索引新模型，语义化按请求组队，无需硬编码模型列表
-- 每次请求输出 ailin_metadata 溯源：策略、参与模型、最终决策者、子调用成本与分歧
-- OpenAI SDK/curl 仅替换 base_url 即可接入
+- OpenAI 兼容 API，任意 OpenAI SDK/curl 仅改 base_url 即可接入
+- 32 种注册协调策略，含 ailin-auto 保守级联自动选路
+- 持续发现引擎自动索引新模型，无需硬编码模型清单
+- 每请求完整决策溯源（ailin_metadata）与成本上限控制
 
 ## 适用场景
 
-- 在单模型之外以多模型协调方式运行推理请求
-- 需要每条请求可审计模型选择与成本记录的场景
-- 按任务需求自动选择不同能力模型的推理接入层
+- 用多个模型交叉验证降低单模型输出风险
+- 对生产流量要求每条决策可审计、成本可控
+- 在大规模模型生态中按任务自动选择模型组合
 
 ## 场景标签
 
@@ -37,10 +37,9 @@ Ailin¹ 是一个开源集体智能引擎：通过持续发现引擎索引约 90
 
 ## 证据(README 行号)
 
-> L59: **This is not multi-model routing. This is not an API gateway. This is
-> L70: that principle as an engineering platform: a discovery engine that indexes
-> L71: 103,224 models, dozens of coordination strategies, an audit substrate that
-> L203:     SDK[Any OpenAI SDK / curl<br/>base_url swap only] --> GW[OpenAI-compatible API]
+> L60: **This is not multi-model routing. This is not an API gateway. This is
+> L202:     SDK[Any OpenAI SDK / curl<br/>base_url swap only] --> GW[OpenAI-compatible API]
+> L207: *In text: a request enters through the OpenAI-compatible API from any OpenAI SDK or curl client (only the base_url
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `32fa55b0f298` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `21bb10b6f1ab` · [字段定义](../../DATASET.md)*

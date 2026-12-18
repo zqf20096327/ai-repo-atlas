@@ -2,9 +2,9 @@
 
 ⭐ 102 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**给 AI agent 的开源授权引擎：动作前检查、人审、审计**
+**给 AI agent 提供操作授权引擎：动作检查、人工审核、审计**
 
-Lelu 是运行在自有机器/基础设施上的授权引擎，位于 AI agent 与真实动作之间：agent 执行动作前发起一次 HTTP 调用，返回 allow/deny/human_review/compute 四种决定。核心机制包括提示注入筛查、置信度门控、YAML/Rego/CEL 策略、风险模型、会话污染追踪与哈希链签名的审计日志。它自称与 OPA/Cedar 等策略引擎并存而非替代；仅提供建议而不自行强制执行；单进程，状态存 SQLite。引擎 Go 编写，附 Next.js 仪表盘（Postgres）。
+Lelu 是一个部署在 AI agent 与外部动作之间的开源授权引擎：agent 执行退款、发邮件、删记录等动作前先查询引擎，返回 allow/deny/human_review/compute 四种决策；决策写入带签名的哈希链审计日志，可通过 verify/replay/evidence 命令验证并导出到 SIEM。引擎为 Go 编写，状态存于 SQLite，单进程运行，支持 YAML 角色、OPA/Rego、CEL 条件；提供 TypeScript/Python/Go SDK、MCP server 与编码 agent 预设，人工审核对接 Slack/Teams/PagerDuty。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Lelu 是运行在自有机器/基础设施上的授权引擎，位于 AI agent �
 
 ## 能力要点
 
-- 动作前一次 HTTP 调用返回 allow/deny/human_review/compute 四类决定
-- 哈希链签名审计日志，支持验证、策略重放、证据导出与 SIEM 流式输出
-- 人工审批绑定确切调用，支持常设授权、多审批人法定人数与升级
-- 提供 TypeScript/Python/Go SDK 与 MCP server/proxy
+- 四类决策：allow/deny/human_review/compute，每条决策入签名的哈希链审计日志
+- 分层管道：注入筛查、置信度门控、策略（YAML/Rego/CEL）、风险模型、会话污染追踪
+- MCP 代理模式可将审核强制置于被代理 server 之前
+- 提供 TypeScript/Python/Go SDK、MCP server、Next.js 仪表盘与自托管
 
 ## 适用场景
 
-- 让 coding agent 的安装、推送、部署、密钥类动作进入人工审查
-- agent 执行退款、发邮件、删记录等高风险动作前做授权把关
-- 将 agent 决策日志导出为审计证据或接入 SIEM
+- 为 agent 的退款、发邮件等敏感动作加人工审核环节
+- 给 Claude Code 等编码 agent 配置文件编辑与部署的防护规则
+- 需要可验证审计证据（SIEM 导出、策略回放）的 agent 上线场景
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:AI agent 安全/授权基础设施
 
 ## 证据(README 行号)
 
-> L5:  Authorization engine for AI agents.
-> L29: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
-> L36: It's one HTTP call from any language or framework, every decision is written to a signed, hash-chained audit log, a
+> L30: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
+> L37: It's one HTTP call from any language or framework, every decision is written to a signed, hash-chained audit log, a
+> L105: **Stack:** Go engine · Next.js dashboard · SQLite for the engine · Postgres for the dashboard
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `605a102bdc7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `96774237f299` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 67 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
 
-**AI 编码代理的模型路由器：按规则把日常任务分给廉价模型**
+**为 AI 编码 agent 做模型分层的路由安装器：日常任务走便宜模型**
 
-面向 AI 编码代理的工具：通过可编辑的路由规则、8 个子代理、hooks 与 CLI lane runner，把批量工作、阅读类任务分配给廉价模型，把规划与困难决策留给更强模型。安装器检测已装 AI CLI（Claude Code、Codex、Grok、Ollama 等）生成任务委派方案与验收检查；`aunx route` 基于关键词分类给出确定性路由建议，`aunx cli-run` 以退出码与检查命令验证委派结果并支持配额后切换 lane。它位于请求层之上，可与 LiteLLM/OpenRouter 等代理组合。以 npm 包分发，另提供 Claude Code 插件与 Agensi 技能包。
+以 npm 包与 CLI（aunx）形式交付的安装器，向项目写入路由规则、8 个子代理、hooks 与 lane runner，使编码 agent 按任务类别（批量工作、阅读、审查、验证、规划、构建）把例行工作分配给更便宜的模型、规划类工作分配给更强的模型。运行在请求层之上，可与 LiteLLM、OpenRouter 等请求级代理组合使用。提供确定性路由建议、验收检查、配额后的 lane 回退与本地路由统计；安装时备份已有文件，健康检查默认不发提示。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 路由规则决策树区分规划/批量/阅读/审查等任务类型
-- lane runner 记录每次运行的模型与 effort，验收检查失败以 exit 24 退出
-- 配额耗尽后按 fallbacks.json 切换到另一计费池的 lane
-- 本地路由指标记录与汇总（aunx route-metrics）
+- 按任务类别的路由规则与确定性建议命令 aunx route
+- lane runner 记录每轮模型与 effort，配额后按 fallbacks.json 切换 lane
+- 验收检查命令失败时以退出码 24 标记失败并保留输出
+- 交互式安装器检测已有 AI 工具并合并 hooks，备份目录被 gitignore
 
 ## 适用场景
 
-- 让 AI 编码代理把例行工作交给廉价模型以控制成本
-- 多个 AI CLI 之间做任务委派与角色分配
-- 给委派任务附带验收检查并自动验证结果
+- 让编码 agent 把批量重复任务交给便宜模型以分层使用已订阅的 AI 工具
+- 多个 AI CLI 并存时按能力、计费与选择顺序分配规划/审查/验证角色
+- 为本地或私有数据任务指定本地运行时 lane
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `多智能体` `编码 Agent` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Model router for AI coding agents: routes routine work to cheaper models with routing rules, 8 subagents, hooks an
-> L68: An HTTP proxy or gateway such as LiteLLM, Portkey, OpenRouter or claude-code-router swaps the model per request und
-> L71: - **Pick model-orchestrator** for task delegation across your agents, model tiers and CLIs.
+> L28: The package sits **above the request layer**: your agent reads the rules and picks the lane. Request-level proxies 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8fefb2964334` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bc7895cd27b3` · [字段定义](../../DATASET.md)*

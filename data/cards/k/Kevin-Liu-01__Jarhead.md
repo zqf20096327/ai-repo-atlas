@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Kevin-Liu-01/Jarhead) · [官网](https://jarhead.kevinliu.studio) · 个人维护
 
-**语音优先的 Mac 助手：用语音让 AI 替你操作电脑**
+**语音指挥 AI 代理替你操作 Mac 的 macOS 助手**
 
-macOS 桌面语音助手：喊唤醒词、过 Touch ID 后用 GPT-Live-1 语音对话，由 Codex、Claude Code、Anthropic API、OpenAI 兼容 API 或本地模型（Ollama/LM Studio/llama.cpp）作为大脑，通过 Swift 编写的 71 个工具族操作屏幕、鼠标、键盘、浏览器与系统。支持并行线程、策略门控确认、离线反射命令、闹钟自动化与仅追加的操作台账；刘海区显示控制面板。要求 macOS 14+ Apple silicon，需 Xcode 16、Node 24 与 pnpm 10。
+macOS 14+ 上的语音助手：说出唤醒词"jarhead"并通过 Touch ID 验证后，语音引擎 GPT-Live-1 边听边说、可随时打断；实际工作交给可配置的"大脑"（Codex、Claude Code、OpenAI 兼容 API 或本地模型），由 Swift 辅助程序通过 71 个工具执行点击、键入等操作。提供策略门控（运行/确认/拒绝）、追加式操作账本、刘海屏 ASCII 角色显示、多线程并行任务与本地唤词识别。安装脚本会检查 Apple silicon、Xcode 16、Node 24 与 pnpm 10，但不代为安装这些依赖。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ macOS 桌面语音助手：喊唤醒词、过 Touch ID 后用 GPT-Live-1 语音�
 
 ## 能力要点
 
-- GPT-Live-1 全双工语音，唤醒词 + Touch ID/Apple Watch/密码解锁
-- 71 个工具操作 Mac，大脑可选 Codex/Claude Code/API/本地模型
-- 并行线程、策略门控确认与 1.5 秒人工操作优先权
-- 每步操作写入仅追加台账（~/.jarhead/ledger/<day>.jsonl）
+- GPT-Live-1 全双工语音，说话中途可打断
+- 大脑可切换：Codex/Claude Code/anthropic-api/OpenAI 兼容/Ollama 等本地模型
+- 71 个工具十个类别操作 Mac，AX-first 按控件标签点击
+- 每步操作写入只追加账本 ~/.jarhead/ledger
 
 ## 适用场景
 
-- 用语音指挥 Mac 完成点按、输入、浏览与自动化任务
-- 同时跑多条任务线程并分别追问/停止
-- 在 Console 中查看并接管本机的 Claude Code/Codex 会话
+- 双手离开键盘，用语音让 AI 替我操作 Mac 上的应用
+- 让本地模型或已有的 Codex/Claude Code 订阅驱动电脑操作
+- 同时开多个线程并行处理不同任务并随时查看进度
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10:  A voice-first Mac assistant that uses the computer for you.
+> L10:  A voice assistant that uses your Mac for you.
 > L57: - 🧠 **The brain is a setting.** `codex` (your ChatGPT login, a resident `codex app-server` thread; Jarhead finds th
 > L58: - 🖱️ **Uses the Mac.** 71 tools in ten families: computer (screen, mouse, keyboard) · desktop (apps, windows, contr
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `97ededa92cd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `49556fa873e8` · [字段定义](../../DATASET.md)*

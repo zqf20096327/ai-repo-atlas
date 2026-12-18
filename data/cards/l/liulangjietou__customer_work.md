@@ -2,9 +2,9 @@
 
 ⭐ 183 · Java · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/liulangjietou/customer_work) · 个人维护 · 中文 README
 
-**面向企业的 Java 智能客服与 Agent 运营平台**
+**基于 AgentScope Java 的企业级智能客服与 Agent 平台**
 
-基于 AgentScope Java 2.0.5 的 Java Agent 系统，把客服全流程落成可运行实现：接入校验、会话记忆、RAG、七域业务工具、退款人工审批、转人工工单、CSAT，以及模型发布门禁、评测（EvalOps）、FinOps、SLO 与多租户治理。提供两套产品面：用户侧 H5/HTTP/SSE/WebSocket 客服与运营控制台。既可作完整参考实现，也可仅引入 starter 把 Agent 基础设施嵌入已有 Spring Boot 应用。默认模型为阿里云百炼，需 API Key；部分能力默认关闭或依赖 MySQL/Redis/Nacos 等外部条件。
+将典型客服流程实现为可运行的 Java Agent 系统：覆盖接入与身份校验、会话恢复、RAG 与工具调用、退款人工审批、转人工工单、CSAT，以及模型发布、评测门禁、FinOps 与多租户治理。既可作为客服产品参考实现，也可通过 `customer-work-starter` 把 Agent 基础设施嵌入已有 Spring Boot 应用。技术基线为 JDK 17、Spring Boot 3.2.5、AgentScope Java 2.0.5，默认模型为阿里云百炼。README 明确标注各能力成熟度边界，默认启动不等于完成真实业务与生产集成。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 基于 AgentScope Java 的单一客服 ReActAgent 主链路与独立多 Agent 编排
-- 退款人工审批闭环与 7 态工单状态机（AI 自助↔人工坐席）
-- 配置发布带不可变版本、Eval gate、maker-checker、签名与冻结目标 ACK
-- 支持百炼、OpenAI、Anthropic、Gemini、Ollama 多模型路由与配额治理
+- 七域业务工具通过 `tool.backend.*` SPI 接入真实系统
+- 配置发布含 Eval gate、maker-checker、签名、冻结目标 ACK 与灰度
+- 退款申请人工决策闭环与 7 态工单状态机
+- 评测集管理、在线实验、SLO 评估与逐调用成本核算
 
 ## 适用场景
 
-- 搭建需要退款审批、转人工与工单闭环的智能客服系统
-- 把 Agent 基础设施（会话、记忆、RAG、工具 SPI）嵌入已有 Spring Boot 应用
-- 对模型/Agent 资产做发布门禁、评测与成本核算的运营治理
-- 构建带租户隔离与配额的多租户客服 SaaS
+- 搭建可运行的智能客服系统并对接工单与人工坐席
+- 把 Agent 基础设施嵌入已有 Spring Boot 应用
+- 需要评测门禁与成本核算的企业 Agent 运营
 
 ## 场景标签
 
-`模型网关` `模型评测` `RAG` `聊天机器人` · 领域:Agent 开发
+`聊天机器人` `RAG` `模型评测` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L47: customer-work 把典型客服流程落成一套可运行的 Java Agent 系统：从接入与身份校验、会话恢复、知识与工具调用，
-> L237: |模型与路由|🟡|百炼、OpenAI、Anthropic、Gemini、Ollama；重试、兜底、模型资产、连续失败/恢复阈值、冷却、人工 override、动态健康路由 overlay、不可变路由、主体 / 租户配额|没有“成
-> L253: - JDK 17；Maven 3.9 推荐。
+> L1: # customer-work · 基于 AgentScope Java 的企业级智能客服与 Agent 平台
+> L52: customer-work 把典型客服流程落成一套可运行的 Java Agent 系统：从接入与身份校验、会话恢复、知识与工具调用，
+> L58:  阿里云百炼，同时已接入 OpenAI、Anthropic、Gemini 与 Ollama 模型扩展。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9b894b979062` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `025d765bc156` · [字段定义](../../DATASET.md)*

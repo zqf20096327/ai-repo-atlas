@@ -2,9 +2,9 @@
 
 ⭐ 105 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/stabgan/openrouter-mcp-multimodal) · [官网](https://www.npmjs.com/package/@stabgan/openrouter-mcp-multimodal) · 个人维护
 
-**接入 OpenRouter 多模态 LLM API 的 MCP 服务器，21 个工具**
+**给 MCP 客户端接入 OpenRouter 多模态工具的服务器**
 
-Node.js/TypeScript 实现的 Model Context Protocol 服务器，通过 stdio 将 AI 编码代理（Cursor、Claude Desktop、VS Code、Windsurf、Cline、Kiro 等）接入 OpenRouter 统一 LLM API。提供 21 个 MCP 工具，覆盖 300+ 模型的文本聊天、图像分析/生成、音频转录/TTS/STT、视频分析与生成（Veo 3.1、Sora、Seedance 等）、37+ 嵌入模型、重排序与结构化决策。含路径沙箱、SSRF 防护与 3929 个自动化测试。运行需 Node.js 22+ 与 OpenRouter API key，视频/音频生成通常需付费积分。
+基于 Bun 的 MCP 服务器，通过 OpenRouter API 提供 19 个沙箱化工具，覆盖聊天、图像/音频/视频分析与生成、语音转文字、嵌入、重排与决策。启动约 17 ms，运行时零依赖，采用 stdio JSON-RPC 传输。面向使用 MCP 客户端（Claude Desktop、Cursor、VS Code、Windsurf）的用户。包含路径沙箱、SSRF 防护、密钥文件拒绝读取、会话消费预算等安全机制，发布物带 OIDC 信任发布与 cosign 签名。要求 Bun 1.4+ 与 OpenRouter API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Node.js/TypeScript 实现的 Model Context Protocol 服务器，通过 stdio 将
 
 ## 能力要点
 
-- 21 个 MCP 工具覆盖文本/视觉/音频/视频的分析与生成
-- 接入 OpenRouter 300+ 模型，支持 :nitro/:free 等路由后缀
-- 专用 TTS（Deepgram/ElevenLabs/OpenAI）与 STT（Whisper/Voxtral 等）通道
-- 路径沙箱、SSRF 防护、13 类结构化错误码
+- 19 个沙箱化工具：聊天、视觉、音频、视频、语音、嵌入、重排与决策
+- 约 17 ms 启动、零运行时依赖，Bun 打包（56 KB 入口 + 懒加载分块）
+- 路径沙箱、SSRF 防护、会话消费预算等安全机制
+- 支持 bunx/bun/uvx/pipx/Docker/源码多种安装方式
 
 ## 适用场景
 
-- 在 Cursor/Claude Desktop 等 MCP 客户端中直接调用 OpenRouter 的多模态模型
-- 代理内完成图像/音频/视频的分析与生成任务
-- RAG 场景中使用嵌入与文档重排序工具
+- 让 Claude Desktop 或 Cursor 等客户端调用 OpenRouter 上的 700+ 模型
+- 在 MCP 环境中进行图像/音频/视频分析与生成、语音转文字
+- 接入嵌入与重排工具构建检索流程
+- 需要限制 API 消费预算的付费调用场景
 
 ## 场景标签
 
-`图像生成` `语音合成` `视频生成` `语音识别` · 领域:内容生成
+`图像生成` `视频生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L32: **OpenRouter MCP Multimodal** is a production-grade Model Context Protocol (MCP) server — listed on the official MC
-> L74: MCP servers are distributed through several packaging models. **This server is implemented in Node.js/TypeScript**;
+> L5:  Lean MCP server on Bun for OpenRouter — 19 sandboxed tools for chat, vision, audio, video, speech, embeddings, rera
+> L23: Add it to an MCP client:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `608c844282cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `feeaa25a78c1` · [字段定义](../../DATASET.md)*

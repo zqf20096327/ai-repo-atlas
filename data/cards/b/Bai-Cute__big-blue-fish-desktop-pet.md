@@ -2,9 +2,9 @@
 
 ⭐ 436 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Bai-Cute/big-blue-fish-desktop-pet) · 个人维护 · 中文 README
 
-**内置 4B 本地模型的 Windows/Linux/macOS AI 桌宠陪伴软件**
+**Windows/Linux/macOS 本地大模型驱动的鲸鱼娘 AI 桌宠**
 
-以 DeepSeek 二创形象“蓝色大肥鱼”为角色的 AI 桌宠：读取前台窗口画面经 OCR（Windows 系统 OCR/Linux Tesseract/macOS Apple Vision）交给内置 Qwen3.5-4B GGUF 模型，由随包分发的 llama.cpp 在本机推理，通过文字气泡结合天气、科技新闻与当前应用内容输出陪伴话语。无对话历史与记忆，读屏内容不上传云端。另提供标准版经 ACP 协议连接 21 款 CLI Agent 长对话，无ACP版编译期移除相关功能；支持离电自动暂停推理、一键安装包与无模型模式。
+基于 .NET 的桌面宠物应用，形象为对 DeepSeek 二创的虚拟形象"蓝色大肥鱼"。内置 Qwen3.5-4B GGUF 模型，随包分发 llama.cpp 在本机推理；读取前台窗口画面经 OCR（Windows OCR/Tesseract/Apple Vision）识别后交由本地模型生成陪伴文字，并播报天气与 IT之家科技新闻。提供 106 段动画、六档说话间隔、离电自动暂停推理；标准版可通过 ACP 连接 21 款 CLI Agent 进行长对话与电脑操作。读屏内容不上传云端、无对话记忆；提供无 ACP 版消除 Agent 连接的隐私面。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 内置 Qwen3.5-4B Q4_K_M GGUF 模型，llama.cpp 本机推理，支持 GPU/CPU 自动切换
-- OCR 读屏识别当前应用内容并结合天气、IT之家新闻生成陪伴话语
-- 标准版经 ACP 连接 Claude Code、Codex CLI 等 21 款 CLI Agent
-- 106 段动画覆盖节日、季节、饭点场景；提供无ACP版与无模型模式
+- 内置 4B 本地模型（GGUF + llama.cpp，Vulkan/Metal），支持 GPU/CPU 自动切换
+- OCR 读屏理解当前应用内容，生成陪伴文字，不上传云端、不保留记忆
+- 通过 ACP 一键连接 21 款 CLI Agent（Claude Code、Codex CLI 等），支持长对话、截图与动作控制
+- 106 段动画、节日/季节/饭点事件、无模型模式与离电自动暂停推理
 
 ## 适用场景
 
-- 在桌面上养一只会读屏、聊天气和新闻的本地模型桌宠
-- 离线/本机环境下使用不上传云端的 AI 陪伴应用
-- 通过 ACP 让已安装的 CLI Agent 以桌宠口吻长对话陪伴
+- 在桌面上获得一个会说贴心话的本地 AI 桌宠陪伴
+- 离线/隐私敏感环境下让模型读取屏幕内容生成关心语句
+- 连接本机 CLI Agent 进行长对话或让 Agent 安排日常关心
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e331ef3024d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6320d3156fae` · [字段定义](../../DATASET.md)*

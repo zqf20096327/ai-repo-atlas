@@ -2,9 +2,9 @@
 
 ⭐ 75 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
 
-**DSH 插件质量检查的三层指南：教 agent 问对问题**
+**DSH 插件质量指南：三层问题清单与检查路由**
 
-面向 DSH（DeepSeek Harness）插件开发者的指南层包：以 ENTRY/FLOW/BOOST 三层问题清单解释插件质量要检查什么、为什么重要，并通过 agent 技能（SKILL.md）按需注入宿主上下文。自身不做认证、不打分、不排名，判定路由到 dsh-standards 工具执行；安装即向 skills 服务注册一条 effect，卸载即撤销。要求 Node 24+ 宿主环境，不调用模型、不发网络请求，权限仅 filesystem:read。
+DSH（DeepSeek Harness）插件的指南层包，向宿主注册一个按需加载的 agent 技能（SKILL.md + docs/），内容为 ENTRY/FLOW/BOOST 三层问题地图、宿主版本差异说明与证据规则。它自身不做判定、不打分、不排名，把实际检查路由到 dsh-standards、规则文本路由到 dsh-plugin-spec、构建脚手架路由到 dsh-primer。无构建步骤，无配置键，权限仅声明 filesystem:read，不调用模型。提供 npm/git/tarball 三种安装通道与五语文档。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- ENTRY/FLOW/BOOST 三层检查地图与证据规则（static≠runtime，not-run≠pass）
-- 以 SKILL.md 形式注册按需加载的 agent 技能，不占常驻上下文
-- 检查路由到 dsh-standards，规则文本归 dsh-plugin-spec
-- 无配置键、无构建步骤，index.js 即发布产物
+- ENTRY/FLOW/BOOST 三层问题地图与分工表
+- 证据规则：static≠runtime、not-run≠pass，PASS 需命令/产物/环境/日期
+- 向宿主注册按需加载技能，仅声明 filesystem:read 权限，不发网络请求
+- npm/git/tarball 三种安装通道，无构建步骤
 
 ## 适用场景
 
-- 开发 DSH 插件前对照三层清单自查要检查什么
-- 让 agent 用技能审查某个插件并输出 ENTRY 结论
-- 为插件质量报告区分已测证据与 not-run 状态
+- 开发 DSH 插件前按三层清单自查质量
+- 让 agent 按指南解释某插件的 ENTRY/FLOW 检查该怎么做
+- 查找插件检查器与规则文本应归属哪个工具
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: DSH 插件的指南层——解释要检查什么、为什么重要、判定归谁；自身不做认证、不打分、不排名，只把检查路由到 `dsh-standards`。
 > L33: `dsh-plugin-guide` 是 DSH 插件的**指南层**：它解释要检查什么、为什么重要，以及判定应该由哪个工具负责。安装后它向宿主注册一个按需加载的 agent 技能，技能正文就是 `SKILL.md`，其中的相对引
-> L216: |模型|不调用模型：技能文本由宿主注入上下文，无额外模型能力要求|
+> L99: - **按需技能** —— `index.js` 读取 `SKILL.md`、剥掉 YAML frontmatter，以 `source: bundled` 与目录型 `resourceBase` 注册；技能只在被问到时进场，不占
+> L219: |模型|不调用模型：技能文本由宿主注入上下文，无额外模型能力要求|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3168cadf0dea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `12b6298c1b4f` · [字段定义](../../DATASET.md)*

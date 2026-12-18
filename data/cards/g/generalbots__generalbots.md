@@ -2,9 +2,9 @@
 
 ⭐ 105 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护
 
-**自托管多智能体平台：80 个应用编排 LLM 业务工作流**
+**企业自托管多 agent 平台：编排 LLM 驱动 80 个办公应用**
 
-用 Rust 构建的自托管多智能体平台，包含 80 个套件应用与 113 个后端 crate，覆盖 Chat、CRM、Mail、Drive、Calendar、Meetings 与 Advanced RAG。核心是编排层：通过 BASIC (Rhai) 对话定义 bot 行为，botserver 按 channel_entry→start.bas→RAG→tool_exec 管线处理消息；AI Engine 层做多模型路由、故障转移、token 计数与成本跟踪。支持完全离线/气隙部署，依赖 PostgreSQL，通过 Caddy 路由 botui（3000/4000/5000 端口）与 botserver（8080 端口）。
+以 Rust 构建的自托管多 agent 平台，包含 80 个套件应用（Chat、CRM、Mail、Drive、Calendar、Meetings、Documents、Advanced RAG）与 113 个后端 crate，支持完全离线/气隙部署。核心机制：botserver 通过 BASIC (Rhai) 对话脚本定义 bot 行为，消息流水线依次经过 consent gate、知识库/RAG 检索、工具执行；AI 层在多个 LLM 提供方与本地 llama.cpp 之间路由，带自动故障转移、token 计数与成本追踪。开发运行需 Rust 工具链与 Git，桌面安装包覆盖 Linux/Windows/macOS。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 80 个自托管应用与 113 个后端 crate 组成单一平台
-- BASIC 对话定义 bot 行为，低代码供领域专家参与
-- Agentic RAG、Graph RAG、持久记忆与多模态检索
-- 支持完全离线/气隙部署，数据不出本地网络
+- 80 个自包含应用可单独部署或作为整体平台运行
+- BASIC 对话脚本定义 bot 行为，面向领域专家的低代码方式
+- Agentic RAG、Graph RAG、持久记忆与多模态检索（PDF/Word/Excel/网页）
+- 多 bot 编排、自动故障转移、token 计数与成本追踪
 
 ## 适用场景
 
-- 在自己基础设施上自托管整套企业 AI 应用
-- 一个仪表盘编排多个不同人格与知识库的 bot
-- 对 PDF/Word/Excel 建立带引用答案的企业知识检索
-- 通过 WhatsApp/Teams/Telegram 接入机器人渠道
+- 在企业自有基础设施上自托管一整套 AI 办公应用
+- 让多个不同人设与知识库的 bot 在一个看板下协同编排
+- 对 PDF/Word/Excel 文档库做带引用的语义问答
+- 通过 WhatsApp、Teams、Telegram 等渠道触达 bot
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `聊天机器人` `RAG` · 领域:Agent 开发
+`多智能体` `聊天机器人` `RAG` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Multi-agent AI platform for autonomous agents, agentic AI orchestration and LLM workflow automation.**
 > L48: Most "AI agent" tooling stops at a chat window. General Bots is the platform underneath it: an orchestration layer 
-> L111: The full picture, top to bottom. **Clients and channels** reach **Caddy**, which routes to **botui** (three ports,
+> L53: - **Model-agnostic.** DeepSeek, Qwen, GLM, Kimi, MiniMax, Yi, Step, Doubao, OpenAI, Anthropic — or any OpenAI-compa
+> L75: ||**AI Engine** Core Platform|LLM provider orchestration across DeepSeek, Qwen, GLM, Kimi, MiniMax, Yi or any OpenA
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `38d1223e3332` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f5397a7a9acb` · [字段定义](../../DATASET.md)*

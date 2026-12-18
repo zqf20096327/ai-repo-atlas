@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) · 个人维护
 
-**医学影像 Agent 研究论文与基准的策展清单**
+**医学影像智能体论文、基准与工具的策展清单**
 
-一个 awesome 型聚合清单，收录医学影像领域的 agent 研究资源：放射、病理、超声、手术成像、分割与医学 VLM 等方向的论文、基准、数据集、工具与开源系统。内容按四轴分类学组织（应用与输入、临床任务、agent 机制、评估与资源），提供可按领域/年份/模态/任务过滤的论文目录、20 篇研究的对比证据台账与研究简报。覆盖 CT、MRI、胸片、超声、病理、内镜、眼科、PET 等模态，关注工具调用、RAG、多智能体协作、安全与评估。面向研究人员，非可运行软件。
+面向医学影像智能体（medical imaging agents）方向的 awesome 清单，收录放射、病理、超声、手术影像、分割与医学视觉语言模型智能体的论文、基准、数据集与开源系统。按四轴分类法组织条目：应用与输入、临床任务、智能体机制、评估与资源；提供可按领域/年份/模态/任务过滤的可检索论文目录、20 篇工作的对比与证据台账（含机制、训练、评估控制与代码可得性核查）及研究简报。定位为研究资源导航，非可运行软件。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 四轴独立分类学组织条目：应用输入、临床任务、agent 机制、评估资源
-- 提供可搜索论文目录，按领域、年份、模态、任务、主题过滤
-- 收录 MedRAX、MedSAM-Agent、MMedAgent、AgentClinic 等系统与基准条目
-- 附 20 篇对比研究及证据台账（机制、训练、评估、代码可用性）
+- 四轴独立分类：应用输入、临床任务、智能体机制、评估资源
+- 可检索论文目录，支持按领域、年份、模态、任务、主题过滤
+- 20 篇工作的对比与证据台账，含代码可得性核查
+- 覆盖放射、病理、超声、内镜、眼科及 CT/MRI/X 光/PET 等模态
 
 ## 适用场景
 
-- 为医学影像 agent 研究快速定位相关论文与基准
-- 按影像模态（如病理、超声）浏览已有 agent 系统
-- 查找医学 agent 评估、安全与可靠性方向的文献
+- 查找医学影像智能体方向的研究论文与开源实现
+- 为医学 AI 研究选题做文献梳理与对比分析
+- 寻找医学智能体的基准与数据集做评估
+- 了解智能体工具调用、多智能体协作等机制在医学影像中的应用
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5: This repository curates research papers, agent benchmarks, and open-source systems for medical imaging agents. It fo
 > L9: Browse the searchable paper catalog to filter by domain, year, modality, task, and theme.
-> L17: Classify each work along four independent axes: **where it is used**, **what it does**, **how the agent operates**,
+> L11: For research planning, start with the 20-work comparison and evidence ledger: agent mechanisms, training, evaluatio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9bd6d7af1fc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `63c493a09b8f` · [字段定义](../../DATASET.md)*

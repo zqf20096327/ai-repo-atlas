@@ -2,9 +2,9 @@
 
 ⭐ 297 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/desktop-commander/remote-desktop-commander) · [官网](https://mcp.desktopcommander.app) · 组织维护
 
-**把 AI 客户端远程接入本机文件与终端的托管 MCP 服务**
+**把本机文件与终端通过远程 MCP 中继给 claude.ai、ChatGPT 等 AI 应用**
 
-Desktop Commander 的官方远程 MCP 服务器：通过 OAuth 2.0（含设备配对流）将 claude.ai、ChatGPT、Cursor 等 AI 客户端接到用户自己的电脑，提供与本地版相同的文件读写、搜索、终端进程控制等约 40 个工具。被控机器运行 npx 启动的 device agent 即可达，agent 停止即断开。仓库本身只含文档、清单与 issue 跟踪，托管服务实现不开源；MIT 许可仅覆盖文档与资产。
+Desktop Commander 的官方托管远程 MCP 服务器（Streamable HTTP + OAuth 2.0），将支持远程 MCP 连接器的 AI 应用连接到用户自己的机器，提供与本地版相同的文件与 shell 访问。被控机器需以 npx 启动设备 agent 并通过设备授权流配对，agent 停止即访问终止；服务端实现不开源，本仓库仅承载清单、文档与 issue 跟踪。工具以用户账户权限执行，支持 macOS/Windows/Linux，需 Node.js 22.12+。当前处于 beta。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Desktop Commander 的官方远程 MCP 服务器：通过 OAuth 2.0（含设备�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OAuth 2.0 + PKCE 与设备配对流连接 AI 客户端
-- 约 40 个工具覆盖文件读写/搜索/终端进程/设备管理
-- 一台机器可配对多设备并在对话中按名称寻址
-- 提供 Cursor/VS Code/Gemini CLI 等多种客户端接入配置
+- 提供文件读写、搜索、终端与进程管理等多类工具（约 30 个）
+- OAuth 2.0 with PKCE 与设备授权流配对，可从仪表板撤销设备
+- 支持多台配对机器按名称在对话中寻址
+- 提供 claude.ai、ChatGPT、Cursor、VS Code、Gemini CLI、Antigravity 等客户端接入方式
 
 ## 适用场景
 
-- 外出时让 AI 助手操作家里或公司的电脑
-- 用自然语言在本机上创建脚本、跑进程、整理文件
-- 在一场对话中同时管理多台已配对的机器
+- 在外出时让 AI 助手操作家中或办公室电脑的文件与终端
+- 在对话中让 AI 直接创建脚本并运行
+- 让 AI 探索与编辑磁盘上的代码库和 Word/Excel/PDF 文档
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Desktop Commander 的官方远程 MCP 服务器：通过 OAuth 2.0（含设备�
 
 > L7: Reach your computer's filesystem and terminal from any AI app that supports remote MCP connectors. Remote Desktop Co
 > L9: - **Server endpoint:** `https://mcp.desktopcommander.app/mcp` (Streamable HTTP, OAuth 2.0)
-> L16: > This repository hosts the public manifests, documentation and issue tracker for the hosted service. The service i
+> L153: - **License:** MIT for the docs, manifests and assets in this repository. The hosted service is proprietary and it
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c0b319d10d77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4a83d8ece8b7` · [字段定义](../../DATASET.md)*

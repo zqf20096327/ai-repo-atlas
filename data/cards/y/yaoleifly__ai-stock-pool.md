@@ -2,9 +2,9 @@
 
 ⭐ 114 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://monk.party/invest/pool/) · 个人维护 · 中文 README
 
-**AI 产业链美股/A股股票池研究工作台：图谱、发现与政策压力**
+**面向投资研究者的 AI 产业链股票池工作台（美股/A股映射）**
 
-面向投资研究的美股/A股产业链信息组织工具：提供关系图谱、特征矩阵、股票列表、主动发现（官方信号/新闻/arXiv 论文联合评分）与政策压力指数（六项指标加权）。发现引擎只生成 observe/already_in_pool/reject 等研究建议，不自动改写正式股票池，需人工核实。前端无框架依赖、直读静态 CSV/JSON 与同域 API，支持 Vercel 与 Cloudflare Workers 一键部署（无需 API Key，可选配置 DeepSeek 用于移动端分析接口）。README 明确声明非自动交易系统、不构成投资建议。
+面向投资研究的美股与 A 股产业链工作台，整合关系图谱、特征矩阵、主动发现、政策压力与机构拥挤度等模块。数据来自 stock-pool.csv、官方信号、新闻与 arXiv 论文，经 Python 发现引擎生成候选评分与日报，候选须人工核实后才入池。前端无 React/数据库依赖，读取静态 CSV/JSON 与同域 API；支持 Vercel 与 Cloudflare Workers 两条部署路径，行情来自 Yahoo Finance 或腾讯财经。README 明确其非自动交易系统、不构成投资建议。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 官方信号/新闻/arXiv/行情位置联合评分的主动发现引擎
-- 六项指标加权的政策压力指数与机构拥挤度反向风险提示
-- Vercel 与 Cloudflare Workers 双部署路径，均无需 API Key
-- 数据文件与评分来源透明，正式入池须人工核实
+- 关系图谱覆盖上游/中游/下游布局与美股/A股映射
+- 主动发现联合官方信号、新闻、arXiv 论文与行情位置评分
+- 政策压力指数由六项宏观指标加权计算
+- 支持 Vercel 与 Cloudflare Workers 一键部署，无需 API Key
 
 ## 适用场景
 
-- 梳理 AI 产业链上中下游布局与美股/A股映射关系
-- 跟踪 arXiv 论文与新闻信号形成的研究候选队列
-- 查看政策压力、机构预期修正与财报反应时间线
+- 整理和审计 AI 产业链的美股与 A 股标的映射
+- 追踪 arXiv 论文与新闻对研究优先级的推动
+- 评估政策压力与机构拥挤度对持仓标的的影响
 
 ## 场景标签
 
-`金融量化` `知识图谱` · 领域:知识与检索
+`金融量化` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: 面向投资研究的美股 / A 股产业链工作台：关系图谱、主动发现、arXiv 信号、行情位置与政策压力。
-> L36: |主动发现|官方信号、新闻、arXiv、股票池与行情位置联合评分|4 份 discovery CSV + 日报|
-> L43: - arXiv 上与 AI 推理、存储、网络、机器人、先进封装等相关的论文；
+> L15: > 这是研究与信息组织工具，不是自动交易系统。股票池映射、候选评分和政策压力均不构成投资建议。
 > L105: - `/api/mobile/analyze` 需要通过 `npx wrangler secret put DEEPSEEK_API_KEY` 配置密钥；未配置时返回明确的 503 状态。可选 `DEEPSEEK_MODEL`，
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `f17b42800c5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `cc76b91924dc` · [字段定义](../../DATASET.md)*

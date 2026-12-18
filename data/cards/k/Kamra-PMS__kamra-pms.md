@@ -2,9 +2,9 @@
 
 ⭐ 140 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Kamra-PMS/kamra-pms) · [官网](https://kamrapms.com) · 组织维护
 
-**开源酒店 PMS：前台/账务/POS 全流程，支持 AI 经 MCP 操作前台**
+**面向酒店/度假村/别墅的开源免费 PMS，内置 AI 助手与 MCP 接入**
 
-基于 Frappe 框架的免费开源酒店物业管理系统（Apache-2.0），覆盖前台入住、房态图、客账与税费、夜审、客房清洁、餐厅 POS、宴会、营收报表、自有预订页与渠道管理适配器（Channex/STAAH/AioSell），并内置多国税务合规模块。AI 机制：内置 Kamra Agent 助手与 178 个 MCP 工具，Claude、ChatGPT 等 MCP 客户端可与员工同权限执行前台操作，所有调用走同一受治理函数并记录 Activity Log。安装支持 Frappe Cloud、Docker 或 Bench。
+基于 Frappe 构建的酒店物业管理系统（PMS），Apache-2.0 开源，无许可费与按房间计费。功能覆盖前台入住退房、房态板、客房清洁、账单与税务、餐厅 POS、宴会管理、预订引擎与渠道管理适配器，并提供按国家的税务合规模块。AI 部分：内置 Kamra Agent 助手，支持自带 key 接入多家模型提供商；通过 178 个 MCP 工具让 Claude 或 ChatGPT 以员工相同权限操作前台，所有调用走统一受治理的写路径并记录审计日志。安装支持 Frappe Cloud、Docker 和 Bench。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 178 个 MCP 工具供 Claude/ChatGPT 等 MCP 客户端按员工权限操作前台
-- 560+ REST 端点；预订引擎、渠道管理适配器与多国税务包内置
-- AI 报价/税费由 Kamra 定价代码计算，速率护栏拒绝越界数值
-- 每个 PR 运行 Semgrep 安全规则与酒店流程测试套件
+- 前台/房态/清洁/账单/POS/宴会/预订引擎全模块开源免费
+- 178 个 MCP 工具，Claude/ChatGPT 可按员工权限操作前台
+- 自带 key 接入 OpenAI、Gemini、Groq、OpenRouter、Ollama 等
+- 多国税务合规模块（印度 GST、沙特 ZATCA 等）
 
 ## 适用场景
 
-- 酒店/度假村/别墅替换按房收费的商业 PMS 并自持数据
-- 通过 Claude 或 ChatGPT 代为办理入住、收款等前台操作
-- 从 eZee、Cloudbeds 等 PMS 以 CSV 预设导入预订并保留渠道管理器
-- 印度/中东/中国等多国税务合规场景按国家包配置
+- 独立酒店替换商业 PMS 并自持数据
+- 通过 Claude/ChatGPT 对话方式办理入住、收款、开账单
+- 自有渠道管理器对接 Booking.com、Expedia、Airbnb
 
 ## 场景标签
 
@@ -38,8 +37,7 @@
 
 ## 证据(README 行号)
 
-> L32: Kamra is that PMS. It is open source under Apache-2.0, so every feature is in the free app: no editions, no locked 
-> L97: **AI and MCP**
+> L6:  A complete property management system for hotels, resorts, villas and short-term rentals.
 > L109: - **Kamra Agent** is built in and on by default. Bring your own key from OpenAI, Gemini, Groq, OpenRouter, Ollama,
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1637da83b6d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cacc90972e87` · [字段定义](../../DATASET.md)*

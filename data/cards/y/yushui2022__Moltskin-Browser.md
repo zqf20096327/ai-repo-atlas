@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
 
-**面向多账号与 AI Agent 的开源反检测指纹浏览器**
+**面向多账号管理与 AI Agent 的开源反指纹浏览器**
 
-基于 10 个正交 C++ 补丁的 Chromium 159 构建：每个 profile 提供独立的硬件/Canvas/WebGL/WebRTC 指纹、独立 Cookie 与独立代理，字体与硬件池按市场份额加权采样。既可作为桌面多账号浏览器（macOS/Windows/Linux 安装包），也可通过 PyPI 包作为隔离的隐身 Chromium 后端，经 MCP（63 个工具）、CLI 或 3 行 CDP 接入 Claude Code、Codex、Cursor、Playwright、browser-use。发布动作默认人工审批，无内置验证码绕过，无云端遥测，未做独立第三方安全审计。
+基于对 Chromium 159 打 10 个 C++ 补丁构建的反检测指纹浏览器：每个配置文件有独立硬件/Canvas/WebGL/WebRTC 指纹、独立 cookies 与独立代理，可作为桌面多账号浏览器，也可经 MCP（63 工具）与 CDP 作为 Claude Code、Codex、Cursor、Playwright、browser-use 的隐身 Chromium 后端。支持批量导入（Excel/CSV/JSON/AdsPower/BitBrowser）、每配置文件加密凭据存储与代理。MIT 许可，提供 macOS/Windows/Linux 桌面安装包与源码安装；PyPI 独立包当前暂停在 1.0.4。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 10 个 C++ 补丁的 Chromium 159 内核（BrowserScan/CreepJS/rebrowser-bot-detector 探测指标在 README 中给出）
-- 11,474 条 macOS/Windows 硬件指纹池，不放回采样
-- 63 工具零 Runtime.enable 的 MCP 及 moltskin-browser CLI，支持 Playwright/browser-use/Stagehand 经 CDP 接入
-- 支持从 Excel/CSV/JSON/AdsPower/BitBrowser 批量导入，external_id 幂等重试
+- 10 个 C++ 补丁修改 Chromium 159 内核实现指纹管理
+- 内置 63 工具 MCP 服务器与 moltskin-browser CLI，支持 CDP 接入 Playwright/browser-use
+- 每配置文件独立指纹、cookies、代理与加密凭据存储
+- 批量导入含 AdsPower/BitBrowser 迁移与 external_id 幂等重试
 
 ## 适用场景
 
-- 多区域品牌/店铺账号的隔离管理
-- 给 Claude Code/Codex/Cursor 等编码 Agent 提供带独立指纹与代理的浏览器后端
-- 本地化 QA 与隐私隔离浏览
-- 批量迁移既有指纹浏览器中的 profile
+- 多账号隔离管理，每配置文件独立指纹与代理
+- 让 Claude Code/Codex/Cursor 经 MCP 使用配置文件隔离的隐身浏览器
+- 用 Playwright 或 browser-use 通过 CDP 接入本地隐身 Chromium
+- 从 AdsPower/BitBrowser 批量迁移配置文件数据
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L26: **Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium 
-> L52: > **Project Stage, Intended Use & Built-In Safeguards (`Beta`)**: Moltskin is designed for **authorized multi-regio
+> L25: **Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium 
+> L75: - **Claude Code / Codex / Cursor via MCP** *(isolated cookies, per-profile proxy & zero-`Runtime.enable` page contr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b597082285fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fdb4db72c1a1` · [字段定义](../../DATASET.md)*

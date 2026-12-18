@@ -1,10 +1,10 @@
 # SubmitGame/awesome-ai-game-dev-tools
 
-⭐ 104 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
+⭐ 104 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 组织维护
 
-**游戏开发与逆向混编 AI 工具清单（142 个活跃条目）**
+**面向游戏开发者的开源 AI 工具清单（141 个活跃条目）**
 
-面向游戏开发者的 AI 工具聚合清单，收录 142 个活跃开源仓库（要求 100+ stars 且近一年有提交），覆盖反编译与逆向、agent 驱动的游戏 mod、跨游戏混编、AI 资产生成，以及接入 Unity/Godot/Unreal/Blender 的编码 agent 与 MCP 服务器。条目含 star 数与最近提交日期，数据存于 data/tools.json，经 GitHub API 每日刷新，并提供网站按标签筛选浏览。
+一个 awesome 类聚合清单，收录面向游戏制作、反编译、重制与混搭的开源 AI 工具仓库。收录标准为 100+ star 且一年内有提交，star 数来自 GitHub API 并每日刷新。内容按反编译与混搭（含教程视频、AI 逆向工程、decomp/recomp、agent 改模、AI 资产生成）与 Agents & MCP 服务器两大板块组织，共列 141 个活跃工具与 60 个不活跃工具，数据存于 data/tools.json，并提供带标签筛选的网站浏览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 142 个活跃工具条目，60 个非活跃条目，每日经 GitHub API 刷新 star 数据
-- 覆盖反编译/逆向、agent mod、混编、AI 资产替换、agent 与 MCP 服务器等类别
-- 附带人工挑选的教程视频与指南，含播放量与日期数据
-- 数据存于 data/tools.json，提供网站标签筛选浏览
+- 141 个活跃工具，收录标准为 100+ star 且一年内有提交
+- 数据来自 GitHub API，每日刷新，存于 data/tools.json
+- 覆盖 AI 逆向工程、agent 改模、游戏混搭与 AI 资产生成
+- 提供带标签筛选的网站入口浏览条目
 
 ## 适用场景
 
-- 为游戏项目挑选接入 Unity/Godot/Unreal 的 MCP 服务器或编码 agent
-- 查找对已拥有游戏做反编译、逆向和 mod 的 AI 工具与教程
-- 寻找游戏资产超分与重制工具
+- 查找用于游戏反编译或重制的开源 AI 工具
+- 寻找接入 Unity/Godot/Unreal 的 MCP 服务器
+- 浏览用 AI agent 将两个游戏混搭的教程与案例
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: Awesome AI Game Dev Tools
-> L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L7: **142 active tools** · 60 inactive · updated 2026-12-15 · browse with tag filters on the **website** · data in `data
+> L7: **141 active tools** · 60 inactive · updated 2026-12-17 · browse with tag filters on the **website** · data in `data
+> L132: ## 2. Agents & MCP servers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `169ed582b9fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c18b153b8046` · [字段定义](../../DATASET.md)*

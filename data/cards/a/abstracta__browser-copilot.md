@@ -2,9 +2,9 @@
 
 ⭐ 148 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/abstracta/browser-copilot) · 组织维护
 
-**浏览器扩展+框架：为任意网页应用构建和使用 AI 助手**
+**浏览器扩展+框架：为任意 Web 应用使用和构建 AI 助手**
 
-一个浏览器扩展与配套框架：用户可从 releases 下载安装扩展，配置 copilot（AI 助手）的 base URL 后在聊天侧边栏使用；copilot 可按网页应用自动激活、提取页面内容做摘要/问答、生成内容、填写表单、调用服务 API。开发者可基于 agent-mock/agent-simple/agent-extended 示例编写自己的 copilot，含 manifest.json 端点规范、Keycloak 认证选项与 file: 链接支持。扩展部分面向消费者使用，agent 部分面向开发者构建。
+一个浏览器扩展与配套框架，用户可在任意 Web 应用中接入已有或自建的 AI 助手（copilot）。扩展按 Web 应用自动激活对应 copilot，支持从当前页面提取信息并生成摘要、回答页面内容相关问题、按用户请求生成文本或填充表单字段，并可通过 service API 获取额外信息。助手以 base URL（manifest.json 所在位置）方式配置，项目自带 agent-mock/agent-simple/agent-extended 示例实现，agent 端可经 docker-compose 或 devbox 运行；扩展安装需从 releases 下载 zip 并在开发者模式下加载。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- copilot 按 web 应用自动激活（如 Mail 应用加载时启用 Mail Copilot）
-- 提取页面内容做摘要/问答、生成邮件正文、填写表单、调用任意服务 API
-- chat 中 '/' 快速调用保存的 prompts
-- copilot 可返回 file: 链接打开本地/网络共享文档（含安全限制策略）
+- 按 Web 应用自动激活对应 copilot（如邮件应用激活 Mail Copilot）
+- 提取当前页面内容做摘要/问答，生成文本或填充表单
+- 以 base URL 配置 copilot，附 agent-mock/simple/extended 三套示例实现
+- 聊天中可用 file: URL 链接打开本地或网络共享文档，带安全限制
 
 ## 适用场景
 
-- 在邮件等网页应用中直接让 AI 助手总结邮件、回答邮件内容问题
-- 让 copilot 自动为 web 表单生成并填入测试数据
-- 开发者基于示例 agent 为自己的 web 应用构建专属 AI 助手
+- 在邮件 Web 应用中对当前邮件做摘要与问答
+- 让 copilot 按请求生成邮件正文或填充表单测试数据
+- 开发自己的 Web 应用 AI 助手并挂到该扩展上使用
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `浏览器自动化` · 领域:Agent 开发
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Browser Copilot is a browser extension that allows you to use existing or custom-built AI assistants to help you in 
 > L9: The goal is to provide a versatile UI and simple framework to implement and use an ever-increasing set of copilots (
-> L56: To develop a new agent, you can refer to the agent-mock, agent-simple or agent-extended folders. The later is the m
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `687359a65311` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e6a1a8cc83df` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # nodetool-ai/nodetool
 
-⭐ 716 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护
+⭐ 716 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护 · 中文 README
 
-**面向创作者的开源 AI 工作室：分镜、生成并剪辑视频**
+**面向创作者的开源 AI 创作工作室：从一句话生成影片并可在节点工作流中重做每个镜头**
 
-NodeTool 是一个开源创意工作室，覆盖从一句话生成短片到节点工作流的完整流程：agent 生成剧本大纲、角色设计与分镜静帧，经用户批准后生成视频片段并在时间线上剪辑。七个编辑器（分镜、剧本、时间线、草图、3D、游戏、节点图）共享一个项目；agent 通过 MCP 暴露工具，可由 Claude Desktop/Claude Code/Codex 驱动。模型通过自有 API key 按原价调用，或用 Ollama/MLX/GGUF 本地运行；macOS/Windows/Linux 提供安装包，另有 Docker 自托管与 alpha 版 Cloud。
+NodeTool 是桌面端（macOS/Windows/Linux）的开源创意工作室，围绕影片制作流程组织：从一句话生成节拍表、角色实体、分镜静帧，到时间线上剪辑成片；每个镜头可单独重生成，其余剪辑保持不变。底层是带类型端口的节点图工作流，覆盖图像、视频、音频、文本多模态。内置 Agent 可通过自然语言操作七个编辑器、构建并校验工作流，工具集通过 MCP 暴露给外部 Agent。模型运行方式：用 ChatGPT/Claude/Gemini 订阅登录、自备 provider key 按原价付费，或在本机运行开放权重模型。另有 alpha 阶段的 NodeTool Cloud。许可为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ NodeTool 是一个开源创意工作室，覆盖从一句话生成短片到节�
 
 ## 能力要点
 
-- 一句话生成剧本、分镜静帧与成片，逐镜头单独重做
-- 节点图工作流：类型化端口、实时预览、支持导入 ComfyUI 工作流
-- MCP 工具带可被 Claude Desktop、Claude Code、Codex 驱动
-- 支持自有 provider key 按原价付费，或 Ollama/MLX/GGUF 本地运行模型
+- 一句话生成完整短片：脚本、分镜、片段生成与时间线剪辑
+- 七个共享项目的编辑器：分镜、脚本、时间线、草图、3D、游戏、节点图
+- Agent 以工具形式操作编辑器，工具集经 MCP 暴露给 Claude Desktop/Claude Code/Codex
+- 本地运行开放权重模型（Ollama、MLX、GGUF），或用自有 key 按列表价调用 provider
 
 ## 适用场景
 
-- 从一句话生成带分镜与配音的短片或广告
-- 把跑通的工作流保存下来批量生成变体
-- 用自有 API key 或本地硬件替代托管平台的积分计费
-- 通过 MCP 让外部 agent 操作工作室工具
+- 从一句话脚本生成分镜并剪出短片
+- 把可复用的工作流保存下来批量生成广告变体
+- 用自有 API key 或本地模型控制生成成本
+- 通过 MCP 让外部 Agent 驱动工作室操作
 
 ## 场景标签
 
-`工作流自动化` `图像生成` `视频生成` `图像视频处理` · 领域:效率与自动化
+`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L13: **The open-source AI studio you actually control.** Storyboard, generate, and
 > L257: |**Every major provider**|OpenAI, Anthropic, Gemini, FAL, KIE, Replicate, ElevenLabs, HuggingFace, plus generated 
+> L262: |**Custom nodes**|Extend in TypeScript or Python.|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `de4ca30d44d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `39165122b41a` · [字段定义](../../DATASET.md)*

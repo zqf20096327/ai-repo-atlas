@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mazulo/leis-mcp) · [官网](https://citalei.app) · 个人维护
 
-**供 AI 助手检索引用巴西法律的 MCP 服务器（120 万条法规）**
+**给 AI 助手接入 120 万条巴西法规原文检索的 MCP 服务器**
 
-面向 Claude Code、Claude Desktop、Cursor、Codex 等任意 MCP 客户端的服务器，接入公开法规库 ctresb/leis，覆盖 120 万条联邦/州/市法规（CF、CLT、CDC、LGPD 等）。提供 buscar_norma、ler_artigo、buscar_texto、listar_normas 四个工具，返回条款原文、官方来源链接、生效状态与废止警示；不判断法律适用，仅转述来源信息。本地 SQLite 索引约 100 MB 每周更新，缓存内容可离线运行。安装途径为 uvx/PyPI、Claude Desktop 扩展包、源码与 Docker。
+一个 MCP 服务器，把公共仓库 ctresb/leis 中的 120 万条巴西法律法规接入 Claude Code、Claude Desktop、Cursor、VS Code、Codex 等任意 MCP 客户端。提供按条款号/别名查法条、读取条文原文、全文搜索、分层浏览四类工具；每条响应附带官方来源链接、生效状态、文本版本与废止/否决提示。本地 SQLite 索引约 100 MB，每周更新，缓存内容可离线使用。文本由官方来源自动转换，README 提示可能含 OCR 错误，不替代官方公报。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 返回条款原文并附带官方来源链接与废止/生效警示
-- 索引 SQLite 约 100 MB，每周构建，缓存内容离线可用
-- 支持 40 余个法规别名（CLT、CDC、LGPD、lei do inquilinato 等）
-- 支持 stdio 与 HTTP 两种传输，兼容 Claude Code/Cursor/VS Code/Codex/Gemini CLI 等客户端
+- 四类 MCP 工具：查法规、读条文、条文内/全库搜索、分层浏览
+- 响应附带官方来源链接、生效状态、文本版本与废止/否决自动提示
+- 40 余个法规别名（CLT、CDC、LGPD 等）与本地 SQLite 索引，缓存可离线
+- 提供 Claude Desktop 扩展包（.mcpb）、Docker 与 HTTP 传输部署方式
 
 ## 适用场景
 
-- 在 Claude 等 AI 助手中查询并引用巴西法规条款原文
-- 法务或律师借助 AI 助手核对法规的现行文本与修订记录
-- 在本地离线环境检索已缓存的法规内容
+- 在 Claude 中直接引用某法律条文的原文与出处
+- 起草或审查文书时核对法条是否已被废止或修改
+- 按关键词在 CLT、CDC 等法规中定位相关条款
 
 ## 场景标签
 
- · 领域:法律科技/法律信息检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L20: **leis-mcp** é um servidor MCP que dá ao Claude Code, ao Claude Desktop, ao Cursor, ao VS Code, ao Codex e a qualqu
-> L129: Funciona em qualquer cliente MCP. Todos rodam o mesmo comando, `uvx leis-mcp serve`, depois de um `uvx leis-mcp in
+> L132: Funciona em qualquer cliente MCP. Todos rodam o mesmo comando, `uvx leis-mcp serve`, depois de um `uvx leis-mcp in
+> L264:     server --> index[("Índice SQLite<br>1,2 M normas")]
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d0653243c850` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5c1345e38ec0` · [字段定义](../../DATASET.md)*

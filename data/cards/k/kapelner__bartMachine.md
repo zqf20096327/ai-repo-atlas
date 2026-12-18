@@ -2,9 +2,9 @@
 
 ⭐ 69 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 组织维护
 
-**R 语言的 BART 贝叶斯加性回归树库，用于回归/分类与变量选择**
+**R 语言 BART 库：贝叶斯加性回归树做回归、分类与变量选择**
 
-Chipman 等人 2010 年 BART 算法的 R-Java 实现，提供回归、分类、不确定性量化与变量选择功能。依赖 Java JDK（≥1.4 版本需 Java 21）与 rJava，通过 CRAN/R-universe 安装或从源码用 Apache Ant 编译。v1.4.2 起通过 TornadoVM 将预测内核分发到 CUDA/Metal/OpenCL 等设备实现 GPU 加速，测试记录数 ≥1,000 时回归预测类操作走 GPU 路径，否则回退 CPU。加载包前必须设置 JVM 内存与 Vector API 参数，否则报错。
+实现 Chipman 等人 2010 年 BART 算法的 R 包，当前版本（1.4.5）以 Java 为引擎（v2.0.0 计划切换为 C++ 引擎并移除 Java 依赖），支持回归、分类、不确定性量化、变量选择与 k 折交叉验证。面向做监督统计学习的 R 用户。安装需先配好 JDK 与 rJava；GPU 加速经由 TornadoVM 分发预测内核到 CUDA/Metal 等后端，预测记录数 ≥1,000 时自动走 GPU，不足时回退 CPU。1.x 序列化模型与 2.0.0 不互通，需用 bart_machine_export 导出。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Chipman 等人 2010 年 BART 算法的 R-Java 实现，提供回归、分类、�
 
 ## 能力要点
 
-- BART 算法的 R-Java 实现，含回归、分类、置信区间与变量选择
-- 经 TornadoVM 支持 CUDA/Level Zero/OpenCL/Metal 后端的 GPU 加速预测
-- 测试记录 <1,000 或无 GPU 时透明回退 CPU 路径
-- 提供 k 折交叉验证、变量重要性排列等统计功能
+- 回归、分类、不确定性量化、变量选择的 BART 实现
+- TornadoVM GPU 加速预测（CUDA/Metal/SPIR-V/OpenCL 后端），记录数 ≥1,000 自动启用
+- 多链 MCMC 与收敛诊断（R-hat、有效样本量、Geweke）
+- CRAN / R-universe / 源码编译（CPU 或 GPU）三种安装途径
 
 ## 适用场景
 
-- 在 R 中做带不确定性量化的回归与分类建模
-- 基于排列检验的变量选择分析
-- 大数据集下用 GPU 加速 BART 预测
+- 在 R 中用 BART 做回归或分类预测
+- 对模型输出做不确定性量化与可信区间
+- 通过置换检验做变量重要性选择与协变量重要性检验
 
 ## 场景标签
 
- · 领域:统计机器学习
+ · 领域:统计机器学习/贝叶斯建模
 
 ## 证据(README 行号)
 
-> L22: An R-Java Bayesian Additive Regression Trees implementation (BART)
-> L32: This is a Java implementation of the algorithm found in Chipman, George, & McCulloch
-> L110: GPU acceleration is available via TornadoVM, which dispatches prediction kernels to CUDA, metal, etc. devices. The
+> L16: An R-Java Bayesian Additive Regression Trees implementation (BART)
+> L26: This is a Java implementation of the algorithm found in Chipman, George, & McCulloch
+> L163: The following operations, for both regression and classification, dispatch directly to the GPU when the number of 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b5f8b505492e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c254116dc82a` · [字段定义](../../DATASET.md)*

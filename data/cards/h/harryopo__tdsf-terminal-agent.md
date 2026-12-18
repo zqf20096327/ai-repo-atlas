@@ -1,10 +1,10 @@
 # harryopo/tdsf-terminal-agent
 
-⭐ 86 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 组织维护 · 中文 README
 
-**面向 Linux 运维学习者的终端 AI 工作台**
+**面向 Linux 运维实训的终端 AI 工作台，含教学模式**
 
-基于 Tauri 2 的 Windows 桌面应用，将本地/WSL/SSH 终端、文件树、编辑器与运维 Agent 放入同一工作区。Agent 由 Strands Agents 驱动，提供 25 个注册工具（服务管理、日志分析、网络诊断等），执行前按观察/确认/自动/教学四档分级审批，含风险分级、凭据读取提审、熔断与哈希链审计。教学模式每次只出一张命令卡，由学习者本人执行并查看真实回显。本地知识检索用 SQLite FTS5 + sqlite-vec 双路召回。用户需自配模型服务 API Key。
+基于 Tauri 的桌面应用，将 Linux 终端、文件树、编辑器与运维 Agent 集成在同一工作区，支持本地/WSL/SSH 连接。Agent 由 Python sidecar + Strands Agents 驱动，25 个注册工具覆盖命令执行、日志分析、防火墙与服务管理等，执行前按观察/确认/自动/教学四档权限审批，带风险分级、熔断与哈希链审计。教学模式一次只出一张命令卡，由学习者本人执行后基于真实回显继续讲解。知识检索用 SQLite FTS5 + sqlite-vec 在本地完成。Windows x64 提供安装包，源码运行需 Node/Rust/Python 环境。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四档交互：观察/确认/自动/教学，写类工具按风险分级审批
-- 纯 Rust SSH/SFTP 客户端，支持密钥库、TOFU 主机校验与端口转发
-- 本地知识检索：FTS5 关键词 + sqlite-vec 向量，RRF 融合，检索不外发
-- 教学模式单张命令卡逐步执行，真实输出返回后进入下一步
+- 四档权限执行：观察档在 Schema 层移除写类工具，未知命令逐条审批
+- 教学模式一次一张命令卡，由学习者执行后结合真实回显讲解
+- 25 个注册工具覆盖运维动作、取证复盘与知识技能调用
+- 本地双路检索（FTS5 + sqlite-vec，RRF 融合），检索不外发
 
 ## 适用场景
 
-- 教学机房或自学时逐条执行 Linux 命令并理解输出
-- 连接远程服务器排查服务问题并让 Agent 解释报错
-- 在审批卡上逐条核对 Agent 送入终端的命令与回显
-- 本地导入文档后在运维工作区内检索知识
+- 教学机房或自学中逐步练习 Linux 运维命令
+- 通过 SSH 管理多台服务器并让 Agent 协助排查服务问题
+- 让 Agent 结合本地知识库梳理日志、检查磁盘与 inode
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L36: TDSF 将 Linux 终端、文件树、编辑器和运维 Agent 放进同一个工作区。你可以让 Agent 解释报错、协助排查服务，也可以在教学模式中逐条运行命令，从实际输出理解下一步。
-> L65: - 单一 `main` Agent，由 Strands Agents 驱动；**工具注册表是实现、Schema 与策略的唯一真源**，模型看到的参数与代码接收的参数由门禁钉住一致。
-> L90: - 检索全程在本地完成：SQLite **FTS5** 关键词 + **sqlite-vec** 向量语义（fastembed / BGE-small-zh，512 维），两路结果用 RRF 融合。
+> L60: TDSF 将 Linux 终端、文件树、编辑器和运维 Agent 放进同一个工作区。你可以让 Agent 解释报错、协助排查服务，也可以在教学模式中逐条运行命令，从实际输出理解下一步。
+> L71: |**教学实训**|教学档一次只给一张命令卡，由学习者本人执行，真实输出返回后再进入下一步；讲解覆盖原理、路径、设计、示例、易错点与练习，Agent 不代替学生跑完。|
+> L89: - 单一 `main` Agent，由 Strands Agents 驱动；**工具注册表是实现、Schema 与策略的唯一真源**，模型看到的参数与代码接收的参数由门禁钉住一致。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2ca9a1ac8403` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `08cf14d3eda0` · [字段定义](../../DATASET.md)*

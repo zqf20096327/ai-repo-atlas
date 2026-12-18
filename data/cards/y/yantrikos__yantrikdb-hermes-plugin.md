@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yantrikos/yantrikdb-hermes-plugin) · [官网](https://yantrikdb.com) · 个人维护
 
-**为 Hermes Agent 提供 YantrikDB 自维护记忆的插件**
+**为 Hermes Agent 提供自维护记忆的 YantrikDB 插件**
 
-作为 NousResearch Hermes Agent 的记忆提供者插件分发（官方推荐以独立 pip 插件形式安装，不合入上游）。v0.2.0 起默认内嵌模式：pip 安装即可运行，无需独立服务器、token 或 GPU。核心机制包括时间上下文图与生命周期管理（consolidation/forget/think 维护）、矛盾追踪与解析、带 why_retrieved 理由的可解释召回、可复现召回基准（recall@k/MRR）、自调优排序，以及自定向循环（缺口→任务→议程）。支持 owner 隔离、共享命名空间、舰队视图、签名知识包挂载和规则文件护栏。
+将 YantrikDB 记忆引擎以 Hermes Agent 插件形式分发：canonical 去重、矛盾追踪、带 why_retrieved 的可解释召回、生命周期 consolidation/forget、自调优召回排序，以及 gap→task→agenda 的自导向维护循环。v0.2.0 起默认进程内嵌入模式，pip 安装即用，无需独立服务器、token 或 GPU；可选 HTTP 后端对接 yantrikdb-server 服务于 HA 集群。用户通过 hermes memory setup 选择 yantrikdb 后端；同引擎另有 MCP server（供 Claude Code/Cursor）与纯 Python 包形态。规则文件 constitution.md 注入优先级高于召回记忆。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- pip 安装即用的内嵌模式，无服务器/token/GPU（v0.2.0+）
-- 矛盾追踪 conflicts()/resolve_conflict() 与可解释召回 why_retrieved
-- 自定向循环：记忆自行发现缺口、排队任务并交付议程（v0.8+）
-- 签名知识包挂载/卸载与不可被 agent 修改的规则护栏文件
+- 进程内嵌入默认模式：pip 安装即可运行，无服务器/token/GPU
+- 矛盾追踪 conflicts() + 可解释召回 why_retrieved
+- 自导向循环：识别知识缺口、生成任务并向 agent 提交 agenda（v0.10 起默认开启）
+- 签名知识包 mount/unmount 与 owner 命名空间隔离
 
 ## 适用场景
 
-- 让 Hermes Agent 长期会话中保留早期约束不被压缩丢失
-- 多人共享同一 agent 时按 owner 隔离各自记忆
-- 7x24 运行的常驻 agent 按节奏自动执行记忆维护
-- 以可复现基准验证 agent 记忆召回质量
+- 让长会话编码 agent 的早期约束在压缩后不丢失
+- 多人共用同一个 bot 时按用户隔离记忆命名空间
+- 7x24 常驻 agent（Pi、Telegram/Discord 网关）按节奏自动整理记忆
+- 通过可挂载知识包临时为 agent 注入领域知识
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L14: > **YantrikDB as a memory provider for Hermes Agent.** Self-maintaining memory — canonicalizes duplicates, surfaces
 > L16: This repository **is** the canonical distribution. Per Hermes maintainer guidance, new memory providers aren't bein
+> L25: hermes memory setup                   # → select "yantrikdb"
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `473507f1ee42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `44eabe5c5f80` · [字段定义](../../DATASET.md)*

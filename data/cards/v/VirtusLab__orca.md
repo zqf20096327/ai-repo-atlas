@@ -2,9 +2,9 @@
 
 ⭐ 211 · Scala · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VirtusLab/orca) · [官网](https://orca.virtuslab.com) · 组织维护
 
-**用 Scala 脚本编排 AI 编码 agent 的开发工作流工具**
+**让开发者为 AI 编码 agent 编排确定性工作流的 CLI 框架**
 
-面向单人开发工作流的工具：用 Scala 编写可复现的软件开发流程脚本，由 AI agent 执行编码，普通脚本处理格式化、提交、开 PR 等机械步骤；内置计划-实现-审查循环等流程，支持中断后从上次提交续跑。提供 orca CLI 与可安装到 Claude Code、Pi、OpenCode、Codex 等的 skill，可交互或无头运行；需已配置并登录 agent 后端及 gh、git。
+Orca 提供以 Scala 脚本程序化定义软件开发工作流的方式，由 AI agent 执行编码；格式化、提交、创建 PR 等机械步骤由普通脚本处理。内置 plan-implement-review 循环等 flow，可交互或 headless 运行；每个阶段完成即提交，流程中断后可从上次提交恢复。通过安装脚本写入 orca 可执行文件（自动引导 scala-cli），并支持以 skill 形式安装到 Claude Code、Pi、OpenCode、Codex 等 agent。定位为单开发者工作流工具，要求在沙箱环境中使用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 以 Scala 脚本定义开发工作流，agent 执行编码、脚本处理提交/PR
-- 内置计划-实现-审查循环等流程，可交互或无头运行
-- 流程可中断续跑：每阶段完成即提交，重跑从上次提交继续
-- 以 skill 形式安装进 Claude Code / Pi / OpenCode / Codex，供编码 agent 委托调用
+- 以 Scala 3 编写 flow 脚本，经 scala-cli 单命令运行
+- 每阶段完成即提交，中断后可从上次提交恢复
+- 内置 plan-implement-review 循环等开箱 flow
+- 可作为 skill 安装到 Claude Code/Pi/OpenCode/Codex
 
 ## 适用场景
 
-- 让 agent 写的代码强制经过另一个 agent 审查后再合入
-- 把格式化、提交、开 PR 等步骤从 agent 中剥离为脚本执行
-- 单开发者的 AI 辅助开发流程编排与任务分解
+- 让 AI agent 按计划-实现-审查循环完成一次代码改动并在 GitHub 开 PR
+- 强制要求 AI 生成代码必须经另一个 agent 审查
+- 编排任意语言生态的开发任务并与编码 agent 协作
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a372868677de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4a745494b981` · [字段定义](../../DATASET.md)*

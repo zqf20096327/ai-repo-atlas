@@ -2,9 +2,9 @@
 
 ⭐ 108 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
-**把阅读资料编译成自持 Markdown 知识库，并作为 agent 的共享上下文**
+**知识工作者的第二大脑：将文档编译成团队与 agent 共享的 markdown wiki**
 
-桌面应用（Windows/Mac 安装包、Linux 手动安装），将用户读入的 PDF/Markdown/文本由 AI 编译成带链接的 Markdown wiki（每来源约 18–20 个实体与概念页），而非纯检索；支持带引用的自然语言问答与 3D 关系地图。三种形态：个人 brain、团队共享 brain（基于用户自己的 GitHub 仓库）、agent brain（通过 MCP 连接 agent harness，跨会话/机器续接 handoff 并支持多 agent 编排）。费用方面应用免费，仅连接的 AI 提供商按调用计费，Gemini 有免费层可试用。局限：未强制 agent 保存 handoff，实测无指令时 Claude Code 4 次运行 0 次保存。
+把阅读资料交给 AI 编译成互链的 markdown wiki：每个来源生成摘要及人物/工具/概念页（通常 18–20 页），新来源加深已有页面而非复制。三个层级：个人大脑、基于自有 GitHub 仓库的团队 Shared Brain（仅选择性地同步）、以及供多个 agent 跨会话/跨机器接续的项目大脑（交接文档与任务）。应用本地运行于 127.0.0.1，提供 Windows/Mac 安装包、Windows 一行安装与 Linux 手动安装，费用仅为所接入 AI 提供商的调用费。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- AI 将每个来源编译为带链接的实体/概念页，新来源深化已有页面而非复制
-- Ask 问答带页面引用，3D 地图显示回答读取与引用的页面
-- 通过 MCP 一键连接任意 agent harness，跨会话/模型/机器续接工作状态
-- 团队共享 brain 运行在团队自己的 GitHub 仓库，组织亦免费
+- AI 编译式知识管理：每个来源生成摘要加互链实体/概念页
+- Ask 问答引用出处页面，3D Map 可视化答案读取的页面
+- agent 交接机制：跨应用/跨公司/跨机器接续项目
+- 团队 Shared Brain 运行在团队自有 GitHub 仓库
 
 ## 适用场景
 
-- 把读过的论文和文档积累成个人可搜索之外的结构化知识库
-- 让 Coding agent 在不同会话和机器间从上次的 handoff 续接工作
-- 研究小组或公司共建并共享同一份 wiki
-- 用 Tasks 让多个 agent 分工规划与构建
+- 把长期阅读资料沉淀成可累积的个人 wiki
+- 研究小组在自有 GitHub 上共建共享知识库
+- 多个 coding agent 在同一项目上跨会话接续工作
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: A second brain that compiles what you read into a wiki that compounds, shares it with your team, and gives every AI
-> L31: switch tool, model or computer. The Curator's answer is structural: **compiled knowledge, not retrieval**, kept as
-> L66: - **Connect any agent harness in one press** from Setup: a preview, a kept copy of every file and Undo for 30 days;
+> L47: |**Agents' brain** *(the newest)*|Anyone who builds with AI agents|Per **project**: your brief, its foundations (ar
+> L53: - **Add a source and watch the wiki grow.** An AI reads it once and writes a summary plus entity and concept pages,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8dec7e928ae6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6bded8c604c6` · [字段定义](../../DATASET.md)*

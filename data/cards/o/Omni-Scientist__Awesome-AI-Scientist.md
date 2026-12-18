@@ -1,10 +1,10 @@
 # Omni-Scientist/Awesome-AI-Scientist
 
-⭐ 99 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 个人维护
+⭐ 99 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 组织维护
 
-**AI 科学家论文、系统、基准与数据集的 awesome 清单**
+**AI Scientist 系统与论文的资源清单：检索科研自动化生态**
 
-面向研究 AI 科学系统的聚合清单：按端到端 AI Scientist、Co-Scientist/研究 agent、可运行开源工作台、文献与 deep-research 平台等板块组织条目，每条附 arXiv/Code/Daily Papers/Website 链接，并收录基准、数据集、环境与学习资源。仓库 2026-08 首发，接受 PR 投稿。定位为目录/导航，本身不提供可运行功能，使用价值取决于所收录第三方系统的质量与维护。
+一份按研究闭环组织的策展清单，收录端到端 AI Scientist 系统、Co-Scientist 研究代理、可克隆运行的开源 Workbench、深度研究平台，以及基准、数据集与排行榜链接。条目附 arXiv、代码、Hugging Face Daily Papers 徽章与网站链接，按 News 记录更新节奏，接受 PR 投稿，单条收录标准为'一条优质条目胜过五条弱条目'。不提供可运行软件本身，定位为导航与追踪资源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 ideate→discover→experiment→write→verify→knowledge 研究循环的条目组织
-- 收录可克隆运行的 Open-Source Workbenches 专栏
-- 条目附 Hugging Face Daily Papers 徽章直链社区讨论
-- 含基准、数据集与 leaderboards 板块
+- 按 ideate/experiment/write/verify 研究闭环分类组织条目
+- 每条附 arXiv/Code/Daily Papers/Website 多重链接
+- 单设 Open-Source Workbenches 区块收录可本地运行平台
+- 接受 PR 持续更新，记录 News 变更
 
 ## 适用场景
 
-- 调研 AI Scientist / 自动科研领域的系统与论文
-- 寻找可本地部署的科研自动化开源工作台
-- 为领域综述或基准评测查找候选系统与数据集
+- 调研科研自动化领域的系统与论文脉络
+- 挑选可本地部署的开源科研 agent 平台
+- 跟踪 AI for Science 相关基准与数据集
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: Awesome AI Scientist: end-to-end AI scientists, co-scientists and runnable workbenches, across the research loop of 
 > L5: > Papers, systems, benchmarks, datasets and leaderboards for AI that does science.
-> L31: ## 🤖 End-to-End AI Scientists
+> L19: ## Contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f77923e63d3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ba1680b54502` · [字段定义](../../DATASET.md)*

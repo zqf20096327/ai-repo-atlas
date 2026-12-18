@@ -2,9 +2,9 @@
 
 ⭐ 104 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
-**为 AI 编程 Agent 提供代码骨架提取与 Token 账单审计的 CLI 套件**
+**为 AI 编程 Agent 削减 Token 消耗的 CLI 套件**
 
-纯 Node.js（>=18）、零外部依赖的命令行工具，通过向 AI 编程 Agent 挂载技能与规则文件来减少大文件整读造成的 Token 消耗：提取函数/类/类型定义并生成带行号的代码骨架，支持按符号切片；离线解析本地会话账单定位高消耗步骤与缓存断层；审计项目中的 Lazy/Eager MCP 与常驻规则开销。通过 npx 或 npm 全局安装，自动检测宿主工具目录完成挂载，可一键卸载还原。README 附带一次同仓 A/B 实测数据表。
+纯 Node.js（>=18）零外部依赖的命令行套件，面向主流 AI 编程 Agent。机制：以 AST 提取函数/类/类型定义与行号骨架，替代整份盲读大文件；可选 PreToolUse 护栏拦截超过 800 行的无行号盲读；离线解析本地会话账单定位高消耗步骤与 Prefix Cache 断层；审计并禁用闲置 MCP 以减少固定开销。通过 npx 安装后自动检测挂载已装宿主，支持一键卸载还原配置。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 毫秒级提取函数/类/宏/类型定义并生成 [L起-L止] 行号骨架
-- 按函数/类方法/章节名在单文件或跨目录切片
-- 零模型 Token 离线审计本地会话账单，定位 Top 5 高消耗步骤
-- 支持 JS/TS、Vue/Svelte、Python、Go、Rust、Java、Kotlin、C/C++、C#、Markdown 解析
+- AST 提取函数/类/类型定义与 [L起-L止] 行号骨架，支持跨目录按符号切片
+- 可选 PreToolUse 盲读护栏：仅拦截 >800 行无行号读取，传行号放行
+- 0 模型 Token 离线审计本地会话账单，定位 Top 5 消耗步骤与缓存断层
+- 自动检测挂载 Antigravity / Claude Code / Codex CLI，一键卸载还原
 
 ## 适用场景
 
-- AI 编程工具反复整读大文件导致 Token 额度消耗过快时做骨架化读取
-- 排查本地会话中哪些步骤和 MCP 服务消耗了最多 Token
-- 为 Cursor/Cline 等非原生宿主手动配置省流规则
+- AI 编程工具读取大文件导致上下文与费用膨胀时改用骨架与切片
+- 会话结束后审计账单找出最烧钱的步骤
+- 关闭闲置 MCP 服务减少每步固定 Token 开销
 
 ## 场景标签
 
- · 领域:开发工具/LLM 使用成本优化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `217daa75dbea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7ecb5c860cf5` · [字段定义](../../DATASET.md)*

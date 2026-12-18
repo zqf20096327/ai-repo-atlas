@@ -4,7 +4,7 @@
 
 **ComfyUI 节点集：单次运行生成 2 分钟以上 1080p MiniMax H3 长视频**
 
-面向 ComfyUI 用户的 MiniMax H3 长视频生成节点集：以可视化 Director 规划分镜，通过 Chained Context Windows（CCW）把连续镜头在同一条时间线上渲染，消除接缝与色彩漂移；支持分镜多镜头编排、参考视频运动复制（depth + SAM3 + Fun ControlNet）、仅重绘出错片段、按显存自动切分与磁盘缓存断点续跑。不包含 MiniMax H3 权重，模型许可另见 NOTICE.md；提供 prompt skill 供 Claude Code / Codex / Cursor 等 agent 撰写分镜提示词。
+一组 ComfyUI 自定义节点，用于在可视化 Director 中规划多镜头，并在一条时间线上渲染无缝长镜头（0.4.0 起提供 Chained Context Windows，按时间顺序运行重叠窗口并由前一窗口接管重叠区）。支持按镜头 LoRA、深度图驱动的动作复刻、多人换装、局部重绘与分段重跑、磁盘缓存与按显存自动切分。不包含 MiniMax H3 权重，需 ComfyUI 0.43+（无缝长视频需 0.44+）及 16 GB 起步显存的 40/50 系 GPU。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CCW 链式上下文窗口：连续镜头单时间线渲染，无接缝、无漂移、无重影
-- 只重绘出错的几秒（redraw / rerun_segments），成品段落走磁盘缓存
-- 运动复制：参考视频驱动动作，外观来自照片；lowres_anchor 抑制长视频色彩漂移
-- 按 VRAM 自动切分、high-res 条带平铺、可选 4B + ClipProj 文本编码器节省 10+ GB
+- CCW 链式上下文窗口：接续镜头在同一条时间线渲染，无接缝与色彩漂移
+- 局部重绘：只重绘成片中出错的几秒，或按段号重跑并锁定相邻段
+- 动作复刻：参考视频经深度+SAM3+Fun ControlNet 驱动动作，外观来自照片
+- 按显存自动切分、high-res 条带平铺、磁盘缓存与断点续跑
 
 ## 适用场景
 
-- 在 ComfyUI 里一次运行生成 2-3 分钟 1080p 多镜头故事片
-- 用参考视频把动作迁移到自己的角色照片上
-- 对齐固定歌曲生成对口型的音乐视频长片
-- 只修复长片中出错的几秒而不整段重渲染
+- 在 ComfyUI 里生成 2 分钟以上的 1080p 多镜头故事片
+- 按锁定歌曲制作口型同步的音乐视频
+- 把参考视频的动作迁移到新角色上
+- 成片中某几秒出错时只重绘该片段
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: Long, multi-shot MiniMax H3 video in ComfyUI — **2+ minutes at 1080p in one run**. Plan shots in a visual Director;
-> L38: - **Seamless long video (0.4.0, CCW)**: tick one switch on the Director and continued shots are rendered together o
-> L63: 2. You need a ComfyUI version with MiniMax H3 support (0.43 or newer; **0.44 or newer for Seamless long video**).
+> L43: - **Repair instead of re-render**: the Control Panel's **redraw** box (or the **H3MD Redraw** node) redraws just a 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bab6f4a3fda9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1e39c478539b` · [字段定义](../../DATASET.md)*

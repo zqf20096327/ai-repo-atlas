@@ -2,9 +2,9 @@
 
 ⭐ 143 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TwelveTake-Studios/reaper-mcp) · [官网](https://twelvetake.com) · 组织维护
 
-**让 AI 助手通过 MCP 控制音频工作站 REAPER 进行混音与母带制作**
+**MCP server：让 AI 助手直接操作 REAPER 做混音、MIDI 与母带**
 
-一个 Model Context Protocol 服务器，由 server（AI 应用运行）与 bridge（REAPER 内运行的 Lua 脚本）两部分组成，配合 TwelveTake MCP Analyzer 插件进行电平与响度测量。AI 助手可对已打开的 REAPER 工程执行混音调整、MIDI 编写、录音会话设置、剪辑与母带渲染；每次更改独立记入撤销历史，可限制可访问文件夹与禁用工具，不发送录音音频本身。通过 uvx 运行，支持 ReaPack 安装 bridge。
+连接 AI 助手与 REAPER 数字音频工作站的 Model Context Protocol server，由 server（AI 应用运行）与 bridge（REAPER 内运行的 Lua 脚本）及 JSFX 分析插件组成。功能覆盖混音（电平/效果调整）、MIDI 编写与整理、录音会话设置、剪辑、按流媒体标准的响度测量与母带渲染、按歌曲段落标记的分区处理。不发送录音文件，只传输项目元数据与测量数据，且不发起网络连接。Windows/macOS/Linux 可用，通过 uvx 运行，bridge 支持 ReaPack 或手动安装。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- MCP 服务器 + REAPER 内 bridge 脚本的双组件架构
-- 按歌曲段落标记进行分段混音与母带处理
-- 响度测量与广播参考录音校准（1.14.2 版通过 435 项检查）
-- 文件夹白名单、工具禁用与逐项撤销等访问控制机制
+- MCP 协议接入 Claude Desktop、ChatGPT 桌面版、Cursor 等 MCP 客户端
+- 响度测量按广播级参考录音校验，与已发布限值匹配
+- 每次修改作为独立命名步骤写入 REAPER 撤销历史，可逐步回退
+- 文件夹白名单、工具禁用等访问限制机制
 
 ## 适用场景
 
-- 用自然语言让 AI 调整轨道电平、效果与自动化
-- 让 AI 按和弦编写贝斯线与鼓点等 MIDI 声部
-- 检查母带是否达到流媒体平台响度标准并渲染导出
-- 让 AI 自动布置录音轨道、输入与节拍器
+- 用自然语言让 AI 调整混音电平和效果
+- 让 AI 按和弦写 bass 线、整理 MIDI 音符
+- 按 Spotify 等流媒体响度标准检查并修正母带
+- 限制 AI 助手只能访问指定的项目文件夹
 
 ## 场景标签
 
- · 领域:音频/音乐制作工具
+ · 领域:音乐制作/AI 工具集成
 
 ## 证据(README 行号)
 
-> L16: Free and open source. Windows, macOS and Linux. Works with Claude Desktop, Claude Code, the ChatGPT
+> L7: REAPER MCP brings your AI assistant into the project you have open in REAPER. Tell it what you want
 > L126: You need REAPER and an AI app that supports MCP servers. If your AI app can run commands on your
 > L150: REAPER MCP has two parts: the server, which your AI app runs, and the bridge, a script that runs
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d43dbf6d3eb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d9140442d320` · [字段定义](../../DATASET.md)*

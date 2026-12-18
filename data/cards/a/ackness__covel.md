@@ -1,10 +1,10 @@
 # ackness/covel
 
-⭐ 94 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
+⭐ 94 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护
 
-**开源 agentic AI 角色扮演框架：插件化 AI 跑团与视觉小说工作室**
+**开源 AI 角色扮演游戏框架：插件化叙事与可携带世界包**
 
-Covel 是可玩的 AI RPG 工作室兼开源框架，NPC 关系、年鉴传说、任务、背包、故事记忆随回合演进。机制上分为内核、插件包、世界包三层：插件以版本化契约声明能力（agent/function 运行时、UI、事件），世界包经 WorldData 协议打包传说与规则。支持 Stage 视觉小说与 Read 文本两种视图。处于 Early access（v0.0.58），API 与数据格式可能变更；提供 macOS/Windows 未签名桌面构建、源码与 Docker 方式（需 Node 26.13.1）。
+Covel 同时是一个可玩的 AI RPG 工作室和开源框架：内核负责调度、上下文组装、工具、持久化与渲染，玩法行为以插件形式组合（agent 运行时、确定性函数、UI 面板、事件与生命周期钩子），设定内容打包为可移植的世界包（lore、角色、规则、记忆块、场景等）。提供舞台模式（视觉小说式）与阅读模式，内置骰子检定、任务日志、物品袋、NPC 好感度等可选 RPG 机制。当前为 v0.0.59 早期访问，API、世界数据与插件清单可能随版本变化；提供 macOS/Windows 未签名桌面构建，源码与 Docker 方式需要 Node 26.13.1。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Covel 是可玩的 AI RPG 工作室兼开源框架，NPC 关系、年鉴传说�
 
 ## 能力要点
 
-- 可组合插件运行时：LLM agent、确定性函数、UI 面板以契约驱动组装
-- 内置 RPG 机制：预掷骰检定收据、自动任务日志、NPC 好感度（均可选插件）
-- 可移植世界包：一个 WorldData 导入协议承载传说、角色、规则与媒体
-- 支持 OpenAI/Anthropic/DeepSeek/Qwen 模型槽位，自带 zh-CN/en-US/ru-RU 界面
+- 可组合插件运行时：LLM agent 与零 token 确定性函数在同一管线中协作
+- 便携世界包通过统一 WorldData 导入协议捆绑设定、规则与媒体
+- 舞台模式全屏视觉小说呈现与阅读模式可随时切换
+- 模型槽支持 OpenAI/Anthropic/DeepSeek/Qwen，API key 自带
 
 ## 适用场景
 
-- 用 AI 主持人跑互动文字冒险或跑团
-- 创作可分享的世界设定包给其他玩家游玩
-- 以插件扩展自定义 RPG 机制或叙事代理
+- 在浏览器里玩由 AI 主持的互动故事跑团
+- 为自创世界观制作可分享的世界包
+- 开发社区插件扩展游戏机制或替换叙述者
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:游戏/AI 互动叙事
 
 ## 证据(README 行号)
 
-> L3: **A modular, agent-driven AI RPG framework and playable studio. Compose mechanics with plugins; ship settings as por
-> L36: - 🔌 **Bring your own model** — OpenAI / Anthropic / DeepSeek / Qwen model slots. Local-first: SQLite on disk; Web m
+> L16: Covel is both a playable AI RPG studio and an open-source framework where NPC relationships, almanac lore, quests, 
+> L30: - ⚙️ **Composable plugin runtimes** — combine LLM agents, deterministic functions, UI panels, data schemas, events,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b24ee954fe84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b7a8529e9d73` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 186 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/marcuspat/turbo-flow) · [官网](https://www.turboflow.online/) · 个人维护
 
-**AI 生成代码的规则层：跨模型 fail-closed 评审门+宪法+git 记忆**
+**为 AI 编码 agent 提供跨模型代码评审门禁与治理脚本的工具包**
 
-turbo-flow（Adventure Wave Labs）v5 起定位为可放入任意仓库的治理工具包 rig-lite：仅依赖 bash，自带评审门 gate.sh（先跑确定性检查，再由不同模型家族的评审者给出 APPROVED/REVISE，fail-closed、永不自动合并、结果写入 JSONL 日志并固定到被审 SHA）、protect.sh 将门判定设为 GitHub 必需状态检查、tf 命令统一入口、加密密钥管理、worktree 隔离、git 版本化记忆与令牌用量面板。历史 v1-4 为围绕 Claude Code 与 Ruflo 的 agentic 开发环境，编排栈已于 v5.2 移除。
+一组 Bash/Python 脚本工具包（rig-lite），本身不捆绑 agent 或编排器：先执行确定性检查，再要求来自另一模型家族的评审者返回可解析的 APPROVED/REVISE 结论，失败即关闭、永不自动合并；每次裁决写入本地 JSONL 日志并固定到被评审的 commit SHA。附带 tf 一体化命令、分支保护配置、加密密钥管理、git 版本化记忆模板与 token 用量面板。要求各 harness CLI 已登录；v1-4 版本曾包含编排环境，v5 起精简为评审脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ turbo-flow（Adventure Wave Labs）v5 起定位为可放入任意仓库的治理
 
 ## 能力要点
 
-- 跨模型 fail-closed 评审门：builder 与 reviewer 必须不同模型家族，自动拒绝同族评审
-- verdict 固定到被审 commit SHA，新提交使 PR 重新变为未门控
-- 轮次上限（GATE_ROUND_CAP 默认 3），超限交人工处理
-- tf 单命令入口 + 9 个后台自动化任务提示包 + 加密密钥管理
+- 跨模型评审门禁：builder 与 reviewer 必须来自不同模型家族，fail-closed
+- 裁决固定到被评审 SHA，新提交使 PR 重新变为未门禁状态
+- tf 一体化命令：gate/test/status/tokens/digest/secrets 等子命令
+- 加密密钥管理自动探测后端（Keychain/libsecret/age）
 
 ## 适用场景
 
-- 为 AI 编码 agent 产出的 PR 设置强制跨模型评审门
-- 团队审计每次合并前的评审记录与仓库健康
-- 并行开发时用 worktree 隔离多个 agent 写入
+- 为 AI 生成的 PR 在合并前强制跨模型评审
+- 多个 agent CLI 并行工作时的 worktree 与密钥管理
+- 跟踪多 harness 的 token 用量与仓库健康度
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ turbo-flow（Adventure Wave Labs）v5 起定位为可放入任意仓库的治理
 
 ## 证据(README 行号)
 
-> L10: > The rules layer, packaged as a kit you drop into any repo: `rig-lite/` — a portable governance kit. It ships no h
 > L24: Turbo Flow bundles no agent and no orchestrator. It names harnesses by **role**, and works with any tool that reads
+> L57: |`gate.sh`|a cross-model review gate — deterministic checks first (they're free), then a reviewer from a **differen
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `97efcd21e93b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `df988bfa43ad` · [字段定义](../../DATASET.md)*

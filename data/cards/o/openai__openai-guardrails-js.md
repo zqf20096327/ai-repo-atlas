@@ -2,9 +2,9 @@
 
 ⭐ 122 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-guardrails-js) · [官网](https://guardrails.openai.com) · 组织维护
 
-**给 OpenAI 应用加输入输出安全检查的 TypeScript 库**
+**给 OpenAI TS/JS 应用加可配置输入输出安全检查的库**
 
-封装 OpenAI JavaScript/TypeScript 客户端的 Guardrails 库，在 responses.create() 与 chat.completions.create() 调用上添加可配置的 preflight/输入/输出检查；内置 Moderation、PII、URL 过滤、幻觉检测、越狱、提示注入等检查项，支持 Azure OpenAI、本地模型、流式处理与 Agents SDK 集成。提供配置向导与 CLI 评测工具，可对标注数据集计算 precision/recall/F1。需 Node.js 22.13+ 或 24+，调用付费 OpenAI API，费用由开发者承担。
+OpenAI 官方的 TypeScript/JavaScript Guardrails 库（Preview），包装 OpenAI JS/TS 客户端，为 responses.create() 与 chat.completions.create() 调用添加可配置的输入/输出检查，支持 preflight、input、output 三阶段与 tripwire 拦截。内置 Moderation、PII 检测、URL 过滤、幻觉检测、越狱与提示注入检测、偏离题检测、自定义 Prompt 检查等，并提供 CLI 对标注数据集计算 precision/recall/F1。需要 Node.js 22.13+ 或 24+，调用付费 OpenAI API。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 Moderation/PII/幻觉检测/提示注入等 8 类检查
-- 支持 Azure OpenAI、本地模型与 Agents SDK 集成
-- CLI 可对标注数据集评测 guardrail 的 precision/recall/F1
-- 支持流式处理与不触发 tripwire 的检查模式
+- 包装 OpenAI 客户端，支持 responses.create 与 chat.completions.create
+- 内置 8 类检查：Moderation/PII/URL 过滤/幻觉/越狱/提示注入/偏离题/自定义
+- CLI 对标注数据集评测 precision、recall、F1
+- 集成 Agents SDK、Azure OpenAI 与本地模型，支持流式
 
 ## 适用场景
 
-- 在 LLM 应用上线前拦截违规输入与不安全输出
-- 检测用户输入中的提示注入与越狱尝试
-- 用自有标注数据集评测护栏配置的效果
+- 拦截含敏感内容或提示注入的用户输入
+- 返回前检查模型输出中的 PII 与幻觉
+- 用标注数据集评估 guardrail 配置的准确率与召回率
 
 ## 场景标签
 
- · 领域:LLM 安全/开发工具
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: Add configurable input and output checks to your OpenAI applications. Guardrails wraps the OpenAI JavaScript/TypeScr
-> L40: Built-in checks include Moderation, Contains PII, URL Filter, Hallucination Detection, Jailbreak, Prompt Injection 
+> L36: - Agents SDK: create an agent with `await GuardrailAgent.create(...)`.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ed5a9651e044` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ae4fc5925672` · [字段定义](../../DATASET.md)*

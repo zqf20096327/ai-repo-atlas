@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/QWED-AI/qwed-verification) · [官网](https://docs.qwedai.tech) · 组织维护
 
-**面向 LLM/Agent 开发者的输出确定性验证基础设施**
+**在 LLM/Agent 输出进入生产前做确定性校验的开源验证层**
 
-QWED 是 Apache-2.0 开源验证层，用 SymPy、Z3、SQLGlot、Python AST 等确定性引擎检查 LLM 与 Agent 输出中的声明，覆盖数学、代码、SQL、逻辑、自然语言与 Agent 工具调用/MCP 定义；设计为 fail-closed，无法验证的声明不报告为已验证。结果分 status 与 admission 两个独立字段，VERIFIED 附带 SHA-256 证明引用。可作为 Python 库、CLI、自托管 API 或 Docker 镜像运行，提供 TypeScript/Go/Rust SDK，需自行部署在本地环境。
+QWED 以 Python 库、CLI、自托管 API 或 Docker 镜像形式运行，使用 SymPy、Z3、SQLGlot、Python AST 等确定性引擎校验 LLM 与 AI Agent 产出的数学声明、SQL、代码、schema 与工具调用，遵循 fail-closed 原则：无法证明的结果不标记为已验证。结果以 Verification Context v1.1 记录格式输出并带签名，状态与放行判定（status/admission）相互独立。限制包括：不校验意图、不覆盖所有领域、自然语言路由需调用外部 LLM 做翻译且该翻译本身未被验证。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ QWED 是 Apache-2.0 开源验证层，用 SymPy、Z3、SQLGlot、Python AST 等�
 
 ## 能力要点
 
-- 确定性引擎（SymPy/Z3/SQLGlot/AST）验证 LLM 输出，fail-closed 设计
-- status 与 admission 双字段：VERIFIED 未必 ADMIT，附 SHA-256 proof_ref
-- SQLGuard/SystemGuard/MCPPoisonGuard 等策略守卫本地无模型即可运行
-- Python 库、CLI、自托管 API、Docker 镜像四种运行形态与三语言 SDK
+- 基于 SymPy/Z3/SQLGlot/AST 的确定性验证引擎，fail-closed 设计
+- 校验 LLM 生成的 SQL（注入模式、破坏性语句、schema 比对）与 Python 代码（标准库白名单）
+- SystemGuard/MCPPoisonGuard 检查 Agent 工具调用与 MCP 工具定义中的注入模式
+- 提供 TypeScript/Go/Rust SDK，结果以带签名的 Verification Context 文档记录
 
 ## 适用场景
 
-- 在执行前检查 LLM 生成的 SQL 是否有破坏性语句或注入模式
-- 在运行前准入检查 LLM 生成的 Python 代码的白名单模块使用
-- Agent 执行 shell 命令或文件访问前做路径与命令守卫检查
-- 扫描 MCP 工具定义中的注入模式与越界 URL
+- 在执行前拦截 LLM 生成的破坏性或注入 SQL
+- 在生产运行前校验 Agent 的工具调用与 MCP 工具定义
+- 为 AI 输出建立可审计的验证与放行记录
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L14: QWED is an open-source (Apache-2.0) verification layer that checks claims in LLM and AI-agent output with determini
-> L50: - **Checking LLM-generated SQL (text-to-SQL) before it runs.** `SQLVerifier` parses the query with SQLGlot and chec
-> L58: ## Install
+> L45: - **Natural-language checks use an LLM to translate.** `/verify/natural_language` and `/verify/logic` ask the model
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9317f814eed6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `935ada55db7c` · [字段定义](../../DATASET.md)*

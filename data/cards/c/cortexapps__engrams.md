@@ -2,9 +2,9 @@
 
 ⭐ 82 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cortexapps/engrams) · [官网](https://engramsfactory.com/) · 组织维护
 
-**企业自托管 agent 沙箱平台：在自己的云中运行编码 agent**
+**企业自托管的 AI 软件工厂：在自己的云里运行编程 agent**
 
-由 Cortex 开源的自托管软件工厂：会话以 OCI 镜像加 agent harness 形式定义，每个 agent 运行在独立的 Firecracker microVM 中，空闲时对 VM 内存与磁盘做快照并在下一提示到来时恢复。生产部署为 Kubernetes 上两个 Helm release，数据经 GCS/S3 与云密钥管理，流量经宿主机过滤代理。附 dashboard、CLI、Slack 集成、24 个内置连接器与触发式 automation。0.x 阶段，接口与线格式会变更，并携带每日 rebase 上游的 Firecracker fork。
+由 Cortex 开源的自托管软件工厂，是 Devin 与 Factory.ai 的开源替代，运行在用户自己的云中。每个 agent 会话运行在独立的 Firecracker microVM 中，agent 空闲时对 VM 做内存与磁盘快照并销毁，下次提示到来时恢复（同主机 100 ms 内，跨主机 1-2 秒）。存储按内容寻址去重，基镜像只存一份。以产品形态提供：仪表盘、CLI/TUI、31 个内置连接器（CLI 与 MCP）、以及由定时/Slack/PR/webhook 触发的自动化流水线。会话镜像为 OCI 镜像加 agent harness，Claude Code 与 Codex 内置为 harness。隔离靠硬件级 KVM，出站流量经主机上的过滤代理。项目处于 0.x 阶段，接口会变动。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每会话独立 Firecracker microVM，KVM 硬件级隔离
-- 空闲会话快照为内容寻址块，恢复最快低于 100 ms，存储按哈希去重
-- dashboard、CLI、Slack、24 个内置连接器与触发式 automation
-- Claude Code 与 Codex 作为内置 harness 提供，也可接入自有 agent
+- 每个会话运行在独立 Firecracker microVM，硬件级 KVM 隔离
+- 空闲会话快照后销毁，下次提示毫秒级恢复且不占运行成本
+- 存储按哈希键去重，千个会话共享基镜像约 100 GiB 而非 4 TiB
+- 仪表盘、CLI/TUI、31 个连接器与触发式自动化流水线
 
 ## 适用场景
 
-- 在企业自己的云中运行编码 agent 并保证代码与密钥不出账号
-- 通过 Slack 线程、PR 或 webhook 触发持久化记录的 agent 流水线
-- 为大量 agent 会话做低成本快照与快速恢复
+- 在自己云上为编程 agent 提供带隔离的沙箱会话环境
+- 通过 Slack 线程或 Pull Request 触发 agent 自动化任务
+- 需要快照/恢复长时间运行 agent 会话的开发流程
+- 替代托管沙箱服务而自行运行 agent 基础设施
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L5: engrams is the open source, self-hosted software factory, by Cortex.
 > L7: It is an open source alternative to Devin and Factory.ai that runs in your own cloud. It runs Claude Code, Codex, or
-> L9: A session is a plain OCI image plus an agent harness. You build the image with `docker build`, enable it once, and e
-> L27: - **engrams is not a model provider.** You bring an Anthropic or OpenAI key, or point it at a router such as OpenRo
+> L20: - **It is a product, not a library.** A dashboard, tasks and profiles, a CLI and TUI, 31 built-in connectors (CLI a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e56472b176d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ecc206830ce2` · [字段定义](../../DATASET.md)*
