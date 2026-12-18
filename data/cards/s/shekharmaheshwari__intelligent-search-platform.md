@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
 
-**自托管的混合搜索与 RAG 问答平台，面向控制 LLM 成本的团队**
+**自托管的电商站内 AI 搜索后端：混合检索+RAG 问答，控制 LLM 成本**
 
-自包含的搜索后端：从 REST API 与 sitemap 抓取内容索引进 Typesense，用可插拔模型生成向量嵌入（默认 Voyage AI，可在 UI 中切换 OpenAI/RexBERT 或任何 OpenAI 兼容端点），通过 RRF 融合 BM25 词法与语义检索结果，并提供 RAG 产品问答；规则式查询理解可在不需要时跳过 LLM 以降低成本。附带 Svelte 管理界面、V8 隔离中的 JavaScript 扩展管道、产品列表页 API 与基于曝光/点击分析的人气提升机制。登录默认关闭，Google Sheets 接入与 SSO 为可选附加项。
+一个自包含的搜索后端：通过 REST/sitemap/Google Sheets 连接器抓取内容索引进 Typesense，用可插拔嵌入模型（默认 Voyage AI，可选 OpenAI、RexBERT 或任意 OpenAI 兼容端点）生成向量，以 RRF 融合 BM25 词法与语义检索，并叠加四个编辑加权信号。附带 Svelte 管理界面、PyMiniRacer V8 沙箱中的 JavaScript 扩展管线、基于搜索事件自动计算 popularity 的分析模块与 PLP/目录级 API。docker compose 一键部署，登录默认关闭。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- RRF 融合 BM25 词法与余弦相似度语义检索
-- 可插拔嵌入模型：Voyage AI/OpenAI/RexBERT/任意 OpenAI 兼容端点
-- PyMiniRacer V8 隔离中的 JavaScript 扩展链，支持字段归一化与商品化规则
-- 曝光/点击事件自动计算 popularity 提升排序，无需重建索引
+- RRF 融合 BM25 与语义检索（0.7/0.3 加权），叠加 is_featured/popularity 等 4 个编辑信号
+- V8 沙箱 JavaScript 扩展系统，按 run_order 链式执行字段映射与营销规则
+- 基于 embedding 的自配置 Tab 意图检测，无需硬编码关键词
+- 搜索点击分析自动回写 popularity 提升热门文档，无需重建索引
 
 ## 适用场景
 
-- 给电商站搭建产品列表页与跨集合商品搜索
-- 为 REST API 或 sitemap 内容接入混合搜索
-- 基于点击数据自动提升热门商品排序
-- 自托管搜索问答并控制 LLM 调用成本
+- 为电商站点搭建带 PLP 标签页与自动补全的站内搜索
+- 接入自有商品 API 或 sitemap 构建混合检索搜索服务
+- 通过点击分析自动优化商品排序与发现内容缺口
+- 通过 SKU 级 boost 规则做搜索营销干预
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L9: # Intelligent Search Platform (ISP)
-> L11: A self-contained search backend that indexes content from REST APIs and sitemaps into Typesense, generates vector e
-> L101: ISP fuses BM25 lexical and cosine-similarity semantic results using **Reciprocal Rank Fusion**:
+> L9: A self-contained search backend that indexes content from REST APIs and sitemaps into Typesense, generates vector em
+> L109: ISP fuses BM25 lexical and cosine-similarity semantic results using **Reciprocal Rank Fusion**:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2e1aff3b4680` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e2bbcd56ba7a` · [字段定义](../../DATASET.md)*

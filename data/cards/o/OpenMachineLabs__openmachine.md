@@ -2,9 +2,9 @@
 
 ⭐ 58 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
 
-**为多台机器上的 AI agent 提供本地共享记忆与技能**
+**为多台机器上的 AI agent 提供完全本地共享记忆的基础设施**
 
-OpenMachine 是面向 AI 编码/ML agent 的跨机器记忆与技能共享基础设施：每台机器运行 om 守护进程，组成私有网络，agent 可按名称（如 ssh gpu-01.om）互访；任一 agent 在任务中学到的内容写入共享记忆并可同步，有效做法沉淀为可分发到多机的技能。数据在机器间端到端加密直同步，声称不经云端。提供 macOS 应用与 Linux 安装脚本，含访问级别与命令/文件规则控制，Apache-2.0。
+OpenMachine 将用户的全部机器组成私有网络，为运行其上的编码/ML agent 提供统一记忆层：任一 agent 在任一机器学到的内容可被其他 agent 复用，有效经验可固化为 skill 分发到指定机器。由 om 守护程序实现，支持 ssh 按名访问远程机器、端到端加密同步、按机器设置 agent 访问级别（只读/工作区/完全）与命令/文件规则。数据仅在机器间同步，不经过厂商云。Mac 提供应用，Linux 用脚本安装。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ OpenMachine 是面向 AI 编码/ML agent 的跨机器记忆与技能共享基础
 
 ## 能力要点
 
-- 跨机器共享记忆：任一 agent 的学习成果可供所有 agent 使用
-- 有效做法沉淀为 skill，可分发到指定机器
-- 私有网络内按名称互访机器（OM SSH）
-- 读取/工作区/完全访问三级权限与命令、文件规则
+- 跨机器、跨 agent 的共享记忆，完全本地同步
+- 有效经验可固化为 skill 并分发到所选机器
+- 按机器的 agent 访问级别与命令/文件安全规则
+- 私有网络中按名 ssh 访问机器（如 gpu-01.om）
 
 ## 适用场景
 
-- 让编码 agent 在多台 GPU 机器上延续此前任务的学习成果
-- 团队共享机器、技能与记忆并分配权限
-- 保持工作数据本地、不经第三方云的 agent 协作
+- 让编码 agent 在多台 GPU 机器间复用学习成果
+- 团队共享机器、技能与记忆并控制访问权限
+- 在本地保存 agent 记忆而不上传云端
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9804d26a918c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `68f0eac469cf` · [字段定义](../../DATASET.md)*

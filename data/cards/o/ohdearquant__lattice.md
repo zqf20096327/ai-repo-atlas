@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
 
-**面向 Apple Silicon 的纯 Rust 本地 Transformer 推理引擎与 macOS 应用**
+**为 Apple Silicon 用户提供本地运行的 Rust 推理引擎与 macOS 应用**
 
-仓库包含两部分：一个由多个 crate 组成的 Rust 推理工作区，覆盖嵌入、文本生成、量化（Q8/Q4/QuaRot）、LoRA 微调与最优传输，不依赖 ONNX、Python 或 CUDA，计算图全部以 Rust 实现；以及 Lattice Studio——一个通过 CLI 子进程驱动该引擎的 SwiftUI 原生 macOS 应用，提供 LoRA 训练损失曲线、量化前后对比、多轮对话与模型库管理。提供 cargo install 安装、OpenAI 兼容 HTTP 服务与交互式 CLI。基准数据以单机快照为主，部分跨引擎对比表已声明撤回。
+以纯 Rust 实现 transformer 模型的完整计算图（权重加载、分词、前向、量化、LoRA 训练），通过手写 Metal 着色器在 Apple Silicon 上加速推理，SIMD 内核覆盖 CPU 路径。仓库包含两部分：Rust 推理库工作区（嵌入、生成、量化、LoRA 微调、最优传输等 crate），以及 Lattice Studio——通过 CLI 子进程驱动引擎的 SwiftUI 原生 macOS 应用。支持 Qwen 系列生成模型与 10 个本地嵌入模型，提供 OpenAI 兼容 HTTP 服务。macOS 应用需按 INSTALL.md 指引构建安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 纯 Rust 实现完整计算图：权重加载、分词、前向、量化与 LoRA 训练，无 Python/ONNX/CUDA
-- Metal 手写着色器加速 Apple Silicon，SIMD 内核（AVX2/NEON）覆盖 CPU 路径
-- OpenAI 兼容 /v1/chat/completions HTTP 服务与交互式聊天 CLI
-- 10 个本地嵌入模型与 QuaRot 旋转式 4-bit 量化、Q4+LoRA 推理
+- 纯 Rust 实现完整计算图，无 ONNX/Python/CUDA 依赖
+- Metal GPU 后端加速 Apple Silicon 推理，WGPU 作为跨平台回退
+- 支持 Q8/Q4/QuaRot 量化与 Q4+LoRA 推理
+- OpenAI 兼容 /v1/chat/completions HTTP 服务
 
 ## 适用场景
 
-- 在 Apple Silicon 上本地运行 Qwen 系列生成与嵌入模型
-- 通过 OpenAI 兼容 API 把本地模型接入现有应用
-- 对模型做 Q4 量化并用 LoRA 适配器进行推理
-- 在 macOS 原生应用中训练和对比 LoRA 适配器
+- 在 Apple Silicon 上本地运行生成与嵌入模型
+- 将 Rust 嵌入服务作为库依赖接入应用
+- 通过量化与 LoRA 微调定制本地模型
+- 在 macOS 图形界面管理本地模型库与多轮对话
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L24: **A Rust inference library.** A workspace of focused crates covering embeddings,
+> L3: Pure Rust inference engine for transformer models on Apple Silicon, with a
+> L14: No ONNX. No Python. No CUDA. No external ML runtime. Lattice implements the full
 > L28: OpenAI-compatible HTTP server.
-> L154: |`lattice-serve`|HTTP server and the `lattice` CLI: OpenAI-compatible routes, model workers, LoRA serving; install
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `d7fde9dacf66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ed7a235267f8` · [字段定义](../../DATASET.md)*

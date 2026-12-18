@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/qelos-io/qelos) · [官网](https://qelos.io) · 组织维护
 
-**AI 优先的应用层网关：为应用提供后端 API、AI agent 与权限管理**
+**给开发者提供带 AI agent 管理的后端应用层网关**
 
-面向应用开发者的后端平台：以 API 网关为核心，通过 blueprints 定义数据模型即获得 CRUD 接口，并内置 AI agent 创建与管理（可配置工具/函数、经 SDK 或 widget 嵌入）、社交登录认证、多租户工作区、资源级权限与事件审计日志。提供 JS/TS 与 Python SDK、针对 Express/Next.js/Nuxt/Fastify/NestJS/FastAPI 的中间件及 CLI 脚手架；依赖 MongoDB，支持 Docker Compose 与 Kubernetes Helm 部署，本地贡献环境需 Node.js v20+ 与 pnpm。
+Qelos 是一个应用层网关平台，为应用提供托管后端：通过 blueprints 定义数据模型自动生成 CRUD RESTful API，内置认证授权、多租户工作区、权限管理、事件/审计日志，并支持创建与管理 AI agent（配置工具/函数，通过 SDK 或 widget 嵌入聊天机器人）。提供 JS/TS 与 Python SDK、各框架中间件（Express/Next.js/Nuxt/Fastify/NestJS/FastAPI）及 CLI。要求 Node.js v20+、pnpm 与 Docker 本地运行。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- blueprints 定义数据模型自动生成 CRUD + AI + auth 接口
-- AI agent 管理：配置工具/函数，SDK 或 widget 嵌入
-- 多租户工作区与资源级权限、事件审计日志
-- JS/Python SDK、六种框架中间件与 CLI 脚手架
+- API 网关基于 blueprints 自动生成数据模型 CRUD
+- AI agent 创建管理，支持配置工具/函数并嵌入 SDK 或 widget
+- 提供 JavaScript/TypeScript 与 Python 双 SDK 及 6 种框架中间件
+- 多租户工作区、权限角色与事件审计日志内置
 
 ## 适用场景
 
-- 为自己的前端应用快速获得带认证与权限的后端 API
-- 创建并嵌入可调用工具的 AI 聊天 agent
-- 多租户 SaaS 场景下隔离数据与成员管理
+- 为新应用快速搭建带认证与权限的后端 API
+- 在应用中嵌入由平台管理的 AI 聊天代理
+- 搭建多租户 SaaS 的工作区与权限体系
+- 通过 CLI 生成项目脚手架与 IDE 规则
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:后端开发平台/AI 应用基础设施
 
 ## 证据(README 行号)
 
 > L12: Qelos is an **AI-first application layer gateway**. It gives your application a
+> L20: |**API gateway**|RESTful endpoints backed by MongoDB; define your data model with blueprints, get CRUD + AI + auth 
 > L58: - **AI Agents** — create and manage chatbots, configure tools/functions, embed via SDK or widget
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4cf04daf038a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `516e5397849b` · [字段定义](../../DATASET.md)*

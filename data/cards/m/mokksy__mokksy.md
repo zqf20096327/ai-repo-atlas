@@ -2,9 +2,9 @@
 
 ⭐ 55 · Kotlin · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/mokksy/mokksy) · [官网](http://mokksy.github.io/mokksy/) · 组织维护
 
-**本地模拟 LLM 与 Agent API 的 mock 服务器，用于集成测试**
+**本地 mock 服务器：测试 LLM/agent 客户端的 SSE/NDJSON 流式响应**
 
-Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock 服务器，模拟 OpenAI、Anthropic、Gemini、Ollama 与 A2A 协议的接口，供测试和开发时替代真实服务调用。核心是单个 Rust 二进制服务器，通过 admin API 注册 stub，支持延迟、流式分帧、请求日志与测试隔离 scope；提供 Java、Kotlin Multiplatform、TypeScript 客户端，JVM 用户可直接通过 jar 内嵌服务器无需单独安装。支持 chat、embeddings、moderation、工具调用 mock，以及普通 HTTP stub。
+Mokksy 是带真实 SSE/NDJSON 流式的 mock HTTP 服务器，核心为单个独立 Rust 二进制，测试时真实 provider SDK 指向 mock 端点，薄客户端通过管理 API 注册 stub。支持 OpenAI、Anthropic、Gemini、Ollama、A2A、MCP 六类 API 的聊天、流式、工具调用、embeddings 等特性；提供 Java/Kotlin/TypeScript/Python 客户端与 pytest 插件，含请求日志、测试隔离 scope、请求 journal 与 OpenAPI 管理接口。管理 API 无认证，需置于可信网络。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock 服务器，模拟 Ope
 
 ## 能力要点
 
-- 单 Rust 二进制 mock 引擎，支持 SSE/NDJSON 真实流式响应
-- 模拟 OpenAI/Anthropic/Gemini/Ollama/A2A 五类接口
-- Java/Kotlin/TypeScript 三种客户端，JVM 客户端 jar 内含服务器
-- scope 测试隔离与请求日志、stub 匹配优先级机制
+- 单个独立 Rust 二进制承载 mock 引擎，多语言薄客户端注册 stub
+- 支持 OpenAI/Anthropic/Gemini/Ollama/A2A/MCP 的同步与 SSE/NDJSON 流式响应
+- 测试隔离 scope、请求 journal 与未匹配请求检查
+- Python pytest 插件与 TypeScript/Java/Kotlin 客户端
 
 ## 适用场景
 
-- 在 CI 中测试 LLM/Agent 集成而不调用真实 API
-- 本地开发联调 A2A 协议服务
-- 测试 SDK 对流式 SSE/NDJSON 响应的处理
-- 模拟边界情况如截断 JSON、延迟、错误响应
+- 在 CI 中离线测试调用 OpenAI/Anthropic 等 SDK 的代码
+- 验证 agent 客户端对 SSE 流式与工具调用消息的处理
+- 对被测服务做延迟、截断 JSON 等异常响应的负向测试
 
 ## 场景标签
 
- · 领域:开发工具/测试
+ · 领域:开发测试工具/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L17: Mokksy is a mock server with support for response streaming and Server-Sent Events (SSE).
-> L18: This repository mocks LLM and agent APIs with it, for tests and development.
+> L19: Mokksy is a mock HTTP server with true response streaming and Server-Sent Events (SSE),
+> L21: the mocks; thin Java, Kotlin, TypeScript and Python clients register stubs, and the real provider SDK under test ta
+> L27: ## Supported APIs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4bce7a4f2307` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9ba769cc2506` · [字段定义](../../DATASET.md)*

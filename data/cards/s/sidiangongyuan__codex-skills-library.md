@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sidiangongyuan/codex-skills-library) · 个人维护 · 中文 README
 
-**为 Codex 提供 21 个可安装的研究/论文/应用开发工作流技能库**
+**给 Codex 用户的 21 个可安装研究/论文/开发工作流技能库**
 
-社区维护的 Codex 技能集合，收录 21 个可安装工作流，覆盖科研与论文（实验规划、证据检索、论文阅读、写作、评审、rebuttal、图表与演示）、应用开发调试与发布、通用规划方法以及 GitHub/Codex 操作。每个技能以轻量 SOP 形式组织，声明检查点、产物与人工决策点。安装方式：Codex 内置 $skill-installer 按目录安装，或通过 Python 标准库脚本批量/选择性安装到 $HOME/.agents/skills。声明为独立社区项目，与 OpenAI 无隶属关系。
+收集 21 个可安装的 Codex 技能，覆盖研究与论文（实验规划、文献阅读、写作、审稿、rebuttal、图表、演讲）、应用开发与发布、通用规划与检索、GitHub/Codex 操作四类。每个技能为类似 SOP 的结构化指令，声明要求、许可证与来源。安装方式为 Codex 内置 $skill-installer 按目录安装，或用仓库自带 Python 安装脚本批量/按需安装到用户级目录；安装脚本仅依赖 Python 标准库，默认跳过已存在目录。社区项目，声明与 OpenAI 无隶属关系。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 21 个可安装技能，按科研论文、应用开发、通用方法、运维操作分类
-- 技能以轻量 SOP 形式定义检查点、产物与人工决策点
-- 内置安装脚本仅依赖 Python 标准库，支持 --dry-run 与 --replace
-- 特色 feishu-paper-reading 流程生成证据回验的飞书论文报告
+- 21 个可安装技能按研究与论文、应用开发、通用方法、GitHub/Codex 操作分类
+- $skill-installer 传入 GitHub 目录 URL 即可安装单个技能
+- 自带 Python 安装脚本，支持 --all/--dry-run/--replace/--target，仅依赖标准库
+- 特色工作流 feishu-paper-reading 产出带回读校验的飞书论文报告
 
 ## 适用场景
 
-- 为深度学习研究想法生成试点优先的实验矩阵
-- 投稿前对论文做独立评审风险检查
-- 将一篇论文转成可编辑的 PPT 演示
-- 从症状与日志追踪应用故障根因
+- 把深度学习课程项目规划为试点优先的实验矩阵
+- 批量精读近期论文并发布校验过的飞书报告
+- 投稿前独立评估论文的审稿风险并撰写 rebuttal
+- 将论文转成可编辑 PPTX 演讲稿或 Draw.io 幻灯片
 
 ## 场景标签
 
-`工作流自动化` `科研工具` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L17: Codex Skills Library collects 21 installable workflows distilled from repeated
-> L29: - **Research and papers · 9 skills**: experiments, evidence, recent-paper
-> L38: _Independent community project; not affiliated with or endorsed by OpenAI._
+> L18: research, software, and technical operations work. A skill is closer to a
+> L184: The concise table below is generated from `skills.json`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5969b3416055` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bd0b333b2cfa` · [字段定义](../../DATASET.md)*

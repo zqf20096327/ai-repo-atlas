@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
-**面向渗透测试的 agent 编排引擎，带人工监督与留痕**
+**给渗透测试 agent 提供结构化工作流的 harness**
 
-以 Python 应用形式提供的 prompt 引擎：用户将 agent 指向其本地 API，agent 按预设 workflow.json 与 checklist 在授权范围内执行渗透测试；observations、notes.md 与 findings 列表记录过程与结论，提供证据核查以减少误报。前后端分离：API 面向 agent，Web UI 面向人类操作员，通过端口区分权限，默认绑定 127.0.0.1。无数据库、无外部服务，仅需若干 Python 依赖；workflows/checklists 与所用模型解耦，可替换。
+面向渗透测试场景的开源 agent harness：用户将 agent 指向 shiftGrid 的 API，agent 依据 workflow.json 提示引擎与清单在授权范围内执行测试。observations、notes.md 与 findings 列表记录全部动作，提供透明度与可追溯性，可在任意时刻切换 agent 或由人工继续测试。纯 Python 应用，无数据库与外部服务，本地运行绑定 127.0.0.1，API 与 Web UI 分端口分别供 agent 与人类操作者访问。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- workflow.json + checklist 驱动 agent 执行渗透测试流程
-- observations/notes/findings 三层记录，提供过程可追溯性
-- API 面向 agent、Web UI 面向人类，端口隔离权限
-- 证据核查机制用于减少误报
+- workflow.json 作为提示引擎，可自行修改
+- observations/notes/findings 提供全动作记录与追溯
+- API 供 agent、Web UI 供人类操作者，同一后端
+- 默认隔离权限：agent 不可创建/切换项目或设置 scope
 
 ## 适用场景
 
-- 在人工监督下让 agent 按专业 checklist 执行 web 渗透测试
-- 追踪 agent 测试全过程与发现项，避免上下文膨胀
-- 替换或扩展不同模型与 agent（如 scope 控制、reporter agent）
+- 在有授权的渗透测试中让 agent 按清单推进测试
+- 需要人工监督并保留测试过程可追溯记录的场景
+- 切换不同 agent 或模型组合执行同一套测试工作流
 
 ## 场景标签
 
-`网络安全` `Agent 框架` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L10: An open-source **prompt engine** for agentic pentesting with human oversight. You point your agent (or agents) at s
-> L23: - API for Agents : Web UI for humans -> same backend
+> L10: An open-source **harness** for agentic pentesting with human oversight. You point your agent (or agents) at shiftGr
+> L40: - API for Agents : Web UI for humans -> same backend
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `39bdc620512c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `adc23e0c21d8` · [字段定义](../../DATASET.md)*

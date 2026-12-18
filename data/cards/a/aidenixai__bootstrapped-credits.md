@@ -1,10 +1,10 @@
 # aidenixai/bootstrapped-credits
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/aidenixai/bootstrapped-credits) · [官网](https://aidenix.com) · 组织维护
+⭐ 47 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/aidenixai/bootstrapped-credits) · [官网](https://aidenix.com) · 个人维护
 
-**给无融资初创的云与 AI 信用额度申请清单**
+**无需 VC 即可申请的初创云与 AI 免费额度清单**
 
-一份 awesome list，收录面向自筹资金（bootstrapped）公司的云服务与 AI 模型创业信用额度计划：按 AI 模型、服务器存储、增长工具、免申请免费层分类列表，每行标注额度、有效期、是否支持 Claude/GPT/开源模型、维护者实际到手金额与核验日期。维护者是一家自筹资金的数据公司，披露自己以 $0 融资获得 $30,500 额度，并给出申请顺序建议、不可用计划名单与 referral 转售 API key 风险提示。不提供软件，纯信息清单。
+由自筹资金创办的公司维护的 awesome list，汇总可在无投资背景下申请的云与 AI 服务额度计划：按 AI 模型额度、服务器与存储、增长工具、免费层四类组织表格，每行记录自筹公司可获金额、有效期、最近核查日期，并附申请顺序建议、需要融资才划算的清单及转售 API key 的风险提示。作者以自身 $30,500 获批经历为样本，通过 issue 收集社区上报结果。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按类别整理各创业信用计划的额度与有效期，逐行标注核验日期
-- 维护者披露自身 $0 融资获得 $30,500 额度的实测数据
-- 提供从零开始的申请顺序建议与多项经验总结
-- 收录 Groq/Google AI Studio/Voyage AI 等免申请免费层
+- 每条计划标注自筹公司可获金额、有效期与最近核查日期
+- 覆盖 AI 模型（AWS/OpenRouter/OpenAI/Microsoft/Google 等 8 项）与服务器、增长类额度
+- 给出从零开始的申请顺序及需融资才可申请的排除清单
+- 记录额度阶梯机制与 marketplace 扣费等申请陷阱
 
 ## 适用场景
 
-- 无融资初创查找可申请的云与 AI API 免费额度
-- 规划各信用计划的申请时机以避免过期浪费
-- 了解哪些计划对无投资人公司不适用
+- 申请云服务和 AI API 的免费额度时查询哪些计划接受无融资公司
+- 规划额度申请的先后顺序以对齐实际用量、避免过期
+- 核实某项额度计划对自筹公司的实际金额与限制
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L1: # Awesome Bootstrapped Credits
-> L3: **An awesome list of startup credits you can get without VC.**
+> L5: Cloud and AI companies give startups free credit to pay for their services, hoping you stay once it runs out. You ap
 > L39: |Program|Bootstrapped gets|Expires|Claude|GPT|Open models|We got|Checked|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1c10d439585c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `beeeb77a38e9` · [字段定义](../../DATASET.md)*

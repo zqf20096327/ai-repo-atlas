@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
 
-**LEGO 积木搭建 Agent：描述或给图即生成模型与搭建说明**
+**给玩家和创作者：文本/图片提示生成可搭建的 LEGO 模型**
 
-BrickBuilder（Pip）接收文字描述或参考图片，用 LLM 设计 LEGO 模型，经结构与零件可用性检查后输出 3D 预览、搭建说明、零件清单与可下载的 LDraw 文件，并支持继续修改。提供网站、ChatGPT 插件与本地运行三种方式；本地默认无需账号，需要 OpenAI/Anthropic 等 API key。含三个构建 Agent（Pip、Astrology 图像转 LDraw、Fable 脚本式沙箱执行），支持用户自建 Python recipe 与实测连接规则。README 给出各选项在单一湖畔照片上的一次运行成本与零件数对比。
+Pip 是一个 AI agent，接收文本与图像提示，调用 LLM 设计模型并检查可搭建性，输出 3D 预览、搭建说明、零件清单与可下载的 LDraw 文件，支持基于结果继续迭代修改。提供云端托管版（购买 credits 使用），也可用自己的 API key 免费本地运行；本地运行需 Node.js 18+ 与 Python 3.10+，npm install 会下载 LDraw 官方零件库。GPT 模型用 OpenAI key，Claude 模型用 Anthropic key，可选接入 Jev 检索相关搭建示例。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ BrickBuilder（Pip）接收文字描述或参考图片，用 LLM 设计 LEGO 模
 
 ## 能力要点
 
-- 文字或图片输入生成模型、说明、零件清单与 LDraw 文件
-- 三个独立构建 Agent：Pip、图像转 LDraw 的 Astrology、脚本沙箱执行的 Fable
-- Fable 以受限方言、独立进程、无凭证非特权账户运行模型生成的脚本
-- 用户可添加公开 Python recipe 文件，经语义检索被 Agent 选用
+- 文本与图像提示生成可搭建 LEGO 模型，附带搭建说明与零件清单
+- 输出可下载的 LDraw 文件与 3D 预览
+- 支持多模型选择：GPT 走 OpenAI key，Claude 走 Anthropic key
+- 本地运行无需账号，模型保存在本机
 
 ## 适用场景
 
-- 描述想要的模型让 Pip 生成搭建说明与零件清单
-- 用一张照片让 Astrology 设计对应的 LDraw 模型
-- 基于自己的零件库存构建模型
-- 为社区贡献新的搭建 recipe 与连接修复规则
+- 输入一段描述生成一套可实际搭建的 LEGO 模型
+- 上传图片让 agent 设计对应模型并导出零件清单
+- 在已有生成结果上继续提修改意见迭代搭建方案
 
 ## 场景标签
 
- · 领域:创意/3D 建模工具
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: **A LEGO® building agent.** Tell Pip what you want to build, or give it a reference image. BrickBuilder uses an LLM 
-> L24: `npm install` downloads the official LDraw parts library to `~/ldraw` if needed. To use a different library folder,
-> L44: Astrology is an independent image-to-LDraw agent. It designs with physical parts from the Brickwith catalog, render
+> L5: **Pip** is an AI agent that takes text and image prompts and generates a buildable LEGO® set. The agent uses an LLM 
+> L29: `npm install` downloads the official LDraw parts library to `~/ldraw` if needed. To use a different library folder,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `8f0c6816d5f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e789a42feca6` · [字段定义](../../DATASET.md)*

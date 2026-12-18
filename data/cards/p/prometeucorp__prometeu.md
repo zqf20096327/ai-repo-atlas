@@ -1,10 +1,10 @@
 # prometeucorp/prometeu
 
-⭐ 66 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/prometeucorp/prometeu) · [官网](https://prometeu.co) · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/prometeucorp/prometeu) · [官网](https://prometeu.co) · 组织维护
 
-**让开发者并行运行多个 CLI 编码 agent 的桌面管理端**
+**并行运行多个编程 Agent 的开源桌面应用，带 worktree 隔离与 diff 审查**
 
-基于 Tauri 的 macOS/Linux 桌面应用，用于并行运行 Claude Code、Codex、Cursor CLI 和 Antigravity 四种编码 agent：每个任务在独立的 git worktree 中执行，避免多个 agent 编辑同一 checkout；内置统一/分栏 diff 审查、暂存、提交、冲突修复等 Git 视图，以及编辑器、终端、浏览器预览、MCP 服务器、插件与技能。支持从 Linear/GitHub issues 与 PR 启动工作区、本地 token 与成本统计、远程 webhook 监管。各 provider 使用用户自己的账号计费；不提供沙箱隔离。
+基于 Tauri 的 macOS/Linux 桌面应用，用于在同一界面并行运行 Claude Code、Codex、Cursor CLI、Antigravity 四种编程 Agent：每个任务在独立 git worktree 中执行以避免编辑冲突，提供可视化 diff 审查、暂存与合并冲突修复，内置编辑器、终端、浏览器预览、MCP 服务器、插件与技能。用户须自行安装并登录各 Agent CLI，费用由各自账号承担。Windows 已停止维护，Linux 仅保留 Chat 模式。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 为每个任务创建独立 git worktree，实现多 agent 并行且互不冲突
-- 内置可视化 diff 审查、暂存、提交与合并冲突修复
-- 接入 Linear/GitHub issues 与 PR 作为任务来源，并展示 PR 状态通知
-- 本地记录 token 与成本明细，支持按周期与工作区过滤
+- 并行运行 Claude Code、Codex、Cursor CLI、Antigravity 四种 Agent
+- 每个任务独立 git worktree，隔离并行改动
+- 可视化 diff 审查、staging、提交与合并冲突修复
+- 本地记录 token 与费用统计，支持按周期与工作区过滤
 
 ## 适用场景
 
-- 同时在多个终端里跑多个编码 agent 互不干扰
-- 在提交前以图形化 diff 审查 agent 的改动
-- 从 GitHub issue 直接发起一个隔离工作区任务
-- 按工作区统计各 agent 的 token 与费用消耗
+- 同时给多个编程 Agent 派活而不互相覆盖代码
+- 提交合并前可视化审查 Agent 的改动
+- 按工作区统计各 Agent 的 token 与费用消耗
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L2: Run Claude Code, Codex, Cursor CLI and Antigravity agents in parallel — each in its own git worktree, with built-in 
-> L24: - Prometeu is free and open source under the MIT license. Each provider uses
-> L31: - **Parallel workspaces:** isolated worktrees, many repositories and a desk that
+> L18: - Run agents in parallel. It is not necessary to move between many terminals.
+> L108: 1. **Connect an agent.** Install Claude Code, Codex, Cursor CLI or Antigravity
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fa62d7b0c732` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7cc30987dca7` · [字段定义](../../DATASET.md)*

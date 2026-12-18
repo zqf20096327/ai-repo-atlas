@@ -4,7 +4,7 @@
 
 **给 AI agent 提供本地持久记忆的 MCP 服务器**
 
-本地优先的 MCP 服务器，用 SQLite 存储（FTS5 关键词 + 可选 sqlite-vec 语义向量）和知识图谱（实体/关系/观察）为 AI agent 提供跨会话持久记忆。支持自然语言时间检索、时间衰减重要性排序、记忆强化/抑制/恢复/导出的生命周期管理，以及对话、任务、待办等结构化上下文。以 npm 包分发，支持 stdio 与 HTTP/SSE 传输，可 Docker 部署；可选 LLM 抽取功能需配置 Ollama 端点。
+以 SQLite 为存储的本地优先 MCP 服务器，为多个 AI agent（Codex、Claude、IDE 集成、自定义客户端）提供共享记忆。检索采用混合方式：sqlite-vec 本地嵌入（默认 all-MiniLM-L6-v2）与 FTS5 关键词合并，支持自然语言时间过滤与重要性衰减排序；同时维护实体/关系知识图谱，可通过 NLP 本地抽取或 Ollama 端点自动提取。记忆可强化、标记过时、恢复或遗忘。需 Node.js 22；better-sqlite3 无预编译时需 Python 与 C++ 构建工具；支持 stdio、HTTP/SSE 及 Docker 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 混合检索：FTS5 关键词与本地嵌入（默认 all-MiniLM-L6-v2）合并排序
-- 实体/关系知识图谱，支持自动抽取、别名、重命名与合并
-- 记忆生命周期可审计：reinforce、outdated/incorrect 抑制、restore、export、forget
-- 单库可被 Codex、Claude、IDE 集成等多个 MCP 客户端共享
+- 混合检索：本地嵌入（all-MiniLM-L6-v2）与 SQLite FTS5 关键词合并
+- 实体/关系知识图谱，支持 NLP 本地或 Ollama 端点自动抽取
+- 自然语言时间查询（last week / in 2025）与重要性时间衰减排序
+- 记忆生命周期可审计：强化、标记过时/错误、恢复、导出、遗忘
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住代码库结构与决策
-- 多个 agent/客户端共享同一份记忆数据库
-- 管理用户偏好与长期任务/待办上下文
+- 让多个 coding agent 共享同一份代码库理解记忆
+- 持久保存用户偏好并在后续会话中召回
+- 在本地维护项目相关的实体关系知识图谱
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A local-first MCP server that gives AI agents shared, durable memory through
-> L12:  desktop clients, IDE integrations, and custom MCP clients.
-> L206: |Memory|`remember_fact`, `remember_facts`, `recall`, `reinforce_memory`, `list_recent_memories`, `forget`, `export
+> L11: - **Shared across agents:** one SQLite database can serve Codex, Claude,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `21d154f1f09a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8ff336567045` · [字段定义](../../DATASET.md)*

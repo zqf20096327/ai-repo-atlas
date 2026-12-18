@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/getsynkora/synkora-ai) · [官网](https://synkora.ai) · 组织维护
 
-**自托管 AI agent 平台：构建、部署、管理多渠道团队 agent**
+**自托管 AI agent 平台：构建、部署并管理多渠道 AI 队友**
 
-面向团队的自托管 AI agent 平台：通过 Web UI 或 REST API 创建 agent，接入 Slack、WhatsApp、Teams、Telegram、网页挂件与 REST API 部署；内置多租户工作区、RAG 知识库（Qdrant/Pinecone/Elasticsearch）、50+ 工具集成、定时任务、HITL 审批、计费与 LLM 成本追踪。LLM 接入经 LiteLLM 支持 OpenAI、Anthropic、Google 等，使用自己的 API key。后端 FastAPI（Python 3.11+），前端 Next.js 15，依赖 PostgreSQL、Redis，Docker Compose 部署并附 Helm charts。MIT 许可。
+自托管的 AI agent 平台，提供 Web UI、多租户工作区、RAG 知识库（Qdrant/Pinecone/Elasticsearch）、50+ 工具集成、MCP 服务器接入、HITL 审批门、计划任务与计费配额。Agent 可部署到 Slack、WhatsApp、Teams、Telegram、网页挂件与 REST API。LLM 通过 LiteLLM 接入多 provider，用户使用自己的密钥；内置 prompt 缓存、响应缓存、模型路由与 Batch API 等成本优化机制。技术栈为 FastAPI + PostgreSQL/pgvector + Redis + Next.js，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多渠道部署：Slack/WhatsApp/Teams/Telegram/网页挂件/REST API 统一平台
-- 经 LiteLLM 的多 Provider LLM 接入，使用自有 key
-- RAG 知识库与 50+ 预置工具集成、MCP server 支持
-- LLM 成本优化：Anthropic prompt caching、Redis 响应缓存、cost-opt 路由、Batch API
+- 多渠道部署：Slack/WhatsApp/Teams/Telegram/网页挂件/REST API
+- 多租户隔离：每租户独立 API key、配额与模型配置
+- 成本优化五机制：prompt 缓存、Redis 响应缓存（6 道正确性门）、成本路由、Batch API
+- Langfuse LLM 可观测性与 Langfuse 追踪集成
 
 ## 适用场景
 
-- 搭建 24/7 客服 agent 并在人工介入时升级
-- 为工程/营销/数据团队部署内部 copilot 接入现有工具
-- 在自有服务器上多租户运营 agent 并按订阅计费
+- 在企业自有服务器上搭建客服/工程/营销 agent 并接入 IM 渠道
+- 对数据仓库做自然语言查询并生成自动化报告
+- 团队需要 HITL 审批与多租户配额的内部 agent 平台
+- 希望用自有 LLM 密钥、无厂商锁定的 agent 部署
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `RAG` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L28: Web UI, multi-tenant workspaces, RAG knowledge bases, 50+ tool integrations, multi-channel deployment, billing, sch
-> L43: - **Platform, not a framework** — No infrastructure code to write. Deploy agents from a web UI or REST API in minut
+> L30: Web UI, multi-tenant workspaces, RAG knowledge bases, 50+ tool integrations, multi-channel deployment, billing, sch
+> L45: - **Platform, not a framework** — No infrastructure code to write. Deploy agents from a web UI or REST API in minut
+> L98: - **Multi-Provider LLM Support**: OpenAI, Anthropic, Google, and more via LiteLLM — use your own keys
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `5b79a93754e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5b37edf3c2ae` · [字段定义](../../DATASET.md)*

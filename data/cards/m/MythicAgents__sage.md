@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/MythicAgents/sage) · 组织维护
 
-**运行在 Mythic C2 内的 AI 操作代理，按审批执行渗透测试任务**
+**Mythic C2 内的 AI 操作员代理：读写操作数据并按批准执行任务**
 
-以 Mythic 容器形式安装的聊天型 AI 代理：读取 Mythic 操作的回调、任务、凭据、文件与 BloodHound 攻击图，以对话模式回答问题，或在监督模式下提出具体 Mythic 任务并在操作者批准后执行；实验性 auto 模式面向 GOAD 实验室目标自主推进。内部为 Supervisor 加六个专家代理的 LangGraph 图，提示词以 markdown 外置可编辑；用持久化的 Engagement State Ledger 在模型上下文之外记录带证明封套的已验证战果。仅在授权环境使用，生产环境行为被声明为尚未充分验证。
+Sage 以 Mythic 容器形式安装到 Mythic 服务器，通过 Mythic API 驱动回调、载荷、任务、凭据等操作面，并结合 BloodHound 图谱进行推理。提供 conversation（只读）、supervised（逐动作审批）与实验性 auto（仅经 GOAD 实验室验证）三种权限模式，运行 observe/model/select/execute/verify 循环。状态记忆保存在模型外的 Engagement State Ledger 数据库中，写入需证据封套与校验哈希。README 声明其处于活跃开发阶段，仅限授权使用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Supervisor + 六专家的 LangGraph 代理图，提示词外置为可编辑 markdown
-- 监督模式逐操作审批卡（Accept/Reject/Respond），auto 模式仅经 GOAD 验证
-- Engagement State Ledger 持久化战果状态，证明封套含 sha256 哈希
-- LLM 判断与确定性执行/验证分离，借鉴 LLM+P 等论文
+- Supervisor 加最多七个专家代理的 LangGraph 代理图，提示词以 markdown 文件外置可编辑
+- supervised 模式逐动作审批卡，auto 模式由确定性控制器拥有执行机制
+- Engagement State Ledger：模型外持久化状态，写入需 proof envelope 与 sha256 校验
+- MCP_Manager 桥接第三方 MCP 服务器，Ghostwriter 代理只读查询报告数据
 
 ## 适用场景
 
-- 红队作业中用自然语言查询当前 Mythic 操作状态与攻击路径
-- 监督模式下让代理起草并逐步执行 Mythic 任务
-- GOAD/CTF 实验室中配置目标让 auto 模式端到端推进
+- 在授权红队行动中以对话方式查询 Mythic 操作状态
+- 由代理提出具体 Mythic 任务并经人工批准执行
+- 基于 BloodHound 图谱分析攻击路径
+- 多天评估中跨会话保存并校正已验证的行动成果
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `0e08ced918d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `24ad4963db83` · [字段定义](../../DATASET.md)*

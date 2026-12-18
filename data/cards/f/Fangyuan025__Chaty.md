@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
 
-**本地开源模型桌面应用：聊天、代码代理、图像音乐生成与文档问答**
+**本地开源模型桌面应用：聊天、编程 agent、图像/音乐/语音一体化**
 
-面向 macOS（Apple Silicon）、Windows 与 Linux 的桌面应用，将本地运行的开源模型整合在一个窗口中：聊天界面（代码高亮、KaTeX、Mermaid、Canvas、网页搜索、历史导出）、针对小模型设计的编码代理（按模型训练格式解析工具调用、边写边校验编辑、五级权限模式、MCP 扩展、SWE-bench 子集自评 15/45）、文生图（stable-diffusion.cpp 与 MLX）、文生音乐（audio.cpp）、本地文档索引与引用式问答、以及 Whisper 语音的实时对话。模型从 Hugging Face 内置商店搜索下载，数据全部留在本地文件夹。
+一款在本地运行开源模型的桌面应用（macOS/Windows/Linux），集成六个功能：聊天、面向小模型的 coding agent、图像生成工作室、音乐生成工作室、本地文档问答与语音对话。模型格式支持 GGUF（llama.cpp，Metal/Vulkan）与 Apple Silicon 上的 MLX，应用内置 Hugging Face 模型商店。无账号、无云端、无遥测，数据全部保存在本地文件夹。编程 agent 支持工具调用格式适配、编辑校验、MCP 服务器扩展与五种权限模式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- GGUF（llama.cpp，Metal/Vulkan）与 Apple Silicon 原生 MLX 双引擎
-- 针对小模型的编码代理：按模型方言解析工具调用、编辑实时校验、失败即验证门控
-- 文生图（stable-diffusion.cpp/MLX）与文生音乐（audio.cpp）工作室
-- 本地文档索引、引用式回答、双主播播客生成与 Whisper 语音对话
+- GGUF（llama.cpp）与 MLX 双引擎原生支持，内置 Hugging Face 模型搜索与下载
+- 面向小模型的 coding agent：按模型训练格式适配工具调用、编辑实时校验、支持 MCP 服务器
+- 本地文档索引与检索问答，支持 PDF/Word/幻灯片等格式并标注引用出处
+- 文本生成图像（stable-diffusion.cpp）与文本生成音乐（audio.cpp）工作室
 
 ## 适用场景
 
-- 在没有网络和云服务的情况下本地使用开源模型聊天与写代码
-- 在笔记本上运行文生图和文生音乐模型
-- 让模型问答自己磁盘上的 PDF、Word、幻灯片等文档
-- 通过语音与本地模型免手操作对话
+- 在笔记本上离线运行本地模型完成聊天与文档问答
+- 用本地小模型驱动 coding agent 修改项目代码
+- 本地生成图像和音乐，无云端依赖
+- 通过语音与本地模型免提交互对话
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `文档问答` · 领域:编码与开发
+`聊天机器人` `编码 Agent` `图像生成` `文档问答` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: Chat, a coding agent, image and music studios, answers from your own documents, and a voice to talk to —
+> L10: on open models running entirely on your own Mac or PC. No account, no cloud, no telemetry.
 > L27: - **One app, six jobs.** Chat, a coding agent, an image studio, a music studio, answers from your own documents, an
 > L29: - **GGUF and MLX, both native.** llama.cpp on Metal or Vulkan on every platform, MLX on Apple Silicon, and a model 
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e6ab8aee452d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d81a61cdbf94` · [字段定义](../../DATASET.md)*

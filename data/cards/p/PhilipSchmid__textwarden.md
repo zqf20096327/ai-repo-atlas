@@ -2,9 +2,9 @@
 
 ⭐ 60 · Swift · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PhilipSchmid/textwarden) · [官网](https://textwarden.io) · 个人维护
 
-**macOS 全系统离线语法检查工具，保护写作隐私**
+**macOS 全系统离线语法检查器，本地保护写作隐私**
 
-面向 macOS 用户的写作辅助应用：通过辅助功能权限读取各应用文本框，默认使用内置 Harper 引擎做英语实时拼写与语法检查，可选用本机 LanguageTool 服务器获得多语言校对。在 macOS 26 及 M 系列芯片上可选启用 Apple Intelligence 的 Quick Rewrite 与 AI Compose（默认关闭）。提供浏览器扩展覆盖 Chrome/Firefox/Safari 等，支持 28 种界面语言、按应用暂停控制与自定义词典。安装为 .dmg，需 macOS 14+ 与辅助功能权限。
+面向 macOS 用户的系统级写作辅助应用：默认捆绑 Harper 引擎对英语做实时拼写与语法检查，可选接入本机运行的 LanguageTool 服务器实现多语言校对，另支持 Apple Intelligence、Ollama 或 OpenAI 兼容服务器完成风格改写与 AI 起草。提供浏览器扩展、28 种界面语言、自定义词典与按应用暂停控制。需 macOS 14+ 与辅助功能权限；AI 功能默认关闭，部分功能需 M 系列芯片与 macOS 26。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 Harper 引擎开箱即用做英语语法检查，默认完全离线
-- 可选连接本机 LanguageTool 服务器实现多语言校对
-- 可选 Apple Intelligence 写作工具：Quick Rewrite、AI Compose、句子简化
-- 浏览器扩展支持 Chrome/Brave/Vivaldi/Firefox/Zen/Safari
+- 默认本地运行：Harper 与本机 LanguageTool 服务器检查语法无需联网
+- 支持 Apple Intelligence、Ollama、OpenAI 兼容服务器或 OpenAI/Anthropic/xAI/OpenRouter 付费模型作为改写提供方
+- 浏览器扩展覆盖 Chrome/Brave/Vivaldi/Firefox/Zen/Safari
+- 69 种语言的排除设置、5 种英语方言与可读性评分
 
 ## 适用场景
 
-- 在 macOS 各应用中实时获得拼写和语法修改建议
-- 多语言写作时接入本地 LanguageTool 服务器校对
-- 选中一段文字用 AI 按指定风格改写或从提示词起草
+- 在 Mail、Slack、微信等 Mac 应用中输入时获得实时拼写与语法建议
+- 在无网环境下对德语、法语、西语等多语言文本做本地校对
+- 选中一段文字按快捷键用指定风格重写，或由提示词起草内容
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L8: TextWarden is a free, open-source writing assistant for macOS. It checks English as you type with bundled Harper. Fo
-> L55: These features are off by default. Grammar checking, spell checking, custom dictionaries, language detection, and r
-> L75: Apple Intelligence features additionally require macOS 26, a supported Mac with an Apple M-series chip, and Apple I
+> L59: These features are off by default. Grammar checking, spell checking, custom dictionaries, language detection, and r
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b5c3ee75e28d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ed43cd532f05` · [字段定义](../../DATASET.md)*

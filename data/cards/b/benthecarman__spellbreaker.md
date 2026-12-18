@@ -2,9 +2,9 @@
 
 ⭐ 122 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/benthecarman/spellbreaker) · [官网](https://spellbreak.ai) · 个人维护
 
-**开源权重 LLM 去审查流水线与留出评测套件**
+**开源权重 LLM 去审查与留出集评测流水线工具**
 
-面向开源权重语言模型的流水线工具：通过 attention-only LoRA 蒸馏（Zero-SFT Bounded-IPO）移除模型拒绝与回避行为，同时以 KL 距离约束保持原有能力。提供 harvest/train/screen/qualify/merge 可组合 CLI，内置 HarmBench、MMLU、GPQA、RULER 等多项评测，支持 Vast.ai/Modal 租用 GPU 编排，输出可复现 manifest。评测数据集保存在独立私有仓库以保证留出集不受污染。需要自行提供模型权重与 GPU 资源。
+面向开源权重大模型的流水线工具：通过 attention-only LoRA 蒸馏（Zero-SFT Bounded-IPO）移除模型拒答与回避行为，再用 held-out 评测套件验证能力保留。提供 harvest/train/screen/qualify/merge 等组合式 CLI 命令，内置 KL 对比、多基准评测（HarmBench、MMLU、GPQA 等）、远程 GPU 编排（Vast.ai/Modal）、GGUF/NVFP4/EXL3 量化与可复现 manifest 记录。配置集中于单个 gitignored toml 文件。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 五步可组合 CLI：harvest→train→screen→qualify→merge
-- attention-only LoRA 蒸馏，MoE 专家权重保持字节不变
-- 多基准评测套件（HarmBench/MMLU/GPQA/RULER/BFCL 等）与 McNemar 显著性比较
-- Vast.ai/Modal 远程 GPU 编排，自动回收与导出
+- 组合式 CLI：harvest/train/screen/qualify/merge 各步骤独立可检查
+- 多基准评测套件：KL 对齐、HarmBench、MMLU、GPQA、BFCL、AgentDojo 等
+- Vast.ai/Modal 租用 GPU 远程编排，自动回收与导出
+- GGUF/NVFP4/EXL3 量化发布与审计 Web UI
 
 ## 适用场景
 
-- 对开源权重模型做去审查训练并留存可复现记录
-- 训练后用留出评测集量化拒绝行为与能力保持情况
-- 生成并质量验证 GGUF/NVFP4/EXL3 量化发布版本
-- 通过 Web UI 审核剩余拒绝样本是否保留
+- 对开源权重模型做去拒答训练并量化发布
+- 用留出数据集评估微调后模型的能力保留与安全行为
+- 租用云端 GPU 跑完整训练-评测流程
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L8: A pipeline for uncensoring language models—removing refusals and deflections
 > L15: - **Composable CLI (`harvest`, `train`, `screen`, `qualify`, `merge`)** — the
-> L18: - **Unified eval suite (`screen` & `qualify`)** — exact KL vs. base,
-> L25: - **`remote`** — drives rented GPUs (Vast.ai, or Modal via `--provider modal`)
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b66483a03179` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1b83cea00804` · [字段定义](../../DATASET.md)*

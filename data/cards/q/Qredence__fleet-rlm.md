@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
 
-**在沙箱中运行递归语言模型处理文件与代码的工作区**
+**面向开发者的递归语言模型运行工作区**
 
-Fleet-RLM 是运行递归语言模型（RLM）的开源工作区：agent 在 Daytona 隔离沙箱中编写并执行 Python，将任务分派给子 agent 并把活动流回工作区。支持上传最大 100 MiB 的表格、CSV、Parquet、PDF 与代码文件，可生成图表、报告等可下载产物；会话可回放并续接；支持钉选/安装技能与过程记忆复用。执行基于 DSPy 的 dspy.RLM，后端 Python/uv，前端 Node/pnpm，Postgres 存储会话与记忆。
+Fleet-RLM 是运行递归语言模型的开源工作区：agent 在隔离的 Daytona 沙箱中编写并执行 Python，将任务部分委派给子 agent 并将其活动流式回传工作区。支持上传最大 100 MiB 的表格/CSV/Parquet/PDF/代码文件，进行数据检查与转换，生成图表、报告等可下载产物；会话可复开回看并续接；支持以 @skill 形式固定复用流程，用 Postgres 存储会话与记忆。执行基于 DSPy 的 dspy.RLM，部署依赖 Neon Postgres 与对象存储。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Fleet-RLM 是运行递归语言模型（RLM）的开源工作区：agent 在 Day
 
 ## 能力要点
 
-- Daytona 隔离沙箱中的 Python 执行与子 agent 任务分派
-- 基于 DSPy dspy.RLM 的递归语言模型执行
-- 上传文件（CSV/Parquet/PDF 等，≤100 MiB）并生成图表与报告产物
-- 会话可回放续接，支持技能（@xlsx 等）与过程记忆复用
+- 在 Daytona 隔离沙箱中执行 Python，并将任务委派给子 agent 流式回传
+- 上传表格/CSV/Parquet/PDF 等文件（≤100 MiB）进行检查、转换并产出图表与报告
+- 基于 DSPy 的 dspy.RLM 执行，会话与记忆由 Postgres 存储，产物存于对象存储
+- 技能（如 @xlsx、@report-writing）可固定复用或从生成的 SKILL.md 安装
 
 ## 适用场景
 
-- 上传电子表格让 AI 检查缺失数据、绘制趋势并导出清洗结果
-- 需要沙箱隔离执行代码的数据与研究任务
-- 将任务拆解给子 agent 并追踪执行过程
+- 上传数据文件后让 agent 检查缺失数据、绘制趋势并导出清洗结果
+- 将长任务拆分给子 agent 并回看执行过程
+- 沉淀可复用的技能与流程记忆供后续会话使用
 
 ## 场景标签
 
-`数据分析` `多智能体` `编码 Agent` `科研工具` · 领域:Agent 开发
+`数据分析` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `deb79c6bb28c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `de23d7a616b6` · [字段定义](../../DATASET.md)*

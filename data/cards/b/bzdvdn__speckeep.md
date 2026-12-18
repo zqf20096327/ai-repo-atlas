@@ -2,9 +2,9 @@
 
 ⭐ 53 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
 
-**为 AI 编码 agent 提供 Proof Cards 任务化工作流的 CLI**
+**给 AI 编码代理的 Proof Cards 任务式开发流程工具**
 
-Go 编写的 CLI 工具，以「Proof Cards」方式管理编码 agent 的任务：每个交付物一张卡片（do.md 含 Goal/AC/tasks/proof），任务关闭需附 checked evidence（Proof: 行），CLI 提供 check/guard/archive 等确定性门禁，并附 GitHub Action 在 CI 中拦截不可关闭的特性。支持 19 个 agent 适配器，init 时向各 agent 的 skills 目录铺设技能文件。npm/原生安装脚本/Homebrew/Scoop/go install 多途径分发；项目自称结果上 agent 首次通过率提升、会话交接上下文成本降低（为项目自述）。
+基于纯文件的 coding agent 工作流管理工具：每个交付物一张任务卡（do.md 含目标/验收标准/任务/Proof 证据），通过 speckeep check、guard、archive 等命令做机器可验证的完成判定，并在 specs 目录旁保留可追溯的历史。为 19 个 agent 适配器（Claude Code、Codex、Cursor、aider 等）以 skills-first 方式铺设技能包，CLI 作为确定性门控主干。npm 提供启动器下载原生二进制，另支持 brew/scoop/go install/源码构建。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Go 编写的 CLI 工具，以「Proof Cards」方式管理编码 agent 的任务
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个任务卡片要求 Proof: 证据行，check/archive 阻断无证据的已完成任务
-- speckeep guard 作为 CI 门禁，PR 中机器可验证特性是否可关闭
-- 19 个 agent 适配器（Claude Code、Codex、Cursor、aider 等），skills-first 铺设
+- 19 个 agent 适配器以 skills-first 方式安装技能包
+- Proof: 证据行机制：已勾选任务无证据则 check/archive 阻断
+- speckeep guard 作为 CI 门控，GitHub Action 开箱可用
 - 支持从 OpenSpec/Spec Kit 导入迁移
 
 ## 适用场景
 
-- 让 AI 编码 agent 在多会话之间保持需求与上下文一致
-- 团队要求每个完成的任务附带可核验证据
-- 在 CI 中强制检查 agent 工作是否满足验收标准
-- 大规模多模块仓库中为 agent 维护模块上下文
+- 让 AI 编码代理跨会话保持需求与上下文一致
+- 在 CI 中机器验证每个功能是否可关闭
+- 在大型单仓中为 agent 维护模块级上下文文档
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: **Proof Cards: task-first development for coding agents.** One card per deliverable, checked evidence for every clo
-> L44: - **19 agent adapters** — Claude Code, Codex, Cursor, Copilot, OpenCode, aider, Amazon Q, Gemini, Jules, Cline, Dev
-> L91: Agent support is **skills-first**: `speckeep init --agents opencode,claude` lays the 2.0 skill pack (`do`, `package
+> L46: - **19 agent adapters** — Claude Code, Codex, Cursor, Copilot, OpenCode, aider, Amazon Q, Gemini, Jules, Cline, Dev
+> L93: Agent support is **skills-first**: `speckeep init --agents opencode,claude` lays the 2.0 skill pack (`do`, `package
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5050d2acbc13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e93fcd0b5399` · [字段定义](../../DATASET.md)*

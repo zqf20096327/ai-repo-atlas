@@ -2,9 +2,9 @@
 
 ⭐ 44 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/3304711297/workbuddy2api) · 个人维护 · 中文 README
 
-**将腾讯 WorkBuddy 订阅转为本地三协议 API 网关的桌面控制台**
+**开发者工具：把腾讯 WorkBuddy 订阅转为本地标准 API 网关**
 
-基于 Tauri v2 的桌面应用与本地 API 网关：网页授权后无需安装原版客户端，将腾讯 WorkBuddy / CodeBuddy 订阅能力转换为 OpenAI Chat、OpenAI Responses 与 Anthropic Messages 三种标准端点，供 CLI 与客户端接入。内置多账号调度（到期日分层、429 自动切号、轮询）、用量统计与请求快照调试台，全部凭据仅存本机，默认监听 127.0.0.1。Windows 提供内置 Python 运行时的 NSIS 安装包；源码构建需 Node.js、Rust 与 Python。
+以 Tauri v2 桌面应用形态提供的本地 API 网关，无需安装原版客户端，通过浏览器网页授权获取凭据后，将腾讯 WorkBuddy / CodeBuddy 订阅能力转换为 OpenAI Chat、Anthropic Messages 与 OpenAI Responses 三种标准协议端点（默认监听 127.0.0.1:8787），供 Codex CLI、Claude Code CLI 等编码智能体直连使用。提供多账号到期日分层调度、429 Failover 切号、用量统计、请求快照调试台，以及本地凭据存储、CSRF/DNS Rebinding 防护与日志脱敏。NSIS 安装包内置 Rust 边车，无需 Python；亦可源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 原生提供 /v1/chat/completions、/v1/messages、/v1/responses 三协议端点
-- 多账号分层调度、Failover 切号与配置热加载
-- 用量趋势图表与最近 200 条请求快照调试台
-- 凭据本地存储、Host/Origin 双校验与日志自动脱敏
+- 原生三协议端点：/v1/chat/completions、/v1/messages、/v1/responses
+- 多账号到期日分层调度、Failover 切号与轮询负载均衡
+- 凭据 100% 本机存储，含回环绑定、Host+Origin 双校验与日志脱敏
+- 用量分析下钻与最近 200 条请求快照调试台
 
 ## 适用场景
 
-- 让 Claude Code、Codex CLI 通过本地端点使用 WorkBuddy 订阅额度
-- 在 Cherry Studio、NextChat 等 OpenAI 兼容客户端中接入
-- 管理多个账号的额度消耗与到期时间
+- 让 Codex CLI / Claude Code CLI 通过本地网关使用 WorkBuddy 订阅模型
+- 管理多个 WorkBuddy 账号并优先消耗临期额度
+- 在 Cherry Studio、Cline、NextChat 等客户端中统一接入本地 API 地址
+- 排查请求失败原因并回放脱敏后的历史请求
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L17:  A standalone Tauri v2 desktop console & local tri-protocol API gateway converting Tencent WorkBuddy / CodeBuddy su
-> L113: 本地服务默认监听 `http://127.0.0.1:8787`，提供以下标准 API 与工具端点：
+> L87: ### 🔄 原生三协议全兼容 (Tri-Protocol Engine)
+> L139: > **零 Python 运行时依赖的原生 Rust 内核**：NSIS 安装包（`workbuddy2api_x.y.z_x64-setup.exe`）直接内置静态编译的 Safe Rust 边车可执行文件（`workbudd
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `3ba27db0a88e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `486963ecfb01` · [字段定义](../../DATASET.md)*

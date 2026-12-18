@@ -2,9 +2,9 @@
 
 ⭐ 52 · 推送 2026-12-14 · [GitHub](https://github.com/beyefendi/awesome-llm-security) · 个人维护
 
-**面向安全从业者的 LLM/Agent 安全工具与资源清单**
+**LLM 安全工具与研究资源清单（扫描器/渗透代理/论文）**
 
-以目录形式组织的 LLM 与 Agent 安全资源聚合清单，按类别收录条目：多用途模型扫描器、MCP 与 Agent 扫描器、RAG 安全、提示注入、自主渗透测试 Agent 等。每条条目附一句话说明并标注 GitHub stars 数，涵盖 promptfoo、Garak、DeepTeam 等工具及大量渗透测试 agent 项目。清单本身不提供安装与运行说明，定位是资源索引而非可运行产品。
+收录 LLM 安全领域的资源清单，按类别组织：多用途模型扫描器（promptfoo、Garak、DeepTeam 等）、MCP 与 Agent 扫描器、RAG 安全、提示注入攻击与防御数据集，以及大量自主渗透测试代理框架。条目为 GitHub 仓库与资源链接，附一句话说明。未提供安装步骤或使用文档，仅作目录导航用途，供安全研究人员与红队人员检索工具。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 12 个分类组织工具与文献条目
-- 收录模型扫描、MCP/Agent 扫描、RAG 安全、提示注入、渗透测试 agent 等类别
-- 每条附一句话功能说明与 GitHub stars 数
+- 多用途模型扫描器分类：promptfoo、Garak、LLM Guard 等
+- MCP 与 Agent 安全扫描器分类（MCP Scanner、Agentic Radar 等）
+- 收录 15k+ 样本的越狱数据集与提示注入工具
+- 大规模自主渗透测试代理清单（含 Kali 沙箱、MCP 驱动工具等机制描述）
 
 ## 适用场景
 
-- 为 LLM 应用挑选安全扫描与红队测试工具
-- 了解 agent 安全与提示注入领域的工具生态
-- 查找渗透测试 agent 相关的开源项目
+- 查找 LLM 红队测试与漏洞扫描工具
+- 调研提示注入与越狱攻防数据集
+- 检索面向 agent 工作流的威胁建模与审计工具
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L1: # 🤖 Awesome LLM Security Awesome
 > L7: ## 🛠️ Tools
+> L25: ### 🤖 MCP & Agent Scanners
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `583d0d3d0022` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f88484aa9dec` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · C · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
 
-**离线手机研究助手：断网时回答问题并展示出处**
+**手机端离线 AI 研究助手，答案附来源引用**
 
-面向 Android（另有 iOS/macOS 仓库）的本地语言模型应用，将语言模型与知识库（英文/葡萄牙文百科、主题包）装到手机上，在无网络环境下回答问题，每条答案给出可点击的引用段落；也支持读取用户本地 PDF/笔记。无账号、无服务器、不依赖 Google Play Services，数据不出手机。基于 Kotlin 与 llama.cpp，MIT 许可；提供插件系统（计算器、距离、事实卡、作图、PDF 导出等）与离线 APK 打包分支。
+运行在 Android 手机上的开源离线研究助手：内置语言模型（基于 llama.cpp，Kotlin 原生实现）与本地知识库，可在无网络状态下回答问题，每条答案附带可点开的来源引用（Wikipedia、知识包、本地文档）。无需账号、服务器或 Google Play Services，数据不出手机。安装方式为下载 APK 或从源码构建；支持插件扩展（计算器、PDF 生成、事实核对等），另有 iOS/macOS 独立仓库。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 模型与知识库完全本地运行，支持飞行模式使用
-- 每条答案附带可点击的来源引用段落
-- 插件系统：计算器、距离、事实、作图、PDF 导出等
-- Kotlin + llama.cpp 原生实现，MIT 许可
+- 离线运行：语言模型与知识库均在手机本地，飞行模式下可回答
+- 每条答案附来源引用，可点开查看原文段落
+- 知识包可选：英语/葡萄牙语 Wikipedia，344 MB 至 13.1 GB 多种规模，含主题包
+- 插件系统：内置计算器、Designer（手机端绘图）、Guard（数字自检）等可开关工具
 
 ## 适用场景
 
-- 飞机、野外、断网等无网络环境下查询资料
-- 不上传的前提下就自己的 PDF 和笔记提问
-- 为完全离线的手机设备打包离线 APK
+- 无网络环境（航班、野外、断电）下查阅资料并提问
+- 在手机上对自己的 PDF 和文档做本地问答
+- 需要答案可溯源核验的离线研究场景
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11:  AI that works when the internet doesn't.
-> L12:  An open-source research assistant that runs on your phone and shows where every answer came from.
-> L23: language model and a whole library on your phone, answers in airplane mode, and shows you the
-> L34: - **Open source.** Native Kotlin on llama.cpp, MIT
+> L22: Ask anything, anywhere: on a plane, deep in the backcountry, in a blackout. BOAR puts a
+> L35: - **Open source.** Native Kotlin on llama.cpp, MIT
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e37e2204bc74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0a93ee0ad1ba` · [字段定义](../../DATASET.md)*

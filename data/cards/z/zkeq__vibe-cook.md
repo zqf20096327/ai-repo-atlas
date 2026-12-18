@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/zkeq/vibe-cook) · [官网](https://cook.corerevive.cn) · 个人维护 · 中文 README
 
-**把 HowToCook 菜谱做成沉浸式逐步烹饪 App**
+**面向下厨用户，把 HowToCook 菜谱做成一步步引导的烹饪 App**
 
-基于 Next.js 的 PWA 烹饪应用，将社区项目 HowToCook 的 Markdown 菜谱经 LLM 结构化为 JSON 分步数据，提供食谱墙、全解图、全屏单步烹饪模式（计时器、打勾、屏幕常亮）与购物清单。语音控制基于 sherpa-onnx 关键词识别（WASM）在本机离线运行；另含可选的选菜与厨师 AI Agent，调用 DeepSeek 官方 API，未配置 Key 时 Agent 返回 503、其余功能不受影响。应用程序代码为 BUSL-1.1，2030 年后转 GPL v2+，结构化数据集以 The Unlicense 开放。
+基于 HowToCook 社区菜谱的沉浸式烹饪应用：菜谱经 LLM 结构化为 JSON 分步数据并生成配图，前端以全屏单步引导、计时器、完成打勾的方式带领用户完成一道菜。功能含食谱墙浏览搜索、全解图、购物清单份量缩放、基于 sherpa-onnx WASM 的本机离线语音指令控制。AI 部分为可选的选菜与厨师 Agent，走 DeepSeek 官方 API，未配置 Key 时其余功能不受影响。应用代码为 BSL-1.1，生产使用需商业授权，2030 年起转 GPL；菜谱数据集以 The Unlicense 开放。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 全屏单步烹饪模式：计时器、完成打勾、屏幕常亮
-- sherpa-onnx 关键词识别（WASM）离线语音控制，录音不上传
-- 可选选菜/厨师 Agent，调用 DeepSeek 官方 API
-- 结构化菜谱 JSON 与配图以 The Unlicense 开放给社区
+- HowToCook Markdown 经 LLM 结构化为 JSON 分步菜谱并生成配图
+- sherpa-onnx 关键词语音控制，WASM 本机运行、离线可用
+- AI 选菜与带上下文的 AI 厨师 Agent（可选，DeepSeek API）
+- PWA 及 macOS/Windows（MyGo）、Android/iOS（Capacitor）客户端
 
 ## 适用场景
 
-- 跟着分步引导和语音翻页做完一道菜
-- 告诉 AI 冰箱里有什么食材，让它配今晚的菜
-- 做菜过程中向 AI 厨师询问火候和配料替代
+- 做饭时全屏单步引导跟做菜谱，手上沾油用语音翻步骤
+- 告诉 AI 冰箱里有什么，让它帮忙决定今晚吃什么
+- 做菜过程中随时问火候、配料替代等疑问
+- 按用餐人数自动缩放份量并生成购物清单
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: HowToCook 的程序员菜谱，做成全屏、沉浸、一步一步带你做完的烹饪 App。
 > L40: |🥗|**AI 选菜**|告诉它冰箱里有什么，帮你配今晚吃什么|
-> L87: |Agent|EdgeOne Makers（选菜 / 厨师），模型走 DeepSeek 官方 API|
+> L89: |Agent|EdgeOne Makers（选菜 / 厨师），模型走 DeepSeek 官方 API|
+> L152: 3. 重新部署或重启 `makers dev` 生效。没有配 Key 时 Agent 接口会返回 503，前端其余功能不受影响。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9d15da581841` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `95b3e5cbf2b7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/) · 个人维护 · 中文 README
 
-**把截图/需求文档/RP源转成可编辑原生 Axure 原型的 AI 生成工具**
+**把截图/PRD/RP源转成可编辑 Axure 原型的 AI 工具**
 
-面向使用 Axure RP 9/11 的设计与产品人员：输入截图、简报、PRD 或 RP/1 源文件，经由截图描摹或文本编写流程生成 RP/1 设计源，编译为原生可编辑的 .rp 项目，同时提供浏览器预览与 HTML/CSS/JS 导出。提供 Studio 画布（人与 agent 均可分层编辑）、CLI 与 MCP server 三种入口；内置结构检查、浏览器交互验证与 Axure 保存/重开三层验收。原生 .rp 生成本地编译需要 Node.js 18+、Python 3.10+，以及可选的本地 Axure 与自存空白项目。
+return_rp 提供从设计输入到 Axure 原型的生成管线：截图经 tracing 管线、PRD/简报直接转为 RP/1 文本设计源，再编译为原生 .rp 工程，所有控件保持可编辑。提供 Studio 画布（人与 agent 共同编辑）、CLI、MCP server 与面向 Claude/ChatGPT/DeepSeek 的 Agent Skill。支持 RP 9 与 RP 11 双向同管线，输出含浏览器预览、HTML/CSS/JS 导出与结构/验收报告。运行需 Node.js 18+ 与 Python 3.10+；生成原生 .rp 需本地 Axure（可选）。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 输出原生 .rp 而非截图或 HTML，组件在 Axure 中仍可编辑
-- RP/1 文本源文件支持分层查询、定向修改与版本化
-- RP 9 与 RP 11 共用同一 CLI/MCP/Studio 管线，能力差距以显式诊断报告
-- 提供 Studio 画布、CLI 与 MCP server 三种接入方式
+- 输出原生可编辑 .rp，支持 RP 9 / RP 11 同一管线与显式能力边界报告
+- RP/1 文本设计源支持版本管理与按层修订
+- 提供 Studio 画布、CLI、MCP server 与 Agent Skill 多种入口
+- 三层验收：结构检查、浏览器交互、Axure 保存/重开
 
 ## 适用场景
 
-- 把设计稿截图转成可在 Axure 中继续编辑的原生原型
-- 用文字简报/PRD 快速起草多页面交互流程并验证导航
-- 以 RP/1 源文件形式对原型做版本化与局部迭代
-- 通过 MCP 让 agent 在 Studio 画布上起草并验收原型
+- 把设计稿截图或 PRD 转成可在 Axure 中继续编辑的原型
+- 通过 MCP 让 Claude/ChatGPT 等 agent 起草并分层修改原型
+- 在交付前用浏览器预览与结构检查验证导航与状态
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L1: return_rp — AI drafts. Axure finishes. Turn a screenshot, brief, or RP/1 source into a native, editable Axure .rp.
-> L37: 1. **Write intent as source.** Screenshots go through the tracing pipeline; briefs and PRDs become RP/1 directly. P
+> L20: |A screenshot, a brief, a PRD, or RP/1 source|A native `.rp`, a browser preview, HTML / CSS / JS export, and struct
+> L125: |Node.js|18+|CLI, MCP, Studio and tests|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `083bf264b7e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8ab8c292062e` · [字段定义](../../DATASET.md)*

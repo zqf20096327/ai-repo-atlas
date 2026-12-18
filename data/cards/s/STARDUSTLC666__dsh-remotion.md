@@ -2,15 +2,15 @@
 
 ⭐ 51 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的 React 视频创作插件：生成并导出 MP4**
+**DSH 插件：用 React+Remotion 生成并本机渲染 MP4 视频**
 
-面向 DeepSeek Harness 宿主的插件，将 React 工程制作为视频：内置 OP-DSH 多轨导演台界面（实时监看屏、24-LED 矩阵、可擦洗三轨时间轴）、13 个官方 Remotion 技能（固定 4.0.545）、模板库与素材排序，支持 Remotion Studio 预览与本机渲染导出高清 MP4 并保留可编辑工程备份。通过 DSH 插件面板或 `dsh plugin` 命令安装，要求宿主版本 >=0.2.2-rc.1，首次使用需显式准备官方渲染环境。
+DeepSeek Harness 的视频制作插件：从模板起步编排镜头、素材与音轨，在 Remotion Studio 逐帧核对动效，之后在受管理渲染环境中本机导出 MP4 并保留可编辑源码。内置 13 个固定版本（4.0.545）的官方 Remotion 技能与多场景模板，提供导演台监看界面、13 套主题与中英双语字体。首次使用需显式准备渲染环境；要求 DSH >=0.2.2-rc.1、Node >=24.9.0，渲染工具由本插件管理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OP-DSH 多轨导演台：实时监看屏、24-LED 矩阵与可擦洗三轨时间轴
-- 内置 13 个官方 Remotion 技能（固定版本 4.0.545）与多场景模板库
-- 启动官方 Remotion Studio 预览，本机渲染导出高清 MP4 并保留可编辑备份
-- 13 套明亮风格主题与 8 套中英双层字体，跨插件实时同步
+- 在 DSH 中将 React 工程编排为视频并逐帧预览
+- 本机导出高清 MP4 并保留 React 源码以便继续修改
+- 内置 13 个官方 Remotion 技能与多场景模板
+- 13 套主题与 8 套中英双语字体跨插件同步
 
 ## 适用场景
 
-- 在 DSH 中把 React 工程制作成视频并导出 MP4
-- 用模板批量产出标题、产品介绍或图片轮播短片
-- 通过多轨时间轴擦洗预演分镜后再渲染成片
+- 为产品介绍、标题卡或图文轮播快速生成短视频工程
+- 在 Studio 中逐帧核对动效与音轨后导出 MP4
+- 保留源码持续迭代成片并从导出记录取回旧版
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: > **在 DeepSeek Harness 中用 React 创作、预演并导出高清 MP4 视频。**
-> L32: 在 DSH 桌面版「插件」面板安装 `dsh-remotion`，或使用命令行：
-> L35: dsh plugin --profile desktop add dsh-remotion
+> L7: 从 DeepSeek Harness 中的 Remotion 模板开始，安排镜头、素材和音轨，在 Remotion Studio 检查每一帧。导出 MP4 时保留工程源码，后续可以继续改组件。需要 DSH `>=0.2.2-rc.1
+> L20: |**官方技能与模板库**|内置 13 个官方 Remotion 技能（固定版本 `4.0.545`）与多场景模板，支持工程检索、素材上传排序与归档恢复|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `1ebb5bdae763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `127d950b8381` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/remete618/widemem-ai) · [官网](https://widemem.ai) · 个人维护
 
-**本地优先的 LLM 应用/agent 记忆层：抽取事实并管理长期记忆**
+**给 LLM 应用和 agent 的本地记忆层：事实抽取、冲突消解与置信检索**
 
-面向开发者的 Python 库，为 LLM 应用和 agent 提供长期记忆层：从对话中抽取事实，按重要性（LLM 打分 1-10）与新旧程度加权检索，用单次 LLM 调用批量解决矛盾（ADD/UPDATE/DELETE），检索返回 HIGH/LOW 等置信度。默认全本地运行：Ollama 做 LLM、sentence-transformers 做嵌入、FAISS 与 SQLite 做存储，OpenAI/Anthropic 为可选。另提供 MCP server、LangChain Retriever 与 REST server 集成。YMYL 保护为启发式，非高可用保障。
+以 Python 库与 MCP 服务器形式提供的本地记忆层：从对话中抽取事实、按重要性与时间衰减排序、一次 LLM 调用批量消解矛盾（ADD/UPDATE/DELETE），检索结果附带 HIGH/MODERATE/LOW/NONE 置信度。默认全本地运行（Ollama、sentence-transformers、FAISS、SQLite），云提供方（OpenAI/Anthropic）为可选项；另提供 REST 服务器与 LangChain Retriever 集成。基准 LoCoMo 得分 55.15%，处于其对比页八系统下半区，且本地默认路径未跑基准。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 重要性打分与衰减加权检索，支持 fast/balanced/deep 三种模式
-- 单次 LLM 调用批量解决事实矛盾
-- 检索返回四级置信度，支持 '我不知道' 场景
-- 默认 Ollama + sentence-transformers + FAISS 全本地栈，云厂商可选
+- 事实抽取 + 一次 LLM 调用的批量矛盾消解（ADD/UPDATE/DELETE）
+- 检索返回四档置信度，agent 可据此拒答
+- 默认 Ollama + sentence-transformers + FAISS + SQLite 全本地栈，可离线运行
+- MCP server 适配 Claude Desktop 与 Cursor，附 REST 服务器与 LangChain Retriever
 
 ## 适用场景
 
-- 为 agent 添加跨会话的长期记忆
-- 本地离线运行的记忆层，数据不出本机
-- 通过 MCP 接入 Claude Desktop / Cursor 等客户端
-- 健康/财务等关键事实启用重要性下限与强制矛盾检查
+- 给 Claude Desktop/Cursor 等客户端加本地长期记忆
+- 让 agent 记住用户偏好与健康等 YMYL 事实并检测矛盾
+- 数据不出本机的自托管记忆存储
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L12: widemem is a local-first memory layer for LLM apps. It extracts facts from conversations, ranks them by importance 
-> L120: widemem is developer infrastructure, provided under Apache 2.0 as is. It is not medical, legal, tax or financial a
+> L122: widemem is developer infrastructure, provided under Apache 2.0 as is. It is not medical, legal, tax or financial a
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b794ab1a3d59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `33008effbe3f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · 个人维护
 
-**自托管知识库平台：以 Markdown 存储、由 AI 维护的团队 wiki**
+**自托管 AI 维护的本地 Markdown 知识库平台**
 
-基于 Karpathy LLM Wiki Pattern 的自托管知识管理应用，面向组织、高校与研究环境的团队和管理员。三层架构：raw/ 归档原始文档，wiki/ 存放 LLM 维护的互链 Markdown，CLI（wiki.sh）与 agent 配置定义工作流。提供 Web UI（FastAPI）、REST API 与 MCP 接口；写入采用 OKF v0.3 元数据模型，搜索基于 BM25/FTS5 与嵌入同步。支持用户管理、API-Key/MCP-Key、审计日志、备份、版本历史（最多 30 个快照）。AI 摘要在无模型时可回退为确定性抽取式摘要；PDF 导出需可选依赖 weasyprint。
+面向组织、高校与科研环境的自托管知识管理应用：以可读 Markdown 存储词条、归档原始来源文档，提供 Web UI、REST API 与 MCP 接口供人和 AI agent 读写。采用 OKF v0.3 元数据模型与 Matrix 索引，CLI（wiki.sh）覆盖初始化、摄取、搜索、导出、备份、自更新等操作。摄取摘要使用所配置的语言模型生成，无模型时回退为确定性抽取式摘要；词条含来源引用区、版本历史（每页最多 30 版）、基于 SQLite 的审计日志与用户/API-Key/MCP-Key 管理。以 start.sh 启动 FastAPI/Uvicorn 服务运行。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- wiki.sh CLI 覆盖 init/ingest/search/lint/sync/export/history 等操作
-- Web 界面含双模式编辑器、离线知识图谱（Barnes-Hut 物理、懒加载）
-- REST API 与 MCP 接口供 AI agent 读写；API-Key 与按用户 MCP-Key 管理
-- SQLite 审计日志、服务器备份、无 Git 的日期版本历史
+- 支持 Ollama 作为语言模型后端，摘要生成无模型时回退确定性抽取式摘要
+- 提供 Web UI、REST API 与 MCP 三种访问接口，供人和 AI agent 使用
+- CLI wiki.sh 覆盖摄取、BM25 全文搜索、lint 健康检查、备份与一键自更新
+- 用户管理、API-Key/MCP-Key 权限编辑与 SQLite 审计日志（可导出 JSON/CSV）
 
 ## 适用场景
 
-- 团队内部自托管 wiki 与文档归档
-- 让 AI agent 通过 MCP 接口维护和检索知识库
-- 从网页、文件、文本批量摄取资料生成带来源引用的 wiki 页面
+- 团队在本地自托管知识库并让 AI agent 协助维护词条
+- 把文章、PDF、网页归档为带来源引用的结构化 wiki 页面
+- 通过 MCP 接口让 Claude、Cursor 等 agent 远程访问和更新知识库
+- 需要审计日志、备份与用户权限控制的组织知识管理
 
 ## 场景标签
 
-`知识库管理` `知识图谱` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: LLMWikiNG is a self-hosted knowledge management application for teams and administrators in organizations, universit
-> L65: * **⚙️ Settings & Keys Management**: Central configuration page with tabs for language selection, **Appearance (Dar
+> L31: * `./wiki.sh ingest ` – Reads and archives a source, creates/updates a wiki page with a model-generated summary whe
+> L62: * **⚙️ Settings & Keys Management**: Central configuration page with tabs for language selection, **Appearance (Dar
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `12bcf18aa3d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `37e1089c5d09` · [字段定义](../../DATASET.md)*

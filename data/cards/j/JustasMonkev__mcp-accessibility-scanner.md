@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
 
-**让编码 Agent 对网页执行无障碍审计的 MCP 服务器**
+**供编程 agent 调用的网页无障碍审计 MCP 服务器**
 
-基于 axe-core 的 MCP 服务器，供 Claude Desktop/VS Code/Claude Code 等编码 Agent 调用：可导航页面、执行 WCAG 2.0/2.1/2.2 自动检查、键盘焦点测试、可访问性树审计、文本间距检查，并保存带修复建议的 JSON 报告与标注截图。提供 stdio/交互式 REPL/浏览器扩展三种运行模式，支持 npm 全局安装、Docker 镜像（含 Chromium）与源码构建。README 明确声明自动检查不能证明 WCAG 合规，仍需人工无障碍测试；无生成的 HTML 报告面板。
+基于 axe-core 的 MCP 服务器，接入 Claude Desktop、VS Code、Claude Code 等编程 agent，提供 scan_page、audit_keyboard、audit_screen_reader、audit_text_spacing 等工具，对网页执行 WCAG 2.0/2.1/2.2 检查、键盘焦点测试与可访问性树审计，输出 JSON 报告和带标注截图。支持 stdio 与 HTTP 传输、交互式 REPL、浏览器扩展模式与移动设备模拟。README 明确自动检查不能证明 WCAG 合规，仍需人工测试；audit_screen_reader 不使用真实屏幕阅读器。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- scan_page 可生成标注 PNG 截图并返回带 JSON 节点详情与修复链接的检查结果
-- 覆盖 WCAG 2.0/2.1/2.2 (A/AA/AAA) 自动检查与键盘、表单校验、屏幕阅读器树审计
-- 支持 MCP stdio、interactive REPL、浏览器扩展三种 CLI 模式与移动设备模拟
-- 提供 Docker 镜像（预装 Chromium）、VS Code 一键配置与 Compose 部署
+- 提供 axe 扫描、键盘操作、表单校验、文本间距、可访问性树审计等 MCP 工具
+- scan_page 可生成带规则标注的全页截图（annotateScreenshot）
+- npm/Docker/VS Code 多种安装方式，Docker 镜像内置 Chromium
+- 支持交互式 REPL 终端模式与浏览器扩展连接模式
 
 ## 适用场景
 
-- 在编码 Agent 工作流中对我开发的网页自动跑无障碍检查
-- 生成带标注截图与修复建议的审计报告供团队评审
-- 本地开发时用键盘导航与表单校验审计定位交互问题
+- 在编程 agent 里对本地开发中的网页跑无障碍检查
+- 生成带违规标注的截图和 JSON 审计报告供团队复查
+- 用 REPL 手动逐页测试键盘导航与屏幕阅读器树
 
 ## 场景标签
 
- · 领域:开发者工具/网页无障碍
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: Accessibility checks inside your coding agent: axe scans, keyboard-focus checks and repeatable reports.
 > L9: This MCP server lets your coding agent inspect a page, run axe checks, exercise keyboard focus and save findings for
-> L156: When launched without a subcommand, the process starts an MCP server that communicates over stdio. This is the mod
+> L23: Add this stdio server to your coding agent's MCP configuration, then restart or reconnect the client:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `de75e59ca50c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2502e0257f2e` · [字段定义](../../DATASET.md)*

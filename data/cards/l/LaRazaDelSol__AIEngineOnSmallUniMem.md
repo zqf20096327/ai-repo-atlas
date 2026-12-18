@@ -2,9 +2,9 @@
 
 ⭐ 50 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LaRazaDelSol/AIEngineOnSmallUniMem) · 个人维护
 
-**在 PS5 Linux 上以流式方式运行 125B MoE 大模型的推理引擎**
+**在 PS5 Linux 上以 SSD 流式运行百亿级参数 LLM 的推理引擎**
 
-用 C++20 与 GLSL 针对 PS5（Linux）单一硬件从零编写的流式推理引擎：利用 16 GB 统一内存、Vulkan 计算访问主机 GPU，并通过 io_uring/O_DIRECT 与 dma-buf 把 24,576 个专家从 M.2 SSD 零拷贝流入槽池。支持 262k 上下文、OpenAI/Anthropic 兼容 HTTP API（流式、工具调用）及仪表盘，提供 systemd 开机自启与无主机冒烟测试。限制：仅适配 PS5 固件 13.00 与特定内核，需已能引导 Linux 的主机，不含越狱说明。
+用 C++20 与 GLSL 从零编写的流式推理引擎，目标平台限定为刷 Linux 的 PS5 主机（16 GB 统一内存 + GFX1013 GPU 的 Vulkan 计算 + M.2 NVMe SSD）。核心机制：EXL3 量化专家从 SSD 经 io_uring/O_DIRECT 零拷贝流入 GPU 就地读取、逐 token 单命令缓冲、路由预测提前读、MTP 投机解码与 cache-aware 路由。提供 OpenAI/Anthropic 兼容 API（:8081）与聊天仪表盘（:8080），支持 Qwen3.8/Qwen4/GLM/DeepSeek 四个模型引擎，README 明确不包含 PS5 越狱说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- EXL3 量化专家（2.68-3.18 bpw）+ 零拷贝 SSD 流式加载，约 12 GiB 专家池
-- _decode 49-57 tok/s、262k 上下文、SSD 上恢复 12 万 token 对话约 1 s
-- OpenAI/Anthropic 兼容 API（:8081）与仪表盘/聊天（:8080）
-- 路由预测与 MTP 投机解码、cache-aware routing
+- Qwen3.8 125B MoE 在 PS5 上实现 49-57 tok/s 解码、262k 上下文
+- io_uring + dma-buf 零拷贝将 24,576 个专家从 SSD 流式送入 GPU 槽池
+- 提供 OpenAI/Anthropic 兼容 HTTP API 与仪表盘，systemd 开机自启
+- 四个引擎分支（Qwen3.8/Qwen4-35B/GLM-5.3-Flash/DeepSeek-V4.1）脚本切换
 
 ## 适用场景
 
-- 在没有传统独立显卡的 PS5 主机上本地运行大模型推理
-- 为兼容 OpenAI/Anthropic 协议的客户端提供本地推理服务端
-- 研究小内存统一内存架构下的专家流式推理方案
+- 在不改装 PC 的情况下把旧 PS5 变成本地 LLM 推理服务器
+- 研究 16 GB 统一内存 + SSD 流式推理的极限与瓶颈
+- 通过 OpenAI 兼容 API 给局域网内客户端提供本地模型服务
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: A streaming inference engine that runs **Qwen3.8-Flash-Next**, a 125B-parameter mixture-of-experts model, on a
 > L22: |API|OpenAI- and Anthropic-compatible HTTP API on `:8081` (streaming, tool calls, thinking); dashboard and chat on 
+> L7: Written from scratch in C++20 and GLSL for this one machine. No llama.cpp, no ROCm (the PS5 GPU, GFX1013, has no
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `ba7340fda910` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `87c42b3aab5c` · [字段定义](../../DATASET.md)*

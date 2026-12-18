@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://simulusion.co/docs) · 个人维护
 
-**面向 RL 研究者的 PyTorch 世界模型库：多算法统一 API 训练与部署**
+**研究者的 PyTorch 世界模型库：统一 API 训练与部署多种算法**
 
-一个模块化 PyTorch 库，将 Dreamer（v1-v3）、PlaNet、IRIS、JEPA、DIAMOND、DiT、Genie 等世界模型算法族纳入统一的 create_config/create_model/make_env 工厂 API，支持同代码切换算法对比、共享 Trainer 与 YAML 运行配置、从录制数据（含 LeRobot 机器人数据）训练世界模型，并提供 ONNX/TorchScript/TensorRT 导出与 Gymnasium、DMC、MuJoCo、Atari 等环境适配。原名为 TorchWM，1.0 起更名并以 simulusion 包发布于 PyPI。示例 demo 在笔记本 GPU 上可复现。
+以统一 PyTorch API 收录世界模型主要算法族（Dreamer v1-v3、PlaNet、IRIS、JEPA、DIAMOND、DiT、Genie），通过 create_config/create_model/make_env 工厂调用，可下钻到编码器、解码器与潜动力学骨干自行组合架构。内置 Gym/Gymnasium、DMC、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配器与 ONNX/TorchScript/TensorRT 导出；支持 YAML 运行配置、LeRobot 机器人数据读取、可自托管的训练监控平台。从 PyPI 安装，依赖 PyTorch。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一 WorldModel 协议与 Trainer，算法经工厂函数一键切换
-- 支持 12 种算法注册表条目，含 DreamerV3 跨域固定超参与 12M-400M 尺寸预设
-- 内置 Gym/Gymnasium、DMC、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配
-- 支持 ONNX / TorchScript / TensorRT 导出与 LeRobot 数据读取
+- 14 个算法注册表条目，统一 WorldModel 协议与共享 Trainer
+- 环境适配器（Gym/DMC/MuJoCo/Brax/Atari/Unity ML-Agents）内置
+- 支持 ONNX / TorchScript / TensorRT 导出
+- 每个模型自带可在笔记本 GPU 上从头训练的 demo，检查点发布在 Hugging Face Hub
 
 ## 适用场景
 
-- 在同一 API 下对比多个世界模型 RL 算法的表现
-- 用 DreamerV3 在 Gymnasium/Atari 任务上训练智能体
-- 从录制的视频或机器人数据训练世界模型用于规划
-- 将训练好的世界模型导出为 ONNX/TorchScript 部署
+- 在相同代码路径下对比多种 model-based RL 算法
+- 从录制片段（含 LeRobot 机器人数据）训练世界模型
+- 自托管训练仪表盘跟踪指标与想象回放
+- 组合编码器/解码器/动力学模块搭建自定义世界模型
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L9:  Modular PyTorch library for world models — many algorithms, one consistent API.
 > L14: **Simulusion brings the major world-model families together under a single PyTorch API.** Train Dreamer, PlaNet, JE
+> L143: - Unified interfaces across world-model algorithms: one `WorldModel` protocol,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7e6f49aebbb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c760c1615e54` · [字段定义](../../DATASET.md)*

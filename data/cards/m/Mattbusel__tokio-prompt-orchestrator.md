@@ -1,10 +1,10 @@
 # Mattbusel/tokio-prompt-orchestrator
 
-⭐ 61 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护 · 中文 README
+⭐ 61 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护
 
-**Rust 编写的 LLM 代理：拦截重复 prompt、控制重试预算**
+**面向 Agent 集群的 Rust LLM 代理：重复提示去重、按美元限额控制重试**
 
-位于 LLM API 与客户端之间的 Rust 代理，提供重复 prompt 去重（5 分钟窗口内相同请求复用缓存，x-orchestrator-fresh 可强制新采样）、以美元计的重试预算控制（--retry-budget，4xx 不重试）、调用前预占支出上限、上游宕机时快速失败等机制。支持 Anthropic、OpenAI 及任意 OpenAI 兼容上游，客户端无需改代码即可接入。限制：只服务单一模型，忽略请求中的 model、temperature、max_tokens 参数。提供 Docker、Helm、cargo 安装方式。
+用 Rust 编写的 OpenAI 兼容 LLM 代理，定位为 agent 集群的前置网关：相同提示只向上游发送一次，重试预算以美元而非次数计，并在调用前预留支出额度。通过设置 OPENAI_BASE_URL 即可接入，无需改代码；支持 Anthropic、OpenRouter、Groq、vLLM 等上游。提供 Docker 镜像、Helm chart 与 cargo crate 三种部署方式，附带 burn 子命令审计 agent 日志中的重复调用与无上限重试。README 声明仅服务单模型，忽略请求中的 model/temperature/max_tokens 参数。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 重复 prompt 默认只向上游发送一次（含 5 分钟窗口内的采样请求去重）
-- 以美元为单位的重试预算上限（--retry-budget），4xx 响应不重试
-- 调用前预占支出上限，上游宕机快速失败
-- OpenAI 客户端无需改代码即可切换接入
+- 重复提示去重：相同提示只发一次上游请求
+- 重试预算按美元计，调用前预留支出上限
+- 兼容 OpenAI 接口，客户端改 BASE_URL 即接入
+- 提供 burn 工具审计 agent 日志与重试配置
 
 ## 适用场景
 
-- 为多 agent 工作流在客户端与 LLM API 之间做缓存与支出控制
-- 限制 agent 场景中重复调用造成的 API 花费
-- 以 OpenAI 兼容方式接入 OpenRouter、Groq、vLLM 等上游
+- 运行大量编码 agent 时降低重复提示的 API 开销
+- 为代理设置美元预算上限控制重试成本
+- 审计 agent 日志找出重复调用与无上限重试
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # tokio-prompt-orchestrator: the proxy in front of your LLM should not be the slow part
-> L11: - Sends the same prompt once. Since 3.0 that includes sampled requests: an identical request inside the 5-minute wi
-> L15: - Works with Anthropic, OpenAI, llama.cpp, vLLM
+> L7: **Agents repeat themselves. *The bill shouldn't.*** A drop-in, OpenAI-compatible proxy built for fleets of agents. I
+> L92: LiteLLM does far more: 100+ providers, per-request model and parameters, tools, virtual keys. This one serves one m
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d4bf0eb10804` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d56585f00d7c` · [字段定义](../../DATASET.md)*

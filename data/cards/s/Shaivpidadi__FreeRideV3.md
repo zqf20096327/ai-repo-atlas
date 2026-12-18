@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Shaivpidadi/FreeRideV3) · [官网](https://free-ride.xyz) · 个人维护
 
-**聚合免费 LLM 额度的本地 OpenAI 兼容网关，自动故障转移**
+**聚合多家免费额度的本地 OpenAI 兼容网关，带自动故障转移**
 
-本地运行的 OpenAI 兼容网关，将请求路由到 OpenRouter、Google Gemini、Groq、NVIDIA NIM、Cloudflare Workers AI 等免费额度服务及用户自建 Ollama，单个服务限流或出错时在同一响应内自动切换。支持 Anthropic、OpenAI Responses、Gemini 等多种线协议与 embeddings；提供 freeride CLI 完成 init/serve/daemon 管理与密钥本地存储，可包装 Claude Code/Codex/Gemini CLI 或绑定 fx、Aider 等工具。pip 与 shell 脚本安装，支持 macOS/Linux/Windows。
+在本地运行的推理网关，监听 127.0.0.1:11343，把请求路由到 OpenRouter、Gemini、Groq、NVIDIA NIM、Cloudflare Workers AI、HuggingFace、本地 Ollama 等免费额度提供商，并在限流或出错时自动 failover。同时原生提供 OpenAI chat/completions、Anthropic /v1/messages、OpenAI Responses、Gemini generateContent 等线协议，可让 Aider、Continue.dev、LangChain 或大厂 CLI 无改动接入；密钥只存本机，以 pip 安装，支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地 OpenAI 兼容端点（localhost:11343），原生支持 Anthropic/OpenAI Responses/Gemini 线协议与 /v1/embeddings
-- 按 (provider, key) 健康度排序的故障转移链，含密钥轮换、模型降级与流式中途失败处理
-- freeride run 可包装 Claude Code/Codex/Gemini CLI，免厂商登录
-- 密钥仅存本地 ~/.freeride/.env，可启用 OVH 等匿名免钥网关
+- 本地 OpenAI 兼容端点，同时服务 Anthropic、Responses、Gemini、fx gateway 线协议与 embeddings
+- 每个请求携带 fallback ladder，密钥级/模型级/配额级失败分别处理，流式响应中完成故障转移
+- 路由预设 freeride/coding、fast、quality、free/auto，按健康度与流行度选每家最佳模型
+- freeride run 可包装 Claude Code、Codex、Gemini CLI，免各厂商登录
 
 ## 适用场景
 
-- 为零成本给编码 agent 接入多家免费模型额度
-- 给自有脚本/SDK 提供带自动 failover 的统一 LLM 端点
-- 多家免费账号密钥轮换，避免单账号限流中断
+- 给已有编码 agent 指一个免费的多厂商推理端点
+- 多个免费 API key 轮换并在限流时自动切换
+- 让只支持 OpenAI 协议的工具调用 Anthropic 或 Gemini 模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: FreeRide routes requests across free-tier providers — **OpenRouter, Google Gemini, Ollama Cloud, Z.ai, Groq, NVIDIA 
 > L33: A local, OpenAI-compatible endpoint on `localhost:11343` that any agent, SDK, or script can point at — Aider, Conti
-> L100: Every request walks a chain of **(provider, key)** pairs sorted by recent health, and each provider carries its ow
+> L45: It also natively serves the **Anthropic** (`/v1/messages`), **OpenAI Responses** (`/v1/responses`), **Gemini** (`:g
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `81e8db36c448` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b6dcbea50dd9` · [字段定义](../../DATASET.md)*

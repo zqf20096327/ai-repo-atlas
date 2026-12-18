@@ -1,10 +1,10 @@
 # Kevoyuan/AgentSCAD
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护
 
-**自然语言生成可编辑 OpenSCAD 模型的本地 CAD 工作台**
+**AI CAD agent：自然语言生成并验证 OpenSCAD 模型**
 
-基于 Next.js 的本地优先 AI 参数化 CAD 工作台：输入一句自然语言，生成可编辑的 OpenSCAD 代码、实时 3D 渲染几何、STL 导出件，并用 Python/Trimesh 对流形性、最小壁厚、外边界做确定性校验。生成前经本地别名索引做词法检索注入示例，机械歧义时暂停供用户决策；SQLite 本地存储任务与结果账本。支持 DeepSeek、OpenAI、Anthropic、Gemini 等预设或本地模型，密钥存于本地。可用 Bun 或 Docker Compose 运行。
+开源 CAD agent，将自然语言描述或本地导入的尺寸图纸转换为可编辑的 OpenSCAD 源码、STL 网格与 PNG 预览，并可本地编辑 STEP 实体。每次修改后重建几何并运行检查，支持自动修复（默认一次）与装配验证。提供浏览器工作区、CLI、MCP server 与 TypeScript SDK 四种形态；依赖 Bun 与 OpenSCAD，CAD 导入需本地 Python 环境（build123d/cadquery-ocp 等）。附自建功能装配基准与外部 CADGenBench 评分报告。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 自然语言→OpenSCAD 代码→3D 几何→STL 的生成链路
-- Trimesh 确定性物理校验（流形、壁厚、边界）
-- 词法别名索引检索，无嵌入索引；歧义时暂停供用户决策
-- SQLite 本地持久化与 append-only 结果账本
+- 自然语言/图纸→OpenSCAD，本地执行生成 STL 与 PNG 预览
+- 参数化重建无需再次调用模型；自动修复默认一次
+- 几何检查器输出 PASS/FAIL/SKIP/ERROR/NOT_RUN 报告
+- 以 CLI、MCP、SDK 与浏览器工作区多种方式接入
 
 ## 适用场景
 
-- 用一句话生成可调参的 3D 打印零件模型
-- 在浏览器中边对话边修改 CAD 参数并导出 STL
-- 对生成件做壁厚与流形等可打印性检查
+- 用自然语言生成带尺寸检查的参数化零件
+- 本地导入图纸或 STEP 文件做离线编辑与测量
+- 在编码 agent 中复用 CAD 技能与工具链
+- 对 STL 装配体按规格运行验证
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15: AgentSCAD is a **local-first, open-source AI parametric CAD workspace**. Built like a precision metrology instrumen
-> L73: 3. **Renders Real Geometry**: Invokes OpenSCAD (Native CLI or pinned WebAssembly) to generate mesh & STL;
+> L7:  An open-source CAD agent that designs, verifies, and iterates.
+> L14: Describe a part or import a dimensioned drawing locally to generate editable OpenSCAD, an STL mesh and a PNG previe
+> L44: 1. Open localhost:3000 → **Settings → Providers**. Choose a provider, enter a key if required, test the connection 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e709307dd948` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `58e10a889652` · [字段定义](../../DATASET.md)*

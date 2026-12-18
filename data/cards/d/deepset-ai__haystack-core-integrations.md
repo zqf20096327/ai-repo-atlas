@@ -2,9 +2,9 @@
 
 ⭐ 216 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/deepset-ai/haystack-core-integrations) · [官网](https://haystack.deepset.ai) · 组织维护
 
-**扩展 Haystack 框架能力的官方集成组件包集合**
+**deepset 维护的 Haystack 集成包集合：扩展文档存储、生成器等组件**
 
-由 deepset 维护的 Haystack 集成仓库，收录数十个独立 PyPI 包，按类型分为 Document Store、Generator、Embedder、Converter、Tool、Tracer 等类别，覆盖 Elasticsearch、Chroma、Pinecone 等文档存储与多家模型服务的接入组件。每个集成提供各自的安装、使用与支持说明，仓库用 hatch 管理隔离 Python 环境并运行测试套件，附贡献指南与许可证合规清单。
+由 deepset 维护的集成仓库，为 Haystack 框架提供独立发布的 PyPI 组件包，类型覆盖 Document Store、Generator、Embedder、Ranker、Converter、Web Search、Tracer、Tool、Memory、Evaluator 等。每个集成自包含，安装、用法与支持信息见各自 README；开发者用 hatch 创建新集成并运行测试。Inventory 表列出各包状态，部分包标记 Archived 并给出替代指引。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 数十个 PyPI 独立集成包，按 Document Store/Generator/Embedder/Converter/Tool 等类型分类
-- 维护方 deepset 提供测试状态与覆盖率追踪
-- hatch 设置隔离 Python 环境运行测试套件
-- 列出已归档集成及替代指向（如 google-genai-haystack）
+- 数十个独立 PyPI 集成包，覆盖文档存储、生成器、嵌入、转换、追踪等类型
+- 每个集成自包含，独立 README 说明安装、用法与支持
+- hatch 管理隔离 Python 环境并运行测试套件
+- Inventory 表标注包状态，含 Archived 包与替代指引
 
 ## 适用场景
 
-- 为 Haystack 管道接入向量数据库文档存储
-- 在 Haystack 中调用各模型服务的生成/嵌入组件
-- 为 Haystack 应用添加追踪、评估与工具集成
+- 为 Haystack 管道接入各家模型生成器与嵌入器
+- 为 Haystack 接入 Chroma、Elasticsearch、Pinecone、pgvector 等文档存储
+- 开发并测试新的 Haystack 集成组件
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: This repository contains integrations to extend the capabilities of Haystack. The code in this repo is maintained by
-> L28: |a2a-haystack|Tool|PyPI - Version|Test / a2a|Coverage badge|Coverage badge|
-> L46: |chroma-haystack|Document Store|PyPI - Version|Test / chroma|Coverage badge|Coverage badge|
+> L26: |Package|Type|PyPi Package|Status|Coverage (unit tests)|Coverage (combined)|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e1ca1abe4523` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2bd3c819e7aa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 60 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
 
-**面向团队的策略治理型 agent 运行时：受控执行可审计**
+**带策略治理、身份与审计的 Rust AI agent 运行时**
 
-Rust 编写的 agent 运行时，在策略、身份与审计控制下执行 AI agent 与工具调用。机制包括：Cedar 策略引擎（fail-closed）判定每次工具调用、SchemaPin 验证 MCP 工具、AgentPin ES256 agent 身份、Docker/gVisor/Firecracker/Landlock 沙箱隔离、哈希链 Ed25519 签名的防篡改审计日志、敏感操作的人工审批门。作为 OATS 规范的参考实现。提供 CLI（symbi）与 Docker 镜像；策略评估与工具契约校验可离线运行，无需 API key；项目标注仍在开发中，部分路径尚未完成迁移。
+Symbiont 是一个 Rust 编写的生产级 agent 运行时，在显式的策略、身份与审计控制下执行 AI agent 与工具调用。核心机制包括：内置 DSL 与 Cedar 授权做策略执行、SchemaPin 对 MCP 工具做密码学验证、AgentPin ES256 域锚定身份、Docker/gVisor/Firecracker 沙箱隔离、哈希链防篡改审计日志，以及策略要求时的人工审批门。它是 Open Agent Trust Stack（OATS）规范的参考实现，提供 CLI、Docker 镜像与 crates.io 安装。Windows 不支持治理执行；完全跨入口点的遏制尚未建立。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Rust 编写的 agent 运行时，在策略、身份与审计控制下执行 AI a
 
 ## 能力要点
 
-- Cedar 策略门对每次工具调用做 fail-closed 判定
-- SchemaPin 加密验证 MCP 工具、AgentPin ES256 agent 身份
-- Docker/gVisor/Firecracker/Landlock 多种沙箱隔离
+- Cedar 策略门在推理循环中 fail-closed 拦截工具调用
+- SchemaPin 工具验证 + AgentPin ES256 agent 身份
+- Docker/gVisor/Firecracker 三级沙箱按 agent 选择
 - 哈希链 Ed25519 签名的防篡改审计日志
 
 ## 适用场景
 
-- 在合规要求下运行有权限调用工具的 agent
-- 对 agent 的每次决策保留可验证的审计记录
-- 用本地模型离线演示策略拒绝行为
+- 让 agent 在带审批边界与审计要求的环境中执行敏感操作
+- 用 Cedar 策略限制 agent 可调用的工具与权限
+- 对不可信 MCP 工具做密码学验证后再执行
+- 本地运行多 agent 编排并保留完整审计记录
 
 ## 场景标签
 
-`Agent 框架` `网络安全` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7808811f462e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `27ae695cee6a` · [字段定义](../../DATASET.md)*

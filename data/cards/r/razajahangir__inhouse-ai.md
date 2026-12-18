@@ -2,15 +2,15 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
 
-**私有硬件上的文档问答自托管问答栈**
+**自托管私有 ChatGPT 式文档问答助手，一键 Docker 部署**
 
-单文件 Docker Compose 部署的自托管私有 AI 栈，组件包括 Open WebUI（多用户聊天与内置 RAG）、LiteLLM（网关，记录模型/耗时/tokens）、Ollama 或 vLLM（本地模型服务）、Postgres+pgvector（用户、聊天与向量存储）。通过 Tailscale 或 Cloudflare Tunnel 提供远程访问，无入站端口；每个用户文档相互隔离，回答附带引用。安装脚本询问访问方式与模型服务器选择后启动栈。MIT 许可，各组件保留自身许可。
+将 Open WebUI、LiteLLM、Ollama 或 vLLM 与 Postgres（pgvector）编排为一个 Docker Compose 私有网络栈，在自有硬件上运行多用户聊天、本地语言模型与带引用的文档问答（RAG）。提供一行安装脚本，交互选择访问方式（Tailscale、Cloudflare Tunnel 或仅本机）与模型服务器；首位注册用户成为管理员。推理、嵌入、存储全部留在本地，各组件保持自身许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单 Docker Compose 文件编排 Open WebUI、LiteLLM、Ollama/vLLM、Postgres+pgvector
-- 本地推理与本地存储，提示词与文件不出本机
-- LiteLLM 网关可从小机 Ollama 换到 GPU 服务器 vLLM，仅改一行配置
-- 逐用户隔离的知识库与附带引用的回答
+- 一个 Docker Compose 文件编排 Open WebUI + LiteLLM + Ollama/vLLM + Postgres/pgvector
+- 带引用的私有文档问答，用户文档相互隔离
+- LiteLLM 网关按硬件路由：CPU 小机器走 Ollama，GPU 服务器走 vLLM，切换仅改一行
+- 记录每次调用的模型、tokens 与耗时到自有 Postgres
 
 ## 适用场景
 
-- 在自己硬件上运行私有文档问答助手
-- 团队内部多用户共享本地模型与知识库
-- 从 CPU 笔记本起步，后续迁移到 GPU 服务器
+- 在内网/自有服务器搭建多用户私有 AI 问答助手
+- 对内部文档做带出处的检索问答
+- 从 CPU 笔记本起步、后续迁移到 GPU 服务器的自托管部署
 
 ## 场景标签
 
-`文档问答` `RAG` `模型网关` `推理引擎` · 领域:Agent 开发
+`文档问答` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17:  Browser to Tailscale, Cloudflare Tunnel or this machine only, then Open WebUI, LiteLLM, Ollama or vLLM, with Postg
-> L22: One Docker Compose file, built on established open-source projects. No AI provider ever sees
-> L48:  Open WebUI talks to LiteLLM, which routes to Ollama on small machines or vLLM on GPU servers.
+> L10:  Private AI for your documents. Runs on your hardware. Nothing leaves it.
+> L21: Multi-user chat, local language models, and answers from your own documents, with citations.
+> L58: |**Open WebUI**|Chat, users, knowledge bases, built-in RAG|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f378c0a142f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4bcf55198139` · [字段定义](../../DATASET.md)*

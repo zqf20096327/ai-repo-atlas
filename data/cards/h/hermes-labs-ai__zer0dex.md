@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hermes-labs-ai/zer0dex) · [官网](https://hermes-labs.ai/zer0dex) · 组织维护
 
-**给 AI agent 的本地双层记忆：Markdown 索引+语义检索**
+**为 AI agent 提供双层本地记忆：Markdown 索引+语义检索**
 
-为长期运行的 agent 提供本地记忆组件：一个人类可读可编辑的 Markdown 索引（放入 agent 上下文），配合本地向量存储按语义检索细节。CLI 可从 Markdown 播种记忆、追加文本、查询本地 HTTP 服务；agent 宿主在模型请求前调用 POST /query 并决定纳入哪些匹配。默认嵌入与抽取用本地 Ollama 模型，存储用 mem0 与 Chroma。需 Python 3.11/3.12 与 Ollama；处于 0.1.x 开发者预览阶段，非托管团队服务或完整 agent 框架。
+zer0dex 为本地长期运行的 agent 提供记忆基础设施：一层是可读可编辑的 Markdown 索引，置于 agent 上下文中；另一层是本地向量存储，agent 宿主在模型请求前调用 POST /query 语义检索细节。CLI 支持从 Markdown 种子记忆、添加文本、查询 loopback HTTP 服务；默认路径用本地 Ollama 模型做嵌入与抽取，mem0 与 Chroma 存储。产品不自动挂接 agent，需宿主自行集成（附 TypeScript 适配器示例）。当前为 0.1.x 开发者预览版，非托管团队服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双层结构：可读可编辑的 Markdown 索引 + 本地向量记忆存储
-- 提供 CLI 与回环 HTTP 服务（POST /query），由 agent 宿主决定何时查询
-- 默认路径使用本地 Ollama 嵌入与抽取模型，存储用 mem0 与 Chroma
-- 内置 86 条记忆、97 例的评测集，平均召回 91.2%
+- 双层结构：可读 Markdown 索引 + 本地向量存储语义检索
+- 默认全程本地：Ollama 嵌入/抽取，mem0 与 Chroma 存储
+- 提供 CLI 与 loopback HTTP API（POST /query），附 TypeScript 宿主适配器
+- 附种子漂移检查脚本与 86 记忆/97 案例的评估数据
 
 ## 适用场景
 
-- 为本地长期运行的 agent 添加超出单个 MEMORY.md 的长期记忆
-- 保持 agent 记忆可人工审阅与编辑
-- 在本地机器上保存检索存储而不上传数据
+- 为笔记超出单个 MEMORY.md 的本地 agent 建立可读长期记忆
+- 在模型请求前按需检索相关记忆，避免全量注入上下文
+- 校验源文件与已种子记忆是否漂移
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L37: The CLI can seed memories from Markdown, add more text, and query a loopback HTTP server. Your agent host calls `PO
-> L43: zer0dex is a fit for developers building a local, long-running agent whose notes have outgrown one `MEMORY.md`, but
+> L60: The CLI can seed memories from Markdown, add more text, and query a loopback HTTP server. Your agent host calls `PO
+> L62: The default path uses local Ollama models for embeddings and memory extraction, with mem0 and Chroma for storage. Y
+> L66: zer0dex is a fit for developers building a local, long-running agent whose notes have outgrown one `MEMORY.md`, but
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `83c8e2d9f9f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3a96ab73f345` · [字段定义](../../DATASET.md)*

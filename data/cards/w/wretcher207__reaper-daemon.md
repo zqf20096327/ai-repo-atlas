@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/wretcher207/reaper-daemon) · [官网](https://www.deadpixeldesign.com/workflows/reaper-daemon/) · 个人维护
 
-**让 AI 代理通过 MCP 操控 REAPER 完成混音的桥接服务器**
+**让 AI agent 通过 MCP 驱动 REAPER 做 DAW 混音的桥接服务**
 
-面向 REAPER DAW 的 MCP 服务器与文件桥：AI 代理（Claude Code、Codex、Cursor 等可读写文件的客户端）将 JSON 命令文件放入指定文件夹，REAPER 内的 Lua 脚本执行并回写结果；另提供可选 stdio MCP 服务器供 Claude Desktop 使用。可读取全部插件与参数、设置 FX 值、写自动化，并通过渲染前后对比测量混音动作的效果。所有变更位于 REAPER 撤销块内。纯 Lua 加 Python 3.10+，核心无 pip 依赖，渲染与音频采集默认关闭。
+由 Lua 桥接脚本与 Python 工具组成的 REAPER MCP 服务器与文件桥：agent 在文件夹放入 JSON 命令文件，REAPER 内的 Lua 脚本执行并写回结果，核心功能无需网络端口与 REAPER 扩展。支持读取全部插件与参数、以真实单位设置 FX 值、写自动化，verify_change 在改动前后采集音频做响度/频谱/动态测量。每个操作处于 REAPER undo 块内。需 Python 3.10+，核心无 pip 依赖；渲染采集默认关闭，测量需 SWS 扩展。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- JSON 文件桥协议：无网络套接字、无端口、无扩展
-- scan_fx 读取全部插件参数，verify_change 测量混音前后音频变化
-- 打包为 Claude 插件，含 7 个技能（编曲、鼓编程、人化、吉他贝斯等）
-- CLI、MCP 服务器、REAPER 内置聊天控制台三种接入方式
+- 文件交换协议：JSON 命令进、结果出，无网络端口与 REAPER 扩展依赖
+- verify_change 在混音动作前后采集并测量响度、频谱与动态
+- 可选 stdio MCP 服务器（reaper_mcp.py）供 Claude Desktop 等 MCP 客户端调用
+- 仓库同时是 Claude 插件，附带 7 个技能（编曲、鼓编程、贝斯/吉他声部等）
 
 ## 适用场景
 
-- 让 Claude 代理根据自然语言指令调整混音参数
-- 对混音动作做前后音频测量验证
-- 用 AI 生成鼓 MIDI、吉他贝斯段落等编曲内容
-- 在 REAPER 内通过聊天面板让代理操作工程
+- 让 Claude 等 agent 读取工程中的插件参数并执行混音调整
+- 用自然语言请求如'人声降 2.5 dB'并通过测量验证改动
+- 通过鼓 DSL 与采样库生成带人性化处理的 MIDI 鼓轨与节奏声部
+- 在 REAPER 内的 Daemon Console 面板做参考曲对比与混音诊断
 
 ## 场景标签
 
- · 领域:音频工程/AI 工具链
+ · 领域:音频制作/DAW 自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cdf5c420b7ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3a69086267a6` · [字段定义](../../DATASET.md)*

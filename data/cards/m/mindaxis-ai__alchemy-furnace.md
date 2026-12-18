@@ -2,9 +2,9 @@
 
 ⭐ 63 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/mindaxis-ai/alchemy-furnace) · [官网](https://mindaxis-ai.pages.dev/alchemy-furnace/) · 个人维护 · 中文 README
 
-**桌面工作台：构建具人格的对话 Agent 并进行人格融合实验**
+**构建并炼成人格化 AI 对话体的桌面工作台**
 
-Wails 桌面应用，本地运行 Go 网关、Python 引擎与 Next.js UI，数据存于本地 SQLite。核心机制是将语言模式蒸馏为可组合的 Elixir Pill，绑定到 Dao Agent；多枚丹药按权重与顺序融合产生新人格。对话编排分四层：语义理解、确定性响应预算、人格化生成、Humanizer 润色加确定性校验；支持 Skills（仅解析不执行脚本）、MCP 工具逐审批用、本地记忆与引用检索、定时任务。模型调用走 OpenAI 兼容端点，API key 本地加密。
+Alchemy Furnace 是一个 Wails 桌面应用，用于将语言风格、思维习惯与性格倾向提炼为可组合的 Elixir Pill，绑定到 Dao Agent 形成可演化的对话身份；支持多 Pill 加权融合、圆桌多人对话、SKILL.md 技能导入、MCP 工具接入、记忆与本地引用检索。回复经语义理解、响应方向、人格化生成、自然语言精修四阶段编排，附确定性校验；数据存本地 SQLite，API 密钥加密。商业使用需作者书面许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Wails 桌面应用，本地运行 Go 网关、Python 引擎与 Next.js UI，数�
 
 ## 能力要点
 
-- 语言模式蒸馏为可组合 Elixir Pill，支持多丹按权重/顺序融合
-- 四层对话编排：语义理解→确定性预算→人格生成→Humanizer 校验
-- 支持 SKILL.md 技能导入（不执行脚本）与 Streamable HTTP MCP 工具逐步审批
-- 确定性校验覆盖数字、URL、代码、回复上限与提示词泄露
+- 将语言模式提炼为可组合、可融合、带溯源的 Elixir Pill
+- 四阶段会话编排，含 Humanizer 精修与发送前确定性校验
+- 支持 SKILL.md 技能、Streamable HTTP MCP 工具与逐步审批
+- 本地 SQLite 存储、API 密钥加密、应用内检查更新
 
 ## 适用场景
 
-- 构建可长期演进的具人格对话 Agent 并与之聊天
-- 将写作风格或思维习惯蒸馏成可复用的丹药
-- 让多个不同人格 Agent 围绕主题圆桌讨论
-- 通过 MCP 工具接入外部能力并逐条审批调用计划
+- 把特定说话风格或技能倾向提炼成可复用的对话人格
+- 让多个不同人格的 Agent 就同一话题进行圆桌讨论
+- 通过加权融合观察多种性格特质如何组合出新个体
+- 本地管理带记忆、引用文档与工具调用的对话体
 
 ## 场景标签
 
-`提示工程` `聊天机器人` · 领域:Agent 开发
+`提示工程` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L62: |**Dao Agent** (道人)|The product term for a conversational person with a name, personality, model, and pill bindings
+> L5:  A desktop workspace for building and using Dao Agents.
+> L30: - **Talk and hold roundtables** — Develop a one-to-one relationship with an agent, or bring several together around
 > L76: Alchemy Furnace is a **Wails desktop application**. It runs a Go gateway, Python language engine, and static Next.j
-> L88: 1. Install and open Alchemy Furnace. Go to **Settings** to configure a model provider, API key, base URL, and defau
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `7156e266ea34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `914937d59691` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 48 · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/hammadhaqqani/awesome-devops-ai) · [官网](https://hammadhaqqani.com) · 个人维护
 
-**DevOps/SRE 人员的 AI 工具与 Agent 策展清单**
+**面向 DevOps/SRE 工程师的 AI 工具与 Agent 策展清单**
 
-一份面向 DevOps、SRE 与平台工程方向的 AI 工具聚合清单，收录编码 Agent、MCP 服务器、监控与日志分析等类别的项目条目，按 20 个类别组织并标注 GitHub 星数与简介。提供按角色推荐的快速入门指引、每周工具推荐与最新项目动态。清单本身不提供安装或运行功能，读者需前往各条目对应仓库获取工具；条目简介为编者自述性描述。
+一个 awesome 格式的聚合清单，收录 474（自述亦写 544）个 AI 工具、Agent、MCP 服务器与资源，面向 DevOps、SRE 与平台工程场景，按 20 个类别组织，覆盖 AI 编码 Agent、Kubernetes 运维、日志分析、安全、GitOps 等；提供基于角色的快速入门指南、每周推荐工具与最多星项目排行，条目附一句能力描述，持续更新。清单本身不包含可安装的软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录数百条 DevOps 方向 AI 工具与 Agent 条目
-- 按 20 个类别（编码 Agent、Kubernetes、监控、安全等）组织
-- 提供 Most Starred 排名与按角色的快速入门指引
-- 持续更新并设每周工具推荐栏目
+- 474/544 个工具按 20 个类别组织，覆盖 DevOps/SRE/平台工程
+- 提供 Quick Start Guide 按角色给出推荐
+- 每周工具推荐（Tool of the Week）与最多星项目排行
+- 条目覆盖 AI 编码 Agent、K8s 诊断（K8sGPT/Kagent）、AI 监控与安全
 
 ## 适用场景
 
-- 为运维与平台工程团队查找可引入的 AI 工具
-- 了解 AI 在 Kubernetes 管理与故障排查领域的项目分布
-- 按角色参考清单的快速入门推荐选型
+- 为团队挑选 DevOps 场景的 AI 工具时快速浏览全貌
+- 按岗位角色寻找适合的运维自动化 Agent
+- 了解 AI + DevOps 领域的热门开源项目
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome DevOps AI Awesome
+> L3: > AI tools, agents, and MCP servers for DevOps, SRE, and Platform Engineering.
 > L7: **Why this list?** Engineers are adopting AI tooling faster than any technology shift in history, but the landscape 
-> L9: **543 tools** across **20 categories** — updated December 2026. See the Quick Start Guide for role-based recommendat
+> L9: **544 tools** across **20 categories** — updated December 2026. See the Quick Start Guide for role-based recommendat
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b15120b3a970` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e14eecad2fa6` · [字段定义](../../DATASET.md)*

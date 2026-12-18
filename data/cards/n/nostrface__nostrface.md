@@ -1,10 +1,10 @@
 # nostrface/nostrface
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 个人维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 组织维护
 
-**去中心化的开源权重模型与数据集发布、发现与分发层**
+**开放权重模型与数据集的去中心化发布、发现与种子分发层**
 
-基于 Nostr 的开放权重模型/数据集协调层：发布者生成签名的 NIP-35（kind 2003）事件记录磁力链接与文件哈希，实际传输通过内置引擎的 BEP-52 v1+v2 混合种子（tracker+DHT）完成，Hugging Face 修订版可作为 web seed 回退。带 CLI（nf publish/download/scrape 等，JSON 输出）、可自托管 relay、Web 客户端与 Docker autopilot 做种器；下载经 SHA-256 校验，健康度按信任名单标注 trusted/claimed。
+面向开放权重 AI 模型与数据集的 Nostr 原生发现与协调层：通过签名的 NIP-35（kind 2003）事件发布和发现 BitTorrent 磁力链，文件传输由内置引擎承担（BEP-52 混合 v1+v2 种子，trackers+DHT，BEP-19/flat web seed 兜底），无中心索引、无遥测。提供 CLI 与 Node 工具（每条命令输出 JSON 供 agent 使用）、可自托管 relay、Torznab 端点、Web 客户端（含 Models/Datasets 分页筛选）与 swarm 健康度机制（kind 2005 scrape 事件，按 Web-of-Trust 标记 trusted/claimed），下载经 SHA-256 校验。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 签名 NIP-35 事件承载磁力链接、SHA-256 与元数据，无中心索引
-- BEP-52 混合 v1+v2 种子 + tracker/DHT + BEP-19/flat web seed 回退
-- 下载后 SHA-256 校验，篡改文件标记 tampered
-- CLI 全命令输出 JSON，提供 Torznab 端点供 agent 使用
+- NIP-35 签名事件 + BEP-52 混合种子，无中心索引与遥测
+- CLI 所有命令输出 JSON，附带 Torznab 端点与 agent API
+- swarm 健康度事件（endangered/vulnerable/immortal），Web-of-Trust 信任过滤
+- SHA-256 下载校验与每文件哈希标签作为信任边界
 
 ## 适用场景
 
-- 发布本地模型目录为可验证的 P2P 种子事件
-- 从 Hugging Face 导入仓库并固定到具体 commit
-- 自托管 relay 并运行做种器抢救濒危模型
-- 通过 agent API 或 Torznab 程序化检索模型
+- 去中心化发布本地模型/数据集并附签名哈希
+- 按许可证、架构、量化等维度检索开放权重资源
+- 部署常驻 seeder 参与抢救濒危模型的 swarm
+- 通过 JSON CLI 或 Torznab 接入自动化 agent 流程
 
 ## 场景标签
 
- · 领域:AI 基础设施/模型分发
+ · 领域:AI 基础设施/去中心化分发
 
 ## 证据(README 行号)
 
 > L17: A **Nostr-native, censorship-resistant discovery and coordination layer for
-> L19: signed NIP-35 (kind 2003) events; actual file transfer is BitTorrent —
-> L225: |§5.5 Agents|CLI with JSON output; Torznab endpoint; simple agent API|all `ow` commands print JSON; `nf torznab` s
+> L18: open-weight AI models**. Publish and discover verified BitTorrent magnets via
+> L22: revisions) as fallback. No central indexer, no website, no telemetry — the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `6bd434b787f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e8ecc7c61be7` · [字段定义](../../DATASET.md)*

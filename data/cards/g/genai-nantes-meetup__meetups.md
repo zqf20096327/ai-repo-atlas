@@ -2,9 +2,9 @@
 
 ⭐ 50 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/genai-nantes-meetup/meetups) · [官网](https://www.meetup.com/generative-ai-nantes/) · 组织维护
 
-**法国南特 GenAI 聚会的活动资料与日程索引**
+**南特 GenAI 线下聚会的活动与资料清单**
 
-GenAI Nantes 聚会（法国南特）的资源仓库：按日期列出 2023 年至今的历届活动主题，涵盖 Agent 构建、RAG、开源模型微调、LLM 评测、语音助手、视频生成等议题；提供 CFP 提交链接、Meetup.com 与 Eventbrite 关注渠道，并列出 5 位组织者及合作伙伴。各场演讲的具体资料需进入对应条目获取，README 本体为事件索引。
+GenAI Nantes 聚会组织的资源仓库：按年份列出 2023-2026 年的活动日程，主题覆盖 LLM、RAG、agent、语音助手、图像生成、微调与开发者工具等；提供 CFP 提交入口，列出组织者团队与合作伙伴，并给出 Meetup.com、Eventbrite、LinkedIn 等渠道跟踪后续活动。仓库本身不含代码，仅作活动信息汇总。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ GenAI Nantes 聚会（法国南特）的资源仓库：按日期列出 2023 年�
 
 ## 能力要点
 
-- 按日期排列的历届活动清单（2023 起）
-- 提供 CFP 提交入口与 Meetup.com/Eventbrite 关注渠道
-- 列出组织者与合作伙伴信息
+- 按年份整理 2023-2026 年聚会日程与主题
+- 提供 CFP 议题征集入口（Tally 表单）
+- 列出组织者团队与合作伙伴
+- 通过 Meetup.com/Eventbrite/LinkedIn 跟踪后续活动
 
 ## 适用场景
 
-- 查看南特 GenAI 聚会往期与 upcoming 活动主题
-- 向该聚会提交演讲提案（CFP）
-- 通过 Meetup.com/Eventbrite 报名参加线下活动
+- 查询南特地区 GenAI 聚会的往期与 upcoming 日程
+- 向该聚会提交议题（CFP）
+- 了解 GenAI 社区讨论过的话题范围
 
 ## 场景标签
 
- · 领域:社区活动/知识聚合
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # 🧠 Meetup GenAI Nantes
 > L5: ## Events
-> L51: ### Suivre les prochains évènements
+> L65: - Meetup.com
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `4c48dac7053f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0531ca6fe76e` · [字段定义](../../DATASET.md)*

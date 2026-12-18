@@ -1,10 +1,10 @@
 # synthetic-recon/pi-fusion
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 个人维护
 
-**pi 编码助手的扩展：多模型合议评审后由主模型作答**
+**pi 多模型评审扩展：多模型并行作答后由 judge 综合**
 
-pi 终端编码助手的扩展包，安装后提供 fusion 工具：将提示并行发送给多个已认证模型组成的小组，由裁判模型汇总结构化分析（共识/分歧/盲点等），再交回当前活跃模型撰写最终回答。默认 available 模式由模型自行判断何时调用；面板、裁判、工具权限、token 预算均由用户通过 /fusion-setup 或 fusion.json 配置，调用模型无法覆盖。多模型运行会增加延迟与 token 花费；需要 Node ≥ 22.19.0 与 Pi ≥ 0.80.6。
+Pi 的 npm 扩展包：把当前提示并行发给用户已在 Pi 认证的多个模型组成评审团，再由 judge 模型按共识/矛盾/盲点等维度比对各家答案，最后由活动模型综合输出更完整的回答。支持 available/forced/off 三种会话模式、命名面板、独立 panel/judge 推理等级、可选只读或全量工具访问，并提供 /fusion-report 全量诊断报告。依赖 Node ≥ 22.19.0 与 Pi ≥ 1.0.0，面板调用会增加 token 消耗。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ pi 终端编码助手的扩展包，安装后提供 fusion 工具：将提示并
 
 ## 能力要点
 
-- 并行征询多个已认证模型并由裁判模型输出共识/分歧/盲点结构化分析
-- 无配置即可启动：自动选择跨提供商的多样化面板
-- 面板模型可启用只读/全部工具以先取证再作答（多轮、有预算上限）
-- 配置（面板/裁判/工具/预算）仅归用户，调用方模型不可覆盖
+- 多模型并行作答 + judge 模型共识/矛盾/盲点分析
+- available/forced/off 三种会话模式与命名面板
+- 面板可选 readonly/all 工具，变更操作自动串行化
+- /fusion-report 输出完整诊断报告与 token 用量
 
 ## 适用场景
 
-- 为架构决策、研究评估等高代价问题获取多模型第二/第三意见
-- 查看不同模型间的真实分歧与各自盲点
-- 在 pi 助手中按会话或单条提示灵活开启/关闭合议
+- 架构选型等需要多视角权衡的技术决策
+- 代码评审时获取多个模型的交叉意见
+- 对比多个模型在特定问题上的分歧与盲点
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码审查` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Multi-model deliberation for pi, inspired by OpenRouter Fusion.
-> L5: pi-fusion sends your prompt to several of the models you're already authed for, then has a judge model compare their
-> L34: pi install npm:pi-fusion                            # from npm
+> L14: **pi-fusion** sends your question to a panel of the models you're already logged into in Pi, then has a judge model
+> L21: pi install npm:pi-fusion
+> L24: Then run `/reload` if you already have a session open. (Requires Node ≥ 22.19.0 and Pi ≥ 1.0.0.)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `34cf1699732d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c9d2124b6086` · [字段定义](../../DATASET.md)*

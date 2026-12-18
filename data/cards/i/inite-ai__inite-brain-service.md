@@ -1,10 +1,10 @@
 # inite-ai/inite-brain-service
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/inite-ai/inite-brain-service) · [官网](https://brain.inite.ai) · 组织维护
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/inite-ai/inite-brain-service) · [官网](https://brain.inite.ai) · 组织维护 · 中文 README
 
-**为 AI agent 提供长期记忆的双时态知识图谱服务**
+**给 AI agent 提供双时态知识图谱长期记忆的服务**
 
-以 REST 与 MCP 为接口的记忆服务：用双时态知识图谱（valid time + knowledge time）存储结构化事实、来源片段（episodes）、场景与信念，支持混合检索、图检索与多跳检索，合成答案附带事实指针并可在证据不足时拒答；冲突写入会被取代或标记为 COMPETING 而非静默覆盖。多租户隔离、按读写划分的 API key、PII 控制与 GDPR forget_entity（留墓碑）。提供 Docker 快速启动、源码运行与托管服务，附 6 个行业 Domain Pack 与内置代码记忆包。
+以服务形式部署的 agent 记忆系统：先原文存储对话与文档，再在后台抽取为带出处、带双时钟（有效时间/认知时间）的类型化图谱事实；检索采用 dense、BM25 与图混合搜索，按问题切分 facet 与时间窗，交叉编码器重排，回答需逐句引用且校验不通过时弃答。支持多租户隔离、userId 隐私围栏、GDPR 式 forget_entity 删除与 HMAC 墓碑。通过 MCP 与 REST 接入，harness 模式下无需模型 key，本地跑 bge-m3 嵌入与重排器。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 双时态事实存储，冲突写入被取代或标记 COMPETING，不静默覆盖
-- 答案合成附带事实引用，严格模式证据不足时拒答
-- GDPR forget_entity 遗忘并保留墓碑，多租户独立数据库与分级 API key
-- Domain Pack 机制：6 个行业包 + 内置 code_memory 包，可自建并发布到 registry
+- 每个事实记录有效时间与认知时间，冲突保留为 COMPETING 而非覆盖
+- 混合检索（dense/BM25/图）+ facet 切分 + 交叉编码器重排
+- synthesize 逐句引用并校验，strict 模式弃答而非猜测
+- 多租户 SurrealDB 隔离、forget_entity 派生行全删与 HMAC 墓碑
 
 ## 适用场景
 
-- 为跨会话的 AI agent 提供带出处的长期记忆
-- 需要审计记忆变更历史与来源的知识管理系统
-- 需满足 GDPR 遗忘要求的多租户 agent 记忆后端
-- 沉淀工程决策与代码演进原因的团队代码记忆
+- 给 Claude Code/Cursor 等 agent 客户端接上跨会话长期记忆
+- 需要可回答『当时我们知道什么』的时间点查询的对话系统
+- 对记忆删除与合规（GDPR、PII、ABAC）有要求的多租户产品
+- 为房地产、金融、医疗等领域按 Domain Pack 定制记忆抽取
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Open-source memory for AI agents: a bitemporal knowledge graph with provenance, over MCP and REST.
-> L45: or point an MCP client at `http://localhost:3030/mcp` with
-> L149: **Separate serving and background work.** The NestJS service uses a
+> L7:  Memory for AI agents: a bitemporal knowledge graph with provenance, served over MCP and REST.
+> L26: It is a service, not a library: one database per tenant, scoped keys and GDPR
+> L102: **Claude Code** installs the MCP server, the skills and the session hooks in
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `1905083d0e65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fe7beac4bea8` · [字段定义](../../DATASET.md)*

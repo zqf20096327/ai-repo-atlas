@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intel/dokimi) · [官网](https://intel.github.io/dokimi/) · 组织维护
 
-**度量 skill/文档等上下文是否真正帮助 coding agent 的评测工具**
+**评测 agent 上下文（技能/MCP 文档/仓库指引）是否有效的 A/B 测试工具**
 
-Dokimi 通过配对开关实验（on/off arm）运行同一问题或编码任务，比较不同上下文条件下的结果，并用同一评分器计算差异与 p-value。支持分析 skill 带来的知识增量（新增/已知晓/仍缺失/变差四种结局）、扫描仓库中过时的指引、生成并比较更短的 skill 版本，以及在 CI 中用 `--fail-on=fail` 门控。需要 Python 3.11+；repo scan 不调用模型，agent 实验需所选 provider 或已登录的 harness 及容器环境。
+Dokimi 为编码 agent 的上下文资产提供配对实验评测：同一评测集在有/无某项变更两种条件下运行，由同一评分器打分并给出 p 值差异。支持技能新旧知识对比分析（四种结果判定）、仓库扫描检测过时指引、CLI/MCP 文档辅助效果验证，以及带容器的编码任务评分会话。扫描不调用模型，agent 实验需所选 provider 或已登录的 harness。以 pip 包分发，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Dokimi 通过配对开关实验（on/off arm）运行同一问题或编码任务
 
 ## 能力要点
 
-- 配对 on/off 上下文对比，同一 grader 打分并输出 p-value
-- skill 知识新颖性分析：区分模型已知晓与新增内容四种结局
-- 仓库指引扫描（stale instructions/missing paths），扫描过程不调用模型
-- dokimi agent run / replay 支持评分型 coding-agent 会话与离线回放
+- 配对 on/off 实验设计，同一评分器输出差异与 p 值
+- 技能内容新颖性分析：改进/已知/仍缺失/变差四种判定
+- 仓库扫描检测过时指引，扫描不产生模型调用
+- scorecard 子命令生成 AI-Ready 徽章与十二项行动报告
 
 ## 适用场景
 
-- 评估自己编写的 agent skill 是否真正提升模型表现
-- 检查代码仓库对 coding agent 的指引是否过期或缺漏
-- 在 CI 中门控 agent 指引的回归问题
-- 对比 MCP 文档服务器对 agent 问答的帮助程度
+- 为产品编写 agent 技能前先验证草稿是否真正有效
+- 检查仓库指引对编码 agent 是否可被加载且未过时
+- 评估 MCP 文档服务器对 agent 回答的帮助程度
+- 在 CI 中依据指引检查结果设置门禁
 
 ## 场景标签
 
-`模型评测` `编码 Agent` · 领域:编码与开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: Find out whether your agent's skills, documentation and repository instructions improve its work. Dokimi runs the sa
-> L52: Then follow reviewing a skill or repository for the next step and its cost. Agent experiments need the selected pro
+> L54: Then follow reviewing a skill or repository for the next step and its cost. Agent experiments need the selected pro
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `b3caf283ed19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `16082f62a72f` · [字段定义](../../DATASET.md)*

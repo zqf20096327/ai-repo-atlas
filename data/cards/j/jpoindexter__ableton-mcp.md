@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jpoindexter/ableton-mcp) · [官网](https://github.com/jpoindexter/ableton-mcp) · 个人维护
 
-**让 LLM 通过 MCP/REST 控制 Ableton Live 的工具集成（200+ 工具）**
+**让 AI 客户端通过 MCP 控制 Ableton Live 的集成服务器**
 
-将 Ableton Live 接入大模型的服务：提供 200+ 覆盖 Live Object Model 的工具，支持走轨/剪辑/MIDI/设备/混音等操作，以及鼓点与贝斯线生成等音乐辅助功能。提供三种接入方式：Claude Desktop/Cursor 的 MCP Server、供任意 LLM 使用的 REST API（Ollama/OpenAI/Groq 等）、以及 Ableton 内的 Max for Live 设备。需在 Ableton 中手动安装 Remote Script，通过 TCP 9877 端口通信。为第三方集成，非 Ableton 官方出品。
+AbletonMCP 将 Codex、Claude Desktop 等 MCP 客户端接入 Ableton Live，提供 265 个 MCP 工具，覆盖传输控制、轨道/片段操作、MIDI 编辑、设备参数、场景、自动化、混音与浏览器加载等 Remote Script 命令。另有三种使用方式：MCP Server、带鉴权/限流/分页的 FastAPI REST API（配任意 LLM），以及 Max for Live 设备。附带 AI 音乐辅助（鼓点/贝斯线生成、音阶参考）。服务器需 Python 3.10+，命令执行依赖 Live 端 Remote Script 运行；部分功能可用性随 Live 版本与对象而变。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 200+ 工具覆盖 Ableton Live Object Model（走轨、剪辑、MIDI、设备、混音、自动化等）
+- 265 个 MCP 工具覆盖 262 个 Remote Script 命令及加载快捷项
 - 三种接入方式：MCP Server、REST API、Max for Live 设备
-- REST API 支持任意 LLM 提供商，含 API key 认证、限流、分页与 OpenAI 兼容工具定义
-- 内置鼓点（8 风格）与贝斯线（6 风格）生成、12+ 音阶查询等音乐辅助工具
+- REST API 提供鉴权、限流、分页与 OpenAI 兼容工具定义
+- AI 音乐辅助：多风格鼓点与按音阶生成贝斯线
 
 ## 适用场景
 
-- 用 Claude 对话式地创建节拍、编曲和混音 Ableton 工程
-- 用本地 Ollama 或 OpenAI/Groq 等任意 LLM 控制 Ableton Live
-- 在 Ableton 内通过 Max for Live 设备直接与 AI 对话
+- 用自然语言让 AI 客户端创建鼓点、编排段落
+- 通过 REST API 把任意 LLM 接入 Live 做自定义控制
+- 在 Live 内用 Max for Live 设备直接对话修改工程
 
 ## 场景标签
 
- · 领域:音乐制作/工具集成
+ · 领域:音乐制作/AI工具集成
 
 ## 证据(README 行号)
 
-> L5: AbletonMCP connects Ableton Live to Claude AI through the Model Context Protocol (MCP), allowing Claude to directly 
+> L3: AbletonMCP connects Codex, Claude Desktop and other MCP clients to Ableton Live.
+> L5: **265 registered MCP tools in this checkout** cover 262 Remote Script commands plus three shortcuts for loading item
 > L14: |**REST API** (Ollama / OpenAI / Any LLM)|Any LLM, custom apps|Python, FastAPI|
-> L318: Claude AI <-> MCP Server (Python/FastMCP) <-> Ableton Remote Script (Python)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `0ca19e2a5923` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1beb2ed3ce7a` · [字段定义](../../DATASET.md)*

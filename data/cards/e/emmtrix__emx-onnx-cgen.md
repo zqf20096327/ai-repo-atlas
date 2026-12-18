@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/emmtrix/emx-onnx-cgen) · [官网](https://www.emmtrix.com/wiki/emmtrix_ONNX-to-C_Code_Generator) · 组织维护
 
-**把 ONNX 模型编译成可审计静态 C 代码，面向嵌入式与安全关键系统**
+**给嵌入式/安全关键系统的确定性 ONNX 转 C 编译器**
 
-emmtrix ONNX-to-C Code Generator 是一个确定性编译器，将 ONNX 模型（从微控制器小网络到十亿参数级小型语言模型）转换为可移植 C 代码。生成代码无 OS 依赖、无动态分配（可配堆加载）、单线程非重入，内存布局编译期已知，逐位稳定以支持可复现构建。覆盖 ONNX opset 26 与多数 ONNX Runtime 算子，内置模型动物园提供 10 个 SLM（270M–1.2B）的一键编译与 ONNX Runtime 对比验证。安装走 PyPI，发布亦附独立二进制。不支持训练；极限性能优化交由同厂 Edge AI Compiler。
+emmtrix ONNX-to-C Code Generator 将 ONNX 模型编译为可移植、确定性、可审计的 C 代码，目标从微控制器上的小型网络到十亿参数级小语言模型（SLM）。生成代码无 OS 依赖、无运行时、默认无动态分配，静态内存布局在编译期确定，支持 KV cache 持久状态缓冲与 8-bit 量化算子；覆盖 ONNX opset 26，并与 ONNX Runtime 做端到端验证比对。面向安全关键固件、资源受限嵌入式与边缘设备上的本地语言模型场景。经 PyPI 或 GitHub 独立二进制包安装，Python ≥3.10。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ emmtrix ONNX-to-C Code Generator 是一个确定性编译器，将 ONNX 模型�
 
 ## 能力要点
 
-- 生成静态、无动态内存与运行时依赖的可审计 C 代码
-- ONNX opset 26 与 >99% 算子/官方模型覆盖率，列入官方 ONNX Backend Scoreboard
-- 10 个 SLM（Qwen、Llama、Gemma 等 270M–1.2B）端到端编译并与 ONNX Runtime 核对
-- 编译期已知内存布局与内存报告（heap peak/static/stack）
+- 生成静态、可审计 C 代码：无动态内存、无 OS/运行时依赖、确定性控制流
+- 覆盖 ONNX opset 26，官方 backend 覆盖率报告 >99%，列入 ONNX Backend Scoreboard
+- 十个 270M–1.2B 参数 SLM（Qwen、Llama、Gemma、ERNIE 4.5 等）可端到端编译
+- 支持安全关键固件、外部权重加载与边缘 SLM 三类使用场景
 
 ## 适用场景
 
-- 把模型固化为裸机或 RTOS 固件中的纯 C 推理代码
-- 在嵌入式 Linux/边缘设备上运行量化小型语言模型
-- 对认证与代码审查有要求的安全关键系统生成可审计推理实现
+- 把神经网络或小型语言模型编译为裸机/RTOS 固件中的 C 代码
+- 在需要认证与代码审查的安全关键系统中部署模型推理
+- 在边缘设备上以自包含 C 实现运行本地语言模型助手
+- 以 ONNX Runtime 为基准验证生成代码的正确性
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:嵌入式 AI/编译器工具链
 
 ## 证据(README 行号)
 
 > L7: **emmtrix ONNX-to-C Code Generator (emx-onnx-cgen)** compiles ONNX models to portable, deterministic C code: from ti
 > L44: - Serve as the correctness-first ONNX front end for the emmtrix Edge AI Compiler, which takes this C code and optim
-> L54: - CLI for ONNX-to-C compilation and verification.
+> L164: ## Installation
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c1c0a42cf44a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4d9e825a6648` · [字段定义](../../DATASET.md)*

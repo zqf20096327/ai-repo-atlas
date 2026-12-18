@@ -1,10 +1,10 @@
 # ultralytics/yolo11
 
-⭐ 61 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolo11) · [官网](https://platform.ultralytics.com/ultralytics/yolo11) · 组织维护
+⭐ 61 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolo11) · [官网](https://platform.ultralytics.com/ultralytics/yolo11) · 组织维护 · 中文 README
 
-**YOLO11 模型发现页：目标检测/分割/分类/姿态/旋转框/跟踪**
+**开发者用 YOLO11 快速上手页：六类视觉任务的发现与安装入口**
 
-Ultralytics YOLO11 的轻量发现页（discovery page），规范的实现、发版与 issue 管理位于 ultralytics/ultralytics 仓库。YOLO11 通过官方 ultralytics Python 包提供，支持目标检测、实例分割、图像分类、姿态估计、旋转框检测与目标跟踪，覆盖训练、验证、预测与导出流程，Python>=3.8 且需 PyTorch。提供 n/s/m/l/x 五档权重，首次使用自动下载；支持 TensorRT、ONNX、CoreML、TFLite 等导出格式。
+该仓库是 YOLO11 的轻量发现页（discovery page），规范实现、发布、issue 与 PR 均维护于 ultralytics/ultralytics。README 提供安装命令、CLI 与 Python 用法示例，列出检测、实例分割、分类、姿态估计、旋转框检测五类任务的模型权重表（首次使用时自动下载），并指引文档、导出格式（TensorRT/ONNX/CoreML/TFLite）与许可信息。支持 Python>=3.8 与 PyTorch 环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Ultralytics YOLO11 的轻量发现页（discovery page），规范的实现、�
 
 ## 能力要点
 
-- 检测/分割/分类/姿态/旋转框/跟踪六类任务，Python 与 CLI 两种工作流
-- 五个尺寸档位（n/s/m/l/x）权重自动下载
-- 支持 TensorRT、ONNX、CoreML、TFLite 等导出格式
-- AGPL-3.0 与企业许可双许可选项
+- CLI 一条命令即可运行预测（yolo predict）
+- 五类任务模型权重表，首次使用自动下载
+- 支持 TensorRT/ONNX/CoreML/TFLite 等导出格式
+- 双许可：AGPL-3.0 与企业许可
 
 ## 适用场景
 
-- 训练或微调 YOLO11 完成检测、分割、姿态估计等视觉任务
-- 将模型导出为 TensorRT/ONNX 等格式部署到边缘设备
-- 用 CLI 一条命令对图片做预测
+- 在 Python 或 CLI 中运行目标检测与实例分割
+- 训练、验证并导出视觉模型用于部署
+- 查找 YOLO11 各任务预训练权重
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Ultralytics YOLO11 的轻量发现页（discovery page），规范的实现、�
 
 ## 证据(README 行号)
 
+> L16: Ultralytics YOLO11 is available
 > L17: through the official Ultralytics YOLO package. It supports object
-> L18: detection, instance segmentation, image classification, pose estimation, oriented object detection, and tracking in
 > L21: This repository is a lightweight discovery page for YOLO11. The canonical implementation, package releases, model
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e88b17546587` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23bf744c30fb` · [字段定义](../../DATASET.md)*

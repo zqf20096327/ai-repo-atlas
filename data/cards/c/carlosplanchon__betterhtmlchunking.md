@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/carlosplanchon/betterhtmlchunking) · 个人维护
 
-**面向 LLM 处理的 HTML DOM 结构化分块 Python 库**
+**给开发者把 HTML 按 DOM 结构切成尺寸受限的语义块**
 
-从原始 HTML 构建 DOM 树，通过 BFS 遍历将文档切分为不超过指定长度限制的语义块，同时保留父子层级关系；输出 HTML 与纯文本双格式分块，每个分块带有位置 XPath 标注来源。支持按文本或 HTML 长度计算分块大小、过滤指定标签（如 script/style）、处理转义 HTML 与乱码修复。以 Python 库和基于 Typer 的命令行工具两种形式提供，CLI 支持 stdin 管道输入与 JSON 输出。
+Python 库与 CLI：从原始 HTML 构建自定义 DOM 树，用 BFS 遍历并将节点组合成不超过指定长度的区域，输出 HTML 与纯文本两种形式的块，每块带 index、xpaths 等定位信息。支持按文本或 HTML 长度计量、过滤指定标签（如 script/style）、自动反转义类 JSON 存储的转义 HTML。README 指出常见做法是纯文本/token 分块，本项目保留 DOM 层级，并可与 LangChain 的文本分块组合使用。需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 DOM 树分析的分块，保留文档层级与上下文
-- 双输出格式：HTML 分块与对应纯文本分块，附带位置 XPath
-- 分块大小可按文本长度或 HTML 长度计算，支持标签过滤
-- 内置 CLI：stdin 管道输入、JSON 输出、分块清单与文件导出
+- 基于 DOM 树分析与 BFS 的区域检测，块长可控且保留父子层级
+- 双输出格式：原始 HTML 块与平行的纯文本块，块带位置 XPath
+- Typer 构建的 CLI，支持 stdin 管道、JSON 输出、列出/导出全部块
+- 可配置标签过滤与自动/强制的 HTML 反转义
 
 ## 适用场景
 
-- 为 LLM 处理流程准备结构化的网页内容分块
-- 需要保留 HTML 层级关系的网页内容抽取
-- 批量将 HTML 文档拆分为大小受限的片段文件
-- 通过管道与 jq 等工具对接做程序化处理
+- 为 RAG 或语义检索流水线把网页 HTML 预处理成结构化块
+- 需要知道每个文本片段来自文档哪个位置时用 XPath 溯源
+- 清洗含 script/style 等无关元素的网页内容
+- 在 shell 管道中把 HTML 批量切成 JSON/文本块再交给其他工具
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L12: A Python library for intelligently chunking HTML documents into structured, size-limited segments based on DOM tree
-> L16: This library processes HTML content to split it into semantically coherent chunks while respecting specified size c
-> L126: You can even combine the two techniques if you need both **structured extraction** (via betterhtmlchunking) and **
+> L121: By contrast, **betterhtmlchunking** preserves the **HTML DOM structure**, calculating chunk boundaries based on ea
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d5c132fce631` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3bbf76d379c7` · [字段定义](../../DATASET.md)*

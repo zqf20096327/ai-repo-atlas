@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PaSympa/discord-mcp) · [官网](https://pasympa.github.io/discord-mcp/) · 个人维护
 
-**让 AI 助手经 MCP 管理你的 Discord 服务器的 108 工具服务**
+**让 AI 助手通过 MCP 管理 Discord 服务器的 108 工具服务端**
 
-一个 MCP server，通过用户自己的 Discord bot，把读取/发送消息、成员管理、角色、频道、论坛、webhook、活动等操作以 108 个工具暴露给 Claude、Codex、Cursor、VS Code 等 MCP 客户端。提供 toolset 配置（DISCORD_MCP_TOOLSETS）按场景裁剪工具数与上下文占用，支持只读模式；批量操作默认 dry-run 并在支持的客户端上要求确认；可用 DISCORD_ALLOWED_GUILDS 限定作用范围。通过 npx 运行，或 npm 全局安装、Claude Desktop bundle、Claude Code 插件、Docker 与源码构建运行。
+基于 discord.js 的 MCP 服务器，通过用户自己的 Discord bot 将 Claude、Codex、Cursor、VS Code 等 MCP 客户端接入 Discord：以自然语言读取/发送消息、管理成员、角色、频道、论坛、webhook 和活动，共 108 个工具。通过 DISCORD_MCP_TOOLSETS 工具集配置控制上下文开销，支持只读模式、guild 白名单、批量操作默认 dry-run 预览并需确认，附件上传限定白名单目录。经 npx 运行，需要 Node.js 22+，另提供 Claude Desktop mcpb 包、Claude Code 插件与 Docker 镜像。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 108 个 Discord 管理工具，按 toolset 配置裁剪上下文占用（默认约 44k tokens）
-- 批量删除/封禁等操作默认 dry-run 预览，支持确认机制
-- 只读模式与 guild 白名单限制作用范围
-- 提供 npx、npm 全局安装、Claude Desktop bundle、Claude Code 插件、Docker、源码多种运行方式
+- 108 个 Discord 管理工具，按工具集配置裁剪上下文（~45k→~2k tokens）
+- 六类批量操作默认 dry-run 预览，客户端支持时需确认后才执行
+- 只读模式、guild 白名单、上传目录限制等安全机制
+- 提供 Claude Desktop mcpb 包、Claude Code 插件、Docker 镜像多种分发方式
 
 ## 适用场景
 
-- 用自然语言总结频道动态并发布管理日志
-- 预览并确认后批量清理垃圾消息
-- 通过对话搭建服务器分类、角色与欢迎公告
-- 限定 bot 只能在指定 guild 内执行操作
+- 用自然语言让 AI 助手总结频道讨论并发布到管理日志
+- 让助手预览并清理垃圾消息 raid，确认后按 ID 精确删除
+- 一句话搭建新服务器的分类、角色与欢迎公告
+- 自动化活动排期、邀请链接与 webhook 通知
 
 ## 场景标签
 
- · 领域:开发者工具/MCP 生态
+ · 领域:AI 工具/MCP 服务器
 
 ## 证据(README 行号)
 
-> L14: **discord-mcp** connects Claude, Codex, Cursor, VS Code and any other MCP client to your Discord server through you
-> L89: - **Confirm before it happens.** Over stdio, when the client supports form elicitation, a call with `dry_run: false
-> L185: The OpenAI Responses API, Codex and n8n can reach an MCP server by URL instead of starting it. For them, the serve
+> L17: **discord-mcp** connects Claude, Codex, Cursor, VS Code and any other MCP client to your Discord server through you
+> L61: `npx` downloads and runs the server (Node.js 22 or later); nothing else to install. Per-client instructions are und
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0f866b9fb127` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `368d267ff422` · [字段定义](../../DATASET.md)*

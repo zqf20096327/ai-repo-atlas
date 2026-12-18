@@ -1,10 +1,10 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 50 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
+⭐ 50 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护 · 中文 README
 
-**为编程 Agent 接入 300+ 图像/视频/LLM 模型的技能包**
+**让编程 Agent 调用 300+ 模型生成图像/视频的技能包**
 
-Atlas Cloud 提供的 Skills 集合，可在 Claude Code、Codex、Gemini CLI 等编程 Agent 中调用其托管的图像生成、视频生成、TTS/ASR、3D 与 LLM 对话模型。包含 API 参考文档技能、Seedance 视频分镜技能与跨模型提示词规格技能，通过 MCP 服务器或 REST/CLI 提交生成任务，采用 OpenAI 兼容接口，按 API key 计费，安装前需在控制台获取密钥。
+面向 Claude Code、Codex、Gemini CLI 等编程 Agent 的技能集合：通过 Agent Skills 或 MCP 服务器接入 Atlas Cloud API，从编码环境内生成图像、视频、3D、音频并调用 LLM。包含 API 参考文档、Python/Node/cURL 代码模板、计费前报价机制，以及面向 Seedance 视频模型的镜头规划子技能和跨模型的提示词规范编译技能。安装需 npx/shell 脚本/手动复制三种方式，运行需 Atlas Cloud API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Atlas Cloud 提供的 Skills 集合，可在 Claude Code、Codex、Gemini CLI �
 
 ## 能力要点
 
-- 单一 API key 调用 612 个在线模型（视频 268、图像 157、LLM 90、音频 22、3D 20）
-- 提供 17 个文档化的 Atlas MCP 工具，含模型发现、生成、历史与资产管理
-- Seedance 技能支持分镜规划、参考素材分配与首末帧续接
-- 跨模型提示词规格技能可将同一 brief 编译为不同视频模型的方言
+- 300+ 模型经单一 OpenAI 兼容 API key 调用（604 个在线模型）
+- atlas-cloud 技能提供完整 API 参考与 Python/Node.js/cURL 模板
+- 计费前报价（atlas_cancel_quote）与资产库、预测历史等 MCP 工具
+- universal-video-prompt-skill 将提示词规范编译为多模型方言
 
 ## 适用场景
 
-- 在编程 Agent 中直接生成产品宣传短视频
-- 用同一提示词规格在多个视频模型间做对比测试
-- 为 Agent 添加 TTS、ASR 与图像/3D 生成能力
+- 在编码 Agent 中直接生成产品图与短视频素材
+- 为 Seedance/Kling 等视频模型做镜头规划与跨模型提示词复用
+- 通过 MCP 在 Cursor、JetBrains 等 IDE 客户端中调用生成能力
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` `语音识别` · 领域:内容生成
+`提示工程` `图像生成` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: Use Atlas Cloud's 300+ image / video / LLM models inside Claude Code, Codex, Gemini CLI, and other AI coding agents
-> L48: - Every Atlas MCP tool documented, with which clients get which: model discovery (`atlas_list_models`, including re
+> L47: - Complete API reference for image generation, video generation, LLM chat, media upload, and quick generation
+> L82: npx skills add AtlasCloudAI/atlas-cloud-skills
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `37e35157c924` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `808733d1ce66` · [字段定义](../../DATASET.md)*

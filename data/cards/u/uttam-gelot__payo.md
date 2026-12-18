@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
 
-**通过访谈为项目生成 AGENTS.md 与 agent skills 并加钩子强制的 CLI**
+**面向 AI 编码工具用户：访谈后生成项目规则文件与执行钩子**
 
-Payo 是一个交互式 CLI：先向开发者询问项目的技术栈（语言、框架、数据库、认证、测试、规范），再生成 AI 编码助手读取的引导文件——AGENTS.md 入口加 .agents/skills/ 下的 SKILL.md。若检测到已安装的 agent CLI（claude/codex/cursor-agent/copilot/agy），则驱动其 AI 生成项目专属内容，否则回退到模板。可解析本地 git 历史推断分支与提交规范，并可选生成 git hook 与 pre-tool 门禁强制执行规则。支持 Claude Code、Cursor、Copilot、Codex、Windsurf、Zed、Antigravity。
+Payo 是一个交互式 CLI：通过访谈了解项目的语言、框架、数据库、测试与约定，生成 AGENTS.md 入口与 .agents/skills/ 下的技能文件，并提供 git hook 与 Claude/Cursor/Copilot/Codex/Antigravity 的 pre-tool 门禁来强制执行这些规则。有已装 agent CLI 时驱动其 AI 生成项目专属内容，否则回退模板；从清单读取栈信息、解析本地 git 历史推断约定；200+ 问题覆盖 100+ 技术模块；无后端、无账号、无遥测，本地运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Payo 是一个交互式 CLI：先向开发者询问项目的技术栈（语言�
 
 ## 能力要点
 
-- 200+ 面向技术栈的问题、100+ 技术模块的适应性访谈
-- 通用技能布局：每个主题一个 SKILL.md，Claude Code 与 Windsurf 通过 symlink 指向
-- 生成 git hook 与原生 pre-tool 门禁，硬阻断违反规则的提交/推送
-- 读取 package.json/pyproject.toml/Cargo.toml 等清单自动检测栈并预填问卷
+- 访谈后生成 AGENTS.md 与统一布局的技能文件，多工具共用单一 SKILL.md（symlink 指向）
+- git hook 与 agent pre-tool 门禁双层强制执行规则
+- 从 manifests 与本地 git 历史检测栈与约定，检测不到则跳过而非填默认值
+- 可重复运行：增量更新、中断恢复、无遥测
 
 ## 适用场景
 
-- 新仓库开工时让 AI 助手从第一次提交就遵循团队规范
-- 团队统一各成员助手遵循相同的目录、命名、测试与 git 规则
-- 在 Claude、Cursor、Copilot 之间切换时共用同一份项目引导文件
-- 引导尚未搭建的技术栈并生成可运行项目脚手架提示
+- 新仓库从第一次提交就让 AI 助手遵循团队约定
+- 团队成员的多个 AI 工具读取同一份项目规则
+- 在既有仓库自动检测技术栈并生成对应指导文件
+- 用 git hook 硬性拦截违反约定的提交或推送
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Payo 是一个交互式 CLI：先向开发者询问项目的技术栈（语言�
 ## 证据(README 行号)
 
 > L20: AI coding assistants are only as good as the context they're given. Payo is an
+> L25: It supports **Claude, Cursor, GitHub Copilot, Codex, Windsurf, Zed, and
 > L43: The fix is the guidance files agents read — an `AGENTS.md` entrypoint plus
-> L78: It runs the agent CLI you already have installed and authenticated — `claude`,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2d755bafed1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `22acf20ca7d9` · [字段定义](../../DATASET.md)*

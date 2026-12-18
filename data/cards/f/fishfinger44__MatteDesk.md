@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
 
-**给 VFX 艺术家的浏览器交互抠像/roto 工具，自动生成整段 alpha 遮罩**
+**浏览器内交互式 VFX 抠像/roto 工具，为镜头生成 alpha matte**
 
-MatteDesk 是一个在浏览器界面中交互完成抠像、遮罩与 roto 的 Windows 桌面工具：先对损坏的 plate 帧做一次修复（均值/光流/增益等），再用 SAM 3.1、CoTracker3 在关键帧选取对象并对整段镜头计算遮罩，边缘经 MatAnyone2、VideoMaMa、BiRefNet/ViTMatte、LTX-2.5 等阶段精化，逐帧 QA 后只需人工修正坏帧并作为硬 key 前后重算。导出 EXR/PNG alpha 与 Nuke (.nk) 数据。0.60 版新增 Cleanup 视频修补模式。所有模型本地运行，不依赖云端与 LLM；UI 全部功能另以本地 REST API 与 CLI 暴露给 AI agent。
+面向 VFX 合成流程的交互式抠像工具：先对镜头做一次性的破损帧检测与修复（曝光跳变、坏帧、重复帧等，多种修复算法），再用 SAM 3.1 从文本或点选生成每帧掩码，CoTracker3 传播笔刷修正，MatAnyone2/VideoMaMa/ViTMatte/LTX-2.5 处理软边缘与发丝细节，最终导出 EXR/PNG alpha 与 Nuke/After Effects 数据。模型经 ComfyUI 本地运行，无需云端；提供 REST API 与 CLI 供 AI agent 或流水线脚本驱动，写操作需显式确认。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ MatteDesk 是一个在浏览器界面中交互完成抠像、遮罩与 roto 的 
 
 ## 能力要点
 
-- SAM 3.1 文本/点选选对象，CoTracker3 笔刷修正传播到整段镜头
-- 四阶段流水线（Select/Edge/Fixes/Export），修复只需标记坏帧并前后重算
-- 导出 EXR/PNG alpha、Nuke .nk 与多通道 EXR、outputs.json 数据契约
-- 本地 REST API + CLI（tools/md.py），AI agent 可启动阶段与过夜队列
+- SAM 3.1 文本/点选选区 + CoTracker3 笔刷修正传播，整镜头掩码计算
+- 破损底片帧检测与一次性修复（mean/flow/gain/keep 方法）
+- Cleanup 模式：掩码驱动的视频修复/移除（MiniMax-H3、Wan 2.2 Fun VACE、LTX-2.5）
+- 本地 REST API + CLI（tools/md.py），支持 AI agent 驱动流水线
 
 ## 适用场景
 
-- 把手工逐帧 roto 换成整段自动遮罩加逐帧人工修正
-- 修复损坏/跳曝/重复帧后统一用于下游合成
-- 从视频中去掉或替换对象（Cleanup 模式）
-- 用脚本或 AI agent 驱动抠像流水线过夜批量处理
+- 为合成镜头中的多个对象生成 alpha matte，替代逐帧手动 roto
+- 批量检测并修复损坏或曝光异常的底片序列
+- 通过 API 让流水线脚本或 AI agent 夜间批量跑抠像任务
+- 导出多通道 EXR/.nk 到 Nuke 与 After Effects 继续合成
 
 ## 场景标签
 
-`目标检测` `图像视频处理` · 领域:感知与多模态
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ab8abcdf48b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `67495c79ac37` · [字段定义](../../DATASET.md)*

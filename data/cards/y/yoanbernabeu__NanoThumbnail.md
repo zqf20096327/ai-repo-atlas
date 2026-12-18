@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yoanbernabeu/NanoThumbnail) · [官网](https://nanothumbnail.com) · 个人维护
 
-**浏览器内生成/编辑/测试 YouTube 缩略图的 AI 工作室**
+**用 Nano Banana 模型生成、编辑和测试 YouTube 封面的浏览器工具**
 
-运行于浏览器的开源缩略图工作室，调用 Google Nano Banana 系列模型（Gemini 直连，OpenRouter 直连，Replicate 经 Netlify 代理），自带 API key，图像留在本地。功能含 brief 驱动生成（1-4 变体、多分辨率与画幅）、14 种风格、人物身份保持、蒙版局部编辑、对话式迭代、AI 点评、信息流预览与安全区测试；另提供 MCP 服务器让 Claude/Cursor 等 agent 驱动工作室。数据存 IndexedDB，可装为 PWA 离线使用，需 Node.js 22+ 从源码运行。
+在浏览器中运行的 YouTube 缩略图工作室，通过自备的 Replicate、Google Gemini 或 OpenRouter 密钥调用 Google Nano Banana 系列图像模型，实现 brief 驱动生成、对话式与区域编辑、图层化输出（Nano Banana 3）、AI 评审与 feed 预览对比，并可导出 YouTube Studio 的 Test & Compare 格式。项目存于浏览器 IndexedDB，无账号无数据库，支持 PWA 离线；另提供 MCP 服务器供 agent 驱动。本地运行需 Node.js 22+ 及至少一个 API 密钥；Replicate 因 CORS 需经 Netlify 函数代理。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- brief 驱动生成：1-4 变体、1K/2K/4K、多画幅、14 种预设风格
-- 蒙版局部编辑与对话式迭代，保留全部版本及谱系
-- AI 点评（可读性/对比度/焦点等）与信息流预览、安全区、变体对比导出
-- MCP 服务器让 Claude/Cursor 等 agent 驱动工作室，密钥与图像不离开浏览器
+- brief 驱动生成：1–4 变体、1K/2K/4K、16:9/9:16/4:3/1:1、14 种风格
+- Nano Banana 3 图层化输出，图层编辑无需 AI 调用、即时生效
+- 对话式编辑与遮罩区域编辑，版本保留且可追溯
+- MCP 服务器支持 Claude/Cursor 等 agent 驱动工作室操作
 
 ## 适用场景
 
-- 给 YouTube 视频生成和迭代点击用缩略图
-- 导入最多 14 张参考图或 YouTube 链接做同风格改编
-- 在信息流预览中对比多个缩略图变体并导出用于 Test & Compare
-- 让 AI agent 通过 MCP 代为执行生成、编辑与导出
+- 为 YouTube 视频批量生成多风格封面变体做 A/B 测试
+- 对已有封面做局部对话式修改并保留历史版本
+- 在模拟 YouTube 信息流环境中预览并与竞品封面对比
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L3: NanoThumbnail is a free, open-source studio to **generate, edit and test YouTube thumbnails** with Google's Nano Ban
 > L17: - **Brief-driven generation**: video title, scene, on-thumbnail text (rendered by the AI, or clean space left to ad
+> L58: - **Gemini** is called directly from the browser (Google's API supports CORS). The key is sent in the `x-goog-api-k
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `60679a63066e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `11373ac6054c` · [字段定义](../../DATASET.md)*

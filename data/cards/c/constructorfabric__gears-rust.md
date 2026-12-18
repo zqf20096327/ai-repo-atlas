@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/constructorfabric/gears-rust) · [官网](https://www.constructorfabric.org) · 组织维护
 
-**给 XaaS 厂商用 Rust 构建多租户服务的模块化框架与中间件**
+**面向 XaaS 供应商的多租户 Rust 框架与中间件**
 
-由 Constructor Fabric Foundation 用 Rust 开发的 XaaS 框架与中间件，以可组合库的形式提供给厂商构建自己的服务产品，而非可直接运行的成品服务。包含 Core（API 网关、认证授权、账号管理）、Serverless（函数、工作流、事件驱动）与 GenAI（聊天、检索、prompt 编排）三类齿轮组件，内置多租户、纵深防御安全与细粒度访问控制。提供示例服务器、make/cargo 开发命令、YAML 配置与环境变量覆盖，通过 rustup 安装 Rust 后按 SETUP.md 构建。
+由 Constructor Fabric Foundation 用 Rust 开发的模块化 XaaS 框架与中间件，提供可组合的库、领域组件与 API，内置纵深防御安全、多租户与细粒度访问控制。分为 Core（API 网关、认证授权、账户管理）、Serverless（函数、工作流）与 GenAI（聊天、检索、提示编排）三类 gear。定位为库集合而非开箱即用服务，供应商自行组合并决定部署位置（边缘到 Kubernetes）。通过 rustup 安装 Rust/Cargo 后用 make/cargo 构建，支持 MariaDB/PostgreSQL/SQLite/内存数据库，Windows 提供 Python 脚本替代 make。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 三层齿轮体系：Toolkit 库、Core 组件（网关/认证/租户/事件）与 Service 齿轮
-- GenAI 齿轮支持聊天、检索与 prompt 编排
-- 默认强制认证、授权、租户隔离与范围化数据库访问，编译期 lint 验证
-- FIPS 140-3 特性：TLS 经 CMVP 验证的密码模块（AWS-LC/corecrypto/CNG）
+- 三层 gear 层级：Toolkit / Core gears / Service gears
+- 每个 API 处理器默认强制认证、授权与租户隔离
+- cargo gears lint 架构 lint 在编译期执行设计规则
+- 支持 FIPS 140-3 加密模块路由（实验性）
 
 ## 适用场景
 
-- XaaS 厂商构建多租户 SaaS 产品的基础框架
-- 在边缘设备到 Kubernetes 集群间自选部署形态
-- 为服务产品添加 GenAI 聊天与检索能力
-- 需要合规 FIPS 密码栈的企业级部署
+- 作为 XaaS 产品的多租户基础框架组合自建服务
+- 在边缘、裸金属或 Kubernetes 上部署多层级服务
+- 构建带聊天、检索与提示编排的 GenAI 能力模块
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L8: **Gears** is a secure, modular XaaS framework and middleware, developed in Rust by the Constructor Fabric Foundation
 > L15: - **GenAI** gears for chat, retrieval, prompt orchestration, and related AI capabilities.
-> L27: 2. **Three-tier gear hierarchy** — *Gears Toolkit* (`libs/` — ToolKit, DB access, error model, API middleware), *Co
+> L10: Gears is not a ready-to-use service. Instead, it is a set of well-integrated libraries that XaaS vendors can compos
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `0b23c92c39d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3c411084049e` · [字段定义](../../DATASET.md)*

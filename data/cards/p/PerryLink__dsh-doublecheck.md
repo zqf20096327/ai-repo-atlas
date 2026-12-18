@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-doublecheck) · [官网](https://www.npmjs.com/package/dsh-doublecheck) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的交付质量门禁插件：用证据裁决可交付或返工**
+**给 DeepSeek Harness 加交付质量门禁的插件**
 
-面向 DeepSeek Harness 的社区插件，包含 doublecheck-grill 与 doublecheck-guard 两个插件行，读取同一份持久会话日志，将 grill→design→red→green→review→verify 的纪律闭环变为命令与工具。一次 /gate run 将会话事实折叠为四阶段清单（需求拷问与测试证据为零模型调用的确定性折叠，一致性与评审各起一个分叉评审者），输出可交付/返工裁决及可贴进 PR 的报告与 CI 退出码。支持 npm/git/tarball 三种渠道安装，strict.patch.yml 提供全 block 覆盖层。
+DeepSeek Harness 的社区插件，含两条插件行：doublecheck-grill 拷问需求并落成 spec，doublecheck-guard 在改动、测试与交接边界把关。/gate run 从持久会话日志折叠出四阶段清单（需求确认、测试红/绿证据、改动↔spec 映射、评审结论），给出可交付/返工裁决并写 gate-report 报告；部分阶段（一致性检查、评审）起分叉 subagent，其余为零模型调用的确定性折叠。提供 npm/git/tarball 三种安装渠道与 CI 工具 doublecheck-gate（输出 JSON/SARIF）。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 证据来自持久会话日志，重放即状态，恢复或分叉后重跑结果一致
-- 四阶段门禁：需求拷问与测试证据零模型调用，警告与跳过不翻转裁决
-- gate-report.json 可经 doublecheck-gate 工具转为 JSON/SARIF 供 GitHub Actions 使用
-- 提供 strict.patch.yml 零配置严格覆盖层与 39 个可配置键
+- grill→design→red→green→review→verify 六阶段纪律闭环，每步留可重放证据
+- 四阶段交付门禁输出可交付/返工裁决与可贴入 PR 的报告
+- 需求确认与测试证据折叠为 0 模型调用，重放即状态
+- CI 集成：doublecheck-gate 输出 JSON/SARIF，退出码映射裁决
 
 ## 适用场景
 
-- 交付前用 /gate run 核验需求确认、测试红绿与改动-spec 映射
-- CI 中以退出码门禁 PR 的可交付状态
-- 多轮会话恢复后重放得到一致的交付裁决
+- AI 编码会话交付前核验需求确认与测试证据
+- 在 CI 中以退出码/SARIF 卡住未达标交付
+- 会话恢复或分叉后重跑门禁获得一致结果
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: DeepSeek Harness 的交付质量门禁：两个插件行盯住同一份可重放的会话日志，把 grill → design → red → green → review → verify 的纪律闭环变成命令、工具，和一条会被写进报告的
-> L40: `dsh-doublecheck` 装进来的不是一段提示词，而是两个插件行：`doublecheck-grill` 把需求拷问清楚并落成 spec，`doublecheck-guard` 在改动、测试与交接的每个边界上把关。两者读
-> L42: 一次 `/gate run` 会把会话里已经发生的事实折叠成四阶段清单：需求是否逐项被确认、最近一次测试是红还是绿、每处改动是否服务于某个 spec 维度、评审结论是什么，然后给出**可交付 / 需要返工**的裁决，并写成一份可直
+> L11: DeepSeek Harness 的交付质量门禁：两个插件行盯住同一份可重放的会话日志，把 grill → design → red → green → review → verify 的纪律闭环变成命令、工具，和一条会被写进报告
+> L34:  社区插件，与 DeepSeek 官方无关。唯一仓库：<https://github.com/PerryLink/dsh-doublecheck>（Gitee 为镜像）。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c8e16412aa7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3e1be216946b` · [字段定义](../../DATASET.md)*

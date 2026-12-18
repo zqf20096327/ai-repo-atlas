@@ -2,15 +2,15 @@
 
 ⭐ 62 · Zeek · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zeek-flowmeter/zeek-flowmeter) · 组织维护
 
-**为 Zeek 跟踪的每条连接生成 CICFlowMeter 风格流量特征**
+**Zeek 插件：为每条连接计算 CICFlowMeter 风格的流特征**
 
-以 Zeek 脚本包形式实现的流特征计算器：对 Zeek 跟踪的每条连接输出包含包计数与大小、头/载荷字节数、到达间隔、TCP 标志计数、子流、批量传输、活跃/空闲时段、TCP 窗口等特征的 flowmeter.log，与 conn.log 通过 uid 关联。源于 CICFlowMeter 的移植，增删了部分特征并改变流切分逻辑（不按超时拆分长连接）。安装依赖 Zeek 8.0.5 及以上，支持 zkg 包管理器、本地克隆或手动复制三种方式。
+以 Zeek 脚本包形式提供的流特征提取工具：对 Zeek 跟踪的每条连接计算三层/四层特征（包计数与大小、头与载荷字节数、到达间隔、TCP 标志、子流、bulk 传输、活跃/空闲时段、TCP 窗口），写入 flowmeter.log，每行对应 conn.log 的一条记录，以 uid 可与其他 Zeek 日志连接。特征面向不检查载荷的流量分类模型。需 Zeek 8.0.5 以上，经 zkg 包管理器安装或手动复制脚本目录，用 zeek -r 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 对 Zeek 跟踪的全部连接生成特征：IPv4/IPv6、TCP/UDP/ICMP 及隧道内层连接
-- 通过 uid 与 conn.log 及其他 Zeek 日志逐行关联
-- 提供 subflow/active_timeout/bulk 等可在 local.zeek 重定义的参数
-- 特征表格标注与 CICFlowMeter 的对应关系（有无）
+- 每条 conn.log 连接对应一行特征，按 uid 与其他 Zeek 日志连接
+- 覆盖 IPv4/IPv6、TCP/UDP/ICMP 及 Zeek 解封装的隧道内连接
+- 特征集源自 CICFlowMeter 移植，并新增部分特征、去除重复项
+- 参数可在 local.zeek 中重定义（子流、bulk、活跃/空闲阈值）
 
 ## 适用场景
 
-- 为不检查载荷的流量分类模型准备训练特征
-- 对 pcap 抓包离线提取双向流统计指标
-- 将 CICFlowMeter 特征流程接入 Zeek 日志分析管道
+- 从 pcap 抓包生成特征用于训练流量分类模型
+- 对不检查载荷的场景做加密流量行为分析
+- 将流特征与 Zeek 其他日志做联合分析
 
 ## 场景标签
 
- · 领域:网络安全/流量分析
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `c13cbf42f342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `62756e8875eb` · [字段定义](../../DATASET.md)*

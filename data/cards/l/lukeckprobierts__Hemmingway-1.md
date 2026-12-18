@@ -2,9 +2,9 @@
 
 ⭐ 49 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/lukeckprobierts/Hemmingway-1) · [官网](https://hemmingway.io) · 组织维护
 
-**27B 开放权重写作模型：以贴近人类口吻生成日常文本**
+**面向个人写作场景的 27B 开放权重语言模型**
 
-基于 Qwen3.8-27B 的 27B 参数语言模型，权重开放，面向日常写作场景（消息、邮件、同事便条等），主打直接给出文本而非多选项加解释，并以类人语感为设计目标。支持 262,144 token 上下文，提供 vllm serve 启动命令与 transformers 加载示例，另有 Mac/Android 应用入口。许可为 CC BY-NC 4.0：非商业用途免费，商业用途需另行协商。README 声明其多数基准为自建（CommunicationBench/Human-Likeness/StoryBench），并注明英语优先、不适用于医疗法律财务决策。
+Hemmingway-1 是一个 27B 参数的开放权重语言模型，基于 Qwen3.8-27B 构建，上下文窗口 262,144 tokens，定位为生成日常消息、邮件等实际写作文本，直接输出正文而不附选项与说明。提供权重下载、托管 API（OpenAI 兼容端点）与桌面/网页写作套件；可用 vLLM 或 transformers 本地运行。许可为 CC BY-NC 4.0，非商业免费，商业使用需另行协议；以英文为主，README 提醒不用于医疗、法律、财务决策。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 27B 参数，基于 Qwen3.8-27B，上下文 262,144 tokens
-- 开放权重，CC BY-NC 4.0 非商业免费，商业需协商
-- 提供 vllm serve 与 transformers 两种运行方式
-- Mac 和 Android 应用入口
+- 27B 参数、262,144 tokens 上下文的开放权重模型
+- 提供 OpenAI 兼容的托管 API 端点与新用户免费额度
+- 可用 vLLM serve 或 transformers 本地运行
+- 自带基准自评并在文中声明为自制基准
 
 ## 适用场景
 
-- 生成日常消息、邮件等直接可用的文本
-- 本地部署一个写作向语言模型
-- 长上下文的写作与对话任务
+- 生成日常消息、邮件等短篇实用文本
+- 本地部署后做创意写作与角色扮演
+- 通过 API 接入写作类应用
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **The AI that writes like a person.** 27B parameters, open weights, free for non-commercial use.
-> L92: |Built on|Qwen3.8-27B|
+> L87: vllm serve Altworld/Hemmingway-1 --max-model-len 262144
+> L100: |Built on|Qwen3.8-27B|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `59b2c0ac8c68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1eef2994af66` · [字段定义](../../DATASET.md)*

@@ -2,38 +2,38 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pentoai/ml-ralph) · 组织维护
 
-**面向 ML 研究者的自主实验循环 agent，以 Claude 为执行引擎**
+**给 ML 研究者的自主实验循环工具：自主验证 agent 产出**
 
-ml-ralph 是一个后台运行的自主 ML 实验编排工具：用户以 CLI、MCP 客户端或 TUI 三种方式操作同一组操作集，后台进程在断连后继续运行。核心机制是不信任 agent 自报结果的验证层：要求项目提供 PRD、eval 契约与可选的密封 holdout，每次 eval 绑定 git commit SHA，由 runner 自行评分、审查并决定晋升与完成。采用 4 阶段认知循环（UNDER→STRATEGIZE→EXECUTE→REFLECT），支持双 worker 并行（各自 git worktree）与 USD/GPU 时长/迭代数预算上限。依赖 Bun、git、Python 及已认证的 Claude Code CLI。
+一个自主 ML 实验循环工具：在后台运行规划、执行、分析、学习提取的循环，并对每轮结果自行打分、审查和门槛判定，只有通过 runner 验证（提交锁定、复现校验、密封 holdout、独立 verifier）才晋升候选。可通过 CLI、MCP server 或 TUI 操作，研究本身由其 spawn 的 Claude Code 会话执行。支持双 worker 并行、Optuna 数值扫参（tune）、结果复现校验（reproduce）、git tag ralph/best 标记晋升。要求 Bun v1.0+、git、Python 及已认证的 Claude Code CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- runner 独立评分与晋升裁决，agent 只能提交候选（<candidate_complete>）
-- 每次 eval 绑定 git commit，未提交更改时拒绝评分
-- MCP server 暴露 15 个 typed 工具、8 类资源与 3 个 prompt
-- 双 worker 并行迭代，共享预算并以 seed-noise margin 仲裁
+- 后台自主实验循环，runner 独立打分与晋升判定
+- MCP server（TypeScript SDK v2）暴露 15 个 typed 工具、8 类 resources
+- ml-ralph reproduce 在一次性 worktree 中复现 eval 并输出 verdict
+- 双 worker 并行迭代，共享预算与 log，按 seed-noise margin 逐个裁决
 
 ## 适用场景
 
-- 让 agent 在后台自主迭代跑 ML 实验并产出经过验证的候选
-- 为实验配置密封 holdout 与预算上限防止过拟合晋升
-- 通过 MCP 在 Claude Code 或 IDE 中让 agent 操作实验流程
+- 让 agent 在我的 ML 项目里自主跑实验并由 runner 验证结果
+- 通过 MCP 让 Claude Code 等客户端代为设置并监控实验
+- 校验某次 eval 的指标是否可在锁定提交上复现
 
 ## 场景标签
 
-`编码 Agent` `科研工具` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `06c758aeb8e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1dba2e39ea79` · [字段定义](../../DATASET.md)*

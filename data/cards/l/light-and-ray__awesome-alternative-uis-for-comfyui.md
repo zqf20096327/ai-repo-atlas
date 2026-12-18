@@ -2,9 +2,9 @@
 
 ⭐ 142 · 推送 2026-12-17 · [GitHub](https://github.com/light-and-ray/awesome-alternative-uis-for-comfyui) · 个人维护
 
-**基于 ComfyUI 后端的替代 UI 收录清单**
+**基于 ComfyUI 后端的替代前端界面收集清单**
 
-一份收录使用 ComfyUI 后端进行图像/视频生成的替代前端界面的清单，按两类组织：与原工作流紧密集成的 UI，以及面向 API 导出格式工作流的 UI。每条目附项目截图与项目自述简介，并提供项目链接；清单声明不做策展排序，接受 issue/PR 补充收录。覆盖移动端客户端、桌面应用、Photoshop/GIMP/Krita 插件、Python 前端、工作流转 Web 应用/ API 工具等形态。
+以 awesome 清单形式收录使用 ComfyUI 后端进行图像/视频生成的替代 UI 项目，按与 ComfyUI 的集成方式分为两类：与原工作流深度集成的 UI，以及面向 API 导出格式工作流的 UI。每条目附项目链接与截图，并引用项目自身的一段描述。清单声明未做筛选，接受 issue/PR 补充条目，本身不含安装与运行说明。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 两类组织：紧密集成同一工作流 / 面向 API 格式导出的工作流
-- 每条目附截图与项目自述简介
-- 收录桌面、移动端、设计软件插件、Python 前端等多种形态
-- 开放 issue/PR 补充收录
+- 按集成方式分两类：同一工作流集成类与 API 导出格式类
+- 每条目提供项目链接、截图与项目自述
+- 声明清单未筛选，开放 issue/PR 收录
 
 ## 适用场景
 
-- 为 ComfyUI 寻找更简洁或移动端可用的前端界面
-- 把已有 ComfyUI 工作流转成 Web 应用或 API
-- 在设计软件（Krita/Photoshop/GIMP）中接入 ComfyUI 生成
+- 为 ComfyUI 后端寻找移动端或桌面端前端界面
+- 按工作流集成方式查找匹配的替代 UI
+- 查找把工作流转为 Web 应用或 API 的工具
 
 ## 场景标签
 
-`图像生成` `视频生成` `精选清单` · 领域:内容生成
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Awesome Alternative UIs for ComfyUI
 > L3: Here is a collection of alternative UI that use ComfyUI backend for image generation. The order doesn't matter. Don'
-> L163: # Category 2: UI for workflows exported in API format
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `54f86b9625d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `beadef3fafb2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 组织维护
 
-**给各语言开发者的本地 transformer 推理库，覆盖嵌入/分类/转写等**
+**本地运行 AI 模型的 Rust 推理引擎，多语言绑定**
 
-Kjarni 是一个以 Rust 从零实现的 transformer 推理引擎，打包为单个共享库，提供 Python、C#、Go、Rust、C++、浏览器 WASM 与 CLI 七种绑定，所有绑定共用同一 C ABI。支持嵌入、分类、重排序、混合检索、对话、语音转文本、摘要、翻译与以文搜图，模型首次使用时自动下载并缓存，之后可完全离线运行。内置 kjarni serve 提供 OpenAI 兼容 HTTP API，kjarni mcp 向 MCP 客户端暴露本地工具。Python 版无任何依赖，向量输出与 sentence-transformers 匹配到四位小数。
+Kjarni 是用 Rust 编写的推理引擎，可在本地运行语言、语音和视觉模型：转录、说话人分离、语音合成、嵌入、检索、分类、翻译、摘要与对话，提供 Python、C#、Go、C++、Rust、CLI 和浏览器（WASM）接口。本体为一个约 28 MB 的原生库，不依赖 Python 运行时、PyTorch 或 ONNX Runtime；输出与 PyTorch 参考实现逐项比对验证。通过 OpenAI 兼容 API 提供服务端模式，并提供 MCP 工具供 Claude Code、Cursor 等 agent 客户端使用。支持 Linux/Windows/macOS，采用 MIT 或 Apache-2.0 双许可。
 
 ## 筛选速览
 
@@ -15,31 +15,32 @@ Kjarni 是一个以 Rust 从零实现的 transformer 推理引擎，打包为单
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单库覆盖 7 种语言绑定，同一 C ABI 保证各语言输出一致
-- kjarni serve 提供 OpenAI 兼容端点及 Cohere/Jina 格式 rerank
-- kjarni mcp 向 Claude Code、Cursor 等客户端暴露本地语义搜索/转写/摘要工具
-- 纯本地运行，无 API key，数据不出机器
+- 单一原生库（约 28 MB），无需 Python 运行时或 PyTorch
+- 语音转录（含说话人分离）、TTS、嵌入、重排、分类、翻译、摘要、聊天等能力矩阵
+- OpenAI 兼容 API 服务端（chat/embeddings/audio 等端点）
+- MCP 工具模式，供 Claude Code、Cursor 等客户端调用本地工具
 
 ## 适用场景
 
-- 在 .NET 或 Go 应用里加语义搜索而不搭 Python 服务
-- 法律/医疗等数据不能外传的场景做本地嵌入与 RAG
-- 给 MCP 客户端添加本地文档搜索、图片搜索和字幕生成工具
+- 在本地离线转录音频并区分说话人
+- 在多语言应用中嵌入推理能力而无需 Python 环境
+- 用 OpenAI 客户端接入本地 LLM 聊天服务
+- 为本地 AI agent 提供文件检索、转录、分类等 MCP 工具
 
 ## 场景标签
 
-`RAG` `语义搜索` `语音识别` `推理引擎` · 领域:知识与检索
+`推理引擎` `语音识别` `语音合成` `语义搜索` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L14: Kjarni is a transformer inference library: local AI inference as one native engine for Python, C#, Go, C++, Rust an
-> L235: ## As an OpenAI-compatible server
-> L271: ## For AI agents (MCP)
+> L20: Kjarni is an inference engine written in Rust. It runs language, speech and vision models on your own machine (tran
+> L152: **As a server.** `kjarni serve` speaks OpenAI's API (chat, completions, embeddings, audio transcriptions and speec
+> L154: **For AI agents.** `kjarni mcp` gives Claude Code, Cursor and other MCP clients local tools: search a folder (docu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6826b3b9f1f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `040756844de9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nuxt/nuxt-evals) · [官网](https://nuxt.com/evals) · 组织维护
 
-**评测 AI 模型完成 Nuxt 编码任务能力的评估集与榜单**
+**测试 AI 模型 Nuxt 编码能力的评测集与运行框架**
 
-基于 @vercel/agent-eval 的 Nuxt 编码任务评测工程：每个 eval 是一个含损坏或次优起始代码的自包含 Nuxt 项目，模型以 agent 身份按症状描述修复代码，再用隐藏的 vitest 断言判分。按指纹记忆化避免重跑，结果导出为 agent-results.json 并计算平均成本，通过部署在 Vercel 上的 agent 自动维护榜单并发布到 nuxt.com/evals。运行需 OIDC 凭证与 AI Gateway key，评测按次计费，由维护者通过 dashboard 勾选触发。
+基于 @vercel/agent-eval 的 Nuxt 编码任务评测仓库：每个 eval 是一个自包含 Nuxt 项目，提供有缺陷的初始代码让 agent 修复，用隐藏的 vitest 断言（EVAL.ts）判定结果。结果按指纹记忆化、检测答案泄露并标记无效，导出 agent-results.json 排行板并按 MODEL_PRICING 计算单次成本。配套部署在 Vercel 上的 agent 机器人按计划维护仪表板 issue、注册新模型并发布结果。评测需消耗 API 额度，由维护者勾选触发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 22 个 Nuxt 修复类 eval，起始代码有缺陷、断言对 agent 隐藏
-- 结果按指纹记忆化，仅在 eval 文件或配置变化时重跑
-- 导出时从 transcript 读取 token 用量并按 MODEL_PRICING 计算平均成本
-- Vercel 上部署的 agent 按日调度更新 dashboard、探测新模型、发布结果
+- 40+ 个模型的 Nuxt 编码任务评测实验配置（Claude/GPT/Gemini/DeepSeek/Kimi 等）
+- 按文件与配置指纹记忆化结果，自动分类并重试基础设施失败
+- 答案泄露检测：读取本仓库 evals 的运行被标记为 valid:false
+- 导出包含每实验平均成本（avgCostUsd）的排行板
 
 ## 适用场景
 
-- 测量各编码模型在 Nuxt 任务上的通过情况并发布榜单
-- 为 Nuxt 框架补充新的编码评测用例
-- 注册新模型并纳入 tier-1 评测轮次
+- 评估某个模型修复 Nuxt 项目缺陷代码的能力
+- 向仓库提交新 eval 或注册新模型的评测
+- 查看已发布的各模型排行板与价格核对结果
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Agent evaluations for Nuxt coding tasks, powered by `@vercel/agent-eval`.
-> L113: Each eval is a self-contained Nuxt project in `evals/`. Most evals provide broken or suboptimal starter code that 
-> L54: |`model-watch`, daily|Reads the AI Gateway catalog, probes new flagship models against the team's provider allowlis
+> L14: ## Running evals
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2bae2e4e87fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2eba4cb3107e` · [字段定义](../../DATASET.md)*

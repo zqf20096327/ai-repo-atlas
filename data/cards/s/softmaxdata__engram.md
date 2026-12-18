@@ -1,10 +1,10 @@
 # softmaxdata/engram
 
-⭐ 51 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/softmaxdata/engram) · [官网](https://engram.so) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/softmaxdata/engram) · [官网](https://engram.so) · 个人维护
 
-**面向 AI agent 的可移植上下文数据库服务器**
+**面向 AI agent 的类脑上下文数据库服务器**
 
-以服务器形态部署在 agent 与知识图谱之间的上下文存储：将原始文本抽取为原子知识 bullet（8 种类型，带 salience 与使用统计），存入概念图，支持 commit/materialize 两个核心操作，上下文跨会话持久、跨模型迁移。服务器端 Reflector 模型统一处理所有 agent 的输入抽取，另有核心记忆槽（≤512 tokens）、MMR 多样性排序、worked-example 检索、再巩固强化学习与三级生命周期（active→archived→purged）。支持 SQLite/PostgreSQL(pgvector) 存储，提供 pip 包、Docker Compose 与 Python SDK，可接入 LangGraph 等框架。
+Engram 以独立服务器形式在 AI agent 与知识图谱之间提供持久化记忆：将原始文本经 Reflector LLM 提取为原子 bullet，存入带边与 schema 的概念图；读取（materialize）时按核心记忆、意图锚点、schema、相关性×显著度×新近度排序的 bullet 及工作示例组装上下文，并按目标模型格式渲染。机制包括 delta 操作防上下文坍缩、再巩固强化回路、MMR 去重、≤512 token 核心记忆、可选有效性门。存储支持 SQLite 与 PostgreSQL+pgvector，提供 Python SDK、CLI、MCP 端点与 Claude Code/LangGraph 集成。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 原始文本抽取为 8 类原子 bullet 存入概念图，带使用统计与有效 salience 排序
-- 服务器端 Reflector 模型统一抽取，所有变更为原子 delta 操作，可审计可回滚
-- Mem-α 式核心记忆槽（≤512 tokens）与 Dynamic-Cheatsheet 式 worked-example 检索
-- SQLite/PostgreSQL(pgvector) 双后端，支持多 agent 并发（per-context 锁）
+- commit/materialize 双操作与原子 delta 变更（审计+回滚）
+- 基于再巩固的强化回路：有用的 bullet 增强、无用的衰减
+- Claude Code hooks 自动记忆与团队共享 playbook（link/pack）
+- SQLite 或 PostgreSQL+pgvector 存储，Docker Compose 启动
 
 ## 适用场景
 
-- 为 LangGraph/CrewAI 等 agent 提供跨会话持久记忆
-- 让使用不同 LLM 的 agent 共享同一份上下文
-- 通过再巩固机制让 agent 上下文随使用改进
+- 让 agent 跨会话保留并持续改进项目上下文
+- 在 Claude/GPT/Gemini 等不同模型间迁移共享记忆
+- 团队维护共享 playbook 供多个项目召回
+- 为 LangGraph 等框架 agent 提供记忆后端
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: Engram is a **server** that sits between your AI agents and a knowledge graph. Your agents talk to Engram over HTTP
-> L157: A complete example showing Engram as the memory backend for a LangGraph agent. The agent recalls context before re
+> L3: **A brain-inspired, portable context database for AI agents.**
+> L51: Engram is a **server** that sits between your AI agents and a knowledge graph. Your agents talk to Engram over HTTP
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `841df45d7e4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9cd5064c6a14` · [字段定义](../../DATASET.md)*

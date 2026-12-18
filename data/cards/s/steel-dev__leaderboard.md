@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/steel-dev/leaderboard) · [官网](https://leaderboard.steel.dev) · 组织维护
 
-**浏览器 Agent 与编码 Agent 基准排行榜的开放参考**
+**浏览器 AI agent 公开基准评测排行榜参考**
 
-由 Steel.dev 维护的开放排行榜参考，汇总各公开基准上 AI 浏览器 Agent、计算机使用系统与编码 Agent 的当前排名，覆盖 Odysseys、WebVoyager、BrowseComp、WebArena、SWE-bench Verified、OSWorld、GAIA、AgentBench 等十余个基准，每条目提供排名、系统名、机构与得分，完整版本在 leaderboard.steel.dev 提供来源链接与方法论说明。README 强调仅在同一基准内部比较，区分 Agent/Model/Mixed 评分口径，并对自报成绩提示保持审慎。MIT 许可，接受社区贡献。
+由 Steel.dev 维护的开放参考榜单，汇总浏览器 agent、计算机使用系统与编程 agent 在公开基准上的评测结果，覆盖 Odysseys、WebVoyager、BrowseComp、WebArena、SWE-bench Verified、OSWorld、GAIA 等十余个基准。每条结果链接到原始报告（论文、博客或官方榜单），并区分 Agent/Model/Mixed 三种评测范围，提醒不同基准分数不可互比。README 本身仅展示各基准前五名，完整排名与方法论在 leaderboard.steel.dev 站点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 追踪 14 个公开基准的排名条目（如 BrowseComp 104 条、WebArena 52 条）
-- 每项得分链接到原始报告（论文/博客/官方榜单）
-- 区分 Agent（完整系统）、Model（基础模型）、Mixed 三种评分范围
-- 线上站点提供完整排名、方法论说明与逐条结果详情
+- 汇总 14 个基准的当前前五名结果，含条目数统计
+- 每条分数链接到原始报告来源
+- 按 Agent/Model/Mixed 三类评测范围组织条目
+- 明确声明不同基准间分数不可横向比较
 
 ## 适用场景
 
-- 比较不同浏览器 Agent 在同一基准上的公开成绩
-- 查找某基准最高分结果的原始出处
-- 为计算机使用或编码 Agent 系统选型提供参考数据
+- 选型时查找浏览器 agent 在公开基准上的成绩
+- 跟进各厂商模型在 computer-use 任务上的评测结果
+- 为自研 agent 结果寻找对标基准与来源链接
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Open reference for evaluating AI browser agents, computer-use systems, and coding agents across the public benchmark
-> L9: Maintained by Steel, the open-source browser API for AI agents.
+> L241: - **Within-benchmark only.** Scores measure different things on different benchmarks; don't compare a WebVoyager n
+> L243: - **Scope matters.** _Agent_ pages reflect full system setups (model + tools + policy). _Model_ pages emphasize ba
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `049c43b90357` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9e4dc7290cb4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 64 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
 
-**为编码 agent 提供跨会话记忆、多 agent 协作与证据校验的本地控制平面**
+**给编码 agent 加跨会话记忆与验证层的本地控制面**
 
-运行在既有编码客户端（Codex CLI、Claude Code、Gemini CLI 等）之上的本地控制层，不替换 agent 本体。提供 ContextDB 跨会话项目记忆（拉取式、存于 .aios/）、工作流策略路由、多 agent 并行团队、可断点续跑的通宵任务，以及以证据信封（命令、退出码、哈希、测试输出）记录的可验证产出。通过脚本安装，aios init 检测并接入已装客户端， Rex 为默认工作流。要求 Node.js 24 LTS、Git 与至少一个受支持的编码客户端。
+本地优先的控制面工具，运行在用户已有的编码客户端之上（Codex CLI、Claude Code、Gemini CLI、OpenCode 等），补充三类能力：ContextDB 跨会话项目记忆（pull-based 检索）、多 agent 协作与可断点续跑的 overnight 任务、以及以证据信封（命令、退出码、哈希、测试输出）形式落盘的变更验证。通过 shell 安装脚本或 npm 源码方式分发，需要 Node.js 24 LTS、Git 与至少一个受支持的编码客户端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- ContextDB 拉取式跨会话项目记忆，数据全部留在本地
-- 多 agent 团队并行分工与可断点续跑的通宵任务
-- 每次运行生成证据信封（命令、退出码、哈希、测试输出）
-- 接入 codex/claude/gemini/opencode/hermes/grok 等 10 种编码客户端
+- ContextDB 跨会话项目记忆，pull-based 检索，数据全部留在本地
+- 多 agent 团队拆分并行任务与 checkpoint 断点续跑
+- 每次运行产出证据信封（命令/退出码/哈希/测试输出）
+- 支持 10 个编码客户端，aios doctor 检测并报告集成状态
 
 ## 适用场景
 
-- 大型重构等跨多天任务中保留历史决策与上下文
-- 让 agent 通宵完成发布交接并在中断后恢复
-- PR 审查等多步骤工作拆分给并行 agent 并收集验证证据
-- 压缩 agent 输出以节省 token（RTK/Caveman/Headroom）
+- 让 agent 记住跨会话的项目决策与上下文
+- 把大型重构或发布交接任务放到夜间自动跑并断点续传
+- 为 agent 的每项变更留存可核验的运行证据
+- 在多个编码客户端之间共享同一套项目记忆与工作流策略
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L10: > **The local-first control plane for long-horizon coding agents.**
 > L18: **It runs on top of the agent you already use** — Codex CLI, Claude Code, Gemini CLI, OpenCode, Hermes, Grok, WorkB
-> L123: `rex-harness` is a required planning runtime for AIOS. Release installers already bundle the pinned submodule, so 
+> L171: Native or compatibility integrations for the supported coding clients — same project memory, same workflow policy,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `94b7f678cff9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0db9d5f81064` · [字段定义](../../DATASET.md)*

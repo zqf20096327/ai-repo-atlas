@@ -1,10 +1,10 @@
 # csinva/imodelsX
 
-⭐ 177 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 组织维护
+⭐ 177 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 个人维护
 
-**面向文本数据的 sklearn 兼容可解释建模库**
+**sklearn 兼容的文本可解释建模库：用 LLM 解释与预测文本数据**
 
-提供一组 sklearn 风格的文本解释与建模工具：Tree-Prompt、iPrompt、AutoPrompt 等方法用 LLM 生成提示或解释数据模式，SASC 解释黑盒文本模块，Aug-Linear/Aug-Tree 用 LLM 提取特征后拟合线性模型或决策树（测试时推理快且透明），QAEmb 生成可解释嵌入，另含 LLM 调用封装、数据集加载与 ngram 基线等工具。面向需要解释文本模型/数据的研究者与开发者，通过 pip 安装，LLM 可选本地 huggingface 模型或多家 API。
+面向文本数据的 scikit-learn 兼容 Python 库，提供两类能力：可解释建模/引导方法（Tree-Prompt、iPrompt、AutoPrompt、D3、SASC、Aug-Linear、Aug-Tree、QAEmb、KAN）生成自然语言解释或拟合可透明推理的模型，以及通用工具（LLM wrapper、数据集加载、ngram 线性模型、线性微调）。LLM 调用通过统一 checkpoint 前缀机制选择提供方，支持本地 huggingface 模型与多家 API，密钥按参数→环境变量→~/.文件顺序读取。方法以 demo notebook 展示用法。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 多种基于 LLM 的自然语言解释算法（iPrompt、D3、SASC 等）
-- Aug-Linear/Aug-Tree 测试时推理快且完全透明
-- 统一 LLM 封装，支持本地 hf 模型与多家 API，带缓存
-- 全部模型遵循 scikit-learn API，含数据集加载工具
+- Tree-Prompt、iPrompt、SASC、D3 等多种自然语言解释与 prompt 引导方法
+- Aug-Linear/Aug-Tree 训练时用 LLM 扩特征，测试时透明快速推理
+- 统一 LLM wrapper 支持本地 huggingface 与多家 API 前缀选择
+- sklearn 兼容 API，附 demo notebooks
 
 ## 适用场景
 
-- 用自然语言解释数据集或黑盒模块的模式
-- 训练既可解释又保持性能的文本分类/回归模型
-- 统一接口调用多家 LLM 做批量实验
+- 解释数据集中两类样本的分布差异
+- 为黑盒文本模块生成自然语言解释
+- 训练测试时无需 LLM 的透明文本分类器
+- 统一接口调用本地与 API 大模型并缓存结果
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Scikit-learn friendly library to explain, predict, and steer text models/data. Also a bunch of utilities for gettin
-> L63: Methods that need next-token probabilities or embeddings (e.g. Tree-Prompt, Aug-Linear, linear finetuning) require 
 > L106: Use these just a like a scikit-learn model. During training, they fit better features via LLMs, but at test-time t
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d550ce7aa211` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8842b641aa9a` · [字段定义](../../DATASET.md)*

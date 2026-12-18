@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/push-based/ai-life-performance-coach) · [官网](https://push-based.github.io/ai-life-performance-coach/) · 组织维护
 
-**基于 Obsidian 笔记库的 AI 目标规划与深度学习教练系统**
+**在 Obsidian 库中运行的 AI 教练：管理目标、习惯与深度学习**
 
-直接运行在用户自己的 Obsidian vault（纯 Markdown 文件）上的个人知识管理与学习系统：通过 AI agent 辅助规划技能，将想法拆解为从年到日的项目/习惯/任务工作流；完成的产出可沉淀为 Intermediate Packets 复用；将书籍 PDF 转为章节笔记，通过七步学习阶梯配合离线陪练模型（本地 Gemma）与在线判分模型（Gemini）实现深度掌握，并提供浏览器中的 vault 可视化视图。需 Node.js 24+ 与本地 Ollama 运行。
+运行在用户自有 Obsidian vault（纯 Markdown 文件）上的 AI 教练系统：将想法规划为项目/领域/习惯，拆解为工作流与任务并按年-季-月-周-日层级推进；把书籍、文章、论文 PDF 转为章节笔记，通过七步进阶流程（从 Read 到 Teach）配合离线导师陪练与在线 judge 批改实现深度学习。需 Node.js 24+、Obsidian vault 与 Ollama（Gemma 模型），Gemini API key 可选；vault 服务器为唯一读写入口，改动先预览再写入，敏感笔记可切换本地私有模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 基于 PARA 方法的 Obsidian vault 组织结构（Inbox/Projects/Areas/Resources/Archives）
-- 七步学习阶梯从 Read 到 Teach，离线 AI 陪练不给答案、在线 judge 指出解释遗漏
-- vault view 浏览器视图展示计划、目标时间线与笔记图谱
-- 本地运行（Ollama + Gemma），可选 Gemini API 用于判分
+- 直接读写 Obsidian vault 的 vault 服务器，改动预览且不覆盖并发编辑
+- 离线导师陪练 + 在线 judge 批改的七步学习进阶（Read→Teach）
+- PARA 结构管理笔记：Inbox/Projects/Areas/Resources，工作流可沉淀为 Intermediate Packets
+- 浏览器端 vault 视图：浏览计划、目标时间线与笔记图谱
 
 ## 适用场景
 
-- 把年度目标拆解为每日可执行的任务并坚持习惯
-- 深度精读书籍/论文并用自己的话复述检验掌握程度
-- 将完成项目中的清单与笔记沉淀为可复用的知识资产
-- 在无网环境（如长途火车）下继续学习流程
+- 把年度目标拆解为每日可执行任务并保持习惯打卡
+- 用 AI 导师精读书籍/论文，把阅读内容转化为可复用的概念笔记
+- 在离线环境（无网络）下完成学习陪练流程
+- 整理散落的想法笔记并追踪项目进度
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`工作流自动化` `知识库管理` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: `ai-coach` works directly on your own Obsidian vault (plain Markdown files) to carry an idea from first note to a s
-> L33: - **Learn what your project needs.** Turn PDFs of books, courses, and papers into chapter notes. Mark what matters 
-> L44: You need Node.js 24+, an Obsidian vault, and Ollama with a Gemma model (plus an optional Gemini API key for the jud
+> L9: **An AI coach that holds you to your goals and makes what you read stick, inside your Obsidian vault.**
+> L23: - **Plan (from year to day).** Talk your plans through with your AI coding agent, using the planning skills. Turn a
+> L47: You need Node.js 24+, an Obsidian vault, and Ollama with a Gemma model (plus an optional Gemini API key for the jud
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8e9600434375` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `40bffe5acba9` · [字段定义](../../DATASET.md)*

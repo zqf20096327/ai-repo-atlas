@@ -2,9 +2,9 @@
 
 ⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
 
-**为 llama.cpp 搜索最优混合精度 GGUF 量化方案的 .NET 工具**
+**为 llama.cpp 搜索最优混合精度 GGUF 量化组合的工具**
 
-MagicQuant 是面向 llama.cpp 的混合精度 GGUF 发现引擎：读取现有量化配方中的张量精度分配，测量候选组合的实际文件体积与保真度（KLD），预测并验证有价值的组合，导出 GGUF 模型、测量数据与可复用张量配方。支持将已发布配方克隆到兼容微调权重、冻结受保护张量、配置压缩锚点等工作流。需 .NET 10 SDK，Linux 为经测试平台，Windows 未验证完整流程。
+面向 llama.cpp 工具链的量化发现引擎：读取模型内部张量精度分配，通过构建真实 GGUF 并做基准测量，寻找大小与保真度之间更优的组合，输出精选 GGUF、测量数据与可复用的张量配方。工作流为学习→测量→预测→验证→分享五步，支持把已发布配方克隆到相关微调模型、冻结指定张量格式（如 NVFP4/MXFP4）。以 .NET 全局工具分发，Linux 为已测试平台，Windows 未验证完整流程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MagicQuant 是面向 llama.cpp 的混合精度 GGUF 发现引擎：读取现有�
 
 ## 能力要点
 
-- 基于实测 KLD 与文件体积的混合精度发现流水线（学习→测量→预测→验证→导出）
-- 将已发布张量配方克隆到兼容源权重并本地基准测试
-- 支持精确张量冻结与 NVFP4/MXFP4 等受保护载荷保留
-- 导出 model card、测量结果与张量清单供复用
+- 混合精度 GGUF 发现：学习现有配方并实测张量级压缩容忍度
+- 配方克隆：把已发布张量配方克隆到兼容微调权重并本地基准测试
+- 张量冻结与精确映射（支持 NVFP4/MXFP4 保护性载荷）
+- 导出模型卡、测量结果与张量清单（manifest）供复用
 
 ## 适用场景
 
-- 在给定存储预算下为本地硬件挑选量化模型
-- 将公开量化方案迁移到自己的微调模型
-- 在压缩时保留已优化的张量表示
+- 为本地硬件寻找存储预算内保真度更高的 GGUF 版本
+- 把已发布的量化配方迁移到自己的微调模型上
+- 保护已优化的张量表示，仅对其余张量做压缩探索
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ MagicQuant 是面向 llama.cpp 的混合精度 GGUF 发现引擎：读取现有�
 ## 证据(README 行号)
 
 > L12: MagicQuant is an open-source, benchmark-driven **mixed-precision GGUF discovery engine for llama.cpp**. Instead of 
-> L88: Linux is the tested campaign platform. Windows has automated build, regression and packaged CLI checks; full Window
-> L93: dotnet tool install --global MagicQuant
+> L37: MagicQuant is not another inference runtime or a guarantee that every model can be made smaller without a loss of c
+> L89: Linux is the tested campaign platform. Windows has automated build, regression and packaged CLI checks; full Window
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e90485d47bac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4e935aade86d` · [字段定义](../../DATASET.md)*

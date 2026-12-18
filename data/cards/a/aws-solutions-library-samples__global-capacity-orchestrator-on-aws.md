@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT-0 · 推送 2026-12-17 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
 
-**在 AWS 多区域 EKS 集群上编排 GPU 训练与推理的平台**
+**在多 Region EKS 集群统一调度 AI/ML 与 HPC 加速算力的 AWS 平台**
 
-部署在 AWS 上的多区域算力编排平台：通过一条命令创建 EKS Auto Mode 集群，读取 Spot 价格、容量预留与训练计划做容量感知调度，以统一的 IAM 认证 API、gco CLI 与 MCP 服务器面向用户，支持 NVIDIA GPU、Trainium、Inferentia 等加速器的按需节点，并可一键在各区域部署 vLLM/SGLang/Triton 推理端点、通过 Global Accelerator 做跨区域故障转移。可选接入 AWS PCS（Slurm）与 SageMaker HyperPod。以 CDK 应用形式从源码部署，运行依赖 AWS 账户与容器运行时。
+AWS Solutions Guidance 项目：通过一条 IAM 认证的 API、CLI 与 MCP server，在用户配置的多个 AWS Region 的 EKS Auto Mode 集群上运行 LLM 训练/推理、批处理 ML 与 HPC 负载。机制包括容量感知放置（读取 Spot 得分、价格历史、ODCR、Capacity Block）、按需启动 GPU/Trainium/Inferentia 节点池、跨 Region 推理端点自动故障转移，可选接入 AWS PCS（Slurm）与 SageMaker HyperPod。通过 git clone 与 CLI 容器脚本部署，需要 AWS 账户与容器运行时。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一 IAM 认证 API/CLI/MCP 跨区域提交任务与部署推理端点
-- 容量感知调度：读取 Spot 价格、ODCR、Capacity Block、训练计划
-- 一条命令在多区域部署 vLLM/SGLang/Triton 端点并自动故障转移
-- gco autopilot 接入 Claude Code/Codex/OpenCode 等 agent 引擎
+- 单命令在多 Region 部署 vLLM/SGLang/Triton 推理端点并自动故障转移
+- 容量感知放置：读取 Spot 得分、价格历史、ODCR 与 Capacity Block for ML
+- gco autopilot 打通 Claude Code / OpenAI Codex / OpenCode 与内置 MCP server
+- 默认集成 KEDA、Volcano、Kueue、KubeRay、Kubeflow Trainer 等组件
 
 ## 适用场景
 
-- GPU 训练任务超出单个区域容量时跨区域调度
-- 一条命令在多个区域部署大模型推理端点
-- 用 Slurm 或 HyperPod 后端统一管理多区域算力
-- 让 AI agent 通过 MCP 服务器代为部署与查询容量
+- 单 Region GPU 容量不够时把训练或批处理任务跨 Region 分发
+- 一条命令在多个 Region 部署带故障转移的模型推理端点
+- 用 IAM 凭证替代逐集群 kubeconfig 管理多区域集群
+- 让 AI agent 通过 MCP server 代为操作集群与作业
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L31: **Global Capacity Orchestrator (GCO)** runs accelerated workloads — LLM training and inference, batch ML, HPC — on 
-> L90:  One command deploys vLLM, SGLang or Triton endpoints everywhere, with automatic failover through Global Accelerato
-> L93: - **Agent-ready.** `gco autopilot` opens Claude Code, OpenAI Codex or OpenCode on Amazon Bedrock with the GCO MCP s
+> L33: **Global Capacity Orchestrator (GCO)** runs accelerated workloads — LLM training and inference, batch ML, HPC — on 
+> L91:  A SigV4 API, the `gco` CLI and an MCP server reach every Region with the AWS credentials you already have, with no
+> L97: - **Agent-ready.** `gco autopilot` opens Claude Code, OpenAI Codex or OpenCode on Amazon Bedrock with the GCO MCP s
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `dfd18b9d6ba6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8d52c64c386d` · [字段定义](../../DATASET.md)*

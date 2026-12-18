@@ -2,9 +2,9 @@
 
 ⭐ 50 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lennix1337/Genexus18MCP) · [官网](https://www.npmjs.com/package/genexus-mcp) · 个人维护
 
-**让 AI 客户端读写 GeneXus 知识库的 MCP 服务器**
+**让 Claude/Cursor 等 AI 客户端读写 GeneXus 知识库的 MCP 服务器**
 
-面向 Claude Desktop、Claude Code、Cursor 等 MCP 兼容客户端的 GeneXus MCP 服务器，提供 60 个工具（新装默认 20 个 standard 档），覆盖对象浏览、源码/规则读取、事务与数据模型编辑、构建/reorg/GXtest 执行、跨 KB 重命名与影响分析、XPZ 导出与 GXserver 同步。在 GeneXus 16/17/18/Evolution 3 上走原生 SDK，旧版本经 reflection/COM 驱动提供基础兼容。仅支持 Windows，Node.js 22+，通过 npx 安装并自动注册检测到的客户端。
+一个 MCP 服务器，向 Claude Desktop、Claude Code、Cursor、Antigravity 等 MCP 客户端暴露 60 个工具（默认 standard 配置 20 个），用于在 GeneXus Knowledge Base 中查找对象、读取源码与规则、执行编辑、建索引、运行 GXtest、做影响分析与重构。通过原生 GeneXus SDK 支持 GeneXus 16/17/18/Evolution 3，旧版本走 reflection/COM 适配器。仅限 Windows，需本地已装 GeneXus 与 Node.js 22+，npx 一条命令完成安装并自动注册已检测到的 AI 客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 60 个工具覆盖读取、编辑、构建、测试、重构与版本管理
-- GeneXus 16–18 原生 SDK 支持，旧版本走 reflection/COM 驱动
-- init 安装器自动检测并注册多个 MCP 客户端
-- 提供面向企业 ASR/Defender 策略的固定路径 PowerShell 安装器
+- 60 个工具覆盖浏览、编辑、数据建模、构建测试、重构与版本管理
+- 原生 GeneXus SDK 支持 16/17/18/Evolution 3，旧版走 reflection/COM 驱动
+- npx 安装器自动检测并注册多个 MCP 客户端，支持 --pin 固定版本
+- 提供企业固定路径安装脚本以绕过 ASR/Defender 对 npx 缓存路径的限制
 
 ## 适用场景
 
-- 在聊天中查询和修改 GeneXus 知识库对象
-- 让 AI 助手执行构建、reorg 和 GXtest 并回读错误
-- 跨 KB 重命名、提取过程前评估影响范围
+- 用自然语言查询知识库中的交易对象、规则与调用关系
+- 在聊天中让 AI 为交易添加校验规则或重构过程
+- 从对话中触发构建、reorg 与 GXtest 并把错误回传给 agent
+- 跨知识库重命名、提取过程并评估变更影响面
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L16: **The problem:** AI assistants can't see or change a GeneXus Knowledge Base, so every question about your KB and ev
 > L24: **GeneXus MCP Server** lets AI agents — Claude Desktop, Claude Code, Cursor, Antigravity, and any MCP-compatible cl
+> L37: A quick map of what the agent can do against your real KB through the **60 tools** (details in Tool Surface; new in
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `81291bb7e2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `08b69a845c0c` · [字段定义](../../DATASET.md)*

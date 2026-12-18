@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/qarium/goga) · 个人维护
 
-**面向开发者的 AI-SDLC 框架：用流水线编排 CLI agent 开发流程**
+**AI-SDLC 工程平台：把开发流程编排为可复用的 agent 管线**
 
-Goga 是一个构建 Specification-Driven Development（SDD）流程的开源平台：将工程过程声明为 YAML 流水线，能力打包为 goga-tool-* 工具，任意已安装的 CLI agent（Claude、Codex、Qwen、OpenCode 等）可在各阶段被调用。内置六个流水线（development/refinement/bugfix/patch/review/sync），阶段可在 communication 检查点暂停为人工介入或自动执行；workflow 文件提供逐阶段 agent、循环、自动批准、环境变量等配置。构建与流水线运行通过 Docker 容器执行，需宿主可访问 Docker。通过 pipx 安装，goga connect 绑定 agent。
+Goga 将软件工程流程声明为可复用的管线（pipeline），把能力封装为工具包（goga-tool-*），并在各阶段调用任意已安装的 CLI agent（Claude、Codex、OpenCode、Cursor、Qwen 等）。内置规格驱动开发（SDD）参考周期，管线为扁平 YAML，支持 communication 检查点切换自主/人工介入执行、workflow 按阶段配置 agent 与环境、循环重试、自动审批等。运行时通过 Docker 容器执行，运行状态持久化以支持中断恢复。安装用 pipx，需宿主机可访问 Docker。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Goga 是一个构建 Specification-Driven Development（SDD）流程的开源平
 
 ## 能力要点
 
-- 声明式 YAML 流水线，内置 6 个 SDD 周期，支持人工检查点与自主运行切换
-- 任意已装 CLI agent 可按阶段调用，agent 可互换（goga connect）
-- workflow 提供 16 个配置项：逐阶段 agent、loop、auto-approve、manual、skills、env 等
-- goga drift/codegraph 用 tree-sitter 校验契约与代码的一致性
+- 管线以扁平 YAML 声明阶段，与具体 agent 解耦，可按阶段更换执行 agent
+- 内置 6 条管线：development、refinement、bugfix、patch、review、sync
+- workflow 提供 16 个配置项：按阶段 agent、loop 重复、auto 审批、manual 暂停、env 注入等
+- goga drift 对照声明与代码，以退出码报告差异
 
 ## 适用场景
 
-- 把从 specify 到 accept 的开发流程固化为可复现流水线
-- 不同阶段使用不同 agent（如 codex 编码、claude 评审）
-- 多人团队共享统一的方法论与工具目录
+- 用统一流程让不同 CLI agent 执行从规格到验收的完整开发周期
+- 在管线中按阶段混用不同 agent（如 codex 编写、claude 评审）
+- 对既有代码库做规格与实现的一致性检查
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Goga 是一个构建 Specification-Driven Development（SDD）流程的开源平
 
 ## 证据(README 行号)
 
-> L5: An open platform for building AI-SDLC.
 > L9: Goga turns engineering processes into reusable software. Define them as pipelines, package capabilities as tools, us
+> L16:  A declarative scenario of stages an agent walks through to deliver work, with <code>communication</code> checkpoin
 > L24: AI development without a framework collapses into uncoordinated agent runs — the cycle cannot be reproduced, there 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `2df524c3f9a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e1815f431857` · [字段定义](../../DATASET.md)*

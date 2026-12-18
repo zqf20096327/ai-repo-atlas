@@ -2,9 +2,9 @@
 
 ⭐ 44 · Swift · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
 
-**面向自带服务器的 iOS/iPadOS/macOS 原生 LLM 聊天客户端**
+**iOS/iPadOS/macOS 原生 AI 聊天客户端：本地离线或连自建服务器**
 
-SwiftUI 编写的原生 Apple 平台 LLM 客户端，直接连接用户自配置的 OpenAI 兼容服务器（LiteLLM、Ollama 或其他），无托管代理与订阅。提供流式 Markdown 聊天、图片/PDF 多模态输入、语音转文字与文字转语音、图像生成、函数调用与 MCP 工具、iCloud 同步、Shortcuts/小组件/菜单栏等系统集成。AGPL v3.0 开源，也可经 App Store/TestFlight 获取。运行需 Xcode 26+ 与 iOS/macOS 26+，并依赖用户已运行的 LLM 服务器。
+用 SwiftUI 构建的 Apple 平台原生 LLM 聊天客户端。可离线使用 Apple Intelligence 或下载的 MLX 模型在设备上对话，也可连接 LiteLLM、Ollama、LM Studio 等 OpenAI 兼容服务器。功能包括流式 Markdown、多模态附件（图片/PDF）、语音输入输出、图像生成、function calling 与 MCP 工具、iCloud 同步、快捷指令与桌面小组件。需 Xcode 26+ 构建，离线对话需支持 Apple silicon 的设备。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SwiftUI 编写的原生 Apple 平台 LLM 客户端，直接连接用户自配置
 
 ## 能力要点
 
-- 连接 LiteLLM、Ollama 及 OpenAI 兼容服务器，BYOK 无托管代理
-- 函数调用与 MCP 工具（经 LiteLLM 后端配置）
-- iCloud 同步、Shortcuts、小组件、Control Center、macOS 菜单栏
-- 对话分支、私有会话、记忆与提示模板库
+- 设备端离线对话：Apple Intelligence 或 MLX 本地模型
+- 连接 LiteLLM/Ollama/LM Studio 等 OpenAI 兼容服务器
+- MCP 工具接入与 agentic function-calling 循环
+- iCloud 同步、Shortcuts、小组件与 macOS 菜单栏入口
 
 ## 适用场景
 
-- 用本地或自托管 LLM 服务器在 iPhone/iPad/Mac 上聊天
-- 通过 LiteLLM 统一端点混合使用本地与云端模型
+- 在 iPhone/iPad/Mac 上不联网使用本地模型聊天
+- 通过自建 LiteLLM 代理统一接入本地与云端模型
 - 在聊天中调用 MCP 服务器连接 GitHub、文件系统等外部服务
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `图像生成` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: OpenClient connects directly to the AI server you configure, without an OpenClient-hosted proxy or subscription.
-> L13: It works with LiteLLM, Ollama, and OpenAI-compatible servers that provide the endpoints used by your selected featu
-> L40: |**Tools and agents**|Use server-configured web search, function calling, and MCP tools exposed through LiteLLM.|
+> L2:  OpenClient — Your AI, Your Way. Native AI chat for LiteLLM, Ollama and OpenAI-compatible servers.
+> L41: |**On Device**|Chat offline with Apple Intelligence or a downloaded MLX model on a compatible iPhone, iPad, or Mac.
+> L42: |**Your server**|Connect to LiteLLM, Ollama, or another server that implements the OpenAI-compatible endpoints you 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `39c8fde9a3fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d67a8abe255e` · [字段定义](../../DATASET.md)*

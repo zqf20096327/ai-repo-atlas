@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wananing/Smart-Health-Assistant) · [官网](https://wananing.github.io/Smart-Health-Assistant/) · 个人维护 · 中文 README
 
-**面向健康问诊场景的开源多智能体语音助手全栈实现**
+**面向健康场景的多智能体问诊助手，支持实时语音与RAG**
 
-基于 LangGraph + FastAPI + React 的医疗/医保多智能体对话系统参考实现，含预问诊子图（急症规则闸门、interrupt() 追问）、专科间 Command 转接、服务端会话持久化，以及流式 ASR→LangGraph→流式 TTS 的级联实时语音问诊（开放麦、可打断、出声前安全检查）。支持 BM25+向量混合检索 RAG、拍照看报告/问药的多模态识别、技能插件系统与 OpenTelemetry/DeepEval 评估。语音已实测火山引擎，真机回声消除尚未验证。MIT 协议。
+基于 LangGraph + FastAPI + React 的全栈 AI 健康助手参考实现，面向需要构建医疗/医保对话系统的开发者。核心机制包括：全局 Router 智能体做意图分类并调度到预问诊、医保、健康问答、药管家等专科智能体，专科间通过 Command 同轮转接；预问诊子图内置代码级急症闸门、interrupt() 追问与恢复；实时语音采用流式 ASR → LangGraph → 流式 TTS 级联架构，支持开放麦打断、出声前安全检查与复述确认；RAG 用 BM25 + 密集向量混合检索，嵌入模型与向量库可插拔。语音目前仅覆盖 AI 诊室，真机回声消除尚未验证。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 级联架构实时语音问诊：流式 ASR + LangGraph + 流式 TTS，每句出声前过急症规则与安全检查
-- 预问诊子图：代码级急症闸门、interrupt() 追问恢复、专科间同轮 Command 转接
-- RAG 混合检索（BM25+密集向量+RRF），嵌入模型与向量库均可插拔
-- 6 项内置技能零配置自发现（SKILL.md + skill.py）
+- LangGraph 多智能体路由与 swarm 式同轮转接（Checkpointer + thread_id 服务端会话）
+- 实时语音问诊：开放麦、可打断（barge-in），流式 ASR/TTS 级联架构，出声前急症规则检查
+- RAG 混合检索（BM25 + 密集向量 + RRF），嵌入模型与 Chroma/FAISS/Qdrant/pgvector 可插拔
+- OpenTelemetry/OpenInference 链路追踪（Jaeger）与 DeepEval 回归评估
 
 ## 适用场景
 
-- 搭建带分诊建议和急症拦截的健康问诊对话系统
-- 开发可打断的实时语音 Agent 并复用同一套图与评测
-- 参考多智能体路由、Agent 转接与流式卡片 UI 的全栈工程实践
+- 搭建带多轮预问诊和分诊建议卡片的健康问诊系统
+- 实现可打断的通话式语音问诊界面
+- 为医保余额、消费明细查询配置卡片式智能体
+- 接入 RAG 知识库回答疾病、医保政策与用药问题
 
 ## 场景标签
 
-`语音 Agent` `多智能体` `RAG` `多模态` · 领域:Agent 开发
+`多智能体` `语音 Agent` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L13: > 🚀 **开源版 医疗/医保 多智能体对话系统 + 实时语音 Agent** —— 对标国内头部平台（如蚂蚁阿福、支付宝健康管家等）的 AI 健康助手落地架构。
 > L19: 基于 **LangGraph + FastAPI + React** 的完整 AI 多智能体全栈参考实现。不只是一个聊天机器人，而是深度融合了**流式工具调用**、**结构化 UI 卡片**与**实时语音通话**的智能分发引擎。
-> L62: **实现上是级联架构**（流式 ASR → LangGraph → 流式 TTS）加打断仲裁，而不是端到端的全双工语音大模型。这是为医疗场景做的取舍：端到端模型边想边说，出声前没有完整文本可以检查；级联架构让**每一句话在出声前都
+> L114: - **🧠 多智能体路由 (Multi-Agent Routing)**:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `48e00c50b3a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5793bc31649d` · [字段定义](../../DATASET.md)*

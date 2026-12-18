@@ -1,16 +1,16 @@
 # reacher-z/vidground
 
-⭐ 54 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护
 
-**给 VLM 研究者：筛选需视觉证据的训练/评测数据集**
+**视频问答数据集的纯文本探针过滤库：剔除无需看视频即可作答的样本**
 
-论文《Watch Before You Answer: Learning from Visually Grounded Post-Training》的代码发布，本体是一个确定性的数据集筛选组件：用户自行运行文本-only 探针模型并保存预测日志，本包读取 JSONL 探针输出，通过 Unicode 感知的答案匹配核验哪些问题不依赖视频即可作答，保留需要视觉证据的样本，并输出机器可读的审计记录。不下载模型、不调用 API，训练启动器与论文评测运行器未包含，数据集与论文指标也不随仓库分发。仅可从 GitHub 源码安装，PyPI 当前不可用。
+VidGround 是论文《Watch Before You Answer: Learning from Visually Grounded Post-Training》配套的数据筛选组件。其机制：用户自行运行纯文本模型（仅输入问题与选项、不提供视频帧）并将预测保存为探针日志，本包对探针日志与原数据集做规范化字符串匹配，剔除无需视觉证据即可回答的样本，保留需要看视频的样本，并为每次筛选生成机器可读的审计摘要。包含 CLI（vidground-filter）与 Python 库接口；不包含模型下载、训练启动器或论文评测复现。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- JSONL 探针日志筛选：保留需视觉证据的样本
-- Unicode 感知的精确答案匹配与探针覆盖率检查
-- 每次筛选运行输出机器可读审计记录，文件原子写入
-- 提供 vidground-filter CLI 与 Python 库两种使用方式
+- 确定性 JSONL 过滤器：按纯文本探针日志剔除无需视觉证据的样本
+- 每次筛选生成机器可读审计摘要，含探针覆盖率检查
+- 精确的 Unicode 感知答案匹配，拒绝畸形记录、重复 ID 与缺失覆盖
+- 提供 vidground-filter CLI 与 Python 库（curate_dataset）两种使用方式
 
 ## 适用场景
 
-- 从视频问答数据集中剔除不看视频也能答对的问题
-- 后训练前对视频数据集做视觉依据审计
-- 复现论文数据筛选流程的确定性部分
+- 清洗视频问答后训练数据集，去掉可盲答的问题
+- 对筛选结果留档审计，检查探针覆盖完整性
+- 为多选题数据准备需要视觉证据的训练子集
 
 ## 场景标签
 
- · 领域:视觉语言模型/数据集构建
+ · 领域:多模态/数据集策展
 
 ## 证据(README 行号)
 
 > L16: The released package is a deterministic curation component. It does not
 > L23: - A validated JSONL filter for audited text-only probe outputs.
-> L145: The repository does not redistribute the datasets used in the paper or claim
+> L150: The repository does not redistribute the datasets used in the paper or claim
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b4dba4b55b05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `499d98f1cc57` · [字段定义](../../DATASET.md)*

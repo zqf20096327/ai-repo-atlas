@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/fastapi-ai-sdk) · 个人维护
 
-**FastAPI 后端对接 Vercel AI SDK 的流式响应辅助库**
+**帮助 FastAPI 开发者向后端接入 Vercel AI SDK 流式协议的辅助库**
 
-Python 辅助库，用于在 FastAPI 后端实现 Vercel AI SDK 协议，使 Next.js 前端可通过 useChat 获得类型安全的 SSE 流式 AI 响应。实现完整 AI SDK 事件类型（文本流、推理、工具调用、结构化数据、错误事件），提供 AIStreamBuilder 构建器与 @ai_endpoint、@streaming_endpoint、@tool_endpoint 装饰器。需 Python 3.9+ 与 FastAPI，通过 pip 安装。库本身不调用模型，由开发者自行组装流内容。
+一个 Python 辅助库，为 FastAPI 应用实现 Vercel AI SDK 后端协议，将 AI 响应以 SSE 形式流式传输到 Next.js 前端。提供 AIStreamBuilder 构造器、@ai_endpoint/@streaming_endpoint/@tool_endpoint 装饰器，支持消息生命周期、文本流、推理、工具调用、结构化 data-* 事件等全部 AI SDK 事件类型，所有事件用 Pydantic 做类型校验。通过 pip 安装，需 Python 3.9+ 与 FastAPI，MIT 许可，个人维护。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 辅助库，用于在 FastAPI 后端实现 Vercel AI SDK 协议，使 Nex
 
 ## 能力要点
 
-- 实现完整 Vercel AI SDK 协议事件类型（含 reasoning、tool-call、data-*）
-- AIStreamBuilder 构建器与三种装饰器（ai_endpoint/streaming_endpoint/tool_endpoint）
-- 基于 Pydantic 的类型校验与 SSE 流式支持
-- 提供 Next.js 前端 useChat 集成示例
+- 实现完整 Vercel AI SDK 协议规范的事件类型（含 reasoning、tool-call、data-* 事件）
+- Pydantic 全量类型标注与校验
+- AIStreamBuilder 构造器与 ai_endpoint/streaming_endpoint/tool_endpoint 装饰器
+- 内置 SSE 流式传输与 Next.js useChat 前端集成示例
 
 ## 适用场景
 
-- 用 FastAPI 作为 Next.js AI 应用的流式后端
-- 向 Vercel AI SDK 前端推送工具调用与推理过程事件
-- 快速搭建符合 AI SDK 协议的聊天/生成接口
+- 让 FastAPI 后端与 Next.js 前端的 useChat 流式对接
+- 在 Python 后端实现 AI 工具调用（tool call）端点
+- 向 AI SDK 前端流式输出推理（reasoning）内容
 
 ## 场景标签
 
- · 领域:LLM 应用开发/后端集成
+ · 领域:LLM 基础设施/后端集成
 
 ## 证据(README 行号)
 
-> L8: A Pythonic helper library for building FastAPI applications that integrate with the Vercel AI SDK. This library prov
-> L12: - **Full Vercel AI SDK Compatibility** - Implements the complete AI SDK protocol specification
+> L10: A Pythonic helper library for building FastAPI applications that integrate with the Vercel AI SDK. This library pro
+> L14: - **Full Vercel AI SDK Compatibility** - Implements the complete AI SDK protocol specification
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `323f2901e151` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e0b1a45d2342` · [字段定义](../../DATASET.md)*

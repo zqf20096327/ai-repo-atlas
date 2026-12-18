@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OmarCodes022/bedrock-lens) · 个人维护
 
-**AWS Bedrock 用量与成本实时监控 CLI**
+**AWS Bedrock 的实时 token 用量与成本监控 CLI**
 
-面向运行 AWS Bedrock 的团队，补足 Cost Explorer 24–48 小时延迟造成的监控空白：读取 CloudWatch 模型调用日志，按各模型定价计算 token 用量与费用并渲染表格。首次运行 --setup 向导自动创建日志组、IAM 角色并开启调用日志；支持 --live 每 5 秒轮询并按事件 ID 去重；定价从 AWS 价格 CSV 与 Price List API 拉取并缓存 24 小时，未收录模型可手动录入一次性价格覆盖。
+读取 CloudWatch 中 Bedrock 模型调用日志（模型 ID、输入/输出 token 数），按各模型定价计算成本并渲染表格，弥补 Cost Explorer 24–48 小时延迟的问题。提供一次性 setup 向导创建日志组与 IAM 角色并开启调用日志；--live 模式每 5 秒轮询并按事件 ID 去重；价格从两个 AWS 数据源启动时拉取并按区域缓存 24 小时，未收录模型可手动录入覆盖价。依赖 Python 3.10+ 与具备相应 CloudWatch/Bedrock/pricing 权限的 AWS 凭证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 读取 CloudWatch 调用日志，按模型定价实时计算 token 用量与成本
-- --setup 向导一键创建日志组/IAM 角色并开启模型调用日志
-- --live 模式 5 秒轮询、90 秒重叠窗口、按事件 ID 去重
-- 定价双源拉取并缓存 24 小时，未收录模型支持手动价格覆盖
+- 实时读取 CloudWatch 调用日志并按模型定价计算成本
+- --live 模式每 5 秒轮询、按事件 ID 去重
+- 价格双源缓存 24 小时，未收录模型支持手动覆盖价
+- --setup 向导一键创建日志组、IAM 角色并启用调用日志
 
 ## 适用场景
 
-- 实时查看今天/昨天/本周的 Bedrock 模型调用量与花费
-- 按 AWS profile 和 region 分别统计不同环境的用量
-- 为 FinOps 成本核算导出按模型细分的 token 与费用数据
+- 运行 Bedrock agent 时实时掌握 token 消耗与成本
+- 按区域查询当天/昨天/本周的模型用量
+- 为 FinOps 团队提供跨多 profile 的用量报表
+- 设置用量阈值超限时的退出码与通知
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L3: Real-time token usage and cost monitoring for AWS Bedrock, because Cost Explorer won't tell you until tomorrow.
 > L9: When running Bedrock agents, you're flying blind. AWS Cost Explorer has a 24–48 hour lag. CloudWatch has live data, 
-> L62: Bedrock writes a JSON record to `/aws/bedrock/model-invocations` in CloudWatch for every model call. Each record co
+> L66: Bedrock writes a JSON record to `/aws/bedrock/model-invocations` in CloudWatch for every model call. Each record co
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1ea2a5450771` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `939058f84c60` · [字段定义](../../DATASET.md)*

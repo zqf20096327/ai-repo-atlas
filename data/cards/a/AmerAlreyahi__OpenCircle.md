@@ -2,15 +2,15 @@
 
 ⭐ 82 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
-**Windows/Linux 屏幕圈选搜索、离线翻译与截图标注工具**
+**Windows/Linux 圈选搜索与整屏翻译的桌面工具**
 
-Rust 编写的 Windows/Linux 原生程序，把圈选搜索、屏幕文字读取（OCR）、整屏就地翻译、AI 问答和截图标注/录屏集中到几组快捷键。翻译默认在本地离线运行（含一次性模型下载），搜索与 AI Mode 在用户自己的浏览器中打开，本地聊天可接入多家模型服务或本地运行时；MIT 许可，无账号、无遥测，安装包与 AppImage/deb/rpm 分发。
+用 Rust（iced UI）编写的屏幕圈选工具：圈选屏幕任意区域后可浏览器搜索、复制文字、翻译或向 AI 提问；支持整屏原位翻译（一次性下载模型后离线运行、51 个语言直接对）、截图标注、长截图拼接、录屏与步骤导出为 GIF/MP4/WebM。默认路径无需账号与 API key，密钥存于系统 keyring，无遥测。提供 Windows 安装包与 Linux AppImage/deb/rpm，macOS 列为后续计划。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Rust 编写的 Windows/Linux 原生程序，把圈选搜索、屏幕文字读取
 
 ## 能力要点
 
-- 圈选/框选屏幕任意内容后选择搜索、复制文本、翻译或问 AI
-- 整屏就地翻译面向游戏界面，离线运行（51 个直译模型）
-- 截图标注工具栏：形状、步骤卡、Hide/Redact、长截图拼接、录屏录音
-- 本地 AI 聊天支持多家服务商密钥及本地 Ollama/LM Studio
+- 圈选任意屏幕区域后选择搜索/复制/翻译/问 AI/截图
+- 整屏原位离线翻译，含按游戏维护的术语表
+- Ask AI 支持自带 key 接入 11 家服务或无 key 的浏览器 Google AI Mode
+- 原生 Rust 单程序，无内嵌浏览器引擎，签名自动更新
 
 ## 适用场景
 
-- 游戏画面中文字的整屏就地翻译与角色名词汇表管理
-- 圈选屏幕内容直接发起 Google Lens 搜索或向 AI 提问
-- 截取屏幕区域并标注、遮挡敏感文字后分享
-- 从屏幕上直接选取和复制无法选中的文本
+- 玩外文游戏时整屏原位翻译 UI 文本
+- 从图片、视频、PDF 中圈选并复制文字
+- 圈选屏幕内容直接向 AI 提问
+- 截图标注并导出操作步骤指南
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Rust 编写的 Windows/Linux 原生程序，把圈选搜索、屏幕文字读取
 
 ## 证据(README 行号)
 
-> L51: - **Translate in place, built for games.** Press `Alt+Shift+T` to translate the
-> L116: - **Ask AI about your selection.** No key needed: the question and the circled picture
-> L119:  Mistral, DeepSeek, xAI, a local Ollama or LM Studio, or your own server, each
+> L6:  Circle to Search for Windows and Linux. Free and open source.
+> L46: **Ask AI** (`Ctrl+Shift+E`)
+> L51: **Snip** (`Alt+A`)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `16c3596da2ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cccf85d080e3` · [字段定义](../../DATASET.md)*

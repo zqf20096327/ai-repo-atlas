@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 补齐 LSP 动作面的 agent 插件**
+**给 DeepSeek Harness agent 接入真实语言服务器的 LSP 动作插件**
 
-面向 DeepSeek Harness 的社区插件，将诊断、格式化、补全、代码动作、符号、签名提示、内联提示与重命名八个动作接到真实语言服务器（typescript-language-server、gopls、pyright、rust-analyzer 等），供 agent 编码时调用；同时提供稳定的编辑器 action 协议（lsp.actions.*，JSON-RPC），让 VS Code 等编辑器无需实现 LSP 即可消费这些能力。动作优先走官方 ctx.lsp seam，缺席时回落到内置 stdio 客户端；默认只注册五个只读工具，写盘工具需 enableWriteTools 开启并经官方 fs/write-intent 与沙箱审批。
+DeepSeek Harness（DSH）的社区插件，把诊断、格式化、补全、代码动作、符号、签名提示、内联提示与重命名八个 lsp_* 工具接到真实语言服务器（typescript-language-server、gopls、pyright、rust-analyzer 等）上，补齐官方 ctx.lsp seam 仅覆盖导航之外的动作面。默认只注册五个只读工具，写入面需 enableWriteTools 开启且经 fs/write-intent 与沙箱审批；另提供 lsp.actions.* JSON-RPC 编辑器协议与 VS Code 扩展。安装依赖 DSH 的 plugin 机制，服务器命令需在 PATH 上。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 八个 lsp_* 工具由真实语言服务器应答，默认只注册五个只读工具
-- 编辑器 action 协议 v1 已冻结版本，向后兼容只做加法演进
-- 写操作经官方 fs/write-intent waterfall 与沙箱审批，只读会话直接拒绝
-- 结果条数、字符数、字节数与超时均有上限，插件不发起网络请求
+- 八个 lsp_* 工具由真实语言服务器应答，默认只读、写入面需显式开启
+- lsp.actions.* 版本化 JSON-RPC 编辑器协议（v1 已冻结），附纯 UI VS Code 扩展
+- 写操作走官方 fs/write-intent waterfall 与沙箱审批，冲突以 LSP_ACTION_CONFLICT 拒绝
+- 结果条数、字符数、字节与超时均有上限，插件不发起网络请求
 
 ## 适用场景
 
-- 让 agent 在编码流程中获取诊断并执行格式化、重命名
-- VS Code 编辑器通过 lsp.actions.* 协议直接消费语言服务器能力
-- 多语言工作区按工程配置文件自动路由到对应语言服务器
+- 让 DSH 中的 agent 获得诊断、补全与重命名等真实 IDE 反馈
+- 让 VS Code 等编辑器经协议消费 LSP 能力而不自实现 LSP
+- 只读会话下安全地为 agent 提供代码分析信息
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码基础设施
+ · 领域:开发者工具/Agent 基础设施
 
 ## 证据(README 行号)
 
-> L7: **让 agent 在真实语言服务器上写代码、改代码——诊断、格式化、补全、代码动作、符号、签名、内联提示与重命名一步到位。**
-> L9: 面向 DeepSeek Harness 的 LSP 动作面：官方、`ctx.lsp` seam 负责导航，本插件补齐动作闭环，并附带稳定的编辑器 action 协议（`lsp.actions.*`），让 VS Code 等编辑器直接
-> L40: `dsh-lsp-actions` 把 agent 写代码时最需要的那圈反馈接到真实语言服务器上：诊断、格式化、补全、代码动作、符号、签名提示、内联提示与重命名，全部由你 IDE 正在用的那些服务器（`typescript-lan
+> L9: **让 agent 在真实语言服务器上写代码、改代码——诊断、格式化、补全、代码动作、符号、签名、内联提示与重命名一步到位。**
+> L11: 面向 DeepSeek Harness 的 LSP 动作面：官方、`ctx.lsp` seam 负责导航，本插件补齐动作闭环，并附带稳定的编辑器 action 协议（`lsp.actions.*`），让 VS Code 等编辑器直
+> L89: - **八个 `lsp_*` 工具，默认只注册只读的五个** —— 诊断、符号、签名提示、内联提示与补全开箱可用；格式化、重命名与代码动作需 `enableWriteTools: true` 才注册。全部由真实语言服务器应答，不是
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `43fcc81a00bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1f0224e1ee12` · [字段定义](../../DATASET.md)*

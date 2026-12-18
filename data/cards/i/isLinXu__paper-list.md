@@ -2,9 +2,9 @@
 
 ⭐ 175 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护
 
-**为科研者自动追踪并分类每日 arXiv 新论文的清单**
+**为 CV/AI 研究者自动追踪并按主题归类 arXiv 论文**
 
-通过 GitHub Actions 每 8 小时轮询 Papers with Code API，抓取并按 20+ 计算机视觉与 AI 主题分类整理最新论文；自动补充 arXiv PDF、翻译、代码仓库与 alphaXiv 讨论链接，生成 GitHub README 与 Jekyll GitHub Pages 双端 Markdown 页面。提供趋势图、主题排名、高产出作者等分析看板，关键词过滤经 config.yaml 配置，并支持 `?view=agent` 紧凑阅读模式。需 Python 3.10+，Apache 2.0 许可。
+一个自动化 arXiv 论文追踪系统：每 8 小时由 GitHub Actions 调用 Papers with Code API 拉取最新论文，补充 arXiv 链接、翻译服务、代码仓库等元数据后生成 Markdown 列表，同时输出 GitHub README 与 Jekyll 驱动的 GitHub Pages 双端页面。覆盖 20+ 计算机视觉与 AI 主题（从目标检测到扩散模型、LLM、具身智能），附带趋势图表、主题排名、高产量作者与代码覆盖率的分析面板，关键词过滤可通过 config.yaml 自定义。论文数据来自 arXiv 与 Papers with Code。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- GitHub Actions 每 8 小时自动抓取与更新，无需人工干预
-- 20+ 主题分类与按月归档组织论文
-- 自动附加 arXiv PDF、翻译、代码仓库、alphaXiv 讨论链接
-- 趋势图表、主题排名、作者排行与代码覆盖率分析
+- 每 8 小时经 GitHub Actions 自动抓取与更新，零人工干预
+- 覆盖 20+ CV/AI 研究主题并按月归档
+- 自动附加 arXiv PDF、翻译、阅读、alphaXiv 讨论与代码链接
+- 提供趋势图表、主题排名、Top 作者与代码覆盖率分析面板
 
 ## 适用场景
 
-- 每天浏览 CV/AI 各方向最新论文与开源代码
-- 按主题或月份归档查找历史文献
-- 通过 config.yaml 自定义关注的关键词主题
+- 每天快速浏览自己研究方向的最新 arXiv 论文
+- 按月份档案回溯某主题的历史论文
+- 查看各研究方向的活跃度趋势与开源代码覆盖率
+- Fork 后自定义关键词过滤，追踪个性化主题列表
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L15: **Paper-List-DAILY** is an automated arXiv paper tracking system that fetches, categorizes, and organizes the lates
 > L17: Every day, GitHub Actions automatically polls the Papers with Code API, enriches paper metadata with arXiv links, t
-> L41: |🤖 **Dual Reading Modes**|Human-facing view + compact `?view=agent` mode|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `26d66a3f20a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6e4cdd969424` · [字段定义](../../DATASET.md)*

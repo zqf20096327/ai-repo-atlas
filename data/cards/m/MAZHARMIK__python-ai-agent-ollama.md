@@ -2,15 +2,15 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MAZHARMIK/python-ai-agent-ollama) · [官网](https://www.youtube.com/watch?v=f0HBW-47wwU&list=PLGSKQmIKK2zQ) · 个人维护
 
-**从零用 Python 写的本地 AI agent 教学项目，配合 Ollama 运行**
+**教学用本地 Python AI agent：对话记忆、系统提示与多步工具调用**
 
-配套 YouTube「Advanced AI」系列逐步构建的教学项目：通过 OpenAI 兼容 API 连接本地 Ollama 模型，不依赖框架、无需付费 key。实现对话记忆（每次调用发送完整历史）、聊天以 JSON 文件持久化并可恢复、系统提示词、流式输出、JSON schema 描述的多步工具调用（步数上限 MAX_STEPS=5），以及代理式 RAG：模型决定何时检索，由 Python 代码做向量匹配并返回带来源引用的答案。README 标注为进行中项目。
+从零用 Python 编写的本地 AI agent，通过 OpenAI 兼容 API 调用 Ollama 运行的模型，无付费 key、不依赖框架。功能包括对话记忆（每轮保存为 JSON、可恢复）、系统提示、流式输出、带步骤上限的多步工具调用，以及从本地文档检索作答并引用来源的 RAG（nomic-embed-text 嵌入 + 余弦相似度 + JSON 向量存储）。另含三个独立的 FastMCP 服务器示例（尚未接入 agent）。配套 YouTube 教程系列逐步构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多步工具调用循环：模型只发起工具请求，代码执行后回传结果
-- Agentic RAG：本地知识库检索带来源引用的回答，向量存 JSON 文件
-- 聊天按回合持久化为 JSON，可跨会话恢复
-- 流式输出与 Ctrl+C 中断保留部分回复
+- 多步工具调用循环，模型只请求工具，代码执行并设 MAX_STEPS=5 上限
+- Agentic RAG：检索由本地 Python 代码完成，答案带来源引用
+- 对话按 JSON 文件持久化，支持 /new、/chats、/resume 命令恢复
+- 三个独立 FastMCP 服务器暴露相同工具
 
 ## 适用场景
 
-- 跟视频教程一步步理解 agent、RAG 与工具调用原理
-- 在本地无付费 API key 的环境下运行一个带记忆与工具的对话代理
-- 参考其 RAG 实现接入自己的 .txt 文档知识库
+- 跟随教程逐步学习 AI agent 的构建原理
+- 在本地无付费 key 环境运行带记忆和工具调用的 agent
+- 在自有文档上做带引用来源的本地 RAG 问答
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: |YouTube **AI Fundamentals**|Tokens, embeddings, vector databases and RAG. Watch this first if the basics are new t
-> L12: |YouTube **Advanced AI**|This project, built step by step|
 > L16: A **local AI agent built from scratch in Python**. It talks to a model running on Ollama through the OpenAI-compati
+> L18: It remembers the conversation, **saves every chat to disk so you can resume it later**, follows a system prompt, st
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `ea57ba231713` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0bd28cdb7a35` · [字段定义](../../DATASET.md)*

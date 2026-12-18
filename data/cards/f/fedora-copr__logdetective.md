@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/fedora-copr/logdetective) · 组织维护
 
-**用 LLM 与 Drain 模板挖掘分析构建日志的服务**
+**给 RPM 打包者分析构建日志、解释失败原因的 LLM 服务**
 
-面向 Fedora/RHEL 流程的日志分析服务：通过 FastAPI 服务端接收日志（如 build.log），在 BeeAI agentic 框架内结合 LLM 与 Drain 模板挖掘生成日志解释，官方提供 logdetective.com 在线解释端点。项目原为 CLI + FastAPI 双形态，5.0 起移除 CLI，仅保留服务端。部署依赖 PostgreSQL 与推理服务器，要求推理端点兼容 OpenAI API 并支持 system/user 角色；模型需为带工具调用的指令微调模型，可从其 Hugging Space 下载。
+围绕日志分析构建的工具、服务与 RHEL 流程集成，结合 LLM 与 Drain 模板挖掘器，在 BeeAI agentic 框架内解释日志失败原因。当前仓库形态为 FastAPI 服务器（原 CLI 工具已自 5.0 起弃用移除），设计为推理无关——任何提供 OpenAI API 的推理服务器均可接入，提供开发/生产两套 podman-compose 部署配置，支持 Vertex AI 后端。要求 instruction tuned 且支持工具调用的模型，依赖 PostgreSQL。提供公开解释服务。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- BeeAI agentic 框架内结合 LLM 与 Drain 模板挖掘分析日志
-- 推理后端无关：任何提供 OpenAI API 的推理服务器均可接入
-- 提供开发（llama.cpp 镜像）与生产（4 个负载均衡 vLLM）两套 compose 部署配置
-- 支持 Vertex AI 作为推理提供方，凭据经 JSON 文件挂载
+- LLM 结合 Drain 模板挖掘器在 BeeAI 框架内分析日志
+- 推理无关设计：任何提供 OpenAI API 的推理服务器可用
+- 提供开发（llama.cpp）与生产（4 个负载均衡 vLLM）两套部署配置
+- 支持 Vertex AI 后端与 Nvidia GPU 容器运行
 
 ## 适用场景
 
-- 分析 RPM 构建失败的 build.log 并获得解释
-- 在 RHEL/Fedora 打包流程中集成日志诊断服务
-- 自托管日志解释服务，本地 LLM 文件经 MODELS_PATH 挂载
+- 分析 RPM/COPR 构建日志失败原因
+- RHEL 流程中集成自动日志解释
+- 在 Testing Farm 工作流中运行日志分析 agent
 
 ## 场景标签
 
- · 领域:开发运维/日志分析
+ · 领域:开发者工具/日志分析
 
 ## 证据(README 行号)
 
 > L5: A tool, service and RHEL process integration to analyze logs using Large Language Model (LLM) and a Drain template m
 > L19: Log Detective has been built as inference agnostic service. The only requirement, is that the inference server must
-> L126: Log Detective requires an instruction tuned model with tool calling to function properly.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `d35dd0865fd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `f8d5de762f59` · [字段定义](../../DATASET.md)*

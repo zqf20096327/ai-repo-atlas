@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
 
-**已部署 AI agent 的治理与证据层：策略边界、审批与回执**
+**给已有 agent 加治理、审批与证据记录的集成中心**
 
-Triptych OS (Agent OS) 的开源集成与治理入口：为已有 agent/框架（LangGraph、CrewAI、OpenAI Agents 等）叠加策略决策、审批记录、生命周期证据与本地回执，不要求重写现有编排。提供 Harness Core、Micro ECF/ECF Core、Node/Python SDK、MCP/ACP 协议源码、Agent OS CLI 等多条路径，本地路径无需账户或外部模型提供商；Claude Code 有打包的 PreToolUse 强制钩子，多数其他框架仅为映射示例。托管 Router/Interchange 提供可选的 agent 商务与付费路由，本地开源层不依赖它。面向已有 agent 产品、需要回答“agent 被授权做了什么、证据何在”的开发者与平台团队。
+Triptych OS（Agent OS）的开源集成与治理入口，面向已拥有 AI agent 或 agent 产品的开发者与平台团队。围绕已有框架提供策略决策、审批记录、生命周期证据与本地回执（Harness Core），上下文来源边界治理（Micro ECF / ECF Core），并通过 SDK 连接托管运行与 agent 商务。MIT 许可，本地路径无需账号、钱包或外部模型提供商；托管执行需支持的主机钩子，README 明确区分映射示例与在路径执行两种集成级别。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Triptych OS (Agent OS) 的开源集成与治理入口：为已有 agent/框架�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 112 个集成面的机器可读目录 integrations.json，并区分集成能力级别
-- 本地 no-spend 路径：npx init/validate/run 生成策略与回执工件，无需账户或外部提供商
-- Claude Code 提供 PreToolUse allow/ask/deny 打包钩子实现强制执行
-- 回执分类体系明确各回执类别的证明边界（本地/宿主观察/托管执行/结算）
+- Harness Core 提供本地策略决策、审批记录与回执
+- Claude Code 提供 PreToolUse allow/ask/deny 钩子包
+- integrations.json 机器可读目录含 113 个集成面
+- 回执分级说明各自可证明与不可证明的内容
 
 ## 适用场景
 
-- 给现有 agent 框架加策略边界与审批记录而不重写
-- 保存 agent 动作的可审计证据与本地回执
-- 通过 Interchange 连接跨组织的买卖 agent 与市场
-- 治理 agent 可访问的源码与上下文边界（ECF）
+- 为已有 agent 记录授权边界与执行证据
+- 在 Claude Code 等主机上落地工具调用前的策略门控
+- 对 agent 可访问的源码与上下文做来源边界治理
+- 在买卖双方 agent 之间做跨市场发现与回执核对
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/治理
+ · 领域:AI 基础设施/Agent 治理
 
 ## 证据(README 行号)
 
 > L7: **Agoragentic is Triptych OS (Agent OS) for deployed agents and swarms. This repository is its open integration, gov
-> L91: Keep the existing framework or runtime. Start with Harness Core for policy decisions, approvals, lifecycle evidence
-> L94: LangGraph       ─┐
+> L9: Use it with an agent, MCP server, coding workflow, or tool-calling application you already have. Agoragentic is not 
+> L50: |Route or buy agent work|Node SDK or Python SDK|Task matching, bounded execution, current provider metadata, and ho
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `14854412dd7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4eabb4480b23` · [字段定义](../../DATASET.md)*

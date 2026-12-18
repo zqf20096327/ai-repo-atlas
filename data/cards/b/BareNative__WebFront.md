@@ -2,9 +2,9 @@
 
 ⭐ 55 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
-**C++23 header-only GUI 框架：用 TS/React 界面驱动 C++ 应用**
+**C++23 头文件 UI 框架：用 TypeScript/React 界面驱动桌面与嵌入式 C++ 程序**
 
-WebFront 是一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，界面用 TypeScript/React 编写，构建产物为单个可执行文件，可在桌面原生窗口或任意浏览器中运行，面向 headless 与嵌入式设备。内置开发者环境（wf 命令行：create/dev/check/test/embed），支持 Jasmine 测试与锁定依赖（SHA-512 校验）。应用可作为 MCP 服务器，让 coding agent 按授权创建、预览、检查、测试与嵌入界面。生产构建不需 Node.js/npm、缓存或 UI 源码。
+Header-only 的 C++23 UI 框架：应用逻辑保留在 C++，界面用 TypeScript、React 与浏览器兼容包构建，最终将 UI 资产嵌入可执行文件，可在本地窗口或浏览器中离线运行，支持 Windows/macOS/Linux/ARM64/Jetson 目标。内置开发者环境（wf 命令：构建、预览、类型检查、Jasmine 测试），可通过 MCP 由编码 agent 驱动；数据经二进制 WebSocket 桥传输，支持 Vulkan/Metal 原生渲染与 CUDA 工作负载。不依赖 Node.js/npm，无独立运行时；GCC 13 为尽力支持的最低版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ WebFront 是一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，�
 
 ## 能力要点
 
-- Header-only C++23 库，产物为单个自包含可执行文件，可离线运行于原生窗口或浏览器
-- 应用可成为 MCP 服务器，coding agent 可通过授权调用 build/preview/check/test/embed
-- Typed arrays 与 packed bitsets 经二进制 WebSocket 桥传输，无需 JSON/base64 转换
-- 支持保留宿主的事件循环、worker 线程与 CUDA 工作负载
+- Header-only C++23，UI 嵌入后生成单个自包含可执行文件
+- 开发者环境可通过 MCP 由编码 agent 驱动构建/预览/测试流程
+- 二进制 WebSocket 桥直接传类型化数据，无需 JSON/base64 转换
+- 支持 Vulkan/Metal 原生 GPU 渲染与 Jetson Orin 上 CUDA 示例
 
 ## 适用场景
 
-- 给已有 C++ 软件（含 SIMD/CUDA 计算负载）添加响应式 UI
-- 在嵌入式设备（如 NVIDIA Jetson）上通过浏览器提供界面
-- 让 coding agent 通过 MCP 自动化 UI 开发与测试流程
+- 给已有 C++/CUDA 程序加一个反应式 Web 界面
+- 在 Jetson 等嵌入式或无头设备上通过浏览器操作设备控制程序
+- 让编码 agent 通过 MCP 参与界面开发与测试流程
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ WebFront 是一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，�
 
 > L14: WebFront is a C++ UI framework that produces modern, reactive interfaces. It is a header-only C++23 library: your a
 > L24: - **Develop with a coding agent.** Let it create the UI, install packages, preview, test and embed through MCP. Wit
-> L98: - **An agent runs `wf` itself, through MCP.** Do not ask a person to type the commands. In a development build, the
+> L50: **Keep CUDA in your C++ application, including on NVIDIA Jetson Orin Nano.** WebFront does not prescribe the comput
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `701bbf13f583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4a4d7ac2ddb1` · [字段定义](../../DATASET.md)*

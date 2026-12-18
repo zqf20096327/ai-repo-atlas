@@ -2,9 +2,9 @@
 
 ⭐ 53 · Dart · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
 
-**Flutter 开发者调用 iOS/Android/Windows 系统自带 AI 模型的统一插件**
+**Flutter 插件：调系统原生 AI API 实现本地推理，无需打包模型**
 
-提供统一 Dart API，使 Flutter 应用在 Apple 平台调用 FoundationModels、在 Android 调用 ML Kit GenAI（Gemini Nano）、在 Windows 调用 Windows AI APIs、在 Web 调用 Chrome Prompt API，模型由操作系统或浏览器管理，应用不打包模型权重。支持文本生成（阻塞/流式）、JSON Schema 约束的结构化输出、工具调用与 genUI 模块生成；提供 one-shot 与 session 两套 API。平台能力为运行时属性，需通过 capabilities/availability 探测；Windows 运行要求 Copilot+ PC 或受支持 GPU 且应用须打包为 MSIX。
+为 Flutter 应用提供本地 AI 推理接口：Android 走 ML Kit GenAI（Gemini Nano）/Firebase AI Logic，iOS/macOS 走 Apple FoundationModels 与 Private Cloud Compute，Windows 走 Windows AI Foundry，Web 走 Chrome Prompt API。支持文本生成（阻塞/流式）、JSON Schema 结构化输出、工具调用与生成式 UI。模型由 OS 管理，应用不打包权重；默认策略 onDeviceOnly，云端执行需显式 opt-in。要求 Flutter 3.44+/Dart 3.12+，各平台有硬件与版本门槛。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一 API 接入四端系统自带模型，无需应用捆绑模型权重
-- 支持流式生成、JSON Schema 结构化输出与原生工具调用（按平台而异）
-- genUI：设备端将自然语言目标转为可渲染的 genui 模块规格
-- 提供 LocalAi.capabilities()/availability() 运行时能力探测与回退路径
+- 通过 iOS/Android/Windows/Web 原生 API 调用 OS 管理的模型，应用不打包权重
+- 支持流式/阻塞文本生成、JSON Schema 约束输出、工具调用与 genUI 模块
+- 双 API 表面：一次性 FlutterLocalAi 与多会话 LocalAiModel/Session（取消、token 计数、快照/压缩）
+- 执行策略显式化：默认 onDeviceOnly，云端/PCC 回退需 opt-in
 
 ## 适用场景
 
-- 在 Flutter 应用中调用手机系统自带模型做文本生成
-- 按 JSON Schema 生成结构化输出并解析
-- 让设备端模型生成并操作 genUI 界面模块
+- 在 Flutter 应用中接入设备端模型做文本生成，无需分发模型文件
+- 利用 JSON Schema 约束让端侧模型输出结构化数据
+- 为混合应用在本地模型与 Firebase 云端之间做显式路由
+- 用 genUI 让端侧模型生成可渲染的 UI 模块
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: A Flutter package that provides a unified API for local AI inference on Android with *ML Kit GenAI*, on Apple Platfo
-> L7: Text generation (blocking or streamed), structured JSON outputs, tool calling, and **generative UI**: the on-device 
-> L63: Two surfaces, one implementation: the prompt-oriented API is a facade over
+> L5: A Flutter API for zero-bundled-model AI: Android Gemini Nano/Firebase AI Logic,
+> L17: **This package uses OS-managed models through native APIs, with no app-bundled model checkpoint.**
+> L66: ## Two APIs
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a08213c1e2e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3202c257fcef` · [字段定义](../../DATASET.md)*

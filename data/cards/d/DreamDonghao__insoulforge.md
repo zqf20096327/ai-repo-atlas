@@ -2,9 +2,9 @@
 
 ⭐ 58 · C++ · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/DreamDonghao/insoulforge) · 个人维护 · 中文 README
 
-**面向 QQ 群聊的 Agent 架构聊天机器人后端**
+**给 QQ 群聊部署基于 Agent 架构的智能回复机器人后端**
 
-基于 C++23 与 Drogon 的 OneBot 协议聊天机器人后端，不含聊天平台协议实现，需配合 NapCat 或 SnowLuma 等 OneBot 实现使用。采用 Router/Jev/Executor 多模型分工：Jev 结构化决策模型或 Router LLM 判断是否回复，Executor 生成回复并调用工具。提供 Web 管理后台管理会话、模型、提示词与工具；支持 Lua 自定义工具、HTTP MCP 工具接入、人物记忆与好感度评分、可选 Embedding 长期记忆召回。统一以 Docker Compose 部署。
+基于 C++23 与 Drogon 的 OneBot 协议聊天机器人后端，不含聊天平台协议实现，需配合 NapCat 或 SnowLuma 等 OneBot 实现使用。核心为 Router/Executor 分工的 Agent 流程：Jev 或 Router LLM 判定是否回复，Executor 生成回复并调用工具。提供 Web 管理后台管理会话、模型预设、提示词与工具；支持群友记忆提取与好感度评分（可关）、可选 Embedding 长期记忆召回、语音与图片识别、图片生成、Lua 自定义工具、HTTP MCP 工具接入及跨会话消息共享。统一以 Docker Compose 部署。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Jev 结构化决策与 Router LLM 兜底的回复决策机制
-- 人物记忆提取、好感度评分与可选 Embedding 语义召回
-- Lua 脚本自定义工具与 HTTP MCP 服务接入
-- Web 管理后台统一管理模型、提示词与工具配置
+- Jev 结构化决策模型优先判定回复，低置信度时 Router LLM 兜底
+- 群友记忆自动提取与好感度评分，可选 Embedding 语义召回长期记忆
+- Lua 脚本自定义工具与 HTTP MCP 服务接入，支持 Web 后台配置
+- 语音转写、图片识别与 generate_image 图片生成/编辑
 
 ## 适用场景
 
-- 为 QQ 群搭建可自定义人设的智能回复机器人
-- 通过 Lua 脚本或 MCP 为机器人扩展天气、搜索等工具
-- 管理跨会话消息共享与长期人物记忆
+- 为 QQ 群部署可定制人设的自动回复机器人
+- 通过 Lua 脚本或 MCP 给机器人扩展查询类工具
+- 让机器人维护群友档案、长期记忆与好感度
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: 一个基于 Agent 架构的智能 QQ 群聊机器人后端。
 > L14: - **Jev 决策与智能回复** - 可选用 Jev 专用结构化决策模型快速判断是否回复，减少高频判断对聊天模型的依赖；低置信度或请求失败时由 Router LLM 兜底，再由 Executor 生成回复与调用工具
+> L117: **Jev 路由**：Jev 是 TypeSafe 的 System One 结构化决策模型，
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9dd2e1d42b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `18c6a17a2250` · [字段定义](../../DATASET.md)*

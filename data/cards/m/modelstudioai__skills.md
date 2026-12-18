@@ -2,45 +2,44 @@
 
 ⭐ 64 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelstudioai/skills) · [官网](https://modelstudioai.github.io/skills/) · 组织维护 · 中文 README
 
-**阿里云百炼官方 Agent Skills 合集：经人工验证的技能库与索引**
+**面向 Model Studio 用户的 Agent Skills 官方集合与社区索引**
 
-ModelStudio 团队维护的 Agent Skills 仓库，含两类内容：一方技能（模型推荐、微调、金融数据分析、视频生产、小说改游戏等）随仓库分发；三方技能从 GitHub、Anthropic、Vercel、Google Labs 等社区持续追踪，经团队在实际场景验证为可用后按六类场景收录成索引。技能通过 npx skills add 安装，多数依赖 bl CLI 调用 DashScope/百炼 API，费用计入用户阿里云账号。
+阿里云百炼/Model Studio 平台的官方 Agent Skills 仓库：一部分为按用例组织的最佳实践技能（模型选型推荐、API 健康排查、成本核算、微调部署、海报/视频生成、RAG 知识库、跨境电商分析等），另一部分为百炼团队核验过的社区技能索引。技能通过 Bailian CLI 的 bl skill add 命令或 npx skills add 从 GitHub 安装，由 Agent 代为调用 DashScope/百炼 API，费用计入用户阿里云账户；三个 bpc 成本类技能要求 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一方技能覆盖模型选型推荐、微调训练、金融数据、短视频生产等流程
-- 三方技能经验证后按六类场景（技能管理/开发/设计/文档/视频/测试）收录
-- npx skills add 交互式选择安装，可粘贴提示词让 Agent 自装
-- 内置 Bailian 文档 LLM wiki 供 Agent 路由查询模型规格与定价
+- 按用例组织的官方技能：模型选型、可靠性运维、用量成本、微调部署、多模态内容、RAG、行业分析
+- Bailian CLI 安装技能（bl skill add），也可经 npx skills add 从 GitHub 安装
+- 含百炼团队核验的社区技能索引（AWESOME_SKILLS.md）
+- 代码以 Apache-2.0 许可发布，维护方为阿里云百炼团队
 
 ## 适用场景
 
-- 给 Claude Code / Agent 安装经过验证的技能扩展
-- 让 Agent 按场景推荐百炼模型并生成可运行示例代码
-- 用 Agent 一条龙完成短视频脚本、渲染与拼装
-- 查找特定场景（做 PPT、写周报、e2e 测试）可用的技能
+- 为任务找到并安装适配的 Model Studio 技能
+- 排查 API 失败调用、限流与延迟问题
+- 核算和分摊模型用量与账单
+- 生成电商图、海报、视频等营销内容
 
 ## 场景标签
 
-`精选清单` `金融量化` `微调` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L16: ModelStudio Skills is the official AI Agent Skills repository from ModelStudio, containing two categories:
-> L19: - **Curated 3rd-party skills** — Continuously tracked from GitHub, Anthropic, Vercel, Google Labs, and other commun
-> L21: Each skill is an independent, composable workflow unit. The 3rd-party set spans **skill management, code developmen
+> L3: **The official Agent Skills collection for Aliyun Model Studio (DashScope) AI Platform**
+> L11: This repository includes Model Studio best practice Skills organized by use case and a curated index of community S
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `670f30a5786d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c446d4bd6afb` · [字段定义](../../DATASET.md)*

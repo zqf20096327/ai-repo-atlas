@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
 
-**给 AI agent 做睡眠期记忆整理的 CLI/库/MCP 服务器**
+**给 AI agent 做“睡眠期”记忆整理的 CLI/库/MCP 服务**
 
-读取 agent 已有的记忆存储（markdown 文件夹、JSON/JSONL、SQLite、stancelog）与近期会话记录，生成一份重组后的新存储与报告：合并重复条目、用会话证据引用修正过期或错误笔记、归纳跨会话规律。输入存储只读不变，操作以带稳定 id 的形式分阶段写入，用户审阅后选择性接受，接受前先备份。默认用确定性规则引擎离线运行，可切换 Anthropic/OpenAI API、本地模型（Ollama/LM Studio/vLLM）或 Claude Code 登录，模型不可用时回退到规则引擎。提供 CLI、Python 库与 MCP 服务器，含 Claude Code 技能与钩子集成。
+读取 agent 现有记忆存储（markdown/JSON/SQLite）与近期会话记录，生成一份重新组织的新存储与报告：合并重复条目、以 transcript 引证修正过期或错误笔记、提炼跨会话规律。默认用确定性规则无需模型，可选 Ollama/LM Studio/vLLM 本地模型或 Anthropic/OpenAI API 后端。输入存储只读，报告经人工审阅后选择性接受或回滚。以 Python 包提供 CLI/库/MCP server 及 Claude Code 插件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 规则引擎默认离线运行，无依赖、可复现
-- 修正笔记时引用会话记录的 file:line 作为证据
-- dry-run 默认，接受/部分接受/丢弃/恢复，输入存储只读
-- 以 CLI、库与 MCP 服务器三种形式提供
+- 确定性规则后端离线可用，LLM 不可达时自动回退
+- 每处修改带 transcript 文件行引证，可选择性接受/部分接受/撤销
+- 读取 Claude Code 会话、OpenAI 风格 JSON 等多种 transcript 格式
+- 提供 Claude Code 插件与 /dream skill 集成
 
 ## 适用场景
 
-- 清理 Claude Code 项目记忆中堆积的重复与过期笔记
-- 在会话结束后自动对记忆库做一次后台整理（dry run）
-- 用本地模型或 API 模型做大规模记忆库的去重与纠错
+- 清理长期运行 agent 记忆中的重复与过期笔记
+- 用会话证据核对 agent 记忆中的错误事实
+- 从历史会话中提炼用户偏好与工作流模式
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: **Sleep-time memory consolidation ("dreaming") for any agent and any model — local-first, reviewable, zero dependenc
-> L19: plus recent session transcripts and produces a **new, reorganized store** and a report: duplicates merged,
-> L159: |**agentdream**|Sleep-time consolidation CLI / library / MCP server|Your machine (stdlib-only; optional local or A
+> L170: |**agentdream**|Sleep-time consolidation CLI / library / MCP server|Your machine (stdlib-only; optional local or A
+> L202: |OpenAI-compatible|`openai`, `ollama`, `lmstudio`, `vllm`|`OPENAI_API_KEY` for api.openai.com; nothing for local s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `21261a424528` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `06a9cf67d2e8` · [字段定义](../../DATASET.md)*

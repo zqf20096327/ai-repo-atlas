@@ -2,9 +2,9 @@
 
 ⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
 
-**Android 设备端 MCP 服务器：让 AI agent 操作手机并执行定时自动化**
+**安卓设备上的 MCP 服务器：让 AI agent 直接操作手机**
 
-在 Android 手机上运行 MCP 服务器的工具，提供 App 版（Accessibility/Shizuku）与 root 版（Magisk/KernelSU/APatch）两种形态。通过 OpenAI Secure MCP Tunnel 连接 ChatGPT，或在 127.0.0.1 本地端口以 Bearer token 接入 Codex、Claude Code 等 MCP 客户端；无需 PC 与 ADB（PC 端 agent 可用 adb forward 转发）。提供屏幕观察与触控、应用启动、文件系统、shell 命令、网络诊断等工具集，自动化任务保存在设备上按计划或事件触发运行；每个工具带 readOnlyHint 等安全注解。要求 Android 13–17。
+在 Android 手机本地运行的 MCP 服务器，通过 OpenAI 官方安全隧道接入 ChatGPT，也支持本地与远程 MCP 客户端接入。提供屏幕观察与触控、应用与通知管理、文件系统、shell 命令、网络诊断、自动化任务等工具集；自动化任务保存于设备并按计划/事件独立运行。分普通 App 版（Accessibility/Shizuku）与 root 版（Magisk/KernelSU/APatch，开机后台运行）。要求 Android 13–17，arm64-v8a 或 x86_64 APK，无遥测、Apache-2.0 开源。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 设备端运行 MCP 服务器，经 OpenAI 官方安全隧道连接 ChatGPT，无需公网端口
-- 提供 8 组 MCP 工具：屏幕观察/触控/输入、应用与剪贴板、文件、shell、网络诊断、自动化、任务控制
-- 自动化保存在设备上按时间/RRULE/事件触发，root 版开机自启、脱离应用运行
-- 每个工具携带 MCP 安全注解（readOnlyHint/destructiveHint/openWorldHint），变更类操作需客户端确认
+- MCP 工具集覆盖屏幕交互、应用/文件/shell/网络操作
+- 设备端自动化任务：触发器+步骤编排，脱离对话独立运行
+- 三种接入方式：ChatGPT 官方隧道、本地 MCP、Tailscale/自定义 HTTPS 隧道
+- 工具带 MCP 安全注解，远程接入用一次性配对码与可撤销令牌
 
 ## 适用场景
 
-- 让 ChatGPT 直接在手机上代为操作应用、输入文本、管理文件
-- 配置定时自动化（如每日晨间检查）在无对话状态下持续执行
-- 把本地 MCP 客户端（Codex/Claude Code 等）接到手机上控制设备
-- root 环境下以 root 身份执行 shell 命令与流量捕获诊断
+- 让 ChatGPT 等 agent 直接在手机上执行操作
+- 设置定时/事件驱动的手机自动化流程
+- 通过本地或远程 MCP 客户端管理 Android 设备
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  An on-device MCP server for Android.
+> L39: |**ChatGPT**|ChatGPT on the web (developer mode)|OpenAI's Secure MCP Tunnel. The phone polls OpenAI over HTTPS; no 
 > L40: |**Local MCP**|Agents on the same device, or on a computer over `adb forward`|Streamable HTTP on `127.0.0.1:8765/mc
-> L54: Every tool carries MCP safety annotations (`readOnlyHint`, `destructiveHint`, `openWorldHint`), so
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `631dfa6644db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ba8ae5b1e2b9` · [字段定义](../../DATASET.md)*

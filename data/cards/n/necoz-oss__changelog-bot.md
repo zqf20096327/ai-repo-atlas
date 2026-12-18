@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/necoz-oss/changelog-bot) · 个人维护
 
-**给开发者用 AI 从 Git 历史自动生成 changelog 的 CLI 与 GitHub Action**
+**为开发者用 Git 历史+LLM 自动生成 changelog 的 CLI 与 GitHub Action**
 
-一个 Node.js CLI 与 GitHub Action，读取仓库的提交历史、PR 标题与 release notes，生成分类的 changelog 条目，并可通过 pull-request、文件或 stdout 三种方式交付。LLM 调用为可选：接入 OpenAI/Anthropic 等生成语气化摘要，也可在无 API key 时退回基于 git log 的启发式确定性输出。提供 --check 漂移校验、dry-run 预览、audience 过滤及可选的 WHY 备注抽取（含置信度门槛与长度预算限制）。项目处于 v0.x 系列，接口可能在不通知的情况下变更。
+读取仓库的 commit 历史、PR 标题与 release notes，生成可发布的 changelog 条目，支持以 pull-request、文件写入或 stdout 三种方式交付，可作为 GitHub Action、可复用 workflow 或 CLI 运行。LLM 生成可选：接入 provider 可生成带语气润色的总结；无 API key 时回退到启发式确定性输出，provider 调用失败不阻塞发布。提供 dry-run、--check 漂移校验、版本冲突检测（exit 65）、--audience 受众过滤等机制。项目处于 v0.x 系列，接口可能在不通知的情况下变更。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 结合 commit 历史、PR 标题与 release notes 生成分类的 changelog 条目
-- 无 API key 时退回启发式确定性输出，LLM 失败不阻塞发布
-- 输出目的地支持 pull-request / 文件 / stdout，含 dry-run 与 --check 漂移校验
-- 可选 WHY 备注：从 PR 与 issue 证据抽取，含置信度门槛与字符预算限制
+- 支持 openai/anthropic/gemini/xai 四个 LLM provider，且可在无 key 时回退到确定性启发式输出
+- 三种交付方式：开 PR、写入 CHANGELOG.md、stdout 输出
+- dry-run 与 --check 漂移校验，冲突时以 exit code 65 失败而不覆盖
+- --audience user 过滤出面向用户的变更类别
 
 ## 适用场景
 
-- 在 CI 中每次发版自动生成并提交 changelog 更新 PR
-- 为面向用户的 release notes 过滤掉 docs/test/chore 类条目
-- 校验已提交的 CHANGELOG.md 与实际生成内容是否一致
+- 在 CI 发布流程中自动生成并提交 changelog PR
+- 无 API key 环境下用确定性输出维护 CHANGELOG.md
+- 发布前 dry-run 预览并校验已提交的 changelog 是否过期
 
 ## 场景标签
 
- · 领域:开发者工具/版本发布自动化
+ · 领域:开发者工具/DevOps 自动化
 
 ## 证据(README 行号)
 
 > L7: `@nyaomaru/changelog-bot` 🤖 turns your Git history and release notes into a polished changelog entry (and optional P
-> L14: - **LLM superpowers (optional):** Connect OpenAI or Anthropic for tone-aware summaries or skip API keys entirely an
+> L13: - **Automated storytelling:** Combines commit history, PR titles, and release notes to produce human-ready changelo
 > L77: |`--provider`|LLM provider (`openai`, `anthropic`, `gemini`, or `xai`)|`openai`|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5c72e9a70b8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0af134ed0bbc` · [字段定义](../../DATASET.md)*

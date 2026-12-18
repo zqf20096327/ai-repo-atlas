@@ -2,9 +2,9 @@
 
 ⭐ 50 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 组织维护
 
-**给 AI agent 用户的提示词技能书：50+ /skills 提升日常与编码效率**
+**AI agent 提示词与 /skills 技能书：面向 agent 用户提升日常与编码用法**
 
-一套以 prompt 与 .md /skills 文件形式分发的 AI 提示词合辑，含 50 余个技能与 20 个顾问角色（Grim Council），分三大板块：vibecoding 开发流程、日常生活与商业的 AI 工作流、进阶实验性提示工程。通过 Claude Code 插件市场、Grok Bot 模板、ChatGPT/Codex 插件等方式安装，或直接将仓库 URL 粘贴给任意 agent 引导安装；兼容任意 agent harness。
+一本以提示词形式分发的 agent 技能书：包含 50 余个 /skills、23 个'Council'顾问角色，以及 prompt、.md 文件与设计模式，分三大板块——vibecoding 开发流程、日常生活 AI 集成工具、实验性提示工程。通过 Claude Code 插件市场命令、ChatGPT 插件、Grok Bots 模板或直接把仓库 URL 粘贴给任意 agent 完成安装；内容声明兼容任意 agent 或 harness，主要针对编码类 agent harness 设计与测试。无独立运行时，本体是提示词文本集合。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 50+ /skills 与 20 个顾问角色组成提示词库
-- 支持 Claude Code 插件市场一键安装（/plugin install）
-- 兼容任意 agent harness（Grok Bots/Cursor/Codex 等）
-- 提供 /grim:terface:install/help/update 自安装与更新技能
+- 50+ /skills 与 23 个 Council 成员的提示词集合
+- 提供 /grim:terface:install/help/update 安装与更新技能
+- 兼容任意 agent 或 harness，含 Claude Code 插件市场安装路径
+- 覆盖编码流程、日常生活工具与实验性提示工程三类内容
 
 ## 适用场景
 
-- 在 Claude Code 或 Cursor 中装一套现成的编码提示词技能
-- 把 AI 用作生活管理助手（邮件、待办、餐食计划）
-- 学习与实验进阶提示工程模式
+- 在 Claude Code 或 Cursor 里装一套现成的编码与工作流提示词技能
+- 用 AI 整理日常事务如买菜清单、餐食计划、待办与邮件
+- 学习与实验提示工程技巧和人类+机器协作模式
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L34: An AI Prompt Spellbook. Prompts, /skills & design patterns for getting the most out of any AI agent: everyday life,
 > L44: A collection of prompts, .md files, /skills, artifacts, code & design patterns for working & thinking with AI agent
-> L69: This spellbook was designed to work as a prompt.
+> L47: Over 50 /skills
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b06e9f5a0437` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b61db3b16e2c` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 201 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/ferretgeek/prokbot-plus) · 个人维护 · 中文 README
 
-**自托管 Grok Bot 服务端：用自己的模型跑官方 AI 助手客户端**
+**自托管 Grok Bot 服务端，可自选模型的多端客户端**
 
-将 xAI Grok Bot 的服务端以 Docker 容器部署到用户自己的 Linux 服务器，并对官方客户端打补丁使其连接自建服务器。Plus 版新增 Windows/Linux 桌面客户端、自开发 Android App 与网页版，支持 Anthropic Messages、OpenAI Responses、OpenAI Chat 三种模型接口，每个 Bot 可配置主模型与备用模型；提供 doctor/init/up 等一条命令部署工具与 AI 可执行的部署手册。服务器无需显卡，模型走 API；界面、记忆、定时任务沿用原版，遥测与自动更新关闭。非官方项目，仅限非商业使用。
+把 xAI Grok Bot 的服务端以 Docker 容器形式部署到用户自己的 Linux 服务器，并对官方客户端打补丁使其连接自建服务器；在此上游基础上新增 Windows/Linux 桌面客户端、自开发 Android App 与网页版，支持 Anthropic Messages、OpenAI Responses、OpenAI Chat 三种模型接口，可为每个 Bot 指定主模型与备用模型。对话、文件与记忆存储在自建服务器上，遥测与自动更新关闭。要求服务器配置 Docker 与 Compose，模型走 API 无需显卡，仅限非商业使用，客户端版本需等待本项目适配官方新版。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Anthropic/OpenAI 三种模型接口，每个 Bot 单独指定模型与备用模型
-- 多客户端覆盖：Windows、Linux、Android App、网页版配对码登录
-- 一条命令部署运维（doctor/init/up/status/备份）与 AI 可照做的部署手册
-- 对话、文件和记忆存自建服务器，无需显卡
+- Host 与 Bot 电脑两个 Docker 容器部署，一条命令检查/启动/升级/备份
+- 三种模型接口（Anthropic Messages、OpenAI Responses、OpenAI Chat），每 Bot 可选主/备模型
+- 多端客户端：Windows/Linux 桌面、自开发 Android App、网页版，配对码登录
+- 提供 AI 可照做的部署手册与 doctor/init/up/status 部署工具
 
 ## 适用场景
 
-- 在自己服务器上运行 AI 助手，数据不经过官方云端
-- 局域网内用自选模型接多端客户端聊天和桌面操作
-- 给官方客户端打补丁接入 Anthropic/OpenAI 格式的模型接口
+- 在自己的服务器上运行 Grok Bot 并使用自选模型
+- 局域网内使用 Bot，数据不出内网
+- 在 Windows/Android/浏览器等多端连接自建 Bot 服务
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L33: Grok Bot 是 xAI 的 AI 助手应用。它的 Bot 除了聊天，还有自己的一台 Linux 电脑，能跑命令、开浏览器、处理文件，有记忆和定时任务。原版只能连官方云端。
 > L35: ProkBot 把服务端用 Docker 搬到你自己的服务器上，再给官方客户端打补丁，让它连你的服务器。**ProkBot Plus** 在此基础上增加了：
 > L38: - **更多模型接口**：Anthropic Messages、OpenAI Responses、OpenAI Chat 三种格式，可以给每个 Bot 指定主模型、思考强度和备用模型；
+> L44: > 非官方项目，与 xAI 无关，仅限非商业使用，见许可与声明。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b361357ab00c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4904563fe918` · [字段定义](../../DATASET.md)*

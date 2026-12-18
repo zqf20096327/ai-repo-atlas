@@ -2,9 +2,9 @@
 
 ⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/opensearch-project/observability-stack) · [官网](https://observability.opensearch.org/) · 组织维护
 
-**为微服务与 AI agents 提供预配置可观测性栈**
+**为微服务与 AI agent 监控提供预配置的可观测性栈**
 
-基于 OpenTelemetry、OpenSearch 与 Prometheus 组合的开源可观测性栈，组件包括 OTel Collector、Data Prepper、OpenSearch、Prometheus（Cortex 引擎）、Alertmanager 与 OpenSearch Dashboards，接收 OTLP 数据用于存储、索引、检索日志与追踪并支持指标告警。针对 AI agents 遵循 OpenTelemetry Gen-AI 语义约定，提供 OTLP gRPC/HTTP 双端点，附 OpenTelemetry 手动埋点与 Strands SDK 埋点示例、eBPF 无代码改动的追踪方式，以及多 agent 示例服务（含可选 LLM judge 评测）。部署方式覆盖 Docker Compose、交互式安装脚本、Helm 与 AWS 托管服务（CLI 安装器/CDK）。
+基于 OpenTelemetry、OpenSearch 与 Prometheus 的完整可观测性栈，通过 OTLP 接收日志、指标与追踪数据，组件包括 OTel Collector、Data Prepper、OpenSearch、Prometheus（Cortex 引擎）、Alertmanager 与 OpenSearch Dashboards，并按 OTel Gen-AI 语义约定为 AI agent 提供追踪标准化。支持 Docker Compose 一键安装、Helm 部署到 Kubernetes，以及 AWS 托管服务部署（CLI 安装器/CDK）；默认附带 multi-agent 示例服务生成样例遥测数据。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 组件化架构：OTel Collector、Data Prepper、OpenSearch、Prometheus(Cortex)、Alertmanager、Dashboards
-- 遵循 OpenTelemetry Gen-AI 语义约定的 agent 可观测性，OTLP 4317(gRPC)/4318(HTTP) 双端点
-- 四种部署路径：一键安装脚本、Docker Compose、Kubernetes Helm、AWS 托管服务(CLI/CDK)
-- eBPF（OBI）无代码改动追踪 HTTP/gRPC/数据库调用；内置 agent 示例与评测 canary
+- 按 OTel Gen-AI 语义约定标准化 AI agent 追踪数据
+- 三种部署路径：一键安装脚本、Docker Compose、Kubernetes Helm
+- 可选 eBPF（OBI）无代码侵入追踪 HTTP/gRPC/数据库调用
+- 内置 agent 示例服务与可选 LLM judge 评估 canary
 
 ## 适用场景
 
-- 集中收集与检索微服务的日志、追踪与指标并配置告警
-- 按 Gen-AI 语义约定采集 AI agent 的 traces、sessions 与应用日志
-- 无需修改代码，通过 eBPF 追踪多语言服务的跨服务调用
-- 在 AWS 托管服务上部署同构的监控栈
+- 监控微服务与 Web 应用的日志、指标与追踪
+- 为 AI agent 应用接入标准化的可观测性管道
+- 在 Kubernetes 或 AWS 托管服务上部署观测栈
+- 无需修改代码即可追踪存量服务（eBPF）
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L5: Observability Stack is an open-source stack designed for modern distributed systems. Built on OpenTelemetry, OpenSea
 > L166: Observability Stack accepts telemetry data via the OpenTelemetry Protocol (OTLP) and follows the OpenTelemetry Gen
+> L276: The agents send trace-correlated application logs and sessions. An opt-in LLM eval canary (`INCLUDE_COMPOSE_AGENT_
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a8eda16cd962` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f0efa92a3c53` · [字段定义](../../DATASET.md)*

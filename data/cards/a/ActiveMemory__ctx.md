@@ -2,9 +2,9 @@
 
 ⭐ 81 · HTML · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/ActiveMemory/ctx) · [官网](https://ctx.ist) · 组织维护
 
-**让 AI 编程助手跨会话持久化项目上下文的文件式系统**
+**为开发者跨会话持久化项目上下文的单二进制本地系统**
 
-以文件目录 .context/ 为载体的上下文持久层，供 AI 编程助手在会话之间保存、结构化并重新加载任务、决策与经验。以单个 Go 二进制分发，可下载预编译版本或从源码构建；不绑定任何模型或厂商，凡能读文件的 AI 工具均可配合使用。要求项目内存在 .git/，否则除少量白名单命令外拒绝运行。另提供面向研究、事件复盘等知识型工作的编辑管线工作流（Phase KB）。
+ctx 是一个基于文件、单二进制、本地优先的上下文管理系统，供 AI 编码助手在会话之间保存、结构化并恢复项目上下文：任务、决策与经验记录以文件状态形式存放在项目 .context/ 目录中，通过 PreToolUse hook 与 CLAUDE.md 等机制在会话启动时读取。可配合任何能读文件的 AI 工具使用，不绑定模型或厂商；要求项目目录含 .git/。安装方式为下载预编译二进制或 Go 源码编译，另提供知识库编辑工作流（kb topic）与文档站点 ctx.ist。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 任务、决策、经验跨会话持久化并可重新加载
-- 不绑定模型或厂商，兼容任何可读文件的 AI 工具
-- 单二进制分发，预编译或 Go 源码构建
-- 提供知识库工作流（ctx kb topic 编辑管线）
+- 基于文件的上下文持久化，跨会话保存任务、决策与经验
+- 单二进制、本地运行，不依赖特定模型或厂商
+- 与 Claude Code、Codex、OpenCode、Cursor、Aider 等工具的集成文档
+- 提供知识库工作流（topic 页面、来源覆盖状态机、closeout/fold 机制）
 
 ## 适用场景
 
-- 让 AI 编程助手在新会话中记得架构决策与历史教训
-- 研究项目、厂商规格分析、事件复盘的知识库沉淀
-- 在 Claude Code、Cursor、Aider 等工具间共享项目上下文
+- AI 编码会话结束后保留架构决策，下次会话不再重复解释
+- 让 AI 助手避免重复过去的错误，沿用已积累的经验
+- 对研究项目、供应商规格分析、事后复盘做知识库化管理
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: A lightweight, file-based system that enables AI coding assistants to persist,
 > L10: `ctx` works with **any AI tool** that can read files; no model or
-> L58: * **Persist**: Tasks, decisions, learnings survive session boundaries
+> L56: `ctx` treats context as infrastructure:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2ddfe2fef039` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2049c5414990` · [字段定义](../../DATASET.md)*

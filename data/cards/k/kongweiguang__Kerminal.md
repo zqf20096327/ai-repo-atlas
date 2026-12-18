@@ -1,10 +1,10 @@
 # kongweiguang/Kerminal
 
-⭐ 47 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护
+⭐ 47 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护 · 中文 README
 
-**给开发者和运维的原生终端工作台，集成 SSH/容器与 AI Agent 面板**
+**面向运维开发者的原生 Rust 终端工作台，集终端、远程运维与 AI Agent**
 
-基于 Rust + GPUI 的零 WebView 桌面终端与远程工作台：支持本地 shell、SSH、SFTP、内嵌 RDP、Telnet 与串口会话的分屏、标签分组与多窗口；提供双栏 SFTP 传输、Docker/Podman/Compose 与 tmux 远程运维、服务器监控及内置编辑器。AI 相关机制为 Agent 面板（可在终端旁启动 Codex、Claude Code、PI Agent 或自定义 CLI）与双模式 MCP 服务（headless stdio 与桌面 HTTP），使外部 AI 客户端可调用终端、SSH、SFTP、容器等运行时工具；插件系统通过纯 GPUI 视图与隔离子进程运行时扩展主机类型、UI 与 MCP 工具。Windows/Linux/macOS 提供安装包，亦可从源码构建。
+基于 Rust + GPUI 构建的桌面终端应用，支持本地 shell、SSH、SFTP、嵌入式 RDP、Telnet 与串口会话的分屏与标签管理，提供容器（Docker/Podman/Compose）、tmux、端口转发与服务器监控等远程运维面板。AI 部分包括可启动 Codex、Claude Code、PI Agent 等 CLI 的 Agent 面板，以及面向外部 AI 客户端的 stdio/HTTP 双模式 MCP 服务器，可桥接 PTY、SSH、SFTP 等运行时工具。插件系统为零 WebView 的纯 GPUI 原生实现。安装包未签名/未公证，macOS 需手动移除隔离属性。
 
 ## 筛选速览
 
@@ -16,25 +16,25 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多协议会话工作台：SSH、SFTP、内嵌 RDP（IronRDP）、Telnet、串口
-- 内置 AI Agent 面板与双模式 MCP 服务器（stdio/HTTP）
-- Docker/Podman/Compose/tmux 远程运维与双栏 SFTP
-- 零 WebView 纯 GPUI 插件系统与 Rust SDK
+- 多协议会话工作台：SSH/SFTP/嵌入式 RDP/Telnet/串口分屏与多窗口
+- stdio 与 HTTP 双模式 MCP 服务器，向外部 AI 客户端暴露运行时工具目录
+- 零 WebView 纯 GPUI 原生插件系统，含内置插件市场与 Rust SDK
+- 六区可定制工具栏、TOML 配置与 XChaCha20-Poly1305 加密凭据库
 
 ## 适用场景
 
-- 在分屏终端中管理 SSH 主机、容器与端口转发
-- 让 Claude Code/Codex 等 agent 通过 MCP 操作本地与远程运行时
-- 通过 SFTP 工作台与 ZMODEM 在端点间传输文件
-- 用 Rust 编写原生插件扩展主机类型与 MCP 工具
+- 在分屏终端中同时管理 SSH 主机、串口设备与远程桌面
+- 通过 SFTP 双面板和 ZMODEM 在本地与远程主机间传文件
+- 让 Claude Code/Codex 等 AI 客户端经 MCP 调用容器、tmux、端口转发等运维操作
+- 用 Rust SDK 开发继承主题的原生插件扩展主机类型与 MCP 工具
 
 ## 场景标签
 
- · 领域:开发者工具/终端与远程运维
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c9e9778c8cc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8c5cd25356ad` · [字段定义](../../DATASET.md)*

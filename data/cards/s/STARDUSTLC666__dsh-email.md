@@ -2,9 +2,9 @@
 
 ⭐ 63 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/STARDUSTLC666/dsh-email) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
-**DSH 邮件插件：多账号收发与 AI 起草审批**
+**DeepSeek Harness 的多邮箱邮件插件：收信、起草与定时发送**
 
-DeepSeek Harness 的邮件插件，提供 IMAP/POP3/SMTP、Google/Outlook OAuth、AgentMail 多账号接入与按域名自动识别服务器。界面默认为「信桌」3 层叠卡分拣，可切换经典三栏与列表视图；本地 SQLite 通讯录支持拼音/首字母/工号补全。AI 侧通过对话助手汇总未读、起草回复并存入草稿，发送前需经 tools/pre-execute 审批核对，助手不直接发信。通过 DSH 插件面板或命令行安装，宿主版本要求 >=0.2.2-rc.1。
+面向 DSH 用户的邮件客户端插件：接入多个邮箱账号，支持 IMAP/POP3/SMTP、Google/Outlook OAuth、腾讯企业邮预设与按域名自动识别服务器；提供三栏/叠卡视图、默认拦截外部追踪图、按收件人/摘要/时间区分同名草稿，以及本地 SQLite 拼音通讯录补全收件人。AI 部分体现为对话助手汇总未读并起草回复存入草稿，发送需人工核对确认，助手不直接发信。通过 DSH 插件面板或 `dsh plugin` 命令安装，宿主要求 >=0.2.2-rc.1；定时发送需保持 DSH 运行。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ DeepSeek Harness 的邮件插件，提供 IMAP/POP3/SMTP、Google/Outlook OAuth�
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- IMAP/POP3/SMTP、Google/Outlook OAuth、AgentMail 多账号接入
-- tools/pre-execute 发信审批闸门，AI 起草存草稿后人工核对发送
+- 多协议多账号：IMAP/POP3/SMTP、Google/Outlook OAuth、AgentMail 与腾讯企业邮预设
+- 按域名一键自动识别服务器（离线库/MX 反查/SRV/Autoconfig/ISPDB）
 - 本地 SQLite 拼音/首字母/工号通讯录补全，数据仅存本机
-- 13 套风格 × 8 套字体，默认拦截外部追踪图
+- AI 助手汇总未读与起草回复，发送前需人工核对审批
 
 ## 适用场景
 
-- 在 DSH 工作台集中收发多个邮箱账号的邮件
-- 让对话助手汇总未读邮件并起草回复草稿供人工核对
-- 需要定时发送与收件人禁止规则的邮件处理流程
+- 在 DeepSeek Harness 工作台里统一收发多个邮箱的邮件
+- 让 AI 助手汇总未读邮件并起草回复，核对后再发出
+- 国内用户用拼音快速补全收件人并管理本地联系人
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: > **在 DeepSeek Harness 中安全收发多账号邮件，核对草稿后再立即或定时发送。**
-> L79: 3. **AI 协同起草**：点顶栏「信使」一键查新信，或在对话中让助手汇总未读与起草回复存入「草稿」（绝不越权直接发信）。
-> L89: - 需自备邮箱授权码、OAuth 客户端（Gmail 需自建 Desktop app）或 AgentMail API Key；如需代理可配账号 `proxy` 或 `HTTPS_PROXY`（见 使用说明）。
+> L7: 在 DeepSeek Harness 中接入多个邮箱，搜索往来邮件，用拼音查找联系人。几封草稿主题相同时，可按收件人、正文摘要和修改时间找回要发的那一封。支持 IMAP、POP3 和 SMTP。Outlook 默认用 SMTP 发信
+> L80: 3. **AI 协同起草**：点顶栏「信使」一键查新信，或在对话中让助手汇总未读与起草回复存入「草稿」（绝不越权直接发信）。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `90e6721c3bf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `967f9f1d634c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lmxhappy/step-by-step-learning-ai) · 个人维护 · 中文 README
 
-**推荐/广告/搜索工业论文的中文笔记库（300+ 篇，16 主题）**
+**给推荐/广告/搜索工程师读工业界论文的笔记库（300+篇）**
 
-工业推荐系统、广告与搜索方向的论文深读笔记仓库，覆盖 300+ 篇论文、16 个主题（行为序列建模、生成式推荐、语义 ID、深度检索等），自 2024 年 10 月起持续更新。每篇笔记围绕三点：方法实际做什么、线上 A/B 带来什么收益、论文论断强于证据之处。每篇先以中文发布于微信公众号「稳扎稳打学AI」，并附英文完整版（.full.en.md）。明确声明是阅读仓库而非代码复现仓库。
+收录 300+ 篇工业推荐系统、广告与搜索领域的论文深度笔记，覆盖 16 个主题（行为序列建模、生成式推荐、Semantic IDs、深度召回等），持续更新。每篇笔记围绕生产系统回答三个问题：方法做了什么、线上 A/B 带来多少收益、论文的声明哪些超出证据支撑。笔记为微信公众号「稳扎稳打学AI」的中文内容并附完整英文版，明确声明是阅读仓库而非代码复现仓库，无任何可运行代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 300+ 篇论文笔记，16 个主题，按 recsys 分层组织
-- 每篇标注线上 A/B 指标与基线（如 CTR +6.02%）
-- 中英双语，中文版配套完整英文版
-- 笔记批判性标注论文未说明之处（缺失消融、仅离线结果等）
+- 300+ 篇论文深度笔记，16 个主题，按 recsys 分层组织
+- 每篇笔记标注线上收益数字（CTR、收入、eCPM 等）及基线
+- 中英双语：中文原文（微信订阅号）+ 英文完整版 .full.en.md
+- 明确不做代码复现，仅提供阅读与批判性笔记
 
 ## 适用场景
 
-- 推荐系统工程师选型前了解某篇工业论文的真实线上收益
-- 按主题系统学习搜广推的行为序列、语义 ID、深度检索等技术
-- 中文读者对照英文版双语阅读论文解读
+- 推荐系统工程师按主题查阅工业界论文的关键结论与线上收益
+- 在制定技术路线前判断某方法是否值得跟进
+- 用英文版对照阅读中文笔记
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L12: **300+ deep-dive notes on industrial recommendation, ads and search papers — 16 topics, updated continuously since 
 > L24: - **Notes, not code.** This is a reading repo, not a reproduction repo. The value is in the judgement calls, not in
-> L54: Behavior sequence modeling 54 · Generative recommendation 45 · LLM4Rec 42 · Deep retrieval 36 · Item-to-item 68 · M
+> L88: This is a notes repo, not a code or reproduction repo.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `468554bead15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b7248d3b6154` · [字段定义](../../DATASET.md)*

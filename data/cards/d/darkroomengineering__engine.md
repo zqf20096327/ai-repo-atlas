@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
 
-**为 Claude Code/Codex 等编码代理安装团队标准与工作流配置**
+**为 Claude Code/Codex/Antigravity 安装统一工程规范与工作流配置**
 
-Engine 是 Darkroom Engineering 团队的编码代理配置包：通过安装器向 Claude Code、Codex CLI 与 Google Antigravity 写入用户级配置，注入 skills、agents、hooks 与设置，同时保留个人配置。提供 /fix、/build、/dr-review、/proof-of-work、/land、/handoff 等工作流，按文件跨度与安全敏感度将任务分派给后台子代理，支持会话交接、进度回写 GitHub issue、/harvest 将会话沉淀为技能、/rollback 回滚安装。支持 npx、curl 脚本与 PowerShell 三种安装方式。
+Engine 是一个配置安装器：为 Claude Code、Codex CLI 和 Google Antigravity 部署共享的工程标准、任务工作流（skill）、hooks 与安全检查。安装器保留用户已有个人配置，默认安装通用的 stack 无关 Core 层，Darkroom 工作栈用户可用 --darkroom 启用 studio 层。工作流覆盖探索、修复、构建、评审、验证、合并、交接等环节，大任务会拆分给后台 focused agents。支持 npx/curl/PowerShell/git clone 安装、状态检查与回滚。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Engine 是 Darkroom Engineering 团队的编码代理配置包：通过安装器
 
 ## 能力要点
 
-- 一个安装器为 Claude Code、Codex、Antigravity 三种代理注入团队配置并保留个人设置
-- 技能化工作流：/fix、/build、/dr-review、/proof-of-work、/land、/handoff 等
-- 大任务自动拆分给后台子代理（explore/implement/test/review/security）
-- 会话沉淀机制：/harvest 生成技能、/share-learning 共享团队知识、/retro 周回顾
+- 为 Claude Code、Codex CLI、Google Antigravity 三种工具统一安装配置
+- 带证明门（proof gates）：发布前需通过真实构建与测试
+- 大任务自动拆分给 explore/implement/test/review/security 等后台 agents
+- 提供 /handoff 会话状态保存与恢复、/rollback 卸载回滚
 
 ## 适用场景
 
-- 团队统一编码代理的调试、评审与交付标准
-- 让 'ship it' 在发布前强制跑真实构建与测试
-- 跨会话保存与恢复任务状态并同步到 GitHub issue
+- 团队想让 Claude Code 会话遵循统一的工作流与检查清单
+- 需要让 AI 代码修改先复现问题、命名原因再修复
+- 跨机器保持相同的工程规范与"完成"标准
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Engine 是 Darkroom Engineering 团队的编码代理配置包：通过安装器
 
 ## 证据(README 行号)
 
-> L3: Engine gives Claude Code, Codex, and Google Antigravity the Darkroom engineering team's
-> L4: standards, task workflows, safety checks, and proof gates. One installer applies the team setup
-> L19: Install and authenticate the products you use. Engine configures
+> L3: Engine gives Claude Code, Codex, and Google Antigravity shared engineering
+> L4: standards, task workflows, safety checks, and proof gates. One installer applies the setup
+> L23: Install and authenticate the products you use. Engine configures
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `5a69bce93ac8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c9874a870a40` · [字段定义](../../DATASET.md)*

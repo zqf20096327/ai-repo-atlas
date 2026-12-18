@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xRiskLab/xBooster) · 组织维护
 
-**信用评分场景的评分卡构建库，将梯度提升树转为可解释评分**
+**面向信贷风控开发者的评分卡构建库**
 
-面向信用评分任务的 Python 库，将 XGBoost、LightGBM、CatBoost 训练的分类模型转换为对数（点数）评分系统，并提供可解释性工具套件：拆分节点的 WOE/IV 统计、树可视化、全局与局部特征重要性、SHAP 打分。支持将评分卡生成为 SQL 查询用于部署，支持冻结基础树追加新树的微调流程，以及将复杂树规则简化为区间规则的 interval scorecard。CatBoost 支持标注为实验性，功能受限（无 SQL 生成、无局部重要性等）。
+基于梯度提升树（XGBoost、LightGBM、CatBoost）的信贷评分卡框架，将分类模型转换为对数（点数）评分体系。提供 WOE、IV 等树统计、全局与局部特征重要性、SHAP 评分、树可视化，并支持将评分卡部署为 SQL 查询。以 pip 包形式分发，支持 Python 3.10–3.14；CatBoost 支持为实验性，无 SQL 生成与部分可视化功能。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 将分类模型转换为对数（点数）评分系统
-- WOE/IV 拆分统计、树可视化、全局与局部特征重要性
-- SHAP 打分：原生提取，无需外部 shap 包
-- 评分卡可生成为 SQL 查询用于部署
+- 将 XGBoost/LightGBM/CatBoost 分类模型转换为评分卡
+- 提供 WOE/IV 统计与全局、局部特征重要性
+- SHAP 评分使用各库原生接口，无需外部 shap 包
+- 可生成 SQL 格式的评分卡部署查询
 
 ## 适用场景
 
-- 为信用风险模型构建可解释的评分卡
-- 在 max_depth>1 的提升树模型上做 SHAP 打分解释
-- 将评分卡以 SQL 形式部署到数据仓库
-- 对新数据做增量微调并重建评分卡
+- 构建符合信贷评分行业惯例的评分卡模型
+- 解释梯度提升模型在信贷审批中的特征贡献
+- 将训练好的评分卡以 SQL 形式部署到生产库
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: A scorecard framework for credit scoring tasks with gradient-boosted decision trees (XGBoost, LightGBM, and CatBoos
-> L16: xbooster allows to convert a classification model into a logarithmic (point) scoring system.
+> L13: A scorecard framework for credit scoring tasks with gradient-boosted decision trees (XGBoost, LightGBM, and CatBoos
+> L14: xbooster allows to convert a classification model into a logarithmic (point) scoring system.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4dec0c52e99e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5a9f213e1ac8` · [字段定义](../../DATASET.md)*

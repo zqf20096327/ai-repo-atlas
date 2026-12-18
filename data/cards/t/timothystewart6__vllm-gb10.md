@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/timothystewart6/vllm-gb10) · 个人维护
 
-**面向 NVIDIA DGX Spark (GB10) 的 vLLM Docker 镜像构建与验证仓库**
+**为 NVIDIA DGX Spark (GB10) 提供经真机验证的 vLLM Docker 镜像**
 
-为 NVIDIA DGX Spark（GB10 / sm_121a，linux/arm64）打包上游 vLLM 的 Docker 镜像项目：采用 upstream-first 策略，不维护 Spark 分支，构建输入（CUDA 基础镜像、PyTorch、NCCL、FlashInfer、vLLM 等）全部按 commit SHA/digest/精确版本锁定于 versions.env。每个版本发布前在真实 DGX Spark 上跑模型验证（4 个模型覆盖 MoE、Mamba、多模态、NVFP4、FP8 KV cache、投机解码等），验证失败阻断发布，结果随 GitHub Release 公布。镜像不兼容 x86 或其他 GPU 架构。
+面向 NVIDIA DGX Spark（GB10 / sm_121a）的 vLLM Docker 镜像发行版，采用 upstream-first 策略，紧跟 vLLM 及其依赖栈而不维护独立分支。构建输入以 commit SHA、digest 或精确版本锁定（CUDA 基础镜像、PyTorch、NCCL、FlashInfer、vLLM），每次发布前在 DGX Spark 上对模型目录执行真实请求验证并发布基准数据。仅支持 linux/arm64，不在 x86 或其他 GPU 架构上运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 所有构建输入按 SHA/digest/精确版本锁定，发布页记录完整组件表
-- 每次发布前在真实 DGX Spark 上执行模型验证目录与基准测试，失败阻断发布
-- 验证矩阵覆盖 dense/MoE/Mamba/多模态/推理/工具调用/NVFP4/FP8 KV cache/投机解码
-- 发布四类镜像标签，其中 latest 仅在模型验证通过后晋升
+- 每次发布前在 DGX Spark 真机上对模型目录执行功能验证与基准测试
+- 构建输入按 commit SHA/digest/精确版本锁定，发布页记录完整组件栈
+- 验证矩阵覆盖 dense、MoE、Mamba、多模态、推理、工具调用、NVFP4、FP8 KV cache、投机解码
+- 提供不可变版本标签与 latest 标签的验证晋升机制
 
 ## 适用场景
 
-- 在 DGX Spark 上运行经验证的 vLLM 推理服务
-- 获取带完整组件版本与基准数据的可复现推理镜像
-- 参考双 GB10 节点 TP2 部署 DeepSeek 模型的示例方案
+- 在 DGX Spark 上以 Docker 方式部署 vLLM 推理服务
+- 需要可复现构建输入与发布验证数据的推理环境
+- 搭建两节点 Ray 集群推理部署
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L10: Production-ready, bleeding-edge, upstream-first vLLM
+> L11: Docker image for the **NVIDIA DGX Spark (GB10 / sm_121a)**, verified against
 > L14: The project takes an upstream-first approach, tracking vLLM and its dependency
 > L29: > The image targets `linux/arm64` with `TORCH_CUDA_ARCH_LIST=12.1a`. It will not
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ac7bd2eea957` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8049a9c49731` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 组织维护
 
-**1C 自动化测试开发者的 VS Code 扩展：编写、运行与维护测试**
+**在 VS Code 中编写、运行和维护 1С 测试的测试工作台扩展**
 
-面向 1C:Enterprise 自动化测试的 VS Code 扩展：帮助编写 СППР 与 Vanessa Automation 测试场景，提供步骤/参数/变量补全、按语义搜索步骤、嵌套调用导航、测试管理器、编译与执行、Form Explorer 从表单录制步骤，并通过 MCP 会话控制运行中的 Vanessa。读写测试只需 VS Code 1.106+；编译 СППР 与执行测试需 Windows、1C 平台及 Vanessa Automation；macOS/Linux 的本地 1C 操作暂为非支持场景。含 MCP 接入的 AI 功能区。
+面向 1С 自动化测试人员的 VS Code 扩展：帮助编写 СППР 与 Vanessa Automation 测试场景，提供步骤与参数的 IntelliSense 补全、步骤库检索（本地语义搜索，无 AI 服务）、F12 跳转、YAML/feature 源码编辑、编译与执行管理、测试管理器、信息库配置与错误诊断。通过 MCP 会话控制运行中的 Vanessa，并提供 MCP 接入供 AI 代理（Codex、Claude Code 等）执行测试创建、失败排查与修复。编译与执行测试需 Windows 及 1С 平台；macOS/Linux 本地 1С 操作尚非受支持场景。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 步骤/参数/变量 IntelliSense 与本地语义搜索（无 AI 服务）
-- 通过 MCP 控制运行中的 Vanessa 会话，查看执行结果
-- Form Explorer 从活动 1C 表单生成步骤参数
-- 连接 MCP 客户端（Codex/Claude Code）执行测试排查与修复
+- 步骤/参数/变量的 IntelliSense 与本地步骤库搜索（无 AI 服务）
+- 通过 MCP 连接并管理运行中的 Vanessa 会话
+- MCP 接入支持 AI 代理创建、运行、修复测试
+- 测试管理器、信息库配置与错误诊断一体化的工作空间
 
 ## 适用场景
 
-- 在 VS Code 中编写与维护 1C 的 СППР/Vanessa 自动化测试
-- 从应用表单录制操作生成测试步骤
-- 接入 MCP 客户端排查失败的测试并生成修复
+- 在 VS Code 中编写和维护 СППР/Vanessa 自动化测试
+- 为已有 СППР 测试项目接入编辑与编译工作流
+- 让 AI 代理通过 MCP 排查测试失败并修改测试
 
 ## 场景标签
 
- · 领域:软件开发工具/测试自动化
+ · 领域:开发工具/自动化测试
 
 ## 证据(README 行号)
 
 > L13: KOT помогает писать сценарии СППР и Vanessa Automation: подсказывает шаги и параметры, открывает вложенные вызовы, 
-> L38: |Использовать ИИ агентов|Подключение MCP, расследование падений, создание, запуск и исправление тестов и конфигурац
-> L130: |Использовать ИИ|Codex, Claude Code или другой локальный MCP-клиент; мастер **Подключить ИИ** готовит подключение 
+> L89: Исходник СППР проходит компиляцию. Самостоятельная feature Vanessa запускается без этого этапа. Дальше Vanessa упра
+> L129: |Использовать ИИ|Codex, Claude Code или другой локальный MCP-клиент; мастер **Подключить ИИ** готовит подключение 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `16769c8c44cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ad16382d909c` · [字段定义](../../DATASET.md)*

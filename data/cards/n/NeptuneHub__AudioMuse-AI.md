@@ -2,9 +2,9 @@
 
 ⭐ 3,123 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI) · [官网](https://neptunehub.github.io/AudioMuse-AI/) · 个人维护
 
-**自托管音乐库声学分析工具：为媒体服务器生成智能播放列表**
+**自托管音乐库声音分析与智能播放列表生成工具**
 
-开源自托管工具，通过声学分析（sonic analysis）在不依赖元数据或外部 API 的情况下分析本地音乐库，提供聚类、即时播放列表、音乐地图、声纹、录音搜索、歌词/文本搜索等功能，并将结果导出到 Navidrome、Jellyfin、LMS、Lyrion、Emby、Plex 等媒体服务器。部署方式包括 Docker Compose、Podman、Kubernetes（Helm Chart）及 macOS/Windows/Linux 原生安装包。最低硬件要求 4 核支持 AVX2 的 CPU、8 GB 内存与 NVMe SSD。歌词搜索支持 72 种语言。
+面向自托管媒体服务器用户的音乐库分析工具：通过声音分析（librosa、CLAP）对本地曲库做聚类、声纹指纹、歌曲路径与相似歌曲发现，生成播放列表并导出到 Navidrome、Jellyfin、LMS、Lyrion、Emby、Plex 等服务器；支持文本/歌词/录音片段搜索，不依赖元数据或外部 API。可经 Docker Compose、Kubernetes 或原生包部署，需 PostgreSQL v15，最低要求 4 核 AVX2 CPU、8 GB 内存与 NVMe SSD。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对多台媒体服务器单部署接入并自动去重分析
-- 20 秒录音搜索库内歌曲、按主题/含义检索歌词
-- 支持 Docker、Kubernetes Helm 及三大平台原生安装包
-- 浏览器 Setup Wizard 配置并持久化到 PostgreSQL
+- 声音聚类与 Sonic Fingerprint 播放列表生成，仅分析本地曲库
+- 支持同时连接多个媒体服务器并做重复歌曲检测
+- 72 种语言的歌词语义搜索与 20 秒录音识曲
+- 提供 Docker、Helm Chart 与 macOS/Linux/Windows 原生安装包
 
 ## 适用场景
 
-- 为自托管音乐服务器自动生成风格与节奏感知的播放列表
-- 在本地视觉化探索音乐库的声学聚类关系
-- 通过录音片段快速找出正在播放的歌曲
+- 为 Navidrome/Jellyfin 曲库自动生成聚类与心情播放列表
+- 不联网、不依赖外部 API 的本地音乐发现
+- 在家庭服务器（含树莓派）上部署音乐分析服务
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L29: AudioMuse-AI is an opensource and self-hosted tool that uses sonic analysis to rediscover forgotten songs in your m
 > L38: * **Instant Playlists**: Simply tell the AI what you want to hear-like "high-tempo, low-energy music" and it will i
-> L31: You can run it locally with Docker Compose or Podman, deploy it at scale in a Kubernetes cluster (**AMD64** and **A
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5ff3f7299c41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f9f7b4ec6175` · [字段定义](../../DATASET.md)*

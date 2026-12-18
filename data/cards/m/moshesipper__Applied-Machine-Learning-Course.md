@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · 推送 2026-12-14 · [GitHub](https://github.com/moshesipper/Applied-Machine-Learning-Course) · 个人维护
 
-**机器学习应用课程大纲与配套文章/笔记本资源清单**
+**面向学习者的机器学习应用课程资源清单**
 
-Moshe Sipper 整理的应用机器学习课程页面，按授课顺序组织主题：从数学、Python、Scikit-learn 入门，到决策树、集成与提升方法、SVM、聚类、降维、进化算法、神经网络与深度学习，最后覆盖大语言模型。每个主题下列出作者本人的 Colab 笔记本、Medium 文章及外部教程链接；前置课程要求为算法设计、代数、微积分与概率统计，内容以链接聚合形式提供，不含安装或运行说明。
+由 Moshe Sipper 维护的应用型机器学习课程页面，按教学顺序组织主题：从数学、Python 基础，经 scikit-learn、各类 ML 模型（决策树、随机森林、SVM、XGBoost、聚类等）、概率与统计，到神经网络、深度学习、进化算法与大型语言模型。每个主题下列出外部文章、视频、Colab 笔记本与 Medium 文章链接，先修课程为算法设计、代数、微积分与概率统计。仓库本身不含可安装软件。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Moshe Sipper 整理的应用机器学习课程页面，按授课顺序组织主�
 
 ## 能力要点
 
-- 按授课顺序组织的完整课程大纲，覆盖经典 ML、深度学习与进化算法
-- 每个主题附作者自建的 Colab 笔记本与 Medium 文章
-- 包含大语言模型专题（Transformer、嵌入、从零实现 GPT）
-- 列出前置课程要求与补充资源（速查表、数据集、软件）
+- 覆盖 ML、深度学习、进化算法与 LLM 的完整课程大纲
+- 按授课顺序组织的主题化资源清单（文章/视频/笔记本）
+- 含作者本人的 Colab 笔记本与 Medium 文章
 
 ## 适用场景
 
-- 系统自学应用机器学习的经典算法与实践要点
-- 为 ML 课程教学查找现成的笔记本与讲解文章
-- 补充学习进化算法与遗传编程专题材料
+- 自学机器学习应用课程，按主题查找学习资料
+- 补充深度学习与遗传算法的学习资源
+- 作为教学参考组织 ML 课程阅读清单
 
 ## 场景标签
 
@@ -38,7 +37,8 @@ Moshe Sipper 整理的应用机器学习课程页面，按授课顺序组织主�
 ## 证据(README 行号)
 
 > L3: **This course covers the applied side of algorithmics in machine learning, with some deep learning and evolutionary 
-> L15: ❖ Math ❖ Python ❖ Artificial Intelligence ❖ Date Science ❖ Machine Learning Intro ❖ Scikit-learn ❖ ML Models ❖ Deci
+> L15: **Syllabus**
+> L17: ❖ Math ❖ Python ❖ Artificial Intelligence ❖ Date Science ❖ Machine Learning Intro ❖ Scikit-learn ❖ ML Models ❖ Deci
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0a70564fc06e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `40a9f0cabadc` · [字段定义](../../DATASET.md)*

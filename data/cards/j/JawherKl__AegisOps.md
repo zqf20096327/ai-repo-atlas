@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JawherKl/AegisOps) · 个人维护
 
-**研究 LLM 辅助 DevOps 自动化的可复现实验平台**
+**面向科研人员的可复现 LLM+DevOps 自动化实验平台**
 
-作为博士论文的 artifact companion 开源，围绕 Aegis-CI、Aegis-Observe、Aegis-Heal 三个研究方向，提供标准化的故障注入（Chaos Mesh 三层分类与 ground-truth 标签）、Prometheus/Loki/Tempo/Grafana 全栈可观测性、可插拔 LLM 后端（本地 Ollama 推理）以及确定性事件 ID 与 schema 版本化数据集。当前处于 Phase 1 仪表化阶段：一键拉起 Kind 测试床、部署带 OpenTelemetry 的目标应用、统一遥测流采集 CLI 与故障注入已可用，基线 RCA agent 与评测框架处于规划中。
+AegisOps 是一个开源可复现研究测试床，供研究者安全地评估 LLM 与传统 ML 在 DevOps 自动化中的诊断与修复能力。当前完成第一阶段（Instrumentation）：make up 一键拉起 Kind 集群与 Prometheus/Loki/Tempo/Grafana 观测栈，部署 Online Boutique 目标应用并经 OTEL 采集遥测，提供 TelemetryEvent 统一 schema 与 aegisops-collect CLI，以及基于 Chaos Mesh 的三级故障注入与 ground-truth JSON 记录；基线 RCA agent 与评测框架尚在路线图中。为 PhD 论文配套 artifact，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Chaos Mesh 标准化故障注入并生成带 ground-truth 标签的 JSON 记录
-- Prometheus/Loki/Tempo/Grafana 全栈可观测性，provisioning-first
-- 可插拔 LLM 后端：Ollama 本地推理加前沿模型基线抽象接口
-- make up 一键拉起三节点 Kind 测试床
+- make up 一键拉起 Kind 集群与完整可观测性栈（Prometheus/Loki/Tempo/Grafana）
+- Chaos Mesh 三级故障注入分类与带 ground-truth 标签的 JSON 记录
+- TelemetryEvent 统一遥测 schema 与 aegisops-collect CLI
+- 可插拔 LLM 后端：Ollama 本地推理加抽象接口供前沿模型基线
 
 ## 适用场景
 
-- 为 LLM 根因分析研究注入带标签的故障并评分
-- 在受控环境中复现 DevOps agent 的诊断与修复实验
-- 构建 CI 失败修复与自愈 Kubernetes 的基准测试
+- 为 AIOps 论文构建可复现的故障诊断基准实验
+- 在受控 Kubernetes 环境中注入故障并评估 RCA agent 准确率
+- 对比本地 Ollama 与前沿模型在根因分析任务上的表现
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: AegisOps is an **open, reproducible research testbed** for investigating how Large Language Models (LLMs) and class
-> L17: - **Standardized failure injection** — Chaos Mesh with a three-tier taxonomy and ground-truth labels
 > L30: > **Research context.** This repository is the artifact companion to a PhD thesis on AI-augmented DevOps automation
+> L149: |5. Baseline RCA agent|🔄 Next|Ollama-backed agentic loop over `TelemetryEvent` stream|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b2f0117094b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f87f232741a2` · [字段定义](../../DATASET.md)*

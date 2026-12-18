@@ -4,7 +4,7 @@
 
 **Linux 自托管的个人健康记录管理助手，本地 LLM 生成健康洞察**
 
-自托管于 Linux 的个人健康服务器：以 FHIR R4 格式记录基本信息，支持上传、加密、压缩健康文件，按 AI 元数据索引 DICOM/XML 文件；内置 Darnabot，通过本地 Ollama 运行 gemma3:4b 对结构化与非结构化 RAG 存储的病历进行问答，并基于 USPTF 生成健康筛查建议。附带体重/血压/血糖追踪、IBS、免疫护照等可选模块，支持 QR 码/邮件/链接按需分享加密数据。项目处于早期 beta，声明安全性与用户自身计算机相当，不能替代医生。
+运行在个人 Linux 计算机上的 Flask Web 应用（端口 3001），用于存储、索引个人医疗记录（FHIR R4 格式），支持上传 DICOM/XML 文件并加密压缩。通过本地运行的 Ollama + gemma3:4b 提供 Darnabot 问答（基于 RAG）、基于 USPTF 的健康筛查建议、症状记录等。可选模块涵盖健康指标追踪、IBS 管理、免疫护照、远程访问与加密分享。README 明确声明处于 beta 早期、非医生替代品，仅限 Linux/Debian/Ubuntu 环境部署。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 病历以 FHIR R4 格式存储，AI 元数据索引 DICOM/XML 文件
-- 本地 Ollama + gemma3:4b 驱动的 Darnabot 病历 RAG 问答
-- 基于 USPTF 的健康筛查建议与症状日志（可导出 PDF 分享）
-- 加密文件分享门户，支持 QR 码/邮件/链接按需共享
+- 以 FHIR R4 格式存储用药清单与病史
+- Darnabot 基于结构化与非结构化 RAG 回答本地健康记录相关问题
+- 文件上传后由 AI 元数据索引，支持 DICOM/XML 查看与加密压缩分享
+- 可选模块：体重/血压/血糖追踪、FODMAP 引擎、Tailscale 远程访问
 
 ## 适用场景
 
-- 在家自托管聚合分散于 EHR、健身应用、可穿戴设备的健康数据
-- 就诊新医生时按需分享加密健康档案
-- 本地 AI 问答自己的病历并获取年龄对应的筛查建议
-- 隐私敏感人群在本地管理健康数据不上传云端
+- 在个人电脑上集中管理多年分散在各医疗机构的健康记录
+- 就医时通过 QR 码/邮件/链接按需分享加密健康数据
+- 离线环境下向本地 AI 助手提问自己的病史信息
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`AI 助手` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L60:  1. ask questions of your medical records that is stored as structured and unstructured RAG
-> L104: Darnahi is a self hosted app that allows you to securely self manage your medical records and can provide personal
-> L111: - It analyzes your health information using natural language processing and AI.
+> L14: Imagine having your health records from 5 years ago at your fingertips! 🗂️ Darnahi is powered by AI, allowing you t
+> L60: New and improved Darnabot, Darnahi's AI engine
+> L106: Darnahi is a self hosted app that allows you to securely self manage your medical records and can provide personal
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `58e6cba6ede9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `af4526dfc456` · [字段定义](../../DATASET.md)*

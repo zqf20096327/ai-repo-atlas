@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/msoedov/vector_lake) · 个人维护
 
-**面向 LLM Agent 与 RAG 的 S3 向量数据库**
+**基于 S3 的向量数据库库，服务 LLM Agent 与 RAG**
 
-VectorLake 是一个以低维护、低成本为设计取向的向量数据库，将任意规模的向量数据以 S3 文件形式分布式存储，支持磁盘、网络卷与 S3 持久化。使用 HNSW 算法在各数据分片上做最近邻检索，支持自定义数据分区策略，并声明对 LLM Agent 原生支持，也可作为实验数据的特征存储。提供 LangChain 检索集成示例，pip 安装，MIT 许可，局限一节标注 TBD。
+VectorLake 是以 S3 为存储后端的向量数据库 Python 包，提供高维向量的存储与近似最近邻查询：默认以随机超平面 LSH 将向量路由到分片，查询时多探针探测分片并在分片内做精确余弦相似度检索，大分片可用 use_hnsw=True 切换 HNSW。支持磁盘、网络卷与 S3 持久化、自定义数据分区策略、元数据过滤与按条件删除更新，面向需要在 S3 上低成本存储和检索嵌入数据的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ VectorLake 是一个以低维护、低成本为设计取向的向量数据库，
 
 ## 能力要点
 
-- 向量数据以 S3 文件分布式存储，支持磁盘/网络卷/S3 持久化
-- 基于 HNSW 的最近邻检索
-- 自定义数据分区策略
-- 声明对 LLM Agent 原生支持，并可作为实验特征存储
+- random-hyperplane LSH 分片路由 + multi-probe 查询，可选 HNSW 近似检索
+- 数据可持久化到磁盘、网络卷与 S3
+- 自定义分区策略与元数据过滤（精确匹配与 lambda 表达式）
+- 提供 LangChain Retrieval 与 Agno Knowledge 集成
 
 ## 适用场景
 
-- 为 RAG 应用存储与检索 embedding
-- 在 S3 上以低运维方式搭建向量检索
-- 为 LLM Agent 提供向量存储后端
-- 作为机器学习实验数据的特征存储
+- 在 S3 上存储与检索机器学习项目的嵌入向量
+- 为 LLM Agent 搭建向量检索后端
+- 配合 LangChain 做文档检索（RAG）
+- 为实验数据提供 feature store
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: VectorLake is a robust, vector database designed for low maintenance, cost, efficient storage and ANN querying of an
-> L28: - Native support of LLM Agents.
-> L69: ## Langchain Retrieval
+> L108: VectorLake routes vectors to shards with random-hyperplane LSH, so similar vectors land in the same shard. A query
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5ac97743e912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bda484bcbec6` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,45 @@
 
 ⭐ 54 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AR6420/Hail_Hydra) · [官网](https://www.npmjs.com/package/hail-hydra-cc) · 个人维护
 
-**为 AI 编码 CLI 提供多头投机执行的 10 智能体工具包**
+**为 Claude Code 等 AI 编码 CLI 提供 10 个分级 agent 的推测执行框架**
 
-面向 Claude Code、Gemini CLI、Codex CLI 与 GitHub Copilot CLI 的多智能体工具包：由一个规范源为各宿主生成原生载荷，给编码 CLI 配置 10 个分工智能体（7 个低价层、3 个中价层），主模型作为编排者负责规划与验证，子任务并行分发到低价层模型执行。机制包括任务级投机执行、哨兵验证扫描、持久化代码库依赖图与基于 CLI 会话日志的真实用量统计。通过 npm 一条命令安装。
+Hail Hydra 是面向 Claude Code、Gemini CLI、Codex CLI 和 GitHub Copilot CLI 的多 agent 工具包，通过一条规范源为各宿主 CLI 生成原生命令载荷。机制上将任务分派给绑定低成本模型的 10 个专职 agent（heads），主模型负责规划、决策与验证，借鉴推测解码的思路在任务级做草稿-验证流程；附带代码库依赖图、基于 CLI 会话日志的真实 token 统计、跨会话持久记忆与 Sentinel 验证扫描。通过 npm 安装。README 中的速度与成本数据为项目自述。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 个智能体按低价/中价两层分工，任务路由到低成本模型
-- 哨兵验证：快扫升级深查，主模型对结果复核
-- 代码库持久依赖图支持爆炸半径查询
-- /hydra:stats 读取 CLI 会话日志报告实际开销与节省
+- 10 个分级 agent（cheap/mid 两档模型）与编排器主模型配合
+- Sentinel 验证：快扫后按需升级深度检查
+- /hydra:stats 读取宿主 CLI 会话日志报告实际花费
+- 一套源码生成 4 种 CLI 的原生命令形式（/hydra:*、$hydra-*、/hail-hydra）
 
 ## 适用场景
 
-- 在大规模代码库探索中把文件搜索交给低价层智能体
-- 多文件并行修改时按低价/中价层分发子任务
-- 新项目构建前做环境与依赖兼容性预检
-- 统计编码会话的真实 token 花费与节省
+- 让低成本模型承担代码库探索、测试、文档等子任务
+- 多文件并行修改时并行分派多个 agent
+- 新项目开工前用 preflight 检查环境与依赖兼容性
+- 统计编码会话的真实 token 用量与节省
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: **Hail Hydra is a free multi-agent toolkit for Claude Code, Gemini CLI, Codex CLI and GitHub Copilot CLI.** It give
-> L23: - **Ten heads, two tiers.** Seven cheap-tier heads (Haiku, Flash-Lite, GPT-6 Luna) for search, tests, docs, git and
+> L29: One canonical source generates a native payload for each host. Use `/hydra:*` on Claude Code and Gemini CLI, `$hydr
+> L32: npx hail-hydra-cc@latest
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2a9e8871621a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0e5fa9d79a7b` · [字段定义](../../DATASET.md)*

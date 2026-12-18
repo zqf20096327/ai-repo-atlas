@@ -1,10 +1,10 @@
 # THUSI-Lab/Awesome-LFMs-Play-Games
 
-⭐ 64 · Python · 推送 2026-12-08 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护
+⭐ 64 · Python · 推送 2026-12-08 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护 · 中文 README
 
-**游戏领域基础模型综述：研究者的论文资源清单**
+**面向研究者的虚拟世界基础模型游戏智能体综述论文集**
 
-伴随 TMLR 2026 论文《Towards Generalist Game Agents》发布的研究资源聚合仓库，收录 210 条去重资源、257 条类别记录，并持续追加更新（截至 2026 年 10 月新增 32 条）。内容按四个支柱组织：Dataset（可学习经验）、Model（策略与世界模型）、Harness（规划/记忆/控制/适应）、Benchmark（评估协议），每个条目附日期、标题、发表渠道、关键词与论文/项目/代码链接。仓库主体收录 2025 年以来的工作，并注明资源日期精度与发布状态。面向从事游戏智能体与世界模型研究的读者。
+随 TMLR 2026 综述《Towards Generalist Game Agents》发布的中英文机构联合维护的论文阅读清单，收录 210 个去重资源，按 Dataset、Model、Harness、Benchmark 四大支柱组织，覆盖交互、规划、记忆、控制、适应与迁移等主题，以 2025 年以后工作为主并记录 2026 年 10 月新增条目及其日期与发布状态。配套项目页面与视频概览，提供分类导航、路线图与引用格式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 210 条去重资源按 Dataset/Model/Harness/Benchmark 四支柱组织
-- 收录 2025-2026 年游戏智能体与世界模型论文条目及链接
-- 持续更新的十月增补目录，记录日期与发布状态
-- 提供项目主页与视频概览
+- 210 个去重资源、257 条分类记录，四支柱（Dataset/Model/Harness/Benchmark）组织
+- 按四阶段梳理游戏 AI 演进：符号系统→强化学习→基础模型→开放智能
+- 记录条目日期精度、来源与发布状态（含权重待发布条目）
+- 配套 arXiv 论文、项目页面与视频概览
 
 ## 适用场景
 
-- 调研游戏智能体（game agent）方向的最新论文
-- 查找世界模型与 VLA 相关的代码和模型发布
-- 为综述写作或开题收集基准与数据集线索
+- 调研游戏智能体与世界模型的最新论文
+- 按研究支柱查找数据集、评测基准与训练框架相关工作
+- 综述写作或开题时定位 2025 年以来该领域文献
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5:  [TMLR 2026] Towards Generalist Game Agents
-> L13:  210 unique resources
 > L34: How does one player become more capable across a wider range of games? This survey follows the experience it learns
+> L59: **210 unique resources · 257 category records · 32 additions since the April 2026 cutoff**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `194432b3eac1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `00897e7c36d7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
 
-**ComfyUI 时间线视频编辑器：管理场景并迭代生成**
+**ComfyUI 的时间线视频编辑器：按场景组织长视频生成**
 
-以 ComfyUI 自定义节点形式提供的时间线视频编辑工作室：用户在项目/场景/轨道结构中排列视频片段、声音、分段提示词、关键帧与角色/场景/声音参考，选中时间线区间后调用自身接入的 ComfyUI 工作流生成，结果以 take 形式回置时间线供对比与重做。编辑器自身不生成内容，依赖底层工作流与模型（内置 LTX、MiniMax H3、Wan、HunyuanVideo、CogVideoX 等模型模板），并提供渲染队列、批量控制、四窗格预览与时间线导出。
+以 ComfyUI 自定义节点形式安装的编辑器，提供项目/场景/时间线/轨道的项目化结构，支持视频与音频轨道剪辑、逐帧关键帧、角色/地点/声音的 Reference 库、渲染队列与批量生成、时间线导出等。编辑器本身不生成内容（L174），生成由用户接入的 ComfyUI 工作流与所选模型完成；节点暴露输出端口供接线，并带五个预接线示例工作流。要求 ComfyUI 0.36.0 以上（L240-241），部分节点仅在支持 V3 API 的新版本加载（L233-235）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 项目—场景—时间线—轨道结构组织长视频生成，take 支持 A/B 对比与局部重做
-- Workflow Controls/Modes 从编辑器内切换整套工作流设置，四窗格视口含采样器实时预览
-- Reference Library 保持角色、地点、声音一致，图片可作关键帧放置
-- 内置多模型模板约束帧数/FPS/分辨率/音频网格，附五个现成工作流与 Hugging Face 示例项目
+- 时间线/场景/轨道/项目结构，含素材库与媒体恢复
+- 图像作为关键帧，Reference 库保持角色、地点与声音一致
+- Takes 机制支持生成结果的 A/B 对比与局部重做
+- 内置 LTX、MiniMax H3、Wan、HunyuanVideo、CogVideoX 模型模板（L179-181）
 
 ## 适用场景
 
-- 在时间线上迭代生成分场景的长视频项目
-- 用参考库保持多镜头角色与配音一致
-- 对已生成片段局部重做某一段而不丢弃其余部分
+- 按场景组织长篇 AI 视频项目并迭代生成
+- 只重做片段中某一段而保留其余镜头
+- 在编辑器内切换文生视频/编辑/放大等工作流模式
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: Sonder Editor is a timeline-based video editing studio for ComfyUI, built for
-> L11: applies. Then select any range of the timeline and generate it with your own
 > L174: Sonder generates nothing itself, so what a project can do depends on the model
+> L240: - **ComfyUI** — 0.10.1 was validated on ComfyUI **0.47.0** with frontend
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `7d8d58b22fac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `96138e6e52cf` · [字段定义](../../DATASET.md)*

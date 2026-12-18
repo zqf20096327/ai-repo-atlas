@@ -1,10 +1,10 @@
 # MervinPraison/PraisonAI
 
-⭐ 10,540 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MervinPraison/PraisonAI) · [官网](https://praison.ai) · 组织维护
+⭐ 10,540 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MervinPraison/PraisonAI) · [官网](https://praison.ai) · 个人维护
 
-**构建与运行多智能体团队的 Python 框架，支持本地离线与聊天平台部署**
+**构建与运行多智能体团队的 Python 框架，支持本地离线与聊天渠道部署**
 
-PraisonAI 是一个 Python AI agent 框架，提供 teams、workflows、memory、tools 等核心能力，并按 Agents/Bot/Code/MCP/Train 等模块拆分为多个 pip 包。支持通过 Ollama、vLLM、LM Studio 运行本地模型实现完全离线执行，也可接入 OpenAI 等云端 provider（需 API key）。Bot 模块将 agent 部署到 Telegram、Discord、Slack、WhatsApp；MCP 模块可接入 Cursor、Claude Desktop 等 MCP 客户端；Train 模块支持在自有 GPU 上微调模型。提供 CLI、dashboard、YAML 无代码定义与沙箱运行（Docker/E2B/Modal）。团队聊天功能带按成员/按会话的费用上限。
+开源 Python 智能体框架，提供 teams、workflows、memory、tools 等核心能力，按五层结构组织（Prompt/Context/Harness/Loop/Graph），并有 Managed Agents 指定运行位置。分为 Agents、Bot、Code、MCP、Train 多个子包，通过 pip 安装，各子包独立可用。可通过 Ollama、vLLM、LM Studio 运行本地模型实现全离线运行，也可使用云模型 API；支持将智能体接入 Telegram、Discord、Slack、WhatsApp，按计划运行并设置花费上限。MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ PraisonAI 是一个 Python AI agent 框架，提供 teams、workflows、memory�
 
 ## 能力要点
 
-- 多包结构：praisonaiagents 核心、praisonai-bot、praisonai-code、praisonai-mcp、praisonai-train
-- 支持 Ollama/vLLM/LM Studio 本地模型完全离线运行，无需 API key
-- 五层 agent 栈：Prompt/Context/Harness/Loop/Graph，外加 Managed Agents 沙箱执行
-- Bot 网关将 agent 团队部署到 Telegram/Discord/Slack/WhatsApp，支持定时运行与费用上限
+- 五层智能体栈：Prompt/Context/Harness/Loop/Graph，含 doom-loop 检测
+- 支持 Ollama/vLLM/LM Studio 本地模型全离线运行，无需 API key
+- Bot 子包将智能体接入 Telegram、Discord、Slack、WhatsApp
+- MCP 集成：一条命令接入 Cursor、Claude Desktop 等 MCP 客户端
 
 ## 适用场景
 
-- 在本地离线环境运行 AI agent，数据不出本机
-- 把多 agent 团队接入 Telegram/Discord 等聊天平台定时执行
-- 在终端用 coding agent 读取和编辑代码
-- 将自有 agent 和工具接入 Cursor 等 MCP 客户端
+- 用 YAML 定义并运行多智能体团队工作流
+- 在自己的电脑上离线运行智能体处理本地数据
+- 把智能体部署为 Telegram/Discord/Slack 群组中的机器人
+- 在终端中运行能读写代码的编码智能体
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` `微调` · 领域:Agent 开发
+`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: # PraisonAI
 > L25:  Python agent framework: teams, workflows, memory, tools.
-> L82: Run the same agent on a model on your own computer with Ollama. You need no API key, and your prompts and answers s
+> L132:  YAML, no code Agents and workflows from one file.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `e0af706ab411` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `cbdd7c3ded3e` · [字段定义](../../DATASET.md)*

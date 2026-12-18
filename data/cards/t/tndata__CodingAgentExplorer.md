@@ -2,9 +2,9 @@
 
 ⭐ 55 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
 
-**给 Claude Code 用户的 API 调用实时代理与检查仪表盘**
+**给开发者实时检查 Claude Code API 调用的 .NET 代理与仪表盘**
 
-用 .NET 实现的反向代理与 Web 仪表盘：将 Claude Code 的流量经本地 8888 端口转发到 Anthropic API，实时捕获请求/响应头、正文、SSE 流事件、token 用量与首 token 延迟，并提供三个视图——HTTP Inspector、聊天式 Conversation View 与拦截 HTTP 型 MCP 服务器流量的 MCP Observer（9999 端口）。附带 HookAgent CLI 桥接 Claude Code hook 事件到仪表盘。上游可在设置页、环境变量或 appsettings.json 中改为任何 Anthropic Messages API 兼容端点（如 LM Studio 本地模型），不翻译请求格式。仅支持 HTTP 传输的 MCP 服务器，stdio 类需经 HookAgent。
+以反向代理形式部署在 Claude Code 与 Anthropic API 之间，捕获每个请求与响应，包括流式 SSE 事件、token 用量与时延。仪表盘提供四个视图：HTTP Inspector（请求表格）、Conversation View（按主线程/子代理过滤的聊天式会话流）、Agent Timeline（git 图式的主/子代理时间线）与 MCP Observer（拦截 HTTP 传输的 MCP 服务器流量）。上游地址可配置为任何 Anthropic Messages API 兼容端点（如 LM Studio 本地模型），但 OpenAI 协议服务器不可用；stdio 传输的本地 MCP 服务器流量不经过代理。需 .NET 10 SDK，源码克隆后 dotnet run 运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时捕获并展示 Claude Code 与 Anthropic API 之间的全部请求/响应与 SSE 流事件
-- MCP Observer 以透明代理拦截 Claude Code 与 HTTP 型 MCP 服务器的 JSON-RPC 流量
-- HookAgent CLI 桥接 hook 事件（会话起止、工具调用、权限请求）到仪表盘
-- 上游可切换到任何 Anthropic Messages API 兼容服务器（如 LM Studio 本地模型）
+- 实时捕获并展示完整请求/响应头、请求体、SSE 流事件、token 用量与 TTFT
+- Agent Timeline 以 git 图形式展示主代理与并行子代理的运行分布
+- MCP Observer 透明代理拦截 Claude Code 与 HTTP MCP 服务器间的 JSON-RPC 流量
+- 上游可切换为任意 Anthropic Messages API 兼容端点（含 LM Studio 本地模型）
 
 ## 适用场景
 
-- 调试时查看 Claude Code 实际发送的 API 请求与流式响应细节
-- 检查 Claude Code 调用 MCP 工具的具体请求与返回内容
-- 观察 token 用量、模型选择与响应时延
-- 将代理指向本地模型端点观察 Claude Code 与本地模型的交互
+- 调试 Claude Code 的 API 请求内容、头部与流式事件
+- 观察一次运行中主代理与各子代理的调用时序
+- 检查 Claude Code 调用 MCP 服务器的工具请求与响应
+- 将代理指向本地 Anthropic 兼容端点查看本地模型会话
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: A real-time .NET proxy and dashboard for inspecting Claude Code API calls. Intercept, visualize, and analyze every r
-> L84: - **Port 8888** - The reverse proxy (HTTP, point your coding agent here)
-> L147: By default the proxy on port 8888 forwards to `https://api.anthropic.com`. You can point it at any other server th
+> L38: The dashboard offers four views for inspecting your coding agent's activity: HTTP Inspector, Conversation View, Age
+> L94: This starts four endpoints:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1283d4e9ccae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3fbdf0824695` · [字段定义](../../DATASET.md)*

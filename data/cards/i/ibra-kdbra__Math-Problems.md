@@ -2,9 +2,9 @@
 
 ⭐ 54 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ibra-kdbra/Math-Problems) · [官网](https://docs-math.vercel.app) · 个人维护
 
-**33 个计算数学可视化项目的探索合集，供学习与运行体验**
+**33 个计算数学可视化的多语言项目合集**
 
-以 `project.yaml` 清单组织的计算数学项目集合：C、C++、Python、JavaScript、Java、Go 六种语言实现 33 个项目，覆盖混沌动力系统（Lorenz、Mandelbrot）、分形几何、人工生命（Lenia、Particle Life）、稀疏矩阵求解、数论、密码学、元启发优化与排序可视化等方向。每个 release 附 Windows/macOS/Linux 免编译运行包，docs 站点提供浏览器内 explorer，另提供交互式课程入口与 `mp.py` 任务脚本。
+一个结构化的计算数学探索仓库：33 个项目分布在混沌与动力系统、分形几何、人工生命、数值线性代数、数论、密码学、优化、离散数学等主题，使用 C/C++/Python/JavaScript/Java/Go 实现。每个项目带 project.yaml 清单，索引自清单生成；提供 mp.py 任务脚手架统一列出、查依赖、构建测试与运行项目。Release 附 Windows/macOS/Linux 可执行包，docs 站点提供浏览器内运行的 explorer。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 33 个项目按数学领域分组，索引由 project.yaml 清单生成
-- release 附 Windows/macOS/Linux 免编译运行包，docs 站点提供浏览器版 explorer
-- mp.py 脚本支持列出项目、查依赖、构建测试与运行
-- 方向覆盖混沌、分形、人工生命、数值线性代数、密码学与元启发优化
+- 33 个项目覆盖混沌、分形、人工生命、密码学、优化等 10 个数学主题
+- mp.py 脚手架统一执行 list/deps/ci/run 工作流
+- 每个项目提供多平台 release 可执行包与浏览器内 explorer
+- 项目索引自 project.yaml 清单自动生成
 
 ## 适用场景
 
-- 学习和演示混沌系统与分形几何的可视化
-- 查找 Runge-Kutta、稀疏矩阵 Krylov 求解等算法的可运行实现
-- 课堂上展示排序算法与元胞自动机动画
+- 学习洛伦兹系统、Mandelbrot 集等动力系统与分形的数值实现
+- 浏览混沌游戏、Particle Life、Lenia 等人工生命模拟
+- 参考 AES、RSA、后量子密码基准等密码学算法实现
+- 获取萤火虫算法、多目标蝙蝠搜索等元启发式优化器代码
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:科学计算/数学可视化
 
 ## 证据(README 行号)
 
-> L8: > ### 🚀 **Start the Interactive Journey Here** 🚀
-> L24: This repository is a structured exploration of computational mathematics: 33 projects in C, C++, Python,
-> L53: |**Chaos Equations** `Math_Chaos/Chaos-Equations`|Iterates random two-dimensional quadratic maps whose coefficients
+> L25: This repository is a structured exploration of computational mathematics: 33 projects in C, C++, Python,
+> L26: JavaScript, Java and Go, grouped below by the area of mathematics they explore. Every project has a
+> L41: python3 scripts/mp.py list                    # every project, its status and build system
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `bf04b6d96ada` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `97a7bd2a609b` · [字段定义](../../DATASET.md)*

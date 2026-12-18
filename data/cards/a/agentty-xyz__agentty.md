@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
-**终端中的多 Agent 编码会话管理器，隔离分支并审查 diff**
+**开发者在终端运行和管理 AI 编码 agent 的环境**
 
-Agentty 是一个基于 Rust 与 Ratatui 构建的终端 ADE（Agentic Development Environment）：在独立 Git worktree 分支上运行 AI 编码 agent 会话，展示每个会话的输出与 diff，供合并前审查。它通过各提供商官方的非交互式 CLI（codex app-server、claude -p 等）接入 agent，自身不实现 OAuth 或调用私有 API；另提供执行图提案、headless 运行、远程控制（预览）与可关闭的遥测。当前处于 0.y.z 系列，可能引入破坏性变更，采用 Apache-2.0 许可。
+Rust 编写的开源工具集：核心是终端 ADE（Agentic Development Environment），以会话形式运行 AI 编码 agent，每个会话独立使用 Git worktree 分支，合并前可审查输出与 diff。附带的 harness、router、远程控制与工作记录组件以应用与 Rust 库两种形式提供，可组合嵌入自有应用。需要 Git 与已登录的 agent CLI 或模型；项目处于 0.y.z 阶段，可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Agentty 是一个基于 Rust 与 Ratatui 构建的终端 ADE（Agentic Developme
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个 agent 会话运行在独立 Git worktree 分支，可审查 diff 后再合并
-- 接入 Codex / Claude Code / Antigravity 三种 agent CLI，经官方非交互接口调用
-- 支持执行图提案审批、headless 运行、手机/浏览器远程控制会话
-- 提供 npm/brew/cargo 等多种安装方式并自动更新
+- 终端 ADE 按 Git worktree 分支隔离各 agent 会话
+- ag-router 提供跨模型提供商的统一 Rust API（chat/工具调用/embeddings）
+- Agentty Vision 经 GitHub Actions 对 PR 做只读模型审查
+- Sync 以 MCP 记录 agent 承接的任务与里程碑
 
 ## 适用场景
 
-- 在终端并行运行多个 AI 编码 agent，逐个审查改动后合并
-- 通过执行图把复杂任务拆成可审批的节点并推送分支开草稿 PR
-- 无终端 UI 的 headless 方式运行单次 agent 会话
+- 并行运行多个 AI 编码 agent 并在合并前审查 diff
+- 通过浏览器或手机远程跟进和操控 agent 会话
+- 自托管同步服务器记录项目内 agent 工作进展
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Agentty is an ADE (Agentic Development Environment) for the terminal. It runs AI coding
-> L79: Agentty uses each provider's official non-interactive CLI or app-server surface
-> L151: - Agents & Models: backends, permissions,
+> L13: Agentty is a set of open-source tools for agentic development, built with Rust: a
+> L26:  terminal ADE (Agentic Development Environment). It runs AI coding agents in sessions,
+> L58: - **`ag-router`**: one Rust API for structured chat, tool
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `26ba7c6c32b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `49776bbabdcc` · [字段定义](../../DATASET.md)*

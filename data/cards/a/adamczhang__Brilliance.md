@@ -1,10 +1,10 @@
 # adamczhang/Brilliance
 
-⭐ 64 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 个人维护
+⭐ 64 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 组织维护
 
-**AMD R9700 显卡的 Windows 原生 LLM 推理服务器**
+**AMD RDNA4 GPU 的 Windows 本地 LLM 推理服务器**
 
-Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建分支，面向 AMD Radeon AI PRO R9700（RDNA4/gfx1201）显卡，无需 WSL/Linux/Docker。以 API 服务器形式提供 OpenAI 风格与 Anthropic 风格接口，任意可设置 base URL 的客户端可接入；附带仪表盘显示模型速度与请求量、Sandbox 聊天测试、YAML 启动配置与推荐模型/量化文件清单。限制：GPU 代码仅针对 gfx1201，TTS 与音乐生成接口返回 501，模型可能占用大量主机内存（部分配置约 80 GiB）。
+Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建，面向 AMD Radeon AI PRO R9700（RDNA4/gfx1201）并扩展支持 RX 9070/9060 系列（gfx1200），无需 WSL、Linux 或 Docker。提供 OpenAI 风格 Chat Completions/Responses 与 Anthropic 风格 Messages API，任何可设置 base URL 与模型名的客户端均可接入。围绕 .rad 容器组织模型，带 Desktop 应用、Fleet 多模型加载、插件 SDK、多卡 TP/PP 配置与内存预算管理。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@ Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建分支，面向
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在 RDNA4（gfx1201）AMD 显卡上运行本地 LLM 推理，免 WSL/Docker
-- 同时提供 OpenAI 风格 Chat Completions/Responses 与 Anthropic 风格 Messages 接口
-- Web 仪表盘含模型加载/卸载、聊天 Sandbox 与速度/请求数统计
-- 按显卡数量提供 YAML profile 与推荐模型文件/速度表
+- Windows 11 原生运行，无需 WSL/Linux/Docker
+- 提供 OpenAI 与 Anthropic 风格 API，兼容任意可设 base URL 的客户端
+- 基于 .rad 容器加载本地模型，支持多卡 TP4/PP2×TP2 配置
+- 插件 SDK（Brilliance SDK ABI 2）与桌面应用、Fleet 多模型管理
 
 ## 适用场景
 
-- 在 R9700/9070 显卡的 Windows 机器上本地部署大模型 API 服务
-- 为 Open WebUI、OpenCode 等客户端提供本地推理后端
-- 按官方速度表选择适合 1/2/4 卡配置的模型文件与启动配置
+- 在 R9700/RX 9070/9060 显卡上本地部署运行 DeepSeek、Qwen、ERNIE 等模型
+- 为本地模型暴露 OpenAI 兼容 API 供各类客户端调用
+- 多卡环境下管理多个模型的加载与显存共享
 
 ## 场景标签
 
@@ -37,9 +37,10 @@ Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建分支，面向
 
 ## 证据(README 行号)
 
-> L5: A native Windows 11 build of Radiance, the C++/HIP LLM
-> L109: - **Brilliance is an API server.** Start it on a model, then point an app or agent at
-> L139: |AMD Radeon AI PRO R9700 (`gfx1201`, 32 GB)|The card it is built for and tested on (Supported models)|
+> L7: A native Windows 11 build of Radiance, the C++/HIP LLM
+> L8: inference engine, for AMD Radeon AI PRO R9700 cards (RDNA4, `gfx1201`): no WSL, no Linux, no Docker. It
+> L9: serves OpenAI-style Chat Completions and Responses and Anthropic-style Messages, so any client that lets you
+> L42: **Brilliance Runtime** is the only runtime on Windows. It powers Desktop, the API server,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a40a6aefa88b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1515ae7a5b8b` · [字段定义](../../DATASET.md)*

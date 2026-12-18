@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jvogan/a-fable-of-codexes) · 个人维护
 
-**让 Claude 调度 Codex 工作者集群的 Claude Code 技能**
+**让 Claude 指挥 Codex 工作者集群的 Claude Code 编排技能**
 
-一个 Claude Code 技能（campaign-conductor），把 Claude 设定为指挥者，向并行的 OpenAI Codex 工作者分派实现任务，并按 campaign/wave/squad 组织：每个写入者独占 git worktree，工作者返回固定 schema 的 JSON 报告，Codex 与 Claude 互相评审 diff，状态文件存于仓库 docs/campaign-hq/ 以便跨会话恢复。依赖 Claude Code 与 OpenAI Codex CLI，可通过 npx skills add 或 git clone 手动复制安装。
+一个名为 campaign-conductor 的 Claude Code skill：以 Claude 作为指挥者，规划任务并向并行的 OpenAI Codex 工作者派发实现工作，用 git worktree 隔离并行写入，按 campaign/wave/squad 分层组织，强制 JSON 报告与交叉模型评审门。战役状态写入仓库 docs/campaign-hq/ 目录以便会话恢复。要求 Claude Code 与 OpenAI Codex CLI，可选安装其他 agent CLI 提供跨模型只读第二意见。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按角色组织的多模型编队表（conductor/worker/leaf/squad lead/scout 等）
-- 每个写入者一个 git worktree，支持并行 wave 派发与收集
-- 固定 schema JSON 报告与跨模型 review gate（Codex 评 Claude diff，反之亦然）
-- campaign 状态存于仓库，后续会话可恢复
+- 按角色分工的多模型舰队表：指挥/实现/设计/侦察/查询各有专属模型与 effort 配置
+- git worktree 实现多 worker 并行写入互不冲突，campaign 状态存于仓库可跨会话恢复
+- 交叉评审门：Codex 评审 Claude 的 diff，Claude 评审 Codex 的 diff，高风险任务可运行 bake-off
+- LEARNINGS.md 记录派发结果与纠正，超约 40 行压缩为常设规则
 
 ## 适用场景
 
-- 在大型代码库中并行派发多个 AI 编码任务并统一整合
-- 用另一模型家族对关键改动做只读第二意见评审
-- 跨会话持续推进多阶段改造计划
+- 在大仓库中并行派发多个 agent 完成批量实现任务
+- 需要跨模型交叉评审以把关代码变更的项目
+- 希望任务规划与实现分离、保持主会话上下文不被占用的 agentic 工作流
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9: A Claude Code skill that makes Claude the conductor of a fleet of OpenAI Codex
-> L10: workers. Claude Fable 5.2 plans the work, dispatches parallel Codex workers on
-> L50: The skill is campaign-conductor.
+> L128: - **Claude Code**, with Fable 5.2 or Opus 5.5 as the session model. The skill
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c5a1dfe34292` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9cc2e98b599f` · [字段定义](../../DATASET.md)*

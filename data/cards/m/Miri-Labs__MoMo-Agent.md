@@ -2,45 +2,44 @@
 
 ⭐ 51 · Swift · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · [官网](https://momoagent.im) · 组织维护 · 中文 README
 
-**自托管于 Mac 的 24/7 个人代理，覆盖 Apple Watch/iPhone**
+**运行在 Mac 上的自托管个人 agent，录音转写并跟进承诺**
 
-开源、local-first 的全天候个人代理：Apple Watch 与 iPhone 负责录音采集，Mac 作为后端在本地运行 Apple Silicon CoreML 语音转写、说话人分离、环境声学标注与记忆整理，宣称零推理成本。复用用户已有的 OpenAI Codex 或 Claude 订阅驱动代理任务，将对话整理为 Obsidian 风格多层知识库、提醒/日程、图文日记。数据不经第三方云端；通过 Tailscale 或加密 Relay 远程访问 Mac。需 Xcode 从源码构建，安装流程依赖 Apple 开发者账号配置。
+开源个人 agent，运行于 Apple silicon Mac，通过 Apple Watch 或蓝牙耳机录制对话，在本地用 Core ML 做语音转写与说话人区分，将决定与承诺记入 Markdown 形式的记忆库，支持在聊天中回询并附音频出处。可接入 Codex、Claude 或兼容 API 的模型执行任务（如起草 PR，推送需用户批准）。需 macOS 15+、iOS 18+、watchOS 10+；提供 .dmg 下载与 TestFlight 手机端，源码构建需 Xcode、uv、Go。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 许可风险 | `viral` | AGPL-3.0 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Mac 本地 CoreML 语音转写与说话人分离（MOSS-Transcribe-Diarize 0.9B、ReDimNet2+、Silero VAD v6）
-- Obsidian 风格多层知识库，双向链接并可回跳原始语音片段
-- 一键切换 Codex / Claude 或自定义 OpenAI 兼容 API 作为订阅后端
-- 内置 Tailscale 组网与 E2E 加密 Relay 及 WebRTC 远程桌面
+- Core ML 本地转写与说话人区分，无按分钟计费
+- 记忆库以 Markdown 笔记组织，引用可回溯原始音频
+- 支持 Tailscale 或加密中继在设备间同步录音
+- 附 MoMo Personal Agent Benchmark，可贡献合成用例
 
 ## 适用场景
 
-- 全天候记录对话并自动整理为个人长期记忆库
-- 用语音承诺自动生成 Apple 提醒事项与日历事件
-- 在家外通过 Tailscale 访问家中 Mac 后端与远程桌面
-- 生成带插图与足迹地图的每日生活日志
+- 录下讨论后回询当时的决定与待办事项
+- 把会议结论转化为 GitHub PR 草稿供审阅
+- 在本地保留转录与记忆、数据不出本机的场景
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `语音识别` `AI 助手` · 领域:Agent 开发
+`语音识别` `知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L18: **MoMo Agent** is an open-source, **local-first, Mac-as-backend** all-day personal agent built natively for **Apple
-> L20: Your **Mac serves as your private personal backend**—running Apple Silicon CoreML speech transcription, speaker dia
-> L56: MoMo follows a **local-first, Mac-as-backend** architecture: every audio clip, transcript, voiceprint, SQLite index
+> L9: MoMo is an open-source personal agent that runs on your Mac. Record a conversation with your Apple Watch or Bluetoot
+> L48: |Local transcription|Your Mac uses Core ML to transcribe audio and distinguish speakers. There is no per-minute fee
+> L49: |Chat, briefings, and memory|Your Mac runs the agent. If you use a cloud model, its provider receives relevant cont
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `1b66ae14c7fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `619dc32edcc0` · [字段定义](../../DATASET.md)*

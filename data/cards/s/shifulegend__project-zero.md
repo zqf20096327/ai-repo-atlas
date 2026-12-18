@@ -2,9 +2,9 @@
 
 ⭐ 62 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
 
-**CPU 端 LLM 推理引擎：无 GPU 单二进制运行三值/MoE/GGUF 模型**
+**纯 C 编写的 CPU LLM 推理引擎，无需 GPU 与 Python**
 
-用 C99 从零编写的 CPU LLM 推理引擎，产出单个二进制 pz，不依赖 GPU、Python 或第三方库。支持三值模型（BitNet b1.58、Falcon3-1.58bit、Ternary-Bonsai）、MoE 模型（DeepSeek-V2、Qwen3-MoE）与普通 GGUF 模型，内置 OpenAI 兼容 API 与网页聊天。启动时自动选择 SIMD 路径（AVX-512 VNNI 至标量/NEON），带自检精度探针与量化回退。README 同时给出与 llama.cpp、bitnet.cpp 的基准对比及若干已知短板（如稠密模型 Q4_K 较慢）。
+从零用 C 编写的 CPU 端 LLM 推理引擎，单个二进制（pz），无 GPU、无 Python、无第三方库。支持三值模型（BitNet b1.58、Falcon3-1.58bit、Ternary-Bonsai）、MoE 模型（DeepSeek-V2、Qwen3-MoE）及普通 GGUF 模型，内置 OpenAI 兼容 API 与网页聊天。功能含投机解码、LoRA、图像输入、RAG 内存、KV cache 离线与多机分层。Linux x86-64 一键安装脚本，源码构建需 GCC/Clang 与 make；GGUF 模型要求 AVX2 以上 CPU。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制、无 GPU/Python/第三方库的 CPU 推理
-- 支持三值、MoE 与 GGUF 模型及 OpenAI 兼容 API 与 Web chat
-- 启动时自动挑选 SIMD 内核路径并支持首跑校准
-- 投机解码、LoRA、视觉输入、RAG 记忆、KV cache 量化与跨机分层
+- 单二进制、无第三方依赖，启动时自动选择 SIMD 路径（AVX-512 VNNI 至 scalar）
+- OpenAI 兼容 API 与内置 web chat，支持流式、取消、/metrics 与并行服务
+- 支持三值模型、MoE 与 GGUF，含 LoRA、视觉输入、RAG 内存与工具调用 agent
+- 内置精度自检（--self-check）与量化输出层困惑度回退机制
 
 ## 适用场景
 
-- 在无 GPU 的 x86 服务器上本地运行小中型 LLM
-- 以 OpenAI 兼容 API 向多个用户并行提供模型服务
-- 评估三值量化模型（BitNet 类）的 CPU 解码速度与精度
+- 在无 GPU 的 x86 服务器上部署和运行小型 LLM
+- 通过 OpenAI 兼容 API 向多个用户提供本地推理服务
+- 在多台机器间拆分模型层运行大模型
+- 对三值/量化模型做 CPU 推理基准测试
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L6: An LLM inference engine for CPUs, written from scratch in C. One binary (`pz`), no GPU, no Python,
 > L8: mixture-of-experts models (DeepSeek-V2, Qwen3-MoE) and ordinary GGUF models, and serves them over an
-> L105: - The fastest SIMD path picked at startup: AVX-512 VNNI, AVX-512, AVX-VNNI, AVX2, ARM NEON/dotprod
+> L9: OpenAI-compatible API with a built-in web chat.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `957968301972` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `220312818ab3` · [字段定义](../../DATASET.md)*

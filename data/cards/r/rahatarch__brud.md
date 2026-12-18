@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
-**把现有应用功能安全接入 AI 客户端的 MCP 控制层**
+**构建 agent 原生软件的可嵌入运行时/内核框架**
 
-BrudOS 提供一个控制层，将应用已有函数包装为 AI 可调用的能力，无需重写代码。每个动作标记 allow/ask/block，变更操作在聊天中请求确认，危险操作被隐藏。内置输入校验、提示注入令牌拦截、日志密钥脱敏，第三方插件运行在 WebAssembly 沙箱中，本地运行不上传遥测。通过 @brud/mcp 桥接 Claude Desktop、Cursor 等支持 MCP 的客户端，也可经 API key 接任意模型。当前为 beta。
+BrudOS 是嵌入 Node.js 应用或以本地守护进程运行的内核，用内核、Participants（提供 API 的独立组件）、Compositions 组装 agent 系统；内置 Brud 语法的工具调用解析与路由、事件订阅、拦截器扩展、身份与调用链追踪，七个硬核服务由内容哈希固定且不可移除；非官方 Participant 运行于 WASM Cage 沙箱（内存/燃料受限）。当前为 beta，需 Node.js 22+，仅本地执行（v0.2 计划集中部署），Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ BrudOS 提供一个控制层，将应用已有函数包装为 AI 可调用的能
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ BrudOS 提供一个控制层，将应用已有函数包装为 AI 可调用的能
 
 ## 能力要点
 
-- allow/ask/block 三级风险规则与聊天内确认机制
-- WebAssembly 沙箱隔离第三方插件，默认不授文件/网络/环境访问
-- 本地运行，无云代理与遥测
-- 提供 TypeScript、Rust、AssemblyScript 三语言包
+- 内核+Participants+Compositions 的组件组装模型
+- 内置 Brud 语法的工具调用解析与路由引擎
+- WASM Cage 沙箱隔离非官方 Participant（内存/燃料限制）
+- 身份签发与调用链追踪、事件与拦截器扩展机制
 
 ## 适用场景
 
-- 给已有应用加 AI 入口而不重写代码
-- 控制 AI 只能执行我批准的操作，变更需聊天确认
-- 让不受信插件在沙箱中运行保护本机数据
+- 为应用快速搭建 agent 引擎而无需自建工具调用与路由机制
+- 构建 coding-agent 引擎（文件、终端、代码索引、历史等服务组合）
+- 将现有应用能力以 Participant 形式暴露给 AI agent 调用
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: **BrudOS gives you that control layer out of the box.** Your existing code stays as it is. You decide what the AI c
-> L130: |`@brud/mcp`|MCP bridge exposing BrudOS features to AI clients with risk rules and in-chat confirmations|
-> L36: 3. **Connect any AI client.** Works with Claude Desktop, Claude Code, Cursor, Windsurf, or any MCP-compatible clien
+> L3:  An embeddable runtime for building agent-native software.
+> L13: BrudOS gives your application a kernel for composing independent software components called **Participants**.
+> L73: **Kinds** define the operations Participants provide. **Brud syntax** gives AI models a readable and writable way t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5e3a178303ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2838cd8ef7e2` · [字段定义](../../DATASET.md)*

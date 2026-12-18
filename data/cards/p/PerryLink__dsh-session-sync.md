@@ -1,10 +1,10 @@
 # PerryLink/dsh-session-sync
 
-⭐ 52 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 组织维护 · 中文 README
 
-**跨设备同步 DeepSeek Harness 会话的 git 镜像插件**
+**为 DeepSeek Harness 跨设备同步会话的 git 镜像插件**
 
-面向 DeepSeek Harness（DSH）的主机端插件：把 $DSH_HOME/sessions 按不透明字节镜像进专用 git 工作树，推送到用户自选远端，无云服务与第三方存储。冲突走 append-only 三方合并，分歧两边都保留（远端版本存为 fork 文件），不强制推送。提供 /sync 命令与 sync_* 工具、可选 age 加密后端、写操作确认门与输出脱敏。依赖 git 可执行文件与 subprocess 服务，Node 版本 ^22.19.0||>=24.9.0。
+面向 DeepSeek Harness 的主机端社区插件：把 $DSH_HOME/sessions 按不透明字节镜像进专用 git 工作树，推送到用户自选的私有远端；拉取时做 append-only 三方合并，分歧两边保留、远端版本存为 fork 文件，绝不强推或静默覆盖。提供 /sync 命令与 sync_* 模型工具，写操作走确认门，可选 age 加密后端（缺失时降级明文并告警）。依赖宿主的 git 可执行文件与 subprocess 服务，无云服务、无第三方存储。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- append-only 三方合并，冲突两边都保留为 fork 文件，绝不 force-push
-- /sync 命令（status/diff/log/pull/push）与模型可调用的 sync_* 工具
-- 可选 age 加密后端，缺失时显式告警并降级明文
-- cwd 投影表支持 Windows↔Linux 跨平台会话恢复
+- append-only 三方合并：分歧两边保留，fork 文件永不被删除或覆盖
+- /sync 命令与 sync_status/sync_pull/sync_push 模型工具双入口
+- 可选 age 加密后端，缺失依赖时显式告警并降级明文
+- 写操作走确认门，输出对凭据、令牌脱敏
 
 ## 适用场景
 
-- 在两台设备之间同步 DeepSeek Harness 的会话记录
-- 需要保留冲突双方、不接受静默覆盖的会话备份
-- 把会话同步到自己控制的私有 git 仓库并可选加密
+- 在两台设备之间同步 DSH 会话历史而不丢任何一轮
+- 用自建私有 git 仓库托管 AI 会话数据，避免第三方存储
+- 跨 Windows/Linux 设备迁移会话并用 cwdMap 投影路径
+- 在 Android/proot 环境下诊断并可选跟随会话符号链接
 
 ## 场景标签
 
- · 领域:开发者工具/模型工具链
+ · 领域:开发者工具/AI 工具链
 
 ## 证据(README 行号)
 
 > L9: 面向 DeepSeek Harness 的纯主机端同步插件：会话文件按不透明字节复制，append-only 三方合并，远端由你选（默认明文 git，可选 age 加密），无云服务、无第三方存储。
-> L40: `dsh-session-sync` 把 DSH 会话存储（`$DSH_HOME/sessions`）镜像到一个专用 git 工作树，再同步到**你自己**控制的远端：没有云服务，没有第三方存储。会话文件按不透明字节复制，插件从不
-> L87: - **`/sync` 命令** —— `status`（分支、脱敏后的远端、领先/落后、未提交文件、fork 文件）、`diff`、`log`、`pull`、`push`、`help`。
+> L94: - **`sync_status` / `sync_pull` / `sync_push` 工具** —— 在轮次内为模型提供同样的能力。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `66b537c9f957` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c820f051470f` · [字段定义](../../DATASET.md)*

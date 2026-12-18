@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AgenticDataBench/AgenticDataBench) · [官网](https://agenticdatabench.github.io) · 组织维护 · 中文 README
 
-**面向数据 agent 的评测基准：15 个领域任务与细粒度技能级评估**
+**评测 LLM 数据智能体的基准：246 公开任务覆盖 15 领域**
 
-用于评估基于 LLM 的数据 agent 的基准，覆盖 15 个领域（含 B2B 金融科技场景），任务围绕可复用的数据科学技能组织，并提供任务生成器与技能聚类模块。提供 246 个公开 DevSet 任务供本地运行官方评估器后提交结果，另有 98 个私密测试集任务以代码归档形式沙箱执行；数据集托管于 HuggingFace，Leaderboard 记录了多个模型与 harness 的初始实验结果。
+面向 LLM 数据智能体的评测基准，覆盖 15 个领域（含 B2B 金融科技真实用例），围绕从大规模任务方案中提取的可复用数据科学技能组织，并提供任务生成器以补充生成式任务。提供 246 个公开任务的 DevSet 本地评测与 98 个私有任务的沙箱托管评测双通道，结果可提交至排行榜（GitHub Issue 或邮箱）。附官方评估器、HuggingFace 数据集下载、技能描述文件与多 harness 运行脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 15 个领域、246 个公开任务与 98 个私密测试任务
-- 技能级（skill-level）细粒度评估指标
-- 提供官方评估器（v1.2）与运行脚本，支持社区提交榜单
-- 附带任务生成器 generator 与技能聚类 skill_cluster 模块
+- 15 个领域、246 公开任务 + 98 私有任务的基准数据
+- 技能级别的细粒度评估指标（overall + skill-level）
+- 支持 Smolagents、DA-Agent、Claude Code、CodeX 等多 harness 运行
+- 社区提交双通道：本地评测结果或代码归档沙箱执行
 
 ## 适用场景
 
-- 把自己开发的数据 agent 在公开 DevSet 上跑分并提交榜单
-- 按技能维度分析 agent 在数据科学工作流中的表现
-- 用 generator 生成任务扩充评测覆盖
+- 为自研数据智能体获取可比较的基准分数并上榜
+- 在公开任务集上本地运行官方评估器验证 agent 表现
+- 使用任务生成器与技能聚类构建数据科学评测任务
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L9: AgenticDataBench is a comprehensive benchmark for evaluating LLM-based data agents that automate real-world data sci
 > L13: AgenticDataBench enables detailed evaluation of data agents, offering both overall accuracy and fine-grained, skill
-> L25: - **DevSet Evaluation (246 public tasks)**: Run your agent locally with the official evaluator (`v1.2`) and submit 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `caf904849de7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `67683d7dcc55` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 54 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yempik-ai/cowork-os) · [官网](https://www.yempik.com/cowork-os) · 组织维护
 
-**为 Claude Cowork 搭建可治理的 Markdown 公司大脑工作区**
+**为 Claude Cowork 搭建 Markdown 格式团队知识工作区**
 
-由 Yempik 维护的开源 Markdown 工作区/流程层，供团队在 Claude Cowork 等读取文件的 AI agent 中运行业务工作。核心由目录约定、Project Instructions（系统提示：核查来源、区分事实与假设、结束任务时做工作状态更新）、知识转移访谈、结果导向任务工作流与 14 个定时任务模板组成，另含 Decision Radar、LinkedIn Growth OS、Pipeline 等模块。无独立运行时与后端，不是应用、自主 agent 平台或记忆引擎，所有状态以可读可编辑的 Markdown 落盘，对外操作仅生成草稿不自动执行。
+一套以 Markdown 文件为核心的开源工作区结构与流程层：包含决策记录、项目状态、下一步行动的文件夹规范，项目指令（系统提示词）、知识转移访谈方法、14 个定时任务模板，以及 Decision Radar、LinkedIn Growth OS、Pipeline、Missions 等模块。无独立运行时与后端，依赖 Claude（Cowork 能力）读写本地文件夹；可通过插件一键安装、引导式配置或手动填写。面向需要让 AI 代理在可审查、团队共有的操作上下文上执行实际业务工作的团队。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以纯 Markdown 组织决策、待解问题、项目状态、下一步行动与周期性例程
-- Project Instructions 强制核查来源、区分事实/假设/建议并更新工作状态
-- 14 个定时任务模板（如每日信号扫描、决策雷达、创始人日报）
-- 知识转移访谈将个人隐性经验写入流程、规则与术语表
+- Markdown 文件夹规范承载决策、开放问题、项目状态与下一步行动
+- Knowledge Transfer 访谈将隐性经验转为流程、规则与术语表
+- 14 个可复用的定时自动化任务提示模板
+- 提供插件安装（marketplace）与手动配置两种路径
 
 ## 适用场景
 
-- 团队用 Claude Cowork 承接营销、销售、网站等真实业务工作并保留可审计状态
-- 通过访谈把老员工未成文的工作方法沉淀为公司知识库
-- 用定时任务让每日/每周例行检查自动运行
+- 让 Claude 在长期业务工作流中基于可更正的文件状态工作
+- 将员工头脑中的流程知识沉淀为团队共有的知识库
+- 用定时任务自动化周报、趋势扫描、决策雷达等例行工作
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L30: `cowork-os` is an open-source company brain workspace for Claude Cowork and file-reading AI agents, created by Yemp
-> L44: There is no separate runtime or backend. The agent is Claude Cowork itself. cowork-os is what you load into the pro
-> L51: The "multiple agents" are separate runs and sub-agents that coordinate through the shared files, not a fleet of ser
+> L32: `cowork-os` is an open-source company brain workspace for Claude (the agentic capability Anthropic introduced as Cl
+> L46: There is no separate runtime or backend. The agent is Claude itself, with the capability Anthropic calls Cowork. co
+> L53: The "multiple agents" are separate runs and sub-agents that coordinate through the shared files, not a fleet of ser
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ba1f7c87681c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `783c00d239fa` · [字段定义](../../DATASET.md)*

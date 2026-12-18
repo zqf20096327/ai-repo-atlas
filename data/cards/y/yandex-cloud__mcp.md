@@ -2,9 +2,9 @@
 
 ⭐ 54 · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yandex-cloud/mcp) · 组织维护
 
-**让 AI 助手管理 Yandex Cloud 资源的官方 MCP 服务器集**
+**Yandex Cloud 官方 MCP 服务器集：让 AI 应用接入并管理云资源**
 
-Yandex Cloud 官方维护的一组 MCP（Model Context Protocol）服务器，覆盖应用部署（Compute/VPC/IAM/S3/Managed YDB）、文档生成式检索、Yandex 网页搜索、Serverless 函数/容器/触发器/工作流/API 网关及数据目录等场景。用户将所选服务器接入 Cline、Roo Code 或 Claude Desktop 等助手配置后，通过对话管理云基础设施。支持 npm 客户端（stdio，OAuth 或 yc CLI 认证）与 Streamable HTTP（IAM token，12 小时有效期需轮换）两种接入方式，需 Node.js 18+ 与对应的云角色授权。
+Yandex Cloud 提供的一组专用 MCP 服务器，通过 Model Context Protocol 将 AI 应用连接到 Yandex Cloud，覆盖可观测性、部署、IAM、搜索与知识、Serverless、数据平台等类别的十余个服务器。客户端支持 stdio（NPM 分发，Node.js 18+）与 Streamable HTTP 两种接入方式，支持 OAuth 浏览器登录或 CLI profile/IAM token 认证，默认提供 clouds_list、folders_list、service_accounts_list、documentation_generative_search 等工具，可经 --servers 参数聚合多个服务器工具。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Yandex Cloud 官方维护的一组 MCP（Model Context Protocol）服务器，�
 
 ## 能力要点
 
-- 按功能分组的多个 MCP 服务器：部署、搜索知识、Serverless、数据平台
-- npm 客户端（stdio）与 Streamable HTTP 两种接入方式
-- OAuth 浏览器认证或 Yandex Cloud CLI 认证
-- 支持对接 Cline、Roo Code、Claude Desktop 等助手配置
+- 覆盖 Observability、Deployment、IAM、Serverless、数据平台等类别的 MCP 服务器
+- NPM 客户端（stdio）与 Streamable HTTP 两种接入方式
+- OAuth 浏览器登录，无需预装 yc CLI；亦支持 CLI profile 与 IAM token
+- 默认工具含云/文件夹/服务账号管理与文档生成式搜索，可聚合多服务器工具
 
 ## 适用场景
 
-- 通过 AI 助手对话式管理 Yandex Cloud 的 Serverless 函数与容器
-- 让助手实时检索 Yandex Cloud 官方文档与网页搜索
-- 非技术用户用 AI 快速搭建云上概念验证服务
+- 用 AI 助手管理 Yandex Cloud 基础设施与 IAM 权限
+- 部署简单应用到 Compute/S3/YDB 等 Yandex Cloud 服务
+- 在对话中实时检索 Yandex Cloud 官方文档或网页搜索
 
 ## 场景标签
 
- · 领域:云计算/AI 工具集成
+ · 领域:云服务/AI 基础设施
 
 ## 证据(README 行号)
 
 > L3: Specialized MCP servers for interacting with Yandex Cloud using the MCP protocol.
-> L63: To connect your assistant with MCP servers, you have to update your assistant's configuration (e.g. Cline, Roo Code
+> L89: #### 1. NPM Client (Stdio)
+> L33: Using provided MCP servers, you can manage Yandex Cloud infrastructure either for "VibeDevOps" and complex AI-autom
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a5ffe0e79b5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9fa14db7c4e4` · [字段定义](../../DATASET.md)*

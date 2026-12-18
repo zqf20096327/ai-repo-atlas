@@ -2,9 +2,9 @@
 
 ⭐ 44 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/DKI_LLM) · 组织维护
 
-**微软 DKI 组的 LLM 论文与配套代码集合仓库**
+**微软 DKI 团队 LLM 论文及配套代码集合仓库**
 
-微软 DKI（Data, Knowledge, Intelligence）组用来托管其开源 LLM 相关研究代码的索引仓库：按 Agent Harnesses、Deep Research、RL、Code Gen、Ads 等方向列出论文条目，每条附作者、发表会议（ICML/ICLR/ACL/KDD）与 arXiv 信息，标题链接跳转到对应代码；通过 News 区块同步论文录用进展，问题反馈走 GitHub issue 或邮件联系作者。
+托管 Microsoft DKI LLM 团队多篇开源论文代码的集合仓库，按 World Model、Agent Harnesses、Deep Research、RL、Code Gen、Ads 等主题分类组织，每条目列出论文标题、作者与会议录用信息（ICLR/ICML/ACL/KDD 等），点击标题可定位对应代码。采用 MIT 许可，问题反馈通过 GitHub issue 或邮件联系作者。仓库本身不含安装与运行说明，以目录索引形式随论文逐步更新。
 
 ## 筛选速览
 
@@ -20,15 +20,14 @@
 
 ## 能力要点
 
-- 按研究方向分类索引论文与对应代码链接
-- 覆盖 Agent、Deep Research、RL、代码生成、推荐广告五个方向
-- 以 News 列表同步论文录用动态（ICML/ICLR/ACL/KDD）
+- 按 6 个研究主题分类的论文代码索引
+- 条目附作者名单与会议录用信息（ICLR/ICML/ACL/KDD）
+- MIT 许可开源
 
 ## 适用场景
 
-- 查找微软 DKI 组某篇 LLM 论文的官方开源代码
-- 跟踪该组在深度研究、强化学习等方向的最新论文
-- 遇到代码 bug 时通过 issue 与作者沟通
+- 查找 DKI 团队某篇 LLM 论文的官方开源代码
+- 跟踪该团队在 Agent、RL、代码生成方向的论文产出
 
 ## 场景标签
 
@@ -36,8 +35,9 @@
 
 ## 证据(README 行号)
 
+> L1: # :mailbox: Paper Code Collection (Microsoft DKI Group)
 > L5: This repo hosts multiple open-source codes of the Microsoft DKI LLM Group. You could find the corresponding code as 
-> L13: ## Code Release (Click Title to Locate the Code)
+> L14: ## Code Release (Click Title to Locate the Code)
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c4750d14b6a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1280a42a736c` · [字段定义](../../DATASET.md)*

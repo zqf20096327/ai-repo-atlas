@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/phasespace-labs/palinode) · [官网](https://phasespace.co) · 个人维护
 
-**给 coding agent 提供可审计、可更正的项目记忆服务**
+**给编码代理提供可审计、可纠正的项目记忆服务**
 
-Palinode 是一个本地运行的 AI agent 记忆服务：以 Markdown 文件为源头、Git 版本管理，通过 SQLite-vec 向量与 FTS5 关键词做混合检索，以 MCP server 形式供 Claude Code、Cursor、Codex 等编程代理保存与查询项目决策及其理由。提供 Web 检查器、REST API、CLI 与归档/回滚/审计工具；归档保留 Git 历史可恢复。依赖 Python 3.11+、Git 与 Ollama（bge-m3）或显式词法模式；private/restricted 标签不提供加密或认证。
+以 Markdown 文件与 Git 仓库为存储的项目记忆服务：保存决策及其原因，供同一或不同编码代理在后续会话中检索；通过文件监视器建立 SQLite-vec 向量与 FTS5 关键词混合索引（RRF 融合），提供本地 Web 检查器、REST API、CLI 与 MCP 服务器四种接口。归档保留 Git 历史可恢复；每周由 LLM 生成结构化合并操作并作为可回滚的 Git 提交落地。运行需 Python 3.11+ 与 Git，嵌入可用本地 BGE-M3（Ollama）或远程端点，也可选纯词法模式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Palinode 是一个本地运行的 AI agent 记忆服务：以 Markdown 文件为
 
 ## 能力要点
 
-- Markdown + Git 版本的记忆存储，支持 blame/diff/rollback 审计
-- BM25 + 向量混合检索，Reciprocal Rank Fusion 合并
-- 以 MCP server 接入 Claude Code、Cursor、Codex 等多种客户端
-- 本地 Web 检查器可浏览记忆来源与替换历史
+- 混合检索：BM25 + 向量搜索经 RRF 融合，索引为单文件 SQLite
+- 记忆以 Git 管理的 Markdown 存储，提供 blame/diff/rollback 工具
+- MCP 服务器一次部署，支持 Claude Code、Cursor、Windsurf、Zed 等多客户端
+- 自动捕获与会话摘要通过 per-client hook（Claude Code / Codex）选择启用
 
 ## 适用场景
 
-- 让编程 agent 跨会话记住项目决策及其原因
-- 发现记忆错误时追溯来源并更正或归档
-- 多 IDE 共享同一份项目记忆服务
+- 跨会话让编码代理检索项目历史决策及其理由
+- 纠正或替换过时决策且保留完整审计历史
+- 团队/个人在同一记忆服务上接入多个 IDE 与代理框架
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Palinode 是一个本地运行的 AI agent 记忆服务：以 Markdown 文件为
 
 ## 证据(README 行号)
 
-> L9: **Inspectable, correctable project memory for coding agents.**
 > L21: Palinode runs as a local service on your machine, and your coding agent connects
-> L22: to it as an MCP server. By default the agent saves and searches only by calling
+> L92: All platforms share the same MCP server — install once on your server, connect from any IDE. **docs/HARNESSES.md is
+> L119: Set up once on a server. Connect from any machine, any IDE, any agent framework. The MCP server is a pure HTTP cli
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `036725d29b71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4f6dc5d30142` · [字段定义](../../DATASET.md)*

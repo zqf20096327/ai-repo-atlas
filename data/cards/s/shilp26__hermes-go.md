@@ -4,13 +4,13 @@
 
 **自托管 Hermes Agent 的原生 Android 移动客户端**
 
-面向自托管或 Hermes Cloud 用户的 Hermes Agent 原生 Android 客户端，通过 Google Play 分发，闭源、声明零遥测。连接自托管服务器需配置 basic auth 与 9119 端口，支持经 LAN、Tailscale 或 TLS 反向代理直连，或经 Hermes Cloud 门户接入。功能覆盖实时流式输出、语音对话、artifacts 预览、审批/队列/会话控制、Bots Mode 多 agent 协作、定时任务与 11 种界面语言。基于 Nous Research 的 Hermes Agent 构建。
+为 Hermes Agent（自托管或 Hermes Cloud）提供的原生 Android 客户端，通过 Google Play 分发，闭源、声明零遥测。提供实时流式输出、语音对话、内联 artifacts 预览、审批与密钥管理、队列与运行控制、健康/日志/运维面板等功能，共 9 个界面 396 项功能。自托管场景走局域网或 Tailscale 直连服务器（端口 9119，basic auth），Hermes Cloud 场景经门户登录。支持 Bots Mode 多智能体协作、定时例程与 11 种界面语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 原生 Android 客户端，通过 Google Play 分发，声明零遥测
-- 自托管直连：LAN/Tailscale/TLS 反代，或经 Hermes Cloud 门户接入
-- Bots Mode 提供命名 AI 队友、@ 移交、bot 群组与例程调度
-- 支持实时流式输出、语音对话、审批/队列/中断等会话控制
+- 连接自托管 Hermes Agent：局域网、Tailscale 或域名 TLS 反代（端口 9119）
+- 实时流式输出：推理行、工具时间线、内联图像/音频/HTML 预览
+- Bots Mode：@ 移交、多智能体讨论室、共识提炼、定时例程
+- 语音输入输出与 Hermes Live 后台保持运行（无推送服务器，本地通知）
 
 ## 适用场景
 
-- 在手机上远程使用自托管的 Hermes Agent
-- 通过 Tailscale 在外网安全连接家中服务器上的 agent
-- 在移动端管理多个 AI 队友的对话与定时任务
+- 在手机上远程操控自托管的 Hermes Agent 会话
+- 通过 Tailscale 在外网安全直连家里的 agent 服务器
+- 用多个命名 AI 队友分工协作并导出交付物
+- 用语音免提方式与 agent 对话
 
 ## 场景标签
 
@@ -37,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L7: A native mobile client for your Hermes Agent. For self-hosted setups, one prompt configures basic auth, binds port 9
 > L17: Hermes Go is a **native Android client** for Hermes Agent — self-hosted or Hermes Cloud. It is not a chat wrapper —
 > L26: > **Closed source.** The app is distributed through Google Play. No telemetry, no analytics, no tracking. Self-host
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ca8214927cbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9dd8b1de7a90` · [字段定义](../../DATASET.md)*

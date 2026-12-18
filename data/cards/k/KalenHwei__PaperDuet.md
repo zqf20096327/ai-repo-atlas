@@ -2,9 +2,9 @@
 
 ⭐ 104 · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/KalenHwei/PaperDuet) · [官网](https://paperduet.com) · 个人维护 · 中文 README
 
-**面向科研人员的本地 AI 论文双语对照阅读与翻译工具**
+**给科研读者的本地离线论文翻译器，双语逐页对照**
 
-桌面端 PDF 论文阅读器：原文与译文逐页左右对照，公式、图表位置保持一致，支持段落联动高亮、双语大纲、笔记高亮（导出为标准 PDF 注释，兼容 Zotero 等）、阅读统计与 AI Search 语义检索。内置七个开源翻译模型（基于 llama.cpp 本地推理），也可接入在线 API；译文含公式、数字与语序的质量检查与自动重试，术语表可自定义。提供 macOS（Apple silicon）、Windows、Linux 安装包；PolyForm Noncommercial 许可，商业使用需购买商业授权。
+面向 Mac/Windows/Linux/Android 的桌面 PDF 论文翻译应用：原始 PDF 与译文逐页并排同步滚动，公式、图表位置保持不动，悬停段落双语高亮。核心是本地翻译模型（内置 7 个可选模型，含腾讯混元、bilibili Index、NiuTrans 等），下载后离线翻译，无需账号；也可用自有 API key 接在线服务。附带
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 原文与译文逐页对照，公式、图表、脚注位置自动对齐
-- 七个开源翻译模型完全本地离线运行，也可接在线 API
-- AI Search 在标题、原文、译文与摘要中检索并显示匹配段落
-- 笔记导出为标准 PDF 注释，兼容 Preview/Zotero
+- 本地模型离线翻译，论文不离开本机
+- 双语逐页对照、段落级双向高亮联动
+- 自动检查公式/数字/语序并重试，支持术语表与自定义术语
+- 批注/导出 PDF 与 Markdown、AI Search 语义检索库内论文
 
 ## 适用场景
 
-- 逐段对照阅读外文论文并标注笔记
-- 离线翻译论文且文件不出本机
-- 用一句话语义检索找回读过的论文
-- 建立可视化个人论文库（Space 星空视图）
+- 读英文论文时逐段对照中文翻译
+- 在无网络或涉密环境下离线翻译论文
+- 整理个人文献库并按主题可视化检索
 
 ## 场景标签
 
-`知识库管理` `语义搜索` `科研工具` · 领域:知识与检索
+`科研工具` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L26: PaperDuet is a tool for managing, studying and understanding papers: the original and its translation sit side by s
-> L87: Pick a model the first time you open PaperDuet, and switch anytime in Settings › Model › Change Model. Every one of
-> L103: Computer too slow for a local model? Pick **Use an API** in the model choice and enter your own API key to use Ope
+> L31: Translate with a local model or your own API key.
+> L82: Choose a model on first launch. Once you’ve downloaded it, you can translate offline. To switch, go to Settings › M
+> L180: Select **Use an API** and enter your key for OpenAI, Claude, DeepSeek, Qwen, Kimi, GLM, Doubao, or another OpenAI-
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `27a5366a6585` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6a13fc0ef969` · [字段定义](../../DATASET.md)*

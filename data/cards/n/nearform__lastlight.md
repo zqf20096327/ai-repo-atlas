@@ -2,15 +2,15 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nearform/lastlight) · [官网](https://lastlight.dev) · 组织维护
 
-**自托管的 AI 软件工厂：AI agent 维护 GitHub 仓库**
+**自托管 AI agent 工厂：自动维护 GitHub 仓库的 agent 运行平台**
 
-由 nearForm 维护、MIT 许可的自托管 agent 服务：通过 GitHub App 接入仓库，以 Architect → Executor → Reviewer 循环执行 issue 分诊、PR 审查、仓库健康监控与功能构建。技术栈为 TypeScript harness（webhook 摄取、cron 调度、进程管理）+ agentic-pi 工作流 + pi-ai 进程内聊天；模型 provider 无关，指向 pi-ai 支持的任意 provider/model（默认 anthropic/claude-sonnet-5-5）。沙箱可选 gondolin QEMU 微虚拟机或 Docker 容器；提供 npx 安装向导、Docker Compose 部署与原生 systemd 部署三种路径。
+Last Light 是一个自托管的软件工厂系统，内含一个维护 GitHub 仓库的 AI agent，执行 issue 分诊、PR 审查、仓库健康监控，并通过 Architect→Executor→Reviewer 的开发周期构建功能。底层构建于 agentic-pi（工作流阶段）与 pi-ai（进程内聊天）之上，TypeScript harness 负责 webhook 接收、cron 调度与进程管理。通过 LASTLIGHT_MODEL 指向 pi-ai 支持的任意 provider/model（15+ 家，支持 API key 或 Codex/Claude Pro/Copilot 订阅 OAuth 登录）。部署支持 npx 向导、docker compose 或原生 systemd/gondolin 沙箱路径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Architect → Executor → Reviewer 多阶段 agent 开发循环
-- provider 无关：接入 pi-ai 的 15+ 模型提供商，另支持 Codex/Claude Pro/Copilot 订阅 OAuth 登录
-- gondolin 每阶段 QEMU 微虚拟机或 Docker 兄弟容器沙箱隔离
-- npx lastlight setup 向导生成 instance/ 部署覆盖层并启动 Docker 栈
+- Architect→Executor→Reviewer 开发周期自动化 GitHub 仓库维护
+- provider 无关：pi-ai 支持 15+ 模型服务商，含订阅 OAuth 登录
+- gondolin QEMU micro-VM / Docker / 无隔离三种沙箱模式
+- npx lastlight setup 向导一键搭建含 GitHub App、TLS 与 Slack 集成的部署
 
 ## 适用场景
 
-- 自托管一个自动分诊 issue、审查 PR 的仓库维护机器人
-- 让 AI agent 按多阶段流程在沙箱内构建功能
-- 企业内私有化部署 AI 编码流水线并管理多仓库
+- 让 agent 自动分诊 issue、审查 PR、监控仓库健康
+- 自托管一套具备审批与沙箱隔离的自动化开发流水线
+- 通过 CLI 管理和调试远程 agent 实例（无需 SSH）
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `acb15d1ddbeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cc7ecf812d29` · [字段定义](../../DATASET.md)*

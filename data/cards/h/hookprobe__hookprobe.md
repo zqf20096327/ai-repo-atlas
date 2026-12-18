@@ -1,10 +1,10 @@
 # hookprobe/hookprobe
 
-⭐ 56 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
+⭐ 56 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 个人维护
 
-**本地优先的开源安全操作系统：观察网络、检测威胁并统一管理响应**
+**面向家庭/小办公网络的本地优先安全操作系统**
 
-HookProbe OS 是一个本地优先的安全操作系统（v0.0-26 预发布，AGPL-3.0），在设备本地观察网络、识别可疑活动并将检测关联到共享证据模型，提供 Mission Control 网页界面、内置管理 shell hsh、单一配置写入器 cfgd 与所有者签名配置机制。所有管理客户端经统一 management ABI 访问设备；本地保护不以云、账号或 AI 服务为前提。当前运行在树莓派 CM5 上，仅 QEMU 验证，另有自研 RK3588 安全板卡处于设计阶段（CERN-OHL-S-2.0，硬件部分另有商业许可）。
+HookProbe OS 是一个本地优先的安全操作系统（pre-release，生产就绪度自评 63%），在单台设备上完成网络观测、威胁检测、证据关联与响应控制。核心机制包括：统一管理 ABI 与唯一配置写入者 cfgd、持有者签名密钥的配置签名与试用/回滚、hsh 管理外壳、Mission Control 网页界面、共享证据模型。本地防护不以云、账号或 AI 服务为前提；AI 仅作为可选规划器与工具型 copilot。当前运行于树莓派 CM5，自研 RK3588 板尚在设计中。家庭网络与高校研究免费，商用需商业许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ HookProbe OS 是一个本地优先的安全操作系统（v0.0-26 预发布，AG
 
 ## 能力要点
 
-- 本地检测与响应：不依赖云连接、账号或 AI 服务
-- 所有者签名的配置机制，含 trial 与自动回滚
-- 统一 management ABI：hsh shell、网页 UI、AI copilot 共用同一接口
-- 共享证据图关联资产、事件、检测与响应
+- 本地检测与强制执行，不依赖云、账号或 AI 服务
+- 签名配置机制：trial 后自动回滚到上一可用配置
+- 共享证据模型连接检测、流量、资产与响应
+- 统一管理 ABI：hsh 外壳、Web UI 与 AI copilot 共用同一接口
 
 ## 适用场景
 
-- 为家庭或小型办公室网关提供本地入侵检测
-- 在没有互联网的离线环境中运行安全防护
-- 运维人员在一个界面中追踪检测到响应的全过程
-- 在 QEMU 中构建并探索该安全操作系统
+- 家庭或小办公网络部署本地入侵检测与防护
+- 安全运维人员在单一界面完成观测、调查与响应
+- 断网环境下独立运行的本地网关防护
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ HookProbe OS 是一个本地优先的安全操作系统（v0.0-26 预发布，AG
 
 ## 证据(README 行号)
 
-> L21: HookProbe OS is designed to put practical security within reach: a local-first security operating
-> L90: authorized desired state deterministically; an optional AI planner can help turn intent into an
-> L116: |**AEGIS**|Reconciles authorized intent into system state; optional AI assists planning but does not enforce it.|
+> L41: HookProbe OS is designed to put practical security within reach: a local-first security operating
+> L91: Inspect and respond at the device, without making cloud connectivity, an account, or an AI service a
+> L109: State an outcome instead of hand-editing a pile of device settings. AEGIS is designed to reconcile
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c6d342a6c80a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5ba340a506c5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucidrains/hippoformer) · 个人维护
 
-**Hippoformer 的非官方实现：海马体启发的空间记忆与 Transformer 结合**
+**为研究者复现 Hippoformer 论文的非官方实现**
 
-由 lucidrains 维护的论文非官方 PyTorch 实现项目，对应论文《Hippoformer: Integrating Hippocampus-inspired Spatial Memory with Transformers》（匿名，2025）。README 自标注 wip（进行中）。内容仅包含项目标题与两条 BibTeX 引用（Hippoformer 论文及 Grid Cells Are Ubiquitous in Neural Networks），未见安装说明、使用方法或依赖列表。面向关注神经记忆机制模型的开发者与研究者。
+Hippoformer 论文（将海马体启发的空间记忆机制与 Transformer 结合）的非官方实现，标注为进行中（wip）。提供 2D Grid World 训练与评估脚本：训练模型并评估分布外泛化能力、绘制涌现的空间细胞。使用 uv 作为运行入口，附带论文及网格细胞相关文献的 BibTeX 引用。面向深度学习研究者，仅含训练脚本，README 未说明提供安装好的软件包。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 对应 2025 年 Hippoformer 论文的非官方实现
-- 海马体启发的空间记忆与 Transformer 结合
-- README 标注 wip，处于开发中状态
+- Hippoformer 论文的非官方 PyTorch 风格实现
+- 提供 2D Grid World 训练与评估脚本
+- 评估分布外泛化并绘制涌现空间细胞
+- 附带论文与相关文献 BibTeX 引用
 
 ## 适用场景
 
-- 跟踪论文的第三方代码实现进展
-- 研究生成式记忆架构（如记忆 token 与注意力机制）的参考代码
+- 复现 Hippoformer 论文的空间记忆实验
+- 研究 Transformer 与海马体空间机制结合
+- 在 2D 网格世界上测试分布外泛化
 
 ## 场景标签
 
- · 领域:深度学习/模型实现
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: ## Hippoformer (wip)
 > L5: Unofficial implementation of Hippoformer, Integrating Hippocampus-inspired Spatial Memory with Transformers
+> L10: $ uv run train_2d.py train # trains hippoformer on 2d grid world
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `dfe9f81acc3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d68d99cdc5fe` · [字段定义](../../DATASET.md)*

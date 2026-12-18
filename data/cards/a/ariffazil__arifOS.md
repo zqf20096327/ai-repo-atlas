@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ariffazil/arifOS) · [官网](https://arif-fazil.com) · 个人维护
 
-**给 AI agent 的独立治理内核：执行前裁决提案并留存审计收据**
+**给 AI agent 加的治理内核：执行前按十三条规则裁决**
 
-arifOS 是面向 AI agent 的模型无关治理平面：在执行前按 F1–F13 宪法底线评估 agent 的行动提案，返回裁决（SEAL/HOLD/VOID 等），保留人类否决权，并以 VAULT999 哈希链收据记录结果。它不是模型、不是 agent 框架、不是执行引擎，强调提案者/裁决者/执行者/见证者角色分离，多个裁决门为确定性 Python 代码（llm_consulted: false）。通过 MCP 服务器提供（pip 安装或托管端点），面向人类、agent、机构三类受众；README 同时公开自我检测与独立审计结果及未验证缺口清单。
+arifOS 是一个面向 AI agent 的宪法式治理内核，以 MCP 服务器形式运行：在动作执行前将提议对照十三条规定（F1–F13）评估，返回 SEAL/SABAR/HOLD/VOID 四种裁决，每次受治理动作在追加式账本 VAULT999 留下记录。设计上把理解、提议、裁决、执行、验证五种职责分离，agent 不得自行授权，人类保留最终否决权（F13）。公开 MCP 端点提供 9 个工具；作者自述部分环节尚未经独立验证。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ arifOS 是面向 AI agent 的模型无关治理平面：在执行前按 F1–F13
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 执行前对 agent 提案按 13 条宪法底线裁决，硬性确定性门不咨询 LLM
-- VAULT999 哈希链防篡改审计收据与人类否决权保留
-- 通过 MCP 提供 9 个 wire 工具，提供 PyPI 内核与 npm JS 连接器
-- README 公开自检状态、独立审计结果与未验证缺口清单
+- 执行前对照 13 条 constitutional floors 输出 SEAL/SABAR/HOLD/VOID 裁决
+- 以 MCP 服务器形式运行，任何支持 MCP 的 agent 可接入（公开端点 9 个工具）
+- VAULT999 追加式账本记录每次受治理动作
+- 人类最终否决权由 F13 保护，agent 不可自行授权
 
 ## 适用场景
 
-- 给 MCP agent 加一层执行前安全裁决与审计记录
-- 机构需要模型供应商无关的策略底线与审计链
-- 为不可逆操作（如退款、删号）设置 HOLD/VOID 人类闸门
+- 让 agent 在执行高风险操作前先经过权限裁决
+- 为多 agent 协作系统建立职责边界与可审计记录
+- 在 agent 工作流中强制不可逆操作需人工批准
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L31: **arifOS is a model-independent authority plane for AI agents.** It evaluates consequential proposals against thirt
-> L23: arifOS dihidupkan sebagai pelayan MCP (`pip install arifos`). Bilangan tool, port, dan status lantai ialah fakta ru
-> L51: **What arifOS is not:** not an AI model · not an agent framework · not an execution engine (A-FORGE executes) · not
+> L43: arifOS is a constitution with a codebase attached. It is the judging kernel of the arifOS Federation: before a cons
+> L55: arifOS runs as a Model Context Protocol (MCP) server, so any agent that speaks MCP can call it, whatever model or f
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9da3084ba489` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c2749cb911ac` · [字段定义](../../DATASET.md)*

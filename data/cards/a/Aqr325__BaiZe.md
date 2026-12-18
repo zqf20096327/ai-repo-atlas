@@ -2,9 +2,9 @@
 
 ⭐ 44 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Aqr325/BaiZe) · 个人维护 · 中文 README
 
-**给安全测试人员的 LLM 多 Agent 自主渗透测试系统**
+**自托管 LLM 多 Agent 自主渗透测试平台，全程证据留痕**
 
-BaiZe 是基于 Go 的 LLM 多 Agent 自主渗透测试系统：输入一句话目标后自动执行目标拆解、侦察、漏洞挖掘、验证与报告全流程。关键机制包括目标验收闸门、critical/high 漏洞必须附可机械复现证据、资产图与探索图的双图血缘回溯、MITM 代理逐请求留存流量，以及对话纠偏/暂停/人工审批的人在环路控制。作为 RuoJi6/ARTEX 的增强分支，新增记忆系统、子代理委派、群聊协作与 Fence 授权边界。
+基于 RuoJi6/ARTEX 的增强分支，用 Go 编写为单二进制自托管平台。planner 将一句话目标拆解为意图，多个 worker 以真实工具执行，结果写回资产图与探索图双图结构，发现绑定请求/响应证据。机制上带三层审批闸门、scope/deny 规则、token 与成本预算、人在环路纠偏、双层数据库（离线 CISA KEV 快照 + NVD/GHSA 实时同步）。依赖 PostgreSQL，模型通道由用户自配，内置 17 个任务模板与技能库，并声明仅供本地隔离环境学习研究使用。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ BaiZe 是基于 Go 的 LLM 多 Agent 自主渗透测试系统：输入一句话�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- planner/worker/mainagent 多 Agent 事件驱动闭环，跨唤醒共享 todolist 稳定推进攻击链
-- 双图架构（资产图×探索图）+ 锚点缝合，发现可回溯线索血缘
-- MITM 代理全程留痕，finding 绑定四类流量证据并版本化（sha256）
-- 三层拦截闸门（deny/judge/ask）+ 成本预算闸 + 多通道 LLM 轮询
+- planner-worker 多 Agent 闭环，双图架构（资产图 + 探索图）锚定审计链
+- 三层审批闸门（deny/judge/ask）、出网白名单、landlock 与降 uid 沙箱
+- 双层漏洞情报：内嵌 1814 条 CISA KEV 快照 + NVD/KEV/GHSA 实时同步
+- 17 个内置 Playbook 任务模板与多角色技能库
 
 ## 适用场景
 
-- 对授权目标执行一句话发起的外网暴露面渗透测试
-- 需要可回放证据链的漏洞验证与交付报告生成
-- 多 Agent 协作下的资产测绘与漏洞去重复测
+- 在本地隔离靶场让 AI Agent 自动完成侦察到报告的渗透流程
+- CTF 赛题或自建靶机的自动化夺旗与 writeup 生成
+- 对资产盘点、漏洞情报聚合与跨任务发现做统一管理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ BaiZe 是基于 Go 的 LLM 多 Agent 自主渗透测试系统：输入一句话�
 
 ## 证据(README 行号)
 
-> L5: **AI 自主渗透测试系统 · 从一句话目标到可交付漏洞报告**
-> L62: BaiZe 是一套 **LLM 多 Agent 自主渗透测试系统**：给一句话目标，它自动完成「目标拆解 → 侦察 → 漏洞挖掘 → 验证 → 报告」全流程，人随时可以插手纠偏。
-> L18: **Go 单体后端** · **Next.js 内嵌前端** · **PostgreSQL** · **多 Agent 自主推进** · **全程证据留痕** · **人在环路纠偏**
+> L5: **LLM 多 Agent 自主渗透测试系统 · Autonomous penetration testing that keeps its receipts.**
+> L15: 白泽是一套**自托管、LLM 驱动**的渗透测试平台。它不是包在扫描器外面的聊天壳：一个 **planner** 把目标拆成意图，多个 **worker** 用真实工具执行，结果写回**两张相互咬合的图**——一张是"关于目标你知
+> L21: - **自托管、模型无关。** 一个 Go 单二进制（前端内嵌）+ PostgreSQL，接你自己的 Anthropic / OpenAI 兼容端点，或本地 Ollama。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `aee3d2ba4243` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9fa621e2f7aa` · [字段定义](../../DATASET.md)*

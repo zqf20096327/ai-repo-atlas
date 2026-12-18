@@ -2,9 +2,9 @@
 
 ⭐ 62 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feuersteiner/contextrie) · [官网](https://discord.gg/2xS7TEzGvc) · 个人维护
 
-**为长程 agent 任务筛选与组织上下文的工具包**
+**给长跑 Agent 开发者的上下文筛选与编排工具包**
 
-面向 agent 工作流的上下文工程工具集，提供两条使用路径：作为库（@contextrie/core 与 @contextrie/parsers）嵌入自建 agent 系统，或作为本地 CLI 索引项目文件并按任务组装上下文到 .contextrie/context.md。机制包括索引源文件生成元数据、按任务对源进行判定、组装最终上下文；支持 --openai-base-url 指向 OpenAI 兼容服务。项目处于早期开发阶段，声明可能出现破坏性变更，使用 bun 进行本地开发。
+Contextrie 是面向长期运行 agent 工作流的上下文工程工具包：对项目文件做索引与元数据标注，按任务对来源进行判断与筛选，组合出任务专属上下文写入 .contextrie/context.md。可两种方式使用：以 @contextrie/core 与 @contextrie/parsers 作为库嵌入自有 agent 系统，或用 npm 全局安装的 CLI 索引本地文件并组合上下文。解析器支持 .csv/.md/.txt。项目声明处于早期开发阶段，可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提供库（core/parsers）与 CLI 两种使用方式
-- 索引 .csv/.md/.txt 文件并生成带元数据的源
-- 按任务判定相关源并组装上下文文件 context.md
-- 支持 --openai-base-url 对接 OpenAI 兼容服务
+- CLI 索引项目文件并按任务组合上下文到 .contextrie/context.md
+- 提供 @contextrie/core（TypeScript 契约与核心 agent）与 @contextrie/parsers（csv/md/txt 解析）
+- 支持 --openai-base-url 指向 OpenAI 兼容的服务商
+- 示例覆盖索引-判断-组合的端到端流程
 
 ## 适用场景
 
-- 长程 agent 任务中控制送入模型上下文的相关性
-- 为本地项目文件建立索引并按任务生成上下文
-- 在自己编写的 agent 系统中集成上下文组装能力
+- 为多步骤长任务 agent 系统筛选与编排任务上下文
+- 在自有 agent 代码中以库形式管理上下文来源
+- 索引本地代码库生成特定任务的摘要上下文
 
 ## 场景标签
 
-`Agent 记忆` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `208c89ee03d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a269939a9acd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jostrm/azure-enterprise-scale-ml) · 组织维护
 
-**给企业在 Azure 上部署隔离 AI 落地环境与 MLOps/GenAI 模板的工厂方案**
+**面向企业团队的 Azure AI 着陆区与 MLOps/GenAIOps 工厂模板**
 
-一个面向 Azure 的应用级落地区方案，自动化创建与管理 Dev/Stage/Prod 三环境隔离的 AI 基础设施：通过 CLI、Python SDK、Factory API、向导或 GitHub Actions/Azure DevOps 管道运行 Bicep IaC，可选启用 Foundry、Azure Machine Learning、Databricks、AI Search 等 50+ Azure 资源，配套 DataOps/MLOps/GenAIOps 模板与 147 个可复用用例模板。仅使用 GA 技术（移除 AZD/AVM），支持 Hub-Spoke 与 Virtual WAN 网络拓扑。面向企业平台团队与数据科学团队，要求已有 Azure 订阅。
+在 Azure 上部署治理化 AI 着陆区的 IaC 方案：按 Dev/Stage/Prod 环境隔离，通过 Bicep 与 GitHub Actions/Azure DevOps 流水线自动创建 Foundry、Azure Machine Learning、Databricks 等项目资源，支持订阅自动分发（subscription vending）与通过 CLI/Python SDK/API 管理工厂生命周期。附带 147 个 DataOps/MLOps/GenAIOps 用例模板，含私有联网的 Agent Chat 部署。仅使用 GA 的 Azure CLI，不采用 AZD/AVM；需已配置的模型、Entra 登录与专用网络连接，Factory 部署为前置条件。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一条受治理的生命周期 API 管理 Factory 创建、扩缩与删除
-- Dev/Stage/Prod 三环境隔离 + 私有网络（Hub-Spoke/Virtual WAN）
-- 147 个可复用用例模板覆盖 MLOps 与 GenAIOps（RAG 带引用溯源）
-- 支持 Azure Government 与 Sovereign Cloud 按配置启用
+- 一个生命周期 API（CLI/SDK/向导/Azure Function）创建、更新、删除工厂项目
+- +54 个可开关的 Azure 资源按 enable 配置增减
+- 147 个可复用用例模板覆盖 DataOps、MLOps 与 GenAIOps
+- Hub-spoke 或 Virtual WAN 私有端点网络，按团队隔离
 
 ## 适用场景
 
-- 为企业多团队搭建隔离的 AI 开发生产环境
-- 从 PoC 迁移到符合 WAF 的生产级 AI 应用
-- 按用例模板快速搭建 RAG 或 ML 端到端方案
+- 为企业多团队搭建隔离的 Dev/Stage/Prod AI 开发环境
+- 从 PoC 迁移到生产就绪的 MLOps/GenAIOps 流水线
+- 以私有网络方式部署带引用证据的 RAG 问答应用
+- 按团队自动分发订阅并集中治理监控与安全
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L32: Governed Microsoft Foundry, Azure Machine Learning and up to +54 Azure resources for full-stack development, isolat
-> L47: - **One governed lifecycle.** Create a factory, add scale sets and projects, update or delete them through one revi
-> L105: - **Supports both Github Actions or Azure Devops** as orchestrator to kick-off network calculation and the IaC (BI
+> L31:  Private, WAF-aligned full stack landing zones with AI on Azure, used since 2019.
+> L51: - **One governed lifecycle.** Create a factory, add scale sets and projects, update or delete them through one revi
+> L99: The *Factory project* can have 1 or many resources *ENABLED=True* to get a *GenAI* with *Machine Learning* baseline
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cd27e7e6f97d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0905d3c272d6` · [字段定义](../../DATASET.md)*

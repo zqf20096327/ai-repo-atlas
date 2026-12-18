@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/tianma-if/leeef-reader) · [官网](https://leeefreader.org) · 个人维护 · 中文 README
 
-**跨平台电子书阅读器：私有云加密同步与内置 MCP 供 AI 访问书库**
+**跨平台电子书阅读器，加密私有云同步与内置 MCP 服务器**
 
-面向拥有本地电子书库的读者，提供 EPUB/PDF/TXT/MOBI 等格式阅读、摘录笔记与阅读统计。通过自有 S3 兼容存储或 WebDAV 实现端到端加密的多设备同步，无需账号与订阅。桌面端内置本地 MCP 服务器（官方 Rust SDK），可接入 Claude Code、Codex 等 AI agent 执行批量导入、书库整理、去重或全文检索；支持配置任意 OpenAI 兼容 API 做跨书问答、翻译与章节摘要。桌面端提供安装包，移动端经 Google Play/App Store 分发，源码用 bun/tauri 构建。
+基于 Tauri 2 + React + Rust 的开源电子书阅读器，支持 macOS/Windows/Linux/Android/iOS。核心功能：EPUB/PDF/TXT/MOBI/AZW3/FB2 阅读与 PDF 重排、高亮批注与阅读统计；通过用户自有的 S3 兼容存储或 WebDAV 做端到端加密的多设备同步，无需账号与订阅。AI 部分：桌面端内置本地 MCP 服务器（127.0.0.1 + Bearer token + 两阶段确认），供外部 agent 管理书库、检索全文与摘录；支持配置任意 OpenAI 兼容 API 做跨书问答、翻译与章节摘要。安装方式为各平台安装包或 App Store/Google Play；开发运行需 bun。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 桌面端内置本地 MCP 服务器，支持 AI agent 执行书库整理与全文检索
-- S3 兼容存储/WebDAV 端到端加密多设备同步，无账号无订阅
-- 支持 EPUB、PDF（重排+边距裁剪）、TXT、MOBI、AZW3、FB2
-- 配置 OpenAI 兼容 API 实现跨书问答、段落解释、翻译与章节摘要
+- 内置本地 MCP 服务器，暴露库管理/全文检索/同步配置等工具，变更需两阶段确认并审计
+- 基于用户自有 S3 兼容存储或 WebDAV 的端到端加密多设备同步
+- 支持 EPUB/PDF（重排）/TXT/MOBI/AZW3/FB2，含简繁转换与 TTS 朗读
+- 配置任意 OpenAI 兼容 API 做跨书问答与段落解释、翻译、章节摘要
 
 ## 适用场景
 
-- 把本地书库和摘录作为外部知识库供 AI agent 查询引用
-- 用自有网盘在手机和电脑间加密同步阅读进度与笔记
-- 让 AI agent 批量整理书库：分类上架、规范书名作者、去重
-- 阅读时对段落做翻译解释或跨书提问
+- 用自有云存储在手机与电脑间加密同步书库、进度与批注
+- 让 AI agent 批量导入、整理、去重电子书书库
+- 从自己的书籍和摘录中检索引用，辅助写作与决策
+- 在阅读器内对选中段落做解释、翻译与章节总结
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4:  Open-source, cross-platform ebook reader with encrypted private-cloud sync and native MCP—turning your library into
-> L42: - **A two-way AI knowledge loop**: Your books and highlights form a personal knowledge base. With native MCP, exter
-> L63: - **Built-in local MCP server**: Enabled automatically on desktop (can be disabled anytime)—copy the connection con
+> L64: ## 3. Native MCP & AI
+> L66: - **Built-in local MCP server**: Enabled automatically on desktop (can be disabled anytime)—copy the connection con
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `20ebe534804e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `58159c2e80a0` · [字段定义](../../DATASET.md)*

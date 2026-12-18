@@ -2,15 +2,15 @@
 
 ⭐ 49 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AbsoluteMode/whytap) · [官网](https://whytap.ai) · 个人维护
 
-**Mac 刘海区一站式工具：听写/会议纪要/Agent/截图等合于一体**
+**Mac 刘海区集成语音听写、会议纪要与 AI Agent 的效率应用**
 
-运行在 Mac 刘海区的生产力应用，功能包括语音听写（Drop Smart/Drop Fast）、会议纪要、Notch 内 AI Agent 回答、命令审批（Case）、区域截图、HDR 亮度提升、待办与日历、通知卡片与实时数字监控。AI 部分采用 BYOK 模式，用户自带 API key，支持本地语音转写（Apple Silicon）与 OpenAI 兼容自托管服务器；提供 MCP 插件让 Claude Code 或 Codex 读写其配置。通过 Homebrew 安装，要求 macOS 14.2+，支持 Apple Silicon 与 Intel，MIT 许可。
+驻留在 macOS 刘海（notch）的效率应用，功能包括：Drop 语音听写（可自纠错）、Agent 问答、命令审批（Case）、会议纪要生成、区域截图（Shot）、剪贴板历史、待办与日历、HDR 亮度扩展、通知卡片与实时数字监控等。AI 部分采用 BYOK 模式：用户自带 API key、API 额度或自托管 OpenAI 兼容服务器，本地语音转写仅支持 Apple Silicon。通过 Homebrew 安装，提供 Claude Code 与 Codex 的 MCP 插件用于配置与管理。要求 macOS 14.2+，无账号、无遥测，Apache-2.0 开源核心。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 语音听写支持口误修正与自定义输出语言/词表
-- MCP 插件接入 Claude Code/Codex，可由 Agent 修改设置
-- BYOK 模式：使用自有 key、本地转写或自托管服务器
-- 集成待办/日历、通知监控、历史检索等系统工具
+- 语音听写与会议纪要在刘海区完成，支持输出语言与自定义词表
+- BYOK 模式：自带 key/额度或自托管 OpenAI 兼容服务器，本地语音转写（Apple Silicon）
+- 提供 Claude Code / Codex 的 MCP 插件，可代为修改设置与切换模型
+- 无账号、零遥测，Developer ID 签名公证
 
 ## 适用场景
 
-- 用语音在任意输入框口述文字并即时修正
-- 将通话转成会议纪要与待办任务
-- 在刘海区直接向 AI 提问并审批命令
-- 让 Claude Code 帮忙配置模型与提供商
+- 在 Mac 上用语音代替付费听写服务
+- 会议通话后自动生成待办与下一步事项
+- 用 Claude Code 或 Codex 代为管理应用配置
+- 用一个免费应用替代多个付费订阅工具
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L9:  macOS 14.2+ &nbsp;·&nbsp; Apple Silicon &amp; Intel &nbsp;·&nbsp; Developer ID Signed &amp; Notarized &nbsp;·&nbsp;
-> L99:  Your own keys (BYOK, billed by the provider); Local speech-to-text (on this Mac, Apple Silicon); Self-hosted (Open
-> L71:  Ask Claude Code or Codex to work with Whytap for you.
+> L3:  The macOS productivity app, built for your&nbsp;harness.
+> L101:  Your own keys (BYOK, billed by the provider); Local speech-to-text (on this Mac, Apple Silicon); Self-hosted (Ope
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `c5d8dda37930` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `30471422b01a` · [字段定义](../../DATASET.md)*

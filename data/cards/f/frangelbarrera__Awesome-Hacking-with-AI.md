@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) · 个人维护
 
-**面向安全从业者的 AI 安全资源策展指南**
+**面向安全从业者的 AI 安全资源编目指南**
 
-一份围绕「AI for security」与「Security for AI」两条主线的资源清单，按基础治理框架、LLM/RAG/Agent 安全、MCP 安全、AI 红队与评测等章节组织，每条资源附类型与说明，并给出按读者目标导航的路径表。明确面向安全从业者、AI 工程师、研究者、教育者与授权红队，要求所有实操限于授权场景，不提供未授权入侵、恶意软件部署等指引。MIT 许可，接受 PR。
+一份以证据为导向的策展清单，组织'AI 用于安全'与'AI 系统安全'两条路径的资源：涵盖基础治理与威胁分类（OWASP、NIST、MITRE ATLAS）、LLM/RAG/Agent 安全、MCP 安全、模型与数据集适配、基准评测、CTF 学习环境等，并为每条资源标注 Established/Stable/Experimental 等编辑状态标签。面向安全从业者、AI 工程师、研究者与授权红队，强调授权与合规使用，文档主体位于 docs/ 目录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按两条主线组织：AI 赋能安全与 AI 系统自身安全
-- 收录 OWASP/NIST/MITRE ATLAS 等治理框架与威胁分类资源
-- LLM/RAG/Agent 与 MCP 安全资源分节列出（Promptfoo、Garak、PyRIT、MSB 等）
-- 明确授权使用边界与负责任披露指引
+- 双路径组织：AI for security 与 Security for AI systems
+- 编辑状态标签区分已确立指南/研究产物/实验性资源等
+- 收录 OWASP、NIST、MITRE、CISA 等治理与威胁分类资源
+- 要求资源使用前进行授权确认与依赖审查
 
 ## 适用场景
 
-- 为加固 LLM/RAG/Agent 应用查找安全指南与基准
-- 搭建授权范围内的 AI 红队评测流程
-- 系统学习 AI 安全并配合 CTF/练习环境实践
-- 评估 MCP 服务器的安全风险后再接入
+- 为 LLM 或 Agent 应用建立安全评估知识框架
+- 查找 AI 红队测试与安全评测工具的入选参考
+- 为团队选择 AI 安全治理标准与威胁分类模型
 
 ## 场景标签
 
-`精选清单` `网络安全` `模型评测` · 领域:评测与运维
+`精选清单` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: > A curated, evidence-led guide to **AI for security** and **security for AI systems**. It brings together authorize
-> L11: This repository is for security practitioners, AI engineers, researchers, educators, and authorized red teams. It i
+> L15: Use this README as the primary catalogue. The sections below are intentionally visible here so that readers can dis
+> L46: The collection follows two complementary paths. **AI for security** concerns how AI can improve code review, vulner
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `713edbf404d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `74ef2904eda2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dannwaneri/seo-agent) · 个人维护
 
-**本地 SEO 审计 agent：真实浏览器巡检与多引擎 AI 引用追踪**
+**本地运行的 SEO 审计 agent：真实浏览器检查与多引擎 AI 引用追踪**
 
-基于 Python、Browser Use（Playwright 驱动的真实 Chromium）与 Claude API 的本地 SEO 工具：访问 URL 提取 title/description/H1/canonical，异步检查同域死链，按 PASS/FAIL 规则输出 report.json 与纯文本摘要，支持中断续跑与多项目隔离。另含独立模块：外链质量评分、GSC 快速机会分析、内链相关性评分、主题聚类审计、SearchApi SERP 特征检测，以及跨 Claude/ChatGPT/Gemini/Perplexity/Copilot 五引擎的域名引用可见性检测。需自备 ANTHROPIC_API_KEY 与 SEARCHAPI_KEY，默认路由 Claude Sonnet，--tiered 可先走低成本检查。
+基于 Python、Browser Use 与 Claude API 的本地 SEO 审计工具：用 Playwright 驱动真实 Chromium 浏览器访问页面，提取 title/H1/canonical 等信号，异步检测死链、评分外链、解析 Search Console 导出找 quick wins、映射内链聚类，并通过 SearchApi 查询 Claude/ChatGPT/Gemini/Perplexity/Bing Copilot 五个引擎检查域名是否被引用。结果增量写入 JSON，中断可续跑，支持多项目隔离与分成本级路由。核心审计与 agent-audit 模块需 ANTHROPIC_API_KEY，SERP 与多引擎可见性检查需 SEARCHAPI_KEY。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 真实 Chromium 浏览器访问页面，非 headless 抓取，边缘场景可暂停人工介入
-- 五引擎 LLM 可见性检测：检查域名是否被 Claude/ChatGPT/Gemini/Perplexity/Copilot 引用
-- 外链评分（利基相关性 50%/流量质量 30%/垃圾信号 20%）与内链相关性评分
-- 状态写入扁平 JSON，中断后可从断点续跑
+- 真实 Chromium 浏览器访问页面，增量写 report.json，中断可续跑
+- llm-visibility 模块查询五个 AI 引擎并输出每引擎可见性分与引用矩阵
+- 外链三轴评分（相关性50%/流量30%/垃圾分-20%）与五档分级
+- agent-audit 模式由 Claude 运行最多 8 轮工具调用循环，可用 Sentry 追踪
 
 ## 适用场景
 
-- 对自己的站点做 SEO 巡检，找出死链、缺失 canonical、孤儿页等问题
-- 检查域名在 ChatGPT、Perplexity 等 AI 引擎回答中的被引用情况
-- 分析 Search Console 导出数据，定位快速优化机会与关键词蚕食
-- 评分外链来源域名与候选内链页面的价值
+- 批量审计自己网站的页面 SEO 信号与死链
+- 检查域名在 ChatGPT/Gemini/Perplexity 等引擎回答中是否被引用
+- 从 Search Console 导出中找出内耗查询与低 CTR 机会词
+- 评估外链域名清单的质量分级
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L3: A local SEO co-pilot built with Python, Browser Use, and the Claude API. Visits real pages in a visible browser wind
-> L36: - Anthropic Claude API — structured SEO signal extraction (Haiku for modules, Sonnet for core)
+> L44: - `llm-visibility` — query Claude, ChatGPT, Gemini, Perplexity, and Bing Copilot with your target queries and check
+> L49: - Anthropic Claude API — structured SEO signal extraction (Haiku for modules, Sonnet for core)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `f1440f5a33d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5966bfc6c0ad` · [字段定义](../../DATASET.md)*

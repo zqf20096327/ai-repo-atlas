@@ -2,9 +2,9 @@
 
 ⭐ 52 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
 
-**给 VS2022 开发者的右键 AI 编码助手扩展**
+**Visual Studio 右键 AI 编码扩展：生成/重构/测试/审查**
 
-Visual Studio 2022/2026 的 VSIX 扩展，通过右键上下文菜单在 IDE 内提供代码生成、重构、注释与 XML 文档、单元测试生成、解释、安全审查与性能分析命令。支持 OpenAI、Azure AI、Anthropic 与 Ollama（本地或云）四种提供商，可在选项页切换；自研的有界源码收集器为 C# 项目收集依赖与调用方上下文，配合预算上限（声明数、字符数、时限）。响应先在 Chat 窗口展示，编辑操作经 diff 预览后由用户手动应用。要求 VS 2022 17.10+ 与 Roslyn 4.10+ 工作区。
+面向 Visual Studio 2022/2026 用户的 VSIX 扩展，通过右键菜单在 IDE 内调用大模型完成代码生成、注释与 XML 文档生成、重构、代码解释、安全检查、性能分析与单元测试生成。支持 OpenAI、Azure AI、Anthropic 与 Ollama（本地或云）四种提供方，可在选项页切换；所有响应先在 Chat 窗口展示，经 diff 预览后手动应用。C# 场景使用 Roslyn 工作区 API 做依赖与调用方分析，分析范围有明确的预算上限。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Visual Studio 2022/2026 的 VSIX 扩展，通过右键上下文菜单在 IDE 内
 
 ## 能力要点
 
-- 右键触发代码生成/重构/注释/测试/安全/性能 8 类命令
-- 支持 OpenAI、Azure AI、Anthropic、Ollama（本地或云）四种提供商
-- C# 项目内有界源码收集：依赖与调用方上下文带预算上限
-- 响应经 Chat 预览与 diff，由用户确认后才应用
+- 右键菜单触发 8 类命令：Code It、Refactor、Explain、Security Check、Add Unit Tests 等
+- 支持 OpenAI/Azure AI/Anthropic/Ollama 四提供方及任意 OpenAI 兼容端点
+- 响应先入 Chat 窗口，经 diff 预览手动 Apply，不自动改文件
+- C# 安全检查与性能分析基于 Roslyn 收集依赖源码与调用方，带预算上限
 
 ## 适用场景
 
-- 在 Visual Studio 里右键为选中代码补全实现或生成单元测试
-- 对选中的 C# 代码做安全与性能的 AI 辅助静态审查
-- 通过本地 Ollama 在内网环境使用 AI 编码命令
+- 写代码时右键生成方法实现或单元测试
+- 为公开 API 批量补 XML 文档注释
+- 提交前对涉及加密/用户数据的代码做 AI 辅助安全审查
+- 本地 Ollama 模型离线辅助编码
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6e47a3d6e4af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `899813345716` · [字段定义](../../DATASET.md)*

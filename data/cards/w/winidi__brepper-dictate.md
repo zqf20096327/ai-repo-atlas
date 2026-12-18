@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/winidi/brepper-dictate) · [官网](https://brepper.com) · 个人维护
 
-**Windows/Linux 离线语音输入工具：按键说话并选择文字去向**
+**按键说话的离线语音输入工具，可转文字/邮件/翻译/问自己的 agent**
 
-按住热键说话、松开后在指针处的圆环菜单中选择输出形式：原样输入、润色文本、英文翻译、成套邮件、短消息，或将问题连同所选窗口内容交给自己的 AI agent。语音识别在本地 CPU 上由 NVIDIA Parakeet 模型完成（德语或 25 种欧洲语言），写作辅助由本地 llama.cpp/Gemma 4 或已有 Ollama/LM Studio 承担。Windows 提供 exe 安装包，Debian 系提供 deb，其他 Linux 提供 AppImage；Android 端可经 WireGuard 端到端加密把语音转发到自己的 PC 识别。首次启动下载约 650 MB 语音模型，此后离线运行。
+面向 Windows 与 Linux 的离线语音听写桌面应用：按住按键说话，在鼠标指针处的圆形菜单选择输出形态——原文输入、润色文本、英文翻译、完整邮件、短消息，或把问题连同选中的窗口内容发给自己的 AI agent。语音识别在本地 CPU 上由 NVIDIA Parakeet 模型完成，写作辅助默认用 llama.cpp 运行的小型本地模型，也可指向已有的 Ollama 或 LM Studio。Android 端可经 WireGuard 端到端加密把语音发到自己的 PC 识别。提供 exe/deb/AppImage 安装包与源码构建，AGPLv3 附附加条款。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地 CPU 语音识别（Parakeet，无需联网、无账号）
-- 指针圆环菜单选择输出：原文/润色/翻译/邮件/短消息
-- 窗口内容附带提问，可接入 Claude Code、Ollama 等 OpenAI 兼容 agent
-- Android 端经 WireGuard 直连 PC 远程听写
+- 本地 Parakeet 模型语音识别：德语及 25 种欧洲语言，无账户无遥测
+- 圆形菜单选择输出：逐字/润色/翻译/邮件/短消息/自定 8 个切片
+- 可接入 Hermes、Claude Code、Ollama、LM Studio 等 OpenAI 兼容 agent，附带窗口截图与划选文本
+- Android 手机经配对二维码与 WireGuard 加密连接，通过 PC 完成识别
 
 ## 适用场景
 
-- 在任意应用中按键说话代替打字
-- 口述生成完整邮件或翻译文本
-- 对着屏幕上的窗口向自己的 agent 提问
-- 手机通过 PC 实现隐私优先的远程听写
+- 在任意应用中按键口述并直接落成文字或邮件
+- 离线环境下做德语等欧洲语言的本地语音输入
+- 对着屏幕上的窗口用语音向自己的 agent 提问
+- 用手机通过自己 PC 的模型做隐私听写
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7: Offline voice dictation for Windows and Linux that types, writes emails, translates,
 > L18: Brepper is an open-source alternative to cloud dictation apps like Wispr Flow. Your voice is turned into text **on 
-> L77: - **Speech is recognized on your CPU.** German (parakeet-primeline) or 25 European languages (Parakeet TDT v3). Clo
+> L78: - **Speech is recognized on your CPU.** German (parakeet-primeline) or 25 European languages (Parakeet TDT v3). Clo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `e514ee119b96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `94c5354352cd` · [字段定义](../../DATASET.md)*

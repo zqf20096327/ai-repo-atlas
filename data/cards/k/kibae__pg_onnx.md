@@ -2,15 +2,15 @@
 
 ⭐ 63 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kibae/pg_onnx) · 个人维护
 
-**PostgreSQL 扩展：在库内对 ONNX 模型执行 ML 推理**
+**让 PostgreSQL 直接执行 ONNX 模型推理的扩展**
 
-将 ONNX Runtime 集成进 PostgreSQL 的扩展：以 SQL 函数导入/管理 ONNX 模型文件、创建与执行推理会话，直接在数据库内用数据完成 ML 推理。架构上以后台 worker 运行 onnxruntime-server，避免每个客户端连接进程各自加载推理引擎导致内存耗尽，每个 ONNX 文件复用会话。支持 Ubuntu/macOS、PostgreSQL 13-18，可选 CUDA 12.x/13.x 与 cuDNN 支持英伟达 GPU，支持 onnxruntime-extensions 自定义算子，并给出配合 BEFORE INSERT 触发器写入推理结果的用法。
+将 ONNX Runtime 集成到 PostgreSQL 的扩展：以 SQL 函数导入 ONNX 模型文件、创建/销毁推理会话并执行推理，把数据库内数据的推理结果直接返回在查询中，可与触发器组合在数据写入时更新列。架构上以后台 worker 运行 onnxruntime-server，按 ONNX 文件创建与回收会话，避免每个客户端连接进程各自持有运行时导致内存耗尽。支持 onnxruntime-extensions 自定义算子，编译需 PostgreSQL>=13、ONNX Runtime、Boost、CMake，CUDA 为可选。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SQL 函数导入 ONNX 模型并执行推理（import/session/execute 系列）
-- onnxruntime-server 后台 worker 复用会话，避免多进程内存耗尽
-- 可选 CUDA 12.x/13.x + cuDNN 9.x 的 GPU 支持
-- 支持 onnxruntime-extensions 自定义算子库
+- 提供导入/管理模型与创建/执行会话的 SQL 函数集
+- onnxruntime-server 作为后台 worker，按 ONNX 文件复用会话
+- 支持触发器场景下用推理结果更新数据列
+- 支持 onnxruntime-extensions 自定义算子加载
 
 ## 适用场景
 
-- 数据入库时通过触发器自动写入模型推理结果列
-- 在数据库内对表数据直接执行 ML 模型推理
-- 需要 GPU 推理但不想为每个连接进程加载模型
+- 在 SQL 查询中直接对表内数据执行 ONNX 模型推理
+- 数据插入时通过触发器自动写入模型预测结果
+- 在数据库侧管理多个 ONNX 模型的版本与会话
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: - **ONNX Runtime integrated with PostgreSQL. Perform ML inference with data in your database.**
-> L9:  run out of memory. pg_onnx runs **onnxruntime-server** as a background
-> L49: - ONNX Runtime
+> L125: - Provides several functions for importing ONNX file and executing and managing it.
+> L149: - Import an ONNX file and get the inference results.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `12c58c435b9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3ee1bcfae348` · [字段定义](../../DATASET.md)*

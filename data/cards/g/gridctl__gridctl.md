@@ -1,10 +1,10 @@
 # gridctl/gridctl
 
-⭐ 48 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gridctl/gridctl) · 个人维护
+⭐ 48 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
 
-**把 MCP 服务器栈声明为文件并通过单一网关运行的工具**
+**AI agent 的 MCP 服务器与技能 IaC 管理网关**
 
-Gridctl 用 YAML 声明一组 MCP 服务器，启动后经统一网关暴露工具，并维护 Agent Skills 与 agent 定义注册表；通过 projection 将技能、规则和网关接线写入所选客户端，支持 lockfile 追踪与 git pack 导入。提供 Stack as Code 校验/plan/漂移检测、生成的 Python 容器、hardened 执行模式、用量观测（gridctl optimize）与输出格式转换（JSON/TOON/CSV）。它不运行 agent 的规划或模型循环；运行需要 Docker 或 Podman。安装方式包括安装脚本、Homebrew、预编译二进制与源码构建。
+以声明式 YAML（stack.yaml）定义 MCP 服务器、技能与 agent 配置并纳入 Git 管理，通过本地网关统一路由多个 AI 助手的工具调用。关键机制：运行时按策略放行/拦截工具调用、首次接触记录工具定义并在变更时告警或阻止的 Schema Pinning、通过 gridctl link 将网关地址写入 Claude Code/Cursor 等客户端配置。服务器运行时支持本地进程、Docker/Podman 容器、SSH、远程 MCP 与 OpenAPI 服务。限制：策略按工具名匹配而非参数，绕过网关的调用不受策略约束。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Gridctl 用 YAML 声明一组 MCP 服务器，启动后经统一网关暴露工�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@ Gridctl 用 YAML 声明一组 MCP 服务器，启动后经统一网关暴露工�
 
 ## 能力要点
 
-- YAML 声明 MCP 服务器栈，apply/status/destroy 生命周期管理
-- gridctl link/import 自动检测并接入 17 种客户端
-- gridctl optimize 输出用量发现与 token 影响估算
-- output_format 支持 TOON/CSV 转换以降低 token 消耗
+- stack.yaml 声明式定义 MCP 服务器，plan/apply 工作流类似 Terraform
+- 运行时策略按工具名放行或拦截调用，支持 OAuth、身份范围与速率限制
+- Schema Pinning 记录工具定义，变更时告警或阻止待审
+- skills/agents/hooks/rules 经 Git-backed packs 分发并同步到指定客户端
 
 ## 适用场景
 
-- 把团队共享的 MCP 服务器配置纳入版本控制
-- 为多个 LLM 客户端统一注入网关与技能配置
-- 大规模工具栈下做白名单、分组与调用策略控制
+- 多个 AI 助手共享同一组 MCP 服务器，免去逐个改配置文件
+- 在网关层对助手可调用的工具做访问控制与审计
+- 将技能与 agent 配置随代码一起做版本审查与团队分发
+- 排查哪些工具消耗最多 token 并查看调用链路
 
 ## 场景标签
 
- · 领域:AI 基础设施/MCP 工具链
+ · 领域:AI 基础设施/MCP 编排
 
 ## 证据(README 行号)
 
-> L18: Gridctl defines a stack of MCP servers in YAML, starts them, and exposes them through one gateway. Alongside the ga
-> L34: Gridctl does not run the agent's planning or model loop. Use an agent runtime of your choice over the gateway, and 
-> L112: Supported clients: Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, Gemini, Antigravity, OpenCode, Grok Bui
+> L5:  Define your MCP servers, skills, and agent configuration in Git. Enforce tool access policies at runtime.
+> L104: Your AI assistant decides which tools to call. gridctl checks each call against your configured policies and rate 
+> L19: Adding an MCP server to Claude Code, Cursor, and OpenCode usually means editing three configuration files. With gri
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `a3ab3731bb91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0b39468f547c` · [字段定义](../../DATASET.md)*

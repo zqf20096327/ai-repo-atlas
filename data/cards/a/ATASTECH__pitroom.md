@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ATASTECH/pitroom) · [官网](https://www.npmjs.com/package/pitroom) · 组织维护
 
-**为编码 agent 分派廉价并行 worker 的开发工作流工具**
+**为贵价编码 agent 配免费工人的任务分发 CLI**
 
-Pitroom 以 CLI 形式运行：主 agent 保留决策权，把阅读、修复、测试、审查等任务分派给多个廉价 worker CLI 并行执行，worker 只回传答案、精确 diff 和收据（tokens、压缩比、成本估算）。worker 引用的 path:line 会在磁盘上核验；内置 git guard 禁止 commit/push/reset 等操作，支持 isolate 模式私有副本运行后以补丁交付。提供 fallback worker 链、dashboard 历史与统计页、14 个 Agent Skills 及 Claude Code/Codex 插件，模型不硬编码，使用 worker CLI 默认模型。
+Pitroom 是一个 TypeScript CLI，把编码 agent 的读取、修复、测试与审查交给并行运行的廉价 worker CLI（OpenCode、Codex、Claude Code、Gemini CLI、Qwen Code、Kilo Code、Antigravity、Cursor CLI）执行，agent 只收到答案、精确 diff 与回执。机制包括引用 path:line 的磁盘核验、git guard 阻止 commit/push/reset、isolate 隔离副本、fallback 工人链、最多 20 个并行 worker、本地 dashboard 与历史/统计。不硬编码模型，使用 worker CLI 的默认模型，记录存于 ~/.local/state。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pitroom 以 CLI 形式运行：主 agent 保留决策权，把阅读、修复、
 
 ## 能力要点
 
-- 多 worker 并行（默认最多 20 个）与跨 CLI 混合、fallback 链自动降级
-- worker 引用的 path:line 在磁盘核验后才被主 agent 采信
-- git guard 与权限地板：禁止改历史、sudo、发布、读密钥文件
-- 仪表盘展示运行、历史、统计，零运行时依赖的 TypeScript CLI
+- 支持 8 种 worker CLI，可混用并跨 CLI 设 fallback 链
+- 引用的 path:line 在磁盘核验，agent 免于重读文件
+- git guard 与权限地板：无 commit/push/reset、无 sudo、拒绝删文件补丁
+- 本地 dashboard 展示运行、diff、历史与统计，零运行时依赖
 
 ## 适用场景
 
-- 让主编码 agent 把大量代码阅读和审查外包给免费/廉价模型并行完成
-- 混合使用多个 worker CLI 并为限速模型配置 fallback 链
-- 在后台跑隔离补丁任务，事后审查并精确 apply/revert
+- 让主 agent 把代码阅读与审查委派给免费模型 worker 并行执行
+- 统计并展示主模型节省的 token 开销（savings 卡片）
+- 在脏工作树中精确应用/回滚 worker 的隔离补丁
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Pitroom 以 CLI 形式运行：主 agent 保留决策权，把阅读、修复、
 
 ## 证据(README 行号)
 
+> L7: Model-agnostic · Verified answers · Receipts, not vibes · OpenCode / Codex / Claude Code / Gemini CLI / Qwen Code / 
 > L40: > **Your agent stays in the driver's seat. A pit crew of cheap workers does the legwork in parallel, while your age
 > L50: OpenCode, Codex CLI, Claude Code, Gemini CLI, Qwen Code, Kilo Code, Antigravity CLI and Cursor CLI (the last two be
-> L79: - **Works with any agent.** Fourteen Agent Skills: the superpowers development workflow run by workers, plus delega
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8c603fae6c12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `929cbf7ad5c3` · [字段定义](../../DATASET.md)*

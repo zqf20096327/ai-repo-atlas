@@ -2,9 +2,9 @@
 
 ⭐ 49 · Rust · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
 
-**面向开发者的形式化验证安全扫描工具**
+**AI agent 驱动的安全扫描器：以形式化属性核验安全承诺**
 
-Parsentry 是一个结合形式化验证与静态分析的安全扫描工具，定位为规模化治理（Governance at Scale）：将承诺转化为属性、代码本身也被规范描述、每个资产对自身负责，声称支持任意输入与任意框架，并能在用户本机上以常驻编码代理方式运行、自动探索扫描候选拓展发现。README 通过 coding agent 粘贴指令安装 setup skill 来部署，采用 AGPL-3.0 许可。信息有限，以官方站点、指南与架构文档为补充。
+Parsentry 将安全承诺转化为可检查的属性，对代码与系统进行扫描并输出发现结果；支持在 --model 目录中以 JSON Pointer 检查项核验运维事实（facts.json 快照，含 equals/max_age 等规则与 SHA-256 记录）。接入方式为向编码 agent 粘贴 SKILL.md 指令以在本机安装并常驻运行，自动探索扫描候选。提供可选独立 collector 将认证快照存入 R2/S3。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Parsentry 是一个结合形式化验证与静态分析的安全扫描工具，�
 
 ## 能力要点
 
-- 承诺（promises）转化为可验证属性的形式化安全检查
-- 以 SKILL.md 安装到编码代理并常驻本机自动扫描
-- 声称支持任意输入与任意框架
-- AGPL-3.0 开源许可并提供在线 demo
+- 承诺转化为属性（promises become properties）的核验机制
+- 基于 JSON Pointer 的事实检查：equals/max_age/SHA-256 记录
+- 向编码 agent 粘贴 SKILL.md 即可安装并常驻本机扫描
+- 可选 collector 将认证快照存储至 R2/S3
 
 ## 适用场景
 
-- 对代码资产做形式化属性验证的安全检查
-- 在本机常驻运行自动化安全扫描与发现报告
-- 按隐私策略等要求对资产做合规性核查
+- 对本机代码库执行自动化安全扫描并报告发现
+- 以属性检查核验隐私政策等合规承诺是否落实
+- 用快照证据（含时效限制）复核运维控制项
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L16: https://github.com/HikaruEgashira/parsentry/blob/main/skills/setup-parsentry/SKILL.md を読み、parsentry をこの端末に導入して常時起動し
-> L29: - It improves itself
+> L5: **Recursively Self-improving Security for "Governance at Scale"**
+> L13: Open your coding agent and paste:
+> L39: Use the actual observation time (UTC Unix seconds, integer), not the rescan time. Omit unknown observations or use 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f470224b830a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `66d85626c708` · [字段定义](../../DATASET.md)*

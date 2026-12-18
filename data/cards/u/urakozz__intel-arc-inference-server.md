@@ -2,9 +2,9 @@
 
 ⭐ 62 · C++ · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
-**面向 Intel Arc Pro B70 的本地 LLM 推理服务器**
+**面向 Intel Arc Pro B70 的手写内核 LLM 推理服务器**
 
-为一张或两张 Intel Arc Pro B70 卡编写的 LLM 推理服务器，从零实现，使用手写 Level Zero/OpenCL 内核，不依赖 PyTorch 与 vLLM。提供 OpenAI 兼容 API，支持投机解码、前缀缓存、int8 KV 缓存、单卡/双卡 tp/pp/replica 并行与多并发请求。运行 Qwen4-35B-A3B、Qwen3.8-Flash-Next、Inkling 2 Mini、Qwen3.8-27B 等模型。通过 Docker 镜像或 tarball 分发，也可源码编译。AGPL-3.0 许可，另提供商业许可。
+为 Intel Arc Pro B70 显卡从零编写的 LLM 推理服务器：每个模型配手写 Level Zero 内核，底层不使用 PyTorch 或 vLLM，对外提供 OpenAI 兼容 API。内置 MTP/DFlash 2/DSpark/DSpine 等草稿机制加速生成，支持多卡 tp/replica 部署、每卡最多 4 个并发请求、int8 KV cache 扩展上下文（最高两卡 1M tokens），通过 --max-num-seqs 一个参数推导其余配置。面向在 Linux 上使用 Intel Arc 显卡运行编码 agent 会话的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手写 Level Zero/OpenCL 内核，不依赖 PyTorch 与 vLLM
-- 默认开启投机解码与前缀缓存，支持热切换（/v1/control/reconfigure）
-- OpenAI 兼容 API，支持 tp/pp/replica 并行与最多 8 并发请求
-- 支持最长 1M token 上下文（模型与配置相关）
+- 手写 Level Zero 内核，不依赖 PyTorch 或 vLLM
+- OpenAI 兼容 API，运行中可热切换草稿器
+- 多卡 tp/replica 部署，单卡最高 4 并发请求，int8 KV cache 扩展至 1M 上下文
+- 提供 Docker 镜像、tarball 二进制与源码构建三种安装方式
 
 ## 适用场景
 
-- 为 coding agent（如 opencode）提供本地 OpenAI 兼容推理后端
-- 在 Intel Arc Pro B70 上本地运行 Qwen 系列与 Inkling 模型
-- 单卡 32GB 环境下运行长上下文模型
+- 在 Intel Arc Pro B70 上本地部署 Qwen 系列模型服务编码 agent
+- 多卡环境下高吞吐预填充与长上下文推理
+- 为多 agent 会话共享单卡 KV cache 与前缀缓存
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A fast LLM server for one or two Intel Arc Pro B70 cards, written from scratch.** Hand-written Level Zero / OpenCL
-> L4: kernels tuned for each model it runs - no PyTorch, no vLLM underneath - and an OpenAI-compatible API built for long
-> L115: # an OpenAI-compatible server on port 8000 (built from source: ./build/src/cli/b70-serve in place of $B70);
+> L3: **A fast LLM server for Intel Arc Pro B70 cards, written from scratch.**
+> L5: Hand-written Level Zero kernels for every model it runs, no PyTorch or vLLM underneath, and an OpenAI-compatible
+> L155: That serves an OpenAI-compatible API on port 8000. `GET /health` answers 503 while the model loads and 200 once it
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c94c317d3057` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `06286bb873cc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dwim-sh/dwim) · [官网](https://dwim.sh) · 个人维护
 
-**本地优先的可控编码 agent：Rust 单程序含推理引擎**
+**本地优先的可控编码 Agent：Rust 单程序含推理引擎**
 
-dwim 将 agent harness 与本地推理引擎合于一个 Rust 程序，默认在本机运行、无需 API key，也可按需切换到 OpenRouter、Vercel AI Gateway 等托管或自建 llama.cpp/vLLM 服务器，会话在本机与云端间迁移且保留对话。默认模型 Inkling-2-Mini（26B 参数、激活 3.4B），支持 Metal/CUDA/Vulkan，需 32 GiB 内存，模型约 17.6 GB 首次使用时下载。README 提示 agent 会执行 shell 命令，建议在沙箱中运行，并给出与 OpenCode 在 SWE-bench Verified Mini 上的单次运行对比数据。
+用 Rust 编写的命令行编码 Agent，将 agent 框架与本地推理引擎合并为一个程序，默认在本机运行推理，无需 API key 且数据不出本机；需要时可切换到 OpenRouter、AI Gateway 等云端主机或自建 llama.cpp/vLLM 服务器，会话可在本地与云端间迁移而不丢失对话。首次使用时下载 17.6 GB 模型到 Hugging Face 缓存，需 32 GiB 内存。因会直接执行 shell 命令，README 建议在沙箱或虚拟机中运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ dwim 将 agent harness 与本地推理引擎合于一个 Rust 程序，默认在
 
 ## 能力要点
 
-- harness 与本地推理引擎合一的 Rust 单程序，本地默认无 API key
-- Inkling-2-Mini 支持 Metal、CUDA、Vulkan 三种后端
-- 会话可在本机、云托管与自建 llama.cpp/vLLM 服务器间迁移
-- dwim --bench 可在本机测量提示读取与回复生成速度
+- 本地默认推理：Inkling-2-Mini（26B 参数、3.4B 激活）运行于 Metal、CUDA 或 Vulkan
+- 支持云端主机（OpenRouter、Vercel AI Gateway）与自建 llama.cpp/vLLM 服务器
+- 会话可在本机与云端之间移动而不丢失对话
+- 执行命令前不询问，README 建议在容器或虚拟机中运行
 
 ## 适用场景
 
-- 在本地离线环境下用终端 agent 读写代码、执行命令
-- 同一会话在本机与云端推理之间切换
-- 用自建 llama.cpp/vLLM 服务器运行 Inkling 2 或 Qwen3.8
+- 在本地离线环境下用自然语言完成代码修改与探索
+- 同一会话在本地与云端模型间切换使用
+- 在项目目录中让模型读文件、执行命令并回答问题
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ dwim 将 agent harness 与本地推理引擎合于一个 Rust 程序，默认在
 
 > L7: **A coding agent you control.**
 > L9: The harness and local inference engine, in one Rust program. Local by
-> L63: Run `dwim` in a project directory. It opens a shell: type what you want, and
+> L10: default — no API key and nothing leaves your machine. Cloud on demand to
+> L66: Run `dwim` in a project directory. It opens a shell: type what you want, and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e7f1949ce0d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `463911a03c96` · [字段定义](../../DATASET.md)*

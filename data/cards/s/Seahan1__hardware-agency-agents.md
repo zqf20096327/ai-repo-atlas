@@ -2,9 +2,9 @@
 
 ⭐ 49 · PowerShell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
 
-**为 AI agent 提供硬件工程角色技能文档库（48+16 技能）**
+**硬件工程师角色技能库：为 AI agent 提供 PCB/电源/EMC 等领域技能文档**
 
-按真实工程角色组织的硬件工程技能文档集，覆盖 PCB 实现、嵌入式硬件、电源、EMC/合规、验证、SoC/FPGA 平台与通信接口等 8 个领域，共 48 个角色技能加 16 个设计评审技能，中英文同步维护。每个技能文档描述角色边界、技术约束、工作流与交付物，用于为 Codex 或 Claude Code 等 agent 安装并作为工程角色模板，辅助原理图评审、约束分析、调试假设与验证计划。README 声明其非任何平台的官方内置库，结论仍需对照数据手册与标准验证。
+由 51 个硬件角色技能、8 个设计评审技能和 5 个专项技能构成的技能文档库，覆盖 PCB 实现、嵌入式硬件、电源、热与机械协同设计、EMC/合规、验证、SoC/FPGA 与通信接口等 10 个工程领域，全部提供中英双语版本。安装方式为 shell 脚本（macOS/Linux/Git Bash）或 PowerShell（Windows），可按角色与语言过滤安装，支持 Codex 与 Claude Code 两类 agent。数据表/BOM/原理图评审可直接基于用户提供的文件工作，另有 KiCad CLI、JLCEDA Pro MCP、LCSC MCP 三个可选工具集成。仓库声明其内容仅作讨论与评审参考，非官方内置库。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 48 个硬件角色技能加 16 个设计评审技能，中英双语
-- 覆盖 8 个工程领域（PCB/嵌入式/电源/EMC/验证/平台/接口等）
-- 提供 zsh/PowerShell 安装脚本，支持 Codex 与 Claude Code
-- 按任务边界选择主技能并组合相邻支持技能的使用方法
+- 51 个角色技能 + 8 个设计评审技能 + 5 个专项技能，中英双语同步维护
+- 专项技能可分析数据表、BOM、原理图、日志与示波器波形并溯源到证据
+- 可选集成 KiCad CLI、JLCEDA Pro MCP、LCSC MCP 提取设计数据与器件目录信息
+- 支持按 --lang/--role 过滤安装到 Codex 或 Claude Code
 
 ## 适用场景
 
-- 让 AI agent 以特定硬件工程师角色参与原理图评审
-- STM32/Buck 电源等具体板级设计问题的约束与调试分析
-- 板卡发布前或 EVT/DVT 阶段的设计评审与验证收口
+- 给 AI agent 安装硬件角色技能辅助原理图与 PCB 约束评审
+- 用 BOM Audit 技能核查装配表的重复、缺漏与数量错误
+- 用示波器波形分析技能从 CSV 重新计算边沿时序与纹波
+- 板卡发布前的 EVT/DVT 问题闭环与设计评审准备
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+ · 领域:电子硬件工程/EDA
 
 ## 证据(README 行号)
 
-> L14: `hardware-agency-agents` is an open-source library of hardware engineering skills organized by real engineering rol
-> L70: - This repository is a collection of hardware skill documents, not an official built-in library for any single agen
-> L77: - 48 hardware role skills plus 16 hardware design review skills with English and Chinese versions
+> L14: `hardware-agency-agents` is an open-source library of hardware engineering skills. Choose a design or review role b
+> L79: - 51 hardware role skills, 8 hardware design review skills and 5 specialized skills, all available in English and C
+> L72: - This repository is a collection of hardware skill documents, not an official built-in library for any single agen
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `79de1b7aad19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e287807fff77` · [字段定义](../../DATASET.md)*

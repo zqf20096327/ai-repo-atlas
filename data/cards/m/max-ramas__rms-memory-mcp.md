@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/max-ramas/rms-memory-mcp) · [官网](https://rms-ds.com/) · 个人维护
 
-**为 AI 编码 Agent 提供本地持久化跨 IDE 记忆的 MCP 服务器**
+**给 AI 编码代理提供跨 IDE 持久本地记忆的 MCP 服务器**
 
-Rust 编写的本地 MCP 服务器，把项目上下文存入集中式 Markdown 库，供 Cursor、Zed、Claude Code 等 MCP 兼容 IDE 读写，避免每次会话重复说明架构。检索层用 LanceDB 向量搜索与 Tantivy 全文检索混合召回，默认嵌入模型为 multilingual-e5-small，可切换本地 Ollama；提供 AST Markdown 分块、知识图谱、会话检查点、凭据拒绝写入、多项目路由等功能。命令行版免费，另有付费 Tauri 桌面 GUI 作为可选配套。提供 macOS/Windows/Linux 安装包与一键安装脚本。
+Rust 编写的 MCP 服务器：以 Markdown 库为单一事实来源，供 Claude Code、Cursor、Zed 等兼容 MCP 的 IDE 读写项目上下文，避免每次会话重复说明架构。检索层用 LanceDB 嵌入向量加 Tantivy 全文搜索的混合召回，默认 fastembed + multilingual-e5-small 多语言嵌入，可选本地 Ollama 模型；另支持 Tree-sitter 代码语义索引、知识图谱、会话检查点、Obsidian 库只读挂载。MCP 服务器 MIT 免费且完全本地运行，配套可视化 GUI 为付费桌面应用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Rust 编写的本地 MCP 服务器，把项目上下文存入集中式 Markdown 
 
 ## 能力要点
 
-- Markdown 为事实源 + LanceDB 向量与 Tantivy 全文混合检索
-- 支持本地 Ollama 嵌入模型，数据不出本机
-- MCP 工具覆盖搜索、写入、检查点、知识图谱与会话延续
-- rms-memory install 自动接入支持的 IDE，支持 HTTP 本地传输
+- Markdown 库为事实来源 + LanceDB/Tantivy 混合检索
+- 支持 Rust/Go/Python 等 17 种语言的 Tree-sitter 语义代码索引
+- 多 IDE 自动接线安装（rms-memory install）与 HTTP/stdio 双传输
+- 凭据拒绝写入、软失效 supersede、检查点与多项目联邦搜索
 
 ## 适用场景
 
-- 在多个 IDE/Agent 间切换开发时保留项目架构决策上下文
-- 本地索引 Obsidian 库供 Agent 只读检索
-- 为 LLM 记忆检索设置分数阈值与注入长度上限
-- 检测并拒绝写入包含 API 令牌的笔记
+- 在多个 IDE 与编码代理之间共享同一份项目记忆
+- 把现有 Obsidian 知识库只读接入 AI 代理检索
+- 为大型代码库建立可检索的架构决策与规则笔记
 
 ## 场景标签
 
-`Agent 记忆` `RAG` `知识图谱` · 领域:Agent 开发
+`知识库管理` `知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Persistent, local-first memory for your AI coding agents.**
-> L43: You're developing a single project but switching between different agents — Cursor, Zed, Claude Code, OpenCode, Dee
 > L45: **RMS Memory MCP** bridges this gap: a single, isolated, centralized Markdown vault — perfectly structured for LLM 
+> L56: |🔍 **Hybrid Retrieval (LanceDB)**|Embedded Vector Search + Tantivy Full-Text Search for zero-fail context hits.|
+> L87: |🖥️ **Optional Companion GUI**|Paid Tauri desktop app: visual Markdown/graph editor, Git & Vault sync, Doctor dashb
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ce13777bb152` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `90761a9819ca` · [字段定义](../../DATASET.md)*

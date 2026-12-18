@@ -2,9 +2,9 @@
 
 ⭐ 57 · Go · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/canonical/inference-snaps) · [官网](https://documentation.ubuntu.com/inference-snaps) · 组织维护
 
-**用 snap 一条命令在本地安装并运行 AI 模型推理**
+**把本地 AI 推理模型打包成 snap 一键安装运行的工具集**
 
-Canonical 推出的本地模型推理分发方式：将模型权重与优化后的运行时打包为 snap，一条命令安装后在本机启动 API 端点。每个 snap 自带全部依赖，按设备 CPU/GPU/NPU 自动选择对应优化版本，安装后可完全离线运行，并保证在受支持的 Linux 发行版上环境一致。目前提供 Gemma、Qwen、DeepSeek、GLM、Nemotron、Phi 等约 20 个模型 snap，文档托管于 Ubuntu 文档站。
+Canonical 推出的推理模型 snap 集合：将生成式模型与其依赖、调优后的运行时打包为 snap，用一条命令安装并在本地启动 API 端点。安装时按机器硬件（CPU/GPU/NPU）自动选择优化的运行时与权重，安装后完全离线运行，跨受支持的 Linux 发行版保证环境一致。当前提供 DeepSeek R1、Gemma、Qwen 系列、GLM、Nemotron、Phi 4、嵌入模型等约 20 余个模型 snap，安装前需先装加速驱动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Canonical 推出的本地模型推理分发方式：将模型权重与优化后�
 
 ## 能力要点
 
-- 单条 snap install 命令安装模型与运行时
-- 按 CPU/GPU/NPU 自动部署对应优化运行时与权重
-- 安装后完全离线运行，本地暴露标准 API
-- snap 保证跨 Linux 发行版环境一致与隔离
+- 模型以 snap 形式一条命令安装并暴露本地 API 端点
+- 按 CPU/GPU/NPU 硬件自动选择优化的运行时与权重
+- 安装后完全离线运行，环境可复现且隔离
+- 覆盖文本、视觉、思考、工具调用及文本嵌入等能力类型
 
 ## 适用场景
 
-- 在本地机器快速起一个模型 API 端点做实验
-- 在无网络环境中运行本地推理
-- 在 Linux 上避免手动配置推理依赖
+- 在本地机器上一键部署开源模型并提供 API
+- 在无网络的设备上离线运行推理服务
+- 在不同 Linux 发行版上获得一致的模型运行环境
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Canonical 推出的本地模型推理分发方式：将模型权重与优化后�
 
 ## 证据(README 行号)
 
-> L3: > Install, run, and serve AI models as snaps — optimized for your hardware.
+> L5: Inference Snaps turn complex generative model deployment into a single command.
 > L27: - **Hardware-aware**: Automatically selects and deploys silicon-optimized runtime and model weights for your machin
-> L28: - **API-first design:** Exposes local standard APIs for integration.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9efc72aa63f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0fa290ececd5` · [字段定义](../../DATASET.md)*

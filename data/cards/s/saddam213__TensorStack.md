@@ -1,10 +1,10 @@
 # saddam213/TensorStack
 
-⭐ 51 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/saddam213/TensorStack) · [官网](https://www.tensorstack.ai) · 个人维护
+⭐ 51 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/saddam213/TensorStack) · [官网](https://www.tensorstack.ai) · 组织维护
 
-**给 .NET 开发者在 Windows 上做本地 AI 应用的模块化 SDK**
+**Windows 上的 .NET 本地生成式 AI SDK，支持文本/图像/视频/音频**
 
-面向 Windows 的模块化 .NET SDK，提供本地 AI 推理、文本生成、图像/视频/音频生成、媒体处理与硬件加速的可复用组件。通过统一的 Backend 模式封装多个原生运行时（llama.cpp、stable-diffusion.cpp、audio.cpp、vision.cpp、ncnn），按 VendorType 创建后端、初始化后加载 pipeline。文本生成支持流式、thinking、tool calls 与图像/音频输入；硬件加速覆盖 Nvidia、AMD、Intel 与 CPU。要求 Windows 10 (1809)+ x64 与 .NET 10。
+面向 Windows 的模块化 .NET SDK，为构建 AI 应用提供可复用组件：本地推理、文本生成、图像/视频/音乐/语音生成、媒体处理与硬件加速，统一后端加载模式（按 VendorType 创建 backend、初始化、加载 pipeline）。按后端拆分为多个 NuGet 包，分别封装 llama.cpp、stable-diffusion.cpp、audio.cpp、vision.cpp、ncnn、FastFlowLM 等原生运行时。要求 Windows 10 1809+ x64 与 .NET 10，外部依赖 ffmpeg 等库；TensorStack-AI 官方参考应用为 Amuse。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 多后端统一封装：llama.cpp / stable-diffusion.cpp / audio.cpp / vision.cpp / ncnn
-- 文本生成支持流式输出、thinking、tool calls 与图像/音频输入
-- 支持 Nvidia、AMD、Intel 与 CPU 的硬件加速
-- 提供图像放大、边缘/深度/背景移除/姿态提取等视觉 pipeline
+- 本地多后端推理：llama.cpp、stable-diffusion.cpp、audio.cpp、vision.cpp、ncnn、FastFlowLM
+- 文本生成支持流式、thinking、工具调用与图像/音频输入
+- Nvidia/AMD/Intel GPU、AMD Ryzen AI NPU 与 CPU 硬件加速
+- 图像/视频/音频处理管线：放大、边缘/深度/姿态提取、去背景、补帧
 
 ## 适用场景
 
-- 在 .NET 应用中集成本地 LLM 文本生成与 tool calls
-- 在 Windows 桌面端本地生成图像、视频与音乐/语音
-- 实现背景移除、姿态提取、视频插帧等媒体处理功能
+- 在 Windows 本地用 C# 开发文本/图像/音频生成应用
+- 为 .NET 应用接入 GGUF 语言模型与图像生成模型
+- 利用 NPU/GPU 加速在消费级硬件上做本地推理
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c3c3c04c4b76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5f77dd56e318` · [字段定义](../../DATASET.md)*

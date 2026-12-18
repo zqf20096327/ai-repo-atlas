@@ -2,17 +2,17 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
 
-**微信/QQ/企微群聊本地只读转待办的桌面工作台，AI 提炼待办**
+**本地只读提取微信/QQ/企微群消息，AI 提炼为待办工作台**
 
-Windows 桌面应用，通过三种只读方式接入消息源：微信 4.x 本地数据库解码、QQ QQNT 数据库 SQLCipher 直读或 OneBot 11、企业微信官方回调/本地导出/粘贴提纯三路线，不登第三方协议、无发消息接口。从群聊中解析截止时间生成待办，支持本地 Ollama/LM Studio/vLLM 或 DeepSeek 等 OpenAI 兼容 API 做群聊提炼，另提供 14 个 MCP 工具、6 套皮肤、置顶浮窗与 GitHub 一键安全更新。需要 Python 3.10+，MIT 开源。
+面向学生与职场用户的 Windows/macOS 桌面应用：只读解析本机微信 4.x、QQNT 与企业微信消息数据库（不登第三方协议、零发消息接口），用 LLM 将群聊消息提炼去重为结构化待办。提供 PySide6 桌面工作台、置顶浮窗与悬浮球三形态、6 套皮肤、Ctrl+K 命令面板、SSE 手机 PWA 同步、14 个微信 MCP 工具与 GitHub 一键更新器。AI 提炼支持本地引擎与云端 API 切换，聊天数据库留在本地；macOS 版不支持微信本地密钥直读。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@ Windows 桌面应用，通过三种只读方式接入消息源：微信 4.x 本�
 
 ## 能力要点
 
-- 微信/QQ/企微三端只读接入，不登第三方协议、零发消息接口
-- 本地 Ollama / LM Studio / vLLM 与 DeepSeek 等 OpenAI 兼容 API 多引擎提炼
-- 14 个原生微信 MCP 工具，可注册到 Claude Code / Codex 等 AI 编程助手
-- GitHub 一键安全更新，更新前备份 .env 与本地数据库
+- 三平台严格只读引擎：微信 4.x 本地解码、QQ 纯 Python SQLCipher 直读、企微三条合规只读路线
+- 多引擎 AI 提炼：本地 Ollama/LM Studio/vLLM 与 DeepSeek/OpenAI 兼容 API 一键切换
+- PySide6 桌面工作台 + 置顶浮窗 + 悬浮球，6 套同步皮肤与 Ctrl+K 命令面板
+- 14 个微信 MCP 工具与内置 GitHub 一键安全更新（保留 .env 与本地数据库）
 
 ## 适用场景
 
-- 大学几十个课程群、班群通知里自动提炼 DDL 待办
-- 职场人不登企微协议、无管理员权限也能同步群通知
-- 不想上传聊天到云端，用本地模型离线提炼待办
+- 把几十个微信课程群、QQ 班群里的 DDL 和通知自动提炼成待办清单
+- 职场中只读同步企业微信群通知，不碰公司数据库也不发消息
+- 无独显轻薄本上改用云端 API 提炼，或完全离线用本地模型跑
+- 通过 MCP 工具让 Claude Code 等 Agent 读取微信待办数据
 
 ## 场景标签
 
- · 领域:个人效率/桌面工具
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L54: |🔒 **全平台本地只读 · 零发消息**|怕封号、怕聊天泄露、Windows 装 C 编译器太折腾|**微信 4.x 本地只读解码** + **QQ 零 C 编译器纯 Python SQLCipher 4 / 只读 OneBot
-> L56: |🤖 **多引擎 AI 提炼**|群聊太长看不完，既想离线免费又想轻薄本高精准|**本地模型 + 云端 API 一键切换**：本机 **Ollama / LM Studio / vLLM**（30s 自动释显存）或 **DeepS
+> L4: 本地优先、严格只读、MIT 开源的 **微信 + QQ + 企业微信三端融合**极速待办工作台与 AI 桥接工具（Windows 10/11 + macOS）
+> L59: |🤖 **多引擎 AI 提炼**|群聊太长看不完，既想离线免费又想轻薄本高精准|**本地模型 + 云端 API 一键切换**：本机 **Ollama / LM Studio / vLLM**（30s 自动释显存）或 **DeepS
+> L121: |**本地部署 · Ollama**|`qwen2.5:7b` / `qwen3:8b`|100% 本机离线（`127.0.0.1`）|完全免费、零联网，跑完 30s 自动卸载显存|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `59769e00e4d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e34f14c26262` · [字段定义](../../DATASET.md)*

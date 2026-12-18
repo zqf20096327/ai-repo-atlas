@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fishmingyu/agent-infra-cookbook) · [官网](https://fishmingyu.github.io/agent-infra-cookbook/) · 个人维护
 
-**用 Python 标准库逐层搭建 agent 运行时的交互式教程**
+**逐层构建 agent 运行时的交互式教学库与课程**
 
-一个教程型项目：以分章节方式在 Python 标准库上从零构建 agent 基础设施，内容覆盖 HTTP 模型调用、流式输出、工具调用、agent 循环、会话与压缩、沙箱、子代理、MCP、持久化运行、评测与自我改进等 11 个阶段，每章附文档、可运行示例和测试。配套交互式课程 The Agent Lab（可播放图示+检查点练习）。离线示例使用脚本化模型，无需 API key；接入真实模型需 OpenRouter key。`agent` 包无运行时依赖、不带 provider SDK。
+以纯 Python 标准库从零实现 agent 基础设施的教学项目：HTTP 模型调用、流式、工具调用、agent 循环、会话与压缩、沙箱、子 agent、MCP、持久化运行、评测与自我改进，共十一章、每章一层，附文档、可运行示例与测试。`agent` 包无运行时依赖、无 provider SDK；离线示例使用脚本化模型无需 API key，也可配 OpenRouter key 调用真实模型。配套交互式课程 The Agent Lab，分十一阶段并附检查点练习。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 11 阶段课程：从单次模型请求到自我改进的 agent
-- 离线脚本化模型示例，全程无需 API key
-- agent 包无运行时依赖、无 provider SDK，代码可逐行阅读
-- CLI 支持沙箱执行（bubblewrap/Seatbelt/Docker）与 MCP 工具加载
+- 标准库实现的 agent 运行时，无运行时依赖与 provider SDK
+- 离线示例用脚本化模型，无需 API key 即可运行
+- 覆盖 MCP、沙箱（bubblewrap/Seatbelt/Docker）、多 agent、持久化运行、评测等主题
+- 分层架构由 test_layers.py 强制约束
 
 ## 适用场景
 
-- 系统学习 agent 运行时的内部机制
-- 按章节动手实现工具调用、会话压缩、沙箱等组件
-- 作为编码 agent 与多代理编排的教学参考
+- 逐层学习 agent 运行时的实现原理
+- 不依赖 SDK 阅读从提示词到模型的每一行代码
+- 按课程路径搭建一个报告助手并完成各阶段检查点
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  Learn how agents work by building one: an agent runtime in Python's standard library, one layer at a time.
-> L21: The cookbook builds the infrastructure behind an agent: HTTP model calls, streaming, tools, the agent loop,
 > L73: The Agent Lab is the course built on this code: interactive
+> L23: Each chapter adds one layer, with a doc, runnable examples and tests. The `agent` package has no runtime dependenci
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d98c5dcd11a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a97a2c6c25fb` · [字段定义](../../DATASET.md)*

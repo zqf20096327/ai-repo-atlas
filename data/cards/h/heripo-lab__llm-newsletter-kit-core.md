@@ -2,15 +2,15 @@
 
 ⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/heripo-lab/llm-newsletter-kit-core) · 组织维护
 
-**给开发者的 LLM 自动化新闻简报生成框架**
+**给开发者的 LLM 通讯自动化框架：抓取→分析→生成全流程**
 
-TypeScript ESM 框架，编排新闻简报工作流全流程：爬取 → LLM 分析（标签分类、重要性评分）→ 内容生成 → 保存，各阶段通过依赖注入的 Provider 接口可替换（爬虫、LLM、数据库、日志、邮件）。内置重试、结构化日志、预览邮件发送；持久化、调度与订阅者投递由使用方实现。基于 Vercel AI SDK 与 Zod，需自行安装 AI SDK 兼容的模型适配器。源自韩国文化遗产简报服务 Research Radar，后者作为参考实现与示例仓库提供。
+TypeScript/ESM 的 type-first 工具包，编排爬取、LLM 分析、内容生成、保存四个阶段，各阶段通过支持依赖注入的 Provider 接口替换（爬虫/LLM/数据库/邮件/日志）。内置重试、结构化日志、爬取部分失败处理与预览邮件；持久化、调度与订阅者投递由使用方应用提供。源自韩国文化遗产通讯服务 Research Radar（参考实现），核心包经 npm 分发，需 Node.js 特定版本，模型提供方需另行安装 AI SDK 适配器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@ TypeScript ESM 框架，编排新闻简报工作流全流程：爬取 → LLM �
 
 ## 能力要点
 
-- 爬取→分析→生成→保存全流程编排，各阶段 Provider 可依赖注入替换
-- 分析阶段经 LLM 输出三个标签、图像上下文与 1-10 重要性评分（结构化输出）
-- 按阶段配置模型与提示词，支持 token 限制、温度与采样参数转发
-- HTML 模板渲染管线：Markdown 转换、占位符替换、CSS 内联
+- Crawling→Analysis→Generation→Save 四阶段可编排，各阶段 Provider 可替换
+- 每阶段可配置独立模型与提示词，支持结构化输出分析（标签、图片上下文、1–10 重要性评分）
+- 内置重试、链式选项、预览邮件、爬取部分失败处理
+- 发布条件判定：候选数量或重要性分数阈值触发生成
 
 ## 适用场景
 
-- 为特定领域自动生成并分发 AI 筛选的新闻简报
-- 按重要性评分筛选文章，达标才生成一期内容
-- 复用参考实现 Research Radar 搭建自己的 AI 内容管线
+- 自动生成领域专家通讯，按重要性评分筛选候选文章
+- 为学术/行业趋势追踪搭建 AI 驱动的内容流水线
+- 在不被供应商锁定的情况下替换爬虫、LLM、数据库与邮件组件
 
 ## 场景标签
 
-`网页抓取` `工作流自动化` · 领域:效率与自动化
+`网页抓取` `工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L19: A type‑first, extensible toolkit that automates LLM‑based newsletter creation end‑to‑end. It orchestrates Crawling 
+> L44: - **Core (This Repository):** A domain-agnostic, type-safe engine. It orchestrates the full lifecycle (Crawling → A
 > L76: - The core uses AI SDK 7 and Zod 4. Install an AI SDK-compatible model provider separately; provider adapters are d
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `79b3fe16684c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `619e2452bf88` · [字段定义](../../DATASET.md)*

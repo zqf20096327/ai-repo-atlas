@@ -2,9 +2,9 @@
 
 ⭐ 54 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vburojevic/hermes) · [官网](https://hermesapp.dev) · 个人维护
 
-**连接自托管 Hermes Agent 的 iPhone/iPad/Mac 原生客户端**
+**自托管 Hermes Agent 的 iPhone/iPad/Mac 原生客户端**
 
-用 Swift 6/SwiftUI 编写的多平台原生应用，作为用户在自有设备上运行的开源 Hermes Agent（Nous Research）的客户端：流式查看 agent 的每一步搜索、命令与文件改动，支持锁屏审批命令、语音消息、Bot 多档案（各自面孔/记忆/会话）、项目看板、Inspector 查看页面/文件/终端等。只与用户自己的 Hermes 网关通信，无账号无分析；通知端到端加密。需用户自行部署 Hermes Agent 及 hermes serve 后端；当前为公共测试版，iOS/iPadOS/macOS 26 起。
+为 Nous Research 开源的 Hermes Agent 提供的 iOS/iPadOS/macOS 原生 Swift 应用（公共 beta）：流式查看 agent 的每步搜索、命令与文件改动，从锁屏批准命令，语音对话，按 Bot 组织的持久档案与群聊，项目 Board、Inspector 查看 页面/文件/终端、辅助 agent 团队与撤销改动。通过自建 API 网关与 hermes serve 后端连接用户自己运行的 Hermes，无账号无第三方 SDK，通知端到端加密。iOS/macOS 26+，TestFlight 与 Mac 下载安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 流式展示 agent 每一步搜索、命令与文件改动，支持锁屏审批与 Dynamic Island
-- Bot 多档案体系：各自面孔、记忆、独立会话、群聊与例行任务
-- 附带 Hermes 插件：端到端加密推送通知与交互式小组件
-- 只连接用户自建网关，无账号、无分析、无第三方 SDK（iOS/iPadOS）
+- 流式展示 agent 每步动作，支持锁屏/灵动岛批准命令
+- Bot 档案：独立面孔、记忆、持久聊天、@提及与群聊
+- 项目 Board 与 Inspector 实时查看构建页面、文件 diff 与终端
+- 自建推送插件，通知端到端加密，密钥仅存 Keychain
 
 ## 适用场景
 
-- 在手机上随时查看并审批家中服务器上 agent 的操作
-- 用语音与多个 Bot 档案对话并管理其记忆
-- 通过看板向 agent 派发任务并用 Inspector 盯进度
+- 在手机上远程查看和指挥家里电脑上运行的 agent
+- 锁屏上一键批准或拒绝 agent 的命令执行
+- 多个 Bot 分工协作规划任务并跟进进度
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A native iPhone, iPad and Mac app for the Hermes Agent you run.
-> L31: Hermes Agent is the open-source agent by Nous Research that
-> L33: on a schedule. **Hermes** puts it in your hand. It talks only to your own Hermes, with no account and
+> L32: Hermes Agent is the open-source agent by Nous Research that
+> L34: on a schedule. **Hermes** puts it in your hand. It talks only to your own Hermes, with no account and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `3659167cbc43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `749d08c334ab` · [字段定义](../../DATASET.md)*

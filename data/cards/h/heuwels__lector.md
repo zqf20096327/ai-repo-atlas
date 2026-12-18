@@ -2,9 +2,9 @@
 
 ⭐ 65 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/heuwels/lector) · [官网](https://lector.dev) · 个人维护
 
-**自托管语言学习阅读器：EPUB/YouTube 点词翻译、完形 SRS、Anki 同步**
+**语言学习阅读器：EPUB/YouTube 点词翻译、完形 SRS 与 Anki 同步**
 
-开源语言学习阅读器，定位为 LingQ 和 Clozemaster 的开源替代。用户导入 EPUB、Markdown、网页文章、YouTube 字幕、播客转录等文本，点词翻译并保存生词，通过按频率排序的完形填空做间隔重复练习，可与 Anki 双向同步。数据存于单个 SQLite 文件；本地词典覆盖常见词无需 API key，生词与语法导师可选 Anthropic 云模型或捆绑的 Ollama 本地模型。Docker Compose 一键自托管免费，另有 $5/月起的托管云版。
+自托管的语言学习阅读工具：导入 EPUB、Markdown、网页文章、YouTube 字幕或播客，点词查询翻译并保存生词，按词频排序做完形填空的间隔重复练习，并通过 AnkiConnect 或专用插件与 Anki 双向同步（beta）。本地词典覆盖常见词、无需 API key；生僻词查询与导师/日志功能可选用本地 Ollama 或 Anthropic/OpenAI 云端模型。单 Docker Compose 部署，数据存于单个 SQLite 文件，提供 27 种语言包，支持 PWA 离线阅读；另有付费托管版，自托管免费。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 EPUB、Markdown、网页、YouTube 字幕、播客转录五种文本来源
-- 本地词典覆盖常见词，无 API key 也可运行
-- 可选捆绑 Ollama 本地模型或 Anthropic 云模型处理生词与导师
-- Anki 双向同步（AnkiConnect 或 Lector Sync 附加组件）
+- EPUB/网页/YouTube/播客导入，逐词标记 new/learning/known 状态
+- 本地词典零 API key 运行，生僻词走可选 LLM 查询（Ollama 或 Anthropic/OpenAI）
+- 完形填空 SRS 练习与 Anki 双向同步（AnkiConnect 或 Lector Sync 插件）
+- MCP 端点：AI 助手可读取词汇量并按水平生成课文存为课程
 
 ## 适用场景
 
-- 阅读外语书籍和文章时点词查询并积累生词
-- 用完形填空做间隔重复记忆练习
-- 把学习词卡同步到 Anki 复习
-- 自托管一套不依赖云账号的语言学习数据
+- 阅读外文 EPUB 或 YouTube 内容时点词积累生词
+- 用完形填空和 Anki 卡片做间隔重复复习
+- 自托管一个数据仅存 SQLite 的私人语言学习库
+- 在无网络环境下继续阅读已缓存课程并离线记录生词
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: Lector is a language-learning reader. It is an open-source alternative to
-> L83: - **Tutor and journal.** Ask grammar questions in plain language. Write in the target language. The tutor returns c
-> L157: |`LLM_PROVIDER`|`anthropic` (default) or an OpenAI-compatible backend.|
+> L18: A local dictionary covers common words with no API key.
+> L182: The app runs with no API keys. Claude is only required for rare words, phrase translation, and the tutor.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `26ab843b4f59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `94c771565b3e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/kafein-technology/KAI-Flow) · [官网](https://kaiflow.io) · 组织维护
 
-**节点式可视化 AI 工作流编排平台，用于搭建 LLM/Agent/RAG 应用**
+**可视化节点式平台：构建与运行 LLM/Agent/RAG 工作流**
 
-拖拽式可视化画布平台，用于设计、测试与部署 AI 助手工作流：节点类型覆盖 LLM、Agent、工具（网页搜索、代码执行）、记忆、向量库、文档加载与定时触发。后端基于 FastAPI，集成 LangChain/LangGraph/LangSmith，向量存储使用 PostgreSQL+pgvector，带 JWT 认证（支持 Keycloak）、APScheduler 定时调度，并可将 Agent 导出为可嵌入网页的聊天组件。提供 Docker Compose 一键部署与 Python venv/Conda 本地开发两条路径。
+基于拖拽画布的 AI 工作流编排平台，节点类型覆盖 LLM、Agent、工具（网页搜索、代码执行）、Memory、Embeddings、向量库、文档加载器、文本切分与触发器。后端为 FastAPI + LangChain/LangGraph，向量检索用 PostgreSQL + pgvector，调度用 APScheduler，认证支持 JWT 与 Keycloak。提供 Docker Compose 一键启动与本地 venv/Conda 开发路径，Agent 可导出为 npm 上的可嵌入聊天 Widget。本地开发需 Python 3.13 与 Node.js 22，依赖 PostgreSQL 服务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- XYFlow 12 驱动的拖拽式可视化工作流构建器
-- 集成 LangChain/LangGraph/LangSmith 构建与调试 Agent 流程
-- PostgreSQL+pgvector 向量存储与语义检索
-- Agent 可导出为 npm 嵌入式聊天组件，支持 cron 定时调度
+- 拖拽式可视化工作流画布（XYFlow）覆盖 LLM/Agent/RAG/自动化管线
+- 支持本地、NFS、SMB、PVC 存储的零拷贝模型扫描（模型安全部署契约）
+- Agent 可导出为 npm 包 @kaiflow/widget 嵌入其他网站
+- 内置 cron 定时调度与 Keycloak/JWT 认证集成
 
 ## 适用场景
 
-- 用可视化画布搭建问答、文档处理、自动化任务等 AI 助手
-- 在自有网站嵌入平台构建的聊天 Agent
-- 定时调度并运行 LLM/RAG 工作流
+- 搭建问答、文档处理与网页搜索结合的 AI 助手工作流
+- 将构建好的 Agent 以聊天 Widget 嵌入自有站点
+- 定时触发数据集成与自动化任务管线
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` `Agent 框架` `RAG` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  KAI Flow: a visual platform for building AI-powered assistants
-> L172: * **Visual Workflow Builder**: Drag-and-drop interface powered by XYFlow 12 for creating AI agents and chains.
-> L174: * **AI/ML Framework**: Integrated LangChain, LangGraph, and LangSmith for building and debugging complex agent flo
+> L172: * **Visual Workflow Builder**: Drag-and-drop interface powered by XYFlow 13 for creating AI agents and chains.
+> L176: * **Node Types**: LLMs, Agents, Tools (Web Search, Code Execution), Memory, Embeddings, Vector Stores, Document Lo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `372af2b2728d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1b42d80acdcf` · [字段定义](../../DATASET.md)*

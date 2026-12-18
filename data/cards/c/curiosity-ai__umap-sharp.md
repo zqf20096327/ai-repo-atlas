@@ -1,10 +1,10 @@
 # curiosity-ai/umap-sharp
 
-⭐ 51 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/curiosity-ai/umap-sharp) · 组织维护
+⭐ 51 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/curiosity-ai/umap-sharp) · 个人维护
 
-**C# 实现的 UMAP 降维库：把高维向量投影到 2D/3D**
+**UMAP 降维的 C# 库：将高维向量投影为 2/3 维以可视化聚类**
 
-UMAP 算法的 C# 重实现（自 JavaScript 版转写，源自 Python 版），读取等长 float 向量数组，经 InitializeFit/Step/GetEmbedding 流程输出降维后的向量，可用于可视化或一般非线性降维。支持自定义距离函数（默认余弦）、维度数、邻居数、进度回调等配置；采用类似 fastText 的无锁多线程优化，可用固定种子随机生成器禁用并行以保证确定性。通过 NuGet 分发，附加载 MNIST 向量生成标签可视化图的示例控制台项目。
+UMAP 算法的 C# 重新实现，源自 JavaScript 版本、其基础为 Python 版本。对输入的向量数组执行非线性降维：InitializeFit 接收等长向量数组并返回建议迭代轮数，逐轮调用 Step 后从 GetEmbedding 取得降维结果，输出顺序与输入一致。支持自定义距离函数（含余弦及归一化向量变体）、邻居数、进度回调等构造参数，并参照 fastText 的方式实现无锁多线程优化。附带 HDBSCAN 聚类（kd-tree 实现，O(n·k·log n)）与 MNIST 10x10 可视化的完整示例。通过 NuGet 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ UMAP 算法的 C# 重实现（自 JavaScript 版转写，源自 Python 版），
 
 ## 能力要点
 
-- UMAP 降维算法的 C# 实现（InitializeFit/Step/GetEmbedding 流程）
-- 可配置维度、距离函数、邻居数与自定义随机数生成器
-- 类似 fastText 的无锁多线程优化，可禁用并行
-- 附带 MNIST 数据可视化示例项目
+- UMAP 降维：InitializeFit/Step/GetEmbedding 的迭代式 API
+- 可配置距离函数、邻居数、维度、自定义 epoch 与进度回调
+- 参照 fastText 的无锁多线程优化，可禁用多线程
+- 内置 HDBSCAN 对投影结果聚类，无需指定簇数
 
 ## 适用场景
 
-- 把文档或实体的 embedding 向量降到 2-3 维以绘图探索聚类
-- 在 .NET 项目中做非线性降维而无需调用 Python 环境
-- 结合标签生成 2D/3D 可视化图
+- 把文档/实体嵌入向量降到 2-3 维做散点图与聚类探索
+- 对投影结果用 HDBSCAN 自动划分稠密簇
+- 运行 MNIST 类数据的二维/三维可视化示例
 
 ## 场景标签
 
- · 领域:机器学习库/降维可视化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5: This is a C# reimplementation of the JavaScript version, which was based upon the Python version.
 > L7: "Uniform Manifold Approximation and Projection (UMAP) is a dimension reduction technique that can be used for visual
-> L21: Instantiate a **Umap** instance, pass the array of vectors to the "InitializeFit" method, receive a recommended num
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4c062cbe1e32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e09e70137e8e` · [字段定义](../../DATASET.md)*

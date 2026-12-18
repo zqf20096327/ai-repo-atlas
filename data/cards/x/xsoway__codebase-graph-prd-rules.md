@@ -2,17 +2,17 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/xsoway/codebase-graph-prd-rules) · [官网](https://xsoway.github.io/codebase-graph-prd-rules/) · 个人维护 · 中文 README
 
-**把代码库转成可溯源业务规则文档的两个 AI-agent 技能**
+**给 AI agent 用的技能包：把代码库转成可溯源的业务规则文档**
 
-面向产品、运营与 QA 等非开发者的两个 AI-agent 技能包：先用 Graphify 构建代码图谱定位入口与调用链，再逐条对照源码、SQL/XML 与配置确认业务规则，输出含来源（src/…:line）、Mermaid 图与 P0/P1 测试矩阵的 Markdown 文档。`codebase-graph-business-rules` 覆盖全项目扫描，`codebase-graph-module-rules` 做单模块深挖。证据分级区分 EXTRACTED/INFERRED/已验证；仅分析不修改系统，LLM 凭据可选，缺失时回退到结构图+源码审阅。每个技能含 3 个 eval 用例与 Python 3.9+（仅标准库）校验脚本。
+包含两个面向 AI agent 的技能包（codebase-graph-business-rules 全项目级、codebase-graph-module-rules 单模块级），供产品、运营、QA 等非开发角色获取源码可溯源的业务规则文档。执行 5 阶段 SOP：构建/复用 Graphify 代码图、追踪多语言调用链（Java/Spring、Go、TypeScript/Node、Python）、审计 6 类隐式规则、逐条对照源码/SQL/配置，并通过 verify_rules_doc.py 质量门校验 file:line 真实性、Mermaid 语法与占位符。仅分析与写文档，不修改业务系统；无凭据时回退到结构图+源码审查。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每条规则携带 src/…:line 来源，可审计可追溯
-- 证据分级：EXTRACTED / INFERRED / 源码验证分开报告
-- 图谱仅用于导航，规则以源码确认为准
-- 每技能附 3 个 eval 用例与包结构校验脚本
+- 证据分级：Source-verified / EXTRACTED / INFERRED 分别标注，图推边仅作线索
+- verify_rules_doc.py 自动校验真实文件行号、必需章节、Mermaid 语法与 BR↔TC 覆盖
+- Incremental Diff Mode 基于 git diff 只刷新受影响模块并输出规则变更清单
+- 零第三方依赖（Python 3.9+ 标准库），支持中文提示词交互
 
 ## 适用场景
 
-- 为产品/运营/QA 输出可读的业务规则文档
-- 为全项目建立 PRD 基线或模块级规则梳理
-- 从关键规则生成可执行的 P0/P1 测试断言矩阵
+- 梳理全项目业务规则作为 PRD 基线
+- 针对单个模块深挖排序/并发/回滚等规则并生成 P0/P1 测试矩阵
+- 小改动后基于 git diff 增量更新规则文档与回归清单
 
 ## 场景标签
 
-`代码审查` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: `codebase-graph-prd-rules` is a set of two complementary AI-agent **skills** that turn project source code into det
-> L20: Both skills share the same methodology and evidence boundary — build a **Graphify** code graph first, use it to loc
+> L20: Both skills follow a **5-Phase Execution SOP** and strict evidence boundary — build or reuse a **Graphify** code gr
+> L24: - **`codebase-graph-business-rules`** — *whole-project* business rules (auto-sharding for >8-module repos + **Incre
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `04a13e319897` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6ab9eca6b4ed` · [字段定义](../../DATASET.md)*

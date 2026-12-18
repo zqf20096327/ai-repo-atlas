@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MurthiNext/ScriptDirector) · [官网](https://www.bilibili.com/video/BV1mzXVBmE9J) · 个人维护 · 中文 README
 
-**把音频与台本自动对齐，生成带时间戳字幕的工具**
+**给需要台本校正 ASR 字幕的创作者：用参考台本生成带时间轴字幕**
 
-利用 Faster Whisper / Stable Whisper 做语音识别，得到单词级时间戳，再用增强的 Needleman-Wunsch 动态规划算法把识别结果与台本句子匹配并插值时间码，输出 SRT/LRC 字幕。支持日/中/英等语言台本分割、短句模式、按标点拆分长句，以及不重新识别的只对齐模式（已有 SRT/LRC 与台本重新对齐）。提供 CLI 与 customtkinter GUI，可直接输入视频文件（经 ffmpeg 提取音频）。运行需 Python 3.9+、ffmpeg，CUDA 可选。
+Script Director 以参考台本校正 ASR 转录结果：台本提供正确文案，ASR 提供分段与时间轴。程序先清洗台本中的标题、场外提示、括号注音等非朗读内容，再做字符级对齐（基于 rapidfuzz Levenshtein opcodes），按 ASR 分段输出校正后的字幕。提供 lite（仅校正已有 SRT/LRC/词级 JSON）与 full（内置 faster-whisper，可转录音视频）两种发布包，带 GUI 与 config.ini 配置，支持 ja/zh/en 等语言。已知限制：不做声学强制对齐，时间轴完全来自 ASR 分段。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 增强 Needleman-Wunsch 对齐算法（NumPy 优化、预计算相似度矩阵）
-- 支持单词级时间戳与短句模式
-- 只对齐模式：已有字幕（SRT/LRC）与台本重新对齐，无需语音识别
-- CLI 与 GUI 双入口，支持视频输入自动提取音频
+- 台本清洗 + 字符级对齐 + 按 ASR 分段输出字幕的完整流程
+- lite/full 双版本发布包，full 内置 faster-whisper 可转录音视频
+- 对 ASR 同音错误、日语汉字/假名混写有容忍度的对齐机制
+- 无法匹配的 ASR 段保留原文并标记 unmatched，不做强行替换
 
 ## 适用场景
 
-- 我有台本和录音，想自动生成时间轴准确的字幕
-- 修正自动生成字幕的时间轴或转换 SRT/LRC 格式
-- 直接用视频文件生成与台本对齐的字幕
+- 已有视频台本，需要生成带时间轴的校正字幕
+- ASR 断句或同音字错误较多，用台本修正字幕文本
+- 处理日语等语言的字幕并保留 ASR 时间轴
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: ### Script Director 是一个将音频文件与台本（文本）自动对齐，生成带时间戳字幕的工具。它利用 **Faster Whisper / Stable Whisper** 进行语音识别，并通过 **Needleman-W
-> L7: - 🎙️ 基于 Stable Whisper 的高质量语音识别，支持单词级时间戳
+> L3: Script Director 用一份参考台本校正 ASR 结果：台本负责给出正确文案，ASR 负责给出分段与时间轴。程序会先清洗台本中的标题、场外提示、括号注音等非朗读内容，再把台本与 ASR 文本做字符级对齐，最后按 ASR 分
+> L11: |`lite`|已有 ASR 文件（SRT / LRC / 词级 JSON），只做台本校正|约 100 MB|
+> L12: |`full-cuXXX`|需要内置 Whisper 转录音频/视频（CPU 或 NVIDIA GPU）|约 2 GB，7z 分卷|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `fd3d06937c01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `458c93bd05e2` · [字段定义](../../DATASET.md)*

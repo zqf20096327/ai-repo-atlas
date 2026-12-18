@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · AFL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/NathanNeurotic/PS2-Servers) · [官网](https://nathanneurotic.github.io/PS2-Servers/) · 个人维护
 
-**为 PS2 网络自制软件运行游戏与文件服务器的多平台工具**
+**为 PS2 网络自制软件提供游戏与文件服务器的多平台工具**
 
-为支持网络加载的 PlayStation 2 自制软件运行游戏与文件服务器，提供 UDPFS、SMBv1/v2/v3、HTTP、NFSv4、UDPBD 等协议模式。发行形态包括 Tkinter 桌面启动器、终端运行的 Core、面向路由器/NAS/树莓派的 Go 语言 Edge 服务，以及 Android 5.0+ 原生应用。桌面版附带可搜索的 SQLite 游戏库、镜像导入与光盘 ID 读取、封面 PNG 转换和 RetroAchievements 支持。通过 GitHub Releases 分发打包二进制、APK 与 Docker 镜像，也可从源码运行。
+为具备网络功能的 PlayStation 2 自制软件运行游戏与文件服务器：桌面版提供 Tkinter 启动器和七种服务卡片，Core 版以命令行运行同样的 Python 服务器，Edge 版是面向路由器/NAS/树莓派的无头 Go 服务器，Android 版在 5.0+ 设备本地运行。支持 UDPFS、SMBv1/v2/v3、HTTP、NFSv4、UDPBD 协议，并含 RetroAchievements 集成、SQLite 游戏库索引、封面转换与 RiptOPL 配置生成。选择协议需以加载器实际支持为准，服务器模式不会为 PS2 应用添加协议。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 支持 UDPFS、SMBv1/v2/v3、HTTP、NFSv4、UDPBD 七种服务器模式
-- 提供 Windows/Linux/macOS 桌面版、Core、Go Edge 服务与 Android APK 四种形态
-- 桌面版含 SQLite 游戏目录、ISO/CSO/ZSO/CHD 导入与光盘 ID 读取
-- 提供 Docker 镜像（ghcr.io）覆盖 Linux amd64/arm64
+- 七种协议模式：UDPFS、SMBv1/v2/v3、HTTP、NFSv4、UDPBD
+- 桌面/Core/Edge/Android 四种发行形态，覆盖 Windows/Linux/macOS/Android/无头设备
+- SQLite 游戏库目录：ISO/CSO/ZSO/CHD 导入、disc ID 检查、8-bit PNG 封面转换
+- RetroAchievements 集成与 RiptOPL 配置行生成
 
 ## 适用场景
 
-- 通过局域网向 OPL/NHDDL/Neutrino 等 PS2 加载器提供游戏文件
-- 在树莓派、路由器或 NAS 等无头设备上运行游戏服务器
-- 在 Android 手机上通过热点或 USB 网络共享为 PS2 供游戏并联网
-- 整理本地 PS2 镜像库并生成 RiptOPL 配置
+- 在局域网内通过 SMB/UDPFS 等协议为 OPL 加载 PS2 游戏
+- 在路由器、NAS 或树莓派等无头设备上跑游戏服务器
+- 在 Android 手机热点/USB 网络共享下直连 PS2 联机
+- 批量索引和整理本地 PS2 镜像库与封面
 
 ## 场景标签
 
- · 领域:游戏/网络工具
+ · 领域:游戏/网络服务工具
 
 ## 证据(README 行号)
 
 > L16: PS2 Servers runs game and file servers for network-capable PlayStation 2
 > L17: homebrew. **Desktop** provides a Tkinter launcher; **Core** runs the same Python
-> L144: |Docker or Unraid (Linux amd64/arm64)|Core image `ghcr.io/nathanneurotic/ps2-servers` (every server, CHD included)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6f453a89dfe7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `c8b4ce518ccb` · [字段定义](../../DATASET.md)*

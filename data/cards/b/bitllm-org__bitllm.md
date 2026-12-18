@@ -2,9 +2,9 @@
 
 ⭐ 53 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bitllm-org/bitllm) · [官网](https://bitllm.org) · 组织维护 · 中文 README
 
-**P2P 网络共享本地 LLM 推理的节点与网关二进制**
+**本地 LLM 的 P2P 共享网络：分享你的模型，使用他人的**
 
-单个 Go 二进制承担四种角色：本机网关（监听 127.0.0.1:7778，说 OpenAI 与 Anthropic 协议）、共享节点（--upstream 指向本机已有的 OpenAI 兼容服务如 vLLM/Ollama/llama.cpp）、公共中继与种子。节点通过 Kademlia DHT 与 gossip 互相发现，NAT 后双方经中继加打洞连接，无协调器、无账号、无钱包。面向本地 LLM 运行者与 agent 开发者；自称 Beta，网络已上线 bitllm.org。提供 install.sh/install.ps1 脚本安装预编译二进制。
+用 Go 编写的点对点网络节点，每个节点运行同一二进制文件。节点将用户已运行的 OpenAI 兼容模型服务器（如 vLLM、Ollama 等）通过 --upstream 接入网络，并提供监听 127.0.0.1:7778 的本地网关，按 OpenAI 与 Anthropic 协议应答来自其他节点的请求。节点通过 Kademlia DHT、gossip、mDNS 与 DNS 种子列表相互发现，NAT 场景经 relay 与 hole punching 直连；网络无协调器、无数据库，仅 DNS 与静态站点集中托管。安装脚本按平台下载校验过的二进制至本地目录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 无协调器的 P2P 发现：DNS 种子 + Kademlia DHT + gossip
-- 网关同时说 OpenAI 与 Anthropic 协议，agent 可直接指向
-- serving 节点可位于 NAT 后，经中继与打洞对外服务，无需端口转发
-- 模型名采用 Hugging Face repo id，同权重多主机可互换与故障切换
+- 单二进制四角色：节点、serving node、public relay、seed
+- 网关支持 OpenAI 与 Anthropic 协议，代理指向即可使用
+- 模型以 Hugging Face repo id 命名，同名节点可互换应答
+- 提供 --concurrency、--max-tokens、审计与信用额度等共享控制参数
 
 ## 适用场景
 
-- 把我在本机跑的 vLLM/Ollama 模型共享给网络中的其他节点
-- 不 own GPU 时通过本机网关调用他人共享的模型
-- 给 agent 提供一个指向 P2P 网络的本地 OpenAI 兼容 API
+- 把我已有的本地模型服务器接入 P2P 网络供他人使用
+- 通过本地网关让 agent 请求网络中任意节点提供的模型
+- 运行 public relay 或 seed 为网络提供中继与引导能力
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/推理网络
 
 ## 证据(README 行号)
 
 > L13: Every node runs the same binary. It can share an OpenAI-compatible server you already run
+> L14: (vLLM, SGLang, llama.cpp, Ollama, LM Studio, MLX...), and it gives you a local gateway that
 > L36: - **Your node** runs the same binary as everyone else. Its gateway listens on
-> L37:  `127.0.0.1:7778` and speaks OpenAI and Anthropic, so an agent points at it
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e35634c107f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `86a592b497c1` · [字段定义](../../DATASET.md)*

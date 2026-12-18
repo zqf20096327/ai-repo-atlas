@@ -2,9 +2,9 @@
 
 ⭐ 60 · BitBake · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/embetrix/meta-labautomation) · 组织维护
 
-**构建实验室自动化控制器的 Yocto 层，含 CI/CD 与 AI 代理接入**
+**为实验室自动化构建嵌入式 Linux 控制器的 Yocto layer**
 
-OpenEmbedded/Yocto 层，用于构建面向实验室自动化与硬件在环（HIL）测试的 Linux 控制器镜像。镜像内集成板卡烧录与调试工具（UUU、OpenOCD 等）、电源控制、测试仪器控制（PyVISA）、工业协议（CAN/Modbus/MQTT 等）、渗透测试工具、VPN，以及 Jenkins/GitLab/GitHub CI runner 与 Docker。AI 部分为通过 MCP 协议接入 AI 开发与测试代理，实现 AI 辅助实验室自动化。面向嵌入式开发者与测试工程师，使用 kas 构建，支持 QEMU 与树莓派 4/5 等硬件平台。
+一个 OpenEmbedded/Yocto layer，用 kas 构建包含实验室自动化功能的 Linux 控制器镜像，覆盖自动烧录与测试、硬件在环（HIL）、仪器控制、真实硬件上的 CI/CD、远程设备访问与安全测试。集成 Robot Framework、Labgrid、UUU、PyVISA 等 flash/测试/电源控制工具，支持 Jenkins/GitLab/GitHub Actions runner 与 Podman。AI 部分通过 MCP 及 Claude Code、Codex CLI 提供实验室自动化的 agent 接入。提供 QEMU 与树莓派 4/5 构建配置，镜像用 bmaptool 烧录。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ OpenEmbedded/Yocto 层，用于构建面向实验室自动化与硬件在环（H
 
 ## 能力要点
 
-- 一条 Yocto 构建产出集成实验室自动化工具链的控制器镜像
-- 覆盖烧录/调试、电源控制、仪器控制、工业协议、渗透测试工具集成
-- 内置 Jenkins agent、GitLab runner、GitHub Actions runner 与 Docker
-- 通过 MCP 协议接入 AI 开发与测试代理
+- kas 一条命令构建 QEMU 或树莓派 4/5 镜像，bmaptool 烧录
+- 集成烧录调试（UUU/stm32flash/OpenOCD）、电源控制与 PyVISA 仪器控制
+- 内置 Jenkins/GitLab/GitHub Actions runner，支持真实硬件上的 CI/CD
+- 通过 MCP 供远程 CI 与 AI 测试 agent 接入实验设备
 
 ## 适用场景
 
-- 自动化板卡烧录与硬件在环测试
-- 搭建带真实硬件的 CI/CD 流水线
-- 远程访问与控制实验室设备
-- 让 AI 代理通过 MCP 远程操作实验室硬件
+- 在真实硬件上搭建 CI/CD 流水线做自动烧录与测试
+- 构建硬件在环（HIL）测试环境
+- 远程控制实验室设备与仪器自动化测量
+- 让 AI agent 通过 MCP 操控实验室硬件
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: OpenEmbedded/Yocto layer for building a Linux controller for lab automation and hardware-in-the-loop (HIL) testing.
-> L19: Lab automation controller connected to a DUT, remote CI and AI development and test agents through MCP
-> L79:  MCP
+> L79:  MCP ·
+> L17: - AI-assisted lab automation
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `7c2c5b7af99a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b835fd883eea` · [字段定义](../../DATASET.md)*

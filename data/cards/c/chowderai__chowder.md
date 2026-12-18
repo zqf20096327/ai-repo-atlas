@@ -2,9 +2,9 @@
 
 ⭐ 49 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/chowderai/chowder) · [官网](https://www.chowder.ai) · 组织维护
 
-**面向多模态数据分析的 AI 原生 SQL 引擎**
+**AI 原生 SQL 引擎：对多模态数据直接跑含 AI 推理的分析查询**
 
-用 SQL 直接查询文档、文本、图像、视频、音频等多模态数据，AI 推理作为查询计划的一部分执行：infer() 返回原生 SQL 类型并附字段级置信度，embed() 在共享向量空间嵌入文本与图像，另提供 neighbors、clusterize、tokens 等列函数。核心引擎用 Rust 编写，基于 Apache Arrow 与 Apache DataFusion，可本地运行（Apple Silicon/NVIDIA GPU 加速），也可将推理计算卸载到 Chowder Cloud。提供 Python 包与 CLI，并内置本地 MCP 服务器供 AI agent 调用。
+用 Rust 编写、基于 Apache Arrow 与 Apache DataFusion 的 SQL 引擎，核心机制是把 AI 推理纳入查询计划：read_documents/images/videos/audio/mcap 等表函数把 PDF、图像、视频、音频、机器人日志等读成行，infer() 按提示返回带字段级置信度的 BOOLEAN/STRUCT/ARRAY/ENUM 类型结果，embed() 在共享向量空间嵌入文本与图像，并提供 neighbors/clusterize/sim 等向量列函数。可从本地磁盘、Hugging Face、S3、GCS、Azure 与 HTTPS 直接读取数据，无需迁移。提供 Python 包与 CLI，内置本地 MCP server 供 AI agent 调用查询。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- infer() 推理结果为原生 SQL 类型，可过滤、join、聚合，含字段级置信度
-- read_documents/read_images/read_videos/read_audio 等表函数读取多模态数据
-- embed() 在共享向量空间嵌入文本与图像，支持最近邻与聚类函数
-- 内置本地 MCP server，AI agent 可通过本地文件系统凭证执行 SQL
+- infer() 在 SQL 查询计划内运行推理，返回带置信度的原生 SQL 类型
+- 表函数直接读取 PDF/图像/视频/音频/MCAP/Parquet/JSON/CSV 为 SQL 行
+- embed() 在共享向量空间嵌入文本与图像，配套 neighbors/clusterize/sim 向量函数
+- 内置本地 MCP server，供 AI agent 以本地文件权限执行 SQL
 
 ## 适用场景
 
-- 用 SQL 批量解析 PDF 并对每页做问答式判断
-- 对图像与文本做嵌入并做相似度检索/聚类
-- 从 S3/GCS/Azure/Hugging Face 直接查询多模态数据集
-- 让 AI agent 通过 MCP 用本地凭证运行分析查询
+- 用 SQL 对成批 PDF、图像、音视频做多模态分析
+- 在查询中对文本和图像做推理、嵌入与相似度检索
+- 直接查询本地或 S3/GCS/Azure/Hugging Face 上的数据而不迁移
+- 让 AI agent 通过 MCP 用本地凭据执行数据查询
 
 ## 场景标签
 
-`数据分析` `多模态` `语义搜索` · 领域:效率与自动化
+`多模态` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `109c1a71ea35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `66e00bd75625` · [字段定义](../../DATASET.md)*

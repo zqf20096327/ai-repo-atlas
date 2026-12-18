@@ -2,9 +2,9 @@
 
 ⭐ 51 · ABAP · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ysichov/ACE) · 个人维护
 
-**面向 ABAP 开发者的静态代码流与度量分析工具**
+**SAP GUI 上的 ABAP 静态代码分析与切片工具**
 
-ACE 是运行在 SAP GUI 中的 ABAP 静态分析工具：解析源码生成调用流、反向程序切片（数据依赖链）、Mermaid 调用图，以及 McCabe/Halstead/可维护性指数度量，全程只读、不执行被分析代码。目标用户是接手陌生系统的顾问、开发者、升级前做影响分析的评审者。要求后端 NetWeaver 7.50+，前端仅支持 Windows 版 SAP GUI；图窗口需可选安装 abapMermaid。项目已迁移至 VERTEX，本仓库停止开发。
+ACE 是运行在 SAP GUI 中的 ABAP 源码静态分析工具：解析源码生成调用树、Code Flow 顺序视图、静态调用图（Mermaid）、向后程序切片（数据依赖链）以及 McCabe/Halstead/可维护性指数指标。不执行也不修改被分析代码，仅需对象名与源码读取权限（S_DEVELOP 显示）。面向接手陌生系统的顾问、开发者、升级前做影响分析的评审者。依赖 NetWeaver 7.50+ 后端与 Windows 版 SAP GUI 前端；仓库已停止开发，功能迁移至 VERTEX。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ACE 是运行在 SAP GUI 中的 ABAP 静态分析工具：解析源码生成调�
 
 ## 能力要点
 
-- 反向程序切片：标记变量即追踪跨方法/FORM 边界的数据依赖链
-- 静态调用流与调用图以 Mermaid 图呈现，可点击回源码
-- 按方法/FORM/模块输出 McCabe、Halstead、可维护性指数
-- Skeleton 视图以单屏结构摘要输出对象，便于粘贴给 LLM 或同事
+- 向后程序切片：标记变量后构建数据依赖链，跨方法/FORM 边界追踪参数重命名
+- 静态调用图与执行流 Mermaid 图（需可选 abapMermaid）
+- McCabe/Halstead/可维护性指数指标与热点排序
+- Skeleton 视图：一屏呈现结构、调用与数据库访问，便于向他人或 LLM 说明对象
 
 ## 适用场景
 
-- 接手无人熟悉的遗留 ABAP 程序时快速读懂调用结构
+- 接手 6000 行遗留报表，不开调试器读懂调用结构
+- 追踪某字段取值来源，替代 watchpoint
 - 升级前对包级代码做影响分析
-- 定位某字段取值来源而无需调试器与业务数据
-- 整理对象结构摘要用于文档或交给 LLM 解读
+- 整理文档解释无人熟悉的旧系统
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `9f0a48b92391` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c7d4fc3e37d4` · [字段定义](../../DATASET.md)*

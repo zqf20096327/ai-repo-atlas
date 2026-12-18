@@ -2,44 +2,43 @@
 
 ⭐ 64 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
 
-**给 Claude Code 用户加持久记忆与人格的插件**
+**Claude Code 插件：为其添加持久记忆、人格与多渠道消息**
 
-ClawCode 是 Claude Code 的插件（非独立运行时），在会话生命周期四个节点注入人格文件与记忆：SessionStart 注入 SOUL.md/IDENTITY.md，PreCompact 压缩前保存事实，Stop 写会话摘要。提供双语（西↔英）记忆检索、夜间三阶段记忆巩固（dreaming）、WhatsApp/Telegram/Discord/iMessage/Slack 多通道消息、TTS/STT 语音、浏览器 WebChat 与 24/7 后台服务，并支持从 OpenClaw 导入人格/记忆/技能。限制：Windows 需在 WSL2 内运行 Claude Code，需 Node.js v18+。
+以插件形式运行在 Claude Code 之内（非独立 harness），通过四个生命周期钩子（SessionStart/PreCompact/Stop/SessionEnd）注入 SOUL.md/IDENTITY.md、在上下文压缩前落盘记忆、生成会话摘要；提供双语（西↔英）记忆召回、夜间三阶段 Dreaming 记忆固化、WhatsApp/Telegram/Discord/iMessage/Slack 消息接入、浏览器 WebChat、语音（TTS/STT）与 launchd/systemd 常驻服务。要求 Node.js ≥22，Windows 需在 WSL2 中运行；从 OpenClaw 可经 /agent:import 迁移人格、记忆与技能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 生命周期钩子在 SessionStart/PreCompact/Stop/SessionEnd 四点注入人格与记忆
-- 夜间三阶段记忆巩固（Light→REM→Deep，6 项加权信号）
-- WhatsApp/Telegram/Discord/iMessage/Slack 多通道消息，斜杠命令跨平台可用
-- 执行门控与通道隐私层：非 owner 触发的回合可封锁破坏性工具
+- 四钩子生命周期注入人格与记忆，记忆在压缩前落盘
+- 夜间 3 阶段 Dreaming 固化，6 加权信号晋升长期记忆
+- WhatsApp/Telegram/Discord/iMessage/Slack 多渠道 MCP 接入
+- launchd/systemd 服务模式支持 24/7 运行与 webhook 触发
 
 ## 适用场景
 
-- 让 Claude Code 在多次会话间记住我的名字、偏好与项目上下文
-- 通过 WhatsApp 或 Telegram 随时联系同一个带人格的 agent
-- 让 agent 全天候后台运行并定期整理长期记忆
+- 让 Claude Code 跨会话记住我的信息与偏好
+- 在 WhatsApp/Telegram 上随时联系我的常驻 agent
+- 把 OpenClaw 的 agent 人格和技能迁到 Claude Code 插件里
 
 ## 场景标签
 
-`Agent 记忆` `聊天机器人` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L26: ClawCode is a plugin for Claude Code. Install it and Claude Code remembers you between sessions: your name, the age
 > L36: ClawCode takes the other route. It extends Claude Code from inside as a plugin, so there's no separate runtime and 
-> L62: - Node.js v18+
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `e25ecfe06cea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4cf327baeab0` · [字段定义](../../DATASET.md)*

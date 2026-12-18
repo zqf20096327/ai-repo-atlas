@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/guwidoe/pi-prompt-suggester) · [官网](https://www.npmjs.com/package/@guwidoe/pi-prompt-suggester) · 个人维护
 
-**pi 编码助手的扩展：在每次回答后建议下一条提示词**
+**pi 编码 agent 扩展：在每次回答后建议用户下一个 prompt**
 
-pi-prompt-suggester 是 pi coding agent 的扩展：在每次 assistant 回答完成后，基于近期对话上下文与轻量级项目意图种子（project intent seed），以编辑器幽灵文本（ghost text）形式建议用户可能的下一条提示词。支持可编辑的持久自定义指令、项目级或用户级行为覆盖、可配置的 suggester/seeder 模型与思考级别，通过 /suggesterSettings 主界面进行配置；空编辑器下按 Space 或 Right 接受建议。以 npm 包形式经 pi install 安装。
+以 pi 编码 agent 扩展形式安装的包，在每次助手回答完成后基于近期对话上下文与项目意图种子生成下一个 prompt 建议，以 ghost text 形式出现在空编辑器中，按空格或方向键接受。提供 TUI 设置界面，可自定义指令、建议/种子模型、思考级别与建议长度上限；支持项目级与用户级配置覆盖。模型不可用时发出一次警告并跳过建议，不自动切换模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ pi-prompt-suggester 是 pi coding agent 的扩展：在每次 assistant 回答�
 
 ## 能力要点
 
-- 回答完成后以 ghost text 形式建议下一条用户提示词
-- 基于近期对话上下文与项目意图种子生成建议
-- 可自定义 suggester/seeder 模型与 thinking 级别
-- 项目级/用户级覆盖，配置存储于 Pi agent 数据目录
+- 基于对话上下文与项目意图种子生成 next-prompt 建议，以 ghost text 显示
+- 支持自定义建议/种子模型与 thinking 级别
+- 项目级与用户级行为覆盖配置，存储于 Pi agent 数据目录
+- 模型缺失时警告一次并跳过，不自动切换模型
 
 ## 适用场景
 
-- 在 pi 中编码时减少思考下一条提示词的时间
-- 让建议贴合当前仓库的上下文与意图
-- 通过自定义指令调整建议风格
+- 在 pi 中连续迭代编码任务时减少重复输入 prompt
+- 让建议贴合当前仓库的工作内容
+- 按项目自定义建议模型与行为参数
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ pi-prompt-suggester 是 pi coding agent 的扩展：在每次 assistant 回答�
 ## 证据(README 行号)
 
 > L3: `pi-prompt-suggester` suggests the user's likely next prompt after each assistant completion.
-> L5: It uses recent conversation context plus a lightweight project intent seed so suggestions stay aligned with what the
-> L71: - after an assistant completion, the extension may suggest the next user prompt
+> L11: - next-prompt suggestions as ghost text in the editor
+> L16: ## Install
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `53fe68788110` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb7b48907fc6` · [字段定义](../../DATASET.md)*

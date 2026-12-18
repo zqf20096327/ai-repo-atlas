@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/oceanbase/pyseekdb) · [官网](https://seekdb.ai) · 组织维护 · 中文 README
 
-**面向 OceanBase/seekdb 的 Python SDK，提供向量与全文检索接口**
+**面向 seekdb/OceanBase 开发者的向量检索 Python SDK**
 
-OceanBase 官方维护的 Python SDK，统一封装 seekdb 与 OceanBase AI search 的访问：支持嵌入式与远程服务器两种部署模式，提供向量相似度检索、全文与混合检索、内置 embedding 函数接入、collection 管理与数据库管理操作，采用 collection-first API 面向应用工作流。高级数据库操作可通过 MySQL 兼容驱动执行 SQL。以 pip/uv 安装，文档含 RAG 中英文示例。
+pyseekdb 是面向 seekdb 与 OceanBase AI 搜索的 Python SDK，支持嵌入模式与服务器模式两种连接方式，提供向量相似检索、全文检索与混合检索，API 以 collection 为核心组织应用工作流；内置多种 embedding 模型支持，并提供 collection 与数据库的管理操作。通过 pip 或 uv 安装，客户端连接已存在的数据库，高级数据库操作可借助 MySQL 兼容驱动执行 SQL。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OceanBase 官方维护的 Python SDK，统一封装 seekdb 与 OceanBase AI sear
 
 ## 能力要点
 
-- 单一接口覆盖嵌入式与远程服务器两种模式
-- 向量、全文与混合检索，内置多种 embedding 模型支持
-- collection（表）创建与管理及数据库管理操作
-- 可通过 MySQL 兼容驱动执行 SQL 进行高级数据库操作
+- 单一接口统一嵌入式与远程服务器两种部署模式
+- 支持向量检索、全文检索及二者混合检索
+- 内置多种 embedding 模型支持
+- 提供 collection 与数据库管理（AdminClient）操作
 
 ## 适用场景
 
-- 在 Python 应用中接入 seekdb/OceanBase 的向量与全文检索
-- 构建嵌入式或服务器模式的 AI search 数据层
-- 管理检索 collection 与数据库，配合 RAG 工作流
+- 在 Python 应用中为 seekdb/OceanBase 构建向量检索
+- 实现向量与全文结合的混合搜索
+- 搭建 RAG 应用的检索层
 
 ## 场景标签
 
-`向量数据库` `语义搜索` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: pyseekdb is a Python SDK for seekdb and OceanBase AI search. It supports embedded and server deployments with vector
 > L7: - **Unified API**: Single interface for embedded and remote server modes
-> L16: - Docs home: https://docs.seekdb.ai
+> L26: pip install -U pyseekdb
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `837515589a22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bf779c3087dc` · [字段定义](../../DATASET.md)*

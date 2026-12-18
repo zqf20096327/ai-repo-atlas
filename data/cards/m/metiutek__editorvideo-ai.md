@@ -1,10 +1,10 @@
 # metiutek/editorvideo-ai
 
-⭐ 49 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护
 
-**让 AI 通过 MCP 操控的非线性视频编辑器**
+**AI 可代替你操作的非线性视频编辑器，本地 ffmpeg 运行**
 
-一个常规形态的视频编辑器：时间线、视频/音轨、剪辑、转场、调色，项目以 JSON 文档存储可版本化。特点是按钮与 AI 调用同一套操作——提供 130 个 MCP 工具（剪、切、变速、关键帧、特效、渲染），agent 可通过 preview_frame/preview_grid 看到真实渲染帧自查，配合 Claude Code、Cursor、Codex 使用。基于 ffmpeg 确定性渲染，本地运行，带浏览器 Web 界面与 CLI，支持语音配音、字幕、封面生成与 YouTube/TikTok 发布。
+一个常规的非线性视频编辑器（时间线、轨道、剪切、转场、调色），特点是按钮与 AI 调用同一套操作：agent 通过 MCP 提供 130 个工具执行剪切、分割、变速、关键帧、渲染等。agent 可读取真实渲染帧与接触表预览自身工作，music_beats 返回 BPM 与节拍信息用于卡点剪辑，plan_edit 对长镜头分段打分选 take。项目以 JSON 文档保存，可 diff 与版本控制；渲染确定性，本地运行，MIT 许可，无上传与水印。语音旁白支持系统语音及 OpenAI、ElevenLabs、Piper 等可选后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 130 个 MCP 工具与 UI 按钮调用同一套操作，agent 可完整操控时间线
-- preview_frame/preview_grid 返回真实渲染帧，agent 可视自查
-- music_beats 提供 BPM/节拍数据实现卡点剪辑，plan_edit 分镜评分选条
-- 浏览器 Web UI 与 CLI 并存，Ctrl+Z 可撤销 agent 的任何操作
+- 130 个 MCP 工具与 UI 按钮调用同一套编辑操作
+- preview_frame/preview_grid 返回真实渲染帧供 agent 自检
+- music_beats 提供节拍数据、plan_edit 对镜头分段打分选 take
+- 项目即 JSON 文档，可生成、diff 与版本控制
 
 ## 适用场景
 
-- 口播/教程/游戏视频去空白、卡点、加字幕的批量粗剪
-- 让 Claude Code 等 coding agent 以脚本方式剪辑视频
-- JSON 项目文件纳入 git 做流水线化视频处理
+- 口播/教程/游戏视频的剪辑：去静默、卡点、加字幕
+- 让 Claude Code/Cursor/Codex 等编码 agent 顺带剪视频
+- 在脚本或流水线中以 JSON 方式批量生成与渲染视频项目
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L79: vedit is a video editor. The ordinary kind: a timeline, video and audio tracks, clips you
-> L82: The difference is that **everything you can do with the mouse, an AI can also do on command** —
-> L123: |**An agent can actually edit**|130 MCP tools that are the *same* operations as the buttons: cut, split, speed, ke
+> L90: vedit is a video editor. The ordinary kind: a timeline, video and audio tracks, clips you
+> L93: The difference is that **everything you can do with the mouse, an AI can also do on command** —
+> L94: because the buttons and the AI call the exact same operations. Nothing is AI-only, nothing
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `2618c74da25c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `822f20fbe1bf` · [字段定义](../../DATASET.md)*

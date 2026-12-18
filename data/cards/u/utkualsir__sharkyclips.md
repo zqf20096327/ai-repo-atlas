@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 个人维护
 
-**给主播的本地 AI 切片工具：从 VOD 自动剪出短视频并发布**
+**本地运行的视频转短视频剪辑器：自动选段、加字幕并发布**
 
-SharkyClips 在本地处理 Twitch/YouTube/Kick VOD 或任意视频文件：用 faster-whisper 转录、分析音量/笑声/聊天弹幕/游戏 HUD 找出高光时刻，自动剪成 9:16 竖版切片，做脏话消音、生成标题与描述，一键发布到 YouTube Shorts、TikTok 和 Instagram Reels。React Web UI 配本地 FastAPI 服务，任务队列分 GPU/CPU/IO 通道运行，语言模型经 Ollama 本地运行（Qwen 3.5）。MIT 许可，Windows/macOS 一键安装脚本，无需 GPU（Windows 10/11 64 位 8GB RAM 即可）。
+桌面应用：拖入视频文件或粘贴 Kick、Twitch、YouTube 链接后，自动寻找精彩片段、裁成 9:16 并生成字幕、屏蔽脏话、撰写标题，用户勾选后一键分享到 YouTube（TikTok/Instagram 为预填上传页）。语音识别、标题生成与视频剪辑均在本地 PC 运行，首次安装时按硬件下载匹配的 AI 组件，之后可离线工作。支持英雄联盟/Delta Force 等游戏对局数据定位片段、Telegram 手机审批、应用内更新；Windows 提供安装包，macOS 提供脚本安装，Linux 仅可从源码运行，不接受 PR 贡献。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@ SharkyClips 在本地处理 Twitch/YouTube/Kick VOD 或任意视频文件：用 
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 转录、高光检测、语言模型与渲染全部本地运行，无遥测
-- 12 种语言界面、语音识别与字幕（含右到左阿拉伯语）
-- 发布时按平台限制生成各平台标题，支持定时与重试
-- 读取 Delta Force 和 League of Legends 的 HUD 事件保证击杀片段完整
+- 本地完成语音识别、标题生成与剪辑，视频不上传服务器
+- 12 语言字幕、标题与脏话屏蔽，支持按频道风格生成标题
+- 英雄联盟/Delta Force 对局数据与 13 款游戏屏幕识别（beta）定位片段
+- 内置 OBS 录像文件夹监听与 Telegram 手机审批
 
 ## 适用场景
 
-- 直播结束后自动从 VOD 剪出高光切片
-- 一键把竖版切片发布到 YouTube/TikTok/Reels
-- 自动给切片消音脏话并生成标题描述
+- 把长直播录像自动切成可直接发布的 Shorts
+- 游戏玩家按击杀/团战等事件快速生成精彩集锦
+- 本地处理视频，隐私优先，避免上传原始素材
 
 ## 场景标签
 
-`语音识别` `图像视频处理` `AI 写作` · 领域:内容生成
+`语音识别` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L36:  🔒 Free &amp; local Whisper, the language model, highlight detection and rendering run on your GPU or CPU. MIT-lice
-> L81: |Language model|Ollama with Qwen 3.5 (4B / 9B, picked from your VRAM), structured JSON output|
-> L172: account, no cloud service, no paid API and no telemetry. Transcription (Whisper), the language model (Qwen 3.5 via
+> L34: 2. **Clips appear.** SharkyClips finds the best moments, cuts them to 9:16 with captions, bleeps
+> L42: No account, no subscription, no watermark and no clip limits. Speech recognition, the AI that writes
+> L121: 1. Download **SharkyClips-Setup-1.2.108.exe** with the button above (about 390 MB).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `119b481482e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `39a363f96cf7` · [字段定义](../../DATASET.md)*

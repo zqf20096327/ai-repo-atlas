@@ -4,7 +4,7 @@
 
 **自托管求职工具：抓取职位、AI 改写简历并生成 ATS PDF**
 
-以 Next.js/TypeScript 编写的自托管求职工作流应用：通过原生 Chrome TLS 模拟抓取 LinkedIn、Greenhouse、Lever、Ashby、RemoteOK 等来源的职位，用 LLM 做职位评分与三阶段简历改写（策略提取、XYZ 句式撰写、时间线校验），并由 PDFKit 生成 ATS 排版简历；另含求职信、招聘者触达、面试准备等 Copilot 与公司情报聚合。依赖 Supabase 作数据库，可用本地调度器或 GitHub Actions 定时执行。每日每平台 30 条抓取上限。
+基于 Next.js/TypeScript/Supabase 的自托管求职工作流工具：从 LinkedIn、Greenhouse、Lever、Ashby、RemoteOK 等来源抓取职位，三阶段流水线按目标岗位改写简历要点并做时间线校验，用 PDFKit 在内存中排版 1:1 ATS PDF，附带公司情报聚合、求职信、面试准备与申请追踪。依赖 Supabase 账号与 AI API key，抓取侧设每日 30 条硬上限。提供 Windows/macOS 桌面安装包、Portable ZIP、终端脚本安装及 Vercel 云部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多来源纯 TypeScript 抓取（LinkedIn 访客端点、Greenhouse/Lever/Ashby 公共看板、RemoteOK、CareersFuture）
-- 三阶段反幻觉简历改写流水线，附时间线完整性校验与 PDFKit 内存编译 ATS PDF
-- 统一 LLM 网关：Gemini、OpenAI、Anthropic、Fireworks 及 OpenAI 兼容端点（含 Ollama 本地模式）
-- 本地后台调度（Task Scheduler/LaunchAgent/cron）或 GitHub Actions 云端定时工作流
+- 多来源纯 TypeScript 抓取（impit TLS 模拟 + cheerio 解析），每平台每日 30 条硬上限
+- 三阶段简历改写：策略提取、XYZ 公式改写、确定性校验器做时间线完整性与页数校验
+- 统一 SDK 网关接入 Gemini、OpenAI、Anthropic、Fireworks 及 OpenAI 兼容端点（含本地 Ollama）
+- 提供桌面安装包（.exe/.dmg）、Portable ZIP、一键安装脚本与 Vercel 云部署多种运行方式
 
 ## 适用场景
 
-- 自动定时抓取并按我的简历给职位打分排序
-- 针对具体职位生成改写简历、求职信与面试准备材料
-- 在决定投递前聚合查看公司口碑与风险情报
-- 用本地 Ollama 端点跑完整流程而不付云端 API 费用
+- 聚合多个招聘来源的职位并按 ATS 匹配度排序
+- 针对具体岗位生成定制简历 PDF、求职信与面试准备材料
+- 追踪投递状态并设置跟进提醒
+- 在本地通过 Ollama 端点离线完成简历改写
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11: **Self-hosted, 100% TypeScript job discovery, grounded company intelligence, 3-stage AI resume tailoring, and 1:1 A
-> L28: - **Bring Your Own AI — Cloud or 100% Local** — Official SDK gateway for **Google Gemini**, **OpenAI** (Responses A
-> L83: ### 📄 3-Stage Agentic Resume Tailoring & 1:1 ATS PDF Engine
+> L11: **Self-hosted, 100% TypeScript job discovery, daily apply workflow, grounded company intelligence, 3-stage AI resum
+> L29: - **Bring Your Own AI — Cloud or 100% Local** — Official SDK gateway for **Google Gemini**, **OpenAI** (Responses A
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `81a42e732de5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `272c124a4bcb` · [字段定义](../../DATASET.md)*

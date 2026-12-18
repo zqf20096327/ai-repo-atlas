@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anton-abyzov/vskill) · [官网](https://verified-skill.com) · 个人维护
 
-**AI 技能的包管理器：扫描安全后再安装到多 agent 平台**
+**给 AI agent 平台安装技能的 CLI 包管理器，安装前先安全扫描**
 
-vskill 以 npm 包形式提供 AI 技能（SKILL.md）的安装、评测与发布流程：每次安装强制执行三层扫描（58 种模式 + 隐藏内容检查 → blocklist → LLM 意图分析），并支持版本锁定与 outdated 检查。Skill Studio 是本地工作台，提供技能编写、A/B 评测（盲评 LLM 评委）、跨模型对比与一键发布。此外提供 macOS/Windows/Linux 桌面应用（Tauri 2 封装），以及针对站点 WebMCP 工具的无交互审计命令。
+以 npm 包形式分发的 AI 技能包管理器：安装技能前强制运行三层扫描（58 种模式与隐藏内容检查→黑名单→LLM 意图分析），并提供 SARIF v2.1.0 输出供 CI 使用。Skill Studio 提供本地 IDE，支持 AI 辅助生成技能、对 Claude/GPT/Llama/Gemini 及本地 Ollama/LM Studio 跑基准、A/B 盲评（EFFECTIVE/INEFFECTABLE 等分级）、跨模型批量测试与一键发布。覆盖 53 个 agent 平台，另提供 macOS/Windows/Linux Tauri 桌面应用与 WebMCP 工具审计子命令。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ vskill 以 npm 包形式提供 AI 技能（SKILL.md）的安装、评测与发�
 
 ## 能力要点
 
-- 安装前强制三层安全扫描（58 模式 + blocklist + LLM 意图），无 --skip-scan 选项
-- Skill Studio 支持 A/B 评测与跨模型 sweep（含 Anthropic Batch API）
-- 一个技能可安装到 53 个 agent 平台（Claude Code、Cursor、Copilot 等）
-- vskill audit-webmcp 用 headless Chromium 枚举并评分页面注册的 WebMCP 工具
+- 每次安装强制三层安全扫描，无 --skip-scan 选项
+- Skill Studio 支持 A/B 盲评与跨模型 sweep（支持 Anthropic Batch API）
+- 同一技能可分发到 53 个 agent 平台（Claude Code、Cursor、Copilot 等）
+- 提供 audit-webmcp 子命令，用 headless Chromium 发现并评分页面注册的 WebMCP 工具
 
 ## 适用场景
 
-- 安装第三方 AI 技能前先做安全扫描
-- 验证一个技能是否真正提升模型表现（A/B 盲评）
-- 把同一技能发布/安装到多个 agent 平台
-- 审计网站注册的 WebMCP 工具是否存在注入类风险
+- 安装 AI 技能前检查注入或投毒内容
+- 验证一个技能是否真的让模型表现变好
+- 把同一技能发布到多个 agent 平台
+- 审计网站的 WebMCP 工具注册情况
 
 ## 场景标签
 
-`模型评测` `网络安全` `提示工程` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  The package manager for AI skills.
 > L48: - **Reach** — one skill, 53 agents (Claude Code, Cursor, Copilot, Codex, Windsurf, Zed, Gemini CLI, Ollama, …).
-> L63: - **Find skills** from the verified-skill.com registry with a `⌘⇧K` palette, install with consent + provenance.
+> L96: |**Agent platforms**|**53**|Claude Code, Cursor, Copilot, Windsurf, Codex, Gemini CLI, Zed, Ollama, LM Studio, …|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a55d1e1af829` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `687ffba719e7` · [字段定义](../../DATASET.md)*

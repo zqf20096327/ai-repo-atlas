@@ -2,9 +2,9 @@
 
 ⭐ 54 · C# · 推送 2026-12-17 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
-**给 .NET MAUI 开发者的设备端人脸识别与活体检测 SDK**
+**.NET MAUI 离线人脸识别与活体检测 SDK：端侧完成 1:1/1:N**
 
-FacePlugin 的 .NET MAUI（C#）SDK 与演示应用：在设备本地运行人脸识别、1:1 验证、1:N 识别与被动活体检测，数据不上传服务器。功能覆盖人脸检测（边界框、关键点、姿态、表情、年龄性别属性）、模板提取与相似度比对、注册裁剪、许可证激活与状态查询。仓库含 MAUI 应用工程、Android/iOS 原生绑定（FaceSdk）与五标签演示 UI；原生二进制需从 Release 页下载，无 NuGet 包，自建应用需联系获取绑定应用 id 的离线许可证。
+FacePlugin 提供的 .NET MAUI（C#）人脸识别与被动活体检测 SDK 仓库，包含 MAUI 应用工程、Android/iOS 原生绑定（FaceSdk）与演示 UI。功能覆盖人脸检测（边界框、关键点、姿态、属性）、模板提取与相似度、被动防伪活体检测、1:1 验证与 1:N 识别，全部在设备端运行，不连接云端服务器。原生二进制从 GitHub Releases 下载，授权为离线 license key，按应用 id 绑定，需联系厂商获取；仓库自身无 NuGet 包，通过克隆集成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FacePlugin 的 .NET MAUI（C#）SDK 与演示应用：在设备本地运行人�
 
 ## 能力要点
 
-- 1:N 识别：注册后对相机帧返回排序候选列表，模板保留在设备端
-- 被动活体（反欺骗）检测，支持相机帧与照片
-- 人脸检测输出关键点、姿态、表情、年龄、性别与质量
-- 许可证离线激活，绑定 application id / bundle id
+- 端侧 1:N 识别：注册后对摄像头帧或照片返回排序候选列表
+- 被动活体（anti-spoofing）检测，支持视频帧与静态图片
+- 人脸检测输出关键点、姿态、表情、年龄、性别等属性
+- Android 与 iOS 使用相同引擎二进制，双端分数一致
 
 ## 适用场景
 
-- 在银行类 App 中做设备端人脸验证与身份核验
-- 门禁/考勤场景下离线 1:N 人脸识别
-- 隐私优先应用中不上传人脸数据完成活体检测
+- 在银行类 App 中离线做人脸验证与防伪
+- 门禁与考勤系统在设备端做 1:N 人脸识别
+- 隐私优先的身份核验应用，人脸数据不出设备
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ FacePlugin 的 .NET MAUI（C#）SDK 与演示应用：在设备本地运行人�
 ## 证据(README 行号)
 
 > L25: FacePlugin **Face Recognition + Liveness Detection for .NET MAUI** runs face recognition and passive liveness entir
-> L35: |**1:N identification** on a live camera feed|`StartVideoWorkerAsync` · `SyncDatabaseAsync` · `AddFrameAsync` · `Po
+> L36: |Face detection (bounding box, landmarks, pose, attributes)|`FaceSdk.DetectAsync`|
 > L37: |Passive liveness (anti-spoofing)|`FaceSdk.DetectAsync` with the liveness flag, live worker events|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `82c23f88aa47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a4e1b4cabf18` · [字段定义](../../DATASET.md)*

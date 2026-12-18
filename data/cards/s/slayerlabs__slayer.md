@@ -2,43 +2,43 @@
 
 ⭐ 49 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/slayerlabs/slayer) · [官网](https://slayer.fabryka.ai/) · 组织维护
 
-**波兰语 LLM 实验室：低成本微调 Qwen 基座做波兰语专用模型**
+**波兰语模型实验协议：规范化评测与数据变更决策流程**
 
-开源实验室项目，目标是基于 Qwen3.5-9B（Apache 2.0）以约 1.5–2 万兹罗提算力，通过 QLoRA SFT 与 GRPO/RLVR 训练面向波兰法律/行政场景的 11–14B 模型，与 Bielik-11B-v3 作为基准对照。提供评测 harness（MCQ、PoQuAD、FLORES、GSM8K）、9 项基准的 Phase 0 实测数据、leaderboard 网站与训练方法文档；要求 ollama 与 Python 3.10+，pip 可安装。承诺评测集不进训练、语料去污染。
+面向波兰语大语言模型研究的开放实验规程仓库：提供实验卡片模板与六步流程——命名决策、预设通过阈值、固定权重/数据/评测框架版本进行同条件对照、由 runner 记录请求与判定证据、按既定规则采纳变更、通过队列与 CI 复算发布数字并支持 Reproduced 标记。README 明确仓库目前仅含规则与表单，队列、runner 与表格生成器尚未部署，首个结果尚未发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 Qwen3.5-9B 的 QLoRA SFT + GRPO/RLVR 波兰语专用化训练路线
-- 评测 harness 覆盖 MCQ/PoQuAD+judge/FLORES/GSM8K，含 dashboard
-- Bielik-11B-v3 与 Qwen3.5-9B 的 9 项基准对照数据
-- 评测集仅用于测量、训练语料做去污染的方法学声明
+- 六步实验协议：基线设定、阈值预设、同条件对照、证据保存、决策与发布
+- runner 记录每次请求的配置、成本、哈希、回答与判定原因
+- 结果须由队列完整运行、CI 复算并从记录生成表格
+- Reproduced 标记要求按卡片容差独立复现
 
 ## 适用场景
 
-- 跟踪波兰语模型的低成本训练实验与结果
-- 复现基准评测流程，对比波兰语 LLM 表现
-- 参与波兰法律/行政语料与评测贡献
+- 为波兰语模型训练变更设计可复现的对照实验
+- 建立团队内部模型评测与发布规范
+- 决定某项数据或训练改动是否值得采纳
 
 ## 场景标签
 
-`微调` `强化学习` `模型评测` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L41: Nasza teza „super tanio + epsilon": **startujemy z Qwen3.5-9B** (bije Bielika 8:1 wg leaderboardu) → **pomijamy naj
-> L61: bench/        harness ewaluacyjny (MCQ, PoQuAD+judge, FLORES, GSM8K), orkiestrator, dashboard
+> L3: Otwarte laboratorium polskich modeli językowych. Sprawdzamy, które zmiany w danych i treningu dają poprawę wartą swo
+> L18: To początek nowej serii eksperymentów. Repozytorium zawiera zasady i formularz. Kolejka, runner i generator tabel w
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c37c27c8702f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c329fa1b6e05` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
 
-**面向个人与中小团队的社媒舆情采集 + AI 报告 Windows 桌面工具**
+**面向个人研究者与中小团队的社媒舆情采集与 AI 报告 Windows 桌面端**
 
-Electron + FastAPI sidecar 桌面应用，以运行时 patch 包装 MediaCrawler 采集引擎，覆盖 7 个社媒平台：扫码登录、多账号号池、关键词采集内容与评论、断点续采、Excel 导出、本地 SQLite 落库。AI 报告部分将统计数据包交给用户配置的模型 API 生成叙述并本地渲染 HTML，未配置模型时自动降级为本地模板报告；支持自然语言修订版本、Word 导出与只读分享链接。数据本地优先，API Key 用 Windows DPAPI 加密。仅支持 Windows 10/11；采集依赖上游引擎已停止维护，现从快照仓库获取。
+基于 Electron + FastAPI sidecar 的 Windows 桌面工具，通过运行时 patch 集成 MediaCrawler 采集引擎（不改上游源码），覆盖小红书、抖音、快手、B站、微博、贴吧、知乎 7 个平台。流程为扫码登录→关键词采集内容与评论→Excel 导出→生成 AI 报告。支持断点续采、多账号号池、本地 SQLite 存储、AI 报告版本修订与 Word 导出。限制：仅支持 Windows 10/11；仓库不含 MediaCrawler 源码，需通过脚本从外部仓库获取（上游已停止维护，改用私有快照仓库）；采集引擎为非商业学习许可，AI 报告为可选能力，未配置模型时自动降级为本地模板。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@ Electron + FastAPI sidecar 桌面应用，以运行时 patch 包装 MediaCrawler
 
 ## 能力要点
 
-- 7 平台扫码登录采集（内容+评论），断点续采与多账号号池
-- AI 报告生成失败/未配置时自动降级本地模板报告
-- 内置中文情感词典，情感分析可离线零成本运行
-- 数据本地优先，报告只发送统计数据包，Key 用 DPAPI 加密
+- 运行时 patch 集成 MediaCrawler，覆盖 7 个社媒平台采集
+- 多账号号池：独立 Chromium profile、健康度冷却与自动切号
+- AI 报告支持版本修订、Word 导出、只读分享链接与本地模板兜底
+- 本地优先：数据不上传，API Key 经 Windows DPAPI 加密
 
 ## 适用场景
 
-- 按关键词监控品牌或话题在各社媒平台的声量与情感
-- 定期自动采集并生成舆情报告推送到邮件/企微/Bark
-- 导出 Excel 做二次分析同时保留原始字段供自行脱敏
+- 按关键词追踪品牌或话题在多个社媒平台的声量
+- 定期采集舆情并生成报告推送到邮箱/企业微信/Bark
+- 本地留存采集数据并导出 Excel 做二次分析
 
 ## 场景标签
 
-`网页抓取` `AI 写作` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: 扫码登录 → 关键词采集（内容 + 评论）→ Excel 数据交付 → AI 舆情报告，一站式完成。
+> L163: AI 报告为可选能力：未配置模型/AI 服务时报告自动使用本地模板生成（状态 `degraded`）。
 > L55: |AI 叙述 + 本地渲染|数据包交给用户配置的模型 API 生成叙述，桌面端本地渲染 HTML 报告并落盘|
-> L84: |多 LLM 模型 API|在应用内配置 **OpenAI 兼容（含 DeepSeek/Ollama/vLLM/中转站）、DeepSeek、Anthropic** 等模型 API，用于 AI 报告叙述；可多套配置、指定默认、测试连
+> L20: 不写代码、不改配置文件，在图形界面里完成「**扫码登录 → 按关键词采集内容与评论 → 导出 Excel → 生成 AI 舆情报告**」的完整闭环。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `20a942bcdaeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3b9fa4c33b33` · [字段定义](../../DATASET.md)*

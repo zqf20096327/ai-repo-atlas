@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/future-agi/futureagi-sdk) · [官网](https://app.futureagi.com) · 组织维护
 
-**面向开发者的 AI 评测、护栏与提示词管理 SDK**
+**AI 评估/提示词管理/可观测性 SDK，面向开发 AI 应用的团队**
 
-提供 Python 与 TypeScript 双语言 SDK，覆盖数据集版本管理、提示词版本控制与 A/B 测试、知识库（RAG 文档管理）、自动化评测（50+ 指标、LLM-as-judge）、实时护栏（亚 100ms）与基于 OpenTelemetry 的追踪分析。使用需从 Dashboard 获取 API key，通过 pip/npm 安装；支持云与自托管部署，自托管需联系厂商。集成 OpenAI/Anthropic/Bedrock/Ollama 等提供商及 LangChain 等框架。
+Future AGI SDK 提供 AI 应用的评估、数据集管理、提示词版本控制与 A/B 测试、RAG 知识库管理、实时安全护栏（宣称 sub-100ms）与 OpenTelemetry 原生链路追踪。以 Python（futureagi）与 TypeScript（@future-agi/sdk）包发布，附 CLI 与沙箱能力，依赖平台 API 密钥认证。支持云服务，也可联系获取自托管/企业部署选项；多个旧包（ai-evaluation、agent-opt、agentcc 等）已被新包取代。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 50+ 评测指标、LLM-as-judge 与自定义 rubric
-- 亚 100ms 延迟的实时护栏
-- 提示词版本控制、A/B 测试与部署标签
-- OpenTelemetry 原生追踪，覆盖 50+ 框架
+- 50+ 评估指标、LLM-as-judge 与自定义 rubric
+- 数据集版本管理与提示词 A/B 测试、部署标签
+- OpenTelemetry 原生追踪，集成 50+ 框架
+- Python + TypeScript 双 SDK 与 futureagi CLI
 
 ## 适用场景
 
-- 对 AI agent 输出做自动化质量评测与幻觉拦截
-- 管理提示词版本并做 A/B 测试与回滚
-- 管理 RAG 知识库文档并评测检索效果
-- 上线前用模拟场景测试 AI 系统
+- 为 AI agent 与 RAG 应用建立自动化评估流水线
+- 对生产环境的提示词做版本控制与 A/B 测试
+- 管理 RAG 文档知识库并追踪模型成本与行为
 
 ## 场景标签
 
-`模型评测` `提示工程` `LLM 可观测性` · 领域:Agent 开发
+`提示工程` `LLM 可观测性` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **The open-source SDK for AI evaluation, observability, and optimization**
 > L34: - **🎯 Evaluations** — 50+ metrics, LLM-as-judge, and custom rubrics powered by the Critique AI agent
-> L35: - **⚡ Guardrails** — Real-time safety checks with sub-100ms latency
+> L40: - **🔍 Observability** — OpenTelemetry-native tracing across 50+ frameworks
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `81759caa6d84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `152d436ffe27` · [字段定义](../../DATASET.md)*

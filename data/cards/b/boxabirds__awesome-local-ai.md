@@ -2,9 +2,9 @@
 
 ⭐ 65 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/boxabirds/awesome-local-ai) · [官网](https://ailocal.substack.com) · 个人维护
 
-**本地 AI 一键安装器集合：按硬件匹配模型+推理栈组合**
+**本地运行 LLM 的组合化一键安装器与基准测试集**
 
-面向想在本地跑模型并接上编码 agent 的开发者：提供 install.sh 探测主机硬件（OS/内存档位），从一组'模型×系统×硬件×推理栈'的实测组合中挑选并安装，组合覆盖 Qwen3.8 系列模型与 llama.cpp、MTPLX、SGLang、gufo 等引擎，交付 OpenAI 兼容 API 并预接 OpenCode 或 pi。start.sh 负责按需启动与闲置关停。仓库另一半是基准测试：编码 agent 按规格逐故事实现，由未见过的测试集打分。限制：安装器会在未实测硬件上拒绝运行；部分组合（SGLang、mlx-serve、Strix Halo、64GB macOS）为转述或未实测，README 逐条标注。
+针对本地运行开源模型提供经过实测的「模型+硬件+技术栈」组合：install.sh 探测主机并按实测阈值筛选可用组合，start.sh 依据安装清单启动 OpenAI 兼容 API 服务器，并可拉起 OpenCode 或 pi 编码代理；安装同时配置 Playwright Chromium 供代理测试 Web 应用。仓库另含基准测试部分：由编码代理逐故事实现规格、用未见过的测试套件评分，并记录多机器驱动与能耗测量。未测量的组合在脚注中明确标注，安装器对不达标硬件拒绝安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- install.sh 探测硬件并从实测组合中自动选择，不满足时以数字拒绝安装
-- 每行组合附带按内存档位调定的上下文窗口与真实硬件实测数据
-- 每个组合提供 OpenAI 兼容端点（含工具调用）并预配置编码 agent
-- 配套基准：编码 agent 实现完整规格，由 held-out 测试集评分
+- 模型/硬件/栈组合均经实机测量，性能与内存数字标注实测或外推
+- install.sh 探测主机并给出本机可选组合菜单（--list/--dry-run）
+- 提供 OpenAI 兼容 API 服务器并预接 OpenCode/pi 编码代理
+- 基准测试：编码代理实现规格、held-out 测试套件评分
 
 ## 适用场景
 
-- 在自有硬件上快速部署本地模型并通过 OpenAI 兼容 API 供编码 agent 使用
-- 对比不同模型/推理栈在自己机器上的速度与内存占用
-- 为本地编码 agent 选择适合内存档位的上下文窗口配置
+- 在 4090/Apple silicon 等硬件上按实测组合一键搭建本地模型服务
+- 为编码代理配置本地 OpenAI 兼容后端
+- 对比不同推理栈（llama.cpp/SGLang/MTPLX 等）的代码构建能力
 
 ## 场景标签
 
-`模型评测` `精选清单` · 领域:评测与运维
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: One-command installers for running capable models **locally**, as an
-> L4: OpenAI-compatible API with a coding agent already wired up.
 > L49: The repo has two halves. The installers above give you a working setup. The
+> L50: benchmark measures how
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6026c6b5ef5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `74a3dcef4291` · [字段定义](../../DATASET.md)*

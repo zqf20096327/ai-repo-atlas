@@ -1,10 +1,10 @@
 # tuned-org-uk/arrowspace-rs
 
-⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tuned-org-uk/arrowspace-rs) · [官网](https://tuned-org-uk.github.io/) · 个人维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tuned-org-uk/arrowspace-rs) · [官网](https://tuned-org-uk.github.io/) · 组织维护
 
-**基于谱/色散模型的 Rust 向量分析与搜索库**
+**给 AI 搜索开发者的谱系向量检索与图分析库**
 
-Rust 编写的向量数据库库：以 λτ（lambda-tau，Rayleigh-Laplacian 混合）索引为核心，在行主序稠密数组上为每行计算谱感知得分，构建向量搜索友好的查找表；支持 λτ 相似度搜索、范围查询、行级 superposition 与逐元素乘法等组合操作，另提供图构建（Laplacian 图、超图覆盖、集成变体）与可选 filter-bank 特征（默认关闭）。面向需要在谱特征上找匹配的开发者，提供 Python 绑定，通过 Cargo 依赖或源码编译安装，要求 Rust 1.90+。
+以 Rust 库形式提供的向量数据库：底层是图表示加键值存储，核心机制为 λτ（lambda-tau）索引，用 Rayleigh-Laplacian 打分构建具备谱感知的检索表，支持 λ 感知相似搜索、范围查询、行级叠加与逐元素乘法等运算，并提供图特征分析、能量分布统计与 top-k 稳定性证书。面向需要处理谱特性显著数据集的开发者，提供 Rust API 与 Python 绑定，可选 filter_banks、append、feature-diffusion 等默认关闭的 feature。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Rust 编写的向量数据库库：以 λτ（lambda-tau，Rayleigh-Laplacian �
 
 ## 能力要点
 
-- λτ 索引：Rayleigh-Laplacian 评分构建谱感知向量搜索
-- λ 图、超图覆盖与集成变体等图构建模式
-- 行级 superposition 与逐元素乘法等代数操作
-- 提供 Python 绑定与示例（如蛋白 lookup 范围查询）
+- λτ 谱打分索引：Rayleigh-Laplacian 打分构建向量检索表
+- λ 感知相似搜索、范围查询与 top-k 稳定性证书（cosine_margin）
+- 多权重 blend sweep 融合为单次遍历，输出与单权重逐位一致
+- 重计算门控（Ratio/Count/Manual）与可选持久化追加
 
 ## 适用场景
 
-- 在高维向量数据上做谱感知的相似度搜索与范围查询
-- 对数据集做图表征与谱特征分析
-- 常规距离度量排序不理想时寻找备选匹配方式
+- 为高维向量构建谱感知的相似检索索引
+- 在距离度量排序偏低的数据集上做补充匹配
+- 对向量数据做图特征与能量分布分析
+- 比较该索引与余弦相似度的检索差异
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0d8440d234e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fcc6c5debc06` · [字段定义](../../DATASET.md)*

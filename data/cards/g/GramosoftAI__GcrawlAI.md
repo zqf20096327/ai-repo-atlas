@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/GramosoftAI/GcrawlAI) · [官网](https://gcrawlai.com) · 组织维护
 
-**把任意网站抓取为 LLM 可用 Markdown/JSON 的爬虫引擎**
+**为 LLM/RAG 管道抓取网站并输出干净 Markdown 的爬虫引擎**
 
-面向 AI Agent、LLM 与 RAG 流水线的网页抓取与爬取引擎：通过无头 Chromium 与反检测（Cloudflare Turnstile、DataDome 等）、住宅代理轮换抓取动态网站，输出清理后的 Markdown 与结构化 JSON，含站点离线打包为 ZIP、登录态同步、域名链接映射与 Celery+Redis 分布式架构。采用 MIT 许可可自托管（FastAPI/Celery/Redis/PostgreSQL），另提供托管云 API（每月 50 次免费请求，$19/万次计费）与 MCP 接入 Claude Desktop/Cursor 等。
+开源网页抓取与爬取引擎，面向 AI Agent、LLM 与 RAG 管道：通过无头 Chromium（CDP 层）渲染动态页面，内置反爬隐蔽模式（针对 Cloudflare Turnstile、DataDome）、住宅代理轮换、Fit-Markdown 正文抽取（自称最高削减 82% token）、整站离线打包 ZIP、站点链接映射，以及 Celery+Redis 分布式抓取与 WebSocket 实时进度。提供云 API（每月 50 次免费请求）与基于 FastAPI/Redis/PostgreSQL 的自托管两种使用方式，并原生支持 MCP 接入 Claude Desktop、Cursor 等 agent。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Fit-Markdown 引擎剥离导航/广告/页脚等模板内容以缩减 token 占用
-- Chrome DevTools Protocol 层反检测与住宅代理池轮换
-- 离线网站打包：整站 CSS/字体/图片/脚本打包为 ZIP
-- MCP Server 接入 Claude Desktop、Cursor、Windsurf 等
+- Fit-Markdown 引擎剔除导航/广告/页脚，输出面向 LLM 上下文的干净 Markdown 与结构化 JSON
+- CDP 层反爬隐蔽：消除 navigator.webdriver 标记、伪造 canvas/WebGL 指纹、住宅代理轮换
+- 原生 MCP 支持（@gcrawlai/mcp-server），可接入 Claude Desktop/Cursor/Windsurf 等
+- 整站离线打包为 ZIP，支持气隙环境归档与微调数据快照
 
 ## 适用场景
 
-- 为 RAG 向量库抓取并清洗网页正文
-- 给 AI Agent 提供实时网页抓取工具（MCP/自定义 tool）
-- 整站打包离线归档或用于微调数据快照
+- 把动态网站转成 Markdown 喂给 RAG 向量库
+- 为 AI 编程助手配置网络抓取 MCP 工具
+- 下载整站做离线归档或微调数据集快照
+- 自托管分布式爬取并实时监控进度
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11:  The Developer-First Web Scraping & Crawling Engine for AI Agents, LLMs & RAG Pipelines
-> L249: Both! GcrawlAI is 100% open-source under the MIT License and can be deployed freely on your own infrastructure usi
+> L35:  Turn any dynamic website or entire domain into clean, token-efficient Markdown or structured JSON for LLM context 
+> L263: Both! GcrawlAI is 100% open-source under the MIT License and can be deployed freely on your own infrastructure usi
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `cff337c372d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5f2b9f0ee3f7` · [字段定义](../../DATASET.md)*

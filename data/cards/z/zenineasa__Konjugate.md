@@ -2,9 +2,9 @@
 
 ⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
 
-**以 LaTeX 方程建图的常微分系统模拟器，可数字孪生与导出 FMU**
+**图式动力系统仿真工具：LaTeX 写方程并运行数字孪生**
 
-把动力系统画成组件图、在关系上写 LaTeX 方程，由原生 C++ 引擎求解的建模仿真应用。内置显式、自适应、刚性（Rosenbrock）、多步（BDF）与辛方法，支持运行中调参与分叉运行、按测量数据拟合参数、经 MQTT/OPC UA 连接实时系统作数字孪生、导出 C++/Python/FMU。提供 macOS（Homebrew/DMG）、Windows（商店/安装包）、Linux（apt/AppImage）与浏览器版，浏览器版不含 C++ providers、FMU 与 Model Assistant；处于公开 beta。
+将动力系统建模为节点加关系的图，每条关系用 LaTeX 写微分方程，由原生 C++ 引擎求解，内置显式、自适应、Rosenbrock、BDF 与辛方法。运行中可改参数、分叉场景，支持拟合测量数据、连接 MQTT/OPC UA 等数据源作数字孪生、按 CSV 做因果推断、以自然语言经 Model Assistant 生成模型改动，并可导出 C++/Python/FMU 或以 MCP 接入 AI agent。macOS/Windows/Linux 有安装包，另有浏览器版（去掉部分功能）。README 声明处于公开测试期。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MPL-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 图形化建模：节点持状态、关系携带 LaTeX 方程，支持子系统复用
-- C++ 引擎内置显式、Rosenbrock、BDF 与辛等多种积分方法
-- 运行中改参数、任意时刻分叉运行并回放；大模型分区并行
-- MCP 接口可供 AI agent 构建与运行模型，Model Assistant 以自然语言改模型
+- 图中每条关系用 LaTeX 写方程，C++ 引擎按节点局部项组装求解
+- 运行中改参数、分叉运行分支、重放结果，大模型分区并行
+- 连接 MQTT/OPC UA/数据日志作数字孪生并随漂移重拟合
+- 导出 FMI 2.0/3.0 FMU 与独立 C++/Python，提供 MCP 服务给 AI agent
 
 ## 适用场景
 
-- 对热网络、电路、控制器、种群等集总参数系统做 ODE 仿真
-- 把运行中的模型接入传感器数据做数字孪生并预测
-- 从 CSV 时序数据出发由因果推断提出模型结构再人工确认
-- 导出 FMU 或 C++/Python 代码集成到其他流程
+- 把热网络、电路、控制器等集总参数系统画成图直接仿真
+- 把运行中模型同步到现场传感器数据做数字孪生
+- 从论文方程重建已发表结果并与原文对比
+- 用自然语言描述需求生成可审查的模型改动
 
 ## 场景标签
 
- · 领域:工程仿真/科学计算
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **Simulate dynamical systems as graphs: each relationship an equation you write in LaTeX, the whole system solved by
+> L7: Draw a system as components connected by relationships, write each one's equations, and run it. The same model can b
 > L87: - **Describe it in words.** The Model Assistant turns a plain-language request into model changes you can review an
-> L145: - **AI agents:** let your own agent (Claude Code, Claude Desktop or another MCP client) build models, run them and
+> L143: - **AI agents:** let your own agent (Claude Code, Claude Desktop or another MCP client) build models, run them and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f9b11d58fc9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `631fe8159d57` · [字段定义](../../DATASET.md)*

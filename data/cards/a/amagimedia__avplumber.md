@@ -2,9 +2,9 @@
 
 ⭐ 53 · C++ · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/amagimedia/avplumber) · 组织维护
 
-**给流媒体开发者用的基于 libav 的实时处理图框架**
+**基于 libav 的实时图式音视频处理框架，供流媒体开发者构建转码/滤波链**
 
-avplumber 是一个基于有向无环图的实时音视频处理框架，节点大多基于 FFmpeg 的 libavcodec/libavformat/libavfilter，支持通过 TCP 文本协议在运行时动态重配图、无锁队列异步传输、一次编码多路输出、时间戳连续性与音画同步维护、输入断流时插入兜底画面等。可通过 Docker 或在 Ubuntu 上从源码构建，也可编译为静态库供应用链接（含 OBS 源插件示例）。不支持字幕（受底层库 avcpp 限制），正在向 Rust 重构。
+avplumber 是一个图式实时处理框架，节点间以无锁队列连接，多数节点基于 FFmpeg 的 libavcodec/libavformat/libavfilter；处理图可通过 TCP 文本协议在运行时重配置。支持一次编码多路输出、多线程滤波、时间戳连续性与音画同步、输入中断时插入备用画面。可编译为静态库供应用链接（含 OBS 源插件示例），另有 Rust 重构分支进行中。字幕不支持（avcpp 限制）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ avplumber 是一个基于有向无环图的实时音视频处理框架，节点�
 
 ## 能力要点
 
-- 图可在运行时通过文本 API 动态重配
-- GPU 视频混合器：Preview/Program、T-bar 过渡、DSK、AUX 监视
-- DMA-BUF 输入：通过 EGL 将 Chromium 浏览器图形导入 CUDA
-- 可选启用神经网络绘制/跟踪/重构图节点（NEURAL_NET=1，推理节点在树外）
+- 处理图可通过文本协议在运行时动态重配置
+- 通用 GPU 合成与 GPU 视频混合器（Preview/Program、T-bar 过渡、DSK）
+- DMA-BUF 输入：经 EGL 将 Chromium 浏览器画面导入 CUDA 并保留 alpha
+- 支持编译为静态库，提供 OBS 源插件等 CMake 集成示例
 
 ## 适用场景
 
-- 搭建转码与过滤链路替代直接调用 FFmpeg 命令
-- 监控输入流健康度（速度、实际 FPS、音频电平）
-- 构建直播导播场景的视频混合与预览/节目切换
-- 开发自定义音视频处理节点并快速原型化
+- 搭建可动态重配置的实时转码与滤波管线
+- 混合浏览器画面与视频源做直播合成
+- 实现逐帧定位、变速与倒放的点播回放
+- 监控输入流健康状况（速度、FPS、音频电平）
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ avplumber 是一个基于有向无环图的实时音视频处理框架，节点�
 
 > L3: avplumber is a graph-based real-time processing framework. Graph can be reconfigured on the fly using a text API. Mo
 > L116: - NEURAL_NET=1: enable retained neural drawing, tracking, and reframing nodes. Model inference nodes and their Ten
-> L7: * Generic GPU composition: source-paced and clocked layers, geometry, effects and moves, with no AI dependency.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e0c2a2fbf098` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b37eef2cd44a` · [字段定义](../../DATASET.md)*

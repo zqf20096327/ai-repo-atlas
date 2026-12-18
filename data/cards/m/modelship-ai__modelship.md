@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelship-ai/modelship) · [官网](https://docs.model-ship.ai/) · 组织维护
 
-**自托管 OpenAI 兼容推理网关：多模型共享 GPU，服务 agent 应用**
+**自托管 OpenAI 兼容推理网关：多模型共享 GPU 统一服务**
 
-基于 Ray Serve 的自托管推理网关，提供 OpenAI 兼容 /v1 端点：chat、Responses API、embeddings、语音转写/合成、图像生成与实时 WebSocket。支持 vLLM、llama.cpp、Diffusers、whisper.cpp 等六个后端，每个模型作为独立 Ray Serve 部署运行，可按比例分配 GPU 显存或纯 CPU 运行；会话状态存于共享 Ray actor 或 Redis，支持蓝绿切换、增量热重载与多网关共存。面向需要在自有硬件上运行 agent 后端的开发者。
+基于 Ray Serve 的自托管推理网关，以 OpenAI 兼容的 /v1 端点提供推理、工具调用、嵌入、语音转写、TTS 与图像生成，服务端管理会话状态并可代为调用 MCP 服务器。每个模型作为独立 Ray Serve 部署运行，可按比例分配 GPU 显存或在 CPU 上运行；模型集合支持增量变更与逐模型蓝绿切换，网关可水平扩展而无需分片用户。通过独立 Open Responses 合规套件测试 /v1/responses，README 报告 17/17 通过。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- OpenAI 兼容 /v1 统一端点：chat、responses、embeddings、语音、图像、realtime
-- 六个推理后端（vLLM/llama.cpp/Diffusers/whisper.cpp/stable-diffusion.cpp/sherpa-onnx）共存于一个部署
-- 按模型分配 GPU 显存比例，支持 CPU-only、Vulkan 与 Metal
-- 服务端 MCP 工具执行；通过 Open Responses 合规套件 17/17 测试
+- OpenAI 兼容 /v1 统一提供 chat、嵌入、STT、TTS 与图像生成端点
+- 六种推理后端（vLLM、llama.cpp、stable-diffusion.cpp、Diffusers、whisper.cpp、sherpa-onnx）在同一部署共存
+- 每模型独立部署与 GPU 显存比例分配，支持 CPU-only 与 NVIDIA/AMD/Intel GPU、Apple Silicon
+- 服务端 MCP 工具执行、会话状态存储与 Prometheus/OpenTelemetry 可观测性
 
 ## 适用场景
 
-- 为 agent 应用提供自有硬件上的 OpenAI 兼容后端
-- 单一网关同时服务 LLM、RAG embeddings、语音与图像模型
-- 多节点 GPU/CPU 集群上管理多模型部署与伸缩
+- 让现有 OpenAI 兼容 agent 只改 base URL 即可运行在自有硬件上
+- 在同一套 GPU 集群上同时服务 LLM、嵌入、语音与图像模型
+- 为实时语音应用自建 STT+LLM+TTS 流水线
+- 需要服务端工具调用与会话状态的自托管 agent 后端
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L11: **Your agents already speak OpenAI. Give them a `/v1/responses` backend you own.**
+> L11: **Your agents already speak OpenAI. Give them a backend you own: `/v1/responses` for text, `/v1/realtime` for voice
 > L13: Modelship serves the whole agentic surface — reasoning, tool calling, server-side conversation state, and MCP serve
-> L19: - **A stack that fits the hardware you have.** Allocate GPU fractions per model (70% for the LLM, 5% for TTS), or r
+> L129: Each model runs as an isolated Ray Serve deployment with its own lifecycle, health checks, and resource budget. Si
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `239d324e0613` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6a5e28d7bb62` · [字段定义](../../DATASET.md)*

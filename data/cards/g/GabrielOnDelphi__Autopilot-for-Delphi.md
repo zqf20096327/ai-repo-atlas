@@ -2,15 +2,15 @@
 
 ⭐ 64 · Pascal · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/GabrielOnDelphi/Autopilot-for-Delphi) · [官网](https://www.gabrielmoraru.com/autopilot) · 个人维护
 
-**让 AI 通过 MCP 操控运行中 Delphi 应用的 GUI 测试库**
+**让 AI 助手自动测试 Delphi 应用的 GUI 桥接库**
 
-面向 Delphi 开发者的 MCP 服务器：把运行中的 VCL/FMX 应用控制权交给 AI 助手，AI 可点击按钮、输入文本、读取标签、读写 published 属性并截图，全程后台执行不占用鼠标。安装方式是下载仓库后由 AI 注册 MCP 服务器。同时支持无 AI 的可重复 DUnitX GUI 测试路径。支持 Delphi 10.3–13，Win32/Win64 与 Android（FMX），无第三方依赖，Mac 平台标注即将支持。
+面向 Delphi 开发者的 MCP 式桥接库：让 AI 助手（Claude Code、Cursor 等）能操作正在运行的 Delphi 程序，包括点击按钮、输入文本、读取标签、勾选复选框与截图，后台执行不占用鼠标。接入方式为在 DPR 文件中加入一行代码，仅安装在 Debug 构建，Release 构建不受影响；通信走本地管道，不开网络端口、不存密码令牌，仅限本机 AI agent 访问。同一套能力也可在无 AI 的 DUnitX 单元测试中复用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 协议让 AI 点击、输入、读标签、改属性并截图
-- 后台驱动不移动鼠标，可与 AI 同时工作
-- 支持无 AI 的 DUnitX 可重复 GUI 测试
-- 支持 Delphi 10.3–13 与 Win32/Win64/Android，无第三方依赖
+- AI 可点击按钮、输入、读取控件并截图，后台执行不动鼠标
+- 接入仅需在 DPR 文件加一行代码，无第三方依赖
+- 仅 Debug 构建生效，本地管道通信拒绝网络客户端
+- 同一能力可用于无 AI、无 token 消耗的 DUnitX GUI 测试
 
 ## 适用场景
 
-- 让 AI 助手代为操作和验证 Delphi 程序界面
-- 把编译后的 GUI 验证环节交给 AI 自动完成
-- 编写不依赖 AI 和 token 的可重复 GUI 测试
+- 让 AI 助手代替人工点击与验证 Delphi 程序界面
+- 用自然语言驱动应用执行多步操作流程并检查结果
+- 编写可重复执行的 GUI 自动化单元测试
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: Autopilot hands the controls of your running VCL/FMX app to the AI. The AI clicks the buttons, types into the edit 
-> L46: - An AI assistant that speaks MCP: Claude Code, Kai, Claude Desktop, Cursor, Cline.
+> L1: Autopilot for Delphi closes the gap between the AI and your running Delphi app
+> L11: Autopilot allows the AI to click the buttons, type into the edit boxes, read the labels, click the checkboxes, take
+> L51: - Claude Code, Kai, Claude Desktop, Cursor, Cline.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `45493a6e81fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9df265deac7b` · [字段定义](../../DATASET.md)*

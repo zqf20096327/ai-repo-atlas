@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
 
-**Chrome/Firefox 浏览器 AI 侧边栏助手：读取页面并代为操作，支持工作流录制与重放**
+**浏览器 AI 侧边栏助手：对话操控网页并把任务录成可复用工作流**
 
-浏览器扩展形式的 AI 自动化助手：用户在侧边栏用自然语言下达指令，agent 读取当前页面并执行点击、填表、滚动、切换标签等操作，全程在真实浏览器与既有登录态下运行。提供四档自治级别（纯聊天/只读/半自动需批准/全自动），风险操作需一键确认。含 56 种 block 的工作流编辑器（录制/AI 生成/手动搭建）、定时任务、市场分享、飞书/Lark 推送，并提供本地 MCP 服务器供编码 agent 驱动浏览器。模型侧支持任意 OpenAI 兼容端点（含本地 Ollama），需模型支持 function calling，数据保存在本机。
+面向 Chrome/Firefox 的 AI 浏览器自动化扩展，运行在用户真实浏览器与登录会话中：侧边栏对话代理读取页面并执行点击、填表、滚动、切标签等操作；提供 56 种 block 的工作流编辑器、技能录制、定时任务与工作流市场；经本地 MCP 让 Claude Code 等编码代理驱动真实 Chrome。支持任意 OpenAI 兼容模型（含本地 Ollama/LM Studio），模型须支持 function calling 才能操作页面；动作分 Chat/只读/半自动/全自动等自主级别，密码经 get_secret 本地填充不外传。安装需下载 release 手动加载或 Node 20+ 源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言 agent 在真实浏览器中读取页面并执行操作，四档自治级别可切换
-- 56 种 block 类型的工作流编辑器，支持录制、AI 生成与手动构建
-- 本地 MCP 服务器让 Claude Code 等编码 agent 驱动真实 Chrome
-- 支持任意 OpenAI 兼容模型端点，含本地 Ollama/LM Studio
+- 自然语言代理读取页面并执行点击/填表/滚动/切标签等操作
+- 工作流编辑器含 56 种 block，可录制、AI 生成或手工搭建，支持定时任务与市场分享
+- MCP 本地接入，让 Claude Code 等编码代理驱动真实 Chrome
+- 支持任意 OpenAI 兼容端点（DeepSeek/Ollama/OpenRouter 等）与自主级别控制
 
 ## 适用场景
 
-- 在当前页面上用自然语言完成结账、表单填写等流程
-- 把重复操作录制成工作流定时执行并串联上下游输出
-- 将共享工作流发布到市场或安装他人工作流
-- 让 Claude Code 等编码 agent 通过 MCP 驱动本地浏览器
+- 让 AI 替我走完整个结账或软件配置流程
+- 把重复的浏览器操作录成定时工作流自动执行
+- 在侧边栏里直接对着当前页面提问并让它帮我填表
+- 让 Claude Code 通过 MCP 操控我真实的浏览器会话
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: **Browser Copilot is an AI browser-automation extension for Chrome and Firefox.**
-> L13: your existing tabs and login sessions, supports any OpenAI-compatible model,
-> L27: |Chat|AI side panel|Reads the page and acts: clicks, fills, scrolls, switches tabs, and runs the whole flow|Toolbar
+> L16: Open the side panel, ask in plain language, and Browser Copilot reads the page
+> L29: |Automation|Workflow editor|56 block types; record, AI-generate, or hand-build|Workflows → Edit|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f64236289902` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6500b86279ca` · [字段定义](../../DATASET.md)*

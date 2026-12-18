@@ -2,15 +2,15 @@
 
 ⭐ 57 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/daqiri) · [官网](https://www.holoscan.org/daqiri/) · 组织维护
 
-**为科学/工业仪器开发者提供以太网传感器数据到 GPU 的高速采集**
+**面向开发者的实时传感器数据采集库，直连 NVIDIA GPU 处理**
 
-DAQIRI（Data Acquisition for Integrated Real-time Instruments）是 NVIDIA Holoscan 平台的数据采集组件，将以太网数据包直接送入 CPU/GPU 内存。机制上在用户态直接访问 NIC 硬件、绕过 Linux 内核网络栈，并支持 GPUDirect 零拷贝路径；提供 C++ 与 Python API、YAML 配置驱动、包重排序与流导向。目标硬件为 NVIDIA ConnectX-6 Dx 及以后 NIC，非该硬件时可退用内置 Linux Sockets 引擎。以 Apache 2.0 许可发布，按季度出正式版本。
+DAQIRI（Data Acquisition for Integrated Real-time Instruments）提供用户态直接访问网卡、绕过 Linux 内核网络栈的数据采集能力，支持通过 GPUDirect 零拷贝把以太网帧写入 CPU/GPU 内存，是 NVIDIA Holoscan 平台的组成部分。提供 C++ 与 Python API、YAML 配置驱动、硬件流导向与包重排序；目标网卡为 ConnectX-6 Dx 及以上，峰值性能需 SmartNIC 与支持 GPUDirect 的 GPU，任何网卡可经内置 Linux Sockets 引擎使用。按季度发布正式版本，Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ DAQIRI（Data Acquisition for Integrated Real-time Instruments）是 NVIDIA Holo
 
 ## 能力要点
 
-- 用户态内核旁路的原始以太网收发与 GPUDirect 零拷贝传输
-- C++ 与 Python 两种 API，支持 raw Ethernet、RoCE/RDMA、UDP/TCP sockets
-- YAML 配置驱动，附配置生成与校验工具
-- 提供 agent onboarding skill 辅助安装、配置生成与基准测试
+- 内核旁路的原始以太网 I/O 与 GPUDirect 零拷贝传输
+- C++ 与 Python 双 API，YAML 配置驱动并含配置生成/校验工具
+- 支持 RoCE/RDMA、Linux UDP/TCP sockets 与实验性 PCIe stream
+- 提供 agent 技能辅助上手、配置生成与首个基准运行
 
 ## 适用场景
 
-- 为实时仪器搭建高吞吐传感器数据采集管线
-- 构建从以太网数据包到 TensorRT 推理的流水线
-- 在 Holoscan SDK 应用中消费采集数据 burst
-- 对 NIC 到 GPU 的传输路径做基准测试与调优
+- 科学/工业仪器的实时流数据采集与 GPU 端处理
+- 搭建从网络包到 TensorRT 推理的流水线
+- 高性能网卡上的低延迟数据收发与基准调优
 
 ## 场景标签
 
- · 领域:数据采集/实时 AI 数据处理基础设施
+ · 领域:数据采集/实时系统基础设施
 
 ## 证据(README 行号)
 
+> L5: **Send and receive data in CPU and GPU memory over Ethernet or experimental PCIe streams.**
 > L7: DAQIRI (Data Acquisition for Integrated Real-time Instruments) connects data acquisition systems to NVIDIA GPUs for 
-> L21: - **High-throughput, low-latency I/O** — Kernel-bypass raw Ethernet and GPUDirect transfers into CPU and GPU memory
+> L29: - **Common C++ and Python APIs** — Build applications using raw Ethernet, RoCE/RDMA, Linux UDP/TCP sockets, or prog
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e28b9a1cc9b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5b9ff0fc29dc` · [字段定义](../../DATASET.md)*

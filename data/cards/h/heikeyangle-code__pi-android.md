@@ -2,9 +2,9 @@
 
 ⭐ 45 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
 
-**基于 Pi SDK 的安卓 AI Agent：离线聊天、本地 Linux 编码与硬件视频渲染**
+**基于官方 Pi SDK 的原生 Android AI 编程代理客户端**
 
-第三方安卓客户端，直接运行官方 @earendil-works/pi-coding-agent 1.8.0 SDK。核心能力分三块：自带 OpenAI/Anthropic/Gemini 兼容网关接入的聊天界面（离线渲染 Markdown/MathJax/Mermaid，本地 JSONL 历史）；内置 Ubuntu 24.04 ARM64 Linux 环境与多标签 PTY 终端供编码与文件操作；可选启用的原生媒体/GPU 引擎，通过 Media3 硬件编码、GPU WebView、AGSL 着色器与 Shizuku 执行视频合成、网页渲染与设备命令。不捆绑子代理与内建搜索，向上游 Pi 扩展、技能与 MCP 完全兼容。提供 APK 下载，要求 Android 8.0+ arm64。
+第三方 Android 前端，直接运行上游 Pi Coding Agent 1.10.0 SDK（Node.js sdk-host 原样调用），提供 Ubuntu 24.04 容器与可选原生 Termux 双 Linux 运行时、多标签 PTY 终端、字级 diff、/tree 会话分支与 Mobile Virtual TUI。面向希望在手机上进行代理式编程的开发者。要求 Android 8.0+ arm64；推荐 targetSdk=28 的 sideload APK，Termux 子系统仅限该变体。
 
 ## 筛选速览
 
@@ -15,30 +15,31 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 直接运行官方 Pi SDK，兼容上游扩展、技能、主题与 MCP
-- 内置 Ubuntu 24.04 ARM64 Linux 环境 + 多标签 PTY 终端
-- Media3 Transformer 硬件视频编码与 GPU WebView/AGSL 着色器渲染（默认关闭，0 prompt tokens）
-- 支持 OAuth 订阅、自有 API key 或自托管 OpenAI/Anthropic/Gemini 兼容网关
+- 直接运行官方 Pi 1.10.0 SDK，~/.pi 扩展/技能/模板与桌面端一致
+- Ubuntu 24.04 容器（TAWCROOT/PRoot/Proroot/Chroot 四引擎）+ 可选原生 Termux 双系统
+- OAuth / API key / 自定义中转接入模型，会话以 JSONL 本地存储并支持 /tree 分支
+- 支持 MCP 2026-07-28 协议与 80 列 Mobile Virtual TUI
 
 ## 适用场景
 
-- 在手机上用自有模型账号离线阅读和渲染 AI 对话
-- 让 agent 在手机本地 Linux 环境中检查与编辑代码文件
-- 用 SoC 硬件编码在手机端合成和渲染视频
+- 在手机上让 AI 代理读取、编辑项目文件并运行测试
+- 复用桌面 Pi 的扩展、技能与 MCP 服务器配置
+- 通过 Ubuntu/Termux 本地环境执行命令行工具链
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L4:  An AI agent on your phone — clean offline chat, local Linux coding, and hardware-accelerated media &amp; GPU creati
-> L26: - **When you want AI to edit videos, render code animations, or drive a real browser**: An opt-in **Android-Native 
+> L5:  A native Android AI coding agent built directly on the official Pi SDK — Dual-System Linux (Ubuntu 24.04 + Native T
+> L31: - **Official Pi 1.10.0 Core, 100% Desktop Parity**: Runs `@earendil-works/pi-coding-agent` directly over a typed JS
+> L51: Point Pi at any internal project or external folder so the agent can read files, apply edits with word-level inline
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `acea5e437d94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ff774b49517e` · [字段定义](../../DATASET.md)*

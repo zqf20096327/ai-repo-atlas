@@ -2,9 +2,9 @@
 
 ⭐ 55 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/me2resh/agent-decision-record) · [官网](https://agdr.dev) · 个人维护
 
-**让 AI 编码代理实时记录技术决策的开放文档标准（AgDR）**
+**记录 AI 编码 agent 技术决策的开放文档标准（AgDR）**
 
-一项开放标准：规定 AI 编码代理在做出技术决策（选库、选模式、架构取舍）时，以结构化 Markdown 文件写入 docs/agdr/ 目录并随代码提交，记录上下文、备选项、决策与接受的权衡，附带模型、触发方式、时间戳等审计元数据。提供 Markdown 与 JSON 两种序列化、对应 JSON Schema、校验脚本与 CI 工作流；通过 Claude Code 插件、Codex/Cursor/Copilot/Windsurf 规则文件、系统提示词或预提交钩子接入。采用方式为零依赖拷贝模板+Schema+校验器，按 tag 版本固定。许可证为 CC BY 4.0。
+扩展 ADR 的开放标准：AI 编码 agent 在做技术决策的同时，写出结构化 Markdown 文件记录上下文、备选方案、决策与代价权衡，并随代码提交到 docs/agdr/。提供 Markdown 与 JSON 两种序列化、JSON Schema、校验脚本与 CI workflow。零依赖可复制三文件（模板/Schema/校验器）采用，也可作为 Claude Code 插件、Codex/Cursor/Copilot/Windsurf 规则或系统提示接入。许可证为 CC BY 4.0，SPEC.md 为规范参考。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Markdown + JSON 双序列化，各自提供 JSON Schema 与校验器
-- 提供 Claude Code 插件、Codex/Cursor/Copilot/Windsurf 规则与通用系统提示词接入方式
-- 每条记录含必填元数据：agent、model、trigger、timestamp、status
-- CI 校验、链接检查与 CHANGELOG 版本联动三项 GitHub Actions 工作流
+- Markdown + JSON 双序列化，附 schema 与 CI 校验器
+- 提供 Claude Code 插件、Codex/Cursor/Copilot/Windsurf 规则与通用系统提示接入方式
+- 强制元数据字段：agent、model、trigger、timestamp、status
+- Y-statement 一行式决策摘要格式
 
 ## 适用场景
 
-- 让团队里运行的 AI 编码代理自动留下可审计的技术决策记录
-- 新成员追溯此前由 AI 做出的选库与架构决策理由
-- 在 CI 中拒绝格式不合规的决策记录文件
+- 让 AI agent 写库选型/架构决策时自动留档原因
+- 团队审计 PR 中 AI 做出的技术选择
+- 新成员回溯 AI 生成代码背后的决策脉络
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/文档标准
 
 ## 证据(README 行号)
 
-> L17: It's an open standard: a Markdown representation, a JSON serialisation, schemas for both, and validators that CI ru
-> L56: AgDR is a plain standard, not a product — **you don't need ApexYard or any framework to use it.** The fastest on-ra
-> L187: |Tool|Format|Location|
+> L17: It is an open standard: a Markdown representation, a JSON serialization, schemas for both, and validators that CI r
+> L56: AgDR is a plain standard, not a product. **You do not need ApexYard or any framework to use it.** The fastest metho
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6ef1f6884d25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c583f084a840` · [字段定义](../../DATASET.md)*

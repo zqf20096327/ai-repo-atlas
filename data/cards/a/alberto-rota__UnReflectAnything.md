@@ -2,16 +2,16 @@
 
 ⭐ 45 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/alberto-rota/UnReflectAnything) · [官网](https://alberto-rota.github.io/UnReflectAnything/) · 组织维护
 
-**RGB 图像镜面高光去除模型，输出纯漫反射图像**
+**研究者与开发者：移除 RGB 图像高光的模型库**
 
-输入任意 RGB 图像即可去除镜面高光、返回仅含漫反射分量的图像的深度学习模型（CVPR 2026 Oral 论文）。训练方式为合成镜面反光样本并在 DINOv3 特征空间中监督，适用于自然室内场景与手术/内窥镜领域数据。以 pip 包形式提供，附 CLI（unreflectanything/unreflect/ura 别名）与 Python API，支持推理、权重下载、缓存管理与训练/测试/评测；权重与示例图像存于 HuggingFace 仓库。官方权重尚未正式发布，v1.0.2 默认 pretrained=False，强行设 True 会警告且不下载。
+输入任意 RGB 图像并去除镜面高光、输出漫反射图像的 Python 包，训练方式为合成高光并在 DINOv3 特征空间监督。适用于自然室内图像与手术/内窥镜数据。提供 CLI（inference/download/verify 等子命令）与 Python API，权重与样例图像托管在 HuggingFace；v1.0.2 预训练权重尚未正式发布（pretrained 默认为 False）。开发者可克隆仓库安装依赖进行训练与贡献。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- RGB 单输入的镜面高光去除，输出 diffuse-only 图像
-- 合成镜面样本 + DINOv3 特征空间监督的训练方式
-- 同时支持自然室内与手术/内窥镜领域数据
-- 提供 CLI 与 Python API，覆盖推理/下载/验证/引用等子命令
+- 合成高光并在 DINOv3 特征空间监督的训练机制
+- CLI 与 Python API 双接口，支持图像反射移除推理
+- 基于物理的高光合成（多光源、bloom 光晕、传感器裁剪）
+- MLCP 训练实验追踪，支持 MCP 客户端实时控制
 
 ## 适用场景
 
-- 我需要批量去除室内场景照片的镜面高光
-- 我处理内窥镜/手术图像时想去除反光干扰
-- 我在论文中复现该 CVPR 方法并引用 BibTeX
+- 去除内窥镜/手术图像中的高光以辅助后续分析
+- 对自然室内照片做镜面反射移除
+- 训练自定义高光去除模型并在 W&B/MLCP 中追踪实验
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L13: UnReflectAnything inputs any RGB image and removes specular highlights, returning a clean diffuse-only output. We t
-> L15: UnReflectAnything works on both natural indoor and surgical/endoscopic domain data.
+> L105: |`inference`|Run inference on image(s) to remove reflections|`ura inference /path/to/images -o /path/to/output`|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `750b9b8b6420` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f989530db557` · [字段定义](../../DATASET.md)*

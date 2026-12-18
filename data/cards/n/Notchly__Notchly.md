@@ -2,9 +2,9 @@
 
 ⭐ 62 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Notchly/Notchly) · [官网](https://notchly.xyz) · 组织维护
 
-**将 MacBook 刘海变为控制面的 macOS 应用，含 Codex AI 提醒**
+**把 MacBook 刘海变成控制面板的 macOS 应用，带 Codex AI 通知**
 
-原生 SwiftUI 应用，把 MacBook 刘海区域变成紧凑控制面：提供 Spotify/Apple Music 音乐控制、电池与充电指示、锁屏音乐控制、专注动画、滑动手势与多显示器行为，并可显示 Codex AI 会话的审批请求与任务完成提醒（通过本地 Stop hook 接收事件，可在设置中开启声音）。本地优先设计，声明不收集个人数据。要求 macOS 14.6 及以上，通过 Releases 下载 DMG 安装或从源码用 Xcode 构建。
+基于 SwiftUI 的原生 macOS 应用（要求 macOS 14.6+），将笔记本刘海区域扩展为交互空间：提供 Spotify/Apple Music 音乐控制、电池与充电指示、锁屏控制、专注动画、滑动手势与多显示器行为。AI 部分为 Codex 任务通知：通过本地 hook 追踪任务状态、审批请求与完成提醒，事件记录写入本地 jsonl 文件，不保存提示词与响应。通过 DMG 安装，也可用 Xcode 从源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 刘海区域音乐控制（Spotify/Apple Music）与电池指示
-- Codex AI 审批与任务完成提醒（本地 Stop hook）
-- 滑动手势、专注动画、多显示器主屏行为
-- 本地优先设计，声明不收集个人数据
+- 刘海区域显示 Codex 任务运行时长、审批请求与完成提醒
+- 本地 hook 仅记录状态与会话标识，不收集个人数据
+- Spotify/Apple Music 音乐控制与锁屏支持
+- 提供 DMG 安装包与 Xcode 源码构建
 
 ## 适用场景
 
-- 在刘海处控制音乐播放和查看电池状态
-- Codex 编码 agent 等待审批或任务完成时收到提醒
-- 配合 Spotify/Apple Music 快速操作媒体播放
+- 在刘海区域快速控制音乐与查看电池状态
+- 让 Codex 任务审批请求常驻可见，避免错过
+- 多任务会话时查看活跃任务数量与耗时
 
 ## 场景标签
 
- · 领域:macOS 桌面工具
+ · 领域:桌面工具/系统增强
 
 ## 证据(README 行号)
 
 > L38: **Notchly** is a lightweight native macOS app that turns the MacBook notch into a compact control surface.
-> L54: - Codex AI alerts for approval and task completion events.
+> L40: It adds music controls, battery status, lock screen support, focus animations, gestures, smooth transitions, and Co
+> L59: While the island is closed, **Codex running** shows the elapsed time since the oldest active task started. When mul
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6509f5e0d10d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b45f675c9846` · [字段定义](../../DATASET.md)*

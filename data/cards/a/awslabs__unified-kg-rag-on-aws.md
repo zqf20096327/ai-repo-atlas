@@ -2,44 +2,44 @@
 
 ⭐ 48 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护
 
-**给团队的 AWS/本地知识图谱 RAG 框架，多方法可选、带引证**
+**给团队的 AWS 知识图谱 RAG 框架：一个索引跑四种方法**
 
-awslabs 出品的知识图谱 RAG 框架：将多语言文档集构建为 Amazon Neptune/OpenSearch 上的知识图谱，经 Amazon Bedrock 生成带 [n] 引证的回答。一个共享索引上可选运行 GraphRAG、LightRAG、HippoRAG 2 与可选的 RAPTOR，检索融合 BM25、向量与图遍历。支持增量索引、种子图合并、MCP 服务器与本地 Web 控制台；无 AWS 账户可用 Ollama 在本机运行，本地嵌入存储仅限开发评估。
+把多语言文档集转为 Amazon Neptune/OpenSearch 上的知识图谱，经 Amazon Bedrock 回答问题并以 [n] 标注来源文档与页码。在共享索引上运行 GraphRAG、LightRAG、HippoRAG 2 和可选 RAPTOR，可按查询选择策略；检索融合 BM25、向量与图遍历（RRF 融合加 rerank）。支持增量索引、种子图谱合并、无 LLM 的评测指标、只读 MCP server 与本地 web console；可完全本地运行（SQLite + Ollama），或经 CDK 部署整套 AWS 栈。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种方法（GraphRAG/LightRAG/HippoRAG 2/RAPTOR）共享同一索引，可按查询选择
-- 混合检索：BM25+向量+图遍历，RRF 融合与 Bedrock 重排
-- 增量索引：仅重建新增与变更文档，删除时最小化图更新
-- 只读 MCP 服务器向 agent 暴露搜索/回答/图查询工具
+- 四种 RAG 方法共享同一索引与 13 阶段摄取管线，按查询选择策略
+- 混合检索：BM25 + 向量 + Neptune 图遍历，RRF 融合加 rerank
+- 增量索引：仅重建新增与变更文档，删除只移除无他文档陈述的内容
+- 只读 MCP server 与本地 web console，答案带文档页码级引用
 
 ## 适用场景
 
-- 在自己 AWS 账户中搭建可溯源的知识图谱问答
-- 对比不同图 RAG 方法的检索效果、成本与延迟
-- 文档持续变更场景下维护最新索引
-- 通过 MCP 让 agent 调用图谱搜索与回答
+- 在自己的 AWS 账号内部署图 RAG 并按文档变化保持索引最新
+- 对比多种 RAG 策略的回答质量与成本后再选型
+- 多语言文档库的问答并要求答案可溯源到原始 PDF 页码
 
 ## 场景标签
 
-`知识图谱` `RAG` `文档问答` · 领域:知识与检索
+`RAG` `知识图谱` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L13: **For** teams who want graph RAG (retrieval-augmented generation over a knowledge graph) in their own AWS account a
-> L24: - **Use it from agents and a browser.** A read-only MCP server (`run-mcp-server`, the `mcp` extra) serves an index 
+> L11: Unified Knowledge Graph RAG on AWS turns a large, multilingual document collection into a knowledge graph on Amazon
+> L19: - **Four methods on one index.** GraphRAG (community summaries), LightRAG (dual-level keywords), HippoRAG 2 (Person
+> L85: Architecture at a glance: documents and seed graphs go through the 13-stage ingestion into Neptune, OpenSearch and 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b50c57a7c71a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7c05f675fab7` · [字段定义](../../DATASET.md)*

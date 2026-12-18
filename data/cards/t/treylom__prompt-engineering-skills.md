@@ -2,9 +2,9 @@
 
 ⭐ 195 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/treylom/prompt-engineering-skills) · 个人维护
 
-**面向 Claude Code/ChatGPT/Gemini 用户的提示词工程技能资料集**
+**面向 Claude Code/GPTs/Gemini 用户的提示词工程技能库**
 
-供 Claude Code、ChatGPT GPTs、Gemini Gems 使用的提示词工程技能仓库，覆盖模型特定策略（GPT、Claude、Gemini/Veo）、图像与视频提示词、研究与事实核查、幻灯片、专家领域前置以及 Context Engineering 原则。组织形式为单一整合文档加分区指南，遵循 Agent Skills 开放标准，提供 Claude Code 插件安装、git clone 脚本安装及 GPTs/Gems 的知识文件导出脚本。GPTs 受 Knowledge 文件 10 个上限约束，需选择上传。
+以 Agent Skills 标准组织的提示词工程技能仓库，同时提供单一权威整合本、按领域拆分的指南文件与 Skills 2.0 分割模块。内容覆盖按模型（GPT 5.x–6.3、Claude Opus/Fable/Sonnet/Haiku、Gemini 4 等）的提示策略，以及图像、研究/事实核查、幻灯片、专家领域引导、Context Engineering 等专题。支持通过 Claude Code 插件市场安装，或用 git clone 复制到技能目录；GPTs/Gems 需用导出脚本生成知识文件包后上传。README 记录了 Custom GPTs 与 Gemini Gems 的官方服务终止日期，说明相关说明文件仅作兼容与迁移用途。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 整合本 + 分区指南 + Skills 2.0 分割模块三种资产形态，按环境选择安装
-- 遵循 Agent Skills 开放标准，同一仓库供 Claude Code 与 Codex CLI 使用
-- 提供 export-knowledge.sh 脚本生成符合文件名引用契约的上传包
-- 覆盖 GPT/Claude/Gemini/Veo/图像等多模型分区提示词策略
+- 按模型分节的提示策略：GPT、Claude、Gemini 多版本
+- 覆盖图像提示、研究/事实核查、幻灯片、Context Engineering 等专题
+- 遵循 Agent Skills 开放标准，Claude Code 与 Codex CLI 可共用同一仓库
+- 提供 export-knowledge.sh 生成 10 个文件的 GPTs/Gems 上传包
 
 ## 适用场景
 
-- 为 Claude Code 安装提示词工程参考技能
-- 向 GPTs/Gems 上传知识文件搭建提示词生成器
-- 按模型版本查找对应的提示词策略指南
+- 在 Claude Code 中安装技能以按目标模型优化提示词
+- 为自定义 GPT 或 Gemini Gem 配置提示工程知识文件
+- 查找图像生成、事实核查、PPT 等场景的提示模板
 
 ## 场景标签
 
-`提示工程` `编码 Agent` `教程课程` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `f86973f2eb3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `57cac91ca6a2` · [字段定义](../../DATASET.md)*

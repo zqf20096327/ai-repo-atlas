@@ -2,9 +2,9 @@
 
 ⭐ 428 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
 
-**户型图 DSL 与编译器，AI 编写源码生成图纸**
+**户型图 DSL 编译器：AI 写源码，编译出精确图纸**
 
-ArchLang 是一个 MIT 开源 DSL 及编译器：将 `.arch` 文本源码编译为带尺寸标注的户型图，输出 SVG/DXF/PDF，并执行 lint 与几何校验（可达性、面积计算，错误以带代码的消息返回并附 AI 可应用的修复）。同一源码字节级可复现、可 diff，支持 `impact --lock` 查明变更影响范围。面向使用 coding agent（Claude Code、ChatGPT、Cursor、VS Code）或手写 DSL 的用户；限制：不含 BIM/IFC，非报批图纸，不读取图片，3D 预览由独立 archlang-3d 包提供。
+开源（MIT）的户型平面 DSL，编译器把 .arch 文本源码编译为 SVG/PNG/DXF/PDF 图纸，并提供 lint、可达性与面积等几何校验，错误信息附带代码与可由 AI 应用的修复建议；同一文本每次输出字节级一致。面向开发者与设计相关用户，官方包含编译器 CLI、3D 预览、MCP 服务器、VS Code 扩展与 CJK 字体包；限制包括不含 BIM/IFFC、不读图像、非报审图纸，3D 预览不包含坡屋顶与剖面立面。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ ArchLang 是一个 MIT 开源 DSL 及编译器：将 `.arch` 文本源码编译�
 
 ## 能力要点
 
-- `.arch` 源码编译为 SVG/DXF/PDF 尺寸图纸，字节级可复现
-- lint 与几何校验：可达性与面积计算，错误消息带代码与修复建议
-- 提供 MCP 服务器（本地/托管）与 skills 安装入口供 coding agent 使用
-- 3D 预览由独立 archlang-3d 包从同一文件挤出生成
+- .arch 文本源码编译为 SVG/PNG/DXF/PDF 图纸并带 lint 与几何校验
+- 提供 MCP 服务器与 skills，使 AI 客户端可写、编译、检查并修复平面图
+- impact --lock 显示改动影响范围，输出字节级可复现
+- 附带 Playground、ChatGPT 应用与 claude.ai 连接器等免安装入口
 
 ## 适用场景
 
-- 让 coding agent 从需求描述生成户型平面图
-- 以文本形式版本化管理与 diff 户型设计
-- 校验房间可达性与面积的正确性
-- 导出 DXF 供 CAD 工作流使用
+- 用自然语言让编程代理生成并迭代户型平面图
+- 对户型文本源码做 lint 与可达性/面积校验
+- 在浏览器 Playground 中改数字即时重绘平面
+- 导出 DXF/PDF 用于后续绘图流程
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:建筑设计/开发工具（DSL）
 
 ## 证据(README 行号)
 
+> L3: # Floor plans as code.
 > L5: ArchLang is an open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG/DXF/PDF with linting and ge
-> L24: Or add the MCP server: `claude mcp add --transport http archlang https://mcp.archlang.uk/mcp` (locally, `claude mcp
+> L80: |@chanmeng666/archlang|The compiler and the `archlang` CLI: `.arch` source to SVG, PNG, DXF and PDF, with `describe
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `585a9cdcf064` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ba39c5653dd9` · [字段定义](../../DATASET.md)*

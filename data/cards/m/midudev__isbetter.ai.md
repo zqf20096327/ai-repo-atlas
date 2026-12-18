@@ -2,15 +2,15 @@
 
 ⭐ 64 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/midudev/isbetter.ai) · [官网](https://isbetter.ai) · 个人维护
 
-**浏览器内并排对比 AI 模型输出的对战工具**
+**在浏览器中盲测对比多个 AI 模型输出的对决式竞技场**
 
-基于 Astro + Cloudflare Workers 的模型对比应用：同一提示词同时发给最多 6 个模型，实时流式展示原始输出、抽取代码与沙箱化实时预览，并统计总耗时、首 token 时间、生成速度、token 数与预估成本；支持盲测模式隐藏模型身份、分享对战链接与本地历史。用户自带 API key，密钥、提示词与历史存于浏览器 localStorage，不经服务器；支持 OpenRouter、OpenAI、Anthropic、Gemini、xAI、DeepSeek、Mistral、Groq、Cerebras 及任意 OpenAI 兼容本地服务。
+一个 bring-your-own-keys 的模型对比工具：同一 prompt 发给最多 6 个模型，逐流式显示回答，提供原始输出、抽取代码与沙箱实时预览三种视图，并统计总耗时、首 token 时间、生成速度、token 数与成本。支持盲评模式、可分享的对战链接、本地历史。另含站点部分：Google 登录的盲对决投票、Bradley–Terry 排行榜与录制目录，部署在 Cloudflare Workers/D1/R2，需 Node ≥24 与 pnpm。API key 仅存浏览器 localStorage。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同一提示词并排运行最多 6 个模型，流式实时输出
-- 每个结果三种视图：原始输出、提取代码、沙箱实时预览
-- 对战指标：耗时、首 token 时间、速度、token 与预估成本
-- API key 仅存 localStorage，只发送给对应 provider
+- 同一 prompt 同时跑最多 6 个模型，流式对比输出
+- 盲评模式隐藏并打乱模型身份，投票后揭示
+- 对战指标含 TTFT、生成速度、token 与估算成本
+- key 存 localStorage，不经过服务器
 
 ## 适用场景
 
-- 给多个模型发同一提示词，对比回答质量与成本
-- 盲测模式下不带品牌偏见地评估模型输出
-- 分享对战链接与他人复核结果
+- 用自己的 API key 并排对比几个模型的回答质量
+- 对比不同模型生成网页/游戏/3D 场景的代码效果
+- 查看某模型的速度与成本指标后再选型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Give every model the same prompt and compare the answer, the generated code, a live preview, speed, tokens and cost 
-> L11: - **Side-by-side battles** — run one prompt against up to 6 models at once and watch every answer stream in.
-> L14: - **Battle metrics** — total time, time to first token, generation speed, tokens and estimated cost, with a timelin
+> L14: - **Playground** — the original bring-your-own-keys arena at `/playground`:
+> L18: - **Side-by-side battles** — run one prompt against up to 6 models at once and watch every answer stream in.
+> L24: - **Bring your own keys** — Direct provider keys stay in `localStorage`. OpenCode uses a local pairing code. API ke
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `444bd50e4145` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `57e5dbb1aae1` · [字段定义](../../DATASET.md)*

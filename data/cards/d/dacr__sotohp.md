@@ -2,9 +2,9 @@
 
 ⭐ 44 · Scala · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dacr/sotohp) · 个人维护
 
-**AI 驱动的海量照片管理：人脸识别、标注与搜索**
+**面向海量家庭照片的管理工具：人脸识别、AI 描述与检索**
 
-面向家庭场景的照片管理软件，声称处理 15 万张照片、24 万张人脸的量级。原则是不改动照片目录本身，只读扫描原目录，用缓存存放缩略图/人脸/检测对象等预计算结果，用 LMDB 数据库管理描述、关键词、地点等元数据。提供 Web 界面与 REST API，支持幻灯片、时间线浏览、人脸管理与识别、事件管理、地图查看等；人脸识别与聚类可从设置或 CLI 按需启动。设计用于家庭内网，建议勿直接暴露公网，可选启用 Keycloak RBAC，支持 NixOS 服务与 Docker 部署。
+以 Docker 应用形式发布的照片管理软件，设计目标是管理十万级照片：保持用户原有照片目录结构不变、只做读取，通过缓存与 LMDB 数据库存储预计算的缩略图、人脸、检测对象与分类结果。提供 Web 界面与 REST API，支持时间线浏览、地点修正、人脸标注与聚类（按需运行推理任务）、AI captioning、可选 Elasticsearch/OpenSearch 检索，并带 PIN 码写锁定机制。文档提示定位于家庭内网使用，需自行配置反向代理才能对外暴露。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 只读原目录 + 缓存预计算 + LMDB 元数据存储的架构
-- 自动化人脸识别、人脸/照片特征聚类（设置或 CLI 按需触发）
-- Web 界面与 REST API：时间线、地图、事件、人脸管理
-- 写入锁 PIN 机制与可选 Keycloak RBAC
+- 只读原始目录 + 缓存/LMDB 存储预计算结果的管理架构
+- 按需运行的人脸识别与照片/人脸特征聚类（CLI 与设置入口）
+- PIN 码写锁：所有写操作需解锁，含失败限速与密钥签名机制
+- 可选 Elasticsearch/OpenSearch 检索引擎与 Keycloak RBAC（默认关闭）
 
 ## 适用场景
 
-- 管理家庭十几年积累的大批量照片并按人脸找人
-- 在家庭内网自托管照片库并保留原目录结构
-- 为照片批量补充地点、日期、关键词等元数据
+- 统一管理十几万张家庭照片并按人脸/人物检索
+- 为旧照片做地点、日期、关键词与 AI 描述标注
+- 家庭内网自建照片库，通过幻灯片与地图浏览分享
 
 ## 场景标签
 
-`人脸识别` `图像视频处理` `目标检测` · 领域:感知与多模态
+`人脸识别` `图像视频处理` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: A software to easily and quickly manage, annotate and search a huge number of photos.
-> L11: My favorite features are, of course, the diaporama, but also **people face identification**, **location fix**, **AI
 > L44: - automated face recognition, face and photo clustering are started on demand from the settings
+> L40: - ⚠️ keep in mind that this software is currently designed for use in **private home network**,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6a92b2aa4493` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9ee8d17e2bce` · [字段定义](../../DATASET.md)*

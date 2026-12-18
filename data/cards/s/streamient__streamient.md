@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/streamient/streamient) · [官网](https://streamient.com) · 组织维护
 
-**面向团队的 AI 记忆层：把分散知识变为 MCP 工具可用的上下文**
+**面向 AI 团队的自托管记忆层：沉淀知识供 MCP 客户端复用**
 
-开源记忆基础设施：集中存储笔记、短记忆、URL 与知识图谱关系，通过内置 MCP Server（44 个工具、stdio/SSE/Streamable HTTP 三种传输）让 Claude Desktop、Cursor 等 MCP 客户端跨会话共享检索同一上下文。附带 CLI、浏览器扩展、Obsidian 双向同步与 Git 双向同步，支持全文与语义搜索及 AI Chat。提供托管云版与自托管版（功能相同），自托管通过 Docker Compose 部署，依赖 Node.js 24+、MongoDB、Memcached、Typesense。AGPL-3.0 许可。
+开源记忆基础设施，将笔记、记忆条目、URL 与关系图存储在统一知识库中，通过内置 MCP Server（46 个工具，支持 stdio/SSE/Streamable HTTP 三种传输）供 Claude Desktop、Cursor 等 MCP 客户端跨会话检索上下文。提供全文本与语义搜索（Typesense）、基于标签与语义的知识图谱、AI 聊天、CLI、浏览器扩展与 Obsidian 双向同步。可使用云端订阅版，或以 Docker Compose 自托管；自托管版要求 Node.js >= 24、MongoDB 6+、Memcached 与 Typesense。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 内置 MCP Server：44 个工具，覆盖笔记/记忆/URL/项目/图谱/搜索
-- Obsidian 双向同步与 Git 双向同步
-- 全文与语义搜索（Typesense），知识图谱支持手动/标签/语义链接
-- 云版与自托管版功能一致，自托管免费开源
+- 内置 MCP Server 提供 46 个工具，支持 stdio、SSE、Streamable HTTP 三种传输
+- 笔记、记忆、URL 与知识图谱统一存储，支持全文本与语义搜索
+- 提供 CLI、浏览器扩展与 Obsidian 双向同步、Git 双向同步
+- 支持 Docker Compose 自托管，云端与自托管功能一致
 
 ## 适用场景
 
-- 让团队的多个 AI 工具共享同一份可检视的记忆库
-- 把公司文档、决策和链接整理为 AI 可检索的项目上下文
-- 自托管部署，掌控团队知识的存储与备份
+- 让团队多个 AI 工具共享同一份持久化上下文记忆
+- 将散落的项目决策、偏好与文档沉淀为可检索的知识库
+- 自托管管理公司知识并接入 MCP 兼容客户端
+- 通过 Obsidian 或浏览器扩展就近采集笔记与网页
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: Streamient is an open-source memory layer for AI-native teams and MCP-compatible tools. Store notes, memories, URLs
-> L36: - **MCP Server** — 44 tools for notes, memories, URLs, projects, graph, and search
-> L161: - **Shared memory across tools** so Claude Desktop, Cursor, and others pull from the same context
+> L36: - **MCP Server** — 46 tools for notes, memories, URLs, projects, graph, and search
+> L158: Streamient includes a built-in Model Context Protocol server with:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `639c14d3a118` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b57043f1ff55` · [字段定义](../../DATASET.md)*

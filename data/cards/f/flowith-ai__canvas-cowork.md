@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/flowith-ai/canvas-cowork) · [官网](https://flowith.io/agent) · 组织维护
 
-**把 Flowith 画布接入各类编码 agent 的插件、技能与 CLI**
+**让各类 coding agent 接入 Flowith 画布生成图片/音视频/3D 的插件与 CLI**
 
-该仓库提供将 Flowith 画布（图片、视频、语音、音乐生成与画布编辑）接入 AI agent 的三件套：面向各宿主（Claude Code、Codex、Cursor、Antigravity、WorkBuddy、DeepSeek Harness）的托管 MCP 插件、一份 agent 技能文件，以及零依赖的 Node CLI。安装通过一行提示或 npx 包完成，宿主自动读取 INSTALL.md 配置。接入方式两种：托管 MCP（OAuth 登录，本机不运行组件）或技能+CLI 兜底。生成结果以卡片形式落在用户画布上，计费与手动使用相同，登录凭据存于本机文件。
+该仓库提供把 Flowith 创作画布接入 agent 的三种途径：面向各宿主（Claude Code、Codex、Cursor 等）的托管 MCP 插件、canvas-cowork 技能文件、以及零依赖 CLI（Node 18+ 或 Bun，npx 安装）。接入后 agent 可在 Flowith 画布上生成图片、视频、文字、配音与音乐，调用画布编辑工具（变体、放大、补光、口型同步等），结果以卡片形式落在画布上并按手工制作同等计费。托管路径走 OAuth 登录，本地不运行组件；无法添加远程 MCP 的宿主经 CLI 登录使用。MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 为 6 种 agent 宿主提供托管 MCP 插件与一键安装指令
-- 托管 MCP（OAuth）与零依赖 CLI（Node 18+/Bun）双接入路径
-- agent 生成内容以卡片形式出现在画布，计费与手动一致
-- 仅联系 flowith.io 系服务，无遥测
+- 为 6 个 agent 宿主提供各自的插件安装方式（托管 MCP）
+- 零依赖 CLI 作为无法接入远程 MCP 的宿主的回退路径
+- agent 生成结果以卡片写入 Flowith 画布，支持分组与布局
+- OAuth 登录、CLI 独立会话存储于 ~/.flowith/，无遥测
 
 ## 适用场景
 
-- 让编码 agent 在对话中直接生成图片、视频、配音与音乐
-- 在 Flowith 画布上由 agent 整理、编辑生成结果
-- 远程/无显示环境的 agent 通过 CLI 登录使用 Flowith
+- 让 Claude Code / Codex 等编码 agent 在对话中直接生成海报、视频与配音
+- 把多模型生成结果统一沉淀到 Flowith 画布做编辑与组织
+- 在 SSH 无显示环境通过链接+验证码完成 agent 接入
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`编码 Agent` `图像生成` `视频生成` `语音合成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `52211d69f76a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `57006206ad3e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mdocui/mdocui) · [官网](https://mdocui.github.io) · 个人维护
 
-**面向 LLM 流式输出的生成式 UI 库，基于 Markdoc 标签语法**
+**面向 LLM 开发者的 Generative UI 库：Markdoc 标签渲染交互组件**
 
-让 LLM 在同一条 markdown 流中内嵌 {% %} 标签输出图表、按钮、表单等交互组件的前端库。自研逐字符流式解析器将输出切分为散文节点与组件节点，组件注册表用 Zod 校验标签与 props。分为 core（解析器/提示生成）、react（渲染器、24 个默认组件）、web-components（自定义元素）、CLI（脚手架/生成系统提示）四个包；核心框架无关，React 为适配层之一。组件可用 CSS/Tailwind 定制或整体替换。处于 Alpha 阶段，API 可能在次版本间变化。
+一个 TypeScript 库，让 LLM 在输出流中以 Markdoc `{% %}` 标签语法混排 markdown 文本与交互式 UI 组件（图表、按钮、表单、表格等）。自建逐字符流式解析器，将标签切分为组件节点；注册表用 Zod 校验 props 并自动生成 system prompt。提供 core/react/ai-sdk/ag-ui/langchain/web-components/cli 七个包，React 渲染器内置 24 个组件，支持自定义与覆盖。处于 Beta 阶段，API 在次要版本间可能变化。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自研逐字符流式解析器，{% %} 定界符适配 token 级输出
-- 24 个默认组件，支持 onAction 统一交互回调与错误边界
-- generatePrompt() 从组件注册表自动生成系统提示
-- 提供 core/react/web-components/CLI 四个包，核心框架无关
+- 自建逐字符流式解析器，`{%` 分隔符可无回溯检测
+- 7 个包：core/react/ai-sdk/ag-ui/langchain/web-components/cli
+- 24 个内置组件，支持自定义、覆盖与 Tailwind classNames
+- Zod schema 校验 props，自动生成含组件签名的 system prompt
 
 ## 适用场景
 
-- 在聊天应用中渲染 LLM 输出的图表、表单等交互界面
-- 为 LLM 流式响应构建生成式 UI 而不引入自定义 DSL
-- 用自有组件替换默认组件并定制主题样式
+- 在 LLM 聊天界面中流式渲染图表、表单等交互组件
+- 为 agent 输出构建可点击按钮与表单的 UI
+- 跨框架场景用 web-components 自定义元素渲染
 
 ## 场景标签
 
- · 领域:LLM 应用前端/UI 组件
+ · 领域:LLM 应用开发/UI 渲染库
 
 ## 证据(README 行号)
 
 > L18: Generative UI library for LLMs using Markdoc `{% %}` tag syntax inline with markdown prose.
-> L20: LLMs write natural markdown **and** drop interactive UI components in the same stream — charts, buttons, forms, tab
-> L80: |`@mdocui/core`|Streaming parser, tokenizer, component registry, prompt generator|Alpha|
+> L82: |`@mdocui/ai-sdk`|`<MdocMessage>` for Vercel AI SDK `useChat` messages|Beta|
+> L271: The core is framework-agnostic. `@mdocui/react` is one adapter — Vue, Svelte, and Angular adapters can follow the 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9cbe1b38394a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `81cd3ba9399f` · [字段定义](../../DATASET.md)*

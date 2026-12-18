@@ -2,44 +2,45 @@
 
 ⭐ 54 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CoCreateJS/app) · [官网](https://cocreate.app) · 组织维护
 
-**零构建声明式 HTML 全栈应用模板与平台引擎**
+**AI 原生应用构建与运维平台，支持无代码/低代码与云部署**
 
-基于 CoCreateJS 的全栈应用样板与平台引擎，将公开网站、用户账户门户与多租户管理后台统一到单一 HTML 代码库。通过声明式 HTML 属性驱动数据库查询、状态管理、实时协作与表单处理，无需构建步骤；支持字段级访问控制、多数据库并行写入、多云节点自动扩缩容、离线优先（IndexedDB）与移动端混合封装。内置 CRM、ERP、HR、内容等约 50 个即用模块，AGPLv3 与商业许可双许可。
+基于 CoCreateJS 的应用开发与运维平台，提供四种开发方式：AI 对话与 vibe coding、拖拽无代码工具、声明式 HTML 属性低代码、以及 JavaScript 代码扩展。平台自身界面（AI 聊天、可视化构建器、管理后台、集群编排器）由同一套可组合架构构建，用户可在权限范围内修改和扩展这些工具。覆盖构建、连接、协作、部署到多云运维的完整生命周期，内置 CRM、ERP、管理等应用模块。需连接配置好的 CoCreateServer 才能使用认证数据、AI、部署与基础设施功能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 声明式 HTML 属性驱动数据库、状态与实时协作，零构建步骤
-- 字段级访问控制与多数据库并行同步（SQL/NoSQL/向量/边缘）
-- 多云基础设施节点自动扩缩容与 AST 统一第三方 API 引擎
-- 离线优先（IndexedDB 本地缓存）与 iOS/Android 原生壳封装支持
+- 四种开发模式：AI vibe coding、无代码拖拽、声明式 HTML 属性低代码、JavaScript 代码
+- 递归自扩展架构：平台自身工具可用同样的构建能力修改
+- 实时协同与离线能力
+- 多云部署、集群编排与自动伸缩运维
 
 ## 适用场景
 
-- 用纯 HTML 搭建带实时协作与离线能力的 Web/移动应用
-- 一站式获得官网、客户门户与管理后台的多租户平台起点
-- 需要跨多个云服务商自动扩缩容服务器节点的场景
+- 通过自然语言交互创建和修改应用
+- 用拖拽工具可视化搭建业务界面
+- 管理多租户组织的 CRM/ERP 业务流程
+- 跨多云基础设施部署和运维应用
 
 ## 场景标签
 
- · 领域:Web 开发平台/应用框架
+ · 领域:应用开发平台
 
 ## 证据(README 行号)
 
-> L3: A full-stack, zero-build application boilerplate and platform engine built on **CoCreateJS**. It unifies public mark
-> L25: * **Zero Build Step:** Runs directly in the browser via standard HTML files—no Webpack, Vite, or client-side compil
-> L120: `CoCreate-app` includes node management controls capable of managing, provisioning, and auto-scaling server nodes 
+> L5: CoCreate App is a self-extensible, composable, declarative, data-driven and AI-native application development and op
+> L21: |AI and vibe coding|Create and modify applications through natural-language interaction with integrated AI.|
+> L80: The repository provides development and build scripts in package.json. Configure the application and connect it to 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `89700a852cac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `40c2a4aa4aaf` · [字段定义](../../DATASET.md)*

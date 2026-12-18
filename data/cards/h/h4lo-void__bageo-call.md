@@ -2,9 +2,9 @@
 
 ⭐ 87 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/h4lo-void/bageo-call) · 个人维护 · 中文 README
 
-**用你自己的号码接听和拨打 AI 电话的自托管助手**
+**用 AI 接听和代打自己手机号的来电助手**
 
-Bageo 运行在一台装有自己 SIM 卡的已 root Android 手机（Pixel）上，通过 Gemini Live 接听来电并为用户拨出电话。功能包括：接听后按所选风格应答、对方道别即挂断；对推销与诈骗电话开启"拖住对方"模式追问且不透露信息；代打电话时仅执行清单内容，不确定时屏幕询问用户。提供通话转录与摘要，支持来电者语言应答。控制台为桌面程序（Windows/macOS/Linux），也可仅以手机模块独立运行；需自备 Gemini API key，无法离线使用。
+通过一台插有自己 SIM 卡的已 root 备用 Android 手机（Pixel）实现：Gemini Live 接听来电并代用户拨打电话，提供来电筛选、销售/诈骗电话拖延对话、通话转录与摘要。支持按来电者语言应答，AI 不自行同意付款或协议。自托管、开源，桌面端提供 Windows/macOS/Linux 包，手机端以 KernelSU/Magisk 模块安装，需自备 Gemini API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Bageo 运行在一台装有自己 SIM 卡的已 root Android 手机（Pixel）�
 
 ## 能力要点
 
-- 接听来电并按所选风格应答，对方道别自动挂断
-- 对推销/诈骗电话拖住对方追问且不透露信息、不代作承诺
-- 代打电话并输出通话转录与摘要
-- 手机模块通过 KernelSU 或 Magisk 安装，或 Docker 镜像部署
+- 来电由 Gemini Live 以用户选择的应答风格接听，检测到告别语后挂断
+- 'Keep them talking' 模式拖延销售/诈骗电话，不泄露信息、不承诺
+- 可代用户拨打电话，不确定时在屏幕上询问用户
+- 提供通话实时转录、摘要与本地控制台（localhost:8787）
 
 ## 适用场景
 
-- 漏接来电由 AI 代接并给出摘要
-- 拦截推销和诈骗电话并拖延对方
-- 让 AI 按待办清单代打电话
+- 用 AI 接听未接来电并生成通话摘要
+- 筛选和拖延销售、诈骗来电
+- 让 AI 代打电话处理事务并查看结果
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Bageo 运行在一台装有自己 SIM 卡的已 root Android 手机（Pixel）�
 ## 证据(README 行号)
 
 > L10: Bageo answers calls on your own number, and can place calls for you. Self-hosted and open source. You need a rooted
-> L14: - **Answers calls.** It lets the phone ring once, then picks up in the answer style you chose. It hangs up when the
+> L24: - **Answers calls.** It lets the phone ring once, then picks up in the answer style you chose. It hangs up when the
+> L73: **Can it run offline, without Google?** No. Calls go through Gemini Live. You need a network and a key. See the Roa
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `83b854ab6e6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6382afc7e7aa` · [字段定义](../../DATASET.md)*

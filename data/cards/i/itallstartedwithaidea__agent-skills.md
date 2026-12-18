@@ -1,10 +1,10 @@
 # itallstartedwithaidea/agent-skills
 
-⭐ 47 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/itallstartedwithaidea/agent-skills) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 组织维护 · 中文 README
+⭐ 47 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/itallstartedwithaidea/agent-skills) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 组织维护
 
-**面向 Google Ads 管理的 AI agent 技能库（73 个 SKILL.md）**
+**面向 Google Ads 管理的 87 个 AI agent 技能库**
 
-提供 73 个遵循 Agent Skills 规范的 SKILL.md 格式技能文件，按 Google Ads、AI Agent 工程、软件开发、科研等 10 类组织，内容来自真实广告账户运营经验。技能可被 Claude Code、Cursor、Codex、Gemini CLI 等 AI 编码代理加载使用；技能同时驱动其站内 Buddy Agent（多模型路由、1000 模式知识库）。安装方式包括 Claude Code 插件市场、npx skills 命令、git clone 源码，附校验与统计脚本。
+收录 87 个 SKILL.md 格式的 agent 技能，按 Google Ads、AI Agent 工程、提示词工程、软件开发、科研等 10 个类别组织。每个技能为自包含的 Markdown 文件，含 YAML frontmatter 与固定章节（Use When、Implementation 等），遵循 Agent Skills 规范。这些技能同时驱动 googleadsagent.ai 上的 Buddy Agent。安装方式包括 Claude Code 插件市场、npx skills 命令、直接读取文件与 git clone，支持 12+ AI 编码 agent，附验证与统计脚本。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 73 个 SKILL.md 技能，按 10 个类别组织，含 YAML frontmatter 标准格式
-- 兼容 12+ AI 编码代理（Claude Code、Cursor、Codex、Gemini CLI 等）
-- 提供 Claude Code 插件市场安装与 npx skills 命令行安装
-- 附 validate-skills.sh / count-skills.sh 校验统计脚本
+- 87 个技能覆盖 Google Ads 审计、出价、素材、转化等 26 项任务
+- 遵循 Agent Skills 规范的 SKILL.md 格式（YAML frontmatter + 固定章节）
+- 支持 Claude Code 插件市场与 npx skills 两种安装途径
+- 附技能验证脚本 validate-skills.sh 与分类统计脚本
 
 ## 适用场景
 
-- 给 Claude Code / Cursor 等代理装载 Google Ads 审计、关键词、出价技能
-- 为 AI agent 工程工作（多模型路由、实体记忆）获取现成技能模板
-- 参考 SKILL.md 标准格式编写自己的 agent 技能
+- 给 Claude Code/Cursor 等编码 agent 安装 Google Ads 运营技能
+- 按类别批量加载广告审计、关键词研究、广告文案等技能
+- 参考 SKILL.md 格式编写自己的 agent 技能
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: Agent Skills — 73 production-ready skills for AI-powered Google Ads management
+> L1: Agent Skills — 87 production-ready skills for AI-powered Google Ads management
 > L16: Every skill is a `SKILL.md` file with YAML frontmatter per the Agent Skills spec. Here is a real skill from this re
-> L95: 73 skills across 10 categories:
+> L95: 87 skills across 10 categories:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `990a47df3a06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `63f71aea7244` · [字段定义](../../DATASET.md)*

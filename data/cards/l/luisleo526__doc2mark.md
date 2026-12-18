@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/luisleo526/doc2mark) · 个人维护
 
-**文档转 Markdown 的 Python 库：面向 RAG 保留表格与版式**
+**把 PDF/Office/图片等文档转为 RAG 可用 Markdown 的 Python 库**
 
-Python 库（3.10+），将 PDF、Word、Excel、PowerPoint、图片、HTML、邮件等转为 Markdown，保留合并单元格（以 HTML 表格内嵌）、按序读取多栏、剔除页眉页脚；扫描页可经视觉 LLM 或本地 Tesseract 做 OCR，输出结构化 OCRPage 并区分转写与模型解读。默认确定性解析、无需任何 AI 组件；可选 TypeSafe Jev 质量裁判（默认关闭，开启会把文档文本发给第三方）。面向为 LLM/检索管线准备语料的开发者，提供 pip 安装、Python API 与 CLI，内置分节切块与转换报告。
+以 Python 库与 CLI 形式提供的文档转换工具，将 PDF、Word、Excel、PowerPoint、图片、HTML、邮件等转为 Markdown：合并单元格保留为内嵌 HTML 表格、多栏按序读取、页眉页脚按规则精简。扫描页可路由到 OCR（托管视觉模型或本地 Tesseract）；另有默认关闭的可选 Jev 质量判定器（TypeSafe 托管），对规则无法判定的三类情形做是/否裁决，开启后文档文本会发送给第三方。内置分节切块，面向后续 LLM/检索管道。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Python 库（3.10+），将 PDF、Word、Excel、PowerPoint、图片、HTML、�
 
 ## 能力要点
 
-- 合并单元格以 HTML 表格保留（Word/PowerPoint/Excel/PDF 划线表格）
-- 按页信号路由 OCR：仅扫描页/乱码文本层/矢量文字走 OCR，好文本层保留
-- LLM OCR 返回结构化 OCRPage，转写与模型解读分离，拒答型回答不入索引
-- 可选 Jev 质量裁判（默认关闭）判定文本层可读性/页眉页脚/OCR 拒答
-- 分节切块（按字符或 token）带页码范围与标题路径
+- 复杂表格保留：rowspan/colspan 以内嵌 HTML 表格写入 Markdown
+- 按页信号路由 OCR：扫描页/乱码层走 OCR，好文本层保留原文
+- 可选 Jev 质量判定器，默认关闭，判定结果落盘缓存
+- 分节感知切块（页码范围+标题路径），按字符或 token 切分
 
 ## 适用场景
 
-- 把 PDF/Office 文档批量转成干净 Markdown 喂给 RAG 管线
-- 保留复杂合并表格结构供下游解析
-- 扫描件经 LLM 或本地 Tesseract OCR 后结构化归档
+- 把存量 PDF/Office 文档批量转成 Markdown 供 RAG 检索
+- 扫描件与图片中文字的 OCR 转写
+- 保留合并单元格结构的表格转换
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Python 库（3.10+），将 PDF、Word、Excel、PowerPoint、图片、HTML、�
 ## 证据(README 行号)
 
 > L15: doc2mark converts PDFs, Word, Excel and PowerPoint files, images, HTML, e-mail and more into
+> L25: judge is off by default and doc2mark works fully without it:
 > L141: - **No ML stack to host.** Text, tables and structure are parsed locally and deterministically;
-> L143:  only when you turn that on.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e771582f3ab2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7873aec46882` · [字段定义](../../DATASET.md)*

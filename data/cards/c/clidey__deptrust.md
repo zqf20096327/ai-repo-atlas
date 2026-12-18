@@ -2,9 +2,9 @@
 
 ⭐ 62 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/clidey/deptrust) · 组织维护
 
-**为 AI agent 检查多语言包依赖已知漏洞的本地 CLI**
+**面向开发者的多生态包版本漏洞检查 CLI 与 MCP 服务器**
 
-deptrust 是一个本地运行的 CLI 与 MCP 服务器，检查 npm、PyPI、crates.io、Go、RubyGems、NuGet、Maven、Packagist 等十余个生态的包版本已知漏洞，直接调用公共 registry 与 OSV/GitHub Advisory API，无托管服务。按严重级别输出 block/review/allow 建议，并提供非 CVE 风险信号（如 72 小时内新发布版本）、建议回退版本、版本对比与 JSON 覆盖率字段。面向使用 AI agent 编码的开发者，通过安装器自动注册 MCP、skill 与依赖安全 hook（Codex/Claude Code）。
+deptrust 是一个本地运行的 CLI 与 MCP 服务器，检查 npm、PyPI、crates.io、Go 模块、RubyGems、NuGet、Maven、Packagist 等 13 个生态的包版本已知漏洞。它直接查询公共 registry 与 OSV、GitHub Advisory Database 等通告源并并行请求，输出严重级别与 block/review/allow 建议，附带风险信号（如 72 小时内新发布版本标记 review）、advisory coverage 字段与重试机制。提供 suggest/compare 子命令，安装器可配置 MCP、skill 与 Codex/Claude Code 钩子。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@ deptrust 是一个本地运行的 CLI 与 MCP 服务器，检查 npm、PyPI、cr
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖 npm、PyPI、crates.io、Go、Maven 等 13+ 生态的已知漏洞检查
-- 以 CLI 与 MCP 服务器形式本地运行，直接查询 OSV 与 GitHub Advisory 数据库
-- 输出 block/review/allow 建议与风险信号（新发布版本标记待审）
-- 安装器自动注册 MCP、skill 与依赖安全 hook，支持 Codex 与 Claude Code
+- 覆盖 npm、PyPI、crates.io、Go、RubyGems、NuGet、Maven、GitHub Actions 等 13 个生态的漏洞检查
+- 并行查询 OSV 与 GitHub Advisory Database，输出 advisory_coverage 字段
+- check/suggest/compare 子命令与 block/review/allow 建议机制
+- 以 MCP 服务器、skill 与钩子形式集成到 AI agent 工作流
 
 ## 适用场景
 
-- 在 AI agent 安装依赖前拦截存在已知漏洞的包版本
-- 在 CI 中用 GitHub App token 做依赖漏洞检查
-- 为没有漏洞记录的新发布版本标记人工审查
-- 查找某个包最新的无已知漏洞版本
+- 在安装依赖前检查指定版本的已知漏洞
+- 为 AI agent 提供包版本安全检查的 MCP 工具
+- 查找无漏洞的最新可用包版本（suggest）
+- 比较两个版本的风险分数差异（compare）
 
 ## 场景标签
 
@@ -41,6 +41,7 @@ deptrust 是一个本地运行的 CLI 与 MCP 服务器，检查 npm、PyPI、cr
 > L12: deptrust is a CLI that checks package versions for known vulnerabilities across npm, PyPI, crates.io, Go modules, R
 > L14: It runs locally as a CLI and as an MCP server. It calls public package registry and OSV APIs directly; there is no 
 > L16: This tool was born out of the frustration that is AI agents constantly using old versions.
+> L203: The default installer is guided. It installs the binary, asks which agent integrations to configure, prints the us
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `57fc7371b4d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6665a773172f` · [字段定义](../../DATASET.md)*

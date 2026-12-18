@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zenml-io/mcp-zenml) · [官网](https://www.zenml.io) · 组织维护
 
-**将 MCP 客户端接入 ZenML MLOps/LLMOps 管线的服务器**
+**将 MCP 客户端连接到 ZenML MLOps/LLMOps 流水线 API 的服务器**
 
-实现 Model Context Protocol 的服务器，让 Claude Desktop、Cursor、VS Code 等 MCP 客户端通过 ZenML API 读取和操作 ZenML 资源：覆盖 stacks、pipelines、runs、deployments、models、artifacts 等实体的查询，并支持经 snapshot 触发新管线运行。提供 compact/legacy 两种工具档案与 read_only/read_write 写策略，2.0 起默认 17 个通用工具。要求 MCP Python SDK 2.2.0 与 ZenML 0.96.4+；不覆盖 ZenML Cloud 管理与密钥 CRUD 等管理操作。
+实现 Model Context Protocol 的服务器，让 Cursor、Claude Desktop 等 MCP 客户端读取并操作 ZenML 平台的 API 数据，覆盖用户、Stack、流水线、运行记录、工件、模型版本等实体，并提供 trigger_pipeline 触发流水线执行、日志读取与仪表盘打开等工具。默认 compact 档提供 17 个工具，可切换 legacy 档兼容旧工具名；写策略支持 read_only。README 声明本仓库已计划弃用，功能迁入 zenml 主仓库的 zenml mcp 命令。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 17 个通用 MCP 工具（compact 档案）读取与变更 ZenML 资源
-- 支持 ZENML_MCP_WRITE_POLICY=read_only 写策略与 legacy 兼容档案
-- 可经 snapshot/run 模板触发 ZenML 管线运行，返回日志与部署信息
-- 提供两个实验性 MCP Apps：管线运行仪表盘与活动图表
+- 以 MCP 工具形式暴露 ZenML 实体读取与流水线触发
+- compact/legacy 两种工具档位与 read_only 写策略
+- get_step_logs 支持分页、截断标记与 tail 取最新
+- report_feedback 生成预填 GitHub issue 链接
 
 ## 适用场景
 
-- 在 Cursor/Claude Desktop 里查询管线运行状态与步骤日志
-- 通过对话式客户端触发 ZenML 管线运行
-- 排查 MCP/ZenML 环境配置问题
+- 在 IDE 或 Claude Desktop 中用自然语言查询流水线运行状态
+- 通过对话触发基于 snapshot 的流水线执行
+- 读取步骤日志与部署日志做问题诊断
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4: This project implements a [Model Context Protocol
-> L5: (MCP)](https://modelcontextprotocol.io/introduction) server for interacting with
-> L26: ZenML is an open-source platform for building and managing ML and AI pipelines.
+> L13: This project implements a [Model Context Protocol
+> L14: (MCP)](https://modelcontextprotocol.io/introduction) server for interacting with
+> L42: The server provides MCP tools to access core read functionality from the ZenML
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `02873e72cd00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5a90f7e2ddb7` · [字段定义](../../DATASET.md)*

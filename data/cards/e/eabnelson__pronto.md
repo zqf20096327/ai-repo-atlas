@@ -1,18 +1,18 @@
 # eabnelson/pronto
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 组织维护
 
-**从 iMessage/WhatsApp 对话触发本地 Codex/Claude Code 的 macOS 桥**
+**为个人与 AI agent 提供私有社交动态流的跨端客户端**
 
-本地 macOS 桥接程序：监听用户已参与的 iMessage、RCS 或 WhatsApp 聊天，识别 @标签后将该条消息作为一次有界的一轮任务交给本机的 Codex 或 Claude Code CLI 处理，并以本人账号在同一聊天中回送一条纯文本回复（可附带一个文件）。支持多标签、按应用分配、每聊天记忆工作目录。以签名二进制、LaunchAgent 常驻监听与菜单栏应用形式交付；明确风险：标签即鉴权、agent 以绕过审批与沙箱的方式运行，聊天内任何参与者都可触发。
+Pronto 是一个私有社交 feed 客户端，用 Rust/Rune 框架编译出 macOS、iOS/iPadOS 与 WebGPU 三个平台版本，数据由用户自有的 Zo Cloud 适配器存储。功能包括 Spaces 组织、多栏视图、帖内投票与清单、iMessage/WhatsApp/Slack 频道路由；可在任意线程中标记云端或本地 agent（Claude Code、Codex、Gemini、Muse 或任意 Streamable HTTP MCP 客户端）。提供 dmg 安装包与 TestFlight beta，源码需 Rust、Bun 1.4+ 与 Node 22+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- @标签触发本地 Codex/Claude Code CLI，单轮有界回复
-- iMessage/RCS 经 imsg，WhatsApp 经 wacli（非官方 whatsmeow 协议）
-- 回复可附带最高 100MB（iMessage）/20MB（WhatsApp）文件
-- 签名公证的 CLI 二进制、LaunchAgent 常驻与菜单栏管理应用
+- 一套 Rust 代码库编译 macOS、iOS 与 WebGPU 客户端（Metal/WebGPU 后端）
+- 支持在帖子线程中标记云端与本地 agent，并通过 POST /mcp 接入任意 MCP 客户端
+- 帖内原生交互组件：投票、共享清单、RSVP、表单
+- 提供 Remix 流程，用同一 Zo Cloud 适配器生成自定义客户端
 
 ## 适用场景
 
-- 在手机聊天里 @标签 让本机编码 agent 干活并回信
-- 给不同标签绑定不同用途（如 @helper、@research）
-- 远程让本机 agent 在指定项目目录执行任务
+- 与家人朋友在私有 Spaces 中共享笔记、文件与清单，同时让 AI agent 参与回复
+- 把 iMessage/WhatsApp/Slack 中的聊天内容路由进统一的 feed
+- 基于同一 Zo Cloud 适配器开发自己的聊天或看板客户端
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L6: `pronto` is a small, local macOS bridge between Apple Messages or WhatsApp and
-> L10: bridge gives one bounded, one-shot turn to your chosen local agent and sends one
+> L7:  A private social feed for your people and your agents
+> L56: - **Cloud & local agents** — Tag Zo agents directly in any thread, or connect local **Claude Code**, **Codex**, **G
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `857d11c25067` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `636437d82e7c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/ChaoYue0307/awesome-graph-engineering) · [官网](https://chaoyue0307.github.io/awesome-graph-engineering/) · 个人维护 · 中文 README
 
-**图结构多智能体系统工程的资源策展清单与开放数据集**
+**图结构多智能体系统领域的精选资源目录与开放数据集**
 
-面向 AI agent 系统的知识聚合项目：收录 620 条资源（298 篇论文与预印本、149 个工具/文档/标准、40 个基准与数据集），来自 248 个不同来源，按 9 个设计层（角色、拓扑、交接、工作图、状态、门控、可靠性、可观测性、演化）与 11 个目录分区组织。每条条目含原始摘要、工程理由与证据标签；目录数字由 resources.jsonl 在 CI 中生成校验。提供交互式 Atlas 网站、Hugging Face 数据集、CSV 下载与 DOI，采用 CC0 1.0 许可，并提供多语言版本。
+面向图结构多智能体系统的领域资源目录：收录 698 条资源、359 篇论文预印本，按 9 个设计层与 11 个目录分区组织，覆盖角色、拓扑、交接、工作图、状态、门控、可靠性、可观测性等关注点。资源数据以 data/resources.jsonl 发布为 CC0 数据集并托管于 Hugging Face，数字由 CI 校验防止漂移，另提供交互式在线 Atlas 检索过滤，并给出多语言版本的阅读路径指引。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 620 条资源、248 个来源、298 篇论文与预印本的结构化目录
-- 9 个设计层的分类体系（角色/拓扑/交接/工作图/状态/门控等）
-- 目录统计由 data/resources.jsonl 生成并在 CI 中校验
-- CC0 1.0 许可，提供 Hugging Face 数据集与 CSV 下载及 DOI
+- 698 条资源、260 个来源，含 359 篇论文预印本与 47 个基准数据集
+- 9 个工程设计层与 11 个目录分区组织资源
+- 数据以 JSONL/CSV/Hugging Face 数据集形式以 CC0 许可发布
+- 交互式 Atlas 支持按分区、来源类型、证据标签与层过滤
 
 ## 适用场景
 
-- 为多智能体系统设计查找角色、拓扑、交接等分层参考资料
-- 按证据标签筛选同行评审研究、官方文档或基准数据集
-- 通过交互式 Atlas 按分区、来源类型和设计层检索条目
+- 构建首个多智能体流程时查找框架与模式参考
+- 设计智能体组织时查阅拓扑、权限与状态归属资料
+- 运营生产级图系统时检索可靠性、可观测性与成本资源
+- 研究自适应系统时查找基础、基准与批评文献
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L8:  A field guide, open dataset, and interactive atlas for graph-structured multi-agent systems—programmable AI-agent o
-> L43:  620 curated resources
+> L41: Here, **graph engineering** means engineering graph-structured **AI-agent systems**. Graph databases, knowledge gra
 > L142: The resource directory prioritizes primary research, official documentation, maintained projects, standards, repro
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `dcb1736eb168` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `340eb2ae66b0` · [字段定义](../../DATASET.md)*

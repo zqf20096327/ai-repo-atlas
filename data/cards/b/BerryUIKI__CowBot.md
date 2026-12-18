@@ -2,35 +2,34 @@
 
 ⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/BerryUIKI/CowBot) · [官网](https://cowbot.top) · 个人维护
 
-**本地优先的 Rust 多智能体协作工作台，含 CLI/桌面/自托管服务器**
+**本地优先的 Rust 多智能体协作工作台：角色化 AI 代理在频道中协作**
 
-以 Rust 实现的多智能体协作平台：角色化 agent 在频道中协作，带任务树、工具调用循环、审批策略与审计日志。Phase 1 本地 MVP 完成，Phase 2 提供自托管团队服务器（工作区角色、邀请、WebSocket、Docker 部署）。数据持久化用嵌入式 SQLite（含 FTS5 检索），上下文管理含 token 用量统计与自动压缩。提供桌面安装包（未签名）、CLI 源码构建与 mock provider 离线测试；代码签名仍是待办事项。
+以 Rust 编写的多智能体协作平台，提供 CLI、Tauri 桌面应用与可选自托管服务器。核心机制包括：基于角色/目标/背景故事的 agent 编队与顺序工作流、任务树与调度器、频道中 @Agent 触发任务式回答、五种权限模式与审批门控、git worktree 隔离并行执行、SQLite 本地持久化与 FTS5 记忆检索。模型接入 OpenAI/Anthropic 三种 API 协议，支持 Ollama 等本地端点与离线 mock provider。安装者签名与操作系统代码签名仍为后续工作。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 角色化 agent 团队：roles/goals/backstories、工具调用循环与顺序工作流
-- 审批体系：5 种审批模式、静态风险分级、工作区 allow/ask/deny 规则与审计
-- OpenAI/Anthropic 三种 API 协议接入，含 DeepSeek、Ollama、OpenRouter 端点
-- CLI、Tauri 桌面应用与自托管服务器（Docker/Compose + Caddy）多形态交付
+- 角色化 agent 编队与顺序工作流，含任务树、预算与停滞守卫
+- 五种权限模式与审批流，审计记录带来源归属
+- git worktree 为任务提供独立检出与分支隔离
+- 桌面端支持十三种界面语言与 GitHub Releases 签名更新
 
 ## 适用场景
 
-- 在本地桌面组建多角色 agent 团队处理任务
-- 自托管团队服务器供成员通过邀请码协作
-- 通过 CLI 以 cowbot.toml 配置批量运行 agent 任务
-- 用 git worktree 让任务在独立分支工作树中执行
+- 在本地桌面组建角色分工的 agent 团队处理任务
+- 自托管团队服务器进行多成员协作与邀请管理
+- 通过 Ollama 本地模型离线运行 agent 编队
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `3ddd48cedabb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3732822ad750` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/monteslu/romdev) · 个人维护
 
-**面向编码 agent 的复古游戏机 ROM 开发与调试 MCP 工具服务器**
+**MCP 工具服务器：让编码代理构建、运行调试复古游戏 ROM**
 
-romdev 是一个通过 MCP 或 HTTP 暴露 38 个工具的服务器，供编码 agent（或人工/脚本）构建、运行、调试、逆向工程与静态重编译复古主机游戏，覆盖 Atari 2600 到 Dreamcast 等 19 个平台及 PICO-8、wasmcart、jsgame 运行时。所有编译器、libretro 模拟器核心与分析引擎（Rizin/Ghidra）以 WebAssembly 形式经 npm 分发，安装后无其他依赖；输出标准 ROM 文件，可在其他模拟器、烧录卡与真机上运行。
+romdev 是一个工具服务器，通过 MCP 和 HTTP 暴露 38 个工具，供编码代理（或人工、脚本）构建、运行、调试、逆向工程和重新编译复古主机游戏。支持 25 个平台（NES、Game Boy、SNES、Genesis、N64、PS1、PICO-8 等），所有编译器工具链、libretro 模拟器核心与 Rizin/Ghidra 分析引擎以 WebAssembly 形式经 npm 分发，无需额外安装。功能覆盖素材转换、内存检查、字节级反汇编重组装、静态重编译到 wasmcart、基于 splat 的匹配反编译，以及 SDL 窗口人工试玩。Node 24+，跨 Linux/Windows/macOS。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@ romdev 是一个通过 MCP 或 HTTP 暴露 38 个工具的服务器，供编码 
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 38 个 MCP/HTTP 工具：构建、资产转换、模拟器内存/断点检查、反编译、静态重编译
-- 19 个平台的工具链（cc65、SDCC、RGBDS、SGDK 等）全部以 WebAssembly 经 npm 分发
-- 逐帧验证重编译结果（像素、内存、音频比对）与差异定位工具
-- playtest 打开 SDL 窗口供人工试玩，agent 同时继续工作
+- 38 个工具经 MCP 与 HTTP 暴露，覆盖构建/运行/逆向/反编译
+- 25 个平台，工具链与模拟器核心全部以 WebAssembly 经 npm 分发
+- 静态重编译整卡 ROM 为 wasmcart，并逐帧与参考核心比对
+- decomp 工具驱动 N64/PS1 匹配反编译项目（m2c + 原版编译器 + permuter）
 
 ## 适用场景
 
-- 让编码 agent 从示例 fork 出项目并一键构建、运行、截图
-- 对现有 ROM 做逆向：内存搜索、断点、可重建反汇编与作弊码数据库
-- 将 NES/SNES/GBA/Genesis 等 ROM 静态重编译为 wasmcart
-- 开发需在真机运行的家庭brew 复古主机游戏
+- 让编码代理 fork 示例游戏并一键构建、运行、截图
+- 对已有 ROM 做内存搜索、断点调试与反汇编修改（romhack）
+- 把经典主机 ROM 静态重编译为 WebAssembly cart
+- 在无 Python/make 的环境下做 N64/PS1 匹配反编译
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ romdev 是一个通过 MCP 或 HTTP 暴露 38 个工具的服务器，供编码 
 
 ## 证据(README 行号)
 
-> L3: romdev is a tool server that lets a coding agent (or you) build, run, debug, reverse-engineer and recompile retro co
-> L13: romdev exposes 38 tools over MCP and plain HTTP. Each tool is a verb with an operation axis, such as `memory({op:'s
-> L33: The tools work just as well called by hand or from scripts.
+> L5: romdev is a tool server that lets a coding agent (or you) build, run, debug, reverse-engineer and recompile retro co
+> L17: romdev exposes 38 tools over MCP and plain HTTP. Each tool is a verb with an operation axis, such as `memory({op:'s
+> L37: The tools work just as well called by hand or from scripts.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8ccc758645bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `20b8fac271f1` · [字段定义](../../DATASET.md)*

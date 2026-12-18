@@ -1,10 +1,10 @@
 # ykarapazar/fontes
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护 · 中文 README
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护
 
-**MCP 服务器：让 AI 应用实时检索 130 个司法辖区的判例与法规**
+**给 AI 应用接入 130 个辖区法院与政府网站的 MCP 服务器**
 
-Fontes 是一个开源 MCP 服务器（Python, Apache 2.0），供 AI 应用实时查询法院和政府官网上的判决与立法文本，覆盖 130 个司法辖区及国际法院，每条结果附原始来源链接，并支持查询过去日期生效的法律版本（部分通过 Lexifina 记录读取）。提供九个固定研究工具加 report_bug，辖区作为参数。供律师、研究者与开发者在 Claude Desktop、Cursor、VS Code 等本地 MCP 客户端中使用。README 明示处于 Beta（v0.1）阶段，部分来源网站不稳定可能导致搜索失败或结果稀薄；不存储数据库、不提供法律意见。
+Fontes 是一个开源 MCP 服务器，让 AI 应用实时检索 130 个辖区及国际法院的判例与立法，每个结果附带原始来源链接；支持按过去日期查询法律文本（13 个国家来自官方发布者，其余经 Lexifina 记录，覆盖另 86 个国家）。提供九个固定的研究工具，辖区作为参数。以 PyPI 包发布，通过 uvx 或安装包接入 Claude Desktop、Cursor、VS Code 等本地 MCP 客户端。处于 Beta 阶段，不做批量下载或本地缓存。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Fontes 是一个开源 MCP 服务器（Python, Apache 2.0），供 AI 应用实�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 实时抓取法院与政府官网，覆盖 130 个司法辖区及国际法院
-- 九个固定研究工具，辖区为参数，新增国家不增工具
-- 支持查询过去日期的法律文本及修订历史（经 Lexifina）
-- 每条结果附来源 URL 与官方标识，并提供每日来源健康检查页
+- 实时读取法院与政府官方网站，结果附原始 URL
+- 支持 130 个辖区及国际法院，覆盖状态每日检查
+- 通过 Lexifina 记录提供过去日期的法律文本与 86 个国家的立法
+- 九个固定工具，辖区为参数，Apache 2.0、Python 实现
 
 ## 适用场景
 
-- 用自然语言检索特定国家最高法院在某主题上的判决
-- 查询某法条在指定历史日期的版本及修订沿革
-- 在 Claude Desktop 或 Cursor 等 MCP 客户端中接入法律检索工具
+- 让 Claude Desktop 等客户端直接检索各国最高法院判决
+- 查询某法条在特定历史日期的生效文本及修订记录
+- 律师和研究者用自然语言检索带官方出处的法律依据
 
 ## 场景标签
 
-`科研工具` `网页抓取` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Fontes is a free, open-source MCP server. It lets your AI app **look up court decisions and
-> L9: publisher). It is a standard Model Context Protocol (MCP) server, so it works in any app that
-> L22: - **For developers:** one MCP server with nine fixed research tools (plus `report_bug`); the
+> L9: publisher) elsewhere, and read legislation from 86 more countries through Lexifina. It is a standard Model Context P
+> L23:  jurisdiction is a parameter, so adding countries does not add tools. Python, Apache 2.0.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `681233641ffa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `68443043c456` · [字段定义](../../DATASET.md)*

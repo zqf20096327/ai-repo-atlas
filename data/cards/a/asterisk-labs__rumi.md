@@ -2,15 +2,15 @@
 
 ⭐ 61 · C · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
 
-**AI4EO 遥感栅格的无状态存储库：按帧切片读取**
+**面向 AI4EO 的无状态栅格存储：按需读取帧的 GeoTIFF 替代格式**
 
-面向 AI 对地观测（AI4EO）场景的栅格存储库：将 Image (B,Y,X) 或 Cube (T,B,Y,X) 切成独立压缩的 GeoZL 帧，索引保存在小型外部头中，读取时只取所需帧。支持 einops 记法描述重排模式、read_many 并发批量读取、多线程解码，以及经 CUDA/Metal 直接写入 GPU 显存，通过 DLPack 向 PyTorch、JAX、CuPy、NumPy、TensorFlow 提供零拷贝数组。提供 Python/R/Julia/JS 绑定与 C API，可从本地、HTTP、S3 等来源读取。格式在 1.0 前可能变更。
+Rumi 将 Image 或 Cube 切分为独立压缩的 GeoZL 帧，索引存于轻量外部头部，使每次读取只取所需帧。兼容 GDAL 栅格模型并扩展时间维度，用 einops 记法描述存取模式；提供 Python/R/Julia/JavaScript 绑定与 C API。支持 read_many 并发小批量读取训练数据、多线程解码，以及经 CUDA/Metal 直接写入 GPU 显存并零拷贝对接 PyTorch/JAX/TensorFlow。可从本地磁盘、HTTP、S3 等读取。1.0 前格式可能变动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- GeoZL 帧切片 + 外部头索引，读取只取所需帧
-- 经 DLPack 向 PyTorch/JAX/TensorFlow/NumPy 提供零拷贝数组，含 21 种 dtype
-- read_many 一次并发读取多文件窗口，适配训练数据加载器
-- Linux 经 CUDA、macOS 经 Metal 直接 GPU 读取
+- 帧级独立压缩+外部索引头部，按需读取
+- read_many 一次调用并发读取多文件窗口，用于训练数据加载
+- CUDA/Metal 直接 GPU 读取，DLPack 零拷贝对接 NumPy/PyTorch/JAX/TensorFlow
+- 提供浏览器读取器与 MapLibre playground，及供编码 agent 安装的技能包
 
 ## 适用场景
 
-- 为遥感深度学习训练构建按需读取的数据加载器
-- 在云存储（S3/GCS/Azure/Hugging Face）上存取 GeoTIFF 类栅格数据
-- 在 GPU 训练管线中避免 CPU 中转拷贝
-- 从 Python/R/Julia/JavaScript 读写同一栅格格式
+- 为遥感深度学习训练构建按需取样的数据加载器
+- 在云存储（S3/GCS/Azure/Hugging Face）上做局部读取
+- 多语言（Python/R/Julia/JS）读取同一栅格格式
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:地理空间/遥感数据基础设施
 
 ## 证据(README 行号)
 
 > L10: Rumi is stateless raster storage for AI4EO. It cuts an Image or a Cube into
 > L24: - **Minibatches in one call**, with `read_many` fetching windows from many files
+> L28: - **Direct GPU reads** through CUDA on Linux and Metal on macOS, handed to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c057bd97c373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a6aa391e8357` · [字段定义](../../DATASET.md)*

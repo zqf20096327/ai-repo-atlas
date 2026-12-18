@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
 
-**自托管服务：把烹饪视频转成结构化食谱**
+**自托管服务：把烹饪视频链接转成结构化食谱**
 
-自托管 Web 服务：粘贴 TikTok/YouTube/Instagram 等视频链接后，用 yt-dlp 下载、本机 Whisper 转写、视觉模型读取屏幕文字，经 LLM 生成含用量、步骤、菜品照片与营养的结构化食谱；也支持网页、照片、PDF 输入。附带食谱库、膳食计划、购物清单、烹饪模式与 Sous Chef 功能，可导出至 Mealie/Tandoor。运行需 Docker 与至少一个 LLM API key（或本地模型），单容器支持 amd64/arm64。
+自托管食谱提取与厨房管理服务：粘贴 TikTok/YouTube/Instagram 等视频链接后，经 yt-dlp 下载、服务端 Whisper 转写、视觉模型读取屏幕文字，用配置的 LLM 生成含用量、步骤、菜品照片与营养的结构化食谱。附带食谱库、膳食计划、购物清单、烹饪模式与 Sous Chef 功能；支持导出到 Mealie/Tandoor。运行需 Docker 与语言模型 API key（或本地模型），签名登录始终开启。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 视频→转写→屏幕识别→LLM 结构化的食谱提取流水线
-- Whisper 在本地运行，音频不出服务器
-- 支持 OpenAI/Anthropic/Gemini 及任何 OpenAI 兼容端点
-- 内置食谱库、膳食计划、购物清单与导出
+- yt-dlp 支持的任意视频站点链接提取食谱，音频不出本机
+- 支持 OpenAI、Anthropic、Gemini 或任意 OpenAI 兼容端点（OpenRouter、Groq、Ollama、vLLM）
+- 单容器发布，含 linux/amd64 与 linux/arm64 镜像（树莓派 4/5 可运行）
+- 内置食谱库、膳食计划、购物清单与营养计算
 
 ## 适用场景
 
-- 把刷到的烹饪视频存成可搜索的结构化食谱
-- 按现有食材让 Sous Chef 找菜谱并规划一周
-- 将食谱导入已有的 Tandoor/Mealie 实例
-- 树莓派上自托管家庭厨房管理
+- 把收藏的烹饪视频整理成带用量的结构化食谱
+- 在自建服务器上管理食谱库并规划一周饮食
+- 把视频食谱批量导入 Tandoor/Mealie 食谱管理器
 
 ## 场景标签
 
-`语音识别` `文档解析` `知识库管理` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: **Turn any cooking video or recipe page into a clean, structured recipe, on a server you own.**
+> L7: Paste a TikTok, YouTube or Instagram link. Pick-a-Recipe watches it, listens to it,
 > L47: - 🧠 **Bring your own model**: OpenAI, Anthropic, Google Gemini, or any OpenAI-compatible endpoint (OpenRouter, Groq
-> L28: - 🎙️ **Speech to text** with Whisper running on your server (no audio leaves it), or any provider with an OpenAI-co
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `26ce2722c934` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `26b5b7becace` · [字段定义](../../DATASET.md)*

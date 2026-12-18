@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/foreverse-app/character-card-skills) · [官网](https://foreverse.app) · 组织维护 · 中文 README
 
-**角色卡作者的 agent 技能包、原创角色卡与 AI 腔调检测工具**
+**为角色卡作者提供 SKILL.md 技能、18 张角色卡与 AI 味检测工具**
 
-面向角色扮演卡作者的仓库：提供 4 个 SKILL.md 格式的 agent 技能（中文/英文双套创作技能、聊天质量诊断技能、语料风格模仿技能），可在 Claude Code、Cursor、Codex、Gemini CLI 及 Foreverse 应用内运行；附 18 张原创角色卡（v2 JSON + v3 PNG，可导入 SillyTavern 等前端）与一套 Python 3.9+ 无第三方依赖的确定性工具：8 维评分器、AI 腔调扫描、md 转卡转换器与盲评框架。中英文技能分别基于各自社区数据校准，规则在多处互相矛盾。
+面向角色扮演卡作者的资源库：包含中英两套角色卡写作技能（SKILL.md 约定，可在 Claude Code/Cursor/Codex/Gemini CLI 中运行）、47 个类型创作手册、12 张中文与 6 张英文原创角色卡（card.md 源文件 + v2 JSON + PNG 嵌入格式），以及 Python 编写的 8 维评分器与 AI 味检测脚本（Python 3.9+，无第三方依赖）。卡片可导入 SillyTavern 与 Foreverse。README 记录了 LLM 评审盲测实验（判定一致率 86%、正确率 12%）作为规则化方法论的依据，并声明技能基于中英文社区数据分别校准。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 中英文双套角色卡创作技能，各自基于本语言社区数据校准
-- 确定性 AI 腔调检测器与 8 维评分器（Python 3.9+，零第三方依赖）
-- 18 张原创角色卡以 v2 JSON + v3 PNG 双格式交付，兼容 chara_card_v2/v3 前端
-- CI 对每张卡跑评分门槛、检测器回归与转换往返验证
+- 中英两套独立校准的写作技能与 47 个类型创作手册
+- 18 张原创角色卡同时提供 card.md、v2 JSON 与 PNG 嵌入格式
+- 8 维评分器（中/英各自校准）与独立的 AI 味检测脚本
+- 工具无第三方依赖（Python 3.9+），CI 在每次推送时自动评分与往返转换
 
 ## 适用场景
 
-- 在 Claude Code / Cursor 等 agent 中按流派方法论创作角色卡
-- 检测自己写的卡是否存在 AI 腔调并做删改手术
-- 直接导入现成角色卡到 SillyTavern 或 Foreverse 使用
+- 在 Claude Code 等 agent 环境中按方法论撰写角色卡
+- 用评分器给角色卡打分并检查红线项
+- 把现成 PNG 卡导入 SillyTavern 或手机端前端
+- 检测文本中的 AI 味模式
 
 ## 场景标签
 
- · 领域:AI 角色play/创作工具
+`提示工程` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e91f0ac61343` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7b6345aee6f9` · [字段定义](../../DATASET.md)*

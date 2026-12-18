@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/capawesome-team/skills) · 组织维护
 
-**为 AI Agent 提供的 Capacitor/Ionic/Capawesome 开发技能包**
+**给 AI agent 用的 Capacitor/Ionic 开发技能包**
 
-Capawesome 团队发布的面向 AI Agent 的技能集合，覆盖 Capacitor 应用创建、跨大版本升级（4→8）、240+ 插件安装配置、Ionic 框架开发模式、推送通知/内购等主题。每条技能为机器可执行的指令文本，内置常见问题与修复说明；可检测宿主的 MCP Server 并优先使用其在线文档，未连接时回退到捆绑参考文件。安装方式为 skills.sh 一键安装或 Claude Code Plugin Marketplace 按插件安装。
+为 AI agent 提供 Capawesome、Capacitor 与 Ionic Framework 交互技能：覆盖跨大版本升级（4→9）、240+ 插件安装配置、Capawesome Cloud 云构建/热更新/应用商店发布、从 Ionic Appflow 与 Capgo 迁移等流程，指令面向机器可执行，附常见错误修复。通过 skills.sh（npx skills add）或 Claude Code 插件市场安装，可按插件粒度安装；技能会检测已接入的官方 MCP Server 并优先使用其文档，离线时回退到内置参考文件。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Capawesome 团队发布的面向 AI Agent 的技能集合，覆盖 Capacitor 应
 
 ## 能力要点
 
-- 跨大版本升级 Capacitor 应用与插件（4→8）
-- 安装配置 240+ 官方与社区 Capacitor 插件
-- MCP-aware：自动检测托管 MCP Server 并优先使用，离线回退到捆绑文档
-- 覆盖 Android/iOS 双平台与 Angular/React/Vue 框架模式
+- 技能自动检测并优先使用三个官方 MCP Server 的文档，未连接时回退内置参考
+- 覆盖 Capacitor 4→9 跨版本升级及配套插件同步升级
+- 240+ 官方与社区 Capacitor 插件的安装配置
+- 提供从 Ionic Appflow、Ionic Enterprise SDK、Capgo 迁移的技能
 
 ## 适用场景
 
-- 让 Agent 完成跨大版本的 Capacitor 应用升级
-- 通过自然语言安装配置指定插件
-- 配置 Capawesome Cloud 的热更新与商店发布
-- 从 Ionic Appflow/Capgo 迁移到 Capawesome Cloud
+- 让 Claude Code 等 agent 升级 Capacitor 应用大版本
+- 通过对话在项目中安装配置 Capacitor 插件
+- 配置 Capawesome Cloud 的热更新、原生构建与发布
+- 将 Ionic Appflow 应用迁移到 Capawesome Cloud
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Capawesome 团队发布的面向 AI Agent 的技能集合，覆盖 Capacitor 应
 
 > L5: Agent skills for interacting with Capawesome, Capacitor and the Ionic Framework.
 > L15: - 🤖 **Agent-optimized**: Every instruction is unambiguous and machine-actionable for AI agents.
-> L23: - 🔌 **MCP-aware**: Detects the hosted MCP Servers and prefers them for Capawesome, Capacitor, and Ionic Framework d
+> L70: The skills check for the MCP Servers and prefer them for documentation whenever they are connected, falling back to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b3bfd75659fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3f982d7d57f9` · [字段定义](../../DATASET.md)*

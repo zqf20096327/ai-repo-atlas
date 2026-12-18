@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/killthefullmoon/PhyX) · [官网](https://phyx-bench.github.io/) · 组织维护 · 中文 README
 
-**评测多模态模型物理推理能力的基准数据集（3,000 题）**
+**评测多模态模型物理推理能力的 3,000 题基准**
 
-PhyX 是面向物理推理的多模态基准数据集：3,000 道基于真实视觉场景的大学物理题，覆盖力学、电磁学、热学、波/声学、光学、近代物理 6 个领域、25 个子领域、6 种推理类型。提供 testmini（1,000 题）与 test（3,000 题）两个子集，每个子集含 12 种评测版本（选择题/开放题、纯文本、去描述等变体）。评测代码基于 VLMEvalKit 实现，支持 LLM 判分（默认 DeepSeek-V3，需 API key）或规则判分（免费），并被 lmms-eval 与 VLMEvalKit 官方支持。由香港大学、密歇根大学、多伦多大学等机构团队维护。
+PhyX 提供一个大规模多模态物理推理基准，包含 testmini（1,000 题）与 test（3,000 题）两个子集，覆盖力学、电磁学、热力学、光学、波/声学、近代物理 6 个领域、25 个子领域、6 种推理类型，每题配套图像并可转换为纯文本版本（OE/MC 多种变体）。使用者可通过 VLMEvalKit 或 lmms-eval 运行评测，也可使用仓库内基于 VLMEvalKit 的评测代码；评分支持规则匹配（免费）与 DeepSeek-V3 LLM-as-judge（需 API key）。数据来源于公开网络资源与教科书，数据来源声明存在已知缺口。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ PhyX 是面向物理推理的多模态基准数据集：3,000 道基于真实视
 
 ## 能力要点
 
-- 3,000 道视觉物理题，6 领域 25 子领域，6 种推理类型
-- 每个子集提供 12 种评测版本（MC/OE、纯文本、去描述等变体）
-- 支持 LLM-as-judge（DeepSeek-V3）与规则判分两种判定方式
-- 被 VLMEvalKit 与 lmms-eval 官方支持，仓库内含自研评测代码
+- 3,000 道多模态物理题，6 领域/25 子领域/6 推理类型，含 1,000 题 testmini 子集
+- 每个子集提供 12 种文件版本（OE/MC、全文/精简/去图像等），适配多模态与纯文本模型
+- 被 VLMEvalKit 与 lmms-eval 官方支持；LLM-as-judge 协议与规则判分两种评分方式
 
 ## 适用场景
 
-- 评测 VLM/LLM 的物理推理与多模态推理能力
-- 对比纯文本与图像输入下的模型表现差异
-- 学术研究中引用该基准进行模型对比实验
+- 评测自己的多模态模型在物理推理任务上的表现
+- 用纯文本变体版本评估 LLM 的物理推理能力
+- 按推理类型与物理子领域分析模型薄弱环节
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `多模态` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L37: PhyX is the first large-scale benchmark specifically designed to assess models' ability in physical reasoning throu
 > L39: PhyX includes 3,000 meticulously collected multimodal questions, covering 6 reasoning types across 25 sub-domains a
+> L64: PhyX contains two subsets: `testmini` (1,000 questions) and `test` (3,000 questions). Each subset includes 12 versi
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c173ee5a2557` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `df0ec3b02cd8` · [字段定义](../../DATASET.md)*

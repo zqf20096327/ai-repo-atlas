@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft/Agent365-python) · 组织维护
 
-**为企业在 M365/Teams/Copilot 等平台构建 agent 的 Python SDK**
+**面向企业开发者的 M365/Teams Agent 构建 Python SDK**
 
-微软官方的 Agent 365 Python SDK，在 Microsoft 365 Agents SDK 基础上扩展三个模块：通知（用户通知服务与模型）、运行时（agent 运行核心工具与扩展）、工具链（开发工具及 MCP 集成）。面向在 M365、Teams、Copilot Studio、Webchat 上构建生产级 agent 的开发者，通过 PyPI 发布 microsoft-agents-a365 前缀的包，并提供 Agent Framework、Azure AI Foundry、Google ADK、OpenAI、Semantic Kernel 的工具扩展。项目处于活跃开发阶段；可观测性包已迁移至 Microsoft OpenTelemetry Distro，非直接替代。
+Microsoft Agent 365 SDK 的 Python 实现，在 Microsoft 365 Agents SDK 之上扩展三块能力：通知服务与模型、Agent 运行时工具、面向开发者的工具库。包含七个 v3 包，并为 Agent Framework、Azure AI Foundry、Google ADK、OpenAI 提供工具扩展连接器，用于在 M365、Teams、Copilot Studio 与 Webchat 上构建生产级 Agent。通过 PyPI 分发（包名前缀 microsoft-agents-a365）；可观测性包已移除，改用 Microsoft OpenTelemetry Distro，升级到 3.0 需按迁移说明处理 Semantic Kernel 与 Foundry 适配。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个核心模块：Notifications、Runtime、Tooling（含 MCP 集成）
-- 提供 Agent Framework / Azure AI Foundry / Google ADK / OpenAI / Semantic Kernel 五种工具扩展
-- 包通过 PyPI 公共源发布，前缀 microsoft-agents-a365
-- 可观测性包已移出本仓库，迁移至 microsoft-opentelemetry
+- 七个 v3 包覆盖 Notifications、Runtime、Tooling 及四个框架扩展
+- 提供 Azure AI Foundry、Google ADK、OpenAI、Agent Framework 的工具扩展
+- MCP 服务器按轮次注册与连接清理的运行时机制
+- 从源码用 uv 构建并运行发布产物校验脚本
 
 ## 适用场景
 
-- 为 Teams 和 M365 平台开发企业级通知型 agent
-- 在 Copilot Studio 或 Webchat 场景接入 agent 运行时工具
-- 基于 OpenAI / Semantic Kernel 等框架集成 agent 工具链
+- 在 Teams/M365/Copilot Studio 上构建企业 Agent 应用
+- 为 Agent 接入用户通知服务
+- 为 Foundry/ADK/OpenAI 应用附加 Agent365 工具能力
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L16: The Microsoft Agent 365 SDK extends the Microsoft 365 Agents SDK with enterprise-grade notifications, runtime utili
-> L21: - **Runtime**: Core utilities and extensions for agent runtime operations
-> L91: - **libraries/microsoft-agents-a365-tooling**: Microsoft Agent 365 Tooling SDK - Agent tooling and MCP integration
+> L40: Python v3 has seven packages: Notifications, Runtime, Tooling, and the Agent Framework, Azure AI Foundry, Google AD
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `108146d4287b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `80c0f943a9eb` · [字段定义](../../DATASET.md)*

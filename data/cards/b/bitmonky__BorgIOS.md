@@ -2,9 +2,9 @@
 
 ⭐ 63 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/bitmonky/BorgIOS) · 个人维护
 
-**自组织 P2P 网络操作系统，内含 AI agent 集群与分片存储**
+**给开发者的 P2P 自组织分布式网络操作系统，内置 AI agent 群落**
 
-BorgIOS 是一个实验性点对点网络操作系统：节点运行相同代码自组织为广播树，通过 EC 签名的 JSON 消息通信，数据以 SHA-256 哈希的分片分散存储并自我复制修复，提供媒体流、时间同步、内部账本（Borg Shells）等单元。AI 层为 borgAgentCell：一组可读取代码库、将结论存为签名分片、用自然语言检索记忆并自我改写提示词的 agent。项目自述处于开发早期，不适用于生产环境，用户需通过独立的 borgHUI NodeJS 客户端接入测试网络。
+BorgIOS 是一个点对点网络操作系统：节点以相同代码克隆运行，按浅层广播树自组织，节点间通过带时间戳的 EC 签名 JSON 消息通信，身份由 24 词助记词生成的密钥对承担，数据以 SHA-256 分片存储并按副本阈值自愈复制。功能按 cell（隔离进程）划分，含分片存储、媒体流、网络时钟同步、Borg Shells 账本与交易单元。AI 层的 borgAgentCell 运行一组可读写网络记忆、自选分工、改写自身 prompt 的 agent。项目声明处于实验阶段，不适合生产使用，通过 nodeJS 客户端 borgHUI 访问。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ BorgIOS 是一个实验性点对点网络操作系统：节点运行相同代码
 
 ## 能力要点
 
-- 同构节点自组织广播树，无中心服务器、域名与登录体系
-- 分片分布式存储，读取即健康检查，副本不足自动补齐
-- borgAgentCell：agent 将发现存为签名分片并通过自然语言检索记忆
-- borgHUI 本地 NodeJS 客户端代持密钥并与网络通信
+- 无中央服务器/域名/CA/登录的 P2P 网络，身份即 EC 密钥对
+- 数据以签名分片分布式存储，读取即健康检查，副本低于阈值自动复制
+- borgAgentCell 运行多 agent 群落：自然语言记忆检索、自选分工、改写自身 prompt
+- 内置 Borg Shells 账本经济，节点凭存储/算力/带宽贡献获得报酬
 
 ## 适用场景
 
-- 接入七节点测试网络体验 P2P 网络操作系统
-- 让 AI agent 集群协作阅读并理解系统代码库
-- 探索无中心化身份与内部账本的网络架构
+- 在无中心化基础设施的前提下搭建分布式存储与消息网络
+- 让 AI agent 以签名分片形式持久化记忆并协作阅读代码库
+- 研究自组织网络拓扑与去中心化身份机制
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ BorgIOS 是一个实验性点对点网络操作系统：节点运行相同代码
 
 ## 证据(README 行号)
 
-> L15: BorgIOS is a peer-to-peer network operating system where services are self organizing networks of identical cells.
-> L90: |`borgAgentCell`|AI agent colony|
-> L200: ### borgAgentCell — The Mnemosyne Protocol
+> L16: BorgIOS is a peer-to-peer network operating system where services are self organizing networks of identical cells.
+> L91: |`borgAgentCell`|AI agent colony|
+> L203: BorgIOS runs a colony of specialized AI agents that:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `031589222243` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `422cee725307` · [字段定义](../../DATASET.md)*

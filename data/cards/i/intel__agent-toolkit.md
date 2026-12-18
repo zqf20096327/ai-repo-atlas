@@ -2,9 +2,9 @@
 
 ⭐ 65 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intel/agent-toolkit) · 组织维护
 
-**在 Intel Xeon 上部署企业级 Agentic AI 基础设施的工具包**
+**在 Intel 平台部署生产级 Agentic AI 基础设施的集成工具包**
 
-面向需要在 Intel Xeon 与加速器上从原型走向生产的组织：以 Kubernetes 平台形式打包 API 网关（LiteLLM）、推理路由（vLLM/SGLang）、代理内存（Redis/pgvector）、沙箱代码执行、MCP 工具集成与可观测性（Langfuse/Prometheus/Grafana）等七个可插拔 provider 块，全部预集成。通过 es_auto_installer.sh 自动化安装，支持多节点/单节点 K8s 与 Docker Compose 三种部署形态；默认 CPU 推理，可按需加 GPU 或云 LLM。
+面向在 Intel® Xeon 与 GPU 平台上运营 agent 系统的团队：一键安装 API 网关（LiteLLM）、短期/长期记忆（Redis、PostgreSQL+pgvector）、沙箱化代码执行与可观测性（Langfuse、Prometheus、Grafana），并提供模型推理与路由（vLLM、SGLang、云 LLM）。应用保持 OpenAI 兼容 API，LangGraph、CrewAI 等框架仅需改 base URL 和 key 即可接入；数据与权重留在本地，CPU 可承担记忆与协调，无需 GPU。支持单机、多节点、Docker Compose 及机架级部署，Toolkit Manager 负责安装、更新与拆除。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 七个可插拔 provider 块（网关/推理路由/内存/沙箱/工具/观测/部署），可逐块替换
-- 按任务意图智能路由推理：推理规划走 GPU/云，执行协调走 Xeon CPU
-- Kata Containers/Firecracker microVM 级沙箱隔离（可选启用）
-- 支持 LangGraph、CrewAI、Flowise 等 OpenAI 兼容框架
+- 集成网关、记忆、沙箱、可观测性的 agent 基础设施栈，由 Toolkit Manager 一键安装
+- OpenAI 兼容 API，兼容 LangGraph/CrewAI/OpenClaw/Microsoft Agent Framework
+- 记忆、工具与协调运行于 CPU，无需 GPU，数据与权重留在本地
+- 支持单机到机架级部署（Ansible、Helm、Kubernetes 或 Docker Compose）
 
 ## 适用场景
 
-- 在企业内网私有化部署一套生产级 agentic AI 基础设施
-- 为多智能体应用统一管理 API 网关、内存与可观测性
-- 在 Xeon CPU 上控制推理成本，按需路由到 GPU 或云模型
-- 为 agent 沙箱化执行不可信代码并做策略管控
+- 在自有 Intel 服务器上搭建 agent 平台并保持数据不出本地
+- 为已有 LangGraph/CrewAI 应用补齐记忆、网关与沙箱等基础设施
+- 从单机原型扩展到多节点/机架级 agent 部署
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: > **Deploy a production-grade, open source agentic AI stack on Intel® Xeon® in hours — not months.**
-> L10: > A batteries-included Kubernetes platform with API gateway, intelligent inference routing, agent memory, sandboxed
-> L64: The toolkit is organized into **seven pluggable provider blocks**, each with a default implementation and a defined
+> L14: > An agentic AI stack with an API gateway, inference routing, agent memory, sandboxed code execution, and observabi
+> L39: The toolkit is framework-agnostic. Agents built with LangGraph, CrewAI, Microsoft Agent Framework, OpenClaw, or any
+> L18: Intel® Agent Toolkit is that plumbing on **Intel® Platforms** you already operate. Toolkit Manager installs, update
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `b5817f055dec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ea902562f2e0` · [字段定义](../../DATASET.md)*

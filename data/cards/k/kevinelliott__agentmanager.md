@@ -2,9 +2,9 @@
 
 ⭐ 47 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kevinelliott/agentmanager) · [官网](https://kevinelliott.github.io/agentmanager/) · 个人维护
 
-**检测、安装与管理 AI Agent CLI 工具的 CLI/TUI 应用**
+**检测、安装、管理 AI Agent CLI 工具的跨平台终端应用**
 
-用 Go 编写的 CLI/TUI/库三形态工具，用于检测、安装、更新和管理 AI 开发 CLI Agent，覆盖 macOS/Linux/Windows。内置含 389 个 agent 的离线目录，支持 npm、pip、pipx、uv、Homebrew、原生安装包等多种安装方式，并行版本检查可同时运行数十个 agent 的更新检测。另提供系统托盘后台助手、REST/gRPC 管理 API、插件机制与桌面应用。检测缓存默认 1 小时，可强制刷新。
+用 Go 编写的 CLI/TUI/Library 应用，用于检测、管理、安装与更新 AI 开发类 CLI 工具：内置含 429 个条目的目录（二进制内嵌，离线可用），支持 npm/pip/pipx/uv/Homebrew/原生安装包等多种安装方式，并行执行版本检查，提供 REST 与 gRPC API、Bubble Tea 交互界面、系统托盘后台助手与桌面应用窗口。检测结果默认缓存 1 小时，支持插件扩展检测逻辑。跨 macOS、Linux、Windows 平台。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置 389 个 agent 的离线目录，安装后无需联网即可列出
-- 支持 npm/pip/pipx/uv/Homebrew/原生安装包等安装方式
-- 并行版本检查与 REST/gRPC 管理接口
-- 附带托盘后台助手与桌面应用（DMG/zip 分发）
+- 内嵌 429 个 Agent 的离线目录，安装后即可使用
+- 支持 npm、pip、pipx、uv、Homebrew、原生安装包等多种安装方式
+- 并行版本检查，提供 REST 与 gRPC API 集成
+- 附带系统托盘后台助手与桌面应用
 
 ## 适用场景
 
-- 统一管理机器上多个 AI CLI Agent 的版本与更新
-- 在 CI 或离线环境中查询可用的 agent 目录
-- 通过 REST/gRPC API 集成 agent 管理能力
+- 统一管理机器上安装的多款 AI CLI 工具并检查更新
+- 浏览目录查找并安装新的 AI Agent CLI
+- 通过托盘助手接收工具更新通知
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 生态管理
+ · 领域:开发者工具/AI 工具管理
 
 ## 证据(README 行号)
 
 > L13: A comprehensive CLI/TUI/Library application for detecting, managing, installing, and updating AI development CLI ag
 > L21: - **Agent Detection**: Automatically detect installed AI CLI agents (Claude Code, Amp, Aider, GitHub Copilot CLI, G
-> L235: The catalog ships with **389 agents**, embedded in the binary and refreshable from the
+> L235: The catalog ships with **429 agents**, embedded in the binary and refreshable from the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `7cb56965f9bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `32401365d185` · [字段定义](../../DATASET.md)*

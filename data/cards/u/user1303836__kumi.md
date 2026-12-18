@@ -2,9 +2,9 @@
 
 ⭐ 52 · Rust · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/user1303836/kumi) · 个人维护
 
-**在 DAW 中用自然语言帮你改工程的通用 AI agent**
+**DAW 内通用 AI 代理：读项目、改参数、听混音、学习惯**
 
-Kumi 是运行于终端的通用 AI agent，接入 Ableton Live 12、REAPER 7、Renoise 3.5 三个 DAW：读取工程、修改参数、监听音频结果，并把每步变更记入历史，多数附带撤销。用户以自然语言对话驱动，任务包括修混音、对齐参考曲目、音频转 MIDI、生成 VST3 预设、编写 Max for Live 设备、整理采样库与批量杂务（路由/冻结/导出）。模型可选 ChatGPT 账号、20 余家 API 或本地运行时，音频分析在本地执行。
+在终端中通过对话与 DAW 协作的通用 AI 代理，当前支持 Ableton Live、REAPER 和 Renoise。它读取工程内容、修改其中大部分设置、监听结果并索引用户的采样、预设与项目库；每次改动记录于历史并支持撤销，大改动前会备份 Live Set。模型由用户自选：可登录 ChatGPT 账户、使用 20 余家 API 提供商、或通过 Ollama/LM Studio/llama.cpp/vLLM 等本地服务运行。音频分析默认本地进行；监听描述、生成与 MIDI 转换任务需额外开启并配置对应模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Kumi 是运行于终端的通用 AI agent，接入 Ableton Live 12、REAPER 7、
 
 ## 能力要点
 
-- 支持 Ableton Live 12、REAPER 7、Renoise 3.5，三个 DAW 能力一致
-- 每次变更列入历史并附撤销，大改动前备份 Live Set
-- 模型可选账号登录、20+ API 供应商或本地 Ollama/LM Studio/llama.cpp/vLLM
-- 音频分析与音色库索引在本地运行
+- 支持 Ableton Live 12、REAPER 7+、Renoise 3.5+，三个 DAW 能力一致
+- 每次改动进入带撤销的历史；Live 中还纳入 Live 自身撤销并预备份
+- 模型可自选：ChatGPT 账户、Anthropic/OpenAI/Gemini/OpenRouter 等 API、或 Ollama/llama.cpp/vLLM 本地运行
+- 音频分析与素材库索引在本地进行，可通过 /slots 关闭上传
 
 ## 适用场景
 
-- 粘贴 YouTube 教程链接，让 Kumi 在新轨上复现其中的音色搭建
-- 用一句话检查并修复低音浑浊等混音问题
-- 把参考曲目交给 Kumi 对比打分并迭代打磨自己的版本
-- 重命名、配色、路由、冻结、导出等工程杂务自动化
+- 粘贴教程视频链接，让代理在新音轨上复现其中的音色搭建
+- 让代理监听混音、定位频段冲突并逐次调整后复听
+- 从自身素材库中按描述查找采样与预设，或将相似素材聚类成调色板
+- 让代理代为处理命名、着色、路由、冻结、导出等工程杂务
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Kumi 是运行于终端的通用 AI agent，接入 Ableton Live 12、REAPER 7、
 ## 证据(README 行号)
 
 > L14: **Kumi is a general-purpose AI agent that works alongside you in your DAW.** Kumi currently supports Ableton Live, 
-> L79: Kumi is free and open source (MIT). You choose the model:
+> L82: - **API key:** Anthropic, OpenAI, Google Gemini, OpenRouter and 20 more, billed by the provider.
 > L83: - **Local:** Ollama, LM Studio or any OpenAI-compatible server such as llama.cpp or vLLM, on hardware that can run 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9c0040a7eabe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `168be060a0ac` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/shd101wyy/Yo) · [官网](https://shd101wyy.github.io/Yo/) · 个人维护 · 中文 README
 
-**为 LLM 编写、人类可读而设计的编译型系统编程语言**
+**为 LLM 编写、人类阅读设计的系统级编程语言**
 
-Yo（柚）是一门编译到 C11 的系统编程语言，定位为 LLM 负责写、编译器负责检查、人类负责阅读。语言内置所有权/借用检查、显式分配器、基于 Z3 的编译期形式化验证（requires/ensures 契约与细化类型）、编译期求值、async/await 与线程并行、C 互操作，并提供 yo init/build/fmt/lsp 等工具链与包管理。为 agent 提供专门工具：yo context 输出与安装版本一致的语言指南、yo explain/fix 提供编码诊断。当前标注为 WIP 未就绪。
+编译型系统语言，编译到 C11 并交给 C 编译器完成后续工作，编译器由 Yo 自举。语言机制包括所有权与借用检查、默认内存安全（unsafe 需显式 pragma 并可生成报告）、显式分配器、基于 Z3 的 requires/ensures 契约与精化类型编译期形式化验证、显式能力标注、async/await 与线程并行、C 互操作。工具链含 yo init/build/test/fmt、LSP、面向 agent 的 yo context/yo explain/yo fix。提供 macOS/Linux/Windows 安装脚本，支持源码构建与 WebAssembly 目标。作者称尚在开发中、未就绪。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Yo（柚）是一门编译到 C11 的系统编程语言，定位为 LLM 负责�
 
 ## 能力要点
 
-- 所有权/借用检查、显式分配器等内存安全机制，unsafe 需 pragma 显式放开
-- 基于 Z3 的编译期形式化验证，失败时给出反例
-- 面向 agent 的工具链：yo context 语言指南、yo explain/yo fix 诊断
-- 单命令安装脚本，自动补装 clang 与 git，支持 --from-source
+- requires/ensures 契约与精化类型由 Z3 在编译期证明，失败给出反例
+- 所有权/借用检查参照 Rust 模型，类型携带来源信息
+- 面向 agent 的工具链：yo context 输出与安装版本匹配的语言指南，yo explain/fix 提供编码诊断
+- yo.toml 包管理与构建系统，支持 WebAssembly 目标
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 coding agent 安装并编写 Yo 程序
-- 需要编译期形式化验证的系统编程项目
-- 为 LLM 工作流维护版本一致的语言文档（yo context）
+- 让 coding agent 安装 Yo 并按 yo context 编写与验证系统程序
+- 需要编译期形式化验证的 C11 层面系统开发
+- Rust/C++ 使用者学习一门带所有权模型的新语言
 
 ## 场景标签
 
- · 领域:编程语言/开发工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: Yo is a compiled systems language designed for LLMs to write safe, correct and
-> L34: - Tooling for agents — `yo context` (the language guide for the installed version), coded diagnostics with `yo expl
+> L35: - Tooling for agents — `yo context` (the language guide for the installed version), coded diagnostics with `yo expl
+> L61: Paste this into Claude Code, Codex, Cursor or another coding agent:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4c31b527ab7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `aa3aff4c63ff` · [字段定义](../../DATASET.md)*

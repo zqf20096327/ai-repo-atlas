@@ -4,7 +4,7 @@
 
 **面向投资者的多智能体会话式金融研究平台**
 
-基于 LangGraph 构建的多智能体金融研究系统，面向金融研究人员与个人投资者：7 个专业智能体（价格/新闻/基本面/技术面/宏观/风险/深度搜索）并行执行，经意图路由与证据优先合成后流式返回；提供 6 标签专业仪表盘、混合 RAG（bge-m3 + bge-reranker-v2-m3）、自动生成 8 章节研究报告、投资组合监控、自主任务执行（Workbench）与邮件主动告警。LLM 端点可配置（OpenAI/Gemini/DeepSeek/Anthropic），需 API key；以 Docker Compose 或源码方式部署。
+FinSight 用真实行情、财报、新闻数据支持提问、追问、股票比较、研究报告与预测复盘，主工作区含 Today、Dashboard、Chat、History。核心机制包括主研究员通过 spawn_agents 并行委派专业角色、ToolResult 统一工具信封、最多 4 轮的只读核查流程、按 owner/session/run 隔离的来源记录，以及用户 Prediction/Outcome 与固定公开账本的预测评分。组合管理、筛选、回测与自动交易明确不属于当前产品范围。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 7 个专业金融智能体并行执行与证据优先合成管线
-- 混合 RAG：bge-m3 稠密+稀疏检索，bge-reranker-v2-m3 重排，3 层评测
-- 自动生成 8 章节投资报告与投资组合再平衡（LLM 增强）
-- LLM token/成本计量、幻觉防御与 11 源价格级联回退
+- 主研究员 + 专业角色的多智能体研究循环，支持并行委派
+- 正式报告经只读核查流程（最多 4 轮、90 秒上限）后交付
+- 数值图表从真实数据句柄生成，不依赖模型重抄
+- 用户预测与固定 US20 公开账本分别采样与评分
 
 ## 适用场景
 
-- 会话式获取股票价格、新闻、基本面与技术面综合研究
-- 让平台自动执行研究任务并生成投资报告
-- 监控投资组合并接收价格/新闻/风险邮件告警
+- 对股票提出研究问题并获得带编号来源的报告
+- 比较多只股票的基本面与新闻信息
+- 记录个人预测并在后续复盘战绩
 
 ## 场景标签
 
-`金融量化` `多智能体` · 领域:Agent 开发
+`多智能体` `RAG` `金融量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: **FinSight AI** is a production-grade, multi-agent financial research system built on **LangGraph**. It unifies con
-> L21: |**Multi-Agent Research**|7 specialized agents (Price, News, Fundamental, Technical, Macro, Risk, DeepSearch) runni
-> L25: |**Hybrid RAG**|bge-m3 (1024-dim Dense + Sparse) with bge-reranker-v2-m3 cross-encoder; 3-layer eval gate (12/12 PA
+> L3:  可信行情、可验证 AI 判断与证据化金融研究
+> L5: FinSight 用真实行情、财报、新闻和可回读来源支持提问、追问、股票比较、研究报告和预测复盘。主工作区为 Today、Dashboard、Chat、History，公开战绩和只读分享保持独立。组合管理、筛选、回测与自动交易不属于
+> L41: |自主研究|唯一原生工具调用循环；主研究员与专业角色共用模型协议、资料和预算，工具能力不支持时明确拒绝|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1ccd1cfd82e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1cd38f2493bb` · [字段定义](../../DATASET.md)*

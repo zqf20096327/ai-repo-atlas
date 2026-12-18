@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mist-medical/MIST) · 组织维护
 
-**给医学影像研究者用的 3D 分割端到端训练与推理框架**
+**给医学影像研究者的 3D 分割端到端训练推理框架**
 
-MIST 覆盖从原始 NIfTI 文件到训练完成模型与评估预测的完整流程，提供 analyze→preprocess→train→evaluate→predict→postprocess→rank 等命令式流水线。默认参数开箱即用，同时可通过配置文件控制细节；内置自动配置（间距/归一化/crop/patch size）、五折交叉验证、PyTorch DDP 多卡训练、滑动窗口推理、测试时增强与多模型集成。支持 nnU-Net、MedNeXt、SwinUNETR-V2 等 8 类架构与多种复合损失函数。
+面向 3D 医学图像分割的 Python 框架，覆盖从 NIfTI 原始数据到训练模型与评估预测的完整流程：自动分析数据生成配置（间距、归一化、patch/batch 大小）、默认五折交叉验证、PyTorch DDP 多 GPU 训练、滑动窗口推理、测试时增强与多模型集成、JSON 定义的后处理及 BraTS 风格结果排名。内置 nnU-Net、MedNeXt、SwinUNETR-V2 等 8 种架构与 8 种损失函数；CPU 也可完整运行，提供 Colab 在线演示与 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ MIST 覆盖从原始 NIfTI 文件到训练完成模型与评估预测的完整�
 
 ## 能力要点
 
-- 端到端流水线：从 NIfTI 原始数据到训练、推理、评估、后处理与排名
-- 自动配置：从数据推断 spacing/归一化/cropping，训练时自选 patch/batch/精度
-- 8 类架构（nnU-Net/ResEnc/MedNeXt/SwinUNETR-V2/Primus 等）与 8 种损失函数
-- 多 GPU 训练（CUDA/ROCm）且完整流水线可在纯 CPU 运行
+- analyze→preprocess→train→evaluate→predict 全流程 CLI 命令
+- 自动配置：从数据选择 spacing、归一化、patch 与 batch 大小
+- 8 种架构（nnU-Net/MedNeXt/SwinUNETR-V2 等）与 8 种损失函数
+- 支持 NVIDIA CUDA、AMD ROCm 与纯 CPU，含 CPU 训练
 
 ## 适用场景
 
-- 用 CT/MRI 数据训练 3D 医学图像分割模型
-- 对新病例批量运行分割推理并集成多模型预测
-- 按 BraTS 风格对不同模型的评估结果做排名比较
+- 对 NIfTI 格式医学影像数据集训练分割模型
+- 用多模型集成与后处理提升推理输出
+- 在新数据上批量运行推理生成预测
+- 在无 GPU 的笔记本上跑通完整流程
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+ · 领域:医学影像/深度学习
 
 ## 证据(README 行号)
 
 > L8: MIST is a simple, scalable, end-to-end framework for 3D medical image
-> L16: > runs the whole pipeline — analyze → preprocess → train → evaluate → predict →
-> L66: - **Five-fold cross-validation** by default, with custom fold assignment support
+> L74: - **Multi-GPU training** via PyTorch DDP on NVIDIA CUDA or AMD ROCm; uses all
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8be759bf7ff7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4c5e80dc21f9` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # protonspy/harness-for-rea
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/protonspy/harness-for-rea) · 组织维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/protonspy/harness-for-rea) · 个人维护
 
-**双 agent 沙箱化的软件逆向分析桌面应用与终端 UI**
+**编排器+沙盒专家双 Agent 的逆向分析桌面/终端应用**
 
-面向拥有或被授权研究的软件的深度分析工具：用户在聊天中提出请求，编排 agent 规划步骤、编写并运行自己的代码，专家 agent 在 Docker 容器中执行深度分析（内置 REA 逆向工程 MCP 服务器，或使用用户 Claude 订阅的 Claude Code）。报告需引用证据并通过 JSON 契约校验，改动以补丁形式返回。通过 MCP 只读集成 Cheat Engine 与 IDA Pro。运行需 Docker、Claude 订阅或编排方 API key（OpenRouter/DeepSeek 等）；未签名发布包需手动放行。
+面向拥有或获授权分析目标软件的用户：以聊天下达任务，编排器负责规划、编写并运行辅助代码，专家 Agent 在 Docker 容器内做逆向分析，其报告以 JSON 契约校验并附可复现的测试向量，补丁经批准后才落盘。专家默认使用 REA 逆向 MCP 服务器（覆盖原生二进制、Android、.NET、Electron、JS），可通过 MCP 只读桥接 Cheat Engine 与 IDA Pro。所有事件记录于 SQLite/JSONL；要求 Docker、Claude 订阅与编排器 provider 的 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 编排/专家双 agent 分工，专家在每步独立的 Docker 容器中运行
-- 报告须引用行号/地址/REA 证据 id，JSON 契约校验失败自动退回修正
-- replay_vectors 将测试向量与重实现输出逐字节比对
-- Cheat Engine 与 IDA Pro 的只读 MCP 桥接，目标须经用户批准
+- 双 Agent 分工：编排器规划，专家在 Docker 沙盒内分析
+- 报告带 JSON 契约校验与字节级测试向量回放（replay_vectors）
+- REA MCP 服务器支持原生/Android/.NET/Electron/JS 目标
+- 只读桥接 Cheat Engine 内存读取与 IDA Pro 数据库
 
 ## 适用场景
 
-- 分析自己拥有的遗留系统或二进制并重实现其功能
-- 在隔离容器中逆向 APK、可执行文件等目标
-- 调试时读取已批准 Windows 进程的实时内存
+- 理解遗留系统并移植或重实现其功能
+- 对自有二进制或 APK 做逆向工程分析
+- 在授权下调试并分析闭源软件行为
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L26: |**The orchestrator**|a model from Hopper (the default), OpenRouter, DeepSeek or any OpenAI-compatible provider|the
+> L18: A desktop app and a terminal UI for deep analysis of software you own or are authorized to study:
 > L27: |**The specialist**|a provider's model, Hopper by default, as an agent in the app whose every command and tool runs
+> L29: REA is a reverse engineering MCP server for native binaries,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `695a8afd7d7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3d448670b63b` · [字段定义](../../DATASET.md)*

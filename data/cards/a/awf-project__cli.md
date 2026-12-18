@@ -2,9 +2,9 @@
 
 ⭐ 50 · Go · EUPL-1.2 · 推送 2026-12-17 · [GitHub](https://github.com/awf-project/cli) · [官网](https://docs.awf-project.ai/cli) · 组织维护
 
-**以 YAML 工作流编排 AI Agent 的 Go CLI 工具**
+**用 YAML 状态机编排多个 AI Agent 的 Go CLI 工具**
 
-通过 YAML 定义状态机工作流来编排多个 AI Agent（Claude、Gemini、Codex、GitHub Copilot、Mistral Vibe、OpenCode）及 OpenAI 兼容 HTTP 端点的命令行框架。提供条件转移、并行执行、循环、子工作流、重试退避、会话恢复与 token 跟踪；带 MCP 代理审计工具调用、gRPC 插件系统、OTel 分布式追踪、JSONL 审计日志与 TUI 面板。README 含安全免责声明：默认无沙箱、以用户权限执行 shell 命令，需审计 YAML 后方可运行。安装支持脚本、go install 与源码构建。
+AI Workflow Framework 的 CLI：把多步骤 Agent 任务定义为 YAML 状态机工作流，支持条件跳转、循环、并行、子工作流、重试与超时。Agent 步骤可通过 CLI 工具（Claude、Codex、Gemini 等）或 HTTP（OpenAI 兼容 API、Ollama、vLLM、Groq）调用，附 token 跟踪、会话续传、MCP 代理审计、JSONL 审计日志与 OTel 追踪，并提供 TUI、REST API 服务器与 ACP Agent 服务器。面向需要确定性编排 AI Agent 的开发者，README 警示无沙箱、命令以用户权限直接执行。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- YAML 状态机工作流：条件转移、并行、循环、子工作流与重试退避
-- 7 种 Agent 接入：CLI 工具（Claude/Codex/Gemini 等）与 HTTP（OpenAI/Ollama/vLLM/Groq）
-- MCP 代理拦截并审计 Agent 工具调用，带 OTel 追踪与 JSONL 审计日志
-- gRPC 插件系统、工作流包分发、REST API 服务与 TUI 面板
+- YAML 状态机工作流：条件跳转、并行、循环、子工作流、重试与超时
+- 多 Provider 调用：CLI 工具（Claude/Codex/Gemini 等）与 OpenAI 兼容 HTTP（Ollama/vLLM/Groq）
+- MCP 代理拦截与审计 Agent 工具调用，附 JSONL 审计日志与 OpenTelemetry 追踪
+- 提供 TUI、HTTP REST API 服务器与 ACP Agent 服务器多种运行形态
 
 ## 适用场景
 
-- 把多步骤 AI 任务定义为可复现的 YAML 工作流自动执行
-- 对 Agent 的工具调用做拦截、审计与可观测追踪
-- 通过 OpenAI 兼容 API 接入自建模型服务编排任务
+- 把多步骤 Agent 任务写成可复现的 YAML 工作流
+- 审计和追踪 Agent 对系统 shell 与工具的调用
+- 通过 REST API 或 ACP 编辑器集成触发工作流
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L6: A Go CLI tool for orchestrating AI agents (Claude, Gemini, Codex, GitHub Copilot, Mistral Vibe, OpenCode, OpenAI-Com
-> L10: - **State Machine Execution** - Define workflows as state machines with conditional transitions based on exit codes
 > L12: - **Agent Steps** - Invoke AI agents via CLI tools (Claude, Codex, Gemini, GitHub Copilot, Mistral Vibe, OpenCode) 
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ca5ca124b9f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `82e5c0cc4b7c` · [字段定义](../../DATASET.md)*

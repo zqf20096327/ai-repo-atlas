@@ -2,15 +2,15 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com) · 组织维护 · 中文 README
 
-**面向跨境电商卖家的 MCP 数据工具：让 AI Agent 直接查市场情报**
+**面向电商卖家的 MCP 服务器：让 AI Agent 查询亚马逊等平台数据**
 
-提供 132 个 MCP 工具、8 个平台端点（Amazon/Walmart/TikTok Shop/Shopee/TEMU/1688/Mercado/社交），覆盖选品、竞品分析、关键词研究、类目报告、卖家画像与专利检索等数据能力。需在 Sorftime 注册账号获取 Account-SK，按调用计费。支持双通道接入：官方原生 MCP 服务，或本地 bridge（install.py 自动检测 Claude Code/OpenClaw/Antigravity 等并写入配置）。从单一仓库可构建 8 个平台版技能包。
+Sorftime 的 MCP 服务器，通过 133 个工具、8 个平台端点（Amazon/Walmart/TikTok Shop/Shopee/TEMU/1688/Mercado/social）向 MCP 兼容的 AI Agent 提供选品、竞品分析、关键词研究与社媒聆听数据，含 Hidden Profit Index 选品算法、亚马逊评论过滤、专利检索（数据来自 Zhihuiya）等工具。支持 Claude Code、Codex、Cursor、OpenClaw 等客户端，官方提供双站点注册与免费额度。数据调用消耗积分，提供 $29.9/mo 等付费方案，MIT 许可，需 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 132 个 MCP 工具，8 个平台端点，一个账号 SK 跨端点共享配额
-- 类目市场报告、VOC 分析、产品财务分析等分析技能
-- install.py 自动检测 Claude Code/OpenClaw/Google Antigravity 并合并 MCP 配置（带时间戳备份）
-- Amazon 专利工具套件：图片检索、关键词检索、详情查询（数据来自智慧芽）
+- 133 个 MCP 工具覆盖 8 个平台端点，单 Account-SK 共享配额
+- 多站点全球上线规划工具对比 11 个站点的品类与价格带
+- 自然语言关键词匹配、卖家画像、SP 广告结构逆向等工具
+- 双通道数据接入：官方原生 MCP 服务或内置 bridge（install.py）
 
 ## 适用场景
 
-- 用自然语言让 AI Agent 查类目销量与垄断集中度
-- 逆向分析竞品的 SP 广告结构与关键词
-- 跨境卖家寻找高毛利 overlooked 产品
-- 监控 Reddit/Quora 上的海外需求讨论
+- 用对话式 AI 做亚马逊选品与竞品调研
+- 多平台（Shopee/TEMU/1688 等）卖家做市场情报分析
+- 通过 Reddit/Quora 做海外需求聆听
+- 检索亚马逊相关专利做合规排查
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: > Open source. Free trial. Works with any MCP-compatible AI agent — Claude Code, Codex, Cursor, OpenClaw, and more.
-> L82: - **🔌 Dual-channel data access (v5.0.0)**: Channel A — one-key configure the official `sorftime-<platform>` native 
-> L88: - **🌐 MCP split by platform (8 endpoints)**: Sorftime MCP now ships one endpoint per platform — `mcp.sorftime.com/{
+> L11: > Open source. Free trial. Works with any MCP-compatible AI agent — Claude Code, Codex, Cursor, Google Antigravity,
+> L22: Sorftime Seller Agent MCP server
+> L102: - **🌐 MCP split by platform (8 endpoints)**: Sorftime MCP now ships one endpoint per platform — `mcp.sorftime.com/
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bdbca5562132` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7b5de3dba51d` · [字段定义](../../DATASET.md)*

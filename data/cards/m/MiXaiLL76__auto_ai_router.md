@@ -2,9 +2,9 @@
 
 ⭐ 61 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/MiXaiLL76/auto_ai_router) · [官网](https://mixaill76.github.io/auto_ai_router/) · 个人维护
 
-**为开发者路由 LLM API 请求的代理网关，提供负载均衡与限流**
+**面向 LLM API 的代理路由网关：负载均衡、限流与封禁保护**
 
-Go 编写的 LLM API 代理路由器：将请求路由到 OpenAI、Vertex AI、Gemini AI Studio、Anthropic、Comet API 等上游及其他 Auto AI Router 实例。关键机制包括按模型多凭证的轮询负载均衡、每凭证/每模型的 RPM/TPM 限流、基于重复错误的自动封禁（fail2ban）、Prometheus 指标、SSE 流式转发，以及与 LiteLLM DB 集成实现消费记录与 API key 认证。此 fork 另含独立的健康检查服务（Kafka/Redis）与 Yandex 搜索透传端点。通过源码构建或 Docker 镜像运行。
+Go 编写的 LLM API 代理路由器，将客户端请求路由至 OpenAI、Vertex AI、Gemini、Anthropic、Comet API 等上游及其他 Auto AI Router 实例。关键机制：按凭据轮询的多凭据负载均衡、按凭据/模型维度的 RPM/TPM 限流、错误自动封禁（fail2ban）、Prometheus 指标、全提供商 SSE 流式转发；集成 LiteLLM 数据库做消费记录与 API key 鉴权。此 fork 增加基于 Kafka/Redis 的健康检查服务集成与 Yandex Search 透传端点。提供源码构建与 Docker 两种运行方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Go 编写的 LLM API 代理路由器：将请求路由到 OpenAI、Vertex AI、G
 
 ## 能力要点
 
-- 多上游路由：OpenAI、Vertex AI、Gemini、Anthropic、Comet API、代理链
-- 每凭证/每模型的 RPM/TPM 限流与轮询负载均衡
-- 重复错误自动封禁上游凭证，支持 Prometheus 指标
-- LiteLLM DB 集成：消费记录与 API key 认证
+- 多凭据轮询负载均衡与按凭据/模型的 RPM/TPM 限流
+- 重复错误自动封禁上游（fail2ban）与 Prometheus 指标
+- LiteLLM 数据库集成：消费记录与 API key 鉴权
+- 全提供商 SSE 流式支持与环境变量凭据管理
 
 ## 适用场景
 
-- 为团队聚合多个 LLM API 凭证并自动分流请求
-- 按模型和凭证维度限流并监控请求延迟
-- 上游反复报错时自动剔除凭证保持服务可用
+- 聚合多个 LLM API 凭据并自动分摊请求负载
+- 为团队网关统一管理 API key 与消费日志
+- 上游反复报错时自动封禁故障凭据/模型
+- 代理转发 Yandex Cloud 搜索请求并隐藏调用方 IP
 
 ## 场景标签
 
-`模型网关` `编码 Agent` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: High-performance proxy router for LLM APIs with automatic load balancing, rate limiting, and fail2ban protection. Ro
 > L12: - **Multi-provider support** — OpenAI, Vertex AI, Gemini, Anthropic, Comet API, Proxy chains
-> L14: - **Rate limiting** — per-credential and per-model RPM/TPM controls
+> L17: - **LiteLLM DB integration** — spend logging and API key authentication
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4cdf0a30a4c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8da3066efa59` · [字段定义](../../DATASET.md)*

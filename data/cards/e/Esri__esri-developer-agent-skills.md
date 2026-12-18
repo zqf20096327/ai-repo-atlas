@@ -2,15 +2,15 @@
 
 ⭐ 56 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Esri/esri-developer-agent-skills) · [官网](https://github.com/Esri/esri-agent-skills) · 组织维护
 
-**面向 agent 的 ArcGIS 开发技能与官方文档 MCP 服务器**
+**ArcGIS 开发者 agent 技能包与文档 MCP 服务器**
 
-Esri 官方发布的 agent 技能集合，包含可安装插件、可复用 skills 与 Esri 托管的 MCP 服务器（供 agent 检索 ArcGIS 官方开发者文档）。技能覆盖 ArcGIS 应用需求梳理、认证模式，以及 13 种 SDK/API 的开发指引（JavaScript/.NET/Flutter/Unity/Unreal 等）。安装方式：兼容客户端经 marketplace 安装插件，或用 npx 命令安装单个技能；MCP 服务器需在客户端单独配置 Streamable HTTP 端点。
+Esri 提供的可安装插件、可复用技能与官方文档 MCP 服务器：技能引导 agent 完成 ArcGIS 应用需求收集、认证流程，以及使用 ArcGIS 各 SDK/API 与开源库（CesiumJS、OpenLayers、Leaflet 等）开发。插件遵循 Agent Plugins 1.0 规范，将技能与 Esri 托管的 MCP 服务器打包为单一安装单元；兼容客户端可经 marketplace 安装，也可用 npx 单独安装技能并手动配置 MCP 端点。支持 GitHub Copilot CLI、VS Code、Claude Code、Cursor 等多种客户端。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ Esri 官方发布的 agent 技能集合，包含可安装插件、可复用 skil
 
 ## 能力要点
 
-- 插件捆绑 skills 与 MCP 服务器，兼容 Agent Plugins 1.0 规范
-- Esri 托管的文档检索 MCP 服务器
-- 13 个 SDK/API 技能（含 2 个核心技能）
-- 支持 npx 按需安装单个技能或手动复制
+- 遵循 Agent Plugins 1.0 规范的插件打包（技能+MCP 服务器）
+- Esri 托管的 MCP 服务器支持搜索官方 ArcGIS 开发者文档
+- 覆盖 15+ SDK/API 技能：JavaScript、Python、.NET、Flutter、Unity、Unreal 等
+- 支持 marketplace 安装、npx 单技能安装与手动复制三种方式
 
 ## 适用场景
 
-- 让 AI agent 按官方文档生成 ArcGIS SDK 代码
-- agent 开发中自动遵循 ArcGIS 认证模式与应用要求
-- 通过 MCP 让 agent 检索 ArcGIS 开发者文档
+- 让编码 agent 按 ArcGIS 认证模式与 SDK 规范生成代码
+- 为 agent 接入官方 ArcGIS 开发者文档检索
+- 为多客户端（VS Code/Claude Code/Cursor 等）配置 ArcGIS 开发技能
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `693cb8025479` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8e3e3805dcbb` · [字段定义](../../DATASET.md)*

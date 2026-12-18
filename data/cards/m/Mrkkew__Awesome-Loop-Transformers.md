@@ -2,9 +2,9 @@
 
 ⭐ 54 · Jupyter Notebook · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Mrkkew/Awesome-Loop-Transformers) · [官网](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) · 个人维护 · 中文 README
 
-**Loop Transformer 与潜在推理研究论文双语图谱（332 篇）**
+**循环/递归 Transformer 与潜空间推理的双语论文导读与教程**
 
-收录 332 篇关于循环/递归 Transformer、潜在推理与测试时计算的论文，按 10 个研究主题组织，提供中英双语阅读指南、论文摘要与官方代码链接，并附 JSON 目录与可搜索的交互式目录。另含七章节 Colab 教程：用单个 Transformer 块构建循环模型，含 ACT 停止头训练，CPU 可跑约一分钟。面向研究者与学习者，覆盖基础理论到系统应用的文献追踪。
+以 awesome-list 形式整理循环 Transformer、latent reasoning 与 test-time compute 领域的论文资源：收录 8 篇精选入门论文与 393 篇全目录（2024 年起 388 篇，核心 342 篇、广义 latent reasoning 46 篇），按 10 个主题分类，每条附原文链接与双语摘要。配套七章节 CPU 可运行教程笔记本（中英文，可在 Colab 运行），用共享块的 Transformer 演示额外循环次数对效果的影响。数据以 JSON 目录形式提供，许可 CC BY 4.0。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 332 篇论文按 10 个研究主题分类，持续更新
-- 英文/简体中文双语阅读指南与论文摘要
-- 附官方代码链接与 JSON 目录
-- 七章节 Colab 教程：CPU 即可训练小型循环 Transformer
+- 393 篇论文目录，按 10 主题分类，附原文与作者代码链接
+- 双语（英文/简体中文）论文摘要与教程
+- 七章节 CPU 教程笔记本，可在 Colab 直接运行
+- JSON 目录数据与配套 survey/PDF/BibTeX
 
 ## 适用场景
 
-- 快速了解循环 Transformer 与潜在推理的研究脉络
-- 为科研选题查找相关论文与官方代码
-- 用教程笔记本动手训练一个最小循环模型
+- 快速了解循环 Transformer 与 latent reasoning 的代表性论文
+- 按主题查找权重共享深度、自适应计算等方向的研究工作
+- 在 CPU 上动手复现循环深度模型的基础实验
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7:  Looped Transformers, latent reasoning, and test-time compute. A bilingual reading guide with papers, official code,
-> L15:  332 papers · 10 research topics · English / 简体中文 · Last research update: 2026-12-04
+> L5:  Awesome Loop Transformers
+> L7:  Explore how Transformers reuse layers and how related models reason in latent space. Find original papers, bilingua
+> L61: ## Complete catalog
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c8d2600c663c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `63148d6872e3` · [字段定义](../../DATASET.md)*

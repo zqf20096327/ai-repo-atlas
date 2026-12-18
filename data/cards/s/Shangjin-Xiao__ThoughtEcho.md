@@ -2,9 +2,9 @@
 
 ⭐ 51 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Shangjin-Xiao/ThoughtEcho) · [官网](https://note.shangjinyun.cn) · 个人维护 · 中文 README
 
-**本地优先的跨平台灵感笔记应用，AI 整理摘录**
+**面向个人记录者的本地优先 AI 灵感笔记应用**
 
-基于 Flutter 开发的跨平台（Windows/Android/iOS）灵感笔记与摘录应用，数据本地存储于 SQLite，API 密钥经 flutter_secure_storage 加密。AI 部分：多 Provider 架构（OpenAI 兼容协议，预置 DeepSeek、Ollama、OpenAI、Gemini、Claude 等），带跨会话长期记忆的 Thoughter agent、AI 问答、周/月洞察报告与分享卡片生成。AI 配置为可选项；支持 LocalSend 局域网同步与 WebDAV 备份，多语言界面含简繁中文。
+基于 Flutter 的跨平台（Windows/Android/iOS）灵感笔记与摘录应用，数据本地存储于 SQLite，可选 WebDAV 与 LocalSend 局域网同步。AI 部分采用 OpenAI 兼容多服务商架构（预设含 Ollama、OpenAI、DeepSeek 等），提供带跨会话长期记忆的 Thoughter Agent、周期性洞察报告与 AI 摘录卡片生成（21 模板）。支持生物识别隐藏笔记加密；Web 平台不支持。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Thoughter AI agent 具备跨会话长期记忆与工具调用
-- OpenAI 兼容多 Provider 架构，预置 7 个服务商
-- 本地优先：SQLite 存储、生物识别隐藏笔记、无追踪
-- LocalSend 局域网直传与 WebDAV 云备份双通道同步
+- Thoughter Agent 具备跨会话长期记忆与后台 Dreaming 反思机制
+- OpenAI 兼容多服务商架构，支持主/轻量或按功能分配模型
+- LocalSend 局域网直连同步 + WebDAV 云同步（含 AI 聊天记录与记忆）
+- 生物识别（指纹/Face ID/Windows Hello）保护隐藏笔记
 
 ## 适用场景
 
-- 随手记录灵感并摘录阅读内容，交给 AI 整理归档
-- 生成周/月回顾报告与写作趋势分析
-- 多设备间局域网同步笔记并备份到 WebDAV
-- 将笔记一键生成可分享的 AI 卡片
+- 随手记录灵感并让 AI 自动整理摘录的作者与来源
+- 在多设备间同步个人笔记且保持数据本地持有
+- 将笔记一键生成分享卡片或生成周期性回顾报告
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L48: > **ThoughtEcho（心迹）** 是一款优雅、本地优先、AI 赋能的跨平台灵感笔记与知识摘录应用。
-> L54: - 💡 **Thoughter AI Agent & Long-Term Memory**: Multi-provider AI architecture (OpenAI, DeepSeek, Ollama, Gemini, Cl
-> L136:  Windows, Android, iOS (Web is not supported)
+> L54: - 💡 **Thoughter AI Agent & Long-Term Memory**: Multi-provider OpenAI-compatible AI architecture (Ollama Cloud/Local
+> L124:  openai_dart OpenAI-compatible protocol (Presets: Ollama Cloud/Local, OpenAI, OpenRouter, DeepSeek, SiliconFlow, Z
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cd217d2fab7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `acadf9373f6b` · [字段定义](../../DATASET.md)*

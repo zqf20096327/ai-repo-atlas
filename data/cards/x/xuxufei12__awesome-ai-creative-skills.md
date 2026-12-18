@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/xuxufei12/awesome-ai-creative-skills) · 个人维护 · 中文 README
 
-**AI 创意生成技能与提示词的双语策展清单（2,109 条预览）**
+**面向创作者的 AI 图像/视频技能与提示词策展清单**
 
-面向用 AI 制作图像、视频、动态图形与 3D 场景的创作者，按使用场景组织 12 个板块的收录条目：歌曲转 MV、知识科普动画、代码生成短片、创意图像与设计、艺术风格动画、3D 世界、广告片与叙事短片等。每条附内联 GIF 预览及对应的 Skill 或 Prompt 来源链接（指向收录条目的 GitHub 仓库），README 以英文与简体中文双语呈现，收录总数 2,109 条视觉预览。
+以 awesome-list 形式组织的创意 AI 资料库：收录 550 个项目、896 个 Skills、1,896 条 prompts、2,214 个案例，覆盖 3D（Blender/Web 3D）、图像设计、视频与动效、动画故事等分类；每件作品链接到对应的 Skill、prompt 或代码，按月更新精选合集与灵感画廊，主题标签标注适配 Claude/Codex/DeepSeek 等工具，支持中英双语浏览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 2,109 条内联 GIF 视觉预览，按 12 个创作场景分类
-- 每条附 Skill / Prompt / How to make it 来源链接
-- 英文·简体中文双语 README
-- 覆盖图像生成、视频、动态图形与 3D 四类媒介
+- 收录 550 个项目、896 个 Skills、1,896 条 prompts、2,214 个案例
+- 按 3D/设计/视频/故事/方法等分类组织条目
+- 每件作品提供对应的 Skill、prompt 或代码入口
+- 按月更新精选合集与主题收藏
 
 ## 适用场景
 
-- 为 Claude 类 agent 找视频/图像生成的现成 Skill
-- 按效果找提示词复刻某种创意风格
-- 为 AI 音乐 MV 或知识动画找制作方法参考
+- 为 AI 生成图像或视频寻找现成的提示词
+- 为 Blender、Remotion 等工具查找可复用的 Skill
+- 浏览用 AI 制作的短片、动画与 3D 场景获取灵感
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L1: awesome-ai-creative-skills — Curated skills & prompts for AI image and video generation
-> L8: > Skills, prompts, tools and examples that turn ideas into videos, images, motion graphics and 3D worlds.
-> L12: Explore ways to create imaginative images, videos, motion graphics and 3D scenes with AI. This collection brings to
+> L7:  550 projects · 896 Skills · 1,896 prompts · 2,214 cases
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `4f045d81d215` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b3e2b07573a6` · [字段定义](../../DATASET.md)*

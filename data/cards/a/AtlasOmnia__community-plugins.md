@@ -2,9 +2,9 @@
 
 ⭐ 62 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/AtlasOmnia/community-plugins) · [官网](https://hermesagenttools.com/) · 组织维护
 
-**Hermes 桌面客户端社区插件策展清单**
+**Hermes 桌面客户端社区插件策展清单（9类条目）**
 
-AtlasOmnia 维护的 Hermes 桌面客户端社区插件目录：按外观、协作、远程控制、会话洞察、模型基础设施等类别组织约 50 个插件条目，每条链接到独立仓库并附一行功能描述。插件为单文件 ESM JavaScript，放入 ~/.hermes/desktop-plugins/ 目录即被应用热加载。清单明确声明收录不等于安全审计，要求条目为可运行的真实插件且含公开仓库与说明文档。收录流程为 fork 仓库后提交 PR。
+由 AtlasOmnia 维护的社区插件目录，面向 Hermes Agent（Nous Research）桌面客户端用户。条目按外观、协作、远程控制、用量洞察、模型与基础设施、开发、媒体、安全、任务笔记等类别组织，每条链接到各自仓库。收录标准为含 plugin.js 且导入 @hermes/plugin-sdk 的公开仓库，README 明确声明条目仅为列出而非安全审计，用户需自行审查代码。插件以单文件 ESM 形式放入 ~/.hermes/desktop-plugins/ 即被加载，清单本身以 PR 方式接受提交。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AtlasOmnia 维护的 Hermes 桌面客户端社区插件目录：按外观、协�
 
 ## 能力要点
 
-- 按 9 个类别组织的社区插件目录，每条附仓库链接与功能描述
-- 插件为单文件 ESM，放入目录后热加载，无需构建步骤
-- 收录要求公开仓库、真实功能描述，禁止混淆代码与凭据采集
-- 清单本身 MIT 许可，各链接插件保留自身许可
+- 按 9 个类别组织的社区插件条目，每条含描述与作者
+- 收录门槛：真实可用 plugin.js 且导入 @hermes/plugin-sdk、公开仓库、附 README
+- 明确声明条目列出而非安全审计，并列出禁止混淆代码/凭据收集等要求
+- 支持通过 PR 提交新插件，30 秒式审查流程
 
 ## 适用场景
 
 - 为 Hermes 桌面客户端查找可安装的社区插件
-- 提交自己开发的插件进入目录
-- 按类别浏览主题、看板、监控、任务等扩展能力
+- 提交自己开发的 Hermes 桌面插件供收录
+- 按类别浏览用量监控、主题、远程控制等插件生态
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ AtlasOmnia 维护的 Hermes 桌面客户端社区插件目录：按外观、协�
 ## 证据(README 行号)
 
 > L7: A curated list of community-made plugins for the Hermes desktop client, maintained by AtlasOmnia.
+> L9: Each entry links to a plugin maintained in its own repository. Plugins are **listed, not audited** — review any plug
 > L34: ## The list
-> L36: Every entry below was verified against a public repository containing a native Hermes Desktop `plugin.js` that impo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aa5279d93a33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f414dbdbb25e` · [字段定义](../../DATASET.md)*

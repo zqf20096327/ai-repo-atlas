@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/metiutek/tube-assistant) · [官网](https://metiu.xyz/projects/tube-assistant/) · 个人维护
 
-**全自动 YouTube 内容 agent：写稿、配音、剪辑、上传无人值守**
+**为 YouTube 创作者提供全自动视频生产流水线**
 
-面向 YouTube 创作者的自动化 agent：每日定时读取频道分析数据，用 LLM 生成脚本，经 Edge TTS 合成旁白，从 Pexels 下载素材或可选 AI 生成片段，以 FFmpeg 剪辑并叠加 AI 缩略图，最终上传并排期发布。通过 Telegram 机器人控制（状态、强制执行、话题队列、发布时间等命令），支持流水线断点恢复。提供 TUI 与 CLI，支持 15 个 LLM 服务商切换；AI 视频生成与 vedit 编辑器为可选付费功能。
+开源 Python AI agent，按用户设定时间每日自动执行：读取频道分析数据、用 LLM 生成脚本、Edge TTS 合成旁白、从 Pexels 下载素材或调用 AI 视频模型生成片段、FFmpeg 剪辑、生成 AI 缩略图并上传 YouTube。全程通过 Telegram bot 控制（状态、队列、发布时间、自然语言指令），带管线断点恢复。LLM 支持 15 个服务，图像生成支持本地 Stable Diffusion WebUI 与多个云服务；可选 vedit 编辑器与 AI 视频生成（有单视频花费上限）。需要 Python 3.11、FFmpeg、Google OAuth、Telegram bot 与 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 全流程流水线：选题→脚本→TTS→素材→剪辑→缩略图→上传
-- 支持 15 个 LLM 服务商，含 OpenRouter 免费层与本地 Ollama
-- Telegram 命令与自然语言控制，流水线检查点断点恢复
-- 可选 AI 视频生成（Replicate/fal.ai/Luma）带单视频支出上限
+- 从选题到发布的完整流水线：分析→脚本→TTS→素材→剪辑→缩略图→上传
+- 支持 15 个 LLM 服务，通过 AI_SERVICE 环境变量切换
+- Telegram bot 控制，支持自然语言指令与话题队列
+- AI 视频生成为可选项，带单视频片段上限与 Pexels 回退
 
 ## 适用场景
 
-- 无人值守自动化运营无出镜 YouTube 频道
-- 通过 Telegram 消息远程控制视频排期与选题
-- 在免费 API 层级上零成本运行内容流水线
+- 无人值守地每日自动发布 YouTube 视频
+- 通过 Telegram 远程管理频道内容队列
+- 用免费层服务（OpenRouter/Pexels/Edge TTS）零成本运行内容流水线
 
 ## 场景标签
 
-`语音合成` `视频生成` `工作流自动化` · 领域:效率与自动化
+`图像生成` `语音合成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L17: **TubeAssistant** is an open-source AI agent that automates your entire YouTube workflow. It generates scripts with
-> L40: - **Full pipeline automation** — from topic idea to published video, zero human input
-> L136: 15 providers supported. Set `AI_SERVICE` in `.env` to switch at any time.
+> L87: - **AI script generation** — LLM writes the script based on your niche and what's performing
+> L98: - **Telegram control** — send a message, the agent obeys. Stop, force, queue topics, check stats
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `940ff27b3a41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e1ec7b8a3fe4` · [字段定义](../../DATASET.md)*

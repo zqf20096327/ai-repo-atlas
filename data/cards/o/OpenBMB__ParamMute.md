@@ -1,17 +1,17 @@
 # OpenBMB/ParamMute
 
-⭐ 64 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护 · 中文 README
 
-**为科研人员提供抑制 FFN 提升 RAG 忠实度的训练与评测框架**
+**抑制参数记忆 FFN，让 RAG 更忠于检索证据的方法与评测基准**
 
-NeurIPS 2025 论文的配套研究代码库：先通过可视化激活差异识别与不忠实生成相关的中深层 FFN（UA-FFNs，LLaMA3-8B 上取 K=8 层），再在训练时抑制这些层激活（支持 sft 与 input_contrastive 两种模式），并可在推理期动态调整抑制系数控制模型对参数化知识的依赖。附带修改版 transformers（src/transformers 需单独 pip install -e 安装）、评测脚本与 CoFaithfulQA/ConFiQA 基准数据，发布于 Hugging Face 的模型与数据集合。
+NeurIPS 2025 论文配套代码：ParamMute 通过可视化定位与不忠实生成相关的中深层 FFN（UA-FFNs），推理时抑制其激活，并结合知识增强适配训练（SFT 或 input_contrastive 偏好优化）引导模型遵循上下文；附带 CoFaithfulQA 基准（6 个子集、8,529 条自然知识冲突样本）与 ConR/MemR/MR 指标。使用时需安装仓库内修改版 transformers，发布 LLaMA3-8B 系列模型与数据集于 Hugging Face。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@ NeurIPS 2025 论文的配套研究代码库：先通过可视化激活差异识�
 
 ## 能力要点
 
-- 识别 UA-FFNs（Top-K 激活差异层）并训练时抑制
-- 推理期可动态调整 act_inhibit_ratio 控制参数化知识依赖
-- 提供 CoFaithfulQA 基准与 SFT/KTO 训练模型
-- 需安装仓库内修改版 transformers
+- 定位并抑制与不忠实生成相关的 UA-FFN 层（LLaMA3-8B-Instruct 为 19–26 层）
+- CoFaithfulQA 基准：真实未篡改证据与错误参数记忆的自然知识冲突评测（8,529 条）
+- 推理时可动态调整抑制系数以控制对参数知识的依赖
+- 发布 ParamMute-8B-SFT / KTO 模型与 Hugging Face 交互式 Space
 
 ## 适用场景
 
-- 研究 RAG 知识冲突与上下文忠实性机制
-- 复现论文中 CoFaithfulQA/ConFiQA 上的 context recall 结果
-- 用抑制 UA-FFN 的方式微调自己的模型
+- 评测我的 RAG 系统在检索证据与模型记忆冲突时的忠实度
+- 微调 LLaMA 类模型使其更遵循上下文证据
+- 分析模型忽略检索内容时哪些 FFN 层被过度激活
 
 ## 场景标签
 
-`模型评测` `RAG` `科研工具` `微调` · 领域:评测与运维
+`模型评测` `RAG` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L51: **ParamMute** (NeurIPS 2025) makes retrieval-augmented LLMs more faithful to retrieved evidence by suppressing the 
-> L55: We investigate the internal mechanisms behind unfaithful generation and identify a subset of **mid-to-deep (70%–90%
-> L113: bash tune.sh
+> L62: **ParamMute** (NeurIPS 2025) makes retrieval-augmented LLMs more faithful to retrieved evidence by suppressing the 
+> L66: We investigate the internal mechanisms behind unfaithful generation and identify a subset of **mid-to-deep (70%–90%
+> L92: The testing data can be downloaded from CoFaithfulQA. (The dataset was previously released on Hugging Face as `chen
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a5c2e9e71bcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5bf4f853014e` · [字段定义](../../DATASET.md)*

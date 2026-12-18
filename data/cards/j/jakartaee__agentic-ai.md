@@ -2,9 +2,9 @@
 
 ⭐ 44 · Java · EPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jakartaee/agentic-ai) · [官网](https://jakartaee.github.io/agentic-ai/) · 组织维护
 
-**Jakarta EE 上的 AI agent 标准 API 规范**
+**Jakarta EE 上的 AI agent 构建规范 API**
 
-Jakarta EE 生态下的厂商中立 API 规范项目，定义在 Jakarta EE 运行时上构建、部署和运行 AI agent 的通用模式与生命周期。1.0 版提供 @Agent/@Trigger/@Decision/@Action/@Outcome 注解编程模型和轻量 LLM facade，底层可插拔接入 LangChain4j、Spring AI 等现有 LLM API，支持 unwrap 直达底层能力。含 API 模块、规范文档、TCK 兼容性测试与示例应用，Maven 构建，目标平台为 Java SE 17+ 与 Jakarta EE 10+，1.0 工作流为同步执行。
+Jakarta EE 生态下的供应商中立规范项目，提供一组注解（@Agent/@Trigger/@Decision/@Action/@Outcome）与轻量 LLM 门面，用于在 Jakarta EE 运行时上定义、部署和运行 AI agent。1.0 通过 CDI 事件触发 agent 工作流，支持与 Validation/REST/Persistence 等 Jakarta API 集成；LLM 访问经门面委托给 LangChain4j、Spring AI 等实现，可 unwrap 直接使用。定位为规范而非 LLM API，配套 TCK 兼容性测试，Maven 构建，目标平台 Java SE 17+ / Jakarta EE 10+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Jakarta EE 生态下的厂商中立 API 规范项目，定义在 Jakarta EE 运�
 
 ## 能力要点
 
-- 注解驱动 agent 定义：@Agent/@Trigger/@Decision/@Action/@Outcome
-- 可插拔 LLM facade，底层可接 LangChain4j 与 Spring AI，支持 unwrap()
-- 配套 TCK 兼容性测试与规范文档（AsciiDoc）
-- 示例可运行本地 Ollama 模型，无需 API key
+- @Agent/@Trigger/@Decision/@Action/@Outcome 注解定义 agent 与工作流
+- 轻量 LLM 门面，可插拔接入 LangChain4j 与 Spring AI
+- 基于 CDI 事件的多 agent 协作与动态工作流
+- 含 TCK 兼容性测试与示例应用
 
 ## 适用场景
 
-- 在 Jakarta EE 应用中以标准化注解方式编写 AI agent
-- 编写需在运行时动态调整工作流的 agent
-- 让多个 agent 通过 CDI 事件协作触发
+- 在 Jakarta EE 企业应用中以标准方式构建 AI agent
+- 为 Jakarta EE 编写可切换 LLM 实现的 agent 代码
+- 实现运行时动态调整工作流的 agent
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Jakarta EE 生态下的厂商中立 API 规范项目，定义在 Jakarta EE 运�
 ## 证据(README 行号)
 
 > L3: The Jakarta Agentic AI project provides a set of vendor-neutral APIs that make
-> L32: * Provides a very minimal facade to access more foundational AI capabilities,
+> L4: it easy, consistent, and reliable to build, deploy, and run AI agents on Jakarta
 > L161: This is not an LLM API. It is an API that will help you write better AI agents
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7c05e7e67b3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d27431fb835c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
 
-**Qt/C++ 库：统一接入云与本地 LLM、MCP 客户端/服务器与 ACP agent**
+**给 Qt/C++ 开发者接入 LLM、MCP 与编码代理的库**
 
-面向 Qt 开发者的 C++ 库，封装八种 LLM REST API（Claude、OpenAI Chat Completions 与 Responses、Google AI、Ollama、Mistral、llama.cpp、DeepSeek、Qwen），流式增量以 Qt 信号在同线程送达，异步结果走 QFuture。内置工具调用循环、跨提供者可移植的会话对象、MCP 客户端与服务器（stdio/Streamable HTTP/SSE）及 mcp-bridge 聚合 CLI，另可作为 ACP host 启动 Claude Code、Codex 等外部 agent。要求 C++20、Qt 5.15/6.5+、CMake 3.21+。
+LLMQore 是一个 Qt/C++ 库，为云和本地语言模型提供统一的 REST API 客户端：流式回复、图像输入、token 用量跟踪、请求取消，以及把 C++ 函数注册为模型可调用的工具。同时实现 MCP 客户端与服务器（stdio 与 Streamable HTTP），附带独立命令行工具 MCP Bridge，用于在 HTTP 与 stdio 之间转换并合并多个 MCP 服务器的工具；另含 ACP host，可让 Qt 编辑器以独立进程方式连接 Claude Code、Codex 等编码代理。需要 C++20 编译器、CMake 3.21+ 与 Qt 5.15 或 6.5+（Core/Network/Concurrent），通过 CMake FetchContent 引入，MIT 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 八种 LLM 提供者统一 BaseClient 接口（含 Ollama/llama.cpp 本地模型）
-- MCP 客户端/服务器实现 2025-11-25 spec，含 mcp-bridge 传输聚合 CLI
-- 一次会话跨提供者翻译移植（messages/contents 等差异内部处理）
-- ACP host 可驱动 Claude Code/Codex 外部 agent
+- 统一客户端类覆盖 Anthropic、OpenAI、Google AI、Ollama、Mistral、llama.cpp，含流式、工具调用、图像输入与推理块回放
+- MCP 客户端与服务器双端实现，支持 stdio 与 Streamable HTTP，可导入 Claude Desktop mcpServers 配置
+- 独立命令行工具 MCP Bridge：合并多服务器工具为一个端点，HTTP 与 stdio 互转
+- ACP host：以独立进程托管 Claude Code/Codex 编码代理，处理权限与未保存编辑
 
 ## 适用场景
 
-- Qt 桌面应用接入多家云端或本地 LLM 并做工具调用
-- 在应用内同时作为 MCP 客户端消费工具、作为 MCP 服务器暴露工具
-- 用 mcp-bridge 把多个上游 MCP 服务器聚合到一个端点后
+- 在 Qt Widgets/Qt Quick 应用里加聊天面板或工具调用
+- 让 Qt 应用接入现有 MCP 服务器或把自己的工具发布为 MCP 服务器
+- 给自研编辑器接 Claude Code/Codex 等编码代理
+- 用本地 Ollama 模型免 API key 跑示例
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6: Qt/C++ library for cloud and local LLM providers, MCP clients and servers, and ACP agents.
-> L13: - **LLM REST API** — cloud and local: Claude, OpenAI Chat Completions, OpenAI Responses, Google AI, Mistral, DeepSe
+> L10: LLMQore is a Qt/C++ library for cloud and local language models, MCP clients
+> L23: - **Tool calling** — Let a model call your C++ functions to
+> L44: ## Supported providers
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `24185331eb44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dc506af73d2c` · [字段定义](../../DATASET.md)*

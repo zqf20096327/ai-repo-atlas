@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/847850277/shrimp-memory) · 个人维护 · 中文 README
 
-**给 AI 编程 Agent 提供本地化时态记忆树的 MCP 服务器**
+**本地优先的 Rust MCP 记忆服务，沉淀 AI 编程会话为知识树**
 
-Local-first 的 Rust MCP 记忆服务：通过 Stop Hook 无感采集 Codex/Antigravity 等 Agent 的工程交互，后台用 LLM 做摘要、打标与归纳，沉淀为「话题 → 知识系列（版本演进/并列/冲突）→ 原始证据链」三层结构；召回采用 SQL 历史关键词 + BM25 + 版本/可信度加权。Agent 经 MCP 读写，人类经内置 Web 控制台审阅校准。存储支持零依赖 SQLite 或自建 MySQL，MIT 开源。
+一个 Local-first / Self-hosted 的 Rust 工程时态记忆服务，通过 Codex/Antigravity 的 Stop Hook 自动采集 AI 编程会话，经 LLM 后台提炼为「话题 → 知识卡片 → 原始 Run 证据」三层结构，卡片带 revision_no 乐观锁与历史快照原地演进。数据存储于本地单文件 SQLite 或自建 MySQL，新模型接入 /mcp 即可继承历史上下文。内置 Web 控制台与 JSON API，无 ADMIN_TOKEN 时写接口不设防；SQLite 依赖 Rust 工具链编译，MySQL 部署需 Docker Compose v2.23.1+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Local-first 的 Rust MCP 记忆服务：通过 Stop Hook 无感采集 Codex/Anti
 
 ## 能力要点
 
-- Stop Hook 自动采集工程会话并后台异步提纯为版本化知识树
-- MCP 工具面支持记忆召回、话题下钻与跨项目全历史检索
-- 单个 Rust 二进制内置零前端构建依赖的 Web 演进树控制台
-- SQLite 静态编入二进制零依赖启动，MySQL 支持多端共享
+- Topic → Memory → Run 三层结构，每条结论可回溯到原始对话证据
+- Stop Hook 无感采集 Codex/Antigravity 会话，后台静默提炼与话题归类
+- 零依赖 SQLite 单机模式与 Docker Compose + MySQL 多端同步两种部署
+- 召回采用 BM25 与本地词向量融合排序，不额外调用 LLM
 
 ## 适用场景
 
-- 让 Codex/Antigravity 新会话继承历史工程上下文
-- 多台开发机共享同一份云端工程记忆库
-- 回溯某次架构决策的原始对话与代码现场
+- 把每日 AI 结对编程中的架构权衡与踩坑结论沉淀为可检索资产
+- 换用不同模型或新开会话时让 Agent 继承既往工程上下文
+- 多台开发机通过 SSH 隧道共享同一云端记忆库
+- 在 Web 控制台浏览话题、校准记忆状态并合并话题
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Local-first 的 Rust MCP 记忆服务：通过 Stop Hook 无感采集 Codex/Anti
 ## 证据(README 行号)
 
 > L25: **Shrimp Memory** 是一个 **Local-first / Self-hosted** 的 Rust 工程时态记忆服务：
-> L174: 服务实现标准 Streamable HTTP MCP，支持 `initialize` / `ping` / `resources/list` / `resources/read`（`memory://protocol`）/ `t
+> L200: 服务实现标准 Streamable HTTP MCP，支持 `initialize` / `ping` / `resources/list` / `resources/read`（`memory://protocol`）/ `t
+> L223: ### 3. 接入 Antigravity / Codex
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bd22baeeab5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `08737355f4a4` · [字段定义](../../DATASET.md)*

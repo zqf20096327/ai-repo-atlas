@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/langsmith-agent-lifecycle-workshop) · 组织维护
 
-**面向工程师的 LangSmith 平台 AI 生命周期教学工作坊**
+**教开发者用 LangChain/LangGraph/LangSmith 走完 agent 工程全流程的教程**
 
-由 LangChain 团队提供的企业工作坊系列，以虚构电商 TechHub 的客服 Agent 为案例，讲授 LangChain、LangGraph 与 LangSmith 的完整工程生命周期。内容覆盖多智能体架构（Supervisor 协调）、人在环路验证、离线评估驱动的开发、部署与在线评估、CI/CD 回归评估门禁。含 6 个模块的两条学习路径与合成数据集（SQLite 库与 RAG 文档），以 Jupyter notebook 形式交付，需 Python 3.10+ 与 LangSmith/API key。
+面向企业开发者的系列 workshop，以虚构电商 TechHub 的客服 agent 为案例，覆盖 7 个模块：从多 agent（Supervisor + Database/Documents 专用 agent）与 HITL 构建，到离线评测驱动的改进，再到部署 LangSmith 后的在线评测、监控与治理。内置合成数据集（50 客户、250 订单、SQLite 库、30 篇 RAG 文档），模型接入支持直连 API key 或 LangSmith LLM Gateway 两条路径，并将评测接入 GitHub Actions 作为合并阻断回归门。需 Python 3.10+、uv 与相应 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 6 个模块两条路径：supervisor 多智能体与 deep agent 各一套开发—评估—部署流程
-- PR 触发的自动评估回归门禁接入 GitHub Actions
-- 模型接入支持直连 provider key 或 LangSmith LLM Gateway 两种路径
-- 自带 TechHub 合成数据集：50 客户、25 产品、250 订单、30 篇 RAG 文档
+- 7 模块双学习路径：supervisor 多 agent 与 deep agent 各一条
+- 评测接入 GitHub Actions 作为合并阻断回归测试（evals/run_ci_eval.py）
+- 模型接入双路径：直连 key 或 LangSmith LLM Gateway（含花费上限与策略）
+- 默认使用本地 HuggingFace embeddings，无需 API key
 
 ## 适用场景
 
-- 系统学习 LangChain/LangGraph/LangSmith 的 Agent 工程流程
-- 在企业内部组织 Agent 开发与评估培训
-- 参考其 CI/CD 评估门禁搭建 Agent 回归测试
+- 系统性学习 agent 开发、评测到部署的完整工程流程
+- 在团队 workshop 中演练 HITL、eval-driven development 等实践
+- 为 agent 项目搭建 CI 评测回归门
 
 ## 场景标签
 
-`教程课程` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `模型评测` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Enterprise workshop series teaching the complete AI engineering lifecycle using LangChain, LangGraph, and LangSmith—
-> L90: This workshop consists of three modules that take you from manual tool calling to production deployment:
-> L118: ├── workshop_modules/        # Interactive Jupyter notebooks
+> L92: This workshop consists of three modules that take you from manual tool calling to production deployment:
+> L121: ├── workshop_modules/        # Interactive Jupyter notebooks
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b097add7f64d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b841a43c20e1` · [字段定义](../../DATASET.md)*

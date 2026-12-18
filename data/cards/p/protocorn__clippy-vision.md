@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
 
-**本地屏幕活动记录助手：截图历史可被 MCP 客户端查询**
+**本地屏幕活动记忆助手：记录并供 MCP 客户端提问**
 
-Electron 桌面应用，持续捕获前台窗口、剪贴板与截图，在本地生成摘要并构建可搜索的活动时间线；通过 MCP 协议向 Cursor、Claude Desktop、VS Code 等已连接客户端暴露工具，让用户以自然语言查询过去的屏幕活动。捕获、摘要与存储全部在本地运行，支持暂停捕获、删除记录与隐私浏览检测。提供 Windows/macOS 安装包（macOS 为上一版本），Linux 为 X11 实验性 AppImage；需系统 Python 3.11+ 且不捆绑。AGPL-3.0 许可。
+基于 Electron 的桌面应用，捕获前台窗口、剪贴板、输入指标与截图，在本地完成摘要与存储，形成可搜索的活动历史与时间线；用户通过 MCP 客户端（Cursor、Claude Desktop、VS Code、LM Studio 等）向其提问过往活动。捕获、摘要、存储均在本地运行，无云端处理；提供捕获暂停、活动删除与尽力脱敏。Windows 提供安装包，macOS 为 1.3.1 旧版，Linux 为实验性且仅 X11；需系统 Python 3.11+（未随安装包捆绑）。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Electron 桌面应用，持续捕获前台窗口、剪贴板与截图，在本�
 
 ## 能力要点
 
-- 本地捕获前台窗口、剪贴板与截图并生成摘要与长期记忆
-- 通过 MCP 工具向已连接客户端暴露活动历史查询能力
-- 时间线可查看、暂停捕获与删除已存活动
-- 默认开启隐私浏览检测（Chrome/Edge/Brave/Firefox 等，覆盖范围有限）
+- 捕获、摘要与存储全部本地运行，无可云端处理
+- 通过 MCP 协议接入 Cursor、Claude Desktop、VS Code 等客户端
+- 可搜索的活动历史与时间线，支持暂停捕获与删除记录
+- 隐私浏览器检测与密码字段脱敏（尽力而为）
 
 ## 适用场景
 
-- 回忆之前在电脑上做过什么、看过哪些页面
-- 在 Cursor/Claude Desktop 中以自然语言查询本地活动历史
-- 不将屏幕数据上传云端的前提下获得可搜索的屏幕记忆
+- 回忆之前在电脑上看过、做过的工作内容
+- 查找昨天浏览过的页面或终端里出现过的报错
+- 需要屏幕活动记录但不想数据上传云端
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Clippy Vision watches your work on this computer, stores a searchable activity history locally, and lets you ask abo
-> L84: - Searchable activity history across apps
 > L93: - Capture, summarization, and storage run locally on this computer.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6f340fb2b514` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6743fda5eac5` · [字段定义](../../DATASET.md)*

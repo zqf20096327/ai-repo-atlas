@@ -2,9 +2,9 @@
 
 ⭐ 47 · HTML · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/ryuhq/ryu) · [官网](https://ryuhq.com) · 组织维护
 
-**给开发者的 agent 部署运行平台：托管、监控与权限控制**
+**给开发者的 AI agent 部署运行平台：托管、网关与监控**
 
-一个 AI agent 基础设施平台，解决 agent 上线后的托管、权限、密钥、集成、监控与成本管理问题。用户自带已有的 agent 或 harness（如 Claude Code、Codex），接入所需模型与工具；通过 Gateway 控制路由、预算、审批与审计，通过插件、SDK、MCP servers 扩展能力。支持本地机器、自有服务器自托管（Core+Gateway），或使用 Ryu Cloud 托管部署；提供 Desktop、Web、CLI、mobile 等多种接入方式。
+托管式 AI 部署平台：用户带上已有 agent 或 harness，平台负责云端部署运行，提供集成层连接应用、工具、模型与工作流，通过 Gateway 做路由、预算、审批与审计，并以插件与 SDK 支持扩展。部署方式包括托管云（等候名单）、桌面应用下载与自托管 Core+Gateway，自托管无需平台账号。许可分层：SDK Apache-2.0，Core/Gateway AGPL-3.0，Desktop/Island 等为源码可用许可，团队功能付费；产品处于 pre-1.0，接口可能变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自带 agent 与模型（bring your own agent），支持 Claude Code、Codex、OpenClaw 等 harness
+- 自托管 Core 与 Gateway，无需 Ryu 账号或控制面服务
 - Gateway 提供路由、预算、审批与审计控制
-- 接入工具、MCP servers、skills 与插件生态
-- 自托管无需 Ryu 账号或控制面服务
+- 支持接入工具、MCP servers、skills、plugins 与自有模型
+- 提供 Desktop、Web、CLI、移动端等多入口访问
 
 ## 适用场景
 
-- 把已开发好的 agent 部署到生产环境而无需自建托管设施
-- 对 agent 的工具访问权限、预算与审批做集中管控
-- 在不锁定单一模型服务商的前提下运行多个 agent harness
+- 不自建托管设施，把已有 agent 部署到云端运行
+- 对 agent 的访问范围、预算与审批做集中管控
+- 通过插件与 SDK 在现成基础设施上扩展自有应用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L23: models it needs, and Ryu keeps it running. An integration layer connects your apps, tools, models,
+> L9:  A managed AI deployment platform: we deploy and run your AI agents in the cloud, so you don't have to maintain anyt
 > L29: - **Stay in control**: routing, budgets, approvals, and audit through the Gateway.
-> L36: download the desktop app. To self-host instead, install Core and
+> L78: SDK is Apache-2.0. Core and Gateway are AGPL-3.0. Desktop, Island, and shared UI packages are
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0200ed37709e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6536152c4f7e` · [字段定义](../../DATASET.md)*

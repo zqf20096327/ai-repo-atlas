@@ -2,15 +2,15 @@
 
 ⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/tokenizers.js) · [官网](https://www.npmjs.com/package/@huggingface/tokenizers) · 组织维护
 
-**纯 JS/TS 实现的分词器库，浏览器/Node 直接运行主流 tokenizer**
+**浏览器/Node.js 端运行的 Hugging Face tokenizer 纯 JS 实现**
 
-Hugging Face 官方维护的轻量分词器库，用纯 JavaScript/TypeScript 重新实现常用分词器（BPE、WordPiece、Unigram 等）及各类 normalizer、pre-tokenizer、post-processor 与 decoder，可在浏览器或 Node.js 中客户端侧运行，无需服务端或重依赖，兼容 Hub 上数千个模型的 tokenizer.json 配置。内置将 Rust tokenizers 的 Oniguruma 正则模式结构性转换为 JS RegExp u 模式的翻译层，并明确列出无法完全复现的构造与抛出 SyntaxError 的场景。
+面向 Web 开发者的客户端分词库：在浏览器或 Node.js 中直接运行主流 tokenizer，读取 Hugging Face Hub 模型的 tokenizer.json 与 tokenizer_config.json 文件，无需服务器与重型依赖（约 8.3kB gzip、零依赖）。支持 BPE/WordPiece/Unigram/Legacy 四类模型及归一化、预分词、后处理、解码等完整组件链；将 Rust tokenizers 的 Oniguruma 正则语法结构化翻译为 JavaScript u 模式，并列明无法完全复现的构造与 Unicode 版本差异限制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Hugging Face 官方维护的轻量分词器库，用纯 JavaScript/TypeScript �
 
 ## 能力要点
 
-- 零依赖、约 8.3kB gzip，浏览器与 Node.js 均可运行
-- 支持 BPE/WordPiece/Unigram/Legacy 模型及完整组件集
-- Oniguruma 正则到 JS u 模式的结构化翻译，兼容 Rust tokenizers 配置
-- 直接加载 Hugging Face Hub 的 tokenizer.json/tokenizer_config.json
+- 浏览器与 Node.js 均可运行，零依赖、约 8.3kB gzip
+- 支持 BPE、WordPiece、Unigram、Legacy 四类分词模型及完整 normalizer/pre-tokenizer/post-processor/decoder 组件
+- 将 Oniguruma 正则结构化翻译为 JavaScript u 模式以匹配 Rust tokenizers 行为
+- 与 Hugging Face Hub 上数千模型的 tokenizer 配置兼容
 
 ## 适用场景
 
-- 在浏览器中离线完成模型分词，无需服务端
-- Node.js 应用中复用与 Hub 模型一致的分词结果
-- 为 Transformers.js 类前端推理管线提供分词层
+- 在前端客户端对文本做 tokenizer 编码，无需后端服务
+- 为浏览器端运行的 LLM 应用准备 tokenization 环节
+- 在 Node.js 中复现与 Hugging Face 模型一致的分词结果
 
 ## 场景标签
 
- · 领域:LLM 基础设施/NLP 工具库
+ · 领域:LLM 基础设施/分词工具
 
 ## 证据(README 行号)
 
 > L7: Run today's most used tokenizers directly in your browser or Node.js application. No heavy dependencies, no server r
-> L40: This library expects two files from Hugging Face models:
-> L47: Tokenizer configs are authored for the Rust `tokenizers` crate, which compiles patterns with Oniguruma — a regex en
+> L61: Tokenizers.js supports Hugging Face tokenizer components:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b168547aa8ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9f1b91303644` · [字段定义](../../DATASET.md)*

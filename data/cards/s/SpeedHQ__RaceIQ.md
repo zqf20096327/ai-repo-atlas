@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/SpeedHQ/RaceIQ) · [官网](https://getraceiq.com) · 个人维护
 
-**模拟赛车遥测与圈速分析桌面应用，附AI驾驶教练**
+**开源模拟赛车遥测与圈速分析应用，含 AI 教练**
 
-运行于 Windows 的模拟赛车伴生应用：从赛车游戏捕获 UDP/共享内存遥测数据，提供实时仪表盘、逐圈记录到本地 SQLite 数据库、圈速对比与弯角分析、3D 可视化、车辆调校目录与直播推流组件。可选 AI 教练功能分析驾驶技术与调校，需自行填入 API key，数据直连供应商 API；亦支持本地 AI 运行。全部数据留在本机，无需云端账户。
+免费的模拟赛车遥测桌面应用：捕获 iRacing、ACC、LMU 等游戏的 UDP/共享内存遥测数据，提供实时仪表盘、逐圈本地记录（SQLite）、圈速对比、3D 回放、调校目录与直播推流组件，全部本地运行。AI 教练为可选项，需自备 API key（多提供商支持，直连无中转），也可按本地 AI 指南在本机运行。Windows 安装包分发，标注为 Alpha 软件；低优先级游戏功能迭代较慢但持续支持。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时遥测仪表盘：速度、输入、轮胎、悬挂、G力、ERS/DRS 与 3D 车辆可视化
-- 圈速记录、对比与弯角检测分析，数据存于本地 SQLite
-- 可选 AI 教练：驾驶技巧与调校反馈，支持多供应商 API key 或本地 AI
-- 支持 MoTeC 日志导入与 OBS/Streamlabs 直播组件
+- 捕获多款赛车游戏遥测，实时仪表盘与 3D 可视化
+- 本地 SQLite 存储全部圈速/会话数据，无云端账号
+- 可选 AI 教练：多 API 提供商直连或本地 AI
+- 16 种语言界面，含简体中文
 
 ## 适用场景
 
-- 对比两圈遥测找出过弯损失的时间
-- 浏览社区调校数据选择车辆设置
-- 为直播叠加实时驾驶数据组件
-- 用 AI 教练获得长期驾驶改进建议
+- 逐圈对比找出弯道损失的时间点
+- 浏览社区调校目录并比较 fast tunes
+- 给 OBS/Streamlabs 直播加遥测组件
+- 离线管理自己的驾驶趋势与改进记录
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L22: It captures telemetry from your racing games, provides a live dashboard, records every lap to a local database, and
-> L32: - **AI coaching and chats** — get feedback on driving technique, setups, tires, and long-term improvement, with sav
-> L113: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
+> L20: It captures telemetry from your racing games, provides a live dashboard, records every lap to a local database, and
+> L111: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8bd3e5a7e687` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4a32aea92cec` · [字段定义](../../DATASET.md)*

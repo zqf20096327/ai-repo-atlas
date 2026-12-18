@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/brunoamaral/gregory-ai) · [官网](https://gregory-ai.com/) · 个人维护
 
-**用机器学习追踪临床研究并筛选相关论文的系统**
+**面向科研人员的论文追踪与 ML 相关性筛选系统**
 
-基于 Django 的临床研究追踪系统：通过 RSS 或手工配置来源（含 PubMed 与临床试验），抓取文献后用机器学习模型（pubmed_bert/lgbm_tfidf/lstm）预测相关性，经 Postmark 发送管理员摘要、每周摘要与临床试验通知；提供公共/私有 API、静态站点输出、Metabase 仪表盘容器、按主题与分类组织文献、ORCID 作者识别。模型可用管理命令基于人工标注数据重训练。以 Docker Compose 部署为主，当前使用案例为多发性硬化、阿尔茨海默与帕金森领域。
+GregoryAI 是一个基于 Django 的系统，用机器学习与自然语言处理追踪临床研究并识别与患者福祉相关的论文。通过 RSS 或手动方式添加来源（如 PubMed 及任意公开网站），经 pipeline 产出文章摘要（takeaways）与 AI 相关性评分，结果可通过静态站点、REST API 或多种 RSS feed 查看；内置订阅管理、Postmark 事务邮件（48 小时管理员摘要、每周摘要、临床试验通知）、Metabase 看板，并支持用 train_models 命令以 pubmed_bert/lgbm_tfidf/lstm 等算法重训练模型。构建 ML 模型需 2GB swap，小内存服务器需跳过部分步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 机器学习预测论文相关性，支持 pubmed_bert/lgbm_tfidf/lstm 三种算法训练
-- RSS/任意网站抓取 + 临床试验监测 + 邮件订阅管理（Postmark）
-- Django Rest Framework 提供公共与私有 API，另含 Metabase 仪表盘容器
-- 按 Subject/Category 组织文献并生成多种 RSS 输出
+- ML 识别相关研究并生成文章 takeaways 与相关性评分
+- RSS/API/静态站点多路输出，含 6 种 RSS feed
+- 订阅管理与 Postmark 邮件（管理员摘要/周报/临床试验通知）
+- train_models 命令支持 pubmed_bert、lgbm_tfidf、lstm 算法与伪标签自训练
 
 ## 适用场景
 
-- 研究团队持续追踪某疾病领域的最新文献与临床试验
-- 管理员通过邮件摘要人工标注并迭代训练相关性模型
-- 通过 API 或 RSS 将筛选后的文献整合到其他系统
+- 持续追踪 PubMed 等来源中特定疾病领域的临床研究
+- 用训练好的模型自动筛出相关论文并推送订阅邮件
+- 搭建面向团队的文献监测 API 与看板
+- 为多发性硬化等研究主题自动生成文献 RSS feed
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L7: Gregory is an AI system that uses Machine Learning and Natural Language Processing to track
 > L20: 1. Machine Learning to identify relevant research
-> L303: |`--algo ALGORITHMS`|Comma-separated list of algorithms to train (pubmed_bert,lgbm_tfidf,lstm)|
+> L189: `--skip` leaves steps out, by command name: repeat it or separate names with commas. `get_takeaways` and `predict_
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `773fd7719fd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6fb31c46dd87` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cloud-ru-tech/mcp-server-mattermost) · [官网](https://mcp-server-mattermost.readthedocs.io) · 组织维护
 
-**让 AI 助手读写 Mattermost 频道/消息/文件的 MCP 服务器**
+**让 Claude/Cursor 等 AI 助手读写 Mattermost 的 MCP 服务器**
 
-面向 Claude Desktop、Cursor 等 MCP 客户端的 Mattermost 连接服务器，基于 Python（FastMCP）实现，提供 39 个工具覆盖频道、消息、表情回应、线程、用户、团队、文件与书签（书签需 Mattermost Entry+ 版本 v10.1+）。支持 stdio 与 HTTP 两种传输模式，认证方式含 static_token、client_token 与 Mattermost OAuth 代理。通过 PyPI、Docker（legard/mcp-server-mattermost）或源码安装，需配置 Mattermost URL 与 token。HTTP 模式下 static_token 会启动未鉴权端点并记录警告，Host/Origin 保护默认关闭。
+基于 Python（3.10+）的 MCP 服务器，向 AI 助手暴露 39 个工具，覆盖 Mattermost 工作区的频道管理、消息收发与搜索、表情回应与线程、用户与团队查询、文件上传下载，以及需要付费版本的频道书签功能。支持 stdio 与 HTTP 两种传输模式，提供 static_token、client_token、oauth_proxy 三种认证方式，含默认团队 ID、超时重试、SSL 验证等配置项。通过 Docker 镜像或 PyPI 分发，文档站点提供 llms.txt 索引。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 39 个工具覆盖频道/消息/回应/线程/用户/团队/文件/书签
-- stdio 与 HTTP 双传输模式，支持 Docker 部署
-- 三种认证模式：static_token、client_token、Mattermost OAuth 代理
-- 书签工具需 Mattermost Entry+ 版本（v10.1+）
+- 39 个工具覆盖频道、消息、回应、线程、用户、团队、文件
+- stdio 与 HTTP 传输，三种认证模式（static_token/client_token/oauth_proxy）
+- Mattermost OAuth 代理模式支持 Keycloak SSO 登录流程
+- 提供 PyPI 包与 Docker 镜像，文档含 llms.txt
 
 ## 适用场景
 
-- 让 Claude/Cursor 直接查询和总结 Mattermost 频道动态
-- 通过对话让 AI 助手向频道发送消息、上传文件
-- 团队协作场景中用 AI 检索历史消息与线程
+- 让 AI 助手总结频道里的未读消息和线程讨论
+- 通过对话在 Mattermost 频道发送、搜索、编辑消息
+- 让 AI 助手上传报告文件并分享链接到指定频道
 
 ## 场景标签
 
- · 领域:AI 工具集成/团队协作
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L5: Let AI assistants read, search, and post in your Mattermost workspace
 > L9: MCP Server
-> L132: > **Full setup guide** — Claude Desktop, Cursor, Claude Code, Opencode, Docker, pip
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `abcc9b04332d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `28ed8384f1f9` · [字段定义](../../DATASET.md)*

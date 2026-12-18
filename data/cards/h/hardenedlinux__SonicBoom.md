@@ -1,10 +1,10 @@
 # hardenedlinux/SonicBoom
 
-⭐ 51 · C++ · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护 · 中文 README
+⭐ 51 · C++ · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
 
-**无 Python 的本地 LLM 推理运行时：给开发者提供可复现推理与 OpenAI 兼容服务**
+**本地 LLM 推理运行时：无 Python 依赖的 C++/CUDA 编译器栈**
 
-以 C++/CUDA 从零编写、通过稳定 C ABI 暴露、以 GNU Guile 为一等语言的张量运行时与推理引擎，读取 GGUF 模型文件生成文本，支持投机解码、专家模型权重从主存流式加载、LoRA 微调导出，并经 GNU Artanis 提供 OpenAI 兼容 HTTP 服务。README 给出在 RTX 3050 上与 llama.cpp 的代码编辑与通用推理对比数据，宣称投机解码开关产生逐位一致的输出。构建要求 Linux x86-64、CUDA、CMake 等工具链，从源码编译。
+以 C++/CUDA 从零实现的推理编译器，通过稳定 C ABI 暴露，GNU Guile 为一等语言，推理路径不含 Python/pip。支持 GGUF 模型加载、推测解码、KV 缓存与前缀复用、LoRA 微调到量化评估的完整流水线，并提供 OpenAI 兼容的 HTTP 服务器（基于 GNU Artanis）。Linux x86-64 发布预编译包，需 NVIDIA GPU 与 CUDA 13.0 运行时；不支持批处理执行。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- C++/CUDA 实现、稳定 C ABI、Guile 一等语言绑定与 C API（boom_llm_*）
-- 支持 GGUF 模型、投机解码（默认开启）与种子采样可复现输出
-- 专家模型权重经固定主存 DMA 流式加载，可在 8 GB 显卡上运行 35B 参数路由专家模型
-- 内置 GNU Artanis 实现的 OpenAI 兼容 HTTP 服务器，支持流式输出与前缀复用
+- C++/CUDA 实现，一个 .so 文件，推理无 Python 解释器与 pip
+- 推测解码输出与普通解码逐位一致，支持种子采样复现
+- 完整训练流水线：ChatML 数据准备、LoRA 微调、合并、词表剪枝、GGUF 量化
+- GNU Artanis 实现的 OpenAI 兼容服务器，自动共享会话前缀
 
 ## 适用场景
 
-- 在本地 NVIDIA 显卡上加载 GGUF 模型做文本生成与代码编辑
-- 向 OpenAI 客户端或写作工具提供本地 /v1 接口服务
-- 需要投机解码开关输出逐位一致的可复现推理实验
-- 在同一张小显存卡上运行路由专家大模型
+- 在消费级 NVIDIA 显卡上本地运行 GGUF 格式的 LLM
+- 通过 OpenAI 兼容 API 为写作/编码工具提供本地后端
+- 从语料出发完成微调、量化到部署对话的完整流程
+- 需要确定性可复现输出的推理场景
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `微调` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L14: SonicBoom is written from the ground up in C++ and CUDA, exposed through a
-> L18:  SonicBoom: fast, exact and lean. The stack runs from Guile, C or an OpenAI-compatible server through one libsonicb
-> L178: The server is a GNU Artanis app; its dependencies are listed in
+> L6: **An optimized AI compiler. No Python. One `.so`.**
+> L17: SonicBoom is written from the ground up in C++ and CUDA, exposed through a
+> L21:  SonicBoom: fast, exact and lean. The stack runs from Guile, C or an OpenAI-compatible server through one libsonicb
+> L190: The server is a GNU Artanis app; its dependencies are listed in
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `546e24785a74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `14e18e665de1` · [字段定义](../../DATASET.md)*

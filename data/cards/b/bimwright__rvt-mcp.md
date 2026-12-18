@@ -2,9 +2,9 @@
 
 ⭐ 212 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bimwright/rvt-mcp) · [官网](https://bimwright.dev/rvt-mcp) · 组织维护 · 中文 README
 
-**面向 AI 客户端的 Revit 本地 MCP 网关，查询与编辑 BIM 模型**
+**连接 AI 客户端与本地 Revit 的 MCP 网关（263 工具）**
 
-本地运行的 .NET MCP stdio 网关加 Revit 进程内插件，把支持 MCP 的 AI 客户端接入本机 Autodesk Revit 2022-2027 会话。提供 263 个类型化工具（24 个工具集，默认注册 66 个），覆盖 BIM 元素查询、几何建模与编辑、视图/图纸/注释、明细表与工程量、MEP 与结构构件、多格式导出，以及 Roslyn C# 脚本执行。带只读模式、PID/文档确认、警告回滚等安全控制，通信经令牌认证的本地回环，不经云端中转。
+本地运行的 Model Context Protocol 网关，通过 .NET stdio 服务与按年份编译的 Revit 插件，将支持 MCP 的 AI 客户端接入本机 Autodesk Revit 2022-2027 会话。提供 263 个类型化工具（24 个工具集），覆盖 BIM 元素查询与建模、视图/图纸/明细表管理、MEP 与结构构件、几何检测、多格式导出及 Roslyn C# 脚本执行；含 --read-only 模式、PID/文档确认、警告回滚等安全控制。仅支持 Windows 完整版 Revit，不支持 Revit Viewer。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 263 个类型化工具覆盖 24 个工具集，含查询/建模/导出/C# 脚本
-- 本地回环传输（TCP/命名管道）带会话令牌认证，无云端中转
-- --read-only 提供 106 个只读工具，写入前需 PID 与文档确认，警告默认回滚
-- 支持 2022-2027 六个 Revit 版本，安装包内置预编译插件
+- 263 个 MCP 工具跨 24 个工具集，默认注册 66 个
+- 本地回环传输（TCP/Named Pipe）加 token 认证，无云端中继
+- 安全控制：--read-only（106 个只读工具）、PID 确认、警告回滚、原子批处理
+- 支持 Revit 2022-2027 共 6 个年份的预编译插件
 
 ## 适用场景
 
-- 让 Claude 等 AI 客户端直接查询和编辑本地 Revit 模型
-- 用自然语言批量标记构件、生成报告并导出图纸/明细表
-- 通过 AI 执行碰撞检测、模型审计等 BIM 工作流
-- 在 Revit 内运行 C# 脚本完成自定义自动化操作
+- 让 AI agent 查询与批量修改 BIM 元素、生成标记与报告
+- 自动化视图、图纸布局与明细表导出（PDF/IFC/CSV 等）
+- 通过 C# 脚本工具执行 Revit 内的自定义操作
+- 模型审计：警告检查、族审计、碰撞检测与工程量统计
 
 ## 场景标签
 
- · 领域:AEC/BIM 工具
+ · 领域:建筑工程/BIM 工具
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `68b1e1d4c69a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a38c081c6313` · [字段定义](../../DATASET.md)*

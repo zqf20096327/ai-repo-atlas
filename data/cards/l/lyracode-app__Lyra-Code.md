@@ -2,9 +2,9 @@
 
 ⭐ 66 · Kotlin · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 组织维护 · 中文 README
 
-**Android 上的 AI 全栈开发环境：Agent 在设备端写码、构建、调试**
+**把 Android 设备变成 AI 编程开发环境的终端应用**
 
-将 Android 设备转为 AI 辅助全栈开发环境的应用。核心机制是 Agent 在两条本地执行路径中工作：应用自管的 PRoot Linux 环境（内置 PRoot 引擎，可下载 Debian 种子或导入 Ubuntu/Alpine rootfs）或既有 Termux 环境（经 RunCommandService 执行命令并返回退出码/输出）。Agent 通过 OpenAI 兼容、Anthropic 或 Gemini API 读取/编辑文件、执行命令、检查 diff、联网搜索并使用 Skills。支持 MCP 客户端/服务端、Web 访问、设备交互（需无障碍权限与视觉模型）。非 VM、非 root、非安全边界。
+Lyra Code 是一款 Android 应用，通过两条执行路径在设备本地运行 AI Agent：应用内管理的 PRoot Linux 环境（可下载 Debian 种子或导入 Ubuntu/Alpine 等 rootfs），或调用已有 Termux 安装的 RunCommandService。Agent 可读写文件、执行命令、安装工具链、构建测试、启动服务与调试，支持 OpenAI 兼容/Anthropic/Gemini API、MCP 客户端/服务器、Web 远程访问、设备交互（无障碍+Shizuku）。构建需 JDK 17 与 Android SDK，从源码编译 APK。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Agent 在 PRoot Linux 或 Termux 环境内编辑、构建、测试、调试代码
-- 接入 OpenAI 兼容/Anthropic/Gemini API 驱动编码循环
-- MCP 客户端/服务端、可导入 Skills、Web 桌面端同步访问
-- PRoot Linux GUI 图形转发到 Android 页面
+- App 内 PRoot Linux 与外部 Termux 双执行路径，可共存
+- Agent 编码循环：文件搜索/编辑/审查、命令执行、diff 检查、TODO 计划、网页搜索与 Skills
+- 内置 HTTP/HTTPS 服务器用于前端/后端预览并输出请求与 JS 错误日志
+- 设备交互：浮窗对话结合 Shizuku Shell、无障碍控制与图像识别（需视觉模型）
 
 ## 适用场景
 
-- 在手机上用自然语言驱动 Agent 完成前后端项目的编码与调试
-- 在 PRoot Linux 中搭建 Debian/Ubuntu/Alpine 工具链并跑开发服务
-- 复用既有 Termux 包和脚本，让 Agent 调用现有工作区
-- 通过桌面浏览器远程操作手机上的开发会话
+- 在手机上让 AI Agent 编写、构建和调试项目
+- 复用已有 Termux 包、脚本和工作区继续开发
+- 通过浏览器在桌面端同步操作手机上的会话与文件
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: Lyra Code turns an Android device into an AI-assisted full-stack development environment. Its core is not just chat
-> L29: - **Agent-driven coding loop:** use OpenAI-compatible, Anthropic, or Gemini APIs to search, read, edit, and review 
+> L17: Lyra Code turns an Android device into an AI-assisted full-stack development environment. The Agent works inside an
+> L29: - **Agent coding loop:** OpenAI-compatible, Anthropic or Gemini APIs; search, read, edit and review files, run comm
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `75b2a35347b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b1191d95ffea` · [字段定义](../../DATASET.md)*

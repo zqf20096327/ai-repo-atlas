@@ -2,9 +2,9 @@
 
 ⭐ 54 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dropshelf/dropshelf) · [官网](https://dropshelf.ai) · 组织维护
 
-**自托管的 agent 产物发布平台：集中存放、分享与迭代 agent 产出**
+**自托管的 agent 产物发布与共享平台：托管 AI 生成页面**
 
-一个自托管平台，用于存放 AI agent 生成的仪表盘、报告与原型：agent 通过 MCP、CLI、REST API 或仪表盘发布内容（drop），每次发布形成版本，同事登录后可在页面精确位置钉住评论，agent 读取后发布修复版本。支持 Postgres/Snowflake 查询与 MCP server 连接器，凭据留在服务器端；权限由 OIDC 登录与成员管理控制。部署依赖 Docker 与 make，可在 Kubernetes 或单机运行。
+一个自托管的货架式平台，用于存放 agent 生成的 dashboard、报告和原型等产物（drops）。发布途径包括 CLI、MCP、REST API、终端拖拽和 CI；每次发布生成版本，支持页面定点评论与修改请求、成员级共享权限、实时数据同步与文件上传，并可经管理员配置的连接器查询 Postgres、Snowflake 或调用 MCP 服务器工具。运行需 Docker 与 make，依赖 OIDC 登录、S3/GCS/Azure 存储桶与 Postgres，支持 Kubernetes 或单机部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 CLI、MCP、REST API 或仪表盘发布，每次发布为一个版本
-- 页面精确位置的评论与变更请求，可由 agent 读取并修复
-- drop 可查询 Postgres/Snowflake 或调用 MCP server 工具，凭据留在服务器
-- 完整 CLI：push/publish/pull，提供 macOS/Linux/Windows 签名版本
+- 支持 CLI、MCP、REST API、CI 与仪表盘拖拽等多种发布途径
+- 每次发布即版本，支持定点评论与修改请求闭环
+- 管理员配置连接器，drops 可查询 Postgres/Snowflake 或调用 MCP 工具，凭据留在服务器
+- 提供 macOS/Linux/Windows 签名 CLI 发布与单机/Kubernetes 部署方案
 
 ## 适用场景
 
-- 让 agent 把生成的仪表盘发布到公司内部 shelf，供同事查看与反馈
-- 团队通过钉评论的方式给 agent 提迭代意见
-- 自托管环境下管理 agent 产出的版本与访问权限
+- 让 agent 把生成的 dashboard 发布到公司内部供同事查看与评论
+- 在自有基础设施上托管 agent 产物并控制访问权限
+- 同事在页面上标注修改意见，agent 读取后发布修复版本
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L18: your terms: your infrastructure, your login, your data. Any agent and any model can publish to it, so
+> L17: Your agents make dashboards, reports and prototypes all day. dropshelf is where that work lives, on
 > L41:  What dropshelf works with. Publish from AI agents over MCP, from a terminal or CI with the CLI, from scripts over 
-> L97: Paste one line into Claude Code, Codex or any agent with a terminal:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `89c1b38d473b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `551d532b261a` · [字段定义](../../DATASET.md)*

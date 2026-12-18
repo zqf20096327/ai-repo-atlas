@@ -2,9 +2,9 @@
 
 ⭐ 51 · Kotlin · 推送 2026-12-16 · [GitHub](https://github.com/joreilly/OnDeviceAI) · 个人维护
 
-**演示 iOS/Android 端侧 AI 的 Compose Multiplatform 极简示例**
+**iOS/Android 端上 AI 的 Compose Multiplatform 示例**
 
-一个 Compose Multiplatform 示例工程，演示在 iOS 与 Android 上使用端侧 AI：iOS 侧调用 Foundation Model Framework（Swift 实现），Android 侧调用 MLKit Prompt API（Kotlin 实现），二者实现同一个 Kotlin `PromptApi` 接口，由共享 KMP 代码在 iOS 上调起 Swift 实现。工程分 composeApp/androidApp/iosApp 三个模块，模块拆分因 AGP 9 要求。作者自述实现通过顶层变量注入，属于简化写法。给 Kotlin 多平台开发者参考。
+极简的 Compose Multiplatform 示例工程，演示在 iOS 与 Android 上调用端上 AI 生成能力：iOS 使用 Foundation Model Framework，Android 使用 MLKit GenAI Prompt API。通过 Kotlin 的 PromptApi 接口统一两端实现，Swift 实现传入共享 KMP 代码，由 Compose UI 调用。工程拆分为 composeApp 共享库、androidApp 与 iosApp 三个模块，作者说明该拆分为满足 AGP 9 的模块约束，当前用顶层变量注入实现，属简化处理。
 
 ## 筛选速览
 
@@ -20,14 +20,14 @@
 
 ## 能力要点
 
-- 统一 `PromptApi` 接口，iOS 用 Swift、Android 用 Kotlin 双实现
-- iOS 调用 Foundation Model Framework，Android 调用 MLKit Prompt API
-- composeApp/androidApp/iosApp 三模块结构（AGP 9 约束所致）
+- iOS 端使用 Foundation Model Framework，Android 端使用 MLKit Prompt API
+- 单一 PromptApi 接口统一两端实现，Swift 实现传入共享 KMP 代码
+- Compose Multiplatform UI 跨平台调用端上模型
 
 ## 适用场景
 
-- 参考如何在 KMP 共享代码中调用平台端侧 AI API
-- 了解 AGP 9 下 KMP 应用的模块拆分方式
+- 学习如何在 KMP 工程中接入 iOS/Android 端上 AI API
+- 参考跨平台 Prompt API 的抽象与双端实现方式
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 > L3: Extremely minimal Compose Multiplatform sample that demonstrates use of on-device AI
 > L4: on iOS and Android. Specifically it uses Foundation Model Framework on iOS and [MLKit
+> L5: Prompt API](https://developers.google.com/ml-kit/genai/prompt/android/get-started) on Android.
 
 ## 星数曲线
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9b5918d3faec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a430beaecd45` · [字段定义](../../DATASET.md)*

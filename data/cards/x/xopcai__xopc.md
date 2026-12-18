@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 个人维护 · 中文 README
 
-**本地优先的个人 AI 助手：记住上下文并代办任务**
+**本地优先的个人 AI agent：记忆治理+任务交付+浏览器接管**
 
-开源、本地优先的个人 AI 助手，运行在用户自选的计算机上，状态默认存于 ~/.xopc/。内置个人 Agent（Ada）与工作区两种入口：对话中可委派任务并追踪交付与验收标准，工作区中整理文件、分析数据、修改代码、生成报告。支持桌面、Web、终端、移动端及 Telegram、微信、飞书、Slack、Discord 等渠道；可接入技能、MCP、连接器、浏览器控制、图像与语音。模型可接 XOPC Cloud、自有 API key 或本地模型服务。Computer Use 目前为 macOS/Windows x64 桌面预览。
+开源的本地优先个人 AI agent，桌面（Electron）、终端、移动端与 7 类消息渠道可用，核心状态存于 ~/.xopc/。内含 Agent Ada：管理可查证、可修正、删除受保护的用户记忆；支持带验收标准的多步任务委派、中途干预与结果核验；内置浏览器实时观看、审批与一键人工接管。可接入自有 API key 或本地模型，支持 Skills、MCP、50+ Local Apps。文件/语音/图像等能力需相应配置。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地优先：核心状态默认存于用户机器的 ~/.xopc/ 目录
-- 个人 Agent Ada 支持委派任务、追踪交付与验收标准
-- 支持 MCP、技能、连接器、浏览器控制、图像与语音
-- 桌面、Web、终端、移动端与多消息渠道接入
+- 用户记忆可溯源、可编辑、删除后有 tombstone 保护不被悄悄重学
+- 任务委派带明确验收标准，可中途干预并检查实际产出文件
+- 内置浏览器实时观看与一键人工接管（WebRTC/H.264）
+- 本地优先：支持自有 API key 或本地模型（Ollama、LM Studio、vLLM）
 
 ## 适用场景
 
-- 让 AI 助手把重复请求整理为可追踪的任务并交付文件
-- 把项目笔记与任务交给 Agent 分析阻塞点并建议下一步
-- 合并销售文件生成带来源与计算的汇总报告
-- 通过手机或 Telegram/微信等渠道远程继续任务
+- 把整理资料、生成报告等多步工作委派给 agent 并核验结果
+- 让 agent 操作浏览器同时保留随时人工接管的能力
+- 在桌面与手机之间同步继续同一个 agent 会话
+- 通过微信/飞书/钉钉等消息渠道远程指挥本地 agent
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Your AI assistant for work and everyday life.
-> L8:  Open-source. Local-first. Runs on a computer you choose.
-> L59: |**Access across devices**|Desktop, web, terminal, mobile, Telegram, WeChat, Feishu/Lark, Slack, and Discord|
+> L6:  Your open-source, local-first personal AI agent for work and everyday life.
+> L44: **Talk with Ada.** Ada is the personal Agent inside xopc; no separate installation is needed. Share your background
+> L34: - **Local-first across every channel.** Core state stays on your machine under `~/.xopc/` with bring-your-own API k
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `01f17e5ba6df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `259b8ecfb6b2` · [字段定义](../../DATASET.md)*

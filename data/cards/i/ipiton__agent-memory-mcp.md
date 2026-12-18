@@ -2,9 +2,9 @@
 
 ⭐ 47 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ipiton/agent-memory-mcp) · 个人维护
 
-**为编码 agent 提供持久记忆与项目文档搜索的本地 MCP server**
+**给编码 Agent 提供持久记忆与文档语义检索的本地 MCP server**
 
-单个本地 MCP server，基于 SQLite，为编码 agent 提供长期记忆与项目文档检索：将决策、事实与流程记录与 ADR、runbook 等文档联合排序，命中结果附信任元数据（来源、置信度、新鲜度、owner）。内置 steward_run 清理重复/矛盾/过期条目，drift_scan 检测记忆与源文件的漂移，条目须通过 promote_to_canonical 人工确认才成为权威记录。作为 Claude Code 插件安装，或以独立 server 接入 Codex、Cursor、Gemini CLI 等客户端，可选 HTTP 模式供团队共享。
+以 Go 编写的单二进制 MCP server，用 SQLite 为编码 Agent 提供长期记忆：将决策、事实、流程与项目文档（ADR、runbook）合并排序检索，每条命中附带可信度元数据（来源、confidence、freshness、owner）。内置 steward_run 清理重复/矛盾/过期记忆项，drift_scan 检测源文件变更导致的记忆漂移，条目需经 promote_to_canonical 人工确认才生效。默认本地运行，另提供团队共享的 HTTP 模式；接入需指定一个 embedding provider（独立服务器模式下）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 记忆与项目文档联合语义搜索，命中附带信任元数据
-- steward_run 清理重复/矛盾/过期记忆并送审
-- drift_scan 检测源文件变更导致的记忆漂移
-- 单二进制 + SQLite 本地运行，提供团队共享 HTTP 模式
+- 记忆与项目文档联合语义检索，命中附带可信度元数据
+- steward_run 记忆清理与 drift_scan 源文件漂移检测
+- promote_to_canonical 机制要求人工确认，Agent 不能自证笔记
+- 单二进制 + SQLite 本地运行，支持 HTTP 共享模式
 
 ## 适用场景
 
-- 让编码 agent 记住项目决策的原因
-- 根据事故描述检索匹配的 runbook
-- 团队共享一份 agent 记忆实例
+- 让 Claude Code/Codex 等 Agent 记住架构决策的原因
+- 事故时让 Agent 检索匹配的 runbook
+- 团队共享一份记忆实例供多人协作
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: Long-term memory and project-docs search for coding agents, in one local MCP server backed by SQLite.
-> L30: - **Searches memory and docs together.** Decisions, facts and procedures are ranked alongside your docs, ADRs and r
-> L34: - **Stays local.** One binary and SQLite. An HTTP mode is there for a shared team instance.
+> L11: **Claude Code.** Nothing else to set up: no service, no model, one local database per project. Details.
+> L17: **Codex, Cursor, Gemini CLI, OpenCode, VS Code, Windsurf, or Claude Code without the plugin.** A standalone server,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `37aef4e5d8aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2b1e0c7e1488` · [字段定义](../../DATASET.md)*

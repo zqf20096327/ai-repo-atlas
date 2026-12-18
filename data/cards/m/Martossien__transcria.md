@@ -1,10 +1,10 @@
 # Martossien/transcria
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Martossien/transcria) · 个人维护 · 中文 README
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Martossien/transcria) · 个人维护
 
-**自托管会议转录门户：录音转说话人标注转录稿、摘要与会议纪要**
+**自托管会议转录门户：私有 GPU 上出带发言人归属的纪要**
 
-基于 Flask + PostgreSQL 的自托管会议转录门户，在自有 GPU 上将长会议录音转为经 LLM 校正、按说话人归属的转录稿（SRT）、结构化摘要、质量报告与按会议类型的 Word 纪要，宣称无云端依赖。提供人在回路的工作流、GPU 队列调度、多用户角色访问、分布式部署与 GDPR 审计记录。界面与交付物支持法/英，0.4.3 起新增德/西/意（beta）。参考质量依赖需授权的 gated 模型。
+以 Flask + PostgreSQL 构建的自托管会议转录服务，将长会议录音转为纠错后的发言人归属转录（SRT）、结构化摘要、质量报告与按会议类型的 Word 纪要，强调无云、无按分钟计费与数据主权。面向每周持续处理真实会议的团队，内置 human-in-the-loop 向导、GPU 任务队列与调度、基于角色的多用户访问，支持单机与分布式 GPU 部署，并提供 OIDC/LDAP 企业认证与 GDPR 审计。参考质量依赖 gated 模型，README 明确列出限制。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 音频预检模块：SNR/削波/风险标记、场景分析、Demucs 分离与 Silero VAD
-- 人在回路流程：说话人音频片段核验、领域词典确认后再做最终转写
-- GPU 队列与调度器，支持单机与分布式拓扑
-- 会议接入：Jitsi/Visio/Zoom/Google Meet 四平台仅出站连接
+- 转录、说话人分离、LLM 纠错、摘要到 Word 纪要的完整流水线
+- GPU 队列与调度器，支持单机与分布式部署拓扑
+- Jitsi/Zoom/Google Meet 等四平台的纯出站会议接入
+- 企业认证（OIDC/LDAP/AD）与逐条审计日志
 
 ## 适用场景
 
-- 团队每周例行会议录音的批量转录与纪要生成
-- 数据不能出内网的自托管语音转写部署
-- 参会者分开转录并归属发言的多轨会议记录
+- 团队在自己服务器上批量处理每周会议录音并产出纪要
+- 无云环境下生成带发言人归属的 SRT 与结构化摘要
+- 通过日历调度让平台自动入会并回传转录结果
+- 对企业内部身份体系集成单点登录与审计
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L14: **Self-hosted meeting transcription portal.** TranscrIA turns long meeting recordings into
-> L50: |**0.4.7**|**The speaker-detection-by-default release** — `auto` diarization: **Nemotron 3** for 1 to 8 speakers (n
-> L73: - **A real audio module, not an `ffmpeg` wrapper.** Acoustic preflight (SNR, clipping,
+> L19: It is built as a **service** for teams that process real meetings week after week — not as
+> L40: GPU queue and scheduler, exports, multi-user access, and both single-box and distributed
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `cfc709f0588c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4a2c61978b4e` · [字段定义](../../DATASET.md)*

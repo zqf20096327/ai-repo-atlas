@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/log-z/copaw-docker) · 个人维护 · 中文 README
 
-**为个人 AI 助手 QwenPaw 提供的一键 Docker 部署方案**
+**个人 AI 助手 QwenPaw 的 Docker 一键部署方案**
 
-面向自托管 QwenPaw（原 CoPaw）个人 AI 助手用户的容器化部署方案：提供 ghcr.io 预构建镜像与 docker compose 编排配置，含 docker run 快速启动、自行构建、数据卷持久化、安全认证开关、端口/网络配置与故障排除文档。镜像以 python:3.13-slim 为基础、非 root 用户运行，并内置针对容器内 Landlock 沙箱探测误判的补丁脚本。官方镜像的存储卷与本项目不通用，需注意迁移。
+为 QwenPaw（原 CoPaw）个人 AI 助手提供的第三方 Docker 部署方案：提供预构建镜像（ghcr.io/Docker Hub）与 docker compose/docke run 一键启动，覆盖安全认证配置、数据卷持久化、多频道接入环境、端口与网络配置说明。镜像基于 python:3.13-slim，以非 root 用户运行，并内置对上游 Landlock 沙箱探测误判的修正脚本；文档还列出数据目录结构随版本的迁移说明与常见故障处理。仅适用于自托管 QwenPaw 的场景。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 docker run 一键启动与 Docker Compose 编排两种运行方式
-- 镜像内置 Landlock 沙箱探测补丁脚本（针对 QwenPaw 2.3.0 版本校验）
-- 支持安全认证开关、IP 白名单与密码重置管理
-- 数据卷覆盖备份、记忆、插件、频道状态等持久化内容
+- 预构建镜像与 Docker Compose 一键部署
+- 内置 Landlock 沙箱探测修正补丁脚本（带版本与 SHA-256 校验）
+- copaw-data 数据卷持久化配置、会话、记忆与插件
+- 支持 18 个聊天频道接入的运行环境（钉钉/飞书/Telegram/Discord 等）
 
 ## 适用场景
 
-- 在自己的服务器上容器化运行 QwenPaw 个人 AI 助手
-- 快速体验并接入钉钉、飞书、Telegram 等聊天平台
-- 需要自定义镜像版本或额外扩展时自行构建
+- 在自己的服务器上用 Docker 快速跑起 QwenPaw 个人助手
+- 需要自定义镜像或预装扩展（如本地模型插件）时自建镜像
+- 已有部署升级到新版时处理数据卷与工作目录迁移
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # QwenPaw Docker 部署方案
-> L6: **支持一键构建和运行，相比官方镜像更小**
 > L8: QwenPaw（原 CoPaw 项目）是一款个人 AI 助手，部署在你自己的环境中，支持多种聊天平台接入，具备强大的扩展能力。
+> L17: > ⚠️ **QwenPaw 支持可选的安全认证功能。对于未启用的部署，切勿将服务端口暴露到公网！** ⚠️
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `90bfc096fee3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4d877ae1d1a5` · [字段定义](../../DATASET.md)*

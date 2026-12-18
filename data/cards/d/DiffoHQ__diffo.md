@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/DiffoHQ/diffo) · [官网](https://diffo.io) · 组织维护
 
-**面向 Claude Code/Codex/Cursor 的实时本地代码评审工具**
+**给开发者审查 AI agent 所写代码的本地实时 diff 评审工具**
 
-以 Agent Skill 形式接入既有编码代理会话的本地 diff 评审查看器：用户输入 /diffo 后，代理按重要性分层组织变更，评审者在行内提问，写出该代码的代理在会话中回答或直接修复，修复落到正在阅读的 diff 中。还支持把 GitHub PR 检出到独立 worktree 评审并回传 GitHub，可加入多个评审代理作为子代理。单进程绑定 loopback 运行，无账号无云端无模型 API，仅上报两类可关闭的匿名事件。需 Node ≥24 与 git，PR 评审需 GitHub CLI 登录。
+本地运行的 diff 查看与代码评审工具：让 Claude Code、Codex、Cursor 等 agent 把改动按阅读顺序分成 layers 呈现，评审者在任意行提问后，写代码的 agent 在线程中回答或直接修复，修复实时更新到正在阅读的 diff。支持将 GitHub PR 检出到独立 worktree 评审并把结果回传 GitHub，可添加 reviewer agent 子会话做安全/测试等专项检查。要求 Node >= 24 与 git，本机运行、无需账号或云服务。核心以 Apache-2.0 开源，托管团队版在规划中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 行内评论直达写代码的代理，回答与修复落回 diff
-- 按 Importance 分层读取大变更，只读关键路径
-- 可加入多个评审代理（General/Security/AI slop 等）作为子代理
-- 单进程本地运行：无账号、无云端、无模型 API
+- 行级评论直达写代码的 agent，回答与修复进入当前 diff 线程
+- 按 Importance 分层，只读决定性路径，其余折叠
+- PR 检出到独立 worktree，评审结果回传 GitHub，私有提问不出本机
+- 可启动多个 reviewer agent 子会话分类检查改动
 
 ## 适用场景
 
-- 在代理提交前对刚生成的改动做分层评审
-- 审阅大型 PR 时只读决定性的文件路径
-- 对 PR 行内提问让代理跑测试并给出证据后回传 GitHub
+- agent 写完大段代码后，我按层次快速读完关键路径再提交
+- 对 agent 改动有疑问时在行内直接追问并让它修复
+- 评审他人 PR 时让 agent 在旁边跑测试、回答证据性问题
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L138: One process on your machine, bound to loopback: no account, no cloud, and no model API.
-> L141: of its own; the one you're already talking to stays attached through the `diffo` CLI, so
-> L162: Everything in this repository is the core, and the core stays Apache-2.0: local review, the
+> L7: # Diffo: live code review for code Claude Code, Codex and Cursor wrote
+> L132: Diffo isn't an AI reviewer. It doesn't grade your diff or leave generated nitpicks: you
+> L146: One process on your machine, bound to loopback: no account, no cloud, and no model API.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1315a2f0139a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f86693258c79` · [字段定义](../../DATASET.md)*

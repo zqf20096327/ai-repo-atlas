@@ -2,9 +2,9 @@
 
 ⭐ 52 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/input-systems/pen) · [官网](https://www.npmjs.com/package/@input/pen) · 组织维护
 
-**面向人与 AI 协同写作应用的块级富文本编辑器 SDK**
+**给开发者用的富文本编辑器 SDK，支持人类与 AI Agent 协同写作**
 
-Pen 是无头（headless）块级富文本编辑器 SDK，文档模型基于 Yjs CRDT，键盘输入、粘贴、AI 改写与远程协作者均通过统一的 DocumentOp 写入管道，并带 origin 标注以支持撤销、审阅与作者归属。AI 修改默认以 tracked suggestion 形式落入文档，可逐条接受或拒绝；AI 调用由宿主自备（不捆绑 provider SDK、不保存 API key）。提供 React、Vue、Vanilla DOM 绑定与无 DOM 的 Node 运行时，安装依赖 pnpm/npm 与 peer 包 yjs。
+Pen 是一个 block-native 富文本编辑器 SDK，运行时 headless，文档模型基于 Yjs CRDT，从首次输入即支持多人协作。所有修改（键盘输入、粘贴、AI 改写、远端同步）统一为 DocumentOp 走同一 apply 管道，origins 记录每处修改作者，AI 改写默认以 tracked suggestions 形式落地，可逐条接受或拒绝。提供 React/Vue/原生 DOM/React Native(iOS) 绑定，以及可在 Node 中运行的无 DOM 模式。AI 通过 aiExtension 接入，需用户提供 ModelAdapter，包内不含 provider SDK 也不持有 API key。以多个 npm 包形式发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pen 是无头（headless）块级富文本编辑器 SDK，文档模型基于 Yjs
 
 ## 能力要点
 
-- 单一写入路径：人工与 AI 编辑同走 apply(ops) 管道并带 origin 归属
-- 文档自始为 Yjs CRDT，协作仅需 presence 与网络 provider
-- aiExtension 接受宿主提供的 ModelAdapter，AI 编辑默认为可审阅的 tracked suggestions
-- 支持 Node 无 DOM 运行与 HTML/Markdown/JSON/XML 导入导出
+- 文档从首次输入即为 Yjs CRDT，多人协作只增加 presence 与传输层
+- AI 改写以 tracked suggestions 落地，与人类编辑共用 undo/review/归因管道
+- headless 运行时可在 Node 中运行，支持 agent 工作流与服务端生成
+- HTML/Markdown/JSON/XML 导入导出，HTML 输入经消毒处理
 
 ## 适用场景
 
-- 为文档类应用构建人机共编的编辑器
-- 让 agent 在服务端通过 API 编辑文档
-- 多人实时协作编辑场景
+- 为应用搭建人类与 AI 协同编辑的文档编辑器
+- 构建多人实时协作的富文本场景
+- 在服务端或 agent 管道中以 API 方式操作文档
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Pen 是无头（headless）块级富文本编辑器 SDK，文档模型基于 Yjs
 ## 证据(README 行号)
 
 > L9: **Pen is a block-native rich text editor SDK** for applications where people and AI write in the same document. The 
-> L17: **AI is a writer, not a plugin.** Origins record who wrote each change, so a model can stream into the document, la
+> L124: `aiExtension` needs one thing from you: a `ModelAdapter` that streams events. Pen bundles no provider SDK and hold
+> L133: By default AI edits land as tracked suggestions for a review UI; `mutationPreference: "direct"` applies them immed
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b1a2770ec0b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ec2ad2287bd8` · [字段定义](../../DATASET.md)*

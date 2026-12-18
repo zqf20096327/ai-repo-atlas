@@ -2,9 +2,9 @@
 
 ⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
 
-**给 AI agent 用的记忆库：从成功运行中学习建议并在下次运行前提供**
+**从成功运行中学习的 AI agent 记忆服务：给下次运行递建议**
 
-面向 AI agent 的记忆系统：会话中每个任务通过 get_advice 获取一条针对该类任务的建议（来自此前有奖励的运行，或从文档编译的流程）；会话结束后按结果判定/奖励，有奖励的会话用于教导后续会话。底层为带引用的记忆：笔记、文档与对话变成可检索的段落与事实，每条事实引用其来源并按权限可见。数据以 Apache Iceberg 表存储在用户自管的 catalog 和 bucket 中。以 Rust 编写的 server/CLI 形式提供，经 PyPI、安装脚本或源码构建安装，支持 MCP、HTTP API 与 Python/TypeScript 客户端。
+面向编码 agent 的记忆系统：从过去的运行结果中提炼建议（advice），任务开始时通过 get_advice 提供对应技能，结束时按结果回授记忆；笔记、文档与对话被抽取为带来源引用与读取权限的 facts。存储为自有 bucket 中的 Apache Iceberg 表或本机 --local 模式。以 Rust 编写，提供服务器与 CLI、Claude Code 插件、MCP server、Python/TypeScript SDK 及 Web UI（Studio）。无模型后端时仍可存储与搜索，但 get_advice 不可用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 从有奖励的运行中学习建议，下次同类任务前提供
-- 带引用的记忆：每条事实注明来源并按读取权限过滤
-- 数据存为 Apache Iceberg 表，catalog 与 bucket 由用户自管
-- 提供 MCP 端点、HTTP 路由与 Python/TypeScript SDK
+- 从有奖励结果的过往运行中学习建议并在任务开始时提供
+- 每条 fact 引用来源并强制来源级读取权限
+- 存储为自有 Iceberg 表或本机 ~/.ampup-memory，--local 模式仅监听 127.0.0.1
+- 提供 MCP server、Claude Code 插件、Python/TypeScript 客户端与 Studio Web UI
 
 ## 适用场景
 
-- 让 coding agent 在会话开始前获取此前积累的任务建议
-- 记录并检索团队笔记、文档、GitHub/Linear/Sentry/Slack 数据
-- 离线环境下用本地嵌入与 Ollama 模型运行记忆服务
+- 让编码 agent 不再重复读文件、重复犯同样的错
+- 团队把踩坑经验沉淀为可被 agent 自动调用的建议
+- 在自有 bucket 中保存可审计、带权限的 agent 记忆
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: The memory for agents that gets better with use: it learns advice from the runs that went well and serves it
-> L9: A conversation is a session. Each task in it asks for advice (`get_advice`) and gets one skill for that kind of
-> L71: searches but learns nothing; any OpenAI-compatible, Anthropic, Bedrock or Vertex AI endpoint, or a local Ollama,
+> L11: Your coding agent re-reads the same files and repeats the same mistakes, session after session. AmpUp Memory
+> L54: - **Advice learned from outcomes.** Before each task, the agent asks for advice and gets one skill for that kind of
+> L220: claude mcp add --transport http ampup-memory http://localhost:8080/mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4732955f9121` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `52906dbd8e1c` · [字段定义](../../DATASET.md)*

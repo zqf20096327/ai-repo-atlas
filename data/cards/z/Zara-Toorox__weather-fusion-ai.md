@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Zara-Toorox/weather-fusion-ai) · 个人维护
 
-**Home Assistant 本地多源天气融合预报集成，从自有传感器学习**
+**Home Assistant 本地多源天气融合集成，学习本地微气候生成 7 天逐时预报**
 
-Home Assistant 自定义集成，将 Open-Meteo(GFS)、Bright Sky(ICON)、wttr.in(ECMWF)、Pirate Weather 四个天气源作为独立专家，按 6 种云型分别维护学习权重进行融合，再用 5 层修正管线结合本地传感器数据修正，输出 7 天逐小时预报。学习采用 EMA 权重优化与 11 种位置模式检测，全部在本地运行，不调用 LLM、无遥测。部分源代码经 PyArmor 加密保护。通过 HACS 或手动复制 custom_components 安装，需 Home Assistant 2026.3.0+，支持 x86_64/ARM/树莓派 4/5。
+以 Home Assistant 自定义集成形式运行，将 4 个独立天气源（Open-Meteo、Bright Sky、wttr.in、Pirate Weather）作为专家，按 6 种云类型分别维护权重做融合，再经 5 层修正管道与 11 种本地模式检测，用用户自有传感器逐时观测持续校正，输出逐时与逐日预报实体。全部计算与学习在本地 HA 实例内完成，不依赖任何外部 AI 服务。通过 HACS 或手动复制安装，需 HA 2026.3.0+；部分代码经 PyArmor 混淆。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Home Assistant 自定义集成，将 Open-Meteo(GFS)、Bright Sky(ICON)、wttr.i
 
 ## 能力要点
 
-- 4 个独立天气源按 6 种云型做专家融合
-- 5 层修正管线（逐时/云型/组合/季节/模式）
-- EMA 权重优化与 11 种本地天气模式检测，全部本地运行
-- 无 LLM 调用、无遥测，仅需约 20 MB 磁盘
+- 4 源专家融合，按云类型维护独立权重（EMA 优化）
+- 5 层修正管道：逐时偏差、云类型、组合、季节、模式
+- 从本地传感器学习，识别 11 种位置特定天气模式
+- 无 LLM、无遥测，学习数据仅存本地
 
 ## 适用场景
 
-- 让家用气象站获得适配本地微气候的 7 天预报
-- 多个天气源预报差异大时获得融合结果
-- 在 Home Assistant 中运行不联网上传数据的天气学习系统
+- 结合自有温湿度/气压/雨量传感器生成贴合 microclimate 的预报
+- 在 Home Assistant 中替代单一气象源预报实体
+- 离线隐私场景下保持本地预报校正能力
 
 ## 场景标签
 
- · 领域:智能家居/天气预报
+ · 领域:智能家居/天气数据
 
 ## 证据(README 行号)
 
 > L10: Your location. Your data. Your AI. Weather Fusion AI combines multiple independent weather sources into an intellig
-> L43: Four independent weather experts feed into an intelligent blender that produces a robust fused forecast. This raw f
-> L192: - Home Assistant 2026.3.0+
+> L210: **No Large Language Models involved** — There is no connection to ChatGPT, Claude, Gemini, Grok, or any other AI s
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0e1ffd6f7c7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8bf16d4e5ca9` · [字段定义](../../DATASET.md)*

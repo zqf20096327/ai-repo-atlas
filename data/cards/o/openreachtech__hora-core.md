@@ -2,9 +2,9 @@
 
 ⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
 
-**向仓库分发 Claude Code 技能与 agent 定义的工具包**
+**给 Claude Code 仓库安装 Hora 规范驱动开发技能与 agent 的分发包**
 
-Hora Kit 的核心模块包，承载 skills 与 agents 两种定义文件，通过可执行命令把它们放置到目标仓库的 `.claude/` 目录（agents/ 与 skills/），使技能以 `/hora` 等斜杠命令方式被 Claude Code 调用。新项目不从本包手动安装，而是从 `hora-boilerplate` 等 GitHub 模板起步；本包主要面向手动装备到既有仓库的场景。支持 postinstall 钩子或 `npx --no` 一次性放置，提供 install/list/uninstall/help 四个命令，要求 Node.js 20+，拒绝符号链接路径，Apache 2.0 许可，由 Open Reach Tech Inc. 维护。
+Hora 是一个从规范出发、由 AI agent 逐个功能构建应用的工具集，本包是承载其核心 skills 与 agents 的 npm 容器。它通过命令行把 `kit/`（agents 与 skills 定义）复制到仓库的 `.claude/` 目录，使 `/hora`、`/hora-plan`、`/hora-build` 以斜杠命令形式可用。新项目通常经由 GitHub 模板（hora-boilerplate / hora-boilerplate-mobile）间接引入本包；包本身无可 import 内容，仅含一个可执行文件，支持 postinstall 自动安装与可重复的安装/卸载/清单/resolve 命令。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Hora Kit 的核心模块包，承载 skills 与 agents 两种定义文件，通�
 
 ## 能力要点
 
-- 将 kit/ 目录中的 agents 与 skills 定义复制进仓库 .claude/ 目录
-- install/list/uninstall/help 四个命令，可重复安装并清除上一次残留
-- 通过 postinstall 钩子使 npm install 即完成装备
-- 检测到符号链接时不写入不删除，返回失败退出码
+- 携带 agents 与 skills 定义，复制到 `.claude/` 后以斜杠命令（/hora、/hora-plan、/hora-build）调用
+- postinstall 钩子使 `npm install` 即完成安装，无需手动步骤
+- 可重复安装：按 `.hora/equip-core.json` 记录先移除旧条目再复制新内容
+- 拒绝符号链接目标以防止误写/误删，校验失败时以失败退出码结束
 
 ## 适用场景
 
-- 为基于 Claude Code 的仓库装备 Hora 技能
-- 从非模板来源的仓库手动接入 Hora 方法
-- 在共享 .claude/ 目录场景下用 --dir 安装
+- 给现有仓库接入 Hora 的规范驱动开发技能
+- 维护基于 hora-boilerplate 模板创建的项目
+- 统一管理多个仓库中的 hora kit 版本与安装记录
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: This package is the container that carries its core — the skills and agents that tool reads — to the repositories th
+> L5: Hora builds an application from its spec, one feature at a time, through an AI agent tool.
 > L19: `kit/` is named after what it holds rather than after any one tool, so the same payload can be delivered to whichev
 > L59: The kit lands in your repository's `.claude/`, the directory an agent tool reads from — `dist/agents/` at `.claude/
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `21b9be4831b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `65902e259409` · [字段定义](../../DATASET.md)*

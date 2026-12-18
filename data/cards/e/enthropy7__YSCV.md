@@ -2,43 +2,44 @@
 
 ⭐ 64 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
 
-**边缘设备 CPU 推理的纯 Rust 计算机视觉/深度学习框架**
+**面向边缘设备的 Rust ONNX 计算机视觉推理框架**
 
-纯 Rust 实现的计算机视觉与深度学习框架，由 19 个 crate 组成：182 个图像处理算子、39 层类型的神经网络训练（8 个优化器、autograd）、122 算子的 ONNX CPU 推理与 INT4/INT8 量化、LLM 生成（KV-cache/RoPE/GQA）、YOLOv8 检测与 DeepSORT/ByteTrack 跟踪识别、H.264/HEVC/AV1 视频解码。定位为边缘设备（树莓派、Rockchip/Allwinner SBC、ARM Cortex-A）上的 CPU 推理框架，目标成为 ONNX Runtime CPU execution provider 的直接替换；热路径为手写 SIMD（NEON/AVX/SSE）并按运行时检测的 ISA/微架构分派，编译为单个静态链接二进制，无 Python/C++ 依赖。当前为 work in progress，1.0.0 为去 WIP 里程碑。
+YSCV 是一组 Rust crate 工作区，直接在 Rust 中运行 ONNX 模型，CPU 推理路径不依赖 Python 解释器或 ONNX Runtime。由十个公共 crate 组成，覆盖张量、卷积/矩阵乘/attention 内核、图像处理、视频 I/O（H.264/HEVC/AV1、摄像头）、YOLO 检测解码（letterboxing、NMS）。部署支持 ARM64/x86 运行时 SIMD 选择、OpenBLAS/Accelerate 后端、wgpu（Vulkan/Metal/DX12）GPU 与 Rockchip NPU。通过 crates.io 与 cargo 安装，需 Rust 1.94+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条 cargo add 即得图像处理、训练、ONNX 推理、检测跟踪、视频解码，零 Python/C++ 依赖
-- 面向边缘 CPU：运行时按 ISA 与微架构分派手写 SIMD（603 个 target_feature 函数）
-- RKNN NPU、wgpu/Metal GPU、OpenBLAS 为可选 feature；2,413 个测试覆盖 19 crates
-- 提供面向 AI coding agent 的文档结构（per-crate README、cookbook、AGENTS.md）
+- 纯 Rust CPU 推理路径，无需 Python 或 ONNX Runtime
+- 十个 crate 拆分：tensor/kernels/imgproc/video/detect 等
+- 多硬件后端：SIMD、OpenBLAS、wgpu GPU、Metal/MPSGraph、Rockchip NPU
+- 提供 YOLO 解码、NMS 与检测预处理工具链
 
 ## 适用场景
 
-- 在树莓派/Rockchip 等边缘板卡上运行 ONNX 模型检测与跟踪
-- 不依赖 Docker/CUDA/Python 的单二进制生产部署
-- 在 Rust 项目中完成图像处理与神经网络训练
+- 在 ARM/x86 边缘设备上部署 ONNX 视觉模型推理
+- Rust 应用中集成图像处理、视频帧读取与目标检测流水线
+- 在 Rockchip NPU 上运行 RKNN 模型做硬件编码与推理
 
 ## 场景标签
 
-`图像视频处理` `推理引擎` `模型量化` · 领域:感知与多模态
+`图像视频处理` `目标检测` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L14: A complete computer vision and deep learning framework in pure Rust. One `cargo add yscv` gives you image processin
-> L18: **YSCV is built for CPU inference on edge devices** — Raspberry Pi, Rockchip / Allwinner SBCs, drone boards, factor
+> L9: YSCV runs ONNX models in Rust, with a focus on CPU inference on ARM and
+> L64: |yscv-onnx|ONNX loading, graph optimization, CPU inference, quantization and optional hardware backends|
+> L89: |ARM64 or x86 CPU|Start with defaults. SIMD paths are selected at runtime.|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `955b7d667e1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9d996a7043a0` · [字段定义](../../DATASET.md)*

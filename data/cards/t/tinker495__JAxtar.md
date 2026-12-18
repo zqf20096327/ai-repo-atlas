@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tinker495/JAxtar) · 个人维护
 
-**面向神经启发式搜索研究的 GPU 批量并行 A*/Q* 求解库**
+**研究者用纯 JAX 实现的 GPU 批量并行 A*/Q* 神经启发式搜索求解库**
 
-纯 JAX 实现的批量并行 A* 与 Q* 求解器，供神经启发式搜索研究使用。提供 10 种算法变体（A*、双向/迭代加深 A*、Beam Search、Q*、Bi-Q*、Q-Beam 等），全部 JIT 编译并在 GPU 上批量并行运行，避免 CPU-GPU 间通信开销。设计为 puzzle 无关，可处理任意定义了状态与动作空间的谜题；配套分离出的 Xtructure（JAX 哈希表与优先队列）与 PuXle（并行谜题环境与世界模型）两个库。安装采用 git clone + uv sync，Linux 默认含 jax[cuda]，支持 TPU extra。
+以纯 JAX 实现的批量并行 A* 与 Q* 求解器，面向神经启发式搜索研究，受 Google DeepMind mctx 启发。提供 A*、双向 A*、ID-A*、Beam、Q*、Bi-Q*、Q-Beam 等 10 种算法，全部 JIT 编译并在 GPU 上并行执行；内置 JAX 原生优先队列与哈希表组件（Xtructure），谜题环境拆分至 PuXle 库，与神经网络启发式/Q 函数 JIT 集成。Linux 安装默认含 jax[cuda] 与训练日志后端，TPU 需额外 extra。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 10 种搜索算法变体：A*/Bi-A*/ID-A*/Beam/Q*/Bi-Q*/ID-Q*/Q-Beam
-- JAX 原生优先队列与哈希表，全流程 JIT 编译
-- Puzzle 无关实现，附带 Rubiks cube/Slidepuzzle/Sokoban/TSP 等谜题
-- 支持神经启发式模型与世界模型的潜空间搜索
+- 10 种搜索算法（A*/Bi-A*/ID-A*/Beam/Q*/Bi-Q*/ID-Q*/Q-Beam）的纯 JAX 实现
+- JAX 原生优先队列与哈希表组件 Xtructure，支持批量 push/pop 与并行查找
+- 谜题无关设计，内置魔方、滑块、推箱子等 10+ 种谜题
+- 提供 CLI（tyro）与 Colab 示例，支持 vmapped 批量搜索
 
 ## 适用场景
 
-- 研究基于神经启发式的 A*/Q* 图搜索算法
-- 在 GPU 上批量并行求解魔方、滑块、Sokoban 等谜题最优路径
-- 在学到的潜空间中用世界模型做启发式搜索
-- 复现 DeepcubeA 类谜题求解实验
+- 研究神经启发式引导的图搜索求解算法
+- 在 GPU 上批量并行求解谜题的最优路径
+- 在学到的潜空间世界模型中运行 A*/Q* 搜索
+- 复现 DeepcubeA 类谜题求解实验流程
 
 ## 场景标签
 
-`强化学习` `科研工具` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: # JA xtar : GPU-accelerated Batched parallel A\* & Q\* solver in pure JAX!
+> L5: JA xtar is a project with a JAX-native implementation of parallelizable a A\* & Q\* solver for neural heuristic sear
 > L15: - **Q\***: Q* Search (A* with learned Q-values)
-> L20: MCTS, or tree search, is used in many RL algorithmic techniques, starting with AlphaGo, but graph search (not tree 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `967789c99821` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8483f7211366` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/baidu-maps/jsapi-skills) · 组织维护 · 中文 README
 
-**百度地图 JSAPI 的 AI 助手技能包，供 Claude/Cursor 引用参考文档**
+**为 AI 助手提供百度地图 JSAPI 技能包：生成代码时引用准确文档**
 
-由百度地图团队维护的 AI 助手 Skills 集合：将百度地图 JSAPI 的参考文档与示例组织为 4 个 SKILL.md 格式技能（WebGL 版、v4.0 版、基于 three.js 的 2D/3D 一体化可视化库、UI 组件库），安装到 Claude Desktop 或 Cursor 的 skills 目录后，助手在用户提问涉及百度地图 API 时加载对应文档，输出匹配 JSAPI 的回答与代码。提供 npx skills add 一键安装与手动克隆/下载 zip 后符号链接两种方式。
+面向 AI 助手的百度地图 JSAPI Skills 集合，包含四个技能：WebGL 版（BMapGL）、JavaScript API 4.0、基于 three.js 的 MapVThree 三维可视化库，以及 UI 组件库（PlaceSearch/PlaceDetail）。技能内容为 API 文档与示例，供 Claude、Cursor 等支持 skills 的客户端在用户编写百度地图相关代码时按需加载参考。提供 npx 一键安装与手动 clone/下载加符号链接注册两种方式，SKILL.md 列出全部参考文件供 AI 按需读取。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 4 个技能覆盖 JSAPI WebGL 版、v4.0、MapVThree 2D/3D 可视化与 UI 组件库
-- 通过 SKILL.md 列出参考文件供 AI 按需加载
-- 支持 npx skills add 一键安装
-- 提供 Claude Desktop 与 Cursor 的手动注册路径
+- 四个技能覆盖 JSAPI WebGL、v4.0、MapVThree 三维与 UI 组件库
+- 支持 npx skills add 一键安装，或 git clone/Releases 下载后符号链接注册
+- SKILL.md 列出参考文件清单，供 AI 按需加载文档与示例
 
 ## 适用场景
 
-- 用 Claude/Cursor 开发百度地图 JSAPI 时让 AI 引用准确文档
-- 构建基于 MapVThree 的 2D/3D 地图与数字孪生应用时获得 API 参考
-- 快速集成地点搜索、POI 详情等标准化地图 UI 组件
+- 在 Claude/Cursor 中开发百度地图 2D/2.5D 应用时让 AI 引用准确 API 文档
+- 构建 WebGIS、数字孪生类三维地图可视化项目时获取 MapVThree 参考
+- 快速集成标准化的地点搜索与 POI 详情地图 UI 组件
 
 ## 场景标签
 
- · 领域:地图服务/前端开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: This repository provides AI assistant **Skills** for Baidu Map JSAPI. Use them with Claude, Cursor, or other clients
+> L9: |Skill|Description|
 > L88: `SKILL.md` lists all reference files so the AI can load them as needed.
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ead61a3b7dff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `566f7b7f218f` · [字段定义](../../DATASET.md)*

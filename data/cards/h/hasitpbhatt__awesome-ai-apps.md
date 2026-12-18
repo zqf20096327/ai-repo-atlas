@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hasitpbhatt/awesome-ai-apps) · 个人维护
 
-**面向找工具的用户：按类别收录 164 个 AI 应用与工具的精选清单**
+**按类别组织的 161 款 AI 应用与工具策展清单**
 
-以 awesome-list 形式维护的 AI 应用目录：收录 164 个应用，划分为聊天机器人、编程、搜索与研究、写作、图像、视频、音频与效率知识等 11 个类别，每个条目附一句功能描述与官网链接。README 声明链接经过验证并定期更新，只保留精选条目；仓库以 MIT 许可发布，采用纯 Markdown 清单形式，不包含安装或运行说明。
+按 11 个类别（聊天、编程、搜索、写作、图像、视频、音频、生产力等）收录 161 款 AI 应用与工具的清单，每条为一句话简介加链接，标注 MIT 许可并声明定期更新、手工筛选。本身不安装、不运行任何应用，仅提供检索与导航用途，属于了解 AI 应用生态分布的参考资料。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 164 个 AI 应用按 11 个类别组织
-- 每条目附一句话功能描述
-- README 声明链接经验证并定期更新
-- MIT 许可
+- 161 款应用按 11 个类别组织
+- 每条含一句话描述与链接
+- 声明定期更新与链接核验
 
 ## 适用场景
 
-- 按类别浏览市面上有哪些 AI 聊天/编程/图像工具
-- 为某类任务快速找到候选应用列表
-- 了解 AI 工具生态的类别划分
+- 按用途类别浏览可用的 AI 应用
+- 调研某类工具（如 AI 视频、AI 编码）的代表产品
+- 作为构建自己工具目录的参考清单
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of the best AI applications and tools, organized by category. Updated regularly, verified links, and 
-> L10: **Total: 164 AI apps across 11 categories**
+> L10: **Total: 161 AI apps across 11 categories**
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f277adba6c68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e211a4ec6d0b` · [字段定义](../../DATASET.md)*

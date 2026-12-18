@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
 
-**给开发者的免费 GPU 网关：在 Kaggle T4 上以本地 API 跑 GGUF 模型**
+**在 Kaggle 免费 T4 上为编码 agent 提供本地 OpenAI/Anthropic API 网关**
 
-kllm 在用户本机运行一个中继进程，按需在 Kaggle 免费 T4 笔记本上通过 llama.cpp 启动 GGUF 模型，并在 127.0.0.1:8080 提供 OpenAI 与 Anthropic 兼容端点；自动处理冷启动、12 小时时限前的笔记本接力、空闲关机与提示缓存保持。安装为 PyPI 包（pipx/uv/pip 或一键脚本），需已验证手机号的 Kaggle 账号。附 Agents 工作区：git worktree、检查点、审批与防误删护栏。
+kllm 通过 llama.cpp 在 Kaggle 免费 Tesla T4 上运行 Qwen 等任意 GGUF 模型，并在本机 127.0.0.1 暴露 OpenAI 与 Anthropic 兼容端点。本机 relay 自动启动、续接（应对 Kaggle 12 小时上限）与停止 notebook，保持 prompt cache；支持 256K 上下文、多 agent 并行工作区（git worktree、检查点、审批与守卫）。需已验证手机号的 Kaggle 账号，每周约 30 GPU 小时配额，无需本地 GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@ kllm 在用户本机运行一个中继进程，按需在 Kaggle 免费 T4 笔记
 
 ## 能力要点
 
-- 本机 OpenAI + Anthropic 双兼容端点（127.0.0.1:8080），无本地 GPU 也可用
-- 12 小时上限前自动启动继任笔记本并保持提示缓存
-- Agents 工作区：git worktree 隔离、检查点、审批收件箱与护栏（禁触 .env/.pem、拒绝 rm -rf）
-- 模型库含 46 个模型，可加载任意 Hugging Face GGUF
+- 本机 relay 自动启动/续接/停止 Kaggle notebook，跨 12 小时上限迁移会话
+- 127.0.0.1:8080 同时提供 OpenAI 与 Anthropic 兼容 API，模型为任意 GGUF（面板含 46 个模型）
+- Agents 工作区：git worktree 隔离、检查点、权限审批、危险命令守卫与 cron 调度
+- 提供 claude-kllm 一键配置及 opencode/Cursor 等工具的连接页
 
 ## 适用场景
 
-- 让 Claude Code / opencode 在免费 T4 上的 35B 模型跑长编码会话
-- 笔记本无 GPU 时为任意 OpenAI 客户端提供本地模型端点
-- 用工作区并行运行多个编码 agent 并保留检查点
+- 为多工具（Claude Code、opencode、Cursor）提供统一本地模型端点
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型网关` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: **kllm runs open-weight LLMs on Kaggle's free GPUs and gives your coding tools a local API for them.**
-> L142: The relay speaks both the OpenAI and the Anthropic API at `http://127.0.0.1:8080`. Requests from your own
-> L36: **You never open a Kaggle notebook.** The relay on your PC starts the GPU when a request arrives, keeps the
+> L34: **kllm runs open-weight LLMs on Kaggle's free GPUs and gives your coding tools a local API for them.**
+> L35: It serves Qwen and other GGUF models (including abliterated ones) through llama.cpp on two free Tesla T4s,
+> L144: The relay speaks both the OpenAI and the Anthropic API at `http://127.0.0.1:8080`. Requests from your own
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d978b402ad66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4377b8bb0708` · [字段定义](../../DATASET.md)*

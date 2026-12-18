@@ -2,9 +2,9 @@
 
 ⭐ 64 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/magic5644/Graph-It-Live) · [官网](https://magic5644.github.io/Graph-It-Live/) · 个人维护
 
-**面向开发者：将代码库可视化为依赖图，供 VS Code/CLI/AI 助手调用**
+**代码依赖图分析工具：VS Code/CLI/MCP 供 AI 助手调用**
 
-分析 TS/JS、Python、Rust 等项目的 imports、符号、调用、循环依赖、未使用导出与变更影响，提供 VS Code 扩展、独立 CLI（REPL、init、check-architecture、review-pr）与 MCP 服务器三种形态。通过 MCP 工具与 agent 插件接入 Claude Code、GitHub Copilot、Cursor 等客户端，输出默认使用紧凑 TOON 格式以减少 token。分析在本地运行并返回代码库证据；开发需 Node.js 22+，多语言支持范围不同（如 C#/Go/Java 无 Symbol View）。
+分析代码库的导入、符号、调用、循环依赖、未用导出与变更影响，提供文件依赖图、Symbol View、Live Call Graph、架构视图与依赖结构矩阵。可用作 VS Code 扩展、独立 CLI，或作为 MCP/原生工具提供方接入 GitHub Copilot、Claude Code 等 AI 客户端。分析在本地运行并返回代码库证据；支持 `graphit.architecture.json` 声明规则、CI 检查与 PR 审查门禁。支持 TypeScript/JavaScript/React/Vue/Svelte/Python/Rust/C#/Go/Java/GraphQL 等语言。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 文件依赖图、Symbol View、跨文件 Live Call Graph、架构视图与依赖结构矩阵
-- graphit.architecture.json 声明架构规则，check-architecture 可在 CI 中做门禁
-- MCP 服务器提供 26 个工具，配套 5 个技能的 agent 插件，支持多客户端接入
-- review-pr 分析 Git diff 的破坏性签名、循环依赖等，并提供可复用 GitHub Action
+- 文件依赖图、Symbol View、Live Call Graph 与架构视图（含 DSM）
+- MCP server 提供 26 个工具，接入 Copilot/Claude Code/Cursor/Codex/Windsurf/Antigravity 等客户端
+- 架构规则声明与 `check-architecture`/`review-pr` CI 门禁，附可复用 GitHub Action
+- MCP 工具默认输出紧凑 TOON 格式以减少 token 用量
 
 ## 适用场景
 
-- 在 VS Code 中查看谁引用了某文件及跨文件调用关系
-- 用声明式规则约束分层架构并在 CI 中拦截违规
-- 让 Claude Code/Copilot 等 AI 助手通过 MCP 查询代码库结构
-- PR 合并前审查变更对签名与依赖结构的影响
+- 在 VS Code 中以图形方式查看项目的依赖与调用关系
+- 让 AI 助手通过 MCP 查询代码依赖与变更影响
+- 在 CI 中用架构规则与 PR 审查门禁约束代码结构
+- 检测循环依赖、未用导出与未用依赖
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `知识图谱` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L14: Graph-It-Live analyzes imports, symbols, calls, cycles, unused exports, and change impact. Use it as a VS Code exte
-> L83: ## AI integrations
+> L45: ### MCP server and AI assistants
+> L101: Full setup, the 26 MCP tools, the native Copilot tools, and ready-to-copy configurations: AI integrations.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b845a26e4cf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2792a0351cc6` · [字段定义](../../DATASET.md)*
