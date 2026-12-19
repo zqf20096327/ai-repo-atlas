@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SciQLop/SciQLop) · [官网](https://sciqlop.github.io/) · 组织维护
 
-**给空间物理研究者的原位等离子体卫星数据浏览、标注与分析 IDE**
+**为空间物理研究者提供卫星等离子体数据的浏览、绘图与标注**
 
-基于 PySide6/Qt6 的桌面应用，面向空间物理科研与教学：通过 AMDA、NASA CDAWeb、ESA CSA 等档案访问 MMS、THEMIS、Cluster、Solar Orbiter 等任务的上万种数据产品，支持交互式多变量时序绘图、图形化事件标注与目录（catalog）编辑、基于 CRDT/WebSocket 的多人实时协作编目，并内嵌 IPython 内核与 JupyterLab 集成（%plot、%%vp 等 magics）。提供插件 App Store、workspace 隔离 Python 环境（uv 管理）、命令面板。AI 助手为可插拔后端的聊天 dock（Claude Code、GitHub Copilot 等），可绘图、取数、运行 notebook 单元，属于附加功能。桌面端提供 Windows/macOS/Linux 安装包，开发者的源码运行方式为 uv run。
+基于 PySide6/Qt 的桌面应用，定位为原位空间等离子体数据的 IDE：接入 AMDA、NASA CDAWeb、ESA CSA、SSCWeb 等数据档案，支持滚动缩放时的透明下载、事件区间标注与目录编辑（基于 CRDT 的多人实时协作）、内嵌 IPython 内核与 JupyterLab 集成、虚拟产品定义、工作区隔离 Python 环境及内置插件商店。附带 AI 助手（可插拔后端），可绘图、取数与检查工作区。Windows/macOS/Linux 提供安装包，源码经 uv 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 经 AMDA/CDAWeb/CSA/SSCWeb 访问 MMS、Cluster、Solar Orbiter 等多任务数据产品
-- 图形化事件标注与目录系统，支持 cocat CRDT 多人实时协作编辑
-- 内嵌 IPython 内核与 JupyterLab 集成，提供 %plot/%%vp 等 magics
-- 可插拔 AI 后端的助手聊天 dock，可绘图、取数、运行 notebook 单元
+- 拖放访问 MMS、Cluster、Solar Orbiter 等多个任务的海量数据产品
+- 图形化事件标注目录，支持 CoCat 服务器多人实时协同编辑
+- 内嵌 IPython 内核与 JupyterLab，提供 %plot、%%vp 等 magic 命令
+- AI 助手可插拔后端（Claude Code、GitHub Copilot、OpenCode、Albert）
 
 ## 适用场景
 
-- 浏览和绘制多任务卫星的原位等离子体时序测量数据
-- 为感兴趣的空间物理事件建立并协作编辑目录/事件编目
-- 在 Jupyter notebook 中对同一数据进行脚本化分析与统计
-- 用于空间物理与航天器数据处理的教学（内置引导教程）
+- 浏览与绘制多任务卫星等离子体原位测量数据
+- 图形化标注事件区间并构建共享事件目录
+- 在 Jupyter 中用 Python API 脚本化分析与定义虚拟产品
+- 教学中引导学生上手空间物理数据处理
 
 ## 场景标签
 
-`科研工具` `教程课程` `数据分析` · 领域:效率与自动化
+`AI 助手` `科研工具` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L14: user-friendly tool designed for the visualization and analysis of in-situ space plasma data: browse, plot, label,
-> L108: SciQLop ships an agent chat dock with pluggable AI backends — Claude Code, GitHub Copilot, OpenCode, and
+> L13: **SciQLop** (**SCI**entific **Q**t application for **L**earning from **O**bservations of **P**lasmas) is a powerful
+> L29: - get help from an AI assistant that can plot products, fetch data, and inspect your workspace.
+> L111: SciQLop ships an agent chat dock with pluggable AI backends — Claude Code, GitHub Copilot, OpenCode, and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `3f2462e70134` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `16750d7b5fcd` · [字段定义](../../DATASET.md)*

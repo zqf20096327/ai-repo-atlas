@@ -2,9 +2,9 @@
 
 ⭐ 29 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MadQ/RoslynMcp) · 个人维护
 
-**给 AI 编码代理提供 Roslyn 编译器级 C# 代码理解的 MCP 服务器**
+**给 AI 编码代理提供 C# 编译器级语义理解的 MCP 服务器**
 
-一个 Model Context Protocol 服务器，让 AI 编码 agent 通过进程内持续更新的 Roslyn 编译获得 C# 语义能力：类型解析、跨文件引用查找、语义重命名、诊断检查等 45 个 MCP 工具（43 公开 + 2 调试用），替代文本匹配式的 grep/正则方案。支持 Claude Code、GitHub Copilot、Cursor 等任意 MCP 兼容客户端。安装提供 NuGet dotnet tool（需 .NET 10/11 SDK）、预编译发布包（无需 SDK）与源码构建三种途径，附带 `setup` 命令自动写入客户端配置和浏览器日志查看器。项目自标为 Beta，pre-1.0 曾发生包名破坏性变更（改名为 MadQ.RoslynMcp）。以用户权限运行，官方建议仅在可信 agent 与自有项目上使用。
+基于 Roslyn 的 Model Context Protocol 服务器，为 AI 编码代理提供 52 个工具（51 公开 + 1 调试），覆盖语义查找引用、跨文件重命名、重构、诊断与代码修复、方法级源码读取等。工具在进程内维护实时 Roslyn 编译，随文件变更增量更新。安装方式含 NuGet .NET 工具（需 .NET 10/11 SDK）、Release 二进制下载与源码构建，附带 setup 命令自动写入 MCP 客户端配置。当前处于 Beta 阶段，pre-1.0 包名曾更名以避开 NuGet 同名包。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 45 个 MCP 工具覆盖发现、导航、读取、编辑、重构、构建、诊断七类操作
-- 进程内维护增量更新的 Roslyn 编译，语义级引用查找与跨解决方案重命名
-- roslyn_get_member_body 按方法/成员粒度返回源码以减少 token 消耗
-- madq-roslynmcp setup 自动检测 MCP 客户端并写入配置
+- 52 个 MCP 工具：语义引用查找、重命名、重构、诊断修复
+- 进程内增量 Roslyn 编译，返回单方法源码以节省 token
+- madq-roslynmcp setup 自动检测并写入 MCP 客户端配置
+- 为 Claude Code / Copilot CLI 安装工具使用提醒 hook
 
 ## 适用场景
 
-- 让 Claude Code / Copilot 等 agent 精确查找符号引用而非全文搜索
-- 跨多项目的 C# 语义重命名与代码修复（预览-确认两段式）
-- 在不离开进程的情况下获取编译诊断与构建验证
+- 让 AI 代理对 C# 解决方案做语义级查找引用与重命名
+- 代理按方法粒度读取代码而非整文件，降低 token 消耗
+- 用 Roslyn 自带 fixer 修复诊断并执行 VS 风格重构
+- 在代理内无 MSBuild 派生的进程内构建校验
 
 ## 场景标签
 
- · 领域:软件开发/代码智能
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `5fe103488e68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c0716e5d3ecb` · [字段定义](../../DATASET.md)*

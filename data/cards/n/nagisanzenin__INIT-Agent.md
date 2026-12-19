@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/nagisanzenin/INIT-Agent) · [官网](https://initlabs.si) · 个人维护
 
-**可改写自身 harness 的自修改编码 agent（研究预览版）**
+**可自我改写 harness 的编码 agent，Root 进程负责校验与回滚**
 
-Rust 编写的编码 agent，允许模型在任务中修改自己的 harness——提示词、工具、循环与编译核心。固定部分为 Root：独立进程持有密钥、签名日志与快照，通过 G0–G4 门控、沙箱（Seatbelt/bubblewrap）与回滚机制检查每次自修改。编译核心热切换需完整构建（冷构建约 13 分钟）。默认完全访问文件与网络，workspace 模式限制写入范围。定位研究预览，仅 macOS 14+ Apple silicon 与实验性 Linux x86_64，Windows 未支持。
+INIT 是一个编码 agent，允许模型在任务进行中修改自身 harness——提示词、工具、循环乃至编译后的 Rust 核心；不可变部分是独立进程 Root，它校验每次变更、写入签名日志并可回滚。核心变更走五步流程：分支上编辑副本、G0–G3 门禁（构建/测试/自举）、热切换、密封测试或伤害信号观察、回滚。提供 macOS 安装包一键脚本，Linux x86_64 为实验性，Windows 未支持。0.6 版为 research preview。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的编码 agent，允许模型在任务中修改自己的 harness—�
 
 ## 能力要点
 
-- agent 可修改自身 harness，含编译的 Rust 核心（热切换为新进程）
-- Root 独立进程：门控（G0–G4）、沙箱、签名记录、回滚（/rollback、/panic）
-- 密钥只存于 Root，不进入 agent；花费计量不设上限
-- 默认完全访问模式，另有 workspace 限制模式
+- 模型可在任务中改写自身 harness，含编译 Rust 核心
+- 不可修改的 Root 进程：校验变更、签名日志、可回滚
+- G0–G4 五道门禁与热切换（ADR-001），失败时现场进程不停
+- 工作区模式限制读写范围，密钥仅存于 Root 不经手 agent
 
 ## 适用场景
 
-- 研究自修改 agent 的行为与安全边界
-- 让编码 agent 随模型能力增长调整自身 harness
-- 观察自修改的门控、密封测试与回滚机制
+- 让编码 agent 的脚手架随模型能力一起演化
+- 需要每次自修改可校验、可回滚的实验环境
+- 研究 frontier 模型在自改 harness 下的表现（README 征集结果）
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Rust 编写的编码 agent，允许模型在任务中修改自己的 harness—�
 ## 证据(README 行号)
 
 > L3: INIT is a coding agent that rewrites its own harness while it works. The harness is everything around the model: pro
-> L55: INIT 0.5 is a research preview.
-> L57: - **Tested:** DeepSeek (deepseek-flash, deepseek-v4-pro) on the live API. At $0 on a mock model, the v0.5.2 bundles
+> L54: INIT 0.6 is a research preview.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `337867dc64ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `aa579a984eb2` · [字段定义](../../DATASET.md)*

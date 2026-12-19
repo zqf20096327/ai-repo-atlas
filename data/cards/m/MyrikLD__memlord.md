@@ -1,10 +1,10 @@
 # MyrikLD/memlord
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/MyrikLD/memlord) · 组织维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/MyrikLD/memlord) · 个人维护
 
-**自托管多用户 MCP 记忆服务器，供个人与团队使用**
+**自托管 MCP 记忆服务器：为个人与团队持久化 LLM 记忆**
 
-基于 PostgreSQL + pgvector 的自托管 MCP memory server，面向个人与团队。提供 11 个 MCP 工具（store/retrieve/recall 等），检索采用 BM25 与向量 KNN 并行、经 RRF 融合的混合搜索；本地 ONNX 嵌入模型（paraphrase-multilingual-MiniLM-L12-v2）随服务分发，无需外部 API。支持多用户隔离、共享工作区、OAuth 2.1、Web UI 全 CRUD 与 JSON 导入导出；含 'dream' 整合流程，由客户端 LLM 驱动合并近似记忆（非破坏性）。限制：需 Python 3.12、PostgreSQL ≥15（pgvector）与 uv；记忆为手动显式存储，非自动抽取。
+基于 FastMCP 的自托管记忆服务器，通过 MCP 协议向客户端 LLM 提供 11 个工具（存储、检索、按标签搜索、更新、删除等）。检索采用 BM25 全文与 pgvector 向量 KNN 并行执行、经 Reciprocal Rank Fusion 融合；嵌入用内置本地 ONNX 模型，无需外部 API。支持多用户隔离、共享工作区、OAuth 2.1 授权、Web UI 管理与 JSON 导入导出，保存前自动去重，存储依赖 PostgreSQL ≥15 与 pgvector。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- BM25 + 向量 KNN 经 RRF 融合的混合搜索
-- 11 个 MCP 工具，含自然语言时间检索与 dream 整合流程
-- 多用户隔离 + 邀请制共享工作区 + OAuth 2.1 内置授权服务器
-- 本地 ONNX 嵌入零配置，渐进式披露降低 token 用量
+- 11 个 MCP 工具覆盖记忆的存取、搜索与工作区管理
+- BM25 + pgvector 向量 KNN 双路检索，RRF 融合排序
+- 本地 ONNX 嵌入模型随服务附带，零外部 API 配置
+- OAuth 2.1 进程内授权服务器与多用户工作区隔离
 
 ## 适用场景
 
-- 为 Claude 等 MCP 客户端提供持久化记忆存储与检索
-- 团队共享知识库，按工作区隔离权限
-- 通过 Web UI 浏览、编辑、导出记忆数据
+- 为 Claude Code 等 MCP 客户端接入持久化长期记忆
+- 团队共享知识库：成员各自私有记忆加工作区共享
+- 本地自托管管理 LLM 对话记忆，浏览器端 CRUD 与导出
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L4:  Self-hosted MCP memory server for personal use and teams
 > L24: - 🛠️ **11 MCP tools** — store, retrieve, recall, list, search by tag, get, update, delete, move, list workspaces, d
+> L28: - 🐘 **PostgreSQL** — pgvector for embeddings, tsvector for full-text search
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7f7e253ede55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5fe5104cb11f` · [字段定义](../../DATASET.md)*

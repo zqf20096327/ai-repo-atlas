@@ -1,10 +1,10 @@
 # itallstartedwithaidea/ContextOS
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/itallstartedwithaidea/ContextOS) · [官网](https://itallstartedwithaidea.com/work/contextos/) · 个人维护 · 中文 README
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/itallstartedwithaidea/ContextOS) · [官网](https://itallstartedwithaidea.com/work/contextos/) · 个人维护
 
-**面向 AI agent 的统一 MCP 上下文管理与编排平台**
+**为 AI agent 提供记忆/路由/规划能力的统一 MCP 服务器与 CLI**
 
-以单个 pip 安装的 MCP 服务器 + CLI 形式提供 AI agent 的上下文工程层：整合七个开源项目（MCP servers、ragflow、Prompt-Engineering-Guide、context7、claude-mem、composio、get-shit-done、context-hub）的能力，并在 v0.2.0 加入认知层（主动遗忘、推理深度校准等六原语）、按数据变动率分级的检索路由（live/warm/cold）、自愈索引生命周期管理器（事件驱动重建、漂移检测、熔断）、分层记忆与混合检索。面向构建 agent 的开发者，需 Python 3.10+。
+以 Python 包形式安装的 MCP 服务器与 contextos 命令行工具，为 AI agent 提供上下文管理：14 个 MCP 工具、SQLite 文件记忆存储与关键词检索、按数据变化频率分类的检索路由、计划版本与回滚、带缓存与重试的工具执行器，以及响应前规则式检查钩子。当前为 alpha（0.2.1）；网页/文档搜索、向量与 BM25 索引、实体图等功能代码在位但尚未生效。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 六认知原语：主动遗忘、综合检测、矛盾保留等检索后推理操作
-- 按数据变动率（live/warm/cold）选择检索策略并自动回退
-- 事件驱动重索引、嵌入模型漂移检测与熔断器
-- 跨会话记忆分层（Hot/Warm/Cold）与实体图、混合检索
+- 单个 MCP 服务器提供 14 个工具
+- 记忆保存至 SQLite 并按关键词匹配检索
+- 按 Live/Warm/Cold 数据变化频率选择检索策略并自动回退
+- 计划版本管理与回滚、工具执行缓存与重试
 
 ## 适用场景
 
-- 为 AI agent 提供统一的 MCP 上下文服务端与 CLI
-- 管理跨会话记忆与多语料检索路由
-- 维护数据源索引的新鲜度与自动重建
+- 为接入 MCP 的 agent 提供跨会话记忆
+- 管理多数据源的检索索引新鲜度
+- 为 agent 执行过程提供计划版本与回滚
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: ContextOS is the **operating system layer for AI context** -- a single, unified MCP server and CLI that absorbs, ex
-> L90: The foundational standard for tool execution and context protocol. ContextOS adopts MCP as its native schema and is
+> L5: > **The unified context intelligence layer for AI agents.**
+> L21: **Working:** the MCP server (14 tools), the `contextos` command, memory saved to a SQLite file and searched by matc
+> L97: The foundational standard for tool execution and context protocol. ContextOS adopts MCP as its native schema and is
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `c9c5704832a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8cf83d4dfebc` · [字段定义](../../DATASET.md)*

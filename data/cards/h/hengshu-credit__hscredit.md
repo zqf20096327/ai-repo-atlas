@@ -2,15 +2,15 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
 
-**给信贷风控人员的全流程量化建模 Python 工具箱**
+**信贷风控人员的 Python 全流程工具箱：分箱建模到 Excel 报告**
 
-面向金融风控策略与模型人员的 Python 库，覆盖数据探索（IV/KS/PSI、Vintage、Roll Rate）、分箱与 WOE 编码、组合特征筛选、逻辑回归与评分卡（含 PMML 导出）、XGBoost/LightGBM 等集成模型、Optuna 超参搜索、SHAP 解释、规则评估与挖掘，以及多 Sheet Excel 报告生成。分箱、编码、筛选组件兼容 sklearn Pipeline 接口，分析结果以中文指标、表格和图表返回，另提供 SQL/NoSQL 数据接入。支持 Python 3.9–3.14，按需可选依赖分 extras 安装。
+面向信贷风控策略与建模人员的开源 Python 工具箱，覆盖数据接入与探索、17 种一维分箱与二维交叉分箱、9 种编码器、特征筛选、评分卡与机器学习建模（LR/XGBoost/LightGBM/CatBoost/TabPFN）、规则挖掘与策略置换回测，并可直接生成四类标准 Excel 评审报告。提供 pip 安装、Web 工作台（FastAPI）与 8 个可自然语言调用的 Agent Skills 三种使用方式。发布版支持 Python 3.9–3.15，内置 11 万笔放款订单样本数据集；Boosting、调参、表格神经网络与数据库驱动按需扩展安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- EDA、分箱编码、筛选、评分卡、建模、规则分析与 Excel 报告贯通一套工作流
-- 分箱/编码/筛选组件兼容 sklearn Pipeline，支持 fit(X, y) 或 target 指定标签列
-- 支持 XGBoost/LightGBM/CatBoost/NGBoost 与 ResNet/FTTransformer/TabM 等 net 模型
-- 评分卡含完整 points 表、PMML 导出；报告支持条件格式、透视表与超链接
+- 17 种一维分箱方法与二维交叉分箱，切点选择建模为带约束的优化问题（OR-Tools CP-SAT）
+- 评分卡可导出分值表与 PMML，模型预测支持 SHAP 与原因码解释
+- 四类标准评审报告一行代码导出 Excel，支持多级表头与原生透视表
+- 8 个 Agent Skills 与 Web 工作台提供自然语言与浏览器两种调用入口
 
 ## 适用场景
 
-- 信贷场景下做特征分箱、WOE 编码与评分卡建模
-- 评估风控规则的置入置出与策略迭代效果
-- 生成变量/模型/策略的中文 Excel 评审报告
-- 对模型做 SHAP 解释、原因码与反事实分析
+- 信贷评分卡开发与特征分箱筛选
+- 风控策略上线前的置换回测与增量影响评估
+- 生成可直接评审交付的 Excel 分析报告
+- 通过自然语言让 AI 调用工具完成风控分析
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L14: hscredit（衡枢真信）将数据探索、分箱编码、特征筛选、评分卡与机器学习、规则分析和 Excel 报告串成一套工作流。分箱、编码和筛选组件兼容 sklearn Pipeline，分析结果以中文指标、表格和图表返回。
-> L38: |模型训练|RandomForest、ExtraTrees、GradientBoosting、XGBoost、LightGBM、CatBoost、NGBoost、校准、自定义损失与完整评估|模型与报告|
-> L40: |模型可解释性|全局重要性、SHAP 分布与依赖、单样本贡献、原因码与反事实分析|模型解释|
+> L22: **hscredit（衡枢真信）** 是面向信贷风控的开源 Python 工具箱，涵盖数据接入与探索、特征分箱与编码、变量筛选、评分卡与机器学习建模，以及规则挖掘与策略回测。工具箱支持模型调优、评估与解释，可生成风控图表和 Exc
+> L36: - **平台与 Agent。** Web 工作台可直接划分样本、编辑规则树、比较模型、导出报告，并将模型或规则集发布为预测 API。8 个 Agent Skills 将分箱、筛选、建模、回测、绘图和报告封装为可通过自然语言调用的操
+> L107:  风控平台 浏览器工作台&nbsp;·&nbsp;FastAPI 数据集划分、变量 EDA、规则挖掘、模型选型、三方数据测试、在线预测服务
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `94dfaa38187b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `66ddb02897fa` · [字段定义](../../DATASET.md)*

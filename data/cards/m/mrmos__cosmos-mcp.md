@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrmos/cosmos-mcp) · [官网](https://www.npmjs.com/package/cosmos-mcp) · 个人维护
 
-**给 AI 客户端用的 cosmos.so 非官方 MCP 服务器：搜索与收藏视觉素材**
+**让 AI 客户端搜索 Cosmos 并构建 moodboard 的 MCP 服务器**
 
-cosmos.so 视觉发现站的非官方 MCP 服务器，让 Claude、Cursor 等 MCP 客户端中的 agent 通过 30+ 工具搜索公共元素/合集/用户、以图找相似图、浏览策展合集，并在认证后创建合集、保存与整理元素。读取无需配置；写操作复用用户自己的浏览器会话 Bearer token，无 OAuth 与权限范围。关键限制：Cosmos 无公开 API，服务器调用其私有 GraphQL 端点，端点变更即可能失效；通过 npx 分发，需自担 ToS 风险。
+非官方的 cosmos.so MCP 服务器：让 Claude、Cursor 等本地 MCP 客户端通过 36 个工具搜索与浏览 Cosmos 的图片内容，并以浏览器会话令牌登录后保存元素、创建和管理 moodboard 集合。搜索浏览无需账号，保存类操作需通过 DevTools 提取 bearer token 登录。Cosmos 官方不提供 API，本项目调用其网页私有 API，接口变更时服务器会失效；项目与 Cosmos 无官方关联。npm 包分发，Claude Desktop 另提供 .mcpb 扩展。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ cosmos.so 视觉发现站的非官方 MCP 服务器，让 Claude、Cursor 等 MC
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 30+ MCP 工具覆盖搜索、以图找相似、合集创建与整理、账户操作
-- 搜索与浏览无需认证，写操作复用浏览器会话 token
-- cosmos_view_images 将元素作为真实图像返回供模型查看
-- npx 一条命令接入 Claude Code，统一 JSON 配置支持任意 MCP 客户端
+- 36 个 MCP 工具，其中 18 个无需登录即可搜索与浏览
+- 用浏览器会话 token 登录后可保存元素并创建私有集合
+- 内置 moodboard 提示词，按 brief 自动生成并保存 moodboard
+- 以图卡形式向模型展示检索到的图片
 
 ## 适用场景
 
-- 让 Claude/Cursor 中的 agent 按一句话自动搭建视觉情绪板
-- 从一张图出发找视觉相似素材并整理进合集
-- 把已保存的素材归档整理到既有合集
+- 让 Claude/Cursor 从 Cosmos 检索图片素材做视觉参考
+- 对话式生成 moodboard 并保存到 Cosmos 私有集合
+- 整理一周内保存的图片并自动归入合适集合
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ cosmos.so 视觉发现站的非官方 MCP 服务器，让 Claude、Cursor 等 MC
 
 ## 证据(README 行号)
 
-> L7: **Build moodboards with an AI agent.** cosmos-mcp is an unofficial Model Context Protocol server for cosmos.so, the 
-> L33: The server gives an agent tools for that model. In one turn, an agent can:
-> L231: The server speaks MCP over stdio. Anything on stdout that is not a JSON-RPC frame corrupts the protocol, so log to
+> L7: cosmos-mcp lets an AI agent search cosmos.so and build moodboards there. Cosmos is a site where people collect image
+> L118: 18 of the 36 tools work signed out. The tools with "Yes" in the Sign-in column need a credential. If you call one 
+> L195: - Which clients does it support? Any MCP client that starts servers as a local command.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `15eff3812804` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6130df3393fd` · [字段定义](../../DATASET.md)*

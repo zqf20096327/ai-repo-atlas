@@ -2,9 +2,9 @@
 
 ⭐ 30 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pyk-boo/ai-interview-helper) · [官网](https://pyk-boo.github.io/ai-interview-helper/) · 个人维护
 
-**开源 AI 面试助手：语音与截图实时生成答题**
+**面向求职者的实时 AI 面试辅助桌面应用**
 
-Electron 桌面应用，站在求职者一侧的面试副驾驶：通过 Whisper（经 Groq/OpenAI 或 Gemini）实时转录面试官提问并自动生成回答，快捷键截图发给视觉模型解答编程题、SQL 与系统设计题；区分系统音频与麦克风以只回应面试官。支持 Groq、Claude、Gemini、GPT、DeepSeek、GLM 及本地 Ollama 七类提供方，API key 仅存本机、无后端。Windows 提供安装包与便携 exe，macOS/Linux 需从源码运行（Node.js 18+）。README 声明仅用于学习与模拟面试。
+Electron 桌面应用，定位为候选人一方的面试辅助工具：通过 Whisper 转录面试官提问并生成回答，支持热键截图交给视觉模型解答编程题、SQL、图表与选择题；可区分系统音频中的面试官声音与自己的麦克风，支持粘贴简历生成第一人称个性化回答，多语言回复。提供 7 个 AI 提供商接入与限速自动回退，API key 仅存本地。Windows 提供安装包与便携版，macOS/Windows 可从源码运行，需 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Electron 桌面应用，站在求职者一侧的面试副驾驶：通过 Whisper
 
 ## 能力要点
 
-- Whisper 实时语音转写并自动生成回答
-- 快捷键截图交视觉模型解编程/SQL/系统设计题
-- 7 个 AI 提供方可选，含本地 Ollama 离线运行
-- API key 仅存本地，无遥测、无后端
+- 语音转文字（Whisper）+ 自动/手动两种作答模式
+- 热键截图发送视觉模型解答 LeetCode/HackerRank 等编程题
+- 面试官系统音频与本人麦克风的说话人分离
+- 7 个 AI 提供商接入，含本地 Ollama 离线运行
 
 ## 适用场景
 
-- 技术面试中实时听取提问并获得参考回答
-- 对屏幕上的 LeetCode/HackerRank 题目截图求解
-- 粘贴简历与目标岗位，生成第一人称个性化回答
-- 用 Ollama 本地模型离线运行，零成本使用
+- 模拟面试练习生成参考答案
+- 在线笔试时对屏幕上的编程题获取解题思路
+- 面试前粘贴简历让回答基于个人经历生成
+- 无付费 API 时用 Ollama 本地模型离线练习
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L21: **AI Interview Helper** is a free, open-source AI interview copilot (an AI assistant on the candidate's side, not a
-> L42: |🎙 **Voice → answer**|Real-time speech-to-text (Whisper via Groq / OpenAI, or Gemini). Answers automatically when t
+> L45: |🔀 **7 AI providers**|Groq, Anthropic Claude, Google Gemini, OpenAI GPT, DeepSeek, Z.ai GLM, local Ollama, with aut
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `2310698cd3f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d4c0a485f9c8` · [字段定义](../../DATASET.md)*

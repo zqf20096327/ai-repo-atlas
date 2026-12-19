@@ -1,10 +1,10 @@
 # Surething-io/cockpit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护 · 中文 README
 
-**面向开发者的开源 Claude Code GUI，支持多 LLM 引擎与多项目并行会话**
+**自托管的 AI 编程驾驶舱：多模型并驱、全程可审查**
 
-基于 Claude Agent SDK 构建的 web 客户端-服务器架构工作台：默认接入 Claude，可在标签页中并行打开 Codex、Grok Build、DeepSeek、GLM、Kimi 或本地 Ollama 会话。内置 xterm.js 终端、Chrome 浏览器控制、PostgreSQL/MySQL/Redis 查看面板、行级代码评论回传 AI、内置斜杠技能（/qa /spec /cr 等）、定时任务与持久化子代理（Bots）。API key 本地存储，无遥测，可自托管到共享开发机供团队使用。需 Node ≥ 22.19，无原生桌面应用。
+OpenCockpit 是一个开源、自托管的 AI 编程 Cockpit，基于 Claude Agent SDK 与内嵌 Pi coding agent 构建。同一界面以多标签并排运行 Claude、Codex、Grok Build、DeepSeek、GLM、Kimi、Ark、百炼及本地 Ollama 等 9 种引擎，agent 可操作已登录的 Chrome 浏览器（经 Bridge 扩展）、PostgreSQL/MySQL/Redis/Neo4j 数据库与代码图（CodeGraph），每次工具调用（含 Bash）生成本地快照与 diff。提供桌面应用（macOS/Windows）、手机 UI 与局域网/Tailscale 远程访问；无遥测，密钥留在本机。要求 Node.js ≥22.19、Git，默认引擎依赖 Claude Code CLI；Windows 支持为实验性。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 7 种引擎并排标签会话：Claude、Codex、Grok Build、DeepSeek、GLM、Kimi、Ollama
-- Smart Bubbles：Chrome、PostgreSQL、MySQL、Redis 可由 agent 驱动
-- CodeMap 与 CodeGraph：基于 tree-sitter 索引的调用图浏览与影响分析
-- web 客户端-服务器架构，可自托管供团队多浏览器访问
+- 多模型原生接入：API key 或 coding-plan key 即用，无需逐家装 CLI
+- 每次工具调用（含 Bash）本地快照，支持逐调用/逐轮 diff 与行内评论回传
+- agent 可驱动已登录 Chrome 标签页与 PostgreSQL/MySQL/Redis/Neo4j
+- CodeGraph 与 Code Map 呈现调用关系、变更影响与共编历史
 
 ## 适用场景
 
-- 多个项目并行跑 AI 编码会话并统一管理
-- 团队在共享开发机上自托管，各自通过浏览器接入
-- 让 agent 直接操作浏览器与数据库完成开发闭环
-- 用内置 /cr /spec 等技能规范 AI 编码流程
+- 在同一界面并排对比不同模型对同一任务的回答
+- 让 agent 修改代码时逐步审查每个变更快照
+- 通过手机或远程网络访问本机的编程会话
+- 用 /bot 子代理与定时任务编排多会话工作流
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L19: > **OpenCockpit is the open Claude Code GUI for any LLM** — an IDE-like workbench for the whole dev loop. Run multi
-> L31: Cockpit is the instrument panel. It does **not** replace Claude Code; it stands on top of the official Agent SDK an
+> L19: > **OpenCockpit is an open-source, self-hosted AI coding Cockpit.** Run any model — Claude, Codex, Grok Build, Deep
+> L31: - **any model runs natively** — paste an API key or a coding-plan key; no vendor CLI to install per model;
+> L128: Next.js 16 · React 19 · TypeScript · TailwindCSS · xterm.js · node-pty · Shiki · tree-sitter (WASM) · i18next · Cl
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b5398c1dd570` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ce2943c6e01` · [字段定义](../../DATASET.md)*

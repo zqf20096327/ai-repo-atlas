@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brainlife/ezbids) · [官网](https://brainlife.io/ezbids) · 组织维护
 
-**神经科学数据到 BIDS 标准的转换工具，本地去标识**
+**神经科学数据半自动转换为 BIDS 标准，含本地 AI 导入器**
 
-ezBIDS 将神经生理（EEG/MEG/iEEG/NIRS/EMG）、神经影像（MRI/PET）与显微数据转换为 BIDS 标准结构。提供三种使用方式：brainlife.io 网页服务、Electron 桌面应用（beta，Mac 构建测试）与 aimport Python CLI。转换由启发式生成初猜结构，用户在界面中核对修改；本地模式数据不出机器，去标识（去脸、日期平移、标识符剥离），可选 AI agent 仅读取去标识后的纯文本，无 AI 时由内置启发式完成工作。
+ezBIDS 将神经生理（EEG/MEG/iEEG/NIRS/EMG）、神经影像（MRI/PET）与显微数据转换为 BIDS 标准结构，提供三种形态：brainlife.io 网页服务、Electron 桌面应用与 aimport Python CLI。流程为启发式规则生成 BIDS 首选结构，用户在浏览器中核验修改；aimport 含可选 AI agent（仅读取脱敏文本，无模型时由启发式规则工作）、去标识（去脸、日期偏移、剔除标识符）与 BIDS v1.11.2 校验。桌面端与 aimport 均为 beta，需从源码构建。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@ ezBIDS 将神经生理（EEG/MEG/iEEG/NIRS/EMG）、神经影像（MRI/PET）与
 ## 能力要点
 
 - 三种使用方式：网页服务、Electron 桌面应用、aimport CLI
-- 可选 AI agent 仅读取去标识后的纯文本，无 AI 时由内置启发式完成
-- 去标识管线：去脸、标识符剥离、日期平移，输出须通过 BIDS v1.11.2 校验
-- 支持 MRI/PET/多格式显微与电生理数据，含 Neuroglancer 等查看器
+- 本地数据不上传，AI 模型可选且仅见脱敏文本
+- 支持 MRI/PET、OME-TIFF/CZI 等显微格式与 EEG/MEG 等多种记录格式
+- 输出通过 BIDS validator 校验后方可上传
 
 ## 适用场景
 
-- 将实验室扫描仪导出的 DICOM 转成 BIDS 数据集
-- 上传 OpenNeuro 前对数据去标识并校验
-- 院内敏感数据的本地化 BIDS 转换
+- 将扫描仪或电生理记录数据半自动整理为 BIDS 数据集
+- 在本地完成去标识化后再上传 OpenNeuro 等开放库
+- 机构内部署避免原始数据出站
 
 ## 场景标签
 
- · 领域:神经科学/科研数据处理
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: The secure, semi-automated mapping of neuroscience data (neurophysiology, neuroimaging and microscopy) to the Brain 
-> L17: check and the BIDS validator before anything can be uploaded, and you review every decision. The AI model is
-> L41: Unlike other BIDS converters, ezBIDS eliminates the need for coding and command line interfaces (CLI), doing the bu
+> L38: - **aimport** (`aimport/`, beta), a local importer that runs on your own computer with an optional AI agent and de-
+> L69: aimport (`aimport/`, brainlife.io/aimport) is the local, agentic alternative, in **beta: run it from source today; 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6c6c4c1fe149` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6d914f894b2d` · [字段定义](../../DATASET.md)*

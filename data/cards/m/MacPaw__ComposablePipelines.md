@@ -2,9 +2,9 @@
 
 ⭐ 30 · Swift · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/MacPaw/ComposablePipelines) · 组织维护
 
-**Swift 声明式 AI 管道 DSL：编写、编译与执行中间表示框架**
+**Swift 开发者的 AI 管线组合 DSL、IR 与编译器包**
 
-MacPaw 开源的 Swift 6.1+ 包，将 AI 管道分为三层：result-builder 声明式前端、Codable AST 中间表示、可插拔 Executor 后端。前端管道经 lowering 生成 AST，编译器分析 @State 数据依赖并产出执行图，由 walker 解释执行，支持基于 epoch 的增量重执行、循环与分支等原生控制流。自带 MockExecutor 与 OpenAIChatExecutor（可连任意 OpenAI 兼容端点），并提供 cp-demo 三步管道示例与 cp-agent 工具调用编码代理示例。模型与工具步骤全部委托给用户实现的 Executor，运行于 macOS 14+/iOS 17+/Linux，依赖仅 Foundation 与 swift-syntax。本仓库为只读镜像，上游为闭源 Elix 工具链。
+以 Swift package 形式提供的 AI 管线中间表示与编译器：声明式 DSL（result-builder 语法）降级为 Codable AST，编译器依据 @State 槽位的数据依赖推导执行图，walker 解释器以 epoch 增量重执行运行该图，模型与工具步骤通过 Executor 接口委托给用户提供的后端。自带 MockExecutor 与面向 OpenAI 兼容端点的 OpenAIChatExecutor，并附带 cp-demo 与 cp-agent 示例。运行需 Swift 6.1+ 工具链，支持 macOS 14+/iOS 17+/Linux。本仓库是 MacPaw 专有 AI 引擎 Elix 的开源镜像层。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ MacPaw 开源的 Swift 6.1+ 包，将 AI 管道分为三层：result-builder 声
 
 ## 能力要点
 
-- SwiftUI 风格 result-builder DSL，声明式编写 AI 管道
-- Codable AST 作为中间表示与客户端/后端边界（线格式）
-- 编译器从 @State 数据依赖推导执行图，walker 支持 epoch 增量重执行
-- Executor 后端可插拔，内置 MockExecutor 与 OpenAIChatExecutor
+- 声明式 DSL 降级为 Codable AST，编译器自动推导执行图
+- 基于 epoch 的增量重执行，跳过未变更的图前缀
+- Executor 接口自定义运行时，walker 自身不运行模型
+- 附带 AI coding agent 安装的 skill 安装脚本
 
 ## 适用场景
 
-- 用声明式 DSL 构建含循环、分支与工具调用的 AI agent
-- 在客户端生成管道 AST、发送到远端后端编译执行
-- 接入本地模型或任意 OpenAI 兼容端点运行管道
+- 在 Swift/iOS 应用中用声明式 DSL 组合多步 AI 流程
+- 构建工具调用型 agent（循环、分支作为管线原语）
+- 将管线 AST 作为客户端与后端间的线上传输格式
+- 接入任意 OpenAI 兼容端点运行 draft→revise→polish 等管线
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ MacPaw 开源的 Swift 6.1+ 包，将 AI 管道分为三层：result-builder 声
 
 > L9: **An intermediate representation and compiler for AI pipelines in Swift.**
 > L79: - **Bring your own runtime.** The walker never runs a model itself; it calls an `Executor` you
-> L81:  tests, and a Foundation-only `OpenAIChatExecutor` talks to any OpenAI-compatible endpoint.
+> L68: Composable Pipelines is the open authoring, IR, and compiler layer of **Elix**, MacPaw's
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `55c79dcabf5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `87b09bc332f8` · [字段定义](../../DATASET.md)*

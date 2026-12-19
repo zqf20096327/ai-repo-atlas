@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/universokobana/kobana-cli) · [官网](https://www.kobana.com.br/ia/cli) · 组织维护
 
-**面向人类与 AI agent 的巴西多银行金融操作命令行工具**
+**面向人类与 AI agent 的 Kobana 七款金融产品命令行客户端**
 
-Kobana 七个产品 API 的统一命令行客户端，单个二进制覆盖银行网关（40+ 银行的 boleto/Pix/TED 与对账）、财务后台、自动开票、邮件 agent 收件箱、催收、仪表盘和 Kadu AI agent。为终端与 agent 场景设计：结构化 JSON 输出、schema 自省、dry-run、自动分页；各产品独立凭证，支持 OAuth+PKCE 浏览器登录、环境变量 token 与 client credentials，token 自动刷新并加密存储。
+单一二进制的 CLI，封装 Kobana 七个独立 API 产品：银行网关（40+ 银行的 boleto/Pix/TED 与对账）、智能财务、自动计费、带 agent 的收件箱、催收、仪表盘与 AI 财务 agent Kadu。为人类与 AI agent 设计：结构化 JSON 输出、schema 内省、dry-run 与自动分页；聚合类 endpoint 返回总计以减少 agent 上下文占用。各产品凭证互不通用，均来自 Kobana 账户；支持 OAuth+PKCE 浏览器登录、token 环境变量与 client credentials。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Kobana 七个产品 API 的统一命令行客户端，单个二进制覆盖银�
 
 ## 能力要点
 
-- 单一二进制接入七个产品 API，含 40+ 银行的支付/收款/转账/对账操作
-- 面向 agent 的设计：JSON 输出、schema 自省、dry-run、自动分页、aggregates 端点减少上下文占用
-- OAuth+PKCE 浏览器登录与 token 环境变量两种认证路径，凭证按产品加密存储
-- 多渠道安装：脚本、apt/dnf/zypper、Homebrew、WinGet、Nix、预编译二进制、源码编译
+- 一个二进制访问七个产品 API，命令格式统一为 kobana <produto> <recurso> <metodo>
+- 面向 AI agent 的设计：JSON 输出、schema 内省、dry-run、自动分页
+- 安装途径覆盖脚本、apt/dnf/zypper、Homebrew、WinGet、npm、Nix、预编译二进制与源码构建
+- 多语言安装脚本消息（pt/en/es）与二进制签名、GitHub Artifact Attestations 校验
 
 ## 适用场景
 
-- 在终端直接查询余额、发 boleto、走 Pix 和 TED 转账
-- 让本机或 CI 中的 AI agent 以 JSON 方式调用银行与财务 API
-- 管理订阅计费、催收流程与欠款恢复
-- 通过 Kadu agent 运行组织定义的财务自动化任务
+- 在终端读取银行流水与余额、发起 Pix/TED 支付与 boleto 出票
+- 让本地 AI agent 通过 token 或已存凭证调用银行与财务接口
+- 管理订阅计费与催收流程，用 dry-run 预览操作
+- 运行组织技能库中的 Kadu 财务 agent 任务并查看执行日志
 
 ## 场景标签
 
- · 领域:金融/开发者工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `b5a27271c2b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b7e32ec1d277` · [字段定义](../../DATASET.md)*

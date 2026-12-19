@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/TsLu1s/tsforecasting) · 个人维护
 
-**面向数据科学家的自动化时间序列预测框架**
+**时间序列预测自动化框架：多模型评估、选优并输出预测区间**
 
-Python 库形式的自动化时间序列预测流水线，整合 SKLearn、AutoGluon、CatBoost、XGBoost 等多种回归模型，按预处理、特征工程、超参优化、模型评估、预测五段组织。采用 Expanding Window 方式滚动评估并自动选择最优模型，支持 MAE/MAPE/MSE 指标选择。提供 80%/90%/95%/99% 四档覆盖率、ensemble/quantile/conformal/gaussian 四种方法的预测区间，另含 Builder 配置模式、时序变换与树模型特征选择辅助方法。适用于任意含 DateTime 与目标列的表格数据。经 pip 从 PyPI 安装。
+TSForecasting 是一个 Python 库，把时间序列预测流程组织为预处理、扩展窗口评估、模型选择、预测四个阶段：将序列转为滞后特征监督表，在无泄漏的扩展窗口上评估 RandomForest、XGBoost、CatBoost、AutoGluon 等回归模型，按 MAE/MAPE/MSE 汇总排行榜并选优，最终用最优模型生成多步预测。支持 80%-99% 四档覆盖水平的预测区间（ensemble/quantile/conformal/gaussian 四法），可通过 ModelRegistry 注册 scikit-learn 风格的自定义模型。通过 PyPI 安装，要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 库形式的自动化时间序列预测流水线，整合 SKLearn、AutoG
 
 ## 能力要点
 
-- 整合 SKLearn/AutoGluon/CatBoost/XGBoost 等多模型的自动化预测流水线
-- Expanding Window 滚动评估并自动选择最优模型
-- 四档覆盖率、四种方法（ensemble/quantile/conformal/gaussian）的预测区间
-- 附带 Builder 配置模式、make_timeseries 变换与树模型特征选择辅助方法
+- 四阶段 pipeline：预处理、无泄漏扩展窗口评估、模型选择、预测
+- 四种预测区间估计方法（ensemble/quantile/conformal/gaussian）与四档覆盖水平
+- ModelRegistry 支持注册任意 scikit-learn 风格 fit/predict 模型
+- history() 返回跨窗口与 horizon 的详细性能指标
 
 ## 适用场景
 
-- 在表格时间序列数据上自动训练并比较多种预测模型
-- 生成带不确定性区间的未来预测
-- 分析各模型在不同窗口与预测步长上的表现
+- 对表格化时间序列数据自动训练并挑选最优预测模型
+- 为预测结果生成带置信区间的多步预报
+- 在扩展窗口上做无前视泄漏的模型评估对比
 
 ## 场景标签
 
-`数据分析` `MLOps` · 领域:效率与自动化
+ · 领域:数据科学/时间序列预测
 
 ## 证据(README 行号)
 
 > L12: The `TSForecasting` project offers a comprehensive and integrated pipeline designed to Automate Time Series Forecas
-> L57: The pipeline follows a straightforward workflow: configure parameters, fit the model across expanding windows, eval
+> L14: The architecture design includes five main sections: data preprocessing, feature engineering, hyperparameter optimi
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d6b50bec5d53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `56800ca329e4` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/hansololz/autowright) · [官网](https://autowright.ai) · 个人维护
 
-**让 AI agent 把日常桌面任务写成 Python 脚本并本地定时运行**
+**用自然语言描述任务、AI 生成脚本并定时执行的桌面自动化应用**
 
-面向 macOS/Windows 的开源桌面自动化应用：用户用自然语言描述重复任务，由外部 CLI agent（Claude Code、Codex、Gemini CLI、OpenCode）将其生成为 Python 步骤脚本加 YAML 清单，本地 cron 式调度器在后台按触发器执行，AI 只参与任务编写不参与运行。任务以文件夹中 YAML/Python 文件存储，密钥存系统密钥库，支持草稿隔离、版本回滚、CLI 与任务市场。Linux AppImage 不稳定。
+面向 macOS 和 Windows 的开源桌面自动化应用：用户用英文描述周期性任务，由外部 agent（Claude Code、Codex、Gemini CLI、OpenCode）将其写成 Python 脚本与 YAML 清单，本地 cron 式调度器随后在用户机器上按触发器运行。AI 仅在编写或编辑任务时参与，不接触执行过程。每个任务的批准编辑形成新版本，草稿隔离运行，任务间保留状态并可回滚快照。提供 CLI、任务市场、导出导入，机密存于系统密钥库，数据默认不出本机。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自然语言描述任务，由 Claude Code/Codex/Gemini CLI/OpenCode 生成 Python 脚本
-- 本地 cron 式调度器后台执行，AI 不参与运行
-- 任务为文件优先（YAML+Python），密钥存 OS 密钥库，支持快照回滚
-- 提供 CLI、任务市场与 .autowright 归档导入导出
+- 自然语言描述任务，agent 生成 Python 脚本 + YAML 清单后本地定时执行
+- 每次批准编辑形成新版本，草稿隔离运行，支持快照回滚
+- 任务以 YAML+Python 文件形式存于磁盘，机密存 OS 密钥库
+- 提供完整 CLI 与可发布/安装共享任务的市场
 
 ## 适用场景
 
-- 把'每个工作日 8 点拉取日历发到 Discord'这类重复任务自动化
-- 离线场景下用 OpenCode 指向本地 Ollama 模型生成任务
-- 通过 CLI 在无头机器上管理自动化任务
+- 每个工作日定时拉取日程并推送到 Discord 频道
+- 把重复的手工桌面操作写成定时脚本自动执行
+- 在无头机器上通过 CLI 管理定时自动化任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: recurring task in plain English, an AI agent (Claude Code, Codex, Gemini CLI, or OpenCode)
-> L9: writes it as Python scripts, and a local cron-style scheduler runs those scripts on your
-> L36: 2. Your agent (Claude Code, Gemini CLI, Codex, or OpenCode) writes the job as a set of Python
+> L7: Autowright is an open-source desktop automation app for macOS and Windows. You describe a
+> L10: machine from then on. The AI is only involved when you write or edit a task. It never
+> L11: touches a run.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `266eb31a7ae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `125a522d29cb` · [字段定义](../../DATASET.md)*

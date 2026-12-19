@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/dalaofei1154/ai-cognition-sphere) · [官网](https://ai-cognition-sphere.ai-cognition-sphere.workers.dev/) · 个人维护 · 中文 README
 
-**可交互的 AI 认知结构图谱：从生成式 AI 到物理 AI 的概念导航**
+**面向 AI 学习者的双语 3D 星图：201 个概念的认知地图**
 
-一个基于 Three.js/WebGL 的交互式双语认知地图：以 3D 球体组织 179 个概念节点、8 个认知层级与 215 条语义关系，从表层可见能力向内推进到模型机制、生产系统、物理行动、失效条件、基础理论与未解边界。每个节点提供定义、作者诠释、实践意义、待续问题、编辑状态与参考来源，另带 50 节点作者路径、约 60 秒确定性导览、无需 WebGL 的可读索引，以及免安装免网络的离线版（单 HTML 文件，Windows/macOS 通用）。面向探索 AI 的学习者和有实践经验的从业者，内容与代码分离，支持社区贡献路径与修正。本地开发需 Node.js 22.13+。
+以 Three.js/WebGL 构建的可交互 3D 星图作品，将 201 个 AI 概念节点、8 个认知半径层与 270 条语义关系组织为球面结构，从表层能力逐层深入到失效条件、理论基础与未解问题。提供 30 秒 AITI 自评入口：在浏览器内选择做过的 AI 事项点亮节点，或复制生成的提示词交给所用 AI、粘贴 ACS-PATH 回复生成个人路线，可分享链接并保存海报。离线 ZIP 版无需安装、Node.js 或网络即可在 Windows/macOS 桌面浏览器打开；本地开发需 Node.js 22.13+ 并经 npm 运行。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 179 个概念节点、8 个认知层级、215 条语义关系的 3D 球体结构
-- 每个节点含双语定义、作者诠释、来源与编辑状态
-- 50 节点作者路径与约 60 秒确定性导览
-- 免安装的通用离线版与无需 WebGL 的可读索引
+- 201 个概念节点、8 层认知半径、270 条语义关系构成球面认知模型
+- AITI 自评：浏览器内勾选或粘贴 AI 生成的 ACS-PATH 回复生成个人路线
+- 每个节点含双语介绍、定义、来源与审阅日期，另有无需 WebGL 的可读索引
+- 离线 ZIP 版在 Windows/macOS 免安装、免网络运行
 
 ## 适用场景
 
-- 初学 AI 时获得整体认知结构与方向感
-- 查找并阅读 AI 概念的定义、诠释与参考来源
-- 有 AI 项目经验者对照作者路径检视自己的认知转折点
+- 作为初学者概览 AI 概念结构、获得方向感
+- 用 AITI 自评把自己做过的 AI 事项映射到个人学习路线
+- 双语文境下查阅概念定义与参考来源
+- 贡献个人路径或修正概念条目参与共建
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L70: - **179 concept nodes** spanning visible capabilities, building methods, model mechanisms, production systems, real
-> L75: - **Bilingual content and sources** for every node: definition, authorial interpretation, practical significance, a
+> L7: An AI cognition map you can enter. It begins with visible capabilities, then moves inward through models, systems, r
+> L62: - **201 concept nodes** spanning visible capabilities, building methods, model mechanisms, production systems, real
+> L77: - **Find my AITI in 30 seconds.** Pick at least three things you have done with AI to light up the corresponding st
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e6068c911bbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1b3dffa367a1` · [字段定义](../../DATASET.md)*

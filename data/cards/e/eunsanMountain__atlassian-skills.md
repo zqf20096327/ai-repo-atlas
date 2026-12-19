@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/eunsanMountain/atlassian-skills) · [官网](https://pypi.org/project/atlassian-skills/) · 个人维护
 
-**面向 LLM agent 的 Atlassian Server/DC 轻量命令行客户端**
+**面向 LLM agent 的 Atlassian Server/DC 令牌高效 CLI 工具**
 
-Python 实现的 CLI（命令 atls），对 Jira、Confluence、Bitbucket Server 执行操作并以紧凑输出降低 token 消耗，自称 mcp-atlassian 在 Server/DC 场景下的替代。Confluence 流程使用可移植 Markdown 与源绑定 cfxmark 证明，Jira 描述字段按字节保留。提供 atls setup 交互式向导，一次配置 URL、令牌（OS keyring 存储）并为 Claude Code、Codex、GitHub Copilot 安装 agent 技能；支持环境变量、keyring、1Password/pass/Bitwarden 命令等凭据来源与多 profile。
+将 mcp-atlassian 的 Jira、Confluence、Bitbucket Server/DC 操作重新实现为命令行工具，面向在 Atlassian 环境中工作的 LLM agent。宣称以紧凑输出替代 MCP 协议的 JSON 响应以降低令牌消耗，提供 Confluence XHTML 与 Markdown 的无损往返转换及 cfxmark 源绑定校验。通过 atls setup 交互向导一次配置 Claude Code、Codex、GitHub Copilot 三个 agent 的 URL、令牌与 Skill，令牌存于操作系统 keyring，附带 TTY 保护防止令牌经 agent 泄漏。不支持 Bamboo。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Python 实现的 CLI（命令 atls），对 Jira、Confluence、Bitbucket Server
 
 ## 能力要点
 
-- 紧凑输出，端到端 token 消耗对比 MCP 基线降低 91%（自称）
-- 一次 atls setup 向导同时配置 Claude Code + Codex + GitHub Copilot 技能
-- 凭据仅写入 OS keyring，向导拒绝非 TTY 输入防令牌泄入 LLM 上下文
-- 支持 keyring / 环境变量 / shell 命令（1Password、pass、Bitwarden）三类令牌来源
+- 以 CLI 替代 MCP 协议访问 Jira/Confluence/Bitbucket Server/DC，宣称端到端工作流 91% 令牌削减
+- Confluence XHTML↔Markdown 无损往返与源绑定 cfxmark 证明机制
+- atls setup 单次向导配置 Claude Code、Codex、GitHub Copilot 三个 agent
+- 令牌存于 OS keyring，支持环境变量与 1Password/pass/Bitwarden 命令 provider
 
 ## 适用场景
 
-- 让 Claude Code / Codex / Copilot agent 在 Server/DC 环境操作 Jira 与 Confluence
-- token 预算紧张时替代 MCP 方式访问 Atlassian
-- 用 CI 或 headless 环境变量方式管理多套 Atlassian 凭据
+- 在 Atlassian Server/DC 环境中让 AI agent 查询和更新 Jira 工单
+- 通过 agent 编辑 Confluence 页面而不破坏原有标记内容
+- 用 CLI 管理 Bitbucket Server 的 PR、评论与构建状态
 
 ## 场景标签
 
- · 领域:开发者工具/LLM agent 集成
+ · 领域:开发者工具/LLM agent 基础设施
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8bdfef6c8bbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bcf8c8e3dea5` · [字段定义](../../DATASET.md)*

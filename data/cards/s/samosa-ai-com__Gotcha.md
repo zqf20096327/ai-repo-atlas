@@ -2,9 +2,9 @@
 
 ⭐ 32 · Kotlin · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/samosa-ai-com/Gotcha) · [官网](https://samosa-ai.com/gotcha) · 组织维护
 
-**安卓端上 AI 副驾：自然语言驱动的全设备操作应用**
+**Android 全端侧 AI copilot：自然语言直接执行设备操作**
 
-单 APK 安装于 Android 11+ 的自包含应用：LLM 读取用户请求与实时设备上下文，从 100+ 设备控制工具（通话、短信、日历、文件、终端、屏幕自动化、root 等）中选取并执行真实操作。支持自带任意 OpenAI 兼容 API key（OpenAI/OpenRouter/Groq 或本地 llama.cpp/LM Studio/Ollama），密钥仅加密存于设备，也可登录 Samosa AI 免 key。提供 Monitor 只读与 Operator 全权两种模式，含敏感操作确认门与审计日志；文本提取在设备端完成，LLM 推理可云端或本地。限制：模型幻觉可能导致意外操作，官方建议从 Monitor 模式起步。
+一个在 Android 11+ 手机上独立运行的 AI copilot 应用：LLM 读取用户请求与实时设备上下文，从 100+ 内置 Android 工具中选择并执行真实操作（通话、短信、日历、文件、定位、截屏理解等），以文本或语音回报。模型侧采用 BYOK：填任意 OpenAI 兼容 /chat/completions 端点的 API key/Base URL/模型名，密钥加密存于本机不同步，也可登录 Samosa AI 免带 key。安全机制含能力分级、敏感操作确认门、命令拒绝清单与只增审计日志；支持 Monitor 只读与 Operator 全权限两种模式、悬浮球语音、屏幕圈选 Lens，并可经 Termux 获得 Linux 用户态 shell。APK 从 GitHub Releases 安装，也可源码编译。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 100+ 设备控制工具，自然语言驱动真实设备操作
-- 自带 API key（OpenAI/OpenRouter/Groq/本地 llama.cpp·LM Studio·Ollama），密钥设备端加密不同步
-- Monitor/Operator 双模式、敏感操作确认门与 append-only 审计日志
-- 支持 MCP Server 接入自定义工具、Termux Linux shell 工具
+- 100+ 设备控制工具：通话/短信/日历/文件/截屏自动化/root 等
+- Monitor（只读 30 工具）与 Operator（执行自动化）双模式可随时切换
+- 支持任意 OpenAI 兼容工具调用端点及本地 llama.cpp/LM Studio/Ollama 服务器
+- 能力分级、确认门、拒绝清单与 append-only 审计日志的安全设计
 
 ## 适用场景
 
-- 用一句话让手机代发短信、清理空间或查询屏幕内容
-- 通过悬浮球在任何应用上发起语音对话操作设备
-- 圈选屏幕内容复制、翻译或提问（文本提取端上完成）
+- 用一句话完成发短信、设闹钟、清理空间等日常手机操作
+- 悬浮球语音通话方式操控任意前台应用
+- 圈选屏幕内容进行复制、翻译或提问
+- 通过 Termux 在手机上跑脚本、装包、用 Python/git
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L5: **The world's first open-source AI copilot for Android — fully on-device, turning natural language into real device 
 > L17: Say *"text mom I'm running late"*, *"free up some space"*, or *"what's on my screen?"*. An LLM reads your request p
-> L19: Everything runs in **one self-contained app on your phone**. Bring your own API key (OpenAI, OpenRouter, Groq, or a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f206a5562577` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bce674d142c6` · [字段定义](../../DATASET.md)*

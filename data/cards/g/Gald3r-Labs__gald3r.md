@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
 
-**给多个 AI 编程工具共享的持久化任务/计划“大脑”引擎**
+**给 AI 编码工具提供共享任务板/持久记忆的引擎**
 
-在项目仓库中创建 .gald3er/ 目录，以纯 markdown 文件存放任务、bug、计划与约束，供 Claude Code、Cursor、Copilot 等 38 个 AI 编程工具读写同一份状态。提供确定性 CLI 引擎（零 LLM 调用）、平台 overlay 生成、无头驱动 Claude Code/Cursor 的自主流水线，以及对接 Ollama、LM Studio、OpenRouter 等本地/云端模型后端。分发形式为签名安装包（msi/pkg/tar.gz）与二进制压缩包，覆盖 Windows/macOS/Linux；桌面端含 Throne 控制中心与 IDE 编辑器（Intel Mac 不提供桌面应用）。Linux 桌面应用需自行安装 WebKit2GTK 4.1，安装器不运行 sudo。README 另宣告将推出 3D 化 AI 团队直播功能（COMING SOON）。
+gald3r 是一个 CLI 引擎，把任务、bug、约束与计划存入 PostgreSQL 项目板，供多个 AI 编码工具（Claude Code、Cursor、Copilot 等 22 个平台）读写，避免每个会话重复交代上下文。确定性引擎零 LLM 调用，支持 review 门控、验收清单、升级迁移与 headless 驱动工具执行自主流水线。以各平台预编译安装包分发，需 PostgreSQL 存储。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 38 个 AI 编程工具共享同一 .gald3er/ 任务板与约束文件
-- 确定性引擎执行常规流程，零 LLM 调用；无账号/服务器/数据库/Docker
-- gald3er platform install 一条命令为各平台生成 overlay
-- 支持 Ollama/LM Studio/OpenRouter/Unsloth 等本地与云端模型后端
+- PostgreSQL 共享任务板，跨多个 AI 编码工具读写任务/bug/约束/计划
+- 确定性引擎零 LLM 调用，支持 headless 驱动 Claude Code/Cursor 自主流水线
+- 支持 22 个平台，一条 gald3r platform install 命令生成对应文件
+- 提供 gald3r upgrade 升级迁移与备份机制
 
 ## 适用场景
 
-- 在 Cursor 里做计划、在 Claude Code 里继续编码而不丢上下文
-- 把任务、bug 与约束持久在 git 历史中供 AI 与团队成员读取
-- 用无头模式驱动 AI 编程工具跑自主流水线
+- 在 Cursor 与 Claude Code 之间保持同一份任务与约束
+- 管理无人值守的自主编码流水线与 review 门控
+- 为项目沉淀长期约束与计划，防止 AI 会话失忆
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L110: gald3r puts a `.gald3r/` folder in your project — plain markdown files for tasks, bugs,
+> L3:  gald3r — give your AI coding tools one shared brain
+> L121: gald3r keeps your project board in PostgreSQL. Every AI coding tool you use reads
+> L214: gald3r doesn't just live *inside* Claude Code and Cursor — it can drive them headlessly for
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `66aebebc3398` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `10ff27c92916` · [字段定义](../../DATASET.md)*

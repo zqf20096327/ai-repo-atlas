@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/azureml-inference-server) · 组织维护
 
-**微软 AzureML 的推理 HTTP 服务器包，将模型暴露为 HTTP 端点**
+**将机器学习模型暴露为 HTTP 端点的 Python 推理服务器**
 
-azureml-inference-server-http Python 包封装了基于 Flask 或 Sanic 的 HTTP 服务器代码及依赖，用于接收推理请求并运行用户提供代码与已部署模型交互。该服务器默认包含在 Azure ML 预构建推理 Docker 镜像中，是基础镜像的主要组件。开发者可克隆仓库后用 pip 以可编辑模式安装并验证 azmlinfsrv 命令。README 仅给出源码安装步骤，详细文档链接未在本页展开。
+azureml-inference-server-http 是一个 Python 包，封装 Flask/Sanic 服务器代码，用于对已部署模型进行 HTTP 推理：请求到达服务器后运行用户提供的代码与用户模型交互。该服务器包含在 Azure ML 生态大多数预构建推理镜像中，是基础镜像的主要组件。要求 Python 3.11 及以上（CI 测试 3.11/3.12），安装后提供 azmlinfsrv 命令验证。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@ azureml-inference-server-http Python 包封装了基于 Flask 或 Sanic 的 HTTP
 
 ## 能力要点
 
-- 将机器学习模型暴露为 HTTP 端点的服务器组件
-- Flask 或 Sanic 服务器代码打包为单一 Python 包
-- 默认包含于 Azure ML 预构建推理 Docker 镜像
+- 将用户模型封装为 HTTP 端点提供推理服务
+- 封装 Flask/Sanic 服务器为单一 Python 包
+- 内置于 Azure ML 预构建推理 Docker 镜像中
+- 安装后提供 azmlinfsrv 命令行工具
 
 ## 适用场景
 
-- 部署 Azure ML 模型时提供推理 HTTP 服务
-- 本地开发调试推理服务器代码
+- 在 Azure ML 上部署模型并暴露推理端点
+- 本地启动 HTTP 服务器测试模型推理代码
+- 基于 Azure ML 基础镜像构建自定义推理环境
 
 ## 场景标签
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `cf1f115aebfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6055860d1bd0` · [字段定义](../../DATASET.md)*

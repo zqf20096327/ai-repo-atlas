@@ -1,10 +1,10 @@
 # bimwright/ipt-mcp
 
-⭐ 32 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bimwright/ipt-mcp) · [官网](https://bimwright.dev/ipt-mcp) · 组织维护 · 中文 README
+⭐ 32 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bimwright/ipt-mcp) · [官网](https://bimwright.dev/ipt-mcp) · 个人维护 · 中文 README
 
-**让 Claude Code 等 MCP 客户端本地驱动 Autodesk Inventor 的 MCP 网关**
+**连接 MCP AI 客户端与本地 Autodesk Inventor 的 .NET 网关**
 
-面向 Autodesk Inventor 2022-2027 的开源（Apache-2.0）MCP stdio 网关，供 Claude Code、Cursor、Cline、Codex 等 MCP 客户端在本地驱动 Inventor。架构为两个进程：.NET 8 MCP stdio 服务器（不含 Inventor 引用）通过 TCP（2022-2024）或 Named Pipe（2025-2027）与运行在 Inventor.exe 内的逐版本 add-in 通信，add-in 将命令封送到 Inventor STA 线程执行。默认提供 58 个 inventor_ 前缀工具，覆盖文档、参数、iProperties、草图、特征、装配、导出（STEP/STL/DXF/PNG）等；长度输入以 mm 计。v0.1.0 安装 ZIP 附带 2025 与 2027 两个年度 add-in，其余版本需本机编译；inventor_send_code 默认关闭需双重开启。模型与文件留在本机。
+本地 MCP 网关，通过 Inventor 原生 .NET API 将支持 MCP 的 AI 客户端（stdio）接入本地 Autodesk Inventor 2022-2027 会话，无需云端中转。暴露 154 个类型化工具（19 个工具集），覆盖参数化零件与草图、装配放置与校验（BOM/干涉/自由度）、原生工程图、Excel 参数联动、钣金与 iLogic，以及本地 Roslyn C# 脚本执行。提供 `--read-only`（仅 40 个只读工具）与 `--disable-send-code` 等安全开关，Windows 提供安装包或 PowerShell 脚本安装，也可从源码构建。
 
 ## 筛选速览
 
@@ -15,31 +15,32 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 58 个 MCP 工具覆盖文档/参数/iProperties/草图/特征/装配/导出（STEP、STL、DXF、PNG）
-- 支持 Inventor 2022-2027，按年度选择 net48 或 .NET 8/10 add-in
-- TCP（2022-2024）与 Named Pipe（2025-2027）两种本地认证传输
-- inventor_send_code 默认关闭，需服务器与插件双重显式开启
+- 154 个 MCP 工具覆盖零件、装配、工程图、钣金、iLogic 与 C# 脚本
+- 本地传输（回环 TCP / 命名管道）+ 会话令牌认证，无云中转
+- `--read-only` 40 工具白名单、PID 文档确认、输出预算等安全控制
+- 支持 Inventor 2022-2027 多版本并行的按年份 add-in
 
 ## 适用场景
 
-- 用 Claude Code 等对话式客户端在 Inventor 中建模、改参数、出工程图
-- 通过 MCP 自动化零件/装配文档的创建与 STEP/STL 导出
-- 在一个 MCP 客户端里查询和修改 Inventor 模型参数与 iProperties
+- 让 Claude 等 MCP 客户端直接操作本地 Inventor 建参数化零件和装配
+- 用自然语言让 Agent 检查装配 BOM、干涉与间隙并生成原生工程图
+- 通过 iLogic 与 C# 脚本工具自动化重复 CAD 工作流
+- 导出 STEP/STL/DXF 供后续 CFD 或 Revit 互操作
 
 ## 场景标签
 
- · 领域:CAD 自动化/工程工具
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: `ipt-mcp` is an open-source (Apache-2.0) Model Context Protocol gateway that lets Claude Code — and any MCP-capable
-> L12: The agent speaks MCP over stdio. The server speaks NDJSON over a local authenticated transport (TCP or Named Pipe) 
-> L35: - **`Bimwright.Ipt.Server.exe`** — a .NET 8 MCP stdio server launched by Claude Code, Cursor, Cline, Codex, or anot
+> L5:  Local Model Context Protocol (MCP) gateway for Autodesk Inventor 2022-2027.
+> L18: `ipt-mcp` connects MCP-capable AI clients (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Herme
+> L23: |Architecture|.NET 10 MCP stdio server + in-process per-year Inventor add-in (STA marshaled)|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `2e253d6d701a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9f6d557026d9` · [字段定义](../../DATASET.md)*

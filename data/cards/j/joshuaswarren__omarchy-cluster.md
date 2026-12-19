@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
 
-**跨多台 Apple Silicon 机器分布式运行单个本地 MLX/GGUF 模型的推理集群工具**
+**跨 Apple Silicon Mac 与 Omarchy Linux 分片运行一个本地模型，聚合为 OpenAI 兼容端点**
 
-面向家庭多机环境的分布式 LLM 推理工具：通过 mDNS 发现局域网节点，测量节点间路由，按各节点显存规划层分配，以流水线并行方式把一个模型拆分到多台 Mac（macOS 或 Omarchy M+ Linux，甚至 iPhone）上运行，并对外提供 :8020 端口的 OpenAI 兼容接口。支持 mlx、llama.cpp RPC、Sushi 三种引擎。限制：单请求串行、仅支持 greedy 采样（非零 temperature 请求被拒）、局域网明文 HTTP 无 TLS。各节点经 pip 从 GitHub 安装，节点代理监听 :8025 并以集群令牌认证。
+omarchy-cluster 将局域网内多台机器（macOS Mac、Omarchy M+ Linux Mac，甚至 iPhone）组成推理集群：discover 用 mDNS 发现节点，probe 测量节点间链路并固定最快线路，place 检查模型与各节点层数容量，serve 通过 token 认证的节点 agent 启动流水线 rank，在 :8020 暴露一个 OpenAI 兼容端点。每台机器只持有自己的层与 KV cache，不跨机共享内存。文档明确分片以速度换容量，单机能装下时应先单机运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动发现节点、测速路由并做层分配规划（pipeline 并行分片）
-- 提供 OpenAI 兼容端点（:8020）
-- 三种引擎：MLX（Metal/Vulkan）、llama.cpp RPC（含 iPhone 节点）、Sushi EXL3
-- guard 监控节点内存并在越过安全阈值时停止
+- 多机流水线分片运行单个本地模型，统一 OpenAI 兼容端点（:8020）
+- mDNS 发现、节点对链路测量与层容量规划，每节点独立内存
+- 四种引擎：mlx（默认）、llama.cpp RPC、Sushi、joint
+- 节点 agent TLS+token 认证，guard 按内存阈值自动停止
 
 ## 适用场景
 
-- 单个模型放不进任何一台机器时，跨多台 Mac 联合运行
-- 把多台家用 Mac 组成一个本地 OpenAI 兼容推理服务
-- 用 iPhone 作为 llama.cpp RPC 节点参与推理
+- 单个模型在任何一台 Mac 上装不下时跨多机分片运行
+- 用 Mac Studio 加 Omarchy Linux Mac 加 x86 CUDA 机器组本地推理集群
+- 在局域网内提供本地 OpenAI 兼容 API 给应用调用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: omarchy-cluster runs one local model across the machines on your network: Macs on
-> L29: plans, launches one pipeline rank per node through its token-authed agent, and
-> L121: `serve` prints the plan, starts the ranks through each node's agent, and leaves
+> L20: omarchy-cluster runs one local model across the machines on your network: Macs on
+> L22: decide which node runs which layers, and serve the cluster as one
+> L49: plans, launches one pipeline rank per node through its token-authed agent, and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `83aaa1b902d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1cb5b7dd1dc5` · [字段定义](../../DATASET.md)*

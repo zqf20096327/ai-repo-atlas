@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/kYangLi/DeepH-pack-docs) · [官网](https://docs.deeph-pack.com/deeph-pack) · 组织维护
 
-**用神经网络做密度泛函理论电子结构计算的通用软件包**
+**基于 JAX 的深度学习电子结构计算神经网络软件包文档**
 
-DeepH 系列方法的统一软件包，基于 JAX 与 Flax 重写，用于深度学习密度泛函理论（DFT）哈密顿量，加速从头算电子结构计算，服务计算材料科学研究。提供 deeph-train / deeph-infer 两个命令行入口完成训练与推理；软件需在官方网站申请获取 wheel 文件后本地 pip 安装，支持 GPU（需预装 CUDA 12.8/12.9）与 CPU 两种版本，要求 Python 3.13 与 uv。整合了 DeepH-E3、DeepH-2、DeepH-Zero、HPRO 等前代方法。
+DeepH-pack 是面向深度学习电子结构计算的通用神经网络软件包，本仓库为其文档说明：软件以 JAX 和 FLAX 重写，整合历代 DeepH 方法（DeepH-E3、HPRO、DeepH-hybrid 等），提供 deeph-train 训练与 deeph-infer 推理两条命令行入口。软件本体需从官网申请获取后以本地 wheel 安装，要求 Python 3.13、uv 包管理器，GPU 环境需预装 CUDA 12.8/12.9。面向计算材料学研究者，引用需标注多篇发表论文。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ DeepH 系列方法的统一软件包，基于 JAX 与 Flax 重写，用于深度
 
 ## 能力要点
 
-- 基于 JAX/Flax 重写的 DeepH 统一软件包
-- deeph-train / deeph-infer 命令行工作流
-- 提供 GPU 与 CPU 两种安装变体（wheel 文件需官网申请）
-- 整合 DeepH-E3/DeepH-2/DeepH-Zero/HPRO 等系列方法
+- 基于 JAX 与 FLAX 重写的深度学习电子结构计算软件包
+- 提供 deeph-train 训练与 deeph-infer 推理命令行入口
+- 软件本体需从官网申请后以本地 wheel 安装
+- 配套完整论文列表与 BibTeX 引用信息
 
 ## 适用场景
 
-- 用神经网络近似 DFT 哈密顿量加速材料电子结构计算
-- 训练并推理材料体系的深度学习电子结构模型
-- 在 GPU 环境下批量开展计算材料学研究
+- 对材料体系做深度学习电子结构计算
+- 训练并推理 DFT 哈密顿量预测模型
+- 查阅 DeepH 系列方法的论文与引用格式
 
 ## 场景标签
 
- · 领域:计算材料科学/电子结构计算
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: ### *A General-purpose Neural Network Package for Deep-learning Electronic Structure Calculations*
 > L22: The modernized DeepH-pack is built upon the solid foundation of its predecessor and has been re-engineered with JAX
-> L52: deeph-infer infer.toml
+> L51: deeph-train train.toml
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `21939deb89cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `62efe810ccb7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 311 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chizkidd/Karpathy-Neural-Networks-Zero-to-Hero) · [官网](https://chizkidd.github.io/Karpathy-Neural-Networks-Zero-to-Hero/) · 个人维护
 
-**Karpathy《Neural Networks: Zero to Hero》课程的笔记与代码实现**
+**Karpathy 课程《Neural Networks: Zero to Hero》的笔记与习题实现集**
 
-对 Andrej Karpathy 的 YouTube 课程《Neural Networks: Zero to Hero》的讲义与练习所做的详细 Python 实现，以 Jupyter Notebook 形式提供，路径从反向传播基础、多层感知机、卷积神经网络推进到 GPT，并涵盖分词、字节对编码（BPE）及从零构建 tokenizer 与 GPT-2。领域聚焦语言建模，并介绍理解网络动态与性能的诊断工具。仓库标注仍在持续更新中，MIT 许可但要求注明原作者归属。
+以 Jupyter Notebook 形式记录 Andrej Karpathy 课程《Neural Networks: Zero to Hero》的讲座与习题实现，覆盖反向传播、MLP、CNN、GPT、BPE 分词器等内容，按 Micrograd 到 GPT-2 的学习路径组织，尚在更新中。面向深度学习学习者，用于配合视频课程从零构建神经网络并理解语言建模基础。引用了课程对应的 micrograd、makemore、nanoGPT 等原始仓库，采用 MIT 许可并要求注明 Karpathy 的原始内容归属。
 
 ## 筛选速览
 
@@ -20,15 +20,14 @@
 
 ## 能力要点
 
-- 覆盖 micrograd、makemore、GPT、minBPE、GPT-2 等模块的笔记与练习
-- 从反向传播到 GPT-2 与 BPE tokenizer 的从零实现路径
-- 附带神经网络诊断工具的介绍
+- 覆盖 Micrograd→MLP→CNN→GPT→BPE→GPT-2 的完整课程笔记本与习题
+- 以 Jupyter Notebook 形式提供详细实现
+- 引用 micrograd/makemore/nanoGPT/minBPE 等原始仓库
 
 ## 适用场景
 
-- 跟随课程系统学习从零构建神经网络的原理与代码
-- 通过练习巩固深度学习基础概念
-- 参考 BPE tokenizer 与 GPT-2 的实现细节
+- 跟着 Karpathy 课程从零实现神经网络并做习题
+- 通过语言建模路径学习反向传播、MLP、GPT 与 BPE 分词
 
 ## 场景标签
 
@@ -37,7 +36,7 @@
 ## 证据(README 行号)
 
 > L7: This repository contains my detailed implementations of Andrej Karpathy's Neural Networks: Zero to Hero youtube lect
-> L25: Still Ongoing...
+> L26: | | Notebook | Exercise
 
 ## 星数曲线
 
@@ -53,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `89a175a19722` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7581b23dc012` · [字段定义](../../DATASET.md)*

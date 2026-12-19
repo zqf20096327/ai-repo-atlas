@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yaoleifly/geministocks) · [官网](https://monk.party/invest/) · 个人维护 · 中文 README
 
-**自带模型（BYOM）的 AI 投研工具：把财经新闻生成结构化分析报告**
+**投资者用自有 AI 模型把财经新闻转成结构化分析报告**
 
-基于 React + Vite + TypeScript 的客户端优先 Web 应用：用户输入主题、新闻或链接，由用户自带的 AI 模型（云端 API 或本机 CLI）执行三段并行分析，产出含投资吸引力评分与信息差评分的报告；可接入 Exa/AnySearch 实时检索并展示全部引用来源，聚合雪球、虎嗅、彭博等多个新闻源并提取 AI 概念标签，分析历史本地保存可复盘。API Key 仅存于浏览器 localStorage，服务端仅做 CORS 转发、不存储密钥。需 Node.js 18+，pnpm 本地运行，支持 Vercel 与 Cloudflare Workers 部署。
+客户端优先的 React SPA 投资研究工具：输入主题、新闻或链接，三段并行分析生成含投资吸引力评分与信息差评分的多维报告。采用 BYOM 模式，支持 OpenRouter、DeepSeek、MiniMax、Ollama 及任意 OpenAI 兼容端点，并可自动探测本机 9Router/Claude Code/Codex CLI；API Key 仅存浏览器 localStorage，Serverless 函数只做 CORS 转发。可选接入 Exa/AnySearch 实时检索，聚合五个新闻源，支持历史复盘、Markdown 导出与 Vercel/Cloudflare 部署。需 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- BYOM：支持 OpenRouter、DeepSeek、MiniMax、Ollama 及任意 OpenAI 兼容端点，自动检测本机 CLI
-- 三段并行分析生成投资吸引力评分与信息差评分
-- API Key 仅存浏览器 localStorage，客户端直连模型服务商
-- 可选 Exa/AnySearch 实时搜索，报告中展示全部引用来源
+- 三段并行分析生成报告，含投资吸引力与信息差双评分
+- BYOM：OpenRouter/DeepSeek/MiniMax/Ollama/任意 OpenAI 兼容端点，自动探测本机 CLI
+- API Key 仅存浏览器 localStorage，服务端不存储密钥
+- 历史保存、双评分对比与一键重新分析
 
 ## 适用场景
 
-- 把一条财经新闻或主题快速变成多维结构化投研报告
-- 追踪概念标签对应的最新动态并一键发起分析
-- 用本地或自有 API 的模型做投资研究，密钥不离开浏览器
+- 把一条财经新闻挖成多维分析报告
+- 对比同一消息在不同时间的评分变化做复盘
+- 用本地模型在浏览器内完成分析，不上传密钥
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: AI-powered investment research tool. Turn any financial news or topic into a structured, multi-dimensional analysis 
-> L18: - **Bring Your Own Model (BYOM)**
-> L78: - **挖掘分析**：输入主题/新闻/链接，三段并行分析生成完整报告，含**投资吸引力评分**与**信息差评分**（衡量市场是否已消化该信息）
+> L19: - **Bring Your Own Model (BYOM)**
+> L45: Key principle: the app is **client-first**. Serverless functions only act as CORS-bypassing pass-throughs; user API
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `2a087e35b822` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c0a01052940e` · [字段定义](../../DATASET.md)*

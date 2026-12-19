@@ -2,9 +2,9 @@
 
 ⭐ 32 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Yhoanes/opencode-android) · [官网](https://yhoanes.github.io/opencode-android/) · 个人维护
 
-**把 OpenCode 自主编程 IDE 以原生 ARM64 APK 形式带到 Android 设备**
+**在 Android 手机上原生运行的 OpenCode 自主编码 IDE**
 
-将 OpenCode v2 自主软件工程引擎与 Workbench UI 移植为 Android 原生 APK：不依赖 PRoot、glibc 兼容层或 Termux，直接以 Bionic linker 运行，内置 Rust PTY 守护进程、包管理器与插件中心，可安装 Rust MCP 工具（逆向、视频生成、GitHub、游戏开发等）。支持接入多家 AI 提供商与本地 Ollama，提供多会话工作区、文件 diff、LSP 诊断与自定义命令。许可为非商业+强制署名（BY-NC），并给出免 Gradle 的源码构建流程。
+将 OpenCode v2.6.4 自主软件工程引擎以原生 ARM64 APK 形式部署到 Android 设备：通过 Rust PTY 守护进程与本地服务进程对接引擎，前端为 SolidJS HTML/DOM 工作台界面。采用纯 Android Bionic 链接方式运行，不依赖 PRoot、glibc 兼容层或 Termux；提供插件中心安装 18 个 ARM64 Rust MCP 插件、75+ AI 提供商接入、多会话工作区、文件 diff 与 LSP 诊断。要求 Android 9.0+、arm64-v8a、4GB 内存；许可为非商业 + 强制署名。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 纯 Bionic 原生 ARM64 运行，零 PRoot/Termux/Glibc 依赖
-- 原生插件中心提供多个 Rust MCP 服务器（含 335 工具的 Ghidra 逆向插件）
-- 支持 75+ AI 提供商接入与多会话工作区
-- 提供免 Gradle/Android Studio 的确定性源码构建流程
+- 纯 Bionic ARM64 原生运行，零 PRoot / glibc / Termux 依赖
+- 内置 18 个原生 ARM64 Rust MCP 插件（GitHub 工具、Ghidra 反编译、Chromium 自动化等）
+- 支持 75+ AI 提供商，含本地 Ollama 端点
+- 支持从 GitHub Releases OTA 更新及 Gradle-free 源码构建
 
 ## 适用场景
 
-- 在 Android 手机或平板上运行 AI 编程代理进行代码修改
-- 在移动设备上通过 Ghidra MCP 工具做二进制逆向分析
-- 无 PC 环境时在设备上安装并使用 Python/Rust/Node 工具链
+- 在手机或平板上运行 OpenCode 编码代理进行软件开发
+- 在移动设备上本地反编译分析 ELF/APK 二进制
+- 通过 ADB 桥与 Shizuku 在无 root 设备上执行 shell 级操作
+- 离线生成 AI 视频/管理 Godot、Unity 项目文件
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L24: **OpenCode for Android (`v2.4.2-r1`)** brings the full **OpenCode v2** autonomous software engineering engine and r
-> L42: |**Pure Bionic `v2.4.2` Engine**|Native ARM64 single-binary server (`opencode serve --service`), supporting **75+ A
+> L24: **OpenCode for Android (`v2.6.4-r1`)** pairs the latest **OpenCode v2.6.4** autonomous software engineering engine 
+> L42: |**Pure Bionic `v2.6.4` Engine + Native HTML/DOM UI**|Native ARM64 single-binary server (`opencode serve --service`
 > L69: Connect **OpenAI**, **OpenCode Console / Go**, **Anthropic (Claude)**, **GitHub Copilot**, **Google Gemini**, **Ope
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8870a555b020` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ddd529137b58` · [字段定义](../../DATASET.md)*

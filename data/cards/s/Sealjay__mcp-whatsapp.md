@@ -2,9 +2,9 @@
 
 ⭐ 33 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Sealjay/mcp-whatsapp) · [官网](https://sealjay.com) · 个人维护
 
-**把个人 WhatsApp 账号以 42 个 MCP 工具暴露给 LLM 的 Go 单二进制服务器**
+**把个人 WhatsApp 账号暴露为 MCP 工具的 Go 单二进制服务器**
 
-基于 whatsmeow 库封装个人 WhatsApp 账号的 MCP 服务器，以单二进制 Go 程序运行，在 127.0.0.1:8765 提供 HTTP 端点供 Claude Desktop、Cursor、Claude Code 等 MCP 客户端接入。暴露 42 个工具：消息收发与编辑撤回、群组管理、投票、媒体文件、屏蔽列表、隐私与在线状态等。消息缓存于本地 SQLite，仅在 agent 调用工具时传给模型；媒体访问限制在白名单根目录。由 lharries/whatsapp-mcp 分支重写而来，新增 LID 解析、发送消息持久化、按需历史回填等。限制：serve 停机期间超出 WhatsApp 保留窗口的历史会丢失。
+基于 whatsmeow 库实现的 MCP 服务器：以单个常驻进程连接个人 WhatsApp 账号，维护本地 SQLite 消息缓存，并向多个 MCP 客户端提供 45–49 个工具，覆盖消息读写、群组管理、投票、媒体、隐私等操作。通过手机扫码或手机号配对，支持全量历史同步、消息回填、只读模式与带鉴权的远程媒体传输适配器。需 Go 1.26+ 源码构建（CGO），音频转写为可选外呼服务。项目声明与 Meta/WhatsApp/whatsmeow 无关联。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 42 个工具覆盖消息、群组、投票、媒体、隐私等操作
-- 单二进制 HTTP 守护进程，消息缓存在本地 SQLite
-- LID 解析将 @lid JID 归一化为真实手机号
-- 媒体文件访问被限制在 WHATSAPP_MCP_MEDIA_ROOT 白名单目录
+- 单二进制常驻进程服务多个 MCP 客户端，本地 SQLite 缓存
+- 45–49 个工具：消息收发、群组、投票、媒体、隐私，含只读模式
+- 扫码/手机号配对，支持全量历史同步与消息回填（带冷却限速）
+- 可选的 bearer 鉴权远程媒体传输适配器与限时下载链接
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端读写我的 WhatsApp 消息
-- 通过 agent 查询聊天记录并代为回复、建群、发投票
-- 把 WhatsApp 通知与消息纳入个人自动化工作流
+- 让 Claude Code、Cursor 等 MCP 客户端代为收发和管理 WhatsApp 消息
+- 本地缓存并搜索个人聊天记录、联系人
+- 通过 MCP 下载或转发聊天中的媒体附件
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:LLM 基础设施/MCP 工具集成
 
 ## 证据(README 行号)
 
-> L13: A single-binary Go MCP server that wraps whatsmeow to expose a personal WhatsApp account to LLMs. `whatsapp-mcp ser
-> L60: `serve` listens on `127.0.0.1:8765` (or `$WHATSAPP_MCP_ADDR`) and serves MCP at `/mcp`. It is stateless (no `Mcp-Se
+> L12: Use this MCP server to search cached conversations, send messages and manage groups through your WhatsApp account. 
+> L27: - An MCP client that can reach an HTTP MCP endpoint, directly or through a bridge (Claude Code, Cursor, Claude Desk
+> L153: |Full access (`serve`)|45 tools|49 tools|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `f65e85175bcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a0c331cb8fe2` · [字段定义](../../DATASET.md)*

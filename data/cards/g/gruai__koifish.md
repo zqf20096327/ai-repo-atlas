@@ -2,9 +2,9 @@
 
 ⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/gruai/koifish) · 个人维护 · 中文 README
 
-**C++/CUDA 实现的稀疏量化 LLM 训练与推理框架**
+**单卡 4090 上微调与推理大模型的 C++ 轻量框架**
 
-自包含的 C++/CUDA 深度学习框架，面向 LLM 的预训练（CPT）、微调（SFT/DPO）与推理，主打低资源：README 给出单张 4090 上数小时微调 4~32B 模型、约一天训练 ~2B 模型的数据（GPT2 系列实测表）。支持 AR 模型与掩码扩散语言模型（MDLM）、16/8/4/2/1 混合比特训练、专家演化优化（EOE）、训练不稳定自动检测。推理 CPU 版无需第三方库；训练需 CUDA 12.5+、cuDNN 及支持 FP8（计算能力 8.9+）的 16GB+ 显存 GPU，从源码编译构建。
+以 C++/CUDA 实现的 LLM 训练与推理框架，覆盖预训练（CPT）、SFT、DPO 与推理，支持掩码扩散语言模型与 AR 模型、16/8/4/2/1 位混合精度训练及专家进化优化。README 给出在单张 4090 上训练 4~32B 模型微调与 GPT2 系列预训练的耗时、显存与吞吐数据。推理模块 CPU 版无第三方库依赖；训练模块需要 FP8 GPU、cudnn 与 CUDA Toolkit 12.5+。面向希望在消费级单卡上训练/推理模型的开发者与研究者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 支持 AR 与掩码扩散语言模型（MDLM）训练
-- 16/8/4/2/1 bit 混合精度训练与量化推理
-- 单张 4090 训练/微调（Qwen3-0.6B 训练、Qwen3-32B 推理）
-- 自包含 C++/cu 项目，CPU 推理模块零第三方依赖
+- 支持 MDLM 扩散语言模型与 AR 模型两类架构
+- 16/8/4/2/1 位混合精度训练与量化推理
+- 单张 4090 上微调 4~32B 模型、推理 Qwen3-32B
+- 自包含 C++/CUDA 工程，CPU 推理无第三方依赖
 
 ## 适用场景
 
-- 在单张消费级 GPU 上做 LLM 预训练或微调
-- 低显存环境下运行大模型量化推理
-- 研究扩散语言模型与低比特训练算法
+- 在单张消费级显卡上微调 Qwen3 等开源模型
+- 低显存条件下本地推理 32B 级别模型
+- 复现 GPT2 规模模型的预训练实验
 
 ## 场景标签
 
-`模型训练` `微调` `推理引擎` `模型量化` · 领域:训练与推理
+`微调` `模型训练` `推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Sparse & quantized LLM training/inference/CPT/SFT/DPO.
-> L20: - Support both Masked diffusion language models (MDLMs) and AR models
+> L5: Koifish is a lightweight & powerfule framework in C++/cu, which needs much less resource than other.
+> L27: - Self-contained C++/cu project with minimal dependencies
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `940a724cafc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7c997785cb59` · [字段定义](../../DATASET.md)*

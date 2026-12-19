@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/NayakwadiS/NSE-Neuron) · 个人维护
 
-**深度学习预测印度 NSE 股票未来 5 日行情的应用**
+**为印度 NSE 股票预测 5 日 OHLC 价格与买卖信号**
 
-面向印度国家证券交易所（NSE）上市股票的预测工具：获取历史数据，用 LSTM、BiLSTM、GRU、CNN-LSTM 四种深度学习模型预测未来 5 个交易日的高/低/收盘价，各模型自带信号分类器输出 BUY/HOLD/SELL 信号；附带市场状态识别（牛市/熊市/震荡）并推荐最佳模型，检测 K 线形态与状态交叉参照。以 FastAPI 后端加 React 前端的 Web UI（start.bat 一键启动）和 CLI（python main.py）两种形式提供。
+面向印度国家证券交易所（NSE）上市股票的深度学习预测工具：抓取历史行情数据，用 LSTM、BiLSTM、GRU、CNN-LSTM 四种模型预测未来 5 个交易日的 High/Low/Close 价格，并输出 BUY/HOLD/SELL 信号与市场状态（BULL/BEAR/SIDEWAYS）检测，按 RMSE 排名各模型。提供一键启动的 Web UI（React + FastAPI）与命令行两种运行方式，界面含可缩放 OHLC 蜡烛图与预测叠加，并有已训练模型权重的缓存管理面板。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 4 种模型（LSTM/BiLSTM/GRU/CNN-LSTM）各配信号分类器
-- Run All 模式一次训练全部模型并按 RMSE 排名
-- 市场状态识别（BULL/BEAR/SIDEWAYS）与最佳模型推荐
-- 可缩放 OHLC 图表叠加预测与信号标记
+- 4 种深度学习模型（LSTM/BiLSTM/GRU/CNN-LSTM），各带独立信号分类器
+- Run All 模式一次性训练全部模型并按 RMSE 排名
+- 市场状态检测（BULL/BEAR/SIDEWAYS）并推荐适配模型
+- Web UI 与命令行两种使用方式，含蜡烛图预测可视化
 
 ## 适用场景
 
-- 查看某只 NSE 股票未来 5 日价格预测与买卖信号
-- 对比多种深度学习模型在同一股票上的表现
-- 结合 K 线形态与市场状态参考持仓决策
+- 查看某只 NSE 股票未来 5 日的预测价格区间
+- 比较四种模型在同一标的上的预测误差
+- 在 UI 中浏览和清理已训练的模型权重
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `40228c9ef6f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `39d0928cd9d6` · [字段定义](../../DATASET.md)*

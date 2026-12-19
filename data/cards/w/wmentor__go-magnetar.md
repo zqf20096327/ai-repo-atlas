@@ -2,9 +2,9 @@
 
 ⭐ 32 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
 
-**开发者的 AI 智能终端 CLI：聊天、执行命令并支持 RAG**
+**单二进制终端 AI 开发环境：对话、RAG 知识库与多智能体**
 
-以单一独立二进制分发的智能终端（智能 shell），提供交互式 REPL 聊天、上下文自动压缩、技能文件定制、子 agent 派生及本地向量库 RAG 索引。支持任意 OpenAI 兼容 LLM（含本地 Ollama/lm-studio），内置文件读写、shell 执行（含安全防护）、网页抓取、web 搜索、SSH、CVE 查询等工具，以及 Confluence/JIRA/GitHub/GitLab 可选集成；可作为 MCP 服务器运行。Windows 需 WSL 或 Cygwin。
+以 Go 编写的终端 AI Agent 环境，将聊天、Shell 执行、RAG 知识库、可定制技能文件与多智能体编排打包为单个独立二进制，无外部依赖。内置嵌入向量库（chromem）与 15+ 格式的纯 Go 文档解析器，可对文档和网页建立本地索引并基于内容回答；通过 YAML 配置连接任意 OpenAI 兼容 API；支持双向 MCP（可作服务端或客户端），集成 Confluence、JIRA、GitHub、GitLab（默认关闭）；提供声明式 Flow 引擎编排多步工作流。Windows 需经 WSL 或 Cygwin 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单一自包含二进制，无外部依赖，下载即用
-- RAG 知识库：内置 Chromem 或可选 Qdrant 持久化存储
-- SKILL.md 技能文件与 AGENTS.md/CLAUDE.md 项目上下文
-- 安全机制：危险命令拦截、只读模式、敏感数据掩码
+- 单文件二进制分发，零依赖本地 RAG（内置 chromem 向量库与纯 Go 解析器）
+- 双向 MCP：可作 MCP 服务端暴露工具，也可作客户端接入外部 MCP 服务
+- 子智能体与声明式 Flow 引擎编排多步任务（YAML 定义、进度跟踪、卡死检测）
+- 自动掩码密钥并剥离环境变量（TOKEN/KEY/SECRET）
 
 ## 适用场景
 
-- 在同一终端中混合使用聊天与 shell 命令
-- 将本地文档或网页索引进知识库进行问答
-- 接入 Confluence/JIRA 抓取内容供 agent 使用
-- 以 MCP 服务器形式对外提供文件读取与知识库操作能力
+- 在终端中让 Agent 审查 PR、分析代码质量
+- 索引项目文档后基于自有内容提问（可全程离线）
+- 抓取并分析 JIRA 问题、编辑 Confluence 页面
+- 通过 YAML Flow 编排研究→实现→审查的多步开发流程
 
 ## 场景标签
 
-`AI 助手` `RAG` · 领域:对话与助手
+`AI 助手` `RAG` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: An AI smart shell with an integrated knowledge base and customizable skills. A single standalone binary with everyth
-> L9: - **Index** — `/index <file|url>` adds documents to your RAG knowledge base; documents become immediately available 
-> L14: - **MCP mode** — run as an MCP (Model Context Protocol) server for advanced file reading, URL context fetching, kno
+> L3: An AI-powered development environment with an integrated knowledge base, customizable skills, and a multi-agent arch
+> L9: - **Zero-dependency local RAG:** Embedded vector store (`chromem`) and pure-Go parsers for 15+ formats (`.pdf`, `.do
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `3fce89d53e5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6a2f3f0d7ec5` · [字段定义](../../DATASET.md)*

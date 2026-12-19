@@ -2,45 +2,45 @@
 
 ⭐ 31 · Kotlin · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mubai0122/baicodex) · [官网](https://agent.ai.baiccb.cn) · 个人维护 · 中文 README
 
-**设备端 Android AI Agent：直连模型执行文件、命令与屏幕操作**
+**Android 本地 AI Agent 应用：看屏拆步、调工具、跑 Linux 沙箱执行任务**
 
-以 Rust 内核 + Kotlin/Compose 界面构建的开源 Android Agent，运行在本机，模型直连、数据本地落库。核心机制：三档执行权限（普通 App / Shizuku / Root）、无障碍 UI 自动化、PRoot Linux 沙箱（apt/gcc/node）、工具调用循环、MCP 客户端与 A2A 互派任务。提供角色卡、长期记忆、消息分支、局域网多设备协作与米家/网易云原生集成。构建需 JDK 17 与 Android SDK 37；沙箱执行 guest 程序需 Root/Shizuku 通道。
+面向 Android 用户的智能体应用：接收自然语言任务后自行看屏幕、拆步骤、调用工具、写代码并编译构建，无需电脑陪跑。以普通 App/Shizuku/Root 三档权限运行，内置 proot + Ubuntu 24.04 rootfs 的 Linux 沙箱可装依赖与编译 C/C++/Rust/Go。支持原生 llama.cpp 本地推理与 OpenAI 兼容接口多模型配置、MCP 桥、米家与网易云音乐原生集成、局域网多设备协作、AGPL-3.0 许可，需 JDK 17+ 与 Android SDK 自行构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三档权限执行通道：普通 App 身份、Shizuku 免 Root、Root，工具内部自动选路
-- 内置 proot + Ubuntu 24.04 rootfs 沙箱，支持 apt/gcc/node 编译运行
-- 无障碍服务屏幕操作：节点树 dump、点击、滑动、输入，视觉+节点树双路
-- MCP 客户端（JSON-RPC 2.0 over HTTP + REST 桥）与 A2A 1.0 规范互通
+- 三档权限通道（原生/Shizuku/Root）与无障碍服务屏幕操作
+- 内置 proot + Ubuntu rootfs 的 Linux 沙箱，支持 gcc/node 编译
+- 原生 llama.cpp 本地推理，支持 gguf 导入与多核并发
+- MCP 桥、A2A 互联与局域网多设备组队协作
 
 ## 适用场景
 
-- 在手机上用自然语言让 Agent 读写文件、跑脚本、定位报错
-- 免 Root 通过无障碍服务让 Agent 自动点击操作其他 App 界面
-- 局域网多台设备配对后互相派活、互传文件
-- 接入米家设备与网易云音乐账号，用一句话串联控制与查询
+- 在手机上让 AI 自己看屏幕、写脚本、编译构建并回传结果
+- 无 Root 设备上通过无障碍服务完成 UI 自动化操作
+- 一句话联动智能家居、放歌与写代码
+- 同一 Wi-Fi 下多台 Android 设备组队并互传文件
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: **把 Android 当成自己身体的 AI Agent。** 它不只是聊天：你说「把后台清一下」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、编译构建，做完再把结果交回来。全是真执行，不是演示。
-> L9: **开源、on-device 的 Android Agent**：装在本机就能跑，不需要电脑陪跑，是 GitHub 上能自己编的 Android Agent 开源项目。挂 **Shizuku** 或 Root 拿系统级权限，内置 *
-> L76: - **真的动手，不只是回话**：Agent 循环带工具调用，读文件、写文件、跑 shell、跑 Linux、点屏幕都是真执行，结果回灌给模型再走下一步
+> L7: **一个 Android Agent 智能体。** 它不只是聊天：你说「帮我做个软件并构建」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、编译构建，做完再把结果交回来。
+> L17: 1. **Android Agent，无需电脑即可跑**
+> L50:  支持原生`llama.cpp`本地推理模型，无需联网即可使用AI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1510023037ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `52d7d6a8257c` · [字段定义](../../DATASET.md)*

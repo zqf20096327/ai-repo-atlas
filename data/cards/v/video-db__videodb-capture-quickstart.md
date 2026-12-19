@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · ISC · 推送 2026-12-03 · [GitHub](https://github.com/video-db/videodb-capture-quickstart) · [官网](https://docs.videodb.io/pages/ingest/capture-sdks/overview) · 组织维护
 
-**给 AI agent 提供实时桌面感知的屏幕/音频采集 SDK**
+**让 AI agent 实时读取桌面屏幕与声音的开发者 SDK**
 
-VideoDB Capture SDK 提供桌面屏幕、麦克风与系统音频的实时采集与流式传输：后端创建会话并铸造短期 token（API key 留在服务端），桌面客户端用 token 推流，VideoDB Cloud 执行 AI 处理（转录、视觉/音频索引），经 webhook 与 WebSocket 交付结构化事件（转写文本、场景描述、语义索引），延迟低于 2 秒。提供 npm 与 pip 安装，需注册 console.videodb.io 获取 API key；另附 6 个示例应用与 Node.js/Python 快速开始代码。
+VideoDB Capture SDK 提供实时桌面采集能力：后端创建会话并签发短时令牌，桌面客户端据此流式传输屏幕、麦克风与系统音频，云端执行转录、视觉描述、语义索引等 AI 处理，通过 webhook 与 WebSocket 返回结构化事件（2 秒内）。提供 Node.js 与 Python 双 SDK、6 个可本地运行的示例应用（会议助手、生产力追踪、agent 技能录制等）。使用需注册获取 API key，处理在 VideoDB Cloud 上运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ VideoDB Capture SDK 提供桌面屏幕、麦克风与系统音频的实时采集
 
 ## 能力要点
 
-- 采集屏幕、麦克风、系统音频并实时流式传输
-- 后端铸造短期 token，客户端不接触 API key
-- webhook + WebSocket 交付带时间戳的结构化事件（转录/场景索引/音频索引）
-- 提供 6 个可本地运行的示例应用（Pair Programmer、Call.md 等）
+- 采集屏幕、麦克风、系统音频三路通道并返回带时间戳的结构化事件
+- 后端持有 API key、客户端仅用短时会话令牌的令牌分发机制
+- Node.js 与 Python 双语言 SDK，附 6 个可本地运行的完整示例应用
+- 录制桌面工作流并可编译为可复用的 AI-agent 技能（Open Record & Replay）
 
 ## 适用场景
 
-- 让编码 agent 获得屏幕与语音的实时上下文
-- 构建实时会议转录与纪要应用
-- 全天屏幕记录并用自然语言查询历史内容
+- 给我的编码 agent 加上屏幕感知和语音感知能力
+- 做实时会议转录和会议纪要工具
+- 做屏幕录制后用自然语言查询内容的应用
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ VideoDB Capture SDK 提供桌面屏幕、麦克风与系统音频的实时采集
 
 ## 证据(README 行号)
 
-> L29: VideoDB Capture gives AI agents eyes and ears—stream screen, mic, and system audio for real-time processing, delive
-> L34: - VideoDB Cloud runs AI processing and delivers events via webhooks + WebSocket
+> L34: The Capture SDK below is for writing code against VideoDB yourself.
+> L40: A real-time desktop capture SDK that lets your AI see and hear what's happening on a user's screen.
+> L42: VideoDB Capture gives AI agents eyes and ears—stream screen, mic, and system audio for real-time processing, delive
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a5a43d22c914` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `37898d7a453a` · [字段定义](../../DATASET.md)*

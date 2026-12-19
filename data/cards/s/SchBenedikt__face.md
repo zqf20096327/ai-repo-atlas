@@ -2,34 +2,35 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
 
-**本地人脸检测与识别搜索系统，以图搜相似人脸**
+**本地人脸检测与人脸搜索工具：在自己的照片集中查找人物**
 
-基于 Python/Streamlit 的本地人脸识别搜索平台：组合 FaceNet512、ArcFace、VGG-Face、FaceNet 四个模型做嵌入提取，辅以自适应加权融合与多指标相似度计算，支持 OpenCV/CNN/MTCNN/RetinaFace 检测后端与三档处理模式。流程为网页抓取图片、批处理提取人脸嵌入存入 ChromaDB 向量库、去重清理后以 Streamlit 网页界面做相似人脸搜索，并输出年龄/性别/表情/种族分析。描述中自称 Pimeyes 的本地替代。要求 Python 3.11+，GPU 为可选项。
+本地运行的 Streamlit 应用：导入有授权的照片后，用 Buffalo_L 嵌入（RetinaFace 优先、对齐裁剪）检测人脸并建立本地索引，以余弦相似度排名回答「某个人出现在哪些照片」，阈值可调（Balanced/High Precision/High Recall 预设）。不搜索公共网页，结果需人工复核；明确提示相似人脸可能产生误报、分数不是身份证明。附带年龄/性别/情绪/族裔的实验性估计功能，输出为合成肖像演示模式与文档评测数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四模型集成嵌入提取（FaceNet512/ArcFace/VGG-Face/FaceNet）与自适应加权融合
-- 相似人脸向量搜索，嵌入存储于 ChromaDB
-- 四种检测后端与 ultra-fast/balanced/premium 三档处理模式
-- 网页图片抓取脚本、去重清理与属性分析（年龄/性别/表情/种族）
+- Buffalo_L 嵌入 + 余弦排名的人脸搜索，阈值预设可调
+- 可复用的 face_service 库与 HTTP 服务（face-search-service）供其他应用调用
+- 备份/迁移用可携带 ZIP，隐私设置可永久删除本地索引与衍生数据
+- 授权网页导入带 robots.txt、每主机限额与来源记录
 
 ## 适用场景
 
-- 上传一张人脸照片在本地图片库中搜索相似人脸
-- 批量抓取并处理网站图片建立可搜索的人脸库
-- 计算机视觉教学与人脸识别算法实验
+- 在个人照片集中查找某个人物出现的所有照片
+- 为相似未命名面孔分组并命名管理
+- 以库或 HTTP 服务形式为其他应用提供人脸识别能力
+- 全程离线处理含生物特征数据的照片
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L31: - **🧠 Multi-Model AI**: Leverages DeepFace, InsightFace, and custom ensemble algorithms
-> L48: - **Facial Recognition**: State-of-the-art embedding extraction using ensemble methods
-> L278: 3. Stores embeddings in ChromaDB vector database
+> L18: > **What is this?** You import photos you are authorized to process. The app
+> L84: - **Face search** with Buffalo_L embeddings (RetinaFace-first, aligned
+> L137: - By default the app runs **only on this computer** (`127.0.0.1`) – locally
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `74fe1316f2a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8f496f06dfe3` · [字段定义](../../DATASET.md)*

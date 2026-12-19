@@ -2,34 +2,34 @@
 
 ⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vertesia/llumiverse) · 组织维护
 
-**Node.js/Bun 的多 LLM 提供商统一连接驱动库**
+**Node.js/Bun 的 LLM 统一驱动库：零改动切换多家提供商**
 
-面向 Node.js、Bun 与 TypeScript 环境的 LLM 统一驱动层：以模块化、强类型接口抽象各 AI 提供商的连接与执行协议，支持 12 个提供商平台（OpenAI、Bedrock、Vertex AI、Groq 等）的补全、聊天、流式、多模态、工具调用与嵌入生成。采用分包安装（core + drivers），不含提示词模板或链编排逻辑，定位类似 LLM 的 JDBC。要求 Node.js 24.x，Bun 1.0+ 为实验性支持。
+面向 Node.js、Bun 与 TypeScript 环境的 LLM 连接层，自称类比 LLM 生态的 JDBC/ODBC。仅抽象连接与执行协议：补全、流式、嵌入、工具调用与结构化输出均提供规范化接口，切换提供商无需改动代码。以 npm 包（@llumiverse/core 与 @llumiverse/drivers）分发，支持 12 类提供商平台；不做提示词模板、链式编排等应用框架功能，定位为 LangChain/LlamaIndex 之下的驱动层。要求 Node.js 24.x（OpenAI 驱动最低 22），Bun 为实验性支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 个提供商平台的统一归一化接口（补全/流式/多模态/工具调用/嵌入）
-- 跨提供商归一化工具定义与 JSON Schema 结构化输出
-- 分包安装：@llumiverse/core 接口层 + @llumiverse/drivers 实现
-- 流式响应标准化为 AsyncIterable
+- 统一接口支持补全、聊天、流式、多模态、工具调用与嵌入
+- 支持 AWS Bedrock、Azure OpenAI、Vertex AI、Groq 等 12 类平台
+- 工具定义一次编写，跨提供商规范化使用
+- 结构化输出自动做各提供商的 schema 转换
 
 ## 适用场景
 
-- 后端服务中切换 LLM 提供商而不改代码
-- 构建自定义框架或 CLI 工具时用统一 API 调用多家模型
-- 跨提供商复用同一套工具调用与嵌入逻辑
+- 后端服务中在不改代码的情况下切换 LLM 提供商
+- 构建自定义编排框架时复用统一驱动层
+- 为 CLI 工具或后台任务接入多家模型 API
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9171eb772828` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8f97b14124de` · [字段定义](../../DATASET.md)*

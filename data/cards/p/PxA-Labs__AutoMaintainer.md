@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PxA-Labs/AutoMaintainer) · [官网](https://auto-maintainer.vercel.app) · 组织维护
 
-**在 GitHub 仓库内自主运行的 AI 软件工程多智能体平台**
+**在 GitHub 仓库内自主把 issue 变成已评审 PR 的多智能体流水线**
 
-基于 LangGraph、FastAPI 与 Next.js 构建的多智能体自主软件工程平台，由 Llama 3（经 Groq LPU 推理）驱动 5 个专职 Agent（Architect/Visionary/Reviewer/Implementer/Maintainer），通过 GitHub Issues、PR 评论与分支协作，完成发现问题、设计架构、实现代码变更、开 PR、审查 diff、自我纠错与合并。代码智能由 GitNexus MCP 本地完成，不向第三方服务器发送代码；依赖 Supabase 做遥测与实时日志流。当前正从本地原型向 Web-First SaaS 架构迁移，README 明示系统不稳定，自部署需自行准备 Supabase 项目与 Groq/GitHub 凭据。
+AutoMaintainer 用 LangGraph 编排五个 agent（Architect、Visionary、Reviewer/PM、Implementer、Maintainer），对 GitHub 仓库的 issue 进行决策、改文件、开 PR 并自评审；默认人工合并，也可配置为 CI 通过才合并或自动合并，且要求触发者有写权限。后端为 FastAPI + Celery + Redis，状态与日志存 Supabase，前端为 Next.js 仪表盘与 Web IDE。模型默认 Groq 上的 Llama 3.3 70B，70B 调用失败会静默回退到 Llama 3.1 8B。可选组件包括 ADK Reviewer、pgvector 代码检索和沙箱验证，均默认关闭。README 未公布任何实测成功率或延迟数据。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 5-Agent 层级协作：架构、实现、审查、维护分工并通过真实 GitHub 对象通信
-- GitNexus MCP 提供零服务器代码智能，本地构建 Code Graph
-- 自我纠错循环：PR 被拒后 Implementer 读取反馈推送修复提交
-- 提供 Vercel/Render 部署配置与 GHCR 多架构 Docker 镜像
+- 五 agent LangGraph 流水线，含重试循环与信任门控合并策略
+- 目标 issue 模式支持通过标签触发运行
+- 提示注入加固：不可信仓库内容放入分隔块并配红队测试
+- 提供 Python SDK、仪表盘、Web IDE 与 OpenTelemetry 可观测性
 
 ## 适用场景
 
-- 让 AI 团队在自己仓库内自动处理 Issue 并提交 PR
-- 实时观测多个 Agent 的工作过程与日志流
-- 通过浏览器内 Web IDE 与交互终端检查 diff 并进行在线协助
+- 给仓库 issue 加标签让 agent 自动产出 PR 供人工审查
+- 配合 Supabase 仪表盘查看运行日志与历史
+- 用 30 个合成任务和 24 个端到端任务在本地跑 agent 评测
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: AutoMaintainer is an autonomous, multi-agent AI software engineering platform operating natively inside your GitHub
-> L19: Built with **LangGraph**, **FastAPI**, **Next.js**, and powered by **Llama 3 (via Groq)**, the system coordinates s
-> L47: - **5-Agent Hierarchy**: Tasks are distributed across specialized agents (Architect, Visionary, Reviewer, Implement
+> L12: AutoMaintainer runs a pipeline of LLM agents against a GitHub repository. The
+> L25: The model is **Llama 3.3 70B on Groq**. On the main (GitNexus tool) path, a
+> L55: - **Five-agent LangGraph pipeline** (`backend/automaintainer/_runtime/agents.py`): Architect, Visionary, Reviewer/P
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4a9d87fba1a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2c18b104fcc7` · [字段定义](../../DATASET.md)*

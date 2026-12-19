@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/vahapogut/free-antigravity-cli) · [官网](https://www.npmjs.com/package/free-antigravity-cli) · 个人维护
 
-**为官方 Antigravity CLI 接入自定义 AI 模型的本地代理包装器**
+**包装官方 Antigravity CLI，接入自定义模型提供商**
 
-npm 分发的 CLI 工具，包装官方 Antigravity CLI（agy）：启动本地 HTTP 代理（端口 50998），对 agy 二进制做运行时补丁，把 googleapis.com 请求重定向到代理，从而在 agy 原生模型列表中注入自定义模型，并在 Gemini 与 OpenAI、Anthropic、Ollama、OpenRouter、Google AI Studio 等格式间做请求/响应/流式翻译。要求先安装官方 agy 并通过 Antigravity Desktop 完成 Google 账号登录，补丁失败时自动回滚版本化备份。
+该工具是官方 Antigravity CLI（agy）的薄包装：启动本地代理（127.0.0.1:50998）拦截 fetchAvailableModels 调用，注入用户自定义模型定义，并通过同长度二进制补丁将 agy 的 Cloud Code 端点重定向到代理，随后移交原生 agy CLI。支持 Gemini 格式与 OpenAI/Anthropic/Ollama 等格式间的翻译与流式转换。需 Node.js ≥18、已安装官方 agy 且先登录 Antigravity 桌面端；提供 antigravity restore 恢复原二进制。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ npm 分发的 CLI 工具，包装官方 Antigravity CLI（agy）：启动本地 
 
 ## 能力要点
 
-- 本地代理拦截 fetchAvailableModels 并注入自定义模型到模型列表与 agentModelSorts
-- 支持 OpenAI、Anthropic、Ollama、OpenRouter、DeepSeek、Groq 等 16 类 provider 及任意 OpenAI 兼容端点
-- 更新弹性二进制补丁：运行时 URL 发现、空字节填充、版本化备份与自动回滚
-- macOS 上自动 ad-hoc 重签名并清除隔离标记
+- 本地代理拦截模型列表并注入自定义模型定义
+- 同长度二进制补丁重定向端点，带备份与恢复命令
+- 支持 Gemini↔OpenAI/Anthropic/Ollama 格式与流式翻译
+- agent-models.json 可选地将子代理请求路由到自定义模型
 
 ## 适用场景
 
-- 在原生 agy CLI 体验中使用 OpenAI、Claude、本地 Ollama 等自定义模型
-- 让 Antigravity CLI 的请求路由到自选 provider 并做格式翻译
-- Google 更新 agy 后依赖自动补丁与回滚机制保持可用
+- 在原生 agy CLI 中使用 OpenAI/Anthropic 等自定义模型
+- 本地 Ollama/llama.cpp/LM Studio 模型接入 agy
+- 将 agy 子代理请求路由到指定外部模型以节省 Gemini 配额
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/工具链
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `936088788123` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `77b4c35e2114` · [字段定义](../../DATASET.md)*

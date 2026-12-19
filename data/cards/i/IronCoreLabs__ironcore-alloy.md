@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/IronCoreLabs/ironcore-alloy) · [官网](https://ironcorelabs.com/) · 组织维护
 
-**应用层加密 SDK，含面向 AI 数据的向量加密**
+**面向开发者的应用层加密 SDK，含向量加密**
 
-IronCore Labs 的统一加密 SDK，将原 SaaS Shield TSC SDK 与 Cloaked AI 工具合并为一个库，提供标准、确定性与向量三类加密算法。向量加密用于保护存于向量数据库中的 embeddings，配合多种向量数据库集成示例。SDK 以 Rust 编写，通过 uniffi 生成 Java、Kotlin、Python 与 Rust 四种语言绑定。运行需 glibc 2.29+；集成测试需本地 TSP（docker compose 启动）。采用 AGPL 许可并提供商业许可选项。仓库含加密软件出口管制（ECCN 5D002）合规声明。
+Rust 编写的 Alloy SDK，将原 SaaS Shield TSC SDK 与 Cloaked AI 功能统一为单一库，支持标准、确定性、向量三种加密算法，用于保护应用处理的结构化/非结构化数据、数据库字段及向量数据库中的嵌入。提供 Java/Kotlin/Python/Rust 绑定（uniffi 生成）。向量加解密与查询生成需 IronCore 订阅租约（30 天试用含 10 万次操作），标准与确定性操作不计数；AGPL 使用需免费账户密钥。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ IronCore Labs 的统一加密 SDK，将原 SaaS Shield TSC SDK 与 Cloaked AI �
 
 ## 能力要点
 
-- 标准/确定性/向量三种加密算法
-- Rust 编写，uniffi 生成 Java/Kotlin/Python 绑定
-- 面向向量数据库的 Cloaked AI embeddings 保护集成示例
-- AGPL 许可并另提供商业许可
+- 统一标准、确定性与向量三种加密算法
+- Java/Kotlin/Python/Rust 四语言绑定
+- 订阅租约缓存与离线运行机制（租约失效后可继续运行至多 48 小时）
+- 提供 Rust/Kotlin/Java/Python 基准测试与集成测试环境
 
 ## 适用场景
 
-- 加密存入关系数据库或键值存储的敏感字段
-- 加密向量数据库中的 embeddings 且保持可检索性
-- 在 Java/Kotlin/Python/Rust 应用中统一接入应用层加密
+- 加密存入向量数据库的嵌入向量
+- 为应用中的敏感字段添加应用层加密
+- 在 SaaS 多租户场景下保护租户数据
 
 ## 场景标签
 
- · 领域:数据安全/加密基础设施
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L16: in a single library that you can include in your application. This library provides tools to encrypt data using
-> L20: store, vectors that are stored in a vector database, or some combination of these, the Alloy SDK provides the tools
-> L35: You can see the examples on our main docs site here. We also have specific vector database integration examples for
+> L17: _standard_, _deterministic_, and _vector_ encryption algorithms.
+> L45: `Standalone` requires an IronCore subscription to run. Construct it with a `SubscriptionConfiguration` holding your
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `dc0aea26b363` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `15782f108127` · [字段定义](../../DATASET.md)*

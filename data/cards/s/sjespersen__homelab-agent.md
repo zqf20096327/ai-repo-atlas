@@ -2,9 +2,9 @@
 
 ⭐ 31 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sjespersen/homelab-agent) · 个人维护
 
-**为家庭服务器提供 AI agent 与本地模型服务的一键部署代码**
+**把一台二手迷你 PC/GPU 服务器装成自托管 AI agent 与本地模型栈**
 
-以配置即代码方式部署家用服务器：基础栈在任意 x86-64 PC 上运行 Hermes agent（Telegram/WhatsApp 聊天、编码并推送 GitHub）、n8n 工作流、Pi-hole DNS、Uptime Kuma 监控、Beszel、Tailscale 与 restic 加密备份；可选 ai 模块在 NVIDIA GPU 上经 llama.cpp/Strata/Ollama 以 OpenAI 兼容 API 本地服务 Qwen 模型与图像生成，供 agent 在本地模型与云端账号之间切换。setup.sh 完成安装 Docker、防火墙与 Tailscale，镜像按 digest 固定版本。README 明确说明这是家庭实验环境而非加固的生产配置。
+一个以代码形式定义的家庭实验室仓库：一条 git clone + setup.sh 命令把 Ubuntu Server 部署为始终在线的 agent 服务器（Hermes、n8n、Pi-hole、监控、Tailscale、加密备份），可选的第二个 GPU 栈用 llama.cpp/Ollama/Strata/SwarmUI 本地运行 Qwen 模型与图像生成，统一暴露为 OpenAI 兼容 API 与切换页面。镜像按 digest 固定，支持多服务器配置、月度更新与回滚；文档注明这是家庭实验室而非加固的生产配置。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条 setup.sh 命令把全新 Ubuntu Server 变成整套服务栈
-- ai 模块经 OpenAI 兼容 API 本地服务 Qwen 模型与图像生成，可切换模型
-- 镜像按 digest 固定，可复现部署并支持按月更新与回滚
-- 按模块（MODULES）选择启用服务，多服务器各自配置文件
+- 一条 setup.sh 命令从全新 Ubuntu Server 部署整套栈
+- 本地模型经统一 OpenAI 兼容 API 供 agent 使用，也可回落云端账号
+- 镜像按 digest 固定，更新可回滚，数据每晚 restic 加密备份
+- 模块化：仅启用所需服务，Caddy 统一分发 *.home.arpa 域名
 
 ## 适用场景
 
-- 在二手迷你 PC 上搭建 24/7 常驻 AI agent 服务器
-- 用带 NVIDIA GPU 的家用机本地运行大模型替代云端调用
-- 自托管 DNS 去广告、监控告警与加密备份的组合环境
+- 让 agent 走本地模型以减少对云 API 的依赖
+- 用一台低功耗旧 PC 全天候跑 Telegram/WhatsApp 机器人
+- 自托管 DNS 去广告、监控与加密备份的组合方案
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L9: Qwen3.8-Flash-Next, image generation, Ollama for the web chat) behind one OpenAI-compatible
 > L28: Everything is code: a fresh Ubuntu Server becomes this setup with one command, and a dead box
-> L23: |Local AI (llama.cpp, Strata, SwarmUI, Open WebUI, Ollama)|`ai.home.arpa`, `<server>:8005`; `swarm.home.arpa`, `<se
-> L98: `ai` needs an NVIDIA GPU, so it's only in `MODULES` if you put it there (`setup.sh` suggests
+> L60:    git clone https://github.com/sjespersen/homelab-agent && cd homelab-agent
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `3d3b555b16a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b4e798428863` · [字段定义](../../DATASET.md)*

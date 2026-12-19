@@ -1,16 +1,16 @@
 # nanojudge/nanojudge
 
-⭐ 30 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 组织维护
+⭐ 30 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护
 
-**用 LLM 裁判对任意列表按自定义标准排序的排行引擎**
+**用 LLM 作评审，按自定义标准给任意列表打分排序**
 
-Rust 实现的排序引擎：用户给出评价标准（如“哪个更健康”）和任意长度的条目列表，系统将其拆解为大量两两对决的小型 LLM 提示，自适应选择最能提升信息量的对比，用 Bradley-Terry 统计合成带置信区间的排名，并自动测量与修正位置偏差。兼容任意 OpenAI 兼容 API 端点，支持多裁判面板、logprobs 置信读取、判断结果保存与复用、JSON 输出。提供 CLI 与可作 Rust 依赖的纯计算核心 crate，附带托管版 nanojudge.ai。
+以 LLM 为评审的通用排序引擎：用户给出评判标准与任意长度的条目列表，工具将任务拆为大量两两对决的小 prompt，自适应选取相近强度条目对比，按 Bradley-Terry 统计合并胜负得到带 95% 置信区间的排名，并测量校正位置偏差。支持任意 OpenAI 兼容端点、多评审面板按权重分派、判定 JSONL 保存与复用、endpoint 首次使用前自动探测。Rust 编写，提供预编译二进制与 cargo 源码安装，core crate 无 IO 可作 Rust 库使用；另有托管版 nanojudge.ai。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Rust 实现的排序引擎：用户给出评价标准（如“哪个更健康”
 
 ## 能力要点
 
-- LLM 两两对决 + Bradley-Terry 统计合成带 95% 置信区间的排名
-- 自适应选择对比（top-heavy/uniform 分布），可扩至数十万条目
-- 多裁判面板与 OpenAI 兼容端点支持，可用 logprobs 读取裁决置信度
-- 判断结果 JSONL 保存/加载，重打分无需再调用端点
+- Bradley-Terry 统计合并两两对决结果，输出带置信区间的得分排名
+- 自适应选择对决组合，自动测量并校正 LLM 位置偏差
+- 多评审面板按权重分派判定，首次使用前自动探测端点
+- 支持判定 JSONL 保存/加载与机器可读 JSON 输出
 
 ## 适用场景
 
-- 按主观标准给长列表排序并得到量化排名
-- 为 agent 系统提供大候选集的排序构件
-- 复用已保存的判断结果增量继续排行
+- 按自定义标准（如哪个更健康）对任意长度的条目列表排名
+- 作为嵌入/关键词检索之后的第二阶段重排
+- agent 系统中让小模型在大量候选间做主观排序选择
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:LLM 基础设施/排序与评测
 
 ## 证据(README 行号)
 
 > L3: NanoJudge quantifies the relative strengths of arbitrary items under a criterion you define, using LLMs as judges. P
 > L5: Instead of overwhelming an LLM with one massive prompt, NanoJudge breaks the task down into a large number of small 
-> L130: Instead, the main LLM can act as the orchestrator: it fetches the candidates, passes the list and the subjective c
+> L7: Works with any OpenAI-compatible API endpoint.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f300b706cadc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `45dcfddac9f7` · [字段定义](../../DATASET.md)*

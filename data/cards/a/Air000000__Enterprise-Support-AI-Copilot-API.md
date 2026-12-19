@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Air000000/Enterprise-Support-AI-Copilot-API) · 个人维护 · 中文 README
 
-**企业技术支持场景的 RAG 问答与受控工单升级后端**
+**企业技术支持场景的 RAG 问答与受控工单 Agent 后端**
 
-面向企业技术支持场景的 FastAPI 后端：从 TechQA 技术支持知识库（28,481 篇 Technote）检索证据，经 /rag/search 与 /rag/ask 返回带来源的回答或在上下文不足时拒答；对需进一步处理的问题，通过 search_kb/classify_ticket/create_ticket 三个工具执行预览-确认加人工审批后才真实建单，并用 AgentOps 记录运行与审批链路。默认在线运行时为 Dense Chroma 检索，Hybrid（Dense+BM25+RRF+qwen3-rerank）与实验问答路径为默认关闭的可选配置，依赖 DashScope embedding/rerank/生成服务。项目自述当前不接受为已验收发布版。
+面向企业技术支持场景的 FastAPI 后端：从知识库检索证据，返回带来源的回答或在上下文不足时拒答；工单通过分类、预览、人工确认后才真正建单，AgentOps 记录运行与审批链路。以 TechQA（28,481 篇文档、910 条问答）作主语料与评测基准，冻结 Hybrid 检索链路（Dense+BM25→RRF→qwen3-rerank），提供 Recall@K/MRR 评测框架与失败归因。默认需配置 DashScope 凭据方可启用重排与生成；文本描述限制 2000 字符，纯中文查询跳过 BM25。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- RAG 问答带结构化 sources 返回与低相关拒答
-- 受控工单 Agent：预览-确认分离，服务端冻结审批草稿，并发决策仅一次成功
-- TechQA 语料与冻结 TRAIN/DEV 评测（Recall@K / MRR、生成/拒答评测框架）
-- AgentOps 记录工具调用、审批与检索轨迹及聚合指标
+- 带来源回答与低相关拒答的 RAG 在线运行时（/rag/search、/rag/ask）
+- 受控工单 Agent：preview-confirm 分离、服务端冻结草稿、pending 至多消费一次
+- TechQA 语料与冻结 TRAIN/DEV、Recall@K/MRR、生成/拒答评测框架
+- AgentOps 记录运行、工具调用、审批与检索轨迹
 
 ## 适用场景
 
-- 企业 IT 技术支持中自动检索知识库回答问题并附来源
-- 上下文不足时拒答并升级为人工确认的工单流程
-- 对技术支持问答系统做检索/拒答/失败归因的持续评测
+- 企业内部技术支持知识库问答，无依据时自动拒答
+- 需人工审批后才真实建单的工单升级流程
+- 对检索与生成链路做冻结基准评测与失败归因
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `7c8823c50c2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `88746f1f1ead` · [字段定义](../../DATASET.md)*

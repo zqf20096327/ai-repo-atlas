@@ -2,17 +2,17 @@
 
 ⭐ 28 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/guided-engineering/OpenPrompt-Specification) · 组织维护
 
-**面向工程师的规范驱动开发（SDD）框架：用版本化 YAML 提示词编排 AI 代理**
+**用结构化提示与证据链管理编码 agent 软件开发流程的规范**
 
-一套名为 Guided Engineering 的 Spec-Driven Development 方法论与规范仓库：以版本化的 YAML 提示词、specs、personas 和 JSON Schema 为核心，让工程师以人类主导的方式编排 LLM 等代理执行软件开发生命周期中的小型可追溯任务；所有执行产出 Markdown 文档存入 .guides/ 目录，形成需求↔规范↔测试↔提交的可追溯矩阵。仓库本身即按该方法维护，提供示例规范（用户登录）与提示词模板，但 spec-first 定位下示例无配套实现，conformance 报告标记为 DEMO。配套 CLI、Portal 等工具由生态另行提供。
+提供一套通过模块化 prompt、Agent Skills 与可复现文档管理软件开发生命周期的规范体系：核心是 OPS prompt 任务契约（目标、约束、步骤、完成判据），配合 ops-author/ops-execute 两个可移植 Skills，经 SKILL.md 安装到已有 agent 宿主；自带依赖无关的 YAML 校验器（ops-validate）、JSON Schema、示例与模板。仓库本身不添加运行时，沿用用户已有的 agent 宿主。曾以 Spec-Driven Development 框架自述，现行契约替换了旧设计。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `None` |  |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 版本化 YAML 提示词 + persona + JSON Schema 校验的执行体系
-- .guides/ 目录组织 specs、traceability 矩阵、ADR、worklog 等产物
-- 覆盖 discovery 到 conformance-check 的完整 SDD 提示词集
-- 仓库自身按 Guided Engineering 模式维护，所有变更经提示词与 persona 记录
+- OPS prompt 任务契约：目标、约束、步骤与完成检查
+- ops-validate 单文件校验器，无依赖可独立运行
+- 两个可移植 Skills（ops-author/ops-execute）经 skills CLI 安装到 agent 宿主
+- 附 JSON Schema、示例、模板与本地研究结果
 
 ## 适用场景
 
-- 团队将软件开发流程改为可审计、可追溯的提示词驱动工作流
-- 用 SDD 规范统一需求、设计、测试与提交的追溯链
-- 为工程师定义与 AI 代理协作的标准化提示词和角色模板
+- 让编码 agent 以小步验证单元执行任务并留证据
+- 为团队制定可校验的 agent 任务契约与工作日志
+- 复用已有 agent 宿主而无需新增运行时
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: ~~Vibe Coding~~ → **Guided Engineering** is a structured, traceable, and executable framework for **Spec-Driven Deve
-> L59: It defines a new way of working where **engineers coordinate agents** (e.g., LLMs, tools, automations) to execute s
-> L141: - **Human-led by design**: AI and agents assist, but direction, judgment, and intent come from humans.
+> L8: Guided Engineering adds no runtime. It uses the agent host you already have,
+> L10: the **OPS prompt** (OpenPrompt Specification), a validated task definition that
+> L67: 1. **Install the Skills** in your agent host. With the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `0f4fe36bb7d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c4be2dcc9f9f` · [字段定义](../../DATASET.md)*

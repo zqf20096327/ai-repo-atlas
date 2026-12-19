@@ -2,16 +2,16 @@
 
 ⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
 
-**跨 Discord/Telegram/Twitch/Minecraft 的持久人格 AI 代理引擎**
+**跨 Discord/Telegram/Twitch/Minecraft 的常驻 AI 人格引擎**
 
-一个常驻运行的 AI 人格引擎：单一心智接入 Discord 语音/文字、Telegram、Twitch 聊天与原版 Minecraft 服务器。机制上包含注意力门（按优先级批量合并消息、控制推理成本）、三层记忆（日记、人物卡、夜间固化的自我认知，存于单个 SQLite 文件）、150k 默认滑窗上下文，以及可开关的 Skill 插件体系。默认以本地模型运行、无需 API key，提供 FastAPI 后端与 React 前端仪表盘、VRM/Live2D 形象推流、流式语音输出；通过 install.sh/ps 或 uv 运行。
+一个 always-on 的 AI 人格引擎：同一心智同时接入 Discord（含语音通话）、Telegram、Twitch 和原版 Minecraft 服务器，而非每平台一个 bot。感知事件进入统一总线，由注意力门控按优先级决定是否回应以控制成本；记忆分日记、人物卡与自我 lore 三层，存在单个 SQLite 文件中，夜间运行整理进程。通过 FastAPI 后端加 React 前端的仪表盘管理，支持网页对话、语音、OBS 直播形象（图片/VRM 3D/Live2D）。默认本地模型运行无需 API key，也可配置 OpenRouter、OpenAI、Groq、Google AI Studio、Claude 获取更大模型；更新命令会备份并合并用户改写的人格文件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,28 +20,26 @@
 
 ## 能力要点
 
-- 注意力门：按优先级批量合并消息，每批一次推理周期
-- SQLite 三层记忆：日记、人物卡、夜间 self-lore 固化
-- 通过 BeaCraft Fabric 客户端 mod 在原版服务器上扮演真实玩家
-- 支持 PNG/VRM/VTube Studio 三种推流形象与口型同步
+- 单一心智跨四个平台（Discord/Telegram/Twitch/Minecraft），Skill 插件化架构可运行时开关
+- 三层记忆（日记/人物卡/自我 lore）存于单个可检查的 SQLite 文件，本地嵌入召回免 API 调用
+- 注意力门控按优先级合并消息，一批一次推理周期以控制成本
+- 默认本地模型运行无需 API key；支持 OBS 形象（PNG/VRM/Live2D）
 
 ## 适用场景
 
-- 搭建跨平台常驻 AI 主播/虚拟形象，与观众实时互动
-- 让 AI 以玩家身份加入 Minecraft 服务器一起游玩
-- 运行有长期记忆、可跨会话记住用户的私人陪伴 AI
-- 低成本接入 Twitch 高频聊天室，只回应重点消息
+- 在 Discord 语音与文字中和一个有人格、记得你的 AI 陪伴对话
+- 让 AI 以真实玩家身份进入 Minecraft 服务器与人互动
+- 作为虚拟主播形象进行直播，实时说话并有 3D/Live2D 形象
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `聊天机器人` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  An always-on AI persona across Discord, Telegram, Twitch and a vanilla
-> L8:  Minecraft server. The same mind in all of them, not a bot per platform.
-> L27: **She perceives.** Twitch chat, a voice in a Discord call, a death in Minecraft,
-> L99: Three layers, all of them in one SQLite file you can open, inspect, back up or
+> L63: > No API key needed: she runs on local models, on your own machine
+> L260: Every one of these is a **Skill**: a plugin that can perceive, expose tools,
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `7d0a279474dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0be2e689157f` · [字段定义](../../DATASET.md)*

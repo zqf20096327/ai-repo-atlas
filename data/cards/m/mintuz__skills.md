@@ -2,15 +2,15 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mintuz/skills) · 个人维护
 
-**面向开发者的 Claude Code/Codex/OMP/Antigravity Agent 技能合集**
+**面向 Web/iOS 开发的 Claude Code、Codex、OMP 通用 Agent 技能合集**
 
-个人维护的可复用 skills、agents 与插件包仓库，面向 Web 与 iOS 软件开发及个人效率场景。核心机制是通过 marketplace 注册后由 Codex、Claude Code、OMP、Antigravity 四种 harness 从同一 `src/` 目录加载插件；README 提供每种 harness 的安装命令、会话内安装方式、更新命令与各 harness 的调用语法。包含 `adam-mode`（主入口，按请求匹配 playbook 并委托 `adam-agent`）、`gauntlet-loop`（多轮评审）、`arena`（多候选裁决）、`creative-seed`（视觉变体生成）等技能，并附选择指南与真实会话示例 prompt。
+一组可复用的开发技能（skills）、agent 与插件包（bundles），分为 core、web、typescript 等七个 bundle，同一目录结构可被 Codex、Claude Code、OMP 与 Antigravity 四种 harness 加载。核心入口 adam-mode 将请求匹配到 review、bug fix、spec、prototype 等 playbook 并委派执行；gauntlet-loop 按轮次以 critic 判定 WIN/LOSE；arena 生成多个候选并按 rubric 评判合并；creative-seed 从标签字符串派生视觉方向。通过各 harness 的 plugin marketplace 机制安装，支持 user/project 两种作用域。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -21,24 +21,25 @@
 ## 能力要点
 
 - 同一技能目录被 Codex、Claude Code、OMP、Antigravity 四种 harness 加载
-- 提供每种 harness 的 marketplace 注册、插件安装与更新命令
-- 含 adam-mode、gauntlet-loop、arena、creative-seed 等开发工作流技能
-- 附技能选择指南与各 harness 的调用语法表
+- adam-mode 入口按请求匹配 playbook 并委派 adam-agent 执行
+- gauntlet-loop 每轮由独立 critic 给出 WIN/LOSE/UNJUDGEABLE 判定
+- arena 生成多个独立候选并按同一 rubric 评判后合并
 
 ## 适用场景
 
-- 在 Claude Code/Codex 中复用现成的代码评审与 bug 修复工作流
-- 给开放性问题做多候选原型并按 rubric 裁决
-- 对 UI 设计做多轮评审直至达到设定标准
+- 让编码 agent 按 playbook 完成 PR review、bug fix、spec 撰写等开发流程
+- 对界面或模块做多候选生成与评判比较后再实现
+- 在多轮打磨中让 critic 对照确认的标准反复评审同一产物
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: Reusable skills, agents and plugin bundles for software development and personal productivity. They work with Codex,
-> L119: This section covers the entry points and the skills that I use every day. The Skills tables list every other skill
+> L137: `adam-mode` is the main entry point. Invoke it as `/adam-mode`, name it in your prompt, or ask to work in Adam's s
+> L182: Use `gauntlet-loop` when one artifact must reach a high bar and you expect several rounds: a screen, a flow, a vis
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a473144cd854` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `941d2b5cdaab` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Agent365-dotnet) · 组织维护
 
-**微软面向企业级 Agent 开发的 C#/.NET 扩展 SDK**
+**为企业开发者扩展 Microsoft 365 Agents SDK 构建生产级 agent 的 SDK**
 
-Microsoft Agent 365 SDK 在 Microsoft 365 Agents SDK 之上提供企业级能力扩展，覆盖四个方向：可观测性（tracing/缓存/监控）、通知服务、运行时工具与开发工具，面向在 M365、Teams、Copilot Studio 和 Webchat 上构建生产级 Agent 的 .NET 开发者。项目处于活跃开发中，包以 Microsoft.Agents.A365 前缀发布到 NuGet；源码包含 DevTools、Notification、Observability、Runtime、Tooling（含 MCP 集成）等模块，需 .NET 8.0 SDK 或更高版本编译。
+微软 Agent 365 SDK 的 C#/.NET 实现，在 Microsoft 365 Agents SDK 之上提供三块能力：通知服务与模型（覆盖邮件、Word、Excel、PowerPoint 及生命周期事件）、运行时工具（租户上下文、授权、操作结果）、以及 MCP 工具发现与生命周期的开发工具链。MCP 工具可注册为 Agent Framework、Semantic Kernel 插件或 Azure AI Foundry 持久 agent 使用。v3 分支仅支持 .NET 10，已移除 Observability 包（迁移至 Microsoft.OpenTelemetry 发行版），项目处于活跃开发状态，包发布到 NuGet。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@ Microsoft Agent 365 SDK 在 Microsoft 365 Agents SDK 之上提供企业级能力
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 tracing/缓存/监控的可观测性模块
-- Agent 通知服务与模型
-- 运行时工具与多 AI 框架扩展点
-- 开发工具与 MCP 集成
+- 六大 NuGet 包：Notifications、Runtime、Tooling 及三个框架扩展
+- MCP 服务器发现与工具生命周期管理，支持 Agent Framework/Semantic Kernel/Azure AI Foundry 扩展
+- 面向 M365、Teams、Copilot Studio、Webchat 等平台构建 agent
+- 仅目标 net10.0，需 .NET 10 运行时
 
 ## 适用场景
 
-- 为 M365/Teams/Copilot Studio 构建 Agent 时补充企业级可观测性
-- 为 Agent 应用接入通知服务
-- 使用微软官方工具链开发生产级 Agent
+- 在 M365/Teams/Copilot Studio 上构建带通知能力的生产级 agent
+- 在 .NET 10 应用中以插件形式接入 MCP 工具
+- 管理多租户 agent 的上下文与授权
 
 ## 场景标签
 
-`LLM 可观测性` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: The Microsoft Agent 365 SDK extends the Microsoft 365 Agents SDK with enterprise-grade capabilities for building so
-> L15: The Microsoft Agent 365 SDK focuses on four core areas:
+> L15: The Microsoft Agent 365 SDK extends the Microsoft 365 Agents SDK with enterprise-grade capabilities for building so
+> L41: |Microsoft.Agents.A365.Tooling|MCP server discovery and MCP tool lifetime|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `882d2cfd5a21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `500134f911a3` · [字段定义](../../DATASET.md)*

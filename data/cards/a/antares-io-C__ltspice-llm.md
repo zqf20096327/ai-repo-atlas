@@ -1,35 +1,36 @@
 # antares-io-C/ltspice-llm
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/antares-io-C/ltspice-llm) · [官网](https://pypi.org/project/ltspice-llm/) · 个人维护 · 中文 README
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/antares-io-C/ltspice-llm) · [官网](https://pypi.org/project/ltspice-llm/) · 个人维护
 
-**让语言模型与 Python 无界面驱动 LTspice 仿真的工具库**
+**让 LLM/Python 以 JSON 摘要方式驱动 LTspice 电路仿真**
 
-Python 库，封装 Analog Devices 的 LTspice 电路仿真器：后台无界面运行仿真，解析 .meas 测量、工作点与错误，把波形压缩为 JSON 摘要（min/max/mean/RMS 与 15 点趋势）。提供 OpenAI/Anthropic/Gemini 格式的 10 个工具 schema 与 Agent 循环（AutonomousCircuitAgent），模型可搭建电路、仿真、读数并改值；库本身不连接任何模型服务商。另含规格校验（带保护带）、环路稳定性裕量、KiCad 走线寄生提取、电路 diff、HTML 报告、幻灯片与 GIF 生成等。需 Windows、Python 3.10+ 与另行安装的 LTspice；macOS/Linux 未测试。工具描述与文档为土耳其语。
+Python 库，以无头方式运行 LTspice，读取 .meas 测量值、工作点与错误，将每条波形压缩为含 min/max/mean/RMS 与趋势点的 JSON 摘要；提供 10 个经官方 SDK 类型定义离线校验的工具 schema（OpenAI/Anthropic/Gemini/通用格式）与 handle_tool_call、AutonomousCircuitAgent 工具循环执行器。还支持参数扫描并行运行、闭环二分调参、E24 取整、环路/.fra 稳定裕度、规格校验、KiCad 走线寄生读取、原理图查看与 HTML 报告。库本身不连接任何模型提供商，也不读取 API key；工具描述与文档以土耳其语为主。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LTspice 无界面仿真，.meas/工作点/波形输出为 JSON 摘要
-- OpenAI/Anthropic/Gemini 格式 10 个工具 schema 与 Agent 循环
-- 规格校验（PASS/FAIL/UNVERIFIED、JCGM 106 保护带）与环路稳定裕量分析
-- KiCad .kicad_pcb 走线提取 R/L/C 寄生模型（无需安装 KiCad）
+- 无头运行 LTspice，输出波形 JSON 摘要与 .meas 结果
+- 10 个离线 SDK 校验的工具 schema 与 handle_tool_call 执行器
+- 检测 LTspice 静默误读的数值（1M 毫/兆混淆、µ 破损等）
+- 读取 KiCad 板文件走线并转为 R/L/C 模型
 
 ## 适用场景
 
-- 让 LLM 通过函数调用自动搭建、仿真并调整电路
-- Python 脚本或 CI 中做参数扫描、并行仿真与闭环调参
-- 用模型对仿真结果做规格校验并生成 HTML 报告或幻灯片
+- 在 Python 脚本或 CI 中批量跑电路仿真参数扫描
+- 给自己的 agent 挂上 LTspice 工具做电路设计与验证
+- 对照规格自动判定仿真结果 PASS/FAIL
+- 从仿真结果生成报告、幻灯片与动画 GIF
 
 ## 场景标签
 
@@ -37,9 +38,10 @@ Python 库，封装 Analog Devices 的 LTspice 电路仿真器：后台无界面
 
 ## 证据(README 行号)
 
+> L5:  Let your language model run LTspice.
 > L11: ready-made tool schemas a model can build a circuit, simulate it, read the numbers and change values; the library
-> L26: - **Give a model LTspice as tools.** 10 tool schemas in OpenAI, Anthropic, Gemini or generic format;
-> L144: If you would rather not write the loop yourself, `AutonomousCircuitAgent` calls your model, runs the tools it asks
+> L12: itself does not contact any model provider.
+> L106: ltspice-llm is for programs that drive LTspice without a window:
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `4009c8369cde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eb88ad44080d` · [字段定义](../../DATASET.md)*

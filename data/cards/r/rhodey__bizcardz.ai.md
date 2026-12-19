@@ -2,9 +2,9 @@
 
 ⭐ 30 · 推送 2026-11-16 · [GitHub](https://github.com/rhodey/bizcardz.ai) · [官网](https://bizcardz.ai) · 个人维护
 
-**在线设计金属名片并转为 KiCad PCB 图的网站**
+**金属定制名片项目，已转为闭源，仓库仅存图片**
 
-一个托管在 GitHub 用于作品集展示的闭源网站项目：用户在网页上设计名片，系统将其转换为 KiCad PCB 原理图/布局，可交由 Elecrow、PCBWay 等 PCB 制造商以金属工艺生产实体名片。README 仅含项目简介、结果展示与许可声明，未公开源码、安装方式或技术细节，无法验证名片设计环节中 AI 的具体作用。
+一个金属定制名片的硬件/设计项目。README 声明作者已将项目转为闭源，保留此仓库用于分享设计图片，并提及后续会继续迭代该想法。仓库主题标签包含 ai、business、cards、kicad，可见其与 KiCad PCB 设计工具相关，但 README 中无任何安装、运行或使用说明。
 
 ## 筛选速览
 
@@ -20,23 +20,21 @@
 
 ## 能力要点
 
-- 名片设计转换为 KiCad PCB 文件
-- 支持交由 Elecrow/PCBWay 等厂商以金属工艺制造
-- 以网站形式提供设计到制造的流程
+- 项目已声明转为闭源
+- 仓库保留名片设计图片
 
 ## 适用场景
 
-- 设计并定制金属材质的个性化名片
-- 获取可交给 PCB 制造商的生产文件
+- 查看金属名片的设计实物图片
 
 ## 场景标签
 
- · 领域:创意硬件/PCB 制造
+ · 领域:硬件/设计
 
 ## 证据(README 行号)
 
-> L2: bizcardz.ai is a website where you design business cards which are converted to KiCad PCB schematics which can be ma
-> L11: This is a closed source project of mine which I keep on github for purposes of including in my portfolio.
+> L3: I chose to transition this project to closed source.
+> L7: physical cards
 
 ## 星数曲线
 
@@ -52,4 +50,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `28dab122a307` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `e0d655e835d2` · [字段定义](../../DATASET.md)*

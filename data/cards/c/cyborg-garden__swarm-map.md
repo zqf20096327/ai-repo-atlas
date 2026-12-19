@@ -2,44 +2,43 @@
 
 ⭐ 29 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/cyborg-garden/swarm-map) · [官网](https://nimbleco.ai) · 组织维护
 
-**多租户异构 agent 运行时（Hermes/Letta）的统一管理编排平台**
+**自托管仪表盘：为团队统一管理与编排多类 agent 运行时**
 
-面向需要在服务器上长期运行多个 AI agent 的个人与小团队的 Web 控制平面：用 Next.js 单一仪表盘同时管理两种形态的 agent 运行时——Hermes（每 agent 一个容器，部署多租户 fork cyborg-garden/hermes-agent-mt）与 Letta（共享服务器上以行存储的 memory-first agent）。提供创建向导、模型级联降级（如 Claude→Gemini→本地 Ollama）、平台接入（Telegram/Signal/Mattermost）、按 key 的预算限制、AES-256-GCM 密钥加密、审批与审计日志，并开放 REST API 供其他 agent 编排。限制：Letta 支持目前为只读+发消息，预算不覆盖经 Hermes 前端代理的 Letta 调用；面板内无按用户的角色分离。需 Node.js 18+ 与本地 Docker。
+面向需要为多人运行多个聊天 agent 的团队，Swarm Map 提供单一控制面：部署 agent、分配模型密钥、接入聊天房间并设置监听规则。支持两类 agent——每 agent 一个 Docker 容器的 Hermes 路径，与守护进程在 agent 之外持有密钥和规则的门控 agent。提供模型级联回退、每 agent 日/月支出上限、AES-256-GCM 密钥加密、审计日志、房间内工具审批流程与 REST API。未声明的限制包括门控 agent 仅在 Discord 上运行且密封性只在单一机器上测试过。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单界面同时管理 Hermes（容器型）与 Letta（共享服务器行型）两类 agent 运行时
-- 模型级联降级链（含回退到本地 Ollama）+ 每 agent 预算上限
-- 多租户安全：内存按上下文隔离、群组审批策略、AES-256-GCM 密钥加密、审计日志
-- REST API 允许任意 AI agent（如 Claude Code、Hermes）无 GUI 编排整个 fleet
+- 两类 agent 运行时统一控制面：Hermes 容器与门控（door）agent
+- 模型级联：主模型失败后按序回退，级联可保存复用
+- 每 agent 日支出/轮次上限与月预算，达到即拒绝模型调用
+- 密钥 AES-256-GCM 加密存储，附审计日志与 REST API
 
 ## 适用场景
 
-- 我一个人在服务器上跑多个不同用途的 agent，想从一个面板统一部署和监控
-- 小团队给每人配 Mattermost 助手，由负责人管理 API key、成本与群组接入审批
-- 让 Claude Code 等外部 agent 通过 REST API 自动重启、克隆、级联调整我的 agent 集群
+- 为团队成员统一部署和管理多个聊天 agent
+- 需要按房间配置监听规则与工具审批的团队协作场景
+- 对 agent 支出设置上限并查看用量与成本
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **Multiplayer admin and orchestrator platform for heterogeneous agent runtimes.** One dashboard for two shapes of ag
-> L20: Swarm Map is the control plane. One UI to deploy, configure, and manage a fleet of agents — each with its own perso
-> L22: It also gets harder when your agents aren't all the same *shape*. A Hermes agent is a container you can start, stop
+> L7: Swarm Map is a self-hosted dashboard for running a fleet of chat agents for a team.
+> L9: It is for people who run more than one agent for more than one person, and want the rules in one place.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `1a48469b9309` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4c9caf20dfae` · [字段定义](../../DATASET.md)*

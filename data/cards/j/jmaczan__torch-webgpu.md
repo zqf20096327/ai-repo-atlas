@@ -2,9 +2,9 @@
 
 ⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmaczan/torch-webgpu) · [官网](https://torch-webgpu.maczan.pl) · 个人维护
 
-**PyTorch 的 WebGPU 编译器与运行时后端，可运行 LLM**
+**给 PyTorch 提供 WebGPU 设备后端，在 GPU 上跑 LLM**
 
-基于 PyTorch PrivateUse1 机制实现的 WebGPU 后端：提供 webgpu_backend 编译后端与 device="webgpu" 设备，使用 @torch.compile 将 PyTorch 程序编译到 WebGPU 运行，底层使用 Google Dawn，可编译运行 Llama 3.2 3B 级模型。通过 pip 安装，支持 Linux x86_64、Apple Silicon macOS 与 Windows x86_64。限制：仅支持 float32、部分算子回退 CPU、性能尚未优化，CPU<->WebGPU 之外的设备互转（CUDA/MPS 等）未实现。项目声明 1.0.0 后目标生产可用。
+PyTorch 的 out-of-tree 后端，通过 import 注册 "webgpu" 设备，提供 WGSL 原生算子、Autograd、autocast、save/load 与 torch.compile（Inductor 生成融合 WGSL kernel，含静态 KV cache 的 LLM 生成路径）。README 列出贪心生成与 CPU 逐 token 一致的多个模型家族，以及内核级 profiler 与环境变量配置。限制：无 float64/complex、部分算子回退 CPU、项目自述性能尚未作为优先事项，发布于 PyPI，Linux/macOS/Windows x86_64 可用。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- PyTorch compile 后端 + webgpu 设备，编译运行到真实 WebGPU
-- 底层基于 Google Dawn，含 WGSL shader 生成
-- 可在 WebGPU 上编译运行 LLM（如 Llama 3.2 3B）
-- 跨 Linux/macOS(Apple Silicon)/Windows 三平台
+- 注册 torch.device("webgpu")，提供 synchronize、memory stats、streams、profiler 等类似 torch.cuda 的模块接口
+- torch.compile 经 Inductor 生成融合 WGSL kernel，支持静态 KV cache 的 LLM 生成
+- README 列出 GPT-2、Llama 3.2、Qwen、Phi-1.5 等模型的贪心生成与 CPU 逐 token 一致
+- 后端基于 Google Dawn，可经环境变量选择 vulkan/metal/d3d12/opengl 等原生 GPU API
 
 ## 适用场景
 
-- 在没有 CUDA 的硬件上用 PyTorch 运行模型
-- 探索 PyTorch 程序在浏览器/WebGPU 环境运行
-- 学习 ML 编译器与 PyTorch 自定义后端机制
+- 在无 CUDA 的桌面 GPU 上通过 WebGPU 运行 PyTorch 模型推理
+- 为 PyTorch 算子开发与测试 WGSL kernel 后端
+- 对 LLM 解码路径做 GPU kernel 级 profiling
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **PyTorch compiler and WebGPU runtime, capable of running LLMs like LLama 3.2 3B**
-> L37: And now you can use `@torch.compile(backend=webgpu_backend)`, `device="webgpu"`, `to="webgpu"` to run and compile P
+> L64: - **Device**: `torch.device("webgpu")`, `.to("webgpu")`, `Tensor.webgpu()`, `Module.webgpu()`, and the
+> L134: WebGPU promises to run everywhere - on almost every hardware - and becomes well supported in web browser. This pro
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a449157a1447` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dc364942b4e7` · [字段定义](../../DATASET.md)*

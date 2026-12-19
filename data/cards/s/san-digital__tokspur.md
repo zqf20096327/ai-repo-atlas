@@ -2,9 +2,9 @@
 
 ⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
-**Mac 本地运行 Qwen3.8 Flash-Next 的私有推理引擎**
+**在 Apple silicon Mac 本地运行 Qwen 模型的推理服务器**
 
-面向 Apple Silicon（M5 Max/128GB 统一内存）的本地 LLM 推理引擎：以原生 Metal worker 运行 Qwen3.8 Flash-Next 的 GGUF/Planar Pack v3 权重，提供 OpenAI 兼容的 chat API（默认 64K、可选 128K 上下文，8,192 输出 token 上限可调至 32,768），支持 MTP 或可选 DFlash2 投机解码加速、默认开启思考模式并可配置 reasoning_effort 与 thinking_budget。通过 curl 安装脚本安装，或从源码构建（需 Xcode/Metal、Python 3.12、Rust）。限制：硬件要求为 M5 Max 40 核 GPU、128GB 内存、macOS 27 及以上。
+面向 Apple silicon Mac 的本地 LLM 推理服务器，运行 Qwen4-35B-A3B 与 Flash-Next 模型，提供 chat completions、responses、messages 原生协议端点与 stdio MCP 服务，供 Claude Code、Codex CLI 及编辑器客户端连接。机制上使用 DFlash2 投机解码（一次建议最多 7 个 token）、共享前缀缓存支持多 agent 共用代码库上下文、SSD checkpoint 跨重启恢复长前缀；附合同审查命令，将审查结果导出为带修订标记的 DOCX。要求 macOS 26+ 与至少 32 GB 统一内存，下载模型后可离线运行。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 Metal worker 本地推理，OpenAI 兼容 chat API（127.0.0.1:18081/v1）
-- MTP 与可选 DFlash2 投机解码（含 CJK 优化选项）
-- 64K 默认 / 128K 可选上下文，输出上限 32,768 token
-- tokspur pull 下载权重并 SHA-256 校验，无需额外打包步骤
+- DFlash2 投机解码，一次建议最多 7 个 token 由模型校验
+- 百万 token 上下文与多 agent 共享前缀服务（--agents 4/8）
+- 原生暴露 Claude Code /v1/messages、Codex /v1/responses 协议与 stdio MCP
+- tokspur review 将合同审查导出为 DOCX 修订与证据清单
 
 ## 适用场景
 
-- 在 Mac 上私有运行大模型进行聊天与代码生成
-- 通过 OpenAI 兼容 API 让本地客户端接入自建模型服务
-- 需要长上下文（128K）的本地推理工作负载
+- 让多个 coding agent 在本地服务器上共用同一代码库
+- Mac 离线环境运行 Qwen 模型给编辑器补全/对话提供后端
+- 按自有政策审查合同并生成带修订标记的 Word 文档
+- 日文/中韩文档场景切换专用 DFlash2 drafter
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: Tokspur runs Qwen3.8 Flash-Next locally on a Mac. It uses a native Metal worker and serves an OpenAI-compatible cha
-> L14: Tokspur needs an Apple M5 Max with a 40-core GPU, 128 GB of unified memory and macOS 27 or later. Run the installer
+> L6: Use Qwen with Claude Code, Codex CLI or your editor. Give several agents the same codebase, or check a contract agai
+> L43: Leave the server running and connect your client in another terminal. DFlash2 suggests up to 7 tokens at once. Qwen
+> L103: |Cline, OpenCode, Aider and Chat Completions clients|`http://127.0.0.1:18081/v1`|`/v1/chat/completions`|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6bd83b68f58c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f3d02a88dd21` · [字段定义](../../DATASET.md)*

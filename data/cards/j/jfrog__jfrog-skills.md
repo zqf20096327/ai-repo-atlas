@@ -2,9 +2,9 @@
 
 ⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jfrog/jfrog-skills) · 组织维护
 
-**JFrog 平台的 AI agent 技能包：用自然语言操作制品库**
+**供 AI 编码代理操作 JFrog 平台的技能包**
 
-JFrog 官方维护的一组 AI coding agent 技能：基础技能 `jfrog` 覆盖 CLI 设置、制品操作、安全查询、AQL 与 GraphQL；另有包安全治理、AI Catalog 技能发现与发布、参考架构规划、本地包管理器绑定等工作流技能。安装在 AI 编程 agent 中后，通过 `jf` CLI 或 REST/GraphQL API 与 JFrog 实例交互，支持制品搜索下载、CVE 查询、合规审计、构建溯源、存储清理等自然语言操作。要求 `jf` CLI ≥ 2.100.0、curl、jq，处于 beta 阶段。
+为 JFrog Platform 提供 5 个 AI agent 技能：基础技能覆盖 CLI 设置、制品操作、安全查询、AQL 与 GraphQL；工作流技能分别处理包审查排查、AI Catalog 技能管理、参考架构规划与包管理器绑定。技能安装到 AI 编码代理后，通过自然语言驱动 `jf` CLI 或 REST/GraphQL API 执行操作。要求 `jf` CLI ≥ 2.100.0、curl、jq 及已配置的 JFrog 实例。当前处于 beta，运行时会上报少量使用遥测，可通过环境变量关闭。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ JFrog 官方维护的一组 AI coding agent 技能：基础技能 `jfrog` 覆盖
 
 ## 能力要点
 
-- 基础技能 `jfrog` 覆盖制品操作、安全查询、AQL 与 GraphQL
-- 包治理/合规工作流可排查 Curation 拦截导致的安装失败
-- 构建溯源与 checksum 校验：定位制品由哪个构建产出
-- AI Catalog 技能的发现、安装、更新与发布
+- 5 个技能：基础技能 + 4 个工作流技能，全部依赖基础技能
+- 通过自然语言搜索/下载制品、查询 CVE 与合规状态、追溯构建
+- 多数操作经 jf CLI 或 REST/GraphQL API 执行，少数路径仅支持 MCP
+- 按需加载 1-3 个参考文件以控制上下文
 
 ## 适用场景
 
-- 通过自然语言搜索与下载 Artifactory 中的制品
-- 查询包的 CVE、curation 状态与许可证风险
-- 排查 npm install 失败是否由 Curation 拦截引起
-- 用 `jf setup` 将本地包管理器绑定到 Artifactory
+- 让 AI 代理查询制品版本并下载安全候选版本
+- 排查 npm install 被 Curation 拦截导致的失败
+- 追溯制品由哪个构建产生并校验 checksum
+- 规划 Artifactory 部署拓扑与容量
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `05835cbf2040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `619b398637f8` · [字段定义](../../DATASET.md)*

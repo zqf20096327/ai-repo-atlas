@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/navels/neal) · 个人维护
 
-**规划驱动的多智能体编码循环工具：planner/coder/reviewer 协作实现计划**
+**多角色协作的计划驱动编码 agent 循环 CLI**
 
-面向仓库内编码任务的本地多智能体循环 CLI。用户撰写计划文档，neal 经 planner/reviewer 循环将其细化为带执行形态与可管理 scope 的执行计划，再逐 scope 由配置的 coder/reviewer（可跨厂商选模型）执行，scope 过大可自动拆分子计划，全部完成后做整体审查。运行状态与产物记录在 .neal/ 目录，支持 neal resume 断点续跑。reviewer 只读，在 provider 层机械强制。以 npm 全局包提供，需 Node.js >= 24.18.0。
+neal 是一个本地命令行工具，将用户撰写的计划文档通过 planner/reviewer 循环细化为可人工审查的执行计划与 scope，再由 coder/reviewer 循环逐个执行，最后做整体审查。三个角色分别配置不同的 provider 与模型（如 Codex 编码、Claude 审查），reviewer 角色只读并在各适配器中强制沙箱。运行状态与产物记录在 `.neal/` 目录下，支持 `neal resume` 续跑中断任务，coder 每个 scope 使用全新上下文以避免漂移。要求 Node.js >= 22 与 Git >= 2.30。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- planner/coder/reviewer 三角色独立配置，可混用厂商与模型
-- reviewer 只读并在各 adapter 中机械强制（沙箱/工具白名单/jailed 工具集）
-- 运行状态与产物记录于 .neal/，neal resume 断点续跑
-- neal compat 测试 OpenAI 兼容模型能否胜任三角色并输出 PASS/FAIL 白名单
+- planner/coder/reviewer 三角色独立配置，可跨供应商混搭模型
+- reviewer 只读：通过 OS 沙箱、SDK 工具白名单或受限工具集强制执行
+- neal compat 对任意 OpenAI 兼容模型做全循环测试并输出 PASS/FAIL 白名单
+- 运行产物存于 .neal/，崩溃后可 resume 续跑
 
 ## 适用场景
 
-- 把前端升级等大型重构拆成小 scope 逐段执行避免上下文漂移
-- 让一个厂商的模型编码、另一个厂商的模型做对抗式审查
-- 对已提交的提交范围做计划外代码审查（neal review）
+- 把一份功能计划交给多角色 agent 循环落地成代码提交
+- 让不同供应商的模型互相做对抗式代码审查
+- 在 CLI/CI 中以稳定退出码与 JSON 状态驱动自动化编码流程
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: > **A plan-driven, multi-agent coding loop.** Separate **planner**, **coder**, and **reviewer** roles, each on the 
-> L31: - **Roles, not one monolithic agent.** Planner, coder, and reviewer are independent, separately configurable roles.
+> L14: neal is a local planner/coder/reviewer loop for your repo. You write a plan, and neal's planner/reviewer loop turns
+> L125: neal uses separate providers for the planner, coder, and reviewer roles. `neal
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4b967c9040ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b1c91d5b2e43` · [字段定义](../../DATASET.md)*

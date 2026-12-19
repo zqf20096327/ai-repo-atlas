@@ -2,9 +2,9 @@
 
 ⭐ 29 · Luau · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EL4CTEO/rbx-studio-mcp) · [官网](https://www.npmjs.com/package/@el4cteo/rbx-studio-mcp) · 个人维护
 
-**让 AI agent 操作 Roblox Studio 的 MCP 服务器（35 个工具）**
+**MCP 服务器：让 AI agent 读取、编辑、试玩 Roblox Studio 工程**
 
-面向 Roblox 开发者的 MCP 服务器：通过 Studio 插件 + 本地回环服务器（端口 44755）让 Claude Code、Codex、Cursor 等 31 种 coding agent 读取场景、编辑脚本、构建几何、运行 playtest、截图与调试。写入工具接受数组并经脚本编辑器落地，保证可撤销与原子性；`sync` 将脚本镜像到磁盘文件夹供 agent 用文件工具编辑，双向同步并处理冲突。部分 Open Cloud 调用（资产上传、线上数据、发布场景执行 Luau）需 Roblox API key。安装经 npx 完成，MIT 许可。
+面向 Roblox 开发者的 MCP 服务器，由 Studio 插件与本地服务器组成，向 Claude Code、Codex CLI、Cursor 等 31 类 coding agent 暴露 35 个工具：读取场景树、编辑脚本、创建实例、试玩、截图、运行 Luau 等。写操作经脚本编辑器进行且带 rev 校验，批量编辑一次 Ctrl+Z 回滚；sync 命令将脚本镜像到文件夹供 agent 用自身文件工具编辑后回推。可选 Open Cloud 集成需 API key。npm 安装，支持 Windows 与 macOS。
 
 ## 筛选速览
 
@@ -15,32 +15,32 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 35 个工具覆盖脚本编辑、实例操作、地形几何、playtest、截图与 Open Cloud
-- 写入工具数组化批量提交，经脚本编辑器保证安全编辑与一次性撤销
-- `sync` 双向镜像脚本到磁盘（Rojo 风格布局），支持冲突检测与 `.build.json` 导出重建
-- Studio 内控制台可调用 31 种 coding agent 以对话驱动开发
+- 35 个工具覆盖读取、脚本编辑、实例操作、试玩调试与截图
+- editor-safe 脚本写入：经脚本编辑器、rev 校验拒绝过期编辑
+- sync 双向镜像脚本到本地文件夹，支持 luau-lsp 语法/类型检查
+- Studio 内置控制台面板可运行 PATH 上的 31 种 coding agent
 
 ## 适用场景
 
-- 用 Claude Code 或 Codex 等 agent 直接在 Roblox Studio 中写与改脚本
-- 让 agent 运行 playtest、检查客户端状态与碰撞并截图验证
-- 把 Studio 脚本同步到文件夹，用 agent 的文件工具编辑后回推测试
-- 经 Open Cloud 上传资产或操作线上场景数据
+- 让 Claude Code/Cursor 等 agent 直接操作我的 Roblox Studio 工程改脚本、搭场景
+- 在 Studio 试玩运行时用 agent 调试 UI、碰撞与性能
+- 把脚本同步到本地文件夹用习惯的编辑器开发，再回推 Studio
+- 通过 Open Cloud 上传资源、读写线上数据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:游戏开发/AI agent 工具链
 
 ## 证据(README 行号)
 
-> L3: Let an AI agent drive Roblox Studio: read your place, edit scripts, build geometry, run playtests, take screenshots.
-> L20: claude mcp add roblox-studio -- npx -y @el4cteo/rbx-studio-mcp
-> L152: **With `chat on`, prompts start a real agent**, using whichever of 31 supported agents you have on PATH: Claude Co
+> L9: Free, open-source MCP server that lets an AI agent drive Roblox Studio: read your place, edit scripts, build, playte
+> L159: - **Agents in Studio:** `chat on` sends what you type to a coding agent on your PATH (31 supported: Claude Code, C
+> L168: The server is Rust (`server/`, toolchain pinned to 1.100.0); the plugin is Luau (`plugin/`).
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `967122861d35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cb535289fbca` · [字段定义](../../DATASET.md)*

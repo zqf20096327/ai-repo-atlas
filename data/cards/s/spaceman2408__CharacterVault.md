@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
 
-**浏览器内的 V2/V3 角色扮演角色卡与世界书编辑器**
+**浏览器端角色卡与Lorebook编辑器，可选AI辅助写作**
 
-纯前端 Web 应用：提供覆盖全部 V2/V3 字段的角色卡编辑器、SillyTavern 格式世界书编辑器（含递归解锁关系图）、素材库网格管理、PNG/JSON 导入导出、快照与 ZIP 备份，数据仅存于浏览器 IndexedDB，无需服务器与账号。AI 功能为可选的 bring-your-own-key 模式：聊天助手 Orion、代写角色卡/世界书的 AI Agent（落地前可审 diff）、文本增强工具栏与从概念生成整卡的 Creation Studio，可配置任意 OpenAI 兼容端点。可在线使用、本地 npm 运行或 Docker Compose 部署。
+CharacterVault 是一个在浏览器中创建、编辑和管理角色扮演角色卡与 Lorebook 的工具，兼容 SillyTavern 的 V2/V3 卡片格式。核心功能为完整卡片编辑器、Lorebook 编辑器与递归映射、PNG/JSON 导入导出、快照与 ZIP 备份，数据仅存于浏览器 IndexedDB。AI 功能全部可选且自带密钥（bring-your-own-key）：包括 Orion 聊天助手、可审阅 diff 的 AI Agent、文本工具栏与整卡生成工作室，通过任意 OpenAI 兼容端点接入，本产品自身不设 AI 服务器。无需服务器或账号。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 完整 V2/V3 角色卡与 SillyTavern 世界书编辑，含递归关系图
-- AI 功能全部可选，BYOK 接任意 OpenAI 兼容端点，无自有 AI 服务器
-- 数据仅存浏览器 IndexedDB，支持快照对比与 ZIP 备份恢复
-- 提供 SillyTavern 伴侣扩展，可从 SillyTavern 直接发送卡片
+- 支持 V2/V3 全字段卡片编辑与 SillyTavern 格式的 Lorebook 及递归映射
+- AI 功能全部可选：Agent 写卡、文本增强工具栏、从概念生成整卡
+- 数据本地存储于浏览器 IndexedDB，支持快照对比与 ZIP 备份恢复
+- 提供在线版、源码运行与 Docker 部署三种使用方式
 
 ## 适用场景
 
-- 为 SillyTavern 等前端创建和管理角色卡与世界书
-- 让 AI Agent 代写角色卡，审阅 diff 后再应用
-- 本地或 Docker 私有部署，浏览器内离线整理角色库
+- 在浏览器里编辑和管理 SillyTavern 角色卡与 Lorebook
+- 用 AI 辅助补写、改写或从标签生成角色卡
+- 批量整理角色库并备份迁移到新环境
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  Create, edit, and organize roleplay character cards and lorebooks in your browser
+> L23: - **Full card editor**: every V2/V3 field, including description, personality, scenario, greetings, example dialogu
 > L58: Every AI feature is optional. The editor, lorebooks, import, export, and snapshots all work without it.
+> L60: To turn AI on, add any OpenAI-compatible endpoint in **Settings → AI Config**. Presets are included for NanoGPT (wi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `2e0d6350f971` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `593855a28d6e` · [字段定义](../../DATASET.md)*

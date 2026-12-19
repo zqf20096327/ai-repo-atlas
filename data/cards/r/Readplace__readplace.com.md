@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/Readplace/readplace.com) · [官网](https://readplace.com/) · 个人维护
 
-**自托管的稍后阅读应用：保存文章/通讯链接，稍后阅读**
+**免费 read-it-later 应用：保存文章稍后阅读，无第三方跟踪**
 
-基于 10 年个人阅读系统构建的 read-it-later 应用：保存文章、AI 研究资料与 newsletter 邮件链接，供用户稍后阅读，无第三方跟踪。架构上采用超媒体设计（同一 URL 空间服务浏览器 HTML 与扩展的 Siren 协议）、SSR、Command→System→Event 异步模式，基础设施为 Pulumi 管理的 AWS 托管服务（Lambda/DynamoDB/EventBridge/S3/CloudFront）。README 详细记录了共享文章的防重定向劫持安全设计。AI 部分在开发流程内：Claude 作为工作 agent 审查每个 PR、修复 CI 失败并处理合并冲突。
+面向个人读者的稍后读应用，用于保存文章、AI 研究来源与邮件链接，标榜无第三方跟踪。技术上以超媒体为核心：同一 URL 空间通过内容协商同时服务浏览器（HTML）与浏览器扩展（Siren），服务端渲染、无客户端状态库；异步任务采用 Command→Event 架构，部署在 AWS 托管服务上（Lambda/DynamoDB/EventBridge），用 Pulumi 管理。开发流程中以 Claude 作为 CI Agent 审查 PR、修复 CI、合并冲突。提供 pnpm 安装依赖与 Playwright E2E 测试套件。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 同一 URL 空间经内容协商服务浏览器与扩展两种客户端
-- 零客户端 JavaScript 的 SSR 交互（POST-Redirect-GET）
-- Pulumi + AWS 托管服务的无 Kubernetes 基础设施
-- Claude 在 GitHub Actions 中审查每个 PR 并修复 CI 失败
+- 同一 URL 空间经内容协商同时服务浏览器与扩展（HTML/Siren）
+- SSR + 表单提交，零客户端 JavaScript 也可工作
+- 基于 AWS 托管服务的 Command→Event 异步架构，Pulumi 部署
+- Claude 作为 CI Agent 审查每个 PR 并可响应 @claude 评论
 
 ## 适用场景
 
-- 保存文章与 newsletter 链接，空闲时再阅读
-- 收集 AI 研究资料等阅读来源
-- 了解超媒体架构与 AI agent 开发流程的参考实现
+- 保存文章和阅读来源，等有空时再读
+- 替代带第三方跟踪的稍后读服务
+- 研究超媒体与 serverless 架构的工程实践
 
 ## 场景标签
 
- · 领域:阅读工具/Web 应用
+ · 领域:阅读/生产力工具
 
 ## 证据(README 行号)
 
-> L3: A read-it-later app. Save articles, read them later. Built from a personal reading system refined over 10 years.
+> L3: A free read-it-later app. Save articles, read them later. Built from a personal reading system refined over 10 years
 > L43: Claude reviews every PR, fixes CI failures, resolves merge conflicts, and applies high-priority review comments — a
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8e6c2fd388cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a3a2b951decc` · [字段定义](../../DATASET.md)*

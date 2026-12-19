@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/WASasquatch/open-manager-comfyui) · 个人维护
 
-**ComfyUI 的替代包管理器：管理节点包、模型与文件**
+**ComfyUI 工作区整体管理器：管理包、模型、下载与资源**
 
-面向 ComfyUI 用户的包管理工具：以 manager 方式（pip 安装并加 --enable-manager 启动参数，替换 ComfyUI-Manager）或 custom node 方式（git clone）安装。功能包括从 Comfy Registry 或 GitHub 浏览与安装节点包（安装前展示依赖变更、硬件适配等检查结果）、模型下载管理、磁盘模型库、CPU/RAM/VRAM 资源监控与 Desktop Mode 文件管理。支持通过环境变量控制安装、GitHub、下载等开关，可选配置 HF_TOKEN、GITHUB_TOKEN、VirusTotal 等密钥。
+面向 ComfyUI 的替代包管理器，管理范围不止 custom nodes：覆盖 Comfy Registry 与 GitHub 仓库的 pack 安装、安装前审查（依赖变更、二进制/pickle/wheel 检查、硬件匹配）、工作流缺失节点审计、模型下载与库管理、CPU/RAM/VRAM 资源监控，以及 Desktop Mode、主题与界面补丁。设计上不向工作流添加节点、加载时不安装内容，提供托管场景的开关锁定与环境变量读取密钥。通过 pip 或 custom node 方式安装。
 
 ## 筛选速览
 
@@ -15,31 +15,32 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可作为 manager 替换 ComfyUI-Manager，或作为 custom node 安装
-- 安装节点包前展示检查结果、依赖变更与硬件适配
-- 内置 Download Manager、Model Library、Resource Monitor 与 Desktop Mode（均默认或开关控制）
-- 环境变量服务器开关控制安装/GitHub/下载/重启等权限
+- 安装前审查 pack 内容：依赖变更、二进制、pickle 与 wheel 检查
+- 工作流缺口与 Node Audit：缺失节点、重名、import 失败追踪
+- 模型下载管理器：断点续传、校验、多盘选择
+- 托管锁定开关与环境变量密钥读取，适配远程 ComfyUI
 
 ## 适用场景
 
-- 替换 ComfyUI-Manager 统一管理节点包与模型
-- 安装前审查节点包内容与依赖变更
-- 在 ComfyUI 内监控资源与管理工作区文件
+- 一站式管理 ComfyUI 的 custom nodes、模型文件与下载
+- 部署远程/租用 GPU 的 ComfyUI 工作区
+- 安装新 pack 前审查其依赖与二进制内容
+- 在 ComfyUI 界面内监控显存与硬件负载
 
 ## 场景标签
 
- · 领域:AI 工作流工具/包管理
+ · 领域:AI 图像生成工具链/开发工具
 
 ## 证据(README 行号)
 
-> L14: ## A manager for the whole ComfyUI workspace, not just its nodes.
-> L24: **_Open Manager_** _is not affiliated with ComfyUI-Manager or the Comfy Registry._
-> L33: |Installed with|pip, into the Python ComfyUI runs on|`git clone` into `custom_nodes`, or from ComfyUI-Manager or th
+> L5: **A manager for the whole ComfyUI workspace, not just its nodes.**
+> L34: The Comfy Registry and your own GitHub repos. Every version, any branch, tag or commit, and each `custom_nodes` fol
+> L99: **Extensions**, ComfyUI's missing-nodes links and its **Install** buttons all run through Open Manager.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4fad76a9bc76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ebe4e95ac72` · [字段定义](../../DATASET.md)*

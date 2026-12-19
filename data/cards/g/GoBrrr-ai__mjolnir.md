@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/GoBrrr-ai/mjolnir) · [官网](https://gobrrr-ai.github.io/mjolnir/) · 组织维护
 
-**为边缘 GPU 提供 LLM 推理加速的解码内核与调优 vLLM 镜像**
+**面向边缘 GPU 的 LLM 推理服务优化镜像、内核与 CLI**
 
-面向边缘 GPU 的 LLM 推理服务工具集，由四部分组成：按芯片定制解码注意力内核（Thor 的 CuTe DSL、Orin 的 mma.sync）、6-bit e2m3 KV cache、携带全部内核的补丁版 vLLM 镜像，以及一个统一 CLI（serve/bench/verify/calibrate/plot）。模型以 YAML 配置文件描述，基准数据以原始 JSON 发布可复现。限定运行于 Jetson AGX Thor、Jetson Orin 与 DGX Spark 三类平台，需 Docker 与 NVIDIA Container Toolkit。
+Mjolnir 由四部分组成：针对 Jetson AGX Thor（CuTe DSL/tcgen05）与 Jetson Orin（mma.sync）分别编写的 decode-attention 内核、面向 vLLM 的 6-bit e2m3 KV cache（较 fp8 减少约 25% 字节）、承载这些补丁的 vLLM 镜像，以及一个可从 YAML 配置启动服务、运行基准测试并生成文档的 CLI。支持平台为 Jetson AGX Thor、Jetson Orin 与 DGX Spark，需要 Docker 与 NVIDIA Container Toolkit 及 uv；服务 API 默认无鉴权，需自行控制暴露面。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按平台定制的解码注意力内核（tcgen05/mma.sync）
-- 6-bit e2m3 KV cache，同等显存容纳更多 token
-- 补丁版 vLLM Docker 镜像与统一 CLI（serve/bench/verify/calibrate/plot）
-- 模型即 YAML 配置文件，基准可复现并输出原始 JSON
+- 按芯片平台分别编写的 decode-attention 内核（Thor tcgen05 / Orin mma.sync）
+- 6-bit e2m3 KV cache 集成进 vLLM，同显存容纳更多 token
+- CLI 覆盖 serve/bench/verify/calibrate/plot，输出可复现的 JSON 基准数据
+- 模型即 YAML 配置文件，支持配置目录扩展与 A/B 基准对比
 
 ## 适用场景
 
-- 在 Jetson 或 DGX Spark 上部署本地 LLM 服务
-- 对同一模型的不同内核/量化配置做 A/B 基准对比
-- 边缘设备上以更少显存运行更长上下文
+- 在 Jetson 或 DGX Spark 上以自托管 vLLM 服务运行 Qwen 系列模型
+- 对同一模型的多种量化/内核配置做可复现的吞吐与延迟基准对比
+- 在边缘设备有限的显存内承载更长上下文的推理服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L13:  Mjölnir — faster, bigger-context LLM serving on edge GPUs : a dedicated decode kernel per platform, a tuned vLLM i
 > L27: **Mjolnir makes LLM serving on edge GPUs faster and roomier.** It is four things:
-> L82: > Requirements: a supported board — Jetson AGX Thor (JetPack 7.x), Jetson Orin (JetPack 7.2.1+) or DGX Spark (DGX O
+> L32: - a **CLI** that serves models from YAML configs and benchmarks every claim.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6f8453d87a1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3d45f5ef9db9` · [字段定义](../../DATASET.md)*

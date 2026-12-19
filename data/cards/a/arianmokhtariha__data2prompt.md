@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/arianmokhtariha/data2prompt) · 个人维护
 
-**把数据类项目编译为单个适配 LLM 上下文文件的 CLI 工具**
+**给数据科学项目把 CSV/Excel/数据库打包成适配 LLM 上下文的 CLI 工具**
 
-面向数据科学工作流 Context Engineering 阶段的 Python CLI：将含 CSV、Excel、SQLite、Parquet、Jupyter notebook 等文件的项目打包为一个 PROMPT.md（或 XML）文件，供 ChatGPT、Claude、Gemini 等模型读取。机制包括：对每张表计算列类型、缺失值与统计量并附抽样行，而非逐行粘贴；--budget 按 token 预算裁剪输出；.env 值不进入输出；同项目输出可复现。限制：Parquet/Feather/Arrow 需可选 pyarrow 依赖。通过 uv/pipx/pip 安装。
+Python 编写的命令行工具，将整个数据密集型项目编译为单个面向 AI 的文件：对 CSV、Excel、SQLite、Parquet、Jupyter notebook 等格式逐表计算列统计与示例行摘要，而非逐行粘贴原始文本；支持 --budget 按 token 预算裁剪输出、XML/Markdown 两种输出格式、.env 值隐藏与 .gitignore 排除，token 计数在本地完成。定位为数据科学生命周期中 Context Engineering 阶段的工具，面向需要把数据项目喂给聊天模型或 API 的数据科学从业者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对 CSV/Excel/SQLite 等按列统计加抽样行摘要，替代逐行粘贴
-- --budget 按 token 预算裁剪输出并列出被裁内容
-- notebook 清洗与执行顺序检查（乱序/未运行/中断告警）
-- .env 值隐藏、数据库只读打开、本地 token 计数不上传
+- 逐表列统计（缺失数、min/max/均值/中位数/众数）+ 随机示例行的摘要方式
+- --budget 按 token 预算自动裁剪，优先保留列统计
+- notebook 清洗：保留代码/输出/报错，检测乱序运行并警告
+- .env 值隐藏、只读打开数据库、本地 token 计数不上传
 
 ## 适用场景
 
-- 把数据项目打包后粘贴到 ChatGPT/Claude/Gemini 对话中分析
-- 控制提示文件大小以匹配模型上下文窗口并稳定 API 成本
-- 仅共享数据结构（--schema-only）而不含任何行数据
+- 把数据分析项目打包后粘贴到上下文受限的聊天应用
+- 为不同模型上下文窗口生成对应大小的项目摘要
+- 在保留数据结构的同时避免秘密值外泄
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L12:  Turn data-heavy projects into LLM context that actually fits.
-> L14:  single file that ChatGPT, Claude or Gemini can read: summarized, cleaned,
+> L13:  One command packs your CSVs, spreadsheets, notebooks and databases into a
+> L130: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ddbca98bca1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `43f8aa7450e7` · [字段定义](../../DATASET.md)*

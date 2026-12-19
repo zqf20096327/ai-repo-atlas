@@ -2,15 +2,15 @@
 
 ⭐ 29 · Shell · 推送 2026-12-11 · [GitHub](https://github.com/k8adev/aiwkf) · 个人维护
 
-**个人维护的 Claude Code 代理/技能/插件集合，兼容 Codex**
+**作者日常 AI 编程使用的 agents/skills/插件合集仓库**
 
-作者 Keit（18 年程序员）日常工作所用 AI 编码资产的活仓库：收录五个按判断力需求（而非职位）组织的小型代理团队、编排技能及各类插件与技能，主要为 Claude Code 构建，同时兼容 Codex。仓库随作者工作方式持续演化，使用者可随之跟进自己的 AI 日常流程。README 提供插件（agents 等）章节说明，属于个人技能/资产策展而非框架或产品。
+一位有 18 年经验的程序员维护的个人仓库，收录其日常与 AI 结对编程时使用的 agents、skills 与插件。主要面向 Claude Code 构建，同时兼容 Codex。仓库以持续演进的方式随作者工作方式更新；plugins 部分包括按判断程度组织的五个 agents 与一个 orchestrate 调度 skill，以及面向 Linear 工单生命周期的通用 skills。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 五个按判断力需求组织的代理及 orchestrate 编排技能
-- 主要为 Claude Code 构建，同时兼容 Codex
-- 活仓库，随作者工作方式持续更新
+- 五个 agents 按工作判断程度组织，附 orchestrate 调度 skill
+- 面向 Linear 工单生命周期（创建/更新/关闭/Project 更新）的通用 skills
+- 主要适配 Claude Code，同时兼容 Codex
+- 随作者工作方式持续更新的活跃仓库
 
 ## 适用场景
 
-- 为 Claude Code 补充现成的代理与技能资产
-- 在 Codex 中复用同一套代理/技能
-- 参考他人 AI 配对编程的工作流组织方式
+- 为 Claude Code 或 Codex 添加现成的 agents 与 skills
+- 参考他人 AI 编程工作流并移植到自己的日常开发
+- 在 Linear 流程中以组织规则优先的方式自动化工单操作
 
 ## 场景标签
 
-`编码 Agent` `精选清单` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: This is where I keep the agents, skills and everything I use to speed up, with AI, the work I already do. It's built
-> L15: **agents** is a small team of five agents, organized by how much judgment the work needs, not by job titles like a 
+> L11: This is where I keep the agents, skills and everything I use to speed up, with AI, the work I already do. It's buil
+> L17: **agents** is a small team of five agents, organized by how much judgment the work needs, not by job titles like a 
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `d52d02208f88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `32617e3e406e` · [字段定义](../../DATASET.md)*

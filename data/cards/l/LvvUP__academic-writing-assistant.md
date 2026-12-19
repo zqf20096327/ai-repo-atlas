@@ -1,10 +1,10 @@
 # LvvUP/academic-writing-assistant
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/LvvUP/academic-writing-assistant) · 组织维护 · 中文 README
+⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/LvvUP/academic-writing-assistant) · 个人维护 · 中文 README
 
-**面向中文科研作者的通用学术写作 Agent Skill，保真润色不改数据**
+**给科研作者的学术写作 Skill：润色翻译但不改数据结论**
 
-以提示词包（SKILL）形式分发的学术写作技能，安装到 Claude Code、Codex、Cursor、Grok Build、OpenCode 五种 Agent 后使用，覆盖论文润色、中英互译、章节起草、学位论文与基金申请、审稿回复与投稿材料。核心机制是保真契约：数值/引用/公式列为锁定区原样保留，主张强度修改须单独列入台账，缺失信息用占位标记而非编造。内置 12 个学科大类提示与仅用标准库的本地核查脚本；安装通过仓库自带 Python 脚本（需 Git 与 Python 3.9+）完成，不提供降低 AI 检测率服务。
+一份遵循 Agent Skills 规范的学术写作技能包，复制提示词或运行脚本即可安装到六个 AI Agent 平台。内置 12 个学科大类、8 种研究类型的写作提示与 67 组术语对照，覆盖论文润色、中英互译、章节起草、学位论文、基金申请、审稿回复与参考文献格式整理。核心机制是保真契约：数值、引用等归入锁定区原样保留，主张强度的改动按 L1/L2/L3 分级单独列出；另附 4 个仅用 Python 标准库的本地核查脚本，可选使用。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 保真契约：锁定区原样保留、承重语言修改须列台账（L1/L2/L3 分级）
-- 支持 5 种 Agent 宿主（Claude Code、Codex、Cursor、Grok Build、OpenCode）
-- 覆盖润色/互译/起草/学位论文与基金申请/审稿回复/投稿材料等任务
-- 4 个本地 Python 核查脚本（数值引用比对、缩写与术语一致性等），仅标准库、不联网
+- 保真契约：数值、引用、公式锁定，主张改动逐项列出由作者决定
+- 支持 Claude Code、Codex、Cursor、Grok Build、OpenCode、WorkBuddy 六个平台
+- 复制一段提示词即可安装，含 verify 校验与 update/uninstall 流程
+- 4 个本地核查脚本（数值/引用比对、术语一致性、章节结构），仅用标准库、不联网
 
 ## 适用场景
 
-- 润色论文时确保数值、引用与结论范围不被 AI 悄悄改动
-- 撰写中译英摘要、审稿回复信与投稿 Cover letter 等材料
-- 按学科惯例起草学位论文章节或基金申请书
+- 投稿前润色论文并核对限定词、数值和引用是否被改动
+- 中译英时保持主张强度（lower risk 不写成 reduced risk）
+- 起草基金申请书、开题报告与审稿回复信
+- 按 GB/T 7714、APA 等格式整理参考文献
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`科研工具` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: 面向中文科研作者的**通用学术写作 Skill**：论文润色 · 中英互译 · 章节起草 · 学位论文与基金申请 · 审稿回复 · 投稿材料
-> L8: 适用于理工、医学、经管、社科、人文、法学等各学科，一份 Skill 可在 Claude Code、Codex、Cursor、Grok Build、OpenCode 中使用。
+> L7: 适用于各学科的**学术写作 Skill**：论文润色 · 中英互译 · 章节起草 · 学位论文与基金申请 · 审稿回复 · 投稿材料
+> L28: Academic Writing Assistant 给 AI 一份**保真契约**：语言可以大胆改，事实与证据边界不能动；涉及主张强度的修改必须单独列出，由你决定是否采用。你拿到的是一段改好的正文，外加一份说明“改了什么、为什么
+> L314: 六个平台使用同一份遵循 Agent Skills 规范 的 Skill。各平台的目录、依据的官方文档和同时使用多个 Agent 时的建议见 兼容说明。
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `fa51407f91cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `316d1c6082a5` · [字段定义](../../DATASET.md)*

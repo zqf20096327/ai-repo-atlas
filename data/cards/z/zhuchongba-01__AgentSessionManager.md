@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuchongba-01/AgentSessionManager) · [官网](https://www.wallpaper26.top/) · 个人维护 · 中文 README
 
-**七种本地编码 Agent 的会话管理桌面工具：浏览/清理历史会话**
+**为本地编码 Agent 用户提供会话浏览、检索与安全清理的桌面工具**
 
-基于 Tauri + Rust 的 Windows/Linux 桌面应用，读取 Codex、Claude Code、DeepSeek Harness、OpenCode、ZCode、Pi、Grok Build 七种本地编码 Agent 的会话数据文件，提供按 Agent 与项目分组的浏览、搜索、完整对话时间线查看、残留识别、批量删除与失败续清。只读取不改写各 Agent 内部格式，不启动 Agent、不恢复会话；删除为永久操作不进回收站。会话内容不上传，启动时仅访问 GitHub API 检查更新。Releases 提供安装包，无需预装运行时。
+基于 Tauri 的桌面应用，解析 14 种本地编码 Agent（Codex、Claude Code、Gemini CLI 等）的会话存储文件，提供按 Agent/项目/时间分组的会话列表、两段式思维链结构化阅读、基于 SQLite FTS5 的跨会话全文检索、Markdown 导出，以及带路径边界校验的永久清理功能。全部处理在本机离线完成，不修改各 Agent 原始存储格式；通过 Releases 安装包分发，支持 Windows 与 Linux。删除操作不可恢复，建议先导出备份。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一站式管理七种本地编码 Agent 的会话，遵循各 Agent 项目绑定
-- 批量删除含逐条核对确认与子会话整链清理（子先于父）
-- 只读取会话文件、不改写 Agent 内部格式，符号链接只删链接本身
-- 扫描、展示与摘要全部本地完成，不上传会话内容
+- 原生解析 14 种本地编码 Agent 的会话记录、父子代理谱系与项目目录绑定
+- SQLite FTS5 跨会话正文检索，关闭开关即删除索引文件
+- 清理流程含 NTFS 重解析点/符号链接防越界校验，声明不触碰项目工作目录
+- 支持导出 .md 与路径胶囊定位
 
 ## 适用场景
 
-- 查看和搜索我分散在各编码 Agent 里的历史会话
-- 批量清理占空间的残留会话与子 Agent 会话
-- 删除前核对每条会话，避免误删重要记录
+- 集中浏览和检索多个本地编码 Agent 的历史会话
+- 清理磁盘上的旧会话记录并保留项目目录安全
+- 导出重要 Agent 对话为 Markdown 备份
 
 ## 场景标签
 
- · 领域:开发者工具/桌面应用
+ · 领域:开发者工具/Agent 会话管理
 
 ## 证据(README 行号)
 
-> L5: **Codex、Claude Code、DeepSeek Harness、OpenCode、ZCode、Pi 与 Grok Build 七种本地编码 Agent 的会话管理工具**
-> L19: 面向本地编码 Agent 的独立会话管理工具：浏览、搜索、分类与安全清理历史会话。当前版本不负责启动 Agent 或恢复会话，需要恢复会话请在原 Agent 中操作。
-> L35: Windows 下 `~` 即 `%USERPROFILE%`。本管理器只读取上述文件，不改写各 Agent 的内部格式。
+> L5: **面向 14 种本地编码 Agent 的一站式桌面会话浏览、结构化阅读、全文检索与安全清理工具**
+> L27: - 🔍 **十四种编码 Agent，一站式纳管**：原生解析 **Codex、Claude Code、Gemini CLI、GitHub Copilot、DeepSeek Harness、WorkBuddy、CodeBuddy、K
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `dfed1771f456` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `461bdb1f2b46` · [字段定义](../../DATASET.md)*

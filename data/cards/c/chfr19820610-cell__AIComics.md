@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/chfr19820610-cell/AIComics) · [官网](https://chfr1982.gumroad.com) · 个人维护 · 中文 README
 
-**全本地运行的 AI 漫剧自动生成系统：故事到成片发布一站式**
+**本地运行的 AI 漫剧生成流水线：故事到成片发布**
 
-面向一人创作者的 AI 漫剧（donghua）生产系统，覆盖写剧本、小说导入、ComfyUI+SDXL 生成关键帧与角色四视图、多语言 TTS 配音与字幕、多模型视频路由（Kling/Seedance/Wan）、2D/2.5D/3D 三线渲染、质量门（Drift Gate、伪影检测、沉默失败检测、成本预算门禁）与多平台发布（国内三平台+YouTube/TikTok/Instagram）。提供 CLI、FastAPI Web API（17 端点）、Electron 桌面端与 Docker 部署。运行依赖 Python 3.12+、ComfyUI、Piper TTS、FFmpeg、Node.js 20+。README 同页推广 Gumroad 付费产品（成片/工具包/手册）。
+以 Python 包（aicomic CLI）为核心的漫剧生产系统：写剧本/导入小说→拆分镜→ComfyUI+SDXL 生成关键帧→角色四视图与 Triple-Lock 一致性约束→Piper TTS 配音与字幕翻译→FFmpeg/Blender 渲染合成→多平台发布。附质量门禁（17 项检查）、Drift Gate 防偏移、伪影检测、成本仪表盘等控制模块，并有 FastAPI Web API 与 Electron 桌面端。生成依赖 ComfyUI 及视频模型 provider（Kling/Seedance/Wan，云端轻量模式全走 API）。商业化在 Gumroad 销售成片与手册，仓库本身免费。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 故事/小说→分镜→生图→配音→视频→发布的完整管线，v5.2 共 1357 测试通过
-- Drift Gate 画面防偏移 + 跨集角色一致性检查（Triple-Lock）
-- 多模型视频路由（动作→Kling/对话→Seedance/远景→Wan）与 2D/2.5D/3D 三线渲染
-- 7-agent Director 编排管线 + 成本仪表盘与预算门禁，支持 Docker 一键部署
+- 故事→分镜→生成→配音→发布的完整流水线，全本地运行
+- 质量门禁 17 项检查（参数/运动/客观/目检）与 Drift Gate 防偏移
+- 2D/2.5D/3D 三线渲染（ffmpeg/Blender/Tripo+Mixamo）
+- Docker 部署含 7 个 compose 文件与云端轻量模式
 
 ## 适用场景
 
-- 独立创作者从故事文本批量产出带配音字幕的漫剧视频
-- 将小说拆分为整季分镜并自动生成成片
-- 把成品一键发布到抖音/小红书/B站及 YouTube 等平台
+- 一人批量产出动漫风格短剧并发布到多平台
+- 将小说文本批量转为分镜计划与成片
+- 对 AI 生成的视频做连续性与伪影质检
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L80: AIComics 是一个**全本地运行**的 AI 漫剧创作系统。v5.1 已支持从故事到发布的完整管线 + MLLM 智能层 + 质量控制闭环 + Agent 架构：
-> L84: |📝 **写剧本**|设定世界观、角色、剧情，自动生成分镜脚本|大语言模型|
-> L90: |🎬 **做视频**|多模型路由（动作→Kling/对话→Seedance/远景→Wan）+ FLF插值|`VideoRouter` + FFmpeg|
-> L91: |📡 **发平台**|YouTube/TikTok/Instagram + 小红书/B站/抖音|`international.py` + social-auto-upload|
+> L138: AIComics 是一个**全本地运行**的 AI 漫剧创作系统。v5.1 已支持从故事到发布的完整管线 + MLLM 智能层 + 质量控制闭环 + Agent 架构：
+> L144: |🎨 **出画面**|每个分镜生成动漫风格的关键帧图片 + 角色四视图|ComfyUI + SDXL|
+> L3: > **写故事 → 拆镜头 → AI 生成 → 配音 → 发布，全自动一人公司视频工厂**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8644be3d6a95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `90266ef7af87` · [字段定义](../../DATASET.md)*

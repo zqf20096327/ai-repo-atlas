@@ -2,15 +2,15 @@
 
 ⭐ 31 · Python · 推送 2026-12-08 · [GitHub](https://github.com/chenxingqiang/alphafold-notebooks) · 个人维护 · 中文 README
 
-**AlphaFold/Boltz 蛋白质模型微调框架与算法笔记本合集**
+**面向蛋白质下游任务微调 AlphaFold/Boltz 的框架与算法笔记本集**
 
-围绕共享 finetuning/ 框架构建的仓库：加载 AlphaFold 3 v3.0.4 公开权重（校验 405 个张量），以 LoRA/Adapter/Head-only/Full 四种策略在冻结合骨干上微调，导出 adapter-only 文件避免再分发基础权重；同时支持 AlphaFold 2、Boltz-1、Boltz-2（PyTorch 路径带 TaskRegistry 与亲和力头），覆盖 50+ 下游任务（结合亲和力、稳定性、ADMET、抗体设计等）。另含 85 个覆盖四个模型算法的 Jupyter 笔记本、论文列表与 PPT。AF3 权重条款为非商业、禁止再分发。
+围绕共享的 finetuning/ 框架构建：加载官方 AlphaFold 3 公开权重（405 个张量校验），冻结主干后通过 LoRA/Adapter/Head-only/Full 四种策略训练任务头，仅导出 adapter 文件以避免再分发基础权重；支持 AF2/AF3（JAX/Haiku）与 Boltz-1/2（PyTorch）四类主干，覆盖结合亲和力、虚拟筛选、稳定性、抗体设计等 50+ 下游任务。另附 85 个覆盖各模型算法细节的 Jupyter 笔记本与论文索引。结构训练部分为设计契约，不含多卡训练实现。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 加载并校验 AF3 官方 v3.0.4 公开权重（405 张量/3.68 亿参数），支持 LoRA 微调与 adapter-only 导出
-- 四种微调策略（LoRA/Adapter/Head-only/Full）覆盖 AF2/AF3/Boltz-1/Boltz-2 四个骨干
-- TaskRegistry 任务注册表覆盖 50+ 下游任务（亲和力、稳定性、ADMET、抗体设计、酶/PPI/免疫）
-- 32 个 AF2 算法笔记本覆盖补充材料全部算法，另含 AF3/Boltz 笔记本与论文列表
+- AF3 权重加载/校验/下载 CLI 与 LoRA 微调，仅导出 adapter-only 文件
+- 四种微调策略（LoRA/Adapter/Head-only/Full）与 50+ 下游任务注册表
+- AF2 32 个、AF3 23 个、Boltz 30 个算法笔记本，含 NumPy 实现与测试
+- 结构训练遵循 Protenix 契约，限定公开初始化权重
 
 ## 适用场景
 
-- 在自有序列/亲和力数据上对 AlphaFold 3 做 LoRA 微调而不触碰基础权重分发
-- 为药物筛选、蛋白质工程等任务训练专用预测头
-- 通过算法笔记本逐个学习 AF2/AF3/Boltz 的实现细节
+- 在自有蛋白质数据上为药物发现任务训练结合亲和力/ADMET 预测头
+- 通过算法笔记本逐步学习 AlphaFold2/3 与 Boltz 的内部机制
+- 小数据场景下用 LoRA 适配 AF3 做突变效应或稳定性预测
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Fine-tune **AlphaFold 3**, **AlphaFold 2**, **Boltz-1**, and **Boltz-2** on downstream protein tasks. Algorithm note
 > L19: This repo is built around a shared `finetuning/` framework. Official AlphaFold 3 **v3.0.4** weights are now a publi
-> L37: 2. Load + validate official weights (`python -m finetuning.af3.weights`).
+> L40: 3. Freeze the backbone, train LoRA + a task head (`AlphaFold3FineTuner`).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9a0b3fd6106c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9c8b14bcb72f` · [字段定义](../../DATASET.md)*

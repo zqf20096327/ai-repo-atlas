@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · 推送 2026-11-27 · [GitHub](https://github.com/meshackbahati/plagiarism-detection) · [官网](https://cheataidetector.vercel.app) · 个人维护
 
-**本地部署的文档查重与 AI 生成内容检测工具**
+**本地部署的抄袭与 AI 生成内容检测工具**
 
-面向需要自有基础设施运行检测流程的用户，提供语义查重（Sentence-BERT 嵌入 + pgvector 跨批次余弦相似度检索）与 AI 内容检测（本地 HuggingFace 分类器 + burstiness 等统计启发式，可选接 OpenAI/Together 外部 API）。支持 PDF/Word/图片（Tesseract OCR）/压缩包批量异步处理（Celery），导出 CSV/PDF 报告。以 Docker Compose 一键部署（FastAPI + React + PostgreSQL/pgvector + Redis + MinIO）；轻量模式可跳过本地模型，最低 1GB 内存，但本地模型基于 GPT-2 输出训练，对现代 LLM 检测精度有限（README 建议改用外部 provider）。
+可本地部署的文档检测系统：抄袭检测提供词级指纹比对（无 ML 也能运行，标出具体抄写段落）与 Sentence-BERT 语义改写检测，跨批次用 pgvector 最近邻比较；AI 内容检测采用本地 HuggingFace 分类器加统计启发式（burstiness、词汇多样性、句子均匀度）混合判定。支持 PDF/DOCX/TXT/图片/压缩包上传，OCR 走 Tesseract，批量处理由 Celery 异步执行，输出 CSV/PDF 报告。Docker Compose 一键启动，提供 1GB 内存的轻量模式，数据不离开自建服务器。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- Sentence-BERT 嵌入 + pgvector 实现跨批次语义查重
-- AI 检测混合方案：本地分类器 + 统计启发式，可选外部 API
-- Tesseract OCR 支持扫描 PDF 与图片，压缩包批量处理带路径遍历防护
-- 轻量模式跳过本地模型，最低 1GB RAM 可运行
+- 双信号抄袭检测：词级指纹 + Sentence-BERT 语义改写
+- AI 检测混合本地分类器与统计启发式，可选外部 API
+- 轻量模式在约 1GB 内存机器上运行（跳过约 580MB 本地模型）
+- Tesseract OCR 处理扫描 PDF 与图片，ZIP/TAR 归档批量上传
 
 ## 适用场景
 
-- 在学校或企业内部对提交文档做查重与 AI 代写检测，数据不出本地
-- 批量上传课程作业/稿件，生成 CSV/PDF 检测报告
-- 低配服务器上用统计启发式做轻量 AI 内容筛查
+- 检查提交文档中的逐字抄袭与改写抄袭
+- 判断文本是否为 AI 生成并获取评分报告
+- 在无法使用外部服务的环境中离线检测文档
 
 ## 场景标签
 
- · 领域:文本检测/教育工具
+ · 领域:文本分析/内容检测
 
 ## 证据(README 行号)
 
-> L7: - **Plagiarism Detection**: Semantic similarity analysis using Sentence-BERT embeddings. Compares documents within a
+> L3: A locally deployable tool for detecting plagiarism and AI-generated content in documents and text. Designed to run o
+> L7: - **Plagiarism Detection**: Two signals. Word-for-word fingerprinting finds copy-paste and shows the exact copied pa
 > L8: - **AI Content Detection**: Hybrid approach combining a local HuggingFace classifier with statistical heuristics (bu
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `918e50112677` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2bd519828712` · [字段定义](../../DATASET.md)*

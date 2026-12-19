@@ -2,9 +2,9 @@
 
 ⭐ 33 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/aerial-sample-apps) · 组织维护
 
-**NVIDIA AI Aerial 平台的示例应用与参考实现集合**
+**NVIDIA AI Aerial 平台的 6G/RAN 示例应用集**
 
-NVIDIA 维护的开源仓库，收录基于 AI Aerial 平台的示例应用与参考实现，包括使用 E3 接口的分布式应用（dApps）、实用工具，以及构建 AI 驱动 RAN（无线接入网）的参考实现。它是 AI Aerial 开源软件组合的一部分，该组合还包括 CUDA-Accelerated RAN、Omniverse Digital Twin 客户端与 Aerial Framework。各子目录为独立项目，各有自己的许可。README 未给出统一的安装命令，需进入各子项目查看。
+NVIDIA AI Aerial 平台的示例应用与参考实现集合，包含基于 E3 接口的 dApps（分布式应用）、实用工具及用于构建 AI 原生无线网络（AI-powered RAN）的参考实现。仓库隶属 NVIDIA AI Aerial 产品组合，该组合提供构建、训练、仿真和部署 AI 原生无线网络的加速计算平台、软件和工具。各子目录为独立项目，各自持有许可证；仓库还提供贡献指南与安全漏洞上报渠道（通过 SECURITY.md 中的联系方式，不经 GitHub 报告）。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ NVIDIA 维护的开源仓库，收录基于 AI Aerial 平台的示例应用与�
 
 ## 能力要点
 
-- 包含使用 E3 接口的分布式应用（dApps）与工具
-- 提供建设 AI 驱动 RAN 的参考实现
-- 属于 NVIDIA AI Aerial 开源软件组合的一部分
+- 提供基于 E3 接口的 dApps 示例
+- 包含构建 AI-powered RAN 的参考实现
+- 各子目录为独立项目且各有许可证
 
 ## 适用场景
 
-- 参考示例学习 AI Aerial 平台上的应用开发
-- 获取构建 AI 驱动无线网络的参考实现
-- 了解 AI Aerial 开源软件组合的组成
+- 参考 NVIDIA AI Aerial 平台构建 AI 原生无线网络应用
+- 学习 dApps（E3 接口）的实现方式
+- 获取 6G/RAN 相关的示例工具
 
 ## 场景标签
 
- · 领域:电信/AI-RAN 无线网络
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A collection of example applications and reference implementations for the NVIDIA AI Aerial platform.
 > L9: NVIDIA AI Aerial™ Sample Applications are part of NVIDIA AI Aerial™, a portfolio of accelerated computing platforms,
-> L14: - NVIDIA Aerial™ CUDA-Accelerated RAN
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e807003db14a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `58842e759152` · [字段定义](../../DATASET.md)*

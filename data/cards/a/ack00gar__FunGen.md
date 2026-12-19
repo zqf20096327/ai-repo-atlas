@@ -2,9 +2,9 @@
 
 ⭐ 30 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/ack00gar/FunGen) · [官网](https://fungen.app) · 个人维护
 
-**本地运行的 funscript 编辑器与 AI 生成器，支持设备直连播放**
+**本地运行的 funscript 编辑器与 AI 生成/播放工具**
 
-面向 funscript 制作用户的跨平台桌面应用：单文件原生二进制，含逐帧时间线编辑器、多轴脚本（stroke/surge/sway 等）、脚本质量检查（Funscript Doctor）、章节/书签/热力图与内置播放器。AI 生成提供四种途径（playhead 续写、全自动跟踪管线、实时录制、快速生成），免费档含算法生成与限时 AI 生成，Pro Pass 付费解锁高质量 2D/VR 模型。设备输出支持 The Handy、OSR2/SR6 等多种硬件及 Buttplug.io/Intiface 扩展。许可为个人非商业使用免费。
+跨平台的 funscript 编辑器与 AI 生成器，面向制作与播放 funscript 的个人用户。功能覆盖逐帧时间轴编辑、多轴脚本（stroke/surge/sway 等）、脚本质量评分与自动修复、章节与热力图，以及 AI 生成（从播放头向后 20 秒建议、全片自动跟踪、实时录制、快速生成）。内置播放器通过 Buttplug.io/Intiface 输出到多种设备。每平台一个原生二进制，无需 Python 运行时。免费层含基础算法与每日少量 AI 预览；全长度 AI 生成为付费 Pro Pass。仅限个人非商业用途。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单文件原生二进制，Windows/macOS/Linux 三平台，无需 Python 运行时
-- AI 全自动跟踪管线与 20 秒 ghost 预览续写（可先试用后付费）
-- 多轴脚本编辑、脚本质量评分与一键修复
-- 支持 The Handy、OSR2/SR6 等多种设备及 Buttplug.io/Intiface 接入
+- 帧级精度时间轴与多轴脚本编辑，带插件/宏系统
+- AI 生成提供三种方式：播放头续写、全片自动、实时录制
+- 支持 Handy、Keon、Lovense、OSR2/SR6 等设备及 Buttplug.io 通用接入
+- Windows/macOS/Linux 单二进制，无需 Python 运行时
 
 ## 适用场景
 
-- 把 2D 或 VR 视频一键转为 funscript 草稿再手工精修
-- 在多轴时间线上逐帧编辑与对比脚本
-- 将脚本直接播放输出到 The Handy 等设备
+- 把 2D 或 VR 视频自动转成 funscript 草稿再手动微调
+- 逐帧编辑多轴 funscript 并预览对比
+- 将脚本直接播放到支持的设备上
 
 ## 场景标签
 
- · 领域:成人内容工具/视频动作生成
+ · 领域:桌面工具/内容创作
 
 ## 证据(README 行号)
 
 > L3: **Funscript editor and AI generator, running on your own machine.** Turn any 2D or VR video into a funscript, refine
-> L26: - **Full auto-generation.** Run the AI tracking pipeline over the whole video.
+> L23: Try it free, never forced to buy. Turn raw video into a draftable funscript in one pass, then refine by hand. Sever
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `50f4ab7a241e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `231893e7a4a4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/huanyingtianhe/agents-chat) · [官网](https://wljytt.japaneast.cloudapp.azure.com/) · 个人维护
 
-**多 AI agent 聊天与编排界面，直连 ACP 协议 CLI agent**
+**多 agent 聊天 UI：编排调度多个 ACP 兼容编码 agent**
 
-基于 Next.js/React/SQLite 的独立 Web 聊天 UI，通过 Agent Client Protocol 直接连通 GitHub Copilot CLI、Claude Code 及任意 ACP 兼容 agent。功能含 @mention 路由、自动调度/讨论/流水线三种编排、文件附件、Files 文件浏览编辑、按 agent 选择模型、斜杠命令、应用内 ACP 登录、cron 定时任务、Azure Relay 远程 agent 与节点注册表，聊天历史存 SQLite。需 Node.js>=20 与至少一个 ACP 兼容 agent，提供 npm 运行与 Windows/Linux 预构建包及 systemd/计划任务部署脚本。
+基于 Next.js/React/SQLite 的独立多 agent 聊天界面，通过 ACP（Agent Client Protocol）直连 GitHub Copilot CLI、Claude Code 等 ACP 兼容 CLI 工具。提供 @mention 路由、Auto/Discussion/Pipeline 三种编排模式、cron 定时调度、文件附件与工作目录浏览、Azure Relay 远程 relay agent、SQLite 会话持久化与共享链接，认证支持 Azure AD SSO、GitHub OAuth 或本地账号。前置要求 Node.js >= 20 与至少一个已安装的 ACP 兼容 agent。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 直连 ACP 兼容 CLI agent（Copilot CLI、Claude Code 等）
-- 调度/讨论/流水线三种多 agent 编排模式
-- 应用内 ACP 登录、per-agent 模型选择与 cron 定时任务
-- 经 Azure Relay 连接远程 agent 并提供节点注册表
+- 通过 ACP 协议直连 GitHub Copilot CLI、Claude Code 等兼容 agent
+- Auto（调度器决策）、Discussion（并行多轮）、Pipeline（顺序传递）三种编排模式
+- cron 表达式定时运行任意 agent，支持超时与本地时区展示
+- Azure AD SSO / GitHub OAuth / 本地账号三种认证与 admin/user 角色
 
 ## 适用场景
 
-- 在同一界面里与多个 CLI 编码 agent 对话并 @mention 分派
-- 把多个 agent 按流水线或并行讨论编排执行任务
-- 定时调度某个 agent 按 cron 表达式运行
-- 连接并管理远程机器上的 agent 节点
+- 在一个界面里同时使用多个编码 agent 并切换或并行对话
+- 让多个 agent 按流水线或讨论模式协作完成任务并汇总结果
+- 通过 cron 定时让 agent 周期性执行任务
+- 通过 Azure Relay 连接远程机器上的 agent 并浏览其工作目录文件
 
 ## 场景标签
 
-`多智能体` `聊天机器人` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A standalone multi-agent chat UI for **ACP (Agent Client Protocol)** agents. Direct communication with ACP-compatibl
-> L212: - **Auto agent orchestration** — A scheduler agent decides which agent should act next, evaluates results, and pro
-> L229: - **Relay agents** — Connect to remote agents on other machines via Azure Relay.
+> L171: - **Multi-agent chat** — Talk to one ACP agent or mention multiple agents in one message.
+> L173: - **Auto agent orchestration** — A scheduler agent decides which agent should act next, evaluates results, and pro
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d92120dac276` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fea0946ea28b` · [字段定义](../../DATASET.md)*

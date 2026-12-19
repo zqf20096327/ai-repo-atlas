@@ -2,15 +2,15 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-trader-for-mt4) · 个人维护 · 中文 README
 
-**将 LLM 接入 MetaTrader 4 的 AI 交易研究与执行框架**
+**面向 MT4 交易者的 AI 分析与受控执行研究原型**
 
-Python 桌面应用（PyQt5 GUI），通过 MQL4/Files 目录的 .txt 文件桥接与 MT4 EA 异步通信，让大模型按 Prepare-Scan-Act-Conclude 的 ReAct 式流程调用 30 余个结构化交易工具（扫描、止损计算、开平仓等），并以确定性规则校验仓位、止损与重复操作。支持 OpenAI / DeepSeek / Moonshot 模型切换，SQLite 记录订单与决策日志。提供 Releases 免安装包与源码运行两种方式，需 Windows + MT4 终端 + LLM API Key；文件桥接存在轮询延迟，明确声明仅供研究、建议仅用模拟账户。
+Python 编写的 MetaTrader 4 交易研究原型，把行情读取、LLM 分析、风险校验和订单执行串成一条流程。AI 按 ReAct 模式循环执行 Prepare-Scan-Act-Conclude 工作流，调用 30 余个原子工具与四大高级工作流；通过文件桥接 EA 与 MT4 通信，SQLite 维护订单状态，PyQt5 桌面界面展示思考日志与持仓。仅提供 Windows 运行包与源码，要求 MT4 终端与至少一个 LLM API Key，README 明确建议仅在模拟账户使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@ Python 桌面应用（PyQt5 GUI），通过 MQL4/Files 目录的 .txt 文件桥�
 
 ## 能力要点
 
-- 文件级 MT4-Python 异步桥接（生产者-消费者模式，免 DLL）
-- Prepare->Scan->Act->Conclude 流程循环与 30 余个原子工具、四大工作流工具
-- 确定性风险规则校验与 A/B/C 信号分级、分批止盈利润阶梯
-- SQLite 订单镜像与 AI 元数据继承（部分平仓后管理逻辑连续）
+- ReAct 工作流 + 确定性风险规则校验执行边界
+- 基于文件读写的 MT4–Python 异步桥接（生产者–消费者模式）
+- 30 余个原子工具与四大高级工作流封装
+- PyQt5 界面完整展示思考、工具调用与订单日志
 
 ## 适用场景
 
-- 在 MT4 上构建工具驱动、风险边界受控的 AI 交易机器人
-- 逐条复盘 AI 的思考、工具调用与观察日志做量化研究
-- 在模拟账户上验证 LLM 驱动的交易决策流程
+- 在 MT4 模拟账户上观察 AI 分析与交易执行的完整链路
+- 研究如何把大模型输出约束为可审计的交易动作
+- 复盘 AI 每一步思考、工具调用与终端反馈
 
 ## 场景标签
 
-`金融量化` `AI 助手` · 领域:对话与助手
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: 项目将市场数据工具、策略配置、风险规则、信号生命周期、MT4 通信和大模型分析整合为可追踪的桌面应用。设计重点是让模型在明确工具和风险边界内工作，而不是将交易权限无约束地交给 AI。
-> L41: - `src/bridge/`：MT4 通信与 AI 客户端边界
+> L5: 在同一界面查看 MT4 的连接、交易规则、持仓和 AI 分析日志。这套原型把行情读取、模型分析、风险校验和结果记录串在一起，适合研究 AI 怎样和现有交易终端协作。
+> L66: - AI 遵循类 ReAct（Reason + Act）模式，按 **`Prepare -> Scan -> Act -> Conclude`** 的标准流程循环，每一步都基于工具返回的结构化报告而非凭空推断。
+> L113: - 至少一个受支持的 LLM API Key（OpenAI / DeepSeek / Moonshot）；Jina API Key 可选，用于新闻检索
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `f0788d0e22b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0d82d9ca8f09` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AshayK003/hackathon-problem-statements) · 个人维护
 
-**面向黑客松与课程项目的真实问题清单（65 题，5 赛道）**
+**面向黑客松与课程项目的65个真实问题陈述策展清单**
 
-策展型问题陈述仓库：收录 65 个按 5 条赛道（Global South、US Civic Tech、India Impact、Frontier AI、Rapid Prototypes）组织的题目，每个条目标注影响数据、构建时长、标签，并链接数据集与研究论文。面向黑客松参赛者、高校学生（minor/major/capstone）、作品集构建者、组织者与 NGO，提供按学术场景选题的框架、检查清单与作品集策略表。仓库本身不含代码，接受通过模板贡献新题目。
+收录65个真实世界问题陈述，按5个赛道组织：Global South Impact（12题）、US Civic Tech（10题）、India Impact（11题）、Frontier AI Platforms（12题）、Rapid Prototypes（20题）。每个条目标注影响规模、构建时长、标签，并链接数据集与研究论文；提供按学术周期选题的框架、选题检查清单与投稿模板，面向黑客松参赛者、学生、作品集开发者及可提交问题的 NGO/政府机构。MIT 许可，开放贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 65 个问题按 5 条赛道组织，标注影响数据与构建时长
-- 每个问题链接数据集与研究论文
-- 提供按学术场景（minor/major/capstone）选题的框架与检查清单
-- 提供 _PROBLEM_TEMPLATE.md 的 15 分钟贡献路径
+- 65 个问题陈述跨 5 个赛道，附构建时长与难度标注
+- 每题链接数据集、引用论文并标注 AI/非 AI
+- 提供按学术周期（学期项目到毕业论文）的选题框架与检查清单
+- 提供 _PROBLEM_TEMPLATE.md 贡献模板
 
 ## 适用场景
 
-- 黑客松选手快速选取有数据支撑的题目
-- 高校学生按学期时长选择 minor/major/capstone 项目
-- 组织者为赛事投放结构化问题陈述
+- 黑客松组队时快速挑选有数据支撑的赛题
+- 为学期小项目或毕业论文选题找带文献引用的方向
+- 寻找有真实利益相关方的作品集项目
+- NGO 或政府机构提交一线真实问题
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: ### Real-world problems for hackathons, college projects, and developer portfolios. Ready to build. Open for contrib
 > L5: This is the largest curated collection of **real-world problem statements** (65 problems across 5 tracks) — built fo
-> L38: - ✅ **Real** — Grounded in actual data sources, government datasets, published research, and quantified stakeholder
+> L16: ## The 5 Tracks
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `9676ebf1d533` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bf0da3bff877` · [字段定义](../../DATASET.md)*

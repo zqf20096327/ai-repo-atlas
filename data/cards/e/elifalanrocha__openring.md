@@ -1,10 +1,10 @@
 # elifalanrocha/openring
 
-⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elifalanrocha/openring) · [官网](https://realvalorai.com.br/openring) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elifalanrocha/openring) · [官网](https://realvalorai.com.br/openring) · 组织维护
 
-**自托管的 Vapi 兼容语音 AI 电话代理服务器，无平台费**
+**自托管语音 AI 代理平台，兼容 Vapi API，可 100% 本地免费运行**
 
-在自有服务器上运行 AI 电话代理、语音代理与 AI 前台的开源服务器：通过 Twilio、Telnyx、Plivo、Vonage 或 SIP 中继接打电话，API 兼容 Vapi 的 JSON 格式，可用自有 provider 密钥或 100% 本地免费栈（Whisper、Ollama、Kokoro）。每次通话经 Pipecat 管道处理：语音转文本、模型应答（可调用工具）、语音合成回播，逐轮延迟与各 provider 成本记录在仪表盘中。以 npx 一条命令启动，需 Node.js 18+，也提供 Docker 与镜像部署。限制：除 Twilio 外的电话运营商尚未经真实通话验证；WhatsApp 通话为非官方方案。
+OpenRing 以 npm 包形式自托管运行 AI 电话代理与语音代理：通话经 Twilio、Telnyx、Plivo、Vonage 或 SIP 接入，内部由 Pipecat 管线将语音转文本、调用模型并回放语音，仪表盘展示逐轮延迟、转录与各提供商费用。兼容 Vapi 的 assistant JSON 与 webhook，可一键导入 Vapi 账户。无需 Docker 即可 npx 启动；免费本地栈为 Whisper（语音识别）、Ollama（本地模型）与 Kokoro（CPU 语音合成）。电话外呼功能仍处 beta，仅对着模拟 Twilio 测试过。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Vapi 兼容 API：改 base URL 即迁移，一键导入 Vapi 账户
-- 100% 本地免费栈：Whisper 转写 + Ollama 模型 + Kokoro 语音，音频不出本机
-- 支持 12+ 云模型 provider、6+ 转写 provider、9+ 语音 provider 及本地选项
-- 通话成本、延迟、逐轮记录与模型路由（最快/最便宜/可靠预设）仪表盘
+- Vapi 兼容 API：改 base URL 即可迁移，支持一键导入账户
+- 免费本地栈：Whisper + Ollama + Kokoro，音频不出本机
+- 经 Twilio、Telnyx、Plivo、Vonage 或 SIP 接打电话，含批量外呼活动
+- 模型路由预设（Fastest/Cheapest/Reliable/Custom）与备份模型故障切换
 
 ## 适用场景
 
-- 自建 AI 电话前台/客服，避免托管平台的每分钟费用
-- 从 Vapi 迁移现有助手、工具与电话号码到自有服务器
-- 用本地免费栈零成本测试语音 AI 代理
+- 替代按分钟收费的托管语音平台，自建 AI 电话客服/接待员
+- 用本地 Whisper、Ollama、Kokoro 零费用试跑语音代理
+- 把现有 Vapi 助手批量迁移到自己的服务器
+- 让 Claude Code、Cursor 等 MCP 客户端发起真实电话完成任务
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L66: Each call runs a Pipecat pipeline: the caller's speech becomes
-> L119: Every request takes `Authorization: Bearer $OPENRING_API_KEY`, and the JSON is Vapi's. The full guide is in
+> L5: **The open-source, self-hosted Vapi alternative for voice AI agents. Vapi-compatible API, no platform fee.**
+> L79: Each call runs a Pipecat pipeline: the caller's speech becomes
+> L95: |Run it on your server|✅ `npx openring`, no Docker needed (Docker works too)|❌ Their cloud|Their cloud; on-premise 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b11c526bff15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2bfa052f417f` · [字段定义](../../DATASET.md)*

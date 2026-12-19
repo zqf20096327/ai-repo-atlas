@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/anandapurva55/nyc-taxi-forecasting) · [官网](https://anandapurva55.github.io/nyc-taxi-forecasting/) · 个人维护
 
-**基于 AWS 的纽约出租车需求与车费预测端到端 MLOps 系统**
+**纽约出租车需求与车费预测的端到端 MLOps 系统**
 
-面向出租车运营方的完整 MLOps 项目：用 XGBoost/LightGBM 在 NYC TLC 2024 年 2 月约 300 万条真实行程上训练需求预测与车费预估共三个回归模型，经 Optuna 调参、MLflow 追踪、SHAP 解释；FastAPI 提供预测服务、Streamlit 提供网页端交互，打包为 Docker 部署于 ECS Fargate，基础设施由 Terraform 定义，CI/CD 走 GitHub Actions 与 CodeBuild，监控含漂移检测与实时精度核对。特色设计：模型须先跑赢朴素基线，3 小时以外的预测自动回退到上周同期规则。
+基于 2024 年 2 月 TLC 公开的 300 万条纽约出租车行程数据，为 254 个区域预测未来接单量并在行程前报价车费；使用 XGBoost 与 LightGBM 回归模型，Optuna 调参，MLflow 做实验跟踪与模型注册，SHAP 做解释。系统以 Python 编写，经 FastAPI 提供预测 API，Streamlit 提供网页界面，以 Docker 打包部署在 AWS（ECS Fargate、CloudFront、ALB），基础设施由 Terraform 定义，CI/CD 由 GitHub Actions 与 CodeBuild 承担，CloudWatch/SageMaker 做漂移与线上准确度监控。每次发布前模型须通过对比简单基线规则的质量检查，且不自动重训。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三模型体系：需求预测、行程后车费、预订时车费（SHAP 解释）
-- 漂移与实时精度监控告警（SageMaker Processing + CloudWatch + SNS）
-- 每条预测标注产生方法，模型仅在胜过基线的时段启用
-- Terraform 定义 68 个 AWS 资源，一条命令复现 13 阶段全流程
+- 三种模型（需求、行程后车费、预订时车费）均与朴素基线规则对照，未胜出时段改用规则
+- 漂移与线上准确度监控：SageMaker Processing + CloudWatch 告警经 SNS 通知
+- 交互式演示用 stlite 在浏览器内运行真实车费模型，无需后端
+- Terraform 定义 68 个 AWS 资源，Docker 镜像按 commit 标记可回滚
 
 ## 适用场景
 
-- 学习在 AWS 上搭建带监控与回滚的端到端预测服务
-- 参考分时段切换模型与启发式规则的服务策略
-- 复用 Terraform/GitHub Actions 的 MLOps 基础设施模板
+- 学习如何在 AWS 上搭建带监控与回滚的 ML 预测服务
+- 复现出租车需求预测与车费报价的完整流水线
+- 为区域级时序需求预测选择模型与基线规则组合
+- 参考带质量门禁与可追溯发布的 MLOps 工程实践
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L23: This project predicts both. For each of New York City's 254 taxi zones it forecasts how many pickups to expect in t
 > L27: The system is written in **Python**, serves predictions through a **FastAPI** API and a **Streamlit** web app, and 
+> L25: We trained **machine learning regression models** (gradient-boosted trees, **XGBoost** and **LightGBM**) on 3 milli
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `64cf2b51ea60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7c05bf3dc7c4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/chroneus/vibetrack) · 个人维护
 
-**实验跟踪工具：跨服务器与 IM 推送训练指标，兼容 TensorBoard**
+**轻量 Python 实验追踪器：跨机器/消息渠道/编码 agent 记录与查询训练**
 
-面向深度学习实验的跟踪与可视化工具：提供 TensorBoard SummaryWriter 兼容的 drop-in API 记录标量与图像，数据以 SQLite 与本地文件存储；可将结果转发到 Telegram、Slack、Jupyter、Gradio 及远程 ingest 服务器（REST API），并内置 MCP server 供 LLM agent 查询实验结果。支持分布式训练自动 rank 0 记录、CPU/GPU/内存/磁盘系统指标采集、项目级独立数据库与 Web 仪表盘。Python >=3.10 可用 MCP 依赖，Apache 2.0 许可。
+vibetrack 是一个 Python 实验追踪库，用 TensorBoard 兼容的 SummaryWriter API 记录标量、图像和视频到 SQLite 与本地媒体文件，并提供网页仪表盘浏览运行。支持把笔记本与云端运行的记录同步到共享 S3 兼容桶后合并查看，可将进度摘要推送到 Slack 或 Telegram，附带单进程基准数据（每秒标量写入量对比）。通过 CLI 的 JSON 输出和 MCP 服务器供编码 agent 发现、检查和排序运行。Apache 2.0 许可，pip 安装，MCP 模式要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- TensorBoard SummaryWriter 兼容 drop-in API
-- 结果转发到 Telegram/Slack/Jupyter/Gradio/远程服务器
-- MCP server 供 LLM agent 查询实验结果
-- 自动检测 RANK/LOCAL_RANK 的分布式训练记录
+- TensorBoard 兼容 SummaryWriter API，现有 add_scalar 调用可直接迁移
+- 本地与云端运行通过 S3 兼容桶同步合并到同一仪表盘
+- Slack/Telegram 定时推送训练摘要与媒体上传
+- MCP 服务器暴露 list_runs/compare_runs/run_overview 工具供 LLM 客户端查询
 
 ## 适用场景
 
-- 训练时把指标推送到 Telegram/Slack 远程查看
-- 从 TensorBoard 代码零成本迁移实验跟踪
-- 让 LLM agent 通过 MCP 查询实验数据
+- 在训练脚本中替换 TensorBoard 记录并在浏览器查看曲线
+- 把多台机器的实验运行合并到一个视图做对比
+- 让编码 agent 查询哪个运行达到最低损失及其配置
+- 训练过程中接收 Slack/Telegram 进度通知
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L14: - TensorBoard SummaryWriter compatible drop-in APIs.
-> L15: - Query results through the MCP server.
-> L138: ## How do I run the MCP server for an LLM agent?
+> L3: vibetrack is a lightweight Python experiment tracker. Log metrics, images, and videos with TensorBoard-compatible `S
+> L84: For an LLM client that supports the Model Context Protocol (MCP), start a standalone server on Python 3.10+.
+> L91: Connect the client to `http://127.0.0.1:6117/mcp`. Ask it “Which run reached the lowest training loss, at what step
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `3eb121c145ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `50297164dc2a` · [字段定义](../../DATASET.md)*

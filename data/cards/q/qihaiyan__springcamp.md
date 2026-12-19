@@ -2,9 +2,9 @@
 
 ⭐ 29 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qihaiyan/springcamp) · [官网](https://springcamp.cn) · 个人维护 · 中文 README
 
-**30+ 个可独立运行的 Spring Boot 实战示例集合，配中文博客讲解**
+**面向 Java 开发者的 30+ Spring Boot 可运行示例集**
 
-由个人维护的 Spring Boot 教学仓库：将 Spring AI/DeepSeek、MCP、Spring Security/OAuth2、Spring Cloud Gateway、Kafka、Redis、GraalVM Native Image 等 30 余个场景做成可 clone、可运行的最小示例工程，每个模块为独立 Spring Boot 项目而非代码片段，多数配有一篇 springcamp.cn 的中文实操文章。运行方式为 git clone 后以 Gradle 的 bootRun 按模块启动，模块细节见各模块 README。覆盖 AI 部分包括 Spring AI + DeepSeek（对话/流式/推理/函数调用）、HTMX 流式聊天界面与 MCP server 示例。
+将常见 Spring 场景整理为 30+ 个独立可运行的 Spring Boot 示例模块，每个模块配有中文博客文章（springcamp.cn）。覆盖 Spring AI（DeepSeek 对话/流式/函数调用、HTMX/TanStack 聊天界面、MCP server）、Security/OAuth2、Cloud Gateway、Kafka、Redis、GraalVM Native Image、数据访问与并发等主题。通过 git clone 后以 Gradle 按模块运行，代码采用 Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 30+ 个独立可运行的 Spring Boot 最小示例工程
-- 每模块配套 springcamp.cn 中文实操博客
-- 覆盖 Spring AI/DeepSeek、MCP、Security、Cloud、Kafka 等主题
-- Gradle bootRun 一键按模块运行
+- 30+ 个自包含、可运行的 Spring Boot 示例模块
+- Spring AI + DeepSeek 模块支持对话/流式/推理/function calling
+- 含 Spring MCP server 与两种流式 AI 聊天 UI 示例
+- 每个模块配套中文博客文章
 
 ## 适用场景
 
-- 照着可运行示例学习 Spring Boot 各特性的用法
-- 复制示例代码作为项目起步模板
-- 通过代码加博客对照理解 Spring AI/MCP 等新特性
+-  clone 后按模块运行学习 Spring AI 与 MCP 接入
+- 查阅 OAuth2、Gateway、Kafka 等场景的最小可运行配置
+- 配合博客文章理解示例代码背后的原理
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: > 30+ **self-contained, runnable Spring Boot examples**, each paired with a hands-on Chinese blog post on springcamp
 > L13: SpringCamp turns those Spring scenarios where "half a day of docs, a pile of blog posts, and you still can't do it"
+> L20: - **It's current**: tracks new Spring Boot features (HTTP Interface, RestClient, Spring AI, MCP, ...).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7bce5d26acb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1a2ccd187a45` · [字段定义](../../DATASET.md)*

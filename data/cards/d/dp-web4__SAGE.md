@@ -1,10 +1,10 @@
 # dp-web4/SAGE
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/dp-web4/SAGE) · 个人维护
+⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/dp-web4/SAGE) · 组织维护
 
-**将冻结 LLM 包裹于持久身份与治理层的认知架构研究环境**
+**持久化身份与治理环境中的持续型本地 AI 研究框架**
 
-研究型项目：在固定权重的语言模型外层构建持久身份、记忆、注意/代谢状态、工具接口与治理回路，考察智能体能否跨会话积累经验与程序，而非每次提示从零开始。公共仓库提供内核架构与研究记录，含 SNARC 显著性维度、WAKE/FOCUS/REST 等代谢模式、多路径记忆与 IRP 插件框架；活跃能力研究在私有仓库进行。README 明确区分已测量、部分实现与愿景内容，自称研究阶段而非成品，本地模型 ARC-AGI-3 延续实验最高得 0.14 分。
+SAGE（Situation-Aware Governance Engine）是一个研究阶段的开源环境，将本地模型置于持久的身份、记忆、工具、感知、社交与治理结构中，研究智能体在跨交互中能否主动发起、修正并延续行为。仓库公开内核架构与研究记录（SNARC 显著性机制、IRP 插件框架、联邦 fleet 架构），明确区分已实现、部分实现与设想中的内容；安装并非一键式，需按治理安装指南配置模型运行时、守护进程与 Hestia 治理。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 持久身份与信任状态跨会话、跨模型变更保留
-- SNARC 显著性维度与 WAKE/FOCUS/REST/DREAM/CRISIS 代谢模式
-- 多路径记忆：近端上下文、显著度门控经验、逐字记录、跨会话整合
-- 治理定位于行动边界，能力与授权分离，当前为 A1 协作且防篡改级
+- 围绕冻结模型提供持久身份、记忆、信任与治理回路
+- 公开 consciousness-loop/SNARC 架构与 IRP 插件框架
+- 公开 fleet 清单：8 台机器、21 个实例、5 个模型家族（2026-09-08 普查）
+- 明确区分已测量、已实现薄用与设想中的能力
 
 ## 适用场景
 
-- 研究持久记忆与治理结构对智能体跨会话行为的影响
-- 在边缘设备上长期运行本地智能体并积累经验
-- 考察身份/治理底座对执行实体自身的价值
+- 研究持久记忆与治理结构对智能体长期行为的影响
+- 复现或检验带治理回路的本地智能体实验
+- 查阅带日期标注的公开研究证据与实验工件
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: SAGE is the research environment for turning a frozen language-model substrate into a longer-lived agent that can ac
-> L9: SAGE is research-stage and deliberately explicit about what is measured, what is implemented but thinly exercised, a
+> L5: SAGE is a working research environment for persistent AI beings: local models situated in a durable identity, memory
+> L17: SAGE is the cognition/embodiment research layer in the broader Web4 stack:
+> L48: This is currently a developer-operated research stack, **not** a one-command desktop app. The fleet's working envir
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2d349d9a0df1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `cd3440d6f2a8` · [字段定义](../../DATASET.md)*

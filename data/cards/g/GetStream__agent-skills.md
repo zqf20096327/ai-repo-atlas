@@ -2,9 +2,9 @@
 
 ⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
 
-**让 AI 编码代理构建、查询、管理 Stream 产品的技能包**
+**给 AI 编码代理接入 Stream 聊天/视频/动态/审核开发的技能集**
 
-Stream 官方发布的 agent 技能仓库：以 SKILL.md 形式提供路由技能 `/stream` 与 8 个平台技能（React/Swift/Android/React Native/Flutter/Unity/Unreal/Feeds 迁移），由 `getstream` CLI 安装，指导 AI 编码代理搭建应用、集成 Chat/Video/Feeds/Moderation、审计与迁移 SDK、通过 CLI 查询数据与配置应用。同时以 Claude Code 与 Cursor 插件形式分发，并附带 Stream MCP 服务器（mcp.getstream.io），可用 Stream 账号登录让代理调用 Stream API。
+面向 AI 编码代理的 Stream 产品技能集合，按 Chat、Video、Activity Feeds、Moderation、Agents 等产品组织 Markdown 指令文件，代理据此获取对应产品与平台（React/Next.js、React Native、Swift、Kotlin、Flutter、Unity、Unreal 及 7 种服务端语言）的集成指导。通过 MCP 服务器以 Stream 账号登录后，代理可列出用户的 Stream 应用并调用 Stream API；配合 getstream CLI 执行数据查询、应用配置与文档检索。提供 Claude Code、Cursor、Gemini CLI、Antigravity 插件安装方式，及通用 CLI 安装途径。注意插件不含 getstream CLI，需要时由技能请求安装脚本完成。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Stream 官方发布的 agent 技能仓库：以 SKILL.md 形式提供路由技�
 
 ## 能力要点
 
-- `/stream` 路由技能做意图分类并调度平台技能与 CLI 命令
-- 覆盖 React/Swift/Android/React Native/Flutter/Unity/Unreal/Feeds 迁移 8 类平台技能
-- 提供 Claude Code 与 Cursor 插件及 Stream MCP 服务器
-- `getstream` CLI 支持自然语言查询线上数据与配置审核策略
+- 按产品组织的技能路由（/stream 路由到具体产品技能）
+- Stream MCP 服务器支持登录账号后由代理调用 Stream API
+- 支持 Claude Code、Cursor、Gemini CLI、Antigravity 等多种代理宿主安装
+- 含 SDK 只读安全审计技能（160 项显式检查与校准报告）
 
 ## 适用场景
 
-- 让 AI 编码代理一键搭建集成 Stream Chat/Video 的应用
-- 把 Sendbird 应用迁移到 Stream 或升级现有 Stream SDK
-- 生成 Feeds v2 到 v3 的同步映射并规划代码迁移
+- 用 AI 编码代理在多平台上集成 Stream Chat 或 Video
+- 让代理查询 Stream 应用实时数据并配置应用
+- 规划 Feeds v2 到 v3 的迁移
+- 对 SDK 或库执行只读安全审计
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Give your AI coding agent the ability to build, query, and manage Stream - Chat, Video, Feeds, and Moderation across
-> L19: The skills also ship as a plugin for Claude Code and Cursor, together with the Stream MCP server (`https://mcp.gets
+> L3: Build with Stream Chat, Video, Activity Feeds, Moderation, and Agents from your AI coding agent. Skills are organize
+> L56: |`/stream`|Start here: routes requests to the right product skill, runs `getstream` CLI commands for data queries, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f184f76c9335` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ae7ce6813f54` · [字段定义](../../DATASET.md)*

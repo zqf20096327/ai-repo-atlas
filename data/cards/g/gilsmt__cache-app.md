@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gilsmt/cache-app) · [官网](https://www.cachd.app) · 个人维护
 
-**个人 AI 书签管理器：跨平台收藏、聚合与检索**
+**为重度收藏者整合多平台书签并提供 AI 检索与自动化的个人平台**
 
-自托管或云端使用的个人书签管理应用：将浏览器、Instagram、TikTok、YouTube、X、GitHub 等平台的收藏内容集中到一处，保存数量无上限。AI 能力包括 Smart Collections 按相关性排序、每集合一行摘要、跨库问答的 AI agent 搜索，以及每日摘要/每周提醒等自定义自动化。技术栈为 Next.js + Bun + PostgreSQL + Prisma，支持 Vercel 一键部署，需配置 Gemini/OpenRouter/AI Gateway 的 API key。另暴露 MCP 端点供 Claude、Cursor 等 agent 读写书签库。功能仍在演进中。
+跨浏览器、Instagram、TikTok、YouTube、X、GitHub、Pinterest 等平台汇聚书签的统一收藏库，支持智能集合排序、集合摘要、AI agent 全库搜索、自定义自动化（每日摘要、周提醒）、笔记、集合分享链接与浏览器扩展采集。技术栈为 Next.js/Bun/PostgreSQL/Prisma。提供 cachd.app 云托管与 Vercel 自托管两条路径，自托管默认无遥测；订阅计费需自行配置 Stripe，登录依赖 Google OAuth。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 聚合多平台收藏内容到统一库，保存数量无上限
-- AI agent 跨全部收藏内容进行搜索问答
-- Smart Collections 用 AI 按相关性排序并随偏好调整
-- 暴露 MCP server 供 Codex/Claude/Cursor 等 agent 直接读写书签库
+- 多平台书签聚合，无保存数量上限
+- Smart Collections 用 AI 按相关性排序并适应用户偏好
+- AI agent 跨全部已存内容搜索，支持自定义自动化
+- 暴露 MCP server，供外部 AI agent 读写收藏库
 
 ## 适用场景
 
-- 把散落在各平台的收藏集中管理并随时检索
-- 通过 AI 对话在已保存内容中找回答案
-- 自托管掌握数据，配合 AI 生成每日摘要与提醒
+- 把分散在各平台保存的内容集中管理并重新发现
+- 让 AI agent 帮我在收藏库中查找内容
+- 配置每日摘要或每周提醒等自动化流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L22: - Smart Collections uses AI to rank saved items by relevance and adapt to your preferences over time.
-> L25: - Simply ask the Cache AI agent and search across all your saved content.
-> L97: Cache App exposes an MCP server so AI agents like Codex, Claude, Cursor, and others can read and write your library
+> L23: - Integrate Cache into your day-to-day by bringing bookmarks from browsers, Instagram, TikTok, YouTube, X, GitHub, 
+> L24: - Smart Collections uses AI to rank saved items by relevance and adapt to your preferences over time.
+> L27: - Simply ask the Cache AI agent and search across all your saved content.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `483634d1e025` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4d13702efa09` · [字段定义](../../DATASET.md)*

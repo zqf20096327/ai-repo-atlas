@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/modl-org/modl) · [官网](https://modl.pedroalonso.net) · 个人维护
 
-**本地优先的 AI 图像生成与 LoRA 训练一体化 CLI/Web 工具**
+**本地 GPU 用户的 AI 图像生成 CLI+Web UI 工具箱**
 
-单一 Rust 二进制提供模型下载、依赖解析、图像生成、LoRA 训练与输出管理：内置托管 Python 运行时负责 GPU 计算，无需另装外部依赖。支持 6 个模型家族共 16 个模型（Flux 2/1、Chroma、Z-Image、Qwen Image、SDXL/SD1.5）及 70+ 辅助模型，提供文生图、指令编辑、ControlNet、视觉语言（描述/打标/检测/分割）等命令；无本地 GPU 时可经用户自有 Vast.ai API key 租用远程 pod 训练与生成。CLI 与 Web UI（localhost:3939）共用同一引擎，AGPL-3.0 许可。
+单二进制 Rust 工具与 Web UI，覆盖模型拉取、LoRA 训练与图像生成全流程：内容寻址存储避免重复下载，按 VRAM 自动选择 fp16/fp8/量化模型变体，内置 ComfyUI/A1111 模型目录扫描与符号链接共享，支持 33 个模型（Flux/Z-Image/Qwen Image/SDXL 等）、70+ ControlNet 类组件，并可通过 Vast.ai 按小时租用 GPU 完成训练与生成。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一条命令完成 LoRA 训练（自动打标、数据集准备）
-- 内容寻址模型仓库，ComfyUI/A1111 通过符号链接复用模型
-- 按显存自动选择模型精度变体（fp16/fp8/量化），8GB 显卡可用
-- 支持租用 Vast.ai pod 远程训练与生成，结果经 SSH 同步回本地
+- 一条命令完成 LoRA 训练（基于 ai-toolkit，含自动打标与数据集准备）
+- 内容寻址模型存储，与 ComfyUI/A1111 通过符号链接共享模型
+- 按 VRAM 自动选择模型变体，8GB 显存亦可运行
+- --pod 通过自有 Vast.ai API key 租用 GPU 训练/生成，SSH 直连无托管服务
 
 ## 适用场景
 
-- 用本地 GPU 从一组照片训练 LoRA 并生成图像
-- 在本地运行 Flux/Qwen Image 等扩散模型做文生图与编辑
-- 无本地 GPU 时租远程显卡完成训练和批量生成
-- 统一管理 ComfyUI/A1111 已有模型避免重复存储
+- 在自己的 GPU 上一站式下载模型并生成图像
+- 用一文件夹照片训练个人产品/人像 LoRA
+- 与已有 ComfyUI/A1111 安装共享模型文件避免重复下载
+- 无本地大显存时按小时租 GPU 训练大模型 LoRA
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Train LoRAs and generate images on your own GPU.** Web UI + CLI. Managed runtime. It just works.
-> L10: modl generate "a cat on mars"
-> L135: modl generate "prompt" --base flux-dev          # text to image
+> L17: **No glue code.** One binary handles model downloads, dependency resolution, image generation, LoRA training, and o
+> L110: 33 models across 11 families. See the full comparison at **modl.pedroalonso.net/guides/model-comparison**.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `c84e52a7f21d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e670cd8c99f9` · [字段定义](../../DATASET.md)*

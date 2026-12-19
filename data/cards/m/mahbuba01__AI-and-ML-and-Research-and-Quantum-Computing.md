@@ -2,9 +2,9 @@
 
 ⭐ 28 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/mahbuba01/AI-and-ML-and-Research-and-Quantum-Computing) · 个人维护
 
-**个人维护的 AI/ML/量子计算科普知识笔记仓库**
+**AI、机器学习与量子计算的入门学习资料合集**
 
-README 形式的学习笔记与科普文章合集：涵盖 AI 聊天机器人历史（ELIZA）、搜索策略（BFS/DFS/A*）、生成式 AI 与 Agentic AI 的主题清单及入门路径、量子计算原理（叠加/纠缠/干涉）与进展、Chrome 期刊排名扩展介绍，以及使用 Elsevier Journal Finder 选刊和 APC 费用说明。内容为知识性文本，无可运行代码、无安装命令，面向学习者和科研人员阅读。
+以科普文章形式组织的 AI 与量子计算知识合集，内容覆盖 ELIZA 聊天机器人历史、AI 搜索策略（BFS/DFS/A*）、生成式 AI 主题清单（GAN、扩散模型、Transformer）及配套数学基础、Agentic AI 学习路径与核心算法，以及量子计算原理（叠加、纠缠、干涉）与产业现状。后半部分面向科研者介绍两个 Chrome 期刊排名扩展和 Elsevier Journal Finder 的使用方法。无代码、无安装步骤，属于阅读型资源。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ README 形式的学习笔记与科普文章合集：涵盖 AI 聊天机器人历
 
 ## 能力要点
 
-- 生成式 AI 与 Agentic AI 的主题式学习路径清单
-- 量子计算三原理与 2025 年前进展综述
-- 学术论文选刊与 APC 费用/减免指引
+- 生成式 AI 按重要度排序的 10 个主题清单及数学基础
+- Agentic AI 四支柱（记忆、规划、决策、自主执行）学习路径
+- 量子计算三大原理（叠加/纠缠/干涉）科普讲解
+- 科研工具：期刊分区扩展与 Elsevier Journal Finder 使用指南
 
 ## 适用场景
 
-- 系统了解生成式 AI 与 Agentic AI 应学主题
-- 入门量子计算基本概念与行业进展
-- 查找适合投稿的学术期刊并了解费用政策
+- 系统了解生成式 AI 与 Agentic AI 需要掌握哪些主题
+- 入门量子计算的基本概念与发展现状
+- 为论文投稿查找合适期刊并了解版面费与减免政策
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`科研工具` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: The world’s first famous AI chatbot was created in 1966 — long before the internet existed!
-> L108: # Guidelines of Agentic AI
+> L76: Topics: In a structured order; from the most important to less critical topics!
 > L161: # Quantum Computing
+> L191: # Two Chrome Tools for Researchers
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ce17057c2f8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `55e1bfbc87e3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · PHP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alchemy-fr/phrasea) · [官网](https://phrasea.com) · 组织维护
 
-**面向组织机构的开源数字资产管理（DAM）平台**
+**开源 DAM 数字资产管理平台：组织的资产入库与发布**
 
-由 Alchemy 开发（Phraseanet 后继）的开源 DAM 平台，包含 Databox（核心 DAM：工作区、集合、元数据、renditions、协作）、基于 Elasticsearch 的搜索与 AQL 查询语言、Expose（资产网络发布）、Uploader（多方式上传与交付）和 Dashboard 五个应用。每应用为 Symfony API 加 React 客户端，经 RabbitMQ 走 Symfony Messenger 处理长任务。AI 能力以工作流集成形式提供（AWS Rekognition/Transcribe/Translate、Happyscribe 等）。支持 Docker Compose 或 Kubernetes/Helm 部署，可 SaaS、本地或混合运行；本地快速启动需 Linux、Docker、约 6 核 16GB 内存与 mkcert。
+Phrasea 是由 Alchemy 开发的开源数字资产管理（DAM）平台，作为 Phraseanet 的后继版本。核心模块包括 Databox（工作区、集合、元数据、访问控制）、基于 Elasticsearch 的全文搜索（AQL 查询语言）、Expose 发布模块、Uploader 大文件分片上传入库，以及服务总览 Dashboard。集成层在工作流中调用 AWS Rekognition/Transcribe/Translate、Happyscribe、Remove.bg 等外部 AI 与处理服务。架构为多个 Symfony API 加 React 客户端，经 RabbitMQ 队列处理长任务，MIT 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- Databox/Expose/Uploader/Dashboard 多应用架构，细粒度权限控制
-- Elasticsearch 全文搜索与 AQL 资产查询语言，支持地图布局
-- 工作流集成 AWS Rekognition/Transcribe/Translate、Happyscribe 等 AI 服务
-- Docker Compose 与 Kubernetes/Helm 两种部署方式，镜像发布于 Docker Hub
+- Databox 核心提供工作区、嵌套集合、元数据读取与细粒度权限控制
+- Elasticsearch 支撑全文检索，AQL 查询语言贯通 API 与保存的搜索
+- 集成工作流接入 AWS Rekognition/Transcribe/Translate、Remove.bg 等服务
+- Docker Compose 与 Kubernetes/Helm 两种部署方式
 
 ## 适用场景
 
-- 组织集中管理数字资产并控制用户/组权限
-- 向外部发布资产画廊并设置密码或认证保护
-- 通过 URL、拖拽、剪贴板批量上传并按 JSON Schema 表单录入元数据
-- 在摄取工作流中自动转录、翻译或打标资产
+- 组织内部统一管理图片、音视频等数字资产并控制访问权限
+- 将资产发布为受密码保护的对外画廊或下载页
+- 入库流程自动生成转录、字幕或标签等派生处理
 
 ## 场景标签
 
- · 领域:数字资产管理/企业内容平台
+ · 领域:企业内容/数字资产管理
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b5b106984bd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6f1587ed26e0` · [字段定义](../../DATASET.md)*

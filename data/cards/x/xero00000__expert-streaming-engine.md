@@ -2,9 +2,9 @@
 
 ⭐ 31 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
-**桌面本地 LLM 运行引擎：跨 SSD/RAM/GPU 运行 MoE 大模型**
+**让消费级 PC 联合调度 SSD/RAM/GPU 本地运行大 MoE 模型的推理引擎与桌面应用**
 
-Expert Streaming Engine (ESE) 提供桌面应用 ESE Studio 与命令行工具，用于浏览、下载 GGUF 模型并本地运行对话。核心机制是 expert streaming：将支持的稀疏模型（MoE）的专家权重保留在 SSD 上，按需在 RAM 与 NVIDIA GPU 显存间流动，从而在显存有限的硬件上运行更大模型；密集模型使用常规放置，CPU-only 包也可用。附带配置扫描器（Config sweeper）实测启动配置并保存验证过的 profile。限制：Windows GPU 推理、AMD/Intel 加速与 macOS 未获本版认证，实验性功能默认禁用，流式以速度为代价。
+Expert Streaming Engine（ESE）是基于 ik_llama.cpp 与 llama.cpp 的本地推理引擎和桌面应用（ESE Studio，另有 Android 版）。它将 NVIDIA GPU、系统 RAM 与 NVMe SSD 组成三级内存层级，通过 CUDA Graph 内的两遍 Hit/Miss 重叠执行、专家流式传输、NVMe 4 KiB 槽位打包缓存、推测解码与 KV 压缩等机制，在消费级硬件上运行 26B–95B 级 MoE 模型与长上下文。提供 GGUF 模型查找、本地聊天、OpenAI 兼容 /v1/chat/completions 服务（AI Hotspot）、按模型保存的配置档，也提供 CPU-only 安装包。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Expert Streaming Engine (ESE) 提供桌面应用 ESE Studio 与命令行工具�
 
 ## 能力要点
 
-- expert streaming 将 MoE 专家权重放在 SSD，按需流经 RAM 与 GPU 显存
-- ESE Studio 桌面应用：模型库浏览、本地聊天、启动计划与配置扫描
-- 读取 GGUF 模型格式，支持本地模型文件夹导入
-- 提供 Windows/Linux (CPU 与 CUDA) 安装包及源码构建命令行工具
+- VRAM→Pinned RAM→NVMe 三级专家流式内存层级，含 .ese-expert-store 4 KiB NVMe 缓存
+- CUDA Graph 内 MoE 两遍 Hit/Miss 重叠执行与多 GPU 动态 VRAM 分配（--auto-vram）
+- TurboKV 3.0 KV 压缩，宣称 4.06 GiB KV 承载 1M token 上下文
+- 桌面（Tauri）与 Android 版 ESE Studio，含模型自动发现、OpenAI 兼容局域网服务与保存配置档
 
 ## 适用场景
 
-- 在显存有限的家用 PC 上运行超过显存容量的 MoE 模型
-- 不接触终端，通过桌面应用浏览、下载并本地聊天
-- 实测并保存适合自己机器的模型启动配置
+- 在没有大显存的消费级 PC 上本地运行大参数 MoE 模型
+- 在 Android 旗舰手机上本地运行 GGUF 模型并聊天
+- 通过 AI Hotspot 在局域网提供 OpenAI 兼容 API 给其他客户端调用
+- 用 Mission Control HUD 监控多客户端共享前缀推理的吞吐与 KV 用量
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: Expert Streaming Engine (ESE) brings local AI to a desktop app. Browse models,
-> L23: A large AI model can take more memory than your graphics card has. ESE can keep
-> L24: supported models' specialist weights on your SSD and move the parts in use
-> L156: ESE is MIT licensed and builds on `ik_llama.cpp` and `llama.cpp`, with their
+> L7: Expert Streaming Engine (ESE) is a local inference engine and desktop app built on `ik_llama.cpp` and `llama.cpp`. I
+> L47: ESE Studio runs natively on Android (Tauri v2) with responsive mobile layouts, **Saved Per-Model Profiles** (1-tap 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `163cd049303e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `62240b87885a` · [字段定义](../../DATASET.md)*

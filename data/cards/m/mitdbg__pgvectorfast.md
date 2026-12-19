@@ -2,9 +2,9 @@
 
 ⭐ 30 · C · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/mitdbg/pgvectorfast) · 组织维护
 
-**加速 pgvector 向量检索的 PostgreSQL 扩展（Calico 缓冲池）**
+**为 pgvector 加速向量检索的 PostgreSQL 扩展**
 
-基于 pgvector 的 PostgreSQL 扩展，用 Calico 缓冲池替换 PostgreSQL 默认共享缓冲管理器，加速向量相似度搜索与分析查询。机制包括数组式页面翻译与路径缓存、无锁乐观读、HNSW 图遍历的分组预取（CPU 预取与 io_uring 异步读）。保持与 pgvector 数据类型、距离算子和索引类型的 SQL 与磁盘兼容。要求 Linux x86-64、PostgreSQL 18/19 与非 LTO 构建；提供 Docker 镜像、Debian APT 包、PGXN 与源码编译四种安装途径，需以 shared_preload_libraries 预加载。
+基于 pgvector 的 PostgreSQL 扩展，通过替换共享缓冲管理器为 Calico 缓冲池来加速向量相似度检索与分析查询。保持与 pgvector 全部数据类型（vector/halfvec/bit/sparsevec）、距离算子和索引类型（hnsw/ivfflat）的 SQL 与磁盘兼容，适用于未修改的 PostgreSQL 18/19 服务器。关键机制包括数组式页翻译与前缀缓存、无锁乐观读、HNSW 分组预取（CPU prefetch + PostgreSQL AIO/io_uring 异步读）。要求 Linux x86-64、非 LTO 构建的 PostgreSQL 及调试符号；重启后需重新激活缓冲池。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以 Calico 缓冲池替换 PostgreSQL 默认缓冲管理器
-- 与 pgvector 数据类型/算子/索引（hnsw、ivfflat）保持 SQL 与磁盘兼容
-- HNSW 遍历的无锁乐观读与分组预取（calico.optimistic_reads、hnsw.enable_prefetch）
-- 提供 Docker、APT、PGXN、源码编译四种安装方式
+- 兼容 pgvector 全部数据类型、距离算子与 hnsw/ivfflat 索引
+- 替换 PostgreSQL 缓冲管理器为 Calico 缓冲池
+- 无锁乐观读与 HNSW 分组预取（CPU prefetch + AIO/io_uring）
+- 提供 Docker 镜像、Debian APT 包、PGXN 与源码四种安装方式
 
 ## 适用场景
 
-- 在现有 pgvector 数据库上以扩展方式加速向量检索
-- 内存不足场景下运行 HNSW 向量搜索
-- 需要保持 pgvector SQL 兼容的 RAG 知识库检索加速
+- 在 PostgreSQL 中加速 RAG 应用的向量相似度检索
+- 对超出内存规模的向量索引执行低延迟 HNSW 查询
+- 提升 PostgreSQL 向量数据上的分析扫描与连接速度
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L2:  pgvectorfast is a high-performance drop-in enhancement for pgvector that accelerates vector similarity search and a
-> L22: pgvectorfast replaces PostgreSQL's shared buffer manager with the **Calico** buffer pool (*Making Array-Based Trans
+> L4: Based on pgvector, pgvectorfast is a standard PostgreSQL extension on unmodified PostgreSQL 18 and 19 servers for fa
+> L56: Prebuilt `postgresql-18-pgvectorfast` packages for Linux x86-64 (`amd64`) are published for Debian 12 (`bookworm`) 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6a3f486966b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `482f33cc5f3a` · [字段定义](../../DATASET.md)*

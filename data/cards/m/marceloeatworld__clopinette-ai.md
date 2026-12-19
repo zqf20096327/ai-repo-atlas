@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/marceloeatworld/clopinette-ai) · [官网](https://clopinette.app) · 个人维护
 
-**部署在 Cloudflare Workers 上的自托管多平台 AI agent，带持久记忆与 13 工具**
+**部署在 Cloudflare Workers 的个人 AI agent，多平台机器人**
 
-面向自托管用户的多平台 AI agent：以 Cloudflare Workers + Durable Objects 为运行时，每用户一个隔离 DO 与 SQLite，Web UI 经 WebSocket 流式对话，并通过 webhook 接入 Telegram / WhatsApp / Discord / MCP。提供 13 个工具（网页、文档 RAG、记忆、日历、待办、图像生成、TTS、浏览器、异步委派等）、5 层记忆、技能中心（含安装前提示注入扫描）、BYOK 13 家模型商经 AI Gateway 接入。部署需 Bun、Wrangler 与 Workers 付费计划。
+以 Cloudflare Workers + Durable Objects 运行的 TypeScript AI agent：每用户一个隔离 DO，内置 5 层记忆（MEMORY.md/USER.md、FTS5+Vectorize 混合检索）、技能目录安装、14 种人格预设、codemode、并行的网络研究子代理。通过 Telegram/WhatsApp/Discord/Webhook/MCP 接入，提供图像生成、TTS、语音转录与文档 RAG。部署需 Cloudflare Workers 付费计划与 Bun/Wrangler。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 13 个工具：网页搜索、文档 RAG（AutoRAG）、图像生成、TTS、浏览器（Playwright MCP）、并行研究子 agent 等
-- 5 层记忆：MEMORY.md/USER.md、FTS5+Vectorize 混合检索、记忆 flush、技能索引、可选 Honcho
-- BYOK 支持 13 家模型商，经 Cloudflare AI Gateway 接入，可跨厂商配置辅助模型
-- 技能 Hub 含内置 10 技能与外部仓库导入，安装前扫描提示注入/密钥外泄结构
+- 每用户独立 Durable Object：自有 SQLite、记忆文件与技能
+- BYOK 接入 13 家模型服务商（经 Cloudflare AI Gateway）
+- Skills Hub 安装技能前扫描 prompt-injection/数据外泄结构
+- 异步子代理：Cloudflare Workflows 并行研究并自动合成回复
 
 ## 适用场景
 
-- 自建跨 Telegram/WhatsApp/Discord/Web 的个人 AI 助手并保留持久记忆
-- 对自己上传的文档做 RAG 问答与深度研究（并行子 agent）
-- 用自带 API key 在 Cloudflare 上运行多模型 agent 以控制成本
+- 在 Telegram/Discord/WhatsApp 上运行一个跨平台共享记忆的个人助手
+- 对上传的 PDF/DOCX/XLSX 文档做 RAG 问答
+- 让子代理并行做网络深度研究并自动汇总回复
 
 ## 场景标签
 
-`AI 助手` `文档问答` · 领域:对话与助手
+`AI 助手` `RAG` `图像生成` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Cloudflare-native AI agent with persistent memory, a built-in skills hub, multimodal I/O, and Telegram / WhatsApp / 
-> L29: - **Tool-driven runtime** — web, docs, memory, history, skills, notes, calendar, todo, image, tts, clarify, with op
+> L35: - **BYOK** — bring your own key across 13 providers (OpenAI, Anthropic, Google AI Studio, Groq, xAI/Grok, Mistral, 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `9d534dfaccab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e392ef6038d4` · [字段定义](../../DATASET.md)*

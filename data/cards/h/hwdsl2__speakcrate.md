@@ -1,10 +1,10 @@
 # hwdsl2/speakcrate
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 组织维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 个人维护 · 中文 README
 
-**自托管 TTS API：兼容 OpenAI 语音端点，本地生成语音**
+**自托管 TTS API 服务器：用 Kokoro 生成语音**
 
-基于 Kokoro 模型的自托管文本转语音 API，以 Docker 镜像形式发布（原 docker-kokoro，镜像名 hwdsl2/kokoro-server）。提供 OpenAI 兼容的 POST /v1/audio/speech 端点，兼容 OpenAI SDK 与应用的语音名别名；支持 9 种语言 54 个音色、按句流式输出（audio/SSE）、六种音频格式、API key 鉴权与密钥文件挂载。CPU（amd64/arm64）或 NVIDIA GPU（CUDA，仅 amd64）运行，模型约 320 MB 首次启动下载并缓存，支持 KOKORO_LOCAL_ONLY 离线部署。
+基于 Kokoro 模型的自托管文本转语音 API 服务器，以 Docker 镜像形式分发（镜像名 hwdsl2/kokoro-server，前身为 docker-kokoro）。提供 OpenAI 兼容的 /v1/audio/speech 端点，支持 54 个声音、9 种语言、流式音频（audio/SSE）与 6 种输出格式；支持 OpenAI 声音名别名映射到本地声音。部署于 CPU（amd64/arm64）或 NVIDIA GPU（CUDA，仅 amd64），可离线运行（预缓存模型），首次启动自动下载并缓存约 320 MB 模型， fresh 安装自动生成 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容语音端点，接受 OpenAI 音色别名映射到 Kokoro 音色
-- 9 种语言 54 个音色，audio/SSE 流式输出与 6 种格式
-- CPU（amd64/arm64）与 NVIDIA GPU（:cuda 镜像）部署
-- 离线模式（KOKORO_LOCAL_ONLY）与模型持久化缓存
+- OpenAI 兼容语音端点，OpenAI SDK/应用可直接调用
+- 54 个声音覆盖 9 种语言，支持 OpenAI 声音别名映射
+- 流式输出（audio/SSE）与 mp3/wav/flac/opus/aac/pcm 六种格式
+- KOKORO_LOCAL_ONLY 离线模式与持久化模型缓存
 
 ## 适用场景
 
-- 在自有服务器上部署私有 TTS 服务，音频不出本机
-- 用现有 OpenAI SDK/应用对接本地语音合成
-- 内网或隔离环境离线运行语音合成
-- 树莓派/Graviton 等 arm64 设备上运行 TTS
+- 自托管 TTS 服务，音频数据不出本机
+- 用 OpenAI 兼容客户端接入本地语音合成
+- 无外网的隔离环境中用预缓存模型合成语音
+- 在树莓派等 arm64 设备上运行 TTS 服务器
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L9: SpeakCrate is a self-hosted text-to-speech API powered by Kokoro. It provides an OpenAI-compatible speech endpoint, 
 > L15: - **OpenAI-compatible API:** `POST /v1/audio/speech` for text-to-speech requests from compatible OpenAI SDKs and ap
-> L17: - **Voices and languages:** 54 high-quality voices across 9 languages (English, Japanese, Chinese, Spanish, French,
+> L21: - **CPU and GPU support:** run on CPU or use the `:cuda` image for NVIDIA GPU acceleration.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `02066f439320` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2c7e4581eb8c` · [字段定义](../../DATASET.md)*

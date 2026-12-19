@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/XCode-NLP/KodaSkills) · [官网](https://kodacode.ru) · 组织维护
 
-**KodaCode AI 助手的 agent 技能（SKILL.md）集合**
+**Koda AI 助手的 Agent 技能集合仓库（俄语）**
 
-面向 AI 编程助手 Koda 的技能仓库：每个技能是一个含 YAML frontmatter 元数据（name/description）的 SKILL.md 指令集，模型在任务匹配时加载对应指令。支持 Koda 插件（VSCode/JetBrains，v0.7.0 起）与 koda-cli（v0.3.0 起），可全局或按项目安装，通过 npx skills add 交互式安装，或在面板/CLI 中启用。仓库由 GitHub Actions 在推送 main 时自动重新生成 metadata.json 索引，内容以 MIT 许可发布。
+为 KodaCode AI 助手（JetBrains/VSCode 插件与 koda-cli）提供的技能集合：技能为 SKILL.md 格式的可复用指令集，任务匹配描述时由模型加载对应工具与完整说明。README 给出技能目录约定（插件/CLI/.agents 三种路径）、全局与项目级安装方式、npx skills 安装命令，以及 SKILL.md 的 YAML frontmatter 规范、标签规则和 metadata.json 自动生成流程（GitHub Actions + Makefile）。仓库内容以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SKILL.md 格式技能，任务匹配时由模型加载完整指令
-- 支持 Koda 插件（VSCode/JetBrains）与 koda-cli 两种宿主
-- npx skills add 交互式或指定单技能安装，支持全局/项目级路径
-- GitHub Actions 自动生成并提交 metadata.json 技能索引
+- SKILL.md 技能格式：YAML frontmatter 元数据、名称命名规则、必含 SKILL.md 的目录约定
+- 插件/CLI/.agents 三种安装路径，支持全局与项目级安装
+- npx skills add 命令安装，支持单技能与交互式安装
+- metadata.json 由 GitHub Actions 自动生成并校验，含 sha256/size/revision 完整性信息
 
 ## 适用场景
 
-- 为 Koda 编程助手添加领域特定任务指令
-- 通过对话让模型自行安装所需技能
-- 浏览现有技能作为编写自定义 SKILL.md 的参考
+- 为 Koda 插件或 koda-cli 添加可复用的 agent 技能
+- 按标签在技能目录中筛选与检索技能
+- 参照其规范编写和发布自定义 SKILL.md 技能
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`AI 助手` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Коллекция навыков (skills) для AI-ассистента Koda.
 > L13: **Навыки** — это переиспользуемые наборы инструкций для агента, которые помогает сфокусироваться на конкретных знан
-> L14: Когда задача соответствует описанию навыка, модель вызывает соответствующий инструмент и загружает полные инструкци
+> L108: Теги описывают тему, язык, бренд или стек навыка и позволяют фильтровать каталог маркетплейса.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `94a631ff78bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `730ea5c74b65` · [字段定义](../../DATASET.md)*

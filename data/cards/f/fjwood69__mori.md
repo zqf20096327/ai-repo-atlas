@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/fjwood69/mori) · [官网](https://moriapp.dev/) · 个人维护
 
-**给 AI 编程代理提供带来源治理的共享记忆层**
+**AI 编码 agent 的治理化共享记忆层：跨会话与多实例留存决策**
 
-Mori 是一个自托管的 MCP server，为 AI 编程代理（Claude Code、Cursor、Codex、OpenCode、Google Antigravity、Cline）提供跨会话、跨实例的共享记忆。核心机制：dream pipeline 从各实例的会话事件蒸馏候选记忆，须经人工审批（trusted dreamer）才进入规范库；provenance 范围控制（MORI_BRIEF_SCOPE）避免跨仓库的记忆污染，README 给出 20/20 与 0/20 的对比实验。支持 SQLite FTS5 或 Postgres 全文检索、Web 仪表盘、能力范围 API key、回滚与审计。README 明确其不控制代理行为，强制执行是未来工作。
+以 MCP server 形式运行的自托管共享记忆层，面向使用 AI 编码 agent 的个人与团队。各 agent 实例通过生命周期钩子把会话事件发送到共享服务器，dream pipeline 用 LLM 把事件蒸馏为结构化候选记忆，经人工审核队列确认后进入 canonical 存储；/brief 在会话开始按 provenance 范围注入上下文，避免跨仓库的记忆串扰。支持 SQLite FTS5/Postgres、Web 仪表盘、按能力分级的 API key 与写审计。作者明确说明它不控制 agent 行为，强制执行是其计划中的下一层。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ Mori 是一个自托管的 MCP server，为 AI 编程代理（Claude Code、Curs
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- provenance 范围控制防止跨仓库记忆污染（README 给出对比实验数据）
-- 机器提议、人工审批的策展队列（/review 源/diff/批准-拒绝界面）
-- 能力范围的 API key（read/write/dreamer 角色）、版本化、回滚与写入审计
-- 支持 SQLite FTS5 与 Postgres 两种存储及 NATS 跨设备消息
+- 带 provenance 范围的会话注入（MORI_BRIEF_SCOPE），用于限定记忆在哪些仓库生效
+- dream pipeline 提议 + 人工 trusted-dreamer 审核的机器提议/人工裁决机制
+- 治理能力：读写/dreamer 角色分级的 API key、版本化、回滚、归因与写审计
+- 支持 Claude Code、Cursor、Codex、OpenCode、Google Antigravity、Cline 六个平台接入
 
 ## 适用场景
 
-- 团队多个 AI 编程代理实例间共享决策与上下文
-- 防止代理在一个仓库的记忆被错误用于另一个仓库
-- 对代理产生的记忆条目做人工审批与版本回滚
+- 团队多个 agent 实例共享彼此的决策与部署假设
+- 防止一个仓库的经验被错误套用到另一个仓库（retrieval interference）
+- 把 PDF、图片、git 记录、转录等资料摄入统一记忆库
+- 在会话上下文压缩前后保留关键记忆不丢失
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Mori 是一个自托管的 MCP server，为 AI 编程代理（Claude Code、Curs
 
 ## 证据(README 行号)
 
+> L1: mori — A governed shared memory layer for AI coding agents
 > L3: **Mori (森) — a governed shared-memory layer for AI coding agents.**
-> L129: **Claude Code — install as a plugin (recommended).** Inside Claude Code, run:
-> L61: Mori gives every instance the same **shared picture**. Every coding agent instance sends
+> L173: |**Governance**|Capability-scoped API keys (read/write/dreamer roles), versioning, trusted dreamers, rollback, att
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `efdc015dfba1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5ec3fccab8b3` · [字段定义](../../DATASET.md)*

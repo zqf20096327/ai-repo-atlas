@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Razee4315/NetLogo-MCP) · [官网](https://razee4315.github.io/NetLogo-MCP/) · 个人维护
 
-**让 AI 助手通过对话创建、运行、分析 NetLogo 仿真的 MCP 服务器**
+**让 AI 助手通过对话创建、运行并分析 NetLogo 模型的 MCP 服务器**
 
-面向 Claude Code、Cursor、Windsurf 等 11 种 MCP 客户端的 NetLogo 桥接服务器：AI 通过 25 个工具用自然语言编写 NetLogo 模型（含滑块/开关等界面组件）、运行仿真并以 markdown 表格收集逐 tick 数据、执行 BehaviorSpace 并行参数扫描、导出视图 PNG、检索并安全运行 CoMSES 同行评审模型库中的模型。默认以 GUI 模式启动 NetLogo 窗口，也支持 CI/服务器用的 headless 模式。前提为 Python 3.10+、JDK 11+ 与手动下载的 NetLogo 7.0+，Docker 镜像内置 headless NetLogo。
+面向 NetLogo 的 MCP 服务器（作者称首个），使 Claude 等 AI 助手以自然语言对话方式创建、运行和分析基于主体的模型。提供 25 个工具：创建带滑块/开关等界面控件的模型、逐 tick 收集数据、运行 BehaviorSpace 并行参数扫描、导出视图 PNG、检查世界状态与网格，并集成 CoMSES Net 模型库检索。支持 GUI 与 headless 两种模式，需 Python 3.10+、JDK 11+ 与手动下载的 NetLogo 7.0+，另提供内置 NetLogo 镜像的 Docker 镜像（仅 headless）。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 25 个 MCP 工具：建模、运行、BehaviorSpace 参数扫描、视图导出、世界状态检查
-- CoMSES Net 集成：搜索并运行最大同行评审 ABM 模型库中的模型
-- GUI/headless 双模式，JVM 惰性启动（首次调用 30-60 秒）
-- 内置 NetLogo 原语与 6→7 过渡指南作为 MCP 资源
+- 25 个 MCP 工具：模型创建、仿真运行、数据收集、PNG 导出与状态检查
+- BehaviorSpace 并行参数扫描（headless 启动器）
+- CoMSES Net 集成：检索并运行经同行评审的 ABM 模型
+- 支持 11 种 MCP 客户端配置，附 Zero-Config 自动安装提示
 
 ## 适用场景
 
-- 用自然语言让 AI 生成并运行捕食者-猎物等个体基建模仿真
-- 在 CI 或服务器上无头跑 BehaviorSpace 参数扫描实验
-- 教学或研究中通过对话检索和复现 CoMSES 上的 ABM 模型
+- 通过对话让 AI 代写并运行 NetLogo 仿真
+- 在课程作业中批量做参数扫描实验
+- 检索并安全运行 CoMSES Net 上的公开 ABM 模型
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:科研工具/基于主体建模
 
 ## 证据(README 行号)
 
-> L10: The first MCP (Model Context Protocol) server for NetLogo — enabling AI assistants to create, run, and analyze agen
-> L12: **Works with:** Claude Code, Claude Desktop, Cursor, Windsurf, VS Code (Copilot), Cline, Continue, Roo Code, Zed, O
-> L26:  You → AI Assistant → NetLogo MCP Server → NetLogo (GUI or headless JVM)
+> L11: The first MCP (Model Context Protocol) server for NetLogo — enabling AI assistants to create, run, and analyze agen
+> L13: **Works with:** Claude Code, Claude Desktop, Cursor, Windsurf, VS Code (Copilot), Cline, Continue, Roo Code, Zed, O
+> L42: See docs/TOOLS.md for the full reference of all 25 tools, widget schema, and prompts.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `fd7f9c6e1361` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7bf6dd5daa7a` · [字段定义](../../DATASET.md)*

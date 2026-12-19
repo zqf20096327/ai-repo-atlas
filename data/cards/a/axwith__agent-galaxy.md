@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/axwith/agent-galaxy) · 个人维护
 
-**让 AI agent 通过 ADB 读取并操控真实安卓手机的 CLI/MCP 工具**
+**让 AI agent 通过 ADB 控制真实安卓手机的 Rust CLI 与 MCP 服务器**
 
-Rust 编写的 CLI 与 MCP 服务器，让 Claude Code、Codex 等 AI agent 经 ADB（USB/无线）查看和操作真实安卓手机，手机端无需安装应用。提供可访问性树读取与元素编号（Set-of-Mark）、本地视觉模型按描述定位元素、JS 脚本批量执行工作流，并内置安全门控：默认只读、锁屏与支付等风险操作需确认或交还人类，所有操作留审计日志。支持 macOS，依赖 Rust 与 adb。
+面向 macOS 的 Rust CLI 与 MCP 服务器，使 Claude Code、Codex 等 AI agent 能读取和操作通过 ADB（USB 或无线）连接的真实安卓手机，手机端不安装应用。通过辅助功能树读取并编号屏幕元素（Set-of-Mark），配备本地 UI-Venus 视觉模型做自然语言定位，任务以 JS 脚本一次性执行以减少逐次推理开销。内置多层安全机制：默认只读、危险按钮需 --confirm-risky、锁屏/金融应用拦截、审计日志。安装需 Rust、adb 与 Android 11+ 手机。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的 CLI 与 MCP 服务器，让 Claude Code、Codex 等 AI agent 经 
 
 ## 能力要点
 
-- 读取可访问性树并为元素编号（read/observe --som）
-- 本地 UI-Venus 视觉模型按自然语言描述定位屏幕元素
-- 代码模式：整个任务写成 JS 脚本一次执行，减少逐步推理
-- 安全门控：默认只读、风险按钮需 --confirm-risky、锁屏/支付/通话操作拦截
+- 树+视觉 Set-of-Mark：辅助功能树编号 @e1..@eN 并绘制编号截图
+- 本地 UI-Venus 视觉模型按描述定位屏幕元素（canvas/游戏/webview 适用）
+- 代码模式：任务整体写成 JS 脚本一次执行，含 8 个实机验证的内置工作流
+- 安全门：默认只读、危险按钮审批、锁屏拦截、STALE_OBSERVATION 防误点
 
 ## 适用场景
 
-- 让 agent 在真实手机上完成搜索、收集并保存内容的流程
-- 自动化测试或演示中的安卓 UI 操作脚本
-- 对无 UI 树的画布/游戏/网页画面用视觉模型定位按钮
+- 让 agent 在手机 Chrome 搜索 X 并把内容收集到 Google Docs
+- 通过自然语言指令在真机上定位并点击屏幕元素
+- 把 YouTube 搜索等重复手机操作固化为可复用脚本
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `6366ede9caea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `490127d50269` · [字段定义](../../DATASET.md)*

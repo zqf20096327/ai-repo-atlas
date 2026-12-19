@@ -2,9 +2,9 @@
 
 ⭐ 28 · C# · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/YoMosa2009/Axiom) · [官网](https://yomosa2009.github.io/Axiom/) · 个人维护
 
-**Windows 本地优先 AI 助手与多智能体工作台**
+**Windows 原生 AI 工作区：本地 GGUF/自有服务器/云端模型加文件编辑 Agent**
 
-面向 Windows 10/11 的桌面 AI 助手应用，支持三种模型接入方式：本地经 llama.cpp 运行 GGUF 模型、指向自托管 OpenAI 兼容端点、或经 OpenRouter 使用云端模型（自带 key）。提供单模型 Chat、三角色 Council（Architect/Builder/Critic）工作流、Computer Use 桌面操作、Computer Agent 文件/命令执行（手动/自动两种审批模式）、Python/Java 沙箱、Web 搜索、Skills 与 Project Canvas 产物渲染。按模型参数量自适应上下文预算与工具协议，小模型（sub-4B）降级为文本协议。数据存储在 %LOCALAPPDATA%\Axiom，以一键安装包或免安装 ZIP 分发，免费无订阅。
+基于 C# 与 WPF（.NET 10）的 Windows 10/11 桌面 AI 工作区，不含 Electron。模型可经 llama.cpp 在本地 GPU/CPU 运行 GGUF，或接 OpenAI 兼容端点与 OpenRouter/Axiom Cloud。功能含带附件、网页搜索、Python 沙箱与技能/插件的聊天，Workplace 单 Agent 完成规划、工具调用与结果自检，支持文件夹内运行命令与读写文件并一键撤销，另有隐藏浏览器代理与 @ComputerUse 桌面控制。提供代码签名安装包与便携 zip。许可为 PolyForm Noncommercial 1.0.0。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三种模型接入：本地 GGUF（llama.cpp）、自托管端点、OpenRouter 云端
-- Council 三角色（规划/产出/审查）与 Computer Use 桌面操作
-- Computer Agent 提供 8 种文件/命令工具，含手动审批与高危操作拒绝清单
-- 按模型参数量自适应上下文预算与工具路由，sub-4B 模型降级协议
+- 本地 GGUF / 自有服务器 / 云端三种模型运行方式
+- Workplace Agent 可编辑文件并提供一键 Undo
+- 按加载模型规模自适应调整提示、工具与预算
+- 代码签名安装包，应用内增量更新
 
 ## 适用场景
 
-- 在 Windows 上离线运行本地 GGUF 模型做日常对话与文档处理
-- 用多角色 Council 工作流完成需要多轮迭代的任务
-- 让 Agent 在受控范围内代为执行命令、读写文件并核验结果
+- 在本地 PC 上以 GGUF 模型进行私密聊天与文件处理
+- 让 Agent 在指定文件夹内执行多步任务并撤销改动
+- 通过 OpenRouter key 或订阅使用云端模型
 
 ## 场景标签
 
-`AI 助手` `多智能体` `GUI 自动化` · 领域:Agent 开发
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **A free, local-first AI assistant and agentic workspace for Windows.**
-> L29: |**Local**|Your GPU/CPU via llama.cpp|A GGUF model|Full privacy, offline work, no per-token cost|
+> L3: **A native Windows AI workspace: run models on your own PC, on your own server, or in the cloud.**
+> L32: |**Local**|Your GPU or CPU (llama.cpp)|A GGUF model; the first-run guide can download one that fits|
+> L45: **Workplace.** For work that takes more than one pass. One model list at the top holds the cloud
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `1ed53f11aec4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7d469da990a2` · [字段定义](../../DATASET.md)*

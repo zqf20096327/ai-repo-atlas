@@ -2,16 +2,16 @@
 
 ⭐ 30 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DraconDev/pi-goal-list-loop-audit) · [官网](https://pi.dev/packages/pi-goal-list-loop-audit) · 个人维护
 
-**为 Pi 编码 agent 提供目标监督、独立审计与中断恢复的扩展**
+**给 Pi coding agent 加长期任务监督：目标、队列与独立审计**
 
-GLLA 是 Pi 编码 agent 的扩展包，把长期工作转为受监督流程：确认目标与验收标准后跨回合持续推进，将目标、进度与完成声明持久化到磁盘；独立审计进程在实现会话之外核查完成声明，被驳回的声明回到工作队列。提供 /goal（单一目标）、/list（工作池队列）、/loop（重复改进或按规格建项目）三种工作形态，含状态恢复、回退链、自动压缩与资源消耗提示。要求 Pi >=0.84.2 与 Node 22.19+，通过 npm 安装。
+GLLA 是 Pi 编码代理的扩展包，把一项实质工作变成被监督的持久过程：用户确认目标与验收标准后，代理跨多轮持续推进，状态（目标、任务、证据、归档）落盘保存，中断后可按类别恢复；完成声明由独立的新进程审计员对照契约核验，被拒绝的声明回到工作队列而非被记为完成。提供 /goal、/list、/loop 等命令族，覆盖单目标、积压队列、指标循环与按规范建项目四种工作形态，并内置自动压缩与 bounded 恢复机制。需 Pi 0.84.2–2.0.0 与 Node 22.19+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@ GLLA 是 Pi 编码 agent 的扩展包，把长期工作转为受监督流程：�
 
 ## 能力要点
 
-- 独立审计进程在实现会话外核查完成声明，驳回即返工
-- /goal、/list、/loop 三种工作形态与命令集
-- 持久化状态与有界恢复：中断、provider 失败、压缩均按类型区分处理
-- 自动压缩器在安全边界机会式压缩上下文并从持久状态重建
+- 独立审计进程核验完成声明，拒绝的声明回到工作状态
+- 四类工作形态：/goal 单目标、/list 队列、/loop 指标循环、/loop respec 按规范建项目
+- 目标/队列/审计声明/归档持久化到磁盘，支持分类别恢复
+- auto-compactor 在安全边界机会式压缩上下文，失败不等于完成
 
 ## 适用场景
 
-- 跨多子系统的功能开发或迁移，需要跨回合持续推进
-- 按 SPEC.md 从规格构建项目并逐项验证需求
-- 导入 backlog 清单逐项审计完成
-- 无人值守的长运行任务，设置循环边界与恢复策略
+- 让代理完成跨多个子系统、需要跨轮持续推进的功能或迁移
+- 把 backlog 清单导入为可逐项审计、自动推进的工作池
+- 按 SPEC.md 规范驱动项目构建并对需求逐项验证
+- 长时间运行后中断恢复并保留证据记录
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ GLLA 是 Pi 编码 agent 的扩展包，把长期工作转为受监督流程：�
 
 ## 证据(README 行号)
 
-> L12: pi install npm:pi-goal-list-loop-audit
-> L32: - **Pi `>=0.84.2 <2.0.0`** — works with the 0.x line and every 1.x release.
 > L47: GLLA supplies that supervision inside Pi.
+> L49: pauses and completion claims on disk. A separate auditor inspects the result
+> L12: pi install npm:pi-goal-list-loop-audit
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `88cd891eb050` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `257b7224d110` · [字段定义](../../DATASET.md)*

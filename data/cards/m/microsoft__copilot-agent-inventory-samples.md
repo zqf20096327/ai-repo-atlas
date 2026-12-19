@@ -2,9 +2,9 @@
 
 ⭐ 30 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/copilot-agent-inventory-samples) · 组织维护
 
-**Microsoft Graph API 示例集：清点租户内 Copilot agent**
+**给租户管理员盘点 Microsoft 365 租户内 Copilot 代理的示例方案集**
 
-微软提供的示例解决方案集合，演示如何通过 Microsoft Graph Package Management（Inventory）API 以编程方式访问租户中已部署的 Copilot agent 目录，覆盖 Agent Builder、Copilot Studio、Pro Dev Tools 及 1P/3P 来源的 agent。能力包括列出全部 agent、读取元数据、识别重复/孤立/低使用 agent，以及支撑证明与生命周期治理流程。含 5 个面向不同平台的示例（声明式 agent、Power Platform 连接器、Power Automate 流、PowerShell 脚本），均为参考实现而非生产就绪方案；访问 API 需 Microsoft Agent 365 许可证。
+微软提供的示例代码集合，演示如何用 Microsoft Graph Package Management (Inventory) API 程序化获取租户内部署的 Copilot 代理清单。包含六个示例：声明式代理（Agent Steward 已弃用、Agent Warden 为推荐替代）、Power Platform 自定义连接器、Power Automate 同步流、PowerShell 脚本及即将发布的 Attestation 方案。API 支持列出代理、读取元数据、识别重复/孤立代理并支撑治理流程。前提是租户持有 Microsoft Agent 365 许可证；示例定位为参考实现而非生产就绪方案。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于 Graph Package Management API（/v1.0/copilot/admin/catalog/packages）获取租户 agent 目录
-- 识别重复、孤立或低使用 agent 并支撑治理工作流
-- 5 个平台各异的示例：声明式 agent、Power Platform 连接器、Power Automate 流、PowerShell 同步脚本
-- README 声明部分示例由 AI 辅助快速构建，需在生产部署前自行审查测试
+- 基于 Graph Package Management API（/v1.0/copilot/admin/catalog/packages）枚举租户内 Copilot 代理
+- 示例覆盖声明式代理、Power Platform 连接器、Power Automate 流与 PowerShell 脚本多种形态
+- 支持识别重复、孤立或低使用率代理并支撑认证与生命周期治理流程
+- Agent Warden 支持阻断/解除阻断/重新分配部署范围，依赖预同步的 SharePoint 列表以适配大租户
 
 ## 适用场景
 
-- IT 管理员盘点租户内全部 Copilot agent 及其元数据
-- 将 agent 清单同步到 SharePoint 便于筛选查看
-- 识别重复或孤立 agent 以推进整合与治理
+- 盘点租户内所有 Copilot 代理并同步到 SharePoint 列表供管理员筛选查看
+- 通过 Power Automate 流或 Power Apps 读取与过滤代理元数据
+- 治理场景下对代理做重复合并建议与生命周期管理
 
 ## 场景标签
 
- · 领域:企业 IT 治理/Microsoft 365
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: A collection of sample solutions that demonstrate what is possible with the **Microsoft Graph Package Management (In
 > L13: All samples in this repository are built on the Microsoft Graph Package Management API (`/v1.0/copilot/admin/catalo
+> L19: - Listing all Copilot agents available in a tenant.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4ad2cd20a2c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `553711721446` · [字段定义](../../DATASET.md)*

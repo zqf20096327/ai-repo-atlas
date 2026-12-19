@@ -2,9 +2,9 @@
 
 ⭐ 32 · PHP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mezentsevs/typing-trainer) · 个人维护
 
-**自托管的盲打练习 Web 应用，AI 生成测试文本**
+**全栈 SPA 触屏打字训练器，支持 AI 生成练习文本**
 
-基于 PHP/Laravel + Vue/TypeScript 的全栈单页盲打训练器：按语言和数量生成随机练习课程，最终测试的文本可通过多种策略获取——云端或本地 AI 模型按体裁生成、内置种子数据库或用户上传文件。功能包括虚拟键盘多布局高亮、逐字符错误提示、实时 WPM/错误数/用时统计与进度跟踪，带用户注册登录与令牌鉴权。通过 Docker Sail 运行，需自行配置 .env 中的 AI 模型（README 测试组合为 LM Studio + qwen3-1.7b）。项目声明处于活跃开发中。
+面向触屏打字练习者的全栈 SPA 训练器，用 PHP/Laravel/MySQL 与 Vue 构建并自托管部署。按语言和数量生成随机课程；结业测试文本来自三种策略：基于体裁的 AI 生成（云端或本地模型）、预置数据库样本或用户上传文件，策略间以策略模式切换。提供虚拟键盘、逐字符错误高亮、WPM/错误数/用时统计与进度追踪，支持多语言布局和注册登录。安装依赖 Docker（Laravel Sail）与 npm 构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按语言/数量生成随机练习课程，难度随进度调整
-- 最终测试文本支持云端/本地 AI、种子数据库、自定义文件三种来源
-- 虚拟键盘多布局支持与下一按键高亮
-- 逐字符实时校验、错误高亮与 WPM/错误/用时统计
+- 三种结业测试文本来源：AI（云/本地模型）、种子数据库、用户上传文件
+- 虚拟键盘多布局支持，含修饰键与手区区分提示
+- 实时 WPM、错误数、用时与完成度追踪
+- 自适应课程生成，按用户进度调整长度与难度
 
 ## 适用场景
 
-- 自托管一个网页端盲打训练工具供个人或教学使用
-- 用本地 LLM 生成指定体裁的打字练习文本
-- 多语言键盘布局的打字肌肉记忆训练与进度统计
+- 自托管打字训练站，从零练习触屏打字
+- 用本地模型（如 LM Studio）生成体裁化练习文本
+- 多语言键盘布局的肌肉记忆训练与错键统计
 
 ## 场景标签
 
- · 领域:教育/打字训练工具
+ · 领域:教育/输入工具
 
 ## 证据(README 行号)
 
-> L11: A full-stack SPA typing trainer for mastering touch-typing. It generates random lessons based on language and count
-> L41: ### AI-Powered Content & Extensible Text Generation Strategies
-> L123: - Configure your AI model in .env (tested with LM Studio + qwen/qwen3-1.7b)
+> L13: A full-stack SPA typing trainer for mastering touch-typing. It generates random lessons based on language and count
+> L43: ### AI-Powered Content & Extensible Text Generation Strategies
+> L88: - Run Docker Desktop (with wsl - for Windows only)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ba56a4eabafb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3c619bf85c3e` · [字段定义](../../DATASET.md)*

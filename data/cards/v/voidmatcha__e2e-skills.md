@@ -1,10 +1,10 @@
 # voidmatcha/e2e-skills
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护 · 中文 README
 
-**为编码 agent 提供 E2E 测试假绿检测的技能集与扫描器**
+**为编码 Agent 提供检测假绿灯 E2E 测试的技能与扫描器**
 
-提供三个开源 agent skills（e2e-reviewer / e2e-debugger / playwright-test-generator）和一个免费命令行扫描器，面向使用 Playwright 与 Cypress 的前端团队，识别“假绿测试”（应用行为损坏时仍通过的 E2E 测试）。reviewer 按 P0/P1/P2 输出问题与证据，debugger 对失败测试给出仅改测试的修复，generator 经 Playwright 官方 agent 与 MCP 服务器生成新测试；扫描器无需安装项目依赖即可只读扫描，含 24 种测试反模式目录。限制：review/修复支持 Playwright 与 Cypress，生成仅支持 Playwright；macOS/Linux 优先，原生 Windows 不支持，需 Node.js 22+。
+面向 Playwright 与 Cypress 端到端测试的三项 Agent 技能（e2e-reviewer、e2e-debugger、playwright-test-generator）及一个免安装的只读 CLI 扫描器，用于找出在功能损坏时仍通过的 false-green 测试（如对 Locator 的 truthiness 断言等 24 种模式）。技能经 skills CLI 安装进 Claude Code、Codex 等 50+ 编码 Agent，也可作为插件安装；每条发现附严重级别、file:line、证据与修复建议。测试生成依赖 Playwright 官方 agent 与 MCP 服务器的一次性项目配置；仅支持 macOS/Linux（Windows 需 WSL）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 24 种假绿测试模式检测，按 P0/P1/P2 分级并附证据与修复
-- 三个 skills 在 Claude Code、Codex 等 50+ 编码 agent 中运行
-- npx 扫描器 30 秒只读扫描，无需安装项目依赖
-- 修复仅限测试代码，不修改产品代码或削弱断言
+- 三个技能：测试评审（P0/P1/P2 分级+证据+修复）、失败测试修复、Playwright 测试生成
+- 免安装只读扫描器：npx 运行，读出确认问题与候选问题，退出码 1 表示存在 P0
+- 经 skills CLI 或插件方式安装到 Claude Code、Codex 等 50+ 编码 Agent
+- 评审器检查 24 种 false-green 断言模式
 
 ## 适用场景
 
-- 上线前审查 agent 生成的 Playwright/Cypress 测试是否存在恒真断言
-- CI 中失败测试的原因定位与仅测试侧修复
-- 定期扫描开源项目 E2E 套件中的关键流程假绿
+- 开 PR 前让 Agent 评审 Playwright/Cypress 测试中的空断言
+- CI 中测试失败时让 Agent 定位原因并给出仅限测试的修复
+- 新功能需要 E2E 覆盖时让 Agent 生成并扫描测试
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5:  Claude Code and Codex skills that find the Playwright and Cypress tests that pass while your app is broken.
 > L19: A **false-green test** is an end-to-end test that passes even when the behavior it names is broken (also called an 
-> L27: **Works with** best-practice skills and Playwright's official test agents, which help you write tests: `e2e-skills`
-> L71: For another supported agent, use the same command with `-a <agent>`. Avoid `--all` (`npx --yes skills@1.5.21 add vo
+> L39: ## Install the skills
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9b9ff9f8cb39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4192a58cb041` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
 
-**流式 LoRA 微调引擎：在超显存模型上训练适配器**
+**流式 LoRA 微调引擎：显存放不下的模型也能训**
 
-面向超出 GPU 显存或统一内存的大模型微调引擎：将冻结的 4-bit 基座权重保存在主机内存或 SSD，逐块流式送入 GPU 训练 LoRA 适配器。支持 SFT/DPO/IPO/KTO/ORPO/SimPO，适配 Qwen、Gemma、DeepSeek-V2 等稠密与 MoE 架构，可在与常驻训练 torch.equal 一致的路径下验证结果。限制：仅单 GPU、仅 LoRA、不支持 Windows，模型本可放入显存时流式会引入额外传输开销。以 pip 包发行，提供 CLI 与 Python 训练接口。
+Poros 将 4-bit 量化冻结基座留在系统内存（或 SSD），按块把层流式搬上 GPU 训练 LoRA 适配器，从而微调超出显存/统一内存的模型。支持 Linux + NVIDIA GPU 与 Apple silicon Mac，内置 SFT/DPO（含 IPO、KTO、ORPO、SimPO）目标，poros export 输出合并模型供 vLLM/TGI 使用；另提供 poros agents 的 JSON 接口供编码代理驱动。限制：单 GPU、仅 LoRA，暂不支持多卡与全量微调，Windows 不支持。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | `gpu-8g` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 4-bit 基座权重驻留主机内存/SSD，逐层块流式经过 GPU 训练适配器
-- 内置 SFT、DPO、IPO、KTO、ORPO、SimPO 六种训练方式，按数据自动选择
-- 支持 MoE 专家存储到 SSD（--store ssd）与 Apple silicon（macOS 14+）
-- RNG 状态快照保证 dropout 掩码一致，稠密模型可与常驻训练 torch.equal 对齐
+- 基座驻留系统内存、按层块流式过 GPU 的训练机制
+- 24 GB RTX 4090 上训练 Qwen2.5-72B（4-bit），8 GB 4060 上训练 Qwen3-30B-A3B（MoE）
+- 流式与驻留训练产出经 torch.equal 校验一致的适配器，poros prove 可本机验证
+- poros agents 提供 JSON 输出与版本化 schema 供 Claude Code/Codex 调用
 
 ## 适用场景
 
-- 在 24 GB 消费级 GPU 上微调 72B 级别模型
-- 在 16 GB 统一内存的 Mac 上训练大模型适配器
-- 微调 MoE 模型并将专家权重放到 SSD 以节省显存
-- 导出合并后的模型供 vLLM 或 TGI 部署
+- 在单张消费级显卡上微调超出显存的密集与 MoE 模型
+- 在 16 GB Apple silicon Mac 上训练 72B 级模型
+- 让编码代理通过 JSON 命令驱动微调任务
+- 导出合并模型部署到 vLLM/TGI
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: **Poros** is a streaming LoRA fine-tuning engine for models larger than GPU or unified memory. It keeps frozen 4-bit
-> L7: Supports SFT, DPO, IPO, KTO, ORPO, and SimPO on Linux (NVIDIA Ampere+) and Apple silicon (macOS 14+).
-> L100: - **Single GPU, LoRA only:** multi-GPU and full fine-tuning are not supported yet.
+> L5: Poros fine-tunes models that don't fit in your GPU's memory. The frozen 4-bit base waits in system RAM and streams t
+> L28: `poros machine` says whether this machine is ready to train. Chats train with SFT and preference pairs with DPO (IP
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c0e6e324ec7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7e517e7b278e` · [字段定义](../../DATASET.md)*

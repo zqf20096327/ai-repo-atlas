@@ -1,10 +1,10 @@
 # wycliffRotich-dev/aethergrid
 
-⭐ 32 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wycliffRotich-dev/aethergrid) · [官网](https://aethergrid.co.ke/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wycliffRotich-dev/aethergrid) · [官网](https://aethergrid.co.ke/) · 个人维护 · 中文 README
 
-**AI 工作负载分布式编排控制面：租约独占+租户隔离**
+**面向需要审计合规的团队的分布式 AI 工作负载编排控制面**
 
-以 FastAPI + PostgreSQL + React 构建的分布式 AI 工作负载控制面：按资源需求与约束将作业匹配到自有计算节点，管理 queued/scheduled/running/completed/failed/retried/cancelled 全生命周期。核心机制包括时限租约保证作业单一所有者、数据库级租户隔离、API key 最小权限（含 scope）、以及针对 worker 死亡与过期租约的 reconciliation 恢复循环。升级前可在种子数据上演练。面向在审计要求下运行 AI 的平台/基础设施团队。
+AetherGrid 提供 AI 工作负载的调度控制面：按资源需求与约束把任务匹配到自有的计算节点，管理排队、调度、运行、重试、取消等完整生命周期。核心机制包括基于时限租约的独占所有权（防止任务双跑）、每条记录强制租户隔离、API key 最小权限、可演练的升级流程，以及所有决策以 ADR 记录供审计。技术栈为 FastAPI + PostgreSQL + React，支持 Docker Compose 运行，MIT 许可。面向银行、公共机构、医疗等需回答审计质询的 AI 平台团队。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 时限租约与租约身份围栏，保证任一时刻作业只有一个所有者
-- Postgres 层强制租户隔离，读写按调用方租户作用域
-- 每个非平凡决策以 ADR 记录并附测试，升级可在种子数据上演练
-- reconciliation 循环自动修复死 worker 与过期租约留下的不一致状态
+- 基于时限租约的独占所有权与租约身份围栏，防止过期持有者操作任务
+- Postgres 层强制租户隔离，读取按调用方租户限定范围
+- 除健康探针外所有路由需 API key，扩权操作需显式 scope
+- 全部非显而易见决策以 ADR 记录，并提供升级演练机制
 
 ## 适用场景
 
-- 一个集群为多个团队/客户提供多租户 AI 作业调度
-- 在节点宕机或 worker 重启后可靠恢复作业而不重复执行
-- 需要对每次调度与升级决策可审计的平台团队
+- 在自有算力上调度多团队/多客户的 AI 任务并保持租户隔离
+- 节点或 worker 故障后自动恢复任务且不重复执行
+- 面向审计场景记录每个任务生命周期事件与时间线
+- 升级新版本前在种子数据上演练以避免数据丢失
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `MLOps` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  AetherGrid is the control plane for AI workloads. It places work on the compute you already own, and it keeps one r
-> L15: AetherGrid takes workloads, matches them against available compute nodes by resource requirements and constraints, 
+> L16: AetherGrid takes workloads, matches them against available compute nodes by resource requirements and constraints, 
+> L65: For platform and infrastructure teams, one cluster serves several teams
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `f4890611f0ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4b57177821c9` · [字段定义](../../DATASET.md)*

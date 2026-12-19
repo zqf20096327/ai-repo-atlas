@@ -2,9 +2,9 @@
 
 ⭐ 31 · PHP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mago-assistant/mago) · [官网](https://askmago.com) · 组织维护
 
-**Magento 2 / Mage-OS 商店管理员的 AI 聊天助手**
+**给 Magento 商家的免费 AI 后台助手：问答与执行管理操作**
 
-以 Composer 模块形式安装进 Magento 管理后台的聊天助手：用自然语言查询本店实时数据（销售、商品、客户、配置、内容），并可执行配置修改、缓存清理、重建索引、取消订单等写操作——所有写入需确认，不可逆操作先展示影响，读写均经 Magento ACL 按管理员角色控制。支持自带 key 接入 Anthropic、OpenAI、Azure、Gemini、DeepSeek、Ollama、OpenRouter 等多种提供商，另有斜杠命令（不经 AI）、浏览器语音输入（默认关闭）与基于 MySQL FULLTEXT 的官方文档问答。要求 PHP ≥8.2、Magento ≥2.4.8 或 Mage-OS ≥1.1，需至少一个提供商的 API key。
+以 Magento 2 模块形式安装在管理后台的聊天助手：商家用自然语言询问销售、客户、目录等自有店铺数据，或让其修改配置、刷新缓存、重建索引，写操作需确认后才执行。权限走 Magento 自身 ACL，回复支持 SSE 流式与图表/表格组件，内置多类技能并可通过 DI 注册自定义技能，另提供不经 AI 的斜杠命令与可选语音输入。需 PHP 8.2+ 与至少一家 AI 服务的 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自然语言读写本店实时数据，写操作一律先确认并经 Magento ACL 控制
-- 多提供商支持：Anthropic/OpenAI/Azure/Gemini/DeepSeek/Ollama/OpenRouter 等，请求直连提供商
-- 斜杠命令（/cache flush、/index reindex 等）不经 AI 直接执行
-- 文档问答：cron 索引官方文档到 MySQL FULLTEXT 并引用来源页
+- 自然语言后台对话，读操作即时、写操作须确认，不可逆操作先展示影响
+- 读写权限经由 Magento ACL 按管理员角色控制，工具在 PHP 进程内调用 Web API 路由
+- 多提供商接入（经 MageOS_AiBase），请求直达用户自己的 API key 对应服务
+- 斜杠命令（缓存/索引管理）不经 AI 直接执行，支持技能与组件的第三方扩展
 
 ## 适用场景
 
-- 问'本周卖得最好的是什么'并得到带图表的实时回答
-- 用一句话让助手改配置、清缓存或重建索引，写操作需我确认
-- 按我的管理员角色权限查询销售、库存与客户数据
-- 让助手基于官方文档回答后台操作问题
+- 用对话查询店铺销量、营收、库存等经营数据
+- 让助手代为改配置、刷缓存、重建索引、写产品描述
+- 按管理员角色限制不同后台人员的助手读写范围
+- 从 Magento 文档中回答后台操作类 how-to 问题
 
 ## 场景标签
 
-`聊天机器人` `文档问答` · 领域:对话与助手
+`聊天机器人` `AI 助手` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  The free, open source AI admin assistant for Magento 2 and Mage-OS.
-> L25: Type a question in plain language and Mago answers with **live data from your own store** —
-> L27: **does it for you**, but only after you've confirmed. It streams its answer as it works, shows
+> L5:  The free, open source AI admin assistant for Magento Open Source, Adobe Commerce and Mage-OS.
+> L37: Type a question in plain language and Mago answers with **live data from your own store** —
+> L80: - **Multi-provider** — Anthropic, OpenAI, Azure, Google Gemini, DeepSeek, Hugging Face, OpenRouter, Ollama and LM S
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `5ce1c28b67cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `26fb2efefdc0` · [字段定义](../../DATASET.md)*

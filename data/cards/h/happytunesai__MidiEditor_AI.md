@@ -1,10 +1,10 @@
 # happytunesai/MidiEditor_AI
 
-⭐ 32 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 组织维护
+⭐ 32 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 个人维护
 
-**给音乐创作者的自然语言 MIDI 编辑器，内置 MidiPilot AI 副驾**
+**内置 MidiPilot AI 助手的 MIDI 编辑器：自然语言作曲与编辑**
 
-基于 Meowchestra/MidiEditor 的 Windows 桌面 MIDI 编辑器，内置 MidiPilot 副驾：自然语言作曲、编辑、变换与分析，支持 Agent 多步工具调用、Creator（语言模型规划、MIDI 模型逐段谱写）、Simple（SSE 流式）三种模式。模型经内置管理器下载后本地运行，无需 Python/服务器/账号，CPU 或 NVIDIA GPU 均可。另含转录、Guitar Pro/MusicXML/MuseScore 导入、FFXIV 吟游诗人约束工具、内置 FluidSynth 与音频导出等完整编辑器功能。
+基于 Meowchestra/MidiEditor 分支的桌面 MIDI 编辑器，集成 MidiPilot 聊天面板，可用自然语言作曲、编曲、分析、编辑 MIDI 事件，提供 Agent 多步工具调用、Creator（语言模型规划+MIDI 模型逐段作曲）、Simple（SSE 流式）三种模式。内置模型管理器在本地下载并运行 MIDI 生成与转录模型，无需 Python/服务器/账号；转录功能可将录音转成 MIDI。编辑器本身支持 Guitar Pro/MusicXML/MuseScore/SID 导入、MusicXML 与音频导出、内置 FluidSynth 播放，并提供多组 FFXIV 吟游诗人演奏相关工具。仅提供 Windows 平台发布版。
 
 ## 筛选速览
 
@@ -20,22 +20,21 @@
 
 ## 能力要点
 
-- MidiPilot：自然语言作曲/编辑/分析，Agent 模式多步工具调用与按调用粒度撤销
-- 本地模型管理器：模型在 PC 内运行，无需 Python、服务器或账号
-- 录音转 MIDI 转录（MuScriptor），每乐器一轨并检测速度/小节
-- Song Plan：语言模型规划段落，MIDI 模型逐段谱写
-- 支持 Guitar Pro GP1-GP8、MusicXML、MuseScore 导入及 C64/SID 播放
+- MidiPilot AI Copilot 支持自然语言作曲、编辑、变换 MIDI，含 Agent 多步工具调用与逐步撤销
+- 本地模型管理器下载 MIDI 生成/转录模型，可跑在 CPU 或 NVIDIA 显卡上
+- 支持 Guitar Pro（GP1-GP8）、MusicXML、MuseScore、.sid 导入与 MusicXML/WAV/FLAC/OGG/MP3 导出
+- 内置 FluidSynth 与 SF2/SF3 SoundFont 播放，含 FFXIV Bard 模式与可玩性检查工具集
 
 ## 适用场景
 
-- 用日常语言描述想要的乐段，让 AI 生成多个变体挑选
-- 把录音转成多轨 MIDI
-- 为 FFXIV 吟游诗人演奏准备符合约束的 MIDI 文件
-- 在局域网/广域网上多人实时协作编辑 MIDI
+- 用自然语言让 AI 续写或新写一段 MIDI 乐曲，从多个变体中挑选
+- 把录音转录成多轨 MIDI，再在编辑器里修改
+- 为 FFXIV 吟游诗人演奏准备并检查 MIDI 文件的合规性
+- 导入 Guitar Pro 或 MuseScore 文件转为 MIDI 编辑
 
 ## 场景标签
 
- · 领域:音乐/桌面工具
+ · 领域:音乐/音频工具
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `d536a205923e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `1cb7525c044f` · [字段定义](../../DATASET.md)*

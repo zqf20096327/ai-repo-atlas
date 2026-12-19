@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mcpland/webpage-mcp) · 组织维护
 
-**把现有网页/浏览器暴露为 MCP 服务器，供 AI 客户端控制**
+**把已有网页变成 MCP 服务器，供 AI 客户端控制浏览器**
 
-由 Chrome 扩展（Webpage MCP Connector）与 MCP 服务器组成：通过 Chrome Native Messaging 与本地 IPC 将浏览器能力（导航、截图、点击、读取内容、网络抓包、执行 JS 等 20+ 工具）以 MCP 工具形式提供给 Claude、Cursor、Windsurf、Codex 等 MCP 客户端。默认 stdio 本地传输，可选经认证的 Streamable HTTP 网关服务远程客户端。支持工作流录制/回放、跨标签语义搜索（本地向量库+Hugging Face 模型下载）、应用至代码的可视化编辑。面向在真实用户浏览器配置上做 agent 自动化的开发者。
+由 Chrome 扩展与 MCP Server 组成的桥接工具：扩展通过 Chrome 扩展 API 暴露浏览器能力（导航、截图、点击、读取内容、抓取网络流量、执行 JavaScript 等 20+ 工具），MCP Server 经 Chrome Native Messaging 在 AI 客户端与扩展之间转发。默认本地 stdio 传输，可选 Streamable HTTP 网关；支持跨标签上下文、工作流录制回放、语义搜索（本地向量索引）与页面可视化编辑。无托管中继，需用户自行授权扩展权限。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Chrome 扩展 + MCP 服务器架构，通过 Native Messaging 暴露 20+ 浏览器工具
-- 复用用户已打开的 Chrome 与登录态，不另起自动化浏览器
-- 工作流录制/发布/触发/回放，可发布为 MCP 工具
-- 内置向量数据库的跨标签语义搜索（本地推理）
+- 复用用户已打开的 Chrome（配置、登录态、Cookie、扩展）
+- 20+ MCP 浏览器工具：截图、网络监控、书签、历史等
+- 工作流录制/发布/触发/回放，可暴露为 MCP 工具
+- 内置本地向量数据库的标签页语义搜索（SIMD WebAssembly）
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP 客户端控制我已登录的真实浏览器完成任务
-- 把常用浏览器操作录制成可复用、可被 agent 调用的工作流
-- 在多个标签页间做语义搜索定位内容
+- 让 Claude/Cursor 等 MCP 客户端操作我的真实浏览器会话
+- 录制浏览器操作流程并在需要时自动回放
+- 在多个标签页间做语义搜索与内容检索
+- 在页面上做可视化编辑并生成代码 payload
 
 ## 场景标签
 
-`浏览器自动化` `语义搜索` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13:  Let AI assistants like Claude, Cursor, Windsurf, Codex, and other MCP-compatible clients control your webpage — na
 > L24: The **Webpage MCP Connector** (Chrome extension) exposes real browser capabilities as MCP tools. The **MCP Server**
-> L18: ┌──────────────┐  MCP stdio (default)    ┌────────────────────┐
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e4e381c56a41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f752d89f576c` · [字段定义](../../DATASET.md)*

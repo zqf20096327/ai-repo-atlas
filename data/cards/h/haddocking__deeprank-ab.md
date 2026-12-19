@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/haddocking/deeprank-ab) · 组织维护
 
-**抗体-抗原对接模型打分工具：预测 DockQ 分数**
+**给抗体-抗原对接模型打分排序的几何深度学习工具**
 
-几何深度学习打分函数，面向抗体-抗原复合物结构研究者：输入 PDB 文件，自动执行链检测（ANARCI）、特征生成（ESM-2 嵌入、CDR 注释、原子级图）与 EGNN 推理，输出预测 DockQ 分数及结构质量标志（重轻链接触、范德华冲突）。仅支持 Linux（内置 hmmscan/voronota 为 x86-64 ELF 二进制），macOS 需用 Docker；首次运行下载约 2.5GB ESM-2 权重。提供 pip 安装与 GHCR 的 CPU/GPU 镜像。
+DeepRank-Ab 是一个几何深度学习打分函数，读取原始 PDB 文件，依次执行链检测、特征生成（ESM-2 嵌入、CDR 注释、原子级图）与 EGNN 推理，输出预测 DockQ 分数及结构质量标记（重轻链接触、VDW 冲突标志）。面向结构生物学研究者，用于抗体-抗原对接模型的排序与质量预测。提供 CLI 与 Python API，仅支持 Linux（macOS 走 Docker），首次运行需下载约 2.5GB 的 ESM-2 权重。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 从原始 PDB 自动完成链检测、特征生成到 EGNN 推理的完整流水线
-- 输出预测 DockQ 分数及 HL 接触/范德华冲突质量标志
-- GHCR 提供 CPU/GPU 两类 Docker 镜像
-- 内置 ANARCI 与 germline 数据库副本
+- 输入 PDB 自动完成链检测、ESM-2 嵌入、CDR 注释与原子级图构建
+- EGNN 推理输出预测 DockQ 分数与 HL 接触/VDW 冲突质量标记
+- 支持单模型或 ensemble 输入，同一序列只嵌入一次以加速批量打分
+- 提供 GHCR 发布的 CPU/GPU 双镜像与 Python API（可嵌入 haddock3 模块）
 
 ## 适用场景
 
-- 对候选抗体-抗原对接模型打分排序
-- 预测复合物的 DockQ 分数并检查结构质量
-- 批量评估 PDB 对接构象集合
+- 对接产出的多个抗体-抗原模型按预测 DockQ 排序
+- 检查对接模型的轻重链接触与空间冲突风险
+- 在 HADDOCK3 流程中通过 Python API 批量打分模型
 
 ## 场景标签
 
- · 领域:计算结构生物学/抗体工程
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: DeepRank-Ab is a geometric deep learning scoring function for ranking antibody-antigen docking
-> L5: (ESM-2 embeddings, CDR annotation, atom-level graphs), and EGNN inference to produce a predicted
+> L5: DeepRank-Ab is a geometric deep learning scoring function for ranking antibody-antigen docking
+> L7: (ESM-2 embeddings, CDR annotation, atom-level graphs), and EGNN inference to produce a predicted
+> L25: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `87155e7e6396` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7de94965d2d8` · [字段定义](../../DATASET.md)*

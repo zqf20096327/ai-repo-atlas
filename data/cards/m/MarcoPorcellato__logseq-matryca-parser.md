@@ -1,10 +1,10 @@
 # MarcoPorcellato/logseq-matryca-parser
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/MarcoPorcellato/logseq-matryca-parser) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/MarcoPorcellato/logseq-matryca-parser) · 个人维护
 
-**确定性 Logseq Markdown 解析库：保留父子层级供 RAG 使用**
+**为 RAG 场景解析 Logseq 笔记的确定性 Python 解析器**
 
-由 Matryca.ai 出品的 Python 库与 CLI，用确定性 Stack-Machine 将 Logseq Markdown 大纲文件解析为类型化 AST 与图谱：每个块携带 parent_id/path/left_id，解析块引用 ((uuid))、属性继承、别名、大小写不敏感查找，支持按文件失效的增量监视。提供面向 RAG 的 LangChain 文档与增强 chunk 导出（LlamaIndex 经未发布的独立伴生包）、JSON/Markdown 序列化、Obsidian vault 生成与交互式图谱可视化。解析只读、本地优先、零遥测；不读取 Logseq DB 图谱，313 份官方文档语料通过兼容检查（作者亦声明结果限于该语料）。
+Python 库与 CLI，将 Logseq Markdown 图谱解析为保留父子层级的类型化 AST 与内存图谱，导出 LangChain 文档、增强块、JSON/干净 Markdown 或 Obsidian vault，并提供交互式图谱可视化与仅追加写入器。解析为只读、本地运行、零遥测；写入源 vault 需显式开启且有路径校验限制。LlamaIndex 配套包尚未发布到 PyPI。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 确定性 Stack-Machine 解析为类型化 AST，保留块级 parent/path/left 关系
-- 解析 ((uuid)) 块引用、属性继承、别名与大小写不敏感页面查找
-- 导出 LangChain 文档与上下文增强 chunk 用于 RAG
-- CLI 支持 parse/scan/export/visualize，含 per-file 增量监视与原子写
+- 确定性栈机解析，每个块携带 parent_id/path/left_id 的完整大纲拓扑
+- 块引用 ((uuid)) 解析、属性继承合并、别名重键与反向链接
+- 支持 JSON/Markdown/Obsidian vault 导出与交互式参考拓扑图
+- 本地优先、零遥测，写入有符号链接与路径校验等安全限制
 
 ## 适用场景
 
-- 把 Logseq 笔记转为结构化 chunk 喂给 RAG 管线
-- 在不打开笔记应用的情况下用 Python/CLI 查询 Logseq 知识图谱
-- 将 Logseq vault 导出为 Obsidian vault 或交互式引用拓扑图
+- 把 Logseq 笔记切成保留层级结构的 RAG 上下文供 LangChain 使用
+- 将 Logseq 图谱迁移或导出为 Obsidian vault
+- 对本地笔记图谱做页面/引用/诊断扫描而不改动源文件
+- 让 AI agent 以受控的仅追加方式写入笔记
 
 ## 场景标签
 
-`RAG` `知识图谱` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L26: uv pip install logseq-matryca-parser
 > L41: - **Build RAG context:** export LangChain documents and enriched chunks; use
 > L84: It acts as the strict **File System Driver** for your LLM OS. A deterministic
-> L148: |**Export and integrate — SYNAPSE, FORGE, LENS**|Lineage-aware LangChain exports and context-enriched chunks; Llam
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `58cdd2bdef53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `14461c0af17d` · [字段定义](../../DATASET.md)*

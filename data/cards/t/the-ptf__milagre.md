@@ -2,9 +2,9 @@
 
 ⭐ 30 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/the-ptf/milagre) · [官网](https://milagre.dev) · 组织维护
 
-**桌面应用：在本机并行运行 Claude Code/Codex/Kiro 等 agent，手机远程审批**
+**桌面应用：多端应答与审批本地运行的编码 Agent**
 
-开源桌面应用（Electron），在用户电脑上运行 Claude Code、Codex、Kiro 和 Antigravity 等 coding agent，每个 Chat 使用独立 Git Worktree 并关联 PR 与检查。当 agent 需要审批或回答时，可推送到桌面与配对的 iPhone/Android 手机；权限模式分 Ask/Auto/Full，可回滚到任意 checkpoint。无 Milagre 账号、无托管推理，agent 运行在用户自己的 provider 账号上。提供 DMG/AppImage/DEB/RPM/安装包、brew cask 及 npx CLI 的无 UI 服务器模式；开发需 Node.js 24+。
+开源桌面应用（Electron + Vite），在本机运行 Claude Code、Codex、Kiro、Antigravity 等 Agent，每个 Chat 独占一个 Git Worktree 并带 PR 与检查。Agent 需要审批或回答时通过桌面与手机（iPhone/Android）通知触达用户；支持每 Chat 的权限模式（Ask/Auto/Full）与检查点回滚、Project 关联委派、构建服务器与本机 Chat 汇聚。不提供托管推理，需登录用户自己的 provider 账号。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 每个 Chat 独立 Git Worktree，并行运行多个 agent
-- 审批与回复可推送到 iPhone/Android 手机
-- Ask/Auto/Full 权限模式与 checkpoint 回滚
-- 支持 npx milagre serve 的无 UI 服务器模式
+- 每个 Chat 独立 Git Worktree，附 PR 与检查
+- 桌面与手机双端接收 Agent 审批请求并回复
+- Ask/Auto/Full 权限与检查点回滚
+- Agent 间通过关联 Project 互相委派
 
 ## 适用场景
 
-- 同时跑多个 coding agent 会话并管理各自的工作区
-- 离开电脑时用手机审批 agent 的操作请求
-- 在一台机器上让多个 agent 项目互相委派任务
+- 出门时用手机审批本地编码 Agent 的操作
+- 并行开多个 Chat 各自在独立 Worktree 工作
+- 把构建服务器上的 Agent 会话收进同一侧边栏
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Milagre is a free, open-source desktop app that runs Claude Code, Codex, Kiro and Antigravity on your computer, each
-> L11: - **Parallel Chats.** Each Chat gets its own Worktree, with its pull request and checks beside it.
+> L12: - **Any agent you already pay for.** Pick the provider and model per Chat.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `dcbc0df4074e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `63ed87358e92` · [字段定义](../../DATASET.md)*

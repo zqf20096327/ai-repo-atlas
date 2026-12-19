@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lf1up/careersim) · [官网](https://careersim.ai) · 个人维护
 
-**面向个人的 AI 职场技能模拟器：练习面试与谈判并获反馈**
+**B2C 网页应用：用 AI 人设模拟练习职业谈判与面试对话**
 
-B2C Web 应用，用 LangGraph 生成式 AI 引擎模拟行为面试、艰难对话等职业场景，用户与多样化 AI 人设进行对话练习并获得基于 LLM 评估的即时反馈。架构为微服务：Next.js 前端、Fastify API（持有状态）、Python/FastAPI 无状态对话引擎（内嵌 Chroma 检索），语音模式经自托管 LiveKit SFU 与 agent-voice 工作进程（faster-whisper STT / Piper TTS）复用同一引擎。含 9 个一方模拟场景；仓库处于迁移中，backend/frontend/rag/transformers 四个旧服务已标弃用仅作参考。Docker Compose 一键启动。
+CareerSIM 是面向个人的 B2C Web 应用，让用户在模拟器中练习行为面试、艰难对话等职业场景，并获得数据化反馈。架构为 web（Next.js）+ api（Fastify/PostgreSQL）+ agent（Python/LangGraph 生成式对话引擎，内嵌 Chroma 检索）三服务，加共享基础设施；语音模式经自托管 LiveKit SFU 与 agent-voice worker（faster-whisper/Piper）走 STT→LangGraph→TTS。支持 Free/Plus/Pro 订阅与插件扩展；四个旧服务已标记弃用。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ B2C Web 应用，用 LangGraph 生成式 AI 引擎模拟行为面试、艰难对
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- LangGraph 对话引擎：生成人设回复并做 LLM 评估（情绪/目标进度）
-- 浏览器原生语音模式：LiveKit SFU + faster-whisper/Piper，与文本路径共用引擎
-- 主动消息机制：开场白、跟进消息突发、不活跃提醒（拉模式）
-- 9 个带隐藏目标与成功标准的模拟场景
+- LangGraph 驱动的多 AI 人设对话练习引擎，支持文字与语音双通道
+- 语音模式：LiveKit WebRTC SFU + faster-whisper STT + Piper TTS
+- 插件机制可扩展 API 路由、页面与模拟提供方
+- 三档订阅（Free/Plus/Pro），计费支持 Creem 与 Polar
 
 ## 适用场景
 
-- 在可重复的安全环境中练习行为面试和艰难对话
-- 通过语音或文字与 AI 人设对话并获得即时评估反馈
-- 自托管运行完整的模拟平台（含博客 CMS）
+- 练习行为面试与困难职场对话
+- 录制语音模式进行口语演练
+- 自托管部署一套职业模拟练习平台
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: **CareerSIM** is a direct-to-consumer (B2C) web application that helps individuals master critical career skills thr
-> L10: The platform empowers users to build confidence and competence for career-defining moments. By leveraging a LangGra
-> L40: |**agent**|Python 3.11+, FastAPI, LangGraph, Chroma (embedded), OpenAI / OpenRouter|Stateless conversation engine. 
+> L9: CareerSIM is a direct-to-consumer (B2C) web application that helps individuals master critical career skills through
+> L11: The platform empowers users to build confidence and competence for career-defining moments. By leveraging a LangGra
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `1686b97fc916` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e94c19c43608` · [字段定义](../../DATASET.md)*

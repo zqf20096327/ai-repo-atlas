@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/tboulet/Alan-Code-agent) · 个人维护
 
-**开源 Python 编码 agent，类 Claude Code，支持本地模型**
+**开源 Python 编码 Agent：CLI/GUI/库三种形态，接任意 LLM 提供商**
 
-Alan Code 是用 Python 实现的终端编码 agent，功能含异步 agent 循环、内置工具（Bash/文件 IO/Grep/WebFetch 等）、hooks、技能、上下文压缩、跨会话记忆与实时成本跟踪，并提供浏览器 GUI（Chat 与 LLM Perspective 面板）。可作为 CLI、GUI 或 Python 库使用，能构建自动修复循环与编排系统。模型接入支持 Anthropic 原生 SDK、任何 LiteLLM 后端及 vLLM/SGLang/Ollama 本地模型，无原生工具调用的模型有文本回退方案。Linux/macOS 支持，Windows 需 WSL；MCP、子 agent、计划模式尚未实现。
+受 Claude Code 启发的开源 Python 编码 agent，实现工具调用、hooks、skills、上下文压缩等现代 CLI agent 常见特性，并加入跨会话记忆、实时费用追踪与带 LLM Perspective 面板的浏览器 GUI。模型接入覆盖 Anthropic 原生 SDK、任意 LiteLLM 兼容后端（OpenAI/OpenRouter/Gemini 等）以及 vLLM/SGLang/Ollama 本地服务器，无原生工具调用的模型可用基于文本的 tool-call 回退。需 Python 3.11+，支持 Linux/macOS，Windows 需 WSL。MCP、子代理、计划模式等特性标注为尚未实现。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ Alan Code 是用 Python 实现的终端编码 agent，功能含异步 agent 循�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CLI/GUI/Python 库三种使用方式，可构建自动修复循环与编排器
-- 支持 Anthropic 原生、LiteLLM 任意后端及 vLLM/SGLang/Ollama 本地模型
-- 跨会话记忆（项目级+全局，三种模式）与实时成本/token 跟踪
-- LLM Perspective 面板展示归一化后的系统提示与对话
+- CLI、GUI、Python 库三种使用形态，可编程构建 auto-fix 循环与编排系统
+- 多提供商支持：Anthropic 原生 + LiteLLM 路由 + vLLM/SGLang/Ollama 本地模型
+- 跨会话记忆（off/on/intensive 三模式）与每调用实时费用与 token 追踪
+- 权限分级（safe/edit/yolo）、hooks、skills 与会话持久化
 
 ## 适用场景
 
-- 在终端用自然语言驱动编码、改文件与执行命令
-- 用本地模型（Ollama/vLLM）离线运行编码 agent
-- 基于 Python 库构建自动修测试循环或 agent 编排系统
+- 在终端里用自然语言让 agent 读写代码、跑命令、提交 git
+- 用 Python 库 API 构建自动修复循环直到测试通过
+- 离线/本地环境下搭配 Ollama 或 vLLM 运行编码 agent
+- 通过 GUI 的 LLM Perspective 面板调试系统提示与工具调用
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: An open-source python coding agent, inspired by Claude Code. Usable in CLI, GUI, or as a Python library to build up
+> L15: Works with LiteLLM-compatible model providers and local OpenAI-compatible servers.
 > L26: - **Broad model support** - Anthropic direct, any LiteLLM backend (OpenAI, OpenRouter, Gemini, ...), or local model
-> L120: Alan Code can also be used as a Python library using the `AlanCodeAgent` class, allowing you to build agents or or
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `674ca8f0169e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `bd3368ad2d52` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/warc0s/opencode-permission-reviewer) · 个人维护
 
-**OpenCode 权限请求的 AI 审查插件：自动放行/拒绝/上报**
+**为 OpenCode 的 ask 权限请求提供策略化 AI 审核的插件**
 
-面向 OpenCode V1/V2 的非官方社区插件，拦截每个 `ask` 权限请求：由一个禁用全部工具的隔离模型读取待审请求、限界证据与租户策略，输出 allow、deny（附反馈）或升级给用户。默认审查模型为 openai/gpt-6-luna，可换用任意已配置的 provider/model，或通过 Jev System One API 直连（支持 Liquid AI、Baseten 等决策模型）。每次审查产出一条 JSONL 审计记录，远程命令以 SHA-256 存储。可选 TUI 覆盖层展示审查状态。需 Bun ≥1.3.0、OpenCode 与至少一条 `ask` 策略规则方可生效；OpenCode Zen 免费模型不可用作审查器。
+面向 OpenCode V1/V2 的社区插件：对每个 `ask` 权限请求，由一个无工具的模型后端读取请求内容、有界会话证据、用户意图与用户自控的租户策略，给出允许、带理由拒绝或上报人工三种决定。`allow`/`deny` 规则不经审核器；审核会话禁用全部工具与 MCP 服务器，远程命令以 SHA-256 存入 JSONL 审计记录；提供可选 TUI 覆盖层与 CLI 初始化命令。需 Bun ≥1.3.14、OpenCode 配置的模型或 Jev API key，且策略中需至少一条 `ask` 规则，否则插件不激活。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 审查模型运行在全部工具被禁用的隔离会话中
-- 每次审查输出一条 JSONL 审计记录，远程命令以 SHA-256 存储
-- 支持任意已配置 provider/model，或 Jev System One 直连（Liquid AI/Baseten 等路由）
-- 提供 CLI 安装器与可选 TUI 覆盖层
+- 无工具审核：隔离会话中禁用全部工具，防止审核器自身执行操作
+- 允许/带反馈拒绝/上报人工的三态决定，策略规则不进入审核器
+- 每次审核生成 JSONL 审计记录，远程命令存为 SHA-256
+- 支持任意已配置 provider/model 及 Jev System One 直连 API
 
 ## 适用场景
 
-- 让 OpenCode 的安全 `ask` 请求自动通过，减少按键等待
-- 对高风险命令保留阻断或人工确认，失败不产生新批准
-- 为团队 AI 编码代理实施统一的权限策略审查
+- 减少 OpenCode 代理每个 ask 请求的人工按键确认
+- 按团队安全策略自动放行常规命令、拦截高危操作
+- 需要可审计的代理权限决定记录时留存 JSONL 日志
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: > **A tool-free AI reviewer for every `ask` permission.** It reads the request,
-> L21: for safe, routine actions. This plugin adds a Codex-Guardian-style reviewer: a
+> L20: OpenCode pauses on **every** `ask` permission and waits for a keystroke — even
+> L22: dedicated, tool-free model backend reads the pending request, bounded
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0d704df286bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `51382a4be8aa` · [字段定义](../../DATASET.md)*

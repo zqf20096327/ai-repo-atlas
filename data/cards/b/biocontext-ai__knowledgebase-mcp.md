@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/biocontext-ai/knowledgebase-mcp) · [官网](https://biocontext.ai/registry/biocontext-ai/knowledgebase-mcp) · 组织维护
 
-**生物医学 MCP 服务器：让 agentic AI 统一检索生物医学数据库**
+**面向生物医学 agentic AI 的 MCP 知识库服务器**
 
-基于 Model Context Protocol 的服务器，作为 AI 系统（Claude Desktop、IDE 编码 agent、自建 agent）与生物医学资源之间的标准化连接层，暴露 Antibody Registry、EuropePMC、InterPro、Reactome、STRING、AlphaFold DB 等外部生物医学 API 的检索与领域任务能力。支持 uvx 本地运行、stdio/streamable HTTP 两种传输及 Docker 部署，另有仅供测试的远程服务器。可通过 OpenAPI 配置文件扩展新的工具服务，属 BioContextAI 项目的一部分。
+一个连接大语言模型系统与生物医学资源的 MCP 服务器，封装 14 个外部生物医学 API（如 EuropePMC、KEGG、STRING、AlphaFold DB），使 agentic LLM 能检索已验证信息并执行领域任务。通过 Model Context Protocol 提供统一接入层，可在本地以 uvx 或 Docker 部署，配合 Claude Desktop、IDE agent 或自建 agentic 系统使用；托管远程服务已停止，须本地运行。数据来源许可由用户自行合规。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 MCP 统一接入十余个生物医学数据库与工具 API
-- 支持 Claude Desktop、VS Code/Cursor/WindSurf 等 IDE 及自建 agent 接入
-- uvx 本地运行（stdio/streamable HTTP）与 Docker 部署
-- OpenAPI 配置文件可自动生成新 MCP 工具服务
+- 封装 14 个生物医学 API 为 MCP 工具（文献、通路、蛋白互作等）
+- 基于 FastMCP 可通过配置文件扩展 OpenAPI 服务
+- 支持 Claude Desktop、VS Code/Cursor/WindSurf 等客户端配置
+- 本地 uvx 或 Docker（gunicorn 多 worker）部署
 
 ## 适用场景
 
-- 让 Claude Desktop 或 IDE 编码 agent 检索文献、蛋白互作、通路等生物医学数据
-- 自建生物医学 agent 系统时作为数据访问层
-- 本地部署避开远程服务器速率限制
+- 让 Claude Desktop 检索文献与通路数据库辅助科研
+- 在自己的 agentic 系统中接入生物医学知识库工具
+- 在 IDE 编码 agent 中查询基因、蛋白领域数据
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: A Model Context Protocol (MCP) server for biomedical research that provides a standardized connection layer between
 > L16: **BioContextAI Knowledgebase MCP** is an MCP server implementation for common biomedical resources, enabling agenti
+> L18: You run the Knowledgebase MCP on your own computer as an open-source package (see Installation). It works with Clau
+> L24: BioContextAI Knowledgebase MCP exposes a number of external biomedical APIs. You can think of BioContextAI as a bro
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `00a78ecf684d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a04e609b3d25` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
 
-**LangGraph 的 Rust 加速组件：提速检查点与状态管理**
+**为 LangGraph 提供 Rust 加速组件的库**
 
-面向 LangGraph 应用的高性能 Rust 加速库，提供两类用法：通过环境变量或 patch_langgraph() 实现零代码改动的自动加速（约 2.8x），以及手动使用 RustSQLiteCheckpointer（检查点 5-6x）、@cached 装饰器（LLM 响应缓存 10x+）、langgraph_state_update（状态更新 13-46x）等组件，并附带 GraphProfiler 性能分析器。以 pip/uv 安装的 Python 包发布，同时提供 crates.io 上的 Rust crate。要求 Python 3.9+，宣称兼容任意 LangGraph 版本。由 Neul Labs 维护，属其加速器工具链家族（fast-litellm/fast-crewai 等）的一员。
+以 drop-in 组件形式加速 LangGraph 的热点路径：Rust 实现的 SQLite checkpoint 存储、状态合并函数 langgraph_state_update、跨调用复用 ThreadPoolExecutor，以及 @cached 装饰器缓存 LLM 响应以减少重复调用。提供自动 shim 补丁（环境变量或 patch_langgraph()，无需改代码）和手动显式调用两种模式，并附 GraphProfiler 性能分析器。需要 Python 3.10+，兼容 LangGraph 1.0.5/1.1.10，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 零代码改动的 shim 自动加速（FAST_LANGGRAPH_AUTO_PATCH 或 patch_langgraph()）
-- RustSQLiteCheckpointer 检查点替代组件（宣称 5-6x 提速）
-- @cached 装饰器缓存 LLM 响应，减少重复 API 调用
-- GraphProfiler 性能分析器定位瓶颈
+- RustSQLiteCheckpointer 替换 LangGraph 默认 SQLite checkpointer
+- 环境变量 FAST_LANGGRAPH_AUTO_PATCH=1 启用透明加速，无需改代码
+- @cached LLM 响应缓存（README 标注 ~10x，模拟调用、90% 命中率）
+- GraphProfiler 图执行性能分析
 
 ## 适用场景
 
-- LangGraph 生产应用遇到检查点序列化或状态更新瓶颈时替换组件
-- 缓存重复 LLM 调用以降低 API 开销
-- 对现有 LangGraph 应用做透明加速而不改动业务代码
+- 加速 LangGraph 有状态 agent 的 checkpoint 持久化
+- 缓存重复 prompt 的 LLM 响应以减少 API 调用
+- 高频状态更新的图执行性能剖析
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 框架加速
 
 ## 证据(README 行号)
 
-> L7: **Rust accelerators for LangGraph — up to 700x faster checkpoints.** Drop-in components that provide **up to 700x sp
-> L18: Fast-LangGraph solves these by reimplementing critical paths in Rust while maintaining full API compatibility.
-> L108: Drop-in replacement for LangGraph's SQLite checkpointer:
+> L7: **Rust accelerators for LangGraph — Rust-backed checkpointing, state updates and caching.** Drop-in components that 
+> L20: Fast-LangGraph solves these by reimplementing critical paths in Rust while maintaining full API compatibility.
+> L164: - Tested with LangGraph 1.0.5 and 1.1.10; newer releases are not yet covered by CI (#15)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `074eda43f85f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `df3240ee3991` · [字段定义](../../DATASET.md)*

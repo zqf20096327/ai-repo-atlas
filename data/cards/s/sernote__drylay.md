@@ -2,9 +2,9 @@
 
 ⭐ 29 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sernote/drylay) · [官网](https://drylay.tech/) · 个人维护
 
-**为 Agent 仿真 LLM 流量、延迟、容量与成本的模型工具**
+**LLM 平台容量规划模拟器：上线前在同一 JSON 上试算变更**
 
-drylay 将 LLM 平台建模为 JSON 图，配合流量轨迹做离散事件仿真：可对比两种路由策略、模拟副本下线、搜索满足延迟 SLO 的最小副本池，并输出缓存命中、p95 首字延迟与成本等指标。提供 CLI 与浏览器两种界面，同一场景可交互查看队列并编辑模型；支持用 GuideLLM/vLLM/Prometheus 实测数据校准，校准后的场景标记为 validated 需各指标误差在 15% 内。通过 npm 分发，可将技能安装到编码 Agent 中由其驱动容量查询。
+Drylay 用一个 JSON 描述 AI 平台（网关、路由、前缀缓存、LLM 副本池、外部 API、多步 agent），以离散事件模拟引擎在浏览器棋盘、CLI 与 agent skill 三处运行同一确定性引擎，输出 TTFT、成功率、缓存命中与成本等指标。支持相同种子下的 A/B 对比、容量搜索（--find nodes）、SLO 断言与 CI 集成；场景默认标记 assumed，需用 GuideLLM 基准校准节点速度并用 Prometheus 的 vLLM 指标回测后方可标为 calibrated/validated。运行于 Node.js 或浏览器，无需 Python 或 GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ drylay 将 LLM 平台建模为 JSON 图，配合流量轨迹做离散事件仿�
 
 ## 能力要点
 
-- 离散事件仿真 LLM 流量与路由策略对比
-- 按 p95 TTFT 与成功率约束搜索最小副本池
-- 支持 GuideLLM 校准与 vLLM/Prometheus 指标回测
-- CLI 与浏览器界面共用同一场景 JSON
+- 浏览器棋盘、CLI 与 agent skill 共用同一确定性引擎，同种子结果一致
+- 相同流量下的 A/B 对比与多种子一致性检验
+- 容量搜索命令按 SLO 求最小节点数
+- 提供 skill install 将编辑-验证流程接入 Claude Code/Codex/Cursor
 
 ## 适用场景
 
-- 评估推理平台扩容到双倍流量所需副本数
-- 分析 prompt 前缀对缓存命中与 TTFT 的影响
-- 模拟副本下线时路由策略的表现
-- 用线上实测数据校准容量模型后再做规划
+- 上线前试算网关/缓存/路由改动对延迟和成本的影响
+- 估算流量增长后需要多少个 LLM 副本节点
+- 在 PR 中附带平台变更的量化对比报告
+- 把平台调优任务交给编码 agent 自动跑 review
 
 ## 场景标签
 
- · 领域:LLM 基础设施/容量规划
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: drylay is an **infrastructure model for agents**. Give a coding agent a JSON diagram of your LLM platform and a traf
-> L41: node cli.js capacity platform.json --find nodes --pool "@llm" --traffic 2 --slo "ttft95<=1.5,okShare>=99.5" --node-
+> L7: One JSON file describes the platform. Edit it on the browser board or with a coding agent, then run the same engine 
+> L21: - **One engine everywhere.** The browser simulator, the `drylay` CLI and the agent skill run the same deterministic
+> L124: Where the LLM node numbers come from: `calibrate` fits `prefillTps` and `decodeTps` from a GuideLLM benchmark of y
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `48427c347460` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `38d8fba876fa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sanidhyy/xora-saas) · [官网](https://xora-saas.netlify.app) · 个人维护
 
-**AI 视频剪辑 SaaS 的动画落地页模板（React）**
+**AI 视频剪辑 SaaS 落地页 React 模板**
 
-基于 React JS、Vite、Tailwind CSS 构建的 SaaS 落地页前端模板，主题定位为 AI 视频剪辑产品，包含现代 UI/UX、定价区块、动画效果与下载区块。README 提供 npm/yarn/bun 安装依赖（--legacy-peer-deps）与本地开发运行命令，并给出 Netlify 部署说明；附完整目录结构与依赖清单。注意：仓库内容为营销落地页，未见实际 AI 视频剪辑功能的实现或接入。
+基于 React、Vite、Tailwind CSS 构建的 SaaS 产品落地页模板，主题为 AI 视频剪辑服务。包含定价区块、动画效果、下载区块等页面组件，使用 react-countup、react-scroll 等库实现计数与滚动交互，可部署到 Netlify。安装需 Git 与 NodeJS，通过 npm/yarn/bun 安装依赖后本地运行。README 未描述页面包含可运行的 AI 功能，AI 为页面宣传主题。
 
 ## 筛选速览
 
@@ -21,19 +21,19 @@
 ## 能力要点
 
 - React + Vite + Tailwind CSS 技术栈的落地页模板
-- 含定价区块、动画效果与下载区块
-- 提供 npm/yarn/bun 安装与本地开发命令
+- 含定价区块、动画、下载区块等页面组件
+- 支持 npm/yarn/bun 三种依赖安装方式
 - 提供 Netlify 部署指引
 
 ## 适用场景
 
-- 快速搭建 AI SaaS 产品的营销落地页
-- 学习 React + Tailwind 的现代落地页实现
-- 通过 Netlify 部署静态展示站点
+- 为 AI 类 SaaS 产品快速搭建宣传落地页
+- 作为 React + Tailwind 页面模板复用
+- 部署到 Netlify 展示产品定价与介绍
 
 ## 场景标签
 
- · 领域:Web 前端/落地页模板
+ · 领域:Web 开发/落地页模板
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `c6dedd880401` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `44ad04aacce0` · [字段定义](../../DATASET.md)*

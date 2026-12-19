@@ -2,9 +2,9 @@
 
 ⭐ 29 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
 
-**带本地 AI 语义搜索与离线 OCR 的桌面效率工具箱**
+**本地 AI 桌面效率工具箱：搜索/截图OCR/传文件/自动化**
 
-基于 .NET/Avalonia 的 Windows 桌面效率工具，功能覆盖全能搜索与启动、空格文件预览、截图标注与离线 OCR、划词翻译、图片视频批量压缩、批量重命名、局域网跨设备互传、节点化工作流与插件生态。AI 部分：本地 ONNX 模型驱动的语义搜索与 OCR（可选 CPU/GPU/OpenVINO 后端），去掉 AI 后其余功能仍可独立使用。数据本地优先，GPL-3.0 开源，Windows 提供安装包与便携版，Linux 适配中。
+基于 .NET/Avalonia 的开源桌面效率套件，覆盖全局搜索启动器、全盘文件搜索、空格键文件预览、截图与离线 OCR、划词翻译、批量媒体压缩与重命名、局域网跨设备传文件、节点式可视化自动化工作流和插件中心。本地 AI 语义搜索与 OCR 使用量化 ONNX 模型，首次启动自动准备模型，无需 Python；数据全部本地存储，设备间传输走局域网 P2P TLS。高级扩展由官方 KitopiaEx 插件提供。Windows 提供安装包/便携版，Linux 桌面支持开发中。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地 ONNX 模型的语义搜索与离线 OCR，可选 CPU/Windows GPU/Intel OpenVINO 后端
-- 节点化情景编辑器连接截图、OCR、翻译等节点构建工作流，支持情景市场
-- 插件中心安装管理扩展，官方扩展 KitopiaEx 提供二维码识别、压缩等能力
-- 数据本地优先，索引/OCR/向量数据存放在本地，不经过第三方云
+- Alt+Space 搜索启动器，支持拼音匹配、剪贴板路径识别与全盘搜索
+- 本地 ONNX 模型实现文档内容/图像描述语义搜索与离线 OCR
+- 节点式工作流：串联截图、OCR、翻译、剪贴板节点并从市场下载场景
+- 局域网 P2P TLS 跨设备消息与文件传输，无需账号
 
 ## 适用场景
 
-- 用 Alt+Space 快捷启动应用、搜文件、算数学、查汇率
-- 截图后离线提取文字并做标注、翻译与取色
-- Windows 与 Android 手机在局域网免登录互传文件
-- 通过节点编排把截图、OCR、翻译串成自动化工作流
+- 一键唤起搜索并启动应用、打开文件、执行命令
+- 离线截图取字、扫码和批量压缩图片视频
+- 手机与电脑在同一局域网互传文件
+- 搭建节点自动化流程处理截图和翻译任务
 
 ## 场景标签
 
-`语义搜索` `OCR` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `语义搜索` `OCR` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: > 集成搜索与启动、本地 AI 语义搜索、文件速览、截图与 OCR、跨设备互传、媒体压缩和可视化工作流的桌面工具。
-> L93: 在插件中心安装、启用和管理扩展。OCR 与语义搜索使用本地 ONNX 模型，可选择 CPU、Windows GPU 或 Intel OpenVINO 后端，具体设备支持取决于插件和运行环境。
-> L109: > 3. **本地 AI 与 OCR**：首次使用本地语义检索和离线 OCR 时，系统会自动准备好轻量模型，无需手动配置复杂的 Python 或 AI 环境。
+> L11: > Desktop tools for search and launch, local AI semantic search, file previews, screenshots and OCR, device sharing
+> L93: Install, enable, and manage extensions in the plugin center. OCR and semantic search use local ONNX models with CPU
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `86dc1bfe7001` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0356eda338e4` · [字段定义](../../DATASET.md)*

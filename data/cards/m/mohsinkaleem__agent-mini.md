@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mohsinkaleem/agent-mini) · [官网](https://mohsinkaleem.github.io/agent-mini/) · 个人维护
 
-**本地优先的轻量 CLI AI agent：shell/文件/网络/记忆工具**
+**本地小模型驱动的极简 CLI AI agent：执行 shell、文件、网页与记忆**
 
-约 3,000 行 Python、无框架的命令行 AI agent，面向在小模型上跑 agent 的开发者。提供 shell、文件读写编辑、列表搜索、DuckDuckGo 网络搜索与抓取、持久记忆等工具，并支持插件扩展。默认接 Ollama，也可用 OpenAI 或任意 OpenAI 兼容服务（LM Studio、vLLM、llama.cpp）。含工作区沙箱、命令审批、/undo、危险命令拦截与 Telegram 网关。附 36 任务评测套件。
+约 3,100 行 Python 的命令行 AI agent，仅依赖 httpx、click、rich。内置 shell 执行、文件读写与编辑、glob 搜索、DuckDuckGo 网页检索与抓取、跨会话记忆等工具，支持以 .py 插件扩展自定义工具。默认通过 Ollama 使用本地模型，也可接任何 OpenAI 兼容 API。安全机制包括工作区沙箱三级设置、命令/编辑前的确认列表、危险命令拦截与 /undo 回滚；README 注明这些守卫并非安全边界。附任务评测 harness、教学文档与开发流程。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 约 3,000 行 Python，仅依赖 httpx/click/rich
-- 针对 4B/9B 小模型调优，qwen3.5:4b 评测通过率 88%→97%
-- 工具集：shell、文件读写编辑、搜索、网络搜索抓取、持久记忆、自定义插件
-- 工作区沙箱与审批机制、危险命令拦截、Telegram 网关
+- 默认接入 Ollama 本地模型，兼容 OpenAI/LM Studio/vLLM/llama.cpp
+- 针对 4B/9B 小模型调优，内置评测 harness
+- workspace/readonly/unrestricted 三级沙箱与命令确认、/undo 回滚
+- 通过 ~/.agent-mini/plugins/ 目录以 Python 插件添加自定义工具
 
 ## 适用场景
 
-- 在本机小模型上跑一个能操作 shell 和文件的 agent
-- 通过 Telegram 从手机使用同一 agent
-- 用脚本一条消息调用（one-shot）完成文件统计类任务
+- 在自己的机器上用本地小模型跑一个可读的 agent
+- 让 agent 代为执行 shell 命令、编辑文件并检索网页
+- 通过插件机制为 agent 增加自定义工具
+- 按 docs/LEARN.md 学习 agent 的实现原理
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: A small, local-first AI agent you can read in an afternoon: shell, files, web and memory, driven by a small model on
-> L11: - **Built for small models**: tuned and measured on 4B and 9B models with a task-eval harness: on the release candi
-> L13: - **Tools**: shell, read/write/edit files, list and search, web search and fetch, persistent memory, plus your own 
+> L9: A small AI agent you can read in an afternoon. It runs shell commands, edits files, searches the web and remembers t
+> L13: - **Local-first:** uses Ollama by default. OpenAI, LM Studio, vLLM and llama.cpp work too.
+> L61: |`shell`|Runs a command in the workspace|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `09d2287662db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e0df1e0e0229` · [字段定义](../../DATASET.md)*

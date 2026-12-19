@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Vocaler-AI/music-skills) · [官网](https://skills.vocaler.ai) · 组织维护
 
-**为音乐创作者提供可在各 agent 中运行的音乐 AI 技能集**
+**面向音乐创作者的 AI agent 技能集合：写歌、提示词、制作与发行**
 
-由 Vocaler 维护的开源 AI 技能集合，每个技能是一个含 SKILL.md 的文件夹，采用开放的 Agent Skills 格式，可在 Claude Code、Codex、Gemini CLI、Copilot、Cursor 及任何读取技能的 agent 中运行。技能按作词、AI 音乐生成提示、创作者配乐、音乐制作、音乐知识、发行发布六个类别组织，共 30 余个技能，另有 18 个计划中的技能。部分 model-aware 技能附带针对 Suno v6、Udio、Lyria、ACE-Step、Mureka 等模型格式的适配参考。通过 npx skills add 安装，MIT 许可。
+Vocaler 发布的开源 AI 技能集合，每个技能是一个含 SKILL.md 的文件夹，采用开放的 Agent Skills 格式，可在 Claude Code、Codex、Gemini CLI、Copilot、Cursor 及任何读取技能的 agent 中使用；其他聊天机器人可粘贴 SKILL.md 作为指令。技能覆盖六个类目：作词作曲、AI 音乐生成提示词、创作者配乐、音乐制作、乐理知识、发行发布。部分技能标注 model-aware，附带 references/models.md 覆盖 Suno v6、Udio、Lyria 等音乐模型并按模型适配输出格式。通过 npx skills add 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 30 余个 SKILL.md 格式技能，覆盖作词到发行六个阶段
-- model-aware 技能针对 Suno/Udio/Lyria/ACE-Step/Mureka 等模型输出对应格式
-- 兼容 Claude Code、Codex、Gemini CLI、Copilot、Cursor 及任意读取技能的 agent
+- 每个技能为 Agent Skills 格式的 SKILL.md 文件夹，兼容多种 agent 工具
+- model-aware 技能附带模型参考文件，覆盖 Suno、Udio、Lyria、ACE-Step 等
+- 六个类目 30+ 技能：作词、AI 音乐提示词、配乐、制作、乐理、发行
 - npx skills add 一条命令安装全部或单个技能
 
 ## 适用场景
 
-- 用 agent 辅助写词、编曲结构和旋律
-- 为 Suno 等 AI 音乐模型生成符合其格式的提示词与歌词
-- 为视频/播客/游戏规划背景音乐与配乐
-- 准备发行元数据、封面图提示与发行清单
+- 让 agent 帮我起草、修改可演唱的歌词并检查韵律
+- 为 Suno 等音乐模型生成符合其格式的提示词
+- 为 YouTube、播客、游戏规划背景音乐与提示
+- 准备发行元数据、封面图提示与发行计划
 
 ## 场景标签
 
-`提示工程` `AI 助手` · 领域:Agent 开发
+`提示工程` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Open-source AI skills for music, made by Vocaler. Each skill is a folder with a `SKILL.md` in the open
-> L25: ## Skills
-> L42: ### AI music generation
+> L23: Most skills work the same with any music model. The model-aware ones (marked below) ship with
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `10d5079cef54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f43cf93292e4` · [字段定义](../../DATASET.md)*

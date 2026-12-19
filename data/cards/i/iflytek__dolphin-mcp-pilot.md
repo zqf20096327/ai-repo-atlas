@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/iflytek/dolphin-mcp-pilot) · 组织维护 · 中文 README
 
-**让 AI agent 操作 Apache DolphinScheduler 的 MCP 服务器**
+**让 AI agent 通过 MCP 操作 DolphinScheduler 工作流的服务器**
 
-由科大讯飞维护的 MCP server，向 AI agent 暴露 53+ 个工具，覆盖 DolphinScheduler 的项目、工作流（SQL/DAG）创建、调度管理、实例生命周期（暂停/恢复/重跑/失败重跑）、日志查看、资源管理与原始 API 透传。支持 API Token 与用户名/密码两种认证及多租户按请求认证；采用 MCP 2.0 无状态 HTTP 并兼容 1.x 客户端。面向需要真实运维（非只读）DolphinScheduler 的 agent 场景，要求先有可达的 DolphinScheduler 3.x 实例，主要通过 Docker Compose 部署。
+面向 Apache DolphinScheduler 的 MCP server，暴露 59 个工具，覆盖项目、工作流 DAG 创建、调度（cron）、实例控制（暂停/恢复/重跑/从失败点重跑）、资源内容管理、版本回滚/克隆、任务日志查看与原始 API 透传。支持 API Token 与用户名/密码两种鉴权，多租户 HTTP 模式下每个调用方可携带各自凭据。基于 MCP Python SDK 构建，兼容 MCP 2.0 无状态 HTTP 与 1.x 旧客户端；兼容性表仅认证 3.4.2 与 3.2.2 两个后端版本，其余 3.x 需自行验证。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 53+ 工具覆盖工作流创建、调度、实例控制、日志与资源管理
-- MCP 2.0 无状态 HTTP，兼容 MCP 1.x 客户端与 stdio
-- API Token / 用户密码双认证，多租户按请求携带凭据
-- Raw API 透传处理未覆盖的边缘操作
+- 59 个工具覆盖 DolphinScheduler 读写运维操作
+- 多租户 HTTP 模式，每个调用方使用各自凭据
+- MCP 2.0 stateless HTTP，兼容 1.x 旧客户端
+- 写操作带超时预算、diff 预览与 expected_version 校验
 
 ## 适用场景
 
-- 让 agent 排查失败任务、查看日志并建议下一步操作
-- 通过对话创建 SQL 工作流并配置 cron 调度
-- 让多个 agent 各自持凭据共用同一 MCP 服务做补数/回滚
+- 通过 agent 调查失败的工作流并查看任务日志
+- 用自然语言创建 SQL/DAG 工作流并配置调度
+- 让 agent 执行数据回填（支持 dry_run 预览）
+- 多 agent 共用一个 MCP 服务但各自鉴权访问调度系统
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: A production-ready MCP server for Apache DolphinScheduler (小海豚).
-> L13: **dolphin-mcp-pilot** exposes **53+ tools** for projects, workflows, DAG creation, schedules, instances, resources,
+> L12: A production-ready MCP server for Apache DolphinScheduler (小海豚).
+> L14: **dolphin-mcp-pilot** exposes **59 tools** for projects, workflows, DAG creation, schedules, instances, resources, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `eb8bc6f62733` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e2275c0b0efa` · [字段定义](../../DATASET.md)*

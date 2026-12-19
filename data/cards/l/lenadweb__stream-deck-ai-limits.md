@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenadweb/stream-deck-ai-limits) · [官网](https://marketplace.elgato.com/product/ai-usage-limits-b78ef6c4-0165-4bf2-8ba8-889f723e915f) · 个人维护
 
-**在 Stream Deck 按键上显示九家 AI 编码服务的用量与重置时间**
+**在 Stream Deck 键/旋钮上监控 9 家 AI 编码服务的用量与重置时间**
 
-一款 Stream Deck 插件，为 Claude、Codex、CodeRabbit、Antigravity、Gemini CLI、MiniMax、Ollama Cloud、OpenCode、OpenRouter 各提供一个独立 action，在按键与拨盘上渲染用量条、环形仪表与重置倒计时。Claude、Codex 等五家直接读取其 CLI 已登录的凭据文件，其余四家需填 API key；用量缓存并每 15 分钟刷新，同 provider 的多块按键共享请求。另提供可选 CodexBar 本地后端 action。需 Stream Deck 7.1+ 与 macOS 12+/Windows 10+。
+一款 Elgato Stream Deck 插件，将 Claude、Codex、CodeRabbit、Antigravity、Gemini CLI、MiniMax、Ollama Cloud、OpenCode、OpenRouter 的配额余量与重置倒计时渲染到按键与旋钮上，支持条形/环形布局与绿黄红配色。Claude、Codex、CodeRabbit、Gemini CLI、Antigravity 复用各自 CLI 的登录凭据，其余四家需填 API key；用量每 15 分钟缓存刷新，同 provider 多按键共享一次请求。另有可选 CodexBar 本地后端用于无原生 action 的 provider。安装来自 Elgato Marketplace 或 GitHub Releases，需 Stream Deck 7.1+ 与 macOS 12+/Windows 10+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 九个 provider 各自独立 action，支持按键与 Stream Deck+ 拨盘
-- Claude/Codex/Gemini CLI 等自动复用其 CLI 登录凭据，无需手动填 token
-- 每 15 分钟后台刷新，同 provider 的多个按键共享一次请求
+- 9 个 AI 编码服务各有一个原生 action，覆盖按键与 Stream Deck+ 旋钮
+- 五个 provider 复用自身 CLI 登录凭据，无需复制 token
+- 用量缓存并每 15 分钟刷新，同 provider 磁贴共享请求
 - 可选 CodexBar 本地 JSON API 后端，仅连接 127.0.0.1
 
 ## 适用场景
 
-- 在 Stream Deck 按键上随时查看各 AI 编码服务的剩余额度与重置时间
-- 管理多个 AI 编码订阅，避免逐个打开终端或账单页查看用量
-- 为不同账号或额度窗口排布一排用量监控按键
+- 在 Stream Deck 按键上一眼查看各家 AI 编码配额剩余
+- 通过颜色与倒计时掌握配额重置时间，减少打开计费页面
+- 长按按键打开对应 CLI、用量页面或启动命令
 
 ## 场景标签
 
- · 领域:开发者工具/AI 服务用量监控
+ · 领域:开发者工具/硬件外设插件
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8bd7be05d6b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8f23e951add6` · [字段定义](../../DATASET.md)*

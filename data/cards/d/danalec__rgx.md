@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/danalec/rgx) · 个人维护
 
-**开发者CLI：深入文档、归档和模型文件内部进行兼容 ripgrep 的全文搜索**
+**读取 167 种文件格式内部文本的 ripgrep 兼容搜索 CLI**
 
-以 ripgrep 兼容的命令行形式提供的全文搜索工具：读取 PDF、Office 文档、ZIP/RAR/7z 等归档、电子邮件、媒体元数据以及 GGUF/safetensors 模型文件内部文本，输出与 `rg` 相同的 `path:line:text` 格式与退出码，可直接替换进现有管道。所有格式适配器在进程内运行，无外部依赖；引擎为 `no_std` Rust crate，各格式通过 Cargo feature 按需裁剪构建。提供 `--filter` 谓词语法按文件元数据（作者、发件人、EXIF GPS、张量名）过滤，支持 JSONL 格式的 facts 索引；跨平台提供安装包与多指令集构建。
+rgx 是一个 ripgrep 兼容的全文搜索命令行工具：对 PDF、Office 文档、压缩包/磁盘镜像、SQLite/Parquet 等数据库、邮件、媒体元数据以及 ONNX/GGUF/Safetensors 等模型文件做进程内解码后按 rg 相同的 flags、输出格式与退出码检索，无需预先建索引。它为 AI agent 场景提供 MCP 服务器模式、--chunk 语义分块、--max-tokens token 预算裁剪与机密文件拦截；本体不依赖外部运行时。安装覆盖 winget/Homebrew/Nix/cargo 及多平台发行包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 读取 PDF/Office/归档/邮件/媒体元数据/GGUF 等十八个格式家族的内部文本
-- ripgrep 兼容：相同 flag、输出与退出码，可无缝替换进现有管道
-- 适配器全部进程内运行，零外部依赖，单一二进制
-- 引擎 no_std，可按格式 feature 裁剪构建，支持 AVX2/Zen 4 等 SIMD 分层
+- 进程内解码 167 种二进制/结构化格式，无需辅助子进程
+- 与 ripgrep 兼容的 flags、path:line:text 输出与 0/1/2 退出码
+- 内置 MCP 服务器模式（--mcp/--mcp-config）供 agent 接入
+- --chunk/--max-tokens/--outline 按 token 预算输出相关性排序片段
 
 ## 适用场景
 
-- 在大量 PDF 和 .docx 中全文检索关键词
-- 在归档压缩包内搜索文件内容而不解压
-- 在 GGUF/safetensors 模型文件里查找张量名或配置文本
-- 脚本与管道中原先调用 rg 的位置替换使用
+- 在脚本与 shell 中替代 rg 搜索文档/压缩包内部内容
+- 为编码类 AI agent 提供可检索 PDF、数据库与模型文件的 MCP 工具
+- 从 GGUF/ONNX/Safetensors 等模型文件中检索元数据
+- 按元数据过滤并缓存提取结果做重复检索
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L163: rgx "hidden_dim" model.gguf            # inside an LLM checkpoint
-> L196: $ rgx 'layer.*weight' --filter 'tensor:name AND mime:safetensors'
-> L3: `rg` that reads **inside** files — PDFs, Office documents, archives, 3D models,
+> L3: **`ripgrep` that reads inside 167 file formats — in-process, zero helper subprocesses.**
+> L9: - **Rich metadata filtering & AI-ready** — query file attributes with `--filter`, inspect structure with `--outline`
+> L35: ## Built for AI agents & LLMs
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `dc7695f67232` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a09830513e57` · [字段定义](../../DATASET.md)*

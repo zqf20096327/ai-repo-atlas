@@ -2,9 +2,9 @@
 
 ⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
 
-**拦截 AI 编程 agent 危险 shell 命令的 Rust 守门工具**
+**拦截 AI 编码代理破坏性命令的 Rust 钩子，先备份再放行**
 
-单个 Rust 二进制，安装到 Claude Code、Codex、Cursor、Copilot CLI 的 hook 路径中，在命令执行前按仓库内策略文件判定 allow/ask/deny，预览命令的破坏后果（被删文件、丢失提交、DROP 的行数），执行前做备份以便 termaxa rollback 撤销，并对跨 shell 重试的破坏性意图设熔断。每次决策写入 append-only 哈希链审计日志，提供 observe 观察模式、replay 回放历史命令与 doctor 验证 hook 是否真正生效。无模型、无服务、无账号，本地运行不联网发遥测。限制：无法理解命令意图本身，路径打错时只忠实报告所输路径的影响范围。
+单个 Rust 二进制，置于编码代理的钩子路径中：每条 shell 命令按仓库内策略判定 allow/ask/deny，预览其实际后果（删除的文件、丢失的提交、DROP 的行），执行前备份以便 rollback 回滚；带断路器按破坏意图计数跨拼写与 shell 拦截重试，决策写入仅追加哈希链日志。无模型、无服务、无账号，报告本地生成无遥测。支持 observe 观察模式先行，通过 hook 接入 Claude Code/Codex/Cursor/Copilot CLI/Hermes Agent。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 命令执行前的后果预览：被删文件、force push 丢失的提交、DROP TABLE 影响行数
-- 执行前自动备份（文件复制、ref 固定、表导出），termaxa rollback 可撤销
-- 跨 shell/拼写统计破坏性意图的熔断器，默认阈值 2
-- append-only 哈希链审计日志，agent 无法改写
+- 按策略预判命令后果（文件/提交/表行）并在执行前备份，支持 rollback
+- 断路器跨 shell 与拼写统计破坏意图并阻断（默认阈值 2）
+- append-only 哈希链审计日志，replay 可复判代理历史命令
+- 提供 brew/cargo/winget/scoop 多渠道安装与 doctor 钩子自检
 
 ## 适用场景
 
-- 无人值守运行 Claude Code/Codex 等 agent 时拦截 rm -rf、reset --hard 等危险命令
-- 采用守门前先回放 agent 历史命令，评估策略的打扰频率
-- 团队通过 PR 审阅仓库内策略文件来管理 agent 权限
+- 无人值守运行 Claude Code 等 AI 编码代理前加固 shell 安全
+- 审计代理已执行的历史命令中有多少破坏性操作
+- 团队在 PR 中评审并固化仓库级命令策略
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 安全
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L23: Termaxa is a single Rust binary that sits in the agent's hook path, with no model, no service and no account. For e
-> L186: |Harness|Wire it|How a verdict reaches the agent|Measured on|The caveat that matters|
+> L5: **A gate between an AI coding agent and your shell.** Before a command runs, Termaxa shows what it would destroy, ta
+> L27: Termaxa is a single Rust binary that sits in the agent's hook path, with no model, no service and no account. For e
+> L80: termaxa init --claude-code --observe    # or --codex, --cursor, --copilot
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f46f152ec0c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7ebb94905dce` · [字段定义](../../DATASET.md)*

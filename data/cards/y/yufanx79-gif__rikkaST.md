@@ -2,9 +2,9 @@
 
 ⭐ 31 · Kotlin · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/yufanx79-gif/rikkaST) · 个人维护 · 中文 README
 
-**面向 Android 用户的酒馆角色扮演聊天客户端**
+**安卓原生 AI 聊天客户端，兼容 SillyTavern 角色扮演生态**
 
-基于 RikkaHub 定制的原生 Android 大模型聊天客户端，内建 SillyTavern 兼容层，支持角色卡（V2/V3、.charx）导入编辑导出、世界书递归扫描与注入、预设管理、宏与 STscript、第三方 WebView 扩展运行时，并保留 RikkaHub 的多模型接入、工具调用、知识库（RAG）与图像生成、TTS/ASR 等能力。通过 GitHub Releases 提供 arm64-v8a 预编译 APK，可从源码用 Gradle 构建。酒馆兼容仍在开发中，服务端 API 与官方内置扩展覆盖有限。
+基于 RikkaHub 的独立开源分支，Kotlin + Jetpack Compose 原生实现，定位为 SillyTavern 1.19.0 的移动端兼容端：在客户端内原生支持角色卡（.png/.json/.charx/.byaf）、世界书、预设/SPreset、正则、宏、斜杠命令、HTML 交互面板与第三方扩展安装。同时保留原生多模型客户端能力：多协议接入、流式输出、语音对话（多厂商 ASR/TTS）、记忆系统、本地知识库（PDF/DOCX/XLSX）、MCP/Skills、内置 Python 3.12 与 PRoot Linux 工作区。通过 Releases 提供 arm64-v8a APK（Android 8.0+），独立包名可与 RikkaHub 共存，无 Firebase 遥测，含 175 个单元测试文件。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 SillyTavern V2/V3 角色卡、.charx 及 PNG/JSON 导入导出
-- 世界书引擎支持递归扫描、扫描深度与 token 预算
-- 内置 WebView 运行时安装并运行酒馆第三方 JS 扩展
-- 保留多模型提供商、工具调用与 RAG 知识库等原生能力
+- 对齐 SillyTavern 1.19.0：角色卡/世界书/预设/正则/宏/斜杠命令原生支持
+- 多供应商多协议接入：OpenAI、Claude、Gemini、Grok、ChatGPT 登录，多 Key 轮询
+- 内置 Python 3.12、PRoot Linux 终端、MCP/Skills 与 19+ 联网搜索
+- 长对话 HTML 面板池：分级调度、LRU 淘汰与崩溃自动重建
 
 ## 适用场景
 
-- 在手机上导入并游玩酒馆角色卡与世界书
-- 运行依赖 JS-Slash-Runner 等扩展的酒馆角色卡
-- 移动端接入多模型提供商进行角色扮演对话
+- 在安卓手机上原生使用 SillyTavern 角色卡与世界书进行角色扮演
+- 导入已有酒馆备份或 RikkaHub 备份无缝迁移到移动端
+- 需要一个支持多模型协议、语音对话与联网搜索的安卓 AI 聊天客户端
+- 在手机端运行带 HTML 交互面板的复杂角色卡
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: rikkaST 是一个基于 RikkaHub 定制的原生 Android 大模型聊天客户端，内建 SillyTavern（酒馆）兼容层，目标是让酒馆的角色卡、世界书、预设、提示词处理和第三方扩展生态更自然地运行在手机上。
-> L30: SillyTavern 的角色卡、世界书、预设、宏、正则和第三方扩展构成了一套相互关联的生态。但这套生态主要围绕网页环境构建，在手机上使用时，浏览器性能、界面交互和扩展兼容性都可能成为障碍。
-> L167: - 模型与聊天：多模型提供商、流式输出、对话分支、消息编辑及重新生成等。
+> L24: **rikkaST** 是基于 RikkaHub 构建的独立开源分支，使用 Kotlin + Jetpack Compose 原生实现。
+> L40: |🤖 **多模型与多协议**|原生支持 OpenAI（Chat Completions / Responses）、Claude、Gemini（含 Vertex AI / Interactions）、Grok、ChatGPT 登录与
+> L98: - **多供应商与协议**：OpenAI（Chat Completions & Responses API）、Anthropic Claude、Google Gemini（含 Vertex AI / Interactions AP
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d578ba632a6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `332183d670a5` · [字段定义](../../DATASET.md)*

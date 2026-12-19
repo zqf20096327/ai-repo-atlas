@@ -1,10 +1,10 @@
 # LogneBudo/llmxray
 
-⭐ 30 · Vue · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/LogneBudo/llmxray) · [官网](https://lognebudo.github.io/llmxray/) · 个人维护 · 中文 README
+⭐ 30 · Vue · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/LogneBudo/llmxray) · [官网](https://lognebudo.github.io/llmxray/) · 个人维护
 
-**本地 Ollama 观测代理：让工具经它转发调用并可视化每轮细节**
+**本地 LLM 观测代理：透视 Ollama 每次调用的缓存与耗时**
 
-面向使用本地 Ollama 的开发者与 agent 的观测工具：在 11435 端口开一个行为与 Ollama 一致并转发全部请求的代理，把 VS Code Copilot、Open WebUI、Continue、n8n 或自有脚本的调用导向它，即可在 Web 界面查看每轮的缓存命中、prefill/生成速度、工具调用、被 daemon 截断的 prompt，以及共享 GPU 场景下各工具互相的代价。附带 Prompt X-ray、Runs 瀑布图、GPU 显存地图、13 种工具调用形状评分、Cache Lab 缓存测量、三协议对比，并可将每轮以 OpenTelemetry span 发送到 Jaeger/Phoenix/Langfuse/Grafana。另提供 7 个只读工具的 MCP server。需先运行 Ollama 并拉取至少一个模型。
+以代理形式运行在 Ollama 前面，监听 11435 端口并原样转发请求，同时记录每次调用的 token 数、缓存命中、prefill/生成速度、工具调用与守护进程裁剪行为。提供 Live、Prompt X-ray、Runs 瀑布图、Shared box、GPU 显存地图、Tool calls 评测、Cache Lab 与协议对比页面；另附 7 个只读 MCP 工具供 agent 自诊断，可导出 OpenTelemetry trace 到 Jaeger/Phoenix/Langfuse/Grafana。数据仅存本地 30 天。需已运行的 Ollama 与至少一个已拉取模型。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 行为与 Ollama 一致的 11435 代理端口，记录转发调用并给出 findings
-- Prompt X-ray 按比例绘制每轮 prompt 组成与缓存命中/重读/截断状态
-- 7 个只读 MCP 工具供 agent 自诊（缓存丢失、上下文超限、CPU 卸载等）
-- OpenTelemetry span 导出至 Jaeger/Phoenix/Langfuse/Grafana
+- 11435 端口透明代理，行为与 Ollama 一致并转发全部请求
+- Prompt X-ray 按比例可视化缓存命中、重读与被裁剪部分
+- 7 个只读 MCP 工具，agent 可自查调用质量与缓存问题
+- OpenTelemetry 导出至 Jaeger/Phoenix/Langfuse/Grafana
 
 ## 适用场景
 
-- 排查编辑器或 agent 每轮重读全部 prompt、缓存失效的原因
-- 多人共享一台 GPU 机器时定位哪个工具拖慢了 Ollama
-- 测量把时间戳移到 prompt 末尾带来的缓存复用收益
-- 让本地运行的 agent 通过 MCP 工具诊断自己的模型调用
+- 排查本地 agent 每轮调用为何丢失 prompt 缓存
+- 对比多个客户端工具对同一 Ollama 的影响
+- 评估显存能否再装一个模型
+- 测量系统提示词调整对 prefill 速度的收益
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L21:  Point VS Code Copilot, Open WebUI, Continue, n8n or your own agent at LLMxRay instead of Ollama, and see every tur
+> L22:  what was cached, what was read again, what the daemon silently cut, which tool evicted which model. No cloud. No A
 > L63: Now point your tools at **http://localhost:11435** instead of Ollama's 11434: VS Code Copilot, Open WebUI, Continue
+> L151: 1. Send your Ollama calls to port **11435** instead of 11434. It behaves exactly like Ollama and forwards everythi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e800fd1b11b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5c659265541e` · [字段定义](../../DATASET.md)*

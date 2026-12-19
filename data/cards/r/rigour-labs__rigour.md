@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rigour-labs/rigour) · [官网](https://www.rigour.run/) · 组织维护
 
-**面向 AI 编码代理的团队规范守护与代码审查工具**
+**给编码 Agent 提供团队评审经验简报的代码评审工具**
 
-面向使用编码代理（Claude Code、Cursor、Codex、Cline、Windsurf）的开发团队的 CLI 工具：在代理编辑前注入仓库规则与团队经验摘要，在每次编辑、声明完成和 git push 前运行检查（格式化、lint、类型检查、相关测试），并提供带团队上下文的模型审查器。仅在有人工修正、团队决策或跨作者复现等证据时才将审查点转为经验教训；不做模型训练或微调。检查本地运行，模型调用走代理自身登录或用户 key，本地免费；通过 npx/npm/brew 安装，提供 Studio 界面与 Claude Code 插件。
+以 CLI、Git hook、MCP 工具与 GitHub Actions 形式提供的工具：编辑前向 Claude Code/Cursor/Codex 等客户端提供含出处（AGENTS.md、PR 编号）的简报，推送前运行仓库检查，PR 评审给出 findings，评审意见可由人确认后沉淀为团队 lesson，存于自建 PostgreSQL（只存 lessons/decisions 不存代码）。内置检查本地运行无需模型 key，模型评审可选用自选 provider。npm 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 编辑前摘要（briefing）注入仓库规则与经验，最多三条且带引用
-- 编辑/完成/push 三个时机的检查门控，push 前运行团队自己的工具链
-- 仅在证据（人工修正、团队决策、跨作者复现）基础上积累经验教训
-- 多公司 Profile 隔离：按仓库选择，数据不跨公司流动
+- 编辑前简报：规则与历史评审 lesson 均带出处（AGENTS.md、PR #12）
+- lesson 晋升需人工确认，不做自动提升
+- 团队 lesson 通过自托管 PostgreSQL 共享，不存代码
+- 内置检查本地运行无需模型 key，可自选模型评审 provider
 
 ## 适用场景
 
-- 团队统一各编码代理的输出到本仓库规范
-- 在 push 前拦截秘密泄漏、风险模式与未通过测试的变更
-- 把资深工程师的评审意见沉淀为所有代理共享的经验
-- 回放历史评审（backtest）验证审查器的覆盖情况
+- 让 coding agent 编辑前了解团队此前的评审约定
+- push 前运行仓库检查拦截问题
+- 在 GitHub Actions 中自动评审每个 PR
+- 团队跨克隆共享经人工确认的评审 lesson
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L14: Works with Claude Code, Cursor, Codex, Cline and Windsurf. Free, open source, and runs on your machine.
-> L19: 2. **Verify while writing and before push.** Your team's checks and rules gate any agent's work: on every edit, bef
-> L51: |Before `git push`|The same, plus your formatter, linter, type check and related tests, and the reviewer that remem
+> L3: **Rigour briefs your coding agent before it edits, using your team's own review history.**
+> L17: Works with Claude Code, Cursor and Codex: Claude Code is briefed automatically before each file's first edit; Curso
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e080c26597f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e4739293ee84` · [字段定义](../../DATASET.md)*

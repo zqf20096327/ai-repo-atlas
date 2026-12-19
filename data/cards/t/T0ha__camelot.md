@@ -2,9 +2,9 @@
 
 ⭐ 28 · Elixir · GPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/T0ha/camelot) · [官网](https://camelotai.tech) · 个人维护
 
-**给开发团队的看板式 AI 编码代理编排器**
+**自托管看板：让编码 Agent 在 GitHub issue 上干活，人审批每个计划**
 
-基于 Elixir/Phoenix LiveView 的自托管应用：在看板上创建或从 GitHub Issues 同步任务，由 Claude Code 或 Codex CLI 代理领取任务、生成计划，经人工批准后执行并开 PR，支持实时 WebSocket 会话流、PR 评审与 CI 失败处理。提供 6 阶段状态机、按项目的提示词模板（变量插值）、CLI 工具白名单、优先级调度与魔法链接登录。运行需 Elixir/OTP、PostgreSQL 及至少一种代理 CLI，通过 git clone 或 docker compose 部署。
+以看板形式调度多个编码 Agent CLI（Claude Code、Kimi Code、Codex、Antigravity），每个任务在独立容器中运行。Agent 从看板或 GitHub Issues 领取任务，先提交计划，用户批准后才写入代码并开 PR，合并需人工 review；运行按用量限额调度。提供实时会话流、按项目可定制的提示词模板、工具白名单权限。后端为 Elixir/Phoenix，要求 PostgreSQL；支持自托管，亦有免费公测的 Cloud 服务。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 看板 6 阶段工作流与优先级任务调度，可并行运行 Claude Code 与 Codex 代理
-- 代理先出计划、人工批准后才执行并开 PR 的人机协同流程
-- 按项目的提示词模板（{{variable}} 插值）与 CLI 工具白名单
-- 自托管：代码留在本地基础设施，PostgreSQL 自有服务器
+- human-in-the-loop：Agent 先出计划，批准后才写代码与合并
+- 多 Agent 并行调度，按用量限额排期，6 阶段工作流
+- GitHub 原生：issue 同步、PR 跟踪、CI 检查，合并后任务自动完成
+- 自托管部署，代码不离开本地基础设施
 
 ## 适用场景
 
-- 把编码任务交给 AI 代理执行并保留人工审批控制
-- 多项目并行调度多个编码代理并实时查看会话输出
-- 与 GitHub Issues/PR/CI 集成，PR 合并后任务自动完成
+- 让编码 Agent 后台处理我的 GitHub issue 积压任务
+- 团队希望所有 Agent 产出经人工审批后再合并
+- 在同一看板上并行运行多个编码 Agent
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: 2. **AI agents pick up tasks**, write a plan, and wait for your approval
-> L32: - **Multi-agent coordination** — Run Claude Code and Codex agents in parallel across projects. Priority-based task 
-> L130: - **Agent CLI** configs wrap a CLI tool (Claude Code or Codex) — executable, args, parser, runner image — configur
+> L16: 🏰 Camelot AI runs Claude Code, Kimi Code, Codex and Antigravity on your GitHub issues, each in
+> L18: you approve it. Runs are scheduled around your usage limits, and nothing merges
+> L31: 2. **AI agents pick up tasks**, write a plan, and wait for your approval
+> L39: - **Multi-agent coordination** — Run Claude Code, Kimi Code, Codex and Antigravity agents in parallel across projec
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `7cf54d426ef6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d20f0f85e794` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Go · MIT · 推送 2026-11-01 · [GitHub](https://github.com/belingud/gptcomet) · 个人维护 · 中文 README
 
-**用 LLM 自动生成 Git/SVN 提交信息并做代码审查的命令行工具**
+**为开发者用 LLM 自动生成 Git 提交信息与代码审查的 CLI**
 
-Go 编写的命令行工具 gmsg，读取代码 diff 后调用大语言模型生成简短或结构化（标题+摘要+详情）的提交信息，并对暂存 diff 输出 AI 代码审查与改进建议。支持 OpenAI、Gemini、Claude/Anthropic、Vertex、Azure、Ollama、Groq、Deepseek、通义千问等 20 余种 provider，也可通过 OpenAI 兼容接口接入 OpenRouter、SiliconFlow 等；提供 gmsg newprovider 交互式配置与 YAML 手动配置，prompt、模型、语言、温度等均可定制。同时兼容 SVN 仓库。
+GPTComet 是面向开发者的命令行工具，读取代码变更/diff 后调用大语言模型生成提交信息，并提供 AI 代码审查。关键机制：内置多种 provider 预设与 OpenAI 兼容回退，支持环境变量回退读取 API key、provider 切换与连通性测试、git prepare-commit-msg 钩子集成、敏感数据扫描（off/warn/redact/block）、富提交信息格式与多语言输出。支持 Git 与 SVN 仓库。通过 Homebrew、安装脚本或 pip 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Go 编写的命令行工具 gmsg，读取代码 diff 后调用大语言模型生
 
 ## 能力要点
 
-- 基于 diff 自动生成提交信息（含 rich 模板：标题+摘要+详情）
-- AI 代码审查（gmsg review），支持流式输出与管道输入
-- 支持 20+ LLM provider，含 Ollama 本地运行与 OpenAI 兼容接口
-- 支持 Git 与 SVN，输出语言与 prompt 可定制，支持提交标题翻译
+- 读取 diff 生成提交信息，支持 git hook 自动填充
+- 内置 30+ provider 预设及 OpenAI 兼容自定义回退
+- prepare-commit-msg 钩子集成与 provider 连通性测试
+- 敏感数据扫描模式（off/warn/redact/block）
 
 ## 适用场景
 
-- 我不想手写 commit message，让 AI 根据 diff 自动生成
-- 提交前让 AI 审查暂存代码并获得改进建议
-- 团队统一提交信息语言和格式（如中文、rich 模板）
+- 每次 git commit 时自动生成规范的提交信息
+- 对暂存区的 diff 做 AI 代码审查
+- 在多个 LLM provider 之间切换并测试连通性
+- 为 SVN 仓库生成提交信息
 
 ## 场景标签
 
-`代码审查` `AI 写作` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L28: - **Automatic Commit Message Generation**: GPTComet can generate commit messages based on the changes made in the c
-> L29: - **Intelligent Code Review**: Get AI-powered code reviews with actionable feedback and suggestions.
-> L34: - **Support for Multiple Providers**: GPTComet supports multiple providers, including OpenAI, Gemini, Claude/Anthro
+> L22: GPTComet is an AI-powered developer tool that streamlines your Git workflow and enhances code quality through autom
+> L35: - **Support for Multiple Providers**: GPTComet supports multiple providers, including OpenAI, Gemini, Claude/Anthro
+> L290: - `gmsg commit`: Generate commit message by changes/diff.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8bc9bd354991` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bc596b8c5d44` · [字段定义](../../DATASET.md)*

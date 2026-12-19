@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
 
-**斯坦福/约翰霍普金斯 SRT-H 手术机器人模型架构实现**
+**SRT-H 自主手术分层模型架构的实现库**
 
-lucidrains 对 Stanford / Johns Hopkins 提出的 SRT-H（A Hierarchical Framework for Autonomous Surgery via Language Conditioned Imitation Learning）模型架构的第三方实现，面向自主手术机器人场景，属于语言条件模仿学习与 Transformer 注意力机制的深度学习代码。README 标注 wip（开发中），当前内容仅为致谢与相关论文引用列表（SRT、ALOHA、ViTacFormer 等），未见安装命令、权重或使用示例。
+Stanford/Johns Hopkins 提出的 SRT-H（基于语言条件模仿学习的自主手术分层框架）模型架构实现。提供 FlowDAgger UI 命令行工具，可在任意 Gymnasium 环境中运行，并附带五个玩具手术模拟器环境（胆囊切除、阑尾切除、疝气等），内置 CPU 多视角渲染器用于分层策略的端到端测试；支持状态到视觉的 DAgger 蒸馏运行。仓库标注为进行中（wip），以引用文献形式给出相关论文。
 
 ## 筛选速览
 
@@ -20,23 +20,26 @@ lucidrains 对 Stanford / Johns Hopkins 提出的 SRT-H（A Hierarchical Framewo
 
 ## 能力要点
 
-- 实现 SRT-H 分层自主手术框架的模型架构
-- 语言条件模仿学习路线，面向手术机器人
-- README 明确标注 wip 开发中状态
+- SRT-H 分层手术策略模型架构实现
+- srt-dagger 命令行工具，兼容任意 Gymnasium 环境
+- 五个玩具手术模拟环境与 CPU 多视角渲染器
+- 支持状态到视觉的 DAgger 蒸馏（--distill_from_state）
 
 ## 适用场景
 
-- 复现 SRT-H 论文的模型结构用于研究
-- 在手术机器人模仿学习方向上做实验参考
+- 复现 SRT-H 论文的分层模仿学习策略
+- 在模拟手术环境中做策略蒸馏与端到端测试
+- 基于 Gymnasium 环境运行 FlowDAgger 人类在环训练
 
 ## 场景标签
 
- · 领域:机器人/具身智能
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Implementation of the model architecture for SRT-H out of Stanford / Johns Hopkins
-> L15:     title   = {SRT-H: A Hierarchical Framework for Autonomous Surgery via Language Conditioned Imitation Learning},
+> L25: Toy Nim mockup environments (`cholecystectomy`, `appendectomy`, `inguinal_hernia`, `ventral_hernia`, `suturing`) wi
+> L59:     title   = {SRT-H: A Hierarchical Framework for Autonomous Surgery via Language Conditioned Imitation Learning},
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `dfc80a139486` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `afd14999919f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/w-partners/Wbrowser) · 组织维护 · 中文 README
 
-**让 AI 助手驱动你已登录 Chrome 的 CLI/MCP 工具**
+**让 AI 助手驱动你已登录的 Chrome，跨平台 MCP 就绪**
 
-面向使用 AI 助手的用户的浏览器自动化工具：在用户手动登录一次的专用 Chrome 配置中，通过终端命令或 MCP 让 agent 在独立标签页中浏览、读取和点击已登录站点，agent 不接触密码。提供 AES-256-GCM 本地加密密码库（仅引擎读取）、`wb take` 手动移交标签页、无人值守任务拒绝提交/支付/删除类操作等机制。以脚本安装（curl/setup.sh）或 git clone + npm 方式部署，注册为本地 stdio MCP 服务器，支持 Windows/macOS/Linux/WSL。
+一个终端 CLI/MCP 服务器：用户手动在专用 Chrome 配置中登录一次，之后 AI 助手或终端可在该已登录的真实 Chrome 窗口中打开标签页、读取屏幕、点击元素，实现登录态下的浏览自动化。支持 Windows/macOS/Linux/WSL；通过 MCP stdio 注册到助手，提供加密 vault 存凭据（引擎读取，模型不接触密码）；不复制用户数据，仅持有会话 cookie。限制：Chrome 调试端口无认证，同用户任意进程可接入；Chrome 136+ 需专用配置手动登录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 驱动用户已登录的系统 Chrome，非 headless 新浏览器、不复制配置文件
-- 本地 stdio MCP 注册，agent 以独立标签页操作且不接收密码/cookie 值
-- AES-256-GCM 加密密码库，仅引擎读取，AI 不可见
-- `wb take <#>` 将用户当前标签页移交给 agent 接续操作
+- 驱动用户已手动登录的真实 Chrome 窗口，会话持久化
+- MCP stdio 本地注册，支持 Claude CLI 等助手运行时
+- 本地加密 vault（AES-256-GCM）存凭据，模型不接触密码
+- 支持 Windows/macOS/Linux/WSL 与无头服务器模式
 
 ## 适用场景
 
-- 让 AI 助手访问登录墙后的邮箱、看板和内部系统
-- 把繁琐到一半的页面交给 agent 从当前状态继续
-- 通过终端命令驱动自己已登录的 Chrome 完成自动化
+- 让 AI 助手操作我已登录的邮箱、后台或内部系统
+- 把手工做到一半的标签页交给 AI 接着完成
+- 在无头服务器上自动化带登录态的浏览任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L196: It checks what you have, clones, installs, puts `wb` on your PATH, installs the agent
-> L197: skill **and registers wbrowser as an MCP server** so your assistant both knows the tool
-> L101: After that, your terminal (or your AI assistant) can drive that exact window — already
+> L8: Wbrowser gives it a seat at **a real Chrome that you sign into once, by hand.**
+> L196: skill **and registers wbrowser as an MCP server** so your assistant both knows the tool
+> L201: 🔵 The MCP registration is **local stdio** — no port, no token, no network exposure; only
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a2fa0d01eb3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fe30c73cc1a5` · [字段定义](../../DATASET.md)*

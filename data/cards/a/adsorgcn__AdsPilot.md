@@ -2,15 +2,15 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adsorgcn/AdsPilot) · [官网](https://ilang.ai) · 个人维护 · 中文 README
 
-**广告联盟 SEM/PPC 投放基座与插件，交给自有 Agent 无人值守运行**
+**供自己的 Agent 无人值守运行 SEM 与联盟广告投流的基座加插件**
 
-将搜索广告（Google Ads）与广告联盟（CJ、Impact）投放能力拆成主干加插件：主干含 Agent 适配、开局、落地页、判断（f_v5 冻结）、归因对账与无人值守循环，插件封装对外 API 调用。通过 39 个 JSON/MCP 工具与 npm 包 `adspilot` 供 DeepSeek Harness、Claude Code 等 MCP 客户端调用；脚本仅用 Python 标准库，无后台与账号系统。写入外部平台须显式 `--apply` 且配置布尔开关同时开启。合规姿态声明：单账号、不模拟点击、凭据零留存。
+把搜索广告（SEM/PPC）与广告联盟（CJ、Impact）投放能力做成基座加插件结构：主干由 iLang 写的使用方法与纯 Python 标准库脚本组成，提供 39 个 JSON/MCP 工具与 DeepSeek Harness 插件组合包 `adspilot`；对外部 API 说话的部分拆为插件（Google Ads、CJ、Impact、Cloudflare、关键词、IP 情报）。判断层按冻结的 f_v5 对 11 维向量算出 M1-M8，输出为建议而非闸门，写门控要求显式 `--apply` 与配置布尔双开关。人只在 KYC、付款、申诉三处出现。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 39 个标准 JSON/MCP 工具，CLI 与 MCP 共用同一接口
-- iLang v5 判断层输出 M1–M8 建议，仅 M1/M2 自动执行
-- 双开关写门控（--apply 且配置布尔 true）控制外部写入
-- Google Ads、CJ、Impact、Cloudflare 插件均有真实账号实测记录
+- 39 个标准 JSON / MCP 工具与 DeepSeek Harness 插件组合包 `adspilot`
+- iLang v5 协议实现：11 维向量 + 冻结 f_v5 计算出 M1-M8 建议
+- 主干/插件解耦：主干不依赖外部服务，加平台只加目录不改主干
+- 双开关写门控：显式 --apply 且配置布尔 true 才允许外部写入
 
 ## 适用场景
 
-- 让自有 Agent 在本人 Google Ads 与 CJ/Impact 账号上每日跑投放循环
-- 拉取点击与佣金明细做 gclid 级归因对账并回传转化
-- Cloudflare 一键搭建落地页与追踪跳转
+- 让 Claude Code/DSH 等 Agent 在自己账号上无人值守跑 Google Ads 与 CJ/Impact 投放
+- 自动把联盟佣金按 gclid 与关键词对账并把转化灌回 Google Ads
+- 按 SOUL 规则自动做降价、暂停、预算调整等日常投放决策
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **开源、免费。** 把整套搜索广告（SEM / PPC）与广告联盟（CJ、Impact）投放能力做成基座加插件，交给你自己的 Agent（DeepSeek Harness、Claude Code、Codex、Cursor、Open
 > L13: AdsPilot 反过来，是「你的 Agent 替你干活」。仓库里没有一个要编译的程序、没有后台、没有账号系统。它是一套写给 Agent 看的使用方法，加一组只用 Python 标准库的小脚本（同时提供 39 个标准 JSON /
+> L17: 能跑起来是主干保证的；跑得好不好取决于 SOUL。SOUL 是所有判断规则和阈值的集合，仓库自带一个通用默认 SOUL，本地、开源、零成本。每到要做决定的地方（选哪个 offer、要不要上线、今天加预算还是暂停、这个词要不要停、转
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `d92940718824` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dc9d34fedc83` · [字段定义](../../DATASET.md)*

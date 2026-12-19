@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/madara88645/Compiler) · [官网](https://prcompiler.com/) · 个人维护
 
-**离线提示词编译器：模糊请求→结构化提示词/执行计划/策略与 PR 合并检查**
+**把模糊需求编译为结构化提示词与可检验工作流的开发者工具**
 
-面向开发者的提示词工程与工作流工具：将模糊请求编译为 System/User Prompt、执行计划、扩展提示词、策略层（风险级别/允许工具/数据敏感度）与就绪红绿灯检查；附带 PR Safety 层，粘贴 AI-agent PR 即给出 merge/hold/split/rebase 裁决与信号报告。核心管线离线确定性运行、无需 API key，由 1,700+ 测试锁定；云端功能可选经 OpenRouter。另含 Agent/Skill 生成器、Claude Agent Packs（beta）与 MCP 工具导出。限制：Agent Packs 处于 beta，生成物需人工审查。
+面向 AI agent 使用者的提示词工程工具：将粗略请求整理为 Prompt/Context/Skill 三层 brief，编译为可审查的提示词、系统指令与执行计划；配套 Agent Lab 记录并对比带/不带上下文与技能时的回复，用成功检查项（含排除与人工核验标记）评分，支持 token 估算、基准对比、PR 安全审查与 MCP/agent 文件导出。可用 Rules only 无模型离线运行，也可连接 25 家提供商、ChatGPT 计划或本地模型。
 
 ## 筛选速览
 
@@ -12,34 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 离线确定性编译管线，无需 API key 与网络
-- PR Safety 给出 merge/hold/split/rebase 合并就绪裁决
-- 按步骤调度探索模式（explore/decide/execute/verify）
-- Agent/Skill 生成器可导出 Claude SDK、LangChain、FastMCP 代码
+- 三层 brief（Prompt/Context/Skill）编译为提示词、系统指令与计划
+- Agent Lab 按 4 类短语检查项对比有无上下文/技能的回复效果
+- 连接方式：25 家提供商 API、ChatGPT 计划、Ollama/LM Studio 本地模型
+- Rules only 模式无需 API key，附 CLI 工具 prcompiler
 
 ## 适用场景
 
-- 把模糊需求整理成可直接粘贴 LLM 的结构化提示词
-- 合并 AI-agent PR 前获取确定性的合并就绪评估
-- 快速生成 Claude Code 项目约定与 MCP 工具脚手架
+- 测试项目上下文与技能文件对 agent 回答质量的实际影响
+- 把会议记录整理为决策与待确认问题的结构化 brief
+- 审查 pull request 是否符合既定任务与验收标准
 
 ## 场景标签
 
-`提示工程` `代码生成` `代码审查` · 领域:Agent 开发
+`提示工程` `工作流自动化` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: **Prompt Compiler** turns vague requests into structured prompts, execution plans, and policy-checked workflows — so
-> L20: **Compile a request.** Type any request — a feature idea, a bug report, a research question — and Prompt Compiler p
-> L29: The core pipeline is **offline and deterministic** — compilation needs no API key and no network — and is locked in
+> L3: **Find out which instructions actually help your agent.** Write the task once. Test it with and without project cont
+> L51: |Turn a rough request into a reviewable brief|Compiler|Compiled prompt|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `620bd0d34427` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cb1fcaa24a42` · [字段定义](../../DATASET.md)*

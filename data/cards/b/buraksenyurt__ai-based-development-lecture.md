@@ -1,10 +1,10 @@
 # buraksenyurt/ai-based-development-lecture
 
-⭐ 33 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 组织维护
+⭐ 33 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 个人维护
 
 **面向本科生的 AI 辅助软件开发课程讲义与示例代码库**
 
-土耳其语课程仓库，属 Sektör Kampüste 项目，为本科系学生开设的「AI 辅助软件开发」课程提供文档与示例应用。分两部分：第一部分讲授传统软件开发基础（异常处理、测试、架构、分布式系统等 8 章）；第二部分讲授如何结合现代 AI 工具开发软件，覆盖 RAG 与本地知识库搭建、MCP server 编写、自定义 Agent 与 Skill、Agentic Coding、LoRA 微调、AI 安全与反模式等 12 章。每章附课程目标说明与示例标签，另含复习指南、术语表、期末样卷等资料。
+土耳其语课程仓库（Sektör Kampüste 项目），面向本科专业开设的 AI 辅助软件开发课程。内容分两部分：第一部分覆盖 SDLC、异常处理、日志观测、代码质量、测试、架构与分布式系统等软件工程基础；第二部分讲授 RAG（Qdrant/LM Studio 本地实现）、MCP Server 开发、自定义 Agent/Skill/Plugin、Agentic Coding、LoRA 微调、AI 安全与反模式等主题，并给出章节与 apps/ 目录示例工程的映射表及课程指南、词汇表、期末样卷等附加材料。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 课程分传统软件基础与 AI 辅助开发两部分共 20 章
-- 第二部分覆盖 RAG、MCP server、Agent/Skill、LoRA 微调等主题
-- 示例使用 .NET、Python、Node.js、Docker、Qdrant、LM Studio 等工具
-- 附安全提示：prompt 中的敏感数据风险、AI 生成代码审查、token 成本
+- 20 章课程结构：软件工程基础 + AI 辅助开发两大板块
+- 含 RAG（Qdrant/LM Studio）、MCP Server、LoRA 微调等动手实验
+- 章节与 apps/ 示例代码的映射表
+- 提供课程指南、术语表、期末样卷与安全注意事项
 
 ## 适用场景
 
-- 学习 RAG、MCP、Agentic Coding 等 AI 开发概念
-- 参考课程示例在 .NET/Python 项目中实践 AI 辅助开发
-- 了解 AI 开发中的安全风险与常见反模式
+- 高校开设 AI 辅助软件开发课程时参考讲义与示例
+- 按章节学习 RAG、MCP、Agent 等工程实践并跑配套示例
+- 了解 AI 编码工具的安全风险与常见反模式
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: Sektör Kampüste projesi kapsamında lisans bölümleri için açılan derse ait doküman ve örnek uygulamaların yer aldığı 
 > L5: Ders iki eksen üzerinde ilerler. İlk kısımda geleneksel temel yazılım geliştirme konuları *(hata yönetimi, kod kalit
+> L21: ## Kısım II: Yapay Zeka ile Yazılım Geliştirme
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `df3a1ab9d312` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2cad725eb277` · [字段定义](../../DATASET.md)*

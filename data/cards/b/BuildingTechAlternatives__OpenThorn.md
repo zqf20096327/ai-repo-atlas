@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · 推送 2026-10-31 · [GitHub](https://github.com/BuildingTechAlternatives/OpenThorn) · [官网](https://www.openthorn.app) · 个人维护
 
-**浏览器端 BYOK AI 建站工具：自带 API key 生成并部署网站**
+**BYOK AI 建站工具：用自有 API key 生成并部署完整网站**
 
-免费开源的 BYOK（自带密钥）AI 应用构建平台：用户用自然语言描述需求，AI agent 生成完整代码，在浏览器内用 esbuild-wasm 实时预览，并一键部署到 Cloudflare Pages。平台本身免费，用户直接向 12 家 AI 提供商（OpenAI、Anthropic、Gemini、Ollama 等）按 token 付费，无订阅。API 密钥以 AES-256-GCM 加密存储，支持多提供商自动降级切换、实时协作与完整代码导出。自托管需 Node.js 20+、Supabase、Cloudflare 与 Vercel 账号。
+浏览器内的 BYOK AI 应用构建器：用自然语言描述需求，AI agent 生成完整代码，经 esbuild-wasm 在浏览器中实时预览，并可一键部署到 Cloudflare Pages。平台本身免费，用户自带 12 家提供商的 API key，按原始 token 费率直接向提供商付费，无订阅与加价。代码可随时完整导出；多提供商限流时自动切换。自托管需 Node.js 20+、Supabase、Cloudflare 与 Vercel 项目。README 声明项目已延续为 NixSite。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- BYOK 模式：接入 12 家 AI 提供商，用户直接向提供商付费
-- 浏览器内 esbuild-wasm 实时预览，无服务器往返
-- 一键部署 Cloudflare Pages，用户无需自有 Cloudflare 账号
-- 提供商限流时 agent 自动切换并继续运行
+- 12 家 AI 提供商接入，含本地 Ollama
+- esbuild-wasm 浏览器内实时预览，无服务端构建等待
+- 生成代码随时完整导出，无付费墙
+- AES-256-GCM 加密存储 API key，多提供商自动降级切换
 
 ## 适用场景
 
-- 用自然语言生成并部署完整网站，不想付平台订阅费
-- 已有 OpenAI/Anthropic 等 API key，按 token 直接付费建站
-- 配合 Gemini/Groq 免费额度或本地 Ollama 以 $0 成本构建
+- 用自有 API key 以按量付费方式生成网站
+- 想完整拥有并导出 AI 生成的源代码
+- 搭配免费额度或本地 Ollama 以零成本搭建站点
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: OpenThorn is a BYOK (bring-your-own-key) AI app builder. Describe what you want in plain language; the AI agent writ
-> L24: - **12 AI providers** — OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, xAI, Perplexity, OpenRouter, Oll
+> L11: OpenThorn is a BYOK (bring-your-own-key) AI app builder. Describe what you want in plain language; the AI agent wri
+> L27: - **12 AI providers** — OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, xAI, Perplexity, OpenRouter, Oll
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a9daf8169c31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `655428d3ead3` · [字段定义](../../DATASET.md)*

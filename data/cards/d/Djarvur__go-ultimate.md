@@ -2,44 +2,44 @@
 
 ⭐ 33 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Djarvur/go-ultimate) · [官网](https://github.com/Djarvur/cc-mplace) · 个人维护
 
-**面向 AI 编码代理的 Go 开发技能包（SKILL.md 格式）**
+**面向编程 agent 的 Go 开发技能包：给 Go 任务提供架构与规范指引**
 
-将多个 Go 技能、Google/Uber 风格指南与 agent/MCP 实践文档合成为一个 SKILL.md 格式的技能，供 Claude Code、Codex、Cursor、Copilot CLI、OpenCode 等 harness 使用。触发后检测项目 Go 版本、按决策树路由项目类型（CLI/库/服务/MCP server/AI agent），加载对应 references 深度文档并给出代码审查清单；通过显式优先级梯子解决规则冲突。v0.15.0，MIT 许可，各 harness 提供插件清单或手动安装路径。
+将四个通用 Go 技能、四个 agent/MCP 来源、Google 与 Uber 风格指南及生产实践来源合成为一个 SKILL.md 格式的 agent 技能。按项目类型（CLI/库/后端服务/MCP server/AI agent）经决策树路由到对应架构、约定与评审清单，含九条核心原则与显式冲突优先级。提供按需加载的参考文档、项目模板、evals 及上游漂移检查脚本，通过各 harness 的插件市场或复制文件方式安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- SKILL.md + 按需加载的 references 渐进式披露结构
-- 项目类型决策树路由与九条不可协商原则
-- 每个受支持 harness 提供插件清单安装路径
-- 带上游漂移检查脚本（check-source-versions.sh）
+- 按项目类型决策树路由到对应架构与评审清单
+- 九条非协商原则与显式优先级解决规则冲突
+- 提供各 harness 的插件清单与市场安装路径
+- source-versions.json 脚本检测上游来源漂移
 
 ## 适用场景
 
-- 让 AI 编码代理按统一架构规范编写 Go 项目
-- 生成 MCP server 或 AI agent 的 Go 项目脚手架
-- 对 Go 代码做结构化审查与生产就绪检查
+- 让 Claude Code 等 agent 按 Go 项目类型加载对应架构与规范
+- 编写或评审 Go 代码时获取统一的规则与清单
+- 为 MCP server 或 AI agent 类 Go 项目套用模板与 CI 工作流
 
 ## 场景标签
 
-`代码生成` `代码审查` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: A single, opinionated AI agent skill for writing the best Go programs — synthesized from four general-Go skills, fou
 > L5: > **Status:** v0.15.0. Designed for Claude Code, Codex, Cursor, Grok Build, GitHub Copilot CLI, OpenCode, Hermes Age
-> L23: go-ultimate ships a plugin manifest per harness (see the repo root), so the same skill installs natively on each. I
+> L13: |`skills/go-ultimate/SKILL.md`|The skill itself — when it applies, the non-negotiable principles, the project-type 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `99f613488945` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f39046ca7f1c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AndyShaman/senior-fable) · [官网](https://ai-handler.com/#senior-fable) · 个人维护
 
-**Claude Code 插件：让顶级模型当技术主管，廉价子代理干活**
+**Claude Code 插件：贵模型做决策，便宜子代理干活省 token**
 
-面向 Claude Code 的多代理编排插件：会话中的顶级模型承担分解、架构、争议决策与最终综合，其余工作路由给更便宜的子代理——实现者做功能级编码、worker 做机械任务、只读 investigator 做长线调查、独立 reviewer 审查成品。子代理在独立上下文窗口运行并只返回结论，以节省顶级模型的使用额度并保护主上下文。角色默认映射到 opus/sonnet 别名，可通过 CLAUDE.md 的 roster 块按角色覆盖模型与 effort；要求会话本身运行在最强档模型上。
+Senior Fable 是一个 Claude Code 插件，将顶层会话模型设为 tech lead，负责任务分解、架构与最终综合，把常规编码路由给 implementer、机械工作给 worker、长调查给只读 investigator，完成的工作由独立 reviewer 审查。核心机制包括 writer–verifier 分离、盲审、规范携带用户原话、子代理独立上下文窗口、effort 分级与名单可经 CLAUDE.md 覆盖。要求会话运行顶层模型，通过插件市场命令安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 编排者–工作者模式：lead/implementer/worker/investigator/reviewer 五角色分工
-- 子代理独立上下文运行，仅返回提炼结论
-- observer 角色在 harness 层禁用 Write/Edit，执行写作者–验证者分离与盲审
-- 通过 CLAUDE.md roster 块按角色覆盖模型与 effort，无需 fork
+- orchestrator–worker 模式：子代理独立上下文，只返回结论
+- writer–verifier 分离与盲审机制，reviewer 无文件编辑权限
+- 角色名单可经 CLAUDE.md 覆盖，effort 可按角色设置
+- prompt cache TTL 内复用运行中代理
 
 ## 适用场景
 
-- 在 Claude Code 中让昂贵模型只做判断、便宜模型做执行以节省额度
-- 长调查任务交给只读子代理，避免污染主对话上下文
-- 跨角色独立审查已完成的代码改动
+- 在 Claude Code 中减少顶层模型的 token 消耗
+- 让调查和审查在独立上下文中进行避免污染主对话
+- 跨模型家族获得独立审查意见
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L5:  Claude Code plugin
 > L9: **Senior Fable** is a Claude Code plugin that turns your top-tier session model into a **tech lead**: it keeps decom
-> L20: Senior Fable fixes both with an orchestrator–worker pattern: subagents run in their own context windows and return 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `04f5d24ca26c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `75cee89b33f8` · [字段定义](../../DATASET.md)*

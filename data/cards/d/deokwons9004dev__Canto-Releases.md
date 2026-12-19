@@ -1,10 +1,10 @@
 # deokwons9004dev/Canto-Releases
 
-⭐ 29 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/deokwons9004dev/Canto-Releases) · [官网](https://lonelyduck.io/canto) · 个人维护 · 中文 README
+⭐ 29 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/deokwons9004dev/Canto-Releases) · [官网](https://lonelyduck.io/canto) · 个人维护
 
-**在 Mac 本地运行 AI 的私人笔记本：带引用问答、研究与会议记录**
+**Mac 上的私有 AI 笔记本：本地运行 AI 的笔记与会议转写**
 
-macOS 笔记本应用，AI 模型在 Mac 本地运行：在任意笔记旁提问并得到带编号引用的回答，点击引用可跳转原文；研究报告带证据台账（每条声明及来源与置信度）；会议在本机转写为含摘要、决策与行动项的笔记。笔记存储于本机加密数据库，出网功能在设置中逐项列出并各有开关。支持接入 Ollama、LM Studio、llama.cpp 服务或 OpenRouter。免费版覆盖单机核心功能，Pro 为一次性付费解锁深度研究、会议等功能。要求 Apple silicon（M1+）、macOS 14+、8GB 以上内存，8GB 机型运行 Small Mac 模式。专有软件，通过 dmg 安装。
+一款在 Mac 本地运行 AI 的笔记本应用：笔记旁提问并返回带编号引用的回答，研究报告列出每条声明及其来源与置信度，会议音频在本机转写并生成摘要、决定与行动项。笔记存于本机加密库；内置模型按芯片与内存推荐，也可接入 Ollama、LM Studio、oMLX、llama.cpp server 或 OpenRouter。限制：仅支持 Apple silicon（M1+）、macOS 14+，会议转写需 macOS 26，本地模型需另行下载数 GB。Free 覆盖单机全部功能，Pro 为一次性买断。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@ macOS 笔记本应用，AI 模型在 Mac 本地运行：在任意笔记旁提问
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 全程在 Mac 本地运行，回答带编号引用并可跳转原文
-- 研究报告附证据台账：每条声明的支持与反对来源及置信度
-- 会议在本机转写并生成摘要、决策、行动项
-- 模型按芯片与内存推荐，支持 Ollama/LM Studio/llama.cpp/OpenRouter
+- 回答与研究笔记带证据台账：每条声明列出来源、反证与置信度
+- 会议音频在本机转写并生成摘要、决定与行动项
+- 按芯片与内存推荐模型，可接入 Ollama/LM Studio/oMLX/llama.cpp server/OpenRouter
+- 列出所有会外发数据的功能并逐项提供开关
 
 ## 适用场景
 
-- 在笔记旁直接提问并获得有出处的回答，核查信息来源
-- 自动生成会议纪要（摘要、决策、行动项），数据不出 Mac
-- 用本地模型做研究并生成带证据台账的报告
-- 从 Apple Notes、Evernote、Obsidian 等迁移并统一管理笔记
+- 在本地 AI 下写研究笔记并核验回答出处
+- 会议全程不出 Mac 的转写与纪要整理
+- 从 Apple Notes、Evernote、Obsidian 等迁移笔记到加密库
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ macOS 笔记本应用，AI 模型在 Mac 本地运行：在任意笔记旁提问
 
 ## 证据(README 行号)
 
-> L6:  Notes, cited answers, research and meetings, with the AI running on your Mac.
-> L23: Canto is a notebook where the AI runs on your Mac. Ask a question beside any note and the answer cites the passage 
+> L22: Canto is a notebook where the AI runs on your Mac. Ask a question beside any note and the answer cites the passage 
+> L50: Canto recommends a model for your Mac by its chip as well as its memory, tells you how long things will take, and p
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2833b849827f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ca2cc4f2fbaa` · [字段定义](../../DATASET.md)*

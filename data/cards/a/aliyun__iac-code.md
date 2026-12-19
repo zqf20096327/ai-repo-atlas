@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/aliyun/iac-code) · [官网](https://aliyun.github.io/iac-code/) · 组织维护 · 中文 README
 
-**阿里云基础设施即代码 AI 助手：自然语言生成与部署 ROS/Terraform**
+**阿里云 IaC 助手：自然语言生成 ROS/Terraform 基础设施代码**
 
-面向阿里云用户的 IaC 助手，通过自然语言交互规划云架构、编写 ROS 与 Terraform 模板、估算成本、操作资源栈并部署云资源。提供三种形态：无需 Python 环境的桌面应用（macOS/Windows/Linux 安装包）、Python 3.10+ 的 CLI（交互式 REPL、一次性 prompt、stdin）与本地 Web 应用（pip 安装 http extra 后启动，仅回环地址访问）。首次使用需在 /auth 中配置 LLM 提供商与云服务凭证；Windows 需要 Git Bash。另提供可接入兼容 agent 的 Agent Skill 包。
+面向云基础设施的 AI Infrastructure as Code 助手，通过自然语言交互生成与操作阿里云 ROS 和 Terraform 工作流，支持规划云架构、估算成本、操作资源栈、部署阿里云资源。提供三种形态：原生桌面应用（免 Python/pip/终端配置）、pip 安装的 CLI 与本地 Web 应用（Python 3.10+，默认 127.0.0.1:8766 回环访问），以及可下载的 Agent Skill 包接入兼容 agent。使用前需配置 LLM provider 与阿里云凭证；Windows 需安装 Git Bash 供工具执行环境使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 自然语言交互生成与部署 ROS/Terraform 模板
-- 桌面应用（dmg/exe/AppImage/deb）与 CLI、Web 应用共享同一引擎与会话
-- CLI 支持交互式 REPL、一次性 prompt 与 stdin 输入
-- 提供可接入兼容 agent 的 Agent Skill 包
+- 支持阿里云 ROS 与 Terraform 两类工作流
+- 桌面应用免 Python/pip/终端配置，支持签名自动更新
+- CLI、Web 应用、Agent Skill 三种使用形态
+- 非交互模式支持 --prompt 与 stdin 一次性输入
 
 ## 适用场景
 
-- 用自然语言在阿里云创建 VPC、ECS、OSS 桶等资源
-- 编写与操作 ROS 或 Terraform 模板并估算成本
-- 在 agent 对话中规划与部署阿里云架构
+- 用自然语言生成 VPC、ECS 等阿里云基础设施代码
+- 通过 agent 对话部署和操作阿里云资源栈
+- 本地 Web 界面管理 IaC 项目与会话
 
 ## 场景标签
 
-`AI 助手` `代码生成` · 领域:编码与开发
+`代码生成` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  AI-powered Infrastructure as Code assistant for cloud infrastructure through natural language interaction. Currentl
-> L88: Add IaC Code to a compatible agent to plan cloud architectures, work with ROS or Terraform templates, estimate cost
+> L47: Run `iac-code` in a terminal to start the local Web app and open your browser. On first use, configure the LLM prov
+> L75: Add IaC Code to a compatible agent to plan cloud architectures, work with ROS or Terraform templates, estimate cost
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `68af46913c8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1be3b0985317` · [字段定义](../../DATASET.md)*

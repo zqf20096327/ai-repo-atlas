@@ -1,10 +1,10 @@
 # ant-research/awesome-mllm-guardrails
 
-⭐ 47 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ant-research/awesome-mllm-guardrails) · 组织维护 · 中文 README
+⭐ 47 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ant-research/awesome-mllm-guardrails) · 组织维护
 
-**面向从业者的 LLM/MLLM 安全护栏资源清单**
+**面向安全实践者的 LLM/MLLM 护栏资源策展清单**
 
-一份按从业者工作流程组织的开源清单：覆盖文本、多模态与 AI Agent 三个领域的安全护栏资源，包括安全基准、数据集、护栏模型、越狱攻击方法、评估套件与部署框架，并附热点事件动态跟踪（收录 NeurIPS/OWASP/信通院等发布的安全相关进展）。条目以表格形式列出论文、会议、模态标注与数据集/代码链接。欢迎通过 issue 或 PR 提交补充条目。README 提供英文与中文双语版本。
+按实践者工作流组织的 AI 安全护栏资源地图：覆盖文本、多模态、Agent 三个目标域，收录基准测试、数据集、护栏模型、攻击方法、评估套件与部署框架等条目，并为每条标注论文出处、会议年份、模态类型与链接。清单持续更新热点事件（如新发布的安全护栏模型），欢迎社区通过 issue 与 PR 补充条目。README 为英文/中文双语，内容以文献条目表格为主，本身不含安装或运行步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按使用流程组织：选领域→选数据集→选护栏基线→对抗测试→接入运行时
-- 条目带模态标注（文本/图像/视频/音频/多模态/对话）
-- 收录基准、数据集、护栏模型、攻击方法、评估工具与部署框架六类资源
-- Hot Events 板块持续更新行业安全发布动态
+- 按选型工作流组织：选域→选数据集→选护栏基线→测攻击→接入运行时
+- 条目覆盖 benchmarks、datasets、guard models、攻击方法、评估套件、部署框架
+- 每条标注模态（[T]/[I]/[V]/[A]/[M]/[D]）、会议年份与论文/数据集链接
+- 维护热点事件时间线，追踪护栏领域新发布资源
 
 ## 适用场景
 
-- 为 LLM 应用选型安全护栏模型和数据集
-- 查找越狱攻击与红队测试的评估基准
-- 调研多模态安全方向的论文与开源工具
+- 为 LLM 应用选型内容安全护栏时查找基准与数据集
+- 调研越狱攻击与红队测试的已有工作
+- 构建多模态安全评估时检索相关评测套件
 
 ## 场景标签
 
-`精选清单` `模型评测` · 领域:评测与运维
+`精选清单` `科研工具` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: A curated map of recent **LLM, MLLM, and AI Agent safety guardrail** resources: benchmarks, datasets, guard models, 
-> L9: Contributions are welcome. If you find missing papers, datasets, models, or tools, please open an issue or submit a 
-> L46: |Benchmark|Paper|Venue & Year|Modality|Description / Highlights|Links|
+> L40: ## 📊 Benchmarks & Datasets
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8030ea478725` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b450bed1bc1b` · [字段定义](../../DATASET.md)*

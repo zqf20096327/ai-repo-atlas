@@ -2,15 +2,15 @@
 
 ⭐ 32 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
 
-**给 Home Assistant 用户的圆形 AMOLED 语音卫星固件**
+**为 ESP32 圆屏板卡提供带表情显示的 Home Assistant 语音卫星固件**
 
-面向 Waveshare ESP32-S3-Touch-AMOLED-1.75 开发板的 ESPHome 固件，把 Home Assistant Assist 语音助手以带屏设备形式呈现：唤醒词监听（本地 micro_wake_word 或 HA 侧）、状态可视化（麦克风/波点/均衡器/表情脸）、待机时钟与表盘、语音定时器倒计时环、点击事件与提示图标。语音处理管线（Whisper/Piper 或 LLM 对话代理）由 Home Assistant 决定，固件不参与。浏览器刷机、通过 HA 实体与蓝图配置，德语回复的启发式检测仅匹配德语词。
+面向 Waveshare ESP32-S3-Touch-AMOLED-1.75 板卡的 ESPHome 固件：把 466×466 圆形 AMOLED 触屏做成 Home Assistant 语音卫星，用屏幕元素与可选动画脸展示监听/思考/回复状态。唤醒词本地运行（含自带的德语 Hey Lumi 模型）；语音处理管线完全由 Home Assistant Assist 决定，可走本地 Whisper/Piper 或 Claude 等语言模型，固件无需改动。设备无自有 Web UI、无云、无 App，通过浏览器 ESP Web Tools 刷写，后续更新在 HA 内一键完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 唤醒/思考/回复各阶段在 466×466 AMOLED 上可视化，可选动画表情脸
-- 唤醒词引擎本地（micro_wake_word）或 HA 侧可切换，无需重启
-- 语音定时器：屏幕边缘倒计时环，剩余时间暴露为 HA 文本传感器
-- 浏览器 ESP Web Tools 一键刷机，后续更新经 HA Updates 完成
+- 监听/思考/回复各阶段以颜色元素与动画脸在屏幕呈现
+- 德语本地唤醒词 Hey Lumi，设备端完全本地运行
+- 全部设置（方向/亮度/唤醒词/静音等）均为 Home Assistant 实体
+- 浏览器直接刷写（ESP Web Tools），OTA 更新经 HA Updates 完成
 
 ## 适用场景
 
-- 为 Home Assistant 添加带屏幕的语音卫星设备
-- 用语音控制设备并以屏幕查看状态、测量值与定时器
-- 利用蓝图在屏幕/扬声器上推送门铃、漏水等事件提示
+- 在桌面放一个带表情的语音卫星控制智能家居
+- 德语环境下用 Hey Lumi 唤醒词做本地语音交互
+- 通过 HA 实体把设备事件接入自定义自动化
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: **A Home Assistant Voice Satellite with a face.**
 > L43: How a request is processed — fully local (Whisper, Piper) or via a
 > L44: language model like Claude as the conversation agent — is decided entirely
-> L45: by the Assist pipeline in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `7a93dbb4fb24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `050fafc42371` · [字段定义](../../DATASET.md)*

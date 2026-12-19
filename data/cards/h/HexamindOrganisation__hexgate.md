@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HexamindOrganisation/hexgate) · [官网](https://hexgate.ai) · 组织维护
 
-**AI agent 工具调用的运行时授权与审计 SDK**
+**为 AI agent 提供工具调用级运行时授权与审计的 SDK**
 
-面向 AI agent 开发者的 Python 授权基础设施：在每次工具调用时依据调用者角色与参数做出 allow/deny/approval-required 的类型化 Decision，决策记录进审计日志。提供框架适配器（OpenAI Agents、LangChain/LangGraph、Google ADK、Pydantic AI）以包裹既有 agent，支持本地 YAML/WASM bundle 离线运行，或接入可选的 Hexgate 平台（FastAPI 控制面 + React 面板，云托管或自托管）下发签名 WASM 策略。策略可在无模型、无 API key 的情况下离线测试。
+Hexgate 提供 AI agent 的运行时授权基础设施：在每次工具调用时按调用者身份、角色与参数判定 allow/deny/approval-required，并将决策记录到审计日志。包含 Python SDK（可包装既有 agent 或原生构建）与可选平台（FastAPI 控制面板 + React 仪表盘，支持 Cloud 托管或自托管，签发 WASM 策略包）。提供 OpenAI Agents、LangChain/LangGraph、Google ADK、Pydantic AI 框架适配器与 MCP server 包装，支持本地 YAML 策略离线测试。MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 每次工具调用产出类型化 Decision（allow/deny/approval-required）并写入审计日志
-- 支持 OpenAI Agents、LangChain/LangGraph、Google ADK、Pydantic AI 框架适配
-- 本地 YAML/WASM bundle 模式无需平台与 API key，可离线测试策略
-- 支持将 MCP server 包装为策略受控工具，biscuit 令牌衰减传递调用者身份
+- 每次工具调用按角色与参数做 allow/deny/approval 决策并写入审计日志
+- 无需模型与 API key 的本地策略测试（hexgate policy test）
+- 支持 Hexgate Cloud 托管与自托管控制面板两种部署
+- 覆盖 OpenAI Agents、LangChain/LangGraph、Google ADK、Pydantic AI 与 MCP server
 
 ## 适用场景
 
-- 给已上线的 agent 加一层按用户角色限制工具调用与参数的授权
-- 满足需要留痕的审批流：敏感操作强制人工批准并记录审计日志
-- 在浏览器里编辑策略、签发项目级令牌并推送签名 WASM 策略到生产
+- 为多角色 agent 应用按用户身份限制工具调用
+- 对 agent 的敏感操作（如退款）要求人工审批
+- 在生产环境集中编辑并签名分发策略包
+- 为 agent 行为保留完整审计追踪
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/安全
+ · 领域:AI agent 基础设施/安全授权
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `167856a2fbec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d8a10128d54b` · [字段定义](../../DATASET.md)*

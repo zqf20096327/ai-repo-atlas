@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shun-shobon/luna-chat) · 个人维护
 
-**在 Discord 常驻的自律型个人 AI 代理：会话·记忆·心跳·定时任务**
+**Discord 常驻的个人自律 AI agent：会话、记忆、定时任务一体化**
 
-以 Discord Bot 形式常驻的个人 AI 代理，使用 ChatGPT 订阅账号作为模型，通过 pi 运行代理。功能包括常驻频道/DM/提及会话、工具执行（shell、文件、Web 搜索、图像生成）、对话摘要写入日次与长期记忆（MEMORY.md）、随机心跳推进 AGENDA 清单、cron 定时任务与关键词触发的意图计划、后台任务代理、本地 HTTP API、Home Assistant 设备联动、语音频道（sherpa-onnx 本地语音识别 + TTS）、Minecraft Java 版游玩与 Linux 桌面操作。README 强调其不隔离宿主执行权限，需置于可信环境。提供 Docker 镜像与 native（mise/pnpm）两种部署方式。
+在 Discord 上常驻的个人用 AI agent：支持常设频道/DM/提及会话、会话摘要写入日次与长期记忆、心跳按清单推进事项、cron 定时任务、关键词触发计划与后台任务。模型经 ChatGPT 订阅账号登录使用，Claude 与 Gemini 模型分别通过 Claude Code CLI 与 Antigravity CLI 接入。可对接 Home Assistant、语音频道（sherpa-onnx 本地识别加 TTS 朗读）与浏览器可视的专用桌面。README 以独立章节声明：运行用户拥有免密 sudo，外部输入可触发文件读写、任意命令等操作，不应置于不可信输入环境。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 会话摘要自动写入日次记忆并每日整理 MEMORY.md 与工作区
-- 心跳机制：随机唤醒并从 AGENDA.md 清单推进事项
-- 本地 HTTP API 接收事件，支持 one_shot 与会话式执行
-- 语音频道本地语音识别（sherpa-onnx）与 VOICEVOX 兼容 TTS
+- 会话、日次/长期记忆整理、心跳与 cron 定时任务在同一工作空间运行
+- 经 ChatGPT 订阅账号登录使用模型，另有 Claude Code 与 Antigravity CLI 两条可选模型通道
+- 语音频道：sherpa-onnx 本地语音识别，TTS 朗读时支持相续与打断
+- 对接 Home Assistant 实体读取与操作，可作 HA Assist 会话 agent
 
 ## 适用场景
 
-- 在 Discord 上拥有一个可对话、有长期记忆的个人助理
-- 让代理定时巡检并按关键词触发行动（如听到旅行话题后跟进）
-- 通过 Home Assistant 监控家中设备状态变化并语音交互
-- 让代理以玩家身份进入 Minecraft 服务器游玩
+- 在 Discord 上维护一个常驻的个人助理 agent
+- 让 agent 定时巡检、按关键词触发动作、托管后台调查任务
+- 通过 Home Assistant 事件驱动 agent 响应家中设备状态变化
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Lunaは、Discordに常駐して会話し、自分でスケジュールを回して動く個人用のAIエージェントです。ChatGPTのサブスクリプションでモデルを使い、エージェントの実行には pi を使います。1つの配置につき、1つのDiscor
 > L21: - **会話**：常設チャンネル、メンションで始まる一時セッション、DMで会話します。同じ会話の投稿をまとめて受け取り、返信・リアクション・ファイル添付で応えます。
+> L31: - **ボイスチャンネル**：Discordのボイスチャンネルにエージェントが自分で入り、人の発話をローカルの音声認識（sherpa-onnx）で聞き取って会話します。返事は文字で返すモードと、声で返すモードがあります。声のモード
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `16add41fe170` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0bfa7b5e63bf` · [字段定义](../../DATASET.md)*

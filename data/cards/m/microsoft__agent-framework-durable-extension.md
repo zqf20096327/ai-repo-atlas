@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/agent-framework-durable-extension) · 组织维护
 
-**为 Microsoft Agent Framework 提供 Durable Task 扩展的仓库**
+**为 Microsoft Agent Framework 提供 .NET/Python 持久任务扩展**
 
-微软 Agent Framework 的持久化任务扩展源码仓库，覆盖 .NET 与 Python 两个语言栈：提供 durable agents 与 durable workflows（控制台/容器/AKS 自托管）、Azure Functions 托管（.NET isolated worker 与 Python v2），以及测试、示例与包构建元数据。通过 NuGet 与 PyPI 的 prerelease 包安装，依赖 Durable Task Scheduler、Azurite、Redis 等本地基础设施运行集成测试。完整 Agent Framework 本体在 microsoft/agent-framework 仓库。
+Microsoft Agent Framework 的 Durable Task 扩展源码仓库，覆盖 .NET 与 Python：提供自托管/控制台/容器/AKS 场景下的持久代理（durable agents）与持久工作流包，以及 Azure Functions 托管包。README 给出 NuGet/PyPI 安装命令、仓库结构、构建测试流程与本地集成测试所需基础设施（Durable Task Scheduler 模拟器、Azurite、Redis、Azure Functions Core Tools）。完整框架源码位于 microsoft/agent-framework 仓库。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- .NET 与 Python 双语言栈的 durable agents/workflows 扩展
-- 支持自托管（console/容器/AKS）与 Azure Functions 两种托管模型
-- NuGet（Microsoft.Agents.AI.DurableTask 等）与 PyPI（agent-framework-durabletask 等）发包
-- 包含单元/集成测试、示例与 CI 工作流
+- 提供 .NET 与 Python 双语言的持久代理与持久工作流包
+- 支持自托管、控制台、容器、AKS 及 Azure Functions 多种托管模式
+- 提供单元/集成测试、示例与 CI 工作流
 
 ## 适用场景
 
-- 为 Agent Framework 构建的 agent 增加持久化工作流能力
-- 在 Azure Functions 上托管 durable agents
-- 查阅 durable 扩展的示例与测试了解用法
+- 在 .NET 或 Python 应用中运行持久化的 AI 代理与工作流
+- 在 Azure Functions 中托管持久代理
+- 为 Agent Framework 扩展开发搭建本地集成测试环境
 
 ## 场景标签
 
@@ -38,6 +37,7 @@
 ## 证据(README 行号)
 
 > L3: This repository contains the Durable Task extensions for Microsoft Agent Framework across .NET and Python.
+> L7: - .NET durable agents and durable workflows for console apps.
 > L9: - Python Durable Task integration for Microsoft Agent Framework.
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `5af46c080d69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `29fdd8e8c954` · [字段定义](../../DATASET.md)*

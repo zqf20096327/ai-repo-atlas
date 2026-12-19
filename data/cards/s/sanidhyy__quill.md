@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sanidhyy/quill) · [官网](https://ai-quill.vercel.app/) · 个人维护
 
-**面向学生的 PDF 对话问答 SaaS 应用**
+**面向学生的与 PDF 文件对话的 SaaS 应用**
 
-基于 Next.js/React/TypeScript 的开源 Web 应用：用户上传 PDF 文件后可向 AI 提问。功能包含 Kinde 账号认证、Uploadthing 文件上传、Neon PostgreSQL 存储、Pinecone 向量检索、Stripe 订阅付费（Pro 计划）与现代 UI。依赖 @ai-sdk/openai、LangChain、pdf-parse 等实现问答。部署通过 Vercel，本地运行需配置十余项环境变量后 npm run dev 启动。
+基于 Next.js/React/TypeScript 的 Web 应用，用户上传 PDF 后可向 AI 提问并得到回答，附带 Pro 付费计划（Stripe 集成）。认证通过 Kinde，文件上传使用 Uploadthing，数据库为 Neon PostgreSQL（Prisma ORM），向量存储依赖 Pinecone，PDF 解析用 pdf-parse/react-pdf，LLM 调用经 OpenAI SDK 与 LangChain。本地运行需配置 Git、NodeJS 及多个第三方服务的 API 密钥环境变量。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 上传 PDF 并向 AI 提问的对话式问答
-- Kinde 认证 + Uploadthing 上传 + Neon PostgreSQL + Pinecone 向量检索的组合栈
-- Stripe 集成支持 Pro 付费计划
+- 上传 PDF 后向 AI 提问的聊天界面
+- Kinde 认证、Stripe 订阅付费、Uploadthing 文件上传集成
+- Pinecone 向量检索 + LangChain + OpenAI 组成 RAG 链路
+- Neon PostgreSQL + Prisma 数据存储
 
 ## 适用场景
 
-- 上传课程 PDF 资料后直接提问获取答案
-- 搭建带认证与付费订阅的自托管文档问答服务
-- 作为 Next.js 全栈 SaaS 模板学习参考
+- 把课件或论文 PDF 上传后用自然语言提问
+- 学生搭建自己的 PDF 问答站点
+- 学习 Next.js + LangChain 全栈 RAG 应用的实现方式
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Quill - The SaaS for Students
-> L135: Ask any question to AI
+> L141: React JS Next JS Typescript Tailwind CSS Vercel Postgresql
+> L155: - @ai-sdk/openai: ^4.0.118
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9c33b5f4e836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a57370ff2744` · [字段定义](../../DATASET.md)*

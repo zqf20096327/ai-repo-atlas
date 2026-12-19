@@ -2,9 +2,9 @@
 
 ⭐ 32 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/mdruhulkuddus/awesome-free-ai-tools) · [官网](https://mdruhulkuddus.github.io/awesome-free-ai-tools/) · 个人维护
 
-**免费 AI 工具策展清单：230+ 工具按 35+ 类别整理免费额度**
+**面向找免费 AI 工具的用户：290+ 真免费工具分类清单**
 
-个人维护的 awesome 清单，收录 230+ 个提供真实免费额度的 AI 工具，覆盖聊天助手、研究搜索、写作、PDF 对话、笔记知识管理、会议转录等 35+ 类别。对头部聊天机器人（Claude/ChatGPT/Gemini）给出免费额度、上下文窗口、功能对比表；每条目统一格式列出免费限制、适用场景与付费门槛，标注最后更新日期。条目以闭源免费层与开源项目混合收录，面向最终用户选型参考，不提供软件本体。
+一份策展型 awesome 清单，收录 290+ 个宣称「真免费」的 AI 工具，覆盖 46+ 类别（聊天机器人、AI 浏览器、OCR、向量库、RAG、MCP、可观测性等）。每个条目按固定格式组织：Free（实际免费内容）、Best for（适用人群）、Catch（限制），并标注无法核实的条目。v1.4 更新重新验证了主流聊天机器人与开发者免费层，移除 12 个失效或转为付费墙的工具，顶部新增 Trending 板块记录近期免费额度变动。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 230+ 免费工具按 35+ 类别组织
-- Top 3 聊天机器人免费层并排对比表（模型/限额/上下文/功能）
-- 每条目统一标注 Free 额度、Best for 与 Catch（付费门槛）
+- 290+ 工具覆盖 46+ 类别的分类清单
+- 条目含 Free/Best for/Catch 三段式结构标注限制与适用人群
+- 追踪免费层变动（缩减/关闭/新增的条目与 Removed 列表）
+- 标注无法核实来源的 (re-check) 条目
 
 ## 适用场景
 
-- 挑选日常可用的免费 AI 聊天助手
-- 查找有真实免费额度的研究、写作或 PDF 工具
-- 对比各产品免费层的限额与功能差异
+- 为日常或工作用途寻找可长期免费使用的 AI 工具
+- 对比各聊天机器人免费层的功能与限额
+- 了解某类工具（如 AI 浏览器、RAG 基础设施）有哪些免费选项
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L25: A curated, opinionated list of the best **genuinely free** AI tools available right now — real free tiers, open-sou
-> L3: Awesome Free AI Tools — 230+ genuinely free AI tools
+> L27: **290+ tools · 46 categories · Last updated: November 6, 2026**
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `a6df73fc7525` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `cbbad7010999` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/tsinghua-fib-lab/SmartAgent) · 组织维护 · 中文 README
 
-**AAAI 2026 论文官方库：网络世界具身个性化 Agent 与 SmartSpot 基准**
+**论文配套代码：三阶段思维链训练具身个性化 agent**
 
-清华大学 FIB 实验室论文 "SmartAgent: Chain-of-User-Thought for Embodied Personalized Agent in Cyber World" 的官方代码仓库。提出 COUT（Chain-of-User-Thought）三阶段推理范式：Thought #1 中 Agent 执行 GUI 动作搜索候选物品池，Thought #2 基于动作推断指令背后的隐含需求，Thought #3 在池内向用户推荐物品。附带 SmartSpot 基准数据集（Google Drive 提供图像与中英文标注），提供数据预处理、训练、评测与 LoRA 检查点转换脚本。
+AAAI 2026 论文 SmartAgent 的官方仓库，提出 Chain-of-User-Thought（COUT）推理范式，分三个思维阶段完成具身个性化 agent 训练：GUI 操作搜索候选池、推理指令背后的潜在需求、在候选池内向用户推荐物品。附 SmartSpot 基准数据集（Google Drive 提供图像与中英文标注数据），支持数据预处理、LoRA 训练、评估与权重转换流程，面向研究与复现者。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- COUT 三阶段推理范式：GUI 搜索→隐含需求推断→池内推荐
-- SmartSpot 基准数据集（图像数据与中/英标注）
-- 提供预处理、训练、评测、LoRA 检查点转换完整脚本
+- 三阶段 COUT 推理范式（GUI 搜索→需求推理→推荐）
+- SmartSpot 基准：图像数据与中英文标注数据下载
+- 提供训练、评估、LoRA checkpoint 转换的完整脚本
 
 ## 适用场景
 
-- 复现论文中的具身个性化 Agent 训练与评测流程
-- 基于 SmartSpot 基准做个性化推荐 Agent 研究
-- 在 GUI 环境中训练执行搜索与推荐的 LLM Agent
+- 复现论文中的具身个性化 agent 实验
+- 研究用户隐含需求推理与个性化推荐结合的 agent 方法
+- 使用 SmartSpot 基准评测多模态 LLM agent
 
 ## 场景标签
 
-`模型评测` `微调` `GUI 自动化` · 领域:效率与自动化
+`多模态` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L1: # [AAAI 2026] SmartAgent: Chain-of-User-Thought for Embodied Personalized Agent in Cyber World
-> L10: # Chain-of-User-Thought (COUT) Reasoning Paradigm
 > L11: We formulate COUT to achieve embodied personalized agent training in terms of three stages of thought. In Thought #
+> L21: Install the Python dependencies:
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `03646b672e98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5b9ce5749e75` · [字段定义](../../DATASET.md)*

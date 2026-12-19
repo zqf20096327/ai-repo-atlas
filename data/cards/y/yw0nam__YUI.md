@@ -1,10 +1,10 @@
 # yw0nam/YUI
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
+⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护 · 中文 README
 
-**桌面 VRM 陪伴角色：为任意 OpenAI 兼容后端提供形象、语音与桌面存在感**
+**把已有 AI agent 变成桌面 VRM 伴侣的桌面应用**
 
-面向个人用户的桌面虚拟伴侣应用：VRM 角色以透明置顶悬浮窗形式站在窗口上，头部与视线跟随鼠标，可在窗口间行走、跳跃与坐下。自身不内置模型（“YUI 是身体，接入的模型或 agent 是大脑”），通过 Chat Completions/push 协议连接 OpenAI、Ollama、LM Studio、Groq 或自建端点；TTS 与语音识别为独立连接。支持多角色同屏、主动搭话、浏览器检索、Claude Code/Codex 完成通知。限制：仅支持 Apple Silicon Mac 与 Windows x64；当前官方安装路径为借助编程 agent 安装，Releases 安装包早期且未签名；许可证为 PolyForm Noncommercial。
+YUI 本身不含模型，定位为桌面 VRM 形象层：它感知消息、空闲、窗口切换等事件并转发给你已运行的 agent（OpenClaw、Hermes Agent 或任何 Chat Completions 端点），由后者决定说什么，YUI 负责表情、口型、动作与语音呈现。支持最多四个角色共享桌面、插件/技能扩展、TTS 与语音识别配置、主动搭话频率控制。无遥测，本地明文存储密钥；仅支持 Apple Silicon Mac 与 Windows x64，采用 PolyForm Noncommercial 许可。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- VRM 角色桌面悬浮：视线跟随鼠标、窗口间行走跳跃、点拍有反应
-- 不内置模型，接入任意 OpenAI 兼容端点或带 push 传输的自动化 agent
-- 最多 4 个角色同屏共用一个会话窗口，各有独立人格、语音与记忆
-- yui-notify 插件向 Claude Code / Codex 发送完成与待许可信号
+- 透明置顶的 VRM 桌面形象：走动、爬窗沿、被抛落时落地
+- 通过 WebSocket 接入 OpenClaw/Hermes Agent，或手填任意 OpenAI 兼容端点
+- 每条回复由 brain 选择表情、手势与语调，口型随语音同步
+- 插件/技能扩展与最多四角色共享一次对话
 
 ## 适用场景
 
-- 让本地或托管 LLM 以桌面角色形式陪伴并主动交流
-- 通过语音与角色对话，角色识别屏幕内容后作答
-- 编码 agent 完成任务时由角色转达通知
+- 给已在运行的 agent 一个桌面形象与语音交互
+- 同时与多个 VRM 角色对话并让它们互相转达消息
+- 让 agent 主动汇报后台任务进展并配合表情动作
 
 ## 场景标签
 
-`语音合成` `语音识别` `AI 助手` · 领域:对话与助手
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L80: YUI is the body; the model or agent you plug in is the brain. YUI notices what happens (you sending a message, goin
-> L88: |**Any OpenAI-compatible endpoint** (OpenAI · Ollama · LM Studio · Groq · your own endpoint)|Chat, persona text you
+> L22: YUI connects to two kinds of backend: an agent over the `websocket` protocol (OpenClaw or Hermes Agent), or any ser
+> L80: YUI is the body, and the model or agent you connect is the brain. YUI notices what happens, such as a message from 
+> L82: YUI ships no model of its own, so pick the brain by what it can do. Her settings, your Threads, terminals and plugi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `d23a03800a19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `89ab113e2b14` · [字段定义](../../DATASET.md)*

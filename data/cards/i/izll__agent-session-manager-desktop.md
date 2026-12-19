@@ -2,9 +2,9 @@
 
 ⭐ 30 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/izll/agent-session-manager-desktop) · [官网](https://github.com/izll/agent-session-manager-desktop/releases) · 个人维护
 
-**AI 编码 agent 多会话桌面管理器：一个窗口跑 Claude/Codex/Gemini 等多个 agent**
+**在桌面窗口集中管理多个 AI 编码代理会话的 GUI**
 
-基于 Wails(Go)+Svelte+xterm.js 的桌面 GUI，是 izll/agent-session-manager TUI 的图形版。每个 agent 会话运行在 tmux（Linux/macOS）或 psmux（Windows）多路复用器中，关闭窗口或重启应用后会话仍在，可一键重连。支持 Claude、Codex、Gemini、Aider、Amazon Q、OpenCode 等作为会话类型。提供等待提示（⏳计数、桌面与 ntfy 手机推送）、Claude/Codex 用量窗口显示、Git 状态/diff 审查与单 hunk 回滚、全局历史搜索、会话模板、远程服务器上运行会话等。tmux 缺失时应用可代为安装。
+面向同时运行多个 AI 编码代理（Claude、Codex、Gemini、Aider、Amazon Q、OpenCode 等）的开发者，将其会话置于同一窗口的多标签终端中管理。会话承载于 tmux（Windows 为 psmux）复用器中，因此关闭窗口、重启应用甚至换机重连后可恢复现场。提供等待提醒（桌面通知与 ntfy 手机推送）、项目仪表盘（Git 状态与用量窗口）、diff 审查与逐 hunk 回滚、全局历史搜索、任务列表、远程服务器会话接入等功能。技术栈为 Wails (Go) + Svelte + xterm.js，是 agent-session-manager TUI 的图形版。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 会话驻留 tmux/psmux，关窗/重启/换机后可重连
-- 等待中的 agent 提示：⏳计数、桌面通知与 ntfy 手机推送
-- 项目面板：分组会话、每仓库 Git 状态、Claude/Codex 用量窗口
-- diff 逐文件审查与单 hunk 回滚、全局跨会话历史搜索
+- 多代理多标签终端，会话存活于 tmux/psmux 复用器，可恢复与迁移
+- 等待提醒收件箱：下拉直接回复 yes/no/Enter/Esc，支持 ntfy 手机推送
+- 项目仪表盘展示 Git 状态与 Claude/Codex 速率限制用量
+- diff 审查可逐文件、逐 hunk 回滚，支持任务列表与远程 tmux 会话
 
 ## 适用场景
 
-- 同时跑多个 AI 编码 agent 并在标签页间切换管理
-- 在手机上接收 agent 等待输入的推送并及时回复
-- 审查 agent 产生的 Git 改动并回滚不需要的部分
-- 在远程服务器上运行 agent 会话并从桌面查看
+- 同时跑多个 AI 编码代理时统一查看与切换
+- 代理等待确认时通过桌面或手机推送及时响应
+- 断网重连或换机后恢复既有代理会话
+- 审查代理产生的代码改动并选择性回滚
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 管理
+ · 领域:开发者工具/AI 编码代理管理
 
 ## 证据(README 行号)
 
 > L5: **Run a whole team of AI coding agents from one window.**
-> L6: Claude, Codex, Gemini, Aider and more — each in its own live terminal, all
+> L24: Wails (Go) + Svelte + xterm.js.
 > L61: - **Many agents, your choice** — Claude, Gemini, Aider, Codex, Amazon Q,
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `290a22c9187b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eda78a146579` · [字段定义](../../DATASET.md)*

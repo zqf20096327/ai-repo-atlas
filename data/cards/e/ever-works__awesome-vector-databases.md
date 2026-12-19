@@ -2,9 +2,9 @@
 
 ⭐ 29 · CC-BY-SA-4.0 · 推送 2026-11-18 · [GitHub](https://github.com/ever-works/awesome-vector-databases) · [官网](https://vectordb.ever.works) · 组织维护
 
-**面向 AI 应用的向量数据库方案与资源策展清单**
+**面向 AI 应用的向量数据库解决方案与资源目录（1,121 条）**
 
-由 ever-works 维护的 awesome 类目录：收录向量数据库解决方案、库与资源，配套公开网站 vectordb.ever.works，目录由 Ever Works Directory Builder 平台生成与维护。内容以概念与定义条目为主，覆盖 Agentic RAG、混合检索（BM25/稠密-稀疏）、HNSW/IVF/DiskANN 等索引算法、量化压缩、分块策略、RAG 评测指标与上下文工程等主题，每条带标签与延伸阅读链接；目录还含数据库、库、工具等分区（正文窗外）。
+一个按 59 个类别组织的向量数据库策展清单，收录 1,121 条条目，覆盖引擎、托管服务、SDK/库、索引库、研究论文与综述、RAG 框架、嵌入模型、基准评测等方向。README 仅展示分类索引与精选条目，完整列表托管于 vectordb.ever.works 网站，可浏览与搜索。目录本身使用 Ever Works Directory Builder 平台维护，网站基于开源 Directory Website Template。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录向量数据库方案、库与资源的策展清单，配公开网站
-- 概念条目覆盖索引算法、量化、混合检索、分块与 RAG 评测
-- 每条目带标签与 (Read more) 延伸阅读链接
-- 由 Ever Works Directory Builder 平台构建并维护
+- 1,121 条条目按 59 个类别组织
+- 完整列表托管于 vectordb.ever.works，支持浏览与搜索
+- 收录向量数据库引擎、托管服务、SDK、论文、基准评测等多类资源
+- 精选条目含混合检索、多模态 RAG、嵌入模型等技术主题
 
 ## 适用场景
 
-- 为 AI 应用选型时查找向量数据库与相关库
-- 查阅 RAG 与向量检索核心概念和术语
-- 跟踪混合检索、量化、Agentic RAG 等方向资料
+- 为 RAG 或语义搜索应用选型向量数据库
+- 按类别查找向量索引库或 Postgres 向量扩展
+- 检索向量检索领域的研究论文与基准工具
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of vector database solutions, libraries, and resources for AI applications.
-> L7: This directory was built and is maintained using the Ever Works Directory Builder platform.
+> L10: > **1,121 items in 59 categories.** The full list is too large for one GitHub page, so each category has its own pa
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `35b4201396de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7fca8ae62ece` · [字段定义](../../DATASET.md)*

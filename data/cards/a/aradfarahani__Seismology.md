@@ -2,9 +2,9 @@
 
 ⭐ 31 · Jupyter Notebook · MIT · 推送 2026-12-13 · [GitHub](https://github.com/aradfarahani/Seismology) · 个人维护
 
-**地震学科研人员的机器学习地震数据分析脚本集**
+**为地震学家提供地震数据机器学习分析工具的脚本集**
 
-面向地震学家与地球物理学家的脚本集合，结合机器学习与地震学：提供地震数据预处理工具、用于地震事件检测与分类的 ML 模型实现、交互式可视化以及标准化的模型评估基准。数据源使用 ObsPy 示例波形与 USGS 地震记录。项目处于早期阶段，依赖清单、使用说明与验证步骤尚未发布，当前仅提供 git clone 安装途径。
+面向地震学家与地球物理学家的开源脚本集合，目标是结合机器学习分析地震数据、增强地震检测与事件表征。声明功能包括数据预处理（清洗/格式化地震数据集）、用于地震事件检测与分类的 ML 模型实现、数据与模型预测的可视化、以及标准化的模型性能评估基准。数据来源为 ObsPy 示例波形与 USGS 地震记录（近一月 2.5 级以上）。项目尚处早期：依赖清单未提供、用法说明未发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供地震数据集的清洗、格式化与预处理工具
-- 包含用于地震事件检测与分类的 ML 模型实现
-- 提供标准化评估指标与基准用于模型性能评估
-- 接入 ObsPy 示例波形与 USGS 实时及历史地震数据
+- 地震事件检测与分类的机器学习模型实现
+- 地震数据集清洗与预处理工具
+- 地震数据与模型预测的可视化
+- 标准化评估指标与基准
 
 ## 适用场景
 
-- 预处理和清洗用于研究的地震波形数据
-- 用机器学习模型检测和分类地震事件
-- 对比评估不同地震检测模型的性能
+- 处理与清洗地震波形数据集
+- 训练模型检测和分类地震事件
+- 评估地震检测模型的性能表现
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L9: Welcome to the **Seismology** repository! This project explores the intersection of machine learning and seismology,
-> L19: The **Seismology** project harnesses the power of machine learning to revolutionize seismic data analysis. Our miss
 > L24: - **Machine Learning Models**: State-of-the-art ML implementations for detecting and classifying seismic events.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `988c175f708b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6f32a20bd84e` · [字段定义](../../DATASET.md)*

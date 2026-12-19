@@ -2,9 +2,9 @@
 
 ⭐ 30 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pfrankov/vibe-scribe) · 个人维护
 
-**macOS 会议录音转写与 AI 摘要应用**
+**macOS 会议录音转写与 AI 摘要应用，支持本地运行**
 
-VibeScribe 是一个 macOS 菜单栏应用，录制任意应用（Zoom、Meet、Teams 等）中的会议音频并生成与对话同语言的摘要。转写默认通过 FluidAudio 在本机运行（模型首次使用时下载），也可选 Apple 原生语音识别或 WhisperServer、OpenAI Whisper API 等服务器端方案；摘要通过任意 OpenAI 兼容端点（推荐本地 Ollama）完成。支持拖拽导入音视频文件转写摘要、自动命名笔记、更换模型重跑。要求 macOS 26+，通过 GitHub Releases 提供 zip 安装包或 Xcode 源码构建。
+面向 macOS 的会议转写与摘要工具：可从任意应用（Zoom、Meet、Teams、Discord、Slack 等）录制会议，转写后用配置的摘要模型生成同语言摘要；也支持拖放导入已有音视频文件进行转写和摘要。转写可完全本地运行（默认 FluidAudio 提供商，首次使用下载模型），或连接 WhisperServer、OpenAI Whisper API；摘要走 OpenAI 兼容端点，可配置 Ollama 本地或远程服务。需要 macOS 26 及以上，GitHub Releases 提供下载，也可用 Xcode 从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ VibeScribe 是一个 macOS 菜单栏应用，录制任意应用（Zoom、Meet、
 
 ## 能力要点
 
-- 录制任意应用音频并生成同语言摘要
-- 默认 FluidAudio 本机转写，无需 Whisper 服务器或 API key
-- 摘要支持任意 OpenAI 兼容端点（含本地 Ollama）
-- 拖拽导入音视频文件转写与摘要，自动为笔记命名
+- 从任意应用录制会议并生成同语言 AI 摘要
+- 本地转写默认提供商无需 Whisper 服务器或 API key
+- 摘要与自动标题走 OpenAI 兼容端点，可配置 Ollama 或 OpenRouter 等服务
+- 拖放导入已有音视频文件转写与摘要
 
 ## 适用场景
 
-- 会议、访谈、头脑风暴后自动获得转写文本和摘要
-- 导入已有音视频文件进行转写和摘要
-- 完全本地化处理录音内容（本地转写+本地摘要服务）
+- 记录 Zoom/Teams 等会议并自动生成摘要笔记
+- 把已有面试或访谈录音转写并总结
+- 在本地 Ollama 模型下处理会议内容而不发送到远程服务
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L6: VibeScribe is a macOS app that records your meetings from any app and turns them into smart summaries using AI.
-> L10: - Record a meeting from any app (Zoom, Meet, Teams, Discord, Slack, or others) and get a summary in the same langua
-> L27: 5. VibeScribe transcribes the saved audio and creates a summary with your configured summary model.
+> L7: Transcription can run on your Mac. For a fully local workflow, also configure a local summary server; selecting a re
+> L56: The **Default (FluidAudio)** provider runs transcription on your Mac and downloads its models on first use. It need
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `0efdd826924c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8f70d5f4518d` · [字段定义](../../DATASET.md)*

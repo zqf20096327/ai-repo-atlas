@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/BrianArfi/ai-second-brain) · 个人维护
 
-**个人 AI 工作操作系统：为知识工作者起草会议纪要与周报并学习修正**
+**给 PM/管理者的个人 AI 工作台：生成晨会纪要、周报与待复草稿**
 
-运行在 Claude Code 中的个人工作空间模板：通过 CLAUDE.md 保存用户角色与规则，从日历、Slack、Gmail、会议记录等来源读取上下文，用斜杠命令或自然语言生成晨间计划、会议纪要、周报和待回复草稿，所有输出需用户批准后发送；子代理并行读取并在评审后再出稿，/learn 将修正保存为规则。带本地仪表盘（localhost:3737，纯 Python 标准库）。需 Claude Code（付费 Claude 计划）、git、Node.js 18+，Python 3 用于连接器与仪表盘。单机单人工作区，不托管。
+以 Claude Code 插件或源码工作区形式安装的开源 harness：读取用户的日历、Slack、邮件与会议记录，提供 /daily-update、/meeting-notes、/weekly-report、/follow-ups 等命令与 slash 流程，产出晨间计划、会议纪要、周报与待回复草稿；所有输出需用户批准后才会发出，修正可通过 /learn 保存为规则。本地 dashboard 运行于 localhost:3737，由 Python 标准库实现。运行依赖 Claude Code（付费 Claude 计划），另提供免终端的 ASB App 桌面应用及付费 Pro 功能（对话模式、手机同步等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取日历/Slack/Gmail/Jira 等真实工具生成周报、纪要与回复草稿，发送前需人工批准
-- /learn 机制将一次性修正保存为规则，跨会话生效
-- 本地仪表盘（Today/Inbox/Work 等标签页），纯 Python 标准库实现
-- 本机会议录制与转录（macOS/Windows/Linux）
+- 从日历/Slack/邮件读取上下文，生成晨间简报、会议纪要与周报
+- 所有发送/创建动作需用户审批，修正经 /learn 固化为规则
+- 本地 dashboard（localhost:3737），纯 Python 标准库实现
+- 以 Claude Code 插件（asb-core）或 git clone + install.sh 两种方式安装
 
 ## 适用场景
 
-- 每周固定产出周报、会议纪要和跟进回复的 PM 或团队负责人
-- 把散落在多处的工作上下文集中到一个经批准后执行的个人助理
-- 让 AI 记住并复用自己每周的文档写作规则
+- 每周从多处会议记录汇总生成周报
+- 自动整理会议纪要并标注行动项负责人
+- 起草积压的回复并逐一审批发送
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Your morning plan, meeting minutes, weekly report and every reply you owe, drafted from your own calendar, Slack, em
-> L7: For PMs, team leads and founders whose week runs on meetings, Slack and Google Docs. Free and open source. You need 
+> L7: For PMs, team leads and founders whose week runs on meetings, Slack and Google Docs. Free and open source. This repo
+> L17: **Use ASB Core (needs a terminal once).** The open-source harness in this repository. Everything runs inside your o
+> L100: 3. **It reads your context and your tools, then drafts.** It pulls from what you connected: calendar, email, Slack
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d8f27b2b621e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `273f0ba1842a` · [字段定义](../../DATASET.md)*

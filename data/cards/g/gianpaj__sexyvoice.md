@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/gianpaj/sexyvoice) · [官网](https://sexyvoice.ai) · 个人维护
 
-**AI 语音生成与克隆 Web 平台：TTS、克隆与语音通话**
+**面向创作者的语音生成、克隆与 AI 实时通话平台**
 
-SexyVoice.ai 是基于 Next.js 16 + Supabase 的 AI 语音平台源码：文本转语音支持 24+ 语言、63 个 Google Gemini 与 xAI Grok 公共声音，10 秒音频即可克隆自己的声音（20+ 语言），含基于 Whisper 的离线音频转写（99+ 语言）、基于 LiveKit 的实时语音通话、信用额度计费（Stripe）、Google 登录与 i18n。依赖多个第三方 API（Replicate/fal.ai/Google/xAI）与 Supabase、Cloudflare R2 等外部服务，自部署需配置大量环境变量。
+集语音生成、声音克隆与实时 AI 通话于一体的 Web 应用。语音生成使用 Google Gemini 与 xAI Grok 的公开语音（35 个）及额外 TTS 模型，支持 24+ 语言；克隆仅需 10 秒音频、覆盖 28 种语言；付费用户可创建带性格与自定义声音的 AI 角色进行 LiveKit 实时通话。另含离线 Whisper 转写（30+ 语言）、外部语音生成 API、积分计费、Google 登录、Stripe 订阅。运行依赖 Node.js 24+/pnpm 及 Supabase、Redis、R2、多家 AI 服务 API key 等大量外部服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ SexyVoice.ai 是基于 Next.js 16 + Supabase 的 AI 语音平台源码：文本�
 
 ## 能力要点
 
-- 24+ 语言 TTS，63 个 Gemini/Grok 公共声音
-- 10 秒音频克隆声音，支持 20+ 语言
-- Whisper 离线转写，支持 99+ 语言
-- LiveKit 实时语音通话与通话转录分析
+- 10 秒音频即可克隆声音，覆盖 28 种语言
+- 35 个 Gemini/Grok 公开语音，支持 24+ 语言生成
+- LiveKit 实时 AI 角色通话（付费可自定义角色声音）
+- 离线 Whisper 音频转写（30+ 语言）与外部语音 API
 
 ## 适用场景
 
-- 内容创作者生成多语言配音音频
-- 克隆自己的声音用于创作或叙事
-- 搭建带计费与登录的语音生成 SaaS 站点
-- 离线转写音频文件并翻译为英文
+- 为视频或播客内容生成多语言配音
+- 克隆自己的声音用于语音合成
+- 与设定好性格和声音的 AI 角色实时通话
+- 通过外部 API 以同一积分余额生成语音
 
 ## 场景标签
 
-`语音合成` `语音 Agent` `语音识别` · 领域:对话与助手
+`语音合成` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L18: - Generate AI voices in 24+ supported languages and locales
-> L32: - **AI Voice Generation**: Create realistic voices powered by Google Gemini, xAI Grok, and additional TTS models
-> L34: - **Voice Selection System**: Choose from 63 public voices: Gemini voices such as `achernar`, `kore`, `puck`, and `
+> L7:  Generate expressive AI voices, clone your own, and talk to AI characters
+> L35: - **AI Voice Generation**: Create realistic voices powered by Google Gemini, xAI Grok, and additional TTS models
+> L37: - **Live AI Voice Calls**: Talk to AI characters in real time; paid users can create characters and choose a cloned
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `8c285aafe8c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `22f8b0e1efd5` · [字段定义](../../DATASET.md)*

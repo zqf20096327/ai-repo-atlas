@@ -2,15 +2,15 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/earthwalker17/MiniDSH) · [官网](https://www.npmjs.com/package/minidsh) · 个人维护
 
-**本地优先的极简编码 agent 运行框架，面向终端与浏览器**
+**本地运行的编程 agent harness：终端/网页/桌面三入口**
 
-用 TypeScript 实现的小型编码 agent harness：在模型外围提供工具、会话与权限层，支持 DeepSeek、Anthropic、OpenAI 三家 provider 并可会话中途切换模型。核心机制包括：操作系统级 shell 沙箱（Linux bubblewrap / macOS Seatbelt，Windows 无）、仅追加的 JSONL 事件日志使进程被杀后可恢复或分叉、上下文自动压缩、带权限上限的子 agent 委派、后台任务、受围栏的浏览器检查前端、可选 Tavily 网页搜索与 SKILL.md 技能。约三万三千行代码、单一运行时依赖，同时作为可通读的参考架构与架构优先的系统工程实验，非 DeepSeek 官方项目，单人维护。
+MiniDSH 是一个在本地机器上运行的编程 agent harness：围绕语言模型提供工具、会话与权限机制，通过终端、Web UI、桌面应用和 headless 命令四种入口使用同一运行时与会话存储。会话以 append-only 日志保存，进程被杀后可 resume 修复并续跑；写操作默认限制在项目文件夹内，越界 shell 命令需逐条批准，并有审计输出。定位为对 DeepSeek Harness 的独立学习性实现，作者自述为实验与学习资源。需要 Node 24+ 与 provider key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 三家 provider（DeepSeek/Anthropic/OpenAI），会话中途可切换模型
-- 仅追加 JSONL 日志：进程被杀后可恢复、分叉并审计权限历史
-- OS 级 shell 沙箱与文件写入围栏，逐条审批记录可回读
-- 子 agent 委派（权限只可收窄）、后台任务、受围栏浏览器
+- 四种入口（终端/Web UI/桌面/headless）共用一个运行时与会话日志
+- append-only 会话日志：支持 resume 修复、fork 分支与权限审计
+- 写操作默认限定项目文件夹，越界命令需展示后批准
+- 子 agent 委派且权限不得超出父级上限，支持后台任务
 
 ## 适用场景
 
-- 在终端、浏览器或脚本中以受控权限让模型编辑代码与运行命令
-- 进程中断后从日志恢复或分叉继续编码会话
-- 把编码任务委派给权限受限的子 agent 或视觉模型做检查
-- 作为可通读的 agent 架构参考实现来学习
+- 在本地用 agent 编辑文件并运行命令，同时控制权限边界
+- 在终端、浏览器与桌面应用之间接续同一个 agent 会话
+- 阅读一个完整可读的 agent harness 架构作为学习材料
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: MiniDSH is a small, local-first coding-agent harness: the runtime around a model that gives it tools, sessions and 
-> L20: 1. **Useful software.** A coding agent that edits files and runs commands under an authority you set — which files 
+> L14: MiniDSH is a small coding-agent harness that runs on your own machine: the program around a language model that giv
+> L18: - **Software you can use.** A coding agent for a terminal, a browser, a desktop window or a script. It edits files 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5dd3006db957` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6a6fb8d708ea` · [字段定义](../../DATASET.md)*

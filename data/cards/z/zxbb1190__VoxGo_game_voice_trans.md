@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/zxbb1190/VoxGo_game_voice_trans) · [官网](https://voxgo.cn/) · 个人维护 · 中文 README
 
-**给 PC 游戏玩家的实时语音翻译浮窗，识别并翻译游戏语音**
+**Windows 游戏实时语音翻译浮窗，本地 Whisper 识别**
 
-面向 PC 游戏玩家的开源桌面工具：用 WASAPI Loopback 捕获系统音频，基于 faster-whisper 做离线中/英语音识别，经 OpenAI 兼容接口或 Google Cloud Translation、或本地 OPUS-MT 离线模型完成中英双向翻译，结果以透明置顶浮窗显示在游戏内，并支持 WebSocket 推送到手机浏览器。当前识别与翻译仅正式支持英语和中文双向。Windows 提供 Lite/Full/Full-CUDA 三种免安装包，也可 pip 安装依赖后从源码运行。
+面向 Windows 玩家的语音翻译工具：捕获游戏或 Discord 的声音后，用本地 Whisper 完成语音识别，再经离线或在线翻译服务生成译文，以浮窗形式叠加在游戏画面上显示双语字幕。提供经典浮窗与电影字幕两种显示模式。离线路径仅支持英语↔中文，识别与翻译均在本地完成、无需联网；在线路径支持中英日韩俄 20 个互译方向（日韩俄为 Beta），需用户自行填入翻译服务的 API Key。提供 Lite/Full/Full-CUDA 三种 Windows 安装包，也可从源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- faster-whisper 离线语音识别，支持 CPU/CUDA
-- WASAPI Loopback 捕获系统音频而非麦克风
-- 翻译支持 OpenAI 兼容 API、Google Cloud Translation 及本地 OPUS-MT 离线模型
-- 游戏内透明置顶浮窗与手机浏览器同步显示
+- 本地 Whisper 语音识别，英中双向支持完全离线翻译
+- 在线路径支持中英日韩俄 20 个互译方向
+- 经典浮窗/电影字幕双模式，字幕叠加游戏画面
+- Lite/Full/Full-CUDA 三种 Windows 安装包
 
 ## 适用场景
 
-- 海外服开黑、公会语音时把队友语音实时翻译成字幕
-- 直播时生成实时字幕
-- Discord 队友沟通的中英互译
+- 游戏中实时显示队友外语语音的字幕与译文
+- 看外语剧情时叠加双语字幕
+- 离线环境下完成英语↔中文语音翻译
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: VoxGo 是一个面向 PC 游戏玩家的开源实时语音翻译浮窗工具，适合海外服开黑、公会语音、Discord 队友沟通和直播字幕辅助。
-> L16: - **实时音频捕获**: 使用 WASAPI Loopback 捕获系统音频输出（不是麦克风）
-> L17: - **本地语音识别**: 基于 faster-whisper 的离线语音转文字，当前支持固定英语/中文识别
+> L25: - **离线**支持英语 ↔ 中文（普通话）。识别和翻译都在电脑上完成，模型准备好后无需联网或 API Key。
+> L26: - **在线**支持中、英、日、韩、俄互译，共 20 个方向。Whisper 在本机识别语音，文字交给你配置的翻译服务。日、韩、俄为 Beta。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a1afc1fe1c49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `66961a275b35` · [字段定义](../../DATASET.md)*

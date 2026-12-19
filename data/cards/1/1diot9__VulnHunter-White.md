@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/1diot9/VulnHunter-White) · 个人维护 · 中文 README
 
-**给安全研究者的 LLM 白盒漏洞挖掘 Agent 平台**
+**给安全研究者的 LLM 白盒漏洞挖掘 Agent：自动产出报告与 PoC**
 
-导入 GitHub 仓库或源码 zip 后，经 Recon→多路径挖掘（启发式/快速扫描 Sink 回溯/历史漏洞绕过/无约束）→Reviewer 审核→可选 FOFA 互联网验证与攻击链串联的多角色流水线产出漏洞报告。验证方式分纯静态、局部 harness 沙箱与 Docker 靶场动态三种；产出支持中文报告、Advisory 与 CVE JSON 格式，含产出日历与误报统计。需自行配置兼容 OpenAI/Anthropic 协议的 LLM 接口，可选功能（沙箱镜像、Semgrep、Debug MCP）需提前构建。
+以 Web 应用形式提供的白盒漏洞挖掘 Agent：导入 GitHub 仓库或源码 zip 后自动执行侦察（攻击面梳理、代码地图）、四条挖掘路径（启发式、Semgrep 快速扫描、历史漏洞绕过、无约束扫描）与静态/靶场/沙箱分层审核，输出中文漏洞报告、Source→Sink 分析、PoC、Advisory 与 CVE JSON。可选 Verifier 通过 FOFA 做互联网复测，支持攻击链串联。模型通过兼容 OpenAI/Anthropic 协议的接口配置，项目可设 LLM 费用上限；README 声明仅用于有权测试的项目。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 四条挖掘路径与三种审核验证方式（靶场动态/局部 harness/纯静态）
-- 支持赏金/全量/自定义三种挖掘模式，审计对象涵盖 Web 应用/组件库/混合
-- 漏洞产出含产出日历、中文报告/Advisory/CVE JSON，可追问报告
-- 模型商池多服务商配置，每项目可设 Token 用量上限与 Human-in-the-loop 确认
+- 四条挖掘路径：启发式、Semgrep 快速扫描、历史漏洞绕过、无约束扫描
+- 三种验证方式：静态复核、Docker 靶场动态验证、沙箱局部验证
+- 输出中文报告、PoC、Advisory 与 CVE JSON，支持攻击链串联
+- 多模型商池配置、费用上限与预算耗尽策略
 
 ## 适用场景
 
-- 对 GitHub 开源仓库做白盒漏洞挖掘并生成 CVE/Advisory 报告
-- 结合 Docker 靶场对候选漏洞做动态复现验证
-- 通过 FOFA 对漏洞做互联网复现并串联攻击链
-- 从公开 GHSA 筛选可审计仓库进行批量审计
+- 对自有或授权的 Web 应用/组件库做白盒漏洞挖掘
+- 赏金项目中筛默认可利用的高危害漏洞并生成报告
+- 根据历史漏洞文档尝试绕过补丁验证修复有效性
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: 基于 LLM 的白盒漏洞挖掘 Agent。四条挖掘路径（启发式、快速扫描 Sink 回溯、历史漏洞绕过、无约束）+ Docker 靶场 / 局部 harness / 静态验证，支持互联网复现与攻击链串联。
-> L13: **流水线概要**：Recon（代码地图、鉴权、历史漏洞、文件定权）完成后开始挖掘；创建时可勾选代码库（CodeGraph 源码图 + 可选 Jar Analyzer 业务 jar 图，默认关），开启后与 Recon 并列、地图 
-> L143: |LLM 接口|兼容 OpenAI Chat Completions、OpenAI Responses 或 Anthropic Messages|启动后在设置页填 Base URL、API Key、模型；没有模型无法跑 Agen
+> L7: 导入 GitHub 仓库或源码 zip，自动完成侦察、白盒挖掘、审核与报告输出。支持 Web 应用、组件库与混合仓库，产出中文漏洞报告、PoC、Advisory 和 CVE JSON。
+> L170:   → 挖掘：启发式 / 快速扫描 / 历史漏洞绕过 / 无约束扫描
+> L173:   → 漏洞报告、PoC、Advisory、CVE JSON
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `499ba326aa2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1050b909ac2f` · [字段定义](../../DATASET.md)*

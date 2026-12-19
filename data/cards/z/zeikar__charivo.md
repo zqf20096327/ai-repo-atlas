@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
 
-**给开发者构建可对话 Live2D AI 角色的模块化 TypeScript 框架**
+**TypeScript 框架：为 AI VTuber/伴侣构建 Live2D 形象与语音**
 
-Charivo 将 Live2D 角色拆分为 body（core 的 perform/react/interrupt 与发言权仲裁）、brain（文本聊天或实时语音管理器）和模态包（LLM/TTS/STT/realtime/render），各部分可独立替换。浏览器直连客户端仅限开发调试（密钥会暴露），生产路径经由 @charivo/server/* 的服务端路由中转。README 明确说明它不负责规划、持久记忆与发言决策，这些归应用或外部 agent 运行时。以 npm 包与示例工程（web、vtuber）分发。
+模块化的 TypeScript 框架，覆盖语音、表情、动作、视线与实时对话，将编排、有状态管理器、浏览器端客户端与服务端提供者分层解耦，可逐个替换。角色可用 Live2D 或开源替代方案 Iki 渲染；LLM 对话中模型可调用 setExpression/playMotion/lookAt 等 avatar 工具驱动表情动作；支持 TTS、STT、唇形同步与 speech-to-speech 实时语音。README 明确其定位是角色的身体而非 agent 框架：规划、持久记忆与说话时机由上层应用决定。提供 Playground、Web demo、Companion demo 三个浏览器示例。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Charivo 将 Live2D 角色拆分为 body（core 的 perform/react/interrupt 与�
 
 ## 能力要点
 
-- core/brain/模态包分层，各环节可替换而无需重写整栈
-- LLM 通过工具调用 setExpression/playMotion/lookAt 驱动表情与动作，含唇形同步
-- 实时语音支持 OpenAI Realtime 与 Gemini Live 两种提供方，切换仅改客户端与 startSession 调用
-- 无需 LLM 与 API key 的浏览器 Playground demo
+- 模块化包结构：core/llm/tts/stt/realtime/render 按层拆分，可替换
+- LLM 通过 catalog 约束的工具调用驱动表情与动作，另有分类器调用方案
+- 实时语音支持 Gemini Live 与 OpenAI Realtime 两种后端，客户端可切换
+- 区分浏览器直连（仅开发用）与服务端中转（生产路径）两种接入方式
 
 ## 适用场景
 
-- 在网页应用中嵌入能与用户语音对话的 Live2D 角色
-- 让 LLM 回复同时驱动角色的表情、动作与视线
-- 搭建自主播报的虚拟主播节目（examples/vtuber）
+- 开发带 Live2D 形象的网页 AI 聊天伴侣
+- 搭建自动说话排程的 AI VTuber 节目
+- 为已有应用添加会说话、有表情的虚拟角色
 
 ## 场景标签
 
-`语音 Agent` `Agent 框架` · 领域:Agent 开发
+`语音 Agent` `语音合成` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: Charivo is a modular TypeScript framework for voice, expression, motion, gaze,
-> L165: - LLM: `@charivo/llm/remote` + a server route using a provider package such as `@charivo/server/openai`, `@charivo
+> L23: Charivo is a modular TypeScript framework for voice, expression, motion, gaze,
 > L226: Charivo is the character's embodiment, not an agent framework. Planning,
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `791d1a67e57a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `98a1dbf46cc6` · [字段定义](../../DATASET.md)*

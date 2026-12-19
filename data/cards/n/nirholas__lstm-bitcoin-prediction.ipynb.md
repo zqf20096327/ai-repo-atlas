@@ -2,15 +2,15 @@
 
 ⭐ 28 · Jupyter Notebook · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb) · [官网](https://three.ws) · 个人维护
 
-**单文件 Jupyter 笔记本：训练 LSTM 预测比特币日收盘价**
+**教学 notebook：用 Keras LSTM 演示比特币次日价格预测**
 
-一个自包含的 Jupyter 笔记本：运行时从 CryptoCompare 公共端点下载 2000 天 BTC/USD 日线数据（无需 API key），按时间切分训练/测试集，构造 7 日窗口并归一化，训练 Keras 单层 LSTM（20 单元）模型，用 MAE 评估并绘制实际与预测价格及日收益率对比图。参数集中在单个单元格可调，改 fsym 可换资产。README 声明这是机器学习练习而非金融建议，训练结果已提交在笔记本内可直接阅读。
+单文件自包含的 Jupyter notebook：从 CryptoCompare 下载每日 BTC/USD K 线，按时间切分训练/测试集，构造 7 天滑窗并归一化，训练 20 单元 LSTM（MAE 损失、Adam 优化器）预测次日收盘价，并绘制价格与日收益对比图。保存的输出展示预测日收益相关性为 -0.09、整体后移一天则达 0.99，说明模型主要复述最新已知价格。需 CryptoCompare API key，CPU 训练约 3 秒/epoch。声明非金融建议，LICENSE 保留所有权利。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 运行时自动下载数据，笔记本自包含可直接运行
-- 7 日窗口归一化学习相对变化而非绝对价格
-- 所有超参数集中在单个单元格，可换资产符号建模
-- 输出图表与指标已提交，可在 GitHub 上直接阅读
+- 数据下载、建模、训练、评估绘图全部在一个 notebook 内完成
+- 已提交的运行输出展示一日滞后现象（收益相关性 -0.09，后移一天为 0.99）
+- 参数集中在单一单元格可调（窗口长度、神经元数、epoch 等）
+- 数据辅助函数自带无需联网的单元测试
 
 ## 适用场景
 
-- 学习 LSTM 时间序列建模的完整流程
-- 对比模型预测与真实日收益率的样本外表现
-- 作为模板替换资产符号做其他币种实验
+- 学习 LSTM 时间序列预测的完整流程
+- 演示仅用历史价格预测为何不具可交易性
+- 更换币种或报价货币重跑同一预测流程
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: A single Jupyter notebook that trains an LSTM neural network to predict the daily closing price of Bitcoin (BTC/USD)
-> L14: 4. **Builds the model** — Keras `Sequential`: one `LSTM` layer (20 units) → `Dropout` (0.25) → `Dense(1)` → linear 
+> L96: A single Jupyter notebook that walks through time-series forecasting with an LSTM (long short-term memory) recurren
+> L104: Not in a way you can trade on, and the notebook measures that instead of hiding it. In the saved run the test MAE 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `c093ab8adcc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f3e8f3ea6bb3` · [字段定义](../../DATASET.md)*

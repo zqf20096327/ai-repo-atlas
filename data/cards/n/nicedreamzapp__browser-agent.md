@@ -1,10 +1,10 @@
 # nicedreamzapp/browser-agent
 
-⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 个人维护
 
-**本地浏览器 AI 代理与共享浏览器安全代理（Apple Silicon/MLX）**
+**本地 AI 代理在你已登录的真实浏览器后台标签中执行网页任务**
 
-两件配套工具：一是运行在本机 MLX 模型上的浏览器代理（agent.py），用自然语言下达任务，在真实 Brave 浏览器与 shell 中执行；二是 broker，一个占用 CDP 9222 调试端口的本地代理，为每个代理分配独占标签页租约，识别用户正在操作的页面并阻止代理干扰。代理部分需 Apple Silicon（建议 32GB 统一内存）、Python 3.12+ 及 claude-code-local 的 MLX 服务器；broker 可与任何 CDP 工具（Playwright 等）配合使用。声称处理跨域 iframe、Shadow DOM、ProseMirror；限制：跨站 frame 内验证码点击仅计为焦点活动。
+由两部分组成：broker 是常驻本地的代理程序，接管浏览器调试端口（9222），通过租约机制给每个 AI 代理分配独立后台标签页，阻止代理抢夺或重载用户正在使用的标签，并兼容任何讲 CDP 的工具（Playwright、browser-use 等）；agent 是运行在 Apple Silicon Mac 上的本地模型助手，输入英文任务后由模型规划步骤并驱动浏览器与 shell，不经云端 API。安装脚本支持 Mac 与 Windows 一行命令，Linux 暂无一键安装；Chrome 136+ 需单独 profile 才能接入。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 本地 MLX 模型驱动，不调用云端 API
-- broker 独占标签页租约与人类活动检测（isTrusted 事件、20 秒静默窗口）
-- 五条规则（一任务一标签页、先看后点、察觉人类介入等）在代理与 broker 两侧均有测试
-- broker 兼容任意 CDP 客户端（Playwright、chrome-devtools-mcp 等）
+- broker 给每个代理独占标签租约，兼容 Playwright/browser-use 等 CDP 工具
+- 检测真实键鼠输入，用户操作中时代理动作被拒绝
+- 代理运行本地模型（Apple Silicon），无云端调用
+- 任务结束后自动关闭代理自己开的标签页
 
 ## 适用场景
 
-- 在已登录的真实浏览器中让本地 AI 代为完成网页任务
-- 多个浏览器代理并行时避免互相抢占标签页
-- 人在代理操作的页面上手动输入时保护其工作不被覆盖
+- 让 AI 在已登录的网站后台代办事务（如填隐私退出表单）
+- 多个 AI 代理共享同一浏览器且互不干扰
+- 保持自己屏幕不被代理接管的同时让代理干活
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: |🌐|**The agent** (`agent.py`)|You type a task in plain English. A model running on your own Mac picks the steps, an
-> L121: **2. The agent.** Needs Apple Silicon (32 GB+ unified memory recommended), Python 3.12+, and the local MLX server 
+> L29: It has two parts. **The broker** runs quietly in the background and gives every agent its own tab, kept apart from 
+> L93: The repo is two pieces built to work together. **The agent** (`agent.py`): you type a task in plain English, a mode
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `1860a81c29a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c7b6813dd7c2` · [字段定义](../../DATASET.md)*

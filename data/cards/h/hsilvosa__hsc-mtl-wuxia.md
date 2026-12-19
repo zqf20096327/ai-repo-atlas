@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · 推送 2026-12-16 · [GitHub](https://github.com/hsilvosa/hsc-mtl-wuxia) · 个人维护
 
-**武侠小说中英机器翻译的本科论文研究实现与评测框架**
+**武侠小说中译英的 NMT 与 LLM 翻译对比研究（本科论文）**
 
-西班牙拉科鲁尼亚大学本科毕业论文（TFG）的配套仓库，包含实现代码、数据集、流水线配置与评测框架。研究对比三种机器翻译范式（SMT/NMT/微调 LLM）在武侠文学中译英上的表现：含语料切分与 LaBSE 对齐流水线、NLTK IBM 模型的 SMT 基线、四个 NMT 模型微调、五个 LLM 的 QLoRA 微调，以及 BLEU/COMET 等自动指标和 LLM-as-a-Judge 定性评测。数据集与微调模型发布于 Hugging Face Hub。依赖 pip 安装，LLM 实验在 CESGA HPC 节点上以 sbatch 运行。
+西班牙拉科鲁尼亚大学本科论文（TFG）的配套代码库，研究武侠/仙侠题材中文网络小说的英译。实现包含三条线：领域平行语料构建与中文分章工具、四个 seq2seq NMT 模型的全量微调流水线、四个开放权重 LLM 的 QLoRA（4-bit NF4）微调与五套结构化提示模板；另提供 SacreBLEU/COMET 等指标评估脚本。原始语料因版权限制不入库，需用户自备合法文本；微调后权重发布在 Hugging Face，并托管在线翻译 Demo。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 端到端流水线：原始文本→切分→LaBSE 跨语对齐→平行语料
-- SMT/NMT/LLM 三范式对比，LLM 采用 QLoRA 微调
-- 量化评测（SacreBLEU/chrF2/ROUGE-L/METEOR/COMET）与 LLM-as-a-Judge 定性评测
-- 数据集与微调模型公开在 Hugging Face Hub
+- 同时覆盖 NMT 全量微调与 LLM QLoRA（4-bit NF4）两条技术路线
+- 五种结构化提示模板（BASE/FANT/LIT/MT/ACAD）与拼音转写指令
+- SacreBLEU/chrF/ROUGE-L/METEOR/COMET 多指标评估框架
+- 领域微调权重发布于 Hugging Face Collection，附交互翻译 Demo
 
 ## 适用场景
 
-- 复现武侠/仙侠文学领域的机器翻译对比实验
-- 获取已对齐的武侠中英平行语料用于训练
-- 参考 QLoRA 微调大模型做领域适配的流程
+- 复现武侠/仙侠领域机器翻译的微调与评估实验
+- 研究 LLM 提示工程与上下文学习在文学翻译中的作用
+- 搭建中文学术文本的分章与平行语料处理流水线
 
 ## 场景标签
 
-`模型评测` `微调` · 领域:评测与运维
+`微调` `模型评测` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: This repository contains the implementation, datasets, pipeline configurations, and evaluation frameworks for the Ba
-> L30: This project implements an end-to-end pipeline from raw, unaligned web/book sources to fine-tuned advanced sequence
-> L170: Following the LLM-as-a-Judge paradigm, validation protocols utilize state-of-the-art closed engines (Claude 3.5 So
+> L11: This repository (`hsilvosa/hsc-mtl-wuxia`) contains the core codebase, configurations, and thesis documentation for
+> L25: Translating Chinese web literature of the *wuxia* and *xianxia* genres into English can be a complex task due to it
+> L86: This project investigates domain adaptation across encoder-decoder NMT models and decoder-only LLMs (prompt enginee
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `bfe69d0bc89d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c4fe16eb9b97` · [字段定义](../../DATASET.md)*

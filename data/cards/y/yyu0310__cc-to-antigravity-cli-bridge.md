@@ -2,9 +2,9 @@
 
 ⭐ 29 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yyu0310/cc-to-antigravity-cli-bridge) · 个人维护 · 中文 README
 
-**从 Claude Code 驱动 Antigravity CLI 的桥接脚本与提示前缀**
+**让 Claude Code 驱动 Antigravity CLI（agy）的桥接工具**
 
-由两部分组成的薄桥接：research-prefix.md 提示前缀要求多角度搜索、注明日期来源并给出决策优先回答；scripts/ccagy.sh 在临时目录中应用前缀并调用 agy -p 一次性查询，避免项目 AGENTS.md 泄入。面向已持有 Claude Code 与 Gemini 订阅的用户，用 Gemini（或 Claude Sonnet/Opus、GPT-OSS）补足搜索与轻量辅助，并通过 AGENTS.md→CLAUDE.md 符号链接共享系统提示。限制：截至 2026-07 agy 无原生记忆 API 与 hook schema，无记忆同步。
+一套脚本与说明，用于从 Claude Code 调用 Google Antigravity CLI（agy）：通过 `agy -p` 以订阅额度执行单次研究与辅助调用，共享同一份系统提示（将 AGENTS.md 符号链接到 CLAUDE.md），并可选套用 research-prefix.md 前缀以获得多角度检索、注明日期来源的决策优先式回答。安装需先装 agy CLI 并登录 Google 账号；不含记忆同步或 hook 适配等深度集成。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- research-prefix.md 提示前缀：多角度搜索、带日期来源、决策优先回答
-- ccagy.sh 在干净 cwd 运行并自动选取最新 Gemini Pro/Flash
-- AGENTS.md 符号链接共享 Claude Code 系统提示
-- 可在 agy 中调用 Claude Sonnet/Opus 4.6 与 GPT-OSS 120B
+- scripts/ccagy.sh：加 research 前缀并在干净 cwd 运行 agy -p
+- 通过符号链接 AGENTS.md ↔ CLAUDE.md 共享系统提示
+- ccagy.sh 每次运行读取 agy models 自动选择模型
+- 反爬页面上 Gemini 通道与 Claude 搜索双轨对照
 
 ## 适用场景
 
-- Claude web_search 失败时用 Gemini 双轨搜索补源
-- 用已有 Gemini 订阅额度在终端做一次性研究查询
-- 让 Claude Code 与 Antigravity CLI 共用同一系统提示
+- 在终端里用已订阅的 Gemini 额度做一次性研究查询
+- 用 Gemini 作为 Claude 回答的第二意见交叉核对
+- 让两个 CLI 工具共用同一份系统提示文件
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: # Claude Code to Antigravity CLI (agy) bridge
 > L7: Drive Google's Antigravity CLI (`agy`) from Claude Code: use your Gemini subscription for search and model work that
-> L88: - `scripts/ccagy.sh`: prefix + `agy -p` from a clean cwd
+> L9: Replaces claude-code-antigravity-ide-bridge, which is now archived. Third in the CC harness bridge series (Grok, Cod
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e8f12b2df8a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eb0c30e78596` · [字段定义](../../DATASET.md)*

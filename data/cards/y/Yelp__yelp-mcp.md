@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Yelp/yelp-mcp) · [官网](https://business.yelp.com/data/products/fusion-ai/) · 组织维护
 
-**将 Yelp 商户数据与对话能力接入 MCP 客户端的工具服务器**
+**面向 MCP 客户端的 Yelp 数据工具服务器**
 
-Yelp 官方维护的 Model Context Protocol 服务器，暴露 yelp_agent 单一工具：接收自然语言查询（含经纬度、chat_id 多轮追问参数），返回商户搜索、比较、行程规划等自然语言与结构化数据，底层调用需 API key 的 Yelp Fusion AI 服务（含仅按需开放的餐厅预订）。面向使用 Claude、Cursor、VS Code 等 MCP 客户端的开发者。支持 stdio/streamable-http/sse 三种传输方式，可本地 uv 运行或构建 Docker 镜像。
+Yelp 官方提供的 MCP 服务器，对外暴露一个 yelp_agent 工具，通过 Yelp Fusion AI API 将自然语言的本地商户查询（搜索、详情、比较、行程规划、餐厅预订）转换为回答与结构化商户数据，支持基于 chat_id 的多轮对话与经纬度定位参数。服务器支持 stdio、streamable-http、sse 三种传输协议，带 Host/Origin 校验的 DNS rebinding 防护，不认证客户端，需 Yelp Fusion API key（免费试用制，预订功能需联系开通）。通过 uv 管理依赖，可容器化运行。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Yelp 官方维护的 Model Context Protocol 服务器，暴露 yelp_agent 单一
 
 ## 能力要点
 
-- yelp_agent 工具支持自然语言商户查询、比较与行程规划
-- 通过 chat_id 支持多轮追问
-- 支持 stdio/streamable-http/sse 三种传输协议
-- 提供 Docker 镜像构建方式
+- 暴露 yelp_agent 工具：自然语言查询返回回答与结构化商户数据
+- 支持 chat_id 多轮对话与经纬度定位搜索
+- 三种传输协议：stdio、streamable-http、sse
+- 内置 Host/Origin 校验以防 DNS rebinding 攻击
 
 ## 适用场景
 
-- 在 MCP 客户端中用自然语言查询本地商户信息
-- 构建需要商户数据（点评、营业信息等）的 agent 应用
-- 通过对话方式完成商户比较与行程规划
+- 在 Claude/Cursor/VS Code 等 MCP 客户端里用自然语言查找本地商户
+- 为 agent 应用接入 Yelp 商户数据查询能力
+- 通过对话流程探索餐厅空位并预订
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L14: This server exposes one primary tool:
+> L16: * **yelp_agent**: Designed for agent-to-agent communication. This tool handles natural language requests about loca
 > L61: This repository is designed to be run as a Model Context Protocol server. You will need an MCP client (like compati
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `10cbd67ce50a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eab44a073298` · [字段定义](../../DATASET.md)*

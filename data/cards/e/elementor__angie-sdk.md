@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/elementor/angie-sdk) · [官网](https://elementor.github.io/angie-sdk/demo/) · 组织维护
 
-**WordPress Angie AI 助手的 MCP 扩展 SDK，供插件开发者接入**
+**WordPress 插件开发者接入 Angie AI 助手的 MCP SDK**
 
-Elementor 维护的 TypeScript SDK，用于为 WordPress AI 助手 Angie 创建自定义 MCP 服务器：基于官方 TypeScript MCP SDK（MCP 1.20.1），支持在浏览器中以 JavaScript 模块运行 MCP server、无需外部网关即可向 Angie 注册，并可让 Angie 在当前页面上下文中调用插件能力。提供工具注册、指令说明、Angie 扩展的 tool annotations、prompt/context 触发（含 URL hash 深链）、嵌入式聊天 UI（loadSidebarV2）等 API。限制：不支持 Prompts、OAuth 2.0 外部认证、Elicitation、Roots 与 STDIO 传输；后端安全（权限/nonce）由开发者负责。
+Elementor 发布的 JavaScript SDK，用于扩展 WordPress AI 助手 Angie 的能力。插件开发者用官方 TypeScript MCP SDK 编写 MCP Server，通过本 SDK 在浏览器中以 JS 模块运行（无需 PHP 或外部 SSE/HTTP MCP Server），并向 Angie 注册以被发现和调用。支持 Tools/Resources/Notifications/Sampling，不支持 Prompts、OAuth 2.0 外部认证、STDIO 传输；README 要求开发者自行实现后端权限校验与输入验证。通过 npm 安装，附带示例插件与嵌入聊天 UI 的 loadSidebarV2 接口。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Elementor 维护的 TypeScript SDK，用于为 WordPress AI 助手 Angie 创建�
 
 ## 能力要点
 
-- 在浏览器中运行 MCP server，无需 PHP 或外部 SSE/HTTP 服务
-- 无外部 MCP 网关即可向 Angie 注册 server
-- 以 prompt/contextAttachment/suggestions 触发 Angie，支持 URL hash 深链
-- 扩展 MCP tool annotations（资源依赖、模型偏好等 Angie 专有元数据）
+- 在浏览器中以 JS 模块运行 MCP Server，无需 PHP/外部服务器
+- 通过 SDK 直接向 Angie 注册 MCP Server，无需外部 MCP Gateway
+- 支持 Tools、Resources、Notifications 与经后端的 Sampling
+- 提供 URL hash 深链触发与 loadSidebarV2 嵌入 Angie 聊天界面
 
 ## 适用场景
 
-- WordPress 插件开发者把插件功能暴露为 Angie 可调用的 MCP 工具
-- 在当前页面让 Angie 感知并操作用户屏幕上的内容
-- 将 Angie 聊天 UI 嵌入任意网页（侧栏或悬浮窗）
+- 让 Angie 能调用我开发的 WordPress 插件功能
+- 在自己网站的侧边栏/浮动聊天中嵌入 Angie UI
+- 为插件编写 MCP 工具并调试注册与调用过程
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发工具/AI 助手扩展
 
 ## 证据(README 行号)
 
 > L5: **An SDK for extending Angie AI Assistant capabilities.**
 > L7: This SDK enables you to create custom MCP servers that Angie can discover and use to run your plugin features.
-> L13: Angie is a WordPress AI Assistant that can perform almost any task on a WordPress website.
+> L17: Angie is built on an MCP-based architecture, enabling you to create custom MCP servers that expose your plugin's ca
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `27fc03d17665` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9491510064b3` · [字段定义](../../DATASET.md)*

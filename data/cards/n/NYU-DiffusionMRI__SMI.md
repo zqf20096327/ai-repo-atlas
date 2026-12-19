@@ -2,9 +2,9 @@
 
 ⭐ 30 · MATLAB · 推送 2026-12-02 · [GitHub](https://github.com/NYU-DiffusionMRI/SMI) · 组织维护
 
-**MATLAB 工具箱：估计白质扩散标准模型参数**
+**白质扩散标准模型参数估计的 MATLAB 工具箱**
 
-面向扩散 MRI 研究者的 MATLAB 工具箱，对白质 Standard Model 做参数估计：先用最小二乘估计扩散信号的旋转不变量，再用基于前向模型生成训练数据的数据驱动机器学习回归（默认三次多项式）估计 SM 参数。输入为 4D 扩散加权数据、FSL 格式协议文件与噪声图，支持多种 b 张量形状与可变回波时间，输出组织分数、扩散率及可选的隔室 T2 值。不适用于灰质；当前实现仅限 MATLAB，相关发展含美国专利。
+MATLAB 工具箱，对白质中水扩散的标准模型（SM）做参数估计：读取 4D 扩散加权数据与 FSL 格式的 bval/bvec 协议文件，可选支持多 B-tensor 形状与多 TE 输入，输出区隔分数、扩散系数、各向异性不变量及 T2 图。参数估计采用数据驱动的机器学习回归（默认三次多项式），配合随工具箱保存的 Gaussian 训练先验，也支持自定义均匀采样边界。不适用于灰质。README 声明此 MATLAB 版本将于 2026 年 12 月 31 日后停止维护，转向 DESIGNER-v2 中的 Python 实现（TMI）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 旋转不变量 + 机器学习回归的两步参数估计流程
-- 支持多 b 值、多种轴对称 b 张量形状与可变回波时间输入
-- 输出分数、各向异性、扩散率及（可变 TE 时）隔室 T2 图
-- 提供三个 DESIGNER 预处理过的示例数据集与 example.m 脚本
+- 基于机器学习回归的 SM 参数估计（默认三次多项式）
+- 支持 LTE 及多 B-tensor 形状、多回波时间（TE）输入
+- 随工具箱附带保存的 Gaussian 训练先验，支持自定义先验
+- 提供 example.m 与三个经 DESIGNER 预处理的示例数据集
 
 ## 适用场景
 
-- 对临床扩散 MRI 数据估计白质微结构参数
-- 研究可变 TE / b 张量形状对参数估计的作用
-- 生成可用于 MRtrix3 纤维追踪的 ODF 球谐分解
+- 对临床 dMRI 数据估计白质微结构参数
+- 利用多 TE 数据生成区隔 T2 图
+- 复现 NeuroImage 2022 论文中的 SM 可重复性实验
 
 ## 场景标签
 
- · 领域:医学影像/神经科学
+ · 领域:科研/医学影像分析
 
 ## 证据(README 行号)
 
-> L86: Then, the SM parameters are estimated from the rotational invariants of the signal (up to L=4 as default option). U
-> L1: # Standard Model Imaging (SMI) toolbox
+> L6: This MATLAB toolbox contains all necessary functions for parameter estimation of the Standard Model (SM) of diffusio
+> L113: Then, the SM parameters are estimated from the rotational invariants of the signal (up to L=4 as default option). 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d253e7ec26b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ee9a430e3304` · [字段定义](../../DATASET.md)*

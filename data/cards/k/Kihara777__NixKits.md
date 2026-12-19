@@ -2,9 +2,9 @@
 
 ⭐ 29 · Nix · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
 
-**Nix 打包合集：软件、补丁、NixOS 模块与 AI 编码助手技能**
+**Nix/NixOS 用户集成软件包、补丁与 AI 编码助手技能的合集**
 
-以 Nix flake 形式分发的合集：收录 9 个软件包（含 Blender/Godot 的 MCP Server、DeepSeek 终端编码代理 codewhale、逆向工程 CLI rea 等）、DSH 插件与 Agent 预设模式、ASUS 设备与 ComfyUI ROCm 等 overlay 补丁，以及十余个供 AI 编码助手使用的中文 SKILL.md 技能（Nix 打包、上游审计、Agent 自我维护等）。通过 flake input 或 nix develop 使用，附带二进制缓存。技能面向中文用户与中国开源模型；Claude Code 已从技能安装目标中移除（因国籍判断逻辑）。
+以 Nix flake 形式组织的合集：收录十余个软件包（B 站 CLI、MCP Server、DeepSeek 终端编码代理、逆向工程 CLI 等）、DSH 插件与 Agent 预设、ASUS/ComfyUI/交叉编译等 nixpkgs overlay 补丁，以及十余个面向 AI 编码助手的中文 SKILL.md 技能（flake 更新检查、上游贡献审计、Nix 打包等）。通过 flake input 引入并声明二进制缓存，提供 nix develop 即用开发环境。技能主要面向中文用户与中国开源模型；Claude Code 已从技能安装目标移除。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 个软件包含 MCP Server 与终端编码代理
-- DSH 插件与 3 种 Agent 预设模式（NixOS/狐莉/新闻三要素）
-- overlay 补丁覆盖 asusctl、ComfyUI ROCm、Plasma 主题等
-- 十余个中文 SKILL.md 技能，含通用 Nix 打包与上游审计流程
+- Nix flake 一站式引入软件包、DSH 插件与 Agent 预设（NixOS 模式/狐莉模式等）
+- 独立 overlay 补丁：ComfyUI ROCm 集成、asusd 温度看门狗、交叉编译修复等
+- 14 个中文 SKILL.md 技能：flake 升级检查、nixpkgs 上游审计、NixOS 配置恢复、llama.cpp 调优等
+- nix develop 即用开发环境（opencode、ruyi 多通道）
 
 ## 适用场景
 
-- 用 Nix 声明式安装 MCP Server 与编码代理等工具
-- 为 DeepSeek Harness 配置 NixOS 场景插件与 Agent 预设
-- 给 AI 编码助手挂载 Nix 打包与维护类中文技能
-- 修补 NixOS 上游包（asusctl、ComfyUI ROCm）获得设备体验修正
+- 声明式安装 B 站 CLI、MCP Server、DeepSeek 编码代理等工具到 NixOS
+- 为 AI 编码助手装载 Nix 打包与上游贡献工作流技能
+- 用 overlay 补丁解决 ComfyUI ROCm、ASUS 平台档位等硬件适配问题
 
 ## 场景标签
 
- · 领域:开发工具/NixOS 生态
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: NixKits — 软件、补丁、NixOS 模块与 AI 编码助手的技能合集。
-> L88: 供 AI 编码助手使用的技能：
+> L89: 供 AI 编码助手使用的技能：
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f9e0b6292ad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bb559433d2b6` · [字段定义](../../DATASET.md)*

@@ -2,17 +2,17 @@
 
 ⭐ 31 · Zig · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yyydddkkk/nib-code) · 个人维护 · 中文 README
 
-**轻量级命令行编码 agent：单脚本读改检项目**
+**单二进制终端编码 agent：在 CLI/TUI 中执行代码修改任务**
 
-以 Zig 编写、嵌入 QuickJS 的终端编码 agent。核心机制是 Run：模型在单步中写出一个 JavaScript 脚本完成读取、编辑与检查，每个 Run 汇总为一个可点击查看 diff 与结果的块。支持交互模式、单次提问、会话续接，通过 /provider 登录 Codex、Claude、OpenAI、DeepSeek、Grok 或自定义端点；提供 hooks、MCP、插件与 AGENTS.md 约定。安装脚本写入 ~/.local/bin，源码构建需 Zig 0.17。沙箱模式下写操作限于项目目录、临时目录与构建缓存。
+以 Zig 编写、内嵌 JavaScript 引擎的静态二进制编码 agent，提供持久会话与 TUI 界面，不依赖 Node.js 或 Python 运行时，无常驻守护进程。模型通过 `/provider` 登录、`/model` 选择，支持自定义 endpoint。核心机制是模型编写 JavaScript 组合工具，在单个 Step 内完成读取、编辑与验证，可并发执行。扩展（Skills/插件/MCP/hooks）默认 opt-in；提供工作区写沙箱、本地会话日志、无遥测。Windows 为预览版，Linux x86_64/arm64 与 macOS Apple silicon 提供安装脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单步 JavaScript 脚本完成读取、编辑与检查（Run 机制）
-- 6.7 MB 静态 Linux x86-64 二进制，无运行时依赖
-- 支持 MCP 服务器与插件（skills/commands/MCP 打包）
-- Landlock/sandbox-exec 沙箱限制写操作范围
+- 单个静态二进制，4–9 MiB 量级，无 Node.js/Python 运行时依赖
+- JavaScript Runs：模型编写脚本组合工具，一步内读写验证并并发执行
+- 多 provider 接入：Codex、Claude、OpenAI、DeepSeek、Grok 及自定义 endpoint
+- 本地会话日志、可选工作区写沙箱、无遥测与后台更新检查
 
 ## 适用场景
 
-- 在终端里让 agent 读取、修改并测试项目代码
-- 用 /provider 切换多家模型服务或自定义端点
-- 通过 MCP 与插件扩展 agent 的技能与命令
+- 在终端中让 agent 修复代码并通过真实 diff 检查改动
+- 在项目目录里以 TUI 交互式对话并恢复上次会话
+- 用 `/btw` 在任务运行中穿插提无工具的问题
+- 以后台子 agent 在独立 Git worktree 中并行执行任务
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: A small, focused, quiet coding agent.
-> L9: nib works in Runs: the model writes one JavaScript script that reads, edits and checks your project in a single step
-> L56: Run `nib`, then `/provider` to sign in; `/model` picks a model. Codex, Claude, OpenAI, DeepSeek, Grok or your own e
+> L5:  A coding agent without compromise.
+> L9: One static binary, with a complete toolchain, persistent sessions, and a terminal interface. Written in Zig, with an
+> L30: Use `/provider` to sign in and `/model` to choose a model. Codex, Claude, OpenAI, DeepSeek, Grok, or your own endpo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `38db2bfe1a4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `54a4cd9a075d` · [字段定义](../../DATASET.md)*

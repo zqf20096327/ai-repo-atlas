@@ -2,9 +2,9 @@
 
 ⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/pdhimal1/AI-Project) · [官网](https://ai-project-tau-ten.vercel.app) · 个人维护
 
-**用机器学习预测股价的桌面 GUI 应用**
+**基于 SVM 与技术指标预测下一交易日股价的桌面/网页应用**
 
-基于 Python 的股票价格预测桌面应用：通过 yfinance 从 Yahoo Finance 拉取历史行情，计算 RSI、MACD、SMA、EMA 等技术指标作为特征，用 SVM（scikit-learn）预测下一交易日收盘价，并自动跳过周末与市场假日。提供 GUI，支持股票代码自动补全、90/180/360 天训练周期选择和 matplotlib 交互图表。需 Python 3.8+ 与网络连接，提供 Windows 批处理和 Mac/Linux shell 启动脚本。声明仅用于教育目的，预测不保证准确。
+从 Yahoo Finance 读取历史价格，计算 RSI、MACD、SMA、EMA 技术指标作为特征，用 scikit-learn 的 SVM（RBF 核）训练模型，预测下一交易日收盘价，并自动跳过周末与假日。提供 Tkinter GUI（自动补全、交互图表、90/180/360 天训练期选择）与部署在 Vercel 上的 JavaScript 网页版（含 20 天 walk-forward 回测）。README 声明仅供教育用途，预测不保证准确。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- SVM 机器学习结合 RSI/MACD/SMA/EMA 技术指标预测下一交易日收盘价
-- 90/180/360 天训练周期可选，智能检测下一交易日（跳过周末与假日）
-- GUI 带股票代码自动补全（100+ 股票数据库）与价格走势图表
-- 提供 Windows/Mac/Linux 一键启动脚本
+- SVM（RBF 核）预测下一交易日收盘价
+- RSI/MACD/SMA/EMA 技术指标作为特征
+- 网页版含 20 天 walk-forward 回测，对比'不变'基线
+- 训练期可选 90/180/360 天
 
 ## 适用场景
 
-- 学习机器学习在股市预测中的应用
-- 查看带技术指标的价格走势图表
-- 对比不同训练周期下的股价预测结果
+- 查看某只股票下一交易日的预测价格与历史走势图
+- 对比不同训练期长度下的预测结果
+- 学习机器学习结合技术指标做时间序列预测的流程
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+ · 领域:金融/个人工具
 
 ## 证据(README 行号)
 
 > L3: A user-friendly stock price prediction application powered by Machine Learning and Technical Analysis.
-> L178: 4. **Machine Learning** - SVM algorithm learns patterns from historical data
+> L188: 4. **Machine Learning** - SVM algorithm learns patterns from historical data
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `3b91a9f68783` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `376ca7569560` · [字段定义](../../DATASET.md)*

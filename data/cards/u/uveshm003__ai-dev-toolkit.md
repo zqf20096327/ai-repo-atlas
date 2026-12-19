@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/uveshm003/ai-dev-toolkit) · 个人维护
 
-**AI 编程智能体的技能/插件/MCP/工作流策展清单**
+**AI 编码 agent 的技能/插件/MCP 工具策展清单（61 项，覆盖 SDLC）**
 
-覆盖软件开发全生命周期及写作场景的 AI 编程智能体工具清单，收录技能、插件、MCP 服务器与工作流，按规划、编码、测试、评审、安全、部署等章节组织，并按 Top 10 与用户栈分类给出推荐组合。每条目说明用途、适用时机与安装命令，附官方来源、需 API key、兼容智能体三类标签，列表每周做链接校验，以 CC0 许可发布。
+一个策展清单项目：收录 61 个面向 AI 编码 agent 的 skills、plugins、MCP 服务器与工作流，按规划、编码、测试、评审、安全、部署、写作等软件开发生命周期阶段组织。每条说明用途、适用 agent 与安装命令，附标签（官方来源、需 API key、兼容 agent）。2.0 版新增可搜索的工具浏览器、5 个可编辑起始组合与可分享链接，本地打开 docs/index.html 使用。许可为 CC0，每周做链接检查并标注最后核验日期。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 按 SDLC 全生命周期组织条目并排序
-- 每条目含用途说明与安装命令，附官方/API key/兼容智能体标签
-- 提供 Top 10 与按用户角色的推荐组合表
-- 自述每周链接检查并复验安装命令
+- 收录 61 个工具，按 SDLC 阶段与写作类别组织
+- Top 10 榜单与按角色推荐的起始组合（solo builder/Flutter/团队/写作/学习）
+- 统一说明三种技能安装方式（skills CLI、插件、CLAUDE.md）
+- 可搜索工具浏览器与可分享组合链接（本地打开 docs/index.html）
 
 ## 适用场景
 
-- 为 Claude Code/Codex/Cursor 等智能体挑选技能与插件
-- 按自己技术栈查找配套的智能体工具组合
-- 了解 SDLC 各阶段的智能体工作流选项
+- 为 Claude Code/Codex/Cursor 等 agent 按阶段挑选技能与 MCP 工具
+- 不确定从哪开始时按角色拿一套现成组合
+- 安装陌生 skill 前查阅安全提示与扫描工具
+- 按 Karpathy 路线学习 LLM 原理并找相关仓库
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: > The best **skills, plugins, MCP servers and workflows** for AI coding agents (Claude Code, Codex, Cursor, Copilot,
-> L5: > Each entry says **what it does**, **when to use it** and **how to install it**. Within every section, the stronges
-> L9:  License: CC0
+> L7: > The best **skills, plugins, MCP servers and workflows** for AI coding agents (Claude Code, Codex, Cursor, Copilot,
+> L9: > Each entry says **what it does**, **when to use it** and **how to install it**. Within every section, the stronges
+> L61: ## 🧭 Pick your stack
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `13690d8682f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `59ca4f433909` · [字段定义](../../DATASET.md)*

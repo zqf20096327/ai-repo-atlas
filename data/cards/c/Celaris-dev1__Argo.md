@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Celaris-dev1/Argo) · [官网](https://argoai.top) · 组织维护 · 中文 README
 
-**可自托管的持久化 AI 智能体，自带可操作的计算机环境**
+**开源自托管 AI 数字同事平台：每个 bot 拥有独立电脑执行真实任务**
 
-开源 AI agent 平台，定位为可长期运行的 AI 队友/助手：每个 bot 拥有独立会话、记忆、例行任务与历史记录，并可执行操作并出具回执。支持浏览器、终端、文件与图形桌面访问，bot 可互相委托或派生短生命周期 subagent；操作需经每应用 Allow/Ask/Block 审批。提供 Web、Electron 桌面端与 iPhone/Android 客户端，可通过 Docker Compose 镜像安装或从源码以 pnpm 运行，模型凭据由用户自带（BYO）。项目处于 beta 阶段。
+Argo 提供持久化的 AI bot，每个 bot 配备独立电脑（浏览器、终端、文件与图形桌面）、记忆、例程与历史，可在网页与应用中执行操作，配合按应用的 Allow/Ask/Block 审批和操作回执。提供免费托管版（含每日 token 额度）与 Docker Compose 一键自托管路径，另有 Electron 桌面与 Expo 移动客户端可连接自有服务器。项目处于 beta，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 持久化 bot：独立会话、记忆、例行任务与历史
-- 浏览器/终端/文件/图形桌面的计算机访问与每应用审批机制
-- 支持 Docker、E2B、Daytona、CreateOS、Railway 等多种计算机提供方
-- Web/Electron/移动多端客户端，UI 支持 14 种语言
+- 每个 bot 拥有独立电脑：浏览器、终端、文件与图形桌面访问
+- 按应用 Allow/Ask/Block 审批与操作回执机制
+- Docker Compose 一键自托管（约 3.7 GB Lite 版支持 8 GB Linux）
+- 支持 Docker/E2B/Daytona/CreateOS/Railway 等多种电脑提供方
 
 ## 适用场景
 
-- 在自己服务器上长期运行私人 AI 助手
-- 让 bot 执行浏览器自动化与桌面操作并审批其行为
-- 自带模型凭据搭建完整本地技术栈
+- 让 bot 在托管电脑上自动化执行网页与应用任务
+- 自托管完整 AI 助手栈并接入自己的模型
+- 团队共享电脑与隔离私人电脑协作
+- VPS 上长期运行 bot 并通过桌面/移动端连接
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: Argo is an open source AI agent for persistent teammates, and a self-hosted AI assistant you
-> L40: - Browser, terminal, file, and graphical desktop access
-> L89: Open http://127.0.0.1:5173, create an account, and connect a model.
+> L15: Argo bots are persistent teammates, not one-off chats. Each bot has its own computer
+> L54: Argo is an open-source, self-hostable alternative to Grok Bot and the Grok Bot clones.
+> L18: receipts showing every action it took. Use the hosted version, self-host the full stack,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `4e26c512d614` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ce2dbe4ee892` · [字段定义](../../DATASET.md)*

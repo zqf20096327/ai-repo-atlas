@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/epoko77-ai/tokensave) · [官网](https://github.com/epoko77-ai/tokensave) · 个人维护 · 中文 README
 
-**Claude Code 多智能体 harness 的 token 成本 lint 工具**
+**Claude Code 多智能体 harness 的 token 成本 lint 审计工具**
 
-面向 Claude Code 多智能体 harness 的成本审计元技能：由 10 类 ×31 子模式的分类学、静态审计脚本 audit.py（对 ~/.claude 应用 9 条规则）、LLM 调用 0 次的 model_selector.py 决策树、24 行任务→模型矩阵和团队构成矩阵组成。仅用 Python 标准库，无外部依赖，可部署为 Claude Code 技能自动触发。局限：检测基于 ~/.claude/agents 布局与 SKILL.md 约定，仅限 Claude Code（LangChain/CrewAI/AutoGen 需适配器，列于路线图）；成本基线为作者本人 N=1 目录；价格数据带时间戳；未测量质量退化风险。
+针对多智能体 Claude Code harness 的 token 成本优化工具，包含三部分：(1) 10 类别 × 31 子模式的成本反模式分类学（taxonomy.md，附外部引用）；(2) 静态审计脚本 audit.py，对 ~/.claude 全目录应用 9 条规则，约 5 秒完成，零 LLM 调用；(3) 零 LLM 调用的 model_selector.py 决策树，按任务复杂度推荐模型层级。另含 24 行任务→模型矩阵与团队组成矩阵。仅用 Python 标准库，Python 3.10+，无需 pip install。限 Claude Code 布局检测；分类学文档可独立用于设计评审。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- audit.py 静态审计 ~/.claude 全目录，约 5 秒，LLM 调用 0 次
-- model_selector.py 自然语言任务描述→推荐模型+成本估算的 CLI 决策树
-- 10 类 ×31 子模式分类学（taxonomy.md/json），每卡含检测方法与缓解措施
-- 仅标准库，无 pip 依赖，Python 3.10+
+- 10 类别 × 31 子模式的 token 成本反模式分类学，附 JSON 机器可读版本
+- 静态审计脚本 audit.py：9 条规则扫描 ~/.claude，约 5 秒，LLM 0 次调用
+- model_selector.py 决策树按任务复杂度推荐模型层级，LLM 0 次调用
+- 24 行任务→模型矩阵与 8 种 workload × 5 种成本优化模式团队矩阵
 
 ## 适用场景
 
-- 审计我的 Claude Code 多智能体 harness 在哪里泄漏 token 成本
-- 按任务类型决定该用 Haiku/Sonnet/Opus 哪一档模型
-- 作为 SKILL.md 写作或 harness 设计评审时的检查清单
+- 审计自己的 Claude Code 多智能体 harness 找出 token 泄漏点
+- 为任务选择合适的模型层级以控制 API 成本
+- 在编写新 SKILL.md 时按禁用模式清单做检查
+- 用分类学文档做多智能体 harness 团队的入门培训
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/成本工程
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `3268d7b659bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5026a20e7057` · [字段定义](../../DATASET.md)*

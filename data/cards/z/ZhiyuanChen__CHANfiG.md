@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/ZhiyuanChen/CHANfiG) · [官网](https://chanfig.danling.org) · 个人维护
 
-**面向机器学习训练的 Python 配置管理库：命令行改配置**
+**为 ML 研究者简化训练配置管理的 Python 库**
 
-继承 Python dict 实现的配置库，提供 FlatDict、DefaultDict、NestedDict、Config、Registry、Variable、ConfigParser 等组件。核心机制：属性式访问嵌套配置、${} 变量插值、命令行参数解析覆盖默认值、merge/difference/intersect 等操作、json/yaml 读写、类 PyTorch Tensor 的 to/cpu/gpu/tpu 设备转换、freeze/defrost 与 Registry 构建对象。兼容旧 json/yaml 配置与 YACS（替换 CfgNode 即可），从 PyPI 安装，多许可（含 Unlicense、AGPL v3）。
+面向机器学习模型训练的参数配置库：训练涉及大量可配置参数，研究者通常需要维护冗长的配置文件并逐项修改。CHANfiG 通过继承 dict 提供 FlatDict/DefaultDict/NestedDict/Config/Registry 等结构，支持属性式访问、变量插值、排序、合并、类型校验，并可从命令行覆盖参数、读取/写出 JSON 与 YAML。兼容旧有 json/yaml 配置，yacs 用户可替换 CfgNode。通过 PyPI 或源码安装，多许可证发布。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- dict 属性式访问与嵌套结构遍历（all_keys/apply 等）
-- ${} 变量插值与命令行参数覆盖默认配置
-- 类 PyTorch 的 to/cpu/gpu/tpu 设备转换方法
-- Registry 注册构造器并从 Config/dataclass 构建对象
+- 属性式访问嵌套配置：dict.parent.children.name
+- 变量插值 ${} 与惰性求值，支持基本算术
+- ConfigParser 解析命令行参数，直接在 CLI 覆盖配置
+- 支持 JSON/YAML 读写、merge/difference/intersect、freeze/defrost
 
 ## 适用场景
 
-- 机器学习实验中用命令行快速修改训练参数
-- 管理嵌套 json/yaml 配置文件并做合并与比较
-- 兼容已有 YACS 配置的代码库迁移
+- 管理深度学习训练脚本的超参数配置
+- 在命令行直接覆盖默认配置而无需编辑配置文件
+- 从已有的 json/yaml 配置平滑迁移并保持向后兼容
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+ · 领域:机器学习工具/配置管理
 
 ## 证据(README 行号)
 
+> L16: CHANfiG aims to make your configuration easier.
 > L18: There are tons of configurable parameters in training a Machine Learning model.
-> L96: [`FlatDict`][chanfig.FlatDict] supports [`to`][chanfig.FlatDict.to] method similar to PyTorch Tensor.
+> L57: We also introduce [`Variable`][chanfig.Variable] to allow sharing a value across multiple places, and [`ConfigParse
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `cc57a454a256` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f70e90299fc1` · [字段定义](../../DATASET.md)*

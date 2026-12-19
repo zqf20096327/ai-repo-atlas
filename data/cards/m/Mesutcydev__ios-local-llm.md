@@ -2,9 +2,9 @@
 
 ⭐ 29 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Mesutcydev/ios-local-llm) · [官网](https://ondevice.fun/local-ai-studio/) · 个人维护
 
-**iPhone/Apple silicon 本地运行 LLM 的 SwiftUI 离线工作台**
+**在 iPhone 上离线运行 LLM 的本地 AI 工作台与本地 API 服务器**
 
-SwiftUI 编写的本地优先 AI 工作台，在 iPhone 与 Apple silicon Mac（Catalyst）上用 MLX、llama.cpp、whisper.cpp、Core ML 运行语言、视觉、语音与图像生成模型，支持 RAG、Hugging Face 模型发现下载，并提供可选启用的 OpenAI/Anthropic/Ollama 兼容本地 API 与 iPhone-Mac 配对工具协议。无账号、无遥测、默认无云端推理。仓库仅源码分发（IPA 侧载已停止，App Store 上架未发布），需 XcodeGen、CocoaPods、CMake 自行构建原生推理框架；不随仓库分发任何模型权重。
+基于 SwiftUI 的 iOS/macCatalyst 应用，在设备端运行语言、视觉、语音与图像生成模型，推理默认本地进行。通过 MLX、llama.cpp、whisper.cpp 与 Core ML 加载模型，提供聊天、代码辅助、摄像头图像分析、语音活动检测/转录/合成及 RAG。可选开启本地 OpenAI/Anthropic/Ollama 兼容 HTTP API，带 bearer 认证与结构化工具调用，并支持配对的 Mac agent 通道。构建需 Apple silicon Mac、Xcode 26、XcodeGen、CocoaPods、CMake，本地编译原生推理框架；仓库不分发模型权重，模型按用户选择从 Hugging Face 下载。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ SwiftUI 编写的本地优先 AI 工作台，在 iPhone 与 Apple silicon Mac（
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 设备端聊天、视觉、语音转录与语音合成（MLX/whisper.cpp）
-- 带鉴权的 OpenAI/Anthropic/Ollama 兼容本地 API 与 Mac 桥接
-- Hugging Face 模型发现与按需下载
-- 组件按 Extractable/Adaptable/Integrated 分级供复用
+- 设备端运行语言/视觉/语音/图像生成模型，默认本地推理
+- 可选本地 OpenAI、Anthropic、Ollama 兼容 API 与结构化工具调用
+- 从 Hugging Face 发现并下载模型，模型权重不随仓库分发
+- 提供 AGENTS.md、llms.txt、组件抽取目录供编码 agent 复用
 
 ## 适用场景
 
-- 在 iPhone 上离线运行开源 LLM 进行对话、视觉与语音交互
-- 让局域网内的开发工具或 agent 调用本地兼容 API
-- 复用其中组件搭建自己的 iOS 本地 LLM 应用
+- 在 iPhone 无网络环境下本地运行开源 LLM 对话
+- 为局域网内的开发工具和 agent 提供本地兼容 API
+- 复用仓库中的本地推理组件到自己的 iOS 应用
 
 ## 场景标签
 
-`聊天机器人` `RAG` `语音识别` `语音合成` · 领域:对话与助手
+`推理引擎` `RAG` `语音识别` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **Run open-source LLMs on iPhone offline** — chat, vision, voice, RAG, and an
-> L61: - On-device chat and code assistance with MLX models
-> L63: - Local voice activity detection, transcription, and speech synthesis
+> L19: **OnDevice LLM** (this repo) is the main local-first AI workbench
+> L21: image-generation models on the device, and exposes opt-in OpenAI-, Anthropic-,
+> L145: git clone --recurse-submodules https://github.com/Mesutcydev/ios-local-llm.git
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `eeae9766f458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `14063483e6ac` · [字段定义](../../DATASET.md)*

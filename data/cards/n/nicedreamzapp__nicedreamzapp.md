@@ -2,9 +2,9 @@
 
 ⭐ 32 · Swift · 推送 2026-12-18 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
 
-**个人开发者主页：离线端侧 AI 应用与本地 LLM 工具集目录**
+**个人开发者主页：本地 AI 工具与离线端侧 AI 应用的项目集**
 
-开发者 Matt Macosko 的 GitHub 个人主页，汇总 48 个公开仓库与 5 款上架 App Store/Google Play 的应用。核心产品 RealTime AI Cam 在 iPhone/Android 上完全离线运行，识别 601 类物体、读文本、LiDAR 测深并描述场景；另提供 claude-code-local（本地运行 Claude Code）、Browser Broker、nemotron-omni-mlx 等本地 AI 工具，并公开盲测基准与量化分级结果。主页含下载统计、案例研究与求职信息，非单一可安装产品。
+Matt Macosko 的 GitHub 个人主页 README，以鸡舍问题为起点展示其开源项目集合：本地 AI 编码工具（Claude Code Local、claude-failover、Moonstone 等）、Apple Silicon 模型运行时（nemotron-omni-mlx、MLX 补丁）、浏览器 Agent，以及 5 款离线移动应用（RealTime AI Cam 等）。附自动更新的下载统计表、农场机器人计划和求职联系方式，声明在 Humboldt County 自建硬件上运行本地 AI。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- RealTime AI Cam：离线识别 601 类物体、读文本、LiDAR 测深、场景描述
-- 四个模型等级按设备能力自动选择（2.0GB 至 625MB 量化）
-- claude-code-local：MLX/llama.cpp 本地运行 Claude Code，按内存自动选模型
-- nemotron-omni-llvm/mlx：为 Nemotron Omni 编写 Apple Silicon 开源运行时，23/23 一致性测试
+- 本地 AI 编码工具集：Claude Code Local、claude-failover、NarrateClaude、Moonstone
+- Apple Silicon 模型运行时：nemotron-omni-mlx 及被合入 mlx-lm 的 MLX PR
+- RealTime AI Cam：离线识别 601 类物体、读文本、LiDAR 测深的移动相机应用
+- 自动更新的应用下载与评分统计表
 
 ## 适用场景
 
-- 无网络环境下用手机摄像头识别物体与场景（视障辅助）
-- 本地运行 Claude Code，配额用尽后切换本地模型继续
-- 在 Apple Silicon 上离线运行语音/视觉模型
+- 寻找 Mac 上本地运行 AI 的编码工具
+- 了解端侧离线视觉识别应用的实现思路
+- 浏览一位独立开发者的项目与实验记录
 
 ## 场景标签
 
-`目标检测` `OCR` `编码 Agent` `推理引擎` · 领域:编码与开发
+ · 领域:本地 AI 工具/个人项目集
 
 ## 证据(README 行号)
 
-> L1: Matt Macosko. Something was eating my chickens. That is the whole origin story. Local AI on Apple Silicon. Humboldt 
-> L46:  04. Open source tools. One line each
+> L19:  02. The toolbox. Click anything, it&#x27;s all open source
+> L21: **Run AI on your own machine**
+> L29: 📚 **awesome-local-ai-coding** · My list of tools for coding with AI that never leaves your machine.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f8597dfaedd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a333d8eeaab2` · [字段定义](../../DATASET.md)*

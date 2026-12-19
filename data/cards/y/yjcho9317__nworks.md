@@ -1,10 +1,10 @@
 # yjcho9317/nworks
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/yjcho9317/nworks) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/yjcho9317/nworks) · 个人维护
 
-**LINE WORKS 的 MCP 服务器与 CLI，供 AI 代理操作办公套件**
+**给 AI agent 与终端提供 LINE WORKS 操作能力的 MCP 服务器与 CLI**
 
-面向 LINE WORKS（NAVER WORKS）的非官方社区维护工具，同时提供 MCP 服务器与 CLI 两种形态：覆盖消息、日历、云盘、邮件、任务、看板、联系人共 36 个工具。AI 代理（Claude Desktop、Cursor 等 MCP 客户端）经由 User OAuth 或 Service Account 调用这些工具操作 LINE WORKS；CLI 支持 --json 与 --dry-run，可用于脚本与 CI/CD 通知。使用前需在 Developer Console 创建应用并配置 Client ID/Secret，bot 消息需管理员审批。以 npm 全局安装运行。
+面向 LINE WORKS（NAVER WORKS）的 MCP 服务器与 CLI，提供 36 个工具，覆盖消息、日历、云盘、邮件、任务、看板与通讯录。通过 User OAuth 与 Service Account 两种认证方式访问 API，支持 scope 预设与合并式重新登录。CLI 命令支持 --json 输出与 --dry-run 测试，可嵌入脚本与 CI/CD 流程。需在 LINE WORKS Developer Console 注册应用（Client ID/Secret），机器人消息发送需管理员批准；为非官方社区维护项目。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 36 个工具覆盖消息/日历/云盘/邮件/任务/看板/联系人
-- 同时提供 CLI 与 MCP server，一次登录启用全部工具
-- CLI 支持 --json 输出与 --dry-run 测试模式
-- scope preset（all/readonly）与 token 权限合并机制
+- 36 个 MCP 工具覆盖消息/日历/云盘/邮件/任务/看板/通讯录
+- User OAuth 与 Service Account 双认证，scope 预设一键登录
+- CLI 全命令支持 --json 解析与 --dry-run 试运行
+- 支持环境变量配置，适配 CI/CD 与无交互场景
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP 客户端代为操作 LINE WORKS 日程、邮件与消息
-- 在 CI/CD 流水线中向团队频道发送部署通知
-- 用 CLI 脚本批量执行站会提醒等团队自动化
+- 让 Claude/Cursor 等 MCP 客户端直接读写 LINE WORKS 日历与邮件
+- 在 GitHub Actions 中部署后向团队频道发送通知
+- 用脚本向全体成员批量发送站会提醒
+- 通过 AI agent 查询云盘文件并上传下载
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Full-featured MCP server for LINE WORKS (NAVER WORKS).
 > L17: nworks lets **external** AI agents (Claude, Cursor) and your terminal *operate* LINE WORKS from the outside — compl
-> L60: Works with Claude Desktop, Cursor, and other MCP-compatible clients.
+> L58: ## AI Agent Integration (MCP Server)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `3a69cc6fc8eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fda3a32401e6` · [字段定义](../../DATASET.md)*

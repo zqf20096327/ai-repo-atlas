@@ -2,9 +2,9 @@
 
 ⭐ 29 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pkdindustries/soulshack) · 个人维护
 
-**LLM 驱动的 IRC 聊天机器人，多模型接入并带工具与沙箱**
+**给 IRC 频道接入 LLM 多模型聊天与工具的机器人**
 
-用 Go 编写的 IRC 聊天机器人，接入 OpenAI、Anthropic、Google Gemini 与本地 Ollama 作为 LLM 后端，在 IRC 频道中提供流式回复。工具系统支持 shell 脚本、MCP 服务器与原生 IRC 管理工具（op/kick/ban/topic 等），可经 IRC 命令在运行时增删工具与调整配置。提供可选沙箱模式，限制 shell 与 MCP 工具的文件写入和网络访问，默认关闭且依赖系统后端（macOS sandbox-exec、Linux bwrap）。安装方式为 Docker 构建或 Go 1.23+ 源码编译。
+用 Go 编写的 IRC 聊天机器人，将 IRC 频道/私信对话接入 LLM 完成回答。支持 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter、Hugging Face、Ollama 多提供商，统一工具系统覆盖 shell 脚本、MCP 服务器、内置文件系统工具与 IRC 原生工具，支持事件驱动的 YAML agent 与后台子 agent。默认启用平台沙箱（macOS sandbox-exec/Linux bwrap）、fail-closed 管理员控制与 TLS+SASL；提供逐频道记忆、上下文预算压缩、SQLite 持久化与流式分块输出。配置支持 CLI 标志、环境变量与严格校验的 YAML，Docker 或源码构建运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 OpenAI/Anthropic/Gemini/Ollama 四类 LLM 后端
-- 统一工具系统：shell 脚本、MCP 服务器与原生 IRC 管理工具
-- 可选沙箱：限制写路径、出站网络与敏感凭据读取，支持按工具覆盖策略
-- 通过 IRC 命令运行时管理工具、管理员与配置参数
+- 多提供商接入：OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter/Hugging Face/Ollama
+- 统一工具系统：shell 脚本、MCP 服务器、内置文件系统与 IRC 工具
+- 默认沙箱（bubblewrap/sandbox-exec）与 fail-closed 管理员控制
+- 事件驱动 YAML agent 与可配置的后台子 agent
 
 ## 适用场景
 
-- 在 IRC 频道部署一个由 LLM 驱动的聊天机器人
-- 让机器人经 shell/MCP 工具执行操作并管理频道（踢人、封禁、话题等）
-- 本地 Ollama 模型离线驱动 IRC 机器人
+- 在 IRC 频道里部署一个可调用工具的 LLM 问答机器人
+- 用本地 Ollama 模型在 IRC 中离线跑对话
+- 通过 IRC 命令实时管理配置、管理员与工具加载
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Soulshack** is an advanced IRC chatbot powered by LLMs, designed to bridge traditional chat with modern AI capabil
-> L9: - **Multi-Provider Support**: Works with OpenAI, Anthropic, Google Gemini, and Ollama.
-> L10: - **Unified Tool System**: Supports shell scripts, MCP servers, and native IRC tools.
+> L9: - **Multi-Provider Support**: Works with OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter, Hugging Face, and O
+> L14: - **YAML Agents & Subagents**: Event-driven YAML agents (URL, op, topic, and command triggers) and background child
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `137bcc933e2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d653c87c5fe7` · [字段定义](../../DATASET.md)*

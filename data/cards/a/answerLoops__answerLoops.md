@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
 
-**把社区知识库变成 AI 自动回答的支持系统**
+**从知识库自动草拟并审核回答的社区支持机器人**
 
-answerLoops 是面向社区与客服场景的开源问答系统：接入 Discord、Slack、Discourse、GitHub 等渠道，从用户维护的指南/文档生成回复草稿，并由独立的 AI 审核步骤对照来源校验；符合置信阈值的回复可自动发布（默认关闭），其余进入人工队列。同一知识库可通过聊天组件嵌入网站，还提供工单队列、知识库文章沉淀、MCP 服务器与 REST/TypeScript SDK。自托管需 Node.js 18+、Git、Docker Compose、Google OAuth 凭据与 AI provider key。许可证为 AGPL-3.0。
+answerLoops 用同一知识库服务社区频道（Discord/Slack/GitHub/Discourse/Circle 等）与网站访客：成员提问时由 AI 从文档草拟回复，第二个 AI 审核步骤将草稿与来源比对，人工审核通过后才发布；自动回复默认关闭，可按置信度阈值开启。文档未覆盖的问题进入共享队列，团队答案可保存为文章沉淀回知识库。提供 14 天免费托管试用，也可通过 npx 命令以 Docker Compose 自托管，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ answerLoops 是面向社区与客服场景的开源问答系统：接入 Discord
 
 ## 能力要点
 
-- 双 agent 流水线：草稿生成与独立 AI 来源审核
-- 支持 Discord/Slack/Discourse/GitHub 等多渠道共享一个知识库与工单队列
-- 提供 MCP 服务器、REST API 与 TypeScript SDK 供外部 agent 调用
-- 一条命令自托管，内置 PostgreSQL 或外接数据库
+- 双 AI 流水线：草拟回复后由独立审核步骤对照来源校验
+- 支持 MCP 服务器与 REST/TypeScript SDK，供外部 agent 检索知识库与创建工单
+- 一个知识库同时覆盖社区频道与网站 AI Chat 组件
+- 提供两个 Claude Code 技能用于实例安装与运维
 
 ## 适用场景
 
-- 让社区成员从已有指南中获得自动回答
-- 开源项目维护者减轻重复答疑负担
-- 在官网嵌入基于文档的访客问答聊天
-- 把团队解答沉淀为知识库文章复用
+- 在 Discord/Slack 社区中自动回复成员的常见问题
+- 为网站文档站添加基于自有知识库的访客问答
+- 开源项目维护者沉淀工单答案为文章供后续复用
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` `知识库管理` · 领域:对话与助手
+`聊天机器人` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L26: People join a community to learn something, solve a problem, or connect with others. A useful answer helps them do 
-> L101: answerLoops uses one knowledge base to help members in your community and visitors on your website. For connected 
-> L133: Yes. It's AGPL-3.0 and ships as a Docker Compose stack. Connect OpenAI, Anthropic, Google Gemini, Groq, Mistral, O
+> L9:  AI support that answers your members' questions from your knowledge base, inside your community.
+> L26: When a member asks a question, answerLoops drafts a reply from your knowledge base. A second AI review checks it ag
+> L55: npx @answerloops/agent-sdk setup
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9ed56a762249` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5aaeb0fbfb5b` · [字段定义](../../DATASET.md)*

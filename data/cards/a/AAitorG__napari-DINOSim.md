@@ -1,10 +1,10 @@
 # AAitorG/napari-DINOSim
 
-⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AAitorG/napari-DINOSim) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AAitorG/napari-DINOSim) · 个人维护
 
-**基于 DINOv2 的零样本显微图像分割 napari 插件**
+**面向生物图像的 napari 插件：零样本分割显微图像**
 
-napari 插件，利用预训练 DINOv2 视觉变换器做零样本图像分割：用户在图像上选取参考点，插件计算 patch 相似度图并生成分割掩膜，可检测并分割复杂数据集中未见过的目标，无需训练。面向生物显微图像分析研究者，提供 napari 图形界面与可编程调用的示例 notebook，支持嵌入式的加载/保存。通过 pip 或从源码（conda）安装；无 CUDA 时自动回退到 CPU 或 Apple MPS。
+napari 插件，基于预训练 DINOv2 视觉 Transformer 的嵌入计算 patch 相似度图，生成零样本图像分割掩码；用户在图像上选取参考点后，插件据此对未见过的目标进行分割，无需训练。提供图形界面（napari 菜单内调用）与示例 notebook 的编程用法，支持嵌入与参考点的加载/保存。运行时在 CUDA 不可用时自动回退到 CPU 或 Apple MPS。代码以 MIT 许可分发，方法基于已发表论文。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ napari 插件，利用预训练 DINOv2 视觉变换器做零样本图像分割�
 
 ## 能力要点
 
-- 选取参考点即可零样本分割未见目标，无需训练
-- 基于 DINOv2 预训练嵌入计算 patch 相似度图
-- 提供 napari 界面操作与程序化使用的示例 notebook
-- 无 CUDA 环境自动回退 CPU / Apple MPS
+- 利用预训练 DINOv2 嵌入计算相似度图生成分割掩码
+- 零样本分割：选取参考点即生成掩码，无需训练
+- 提供 GUI 与 notebook 编程两种使用方式，支持嵌入保存/加载
+- CUDA 不可用时自动回退 CPU 或 Apple MPS
 
 ## 适用场景
 
-- 在显微图像上通过点击参考点分割稀有或未见过的目标
-- 在 napari 中交互式生成分割掩膜
-- 程序化加载/保存嵌入与参考做批量分析
+- 对显微图像中的目标做零样本分割
+- 在复杂生物图像数据集中检测未见过的对象
+- 通过 notebook 以编程方式管理嵌入与参考点
 
 ## 场景标签
 
-`目标检测` `图像视频处理` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b0590d6df295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6cbcaeb7bee2` · [字段定义](../../DATASET.md)*

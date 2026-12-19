@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/cutlerbenjamin1-cmd/qwen38-megakernel) · 个人维护
 
-**单张24GB GPU运行Qwen3.8-27B的CUDA推理引擎与服务器**
+**在单张24GB GPU上运行Qwen3.8-27B的CUDA推理服务器**
 
-为单一模型 Qwen3.8-27B 构建的 CUDA 引擎与服务器，在 RTX 3090 上以 MTP 投机解码（最多7个 draft，可选 deep-pass 达15个）加速生成，README 给出与 llama.cpp llama-server 的对比基准数据。提供 OpenAI、Anthropic 与 OpenAI Responses API 兼容接口，供编码 agent 与聊天 UI 直连；支持跨会话、编辑与恢复的精确对话缓存，并以低比特 KV 预设把 262k 上下文放进 24GB 显存。提供 Windows/Linux 预编译包，也可从源码构建。
+为单一模型（Qwen3.8-27B）构建的 CUDA 推理引擎与服务器，运行于 RTX 30 系（sm_86）GPU。核心机制：使用模型自身 MTP 头做投机解码（最多7 drafts），提供确定性输出保证——greedy 输出不随 draft 数、缓存复用或跨平台（Windows/Linux）变化；通过低比特 KV 预设（旧位置 5-6 bit，最新约2.5k位置 8 bit）在 24GB 显存内容纳完整 262k 上下文。暴露 OpenAI、Anthropic 与 OpenAI Responses 三种 API，供编码 agent 与聊天界面直连。提供 Windows/Linux 预编译包，也支持从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- MTP 投机解码（最多 7 drafts，可选 deep-pass 构建 15 drafts），README 声明 greedy 输出与 draft 数无关
-- OpenAI / Anthropic / Responses API 兼容接口，README 称已用 11 个编码 agent 与聊天 UI 测试
-- 低比特 KV 预设（K 5-6 bit，最近 2.5k-3.2k 位置 8 bit）在 24GB 上容纳完整 262k 上下文
-- 支持多 agent 并发（--agents 4）与 CPU 上的图像/视频编码
+- MTP 投机解码，单卡解码速度相对 llama.cpp 提升至 1.7-2.2 倍（README 自测数据）
+- 确定性输出：greedy 结果不随 draft 数、缓存或操作系统变化
+- 低比特 KV 缓存预设使 262k 全上下文容纳于 24GB 显存
+- 提供 OpenAI、Anthropic 与 Responses 兼容 API，支持 --agents 多会话并发
 
 ## 适用场景
 
-- 在单张 24GB 消费级显卡上本地运行 Qwen3.8-27B 供编码 agent 调用
-- 需要长上下文（最长 262k token）的本地推理服务
-- 需要可复现 agent 运行的场景（缓存会话与全新请求输出逐位一致）
+- 在一张 24GB 显卡上本地运行长上下文 LLM 服务
+- 为本地编码 agent 提供 OpenAI/Anthropic 兼容 API 端点
+- 需要可复现 token 输出的 agent 实验与调试
+- 多 agent 并发本地推理服务
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L1: # qwen38-megakernel
+> L5: A CUDA engine and server built for one model. On an RTX 3090 it decodes 172 tok/s on short prompts and 120 tok/s wit
 > L8: of its weight. It speaks the OpenAI, Anthropic and OpenAI Responses APIs, so coding agents and chat UIs connect to i
-> L61: - **OpenAI, Anthropic and Responses APIs**, tested with 11 coding agents and chat UIs.
-> L66: - **Prebuilt packages** for Windows and Linux.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f880981cae8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d0edbbef63bc` · [字段定义](../../DATASET.md)*

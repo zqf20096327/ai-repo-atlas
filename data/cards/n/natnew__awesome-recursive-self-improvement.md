@@ -2,9 +2,9 @@
 
 ⭐ 29 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/natnew/awesome-recursive-self-improvement) · 个人维护
 
-**AI 递归自我改进主题的资源策展清单**
+**递归自我改进 AI 研究资源精选清单：论文按改进落点分类**
 
-收录 2022 年以来关于递归自我改进（recursive self-improvement）的论文与资源：涵盖自我精炼与反思、测试时适应、经验学习与记忆、自生成数据与自我奖励模型、基础文献等分类。条目按改进落点组织（推理时/数据与权重级/过程级），每条一句中性描述，链接经 CI 校验。另提供三条阅读路径（入门/构建系统/安全与限制）与一张 Mermaid 流程图说明各部分如何构成一个改进循环。
+一份关于 AI 递归自我改进的论文与资源精选清单，按改进落点分三类组织：推理时方法（输出精炼）、数据与权重级方法（自生成训练信号）、过程级方法（改进改进机制本身）。收录标准严格：2022 年起的一手来源（Foundation 章节除外），每条附一句中性描述，链接经 CI 验证。提供三条阅读路径（入门、构建系统、安全与限制），覆盖自精炼反思、测试时适应、经验学习与记忆、自生成数据与自奖励模型等章节。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按改进落点（推理时/数据权重级/过程级）组织条目
-- 三条从入门到进阶的阅读路径
-- 每条目一句中性描述，链接经 CI 校验
-- 含受限的 2022 年前 Foundations 板块（已关闭新增）
+- 按改进落点三层分类：推理时、数据/权重级、过程级
+- 三条阅读路径：入门、构建自改进系统、安全与限制
+- 收录标准明确：2022 年起一手来源，链接经 CI 验证
+- 含 Field Map 流程图与独立的 Foundations 章节（2022 前地标论文）
 
 ## 适用场景
 
-- 系统了解递归自我改进领域的研究脉络
-- 按阅读路径快速入门或深入构建自我改进系统
-- 查找自我精炼、测试时训练、经验记忆等方向的论文
+- 系统了解递归自我改进与自进化 agent 研究领域
+- 为构建自改进 agent 系统查找相关方法论文
+- 研究自改进系统的安全风险与评估基准
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L8: > A curated list of resources on recursive self-improvement in AI: systems that improve their own performance loops 
-> L63: - Self-Improvement of Large Language Models: A Technical Overview and Future Outlook (arXiv 2026) - Organises LLM s
+> L12: Selection is strict: resources from 2022 onwards (except a bounded Foundations section), primary sources only, one 
+> L29: Three short routes through the list, from accessible to advanced. Each item names an entry below; the link jumps to
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b8fd70cc93c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ead6c43e7595` · [字段定义](../../DATASET.md)*

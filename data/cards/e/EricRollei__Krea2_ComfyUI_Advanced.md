@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRollei/Krea2_ComfyUI_Advanced) · 个人维护
 
-**在 ComfyUI 中运行 Krea 2 图像模型的 diffusers 自定义节点包**
+**ComfyUI 自定义节点包：运行 Krea2 图像生成模型的全流程节点**
 
-面向 ComfyUI 用户的自定义节点集合，通过 Hugging Face 官方 Krea2Pipeline（single-stream MMDiT、flow matching、Qwen3-VL 条件）驱动 Krea 2 文生图与图生图。提供多阶段渐进式高分辨率生成（最多 3 阶段、每阶段独立采样器/调度/引导）、2× 上采样解码、img2img、Control-LoRA 控制、免训练风格迁移、inpaint/outpaint、指令编辑、参考图语义锚定（Vision Prompt）、多 LoRA 堆栈与 JSON 预设系统。可选原生量化计算（INT8/MXFP8/NVFP4）。硬性依赖为包含 Krea2Pipeline 的 diffusers 版本与 Krea 2 权重，不依赖其他节点包。
+面向 ComfyUI 的 Krea2 模型自定义节点集合，直接加载 Hugging Face Krea2Pipeline 权重运行文本到图像、多阶段渐进高分辨率生成、2× 放大解码、图像到图像（控制、风格、修补/外扩、指令编辑）与参考图语义条件（经 Qwen3-VL 视觉路径）。内置多种自研流匹配采样器、逐阶段 LoRA 权重、参数扫描系统与 JSON 预设保存/复现。不依赖其他节点包；需较新的 diffusers/transformers 构建与 Krea2 权重文件。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 直接运行 Hugging Face 官方 Krea2Pipeline，最多 3 阶段渐进式高分辨率生成
-- 图生图套件：Control-LoRA、免训练风格迁移、AnyPaint inpaint/outpaint、Identity Edit
-- 基于 Qwen3-VL 视觉路径的 1-3 张参考图语义锚定（Vision Prompt）
-- 可选 INT8-ConvRot/MXFP4/NVFP4 原生量化张量核计算（bf16 仍为默认）
+- 支持最多 3 阶段渐进高分辨率生成，逐阶段可配置采样器与调度
+- 1-3 张参考图经 Qwen3-VL 视觉路径做语义风格/内容条件
+- 自定义流匹配采样器（res_2m、deis_3m 等 13 种）逐阶段可选
+- Sweep Plan 节点运行参数网格扫描并输出对比表与可复现 PNG
 
 ## 适用场景
 
-- 在 ComfyUI 里用 Raw/Turbo 两种 Krea 2 检查点做文生图与多阶段高分辨率出图
-- 通过参考图做风格/内容锚定或编辑指令改图
-- 用同一多阶段引擎完成控制生成、inpaint/outpaint 与风格迁移
+- 在 ComfyUI 中用 Krea2 Raw/Turbo 生成高分辨率图像
+- 以参考图做风格/内容条件驱动的图像生成
+- 批量扫描采样器、步数与 LoRA 组合以刻画 checkpoint 行为
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Self-contained ComfyUI custom nodes for **Krea 2** - Krea AI's open-weight,
-> L14: - **Real diffusers pipeline, not a reimplementation.** Runs the genuine Hugging
-> L118: |**Eric Krea2 Loader**|Loads `Krea2Pipeline` (Raw or Turbo), applies `attention_backend`, caches in VRAM. Auto-det
+> L7: image-to-image suite (control, style, inpaint/outpaint, instruction edits) plus
+> L98: These nodes drive the **genuine Hugging Face `Krea2Pipeline`** directly (see
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `baeb141588e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b6c5256d1b4f` · [字段定义](../../DATASET.md)*

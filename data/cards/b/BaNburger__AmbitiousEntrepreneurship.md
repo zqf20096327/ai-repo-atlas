@@ -2,9 +2,9 @@
 
 ⭐ 30 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/BaNburger/AmbitiousEntrepreneurship) · [官网](https://ambitiouseship.vercel.app) · 个人维护
 
-**面向创始人的 AI 时代创业验证开源课程（12 模块）**
+**面向 AI 时代创业者的开源课程材料：从想法到首批收入**
 
-由 Bastian Burger 维护的开放创业课程资料库：12 个模块加 Kickoff，每模块含讲座、案例、工作坊与作业，覆盖团队、问题验证、原型、Kill 决策、首批用户与融资等；另提供 7 个决策框架（如 Mom Test 备忘、Go/Pivot/Kill）与学生工具包。供高校课程、自学者与讲师免费使用，采用 CC BY-NC-SA 4.0 非商业许可。内容为纯文本 Markdown/HTML，可被 AI agent 读取。
+由 Dr. Bastian Burger 创作并讲授的开放课程材料，覆盖 12 个模块加 kickoff，包含讲义幻灯片（HTML/PDF）、工作坊、真实公司案例、作业与 10 个框架，多所欧洲大学与创业者项目在用。核心方法论强调速度、大目标与付费客户验证。AI 相关部分包括用 agent 构建原型的教学内容，以及每个框架附带可供复制给 agent 的技能。以 CC BY-NC-SA 4.0 许可发布，下载 zip 后无需编程环境即可使用。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 12 个模块，每模块含讲座、案例、工作坊、作业六部分结构
-- 7 个独立决策框架一页纸（Mom Test、Go/Pivot/Kill、Default Alive 计算器等）
-- CC BY-NC-SA 4.0 下免费使用与改编，支持教学场景
-- 纯文本 Markdown/HTML 形式，可指向 AI agent 将模块转为技能
+- 12 个模块 + kickoff，每周一个模块，含讲义/案例/工作坊/作业六部分结构
+- 10 个框架，每个框架附带可供 agent 复制使用的技能
+- 提供可编辑模板（.xlsx）与 HTML 交互式讲义
+- CC BY-NC-SA 4.0 开放许可，可免费用于教学
 
 ## 适用场景
 
-- 创始人按周自学并验证或砍掉自己的创业想法
-- 高校讲师选取模块开设创业课程
-- AI 创业者参考 AI Startup Playbook 的模式与反模式
+- 作为创始人自学从想法验证到首批收入的完整路径
+- 高校或创业孵化器用它作为课程教材
+- 卡在某个具体决策时单独使用对应框架并配合 agent 执行
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: **Free and open.** Every lecture, workshop, case study, homework, framework and template is in this repo, free under
-> L102: Every part is plain text an AI agent can read. Workshops, homework, cases and frameworks are Markdown, and rebuilt
+> L5: **The free, open course for founders who want to build a big company in the age of AI.**
+> L11: 12 modules + kickoff · 10 frameworks with skills for your agent · Editable templates · CC BY-NC-SA 4.0
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `729f8c2e40bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d4c5edcaba56` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/rknightion/paperless-ngx-dedupe) · [官网](https://m7kni.io/paperless-ngx-dedupe/) · 个人维护
 
-**Paperless-NGX 文档去重与 AI 元数据提取配套工具**
+**为 paperless-ngx 查找并清理重复文档的去重工具**
 
-面向 Paperless-NGX 用户的文档去重与元数据管理服务：从 Paperless-NGX 实例全量或增量同步文档，用 MinHash/LSH 加加权 Jaccard 相似度检测精确哈希无法发现的近似重复文档，提供并排对比、OCR 文本差异与批量处置的 Web UI 和 REST API。AI 部分为可选项：调用 OpenAI 模型从文档文本提取往来单位、文档类型与标签，附逐字段置信度与证据片段。以单个 Docker 容器交付，内嵌 SQLite，无需外部依赖。
+面向 Paperless-NGX 实例的文档去重与 AI 元数据辅助工具：同步文档库后，用 MinHash 签名加局部敏感哈希发现近似重复候选，以加权 Jaccard 相似度评分并对比 OCR 文本供人工逐一或批量裁决；另可通过 OpenAI 模型抽取通讯员、文档类型与标签，附置信度评分与证据片段。以单容器部署，内嵌 SQLite，无外部依赖，提供 Web UI、REST API 与 CSV 报告导出。自身无登录机制，需置于可信网络或认证代理之后。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MinHash + LSH 近似重复检测，含打压样板文本的惩罚项
-- 并排对比、OCR 文本差异与批量审核/删除重复文档
-- OpenAI 模型提取 correspondents/tags/文档类型，带置信度与证据片段
-- 单容器部署，内嵌 SQLite，提供 OpenTelemetry 可观测性
+- MinHash/LSH 检测精确哈希无法覆盖的近似重复
+- 重复文档并排比对（OCR 文本 diff）支持批量裁决
+- LLM 元数据抽取带逐字段置信度与证据片段，引用既有分类避免重复建档
+- Docker 单容器部署，内嵌 SQLite，无外部依赖
 
 ## 适用场景
 
-- 清理 Paperless-NGX 文档库中的重复或近似重复文档
-- 用 AI 自动为新旧文档补齐标签、类型和往来单位
-- 通过 REST API 批量处置重复文档并导出 CSV 报告
+- 清理 paperless-ngx 文档库中积累的重复扫描件
+- 合并前并排比对近似重复文档的 OCR 内容
+- 为入库文档自动补全通讯员、类型与标签并人工审核
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: A document deduplication and AI-powered metadata companion for Paperless-NGX. It syncs your documents, identifies du
 > L17: - **Automatic classification** -- extract correspondents, document types, and tags from document text using OpenAI 
+> L30: - **Single container deployment** -- Docker with embedded SQLite, no external dependencies
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8dc0281830de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cb974381218e` · [字段定义](../../DATASET.md)*

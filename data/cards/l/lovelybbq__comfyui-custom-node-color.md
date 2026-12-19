@@ -2,15 +2,15 @@
 
 ⭐ 32 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lovelybbq/comfyui-custom-node-color) · 个人维护
 
-**ComfyUI 节点颜色自定义扩展：可视化取色器与 HEX/RGB 工具节点**
+**ComfyUI 节点颜色选择器插件：可视化改节点背景色**
 
-面向 ComfyUI 用户的自定义节点，提供 GUI 取色器修改节点与工作流分组的背景颜色，支持饱和度/色相面板、屏幕取色（Chrome/Edge/Opera）、HEX/RGB 输入、最多 14 个收藏色（FIFO）、4 种节点形状与批量着色，按 C 键快捷打开。另含两个功能节点：Hex Color Input 生成 HEX 字符串，Convert HEX To RGB 解析 HEX 为 RGB 通道并容错处理。可通过 ComfyUI Manager 或手动 git clone 安装；README 标注 NODES 2.0 未测试兼容性，Firefox 不支持取色 API。
+面向 ComfyUI 的前端自定义节点扩展，提供与 ComfyUI 原生菜单风格一致的颜色选择器。选中节点或分组后按 C 键打开，可通过色相/饱和度面板、HEX/RGB 输入或屏幕取色器修改节点背景色，支持批量选择、最多 39 个收藏色、描边/着色/侧条三种效果、可另存为预设并设为新节点默认外观。颜色与效果随工作流保存，支持 Ctrl+Z 整段撤销。需 ComfyUI 0.48+ 且仅支持 Nodes 2.0 画布；取色器仅在 Chromium 系浏览器且 HTTPS/localhost 下可用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- GUI 取色器修改节点/分组颜色，支持屏幕取色（Chrome/Edge/Opera）
-- 多选节点批量应用颜色与形状，收藏色 FIFO 队列（上限 14 个）
-- 4 种节点形状选择与更深色头部样式选项
-- Hex Color Input 与 Convert HEX To RGB 两个颜色数据处理节点，容错无效 HEX 输入
+- 按 C 键为节点/分组批量改色，支持屏幕取色器与 HEX/RGB 输入
+- 描边、着色控件、侧条三种效果，均取自节点自身颜色
+- 预设系统：保存节点整体外观并设为新节点默认
+- 文本颜色按背景自动切换，对比度至少 4.5:1
 
 ## 适用场景
 
-- 为 ComfyUI 工作流节点着色以做视觉分组与整理
-- 在流程中生成或解析 HEX/RGB 颜色数据
-- 批量调整多个节点的颜色和形状样式
+- 给文生图工作流的不同分组（模型、提示词、采样、输出）标不同颜色
+- 把自己常用的节点外观保存为预设套用到其他节点
+- 让浅色节点的标签文字保持可读
 
 ## 场景标签
 
- · 领域:ComfyUI/可视化工作流工具
+ · 领域:AI绘图工作流工具/UI扩展
 
 ## 证据(README 行号)
 
-> L3: > **A modern, GUI-based color picker and utility suite for ComfyUI.** > Change node colors with style, pick colors f
-> L26: This tool allows you to visually change the background color of any node in your workflow.
+> L5: **A color picker for ComfyUI nodes and groups that looks like it shipped with ComfyUI.**
+> L132: - Built for **Nodes 2.0**. The classic (LiteGraph) canvas is no longer supported.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ac2e7df17229` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e62f7024078a` · [字段定义](../../DATASET.md)*

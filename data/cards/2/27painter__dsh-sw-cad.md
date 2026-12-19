@@ -2,15 +2,15 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
 
-**让 AI agent 驱动 SolidWorks/AutoCAD 出图并自检交付**
+**让 AI agent 驱动 AutoCAD/SolidWorks 绘图建模并校验交付的 MCP 插件**
 
-面向 dsh/Codex 的 CAD 自动化插件包：通过两个 MCP server（AutoCAD 242 工具、SolidWorks 66 工具，均带搜索入口以压缩上下文）让 agent 绘图、建模、导出 STEP/PDF；核心是 `deliver` 交付检查命令，读取磁盘上的 DXF/PDF/STEP/SLDPRT 文件按规则校验（实体、图层、ISO 216 幅面、SHA-256 等），exit 0/1 给出可核验结论；half 模式按 lib/standards.json 校验公差、材料、粗糙度取值。依赖 Windows COM，需先以同一用户启动 CAD 应用。
+一个可安装到 dsh、Codex 或 Antigravity 的插件，封装两个 stdio MCP server（AutoCAD 242 个工具、SolidWorks 66 个工具）与两个技能，使 agent 能按 ISO 图纸绘图、建模零件并导出 STEP/PDF。自有部分包括 AutoCAD 驱动技能、CLI（install/doctor/serve/deliver/mode）与交付检查：deliver 离线读取 DXF/DWG/PDF/STEP 与评审报告，并可按公差、材料、表面处理的数值表拒绝超差值（半交付模式）。上游 MCP server 从 PyPI 拉取或克隆并固定版本，本仓库不内嵌上游代码。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 两个 MCP server 各以 2-3 个入口工具隐藏工具目录，上下文开销从 107,143 tokens 降至 839
-- deliver 命令读取交付文件输出可核验 verdict，空目录即失败
-- half 模式按内置标准表（H7/g6、45/40Cr、Ra 系列）校验图纸标注值
-- 安装时探测 COM 注册表，仅注册本机存在的 CAD server
+- 两个 MCP server：AutoCAD 242 工具（COM 或 headless ezdxf）、SolidWorks 66 工具（COM）
+- deliver 命令离线核验交付文件，输出 pass/fail 与 delivery.json
+- 半交付模式按标准数值表（公差、材料牌号、Ra 系列）校验
+- 提供 Codex 插件、Antigravity 插件、dsh 插件、npm 全局、源码五条安装路线
 
 ## 适用场景
 
-- 让 agent 按自然语言描述在 AutoCAD 出 ISO 图纸并导出 PDF
-- 在 SolidWorks 中建模零件并导出 STEP 交付
-- 对 agent 产出的图纸做自动交付校验，替代人工核对文件是否完整
+- 让 agent 在 AutoCAD 上按描述绘制带标题栏和尺寸的图纸并导出 PDF
+- 让 agent 在 SolidWorks 中建模法兰类零件并导出 STEP
+- 对 agent 产出的图纸与模型做交付前核验
+- 无 CAD 的机器上单独校验 DXF/DWG/PDF/STEP 交付物
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+ · 领域:CAD/工程设计自动化
 
 ## 证据(README 行号)
 
-> L11: A dsh / Codex plugin that lets an agent drive **AutoCAD and SolidWorks** for real: draw on an ISO sheet,
-> L13: two skills, and one command — `dsh-sw-cad deliver` — that turns "the agent says it finished" into a
-> L125: The two skills end differently. The AutoCAD side calls `drawing_finalize` — an eight-step validator that
+> L13: A dsh / Codex / Antigravity plugin that lets an agent drive **AutoCAD and SolidWorks** for real: draw on an ISO she
+> L14: model a part, export STEP, and then **read the result back** and say whether it holds up. Two MCP servers,
+> L152: dsh, Codex, and Antigravity are not required. Both are ordinary stdio MCP servers, so any client that takes an
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `937e400c86c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d7a088f81684` · [字段定义](../../DATASET.md)*

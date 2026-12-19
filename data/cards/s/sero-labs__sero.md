@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sero-labs/sero) · [官网](https://sero-ai.dev/) · 组织维护
 
-**本地优先的 AI agent 桌面工作区，承载 Pi 编码代理运行**
+**给开发者的本地优先 AI agent 桌面工作台**
 
-基于 Pi 编码代理构建的 Electron + React 桌面工作区，把聊天会话、终端、可视化浏览器、预览、VCS、插件与持久化项目记忆整合到一个 shell 中。支持 Apple Container、Docker/Podman 与主机三种运行时隔离，插件可暴露 Pi 工具、斜杠命令、React UI、小组件与后台任务。当前为公开 beta：支持 macOS Apple Silicon、Linux x64/arm64、Windows x64，插件/运行时契约可能变化，更新为手动方式。面向进行 agent 辅助软件开发的开发者。
+构建在 Pi coding agent 之上的本地桌面工作区，将聊天、终端、可视化浏览器、文件、插件与 agent 会话整合进一个 Electron+React 壳。支持 Apple Container/Docker/Host 三种运行时隔离执行项目，提供跨会话的项目级持久记忆、可自行构建的插件系统（React UI、Pi 工具、slash 命令、后台任务）。支持 macOS Apple Silicon、Linux x64/arm64、Windows x64 安装包，插件与运行时 API 仍在演进，五个 npm 包保持 0.x。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一桌面 shell：聊天、终端、可视化浏览器、预览、VCS 与插件一体
-- 运行时隔离：Apple Container、Docker/Podman 与显式 Host 模式
-- 插件可提供 Pi 工具、斜杠命令、React UI、小组件与后台行为
-- 跨会话的项目级持久记忆
+- 内置可视化浏览器，agent 可检查页面、截屏并推理屏幕内容
+- 自建插件：用 agent 循环生成插件并立即使用
+- Apple Container/Docker/Host 运行时隔离的工作区执行
+- 项目级持久记忆跨 agent 会话保留上下文
 
 ## 适用场景
 
-- 在本地一个工作区内完成 agent 辅助的软件开发全流程
-- 让 agent 在内置浏览器中查看页面、截图并基于屏幕内容推理
-- 通过插件扩展 agent 的工具、命令与界面能力
+- 在一个桌面壳内完成 agent 辅助的编码、浏览与调试
+- 让 agent 检查本地运行的应用页面并截图分析
+- 为 Pi agent 构建和分发带 UI 的插件
+- 在本地隔离运行时中运行多个项目工作区
 
 ## 场景标签
 
@@ -37,9 +38,10 @@
 
 ## 证据(README 行号)
 
+> L6:  A local-first, agent-first desktop workspace for macOS, Linux, and Windows.
 > L17: Sero is a **personal agent OS** built directly on the
 > L20: Pi gives you the minimal, stable agent loop. Sero adds the always-on desktop
-> L95: - Electron + React desktop shell for agent-assisted development
+> L36: - **Runtime-backed workspaces** — Apple Container, Docker, and host runtimes
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `938bacd564ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `85c3016f26ee` · [字段定义](../../DATASET.md)*

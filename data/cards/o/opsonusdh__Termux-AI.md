@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/opsonusdh/Termux-AI) · 个人维护
 
-**在 Termux 终端运行的多 API 密钥自主 AI Agent**
+**在 Termux 上运行的开源自主 AI Agent 终端助手**
 
-面向 Termux 环境的模块化自主 AI Agent（Orion），完全在设备端运行，通过免费云端 LLM API 完成推理，提供终端聊天循环，包含工具调用、持久记忆、语音输入输出与代理执行层。支持 /agent 直接代理模式及 Supervisor→Worker→Critic 项目任务循环，带权限门控、多提供商密钥轮换与故障切换、MCP 服务器管理、插件（WhatsApp/Gmail 等）以及语音独立的听/说开关。安装方式为 git clone 后运行 setup.sh 并填入 API 密钥。
+Orion 是一个面向 Termux 环境的模块化自主 AI Agent，完全在设备端运行，通过免费云 LLM API 做推理。提供终端聊天循环与浏览器界面，包含工具调用、持久会话记忆、语音输入输出、Supervisor→Worker→Critic 多步执行循环、插件系统与 MCP 服务器管理。通过 config/api.keys 配置多 provider 密钥并轮换，支持权限门控（ask/semi/full）。依赖 Python 3.10+ 及一系列 pip/pkg 组件，可选语音、WhatsApp、Google 插件各有额外依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多提供商回退：Google Gemini、OpenRouter、Groq、NVIDIA，密钥按速率限制轮换
-- 直接代理模式与 Supervisor→Worker→Critic 项目任务循环
-- 独立语音输入/输出控制，云语音注册表加 edge-tts 回退
-- 工具调用覆盖 shell、文件编辑、网页浏览、图像生成、摄像头与 MCP 服务器
+- 终端聊天循环 + Flask 浏览器界面（SSE 流式响应、WebSocket），无前端构建步骤
+- /agent 直接代理模式与 /agent auto 的 Supervisor→Worker→Critic 项目任务循环
+- 语音输入（Termux-STT）与输出（云语音 + Edge TTS 回退）独立开关
+- 插件系统（WhatsApp、Gmail、Google Calendar/Drive）与 MCP 服务器管理
 
 ## 适用场景
 
-- 在 Android/Termux 上用终端与 AI Agent 对话并执行多步任务
-- 通过 /agent 让 AI 完成编码、调试等工程任务
-- 用语音在设备上免手操作 AI 助手
-- 接入 MCP 服务器与 Google 插件扩展 Agent 能力
+- 在手机 Termux 里通过终端或浏览器与 Agent 对话完成编码、调试、研究等多步任务
+- 用语音免手操作：自动听写发送并朗读回复
+- 通过插件让 Agent 操作 WhatsApp、Gmail、Google 日历/网盘
+- 配置 MCP 服务器扩展 Agent 可用工具
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `语音合成` `语音识别` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: A modular, self-correcting autonomous AI agent for Termux. Orion runs entirely on-device, uses free cloud LLM APIs f
-> L189: - **Multi-provider fallback** — Google Gemini, OpenRouter, Groq and NVIDIA; keys rotate on rate limits, and transi
+> L54: `python core` starts the chat loop. `/agent` enables a persistent direct-agent conversation for coding, debugging, 
+> L107: |`/mcp list · status · tools · add · remove · enable · disable · connect · disconnect · refresh`|Manage MCP server
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `40ea641d823a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `853f63163dd2` · [字段定义](../../DATASET.md)*

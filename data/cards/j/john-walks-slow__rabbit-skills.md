@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/john-walks-slow/rabbit-skills) · [官网](https://john-walks-slow.github.io/rabbit-skills/) · 个人维护 · 中文 README
 
-**轻量 Coding Agent 配置套件：指令、子代理与工作流技能**
+**给 Coding Agent 用的提示词与技能配置套件**
 
-面向中等规模 AI 原生项目开发的 Coding Agent 配置套件，包含系统指令（输出/编码/文档/协作规范）、5 个子代理（调研、代码检视、端到端测试等）和 20 余个技能命令，覆盖调研规划、根因排障、迭代交付三条工作流，以及 worktree 隔离开发、多 agent 并行提交、任务分派与项目领导等场景。基于 APM 规范分发，兼容 19 个主流 Agent 工具（Copilot / Claude Code / Cursor / Codex / Gemini CLI 等），可全局或按工具安装；修饰器与任务管理工作流标注为实验性。
+面向 AI 原生项目开发的开源配置套件，内容包含五类系统指令（输出风格、编码/设计/文档规范、协作通例）、四个子代理（网络调研、代码检视、端到端测试、通用困难任务）以及约二十个技能与命令（如多 agent 并发提交隔离、Git Worktree 隔离开发、跨检复核、会话交接）。0.20.0 起移除工作流技能，改以修饰技能按需叠加流程步骤。通过 Release 预构件或 APM CLI 安装到 13 个 runtime 的配置目录。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三条通用工作流：调研规划 / 根因排障 / 迭代交付
-- 5 个子代理（deep-researcher / reviewer / e2e-tester / expert / auto-human）
-- 基于 APM 规范，兼容 19 个主流 Agent 工具
-- 20 余个实用技能：worktree 隔离、并行提交、cross-check 复核、任务管理等
+- 5 类系统指令 + 4 个子代理 + 约 20 个技能/命令
+- APM CLI 一条命令安装到 13 个 runtime
+- 子代理机制：deep-researcher/reviewer/e2e-tester/expert
+- 支持按代理自定义模型，建议 reviewer/expert 用高级模型
 
 ## 适用场景
 
-- 为我的 Coding Agent 配置调研规划、排障与交付工作流
-- 多 agent 并发开发时用 worktree 隔离与安全提交
-- 让 Agent 整理杂乱任务并分派子代理推进项目
+- 为 Claude 类编码代理配置统一的编码与文档规范
+- 在多 agent 并发开发中只提交自己改动的文件
+- 用子代理做代码检视和端到端测试
+- 总结会话上下文用于团队交接
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: 轻量、松弛、有效的 Coding Agent 配置套件。适合中等规模的 AI 原生项目开发。
-> L18: - 基于 APM (Agent Package Manager) 规范，兼容 19 个主流 Agent 工具（Copilot / Claude Code / Cursor / Codex / Gemini CLI / Windsu
-> L100: ### Agents（代理和子代理）
+> L23: 一套写得不错的基础提示词；一套文档格式约定；一些能够强化工作深度的子代理和修饰器技能；一组通用辅助技能。
+> L37: 全局安装到所有支持用户级目录的工具（13 个 runtime）：
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4afc34822928` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `62ce7ef40c5b` · [字段定义](../../DATASET.md)*

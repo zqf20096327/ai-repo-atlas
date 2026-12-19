@@ -2,15 +2,15 @@
 
 ⭐ 29 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/yuvrajangadsingh/vibecheck) · [官网](https://www.npmjs.com/package/@yuvrajangadsingh/vibecheck) · 个人维护
 
-**检测 AI 生成代码坏味道的 JS/TS 与 Python 静态检查工具**
+**为 JS/TS 与 Python 开发者检测 AI 生成代码坏味道的 lint CLI**
 
-面向开发者的命令行 linter，自称"AI slop 的 ESLint"：以 40 条规则扫描 JS/TS 与 Python 代码，覆盖硬编码密钥、空 catch、TypeScript any 滥用、幻觉依赖导入、叙述式注释等类别。零配置、零 API key、本地运行，基于规则匹配而非调用模型。提供 npx 直接运行与 macOS/Linux 独立二进制，支持 GitHub Actions 集成、SARIF 输出、diff 模式、基于校准语料的 slop score 评分及 --min-score 构建门禁；许可为 FSL。
+一个面向 JS/TS 与 Python 代码库的静态检查 CLI，内置 40 条规则检测 AI 生成代码常见模式：硬编码密钥、空 catch、`as any`、虚构 import、模板化注释等，覆盖安全、错误处理、代码质量、AI 特征与框架五类。零配置、无需 API key、本地运行；支持 npx 直接执行与 Bun 构建的独立二进制；提供 slop score 按校准语料分位打分、diff/staged 模式只报改动引入的发现，并支持 GitHub Actions 注解与 SARIF 输出。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 40 条规则覆盖安全/错误处理/AI 特征痕迹等类别，JS/TS 与 Python 双语言
-- slop score 评分基于 6 仓库校准语料，公式与校准文件可复现（src/calibration.json）
-- diff/--staged 模式只报告变更引入的发现，配合 --fail-on 做 PR 门禁
-- 提供 GitHub Actions 集成与 SARIF 2.1.0 输出
+- 40 条规则检测 AI 代码特征（虚构 import、模板化注释、stub 函数等）
+- slop score 按校准语料中位数定标，校准清单随包发布、可复现重算
+- diff/--staged/--diff-stdin 模式只报改动引入的发现
+- 输出 GitHub Actions 注解、SARIF 2.1.0 与徽章
 
 ## 适用场景
 
-- 在 CI 中用 --min-score 或 --fail-on 拦截 AI 生成代码的坏味道
-- PR 审查时用 diff 模式只看本次改动引入的问题
-- 扫描幻觉依赖导入与硬编码密钥等安全隐患
-- 给代码库算一个 slop score 追踪整体质量漂移
+- 在 CI 中用 --fail-on/--min-score 拦截 AI 生成代码引入的问题
+- 对代码库整体生成 slop score 并追踪漂移
+- 用独立二进制在无 Node.js 环境扫描 Python 代码库
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/代码质量
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `ba9acc8cb67f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `49ffd761b144` · [字段定义](../../DATASET.md)*

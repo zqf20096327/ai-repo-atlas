@@ -2,9 +2,9 @@
 
 ⭐ 29 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HOWILLMAKEIT/dsh-model-context-catalog) · [官网](https://www.npmjs.com/package/dsh-model-context-catalog) · 个人维护 · 中文 README
 
-**DSH 插件：一键匹配模型上下文窗口并批量配置**
+**给 DSH 用户一键补齐模型上下文窗口与输入模态配置**
 
-dsh-model-context-catalog 是 DSH 的模型上下文配置插件：扫描 DSH 中已配置的模型，从 models.dev 模型目录与 CLIProxyAPI 接口查找上下文容量及来源，用户勾选后批量写入模型的 contextWindow；也支持已有窗口纳入管理、手动编辑与持续同步。匹配支持短名称（k3/m3）、乱序名称、别名与路由前缀，容量资料缓存 24 小时，匹配在本地完成。需要 DSH 0.2 系列与 Node.js 22+。
+面向 DSH（DeepSeek Harness）的配置插件：从中转站（DMX/NewAPI/OneAPI）、火山方舟或 CLIProxyAPI 拉取模型后，配置常缺少 contextWindow 与 input 声明，导致按 1M 上下文兜底且默认纯文本。插件提供一键匹配，资料来自 models.dev 在线接口（24 小时本地缓存），并自动探测 CLIProxyAPI 的模型列表接口读取实际部署窗口；支持别名/前缀/乱序名称识别、勾选批量生效、已有配置纳管与手动编辑，仅通过 DSH 原生接口修改这两个字段，全部分匹配在本地完成。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ dsh-model-context-catalog 是 DSH 的模型上下文配置插件：扫描 DSH �
 
 ## 能力要点
 
-- 一键匹配模型上下文窗口及容量来源，勾选后批量配置
-- 从 CLIProxyAPI 接口与 models.dev 资料获取容量，缓存 24 小时
-- 支持短名称、乱序名称、别名与路由前缀的模型匹配规则
-- 已有窗口纳入管理、手动编辑与按条目启停同步
+- 一键匹配上下文窗口与输入模态，勾选后批量保存并热同步
+- 自动探测 CLIProxyAPI 接口读取实际部署窗口，未支持则回退 models.dev 资料
+- 别名、服务商前缀、乱序名称与路由后缀的模型识别规则
+- 已有显式配置默认保留，不覆盖；隐私上不向 models.dev 上传配置或凭据
 
 ## 适用场景
 
-- 为已配置的多个模型批量填写上下文窗口
-- 统一管理不同服务商下同名模型的不同窗口容量
-- 手动添加或修正无公开资料模型的上下文窗口
+- 用中转站接入模型后补齐缺失的上下文窗口声明，修正进度条与自动压缩时机
+- 让纯文本默认配置的模型恢复发图能力
+- 集中管理多个服务商下同名模型的不同窗口配置
 
 ## 场景标签
 
- · 领域:LLM 基础设施/工具插件
+ · 领域:LLM 基础设施/模型配置管理
 
 ## 证据(README 行号)
 
-> L15: `dsh-model-context-catalog` 是 DSH 的模型上下文配置插件。点击 **一键匹配**，即可为模型目录中已添加的模型查找上下文容量，查看模型厂家、服务商与资料来源，勾选后批量配置，省去逐个查询和填写的工作
-> L27: |**CLIProxyAPI 容量获取**|从已配置的 CLIProxyAPI 接口读取模型上下文容量，按模型 ID 匹配并展示来源|
+> L15: `dsh-model-context-catalog` 是 DSH 的模型上下文窗口（`contextWindow`）与输入模态（`input`）配置插件。中转站（如 DMX / NewAPI / OneAPI）、火山方舟或 CL
+> L27: |**CLIProxyAPI 窗口探测**|对 OpenAI 协议自定义服务商自动探测 CLIProxyAPI 模型列表接口，读取中转站实际部署窗口；不支持则自动跳过|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `30f28249c47f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `54dea6cbbff0` · [字段定义](../../DATASET.md)*

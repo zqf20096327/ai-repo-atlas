@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dexmac221/C64AIToolChain) · 个人维护
 
-**用 AI agent 开发 Commodore 64 汇编游戏的工具链与基准**
+**把 C64/C128 开发工具链用作 AI Agent 的创造性基准**
 
-面向 AI agent 的 C64 开发工具链：提供 cc65 交叉编译器、可经 socket 远程监控驱动的 VICE 模拟器（端口 6510）、Python 桥接脚本与开发规则文件，让 agent 设计、构建、试玩并交付 6502 汇编/C 游戏。已测试 Google Gemini 3、Claude Sonnet/Opus/Fable、OpenAI GPT-5.5/Codex 等模型，配合 Claude Code、GitHub Copilot、Cursor 等 harness，以及本地 Ollama VLM（gemma4:12b）做视觉核验。仓库附带十余个由各模型生成的完整游戏与预编译 .prg 文件，可直接在 VICE 中运行；安装需自备 cc65、VICE、Python 3 与 ffmpeg。
+面向 AI Agent 的 Commodore 64/128 开发工作区：Agent 被放入带有 cc65 交叉编译器和可通过 socket 驱动的 VICE 模拟器的环境中，按规则用 C 与 6502 汇编设计、构建、试玩并交付游戏。验证机制包括读取屏幕 RAM 与计数器、demo bot 通过内存映射输入字节操控游戏，以及 Python 逐字节比对渲染器和视觉校验。预编译 .prg 文件可直接在 VICE 加载；固件部分为 GPL 3，其余 MIT。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- cc65 交叉编译 + VICE 远程监控 socket + Python 桥接脚本的结构化反馈闭环
-- System 1/System 2 双循环：快速 bot 驱动摇杆字节，LLM 仅在异常时介入
-- 本地 Ollama VLM 做视觉核验，并与 screen RAM 交叉校验
-- 附多个由不同模型生成的完整游戏及预编译 .prg 文件
+- Agent 通过 socket 驱动 VICE 模拟器进行试玩与测量
+- 多模态验证：屏幕 RAM 读取、RAM 计数器、Python 视觉校验
+- 包含多款由不同模型生成的游戏展示（含预编译 .prg）
+- 与 ARC-AGI/SWE-bench/HumanEval 等基准对比定位
 
 ## 适用场景
 
-- 让 AI agent 在受限老硬件上开发、调试并试玩 6502 游戏
-- 作为 agent 多领域自主解决问题的基准与对比案例
-- 直接在 VICE 中运行各模型产出的 C64 游戏作品
+- 评估 AI Agent 在长周期、多约束系统中的自主开发能力
+- 为 Agent 提供需要迭代调试与测量的创造性任务环境
+- 研究模型在 6502 汇编与硬件约束下的系统编程表现
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: **C64AIToolChain** is a Commodore 64 development toolchain designed as a **creative benchmark for AI agents**. An ag
-> L141: - **AI Models (tested)**:
+> L15: This tests sustained, multi-domain autonomous problem-solving: game design, systems programming, hardware constrain
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ac8ddf2333a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `d9f6c4f7c9dd` · [字段定义](../../DATASET.md)*

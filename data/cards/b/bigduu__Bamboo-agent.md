@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**本地优先的 Rust agent 运行时：终端/浏览器/SDK 里跑 AI 代理**
+**本地优先的 Rust agent 运行时：会话、工具、MCP 与多代理调度**
 
-Bamboo 是 Zenith 体系中的本地 agent harness/runtime：给定工作区与配置的模型后可读文件、调用工具、维护会话，并通过 HTTP/SSE/WebSocket 将同一运行时暴露给浏览器界面、桌面 shell 或 Rust 应用。支持 MCP 服务器、技能、子代理、工作流、定时任务与上下文组装，记忆持久化由 Jiandu 承担。本地运行但依赖外部模型提供商，密钥加密存储；源码构建需 Rust 1.95+ 并依赖锁定的 Lotus Next 前端产物。
+以 Rust 实现的 agent harness 与运行时，提供会话管理、工具与 MCP 接入、子代理（sub-agents）、工作流、定时任务与上下文组装，可通过 CLI、HTTP/SSE/WebSocket 或 Rust/多语言 SDK 使用。Supervisor 组件可在多个会话间分配任务、跟踪进度并处理审批。会话数据保留在本机；首次使用需选择 provider 并填入 API key。附带 Bodhi 桌面应用负责准备和运行 Bamboo，本地内存功能默认关闭。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Bamboo 是 Zenith 体系中的本地 agent harness/runtime：给定工作区与�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Bamboo 是 Zenith 体系中的本地 agent harness/runtime：给定工作区与�
 
 ## 能力要点
 
-- 同一 agent 引擎以 CLI、HTTP/SSE/WebSocket 服务与 Rust SDK 三种方式使用
-- 支持 MCP 服务器、技能、子代理、定时提示词等扩展机制
-- 会话与配置默认存储于 ~/.bamboo，提供商密钥加密存储
-- 提供 Docker Compose 部署（loopback 端口、非 root 用户、命名数据卷）
+- CLI、HTTP/SSE/WebSocket 与 Rust 及 Python/JS/TS/Go/Java SDK 多种接入方式
+- Supervisor 跨会话分配任务、跟踪进度与收集结果
+- 接入项目工具与 MCP，带权限检查
+- 基于 Jiandu 的本地记忆存储与检索，含中英文语义匹配选项
 
 ## 适用场景
 
-- 在终端对代码仓库执行提示词并续接会话
-- 在自己的应用中通过 HTTP/WebSocket 或内嵌 SDK 接入 agent 能力
-- 本地托管带浏览器界面的 agent 服务并接入既有 MCP 工具
+- 在终端本地运行具备工具调用的 agent 任务
+- 通过 HTTP/SSE/WebSocket 将 agent 能力接入自有服务
+- 用 Supervisor 同时推进多个 agent 会话并集中审批
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: Bamboo is the local agent harness at the core of Zenith. Give it a workspace and a configured model: it can read fil
-> L19: |Keep useful project context|Session notes and Jiandu-backed durable memory can carry selected facts across turns a
-> L135: For SDK embedding, `bamboo_sdk::agent::Agent` provides `run`, `run_stream`, and
+> L3: Our goal is to build the most advanced open-source agent harness with a fast Rust runtime. Run it from your terminal
+> L59:     Router <-->|Request and reply| Provider["LLM APIs · OpenAI-compatible (incl. local) · Anthropic · Gemini"]
+> L60:     Bamboo <-->|Permission checks / tool results| Tools["Project tools and MCP"]
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `09f22d4c7d12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `214b9bd76a95` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Angular2Guy/AIDocumentLibraryChat) · 个人维护
 
-**演示用 Spring AI 与 Ollama 实现文档库对话及多模态检索的应用**
+**演示如何用 Spring AI + Ollama 与文档库对话的示例项目**
 
-基于 Spring Boot + Spring AI + Angular 的示例项目：上传文档后分块生成嵌入存入 PostgreSQL 向量库，聊天时按最近向量取回文档并让 AI 基于其内容生成回答、附来源链接。另含图像库自然语言检索（LLava 描述生成）、LLM 生成 SQL 查询关系库、函数调用查 OpenLibrary、MCP Client/Server、生成测试类与书籍摘要、Clef-Flash 文本分类等功能。支持 OpenAI 与本地 Ollama 两种模型通道，提供 Helm/Minikube 部署配置。
+Spring Boot + Angular 的演示工程：上传文档后由 AI 生成嵌入并存入 Postgresql（vector/hstore 扩展），聊天时将问题转为嵌入查询向量库取最近文档，基于文档内容生成带来源链接的回答。还演示图片库自然语言搜索（LLava 生成描述）、关系库问题转 SQL、OpenLibrary function calling、生成测试类代码、书籍摘要生成与 Jev 模型文本分类，并包含 Mcp Client/Server 示例。可通过 Gradle 属性与 ollama profile 切换为本地模型，附带 Helm/minikube 部署与 C4 架构图。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 文档上传→嵌入→向量检索→带来源链接的 RAG 问答全流程
-- 图像库自然语言检索：LLava 生成描述并嵌入 PGVector
-- LLM 依据元数据嵌入生成 SQL 查询关系数据库
-- MCP Client/Server 工具调用（书籍/电影信息）
+- 文档 RAG 问答：嵌入检索最近文档并附来源链接
+- 支持 Ollama 本地运行模型（LLava/falcon/sqlcoder/mixtral 等），可用 GPU 或 CPU
+- 包含 Mcp Client/Server、SQL 生成、测试代码生成、书籍摘要、文本分类等示例
+- 提供 Helm chart 的 Kubernetes (minikube) 部署与 Postgresql Docker 启动脚本
 
 ## 适用场景
 
-- 学习 Spring AI 实现 RAG、函数调用与 MCP 的工程方式
-- 搭建可与自有文档对话并溯源的原型系统
-- 用本地 Ollama 模型离线实现文档/图像检索
+- 学习如何用 Spring AI 接入 OpenAI 或 Ollama 实现文档 RAG
+- 参考如何在本地对图片库做自然语言搜索
+- 了解 Spring AI 的 function calling 与 Mcp Client/Server 用法
+- 搭建基于向量数据库的文档问答原型
 
 ## 场景标签
 
-`RAG` `文档问答` `语义搜索` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: This is a project to show howto use SpringAI 2.0.0+ to chat with the documents in a library. Document can be upload
-> L61: ## Mission Statement
+> L12: The project uses Spring Boot with Spring AI to access OpenAI and the vector database. The Postgresql DB is used wit
+> L15: Ollama is used to use locally run AI/LLM models. Ollama can be installed or run as a Docker image in a local machin
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8af87dc1b6c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e626b175ba75` · [字段定义](../../DATASET.md)*

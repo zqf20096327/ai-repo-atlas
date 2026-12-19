@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/moellere/WireStudio) · [官网](https://wirestudio.io) · 个人维护
 
-**面向 ESPHome/LoRaWAN 硬件的 AI 辅助设计工作台：从 design.json 生成全套硬件产物**
+**为 ESP32/ESP8266 设备提供 AI Agent 驱动的硬件设计工具**
 
-以单一 design.json（板卡+元件+连线）驱动硬件设计全流程的工具：CSP 求解器做引脚分配、电气规则校验（boot-strap/ADC2-WiFi/电压冲突），并扇出到 ESPHome YAML、ASCII 接线图、KiCad 原理图与已布局 PCB、JLCPCB 制造包（BOM/CPL/Gerber）、OpenSCAD 参数化外壳；还支持库内元件清单核对与替代件推荐。LoRaWAN 侧可构建/烧录 RadioLib 固件并对接 ChirpStack。可通过 Web UI、内置 agent 或任意 MCP 客户端驱动。限制：PCB 为已布局未布线（可选路由），LoRaWAN 目标限定 US915 频段。
+以单一 design.json（板卡+元件+连接）为输入，生成引脚分配、电气校验、多框架固件（ESPHome/Tasmota/WLED/LoRaWAN/Meshtastic/CircuitPython/MicroPython）、ASCII 接线图、KiCad 原理图与 PCB、JLCPCB 打样包和 OpenSCAD 外壳。可通过 Web UI、内置 agent 或任意 MCP 客户端驱动；MCP 服务器在 Claude Code/Desktop 下操作。含子电路、库存 BOM 核对替换、远程工作台刷写。v1.4.3 发布于 PyPI，部署支持 Docker/Kubernetes，未与 ESPHome 项目关联。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单一 design.json 驱动 YAML、原理图、PCB、制造包、3D 打印外壳全套产物
-- CSP 引脚求解器与电气规则校验（boot-strap/ADC2-WiFi/电压冲突）
-- 六种固件框架（ESPHome/Tasmota/LoRaWAN/Meshtastic/CircuitPython/MicroPython）统一 WebSerial 烧录
-- MCP server 暴露设计、workbench、ChirpStack 与 fleet 构建工具，可被 Claude Code 等客户端驱动
+- 单一 design.json 驱动固件、原理图、PCB、外壳、BOM 全部产物
+- CSP 求解器分配引脚，校验 boot-strap/ADC2-WiFi/电压冲突
+- 内置 agent 与 MCP 服务器，可从 Claude Code/Desktop 驱动
+- 支持六种固件框架的统一 WebSerial 刷写与远程工作台
 
 ## 适用场景
 
-- 我从元件清单出发自动生成 ESPHome 配置、原理图与可下单的 PCB 制造包
-- 我让 AI agent 或 MCP 客户端无头驱动从设计到 LoRaWAN 入网的全流程
-- 我用抽屉里的散件库存核对我的设计并获取替代件建议
+- 从设计文件一路产出 ESPHome 固件与可打样的 PCB 文件
+- 通过 MCP 在 Claude Code 中以对话方式完成设计到刷机
+- LoRaWAN 设备对接 ChirpStack 的组网与密钥配置
+- 按手头元件库存核对 BOM 并生成采购清单
 
 ## 场景标签
 
- · 领域:硬件设计/IoT
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: enclosure. Drive it from the web UI, the built-in agent, or any MCP
-> L3: Hardware design tool for ESPHome devices. A single `design.json`
+> L11: CPL / Gerber / drill), and a parametric OpenSCAD enclosure. Drive it
+> L91: - MCP server — drive the studio from Claude Code / Desktop.
+> L98: `v1.4.3` — on PyPI (`pip install wirestudio`). What 1.0 promises, and
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `cc05432d43ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `1efddda80c4f` · [字段定义](../../DATASET.md)*

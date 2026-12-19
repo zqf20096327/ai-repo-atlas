@@ -1,10 +1,10 @@
 # Skyzi000/open-webui-graphiti-memory
 
-⭐ 32 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Skyzi000/open-webui-graphiti-memory) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Skyzi000/open-webui-graphiti-memory) · 个人维护
 
 **为 Open WebUI 提供基于 Graphiti 的时序知识图谱记忆扩展**
 
-一组部署在 Open WebUI 内的扩展组件：核心 Filter 在每轮对话前检索相关记忆注入 LLM 上下文、对话后自动抽取实体/关系/事件存入知识图谱；另有手动保存的 Action 按钮与 AI 可调用的记忆管理/只读搜索工具，并支持从 Open WebUI 内置记忆迁移。依赖 Graphiti 与 Neo4j（推荐）或 FalkorDB 后端，LLM 端点须支持 JSON 结构化输出。支持按用户隔离记忆、Redis 多实例部署与三种检索策略。
+一组运行在 Open WebUI 内部的扩展，包含 Filter、Action 和 Tools 三类组件：Filter 在每轮对话前自动检索相关记忆并注入 LLM 上下文，对话后自动抽取新信息存入 Graphiti 知识图谱；Action 按钮用于手动保存指定消息；Tools 提供 AI 可调用的记忆管理与只读检索功能。依赖 Python 3.10+、Neo4j 图数据库与支持 JSON 结构化输出的 OpenAI 兼容 LLM 端点，支持多用户记忆隔离、Redis 分布式部署和内置记忆迁移。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Filter 自动检索记忆注入 LLM 上下文并在对话后自动保存
-- 实体/关系（含时间有效性）/事件三类记忆结构
-- 内置记忆迁移工具（幂等、可中断、支持 dry-run）
-- 按用户隔离记忆与 Redis 多实例去重
+- 时序知识图谱记忆：记录信息有效时间，支持历史查询
+- Filter 自动检索注入 + 对话后自动抽取存储，多用户记忆隔离
+- AI 可调用的记忆管理与只读搜索工具，含删除确认机制
+- 支持 Open WebUI 内置记忆到 Graphiti 的幂等迁移
 
 ## 适用场景
 
-- 给自托管的 Open WebUI 加上长期记忆与历史问答
-- 多用户共享知识库且按用户隔离记忆空间
-- 从 Open WebUI 内置记忆迁移到知识图谱
+- 给 Open WebUI 对话加上跨会话的长期记忆
+- 团队共享知识库并区分只读/可写 AI 权限
+- 把现有内置记忆迁移到知识图谱结构化管理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: This extension provides **temporal knowledge graph-based memory** for Open WebUI, powered by Graphiti. The core impl
-> L27: 1. **Before LLM Processing**: Automatically searches for relevant memories based on the current conversation
-> L133: - OpenAI-compatible LLM endpoint with JSON structured output support
+> L26: 1. **Before LLM Processing**: Automatically searches for relevant memories based on the current conversation
+> L130: - Open WebUI
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `c678d22ab628` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0a0e7865afc0` · [字段定义](../../DATASET.md)*

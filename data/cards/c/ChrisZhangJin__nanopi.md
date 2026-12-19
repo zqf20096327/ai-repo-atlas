@@ -2,9 +2,9 @@
 
 ⭐ 31 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChrisZhangJin/nanopi) · 个人维护 · 中文 README
 
-**单文件约 4MB 静态 Rust 编码 agent CLI，适配老旧低资源 Linux**
+**面向老旧/低配 Linux 的 ~4 MB 静态 Rust 编码 agent CLI**
 
-从 Pi 移植的 Rust 编码 agent 命令行工具，编译为约 4MB 的静态 musl 单二进制，可在 Alpine、CentOS 6（glibc 2.12+）等无 Node/Python 运行时的旧机器上运行。支持任意 OpenAI 兼容端点（DeepSeek、ollama、vLLM 等）与原生 Anthropic 协议，提供流式工具调用（read/write/edit/bash）、ratatui TUI、JSONL 会话、Agent Skills、Claude Code 协议 hooks、WASM 插件与 -p 非交互模式。提供六个平台预编译二进制，亦可从源码 cargo 构建。
+从 Pi 移植的 Rust 编码 agent 命令行工具，单个约 4 MB 静态二进制，无需 Node/Python 运行时，覆盖 glibc 2.12+（CentOS 6）、Alpine musl、Android Termux 等环境。提供流式工具调用（read/write/edit/bash）、ratatui TUI、JSONL 会话、SKILL.md 技能发现、Claude Code 协议 hooks、-p 非交互模式与后台会话；支持任意 OpenAI 兼容端点及原生 Anthropic，预编译产物覆盖 6 个平台，亦可源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 约 4MB 静态 musl 二进制，零运行时依赖，支持 glibc 2.12+ 旧系统
-- 多 provider：任意 OpenAI 兼容端点 + 原生 Anthropic，可拆分 <think> 思考块
-- 流式工具调用 read/write/edit/bash 与 ratatui TUI
-- Agent Skills（SKILL.md）、Claude Code 协议 shell hooks 与 WASM 插件双扩展系统
+- 单文件 ~4 MB 静态二进制，零运行时依赖，scp 即用
+- 支持任意 OpenAI 兼容端点（DeepSeek/ollama/vLLM）与原生 Anthropic
+- 流式工具调用与 ratatui TUI，JSONL 会话与自动清理策略
+- SKILL.md 技能发现与 Claude Code 协议 hooks
 
 ## 适用场景
 
-- 在没有 Node/Python 的老旧服务器或 Alpine 容器上跑编码 agent
-- 通过 OpenAI 兼容端点接入 DeepSeek/ollama/vLLM 等模型做编码任务
-- 在 Android Termux 环境使用编码 agent（android-aarch64 构建）
-- 用 hooks 与 WASM 插件对工具调用做拦截与扩展
+- 在无法 npm install 的老服务器或 Alpine 容器里运行编码 agent
+- 在树莓派或 Android 手机（Termux）上使用 CLI 编码助手
+- 需要多供应商切换的轻量终端 LLM 编码工作流
 
 ## 场景标签
 
@@ -39,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: A coding-agent CLI you can `scp` onto a box that has no runtime —
+> L34: - 🧬 **PI-parity** — mirrors Pi's surface: JSONL sessions, hooks, skills, `-p`, `/fork`, `/resume`
 > L35: - 🔌 **Multi-provider** — any OpenAI-compatible endpoint (DeepSeek, ollama, vLLM, …) plus native Anthropic; `provide
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `2ab0b8ce82f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `dacaa5861b10` · [字段定义](../../DATASET.md)*

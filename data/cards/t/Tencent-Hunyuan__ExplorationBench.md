@@ -2,34 +2,34 @@
 
 ⭐ 28 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/Tencent-Hunyuan/ExplorationBench) · [官网](www.explorationbench.com) · 组织维护 · 中文 README
 
-**评测 AI 系统在可验证异星世界中探索能力的基准**
+**评测 AI 系统在可验证异星环境中探索能力的基准**
 
-腾讯混元联合复旦、清华发布的 AI 探索能力基准：构建两个规则可执行且刻意违背常识的异星世界（AlienCode 程序合成、AlienLogic 一阶自然演绎证明），系统从有缺陷的手册与固定示例出发，经四轮自主实验探查规则，每轮由禁用工具的副本报告所信规则并作答 140 道保留任务，判定由解释器或证明检查器给出，无 LLM 裁判。评测世界规则保密，仓库公开评测代码、两个公开演示世界与分析脚本；私有世界评测需联系团队代跑。
+腾讯混元团队发布的基准，测量 AI 系统在规则可执行验证、且与已知知识冲突的“异星世界”中主动探索的能力。协议为：系统从有缺陷的手册与固定示例出发，四轮内通过单一工具探测环境并获得确定性反馈，每轮由禁用工具的副本报告其归纳的规则并三次作答保留任务。含两个评测世界（AlienCode 程序合成、AlienLogic 形式证明，评测世界不公开需联系代跑）、两个公开 demo 世界、评测代码、解释器与证明检查器，无 LLM 评审。Apache-2.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 两个规则可执行的异星沙盒，55 个发现目标、140 道保留任务
-- 四轮自主探索协议，判定全部来自解释器/证明检查器，无 LLM 裁判
-- 公开演示世界与演示检查命令，无需 API key 即可运行
-- 私有评测世界通过联系团队以同一协议代为评测
+- 两个可验证沙盒：AlienCode（隐藏语义的小型计算语言）与 AlienLogic（24 条修补推理规则的自然演绎）
+- 评分全部由解释器或证明检查器给出，不使用 LLM 评审
+- 提供评测代码、规则包外置的解释器与证明检查器、两个公开 demo 世界
+- 通过 OpenRouter 兼容端点接入任意 chat-completions 模型
 
 ## 适用场景
 
-- 评测前沿模型通过自主探索获取新规则的能力
-- 复现论文协议或基于演示世界开发评测扩展
-- 查看 10 个前沿系统在探索任务上的排行榜与轨迹
+- 评估模型在无先验知识环境下自主探索与归纳规则的能力
+- 复现论文中 demo 世界的评测流程与结果分析
+- 将自家模型提交给官方在私有评测世界上按同一协议打分
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L33: Scientific discovery begins where known problems end. There, AI systems must explore: frame hypotheses, design expe
-> L45: **Stats**: 2 sandboxes · 55 discovery targets · 140 held-out tasks · 10 frontier systems · 3 independent trajectori
-> L97: - **The evaluation code, as it ran for the paper**: harnesses, protocol, scoring, control conditions, three answers
+> L38: Scientific discovery begins where known problems end. There, AI systems must explore: frame hypotheses, design expe
+> L100: A world whose rules are public measures recall instead of exploration, so the rules and test instances of the two 
+> L157: The two evaluation worlds are not public. To protect the data, we do not currently provide their full contents to 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `243088889d3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `27c7b1170f70` · [字段定义](../../DATASET.md)*

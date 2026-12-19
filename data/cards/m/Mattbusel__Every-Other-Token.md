@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mattbusel/Every-Other-Token) · [官网](https://mattbusel.github.io/Every-Other-Token/) · 个人维护 · 中文 README
 
-**CLI 工具：实时查看 LLM 对每个 token 的置信度**
+**为提示词变更做 logprob 置信度回归测试的 CI 工具**
 
-Rust 编写的命令行工具与单一二进制，流式输出时逐 token 显示模型置信度，并按“隔词重写”方式变换每隔一个 token，用于观察模型对输出的把握程度。支持 OpenAI、Anthropic、Gemini、Ollama 多种提供方，并可在无 API key 时以 mock 模式离线运行。通过 cargo 安装，也提供浏览器版与 Windows .exe，附 1,165 个测试与 docs.rs 文档。
+一个基于 OpenAI Chat Completions logprobs 的提示词回归测试工具：将两次 JSONL 捕获的响应按唯一 case 字符串配对，比较几何平均 token 概率的绝对下降，超过阈值即失败，无需第二次模型调用。提供 Rust CLI（Homebrew/Scoop 预编译包、cargo 安装）、GitHub Actions workflow、Rust 库与 Web UI；流式展示每个 token 的置信度，支持中途改写隔位 token 的扰动实验，接入 OpenAI、Anthropic、Gemini、Ollama 及免 key 的 mock 模式，另含 Python 包与 WebSocket API。README 提醒需搭配正确性测试使用，因为置信的答案可能出错。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Rust 编写的命令行工具与单一二进制，流式输出时逐 token 显�
 
 ## 能力要点
 
-- 流式展示每个 token 的置信度
-- 隔词重写演示模型逐 token 的确定性
-- 支持 OpenAI/Anthropic/Gemini/Ollama 四类提供方
-- mock 模式无需 API key 即可离线运行
+- 配对 JSONL 响应做置信度回归检测，无需第二次模型调用
+- 流式渲染每个 token 的置信度，支持中途改写隔位 token
+- OpenAI/Anthropic/Gemini/Ollama 四家接入加免 key mock 模式
+- 提供 GitHub Actions workflow、CLI 预编译包与 Web UI
 
 ## 适用场景
 
-- 检查提示词在不同位置上的模型置信度变化
-- 以离线 mock 模式快速演示 logprobs 概念
-- 对比同一提示在各提供方下的逐 token 置信度
+- CI 中检测提示词修改导致的 token 置信度下降
+- 复用已保存的 Promptfoo 评估结果做配对置信度比较
+- 在浏览器或 CLI 中实时观察 token 级置信度与扰动恢复
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`模型评测` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: - Shows each token's confidence live
-> L13: - Runs OpenAI, Anthropic, Gemini, Ollama
+> L3: Compare token confidence across matched OpenAI Chat Completions in CI. Find prompt changes that lower confidence wit
+> L76: - **Four providers, one binary.** OpenAI, Anthropic, Gemini and Ollama, plus a mock mode that runs anywhere with no
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4af7f0b6f909` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f254382848e8` · [字段定义](../../DATASET.md)*

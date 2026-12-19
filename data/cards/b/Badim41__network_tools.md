@@ -2,9 +2,9 @@
 
 ⭐ 31 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/Badim41/network_tools) · 个人维护
 
-**多模型付费 API 聚合服务的 Python 客户端库**
+**统一 API 封装库：多模型文本/图像/视频/音频/嵌入调用**
 
-封装 yellowfire.ru API 端点的 Python 同步/异步客户端：提供文本对话（GPT、Claude、Gemini、DeepSeek、Grok、Command 等）、图像生成与编辑（Flux、Recraft V3、Nano Banana 2）、视频生成（Kling 3）、音乐（Suno）、TTS（Gemini TTS 16 音色）、音频生成（Stable Audio）与语音识别接口，支持 OpenAI 格式 function calling 与 /v1/chat/completions 兼容端点。API key 通过 Telegram 机器人获取，附送 1 Credit（100₽）免费额度；按 token/张/条计费，价格表列于 README。部分模型标注暂时不可用，文档为俄语。
+Python 库，通过第三方 OpenAI 兼容端点调用多家供应商的模型：文本对话（含 function calling、文件输入）、图像生成与编辑（去背景/inpaint/upscale 等）、视频生成、音乐生成、TTS、音效生成、语音识别与文本嵌入。提供同步/异步客户端、按 Credit 计费（通过 Telegram 机器人获取密钥与余额）、各模型价格表及 CURL 示例。安装方式为 pip 直接从 GitHub 仓库安装。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖文本/图像/视频/音乐/TTS/音频/STT 七类生成与识别接口
-- 提供同步与异步客户端，以及 OpenAI /v1 兼容端点与 curl 示例
-- 支持 Function Calling（OpenAI/MCP tools 格式）与多格式文件上传（txt/docx/pdf/图片）
-- 图像编辑含去背景、inpaint、upscale、矢量化和图生 3D 模型
+- 同步/异步客户端封装 OpenAI 兼容端点，覆盖文本、图像、视频、音乐、TTS、STT、嵌入
+- 支持 OpenAI/MCP 格式的 function calling（tools 参数）
+- 支持通过 LangChain OpenAIEmbeddings 调用嵌入模型
+- 提供各模型 Credit 计价表与 CURL 请求示例
 
 ## 适用场景
 
-- 在 Python 项目中调用多家厂商的文本与多模态模型
-- 搭建带 function calling 的对话或 agent 应用
-- 统一接入图像生成、视频、音乐与语音合成/识别功能
+- 用一个 Python 库调用多家供应商的文本与多模态模型
+- 为应用批量生成图像、视频或音乐
+- 为 RAG 或语义搜索生成文本嵌入向量
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: **OpenAI endpoint: `https://sert.yellowfire.ru:444/v1`** (самый стабильный) / `https://ru.yellowfire.ru/v1` (RU (нес
-> L97: ```python
-> L117: Поддерживается передача `tools` в формате OpenAI / MCP (как через `NetworkToolsAPI`, так и через `/v1/chat/complet
+> L1: ﻿# NetworkToolsAPI (Python)
+> L102: pip install git+https://github.com/Badim41/network_tools.git
+> L114: api_key = "your_api_key_here"
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `731b2b3cb05f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6f72370862cb` · [字段定义](../../DATASET.md)*

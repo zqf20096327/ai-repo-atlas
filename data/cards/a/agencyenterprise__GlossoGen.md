@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/agencyenterprise/GlossoGen) · [官网](https://agencyenterprise.github.io/GlossoGen/) · 组织维护
 
-**运行多 LLM agent 团队受控实验的平台**
+**面向研究者的 LLM 多智能体受控实验平台**
 
-GlossoGen 是一个用于在 LLM agent 团队上开展受控实验的平台：场景将多个 agent 置于带角色、频道与工具的模拟任务中，按回合推进，记录每条消息、工具调用与模型响应，并按所选指标打分。内置场景研究压力下的通信：单个 agent 信息不足以独立完成任务，字符数受回合预算约束，agent 由此压缩、缩写并创造速记。提供事件溯源运行日志、swap/fork 干预与事后评估指标。安装需 Python 3.14，不在 PyPI 发布，需从 GitHub 指定 tag 经 uv/pip 安装。
+一个运行 LLM 智能体团队受控实验的平台：场景将多个智能体置于带角色、通道与工具的模拟任务中，按轮次推进并记录每条消息、工具调用与模型响应，随后按选定指标打分。自带场景研究压力下的通信：智能体各自持有不完整信息，且每轮发送字符计入预算，促使其压缩与造词。需 Python 3.14，未发布至 PyPI，须通过 git 指定 release 标签安装；运行、评估与场景编写细节在文档中。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ GlossoGen 是一个用于在 LLM agent 团队上开展受控实验的平台：�
 
 ## 能力要点
 
-- 多 agent 场景按回合推进，记录全部消息、工具调用与模型响应
-- 事件溯源运行日志，支持 swap 与 fork 干预
-- 事后评估指标，可自定义场景与指标包
-- 内置通信压力场景（字符预算约束）
+- 多智能体模拟按轮次推进并记录全部消息与工具调用
+- 事件溯源的运行日志与 swap/fork 干预操作
+- 按选定指标对运行进行事后评估打分
+- 内置研究字符预算压力下通信演化的场景
 
 ## 适用场景
 
-- 研究 LLM agent 团队在资源受限下的通信与涌现速记
-- 对多 agent 运行做受控干预实验与事后评估
-- 复现或扩展模拟场景与指标
+- 研究多智能体系统在信息不全条件下的协作行为
+- 复现并干预多智能体实验（swap/fork）后对比指标
+- 自定义场景与指标开展语言压缩/演化研究
 
 ## 场景标签
 
-`多智能体` `模型评测` · 领域:Agent 开发
+`多智能体` `模型评测` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: A platform for running controlled experiments on teams of LLM agents. A scenario
-> L11: response, and scores the run with the metrics you pick. The scenarios shipped
+> L9: A platform for running controlled experiments on teams of LLM agents. A scenario
+> L12: response, and scores the run with the metrics you pick. The scenarios shipped
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `32bf26e34ce3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2c117e0a0f6c` · [字段定义](../../DATASET.md)*

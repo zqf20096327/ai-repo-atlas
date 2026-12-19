@@ -2,9 +2,9 @@
 
 ⭐ 31 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
 
-**Linux 桌面本地语音转写与路由工具：口述文本送往任意应用或服务**
+**Linux 桌面语音输入网关：本地语音转文字并路由到任意应用**
 
-基于 Rust/Tauri 2/Svelte 5 的桌面语音输入网关，支持四类本地语音识别引擎（whisper.cpp、Moonshine、Cohere Transcribe、Parakeet）与远程 OpenAI 兼容转写端点，全部可离线运行。口述文本经 12 种交付类型路由到焦点窗口、剪贴板、shell、socket、webhook、MCP 等目标，附带 8 个离线 TTS 引擎、S1-mini 听写文本清理、全局热键与内置 MCP 服务器。以 AppImage 等预编译二进制分发，另有 Docker/systemd 形式的 voxctrl-server。
+基于 Rust/Tauri 2/Svelte 5 的桌面语音转文字与语音指令工具，默认全部本地运行。内置四种 STT 引擎（whisper.cpp、Moonshine、Cohere Transcribe、Parakeet TDT）及远程 OpenAI 兼容转写端点；llama.cpp 侧载进程做听写文本清理；9 个离线 TTS 引擎。输出经 12 种投递类型路由（窗口注入、剪贴板、shell、webhook、MCP、LLM 对话等），支持语音命令与多目标广播，并提供内置 MCP server 供 Claude Desktop/Cursor 等 AI 客户端调用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 四类本地 STT 引擎（whisper.cpp/Moonshine/Cohere/Parakeet）与远程 OpenAI 兼容端点
-- 12 种输出路由类型（inject/clipboard/exec/socket/webhook/MCP 等）与语音命令分发
-- 8 个离线神经 TTS 引擎与 S1-mini 听写清理 sidecar
-- 内置 MCP 服务器暴露 transcribe_voice/speak_text 等工具
+- 四种本地 STT 引擎，每引擎含 CPU/GPU 切换与 Speed test 基准
+- 12 种输出投递类型与语音命令动态分发
+- 9 个离线神经 TTS 引擎，含语音克隆与空闲卸载
+- 内置 MCP server 暴露 transcribe_voice/speak_text 等工具
 
 ## 适用场景
 
-- 在任意编辑器或终端中用语音口述文字
-- 把会议口述自动追加到日志文件或发给 webhook
-- 对接本地 LLM 做语音对话助手
+- 在任意编辑器、终端中用语音口述输入文字
+- 把会议口述自动追加到日志文件或通过 webhook 触发智能家居
+- 让本地 LLM（Ollama/llama.cpp）作为对话式语音助手
+- 通过 MCP 让 Claude Desktop/Cursor 调用语音输入与播报
 
 ## 场景标签
 
-`语音识别` `语音合成` · 领域:内容生成
+`语音 Agent` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: A high-performance, private, on-device voice-to-text dictation application and programmable **voice input broker** b
-> L9: VoxCtrl acts as an intelligent desktop voice gateway, routing speech to any destination—typing directly into focused
 > L23: * **High-Performance Offline Speech Recognition**:
+> L37:  * Route dictation to focused windows (`inject`), system clipboard (`clipboard`), shell commands (`exec`), FIFO pip
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f4cc65be88d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `26967979ca55` · [字段定义](../../DATASET.md)*

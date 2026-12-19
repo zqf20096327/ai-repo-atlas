@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Taiizor/agents-md-cookbook) · [官网](https://agents.md) · 个人维护
 
-**AGENTS.md 模板套件：跨工具的编码代理配置模板与迁移/检查工具**
+**给开发者的 AGENTS.md 模板套件与 CI 校验工具**
 
-面向使用编码代理（coding agent）的开发者：提供针对 TypeScript/Python/Go/Rust 等 16 种技术栈的可复制 AGENTS.md 模板，附两个 npm CLI——agents-md-migrate 可将现有 CLAUDE.md/.cursorrules/GEMINI.md 转换为单一 AGENTS.md，agents-md-lint 在 CI 中按规则评分并在回退时失败。模板依据 GitHub 2500 仓库研究、ETH Zurich AGENTbench 与 Augment 评测设定长度（60-150 行）与结构。附 24+ 工具的原生/适配/配置读取方式兼容矩阵。
+围绕 AGENTS.md 上下文文件的工具套件：提供 15 种技术栈的模板（TypeScript/Python/Go/Rust 等），附 agents-md-lint 在 CI 中按规则评分并阻断回归，以及 agents-md-migrate 将 CLAUDE.md/.cursorrules/GEMINI.md 一键转为 AGENTS.md。模板以 60-150 行、命令优先为编写规则，每条模板标注 Last verified 日期，并给出 14 款工具的读取兼容矩阵。通过 npm 发布两个 CLI，可用 bunx/npx 免安装运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 16 种技术栈的即用 AGENTS.md 模板
-- agents-md-migrate 一条命令从 CLAUDE.md/.cursorrules/GEMINI.md 迁移
-- agents-md-lint 在 CI 中对 AGENTS.md 评分检查
-- 24+ 编码代理工具的兼容矩阵（NATIVE/ADAPTER/CONFIG）
+- 15 种技术栈的 AGENTS.md 模板，均带 Last verified 日期
+- agents-md-lint 在 CI 中评分并在回归时失败
+- agents-md-migrate 将 CLAUDE.md/.cursorrules/GEMINI.md 转为 AGENTS.md
+- 14 款编码代理工具的原生读取兼容矩阵
 
 ## 适用场景
 
-- 为我的项目快速接入统一的编码代理配置文件
-- 把散落的各工具配置迁移为单一 AGENTS.md
-- 在 CI 中持续校验 AGENTS.md 的质量
+- 为不同技术栈的仓库快速铺一套代理上下文文件
+- 把散落的 CLAUDE.md、.cursorrules 合并为单一 AGENTS.md
+- 在 CI 中防止 AGENTS.md 随项目演进失准
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/编码代理配置
 
 ## 证据(README 行号)
 
-> L12: Copy a battle-tested `AGENTS.md` into your repo, lint it in CI, and migrate your
-> L142: Published to npm so you can run them with `bunx` or `npx` (no install needed):
-> L144: - **`agents-md-lint`** — scores an `AGENTS.md` against the evidence-based rules
+> L16: `AGENTS.md` is a single Markdown file at your repo root that tells coding agents
+> L171: - **`agents-md-lint`** — scores an `AGENTS.md` against the evidence-based rules
+> L173: - **`agents-md-migrate`** — converts existing `CLAUDE.md` / `.cursorrules` /
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `0a29df5ceb37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `497bc69e9fb3` · [字段定义](../../DATASET.md)*

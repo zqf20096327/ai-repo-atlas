@@ -2,9 +2,9 @@
 
 ⭐ 29 · Shell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/embedder-dev/embedder-cli) · [官网](https://embedder.com/) · 组织维护
 
-**面向嵌入式软件的企业 AI 平台：agent 直接对真实硬件写码烧录调试**
+**给嵌入式固件工程师的 AI 代理：规划、编码、烧录并在真实硬件上验证**
 
-Embedder 是面向嵌入式软件开发的 AI 平台，整合代码仓库、硬件文档、板级设计与台架工具，使 agent 能够规划改动、编写代码、构建、烧录、测试并在真实硬件上调试。主界面为 VS Code 扩展（含编辑器感知对话、原理图、串口/调试器/实验仪器监控面板），也可通过终端/SSH 运行 CLI，另提供 headless 服务器、GitHub/Slack 守护进程与远程桥接。安装方式为 curl 脚本或 npm 全局安装。
+Embedder 是面向嵌入式软件开发的自主 AI 代理，运行于 VS Code/Cursor/Windsurf 与终端，工作在用户现有仓库中，复用已有的编译器、构建系统、烧录器、调试器与 RTOS。它读取器件数据手册、参考手册与原理图（KiCad/Altium 等），规划变更、编写 C/C++/Rust 固件、构建烧录、在目标板上运行测试，并用 GDB、逻辑分析仪、示波器等仪器调试失败。每条结论附串口日志或仪器截图。有计划模式、逐块接受/拒绝编辑与审批模式；闪烁与擦除默认需确认。商业服务，需注册账号，企业可单租户/VPC/本地部署。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@ Embedder 是面向嵌入式软件开发的 AI 平台，整合代码仓库、硬�
 
 ## 能力要点
 
-- agent 可完成规划、写码、构建、烧录、测试、调试全流程
-- VS Code 扩展含原理图与串口/调试器/仪器监控面板
-- 支持 headless 服务器、GitHub/Slack daemon 与远程硬件桥接
+- 索引器件数据手册/SVD 并引用章节，每次编辑对照 SVD 检查寄存器读写
+- 解析 KiCad/Altium 等 7 种原理图格式，匹配器件与数据手册后再改驱动
+- 硬件目录覆盖 600+ MCU 平台、6,000+ 外设，板外器件可自行添加数据手册
+- 内置 Serial/逻辑分析仪/示波器/功耗等 Monitor 面板，支持远程 bench 与 GitHub Actions
 
 ## 适用场景
 
-- 让 AI agent 在真实嵌入式硬件上开发和调试固件
-- 通过 GitHub/Slack 自动化固件工作流
-- 在远程机器上桥接工具链与硬件进行开发
+- 新板子上电调通并保存可复用的板级检查
+- 依据数据手册生成外设驱动并验证正常与失败路径
+- 用 GDB 与台式仪器做硬件/软件故障归因
+- 固件跨 MCU、SDK 或 RTOS 迁移同时保持行为不变
 
 ## 场景标签
 
@@ -36,8 +38,8 @@ Embedder 是面向嵌入式软件开发的 AI 平台，整合代码仓库、硬�
 
 ## 证据(README 行号)
 
-> L5: Embedder is the enterprise AI platform for embedded software. It combines your
-> L7: plan changes, write code, build, flash, test, and debug against real hardware.
+> L6: Embedder is an autonomous firmware engineer: an AI agent for embedded software
+> L13: Embedder runs in VS Code, Cursor, and Windsurf, and in a terminal. It works in
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `33afe6c48f6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4f452b8d8c9c` · [字段定义](../../DATASET.md)*

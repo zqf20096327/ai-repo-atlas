@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/byte5ai/idaria) · [官网](https://idaria.ai) · 组织维护
 
-**自托管的 multi-agent 编排运行时：企业团队运行与审计 AI agents**
+**自托管的 agentic OS：在企业自有基础设施上构建并审计多 agent 团队**
 
-由 byte5 GmbH 维护的 TypeScript 项目，以 Docker Compose 运行三个容器（Postgres、middleware、admin UI），提供渠道接入（web chat、Teams、Slack、Telegram、Discord、WhatsApp）、orchestrator 分发的 agent 团队、Conductor 确定性工作流、no-code agent Builder 与插件中心（30 个插件）。内置 Privacy Shield（数据源原始结果留在服务器，模型只接收脱敏摘要）、答案核验与哈希链 receipts。MIT 许可，处于 public preview，API 与数据库 schema 在 1.0.0 前可能变更。
+以 TypeScript 编写的自托管、多人协作 agentic OS：agent 团队运行在用户自有基础设施上，通过网页聊天、Teams、Slack、Telegram、Discord 或 WhatsApp 与团队共享上下文协作。关键机制包括 Privacy Shield（数据源工具原始结果留在服务器，仅向模型传递去标识摘要）、答案核验（enforce 模式扣留含被驳斥声明的回答）、哈希链收据、确定性工作流引擎与 no-code agent 构建器。提供 30 个插件连接 Microsoft 365、Google Workspace 等数据源。当前为 public preview，1.0 前 API 与数据库模式可能在次版本间变更。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一条 docker compose up 部署：自有 Postgres、自有 LLM key、自有基础设施
-- Privacy Shield 在服务器保留数据源原始结果，向模型传递脱敏摘要
-- Conductor 工作流链式编排 agent/action/人工步骤，含持久审批与崩溃恢复
-- 30 个插件连接 Microsoft 365、Google Workspace、Odoo、GitHub 等
+- Privacy Shield：原始数据结果留服务器，模型仅见去标识摘要
+- 答案核验：核对金额、日期与发票引用，可扣留被驳斥的回答
+- Conductor 确定性工作流：含持久化审批与崩溃安全恢复
+- 30 插件 hub，支持 Docker Compose 一键自托管
 
 ## 适用场景
 
-- 团队在自有服务器上运行多 agent 协作并留痕审计
-- 欧盟/数据合规场景下用自有 LLM key 处理客户数据
-- 用 no-code Builder 描述并生成 agent，打包为 ZIP 安装
+- 团队通过 Slack/Teams 等渠道与共享上下文中的 agent 协作
+- 在自有服务器上处理客户数据并满足 GDPR 要求
+- 用 no-code 构建器生成并通过 hash-pinned ZIP 安装 agent
+- 将 agent、动作与人工步骤编排为带审批的工作流
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: **idaria is a self-hostable, multiplayer agentic OS that makes AI dependable
-> L70: Channels hand each turn to the orchestrator, which routes it to specialist
-> L73: pass the Privacy Shield on their way to your LLM provider. The
+> L71: the agent runtime runs the turn and dispatches its tools. Everything below them is a plugin behind
+> L30: - 🧭 **Conductor workflows**: Chain agent, action and human steps into deterministic workflows, with durable approva
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f2bc0e87bbe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e7dbd743482c` · [字段定义](../../DATASET.md)*

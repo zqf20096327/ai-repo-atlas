@@ -1,10 +1,10 @@
 # dalroot/agentic-seo
 
-⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dalroot/agentic-seo) · [官网](https://dalroot.github.io/agentic-seo/) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dalroot/agentic-seo) · [官网](https://dalroot.github.io/agentic-seo/) · 个人维护
 
-**面向 AI 编程助手的 SEO 技能包：16 子技能+89 脚本做审计优化**
+**AI 编码助手的 SEO 技能包：确定性审计网站 SEO 与 GEO**
 
-面向 AI 编程助手与自主 Agent（Claude Code、Cursor、Antigravity、Windsurf 等 9 种 IDE/CLI）安装的 LLM-first SEO 技能与自动化工具包，含 16 个子技能、10 个专家 Agent、89 个 Python 脚本。工作流为证据优先：脚本抓取页面证据后由 LLM 分析，按统一 rubric 输出 Finding/Evidence/Impact/Fix 结构报告与行动方案，覆盖技术审计、GEO/AEO、Schema、GitHub 仓库 SEO 等。安装器按各 IDE 原生格式分发，CI 校验清单一致性与参考资料新鲜度。
+以 AI 编码助手技能形式分发的 SEO 审计工具：对任意 URL 运行确定性 HTTP 探测，诊断技术 SEO（状态码、重定向、robots.txt、安全头）、评估 Core Web Vitals、校验 Schema.org JSON-LD、审计 GEO/AEO（llms.txt、AI bot 权限）并同步 Google Search Console。提供 16 个子技能、10 个 agent、89 个脚本；输出 HTML 报告、行动清单与 JSON 结果。支持 npx 直接执行、pip 安装与 Docker 自托管。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 16 个子技能覆盖技术审计、内容 E-E-A-T、GEO/AEO、Schema、GitHub SEO 等
-- 89 个 Python 脚本（审计运行器、PageSpeed、爬取、JSON-LD 校验、报告生成等）
-- 统一 LLM 审计 rubric：Finding/Evidence/Impact/Fix、严重度与置信度标注
-- 安装器为 Claude Code、Cursor、Windsurf、Copilot 等 9 种 IDE 输出原生格式
+- 16 个子技能与 10 个 specialist agent，覆盖技术/内容/链接/国际化等审计维度
+- 100% 确定性代码审计，不依赖 LLM 生成结论
+- GEO/AEO 审计：校验 llms.txt、AI bot 权限、结构化答案块
+- 一键脚本自动安装到 7 种 AI 编码助手（Cursor、Claude Code 等）
 
 ## 适用场景
 
-- 在 AI 编程助手中一句话触发整站 SEO 审计并生成行动方案
-- 优化网站在 ChatGPT Search、Perplexity、Google AI Overviews 中的引用可见性（GEO/AEO）
-- 对 GitHub 仓库做元数据、README 与查询排名的 SEO 分析
-- 生成并校验 JSON-LD 结构化数据
+- 上线前对网站跑一次 360° SEO 技术审计
+- 让 Cursor/Claude Code 中的 agent 按 SEO 规范审查页面
+- 在 CI/CD 中以 JSON 输出做 SEO 断言与自动化
+- 优化站点以被 ChatGPT Search、Perplexity 等 AI 搜索引用
 
 ## 场景标签
 
- · 领域:开发者工具/SEO 自动化
+ · 领域:营销/网站运维工具
 
 ## 证据(README 行号)
 
-> L12: **Agentic SEO** is an LLM-first SEO engineering skill and automation toolkit for AI coding assistants and autonomou
-> L18: The installer ships native formats for each tool — not just a generic copy:
+> L67: Agentic SEO runs as a native skill across all modern AI coding assistants and IDEs:
+> L132: - Specialized sub-skills: `16`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `f66c06a06cc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d91623f44a60` · [字段定义](../../DATASET.md)*

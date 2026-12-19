@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yuxuzi/pytemplate-uv) · 个人维护
 
-**面向 Python 开发者的 uv 项目脚手架生成器**
+**生成 uv 原生 Python 项目模板的确定性脚手架 CLI**
 
-一个生成 Python 项目模板的 CLI 工具：基于 uv 包管理器，通过 profile（Python CLI 库或 FastAPI 服务）加可选组件（数据库、认证、后台任务、Docker、MCP server 等）生成标准化项目结构，生成物自带 lint/类型检查/测试并通过 CI 验证 28 种组件组合。生成是确定性的，支持 plan 预览、TOML 请求文件复现、--json 输出与退出码约定，并可通过模板包扩展。提供 agent skill 与 AGENTS.md 生成以便 AI 编码代理使用。
+基于 uv 包管理器的应用工厂式脚手架工具：选择 profile（Typer CLI 包、库或 FastAPI 服务）并组合组件（数据库、认证、后台任务、MCP 等），生成首提交即通过 lint、格式化、类型检查与测试的项目；同一请求产生字节级相同的输出，生成前用 validate/plan 校验且不写入文件。自带 hub 索引按 tag/commit/digest 校验模板包，可为 Claude Code 等 agent 安装三个技能。要求 Python 3.11–3.15，支持 Linux/macOS/Windows。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 确定性生成：相同请求产出字节相同的项目
-- 3 种 profile 与 8 种组件自由组合，生成前校验
-- 每个生成项目附带 AGENTS.md 与可选 MCP server 组件
-- plan/validate 不写文件，支持模板包（template pack）扩展与 pin 版本
+- 确定性生成：相同请求输出字节级相同的项目
+- 生成前 validate/plan 校验请求，不写入任何文件
+- 模板包机制：组件声明 requires/conflicts，生成器自动解析合并依赖
+- 为 Claude Code 等 agent 提供 pytemplate/pytemplate-find/pytemplate-author 三个技能
 
 ## 适用场景
 
-- 启动新的 FastAPI 服务或带 CLI 的类型化包时生成标准化骨架
-- 在 CI 流水线中用脚本化命令批量生成项目
-- 给 AI 编码代理提供一个可校验的脚手架步骤
-- 为代理生成可调用的 MCP server 工具项目
+- 快速生成带测试、lint、类型检查与 CI 的 Python 项目骨架
+- 将既有 cookiecutter 模板转换为可校验的模板包
+- 团队内以模板包形式分发标准化项目结构
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: A modern application factory that generates **uv-native** Python projects. With the bundled
-> L42: |`mcp`|An MCP server over stdio, with a typed tool, a test, and `.mcp.json` (`python` and `library` profiles)|To gi
-> L250: ## Built for AI coding agents
+> L12: pytemplate-uv is a deterministic application factory that generates **uv-native** Python
+> L74: - **For coding agents:** every project carries an `AGENTS.md`, and `uvx pytemplate-uv@latest skill
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `3a3aa68a6ce2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6b4b90b71b43` · [字段定义](../../DATASET.md)*

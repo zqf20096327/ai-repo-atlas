@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/dark-ps/Titan) · [官网](https://dark.ps) · 组织维护
 
-**浏览器内运行的自主 AI Agent 与项目工作台**
+**浏览器端自主 AI 代理工作台：在本地工作区执行文件与工具任务**
 
-Python 应用，内置本地 Web 服务器与浏览器界面，从终端工具 Ps Agent 演化而来。用户在浏览器中配置模型供应商或本地模型后，通过对话驱动 Agent 检查、读写选定项目工作区中的文件，调用 Python 工具、技能与 MCP 服务器，并按审批流执行网页浏览、远程 Runlet 沙箱执行等操作。界面提供多项目管理、对话历史、模型选择、文件面板、快照回滚与多语言 UI。运行打包界面无需 Node.js，仅在重建前端或特定 MCP 服务器依赖 npx 时需要。
+Titan 是 Ps Agent 终端代系的 Web 演进版，以 Python 本地服务加浏览器界面运行。用户配置模型供应商或本地模型后，通过聊天驱动代理读写项目工作区文件、搜索网页、经 Playwright 操作浏览器、调用 MCP 服务器与可编辑的 Python 工具/技能。支持流式输出、逐聊天审批控制、Time Machine 快照、加密导出、长期 Memory（上限 200 条）与 PC/移动/TV 自适应界面。前端已编译打包，仅重建前端或 npx 类 MCP 时需要 Node.js；实际可用工具取决于所选模型的工具调用支持与已装依赖。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Python 应用，内置本地 Web 服务器与浏览器界面，从终端工具 P
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,27 @@ Python 应用，内置本地 Web 服务器与浏览器界面，从终端工具 P
 
 ## 能力要点
 
-- 对话式 Agent：流式输出、工具活动展示、审批控制与中途引导
-- 多模型接入：OpenAI/Anthropic 兼容预设、Ollama、LM Studio 与自定义端点
-- 本地 GGUF 模型目录、下载管理与运行时配置
-- MCP 服务器目录管理、可编辑 Python 工具与自然语言生成技能
+- 聊天驱动的代理：文件读写、代码分析、网页搜索与 Playwright 浏览器操作
+- 模型连接内置预设，含 OpenAI 兼容、Anthropic Messages API、Ollama、LM Studio 与自定义端点
+- 本地 GGUF 模型目录与下载管理
+- MCP 服务器管理、可编辑技能/工具与逐聊天审批控制
 
 ## 适用场景
 
-- 在自己机器上用对话驱动 Agent 检查并修改项目代码
-- 通过工作区文件面板浏览、预览和管理项目文件
-- 接入 OpenAI 兼容云服务或本地 GGUF 模型运行 Agent 任务
+- 让代理在指定项目工作区里探索代码并提出/执行修改
+- 通过自建 MCP 服务器扩展代理工具能力
+- 在本地下载 GGUF 模型离线驱动代理任务
+- 对代理的每步操作做审批与工作区快照回滚
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **A browser-based autonomous AI agent and project workspace**
+> L28: Titan is a Python application with a local web server and a browser-based user interface. You open it in a desktop 
 > L42: |Model connections|Built-in model entries, OpenAI-compatible providers, Anthropic Messages API providers, Ollama, L
-> L44: |Agent extensions|Built-in Python tools, editable custom tools, reusable skills and MCP servers|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `f1bec774f31c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `05b864a2ced0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yotsuda/SplashShell) · [官网](https://www.npmjs.com/package/splashshell) · 个人维护
 
-**让 AI 与用户共享同一终端会话的 MCP 服务器**
+**共享终端 MCP 服务器：让 AI 与用户在同一 shell 会话协作**
 
-SplashShell 是一个 REPL 共享型 MCP 服务器：AI 通过它启动真实可见的终端窗口，运行 shell、语言 REPL 与调试器命令，且会话在多次工具调用间保持存活（模块加载、变量、断点状态不丢失）。用户可在同一窗口输入，密码类输入不经过 AI 可见的输出流。内置 19 个 YAML 适配器（4 shell、12 REPL、3 调试器），支持多 shell 管理、cwd 交接与控制台回收。以 NativeAOT 单文件分发，Windows 为主要目标平台，Linux/macOS 可用但有交互渲染缺口。
+面向 AI 编码客户端的 MCP 服务器，以自包含 NativeAOT 二进制分发（Windows x64/Linux x64/macOS arm64，无运行时前置）。核心机制：为 AI 打开真实可见的终端窗口并保持会话持久——支持 pwsh/bash/zsh/cmd、13 种语言 REPL 和 3 种调试器共 20 个 YAML 声明式适配器；AI 可发送命令、读取屏幕快照、发送按键，用户可随时在同一窗口输入。秘密输入（sudo、MFA）只进终端不进 AI 可见输出流。多 shell 场景含 cwd 自动交接与漂移检测。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ SplashShell 是一个 REPL 共享型 MCP 服务器：AI 通过它启动真实可
 
 ## 能力要点
 
-- 会话持久化：一次加载 PowerShell 模块或进入 pdb 后续命令复用同一进程
-- 敏感输入直入终端，AI 不可见密钥（sudo、MFA、gpg 等）
-- 19 个适配器统一驱动 shell/REPL/调试器，调试器有统一操作词汇
-- OSC 633 命令生命周期标记解析，非提示符启发式；支持多控制台 cwd 漂移检测
+- 20 个适配器：4 种 shell、13 种 REPL、3 种调试器，统一命令词汇驱动调试器
+- 会话持久化：Import-Module Az 冷导入一次后后续 cmdlet 毫秒级执行
+- 秘密输入直接进入终端而非 AI 可见输出流（sudo/SSH MFA/gpg 场景）
+- 并发场景自动路由：busy 时在源 cwd 启动同族兄弟 console，手动 cd 触发漂移告警
 
 ## 适用场景
 
-- 让 AI 在已加载 Az 模块的会话中连续执行云运维 cmdlet
-- 涉及签名密钥/MFA 的构建发布流程中人工只在输入秘密时介入
-- 让 AI 通过统一指令驱动 pdb/perldb/jdb 调试会话
+- 让 AI 助手在 Azure/AWS 等 PowerShell 模块生态中执行连续运维操作
+- 代码签名、sudo、双因素认证等需人工输入秘密的构建发布流水线
+- AI 逐步驱动 pdb/jdb/perldb 调试会话而无需重启进程
+- 多人机共用一个终端窗口实时查看 AI 执行的每条命令
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ SplashShell 是一个 REPL 共享型 MCP 服务器：AI 通过它启动真实可
 
 ## 证据(README 行号)
 
-> L5: **A REPL-sharing MCP server for AI that actually holds a session.** Shell, Python, Node, a language debugger — whate
-> L67: |`start_console`|Open a visible terminal window. Pick any adapter — shells (bash, pwsh, zsh, cmd), REPLs (python, n
-> L123: splashshell runs as a stdio MCP server. When the AI calls `start_console`, splashshell spawns itself in `--console
+> L1: # SplashShell — REPL-sharing MCP for AI Co-Driving
+> L9: No runtime prerequisite — splashshell ships as a self-contained NativeAOT binary (~15–17 MB) for Windows x64, Linux 
+> L63: splashshell gives AI a **stateful and visible** REPL session — the same window you can read along with and type int
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `55cd75518a37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5372636f5e93` · [字段定义](../../DATASET.md)*

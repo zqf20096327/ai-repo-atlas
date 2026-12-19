@@ -1,10 +1,10 @@
 # Mithoslol/Filmworkbench
 
-⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护 · 中文 README
 
-**让 Agent 在本地用 ComfyUI+MiniMax H3 生成多镜头对白短片**
+**在你自己的电脑上用 agent 生成 AI 短片的工具**
 
-Filmworkbench 是一套本地 AI 短片制作工作台：用户对聊天 Agent（Claude Code、OpenAI Codex 或本地模型）描述影片需求，Agent 负责写剧本、规划场景与镜头、逐条检查片段；视频模型 MiniMax H3 经由 ComfyUI 在本地显卡上渲染画面与声音。工作流分三个阶段：960×544 快速成片、1080p、4K，逐级精化同一批素材而不重新生成。针对 67 种常见缺陷内置五项检查机制。需 RTX 5090（32GB）与 128GB 内存，模型文件约 55–79GB。
+Filmworkbench 是一套面向本地 AI 短片制作的工具与场景配方集合：用户在聊天中描述构思，由 Claude Code、Codex 或本地 LLM agent 规划镜头、生成提示并检查片段衔接；视频由 ComfyUI 中的 MiniMax H3 在本地 GPU 渲染，分三阶段从 960×544 到 1080p 乃至 4K，片段之间相互衔接并带对白与声音。内置针对常见缺陷的五项检查。需要 ComfyUI、约 55 GB 模型文件与 NVIDIA 显卡，AMD/Apple/Intel 支持为实验性。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Filmworkbench 是一套本地 AI 短片制作工作台：用户对聊天 Agent�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent 全流程驱动：写故事、规划镜头、生成并审查片段
-- 三阶段工作流（960×544→1080p→4K），同一素材逐级精化
-- 基于 67 个观众发现缺陷建立的五项检查机制
-- 支持任意语言的对白与多语言交互
+- agent 规划镜头、写提示并检查片段，支持 Claude Code、Codex 或本地 LLM
+- 三阶段流水线：960×544 初片→1080p 母版→可选 4K
+- 场景内片段相互衔接，保持角色与房间一致性，带对白与声音
+- 基于 12 部 AI 影片中 67 处观众发现的缺陷建立五项检查
 
 ## 适用场景
 
-- 本地离线生成三分钟级别带对白的 AI 短片
-- 用自然语言逐段控制影片生成与审查节奏
-- 对已有快速成片继续升格到 1080p 或 4K
+- 在自己电脑上用自然语言生成带对白的多镜头短片
+- 把短片从 960×544 逐步精修到 1080p 或 4K
+- 一步步审批每个镜头，与 agent 共同打磨剧本与角色
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Filmworkbench 是一套本地 AI 短片制作工作台：用户对聊天 Agent�
 
 ## 证据(README 行号)
 
-> L3: Tell a chat agent what film you want. The agent (Claude Code, OpenAI Codex or a local model) writes the story, plans
-> L36: - **Graphics card:** tested only on an NVIDIA RTX 5090 (32 GB) with 128 GB RAM on Windows. Nobody has tested smalle
+> L5: **Describe your idea in chat.** Your agent plans the shots and checks the clips. MiniMax H3 renders the film with di
+> L35: 1. **Generate the film.** MiniMax H3 runs in ComfyUI on your GPU. Each clip in a scene picks up where the previous 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `e0f8da5f230f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0001d62c6d38` · [字段定义](../../DATASET.md)*

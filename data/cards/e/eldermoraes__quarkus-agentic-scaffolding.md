@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/eldermoraes/quarkus-agentic-scaffolding) · [官网](https://www.skills.sh/eldermoraes/quarkus-agentic-scaffolding) · 个人维护
 
-**面向 Quarkus+LangChain4j 的 agent 脚手架技能与常驻规范包**
+**为 Quarkus+LangChain4j 智能体应用提供脚手架技能与编码规范**
 
-一个面向 Java 技术栈（Quarkus + LangChain4j）AI/agent 应用开发的分发产物：包含三个 Agent Skills（setup-agentic-scaffolding 校验工具链并注册 MCP 服务器、scaffold-project 生成项目与组件、audit-project 审计既有项目）以及常驻编码规范文件 CLAUDE.md/AGENTS.md。可通过 npx skills CLI 安装到 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等兼容 agent，也提供各 agent 的插件安装路径。前置要求 JDK 25/GraalVM、JBang 与容器运行时。
+面向 Java 技术栈的 agent 脚手架工件：包含常驻编码规范文件（Claude 用 CLAUDE.md，其他 agent 用 AGENTS.md）和三个技能——setup-agentic-scaffolding 校验工具链并注册 Quarkus Agents MCP 与 context7，scaffold-project 从模板生成新项目或添加 AI service/agent/RAG 管道等组件，audit-project 检查既有项目与规范的符合度。通过 skills CLI 或各 agent 插件市场安装，支持 Claude Code、Codex、Gemini CLI、GitHub Copilot、Cursor、IBM Bob 等多款 agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个技能：工具链校验与 MCP 注册、项目脚手架、既有项目审计
-- 常驻规范 CLAUDE.md（Claude）/AGENTS.md（Codex/Bob/Gemini）
-- 支持 AI service、agent/workflow、RAG、MCP、guardrail 等组件脚手架
-- npx skills add 一条命令安装到多个 skills 兼容 agent
+- 三个技能覆盖环境搭建、项目脚手架生成、项目规范审计
+- 常驻规范文件 CLAUDE.md/AGENTS.md 随技能自动落入项目根目录
+- 注册 Quarkus Agents MCP 与 context7 两个 MCP 服务器
+- 通过 npx skills add 一条命令安装到多款支持 Agent Skills 的 agent
 
 ## 适用场景
 
-- 用 Claude Code/Codex 等 agent 快速生成 Quarkus+LangChain4j 项目骨架
-- 为现有 Quarkus AI 项目添加 RAG 流水线或 agent 组件
-- 按既定规范审计现有项目的一致性
+- 快速生成 Quarkus + LangChain4j 智能体应用的起步项目
+- 在既有项目中添加 AI service、RAG 管道或 MCP 客户端组件
+- 审计现有 Java 项目对脚手架规范的符合情况
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L6: A small, opinionated, distribution-ready artifact for building AI and agent applications on the
-> L40: - **`/scaffold-project`** — creates a new Quarkus + LangChain4j project end-to-end, and also
+> L8: (`CLAUDE.md` for Claude, `AGENTS.md` for Codex, Bob, and Gemini) with three skills that set up the
+> L26: The skills.sh CLI detects your agents and installs all three skills
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ca12a737a15a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d52bfe3dfaef` · [字段定义](../../DATASET.md)*

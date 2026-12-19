@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · 推送 2026-12-10 · [GitHub](https://github.com/Yagami360/ai-product-dev-tips) · 个人维护
 
-**AI 产品开发 Tips 集：论文调查/MLOps/后端等实践代码清单**
+**AI 产品开发全流程的技巧文章目录集**
 
-个人维护的日文 AI 产品开发技巧清单仓库，覆盖机器学习论文调查、前处理/后处理/数据集制作、模型开发与框架（PyTorch/TensorFlow/Keras/scikit-learn）、MLOps 与后端（AWS/GCP、Docker、Kubernetes、认证、Web 框架 FastAPI/Flask 等）。每个条目为一条具体技巧并链接到仓库内对应代码目录，部分条目标注 In-progress。面向从事 AI 产品开发的工程师，通过目录索引方式查阅。
+以目录索引形式组织的 AI 产品开发技巧集合，按类别链接到仓库内各子目录的文章，覆盖输入输出处理、开发环境（git/conda/Docker）、论文调研、数据预处理与数据集制作、图像/视频/音频处理、PyTorch/TensorFlow/Keras/scikit-learn 模型开发、MLOps 基础（AWS/GCP、Kubernetes、认证、Web 服务器、API Gateway）及 FastAPI/Flask/Django/Golang 等后端框架的使用条目。部分条目标注 In-progress。适合从事机器学习产品开发、需要查阅具体实现步骤的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 覆盖论文调查、数据处理、模型开发、MLOps/后端的多领域技巧清单
-- 每条技巧链接到仓库内对应的可运行代码目录
-- 包含 PyTorch DDP/AMP、GKE、FastAPI 推理 API 等具体工程实现条目
+- 按开发环节组织的技巧目录，含大量指向子目录文章的链接
+- 覆盖 MLOps 全链路：Kubernetes/GKE/EKS、Istio、API Gateway、负载均衡
+- 包含 PyTorch DDP/AMP 等训练加速技巧与多种 Web 框架的推论 API 构建条目
 
 ## 适用场景
 
-- 查找 PyTorch 多 GPU 训练或数据增强的参考实现
-- 在 GKE/EKS 上部署机器学习推理 API 时查找配置技巧
-- 查阅图像/视频/音频前处理的 Python/ffmpeg 脚本写法
+- 搭建机器学习推论 API 时查阅 FastAPI 与 Docker 的组合配置
+- 在 GKE/EKS 上部署模型服务时查找示例步骤
+- 做图像预处理与数据增强时参考代码片段
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`MLOps` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # ai-product-dev-tips
 > L2: AIプロダクト開発のための Tips 集。
 > L3: ｛機械学習論文調査・前処理/後処理/データセット作成・機械学習モデル開発/機械学習フレームワーク・バックエンド/機械学習基盤（MLOps）・フロントエンド/アプリ開発・特許｝などのAIプロダクト開発に関わる幅広い範囲の Tips 集
+> L39: ## ■ 機械学習論文調査
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `c4a94a105b8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `afa1dd25f379` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/haileyok/victrola) · 个人维护
 
-**单人操作的个人 AI agent 运行环境，支持自我修改与并行工具调用**
+**单操作者的个人 AI agent 运行时，支持 Discord 与网页对话**
 
-通用个人 AI agent harness（harness/运行时）：操作者通过本地 Web 界面或 Discord 与 agent 对话，agent 在沙箱化 Deno 进程中编写并运行 TypeScript 代码来完成任务，Python 侧承载实际网络/存储操作。具备基于条目与 RAG 的持久记忆（SQLite + FTS5 + 向量检索）、定时任务与条件触发器、经操作者审批的 agent 自写工具、AT Protocol/Bluesky 集成。支持 Anthropic、OpenAI 及 Ollama/llama-cpp 等 OpenAPI 兼容端点。README 声明无安全保证，依赖 Deno 沙箱而非强隔离（如 Firecracker）。
+Victrola 是一个通用型个人 AI agent 框架：操作者通过本地 Web 界面或 Discord 与其对话，agent 具有持久记忆、调度器，并可用 TypeScript 编写自己的工具，在沙箱化 Deno 进程中运行（限定文件系统范围、无网络、256 MB V8 堆、60 秒超时）。工具调用通过单一 execute_code 原语实现批量链式调用。内置记忆（FTS5+向量混合检索、RAG 召回）、定时任务与条件触发器、Bluesky/AT Protocol 操作、Web 搜索等工具；自建工具需操作者审批后方可启用。模型侧支持 Anthropic、OpenAI 及 OpenAPI 兼容端点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 单一 execute_code 原语：agent 写 TypeScript 链式调用工具，减少每调一次往返
-- Deno 沙箱最小权限：作用域文件系统、无网络、256MB 堆、60s 超时
-- 条目式记忆 + RAG 回忆，FTS5 与向量（本地 Ollama nomic-embed-text）混合检索
-- 定时任务与条件触发器（TypeScript 条件脚本，需操作者批准）
+- agent 可在 Deno 沙箱中用 TypeScript 编写自有工具，需操作者审批
+- 条目式记忆系统：FTS5 关键词+本地 Ollama 向量余弦相似度混合检索
+- 定时任务与条件触发器：条件脚本先运行再决定是否唤醒 agent
+- 单一 execute_code 原语实现多工具调用链，减少往返次数
 
 ## 适用场景
 
-- 通过 Discord 或本地网页让 agent 代我写代码完成日常任务
-- 让 agent 定时检查 Bluesky 提及并按条件唤醒处理
-- 积累可复用技能与记忆的长期个人助手
+- 通过 Discord 或网页与个人 agent 对话执行任务
+- 为 agent 设置定时/条件触发的自动化任务并事后审计
+- 让 agent 读写 Bluesky/AT Protocol 账户的通知与记录
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `c2830bf7c3c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `870af418a290` · [字段定义](../../DATASET.md)*

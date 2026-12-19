@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Masoudjafaripour/nanochat-VLM) · [官网](https://masoudjafaripour.github.io/projects/nanochat-vlm/) · 个人维护
 
-**面向学习研究的极简端到端 VLM 训练代码库（nanochat 风格）**
+**面向学习者的低成本端到端视觉语言模型训练实现**
 
-基于 Karpathy 的 nanochat 理念扩展的多模态项目：以脚本优先方式提供 BPE 分词器训练、GPT 风格 decoder-only 语言模型预训练（Muon+AdamW 优化、FineWeb-Edu 数据流），并通过 CLIP/ViT 视觉编码器与 projector 将图像 token 融入文本序列，目标是用单 GPU 或小服务器端到端训练一个小型 VLM。视觉部分目前在 notebooks/ 中原型验证，尚未并入 src/ 训练脚本；speedrun.sh 沿用上游旧模块结构。面向学习、研究与可改写实验，非规模化用途。
+基于 Karpathy 的 nanochat 扩展出的多模态实现：Python 端按 tokenizer → GPT 解码器 → 视觉编码器 + 投影器 → 多模态训练的流水线训练 VLM；Rust 端提供预处理、数据加载、带 KV cache 的推理引擎、CLI、REST API 与 WASM 浏览器构建，输出与 PyTorch 对齐。定位为学习、研究与可改造性，明确不为规模化设计；VLM 各阶段仍在 notebooks 原型中，未提升到 src/ 训练脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- tokenizer → LM → 多模态训练的脚本式端到端管线
-- GPT 风格模型：RoPE、QK-norm、MQA、ReLU²、Muon+AdamW 混合优化
-- 单 depth 参数控制模型规模，同一脚本可跑 CPU 小模型到多 GPU 模型
-- 6 个 notebooks 逐步拆解 VLM 组件（视觉 token 化、projector、融合、生成）
+- Python 训练 + Rust 推理双栈，logits 误差约 1e-6
+- BPE tokenizer 经 rustbpe 训练，可通过 tiktoken/HF tokenizers 快速推理
+- 单 depth 参数控制模型规模，可跑 CPU 级或多 GPU 级
+- 6 个分阶段 notebook 覆盖视觉 token 化到多模态生成
 
 ## 适用场景
 
-- 学习 VLM 从分词器到多模态训练的完整流程
-- 在单 GPU 上复现并魔改一个小型视觉语言模型
-- 在 notebook 中单独理解验证视觉-语言桥接组件
+- 在有限算力（单 GPU）上从头训练一个小型 VLM
+- 逐组件学习视觉-语言融合的实现细节
+- 用 Rust/Candle/WASM 部署多模态推理
 
 ## 场景标签
 
-`多模态` `模型训练` `教程课程` · 领域:学习与行业
+`多模态` `模型训练` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7: The **primary goal** of this repo is to **train a VLM end-to-end using nanochat-style scripts** (tokenizer → LM → mu
-> L41:  * Fuse image tokens with text tokens.
-> L46:  * Enable image + text chat.
+> L10: **nanochat-VLM** brings nanochat to multimodality. It trains a small but complete **Vision-Language Model (VLM)** w
+> L12: - **Train in Python:** tokenizer → language model → vision projector → multimodal training, as nanochat-style scrip
+> L117: Python trains the model. `rust/` runs it fast on CPU, on a server, or in the browser: preprocessing, data loading,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f52d513f5f10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cdb596af9b71` · [字段定义](../../DATASET.md)*

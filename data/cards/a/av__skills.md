@@ -2,15 +2,15 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/av/skills) · [官网](https://github.com/av/skills) · 个人维护
 
-**面向 Claude Code 等编码 agent 的技能库（26 个 SKILL.md）**
+**面向 Claude Code 等 coding agent 的技能库（27 个）**
 
-由 @av 维护的 agent 技能集合：26 个以 SKILL.md 形式组织的技能文件夹，覆盖自主编排（子代理工作图、状态机、时限迭代）、代码质量（bug 猎取、AI 代码清理）、写作与研究流水线、本地 LLM 运行（Harbor、llama.cpp 模型拉取）及 agent 操作规程等。技能可直接复制到 .claude/skills/ 或通过 npx skills add 命令安装，供 Claude Code、Codex、OpenCode、Cursor 等编码 agent 使用。
+一个面向 Claude Code、Codex、OpenCode、Cursor 等 coding agent 的技能（skills）集合，共 27 个，通过 npx skills add 按名称或通配安装到项目或全局。技能覆盖四类：子代理编排（有向图 workgraph、状态机 workmachine、限时迭代）、代码质量与测试（修复 AI 引入的坏模式、自主找 bug 流水线）、写作与研究（长文工厂、时间窗研究档案）、本地 LLM（Harbor 运行本地模型、拉取 llamacpp 模型）。也可手动把整个技能文件夹复制到 .claude/skills/ 或 .agents/skills/ 目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 26 个技能按编排/代码质量/写作研究/本地 LLM/agent 工艺等类别组织
-- 技能为含 SKILL.md 的普通文件夹，可手动复制或 npx 安装
-- 支持将本机多个编码 agent 用作编排工作流中的子代理
-- 包含 Harbor 本地 LLM 运行与 llamacpp 模型拉取技能
+- 27 个技能，npx skills add 按名称或 '*' 全量安装
+- 子代理编排：有向图节点门控、事件驱动状态机、限时迭代
+- 自主 bug 狩猎流水线：并行发现、独立分诊、修复后审计
+- 本地 LLM 技能：Harbor 运行本地模型与 llamacpp 模型拉取
 
 ## 适用场景
 
-- 给 Claude Code / Codex / Cursor 等编码 agent 添加自主编排与测试能力
-- 通过技能流水线生成长文写作与研究产出
-- 使用 Harbor 搭建并运行本地 LLM
+- 把多个 coding agent 作为子代理纳入编排工作流
+- 对代码库做自主实验以优化单个指标
+- 系统性修复 AI 生成代码中的重复逻辑与过度工程
+- 从主题出发生成带来源的长文或研究报告
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: A library of agent skills by @av for **Claude Code**, **Codex**, **OpenCode**, **Cursor** and other coding agents — 
-> L18: 26 skills. Install any of them with `npx skills add av/skills --skill <name>`.
+> L30: 27 skills. Install any of them with `npx skills add av/skills --skill <name>`.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2a70b06c8ac6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c5b8ec18be71` · [字段定义](../../DATASET.md)*

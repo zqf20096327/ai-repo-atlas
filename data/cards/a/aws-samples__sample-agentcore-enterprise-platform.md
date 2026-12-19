@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/aws-samples/sample-agentcore-enterprise-platform) · 组织维护
 
-**面向企业团队的 Amazon Bedrock AgentCore 平台部署加速器**
+**在 AWS Bedrock AgentCore 上部署生产级 AI agent 平台基线**
 
-基于 AWS CDK/Terraform 的开源加速器，用于在 Amazon Bedrock AgentCore 上搭建生产级 AI agent 平台，涵盖 Runtime、Gateway、Identity、Memory 与可观测性组件。通过 Design→Build→Verify 三阶段脚本驱动：以 platform.yaml 声明式配置，按 7 种预设 profile（greenfield/migration/production 等）部署 CloudFormation 栈，含 VPC 隔离、KMS、Cedar 策略、Bedrock Guardrails 等安全控制。支持 Strands Agents、LangGraph、Claude Agent SDK 框架。当前 v0.1.0，明确声明需按客户安全合规要求定制并完成 Production Readiness Plan 后方可视为生产就绪。
+基于 AWS CDK/Terraform 的开源模块化加速器，为企业在 Amazon Bedrock AgentCore 上搭建受治理的 agent 运行平台：提供 Runtime、Gateway、Identity、Memory、可观测性等栈，支持 Strands Agents、LangGraph、Claude Agent SDK 等框架，含 VPC 隔离、KMS、Cedar 策略、Bedrock Guardrails 等安全控制。通过 platform.yaml 与 profile 声明式设计，deploy.sh 完成 design→build→verify 流程，附本地 Dashboard。面向需要为企业客户定制安全基线的平台团队。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Design→Build→Verify 三命令工作流，deploy.sh doctor 预检本地工具与账户配置
-- 7 种部署 profile（greenfield/migration/multi-agent/platform-team/security-focused/production）
-- 可选 VPC 隔离、KMS 加密、CloudTrail、Cedar 策略、Bedrock Guardrails 等安全控制
-- 本地 Dashboard 提供部署状态、X-Ray 服务地图与 Playground 受控测试
+- 声明式 platform.yaml 与 6 种预设 profile（greenfield/migration/multi-agent/platform-team/security-focused/production）
+- design→build→verify 三阶段部署流程与 doctor 预检
+- 安全控制：VPC 隔离、KMS、CloudTrail、Cedar 策略、Bedrock Guardrails
+- 本地 EBA Console 含 X-Ray 服务地图与 Playground
 
 ## 适用场景
 
-- 企业在 AWS 上搭建带治理与安全基线的多 agent 平台
-- 将既有容器迁移为 AgentCore Runtime 并接入网关
-- 平台团队为组织建立共享的 agent 基础设施与可观测性
+- 为企业搭建多 agent 共享平台基础设施
+- 将现有容器迁移到 AgentCore Runtime
+- 以 workshop 方式引导团队完成平台搭建
 
 ## 场景标签
 
-`多智能体` `LLM 可观测性` · 领域:Agent 开发
+ · 领域:云计算/Agent 基础设施
 
 ## 证据(README 行号)
 
 > L21: - **An AI platform for production agents:** AgentCore Runtime, Gateway, Identity, Memory, and observability.
 > L22: - **Your choice of agent framework:** use Strands Agents, LangGraph, Claude Agent SDK, without rebuilding the infra
-> L3: Deploy a secure, governed foundation for production AI agents on Amazon Bedrock AgentCore. This **open-source, modul
+> L35: |**Build**|Stand up the platform and every use case in the design with one command.|`./scripts/deploy.sh build`|Bui
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6f4ac3ada9d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c5ddeb49ec47` · [字段定义](../../DATASET.md)*

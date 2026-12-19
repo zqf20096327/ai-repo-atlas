@@ -2,9 +2,9 @@
 
 ⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/efficiencyx/JunOS) · [官网](https://junos.andrealab.it) · 个人维护
 
-**自托管 AI 伴侣：与游戏角色 Jun 对话、语音与养成互动**
+**自托管 AI 伴侣应用：让游戏角色 Jun 以 Live2D 与你语音相处**
 
-面向玩家的非官方自托管 Web 应用，将游戏《Factorial Omega: My Dystopian Robot Girlfriend》中的角色 Jun 以 AI 伴侣形式运行：Live2D 动画、语音对话、情感/信任数值、持久记忆与日记、共同活动（购物/卡拉OK/餐厅/二十一点）、游戏存档互通（JunBridge mod）、9 种界面语言。推理默认在本地设备完成（Ollama/llama.cpp 等本地后端，云端模式经 Colab 仅推理）。Windows 提供安装 exe 直接运行（不依赖 Docker），Linux/macOS/WSL 通过脚本 + Docker 安装。基于 18+ 游戏，可配置生成成人内容。
+非官方的自托管 Web 应用，将 MDRG 游戏中的角色 Jun 呈现为虚拟伴侣：支持 Live2D 动画、语音对话（TTS 与麦克风输入）、持久记忆与日志、好感/信任等关系动态系统，以及约会、唱歌、换装、成就等互动活动。本地运行语言模型推理（Ollama 或 llama.cpp），默认无云端推理与分析上报；基于 PHP 与 Python，Windows 提供安装包，Linux/macOS/WSL 走 Docker 安装脚本，另提供 Colab 推理模式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Live2D 角色与语音对话，支持本地语音输入与直接音频感知
-- 好感/信任/紧张数值与持久记忆、日记系统，可读取并回写游戏存档
-- 三种安装模式（Express/Custom/Cloud）与三个发布渠道（Stable/Latest/Experimental）
-- 默认全部本地运行，无外部账号与云端推理
+- Live2D 动画与逐词同步的表情、动作、口型
+- 语音对话：TTS、麦克风免提输入、多语言声音与声音克隆
+- 持久记忆、笔记与日志，跨会话回忆内容
+- 好感/信任/紧张关系动态，支持游戏存档桥接（JunBridge 模组）
 
 ## 适用场景
 
-- 在自己的电脑上与游戏角色 Jun 进行语音和文字对话
-- 通过游戏存档互通与 JunBridge mod 让游戏内外记忆同步
-- 在手机或无本地算力的机器上经 Colab 推理模式使用
+- 在自己设备上本地运行一个有记忆和情绪的 AI 伴侣
+- 与游戏角色 Jun 进行语音对话和约会互动
+- 通过 JunBridge 模组让角色进入游戏内实时互动
+- 用 Colab 在无本地算力时云端推理运行
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: **Jun OS** is an unofficial, self-hosted **MDRG AI companion**: a simple orchestration system that brings **Jun** f
-> L20: She can **talk, sing, express emotions, animate, remember things, have dinner with you, and actually take part in y
-> L32: Basically, an AI wrapper with 50 other systems working together to make her feel real.
+> L63: - **You can talk back.** Turn on the mic and it's a hands-free conversation. She can hear audio directly (Ollama or
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `4ea01ca29043` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f2a9ec970cc4` · [字段定义](../../DATASET.md)*

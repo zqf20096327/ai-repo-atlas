@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/chabandou/poise-voice-isolator) · [官网](https://chabandou.github.io/poise-voice-isolator/) · 个人维护
 
-**实时分离系统音频中人声、去除音乐与噪音的本地桌面应用**
+**给本机所有声音做实时人声分离、去除背景音乐的桌面应用**
 
-Poise 在系统音频输出与扬声器之间插入处理层：捕获系统混音（YouTube、直播、播客等），经神经网络语音模型（DeepFilterNet3/GTCRN/RNNoise，模型内置）处理后仅播放人声，全程本地运行、无云端与遥测。Linux 走 PipeWire/Pulse 虚拟 sink，Windows 依赖 VB-Cable（安装包可捆绑静默安装）。延迟固定并上报音频服务器以保持音画同步（Linux 端到端约 76 ms，Windows 约 190 ms）。提供 Windows 安装包、AUR 包与单文件二进制，另有 TUI、桌面 GUI 与 headless CLI。
+安装在系统音频链路中的应用：截取系统混音（视频、直播、播客等），经神经网络语音模型处理后仅回放人声。提供 DeepFilterNet3（默认）、GTCRN、RNNoise 三种内置模型可切换，静音段跳过推理以降低 CPU 占用，并向音频服务器上报固定延迟以保持音画同步（Linux 端到端 76 ms）。支持 Windows/Linux 桌面应用、TUI 与 headless CLI 三种形态，Android 版本在独立仓库。标注无法保证完全去除音乐。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Poise 在系统音频输出与扬声器之间插入处理层：捕获系统混�
 
 ## 能力要点
 
-- 三个内置模型可切换：DeepFilterNet3（默认）、GTCRN（低负载）、RNNoise（稳态噪声）
-- 固定延迟并上报音频服务器，端到端 Linux 约 76 ms 保持音画同步
-- 静默帧跳过模型推理，笔记本 CPU 上 RTF 约 0.12×
-- 全本地运行：无云端、无账号、无遥测，MIT 许可
+- DeepFilterNet3/GTCRN/RNNoise 三模型内置，TUI 或 --model 切换
+- 固定延迟上报给音频服务器保持音画同步（Linux ~76 ms）
+- 静音帧跳过模型，笔记本 CPU 推理约 0.12× 实时（GTCRN 约 0.04×）
+- 本地运行，无云、无账号、无遥测
 
 ## 适用场景
 
-- 看在线视频/直播时去掉背景音乐只保留人声
-- 在弱 CPU 设备上用 GTCRN 做低负载实时降噪
-- 收听播客或流媒体时剥离配乐与噪声
+- 观看含背景音乐的视频时只保留人声
+- 听播客或直播时抑制音乐与噪声
+- 本地全链路处理、不希望音频上云
 
 ## 场景标签
 
- · 领域:音频/语音处理
+ · 领域:音频处理工具
 
 ## 证据(README 行号)
 
+> L16:  Real-time voice isolation for everything your computer plays.
 > L29: Poise sits between your apps and your speakers. It takes the system mix (YouTube, streams, podcasts), runs it throu
-> L31: - **Strips music, keeps speech.** DeepFilterNet3 removes instrumentals and background noise while leaving voices in
+> L31: - **Strips (or massively reduces) music, keeps speech.** DeepFilterNet3 removes instrumentals and background noise 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0eb1d403de12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `773644070810` · [字段定义](../../DATASET.md)*

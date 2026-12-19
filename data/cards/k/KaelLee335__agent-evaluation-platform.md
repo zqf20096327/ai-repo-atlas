@@ -2,16 +2,16 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KaelLee335/agent-evaluation-platform) · 个人维护 · 中文 README
 
-**面向 tool-calling agent 的黑盒评测平台**
+**工具调用 Agent 的黑盒评测平台：可复现用例、确定性打分与回归门禁**
 
-将待测 agent 视为黑盒，用可复现用例集评测其工具调用、事实陈述、状态一致性与结论边界，并把每条 trace 存入 SQLite 以支持重放与逐行比对。核心机制是确定性评分器（工具/参数/状态/约束四个独立维度）加可选的 LLM judge 第二意见（不改变确定性分数）；内置回归门禁、反事实测试、坏例自动分类与成对比较。通过 pip 源码安装，CI 离线运行，真实模式需本地 V2 服务与 API key。
+将被测 Agent 视为黑盒，用版本化 JSONL 用例集逐项核验工具选择与参数、事实陈述（required_facts/forbidden_claims）、内部状态匹配与可复现性；确定性规则评估器为默认裁决链，可选 LLM judge 仅作第二意见且不改写分数。Trace 存 SQLite 支持重放比对，含反事实测试与回归门禁，CI 仅跑离线步骤。通过 pip 以可编辑安装，自带仅用标准库的本地 Dashboard 读取 reports/*.jsonl 展示结果。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 四维独立评分：tool_selection_and_arguments_match、state_match、required_facts/forbidden_claims、failure_taxonomy
-- trace 存 SQLite 支持重放复评，回归门禁集成进 CI
-- 可选 LLM judge 只作第二意见，不改变确定性判定
-- 边界用例集：空结果、注入、越权工具、超时重试等 8 个边缘案例各配反事实测试
+- 四个独立维度的确定性评分，不合并为单一分数
+- 反事实测试：注入缺陷要求对应维度变红，防"满分假象"
+- Trace 与观测契约存 SQLite，重放逐行重打分对比
+- 可选 LLM judge（如 DeepSeek-V3.2）仅补充语义判断，不改规则裁决
 
 ## 适用场景
 
-- 为 tool-calling agent 建立可复现的基准评测集
-- 在 CI 中用回归门禁拦截 agent 行为退化
-- 诊断失败原因属于模型、路由还是数据
-- 对答案与内部状态矛盾的坏例做自动分类与人工修正导出
+- 为客服/售后类工具调用 Agent 建立可复现的回归测试
+- 在 CI 中通过 --verify 门禁拦截行为退化的版本
+- 区分"回答成功但状态错误"与真正完成任务的用户
+- 对 Agent 做安全违规（越权工具、未经确认的高风险操作）检测
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `网络安全` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: An independent agent evaluation platform: it treats the agent under test as a black box and uses a reproducible case
-> L20: |Is a fact-complete answer necessarily good?|An optional LLM judge gives a second opinion in its own field and neve
-> L31: After changing case definitions you must recompute `regression_deterministic.json`; otherwise `--verify` reports st
+> L71: P1 adds general metric aggregation, automatic bad-case classification with a human-correction export, structured ob
+> L41: After changing case definitions you must recompute `regression_deterministic.json`; otherwise `--verify` reports st
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `09f6955260a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c390fde9669b` · [字段定义](../../DATASET.md)*

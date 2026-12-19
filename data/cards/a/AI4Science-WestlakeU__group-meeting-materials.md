@@ -2,9 +2,9 @@
 
 ⭐ 30 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AI4Science-WestlakeU/group-meeting-materials) · [官网](https://ai4s.lab.westlake.edu.cn/) · 组织维护 · 中文 README
 
-**实验室组会资料汇编：生成模型与机器学习主题分享**
+**西湖大学吴泰霖实验室组会资料汇总：PPT 与视频合集**
 
-TalentLab（Tailin Wu 实验室，西湖大学）组会资料合集仓库，收录多次组会的 PPT 与视频，主题包括统一理解与生成的表示学习、概率分布中的权重与位置、模型合并的理论与实践、LLM 后训练的 on-policy 蒸馏等，均围绕生成模型与机器学习方向。仓库仅作资料归档与分发，不提供可安装运行的软件，无代码或模型输出。
+收集吴泰霖实验室组会与学习小组的公开资料，每期条目附 PPT 与视频链接。主题覆盖生成式模型与表示统一、模型合并理论与实践、LLM 后训练中的 on-policy 蒸馏、最优传输理论、折纸设计数学、高斯泼溅三维重建与物理模拟等机器学习方向。以列表形式组织，无安装与运行步骤，用途为查阅学习资料。
 
 ## 筛选速览
 
@@ -20,13 +20,15 @@ TalentLab（Tailin Wu 实验室，西湖大学）组会资料合集仓库，收�
 
 ## 能力要点
 
-- 收录多次组会的 PPT 与视频资料
-- 主题覆盖生成模型、表示学习、模型合并、LLM 蒸馏
+- 收录 7 期组会资料（PPT 与视频）
+- 含 1 期最优传输主题学习小组资料
+- 主题覆盖生成式模型、模型合并、LLM 后训练等方向
 
 ## 适用场景
 
-- 查阅生成模型与机器学习方向的组会分享资料
-- 跟随实验室研究主题了解相关论文解读
+- 查阅该实验室公开的组会讲义与视频
+- 学习模型合并与 LLM 后训练相关主题
+- 获取最优传输、高斯泼溅等方向的入门资料
 
 ## 场景标签
 
@@ -34,8 +36,9 @@ TalentLab（Tailin Wu 实验室，西湖大学）组会资料合集仓库，收�
 
 ## 证据(README 行号)
 
-> L1: # TalentLab group meetings
 > L3: **Group meeting 1**: 从表示出发，统一理解和生成
+> L11: **Group meeting 3:** From Theory to Practice in Model Merging.pdf
+> L31: **Study group 1:** An introduction to Optimal Transport- Foundations, Advances, and Applications
 
 ## 星数曲线
 
@@ -51,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `58c7ed417033` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3962c7d35f94` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xinrui-z/free-llm) · [官网](https://free-llm-apis.pages.dev/) · 个人维护 · 中文 README
 
-**免费 LLM API 提供商的实时状态监控仪表盘与清单**
+**免费 LLM API 目录：收录限速、价格与探活监测**
 
-聚合免费 LLM API 提供商的监控站点：Cloudflare Worker 每小时对各提供商做健康检查并写入 KV，站点展示实时状态、响应延迟、RPM/RPD 限额、模型列表与 90 天可用性热力图，并自动记录宕机、恢复与模型变更的变更日志。所有收录提供商均为 OpenAI 兼容的 /v1/chat/completions 格式，且须有永久免费层。站点可导出 LiteLLM、Cursor、LobeChat、Open WebUI 的配置文件。前端为 Astro，自托管依托 Cloudflare 免费层；健康检查 Worker 本身不包含在仓库中。
+一个免费 LLM API 目录站点：按官方文档收录提供方的免费额度、RPM/TPM 限速、价格与使用条款标签，并用 Cloudflare Worker 定时探活生成状态、延迟和 90 天每日探测历史。提供方目录、模型族浏览、价格对比、变更日志（Atom/JSON feed）与 LiteLLM 配置生成等页面。只收录官方文档声明可循环免费额度（日/月配额或零价模型）的提供方，一次性试用额度归档处理。贡献者以 JSON 文件新增提供方并经 npm 校验脚本验证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Cloudflare Workers 每小时健康检查 + 90 天可用性热力图
-- 自动生成宕机/恢复/模型变更日志
-- 导出 LiteLLM / Cursor / LobeChat / Open WebUI 可用配置
-- 收录标准要求永久免费层且 OpenAI 兼容
+- 每提供方含限速、价格、使用条款标签及来源链接
+- 90 天每日探活历史与 15 分钟一次的健康检查
+- 生成所选提供方的 LiteLLM YAML 配置
+- 机器可读的变更日志 JSON 与 Atom feed
 
 ## 适用场景
 
-- 挑选当前可用的免费 LLM API 提供商
-- 查看某提供商的限速、模型与历史可用性
-- 获取可直接导入常用 LLM 工具的配置文件
+- 为项目挑选有免费额度且限速满足需求的 LLM API
+- 按能否从中国大陆直连、是否限商用筛选提供方
+- 跟踪免费提供方上下线与模型变更
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:LLM 基础设施/资源目录
 
 ## 证据(README 行号)
 
-> L5: Real-time status monitoring for free LLM API providers — live status, latency, rate limits, and 90-day uptime histor
-> L15: Each provider page shows current status, response latency, RPM / RPD limits, model list, and a 90-day uptime heatma
-> L33: - **OpenAI-compatible** — all listed providers use the `/v1/chat/completions` format
+> L5: Free LLM API directory with sourced limits, prices and probe monitoring, including status, latency and 90-day daily 
+> L15: Each provider page shows current status, response latency, RPM / TPM limits, model list, sources and a 90-day daily
+> L45: A provider is listed as `active` only when its official documentation describes a **recurring** free API allowance 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `6536fce0afb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `585b5a9d5255` · [字段定义](../../DATASET.md)*

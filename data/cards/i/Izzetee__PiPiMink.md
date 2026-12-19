@@ -2,9 +2,9 @@
 
 ⭐ 30 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Izzetee/PiPiMink) · 个人维护
 
-**按用户自建基准路由 prompt 到最适 LLM 的 Go 代理服务**
+**按你的实际任务为每个 prompt 选择最合适 LLM 的 Go 路由服务**
 
-Go 编写的 LLM 路由代理服务：每个聊天请求先经可配置的 meta-model 做路由决策，再转发给选中的模型。路由依据三级信号：模型自报的能力标签（存于 PostgreSQL）、用户自定义基准得分（LLM judge 与确定性评分，覆盖编码/推理/创作等 7 类）、平均响应时间（仅作平局判定）。以 drop-in proxy 形式暴露 OpenAI 兼容与 Ollama 兼容端点，现有客户端无需改动；提供控制台 UI、OAuth2/OIDC 认证与 Prometheus 指标，依赖 PostgreSQL。
+PiPiMink 是一个 Go 编写的 LLM 路由代理服务：每次聊天请求先由可配置的 meta-model 结合模型自述能力标签、用户自定义基准分数与平均响应时间（仅作平局决胜）做出路由决策，再转发给选中模型。基准套件覆盖编码、推理、指令遵循、创意写作、摘要与事实问答，由用户配置的 LLM judge 打分。对外暴露 OpenAI 兼容与 Ollama 兼容端点，现有客户端无需改动，内置管理控制台、Prometheus 指标与 API-key/OAuth2 认证。数据存于 PostgreSQL，通过启动脚本或预构建容器镜像运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 编写的 LLM 路由代理服务：每个聊天请求先经可配置的 meta-
 
 ## 能力要点
 
-- meta-model 路由决策：能力标签 > 自定义基准分 > 响应时延（平局判定）
-- 7 类内置基准，LLM judge 支持 1-5 级严格度与多准则 0-10 打分
-- drop-in proxy 暴露 OpenAI/Ollama 兼容端点，现有客户端零改动
-- 路由决策缓存（TTL+LRU）与 Prometheus 指标
+- 基于自述能力标签+自定义基准分数+延迟平局决胜的三级路由信号
+- 暴露 OpenAI 兼容（/v1/chat/completions）与 Ollama 兼容端点的 drop-in 代理
+- 内置多类别基准套件，LLM judge 打分且严格度 1-5 可调
+- 路由决策按 prompt 哈希做 TTL+LRU 内存缓存
 
 ## 适用场景
 
-- 我有多个 LLM 提供商，想让每个 prompt 自动选最合适的模型
-- 用自己工作流相关的任务给模型打分，替代通用排行榜
-- 让 Open WebUI 等现有客户端接入一个统一入口自动路由
+- 在多个已接入的 LLM 提供商间按任务类型自动分配请求
+- 用自己工作流相关的基准任务衡量哪个模型更适合自己
+- 让 Open WebUI 等客户端以单一模型形式接入并内部路由
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Go 编写的 LLM 路由代理服务：每个聊天请求先经可配置的 meta-
 
 ## 证据(README 行号)
 
-> L9: PiPiMink is a Go service that routes each prompt to the LLM most likely to produce the best response — **for you spe
-> L98: PiPiMink is a drop-in proxy. Existing clients require no changes:
-> L112: Clients like **Open WebUI** can connect directly using either the OpenAI-compatible or Ollama-compatible endpoint.
+> L8: PiPiMink is a Go service that routes each prompt to the LLM most likely to produce the best response — **for you spe
+> L103: |`POST /v1/chat/completions`|OpenAI-compatible (streaming supported)|
+> L105: |`POST /api/chat`, `GET /api/tags`|Ollama-compatible|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `c4b0019c8012` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fbe4a43d0d1d` · [字段定义](../../DATASET.md)*

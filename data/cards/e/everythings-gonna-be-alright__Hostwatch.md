@@ -2,17 +2,17 @@
 
 ⭐ 30 · Swift · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/everythings-gonna-be-alright/Hostwatch) · [官网](https://hostwatch.tech) · 个人维护
 
-**macOS 行为式入侵检测：学习正常行为并拦截可疑连接与命令**
+**面向 macOS 用户的行为式入侵检测工具，学习本机常态并提示异常**
 
-面向 macOS 的主机入侵检测应用，由 root 后台采集器与 GUI 应用组成，通过 Unix socket 通信。首日学习设备上的正常行为模式，将相关可疑事件串联为故事，展示进程、网络连接与文件操作；可按 Ask/Strict 策略在应用发起新连接前询问或拦截（基于 macOS pf），并检查 Claude Code 命令是否危险。数据本地加密存储，可选接入 Claude 或 Apple 端侧模型进行问答。安装方式为下载签名安装包拖入 /Applications；要求 macOS 26+，状态为 prototype，采用 PolyForm Shield 许可。
+Hostwatch 是一款 macOS 上的基于行为的入侵检测工具（HIDS），处于原型阶段。它采集本机运行进程、文件访问与网络连接等行为数据，先经过学习期建立基线，之后将异常聚合为带时间回溯的活动记录和网络地图向用户提示；提供包管理器守卫、启动项与文件保护、可选防火墙，以及由 Claude 或 Apple 端侧模型驱动的行为解释功能。所有防护均有 Watch/Ask/Strict 三档模式。安装方式为下载 zip 并授予完全磁盘访问权限。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 首日学习设备正常行为，异常事件自动串联为可逐条查看的故事
-- 防火墙可在应用建立新连接前询问（Ask）或拒绝（Strict），基于 macOS pf 无需扩展
-- Claude Code guard 在危险命令执行前拦截或要求确认
-- Ask AI 支持 Claude 与 Apple 端侧模型两种选择，数据默认留在本地
+- 学习期基线建模后只提示异常行为，附时间回溯与网络地图
+- 提供包守卫、启动项与文件保护、防火墙等多类防护
+- Claude 或 Apple 端侧模型解释行为，用户决定是否采取动作
+- 数据本地加密存储，密码与令牌在记录前脱敏
 
 ## 适用场景
 
-- 监控个人 Mac 上的可疑进程、外连与文件访问
-- 拦截未知应用的网络连接或高风险 AI 编码命令
-- 排查某进程实际行为并让 AI 解释其风险
+- 监控 Mac 上进程与网络连接的可疑行为
+- 防护 npm 等包管理器供应链投毒
+- 配置防火墙并限制程序的开机自启与文件访问
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5:  Behavior-based intrusion detection for macOS.
-> L69: **🛡️ Stop what you didn't allow** (off until you turn it on)
-> L76: **✨ Ask AI** (Claude or Apple's on-device model, your choice)
+> L35: - 🧠 **Learn** – a learning day, then only the unusual reaches you.
+> L38: - ✨ **Ask AI** – Claude or Apple's on-device model explains anything. You decide.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `382ddc8d0af2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c532915e89a0` · [字段定义](../../DATASET.md)*

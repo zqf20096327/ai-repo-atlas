@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/arikusi/deepseek-mcp-server) · [官网](https://mcp.tahirl.com) · 个人维护
 
-**面向 MCP 客户端的 DeepSeek 模型接入服务器**
+**给 MCP 客户端接入 DeepSeek 模型的 MCP 服务器**
 
-以 TypeScript 实现的 MCP server，把 DeepSeek V4.1（deepseek-flash、deepseek-v4-pro，1M 上下文）封装为 deepseek_chat、deepseek_fim、deepseek_sessions 三个工具与 3 个只读 MCP 资源，供 Claude Code、Gemini CLI、Cursor、Windsurf 等 MCP 兼容客户端调用。功能包括多轮会话（session_id）、函数调用（最多 128 个工具定义）、思维链模式、JSON 输出与 schema 校验（含修复重试与 ReDoS 防护）、峰值感知成本追踪、模型回退与熔断。提供托管端点（BYOK）、npx 本地 stdio、Docker 多阶段构建三种运行方式；需 Node.js 22+ 与 DeepSeek API key。
+以 TypeScript 编写的 MCP 服务器，向 Claude Code、Gemini CLI、Cursor 等 MCP 兼容客户端暴露 deepseek_chat、deepseek_fim、deepseek_sessions 三个工具与 3 个资源。支持多轮会话（内存 session 存储）、思考模式、函数调用（最多 128 个工具定义）、JSON Schema 校验输出（带修复重试与 ReDoS 防护）、模型回退与熔断、峰谷费率成本追踪。提供托管端点（BYOK 免安装）与本地 npx/stdio、HTTP、Docker 多种运行方式，需 DeepSeek API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- deepseek_chat / deepseek_fim / deepseek_sessions 三个工具，支持多轮会话与函数调用
-- schema 校验 JSON 输出：修复重试（默认 2 次）与 ReDoS 模式防护
-- 缓存感知成本追踪，按峰值/谷值费率计价
-- 托管端点 BYOK、npx stdio、Docker 三种部署方式
+- deepseek_chat/deepseek_fim/deepseek_sessions 三个 MCP 工具与 models/config/usage 三个资源
+- JSON Schema 校验输出，带修复重试与正则 ReDoS 防护
+- 峰谷费率缓存命中/未命中成本追踪与模型回退熔断
+- 托管端点 BYOK 免安装，本地支持 stdio/HTTP/Docker
 
 ## 适用场景
 
-- 在 Claude Code / Gemini CLI 等客户端中直接调用 DeepSeek 模型
-- 为编辑器 agent 配置带成本统计的 DeepSeek 后端
-- 通过 FIM 工具做代码补全（前缀+后缀填中间）
+- 在 Claude Code 或 Gemini CLI 中通过 MCP 调用 DeepSeek 对话与思考模式
+- 用 FIM 工具做代码补全
+- 需要结构化 JSON 输出并按 schema 校验的模型集成
+- 按峰谷费率追踪团队 DeepSeek API 用量成本
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  MCP server for DeepSeek (deepseek-flash and deepseek-v4-pro, 1M context) with multi-turn sessions, function calling
 > L15:  Compatible with Claude Code, Gemini CLI, Cursor, Windsurf, and any MCP-compatible client.
-> L52: claude mcp add -s user deepseek npx @arikusi/deepseek-mcp-server -e DEEPSEEK_API_KEY=your-key-here
+> L76: - **Function Calling**: OpenAI-compatible tool use with up to 128 tool definitions
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `26bb4103e540` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `bad32e37e811` · [字段定义](../../DATASET.md)*

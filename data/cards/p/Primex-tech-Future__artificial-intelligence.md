@@ -1,10 +1,10 @@
 # Primex-tech-Future/artificial-intelligence
 
-⭐ 29 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Primex-tech-Future/artificial-intelligence) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Primex-tech-Future/artificial-intelligence) · 个人维护
 
-**面向 Stellar/Soroban 生态的 LLM 分析服务与 TypeScript SDK**
+**Stellar/Soroban 链上数据的 LLM 分析服务与 SDK**
 
-Monorepo 包含两部分：Python 侧是 stellar-ai，基于 FastAPI 的服务与 agent 核心，读取 Stellar Horizon 与 Soroban RPC 数据，产出 LLM 驱动的网络健康摘要、合约事件解码、自然语言问答、鲸鱼转账提醒与账本异常检测；TypeScript 侧提供类型化客户端 SDK @optimus-primex/ai-client。LLM 提供者有两种：离线确定性 static 桩与任意 OpenAI 兼容 /chat/completions 端点的 openai 提供者。自述为早期框架，异常检测中的 anomaly detection 为下一里程碑。支持 Docker 与 Python 3.11+。
+面向 Stellar/Soroban 生态的 AI 工具包，含两部分：Python 的 FastAPI 服务读取 Horizon 与 Soroban RPC 数据，产出 LLM 分析——网络健康摘要、合约事件解码总结、自然语言问答、巨鲸转账提示与账本异常标记；TypeScript 提供类型化客户端 SDK（尚未发布到 npm，需从源码构建）。内置 static 离线桩与 openai provider，支持任意 OpenAI 兼容 /chat/completions 端点，提供 API key 鉴权与滑动窗口限流，Docker 可一键启动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Monorepo 包含两部分：Python 侧是 stellar-ai，基于 FastAPI 的服务�
 
 ## 能力要点
 
-- 读取 Horizon/Soroban RPC 并生成 LLM 摘要与自然语言问答（/api/v1/chat）
-- Soroban 合约事件 base64 XDR 解码与摘要（已在测试网 escrow 合约验证）
-- 确定性账本异常 flags 与鲸鱼转账扫描，阈值经环境变量配置
-- 两种 LLM 提供者：离线 static 桩与 OpenAI 兼容端点（可指向本地 vLLM/Ollama 网关）
+- 读取 Horizon/Soroban RPC 数据生成 LLM 驱动的网络健康摘要与合约事件解码
+- 自然语言问答可将解码后的合约事件作为上下文注入 prompt
+- 账本异常检测输出确定性 flags（ledger_lag、stalled_ingestion 等）与巨鲸转账扫描
+- 双 provider：离线 static 桩与任意 OpenAI 兼容 /chat/completions 端点
 
 ## 适用场景
 
-- 为 Stellar 应用接入 AI 网络健康分析与合约事件解读
-- 在 dapp 中通过 TypeScript SDK 提问链上数据
-- 监控测试网/主网的账本延迟与鲸鱼大额转账
+- 用自然语言查询 Stellar 网络状态与合约事件
+- 监控 Soroban 合约事件并生成摘要
+- 对巨鲸转账和账本异常设置告警阈值
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Monorepo 包含两部分：Python 侧是 stellar-ai，基于 FastAPI 的服务�
 
 > L12: - **`python/`** — `stellar-ai`, a FastAPI service and agent core that reads
 > L13:  Stellar Horizon and Soroban RPC data and produces LLM-powered analysis.
-> L19: > `static` stub (used by tests/CI) and an `openai` provider for any
+> L88: |`POST`|`/api/v1/chat`|yes|Natural-language query through an agent.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `bd119cc1cfa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `84e1ed3ab753` · [字段定义](../../DATASET.md)*

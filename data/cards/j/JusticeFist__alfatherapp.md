@@ -2,9 +2,9 @@
 
 ⭐ 29 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JusticeFist/alfatherapp) · 个人维护
 
-**Hermes Agent 的原生 Android 与 Wear OS 客户端**
+**为 Hermes Agent 提供的 Android 与 Wear OS 原生客户端**
 
-登录用户自建的 Hermes dashboard，把 agent 带到手机与手表上：流式 Markdown/代码/LaTeX/Mermaid 聊天、命令审批、任务看板与定时任务、Bot 分组、Pulse 主动卡片、语音听写与唤醒词、按电源键唤起的手机控制助手（涉支付/删除需确认）。需自备可访问的 Hermes 主机并安装 conduit_push 插件；发布版 APK 无推送，推送需自行编译并配 Firebase relay。提供 release APK 与 Gradle 源码构建两种方式，MIT 许可。
+登录用户自建的 Hermes dashboard，在手机上使用其 agent：聊天支持流式 Markdown/代码/LaTeX/Mermaid 与消息队列、转向、中断操作；在聊天或通知中审批 agent 命令；提供任务看板与 cron 定时任务、agent 主动卡片（Pulse）、语音听写与 Gemini Live 通话、电源键长按唤起的助手（经无障碍服务控制手机，发送/支付/删除前需确认）。需自行运行 Hermes 主机与 dashboard（默认端口 9119），发布版 APK 无推送，需自建 Firebase 项目与 relay。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 聊天支持排队、插话与中断正在运行的回合，含模型与推理选择器
-- 电源键唤起助手，通过无障碍服务控制手机并内置支付/删除类确认门槛
-- 端到端加密的 FCM 推送与数据共享（推送需自建 Firebase relay）
-- Wear OS 语音问答、磁贴与表盘复杂功能
+- 聊天支持流式回复、消息队列/转向/中断及命令审批
+- 电源键长按唤起助手，通过无障碍服务控制手机并内置敏感操作确认
+- Wear OS 语音问答、磁贴与表盘复杂功能；Android Auto 浏览/回复/语音对话
+- FCM 端到端加密推送，需自建 Firebase 项目与 relay（Docker/Node 22）
 
 ## 适用场景
 
-- 在手机上与自托管的 Hermes agent 聊天并审批其命令
-- 通过看板与定时任务管理 agent 的工作
-- 戴手表时用语音直接向 agent 提问
+- 在手机和手表上与自己的 Hermes agent 聊天和派任务
+- 审批 agent 的命令并接收其主动通知卡片
+- 通过 Android Auto 在车内语音与 agent 对话
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9:  A native Android client for Hermes Agent, with a Wear OS companion.
-> L23: |**Chat**|Streaming replies with Markdown, code, LaTeX, Mermaid, images and files. Model and reasoning picker; queu
-> L49: - A Hermes host running the web dashboard (`hermes dashboard`, port 9119 by default) that your phone can reach
+> L10:  It signs in to your own Hermes dashboard and puts your agent on your phone.
+> L50: - A Hermes host running the web dashboard (`hermes dashboard`, port 9119 by default) that your phone can reach
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `acf3bcbcb0fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9bd5734cb3a1` · [字段定义](../../DATASET.md)*

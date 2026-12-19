@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pipekit/talk-demos) · [官网](https://pipekit.io) · 组织维护
 
-**Pipekit 演讲配套代码与文档仓库：Argo/Kubernetes 会议 demo**
+**Pipekit 的会议演讲演示代码与文档合集**
 
-由 Pipekit 团队维护的会议演讲配套资源仓库，收录 ArgoCon、KubeCon、Open Source Summit、Observability Summit 等会议演讲的演示代码与文档，主题围绕 Argo Workflows、Argo Events、Argo CD、Kubernetes 上的数据与 CI/CD 流水线、ML 工作流等。仓库同时说明 Pipekit 提供 Argo Workflows 商业支持及其 Argo 控制平面产品。受众为使用 Argo 与 Kubernetes 的平台团队和数据工程师。
+该仓库收录 Pipekit 团队在 ArgoCon、KubeCon、Open Source Summit、Observability Summit 等会议上的演讲配套内容，按会议年份组织条目，主题覆盖 Argo Workflows 架构与扩展、Argo Events、CI/CD 流水线、数据与 ML 工作流编排、LLM 训练流水线、OpenTelemetry 追踪等，多数条目附演讲录像。仓库同时说明 Pipekit 提供 Argo Workflows 商业支持服务，并列出上游开源项目的文档、GitHub 与 Slack 入口。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 覆盖 2021-2026 年多届 ArgoCon/KubeCon 等会议演讲的 demo 代码与文档
-- 主题含 Argo Workflows/Events/CD、Hera、数据与 CI/CD 流水线、LLM 训练工作流
-- 附 Pipekit 的 Argo Workflows 商业支持说明
+- 收录 ArgoCon/KubeCon 等 2021–2026 会议的演示与录像链接
+- 主题覆盖 Argo Workflows、Argo Events、CI/CD、数据与 ML 流水线
+- 附 Argo Workflows 文档、GitHub、Slack 等上游资源入口
 
 ## 适用场景
 
-- 查找某场 Argo/KubeCon 演讲的配套代码与示例
-- 学习 Argo Workflows 在数据流水线与 ML 场景的实践用法
-- 了解 Pipekit 的 Argo 支持与产品信息
+- 查找 Argo Workflows 特定主题的会议演讲与演示代码
+- 了解 Argo 生态在 CI/CD 与数据工程中的用法
+- 在需要 Argo 商业支持时找到 Pipekit 的服务入口
 
 ## 场景标签
 
- · 领域:云原生/工作流编排（会议演示资源）
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This repo contains demos from ArgoCon, KubeCon, Open Source Summit, and Observability Summit.
-> L66: Pipekit is the control plane for Argo Workflows. Platform teams use Pipekit to manage data & CI pipelines at scale,
+> L6: * Demystifying an Argo Workflows Pod — And How We Stopped Needing an Init Container (recording)
+> L33: * Panel: Argo for ML: Achieving Scalability and User Experience
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `0855c5300751` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `460e6f9b2d6a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · Go · 推送 2026-12-14 · [GitHub](https://github.com/lobehub/lobehub-gateway) · 组织维护
 
-**LobeHub 网关服务的 Go 自托管单实例重实现**
+**给自托管 LobeHub 的 Go 版网关：替代 Cloudflare 依赖**
 
-用 Go 重实现的 LobeHub 网关服务，面向自部署用户：提供 device-gateway（设备连接路由、状态查询、工具调用、agent-run 请求）与 agent-gateway（中继浏览器 WebSocket 会话与服务端 agent 事件），并有统一二进制同进程运行两者。状态保存在内存中，不依赖 Cloudflare Workers、Durable Objects、Redis 等外部服务；设备指标历史最多保留 48 小时，重启即丢失。不支持多实例协调、Admin API、Workspace 共享设备等能力。提供 Docker 与 Compose 运行方式及 Linux amd64/arm64 二进制。
+LobeHub 网关服务的 Go 重实现，面向自托管部署，包含设备网关（路由设备连接、状态查询、工具调用、系统信息与 agent 运行请求）与 agent 网关（中继浏览器 WebSocket 会话与服务端推送事件）两个子项目，统一二进制可同时启动两者。保持与原 TypeScript/Cloudflare Workers 实现的公开 HTTP/WebSocket 行为兼容；以内存保存状态（设备指标历史限 48 小时，重启即失），不依赖 Redis/PostgreSQL 等外部服务。明确不支持管理 API、多实例协调、团队工作区等能力，水平扩展需自行增加协调层。提供 Linux amd64/arm64 预编译二进制、Docker 镜像与 Compose 配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- device-gateway 与 agent-gateway 双网关，统一二进制单进程运行
-- 无 Cloudflare 绑定与 Redis/PostgreSQL/NATS 等外部依赖，状态在内存
-- 设备健康采样与 48 小时内存历史查询
-- Docker/Compose 与 Linux amd64/arm64 发布产物
+- 统一二进制同时运行 agent 与 device 两个网关服务
+- 无 Cloudflare Workers/外部运行时服务依赖，单实例内存态设计
+- 提供 Linux amd64/arm64 预编译二进制与多架构 Docker 镜像
+- 设备指标采样支持最长 48 小时内存历史查询
 
 ## 适用场景
 
-- 在自有服务器上部署 LobeHub 网关而不使用 Cloudflare 平台
-- 以 systemd/Docker/Kubernetes 等进程管理器运行单实例网关
-- ARM 设备上自托管 LobeHub 设备与代理网关
+- 自托管 LobeHub 时替代 Cloudflare 平台绑定部署网关
+- 在无 Redis/PostgreSQL 等外部服务的环境运行网关
+- 为 LobeHub 设备连接与 agent 事件推送提供路由中继
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `faa4681e074e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ee2de5f4e37b` · [字段定义](../../DATASET.md)*

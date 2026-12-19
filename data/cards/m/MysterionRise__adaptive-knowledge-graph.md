@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MysterionRise/adaptive-knowledge-graph) · 个人维护
 
-**本地优先的知识图谱 AI 导师：面向开放教材的带引用问答与自适应测验**
+**本地优先的开源教材 AI 导师：知识图谱增强 RAG 答题并出测验**
 
-面向开放教科书（OpenStax 美国史、经济学）的本地优先 AI 导师原型：从教材抽取概念与关系到 Neo4j 知识图谱，检索前用 spaCy/YAKE 识别概念并做图扩展，OpenSearch 融合 BM25 与 BGE-M3 向量检索（RRF），Ollama 本地 LLM 生成带编号引用的回答；测验由 LLM 生成并用 BKT 贝叶斯模型更新逐概念掌握度。隐私模式 PRIVACY_LOCAL_ONLY=true 下数据仅本地。README 自称概念验证原型而非生产系统，需约 16 GB RAM 与多个 Docker 服务。
+面向开放教材的本地 AI 导师原型：从 OpenStax 教材构建 Neo4j 知识图谱，问题经 spaCy/YAKE 概念识别后做图谱扩展，再用 OpenSearch BM25+kNN 混合检索与 RRF 融合，由 Ollama 本地模型生成带编号引用的回答；测验由 LLM 生成，BKT 模型按答题更新掌握度估计并调整难度档。默认 PRIVACY_LOCAL_ONLY=true 全部数据留在本机，远程模型为 opt-in。README 明确声明这是概念验证原型而非生产系统，掌握度与难度未被验证。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 知识图谱扩展查询的 RAG 管线，回答带编号引用与来源
-- BKT 贝叶斯知识追踪驱动的自适应测验难度与先修推荐
-- 混合检索：OpenSearch BM25 + BGE-M3 kNN + RRF 融合 + 可选交叉编码重排
-- 53 题金标集评测 KG 扩展与普通检索的对比
+- 知识图谱增强 RAG：概念识别、图邻居扩展、带编号引用的回答
+- BKT 掌握度估计驱动的自适应测验难度（固定未拟合参数）
+- BM25+kNN 混合检索、RRF 融合与可选交叉编码器重排
+- 本地优先隐私模式：数据默认仅发送到自建 Ollama 与本地 SQLite
 
 ## 适用场景
 
-- 在本地对教科书提问并获得带引用出处的回答
-- 按自身掌握度生成自适应难度的测验并获先修知识点推荐
-- 交互式浏览教材概念图谱与学习路径
+- 在本地用自己的 OpenStax 教材提问并获得带出处的回答
+- 浏览教材概念的先修链与学习路径
+- 按掌握度生成不同难度的练习测验
+- 对比图谱扩展检索与普通 RAG 的效果差异
 
 ## 场景标签
 
-`知识图谱` `文档问答` `RAG` · 领域:知识与检索
+`知识图谱` `RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: A local-first AI tutor for open textbooks: knowledge-graph-enhanced retrieval
-> L13: local LLM served by Ollama. It comes with two
-> L58: - **Adaptive quizzes.** The LLM generates multiple-choice questions at a
+> L14: Adaptive Knowledge Graph combines a Neo4j knowledge graph,
+> L45: Everything runs **local-first**. With the default `PRIVACY_LOCAL_ONLY=true`,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `10f1bdc88f99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e35562c1cc4e` · [字段定义](../../DATASET.md)*

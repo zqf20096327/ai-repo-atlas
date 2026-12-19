@@ -1,10 +1,10 @@
 # identArk/identark-js
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 个人维护
 
-**面向 AI agent 的 TypeScript SDK：零密钥执行与治理路由**
+**零密钥 Agent 执行的 TypeScript SDK：经网关路由 LLM 调用**
 
-IdentArk AgentGateway 的 TypeScript SDK，供构建不持有密钥、不维护状态的 agent 使用。提供三种网关：DirectGateway 直连 OpenAI/Anthropic/Mistral 及 OpenAI 兼容端点（Ollama、vLLM）；ControlPlaneGateway 经 IdentArk 控制平面生产路由，按环境变量自动检测；MockGateway 用于单元测试。机制覆盖流式输出、OpenAI 风格工具调用、预签名 URL 文件 I/O、内置价格表的成本追踪，以及支付/退款等受治理动作（授权、预算、人工批准、幂等键）。零运行时依赖，类型严格模式。生产路径依赖 IdentArk 控制平面服务。
+TypeScript SDK，定义 AgentGateway 接口用于构建不持有密钥与状态的 agent。两种网关：DirectGateway 在本地直连 OpenAI/Anthropic/Mistral 或 OpenAI 兼容端点（Ollama、vLLM）；ControlPlaneGateway 生产环境经 IdentArk 控制面路由，代理密钥保留在控制面，动作执行前施加授权、预算与人工审批，支付/退款等受治理动作带幂等键保护。提供流式输出、函数调用、成本计算、预签名 URL 文件访问与 MockGateway 单元测试，零运行时依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ IdentArk AgentGateway 的 TypeScript SDK，供构建不持有密钥、不维护�
 
 ## 能力要点
 
-- DirectGateway / ControlPlaneGateway / MockGateway 三种可互换网关
-- agent 不持有 API 密钥，密钥留存于控制平面
-- 内置价格表的会话成本计算（本地 Ollama 计 $0）
-- 受治理动作：授权、预算、人工批准与幂等键防重复执行
+- AgentGateway 接口可在本地 DirectGateway 与云端 ControlPlaneGateway 间替换
+- 受治理动作：授权、预算、人工审批与幂等键在执行前生效
+- 内置模型价格表与会话成本计算，本地 Ollama 计为 $0
+- 零运行时依赖，原生 fetch，MockGateway 支持单元测试
 
 ## 适用场景
 
-- 构建多轮对话、函数调用与文件读写的 agent 应用
-- 在支付等敏感动作上套用预算与人工审批
-- 通过 MockGateway 对 agent 逻辑做单元测试
+- 让 AI agent 代为执行支付、退款等动作而代码中不存放平台密钥
+- 本地开发用 Ollama/vLLM，生产切换到控制面路由
+- 对 agent 的多轮对话与函数调用逻辑做单元测试
+- 跟踪多轮会话的 token 成本
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ IdentArk AgentGateway 的 TypeScript SDK，供构建不持有密钥、不维护�
 
 ## 证据(README 行号)
 
-> L5: The AgentGateway Protocol — secure, scalable agent execution infrastructure.
+> L7: A TypeScript SDK for building agents that hold zero secrets and maintain zero state. Route requests through your own
 > L12: - **DirectGateway**: Call OpenAI, Anthropic, Mistral, or any OpenAI-compatible endpoint (Ollama, vLLM) directly
-> L182: #### `ControlPlaneGateway`
+> L100: GitHub or AWS) stays in IdentArk. Grants, budgets and human approval apply
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `ef1d5ed9b0e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ec142b828c64` · [字段定义](../../DATASET.md)*

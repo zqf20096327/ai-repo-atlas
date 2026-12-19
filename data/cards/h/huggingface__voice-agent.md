@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/voice-agent) · 组织维护
 
-**桌面像素吉祥物语音助手，语音启动和管理编程代理任务**
+**桌面语音代理：用语音启动并管理后台编码代理任务**
 
-在桌面运行一个像素吉祥物，通过语音与之交互：启动并托管后台编程代理任务（Claude Code、Codex、OpenCode、Hermes），运行中可查询进度、查看只读实时终端、中途语音改向任务，任务完成时语音通知。语音会话连接 OpenAI-Realtime 兼容的 HF-voice 托管端点（24 kHz PCM16），音频 I/O 使用 sounddevice 并内置 WebRTC 回声消除。支持语音/文本/拖拽文件输入，可动态创建本地语音工具。需要 uv、Hugging Face 账号及至少一个已登录的编程 CLI。
+本地运行的桌面语音代理，以像素吉祥物形式常驻桌面：语音指令可启动 Claude Code、Codex、OpenCode、Hermes 等编码 CLI 的后台任务，运行中可查询进度、查看只读终端、中途调整指令，任务结束语音通知。语音会话通过 OpenAI-Realtime 兼容的 HF-voice 端点（24 kHz PCM16）传输，音频 I/O 用 sounddevice 并内置 WebRTC 回声消除；支持文字输入、拖放文件、打断、自定义语音工具，任务工作区在 ~/.local/share/voice-agent/ 下，权限请求以 Allow/Deny 按钮确认。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语音控制后台编程代理任务：启动、查询、改向、停止
-- 自动权限审查模式运行 Claude Code/Codex/OpenCode，气泡内 Allow/Deny 按钮
-- 按 TOOLSKILL.md 动态创建本地语音工具，任务完成即加载（无沙箱运行）
-- macOS 可路由到 Codex/Claude 桌面应用并语音简报近期聊天
+- 语音启动/查询/转向/停止后台编码代理任务
+- 自定义语音工具按 TOOLSKILL.md 由编码任务生成并即时加载
+- OpenAI-Realtime 兼容端点客户端与 vendored WebRTC 回声消除
+- macOS 上可路由到 Codex/Claude 桌面应用（实验性）
 
 ## 适用场景
 
-- 边做其他事边用语音派发和跟进编程任务
-- 后台跑代理时口头询问进度或查看实时终端
-- 让代理在运行中被语音改向（如换暗色主题）
+- 边做其他事边用语音指挥编码代理干活
+- 运行中口头询问任务进度或打开只读终端查看
+- 让代理即时生成并加载新的语音工具
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: A local voice agent that starts and looks after coding agents (**Claude Code**, **Codex**, **OpenCode**, and **Herme
 > L6: Talk to a small pixel mascot on your desktop: it launches coding jobs in the background, answers *"how is it going?"
-> L72: |`src/voice_agent/realtime.py`|Client for the OpenAI-Realtime-compatible HF-voice endpoint (24 kHz PCM16 mono).|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `82f51446384a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `15278e37589f` · [字段定义](../../DATASET.md)*

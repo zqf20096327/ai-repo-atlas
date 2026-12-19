@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/funkyhq/funky) · [官网](https://funky.dev) · 组织维护
 
-**面向 AI agent 的并行批量任务运行时引擎**
+**给 AI agent 的大规模并行批处理运行引擎**
 
-Funky 是运行并行、长生命周期 agent 工作负载的批处理引擎：定义 agent、为其分配 E2B 沙箱并发送任务；会话在无状态 worker 间并行执行，每步以 claim→step→commit 事务写入 Postgres 的 append-only 日志，worker 因 SIGKILL/OOM/部署中断后可由新 worker 从日志恢复，工具执行跨崩溃至多一次。支持 Anthropic/OpenAI/Google/Together AI/xAI 多推理供应商并路由，沙箱内可预装 apt/pip/npm 包，Infisical 存储密钥并以代理注入凭证。通过 Docker Compose 部署，提供 Web 控制台与 bearer 认证的 HTTP API（含 SSE 流）。
+以 Docker Compose 交付的服务：用户定义 agent 配置与沙箱环境，把长时任务以 session 形式并行投递到无状态 worker 上执行；每步作为追加日志写入 Postgres，worker 被杀（SIGKILL/OOM/部署）后由新 worker 从日志恢复，不重复副作用。提供 Web 控制台与 Bearer 认证的 REST API，支持任务列表/取消、按 session 的 token 与运行时长统计、使用量 webhook 外发（HMAC 签名、至少一次投递）、多模型厂商并存路由、E2B 沙箱内的包安装与资源配置。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Funky 是运行并行、长生命周期 agent 工作负载的批处理引擎：�
 
 ## 能力要点
 
-- append-only 日志即 agent 状态，worker 无状态、崩溃后从日志恢复
-- 会话级 E2B 沙箱，工具真正执行时才创建，包集构建为模板共享
-- 多模型供应商适配（经 Vercel AI SDK 的供应商中立端口）
-- docker compose --scale worker=N 线性扩缩 worker
+- session 步骤以 append-only 日志存于 Postgres，worker 宕机可从日志恢复
+- docker compose --scale worker=N 横向扩缩，认领机制即调度
+- 一次部署并存 Anthropic/OpenAI/Google/Together/xAI 多厂商推理，经 Vercel AI SDK 走厂商中立端口
+- 按 session 输出 token 与 runtimeSeconds 用量，可经签名 webhook 外部计量
 
 ## 适用场景
 
-- 并行运行大量长时间 agent 任务并要求崩溃不丢进度
-- 给 agent 配沙箱与受控凭证执行工具调用
-- 在同一栈内混用多家模型供应商运行不同会话
+- 批量并行运行长时 agent 工作负载并在宕机后续跑
+- 通过 API 把任务丢给 agent 队列，稍后轮询取回日志
+- 跨多个模型厂商混合运行不同 session 并统一计量用量
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Funky is your always-on task force for running parallel, long-lived agent workloads at scale.
+> L5: The batch engine for AI agents.
 > L9: Define your agents, give them sandboxed environments, and send them work. Funky runs
-> L79: A config's `inference.provider` picks the vendor that serves it. At boot the worker wires
+> L151: A config's `inference.provider` picks the vendor that serves it. At boot the worker wires
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `c2a6d8b7de61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e8e3b3d0f975` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/r2hu1/openbots) · [官网](https://openbotss.vercel.app) · 组织维护
 
-**开源可自托管的自主 AI Agent 团队工作台**
+**自托管 AI 代理团队平台：让代理操作应用与工具交付成果**
 
-面向终端用户的开源自托管应用：用户创建多个具备人格、系统指令与持久记忆的 AI agent，agent 可执行代码、操作应用、在 Daytona 云沙箱中通过浏览器/桌面自动化完成任务，并支持定时后台工作流（Trigger.dev）。提供对话式工作区、交互式 Artifacts（HTML/Mermaid/PDF/DOCX/XLSX 渲染导出）、200+ SaaS 集成（Composio/MCP）。模型可选 Gemini、Claude、OpenAI、OpenRouter。通过 git clone + Bun 安装运行，需自备 PostgreSQL 与 LLM API key，云桌面需 Daytona API key。
+OpenBots 是一个开源、可自托管的 AI 代理平台：用户可创建具有独立人格、持久记忆与专属 Daytona 隔离云沙箱的多个代理，让其在后台研究、写代码、操作应用并交付结果。核心机制包括流式对话工作区、跨会话记忆工具、可读化活动流、交互式 Artifacts 渲染（HTML/PDF/DOCX/XLSX）、基于 Trigger.dev 的持久定时任务，以及经 Composio 与 MCP 的 200+ SaaS 集成；需要 PostgreSQL 与 LLM 提供商密钥。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个 agent 配独立 Daytona 隔离沙箱与持久记忆（search/save/delete_memory 工具）
-- 云桌面实时预览与 HITL 人工接管（Captcha/MFA 验证）
-- 延迟执行与 Cron 定时工作流，SSE 实时流式输出与 Web Push 通知
-- Artifacts 在线渲染并导出 PDF/Word/原生格式
+- 每个代理拥有独立人格、持久记忆与隔离 Daytona 云沙箱
+- 后台定时任务由 Trigger.dev 驱动，服务器重启后可恢复
+- 经 Composio 与 MCP 接入 200+ SaaS 工具连接
+- 支持浏览器/桌面自动化及人机协作接管（HITL）
 
 ## 适用场景
 
-- 组建多个 AI agent 团队在后台自主完成研究、写代码、操作 SaaS 应用
-- 让 agent 在隔离沙箱中浏览网页、填表并抓取结构化数据
-- 定时自动化工作流（如每个工作日早晨检查 GitHub issues）
-- 自托管部署在自己的 VPS 上管理 agent 工作区
+- 让代理定时巡检 GitHub issues 并生成摘要
+- 给代理配置工具让它自动完成邮件、文档等交付物
+- 搭建自托管的个人 AI 代理工作台
 
 ## 场景标签
 
-`GUI 自动化` `多智能体` · 领域:Agent 开发
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Build a team of AI agents that research, write and execute code, use your apps, and run tasks in the background. Eac
-> L30: - **Model Intelligence**: Select from state-of-the-art reasoning models like Google's Gemini, Anthropic Claude, Ope
+> L3: Build a team of AI agents that research, write and execute code, use your apps, and run tasks in the background. Eac
+> L28: - **Model Intelligence**: Select from state-of-the-art reasoning models like Google's Gemini, Anthropic Claude, Ope
+> L139:  Add your PostgreSQL database URL, your LLM provider key (e.g. `GEMINI_API_KEY`), and optionally `DAYTONA_API_KEY`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `daaba8a13454` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `88ab0d51420d` · [字段定义](../../DATASET.md)*

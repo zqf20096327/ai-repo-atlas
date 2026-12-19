@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/raintree-technology/docpull) · [官网](https://raintree.technology/portfolio#docpull) · 组织维护
 
-**本地优先的 CLI/MCP 服务器：为 AI 代理生成带引用的版本化上下文**
+**给 AI agent 抓取并锁定网页证据、追踪引用变更的本地工具**
 
-DocPull 是 Python 3.11+ 的命令行工具与 MCP 服务器，将公开网页与本地文档获取、索引为带引用、可复现、可 diff 的代理上下文：来源声明存于 docpull.yaml，解析结果锁定在 context.lock.json，后续同步产生基于哈希的差异。提供 CLI、Python/TypeScript SDK、MCP 服务器与代理插件四种接口。获取、索引、校验、导出默认本地运行，无需账号或付费 API；浏览器/云渲染需显式选择且可被零预算阻止。默认路径不处理 CAPTCHA 与复杂浏览器交互，安全默认含 HTTPS-only、robots.txt 遵循与 SSRF 防护。
+DocPull 将任意公开网页源（文档站、定价页、changelog、GitHub 仓库、npm/PyPI 包、论文、PDF 等）抓取到本地，生成带哈希与稳定 ID 的 lockfile，供 agent 从锁定副本中查询带精确来源区间的片段；当上游页面变化导致已保存引用过期或矛盾时通过 impact 命令报告。提供 CLI、Python SDK、TypeScript SDK 与 MCP server，全部获取、索引与查询在本地运行，无需账号或付费 API。默认路径不处理复杂交互式浏览器流程、CAPTCHA 或需登录的面板。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ DocPull 是 Python 3.11+ 的命令行工具与 MCP 服务器，将公开网页�
 
 ## 能力要点
 
-- 来源→获取→版本化证据→diff→导出的本地流水线，产出锁定文件与稳定哈希
-- CLI / Python SDK / TypeScript SDK / MCP 服务器 / 代理插件多种接口
-- context-pack v3 契约分级校验与 context-ci 门禁（新鲜度、引用覆盖、质量）
-- 无账号或付费 API 即可运行，凭据不持久化于项目工件
+- 抓取并锁定网页源，生成含哈希、manifest 与 lockfile 的可复现上下文
+- impact 命令标记引用为 valid/stale/contradicted/broken
+- MCP server 暴露 query/impact/read/fetch 等工具集（core/project/packs/all）
+- ci 命令检查新鲜度、引用覆盖与权限门禁，GitHub Action 在 PR 上运行
 
 ## 适用场景
 
-- 为 RAG 或代理应用构建可复现、带引用的文档上下文
-- 跟踪文档、产品页、政策等来源变更并检测漂移
-- 在 CI 中对上下文包做引用覆盖与质量门禁校验
+- 为依赖实时网页的 agent 锁定可复现的引用证据
+- 在 PR 中自动检测被引用内容是否被上游修改
+- 给 Claude Code/Cursor 等本地 agent 客户端接入文档查询工具
 
 ## 场景标签
 
-`网页抓取` `文档解析` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: DocPull turns changing public web sources into cited, reproducible context for AI
-> L76: |MCP server|Give local agent clients source tools|MCP server|
+> L7: **Web context for AI agents.** DocPull fetches any public web source, locks exactly
+> L53: Install the MCP extra and register the stdio server with the core toolset, which
+> L155: |MCP server|Give local agent clients source tools|MCP server|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `bfa6670752ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `78cc1572cac7` · [字段定义](../../DATASET.md)*

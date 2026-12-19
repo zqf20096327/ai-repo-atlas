@@ -2,35 +2,35 @@
 
 ⭐ 32 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/rizwan3d/StemCode) · [官网](https://growbitlabs.com/stemcode) · 个人维护
 
-**本地优先的 AI 编码 agent，覆盖桌面/终端/IDE/CI 代码评审**
+**本地优先 AI 编码 agent，覆盖桌面/终端/编辑器/CI**
 
-StemCode 是一个面向工程实践的本地优先 AI 编码 agent：在真实本地仓库中理解代码、制定实现计划、编辑文件、运行校验、评审 diff，并在 GitHub Actions/GitLab CI/Bitbucket Pipelines 中自动评审 PR/MR。提供桌面应用、CLI、VS Code/Visual Studio 扩展、JetBrains 插件（经 ACP 驱动）等多种形态；权限规则与审批提示控制敏感操作，团队命令与项目记忆保存在可提交的 .stemcode/ 文件中；支持订阅登录、API key 与本地模型接入，带 .NET/JS/Python SDK。
+面向真实本地仓库运行的 AI 编码代理，提供桌面应用、Web 界面、CLI、VS Code/Visual Studio/JetBrains 扩展和 CI 自动审查等多种使用面。核心机制包括：审批提示与权限规则控制敏感操作、`.stemcode/` 目录中以可提交文件形式存放命令与项目记忆、被跟踪编辑的撤销/重做、LSP 代码智能、子代理委派、多 provider 配置（订阅登录、API key、OpenAI 兼容端点、本地模型）。发布物附带 SHA256 校验与构建证明。Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 桌面应用、CLI、VS Code/Visual Studio/JetBrains 多形态复用同一 agent
-- 权限规则、审批提示与可撤销的追踪式文件编辑
-- .stemcode/commands 与 .stemcode/memory 以可版本化文件保存命令与记忆
-- CI 中自动评审 PR/MR，发布带 SHA256 校验与构建证明
+- 桌面/终端/IDE/CI 共用同一 agent，跨工作流一致
+- 审批提示、权限规则与 profile 分区实现人工控制
+- 项目记忆与斜杠命令存于 .stemcode/ 可提交文件
+- 本地语音输入、子代理、tracked edit 撤销/重做
 
 ## 适用场景
 
-- 在终端里对当前仓库做交互式实现与重构
-- 让 CI 自动评审团队提交的 PR/MR
-- 在 VS Code 内对话式修改代码并应用 diff 建议
-- 接入本地模型在离线环境下使用编码 agent
+- 在终端里交互式实现功能并迭代验证改动
+- 在 GitHub Actions 等流水线里自动审查 PR
+- 在 VS Code/Visual Studio 中就地审查与应用建议
+- 用本地模型（Ollama/LM Studio）保持工作区数据不出本机
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ StemCode 是一个面向工程实践的本地优先 AI 编码 agent：在真实�
 ## 证据(README 行号)
 
 > L5:  Local AI coding agent for desktop, terminal, editor, and CI workflows.
-> L7:  StemCode helps you understand a repository, plan a change, edit files, run validation, review diffs, and automate p
-> L269: ## Providers
+> L70: - Supports both subscription-style sign-in and API-key or local-model setups.
+> L305: The technical guide lives in docs/documentation.md. It covers installation details, first-run onboarding, desktop 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `18afc5f1a1ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `adf893dd4749` · [字段定义](../../DATASET.md)*

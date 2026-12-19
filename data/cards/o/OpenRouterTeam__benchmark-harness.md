@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/OpenRouterTeam/benchmark-harness) · [官网](https://openrouter.ai) · 组织维护
 
-**OpenRouter 的 LLM 基准评测运行框架，用于可复现测试**
+**OpenRouter 的 LLM 基准评测工具：可复现跑分与评估**
 
-OpenRouter 将其内部基准测试框架开源以保持透明：把各类基准移植到框架中，在其基础设施上可扩展地运行并迭代。通过 bun 安装，以 CLI 指定基准名（如 gpqa_diamond）、模型与条数上限即可运行。支持 Jev Router 的 low/medium/high 成本层级选择，--cost-tier 亦适用于 openrouter/auto 与 auto-beta（经各自 plugin ID 传递）；成本层级与推理力度是独立设置。内置 mini_swe 与 pi sandbox agent 转发层级参数，无法转发 plugins 的 agent 会拒绝显式层级而非静默使用默认值。
+OpenRouter 内部使用的基准评测工具外部化版本，用于在基础设施上规模化运行基准测试并快速迭代。通过 bun 安装运行，命令行指定基准（如 gpqa_diamond）、模型与 limit 参数执行评测；支持通过 --cost-tier 选择路由成本档位（low/medium/high），配合 Jev 路由插件及 openrouter/auto、openrouter/auto-beta 使用。运行需配置 OPENROUTER_API_KEY，改进提案需参照 CONTRIBUTING.md，安全问题按 SECURITY.md 私下报告。
 
 ## 筛选速览
 
@@ -20,24 +20,22 @@ OpenRouter 将其内部基准测试框架开源以保持透明：把各类基准
 
 ## 能力要点
 
-- bun run bench CLI 指定基准/模型/条数运行评测
-- Jev Router 成本层级（low/medium/high）经 plugins 传递
-- --cost-tier 兼容 openrouter/auto 与 auto-beta 的各自 plugin ID
-- mini_swe agent 与 pi sandbox agent 转发成本层级参数
+- 支持指定基准、模型与 limit 的命令行评测运行
+- 路由成本档位（low/medium/high）选择并下发对应插件参数
+- 成本档位与 reasoning effort 为相互独立的设置
 
 ## 适用场景
 
-- 在 OpenRouter 上规模化运行移植后的 LLM 基准测试
-- 按成本层级对比不同路由配置的模型表现
-- 对 SWE Atlas / Deep SWE 类任务运行 agent 基准
+- 在 OpenRouter 基础设施上规模化复现 LLM 基准测试
+- 对比不同成本档位下路由模型的评测结果
+- 对当前 live 路由策略或指定实验配置进行基准评估
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:LLM 评测/基准测试
 
 ## 证据(README 行号)
 
-> L1: # OpenRouter Benchmark Harness
 > L3: OpenRouter's internal benchmarking harness, externalized for transparency. We port benchmarks here so we can run the
 > L7: OPENROUTER_API_KEY=... bun run bench -- --benchmark gpqa_diamond --model openai/gpt-4o-mini --limit 5
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `4e7ab2134564` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ed2dd9c06d4f` · [字段定义](../../DATASET.md)*

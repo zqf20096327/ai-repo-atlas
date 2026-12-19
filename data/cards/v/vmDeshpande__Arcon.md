@@ -2,15 +2,15 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vmDeshpande/Arcon) · 个人维护
 
-**本地优先的认知架构：构建有记忆与个性的持久数字伴侣**
+**本地优先的认知架构框架，构建有记忆与人格的持久数字伴侣**
 
-用 TypeScript/Node.js 与 Python 构建的认知架构，目标是搭建可长期记忆、学习并维持身份的数字伴侣。机制上把记忆、情感、个性、体验、推理拆为独立模块：SQLite 存储带生命周期状态的长期记忆（置信度/重要度评分、冲突检测、超集谱系），认知层在生成前做意图分类与澄清路由，配合 Qwen3-4B + 自训 LoRA 做本地推理。限制：积极开发中，预期破坏性变更；语义向量检索、语音、桌面应用仍在规划。
+以 TypeScript monorepo 形式提供的认知架构，将长期记忆（SQLite 存储、生命周期状态、置信度/重要度评分、冲突与重复检测）、实体知识图谱、人格（身份/情绪/心情/兴趣）、经验反思与意图分类等实现为独立组件，围绕 Qwen3-4B + 自有 LoRA 的本地推理服务（FastAPI）运行聊天。核心认知系统经 543 项自动化测试验证，开发当前处于暂停状态，桌面 UI 不在范围内。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 记忆生命周期（6 状态）与置信度/重要度评分、超集谱系保留
-- 认知核心：意图分类、策略决策、澄清路由，生成前处理
-- 本地优先：SQLite 存储 + Qwen3-4B LoRA 推理，无需云端
-- 反思引擎异步从体验中提议记忆变更，全程可审计
+- 长期记忆生命周期管理（ACTIVE/OBSOLETE/CONTRADICTED/SUPERSEDED 等 6 态）
+- 实体知识图谱与可审计记忆（来源/置信度/重要度/证据计数）
+- 认知核心：意图分类、策略决策、上下文不足时的澄清路由
+- 本地推理验证：Qwen3-4B + Arcon V1 LoRA，RTX 3050 上端到端可用
 
 ## 适用场景
 
-- 搭建不遗忘、可积累关系的长期个人 AI 伴侣
-- 研究模块化认知架构（记忆/情感/个性分离）的实现
-- 在本地硬件上运行带持久记忆的对话系统
+- 构建长期记住我偏好与项目背景的本地数字伴侣
+- 研究将记忆、情绪、人格拆分为独立模块的认知架构
+- 在本地离线环境下运行带持久记忆的对话实体
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `Agent 框架` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > **A local-first cognitive architecture for building a persistent digital companion.**
-> L39: **Arcon is an experiment in building those systems as independent architectural components instead of hiding everyt
+> L43: The long-term vision of Arcon is to create a persistent digital companion capable of:
 > L122: The runtime never returns raw context as a response. The model remains responsible for natural-language understand
-> L313: |**memory**|SQLite repositories, memory pipeline, retrieval, reflection, entity graph|
+> L311: |**ai**|Chat orchestration, cognitive core, prompt generation, inference provider|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `bb67773ad04b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a52e79f131af` · [字段定义](../../DATASET.md)*

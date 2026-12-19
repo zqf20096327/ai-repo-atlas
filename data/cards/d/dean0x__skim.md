@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
 
-**为编码 agent 优化上下文的 CLI：压缩代码、测试与 git 输出以省 token**
+**为编码 agent 压缩代码与命令输出的上下文优化 CLI**
 
-用 Rust 编写的命令行工具，面向使用 AI 编码 agent 的开发者：基于 tree-sitter 对 18 种语言做 AST 解析，以 6 种变换模式剥离实现细节、保留结构签名；同时压缩测试、构建、lint、包管理器与 git 输出，并按 token 预算自动级联选择压缩强度。`skim init` 为 Claude Code、Codex、Cursor 等安装 PreToolUse/PostToolUse 钩子改写命令、在运行后压缩输出，并向多个 agent 的配置文件写入使用指引。
+用 Rust 编写的上下文优化 CLI：基于 tree-sitter 的 AST 解析覆盖 18 种语言，提供 6 种转换模式（结构/签名/类型等，缩减 15-95%）与 token 预算级联；`skim init` 为 Claude Code、Codex、Cursor 等 agent 安装 PreToolUse/PostToolUse 钩子，重写 `cat`、`grep`、测试与 lint 命令并压缩输出；另支持 git diff 的 AST 感知渲染。回退策略为结构化解析→正则→原样透传。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 18 种语言的 AST 解析，6 种变换模式（15-95% 缩减）
-- token 预算级联自动选择压缩强度
-- 为 Claude Code/Codex/Cursor 等 10+ agent 安装钩子与使用指引
-- 测试/构建/lint/git 输出的结构化压缩，带三层降级
+- 18 种语言的 AST 解析与 6 种精简模式（15-95% 缩减）
+- token 预算级联自动选择适配预算的模式
+- PreToolUse/PostToolUse 钩子重写并压缩命令输出
+- git diff 的 AST 感知渲染与码量护栏
 
 ## 适用场景
 
-- 让编码 agent 在有限上下文窗口内理解整个代码库架构
-- 压缩 cargo test/pytest 等命令输出，减少 agent 消耗的 token
-- 查看 AST 感知的 git diff，只保留变更相关上下文
+- 把大型代码库压缩后放入单次 LLM 提问做架构问答
+- 给 Claude Code 等 agent 安装钩子自动节省上下文 token
+- 压缩测试、构建、lint 与包管理器输出中的噪声
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+ · 领域:开发者工具/LLM 上下文优化
 
 ## 证据(README 行号)
 
-> L1: # Skim: The Most Intelligent Context Optimization Engine for Coding Agents
-> L53: ### Command Rewriting (`skim init`)
+> L16: **Context capacity is not the bottleneck. Attention is.** Every token you send to an LLM dilutes its focus. Researc
+> L65: ### After-Run Compression (Claude Code auto mode)
 > L76: `skim init` adds instructions for code reads and for when to use `skim search` or `rg`.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `23666a597a22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `83d8bf694f3b` · [字段定义](../../DATASET.md)*

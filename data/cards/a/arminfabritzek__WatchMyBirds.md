@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/arminfabritzek/WatchMyBirds) · 个人维护
 
-**从摄像头实时检测与分类鸟类的自托管监控应用**
+**观鸟爱好者：本地部署的鸟类实时检测与物种识别站**
 
-面向观鸟与生态监测的自托管应用：读取 USB 摄像头或 RTSP/IP 摄像头视频流，经多阶段 AI 流水线（检测+分类）实时识别鸟类，提供活动模式与物种统计分析仪表盘、WebRTC 低延迟直播（经 go2rtc 中继）、物种百科（Wikipedia 描述）、检测复核队列与 ONVIF 摄像头发现/PTZ 控制。支持 Docker 一条命令部署，也提供树莓派预构建系统镜像（AP 热点首次配置）。全部本地运行，检测数据不出设备。树莓派 4 上单鸟完整周期约 10-11 秒，树莓派 5 约 1.5-2 秒。
+把摄像头加树莓派或任意 Docker 主机变成自托管观鸟站：对视频流循环运行鸟类目标检测器，检测到的鸟再送入物种分类器（默认 iNaturalist 分类器，964 个鸟类分类单元，可选 WMB ONNX 模型），结果与原图存入本地 SQLite。浏览器中人工审核确认/纠正建议，可按地理位置与季节加权物种建议，提供活动统计、最佳照片排行、浏览器内更新与 USB 备份。检测与识别全部本地运行，无云账号。Pi 镜像自 v0.5.16 起未在 Pi 硬件上实测，仅在 Docker（含 arm64）中测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多阶段 AI 流水线：YOLOX-S 检测 + 分类器的实时鸟类识别
-- Docker 一条命令部署；树莓派 4/5 预构建 appliance 镜像
-- WebRTC 低延迟直播、ONVIF 发现与 PTZ 控制、分析仪表盘
-- 完全本地运行，检测数据不离开设备
+- 检测+分类两级流水线，默认分类器覆盖 964 个鸟类分类单元
+- Pi 镜像开机即用（手机设置 WiFi），或 git clone + docker compose 部署
+- 人工审核队列、训练数据导出、Telegram/MQTT/Home Assistant 集成
+- WebRTC 低延迟实况、ONVIF 发现、PTZ 与自动转向检测鸟
 
 ## 适用场景
 
-- 在后院喂鸟点用树莓派做长期鸟类监测
-- 生物多样性观察与公民科学记录
-- 生态研究或教学项目中搭建低成本野生动物监控
+- 在自家喂食器前记录来访鸟类并建立物种清单
+- 后院生物多样性观察与长期野生动物监测
+- 教学或生态科研项目中的低成本监测方案
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L37: - 🎯 **Real-time detection** — Multi-stage AI pipeline (detection + classification)
-> L5:  AI-powered bird detection and classification from live camera streams
+> L36:  🐦 Spots and names birds A bird detector and a species classifier with 964 bird taxa watch the camera around the cl
+> L169: In every detection cycle, an object detector looks for birds in the current
+> L171: by default the iNaturalist
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `235300fb7b36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `74bea7e4eea0` · [字段定义](../../DATASET.md)*

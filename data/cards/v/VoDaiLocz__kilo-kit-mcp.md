@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VoDaiLocz/kilo-kit-mcp) · [官网](https://glama.ai/mcp/servers/VoDaiLocz/kilo-kit-mcp/) · 个人维护
 
-**MCP 服务器与监督引擎：为 AI 编码 agent 加治理护栏**
+**给 AI 编码代理加治理护栏的 MCP 服务器：规划、记忆与完成前校验**
 
-面向 AI 编码助手（GitHub Copilot、Cursor、Windsurf、Claude Code、Gemini CLI）的 Model Context Protocol (MCP) 服务器，通过 stdio/JSON-RPC 接入各 MCP 兼容客户端。核心机制包括 C4 五门生命周期（探测、推理、审批、守卫执行、验证反思）、未读文件修改的协议级拒绝（Grounding Lock）、连续相同动作 3 次触发熔断、SQLite FTS5 BM25 跨会话记忆，以及 20/80 智能截断。提供 24 个 MCP 工具与 180 个技能目录，通过 npx 或 npm 全局安装。
+一个以 Node.js 运行的 MCP 服务器，作为宿主编码代理（Cursor、GitHub Copilot、Claude Code、Gemini CLI、Windsurf 等）与代码库之间的监督层：提供 26 个 MCP 工具与 182 个内置技能，实施 C4 五门生命周期（探查→推理→审批→受控执行→验证反思）、未读文件禁止写入、3 次重复动作后熔断、SQLite FTS5 BM25 跨会话记忆，以及自动将解决经验合成为 SKILL.md。支持 4 级任务分级，Tier 3 强制人工检查点。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- C4 五门生命周期与 4 层任务分级执行路径
-- 协议级拒绝未读文件修改、3 次重复动作熔断等监督护栏
-- SQLite FTS5 BM25 跨会话持久记忆（亚毫秒检索）
-- 24 个 MCP 工具与 180 个内置技能，含技能自动合成
+- 26 个 MCP 工具与 182 个内置技能，经 kilo_get_skill 模糊别名加载
+- Pre-Flight Grounding Lock：未读文件在协议层拒绝修改
+- 熔断器在 3 次连续相同动作后停止执行并要求根因分析
+- SQLite FTS5 BM25 跨会话持久记忆，Gate 5 反思自动合成新技能
 
 ## 适用场景
 
-- 为 Cursor/Copilot/Claude Code 等 MCP 客户端加编码护栏，防止盲改与无限循环
-- 让编码 agent 跨会话记住已验证的修复与架构决策
-- 在完成前强制执行测试与 Playwright 验证
+- 给 Claude Code / Cursor 等 MCP 客户端加护栏，阻止盲改与循环重试
+- 让代理跨会话记住架构决策与已验证的修复方案
+- 对数据库迁移、鉴权等高风险变更强制人工检查点
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: Kilo-Kit is an enterprise-grade Model Context Protocol (MCP) server and supervisor engine that transforms raw LLM c
-> L73: [ Host AI Agent: Cursor / Copilot / Windsurf / Claude / Gemini ]
+> L18: Kilo-Kit is an enterprise-grade Model Context Protocol (MCP) server and supervisor engine that transforms raw LLM c
+> L99: Kilo-Kit integrates natively into any MCP-compliant editor or CLI agent.
+> L136: ## 🧰 MCP Tools Suite (26 Tools)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `43ef10b0e174` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fd7e7bd8a7fa` · [字段定义](../../DATASET.md)*

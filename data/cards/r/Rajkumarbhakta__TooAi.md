@@ -2,9 +2,9 @@
 
 ⭐ 29 · Kotlin · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Rajkumarbhakta/TooAi) · 个人维护
 
-**离线端侧 AI 功能集合的 Android 应用**
+**离线 Android 端 AI 工具箱：本地聊天/改写/扫描/抠图**
 
-基于 Kotlin 与 Jetpack Compose 构建的 Android 应用，离线运行多种端侧机器学习功能：通过 LiteRT-LM 运行时在设备上运行大语言模型并对话（需 Android 12+）、摄像头扫描文档、图片文字识别、条码/二维码扫描解码、图像分割抠图；识别能力来自 Google ML Kit，LLM 部分使用 Google AI Edge SDK。采用 MVVM 架构与 Repository 模式，以 Android 工程源码形式提供，README 未给出安装包下载或构建命令。所有功能无需联网即可在设备上使用。
+一个离线优先的 Android 应用，集成多个端上 AI 功能：基于 LiteRT-LM 在手机本地运行小型开放模型进行聊天与全文改写（润色/摘要/校对），并用 ML Kit 实现文档扫描、条码识别、OCR 文字识别与主体分割抠图、贴纸制作。用户需自行导入 .task 或 .litertlm 模型文件，应用不内置模型。无账号、无广告、无分析上报，数据留存本地。支持 APK 下载或 Gradle 源码构建，AI 功能要求 Android 12+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 设备上离线运行 LLM 并对话（LiteRT-LM 运行时，需 Android 12+）
-- 文档扫描、图片文字识别、条码/二维码扫描（ML Kit）
-- 图像分割移除图片背景
-- 全部功能离线在设备上运行
+- LiteRT-LM 端上运行 Gemma 3、Qwen2.5 等小模型，支持 CPU/GPU 与飞行模式
+- AI Writer 系统级文本改写：任意应用选中文本后润色/摘要/校对并回写
+- ML Kit 实现文档扫描（导出 PDF）、OCR、条码扫描与背景移除
+- 无账号/广告/分析，模型文件由用户自行导入
 
 ## 适用场景
 
-- 在没有网络的设备上与本地大语言模型对话
-- 扫描纸质文档并提取图片中的文字
-- 扫描和解码条码与二维码
-- 对图片做背景移除的图像分割
+- 无网络环境下在手机上与本地模型对话
+- 在任何应用中选中文本直接改写或摘要
+- 扫描单据并保存为 PDF、从照片提取文字
+- 给照片去除背景并制作贴纸
 
 ## 场景标签
 
-`聊天机器人` `OCR` `目标检测` · 领域:对话与助手
+`OCR` `聊天机器人` `AI 写作` `图像视频处理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: - **Run LLM models on device**: Chat offline with large language models (Requires Android 12+).
-> L9: - **Text Recognition**: Extract text from images.
-> L35: - Google AI Edge SDK : Tools to build and deploy on-device machine learning.
+> L5: **AI that never leaves your phone.** TooAi is an offline-first Android toolkit: chat with a language
+> L31: Import a model file and chat with it entirely on the device. TooAi runs on LiteRT-LM, so small open
+> L88: - Every AI feature runs on the device
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a4ae762ca78e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8efc9451c0be` · [字段定义](../../DATASET.md)*

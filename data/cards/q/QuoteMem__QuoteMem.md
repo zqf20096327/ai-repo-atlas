@@ -1,10 +1,10 @@
 # QuoteMem/QuoteMem
 
-⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 组织维护 · 中文 README
 
-**为 AI agent 提供保留原文引用的可审计长期记忆服务**
+**为 AI 代理提供带引用溯源的本地长期记忆 MCP 服务器**
 
-一个本地运行的长期记忆服务：每个记忆条目绑定原文的字节区间引用，更新时保留旧版本并标记 past；遗忘请求会从读取中隐去相关内容、写入墓碑并对后续新增事实做校验，防止被遗忘的事实重新写入。写入流程包括模型提取事实、程序校验引用与时间、按向量相似度与 BM25 检索待比较记忆、评审模型裁决更新。数据存于两个 SQLite 文件，支持 HTTP API 与 MCP 访问，多个用户的数据相互隔离。
+以本地 MCP 服务器形式为 Claude Code、Codex CLI、Cursor 等 AI 工具提供统一长期记忆：将对话转为短陈述并保存原文引用，事实变更保留旧版本，遗忘请求从检索中移除并记录防回归。提供 npm 与 PyPI 安装、Windows/macOS 桌面应用、记忆控制台与 HTTP API，支持多用户隔离与加密照片存储。默认使用 DashScope 密钥，可选本地嵌入运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条记忆绑定字节区间的原文引用，可回溯出处
-- 更新保留旧版本（past 状态）并建立版本链接
-- 遗忘机制：隐去原文、写墓碑、拦截后续重写
-- 检索采用向量相似度与 BM25 双重排序
+- 每条记忆保存来源原话引用，可回溯到原始对话
+- 事实更新保留历史版本，遗忘操作记录防再次出现
+- 本地 MCP 服务器 + 桌面应用 + HTTP API 三种使用形式
+- 保存前默认遮蔽密钥、邮箱与电话号码
 
 ## 适用场景
 
-- 为多个 AI 编码助手共享同一份本地长期记忆
-- 需要记忆变更历史可审计可回放的 agent 应用
-- 要求用户请求遗忘后事实确实不再出现的使用场景
+- 让多个 AI 编码工具共享同一份长期记忆
+- 核验 AI 回答中记忆内容对应的原始出处
+- 要求遗忘的事实不再出现在检索结果中
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: QuoteMem is a long-term memory service for AI agents that keeps the exact words behind every memory.
-> L25: QuoteMem is one local service with one data folder. Every tool and every
+> L7: QuoteMem gives your tools one local, long-term memory. It keeps the exact
+> L120: QuoteMem turns a conversation into short statements in English. It checks
+> L162: Connect Claude Code, Codex CLI, Cursor, OpenCode, Gemini CLI, Cline, goose,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `72b4ff0356a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5d219b504bc4` · [字段定义](../../DATASET.md)*

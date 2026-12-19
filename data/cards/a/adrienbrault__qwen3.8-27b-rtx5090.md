@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/adrienbrault/qwen3.8-27b-rtx5090) · 个人维护
 
-**在 2×RTX 5090 上服务 Qwen3.8-27B 的配置与测量记录**
+**在 2×RTX 5090 上以 vLLM 服务 Qwen3.8-27B 的配置与实测记录**
 
-面向本地推理的配置档案（recipe card）：以 vLLM v0.31.0 加补丁链、FlashInfer 0.7.0.post1 在两张 RTX 5090 上运行 NVFP4 量化的 nvidia/Qwen3.8-27B，262,144 token 窗口、NVFP4 KV 缓存、MTP 3-token 投机解码，目标负载为少量并发的长上下文编码 agent。仓库提供启动脚本、补丁、镜像构建脚本与解码/预填充/KV 池/功耗的测量数据，KV 池后接 16 GiB 内存与 300 GB 磁盘两级分层；测量均来自单台机器在标注日期的结果目录。
+该仓库提供在两张 RTX 5090 上用 vLLM v0.31.0（附补丁链）与 FlashInfer 服务 NVFP4 量化 Qwen3.8-27B 的启动脚本、打补丁的引擎构建与基准测量。配置含 262,144 token 窗口、NVFP4 KV 缓存分三级（GPU/16GiB 主机内存/300GB 磁盘）、检查点自带 MTP 头 3 token 投机解码。README 记录单流与 16 并发的解码/预填充吞吐、TTFT、工具评测与 GSM8K 分数，并说明测量方法。目标负载为少量并发的长上下文编码 agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- vLLM v0.31.0 + patches-v0310 补丁链 + FlashInfer 的完整服务配置
-- NVFP4 KV 缓存（每卡 15.90 GB，1,490,437 token）与两级 KV 分层（16 GiB 内存 + 300 GB 磁盘 LRU）
-- MTP 3-token 投机解码，接受率 0.46-0.68
-- 解码/预填充/TTFT/容量算术均有可溯源的测量记录
+- 提供带补丁链的 vLLM v0.31.0 服务镜像与启动/构建脚本
+- NVFP4 KV 缓存三级分层：GPU 池 1,490,437 token + 16 GiB 主机内存 + 300 GB 磁盘（LRU 驱逐）
+- 检查点自带 MTP 头投机解码（3 draft tokens，接受率 0.46–0.68）
+- 记录单流与 16 并发的解码/预填充吞吐、TTFT 与 GSM8K/tool-eval 实测数据
 
 ## 适用场景
 
-- 复现双 RTX 5090 上 Qwen3.8-27B 的服务部署
-- 为本地长上下文编码 agent 选择 KV 池与并发容量参数
-- 参考 NVFP4 量化与投机解码在消费级 GPU 上的性能数据
+- 在双 RTX 5090 上本地部署 Qwen3.8-27B 服务编码 agent
+- 参考其启动脚本与补丁链复现相同的推理配置
+- 查找该硬件下长上下文并发的吞吐与容量基准数据
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: Serving configuration, vLLM patches, launch scripts and measurements for Qwen3.8-27B, served as nvidia/Qwen3.8-27B-N
 > L43: - Weights nvidia/Qwen3.8-27B-NVFP4, image `vllm-qwen38:v0310-r27c-A_S-BA4-L1a-ubplan` (vLLM v0.31.0, patches-v0310/
-> L65:  - patches-v0310/README.md describes the four builds behind the served image; scripts/build-served-image.sh builds 
+> L55: - **Engine**: vLLM v0.31.0 with the patches-v0310/ chain (0101 to 0162; PORT-STATUS.md says what each v0.29 patch b
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `05a7216ce109` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `686c782db789` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xiaofengShi/SPAR) · [官网](https://arxiv.org/abs/2507.15245) · 个人维护 · 中文 README
 
-**面向学术检索的多智能体 LLM 框架：查询分解与引文感知搜索**
+**多智能体学术论文检索框架，含 SPARBench 评测数据集**
 
-SPAR 是基于 LLM 多智能体的学术论文检索框架，组合 RefChain 式查询分解、查询演化、引文感知探索与多轮重排序，提供网页界面与命令行服务接口两种使用方式，可接入 ArXiv、OpenAlex、PubMed 等来源。附带 SPARBench 专家标注数据集用于评测。通过环境变量配置 OpenAI 与 Serper 等 API key，也可经 local_request_v2.py 配置本地模型；可选下载 403 MB 的 arXiv 元数据缓存（解压后 2.16 GB SQLite）加速检索，无缓存时回退到实时学术 API。
+SPAR 是一个基于 LLM 多智能体的学术检索框架，机制包括 RefChain 查询分解、查询演化、引用网络探索与多层重排序；配套 SPARBench 数据集提供专家标注的相关性标签用于系统评测。面向需要学术文献检索与检索方法评测的研究者。安装通过 pip 安装 requirements 后配置 API key 或本地模型运行，可选下载 Hugging Face 上的 403 MB 学者元数据 SQLite 缓存加速，可选安装 Graphviz 可视化检索树。提供 Web 界面与服务脚本两种运行方式，MIT 许可，由 BAAI 的 Xiaofeng Shi 维护。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SPAR 是基于 LLM 多智能体的学术论文检索框架，组合 RefChain 式
 
 ## 能力要点
 
-- 查询分解、查询演化、引文网络追踪与多层重排序的检索管线
-- SPARBench 专家标注相关性评测数据集
-- 可选本地 SQLite 缓存（112,581 条记录）加速检索
-- 支持本地模型配置以降低 API 成本
+- RefChain 查询分解 + 查询演化 + 引用感知探索 + 重排序的检索流水线
+- SPARBench 专家标注相关性标签数据集用于评测
+- 可选本地 SQLite 元数据缓存（112,581 条记录）加速检索
+- Web 界面支持实时结果与检索树可视化、JSON 导出
 
 ## 适用场景
 
-- 用多智能体检索管线查找并重排相关学术论文
-- 在网页界面中交互式执行学术搜索并导出 JSON 结果
-- 用 SPARBench 数据集评测学术检索效果
+- 学术论文检索：多源（ArXiv/OpenAlex/PubMed）搜索与引用网络追踪
+- 对学术检索系统做系统化评测（SPARBench 基准）
+- 可视化检索过程树图用于分析检索策略
 
 ## 场景标签
 
-`多智能体` `科研工具` `模型评测` · 领域:Agent 开发
+`多智能体` `模型评测` `RAG` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: SPAR is a multi-agent scholarly retrieval framework that combines RefChain-based
-> L12: query decomposition, query evolution, citation-aware exploration, and
 > L13: re-ranking. The accompanying **SPARBench** dataset provides expert-annotated
+> L39:  - For local models, refer to `local_request_v2.py` to configure `MODEL_CONFIGS`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `acd96f748b92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `11aed94f7837` · [字段定义](../../DATASET.md)*

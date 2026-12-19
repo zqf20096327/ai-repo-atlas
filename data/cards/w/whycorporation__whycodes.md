@@ -1,16 +1,16 @@
 # whycorporation/whycodes
 
-⭐ 30 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/whycorporation/whycodes) · [官网](https://why.codes) · 组织维护 · 中文 README
+⭐ 30 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/whycorporation/whycodes) · [官网](https://why.codes) · 组织维护
 
-**Rust 编写的终端编码 agent，支持多模型提供方**
+**终端里的多供应商编码 Agent，Rust 编写，TUI/CLI 双形态**
 
-单二进制终端编码 agent：读写编辑文件、执行命令、搜索工作区，通过多轮工具调用驱动 LLM，提供全屏 TUI 与机器可读的一次性 CLI 两种模式。支持 Anthropic、OpenAI、Ollama、vLLM、LM Studio 等多种提供方及任意 OpenAI 兼容端点，可运行中切换。特性含多 agent/swarm 并行、持久化会话与分支、MEMORY.md 跨会话记忆、MCP/LSP 接入、headless JSON 输出与审批/沙箱安全机制。Windows 命令可不经 WSL 运行。
+以单个原生二进制发布的终端编码 Agent：读取、写入、编辑文件，运行命令，搜索工作区，并通过多轮工具调用驱动 LLM，提供全屏 TUI 与机器可读的一次性 CLI 两种形态。支持多个托管 API 与本地模型服务器，可按运行或会话中途切换供应商；会话可持久化、分支与恢复，带跨会话记忆与可选代码索引；支持 MCP 服务器、LSP、审批模式与可选 OS 沙箱。安装途径含脚本、Homebrew、Cargo 与源码编译。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一原生二进制，Linux --version 1.4 ms，空闲 TUI 零帧重绘
-- 多提供方接入：托管 API、本地模型服务器及任意 OpenAI 兼容端点，运行中可切换
-- 持久化会话可分支/恢复，MEMORY.md 与语义记忆、可选代码索引
-- MCP 服务器、LSP 语言服务器、技能、shell 插件扩展机制
+- 单原生二进制，搜索在进程内完成，Windows 无需 WSL
+- 多供应商接入：托管 API、本地模型服务器或任意 OpenAI 兼容端点
+- 会话持久化、分支恢复与跨会话记忆（MEMORY.md、语义召回）
+- MCP、LSP、技能、插件与 Rust/TypeScript SDK 扩展
 
 ## 适用场景
 
-- 在终端里让 AI agent 读写代码、跑测试完成开发任务
-- 本地模型（Ollama/vLLM/llama.cpp）驱动的离线编码助手
-- CI 中以 headless JSON 输出批量运行 agent 任务
+- 在终端里让 AI 代理完成代码搜索、编辑与测试运行
+- 在无 API key 环境下通过 Ollama 等本地模型使用编码代理
+- 在 CI 中以 JSON/NDJSON 输出无头运行编码任务
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: WhyCodes reads, writes and edits files, runs commands, searches the workspace
-> L13: and drives an LLM through multi-turn tool use — in a full-screen TUI or as a
-> L14: machine-readable one-shot CLI. It focuses on a small native footprint, an
+> L13: **A fast, provider-independent coding agent for the terminal, written in Rust.**
+> L16: and drives an LLM through multi-turn tool use — in a full-screen TUI or as a
+> L164: |**Agents**|`build` (full access), `plan` and `ask` (read-only), and `whycodes`, which explains and repairs its ow
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `46c333e7a303` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fa4c4e1a5706` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cyanheads/ntfy-mcp-server) · [官网](https://www.npmjs.com/package/ntfy-mcp-server) · 个人维护
 
-**让 AI agent 通过 MCP 收发管理 ntfy 推送通知的服务器**
+**让 MCP 客户端发送与管理 ntfy 推送通知的服务器**
 
-基于 TypeScript/Bun 的 MCP 服务器，向 AI agent 暴露 4 个工具与 1 个资源：发布/更新 ntfy 通知、清除/删除已发通知（需用户确认）、按时间窗和过滤器拉取主题消息快照、查询 emoji 标签短码。支持 stdio 与 Streamable HTTP 两种传输，可插拔认证（none/jwt/oauth）与存储（内存/文件/Supabase/Cloudflare），含 SSRF 防护、重试与分页机制。面向在 Claude Desktop、Cursor、VS Code 等 MCP 客户端中使用通知能力的开发者和 agent 场景，公共 ntfy.sh 无需账号即可用。
+基于 TypeScript 的 MCP 服务器，把 ntfy 推送通知服务接入支持 MCP 的 AI 客户端：提供发布/更新消息、清除/删除消息、轮询主题缓存消息、查询 emoji 标签短码四个工具及一个主题快照资源。支持 stdio 与 Streamable HTTP 传输、多服务器鉴权（bearer/basic）、敏感操作前用户确认、类型化错误码与配额上报，附带面向 agent 的使用技能文档。公网 ntfy.sh 无账号即可使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 4 个工具：发布/更新、清除/删除（带用户确认）、消息拉取、emoji 标签查询
-- 支持 stdio 与 Streamable HTTP 传输，认证与存储可插拔
-- 类型化错误码、分页游标与截断提示，便于 agent 分支处理
-- base_url 覆盖可选 SSRF 防护（NTFY_BLOCK_PRIVATE_HOSTS）
+- 4 个工具：发布/管理/轮询消息与 emoji 标签查询
+- stdio 与 Streamable HTTP 双传输，可插拔鉴权（none/jwt/oauth）
+- 敏感操作（清除/删除、email/call/动作按钮发布）前强制用户确认
+- 类型化错误原因码与每日配额（limit/remaining）上报
 
 ## 适用场景
 
-- 让 AI agent 在任务完成或异常时向手机推送通知
-- agent 拉取 ntfy 主题近期消息做状态检查
-- 在自托管 ntfy 服务器的受保护主题上发送带认证的通知
+- 让 Claude Code 等客户端代为向手机发送提醒推送
+- 通过对话查询与重放某主题的历史通知
+- 为 agent 搭建带确认机制的通知动作通道
 
 ## 场景标签
 
- · 领域:AI 工具集成/通知
+ · 领域:LLM 基础设施/MCP 工具服务
 
 ## 证据(README 行号)
 
 > L2:  Send, manage, and replay ntfy push notifications via MCP. STDIO or Streamable HTTP.
-> L19: |`ntfy_publish_message`|Send or update a push notification on an ntfy topic.|
-> L68: Built on `@cyanheads/mcp-ts-core`: stdio and Streamable HTTP transports, pluggable auth (`none` / `jwt` / `oauth`),
+> L13: Push notifications to your phone or desktop through ntfy. Publish, update, and manage notifications, poll a topic's
+> L80: Built on `@cyanheads/mcp-ts-core`: stdio and Streamable HTTP transports, pluggable auth (`none` / `jwt` / `oauth`),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `175848918df0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8cc963f346f6` · [字段定义](../../DATASET.md)*

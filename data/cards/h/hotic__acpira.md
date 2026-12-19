@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护 · 中文 README
 
-**跨多个编码 Agent 的原生工作台（Rust 内核，基于 ACP）**
+**为 coding agent 提供的本地工作台：统一运行与管理多个 agent**
 
-以 Rust 编写、基于 ACP 的编码 Agent 工作台：既以官方登录与自有 harness 运行 Claude Code、Codex、Kimi Code 等 CLI Agent，也提供内置 Agent，可接任意 OpenAI/Anthropic 兼容端点执行读改代码、运行命令、搜索与规划。同一引擎驱动桌面应用、VS Code/Cursor/IntelliJ 插件与配对的 iPhone 应用；支持 @名 跨 Agent 委派、热插拔自扩展插件（逐版本确认可回滚）、SSH 远程目录与设备配对。桌面版目前提供 macOS/Windows 构建，iPhone 应用测试中未上架，Linux 桌面构建未发布。
+基于 ACP 协议、Rust 编写的编码 agent 工作台：通过各厂商官方 CLI 运行 Claude Code、Codex、Kimi Code 等外部 agent，保留其自身 harness；对仅有模型 API 的场景提供内置 agent（读文件、改代码、执行命令、联网搜索、规划）。同一引擎支持桌面应用、VS Code/Cursor/IntelliJ 插件及 iOS/Android 配对手机端。提供插件系统（agent 可自写插件、逐版本确认回滚）、@提及跨 agent 委派、SSH 远程与扫码配对。桌面端 macOS/Windows/Linux 提供 Releases 下载。
 
 ## 筛选速览
 
@@ -20,18 +20,17 @@
 
 ## 能力要点
 
-- 同一引擎驱动桌面应用、VS Code/Cursor/IntelliJ 插件与 iPhone 应用
-- 内置 Agent 可接任意 OpenAI/Anthropic 兼容端点，CLI Agent 经 ACP 保留自有 harness
-- @名 跨 Agent 委派与 Team 模式，技能/MCP/Hooks 全局共享
-- 热插拔插件：可添加工具、面板、主题乃至整个 Agent，逐版本确认可回滚
-- SSH 远程目录与无账号端到端加密的 iPhone 设备配对
+- 通过 ACP 连接 Claude Code/Codex 等 CLI，保留各 agent 自身工具与上下文管理
+- 内置 agent 支持任意 OpenAI/Anthropic 兼容端点
+- 自扩展插件系统：agent 可起草插件，用户确认后即时生效、可回滚
+- 桌面/IDE 插件/手机端共用同一引擎，SSH 远程与扫码配对免账号
 
 ## 适用场景
 
-- 在一个界面里统一运行与切换多个编码 Agent CLI
-- 给仅有 API 的模型使用内置 Agent 日常工作流
-- 通过 iPhone 远程驱动电脑上的会话、审批与终端
-- 用文件夹式插件为 Agent 增加工具或自定义 Agent
+- 在同一界面中管理多个编码 agent 的会话与执行记录
+- 用手机扫码远程批准/追加电脑上的 agent 任务
+- 为只有模型 API 的场景运行内置编码 agent
+- 通过插件为 agent 添加工具、hooks 与专属 agent
 
 ## 场景标签
 
@@ -39,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: Acpira is built on ACP with a Rust core. It runs Claude Code and Codex on your own login and their own harness, or 
-> L17: - **An agent of its own.** The built-in agent reads, edits, runs commands, searches the web, and plans with any Ope
-> L87: Acpira connects to agent CLIs through ACP and keeps model calls and execution in the selected agent. Claude Code, C
+> L9: **A native workbench for coding agents.**
+> L89: Acpira connects to agent CLIs through ACP and keeps model calls and execution in the selected agent. Claude Code, C
+> L125: The **Acpira** agent is built in and needs only a model endpoint and its key; see Built-in agent. Other agents are
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `81918979f06c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a30b2a0b624e` · [字段定义](../../DATASET.md)*

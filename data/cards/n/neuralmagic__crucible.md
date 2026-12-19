@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/neuralmagic/crucible) · [官网](https://neuralmagic.github.io/crucible/) · 组织维护
 
-**以 Starlark 声明任务图运行 agent 工作流与自动优化的引擎**
+**以 Starlark 任务图运行 agent 工作流的引擎**
 
-用 Rust 编写的 agentic 工作流引擎：以 Starlark 声明任务图，任务可以是 agent 轮次、命令、评测或引擎决策，编译为静态计划后在单一 Git 工作区内按依赖序执行，受成本/时间预算约束。提供两条通道：playbook 单次执行，autoresearch 将图放入优化循环（agent 提改动、judge 度量、保留或回滚）。配套控制平面含 Postgres、React UI、OIDC、Vault 与 MCP server，以 ghcr 镜像发布。领域代码可用任意语言，仅需 crucible.toml 与可执行命令。限制：任务集在编译期固定，图内任务级动态性不支持。
+将 agent 工作流声明为 Starlark 编写的任务图，编译为静态计划后在单一 Git 工作区内按依赖顺序执行，支持路由分支、revise 循环与成本预算（usd 或时间）终止。任务可为 agent turn、命令、评估或决策；通过 task.Call()/Watch() 调用既有 CI（GitHub Actions、GitLab、Tekton）。配套 crucible-controller 控制面（Postgres、HTTP API、React UI、OIDC、Vault、MCP server）与桌面应用 Crucible Playbooks。用 Rust 编写，需从源码构建或下载发布二进制。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Starlark 声明任务图，编译为静态计划后在单一 Git 工作区执行
-- autoresearch keep-or-discard 优化循环：提议→度量→保留或回滚
-- route() 运行时分支与 revise 有界返工循环
-- budget.usd 成本预算作为终止条件；自带控制平面（Postgres/OIDC/Vault/MCP）
+- Starlark 声明任务图，编译为静态 IR 计划执行
+- 支持 revise 循环、looping block 与运行时决策分支
+- budget.usd 成本预算作为一等内容，预算耗尽为终止态
+- task.Call/Watch 接入 GitHub Actions、GitLab、Tekton 并在图中实时展示
 
 ## 适用场景
 
-- 在无人值守循环中让 agent 反复改进代码仓库并用 judge 打分取舍
-- 以声明式图编排 agent、命令与评测任务并控制运行成本
-- 团队通过控制平面与 UI 管理多集群上的 playbook 运行
+- 构建提出-评估-保留的自主研究优化循环（autoresearch playbook）
+- 让 agent 打开 PR 并等待/读取既有 CI 的构建测试结果
+- 在集群上以成本预算运行多任务 agent 工作流并跟踪支出
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型评测` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Crucible runs agent work as a declared graph of tasks. You write the graph in Starlark. A
-> L18: - An **autoresearch** run puts the graph in an optimization loop. An agent proposes a change,
-> L109: - **An agent turn runs in a sandbox, not a graph pod.** The agent backend owns the sandbox
+> L5: **Crucible puts an agentic outer loop around the orchestration and CI you already run.**
+> L8: task can be an agent turn, a command, an evaluation, or a decision that the engine owns.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `c127f68d4a32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d8e2ed165b97` · [字段定义](../../DATASET.md)*

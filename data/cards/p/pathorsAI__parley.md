@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/pathorsAI/parley) · [官网](https://parley.tw) · 组织维护 · 中文 README
 
-**给销售/谈判通话做实时 AI 教练的本地优先 macOS/Windows 应用**
+**本地优先的 AI 会议笔记与谈判教练应用，提供实时话术建议**
 
-桌面会议助手：录制麦克风与系统音频双侧通话，实时转写并做说话人分离，会中按用户自定义模板给出教练提示与议程勾选，会后生成含承诺、行动项与交付评分卡的 debrief，并对全部历史做全文检索。本地优先，自带 API key，音频与转写直连用户配置的 STT/LLM 提供商（Claude、OpenAI、Gemini、Soniox、Deepgram 等），无遥测。内置本地 MCP 服务器提供 54 个工具，供 Claude、Claude Code、Cursor 等 MCP 客户端读取与回写会议数据；另含全系统语音输入、音频/文本导入、zh-TW 界面。macOS 与 Windows 提供安装包，也可从源码构建。
+面向销售与谈判场景的开源会议应用，覆盖 macOS、Windows、iOS 与 Android。会议前生成带议程的草稿，会议中输出实时转录与下一条建议话术（无机器人加入通话），会后提取承诺、待办与开放问题并关联音频；另提供任意应用内的语音输入。支持本地运行模型（whisper.cpp、Ollama）或云端登录同步，通过 MCP 暴露 54 个工具供 Claude、ChatGPT、Cursor 等读取会议内容。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双侧通话实时转写与说话人分离，会中教练提示与自动议程勾选
-- 会后 debrief：承诺、行动项、时间线与交付评分卡，生成一次即存档
-- 本地 MCP 服务器（54 个工具）供 Claude/Cursor 等客户端检索与接管分析
-- 本地优先、自带 key，音频与转写直连用户配置的提供商，无遥测
+- 会议中实时转录与下一条建议话术，无机器人加入通话
+- 通过 MCP 提供 54 个工具，供 Claude/ChatGPT/Cursor 读取会议
+- 本地优先：whisper.cpp/Ollama 本地模型或云端托管
+- 会后生成承诺、开放问题与行动项，逐条关联音频
 
 ## 适用场景
 
-- 销售/谈判通话中获取实时教练提示与会后复盘报告
-- 跨全部历史录音做全文检索，按客户文件夹归档管理
-- 让 Claude/Cursor 等 MCP 客户端读取并重新分析我的会议记录
-- 在全系统任意应用里用快捷键做语音输入
+- 销售/谈判通话中获得实时话术建议并保留完整笔记
+- 在任意应用中用语音代替键盘输入
+- 本地模式下无需账号与 API key 运行全部模型
+- 把会议记录接入 Claude 等 AI 客户端做后续处理
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: Parley does four things: **record, transcribe, analyze, search**. It captures both sides of a call, gives you a spe
-> L24: **Local-first, bring your own keys.** Audio and transcripts go directly to the STT and LLM providers *you* configur
+> L18: Open-source meeting notes and voice typing for Mac, Windows, iPhone and Android.
+> L29: - **During** — live transcript, the next line to say, the agenda ticked off. No bot joins the call.
+> L51: |Models|whisper.cpp, Ollama, or your own keys|Hosted, no keys|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `c9eeaf918c80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `110e10647547` · [字段定义](../../DATASET.md)*

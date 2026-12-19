@@ -2,9 +2,9 @@
 
 ⭐ 28 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/qyiun666/MemHop) · 个人维护 · 中文 README
 
-**面向 AI agent 的嵌入式长期记忆数据库（单 .meh 文件）**
+**给 AI agent 和 LLM 应用提供嵌入式长期记忆数据库**
 
-用纯 Go 编写的嵌入式长期记忆数据库，供 AI agent 与 LLM 应用以库形式嵌入进程内使用：每个 agent 绑定一个 .meh 文件，文件级独占锁保证单实例，无需服务端。提供六层认知架构（L0 Profile 至 L5 Plan）、知识超图、场景超图、Dream 记忆巩固管线与多 agent 域隔离；检索不依赖 embedding/向量服务，仅要求一个 OpenAI 兼容 LLM 端点。限制：仅打开 FormatVersion=0x0012 文件，旧版无迁移路径。
+用纯 Go 编写的嵌入式长期记忆数据库，每个 agent 绑定一个 .meh 文件，无需服务器或后台进程。采用 L0 档案→L1 痕迹→L2 场景→L3 知识→L4 归档→L5 计划的六层架构，检索基于场景、回合、关键词轨道与图查询，不使用嵌入或向量索引；通过 Dream 管线做记忆压缩、巩固与保留期清理。支持多 agent 共享同一文件的隔离域，运行于 Linux/macOS/Windows，仅需一个 OpenAI 兼容 LLM 端点。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 六层认知架构（L0 Profile → L1 Engram → L2 Context → L3 Knowledge → L4 Archive → L5 Plan）与 Dream 巩固管线
-- 单 .meh 嵌入式文件，文件级独占锁，无服务端/后台进程
-- 引擎不接入 embedding/向量服务，检索无需向量维度配置
-- 多 agent 域隔离共存于一个文件，L3 知识图谱全文件共享
+- 六层认知架构（L0-L5）与 Dream 巩固管线
+- 结构化检索：场景、关键词轨道与图查询，无嵌入/向量索引
+- 单一追加式 .meh 文件，文件级排他锁保证单实例
+- 多 agent 域隔离，同 agent 串行、异 agent 并行
 
 ## 适用场景
 
-- 为我的 AI agent 提供跨会话的结构化长期记忆
-- 在单文件、零基础设施条件下给 LLM 应用加记忆层
-- 多 agent 共享一个知识图谱但记忆相互隔离
+- 为聊天机器人或 agent 添加跨会话的长期记忆
+- 在同一文件中管理多个 agent 的隔离记忆域
+- 在不引入向量数据库的前提下做结构化记忆检索
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: MemHop is an **embedded long-term memory database for AI agents and LLM applications**, written in pure Go. It is n
-> L20: MemHop is an **agent-dedicated** memory database: each agent binds to exactly one `.meh` file, and a file-level exc
-> L36: - **Minimal & Embeddable** — 3 direct Go deps (xxhash, go-openai, golang.org/x/sys) — **the engine contacts no embe
+> L22: Built as the brain memory of MeowAgent (coming soon), MemHop works as an embedded organ rather than a standalone se
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ca75cdb25afd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9fabe1b749cc` · [字段定义](../../DATASET.md)*

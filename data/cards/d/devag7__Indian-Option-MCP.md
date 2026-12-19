@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/devag7/Indian-Option-MCP) · [官网](https://www.npmjs.com/package/indian-option-mcp) · 个人维护
 
-**为交易者提供接入 AI 助手的 NSE 期权数据与分析 MCP 服务器**
+**印度期权分析的 MCP 服务器：让 AI 助手获取 NSE 期权链与策略工具**
 
-面向印度 NSE F&O 交易者的 MCP 服务器，提供 33 个工具：实时期权链、Black-Scholes Greeks 与 IV 计算、34 种预置策略构建、OI/max pain/PCR 分析、IV rank 与 HV 对比、FII/DII 持仓、风险管理与扫描器。数据源四层自动回退（NSE v3→旧版 API→实时衍生品流→官方 bhavcopy），在市场收盘后或 NSE 屏蔽的网络仍可提供数据。面向在 Claude、Cursor 等 MCP 客户端中以自然语言操作期权分析的用户。MIT 许可，Node.js 20+ 运行，无 API key 要求；可选接入 Zerodha Kite。
+面向 NSE 期货期权的 MCP 服务器，提供 36 个工具：实时期权链、Black-Scholes Greeks 与隐含波动率求解、34 种预设策略构建与收益测算、OI/Max Pain/PCR/GEX 分析、IV rank 与历史波动率对比、仓位与保证金估算等。数据来自 NSE 公开接口与官方 bhavcopy 存档，按四级来源自动降级，在 NSE 屏蔽网络或收盘后仍可返回数据（并标注为日终数据）。通过 npx 或源码构建运行，配置到 Claude Desktop、Cursor 等 MCP 客户端使用；只做分析计算，不下单，无 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 33 个 MCP 工具：期权链、Greeks、IV 分析、策略构建、风险管理
-- 四层数据源自动回退，NSE 屏蔽网络或盘后仍可工作
-- 34 种预置策略（牛市/熊市/中性/波动率）与自定义多腿策略
-- 无需 API key 与账户，Node.js 20+ 即可运行
+- 36 个 MCP 工具覆盖期权链、Greeks、IV 分析与风险测算
+- 34 种预设策略构建，含收益、盈亏平衡与保证金估算
+- 四级数据源自动降级，NSE 屏蔽 IP 或盘后仍可应答
+- 无需 API key，npm 包分发，支持源码构建
 
 ## 适用场景
 
-- 在 Claude/Cursor 中用自然语言查询 NIFTY 期权链与 Greeks
-- 构建 iron condor 等策略并计算损益、盈亏平衡与保证金
-- 分析 OI 支撑阻力、max pain 与 IV/HV 估值状态
-- 跟踪已有持仓的实时 P&L 与净 Greeks
+- 在 Claude Desktop 里用自然语言查询 NIFTY/BANKNIFTY 期权链
+- 构建铁鹰、跨式等组合并计算盈亏与 Greeks
+- NSE 接口不可用时从官方 bhavcopy 获取日终链数据
+- 读取券商持仓 JSON 做只读的 P&L 与风险分析
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  An options desk for NSE F&amp;O inside your AI assistant.
-> L23: claude mcp add indian-options -- npx -y indian-option-mcp
-> L33: **Claude Desktop** and any other MCP client: add this to the client's MCP config (for Claude Desktop, *Settings → D
+> L12:  36 tools
+> L39: **Claude Desktop** and any other MCP client: add this to the client's MCP config (for Claude Desktop, *Settings → D
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `d47c8a774747` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e52c68221b7b` · [字段定义](../../DATASET.md)*

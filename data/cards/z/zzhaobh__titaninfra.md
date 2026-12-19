@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
 
-**基于 TorchTitan 的 LLM 全栈训练框架：预训练/SFT/CPT/RL 统一 API**
+**大模型全流程训练框架：统一预训练/SFT/CPT/RL**
 
-以弹性数据流为核心的 LLM 训练框架，在 TorchTitan 分布式运行时上统一 Pretrain、SFT、CPT 三阶段训练为同一套 API，并提供 GRPO、多轮 PPO 等 RL 模块。提供 MDS 流式数据转换、两层 packing、token 级调度、DP 感知分片、DCP checkpoint 恢复、DCP↔HF 权重转换、MoE 监控与自定义 GPU kernel。支持 Qwen、Llama、DeepSeek、Kimi-VL 等模型家族配置。经 Python 3.12 + PyTorch 2.15 验证，真实训练需 GPU。
+基于 TorchTitan 分布式运行时的大模型开发框架，围绕弹性数据流组织：覆盖数据准备（JSONL/Parquet→MDS 转换、双层 packing、三种混合模式、DP 感知分片）→ 模型定义 → 分布式执行 → DCP checkpoint 导出 → 监控诊断的完整路径。同一套 ModelConfig、分布式策略与 checkpoint 格式贯穿 Pretrain、SFT、CPT 与 RL 各阶段；RL 模块提供 GRPO、critic-free PPO、actor-critic PPO，使用 vLLM rollout 后端与 NCCL 权重同步，支持断点恢复与多轮环境交互。面向需要从零预训练到后训练的开发者与科研团队。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 同一 API 覆盖 Pretrain/SFT/CPT，无需更换 trainer、分布式运行时或 checkpoint 格式
-- 弹性数据流水线：MDS 转换、两层 packing、三种混合模式、确定性恢复
-- RL 模块：GRPO、critic-free PPO、有界多轮 rollout、Monarch + vLLM rollout
-- DCP ↔ HuggingFace safetensors checkpoint 转换与诊断工具
+- 一个 API 与一套运行时贯穿 Pretrain→SFT→CPT→RL 全生命周期
+- 弹性数据管线：MDS 转换、双层 packing、proportion/repeat/choose 混合、确定性 resume
+- 原生 RL 模块：GRPO/PPO、vLLM rollout、NCCL 权重广播、共置 sleep 模式复用 GPU
+- 支持 Qwen3/Qwen2.5/Llama3/DeepSeek V3/V4/GPT-OSS/Gemma4/Kimi-VL 等模型家族配置
 
 ## 适用场景
 
-- 从零预训练大模型并统一管理 SFT/CPT 流程
-- 对已有 HF 权重做继续预训练或指令微调
-- 运行单轮 GRPO 或多轮工具调用 RL 训练
+- 从零预训练大模型并沿用同一套代码继续 SFT/CPT/RL
+- 在 4 卡等有限 GPU 上做 GRPO/PPO 强化学习训练
+- 将 JSONL/Parquet 数据转换为可断点续训的 MDS 分片数据流
+- 训练 MoE 模型时监控专家利用率与负载均衡健康度
 
 ## 场景标签
 
-`微调` `模型训练` `强化学习` · 领域:训练与推理
+`模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: **A full-stack LM development framework built around elastic data streams.**
+> L9: We built TitanInfra to make large-model training data easier to compose, scale, and resume. We build on TorchTitan a
 > L14: framework—not a thin wrapper around fine-tuning tools. With TorchTitan as the
-> L102: |**RL training**|Native message-centric GRPO and critic-free PPO: typed recipe, function/message environments with
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `580980ac3b3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e62e01201d28` · [字段定义](../../DATASET.md)*

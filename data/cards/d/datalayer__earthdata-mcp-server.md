@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/datalayer/earthdata-mcp-server) · [官网](https://datalayer.earth) · 组织维护
 
-**面向 NASA Earthdata 的 MCP 服务器：为 AI 客户端提供数据检索工具**
+**面向 MCP 客户端的 NASA Earth Data 数据检索与下载服务器**
 
-基于 Model Context Protocol 的服务器实现，作为 reactor_mcp_server 扩展构建，可独立运行（stdio 或 streamable HTTP），或作为 opt-in earthdata 工具集挂载到任一 reactor MCP 宿主。提供 3 个工具：数据集搜索、数据粒度搜索（支持时间与边界框过滤）、以及 manifest/download/script 三种显式模式的数据下载，其中仅 download 模式需要 NASA Earthdata Login 凭据。另含海平面上升等工作流提示词。面向需要让 AI 客户端检索 NASA 地球数据的开发者。
+实现 Model Context Protocol 的服务器，提供与 NASA Earth Data 交互的工具集：数据集发现、带时间与边界框过滤的 granule 检索、三种显式模式的下载工作流（manifest 预览、服务器端下载、生成 Python 脚本）。可作为独立进程经 stdio 或 streamable HTTP 运行，也可作为 reactor_mcp_server 主机上的 opt-in 工具集部署；除 download 模式需 NASA Earthdata Login 外，其余工具匿名可用。提供 pip 安装、Docker 镜像与 Claude Desktop 配置示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两种运行方式：独立运行或作为 reactor MCP 宿主的工具集
-- 3 个 Earthdata 工具：数据集搜索、粒度搜索、三模式下载
-- 仅 download 模式需凭据，manifest/script 模式匿名可用
-- 可通过 mcp-compose 与 jupyter-mcp-server 组合使用
+- 3 个工具：数据集搜索、granule 检索、显式模式下载（manifest/download/script）
+- granule 结果压缩为紧凑结构，十个约数千 token
+- 可独立运行或作为 reactor_mcp_server 的 earthdata 工具集被发现
+- 提供 Claude Desktop 的 Docker 配置示例
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端检索 NASA 地球观测数据
-- 在 notebook 环境中通过 script 模式执行数据下载
-- 按时间范围和地理边界框查找数据集与数据粒度
+- 让 MCP 客户端按关键词与时空范围查找 NASA 数据集与 granule
+- 在 Jupyter 组合环境中以 script 模式把下载交给 notebook 执行
+- 为海平面上升等主题生成下载分析工作流 prompt
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L10: Earthdata MCP Server is a Model Context Protocol (MCP) server implementation that provides tools to interact with N
-> L15: - **As a toolset**: installed beside any `reactor_mcp_server` host, it is discovered and served as the opt-in `eart
+> L12: It is built as a `reactor_mcp_server` extension, so it runs two ways:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `96eb63b8a6c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `206c59cc298a` · [字段定义](../../DATASET.md)*

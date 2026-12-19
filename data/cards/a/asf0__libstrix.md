@@ -2,16 +2,16 @@
 
 ⭐ 29 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/asf0/libstrix) · [官网](https://asf0.dev/libstrix/) · 个人维护
 
-**AMD Strix Halo 上加速 vLLM 推理的 HIP 内核插件**
+**在 AMD Strix Halo 上加速 vLLM 推理的插件与 Docker 方案**
 
-面向 AMD Strix Halo（gfx1151 / Ryzen AI Max / Radeon 8060S）的 vLLM 插件：提供针对该 APU 调优的 HIP 内核（attention、GDN、GEMM、MoE、norm），通过 vllm.general_plugins 入口点替换 stock vLLM 内核，无需改动 vLLM 源码；可选将 prefill 输入投影放到 XDNA2 NPU 上执行。Docker 镜像内置 ROCm 10.1，一条 compose 命令即可经 OpenAI 兼容 API 服务 Qwen、gemma、LFM 等模型。限制：内核按单一几何形状编译、拒绝其他 shape，插件在其他 GPU 上为 no-op；宿主需一次性内核参数与 BIOS 配置；源码构建需 ROCm 与 gfx1151 APU。README 给出对比 stock vLLM 的 prefill/decode 加速与精度（KLD、GSM8K）数据。
+libstrix 面向 AMD Strix Halo（gfx1151）APU，通过 vLLM general_plugins 机制替换 HIP 内核并提供可选 XDNA2 NPU prefill 路径，无需修改 vLLM 源码；以 docker compose 一条命令将 Qwen、gemma、LFM2.5 等模型以 OpenAI 兼容 API 提供。内核按编译几何校验形状，未覆盖形状回退 vLLM 原路径。提供基准脚本、内存守卫与单元/GPU 一致性测试；源码构建需 ROCm、PyTorch ROCm、CMake、Ninja。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- HIP 内核经 vLLM 插件入口点替换 stock 内核，无需改 vLLM 源码
-- 可选 XDNA2 NPU 执行 prefill 输入投影（TTFT 降低 7-8%）
-- ghcr.io/asf0/strix-vllm 镜像内置 ROCm 10.1，每模型一份 compose recipe
-- 投机解码 DFlash 2 / DSpark 与 int8 KV cache 支持
+- 通过 vllm.general_plugins 插件替换 gfx1151 HIP 内核，不改 vLLM 源码
+- 可选 XDNA2 NPU prefill 路径（kernel 7.4+）
+- 提供 ghcr.io 镜像与 docker compose recipes，OpenAI 兼容 API
+- 内置内存守卫基准脚本与单元/GPU 一致性测试套件
 
 ## 适用场景
 
-- 在 Strix Halo 128GB 内存上长上下文本地部署大模型
-- 为已有 vLLM 流程加速 gfx1151 上的 prefill 与 decode
-- A/B 对比插件内核与 stock vLLM 的性能和精度
+- 在一台 Strix Halo 机器上本地部署并服务量化 LLM
+- 对 vLLM 内核做 A/B 测试与长上下文性能基准
+- 自建 OpenAI 兼容的本地推理 API 端点
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L17: Under the hood: HIP kernels tuned for gfx1151, a vLLM plugin that swaps them
-> L143: Installing the package registers the `vllm.general_plugins` entry point
+> L17: Under the hood, libstrix swaps gfx1151 HIP kernels and an optional **XDNA2 NPU**
+> L96: Installing registers the `strix` `vllm.general_plugins` entry point (active only
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b8c611e73a0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0e6880693e29` · [字段定义](../../DATASET.md)*

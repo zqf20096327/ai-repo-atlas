@@ -2,9 +2,9 @@
 
 ⭐ 28 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sgl-project/whl) · [官网](https://docs.sglang.io/whl/) · 组织维护
 
-**SGLang 预编译 wheel 的 PEP 503 包索引仓库**
+**SGLang 包的预编译 wheel 索引页，简化内核安装**
 
-存放 SGLang 各软件包预编译 wheel 的分发索引：仓库本身非源码仓库，而是 PEP 503 兼容的包索引页面，二进制文件托管于 GitHub Releases。支持按指定 CUDA 版本（如 cu129）安装 sglang-kernel 内核包，也提供 sglang 每日构建（nightly）的安装通道，通过 pip 的 --index-url 参数指向该索引使用。面向使用 SGLang 推理框架、需按 CUDA 环境安装预编译内核的开发者。
+该仓库托管 SGLang 相关包的 wheel 索引页面，本身不是源码仓库，而是兼容 PEP 503 的包索引，用于分发预构建 wheel。用户可通过 pip 指定 index-url 安装特定 CUDA 版本的 sglang-kernel 包，或安装 nightly 构建版本；全部二进制 wheel 文件托管在 GitHub Releases 页面，可在线浏览。它服务于需要安装 SGLang 内核包的用户，安装方式依赖 CUDA 版本匹配。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- PEP 503 兼容的 wheel 索引页面
-- 支持按 CUDA 版本（cu129 等）安装 sglang-kernel
-- 提供 sglang nightly 每日构建的 pip 安装通道
+- PEP 503 兼容的包索引页，分发预构建 wheel
+- 提供指定 CUDA 版本（如 cu129/cu130）的 pip 安装通道
+- 提供 nightly 构建版本安装
 - 二进制 wheel 托管于 GitHub Releases
 
 ## 适用场景
 
-- 按本机 CUDA 版本安装 SGLang 预编译内核包
-- 获取 SGLang 的 nightly 每日构建版本
-- 浏览 SGLang 各版本可用的 wheel 文件
+- 为 SGLang 环境安装匹配特定 CUDA 版本的内核包
+- 获取 SGLang 的 nightly 构建版本
+- 浏览和下载可用的预编译 wheel 文件
 
 ## 场景标签
 
- · 领域:AI 基础设施/软件分发
+ · 领域:LLM 基础设施/推理框架生态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `5f66febf7b53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7bc2a15ba918` · [字段定义](../../DATASET.md)*

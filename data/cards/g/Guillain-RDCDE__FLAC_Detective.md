@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Guillain-RDCDE/FLAC_Detective) · [官网](https://pypi.org/project/flac-detective/) · 个人维护
 
-**检测伪装成 FLAC 的有损压缩音乐文件的工具**
+**检测以假乱真的假无损音乐文件的 CLI 工具**
 
-面向音乐收藏者的命令行工具：扫描 FLAC 文件库，识别由 MP3、AAC（含 HE-AAC v2）、Vorbis、Opus 转码伪装成无损的文件。综合三类独立证据——频谱分析、编码器残留算术特征、训练模型——需至少两类证据一致才给出定罪，定罪输出为四档红绿灯式结论（AUTHENTIC/WARNING/SUSPICIOUS/FAKE_CERTAIN）。设计取向为校准检测：宁可漏检也不误判。扫描只读不改文件。pip 安装，需 Python 3.10+。
+针对音乐库中伪装成 FLAC 的有损转码文件（MP3、AAC、Vorbis、Opus）的检测 CLI 工具。结合三类相互独立的证据——频谱分析、编码器运算痕迹与训练模型，判定需至少两方一致才输出定罪结论，降低误判成本。输出四级判定（AUTHENTIC/WARNING/SUSPICIOUS/FAKE_CERTAIN），仅读取文件不修改，支持扫描单个文件或整个音乐库，pip 安装，面向普通用户与音乐收藏者，另提供新手五分钟指南与文档站。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 检测 MP3/AAC/Vorbis/Opus 伪装成 FLAC 的有损转码
-- 三类独立证据（频谱、编码器算术、训练模型）需至少两类一致才定罪
-- 四档结论输出：AUTHENTIC/WARNING/SUSPICIOUS/FAKE_CERTAIN
-- 只读扫描，不修改任何文件
+- 频谱分析、编码器运算与训练模型三类独立证据交叉判定
+- 四级判定输出（含 FAKE_CERTAIN 定罪级结论）
+- 只读取不修改文件的只读扫描
+- 支持扫描单个文件或整个音乐库
 
 ## 适用场景
 
-- 核查购买的无损音乐是否为有损转码
-- 批量扫描整个音乐库找出可疑文件
-- 购买二手或来源不明的 FLAC 前做真伪检验
+- 扫描下载的音乐库，找出伪装成无损的有损文件
+- 购买无损音乐后核验文件是否为假 FLAC
+- 替换已确认为假无损的文件前先批量检查
 
 ## 场景标签
 
- · 领域:音频分析/应用机器学习
+ · 领域:音频处理/质量检测
 
 ## 证据(README 行号)
 
-> L7: > Independent kinds of evidence, spectral analysis, encoder arithmetic and a trained model; a verdict needs agreemen
-> L13: > MP3, AAC (HE-AAC v2 included), Vorbis and Opus, through independent kinds of evidence. A conviction needs two of 
-> L23: A lossy codec throws away the top of the spectrum and never gives it back. FLAC Detective reads
+> L9: > Independent kinds of evidence, spectral analysis, encoder arithmetic and a trained model; a verdict needs agreemen
+> L15: > MP3, AAC (HE-AAC v2 included), Vorbis and Opus, through independent kinds of evidence. A conviction needs two of 
+> L31: flac-detective /path/to/music    # scan a file or a whole folder
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `848aaecd3516` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `79372ebc3490` · [字段定义](../../DATASET.md)*

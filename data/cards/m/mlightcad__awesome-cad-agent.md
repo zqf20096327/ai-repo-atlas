@@ -1,10 +1,10 @@
 # mlightcad/awesome-cad-agent
 
-⭐ 32 · 推送 2026-12-08 · [GitHub](https://github.com/mlightcad/awesome-cad-agent) · 组织维护
+⭐ 32 · 推送 2026-12-08 · [GitHub](https://github.com/mlightcad/awesome-cad-agent) · 个人维护
 
-**连接 CAD 与 AI agent 的开源项目策展清单**
+**面向 CAD 从业者的 AI 代理与 MCP 服务器开源项目清单**
 
-一份 awesome-list 形式的策展清单，收录连接 CAD（计算机辅助设计）与 AI agent 的开源项目，分为 AI-native CAD 应用、CAD MCP 服务器、CAD agent 与 agentic 工作流、agent 技能四类。每条目给出仓库链接与功能要点，覆盖 FreeCAD、SolidWorks、Rhino、Onshape、KiCad、OpenSCAD 等具体 CAD 平台的 MCP 集成，以及 text-to-CAD、参数化建模等工作流。清单本身不提供可安装软件，定位是 FreeCAD/AutoCAD 相关 MCP 与 agent 生态的导航资源。
+一份 awesome 风格的策展清单，收录连接 CAD 与 AI 代理的开源项目，分为 AI 原生 CAD 应用、CAD MCP 服务器、CAD 代理与 agentic 工作流、代理技能四个板块，覆盖 FreeCAD、SolidWorks、Rhino、Onshape、KiCad、AutoCAD/DWG/DXF 等工具生态。每条目附 GitHub 链接与特性列表；本清单自身不提供安装命令或运行时代码，是 Awesome CAD 的代理主题姊妹项目。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 AI-native CAD 应用 / MCP 服务器 / agent 工作流 / agent 技能四类组织条目
-- 覆盖 FreeCAD、SolidWorks、Rhino、Onshape、KiCad、OpenSCAD 等平台的 MCP 服务器
-- 收录 text-to-CAD、参数化建模、多 agent CAD 流水线类项目
-- 每条目附仓库链接与关键功能列表
+- 四类组织结构：AI 原生 CAD 应用 / MCP 服务器 / 自主代理 / 代理技能
+- 覆盖 FreeCAD、SolidWorks、Rhino、Onshape、KiCad、AutoCAD 等多 CAD 生态
+- 收录带自检门控（偏差与体积误差校验）的 mesh-to-CAD 转换工具
+- 标注项目维护状态（如 Forgent3D desktop 维护模式）
 
 ## 适用场景
 
-- 为 CAD 软件寻找可接入 AI agent 的 MCP 服务器
-- 调研 text-to-CAD 与 agentic CAD 工作流的现有开源方案
-- 为编码 agent 挑选 CAD 相关的可安装技能
+- 为 CAD 软件寻找可接入 AI 代理的 MCP 服务器
+- 调研 text-to-CAD 与参数化建模的开源方案
+- 为编码代理挑选可安装的 CAD 领域技能
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome CAD Agent
 > L3: A curated list of open-source projects that connect CAD (Computer-Aided Design) with AI agents, including AI-native 
 > L9: Inspired by the awesome-list philosophy.
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `4159f25bea7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2d1292f9aeef` · [字段定义](../../DATASET.md)*

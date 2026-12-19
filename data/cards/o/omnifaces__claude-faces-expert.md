@@ -2,9 +2,9 @@
 
 ⭐ 32 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/omnifaces/claude-faces-expert) · 组织维护
 
-**为 Claude Code 注入 Jakarta Faces 知识库的知识包**
+**给 Claude Code 等编码代理注入 Jakarta Faces 知识库**
 
-由 OmniFaces 维护、由 BalusC 基于其 Stack Overflow 答案整理的 Jakarta Faces 知识库：以 Markdown 规则文件和两个技能（/faces-review 代码审查、/faces-migrate 版本迁移）形式存在，覆盖术语、view state、CDI、作用域、生命周期、转换校验等主题及 6 类常见错误的诊断决策树。通过 curl 安装脚本复制到 .claude/ 目录并在 CLAUDE.md 中添加引用即可生效，另提供 GitHub Copilot、Cursor、Codex、OpenCode、Antigravity 的专用安装器；需要 git 与 POSIX shell。
+面向 Java 服务器界面开发的编码代理知识库：以 Markdown 规则文件与两个技能的形式，为 Claude Code 提供 Jakarta Faces（原 JSF）的术语、作用域、CDI、生命周期、Ajax、常见错误诊断决策树等规则，覆盖 PrimeFaces 与 OmniFaces 专题。由 BalusC 依据其 Stack Overflow 常见问题整理。提供 shell 安装脚本，支持项目级与用户级两种范围，并附带 GitHub Copilot、Cursor、Codex、OpenCode、Antigravity 的专用安装器，各工具的引用/内联机制差异在 README 中有说明。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 核心规则文件加 6 个主题文件，含 6 类常见错误的诊断决策树
-- /faces-review 与 /faces-migrate 两个技能（Claude Code 与 Cursor 可用）
-- 支持项目级与用户级两种安装范围，更新与安装同命令且幂等
-- 为 6 种编码代理各提供专用安装器并处理各自的引用/内联差异
+- 核心规则文件涵盖术语、view state、CDI、作用域、生命周期、Ajax、本地化与常见错误
+- 6 种常见错误的诊断决策树（如 ViewExpiredException）
+- /faces-review 与 /faces-migrate 两个显式调用技能（Claude Code 与 Cursor）
+- 为 Copilot/Cursor/Codex/OpenCode/Antigravity 提供适配各自机制（内联/规则目录/skill 目录）的安装器
 
 ## 适用场景
 
-- 让 Claude Code 编写 Jakarta Faces 代码时默认遵循最佳实践
-- 对现有 Faces 代码做规则审查
-- 在 Faces 版本间迁移代码
-- 遇到 ViewExpiredException 等常见错误时按决策树诊断
+- 让编码代理在 Jakarta Faces 项目里按最佳实践写代码
+- 用 /faces-review 审查 Faces 代码中的错误与反模式
+- 用 /faces-migrate 在 Faces 版本间迁移代码
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fb0805a64d46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d6650d13abc6` · [字段定义](../../DATASET.md)*

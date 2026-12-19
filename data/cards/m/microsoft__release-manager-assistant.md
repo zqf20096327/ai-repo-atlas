@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/release-manager-assistant) · 组织维护
 
-**微软出品的 AI 发布管理助手：多智能体协同辅助软件发布决策**
+**为发布经理提供 AI 多智能体编排的发布流程助手**
 
-微软开源的解决方案加速器，面向企业发布经理：通过多智能体编排（Planner、JIRA、Azure DevOps、可视化、Fallback）集成 JIRA 与 Azure DevOps，提供依赖映射、发布健康评估、就绪度报告与交互式图表等实时决策支持。基于 Azure AI Foundry、Microsoft Agent Framework 与 MCP 协议构建，使用 Redis 做会话管理与消息队列。当前仅支持自带 AI（BYOAI）场景，需 Azure 订阅、Azure OpenAI 与 AI Foundry 访问权限；部署到 Azure 订阅或使用 Codespaces/Dev Containers，需 Python 3.12、Node.js 20+ 与 Docker 运行时。附合成数据的 MCP Server 可在无真实 JIRA/DevOps 环境下试用。
+微软出品的解决方案加速器：以规划智能体为核心，协调 JIRA 智能体、Azure DevOps 智能体（经 MCP 接入）、可视化智能体（代码解释器生成图表）与回退智能体，整合发布规划、依赖映射、发布健康评估与时间线预测。依赖 Azure 订阅、Azure OpenAI 与 AI Foundry（仅支持 BYOAI），通过 azd 部署到用户自己的 Azure 订阅；需 Python 3.12、Docker 与 Node.js 20+。含模拟数据的 MCP Server 可在无 JIRA/DevOps 环境下运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Planner Agent 按用户意图路由到 JIRA/Azure DevOps/可视化/Fallback 等智能体
-- 通过 MCP 集成 Azure DevOps（工作项、构建、PR、迭代等），支持 Azure CLI 与 PAT 认证
-- 内置合成数据的 JIRA/Azure DevOps MCP Server，可脱离真实环境运行
-- 发布时间线分析与经用户确认的安全更新机制
+- 多智能体编排：规划智能体按意图路由至 JIRA/DevOps/可视化/回退智能体
+- 经 MCP 标准化接入 Azure DevOps，支持工具自动发现，附合成数据 MCP Server
+- 代码解释器生成交互式图表，跨发布追踪与过滤
+- 基于用户确认的安全更新机制
 
 ## 适用场景
 
-- 发布经理跨 JIRA 与 Azure DevOps 查询发布健康与依赖状况
-- 自动汇总跨系统数据生成发布就绪度报告
-- 通过对话让智能体创建/更新工作项并生成可视化图表
+- 整合 JIRA 与 Azure DevOps 数据做发布就绪度评估
+- 生成发布健康与时间线预测报告
+- 跨多个发布查询并可视化工作项与构建数据
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L13: The **Release Manager Assistant (RMA)** is a solution accelerator designed to augment release managers with AI-driv
 > L19: - **Multi-Agent Orchestration System**: Intelligent planning agent that coordinates between:
-> L25: - **Azure AI Foundry Service**: Cloud-based agents with integrated tools (Code Interpreter, SharePoint)
+> L40: - **Access to Azure OpenAI and Azure AI Foundry** services (⚠️REQUIRED⚠️ - *we only support BYOAI scenarios current
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `55403e64ee17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9b6463b0dc70` · [字段定义](../../DATASET.md)*

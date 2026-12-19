@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · 推送 2026-12-18 · [GitHub](https://github.com/rezaulhreza/jarvis) · 个人维护
 
-**本地优先的个人 AI 助手，基于 Ollama 运行本地模型**
+**本地优先的个人 AI 代理：读写文件、上网研究、写代码**
 
-以 Python 包形式提供的个人 AI 助手，默认通过 Ollama 在本地运行，支持 CLI、Web UI、语音模式和 Telegram Bot 四种交互入口。内置 35+ 工具（网页搜索、文件操作、Git、天气等），通过 LLM 意图分类路由到对应处理器；提供 PDF/TXT/MD 文档 RAG 检索、SQLite 持久化记忆、事实抽取、多 Agent 并行编排与运行时动态技能创建。语音输入输出与多模态生成（图像/视频/音乐）依赖外部服务（Whisper、Chutes AI 等），多模态生成不经本地模型。
+运行在用户自己电脑上的个人 AI 代理，可联网研究、处理本地文件与文档、写代码并记忆用户偏好；可选启用 Chrome 操作、屏幕查看与语音交互，并支持 Telegram 与 Google Workspace 连接。提供终端、Web、桌面三种界面，权限分 auto/bypass 两级控制。支持本地模型、Claude/ChatGPT 订阅登录或 API key 三种接入方式，代码量小以便阅读与扩展。安装需 Python 3.10+ 与 Node.js。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 35+ 内置工具与 LLM 意图分类路由（17 种意图类型，启发式回退）
-- 本地 RAG：支持 PDF/TXT/MD 文档、cross-encoder 重排序、ChromaDB 历史检索
-- 持久化记忆系统：SQLite 存储、自动事实抽取、上下文压缩
-- 四种入口：CLI / Web UI / 语音模式 / Telegram Bot（20+ 命令）
+- 终端/Web/桌面三种界面共享聊天与设置
+- 本地模型、订阅登录、API key 三种模型接入方式
+- auto/bypass 两级权限模式控制文件读写与命令执行
+- 技能、连接器、钩子扩展机制无需写代码
 
 ## 适用场景
 
-- 在本地通过对话完成网页搜索、文件管理、Git 操作等日常任务
-- 喂入自己的 PDF/Markdown 文档建立可检索的知识库
-- 通过 Telegram 远程使用助手的搜索、记忆、工具调用功能
-- 接入语音进行免手操作的分身式对话交互
+- 让代理阅读本地会议记录并汇总回答
+- 让代理定位并修复项目中失败的测试
+- 通过手机 Telegram 与本机代理对话
 
 ## 场景标签
 
-`AI 助手` `RAG` · 领域:对话与助手
+`AI 助手` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  A local-first personal AI assistant powered by Ollama.
-> L10: - **Intent Classification**: LLM-based smart routing with heuristic fallback - automatically detects what you need
-> L14: - **Knowledge Base (RAG)**: Feed your own documents (PDF, TXT, MD) with cross-encoder reranking for accurate retrie
+> L3:  One AI agent on your own computer, for whatever you want done.
+> L5: Jarvis does research on the web, works with your files and your own documents, writes code, and remembers what it le
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `1ffa289ca531` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d75c4f370190` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/paulfxyz/megamesh) · [官网](https://megamesh.sh) · 个人维护
 
-**把 1GB VPS 一键部署为自托管 WireGuard VPN 的脚本**
+**一键脚本/提示词/网页部署器：把 1GB VPS 变成个人 WireGuard VPN**
 
-提供三种部署方式：幂等 bash 脚本、可粘贴给能执行 SSH 命令的 AI agent 的 PROMPT.md，以及 megamesh.sh/deploy 网页部署器。部署内容包括 WireGuard 隧道（wg-easy v15 Web UI 与二维码）、Caddy 自动证书、firewalld 默认拒绝策略（仅开三个端口）、fail2ban、每周 topgrade 升级与健康检查回滚。支持 CentOS Stream 9、Ubuntu 24.04、Rocky 9.5、Debian 12 四个发行版，脚本可重复运行并保留既有配置。
+单个幂等 bash 脚本，在一台 1GB VPS 上部署加固的 WireGuard VPN：wg-easy 提供隧道与二维码管理界面，Caddy 负责自动证书，firewalld 默认 DROP 只开三个端口，topgrade 每周升级并带健康检查与回滚，另含 SSH key-only、fail2ban 等主机加固。提供三种入口：直接跑脚本、把 PROMPT.md 交给能经 SSH 执行命令的 AI agent、或用 megamesh.sh/deploy 网页部署器。面向想自建 VPN 的服务器用户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 脚本/PROMPT/网页部署器三种形式交付同一程序
-- firewalld 默认 DROP，仅开放 SSH、WireGuard、443 三个端口
-- 每周 topgrade 升级 + 健康检查 + 镜像回滚
-- 公开前由三个前沿模型审计，发现项记录于 docs/AUDIT.md
+- 同一程序的三种形态：bash 脚本、AI agent 提示词（PROMPT.md）、网页部署器
+- 默认拒绝防火墙仅开 SSH/WireGuard/443 三个端口，fail2ban 防爆破
+- topgrade 周级升级带健康检查与镜像回滚
+- 幂等可重跑，全部设置经环境变量配置
 
 ## 适用场景
 
-- 在 1GB 内存 VPS 上自建个人 WireGuard VPN
-- 让 AI agent 通过 SSH 代为完成服务器部署
-- 带二维码 Web UI 管理多设备 VPN 配置
+- 在一台廉价 VPS 上自建私人 WireGuard VPN
+- 让 AI agent 按 PROMPT.md 经 SSH 完成整台服务器部署
+- 替代商业 VPN 服务并保留可审计的每一行代码
 
 ## 场景标签
 
- · 领域:网络/自托管工具
+ · 领域:网络/自托管基础设施
 
 ## 证据(README 行号)
 
-> L17:  Renting a tunnel, you are a subscriber : a shared exit, a privacy policy you take on faith, a company you cannot a
-> L25:  Paste <code>PROMPT.md</code> into any agent that can run shell commands over SSH. It carries the rules, the order 
-> L40: It is written down three times — as a script that does it, as a prompt that teaches an agent to do it, and as a web
+> L20:  DOOR 01 · YOU RUN SERVERS The script
+> L21:  DOOR 02 · YOU HAVE AN AI AGENT The prompt
+> L24:  One idempotent bash file, every setting an environment variable, nothing interactive. Read it, then run it as root
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `05d7a2872210` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `70fc241e86bd` · [字段定义](../../DATASET.md)*

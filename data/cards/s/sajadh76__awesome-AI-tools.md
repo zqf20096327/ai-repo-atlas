@@ -1,10 +1,10 @@
 # sajadh76/awesome-AI-tools
 
-⭐ 30 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sajadh76/awesome-AI-tools) · 个人维护 · 中文 README
+⭐ 30 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sajadh76/awesome-AI-tools) · 个人维护
 
-**每周更新的 AI 工具策展清单，覆盖 100+ 工具**
+**面向 AI 工具使用者的分周更新工具清单（110+ 条，16 类）**
 
-个人维护的 awesome 类 AI 工具目录，按 Agentic AI、自动化、聊天摘要、网络安全、金融、图像生成、编程、研究引用等约 15 个类别组织条目；收录对象包括 AutoGPT、N8N、Midjourney、Cursor、GitHub Copilot、NotebookLM 等闭源产品与开源项目，开源条目以 🔓 标注并提供源码链接。README 声明每周更新并新增工具。列表本身不含代码，不提供安装或运行方式，仅供查找和比较工具之用。
+一份每周更新的 AI 工具策展清单，按 Agentic AI、自动化、聊天与摘要、安全、金融、图像、编程、科研等类别组织 110+ 个工具条目；每条附一句话功能描述，开源项目以图标标注，并声明所有链接经 VirusTotal 恶意软件与钓鱼检测。清单不提供安装方法或运行说明，仅作为工具发现索引，适合寻找写作、编码、设计、视频、语音与 agent 类工具的用户浏览。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按约 15 个功能类别组织的 AI 工具条目目录
-- 开源项目以 🔓 标注区分
-- README 声明每周新增工具
+- 110+ 条工具按 16 个类别组织，每周更新
+- 标注开源项目（🔓）
+- 声明链接经 VirusTotal 恶意软件与钓鱼检测
+- 覆盖 agent、自动化、编程、科研、设计、视频等领域
 
 ## 适用场景
 
-- 按类别浏览查找写作、编程、设计等场景的 AI 工具
-- 发现开源可自部署的 AI 项目
-- 跟踪新出现的 AI 工具条目
+- 按类别浏览查找某类 AI 工具（如编程助手、图像生成）
+- 寻找特定领域的开源 AI 项目
+- 了解 AI 工具生态在不同场景下的产品分布
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L5: > A curated list of AI-powered tools for writing, coding, research, design, video, voice, automation, and more.
 > L7:  **Actively maintained, new AI tools added every week.**
+> L15: ## Contents
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `97aebf6f346b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2dd6ff612182` · [字段定义](../../DATASET.md)*

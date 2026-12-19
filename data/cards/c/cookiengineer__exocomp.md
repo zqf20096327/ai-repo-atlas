@@ -2,44 +2,44 @@
 
 ⭐ 28 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/cookiengineer/exocomp) · [官网](https://cookie.engineer/projects/agentic-research/exocomp.html) · 个人维护
 
-**面向 Golang 的自托管多 Agent 开发与渗透测试环境**
+**自托管多 Agent 沙箱环境，用于 Go 开发与授权渗透测试**
 
-用 Go 编写的自托管多 Agent 环境，为软件开发与渗透测试定义两类 Agent 角色（planner/architect/coder/tester 与 exploiter/reverser/threathunter 等），默认搭配 ollama 或 OpenAI 兼容推理服务器运行本地模型（如 Qwen3.6-abliterated）。Agent 通过 Tools 与以当前工作目录为边界的沙箱交互，含任务队列、子 Agent 生命周期管理、SKILL.md 技能加载等机制。Tools 仍在开发中，部分功能标注需 48GB VRAM GPU；采用 AGPL3/商业 EULA 双许可。
+用 Go 编写的自托管多 Agent 环境，面向 Go 软件开发与授权渗透测试场景。每个 Agent 以沙箱化 OS 子进程运行（Linux landlock / macOS seatbelt），通过类型化工具调用（files.*、programs.*、findings.*、agents.*）协作，coordinator 角色用 agents.Hire 启动 worker 子进程并经 stdin/stdout 交换 JSONL。提供 TTY 前端与 Web 前端（含 REST API），Agent 角色、默认模型与 harness 均可配置。沙箱不可用时执行直接失败，文件系统与网络能力需人工临时授予。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 软件开发与渗透测试两套 Agent 角色体系，支持短生命周期子 Agent
-- 沙箱以当前工作目录为边界，通过 Tools 与文件/容器/网站等交互
-- 支持 ollama 快速上手与 OpenAI 兼容端点的外部推理服务器
-- 实现 agentskills.io 规范的 SKILL.md 技能加载
+- Agent 以沙箱化 OS 子进程运行，支持 landlock/seatbelt 隔离
+- 12 种预定义角色（software-lead/pentest-lead 等 coordinator 与 worker）
+- 通过类型化工具调用协作，父子进程走 JSONL 协议
+- 对接 OpenAI 兼容 API 后端（llama.cpp/ollama/vLLM）
 
 ## 适用场景
 
-- 在本地沙箱中让多 Agent 协作完成 Golang 编码与单元测试
-- 组织 Agent 执行漏洞发现、二进制逆向与 Web 扫描等安全任务
-- 通过 Web UI 观察多个 Agent 的工作过程
+- 授权渗透测试中的任务编排与发现复现
+- 让多 Agent 协作完成 Go 代码实现与单元测试
+- 逆向工程：将二进制翻译为 Go/CGo 代码并生成 PoC
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `网络安全` · 领域:Agent 开发
+`多智能体` `网络安全` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Self-hosted multi-agent environment tailored to Golang.
-> L132: The easiest way to use Exocomp is in combination with `ollama`. The provided
-> L163: It's also possible to use exocomp with an external inference server
+> L3: Self-hosted, multi-agent environment for Go development and authorized
+> L42: The coordinator role (`software-lead` or `pentest-lead`) hires workers with
+> L155: Exocomp speaks the OpenAI-compatible API. See SERVERS.md
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `56d25e75ecb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `650d21fa2706` · [字段定义](../../DATASET.md)*

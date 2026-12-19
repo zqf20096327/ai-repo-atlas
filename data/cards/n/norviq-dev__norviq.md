@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/norviq-dev/norviq) · [官网](https://norviq.dev) · 组织维护
 
-**Kubernetes 上 LLM agent 工具调用的运行时策略执行点**
+**Kubernetes 上 LLM Agent 工具调用的运行时策略执行平台**
 
-部署在 agent 推理循环与其可调用工具之间的策略执行点（PEP）：拦截每次工具调用，按工作负载的 Kubernetes/SPIFFE 身份用 OPA/Rego 分层策略评估，输出 allow/block/escalate/audit 决策。以 mutating webhook 注入 sidecar，或通过 SDK 在 LangChain/LangGraph/CrewAI/AutoGen/Semantic Kernel 进程内拦截。另提供无集群的 MCP stdio 代理模式，仅做扫描与定义变更检测，不做执行。附 Console UI、红队测试套件与 MITRE ATLAS/OWASP LLM 覆盖映射，Helm chart 部署。
+作为策略执行点（PEP）置于 Agent 推理循环与工具之间：每次工具调用先经 SDK 或注入的 sidecar 送至 /evaluate，按绑定工作负载 Kubernetes/SPIFFE 身份的 OPA/Rego 策略返回 allow/block/escalate/audit。提供 LangChain/LangGraph/CrewAI/AutoGen/Semantic Kernel 的 SDK 适配器、MCP 代理防火墙、CRD 与 Helm chart、控制台 UI、红队测试套件及 MITRE ATLAS/OWASP LLM Top-10 合规映射。不处于工具的网络路径，绕过询问的调用不被判定。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 工具调用前 OPA/Rego 评估，按 SPIFFE 身份分层（agent-class→namespace→cluster）且最严格规则生效
-- sidecar 零代码改动注入，或 SDK 支持 LangChain/LangGraph/CrewAI/AutoGen/Semantic Kernel
-- 无集群本地模式：MCP stdio 代理做注入扫描与工具定义哈希钉扎
-- 内置红队套件（提示注入/SQLi/PII 外泄）与 MITRE ATLAS、OWASP LLM Top-10 映射
+- 每次工具调用经 OPA/Rego 按身份判定 allow/block/escalate/audit
+- 提供 LangChain/LangGraph/CrewAI/AutoGen/Semantic Kernel SDK 适配器与零改动 sidecar 注入
+- MCP 动作防火墙以 stdio 代理在本地扫描工具定义并做内容哈希钉扎
+- 内置红队测试（prompt 注入、编码逃逸、SQLi、PII 外传）与合规映射
 
 ## 适用场景
 
-- 在 Kubernetes 集群中对 agent 的数据库/shell/邮件等工具调用做策略管控
-- 以 audit 模式先行观察再切换到 block 强制执行
-- 在笔记本上用 MCP 代理检测工具定义被篡改或注入
+- 在集群内为 Agent 的数据库/shell/邮件等工具调用加策略门控
+- 不装 Kubernetes 时先用 MCP 防火墙在笔记本上体验门控效果
+- 以 audit 模式先行观测策略再切为 block 强制
+- 按 MITRE ATLAS / OWASP LLM Top-10 生成强制策略做合规整改
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: Norviq is a policy enforcement point (PEP) that sits between an AI agent's reasoning loop and the
-> L16: tools it can call. Every tool call is intercepted, evaluated against OPA/Rego policies scoped to the
+> L5: **Runtime policy enforcement for LLM agent tool calls on Kubernetes.**
+> L16: Norviq is a policy enforcement point (PEP) that sits between an AI agent's reasoning loop and the
+> L130: - The SDK adapters for agent frameworks, and the MCP proxy that gates MCP servers at discovery and at
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `f2c486a04db9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `52d1abaaa785` · [字段定义](../../DATASET.md)*

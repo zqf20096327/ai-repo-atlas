@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
 
-**供 AI agent 编写 3D 场景的 Rust + wgpu 渲染引擎**
+**给 AI agent 用的 3D 引擎：用 TypeScript 场景生成动画**
 
-Rust + wgpu 编写的 3D 引擎，agent 用类型化 TypeScript 场景文档（defineScene）描述内容，而非编写渲染程序；tsc 与校验器在渲染前报错并给出 suggested_fix，RFC 6902 patch 流式更新场景。同一渲染器输出到浏览器 WebGPU（WebGL2 回退）、原生运行，或无头导出 MP4/GIF/PNG；固定种子与固定步长保证像素确定性。功能覆盖 PBR 材质、光照、地形、粒子、glTF、WebXR 与物理，并提供 21 个 Agent Skills 供 Claude Code、Cursor 等读取。当前处于 beta。
+以 Rust + wgpu 编写、运行于 WebGPU（WebGL2 回退）的 3D 引擎，定位为 Three.js 的替代品。Agent 通过 @motion-sdk/scene 编写带类型的 TypeScript 场景文档，tsc 类型检查与校验器返回带 suggested_fix 的错误；渲染确定性可复现，可在浏览器、原生或 headless 导出 MP4/GIF/PNG。能力覆盖物理、材质、灯光、相机、粒子、glTF 导入、WebXR 与 Gaussian splats。提供 npm SDK、CLI 与 21 个 Agent Skills，配套 Claude Code、Cursor、Codex 等 agent 使用。当前处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Rust + wgpu 编写的 3D 引擎，agent 用类型化 TypeScript 场景文档（d
 
 ## 能力要点
 
-- 类型化 TypeScript 场景 + 校验器返回带 suggested_fix 的错误
-- 流式 RFC 6902 patch，每个补丁后场景仍可渲染
+- Agent 写类型化 TypeScript 场景，校验错误带 suggested_fix
+- RFC 6902 流式补丁，agent 写作过程可实时渲染
 - 种子化确定性渲染，支持 golden-image 测试与导出
-- 21 个 Agent Skills 与 /llms.txt 文档供 agent 直接读取
+- 21 个 Agent Skills，兼容读 SKILL.md 的 agent
 
 ## 适用场景
 
-- 让编码 agent 生成 3D 产品展示、数据可视化与开屏动画
-- 确定性导出 MP4/GIF/PNG 用于社交媒体与幻灯片
-- 在浏览器中嵌入可交互的 WebGPU/WebXR 场景
+- 让 agent 生成 3D 产品展示、数据可视化和幻灯片动画
+- 从一张照片重建 3D 道具（img2scene 插件）
+- 导出适配 X/LinkedIn/TikTok 等平台的 MP4/GIF 视频
+- 将 three.js 或 Remotion 项目迁移到类型化场景
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `b5a767bad69a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `af68acb1f5ad` · [字段定义](../../DATASET.md)*

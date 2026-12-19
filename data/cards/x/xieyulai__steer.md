@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/xieyulai/steer) · [官网](https://github.com/xieyulai/steer) · 个人维护 · 中文 README
 
-**AI4R 自主实验治理框架：冻结任务与评分，agent 只改实现**
+**给研究者用 agent 自主改代码跑实验的证据治理框架**
 
-面向自动/自主科研（AI for Research）的实验治理模板框架：用户把已有训练项目接入，冻结任务、数据边界、主指标、评测器与时间预算为 contract；agent 仅在 workspace 写代码并多轮搜索，scoreboard 记录每轮 diff/日志/分数，最后经审计由人盖章 keep/park/reject。通过 install.sh 把 17 个技能安装到 ~/.cursor/skills 与 ~/.claude/skills，在 Cursor 或 Claude Code 中以斜杠命令驱动五步循环（打分原仓库→接入→设下界与公开对照→搜索→审计）。支持监督学习、强化学习、物理约束训练等多范式场景示例。
+AI4R 实验框架：接入已有训练项目，冻结任务、评分器与证据作为只读契约，让 agent 在可写 workspace 中修改实现并多轮搜索训练。核心机制为五步循环——原始评分→冻结契约→下界与公开对照→自主/手动搜索→审计后由人决定保留。提供 17 个 skills，需在 Cursor 或 Claude Code 中调用。要求 Unix shell、Python 3.10+ 与 Poetry；审计与健康检查不进入记分板，结果由人裁决。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 冻结任务/评分器/证据的 contract 治理机制，agent 不可改考卷
-- 17 个技能以斜杠命令运行（/auto-nn-init、/auto-nn-auto-run、/auto-nn-audit 等）
-- 每轮保留 diff、日志与分数的 scoreboard，按 scenario 分列
-- 审计含复现、多种子与消融，结论由人决定 keep/park/reject
+- 冻结契约治理：agent 可改实现，不可改任务/官方测试/记分板
+- 五步循环含下界与公开对照双标尺及离板审计（复现、多种子、消融）
+- 17 个 skills 链接至 Cursor 与 Claude Code 调用
+- 健康检查检测契约/工作区破坏与模板版本一致性
 
 ## 适用场景
 
-- 把我已有的训练仓库接入，让 agent 在治理下自主搜索更优实现
-- 为自主实验设置朴素下界与公开对照两条基准线
-- 对当前最优结果做复现/多种子/消融审计后再采纳
+- 让 agent 在已有训练仓库上自主多轮搜索并受治理约束
+- 对 agent 找到的最优结果做多种子复现与消融审计
+- 多实验设定分别追踪分数，避免混入单一排行榜
 
 ## 场景标签
 
-`编码 Agent` `模型评测` `科研工具` · 领域:编码与开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  STEER (Steerable and Traceable autonomous Experimentation for Evidence-governed AI Research) is an AI4R (AI for Res
-> L20: That fence is **governance**: the agent searches; the task, the official test, and the evidence stay yours. Health 
-> L62: Skills are **linked** into `~/.cursor/skills/` and `~/.claude/skills/`. Your experiment project does not get a copy
+> L4:  You freeze the task, the scorer and the evidence. The agent may change the implementation, not the exam. Install it
+> L30: Five steps: score the source repo → onboard so the task and evaluator freeze as a contract → set a naive lower boun
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `d01f3d95c4a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6cff63ca272a` · [字段定义](../../DATASET.md)*

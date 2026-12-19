@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/getnoyau/noyau) · [官网](https://getnoyau.com) · 组织维护
 
-**给开发者的自托管 AI 编码 agent 统一指挥台**
+**自托管的 AI coding agent 统一工作区：多引擎+共享记忆**
 
-面向开发者的自托管工作台，把 25+ 个 AI agent CLI 集中在一台机器上运行：跨引擎共享持久记忆（可在 Claude Code 与 Codex 等引擎间切换而保留上下文）、agent 间消息与任务委派、定时任务与带人工审批的持久工作流、Git worktree 与 PR 审查、多用户角色/OIDC SSO/Passkeys、Linux 成员沙箱（bwrap + Landlock）及零遥测。通过安装脚本或 npx 启动，提供 Web、桌面与 Android 客户端；另有尚未上线的付费托管远程接入服务 Noyau Connect。
+面向开发者与团队的自托管多用户工作区，可在本机运行 25+ 个 AI agent CLI。核心机制包括跨引擎共享记忆（从 Claude Code 切到 Codex 保留上下文）、agent 间消息传递与任务委派、持久会话与定时任务、含人工审批的持久工作流、Git worktree 与 PR 审查、OIDC SSO/Passkeys/Linux 沙箱。提供 Web、桌面（.deb/AppImage/Windows/macOS）与 Android 客户端。AGPL-3.0 许可，不转售 token、零遥测；另有闭源的付费托管服务 Noyau Connect（即将推出）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 跨引擎共享记忆：切换 agent CLI 时保留知识与上下文
-- agent 协作：互相通信、委派任务、共享文件与项目知识
-- 多用户服务器：角色、OIDC SSO、Passkeys、审计日志、Linux 沙箱
-- 内置 OpenAI/Anthropic 兼容模型网关、插件 SDK、API 与 MCP server
+- 跨引擎共享记忆：切换引擎不丢失 agent 上下文
+- 支持 Claude Code、Codex、Gemini CLI、Cursor、Copilot 等 25+ 引擎及任意 ACP agent
+- 多用户服务器：角色、OIDC SSO、Passkeys、审计日志、Linux 成员沙箱（bwrap + Landlock）
+- 提供 OpenAI/Anthropic 兼容模型网关、插件 SDK、API 与 MCP server
 
 ## 适用场景
 
-- 在自有机器或服务器上统一管理多个 AI 编码 agent
-- 团队多人共用 agent 工作区并控制访问权限
-- 从手机远程查看或审批 agent 的执行结果
-- 在 Claude Code、Codex 等引擎间切换而不丢失上下文
+- 在一台自托管机器上统一管理多个 AI coding agent
+- 团队协作使用 agent 并保留共享项目知识与审批流程
+- 通过手机 Web/PWA 远程跟进和批准 agent 工作
 
 ## 场景标签
 
@@ -38,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L5:  The self-hosted workspace for your AI agents.
 > L34: Supported engines: Claude Code, Codex, Gemini CLI, OpenCode, Antigravity, Cursor, Copilot, Kiro, Grok Build, Pi, an
 > L84: Noyau pairs a coding workspace with an orchestration layer:
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `6b2e113ecca4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b0dd630fd129` · [字段定义](../../DATASET.md)*

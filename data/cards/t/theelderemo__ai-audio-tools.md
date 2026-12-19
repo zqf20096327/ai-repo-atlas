@@ -2,9 +2,9 @@
 
 ⭐ 32 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/theelderemo/ai-audio-tools) · [官网](ai-audio-tools.com) · 个人维护
 
-**AI 音频与音乐工具社区策展清单，按任务分类导航**
+**面向音乐/音频创作者的 AI 工具分类清单**
 
-收录音频与音乐领域 AI 工具的 awesome-list，条目按创作生产、歌词写作、语音翻唱、源分离、母带处理、插件、分析推荐、健康、播客、听力与声音检测等类别组织，并配以'I want to...'任务导航表帮助用户按需求查找。每个条目标注 free/freemium/paid/api/open-source/vst/hardware 等徽章及简述，另提供交互式索引页面。面向寻找音频 AI 工具的创作者与开发者，本身不含可安装的软件。
+Awesome 格式的 AI 音频与音乐工具目录，按 Creation & Production、Lyric Writing、Voice Covers、Source Separation、Mastering、Plugins、Analysis、Health、Podcast、Speech、TTS、Development 等类别组织条目；每个条目带 free/freemium/paid/api/open-source/vst 等徽章标注定价与形态，提供按目标（如去人声、克隆声音、做播客）查询的索引表，并支持交互式浏览。清单本身不提供工具，仅收录与分类。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按任务场景组织的分类导航表（I want to...）
-- 条目附免费/付费/API/开源/插件等徽章标注
-- 覆盖创作、分离、语音克隆、健康、播客等 10+ 类别
+- 按十余个使用场景分类组织 AI 音频工具条目
+- 每条标注定价模式（free/freemium/paid）与形态（api/open-source/vst）
+- 提供按目标（做歌/克隆声音/去人声等）查询的索引表
+- 标注 Suno、Riffusion、Stable Audio 等开源性信息
 
 ## 适用场景
 
-- 找能从文本生成完整歌曲的 AI 工具
-- 查找人声分离或翻唱生成的服务
-- 按免费/开源/付费徽章筛选音频工具
+- 想从头生成一首完整歌曲时找合适工具
+- 想从音轨中分离人声或分轨时比对选项
+- 想构建音频 AI 应用时查找开发类工具
 
 ## 场景标签
 
@@ -36,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: **Browse the interactive index ↗**
-> L16: |Make a full song from scratch|Creation & Production|
+> L1: AI Audio Tools
 > L27: |Creation & Production|Lyric Writing|Voice Covers|Separation|
+> L44: ## Creation & Production
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2b058ecc9b0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bb55d7c7f0ee` · [字段定义](../../DATASET.md)*

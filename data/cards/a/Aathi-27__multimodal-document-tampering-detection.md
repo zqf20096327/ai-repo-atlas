@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT-0 · 推送 2026-12-17 · [GitHub](https://github.com/Aathi-27/multimodal-document-tampering-detection) · 个人维护
 
-**银行文件篡改检测系统：CV+OCR 六信号融合与风险评分**
+**面向银行文档欺诈检测：CV+OCR 六信号融合与 PDF 结构分析工具**
 
-面向银行文件欺诈检测的多模态管线：对文档图像或 PDF 并行运行 ELA、Grad-CAM、MC Dropout、OCR 空间匹配、patch 定位等 6-7 种信号，加权融合后输出分层风险评分与热图。提供 Streamlit 本地应用、FastAPI REST 后端（API key 认证、OpenAPI 文档）和 React/Next.js 仪表盘，另含报告生成、文档类型分类、多语言 OCR（17+ 语言）、A/B 测试、漂移监控、告警（Email/Slack/SMS）与 TFLite/ONNX 模型优化脚本。MIT-0 许可。
+面向银行文档欺诈检测的本地工具：一条确定性 PDF 结构分析通道（解析修订、残留文本、字体、日期不一致、签名后对象，仅用标准库、不依赖模型），一条 6 信号 CV+OCR 融合管线（ELA、Grad-CAM、MC Dropout、OCR 空间 IoU、补丁热图，另含 copy-move 第七信号），输出分级风险评分。通过 Streamlit 应用与 FastAPI 后端本地运行，附 React 仪表盘与 HTML/JSON 报告。限制：结构通道无法检测打印重建的 PDF 与无文本层扫描件，签名仅按字节范围报告。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 6 信号 CV+OCR 并行融合管线（ELA、Grad-CAM、MC Dropout、OCR 空间 IoU 等）
-- FastAPI REST 后端 + React/Next.js 仪表盘 + Streamlit 应用三种交付形态
-- PDF 支持、17+ 语言 OCR、文档类型自动分类（paystub/银行流水/证件/护照）
-- A/B 测试、预测漂移监控、对抗鲁棒性测试与 TFLite/ONNX 优化脚本
+- PDF 结构确定性分析：14 类命名 finding，仅标准库解析原始字节
+- 6 信号 CV+OCR 融合管线，批量推理与并行执行
+- FastAPI 后端、Streamlit 应用与 React 仪表盘三种交付形态
+- TFLite INT8/FP16 与 ONNX 导出的模型优化脚本
 
 ## 适用场景
 
-- 我需要检测银行流水、工资单等文件是否被篡改
-- 构建文档欺诈检测的 REST API 服务与可视化仪表盘
-- 对检测模型做漂移监控、告警与量化部署优化
+- 检测工资单、银行流水等文档图像是否被篡改
+- 审计 PDF 在签发后是否被编辑（如金额改写、签名后追加对象）
+- 本地部署文档欺诈检测 API 并接入邮件/Slack 告警
 
 ## 场景标签
 
-`图像视频处理` `OCR` `目标检测` · 领域:感知与多模态
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Real-time bank document fraud detection using an **optimized 6-signal CV+OCR fusion pipeline** with parallel executi
-> L36:       ├─► ela.py               → ELA tampering score + heatmap (in-memory)
+> L42: `pdf_structure.py` reads a PDF as bytes and reports what the file's own structure says about editing.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `1de76cc371e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7826a0072e9` · [字段定义](../../DATASET.md)*

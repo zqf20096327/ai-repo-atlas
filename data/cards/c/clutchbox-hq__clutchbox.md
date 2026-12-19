@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/clutchbox-hq/clutchbox) · [官网](https://www.clutchbox.dev) · 组织维护
 
-**把用户登录态同步到 agent 运行环境的浏览器会话基础设施**
+**为 AI Agent 同步登录态的 Chrome 扩展与自托管服务**
 
-由 Chrome 扩展、服务端、TypeScript SDK 组成的登录态同步系统：扩展按站点逐个授权读取 cookie，服务端 AES-256-GCM 加密存储最新捕获，agent 侧通过 Playwright/CDP 适配器将差异写入 agent 浏览器，实现 agent 会话自动登录。面向两类用户：想让 Claude/ChatGPT 等 agent 以本人身份操作的个人用户，以及需让应用以各用户身份开浏览器会话的开发者。单机环境提供 Docker 自托管（需 E2B API key 与 Postgres），提供 MCP 服务端与计算机会话管理。单向同步、不动密码。
+由 Chrome 扩展按站点捕获 cookies 并单向同步到服务端，Agent 侧通过 CDP、Playwright、browser-use、Stagehand 等运行时适配器应用最新登录态，无需输入密码或处理 2FA。面向两类使用者：个人让 Claude/ChatGPT 等助手以本人身份在托管的浏览器计算机上运行；开发者通过 TypeScript SDK 为应用用户开分会话。整个产品可自托管（Docker + E2B API key），cookies 以 AES-256-GCM 加密存储。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Chrome 扩展按站点授权捕获 cookie，服务端 AES-256-GCM 加密存储
-- Playwright/CDP 适配器按差异应用最新登录态到 agent 浏览器
-- TypeScript SDK 可为成员开具 CDP 计算机会话（E2B 沙箱）
-- Docker + Postgres 自托管整套产品，含 MCP 服务端与实时观看/接管
+- Chrome 扩展按站点捕获 cookies，单向同步到 Agent 浏览器，密码/passkey/2FA 密钥不离开本机
+- 提供 @clutchbox/apply、playwright、runtime-e2b 等多运行时适配器
+- TypeScript SDK 按 REST API 开分会话并经 CDP 驱动浏览器
+- 支持 Docker + E2B 自托管，含 MCP 服务器供 Agent 接入
 
 ## 适用场景
 
-- 让 AI agent 在已登录状态下操作我授权的网站
-- 为自己的应用按用户身份开启带登录态的浏览器会话
-- 替代手工导出/维护 cookie 文件，保持登录态持续更新
+- 让 Claude Code、Codex 等 Agent 以我的登录身份操作指定网站
+- 为应用的用户各自开一个已登录的浏览器会话供自动化使用
+- 在自己控制的 E2B 沙箱中运行保持登录的 Agent 浏览器
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L21: A Chrome extension keeps the sign-ins for the sites you pick in sync, one way, to where your agents run: a hosted c
-> L34: 2. Open a session for them with the SDK.
+> L75: The web app is the whole product for one organization: sign-in, browser sync, a computer per member on your own E2B
+> L102: |`plugins/clutchbox`|The agent plugin for Claude Code, Codex, Claude, and ChatGPT: the hosted service's MCP server
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `dac9b0449666` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7141bb9d63c2` · [字段定义](../../DATASET.md)*

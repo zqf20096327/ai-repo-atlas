@@ -2,9 +2,9 @@
 
 ⭐ 30 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
 
-**摄影师的本地 AI 选片工具：自动剔除糊片闭眼与重复**
+**面向摄影师的本地 AI 照片筛选工具，自动剔除模糊、闭眼与重复照片**
 
-面向摄影师的桌面选片应用，覆盖 macOS（Apple Silicon）与 Windows，基于 Tauri 2 构建，MIT 许可开源。将 RAW 或 JPEG 文件夹拖入后，本地运行 ONNX 模型检测失焦、运动模糊、闭眼、曝光偏差与重复/连拍，将照片分为 Selected、To review、Rejected 三组；支持键盘复核（用户决定优先于 AI 判定）、导出星标与色标到 Lightroom/Capture One/Bridge/darktable 的 XMP、复制选片或归档废片。基础功能免费无账号、100% 本地离线；付费 Plus（一次性 25 美元/欧元）提供更大模型的最大精度、AI 语义搜索与详细统计。可选将选片发送至 Pelli 画廊（需 Pelli 账号）。
+基于 Tauri 2 的 Mac/Windows 桌面应用，将拍摄文件夹拖入后自动按模糊、运动模糊、闭眼、曝光偏差、连拍与重复等标准分类为 Selected / To review / Rejected 三组。模型经 ONNX Runtime 在本地运行（Apple Silicon 用 CPU，Windows 用 DirectML），照片不上传、可离线工作。读取相机内嵌的 RAW 预览而非解码 RAW，支持主流相机格式。导出 .xmp 星级、色标与 Pick/Reject 标记供 Lightroom、Capture One、Bridge、darktable 使用；也可复制选片或移入废片子文件夹，不删除任何文件。MIT 许可，免费无账号；一次性付费的 Plus 增加更高精度模型、AI 搜索与详细统计。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地 ONNX Runtime 推理：Apple Silicon 用 CPU，Windows 用 DirectML 加速，离线可用
-- 检测失焦、运动模糊、闭眼、曝光偏差、连拍与重复，并给出逐项拒绝理由
-- 导出星标/色标/Pick 标志到 XMP，兼容 Lightroom、Capture One、Bridge、darktable
-- 连拍分组、三种敏感度切换即时重排、支持 Canon/Nikon/Sony/Fujifilm 等多种 RAW 格式
+- 本地 ONNX Runtime 推理（Apple Silicon CPU / Windows DirectML），离线可用
+- 按模糊、闭眼、曝光、连拍去重等标准分三档，每项检查可单独开关
+- 导出 .xmp 星级与色标至 Lightroom / Capture One / Bridge / darktable
+- 支持 CR2/CR3、NEF、ARW、RAF、DNG 等 RAW 及 JPEG/PNG/TIFF
 
 ## 适用场景
 
 - 婚礼或活动拍摄后快速筛选上千张照片
-- 批量剔除闭眼、失焦和重复镜头再进 Lightroom 修图
-- 向客户交付前整理选片并生成画廊
+- 把选片结果与星级直接导入 Lightroom 工作流
+- 连拍组中自动保留最佳一张并归档废片
+- 无网络环境下离线整理照片
 
 ## 场景标签
 
- · 领域:摄影/图像工具
+ · 领域:摄影/桌面工具
 
 ## 证据(README 行号)
 
-> L6: Drop a shoot: blurry shots, closed eyes and duplicates are set aside, the best photos are kept. About 1,000 photos i
+> L5: **Free AI photo culling for Mac and Windows. Unlimited, no account, 100 % on your computer.**
 > L28: - **100 % local.** The AI models run on your computer with ONNX Runtime, on the processor of Apple Silicon Macs (th
-> L31: Pelli Instant is made by the team behind Pelli, the platform where photographers deliver and sell their work. The a
+> L38: 2. **Let it sort.** Before the first analysis, Pelli Instant shows what it will check; turn off what you don't want
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `df2fac45e169` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4ccca8225501` · [字段定义](../../DATASET.md)*

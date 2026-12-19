@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/matthewdcage/llm-swarm-router) · 个人维护
 
-**局域网多机本地 LLM 后端的 mesh 路由器：聚合分发推理请求**
+**为本地 LLM 后端组网的路由器：多机分摊推理负载**
 
-面向运行本地推理或使用 base_url 接入工具的用户：在每台机器上运行轻量 agent，自动发现 localhost 的 oMLX、Ollama、LM Studio、vLLM 与自定义 OpenAI 兼容服务器，通过 mDNS 或集群令牌在局域网内发现对等节点，将推理请求分发到各机器以分摊负载，并对外暴露单一 OpenAI/Anthropic 兼容端点（:11400）供 Cursor、Claude Code 等客户端使用。macOS 提供菜单栏应用（需从源码构建，DMG 待公证），Linux/Windows 为 alpha 打包。Windows 服务注册存在已知启动失败问题，需以 netllm serve 方式运行。
+一个运行在 macOS/Linux/Windows 上的本地 LLM mesh 路由协调器：在每台机器上运行轻量 agent，自动发现本机的 oMLX、Ollama、LM Studio、vLLM 等后端及自定义 OpenAI 兼容服务，通过 mDNS/token 在局域网内发现兄弟节点，将 agent 与 API 请求分布到多台机器以摊分推理负载，并对外暴露统一的 OpenAI 兼容端点（:11400/v1）与 Anthropic Messages 端点。提供 macOS 菜单栏应用、Linux deb/rpm+systemd、Windows zip 安装方式，以及 CLI/源码运行路径；含 web 仪表盘、model_pools、model_aliases、cloud_priority 等配置项。要求 Python 3.11+，面向已运行本地推理或多机 home lab 用户。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 自动发现 oMLX/Ollama/LM Studio/vLLM 本地后端并持久化 URL
-- LAN 内 mDNS 或集群令牌组网，同模型负载自动分摊（local_spillover）
-- 单一 OpenAI/Anthropic 兼容端点供编辑器与工具接入
-- 模型池、模型别名、cloud_priority（cloud/local/none/auto）路由策略
+- 自动扫描本机后端（oMLX/Ollama/LM Studio/vLLM 端口）并持久化 URL
+- LAN mesh：mDNS 发现节点，token 鉴权，同模型负载自动溢出（local_spillover）
+- 统一暴露 OpenAI 兼容与 Anthropic Messages 两个稳定端点
+- web 仪表盘、netllm CLI（status/peers/models/doctor）
 
 ## 适用场景
 
-- 把家里多台不同系统的机器组成本地推理集群
-- 让 Cursor、Claude Code 等客户端只配一次 URL 即可使用全部机器的模型
-- 多机间分摊同一模型的推理负载以提升吞吐
+- 把家里多台机器的 GPU 组成一个本地推理池
+- 给 Cursor、Claude Code 等编辑器配一个统一 base_url
+- 多后端多端口环境下避免逐项目维护 failover 列表
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `28c70cdd25f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b58007cee1a3` · [字段定义](../../DATASET.md)*

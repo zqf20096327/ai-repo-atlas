@@ -2,15 +2,15 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
 
-**把 AI 编码会话日志变成游戏化角色卡片的 agent 技能**
+**读取 AI 编码会话日志生成游戏化角色卡的 agent 技能**
 
-一个运行在 Claude Code 中的 agent skill（也支持插件方式安装）：读取本地会话日志（Claude Code 原生支持，Codex CLI/OpenCode/Gemini CLI/Copilot 经文档化的日志格式），用纯标准库 Python 离线计算固定量表指标，生成含头衔、等级、74 个成就、六项量表、经济与武器库统计的角色卡片；LLM 仅撰写编年史与优缺点挑选。输出为聊天内嵌组件和自包含 HTML 卡片，全程本地运行、无网络调用、无 API key，提供 RU/EN 双语。
+以 Claude Code 技能形式分发：scripts/analyze.py 只读解析 ~/.claude/projects 的 JSONL 日志（Claude Code 开箱即用，Codex CLI、OpenCode、Gemini CLI、Copilot 经文档化日志格式支持），去重消息后计算固定公式指标，生成含 74 个成就、六项量表、标题/等级/职业的角色卡；Claude 仅负责撰写编年史与优劣势文本，render.py 负责渲染卡片。纯 stdlib Python，零依赖、无网络调用、无 API key，100% 本地运行，输出 RU/EN 双语。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 读取 Claude Code/Codex CLI/OpenCode/Gemini CLI/Copilot 会话日志生成游戏化档案
-- 74 个成就与冻结公式的固定量表指标（SCALE）
-- 纯标准库 Python、100% 本地、零依赖、无网络调用
-- 输出内嵌聊天组件与自包含 HTML 卡片，RU/EN 双语
+- 读取本地会话日志（Claude Code 开箱，其余 harness 有文档化格式），只读不修改
+- 74 个成就与冻结公式的固定量表，附引用研究的优劣势建议（sources.md）
+- LLM 仅撰写编年史与优劣势文本，指标计算与 HTML 渲染由脚本完成
+- 100% 本地：stdlib-only Python，零依赖、无网络、无 API key；RU/EN 双语
 
 ## 适用场景
 
-- 查看自己与 AI 结对编程的行为画像与成就
-- 对比不同时期的指标变化与等级成长
-- 获取基于自身指标并附研究出处的改进建议
+- 把自己的 Claude Code 使用记录生成可分享的角色卡 HTML
+- 按周/日期范围/单项目查看自己的 prompt 使用习惯统计
+- 对比固定量表指标与朋友互相比较使用风格
 
 ## 场景标签
 
- · 领域:开发者工具/会话分析
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: Prompt Warrior is an agent skill that reads your local session logs — Claude Code out
-> L135: Under the hood: `scripts/analyze.py` reads `~/.claude/projects` JSONL logs (read-only),
+> L20: you've been grinding for months without knowing it. Runs 100% locally on stdlib Python —
 > L136: deduplicates your messages, computes metrics and writes `profile.json`; Claude authors
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8b24ae7ec960` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `592fdb9d0ac8` · [字段定义](../../DATASET.md)*
