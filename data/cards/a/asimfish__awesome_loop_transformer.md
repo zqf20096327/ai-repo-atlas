@@ -1,10 +1,10 @@
 # asimfish/awesome_loop_transformer
 
-⭐ 26 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护 · 中文 README
+⭐ 26 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护
 
-**循环/递归深度 Transformer 论文策展清单与深度解读报告**
+**循环 Transformer/ recurrent depth 领域的 333 篇论文策展清单**
 
-围绕 looped / recurrent-depth / weight-tied transformers 及潜在推理主题的论文策展仓库：收录 122 篇论文（2018–2026），按理论、规模化预训练、效率、稳定性、自适应计算等 16 类组织；五篇核心论文（如 Universal Transformers、Huginn 递归深度方法等）配有中英逐篇深度报告、保版式中译 PDF、带十条趋势洞见的综述，以及 HTML/Beamer/PPTX 多格式幻灯片，并提供 CSV/JSON 机器可读论文列表。起始来源为微信文章与 @nrehiew_ 推文串。
+面向研究者的循环 Transformer、recurrent depth 与 latent reasoning 论文集：收录 333 条去重条目，按基础理论、架构与预训练、训练与适应、推理与效率、分析与应用、综述等 6 个主题组织，提供英文阅读指南、核心阅读路线和条目注释。附带离线可用的 index.html 论文浏览器，支持搜索、主题/年份过滤、排序、保存阅读记录及论文与代码链接；另提供机器可读目录与已发布模型检查点目录。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 122 篇论文按 16 类组织，覆盖 2018–2026
-- 五篇核心论文配中英深度报告与保版式中译 PDF
-- 综述含分类法、时间线、~60 篇论文地图与十条趋势洞见
-- 提供 HTML/Beamer/PPTX 幻灯片与 papers.csv 等机器可读数据
+- 333 条去重论文条目，按 6 个主题分类组织
+- 英文阅读指南与核心阅读路线（5 篇入门）
+- 离线可用的 index.html 论文浏览器：搜索、过滤、排序
+- 机器可读目录与模型检查点目录
 
 ## 适用场景
 
-- 系统调研循环 Transformer 与潜在推理方向的文献
-- 通过中英报告和综述快速掌握该技术脉络
-- 获取可直接复用的中英文演讲幻灯片
+- 快速梳理循环 Transformer 领域从基础到前沿的文献脉络
+- 按主题查找特定方法（如 adaptive halting、量化）相关论文
+- 离线浏览并管理个人论文阅读进度
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A curated, annotated list of papers on **looped / recurrent-depth / weight-tied transformers** and the latent-reason
-> L9: **中文说明见 README_zh.md。** 五篇核心论文的逐篇深度解读在 `reports/zh/`，保版式中译 PDF 在 `papers/zh/`，趋势综述在 `survey/zh/`，完整中文报告 PDF 见 `repor
-> L56:  &emsp;1. Core Papers (5)
+> L13: Explore looped transformers, recurrent depth, and latent reasoning. A curated path from foundational ideas to train
+> L39: Papers may appear in more than one topic; the catalog contains **333 unique entries**. Original fine-grained catego
+> L22: Open <code>index.html</code> in a browser for search, topic and year filters, sorting, saved readings, and links to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `a5a8497a782c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `06740a69102b` · [字段定义](../../DATASET.md)*

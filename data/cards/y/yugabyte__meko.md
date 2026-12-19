@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yugabyte/meko) · [官网](https://mekodata.ai) · 组织维护
 
-**面向 agent 应用的上下文引擎：统一记忆、知识与决策轨迹**
+**为 AI Agent 提供共享记忆与上下文的本地上下文引擎**
 
-Meko 提供一个本地运行的单二进制上下文引擎，聚合 agent 的集体记忆、共享知识与决策轨迹，按 datapack 组织。二进制内含命令行、服务器、MCP 工具与 REST API；通过 `meko agent connect` 将上下文接入 Claude、Codex 等 MCP 客户端。底层采用混合检索（语义+关键词，cross-encoder 重排）、对话记忆抽取与文件嵌入，本地数据在本地嵌入。仅支持 Apple Silicon macOS 14+ 与 Linux x64/arm64，不支持 Windows；可选链接 Meko Cloud。
+Meko 以单个二进制提供命令行、服务端、MCP 工具与 REST API，将记忆、共享知识、对话与决策痕迹存放在受管 datapack 中，支持混合检索（语义+关键词、cross-encoder 重排）、对话记忆抽取与上传文件的自动分块和嵌入，嵌入与重排在本地运行。通过 `meko agent connect` 接入 Claude Code、Codex 等 MCP 客户端，可链接 Meko Cloud 同步 datapack。仅支持 Apple Silicon Mac 与 x64/arm64 Linux。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Meko 提供一个本地运行的单二进制上下文引擎，聚合 agent 的�
 
 ## 能力要点
 
-- 单二进制同时提供 CLI、服务器、MCP 工具与 REST API
-- datapack 组织记忆、知识库、对话与决策轨迹
-- 混合检索 + cross-encoder 重排，嵌入与重排在本地运行
-- 扩展 Kode 可并行运行多个编码 agent 会话
+- 单二进制集成 CLI、服务端、MCP 工具与 REST API
+- datapack 数据包：独立的记忆、知识、对话与决策痕迹空间
+- 混合检索+cross-encoder 重排，嵌入与重排本地运行
+- 内置 Kode 扩展：浏览器/手机管理多个 Claude Code、OpenCode、Kiro 会话
 
 ## 适用场景
 
-- 给 Claude Code、Codex 等 agent 接入共享记忆与知识库
-- 管理多个项目各自的上下文工作区
-- 让多个编码会话共享设计决策与经验
+- 给本地 Claude Code/Codex 等 agent 接入共享记忆与知识库
+- 跨多个编码会话沉淀设计决策与经验供互相学习
+- 把 PDF/Markdown/CSV 等文档建成可检索的知识库
+- 通过 REST API 或 MCP 从自己的应用读写上下文
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `ed4a64217801` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2cc2a16efa11` · [字段定义](../../DATASET.md)*

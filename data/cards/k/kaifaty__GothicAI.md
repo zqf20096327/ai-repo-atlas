@@ -1,16 +1,16 @@
 # kaifaty/GothicAI
 
-⭐ 26 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 个人维护
+⭐ 26 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 组织维护
 
-**给哥特2重制版加 AI 语音 NPC 对话的开源项目**
+**为《哥特王朝2》提供 LLM 驱动 NPC 对话与语音的开源模组**
 
-基于 OpenGothic 引擎改造的 Gothic II 夜鸦版，NPC 由语言模型驱动：按住按键即可语音对话，36 个剧情角色用克隆的原版俄语配音回答，NPC 有记忆、信念与日常安排，谎言在揭穿前生效，导演系统随游玩生成新任务。架构上引擎内的小桥连接旁路 AI 服务器，快慢双模型分工。状态为早期实验：macOS 需源码构建，Windows/Linux 有预构建包但未经真机验证，需自备俄语原版游戏、ChatGPT 订阅与 Inworld API key。
+基于 OpenGothic 引擎的开源粉丝项目，为《哥特王朝2：夜鸦》加入自由对话、角色记忆与动态剧情：玩家可打字或语音输入，NPC 以各自声音回应并可主动交谈；每个角色基于所见所闻形成信念，剧情导演根据玩家选择生成或调整任务。架构上 C++ 引擎运行世界模拟，Python AI 服务器经 WebSocket 与引擎交换事件，语言模型生成对话并提议动作。需自备正版游戏，语音默认走可能产生费用的外部服务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 语音对话 NPC：语音识别、LLM 回复、克隆配音与口型手势同步
-- NPC 记忆绑定存档分支，谎言与传闻在游戏内产生真实后果
-- 导演系统按玩家行为追加任务、角色与隐藏挑战
-- 引擎内运行的小型神经网络控制近战（--neural-body 开关）
+- 自由文本/语音输入的 NPC 对话，角色以各自声音回应并主动发起交谈
+- 角色记忆系统：信念源于亲历、被告知或传闻，谎言可被目击者揭穿
+- 剧情导演基于原任务与玩家选择生成新任务，存档回滚可恢复记忆状态
+- Luau 脚本与数据文件的模组工具，可脱离 Gothic II 数据运行独立游戏
 
 ## 适用场景
 
-- 以语音与哥特2的 NPC 自由对话推进剧情
-- 体验谎言、证人与传闻系统的 RPG 沙盒玩法
-- 研究游戏引擎与 LLM 服务的桥接架构
+- 用自然语言与 NPC 谈判交易、许诺或脱身，替代固定对话树
+- 为 RPG 开发者提供带角色记忆与动态任务的引擎扩展参考
+- 用 SDK 编写独立于原游戏的 RPG 世界与角色
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`聊天机器人` `语音识别` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: Это оригинальная игра на движке OpenGothic с нашими изменениями. За персонажами стоят языковые модели. Зажимаешь кла
-> L89: - Игра — OpenGothic с нашими изменениями (`OpenGothic/`). Тонкий мост внутри движка говорит с ИИ-сервером (`server/
-> L98: **Что нужно:** русская Gothic II Gold (с «Ночью Ворона»), подписка ChatGPT (мозг жителей), ключ API Inworld (распоз
+> L9: **Conversations lead to action.** You can use the original dialogue choices or speak and type in your own words. Cha
+> L33: The launcher starts the game and its local services. The engine and the Python AI server exchange world events and 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5f674f768381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `63bc4ec1238c` · [字段定义](../../DATASET.md)*

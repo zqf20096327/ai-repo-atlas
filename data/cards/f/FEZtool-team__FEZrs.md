@@ -4,7 +4,7 @@
 
 **遥感多光谱图像处理与光谱分析 Python 库**
 
-由 FEZtool 开发的 Python 库，面向地学遥感的栅格图像处理与光谱分析：提供高斯/拉普拉斯/Sobel 等滤波、对比度增强与边缘检测、TIFF 地理栅格数据支持，以及 NDVI/NDWI/SAVI 等遥感指数计算。通过 KMeansCalculator、SVMCalculator 等模块支持图像分类与聚类，并含 Landsat8、Geoeye 等传感器专用模块。以 pip/conda 包形式分发，可与 FastAPI 等 Python Web 应用集成。
+面向遥感领域的地理空间多光谱图像处理库，提供滤波（高斯/拉普拉斯/中值等）、对比度增强、边缘检测、TIFF 栅格数据读取、光谱分析与遥感指数计算（NDVI/NDWI/SAVI 等），并含 KMeans、SVM、GLCM、PCA 等机器学习相关计算模块。通过 pip/conda/mamba 安装，支持与 FastAPI 类 Python Web 应用集成，提供在线文档、教程与 Zenodo 引用。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 滤波、对比度增强、边缘检测等图像处理工具
-- NDVI/NDWI/SAVI 等遥感指数与光谱剖面计算
-- KMeans/SVM 分类与聚类、PCA 特征提取模块
-- 支持 TIFF 地理栅格数据，含 Landsat8/Geoeye 专用模块
+- 30+ 计算模块，覆盖滤波、光谱指数、Mosaic、时相处理等
+- 含 KMeans/SVM/GLCM/PCA 等机器学习分析模块
+- 支持地理空间 TIFF 栅格与 Landsat8/Geoeye 卫星影像
+- 提供 pip/conda/mamba 三种安装方式与在线文档教程
 
 ## 适用场景
 
-- 对卫星多光谱影像做滤波与遥感指数计算
-- 对遥感影像做分类、聚类与特征提取
-- 在 FastAPI 等 Python 服务中嵌入遥感处理能力
+- 对多光谱卫星影像做 NDVI 等遥感指数计算
+- 对栅格影像做滤波、边缘检测等预处理
+- 用 KMeans/SVM 对遥感影像做分类聚类
+- 把影像分析能力集成进 FastAPI Web 服务
 
 ## 场景标签
 
-`图像视频处理` `目标检测` · 领域:感知与多模态
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L6: FEZrs is a Python library developed by FEZtool for geospatial multispectral image processing and spectral analysis i
-> L14: ✅ Tools for image classification, clustering, and feature extraction
+> L16: ✅ Tools for image classification, clustering, and feature extraction
+> L91: - `SVMCalculator`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ebadb53f32c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `397be3400069` · [字段定义](../../DATASET.md)*

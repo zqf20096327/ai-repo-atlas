@@ -2,15 +2,15 @@
 
 ⭐ 26 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/JMDC) · [官网](https://fangvv.github.io/JMDC/) · 组织维护 · 中文 README
 
-**论文代码：边云协同 DNN 推理的模型与数据联合压缩框架**
+**论文源码：边缘-云协同的 DNN 模型与数据联合压缩推理系统**
 
-JPDC 2023 论文 "JMDC" 的源码：在中间层将 DNN 分割为边缘与云端两部分顺序执行，采用注意力机制选择重要模型通道与中间输出重要区域，并以可配置位宽量化压缩传输数据；可根据延迟/精度需求与资源条件自适应确定分割点与压缩策略。实现基于 PyTorch，支持 AlexNet/VGG16 逐层执行，云端服务器与边缘客户端通过 TCP socket 通信，在 Raspberry Pi 4B 与 CIFAR-10 上做了实验。运行需自行准备 CIFAR-10 数据集与预训练模型 .pkl 文件。
+发表于 JPDC 期刊论文的源码实现：将 AlexNet/VGG16 按层切分到边缘设备与云服务器协同推理，用注意力机制筛选重要模型通道与中间输出区域，配合可配置位宽的量化压缩降低传输开销，并根据延迟/精度需求自适应确定分割点。提供云服务器与边缘客户端两端的 TCP 通信代码，基于 CIFAR-10 数据集评估准确率与延迟，实验硬件为 Raspberry Pi 4B。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ JPDC 2023 论文 "JMDC" 的源码：在中间层将 DNN 分割为边缘与云端
 
 ## 能力要点
 
-- 注意力机制选择重要通道与中间输出区域
-- 可配置位宽的张量量化模块压缩传输数据
-- 逐层执行接口支持 AlexNet/VGG16 的边云分割
-- 自适应确定最佳分割点与压缩策略
+- AlexNet/VGG16 逐层执行接口（startLayer/endLayer 分割推理）
+- 可配置位宽的中间特征量化/反量化压缩模块
+- 云服务器与边缘客户端通过 TCP socket 协同完成推理
+- 提供独立脚本在全量 CIFAR-10 测试集上评估准确率
 
 ## 适用场景
 
-- 复现边云协同 DNN 推理的论文实验
-- 研究 DNN 分割与量化对延迟/精度的影响
-- 在 Raspberry Pi 等边缘设备上实验低延迟推理
+- 复现论文中边缘-云 DNN 分割推理实验
+- 研究 DNN 模型分割与中间数据压缩策略
+- 在树莓派等边缘设备上测试低延迟协同推理
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`模型量化` `推理引擎` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: This is the source code for our paper: **JMDC: A Joint Model and Data Compression System for Deep Neural Networks Co
 > L6: > Deep Neural Networks (DNNs) have shown exceptional promise in providing Artificial Intelligence (AI) to many compu
-> L39: ### Edge Client (`initMobile.py`)
+> L23: Each model supports per-layer execution via a custom `forward(x, startLayer, endLayer, isTrain)` method, enabling f
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `6886eecf7b0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e669abe199bd` · [字段定义](../../DATASET.md)*

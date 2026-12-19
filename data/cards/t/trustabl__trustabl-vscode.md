@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/trustabl/trustabl-vscode) · 组织维护
 
-**VS Code/Cursor 扩展：保存时扫描 AI agent 代码的可靠性问题**
+**在 VS Code/Cursor 中扫描 agent 代码可靠性问题的诊断插件**
 
-面向 VS Code、Cursor、Windsurf、VSCodium 的编辑器扩展，在保存相关文件（Python/TypeScript 源码、.claude/agents/*.md、依赖清单）时调用外部 trustabl CLI 运行 `trustabl scan --format json` 并解析 JSON 报告，以原生诊断、活动栏侧边视图与 webview 详情面板呈现结果。覆盖 Claude SDK、OpenAI SDK、Google ADK、MCP、LangChain、CrewAI、AutoGen 等检测类别，另提供依赖物料清单、基于 OSV 的 CVE 匹配与各面就绪评分。CLI 二进制按设置/PATH/GitHub Releases 顺序解析并校验 sha256。VS Code 可从 Marketplace 安装，其他编辑器需构建 VSIX；需 Node.js 18+ 构建。
+该扩展在保存相关文件时运行 trustabl agent-reliability 扫描器，把结果以原生诊断（Problems 面板）、侧边栏视图（Findings/Scores/Dependencies/Vulnerabilities）和详情 webview 呈现。扩展本身不内置扫描器，而是调用 trustabl CLI 并解析其 JSON 输出；CLI 二进制按设置路径、PATH、GitHub Releases 下载（带 sha256 校验）的顺序解析。Dependencies 视图按生态分组列出声明依赖，Vulnerabilities 视图通过 OSV 数据库匹配 CVE。面向使用 agent 框架开发的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 保存/打开工作区时自动运行扫描并渲染为原生诊断与多视图面板
-- 支持 9 类检测器（claude_sdk/openai_sdk/google_adk/mcp/langchain/crewai/pydantic_ai/vercel_ai/autogen）
-- 依赖物料清单与 OSV CVE 漏洞匹配（可选开启）
-- CLI 二进制自动解析或从 GitHub Releases 下载并校验 sha256
+- 保存/打开工作区时自动运行 trustabl scan 并渲染为原生诊断
+- 检测器类别覆盖 claude_sdk、openai_sdk、google_adk、mcp、langchain、crewai、autogen 等 9 类
+- Dependencies 视图按生态分组的依赖清单 + OSV 数据库 CVE 匹配
+- CLI 二进制自动解析/下载并以 checksums.txt (sha256) 校验
 
 ## 适用场景
 
-- 在编辑器中实时发现 agent 代码的可靠性问题
-- 查看仓库依赖清单与已知 CVE 匹配结果
-- 按 severity/file/scope/rule 分组浏览扫描发现
+- 在 IDE 中边写 agent 代码边获得可靠性问题的实时诊断
+- 审计项目对 agent 框架依赖的清单与已知漏洞
+- 按检测器类别或严重级别过滤扫描结果
 
 ## 场景标签
 
-`代码审查` `网络安全` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Runs the Trustabl
-> L16: The extension does not bundle a scanner, import SARIF, or run a language
-> L94:  (`claude_sdk`, `openai_sdk`, `google_adk`, `mcp`, `langchain`, `crewai`,
+> L95:  (`claude_sdk`, `openai_sdk`, `google_adk`, `mcp`, `langchain`, `crewai`,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4e77501046fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `13476837fbca` · [字段定义](../../DATASET.md)*

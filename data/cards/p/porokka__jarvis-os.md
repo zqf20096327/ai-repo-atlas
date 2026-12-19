@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/porokka/jarvis-os) · 个人维护
 
-**本地多模型个人 AI 助理系统：语音/Telegram/HUD 交互与家庭自动化**
+**全本地多模型 AI 助手系统，带技能模块与家庭自动化**
 
-面向个人用户的完全本地 AI 助理（J.A.R.V.I.S OS）：通过语音唤醒、Next.js 全息 HUD、Telegram、移动端 App 多渠道交互；采用 4-Pass 记忆路由（gemma4）、多模型分层（qwen3/gemma）、ReAct agent 循环与 8-10 步人工审批的 agentic 计划系统执行多步编码任务。记忆层为 MemPalace 向量库 + Obsidian vault + Redis 工作记忆。集成 35+ 技能模块，覆盖编码、git、邮件/电话（Twilio）、FLUX 文生图，以及 Denon/Hue/LG TV 等家庭自动化；可选 Claude API 云端模式（claude_proxy 模拟 Ollama API）。限定 NVIDIA GPU + CUDA、WSL2/Ubuntu、Node.js 20+、Python 3.12+、Ollama、Redis 环境运行。
+以 Ollama/llama.cpp 为本地后端的语音/消息/HUD 交互 AI 助手，包含 4 路记忆路由、带人工审批的多步计划执行系统、35+ 可插拔 Python 技能模块，以及 Redis 工作记忆与 MemPalace/Obsidian 向量长期记忆。同时集成 Denon、Hue、LG TV 等家庭设备控制与 n8n 工作流。要求 NVIDIA GPU（RTX 3090 24GB 测试）、Windows 11+WSL2 或 Ubuntu 22.04+，提供 Windows PowerShell 与 Linux 安装脚本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 4-Pass 记忆路由 + 多模型分层（Fast/Reason/Code/Deep/Cloud）
-- 带自愈与版本化的 agentic 计划系统：人工审批 → 分级 staging 管线
-- MemPalace 向量记忆 + Obsidian vault（2000+ 记忆）+ Redis 工作记忆
-- 35+ 模块化技能：编码/git/邮件/FLUX 文生图/家庭自动化/UE5.8 MCP
+- 4-Pass Memory Router 单次 Gemma 路由完成歧义/记忆/工具选择/分类
+- Agentic 计划系统：8-10 步结构化计划+人工审批+自愈执行器
+- 35+ 可插拔技能模块，配置启停，含家庭自动化与 Unreal Engine MCP 集成
+- 后端回退链：llama.cpp → Ollama → Claude API 代理，零代码切换云端
 
 ## 适用场景
 
-- 用语音或 Telegram 让 AI 助理代我执行多步编码项目并审批结果
-- 把 Obsidian 作为长期记忆库做个人助理
-- 通过 MCP 控制 Unreal Engine 编辑器与 MetaHuman 表情
-- 集中控制家庭影音设备（Denon/Hue/LG TV/Shield）
+- 在本地 GPU 上搭建语音交互的个人 AI 助手
+- 用自然语言执行多步编码项目并人工审批
+- 通过 Telegram/HUD/语音控制家庭影院与 Hue 灯光
+- 让助手驱动 Unreal Engine MetaHuman 表情与动画
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **Just A Rather Very Intelligent System** — A fully local AI assistant with modular skill architecture, agentic plan
-> L22: - **Voice I/O** — Wake word "Hey JARVIS", Whisper STT, Kokoro/Orpheus TTS with 5.1 center-channel output
-> L38: User Input (Voice / HUD / Telegram / API)
+> L20: - **Modular Skills** — 35+ plug-and-play skill modules, enable/disable via config, drop a file in and restart
+> L25: - **Home Automation** — Denon AVR, NVIDIA Shield, LG TV, Panasonic Blu-ray, Philips Hue, internet radio
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ad16ee881463` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f4e929cb807d` · [字段定义](../../DATASET.md)*

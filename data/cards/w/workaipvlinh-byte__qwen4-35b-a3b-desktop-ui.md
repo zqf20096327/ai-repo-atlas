@@ -1,10 +1,10 @@
 # workaipvlinh-byte/qwen4-35b-a3b-desktop-ui
 
-⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护
 
-**面向 Windows 用户的 Qwen4-35B-A3B 本地桌面聊天界面**
+**Windows 桌面界面：本地运行 Qwen4-35B-A3B 并带记忆与文件处理**
 
-针对单一模型 Qwen4-35B-A3B 的非官方 Windows 桌面界面：应用启动并驱动 llama.cpp 的 llama-server 在本机运行模型，不调用云端 API，数据存于本地 SQLite。提供五步首次设置（检测显卡/内存/驱动、从 Hugging Face 下载 GGUF 模型与 llama.cpp、自动调参测速）、长期记忆管理、长对话自动压缩摘要、文件附件读取、受密码保护的局域网/Tailscale 远程访问、Word/PDF 导出、技能文件机制与备份恢复。界面提供英文与越南语。
+为单一模型 Qwen4-35B-A3B 设计的 Windows 桌面聊天界面，启动并驱动 llama.cpp 的 llama-server 于本机 127.0.0.1，不调用云端 API。功能含五步首启设置（检测显卡/内存/磁盘、从 Hugging Face 下载模型与 llama.cpp、自动调参测速）、长期记忆分组管理、超 30 条消息自动摘要压缩、文件附件与工作目录内受审批的读写、Skills 步骤文件、Word/PDF 导出、密码保护的局域网/Tailscale 远程访问。限制：仅 Windows，未测试其他 GGUF 模型，与阿里巴巴/Qwen 团队无关联。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 启动并驱动 llama.cpp 的 llama-server，全程本地运行、不调用云 API
-- 首次运行五步设置：硬件检测、模型与 llama.cpp 下载（SHA-256 校验、断点续传）、自动调参测速
-- 长期记忆分组管理（Profile/Projects/To-dos）与长对话自动压缩摘要
-- 单文件夹内受审批控制的文件读写，以及 Word/PDF 导出与 zip 备份恢复
+- 五步首启设置：硬件检测、断点续传下载、按显存自动选上下文与测速调参
+- 长期记忆分 Profile/Projects/To-dos 三组，含 Considering 确认与 Fading 机制
+- 超长对话自动折叠为摘要，保留目标、决定、数字与待办
+- llama-server 崩溃后自动重启（10 分钟内最多 3 次）
 
 ## 适用场景
 
-- 在本地 NVIDIA 显卡上离线运行 Qwen4-35B-A3B 进行聊天
-- 让助手跨会话记住个人偏好、项目与待办事项
-- 通过手机或笔记本远程访问家里电脑上的本地模型
-- 把本地模型共享给 Pi、OpenCode 等终端编码 agent 使用
+- 在无网络的 Windows PC 上离线使用本地大模型聊天
+- 让助手记住个人偏好与待办并在后续对话中使用
+- 通过手机或笔记本远程访问家里电脑上的模型
+- 为 Pi/OpenCode 等终端编程 agent 提供本地模型服务
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: A desktop interface made for one model: **Qwen4-35B-A3B** running on your own Windows PC. The model does the thinkin
 > L7: Defaults such as the 128k context, the mixture-of-experts offload settings and the reasoning levels are tuned for Qw
+> L128: - An NVIDIA GPU with recent drivers. 12 GB of VRAM is the smallest tested for Qwen4-35B-A3B at Q4; 16 GB or more i
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `468d855d4783` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `19f5a80c1d2a` · [字段定义](../../DATASET.md)*

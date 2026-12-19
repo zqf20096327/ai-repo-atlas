@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/yaoyue123/VidDub) · 个人维护 · 中文 README
 
-**YouTube 视频自动中文配音并发布到国内平台的端到端管线**
+**给内容创作者：YouTube 视频自动中文配音并发布到国内平台**
 
-面向内容创作者与开发者的视频翻译配音工具：管线为 yt-dlp 下载 YouTube 视频，本地 Whisper 生成带时间戳字幕，经 SiliconFlow API（Qwen2.5/DeepSeek）翻译为中文，CosyVoice2 TTS 合成配音，ffmpeg 替换音轨合成视频，并由 social-auto-upload 自动发布到 Bilibili、抖音、快手、腾讯视频、小红书 5 个平台；另提供 AI 生成标题候选与标签。提供 Web UI、CLI 与 REST API 三种使用方式，依赖 SiliconFlow API 密钥与本地 ffmpeg，Docker Compose 可部署。
+VidDub 是一套端到端视频处理管线：通过 yt-dlp 下载 YouTube 视频，本地 Whisper 转写生成带时间戳字幕，经 Google 或 SiliconFlow（Qwen2.5/DeepSeek）翻译为中文，再用 MOSS-TTS-Nano（本地）、Edge-TTS 或 CosyVoice2 合成配音，ffmpeg 替换音轨并生成双语字幕，最后经 social-auto-upload 发布到 Bilibili、抖音、快手、腾讯视频、小红书。提供 Web UI、CLI 与 REST API，Docker Compose 可部署。本地 MOSS+Whisper 路径可离线运行；许可证为 MIT，README 声明仅供个人学习研究使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- YouTube URL→转写→翻译→TTS→合成→发布的全自动管线
-- 本地 Whisper 转写 + CosyVoice2 TTS（支持声音克隆）
-- 一键发布到 Bilibili/抖音/快手/腾讯视频/小红书
-- Web UI + CLI + REST API 三种接口，Docker Compose 部署
+- 下载→转写→翻译→配音→合成→发布的端到端管线
+- 多引擎翻译与配音：Google/SiliconFlow 翻译，MOSS 本地/Edge/CosyVoice2 配音
+- 支持声音克隆（CosyVoice2）与 AI 标题/标签生成
+- Web UI + CLI + REST API 三种使用方式，Docker Compose 部署
 
 ## 适用场景
 
-- 把英文 YouTube 视频做成中文配音视频
-- 将配音后视频一键分发到多个国内视频平台
-- 无头服务器上批量跑视频翻译配音任务
+- 把 YouTube 英文视频自动转成中文配音视频
+- 一键把配音后的视频发布到 Bilibili、抖音、快手等平台
+- 在无 API Key 条件下用本地 MOSS+Whisper 离线完成配音流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L15: > **v5.0** 端到端管线：YouTube URL → Whisper STT → SiliconFlow 翻译 → CosyVoice2 TTS → ffmpeg 合成 → 字幕 → 多平台自动发布。
-> L27: 3. 🌐 **翻译** — 通过 **SiliconFlow AI**（Qwen2.5 / DeepSeek）将英文字幕翻译为中文
-> L28: 4. 🗣️ **配音** — 使用 **CosyVoice2 TTS** 合成自然流畅的中文语音
+> L15: > **v5.3** 端到端管线：YouTube URL → Whisper STT → 多引擎翻译（Google / SiliconFlow）→ 多引擎 TTS（MOSS 本地 / Edge / CosyVoice2）→ ffm
+> L26: 2. 🎙️ **转写** — 使用本地 **Whisper** 将英文语音转为带时间戳的字幕
+> L28: 4. 🗣️ **配音** — 使用 **MOSS-TTS-Nano（本地）/ Edge-TTS / CosyVoice2** 合成中文语音
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c860c8e25e09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7541b33c5a22` · [字段定义](../../DATASET.md)*

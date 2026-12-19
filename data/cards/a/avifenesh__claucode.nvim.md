@@ -2,9 +2,9 @@
 
 ⭐ 25 · Lua · MIT · 推送 2026-10-31 · [GitHub](https://github.com/avifenesh/claucode.nvim) · 个人维护
 
-**连接 Neovim 与 Claude Code CLI 的桥接插件**
+**Neovim 桥接插件：在编辑器内调用 Claude Code CLI**
 
-Neovim 插件，自身不实现 AI，而是调用已安装的 Claude Code CLI：在编辑器内发送提示词、以弹窗流式展示回答或以终端分屏交互；内置 MCP 服务器提供 side-by-side diff 预览，Claude 的文件修改须经用户按 a 接受或 r 拒绝后才写入，并可运行时切换 auto-accept 直通模式。支持多会话隔离的 MCP 服务器、文件变更自动重载 buffer、CLAUDE.md 自动注入说明。前置要求 Neovim 0.10+、Claude Code CLI 与 ANTHROPIC_API_KEY 或已登录会话。
+轻量 Neovim 插件，将 Claude Code CLI 接入编辑器工作流：发送提示词、携带文件/选区上下文、弹出窗口流式显示回复、终端分屏运行 CLI、外部修改自动重载缓冲区。核心机制是内置 MCP 服务器，将 Claude 的文件编辑请求转为侧边 diff 预览，用户逐项接受或拒绝后才落盘；支持多实例会话隔离、CLAUDE.md 自动写入指令、运行时切换自动接受模式。前置要求 Neovim 0.10+ 与已安装的 Claude Code CLI 及 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Neovim 插件，自身不实现 AI，而是调用已安装的 Claude Code CLI：
 
 ## 能力要点
 
-- MCP 驱动的 side-by-side diff 预览，修改须用户批准后写入
-- 每个 Neovim 实例按项目目录获得隔离的 MCP 服务器
-- 终端分屏集成与弹窗流式响应
-- 运行时 :ClaudeAutoAccept 切换免审直通模式
+- MCP 驱动的 side-by-side diff 预览，接受/拒绝后才修改文件
+- 多实例隔离 MCP 服务器，按项目目录哈希区分会话
+- 预置 explain/fix/test/complete 等快捷键命令与流式弹窗
+- 运行时 :ClaudeAutoAccept 切换免审查自动应用
 
 ## 适用场景
 
-- 在 Neovim 内直接向 Claude Code 发送提示词并查看回答
-- 在 Claude 修改文件前审查并批准每处改动
-- 对选中代码片段做解释或生成测试
+- 在 Neovim 内向 Claude 提问和解释代码而不切换窗口
+- 审查 Claude 对文件的每处修改后再应用
+- 团队通过提交 CLAUDE.md 统一 diff 预览行为
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Neovim 插件，自身不实现 AI，而是调用已安装的 Claude Code CLI：
 ## 证据(README 行号)
 
 > L9: A lightweight Neovim plugin that bridges your editor with Claude Code CLI, bringing AI assistance directly into your
-> L249: - 🤖 An AI implementation (Claude handles that)
-> L253: It's a simple bridge - Claude does the AI work, this plugin handles the communication.
+> L85: This plugin includes an MCP (Model Context Protocol) server that provides seamless diff preview functionality. When
+> L251: - 🤖 An AI implementation (Claude handles that)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `6b95459f76b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9239cb7c8724` · [字段定义](../../DATASET.md)*

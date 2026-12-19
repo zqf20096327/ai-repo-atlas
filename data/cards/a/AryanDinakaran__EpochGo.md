@@ -1,10 +1,10 @@
 # AryanDinakaran/EpochGo
 
-⭐ 26 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AryanDinakaran/EpochGo) · 组织维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AryanDinakaran/EpochGo) · 组织维护
 
-**本地多智能体 AutoML 平台：零 API key 完成清洗、调参与部署**
+**本地多智能体 AutoML 平台：上传 CSV 自动完成训练与部署预测**
 
-由 Epochlypse Research 开发的本地优先 AutoML 系统：用户上传 CSV 后，三个基于 CrewAI 与 Ollama 本地模型（推荐 qwen2.5-coder:7b）的智能体分别执行数据预处理、7 种算法基准评测与 RandomizedSearchCV 超参调优、生成 FastAPI 服务脚本与浏览器内预测面板。全程离线运行，无需云服务与 API key。以 Docker Compose 单命令启动，也可脱离 Docker 本地运行；建议 16 GB RAM，8 GB 环境可用 1.5b/3b 小模型。
+EpochGo 是一个本地优先的开源 AutoML 平台，由三个 AI Agent 组成流水线：数据预处理与特征工程、7 种基线算法基准测试与超参数调优（RandomizedSearchCV）、以及生成 FastAPI 预测服务与浏览器内 Prediction Playground。通过 git clone 后以 Docker Compose 一键运行，连接本地 Ollama（推荐 qwen2.5-coder:7b）驱动 Agent，无需 API key。数据集以 CSV 上传，产出可复现的脚本、报告与 joblib 模型文件；需 Docker 与 16GB 内存（推荐 Apple Silicon）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个智能体分工：预处理、7 算法基准+调参、FastAPI 服务生成
-- 零云成本、零 API key，本地 Ollama 模型驱动
-- 自动剔除高基数 ID 列、防目标泄漏的 fold-aware TargetEncoder
-- 生成可复现脚本、模型产物与在线 Prediction Playground
+- 三个自主 Agent 流水线：预处理、基准调优、模型服务生成
+- 基准测试 7 种算法（XGBoost/LightGBM/CatBoost/随机森林等）并自动调参
+- 生成独立 FastAPI 预测微服务与浏览器内 Prediction Playground
+- 本地 Ollama 驱动，无需 API key，支持复用已有 Ollama 实例
 
 ## 适用场景
 
-- 上传 CSV 自动完成清洗、建模与调参，产出最优模型
-- 在浏览器里实时测试训练好的模型预测
-- 在无外网的私有环境中完成机器学习全流程
+- 上传 CSV 自动完成分类/回归建模全流程
+- 在内网或离线环境做私有数据科学建模
+- 快速得到可部署的预测 API 微服务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L22: **EpochGo** is an open-source, local-first AutoML software system developed by **Epochlypse Research**. Simply `git
-> L30: 2. 🏆 **Agent 2: Machine Learning Benchmark & Tuning Specialist**
-> L41:  - Enables an interactive, in-browser **Prediction Playground** to test predictions and probabilities in real time.
+> L3: **Autonomous, Local-First Multi-Agent AutoML Platform**
+> L23: **EpochGo** is an open-source, local-first AutoML software system developed by **Epochlypse Research**. Simply `git
+> L32:  - Evaluates **7 baseline machine learning algorithms** without hyperparameter bias:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2f3cbf4c747c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f8add186963d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/archit15singh/lorevell) · [官网](https://archit15singh.github.io/posts/2026-02-28-designing-cli-tools-for-ai-agents/) · 个人维护
 
-**面向人类与编码代理的本地 Markdown 知识库 CLI**
+**本地 Markdown 知识库，为人和编码 Agent 提供检索与记忆**
 
-以纯 Markdown 文件为知识源、SQLite 为一次性索引的本地知识库工具：提供笔记写入、混合检索（关键词/本地语义向量 AllMiniLM-L6-V2）、双向链接、只读外部快照召回、Git 版本化与回滚。由 Rust 实现，带 CLI、本地浏览器 UI 与 Python 绑定；自身不实现代理运行时或模型，推理交给 Claude Code 或 Codex 等既有代理。支持通过 setup 安装学习技能、dream 命令做带评测门控的批量知识整理。源码构建需 Python 3.9+ 与 Rust 工具链，2.0 接口为破坏性变更，不自动迁移 1.x。
+以纯 Markdown 文件为知识源、SQLite 为可弃用索引的本地知识管理工具：提供 CLI 命令增删改查笔记、wiki 链接与反向链接解析、关键词/混合（含本地 embedding AllMiniLM-L6-V2）检索，以及绑定 127.0.0.1 的本地浏览器界面。通过 setup 命令向 Claude Code 或 Codex 安装技能，让 Agent 在项目内检索并沉淀经验；dream 子命令调用既有 headless Agent 批量整理笔记并以 git 快照与检索指标门控提交。不含推理模型，由外部 Agent 提供推理能力。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Markdown 为唯一真相源，SQLite 索引可随时重建
-- 关键词/本地向量混合检索，--text-only 支持离线无模型流程
-- dream 批量整理带 --eval-set 检索质量门控与 Git 回滚
-- 为 Claude Code / Codex 安装搜索-学习技能（.claude/skills 或 .agents/skills）
+- Markdown 为源、SQLite 为一次性索引，vault 由专用 Git 仓库管理
+- 关键词为默认离线检索，Hybrid 模式加入本地语义检索（AllMiniLM-L6-V2）
+- setup --agent claude/codex 将检索与整理技能装入既有 Agent 项目
+- dream 整理带 git 快照、batch 校验与可选 --eval-set 检索指标门控
 
 ## 适用场景
 
-- 让编码代理在调查前检索既有经验、沉淀可复用教训
-- 维护带双向链接与回顾队列的个人知识库
-- 对他人系统拥有的记忆做只读快照召回与受限审阅
+- 让编码 Agent 在写代码前先检索已沉淀的过程笔记
+- 把个人或团队的可复用经验存为可携带的 Markdown 文件
+- 在浏览器中浏览、搜索并复用带链接上下文的历史笔记
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `e8bf69965523` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9ee3cf14ee61` · [字段定义](../../DATASET.md)*

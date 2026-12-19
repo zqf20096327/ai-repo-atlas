@@ -2,9 +2,9 @@
 
 ⭐ 26 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ShiJieWorld/SekaiBlender) · [官网](https://space.bilibili.com/3707009566247512) · 个人维护 · 中文 README
 
-**面向 MMD 创作者的 Blender 源码级分支，原生 PMX/VMD 导入导出**
+**面向 MMD 创作者的 Blender 源级分支，内置 PMX/VMD 工作流**
 
-SekaiBlender 是 Blender 的 GPL-2.0+ 源码分支，以独立 Windows x64 应用形式发布（非插件，不替换现有 Blender 安装）。面向 MMD 创作者提供 PMX 2.0 导入导出（含 BDEF/SDEF 蒙皮、刚体与关节）、VMD 骨骼/形态/相机动画、CCD V8 IK 求解器、逐模型独立 Bullet 实时物理预览与 Action Bake、MMD 卡通描边及 AMD FSR 1.0 视口放大。Releases 提供 329 MB 预构建包，解压即用；也可用 CMake/VS2022 从源码构建。已知限制包括 VMD 灯光/自阴影帧不导入、QDEF/SDEF 按线性混合求值、仅接受本产品导入的 PMX 导出等。
+SekaiBlender 是 Blender 的源码级分支，以独立 Windows 应用发布（非插件，不覆盖已有 Blender 安装），面向 MMD 创作者提供原生 PMX 2.0 导入/导出、VMD 骨骼/表情/相机动画、CCD V8 IK 求解器、实时 Bullet 物理预览与确定性烘焙、EEVEE 视口与 AMD FSR 1.0 放大。提供预编译 Windows x64 包（解压即用），从源码构建为可选项，需 Visual Studio 2022 与 CMake，CUDA/OptiX 为可选 GPU 加速依赖。README 列出了多条已知限制（部分 morph 未映射、QDEF/SDEF 按线性混合蒙皮计算等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SekaiBlender 是 Blender 的 GPL-2.0+ 源码分支，以独立 Windows x64 应�
 
 ## 能力要点
 
-- PMX 2.0 原生导入导出，2 个真实模型 11 个分节往返校验一致
-- 原生 CCD V8 IK 求解器，支持 PMX schema 1/2 与角度限制
-- 逐模型独立 Bullet 实时物理预览，多模型同场景，F8 Action Bake
-- EEVEE 视口与渲染的 AMD FSR 1.0 EASU/RCAS 放大
+- 原生 PMX 2.0 导入/导出，含 11 个主要段落的往返校验
+- VMD 骨骼/表情/相机动画与贝塞尔插值，原生 CCD IK 求解器
+- 实时 Bullet 物理预览、多模型同场景与 Action Bake
+- AMD FSR 1.0 视口放大与中文默认 UI
 
 ## 适用场景
 
-- 在单一 Windows 应用内完成 PMX 建模资产的导入、编辑与导出往返
-- 制作与烘焙 VMD 骨骼/形态/相机动画
-- 多 MMD 模型场景的实时物理预览与最终烘焙
+- 在 Blender 中直接导入、编辑并导出 PMX 模型
+- 读取 VMD 动作与相机数据做 MMD 动画
+- 对多模型场景做实时物理预览并烘焙为动画
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ SekaiBlender 是 Blender 的 GPL-2.0+ 源码分支，以独立 Windows x64 应�
 
 > L3:  MMD-native workflows for Blender.
 > L17: > SekaiBlender is a source-level Blender branch for MMD creators. It is a standalone application, not an add-on, an
+> L128: SekaiBlender is a GPL-compatible Blender branch. It inherits the GNU General Public License v2.0 or later.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 low · 依据 README sha `02d18d5c3537` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `07ac8289c992` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/local-falcon/mcp) · [官网](https://www.localfalcon.com/features/mcp) · 组织维护
 
-**将 Local Falcon 本地 SEO 平台接入 MCP 客户端的服务器**
+**给 MCP 客户端接入 Local Falcon 本地 SEO 与 AI 可见性平台的连接器**
 
-用 TypeScript 基于官方 MCP SDK 实现的 Model Context Protocol 服务器，把 Local Falcon 商业平台的地理网格排名扫描、活动管理、竞争对手分析、评论分析、Falcon Guard 监控与 Google Business Profile 管理暴露为 MCP 工具（普通客户端 60 个、ChatGPT 会话 57 个）。支持 OAuth 2.1/PKCE、Bearer Token 与 API key 查询串三种认证，提供远程 HTTP/SSE 与本地 STDIO 运行方式，并内置带 HTML 消毒的 geo-grid 热力图交互组件。使用需 Local Falcon 账户与计费积分。
+以 TypeScript 和官方 MCP SDK 实现的 MCP server，远程端点为 https://mcp.localfalcon.com，共提供 63 个工具，覆盖地理网格排名扫描、活动管理、评论分析、Falcon Guard 监控、趋势/关键词/竞争对手报告，以及已连接 Google Business Profile 的读取与管理。支持 OAuth 2.1（PKCE、动态客户端注册）或 API key 作为 Bearer Token 认证；提供带 geo-grid 热力图的 MCP Apps 交互组件；可用 mcp-remote、SSE（已标注 legacy）或 STDIO 方式运行，STDIO 提供 .mcpb 一键安装包。工具依赖 Local Falcon 账户套餐与额度。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 以 MCP 工具形式暴露扫描、活动管理、竞品分析、GBP 管理等约 60 项能力
-- OAuth 2.1+PKCE、Bearer Token、API key 查询串三种认证方式
-- 交互式 geo-grid 热力图 MCP Apps 组件（带 HTML 消毒）
-- 每个工具显式声明 readOnly/destructive/openWorld 注解
+- 63 个 MCP 工具，覆盖扫描、活动、报告与 GBP 管理
+- OAuth 2.1 + PKCE + 动态客户端注册，或 API key Bearer Token
+- MCP Apps 交互式 geo-grid 热力图组件（Google Maps 渲染）
+- 支持 mcp-remote / SSE / STDIO 三种接入方式，提供 .mcpb 安装包
 
 ## 适用场景
 
-- 在 Claude/ChatGPT 等 MCP 客户端中直接查询本地搜索排名扫描报告
-- 通过对话创建和管理定时的排名追踪活动
-- 在 AI 客户端内查看业务位置的 geo-grid 排名热力图
+- 在 Claude 或 ChatGPT 中直接查询门店在各 AI 搜索与地图平台的排名
+- 为多个门店位置创建定时扫描的排名追踪活动
+- 查看并管理连接的 Google Business Profile 信息与帖文
 
 ## 场景标签
 
- · 领域:本地 SEO/营销分析工具
+ · 领域:营销/本地搜索分析
 
 ## 证据(README 行号)
 
 > L5:  An MCP (Model Context Protocol) server for the Local Falcon AI visibility and local search intelligence platform
 > L16: Local Falcon is an AI visibility and local search intelligence platform that tracks business visibility across AI s
+> L20: - **MCP tools** for scanning, reporting, campaign management, competitor analysis, reviews, Falcon Guard monitoring
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a60d2d97c60a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4667d09c5285` · [字段定义](../../DATASET.md)*

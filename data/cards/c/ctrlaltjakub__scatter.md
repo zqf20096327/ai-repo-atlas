@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ctrlaltjakub/scatter) · [官网](https://scatter.study) · 个人维护
 
-**自带 API key 的 AI 思维导图知识探索 Web 应用**
+**面向学习者的 AI 交互式思维导图知识探索画布**
 
-在无限画布上用 AI 生成主题结构化概览的思维导图工具：悬停查看术语解释、点击创建连接节点，支持上传图片/视频、针对选中图像区域提问、生成可在画布运行的交互节点，并可基于自有文档/网页等来源回答并附引用。采用 BYOK 模式，可接入 OpenRouter、OpenAI、Anthropic 或 Ollama/LM Studio 等本地服务；项目数据存储在浏览器本地，同步为可选（Google Drive/WebDAV）。以 source-available 形式免费提供，本地运行需 Node.js 22/24 与支持 WebGL2 的桌面浏览器。
+基于无限画布的知识探索 Web 应用：输入主题生成结构化概览，答案中的术语被标记，点击展开为相连的解释节点；支持图片提问、区域选择问答、PDF/网页等自有来源作答并附引用、逐句事实核查、交互式代码节点、图像生成与编辑。本地优先，项目与 API key 存于浏览器，直连模型提供商，不经应用服务器中转；按主/次/交互/图像角色分配多个模型并设 token 上限以控制成本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 主题→结构化概览→标记术语→连接节点的思维导图探索流
-- BYOK：接入 OpenRouter/OpenAI/Anthropic 或 Ollama/LM Studio 本地服务
-- 项目与 API key 默认存储在浏览器本地，请求直连模型提供商
-- 主/副/交互/图像模型分工以控制 token 成本
+- 术语点击展开为相连节点，物理引擎布局的无限画布
+- 自有来源（PDF/网页/图片）作答并附引用与逐句事实核查
+- BYOK：浏览器直连 OpenRouter/OpenAI/Anthropic 或本地 Ollama/LM Studio
+- 导出 Obsidian Canvas，支持 Google Drive/WebDAV 同步
 
 ## 适用场景
 
-- 学习新主题时生成结构化概览并逐层深入探索
-- 基于自己的 PDF/文档/网页资料做带引用的问答
-- 在画布上向 AI 提问并运行生成的交互内容
+- 按主题生成结构化学习导图并逐层展开术语
+- 对上传的教材 PDF 和图片提问并核对引用出处
+- 在画布上组合文字、媒体与可交互节点做项目式学习
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Explore any topic with AI-powered mind maps .
-> L9: **Free** and **source-available**. Bring **your own API keys** for **cloud** or **local models**. Projects **stay in
+> L7: Generate a **structured overview**, follow **marked terms** into **connected explanations** and keep every branch on
 > L85: |**Model providers**|OpenRouter, OpenAI, Anthropic, or a local server such as Ollama|
+> L95: 1. Open the app in a **desktop browser**.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `cf3395e00836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `20d23097fb60` · [字段定义](../../DATASET.md)*

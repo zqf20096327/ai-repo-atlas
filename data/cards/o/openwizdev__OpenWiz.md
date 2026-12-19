@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openwizdev/OpenWiz) · [官网](https://openwiz.dev) · 组织维护
 
-**agent 工厂的开放内核：驱动代理编写、构建、审查并合并**
+**在自有机器上编排编程 Agent 集群的开源内核**
 
-OpenWiz 自称 agent 工厂的开放内核，本仓库为内核本体，其他仓库在其上提供技能、循环与应用。内核由三部分组成：以 GitHub issues 存放规格、工单与状态记录，配记录校验工具；任意语言实现的驱动程序，响应 version/start/wake/stop 四条命令以接入自有主机；以及驱动测试套件。用户回答若干问题后由代理完成规格撰写、工单、构建、审查与合并。OpenWiz 不接触登录凭据，无自有服务器；0.1.0 尚未发布，当前仅有 Cloudroom 预发布版本。
+OpenWiz 定位为 agent factory 的开源内核：用户批准一个计划后，由 Claude Code、Codex 等编程 Agent 领取工单，完成构建、评审并合并 PR。机制上以 GitHub issues 作为记录层（规格、工单、状态），用四命令驱动器（version/start/wake/stop）接入本机、VPS、boat.dev、CloudRoom 等宿主，附带驱动器测试套件。安装由编程 Agent 依据发布说明代为执行，要求 Python 3.9+、git 与 GitHub CLI。不托管任何服务器，模型与宿主费用自理。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ OpenWiz 自称 agent 工厂的开放内核，本仓库为内核本体，其他�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以 GitHub issues 作为规格/工单/状态的事实记录层，配校验工具
-- 驱动协议仅四条命令（version/start/wake/stop），任意语言实现可接入自有主机
-- 内核不接触登录凭据，无自有服务器，代理使用各自已登录的工具
-- Rust 实现的 openwiz CLI
+- 以 GitHub issues 存放规格、工单与 Agent 状态，任何遵循规则者可读写
+- 驱动器仅答复 version/start/wake/stop 四命令，可用模板接入自选宿主
+- 预编译发布安装，无需 Rust 或 Node；Agent 使用各自已登录工具，不触碰登录
+- 含 Chrome 侧边栏，本地 Agent 在用户允许的标签页内读取、点击、输入
 
 ## 适用场景
 
-- 在本地或 VPS 上运行由代理驱动的自动化开发流水线
-- 通过记录校验与驱动测试套件核验工厂组件是否合规
-- 接入自有主机运行编码代理
+- 把批准的计划拆成工单，交给多个编程 Agent 自动实现并合并 PR
+- 在本机、VPS 或云端宿主上管理 Agent 集群的启停与心跳唤醒
+- 为自有主机编写驱动器并经测试套件验证后接入工厂
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **OpenWiz is the open kernel for agent factories. Bring your own everything. Owned by no one.** This repo is the ker
-> L25: - **Records on GitHub.** Specs, tickets and one status note per agent live in your repo's issues. Anything that fol
+> L3: **OpenWiz is the open kernel for agent factories: you approve a plan, and coding agents build, review and merge its 
+> L43:  How the repos fit: WizSkills and WizLoops feed OpenWiz, the kernel. OpenWiz drives your agents and machines and wr
+> L48: - **Drivers.** A driver is a tiny program, in any language, that answers four commands: `version`, `start`, `wake`,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `38715e3c23e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5846ace194ea` · [字段定义](../../DATASET.md)*

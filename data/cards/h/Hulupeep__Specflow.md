@@ -2,9 +2,9 @@
 
 ⭐ 27 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Hulupeep/Specflow) · 个人维护
 
-**把项目规格转成契约测试，拦截 LLM 编码漂移**
+**给编码代理加契约门禁与独立验证的开发者工具**
 
-面向使用 Claude Code / Codex 等 coding agent 的开发者，把书面规格变成可机械执行的契约：YAML 规则扫描源码中的禁止模式（如 service worker 使用 localStorage），违规即构建失败；Playwright journey 测试守护关键用户流程；hooks 在构建/提交时自动触发并在无 issue 号时拒绝提交。另提供 spec-build / feature-build 两阶段工作流、30+ agent 编排、run contract 与 ledger 持久化证据，以及 Duo 模式（一个 agent 构建、另一个独立评审）。通过 npx 安装，Windows 需在 Git Bash 下运行。
+Specflow 是面向编码代理的可信度约束框架：代理负责产出变更，而验收由声明式契约、独立验证器与机械门禁决定，代理的自述、置信度或退出码不能作为通过依据。工作流按风险分级路由（测试/回归/契约/回放检查），运行记录、发现与历史保存在代理会话之外，支持 Claude Code 与 Codex 两种宿主，可经源码或 npm/marketplace 安装，以 Claude Code 插件形式提供命令。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- YAML 契约测试扫描源码禁止模式，违规即构建失败
-- Playwright journey 测试守护关键用户流程
-- Duo 模式：Claude Code 与 Codex 互相独立评审
-- run contract + ledger 持久化运行证据，人工门控不可跳过
+- 代理产出与门禁验收分离：置信度/退出码不能成为门禁判定
+- 独立验证器与跨模型 Duo 评审机制，运行历史存于会话外
+- 按风险分级的工作路由：从测试与截图到数据库回放与 pgTAP 检查
+- 支持源码 kit、npm 发布版与 Claude Code 插件三种安装路径
 
 ## 适用场景
 
-- 我需要防止 LLM agent 在多轮迭代后悄悄违反项目规格
-- 给 CI 加一道 PR 合规门，禁止契约违规合入 main
-- 让两个 coding agent 互相评审同一目标与验收标准
+- 让编码代理完成变更后由机械门禁核验验收证据
+- 多切片开发中保持既有契约与验收检查不被绕过
+- 代理/服务商更换时保留运行记录与未决发现
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: LLMs drift. You write a rule; three iterations later the model "helpfully" ignores it. Specflow turns your specs int
-> L19: Contract tests scan your source code for forbidden patterns. Break a rule → build fails. Journey tests run Playwrig
-> L146: As models get stronger they need less prompt scaffolding — so prompts, skills, and sprint decomposition are expect
+> L3: **Capability does not create authority.** Specflow is a trust harness for coding agents: agents produce changes; dec
+> L11: Specflow carries a selected change from intent to evidence. It keeps the accepted scope, required checks, findings 
+> L32: node specflow-kit/bin/specflow.js init /absolute/path/to/your-project --runtime codex
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8f76b1be0e23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fba090a69953` · [字段定义](../../DATASET.md)*

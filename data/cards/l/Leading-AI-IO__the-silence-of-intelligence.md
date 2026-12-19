@@ -1,10 +1,10 @@
 # Leading-AI-IO/the-silence-of-intelligence
 
-⭐ 26 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Leading-AI-IO/the-silence-of-intelligence) · [官网](https://www.leading-ai.io/) · 个人维护
+⭐ 26 · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Leading-AI-IO/the-silence-of-intelligence) · [官网](https://www.leading-ai.io/) · 个人维护 · 中文 README
 
-**解读 Anthropic CEO Amodei 思想的 OSS 日/英电子书**
+**梳理 Anthropic CEO Dario Amodei 思想的开源书籍**
 
-山内怜史撰写的电子书，以纪录片形式梳理 Dario Amodei 从 2016 年 AI 安全论文、Scaling Laws 发现、离开 OpenAI、Constitutional AI、机制可解释性，到作者所称 2026 年『Cowork ショック』（AI agent 直接操作软件导致 SaaS 时代终结）的脉络。提供日文与英文两个 Markdown 全文，各约 15 分钟阅读量，含参考文献列表。CC BY 4.0 许可，接受 Issues/PR 贡献。属于作者 Leading.AI 系列研究书籍之一。
+由 Satoshi Yamauchi（山内怜史）撰写的开源书籍项目，以 Markdown 文档形式提供日文与英文两个版本（各约 15 分钟阅读时长），内容为追踪 Dario Amodei 思想的纪实作品：覆盖 2016 年 AI 安全论文、Scaling Laws 的发现、从 OpenAI 离职、Constitutional AI、机制可解释性，以及书中提出的「Cowork Shock」设想。书末附参考文献与引用来源清单，采用 CC BY 4.0 许可，欢迎通过 Issue/PR 补充一手资料与修订翻译。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 日英双语 Markdown 全文（各约 15 分钟阅读量）
-- 按时间线覆盖 Scaling Laws、Constitutional AI、机制可解释性等主题
-- 附参考文献与引用源列表，接受一次资料补充贡献
+- 提供日文与英文双语文本，各约 15 分钟阅读时长
+- 以一手资料追溯 Scaling Laws、Constitutional AI、机制可解释性等主题
+- 附参考文献与引用来源清单
+- 采用 CC BY 4.0 许可并接受 Issue/PR 投稿
 
 ## 适用场景
 
-- 系统了解 Dario Amodei 的 AI 安全思想与 Scaling Laws 观点
-- 查阅 Constitutional AI 与可解释性相关的文献线索
-- 阅读关于 SaaS 与 AI agent 趋势的作者论述
+- 想了解 Dario Amodei 的思想脉络与 AI 安全观
+- 需要一份关于 Anthropic 发展历程的阅读材料
+- 参与该书翻译或补充一手引用资料
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:AI 领域出版/知识内容
 
 ## 证据(README 行号)
 
 > L14: > **本書とは**、山内怜史（Satoshi Yamauchi）による、Anthropic CEO ダリオ・
-> L44: **安全性は、かつて開発速度を落とすブレーキだと嘲笑されていた。** だがアモディは証明した。ブレーキの性能が良いからこそ、F1カーは最高速でコーナーを曲がれるのだと。本書は、スケーリング則の発見、OpenAIからの集団離脱、公益
+> L50: |the_silence_of_intelligence.md|🇯🇵 日本語|本文（日本語版）／想定読了時間 15分|
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `dcff1c9b03da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `67795346f253` · [字段定义](../../DATASET.md)*

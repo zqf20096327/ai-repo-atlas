@@ -2,9 +2,9 @@
 
 ⭐ 27 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/edwardtay/awesome-scrapers) · 个人维护
 
-**150+ 网页爬取/反检测/MCP 工具的策展清单**
+**按用途分类的 100+ 网页抓取工具策展清单**
 
-按 16 个类别组织的网络爬取工具清单：AI 驱动抓取、隐身与反检测、MCP 服务器、浏览器自动化、抓取框架、HTTP 客户端、HTML/XML 解析、内容提取、社媒抓取、媒体下载、PDF 提取、OCR、区块链索引、托管 API、验证码解决与代理服务。条目含星数、语言与简介，另有弃用工具 graveyard 与维护警示标记，面向选型对比场景。
+一份聚合网页抓取生态工具的 awesome 清单，按任务类型组织：AI 抽取、隐身/反检测浏览器、面向 agent 的 MCP 服务器、爬虫框架、HTML 解析、PDF/OCR 抽取、媒体下载、区块链索引、托管 API、验证码服务与代理商。提供「我需要…从哪开始」选型表，并对 24 个工具与 13 个托管 API 比较 JavaScript 支持、许可、维护活跃度与价格；以 ⚠️ 标注维护风险条目，并维护弃用工具列表及替代建议。License 为 CC0。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 16 个类别的 150+ 爬取/反检测/解析工具条目
-- 含 MCP 服务器专类（连接 LLM agent 与抓取工具）
-- 提供 'How to Choose' 按需求导航表与弃用工具 graveyard
+- 按 11 种任务场景（AI 抽取、反检测、MCP、PDF/OCR 等）组织工具条目
+- 选型对照表覆盖 24 个工具与 13 个托管 API 的 JS 支持、许可、活跃度与价格
+- 维护风险条目以 ⚠️ 标注，附弃用工具及替代方案列表
+- 收录 MCP Servers 类别，连接 LLM agent 与抓取工具
 
 ## 适用场景
 
-- 按需求场景挑选合适的爬取或反检测工具
-- 为 LLM agent 查找可用的网页抓取 MCP 服务器
-- 了解托管抓取 API 与代理服务的选择范围
+- 为 LLM agent 接入网页抓取能力时挑选 MCP 服务器
+- 需要绕过反爬检测时查找隐身浏览器或反指纹工具
+- 从 PDF/网页批量抽取表格或文本时选型
+- 评估抓取工具的维护状态与价格后做技术选型
 
 ## 场景标签
 
@@ -36,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: Awesome Web Scrapers: crawlers, browser automation, parsers, anti-detection and MCP servers
 > L11: > A curated list of scrapers, crawlers, browser automation tools, extraction libraries, and managed services.
+> L21: |Extract data with AI / natural language|AI-Powered Scraping|
+> L67: ## 🔌 MCP Servers (Model Context Protocol)
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `f972c192f67f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1bcc36a7d1eb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/elementsinteractive/lgtm-ai) · [官网](https://www.elements.nl) · 组织维护
 
-**用 LLM 生成代码审查与审查指南的 CLI 工具**
+**AI 代码审查 CLI：为 GitHub/GitLab PR 生成审查与审查指南**
 
-面向开发者的 AI 代码审查工具：读取 GitHub/GitLab 的 Pull/Merge Request（或本地变更），交给多个 AI agent 生成带评分（LGTM 到 Abandon 五档）与分类内联评论（正确性/质量/测试/安全）的审查报告，或生成给人工审查者的指南；可用 --publish 发布为 PR 评论。模型完全可配置，支持 OpenAI、Gemini、Claude、Mistral、DeepSeek 及任何 OpenAI 兼容的本地模型（如 Ollama）。以 pip 包与 Docker 镜像分发，可作为 MCP server 供 Claude Desktop、VS Code Copilot 使用，并提供 GitLab CI 步骤与 GitHub Action 集成；DeepSeek 目前仅支持官方 API 地址，可关联 GitHub/GitLab/JIRA issue 作为审查上下文。
+以 Python 包与 Docker 镜像分发的命令行工具，读取 pull request 后交给多个 AI agent 生成代码审查或审查者指南，可经 --publish 以评论形式发布回 PR 页面。审查输出带五级评分（LGTM 至 Abandon）与正确性、质量、测试、安全四类内联评论及三级严重度。模型完全可配置，支持 OpenAI、Gemini、Claude、Mistral、DeepSeek 及任意 OpenAI 兼容本地模型；提供 MCP server 形态，可接入 Claude Desktop、VS Code 等，并附 CI/CD 集成示例。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 对 PR 生成分档评分与四类内联评论（含三级严重度）的代码审查
-- 支持 OpenAI/Gemini/Claude/Mistral/DeepSeek 及 OpenAI 兼容本地模型
-- 可作为 MCP server 供 Claude Desktop、VS Code Copilot 等工具调用
-- 可关联 GitHub/GitLab/JIRA issue 内容作为审查上下文
+- 读取 PR 并经多个 AI agent 生成审查，含五级评分与四类评论/三级严重度
+- 支持 OpenAI、Gemini、Claude、Mistral、DeepSeek 及 OpenAI 兼容的本地自定义模型（--model-url）
+- 可关联 GitHub/GitLab/JIRA issue 或 user story 作为审查上下文
+- 提供 MCP server 模式与 GitHub Action / GitLab CI 集成
 
 ## 适用场景
 
-- 在 CI 流水线中自动生成 PR 代码审查评论
-- 为人工审查者生成上下文相关的 reviewer guide
-- 在不发送 PR 的情况下审查本地 git 变更
-- 通过 MCP 在编辑器内按需触发代码审查
+- 在 GitLab/GitLab CI 流水线里对合并请求自动生成代码审查
+- 为人类审查者生成带上下文的审查指南
+- 本地改动在不开 PR 的情况下与 main 分支对比获得 AI 审查
+- 通过 MCP 在 Claude Desktop/VS Code 中调用代码审查
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L13: lgtm-ai is your AI-powered code review companion. It generates code reviews using your favorite LLMs and helps huma
 > L96: lgtm reads the given pull request and feeds it to several AI agents to generate a code review or a reviewer guide. 
+> L176: |Provider|Example Models|API Key Setup|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d7c9d3c2d836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ae386a3a5da0` · [字段定义](../../DATASET.md)*

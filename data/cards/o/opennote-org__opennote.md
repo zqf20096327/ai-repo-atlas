@@ -1,16 +1,16 @@
 # opennote-org/opennote
 
-⭐ 27 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/opennote-org/opennote) · 个人维护 · 中文 README
+⭐ 27 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/opennote-org/opennote) · 个人维护
 
-**纯 Rust 编写的本地优先 AI 笔记应用**
+**本地优先的 AI 笔记应用：语义搜索与 MCP 接入 AI 客户端**
 
-基于 GPUI 的桌面笔记本应用：提供 WYSIWYG Markdown 编辑器、关键词与语义搜索（可让文档回答问题）、全本地数据存储（SQLite + sqlite-vector 向量库），并内置默认开启的 MCP 服务器（localhost:8080，Streamable HTTP），供 MCP 客户端访问。首次启动自动从 Hugging Face 下载 sentence-transformers all-MiniLM-L6-v2 嵌入模型（可回退 hf-mirror 镜像）。支持可选的自托管服务器进行加密跨设备同步；切换嵌入模型后可触发全量重建索引。项目声明处于重度开发阶段，API 与架构仍在演进。
+纯 Rust 与 GPUI 构建的极简笔记应用：支持关键词与语义搜索、所见即所得 Markdown 编辑、本地运行默认嵌入模型（all-MiniLM-L6-v2，首次启动从 Hugging Face 或 hf-mirror.com 下载）、可选自托管加密同步服务器。内置默认启用的 MCP 服务器，AI 客户端可按可配置的读写权限与范围访问笔记。提供 macOS/Windows/Linux 预编译发布包。项目已宣布停止活跃开发，PR 仍被接受。本地向量存储基于 sqlite-vector，关系存储基于 SQLite。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 关键词与语义搜索，基于本地嵌入模型（all-MiniLM-L6-v2）
-- 全本地运行，SQLite 关系库与 sqlite-vector 向量存储
-- 内置 MCP 服务器（默认开启，loopback 防护，免认证）
-- 可选自托管服务器做加密跨设备同步
+- 本地优先：笔记与嵌入模型均在本机运行，无需托管 AI 服务
+- MCP 服务器默认启用，支持读写权限与访问范围配置
+- 关键词与语义双搜索，向量索引可随嵌入模型切换重建
+- 提供 macOS/Windows/Linux 三平台预编译发布包
 
 ## 适用场景
 
-- 本地管理 Markdown 笔记并用语义搜索检索
-- 让 MCP 客户端（如 AI 助手）访问我的笔记库
-- 多设备间通过自托管服务器同步笔记
+- 本地管理 Markdown 笔记并按语义含义检索
+- 通过 MCP 让本机 AI 客户端读取或整理笔记（如 AI 管理 TODO）
+- 自建加密同步服务器实现多设备笔记同步
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: - **Keyword and semantic search** — find notes instantly, or let your documents answer your questions.
-> L54: The MCP server is **enabled by default** and listens on `http://localhost:8080/`. Toggle it and change its address 
+> L14: - **Keyword and semantic search** — find notes by exact terms or meaning.
+> L15: - **Local-first** — store notes and run the default embedding model on your machine, without a hosted AI service.
+> L18: - **MCP integration** — connect an AI client to your notebooks, with configurable read/write permissions and access
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a7dc01f5cd07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2e3a95c18d42` · [字段定义](../../DATASET.md)*

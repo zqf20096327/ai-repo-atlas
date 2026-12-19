@@ -2,9 +2,9 @@
 
 ⭐ 27 · 推送 2026-12-14 · [GitHub](https://github.com/ken-fs/awesome-ai-micro-drama) · [官网](https://openmicrodrama.com) · 个人维护 · 中文 README
 
-**AI 竖屏短剧制作的开源工具、agent 技能与提示词策展清单**
+**制作 AI 微短剧的开源工具与 agent 技能清单**
 
-按功能类别组织的 awesome 清单，收录制作 AI 短剧（竖屏、连载短剧）的开源工具：一体化平台、面向 Claude Code/Codex/Cursor 等 coding agent 的技能包、剧本与小说转脚本工具、分镜与角色一致性工具、Seedance/Kling/Veo 等视频模型提示词库、ComfyUI 工作流。每个条目附简介、GitHub 星数与许可标注（⚠️ 表示非商业或自定义许可）。清单本身注明许多被收录项目仅有中文 README，其描述为编者撰写。
+按功能分类聚合制作 AI 竖屏微短剧的开源项目：涵盖一体化平台、agent 技能包、剧本与小说改编工具、分镜与角色一致性工具、Seedance/Kling/Veo 等提示词库、ComfyUI 工作流六大类。每条目附一行说明与星标数，并注明许可证差异，以 ⚠️ 标记非商用或自定义许可条目；由 OpenMicroDrama 提供条目详情与统计。清单本身不含安装步骤，属于导航型资源聚合。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 按 6 个功能类别组织：一体化平台/agent 技能/剧本/分镜/提示词/ComfyUI 工作流
-- 每个条目带许可标注，⚠️ 标记非商业、source-available 或自定义许可
-- 覆盖 Seedance、Kling、Veo、Hailuo、Wan、MiniMax H3 等视频模型相关工具
+- 六大分类覆盖短剧制作全流程（剧本→分镜→视频）
+- 以 ⚠️ 标记非商用或自定义许可的条目并提示阅读许可证
+- 为仅中文 README 的项目提供英文一行描述
 
 ## 适用场景
 
-- 寻找从小说或剧本生成短剧成片的开源工具
-- 为 coding agent 查找短剧制作相关的技能包
-- 查找特定视频模型的提示词模板与 ComfyUI 工作流
+- 为 AI 短剧项目挑选合适的开源一体化平台
+- 给 Claude Code/Codex 等 agent 查找短剧制作技能包
+- 寻找角色一致性与分镜生成工具
+- 查找 Seedance/Kling 等视频模型的提示词模板
 
 ## 场景标签
 
-`精选清单` `视频生成` · 领域:内容生成
+`精选清单` `提示工程` `图像生成` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI Micro Drama Awesome
 > L3: > Open-source tools for making AI micro dramas (vertical, serialized short dramas), sorted by what they do. Every en
-> L5: Many of the best projects have Chinese-only READMEs. The one-line descriptions here are ours. Licenses vary a lot: a
 > L7: ## Contents
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `70641be2d783` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6f25e61fdf21` · [字段定义](../../DATASET.md)*

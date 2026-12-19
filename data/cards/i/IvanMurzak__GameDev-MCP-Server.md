@@ -2,9 +2,9 @@
 
 ⭐ 26 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/GameDev-MCP-Server) · [官网](https://ai-game.dev) · 个人维护
 
-**跨游戏引擎的本地 MCP 服务器：桥接 AI 客户端与 Unity/Godot/Unreal 插件**
+**连接 AI 代理与 Unity/Godot/Unreal 编辑器插件的 MCP 服务器**
 
-引擎无关的 Model Context Protocol 服务器，作为薄宿主承载 NuGet 包 McpPlugin.Server 与 ReflectorNet 的逻辑，通过 SignalR 将 MCP 客户端（Claude、Cursor、Copilot 等）与 Unity/Godot/Unreal 的编辑器插件连接起来；本仓库不含引擎特定代码，工具、资源与提示由所连插件动态提供。提供 7 种平台的预编译可执行文件、Docker 镜像、dotnet tool 与源码构建四种安装方式，支持 stdio/streamableHttp 两种传输与 OAuth 2.1 资源服务器模式，并可一键为各类 AI agent 写入 MCP 客户端配置。
+作为 Unity-MCP、Godot-MCP 和 Unreal-MCP 三个编辑器插件共用的 Model Context Protocol 服务器，以 ASP.NET Core 宿主封装 NuGet 包 com.IvanMurzak.McpPlugin.Server。AI 代理通过 stdio 或 streamable HTTP 以 MCP 协议接入，服务器经 SignalR 将工具、提示与资源调用转发到引擎插件。支持 none/token/oauth 三种认证模式、7 个平台可执行文件、Docker 镜像与 .NET 全局工具安装；可用 REDIS_URL 让 HTTP 会话跨重启保留。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 一个服务器二进制服务 Unity/Godot/Unreal 三类引擎插件，经 SignalR 桥接
-- 提供 win/linux/osx 共 7 个 RID 的预编译可执行文件、Docker 镜像与 dotnet tool
-- OAuth 2.1 资源服务器模式（ES256 JWT + JWKS），stdio 默认零配置无认证
-- configure 命令按项目生成 MCP 客户端配置，凭据不写入项目文件
+- 单一服务器二进制同时服务 Unity、Godot、Unreal 三个引擎插件
+- stdio 与 streamable HTTP 两种传输方式，支持 token/oauth 认证
+- 提供 7 平台可执行文件、Docker 镜像与 .NET 全局工具
+- configure --agent 命令可生成指定的客户端配置
 
 ## 适用场景
 
-- 在 Claude/Cursor/Copilot 等 AI 客户端中操作 Unity/Godot/Unreal 编辑器
-- 多引擎开发团队用同一本地 MCP 服务器连接各引擎插件
-- 托管部署时通过 OAuth 与反向代理对外提供 MCP 服务
+- 让 AI 代理通过 MCP 操作游戏引擎编辑器
+- 在 Docker 或独立服务器上托管 MCP 服务
+- 为多个引擎插件复用同一套 MCP 服务器部署
 
 ## 场景标签
 
- · 领域:游戏开发/AI 工具接入
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L29: Engine-agnostic Model Context Protocol server shared by the game-engine MCP plugins:
-> L37: It is a thin host over the NuGet packages `com.IvanMurzak.McpPlugin.Server` and `com.IvanMurzak.ReflectorNet`, wher
-> L40: MCP client  ⇄  gamedev-mcp-server  ⇄ (SignalR) ⇄  engine plugin (Unity / Godot / Unreal)
+> L5: **GameDev MCP Server** is the one Model Context Protocol server behind the Unity-MCP, Godot-MCP and Unreal-MCP plugi
+> L7: An AI agent talks MCP over stdio or streamable HTTP to gamedev-mcp-server, which forwards each call over SignalR to 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `1c9df8b168c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1235d0297759` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 30 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openclaw/ask-molty) · [官网](https://docs.openclaw.ai) · 组织维护
 
-**OpenClaw 文档问答 agent：docs-chat 背后的 Worker 与工具循环**
+**OpenClaw 文档站问答 agent：检索文档与源码后回答**
 
-支撑 docs-chat.openclaw.ai 的文档问答 agent 代码库：包含 Cloudflare Worker、系统提示词与工具循环，以及将文档、源码、GitHub issues/PRs 导出为只读静态工作区的构建脚本。运行时由 Worker 做确定性候选检索，把最匹配的文件挂载到内存工作区，模型可调用 search/read/list_workspace 与一个模拟只读的 run_shell，四轮工具上限，完成后的答案直接返回。部署依赖 OPENAI_API_KEY 与 OpenClaw ID 登录流程。
+Ask Molty 是 OpenClaw 的文档 agent，运行 docs-chat.openclaw.ai 背后的 Cloudflare Worker。导出脚本将文档镜像、源码与 GitHub issues/PRs 构建为只读 JSONL 工作区；Worker 做确定性候选检索，把匹配文件挂载到内存工作区，供模型调用 search/read/list/run_shell 等工具，工具循环完成后直接返回答案，带四轮工具上限与只读假 shell（限 rg/grep/cat 等命令）。通过 OpenClaw ID OIDC 登录，依赖 OPENAI_API_KEY。仅提供本地构建与部署命令，无独立安装说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 导出脚本生成文档/源码/GitHub 讨论的扁平只读工作区（JSONL 索引）
-- 内存工作区工具循环：search/read/list_workspace 与只读模拟 run_shell
-- 四轮工具上限；完成的工具循环答案不再发起第二次模型请求
-- 通过 OpenClaw ID (OIDC) 登录，检索读取 openclaw-docs R2 桶
+- Cloudflare Worker 架构：检索 JSONL 索引后仅挂载最佳匹配文件
+- 四轮工具循环：search_workspace / read_workspace / list_workspace / run_shell
+- run_shell 为只读假实现，仅支持 rg/grep/cat/head/ls/find，无网络与写操作
+- 通过 OpenClaw ID（OIDC）登录，会话按 host 作用域
 
 ## 适用场景
 
-- 为 OpenClaw 文档站提供带引用的对话式问答服务
-- 将文档、源码与 GitHub 讨论统一纳入 agent 检索工作区
-- 在 Cloudflare Workers 上部署文档 chat 服务
+- 在 docs.openclaw.ai 向文档 agent 提问并获得带 GitHub 引用的回答
+- 为 OpenClaw 仓库重建或定制检索工作区
+- 部署面向文档站的检索增强问答服务
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Ask Molty is the OpenClaw documentation agent.
-> L27: The Worker does deterministic candidate retrieval, mounts the best docs/source/GitHub files into a small in-memory 
+> L10: - the system prompt and tool loop
+> L12: - retrieval artifacts consumed by the Worker
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `841b526ca0f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a90c1f0bb723` · [字段定义](../../DATASET.md)*

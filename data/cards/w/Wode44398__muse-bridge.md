@@ -2,9 +2,9 @@
 
 ⭐ 35 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Wode44398/muse-bridge) · 个人维护 · 中文 README
 
-**在 Muse VM 上一键部署 Claude Code 与多模型 agent 工作台**
+**在 Muse agent VM 上一条消息部署 Claude Code 与多模型工作台**
 
-面向 Muse agent VM 用户的部署与访问层：向 Muse 发送一条消息即可下载 release、完成安装并注册自愈 watchdog，之后在浏览器（手机或电脑）中使用 Claude Code 写代码、管理文件与运行命令；亦可安装 dimensio——一个多模型 agent 工作台，支持 Anthropic、OpenAI、Gemini、DeepSeek、Kimi、智谱 GLM、Qwen、小米 MiMo 及任意 OpenAI 兼容端点，每家各配一个 API key，可随时切换模型。限制：运行于 Muse VM 而非生产服务器，agent 无浏览器工具；也提供通用 Debian/Ubuntu systemd 安装脚本。
+面向 Muse agent VM 用户的部署工具：向 Muse 发送一条预置消息即可自动下载 release、校验 checksum、完成安装并注册 watchdog，全程无需终端操作，约 5-10 分钟。部署后通过浏览器（手机/桌面/Android 应用）使用完整 Claude Code（基于官方 Claude Agent SDK），可选安装 dimensio 多模型工作台，模型来自 Model Hub 中配置的各 provider。支持多用户邀请、临时/自有域名地址、自动更新与回滚。前提条件：Muse 账号；Claude Code 需 Claude Pro/Max 订阅 token，dimensio 需至少一家 provider 的 API key。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一条消息完成部署，无需接触终端
-- dimensio 支持 8 家模型厂商及任意 OpenAI 兼容端点，模型随时切换
-- watchdog 在 VM 重启后 60 秒内恢复服务，更新失败自动回滚
-- 提供 Android WebView 应用与多用户邀请码机制
+- 一条消息触发 Muse 自动部署，注册自愈 watchdog（VM 重启后 60 秒内恢复）
+- 基于官方 Claude Agent SDK 的完整 Claude Code：subagents、上下文压缩、会话恢复
+- Model Hub 统一接入多 provider，模型可分配给 Claude、dimensio 或 Media Studio
+- Android 应用与 Windows 桌面客户端连接同一服务
 
 ## 适用场景
 
-- 在手机或电脑浏览器里使用完整的 Claude Code
-- 在一个工作台里切换多家模型厂商对话并各用其自带搜索
-- 通过邀请码让朋友共用部署、按人分配可用 agent
+- 在 Muse VM 上通过手机浏览器使用 Claude Code 写代码、操作文件
+- 为多人分发邀请码搭建多用户 agent 工作区
+- 在一个界面切换使用 DeepSeek/Kimi/GLM/Qwen 等多家模型
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **One-message deployment of Claude Code on your Muse agent VM.** Once it's installed, open a URL in any browser, on 
-> L17: - **dimensio, a multi-model workspace.** One API key per provider, switch models at any time, or add any OpenAI-com
+> L7: Muse does the whole deployment for you. Send it one message and it downloads the release, asks you four questions, i
+> L20: - **dimensio, a multi-model workspace.** Its models come from the Model Hub and you can switch at any time. It has 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `672c03a8095e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `21e18c609e09` · [字段定义](../../DATASET.md)*

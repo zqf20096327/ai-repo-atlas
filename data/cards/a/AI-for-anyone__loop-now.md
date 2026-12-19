@@ -2,9 +2,9 @@
 
 ⭐ 26 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AI-for-anyone/loop-now) · 组织维护 · 中文 README
 
-**本地多 Agent 协作工作台，可插件扩展**
+**本地多 Agent 协作工作台：让编码 Agent 组队干活**
 
-本地运行的多 Agent 工作区：在浏览器控制台中按项目组织 agent，为每个 agent 配置模型、指令、技能、仓库与工具权限，指定 Manager 协调任务流（条件分支、有界评审循环、重试）。以 Pi 为执行引擎，通过插件系统接入 CLI/MCP 工具、事件钩子与账户权限；随平台提供 webhook、playwright、hello 三个官方插件。支持 Docker Compose 一键部署或源码安装（需 Go、Node.js、PostgreSQL、Redis、Pi）。自我声明为早期个人版，控制台无登录，面向本机回环访问。
+Loop Now 是一个本地运行的开源工作台，把用户已使用的编码 Agent CLI（Claude Code、Codex、Pi、Antigravity、Grok 或任意 ACP 命令）组织成团队协作：Manager Agent 将请求拆解为任务工作流，每步在独立 git worktree 中运行，支持并行分支、审查循环与最终开 PR。支持手机扫码配对远程访问（经 Cloudflare Tunnel），提供 macOS 桌面应用、服务器 bundle 与 Android 应用；通过插件（Node 插件宿主）扩展事件、审批、通知等能力。服务器 bundle 需机器装有 Git 与所用 Agent CLI。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按项目组织 agent 团队，Manager 通过任务工作流协调多个 agent
-- 插件系统：agent 半（Pi 包）+ 平台半（事件订阅/API 调用）组合打包
-- 事件持久化、重试、重启回放，插件隔离运行
-- 随平台提供 webhook、playwright、hello 三个官方插件
+- 支持 Claude Code、Codex、Pi、Antigravity、Grok 与任意 ACP 命令作为 Agent 运行时，可随时切换并保留对话
+- 任务以 git worktree 隔离运行，支持并行步骤、合并与每任务一个 PR
+- 手机扫码配对，经 Cloudflare Tunnel 远程查看任务与审批请求
+- 插件系统：订阅事件、拦截动作、持有状态与密钥
 
 ## 适用场景
 
-- 在本地搭建开发/评审多角色 agent 协作流程
-- 通过插件接入 CLI 与 MCP 工具扩展团队能力
-- 跟踪 agent 任务工作流、消息收件箱与 token 用量
+- 把多个付费编码 Agent 组织成团队并行开发
+- 在手机上跟进任务进度并审批 Agent 请求
+- 在本地以 git 工作流管理 Agent 产生的代码变更
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: Loop Now brings your agents into one browser workspace. An agent keeps its own working directory and conversation; 
-> L22: The platform runs on your machine, with Pi as its execution engine. You choose the models, credentials, repositorie
-> L20: **Plugins are the main extension point:** tools, event hooks, accounts, permissions, and resources can travel toget
+> L25: Loop Now is a local, open-source workspace where your coding agents work as a team. Each Agent keeps its own folder
+> L30: - 🤝 **Bring the agents you already pay for.** Claude Code, Codex, Pi, Antigravity, Grok, any ACP command.
+> L166: A plugin is one directory whose `package.json` is the manifest. It runs in a Node plugin host next to the server a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `5b9ea322008b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `422ce291336d` · [字段定义](../../DATASET.md)*

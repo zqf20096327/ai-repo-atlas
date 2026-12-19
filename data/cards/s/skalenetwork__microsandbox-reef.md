@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/skalenetwork/microsandbox-reef) · [官网](https://reef.clawbits.ai) · 组织维护
 
-**在自管服务器 microVM 中运行 AI agent 的角色策略编排工具**
+**在自有服务器的 microVM 沙箱中以可审核策略运行 AI agent**
 
-reef 是一个 Rust CLI，在自有服务器上用 microsandbox microVM 运行 OpenClaw、Hermes 等及自建 agent。核心机制是 TOML 角色文件：一次性定义镜像、资源、DNS 强制的出站域名白名单与主机侧密钥绑定（客机只见占位符，不见值）；同一角色版本被所有 agent 继承，落后版本标记 stale。无守护进程，变更命令内联调和，agent 记录比 VM 生命周期更长。提供 fleet 收敛、SSH/exec/端口转发、事件日志与跨主机控制台 UI。限制：仅 Linux x86_64/aarch64（glibc≥2.39）与 Apple Silicon macOS，主机需配套 msb bundle。
+reef 是一个 CLI 工具，用于在自有服务器上的 microsandbox microVM 中运行 AI agent（如 OpenClaw、Hermes）。核心机制是 TOML 角色（role）文件：声明镜像、资源、agent 可访问的域名（egress 白名单）与可使用的密钥，每个 agent 从已审核的角色版本创建；无守护进程，变更命令内联收敛，VM 可在 reef 之外存活。提供 agent 创建/ssh/日志/端口转发、密钥轮换、fleet 声明式收敛与多主机 TUI 控制台。运行依赖宿主预装 microsandbox 的 msb 及 KVM 支持。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ reef 是一个 Rust CLI，在自有服务器上用 microsandbox microVM 运行 O
 
 ## 能力要点
 
-- TOML 角色文件统一声明镜像、出站域名白名单与密钥绑定
-- microVM 隔离运行 agent，密钥值不出现在客机
-- 无守护进程，命令内联调和，记录比 VM 更持久
-- fleet 收敛、跨主机控制台 UI 与事件日志
+- TOML 角色文件集中定义镜像、资源、egress 域名白名单与密钥绑定
+- DNS 强制的出站白名单，密钥经 host 侧替换，guest 只见占位符
+- 无守护进程设计，命令内联收敛，agent 记录与事件日志在 VM 之外保留
+- 跨 ssh 主机的 TUI 控制台与 fleet 声明式收敛
 
 ## 适用场景
 
-- 在自有服务器上隔离运行 OpenClaw/Hermes 等 agent
-- 以可审计的策略文件限定 agent 可访问的域名与密钥
-- 跨多台主机统一查看和启停 agent 机队
+- 在自有服务器上以审核过的网络策略运行 OpenClaw 或 Hermes agent
+- 限制 agent 只能访问指定域名并只能使用绑定到该域名的密钥
+- 集中查看与操作多台主机上的 agent fleet
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/沙箱隔离
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Contained AI agents on your servers.**
+> L1: # reef
 > L7: A **role** is a TOML file: the image, the resources, the domains an agent may
-> L11: your own servers. There is no daemon: every mutating command reconciles
+> L10: microsandbox microVM on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `19fcf9915877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8be3cec96e25` · [字段定义](../../DATASET.md)*

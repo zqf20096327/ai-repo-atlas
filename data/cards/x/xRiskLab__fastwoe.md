@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/xRiskLab/fastwoe) · 组织维护
 
-**分类任务中类别特征的 WOE 编码与统计推断 Python 库**
+**机器学习实践者的分类特征 WOE 编码与统计推断 Python 库**
 
-面向机器学习从业者的 Python 库，基于 scikit-learn TargetEncoder 实现类别特征的 Weight of Evidence 编码，覆盖二分类与多分类（one-vs-rest）。提供 WOE 值的标准误与置信区间、信息值（IV）的 delta 方法标准误与卡方显著性检验、单调性约束、决策树与 FAISS KMeans 数值分箱、特殊编码值处理及 Good 链式法则条件 WOE。遵循 scikit-learn 预处理 transformer 接口，通过 pip 安装，需 Python 3.9+ 与 scikit-learn 1.3.0+，FAISS 与 Matplotlib 为可选依赖。
+Python 库，对分类特征做 Weight of Evidence 编码并提供基于似然比的统计推断，面向二分类与多分类问题的可解释特征工程。基于 scikit-learn TargetEncoder 实现，提供 WOE 值的标准误与置信区间、IV 显著性检验、高基数类别预处理、决策树与 FAISS KMeans 分箱、单调约束及 softmax/条件 WOE。遵循 scikit-learn transformer 接口；README 提示 predict 概率输出依赖特征独立的朴素假设。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 基于 scikit-learn TargetEncoder 的 WOE 编码，支持多分类 one-vs-rest
-- WOE 标准误、置信区间与 IV 的显著性检验
-- 单调性约束、高基数控制与决策树/FAISS KMeans 数值分箱
-- Good 链式法则条件 WOE（计数式与层次 softmax 式）
+- WOE 编码附带标准误与置信区间，IV 提供显著性检验
+- 支持多分类（one-vs-rest）、条件 WOE 与 JointWoe
+- 内置决策树分箱、FAISS KMeans 分箱与单调约束
+- 遵循 scikit-learn transformer 接口，可在 Pyodide/JupyterLite 中运行
 
 ## 适用场景
 
-- 信用评分卡建模中对类别特征做可解释编码
-- 为逻辑回归模型生成 WOE 特征并评估 IV 显著性
-- 处理含特殊编码值（如 -999）与缺失值的特征分箱
+- 信用评分模型中的可解释特征编码
+- 对分类特征做 IV 分析与显著性筛选
+- 为逻辑回归生成带置信区间的 WOE 特征
 
 ## 场景标签
 
- · 领域:机器学习/计算统计
+ · 领域:机器学习/统计计算
 
 ## 证据(README 行号)
 
 > L11: FastWoe is a Python library for efficient **Weight of Evidence (WOE)** encoding of categorical features and statist
-> L17: - **Fast WOE Encoding**: Leverages scikit-learn's `TargetEncoder` for efficient computation
-> L26: - **Compatible with scikit-learn**: Follows scikit-learn's preprocessing transformer interface
+> L28: - **Compatible with scikit-learn**: Follows scikit-learn's preprocessing transformer interface
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `432a4a93b73a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `98a50ec88b4f` · [字段定义](../../DATASET.md)*

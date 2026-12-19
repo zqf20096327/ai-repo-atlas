@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
 
-**Rust 编写的 LLM 应用构建框架：Agent、RAG、工作流**
+**Rust 开发者的 agent 框架：带崩溃安全工具执行**
 
-受 LangChain 启发的纯 Rust LLM 应用框架，面向在 Rust 中构建 LLM 应用的开发者。提供 11 个 LLM 提供商的统一访问 trait 与自动环境检测、OpenAI 兼容端点（vLLM/LM Studio/SGLang/Ollama 等无 key 接入）、LCEL 式 Runnable 组合（pipe）、Agent 执行器（FunctionCalling/ReAct/Plan-Execute/DeepResearch）、RAG 与 BM25/混合检索、Guardrails 与多 Agent Handoffs。嵌入层支持 OpenAI/Qwen/Cohere/FastEmbed 本地 ONNX/Candle 纯 Rust CPU 推理，并含模型路由、成本预算与 LLM 缓存等机制。以 crates.io 包形式分发，通过 cargo 安装。
+由 25 个 crate 组成的纯 Rust workspace，单一公共门面提供 agents、RAG/BM25/混合检索、LangGraph、MCP、A2A、guardrails 与评估。核心机制是崩溃安全的工具执行：操作状态以 Prepared→InFlight→Succeeded/Failed/Unknown 持久化，未确认结果不自动重试，由操作者显式 resolve；0.35.0 将整个 run 做成可重放/分叉/对比的持久对象。默认构建不含数据库依赖，多主机后端需自行实现 trait。面向需要调用有副作用真实工具的 Rust 服务。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 11 个 LLM 提供商统一 trait，from_env 自动检测，另有通用 OpenAI 兼容端点
-- LCEL 式 Runnable 组合：prompt.pipe(llm).pipe(parser) 全链可管道
-- Agent 执行器含工具超时、LLM 重试、迭代上限与并发限制
-- 嵌入支持本地 ONNX 与 Candle 纯 Rust CPU 推理，含迟到分块（late chunking）端到端路径
+- 崩溃安全工具执行：操作 id 稳定、写前持久化、Unknown 不自动重试
+- 持久 run：RunHandle 支持从事件重放、分叉与差异对比
+- 20+ chat provider 接入，包括 OpenAI、Anthropic、Gemini、DeepSeek、Qwen、Ollama、Bedrock
+- AgentTask/AgentTaskRunner 评估轨迹：预期工具调用、参数与来源断言
 
 ## 适用场景
 
-- 在 Rust 项目中构建带工具调用的 Agent 与多 Agent 工作流
-- 搭建 RAG 管线，组合 BM25/混合检索与多种向量存储
-- 通过 OpenAI 兼容端点接入本地 vLLM/LM Studio/Ollama 等推理服务
-- 对 LLM 调用做模型路由、成本预算与缓存控制
+- Rust 服务调用有副作用的工具并需要崩溃恢复与审计
+- 用单一依赖获得 agents、RAG、MCP/A2A 与评估能力
+- 对 agent 运行轨迹做回归测试与版本可比的评估
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: A LangChain-inspired Rust framework for building LLM applications.
-> L12: **What it solves**: Build Agents, RAG, BM25 keyword search, Hybrid retrieval, LangGraph workflows, MCP tools, A2A a
-> L34: |**Unified LLM access**|11 providers behind one `BaseChatModel` trait: OpenAI, Ollama, Anthropic Claude, Gemini, Az
+> L9: **Production-grade Rust agents with crash-safe tool execution.**
+> L11: A 25-crate pure-Rust workspace with one public facade: agents, tools, RAG / BM25 / hybrid
+> L156: |**Protocols**|MCP (stdio, Streamable HTTP, stateless HTTP, OAuth 2.1), A2A v1.0.1 (SSE/WebSocket, push, replay), 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `1f2ba3859d0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1dee38f301e4` · [字段定义](../../DATASET.md)*

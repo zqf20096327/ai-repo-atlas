@@ -1,10 +1,10 @@
 # Reina-Agent/Reina
 
-⭐ 33 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 个人维护 · 中文 README
+⭐ 33 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 个人维护
 
-**开源桌面 AI Agent：自带模型、多智能体协作与 MCP 技能**
+**桌面开源 AI Agent：多智能体协作完成本地任务**
 
-基于 Electron/React 的开源桌面 AI Agent 应用：围绕本地工作区维持持续会话，理解项目文件并推进多步任务；协调者 Agent 将目标分解为 DAG 子任务并调度子 Agent 分阶段完成。支持接入 MCP 服务器与技能市场，用户自带模型与 API key（存于 ~/.reina/），无云端后端；副作用操作经审批提示，过程可暂停恢复。提供 Windows/macOS 安装包与应用内自动更新，也可用 Node.js 从源码构建。
+开源桌面 AI Agent，围绕本地工作区进行持续对话，理解项目、组织信息并推进多步任务；可将目标分解为子任务 DAG，由协调者驱动多个子代理执行。通过 MCP 服务器与内置市场安装 Skills，模型与 API key 由用户自行配置并存于本地 ~/.reina/，无云端后端。分发形式为 macOS arm64 桌面安装包与 macOS/Linux 单文件 CLI（含终端 UI、脚本模式与编辑器 ACP 模式），支持应用内自动更新；Windows 构建已停止发布。源码可用 npm 构建，需 Node.js >= 24。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 Agent 团队模式：协调者分解 DAG 子任务并驱动子 Agent 通过阶段门
-- 自带模型层（BYOM/BYOK），密钥本地存储，无产品服务器与云后端
-- MCP 与技能市场，可在任务中自行搜索安装新技能
-- 权限审批、会话持久化与上下文压缩
+- 多智能体团队模式：协调者将目标分解为子任务 DAG 并驱动执行
+- MCP 服务器接入与 Skills 市场，代理可在任务中自行搜索安装新技能
+- 自带模型层：用户自配模型与 API key，密钥存于本地不经 UI 层
+- 副作用操作需审批确认，每步可见、可暂停、可恢复
 
 ## 适用场景
 
-- 在本地桌面环境中让 AI Agent 理解并推进我的项目任务
-- 把一个目标拆给多个子 Agent 协作完成
-- 自带模型和 API key 使用，数据不经厂商后端
+- 在桌面端围绕本地项目持续对话并推进多步任务
+- 接入 MCP 服务器并按需安装扩展技能
+- 通过 CLI 在终端或脚本中调用代理
+- 本地配置自有模型与 API key，不经厂商后端
 
 ## 场景标签
 
-`AI 助手` `多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: ### A desktop AI agent — multi-agent teams, MCP & Skills, bring your own models
 > L19: **Reina is an open-source desktop AI agent.** It holds a continuous conversation around your local workspace — unde
 > L27: - 🤝 **Multi-agent team mode** — a coordinator agent decomposes a goal into a DAG of subtasks and drives worker agen
+> L29: - 🔑 **Bring your own models** — configure any provider you like and switch per session. API keys live in `~/.reina/
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `34c62a8ba3fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e8a6dd37e17f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
-**手机网页端监控与操作 Herdr 编码 agent 的界面**
+**手机友好网页界面：监控 Herdr agent、收通知、开终端、传文件**
 
-Go 编写的 Web 界面，连接本地运行的 Herdr（0.9.0+），面向从手机管理编码 agent 的开发者：分组显示终端与 agent 状态（working/blocked/idle/done/unknown），支持接收推送通知、发送文本/快捷键/文件到指定终端、管理 workspace 与 worktree。安全机制为 passkey 设备信任与回环+私网（Tailscale Serve）部署，不公开暴露；文件以绝对路径传给 agent 而非发送到模型。以预编译二进制或 go install 分发，需与 Herdr 同 OS 账户运行。
+面向 Herdr 的手机端 Web 管理界面：以状态标记（working/blocked/idle/done/unknown）区分各 agent 终端，支持读取终端输出、发送按键与文本、附加文件、推送 blocked/done 等浏览器通知，agent 可通过 `shepherdr share` 回传文件供预览下载。安全机制依赖 passkey 设备信任与 loopback/Tailscale 私网暴露，无账号系统。以 Go 二进制发布，依赖本机运行的 Herdr 0.9.0+ 或 Herdr 桌面应用，macOS 构建未签名，通知为尽力送达不保证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Go 编写的 Web 界面，连接本地运行的 Herdr（0.9.0+），面向从手
 
 ## 能力要点
 
-- 终端状态标记与 blocked/done/登录变更推送通知
-- 手机端 Reader 读终端输出、发消息/快捷键/文件，控制权需确认接管
-- passkey 设备信任 + 回环/私网部署，无账号密码
-- workspace/worktree 创建与关闭管理
+- 每个终端标记 working/blocked/idle/done/unknown，agent 需要介入时推送通知
+- 手机端读取终端、发送按键与快捷键、附加照片和文件
+- agent 运行 `shepherdr share` 即可将文件共享到手机预览/下载/删除
+- passkey 设备信任机制，默认仅 loopback 与 tailnet 可达
 
 ## 适用场景
 
-- 离开电脑时用手机查看各编码 agent 终端状态并接收阻塞通知
-- 手机上向指定 agent 终端发送消息、快捷键与文件
-- 在私网内远程管理 Herdr workspace 与 worktree
+- 在手机上监控多个 coding agent，及时找到被阻塞的那个
+- 外出时通过私网打开 agent 终端发送指令或补充文件
+- 让 agent 把生成的截图/文件共享回手机查看
 
 ## 场景标签
 
- · 领域:开发者工具/agent 运维
+ · 领域:开发者工具/agent 管理界面
 
 ## 证据(README 行号)
 
-> L11: **herdr, from your phone.**
-> L13: - **never hunt for the stuck one** — every terminal is marked working, blocked, idle, done, or unknown. when an age
-> L14: - **open the exact terminal** — read it, send text or shortcuts, and attach files while an agent is there. shepherd
+> L13: **herdr, from your phone.**
+> L15: - **never hunt for the stuck one** — every terminal is marked working, blocked, idle, done, or unknown. when an age
+> L26: Shepherdr needs Herdr 0.9.0 or later, or the Herdr desktop app, running locally under the same OS account, with `he
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `2de438d43624` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ec4e75286f68` · [字段定义](../../DATASET.md)*

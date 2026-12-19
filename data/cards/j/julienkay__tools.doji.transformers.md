@@ -1,10 +1,10 @@
 # julienkay/tools.doji.transformers
 
-⭐ 25 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.transformers) · 个人维护
+⭐ 25 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.transformers) · 组织维护
 
-**让 Unity 开发者在游戏/应用内运行预训练 transformer 模型**
+**在 Unity 中用 Sentis 运行预训练 transformer 语言模型的包**
 
-Hugging Face transformers 库的 C# 移植，以 Unity 包形式发布，基于 Unity Inference Engine（Sentis）运行预训练模型。两大用途：为 tools.doji.diffusers 提供文本生成（Stable Diffusion 流水线的 CLIPTokenizer/T5Tokenizer），以及在 Unity 中运行小型 LLM（SmolLM2、Phi-3、Qwen3 等）。模型经 AI Model Hub 下载，支持 optimum 命名的 ONNX 导出，并可加载 llama.cpp 的 GGUF 文件（Q8_0/Q4_K 等量化权重驻留 GPU）。通过 OpenUPM 分发，附文本生成示例场景。
+Unity 版的 Hugging Face transformers 移植：通过 Unity Inference Engine（Sentis）在设备端运行语言模型，支持从 ONNX 导出或 llama.cpp 的 GGUF 文件加载，提供 C# API（AutoModelForCausalLM/AutoTokenizer）与文本生成示例。模型首次使用时从 Hugging Face Hub 下载；GGUF 的量化权重在 GPU 上保持量化状态，分词器与聊天模板从同一文件读取。面向 Unity 开发者。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@ Hugging Face transformers 库的 C# 移植，以 Unity 包形式发布，基于 
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AutoTokenizer/AutoModelForCausalLM 的 FromPretrainedAsync 加载与 Generate 生成接口
-- AutoModelForCausalLM.FromGguf 直接加载 llama.cpp GGUF 文件及其中 chat template
-- GPU 上 token 采样与 PreTrainedModel.Pacing 每帧主线程时间预算控制
-- README 给出 D3D12/D3D11 下多模型的 tokens/s、VRAM/RAM 实测数据
+- 支持 ONNX 导出与 llama.cpp GGUF 文件两种加载来源
+- GGUF 量化权重在 GPU 上保持量化，含 Llama/Qwen2/Qwen3/Qwen3.5/Phi-3
+- API 与模型跟随 Hugging Face transformers，聊天模板基于 Jinja
+- README 提供 RTX 3060 上 Qwen3 8B/14B/32B 的 tokens/s 与显存测量
 
 ## 适用场景
 
-- 在 Unity 应用中接入小型 LLM 做文本生成
-- 为 Stable Diffusion 的 Unity 流水线提供分词器
-- 在游戏内加载 GGUF 量化模型并控制每帧生成耗时
+- 在 Unity 应用或游戏中离线运行本地语言模型生成文本
+- 在设备端加载 GGUF 量化模型做推理
+- 为 Diffusers 类图像生成流程提供文本编码器与分词器
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Hugging Face transformers 库的 C# 移植，以 Unity 包形式发布，基于 
 
 ## 证据(README 行号)
 
-> L6: A Unity package to run pretrained transformer models with Unity Inference Engine
-> L12: This is essentially a C# port of Hugging Face’s [transformers] library.
-> L16: - To run small LLMs like SmolLM2 in Unity
+> L3: A Unity port of Hugging Face transformers. Run language models on-device with Unity Inference Engine, from ONNX expo
+> L22: using Doji.AI.Transformers;
+> L34: var model = await AutoModelForCausalLM.FromPretrainedAsync(repo, ggufFile: file);
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `24f596524511` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d0dd455983b0` · [字段定义](../../DATASET.md)*

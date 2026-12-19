@@ -2,9 +2,9 @@
 
 ⭐ 27 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/niyazmft/droid-ai-toolkit) · [官网](https://github.com/niyazmft/droid-ai-toolkit) · 个人维护
 
-**在免 root Android（Termux）上安装运行多个 AI 工具的自动化脚本工具包**
+**在非 root Android 上通过 Termux 运行多种 AI 工具的工具包**
 
-通过 curl 一键脚本在 Termux 中以 TUI 菜单方式安装、修补并管理 OpenClaw、Gemini CLI、n8n、Ollama、Hermes、Nanobot、Pi、Paperclip 等 AI 工具。核心机制是针对 Android 的适配：绕过 renameat2 内核限制、重定向硬编码路径到 Termux 目录、经 PM2 启停监控服务并写开机脚本实现重启后恢复。限制：不支持 armv8l/armv7l 上依赖 Rust 扩展的工具（Hermes、Nanobot），需要约 2GB 存储给 Paperclip，低内存设备更新可能被杀进程（有快照回滚）。
+面向 Android 设备的自动化工具包：通过 Termux 在非 root 手机上安装和运行 OpenClaw、Gemini CLI、n8n、Ollama、Hermes、Nanobot、Pi、Paperclip 等 AI 工具。核心机制包括绕过内核 renameat2 限制、修补硬编码系统路径、按设备内存（512MB–2048MB）自动配置 Node.js/n8n 限制。提供 curl 一键脚本启动的 TUI 菜单，以及作为客户端驱动同一 install.sh 的 Android APK（F-Droid 审核中）。支持 PM2/termux-services 进程管理与开机自恢复。32 位设备不支持依赖 Rust 编译扩展的工具（Hermes、Nanobot、Ollama）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- TUI 菜单安装 OpenClaw/n8n/Ollama/Hermes 等 9 类工具，含修复/更新/模块化卸载
-- Android 专项补丁：renameat2 绕过、路径重定向、插件裁剪以降低内存占用
-- PM2 集成与 ~/.termux/boot 开机脚本，重启后恢复服务与 sshd
-- 自动检测 RAM 推荐 Node.js/n8n 内存上限，OpenClaw 更新失败自动回滚
+- 非 root Android 上自动安装并修补 OpenClaw、Ollama、n8n 等 AI 工具
+- PM2/Termux:Boot 实现服务后台运行与重启恢复
+- 配套 Android APK 通过 headless --api 模式驱动同一 install.sh
+- 按系统内存自动推荐 Node.js/n8n 内存上限
 
 ## 适用场景
 
-- 用闲置安卓手机本地跑 Ollama 和 AI agent，无需 root
-- 在手机上部署 OpenClaw 网关接入 Telegram/Slack/Discord
-- 通过 PM2 让 n8n 工作流在 Android 后台持续运行
+- 把旧 Android 手机当作常驻的 AI 工具运行设备
+- 在手机上通过 TUI 菜单安装、修复、卸载 AI Agent 与工作流工具
+- 需要 OpenClaw 网关在设备重启后自动恢复的场景
 
 ## 场景标签
 
-`工作流自动化` `推理引擎` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: A high-performance, automated toolkit for running AI tools — OpenClaw, Gemini CLI, n8n, Ollama, Hermes, Nanobot, Pi,
-> L26: - 🚀 **PM2 Integration**: Native support for starting, stopping, and monitoring OpenClaw, n8n, Ollama, Paperclip, Pi
+> L109: ```bash
+> L113: > 📝 **What happens next:** A first piped run fetches the toolkit checkout into `~/droid-ai-toolkit` and re-execute
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `9128c39158b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0c4461c6469e` · [字段定义](../../DATASET.md)*

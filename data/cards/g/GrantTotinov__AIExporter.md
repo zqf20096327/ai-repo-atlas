@@ -1,10 +1,10 @@
 # GrantTotinov/AIExporter
 
-⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/GrantTotinov/AIExporter) · [官网](https://granttotinov.github.io/AIExporter/) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/GrantTotinov/AIExporter) · [官网](https://granttotinov.github.io/AIExporter/) · 个人维护
 
-**浏览器扩展：将 15 个 AI 聊天站点的对话导出为多种格式文件**
+**把 15 个 AI 聊天站点的对话导出为 9 种格式的浏览器扩展**
 
-支持 Chrome/Edge/Firefox 的免费浏览器扩展，把 ChatGPT、Claude、Gemini、DeepSeek、Grok、Perplexity、Copilot、Mistral、Meta AI、Kimi、豆包、通义千问、腾讯元宝、Z.ai 等 15 个站点的对话导出为 PDF、Word、HTML、长图、Markdown、文本、JSON、CSV、Excel 九种格式。对多数站点通过其站内会话 API 分页读取并重建会话树（含分支）；Mistral 与 Meta AI 无此 API，从页面 DOM 读取，且不支持批量保存。全部处理在本地浏览器完成，无服务器与跟踪；可写入 GitHub 仓库或 Notion，支持多选消息、批量保存、定时自动备份、官方数据导出包解析。个人及非商业用途免费（源码可见）。
+一个免费的 Chrome/Edge/Firefox 扩展，将 ChatGPT、Claude、Gemini、DeepSeek、Grok 等 15 个 AI 聊天站点的对话导出为 PDF、Word、HTML、长图、Markdown、纯文本、JSON、CSV、Excel 九种格式。区别于滚动抓取 DOM 的做法，它调用各站点自己的会话 API，分页取回完整消息历史并按父子指针遍历对话分支；支持保留公式、图片、引用来源与思维过程，可自动备份到本地/GitHub/Google Drive，处理全部在浏览器本地完成。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 15 个 AI 聊天站点、9 种导出格式
-- 多数站点经站内 API 分页读取并重建含分支的会话树
-- 全部本地处理，无服务器、无分析跟踪
-- 批量保存、每小时/天/周的自动备份到 Downloads 或私有 GitHub 仓库
+- 通过各站点自身会话 API 导出完整对话树，含分支路径
+- 支持 9 种导出格式，Word 中公式转为可编辑的 Office Math 公式
+- 支持定时自动备份到 Downloads、GitHub 私有仓库或 Google Drive
+- 可打开 ChatGPT/Claude 官方数据导出 ZIP 并逐条搜索、批量保存
 
 ## 适用场景
 
-- 把 AI 聊天记录存档为 PDF/Word/Markdown 便于分享与引用
-- 把对话迁入 GitHub 仓库、Notion 或另一家 AI 继续对话
-- 定期自动备份各站点的聊天记录
-- 解析 ChatGPT/Claude 官方数据导出包并按需转存
+- 定期备份自己在各 AI 聊天站点的全部对话
+- 把 AI 回答导出为 Markdown 存入 Obsidian 或 Notion
+- 将对话整理为 Excel 表格做内容分析
+- 引用 AI 对话时生成 APA/MLA/Chicago 格式参考文献
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A free browser extension for Chrome, Edge and Firefox that exports your ChatGPT, Claude, Gemini, DeepSeek, Grok, Per
+> L15: AI Exporter takes a different approach. It talks to the same conversation API that the ChatGPT web app itself uses,
 > L25: - **Works on fifteen AI chat sites:** ChatGPT (`chatgpt.com`), Claude (`claude.ai`), Gemini (`gemini.google.com`), 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2505376a207e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8e06906ed7c6` · [字段定义](../../DATASET.md)*

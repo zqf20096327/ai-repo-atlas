@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AlphaPhone/alpha) · [官网](https://alphaphone.dev) · 组织维护
 
-**运行在安卓手机上的个人 AI Agent 操作系统**
+**运行在手机上的开源 agentic Android 系统/启动器**
 
-Alpha 是由 Alpha Compute 构建的开源移动 agentic 操作系统：内置的 Ask Alpha 代理在本机运行，跨邮件、日历、地图、笔记、照片和文件执行操作，重要动作前需用户确认；代理、记忆与数据库均在设备本地，云账户提供模型推理、语音与 Gmail 服务。面向 Pixel 等安卓设备提供镜像安装，仓库还包含 Vibestack 工具链（Quint 规约、VibeLang shell、React 界面）及基于 elizaOS 包的开发环境，需 Node 26、pnpm、Dafny 与 openssl 构建。
+Alpha 是驻留在手机本地的个人 AI agent，通过 Ask Alpha 入口跨邮件、日历、地图、笔记、照片与文件执行操作，并在执行前请求用户确认。agent、记忆与数据库在设备端运行；推理可选 Local AI 模式，用 llama.cpp 在本机运行语言模型且不静默回退云端，登录后部分功能仍走 Alpha Cloud。普通 Android 可装 launcher APK（minSdk 29），Pixel 10a 可刷 Alpha OS 工厂镜像；开发需 Node 26、pnpm 10.24.0、Dafny 4.11 与 openssl。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Alpha 是由 Alpha Compute 构建的开源移动 agentic 操作系统：内置�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ Alpha 是由 Alpha Compute 构建的开源移动 agentic 操作系统：内置�
 
 ## 能力要点
 
-- 设备端运行的 AI 代理，跨邮件/日历/地图/笔记等应用执行操作，动作前询问用户
-- 代理、记忆与数据库在本机运行，云账户仅提供模型推理、语音与 Gmail
-- 基于 elizaOS 开源包构建代理与托管服务，提供 pnpm 开发/验证工作流
-- 屏幕感知能力：描述可见控件并执行命名按压/填充操作
+- Agent 跨邮件/日历/地图/笔记/照片/文件工作，执行前请求确认
+- Local AI 模式经 llama.cpp 在设备端推理，无云端静默回退
+- 提供 launcher APK（Android 10+）与 Pixel 工厂镜像两种安装路径
+- 内置 SHA-256 与签名证书校验流程
 
 ## 适用场景
 
-- 在手机上用自然语言让代理代为处理邮件、日历与文件
-- 需要动作前人工确认的设备端个人代理
-- 基于 AOSP 定制带 AI 代理的安卓系统镜像
+- 在不刷机的普通 Android 手机上体验 AI agent 启动器
+- 在设备端本地运行语言模型以减少云依赖
+- 在 Pixel 设备上安装完整的 Alpha OS 定制系统
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Alpha 是由 Alpha Compute 构建的开源移动 agentic 操作系统：内置�
 
 ## 证据(README 行号)
 
-> L6: Alpha is a personal AI agent that lives on the phone itself. Tap **Ask
-> L9: agent, its memory and its database run on the device; a cloud account
-> L34: are the open-source elizaOS packages on
+> L8: Alpha is a personal AI agent that lives on the phone itself. Tap **Ask
+> L68:  language model runs locally on the phone with `llama.cpp`, and a text turn is
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c285a105f150` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2b30b1221c5d` · [字段定义](../../DATASET.md)*

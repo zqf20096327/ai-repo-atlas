@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/ueberdosis/ai-toolkit-demos) · [官网](https://tiptap.dev/docs/content-ai/capabilities/ai-toolkit/overview) · 组织维护
 
-**Tiptap AI Toolkit 功能演示集：AI 读写文档的示例工程**
+**Tiptap AI Toolkit 的 Next.js 演示合集，面向开发者**
 
-由 Tiptap 团队（ueberdosis）维护的 Next.js 演示项目，展示 Tiptap AI Toolkit 的能力：AI Agent 可读写与编辑 Tiptap 文档、管理评论与线程、感知 schema 与选区；Workflow 模式提供内置提示词执行插入、校对、编辑等单一任务；另有在服务端运行 AI 操作的 Server AI Toolkit 演示。技术栈为 React + Next.js、Vercel AI SDK、OpenAI 模型。运行需配置 .npmrc（Tiptap Pro 扩展）、OPENAI/ANTHROPIC API key，服务端演示还需 Tiptap Cloud 密钥。
+基于 React + Next.js 的示例项目，展示 Tiptap AI Toolkit 的各类用法：AI Agent 聊天机器人（读取/编辑文档）、变更审阅（建议式接受/拒绝）、多文档操作、评论线程管理、schema 与选区感知，以及插入内容、校对、通用编辑等单一任务的 Workflow；另含服务端 AI Toolkit 示例（协作文档编辑、流式工具调用）。运行需配置 Tiptap Pro 扩展的 .npmrc、OpenAI/Anthropic API key，服务端示例还需 Tiptap Cloud 密钥；可选 Upstash Redis 做限流。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- AI Agent 读取/编辑 Tiptap 文档，含多文档、schema 感知与选区感知
-- Review Changes 演示以建议形式预览并逐条/批量接受或拒绝 AI 修改
-- 服务端 AI Toolkit 在服务器执行编辑，支持流式与 tracked-changes 模式
-- Workflow 模式提供内置提示词的插入、校对、编辑任务
+- 多类 AI Agent 示例：文档读写、多文档、评论线程、schema/选区感知
+- 变更审阅示例支持逐条/批量接受或拒绝 AI 修改建议
+- 服务端 AI Toolkit 示例支持流式 tiptapEdit 工具调用与 tracked-changes 模式
+- 基于 Vercel AI SDK 的流式响应
 
 ## 适用场景
 
-- 评估 Tiptap AI Toolkit 各项能力再决定是否接入
-- 参考示例代码实现编辑器内的 AI 助手或校对功能
-- 了解服务端运行 AI 编辑操作的实现方式
+- 为 Tiptap 编辑器接入 AI 文档编辑功能前先跑通示例
+- 参考 AI 建议审阅（accept/reject）交互的实现方式
+- 搭建服务端执行的 AI 文档编辑流程
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`聊天机器人` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: This is a Next.js project demonstrating the Tiptap AI Toolkit capabilities.
-> L45: - Tiptap AI Toolkit
+> L44: - AI SDK by Vercel
+> L46: - Tiptap AI Toolkit
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b7704397f2ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `985e8b060892` · [字段定义](../../DATASET.md)*

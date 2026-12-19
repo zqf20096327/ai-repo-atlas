@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ranasl62/ehr-risk-framework) · [官网](https://ehr.larucare.com/) · 个人维护
 
-**面向科研教学的 EHR 临床风险建模工作台，含泄露审计与校准**
+**面向科研与教学的 EHR 风险建模工作台：防泄漏、校准、可解释**
 
-用于纵向 EHR 风格数据的临床机器学习工作台：数据摄取→训练→泄露审计→校准→SHAP 解释→FastAPI 服务的研究闭环。支持逻辑回归、随机森林、XGBoost 多模型比较，时间切分与索引/视界截断防泄露，Isotonic 校准附 Brier/ECE，Angular 前端，Docker 一键部署，可导入自有 CSV（含列映射），可选 SQL/OMOP·FHIR 适配器。声明仅限科研与教学用途，输出非临床建议。
+临床机器学习研究工作台，围绕纵向 EHR 风格数据的二分类预测任务组织流程：摄取→训练→泄漏审计→校准（Brier/ECE）→SHAP 解释→FastAPI 服务，附带 Angular 工作台界面、任务 YAML 预设、基准评测与结果 ZIP 导出。支持 CSV 导入、可选 SQL/OMOP·FHIR 适配器，提供 Docker 镜像与 Docker Hub 发布。明确限定研究与教学用途，输出不构成临床建议、不用于患者护理。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 时间切分 + 索引/视界截断的泄露审计流程
-- Isotonic 校准与 Brier/ECE 报告
-- SHAP 解释集成于 API 与 UI
-- Docker Compose 一键部署 FastAPI + Angular 工作台
+- 时序切分与索引时间截断的泄漏审计机制
+- Isotonic 校准与 Brier/ECE 指标报告
+- SHAP 解释在 API 与 UI 中均可查看
+- skops 工件完整性与网络韧性压力测试
 
 ## 适用场景
 
-- 在课程或实验室中做可复现的 EHR 风险建模教学演示
-- 对自己的纵向数据训练并审计二分类风险模型
-- 导出含校准曲线、SHAP 的方法报告与结果 ZIP
+- 课程中演示数据泄漏对临床模型评估的影响
+- 实验室构建可复现的纵向 EHR 风险预测流程
+- 对纵向/表格数据做多模型基准比较与校准分析
 
 ## 场景标签
 
-`科研工具` `教程课程` · 领域:学习与行业
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L10: **An open-source framework for leakage-safe, calibrated, and explainable EHR risk prediction.**
+> L10: **An open-source framework for leakage-safe, calibrated, explainable, and cyber-resilient EHR / CVD risk prediction
 > L12: Leakage-aware **clinical machine learning** workbench for research and education: temporal splits, leakage audits, 
-> L120: - Train logistic regression, random forest, or XGBoost on longitudinal or tabular demo data
+> L16: > **For research and education only.** Outputs are not clinical recommendations and are not intended for patient ca
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `efd6cc208416` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `27e66aa67719` · [字段定义](../../DATASET.md)*

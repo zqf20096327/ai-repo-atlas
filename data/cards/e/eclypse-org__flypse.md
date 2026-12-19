@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eclypse-org/flypse) · [官网](https://flypse.readthedocs.io) · 组织维护
 
-**在云-边连续体上实验联邦学习的 Python 库**
+**云边连续体联邦学习实验仿真库**
 
-基于 ECLYPSE 构建的联邦学习实验库，用于在模拟与仿真的基础设施上放置、运行并观测联邦学习工作负载，面向云-边连续体场景。以 pip 安装的 Python 库形式提供，README 建议在虚拟环境中安装；由 Valerio De Caro 与 Jacopo Massa 两人维护，配套文档链接。README 未展开具体算法或使用示例细节。
+FLYPSE 是一个 Python 库，用于在云边连续体上实验联邦学习：用户编写各参与实体的行为，以任意拓扑连接它们，并放置到基于 ECLYPSE 的基础设施上，观察数据异构、设备与链路变化下的学习行为。核心机制包括分离联邦图与基础设施图、按消息大小真实计费通信延迟、以 numpy 向量交换任意框架的模型、可组合的选择/筛选/加权/聚合/优化策略，实验由种子保证可复现。要求 Python >=3.11,<3.15，通过 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,22 +20,26 @@
 
 ## 能力要点
 
-- 基于 ECLYPSE 放置、运行与观测联邦学习工作负载
-- 支持在模拟与仿真基础设施上实验
-- 以 pip 安装的 Python 库提供，建议虚拟环境安装
+- 无 round 循环与角色的实体 `step` 编程模型，任意拓扑连接
+- 通信按消息大小经过每跳的延迟、带宽与处理时间真实计费
+- 策略模块可组合：krum、bulyan、Byzantine-robust 聚合等
+- 实验与数据、系统、实体均由种子保证可复现
 
 ## 适用场景
 
-- 在云-边连续体上运行联邦学习实验
-- 对比不同基础设施放置策略下的联邦学习表现
+- 在真实网络延迟与带宽约束下评估联邦学习协议
+- 模拟标签偏斜/数量偏斜等非 IID 数据划分下的训练
+- 测试层级联邦、去中心化环形联邦等拓扑结构
+- 研究掉队者（stragglers）与链路退化对联邦的影响
 
 ## 场景标签
 
-`模型训练` `MLOps` · 领域:训练与推理
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L11: **FLYPSE** is a Python library for experimenting with federated learning on the cloud-edge continuum. It builds on 
+> L9: **FLYPSE** is a Python library for experimenting with federated learning on the cloud–edge continuum. Write what eac
+> L11: FLYPSE is designed for researchers and developers evaluating federated protocols under realistic systems: synchrono
 
 ## 星数曲线
 
@@ -51,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `452b2c60c636` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2dbf9fb294a1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/andrew-serrao/bloomgauge) · [官网](https://bloomgauge.io) · 个人维护
 
-**Mac 上 Darkbloom 供给的收益面板与模型管理器**
+**Apple Silicon Mac 上的 Darkbloom 收益仪表盘与模型管理工具**
 
-面向 Apple Silicon Mac 用户的原生 macOS 应用，作为 Darkbloom 供给端的免费配套工具：展示确认收益、网络需求与硬件读数；Manager 功能保持所选模型运行并在停滞后恢复，仅在另一模型预期收益高出 25% 以上持续 15 分钟时切换。内置 Python 后端读取 ~/.darkbloom 状态与账户 API，本地 SQLite 存储，dashboard 服务于 127.0.0.1:8765。本仓库为 PolyForm Shield 源码可用核心（落后于官网应用），需 macOS 14+ 与 Darkbloom 账户。
+面向在 Apple Silicon Mac 上运行 Darkbloom 推理并赚取收益的个人提供者的本地仪表盘：从 ~/.darkbloom 状态与 Darkbloom 账户 API 读取已确认收益，轮询公开网络端点展示需求与定价，通过本地遥测读取 CPU/GPU/内存/温度，历史存入 SQLite 并在 127.0.0.1:8765 提供本地 Web 面板；可选通过 Tailscale 在手机查看或控制，模型切换走 Darkbloom 官方 CLI。模型切换默认关闭，应用本身不承诺提升收益；源码公开但日常开发在私有仓库，官方构建来自 bloomgauge.io。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 确认收益按模型/小时展示，附实时 Pulse 支付率
-- Manager 自动恢复停滞并按收益阈值切换模型（每小时至多两次）
-- 可选 Tailscale 手机端只读访问，支持最多十台 Mac 汇总视图
-- 本地运行：读取 ~/.darkbloom 状态与硬件传感器，数据存 SQLite
+- Pulse 实时计费速率表：近 7 天、各模型、近一小时收益
+- 网络需求视图：公开流量、容量、定价与需求告警
+- Manager 保持所选模型运行并在停滞后恢复，切换规则可开关
+- 最多 500 台 Mac 的合并只读视图与菜单栏快捷操作
 
 ## 适用场景
 
-- 查看我的 Mac 做 Darkbloom 供给的收益与网络需求
-- 让 Manager 自动保持高收益模型运行并处理停滞
-- 用手机通过自己的 Tailscale 网络远程查看与切换模型
+- 查看自己在 Darkbloom 上的确认收益与每小时每模型明细
+- 根据网络需求决定 Mac 应该服务哪个模型
+- 监控提供服务的主机 CPU/GPU/温度健康状态
+- 通过手机（Tailscale）远程启动或切换模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:AI 基础设施/推理提供者工具
 
 ## 证据(README 行号)
 
-> L9: Darkbloom pays Mac owners to serve AI inference on idle hardware. What you earn depends heavily on which model your 
-> L67: Model changes go through Darkbloom's own CLI (`~/.darkbloom/bin/darkbloom`). BloomGauge never touches payouts, with
+> L5: Darkbloom pays Mac owners to serve AI inference on idle hardware. What you earn depends heavily on which model your 
+> L19: - **Manager**: keeps your chosen model running and recovers it after a stall. Model switching is off by default; tu
+> L63: - reads provider state from `~/.darkbloom/daemon-state.json`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `8ad6738b635e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `191f73b4f536` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
 
-**给 AI 编码代理的本地优先工作记忆：Markdown 管理项目、人脉与决策**
+**本地 Markdown 工作记忆：为 AI 编码代理提供项目上下文**
 
-面向 Claude Code、Codex 与 GitHub Copilot 的本地优先工作记忆工具：会议记录经本地转录后，由 agent 对比现有工作区提出上下文变更提案，用户逐条审核后写入纯 Markdown/YAML 文件；任务执行时 agent 通过各自指令文件读取这些记忆生成交付物，用户反馈经 Kaizen 笔记回流审核。含本地 dashboard（任务板、搜索、insights）、离线语音转录（Whisper/SenseVoice）。桌面版含 Git，CLI 需 Node.js 20.19+；本地存储非加密，云 agent 调用会将读取内容发给其提供商。
+面向 Claude Code、Codex 与 GitHub Copilot 的本地优先工作记忆工具：会议录音/导入经本机转录（Whisper、SenseVoice），代理比对现有工作区提出记忆变更，用户逐条审核后写入纯 Markdown/YAML 文件（人物、决策、术语、模板、任务历史）。代理通过 CLAUDE.md/AGENTS.md 等指令文件读取记忆生成交付物，反馈以 Kaizen 笔记回流审核。提供桌面安装包（macOS/Windows）、npm 全局 CLI 与浏览器仪表盘；无数据库与云账号，可选本地 SQLite 索引。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 会议→提案→人工审核→Markdown 记忆的闭环流程
-- 本地离线转录支持 Whisper 与 SenseVoice，dashboard 绑定 127.0.0.1
-- 通过 CLAUDE.md/AGENTS.md/copilot-instructions.md 集成三种 agent 工具
-- 无需数据库服务与云账号，文件为唯一事实来源
+- 工作区为纯 Markdown/YAML 文件夹，无数据库服务，文件为唯一事实来源
+- 离线语音转录：Whisper 与 SenseVoice 在本机运行，一次性下载模型
+- 记忆变更经人工审核后生效；反馈以 Kaizen 笔记回流入库
+- 仪表盘含任务板、会议流程、搜索与审查，支持四种界面语言
 
 ## 适用场景
 
-- 把会议纪要沉淀为可被 AI 代理读取的项目记忆
-- 让 AI 按我的语气和模板起草项目更新等交付物
-- 在本地管理干系人、决策与术语，无云端账号
+- 把会议结论整理为可检索的项目记忆供代理后续使用
+- 让 AI 代理按个人语气与模板起草面向客户的更新
+- 在本地环境管理干系人、决策与任务历史，不依赖云服务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L19: Get Things Done is an open-source, local-first **work memory** for **Claude Code, Codex and GitHub Copilot**. It ke
-> L29: 3. **The memory is the brain your agent runs on.** Your voice and preferences, output templates, stakeholders, cont
+> L72: - **Offline speech-to-text:** Whisper and SenseVoice run on your computer after a one-time model download.
+> L89: Claude Code can analyze and apply updates from the dashboard using your installed CLI and supported sign-in. Option
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cfdf860a7cfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `30120caea4d6` · [字段定义](../../DATASET.md)*

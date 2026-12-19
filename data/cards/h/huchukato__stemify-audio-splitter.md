@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/huchukato/stemify-audio-splitter) · 个人维护
 
-**AI 音轨分离工具：把歌曲拆成人声、鼓、贝斯等分轨**
+**音乐人/开发者用 AI 将歌曲分离成人声鼓贝斯等音轨**
 
-基于 Facebook Research Demucs v4（htdemucs）模型的音乐分轨工具，将音频拆分为人声、鼓、贝斯与伴奏，同时用 librosa 自动检测 BPM 与调性并嵌入文件名。提供 Electron 桌面应用（捆绑 PyInstaller Python 后端，模型约 84 MB 首次运行自动下载）与自托管 Web 应用两种形态，支持 Apple Silicon Metal 加速并自动回退 CPU，附带历史分轨库、交互波形播放器、ZIP 打包下载及 AbletonMCP 集成（由 Claude Desktop、Cursor、Devin 等 AI 助手控制 Ableton）。Web 版需 Python 3.12+、uv 与 Node.js 18+，通过安装脚本或手动命令运行；Web 界面上传限制为 20 MB。
+基于 Facebook Research Demucs v4 (htdemucs) 的音频分离工具，将 MP3（≤20 MB）拆分为 vocals、drums、bass、instrumental 四条音轨，并自动分析 BPM 与调性写入文件名。提供 Electron 桌面应用（macOS/Windows/Linux 安装包，内置 PyInstaller 打包的 Python 后端）与自托管 Web 应用（Flask + React）两种形态；支持 Apple Silicon 上 Metal (MPS) GPU 加速并自动回退 CPU，附带历史分离库、波形播放器、ZIP 一键下载，以及通过 AbletonMCP 让 AI 助手（Claude Desktop 等）加载音轨到 Ableton Live。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Demucs v4 (htdemucs) 模型分轨为人声/鼓/贝斯/伴奏
-- 自动 BPM 与调性检测并嵌入文件名
-- Electron 桌面应用（macOS/Windows 安装包）与自托管 Web 应用双形态
-- AbletonMCP 集成，可由 AI 助手控制 Ableton 编曲
+- Demucs v4 四轨分离，文件名自动嵌入 BPM 与调性（librosa 分析）
+- 桌面安装包与自托管 Web 双形态，后端随应用打包免配置
+- Apple Silicon Metal (MPS) 加速并自动 CPU 回退
+- AbletonMCP 集成，AI 助手可控制 Ableton 加载分离音轨
 
 ## 适用场景
 
-- 把自己喜欢的歌曲拆成 stems 用于 remix 或采样
-- 制作人把分轨导入 Ableton 并用 AI 助手辅助编曲
-- 快速获取歌曲的伴奏或人声音轨
+- 把歌曲拆成人声/鼓/贝斯轨用于翻唱或混音练习
+- 为 Ableton 制作流程批量准备分离音轨
+- 自托管 Web 服务处理音频分离任务
 
 ## 场景标签
 
- · 领域:音乐/音频处理
+ · 领域:音频处理/音乐工具
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `bf6d5ebdca8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `05fd47be36ba` · [字段定义](../../DATASET.md)*

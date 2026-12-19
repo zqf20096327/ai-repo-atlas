@@ -2,9 +2,9 @@
 
 ⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/watt-mind/factory) · [官网](https://watt-mind.github.io/factory/) · 组织维护
 
-**驱动编码 Agent 的自主开发循环运行时（自改进工厂）**
+**驱动既有编码 agent 的自治开发循环运行时**
 
-面向已在使用编码 Agent 的开发者，factory 提供围绕 Agent 的流程运行时：以任务追踪器为控制平面（Linear/GitHub Issues），git 为事实源，CI 加审查为合并门禁。每张工单在一个独立 worktree 中派给一个 Agent，完成后由 factory 重跑验证命令，测试通过且审查者批准才合并。支持 Claude Code、Codex、Gemini/Antigravity、Cursor、Pi 及经 ACP 接入的 Hermes Agent，并提供 Operator Web 控制台。自述为年轻软件，首个提交于 2026-08-03。运行需 Bun 1.3+、Git 2.40+ 与 GitHub CLI（macOS 13+/Linux x64/arm64）。采用 Apache-2.0 开放内核，ee/ 目录预留企业扩展位置（当前仅文档）。
+面向已有编码 agent 的开发者，提供围绕 agent 的流程运行时：tracker 作为控制平面、git 为事实来源、CI 作为门禁。每张工单绑定独立 worktree 与验证命令，agent 报告完成后由 factory 重跑验证，合并需 CI 通过加 reviewer 批准。通过 ACP 等接口驱动 Claude Code、Codex、Gemini、Cursor、Pi、Hermes Agent，提供 /factory-* 命令集、专用审查/诊断 agent、Web 操作台与 npm 发布的内核，支持 fork 实例并跟踪上游。首次提交时间为 2026-08-03，README 自述软件尚新、可能有缺陷。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一工单一 worktree 单 Agent 的滚动派发，验证命令由 factory 自行重跑
-- 控制平面适配器支持 Linear、GitHub Issues 与内存模式
-- 7 种编码 Agent 框架的原生 harness 打包（SKILL.md 共享工作流格式）
-- Web Operator UI 展示运行时事件图与工单旅程
+- 一工单一 worktree 一 agent 进程，Owned Paths 不相交才并行
+- 每张工单带验证命令，由 factory 重跑而非信任 agent 报告
+- 控制平面适配器支持 Linear / GitHub Issues / 内存后端
+- SKILL.md 共享格式，内容可移植到 7 种 harness
 
 ## 适用场景
 
-- 让已有的编码 Agent 在受控流程中自主认领并完成工单
-- 通过 CI 与审查门禁约束 Agent 产出，防止未经验证的合并
-- 以 starter 脚手架 fork 组织自己的 factory 实例并跟踪共享内核
+- 让编码 agent 按工单自主提 PR，由 CI 与审查把关合并
+- 为团队建立多仓库的自治开发流水线与操作台
+- 把摩擦记录转化为 harness 改进（factory-friction/retro）
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: A runtime for self-improving agentic loops. Code is the first product line.
 > L19: factory drives the coding agents you already use — Claude Code, Codex, Gemini
-> L20: / Antigravity, Cursor, Pi, and Hermes Agent via ACP. The tracker is the control
+> L86: - **The gate is CI plus a review**, by an agent or a human, on a real pull
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b86a288fdf9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d7e322770367` · [字段定义](../../DATASET.md)*

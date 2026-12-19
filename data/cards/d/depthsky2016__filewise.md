@@ -2,9 +2,9 @@
 
 ⭐ 25 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/depthsky2016/filewise) · [官网](https://filewise.gatheon.com) · 个人维护 · 中文 README
 
-**Mac 本机读文件内容并批量生成可读文件名的管理器**
+**开源 Mac 文件整理器：读取文件内容自动提议重命名**
 
-Filewise 是一款 Mac 文件管理器：读取 PDF、Office 文档、文本及扫描件（系统 Vision 识别中英文）的内容，按「何时、谁、什么类型、关于什么」生成新文件名。改名前先输出对照表，勾选后才执行，且有撤销日志可一键还原；乱码或低置信文件保留原名，不删除文件。支持后台监听下载/桌面目录、标签页、双栏、内容索引搜索。要求 Apple 芯片与 macOS 14+，读取与改名全在本机完成。
+macOS 菜单栏/文件管理应用，读取 PDF、Office、文本、扫描件与截图内容后按「时间+主体+类型+事由」生成重命名提议，以表格呈现，用户勾选后才执行，支持一键撤销；不删除文件。默认本地运行 Qwen3.5-4B（约 2.7GB GGUF，首启下载），也可用 Apple Intelligence 或自装 Ollama。需要 Apple silicon 与 macOS 14+。官网提供 brew 安装包与 GitHub Releases。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Filewise 是一款 Mac 文件管理器：读取 PDF、Office 文档、文本及�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Filewise 是一款 Mac 文件管理器：读取 PDF、Office 文档、文本及�
 
 ## 能力要点
 
-- 先出对照表再改名，每条含读取依据与置信度，可一键撤销
-- 扫描件与截图用系统 Vision 做中英文文字识别
-- 默认模型 Qwen3.5-4B GGUF 本机下载运行，另支持 Apple 智能与 Ollama
-- 后台监听下载和桌面目录，文件落地即预备方案
+- 读取文件内容生成重命名提议，无需编写规则
+- 扫描件与截图经 macOS Vision 框架识别中英文文字
+- 勾选确认制+撤销日志，只重命名和移动、不删除文件
+- 支持本地 GGUF 模型、Apple Intelligence 与 Ollama 三种后端
 
 ## 适用场景
 
-- 批量把「下载 (3).pdf」「IMG_4821」这类文件改成看得懂的名字
-- 在隐私敏感场景下本机整理文件，不上传内容
-- 作为日常文件管理器，按文件内容里的词搜索
+- 整理下载文件夹里命名混乱的扫描件和截图
+- 批量给手机导出的文档按内容起名
+- 不开账号、不上传文件的本地隐私场景下整理文件
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`文档解析` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: Mac 上的文件管理器。它在本机读文件里写了什么，把「下载 (3).pdf」这类名字改成看得懂的，先列一张对照表，你勾了才改，改完可以撤销。
-> L17: - 也是一个日常能用的文件管理器：标签页、双栏、搜索、预览；在设置里开启内容索引后，还能按文件里的词搜。
-> L99: 默认模型是 Qwen3.5-4B（Q4_K_M，约 2.7 GB），许可是 Apache-2.0，来自 Alibaba Cloud 的 Qwen 团队，GGUF 转换版来自 unsloth/Qwen3.5-4B-GGUF。仓库里没
+> L39: - Names files from their content. PDFs, Office documents and text files are read directly; scans and screenshots go
+> L45: - Works as an everyday file manager too: tabs, dual panes, search, preview. Once you turn on the content index in S
+> L127: The default model is Qwen3.5-4B (Q4_K_M, about 2.7 GB), licensed under Apache-2.0, from the Qwen team at Alibaba C
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c3ff65f5e37b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e2dc1fc422b4` · [字段定义](../../DATASET.md)*

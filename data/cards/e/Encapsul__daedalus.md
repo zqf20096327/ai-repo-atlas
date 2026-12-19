@@ -1,18 +1,18 @@
 # Encapsul/daedalus
 
-⭐ 28 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Encapsul/daedalus) · [官网](https://encapsul.netlify.app) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Encapsul/daedalus) · [官网](https://encapsul.netlify.app) · 组织维护
 
-**把应用打包成单个自解压 Linux ELF 的跨平台 CLI 工具**
+**把应用打包成单个自解压 Linux ELF 的 CLI 工具**
 
-Rust 编写的打包 CLI：将应用目录连同运行时打包为单个自解压 Linux ELF（.de 文件），启动时校验 SHA-256、解压到缓存目录后 exec 入口。CLI 本体在 Linux/macOS/Windows 构建，产物仅在 Linux 运行。支持约 20 种运行时检测（Python/Node/Java/Ollama 等），默认 Ed25519 签名、可选 AES-256-GCM 加密、增量更新（SISR）、内容寻址 registry 与 in-toto 证明。限制：冷启动慢于 AppImage/pkg（需解压），加密密钥存于文件元数据。
+Rust 编写的 CLI，将应用目录与其运行时打包为一个自解压二进制（stub + zstd tar payload + metadata + footer），目标机直接执行该文件即可，无需 Docker daemon 或单独安装运行时；产物运行于 Linux，CLI 构建于 Linux/macOS/Windows。内置按标记检测十余种运行时（Python/Node/Rust/Ollama 等）、Ed25519 默认签名、可选 AES-256-GCM 加密、SHA-256 完整性校验、SISR 增量更新与 Linux 命名空间隔离。首次启动因解压比 AppImage 慢。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,26 @@ Rust 编写的打包 CLI：将应用目录连同运行时打包为单个自解�
 
 ## 能力要点
 
-- 单一 ELF 携带启动器+应用+运行时，仅依赖 Linux 内核
-- 默认 Ed25519 签名 + SHA-256 校验，可选 AES-256-GCM 加密
-- 检测约 20 种运行时，含 Ollama/Gemma GGUF 离线模型打包
-- SISR 增量更新、层热替换与内容寻址 registry
+- 单文件自解压产物：stub+payload+metadata+footer，运行时可选嵌入
+- 支持十余种运行时检测：Python、Node、Deno、Rust、Go、Ollama 等
+- Ed25519 签名默认开启，SHA-256 校验，可选 AES-256-GCM 加密
+- SISR 增量更新与 Linux namespaces/seccomp 隔离
 
 ## 适用场景
 
-- 把本地 LLM 应用连模型权重打包成单文件离线分发
-- 隔离/边缘环境部署自包含 Linux 应用
-- 对分发产物做签名、SBOM 与 in-toto 证明
+- 把 Web 服务或 CLI 工具打包成单文件分发给 Linux 用户
+- 离线/气隙环境交付包含运行时的应用
+- 为 Ollama 模型应用打包权重与推理入口（需自行获取权重）
 
 ## 场景标签
 
- · 领域:应用打包/分发工具
+ · 领域:开发工具/软件分发打包
 
 ## 证据(README 行号)
 
-> L77: - **Scaffold**: `examples/offline-health-agri` is a standard-library script plus a `Modelfile`. It does not contain
-> L78: - **Local model kit** (weights optional): `examples/local-model-kit` — run `./fetch_weights.sh` to pull Gemma 3 270
-> L98: |Ollama|`Modelfile`, `models/*.gguf`, `ollama` in `package.json`, or `DAEDALUS_OLLAMA=1`|`ollama serve`|Detection. 
+> L12: daedalus packages an app into one self-extracting binary. The file carries a
+> L103: |Ollama|`Modelfile`, `models/*.gguf`, `ollama` in `package.json`, or `DAEDALUS_OLLAMA=1`|`ollama serve`|Detection.
+> L82: - **Scaffold**: `examples/offline-health-agri` is a standard-library script plus a `Modelfile`. It does not contain
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `b6defd1af917` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `624af0112da6` · [字段定义](../../DATASET.md)*

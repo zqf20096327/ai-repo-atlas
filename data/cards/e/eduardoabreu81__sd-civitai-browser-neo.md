@@ -2,15 +2,15 @@
 
 ⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/eduardoabreu81/sd-civitai-browser-neo) · 个人维护
 
-**Forge Neo 的 CivitAI 多源模型浏览下载管理扩展**
+**Forge Neo/reForge 的 WebUI 扩展：浏览下载管理 CivitAI 模型库**
 
-Stable Diffusion WebUI Forge Neo 的扩展：在 WebUI 内浏览、下载、管理模型库。支持多源适配器（CivitAI、CivArchive、ModelScope、Arc en Ciel）与粘贴直链下载；本地模型标签页提供重命名、批量更新、删除；LoraDex 子系统按标签自动建议分类并整理到子文件夹；自动按基座模型（SDXL/Pony/Flux 等）归类新下载，含磁盘用量面板与作者管理。支持 .safetensors/.ckpt/.gguf 格式。限制：需 Forge Neo（Gradio 4），Forge Classic 或 Automatic1111 需用其他分支。
+面向 Forge Neo 与 reForge 的 Stable Diffusion WebUI 扩展，在 WebUI 内直接浏览、下载并管理模型库。支持多来源适配器（CivitAI、CivArchive、ModelScope、Arc en Ciel）、按 URL 直搜、LoRA 分类与 LoraDex、按基础模型自动归档子文件夹、磁盘用量仪表盘、本地模型更新与元数据维护。下载可选用 Aria2 多连接并做哈希校验；依赖宿主 WebUI（Gradio 4.40+/6）与 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ Stable Diffusion WebUI Forge Neo 的扩展：在 WebUI 内浏览、下载、管�
 
 ## 能力要点
 
-- 多源浏览器：CivitAI/CivArchive/ModelScope/Arc en Ciel 与粘贴直链下载
-- LoraDex LoRA 分类：标签自动建议、批量审核、按基座模型归档子文件夹
-- Aria2 多连接下载，含队列恢复与文件完整性校验
-- .gguf 作为一等 checkpoint 格式被扫描与识别
+- 多来源浏览：CivitAI、CivArchive、ModelScope、Arc en Ciel 适配器
+- 下载队列断线可恢复，Aria2 多连接下载与哈希完整性校验
+- 按基础模型/LoRA 分类自动归档子文件夹，支持回滚（保留 5 份备份）
+- 本地模型面板支持批量更新、重命名、删除与元数据修复
 
 ## 适用场景
 
-- 在 Forge Neo 内直接浏览 CivitAI 等来源并下载模型
-- 整理本地 LoRA 库，按标签和基座模型自动分类归档
-- 批量更新已安装模型并校验元数据与文件完整性
+- 在 WebUI 内一站式浏览下载 CivitAI 模型与 LoRA
+- 整理本地模型库：自动按基础模型分文件夹并清理孤立文件
+- 找回已从 CivitAI 下架模型的元数据
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:AI 绘图工具/模型管理
 
 ## 证据(README 行号)
 
-> L11: > **Extension for Stable Diffusion WebUI Forge - Neo** · **📖 Full documentation on the Wiki**
-> L13: Browse, download, and manage your model library directly inside Forge Neo — multi-source discovery, a self-containe
+> L12: > **Extension for Stable Diffusion WebUI Forge - Neo and reForge** · **📖 Full documentation on the Wiki**
+> L17: > This extension runs on **Forge Neo** (Gradio 4) and **reForge** (Gradio 6). For Forge Classic or Automatic1111, u
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `01d8c0b84d10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1da7b2b43454` · [字段定义](../../DATASET.md)*

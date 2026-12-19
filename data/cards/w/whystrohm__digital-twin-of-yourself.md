@@ -1,10 +1,10 @@
 # whystrohm/digital-twin-of-yourself
 
-⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/whystrohm/digital-twin-of-yourself) · [官网](https://whystrohm.com/twin) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/whystrohm/digital-twin-of-yourself) · [官网](https://whystrohm.com/twin) · 个人维护 · 中文 README
 
-**从你的写作提取可测试的个人数字分身 System Prompt 工具**
+**个人决策数字孪生：供编码会话查询你的决定与底线**
 
-以个人写作语料为输入，生成三层工作流：脚本测量句长、对冲率、重复短语等模式并输出 HTML 报告；结合 LLM 提取与至多五个补充问答，生成捕捉个人文风与决策方式的 System Prompt（Twin）；twin_check.py 按规则逐行检查草稿并以退出码接入 CI 门控，twin_diff.py 从草稿与实际发送稿的配对中提出规则变更供人工勾选采纳。分层适配任意 LLM、Claude 记忆模式与 Claude Code。脚本为标准库 Python，离线运行，读取时自动脱敏邮箱/电话/金额。面向希望审计与统一文风的个人与团队。
+本地运行的个人数字孪生应用：从一张照片生成 3D 头像、可克隆声音、从笔记与代码仓库读取决策规则，每条决策保存为带来源和日期的 Markdown 文件，新决策可替换旧决策并保留可恢复。它以 MCP server 形式暴露给 Claude Code 等会话工具，提供带出处的问答、逐行语音风格检查（最长 60,000 字符）与受限动作确认；默认设置下数据不出本机，可选功能（Claude 回答、ElevenLabs 声音、fal 头像构建）使用用户自己的 key。不支持原生 Windows。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- twin_scan.py 测量句长/对冲率/重复短语/文件漂移等模式，输出 HTML 报告
-- 生成个人文风 System Prompt 与可机检的 twin.rules.json
-- twin_check.py 逐行检查草稿，退出码可门控 CI，GitHub diff 格式标注
-- 15 项对抗压力测试与 10 维评分表验证 Twin
+- 决策以带来源、理由、日期的 Markdown 笔记保存，可替换与恢复
+- MCP server 接口：Claude Code 等会话先查询再行动，会话不能自批提案
+- 逐行草稿风格检查（≤60,000 字符）并指出违规词句
+- 默认全本地运行，远程功能逐项披露外发内容
 
 ## 适用场景
 
-- 从我的写作语料生成代表我文风的 System Prompt
-- 在 pull request 中自动拦截偏离我的文风的文案
-- 对比多个品牌/语气的分身并按提案流程更新规则
+- 让 Claude Code 会话在行动前查询我的决策与限制
+- 检查 AI 起草的文案是否符合我的语言风格
+- 向孪生提问“我们上个月决定了什么”并获得出处
+- 用自己照片和声音构建个人数字分身页面
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `AI 写作` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: |**A twin any AI can use**|A System Prompt that captures your voice and how you decide, built from your writing plu
-> L47: |**1**|Any LLM (ChatGPT, Gemini, Claude)|Writing you paste in|The model estimates|
-> L63: 3. It runs `twin_scan.py`, reads the numbers instead of guessing them, interviews you about the gaps (at most five 
+> L1: A digital twin that knows your work. Three inputs go in: your photo becomes the head, your repos are read, your note
+> L38: - **Built for agents.** It is an MCP server, so Claude Code can ask it before it guesses and propose a note when yo
+> L109: The twin is also an MCP server. Any tool that speaks MCP can ask it before it guesses, and propose a note when you
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `632b71d31e5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `422a210cb233` · [字段定义](../../DATASET.md)*

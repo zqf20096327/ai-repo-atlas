@@ -1,10 +1,10 @@
 # Ephemeral-AI-Lab/mayfly
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ephemeral-AI-Lab/mayfly) · [官网](https://may-fly.dev) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ephemeral-AI-Lab/mayfly) · [官网](https://may-fly.dev) · 组织维护 · 中文 README
 
-**给 DeepSeek Harness（dsh）编码代理的终端 UI 前端**
+**为 DeepSeek Harness 提供独立终端 TUI 前端**
 
-Mayfly 是 DeepSeek Harness（dsh）的交互式终端 UI，以基于 dsh-base 的 Cordis out-of-tree bundle 形式构建（对应 Harness 0.2.1-rc.2，Mayfly 0.1.4-rc.2）。面向 dsh 用户与插件开发者：提供终端原生渲染（Markdown 表格、Mermaid、图表节点）、编辑器上方实时活动块（当前步骤、耗时、token 估算与输出速率）、/btw 侧对话与 /agents 子代理树浏览。插件复用 dsh 原生服务模型，通过 npm 安装，需设置 DEEPSEEK_API_KEY。
+Mayfly 是面向 DeepSeek Harness（dsh）的独立终端前端，以双进程运行：原生 dsh Host 负责 Agents、模型、工具与会话，独立 TUI 通过官方 HTTP/WebSocket Client 连接，负责输入、主题、面板与终端渲染；关闭 TUI 后 Host 工作继续。TUI 支持会话浏览/恢复/分支、计划模式、模型与权限配置、插件管理、主题定制、文件导出与远程附着/分离。当前开发分支针对官方 Harness 0.2.3-alpha.3，部分能力受官方 alpha API 限制，项目不通过扩展 dsh 上游来补齐。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mayfly 是 DeepSeek Harness（dsh）的交互式终端 UI，以基于 dsh-base �
 
 ## 能力要点
 
-- 终端原生渲染：Markdown 表格、Mermaid 及行/点/柱/迷你图/热图节点
-- 编辑器上方实时活动块：当前步骤、轮次耗时、token 估算与输出速率
-- /btw 侧对话与 /agents 子代理树共用同一 transcript 面板
-- 插件与 dsh Web 采用同一模型：直接消费 ctx.commands / ctx.tools 等 dsh 服务
+- 双进程架构：独立 TUI 经官方 HTTP/WebSocket Client 连接 dsh Host，可分离运行
+- 会话导航：浏览/恢复/分支/回退与侧边对话（/btw）及子 Agent 树浏览
+- 渲染 Markdown 表格、Mermaid 围栏、工具卡片、文件 diff、审批与提问
+- 跨进程锁的更新事务，含阶段化安装、验证、回滚与恢复标记
 
 ## 适用场景
 
-- 在终端中以 TUI 界面使用 DeepSeek Harness 编码代理
-- 为 dsh 开发与 Web 端同构的插件
-- 在主对话之外并行开侧对话与子代理
+- 在终端中通过 TUI 使用和管理 dsh Host 上的编码 Agent 会话
+- 关闭终端后让 Host 上的 Agent 任务继续运行，之后再附着回来
+- 按主题定制与 slash 命令管理工作流、模型与权限预设
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Mayfly 是 DeepSeek Harness（dsh）的交互式终端 UI，以基于 dsh-base �
 
 ## 证据(README 行号)
 
-> L14: Mayfly is an interactive terminal UI for
-> L15: DeepSeek Harness (`dsh`) —
-> L17: `0.2.1-rc.2`. Mayfly `0.1.4-rc.2` deliberately uses the same plugin model
+> L14: Mayfly is an independent terminal frontend for DeepSeek Harness. The product runs as two processes: a native dsh **
+> L16: This development branch targets official Harness `0.2.3-alpha.3`. End-to-end verification drives the real Host and 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `4943a7c45172` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `01a9e5c3c898` · [字段定义](../../DATASET.md)*

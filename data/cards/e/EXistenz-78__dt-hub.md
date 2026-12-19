@@ -2,16 +2,16 @@
 
 ⭐ 25 · Swift · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/EXistenz-78/dt-hub) · 个人维护
 
-**macOS 图像生成工作台：连接 Draw Things 服务器准备与启动生成**
+**Draw Things 的 macOS 配套工作台，管理图像生成输入与提示词**
 
-面向 Draw Things 用户的原生 macOS 伴侣应用：自身不做渲染，而是通过 gRPC 连接 Draw Things 服务器，围绕生成过程提供常驻可见的起始图/Moodboard/画布、可经 Sidecar 在 iPad 上作画的画布窗口、生成队列、预设管线、项目管理、LoRA 触发词管理，以及 20 个带独立标签页的插件。内置可本地运行的 MLX LLM 用于改写与生成提示词（推荐 Qwen3-VL-8B 4bit，约 5.8GB，需手动确认下载）。要求 macOS 26 与 Apple Silicon，可自启动或连接 Draw Things 的 gRPCServerCLI。
+原生 macOS 应用，通过连接 Draw Things 的 gRPC 服务器组织图像生成流程：常驻的起始图像与 Moodboard 输入卡、经 Sidecar 在 iPad 上用 Apple Pencil 绘制修复遮罩的画布、本地 MLX LLM 生成与改进提示词，以及各带独立标签页的插件。结果窗口保留会话图像并在 PNG 内嵌完整配置，提供浏览全部项目图像的 Explore 网格与双图对比。独立社区项目，GPL-3.0，不隶属 Draw Things Technologies。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 通过 gRPC 连接 Draw Things 服务器，管理图像生成全流程
-- 画布窗口可经 Sidecar 移至 iPad 用 Apple Pencil 绘制蒙版
-- 内置 MLX 本地 LLM，支持 Enhance/Generate Prompt 与图像理解
-- 20 个插件：Prompt Master 系列、Tiled Upscale、Panorama 360 等，各带独立标签页
+- 通过 Draw Things gRPC 服务器渲染，提供常驻可见的图像与 Moodboard 输入
+- 画布窗口可经 Sidecar 在 iPad 上用 Apple Pencil 绘制修复遮罩
+- 本地 MLX LLM 生成与改进提示词
+- PNG 内嵌提示词、配置与耗时，Explore 网格可跨项目搜索元数据
 
 ## 适用场景
 
-- 在 Mac 上为 Draw Things 准备提示词、参考图与参数后一键发起生成
-- 用 iPad 当画板绘制重绘蒙版或直接在图上作画
-- 把多个预设串成管线批量排队生成，按项目组织产出
-- 用本地 LLM 改写提示词或让其代写生成配置
+- 在 Mac 上用 Draw Things 生成图像时集中管理起始图、遮罩与 Moodboard
+- 在 iPad 上手绘 inpainting 遮罩并回传到生成流程
+- 用本地 LLM 辅助编写和改进提示词
+- 按项目整理生成结果并跨项目搜索历史图像
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: A native macOS companion for Draw Things: a dedicated workspace for **preparing and launching image generations**. D
-> L58: - A Draw Things gRPC server: the Draw Things app with its API server enabled, or the `gRPCServerCLI` binary, which 
+> L5: This is an independent community project, not affiliated with or endorsed by Draw Things Technologies. It started as
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `af4eef2e2455` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d2b59409a231` · [字段定义](../../DATASET.md)*

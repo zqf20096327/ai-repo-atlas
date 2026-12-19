@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
 
-**让 Agent 生成带溯源的论文精读离线 HTML 的技能**
+**让 coding agent 生成带溯源的论文精读离线 HTML 的技能**
 
-一个面向 Codex/Kimi Code/Claude Code 等 agent 的论文阅读技能：对给定 arXiv 论文产出单一离线 HTML 图谱，覆盖全文地图、方法路径、公式机制、实验图谱与综合结论，并附 Markdown 审计源。分 Brief（聚焦解释）与 Deep（逐节技术重建）两种模式，方法上采用三遍阅读法与概念图设计，要求图表、公式、数字与原文核对。输出默认面向有领域基础的研究者；渲染器需 Node.js 20+，agent 需能访问完整论文，无独立 API key（走 agent 自身的模型通道）。
+一个供 Codex、Claude Code 等编程 agent 加载的 paper-reading 技能：提供 Brief/Deep 两种阅读模式，agent 按三遍阅读法（Keshav）、概念图方法与来源保真检查流程读论文，产出单一离线 HTML（全篇地图、方法路径、机制特写、实验图谱、综合）及 Markdown 审计源。已发布 83 篇画廊样例，支持中文/英文输出。安装依赖 Node.js 20+，免费，无需单独 API key，但沿用宿主 agent 的模型访问与计费。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Brief/Deep 两种阅读模式，均产出离线 HTML 与 Markdown 审计源
-- 三遍阅读法+概念图+来源保真核对的三重质检流程
-- 已发布 44 篇读解的示例画廊，含中文 Deep Reading 实例
-- npm skills CLI 一条命令安装，doctor 自检渲染管线
+- Brief/Deep 两种模式：聚焦讲解或全篇技术重建（含推导与附录）
+- 输出单文件离线 HTML + Markdown 审计源，来源位置可核验
+- 三重保真检查：三遍阅读法、概念图关系标注、对照原文校验图表数字
+- 画廊已发布 83 篇中英文精读，含 LoRA、DPO、ResNet 等
 
 ## 适用场景
 
-- 让 agent 帮我精读一篇 arXiv 论文并生成可离线分享的讲解页
-- 按我的背景（如懂基础网络但不懂 LoRA）定制解释深度
-- 检查论文图表公式与原文是否一致的可溯源阅读
+- 让 Codex/Claude Code 精读一篇 arXiv 论文并生成可分享的讲解页面
+- 跨学科读者按指定背景获得带公式与实验图谱的论文重建
+- 教研场景中检验讲解与原文证据的对应关系
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L2:  Read it. Trace it. Explain it. Choose Brief Reading for a focused explanation or Deep Reading for full technical re
 > L26: Expect `paper-readings/lora/reading.html` and its Markdown audit source after the agent completes the reading. The 
-> L103: |Codex|`~/.agents/skills/paper-reading`|`$paper-reading`|
+> L49: The gallery includes **Brief Reading** and **Deep Reading**, with the mode and language shown on every entry. Start
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f04cd1712968` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cb1e206d74b5` · [字段定义](../../DATASET.md)*

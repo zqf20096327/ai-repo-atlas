@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/0xcd21h/borg-commander) · [官网](https://0xcd21h.github.io/borg-commander/) · 个人维护
 
-**面向 macOS/Linux 的双栏文件管理器，内嵌 shell 并支持 AI 代理远程接入**
+**双栏文件管理器内嵌 shell，并提供 Claude 代理远程接入**
 
-用 Rust 编写的双栏文件管理器，延续 Norton/Midnight Commander 的按键布局（F3 查看、F4 编辑、F5 复制、Ctrl-O 切换内嵌 bash/zsh/fish）。功能包括磁盘占用分析、跨文件搜索替换、可断点续传的后台复制、进程与内存监控、网络监控、启动项审计、Docker 仪表板，以及通过端到端加密中继的无开放端口远程控制。内置 MCP Server，配对后 Claude 可远程操作该机器上的文件与命令，每次变更需用户批准。
+面向 macOS 与 Linux 的双栏终端文件管理器，延续 Norton/Midnight Commander 的布局与功能键操作，内置用户自己的 bash/zsh/fish 会话。功能覆盖磁盘占用分析、跨文件搜索替换、查看/十六进制查看/编辑、可断点续传的后台复制、进程与网络监控、启动项审计、威胁检测和 Docker 面板。通过配对与加密中继实现无开放端口的远程会话与镜像，并可作为 MCP 服务器让本机的 Claude 操作配对机器，每次变更需用户确认。提供安装脚本、Homebrew 与 Release 二进制。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 双栏文件管理 + 内嵌 bash/zsh/fish，Ctrl-O 切换
-- MCP Server：配对后 Claude 可经加密中继远程操作任意配对机器，变更需逐次批准
-- 无开放端口的远程控制：端到端加密中继，密钥不出本机
-- 进程/内存/网络监控、启动项审计、Docker 仪表板、磁盘占用分析
+- 双栏文件管理 + Ctrl-O 切换内嵌 shell（bash/zsh/fish）
+- 磁盘占用分析、进程/网络监控、启动项审计与威胁检测
+- 端到端加密中继实现无开放端口的远程控制与屏幕镜像
+- MCP 服务器接入本机 Claude，变更前逐项审批
 
 ## 适用场景
 
-- 在终端里用熟悉的 Commander 按键管理文件并随时切回 shell
-- 让 Claude 在远程服务器或容器里协助工作并逐项审批变更
-- 从笔记本驱动无公网地址、防火墙后的服务器
+- 在终端里用功能键和鼠标管理文件、查目录体积
+- 从笔记本通过加密中继操作自己的服务器
+- 让本机 Claude 在服务器、容器或浏览器终端里协助工作
 
 ## 场景标签
 
- · 领域:终端工具/系统管理
+ · 领域:系统工具/终端文件管理
 
 ## 证据(README 行号)
 
-> L69: - **MCP Server for Claude.** Pair once, and Claude on your computer works on any of your machines through Borg, whi
 > L13:  A two-panel file manager with your shell built in.
+> L35: access for Claude and other agents into the same two panels.
+> L69: - **MCP Server for Claude.** Pair once, and Claude on your computer works on any of your machines through Borg, whi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6f96817d66a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `80d965b51186` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Speicherstadt/abgeholt) · [官网](https://speicherstadt.org/abgeholt/) · 组织维护
 
-**自托管的账单抓取工具：从在线门户取回发票并转发**
+**自动从各在线门户抓取发票并转发到记账/归档工具的自托管应用**
 
-自托管的发票收集应用：通过 API 或 Playwright 无头浏览器（使用用户自己的会话）从 Amazon、eBay、Cloudflare、GitHub 等门户取回发票 PDF/XML，经文件 Webhook（multipart/form-data）转发到 Belegt、Haben 或任何带上传接口的应用（如 Paperless-ngx）。每个门户对应一个'配方'（recipe）；配方由 AI Agent 协助编写与修复，运行时不调用 AI。支持多账户、会话记住登录、2FA/Captcha 登录窗口、去重抓取、定时自动抓取、REST API 与 MCP 服务器。提供 Linux/Windows/macOS 单文件安装包，需 Bun 1.4 从源码构建。AGPL-3.0，开发中状态。
+Abgeholt 通过 API 配方或 Playwright 无头浏览器配方，从 Amazon、eBay、GitHub、Google、Tesla 等门户抓取用户自己的发票 PDF/XML，存入本地数据文件夹，并通过文件 webhook（multipart/form-data）转发到 Belegt、Haben、Lexware Office 或任何支持上传的应用。登录使用门户真实页面，仅存储加密会话；运行时不用 AI，AI 仅用于编写和修复配方（经 MCP 由 Claude Code 等 agent 完成）。提供 REST API、OpenAPI 规范与 MCP server，状态为 Beta，许可证 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- API 配方与 Playwright 浏览器配方两类抓取方式，运行时无 AI 调用
-- 文件 Webhook 转发（1 分钟至 24 小时重试），预置 Belegt 与 Haben 模板
-- MCP 服务器 /api/mcp，可从 Claude Code 或 Claude Desktop 操作
-- REST API 与 OpenAPI 描述，登录会话与凭据本地加密存储
+- API 与 Playwright 浏览器两类配方，内置 Amazon/eBay/GitHub/Tesla/Booking.com/Airbnb 等门户配方
+- 文件 webhook 转发带模板（Belegt/Haben/Lexware Office）、重试与占位符
+- MCP server 与 REST API/OpenAPI；agent 编写并测试新配方，运行时无 AI 调用
+- 凭据 AES-256-GCM 加密存本地，仅监听 127.0.0.1
 
 ## 适用场景
 
-- 每月自动从多个客户门户收集发票，免去逐个登录下载
-- 把发票自动归档到 Belegt 或 Paperless-ngx 等文档库
-- 将发票直接推送到 Haben 记账系统
-- 缺少门户配方时让 AI Agent 协助生成并测试
+- 月底不再逐个登录几十个门户手动下载发票
+- 把新发票自动推送到 Paperless-ngx 等文档归档
+- 让 Claude Code 等 agent 为缺失的门户编写并修复抓取配方
 
 ## 场景标签
 
@@ -38,10 +37,9 @@
 
 ## 证据(README 行号)
 
-> L51: - **Ohne KI zur Laufzeit**: Ein Rezept spielt einen festen Weg ab, Schritt für Schritt. Das ist schnell,
-> L52:  nachvollziehbar und kostet keine Tokens. Die KI hilft nur beim Schreiben und Reparieren der Rezepte.
-> L191: **Das Besondere an Abgeholt: Rezepte schreibt ein KI-Agent, aber ausführen tut sie ein Programm.** Der Agent
-> L192: erkundet das Portal einmal, schreibt den Weg als Code auf und testet ihn in der App. Danach läuft das Rezept
+> L46: - **No AI at runtime**: a recipe plays back a fixed path, step by step. That is fast,
+> L147: **What makes Abgeholt special: an AI agent writes the recipes, but a program runs them.** The agent
+> L148: explores the portal once, writes the path down as code and tests it in the app. After that the recipe runs
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1c136c8d144b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8c848ae48137` · [字段定义](../../DATASET.md)*

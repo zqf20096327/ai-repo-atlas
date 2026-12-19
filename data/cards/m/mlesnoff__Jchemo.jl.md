@@ -2,9 +2,9 @@
 
 ⭐ 27 · Julia · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mlesnoff/Jchemo.jl) · 个人维护
 
-**化学计量学与机器学习 Julia 工具箱，面向光谱等高维数据**
+**Julia 化学计量学与高维数据机器学习工具箱**
 
-Julia 实现的化学计量学工具箱，围绕偏最小二乘回归/判别（PLSR/PLSDA）及其非线性扩展（如 kNN 局部加权 PLS）构建，后扩展至降维、回归、判别与光谱信号预处理等方法。包结构分为 transform 算子、predictor 与工具函数，可通过 pip 函数构建多步流水线；提供 gridscore/gridcv 调参、Makie 绘图（需自行安装后端）与多线程加速。面向化学计量学及相关数据分析的开发者与科研用户，从 Julia Pkg 安装，附 Benchmark 与示例语法。
+面向化学计量学与机器学习的 Julia 包，围绕偏最小二乘回归/判别（PLSR/PLSDA）及非线性扩展（kNN-LWPLS 等）构建，并扩展至信号预处理、降维、回归与判别等方法。采用 model→fit!→predict 的建模工作流，支持 pipeline 组合变换与预测步骤、网格搜索调参（gridscore/gridcv）、kNN 相关函数多线程加速，绘图依赖 Makie 后端。示例数据集存于配套包 JchemoData，教学脚本在 JchemoDemo。适合做光谱建模与多元分析的研究者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Julia 实现的化学计量学工具箱，围绕偏最小二乘回归/判别（P
 
 ## 能力要点
 
-- PLSR/PLSDA 及 kNN-LWPLS 等非线性局部加权扩展
-- transform/predictor 结构与 pip 函数构建多步建模流水线
-- gridscore/gridcv 通用网格调参（潜变量与 ridge 模型有专门加速）
-- 光谱预处理（SNV、Savitsky-Golay、去趋势）与 PCA、KPLSR、SVMR 等模型
+- 提供 PLSR/PLSDA 及局部加权非线性扩展（kNN-LWPLS-R/-DA）
+- pipeline 函数 pip 支持链式预处理与预测步骤组合
+- gridscore/gridcv 两个网格搜索函数用于模型调参（划分验证/交叉验证）
+- 部分函数（如 kNN 选择）支持多线程加速，支持 Float32 计算
 
 ## 适用场景
 
-- 建立光谱与化学变量间的 PLS 回归/判别模型
-- 对高维信号数据做预处理流水线与降维分析
-- 用交叉验证网格搜索调优预测模型
+- 对光谱数据做预处理、降维并建立回归或判别模型
+- 用交叉验证网格搜索调优预测模型参数
+- 在百万级观测的高维数据上做多元 PLSR 建模
 
 ## 场景标签
 
-`数据分析` `科研工具` · 领域:效率与自动化
+ · 领域:化学计量学/科学计算
 
 ## 证据(README 行号)
 
-> L11: At the start of the project, **Jchemo** was built around **partial least squares regression (PLSR) and discriminati
-> L14: Why the name **Jchemo**? Since it is oriented towards **chemometrics**, in brief the use of biometry to relate chem
+> L3: ### A Julia tool-box for chemometrics and machine learning
+> L12: methods** and their non-linear extensions, in particular locally weighted PLS models (**kNN-LWPLS-R** & **-DA**; e.
+> L32: 3) Function `predict` computes the predictions.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `303bea99d1e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ebebb1749987` · [字段定义](../../DATASET.md)*

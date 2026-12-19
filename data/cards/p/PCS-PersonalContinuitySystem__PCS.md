@@ -1,10 +1,10 @@
 # PCS-PersonalContinuitySystem/PCS
 
-⭐ 27 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/PCS-PersonalContinuitySystem/PCS) · [官网](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · 个人维护
+⭐ 27 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/PCS-PersonalContinuitySystem/PCS) · [官网](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · 组织维护
 
-**个人拥有的 AI 连续性工作区：跨模型保留记忆与笔记**
+**把 AI 对话、记忆与笔记保存在本机的 Windows 应用**
 
-PCS 是一款 Windows 桌面应用，把 AI 对话、可修订记忆、阅读材料、笔记与日历规划整合到一个用户本地拥有的工作区中。用户可在 Local、Google、OpenAI、Meta、Claude、ChatGPT 登录或 OpenRouter 等连接之间切换，已保存的对话、记忆与笔记本保留不变。关键机制包括加密的停止点架子、Continuity Map 主题关联图（本地计算不调用模型）、可检查和修订的记忆条目，以及记忆库口令保护。当前版本 0.9.180 仅提供 Windows x64 包，Linux 与 macOS 为较早的实验构建；本地模型、AI 运行时与语音包需另行下载。
+PCS 是一个免费的 Windows 桌面应用，运行在用户与 AI 服务之间：对话记录、从中生成的记忆和笔记存放在本机加密库中。用户可在 Claude、ChatGPT、Gemini、Llama、OpenRouter 或本地显卡模型之间切换，已积累的上下文随库保留。每条记忆可回溯到原始文字、用自然语言更正或删除；分享控件决定云模型可见内容。另提供记忆星空可视化、阅读架、笔记本、日历、语音与屏幕共享，支持纯文本 ZIP 导出。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ PCS 是一款 Windows 桌面应用，把 AI 对话、可修订记忆、阅读材
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 切换 AI 连接时保留已保存的对话、记忆与笔记本
-- Continuity Map 在本地 PC 上生成主题关联，最多读取 50,000 条记忆
-- 记忆可检查、可修订、可删除，模型解释与原句保持区分
-- 可选 Voice 语音与 OBS Screen 场景接入
+- 对话与记忆存于本机加密库，切换模型后上下文保留
+- 每条记忆链接回原文，可阅读、更正或删除
+- 支持云端模型与本地显卡模型等多种连接方式
+- 设置中可一键导出全部记录为可读的纯文本 ZIP
 
 ## 适用场景
 
-- 跨多次会话推进一个未完成的想法或问题
-- 阅读、做笔记并让 AI 讨论读到的段落
-- 在多个 AI 模型间切换而不丢失个人上下文
+- 在 Claude、ChatGPT、Gemini 之间切换而不丢失对话上下文
+- 换用本地模型继续此前与云模型的对话进度
+- 在没有 AI 参与的情况下查看笔记、笔记本与日历
+- 导出全部记录为纯文本以便脱离 PCS 阅读
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ PCS 是一款 Windows 桌面应用，把 AI 对话、可修订记忆、阅读材
 
 ## 证据(README 行号)
 
-> L5: Some thoughts need more than one conversation. PCS brings AI conversation, revisable memory, reading, notes and plan
-> L7: **Change the AI. Keep your continuity.** Choose a supported Local, Google, OpenAI, Meta, Claude, signed-in ChatGPT o
-> L35: Manual reading, notes, Calendar entries and saved-record browsing work without starting an AI conversation.
+> L22: It's a free Windows app that sits between you and the AI. Your conversations, the memories drawn from them and your
+> L41: 2. Open **Start PCS.exe** and choose **Get started**. Setup is one page: create a vault passphrase, choose who you'
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `1b56345775ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3ea62f574ada` · [字段定义](../../DATASET.md)*

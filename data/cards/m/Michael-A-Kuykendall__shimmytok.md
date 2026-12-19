@@ -1,10 +1,10 @@
 # Michael-A-Kuykendall/shimmytok
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmytok) · [官网](https://docs.rs/shimmytok) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmytok) · [官网](https://docs.rs/shimmytok) · 个人维护 · 中文 README
 
-**纯 Rust 的 GGUF 分词器库：直接从模型文件读取并运行 tokenizer**
+**纯 Rust GGUF 分词器库：加载并执行 GGUF 编解码**
 
-以纯 Rust 实现的 tokenizer 库，直接从 GGUF 模型文件中提取并运行内嵌的分词器，无需 C++ FFI、Python 或额外 tokenizer 文件，输出与 llama.cpp 一致（逐 token 验证）。支持 SPM/BPE/WPM/UGM/RWKV 五类算法与 41 种 BPE 预分词正则；提供批量编码（可选 Rayon 并行，WASM/WASI 下降级为顺序执行且结果确定性）、流式解码与元数据查询 API。MIT OR Apache-2.0 双许可，声明永久免费，提供赞助层级。
+ShimmyTok 是读取 GGUF 分词器的 Rust 库，提供 encode/decode/批量编码等 API，按 GGUF 元数据分发到 SentencePiece、BPE、WordPiece、RWKV、Unigram 等实现，覆盖 llama、gpt2、qwen、bert、t5 等分词器家族。零 C/C++ FFI、零 unsafe，默认启用 Rayon 并行批处理，可关闭。README 明确分词支持不等于推理支持，兼容性仅限于已测 fixture，不提供通用 llama.cpp 对等保证。通过 cargo 以库形式分发，非命令行工具。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 从 GGUF 文件直接加载 tokenizer，零 C/C++ FFI、关键路径零 unsafe
-- SPM/BPE/WPM/UGM/RWKV 全部与 llama.cpp 逐 token 验证一致
-- 批量编码可选 Rayon，顺序后端结果确定性且可复现
-- 支持 WASM/WASI 构建，41 种 BPE 预分词模式
+- 纯 Rust 实现加载与执行 GGUF 分词器，零 FFI、零 unsafe
+- 分发到 SentencePiece/BPE/WordPiece/RWKV/Unigram 等 5 类实现
+- 默认 Rayon 并行批处理，可切换顺序路径
+- GGUF 读取器校验长度、张量边界与分配预算
 
 ## 适用场景
 
-- 纯 Rust LLM 推理引擎中做分词，避免绑定 llama.cpp C++
-- 浏览器 WASM 应用内运行 tokenization
-- CLI 工具检查与调试 GGUF 模型的 tokenizer
-- 嵌入式系统上无 C++ 工具链时进行分词
+- 在 Rust 项目中编码/解码 GGUF 模型的分词
+- 无需 C/C++ FFI 的场景下接入 GGUF 词汇表
+- WASM/WASI 目标的分词能力移植（路径标注未认证）
 
 ## 场景标签
 
- · 领域:LLM 基础设施/分词
+ · 领域:LLM 基础设施/推理组件
 
 ## 证据(README 行号)
 
-> L30: shimmytok is a **pure Rust tokenizer library** that reads tokenizers directly from GGUF model files. No Python, no 
-> L39: **shimmytok extracts and runs the tokenizer directly from your GGUF file**, producing identical output to llama.cpp
-> L156: - **LLM Inference Engines** — Pure Rust inference without C++ bindings
+> L19: ShimmyTok is a Rust library for loading GGUF tokenizers. This release shares a
+> L24: Tokenizer support is not inference support. Reading a vocabulary or recognizing a
+> L62: This package is a library, not a `cargo install` command-line application.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `fcd835a999cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `708d66c77ba8` · [字段定义](../../DATASET.md)*

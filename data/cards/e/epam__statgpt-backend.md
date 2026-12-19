@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/epam/statgpt-backend) · [官网](https://statgpt.dialx.ai) · 组织维护
 
-**统计问答应用 StatGPT 的后端：基于 LLM 生成回答**
+**StatGPT 应用的后端：基于 LLM 回答 SDMX 统计数据问题**
 
-EPAM 维护的 StatGPT 应用后端，用 Python 3.11 编写，实现 API 与主逻辑。技术栈包括 AI DIAL SDK、FastAPI、SQLAlchemy、LangChain、Pydantic 与 sdmx1（SDMX 数据处理与数据提供方连接）。包含四个模块：admin 数据管理后端、common 公共代码、app 主应用（基于 LLM 与 admin 准备的数据生成回答）、cli 管理命令行。主应用内置 MCP server，可向 Claude Code、Cursor 等外部 MCP 客户端暴露 SupremeAgent 工具；Admin 另有可选的 Beta MCP server 辅助数据集导入。本地运行依赖 Make、Python 3.11、Poetry、Docker Engine/Compose，本地化需 GNU gettext。
+StatGPT 应用的后端实现，提供 API 与主逻辑。主应用使用 LLM 基于管理员预先准备的数据生成回答，管理员后端支持添加和更新数据，另含管理用 CLI。技术栈为 Python 3.13，基于 AI DIAL SDK、FastAPI、LangChain 与 sdmx1 构建，通过 docker compose 运行本地 DIAL 环境，使用 PostgreSQL（pgvector）数据库，支持 MCP server 对外暴露工具，提供 gettext 本地化与 alembic 数据库迁移。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ EPAM 维护的 StatGPT 应用后端，用 Python 3.11 编写，实现 API 与主
 
 ## 能力要点
 
-- 主应用基于 LLM 与 SDMX 数据生成回答
-- 内置 MCP server 向 Claude Code、Cursor 等客户端暴露工具
-- Admin 后端支持数据添加与更新，附带数据去重、频道重建索引的 CLI
-- 技术栈：AI DIAL SDK、FastAPI、SQLAlchemy、LangChain、sdmx1
+- 基于 AI DIAL SDK 与 LangChain，主应用调用 LLM 生成回答
+- 内含 MCP server，向 Claude Code、Cursor 等 MCP 客户端暴露工具
+- 提供 Admin 后端与 CLI 用于数据初始化、索引与去重
+- 支持 i18n（GNU gettext）与 alembic 数据库迁移
 
 ## 适用场景
 
-- 搭建统计数据的自然语言问答服务后端
-- 通过 MCP 客户端调用 StatGPT 的数据问答工具
-- 管理统计内容源：初始化、重建索引、去重
+- 为统计机构部署基于 SDMX 数据的 LLM 问答服务后端
+- 通过 Admin 后端与 CLI 管理和索引数据集内容
+- 将 StatGPT 工具接入 Claude Code、Cursor 等 MCP 客户端
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: This repository contains code for StatGPT backend, which implements APIs and main logic of the StatGPT application.
 > L25: * `statgpt/app` — main application that generates response using LLMs and based on data prepared by `statgpt.admin`
+> L14: |AI DIAL SDK|SDK for building applications on top of AI DIAL platform|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `eaab48fc68ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fc2fdbff3726` · [字段定义](../../DATASET.md)*

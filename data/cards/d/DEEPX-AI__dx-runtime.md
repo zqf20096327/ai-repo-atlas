@@ -2,9 +2,9 @@
 
 ⭐ 25 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/DEEPX-AI/dx-runtime) · [官网](https://developer.deepx.ai/tech-docs/) · 组织维护
 
-**DEEPX NPU 运行时与 Linux 驱动：在 DX-M1 加速器上运行 .dxnn 模型**
+**为 DEEPX NPU 硬件提供模型推理运行时与驱动的目标端软件包**
 
-DEEPX 官方发布的边缘 AI 推理软件栈仓库：以 Git 子模块形式管理 NPU Linux 驱动、固件（dx_fw）、运行时（dx_rt）、C++/Python 示例（dx_app）与 GStreamer 插件（dx_stream），用于在插有 DX-M1 M.2 NPU 模块的目标系统上编译与运行 .dxnn 模型。支持 Debian 系 Linux（Ubuntu 20.04-26.04、Debian 12/13）与 x86_64/arm64 架构，提供本地源码、APT 仓库、Docker 及一行脚本四种安装方式；固件不随 APT 包分发，需单独更新，安装后需重启一次。
+DXNN SDK 的目标端组件捆绑包，通过 Git 子模块聚合五个组件：Linux 内核驱动、固件、DX-RT 运行时（C++/Python 运行 .dxnn 模型，含 dxrun 与 dxcli 工具）、DX-APP 示例应用、DX-STREAM GStreamer 流水线插件。提供统一安装脚本、一行式安装、APT 仓库与 Docker 镜像四种安装方式，需配合 DX-M1/DX-M1M/DX-H1 硬件，主机侧编译器在 DX-AllSuite 中另行提供。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ DEEPX 官方发布的边缘 AI 推理软件栈仓库：以 Git 子模块形式�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ DEEPX 官方发布的边缘 AI 推理软件栈仓库：以 Git 子模块形式�
 
 ## 能力要点
 
-- 五个子模块：NPU 驱动、固件、DX-RT 运行时、DX-APP 示例、DX-Stream GStreamer 插件
-- 支持 x86_64 与 arm64 架构，Ubuntu/Debian 系统
-- 提供 APT 仓库、Docker、一行脚本等多种安装途径，可按组件锁定版本
-- APT 路线提供签名密钥指纹校验（3A20CC…DBDEA）
+- 聚合驱动/固件/运行时/示例/流水线五组件，统一版本安装
+- 支持 .sh 脚本、一行式、APT 仓库、Docker 四种安装方式
+- dxcli 工具可检查 NPU 状态
+- 提供 --runtime-only 等组件级安装选项
 
 ## 适用场景
 
-- 为插有 DX-M1 M.2 模块的边缘设备搭建 NPU 推理环境
-- 用 C++/Python 示例或 GStreamer 管线集成 .dxnn 模型推理
-- 在 Ubuntu/Debian 服务器上通过 apt 安装并升级驱动与运行时
+- 在边缘设备上运行 .dxnn 模型做推理
+- 用 GStreamer 搭建 Vision AI 流水线
+- 给 DX-M1 M.2 加速卡部署驱动与固件
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ DEEPX 官方发布的边缘 AI 推理软件栈仓库：以 Git 子模块形式�
 
 ## 证据(README 行号)
 
-> L14:  - Must be installed on the Target system where the DEEPX M1 M.2 module is attached and the DEEPX AI model (.dxnn) 
-> L17:  - DX-RT & DX-FW & NPU Driver: Foundational software for NPU control
-> L19:  - DX-Stream: GStreamer integration for seamless multimedia pipelines
+> L10: DX-Runtime is the target-side bundle of the DXNN® SDK. It brings the five components that run `.dxnn` models
+> L18: |**DX-RT**|Runs `.dxnn` models from C++ or Python; `dxrun` and `dxcli` tools|`dx_rt`|
+> L28: |**NPU**|DX-M1, DX-M1M or DX-H1 Quattro|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `d341e1bb5483` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `016783b55f91` · [字段定义](../../DATASET.md)*

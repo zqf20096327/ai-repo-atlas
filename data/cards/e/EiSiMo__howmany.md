@@ -2,9 +2,9 @@
 
 ⭐ 28 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EiSiMo/howmany) · [官网](https://play.google.com/store/apps/details?id=run.moritz.howmany) · 个人维护
 
-**离线照片物体计数的 Android 应用：框选一个即可数同类**
+**Android 离线照片物体计数应用：拍照框选即数**
 
-Android 端少样本物体计数应用：拍照或从相册选图后框选一个目标，应用即标记并统计照片中所有同类物体（如硬币、窗户、鸟群），全部计算在手机本地完成，应用无联网权限，照片不出设备。计数模型为 GeCo2（基于 SAM 2 图像编码器），经 ONNX Runtime 在手机上运行。结果可校验：可拖动边界限定区域、点选增删修正计数。构建需 JDK 21 与 Android SDK；提供 GitHub、F-Droid 与 Google Play 渠道。
+一款开源 Android 应用，用户拍照或从相册选图，框选其中一个目标物体后自动标记并统计图中所有相似物体，支持手动增删标记点与局部区域计数。全部计算在手机端完成，应用不申请网络权限，照片不离开设备。计数模型基于 GeCo2（以 SAM 2 为编码器），通过 ONNX Runtime 在端侧运行。GitHub/F-Droid 构建为纯开源版，Google Play 版额外包含 Google 专有应用内评价库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Android 端少样本物体计数应用：拍照或从相册选图后框选一个
 
 ## 能力要点
 
-- 框选单个目标即可计数照片中全部同类物体
-- 完全离线运行，应用无联网权限，照片不出设备
-- 计数结果可手动校验（限定区域、点选增删）
-- 基于 GeCo2 模型，ONNX Runtime 手机端推理
+- 拍照框选单个物体即可标记并统计全部相似物体
+- 无网络权限，全部计算离线在设备端完成
+- 结果可手动修正：删误检点、补漏检、限定区域
+- 在 FSC-147 100 张测试图上三分之二的计数误差在 10% 以内
 
 ## 适用场景
 
-- 清点货架、零件、药片等大量重复物体
-- 统计照片中的人群、鸟类等群体数量
-- 在无网络环境下离线计数且不上传照片
+- 清点照片里的大量同类物品（柠檬、硬币、螺丝等）
+- 无网络环境下对物料或存货做拍照计数
+- 对自动计数结果手动校正后使用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Android 端少样本物体计数应用：拍照或从相册选图后框选一个
 
 > L5:  An Android app that counts objects in a photo, fully offline and open source.
 > L66: looks like it. Everything runs on your phone. The app has no internet permission, so
+> L124:  is the few-shot counting model that does the actual counting (MIT).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `dc7275f92083` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `61dbebd9bd66` · [字段定义](../../DATASET.md)*

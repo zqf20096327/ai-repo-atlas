@@ -2,15 +2,15 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Huskyauto/VisionClaw-Agent-Public-Release) · [官网](https://agenticcorporation.net) · 个人维护
 
-**自托管多租户 AI agent 工作台：18 个 agent 协作产出交付物**
+**自托管多租户 AI agent 工作台，自带角色、工具与技能清单**
 
-开源的多租户 AI agent 平台，18 个专职 agent 协作产出研究报告、法律文件、财务模型、营销方案、幻灯片等交付物；含 428 个注册工具、146 个活跃能力、86 个精选模型与 6 个 AI 提供商接入。最低运行条件为一个 LLM key 加 PostgreSQL，邮件/支付/语音/Drive 等集成为可选。面向代理机构、创业者与研究团队自托管（BYO-keys）。自主决策管线（多模型评审、CI 自愈器）默认关闭自动应用，需设 JURY_AUTOAPPLY=1 显式开启。代码约 32 万行 TypeScript。
+自托管、BYO-keys 的多租户 AI agent 工作区：描述中列出 18 个 persona、429 个工具、68 个技能、104 个模型接入及多类平台索引。README 以版本化更新日志形式记录路由与降级（含 failover 与免费模型轮换）、零数据留存决策、重复运行评估（Pass@k / Pass^k 与分歧点报告）、权限回归测试、沙箱化 HTML 预览、Drive 授权边界、账单审查工作台与 Demo Studio 等。仓库明确声明导出的是净化源码快照，不含运行时部署或平台认证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 18 个专职 agent 协作产出文档/报告/模型等成品交付物
-- BYO-keys 自托管，最低仅需一个 LLM key 与 PostgreSQL
-- 自主管线（jury_triage 评审、CI 自愈器）默认 safe-by-default，不自动改码
-- 428 注册工具、86 精选模型、887 平台索引，OpenRouter 每日目录同步
+- 多租户 agent 工作区：18 personas、429 tools、68 skills（README 描述声明）
+- 模型路由与 failover：429/401 时切换备用路由，含免费模型轮换与 kill switch
+- 重复运行评估器记录工具调用序列并报告首个分歧点
+- 沙箱化 HTML 预览与离线导出，源码快照排除凭证与私有记录
 
 ## 适用场景
 
-- 代理机构给每个客户配置多 agent 运营团队
-- 创业者用一套自托管系统替代多个 SaaS 订阅
-- 研究团队作为多 agent 编排与工具治理的实验平台
+- 自托管搭建多租户 agent 工作台并自带密钥接入
+- 对 agent 运行做权限回归与重复运行一致性评估
+- 在沙箱中预览并导出生成的 HTML 应用
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`模型网关` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: **An open-source, multi-tenant AI agent workspace — documents, research & workflows. Built for agencies, operators,
-> L38: VisionClaw Agent is an open-source, multi-tenant AI platform where 18 specialized agents work together to produce r
-> L44: **The app runs with just one LLM key and a Postgres database.** Everything else — email, payments, voice, Drive — i
+> L36:  `server/lib/free-model-rotation.ts`), Cloudflare Clef 2 zero-data-retention
+> L41:  stop-and-ask permission-regression battery (`server/lib/permission-regression.ts`).
+> L57:  credentials, runtime state or proprietary material. A source push is not an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `78698bd4cc01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `445dc84fa79d` · [字段定义](../../DATASET.md)*

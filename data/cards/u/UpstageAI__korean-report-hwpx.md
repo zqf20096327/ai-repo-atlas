@@ -1,35 +1,36 @@
 # UpstageAI/korean-report-hwpx
 
-⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/UpstageAI/korean-report-hwpx) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/UpstageAI/korean-report-hwpx) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护
 
-**韩国公文 HWPX 生成 MCP 服务器：52 个机构格式报告与新闻稿**
+**给韩国公务员把备忘草稿按机构格式生成 HWPX 公文的 MCP 服务器**
 
-Upstage 维护的 MCP 服务器，供 Claude·ChatGPT 等 AI 通过工具调用将备忘或草稿整理为韩国政府机构格式的 HWPX 文档：报告（42 个机构规则）、新闻稿（52 个机构）、按行政业务规定别纸第1号书式的公文。提供写作指南查询、结构校验、文档生成（含简化模式与 Markdown 同步导出）等工具，格式规则来自政策简报 2,670 份新闻稿全量解析。全程本地处理，无外部 API 调用，无需 API key。开发者为 Upstage 公司员工个人（Mia/윤승미），MIT 许可。
+一个本地运行的 MCP 服务器，提供 10 个工具：让用户正在使用的 AI（Claude、ChatGPT 等）把备忘/草稿整理成公文结构 JSON，服务器依据写作规则做结构检查后，按 52 个中央行政机构的格式规则值生成韩文公文 HWPX 文件。覆盖报告书、新闻稿、决议案（별지 제1호서식）三类文档；格式值来自对政策简报 2,670 份新闻稿的实测。无需 API key，不向外部传输数据，所有处理在本机完成。通过 uvx/PyPI 安装，以 Claude Code 一行命令或 Claude 桌面应用配置接入。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 52 个韩国中央行政机构的报告·新闻稿格式与别纸第1号书式公文
-- 格式规则基于政策简报 2,670 份新闻稿 HWPX 全量解析实测
-- 全程本地处理，不调用外部 API，无需 API key
-- 简化模式自动编号层级并同步导出 Markdown
+- 提供 10 个 MCP 工具：写作指南、结构草拟、结构检查、格式检查、文档生成、表格读写等
+- 内置 52 个中央行政机构的新闻稿格式与 42 个机构的报告书格式规则值
+- 支持报告书/内部审批/简化三种版式、目标页数检查与可编辑大纲编号
+- 本地处理，无外部传输、无需 API key
 
 ## 适用场景
 
-- 公务员将会议备忘整理为机构格式报告或新闻稿
-- 通过 Claude 等 AI 对话生成公文并按机构规则校验
-- 查询各机构层级符号·字体·字号等格式规则
+- 把会议备忘整理成科长汇报用的一页纸报告书
+- 为对外发布生成符合机构格式的新闻稿
+- 为内部审批生成标准决议案（기안문）
+- 读取并填充已有 HWPX 文件中的表格栏位
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Upstage 维护的 MCP 服务器，供 Claude·ChatGPT 等 AI 通过工具调用�
 
 ## 证据(README 行号)
 
-> L9: **공무원 공문서(보고서·보도자료)를 기관 서식 HWPX로.** 쓰고 있는 AI(Claude·ChatGPT 등)가 메모·초안을 공문서 구조로 정리하면, 52개 중앙행정기관의 서식 규칙값으로 한글(HWPX) 파
-> L23: **설치 한 줄** — `claude mcp add korean-report-hwpx -- uvx korean-report-hwpx`
-> L33: **사용 흐름** — AI에게 "이 메모를 ○○부 보고서로 만들어 줘" → AI가 `get_writing_guide`로 작성 규칙 확인 → 원고를 구조 JSON으로 작성 → `build_document` →
+> L9: **공무원 공문서(보고서·보도자료·기안문)를 기관 서식 HWPX로.** 쓰고 있는 AI(Claude·ChatGPT 등)가 메모·초안을 공문서 구조로 정리하면, 이 서버가 작성 규칙을 알려 주고 구조를 점검한 
+> L99: |`get_writing_guide`|문서 종류 판단 기준, 작성 규칙(□ 두괄식 한 문장·ㅇ 근거·- 세부, 명사형 종결, 사실·숫자 창작 금지, 기호는 텍스트에 넣지 않음, 참고·붙임 구조, 기안문 항목
+> L132: **사용 흐름** — AI에게 "이 메모를 ○○부 보고서로 만들어 줘" → AI가 `get_writing_guide`로 작성 규칙 확인 → 원고를 구조 JSON으로 작성 → `build_document` 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5167e0206066` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `52b1632cafe5` · [字段定义](../../DATASET.md)*

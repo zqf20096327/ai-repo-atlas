@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sprintsynergyio/qa-core-agent) · [官网](https://sprintsynergy.com) · 组织维护
 
-**用 Claude 驱动真实浏览器探索并生成已验证通过的 Playwright 测试**
+**给 Web 开发者自动探索页面并生成已通过验证的 Playwright 测试套件**
 
-QA-Core 是基于 Claude 的 Playwright 测试生成 AI agent，通过 OpenClaw 分发。提供三个命令：explore 输入 URL 生成带 Page Object Model 的完整测试套件；generate 依据用户故事或 Jira ticket 生成规格；heal 修复因页面变更而失效的选择器。内部为五阶段流水线（Planner/Explorer/Critic/Reality-Check Replay/Stability Iteration），每个场景须在全新浏览器上下文中通过五次独立执行才写入文件，并输出 flake_rate 指标。需要 ANTHROPIC_API_KEY，多页发现遵循 robots.txt，运行受成本上限（默认 $2）约束，支持检查点崩溃恢复。
+基于 Claude 与 Playwright 的命令行 agent 工具，提供 explore、generate、heal、design 四个命令：浏览器实测后生成含 Page Object Model 的测试套件、按需求文档生成规格与测试计划、修复失效选择器。采用五阶段流水线（Planner/Explorer/Critic/重放/稳定性迭代），测试在保存前须通过五次独立浏览器执行；含选择器级联、axe 无障碍扫描、按站点记忆缓存与默认 $2 成本上限。需 ANTHROPIC_API_KEY，git clone 后经 setup.sh 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ QA-Core 是基于 Claude 的 Playwright 测试生成 AI agent，通过 OpenClaw 
 
 ## 能力要点
 
-- 五阶段 agent 流水线，场景须经五次独立执行通过才落盘
-- selector 级联（getByRole→getByLabel→getByTestId→CSS）与歧义透明记录
-- 自动注入 @axe-core/playwright 的 WCAG 2 AA 可访问性检查
-- per-host 记忆缓存使同站点重复运行成本降低
-- 数据驱动测试自动参数化与 storageState 会话复用
+- 五阶段流水线：场景须通过一次探索、一次重放、三次稳定性重跑后才写入文件
+- 四命令：explore/generate/heal/design，输出含 Page Object Model 框架
+- axe 无障碍扫描（WCAG 2 A/AA）与 @axe-core/playwright 自动注入检查
+- 按主机记忆缓存与 QA_CORE_COST_CEILING 成本上限（默认 $2）
 
 ## 适用场景
 
-- 为新上线的 Web 应用自动生成可直接运行的 E2E 测试套件
-- 从用户故事或 Jira ticket 生成验收标准对应的测试
-- 页面改版后自动修复失效选择器
-- 盘点整站页面并按功能覆盖生成测试
+- 为 Web 应用自动生成可运行的 Playwright 回归测试
+- 页面改版后自动修复失效的选择器
+- 从需求文档生成测试计划与手动用例
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: QA-Core is an AI agent that opens a real browser, explores your app, reviews its own work, and writes a Playwright t
-> L29: * The **Planner** uses Haiku to read one page snapshot and write a numbered scenario list.
+> L17: QA-Core exposes four commands. Each one solves a different problem in testing.
+> L34: * The **Planner** uses Haiku to read one page snapshot and write a numbered scenario list.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `47fec905f0d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `cf69f9395eb2` · [字段定义](../../DATASET.md)*

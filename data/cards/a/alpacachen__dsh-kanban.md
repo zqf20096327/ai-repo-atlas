@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alpacachen/dsh-kanban) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的共享看板插件：人与 AI agent 协同管理任务**
+**给 DeepSeek Harness 用户与 AI Agent 共用的看板与工作流插件**
 
-DeepSeek Harness 的插件，在 DSH 工作区内置协作看板：用户通过 UI 拖拽、编辑、筛选卡片，AI agent 通过 16 个 kanban_* 工具在同一看板上创建/更新/移动卡片、添加评论。用户可将对话中的计划直接转化为带优先级、标签、截止日期的任务卡，也可将任意卡片连同上下文发回对话。卡片描述使用 Markdown（限 2,000 字符），完成列自动记录完成时间。以预构建插件形式经 dsh plugin 命令安装，无需前端构建。
+DeepSeek Harness（DSH）的插件，提供两种协作模式：Kanban 模式由人或 Agent 通过 19 个内置看板工具创建、更新卡片，支持搜索、优先级/标签/到期过滤、截图与评论留档，可把卡片带入新对话继续；Workflow 模式让用户用对话定义可复用流程，AI 按顺序执行阶段，在人工审核点暂停等待批准、反馈或停止，支持定时创建任务、按历史记录优化流程、失败阶段重试与崩溃后恢复。需 DSH 0.3.0-rc.2，Workflow 需先在 DSH 配置执行模型；Workflow 阶段串行执行，工具并发与重试遵循 DSH。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ DeepSeek Harness 的插件，在 DSH 工作区内置协作看板：用户通过 
 
 ## 能力要点
 
-- 16 个内置 kanban_* 工具供 agent 操作看板
-- 人与 agent 共享同一任务看板，双向同步
-- Markdown 描述、P0-P2 优先级、标签、截止日期与活动时间线
-- 卡片可携带上下文发送至当前或新对话
+- 19 个内置看板工具供 Agent 拆解目标、写验收标准并建卡
+- 对话式定义可复用工作流，AI 按阶段执行并设人工审核点
+- 支持一次性/每日/按星期几的定时任务创建
+- 崩溃后可核对旧执行再重试，已完成上游阶段保留
 
 ## 适用场景
 
-- 把对话里 AI 生成的计划直接落成看板任务
-- 与 AI agent 协同推进和追踪项目工作
-- 管理带优先级、标签与截止日期的工作流
+- 和 Agent 共用一个看板，拆解目标并跟踪任务进度
+- 把固定流程交给 AI 按阶段自动执行，在审核点把关
+- 定时让工作流自动生成任务并输出交付物
 
 ## 场景标签
 
- · 领域:项目管理/开发工具
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: A collaborative kanban board where you and your AI agent plan, organize, and ship work together—without leaving Deep
-> L108: The plugin automatically gives the agent these tools in every workspace:
-> L58: dsh plugin --profile web add @alpacachen/dsh-kanban
+> L12: One plugin, two ways to work. Use **Kanban** to organize tasks and decide what happens next. Use **Workflow** to gi
+> L58: Describe a process once, then give it new inputs. AI runs its stages using DSH's normal tools and authorization; yo
+> L95: - **Native DSH execution.** Workflow adds orchestration and human review, with no separate tool-permission system o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `da880ee8ba43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2d59a2c40ff4` · [字段定义](../../DATASET.md)*

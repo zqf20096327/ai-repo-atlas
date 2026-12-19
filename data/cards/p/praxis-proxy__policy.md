@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
 
-**面向代理流量的 Rust 策略引擎：鉴权、数据管控与审计**
+**给 agent 流量做策略执行：决定谁能调用哪个工具、数据去向**
 
-Praxis Policy Engine 是一个类型化、分阶段的插件运行时与策略评估器，用于代理（agent）流量治理：解析并独立校验用户、代理与工作负载身份，评估 APL 谓词与可插拔决策点（含关系型授权），通过 RFC 8693 做凭证委派，支持在途字段脱敏、Session Taint 跨调用传播、带外审批，并为每个决策发出审计事件。以 Rust crate 形式提供，内置九个扩展（jwt、cedar、opa、cel 等），需 Rust 1.92 或更新版本；API 尚在稳定过程中，次版本间可能变动。
+Rust 编写的策略执行运行时，作为 agent 与其调用能力（工具、提示、资源、推理提供方、HTTP 端点）之间的确定性引用监控器。每次调用按固定序列执行：解析身份、校验参数、评估策略、转换结果、后置检查，结合 IdP 验证身份、会话信息流标签与委派链做允许/拒绝判定，并支持人工审批、字段脱敏、跨调用 Session Taint、限流与签名审计日志。以 crates.io 库发布，需 Rust 1.92+，API 在 0.x 阶段可能变更。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Praxis Policy Engine 是一个类型化、分阶段的插件运行时与策略�
 
 ## 能力要点
 
-- 身份解析/授权/委派/数据脱敏/审计的分阶段策略评估
-- 九个内置扩展按 feature 可选编译（jwt、cedar、opa、cel、oauth 等）
-- PluginFactory 机制允许宿主替换任意内置插件，未注册 kind 启动即失败
-- 参考示例含 PII 扫描器与签名、哈希链 OCSF 审计 sink
+- 覆盖 MCP 工具/提示/资源、llm: 推理路由与 HTTP 路由的策略执行
+- 身份验证支持 JWT/JWKS/OIDC/DPoP、API key、Kubernetes TokenReview、RFC 8693 委派链
+- 策略引擎可插拔 Cedar、CEL、OPA/Rego 等 Authorization 后端，主机可注册自定义插件
+- 内嵌 Limitador 限流与签名、哈希链式 OCSF 审计记录，提供 FIPS 构建配置
 
 ## 适用场景
 
-- 为 agent 工具调用做准入与数据流出管控
-- 在代理链路中做凭证委派与最小权限 token 签发
-- 对每个策略决策留痕审计（含 OCSF 事件输出）
+- 给 MCP 工具调用加身份感知的访问控制、脱敏与人工审批
+- 按调用者授权在路由后注入对应的 LLM provider 凭据
+- 对 agent 会话做数据外流阻断（Session Taint）与决策留痕
+- 对企业内 agent 流量做限流与 fail-closed 外部元数据判定
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ Praxis Policy Engine 是一个类型化、分阶段的插件运行时与策略�
 
 ## 证据(README 行号)
 
-> L15: A typed, phased plugin runtime and policy evaluator for agent traffic. It decides
-> L23: - **Authorization**: Evaluates APL predicates and pluggable decision points,
+> L12: A policy enforcement runtime covering both standard policy use cases as well as AI inference and agents. It decides
+> L18: PPE is a deterministic reference monitor between an agent and every capability it invokes: tools, prompts, resource
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `223a5787d5bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4b685d9f5b31` · [字段定义](../../DATASET.md)*

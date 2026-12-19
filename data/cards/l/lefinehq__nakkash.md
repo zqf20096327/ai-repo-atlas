@@ -4,13 +4,13 @@
 
 **面向 agent 的可编程动态图形与视频渲染引擎**
 
-以场景文件描述视频：用少量行声明内容与动效，引擎逐帧计算并本地渲染输出 H.264/HEVC/ProRes/AV1，无需浏览器或额外依赖。设计面向 AI agent：支持单行修改、以数字返回的检查结果，并写入面向 agent 的编写指南；`.aep` 项目与 `.mogrt` 模板可导入为场景（兼容性模式）。当前处于早期开发阶段，需从源码构建，使用 Rust 实现。
+以 JSON 场景文件描述视频内容，引擎负责校验、逐帧渲染并原生输出 H.264/HEVC/ProRes/AV1，不依赖浏览器。为 agent 工作流设计：支持单行编辑、以数字返回的检查结果、agent 技能安装（nakkash skill install）。可导入 .aep 工程与 .mogrt 模板作为场景（兼容性说明）。当前处于早期开发阶段，需从源码构建（Rust/cargo）。面向使用 LLM agent 生成视频的开发者与动效设计场景。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 场景即数据：场景文件描述视频，逐帧自动计算
-- 原生渲染：浮点精度合成、真实运动模糊、多种编码直出
-- 面向 agent：单行编辑、数值化检查、agent 编写指南
-- `.aep` 与 `.mogrt` 导入为场景
+- 场景即数据：少量行描述发生什么，引擎逐帧生成
+- 原生渲染：浮点合成、真实运动模糊、H.264/HEVC/ProRes/AV1 输出
+- .aep 工程与 .mogrt 模板可导入为场景
+- 提供 agent 技能安装命令 nakkash skill install
 
 ## 适用场景
 
-- 用场景文件程序化生成动态图形与短视频
-- 让 AI agent 通过编辑场景文件迭代产出视频
-- 导入 After Effects 项目与模板转为可编辑场景
+- 让 agent 从简短描述生成产品发布、品牌或数据故事类视频
+- 以代码方式批量生成模板变体视频
+- 在无浏览器环境中做可编程合成与动效渲染
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: **An open-source, AI-native engine for programmable motion graphics and video.**
 > L10: - **Made for agents.** One-line edits, checks that answer in numbers, and no frames to look at.
+> L41: - For agents: install the agent skills with `nakkash skill install` (scenes, templates, and gradient backgrounds), 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `865a98f3deb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `681826f17e69` · [字段定义](../../DATASET.md)*

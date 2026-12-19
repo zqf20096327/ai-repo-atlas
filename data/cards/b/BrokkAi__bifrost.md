@@ -2,15 +2,15 @@
 
 ⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/BrokkAi/bifrost) · [官网](http://bifrost.slopcop.com/) · 组织维护
 
-**面向 AI 编码代理与编辑器的多语言静态分析工具箱**
+**为 AI 编码代理与编辑器提供多语言静态代码分析的工具箱**
 
-Brokk 用 Rust 编写的代码智能分析工具箱，为编码代理、编辑器与大型仓库提供服务。核心机制：为 13 种语言提供共享中间表示（Rune IR），支持 JSON CodeQuery 与 RQL 查询语言做跨语言结构查询；通过 MCP 工具暴露给编码代理，通过 LSP 提供给编辑器，同一分析器可经 CLI、Python、Rust 调用。支持快照隔离、增量更新、内容缓存与 git/worktree 感知。安装方式覆盖安装脚本、pipx/uv、npm、brew，Windows 需从源码构建，Alpine 无预编译版本。
+Brokk 用 Rust 编写的静态分析工具箱，为 13 种语言（C/C++/C#/Go/Java/JS/Kotlin/PHP/Python/Ruby/Rust/Scala/TypeScript）提供统一中间表示，支持解析未构建或部分损坏的工作区并提供跨语言结构化查询（JSON CodeQuery 与 RQL）。同一分析器通过 MCP 工具暴露给编码代理、以 LSP 服务编辑器，并提供 CLI、Python 与 Rust 接口。具备快照隔离、增量更新、内容缓存与 git/worktree 感知，面向活跃的大型仓库；核心以 Apache-2.0 开源并存在商业使用条款。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,21 @@ Brokk 用 Rust 编写的代码智能分析工具箱，为编码代理、编辑�
 
 ## 能力要点
 
-- 13 种语言（C/C++/Java/Python/Rust 等）共享统一中间表示
-- RQL 与 JSON CodeQuery 查询语言，跨语言结构查询
-- 同时暴露为 MCP 工具与 LSP 服务，CLI/Python/Rust 可调用同一分析器
-- 快照隔离、增量更新与 git/worktree 感知，适配持续变化的大型仓库
+- 13 种语言的统一中间表示与跨语言结构查询（RQL/JSON CodeQuery）
+- 同一分析器通过 MCP、LSP、CLI、Python、Rust 多接口暴露
+- 快照隔离、增量更新与内容缓存支持活跃仓库
+- 提供 checksum 校验的预编译二进制，覆盖 macOS/Linux/WSL/Termux
 
 ## 适用场景
 
-- 为编码代理提供结构化代码导航与查询工具（MCP）
-- 在编辑器（VS Code/Zed）中获得跨语言 LSP 功能
-- 对混合语言大型仓库做跨语言结构分析与审计查询
+- 给 MCP 编码代理接入仓库级代码检索与调用关系查询
+- 在编辑器中通过 LSP 获得多语言代码导航
+- 对混合语言大型仓库做跨语言引用与调用分析
+- 用保存的 RQL 查询做可复现的脚本化代码审计
 
 ## 场景标签
 
- · 领域:开发者工具/代码分析
+ · 领域:开发工具/代码智能
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `97d35f46b872` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8dd8fa88808d` · [字段定义](../../DATASET.md)*

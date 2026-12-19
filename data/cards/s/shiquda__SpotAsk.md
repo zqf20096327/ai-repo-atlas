@@ -2,9 +2,9 @@
 
 ⭐ 26 · Swift · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/shiquda/SpotAsk) · [官网](https://shiquda.github.io/SpotAsk/) · 个人维护 · 中文 README
 
-**macOS 菜单栏 AI 助手：快捷键唤起提问并路由到多端**
+**Mac 菜单栏快捷键 AI 问答助手，自带 API Key 即用**
 
-原生 Swift 编写的 macOS 菜单栏应用：全局快捷键 ⌥Space 唤起提问窗口，用自有 API key（BYOK）流式获取回答；支持选中文本就地翻译/解释/摘要/润色；可将问题路由到 Web AI（ChatGPT/Perplexity/Grok）、本地 CLI agent 或桌面应用，也可由决策模型（如 jev）自动选择目的地并给置信度。密钥存于 macOS Keychain，声明零遥测、无账号。要求 macOS 15+，通过 DMG、Homebrew cask 或源码构建安装。
+开源的 macOS 菜单栏应用：按 ⌥Space 唤出输入窗，用用户自己的 API Key 流式获得回答；支持对选中文本就地翻译/解释/总结/润色、粘贴截图与文件的多轮对话、Prompt 预设模板。还可一键将问题路由到 ChatGPT、Perplexity 等网页 AI 或本地 CLI agent，或由决策模型自动选择目的地。原生 Swift/AppKit 构建，无 Electron；密钥仅存本地，无遥测。需 macOS 15+，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 全局快捷键唤起，BYOK 流式回答
-- 选中文本就地翻译/解释/摘要/润色
-- 一键或决策模型路由到 Web AI / CLI agent / 桌面应用
-- 纯 Swift/AppKit 原生构建，密钥存 Keychain，声明零遥测
+- 全局热键 ⌥Space 唤出问答窗，流式输出，Esc 即关
+- 选中文本就地翻译/解释/总结/润色的全局动作栏
+- 一键路由到网页 AI、桌面应用或本地 CLI agent，支持决策模型自动选路
+- 纯原生 Swift/AppKit，BYOK 密钥仅存本地、零遥测
 
 ## 适用场景
 
-- 在任何应用里快捷键唤起 AI 问答，Esc 即走
-- 对选中文字就地翻译、解释或润色
-- 把问题分流到 ChatGPT/Perplexity 或本地 CLI agent 以节省 API token
+- 任意应用里选中文字后快速翻译或润色
+- 用自己的 API Key 随时快捷键提问
+- 把问题一键发给 ChatGPT/Perplexity 或本地 CLI agent 而不耗 API token
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  A native macOS menu-bar AI assistant & query router. Summon with a hotkey, then answer in-app (BYOK) or route to we
-> L28: - **Quick ask** — Press `⌥ + Space` to summon a focused window anywhere, stream an answer with your own API key, an
-> L34: - **Instant hotkey capture, dismiss anytime** — Press `⌥ + Space` (customizable) to summon a focused input window a
+> L3:  SpotAsk is a free, open-source Mac menu bar app for quick questions: press ⌥Space to get an answer with your own AP
+> L29: - **Quick ask** — Press `⌥ + Space` to summon a focused window anywhere, stream an answer with your own API key, an
+> L36: - **Smart & 1-click query routing (External Ask)** — Route questions across three external channel types in 1 click
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `72cd85be60d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eec7fb05990a` · [字段定义](../../DATASET.md)*

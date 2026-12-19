@@ -2,15 +2,15 @@
 
 ⭐ 24 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yemrealtanay/llm-hasher) · 个人维护
 
-**LLM 管线中的 PII 令牌化中间件：发送前脱敏、返回时还原**
+**LLM 调用前的本地 PII 脱敏/还原创中间件**
 
-以 HTTP 服务或 Go 库形式嵌入应用与 LLM 之间的隐私中间件：先在本地检测敏感数据（正则处理信用卡/邮箱/电话/IBAN/IP，Ollama 本地模型处理姓名/地址/证件号），用不透明令牌替换后送入 LLM，响应经 /v1/detokenize 还原原值。令牌映射存于 SQLite 并以 AES-256-GCM 加密，支持 context_id 作用域、TTL、批量并行处理与按上下文硬删除（合规/被遗忘权场景）。运行依赖 Docker Compose（含 Ollama）或 Go 1.25+，约需 4GB 内存；LLM 检测延迟 2-8 秒。
+Go 编写的 HTTP 服务与库：在应用调用 LLM 前检测文本中的敏感信息（信用卡、邮箱、姓名、地址、证件号等）并替换为 token，返回时通过 /v1/detokenize 按同一 context_id 还原。检测采用正则（结构化类型）加本地模型（默认 DistilBERT，可选 GLiNER2 或 Ollama）混合方式；token 映射存于加密 SQLite vault，密钥不出进程，支持 context TTL、批量请求与按 context 硬删除以满足删除权场景。部署以 Docker Compose 为主，也提供 Go 库与二进制运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 正则 + 本地 Ollama LLM 混合检测 10 种 PII 类型
-- AES-256-GCM 加密的 SQLite 令牌金库，密钥不离开进程
-- tokenize/detokenize/batch API 与按 context 的硬删除
-- 可作独立 HTTP 服务或 Go 库嵌入使用
+- 正则+本地 DistilBERT 混合检测，覆盖 10 类 PII
+- AES-256-GCM 加密 SQLite vault，同 context 内 token 去重
+- 支持 JSON 转录文本的分批窗口处理与说话人名一致脱敏
+- 按 context_id 硬删除接口用于合规删除场景
 
 ## 适用场景
 
-- 把客服通话/工单送 LLM 分析前先脱敏，避免明文 PII 外泄
-- 数据库只存令牌化文本，需要时按 context_id 还原
-- 配合合规/被遗忘权要求批量删除某上下文的全部映射
+- 客服转录送 LLM 摘要前先脱敏
+- 满足 GDPR 删除权：按 context 清除映射
+- 自托管环境下对聊天/文档做 PII 处理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Privacy-first PII tokenization middleware for LLM pipelines.**
-> L19: **llm-hasher sits between your app and the LLM.** It strips sensitive data, sends clean tokens, and puts the real v
-> L42: - **Local PII detection** — uses Ollama running on your own server, no data leaves your infra for detection
+> L5: Replace detected sensitive data with opaque tokens before calling an LLM.
+> L46: - **Local PII detection** with DistilBERT by default and optional GLiNER2 or Ollama
+> L48: - **Encrypted vault** — token↔value mappings stored in SQLite with AES-256-GCM encryption, keys never leave the pro
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `f83628a1e9ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c778de0a975c` · [字段定义](../../DATASET.md)*

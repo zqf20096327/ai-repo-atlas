@@ -2,15 +2,15 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/spider-rs/spider-clients) · [官网](https://spider.cloud/github/clients) · 组织维护
 
-**Spider Cloud 网页爬虫服务的多语言客户端库**
+**为多语言开发者接入 Spider Cloud 网页抓取 API 的客户端库集合**
 
-为 Spider Cloud 托管爬虫服务提供 Python、JavaScript、Rust、Go 与 CLI 客户端库，将各语言的爬取请求转发到 Spider 云端执行。仓库按语言分目录组织，各自包含安装说明与示例。README 列出的功能包括并发爬取、实时流式返回、无头 Chrome 渲染、HTTP 代理、定时任务、域名黑白名单与深度预算，以及 AI 驱动的 Smart Mode 与动态 AI 提示脚本化无头交互。爬取在云端或本地 Spider 引擎完成，客户端仅承担接入。
+该仓库为 Spider Cloud 网页抓取服务提供 Python、JavaScript、Rust、Go 与 CLI 五类客户端库，各目录内含安装说明、使用指南与示例。功能层面覆盖并发抓取、流式输出、Headless Chrome 渲染、HTTP 代理、定时任务、黑/白名单与深度预算控制，另含 AI 驱动的 Smart Mode 与动态 AI 脚本交互。README 未直接给出安装命令，需进入各语言子目录查看；支持本地部署或使用托管服务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Python/JavaScript/Rust/Go/CLI 五种客户端库
-- 流式返回爬取数据与无头 Chrome 渲染
-- AI 驱动的 Smart Mode 与动态 AI 提示脚本化页面交互
-- 支持定时任务、代理与黑白名单/深度预算控制
+- 提供 Python/JavaScript/Rust/Go/CLI 五种客户端接入方式
+- 支持并发抓取与实时流式数据输出
+- 支持 Headless Chrome 渲染 JavaScript 页面内容
+- 提供 AI 驱动的 Smart Mode 与动态页面交互脚本
 
 ## 适用场景
 
-- 在自己语言的工程里调用 Spider Cloud 完成网页爬取
-- 为 AI agent 提供网页抓取与 HTML 转 Markdown 数据源
-- 定时调度爬取任务并流式消费结果
+- 在多语言项目中接入 Spider Cloud 抓取服务
+- 抓取 JavaScript 渲染的动态页面内容
+- 定时调度批量网页抓取任务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Discover the ultimate toolkit for integrating the fastest and most efficient web crawler **Spider** into your projec
-> L32: - **Smart Mode:** Automate crawling tasks with AI-driven strategies for smarter data collection.
+> L5: ## Python
+> L13: ## Rust
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `932d2aa90bdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bfed1ae44144` · [字段定义](../../DATASET.md)*

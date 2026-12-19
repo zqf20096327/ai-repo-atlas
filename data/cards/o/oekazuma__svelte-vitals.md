@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/oekazuma/svelte-vitals) · [官网](https://oekazuma.github.io/svelte-vitals/) · 个人维护
 
-**SvelteKit 应用的静态代码健康检查工具，无需浏览器**
+**给 SvelteKit 项目的发布前静态代码体检 CLI**
 
-面向 SvelteKit 开发者的静态分析 CLI：从 SEO、性能、正确性、安全、架构、无障碍六个类别独立评分并汇总为加权 Health 分数。提供多种输出（console/json/sarif/github/agent 等），agent 报告器在 Claude Code 等 AI 代理环境中自动启用，并输出可供 AI 代理直接执行的 Markdown 修复文档；开发模式下提供实时面板，支持 GitHub Actions 工作流脚手架与 PR 注解。处于 Pre-1.0 阶段，API 与规则可能随时变更。
+对 SvelteKit 应用做静态分析的 CLI 工具，无需浏览器，从 SEO、Performance、Correctness、Security、Architecture、Accessibility 六个维度独立打分并汇总为加权 Health 分数。提供多种 reporter（console/json/agent/sarif/github/md/html），其中 agent reporter 输出可供 AI agent 直接执行的 Markdown 修复文档；支持 GitHub Actions 内联 PR 标注与 SARIF 上传、vite dev 期间的实时仪表盘。当前处于 Pre-1.0，API、规则 ID、评分与输出格式可能随时破坏性变更。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 六类别独立评分汇总为加权 Health 分数，全程静态分析无需浏览器
-- 多种报告器含 agent 输出，AI 代理环境（如 Claude Code）中自动选择
-- vite dev 期间提供可搜索的实时仪表盘，含可复制的 AI 代理提示词
-- GitHub Actions 集成：PR 内联注解、SARIF 上传与工作流脚手架
+- 六维度独立评分并汇总为加权 Health 分数
+- agent reporter 输出可供 AI agent 直接执行的修复文档，在 Claude Code 等 harness 中自动选择
+- GitHub 集成：零配置 PR 内联标注与 SARIF 上传，ci install 脚手架生成 Actions 工作流
+- 为 Claude Code/Cursor/Codex 提供三个 slash-command 技能
 
 ## 适用场景
 
-- 在 CI 中对 SvelteKit 项目做代码健康门禁
-- 让 AI 代理根据 agent 报告直接修复问题
-- 开发时实时查看全项目的健康检查结果
+- 在 CI 中对每个 PR 运行静态检查并以退出码做门禁
+- 让 AI agent 根据 agent reporter 的修复文档改进项目
+- 开发期间在实时仪表盘查看全项目体检覆盖情况
 
 ## 场景标签
 
- · 领域:Web 开发工具/静态分析
+ · 领域:开发者工具/代码质量
 
 ## 证据(README 行号)
 
 > L8:  Your SvelteKit app's code health, checked before it ships. Statically, no browser.
-> L28: - Multiple reporters: `console`, `json`, `agent` (a Markdown remediation document an AI agent can act on directly),
+> L26: - Multiple reporters: `console`, `json`, `agent` (a Markdown remediation document an AI agent can act on directly),
+> L31: - Agent Skills: `/setup-svelte-vitals`, `/improve-svelte`, and `/svelte-vitals` slash-command skills for Claude Cod
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `918595d24937` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `703c821e2db8` · [字段定义](../../DATASET.md)*

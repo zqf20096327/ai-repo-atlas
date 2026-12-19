@@ -1,10 +1,10 @@
 # fchavelli/tsseg
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 组织维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 个人维护
 
-**Python 时间序列分割库：30+ 变点/状态检测算法统一 API**
+**时间序列分割 Python 库：40+ 算法统一 API**
 
-tsseg 将变点检测（22 个检测器）与状态检测（9 个检测器）的 30 余种经典与近期算法整合到统一的 scikit-learn 风格接口（fit/predict），支持无监督与给定段数的引导模式，并配套 F1、Covering、Hausdorff、ARI/WARI、SMS 等评估指标。核心依赖仅 NumPy/pandas/SciPy/scikit-learn/statsmodels，PyTorch/TensorFlow/Prophet/numba 作为按需 extra 安装。面向时间序列分析与机器学习研究者及工程师，论文发表于 ECML-PKDD 2026 Demo Track，附带 Hugging Face Spaces 浏览器交互演示与 TSB-SEG 基准。限制：tsseg[all] 受 TensorFlow 版本约束需 Python 3.10-3.12；个别检测器（如 PatssDetector）已弃用且依赖需手动安装。
+统一时间序列分割算法的 Python 工具包，覆盖变点检测（37 个检测器）与状态检测（10 个检测器）两类任务，全部以 scikit-learn 风格估计器实现，遵循 aeon 的 segmenter 接口（fit/predict/fit_predict）。提供 F1、Covering、ARI、SMS 等评估指标，支持无监督与给定段数的引导模式；核心依赖 NumPy/pandas/SciPy/scikit-learn/statsmodels，重型后端（PyTorch、TensorFlow、Prophet 等）通过 extras 按需安装。在 ECML-PKDD 2026 Demo Track 发表，提供浏览器端交互演示与 TSB-SEG 基准（592 条序列）。许可为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ tsseg 将变点检测（22 个检测器）与状态检测（9 个检测器）的
 
 ## 能力要点
 
-- 31 个检测器（22 变点 + 9 状态）统一 scikit-learn 风格 API
-- 支持无监督与引导（给定段数）两种模式
-- 变点与状态两类任务的完整评估指标集（含 WARI/WNMI/SMS）
-- 浏览器交互演示（Hugging Face Spaces），无需安装
+- 40+ 检测器统一为 scikit-learn 风格 API，兼容 aeon segmenter 接口
+- 变点与状态两类任务各有配套指标（F1/Covering/ARI/AMI/SMS）
+- 无监督与引导模式可选，带 TSB-SEG 基准与交互式分类学页面
+- 核心轻量，PyTorch/TensorFlow/Prophet 等按 extras 按需安装
 
 ## 适用场景
 
-- 对传感器或动作捕捉序列做变点检测定位行为转变
-- 为每个时间点分配递归状态标签（状态检测）
-- 在同一基准下比较多分割算法并计算评估指标
+- 对人体活动、生理信号等多元序列做变点定位
+- 给时间点打状态标签（睡眠阶段、行为状态等）
+- 在公开数据上对比多种分割算法的效果
+- 教学中交互式演示分割算法差异
 
 ## 场景标签
 
@@ -37,7 +38,8 @@ tsseg 将变点检测（22 个检测器）与状态检测（9 个检测器）的
 
 ## 证据(README 行号)
 
-> L26: **tsseg** gathers classic and recent algorithms for **time series segmentation**
+> L5:  Change point detection and state detection: 40+ algorithms, one scikit-learn-style API
+> L30: **tsseg** unifies algorithms for **time series segmentation**
 > L43: - **One API for every method.** Each detector is a scikit-learn estimator that
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `bcdec8b0eec2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3f4261a180ce` · [字段定义](../../DATASET.md)*

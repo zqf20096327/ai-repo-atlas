@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mickpletcher/AI-Skills) · 个人维护
 
-**多平台 AI 技能库：为 Claude/ChatGPT/Copilot 等提供可复用技能**
+**为 ChatGPT/Claude/Copilot 等平台整理可复用 AI 技能的技能库**
 
-按平台组织的 AI 技能共享仓库：已发布技能存放于各平台文件夹（claude/、openai/chatgpt/、microsoft/copilot/、cursor/ 等），每项技能含 README 与主源文件（SKILL.md 或 instructions.md），用户按各平台的粘贴/导入步骤将技能复制进 Claude、ChatGPT 自定义 GPT、Copilot 指令面、Cursor 规则等。目录含 35 个 Claude 技能及跨平台示例，提供 catalog.json 机器可读清单与 SHA256 校验；Gemini/Perplexity/Amazon Q/Grok 为保留区域，尚无已发布技能。
+按平台组织（Claude/OpenAI/Microsoft/Gemini/Perplexity/Cursor）的 AI 技能仓库，收录以 SKILL.md 或 instructions.md 为源的技能与指令文件，各平台目录内含逐步实现指南：Claude 支持导入 .skill 打包文件，其余平台以粘贴指令或配置规则方式应用；含目录清单、catalog.json 机器可读清单与 SHA256SUMS 哈希记录，Gemini/Perplexity 等目录为预留区尚无已发布技能，另附贡献流程、行为评估与 MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 6 个平台组织技能，各含源文件与 README
-- 35 个 Claude 技能 + Copilot/Cursor 等平台示例
-- catalog.json 机器可读清单与 SHA256SUMS 包校验
-- master-skills/ 与 generated/ 区分正式源与评审候选
+- 按 Claude/OpenAI/Microsoft/Gemini/Perplexity/Cursor 分平台组织技能文件夹
+- Claude 技能提供 .skill 打包导入文件，SKILL.md 为可编辑源
+- catalog.json 机器可读清单与 SHA256SUMS 哈希记录
+- 平台速查表说明各平台主源文件与应用方式
 
 ## 适用场景
 
-- 为 Claude 查找并导入 .skill 打包技能
-- 把技能指令粘贴进 ChatGPT 自定义 GPT 或 Custom Instructions
-- 在 Copilot 或 Cursor 中复用编码规则类技能
+- 为 Claude/ChatGPT/Copilot 挑选现成技能并按指南安装
+- 为新平台编写符合仓库规范的 AI 技能
+- 通过 catalog.json 程序化检索技能元数据
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: A shared home for AI skills organized by platform. Shipped skills live under their platform folders; `master-skills/
-> L247: The separate canonical candidate catalog covers all 35 Claude skills plus an example. Four-target generated bundle
+> L236: |Platform|Skill folder|Main source file|How you usually apply it|
+> L245: ## Complete Skill Catalog
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `33a5912fc2f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `042a6a9a10e8` · [字段定义](../../DATASET.md)*

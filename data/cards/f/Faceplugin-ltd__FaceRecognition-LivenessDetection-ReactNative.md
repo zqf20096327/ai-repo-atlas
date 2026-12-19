@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-ReactNative) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
-**React Native 人脸识别+被动活体检测插件，全离线端侧运行**
+**React Native 端侧人脸识别与活体检测 SDK，数据不出设备**
 
-FacePlugin 提供的 React Native 插件（face-recognition-sdk），含 Android/iOS 原生桥与示例应用，人脸检测、被动活体（反欺骗）、质量评估、模板提取、1:1 相似度与摄像头实时 1:N 识别全部在设备端运行，数据不上传服务器。引擎二进制从 GitHub release 页下载放入工程，许可证离线绑定 applicationId/bundle id，示例应用自带演示密钥，自有应用需联系厂商获取。集成方式为克隆本仓库以本地 file: 依赖引入，无 npm 包。
+FacePlugin 提供的 React Native 插件，在设备本地运行人脸检测、1:1 验证、1:N 识别（返回排序候选列表）与被动活体反欺骗，另含质量、模板提取、相似度、裁剪等 API。仓库包含插件本体、Android/iOS 原生桥接和示例应用（五个标签页）。原生运行时从 GitHub Release 下载，演示内置离线 license，自有应用需按 applicationId/bundle id 向厂商申请密钥，需真机摄像头。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FacePlugin 提供的 React Native 插件（face-recognition-sdk），含 Android
 
 ## 能力要点
 
-- 端侧运行人脸检测、被动活体、模板提取、1:1/1:N 识别，数据不上传
-- 示例应用含五个功能页：识别、注册、属性、活体、阈值设置
-- 许可证离线绑定应用 id，getMachineCode/setActivation 激活
-- Android AAR 与 iOS framework 来自同一引擎，双平台分数一致
+- 1:N 识别在设备端模板库上检索，人脸数据不出设备
+- 被动活体反欺骗，支持摄像头流与静态图片
+- 检测输出边界框、landmark、姿态、表情、年龄、性别等属性
+- 离线 license 激活，绑定应用 id，激活后不联网
 
 ## 适用场景
 
-- 在金融类 App 中做带活体检测的人脸核身
-- 门禁/考勤类应用端侧 1:N 人脸识别
-- 对照片批量提取人脸属性（年龄、性别、表情、姿态）
+- 金融类 App 的实名认证与人脸核身
+- 门禁与考勤场景的本地 1:N 人脸比对
+- 对隐私有要求的端侧活体检测接入
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ FacePlugin 提供的 React Native 插件（face-recognition-sdk），含 Android
 
 ## 证据(README 行号)
 
-> L22: FacePlugin **Face Recognition + Liveness Detection for React Native** runs face recognition and passive liveness en
-> L32: |Face detection (bounding box, landmarks, pose, attributes)|`faceDetection`|
-> L36: |**1:N identification** on a live camera feed|`startVideoWorker` · `syncVideoWorkerDatabase` · `addVideoWorkerFrame
+> L8: # FacePlugin Face Recognition + 1:N Identification + Liveness Detection — React Native (Fully On-Premise)
+> L25: FacePlugin **Face Recognition + Liveness Detection for React Native** runs face recognition and passive liveness en
+> L35: |**1:N identification** on a live camera feed|`startVideoWorker` · `syncVideoWorkerDatabase` · `addVideoWorkerFrame
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `5ccc722b7a75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a52406ace9a2` · [字段定义](../../DATASET.md)*

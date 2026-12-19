@@ -2,9 +2,9 @@
 
 ⭐ 26 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stefanoginella/aicontainer) · [官网](https://www.npmjs.com/package/aicontainer) · 个人维护
 
-**沙箱化 devcontainer：安全运行开启自动批准的 AI 编程 CLI**
+**让 Claude Code/Codex/OpenCode 在沙箱容器内安全跑 bypass 模式**
 
-面向在 bypass / auto-approve 模式下使用 Claude Code、Codex、OpenCode 的开发者，通过 devcontainer 边界隔离 AI 代理：仅项目目录可写，宿主 home、~/.ssh 与凭据不进容器；宿主配置经无网络净化器过滤后传入；Docker 对象默认不可访问，digest 固定的 socket proxy 仅放行 ping/version；云元数据与链路本地地址默认阻断；PreToolUse 钩子拒绝明显 .env 读取与 curl | sh。以 npm CLI（aic）形式提供，需 Docker Engine 25+ 与 Node.js 18+。
+一个沙箱化 devcontainer 与配套 CLI（aic），用于在 bypass / auto-approve 模式下运行 Claude Code、Codex、OpenCode 三种 AI 编码 CLI，可跨多个项目使用。机制包括：项目目录读写挂载而主机 home 与 ~/.ssh 不进入默认挂载、digest 固定的 Docker socket 代理默认只允许 ping/version、净化的主机 Git/工具配置种子、项目间共享登录 token 的凭据桥、启动前校验 Compose 模型、网络元数据阻断与可选出站白名单，以及一个拒绝 .env 读取等操作的 PreToolUse 钩子。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 文件系统隔离：项目目录为唯一可写路径，宿主凭据不入容器
-- 默认禁止 Docker 对象访问，digest 固定 socket proxy 可选升级为只读/读写
-- 宿主 Git 与工具配置经无网络净化器仅传白名单字段
-- 共享 PreToolUse 钩子在三种工具中拒绝 .env 读取与 curl | sh
+- 文件系统隔离：主机 home 与 ~/.ssh 默认在挂载之外
+- Docker socket 代理默认无对象访问，读写访问需显式 opt-in
+- 三工具共享的 PreToolUse 钩子拦截 .env 读取、curl | sh 等操作
+- 支持三种 Docker 访问模式与出站网络白名单
 
 ## 适用场景
 
-- 让 AI 编程 CLI 保持自动批准模式的同时限制其对宿主的破坏面
-- 多项目间共享登录 token 但保留各自会话与记忆
-- 防止 prompt 注入的依赖读取 .env 或滥用 gh token
+- 开启 auto-approve 使用 AI 编码 CLI 时隔离主机凭据与文件
+- 在多个项目中共享一次登录而不共享会话与设置
+- 为不可信仓库的 AI agent 会话提供沙箱边界
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: A sandboxed devcontainer for Claude Code,
-> L14: **Why?** These CLIs work best with auto-approve on. But on your real `$HOME`,
 > L16: or push with your `gh` token. aicontainer puts the AI behind a devcontainer
+> L54:    npm install -g aicontainer
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `e2a415a8d8ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9a751ee2ef4c` · [字段定义](../../DATASET.md)*

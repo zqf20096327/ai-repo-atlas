@@ -2,9 +2,9 @@
 
 ⭐ 28 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/Greebbie/LLM-Agent-Core_Concept_Code) · 个人维护 · 中文 README
 
-**中文 LLM 与 Agent 实战教程：从 Transformer 原理到可运行 Agent 系统**
+**零基础到 LLM 与 Agent 的 Jupyter Notebook 实战教程**
 
-以 Jupyter Notebook 为载体的「LLM + Agent」技术教程，主线 13 章覆盖 Autograd/Attention/Transformer 基础、Pretrain→SFT→DPO 训练对齐、KV Cache 推理优化，提供 HuggingFace 工具链（Transformers/PEFT/TRL）与纯 PyTorch 自实现双路线，路线 B 可在 CPU 完整跑通。Applications 部分含 9 个可运行 Agent 案例（ReAct/RAG/Code Agent/Multi-Agent/MCP/Skills/LLMOps/Capstone），LLM 后端抽象支持 Ollama（本地优先）、OpenAI、HuggingFace、vLLM，默认国内 DashScope 配置。面向工程师、学生研究者及产品数据人员，前置要求仅 Python 3.10+，训练章节推荐 NVIDIA GPU。
+以 Jupyter Notebook 为载体的 LLM 与 Agent 教学仓库，覆盖从训练循环、Attention、Transformer 组装、预训练、SFT/LoRA/DPO 对齐到 KV Cache 与 Agent/RAG 的六个阶段；提供两条训练路线：HuggingFace 工具链（transformers/peft/trl）与自建小型 GPT 全链路。Applications 部分含 ReAct、RAG、Code Agent、Multi-Agent、MCP、Skills、LLMOps 等 9 个案例，附统一后端抽象与可观测性组件。面向工程师、学生与产品/运营人员，要求 Python 3.10+，路线 A 建议 GPU。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 主线 13 章：基础→架构→训练→对齐→推理优化→Agent 落地
-- 双路线：HuggingFace 工具链（路线 A）与纯 PyTorch 自建 ~14M GPT（路线 B，CPU 可跑）
-- App1-App8 可运行 Agent 案例：ReAct/RAG/Code Agent/Multi-Agent/MCP/Skills/LLMOps
-- 统一 utils 抽象层：LLM/Embedding 后端、Multi-Agent 调度器、MCP 封装、Langfuse 可观测性
+- 13 章主线覆盖从训练闭环到 Agent/RAG 的完整路径
+- 路线 B 自建约 2.7M 参数 GPT（RoPE/RMSNorm/SwiGLU）全链路白盒实现
+- 9 个 Agent 实战应用：ReAct/RAG/Code Agent/Multi-Agent/MCP/Skills/LLMOps 等
+- 统一 LLM 后端抽象支持 OpenAI/Ollama/HuggingFace/vLLM
 
 ## 适用场景
 
-- 系统学习 LLM 原理与训练对齐全链路并亲手跑通代码
-- 本地用 Ollama 免费跑 ReAct/RAG/多智能体等 Agent 案例
-- 用工业工具链（Transformers/PEFT/TRL）完成 SFT/LoRA/DPO 微调实践
+- 想系统上手大模型训练、微调与对齐的完整链路
+- 需要可运行的 Agent 工程模板来搭建 ReAct 或 RAG 应用
+- 在 CPU 或消费级 GPU 上跑通小型 GPT 预训练与 DPO 实验
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: 这是一套以 **Jupyter Notebook** 为载体的「LLM + Agent」核心技术实战教程：
-> L154: ## 🤖 Applications：Agent 实战案例（重点）
+> L9: 这是一套以 **Jupyter Notebook** 为载体的「LLM + Agent」核心技术实战教程：
+> L16: |工程师 / 研发|从“会调 API”进阶到“能评估/搭建/落地 LLM & Agent 系统”|工业级工具链（Transformers/PEFT/TRL） + Agent 工程模板|
+> L70: ## 📚 章节导览
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `a678c0512e49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a710575c7c68` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 25 · Rust · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
 
-**在 Apple 芯片上本地运行 Inkling 2 Mini 的推理引擎**
+**面向 Apple M5 的 Inkling 2 Mini 本地推理工具**
 
-为 Thinking Machines 的 Inkling 2 Mini 模型提供 Apple silicon 上的本地推理：可从 LM Studio GGUF 加载运行，单进程内支持多达 64 条并行 lane，通过 HTTP 同时服务多个 coding-agent 任务，并在内存与 SSD 上共享缓存的前缀提示。数值上与 llama.cpp 的 argmax 输出做了一致性校验（KL ≤ 0.01）。项目由 erisinky fork 而来，构建与验证套件的说明位于 docs/CONTRIBUTING.md。
+inky 是针对 Apple M5 Mac 优化的 Inkling 2 Mini 本地推理程序，通过多条 lane 并行运行以提升吞吐量，README 建议至少 128GB 内存。它不面向交互式使用，定位为接入 nova sprint 等工作系统的批量推理组件。README 提供 sprint bench flash tier 在 MacBook Pro M5 Max 128GB、24 lanes 配置下的基准数据（248.4 cards/hour）。作者团队由 Glenn Fiedler 等多人组成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 单 lane 解码 95–106 tok/s，prefill 4,186–4,531 tok/s（M5 Max）
-- 64 并行 lane 下 20K 上下文吞吐 323–434 tok/s
-- 与 llama.cpp argmax 一致性校验（58/58、24/24 等 CI 检查点）
-- 单进程 HTTP 服务多任务，共享前缀缓存于内存与 SSD
+- 针对 Apple M5 Mac 的本地推理优化
+- 多 lane 并行运行以提升吞吐量
+- 提供 M5 Max 128GB、24 lanes 的基准测试数据
+- 定位为 nova sprint 等工作系统的组件
 
 ## 适用场景
 
-- 在 M 系列 Mac 上本地运行 Inkling 2 Mini
-- 为多个 coding-agent 任务提供本地推理服务
-- 需要高吞吐并行解码的本地 LLM 场景
+- 在 Apple M5 Mac 上批量运行 Inkling 2 Mini 推理
+- 将本地推理接入 nova sprint 类工作系统
 
 ## 场景标签
 
@@ -37,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L5: Fast local inference for **Inkling 2 Mini** on Apple silicon.
-> L13: * Serve many coding-agent tasks at once over HTTP from one process, sharing cached prompt prefixes in memory (**6.8
+> L5: Fast local inference for **Inkling 2 Mini**, built specifically for **Apple M5 Macs**.
+> L9: Not intended for interactive use. Instead, use it as part of a work system like nova sprint.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `fc67f90551f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `aaccb5b8c58a` · [字段定义](../../DATASET.md)*

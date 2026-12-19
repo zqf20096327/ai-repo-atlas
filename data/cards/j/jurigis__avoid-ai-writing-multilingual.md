@@ -2,44 +2,44 @@
 
 ⭐ 26 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/jurigis/avoid-ai-writing-multilingual) · 个人维护
 
-**多语言 AI 写作模式检测/改写技能文件集（德/罗/意/法/瑞典语）**
+**面向多语言的 AI 写作模式检测提示词技能集，适配主流 AI 工具**
 
-基于 Conor Bronsdon 的 avoid-ai-writing 技能扩展出的多语言 SKILL-XX.md 文件集：每个语言版本的提示词内容基于该语言中经来源记录的 LLM 过度使用模式（非英文直译），收录 40+ 模式并按 P0/P1/P2 分级。使用时将文本交给已装载技能的 AI 工具，可标记模式、改写文本并做二次检查，支持仅检测模式与按语境（博客/学术/LinkedIn 等）调节严格度。安装方式为复制 md 文件到 Claude Code skills 目录、Claude Projects、Custom GPTs、Cursor 规则等；新增语言需按 CLAUDE.md 流程做目标语言的网络来源研究并提交 PR。
+基于 Conor Bronsdon 的 avoid-ai-writing 技能（MIT 许可）扩展的多语言版本，提供德语、罗马尼亚语、意大利语、法语、瑞典语五个 SKILL.md 提示词文件。用户提交文本后，技能按 P0/P1/P2 严重度标记 AI 写作模式并默认改写去除，可切换仅检测模式。模式要求有统计学来源佐证，而非从英语翻译；支持按博客、学术、LinkedIn 等语境档案调节严格度。通过 Claude Code 插件市场安装，也可粘贴至 ChatGPT、Cursor 等工具使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 5 种语言技能文件，模式均需可溯源的 LLM 统计依据
-- 标记 P0/P1/P2 分级、默认改写并对改写结果二次检查
-- 支持仅检测模式与按语境配置文件调节严格度
-- 提供 Claude Code / Claude Projects / Custom GPTs / Cursor / Copilot 等多种装载途径
+- 五个语言专属 SKILL.md，每种语言含 40+ 有文献引用的模式
+- 标记→改写→二次自查的工作流，支持仅检测模式
+- 按语境档案（博客/学术/LinkedIn 等）调节检测严格度
+- 提供新增语言的研究流程与 PR 质量清单
 
 ## 适用场景
 
-- 让 AI 工具检测并去除我文本中的 AI 写作痕迹
-- 不同语言（德/法/瑞典语等）内容发布前做 AI 风格审查
-- 按 LinkedIn、学术、新闻稿等语境差异化调整检测严格度
+- 发布 LinkedIn 或新闻稿前检查并去除 AI 痕迹
+- 为非英语文本配置本地化的 AI 写作审查提示词
+- 在 Claude Code 中用斜杠命令改写多语言文稿
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: Language-specific versions of the avoid-ai-writing skill by Conor Bronsdon (MIT licence), extended to languages beyo
-> L5: Each `SKILL-XX.md` file is grounded in **statistically documented, language-native AI writing patterns** — not trans
+> L5: Each `skills/avoid-ai-writing-XX/SKILL.md` file is grounded in **statistically documented, language-native AI writin
 > L21: You give it text. It:
+> L24: 2. **Rewrites** the text with those patterns removed (default mode)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d124ac678948` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1224219b1480` · [字段定义](../../DATASET.md)*

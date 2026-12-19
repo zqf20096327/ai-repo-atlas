@@ -1,10 +1,10 @@
 # airblackbox/airblackbox
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/airblackbox/airblackbox) · [官网](https://airblackbox.ai) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/airblackbox/airblackbox) · [官网](https://airblackbox.ai) · 组织维护
 
-**AI agent 飞行记录仪：记录、回放、合规扫描与行为门控**
+**AI Agent 行为审计基础设施：记录、扫描合规、策略执行**
 
-面向需要对 AI agent 决策留痕问责的开发者的开源基础设施（Apache 2.0），本地运行、代码不出机器。三个功能：以 Ed25519 签名的防篡改链记录 agent 动作（提供 7 个 Python 框架的 trust layer 与 npm 包、覆盖任意语言的网关）；air-blackbox comply 静态扫描代码库并对照欧盟 AI Act 第 9-15 条、GDPR 与美国州法报告缺口，支持 Python/TS/JS/Java/Kotlin/Notebook；covenant 声明 agent 权限并在动作前由 gate 决定。证据可导出为 .air-evidence 文件在浏览器本地验证。限制：网关只记录模型调用而非工具执行；扫描检查项与已知破坏（红队审查 17 处）有记录。
+为自主 AI Agent 提供可被第三方验证的行为证据链：通过 Python SDK、TypeScript 包与多框架信任层记录 agent 动作，输出 Ed25519 签名、外部时间戳机构会签的 .air-evidence 文件，可在浏览器本地验证。`air-blackbox comply` 扫描六种语言的代码库，输出针对 EU AI Act（第 9-15 条）、GDPR 及美国州 AI 法案的缺口报告。网关代理 OpenAI/Anthropic API 为每次模型调用生成审计记录。声明 1.18.0 为最终版本，后续不再公开开发，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Ed25519 签名 + RFC 3161 外部时间戳锚定的防篡改审计链，可导出浏览器本地验证的 .air-evidence
-- 51+ 项检查覆盖 EU AI Act Articles 9-15，映射 ISO 42001/NIST AI RMF/美国州法
-- 六种语言（Python/TS/JS/Java/Kotlin/Notebook）同一扫描引擎，等价代码同判定
-- OpenAI/Anthropic 兼容网关记录每次模型调用，实测开销约 3ms/次
+- 七框架信任层记录 agent 动作，证据链签名并可外部时间戳会签
+- comply 扫描器覆盖 EU AI Act/GDPR/美国州法，支持六种语言同一判定
+- 本地网关代理每次模型调用，开销约 3 ms/次
+- pqc 扩展支持 ML-DSA-65 后量子签名
 
 ## 适用场景
 
-- 为生产环境 AI agent 留下第三方可验证的决策证据链
-- 扫描代码库生成欧盟 AI Act 合规差距报告
-- 在 agent 动作执行前按 covenant 策略做门控拦截
-- 事故发生后从审计链回放重建事件过程
+- 为 hiring 等高风险 AI 系统留存可向监管方出示的决策证据
+- 上线前扫描代码库定位 EU AI Act 合规缺口
+- 通过网关为所有 LLM 调用生成统一审计记录
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L26: - **Scans.** `air-blackbox comply` reads a codebase and reports gaps against
-> L95: The gateway serves the OpenAI chat completions and Responses APIs (forwarded
-> L21:  are recorded by trust layers for seven frameworks; TypeScript agents by the
+> L16: AIR Blackbox is open-source infrastructure for AI agents whose decisions
+> L26:  records. The gateway records
+> L29: - **Scans.** `air-blackbox comply` reads a codebase and reports gaps against
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `f1bd6456922d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8910b9b4fe20` · [字段定义](../../DATASET.md)*

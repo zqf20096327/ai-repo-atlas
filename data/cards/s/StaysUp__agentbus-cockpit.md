@@ -1,10 +1,10 @@
 # StaysUp/agentbus-cockpit
 
-⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 个人维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 组织维护
 
-**AgentBus 的自托管浏览器驾驶舱：查看会话、轮次与模型调用成本**
+**AgentBus 的自托管浏览器驾驶舱：查看会话、模型调用与成本**
 
-基于 React/TypeScript 的 AgentBus 前端驾驶舱，展示 agent 会话、每轮对话、每次模型调用及其成本，仅调用 AgentBus 公开 API。随 AgentBus 内置发布（agentbus up 自带服务），本仓库供开发者基于 dev server 修改驾驶舱本身。支持管理 Claude Code/Codex/Antigravity 等 harness 的 agent 配置、订阅与 OpenRouter 密钥接入、Runners 机器管理与每轮权限设置。开发需 Node.js 20.19+/22.12+ 与同版本运行中的 AgentBus。
+面向 AgentBus 的参考驾驶舱，以 Web 界面展示 agent 会话、每轮对话、每次模型调用及其成本；仅通过公共 AgentBus API 读取数据。核心机制：保存的 agent（harness+模型接入方式+模型名）、会话在沙箱副本上运行并在 turn 应用后才改动原文件夹、Runner 机器审批与多机部署、Settings 集中管理权限/配置/隔离/限制与订阅令牌。该仓库用于开发驾驶舱本身；普通使用由 `agentbus up` 内置提供，无需本仓库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 展示每个会话、每轮结果与每次模型调用及其成本
-- 仅使用 AgentBus 公开 API，自有程序可读取同样数据
-- 管理 agent 配置、订阅登录与 OpenRouter 密钥（密钥仅存于 control 端）
-- 支持 ?recorded 参数离线打开录制示例
+- 展示每个 turn 的结果、prompt、事件、模型调用及成本
+- agent 抽象为 harness+接入方式+模型的保存配置，支持订阅或 OpenRouter key
+- 会话在文件夹沙箱副本上运行，turn 应用后才改原文件夹
+- Runner 页面管理与审批多台机器，Settings 支持 JSON 策略
 
 ## 适用场景
 
-- 查看多 agent 会话中每轮的模型调用与花费
-- 管理多台 Runner 机器与每轮的沙箱/权限策略
-- 二次开发定制 AgentBus 的前端界面
+- 查看多个 agent 会话中每次模型调用的成本明细
+- 在对话中让其他 agent 参与同一会话协作
+- 统一管理多台机器上的 agent 运行与权限配置
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: It shows your agents' sessions, every turn, every model call and its cost. It uses only the public
-> L16: **The cockpit ships inside AgentBus.** `agentbus up` serves it on its own address and opens it
-> L29: You need Node.js 20.19 or later in the 20 line, or 22.12 or later (Vite needs one of these), and a
+> L21: This repository is for working on the cockpit itself, with its dev server.
+> L67: - **An agent is a saved setup**: a harness (Claude Code, Codex or Antigravity), how it reaches a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6dd0b3e51aa2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cc0f90ed6665` · [字段定义](../../DATASET.md)*

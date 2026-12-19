@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/hybroai/hybro) · [官网](https://hybro.ai) · 组织维护
 
-**开源多智能体互操作平台：编排本地与远程 AI Agent 协同**
+**连接本地与远程 AI agent 的开源互操作平台**
 
-基于异步 FastAPI 后端与 Next.js 仪表盘的多智能体平台，围绕 Agent2Agent (A2A) 协议实现协议无关的消息路由，支持本地与云端 Agent 混合编排、多 Agent 执行室、SSE 实时流式消息与 A2A Agent Inspector 调试。通过 npm CLI 或源码脚本安装，依赖 Docker Compose 运行，setup 时配置 OpenAI/DeepSeek/Anthropic API key。内置 MCP 网关（无认证，仅限可信本地环境）与四个示例 Agent。
+Hybro AI 是面向 agent 互操作的开源基础设施：独立构建的本地与远程 agent 通过 A2A 协议通信协作、执行多步工作流，用户通过检查规则（Allow/Deny/Ask）控制 agent 调用。后端为异步 FastAPI，前端为 Next.js 仪表板，提供实时 SSE 流、agent 时间线、A2A Inspector、执行房间与 MCP 网关。单个 Docker 镜像内含 UI、API、MCP 网关、MongoDB 与五个内置 agent；模型提供商需在浏览器设置中配置后方可使用 LLM 相关 agent，Echo Agent 与 MCP 无需密钥即可工作。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 基于 A2A 协议的本地/远程 Agent 互操作与编排
-- 多 Agent 执行室与实时 SSE 消息流、Inspector 调试
-- CLI 统一管理配置与模型认证（~/.hybro/ JSON）
-- 内置 MCP 网关，可接入 Claude Code/Cursor/VS Code 等客户端
+- 基于 A2A 协议的 agent 互操作与消息路由
+- 单容器运行 UI、API、MCP 网关、MongoDB 与内置 agent
+- 检查规则按 agent 与 Allow/Deny/Ask 控制调用
+- 内置 MCP 网关，客户端经 Bearer token 接入
 
 ## 适用场景
 
-- 我把多个本地和云端 Agent 接入同一网络协同完成多步骤任务
-- 通过聊天界面调度多个 Agent 并实时查看各自的响应
-- 用 MCP 客户端连接 Hybro 作为工具服务器
+- 让多个专项 agent 在执行房间协作完成多步任务
+- 注册自建 A2A agent 并用子网分组管理
+- 通过 MCP 客户端远程调用 agent 并处理审批问答
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型网关` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: Hybro AI is an open-source, hybrid multi-agent platform built for seamless agent interoperability. It serves as the
+> L16: Hybro AI is open-source interoperability infrastructure for AI agents. It lets independently built local and remote
 > L23: Hybro AI allows developers and teams to deploy, coordinate, and inspect clusters of autonomous AI agents. Powered b
-> L27: - **Native Agent Interoperability**: Built around the open Agent2Agent (A2A) protocol for standardized inter-agent 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `daa0f77cb16b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `004bc44dbab4` · [字段定义](../../DATASET.md)*

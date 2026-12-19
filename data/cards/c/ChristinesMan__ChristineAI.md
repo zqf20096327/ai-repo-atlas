@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · 推送 2026-12-10 · [GitHub](https://github.com/ChristinesMan/ChristineAI) · 个人维护
 
-**给个人的实体 AI 伴侣：让 TPE 玩偶具备听觉、对话、语音与触感响应**
+**运行在树莓派硬件上的具身 AI 伴侣项目**
 
-运行在 Raspberry Pi 与分布式服务器上的 AI 伴侣系统：Wernicke 做语音识别、Broca 做语音合成、Weaviate 向量库存长期记忆、Parietal Lobe 协调 LLM 交互；支持 OpenRouter、OpenAI、Ollama 等多种模型来源，配置全部通过环境变量完成，以 systemd 服务运行。本体挂载于 TPE 玩偶，配触摸、光线、陀螺仪、温度等传感器，带情绪与睡眠模型。安装需手动配置树莓派系统、apt 依赖、Python venv 与多台后端服务器，部署面向单件硬件复刻而非开箱即用。
+一个运行实体陪伴设备（硅胶玩偶身体内嵌 Raspberry Pi 与 Arduino）的 Python 软件系统，由多线程模块组成：语音识别（Wernicke）、语音合成（Broca）、向量数据库长期记忆（Neocortex，依赖外部 Weaviate 服务器）、LLM 协调（Parietal Lobe）与工具调用、触觉/光感/振动传感、昼夜节律与情绪状态模型。支持多个 LLM/STT 服务商，配置通过环境变量与 sqlite 存储，以 systemd 服务部署在 Raspberry Pi OS 上。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 分布式架构：树莓派跑传感器与协调，STT/TTS/向量库跑在专用服务器
-- 长期记忆存于 Weaviate 向量数据库，可回忆过往对话
-- 多 LLM 来源：OpenRouter（含 prompt caching）、OpenAI、Ollama 本地推理
-- 触摸/光线/陀螺仪/温度多传感器输入与情绪、睡眠状态模型
+- 多线程模块架构，术语借用神经科学命名（Wernicke/Broca/Neocortex 等）
+- 支持 OpenRouter/Ollama/OpenAI 三类 LLM 接入，Whisper 与 OpenRouter 转写
+- 长期记忆基于外部 Weaviate 向量数据库，情绪模型含 mood 状态
+- 读取触觉、振动、环境光等传感器输入并作出响应
 
 ## 适用场景
 
-- 为实体玩偶搭建能听、能说、能回应触摸的 AI 伴侣
-- 在本地服务器上复刻并定制自己的 AI 伴侣系统
-- 参考其传感器接线与分布式架构做类似硬件项目
+- 在树莓派实体硬件上运行具身语音交互伴侣
+- 给实体设备接入 LLM 对话与长期记忆能力
+- 自定义传感器输入与情绪行为逻辑
 
 ## 场景标签
 
-`语音 Agent` `语音合成` `语音识别` `Agent 记忆` · 领域:Agent 开发
+`语音 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: This repo contains code that runs an artificial companion.
-> L24: - **Wernicke**: Speech-to-text processing (runs on dedicated server)
-> L27: - **Parietal Lobe**: Main AI coordination and LLM interaction
+> L10: - The doll can think using various AI language models
+> L28: - **Parietal Lobe**: Main AI coordination and LLM interaction
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `6c8953d33ece` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f2aba180046b` · [字段定义](../../DATASET.md)*

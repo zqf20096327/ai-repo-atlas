@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/xiaoxiath/ai-agent-engineering) · [官网](https://xiaoxiath.github.io/ai-agent-engineering/) · 个人维护 · 中文 README
 
-**面向工程师与架构师的 AI Agent 生产工程开源电子书**
+**给一线工程师的开源 AI Agent 生产工程书（中文为主）**
 
-开源电子书（6 部分 14 章 + 4 篇附录），围绕 Model + Harness + Control Plane 公式讲解 Agent 生产工程，覆盖上下文管理、多 Agent 编排、安全评测、观测与开放协议栈（MCP/A2A 等）。全书配 36 张 SVG 图，正文引用均附一手出处。code-examples/ 提供零第三方运行时依赖的 TypeScript 参考 Harness 与 27 项自动化测试，及个人助理模板；远端 MicroVM、分布式集群与在线 LLM 接入需自行对接外部基础设施。
+开源电子书《AI Agent 工程（第 2 版）》，约 17 万汉字、16 章 + 5 附录，提出 Model + Harness + Control Plane 三层工程框架，覆盖上下文管理、安全审批、持久执行、评估、网关与协议栈等主题。配套 code-examples/ 提供 25,000+ 行零第三方运行时依赖的 TypeScript 参考工程、85 项测试与 12 项合规套件，可用离线基准自行验证书中数字；正文与代码由脚本逐字节比对，CI 全链路门禁校验。面向首次构建 Agent 的工程师、上生产环境的架构师与平台集成团队。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 6 大部分 14 章 + 4 篇附录，覆盖 Harness、控制面、安全评测与协议栈
-- code-examples/ 提供零第三方运行时依赖的 TypeScript 参考 Harness 与 27 项自动化测试
-- 36 张原生矢量 SVG 图，兼容 GitHub 亮/暗主题
-- 论文结论、协议版本与基准数据附一手公开链接
+- 16 章 + 5 附录约 17 万汉字，按角色提供阅读路线
+- 配套 25,000+ 行零第三方运行时依赖 TypeScript 参考工程与 85 项测试
+- 20 题 × 5 次离线 Harness 对照基准，无需 API Key
+- 提供中英文浏览器互动实验室与纯矢量 PDF 下载
 
 ## 适用场景
 
-- 首次构建 Agent 时按推荐路线学习单会话闭环
-- 把 Agent 系统推上生产前对照架构师章节与附录 C 检查清单
-- 为平台与协议集成团队了解 MCP/A2A 等协议协同
-- 用 local-first-assistant 模板搭建本地个人工程助理
+- 首次构建 Agent 前系统学习 Harness 与安全边界设计
+- 准备把 Agent 推上生产环境时按检查清单自查
+- 平台团队对照 MCP/A2A 等协议栈做集成参考
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: 一本面向一线软件工程师与架构师的 **AI Agent 生产工程开源电子书**（旧版归档于 tag `v1-2026-03`）。全书围绕核心公式展开：
-> L22: - **代码可实测**：code-examples/ 提供零第三方运行时依赖的 TypeScript 参考 Harness、**27 项自动化测试**（含真实 loopback HTTP MCP Server 与 3 个端到端案例
+> L13: 一本写给一线软件工程师与架构师的 **AI Agent 生产工程开源书**（第 1 版归档于 tag `v1-2026-03`）。
+> L60: - **系统化的三层工程体系**：**6 大部分 16 章 + 5 篇附录**（约 17 万汉字），覆盖单会话 Harness 与运行中双队列引导、KV Cache 与模型选型经济学（*Cost per Solved Task*）
+> L103: 书籍正文与图表采用 CC BY-NC-SA 4.0，配套代码 `code-examples/` 采用 MIT。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `14c6122c4f3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fcc547b9834c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Liu-Bot24/pure-translate) · [官网](https://blog.liu-qi.cn/tools/) · 个人维护 · 中文 README
 
-**浏览器网页双语翻译扩展：免配置免费翻译当前页面**
+**简洁版沉浸式翻译浏览器扩展，专注网页双语翻译**
 
-Chrome 与 Edge 的网页翻译扩展（Manifest V3），提供整页翻译、双语对照、选中翻译、输入框翻译、悬停翻译与划词浮窗等交互方式，保留原页排版并支持滚动随译。内置 Google 与微软翻译可免配置使用；也可配置 OpenAI 兼容、Anthropic 兼容、DeepL/DeepLX 接口，支持模型池与多 API Key 轮换，并按功能分别指定模型。不做视频与 PDF 翻译，无账号系统。
+Chrome/Edge 浏览器扩展，提供整页翻译（Alt+A）、双语对照（Alt+W）、选中翻译、输入框翻译、悬停翻译与图片翻译；保留原页排版，滚动即译。翻译后端内置 Google 与微软翻译免配置可用，也可自行配置 OpenAI 兼容、Anthropic 兼容、DeepL/DeepLX 接口，支持模型池故障切换、多 API Key 轮换与按功能选模型。不做视频和 PDF 翻译，无账号系统，提供译文缓存与用量统计。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Chrome 与 Edge 的网页翻译扩展（Manifest V3），提供整页翻译、�
 
 ## 能力要点
 
-- 整页/选中/输入框/悬停多种翻译入口与双语对照切换
-- 内置 Google 与微软翻译，装好即可免费用
-- 支持 OpenAI 兼容、Anthropic 兼容、DeepL/DeepLX 多种接口
-- 模型池故障切换、多 API Key 轮换与用量统计
+- 整页/双语/选中/输入框/悬停/图片六种翻译方式
+- 内置 Google 与微软翻译免配置，接口出错自动切换
+- 支持 OpenAI 兼容、Anthropic 兼容、DeepL 与 DeepLX 接口，模型池与多 Key 轮换
+- 按网站定制模型、语言、风格与翻译范围
 
 ## 适用场景
 
 - 阅读外文网页时整页双语对照翻译
-- 在网页输入框里写完直接换成译文
-- 为不同网站配置不同的翻译模型与风格
+- 写邮件或填表时在输入框直接翻译
+- 配置自己的模型 API 获得更讲究的翻译风格
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Chrome 与 Edge 的网页翻译扩展（Manifest V3），提供整页翻译、�
 ## 证据(README 行号)
 
 > L15: Chrome 和 Edge 上简洁版的“沉浸式翻译”。不臃肿，只把心思花在你正在读的网页上。
-> L48: - **多种接口**：支持 OpenAI 兼容、Anthropic 兼容、DeepL 和 DeepLX。
+> L30: - **整页翻译**：按 `Alt+A` 或在右键菜单里一键翻译，再按一次恢复原文。
+> L49: - **多种接口**：支持 OpenAI 兼容、Anthropic 兼容、DeepL 和 DeepLX。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `000044a78de5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6cecbea4dc63` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · 推送 2026-12-17 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
 
-**LLM 驱动 GUI computer-use 的论文与库策展清单**
+**LLM 驱动 GUI 自动化的论文与库精选清单**
 
-由个人维护的精选清单，收录与 LLM 操作图形界面（computer use）相关的资源，分为 Demos、Frameworks、Papers、Talks 四部分。框架条目涵盖 macOS 语音/视觉代理、Windows 计算机使用代理、iPhone 硬件代理、浏览器自动化等；论文条目覆盖 2023-2026 年间的基准（OSWorld、ClawBench）、模型（CogAgent、Ferret-UI）与训练方法（WebRL）等。README 自述立场鲜明、重质不重量，不提供安装或运行方式。
+以清单形式收录 LLM 操控计算机 GUI 相关的资源：框架部分以表格列出 27 个项目，含 GitHub 星数、目标平台、接口方式（MCP/CLI/HTTP）、运行环境与方法（a11y/DOM/pixel/OCR）及许可证；论文部分收录 13 篇计算机使用代理（computer-use agents）方向的论文，含日期、引用数、代码与作者机构，另附 Talks 栏目。定位为精选（quality vs quantity）而非穷举，面向检索该领域资源的研究者与开发者。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 按 Demos/Frameworks/Papers/Talks 四类组织条目
-- 收录学术机构（Stanford、Tsinghua、UBC、HKU 等）与企业（Microsoft、Apple、Anthropic）的论文
-- 框架条目标注许可证与运行平台（macOS/Windows/iOS 等）
+- 27 个 GUI 自动化框架的结构化对比表（平台/接口/许可证）
+- 13 篇 computer-use 方向论文清单，含代码与项目链接
+- 覆盖桌面、移动（iOS/Android/HarmonyOS）、浏览器多平台
 
 ## 适用场景
 
-- 查找 LLM 驱动 GUI 自动化的开源框架与代理项目
-- 按时间线了解 computer-use 领域的论文脉络
-- 为 RPA 或 GUI agent 选型调研候选工具
+- 调研 GUI 代理领域的论文与开源框架
+- 按平台或接口方式（MCP/CLI）筛选自动化工具
+- 为计算机使用代理研究寻找基线与代码实现
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`GUI 自动化` `精选清单` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: # Awesome Computer Use
 > L2: Curated list of papers + libraries related to computer GUI use via LLMs.\
-> L10: ## Frameworks
+> L5: ## Frameworks
+> L40: ## Papers
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `54fa50e04f59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9faf556c84c2` · [字段定义](../../DATASET.md)*

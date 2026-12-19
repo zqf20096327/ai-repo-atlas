@@ -2,9 +2,9 @@
 
 ⭐ 27 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fluyeporlaweb/ai-agent-tools) · [官网](https://fluyeporlaweb.com) · 组织维护
 
-**面向营销团队的 AI agent 工具策展清单**
+**面向营销团队的 AI agent 开源工具目录（304 条）**
 
-由 fluyeporlaweb 维护的 awesome 型目录，收录面向营销与增长团队的开源 AI agent 工具，按协议标准、agent 框架与 SDK、编码 agent 与 IDE、MCP SDK 与注册表、MCP 服务器等章节组织。每条目附一行描述与链接，链接每周核查；带 affiliate 标记的推广链接单独标注。覆盖 LangChain、MCP 生态、Claude Code 等条目，支持英文与西班牙文双语。
+由 fluyeporlaweb 维护的策展目录，收录 304 个开源 AI agent、agent skills、MCP server 及工具，按 16 个类别组织，面向技术与增长团队。覆盖协议标准（MCP/A2A/AG-UI）、agent 框架、编码 agent 与 IDE、MCP SDK 与注册表等。每条附单行描述与可用链接，链接每周检查，部分条目使用标注为 affiliate 的推广链接。提供英文与西班牙文版本，采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按章节组织的开源 agent 工具目录：框架/编码 agent/MCP 服务器等
-- 收录 MCP 协议规范与十余种官方 MCP SDK 条目
-- 链接每周核查，条目附一行描述
-- 提供英文与西班牙文双语版本
+- 304 条经链接检查的条目，按 16 个类别组织
+- 覆盖 MCP、A2A、AG-UI、llms.txt 等开放协议
+- 每周检查链接，条目附单行描述
+- 英文与西班牙文双语
 
 ## 适用场景
 
-- 为营销与增长团队挑选合适的 agent 框架或工作流工具
-- 查找某类服务的官方 MCP 服务器接入入口
-- 了解 MCP/Agent Skills 等协议与标准生态
+- 为 Claude Code、Cursor 等 MCP 客户端查找可用的 MCP server 与 agent skills
+- 选型 agent 编排框架（LangGraph、CrewAI 等）
+- 查找营销与增长场景的开源工具（获客、SEO）
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **A curated directory of open-source AI agent tools** for marketing and technical growth teams: **agent frameworks**
-> L18: This is a curated awesome list of **open-source AI agent tools for marketing and growth teams**: frameworks and SDK
+> L5: **A curated directory of open-source AI agents, agent skills, MCP servers and tools** for technical and growth teams
+> L15: ai-agent-tools is a curated, link-checked directory of 304 open source AI agents, agent skills, MCP servers and too
+> L21: This is a curated awesome list of **open-source AI agent tools for marketing and growth teams**: frameworks and SDK
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `605e92423076` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `22f6506ba3cd` · [字段定义](../../DATASET.md)*

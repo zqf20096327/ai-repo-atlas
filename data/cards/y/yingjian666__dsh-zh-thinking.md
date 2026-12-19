@@ -2,9 +2,9 @@
 
 ⭐ 27 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yingjian666/dsh-zh-thinking) · 个人维护 · 中文 README
 
-**DeepSeek Harness 宿主插件：强制 Agent 思维链全程使用简体中文**
+**让 DeepSeek Harness Agent 思维链保持简体中文的插件**
 
-面向 DeepSeek Harness (DSH) 的宿主插件：启动时通过 ctx.systemPrompt.section() 在系统提示词 persona 段之后注入一段「必须用简体中文思考」的规则，作用于推理模型的思维链、规划、工具调用推理与自我审查，防止工具返回英文内容后思考语言漂移为英文；最终回答语言不强制。零外部依赖、零配置，单文件实现，插件卸载时自动移除注册段。提供 DSH Desktop GUI 安装（GitHub 来源/.tgz）与 CLI 两种途径，兼容内核 0.1.1-rc.1 至 0.2.0-rc.2。作者声明为个人学习性质尝试，不承诺持续维护。
+DeepSeek Harness（DSH）的宿主插件：启动时调用 systemPrompt.section() 往系统提示词注册一段「用简体中文思考」的规则，约束思维链、规划、工具调用推理与自我审查使用中文，缓解工具返回英文内容导致的语言漂移。全文 73 行、零外部依赖，支持 DSH Desktop 图形安装、本地目录 link、.tgz 文件三种安装途径，并给出各内核版本的兼容性实测清单。作者声明为个人学习项目，不承诺持续维护。
 
 ## 筛选速览
 
@@ -13,22 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 向系统提示词注入中文思考规则，作用于链式推理/规划/工具调用推理
-- 零外部依赖，仅使用 cordis 运行时注入的 ctx，任意本地目录挂载可加载
-- 兼容 DSH 内核 0.1.1-rc.1 至 0.2.0-rc.2，含真实内核冒烟测试
-- 插件卸载/上下文停止时自动回收注册的提示词段
+- 通过 systemPrompt.section() 注入中文思考约束（order 20，persona 之后）
+- 零依赖、单文件实现（lib/index.js 73 行），便于安装前审查
+- 支持 GitHub / 本地目录 / .tgz 三种安装途径
+- 记录各 DSH 内核版本（0.1.1 至 0.2.2-rc.x）的兼容状态
 
 ## 适用场景
 
-- DSH Agent 工具返回英文内容后思考切到英文，需要保持中文思维链
-- 让 DeepSeek 推理模型的规划与工具推理过程稳定输出简体中文
+- 长会话中防止 Agent 思维链漂移成英文
+- 希望可读性：让模型思考过程以中文呈现
+- 不想修改 AGENTS.md 而走 systemPrompt 独立注入通道
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: 让 DeepSeek Harness 里 Agent 的**内部思考过程**——思维链（chain-of-thought）、逐步规划、工具调用前后的推理、自我审查——始终使用**简体中文**的宿主插件（host plugin）。
-> L230: DSH 把每条请求的系统提示词由一个 `systemPrompt` 注册表拼装。本插件在启动时调用 `ctx.systemPrompt.section(...)`，往提示词里插入一段「必须用简体中文思考」的规则（放在 perso
+> L24: 让 DeepSeek Harness 里 Agent 的**内部思考过程**——思维链（chain-of-thought）、逐步规划、工具调用前后的推理、自我审查——始终使用**简体中文**的宿主插件（host plugin）。
+> L42: ## 快速安装（DSH Desktop 4.1+）
+> L91: - 生命周期自动回收：插件卸载 / 上下文停止时干净地移除注册的 section
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e9a30efba664` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cccb8562f9da` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ThalesGroup/agilab) · [官网](https://thalesgroup.github.io/agilab) · 组织维护
 
-**面向 AI/ML 工程的可复现工作台：笔记本转可执行应用**
+**AI/ML 工程的可复现工作台：把 notebook 变成可验证应用**
 
-由 Thales 维护的开源 AI/ML 工程平台，把 notebook 和脚本转换为可执行、可移植、带运行证据的应用。机制包括：本地 agent（Tokki 协调）读取笔记本并生成应用、构建前依赖与输入预检、在独立进程中重放持久化 workflow 并要求 JSON 结果一致、保存 run_manifest.json 证据与可恢复的构建检查点；提供稳定 agi-core 导出运行时、可选 MLflow 跟踪、本地或分布式执行，以及 MCP 入口（agilab-mcp）与 agent 运行校验。限制：验证证明结果一致性而非科学正确性，仍需人工审查。
+AGILAB 将 notebook 与脚本转换为可执行、可移植的项目，通过稳定的 agi-core 运行时交接，可选 MLflow 跟踪，并支持本地与分布式执行。内置 notebook-to-app 自动构建流程：本地 agent 经配置的 provider 读取 notebook 并生成应用，构建前运行前置检查，构建后验证执行结果与导入工作流的一致性，失败的构建可从检查点恢复而无需再次调用 provider。构建凭据与 notebook 不上传公共 Space。面向需要可复现实验与证据链的 ML 工程场景。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 笔记本自动转换为带验证的应用（执行/新结果/启动/交互四类检查）
-- 构建前 --check 预检依赖与输入，避免消耗 provider 调用
-- 持久化 workflow 在独立进程重放并要求结果一致，不符即失败
-- 稳定 agi-core 导出运行时与 MCP agent 入口及运行校验
+- notebook-to-app 自动构建：前置检查、执行验证、工作流导入一致性校验
+- 失败构建的检查点恢复，无需重复调用 provider
+- 稳定的 agi-core 交接运行时，导出项目可独立运行
+- 提供 MCP 入口 agilab-mcp 与 agent run 校验命令
 
 ## 适用场景
 
-- 把探索性 ML 笔记本转成可复现、可移植的应用
-- 在进入重量级跟踪/集群平台前先让 ML 工作可重放
-- 通过 MCP 客户端让 agent 在安全边界内使用 AGILAB 工具
+- 把探索性 notebook 转成可复现、可交接的应用
+- 本地实验升级到分布式 worker 或集群执行前固化证据
+- 通过 MCP 客户端接入 AGILAB 的 agent 工作流
 
 ## 场景标签
 
-`MLOps` `科研工具` · 领域:学习与行业
+`工作流自动化` `MLOps` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: AGILAB is an anti-lock-in reproducibility workbench for AI/ML engineering.
-> L4: It turns notebooks and scripts into executable, portable, evidence-backed apps
-> L5: with a stable `agi-core` handoff, optional MLflow tracking, and local or
-> L213: That is the center of gravity: make exploratory ML work replayable before
+> L218: The stable `agi-core` runtime is the smallest supported handoff surface:
+> L224: For MCP clients, start `agilab-mcp` and call `agent_quickstart` first. It is
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `8883f78847ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0a14f7efa177` · [字段定义](../../DATASET.md)*

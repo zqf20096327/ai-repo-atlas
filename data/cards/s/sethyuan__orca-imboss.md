@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/sethyuan/orca-imboss) · [官网](https://orca-studio.com/imboss/) · 个人维护 · 中文 README
 
-**单人公司 AI 团队桌面应用：聊天指挥 AI 员工协作完成工作**
+**聊天窗口里用 AI 员工组建一人公司的桌面应用**
 
-Electron 桌面应用，用户与内置 Assistant（编排者）对话，Assistant 拆解任务、招募带角色/人设/模型/技能/MCP 服务器的 AI 员工，在任务群聊中分工协作并交付成果。支持 OpenAI 兼容、Anthropic、Google 等多家模型供应商，可接入 WeChat/QQ/Telegram 消息桥接、定时任务与本地 Mini Apps。数据全部本地存放于 ~/.imboss，支持远程后端模式（Node.js + gRPC）。构建需 Node.js >= 22、pnpm 及原生模块编译工具链。
+Electron 桌面应用，用户与一个充当幕僚长的 AI Assistant 对话，由它拆解任务、招募带角色/persona 的 AI Employees、开任务群聊并汇报结果。每个员工可配置独立模型、skills、MCP 服务器与定时任务；支持 Anthropic/OpenAI 兼容等多类 API、微信/QQ/Telegram 桥接、本地 HTTP API、远程 Node.js 后端模式（gRPC，单客户端限制）与 GitHub Releases 自动更新。数据存于 ~/.imboss，基于 better-sqlite3 与 Pi SDK。需 Node.js >= 22 与 pnpm 源码运行。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ Electron 桌面应用，用户与内置 Assistant（编排者）对话，Assista
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Assistant 自动拆解任务、招募并调度 AI 员工在群聊协作
-- 每个员工可独立配置模型、思考等级、技能与 MCP 服务器
-- WeChat/QQ/Telegram 消息桥接与 cron 定时任务
-- 远程模式：后端以 Node.js 包运行，桌面端经 gRPC 连接
+- Assistant 编排任务：拆解、招募员工、开群聊、分配与汇报
+- 员工可配置独立模型、thinking level、skills 与 MCP 服务器
+- 桥接微信/QQ/Telegram，可从手机收发任务
+- 支持远程后端模式（gRPC + token）与本地 HTTP API 驱动
 
 ## 适用场景
 
-- 用对话让 AI 团队完成研究、写作、执行命令等交付物
-- 通过手机上的微信/QQ/Telegram 远程指挥 AI 团队
-- 在服务器上运行后端、本地桌面连接的部署方式
+- 一个人用多个 AI 员工分工完成研究与写作任务
+- 把任务派到微信/Telegram，在手机上跟进进度
+- 通过 cron 定时任务让员工自动产出日报或巡检
 
 ## 场景标签
 
-`多智能体` `聊天机器人` · 领域:Agent 开发
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c6b466087b7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb9ec4583a2d` · [字段定义](../../DATASET.md)*

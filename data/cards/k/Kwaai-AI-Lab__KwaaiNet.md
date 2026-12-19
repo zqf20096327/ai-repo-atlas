@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Kwaai-AI-Lab/KwaaiNet) · [官网](https://www.kwaai.org) · 组织维护
 
-**面向开发者与研究者的去中心化 AI 节点架构（Layer 8 信任与智能层）**
+**让个人设备成为去中心化 AI 网络节点的基础设施**
 
-由 Kwaai 基金会（501(c)(3) 非营利）构建的去中心化 AI 节点架构：每个节点包含加密身份与可验证凭证的去中心化信任图、跨异构 CPU/GPU 的 Petals 式模型分片共享算力、通过 Ollama 贡献整模型推理、VPU 式多租户知识存储（VPK，存储节点只持有不透明向量）、本地优先 RAG 与知识图谱，以及基于意图的 P2P 路由。对外提供 OpenAI 兼容的 chat-completion HTTP API。以 Rust CLI 形式分发，提供 shell/PowerShell/Homebrew/Nix/cargo 安装方式。当前版本 v0.6.8（< v1.0 预发布阶段），Apple Silicon 上分片路径 Metal 解码慢于 CPU，仅通过 Ollama 贡献整模型。
+Kwaai Foundation 开发的去中心化节点软件（kwaainet CLI 与守护进程）：设备安装后成为 KwaaiNet 网络节点，通过 Petals 式分块切片在多台异构 CPU/CUDA/Apple Silicon 机器间共同承载大模型，或经 Ollama 提供整模型推理；对应用暴露 OpenAI 兼容的 chat-completion HTTP API。节点附带 Ed25519 身份与可验证凭证构成的信任图、VPK 多租户知识存储与本地优先 RAG。提供 shell/PowerShell 安装器、brew、cargo、Nix 等安装途径，支持 macOS/Linux/Windows 与 RISC-V 交叉编译。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Petals 式模型分片在多台机器间共享单一超大模型（CPU 与 CUDA）
-- 节点通过 /kwaai/ollama-proxy/1.0.0 协议以 Ollama 贡献整模型推理
-- VPK 多租户知识存储：存储节点只持有不透明向量，不接收文档
-- Ed25519 身份、W3C 可验证凭证与本地时间衰减信任分，无中心信任注册表
+- Petals 式分块切片在 CPU、CUDA 与 Apple Silicon (MLX) 上池化单个超大模型
+- 通过 Ollama 在所有平台贡献整模型推理，注册 /kwaai/ollama-proxy 协议
+- OpenAI 兼容的 /v1/chat/completions 本地端点
+- Ed25519 身份、W3C 可验证凭证与本地信任评分的去中心化信任图
 
 ## 适用场景
 
-- 运行自有节点并通过 OpenAI 兼容 API 发起 chat-completion 请求
-- 将本机 CPU/GPU 算力贡献给网络做分片或整模型推理
-- 社区自持、自治理地运行智能 agent 基础设施
+- 把闲置的个人设备接入网络贡献 LLM 算力
+- 自托管社区拥有的智能体基础设施而不租用闭源平台
+- 对本地文档做本地优先的 RAG 与知识图谱检索
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: - **Shared LLM compute** over heterogeneous CPUs/GPUs. Petals-style **block sharding** pools a single oversized mode
-> L31: `/kwaai/ollama-proxy/1.0.0` protocol on every platform, so installing Ollama and pulling a model
-> L249: curl http://localhost:11435/v1/chat/completions \
-> L76: This quickstart shows how to install the native Rust CLI, start a node, and send a simple chat-completion request a
+> L4: KwaaiNet is a decentralized AI node architecture for **Layer 8** — the trust and intelligence layer above the tradit
+> L11: - **Shared LLM compute** over heterogeneous CPUs/GPUs. Petals-style **block sharding** pools a single oversized mod
+> L16: From an app's point of view, KwaaiNet looks like a familiar chat-completion style HTTP API. Under the hood, it is a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `5889ecbef70b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `441391612ddd` · [字段定义](../../DATASET.md)*

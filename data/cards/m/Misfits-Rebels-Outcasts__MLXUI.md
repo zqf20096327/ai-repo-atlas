@@ -2,9 +2,9 @@
 
 ⭐ 25 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Misfits-Rebels-Outcasts/MLXUI) · [官网](https://connectcode.net/mlxui_local_llm_ai_browser.html) · 组织维护
 
-**Apple Silicon 上的 MLX 本地模型浏览与运行界面**
+**在 Apple Silicon Mac 上可视化浏览、安装与运行 MLX 本地模型的桌面应用**
 
-用 Swift/SwiftUI 编写的原生 macOS 应用，封装 mlx-swift 与 mlx-libraries，让用户在图形界面中浏览、一键下载并运行 Hugging Face mlx-community 的本地模型，按 Chat/Vision/OCR/ASR/TTS/Embeddings 等类型提供专用 Run UI。支持以编号列表编写的 .cat AI 工作流（Pipeline Runner），内置本地服务器在 127.0.0.1:1212 提供 OpenAI/Claude/Codex 三种接口供同机应用调用。仅限 Apple Silicon Mac，通过 Mac App Store 分发，也可从源码构建。
+基于 SwiftUI 与 mlx-swift 的原生 macOS 应用，为 MLX 模型提供图形化界面：从 Hugging Face mlx-community 精选目录一键下载模型，并按模型类型提供专属运行界面（聊天、ASR 转写、TTS、OCR 等）。内置 mlx-workflow 文本化 AI 工作流，以编号列表描述 DAG 管道并由 Pipeline Runner 执行，全部在本地运行。无模型时聊天页提供下载指引；面向不想使用终端的 Mac 用户。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- ml-community 模型目录一键下载，按模型类型提供专用运行界面
-- 可读的编号列表式 .cat AI 工作流（Pipeline Runner）
-- 本地服务器暴露 /v1/chat/completions、/v1/messages、/v1/responses 三种接口
-- 内存准入检查、prompt cache、仅回环监听的服务器设计
+- 浏览/按硬件筛选/一键下载 mlx-community 模型目录，每类模型有专属 Run UI
+- mlx-workflow：编号列表形式描述本地模型 DAG 管道，可用 git diff
+- 聊天模型可调用已安装的专用模型作为工具（转写、OCR、生图、深度估计等）
+- 支持 Redact 隐私脱敏、Align 强制对齐出字幕（CSV/SRT/WebVTT）等模型行
 
 ## 适用场景
 
-- 在 Mac 上不碰终端即可下载和运行本地 LLM/语音/视觉模型
-- 把多个本地模型串成自动化工作流（转录→总结→保存）
-- 让 Xcode、Claude Code、Codex 等同机工具直接使用本地模型
+- 不打开终端即可在 Mac 上试用本地 MLX 模型
+- 把每周重复的本地任务（转写→摘要→保存）固化为一键工作流
+- 为音频生成字幕或对转录做词级对齐
+- 本地文本脱敏后再交给其他工具处理
 
 ## 场景标签
 
-`工作流自动化` `推理引擎` `AI 助手` · 领域:效率与自动化
+`工作流自动化` `语音识别` `语音合成` `OCR` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: MLXUI is the **SwiftUI user interface layer for MLX models** — a native macOS app built on
-> L16: run local AI models on Apple Silicon. It ships a curated catalog of MLX-optimized models
-> L34: install with a click, and run each model in a purpose-built interface — chat for LLMs,
+> L32: MLXUI replaces all of that with a single app. Browse by category (Chat & Text, Vision,
+> L76: MLXUI runs these readable `.cat` workflows through its **Pipeline Runner**, so the models you
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `53c9ae161453` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d0fe81334547` · [字段定义](../../DATASET.md)*

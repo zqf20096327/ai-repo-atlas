@@ -2,9 +2,9 @@
 
 ⭐ 26 · TeX · 推送 2026-12-07 · [GitHub](https://github.com/muhammadibrahim313/btaji-crew-research-lab) · [官网](https://www.youtube.com/playlist?list=PLJPlXj5tLhiE) · 个人维护
 
-**面向学生的机器学习研究入门课程系列（含视频/幻灯/笔记）**
+**面向学生的 ML/AI 科研入门系列课程与资料库**
 
-由 BTAJI Crew 社区维护的免费研究入门教学系列仓库：以编号课程（Session 01-06 及 LaTeX 专题）教初学者如何读论文、找研究空白、构建研究问题、规划论文结构、跑实验和发表成果。每节课提供录像、幻灯片、笔记、讨论的论文示例和练习任务；仓库按课程文件夹组织内容。由两位 Kaggle 获奖者主持，通过 YouTube 播放列表、WhatsApp 社区发布，后续课程持续更新中。
+社区主导的免费研究方法系列，面向想从读论文进阶到发表首篇论文的学生。内容按 6+ 个场次组织，涵盖研究思维、论文阅读、发现与验证研究空白、文献综述、论文结构与实验规划、LaTeX 写作、跑首个实验、预印本与期刊投稿流程等。每场提供录播视频、幻灯片、笔记、讨论的论文与练习任务，通过 YouTube 播放列表发布，仓库按编号文件夹存放资料。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 6+ 节课程覆盖从读论文到发表全流程（读论文/找空白/规划/实验/出版）
-- 每节课提供录像、幻灯片、笔记、论文示例与练习任务
-- 专题课覆盖 LaTeX、Google Scholar、AI sweep、避免掠夺性期刊等实操内容
+- 6+ 个场次覆盖从读论文到投稿发表的完整流程
+- 每场附录播视频、幻灯片（PDF/PPTX）、笔记与练习任务
+- 含 LaTeX/Overleaf 志愿者加场与 Google Scholar 检索、AI sweep 等实操内容
+- 通过 WhatsApp 社区、YouTube 频道同步运营
 
 ## 适用场景
 
-- 作为初学者系统学习如何做机器学习研究
-- 按顺序跟练每节课的任务，从读论文过渡到写出第一篇论文
-- 了解论文结构、实验规划与投稿发表流程
+- 作为学生系统学习如何读论文、找研究空白
+- 准备撰写并发表第一篇研究论文
+- 学习 LaTeX 论文排版与实验设计基础
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`科研工具` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: A free, beginner-friendly research series for students who want to move from reading papers to finding gaps, asking 
 > L18: BTAJI Crew Research Lab is a community-led series on how to do research in machine learning, AI, and data science.
+> L49: |01|**What Research Is and How to Read a Paper**|Research mindset, paper reading, limitations vs gaps|21 Jun 2026|V
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `589ac0837ae4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `22c784b8c7b8` · [字段定义](../../DATASET.md)*

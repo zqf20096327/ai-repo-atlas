@@ -1,10 +1,10 @@
 # 2witstudios/PurePoint
 
-⭐ 27 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
+⭐ 27 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 个人维护
 
-**macOS 上并行管理多个编码 agent 的终端工作区**
+**编码 agent 多路复用器：工作区+CLI+远程操控**
 
-面向 macOS 的 agent-first 编码工作区：以终端为命令中心，在隔离的 git worktree 中并行运行 Claude Code、Codex、OpenCode 等编码 agent，实时查看每个 agent 的分屏终端会话与逐文件 diff，可中途接管或终止。附带 `pu` CLI（21 个命令，支持 --json）实现 spawn/status/swarm/定时任务/事件触发等管理，桌面端仅限 macOS，daemon 与 CLI 也可跑在 Linux 服务器，另有 iPhone/iPad 远程查看应用。项目自述为早期活跃开发状态。
+面向编码 agent 的多路复用桌面应用与 CLI：在一个工作区内以窗格/标签页容纳 agent 聊天、终端、文件编辑器、diff 与浏览器；按任务创建嵌套 git worktree 与堆叠 PR，提供 pu 命令行以 JSON 输出和持久回执驱动 agent、worktree 与浏览器；支持 SSH 接入远程机器、iPhone/iPad 远程查看与应答、定时与触发器运行 agent 集群。无托管模型与账号，使用用户已登录的 agent 程序；桌面应用目前运行于 macOS 与 Windows，daemon/CLI 另支持 Linux 服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 10 个 agent 流式运行于 10 个隔离 worktree，实时 diff 与可中断接管
-- `pu` CLI 提供 21 个命令（spawn/swarm/schedule/trigger/grid 等）并支持 --json
-- 可运行 Claude Code、Codex、OpenCode 等不同 agent
-- 支持 swarm 多 agent 扇出与定时调度
+- 单工作区多窗格容纳 agent 聊天、终端、文件、diff 与浏览器
+- 嵌套 git worktree 工作流与父子分支堆叠 PR
+- pu CLI 全命令支持 --json，发送带持久回执可等待
+- SSH 连接远程机器，iPhone/iPad 一次配对码远程操控
 
 ## 适用场景
 
-- 并行派发多个编码任务并逐个监督改动
-- 在一个界面里切换查看各 agent 的终端输出与 diff
-- 定时或事件触发方式自动运行 agent 任务
+- 为多个编码任务并行分配独立 worktree 和 agent
+- 从手机远程查看、批准和答复长时间运行的 agent
+- 在 Linux 服务器上定时跑 agent 集群过夜任务
+- 在一个界面里同时盯 Claude Code、Codex 等已付费 agent
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: Your attention is the bottleneck. Other platforms run headless agents in parallel — you get results, but you can't 
-> L17: A terminal at your home directory where you run Claude Code, Codex, or OpenCode — whichever fits the job. Browse yo
-> L21: **02 — A terminal built for agents.**
+> L3: **The multiplexer for coding agents.**
+> L38: `pu` drives the same agents, worktrees, panes and browser you see in the app. Every command can print JSON, and sen
+> L75: PurePoint's chat layer is open source as a Rust crate, BYO Agent Kit. It gives your app one conversation model for 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f49db0fc395f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bfe921d8e3da` · [字段定义](../../DATASET.md)*

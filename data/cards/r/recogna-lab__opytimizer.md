@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/recogna-lab/opytimizer) · [官网](https://recogna-lab.github.io/opytimizer/) · 组织维护
 
-**面向科研实验的自然启发元启发式优化 Python 库**
+**元启发式优化算法 Python 库：求解单/多目标优化问题**
 
-提供元启发式优化算法的 Python 实现，支持单目标与多目标问题（如 NSGA-II），包含 agents、搜索空间、优化器、超启发式自适应框架、可视化等模块；可用于创建自定义优化算法、使用预设优化任务或组合不同策略。提供与 PyTorch、Scikit-Learn、Tensorflow 等的集成示例，并展示基于 cupy 的 GPU 加速优化用法。pip 安装即可使用，兼容 Python 3.6+，聚焦最小化问题。
+Opytimizer 提供元启发式优化算法的 Python 实现，支持单目标与多目标问题。内置基准测试套件（经典函数、CEC 2022、ZDT、DTLZ、WFG、ZCAT），每个问题自带标准定义域与最优值/帕累托前沿。核心机制包括可组合的函数策略、自适应超启发式框架、多目标性能指标（HV/IGD/GD 等）以及可视化模块。实验可在 CPU（NumPy）或 GPU（CuPy）后端运行，整体以最小化为目标。兼容 Python 3.8+，以 pip 包形式分发，附示例目录。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 支持单目标与多目标元启发式优化（含 NSGA-II 与 Pareto 前沿可视化）
-- 超启发式框架自动选择/生成优化策略
-- 示例集成 PyTorch、Scikit-Learn、Tensorflow 等
-- 提供基于 cupy 的 GPU 加速优化示例
+- 支持单目标与多目标优化，内置 CEC 2022、ZDT、DTLZ、WFG、ZCAT 基准套件
+- 同一实验可在 NumPy（CPU）或 CuPy（GPU）后端运行
+- 包含自适应超启发式框架，自动选择与生成优化策略
+- 提供 HV、IGD、GD 等多目标性能指标与可视化模块
 
 ## 适用场景
 
-- 科研实验中为技术选择合适参数或寻求最优解
-- 创建并复用元启发式优化算法解决单/多目标问题
-- 将优化流程与机器学习框架集成
+- 为计算实验中的算法参数选择跑元启发式优化
+- 在基准函数上复现或对比多目标优化实验
+- 用 GPU 加速批量评估种群适应度
 
 ## 场景标签
 
- · 领域:科学计算/优化算法
+ · 领域:优化算法/科研计算
 
 ## 证据(README 行号)
 
 > L10: Did you ever reach a bottleneck in your computational experiments? Are you tired of selecting suitable parameters f
-> L43: First of all. We have examples. Yes, they are commented. Just browse to `examples/`, chose your subpackage, and fol
+> L15: * Run the same experiments on CPU (NumPy) or GPU (CuPy);
+> L79: This is why we are called Opytimizer. This is the heart of heuristics, where you can find a large number of meta-he
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `833d2fcf7fa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d2cfeadfe119` · [字段定义](../../DATASET.md)*

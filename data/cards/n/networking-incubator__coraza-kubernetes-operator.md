@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/networking-incubator/coraza-kubernetes-operator) · 组织维护
 
-**Kubernetes 网关的 WAF 管理算子：声明式部署 Coraza 防火墙**
+**为 Kubernetes Gateways 提供声明式 WAF 管理的运维器**
 
-Coraza Kubernetes Operator（CKO）在 Kubernetes 集群上以声明式方式管理 Web 应用防火墙：提供 Engine、RuleSet、RuleSource、RuleData 四个 API，防火墙引擎以 Coraza 实现，挂载到 Gateway API 的 Gateway 上执行规则。规则经编译校验后由缓存服务器下发，Engine 轮询以实现运行中规则热更新。支持 Kubernetes v1.32+ 与 OpenShift v4.20+，集成方式目前仅 Istio+WASM（ingress Gateway）。仅支持 Seclang 规则，不随附规则包，规则需用户自备；RuleSet 限同命名空间。README 无 AI 相关功能描述。
+Coraza Kubernetes Operator 通过 CRD 对 Kubernetes 集群上的 Web 应用防火墙做声明式管理：用户以 Engine API 部署绑定到 Gateway 的防火墙引擎，以 RuleSet/RuleSource/RuleData API 管理 SecLang 规则与数据文件，operator 校验并组装配置后经 Envoy ECDS 下发，更新无需重启 Gateway Pod。防火墙引擎使用 Coraza，兼容 ModSecurity Seclang，当前支持 Istio ingress Gateway 与 WASM 两种集成方式，运行于 Kubernetes v1.32+ 与 OpenShift v4.20+，项目本身不打包规则。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Coraza Kubernetes Operator（CKO）在 Kubernetes 集群上以声明式方式管
 
 ## 能力要点
 
-- Engine/RuleSet/RuleSource/RuleData 四个声明式 API 管理 WAF 实例与规则
-- 以 Coraza 为防火墙引擎，兼容 ModSecurity Seclang 规则
-- 规则编译缓存下发，Engine 轮询支持运行中规则实时更新
-- 支持 Kubernetes v1.32+ / OpenShift v4.20+，集成 Istio+WASM
+- Engine/RuleSet/RuleSource/RuleData 四组 CRD 声明式管理 WAF 与规则
+- 通过 Envoy ECDS 下发配置，更新不重启 Gateway Pod
+- 兼容 ModSecurity Seclang 规则
+- 支持 Istio ingress Gateway 与 WASM 部署两种集成
 
 ## 适用场景
 
-- 在 Kubernetes Gateway 上为入口流量挂载 WAF 防护
-- 以 GitOps 方式声明式管理 Seclang 规则集并热更新
-- 在 Istio ingress Gateway 场景以 WASM 模块加载 Coraza
+- 在 Kubernetes Gateway API 入口处附加 WAF 防护
+- 用声明式 CRD 统一管理多集群防火墙规则
+- 为 Istio 网关接入 Coraza WAF 而不重启 Pod
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Coraza Kubernetes Operator（CKO）在 Kubernetes 集群上以声明式方式管
 
 ## 证据(README 行号)
 
-> L6: [Web Application Firewall (WAF)] support for [Kubernetes] [Gateways].
-> L19: [Coraza] is used as the firewall engine.
+> L14: The Coraza Kubernetes Operator (CKO) enables declarative management of [Web
+> L60: `Engine` resources select a `RuleSet` and attach the Coraza WAF to a `Gateway`.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 low · 依据 README sha `2d515e6a19e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4a2bd610ab62` · [字段定义](../../DATASET.md)*

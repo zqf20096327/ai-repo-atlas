@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/artemMprokhorov/hippograph-pro) · 个人维护
 
-**面向个人 AI agent 的自托管图式联想记忆系统**
+**自托管的个人 AI agent 图结构关联记忆系统**
 
-HippoGraph Pro 是单用户、自托管的图结构联想记忆系统，为个人 AI 助手提供跨会话、跨模型版本的记忆连续性。核心机制：扩散激活检索（嵌入 HNSW + BM25 + 重排）、情绪加权与生物式记忆衰减、后台 Sleep-Time 计算（PageRank、去重、冲突检测、快照回滚）。实体抽取用 GLiNER（零样本）+ spaCy，全程无 LLM API 调用（零 LLM 成本），支持 50+ 语言（中文用 jieba 分词）。通过 MCP 与 Claude/Gemini 等 agent 接入；README 声明不适用于企业 RAG、多租户或合规场景。
+为个人 AI agent 提供跨会话记忆的后端：以图结构存储笔记，采用扩散激活检索、情绪加权与时间衰减机制，通过 MCP 接口供 agent 读写。实体抽取与嵌入（GLiNER、BAAI/bge-m3、spaCy）全部本地运行，检索与睡眠期计算零 LLM 调用成本；支持 50+ 语言的语义搜索与混合检索。定位单用户场景，明确排除企业级多租户与通用向量检索；以 Docker 自托管部署，作者标注为研究系统。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ HippoGraph Pro 是单用户、自托管的图结构联想记忆系统，为个�
 
 ## 能力要点
 
-- 扩散激活 + 情绪加权 + 时间衰减的联想记忆图
-- 零 LLM 推理成本：GLiNER + sentence-transformers 全本地运行
-- Sleep-Time 后台计算：轻/深睡眠周期的 PageRank、去重、冲突检测与快照
-- 50+ 语言支持，中文经 jieba 分词处理
+- 扩散激活 + 情绪加权 + 衰减的图记忆检索，全部本地计算、零 LLM 成本
+- 通过 MCP 提供用户自定义记忆保护策略，锚点类别免衰减
+- 50+ 语言语义搜索，中文默认安装 jieba 分词
+- 睡眠期后台计算：PageRank、衰减、去重、社区聚类、冲突检测
 
 ## 适用场景
 
-- 让个人 AI 助手跨会话、跨模型版本记住我的偏好与历史
-- 为 agent 维持长期一致的身份与关系上下文
-- 将技能以带情绪权重的经验形式沉淀进记忆
+- 让个人 AI 助手跨会话记住我的偏好、历史与工作习惯
+- 为长期运行的 agent 维持一致的身份与关系上下文
+- 在更换底层模型后保持 agent 记忆与人格连续
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **HippoGraph Pro** is a self-hosted, graph-based associative memory system for personal AI agents — built to give A
-> L15: **Core thesis:** `model = substrate, personality = memory`. An AI agent's identity can persist across model version
+> L57: |**LLM cost**|✅ Zero — all local (GLiNER + sentence-transformers)|❌ Requires LLM API calls|
+> L133: **Protected memories don't fade.** Anchor categories are exempt from decay entirely. Protection works in three lay
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `bbe4ebb99d3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9a88d28bf50b` · [字段定义](../../DATASET.md)*

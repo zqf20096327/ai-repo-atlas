@@ -1,10 +1,10 @@
 # magicdrive/ark
 
-⭐ 26 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/magicdrive/ark) · 个人维护 · 中文 README
+⭐ 26 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/magicdrive/ark) · 组织维护
 
-**面向 AI 编码 agent 的代码智能引擎（MCP 服务器）**
+**为 AI 编码代理提供代码符号解析与调用关系图的 MCP 服务器**
 
-静态单二进制程序，解析代码仓库、抽取声明与引用、按各语言作用域规则解析引用指向，构建代码图谱并通过 MCP 协议的 21 个工具供编码 agent 查询调用关系、变更影响与符号上下文。分析 Go/TypeScript/TSX/PHP/Terraform/Rust/Java/JavaScript/Python 等，不执行仓库代码。每个答案带置信级别与未解析计数；不做类型推断，模块解析不等价于编译器。附 Claude Code/Cursor/Codex/Cline/Copilot 等客户端一键接入与仓库转储、秘密屏蔽功能。
+Ark 以单个静态二进制形式解析仓库，提取声明与引用，按各语言的作用域规则解析引用指向，并通过 MCP 将结果图提供给编码代理。代理可查询谁调用某函数、某改动影响范围、编辑前需读哪些代码，每条回答附带置信级别（exact/strong/candidate/unresolved）并统计未解析引用。支持 Go、TypeScript、Python、Java、Rust、PHP、Terraform 等 17 种语言，索引首次请求时构建并缓存到磁盘。限制：静态分析不做类型推断，接收者类型未本地写出时方法调用保持 candidate。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 21 个 MCP 工具：调用者/被调用者追踪、变更影响分析、token 预算控制的符号上下文
-- 引用解析附 exact/strong/candidate/unresolved 置信级别，歧义名返回声明列表而非静默选择
-- 静态单二进制，不执行仓库代码，无出站网络连接
-- 秘密屏蔽与 .arkignore 排除机制
+- 提供 21 个 MCP 工具：符号查找、调用关系追踪、变更影响分析、按 token 预算的聚焦上下文
+- 每条解析结果携带置信级别，歧义名称返回声明列表而非静默选择
+- 首个请求建索引，源码不变时复用，结果缓存于磁盘（多语言性能数据在 README 中列出）
+- 不执行仓库代码、不发起外联网络连接，路径限制在服务根目录内
 
 ## 适用场景
 
-- 让编码 agent 在大仓库中查函数调用关系与变更影响范围
-- 编辑前为 agent 提供聚焦的符号级上下文而非整文件
-- 将仓库结构转储为单文本供 agent 阅读
+- 让编码代理在大仓库中按符号与调用关系导航，而非全文搜索
+- 修改函数前查询其调用者与被调用者的影响面
+- 编辑前让代理只读取相关符号的聚焦上下文以节省上下文预算
 
 ## 场景标签
 
- · 领域:开发工具/代码智能
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L10: what each reference points to, and serves the resulting graph to coding
+> L9: Ark parses a repository, extracts its declarations and references, resolves
 > L11: agents over the Model Context Protocol.
-> L81: `setup` adds Ark's entry to the client's MCP configuration and leaves every
+> L143: Ark's MCP server provides 21 tools. Reference with parameters and examples:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `43a6a7b8e426` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `3e194c34bc56` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/jamjet-labs/jamjet) · [官网](https://jamjet.dev) · 组织维护
 
-**AI agent 运行时安全层：拦截危险工具调用、审批、预算与审计**
+**AI agent 工具调用安全层：拦截、审批、预算、审计、回放**
 
-面向 agent 开发者的运行时治理组件，置于 Claude Code、OpenAI Agents SDK、MCP 客户端、LangChain、Spring AI 等框架之下：用统一 policy.yaml 在运行时拦截不安全工具调用、对高风险动作暂停等待人工审批、按 agent/run/project 限额预算，输出 JSONL 审计日志，并支持从检查点恢复崩溃运行。底层为事件溯源的持久执行引擎，含会话记忆、多 agent 编排、评测与部署。提供 Python/Java/TypeScript SDK 与多种适配器；Java 运行时需 Java 21。
+位于 agent 框架之下的运行时控制平面：以一份 policy.yaml 在工具调用发生前执行策略——按模式拦截危险调用（删除、支付、文件写入）、将风险动作挂起等待人工审批、按事件日志统计并施加 token/美元上限、记录哈希链签名的审计日志，并支持从检查点恢复崩溃的运行。通过适配器接入 Claude Code hook、MCP 客户端、OpenAI Agents SDK、LangChain、Spring AI 等，Python/TypeScript/Java SDK 分发，默认 SQLite 存储，Postgres 存储为预览。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一 policy.yaml 在运行时拦截/审批工具调用，适配 Claude Code hook、MCP shim、OpenAI guardrail 等多端
-- 持久化执行：事件日志、检查点、崩溃后恢复与确定性重放
-- 按 agent/run/project 的预算上限与 JSONL 审计日志
-- 配套 Engram 记忆层（Rust crate / MCP server / Python 库 / Spring AI ChatMemoryRepository）
+- 一份 policy.yaml 跨 hooks、MCP 网关与多语言 SDK 统一生效
+- 带签名与哈希链的审计日志，审批可指定选项并写入状态
+- run_key 幂等重启与检查点恢复，适配 serverless job
+- 自带可脚本化模型，无需 API key 即可演示策略执行
 
 ## 适用场景
 
-- 阻止 agent 执行数据库删除、支付等危险操作
-- 对高风险动作引入可持久化的人工审批环节
-- 为多个框架的 agent 汇聚同一策略与统一审计视图
+- agent 会写数据库或发起支付时，强制审批后再执行
+- 按运行设置 token 与美元预算，防止成本失控
+- 为跨多个框架的 agent 统一收集审计证据
 - 长时运行 agent 崩溃后从检查点恢复
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **The action-control plane for AI agents.** One policy file. One audit trail. Across hooks, guardrails, MCP gateways
 > L20: JamJet sits underneath your agent (Claude Code, OpenAI Agents SDK, MCP clients, LangChain, CrewAI, ADK, Spring AI, 
-> L22: - 🛡️ **Block unsafe tool calls** at runtime: database deletes, payments, file writes
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d14194e718eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7ffb02734abe` · [字段定义](../../DATASET.md)*

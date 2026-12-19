@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/WenzhuoXu/lawgent) · 个人维护 · 中文 README
 
-**面向执业律师的多法域法律 AI agent，引文逐条核验**
+**面向执业律师的多法域法律 AI agent，带引文核验**
 
-Lawgent 是围绕模型构建的法律工作流 harness：从官方数据库（国家法律法规数据库、PKULaw、eCFR、EUR-Lex 等）实时拉取一手法律文本，回答中每条引文附条款定位，输出前经 citation audit 重新抓取原文回验，未通过的会被修复或标记。支持 CN/US/EU/ET/ICAO 等法域为运行时过滤轴，可将复杂事项拆分给最多三个并行子 agent。提供 15 项执业技能（合同审查、NDA 分诊、诉讼分析等）、项目记忆、按模型的成本账本，及 CLI/Web UI/HTTP API 三种入口。声明不构成法律意见，所有输出须由执业律师复核。
+法律研究与文书代理工具：从 23 个法域的 40 个官方数据库实时调取法律法规与判例，对每条引用回溯原文核验，输出备忘录、修订模式红线文本、工作簿或幻灯片。运行方式有两种：本仓库自带的 agent 循环（现处维护状态，Anthropic/OpenAI API key 可选）或作为法律插件运行于 Claude Code（MCP 服务器、生成技能、子代理）。默认按中国法律框架组织引用层级，支持航空法扩展包与本地语料摄取。README 明确声明输出不可作为法律意见替代，引文核验默认关闭。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Lawgent 是围绕模型构建的法律工作流 harness：从官方数据库（�
 
 ## 能力要点
 
-- 每条引文附 pinpoint 状态并在输出前经原文回验审计
-- CN/US/EU/ET/ICAO 多法域连接器按辖区运行时过滤
-- 复杂事项可拆分给最多三个并行专家子 agent（run_workflow）
-- 15 项执业技能：合同逐条审查、NDA 分诊、双语起草、Word 修订线等
+- 23 个法域 40 个官方法律数据库接入，含北大法宝、国家法律法规数据库、EUR-Lex、eCFR、e-Gov
+- 引文审计：回答展示前重新拉取被引文档并回溯比对引文，不通过即修复或标记
+- Claude Code 作为第二运行通道：以 MCP 服务器、Claude Code 技能与子代理形式接入
+- 语义检索缺失时用本地 bge 重排序器对命中结果重排
 
 ## 适用场景
 
-- 多国执业律师做跨法域法律研究与比较法备忘录
-- 合同逐条审查并输出带真实 Word 修订线的红线稿
-- 诉讼案情分析与争点归纳、合规义务核查
-- 要求每个引用可回溯到一手法源的法律检索
+- 跨多国执业时检索官方法律原文并核验引文出处
+- 起草备忘录、修订红线文本、汇报幻灯片等法律文书
+- 研究中国民航、FAA、EASA 等航空监管法规
 
 ## 场景标签
 
-`多智能体` `科研工具` · 领域:Agent 开发
+`科研工具` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **An open-source legal AI agent — grounded, multi-jurisdiction, citation-verified.**
-> L42: **2. Every claim carries a pinpoint, and pinpoints are audited, not trusted.** An answer that
-> L145: |`ANTHROPIC_API_KEY` · `OPENAI_API_KEY`|Claude or GPT provider, with its hosted web search and fetch|at least one|
+> L17: > **Who it is for.** A practising lawyer — a solo practitioner, an in-house team of one, or
+> L144: **2. Every claim carries a pinpoint, and pinpoints are audited, not trusted.** An answer that
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `aad902fe74f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `87a9383b2d9f` · [字段定义](../../DATASET.md)*

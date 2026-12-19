@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/SagarBiswas-MultiHAT/PhishGuard-AI) · [官网](https://phishguard.multihat.dev) · 个人维护
 
-**识钓训练网页游戏：AI 生成并双重校验钓鱼邮件供玩家判断**
+**面向普通用户的 AI 生成钓鱼邮件识别训练网页游戏**
 
-基于 Flask 的交互式网页游戏，面向普通用户训练识别钓鱼邮件的能力。每轮由 OpenRouter 上的模型实时生成唯一钓鱼/正常邮件，玩家需在 10 秒内判定真伪并获得即时反馈。核心机制为双 AI 共识引擎：生成模型写作、Groq 上独立模型盲评打分，双方分类一致且质量分≥3 才通过；OpenRouter 限流时触发 60 秒熔断并切换 Groq 生成。本地运行需 Python 3.11+ 及免费的 OpenRouter 与 Groq API key。
+基于 Flask 的互动网页游戏：每轮由 LLM 实时生成一封仿真邮件，玩家在 10 秒内判断钓鱼或合法。采用双模型共识引擎——一个模型撰写邮件草稿，另一个独立模型在不知标签的情况下复核打分（1-5 分），双方一致且分数≥3 才采用，否则丢弃重生成。含 30+ 场景威胁分类目录、429 限流时的 60 秒熔断与 Groq 备用通道、后台预取下一题缓存、玩家反馈经 SMTP 邮件回传，并附 61 项通过的测试套件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双 AI 共识引擎：一个模型生成邮件，另一个独立模型盲评校验
-- 30+ 职场与消费场景威胁分类库（CEO 欺诈、OAuth 钓鱼、MFA 疲劳等）
-- OpenRouter 限流熔断与 Groq 自动回退，维持不间断游戏
-- 后台异步预取下一题，实时计分与作答追踪
+- 双模型共识引擎：写作者生成、独立复核者打分，质量门限过滤
+- OpenRouter 限流触发熔断并自动切换 Groq 备用通道
+- 30+ 工作场所/消费场景的钓鱼情境目录（CEO 欺诈、MFA 疲劳等）
+- 异步预取缓存实现下一题零延迟加载
 
 ## 适用场景
 
-- 以限时游戏方式练习识别钓鱼邮件
-- 企业安全意识培训中的互动练习工具
-- 本地搭建后自测钓鱼辨识反应速度
+- 训练自己和团队识别钓鱼邮件的直觉
+- 以游戏化方式开展网络安全科普教育
+- 快速判断可疑邮件时进行限时实战演练
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: Instead of sitting through boring cybersecurity slideshows, PhishGuard throws you right into the deep end: you are 
-> L32: * **Dual-AI Verification:** To make sure the game is always accurate, we use two separate AI models. One creates th
-> L48: Getting PhishGuard running locally is simple. You need Python and free API keys from OpenRouter and Groq (no credit
+> L20: Welcome to **PhishGuard**! This is a fast-paced, interactive web game designed to help anyone train their instincts
+> L34: * **Dual-AI Verification:** To make sure the game is always accurate, we use two separate AI models. One creates th
+> L107: Instead of relying on a single AI, PhishGuard uses a **resilient hybrid Consensus Engine**:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `bdac0d8c594f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7bd33adb5b53` · [字段定义](../../DATASET.md)*

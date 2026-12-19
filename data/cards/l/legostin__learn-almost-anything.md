@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · 推送 2026-11-24 · [GitHub](https://github.com/legostin/learn-almost-anything) · [官网](https://github.com/legostin/learn-almost-anything/releases) · 个人维护
 
-**本地桌面 AI 导师：把任意主题生成为含测验作业的完整课程**
+**本地桌面 AI 课程生成器：把任意主题变成结构化课程**
 
-基于 Tauri 2 + React 的桌面应用，将用户输入的主题转化为结构化课程：agent 访谈、调研、设计大纲，生成带插图和交互组件的课文、理解测验、作业批改（含可运行的编程作业自动评分）与间隔重复闪卡，并可用系统语音或 Gemini TTS 生成讲授课音频。LLM 调用全部经由本机已登录的 Claude Code CLI 或 Codex CLI 完成，无需自有付费后端；数据存储在本地。支持私有文档 Space 接地、MCP 服务器、公共/私有课程目录与 MCP 课程生成。UI 提供英语和俄语。
+Tauri + React 桌面应用，用户输入主题后由本机已登录的 agent CLI（Claude Code、Codex、OpenCode、Command Code）驱动生成完整课程：采访定题、检索资料、编写带图课程、生成测试与作业并批改、抽取闪卡做间隔复习，另支持 TTS 讲座音频、Roadmap 长程规划与基于自有资料的 Space 溯源。课程数据全部存本地，应用本身免费无后端，LLM 调用走用户已有的 Claude Pro/Max 或 ChatGPT 订阅；提供 Docker 私有课程目录服务器与 MCP 课程生成服务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 课程生成闭环：课文、测验、作业批改、闪卡间隔重复与 TTS 讲授
-- LLM 调用经由本机 Claude Code / Codex CLI，应用本身免费无付费后端
-- 私有课程目录服务器（单条 Docker 命令部署）与课程翻译/安装
-- 内置 laa-course MCP 服务器，可从 Claude Code 直接创作并发布课程
+- 完整学习闭环：课程、Mermaid 图、理解测试、可运行代码作业批改、间隔复习闪卡
+- LLM 调用复用本机已登录的 Claude Code / Codex / OpenCode / Command Code CLI，应用无自有后端
+- Space 功能可将课程严格或优先锚定在用户自有文档/仓库，支持自定义 MCP 服务器
+- 内置 laa-course MCP server，可从 Claude Code 内直接生成并发布课程
 
 ## 适用场景
 
-- 把想学的任意主题生成为带测验和作业的完整课程自学
-- 团队在内网自建课程目录，共享入职培训与领域知识课程
-- 用自己的文档和仓库作为课程依据做接地生成
+- 把一个想学的主题系统化成带测试与作业的课程
+- 用自研文档/代码库构建内部培训课程并通过私有目录分发给团队
+- 为大型学习目标先生成 Roadmap 再逐项展开课程
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L17: Learn (Almost) Anything turns "I want to understand X" into an actual course: an agent interviews you, researches t
 > L3: > Type a topic. Get a real course — with lessons, diagrams, tests, homework and spaced review — built by the AI subs
-> L111: You pick one agent (Claude or Codex) when creating the course; every LLM step then runs through it via a local Nod
+> L86: The app is free and runs no paid backend. Every LLM call goes through an agent CLI **already installed and authenti
+> L126: **Stack:** Tauri 2 (desktop shell) · React 19 + TypeScript + Vite · Node sidecar calling `@anthropic-ai/claude-age
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `65d14bf4b725` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4a9dd523e81e` · [字段定义](../../DATASET.md)*

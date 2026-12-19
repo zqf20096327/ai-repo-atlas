@@ -2,9 +2,9 @@
 
 ⭐ 25 · Shell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
 
-**给 agent 的技能仓库结构规范：统一布局、分发与校验**
+**面向 agent 开发者的 skill 仓库结构规范技能**
 
-以 Agent Skill 形式封装的组织级规范，定义 Lufox 风格技能仓库的标准目录布局、plugin.json/composer.json 结构、拆分许可（MIT + CC-BY-SA-4.0）与发布流程，附带 validate-skill.sh 校验脚本和可复用 CI 工作流。面向维护多个技能仓库的团队，解决布局、打包与 CI 漂移问题。通过 marketplace、skills 目录、npx、release 下载、Composer、npm 六种方式安装；校验脚本需 bash 4.3+ 与 Python 3.11+。
+一个遵循 Agent Skills 开放标准的 Claude Code 技能，用于统一组织级 skill 仓库的目录布局、分发渠道（marketplace、Composer、npm、Releases）、打包与校验。内置 validate-skill.sh 校验脚本、可复用 CI workflow（validate.yml/release.yml）与拆分许可模板（LICENSE-MIT + CC-BY-SA-4.0）。支持六种安装方式；npx 方式仅装 SKILL.md，hooks/agents/commands 等需 marketplace 或 skills 目录安装。上下文需 bash 4.3+ 与 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一套标准技能仓库布局与模板，含 plugin.json 与 composer type ai-agent-skill
-- validate-skill.sh 结构校验（SKILL.md、许可证、manifest），不调用模型
-- 可复用 CI 工作流（validate.yml、release.yml）供其他仓库接入
-- 六种安装渠道：marketplace、skills 目录、npx、release、Composer、npm
+- 仓库级目录布局规范与 SKILL.md/license/composer.json/plugin.json 结构校验
+- 可复用 CI workflow（validate.yml、release.yml）供其他 skill 仓库调用
+- 六种安装渠道：marketplace、skills 目录、npx、Release 下载、Composer、npm
+- 拆分许可迁移支持（LICENSE-MIT + LICENSE-CC-BY-SA-4.0）
 
 ## 适用场景
 
-- 新建或规范化团队的 agent skill 仓库布局
-- 接入统一的校验与发布 CI 流程
-- 把单 LICENSE 仓库迁移到 MIT + CC-BY-SA 拆分许可
+- 从模板脚手架一个符合规范的 agent skill 仓库
+- 排查 validate-skill.sh 对 SKILL.md frontmatter 的校验失败
+- 把仓库从单一 LICENSE 迁移到拆分许可
+- 为 skill 仓库接入统一的 PR 校验 CI
 
 ## 场景标签
 
- · 领域:AI 生态/工程规范
+ · 领域:AI 开发工具/工程规范
 
 ## 证据(README 行号)
 
-> L7: Lufox maintains many agent skills; without a shared layout, packaging and CI drift across repositories. This skill d
+> L3: A Claude Code skill for standardizing Lufox skill repository layout, distribution channels, packaging, and validatio
+> L13: - **Value categories:** org/project-specific knowledge (Lufox repo shape, split licensing, composer type `ai-agent-
 > L19: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-pla
-> L28: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4faeebbc8a0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `421d0ea6d2e9` · [字段定义](../../DATASET.md)*

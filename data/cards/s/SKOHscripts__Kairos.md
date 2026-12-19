@@ -2,17 +2,17 @@
 
 ⭐ 29 · Kotlin · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
 
-**自排序待办清单：设备端机器学习估计任务耗时**
+**本地运行的任务管理器：自动排序并学习任务耗时**
 
-跨平台（Android/Windows/Linux/macOS/Web）任务管理应用，融合 GTD、敏捷与时间块方法：用 WSJF 公式为任务打优先级分并解释，把任务排入日历空隙，保护深度工作时段，计时并对比预估与实际耗时。4.0 版加入设备端机器学习：基于最近邻（ridge 回归作后备）从已完成任务学习新任务的耗时估计，模型先在最近 30 条任务上回放验证、误差低于默认时长才启用，输出带范围与依据任务列表；另支持通过 Syncthing/Nextcloud 文件夹做无服务器同步。无账号、无广告、无网络权限。
+Kairos 是一款跨平台任务/待办管理器（Android、Windows、Linux、macOS、Web），整合 WSJF、GTD、时间块等方法，按优先级排序任务并填入日程空隙；用端侧机器学习从已完成任务学习实际耗时估计；支持习惯锚定（固定时间、'After…' 触发短语），并在应用内给出科学来源。无账号、无广告、无追踪，数据留在设备，仅可选在线日历连接与桌面更新检查需要网络。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 许可风险 | `viral` | AGPL-3.0 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- WSJF 优先级评分（value+criticality/effort），一键解释分数
-- 设备端最近邻+ridge 回归估计任务耗时，先在历史任务上验证误差再启用
-- 任务排入日历空隙、会议后留缓冲、深度工作时段保护
-- 文件级设备同步（Syncthing/Nextcloud），无服务器无网络权限
+- 端侧机器学习从历史任务学习耗时估计
+- 任务自动排序并适配日程空隙（时间块）
+- 习惯锚定机制并附科学来源
+- Android/桌面/Web 全平台，FOSS 可复现构建
 
 ## 适用场景
 
-- 我不想去排任务，让工具告诉我现在该做什么
-- 估计任务耗时老是不准，希望它从我的历史数据学习
-- 按 GTD 方法捕捉、整理并执行任务，且数据只留在本机
+- 在一天的任务与会议间隙中决定现在该做什么
+- 想让待办列表按优先级自动排序
+- 无网络、无账号环境下管理个人任务与习惯
 
 ## 场景标签
 
- · 领域:效率/任务管理
+ · 领域:生产力/个人任务管理
 
 ## 证据(README 行号)
 
-> L46: - **New in 4.0: on-device machine learning learns how long your tasks really
-> L102: New in 4.0: a machine-learning model that learns from your finished tasks how
-> L107: > **AI? No, machine learning.** No chatbot, no giant model, no cloud: just
+> L16: machine learning: on-device
+> L29: order to do them, fits them into the gaps of your day, and uses **on-device
+> L30: machine learning** to learn how long they really take. It also helps you
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `02e36edff010` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f12dd36702dc` · [字段定义](../../DATASET.md)*

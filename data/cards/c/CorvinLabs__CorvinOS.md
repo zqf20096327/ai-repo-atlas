@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/CorvinLabs/CorvinOS) · [官网](https://corvin-labs.com) · 组织维护
 
-**自托管的 agentic 操作系统：运行并治理团队的 AI 代理**
+**为 Claude Code 提供记忆、门控与合规的自托管代理运行环境**
 
-面向构建者的自托管代理运行平台：用户自带代理（默认 Claude Code，也可用 Codex、OpenCode、Copilot CLI），系统将其置于合规绊线之后，按轮次将请求路由到不同档位的模型以降低 token 开销，用 fail-closed 门控约束代理可触及的资源，记录全部对话并将每一步写入按租户的哈希链审计日志。支持七种聊天应用、语音、Web 控制台等接口接入，宣称以架构满足 GDPR 与 EU AI Act。通过 git clone 加 install 脚本安装（明确声明无 PyPI 包），也提供 Claude Code 插件市场方式安装；跨 Linux/macOS/Windows，控制台本地运行于 127.0.0.1:8765。
+自托管平台，定位为 Claude Code 的'放大器'：跨会话记录每轮对话形成会话账本，在引擎启动前运行规则与数据流检查（经 Claude Code 自身 hook 机制接入），将检查发现写入知识库与哈希链审计轨迹供下轮使用。按 EU AI Act 与 GDPR 合规设计。通过 git clone + install.sh 安装（无 PyPI 包），安装器自带 uv、Node.js 与 Claude Code；提供浏览器控制台（127.0.0.1:8765）、VS Code/PyCharm 插件，支持 systemd/LaunchAgent/计划任务自启动，并可经 Discord、Telegram、WhatsApp、Slack 与 Email 连接（标题描述）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按轮次三档模型路由并在审计链中记录 token 花费，提供节省核对脚本
-- fail-closed 门控与每租户哈希链审计日志
-- 通过 Discord、Telegram、WhatsApp、Slack、Email 等七种聊天应用及语音、Web 控制台接入
-- 自带 Claude Code 插件市场，可在 Claude Code 内安装/更新整个系统
+- 跨会话记忆：每轮逐字记录于工作目录外的会话账本
+- 路径门经 Claude Code hook 机制在引擎启动前做检查
+- 哈希链审计轨迹与合规基线（EU AI Act / GDPR by design）
+- 可经 Claude Code 插件市场以 /corvin:install 安装与更新
 
 ## 适用场景
 
-- 团队将 Claude Code 等代理接入聊天渠道并统一治理
-- 需要可审计的 AI 操作记录以满足 GDPR/EU AI Act 合规
-- 通过模型路由降低多代理工作流的 token 成本
+- 让 Claude Code 在多个会话间保留记忆与检查结论
+- 需要按 EU AI Act 与 GDPR 架构化合规的团队 AI 工作流
+- 通过本地控制台与 IDE 插件统一管理 AI 代理工作
+- 将代理接入 Discord/Telegram/Slack 等消息渠道
 
 ## 场景标签
 
-`模型网关` `Agent 框架` `LLM 可观测性` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L196: You bring the agent — **Claude Code** by default, or Codex, OpenCode or Copilot CLI. CorvinOS boots it behind a co
-> L192: **CorvinOS is the system layer that fixes these around the agent you already use.**
-> L74: 3. Installs Claude Code if it is missing. If you are at a terminal it also starts the browser login and waits up to
+> L3:  CorvinOS is an amplifier for Claude Code.
+> L54: - **Rules before every engine.** House rules and a data-flow gate check before an engine starts; the path gate hook
+> L13:  GDPR and EU AI Act by design
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `7dad1433dbcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `87ad1dcad6c9` · [字段定义](../../DATASET.md)*

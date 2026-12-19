@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/shenjiecode/pi-wechat-assistant) · [官网](https://www.npmjs.com/package/pi-wechat-assistant) · 个人维护 · 中文 README
 
-**微信桥接扩展：在微信中继续 pi 会话**
+**微信接入运行中的 pi 会话：远程发任务收回复传文件**
 
-pi 的微信扩展：通过微信向运行中的 pi 会话发送任务、图片与文件，接收回复与项目文件，支持可定制的回复规则、回执通知与可选桌面同步。提供会话迁移功能，可在不同 pi 会话间转移微信连接。仅接受绑定的微信用户，同一时刻一个桥接占用本地账号状态；需 Node.js ≥20.3.0 与可用的 pi 模型配置，计算机与 pi 需保持运行。通过 pi install npm 命令安装。
+pi 编码 agent 的微信扩展：将手机微信连接到正在运行的 pi 会话，支持从微信发送文本提示、语音转写、图片和文件，接收 AI 回复与项目文件；提供桌面输入与 AI 回复的镜像同步、运行完成摘要通知、会话在多个 pi 会话间的交接、被微信拒收回复的持久化重放队列。通过 `pi install` 安装，要求 pi ≥ 1.2.0 及已配置好的模型；仅接受绑定的微信用户，需保持电脑与 pi 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ pi 的微信扩展：通过微信向运行中的 pi 会话发送任务、图片�
 
 ## 能力要点
 
-- 微信与 pi 会话间收发文本、图片与文件
-- 可选桌面同步：镜像桌面输入与 AI 回复，不回放历史
-- 会话迁移：在 pi 会话间转移活动微信连接
-- /wechat 系列命令管理桥接状态与配置
+- 从微信发送提示、语音转写、图片与文件并接收回复
+- 可选的桌面输入与 AI 回复镜像到微信
+- 会话交接与远程 /new 开启新对话
+- 被拒收（ret=-2）的回复持久化排队、跨重启重放
 
 ## 适用场景
 
-- 用手机微信向 pi 发任务并接收回复
-- 在外出时继续桌面上的 pi 对话
-- 通过微信远程取消 AI 任务与查看状态
+- 出门时用手机远程给 pi 下达编码任务并收结果
+- 在微信里接收项目文件与代码回复
+- 把运行中的 pi 会话从一台机器交接后继续在微信对话
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ pi 的微信扩展：通过微信向运行中的 pi 会话发送任务、图片�
 
 ## 证据(README 行号)
 
-> L17: A WeChat extension for pi: send tasks, read replies, and exchange files with a running pi session from your phone.
-> L28: Requires Node.js **≥20.3.0**, a working pi model configuration, and the Node.js version required by your installed 
+> L19: A WeChat extension for pi: send tasks, read replies, and exchange files with a running pi session from your phone.
+> L32: Requires pi **≥ 1.2.0** (`@earendil-works/pi-coding-agent`) with the Node.js version it requires, and a working pi 
+> L37: pi install npm:pi-wechat-assistant
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `02641d661b79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `168cf41eb2f6` · [字段定义](../../DATASET.md)*

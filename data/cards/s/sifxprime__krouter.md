@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sifxprime/krouter) · [官网](https://krouter.kodelyth.com) · 组织维护
 
-**自托管通用 AI 路由网关：统一接入 95+ 提供商并自动故障切换**
+**本地 AI 网关：为 AI 编码工具统一接入 95+ 供应商并节省 token**
 
-面向使用 Claude Code、Cursor、Codex、Copilot 等编码工具的开发者的本地 API 网关：通过单一 OpenAI 兼容端点（localhost:20128/v1）路由到 95+ 提供商与 100+ 模型。机制包括 Zenith 按成功率/延迟/配额给账户评分并冷却限流账户、多账户轮换、自定义模型组合的跨提供商故障切换、RTK 压缩工具输出以节省 20-40% 输入 token、OAuth token 自动刷新、MITM 拦截接管部分 IDE 客户端流量，以及可选的 Presidio PII 脱敏 sidecar（默认关闭、故障关闭）。提供 npm、Docker、源码与 PM2 部署方式，含 Web 仪表盘。限制：部分订阅会话未经代理使用授权，仪表盘会警告账户可能受限。
+以 npm 包或 Docker 镜像形式自托管的路由网关，将 Claude Code、Cursor、Codex、Cline 等客户端接入 95+ 供应商与 100+ 模型的单一本地端点。机制包括：RTK 工具输出压缩（默认开启）、Zenith 按成功率/延迟/配额评分选账号、多账号轮换、OAuth 自动刷新、跨供应商 fallback 组合，以及可选的 Presidio 本地 PII 脱敏（默认关闭，需 Docker 或 Python sidecar）。要求 Node.js 20.9+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Zenith 路由按成功率/延迟/剩余配额评分并冷却限流账户
-- 多账户轮换与自定义组合的跨提供商自动故障切换
-- RTK Token Saver 压缩工具输出，节省 20-40% 输入 token（默认开启）
-- OpenAI/Claude/Gemini/Ollama 格式互译，支持任意 OpenAI 兼容客户端
+- RTK 压缩工具输出，README 称节省 20–40% 输入 token
+- Zenith 路由按成功率、延迟与剩余配额评分账号
+- 多账号轮换与跨供应商 fallback 组合
+- 格式转换覆盖 OpenAI/Anthropic/Gemini/Cursor/Kiro/Vertex
 
 ## 适用场景
 
-- 把多个 AI 编码工具统一指向一个本地端点管理
-- 订阅额度用尽或限流时自动切换到备用账户/提供商
-- 在提示词离开本机前剥离 PII（需自行启用 Presidio sidecar）
-- 聚合多账户配额做负载均衡
+- 用订阅账号给 Claude Code/Codex 等 CLI 工具做统一接入
+- 某供应商限流或故障时自动切换到其他账号或模型
+- 发送请求前本地脱敏个人数据
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L7:  Connect Claude Code, Cursor, Antigravity, Kiro, Copilot, Codex, OpenCode, Cline, OpenClaw, and any OpenAI-compatibl
 > L111: - **RTK Token Saver** — on by default; compresses tool outputs to save 20–40% of input tokens per request
-> L115: - **Universal client support** — works with OpenAI, Anthropic, Responses, Gemini and Ollama-format clients
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ae0d9a867a57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `48976caa1a5d` · [字段定义](../../DATASET.md)*

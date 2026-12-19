@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Blazity/atlas) · [官网](https://blazity.com/atlas) · 组织维护
 
-**为代码仓库生成共享 AI 上下文脚手架，供多种 coding agent 使用**
+**一条命令为代码仓库生成各编码 agent 共享的文档结构与仓库记忆**
 
-Atlas 是一个框架无关的 CLI 脚手架：一条 npx 命令在仓库中生成 AGENTS.md、CLAUDE.md 入口与 .ai/ 工作区（计划、研究、ADR、记忆、词汇表、评审结论的统一目录结构），由 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等读取共享。atlas doctor 以冻结退出码在 CI 中校验结构漂移，--fix 可确定性修复；atlas-review 技能产出带证据的评审结论文件。限制：不运行测试/评测，不是 agent 运行时，不生成代码；需 Node.js ≥20 与 git 仓库，Windows 未测试。运行时无网络调用、无遥测，仅一个依赖。
+Atlas 是面向编码 agent 的仓库级上下文脚手架：`init` 命令生成 AGENTS.md、CLAUDE.md 及 `.ai/` 工作区（计划、研究、ADR、词汇表、记忆、评审结论），由 Claude Code、Codex、Cursor 等通过 AGENTS.md 标准共享，文件提交到 git 可在 PR 中审查。`doctor` 在 CI 中以冻结退出码做结构校验，`--fix` 确定性修复漂移，`status` 输出工作区健康与上下文预算。CLI 本地运行、无遥测、单一依赖；不执行测试、不是 agent 运行时、不生成代码。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Atlas 是一个框架无关的 CLI 脚手架：一条 npx 命令在仓库中生�
 
 ## 能力要点
 
-- 一条命令脚手架 AGENTS.md/CLAUDE.md 与 .ai/ 工作区，多 agent 共享同一上下文
-- atlas doctor 冻结退出码 CI 门禁，--fix 确定性修复漂移
-- atlas status 只读仪表盘，--json 输出稳定键供脚本使用
-- atlas-review 技能把评审结论写入 .ai/results/ 留档
+- 一条 npx 命令脚手架 AGENTS.md、CLAUDE.md 与 `.ai/` 工作区
+- `atlas doctor` 以冻结退出码（0/1/2）在 CI 中校验结构漂移
+- 多个编码 agent（Claude Code/Codex/Cursor/Copilot/Gemini CLI）共享同一仓库文件
+- 本地运行、无遥测、纯文件、仅一个依赖
 
 ## 适用场景
 
-- 为团队仓库建立多 coding agent 共享的统一文档结构与记忆
-- 在 CI 中用结构门禁检测 AI 上下文工作区的漂移
-- 让不同工具的计划、研究、评审产物落入同一目录树
+- 让团队多个编码 agent 在同一仓库共享架构说明与术语约定
+- 在 CI 中拦截 agent 上下文文件的结构漂移
+- 把计划、ADR、评审结论沉淀为可提交的仓库工件而非散落在聊天记录
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编码工作流
 
 ## 证据(README 行号)
 
+> L7:  Atlas — repo-owned AI context for coding agents
 > L19: Atlas (by Blazity) gives the repository one place for all of it: a unified documentation structure and plain-files 
-> L148: It does **not** run your tests, evals, or policy checks (execution gates are where the standard points next, not w
+> L128: Atlas writes the AGENTS.md standard as its entrypoint, so most agents need zero configuration:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `bba80a2f9b8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `56c693572792` · [字段定义](../../DATASET.md)*

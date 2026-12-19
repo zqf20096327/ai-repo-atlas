@@ -2,9 +2,9 @@
 
 ⭐ 25 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/duckxy166/among-us-ai) · [官网](https://www.youtube.com/@LDuckxy) · 个人维护 · 中文 README
 
-**让多个 LLM 互相对战 Among Us 社交推理游戏的竞技场**
+**让多个 LLM 同局对战 Among Us 式社交推理的竞技场**
 
-用 Node.js 实现的 LLM 社交推理游戏（social deduction）竞技场：单场可容纳 4–10 个模型玩家，每个玩家拥有独立记忆日志与隐藏内心想法，行动与发言均由模型自行决策，无预设剧本。提供两种模式：内置 Skeld 模拟器（无需游戏本体）与通过 AUBridge mod 驱动真实 Among Us 游戏（Windows + BepInEx）。支持浏览器 viewer 观战、跨场次记忆笔记、可回放的 events.jsonl 事件日志，并可作为 npm 库（duckxy-among-ai）导入。
+面向语言模型的社交推理竞技场：4–10 个 AI 玩家同局，每个玩家绑定一个模型的「座位」，拥有独立记忆、秘密想法与公开动作；引擎只向各模型提供其角色可见的信息，由模型决定走位、做任务、杀人、发言与投票。支持内置模拟器（Node.js）或通过 BepInEx/AUBridge mod 驱动真实 Among Us。接入方式为 API key 或 Claude Code/Codex/Antigravity 订阅 CLI；`npm run mock` 可无 API 免费用规则机器人试玩。模型仅在决策点被调用以控制成本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每个 AI 玩家独立记忆与 secret_thought，发言与内心想法分离
-- 支持 Anthropic/OpenAI/Gemini/DeepSeek/Kimi/Grok/OpenRouter/Ollama 多阵营同场
-- 无 API key 时可通过 claude-code/codex/antigravity CLI 订阅登录游玩
-- 浏览器 viewer 实时观战 + events.jsonl 完整事件日志可回放
+- 每个玩家独立记忆与秘密想法，日志与查看器记录公开与私下两层内容
+- 支持 Anthropic/OpenAI/Gemini/DeepSeek/Kimi/Grok/OpenRouter/Ollama 或任意 OpenAI 兼容服务
+- 可用 Claude/ChatGPT/Google 订阅 CLI 玩，无需 API key
+- events.jsonl 全量事件日志供自建工具与回放
 
 ## 适用场景
 
-- 让不同 LLM 同场竞技观察其推理与欺骗行为
-- 免费 mock 模式预览游戏效果
-- 在真实 Among Us 游戏中观看 AI 对局
-- 基于事件日志开发自己的 overlay 或比赛总结工具
+- 观察不同模型在同一局里撒谎、指控与投票的表现
+- 用自己的 API key 配置多个模型座位进行对战
+- 基于事件日志构建自己的转播、总结或叠加工具
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L23: Among AI คือสนามเกมแนวหาตัวคนร้าย (social deduction) สำหรับโมเดลภาษา ผู้เล่นแต่ละคนเป็นโมเดลคนละตัว
-> L30: 2. โมเดลตอบกลับเป็น **ความคิดในใจ** (แผนจริง) กับ **การกระทำ** (เดิน ทำงาน ฆ่า พูด โหวต)
-> L61: - 🤖 **หลายค่ายในแมตช์เดียว** Anthropic, OpenAI, Gemini, DeepSeek, Kimi, Grok, OpenRouter, Ollama หรือ server
+> L5: **Claude, GPT, Gemini, DeepSeek, Kimi and Grok play an Among Us-style game against each other.**
+> L36: Among AI is a social deduction arena for language models. Every player is a different model. Crewmates
+> L42: 1. The game tells each player only what its own character can see right now, plus its own memory log.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4d8654ed2fca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ce3a1ff0c6b7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/matthewdeanmartin/whats_that_code) · [官网](https://whats-that-code.readthedocs.io/en/latest/) · 个人维护
 
-**纯 Python 的源代码编程语言检测库**
+**纯 Python 源代码编程语言检测库**
 
-以多分类器集成检测源代码所属编程语言的 Python 库：依次检查文件扩展名、shebang、关键词、正则模式计数、标准库解析（Python/JSON/XML/TOML）与标签，再用投票算法合并结果；可选开启 tree-sitter 语法解析（约 26 种语法）以提升无提示代码的准确率。无机器学习依赖，正则热路径使用 re2 并可回退到标准库 re。适用于扩展名/标签缺失或歧义时的兜底分类场景。
+Python 编程语言检测库：对源代码用分类器集合（文件扩展名、shebang、关键词、正则模式计数、解析器、标签）逐一判定，再用投票算法综合结果，输出单一语言名或 None。定位为快速初判的兜底方案，适合扩展名/标签已无法分类的代码。正则热路径默认用 re2 加速并在缺 wheel 时回退 stdlib re；可选开启解析器证据提升准确率；可配置抑制低置信的冷门语言猜测。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 集成扩展名/shebang/关键词/正则/解析器/标签多路证据投票
-- 无机器学习依赖，纯 Python 实现
-- 可选 tree-sitter 解析提升代码-only 准确率（约 13%→21%）
-- re2 加速正则匹配，无 wheel 时自动回退标准库 re
+- 多信号集成判定：扩展名、shebang、关键词、正则计数、解析、标签，投票算法综合
+- 纯 Python，无机器学习依赖；re2 加速正则路径，缺 wheel 时自动回退 stdlib re
+- 可选 use_parsers 选项：stdlib 解析器加约 26 个 tree-sitter 语法提升准确率
+- 支持 Python 3.10–3.14；准确率报告随文档发布
 
 ## 适用场景
 
-- 对无扩展名或标签歧义的代码片段做语言兜底识别
-- 代码分析工具链中快速估算片段的编程语言
-- 批量分类抓取到的源代码片段
+- 对无扩展名或扩展名不可靠的源码片段做语言初判
+- 代码抽取/爬取工具中作为语言识别的兜底分类步骤
+- 需要无 ML 依赖、纯 Python 环境的语言检测
 
 ## 场景标签
 
- · 领域:软件工程/源代码分析
+ · 领域:开发者工具/源码分析
 
 ## 证据(README 行号)
 
-> L3: This is a Python programming language detection library.
 > L5: It detects the programming language of source code with an ensemble of classifiers.
-> L62: 1. Inspects file extension if available.
+> L11: - a Python programming language detector
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `716f0f40465b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `008ffd6589fc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 组织维护
 
-**运行 AI 编码 agent 并接入 Slack/Discord 协作的守护进程**
+**把 AI 编码助手接入 Slack/Discord 协作的守护进程**
 
-由 Nairi 平台维护的 agent 守护进程：在本机运行 AI 编码助手（Claude Code、Cursor、Codex、OpenCode 四种，Claude Code 为默认），将其连接到 Nairi 平台，并通过 Slack/Discord 触发。它会自主创建分支、修改代码并发起 PR，依赖 GitHub CLI 与 NAIRI_API_KEY 环境变量，可配置会话最大时长。提供 Homebrew 安装与 Go 源码编译两种方式，支持 macOS/Linux/Windows 的 Intel 与 ARM 原生二进制。文档区分 acceptEdits 安全模式与 bypass 权限模式并给出隔离环境建议。
+nairid 是连接 AI 编码助手与团队协作平台的守护进程：在本机运行 Claude Code、Cursor、Codex、OpenCode 等 CLI agent，使其可由 Slack/Discord 触发，自主创建分支、修改代码并生成 PR。要求 Go 1.24 或 Homebrew 安装，运行依赖 Git、GitHub CLI 与 Nairi API key。支持会话超时、日志留存清理、优雅关停等配置，并区分安全模式（编辑需审批）与旁路权限模式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 Claude Code/Cursor/Codex/OpenCode 四种 AI 编码助手，Claude Code 默认
-- 通过 Slack/Discord 触发 agent 自主建分支、改代码、发 PR
-- 可配置单次 agent 调用的最大时长（NAIRI_MAX_SESSION_MS）
-- 区分 acceptEdits 与 bypass 权限模式并提供安全建议
+- 支持 4 种 AI 编码助手（Claude Code 默认）并可指定模型
+- 连接 Slack/Discord，触发 agent 自主建分支、提 PR
+- 提供 acceptEdits 与 bypassPermissions 两种权限模式及安全建议
+- 支持会话超时控制、日志轮转/清理与优雅关停配置
 
 ## 适用场景
 
-- 在团队 Slack/Discord 中远程驱动 AI 编码助手完成编码任务
-- 为 AI agent 单独克隆仓库并自动产出 PR 的工作流
-- 通过专用 bot 账号让 agent 代表团队提交代码
+- 让团队成员在 Slack 中指派 AI agent 处理代码任务
+- 通过 Discord 远程驱动编码 agent 并自动产出 PR
+- 为团队用专用 bot 账号管理 AI 提交的代码变更
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: The Nairi daemon - runs your AI coding agents and connects them to the Nairi platform. nairid bridges AI assistants 
 > L7: - **Claude Code**: Anthropic's official CLI tool for software engineering (default)
-> L10: - **OpenCode**: Open-source AI coding agent with multi-provider model support
+> L51: **Important**: nairid will autonomously create branches, make changes, and create pull requests. To avoid conflicts
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `1483d59c766c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ece7c7362026` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/microsoft/azure-agents-control-plane) · 组织维护
 
-**微软的 AI agent 全生命周期企业治理控制平面参考实现**
+**企业级 AI agent 全生命周期的 Azure 治理控制平面**
 
-面向企业 AI agent 开发的治理方案仓库：以 Azure API Management 作为共享治理边界，集中管理身份认证、鉴权、限流与请求遥测；通过用户分配托管身份、Entra Agent ID 与 Agents 365 注册中心实现 agent 注册、所有权核验和禁用开关。包含 AKS 托管的 MCP agent 参考后端，用 azd up 一键部署 AKS、APIM 与 MCP 服务，支持 Python/TypeScript 两种运行时，并遵循 SpecKit 规范驱动开发方法。Fabric 专家组件默认禁用。
+微软提供的参考实现：以 Azure API Management 为共享治理边界，管理企业 AI agent 从分析、设计、开发、测试到评估的全生命周期。仓库部署一个 AKS 托管的 MCP 参考后端（Python 或 TypeScript 运行时），通过 Bicep/azd 一键部署 APIM、工作负载身份、Cosmos DB、AI Foundry 等资源，并接入 Agents 365 注册表提供 agent 身份登记与集中禁用开关。定位是访问治理而非托管要求，不迁移已有 agent；SpecKit 规范驱动开发，支持三种治理模型与三级自治等级。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- APIM 作为跨平台（含 Copilot Studio/Power Platform）agent 访问的统一治理边界
-- Agents 365 注册中心提供 agent 身份清单与 Disable 治理开关
-- 托管身份 + Entra Agent ID 联邦的身份优先安全模型，无需存储客户端密钥
-- azd up 一键部署 AKS/APIM/MCP 服务，Python 与 TypeScript 双运行时
+- 以 APIM 为统一网关治理对企业 agent/AI 服务的访问（认证、限流、遥测）
+- azd up 一键部署 AKS + APIM + 工作负载身份，支持 Python/TypeScript 两种 MCP 运行时
+- Agents 365 注册表提供 agent 身份清单、归属验证与集中 AI Disable Switch
+- SpecKit 规范驱动：宪法、治理模型（单 agent/多 agent 编排/人工审批）与自治分级
 
 ## 适用场景
 
-- 企业统一治理分散在 Copilot Studio、Power Platform 等平台的 AI agent 访问
-- 为 agent 建立注册、所有权核验与集中禁用的治理流程
-- 部署 AKS 托管的 MCP agent 参考后端并接入 Azure AI 服务
+- 在不动现有 agent 托管位置的前提下统一治理其企业访问
+- 为 Copilot Studio / M365 Copilot 调用的 agent API 加认证与限流
+- 集中登记 agent 身份并保留管理员级停用开关
+- 按 SpecKit 方法论做 agent 的分析与评估流程管理
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: The Azure Agents Control Plane governs the complete lifecycle of enterprise AI agents: analysis, design, development
 > L13: - **API-First Agent Architecture** - All agent operations flow through Azure API Management with Model Context Prot
-> L19: Keep agents where they are built and hosted; use APIM as the shared governance
+> L31: APIM provides a common place to configure authentication, authorization, rate
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `79fed89bab26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dd830ba8c18f` · [字段定义](../../DATASET.md)*

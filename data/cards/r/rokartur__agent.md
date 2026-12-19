@@ -2,15 +2,15 @@
 
 ⭐ 26 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/rokartur/agent) · [官网](https://agent.rokartur.com) · 个人维护
 
-**单二进制 Rust 编码 agent CLI：多账号轮换、可回滚改动**
+**单二进制 Rust 编码 agent CLI：多账号轮换与改动回退**
 
-一个以 Rust 单二进制发行的终端编码 agent。通过订阅账号登录（Claude、ChatGPT、GitHub Copilot、Grok），账号达到限额时自动切换到下一个；也支持粘贴 Anthropic 或 OpenRouter API key 走按量付费。提供终端 UI、一次性问答（stdout 输出）与 headless JSONL 事件三种运行方式。改动可回退（含文件本身）；按行锚点的编辑在文件已变化时会被拒绝；每次编辑后由语言服务器与 edit-hooks 报告错误供其修复。支持子代理、git worktree 会话、远程会话接续、MCP 服务器与插件扩展。以 GPL-3.0-or-later 许可发布。
+以单个 Rust 二进制分发的终端编码 agent：用户用已有的 Claude/ChatGPT/Copilot/Grok 订阅登录，账号达到限额时自动切换到下一个；支持一键回退到之前的提示词并连带恢复文件状态。提供终端 UI、一次性问答与面向脚本/CI 的 headless JSONL 三种运行方式；默认启用跨会话记忆，可读取 Claude Code 的指令与技能文件，支持任意 OpenAI/Anthropic 兼容服务、MCP 服务器与任意语言编写的插件。跨 macOS/Linux/Windows 分发并自带更新命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多订阅账号与 API key 混用，限额自动切换（支持 usagefleet 账号池）
-- Esc 两次回退到更早 prompt 且文件状态一并回退
-- headless JSONL 事件输出，用于脚本与 CI
-- 插件、MCP 服务器、技能与保存的工作流，均在 ~/.agents 目录
+- 多账号/多密钥池化，限额时自动切换账号
+- 回退改动可同时恢复文件状态（Esc 两次）
+- 支持 Ollama、LM Studio 及任意 OpenAI/Anthropic 兼容服务
+- 支持 MCP 服务器、插件、skills，并兼容读取 Claude Code 的 CLAUDE.md 与 skills
 
 ## 适用场景
 
-- 在终端里让 agent 修复 lint、排查测试不稳定问题
-- 在 CI 中以 headless 模式运行编码任务
-- 多个 Claude/ChatGPT 订阅账号的额度池化管理
+- 用已有订阅账号在终端运行编码 agent 修代码、写测试
+- 在 CI 中以 headless JSONL 方式运行编码任务
+- 在多个订阅账号之间轮换以继续工作
+- 接入本地 Ollama/LM Studio 模型进行编码任务
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L27: agent                              # terminal UI; /login to pick Claude, ChatGPT, GitHub Copilot or Grok
-> L40: - **Any model.** Any OpenAI- or Anthropic-compatible server, Ollama and LM Studio included.
+> L3: A coding agent in one Rust binary. It signs in with the subscription you already pay for, moves to your next account
+> L29: agent                              # terminal UI; /login to pick Claude, ChatGPT, GitHub Copilot or Grok
+> L48: - **Any model.** Any OpenAI- or Anthropic-compatible server, Ollama and LM Studio included.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `32774071e5c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `18e6a8572629` · [字段定义](../../DATASET.md)*

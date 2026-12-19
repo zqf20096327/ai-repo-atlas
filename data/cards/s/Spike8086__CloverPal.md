@@ -2,9 +2,9 @@
 
 ⭐ 26 · HTML · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Spike8086/CloverPal) · 个人维护 · 中文 README
 
-**安卓全离线 LLM 客户端，支持多角色角色扮演与语音输入**
+**Android 离线 LLM 客户端，支持多角色群聊扮演**
 
-面向安卓用户的本地 LLM 聊天客户端，内嵌基于 llama.cpp（ARMv8.4 DotProd 优化）的推理引擎，加载 GGUF 模型后提供对话、文档解析（txt/docx/pdf 入上下文）、LaTeX 渲染、HTML 沙箱预览，以及离线 Silly Tavern 模式：创建带头像和系统提示词的角色，在群聊中让 2–3 个 AI 角色互相对话。语音转文字由 whisper.cpp 离线完成，支持 99 种语言自动检测。模型可从 HuggingFace / ModelScope 一键下载或本地导入，数据不出设备；iOS 版标注 Coming Soon。
+面向 Android 的完全离线 LLM 客户端，基于针对 ARMv8.4 DotProd 优化的 llama.cpp 在设备端推理，数据不出手机。功能包括 HTML 实时预览、.txt/.docx/.pdf 文档读入上下文、KaTeX 数学渲染、基于 whisper.cpp 的 99 语言离线语音识别，以及多角色群聊的 Offline Silly Tavern 模式。通过 HuggingFace/ModelScope 一键下载或外部直读导入 GGUF 模型。iOS 版标注为即将推出。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 离线 Silly Tavern 模式：2–3 个自定义 AI 角色群聊互谈
-- whisper.cpp 离线语音识别，99 种语言自动检测
-- 文档解析（txt/docx/pdf）、LaTeX 渲染、HTML 沙箱预览
-- HuggingFace / ModelScope 一键下载模型与 GGUF 直接读取
+- llama.cpp（ARMv8.4 DotProd 优化）设备端 GGUF 推理
+- whisper.cpp 离线语音识别，自动检测 99 种语言
+- Offline Silly Tavern 多角色群聊（2–3 个 AI 角色）
+- 7 语言界面与主题自定义
 
 ## 适用场景
 
-- 在安卓手机上完全离线地与本地 LLM 对话或角色扮演
-- 把 txt/docx/pdf 文档读入聊天上下文进行问答
-- 让多个自定义 AI 角色在群聊中互动生成剧情
+- 在 Android 手机上无需网络运行本地 GGUF 模型对话
+- 创建多个角色让它们在群聊中互相扮演对话
+- 把 PDF/DOCX 文档读入聊天上下文提问
 
 ## 场景标签
 
-`聊天机器人` `语音识别` · 领域:对话与助手
+`聊天机器人` `文档问答` `语音识别` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: CloverPal is a hardcore, fully **offline** LLM client for Android. Powered by deeply optimized llama.cpp (ARMv8.4 D
-> L24: - **Speech Recognition** — Offline voice-to-text powered by whisper.cpp, supporting automatic language detection ac
+> L23: - **Offline Silly Tavern** — Create characters with custom avatars and system prompts, then let them talk to each o
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8654ded64a51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `52d81d2aa49b` · [字段定义](../../DATASET.md)*

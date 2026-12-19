@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nicglazkov/Chalkboard) · [官网](https://chalkboard.studio/) · 个人维护
 
-**自托管流水线：把一个主题生成为带旁白的 LaTeX 级数学讲解视频**
+**自托管管线：一个主题生成带旁白的 Manim 数学讲解视频**
 
-在自有机器上运行的多阶段流水线：输入主题及可选的文件、URL 或 GitHub 仓库，由 Claude 代理写脚本并做事实核查，基于内置设计系统生成 Manim 场景，经语法/AST 检查与无头布局预检后渲染，再用 ElevenLabs、本地 Kokoro 或 OpenAI TTS 录制逐词同步旁白，最后由 Claude 审查成片帧。各阶段有检查点与失败重试。通过 Web UI、CLI、REST API 或 Python SDK 驱动。需要 Anthropic API key，1-2 分钟视频的 Claude 用量约 $0.40-$1；提供 Docker 一键部署或 macOS/Linux 原生安装（原生安装需 ffmpeg、LaTeX 等系统依赖）。
+基于 LangGraph 的多 agent 管线，输入主题及可选文件/URL/GitHub 仓库，Claude 撰写脚本并事实核查，生成 Manim 场景代码并经语法/AST 守卫与无头布局预演检查， ElevenLabs/Kokoro/OpenAI 旁白按词同步动画，渲染后 Claude 复审抽样帧。每阶段带检查点与重试。通过 Web UI、CLI、REST API 或 Python SDK 在本机驱动，提供 Docker 一键部署，MIT 许可，默认渲染 720p30 可选 1080p60/4K。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Claude 代理流水线：写脚本、事实核查、生成 Manim 场景、渲染后帧审查
-- 真实 LaTeX 排版公式（共享导言区与 Computer Modern 字体）与场景设计系统
-- 逐词同步旁白：ElevenLabs Aria/Milo、免费本地 Kokoro 或 OpenAI TTS
-- Web UI / CLI / REST API / Python SDK 四种驱动方式，Docker 一键部署
+- LaTeX 排版与共享 preamble、Computer Modern 字体的数学公式
+- 脚本事实核查 + 静态检查 + 无头布局预演 + 渲染后帧复审
+- TTS 报告每个同步提示词的发音时刻，动画逐词对齐
+- 设计系统（token、组件、6 种场景模板）保证视频风格一致
 
 ## 适用场景
 
-- 把数学或科学主题自动做成带旁白的讲解视频
-- 基于自己的 PDF、代码库或论文生成讲解视频
-- 在自有机器上批量生成并检索管理讲解视频库
+- 把一个数学或科学概念自动做成讲解视频
+- 为课程或论文材料（PDF/文档/仓库）生成动画演示
+- 在自有机器上批量渲染带旁白与字幕的教学视频
 
 ## 场景标签
 
-`视频生成` `多智能体` · 领域:Agent 开发
+`多智能体` `视频生成` `语音合成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Turn a topic into a narrated, LaTeX-quality math and science explainer video.
+> L4:  Self-hosted. Claude writes and checks the script, Manim draws it, a narrator reads it in sync.
 > L24: Chalkboard is a pipeline of Claude agents built on LangGraph. Give it a topic, and optionally files, URLs or a GitH
+> L69: The steps from research through narration are a LangGraph state machine (`pipeline/graph.py`). Each validator eithe
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9017f5dc2418` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3e014a4a8ece` · [字段定义](../../DATASET.md)*

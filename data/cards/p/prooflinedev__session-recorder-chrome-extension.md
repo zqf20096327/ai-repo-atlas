@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/prooflinedev/session-recorder-chrome-extension) · [官网](https://proofline.sh/session-recorder-chrome-extension/) · 组织维护
 
-**开源 Chrome 扩展：录制浏览器 bug 会话并生成 GitHub issue**
+**面向 QA/产品团队的浏览器 bug 录制 Chrome 扩展**
 
-面向 QA 与产品团队的免费开源 Chrome 扩展：录制浏览器操作、控制台/网络数据、截图、标注与语音叙述，生成含证据的完整报告，一键创建 GitHub issue。AI 功能可选：由用户自选 OpenAI/Anthropic/Google 或兼容端点生成摘要与标题，Deepgram/ElevenLabs 做语音转录；报告可导出 ZIP 供 Claude Code、Cursor 等编程 agent 使用。录制与标注无需账号或 API key；AGPL-3.0 许可。
+Chrome 扩展，录制复现 bug 过程中的点击、输入、控制台、网络请求与截图，支持页面标注、麦克风叙述与录屏，生成含 issue 草稿的报告并一键创建 GitHub issue。录制、标注与 ZIP 导出无需账号或 API key；AI 摘要与语音转写为可选功能，需自行配置 OpenAI/Anthropic/Google 或 Deepgram 等服务，也可接入 Proofline 托管服务。导出报告可直接交给编码 agent 处理。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 录制点击、控制台、网络请求、截图与标注并生成报告
-- 一键创建带证据的 GitHub issue
-- 导出的 report.md 可直接交给编程 agent 使用
-- 支持自选 AI 服务商或完全不使用 AI
+- 录制点击/控制台/网络/截图并生成含证据的 GitHub issue 报告
+- ZIP 导出四种压缩级别（Full/Standard/Compact/Minimal）适配模型上下文
+- AI 摘要可选，支持自配 OpenAI/Anthropic/Google 或 OpenAI 兼容端点
+- 录制与导出无需账号或 API key，支持凭据脱敏
 
 ## 适用场景
 
-- 复现 bug 时录制完整证据并直接提 GitHub issue
-- 把带截图与网络细节的报告交给编程 agent 定位问题
-- QA 团队用标注和语音叙述补充 bug 现场
+- QA 团队录制 bug 并附证据直接建 GitHub issue
+- 把导出的 report.md 交给编码 agent 复现与修复
+- 用 HAR 文件在 DevTools/Charles 中回放网络请求
 
 ## 场景标签
 
- · 领域:开发者工具/QA
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: Session Recorder is a **free, open-source Chrome extension** for QA and product teams. It captures browser activity 
 > L17: Recording, annotation and ZIP export work without an account or API key. Configure publishing and GitHub access onc
+> L34: The extension supports your own accounts and API keys. **Settings → Services** chooses which service handles AI, re
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `6477fca7088c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6233aec93708` · [字段定义](../../DATASET.md)*

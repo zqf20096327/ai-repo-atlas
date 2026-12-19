@@ -2,9 +2,9 @@
 
 ⭐ 26 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/ozkary/machine-learning-engineering) · 个人维护
 
-**机器学习工程学习资源库：教程、代码示例与选型指南**
+**机器学习工程教程仓库：从基础算法到生产 MLOps 部署**
 
-面向 ML 初学者与工程师的学习资源仓库，内容覆盖机器学习基础、算法与技巧、数据预处理与特征工程、模型评估与选择、部署与扩展策略。提供教程指南、实践代码示例，以及按场景选择模型的说明（如逻辑回归用于健康风险预测、岭回归用于车价预测、决策树用于药物相互作用预测等六类算法用例）。以 Apache License 开源，README 提供入门指南入口引导环境搭建与运行首个模型。
+以课程化模块组织的机器学习教学仓库，覆盖数据预处理、回归/分类、模型评估、深度学习，直到 Docker 容器化、Flask/Gunicorn 推理服务、Serverless 与 Kubernetes/KServe 部署。每个模块提供文档、可运行 Jupyter notebook 与生产代码，另含心脏病风险评估、药物相互作用分类、语音克隆等端到端项目，并附视频讲解与模型选型指南。要求 Python 3.9+、pipenv/conda，本地测试容器需 Docker。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 ML 生命周期各阶段的教程与实践代码示例
-- 六类算法（Logistic/Ridge/决策树/随机森林/SVM/KNN）的场景选用说明
-- 包含书籍、课程与论文的推荐资源清单
+- 11 个模块覆盖从 ML 基础到 Kubernetes/KServe 云原生部署
+- 含心脏病风险、药物相互作用（DDI）、语音克隆等端到端项目
+- 每个模块提供文档、可运行 notebook 与生产代码
+- KServe 模块支持多框架（TF/PyTorch/ONNX）服务
 
 ## 适用场景
 
-- 系统学习机器学习工程的基础与部署知识
-- 根据业务场景查找合适的算法选型参考
-- 通过实践代码示例理解 ML 概念
+- 系统学习机器学习算法基础到生产部署全流程
+- 参考容器化模型服务与 Kubernetes/KServe 部署模式
+- 作为 ML Zoomcamp 等课程的动手配套资料
+- 查找表格数据、分子相互作用等方向的建模案例
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` `MLOps` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: Welcome to the Machine Learning Engineering Repository, a comprehensive collection of resources, code, and insights 
-> L11: Machine learning is transforming the way we approach complex problems and make data-driven decisions. This reposito
+> L9: Welcome to the **Machine Learning Engineering** repository—a structured, comprehensive collection of resources, sour
+> L11: Whether you are beginning your data science journey or mastering production engineering (MLOps), this repository gu
+> L74: Each numbered module contains in-depth documentation, runnable Jupyter notebooks, and production code:
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ba3422933c04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5729675afd1a` · [字段定义](../../DATASET.md)*

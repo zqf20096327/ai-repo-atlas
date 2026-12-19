@@ -1,10 +1,10 @@
 # memtomem/memtomem
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com/ltm/) · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com/ltm/) · 组织维护 · 中文 README
 
-**Markdown 优先的 AI agent 长期记忆基础设施（MCP 混合检索）**
+**给 AI 编码代理的本地 Markdown 长期记忆库**
 
-将用户的 Markdown 笔记、文档与代码索引为可搜索知识库，通过 MCP 协议供 AI 编码 agent（Claude Code、Cursor 等）检索：BM25 关键词 + 稠密向量 + RRF 融合的混合搜索，标题感知/AST/结构感知分块，增量索引（chunk 级 SHA-256 差异）。.md 文件为事实源，数据库为可重建缓存；核心操作仅在显式调用时运行。提供 mm CLI、Web UI、命名空间、近重复检测与 TTL 等维护功能，以及 LangGraph Store 适配。Python 3.12+，uv/pipx 安装。
+以本地 Markdown 文件保存项目笔记与决策，通过 MCP 供多个编码代理（Claude Code、Codex CLI、OpenCode、Cursor 等）共享同一记忆库，支持跨代理 handoff 检查点保存/恢复。默认用 BM25 关键词检索且不调用 LLM、不外发文本；可选启用 ONNX 本地嵌入做关键词+语义混合检索，也可配置 Ollama/OpenAI 嵌入与 Cohere 重排。提供 mm CLI、Web UI 与浏览器演示；状态为 beta，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- BM25 + 稠密向量 + RRF 融合的混合检索
-- Markdown/JSON/YAML/TOML/Python/JS-TS 的语义分块与增量索引（chunk 级 SHA-256）
-- 九个核心 MCP 工具与 mm CLI，Web UI 仪表盘
-- Context Gateway 管理项目级 Skills/Commands/Subagents 并推送至运行时
+- 记忆以本地 Markdown 存储，用户可直接读取、编辑与版本管理
+- BM25 + 可选 ONNX 嵌入的混合检索，默认不调用 LLM
+- 单一存储跨 Claude Code/Codex/OpenCode/Kimi Code/Antigravity 共享，支持 handoff 会话交接
+- 提供 handoff/brief/harvest 三个按需调用的插件命令，默认 hook-free
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住并检索我的笔记和项目知识
-- 把散落的 Markdown 文档统一为 agent 可搜索的索引
-- 为不同项目/作用域隔离记忆并通过 Web UI 管理
+- 在新会话中让编码代理找回上一个会话保存的决策与笔记
+- 在 Claude Code 与 Codex CLI 之间做会话交接
+- 跨多个编码工具共享同一份项目记忆
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: memtomem turns your markdown notes, documents, and code into a searchable knowledge base that any AI coding agent c
-> L22:     B -->|Search| C["AI agent\n(Claude Code, Cursor, etc.)"]
-> L151: - **MCP tools** — `mem_do` meta-tool routes all non-core actions in `core` mode for minimal context usage
+> L7: > memtomem saves project notes and decisions as local Markdown files. Your coding agent can find them in a new sessi
+> L84: - **Share a store across tools.** Claude Code, Codex CLI, OpenCode, Kimi Code, and Antigravity share one local stor
+> L171: In a new Claude Code session, run `/memtomem:brief`. For the equivalent command in other agents, see the Project w
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3cf005775fcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b75cfa1d42a1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/canyueY/dsh-mnemosyne) · [官网](https://github.com/canyueY/dsh-mnemosyne) · 个人维护 · 中文 README
 
-**面向 AI Agent 的模块化记忆与认知基础设施（含 DSH 插件适配层）**
+**为 AI Agent 提供可演化长期记忆的独立基础设施**
 
-Mnemosyne 2.0 是面向 AI Agent 的记忆基础设施：以独立运行的 Mnemosyne Node（Python FastAPI Service）为核心，提供证据管理、记忆生命周期（Observation→Evidence→Memory→Evolution）、认知演化（同化/顺应/冲突）与反馈学习机制；数据以 SQLite Memory Bank 持久化，一个 Node 对应一个 Memory Bank。仓库同时包含 DSH（DeepSeek Harness）插件适配层，用于启动守护 Node 并注册 memory_* 工具。当前 2.0 统一版为仓库合并与版本收敛，认知自演化等能力属于 Roadmap 未交付；语义检索为可插拔能力，默认轻量 hashed_embedding。
+Mnemosyne 是面向 AI Agent 的模块化记忆基础设施，将经历转化为证据、组织成可追溯的记忆，并在新信息出现时更新与修正认知。仓库包含独立 Python Node（FastAPI 服务，REST/MCP 接口、SQLite 存储）与 DSH 插件适配层两部分，可独立运行也可接入 DeepSeek Harness 等 Agent 宿主。核心机制包括证据优先与事实/推断分离原则、记忆生命周期（Observation→Evidence→Memory→Review→Evolution）、图式演化（默认需确认写入）、三类反馈信号加权学习，以及与外部记忆库协作的权威模型与互操作层。结构发现与认知自演化属于 Roadmap，尚未交付。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mnemosyne 2.0 是面向 AI Agent 的记忆基础设施：以独立运行的 Mnem
 
 ## 能力要点
 
-- 独立 Mnemosyne Node + Python FastAPI Service，SQLite Memory Bank 持久化
-- 记忆生命周期：Observation→Evidence→Candidate→Memory→Review→Evolution
-- 反馈信号分级（user_explicit/outcome/self_eval）与 Schema Evolution 预览确认机制
-- 提供 REST /api/v1、SDK、MCP 接入接口与 DSH 插件适配层
+- 记忆生命周期管理：Observation→Evidence→Candidate→Memory→Review→Evolution
+- 证据优先与事实/推断分离，记忆更新可追溯，演化默认需确认后写入
+- 反馈学习区分用户明确评价、行为结果与自我评估三类信号并加权
+- 以权威层（Cognitive Authority Layer）方式通过适配器与外部记忆系统协作
 
 ## 适用场景
 
-- 为长期运行的 AI Agent 提供可治理的长期记忆与证据追溯
-- 通过 DSH 插件给 DeepSeek Harness 宿主接入记忆能力
-- 跨项目用 Memory Bank 隔离记忆，管理个人认知的权威来源
+- 为长期运行的 Agent 提供可演化、可治理的持久记忆
+- 让 Agent 记忆在反证出现时可修正且全程可追溯
+- 作为个人认知权威层，与 Agent 自带记忆和其他记忆库并存协作
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Mnemosyne 2.0 是面向 AI Agent 的记忆基础设施：以独立运行的 Mnem
 
 ## 证据(README 行号)
 
-> L45: Mnemosyne 以独立运行、模块化设计、可追溯数据和可组合服务为核心原则。它可以作为独立记忆系统运行，也可以通过适配器接入 DeepSeek Harness（DSH）等 Agent 宿主。
-> L225: |项目类型|AI Agent 记忆基础设施|
-> L233: 它不负责替代模型推理、工具执行、任务编排或 Agent 人格，而是为这些系统提供可复用的记忆能力。
+> L20: Mnemosyne 是一个面向 AI Agent 的模块化记忆基础设施。
+> L223: |核心实现|Node Host + Python FastAPI Service|
+> L224: |接入方向|DSH、独立 Agent、外部应用|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `2310bcf75910` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d55ac4bd6c69` · [字段定义](../../DATASET.md)*

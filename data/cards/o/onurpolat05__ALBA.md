@@ -2,15 +2,15 @@
 
 ⭐ 25 · Shell · MIT · 推送 2026-11-03 · [GitHub](https://github.com/onurpolat05/ALBA) · 个人维护
 
-**把 Claude Code 变成带持久记忆的个人 AI agent 模板**
+**把 Claude Code 变成带持久记忆的个人 AI agent**
 
-面向 Claude Code 用户的个人 agent 配置模板：通过 10 分钟交互式 /setup（回答 7 个问题）生成带三层文件式持久记忆（HOT/WARM/COLD/LOGS）、9 个技能与 8 个钩子的 agent 目录，支持开发者、PM、研究者、创始人等多种角色。全部由 bash 脚本与 markdown 文件组成，无构建步骤。要求 Claude Code v2.1.218 及以上、Git 与 jq；钩子为 bash 脚本，Windows 经 Git Bash 运行。
+基于 bash 脚本与 markdown 文件构建的 Claude Code 配置模板：通过 7 问交互式 /setup 生成个性化 agent 系统，包含三级持久记忆（state/knowledge/projects）、9 个技能、6 个事件 hook 与跨会话自我改进机制（错误记录、模式提炼、偏好更新）。CLAUDE.md 保持在 200 行内并通过渐进式加载节省上下文。要求 Claude Code v2.1.218+、Git 与 jq，支持 Windows（Git Bash 或 WSL2）。不改动 Claude Code 本体，仅提供配置层。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三层文件式持久记忆，跨会话保存优先级与进展
-- 9 个内置技能（/start /end /research /reflect 等）
-- 8 个自动化钩子（危险命令拦截、错误记录等）
-- 无包管理器、无构建步骤，纯 bash + markdown
+- 跨会话的三级文件持久记忆，Git 追踪、可读、零依赖
+- 9 个技能（/start /end /research /reflect 等）与 6 个自动化 hook
+- 错误与经验自动记录，/reflect 做跨会话模式分析
+- templates/ 单一来源同步示例，tools/doctor.sh 做配置健康检查
 
 ## 适用场景
 
-- 让 Claude Code 记住每天的优先级与项目上下文
-- 按自身角色定制个人 AI 助手工作流
-- 自动记录错误与经验，跨会话复用
+- 让每日工作上下文与优先级跨会话延续，不必每次重新交代
+- 为开发者、PM、研究者、创始人等不同角色生成专属 agent 配置
+- 自动拦截破坏性 bash 命令并记录失败调用以发现模式
+- 用 /weekly-review 做周度复盘与下周规划
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: ALBA transforms Claude Code into a **personal AI agent** that remembers your priorities, learns from your mistakes,
-> L27: Answer 7 questions. ALBA builds a personalized agent system with persistent memory, automated workflows, and self-i
-> L191: Hooks are bash scripts triggered by Claude Code events, wired in `.claude/settings.json`. They run automatically —
+> L12: **10-minute interactive setup. No package manager, no build step, nothing to keep running — bash scripts and markdo
+> L231: - **Claude Code v2.1.218 or later, v2.1.295 or later recommended.** Verified against v2.1.317. On older versions t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2c35a6d35167` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7d6142491104` · [字段定义](../../DATASET.md)*

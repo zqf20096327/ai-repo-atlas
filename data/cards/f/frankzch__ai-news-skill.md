@@ -2,44 +2,43 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/frankzch/ai-news-skill) · [官网](https://inbrief.info) · 个人维护 · 中文 README
 
-**让编码 agent 用自然语言获取每日 AI 新闻摘要的技能**
+**编码 Agent 内取 AI 新闻的技能：聚合 370+ 来源生成摘要**
 
-面向 Claude Code、Codex、OpenClaw 与 Antigravity 的 Agent Skill：用户以自然语言提问即可获得来自 370+ 策展来源的去重摘要，包括 16 个新闻源、Hacker News 与 16 个 Reddit 源、约 310 位 X 上的 AI 从业者、13 个 YouTube 频道、Hugging Face 论文与 GitHub Trending，来源每 2 小时刷新。数据处理由 InBrief.info 免费提供，无 API key 时每次请求上限 3 条，登录 6 条，会员 100 条。安装只需一次 git clone 到各 agent 的技能目录，支持中英文摘要输出。
+面向 Claude Code、Codex、OpenClaw、Antigravity 的 Agent Skill，按 AgentSkills 开放标准以 SKILL.md 描述元数据与指令。数据来源 370+ 个策展条目：AI 实验室官方博客、X 上约 310 位 AI 从业者、Reddit/HN、13 个 YouTube 频道（转写摘要）、Hugging Face 论文与 GitHub Trending，每 2 小时自动刷新。后端数据处理由 InBrief.info 免费提供，访客每类返回前 2 条，注册后前 4 条，会员全量；可用自然语言按类别/来源/时间范围/语言过滤，输出中英文摘要或 JSON。自托管可另用开源 ai-news-brief。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 370+ 策展来源，含约 310 位 X 上的 AI 从业者与 13 个 YouTube 频道
-- 来源每 2 小时自动刷新
-- 通过自然语言控制类别/来源/时间范围/摘要长度等过滤条件
-- 结果可打印到终端或导出 JSON，摘要支持中英文
+- 370+ 策展来源，含约 310 位 X 上的 AI 从业者清单，每 2 小时刷新
+- 遵循 AgentSkills 标准，git clone 到对应目录即安装，无需 API key 即可用
+- 自然语言控制过滤条件（类别/来源/时间范围/语言/条数）
+- 中英文双语摘要，可导出 JSON
 
 ## 适用场景
 
-- 在 Claude Code/Codex 里直接问今天的 AI 新闻并获取摘要
-- 不刷 X 也能跟踪约 310 位 AI 从业者的高互动帖子
-- 按类别和来源过滤订阅 AI 资讯并导出 JSON
+- 在编码 Agent 会话里直接问今天的 AI 新闻生成摘要
+- 不刷 X 追踪 AI 从业者的高热度帖子
+- 过滤特定来源或时间范围的 Reddit/HN 讨论
 
 ## 场景标签
 
- · 领域:AI 资讯聚合/agent 工具
+ · 领域:资讯聚合/Agent Skill
 
 ## 证据(README 行号)
 
 > L10: Ask your coding agent *"what happened in AI today?"* and get a deduplicated, summarized digest from **370+ curated 
-> L16: Works with Claude Code, Codex, OpenClaw and Antigravity (see Quick Start for paths).
-> L47: Install this skill into your AI agent (supports OpenClaw, Claude Code, Antigravity, Codex)
+> L87: ### 🔧 AgentSkills Compatible
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `fd591a4e1274` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8b58d8a53152` · [字段定义](../../DATASET.md)*

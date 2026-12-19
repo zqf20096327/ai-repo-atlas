@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
 
-**在本地电脑运行 AI 编程 agent 团队并逐一隔离的开源应用**
+**在本地电脑编排一组 AI 编码 agent 的桌面应用**
 
-用 Electron 打包的桌面应用，在本机 VM 内并行运行多个 AI 编程 agent：每个 agent 获得独立 Linux 容器（独立网络、Docker、端口与数据库）、独立 git 分支/worktree、带浏览器的桌面环境，可在界面实时观看或接管操作。通过一个 lead 聊天创建与指挥 agent，工作产物附录像、截图、diff 与 pull request 供审查合并，并保留项目记忆供后续 agent 使用。支持手机 QR 配对跟进。依赖 /dev/kvm，远程环境依赖非开源的 hub 程序。
+在用户自己的电脑上通过 VM 运行多个 AI 编码 agent：每个 agent 获得独立的 Linux 容器（独立网络、Docker、端口、数据库）、独立分支与 worktree，并配有可观看、可接管的桌面与浏览器。一个 lead 聊天负责创建与调度 agent、转交提问、维护项目记忆。agent 在真实应用中测试并保留截图与录屏作为证明。支持 Claude Code、Codex、OpenCode、Cursor、Gemini CLI、GitHub Copilot CLI 六种工具，使用用户自己的账号。Linux 正式支持，macOS/Windows 为 alpha，需 8 GB 内存与 /dev/kvm。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个 agent 独立 Linux 容器：独立网络、Docker、端口，互不冲突
-- 每个 agent 配桌面与浏览器，可实时观看并一键接管
-- 工作附录像/截图/diff/PR 作为审查依据，附带步骤时间线
-- 六种 AI 编程 CLI（Claude Code/Codex/OpenCode/Cursor/Gemini CLI/Copilot CLI）共用一个聊天指挥
+- 每个 agent 独立 Linux 容器：独立网络、Docker 与全部端口
+- lead 聊天调度 agent 并维护跨 agent 的项目记忆
+- agent 以截图/录屏/测试运行/diff 作为工作证明供审查后合并
+- 手机扫码配对，可实时跟进并合并
 
 ## 适用场景
 
-- 同时让多个 agent 并行处理不同任务而互不干扰
-- 通过录像与截图核验 agent 实际完成了工作再合并
-- 在本地环境中运行 agent，代码不离开本机
-- 用手机远程跟进 agent 进度并回答其提问
+- 在自己的电脑上并行运行多个编码 agent 开发同一项目
+- 通过 lead 对话统一指挥多个 agent 而非开多个终端
+- 审查 agent 附带的录屏与测试证明后再合并代码
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  An open-source app that runs a team of AI coding agents on your own computer, each with a Linux machine of its own,
-> L45: - **Six AI tools, your own accounts.** Claude Code, Codex, OpenCode, Cursor, Gemini CLI and GitHub Copilot CLI in t
-> L63: Each of these runs coding agents in parallel; they differ in what an agent gets, and in who
+> L18: Tell a project's **lead** what you want. It starts the agents the work needs, each one Claude
+> L68: ||AgentBox|T3 Code|Conductor|Claude Squad|Vibe Kanban|Codex cloud|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `394ebe8568ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ac8c6028bdd` · [字段定义](../../DATASET.md)*

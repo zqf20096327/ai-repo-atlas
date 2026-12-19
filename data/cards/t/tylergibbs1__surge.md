@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/tylergibbs1/surge) · [官网](https://surgeforecast.com) · 个人维护
 
-**美国电网日前负荷概率预测：Chronos-2 微调模型+库+API+playground**
+**美国电网日前负荷概率预测库与服务，覆盖 53 个平衡机构**
 
-对 Chronos-2 基础模型在 7 年 EIA-930 数据（53 个报送需求的平衡机构）上微调，生成美国电网日前概率性负荷预测，输出中位数与 80% 区间。包含三部分：Python 库 surge（拉取并整合 EIA-930 负荷、ASOS 温度、风光出力等公开数据）、FastAPI 推理服务（NDJSON 流式、OpenAPI 文档）、Next.js 在线 playground（surgeforecast.com）。基准采用因果协变量策略，预测仅用预测时点可得信息；README 说明校准略有偏差（名义 80% 区间实际约 76%）且 5 个 BA 的 MASE 分母受异常值影响。
+面向美国电网的日前负荷预测工具：提供微调后的 Chronos-2 模型（基于 7 年 EIA-930 负荷数据训练）、Python 数据拉取与整编库、FastAPI 推理服务及托管 playground。模型 checkpoint 从 Hugging Face 自动下载，需配置免费的 EIA API key。README 详细披露评估协议修订、数据缺陷校正与校准偏差（80% 区间实际覆盖约 76%）等限制。v2 checkpoint 未按新协议重新评分，标注为未验证。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Chronos-2 微调模型 surge-fm-v3，覆盖 53 个 EIA-930 平衡机构
-- 因果协变量基准（causal_guard 扰动检验），2025 留出集 Test MASE 0.540
-- Python 数据库 + FastAPI 推理服务 + 在线 playground 三件套
-- 每日 06:15 UTC 定时全量预测并写入 Vercel Blob，边缘缓存回退 Modal 推理
+- 微调 Chronos-2 模型，覆盖 53 个上报需量的平衡机构
+- FastAPI 推理服务，支持 NDJSON 流式输出与 OpenAPI 文档
+- 含因果性校验的评估协议（causal_guard 验证协变量策略）
+- Next.js playground 提供地图、网格、实时曲线等四种视图
 
 ## 适用场景
 
 - 获取美国各平衡机构的日前负荷概率预测
-- 拉取并整合 EIA-930 等公开电网数据做自己的分析
-- 复现因果协变量协议下的负荷预测基准实验
+- 自建电网负荷预测 API 服务
+- 研究负荷预测中天气协变量的使用方式
 
 ## 场景标签
 
- · 领域:能源/电力负荷预测
+`微调` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: A fine-tuned Chronos-2 foundation model + FastAPI service + hosted
-> L28: - `surge-fm-v3` — Chronos-2 fine-tuned on 7 years × 53 BAs of load with
+> L5: **Open, probabilistic day-ahead load forecasts for the US power grid.**
+> L18: *Chronos-2 fine-tuned on 7 years of EIA-930 load + ASOS temperature + calendar
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `fd52e06ac8dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `17607e7496f6` · [字段定义](../../DATASET.md)*

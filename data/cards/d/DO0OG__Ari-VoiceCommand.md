@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DO0OG/Ari-VoiceCommand) · [官网](https://ari-voice-command.vercel.app) · 个人维护 · 中文 README
 
-**Windows 开源 AI 语音助手：唤醒词对话并自动操作桌面**
+**Windows 语音助手与桌面自动化 agent，支持本地 LLM**
 
-面向 Windows 10/11 桌面用户的语音助手应用：通过唤醒词、快捷键或点击桌面角色发起对话，逐句朗读回答、可随时打断；识别音量、截图、启动应用等常用命令并本地直接执行，复杂任务由 agent 分步规划执行。模型可选本地 Ollama、托管服务或任意 OpenAI 兼容服务器；语音识别支持 Google 或离线 Whisper，合成支持 Edge、本地 CosyVoice3 等多种引擎。具备记忆、插件/SKILL.md/MCP 扩展、Telegram 远程命令（默认关闭）。仅限 Windows 64 位，提供安装包与源码运行两种方式。
+面向 Windows 10/11 的开源语音助手：通过唤醒词、快捷键或桌面角色触发，本地识别执行简单命令，复杂任务由 agent 制定计划并逐步执行、可要求确认。模型可选本地 Ollama、托管服务商或 OpenAI 兼容服务器；语音识别用 Google 或离线 Whisper，合成支持 Edge、本地 CosyVoice3 等；带对话记忆、插件与 SKILL.md/MCP 扩展、Telegram 远程指令，并提供安装包或源码运行两种方式。文档以韩文为主。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 唤醒词/快捷键/点击角色三种唤醒方式的语音对话，可随时打断
-- 常用命令不经 LLM 本地直执行，复杂任务 agent 分步执行
-- Ollama 本地模型 + Whisper + CosyVoice3 + 本地嵌入的全本地处理路径
+- 唤醒词/热键/点击触发的语音对话，支持随时打断
+- 简单命令本地直接执行，复杂任务逐步规划执行
+- 可全本地运行：Ollama + Whisper + CosyVoice3 + 本地嵌入
 - 插件、SKILL.md 技能与 MCP 服务器扩展机制
 
 ## 适用场景
 
-- 用语音控制电脑音量、截图、启动应用等日常操作
-- 在 Windows 上运行全本地化、数据不出机的 AI 助手
-- 通过对话让 agent 执行多步骤桌面任务
-- 通过 Telegram 远程向 PC 发送指令
+- 语音控制电脑的音量、截图、启动应用等操作
+- 离线环境下用本地模型完成语音助手交互
+- 用插件和 MCP 扩展桌面自动化能力
+- 设置晨间简报与低电量等主动提醒
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L22: Ari is an **open-source AI voice assistant for Windows**. Call it with a wake word or a hotkey, or click the deskto
-> L31: |**Voice conversation**|Start talking with a wake word, a hotkey, or a click on the character. Answers are spoken s
+> L34: |**Model choice**|Use local Ollama models, hosted providers, or any OpenAI-compatible server.|
+> L84: With Ollama for the LLM, Whisper for speech recognition, CosyVoice3 for speech synthesis, and local embeddings for 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1a635209f7aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `607d256d28fb` · [字段定义](../../DATASET.md)*

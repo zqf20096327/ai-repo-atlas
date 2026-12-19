@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/anbeime/ai-trend-publish) · [官网](https://ai-trend-publish.vercel.app) · 个人维护 · 中文 README
 
-**AI 内容创作全栈平台：热点采集、AI 生成、多平台自动发布**
+**给内容创作者的热点采集与 AI 文章/视频生成发布平台**
 
-由微信小程序、FastAPI 后端与 React 前端组成的 AI 内容创作平台，从四个项目（ai-trend-publish、tiktok-gen、cobalt、Agent-Reach）合并重构而成。功能链路为：从 Miyucaicai 热榜、V2EX、微博、知乎采集热点，经 7 步 Agent 流水线（热点→脚本→分镜→合成→质检→适配→发布）用 LLM、TTS、AI 图片与数字人视频接口生成内容，再通过微信公众号、小红书等渠道发布（抖音/B站/Twitter 为开发中状态）。内嵌 cobalt 媒体下载引擎。需自行配置各 AI 服务 API；README 含站群互引推广内容。
+由微信小程序、FastAPI 后端与 React 前端构成的全栈内容平台，由四个项目合并重构而成。功能覆盖四个热点数据源采集（Miyucaicai/V2EX/微博/知乎）、AI 内容生成（LLM 文案、TTS 语音、AI 图片、数字人视频，含 7 步 Agent 流水线）、微信公众号与小红书自动发布（抖音/B站/Twitter 标注为开发中），并内嵌 cobalt 媒体下载引擎支持 21+ 平台。提供 pip/npm 源码启动与 Docker Compose 一键部署两条路径；PostgreSQL 与 Redis 标注为可选。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 7 步 Agent 工作流引擎：热点→脚本→分镜→合成→质检→适配→发布
-- LLM 文案（GLM-4.7/OpenAI 兼容）、TTS（含音色克隆）、AI 图片、数字人视频四类生成能力
-- 微信公众号（草稿箱 API）与小红书（Cookie）发布已实现，抖音/B站/Twitter 开发中
-- 内嵌 cobalt 引擎，支持 21+ 平台媒体下载
+- 7 步 Agent 流水线：热点→脚本→分镜→合成→质检→适配→发布
+- 数字人视频生成支持 WaveSpeed InfiniteTalk、火山引擎 Ark Seedance、Agnes Video
+- 内嵌 cobalt 引擎下载 YouTube/Bilibili/TikTok 等 21+ 平台媒体
+- Docker Compose 一键部署与微信小程序端
 
 ## 适用场景
 
-- 自动采集热点并批量生成图文/视频内容发布到公众号和小红书
-- 用数字人视频和 TTS 语音制作短视频内容
-- 统一管理多平台内容发布通道
+- 每天自动抓取 AI/技术热点并生成公众号文章
+- 批量生成带 TTS 语音的短视频并发布到小红书
+- 从 YouTube 等平台下载素材用于内容二次创作
 
 ## 场景标签
 
-`工作流自动化` `AI 写作` `语音合成` `视频生成` · 领域:效率与自动化
+`AI 写作` `语音合成` `视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L16: 一个集微信小程序 + FastAPI 后端 + React 前端的 **AI 内容创作全栈平台**，支持热点采集、AI 内容生成（文章/视频/数字人）、多平台自动发布。
-> L39: ### AI 内容生成
 > L44: - **工作流引擎** — 7 步 Agent 流水线（热点→脚本→分镜→合成→质检→适配→发布）
+> L39: ### AI 内容生成
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e088003f6508` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `da4aa56ff4e8` · [字段定义](../../DATASET.md)*

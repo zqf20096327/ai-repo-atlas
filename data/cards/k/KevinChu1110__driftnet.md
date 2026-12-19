@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
 
-**把聊天里分享的链接自动归类、摘要、可搜索的本地收藏目录**
+**把群聊里分享的链接抓取、摘要并归档为本地可搜索知识库**
 
-本地运行的链接收集与整理工具：通过群聊机器人（LINE/Slack/Discord/Telegram）、Chrome 扩展、命令行或 HTTP 接口接收链接，追踪帖子指向的实际项目，将页面裁剪为约 350 token 的大纲后调用模型生成一句话摘要，并按用户文件夹自动归类，存入本地 SQLite 支持全文检索。可接入任意模型或不使用模型（此时链接不分类）。另通过 MCP、/llms.txt、webhook 等方式供 AI agent 读写同一目录。需 Node.js 22.13+。
+driftnet 是一个本地优先的链接收集与整理工具：用户在群聊（LINE/Slack/Discord/Telegram）、浏览器、命令行或通过 agent 丢入链接，工具追踪到链接真正指向的项目，生成用户语言的一句话摘要并按用户文件夹结构归档，存入本地 SQLite 目录，支持全文检索（含中文）。不配置模型时链接仍保存为未分类状态，agent 可经 MCP 读取并改写笔记。要求 Node.js 22.13+，支持 npx 单命令、源码、Docker 运行，并有桌面应用与 PWA 形态。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多入口收链：Discord/Telegram/Slack/LINE 机器人、Chrome 扩展、命令行、HTTP
-- 页面裁剪至约 350 token 后再送模型，重复链接不计费
-- 可使用任意模型或不使用模型（无模型时链接不分类列出）
-- MCP、/llms.txt、/feed.xml 与 webhook 供 agent 读写目录
-- 拒绝私网/本地地址，检测 prompt injection 且不传给 agent
+- 多入口抓取：Chrome 扩展、聊天机器人、PWA Share Target、CLI、HTTP 调用
+- 本地 SQLite 目录与全文搜索（含中文），数据留在本机，可导出 Markdown/Obsidian/Notion
+- MCP 提供 15 个工具，agent 可读写同一目录；兼容 Claude Code 插件、Gemini CLI 扩展
+- 任意模型或无模型均可运行；来源声誉学习与 prompt injection 防护
 
 ## 适用场景
 
-- 把群里分享的文章和仓库收集起来做成可搜索的个人目录
-- 让 AI 自动摘要并归类收藏的链接，用思维导图整理文件夹
-- 让 Claude Code 等 agent 通过 MCP 读取自己的收藏目录
+- 把群里随手转发的文章和仓库沉淀成可搜索的本地收藏夹
+- 团队/家庭群聊用机器人自动归档每日分享的链接
+- 让 Claude Code 等 agent 通过 MCP 检索和保存共享链接记忆
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`聊天机器人` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L29: in your language, and files it in your own folders, in a local catalogue with full-text search
-> L78: - 🧩 **Any model or none, and it stays yours.** An API, your Claude or Google subscription, Ollama, or no model (lin
+> L24: **driftnet is the net you leave in that current.** Drop links in a group chat (LINE, Slack, Discord,
+> L164: - 🧩 **Any model or none, and it stays yours.** A free local model through Ollama, a Claude or Gemini subscription 
+> L47: Your browser opens **http://localhost:8787** (*localhost* means "this machine"; nobody else can see it). Go to **⚙ 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9b8f9207abda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `571d760e9cb0` · [字段定义](../../DATASET.md)*

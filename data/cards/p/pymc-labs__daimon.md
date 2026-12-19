@@ -2,44 +2,45 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pymc-labs/daimon) · [官网](https://daimon.pymc-labs.com/) · 组织维护
 
-**面向团队聊天的开源数据科学 agent，运行分析并回帖**
+**企业级 agent 工作流治理层：工具权限、独立审批与可验证运行记录**
 
-由 PyMC Labs 开发的 Discord/Slack/Teams 聊天机器人：在频道中被 @ 后开线程，写代码、用 PyMC 拟合贝叶斯模型，回帖附模型、图表、不确定性解读与可复现的 marimo notebook。支持多轮上下文、定时例程任务、连接 Notion/Linear/GitHub 等 MCP 服务器，并提供 Claude Code 插件将实例暴露为 MCP 服务。基于 Anthropic Managed Agents 构建，可改用 OpenAI 后端（部分功能缺失）；自托管需 Docker、Postgres 与 API key，另有托管版。项目自述处于早期阶段。
+定位为企业 agent 工作流的治理层：定义 agent 可调用的工具权限，对变更要求独立双人审批（禁止自批、发起人不能审批），并以 CLI 校验每次运行记录的完整性。支持 Microsoft Teams、Slack、Discord 与定时任务作为入口，开发者可从 Claude Code、Codex 等 MCP 客户端调用其 agent。用户自行运维 Daimon 与 Postgres，仓库提供 Azure Container Apps 模板，本地可通过 Docker Compose 快速启动，支持 test mode 跳过真实写入。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 线程内运行分析，返回模型、图表与可复现 marimo notebook
-- 用 PyMC 拟合贝叶斯模型并给出不确定性解读
-- 定时例程任务与 MCP 服务器（Notion/Linear/GitHub 等）接入
-- 多租户隔离，一次部署服务多个 Discord 服务器/Slack 工作区
+- 工具权限管控与工作区/频道级访问检查
+- 双人独立审批机制：禁自批、发起人不可审批、每人计一次
+- CLI 校验运行记录完整性（daimon workflows verify）
+- test mode 将审批发给测试者并跳过真实写入
 
 ## 适用场景
 
-- 在团队频道里直接提问做数据分析与 A/B 测试判断
-- 定时拉取数据并在指定频道发布汇总
-- 把分析实例作为 MCP 服务器接入 Claude Code
+- 数据科学/贝叶斯计算结果发布前需双人审批
+- 多团队共享工作流时按权限隔离各自可见的记录
+- 上线前用合成记录验证各受众的数据访问边界
+- 自托管企业 agent 平台的运行留痕与审计
 
 ## 场景标签
 
-`数据分析` `聊天机器人` · 领域:效率与自动化
+`工作流自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **The open source data science agent for Discord, Slack and Microsoft Teams.**
-> L7: daimon joins your team's chat, writes and runs code, fits Bayesian models
-> L8: with PyMC, and posts charts and runnable notebooks
+> L11: **The governance layer for enterprise agent workflows**
+> L48: You operate Daimon and Postgres. Requests can enter through Microsoft Teams, Slack, Discord or a schedule. Develope
+> L58: Start with the local quickstart using Docker Compose, a model provider and a Discord server you control. For a team
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `b0d92e294e85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `304d40ede85a` · [字段定义](../../DATASET.md)*

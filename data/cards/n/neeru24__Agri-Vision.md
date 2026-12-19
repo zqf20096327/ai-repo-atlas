@@ -2,9 +2,9 @@
 
 ⭐ 26 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/neeru24/Agri-Vision) · [官网](https://agri-vision-3.onrender.com/) · 个人维护
 
-**面向棉农与科研者的棉花图像生长阶段与病害检测系统**
+**为农民与研究者分析棉花作物生长阶段与健康状况**
 
-基于深度学习与计算机视觉的作物图像分析系统：用户上传棉花（另含番茄、马铃薯部分能力）照片，系统用 YOLOv8 检测 5 个生长阶段、用 ResNet50 分类蚜虫、细菌性枯萎病等 8 类健康状况，输出置信度、管理建议与结合 OpenWeather 天气数据的产量估计，并提供 Grad-CAM 热力图解释。以 Flask Web 界面与 REST API 交付，支持 Docker 或本地 Python 运行。训练数据来自 Roboflow 与 Kaggle 公开数据集。
+基于深度学习与计算机视觉的棉花作物分析系统：对上传的作物图像检测生长阶段（棉花 5 个阶段）、识别病害（蚜虫、细菌性枯萎病等 8 类），输出置信度分数、农事建议与结合天气数据的产量估算。技术栈为 Flask + PyTorch + OpenCV + Ultralytics，使用 YOLOv8 做生长阶段预测、ResNet50 做病害分类，并提供 Grad-CAM 热力图解释。支持棉花、番茄、土豆三种作物，提供 Web 界面与 REST API，可 Docker 部署或本地 Python 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- YOLOv8 生长阶段检测（棉花 mAP50 60.06%，推理 3.3ms）
-- ResNet50 病害分类（棉花准确率 99.83%），附 Grad-CAM 可视化
-- 结合 OpenWeather 天气数据的产量估计与建议
-- Flask Web 界面 + REST API，Docker 一键运行
+- YOLOv8 生长阶段预测 + ResNet50 病害分类，附模型指标
+- Grad-CAM 热力图可视化病害分类依据
+- REST API /api/analyze 支持传入经纬度与田地面积
+- 结合 OpenWeather 天气数据计算产量估算乘数
 
 ## 适用场景
 
-- 上传棉花照片判断生长阶段与病害并获取管理建议
-- 通过 REST API 程序化集成作物分析能力
-- 农场结合天气数据估计产量与收获时机
+- 上传棉田照片判断棉铃所处生长阶段以安排采收
+- 识别番茄叶片病害并获取处理建议
+- 通过 API 将作物分析集成到农业管理系统
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Agri-Vision is an AI-powered system that analyzes cotton crop images to determine growth stages and health condition
-> L28: - Detect cotton growth phases
-> L29: - Identify cotton crop diseases
+> L26: Agri-Vision uses deep learning and computer vision techniques to:
+> L44: - 🌐 **Web Interface** (Flask-based)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `443b1c0fd4b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1233dc501f99` · [字段定义](../../DATASET.md)*

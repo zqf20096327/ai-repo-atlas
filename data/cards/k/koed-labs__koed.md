@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
 
-**为 Codex/Claude Code/Pi 提供本地长期记忆的代理记忆层**
+**给 AI 编码 Agent 提供本地长期记忆的存储与检索层**
 
-Koed 是一个在后台自动捕获 AI 编码会话的记忆层，将决策、失败尝试与上下文存入本机 Postgres+pgvector，供 AI 客户端通过 MCP 工具检索；带引用来源的 memory_answer 工具、Capture Policies 与本地隐私过滤模型控制留存内容，Koed Desktop 提供浏览界面。由 Apache-2.0 许可，文档另标注 Commercial feature boundary；本版本仅单设备运行，设备配对与同步默认关闭。
+在后台捕获 Codex、Claude Code、Pi、Antigravity、Grok Build 等 AI 客户端的会话，构建可检索的长期记忆，下一会话可读取上次会话的决策与上下文；通过 memory_answer MCP 工具返回带引用的证据。本地优先架构：Postgres、pgvector 与模型运行在 KOED_HOME 下，无 Docker、无云账户，隐私过滤由本地模型执行。提供 Desktop 界面、无 Desktop 的核心安装路径与 Server 独立安装脚本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Koed 是一个在后台自动捕获 AI 编码会话的记忆层，将决策、�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 后台零操作捕获 Codex/Claude Code/Pi 会话
-- memory_answer MCP 工具返回带引用的证据
-- 本地运行 Postgres+pgvector，无 Docker 无云账户
-- Capture Policies、Capture Pause 与本地隐私过滤模型
+- 后台零操作捕获多种 AI 客户端会话
+- memory_answer MCP 工具返回带引用的检索证据
+- Postgres + pgvector 本地存储，含本地隐私过滤模型
+- Koed Desktop 可浏览全部项目与会话记录
 
 ## 适用场景
 
-- 让 AI 编码会话延续上次项目上下文，不用重复交代
-- 团队在私有服务器部署共享代理记忆
-- 按策略控制哪些会话内容被记录和脱敏
+- 让 AI 编码会话延续上周的决策与失败尝试记录
+- 在本地或自管服务器上为 Agent 建立私有记忆库
+- 团队服务器上部署共享记忆并做加密备份
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Koed 是一个在后台自动捕获 AI 编码会话的记忆层，将决策、�
 ## 证据(README 行号)
 
 > L18: Koed ends that. It captures your AI coding sessions in the background and gives
-> L23: searches it. Your AI Client writes the answers, so no extra LLM sits in the
+> L22: Your memory stays on your machine or on a server you run. Koed stores and
 > L37: - **Recall with receipts.** The `memory_answer` MCP tool gives your AI Client
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `ce09a75d1206` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d5888a1acf11` · [字段定义](../../DATASET.md)*

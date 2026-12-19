@@ -2,34 +2,35 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
 
-**把 3D 树状骨架转为可平折折纸折痕图与 3D 模型的 Python 管线**
+**面向折纸设计者的盒式褶皱折痕图案生成库与 CLI**
 
-COrigami 论文的配套 Python 库与 CLI：将度量 3D 树骨架经 prepare/pack/solve/shape 等阶段转换为盒式折叠（box-pleating）折痕图案与带阴影 3D 造型，并用移植的 Flat-Folder 做全局平折可行性验证。提供 47 个内置骨架示例、2D/3D 可视化输出、JSON 序列化、19 工具造型工具箱，并在 .agents/ 下附带 5 个供编码 agent 使用的技能文件。需 Python 3.14+，另附浏览器端 Studio 静态站点展示预计算模型。
+DeepMind 发布的 Python 库与 CLI（bp_pipeline），将度量 3D 树状骨架（StickFigure）转换为全局可平折的盒式褶皱折痕图案与 3D 成形模型，流程覆盖骨架校验、整数网格装箱搜索、折痕求解、全局平折性验证与 3D 塑形。附带浏览器 Studio 与基于 Pyodide 的本地编辑器、47 个内置示例，以及打包在 .agents/ 下的六个 agent 技能。需 Python 3.14+，从源码安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 StickFigure 到折痕图再到 3D 造型的分阶段不可变管线与一键 bp.fold()
-- 全局平折可行性独立验证（Flat-Folder 移植）
-- 47 个内置示例骨架与 2,676 棵树的基准评测
-- .agents/ 下捆绑 5 个 AI agent 设计技能与端到端 designer agent
+- 骨架到折痕图案到 3D 成形的完整流水线与 bp.fold 一键调用
+- 全局平折性验证（移植自 Flat-Folder）与 2,676 树基准评测
+- 浏览器 Studio 导出 720p–4K 60fps 折叠视频，编辑器本地运行零上传
+- 捆绑六个 AI agent 技能与端到端设计 agent 定义
 
 ## 适用场景
 
-- 把树状骨架 JSON 自动折算为可平折的折痕图案
-- 为折纸设计研究做基准与可折性验证
-- 在编码 agent 中加载捆绑技能辅助折纸造型迭代
+- 把 3D 骨架设计转成可平折的盒式褶皱折痕图案
+- 在浏览器中折叠、展开并导出折纸动画与展示视频
+- 折纸计算研究的基准评测与可复现实验
+- 为编码 agent 配置折纸设计技能
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ COrigami 论文的配套 Python 库与 CLI：将度量 3D 树骨架经 prepare/p
 
 ## 证据(README 行号)
 
-> L51: `bp_pipeline` (`bp`) is a standalone Python library and CLI accompanying the
-> L81: 6. **3D Origami Shaping, Pose Recipes & Bundled Agent Design Skills**:
-> L87:  (`bp.build_folded_mesh_3d()`), and portable AI agent skills under
+> L79: `bp_pipeline` (`bp`) is a standalone Python library and CLI accompanying the
+> L117:  (`bp.build_folded_mesh_3d()`), and portable AI agent skills under
+> L205: Six portable AI agent skills and an end-to-end designer agent definition are
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `57b40ae7f66c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `dfb708ccd462` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/SweetSophia/noosphere) · [官网](https://noosphere-memory.com) · 个人维护
 
-**AI agent 的自托管记忆与知识层，兼作人类 Markdown wiki**
+**为 AI agent 与人共用的自托管记忆/知识层**
 
-自托管的知识/记忆服务，供 AI agent 与人共用同一数据：agent 通过 MCP 工具或 REST 读写项目记忆（草稿保存后由人策展为 wiki 文章），人通过 Web UI 浏览、编辑、检索 Markdown 文章。基于 PostgreSQL（含 Redis 加速），支持主题层级、修订历史、scoped API key 权限、Obsidian 导入导出；集成 OpenClaw、Codex CLI、Hermes Agent、OpenCode、Kilo Code 等，可选 pgvector 混合检索与 llama.cpp 本地 embedding。经校验安装器以 Docker Compose 部署。当前分支为 1.15.1 发布候选，因 Zod 依赖资质问题处于 hold 状态，公开版本仍为 1.15.0。
+自托管的知识与记忆层，agent 用于召回、保存和整理项目级持久知识，人通过同一份数据获得可浏览的 Markdown wiki（主题、修订历史、范围访问、Obsidian 导入导出）。数据层基于 PostgreSQL（默认全文检索，可选 pgvector 混合检索）加 Redis。提供五类集成面：OpenClaw、Codex CLI/MCP、Hermes Agent、OpenCode、Kilo Code 及任意 REST 客户端；agent 保存默认为草稿记忆候选，经人工策展后进入 wiki 文章。安装依赖 Docker Compose v2 与 Node.js 22+，通过打包启动器或源码安装。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 与人共享同一 PostgreSQL 记忆库，草稿记忆经人工策展进 wiki
-- Codex CLI 提供 5 个原生 MCP 工具与 npx 独立安装
-- scoped API key 按范围限制读写权限
-- 可选 pgvector/RRF 混合检索与 llama.cpp 本地 embedding
+- agent 与人共享同一记忆数据，支持多 agent 系统同时接入
+- 草稿保存→策展工作流：自动记忆可审查后晋升为 wiki 文章
+- 作用域 API key 限制 agent/用户可读写的内容
+- 可选 pgvector 混合检索，支持 llama.cpp 本地 embeddings
 
 ## 适用场景
 
-- 给多个 agent 工具（OpenClaw/Codex/OpenCode 等）挂接同一份项目记忆
-- 把 agent 自动记忆策展为可浏览的团队 wiki
-- 通过 Obsidian 同步在 Markdown 工作流中使用记忆数据
+- 让编码 agent 跨会话召回项目上下文与已确认事实
+- 把 agent 自动捕获的记忆策展成团队可维护的 wiki
+- 多 agent 工具（Codex CLI、OpenCode 等）共用一个知识实例
+- 通过 Obsidian 工作流同步 Markdown 知识库
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4: Noosphere is a self-hosted knowledge and memory layer for AI agents and humans.
-> L14: - **Agent memory**: recall relevant project context, save draft memory
-> L160: ## Choose an Integration
+> L19: - **Integration-first design**: OpenClaw, Codex CLI, Hermes Agent, OpenCode,
+> L186: The memory layer normalizes results from providers, ranks them, deduplicates
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `36a7de89f4f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f72d2ff06946` · [字段定义](../../DATASET.md)*

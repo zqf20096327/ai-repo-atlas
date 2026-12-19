@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/photon-hq/dsh-imessage) · [官网](https://photon.codes) · 组织维护
 
-**给 DeepSeek Harness 加 iMessage 通道的 Photon 托管插件**
+**为 DeepSeek Harness 提供托管 iMessage 通道的插件**
 
-dsh-imessage 是 DeepSeek Harness（DSH）的 web profile 插件：用户通过 Photon 设备登录授权、保存发送手机号并获得一个托管 iMessage 号码，来自该号码的短信即成为 DSH 提示词，DSH 的最终回答以纯文本回发。路由侧严格校验平台、方向、发送方 E.164 号码与专线归属，未授权流量不回复；不记录消息内容、令牌等敏感信息。提供会话管理、审批/问答转发等斜杠命令。v1 仅支持文本直聊，忽略附件、群聊、SMS 与 RCS；每个实例限一个 Photon 账号、一个发送号码与一条托管线路。
+dsh-imessage 是 DeepSeek Harness 的插件，为其 web profile 增加 Photon 托管的 iMessage 传输通道和 Settings 页面。用户通过设备码流程授权 Photon、登记发送方 E.164 号码，获得一个托管 iMessage 号码；来自该号路的入站消息作为 DSH prompt 进入会话，最终回答经脱去 markdown 后回传 iMessage。内置 /help、/new、/switch、/approve 等命令，支持审批请求与提问交互。限制包括：仅支持文本单聊、每实例绑定一个号码与托管线路、不忽略附件与群聊。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ dsh-imessage 是 DeepSeek Harness（DSH）的 web profile 插件：用户通过 
 
 ## 能力要点
 
-- iMessage 入站消息作为 DSH 提示词，最终回答纯文本回发
-- 基于 RFC 8628 设备流的 Photon 授权，令牌与设备码仅存于宿主
-- 严格入站过滤：平台/方向/发送方 E.164/线路归属逐项校验，未授权流量静默忽略
-- 会话切换、审批与问答（/approve、/deny、/answer）经 iMessage 操作，失败即闭环
+- 入站 iMessage 消息转为 DSH prompt，最终回答回传 iMessage
+- 仅回传最终回答，中间推理与工具活动留在 DSH 本地
+- RFC 8628 设备码流程直接经 HTTPS 实现，凭据仅存宿主机
+- 内置会话管理、审批/提问应答与失败关闭（fail-closed）机制
 
 ## 适用场景
 
-- 在手机 iMessage 里直接向 DSH agent 发提示词并收取回答
-- 远程批准或拒绝 agent 的审批请求与提问
-- 为 DSH 配置一条托管 iMessage 专线作为消息入口
+- 通过 iMessage 远程向 DSH 发送任务并接收回答
+- 手机上审批或回答 DSH 运行中的授权请求
+- 在同一工作区切换和管理多个 DSH 会话
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ dsh-imessage 是 DeepSeek Harness（DSH）的 web profile 插件：用户通过 
 
 ## 证据(README 行号)
 
+> L1: # Photon iMessage for DeepSeek Harness
 > L3: `dsh-imessage` adds a Photon-hosted iMessage transport and a **Settings → iMessage** page to the DeepSeek Harness we
-> L16: dsh plugin --profile web add dsh-imessage
+> L7: - DeepSeek Harness `0.1.0-rc.6`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `1f5b234f166f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `03072a95209f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # oxynet-cpet/pyoxynet
 
-⭐ 27 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/oxynet-cpet/pyoxynet) · [官网](https://oxynet-cpet.github.io/pyoxynet/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/oxynet-cpet/pyoxynet) · [官网](https://oxynet-cpet.github.io/pyoxynet/) · 组织维护
 
-**本地分析心肺运动测试数据的深度学习模型包，输出运动强度域与通气阈**
+**对 CPET 数据输出运动强度域与通气阈值的本地研究模型库**
 
-Oxynet 研究论文的开源模型 Python 包：输入逐秒或逐呼吸的 CPET 数据（VO2、VCO2、VE 等信号），返回中等/重度/极重运动强度域的逐秒输出及 VT1/VT2 通气阈位置；模型以冻结的 LiteRT 文件形式本地运行，无需 TensorFlow。另含条件 GAN 生成合成测试与 138 个匿名示例。提供 CNN 与 LSTM 两种模型。声明为研究软件而非诊断设备，不输出置信度，振荡通气分析处于 beta；面向运动科学/科研用户。
+pyoxynet 是基于 Oxynet 论文方法的开源研究包：输入逐秒的 CPET 信号（VO2、VCO2、VE、PetO2、PetCO2、HR），输出 moderate/heavy/severe 三个运动强度域的逐秒概率及 VT1、VT2 交叉点的时间与生理值。内置两个冻结的 LiteRT 模型（CNN 与 LSTM）与一个条件 GAN 用于生成合成 ramp 测试，附带 138 个示例测试，本地运行、不需要 TensorFlow。同组织的 Oxynet 平台是独立的托管 API 服务，模型另行训练。研究软件，非医疗器械，不输出置信度分数。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Oxynet 研究论文的开源模型 Python 包：输入逐秒或逐呼吸的 CPET
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 逐秒输出三个运动强度域与 VT1/VT2 通气阈位置
-- 模型为冻结 LiteRT 文件，本地推理无需 TensorFlow
-- 条件 GAN 生成合成渐增测试（可设定 4 档体能水平），附 138 个匿名示例测试
-- 兼容 Python 3.10-3.14，Windows/Linux/macOS（Apple silicon）
+- 本地推理的冻结 LiteRT 模型：CNN（默认）与 LSTM 可选
+- 条件 GAN 生成合成 ramp 测试，可指定 4 档体能水平
+- 任意采样率可用，自动归一为 1 秒 bin 并 min-max 缩放
+- 无法给出一致阈值时抛出带原因的 ValueError
 
 ## 适用场景
 
-- 分析自己的 CPET 数据，自动定位通气阈与强度域
-- 生成合成测试数据用于方法开发或教学
-- 复现 Oxynet 论文中的模型推理流程
+- 分析自己的 CPET 测试文件，得到 VT1/VT2 与强度域输出
+- 生成合成 CPET 数据用于研究或测试
+- 重跑 Oxynet 论文的开放版 CNN 模型方法
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Oxynet 研究论文的开源模型 Python 包：输入逐秒或逐呼吸的 CPET
 ## 证据(README 行号)
 
 > L18: Give pyoxynet a test and it returns, second by second, the model's output for the moderate, heavy
-> L19: and severe exercise-intensity domains, and the two ventilatory thresholds (VT1 and VT2) where those
-> L128: pyoxynet includes a conditional generative adversarial network (GAN) that generates synthetic
+> L20: outputs cross. It can also generate synthetic tests. Everything runs on your machine: the models
+> L131: pyoxynet includes a conditional generative adversarial network (GAN) that generates synthetic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1aa8348b09c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dfb6259b9286` · [字段定义](../../DATASET.md)*

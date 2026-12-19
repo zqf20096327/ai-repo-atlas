@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/bhanuprassad/lifefetch) · [官网](https://bhanupilleti.dev/#projects) · 个人维护
 
-**Linux/macOS CLI 工具：评估硬件寿命与本地 LLM/游戏运行能力**
+**Rust CLI：估算硬件年龄、游戏与本地 AI 模型运行能力**
 
-Rust 编写的零依赖 CLI 二进制，读取系统硬件信息（DMI/SMBIOS、CPU、内存、GPU、电池）并生成 neofetch 风格或游戏 HUD 形式的报告；内置启发式 EOL 引擎，按 CPU 上市日期与机箱类型基线估算硬件剩余寿命。--caps 模式按显存池化情况对本地 LLM 模型（Q4_K_M/Q8 量化）在不同上下文长度下给出适配判定，并输出游戏分辨率/FPS 档位评分。支持 JSON 输出。估算为启发式结果，不等于厂商保修或 SMART 故障预测。
+以 neofetch 风格输出硬件信息的 Rust CLI：读取 Linux/macOS 系统探测数据，按内置 CPU 世代表与 BIOS 日期交叉核对估算硬件出生日期，结合机箱类型的寿命基线与电池实测磨损给出生命周期阶段；`--caps` 模式按 GPU 分项打游戏分辨率档位，并按选定上下文长度估算各模型在 Q4_K_M/Q8 量化下的显存/内存占用与适配判定（GPU/Hybrid/CPU/No Fit）。支持 JSON 输出、多 GPU 同厂商显存池化估算。提供预编译二进制与多种包管理安装方式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Rust 编写的零依赖 CLI 二进制，读取系统硬件信息（DMI/SMBIOS、
 
 ## 能力要点
 
-- 零依赖纯 Rust 二进制，无需 sudo 读取硬件信息
-- 按 CPU 上市日期与机箱类型基线估算硬件 EOL 与剩余寿命
-- --caps 模式对本地 LLM 模型给出 GPU/Hybrid/CPU 适配判定
-- 同厂商多 GPU 显存池化与每卡开销估算
+- 读取 DMI/SMBIOS、sysctl 等系统数据生成硬件时代与磨损报告
+- --caps 按上下文长度估算本地 LLM 量化模型的显存/内存适配判定
+- 同厂商离散 GPU 显存池化估算，含跨卡开销模型
+- 支持 JSON 输出与 Apple Silicon 统一内存预算参数
 
 ## 适用场景
 
-- 买显卡/内存前先查看本机能跑哪些量化模型
-- 检查笔记本电池健康度与硬件剩余寿命
-- 以游戏 HUD 风格展示系统信息
+- 装机或购买前评估本机能否在本地跑某个量化模型
+- 查看老设备的电池磨损与剩余生命周期估算
+- 以 neofetch 风格展示硬件规格与游戏能力档位
 
 ## 场景标签
 
- · 领域:系统工具/硬件信息
+ · 领域:系统工具/硬件评估
 
 ## 证据(README 行号)
 
-> L3: A fast, zero-dependency, gaming-HUD & neofetch-style CLI binary written in Rust that inspects your system's hardware
-> L129: - **Gaming & Local AI/LLM Capabilities (`--caps`, `--context`)**: Scores gaming resolution/FPS tier and computes p
+> L5: A tiny Rust CLI that reveals your hardware's era, gaming potential and which local AI models it can run. Built for L
+> L106: - **Gaming & Local AI/LLM Capabilities (`--caps`, `--context`)**: Scores gaming resolution/FPS tier and computes p
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `697ec454ee8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4b39fe9d0694` · [字段定义](../../DATASET.md)*

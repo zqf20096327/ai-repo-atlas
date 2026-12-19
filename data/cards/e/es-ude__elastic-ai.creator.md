@@ -2,15 +2,15 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/es-ude/elastic-ai.creator) · [官网](https://es-ude.github.io/elastic-ai.creator/) · 组织维护
 
-**面向 FPGA 的神经网络设计训练与 VHDL 生成库**
+**面向 FPGA 的量化神经网络设计与 HDL 生成库**
 
-University of Duisburg-Essen 智能嵌入式系统实验室开发的 Python 库，属于 ElasticAI 生态：提供 elasticai.creator.nn 包中的量化层（linear、LSTM、hard sigmoid 等）用于设计与训练神经网络，将模型转换为中间表示再翻译为 VHDL，配合第三方工具（如 Xilinx Vivado）编译到 FPGA，并可生成 Elastic Node V5 骨架用于 C stub 接口。当前仅支持 torch.nn.Sequential 可表示的顺序模型，部分模块处于开发或弃用讨论状态。
+elasticAI.creator 是 Python 库，用于设计、训练并编译面向 FPGA 的神经网络：用 `elasticai.creator.nn` 的量化层（定点与纯整数）训练模型，翻译为 VHDL 或 Verilog 硬件描述，再交由第三方工具（如 AMD/Xilinx Vivado）综合。提供与 `torch.nn.Sequential` 用法一致的 Sequential 封装，可直接生成整个网络的硬件设计；开发基于 PyTorch，要求 Python 3.12+，经 pip 或 git 安装，模拟测试需 GHDL/Icarus Verilog。由杜伊斯堡-埃森大学嵌入式智能系统实验室维护。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@ University of Duisburg-Essen 智能嵌入式系统实验室开发的 Python 库�
 
 ## 能力要点
 
-- 提供定点量化层（linear、带批归一化 linear、LSTM）与激活函数
-- 模型翻译为 VHDL，配合第三方工具（如 Xilinx Vivado）编译到 FPGA
-- 可生成 Elastic Node V5 骨架以 C stub 与 FPGA 上的模型交互
-- 模块化架构支持添加自定义 VHDL 组件
+- 支持定点与纯整数（integer-only）量化的神经网络层
+- Sequential 封装可训练后直接生成整个网络的 VHDL/Verilog 设计
+- 输出交由第三方综合工具（如 Vivado）继续流程
+- 提供插件系统与 MNIST 示例、IR（torch2ir/ir2vhdl）文档
 
 ## 适用场景
 
-- 为 FPGA 设计并训练定点量化的神经网络
-- 将 PyTorch 顺序模型转换为 VHDL 部署到 FPGA
-- 在自研 VHDL 组件基础上扩展硬件生成能力
+- 训练量化网络并生成可在 FPGA 上部署的硬件描述
+- 为嵌入式系统做硬件-软件协同设计的神经网络建模
+- 在 Vivado 等综合工具流程中复用 PyTorch 训练的模型
 
 ## 场景标签
 
- · 领域:嵌入式系统/硬件AI
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Design, train and compile neural networks optimized specifically for FPGAs.
-> L5: * design and train it using the layers provided in the `elasticai.creator.nn` package.
-> L6: * translate the model to a target representation, e.g. VHDL
-> L11: The project is part of the ElasticAI ecosystem developed by the Intelligent Embedded Systems Lab of the University 
+> L6: * Design and train it using the quantized layers of the `elasticai.creator.nn` package.
+> L13: The project is part of the elasticAI ecosystem developed by the Intelligent Embedded Systems Lab of the University 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2275920edc3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2e36447334eb` · [字段定义](../../DATASET.md)*

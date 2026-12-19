@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NikolasMarkou/dl_techniques) · 组织维护
 
-**Keras/TensorFlow 高级深度学习组件库：模型、层、损失与训练工具集**
+**面向研究者/工程师的 Keras 深度学习组件库：模型、层、损失一站式**
 
-基于 Keras 3 / TensorFlow 的深度学习组件库，由 Electi Consulting 赞助维护。收录 102 个模型包（12 个家族，覆盖 BERT、Qwen、CLIP、DINO、DETR、SAM、扩散模型、时间序列预测、GNN 等）、约 375 个层模块（注意力、MoE、RoPE 等配注册表工厂）、55 个损失函数、17 个优化器、模型分析套件（校准/权重/信息流/谱分析），以及约 70 个训练入口脚本和 1,558 模块的测试套件。面向用 Keras 构建与训练神经网络的研究者和工程师，以 Python 包形式通过 pip 安装。
+基于 Keras/TensorFlow 的深度学习组件库，由 Electi Consulting 发起并赞助。内容分为五大板块：102 个叶子包的模型实现（语言模型、视觉/多模态、CNN、时序、生成模型、图神经网络等）、约 375 个高级层模块（注意力、归一化、FFN、MoE）、模型分析套件（ModelAnalyzer、WeightWatcher 谱分析、可视化）、56 个损失模块与 17 个优化器，以及 75 个训练入口脚本与统一配置运行方式 `python -m train`。附 1,779 个模块的测试套件，部分移植实现与参考实现做数值对齐校验。面向科研与企业工程场景。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 102 个模型包（语言/视觉/多模态/时间序列/GNN），含 BERT、Qwen、CLIP、SAM 等 Keras 3 实现
-- 约 375 个层模块，配注意力/归一化/FFN/激活等注册表工厂，可单行替换组件
-- 55 个损失函数（含 AnyLoss：将混淆矩阵指标转为可微损失）与 17 个优化器
-- ModelAnalyzer 五维分析（训练动态/权重健康/校准/信息流/谱分析）与 1,558 模块测试套件
+- 102 个叶子包、12 个家族的模型实现（BERT/Gemma/Qwen/Mamba/CLIP/SAM 等）
+- 约 375 个层模块与注册表工厂系统（38 种注意力、27 种激活、22 种 FFN）
+- 56 个损失模块，含 AnyLoss 将混淆矩阵指标转为可微损失
+- ModelAnalyzer 五维度模型分析与 WeightWatcher 谱分析集成
 
 ## 适用场景
 
-- 在 Keras 3 中直接复用论文架构而不必逐仓库收集实现
-- 训练前用谱分析与权重分析评估模型泛化和健康度
-- 在不平衡数据上用 AnyLoss 直接优化 F1 等指标
+- 在 Keras 生态中直接调用最新论文实现的模型架构做研究
+- 为不平衡分类任务寻找可微的 F1/MCC 损失函数
+- 训练后对模型做权重健康、校准、信息流等诊断分析
+- 用统一配置入口训练 NLP/视觉/时序模型
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习/深度学习组件
 
 ## 证据(README 行号)
 
-> L27: - **Next-Generation Language Models** (19 packages): Production-ready implementations of **`BERT`**, **`Gemma`**, *
-> L38: - **Unified Factory Architecture**: A consistent, powerful factory system for creating and validating **35 attentio
-> L71: * **Modern, Maintainable, and Future-Proof**: Built from the ground up for Keras 3 and modern Python, `dl_technique
+> L15: In the rapidly evolving landscape of AI research, groundbreaking techniques are often scattered across countless re
+> L37: - **Pioneering Attention Mechanisms**: Go beyond standard attention with **`DifferentialMultiHeadAttention`**, mode
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8b7dc87446c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cc8a999f4549` · [字段定义](../../DATASET.md)*

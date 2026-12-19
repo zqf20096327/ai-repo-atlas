@@ -2,9 +2,9 @@
 
 ⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/BrokkAi/muse-acp) · [官网](https://github.com/BrokkAi/muse-acp/releases/latest) · 组织维护
 
-**让 Zed 与 JetBrains 等 ACP 客户端使用 Muse Code 订阅的 Rust 适配器**
+**让 ACP 编辑器通过现有 Muse Code 订阅使用编码代理**
 
-连接支持 Agent Client Protocol (ACP) 的编辑器与 Meta Muse Code 的桥接程序：通过 Muse 原生会话协议 (MSP) 与 `muse serve` 通信，复用订阅自带的会话引擎、工具、认证与审批流，支持 ACP v1/v2。单一 Rust 二进制、无运行时依赖，跨 macOS/Linux/Windows。提供 install/install-intellij 命令自动注册 Zed 与 JetBrains 配置；含每会话 Auto-review 机制，由第二个只读 Muse 会话代替用户审批权限请求，并支持 Default/Read-only/Plan 三种模式。工作区另含可复用的 acp-lite 同步 ACP SDK。属独立社区项目，与 Meta 无隶属关系。
+一个无运行时依赖的 Rust 适配器，在支持 Agent Client Protocol (ACP) 的编辑器（Zed、JetBrains IDE 等）与 Meta Muse Code 之间做协议桥接：向编辑器侧使用官方 Rust SDK 实现 ACP v1/v2，向 Muse 侧通过 muse-msp-client 访问原生 MSP 协议，保留 Muse 自身的会话引擎、认证与审批流程。提供 per-session 的 Auto-review 审批代理（由第二个 Muse 会话输出 ALLOW/DENY 判定）、Read-only 与 Plan 模式、环境变量配置与一键注册编辑器设置。独立社区项目，与 Meta 无关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一 Rust 二进制、零运行时依赖，支持 ACP v1/v2
-- install / install-intellij 自动注册 Zed 与 JetBrains IDE 配置（带 .bak 备份与原子写入）
-- 每会话 Auto-review：由独立只读 Muse 会话输出 ALLOW/DENY 审批结论
-- Default / Read-only / Plan 三种会话模式，模式状态持久化
+- 单一 Rust 二进制，无运行时依赖，支持 ACP v1/v2，覆盖 macOS/Linux/Windows
+- Auto-review：将权限请求交给只读、不落盘的评审代理会话判定 ALLOW/DENY
+- muse-acp install / install-intellij 一键写入 Zed 与 JetBrains 配置，带备份与原子替换
+- Read-only 与 Plan 模式由 Muse 侧 --disable-write --disable-shell 强制执行
 
 ## 适用场景
 
-- 在 Zed 或 IntelliJ 等 JetBrains IDE 中使用已有的 Muse Code 订阅
-- 让 AI 编码代理的权限审批由审阅代理自动决策而非逐条点击
-- 以只读或计划模式在编辑器中让 Muse 调研并提方案
+- 在 Zed 或 IntelliJ 中复用现有 Muse Code 订阅进行 AI 编码
+- 为 MCP 客户端生态接入 Muse 作为编码代理
+- 需要自动审批工具调用但保留高风险动作人工边界的团队
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L11: `muse-acp` is a bridge between editors that speak the
 > L18: The adapter is one small Rust binary with no runtime dependencies. It supports
-> L83: - **Muse Code** installed, authenticated, and available as `muse` on `PATH`.
+> L42: > `muse-acp` is an independent community project. Muse Code and Muse Spark are
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0ead199e077a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f8d79135d7a9` · [字段定义](../../DATASET.md)*

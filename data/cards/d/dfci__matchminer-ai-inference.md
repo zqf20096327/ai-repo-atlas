@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dfci/matchminer-ai-inference) · [官网](https://dfci.github.io/matchminer-ai-inference/) · 组织维护
 
-**癌症临床试验匹配的推断工作流 Python 包**
+**癌症临床试验匹配推理工作流的 Python 包**
 
-实现 Altreuter 等人 MatchMiner-AI 论文所述临床试验匹配推断流程的 Python 包：模块化提供试验与患者病史摘要生成、双方向嵌入、候选匹配检索、匹配质量评分及排除标准评估等核心步骤函数。面向需要批量执行试验匹配推断的研究与临床信息学开发者；推荐 GPU 环境，要求 Python 3.12+，在 Linux 环境测试，提供示例 notebook。包当前为 pre-v1 活跃开发状态。
+matchminer-ai 提供 MatchMiner-AI 临床试验匹配推理流程的模块化函数，覆盖试验与病历摘要、嵌入生成、候选匹配检索、匹配质量评分与排除标准评估。默认配置将用于摘要的 LLM 与其自训并发布在 Hugging Face 的模型组合使用，模型集合与包版本配对发布。要求 Python 3.12+，推荐使用 uv 创建环境安装，推荐 GPU 运行，已在 Linux 环境测试；目前处于 pre-v1 活跃开发阶段。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖摘要、嵌入、候选检索、评分、排除标准评估的模块化函数
-- 实现 MatchMiner-AI 开源癌症临床试验匹配方案
-- 提供基于示例数据的 Quickstart notebook
+- 模块化实现摘要、嵌入、检索、评分、排除标准评估五步推理流程
+- 自训模型发布于 Hugging Face，模型集合与包版本配对（当前为 0526 集合，包版本 0.2.0 起）
+- 开源且使用开放权重模型
+- 提供示例 notebook 完整演示样例数据流程
 
 ## 适用场景
 
-- 对癌症患者队列批量执行临床试验匹配推断
-- 复现或扩展 MatchMiner-AI 论文的匹配工作流
-- 研究场景下评估患者-试验匹配质量与排除标准
+- 为肿瘤患者运行临床试验匹配推理流程
+- 按论文 MatchMiner-AI 复现试验匹配结果
+- 替换/扩展匹配流程中的模型组件做研究
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: `matchminer-ai` is a Python package for running the clinical trial matching inference workflow described in Altreute
-> L41: >Altreuter J, Trukhanov P, Paul MA, Hassett MJ, Riaz IB, Afzal MU, Mohammed AA, Sammons S, Lindsay J, Mallaber E, K
+> L36: MatchMiner-AI is **open source and uses open-weight models**. The default configuration combines a large language m
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8327cdec490e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4cbab177e88c` · [字段定义](../../DATASET.md)*

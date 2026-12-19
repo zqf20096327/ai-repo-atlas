@@ -2,9 +2,9 @@
 
 ⭐ 26 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/TomasHer/prompting-blueprints) · [官网](https://tomasher.github.io/prompting-blueprints/) · 个人维护
 
-**Agentic AI 提示词模式与工作流战术的策展知识库**
+**面向构建 AI 工作流的从业者，提供提示词与 agent 模式集合**
 
-由 Tomas Herda 个人维护的提示工程与 AI 工作流知识库：收录 agent 架构、MCP/A2A 协议、上下文工程、技能 playbook、角色-约束-格式结构的提示词包、模型评测配置（promptfoo）、AI 支撑的 SDLC 指南、需求工程提示模式、AI 安全防御及会议笔记等内容，并附外部来源索引与引用地图。模式声明为模型无关，另有针对 Claude、GPT-5、Gemini 及开源模型 GLM-5 的专门指南。面向从业者、团队负责人与教育者，供复制、演示与改编。代码 MIT，文档与提示词 CC BY 4.0。
+一个以 MkDocs 站点组织的提示词与 agent 方法论知识库：包含 agent 架构与 MCP/A2A 协议说明、上下文工程、role-constraint-format 提示模板、工具操作手册（NotebookLM、Copilot Agents、Perplexity Comet 等）、模型评测（promptfoo 配置）、需求工程提示、安全主题与会议记录。面向需要一致输出的从业者和团队、需要可分享示例的负责人与教育者。文档按 CC BY 4.0 许可，代码 MIT；模式本身与模型无关，另有针对特定模型的专门指南。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- agent 架构、MCP/A2A 协议与上下文工程 playbook 目录
-- 角色-约束-格式结构的可复用提示词包与模式
-- promptfoo 评测配置与模型专属提示技巧
-- 外部来源列表及来源→引用页反向索引
+- 提示模板与可复用脚手架（role + constraints + format）
+- promptfoo 评测配置与基准概览
+- MCP/A2A 协议与上下程工程（含动态上下文发现）内容
+- 提供 source-index.md 反向引用映射与外部来源清单
 
 ## 适用场景
 
-- 为团队寻找可直接复用的结构化提示词模板
-- 学习 agent 架构与 MCP/A2A 协议的实践模式
-- 了解面向不同模型的提示技巧与评测方法
+- 为团队查找可直接粘贴使用的结构化提示模板
+- 为 AI 辅助软件开发生命周期（AI SDLC）寻找指南与阶段模型
+- 用 promptfoo 配置对提示词做评测
+- 教学中演示和分享 agent 工作流示例
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Your guide to the Agentic AI evolution. **Prompting Blueprints** offers a curated collection of concepts and tactics
-> L33: - **Prompts & patterns:** prompt packs and reusable scaffolds (role + constraints + format) -> `./03-prompts-and-pa
+> L32: - **AI agents:** agent architectures, protocols (MCP/A2A), context engineering (incl. dynamic context discovery), o
 > L38: - **Models & evaluations:** model tips, benchmark overviews, and promptfoo configs -> `./06-models-and-evaluations`
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `78f97a9d1771` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `600dc20117f8` · [字段定义](../../DATASET.md)*

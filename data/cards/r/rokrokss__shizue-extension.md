@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/rokrokss/shizue-extension) · [官网](https://shizue.net) · 个人维护
 
-**浏览器侧边栏 AI 助手扩展：聊天、摘要与双语翻译**
+**浏览器侧边栏 AI 助手扩展：聊天、页面摘要与双语翻译**
 
-开源 MIT 许可的 Chrome 扩展，将 LLM 集成到日常浏览流程：侧边栏聊天（可附页面、标签、图片、PDF 及 Office/EPUB 文件）、网页双语对照翻译、YouTube/Twitch/Netflix 等视频双语字幕、一键页面摘要、右键菜单的图像 OCR 与翻译、浏览器控制代理，以及本地笔记。可通过 ChatGPT 账号登录、自带 API key 或本地模型（Ollama/LM Studio/llama.cpp）使用；数据仅存于浏览器，无自建服务器与追踪。从 Chrome Web Store 安装。
+开源 Chrome 扩展，在侧边栏接入 LLM：页面摘要、双语对照网页翻译、选中文本工具栏（翻译/解释/改写/语法修复）、YouTube/Twitch/Netflix 等平台双语字幕、浏览器操作控制（点击/填写表单）与笔记功能。支持 Sign in with ChatGPT 使用订阅额度，或 BYOK（OpenAI/Gemini/Anthropic/OpenRouter），也支持 Ollama/LM Studio/llama.cpp 本地模型。无自有服务器，密钥与历史存储在浏览器本地。从 Chrome Web Store 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 网页双语对照阅读与多平台视频双语字幕
-- 浏览器控制：分步点击/输入/滚动，敏感操作前确认
-- Sign in with ChatGPT 或自带 API key 或本地模型（Ollama 等）
-- 右键菜单支持图像 OCR、气泡翻译、链接预览
+- 侧边栏聊天支持附加页面、标签、图片、PDF 及 Office/EPUB 文件
+- 双语网页翻译与 YouTube/Twitch/Netflix 等 10+ 平台双语字幕
+- 选中文本工具栏：翻译、解释、语法修复、语气改写
+- 浏览器操作控制：分步执行并在敏感操作前请求确认
 
 ## 适用场景
 
 - 阅读外文网页时获得双语对照翻译
-- 看 YouTube/Twitch/Netflix 时显示双语字幕
-- 不离开当前页面向 LLM 提问或总结页面
-- 用自然语言让浏览器代理代为填写表单、操作页面
+- 观看 YouTube/Netflix 时显示双语字幕辅助语言学习
+- 在侧边栏快速摘要当前页面内容
+- 用自然语言让 AI 操作浏览器填表
 
 ## 场景标签
 
-`AI 助手` `OCR` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: Shizue is a Chrome extension designed for integrating Large Language Models (LLMs) into the daily Browse workflow. 
-> L18: Shizue provides a free, open-source alternative to commercial services (e.g., Sider) that **restricts access to new
+> L94: ### 🤖 Multiple AI Model Support:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `15f59dbab95a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6f6876132d64` · [字段定义](../../DATASET.md)*

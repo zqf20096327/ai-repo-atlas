@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bobmatnyc/trusty-tools) · [官网](https://trustytools.dev) · 个人维护
 
-**Rust 编写的 AI 开发者工具集：代码搜索、记忆、分析、PR 审查与多 agent 编排**
+**面向开发者的 Rust AI 工具生态工作区：搜索/记忆/分析/审查/多代理编排**
 
-统一 Cargo workspace 聚合 trusty-* 系列开发工具：trusty-search 提供机器级 BM25+向量+知识图谱混合代码搜索（MCP server）；trusty-memory 提供带语义检索与嵌入 UI 的长期记忆存储；trusty-analyze 提供复杂度、代码异味与质量评分的静态分析 sidecar；trusty-review 经 AWS Bedrock 或 OpenRouter 调用 LLM 审查 GitHub PR；trusty-mpm 编排 Claude Code 多 agent 会话。各组件以 MCP server/守护进程/CLI 形式运行，通过 curl 一键安装脚本或 cargo 安装，支持 macOS Apple Silicon 与 Linux x86_64/arm64。
+统一 Rust Cargo 工作区，整合 trusty-* 系列 AI 开发工具：混合代码搜索（BM25+向量+知识图谱）、长期记忆存储、代码分析 sidecar、LLM 驱动的 GitHub PR 审查，以及 MPM 多代理编排平台。各组件以 MCP server、守护进程与 CLI 形式提供，可接入 Claude Code/Claude Desktop。入口为 Architect 会话，安装器自动完成各 crate 部署，Architect 按请求代为配置。安装器支持 Linux x86_64/arm64；trusty-analyze 依赖 trusty-search 作为硬运行时依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- BM25 + 向量 + 知识图谱融合的混合代码搜索（RRF 融合，分支感知）
-- 纯 Rust HNSW 向量索引 + fastembed 嵌入的长期记忆存储引擎
-- LLM 驱动的 GitHub PR 审查（Bedrock/OpenRouter），默认 dry-run
-- 面向 Claude Code 会话的多 agent 编排平台（TUI 面板与 Telegram bot）
+- 混合代码搜索：BM25+向量+知识图谱经 RRF 融合，多项目索引
+- 长期记忆存储：HNSW 向量索引+fastembed 嵌入，附 Svelte UI
+- LLM PR 审查服务：默认 dry-run，需 --live 才发布评论
+- PM 式多代理编排，暴露 MCP server 给 Claude Code 会话
 
 ## 适用场景
 
-- 为本机多个项目建代码索引并用自然语言或 MCP 工具检索
-- 让 AI 编程会话通过 MCP 读写长期记忆与代码上下文
-- 自动拉取 GitHub PR diff 并生成结构化 LLM 审查结论
+- 为本地多项目代码库建立机器级混合搜索索引
+- 让多个 Claude Code 会话按 PM 模式协同处理编码任务
+- 自动审查 GitHub PR 并结合代码上下文给出结构化结论
+- 为开发上下文、笔记、代码片段提供语义检索记忆库
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `编码 Agent` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` `语义搜索` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: PM-style multi-agent orchestration over coding work: manages multi-project
-> L93: Fast local PR-review service: LLM-backed code review with search and analysis
-> L68: Machine-wide code search daemon with hybrid BM25 + vector + knowledge-graph fusion, fused via Reciprocal Rank Fusio
+> L5: Unified Rust workspace consolidating the entire trusty-* AI tooling ecosystem.
+> L6: It combines code search, memory, analysis, orchestration, review, and
+> L76: sessions, relays hooks, and exposes an MCP server to Claude Code sessions,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2b517461ba84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d8e3228f0ae4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tunabirgun/arf) · [官网](https://tunabirgun.com/arf/) · 个人维护
 
-**本地优先的笔记/第二大脑应用，设备端模型提示笔记间联系**
+**给研究写作者的本地优先 Markdown 笔记与知识图谱应用**
 
-基于 Tauri 2 的桌面笔记应用（Windows/macOS/Linux），笔记为用户自有的纯 Markdown 文件，支持 wikilinks、双向链接、知识图谱、LaTeX 数学与代码。AI 部分：设备端 MiniLM 嵌入提供 Resonance 相似笔记推荐与每周 Synthesis 摘要，提示未链接但相关的笔记，模型可关闭。另含文献管理（Crossref/DOI/arXiv 检索、BibTeX 导出）、PDF/EPUB 侧栏阅读、云同步冲突处理与 .arf 备份。数据不出设备，无账号无服务器。
+面向研究与写作场景的桌面 Markdown 笔记本：笔记以纯 Markdown 文件存放在用户自选文件夹，无账号、无 Arf 服务器。核心功能包括双向链接（wikilinks、反向链接）、知识图谱浏览与导出、内置 PDF/EPUB 阅读器生成带引文的高亮摘录、多格式导入（Markdown/Obsidian vault/BibTeX/RIS/CSL-JSON）。相关笔记推荐默认基于共享词比较，可选下载 Hugging Face 模型在本地设备运行，笔记文本不离开设备。提供 Windows/macOS/Linux 安装包，可从源码构建。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 设备端 MiniLM 嵌入（约 23MB，多语版约 120MB）提供相似笔记发现与 Synthesis 配对摘要
-- 纯 Markdown 文件库、wikilink 知识图谱与稳定 id 链接解析
-- 文献检索/引用/多格式导出（BibTeX、RIS、APA 等）与开放获取 PDF 抓取
-- 文件操作安全写入与 Dropbox/iCloud/Git 等同步冲突合并
+- 纯 Markdown 文件本地存储，无账号无服务器
+- wikilinks 双向链接与可导出的知识图谱视图
+- Library 内置 PDF/EPUB 阅读器，高亮转带引文摘录
+- 可选本地设备运行模型做相关笔记推荐
 
 ## 适用场景
 
-- 科研人员或开发者在本地管理带引用和数学公式的笔记
-- 通过设备端模型发现自己未曾链接的相关笔记
-- 在侧栏阅读 PDF/EPUB 并引用摘录到笔记中
+- 写论文时边读参考文献边做笔记并建立链接
+- 将已有 Obsidian vault 与文献引用导入统一管理
+- 在不上传笔记内容的前提下获得相关笔记推荐
 
 ## 场景标签
 
-`知识库管理` `科研工具` · 领域:知识与检索
+`知识库管理` `知识图谱` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3:  A local-first second brain for scientists and coders.
-> L40: - **Discover** with the on-device model. **Resonance** surfaces notes similar to the one you are reading; the weekl
-> L41: - **Read your language.** The default embedding model reads English; Settings offers a multilingual model (~120 MB)
+> L5: Arf is a desktop Markdown notebook for research and writing. Keep a paper open beside your draft, link related notes
+> L17: - **Find related notes.** Resonance lists notes that belong together and Synthesis surfaces pairs you have not link
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `6e03d5d7e47f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f57642c11a7a` · [字段定义](../../DATASET.md)*

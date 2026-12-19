@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · Unlicense · 推送 2026-12-16 · [GitHub](https://github.com/suenot/aicommit) · [官网](https://aicommit.suenot.com) · 个人维护
 
-**用 LLM 生成 git 提交信息的命令行工具**
+**给开发者的 CLI 工具：用 LLM 生成 git 提交信息**
 
-基于 Node.js/Rust 的 CLI 工具 aicommit，读取 git 变更并通过 LLM 生成提交信息，支持自动暂存（--add）、自动推送（--push/--push-all）、交互与 watch 模式。支持多种 LLM 提供方：OpenRouter、Simple Free 免费模型模式（含三级 jail/blacklist 故障转移与按参数规模的模型排序）、Ollama 本地推理、任意 OpenAI 兼容端点（LM Studio 等）。另提供版本号同步（Cargo.toml/package.json/GitHub tag）与 VS Code 扩展。配置存于 ~/.aicommit.json，支持失败重试。
+面向使用 git 的开发者的命令行工具，读取变更并调用 LLM 生成提交信息，随后自动提交（--add）、推送（--push/--push-all）。支持多 provider（OpenRouter 云端、Ollama 本地、OpenAI 兼容端点）配置与切换；Simple Free 模式自动查询 OpenRouter 免费模型并按 jail/blacklist 三级状态机制做故障切换。还提供 dry-run 预览、交互式多消息选择、逐文件/逐功能拆分提交、版本号管理与 GitHub 发版，以及 VS Code 扩展。提交信息生成依赖所配置 provider 的可用性。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- LLM 生成提交信息，支持 OpenRouter/Ollama/OpenAI 兼容端点
-- Simple Free 模式自动选取 OpenRouter 免费模型，带 jail/blacklist 故障转移
-- 自动暂存与推送（--add/--push/--push-all 到全部远程）
-- 版本号递增与 Cargo.toml/package.json/GitHub tag 同步
+- 调用 LLM 从变更生成提交信息，支持 --add/--push/--push-all 自动提交推送
+- Simple Free 模式自动选用 OpenRouter 免费模型，含三级状态与故障切换机制
+- 支持 OpenRouter/Ollama/OpenAI 兼容端点多 provider 管理与运行时切换
+- 提供 VS Code 扩展、prepare-commit-msg hook 与版本号批量管理
 
 ## 适用场景
 
-- 我不想手写 commit message，让 AI 根据变更生成
-- 用本地 Ollama 模型离线生成提交信息
-- 同时推送到 github/gitlab 多个远程仓库并自动管理版本号
+- 日常开发中自动生成符合 commitlint 规则的提交信息
+- 用 OpenRouter 免费模型零成本生成提交信息
+- 把一批变更拆成多个提交并分别为每个组生成信息
+- 在 VS Code 源代码管理视图中一键生成提交信息
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:开发者工具/版本控制
 
 ## 证据(README 行号)
 
-> L12: A CLI tool that generates concise and descriptive git commit messages using LLMs (Large Language Models).
-> L17: - ✅ Uses LLMs to generate meaningful commit messages from your changes
-> L21:  - Ollama (local)
+> L13: A CLI tool that generates concise and descriptive git commit messages using LLMs (Large Language Models).
+> L18: - ✅ Uses LLMs to generate meaningful commit messages from your changes
+> L22:  - Ollama (local)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `194d805e3ecf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7e30debe7286` · [字段定义](../../DATASET.md)*

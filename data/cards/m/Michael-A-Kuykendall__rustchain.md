@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/Michael-A-Kuykendall/rustchain) · [官网](https://rustchain.dev) · 个人维护
 
-**Rust 工作流转译执行框架：迁移并运行 LangChain/Airflow 等工作流**
+**给想把 LangChain/Airflow 等工作流迁移统一运行的开发者**
 
-用 Rust 实现的工作流迁移与执行框架：通过转译器将已有的 LangChain 脚本、Airflow DAG、GitHub Actions、Kubernetes 与 Docker Compose 定义转换为统一的 mission.yaml 格式，再由 rustchain run 原生执行。转换保留步骤、依赖关系、配置与密钥引用，并支持格式自动检测；也可直接用 YAML 编写 mission。要求 Rust 1.70+ 从源码编译，AI 功能可选接 Ollama 等兼容 LLM 后端。项目采用 MIT/Apache-2.0 双许可。
+以 Rust 编写的工作流转译与执行框架：将现有 LangChain Python 脚本、Airflow DAG、GitHub Actions、Kubernetes manifest、Docker Compose 转译为统一的 mission.yaml 格式，再用 rustchain run 执行。提供自动格式检测（transpile auto）、校验、dry-run 无副作用预演，以及 safety/tools/audit/policy 等 CLI 子命令；工作流步骤支持 http_request、llm、create_file 等类型。安装方式为 git clone 源码并用 cargo 编译，需启用 cli/tools/llm 特性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 5 种来源格式转译为统一 mission.yaml（LangChain/Airflow/GitHub Actions/Kubernetes/Docker Compose）
-- 转译保留步骤、depends_on 依赖、参数与环境变量引用
-- 格式自动检测（rustchain transpile auto）
-- 提供 CLI：运行、转译、mission 校验与管理
+- 将 LangChain/Airflow/GitHub Actions/K8s/Docker Compose 转译为统一 mission.yaml
+- 自动检测工作流格式（transpile auto）
+- 支持 validate 校验与 --dry-run 无副作用执行
+- 提供 audit、policy、safety 等治理类 CLI 子命令
 
 ## 适用场景
 
-- 把已有 LangChain/Airflow 工作流迁移到 Rust 原生运行时
-- 统一管理跨平台定义的 CI/编排/部署工作流
-- 不重写现有文件直接生成可执行 mission
+- 把分散在多个框架里的工作流统一到一个运行时执行
+- 迁移 LangChain agent 脚本为 YAML 工作流
+- 执行前先 dry-run 验证工作流无副作用
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L26: |**LangChain** (Python)|✅ Supported|`rustchain transpile lang-chain script.py`|
-> L84: |LangChain|`from langchain`, `from openai`|Chains, agents, tools, prompts|
-> L151: - **Optional**: Ollama or compatible LLM backend for AI features
+> L13: rustchain transpile lang-chain my_agent.py -o mission.yaml
+> L95:  provider: "ollama"
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `1e2764c6e08f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `3788714a413b` · [字段定义](../../DATASET.md)*

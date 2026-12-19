@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/VonderVuflya/Yggdrasil) · 个人维护
 
-**给 AI 编程 agent 的本地持久记忆层（MCP，零依赖）**
+**为 AI 编码 agent 提供本地持久化记忆的 MCP 服务**
 
-面向 Claude Code、Codex、OpenCode 及任意 MCP host 的本地记忆服务：以常驻守护进程提供 ygg_search/ygg_recall/ygg_remember 等 MCP 工具，会话启动钩子自动注入项目状态与待办。默认 SQLite+FTS5 关键词检索零依赖，可选本地嵌入模型（Ollama/llama.cpp 等）实现语义检索，可选小型 LLM 做后台去重合并。每条记忆同时是 Markdown 笔记；支持多机点对点同步，无云无账号。经由 uvx/npm/pipx/pip/Homebrew/源码安装。
+面向 Claude Code、Codex 等 MCP host 的本地记忆层：会话启动时自动注入身份、项目状态与待办（约 300 tokens），提供 ygg_search/ygg_recall/ygg_remember 等 MCP 工具，由常驻 daemon（约 21 MB 内存）承载。数据存于本地 SQLite + Markdown，默认零依赖的 SQLite+FTS5 关键词检索；可选本地嵌入模型启用语义检索、小 LLM 做后台去重合并。支持多机直连同步（TLS 双向认证）、从既有转录与 Obsidian 导入种子记忆，并带本地 Workspace UI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 常驻守护进程提供 MCP 工具，会话启动自动注入记忆（约300 tokens）
-- 默认 SQLite+FTS5 零依赖；可选本地嵌入模型语义检索与后台 LLM 整理
-- 所有记忆同时是可读可编辑的 Markdown 笔记（Obsidian 兼容）
-- 多机直连同步：证书锁定、无中继服务器、离线可读写
+- 通过 MCP 工具向任意 host 提供跨会话、跨工具共享的持久记忆
+- 三档记忆分层：SQLite+FTS5 默认、可选嵌入模型语义检索、小 LLM 后台去重
+- 支持 Ollama/LM Studio/llama.cpp 作为嵌入与蒸馏后端，100% 本地无云端
+- 多机配对直连同步与 Obsidian Markdown 双写
 
 ## 适用场景
 
-- 新开会话时让 AI 已知项目决策、坑与待办，无需重复解释
-- 在多个编程工具（Claude Code/Codex/OpenCode）间共享同一记忆
-- 从 Claude Code/Codex 历史记录或 Obsidian 库导入既有知识
-- 笔记本电脑与工作站间保持记忆同步
+- 让新会话直接知道项目决策与遗留问题，省去重复解释
+- Claude Code 与 Codex 共享同一份项目记忆
+- 在笔记本与工作站之间保持记忆同步
+- 从既有 Claude Code/Codex 转录与 Obsidian 库导入历史记忆
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L4: One local memory for Claude Code, Codex, and every MCP agent — shared across sessions, tools, and projects. Zero dep
-> L108: - 🛎️ **Always-on daemon** — a tiny local service (~21 MB RAM) your agents reach over MCP tools (`ygg_search`, `ygg
+> L116: - 🛎️ **Always-on daemon** — a tiny local service (~21 MB RAM) your agents reach over MCP tools (`ygg_search`, `ygg
+> L114: Yggdrasil is **memory + tools** — the *intelligence* is your LLM. It just makes sure the right memory is in front 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `afcbe20636b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9a7f2a7b6d09` · [字段定义](../../DATASET.md)*

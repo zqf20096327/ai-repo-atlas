@@ -2,9 +2,9 @@
 
 ⭐ 26 · PHP · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NexTools-Solutions/nextool) · [官网](https://linkedin.com/in/richard-ti/) · 组织维护
 
-**GLPI 10-12 模块化插件中心：按需启用运维与 AI 功能**
+**GLPI 帮助台的多模块功能中心插件**
 
-NexTool 是 GLPI（IT 资产与服务台系统）的插件枢纽，同一安装包兼容 GLPI 10/11/12，从统一界面按需安装模块。免费模块含 AI Assist（工单摘要、回复建议、情感分析、自动分类，支持自带 OpenAI/Gemini/Anthropic key 或托管模式）、条码标签、CVE 扫描、Telegram/WhatsApp 通知等；另有约 20 个付费许可模块（电子签名、SSO、库存管理等）。要求 PHP 扩展 curl/phar/zip 与 sodium 或 openssl 3.0+，安装提供自动脚本（含 SHA256 校验）或 GLPI 标准手动方式。
+面向 GLPI 10/11/12 的模块化插件：在 GLPI 单一界面内提供模块目录，按需启用，覆盖工单、通知、安全、资产与流程等场景。免费模块包括 AI Assist（工单摘要、回复建议、情感分析与自动分类）、Barcode、CVE Scan、Telegram/WhatsApp Bot、Zabbix 集成等；另有需许可的模块（电子签名、多级审批、库存管理等）。提供 Linux 自动安装脚本与手动安装两种途径，要求 PHP 扩展与 cron 定时任务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NexTool 是 GLPI（IT 资产与服务台系统）的插件枢纽，同一安装�
 
 ## 能力要点
 
-- 单一安装包兼容 GLPI 10/11/12
-- AI Assist 模块支持 OpenAI/Gemini/Anthropic 自带 key 或托管模式
-- 约 16 个免费模块与 20 个许可模块按需启用
-- install.sh 自动脚本含 SHA256 完整性校验
+- AI Assist 模块：工单摘要、回复建议、情感分析、自动分诊，支持自带 API key 或托管模式
+- 兼容 GLPI 10/11/12，同一安装包覆盖三个版本
+- 20 余个免费模块与多个许可模块，统一目录与安装引导
+- 安装脚本带 SHA256 校验与包签名验证（sodium/openssl）
 
 ## 适用场景
 
-- 在 GLPI 中给工单接入 AI 摘要与回复建议
-- 统一管理 GLPI 的标签、安全扫描、通知等增强功能
-- 通过 WhatsApp/Telegram 通知与交互处理工单
+- 为 GLPI 工单系统加装 AI 摘要与自动分诊
+- 通过 Telegram/WhatsApp 接收和交互工单通知
+- 检查 GLPI 服务器安全配置并扫描已知漏洞
+- 将 Zabbix 监控告警与 GLPI 资产和工单打通
 
 ## 场景标签
 
-`AI 助手` `网络安全` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: O **NexTool Solutions** é um hub de soluções dentro do GLPI: você habilita apenas o que precisa e mantém tudo centra
-> L35: - **AI Assist** \
-> L36:  Descrição: IA no chamado e na base de conhecimento – resumo, sugestão de resposta, análise de sentimento, triagem 
+> L37:  Descrição: IA no chamado e na base de conhecimento – resumo, sugestão de resposta, análise de sentimento, triagem 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ba3e18a8a979` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7e158dd4411c` · [字段定义](../../DATASET.md)*

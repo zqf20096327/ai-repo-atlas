@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ccebelenski/localagents) · 个人维护
 
-**把 Claude Code 的代理任务转给本地模型执行的 MCP 服务器**
+**把 Claude Code 编码代理的杂活委派给本地模型的 MCP 服务器**
 
-面向 Claude Code 用户的 MCP 服务器，提供 run_agent 等工具：每次调用启动一个无头 Claude Code 会话，但 API 流量改发给用户自运行的 llama.cpp 或 vLLM 服务器；Claude 写任务简报，本地模型执行，Claude 审阅结果，以此节省 Anthropic token 预算。核心机制包括：按端点而非模型配置（每次调用经 /v1/models 发现服务）、Claude Code 与本地后端之间的协议转换 shim、可选 git worktree 隔离。限制：明确不支持 Ollama，要求模型具备 128k 上下文与原生工具调用，README 自述项目处于早期阶段、接口会变动。安装方式为 git clone 后 uv tool install。
+以 MCP 服务器形式为 Claude Code 或 OpenCode 提供 run_agent 工具：每次调用在工作树中启动一个无头代理会话，其 API 流量指向用户自建的 llama.cpp、vLLM、Strata、Basalt 或 Maya 服务器，协调模型写任务简报并检查结果，本地模型执行工作。内置 shim 层抹平各本地服务器差异并记录每次请求，结果存入 SQLite 供事后读取；附带 Web 监视器查看服务器与任务状态，含状态栏与子代理配置。要求 Python 3.12+、uv 及可用的本地推理服务器。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- run_agent 工具将 Claude Code 任务委派给本地 llama.cpp / vLLM 服务器
-- 协议转换 shim 处理 Claude Code 与本地后端的双向兼容，记录 requests.jsonl
-- list_models 实时发现端点、上下文窗口与槽位占用，配置只写端点不写模型
-- 可选 git worktree 隔离（local-agent/<job> 分支），保留 diffstat 供审查
+- 为 Claude Code / OpenCode 提供 run_agent MCP 工具，委派任务到本地模型
+- 读取各服务器真实上下文窗口与槽位占用，含 /v1/models、/props、/slots、/metrics 探测
+- shim 层记录全部请求并处理上下文溢出等本地服务器差异，结果存入 SQLite
+- Web 监视器与状态栏展示任务、缓存命中与吞吐数据
 
 ## 适用场景
 
-- 把写测试、加 CLI 这类执行性编码任务交给本地模型，保留 Anthropic 预算给设计讨论
-- 并行运行两个本地代理分别开发同一个包的两半
-- 在自有硬件上运行代理任务并审计每次后端请求
+- 让本地大模型承担编码代理的子任务，减少付费 token 消耗
+- 两个本地代理按约定接口并行构建包的两部分
+- 在自有 GPU 硬件上运行代理任务并监控服务器状态
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: localagents is an MCP server that gives Claude Code a `run_agent` tool. Each call
-> L7: working tree — except its API traffic goes to a llama.cpp or vLLM server you run
+> L5: localagents is an MCP server that gives Claude Code or OpenCode a `run_agent` tool. Each
+> L7: default or an OpenCode one, except its API traffic goes to a llama.cpp, vLLM, Strata,
+> L31: servers do differently, context overflows included (what the shim does). Every result is recorded in one SQLite
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ca03c79b74d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `505604062f92` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
 
-**智能体 AI 组件行为漏洞的开放分类标准（87 条记录）**
+**面向 agentic AI 组件的行为漏洞分类标准与记录目录**
 
-面向安全团队与工具开发者的命名分类标准：为技能文件、MCP 服务器清单、系统提示词等可被武器化的行为漏洞类分配稳定 ID（AVE-2026-XXXXX），用 OWASP AIVSS v0.8 打分（10 个智能体放大因子、威胁成熟度系数、缓解因子），并映射到 OWASP MCP Top 10、MITRE ATLAS 等既有报告框架。当前收录 87 条记录（1 条 CRITICAL、19 条 HIGH）。README 明确其非运行时强制机制，需独立策略层消费记录；参考实现为 bawbel-scanner。
+AVE 为 agentic AI 组件（skill 文件、MCP server、系统提示词、agent 插件）的可武器化行为类分配稳定标识符，用 OWASP AIVSS v0.8 打分，并映射到 OWASP MCP Top 10、MITRE ATLAS 等框架。当前含 89 条记录（82 active），通过 JSON 目录、只读 API 与 SARIF 约定提供数据，提供 8 个扫描器 crosswalk。README 明确它是标准而非产品，检测需由实现该标准的扫描器完成，记录本身不执行任何拦截。
 
 ## 筛选速览
 
@@ -24,16 +24,16 @@
 
 ## 能力要点
 
-- 87 条行为漏洞记录，带稳定 ID 与 AIVSS 评分
-- 每条记录映射 OWASP MCP Top 10 / MITRE ATLAS / NIST AI RMF
-- AIVSS 评分含 10 个智能体放大因子（AARF）与威胁成熟度系数
-- 8 个独立第三方工具自发构建了对照映射
+- 89 条行为类记录，每条含稳定 ave_id、AIVSS 分数与行为指纹
+- 提供只读公开 API 与可 pin 的目录 release（带 checksum）
+- 8 个扫描器 crosswalk，映射到 OWASP MCP Top 10 / MITRE ATLAS
+- 每条记录附一致性 fixture 供实现方验证
 
 ## 适用场景
 
-- 安全团队为 agent 技能/MCP 组件漏洞报告统一命名与评分
-- 扫描器开发者按标准对齐检出结果的分类标识
-- CI 流水线中配合扫描器在部署前阻断恶意技能文件
+- 在 CI 中按 ave_id 对 agentic 组件的安全发现去重与报告
+- 脚本或 IDE 中查询某条 agentic 漏洞类的定义与缓解措施
+- 将自己的扫描器规则映射到统一的行为漏洞标识
 
 ## 场景标签
 
@@ -41,9 +41,9 @@
 
 ## 证据(README 行号)
 
-> L41: **AVE fills that gap.** It assigns stable identifiers to distinct behavioral
-> L46: AVE is a standard, not a product. The `bawbel-scanner` implements it as the
-> L119: |Total records|87|
+> L3: **The open behavioral classification standard for agentic AI components.**
+> L45: AVE is a standard, not a product. The `bawbel-scanner` implements it as the
+> L51: AVE is a naming and classification standard. It assigns stable IDs to
 
 ## 星数曲线
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 mid · 依据 README sha `a1b3aed6c35e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0a29e3f513fa` · [字段定义](../../DATASET.md)*

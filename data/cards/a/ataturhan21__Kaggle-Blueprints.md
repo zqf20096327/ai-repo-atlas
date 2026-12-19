@@ -2,43 +2,43 @@
 
 ⭐ 25 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/ataturhan21/Kaggle-Blueprints) · 个人维护
 
-**表格分类/回归任务的实验性 Jupyter 笔记本模板**
+**Kaggle 表格分类笔记本蓝图：EDA 到集成一键流程**
 
-单个实验性 Jupyter 笔记本，覆盖数据探索、预处理（类别映射、中位数插补、缩放）、提升树模型、超参数搜索、特征分析与模型融合，内置示例使用泰坦尼克乘客数据。面向参与 Kaggle 类表格竞赛或做分类/回归实验的用户。README 明确说明这是研究蓝图而非打包的命令行训练管线，TPOT 导出需替换数据路径等占位符；requirements 文件为历史环境导出，非可验证的可移植安装配方。附带基于 unittest 的回归检查（仅覆盖预处理与导出逻辑）。
+以 Jupyter 笔记本为核心的研究蓝图，覆盖 EDA、预处理（类别映射/中位数填充/缩放）、LightGBM/XGBoost/CatBoost 提升树训练、Optuna 超参搜索、TPOT 管线导出、对抗验证、SHAP 特征分析与集成。示例数据为 Titanic。非打包训练管线，实验性单元需按序手动执行；requirements.txt 为历史环境导出，非可移植安装配方。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单个笔记本文本覆盖预处理到集成建模的完整表格数据工作流
-- 预处理统计仅在训练集上拟合，保留列名与行索引
-- 提供针对预处理/导出行为的 unittest 回归检查
-- 导出处理后的训练/验证/测试特征与目标 CSV（含 row_id 对齐列）
+- EDA、预处理、提升树、超参搜索、特征分析、集成的完整笔记本流程
+- TPOT 导出示例与 Optuna 调参单元
+- 对抗验证与 SHAP 特征分析
+- 附带单元测试检查代码解析与预处理行为
 
 ## 适用场景
 
-- 以泰坦尼克类表格数据为起点做分类实验
-- 复用预处理与超参数搜索的单元格组织方式
-- 运行预处理回归检查验证修改是否破坏行为
+- Kaggle 表格比赛快速搭建分类基线
+- 学习表格分类的预处理与调参流程
+- 对 Titanic 类数据做特征分析与提交文件生成
 
 ## 场景标签
 
- · 领域:机器学习/表格数据
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: An experimental tabular-classification notebook with data exploration, preprocessing, boosted-tree models, hyperpara
-> L35: Saved notebook metadata records Python 3.10.9. The header imports NumPy, pandas, scikit-learn, SciPy, matplotlib, F
+> L33: This is a research blueprint with experiment-specific cells, not a packaged command-line training pipeline. The TPO
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `97d72f42b04b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1d59639a9df5` · [字段定义](../../DATASET.md)*

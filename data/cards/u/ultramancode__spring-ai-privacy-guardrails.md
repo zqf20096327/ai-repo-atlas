@@ -2,9 +2,9 @@
 
 ⭐ 26 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ultramancode/spring-ai-privacy-guardrails) · [官网](https://ultramancode.github.io/spring-ai-privacy-guardrails/) · 个人维护
 
-**给 Spring AI 应用的隐私与安全护栏库：PII 令牌化与工具授权**
+**为 Spring AI 应用提供 PII 脱敏、工具鉴权与内容检查的防护库**
 
-面向 Java/Spring 开发者的 Spring AI 扩展库，以 Boot starter 形式接入，提供三项可独立使用的能力：请求级 PII 检测与令牌化（替换后才发给模型）、按工具的最小披露（仅向被授权工具还原原始 PII，工具结果再次保护）、基于 Spring Security 的工具可见性与执行授权。内容检查支持规则、本地 ONNX 分类器或 HTTP guard 模型，PII 检测可选 Presidio 或 JVM 本地 OpenNLP。要求 Java 17+、Spring AI 2.0.0+、Spring Boot 4.0.0+。
+以 Spring Boot Starter 形式发布的防护层：在请求到达模型前对检测到的 PII 做令牌化，通过按工具的披露策略仅向指定工具还原原始值，并对结果再次保护；结合 Spring Security 实现按用户角色的工具可见性与执行控制；内容检查支持规则预设、本地 ONNX 分类器或 HTTP guard 模型；决策记录可写入 Langfuse。要求 Java 17+、Spring AI 2.0.0+、Spring Boot 4.0.0+、Spring Security 7.0.0+，通过 Gradle/Maven 引入 starter 使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- PII 检测令牌化后进入模型，工具执行前按需还原原文
-- 基于 Spring Security 角色的工具可见性与执行授权
-- 内容检查支持规则、本地 ONNX 分类器或 HTTP guard 模型
-- PII 检测可选 Presidio 或 JVM 本地 OpenNLP
+- 请求级 PII 令牌化与按工具最小披露策略
+- 基于 Spring Security 的工具可见性与执行鉴权（如仅 ADMIN 可执行）
+- 内容检查支持规则预设、本地 ONNX 分类器与 HTTP guard 模型三种方式
+- PII 检测可选 Presidio 与 JVM 本地 OpenNLP
 
 ## 适用场景
 
-- Spring AI 应用中防止 PII 泄露给模型或工具
-- 按用户角色限制 agent 可见与可执行的工具
-- 对模型请求与响应做内容审查与阻断
+- 让 Spring AI 应用在发给模型前对用户邮箱、客户 ID 等 PII 脱敏
+- 按登录用户角色限制 LLM 可调用的工具
+- 在模型输入输出侧拦截违规内容并留存审计轨迹
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:LLM 基础设施/安全与隐私防护
 
 ## 证据(README 行号)
 
 > L9: **Apply privacy protection, tool authorization and content inspection to your application.**
-> L26: |Keep detected PII out of the model and allow originals only for selected tools|Privacy|
-> L60: ChatClient chatClient(ChatModel chatModel, GuardrailsChatClientFactory guardrailsChatClientFactory) {
+> L62: Use Java 17 or later, Spring AI 2.0.0 or later and Spring Boot 4.0.0 or later.
+> L115: This customer lookup example combines privacy protection, Spring Security tool authorization and content inspectio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e928d9d5ecf0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3071e9c8aee1` · [字段定义](../../DATASET.md)*

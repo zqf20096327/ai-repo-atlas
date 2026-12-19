@@ -2,9 +2,9 @@
 
 ⭐ 31 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 组织维护
 
-**机器人 VLA 模型论文与模型策展清单（2025–2026）**
+**机器人与具身智能的 VLA 模型策展清单**
 
-一个 awesome 类策展清单，收录机器人与具身智能领域的 Vision-Language-Action（VLA）模型论文：涵盖综述、通用/基础 VLA 模型（RT 系列、OpenVLA、π0、GR00T、Gemini Robotics 等）、动作表示架构（扩散动作头、flow-matching、自回归与 3D 空间动作）。条目附论文年份与简注，聚焦 2025–2026 年进展与开源发布，接受社区贡献，MIT 许可。本身不提供模型代码或运行方式。
+面向机器人与具身智能领域的 Vision-Language-Action (VLA) 资源聚合清单：收录综述、基础模型、动作表示方法、基准与数据集条目，重点覆盖 2025–2026 年的开源发布。条目以论文链接加简述的形式组织，涵盖 RT 系列、OpenVLA、π 系列、GR00T、Gemini Robotics 等模型及其架构要点。面向研究者和工程师查找与跟踪 VLA 领域文献资源，接受社区贡献补充。MIT 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖综述、基础 VLA 模型、动作表示架构三大部分
-- 聚焦 2025–2026 年进展与开源发布
-- 条目附年份与简注，接受社区贡献
+- 收录 VLA 领域 6 篇综述并注明各综述视角
+- 条目覆盖 RT/OpenVLA/π/GR00T/Gemini Robotics 等模型线
+- 标注各条目开源许可与代码/数据发布情况
+- 聚焦 2025–2026 年开源发布
 
 ## 适用场景
 
-- 查找 VLA 领域的代表性论文与开源模型
-- 按架构类型（扩散/流匹配/自回归/3D）比较动作表示方法
-- 跟踪 2025–2026 年 VLA 与具身智能新进展
+- 查找机器人操作方向的 VLA 论文与开源模型
+- 为具身智能研究建立领域文献跟踪清单
+- 对比不同 VLA 架构与数据集时快速检索条目
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L3:  A curated list of Vision-Language-Action (VLA) models for robotics and embodied AI: foundation models, architecture
 > L11: **Vision-Language-Action (VLA) models** map pixels and language instructions directly to robot actions, bringing in
+> L15: ## 📚 Contents
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `9c8205d6ce22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6cd23710b1ef` · [字段定义](../../DATASET.md)*

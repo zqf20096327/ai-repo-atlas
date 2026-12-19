@@ -2,9 +2,9 @@
 
 ⭐ 30 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · 个人维护
 
-**在复古电脑、游戏机与微控制器上本地运行 LLM 的项目清单**
+**收录在老旧/极小硬件上本地运行 LLM 的项目清单**
 
-收录在非主流硬件上真实本地推理 LLM 的移植项目清单，覆盖复古计算机（C64、486、Pentium II）、游戏机与掌机（N64、PS2、PSP、Switch、Xbox Series S）、微控制器（ESP32、RP2040/RP2350）与可穿戴设备，逐条列出设备、模型、作者报告的速度与项目链接。收录规则要求推理在设备本体真实硬件上运行，仅模拟器展示的条目与瘦客户端（模型在远端）单列；速度数字均来自移植作者报告，未重新测速。另含 Foundations、Wanted、Extremes 等栏目。
+按设备类别（复古电脑、游戏掌机、微控制器、手机、电子书、手表、FPGA）组织的项目索引，每条记录设备、所用模型与作者报告的推理速度。清单规定推理必须在设备本体上运行，仅模拟器验证的归入 Emulator only，模型在远端运行的归入 Thin clients；速度数字引用原作者报告，未重新测试，不做排名。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按复古计算机/游戏机掌机/微控制器/可穿戴等类别组织条目
-- 收录规则要求推理在本机真实硬件运行，模拟器展示与瘦客户端单列
-- 每条含设备配置、模型、量化与作者报告的 tok/s 速度
-- Wanted 栏目列出尚无文档化移植的设备（Game Boy、Kindle、图形计算器）
+- 按复古电脑/掌机/微控制器/手机/FPGA 等类别组织的项目表
+- 每条含设备规格、模型与作者报告的 tok/s 数并链接来源
+- 以“推理必须在设备本体上运行”为收录规则
+- 区分真实硬件、仅模拟器与瘦客户端三类条目
 
 ## 适用场景
 
-- 查找某个老设备或微控制器上已有的 LLM 移植项目
-- 了解极小硬件上运行 LLM 的模型规模与速度量级
-- 为尚未被移植的设备寻找选题方向
+- 查找某个老设备上跑本地 LLM 的已有移植项目
+- 为嵌入式/复古硬件 LLM 移植寻找参考实现
+- 按作者报告的速度浏览极端硬件案例
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > Language models running locally on hardware that has no business running them.
-> L7: **The one rule:** inference must run **on the device itself**, on real hardware. Devices that only talk to a model e
+> L5: > Language models running locally on hardware that has no business running them.
+> L7: Retro PCs, game consoles, handhelds, microcontrollers. If it has a CPU and someone got tokens out of it, it belongs 
+> L9: **The one rule:** inference must run **on the device itself**, on real hardware. Devices that only talk to a model e
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `cd2c5f07d9e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b19c8c90681c` · [字段定义](../../DATASET.md)*

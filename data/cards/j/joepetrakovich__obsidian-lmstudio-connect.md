@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/joepetrakovich/obsidian-lmstudio-connect) · 个人维护
 
-**连接 LM Studio 的 Obsidian AI 聊天与笔记问答插件**
+**Obsidian 插件：本地 LM Studio 私密离线对话笔记**
 
-Obsidian 插件，连接本地 LM Studio 服务端，提供 AI 聊天界面与围绕笔记库的只读 agent 工具。用户可通过 '[[' 引用笔记或直接提及当前打开的笔记进行对话；支持复用 LM Studio 中配置的 MCP 服务器（需在 LM Studio 开启相应权限与认证）；还支持在笔记中嵌入 lmsc 代码块形式的提示词。要求 LM Studio 服务端运行并启用 CORS 选项。作者声明与 LM Studio 官方公司无隶属关系。
+为 Obsidian 提供连接 LM Studio 实例的 AI 聊天界面，并围绕笔记库提供轻量只读 agent 工具集。聊天视图可通过命令面板或侧边栏打开，支持在对话中引用笔记文件，LLM 可感知当前打开的笔记；也可直接使用 LM Studio 中配置的 MCP 服务器，或通过 `lmsc` 代码块在笔记内嵌入提示词。要求 LM Studio 服务器开启 CORS，并建议模型上下文长度至少 64256 tokens。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Obsidian 插件，连接本地 LM Studio 服务端，提供 AI 聊天界面与�
 
 ## 能力要点
 
-- 连接 LM Studio 实例的 AI 聊天界面
-- 围绕笔记库的轻量只读 agent 工具
-- 可复用 LM Studio 配置的 MCP 服务器
-- lmsc 代码块嵌入提示词并可隐藏工具调用/推理输出
+- 提供连接 LM Studio 的聊天界面，支持私密离线使用
+- 对话中可引用笔记文件，LLM 可感知当前打开的笔记
+- 可直接调用 LM Studio 中配置的 MCP 服务器
+- 支持在笔记中用 `lmsc` 代码块嵌入提示词
 
 ## 适用场景
 
-- 在 Obsidian 中与本地 LLM 私密、离线地对话
-- 让 LLM 基于我的笔记内容回答问题
-- 在笔记中嵌入提示词块直接调用 LLM
+- 在不联网、不上传数据的前提下与自己的笔记对话
+- 在 Obsidian 中调用本地 LLM 与 MCP 服务器工具
+- 在笔记中固化提示词并内嵌查看模型回答
 
 ## 场景标签
 
-`聊天机器人` `文档问答` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: An Obsidian plugin that provides an AI chat interface to an LM Studio instance and a lightweight read-only agent ha
-> L17: - Ensure you have LM Studio set up and that the server is running **with the CORS option enabled**.
+> L12: use LLMs with your notes privately and offline.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `9ef43c63ee00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1ed3474eb6a4` · [字段定义](../../DATASET.md)*

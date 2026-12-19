@@ -2,9 +2,9 @@
 
 ⭐ 26 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/a-lottes/aSPARK) · [官网](https://aspark.lottes.dev) · 个人维护
 
-**Claude Code 插件：带质量门禁的敏捷 AI 产品团队流程**
+**给 Claude Code 用户的门控式敏捷 AI 开发流程插件**
 
-以 Claude Code 插件形式提供的门禁式敏捷交付流程：由 Product Owner、Designer、Engineering Manager、Reviewer、QA、Release Manager 等角色代理组成，每个功能经历 Specify→Plan→Act→Review→Keep 五阶段，前一阶段门禁通过才能推进；QA 可在真实浏览器中逐条核验验收标准。本体是 Markdown（无服务、无账号、无运行时），在 .spark/ 目录留下可审查的过程文档。门禁为提示词约束而非代码强制，代码级强制由可选组件 aspark-guard 承担；Campaigns 功能为实验性且仅一种迁移类型。
+以 Claude Code 插件形式安装的 Markdown 工作流，不依赖服务、账号或运行时。它编排一组角色化 agent——PO、设计师、工程经理、开发者、Reviewer、QA、发布经理——把每个功能推进 Specify→Plan→Act→Review→Keep 五阶段，各阶段设质量门，QA 可在真实浏览器中验证验收标准，所有产物落在项目的 .spark/ 目录形成可审计轨迹。默认各角色运行在 sonnet 模型；门为 prompt 强制，代码级强制由可选的 aspark-guard 提供；浏览器 QA 需额外的浏览器集成。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 五阶段（S/P/A/R/K）流程，每阶段设门禁，三轮失败即停下重新审视计划或规格
-- 需求带稳定 ID 从规格贯穿到计划、评审与 QA
-- /demo-day 在真实浏览器中逐条核验验收标准（需浏览器集成）
-- 按项目类型切换 9 种 lens（如支付安全、SEO/Core Web Vitals）
+- 五阶段 SPARK 循环，每个阶段设质量门，产物以稳定 ID 全链路可追溯
+- QA Tester 通过 /demo-day 在真实浏览器点击验证每条 AC，含双视口截图审查
+- 轻量路径：满足六项检查的小改动可跳过完整循环，用户自行选择
+- anti-generosity 评审标准默认启用：只读/模拟的检查必须标记 not-verified-live
 
 ## 适用场景
 
-- 在 Claude Code 中以结构化门禁流程从想法走到发布
-- 为每次功能开发留下规格、计划、评审、QA 的可审查文档链
-- 对既有代码库用 /charter 记录项目画像后迭代新功能
+- 在 Claude Code 中按门控流程从想法推进到发布功能
+- 对每个 diff 强制代码评审与浏览器 QA 后才合入
+- 把功能规格、计划、评审、QA 记录沉淀为仓库内可读轨迹
+- 给 CLI/API/支付类项目按 lenses 开启对应阶段检查
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: aSPARK — an agile AI product team for Claude Code
 > L6: aSPARK is a Claude Code plugin. No service, no account, no runtime: it is Markdown that installs into your project a
-> L41: **Requirements:** Claude Code and Git. For `/demo-day` you also need a browser integration (Claude in Chrome, or a 
-> L50: Then restart Claude Code. `/plugin` should list **aspark** as enabled. From a plain shell or CI, the same two steps
+> L56: Every feature travels through five phases — **S**pecify, **P**lan, **A**ct, **R**eview, **K**eep — and may only mov
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `f247a46e44eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b73f93712049` · [字段定义](../../DATASET.md)*

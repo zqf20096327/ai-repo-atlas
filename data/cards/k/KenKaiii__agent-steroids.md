@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/agent-steroids) · [官网](https://www.kenkais.com) · 个人维护
 
-**为编码 agent 提供本地开源代码语料库与正则搜索的 CLI 工具**
+**供编程 agent 检索本地开源代码语料库的 Rust CLI**
 
-单个 Rust 二进制，下载精选开源仓库到本地磁盘并建立索引，供用户本人或编码 agent 在写代码前搜索真实实现。机制上：tarball 流式过滤（丢弃图片/文档/测试等约90%内容）、zstd 共享字典压缩、三元组索引加正则确认；add/update 不调 GitHub API、无限流，支持标签、自动发现、decay 淘汰、便携 SSD 根目录迁移。无服务器、无 MCP、无 API key，靠 agent 调用 `steroids search` 命令生效。
+将真实开源仓库下载到本机并建立可搜索语料库，供用户或其编程 agent 在写代码前检索最新实现；单个 Rust 二进制，无需服务端、API key 或运行时。仓库以 tarball 流式下载并过滤（去掉图片/文档/lock 文件），用共享 zstd 字典压缩，检索采用 trigram 索引加正则确认。提供交互浏览、正则搜索、标签、衰减清理、 starter pack 批量导入 500 仓库等命令。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单个 Rust 二进制，无运行时/守护进程/服务器/API key
-- 三元组索引+正则确认的本地代码搜索，单次搜索约0.009s
-- 500 仓库 starter pack 约 1.8GB，30 个分类，可离线使用
-- add/update 零 GitHub API 调用，走 codeload 拉取无限流
+- 单二进制本地运行：无 server、无 API key、无月费，离线可用
+- tarball 流式过滤加共享 zstd 字典压缩，40 仓库约 145 MB
+- trigram 索引加正则确认的本地检索，支持 500 仓库 starter pack
+- 支持标签切片、衰减清理、便携 SSD 语料库配置
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等编码 agent 写代码前先读真实实现
-- 本地维护并搜索自己挑选的开源代码语料库
-- 离线环境或高频搜索场景下替代托管代码搜索 API
+- 让 Claude Code/Cursor 等 agent 在写代码前读本机仓库的最新实现
+- 离线环境下检索特定主题的真实代码示例
+- 按类别批量维护一个常用开源代码语料库
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L23: Real projects, downloaded to your machine. Your agent **reads them before it writes.**
-> L96: That's it. No plugin, no server. Your agent calls it the same way it calls `grep`.
+> L14:  macOS · Linux · Windows · one command · no server, no API key, no monthly fee
+> L29: Real projects, downloaded to your machine. Your agent **reads them before it writes.**
+> L123: |`steroids search '<regex>'`|What your agent calls. Results spread across projects|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `bf71be0f47fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `79e4fccaa5e9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/djolex999/vir) · [官网](https://virwiki.dev) · 个人维护
 
-**从 Claude Code/Codex 会话记录蒸馏个人 LLM 知识库的 CLI**
+**从 coding agent 会话记录自动蒸馏个人 LLM Wiki 知识库**
 
-读取本地 Claude Code 与 Codex 会话转录，过滤子代理与工作流噪声，用 Haiku 分类、Sonnet 蒸馏出可留存的知识笔记（patterns/gotchas/decisions/tools），写入用户自有的 markdown 文件夹，Obsidian 原生集成。笔记统一嵌入向量空间（Ollama 可选，TF-IDF 兜底），支持 vir query 问答、MCP server 供 agent 会话中查阅、按条目确认后同步到 CLAUDE.md。内置转录过滤、置信度阈值、lint/dedupe 与成本预估等质量控制。npm 全局安装。
+以 npm 包形式分发的 CLI 工具：读取 Claude Code / Codex 会话记录（`~/.claude/projects/`、`~/.codex/sessions/`），先结构性过滤 subagent/sidechain 等噪音转录，再经模型分类与蒸馏，生成类型化的 markdown 笔记（patterns、gotchas、decisions、tools）。笔记落入用户自有文件夹，支持 Obsidian 侧边栏插件、frontmatter 与 wikilink；提供 `vir query` 检索、MCP server 供 agent 会话中查询、`vir sync-claude` 经用户确认后写回 CLAUDE.md。附带置信度过滤、lint/dedupe、成本预估（`--dry-run`、`vir cost`）等质量控制；需模型 API（可经 ChatGPT 计划走 `codex exec`）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 回溯蒸馏已有 Claude Code/Codex 会话为 typed 笔记（含置信度分数）
-- 输出为用户自有的纯 markdown 文件夹，Obsidian 原生（侧边栏插件、wikilink 图谱）
-- MCP server 暴露知识库给 Claude Code/Codex，会话中查阅过往决策
-- vir connect 从重复出现的教训中提取规则，逐条确认后写入 CLAUDE.md
+- 读取 Claude Code 与 Codex 会话记录，追溯性蒸馏为 markdown 笔记（410/1386 转录为作者数据）
+- MCP server 暴露知识库，`vir sync-claude` 经确认写回 CLAUDE.md / AGENTS.md
+- 嵌入式向量检索（Ollama 可选，TF-IDF 回退）与 `vir query` 问答
+- 置信度评分、审计、lint/dedupe、逐条确认等质量控制层
 
 ## 适用场景
 
-- 把数月的 AI 编程会话历史变成可检索的知识库
-- 让编码 agent 在会话中通过 MCP 查阅过往决策与教训，避免重复踩坑
-- 把反复出现的经验沉淀为规则并同步到 CLAUDE.md/AGENTS.md
+- 把数月 coding agent 会话沉淀为可检索的项目知识库
+- 让 Claude Code/Codex 会话中查过往决策而不重复探索
+- 把反复出现的经验固化为 CLAUDE.md 规则（逐条确认）
+- 在 Obsidian 图谱中浏览跨会话的主题与项目页面
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L88: Vir reads transcripts from `~/.claude/projects`, filters out the noise,
-> L89: classifies what survives with Haiku, and distills durable knowledge with
-> L100: exposes the vault to Claude Code or Codex mid-session, so the agent consults
+> L99: `vir query "<question>"` searches it and synthesizes an answer. An MCP server
+> L101: past decisions instead of rediscovering them. `vir sync-claude` feeds the best
+> L102: notes back into your CLAUDE.md files, and into AGENTS.md files that already
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f2ea9aedbd04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb6f002876da` · [字段定义](../../DATASET.md)*

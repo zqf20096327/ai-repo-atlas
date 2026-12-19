@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · CC0-1.0 · 推送 2026-10-27 · [GitHub](https://github.com/pollinations/search.elixpo) · [官网](https://search.elixpo.com) · 组织维护
 
-**开源 AI 网页搜索与深度研究引擎，OpenAI 兼容 API**
+**开源自托管 AI 搜索引擎：联网检索并合成带来源的回答**
 
-OreoLook（lixSearch）是可自托管的 agentic 搜索引擎：多搜索代理并行检索网页、YouTube 与图片，提取信息后由模型合成带来源引用的回答。提供 OpenAI 兼容的 /v1/chat/completions API（SSE 流式与非流式）、无状态 Streamable HTTP MCP 工具（研究/深度研究/PDF 导出）。机制上含 Redis 语义缓存（余弦相似度 0.90）、双层多轮记忆（Redis 热窗口 + Huffman 压缩磁盘归档）、深度搜索模式（子查询分解与并行流水线）。通过 Pollinations.ai 使用或自行部署（Docker Compose），需联网检索，支持 CPU 环境运行。
+以 agentic 流程运行的联网搜索与 deep-research 引擎：解析用户问题后并行派出多个搜索代理检索网页、YouTube 与图片，抽取全文并打分，再合成一条带来源 URL 的流式回答。机制上提供 Redis 语义缓存（余弦相似度阈值 0.90）、两层多轮记忆（Redis 热窗口 + Huffman 压缩磁盘归档）、token 预算动态上下文注入、子查询分解的 deep search 模式，以及 PDF 导出。对外暴露 OpenAI 兼容 API 与 MCP 端点，可通过 Pollinations.ai 使用或自托管，MIT 许可，要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ OreoLook（lixSearch）是可自托管的 agentic 搜索引擎：多搜索代理
 
 ## 能力要点
 
-- 多搜索代理并行检索网页/YouTube/图片并合成带来源的回答
-- OpenAI 兼容 /v1/chat/completions API，SSE 流式输出
-- Redis 语义缓存 + 双层多轮记忆（热窗口与磁盘归档）
-- 无状态 MCP 端点提供研究、深度研究与 PDF 导出工具
+- OpenAI 兼容 API（/v1/chat/completions）与 MCP 端点
+- Redis 语义缓存（阈值 0.90）+ 多轮记忆与磁盘归档
+- deep search：子查询分解并行检索后统一合成
+- 每条回答附来源 URL 与全文抽取、相关性评分
 
 ## 适用场景
 
-- 给自己的聊天机器人或助手接入带来源的实时网页搜索后端
-- 自托管部署一个可定制的研究/搜索 API 服务
-- 做市场调研或文献调研，拿到带引用的综合回答
+- 为聊天机器人或助手提供联网搜索与来源标注的后端
+- 让支持 function calling 的模型接入网页/视频/图片检索
+- 自托管一套可定制的 AI 搜索服务
+- 做产品、食谱、新闻、地点等垂直场景搜索端点
 
 ## 场景标签
 
-`RAG` `科研工具` · 领域:知识与检索
+`聊天机器人` `RAG` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A curious, open-source AI search scout with real-time web research, RAG, and an OpenAI-compatible API.**
-> L105: OreoLook exposes an **OpenAI-compatible** API. Keep using `lixsearch` as the model ID for direct and Pollinations-
-> L150: |`/v1/chat/completions`|POST|OpenAI-compatible chat completions (stream + non-stream)|
+> L95: |**Semantic caching**|Redis DB0 with cosine similarity (threshold 0.90) — repeat queries resolve in <15ms|
+> L103: OreoLook is available through Pollinations.ai and can also be self-hosted.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `3702f059694f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a13fafa5528b` · [字段定义](../../DATASET.md)*

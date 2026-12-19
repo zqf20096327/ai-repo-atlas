@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/CodeandoGuadalajara/dof-rag) · [官网](https://codeandoguadalajara.github.io/dof-rag-website/) · 组织维护
 
-**墨西哥联邦公报（DOF）的 RAG 聊天与检索问答系统**
+**检索增强问答系统：探索墨西哥联邦官方公报 DOF 各期内容**
 
-面向墨西哥《联邦官方公报》(DOF) 的对话式问答系统：脚本下载 PDF/Word 格式的公报文档，经 LibreOffice+pandoc 或 OCR（Gemini 2.0 Flash，用于 1999 年前扫描件）转为 Markdown，切块后建 FTS5 BM25 索引与 jina-v5 二进制 embeddings 向量索引。已构建 657,867 文档、673 万 chunks 的语料。Agent 提供工具化检索（词法/向量/混合），配套 42 题人工评估集、带队列与 Clerk 认证的人工评估 Web 应用（Air）及私人聊天界面。支持本地 llama.cpp llama-server 或 Kimi 等提供商，检索模式默认词法、可切换混合。
+针对墨西哥 Diario Oficial de la Federación（DOF）的 RAG 问答与检索系统：提供脚本下载各期 PDF/Word 文档并转换为 Markdown，提取 BM25（FTS5）与二进制 embeddings（jina-v5）索引，支持词法、向量与混合检索；带工具型 agent（搜索文档、检索证据、读取 chunks）、检索评估脚本（42 题人工策展问题）及人工评估 Web 应用（Air + Clerk，含队列与双进程架构）。运行需 Python 3.14（mise/uv 管理）；混合检索需 vec0 索引与 GGUF embeddings 服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- PDF/Word 下载 + OCR/转换 + Markdown 提取 + embeddings 的完整语料管线
-- FTS5 BM25 与 vec0 向量索引的混合检索（默认词法，可切 hybrid）
-- Agent 工具（搜文档/搜证据/读 chunk）+ 42 题确定性检索评估（MRR 0.339）
-- 带 SQLite 队列、Clerk 认证、流式回答与 systemd 部署的人工评估 Web 应用
+- 下载/转换/索引 DOF 文档的完整流水线，支持每日自动更新且可断点续跑
+- 词法（FTS5/BM25）、向量（vec0）与混合检索三种模式
+- 工具型 agent 与检索评估脚本（MRR、all-hop@20 等指标，结果确定性版本化）
+- 人工评估 Web 应用：匿名阅读、限题、队列可见、Clerk 管理角色
 
 ## 适用场景
 
-- 查询墨西哥联邦公报历史各期的法规内容并获得带证据的回答
-- 对公报全文语料做混合检索与人工评估
-- 用本地模型（llama.cpp + Qwen）自托管公报问答服务
+- 查询墨西哥联邦公报历史各期的法律文件内容
+- 对官方公报语料做检索质量评估与对比
+- 基于本地模型搭建自托管的公报问答服务
 
 ## 场景标签
 
-`RAG` `文档问答` `OCR` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: dof-rag es un chat y un sistema de consulta por generación aumentada para explorar las ediciones del Diario Oficial 
 > L142: - `agent_tools/`: agente de herramientas (buscar documentos, buscar evidencia, leer chunks) con recuperación léxic
-> L269: `/` conserva la evaluación de preguntas y respuestas. `/chat` agrega conversaciones
+> L149:  Reporte en `reports/eval_v4_retrieval.md` y resultados deterministas versionados en `eval/cache/eval_v4_full_comp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e05eabf79054` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `694d512520ec` · [字段定义](../../DATASET.md)*

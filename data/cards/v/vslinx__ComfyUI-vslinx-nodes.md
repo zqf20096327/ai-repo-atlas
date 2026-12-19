@@ -2,15 +2,15 @@
 
 ⭐ 27 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/vslinx/ComfyUI-vslinx-nodes) · 个人维护
 
-**面向 ComfyUI 工作流的自定义节点集合：图像加载、分支控制与实用工具**
+**为 ComfyUI 工作流提供图像加载、预览与流程控制节点的插件包**
 
-ComfyUI 插件形式的节点合集：图像方面提供多选批量/列表加载、输出目录最后生成图加载（自动刷新、MaskEditor 支持）、带筛选交互的 Better Image Preview、暂停工作流人工挑选图像的 Image Filter、按任意倍率模型放大（nearest/bilinear/area/Lanczos）、复古调色板像素画转换、分批 VAE 解码以降低峰值显存；控制流方面提供布尔 AND/OR/Flip、按布尔或镜像他节点状态 bypass/mute 下游节点、五值打包 pipe、书签跳转等；另含模型/LoRA 悬停预览与 Return type mismatch 修复设置。通过 ComfyUI-Manager 或 git clone 安装。
+一组 ComfyUI 自定义节点：多选对话框批量/列表加载图片、自动加载 output 文件夹最新生成图、网格与节点内全屏预览、暂停工作流手动筛选图片继续执行、按遮罩包围盒合成图像、复古调色板像素画转换、用放大模型按任意倍率（0.1–8.0）放大、分批 VAE 解码以降低峰值显存。另有布尔 AND/OR/取反、按布尔或节点状态旁路/静音下游节点、单线打包最多 5 个值的管道节点、分组书签跳转，以及修复自定义节点 combo 类型不匹配的全局设置。通过 ComfyUI-Manager 或 git clone 到 custom_nodes 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@ ComfyUI 插件形式的节点合集：图像方面提供多选批量/列表加�
 
 ## 能力要点
 
-- 多图选择加载（batch/list）与输出目录最后生成图加载（自动刷新）
-- Image Filter 暂停工作流人工筛选图像批次，支持超时策略
-- 布尔逻辑与 bypass/mute 状态镜像节点实现条件分支
-- 分批/分块 VAE 解码降低峰值显存；模型悬停预览（.safetensors/.ckpt/.pt/.gguf）
+- 多选加载图片为批量或列表，支持加载最新生成图并自动刷新
+- 分批 VAE Decode/Tiled 解码以降低峰值 VRAM
+- 布尔运算与 bypass/mute 状态传播节点，用于工作流分支控制
+- 所有模型/LoRA 加载器悬停预览，支持 safetensors/ckpt/pt/gguf
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中批量加载并人工筛选图像
-- 用布尔与 bypass/mute 节点组织复杂分支流程
-- 为模型/LoRA 下拉列表添加悬停预览图
+- 搭建 Stable Diffusion 工作流时批量挑选与筛选生成图片
+- 显存受限时用分批 VAE 解码降低峰值占用
+- 用放大模型按任意目标倍率放大图像
+- 整理复杂工作流的连线与分支逻辑
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L1: # ComfyUI-vslinx-nodes
 > L2: Custom ComfyUI nodes to streamline workflows: load multiple images via a multi-select dialog as a batch or list, or 
-> L57: #### (Impact-Pack) Multiline Wildcard Text
+> L4: ## How to Install
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `0a12b913c4b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d3c2c8af55bb` · [字段定义](../../DATASET.md)*

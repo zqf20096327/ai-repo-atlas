@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
 
-**无损投机解码库：加速 HuggingFace 因果语言模型的单请求推理**
+**为 HuggingFace 因果语言模型提供无损投机解码加速的库**
 
-Python 库，包裹已有的 HuggingFace 因果语言模型与共享 tokenizer 的较小 drafter：drafter 提议 token，目标模型一次前向验证，贪心模式下输出与原模型一致（fp16 平局除外），采样时分布相同。含静态缓存 CUDA 图快速路径、prompt-lookup/composite/bandit 三类 drafter 策略，以及可选的 OpenAI 兼容 HTTP 服务器（无流式、无连续批处理、单进程单设备）。测量范围限于一组模型、Tesla T4、batch 1；CPU 与 batch>1 场景已声明未加速或未测量。
+Python 库，封装已有 HuggingFace 因果 LM 与共享分词器的小型 drafter：drafter 提议 token，目标模型一次前向验证，输出保持目标模型自身分布（采样）或一致 token（贪心）。提供三种 drafter（模型 drafter、prompt lookup、composite）与 bandit 在线选择策略，附带静态缓存 CUDA-graph 编译快路径、OpenAI 兼容 HTTP 服务器、无需引擎的 advisor 测速工具与无损性一致性检验套件。测量范围限于 Tesla T4 上 Qwen2.5-1.5B/0.5B 模型对，batch 1、单设备；CPU 更慢，batch>1 与其他模型对未测量。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Python 库，包裹已有的 HuggingFace 因果语言模型与共享 tokenizer �
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 贪心模式输出与原模型一致（fp16 平局除外），采样分布相同
-- 静态缓存 CUDA 图编译路径，可 compile=False 跳过
-- 模型 drafter / prompt-lookup / composite 三类无损 drafter，另有实验性 bandit 选择器（UCB1/Thompson）
-- 提供 OpenAI 兼容服务器与 GHCR GPU 容器镜像
+- 无损投机解码：采样保持模型分布，贪心输出与原模型一致
+- 三种 drafter 与 UCB1/Thompson bandit 在线选择策略
+- advisor 工具预测 assisted generation 是否更快，conformance kit 检验无损性
+- 提供 OpenAI 兼容服务器与 GHCR 容器镜像
 
 ## 适用场景
 
-- 在单张 CUDA GPU 上以 batch 1 加速 HuggingFace 模型推理且不改变输出
-- 代码编辑、引用等输出复述提示词的场景用内置 prompt-lookup drafter，免第二个模型
-- 用容器镜像快速起一个 OpenAI 兼容的加速推理端点
+- 在单张 CUDA GPU 上以 batch 1 加速 HuggingFace 因果 LM 推理
+- 代码编辑、引用等可复用 prompt 内容的场景用内置 prompt lookup drafter 免第二个模型
+- 评估自家投机解码器是否无损、transformers 辅助生成是否划算
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Python 库，包裹已有的 HuggingFace 因果语言模型与共享 tokenizer �
 
 ## 证据(README 行号)
 
+> L3: Lossless speculative decoding for HuggingFace causal language models, with a static-cache CUDA-graph fast path.
 > L14: FlashSpec wraps an existing HuggingFace causal LM and a smaller drafter that shares its tokenizer: the drafter prop
-> L20: - you run a HuggingFace causal LM on a CUDA GPU, one request at a time (batch 1);
+> L166: |`flashspec.SpeculativeEngine`|Adaptive speculative-decoding inference engine.|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `80bb9c8dfd83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b58b60ad7033` · [字段定义](../../DATASET.md)*

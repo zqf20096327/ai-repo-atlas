@@ -2,34 +2,34 @@
 
 ⭐ 26 · Swift · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/yuzen9622/mm2t) · [官网](https://mm2t.yuzen.dev/en) · 个人维护 · 中文 README
 
-**macOS 菜单栏多方会议录制与说话人标注转录工具**
+**macOS 菜单栏会议录制与转写总结工具**
 
-驻留 Mac 菜单栏的会议记录应用：检测 Google Meet/Teams/Zoom/Webex 会议开始，分别录制本机麦克风与对方音轨，在本机运行说话人声纹识别并自动标注姓名。每次会议生成四种视图：带说话人标签的转录、去除语气词的整理稿、按人归纳的要点、含时间戳的决议与行动项摘要。转录与摘要使用用户自备的 ElevenLabs 与 Google Gemini API key，也支持自托管 faster-whisper 转录服务器；数据存储在本机，应用自身无服务器。要求 macOS 14.2 及以上，DMG 安装，当前版本未经 Apple 签名公证，需手动放行，且不自动更新。
+常驻 macOS 菜单栏的会议录制应用：检测到 Google Meet、Teams、Zoom、Webex 会议时提示录制，结束后生成带说话人标签的转写、清洗稿、分人要点与总结四类视图。说话人识别在本地运行，支持声纹保存；录制、声纹与笔记存储在本机。转写与总结可分别选择云服务、本地模型或自托管服务器；付费订阅提供云实时字幕与协作房间。需 macOS 14.2+，通过 DMG 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本机声纹识别，命名一次后自动标注说话人
-- 麦克风与通话对方分轨录制，无需机器人入会
-- 生成转录/整理稿/按人要点/摘要四种视图，摘要含时间戳行动项
-- 支持自托管 Breeze-ASR-25 (faster-whisper) 转录服务器，Docker 镜像部署
+- 无 bot 入会，本地直接录制系统音频与麦克风双轨
+- 说话人识别与声纹匹配本地运行
+- 转写/总结可配置本地模型、自托管服务器或多家云服务
+- AI 助手回答历史决策问题并引用转写原文
 
 ## 适用场景
 
-- 开会时自动录制并生成带说话人姓名的会议纪要
-- 会后会按标题、内容或参与者检索历史会议
-- 数据不出本机、用自有 API key 做会议转录与摘要
+- 线上会议自动录制并生成带说话人标签的纪要
+- 自定义 API key 选择转写与总结服务商
+- 用 NVIDIA GPU 自托管转写服务器处理中文会议音频
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9:  A meeting recorder that lives in your Mac's menu bar. It detects meetings, records them, and turns them into speake
-> L26: Your microphone and the other side of the call are recorded on separate tracks. Speaker identification then runs lo
-> L88: - **ElevenLabs** (speech to text): Create an API key at ElevenLabs with Speech to Text permission and sufficient cr
+> L14:  A meeting recorder that lives in your Mac's menu bar. Follow live captions during a meeting and review a speaker-l
+> L60: Your Mac stores recordings, voiceprints, and meeting notes, and matches voiceprints locally. You can choose a servi
+> L91: In the development build, open **Settings → Models and services** to configure post-meeting transcription and summa
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `121117bf7492` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1e3ca3562d78` · [字段定义](../../DATASET.md)*

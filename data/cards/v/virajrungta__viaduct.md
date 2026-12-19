@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/virajrungta/viaduct) · [官网](https://viaduct-pcb.github.io/) · 个人维护
 
-**给硬件开发者的 Claude Code 插件：从一句话生成可下单的 KiCad PCB 工程**
+**给电子爱好者的 Claude Code 插件：一句话生成可下单的 KiCad PCB 工程**
 
-以 Claude Code 插件形式分发，通过 /viaduct:design 等命令把电路板需求推进到制造文件：先向用户确认尺寸、电源、连接器位置等约束，再选取有 JLCPCB 库存与价格的元件、从数据手册绘制原理图、布局布线（2/4/6 层，含铺铜）、运行 ERC/DRC/电气与噪声检查，最后输出 Gerber、钻孔、BOM、贴片文件与成本估算。产物是标准 KiCad 9 工程，可随时打开编辑。另有 /viaduct:review、/viaduct:fab 命令与独立 CLI kipcb。README 声明自动布线结果非最优，RF、高速信号等需人工复检；依赖 KiCad 9 与 Java 21+。
+作为 Claude Code 插件运行，将自然语言描述的电路板需求推进到可制造的 Gerber 文件：流程覆盖需求询问、真实选型（带 JLCPCB 库存与价格）、按芯片手册绘制原理图、布局、2/4/6 层布线（含地铜）以及 ERC/DRC/电气与噪声检查。产出的 KiCad 9 工程可随时打开编辑。提供 design/review/inquiry/fab 四个命令与 circuit-reviewer 子代理。依赖 KiCad 9 与 Java 21+，布线用 Freerouting。README 标明开关稳压器、射频、高速信号需人工复核，下单前须自行审查设计。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条命令从描述生成 Gerber、BOM、贴片文件与成本估算
-- 选取带 JLCPCB 实时库存与价格的元件，逐引脚核对原理图
-- 输出全程为可编辑的标准 KiCad 9 工程
-- 本地运行，仅在元件查询、下载布线器与获取数据手册时联网
+- 一句话描述到 Gerber/BOM/贴片文件的全流程命令（/viaduct:design 与 /viaduct:fab）
+- 选型带 JLCPCB 与 EasyEDA 部件 API 的实时库存与价格查询
+- 本地运行的 kipcb 引擎（Java 自动布线）可独立于插件单独使用
+- circuit-reviewer 子代理提供独立的电路复审意见
 
 ## 适用场景
 
-- 把一句话电路需求直接推进到可送厂的制造文件
-- 让 AI 复查现有 KiCad 工程并给出修复优先级清单
-- 估算 PCB 打样与元件成本后向厂商下单
+- 为 ESP32/RP2040/ATmega 类简单板卡从想法直接生成可下单的 PCB 工程
+- 对已有 KiCad 工程获取优先级排序的修复清单
+- 向制造商下单前生成 Gerbers、钻孔、BOM 与贴片文件并估算成本
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9bd4b20b5760` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c49ea632c405` · [字段定义](../../DATASET.md)*

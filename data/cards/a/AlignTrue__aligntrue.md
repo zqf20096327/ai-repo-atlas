@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AlignTrue/aligntrue) · [官网](https://aligntrue.ai) · 组织维护
 
-**面向 AI agent 的记录与审计平台：留存证据、支持回放**
+**面向团队的 AI 运行记录与审计平台**
 
-AlignTrue 定位为 AI 的 system of record，面向在生产环境运行 agent 的团队：留存 agent 的输入、决策与行为证据，提供审计、回滚与确定性恢复能力。设计上强调确定性行为、envelopes-first 与可重建的 projections。当前为 Beta 阶段，API 与契约可能变动；核心流程 local-first，无需云依赖；团队正在内部 dogfooding tasks/notes 场景。README 未提供安装或运行命令，仅列出架构、不变量、轨迹与模拟等文档入口。
+AlignTrue 自述为 AI 的 system of record，围绕可信与可审计组织能力：记录模型看到什么、如何决策、执行了什么（receipts），强调确定性行为、envelopes-first 设计与可重建的投影（rebuildable projections），支持审计、回滚与确定性恢复，用于约束 agent 行为漂移。当前为 Beta 状态，API 与契约可能变动；采用本地优先架构，核心流程可在无云依赖下运行。另有独立的 Sync 工具仓库管理 AI 规则。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AlignTrue 定位为 AI 的 system of record，面向在生产环境运行 agent 
 
 ## 能力要点
 
-- 留存 agent 所见、所做、决策依据的证据链
-- 强调确定性行为与可重建 projections
-- local-first：核心流程不依赖云服务
-- 架构文档覆盖 invariants/trajectories/simulation
+- 以 receipts 与可审计性为核心的 AI 运行记录（system of record）
+- 确定性恢复、回滚与重放（replay）能力
+- 本地优先：核心流程无云依赖运行
+- envelopes-first 设计与可重建投影
 
 ## 适用场景
 
-- 生产环境中的 agent 行为审计与责任追溯
-- 检测并治理 agent 行为漂移
-- 通过回放与回滚实现确定性恢复
+- 让 AI agent 在生产环境中的决策与行为可追溯
+- 治理多 agent 的行为漂移问题
+- 为 AI 输出保留审计凭据以支撑回滚与恢复
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ AlignTrue 定位为 AI 的 system of record，面向在生产环境运行 agent 
 ## 证据(README 行号)
 
 > L7: AlignTrue is the system of record for AI. Models commoditize, trust doesn't. We lead with receipts and auditability,
-> L11: - **AI without receipts is a liability.** If you can’t prove what it saw, why it decided, and what it did, you can’
 > L13: - **If you can’t replay it, you can’t run it.** Real operations need auditability, rollback, and deterministic reco
+> L18: - Local-first: core flows run without cloud dependencies.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `8808b53f6e21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6bf3ca6f269d` · [字段定义](../../DATASET.md)*

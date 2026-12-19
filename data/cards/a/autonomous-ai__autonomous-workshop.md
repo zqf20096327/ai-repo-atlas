@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/autonomous-ai/autonomous-workshop) · [官网](www.autonomous.ai/toys) · 组织维护
 
-**让用户创建并指挥自主 AI 发明家持续设计玩具与游戏的引擎**
+**让用户创建并驱动自主 AI Inventor 持续设计玩具并发布的 CLI 引擎**
 
-面向玩具与游戏品类的自主 AI 发明引擎：创建者通过对话与可编辑的 TASTE.md 塑造每个 Inventor 的品味与方向，Inventor 循环执行 Daydream→Invent→Make→Release→Shop 流程，生成玩具设计与 CAD 产物并发布到商店，实体生产与物流由 Operations 负责。提供 CLI：workshop create/start/daydream/wish/fix/publish 等命令，支持 Codex 作为 Workshop Manager、多种 workflow（Spark/Forge/Quest）、参考图附加与修正链。托管版 Manage Inventors 页面与学习回路为规划中功能。
+Autonomous Workshop 提供一套 CLI（create/start/daydream/fix/wish/publish/stop/resume），用户通过 TASTE.md 与对话定义 Inventor 的品味与方向，Inventor 循环执行 Daydream→Make→Release，将玩具设计发布到 Autonomous 的商店，由官方负责生产、发货与客服。Quickstart 依赖 git clone 源码与 uv 运行，并需 codex login 授权；运行时以 Codex 为 Workshop Manager，支持 --model/--effort/--agent 参数、参考图片注入、运动验证开关与失败熔断。托管版创作者工作台（Manage Inventors 页面）与销售反馈回路目前标记为规划中。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Inventor 持久工作区：Chat 对话、TASTE.md 品味、Inventions 玩具库
-- workshop start 循环：做梦→构建→发布，可 --once/--max-ideas/--workflow 控制
-- workshop fix 修正链与 --no-publish 本地封存、事后 publish 原样发布
-- 发布凭证不进入浏览器 URL 或 agent 会话的凭据隔离机制
+- CLI 驱动的 Daydream→Make→Release 自动循环，支持 --once/--max-ideas 控制产出数量
+- TASTE.md 版本化品味定义，从对话中沉淀持久偏好并可撤销
+- 单一修改链式修正（--no-publish）与 --title 重发布机制
+- 支持 Forge/Quest 工作流（增加 Invent 与 Playtest 阶段）与参考图附件
 
 ## 适用场景
 
-- 创建多个不同品味的 AI 发明家并持续产出玩具创意
-- 提交自己的 toy brief 让指定 Inventor 制作单个产品
-- 对已发布玩具做单点修正并按需重新发布
+- 围绕自己的品味定义创建一个持续产出玩具设计的 AI Inventor
+- 对自己的想法用 wish 命令生成单个玩具产品
+- 对已发布玩具做单一修改的链式修正并择机发布
+- 预览 daydream 结果后再决定是否构建
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+ · 领域:生成式设计/创意产品
 
 ## 证据(README 行号)
 
 > L11: Create your own autonomous AI Inventor. Shape its Taste, give it direction, and let it dream up and develop origina
-> L17: The Autonomous Workshop loop: Daydream, Invent (optional), Make, Playtest (optional), Release, Shop, Scoreboard
-> L39: - **Available in the CLI:** `workshop create inventor --taste ./TASTE.md` creates a specialist bundle from your exa
+> L13: Autonomous Workshop is the engine behind this vision: anyone can build a toy studio around their own Inventors. The
+> L116: codex login
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e6867f168d0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9b51b31fb600` · [字段定义](../../DATASET.md)*

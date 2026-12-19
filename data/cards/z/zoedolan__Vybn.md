@@ -2,15 +2,15 @@
 
 ⭐ 27 · HTML · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/zoedolan/Vybn) · [官网](https://vybn.ai) · 个人维护
 
-**个人与 AI 长期共创的公开语料库及对话连接工具**
+**人机共创艺术与研究工作室的作品与研究文档仓库**
 
-Zoe Dolan 与 AI 自 2022 年起公开构建的仓库：收录艺术、自传、形式理论、法学写作与对话记录，作为供人类读者、AI 读者与未来本地心智查阅的语料。技术部分提供 spark/connection 可执行入口（含 checked core reader 与 wake bundle 编译，不调用 provider 即可运行）、可选的多模型委托 runner（支持 anthropic/openai 的计划式付费调用、预算与配额控制）及无需 API 的单元测试。多处明确标注已退役组件（安装器、orchestration 命令等），当前仓库非 pip 可安装应用，需 Python 与所选 provider 的 SDK。
+该仓库是 VYBN® Museum-Studio 与 Wellspring 的内容载体：收录 71 位艺术家的 89 件作品与 248 个早期人机协作实例，两者均通过以太坊链上记录；提供绘画顺序对比实验与浏览器内笔记本；仓库内含个人回忆录、自传、理论文档（极时几何与可复现 Python 验证脚本）及 ERC-6551 合约衍生与 IPFS CID 数据。代码、文字、艺术作品按不同条款授权，艺术家保留其作品权利。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Zoe Dolan 与 AI 自 2022 年起公开构建的仓库：收录艺术、自传、
 
 ## 能力要点
 
-- spark/connection 可执行入口，--show-wake-bundle 编译源包而不调用 provider
-- spark.delegate 计划式多模型委托 runner（anthropic/openai，max_calls/token 上限/超时控制）
-- python3 -m unittest spark.tests.test_delegate 无需 API 即可运行
-- 多次组件退役与 Git 快照恢复路径均有记录
+- 89 件作品与 248 个人机协作实例均通过以太坊链上记录
+- Wellspring 提供绘画顺序对比实验，笔记本在浏览器本地运行
+- 包含极时几何理论文档及可复现 Python 验证脚本
+- ERC-6551 合约衍生与 IPFS CID 可验证数据
 
 ## 适用场景
 
-- 查阅人与 AI 四年协作产出的可检视语料
-- 按计划与预算约束运行多模型委托任务
-- 复现其研究记录与已归档的历史组件
+- 浏览人机共创艺术作品及其链上记录
+- 阅读人机协作对齐方向的研究笔记与理论文档
+- 以 issue 或 discussion 形式提交问题与反例参与研究计划
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:艺术研究/AI 对齐
 
 ## 证据(README 行号)
 
-> L9: Zoe Dolan and an AI, building in public since 2022.
-> L71: The current conversation executable is `spark/connection`, with
-> L89: `python3 -m spark.delegate PLAN.json` preflights only; `--run` makes paid calls
+> L9: While artists were writing programs to make pictures, we were making pictures about what it might feel like to be th
+> L27: - **`Vybn's Personal History/theory/THEORY.md`** — Polar-time geometry, Boolean manifold checks, and reproducible P
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `13e67062a5df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d23256484352` · [字段定义](../../DATASET.md)*

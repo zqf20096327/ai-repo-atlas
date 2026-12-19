@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/multivon-ai/multivon-eval) · [官网](https://multivon.ai) · 组织维护
 
-**面向生产团队的 LLM 应用评测库：确定性检查+LLM 裁判**
+**给 LLM 应用开发者提供带置信区间的本地评测库**
 
-Python 测试库，用于评测 LLM 应用、RAG 系统与 agent：定义任务用例、对输出打分、比较基线与提案变更，并将质量失败与错误、缺失证据分开处理。提供 7 大类 44 种评测器（ExactMatch、Faithfulness、Hallucination、ToolCallAccuracy 等），LLM 裁判可接 Anthropic/OpenAI/Google/Ollama/LiteLLM 等提供商，也可配置本地裁判。运行与报告本地留存，无需托管账户；提供 CLI 模板（RAG/agent/多轮对话）与 CI/CD 门禁（含回归阻断与 JUnit 输出）。当前版本 0.20.0，Apache 2.0，Python 3.10+。README 大量披露评测局限与负结果，不承诺 SoTA 或生产就绪。
+Python 库，用于测试 LLM 应用、RAG 系统与 agent：定义任务用例、用确定性检查或 LLM judge 评分、对比基线与候选版本，并以置信区间和配对比较区分质量退化、judge 出错与缺证据。运行与报告保存在本地（JSON/HTML/CSV/JUnit），无需托管账号；LLM judge 需配置 provider SDK 与 API key。提供 44 个评测器、CLI 初始化模板与 CI 门禁退出码，Python 3.10+，Apache-2.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 测试库，用于评测 LLM 应用、RAG 系统与 agent：定义任务�
 
 ## 能力要点
 
-- 44 种评测器分 7 类：确定性、LLM 裁判、agent 轨迹、会话、合规、多模态、一致性
-- LLM 裁判支持 Anthropic/OpenAI/Google/Ollama/LiteLLM 及 OpenAI 兼容本地端点
-- CI 门禁三级退出码：通过/质量未达标/证据不确定（错误、空运行、跳过覆盖）
-- 基线与提案比较可阻断回归，报告输出 JSON/HTML/CSV/JUnit 本地留存
+- 44 个评测器分 7 类，覆盖确定性检查、LLM judge、agent trace 与对话
+- 分数与配对比较带置信区间，可将'无差异'作为可报告结果
+- CI 门禁区分通过/失败/证据不确定三种退出码
+- judge 支持 Anthropic、OpenAI、Google、Ollama、LiteLLM 及 OpenAI 兼容本地端点
 
 ## 适用场景
 
-- 在 CI 中对 LLM 应用与 RAG 系统做回归检测和质量门禁
-- 用 LLM-as-judge 评估忠实度、幻觉与相关性，并校验裁判本身
-- 评测 agent 工具调用准确性与任务完成情况
-- 比较模型或提示词变更前后的表现并输出可移植报告
+- 在 CI 中对 RAG 应用做回归检测并阻断质量下降
+- 评估 agent 工具调用是否符合预期顺序与参数
+- 用本地模型（Ollama）避免托管 judge 调用
+- 对比基线与候选版本时报告置信区间而非仅看均值
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ Python 测试库，用于评测 LLM 应用、RAG 系统与 agent：定义任务�
 ## 证据(README 行号)
 
 > L10: multivon-eval is a Python library for testing LLM applications, RAG systems,
-> L142: ## Evaluators — 44 across 7 tiers
-> L159: ## Use it in CI
+> L13: Runs and reports stay local; LLM graders call the judge provider you configure.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `897c91deb91e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ff13ebdbc53` · [字段定义](../../DATASET.md)*

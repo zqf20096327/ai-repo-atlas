@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dgahagan/homebox-mcp) · [官网](https://pypi.org/project/homebox-mcp/) · 个人维护
 
-**让 Claude 等 MCP 客户端用自然语言管理 Homebox 家庭库存的服务器**
+**让 Claude 等 MCP 客户端用自然语言管理 Homebox 库存的 MCP server**
 
-封装 Homebox REST API 的 MCP server，供 Claude Code / Claude Desktop 等 MCP 客户端以自然语言操作家庭库存：问答检索、物品录入与编辑（create_item/set_item/move_item 等）、CSV 批量导入导出、附件管理（含 HEIC 自动转 JPEG）、维护日志、保修到期查询、库存统计，以及生成带 QR 的可打印标签。读操作支持模糊匹配，写操作要求精确标识符，删除均需 confirm 确认。要求 Homebox 0.26+（entities API）与 API key，通过 uvx 从 PyPI 运行或 git clone 后用 uv run 运行。
+封装 Homebox（0.26+）REST API 的 MCP server，提供约 39 个工具：搜索与问答、物品入库（创建/CSV 导入/条码查询）、附件管理（自动 HEIC 转 JPEG）、标签与位置管理、维护日志、统计报表与 QR 标签打印。写操作要求精确标识符，删除操作通过 confirm 门控并带 destructiveHint 注解。经由 uvx 运行 PyPI 包，或用 uv run --script 从克隆源码运行；需自备 Homebox 实例与其 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 约 39 个工具覆盖检索、录入、编辑、维护日志、报表、附件与标签
-- 写操作要求精确标识符，删除带 confirm 门槛与 destructiveHint 注解
-- 支持 CSV 批量导入导出与库存价值统计
-- 生成含 QR 码的可打印 PNG 标签
+- 约 39 个 MCP 工具覆盖库存查询、入库、编辑、维护、报表与删除
+- 写操作要求精确标识符、删除需 confirm 名称并带 destructiveHint 提示
+- 上传附件自动将 HEIC/HEIF 转为 JPEG 并清洗标题中的路径字符
+- PyPI 发布带签名溯源证明，可用 uvx 免安装运行
 
 ## 适用场景
 
-- 问 AI '冲击起子在哪'、'Tote B-3 里有什么' 并直接得到答案
-- 拍照录入新物品并附上说明书和收据
-- 查询今年到期的保修、按位置或标签统计库存价值
-- 批量导入 CSV 并打印位置标签贴在收纳箱上
+- 用自然语言向 Claude 查询家中物品位置、保修到期情况
+- 拍照收据与说明书后一句话完成新物品入库归档
+- 批量导入 CSV 建立家庭库存并导出备份
+- 记录与查询设备维护日志和库存价值统计
 
 ## 场景标签
 
- · 领域:家庭库存管理/智能体工具
+ · 领域:智能家居/库存管理工具
 
 ## 证据(README 行号)
 
-> L7: An MCP server over the
-> L8: Homebox REST API, so an MCP client like Claude can
+> L20: An MCP server over the
+> L21: Homebox REST API, so an MCP client like Claude can
+> L88: - **Homebox 0.26 or newer** — the actively maintained
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5f5b17d636b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b0702cf64e83` · [字段定义](../../DATASET.md)*

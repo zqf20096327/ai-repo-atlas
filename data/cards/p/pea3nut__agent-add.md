@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/pea3nut/agent-add) · 个人维护 · 中文 README
 
-**向 20+ 种 AI 编码工具统一安装 MCP/Skill/命令/子代理的 CLI**
+**为 Claude Code、Cursor 等 AI 编码工具一键安装 MCP/Skills/命令/子代理的 CLI**
 
-一个 npm CLI 工具，用单条 npx 命令把 MCP 服务器、Skill、Prompt 规则、斜杠命令和子代理安装到 Cursor、Claude Code、Codex CLI、Gemini CLI 等 20 余种 AI 工具中，屏蔽各工具配置文件格式差异（JSON/TOML/全局路径等）。资产来源支持内联 JSON/Markdown、本地路径、Git SSH/HTTPS（稀疏检出）、HTTP URL，以及打包多资产的 Pack 清单；并面向资产开发者提供文件格式规范与主机特化语法（sub-agent 按主机覆盖 frontmatter 字段）。运行需 Node.js v18+，通过 npx 直接运行。
+一个 npm CLI 工具，统一各 AI 编码工具的配置差异（Cursor 用 .cursor/mcp.json、Claude Code 用 .mcp.json、Codex 用 TOML 等），以单条命令将 MCP 服务器、Skill 目录、Prompt/规则文件、Slash Command、Sub-agent 五类资产安装到 20+ 个受支持的宿主工具中。支持项目级与用户级（--global）两种安装范围、Pack 清单批量安装、Git URL 稀疏检出（支持 @ref 分支/tag/commit）、资产名自动推断、幂等写入与 --overwrite 覆盖。需 Node.js v18+，经 npx 直接运行，另提供面向资产开发者的文件格式规范。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 20+ AI 工具宿主，统一安装 MCP/Skill/Prompt/Command/Sub-agent 五类资产
-- Git 来源支持 @ref 与 #path 稀疏检出，不克隆整个仓库
-- Pack 清单可一次分发多个资产，多来源自动展开
-- sub-agent 支持 agent-add/<host>/<key> 按宿主特化 frontmatter 字段
+- 统一安装 MCP、Skill、Prompt、Slash Command、Sub-agent 五类资产到 20+ 种 AI 工具
+- 项目级与 --global 用户级两种安装范围
+- Pack 清单批量安装与 Git 稀疏检出（支持分支/tag/commit）
+- agent-add/<host>/<key> 子代理 frontmatter 可为不同宿主指定不同配置
 
 ## 适用场景
 
-- 一条命令把同一套 MCP 配置装进 Cursor、Claude Code 等多个 AI 编码工具
-- 团队用 Pack 清单批量分发内部 Skills、命令与子代理
-- MCP/资产开发者按规范打包，让用户跨工具一键安装
+- 一套 MCP/Skills 配置分发到团队使用的多种 AI 编码工具
+- 用 pack 清单批量安装多个 MCP 服务器
+- 为资产开发者按统一文件格式规范发布 MCP/Skill
 
 ## 场景标签
 
- · 领域:AI 开发工具/CLI
+ · 领域:开发者工具/AI 编码工具配置管理
 
 ## 证据(README 行号)
 
 > L3: **Install MCP, Skills, slash commands, sub-agents and more into any AI tool like Claude Code, Cursor, etc.**
-> L41: Every AI tool has its own config format — Cursor uses `.cursor/mcp.json`, Claude Code uses `.mcp.json`, Windsurf us
-> L43: agent-add smooths out all the differences. One command installs to any of the supported AI tools:
+> L91: Every AI tool has its own config format — Cursor uses `.cursor/mcp.json`, Claude Code uses `.mcp.json`, Codex uses 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `303e086863c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `862d5e5e6ced` · [字段定义](../../DATASET.md)*

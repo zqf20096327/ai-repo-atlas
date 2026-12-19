@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/slb350/open-agent-sdk-rust) · 个人维护
 
-**Rust AI agent SDK：经 OpenAI/Anthropic 协议接入本地或云端模型**
+**Rust SDK：基于本地/云端 OpenAI 兼容服务器构建 AI agent**
 
-一个 Rust crate（open-agent-sdk），用于构建 AI agent：通过 OpenAI chat completions 或 Anthropic messages 两种协议访问本地（LM Studio、Ollama、llama.cpp、vLLM）与云端（OpenAI、Anthropic、OpenRouter、Azure OpenAI 等）模型服务。提供 SSE 容错流式输出、FinishReason 终止原因报告、工具调用聚合与自动执行、生命周期钩子、重试逻辑与自定义请求头。限制：不直接支持 Bedrock、Vertex 等 SDK-only API（需经兼容网关）。
+提供统一的流式 API，通过 OpenAI chat completions 与 Anthropic messages 两种协议连接本地与云端模型服务器，按 endpoint 选择协议。支持跨传输边界的 SSE 流式、工具调用聚合、生命周期 hooks、自动工具执行与重试逻辑；每个流以 FinishReason 结束以区分截断/正常结束。面向 Rust 开发者构建文案编辑、commit 生成、代码评审等 agent。通过 crates.io 分发，开发可 git clone 后 cargo build。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双协议支持：OpenAI chat completions 与 Anthropic messages，按端点选择
-- SSE 跨传输块缓冲，容忍无 finish_reason 关闭连接的服务器（llama.cpp/vLLM 等）
-- 每个流以唯一 Finish 事件携带终止原因（Length/Stop/Unspecified）
-- 工具调用聚合与自动执行、重试逻辑、推理内容单独路由
+- 两种线路协议（OpenAI chat completions / Anthropic messages）按 endpoint 选择
+- SSE 流式跨 HTTP 分块缓冲，处理 llama.cpp/vLLM 等不发 finish_reason 的情况
+- 工具调用聚合、自动工具执行、生命周期 hooks 与重试逻辑
+- reasoning 侧通道解析（DeepSeek/OpenRouter），可选透出
 
 ## 适用场景
 
-- 在 Rust 项目中对接本地 LM Studio/Ollama/llama.cpp 构建无 API 成本的 agent
-- 构建带函数调用的多轮对话 agent 或代码审查、数据分析工具
-- 同一套代码在本地与云端模型服务之间切换
+- 在本地 LM Studio/Ollama 模型上构建 Rust agent，数据不出机器
+- 同一套代码在本地端点与 OpenAI/Anthropic 等云端之间切换
+- 需要工具函数调用与多轮对话的 Rust 应用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > Build AI agents in Rust, over OpenAI chat completions or Anthropic messages
 > L24: Open Agent SDK (Rust) provides a clean, streaming API for working with local and cloud model servers over two wire 
 > L38: ## Supported Providers
+> L3: > Build AI agents in Rust, over OpenAI chat completions or Anthropic messages
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a15fc99cf992` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1042e9a1978d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
 
-**给 OpenCode Rune 用户的插件：把 agent 变成有记忆的持久队友**
+**OpenCode Rune 插件：将代理变为持久化队友**
 
-一个以 Luau 编写的 OpenCode Rune 插件：每个 bot 仍是 OpenCode agent（自带 session、skills 与权限），插件为其提供名称、动画头像、持续聊天、侧边栏入口、静默记忆与定时例程。采用薄层设计：不引入第二套 agent 运行时、调度器或数据库，例程复用 OpenCode Automations。支持 23 种 MIT 头像、上下文压缩与 handoff 文件交接。仅支持 Windows 与 Rune 1.13+，需 Side tabs 布局。
+面向 OpenCode Rune 的插件，将 OpenCode 代理转变为持久化的"队友"：每个机器人拥有自己的会话、技能与权限，插件为其提供名称、动画头像、持续聊天、侧边栏入口、记忆与定时任务（基于 OpenCode Automations）。设计上不引入第二运行时、调度器或数据库。支持上下文压缩、待办清单、交接文档，机器人间协作工具与可选远程服务器。安装方式为复制插件文件夹或用代理自动安装，需 Windows 或 Linux。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 将 OpenCode agent 转为持久 bot：持续会话、静默记忆与定时例程
-- 约 65% 上下文占用时自动压缩，提供 open work 清单与 handoff 交接文件
-- 23 种形状、六状态、五种材质的动画头像（Open Bot Avatar v0.5.2）
-- 通过面板创建 OpenCode Automations 例程，支持 cron 与 subagent 运行
+- 将 OpenCode 代理封装为带头像、持续会话与记忆的持久机器人
+- 定时任务基于 OpenCode Automations，支持 cron 与 subagent 模式
+- 上下文管理：自动压缩、待办清单与 handoff 交接文档
+- 内置 23 种形状的动画头像库（MIT 许可）
 
 ## 适用场景
 
-- 让一个 agent 长期跟进同一批任务并保留记忆
-- 为 bot 设置每日/每周定时执行的提示任务
-- 在侧边栏以头像区分并快速切换多个 agent
+- 让代理长期记住项目上下文，跨会话协作
+- 为机器人设置定时任务自动执行提示
+- 在侧边栏以可视化方式管理多个代理
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Bots turns OpenCode agents into persistent teammates. Each bot is still an OpenCode agent, with its own session,
-> L18: - **No second runtime.** Bots are agents, chats are sessions, routines are OpenCode Automations.
+> L16: a memory and scheduled routines. It is a thin layer: no second agent runtime, no second scheduler, no database.
+> L87: 2. Restart Rune. Requirements: **Windows or Linux**, **OpenCode Rune 1.13+**, **Side tabs** layout, and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `48829222bfa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `921981d2026e` · [字段定义](../../DATASET.md)*

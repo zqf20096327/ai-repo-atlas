@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yamadashy/pdfvision) · [官网](https://pdfvision.dev) · 个人维护
 
-**面向 AI agent 的 PDF 提取工具：CLI/MCP/TS 库，暴露提取失败**
+**为 AI agent 读取 PDF 的 CLI/MCP 工具，逐页报告提取质量**
 
-提供 CLI、MCP 服务器与 TypeScript 库三种形态，从 PDF 中提取文本、布局与页面图像供 AI agent 使用。核心机制是把提取的静默失败转为可恢复错误：每页输出文本覆盖率与质量信号，warning 指明具体风险（字形损坏、栅格文本、阅读顺序错乱等）并附下一步操作建议；支持搜索→缩放→渲染流程按需裁剪证据图像，多格式输出（markdown/json/xml/toon）。警告为保守启发式，非正确性证明。
+pdfvision 以 CLI、MCP 服务器和 TypeScript 库三种形式运行，从 PDF 提取文本、布局与页面图像，供 AI agent 使用。核心机制是逐页质量报告：检测扫描页、字体映射损坏、阅读顺序错乱等失败情况，给出警告并指出下一步（OCR 或渲染图像交给视觉模型）。输出支持 markdown/json/xml/toon 四种格式；MCP 模式提供 read_pdf/search_pdf/render_pdf 三个工具，响应有预算限制并拒绝私网地址。README 明示警告为启发式，不检测 prompt injection。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每页文本覆盖率与质量信号，warning 附带下一步操作建议
-- --search/--render-region 的搜索→裁剪→渲染按需取证据
-- MCP 服务器暴露 read_pdf/search_pdf/render_pdf 三个工具，响应有预算控制
-- markdown/json/xml/toon 四种输出格式
+- 逐页提取质量报告与警告，指出具体问题与后续操作
+- CLI / MCP 服务器 / TypeScript 库三种使用形式
+- --render/--render-region 将页面或局部渲染为图像供视觉模型读取
+- MCP 模式响应设预算上限并拒绝解析到私网/回环地址的 URL
 
 ## 适用场景
 
-- AI agent 读取 PDF 前先获知哪些页的文本不可信
-- 通过 MCP 在无法运行 shell 的宿主（Claude Desktop/Cursor 等）中使用
-- 长文档按页/按搜索命中渐进消费，控制上下文开销
+- 让 coding agent 直接读取 PDF 并感知提取失败
+- 从论文中定位图表并裁剪渲染给视觉模型
+- 长文档先取 --map 概览再选页细读以控制上下文
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L17: 🔍 **pdfvision** is a CLI, MCP server, and TypeScript library that extracts text, layout, and page images from PDFs 
-> L94: For hosts that cannot run a shell — Claude Desktop, Cursor, Cline, Zed, n8n — pdfvision serves itself over MCP on s
-> L108: |`read_pdf`|Text as Markdown. Without `pages` on a long document it returns a **document map** — page count, outli
+> L119: For hosts that cannot run a shell — Claude Desktop, Cursor, Cline, Zed, n8n — pdfvision serves itself over MCP on 
+> L129: It exposes **three** tools, not a flag-per-parameter mapping of the CLI:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ca1dcf38696d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `35f865bbca84` · [字段定义](../../DATASET.md)*

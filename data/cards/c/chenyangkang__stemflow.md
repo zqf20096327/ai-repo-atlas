@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/chenyangkang/stemflow) · [官网](https://chenyangkang.github.io/stemflow/) · 个人维护
 
-**面向生态学家的 AdaSTEM 时空建模 Python 库，预测物种丰度**
+**面向生态科研的时空自适应建模与预测 Python 工具包**
 
-实现自适应时空探索模型（AdaSTEM）的 Python 工具包，典型用途是基于 eBird 公民科学调查数据估算每日物种丰度。采用“切分-应用-合并”流程：用 Quadtree 或球面四叉树切分数据，在每个时空块（stixel）上分别训练基模型（任意 sklearn 风格 BaseEstimator，如 XGBoost、Maxent、Hurdle），再对多集合结果聚合预测，以缓解长距离预测问题。支持分类、回归、Hurdle 任务，可绘制四叉树集合与丰度动态可视化，支持懒加载以降低并行计算内存占用。JOSS 论文已发表。
+stemflow 实现 AdaSTEM（自适应时空探索模型）的 Python 工具包：按 split-apply-combine 思路，用 Quadtree/球面四叉树切分数据，对各时空子块（stixel）分别训练后聚合集成预测，支持二分类、回归与 Hurdle 任务，底座模型兼容 sklearn 风格 BaseEstimator（含 XGBoost、Maxent）。典型用途是基于 eBird 公民科学调查数据做物种日丰度估计。提供懒加载与数据库查询以降低并行计算的内存占用，含执行监控、校准调优包装器与交互式网格可视化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Quadtree/球面四叉树时空切分与 stixel 集成建模
-- 支持任意 sklearn 风格基模型（XGBoost/Maxent/Hurdle 等）
-- 二分类、回归、Hurdle（先分类再对非零回归）三类任务
-- 时空动态可视化与交互式球面网格图（plotly）
+- Quadtree/球面四叉树时空切分 + 集成聚合预测
+- 支持二分类、回归、Hurdle 任务与 sklearn 风格自定义底座模型
+- 懒加载/数据库查询/memmap 后端降低内存占用
+- plotly 交互式球面网格图与时空动态可视化
 
 ## 适用场景
 
-- 用 eBird 观鸟数据估算物种每日丰度分布
-- 大尺度生态学生物多样性建模与物种分布预测
-- 分析时空模型的特征重要性并绘制丰度动态图
+- 基于 eBird 调查数据估计物种日丰度并绘制动态地图
+- 时空点值的分类/回归/Hurdle 预测
+- 大数据量下的低内存并行模型训练
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L40: **stemflow** is a toolkit for Adaptive Spatio-Temporal Exploratory Model (AdaSTEM \[1, 2\]) in Python. Typical usag
-> L44: 1. Splits input data using Quadtree or Sphere Quadtree.
+> L48: **stemflow** is a toolkit for Adaptive Spatio-Temporal Exploratory Model (AdaSTEM \[1, 2\]) in Python. Typical usag
+> L64: |:white_check_mark: Spatiotemporal modeling & prediction|:white_check_mark: User-defined 2D spatial indexing (CRS)|
+> L66: |:white_check_mark: Plot spatiotemporal dynamics|:white_check_mark: User-defined temporal indexing|:white_check_mar
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `892fec80fee3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7dcb9f78201e` · [字段定义](../../DATASET.md)*

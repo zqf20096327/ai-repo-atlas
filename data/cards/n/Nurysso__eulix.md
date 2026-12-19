@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Nurysso/eulix) · [官网](https://nurysso.github.io/eulix-site/) · 个人维护
 
-**本地优先的大型代码库索引与检索工具：符号、调用图、可选 LLM 问答**
+**本地代码结构索引与 MCP 服务：供开发者与 AI 代理查询调用图**
 
-面向大型代码库的本地代码智能工具：将仓库解析为可查询索引（符号、调用图、可选的本地嵌入），按问题类型路由到最廉价机制——精确符号查找、调用图、项目元数据走确定性路径，语义/推理类问题走检索加可选 LLM。支持 C/C++/Go/Java/JS/PHP/Python/Rust/TS 九种语言，Linux 内核 37.3M 行 57 秒完成解析。通过 CLI、MCP 服务器（供 Claude Code 等编码代理查询）、Beta LSP、Rust 库 libeulix 和浏览器调用图浏览器等多种形态提供。需 Linux 或 Windows，macOS 二进制未测试；JSX/TSX 暂不支持。
+在本地为仓库建立符号、作用域与调用图索引，通过 MCP 服务向 Claude Code、Cursor、Cline 等客户端提供 callers/callees、definition、trace、search、query 五类工具，返回带 file:line 引用与 complete 标记的预算化回答。纯结构索引（EHNAS）无需 GPU、模型或网络，热查询低于 20ms；可选 ETIYA 嵌入引擎补充语义召回。亦提供浏览器调用图可视化（vizeulize）、终端问答（chat，可接 Ollama/LM Studio/vLLM）与 LSP 集成。提供 Linux/macOS/Windows 安装脚本，ARM/Intel 平台需源码构建。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 查询分类路由：多数问题不调用 LLM，直接由索引确定性回答
-- Linux 内核 37.3M 行 57 秒解析，约 65 万行/秒
-- 解析、索引、检索、嵌入全程本地运行，LLM 为可选层
-- 多形态交付：CLI、stdio MCP 服务器、Beta LSP、libeulix Rust crate、浏览器调用图浏览器
+- 解析仓库生成调用图，回答谁调用某函数、A 如何到达 B 等结构问题并标注答案是否完整
+- MCP 工具输出预算化（约 110 token 的 callers 回复），README 称可降低 agent token 成本
+- EHNAS 引擎无神经网络模型、MCP 服务内存低于 90MB、代码不出本机
+- 查询级联策略（multi-hop/开放检索/锚定/词法）与按项目的符号记忆
 
 ## 适用场景
 
-- 在超大陌生代码库中定位符号、追踪调用链与依赖
-- 通过 MCP 让 Claude Code / Windsurf / Cline 等编码代理查询仓库获取有出处的代码上下文
-- 对私有仓库做全本地、不外发数据的代码问答
-- 在浏览器中交互式浏览项目调用图与子系统结构
+- 让 AI 代理在不熟悉的代码库上快速回答调用关系与跨文件路径问题
+- 在本地浏览器中交互式浏览与搜索调用图
+- 为编辑器提供定义、引用与调用层次（eulix-lsp）
+- 用本地模型在终端直接问答代码库问题
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: Eulix parses your repository into a queryable index — symbols, call graphs, and optional embeddings — and routes eve
-> L191: ## Ecosystem
-> L205: An MCP server (stdio) that lets agents such as Claude Code, Windsurf, Cline, Continue, and LM Studio query any ana
+> L14:  Works with Claude Code, Cursor, Windsurf, Cline, Continue, LM Studio and other MCP clients.
+> L31: On a repository you know, you remember where things are. On one you don't (a new job, a dependency you have to debu
+> L47: **For people.** The same index answers you directly. `eulix vizeulize` opens the call graph in your browser, search
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b9d3cc7ebc54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f8393dc15047` · [字段定义](../../DATASET.md)*

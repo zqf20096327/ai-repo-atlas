@@ -2,9 +2,9 @@
 
 ⭐ 25 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NewLifeX/NewLife.AI) · 组织维护 · 中文 README
 
-**.NET 统一 AI 网关库：46 家 LLM 服务商单一接口接入**
+**.NET 统一接入 46 家大模型的基础库与 AI 网关**
 
-面向 .NET 生态的 AI 基础设施库，以统一 IChatClient 接口封装 46 家 LLM 服务商（9 个独立协议客户端 + 37 个 OpenAI 兼容适配），支持函数调用、双向 MCP、流式输出、多 Agent、记忆与知识库等能力，覆盖 net45→net10.0 并支持 NativeAOT。另含 NewLife.ChatAI：基于 ASP.NET Core 的完整 Web 聊天应用，内置多协议 AI 网关（OpenAI/Anthropic/Gemini 路由）、AppKey 多租户与用量统计，可独立部署或经 NuGet 嵌入现有项目。通过 dotnet add package 安装，Web 应用默认 SQLite 开箱即用。
+面向 .NET 生态的开源 AI 基础库，通过统一 IChatClient 接口封装 46 家 LLM 提供商（9 个独立协议客户端 + 37 个 OpenAI 兼容适配器），提供函数调用、MCP 双向支持、流式输出、多模态、多 Agent 与记忆提取等能力。附带基于 ASP.NET Core 的 ChatAI Web 聊天应用与多协议 AI 网关（OpenAI/Anthropic/Gemini 路由、AppKey 多租户、429 退避重试），并有一个 VS Code 扩展将多家模型接入 Copilot Chat。以 NuGet 包发布，支持 net45 至 net11.0 与 NativeAOT。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 46 家服务商、6 种协议，单一 IChatClient 接口切换
-- 双向 MCP 支持（客户端连外部 Server，也可将本地工具暴露为 MCP 服务）
-- 内置多协议 AI 网关：OpenAI/Anthropic/Gemini 路由、429 指数退避重试、用量统计
-- 31 种运行时语言，覆盖 Windows/Linux/macOS/Android/iOS 多架构（含 loongarch64/riscv64）
+- 统一 IChatClient 接口封装 46 家提供商，6 种协议一行代码切换
+- 双向 MCP：客户端连接外部 MCP Server，Server 将本地工具暴露为 MCP 服务
+- 内置 AI 网关：OpenAI/Anthropic/Gemini 多协议路由、AppKey 多租户、429 指数退避重试
+- 对话记忆演化与知识蒸馏：自动提取结构化记忆并构建向量知识库
 
 ## 适用场景
 
-- 在 .NET 项目中以统一接口接入多家 LLM 服务商并按需切换
-- 部署开箱即用的多模型 Web 聊天应用（NewLife.ChatAI）
-- 为第三方系统提供 OpenAI/Anthropic/Gemini 兼容的统一 AI 网关入口
+- 在 .NET 项目中一行代码接入并切换多家大模型
+- 搭建多模型聊天前端与统一 AI 网关供第三方系统调用
+- 通过函数调用与多 Agent 组合构建工具型应用
+- 在 VS Code Copilot Chat 中使用自有 API Key 接入多家模型并追踪用量成本
 
 ## 场景标签
 
-`模型网关` `聊天机器人` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4a411af323e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eee2fc06d685` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · 推送 2026-10-28 · [GitHub](https://github.com/regolo-ai/awesome-regolo-ai) · [官网](https://regolo.ai) · 组织维护
 
-**Regolo.ai 平台的工具与项目集成清单**
+**Regolo.ai 平台周边工具与项目的集成清单**
 
-由 Regolo.ai 维护的聚合清单，收录可与其 LLM API 平台配合或围绕其构建的工具与项目，分为 SDK（Python/TypeScript 客户端、Laravel 提供器）、官方集成（Cheshire Cat 插件、MaxKB、Dify、n8n 节点等）、无缝集成（Aider、Flowise、Langflow、LlamaIndex、Open WebUI 等）与基于 Regolo 构建的应用（聊天 UI、转写机器人、RAG 文档问答等）四部分。面向已在或拟接入该平台的开发者选型参考。清单含平台 30 天免费试用推广信息。
+围绕 Regolo.ai 平台整理的工具与项目清单，按 SDK、官方集成、简易集成、基于 Regolo 构建的项目四类组织。收录 Python/TypeScript 客户端、Laravel provider，以及 MaxKB、Dify、Flowise、Langflow、Aider 等与 Regolo 模型对接的框架与工具，另有聊天界面、转录机器人、RAG 系统等构建案例。页面顶部包含平台注册引导与试用信息，清单本身不提供安装命令。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 覆盖 Python/TypeScript/Laravel 三种语言的 SDK 与 CLI 条目
-- 官方集成含 Cheshire Cat、MaxKB、Dify、n8n、TokenHub 等条目
-- 收录 Aider、Flowise、Langflow、LlamaIndex、Open WebUI 等可对接工具
-- 含基于平台构建的应用条目（聊天 UI、Telegram 转写、RAG 文档问答等）
+- 四类组织：SDK / 官方集成 / 简易集成 / 基于 Regolo 构建的项目
+- 提供 Python 与 TypeScript 客户端，支持聊天、嵌入、图像生成、转录与重排序
+- 收录 Laravel AI provider 与 OpenCode 配置插件等接入方式
 
 ## 适用场景
 
-- 寻找可接入 Regolo.ai 的 SDK 与客户端
-- 查找 Dify、Flowise、Langflow 等平台与 Regolo 的对接方式
-- 了解围绕该平台构建的应用案例
+- 查找能与 Regolo.ai API 对接的框架或客户端
+- 参考基于 Regolo 构建的应用项目案例
+- 为 Laravel 应用接入 Regolo 模型寻找 SDK
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 ## 证据(README 行号)
 
 > L15: Welcome to the **Regolo.ai** Integration repository.
-> L21: * python-client - A simple Python client for interacting with Regolo.ai's LLM-based API by CLI or code.
+> L19: ## SDK
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `becd31aea5a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `91829331af53` · [字段定义](../../DATASET.md)*

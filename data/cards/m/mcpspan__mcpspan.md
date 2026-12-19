@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mcpspan/mcpspan) · [官网](https://mcpspan.com) · 组织维护
 
-**面向 MCP 服务器的自托管开源调用分析平台**
+**MCP 服务器自托管分析平台：查看调用、延迟与失败原因**
 
-通过在 MCP 服务器代码中加一行 instrument 调用（8 种语言的官方/主流 SDK）或经代理运行，采集每次工具调用、资源读取与 prompt 获取：按客户端（Claude、Cursor、ChatGPT 等）统计响应时间分布、回答体积、失败分类（抛错/工具报错/参数被拒/请求了不存在的工具）、会话步骤与重复调用、版本对比。提供看板、Slack/Discord/webhook 告警、CSV/NDJSON 导出与 OpenTelemetry 转发；参数值不出本机进程。另附 API 本身也是一个 MCP 服务器供 agent 查询，以及 npx mcpspan-lint 工具定义检查器。面板以 docker compose 自托管运行。
+面向 MCP 服务器作者的自托管可观测性平台：在服务器中接入一行代码或使用代理，即可按客户端统计工具调用、资源读取与 prompt 获取，输出中位数/P95 延迟、响应大小、token 成本、失败分类、会话逐步记录与版本发布对比。数据不出本机，参数值不离开服务器进程。仪表盘通过 docker compose 运行，提供 Slack/Discord 告警、CSV/NDJSON 导出与 OpenTelemetry 转发；其 API 本身也是 MCP 服务器，可被 agent 查询。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 8 种语言 SDK 仪表化 + 免改码代理两种接入方式
-- 失败细分：抛错、工具错误、参数被拒、请求不存在的工具（含最接近名称）
-- 按客户端/版本维度统计延迟分布、回答体积、会话重复调用
-- 告警（Slack/Discord/webhook）与 CSV/NDJSON 导出、OpenTelemetry 转发
+- 一行代码接入或代理方式，无需改动工具注册逻辑
+- 失败分类：handler 异常、工具返回错误、参数被拒、不存在的工具及 agent 后续行为
+- 版本发布报告：逐工具对比错误率、延迟变化与描述/schema 变更影响
+- 8 种语言 SDK（TypeScript/Python/Go/C#/Java/Rust/Ruby/PHP）与 npx lint 工具
 
 ## 适用场景
 
-- 自托管监控 MCP 服务器的工具调用成功率与延迟
-- 排查 agent 会话中的循环调用与失败原因
-- 对比 MCP 服务器不同版本的调用表现并接入 Grafana 等现有可观测体系
+- 分析 MCP 服务器上哪些工具被调用、失败率与延迟分布
+- 发版后对比新旧版本的工具错误与响应时间变化
+- 排查 agent 在哪些工具上卡住或循环重复调用
+- 私有环境下自托管监控，数据不出本机
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3:  Open-source, self-hosted analytics for MCP servers.
-> L7: Add one line to your MCP server, run the dashboard with `docker compose up`,
-> L17: - **Every call, from every client.** Tool calls, resource reads and prompt
+> L75: 1.4.1 compare with 1.4.0?* The API is an MCP server itself: add
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `91d7fe09da1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `64dfc632bf36` · [字段定义](../../DATASET.md)*

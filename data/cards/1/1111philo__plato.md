@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/1111philo/plato) · [官网](https://philosophers.group/plato-agentic-classroom/) · 组织维护
 
-**开源 AI 微学习平台：AI 教练对话式带学习者完成示范式课程**
+**给学习者提供 AI 教练对话式微学习课程的开源平台**
 
-面向学习者与教育管理者的微学习平台（AGPL-3.0）。每节课围绕一个示范成果与 2-4 个学习目标，AI 教练在单次连续对话中创建活动、批改文本/图片提交并追踪掌握进度，目标 11 轮交互（约 20 分钟）内完成。管理后台提供 On-Target Rate 与学习者参与度 KPI、课堂定制器与插件系统。后端为 Node.js + Hono + Lambda + DynamoDB，模型仅通过 Amazon Bedrock 运行 Qwen3-VL 235B（Apache-2.0），需 AWS 凭证才能开始课程对话；无凭证时应用可浏览。
+开源微学习平台：每节课围绕一个范例与 2-4 个学习目标，AI 教练在持续对话中创建活动、评估文本/图片提交、维护知识库并追踪掌握进度，目标 11 次交互约 20 分钟完成，超时后教练自适应降级目标而非强制截断。管理端提供 On-Target Rate 与参与度 KPI、课程/用户/课堂定制管理，支持插件扩展（脚手架命令创建），GitHub Issues 由自动化 intake agent 分类。需 AWS Bedrock 凭据才能开始课程对话。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- AI 教练在连续对话中创建任务、批改提交并追踪掌握进度
-- 微学习节奏设计：11 轮交互目标，教练按轮次自适应策略，不强制截断
-- 管理后台提供 On-Target Rate 与学习者参与度 KPI
-- 插件系统支持添加 AI agent、管理页面、服务端路由等扩展
+- AI 教练单轮持续对话中完成活动创建、提交评估与进度追踪
+- 按交互次数分段的微学习节奏策略（1-7/8-10/11+/20+ 阶段行为不同）
+- 插件系统：一条命令脚手架生成，可添加管理页、路由与生命周期钩子
+- 无障碍设计：屏幕阅读器支持与键盘导航（遵循 MITRE Chatbot Accessibility Playbook）
 
 ## 适用场景
 
-- 学习者通过对话完成聚焦的示范式微课程
-- 教师/管理员管理课程、用户与知识库并查看 KPI
-- 通过插件扩展平台功能（自定义字段、AI agent 等）
+- 让学习者通过 AI 对话完成约 20 分钟的微学习课程
+- 教育机构在管理面板追踪课程完成率与学习参与度
+- 通过插件扩展自定义管理页面与服务器路由
 
 ## 场景标签
 
- · 领域:教育/学习平台
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: An Open Source, AI-powered microlearning platform. Learners work through focused, exemplar-driven lessons in a conti
-> L17: A **lesson** defines an exemplar (the mastery-level outcome a learner produces) and a set of learning objectives. W
-> L76: plato runs a single **open source** model on Amazon Bedrock — [Qwen3-VL 235B
+> L76: **plato** runs a single model on Amazon Bedrock: **Claude Haiku 5.5**, through
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `9ef4ef379a75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `edbfbf42348e` · [字段定义](../../DATASET.md)*

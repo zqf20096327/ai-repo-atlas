@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/emelia-io/claude-outreach) · [官网](https://emelia.io) · 组织维护
 
-**在 Claude Code 内运行 B2B 外联全流程的技能与代理包**
+**面向 B2B 销售团队的 Claude Code 外联技能包，覆盖获客到回复全流程**
 
-面向创始人、SDR、增长团队与代理商的 Claude Code 插件：以 17 个子技能与 5 个子代理覆盖 ICP 定向、名单构建、邮箱与手机号查找验证、文案撰写、序列设计、送达性检查、活动启动、回复分拣与效果审计。数据富化与发送经 Emelia（MCP 或 REST API），法国 B2B 数据可选 Basile；无任何 key 时以 dry run 运行，产出文件不发信不扣费。每个技能为单个 Markdown 文件，按需加载，文件保留在本机。MIT 许可。
+以 Claude Code Skill/插件形式分发的 B2B 外联流程包：包含 17 个子技能与 5 个子代理，按 ICP 定义、名单构建、邮箱/电话查找、验证、个性化文案、序列设计、送达率检查、活动创建、回复分拣等步骤组织为斜杠命令。数据与发送通过 Emelia 的 MCP 服务器或 REST API 完成，需 Emelia 账户；无账户时以 dry run 模式仅生成文件不发送。技能文件保留在本机，MIT 许可，附带基准对比与送达率门控机制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 17 个子技能 + 5 个子代理覆盖外联全流程
-- 连接 Emelia MCP 服务器或 REST API 完成富化与发送
-- 无 key 时全流程 dry run，仅产出文件不发送
-- 送达性作为启动门槛（SPF/DKIM/DMARC/预热检查，未通过则阻止启动）
+- 17 个子技能、5 个子代理，以 /outreach 斜杠命令组织全流程
+- 通过 Emelia MCP 服务器或 API key 接入数据富化与发送
+- 送达率作为门控：warmup、SPF/DKIM/DMARC 未就绪时阻止发送
+- 无账户时 dry run：仅产出名单与文案文件，不发送不计费
 
 ## 适用场景
 
-- 在 Claude Code 里一句话描述目标客户并跑通完整外联活动
-- 清洗并验证已购名单，找出仍可用的行再花积分富化
-- 审计邮件进垃圾箱的原因并获取递增发送计划
+- 一个下午为新市场发起第一封冷邮件活动
+- 清洗并验证已购的 4,000 行旧名单后再花费富化额度
+- 审计邮件进垃圾箱的原因并获取加量计划
+- 为多个客户账户复用同一套外联 playbook
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:销售/营销自动化
 
 ## 证据(README 行号)
 
 > L3: **Run your whole outbound from Claude Code.** Define who you are targeting, build the
-> L8: 17 sub-skills, 5 sub-agents, MIT licensed, no lock-in. Bring your own data or source
-> L144: |`/outreach personalize <list>`|Icebreakers and AI variables per contact|
+> L29: and it is what this repository packages. Each skill holds the procedure, the field
+> L40: You do not need to be technical. You need Claude Code and, for anything that
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `5b9e420fcffa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb9327592834` · [字段定义](../../DATASET.md)*

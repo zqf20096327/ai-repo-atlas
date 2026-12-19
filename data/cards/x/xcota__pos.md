@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/xcota/pos) · 个人维护 · 中文 README
 
-**给 Claude Code 加持久记忆的本地 Markdown 文件夹（面向普通用户）**
+**给 Claude Code 加持久记忆的本地 Markdown 文件夹，记住用户与决策**
 
-一个下载到本机的文件夹（Camomile），配合 Claude Code 与付费 Claude 计划使用：助手把用户是谁、在做什么、做过什么决定写入用户磁盘上的纯文本文件，并在每次对话开始时重读。提供语义搜索（可选安装，约 1GB 辅助文件）、七个人生领域卡片、/session-save、/recall、/reflect 三个命令，以及每隔数日经确认后自动整理记忆与复盘。数据全部存本地，无账号无服务器；对话内容会发送至 Anthropic 服务器。仅支持 Mac/Linux，Windows 不可用，无需写代码。
+一个下载解压即用的文件夹：在 Claude Code 会话中运行 /start 后，助手把用户身份、项目进展、决策和对话偏好写入本地磁盘的 Markdown 文件，并在每次对话开始时重新读取，从而跨会话保持记忆。数据全部存于用户自有磁盘，无账号无服务器；可选安装语义检索（约 1.3GB 辅助文件），拒绝则退化为精确词匹配。三个斜杠命令 /session-save、/recall、/reflect，整理记忆需用户确认。需要 Mac 或 Linux、付费 Claude 计划、Python 与 Git。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 记忆以用户磁盘上的普通 Markdown 文件存储，可随时复制或删除
-- 可选的按语义搜索：能以不同措辞找回旧记录（约 1GB 磁盘占用）
-- 三个斜杠命令：/session-save、/recall、/reflect，其余由助手主动提出并经用户确认
-- 明确不采集密码/密钥/卡号，写入其规则
+- 记忆以普通 Markdown 文件存于用户磁盘，可复制/删除/编辑
+- 每次对话开始自动读取记忆，提供 /session-save、/recall、/reflect 三命令
+- 可选语义检索（安装前询问磁盘占用），无则按精确词搜索
+- 记忆整理与遗漏回顾仅在用户确认后执行
 
 ## 适用场景
 
-- 我不想每次和 AI 对话都重新自我介绍
-- 把暂停一个月的项目接回来，问一句'我上次停在哪'
-- 让 AI 记住我的沟通偏好，比如少写、别连问两个问题
-- 用本地文件而非云端服务管理个人记录
+- 不想每次对话都重新介绍自己和项目背景
+- 中断数月后回到任务，询问上次进展到哪
+- 把对话中的约定和偏好（如称呼、行文风格）固化下来长期生效
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: **A folder on your computer where an AI assistant remembers you: what you are doing, what you decided, and how you 
-> L31: - **The Claude Code program and a paid Claude plan** (Pro or Max, from Anthropic). Claude Code is a program made by
+> L14: **A folder on your computer where an AI assistant remembers you: what you are doing, what you decided, and how you 
+> L18: **Who this is for.** Anyone who has heard of ChatGPT and wants more from AI than one-off answers. You do not need t
+> L32: - **The Claude Code program and a paid Claude plan** (Pro or Max, from Anthropic). Claude Code is a program made by
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `badfc4f08512` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `663a0c6c2777` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/adwarp-dev/adwarp) · [官网](https://adwarp.dev) · 组织维护
 
-**对话式操作 LinkedIn/Google 广告的开源 agent（MCP + CLI）**
+**给 GTM 团队的开源广告 Agent：对话式创建 LinkedIn/Google 广告**
 
-面向 go-to-market 团队的广告代理工具：以 MCP 服务器（stdio/托管 HTTP）接入 Claude Code、Claude Desktop、Cursor、Codex、Gemini 等客户端，用自然语言完成广告系列创建、受众上传（CSV/Salesforce/HubSpot）、转化选择、报表、竞品广告情报，也可只用全局 adwarp CLI 脚本化批量执行。默认安全策略：LinkedIn 实体建为草稿、Google 实体建为暂停，上线需显式操作；每次写入记录到本地变更日志。Google Ads 仅支持搜索广告。需自建 LinkedIn 开发者应用与 Google 开发者令牌，Node.js 20+。非官方，与 LinkedIn/Google 无隶属。
+面向 go-to-market 团队的开源广告 Agent（前身 Liam），通过 MCP 客户端（Claude 等）或终端 CLI 操作 LinkedIn Ads 与 Google Ads：从联系人列表与 brief 批量创建 campaign、构建 matched audiences（可直接读 Salesforce/HubSpot）、转换跟踪选择、绩效报告、竞品广告情报，以及记录 before/after lift 的变更日志。安全机制默认关闭发布：LinkedIn 实体以草稿创建，Google 实体以 paused 创建，上线需显式操作。所有能力同时暴露为 adwarp CLI 命令，凭据使用用户自己的开发者应用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 服务器与 CLI 双接口，共用同一引擎与 zod schema
-- 草稿优先/暂停优先的安全默认，上线需显式请求
-- CSV 自动清洗与 SHA256 哈希上传为匹配受众，支持 Salesforce/HubSpot 直读
-- Google 搜索广告一次性原子变更，服务端预校验；本地变更日志支持前后提升分析
+- MCP server 与 CLI 共享同一引擎，zod schema 保证两接口不漂移
+- Google Ads 启动在 1 次 atomic mutate 中完成，服务端先验证
+- drafts-first 安全规则：创建默认不可直接上线
+- 本地变更日志（changelog.jsonl）支持 before/after lift 分析
 
 ## 适用场景
 
-- 通过 Claude 等助手对话创建和管理 LinkedIn/Google 广告系列
-- 从联系人列表或 Salesforce/HubSpot 名单批量构建匹配受众
-- 用 CLI 在 cron 中定时拉取广告表现报表
-- 查看竞品正在投放的广告素材与投放策略
+- 从 Salesforce/HubSpot 联系人列表批量生成 LinkedIn 受众与草稿 campaign
+- 用自然语言让助手拉取周报并标记波动超过 20% 的指标
+- 通过 Ad Library API 查看竞品在投广告与 offer
+- 把 CLI 挂到 cron 定时跑绩效汇总
 
 ## 场景标签
 
- · 领域:广告营销/开发者工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L47: Adwarp resolves the details and reports back the ids. Every capability is also an `adwarp`
-> L156: - `@adwarp/mcp`: MCP server (stdio for local; reused by the hosted app). **Primary interface.**
-> L191: 1. **As an MCP server**, registered with Claude
+> L10: **Adwarp** (formerly Liam) is the open-source ad agent for LinkedIn Ads and Google Ads.
+> L166: - `@adwarp/mcp`: MCP server (stdio for local; reused by the hosted app). **Primary interface.**
+> L210: 2. **As a terminal CLI**, a global `adwarp` command
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `b5c21e4c9de9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `b32b5ad2c8f5` · [字段定义](../../DATASET.md)*

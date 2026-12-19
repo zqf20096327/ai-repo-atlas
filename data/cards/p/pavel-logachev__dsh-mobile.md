@@ -2,16 +2,16 @@
 
 ⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://logachev.net/journal/deepseek-harness-s-telefona-android/) · 个人维护
 
-**安卓手机远程操控电脑上 DeepSeek Harness agent 的客户端**
+**Android 客户端：通过手机向桌面 DeepSeek Harness agent 派任务**
 
-Android 应用（Kotlin/Jetpack Compose）配合电脑端的 Node.js 伴侣插件：通过 QR 码配对，经 Wi-Fi、Tailscale 或自建中继以 HTTPS 连接，模型与订阅留在电脑上，无云服务器。手机端可浏览所有项目的对话、指派任务（附带照片/文件，最多 20 个附件共 200 MiB）、实时读回复、在 agent 运行中插话（Steer）、回答 agent 提问、改模型与重命名、接收任务完成通知。要求 Android 8.0+、电脑 Windows、DSH 0.2.0-rc.2 以上与 Node.js 24。项目为非官方、独立于 DeepSeek 开发。
+非官方的 DeepSeek Harness 配套 Android 应用：agent 与模型留在电脑上运行，手机端通过 Wi-Fi 或 Tailscale 与电脑上的配套插件通信，可发送文字或离线语音任务、附照片与文件、实时阅读语法高亮回复、回答 agent 提问、追加消息进行 steer、停止运行并接收本地通知。语音识别使用打包在 APK 内的 tinyasr 模型与 Silero VAD，完全在本机 CPU 运行、不上传云端。应用本身无云服务器；功能可用性取决于宿主上报的 capability，需与插件同版本升级。许可证由 MIT 改为 GPL-3.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@ Android 应用（Kotlin/Jetpack Compose）配合电脑端的 Node.js 伴侣插�
 
 ## 能力要点
 
-- QR 码配对，Wi-Fi/Tailscale/自建中继直连，无云服务器
-- 手机端指派任务并附带照片/文件（单条最多 20 个附件共 200 MiB）
-- Steer 在不中断当前回合的情况下向 agent 传达消息；可回答 agent 提问
-- 手机发起任务的通知（完成/失败/需回答）
+- 打包 tinyasr（en-ru-uk）离线语音听写与 Silero VAD，零云端上传
+- QR 码配对，经 Wi-Fi 或 Tailscale 连接电脑上的插件
+- Markdown/代码块语法高亮回复、图片查看与文件收发（单条最多 20 个附件/200 MiB）
+- Steer、agent 提问应答、任务队列与完成/失败/待回答本地通知
 
 ## 适用场景
 
-- 离开电脑时用手机给 DeepSeek Harness agent 派活并跟进回复
-- 随时回答 agent 的提问、追加指示或停止运行
-- 把现场照片和文件直接发给 agent 处理
+- 离开电脑时用手机给桌面 coding agent 派活并跟进结果
+- 无网或隐私敏感环境下用离线语音输入任务
+- 在 agent 运行中追加指令或回答其提问
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Android 应用（Kotlin/Jetpack Compose）配合电脑端的 Node.js 伴侣插�
 
 ## 证据(README 行号)
 
-> L11: **Your DeepSeek Harness agent runs on your computer. From your Android phone you assign tasks with photos and files
-> L107: A companion plugin is installed on the computer. It opens a narrow API to the paired phone over a secure connectio
-> L118: The Android client is written in Kotlin and Jetpack Compose; the plugin runs on Node.js. Your own relay is an opti
+> L11: **Your DeepSeek Harness agent runs on your computer. From your Android phone you assign tasks by text or offline vo
+> L103: The phone is only a client: the agent keeps working after you close the app. The main conversation history is stor
+> L105: The Android client is written in Kotlin and Jetpack Compose; the plugin runs on Node.js. Your own relay is an opti
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b3e6e41e1afe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ba6195582c27` · [字段定义](../../DATASET.md)*

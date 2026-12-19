@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/dwave-examples/image-generation) · 组织维护
 
-**量子-经典混合示例：用 DVAE+GRBM 在 MNIST 上生成手写数字图像**
+**用量子-经典混合模型生成 MNIST 手写数字图像的示例**
 
-D-Wave 官方示例仓库，演示混合量子-经典机器学习架构：经典 PyTorch 编码器将 MNIST 手写数字压缩到二进制自旋潜在空间，Graph-Restricted Boltzmann Machine（GRBM）让 QPU 学习该空间上的耦合与偏置并建模数据分布；训练损失由重构 MSE、分布距离 MMD 与针对 QPU 参数的负对数似然三项组成；新图像通过从训练后的 QPU 采样自旋串并经解码器生成。提供 Dash 网页界面（python app.py），需配置 Leap 量子云服务访问，支持 GitHub Codespaces 或 pip install -r requirements.txt 运行。面向量子和机器学习开发者。
+D-Wave 提供的机器学习示例：在 MNIST 数据集上训练离散变分自编码器（DVAE），其自旋二元潜空间由图受限玻尔兹曼机（GRBM）建模，在 QPU 上学习耦合与偏置并通过采样生成 28x28 手写数字图像；编码器/解码器为 PyTorch 神经网络，训练损失由 MSE、MMD 与 NLL 三项组成。以 Dash Web 应用形式交付，需配置 Leap 量子云服务访问后运行。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ D-Wave 官方示例仓库，演示混合量子-经典机器学习架构：经典
 
 ## 能力要点
 
-- 经典编码器/解码器 + QPU 学习 Boltzmann 分布的二进制潜在空间
-- 损失函数含重构 MSE、MMD 分布距离与 QPU 负对数似然三项
-- Dash 网页界面可配置问题并提交求解器
-- 支持 devcontainer（GitHub Codespaces）免安装运行
+- 混合量子-经典架构：GRBM 先验在 QPU 上采样生成图像
+- MSE+MMD+NLL 三项损失训练离散变分自编码器
+- Dash Web 界面配置问题并提交至量子求解器
+- 支持 devcontainer 环境免安装运行
 
 ## 适用场景
 
-- 学习混合量子-经典生成式模型的实现方式
-- 在 MNIST 数据集上训练并生成 28x28 手写数字图像
-- 了解 D-Wave QPU 与 PyTorch 的结合用法
+- 学习如何把自编码器潜空间映射到量子 QPU 采样
+- 演示量子机器学习在 MNIST 图像生成上的完整流程
+- 作为 D-Wave Leap 求解器的入门示例工程
 
 ## 场景标签
 
-`图像生成` `教程课程` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: This example showcases the use of hybrid quantum-classical machine learning architectures in the
 > L14: of spin strings arising from encoding the input data into the binary latent space. New data is then
-> L88: A discrete variational autoencoder is trained on these images in order to create a generative model,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `089ae7fa9c1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `60eb151576cf` · [字段定义](../../DATASET.md)*

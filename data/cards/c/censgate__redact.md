@@ -2,15 +2,15 @@
 
 ⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/censgate/redact) · [官网](https://censgate.com) · 组织维护
 
-**Rust 实现的 PII/密钥检测与脱敏引擎，含网关与证据链**
+**检测并脱敏提示词/代码/数据库中 PII 与密钥的 Rust 引擎**
 
-单一 Rust 引擎提供四类交付形态：CLI（61 种编译内置实体类型，确定性模式匹配，默认不用 NER、不联网）、只读 Postgres PII 扫描器（仅输出位置与计数，样本值不离机）、OpenAI 兼容网关（发往模型提供商前脱敏提示词）、WASM 与 redact-core 嵌入库。配套 redact-verify 做离线第三方验证：哈希链、Merkle+Rekor 锚定、Ed25519 签名检查。README 明确声明合规 YAML 非认证、基准 32× 仅为延迟测量非质量分。面向需在 CI、数据库与 LLM 流量中管控敏感信息的团队。
+单一 Rust 引擎提供四种形态：CLI（analyze/anonymize 命令，--fail-on-detect 用于 CI 与 pre-commit 拦截密钥）、OpenAI 兼容网关（请求转发至模型提供商前脱敏提示词）、Postgres 只读扫描器（redact-scan，输出位置与计数）、redact-core 库与 WASM。默认编译 61 类实体，NER 默认关闭、加载后按语言生效；证据链机制提供哈希链、Rekor 外部锚定与 redact-verify 离线第三方核验。面向需要在 CI 拦截密钥、盘点 Postgres PII、并向第三方提交证据包的团队。Apache-2.0，Cargo 安装，可从源码编译 WASM。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 61 种内置实体类型的确定性模式引擎，默认无 NER、无网络
-- OpenAI 兼容网关在提示词发往提供商前脱敏
-- 哈希链 + Rekor 锚定的证据包可由第三方离线验证（redact-verify）
-- 只读 Postgres PII 扫描，样本值不离机
+- CLI/网关/Postgres 扫描器/库+WASM 四种交付形态
+- 哈希链 + Rekor 锚定的证据包，支持 redact-verify 离线核验
+- 默认 61 类编译实体，NER 为可选 ONNX 模块
+- 只读 Postgres 扫描，拒绝超级用户与写权限，样本值不出主机
 
 ## 适用场景
 
-- CI 与 pre-commit 中拦截密钥与 PII 泄漏
-- 盘点 Postgres 数据库中 PII 分布作为 GDPR Art. 30 输入
-- LLM 网关出口脱敏并生成可审计证据包
+- CI/pre-commit 中检测到密钥即失败退出
+- LLM 网关在提示词送达模型提供商前脱敏
+- 为 GDPR Art.30 处理记录盘点数据库中的 PII 位置与数量
+- 向第三方提供可离线核验的数据外发证据包
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: For teams that gate secrets in CI, inventory PII in Postgres, or send prompts
-> L24: - **Prove what left** — gateway + ledger + `redact-verify`. The gateway is the delivery mechanism. The evidence pac
+> L9: **Detect and redact PII and secrets — then prove what left.**
 > L101: The gateway redacts prompts on the way to a provider. The ledger pack is what
+> L22: - **Secrets in CI** — `redact analyze --fail-on-detect`. Deterministic, no NER, no network. Adjacent to gitleaks, a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `58b369d07b6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a1bb5c3bd048` · [字段定义](../../DATASET.md)*

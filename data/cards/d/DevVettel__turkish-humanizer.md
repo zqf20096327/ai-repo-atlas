@@ -1,10 +1,10 @@
 # DevVettel/turkish-humanizer
 
-⭐ 26 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/DevVettel/turkish-humanizer) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/DevVettel/turkish-humanizer) · 个人维护
 
-**消除土耳其语文本 AI 痕迹的 Claude 技能，兼容多家 LLM**
+**去除土耳其语文本 AI 写作痕迹的 Claude 技能**
 
-以 Claude Skill 形式提供的土耳其语文本改写工具：针对土耳其语中体现为句式结构的 AI 写作痕迹（句长均匀、-mektedir 动词堆叠、翻译腔习语、英文标点等）改写文本，同时保持原意、数字、术语与语域不变，也可仅输出痕迹报告而不改写。完整功能在 Claude 上运行，其他工具（ChatGPT、Gemini、Copilot、DeepSeek 等）通过单文件知识库或简短指令使用。附带纯标准库的 Python 命令行扫描器 tara.py，统计可数痕迹并核验改写后数字与专名是否保留；作者声明它不是 AI 检测器。
+一个 Agent Skills 格式的技能包，内置 47 条土耳其语 AI 写作模式目录与 6 条过度修正模式，供用户在自己的 LLM 对话中使用：粘贴文本后按规则重写，去除句式结构、翻译腔、标点等 AI 痕迹，同时保留含义、数字、术语与人名。可在 Claude（Skill 上传）、Claude Code（插件）、ChatGPT（自建 GPT 或上传单文件规则）、Gemini（Gem）及其他支持文件上传的对话工具中使用。附带纯 Python 标准库的命令行脚本 tara.py，用于统计文本中的模式并与原稿比对数字、专有名词与谨慎措辞是否保留。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 面向土耳其语结构特征的 AI 痕迹目录与改写规则
-- 保持语义、数字、术语与语域不变的改写模式
-- 附带 tara.py 扫描器：统计痕迹分布并对比改写前后
-- 提供 Claude Skill 包与其他 LLM 的单文件接入方式
+- 47 条写作模式 + 6 条过度修正模式的目录，附强弱标签触发机制
+- 多工具适配：Claude Skill、Claude Code 插件、ChatGPT/Gemini 指令、npx skills add
+- tara.py 比对工具：校验数字、URL、专有名词与谨慎措辞是否被保留
+- 仅重写功能外提供只检测不重写的审查模式
 
 ## 适用场景
 
-- 把 AI 生成的土耳其语文本改写得更自然
-- 发布前检查文本中的 AI 写作痕迹
-- 核验改写后数字、专名与缓和表述是否保留
+- 把 AI 生成的土耳其语文章改写成更自然的表达
+- 翻译成土耳其语后去除翻译腔
+- 只检查文本中存在哪些 AI 写作模式而不改写
+- 在 Claude Code 里直接修正常规文档中的土耳其语段落
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Türkçe metinleri yapay zeka izlerinden arındıran bir Claude skill'i.
-> L195: **turkish-humanizer** is a Claude skill that removes AI-writing patterns from Turkish text.
-> L199: The skill rewrites the text while preserving meaning, numbers, terminology and proper nouns exactly, and it keeps 
+> L27: turkish-humanizer bu örüntüleri yakalar ve metni yeniden yazar. İsterseniz yeniden yazmadan yalnızca hangi örüntüle
+> L43: |**Claude** (claude.ai, masaüstü, mobil)|Skill olarak yükleyin|2 dakika|
+> L54: Skill yalnızca Claude'da tam hâliyle çalışır: Claude ihtiyaç duydukça örüntü kataloğunu ve kural dosyalarını kendis
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `821ea0b3cbb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d5e0f88ba602` · [字段定义](../../DATASET.md)*

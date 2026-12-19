@@ -2,9 +2,9 @@
 
 ⭐ 26 · C · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/sqliteai/sqlite-mcp) · [官网](https://sqlite.ai) · 组织维护
 
-**SQLite 扩展：在 SQL 中连接 MCP 服务器并调用其工具**
+**让 SQLite 数据库通过 SQL 直接连接并调用 MCP 服务器工具**
 
-基于 MCP Rust SDK 的 SQLite 扩展，使 SQLite 数据库可作为 MCP 客户端：通过 mcp_connect 连接任意 MCP 服务器，用 SQL 函数与虚拟表列出及调用工具，支持 Streamable HTTP 与 SSE（兼容旧服务器）两种传输协议。提供 macOS/Linux/Windows/Android/iOS 预编译二进制及 Flutter/Dart 包，也可用 Rust 1.85+ 与 C 编译器从源码构建。属于 SQLite AI 生态的一环，另有 SQLite Cloud 托管版提供内建 MCP 服务器。
+以 SQLite 扩展形式集成 Model Context Protocol Rust SDK，提供 mcp_connect/mcp_call_tool 等函数与虚拟表，使用户能在 SQL 查询内连接 MCP 服务器、列出工具 schema 并调用工具，支持 Streamable HTTP 与 SSE 两种传输协议。分发渠道包括 macOS/Linux/Windows/Android/iOS 预编译二进制与 Flutter/Dart 包（sqlite_mcp），也可用 Rust 1.85+ 从源码编译。属于 SQLite AI 产品栈的一部分，另提供 SQLite Cloud 托管版。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- mcp_connect / mcp_call_tool 等 SQL 函数与虚拟表 API
-- 支持 Streamable HTTP（默认）与 SSE 两种传输协议
-- 覆盖 macOS/Linux/Windows/Android/iOS 的预编译二进制与 Flutter/Dart 包
-- 与 SQLite AI 生态（sqlite-vector/sqlite-agent/sqlite-memory 等）配套
+- SQL 函数与虚拟表两种方式调用 MCP 工具
+- 支持 Streamable HTTP（默认）与 SSE（兼容旧服务器）传输
+- 预编译二进制覆盖 macOS/Linux/Windows/Android/iOS
+- 提供 Flutter/Dart 包供移动端加载扩展
 
 ## 适用场景
 
-- 在 SQL 查询内直接调用 MCP 服务器的工具
-- 让数据库侧集成 agent 工具生态
-- Flutter/Dart 应用内嵌 MCP 客户端能力
+- 在 SQL 查询中直接调用已接入的 MCP 服务器工具
+- 让数据库作为桥梁接入 agent 生态的工具调用
+- Flutter/Dart 应用中加载 MCP 能力
 
 ## 场景标签
 
- · 领域:数据库/AI 基础设施
+ · 领域:数据库/LLM基础设施
 
 ## 证据(README 行号)
 
+> L7:  Integrates the Model Context Protocol into SQLite — connect to any MCP server and invoke its tools from inside a qu
 > L30: A SQLite extension that integrates the Model Context Protocol (MCP) Rust SDK, enabling SQLite databases to connect 
-> L79: |`mcp_call_tool_json(name, args)`|Call a tool on the MCP server|
+> L106: ## 🔧 Transport Protocols
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `78499d442003` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e4aa1e520d82` · [字段定义](../../DATASET.md)*

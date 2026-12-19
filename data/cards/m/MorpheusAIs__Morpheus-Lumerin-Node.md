@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MorpheusAIs/Morpheus-Lumerin-Node) · [官网](https://mor.org) · 组织维护
 
-**接入 Morpheus 去中心化 LLM 网络的桌面聊天客户端与代理路由节点**
+**通过桌面聊天访问 Morpheus 去中心化 LLM 网络的节点**
 
-面向 Morpheus 网络（BASE 链）的节点软件：proxy-router 后台进程监听区块链合约事件，在消费者与提供者之间建立会话并路由提示词与推理请求；提供 Electron 桌面聊天应用（MorpheusUI）、CLI 客户端与 headless 路由二进制。桌面应用首次启动时下载 proxy-router、本地 llama.cpp+tinyllama 演示模型和 IPFS 节点。v7 引入两跳 TEE 信任链（Intel TDX、NVIDIA NRAS GPU 远程证明）。使用需质押 MOR 代币并支付 BASE 链 gas。
+由 proxy-router、Electron 桌面应用（MorpheusUI）、CLI 客户端与独立 router 二进制组成：router 监听 BASE 链上合约事件，在模型提供方与消费方之间建立安全会话并路由 prompt 与推理结果；消费方质押 MOR 开启会话后发送 prompt 并接收推理输出。v7 引入两段式 TEE 信任链（Intel TDX SecretVM、TLS pinning、GPU attestation）。消费端首次启动会下载 router、llama.cpp 与 tinyllama 演示模型及 IPFS 节点。使用需持有 MOR 与 BASE 上的 ETH。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- proxy-router 监听链上事件并在消费者/提供者间路由推理
-- Electron 桌面聊天应用（dmg/AppImage/exe 安装包）
-- v7 两跳 TEE 信任链：Intel TDX SecretVM 与 GPU 远程证明
-- CLI 与 headless 路由二进制支持提供者部署
+- proxy-router 监听链上事件并在消费方与提供方之间路由 prompt 与推理
+- Electron 桌面聊天应用（.dmg/.AppImage/.exe 安装包）与 CLI 客户端
+- v7 两段式 TEE 信任链：consumer→P-Node 与 P-Node→后端 LLM 的远程证明
+- 提供 Railway 部署路径与面向 provider 的 headless 二进制
 
 ## 适用场景
 
-- 作为消费者通过桌面聊天界面使用 Morpheus 网络上的分布式模型
-- 作为提供者在链上注册并托管自己的模型
-- 以 headless 方式部署代理路由节点
+- 作为消费方在 Morpheus 网络上购买模型推理服务并桌面聊天
+- 作为提供方注册自有模型并通过竞价接单
+- 通过 API 以开发者方式接入 Morpheus 网络
 
 ## 场景标签
 
-`聊天机器人` `模型网关` · 领域:Agent 开发
+`推理引擎` `模型网关` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: The purpose of this software is to enable interaction with distributed, decentralized LLMs on the Morpheus network t
-> L22: - Lumerin `proxy-router` — background process that monitors blockchain contract events, manages secure sessions bet
-> L23: - `ui-desktop/` (**MorpheusUI**) — Electron desktop app for consumers. Release assets are `*-morpheus-app-*` instal
+> L24: - Lumerin `proxy-router` — background process that monitors blockchain contract events, manages secure sessions bet
+> L33: 2. The proxy-router talks to and listens to the blockchain; it routes prompts and inference between providers' mode
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `7441d207c24f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ec702652514b` · [字段定义](../../DATASET.md)*

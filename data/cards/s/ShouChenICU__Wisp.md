@@ -2,9 +2,9 @@
 
 ⭐ 27 · C++ · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/ShouChenICU/Wisp) · 个人维护 · 中文 README
 
-**ESP32 掌上硬件 Agent，按对话需求动态生成应用**
+**ESP32 掌上 Agent：按语音需求动态生成并安装 Lua 应用**
 
-Wisp 是运行在 ESP32-S3 触屏硬件上的手持个人 Agent：用户语音对话，Agent 通过工具调用在设备上创建、修改、安装 Lua 场景应用（如番茄钟、时钟），全程无需重新编译或连接电脑。聊天、语音识别与合成均通过 OpenAI 兼容 API 接入，可自托管。提供 PC 模拟器供无硬件运行，固件基于 ESP-IDF 构建，支持多块开发板移植与 OTA 更新。设备端有 Lua 沙箱、write-only API key 与敏感操作确认机制。
+运行在 ESP32-S3 上的手持个人 Agent：可对话、具持久记忆与提醒，核心机制是自定义 Lua 应用框架——用户提出需求后，Agent 在设备端生成界面与逻辑、安装并打开场景，全程无需重新编译或连接电脑。支持 OpenAI 兼容的聊天/ASR/TTS 服务（可自托管，如 speech.cpp、Ollama、llama.cpp），通过工具调用操作设备（场景、网络、脚本、设置、MCP）。需烧录固件到指定开发板，或用 PC 模拟器运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Wisp 是运行在 ESP32-S3 触屏硬件上的手持个人 Agent：用户语音�
 
 ## 能力要点
 
-- Agent 依需求在设备上动态创建与修改 Lua 应用，免重编译
-- OpenAI 兼容的聊天/ASR/TTS 均可切换与自托管
-- 提供 PC 模拟器，无硬件也可运行
+- 按需生成 Lua 场景应用，设备端完成创建/修改/安装，无需重编译
+- OpenAI 兼容聊天、ASR、TTS 可分别配置并可自托管（speech.cpp 推荐）
+- 沙箱化 Lua 5.5 场景：内存/时间受限，仅可访问声明的 HTTPS 主机
 - LAN 管理控制台、write-only API key、敏感操作设备端确认
 
 ## 适用场景
 
-- 让设备根据口头需求即时生成番茄钟、天气等小应用
-- 本地语音助手与提醒（待办到时亮屏响铃）
-- 在模拟器上无硬件开发调试
-- 移植到自定义 ESP32-S3 开发板
+- 对话式让设备生成番茄钟、时钟、2048 等小应用
+- 本地语音助手：离线设备上识别、对话、播报与提醒
+- 自托管语音与聊天模型，搭建不依赖云端的掌上 Agent
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ Wisp 是运行在 ESP32-S3 触屏硬件上的手持个人 Agent：用户语音�
 ## 证据(README 行号)
 
 > L15: Wisp is your personal handheld agent. It can chat with you, has a memory of its own and, most importantly, can crea
-> L22: - **Choose your models**: OpenAI-compatible chat, ASR and TTS, with switchable profiles.
+> L23: - **Choose your models**: OpenAI-compatible chat, ASR and TTS, with switchable profiles, vision for models that see
+> L135: |🤖 **Agent**|Works with any OpenAI-compatible model, with the whole device as its toolbox. It creates, edits, inst
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `78bc3e260296` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b2ee846acd2a` · [字段定义](../../DATASET.md)*

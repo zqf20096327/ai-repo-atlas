@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/airframe) · [官网](https://crates.io/crates/airframe) · 个人维护
 
-**纯 Rust WebGPU 推理引擎：在多厂商 GPU 上运行 GGUF 模型**
+**面向 Rust 开发者的纯 Rust WebGPU GGUF 推理引擎**
 
-以 Rust 与 WGSL compute shader 实现的 GGUF 模型 GPU 推理引擎，不依赖 C++ 工具链、Python 或 llama.cpp，在 NVIDIA、AMD、Intel 集成显卡与 Apple Silicon 上运行。支持 Llama、Mistral、Phi、Qwen、Gemma 等 12 族架构与 F32/Q4_0/Q6_K 等量化格式，宣称同配置下输出确定性可复现。附带 TurboShimmy INT4 KV 缓存压缩、FSE 语义规则引擎（声明有美国专利申请中）。作为 crate 发布，同时为 Shimmy 服务器提供推理核心。限制：认证覆盖以 8B 以下模型为主，超大模型可能超出显存。
+以 Rust 库形式发布在 crates.io 的 GGUF 模型推理引擎，使用 wgpu 与 WGSL 实现稠密推理，可在 NVIDIA、AMD、Intel 与 Apple Silicon GPU 上运行。仅支持经校验的 Llama 与 Qwen3 稠密模型计划，缺少元数据或不支持的操作会显式拒绝；Gemma2、MoE、多模态等执行器未启用。提供 GGUF 解析、量化权重解码（Q4_0 至 Q6_K）、RoPE/注意力/FFN/采样等组件。作为 Shimmy 服务器引擎使用，运行服务器需参照 Shimmy。
 
 ## 筛选速览
 
@@ -15,22 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust/WGSL 实现，无 C++ 工具链与 llama.cpp 依赖，跨 NVIDIA/AMD/Intel/Apple Silicon
-- 支持 12 族架构（Llama/Qwen3/Phi/Gemma 等）与 8 种量化格式，附认证流水线
-- TurboShimmy INT4 KV 缓存压缩，声明约 7 倍 KV 显存缩减
-- 同模型/种子/参数下输出确定性可复现
+- 纯 Rust 实现，基于 wgpu/WGSL，无 C++/Python/llama.cpp 依赖
+- 支持 NVIDIA、AMD、Intel、Apple Silicon 多 GPU 后端
+- 提供 GGUF 解析、量化权重解码与采样等推理组件
+- 通过 crates.io 发布，cargo 依赖接入
 
 ## 适用场景
 
-- 在消费级 GPU 上本地运行 GGUF 量化模型推理
-- 作为 Rust 项目依赖嵌入，构建可交叉编译的推理应用
-- 需要可复现输出的评估流水线
-- 显存受限设备上以 INT4 KV 缓存运行较长上下文
+- 在 Rust 项目中直接加载 GGUF 模型做本地推理
+- 作为 Shimmy 服务器的底层推理引擎
+- 在多种 GPU（含 Apple Silicon）上运行 Llama/Qwen3 模型
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: Airframe is the GPU inference core powering Shimmy. It runs full transformer inference directly on the GPU via WGSL
-> L29: Most Rust LLM inference libraries are thin wrappers around llama.cpp — they require a C++ toolchain, link against n
-> L49: See `examples/` for tokenizer and GPU probe examples, and the full inference path in the Shimmy server.
+> L3:  ### Airframe 0.4.6 — Rust/WGSL dense inference engine
+> L12: Airframe is the engine behind Shimmy.
+> L15: The runtime uses Rust, wgpu and WGSL. A backend API being portable does not mean
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e8679c916648` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7adad91012b` · [字段定义](../../DATASET.md)*

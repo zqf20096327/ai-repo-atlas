@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kzw-ai/word-learning-system) · 个人维护 · 中文 README
 
-**面向中级汉语学习者的自适应词汇学习系统**
+**面向中级 CFL 学习者的自适应中文词汇学习平台**
 
-基于北京大学硕士论文构建的全栈汉语词汇学习平台：以 SM-2 改良算法做间隔重复调度，多层推荐引擎（紧急复习/计划复习/新内容）结合 AdaBoost、Gaussian NB 与 XGBoost 投票集成进行个性化推荐，提供 VKS 词汇量测量、汉字→词→搭配→句子多模块学习链、学习分析仪表盘、TTS 发音与 PWA 离线支持。语料基于 BCC 语料库频率分析与依赖句法搭配抽取。技术栈为 Next.js 14 前端与 Flask/SQLite 后端，提供在线演示、本地脚本启动与 Docker 部署三种方式。
+基于北京大学硕士论文构建的全栈词汇学习系统：Next.js 前端 + Flask 后端，提供字→词→搭配→句子的多模块学习链。核心机制包括 VKS 词汇测试定位学习起点、改进 SM-2 间隔重复调度、多层推荐策略（紧急复习/计划复习/新内容）与毫秒级学习行为追踪。词表与材料来自论文阶段的 BCC 语料频率分析、依存句法搭配抽取等 NLP 处理；应用本身运行规则化自适应引擎，ML 模型不在代码库内。提供在线演示站点，亦可本地开发部署。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 改良 SM-2 间隔重复与多层推荐引擎（含置信度评分）
-- VKS 词汇知识量表测定学习起点
-- 汉字→词→搭配→句子递进式学习链与 TTS 发音
-- PWA 离线支持与跨设备学习进度同步
+- 改进 SM-2 算法的个性化间隔重复复习调度
+- 多层推荐策略：紧急复习/计划复习/新内容匹配 + 置信度评分
+- BCC 语料词频分级与搭配抽取支撑的课程内容
+- PWA 支持离线使用与跨设备进度同步
 
 ## 适用场景
 
-- 中级汉语（CFL）学习者做个性化词汇学习与复习
-- 通过 VKS 测评确定词汇学习切入点
-- 查看学习热力图与掌握趋势分析
+- 中级汉语学习者按个人水平安排每日词汇学习与复习
+- 对外汉语教学实验中收集细粒度学习行为数据
+- 通过 VKS 测试确定词汇学习切入点
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L13: An intelligent, adaptive vocabulary learning system for intermediate-level Chinese as a Foreign Language (CFL) lear
-> L17: - 🧠 **Adaptive Recommendation Engine** — AI-powered personalized learning path based on user proficiency, learning 
-> L68: |**ML Models**|AdaBoost (Multinomial NB), Gaussian NB, XGBoost with voting ensemble|
+> L70: |**Research (thesis, not in this codebase)**|ML models (AdaBoost with Multinomial NB, Gaussian NB, XGBoost, voting 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `98a13e72db18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `170f03798524` · [字段定义](../../DATASET.md)*

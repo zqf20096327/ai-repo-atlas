@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/erkamyaman/jev-enforce) · [官网](https://www.npmjs.com/package/jev-enforce) · 个人维护
 
-**校验 Claude Code 回复与编辑是否遵守 CLAUDE.md 规则的插件**
+**Claude Code 插件：用 Jev 逐轮校验回复和编辑是否遵守规则文件**
 
-Claude Code 插件，通过 TypeSafe 的 Jev API 以类型化是非题方式逐条检查 Claude 的最终回复与 Edit/Write/MultiEdit 编辑是否符合 CLAUDE.md/AGENTS.md 中的规则；违规以 decision:block 形式带引文返回，促使 Claude 在同轮次内修复。规则读取路径与 Claude Code 自身一致，规则按回复/代码约束分类并缓存。需 Node 18+ 与 TYPESAFE_API_KEY；回答文本、编辑与规则会发送至 TypeSafe API。README 附带基准数据与局限说明（如无法检查依赖 package.json 状态的规则）。
+以 Claude Code 插件与 npm CLI 形式发布的规则校验工具：读取 CLAUDE.md/AGENTS.md 等规则文件并把每条规则排序缓存，通过 Stop 与 PostToolUse 钩子在每轮结束时把回复文本与被编辑文件发送到 TypeSafe 的 Jev，逐条规则返回类型化是/否判定，违规规则以 block 决定引用回给 Claude 使其当场修正。需要 Node 18+ 与 TYPESAFE_API_KEY；作者自述约 1/15 误报且无法检查文本外的状态。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Claude Code 插件，通过 TypeSafe 的 Jev API 以类型化是非题方式逐�
 
 ## 能力要点
 
-- Stop/PostToolUse 钩子逐轮检查回复与文件编辑
-- 规则以是非题批量判定，默认阈值 0.7，基准精确率/召回率约 93%
-- 违规以 decision:block 返回并引用规则，单轮一次防循环
-- 提供独立 CLI，可在 CI 中检查变更文件
+- 读取 Claude Code 同套规则文件并按其优先级匹配
+- Stop/PostToolUse 钩子在每轮检查回复与 Edit/Write/MultiEdit 编辑
+- 违规规则以 decision:block 引用返回，Claude 同轮修正
+- 提供 CLI，可在 CI 中对变更文件做规则检查
 
 ## 适用场景
 
-- 让 Claude Code 在编码时持续遵守项目规则
-- CI 中对变更文件按规则做检查
-- 希望规则被违反时同轮自动修复而不打断会话
+- 防止 Claude 在长会话中偏离 CLAUDE.md 约定
+- 在 CI 中对改动文件批量校验规则遵守情况
+- 用 end 模式让一轮多次编辑只付一次检查开销
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Claude Code 插件，通过 TypeSafe 的 Jev API 以类型化是非题方式逐�
 ## 证据(README 行号)
 
 > L8: Claude Code plugin that checks every reply and every file edit against your CLAUDE.md (or AGENTS.md), using TypeSafe
-> L47: - A `Stop` hook checks the final reply. A `PostToolUse` hook checks Edit, Write and MultiEdit.
+> L50: - A `Stop` hook checks the final reply. A `PostToolUse` hook checks Edit, Write and MultiEdit.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `bd409551104f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d80cba4108ad` · [字段定义](../../DATASET.md)*

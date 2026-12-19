@@ -2,9 +2,9 @@
 
 ⭐ 27 · JavaScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/ucsandman/declick) · [官网](https://declick.dev) · 个人维护
 
-**将 API/MCP/数据库/网页编译成 agent 可运行 CLI 的编译器**
+**把 API/MCP/数据库编译成 CLI 供 agent 调用的工具**
 
-面向使用编码 agent 的开发者：把 OpenAPI 规范、MCP 服务器、GraphQL、SQLite、CLI 二进制、网页（CDP 浏览器）等十类来源一次性编译为具名动词形式的命令行适配器，模型按需加载单个动词而非在每轮上下文携带全部工具 schema，并统一输出契约（describe 限 2000 字符、--json/--fields/--limit/--where/--dry-run、五种退出码）。支持把多个动词编排为组合动词，setup 命令以快照方式集成进 Claude Code 等并支持逐字节回滚。基准脚本测得 describe 比 9 个真实 MCP 服务器的原始工具列表节省 4.1 倍上下文。零运行时依赖，要求 Node 24 及以上。
+declick 将 OpenAPI、Postman、HAR、GraphQL、MCP server、SQLite、CLI 二进制等十类来源一次性编译为具名动词的命令行适配器，每个动词返回统一信封与五种退出码；agent 按需加载单个动词的描述以减少上下文占用（自报对比 9 个 MCP server 实测 4.1x 压缩，附复现脚本）。declick setup 可采纳已有 MCP server、写入规则块并注册 Claude Code 钩子，且提供字节级快照的 --revert 回滚。要求 Node 24+，零运行时依赖。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 十类内置引擎（openapi/mcp/graphql/sqlite/cli/web 等）编译为统一输出契约的 CLI
-- describe 输出限 2000 字符，实测较原始 MCP 工具列表减少 4.1 倍上下文
-- compose 引擎可将多动词编排为组合动词，支持 --dry-run 与逐步审计
-- setup 做字节级快照，--revert 精确回滚对 agent 配置的全部改动
+- 十种引擎（openapi/postman/har/graphql/mcp/sqlite/cli/web/desktop/compose）编译为统一 CLI 输出契约
+- 自报上下文压缩：258 工具的 MCP 列表 236,818 字节降至 58,309 字节（4.1x），附基准复现脚本
+- compose 引擎把多步动词链编译为单一动词，单信封单退出码并逐步入审计日志
+- setup 全程字节快照，--revert 精确回滚，支持卸载后独立恢复
 
 ## 适用场景
 
-- 把现有 MCP 服务器转为按需加载的 CLI，降低 agent 上下文占用
-- 让 agent 通过 shell 直接调用 REST API、GraphQL 或 SQLite 数据库
-- 团队把编译好的适配器放入共享目录或 git 仓库供其他机器复用
+- 让编码 agent 用 shell 动词替代逐轮加载 MCP 工具 schema
+- 把团队内部的 API/数据库适配器编译后通过共享目录或 git 分发
+- 为已有 MCP server 补充 describe/--fields/--limit 等统一接口
+- 对可变更操作用 --dry-run 预览请求再实际执行
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发者工具/agent 基础设施
 
 ## 证据(README 行号)
 
 > L3: A compiler for the interface your agent already has: the shell. MCP makes an agent carry every tool's schema on ever
 > L5: The saving is measured, not claimed: against nine real MCP servers (258 tools), the raw tool listing an MCP client p
+> L27: `declick setup` puts `~/.declick/bin` on PATH, adopts your agent's existing MCP servers as adapters, adds a rules b
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `e6518dc60211` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e91fc9368feb` · [字段定义](../../DATASET.md)*

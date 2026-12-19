@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HakaiInstitute/habitat-mapper) · [官网](https://habitat-mapper.readthedocs.io) · 组织维护
 
-**遥感无人机影像的生境/海藻语义分割工具**
+**用深度学习在无人机/卫星影像中绘制海藻等栖息地分布**
 
-由 Hakai Institute 维护的 Python 包，原名 Kelp-O-Matic，用于对遥感获取的 RPAS（无人机）影像做基于 AI 的语义分割，主题标签涉及海藻（kelp）识别与分割。包发布于 PyPI，可 pip 安装，配套 Read the Docs 文档、测试工作流与 Zenodo DOI。README 本身信息有限，具体模型与命令需查阅文档。
+Habitat-Mapper（原名 Kelp-O-Matic）是 Hakai Institute 发布的栖息地分割工具，用深度学习模型在无人机与卫星影像中识别并绘制海藻、贻贝、鹅颈藤壶和鳗草的分布。提供命令行与 Python 两种使用方式，声明无需机器学习经验即可使用，并有测试、文档站点与 DOI 引用信息。面向生态研究人员。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@
 
 ## 能力要点
 
-- 对 RPAS 遥感影像执行 AI 语义分割
-- 主题涵盖 kelp 等生境类别分割
-- 以 Python 包形式发布于 PyPI，含测试与文档
+- 对无人机和卫星影像执行语义分割
+- 识别海藻、贻贝、鹅颈藤壶、鳗草等栖息地类型
+- 提供命令行与 Python 两种调用方式
+- 声明无需机器学习经验
 
 ## 适用场景
 
-- 我从无人机航拍影像中分割海藻等生境区域
-- 我要对沿海生境做遥感影像制图
+- 从无人机航拍影像中绘制沿海海藻床分布
+- 用卫星影像识别潮间带物种覆盖情况
+- 在生态调查研究中做栖息地制图
 
 ## 场景标签
 
@@ -36,7 +38,8 @@
 ## 证据(README 行号)
 
 > L19:  Habitat Segmentation with AI
-> L21:  (The artist formerly known as "Kelp-O-Matic" )
+> L23:  Map kelp, mussels, gooseneck barnacles and eelgrass in drone and satellite imagery with deep learning.
+> L24:  Works from the command line or Python. No machine learning experience needed.
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `d2906c2043a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aebcdbebbca6` · [字段定义](../../DATASET.md)*

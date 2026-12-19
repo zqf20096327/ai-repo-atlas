@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · 推送 2026-12-16 · [GitHub](https://github.com/tenable/cyberagents-exchange) · [官网](https://exchange.tenable.com) · 组织维护
 
-**网络安全 AI agent 社区目录：索引 agent/技能/MCP 服务器/剧本**
+**面向安全团队的网络安全 AI agent 社区目录**
 
-由 Tenable 维护的开源社区目录（CyberAgents Exchange）内容源，收录面向网络安全的开源 AI agent、技能、MCP 服务器与多 agent 剧本四类条目。仓库只存条目元数据（每条一个 markdown 文件，YAML frontmatter + 正文），代码留在贡献者自己的 GitHub 仓库。PR 提交后由 validator.py 自动校验字段与受控词表，两名维护者人工审核，合并后发布到 exchange.tenable.com。厂商中立，条目许可由各作者自行声明。
+CyberAgents Exchange 是由 Tenable 维护的社区目录仓库，收录开源 AI agent、技能、MCP server 与多 agent playbook 四类内容；目录本身不托管代码，仅以 markdown 列表形式索引贡献者自有仓库中的实际项目。贡献通过 PR 提交，由 validator.py 自动校验字段与受控词表，再经两名维护者人工评审后发布到网站；提供 llms.txt 与 /api/index.json 机器可读索引供 agent 消费。运行本地校验器需 uv。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 索引四类内容：agents、skills、MCP servers、playbooks
-- 每条目为单 markdown 文件，代码留在原作者仓库
-- PR 提交后由 validator.py 自动校验 + 双人审核
-- 厂商中立，免费上架与使用，无平台/许可锁定
+- 索引 agents/skills/mcp-servers/playbooks 四类安全内容
+- validator.py 自动校验必填字段与受控词表
+- 提供 llms.txt 与 /api/index.json JSONL 机器可读索引
+- PR 提交 + 双维护者评审的收录流程
 
 ## 适用场景
 
-- 安全团队发现可复用的开源 AI agent 与 MCP 服务器
-- 贡献者通过 PR 把自己的安全 agent 上架到目录
-- 查阅安全场景的多 agent 剧本工作流
+- 为安全团队查找可复用的开源 AI 安全 agent
+- 把自己的安全 agent 提交到社区目录获得曝光
+- 让 AI agent 通过 JSONL 索引批量读取目录内容
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `505e9e76a35e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a3f89daaaa8a` · [字段定义](../../DATASET.md)*

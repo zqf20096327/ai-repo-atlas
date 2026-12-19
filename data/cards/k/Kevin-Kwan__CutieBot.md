@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/Kevin-Kwan/CutieBot) · 个人维护
 
-**多功能 Discord 机器人：音乐、经济、管理并接入 ChatGPT 聊天**
+**Discord 多功能机器人：经济、管理、音乐与 AI 聊天**
 
-基于 DiscordJS v14 与 MongoDB 的 Discord 机器人，功能包括音乐播放（Slash 命令）、经济系统、服务器管理与娱乐功能，并接入 OpenAI ChatGPT API（支持 GPT-3.5 与 GPT-4）实现对话。README 说明本地运行时音乐播放正常，但在作者自己的 AWS VPS 部署上因 YouTube 验证报错音乐功能不可用，需自行处理 cookies/代理。自述如何自行部署的文档部分标注为 todo，尚未编写。
+基于 TypeScript 重写的 Discord 机器人，运行于 discord.js v14 + discord-player v7 + MongoDB，提供经济系统、服务器管理、音乐播放与 OpenAI 聊天功能，支持 Slash Commands。部署需 Node.js 24 与 MongoDB 副本集（经济事务依赖副本集，单机 mongod 不可用）；未配置 OPENAI_API_KEY 时 AI 功能不可用，其余功能照常运行。AI 调用设有每用户与全局每日上限、输出 token 上限与 60 秒请求时限作为成本控制；经济写入带幂等账本与异常账户隔离机制，测试套件完全离线运行。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- DiscordJS v14 + MongoDB，支持 Slash 命令
-- ChatGPT 对话功能，可选 GPT-3.5 与 GPT-4 模型
-- 音乐、经济、服务器管理等多功能模块
+- 经济系统带幂等账本与隔离冻结机制，防重复扣款与坏账
+- AI 功能带多层成本断路器：每日上限、token 上限、并发与时限约束
+- 音乐播放支持 SoundCloud/Spotify/Vimeo/Apple Music 等提取器
+- 完全离线的测试套件（内存 MongoDB 副本集）
 
 ## 适用场景
 
-- 在自己的 Discord 服务器部署多功能机器人
-- 让成员通过命令与 ChatGPT 对话
-- 搭建带经济系统的社区服务器
+- 给自己的 Discord 服务器部署一个带经济与点歌功能的管理机器人
+- 让成员通过 @ 提及与 AI 聊天，并控制每日调用成本
+- 作为 discord.js v14 机器人模板进行二次开发
 
 ## 场景标签
 
@@ -36,7 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A custom, multi-purpose Music, Economy, Moderation, and Fun Discord Bot using Discord JS. This bot has slash command
+> L4: economy, moderation, music, and AI chat on discord.js v14 +
+> L31: |`OPENAI_API_KEY`|no|Without it the AI features report themselves unavailable; everything else works.|
+> L34: |`AI_PER_USER_DAILY_CAP`|no|Default 50. Non-negative integer; 0 disables AI per-user.|
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4ffdd8fe4dbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `58268a6068b0` · [字段定义](../../DATASET.md)*

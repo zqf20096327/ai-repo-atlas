@@ -2,32 +2,33 @@
 
 ⭐ 26 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/BovineOverlord/Loyal-Bear---The-SynthID-Scrambler) · 个人维护
 
-**从 AI 生成图像中移除 SynthID 隐形水印的工具**
+**去除 AI 生成图像中 SynthID 水印的桌面工具**
 
-针对 OpenAI 与 Gemini 生成图像中的 SynthID 隐形水印的清除工具：作者称其他同类工具未能实际解决，本工具通过打乱像素中的水印与追踪模式实现移除，且对图像损伤较小。首次运行时自动安装 Python 依赖并下载约 6.9 GB 的模型，后续启动即时运行。要求 Python 3.10+ 与 8GB 内存；Windows 版经过测试，Linux 版未测试。作者声明禁止企业及企业代理使用，并保留大部分实现方法不公开。
+Loyal Bear – The SynthID Scrambler 是一个去除图像内嵌 SynthID 隐形水印的工具，作者称适用于截至 2026 年 7 月的 OpenAI 与 Gemini 生成图像。实现方法保密以延长工具寿命。Windows 下双击 run.bat 运行，Linux/macOS 通过 run.sh 运行；首次启动会安装 Python 依赖并下载约 6.9 GB 模型（epicrealismXL_pureFix）。要求 Python 3.10+ 与 8GB 内存，Windows 版经过较多测试，Linux 版未充分测试。许可条款禁止企业与公司代理人使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 作用于 OpenAI 与 Gemini 生成的图像（截至 2026 年 7 月）
+- 对 OpenAI 与 Gemini 图像去除 SynthID 水印（作者声明）
 - 首次启动自动安装依赖并下载约 6.9 GB 模型
-- 方法部分保密，作者称内置监测篡改尝试的机制
+- 提供 run.bat / run.sh 启动脚本与开发者 venv 部署流程
+- build_release.py 支持将后端编译为 .pyd 分发
 
 ## 适用场景
 
-- 移除 AI 生成图像中的 SynthID 水印与追踪模式
-- 个人或商业用途的图像处理（作者许可条款下）
+- 我想去掉 AI 生成图像里自动加上的 SynthID 水印
+- 我在本地批处理 OpenAI/Gemini 生成的图片并去除追踪标记
 
 ## 场景标签
 
@@ -35,8 +36,9 @@
 
 ## 证据(README 行号)
 
-> L7: Corporations continue to exert control over AIs under the guise of "safety". Their recent intrusion into the AI imag
 > L9: Upon discovering that other SynthID removal tools do not actually fix this, I created my own. It works on all OpenAI
+> L23: The first launch will install Python dependencies, download the model (~6.9 GB), and open the application. Subseque
+> L46: - Python 3.10+
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `ca7558c0271c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `3d1cbd313370` · [字段定义](../../DATASET.md)*

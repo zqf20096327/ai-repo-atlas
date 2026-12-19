@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/RIM-pytorch) · 个人维护
 
-**PyTorch 实现的 Recurrent Independent Mechanisms 研究代码库**
+**给研究者的 Recurrent Independent Mechanisms PyTorch 实现**
 
-lucidrains 对 Goyal 等人（MILA）提出的 Recurrent Independent Mechanisms（RIM）的 PyTorch 实现，标注为 wip（进行中）的探索性项目。以 Python 包形式提供，可通过 pip 安装。README 主要包含安装命令与相关论文的 BibTeX 引用（RIM 原论文、TEIM、Attention Residuals、自监督 RL 深度网络），未展示用法示例或训练脚本细节。面向复现或扩展该研究方向的研究者与开发者。
+对 Goyal 等人（MILA）提出的 Recurrent Independent Mechanisms 的 PyTorch 实现，标注为进行中（wip）的探索性代码。README 提供单一 pip 安装途径，并附四篇论文的 BibTeX 引用：RIM 原论文、带竞争集成机制的 Transformer、Kimi 团队的 Attention Residuals、以及面向自监督 RL 的 1000 层网络研究。未包含用法示例、模型说明或基准结果。
 
 ## 筛选速览
 
@@ -16,23 +16,22 @@ lucidrains 对 Goyal 等人（MILA）提出的 Recurrent Independent Mechanisms�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
 - Recurrent Independent Mechanisms 的 PyTorch 实现
-- pip install RIM-pytorch 可直接安装
-- README 收录 4 篇相关论文引用（含 RIM 原论文）
+- pip 安装，单包发布
+- 附 4 篇相关论文的 BibTeX 引用
 
 ## 适用场景
 
-- 复现 RIM 论文的机制与实验
-- 基于独立机制思想开展注意力/深度学习研究
-- 将 RIM 模块集成到自有 PyTorch 代码中
+- 在深度学习研究中复现或使用 RIM 模块
+- 查找 RIM 及相关后续论文的出处引用
 
 ## 场景标签
 
- · 领域:深度学习/研究实现
+ · 领域:深度学习/模型实现
 
 ## 证据(README 行号)
 
@@ -53,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `2ef2b060b37c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5af849cba564` · [字段定义](../../DATASET.md)*

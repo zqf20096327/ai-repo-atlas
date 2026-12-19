@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
-**面向 AI agent 的本地优先 Python DAG 工作流编排与执行引擎**
+**给 AI agent 用的本地 DAG 工作流编译与执行引擎**
 
-将 agent 技能中的散文式清单替换为可执行的 YAML DAG：机械步骤编译为 Python 函数（python_action），需人工或 agent 审批的步骤成为检查点（operator_action，以 exit 2 挂起并生成 resume 命令）。中间输出经磁盘上的 passport.json 传递，resume 仅重跑失败子图，支持 JSON Schema 校验、dry_run、重试/回滚/轮询策略。纯 Python 包、无守护进程，供通过 CLI 驱动多步有副作用流程的开发者与 agent 使用。限制：单线程顺序执行、本地文件状态、pre-1.0 接口可能变动。
+将 SKILL.md 类散文清单转换为可执行的 lightflow.yaml DAG：机械步骤用 python_action，需人工或 agent 审批的步骤为 operator_action 检查点（以 exit 2 挂起进程并打印恢复命令）。状态以 append-only 的 passport.json 存于本地磁盘，resume 只重跑失败子图。纯 Python 包，无服务器或守护进程，单线程顺序执行、不支持并发与多用户共享状态。定位为 pre-1.0（0.x），接口可能变动，需固定版本标签安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- DAG 编译与确定性拓扑顺序执行，状态存于本地 passport.json
-- operator_action 检查点以 exit 2 挂起进程并生成可复制的 resume 命令
-- resume 仅重跑失败子图，已完成上游阶段不重复执行
-- 支持 JSON Schema 门校验、dry_run 验证、retry/rollback/polling 策略
+- human-in-the-loop 检查点：exit 2 挂起 + lightflow resume 选择性恢复
+- passport.json 本地 append-only 状态账本与审计 stamp 日志
+- run_after 依赖排序 + JSON Schema 门控校验 + 失败子图安全重试
+- README 内附对照基准（N=20，报告 turns/tokens/耗时变化）
 
 ## 适用场景
 
-- 把多步有副作用的 agent 流程从散文清单改为可恢复的 DAG
-- 在流程中插入人工或 agent 审批检查点后再继续执行
-- 跨多次 CLI 调度或压缩后的会话恢复中断的工作流
+- 把多步骤 agent 技能改造成可重试、可恢复的工作流
+- 数据报告/发布流程中插入人工审批检查点
+- 跨多次 CLI 调用或压缩后的 agent 会话恢复长时间任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Lightflow: Deterministic DAG Workflow Engine for AI Agents
-> L5: **Lightflow** replaces the prose checklist with an executable DAG (`lightflow.yaml`). Mechanical steps become Python
-> L42: Lightflow is a pure-Python package (`PyYAML` and `jsonschema`, with stdlib fallbacks from a checkout) with no serve
+> L7: **Lightflow** replaces the prose checklist with an executable DAG (`lightflow.yaml`). Mechanical steps become Python
+> L44: Lightflow is a pure-Python package (`PyYAML` and `jsonschema`, with stdlib fallbacks from a checkout) with no serve
+> L71: |**Distributed Orchestrators**|Temporal, Prefect, Airflow|Server daemon + database|Distributed workers|Zero daemon 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `725a55f2eef8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `75f54efe51da` · [字段定义](../../DATASET.md)*

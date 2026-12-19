@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
 
-**LLM abliteration（拒绝方向消除）方法手册与配套脚本合集**
+**LLM abliteration 权重手术完整手册与配套脚本工具集**
 
-面向研究人员的安全对齐手术主题知识手册：系统整理 2024–2026 年 abliteration 方法（Arditi、ORBA、COSMIC、SOM、SVD 等）、50+ 论文目录、课程路径与安装百科，覆盖 Qwen/Gemma/Llama 模型族、8GB 低显存路径、GGUF/Ollama 本地导入等场景。附 C++26 CLI（estimate/apply/hook/eval）与 Python 脚本、selective-checkpoint 选择性干预工具、一个实测 MiniCPM5-1B 例子（改动 4/219 个张量）及 JARVIS v7 工具修复数据包。以文档仓库形式提供，Apache-2.0 许可。
+面向安全研究者的 abliteration（从 transformer 权重中移除拒答方向）活页手册：覆盖 Arditi 2024 至 ORBA/COSMIC/SOM/SVD 等方法、可运行脚本与 C++26 CLI（estimate/apply/hook/eval），LFM3-1.7B 走查使用 Iced GUI 与 mistral.rs 推理后端。含 94 篇一手论文目录、评测基准来源追踪，以及面向 Ollama/LM Studio 用户的本地模型入门流程。Python 材料保留为历史参考，工具链以 Rust/Node 为主。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖方法、课程、安装矩阵与 50+ 论文目录的 abliteration 手册
-- C++26 CLI（estimate/apply/hook/eval）与 Python 脚本、选择性张量干预工具
-- 实测 MiniCPM5-1B 例子：改动 4/219 张量并以张量摘要验证其余权重不变
-- 提供低显存（8GB GPU）、LoRA/QLoRA、thinking 模型等专题路径
+- C++26 CLI 提供 estimate/bake/hook/eval 算子，无需 Python
+- 94 条一手论文目录与按月更新的研究地图（2024–2026）
+- 初学者路径：Ollama/LM Studio 本地模型 GGUF 导入与回滚步骤
+- 支持 LoRA/QLoRA、MoE、投影方向等进阶方法文档
 
 ## 适用场景
 
-- 系统学习并复现 LLM 拒绝方向消除方法
-- 对本地 Ollama/LM Studio 模型执行带回滚的 abliteration 流程
-- 做选择性干预实验并做统计评估与溯源记录
+- 授权渗透测试/固件分析场景下减少模型误拒答
+- 按手册在本地对开源模型执行权重级去拒答改造
+- 查阅 abliteration 方法谱系与论文原始出处
+- 工厂硬件质检中的 agent 工作流安全评测
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`模型评测` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: **Goal:** the most complete abliteration guide on the internet — every major **method**, **setup**, **bleeding-edge 
-> L7: Living handbook for **LLM abliteration** (weight-level refusal-direction surgery) plus **agentic security** stacks f
-> L46: **Abliteration** surgically removes refusal-related directions from transformer weights (Arditi et al., 2024). Resu
+> L71: ## What is abliteration?
+> L79: |Use case|Doc|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `a3e2a13f3fb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f5712c11054c` · [字段定义](../../DATASET.md)*

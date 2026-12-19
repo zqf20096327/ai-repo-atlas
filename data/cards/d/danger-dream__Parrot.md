@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/danger-dream/Parrot) · 个人维护 · 中文 README
 
-**多渠道 AI 协议代理网关，TG Bot 图形化管理上游账号**
+**面向开发者的多家族 AI API 中转网关，TG Bot 图形化管理**
 
-把 Claude OAuth、ChatGPT Plus/Codex OAuth、Cursor/Qoder 订阅及第三方 API 统一抽象成渠道的代理服务：对外提供 Anthropic Messages、OpenAI Chat Completions/Responses、图片、视频与 MCP 入口，家族内协议互转；带评分调度、故障转移、错误冷却、会话亲和、OAuth 自动刷新与并发排队。管理面通过 Telegram Bot 图形面板完成，支持模型映射、统一模型名与配额监控。部署提供一键脚本、Docker Compose、Docker 直跑与源码四种方式。面向持有多个 AI 订阅账号并希望统一复用与管理的开发者。
+一个 AI 协议代理/中转工具：把 Claude、ChatGPT/Codex、Cursor、Qoder 等 OAuth 账号与第三方 API 统一抽象为「渠道」，对外提供 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 等入口协议。核心机制包括评分调度（EMA 延迟+失败惩罚）、故障转移与错误阶梯冷却、会话亲和、OAuth 自动刷新与配额监控、模型别名映射，以及通过 Telegram Bot 完成渠道、API Key 与网络设置的全图形化配置。提供图片/视频生成接口转发与 MCP 服务端点。限制：编辑接口定位为单图编辑，不含多图组合。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三类上游渠道：Anthropic/OpenAI OAuth、Cursor/Qoder 订阅、第三方兼容 API
-- 评分调度 + 故障转移 + 错误阶梯冷却 + 会话亲和 + 渠道并发限制
-- Telegram Bot 全图形化配置：渠道、API Key、模型映射、网络设置
-- Anthropic 与 OpenAI 家族内互转（SSE 双向状态机）
+- 三入口协议：Anthropic Messages / OpenAI Chat / OpenAI Responses，家族内互转
+- OAuth 渠道自动刷新与配额监控（Claude usage、Codex rate-limit 头、Cursor 套餐池）
+- 评分调度+故障转移+错误阶梯冷却+渠道并发限制与 FIFO 排队
+- Telegram 图形面板管理渠道/OAuth/API Key/网络设置（DNS/DoT/DoH/SOCKS5）
 
 ## 适用场景
 
-- 把多个 Claude/ChatGPT/Cursor 订阅账号聚合成一个 API 端点供客户端调用
-- 通过 Telegram Bot 在手机上管理渠道、模型映射与配额
-- 为下游 SDK/CLI（Claude Code、Codex CLI）提供带故障转移的统一入口
+- 把多个 Claude/ChatGPT OAuth 订阅账号统一复用并统计用量
+- 为 Claude Code CLI、Codex CLI 等下游客户端提供统一接入端点
+- 需要渠道故障转移和自动冷却的生产环境中转服务
+- 通过 TG Bot 远程管理上游渠道和模型映射
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `6e4459adc1f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `af555e24d9c7` · [字段定义](../../DATASET.md)*

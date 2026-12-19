@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/olostep/olostep-mcp-server) · [官网](https://www.olostep.com/integrations/mcp-server) · 组织维护
 
-**让 MCP 兼容 AI agent 具备网页抓取、爬取与搜索能力的服务器**
+**面向 MCP 兼容 AI agent 的网页抓取/搜索服务器**
 
-Olostep 的官方 MCP 服务器实现，将 Olostep 网页数据基础设施接入 MCP 兼容的 AI 客户端（Gemini CLI、Cursor、Claude Desktop、Claude Code、Windsurf、Cline、VS Code、Metorial 等）。提供 10 个工具：单页抓取（多格式/JS 渲染/国家路由）、解析器式网页搜索、带引用的 AI 问答、最多 1 万 URL 批量抓取、自主爬站、站点 URL 地图及对应的结果轮询接口。需 Olostep API key，可经远程端点、Docker、npx 或全局 npm 安装运行；Docker 镜像支持 linux/amd64 与 linux/arm64。
+Olostep 官方的 Model Context Protocol 服务器，为 MCP 兼容的 AI agent 提供实时网页抓取、爬取、批量提取与搜索能力。提供 7 个工具：网页抓取（HTML/Markdown/JSON/文本）、网页搜索、带引用的 AI Answers、最多 10 万 URL 的批量抓取、自主爬站、URL 发现映射与批结果查询。可通过托管端点（OAuth 或 API key）、Docker 镜像或 npx/npm 运行；需要 Olostep API key，按请求计费。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Olostep 的官方 MCP 服务器实现，将 Olostep 网页数据基础设施接�
 
 ## 能力要点
 
-- 10 个 MCP 工具：抓取/搜索/AI 问答/批量抓取/爬取/URL 地图及结果轮询
-- 批量抓取支持最多 1 万 URL，爬取为异步两步模式
-- 提供远程托管端点、Docker 镜像与 npx 三种运行方式
-- 覆盖 8 类 MCP 客户端的配置说明
+- 7 个 MCP 工具：抓取、搜索、AI Answers、批量抓取、爬取、URL 映射、结果查询
+- 批量抓取单批最高 10 万 URL，支持国家定向路由与 JS 渲染等待配置
+- 提供托管远程端点与本地 Docker/npx 两种运行方式
+- 覆盖 Cursor、Claude Desktop/Code、Gemini CLI、VS Code 等客户端配置示例
 
 ## 适用场景
 
-- 在 Claude Desktop 或 Cursor 中让 agent 实时抓取网页内容
-- 让 agent 对整站进行自主爬取与批量内容提取
-- 让 agent 通过带引用的 AI 问答从网络数据获取结构化答案
+- 让 MCP 兼容 agent 实时抓取并读取网页内容
+- 为 LLM 流水线批量提取结构化网页数据
+- 通过自然语言搜索获取带引用的 AI 回答
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Olostep 的官方 MCP 服务器实现，将 Olostep 网页数据基础设施接�
 
 ## 证据(README 行号)
 
-> L7: A Model Context Protocol (MCP) server implementation that integrates with Olostep for web scraping, content extracti
-> L32: https://mcp.olostep.com/mcp
+> L9: Olostep is web data infrastructure for AI agents and enterprise AI workflows. Its APIs provide live web search, scra
+> L11: Use the hosted server at `https://mcp.olostep.com/mcp` (sign in with OAuth, or use an API key), or run it locally w
+> L37: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `05d30c3a487e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0c3028ecc7e6` · [字段定义](../../DATASET.md)*

@@ -2,43 +2,44 @@
 
 ⭐ 27 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kiyeonjeon21/noetaxis) · [官网](https://noetaxis.dev) · 个人维护
 
-**本地优先的 AI 数据工作区：先理解数据再回答业务问题**
+**面向人与 agent 的本地数据工作区：沉淀可验证的数据理解**
 
-仓库当前包含两条线：Rust 核心（noetaxis）已合并 Phase 1、PR #31 提供连接与执行，支持对 SQLite/DuckDB/CSV/Parquet/JSON/PostgreSQL 的只读查询与路由预览，但尚无智能层与 agent；功能完整的是其前身 QueryPad 的 TypeScript CLI（原名保留至 Rust 版替换）。QueryPad 对数据文件夹或在线 Postgres/MySQL/SQLite 做画像、外键推断与语义模型构建，写入 .datactx/ 产物；ask 命令以 Anthropic 为主的 agentic 循环执行只读工具并自我纠错、验证结果；mcp 命令将同一组只读工具经 stdio MCP 暴露给编码 agent。全程本地处理，源数据只读。
+以 Rust 构建的本地优先数据工作区，从源码构建两个二进制：CLI `noetaxis`（37 个子命令）与常驻守护进程 `noetaxisd`。读取 SQLite、DuckDB、CSV/Parquet/JSON 与 PostgreSQL，全部只读执行，在数据所在引擎上运行查询。提供列画像、关系发现、语义模型与词表、确定性引擎评估等数据智能能力，学习结果存入用户命名的图文件；守护进程管理工作区、会话与查询工件，支持跨设备会话续接。当前为预发布版本，agent 集成与移动客户端尚未交付。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- inspect 画像文件并推断带置信度的外键关系，产出 schema/relationships/semantic-model 等 .datactx 产物
-- ask 以 agentic 循环执行只读工具（list_tables/run_sql 等），带 resolve_terms 词法映射与 query_metric 确定性 SQL 编译
-- 查询前验证与自我纠错，拒绝写指令；join 仅限 many-to-one 以防 fan-out
-- 内置 eval 套件：确定性引擎评测（无需 API key）与带陷阱数据的 A/B 评测
+- 只读查询路由到 SQLite/PostgreSQL/内嵌 DuckDB，多数据文件可作视图联查
+- 关系发现基于值重叠、名称相似性、类型匹配与基数形状四信号置信度打分
+- 学习结果持久化为 Data Context Graph，支持 accept/reject 与修订历史
+- 守护进程会话协议 v1：断连续跑、kill -9 后中断查询标记不重跑
 
 ## 适用场景
 
-- 拿到一批 CSV/Parquet 文件后让 AI 先搞清表结构与关联再提问
-- 通过 MCP 让 Claude Code/Cursor 直接以只读方式分析生产数据库
-- 对 AI 数据问答系统做带陷阱数据集的回归评测
+- 探索陌生数据库的表结构与表间关系
+- 为数据集建立带人工审批的语义模型与术语表
+- 在守护进程上管理长时查询并跨设备续接会话
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `知识图谱` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L49: QueryPad points an AI at a folder of CSV/Parquet/JSON files (or a live Postgres, MySQL or SQLite database), profile
-> L133: `ask` runs an **agentic loop**: grounded in the inferred relationships and the semantic
+> L8: The unsolved problem is that **people and agents don't understand their data**: which tables exist, what each field 
+> L43: `noetaxis profile`, `discover`, `model`, `resolve`, `metric` and `eval engine` are the data intelligence of Phase 3
+> L73: The test `the_vertical_slice_runs_on_two_clients_against_postgres_and_a_local_dataset` in `crates/noetaxis-cli/test
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `68bf35baa760` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b9c557a64b79` · [字段定义](../../DATASET.md)*

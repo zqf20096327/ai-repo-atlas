@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · [官网](https://youtu.be/8OdnzZdUU-U) · 个人维护
 
-**本地优先的个人 LLM wiki：把文档整理成可阅读、可对话、带引证的知识库**
+**本地运行的 LLM Wiki 实现，兼作 RAG 护栏与验证试验台**
 
-在本机运行的个人 wiki 应用：摄取用户文档后由 LLM 生成互链的 Markdown wiki 页面，并支持围绕知识库聊天，每条回答附引用页与审计入口。基于 FastAPI、HTMX、SQLite/FTS5 与 pydantic-graph 构建，聊天分 Pre-retrieval、Agent with evidence check、No verification 三种模式，输出侧有句子与数字的证据校验；wiki 的每次变更记录为历史点，可回滚到先前状态。支持任意 OpenAI 兼容端点（本地或托管），搭配 Ollama 或 LM Studio 可全程本地运行。限制：摄取单次完成、关键词检索而非嵌入、不联网搜索。
+以本地 Web 应用形式实现 Karpathy 的 LLM Wiki 设想：LLM 把用户文档转写为互相链接的 Markdown wiki 页面，每句带来源引用，并以 git commit 记录每次变更、可回滚；内置 agent 完成摄取、检索与维护，自带 16 项 lint 检查与自动修复。另一用途是 RAG 试验台：在自建系统之前在自己的文档上试模型、输入/输出护栏、句子验证、token 计量与 LLM-as-judge 评测。FastAPI + SQLite（FTS5、sqlite-vec），模型可为任意 OpenAI 兼容端点，支持经 Ollama/LM Studio 全本地运行；服务器无鉴权，定位单机单人使用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 三种问答模式：预检索、带证据校验的 Agent、无校验流式输出
-- 每条回答可一键审计：流程路径、注入的段落、代码替换前的模型原文
-- 16 项 lint 检查与自动修复，wiki 变更历史可整体回滚（含搜索索引）
-- 兼作 RAG 测试台：护栏为具名工作流节点，支持模型切换对比与 LLM-as-judge 评测
+- 文档自动转写为带句级引用的 Markdown wiki，每次变更为 git commit
+- 输入/输出护栏、句子支持度验证与每答案审计页（含 OpenTelemetry span）
+- 关键词/向量/混合三种检索对比，向量检索默认关闭
+- 聊天、摄取、视觉模型分开配置，任意 OpenAI 兼容端点可即时切换
 
 ## 适用场景
 
-- 把自己的文档整理成可阅读、可追问的个人知识库
-- 在开发 RAG 系统前用样例文档快速验证护栏与模型选择
-- 需要数据不出本机的本地化文档问答场景
-- 对比不同模型在同一问题集上的回答、审计与 token 消耗
+- 把本地文档变成可问答、可追溯引用的知识库
+- 正式开发 RAG 系统前，在自己的文档上试模型与护栏
+- 对比不同模型在同一批问题上的回答、引用与 token 开销
+- 让 Claude Desktop 等 MCP 客户端通过可选 MCP 服务器查询 wiki
 
 ## 场景标签
 
-`知识库管理` `文档问答` `RAG` `模型评测` · 领域:评测与运维
+`模型评测` `RAG` `文档问答` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L14: A personal, local-first wiki that ingests your documents, builds a structured knowledge base, and lets you read and
-> L48: You give the application your documents. A large language model (LLM) reads each document and writes a wiki: a set 
-> L74: |**Model evaluation**|**Switching models is a setting, not a code change**: the Settings tab sets the chat, ingesti
+> L28: - **An implementation of Karpathy's LLM Wiki.** An LLM turns your documents into a wiki of interlinked Markdown pag
+> L54: **Prototype a RAG system before you build it.** Ingest a sample of your documents, choose a model and ask the quest
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fdd22a21ff82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `10981f6966d1` · [字段定义](../../DATASET.md)*

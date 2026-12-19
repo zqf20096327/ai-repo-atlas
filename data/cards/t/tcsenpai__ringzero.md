@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/tcsenpai/ringzero) · [官网](https://tcsenpai.github.io/ringzero-site/) · 个人维护
 
-**把语言模型与嵌入模型跑进 ring 0 内核的实验性操作系统**
+**将语言模型与嵌入模型运行在 ring 0 内核的实验性操作系统**
 
-一个直接启动于裸 x86-64（无 Linux 底层）的 Rust no_std 操作系统，在内核态运行两个模型：Qwen3.5 提供可通过 shell 对话、读写文件、运行程序的系统 agent，Qwen3-Embedding-0.6B 为系统提供语义记忆索引（笔记、文件、历史会话）。推理引擎为汇编编写的 llm.asm（Qwen3.5 扩展版），带工具调用语法约束、状态快照/undo、休眠恢复等机制。目前为实验性项目，仅在 QEMU/KVM 的 virtio 环境下运行，真机支持在路线图中。
+一个在裸 x86-64 上启动、无 Linux 底层的实验性操作系统：语言模型（Qwen3.5）与嵌入模型（Qwen3-Embedding-0.6B）作为内核一部分在 ring 0 运行。语言模型在 shell 中对话并调用内核工具读写文件、运行程序；嵌入模型为系统提供语义记忆，索引笔记、文件与历史会话。内核由 Rust no_std 编写，推理引擎为汇编实现的 llm.asm；程序经 WASI 沙箱在内核内 Wasmtime 上运行。当前为实验状态，在 QEMU/KVM 中运行，真机支持尚在路线图。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 语言模型与嵌入模型在 ring 0 内核态运行，共享同一推理引擎
-- 嵌入模型为文件与会话建立语义索引，跨重启保留记忆
-- 工具调用受语法约束，不确定的写操作先询问用户
-- 支持对话状态快照、/undo /redo 分支与休眠恢复
+- 两个 Qwen 模型在 ring 0 内核内经共享推理引擎运行
+- 嵌入模型建立语义记忆索引，跨重启持久化并可直接 /search 查询
+- 内核约束的工具调用：按 schema 过滤 token，零格式错误调用
+- Python/sqlite3/jq 等预编译程序在内核内 Wasmtime 上以 WASI 沙箱运行
 
 ## 适用场景
 
-- 体验以 AI 为内核组成部分的操作系统实验
-- 在 shell 中用自然语言管理文件与系统操作
-- 用语义搜索查找个人笔记与会话内容
+- 实验裸机内核内直接运行 LLM 的架构
+- 在不依赖 Linux 的情况下用自然语言操作文件与程序
+- 操作系统级的语义文件检索与持久化个人记忆
 
 ## 场景标签
 
-`语义搜索` `推理引擎` · 领域:知识与检索
+`推理引擎` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5:  An operating system where the AI is part of the kernel.
 > L14: ringzero boots on bare x86-64 (no Linux underneath) and runs two models in ring 0, next to the scheduler
 > L17: - a **language model** (Qwen3.5) that you talk to at the shell: it answers, reads and writes your files and
+> L19: - an **embedding model** (Qwen3-Embedding-0.6B) that gives the system a semantic memory: it indexes your
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `df532027bdf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e22be4c97b09` · [字段定义](../../DATASET.md)*

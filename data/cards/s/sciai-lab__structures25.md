@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · LGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/sciai-lab/structures25) · [官网](https://sciai-lab.github.io/structures25/) · 组织维护
 
-**机器学习无轨道 DFT：用等变图神经网络学习动能泛函**
+**用等变图神经网络的机器学习无轨道DFT 库**
 
-JACS 2025 论文 Stable and Accurate Orbital-Free Density Functional Theory Powered by Machine Learning 的配套代码。使用等变图神经网络从数据中学习动能泛函，从而实现无轨道密度泛函理论（OF-DFT）计算。支持两条路径：通过 PyPI 安装 mldft 包后用 mldft_setup 下载模型，对 xyz 文件运行推理（QM9 或 QMUGS 训练的模型）；或 clone 仓库用 uv sync 完成完整研究工作流，含数据生成、训练与密度优化，提供论文复现指南与文档构建。
+JACS 2025 论文《Stable and Accurate Orbital-Free Density Functional Theory Powered by Machine Learning》的官方代码库：通过等变图神经网络从数据中学习动能泛函，实现无轨道密度泛函理论（OF-DFT）计算。提供 PyPI 安装的推理路径（QM9 与 QMUGS 两个训练模型，输入 xyz 文件），以及基于 uv 的完整研究工作流安装，覆盖数据生成、训练与密度优化流程，并附论文结果复现指南与文档构建方式。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ JACS 2025 论文 Stable and Accurate Orbital-Free Density Functional Theory Powe
 
 ## 能力要点
 
-- 等变图神经网络学习动能泛函实现 OF-DFT 计算
-- PyPI 发布 mldft 包，含模型下载与 xyz 推理 CLI
-- 完整研究工作流：数据生成、训练、密度优化
-- 提供论文复现指南 REPLICATION_GUIDE.md
+- 等变图神经网络学习动能泛函，实现 OF-DFT 计算
+- PyPI 推理路径，提供 QM9 与 QMUGS 两个预训练模型
+- uv 安装的完整研究工作流：数据生成、训练、密度优化
+- 附带 REPLICATION_GUIDE.md 论文结果复现指南
 
 ## 适用场景
 
-- 对分子 xyz 文件做无轨道 DFT 能量/密度计算
-- 复现 JACS 2025 论文结果
-- 基于 QM9/QMUGS 数据重新训练或扩展动能泛函模型
+- 对 xyz 分子文件运行无轨道 DFT 推理
+- 复现论文中的 OF-DFT 计算结果
+- 在其上研究动能泛函的机器学习建模
 
 ## 场景标签
 
- · 领域:计算化学/科学计算
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L12: This repository contains the code used in our publication Stable and Accurate Orbital-Free Density Functional Theor
-> L104:     author = {Remme, Roman and Kaczun, Tobias and Ebert, Tim and Gehrig, Christof A. and Geng, Dominik and Gerhart
+> L13: This repository contains the code used in our publication Stable and Accurate Orbital-Free Density Functional Theor
+> L33: Run inference on xyz files using our model either trained on QM9 (`str25_qm9`) or QMUGS (`str25_qmugs`):
+> L36: mldft example.xyz --model str25_qm9
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e1de81a8022f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b524158ee56a` · [字段定义](../../DATASET.md)*

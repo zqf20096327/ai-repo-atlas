@@ -2,9 +2,9 @@
 
 ⭐ 26 · Elixir · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/elchemista/vettore) · [官网](https://hex.pm/packages/vettore) · 个人维护
 
-**面向 Elixir 开发者的向量检索工具包，ETS 存储 + Rust 加速**
+**Elixir 开发者的向量检索工具库，数据存 ETS、Rust 加速**
 
-以 ETS 为唯一权威存储的 Elixir 向量工具包，Rust(Rustler/NIF) 仅用于加速部分：SIMD/GPU 距离核、归一化、HNSW 图与 MUVERA 编码。功能包括精确 Flat 搜索、HNSW 近似搜索、Matryoshka 漏斗搜索、二值量化候选、混合候选管线重排、ColBERT 式多向量后期交互及 MUVERA 定长编码；可选通过 wgpu 使用 GPU，不依赖 Nx。集合归属创建进程，进程退出即回收；GPU top-k 上限 64，插入仅 insert-only，替换需先删除。
+面向 Elixir 系统的向量工具库：以 ETS 为规范存储、Rust NIF 仅加速计算。提供精确扁平检索、原生 HNSW 近似检索、Matryoshka 漏斗检索、二值量化候选检索、混合检索管线、ColBERT 式多向量后交互及 MUVERA 式降维编码，支持元数据过滤与快照。维度不限于 384/768，可选通过 wgpu 使用 GPU 执行。以 Hex 包发布，需在 mix.exs 中添加依赖。集合生命周期归属创建进程，进程退出即回收。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ETS 为权威存储，Rust 仅做 SIMD/GPU/HNSW 加速
-- 精确/近似/漏斗/量化/混合/多向量六类搜索路径
-- MUVERA 定长编码将多向量检索降为内积搜索
-- 可选 wgpu GPU 执行，不要求 Nx，兼容宿主提供的 Nx 张量
+- ETS 为规范存储，记录可从 Elixir 直接查看与检查
+- 多种检索路径：flat/HNSW/funnel/quantized/hybrid/multi-vector
+- 可选 wgpu GPU 执行，GPU top-k 上限 64
+- 支持 list、f32 二进制、Nx 张量的向量转换与均值池化
 
 ## 适用场景
 
-- 在 Elixir/BEAM 应用内做嵌入向量检索与 RAG 召回
-- ColBERT 式多向量（token/page 向量）检索
-- Matryoshka 嵌入的漏斗式低成本候选筛选
+- 在 Elixir 应用中为 RAG 构建向量检索层
+- 对中等规模集合做 HNSW 近似检索与精确重排
+- ColBERT 式 token 级多向量检索
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Vettore is a small vector toolkit for Elixir that keeps your data in ETS and
-> L32: - ETS-backed collections
+> L20: Vettore is a small vector toolkit for Elixir that keeps your data in ETS and
+> L21: uses Rust only where it helps: SIMD/GPU distance kernels, normalization, HNSW
+> L49: - ETS-backed collections
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `81a1d3b438fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `573705bbd869` · [字段定义](../../DATASET.md)*

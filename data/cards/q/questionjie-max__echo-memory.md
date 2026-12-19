@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/questionjie-max/echo-memory) · [官网](https://github.com/questionjie-max/echo-memory/releases/latest) · 个人维护 · 中文 README
 
-**macOS 本地个人记忆库：把录音、文档与 AI 对话转为可复用记忆**
+**macOS 本地优先的个人记忆系统：把录音与文档变成可溯源记忆**
 
-面向个人用户的本地优先 macOS 应用：采集应用内录音、音频文件、Markdown/TXT/DOCX 文档、ChatGPT/Claude 导出及 Claude Code/Codex 本地会话，统一进入 SQLite 本地库。转录用嵌入式 Whisper 或本地 whisper.cpp，分析用本地 Ollama 模型（可选经单独授权接入 OpenAI 兼容云服务），结论逐字比对转录稿、不匹配即丢弃，可回溯时间戳证据；跨记录记忆版本化并需用户确认后，经默认关闭、只读的本地 stdio MCP 服务器暴露给授权 AI 工具。无 Windows/移动端、无云同步、不录系统输出音频。
+基于 Tauri（React 前端 + Rust 后端）的 macOS 应用，将麦克风/系统音频、导入的音频与文档、AI 对话导出（ChatGPT/Claude）统一进入本地 SQLite 库；用 SenseVoice 或 Whisper 本地转录，默认用本地 Ollama 分析，生成带时间戳的摘要、决策与行动项；通过全文+向量检索返回逐字核对过的引用，并经只读 MCP 服务器向授权 AI 工具暴露已确认的记忆。三方处理默认关闭，凭据存于 macOS Keychain。仅支持 macOS Apple Silicon、单设备单用户。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 录音/文档/AI 对话三类来源统一入库，本地 Whisper + Ollama 完成转录与分析
-- 结论逐字比对转录稿、不匹配即丢弃，全部证据可回溯原文与时间戳
-- 记忆版本化、需用户确认后经只读本地 MCP 暴露（get_my_context 等工具）
-- API key 存 macOS Keychain，第三方上传需服务层强制的独立授权
+- 手机/录音笔/相机音频与文档、AI 对话导出统一入本地库
+- SenseVoice/Whisper 本地转录，分块断点续转
+- 引用逐字与原文核对，不符不展示
+- 只读 MCP 服务器（默认关闭，stdio 本地运行）向 agent 提供记忆
 
 ## 适用场景
 
-- 把会议、访谈、语音备忘录整理成可检索、可溯源的个人知识库
-- 让 Claude Code 等 AI 工具通过 MCP 读取我已确认的个人上下文
-- 将 ChatGPT/Claude 对话导出归档为可检索、可问答的记录
+- 把会议和访谈录音沉淀为可检索、可引用的笔记与知识库
+- 让本地 AI 工具通过 MCP 读取我的项目上下文和行动项
+- 追踪自己对某一话题的看法如何随证据变化
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` `文档问答` · 领域:Agent 开发
+`知识库管理` `语音识别` `向量数据库` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17: Transcription and analysis run entirely on your machine (Whisper + Ollama — no cloud, no per-minute caps), every co
-> L82: - Uses local Ollama models for summaries, key points, decisions, action items, and open questions. A per-record sup
-> L146: The current MCP server is local stdio, disabled by default, and read-only. It can search records, retrieve bounded
+> L31: - **Understand**: transcribe locally with SenseVoice for Chinese or Whisper for multilingual audio, and analyze wit
+> L34: - **Retrieve with evidence**: search across recordings, documents, and confirmed memories with full-text and vector
+> L36: - **Let agents use it**: a local, read-only MCP server gives authorized AI tools access to records, project context
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `201d0552427d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0b65568236e6` · [字段定义](../../DATASET.md)*

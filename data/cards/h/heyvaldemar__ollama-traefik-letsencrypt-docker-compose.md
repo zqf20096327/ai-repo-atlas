@@ -2,9 +2,9 @@
 
 ⭐ 26 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/heyvaldemar/ollama-traefik-letsencrypt-docker-compose) · [官网](https://www.heyvaldemar.com) · 个人维护
 
-**Ollama+Open WebUI+Traefik 的 Docker Compose 部署模板**
+**一键部署 Ollama+Open WebUI+Traefik 的 Docker Compose 模板**
 
-面向想在自有 Linux 服务器上部署本地 LLM 服务的运维者/开发者的 Docker Compose 编排模板：整合 Ollama（0.40.11，首次启动按配置列表自动拉取模型）、Open WebUI（0.12 多用户聊天界面）与 Traefik v3（Let's Encrypt 自动证书、HTTP→HTTPS 重定向）。默认不暴露 Ollama API 端口，可选用 basic auth 经 HTTPS 对外开放。上游镜像按 sha256 digest 固定，CI 每次推送验证部署，提供 update.sh 无人值守更新与 Sigstore 签名的发布产物。需自备域名与 DNS 解析，默认模型下载约 12 GB。
+以部署模板形式编排三个上游镜像：Ollama 推理运行时、Open WebUI 多用户聊天界面、Traefik 反向代理，通过 Let's Encrypt 自动签发并续期 TLS 证书。首次启动按可配置列表自动下载模型，凭据经 .env 注入；镜像按 sha256 digest 锁定，CI 每次推送做部署验证并每周检查版本新鲜度，发布产物带 Sigstore 签名与 SLSA 出处。2.0 起默认不在主机端口暴露 Ollama API。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 三个上游镜像按 tag@sha256 digest 固定，CI 每日检查 pin 新鲜度
-- Let's Encrypt TLS-ALPN 自动签发与续期，Ollama API 默认不占主机端口
-- OLLAMA_INSTALL_MODELS 配置列表在首次启动自动安装模型
-- 发布产物带 Sigstore 无密钥签名与 SLSA 构建来源证明
+- Traefik 内置 ACME 自动签发 Let's Encrypt 证书
+- 三个上游镜像按 sha256 digest 锁定，CI 验证部署
+- Ollama API 默认不占主机端口，外露时走 basic auth
+- 发布资产附带 Sigstore 签名与 SLSA 构建出处
 
 ## 适用场景
 
-- 在自有服务器上搭建不依赖云 API 的私有聊天服务
-- 为开发提供带 basic auth 的 LLM HTTPS API 后端
-- 一台 GPU 机器通过 Open WebUI 账号供多人使用
+- 在自己的服务器上搭建私有对话服务，数据不出本地
+- 给开发团队提供带密码保护的 LLM API 后端
+- 一台 GPU 机器供多名团队成员通过账号使用
+- 用 docker exec 拉取模型做对比评估
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `462296a56585` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dc987f6f3e0d` · [字段定义](../../DATASET.md)*

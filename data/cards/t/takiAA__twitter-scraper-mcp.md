@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/takiAA/twitter-scraper-mcp) · 个人维护 · 中文 README
 
-**让 MCP agent 通过本地 X 会话做搜索与推文读取的服务器**
+**让 MCP agent 检索 X/Twitter 数据的本地 server**
 
-非官方的 Twitter/X MCP 服务器，供 AI agent 接入 X 数据：基于本地 twscrape 会话提供搜索、用户时间线、会话串、资料、书签/列表等 27 个已注册工具，Cookie 存于本机 SQLite 数据库，无需开发者 API key；另有无需会话的公开推文 oEmbed 查询，以及默认关闭、需显式开启的发帖/删帖写入。会话读写不保证全部工具经过实机验证，1.1.0 版本未发布。以源码方式安装（Node 22.19+/Python 3.11+），支持 Docker 运行。
+基于 Node 与 twscrape 的 MCP stdio server，向 agent 提供 27 个工具：搜索推文、读取用户时间线、会话线程、用户资料、列表/社区内容，以及显式开启的纯文本发帖与删除。会话 cookie 存于本地 SQLite，读与写均不需开发者 API key；公开单条推文走 oEmbed 免登录。写操作默认关闭、不自动重试。README 声明 1.1.0 未发布，部分工具未经验证，仓库目前仅支持源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于本地浏览器会话（twscrape）的搜索/时间线/会话串读取，无需开发者 API key
-- 默认 getTweet 走公开 oEmbed，无会话无 Python 即可查单条推文
-- 写入默认关闭，需三个环境变量显式开启且不自动重试
-- 返回 JSON 与 MCP structuredContent，含来源标签、partial/error 状态与分页 token
+- 27 个工具覆盖搜索、时间线、线程、资料、列表与社区
+- 会话 cookie 存本地 SQLite，读取无需开发者 API key
+- 写操作默认关闭，需显式开启且不自动重试
+- 提供 nextToken 分页与结构化 MCP 输出
 
 ## 适用场景
 
-- 让 MCP agent 搜索 X 上的话题并返回带来源的结构化结果
-- 读取某账号最新推文或某条会话串用于研究分析
-- 在受信任的客户端中经显式授权发布/删除纯文本推文
+- 让 agent 检索并汇总 X 上的最新讨论
+- 读取指定用户的近期推文与线程做研究
+- 经授权后由 agent 代发或删除纯文本推文
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L13: Connect an MCP agent to X search, recent user posts, conversations and profiles through twscrape. Keep your session
-> L68: Add this stdio server to your MCP client's configuration, replacing the path:
-> L73:     "twitter": {
+> L79: Start `node` directly so npm banners do not enter the protocol stream. No HTTP port or background daemon is needed.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b544b9b580c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fe7f1562ccf7` · [字段定义](../../DATASET.md)*

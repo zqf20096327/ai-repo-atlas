@@ -2,9 +2,9 @@
 
 ⭐ 25 · Clojure · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/replikativ/muschel) · [官网](https://simm.is) · 组织维护
 
-**为 LLM agent 沙箱化执行 bash 的 Clojure(Script) 解释器库**
+**为 LLM agent 提供带权限控制与沙箱的 bash 解释执行库**
 
-Clojure(Script) 库，将 bash/POSIX shell 源码解析为结构化 AST，按 allow/deny permit 策略做解析期与运行期双重检查，再经可插拔 host（JVM、babashka、Node.js、浏览器虚拟文件系统）执行。面向需要让 agent 输出 shell 命令又不放开系统权限的场景：FS 协议做容器化路径限制，BuiltinHost 仅放行注册命令，可选 bubblewrap 外层沙箱与资源预算/追踪，并支持多轮 session 与 bash→Clojure 转译。限制：部分运行时跳过 DiskFS，SandboxedHost 仅 JVM/Linux。
+muschel 是一个 Clojure(Script) 库，将 bash/POSIX shell 源码解析为结构化 AST，按 allow/deny 的 permit 规则门控每个副作用，再经可插拔宿主（JVM、babashka、Node.js、浏览器虚拟 FS）执行。安全机制分四层：FS 协议、内建命令宿主、解析时+运行时双重 permit 检查、可选的 Linux bubblewrap 沙箱宿主，另支持资源预算中断与调用追踪。面向构建 LLM agent shell 的开发者，agent 可自然输出 bash 而不获得完整系统权限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Clojure(Script) 库，将 bash/POSIX shell 源码解析为结构化 AST，按 al
 
 ## 能力要点
 
-- bash 解析为 AST 并经 permit 解析期+运行期双重门控
-- 四种运行时：JVM / babashka / Node.js / 浏览器（虚拟 FS、无 spawn）
-- FS 协议 + BuiltinHost + 可选 bubblewrap 沙箱与资源预算、追踪
-- 支持多轮 session 与 bash 到 Clojure 的转译（muschel.emit/translate）
+- 解析真实 bash 为 AST，支持 heredoc、$() 替换、动态分发等门控
+- permit 在解析时与运行时双重检查，规则为数据形式（多种匹配器）
+- 四类运行时：JVM、babashka、Node.js、浏览器（纯虚拟 FS，无 spawn）
+- 可选 Linux bubblewrap 沙箱与 systemd-run 资源上限
 
 ## 适用场景
 
-- 让 LLM agent 生成的 bash 在受控沙箱中执行而不暴露真实系统
-- 在浏览器内用虚拟文件系统运行 shell 命令做教学或演示
-- 对 agent shell 调用做细粒度 allow/deny 策略与审计追踪
+- 为 LLM agent 提供受控的 shell 执行环境
+- 替代简单的 argv 白名单工具调用方案
+- 在浏览器内以虚拟文件系统运行 agent 的 shell 命令
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Clojure(Script) 库，将 bash/POSIX shell 源码解析为结构化 AST，按 al
 
 ## 证据(README 行号)
 
-> L7: **muschel** — German for *shell* (the bivalve). A Clojure(Script) library
 > L13: Built for LLM agent shells: agents emit bash naturally, and muschel lets
+> L27: gate every effect through a permit, and execute through a host you
+> L260: Full walkthrough including a worked LLM-agent integration is in
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `27cc3241459c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2f1f44363e42` · [字段定义](../../DATASET.md)*

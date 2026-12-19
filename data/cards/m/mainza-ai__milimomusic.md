@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mainza-ai/milimomusic) · 个人维护
 
-**开源 AI 音乐生成与多轨 DAW 工作站，面向创作者**
+**开源 AI 音乐生成与多轨 DAW 平台：文字生歌、转谱、分轨制作**
 
-Milimo Music 是基于 FastAPI + React 19 的开源 AI 音乐生成平台与数字音频工作站（DAW）。以 MiniMax Music 3 为默认生成引擎（Apple Silicon MLX 原生推理），提供多轨编曲、钢琴卷帘 MIDI 编辑、MusicXML 曲谱、BS-Roformer 6 轨分离、神经转录（MuScriptor/YourMT3）、歌词强制对齐与卡拉OK、翻唱合成（MuLaCover 3B）与歌声转换。多智能体创作小组负责作词与风格管理，支持 OpenAI/Gemini/Ollama 等多 LLM 提供商。限制：真实神经生成需 Apple Silicon（MLX），Windows/Linux 上生成用占位合成。
+Milimo Music 是一个开源 AI 音乐生成平台与数字音频工作站（DAW），基于 MiniMax Music 3 引擎将自然语言提示与结构化歌词转化为母带级立体声曲目，并提供复调 MIDI 转录、Grand Staff 乐谱、神经分轨（BS-Roformer）、卡拉OK对齐与歌声转换工具。技术栈为 FastAPI + React 19，核心神经推理原生运行于 Apple Silicon MLX；Windows/Linux 下 DAW 功能完整但生成退化为标注的占位合成。安装方式包括 Docker、pip 与源码。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@ Milimo Music 是基于 FastAPI + React 19 的开源 AI 音乐生成平台与数�
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MiniMax Music 3 默认引擎，Apple Silicon MLX 原生推理
-- BS-Roformer 6 轨神经分离与 MuScriptor 复音转录导出 MIDI/MusicXML
-- 五智能体创作小组（World-Builder/Songwriter/Stylist 等）多 LLM 接入
-- 6 模式 Web Audio DAW：编曲、钢琴卷帘、曲谱、混音、卡拉OK
+- MiniMax Music 3 引擎在 Apple Silicon 上以 MLX 权重本地推理
+- BS-Roformer 6 分轨神经分离与 MuScriptor 复调多乐器转录
+- 6 模式 Web Audio DAW：编曲时间线、Piano Roll、MusicXML 乐谱、混音台
+- 五 Agent 创作团队（World-Builder/Songwriter/Stylist 等）与多 LLM 提供方接入
 
 ## 适用场景
 
-- 用自然语言提示词和结构化歌词生成母带级立体声曲目
-- 把生成的音频分离为分轨并导出 MIDI 到 Logic/Ableton 等 DAW
-- 制作翻唱/混音并导出对齐歌词字幕（.lrc/.srt）
+- 用文字提示生成完整编曲并导出 MIDI/MusicXML/音频
+- 把现有音频分离成 6 条乐器轨并转成乐谱
+- 制作翻唱与 remix（MuLaCover 引擎）
+- 歌曲卡拉OK字幕与歌词逐词对齐导出
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+ · 领域:音乐/AI 音频创作工具
 
 ## 证据(README 行号)
 
 > L29: **Milimo Music** is an open-source AI music generation platform and digital audio workstation (DAW). It bridges the
-> L34:     B --> C["🎼 MiniMax Music 3 Engine"]
 > L110: - **MiniMax Music 3 Default Engine**: Conditioned on structured multi-section captions (`[Intro]`, `[Verse]`, `[Ch
+> L130: - **Multi-Provider LLM Integration**: Native support for **OpenCode Zen (DeepSeek v4 Flash)** as the default runti
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `bdd403e72d7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `1043e59fa706` · [字段定义](../../DATASET.md)*

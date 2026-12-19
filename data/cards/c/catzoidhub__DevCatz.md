@@ -1,10 +1,10 @@
 # catzoidhub/DevCatz
 
-⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/catzoidhub/DevCatz) · [官网](https://catzoid.com/devcatz) · 个人维护
+⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/catzoidhub/DevCatz) · [官网](https://catzoid.com/devcatz) · 组织维护
 
-**macOS/Windows/Linux 本地开发环境应用：自动识别技术栈并一站管理**
+**给 Web 开发者的本地开发环境：一键运行站点并配好服务**
 
-面向开发者的本地开发环境桌面应用：拖入项目文件夹后自动检测技术栈（PHP、Node/Bun、Python、Ruby、Go、Rust 及 Laravel/Next.js/Django 等框架），为每个站点提供 https://*.localhost 可信证书域名，并集成运行时版本管理、多种数据库与存储（MySQL、PostgreSQL、Redis、MongoDB、Elasticsearch 等）、邮件捕获、隧道与 Docker 文件生成。AI 为可选功能：自带 provider 接入（Claude、OpenAI、Gemini、Ollama）且默认关闭，用于 Git AI 提交信息等。macOS 应用经 Apple 签名公证，Windows/Linux 包暂未签名。
+跨 macOS/Windows/Linux 的桌面本地开发环境：放入项目文件夹后自动识别技术栈与框架（PHP/Node/Bun/Python/Ruby/Go/Rust，Laravel/Next.js/Django 等），为每个站点提供浏览器信任的 https://*.localhost 证书，并按需安装运行时与数据库、对象存储、搜索引擎、邮件捕获、隧道、Docker 等。AI 功能为可选项：自带 provider（Claude/OpenAI/Gemini/Ollama），默认关闭；另可通过 MCatzP 以 267 个工具控制应用。安装提供 DMG/Homebrew、Windows 安装包、Linux AppImage/deb 及源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动检测项目技术栈并按站点分配 https://*.localhost 可信证书
-- 集成多运行时版本与 MySQL/PostgreSQL/Redis/MongoDB/Elasticsearch 等服务
-- Docker 文件由技术栈自动生成，含日志、.env 编辑与数据库迁移管理
-- AI 为可选自带 provider 功能，默认关闭
+- 自动检测项目栈并分配独立 https://*.localhost 与受信证书
+- 支持多运行时版本安装及 MySQL/PostgreSQL/Redis/MinIO 等服务编排
+- 兼容多种 Docker 引擎（DoCatz/OrbStack/Colima/Podman 等）
+- 可选 AI：自带 provider，AI 助手可通过 267 个工具操作应用
 
 ## 适用场景
 
-- 在一个应用里管理多个本地站点及各自依赖的运行时和服务
-- 为本地站点提供浏览器信任的 https://*.localhost 域名
-- 通过邮件捕获、隧道等功能完成本地调试与对外预览
+- 本地一站起跑 PHP/Node/Python 等 Web 项目而不用手动配环境
+- 为每个项目配套数据库、存储、搜索与邮件捕获服务
+- 通过隧道把本地站点分享给他人访问
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: A local development environment for macOS, Windows and Linux. Drop a project folder in and DevCatz works out its st
-> L22: - **AI, optional** — bring your own provider (Claude, OpenAI, Gemini, Ollama …); off until you switch it on.
+> L13: A local development environment for macOS (Apple silicon and Intel), Windows 10 / 11 and Linux. Drop a project fold
+> L26: - **AI, optional** — bring your own provider (Claude, OpenAI, Gemini, Ollama …); off until you switch it on. With M
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `956d039d1241` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a91935500018` · [字段定义](../../DATASET.md)*

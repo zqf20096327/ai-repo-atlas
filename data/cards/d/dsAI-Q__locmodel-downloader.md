@@ -2,9 +2,9 @@
 
 ⭐ 27 · C# · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dsAI-Q/locmodel-downloader) · 个人维护 · 中文 README
 
-**给 LocModel 等本地模型运行器用的三站模型下载器（Windows）**
+**给 LocModel 等本地模型运行器下载模型的 Windows 工具**
 
-Windows 下的模型下载工具，从 HuggingFace、魔搭 ModelScope、Civitai 三站下载模型文件，全部经 aria2c 多线程下载，支持断点续传、批量队列、粘链接自动识别来源、下载后大小/sha256 校验、接管 LocModel 未完成的 .part 文件。勾选 .gguf 时自动带上 mmproj 与多分片，图片/视频模型按「主体+文本编码器+VAE」配方一次下齐。便携解压即用，无需管理员权限；也支持命令行自检与源码构建。
+Windows 桌面模型下载工具，从 HuggingFace、ModelScope、Civitai 三个站点获取模型文件，下载统一走 aria2c 多线程引擎。支持粘贴链接自动识别来源、批量队列混排、断点续传、下载后按文件大小或 sha256 校验；勾选 .gguf 主体时自动附带 mmproj 与分片，图片/视频模型按「主体+文本编码器+VAE」配方下齐并放入 LocModel 目录。便携解压即用，也可从源码 build.cmd 构建单文件 C# 程序。限制包括 260 字符路径上限、仅 64 位系统、令牌经 aria2 命令行可见等。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Windows 下的模型下载工具，从 HuggingFace、魔搭 ModelScope、Civitai
 
 ## 能力要点
 
-- HuggingFace / ModelScope / Civitai 三来源混队下载，粘链接自动识别来源
-- aria2c 多线程、断点续传、批量队列与下载后 sha256 校验
-- 自动配齐 .gguf 的 mmproj 与分片；图片/视频模型三件套配方下载
-- 便携解压即用，可自动下载安装 aria2c 引擎
+- HuggingFace / 魔塔 ModelScope / Civitai 三来源混合批量队列下载
+- aria2c 多线程、断点续传、下载后 sha256 校验并删除坏文件重下
+- 粘链接自动识别来源，.gguf 自动带 mmproj 与多分片
+- 支持接管 LocModel 未完成的 .part 下载并从源码单文件构建
 
 ## 适用场景
 
-- 为 LocModel 批量下载 LLM 与图片/视频模型
-- 从 Civitai 或 HF 镜像下载模型并校验文件完整性
-- 接管 LocModel 未完成的 .part 半成品下载
+- 为本地模型运行器批量下载 GGUF 大模型并自动补齐分片
+- 从 Civitai 一次下齐图片/视频模型的三件套文件
+- 校验已下载模型文件的完整性
+- 国内网络下通过魔塔与镜像源下载 HuggingFace 模型
 
 ## 场景标签
 
- · 领域:LLM基础设施/模型获取工具
+ · 领域:AI基础设施/模型获取工具
 
 ## 证据(README 行号)
 
 > L3: 给 LocModel 这类本地模型运行器配的模型下载工具（Windows）。可以同时从 **HuggingFace、魔塔 ModelScope、C站 Civitai** 三站下载，全部走 `aria2c` 多线程，支持断点续传、批量
-> L21: - **不只给 LocModel 用**：主界面可以勾选任意文件；队列里 `repo :: *` 下载整个仓库（不限扩展名），ComfyUI 等工具的模型也能用它下；下载目录可改成任意路径
-> L30: - .NET Framework 4.x（系统自带，不用装）
+> L22: - **不只给 LocModel 用**：主界面可以勾选任意文件；队列里 `repo :: *` 下载整个仓库（不限扩展名），ComfyUI 等工具的模型也能用它下；下载目录可改成任意路径
+> L32: - `aria2c.exe` 下载引擎：便携包已内置；用单文件版时程序会问你要不要自动下载安装（约 2.4 MB）
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `dfdc45329407` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5c8e8e9e2fe8` · [字段定义](../../DATASET.md)*

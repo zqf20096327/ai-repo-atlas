@@ -1,16 +1,16 @@
 # Brain2k-0005/Lumeo
 
-⭐ 26 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Brain2k-0005/Lumeo) · [官网](https://lumeo.nativ.sh/) · 个人维护
+⭐ 26 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Brain2k-0005/Lumeo) · [官网](https://lumeo.nativ.sh/) · 组织维护
 
-**shadcn 风格的 Blazor 无障碍 UI 组件库（169 个组件）**
+**给 .NET Blazor 开发者的 shadcn 风格 UI 组件库**
 
-面向 Blazor WASM/Server 开发者的 MIT 许可 UI 组件库，提供 169 个组件：DataGrid、Scheduler、Gantt、30+ ECharts 图表、表单源生成器、8 主题与暗色模式、14 语言含 RTL、触摸手势等。采用核心包+可选卫星包的 NuGet 分发模型，另提供 Lumeo.Cli 将组件源码 vendor 到自己仓库（lumeo eject 可完全脱离 NuGet）。AI 相关部分：PromptInput/StreamingText 等 AI 聊天原语组件，以及为 LLM 代码生成服务的 MCP server（13 个工具）和 Agent Skill。需 .NET 8+，9,100+ 测试。
+面向 Blazor WASM 与 Server 应用的组件库：提供 196 个组件，覆盖布局、表单、数据表格、图表（ECharts 后端）、调度器、甘特图、流程画布等类别，含 14 种语言本地化、RTL、8 套主题与暗色模式。AI 相关部分为 PromptInput、StreamingText、AgentMessageList 等 UI 组件原语，以及供 LLM 代码生成读取组件 schema 的 MCP server 和 Agent Skill 安装包。通过 NuGet 安装，或用 CLI 将组件源码拷贝进自有仓库定制；MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 169 个组件，支持 NuGet 引用或 CLI 源码 vendor 两种使用方式
-- AI 聊天原语组件：PromptInput、StreamingText、AgentMessageList、ToolCallCard、ReasoningDisplay
-- @lumeo-ui/mcp-server 提供 13 个工具辅助 LLM 生成正确的 Lumeo 标记
-- 9,100+ 测试、14 语言 + RTL、WCAG 2.5.5 44×44px 触控目标
+- 196 个可访问组件，支持 Blazor WASM 与 Server
+- AI 组件原语：PromptInput、StreamingText、AgentMessageList、ToolCallCard、ReasoningDisplay
+- MCP server 提供 13 个工具（组件 schema、示例、markup 校验等）供 LLM 代码生成使用
+- shadcn 式 CLI（lumeo add/eject）可将组件源码拷贝进自有仓库
 
 ## 适用场景
 
-- 在 Blazor 项目中搭建带 DataGrid/图表/Scheduler 的管理界面
-- 快速构建 AI 聊天类界面的流式输出与消息列表
-- 通过 CLI 把组件源码复制进项目做深度定制
+- 为 Blazor 企业应用搭建表单、表格、图表等界面
+- 构建带流式输出与 Agent 消息列表的 AI 聊天界面
+- 配置 MCP server 让 AI 编码工具生成正确的 Lumeo 标记
 
 ## 场景标签
 
- · 领域:前端开发/UI 组件
+ · 领域:软件开发/UI 组件库
 
 ## 证据(README 行号)
 
-> L3: **169 accessible Blazor components, AI-ready, motion-integrated, shadcn-inspired.**
+> L3: **196 accessible Blazor components, AI-ready, motion-integrated, shadcn-inspired.**
 > L34: - **AI primitives** — `PromptInput`, `StreamingText`, `AgentMessageList`, `ToolCallCard`, `ReasoningDisplay`
+> L124: Give Claude, ChatGPT, Copilot, or Cursor the schemas + examples they need to write correct Lumeo markup. 13 tools:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2b44ba5986b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `719fa00812ee` · [字段定义](../../DATASET.md)*

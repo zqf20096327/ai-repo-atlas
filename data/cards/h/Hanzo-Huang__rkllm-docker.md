@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Hanzo-Huang/rkllm-docker) · 个人维护
 
-**在 Rockchip NPU 上用 Docker 一条命令运行 RKLLM 模型的个人测试床**
+**在 Docker 中一键运行 RKLLM 模型的 Rockchip NPU 推理镜像集**
 
-面向 RK3576/RK3588 ARM64 设备的 Docker 镜像集合：把 RKLLM 运行时、RKNN Toolkit Lite、设备初始化与 FastAPI 服务打包进 linux/arm64 镜像，运行预转换的 .rkllm LLM/VLM 模型，通过 OpenAI 兼容与 Ollama 兼容 HTTP API 提供服务，支持流式输出与终端交互聊天。模型转换需先用 Rockchip RKLLM 工具链完成。作者声明这是个人测试项目而非稳定发布，预期存在缺陷与破坏性变更；镜像不支持 x86-64/macOS/Windows 主机的 NPU 推理。
+将 Rockchip RKLLM 运行时、RKNN Toolkit Lite、设备设置与 FastAPI 服务器打包为 linux/arm64 镜像，通过一条 docker 命令在 RK3576/RK3588 设备上运行预转换的 .rkllm/.rknn 模型，提供 OpenAI 兼容与 Ollama 兼容 HTTP API、流式响应、终端交互聊天与 SHA-256 校验。内置十余个 LLM 与 VLM 模型镜像，支持挂载自定义模型。README 自述为个人测试项目，非稳定发布或完整平台，存在 bug、API 兼容缺口与破坏性变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- RK3576/RK3588 两平台多模型多量化档位的预构建镜像
-- OpenAI 兼容与 Ollama 兼容两套 HTTP API，支持流式输出
-- 模型免装镜像支持挂载自有 .rkllm/.rknn 文件运行自定义模型
-- thinking 输出分离、SHA-256 校验与 RK3576 基准数据
+- 单条 docker 命令运行预转换 RKLLM 模型，内置十余个 LLM/VLM 模型镜像
+- OpenAI 兼容与 Ollama 兼容 HTTP API，支持流式响应与交互式终端聊天
+- 支持挂载自定义 .rkllm/.rknn 模型文件（MODEL_KIND 区分 llm/vlm）
+- 模型镜像按平台与量化格式打标签，记录转换所用 RKLLM Toolkit 版本
 
 ## 适用场景
 
-- 在 RK3576/RK3588 开发板上一条 Docker 命令跑本地 LLM/VLM 推理
-- 对比不同模型与量化方案在 Rockchip NPU 上的表现
-- 用 OpenAI/Ollama 兼容接口把板端模型接入现有客户端
+- 在 RK3576/RK3588 开发板上通过 OpenAI 兼容 API 提供 LLM 服务
+- 对比不同模型与量化格式在 Rockchip NPU 上的表现
+- 复现 NPU 推理实验环境
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L9: RKLLM Docker packages the Rockchip RKLLM runtime, RKNN Toolkit Lite, device setup, and a FastAPI server into `linux/
+> L21: Run pre-converted RKLLM models on Rockchip NPUs in reproducible ARM64
 > L28: - LLM images with OpenAI-compatible and Ollama-compatible APIs
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8b08d2870d22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `49462793747e` · [字段定义](../../DATASET.md)*

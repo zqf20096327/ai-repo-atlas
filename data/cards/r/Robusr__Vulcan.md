@@ -1,10 +1,10 @@
 # Robusr/Vulcan
 
-⭐ 26 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Robusr/Vulcan) · [官网](https://robusr.github.io/Vulcan/) · 个人维护 · 中文 README
+⭐ 26 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Robusr/Vulcan) · [官网](https://robusr.github.io/Vulcan/) · 组织维护 · 中文 README
 
-**SolidWorks AI 插件：自然语言生成可编辑参数化特征**
+**SolidWorks 用户：一句自然语言生成可编辑参数化特征树**
 
-由 C#/.NET 4.8 客户端（SolidWorks 2025 插件）与 Python/Flask 服务端组成的 AI 建模工具：用户在插件面板输入中/英/法文请求，服务端拼接版本化的 SolidWorks 领域提示词并调用任意 OpenAI 兼容端点，模型返回类型化 JSON 特征树，客户端通过 SolidWorks COM API（FeatureExtrusion3/FeatureCut4）执行，生成可编辑的原生特征而非网格或脚本。支持圆/矩形/多边形/椭圆/槽五种轮廓与四角通孔启发式；当前草图归一化到前视基准面，通用平面路由在路线图中。密钥保存在服务端，服务端可本地、Docker 或隧道部署。
+Vulcan 是一个 SolidWorks AI 插件，将工程语句转换为可在 SolidWorks 中编辑的原生参数化特征。架构分三部分：C#/WPF 客户端以 add-in 形式注册到 SolidWorks 2025，Python/Flask 服务器组装领域提示词并调用 OpenAI 兼容端点，LLM 返回带类型的 JSON 特征树而非代码；客户端校验、预览、经人工确认后通过 COM API 执行原生特征。模型输出不直接执行代码，文档操作需人工确认。仅客户端需 Windows，服务器可本地/Docker/隧道部署。许可证 GPLv3。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- LLM 输出类型化 JSON 特征树，C# 客户端确定性执行，无 exec()
-- 支持任意 OpenAI 兼容端点（DeepSeek/Qwen/Ollama/vLLM 等）
-- 生成可编辑的原生 SolidWorks 特征（拉伸/切除）
-- COM 失败时键盘驱动回退到原生特征面板
+- LLM 返回类型化 JSON 特征树，C# 客户端确定性执行原生 SolidWorks 特征
+- 双门控机制：schema 校验 + 人工确认，模型从不执行代码
+- 支持拉伸、切除、旋转、钣金、配置族、工程视图与装配插入等特征类型
+- 运行时验证：捕获实体数、包围盒、体积与 BMP 快照，支持 50 次运行历史回滚
 
 ## 适用场景
 
-- 用一句话让 SolidWorks 生成带孔底板等参数化零件
-- 减少重复的草图-拉伸-打孔点击操作流程
-- 通过 REST API 服务端做批量的提示词到特征树生成
+- 用一句话生成带孔安装板等参数化零件
+- 在预览窗口迭代修改已有特征树并回滚
+- 多语言（中英法）提示词驱动 SolidWorks 建模
 
 ## 场景标签
 
- · 领域:CAD/AI 应用
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  Natural language in. Parametric SolidWorks geometry out.
-> L50: 2. **The model fills a schema.** The server prepends a versioned SolidWorks domain prompt and calls any OpenAI-comp
-> L51: 3. **The add-in builds it.** The C# client deserializes the tree, draws sketches, and calls the SolidWorks COM API.
+> L6:  An AI add-in that turns a plain engineering request into editable SolidWorks features.
+> L69: 2. **The model fills a schema.** The server prepends a versioned SolidWorks domain prompt and calls any OpenAI-comp
+> L131: |Model|OpenAI-compatible API or Anthropic Messages API|JSON feature tree generation|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `03bf0074cd89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `804ae4091b42` · [字段定义](../../DATASET.md)*

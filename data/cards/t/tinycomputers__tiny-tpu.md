@@ -2,15 +2,15 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
 
-**可在浏览器观看运行的 4×4 脉动阵列 TPU RTL 可视化**
+**浏览器中可视化运行的 4×4 脉动阵列 TPU 硬件教学工具**
 
-用 SystemVerilog 实现的可综合 4×4 权重驻留脉动阵列，计算 int8 矩阵乘法（14 时钟周期）。通过 Verilator 编译为周期精确 C++，再经 Emscripten 编译为 WebAssembly，在浏览器中逐周期执行真实 RTL 并可视化每个 PE、激活与部分和，前端不做任何数学重实现。RTL 输出经 cocotb+numpy 位精确验证，可不经修改用于 FPGA 综合工具。RTL 构建需 WSL2 Ubuntu 环境，提供线上可视化页面。
+TinyTPU 是一个可综合的 SystemVerilog 4×4 权重驻留脉动阵列，经 Verilator 与 Emscripten 编译为 WebAssembly，在浏览器中逐周期可视化执行 int8 矩阵乘法（14 个时钟周期完成，int32 累加）。前端 Astro + React 从编译后的硬件二进制读取信号，不做 JS 重实现；cocotb 测试对 numpy 参考模型做位精确校验。RTL 工具链在 WSL2 Ubuntu 中构建，前端随处运行。定位为理解脉动阵列与 TPU 数据流的交互式教学演示，支持单 MAC、4×4 网格与分块三个展示层级。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可综合 SystemVerilog 4×4 脉动阵列，int8 输入 / int32 累加，14 周期完成矩阵乘
-- Verilator→Emscripten→WebAssembly 流水线，浏览器逐周期运行真实 RTL
-- cocotb + numpy 位精确黄金验证（20+ 随机矩阵对）
-- 大于 4×4 的矩阵以 4×4 分块多趟执行
+- 真实可综合 SystemVerilog RTL 编译为 WASM，浏览器逐周期运行
+- 可视化信号全部来自硬件调试总线，无 JS 重实现
+- cocotb 对 numpy 做位精确校验（20+ 随机矩阵对）
+- L1/L2/L3 渐进展示：单 MAC、完整 4×4 网格、大矩阵分块
 
 ## 适用场景
 
-- 在浏览器中逐周期观察脉动阵列硬件结构与数据流
-- 学习 TPU 权重驻留数据流与对角偏移调度
-- 将该可综合 RTL 用于 FPGA 综合或教学
+- 交互式学习脉动阵列与权重驻留数据流如何执行矩阵乘法
+- 查看 TPU 的 RTL 到 Verilator 到 WASM 到浏览器的完整编译管线
+- 教学中逐步/逐周期观察 PE 权重、激活与部分和的流动
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  A real, synthesizable 4×4 systolic array in SystemVerilog,
-> L52: A 4×4 weight-stationary systolic array computes `C = A · B` for signed int8 matrices in **14 clock cycles**:
-> L64: psum_out  <=  psum_in  +  (weight_reg  ×  act_in)
+> L67: The core insight: Verilator and Emscripten, chained together, turn synthesizable SystemVerilog into a WebAssembly m
+> L109: |✔️ **Bit-exact golden verification**|The cocotb test suite asserts bit-exact equality between RTL output and a nu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 low · 依据 README sha `b727d7969955` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4f86c60b15f0` · [字段定义](../../DATASET.md)*

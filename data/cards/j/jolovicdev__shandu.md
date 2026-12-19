@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://shandu.app) · 个人维护
 
-**开源深度研究 agent：LLM 多智能体搜索网络并写出带引用报告**
+**本地运行的深度研究 agent：多源检索并审计每条引用**
 
-Shandu 是 Python 编写的深度研究代理：主 orchestrator 规划迭代研究循环，并行搜索子代理执行网络搜索与证据抽取，抓取网页与 PDF/DOCX 等文档，对每个来源按类型分类并给出可信度评分，最终生成带编号引用的 markdown 长报告。通过 LiteLLM 接入任意模型（DeepSeek、OpenRouter、Anthropic、OpenAI 或本地端点），以 pipx/pip 安装，提供终端 CLI 与 Gradio Web GUI 两种使用方式。
+面向终端用户的深度研究工具，提供 CLI 与 Gradio Web GUI 两种入口。输入问题后拆解为 3-8 个子问题，并行检索网页、arXiv、OpenAlex、PubMed，整页读取页面与 PDF，按可信度分级打分并去重文献；写作后由审计环节逐句核验引用是否被原文支持并剔除不支持的标记。通过 LiteLLM 接入任意模型，运行记录持久化到本地并可恢复、换模型重写报告。需要 Python 3.12+ 与模型 API key。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ Shandu 是 Python 编写的深度研究代理：主 orchestrator 规划迭代研
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 迭代研究循环：计划-搜索-综合-重复，并行搜索子代理
-- 逐页来源分类与 credibility_score 评分，引用账本确定性构建
-- 三层 HTML 抽取（trafilatura/readability-lxml/BS4），支持 PDF/DOCX/XLSX/CSV 等文档
-- CLI 与 Gradio GUI 双界面，GUI 提供实时遥测与成本显示
+- 规划、检索、验证、写作、审计五阶段流水线，引用审计以确定性代码执行
+- 支持 arXiv、OpenAlex、PubMed 学术源与 PDF/DOCX/XLSX 等格式解析
+- 通过 LiteLLM 支持任意模型，可按角色（规划/写作/审计等）分别配置模型
+- 运行记录持久化存储，支持恢复中断运行与基于已有证据重写报告
 
 ## 适用场景
 
-- 提问后自动多轮搜索网络并产出带引用的研究报告
-- 快速模式 aisearch 生成带来源引用的单次回答
-- 通过 GUI 实时查看子代理任务进度与引用账本
+- 对技术或临床问题生成带引用审计的研究报告
+- 跨网页与学术索引做并行文献调研
+- 控制成本上限（--max-cost）运行多轮深度研究
 
 ## 场景标签
 
-`科研工具` `多智能体` · 领域:Agent 开发
+`多智能体` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Shandu is a Python deep research agent: ask a question, and a team of LLM agents
-> L6: citations. It is open source and runs on your own machine with any model
-> L8: Built on the Blackgeorge agent framework, usable from a terminal CLI or a
+> L7: Local deep research agent for the terminal and browser. Give it a question and it breaks it into sub-questions, sear
+> L9: Runs locally on BlackGeorge with any model LiteLLM supports.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `a959c0b4b07d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c46ec3421e7f` · [字段定义](../../DATASET.md)*

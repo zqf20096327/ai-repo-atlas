@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/apenab/pyrlm-runtime) · [官网](https://arxiv.org/html/2512.24601v1) · 个人维护
 
-**为开发者提供的递归语言模型最小 Python 运行时**
+**递归语言模型（RLM）最小 Python 运行时：用 REPL 处理超长上下文**
 
-受 MIT CSAIL 论文 Recursive Language Models 启发的 Python 运行时：将大上下文作为 Python REPL 中的环境状态，LLM 编写代码检查、搜索与分块数据，并按需向更小模型发起递归子调用，实现恒定 token 用量处理大上下文。提供 RLM 主循环、Context、多类 Adapter（OpenAI 兼容/Vertex AI/自定义）、Policy 资源限制、Trace、文件缓存、按上下文大小路由的 SmartRouter，以及 Listwise/Tournament 重排器与多查询检索。需 Python 3.12+，通过 pip/uv 安装。
+基于 MIT CSAIL 论文《Recursive Language Models》实现的 Python 运行时：将长上下文作为 Python REPL 中的环境状态，LLM 通过写代码检查、检索、分块数据，并在需要时递归子调用更小的模型，使每步 token 用量恒定。提供 OpenAI 兼容、Vertex AI、GenericChat、Fake 四类适配器，带 Policy 资源限制、Trace 执行记录、文件缓存、按上下文大小自动路由的 SmartRouter，以及两种文档重排器与 nDCG/recall 评估指标。以 pip/uv 包形式分发，需 Python 3.12+，支持为 MCP 客户端提供检索服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- REPL 环境状态机制处理任意大上下文，恒定每步 token 用量
-- 多 Adapter 接入：OpenAI 兼容 API（Ollama/LM Studio/vLLM）、Vertex AI、自定义协议
-- SmartRouter 按上下文大小在直接调用与 RLM 间自动选择，4 种执行策略
-- Listwise/Tournament 双重排器、多查询检索与 NDCG/Recall 评估指标
+- 上下文驻留 REPL 环境，LLM 写代码检查、检索并递归子调用小模型
+- 多种适配器：OpenAI 兼容（Ollama/LM Studio/vLLM）、Azure OpenAI、Vertex AI、自定义协议
+- Policy 步数/token 预算限制、Trace 逐步记录与 finish_reason 终止原因
+- SmartRouter 自动选择基线/RLM 路径，附 Listwise/Tournament 两种重排器与评估指标
 
 ## 适用场景
 
-- 长上下文问答与文档分析，控制 token 消耗
-- 接入自有 OpenAI 兼容后端（含 Ollama/vLLM）运行 RLM 循环
-- 大规模文档池的检索重排与多查询召回
-- 为非标准 API 编写自定义 Adapter 驱动运行时
+- 单次调用无法装下的超长文档问答与分析
+- 为不同 LLM 后端构建递归子调用流水线
+- 检索结果池的 LLM 重排与 nDCG/recall 评估
+- 为 MCP 客户端提供检索服务
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`文档问答` `Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Minimal Python runtime for **Recursive Language Models (RLMs)** — inspired by the MIT CSAIL paper _"Recursive Langua
+> L7: RLMs solve the long-context problem: instead of sending huge contexts directly to an LLM (which truncates or degrade
 > L157: Adapters connect pyrlm-runtime to any LLM provider.
-> L161: Works with OpenAI, Anthropic (via proxy), Ollama, LM Studio, vLLM, and any OpenAI-compatible API.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c3b39242e800` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2c27bcf9005a` · [字段定义](../../DATASET.md)*

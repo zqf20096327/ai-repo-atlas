@@ -4,7 +4,7 @@
 
 **把 GitHub 仓库同步到 Hugging Face Hub 的 GitHub Action**
 
-由 Hugging Face 维护的 GitHub Action：通过官方 HF CLI（以 uvx 运行）将 GitHub 仓库内容部署到 Hugging Face 的 Spaces、Models 或 Datasets。同步采用镜像模式，默认删除 Hub 侧已过滤或不存在的文件，可设 delete_removed: false 仅上传不删除；内置不可关闭的 .git/.github 排除规则，支持用户自定义 include/exclude 的 fnmatch 模式、子目录同步（适用于 monorepo），同步提交信息标识来源 GitHub 仓库。
+官方维护的 GitHub Action，通过 uvx 调用 HF CLI（hf，1.19.0+），在 push 时把仓库同步到 Hugging Face Hub 的 Spaces、Models 或 Datasets。鉴权支持 HF_TOKEN secret 与 Trusted Publishing 短期令牌两种方式；默认镜像模式会删除 Hub 上已移除的文件（可用 delete_removed: false 关闭）。内置固定排除规则（根 .git*、嵌套 .git/ 与 .github/），并提供 exclude/include 的 fnmatch 通配过滤、子目录（monorepo）支持与来源标注的提交信息。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 同步到 Hugging Face Spaces / Models / Datasets
-- 镜像模式默认删除 Hub 侧多余文件，可关闭删除仅上传
-- fnmatch 的 include/exclude 过滤规则与子目录同步
-- 同步提交标识来源 GitHub 仓库
+- Trusted Publishing 免 token，使用按 repo_type 限定的短期令牌
+- 镜像同步或只增不删（delete_removed: false）两种模式
+- exclude/include 规则的 fnmatch 通配过滤与固定排除项
+- 无需 Python 环境配置，复用或自动下载 runner 的 Python 3.10+
 
 ## 适用场景
 
-- push 代码时自动将模型或数据集仓库镜像到 Hugging Face Hub
-- monorepo 中只同步指定子目录到 Hub
-- 与 CI 配合在训练后仅追加文件而不删除 Hub 内容
+- push 到 GitHub 后自动把模型文件同步到 HF Hub
+- 维护 GitHub 与 HF Space 的镜像
+- monorepo 中只上传子目录到指定 Hub 仓库
 
 ## 场景标签
 
- · 领域:开发工具/CI 集成
+ · 领域:开发者工具/CI-CD
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `6d3a2532530a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b3731495a445` · [字段定义](../../DATASET.md)*

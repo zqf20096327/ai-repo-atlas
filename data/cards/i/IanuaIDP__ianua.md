@@ -2,16 +2,16 @@
 
 ⭐ 28 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/IanuaIDP/ianua) · [官网](https://ianuaidp.github.io/ianua/) · 个人维护
 
-**给团队应用与 AI agent 提供统一登录、网关与权限管控**
+**自托管身份提供者与零信任网关，统一治理人员与 AI 代理访问**
 
-自托管的身份提供者与访问网关，包含登录、身份源（OAuth2/OIDC、SCIM、LDAP）、前置网关与可视化工作流四个层面。核心机制是所有调用方（人、服务、AI agent）都经同一网关：识别调用者、向平台索取策略判定、放行或默认拒绝并记录每次决策。AI agent 拥有独立密钥对与只能收窄的借来权限，可加支出上限、人工审批或中途停止。依赖 Docker 与 Node 20.9+，状态为早期（无 tag 发布）。
+Rust 后端与 Next.js 仪表盘组成的自托管 IAM 平台：提供密码/通行密钥/MFA 登录、OIDC/SAML 单点登录、OAuth2/SCIM/LDAP，并在应用前部署网关逐请求做身份判定与策略裁决，失败即拒绝并记录。AI 相关部分为给每个 agent 独立密钥对与可收窄的借用权限，支持消费上限、人工审批与任务中断。通过 Docker Compose 或 Kubernetes 运行，代码 2026 年 11 月公开，尚无 tagged release。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 所有调用方（人/服务/AI agent）经同一网关，逐请求做策略判定并留审计记录
-- AI agent 独立密钥对与可收窄的借来访问，支持支出上限、人工审批、任务中途停止
-- 登录支持密码、passkey、TOTP、邮件/短信码、magic link 与 OIDC/SAML SSO
-- 可视化工作流内置 27 个外部服务集成与沙箱代码步骤
+- 网关逐请求鉴别调用方并向平台请求策略裁决，缺答/超时视为拒绝
+- 每个 AI agent 拥有独立密钥对与可收窄的借用权限，支持消费上限与人工审批
+- 工作流构建器集成 27 个外部服务，运行权限以所属人为上限
+- 多租户隔离，各自拥有用户、角色、组与审计日志
 
 ## 适用场景
 
-- 为自建的应用与 API 统一接入登录与权限网关
-- 给 AI 助手分配独立身份并限制其可用的访问范围
-- 员工离职后立即阻断其名下借出访问的 agent
-- 用一套策略同时管住内部应用、 partner 调用与 agent 行为
+- 为自己的应用和 API 统一接入登录与授权
+- 给内部 AI 助手分配独立身份并限制其可用权限
+- 员工离职后自动切断其借出给 agent 的访问
+- 在私有网络内部署连接器而无需开放端口
 
 ## 场景标签
 
- · 领域:安全/IAM 基础设施
+ · 领域:基础设施/身份与访问管理
 
 ## 证据(README 行号)
 
+> L11: Ianua: sign-in, a gateway in front of your apps, and limits for AI agents, on your own servers. People and AI agent
 > L49: |AI agents|Each agent has its own key pair and borrowed access that can only get narrower. Add a spending cap or a 
-> L116: Ianua is source available under the Ianua Source Use License. It is not an open source license.
+> L55: Ianua is young. The code became public in November 2026 and there is no tagged release yet, so expect changes betwe
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `736f67df22e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e25ea9dadb22` · [字段定义](../../DATASET.md)*

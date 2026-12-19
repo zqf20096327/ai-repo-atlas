@@ -2,9 +2,9 @@
 
 ⭐ 27 · Fortran · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sebastian-mutz/fsml) · [官网](https://fsml.mutz.science) · 个人维护
 
-**面向科研的 Fortran 统计与机器学习库**
+**面向研究者的 Fortran 统计与机器学习程序库**
 
-FSML 是用 Fortran 2008 编写的统计与机器学习工具库，提供五大模块：基础统计（均值、方差、相关）、假设检验（t 检验、Mann–Whitney U）、线性过程（多元 OLS 回归、判别分析）、非线性过程（k-means 聚类）与统计分布函数。核心过程保持纯函数以便并行化与测试，由非纯封装处理可选参数与错误。依赖最少（仅需 Fortran 2008 与 stdlib），以 FPM 包形式分发并附示例与测试。作者由其 15 年间积累的 Fortran 代码重写整理而来，配套手册含教程与 API 文档。
+FSML 是一个 Fortran 2008 科学计算工具包，收录常用统计与机器学习流程：基础统计量、统计检验（t-test、Mann–Whitney U）、线性参数方法（OLS 回归、判别分析）、非线性流程（k-means 聚类）及分布函数，按六个主题模块组织。核心过程保持 pure 以便并行化与测试，impure 包装器处理可选参数与错误。依赖极少（Fortran 2008+ 与 stdlib），以 FPM 包形式分发并附示例与测试，API 文档见 FSML Handbook，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FSML 是用 Fortran 2008 编写的统计与机器学习工具库，提供五大�
 
 ## 能力要点
 
-- 五大模块：STS/TST/LIN/NLP/DST 覆盖常用统计与机器学习过程
-- 核心过程为纯函数以简化并行化与测试，非纯封装处理可选参数与错误
-- 依赖最少：仅需 Fortran 2008 及以上与 stdlib
-- 以 FPM 包分发，附示例与测试
+- 六个主题模块：基础统计、假设检验、线性/非线性流程、分布函数、数据处理
+- 核心过程 pure 设计，便于并行化与测试
+- 接口设计参考流行 Python/R 库的习惯
+- 以 FPM 包分发，依赖仅 Fortran 2008+ 与 stdlib
 
 ## 适用场景
 
-- 在 Fortran 科研应用中直接做统计检验与回归分析
-- 需要与 Python/R 接口风格相近的 Fortran 统计库
-- 对纯函数与可并行化有要求的数值计算项目
+- 在 Fortran 科研代码中执行常用统计检验与基础统计计算
+- 在 Fortran 项目里使用 OLS 回归、判别分析等线性方法
+- 对数据做 k-means 等非线性聚类分析
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ FSML 是用 Fortran 2008 编写的统计与机器学习工具库，提供五大�
 ## 证据(README 行号)
 
 > L9: `FSML` (Fortran Statistics and Machine Learning) is a scientific toolkit consisting of common statistical and machin
-> L20: FSML has five thematic modules: Basic statistics (STS), hypothesis tests (TST), linear procedures (LIN), non-linear
+> L45: Currently covered are procedures for basic statistics (STS), statistical distributions (DST), statistical tests (TS
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `844db15391ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `344ff4335619` · [字段定义](../../DATASET.md)*

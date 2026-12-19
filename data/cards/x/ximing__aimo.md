@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ximing/aimo) · [官网](https://aimo.plus) · 个人维护 · 中文 README
 
-**AI First 自托管卡片笔记：AI 负责检索、关联与复习**
+**自托管的 AI-first 卡片笔记，检索/关联/复习交给 AI**
 
-AIMO 是一张卡片一个想法的自托管笔记应用，AI 作为内置能力提供智能摘要、基于 OpenAI Embedding 的语义搜索、笔记间智能关联与可视化知识图谱、每日推荐和间隔重复复习。数据存储在用户自己的机器（MySQL 存关系数据、LanceDB 存向量），也可作为 Agent 的私有记忆。支持 Docker 一键部署（自带 MySQL 编排）、Electron 桌面端（macOS/Windows/Linux）、Android APK 与 PWA，浏览器扩展开发中。本地开发需 Node.js 20+、pnpm、MySQL/MariaDB 与 OpenAI API Key。许可证为 BSL 1.1，禁止对外提供竞品 SaaS，四年后转 MIT，另可联系商业许可。
+自托管的卡片笔记应用：一张卡片记一个想法，AI 负责摘要、基于 OpenAI Embedding 的语义搜索、自动关联构建知识图谱、每日推荐与间隔重复复习。数据存放在自己的服务器或电脑上，可作为 Agent 的私有记忆源。Docker Compose 一键编排 MySQL 与应用并自动建表，也提供 macOS/Windows/Linux 桌面端、Android APK 与 PWA。注意许可证为 BSL 1.1，源码公开但非 OSI 开源，禁止做成竞品 SaaS。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ AIMO 是一张卡片一个想法的自托管笔记应用，AI 作为内置能力
 
 ## 能力要点
 
-- 基于 OpenAI Embedding 的语义搜索（LanceDB 向量存储）
-- AI 智能摘要、笔记关联图谱与间隔重复复习
-- Docker Compose 一键部署，数据持久化在宿主机目录
-- 多端支持：Web、Electron 桌面端、Android、PWA
+- 基于 OpenAI Embedding 的语义搜索与自动笔记关联知识图谱
+- 间隔重复复习与「历史上的今天」每日推荐
+- Docker Compose 一键部署，数据持久化在宿主机 data 目录
+- 多端支持：Tauri 桌面端、Android APK、PWA
 
 ## 适用场景
 
-- 随手记录想法，用 AI 语义搜索和关联快速找回
-- 通过间隔重复复习把笔记转化为长期记忆
-- 自托管个人知识库，数据留在自己的机器上
-- 给 Agent 提供私有记忆存储
+- 随手记录想法，AI 自动摘要并发现笔记间关联
+- 把零散卡片变成可复习的知识库（间隔重复）
+- 在自己的服务器/NAS 上自托管私人笔记
+- 作为 Agent 的私有记忆存储使用
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` `知识图谱` `语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: AI First 卡片笔记。随手记下想法，检索、关联和复习交给 AI；数据留在自己的机器上，也可以给 Agent 当私有记忆用。
-> L33: - **智能摘要** - AI 自动生成笔记摘要，快速提炼关键信息
+> L25: |AI|一等能力：检索、关联、复习、记忆|插件或后加|少或没有|
 > L34: - **语义搜索** - 基于 OpenAI Embedding 的向量搜索，理解含义而非匹配关键词
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `01f29db30922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7b2f396e59e9` · [字段定义](../../DATASET.md)*

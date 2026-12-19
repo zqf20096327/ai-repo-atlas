@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · LGPL-2.1 · 推送 2026-12-08 · [GitHub](https://github.com/znlgis/znlgis.github.io) · [官网](https://znlgis.github.io/) · 个人维护 · 中文 README
 
-**个人 GIS/CAD/AI 开发教程博客（88 系列、1211 篇）**
+**GIS/CAD/C# 开发者的中文技术教程博客（1615 篇）**
 
-znlgis 维护的 Jekyll 静态博客，托管于 GitHub Pages，内容按 GIS 教程（GDAL、GeoServer、PostGIS 等）、CAD 开发（FreeCAD、OCCT、KiCad 等）、3D、C#、AI 系列（Dify、OpenClaw、DeepSeek Harness、OpenCode）、IoT、源码解读与项目演示等分类组织，共 88 个教程系列、1211 篇文章。博客本身提供深浅色模式、客户端即时搜索、侧边栏目录树、响应式布局与 SEO 插件。本地开发需 Ruby 2.7+ 与 Bundler，附 Node 零依赖的站内链接自检脚本。内容以中文为主。
+基于 Jekyll + GitHub Pages 的个人技术博客站点，收录 108 个教程系列、1615 篇文章，覆盖 GIS、CAD、C#、3D、Java、AI 等主题。站点特性包括客户端即时搜索、深浅色模式、目录树导航、代码高亮等；使用 jekyll-feed/seo-tag/sitemap 插件与不蒜子统计。新增教程可通过 Node 脚手架批量创建，并有样式与站内链接自检脚本配合 CI 校验。本地开发需 Ruby 2.7+ 与 Bundler。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@ znlgis 维护的 Jekyll 静态博客，托管于 GitHub Pages，内容按 GIS �
 
 ## 能力要点
 
-- 88 个教程系列、1211 篇文章，覆盖 GIS/CAD/3D/C#/AI/IoT
-- 基于 Jekyll + GitHub Pages，含客户端即时搜索与响应式布局
-- 提供站内链接 CI 校验（htmlproofer --swap-urls）
+- 108 个教程系列、1615 篇文章，覆盖 GIS/CAD/C#/3D/AI 等领域
+- 客户端即时搜索、深浅色模式、侧边栏目录树等站点功能
+- 提供 Node 脚手架与链接/样式自检脚本，CI 校验断链
+- AI 系列含 11 个系列 129 篇（Dify、OpenClaw、Spring AI 等）
 
 ## 适用场景
 
-- 查找 GDAL、GeoServer、PostGIS 等 GIS 开发教程
-- 学习 FreeCAD、OCCT、CadQuery 等 CAD 开发技术
-- 浏览 Dify、OpenCode 等 AI 工具的中文教程
+- 查找 GDAL、GeoServer、OpenLayers 等 GIS 开发教程
+- 学习 FreeCAD、OCCT 等 CAD 开发相关内容
+- 查阅 Dify、Spring AI 等 AI 工具链的中文教程
+- 参考博客站点的 Jekyll 构建与 CI 校验做法
 
 ## 场景标签
 
@@ -36,8 +38,8 @@ znlgis 维护的 Jekyll 静态博客，托管于 GitHub Pages，内容按 GIS �
 
 ## 证据(README 行号)
 
-> L3: GIS 开发与技术分享博客，涵盖 GIS、CAD、C#、3D、AI 等领域，共 **88 个教程系列、1211 篇文章**。
-> L18: |🤖 AI 系列|11|129|Dify · OpenClaw · DeepSeek Harness · OpenCode · OpenGIS-Skills|
+> L3: GIS 开发与技术分享博客，涵盖 GIS、CAD、C#、3D、AI 等领域，共 **108 个教程系列、1615 篇文章**。
+> L19: |🤖 AI 系列|11|129|Dify · OpenClaw · DeepSeek Harness · OpenCode · OpenGIS-Skills|
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d63df9ca368e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3e4ac55a5c71` · [字段定义](../../DATASET.md)*

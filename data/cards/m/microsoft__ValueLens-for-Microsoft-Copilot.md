@@ -2,17 +2,17 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/ValueLens-for-Microsoft-Copilot) · 组织维护
 
-**度量 Microsoft 365 Copilot 与 agent 使用价值的 Power BI 模板**
+**度量 Microsoft 365 Copilot 与 agent 商业价值的 Power BI 模板**
 
-由 Microsoft 维护的 Power BI 模板与 Power Apps 应用：读取 Purview 审计日志等数据，展示组织内 Microsoft 365 Copilot 与 agent 的采用、使用习惯、交付工时与价值、治理与用户反馈，覆盖 Adoption/Habits/Agents/Value 等 15 页报表。提供安装器（Fabric/Azure）与手动路径（Fabric/SharePoint/本地 CSV），需 Power BI Pro、Fabric F2+ 等许可与全局管理员批准只读 Graph 访问。自声明为实验性模板，数据源非权威审计来源。
+微软发布的 Power BI 报表模板与浏览器应用，用于度量 Microsoft 365 Copilot 与 agent 的使用时长、业务价值、ROI 与成本，并覆盖采用率、治理与用户反馈。数据来源为 Purview 审计日志导出的 PAX 处理后 CSV；提供三条数据路由：SharePoint（需 Power BI Pro/PPU）、Fabric（F2+ 容量）、Azure（独立安装器，开发中）。安装器标注为实验性，模板非官方 Copilot 报表，不经 Microsoft 支持渠道支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 量化 Copilot 与 agent 交付的工时与价值（按团队/工具/任务）
-- 同一套数字同时以 Power Apps 应用和 Power BI 报表（15 页）呈现
-- 安装器支持 Fabric/Azure，约 15 分钟完成部署
-- 附加组件覆盖额度消耗成本、Copilot Studio 会话评估、Shadow AI 风险
+- 从 Purview 审计日志计算 Copilot 使用时长、价值与成本
+- 浏览器应用路径无需 Power BI 许可或 Azure 订阅，内置标注合成数据
+- 支持 SharePoint / Fabric / Azure 三种数据接入路由
+- 覆盖采用率、治理与用户反馈维度
 
 ## 适用场景
 
-- 向管理层展示 Copilot 与 agent 部署的 ROI 与成本
-- 审计全组织 Copilot 采用率与使用习惯
-- 通过治理页监测 Shadow AI 与 agent 风险
-- 无租户访问时用本地 CSV 样例数据快速预览报表
+- 企业度量 M365 Copilot 部署后的 ROI 与采用情况
+- 按部门分析 Copilot 使用与治理合规
+- 在不购买 Fabric 容量的情况下用 SharePoint 路由生成定时报表
 
 ## 场景标签
 
- · 领域:AI 采用/价值分析（BI 工具）
+ · 领域:企业分析/商业智能
 
 ## 证据(README 行号)
 
-> L33: - **An app** that shows how your organisation uses Microsoft 365 Copilot and agents.
-> L34: - **The hours and value** they deliver, by team, tool and task.
-> L113: **Usage and compliance.** While this tool helps customers understand the business value of their AI
+> L3: **Understand the hours and value Microsoft 365 Copilot and agents deliver.**
+> L21: |**SharePoint**|No Fabric or Azure subscription. Power BI Pro/PPU, a SharePoint library and a Windows PC for the da
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d6db0b1a2364` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `7b7d5cbe7b24` · [字段定义](../../DATASET.md)*

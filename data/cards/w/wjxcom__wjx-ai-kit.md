@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wjxcom/wjx-ai-kit) · [官网](https://www.npmjs.com/package/wjx-mcp-server) · 组织维护 · 中文 README
 
-**问卷星 OpenAPI 工具包：TypeScript SDK + CLI + MCP Server**
+**面向 AI Agent 与开发者的问卷星 OpenAPI 全栈工具包**
 
-问卷星官方开源的全栈工具包，三部分共享业务基础层：CLI 为默认入口，供 AI Agent、自动化脚本与终端使用；MCP Server 面向 Claude Desktop/Code、Cursor 等 MCP 客户端，处于 secondary/maintenance-mode 定位，只覆盖核心业务子集；SDK 用于 Node.js/TypeScript 程序化集成。支持通过 API Key 初始化、私有化部署（--base-url）、JSONL 与 XML DSL 两条问卷创建路径、答卷报告与查询，另含 skill 安装与诊断命令。
+围绕问卷星 OpenAPI 的三层工具包：TypeScript SDK 提供共享业务基础层，CLI 作为默认主入口（不要求客户端支持 MCP，覆盖初始化、诊断、profile、Skill 安装等），MCP Server 处于 secondary/maintenance-mode 定位，仅覆盖核心业务子集。支持通过 Survey JSON（JSONL）创建和修改问卷，服务端将其转换为 XML 原生逻辑，并提供答卷查询与报告命令。API Key 从问卷星后台获取，支持私有化部署的 --base-url 配置。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- CLI/MCP/SDK 三层共享业务基础层，能力矩阵界定差异
-- 支持私有化部署（--base-url）与 API Key 初始化
-- JSONL 与完整 XML DSL 两条问卷创建路径
-- 提供 AI 助手可执行的自动安装与验收流程
+- SDK + CLI + MCP Server 三层结构，CLI 为默认入口
+- Survey JSON（JSONL）统一问卷创建与修改，服务端转 XML 逻辑
+- 支持 AI 助手自动完成安装与连接验收的引导流程
+- 私有化部署可通过 --base-url 指定域名
 
 ## 适用场景
 
-- 在终端或 CI 中创建问卷并拉取答卷报告
-- 让 Claude Desktop 或 Cursor 通过 MCP 操作问卷星
-- 在 Node.js/TypeScript 程序中集成问卷星 API
+- 让 AI Agent 或自动化脚本调用问卷星 API 创建和分析问卷
+- 在 Claude Desktop、Cursor 等 MCP 客户端中接入问卷星
+- Node.js/TypeScript 程序中程序化集成问卷星 OpenAPI
+- 终端/CI 环境下批量管理问卷与答卷数据
 
 ## 场景标签
 
- · 领域:调查问卷/AI 工具集成
+ · 领域:调查问卷/API 开发工具
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `832257ec29f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `02771e9ad879` · [字段定义](../../DATASET.md)*

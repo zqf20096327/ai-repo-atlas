@@ -1,10 +1,10 @@
 # demeyer1/Autobot
 
-⭐ 26 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/demeyer1/Autobot) · [官网](https://demeyer1.github.io/Autobot/) · 组织维护
+⭐ 26 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/demeyer1/Autobot) · [官网](https://demeyer1.github.io/Autobot/) · 个人维护
 
-**在 Mac 上为 ChatGPT/Codex 加载的开源 agent harness**
+**面向 Mac 用户的 ChatGPT/Codex 语音代理框架**
 
-MIT 开源项目（v0.5.0），以 agent harness 形式加载到 Mac 上 ChatGPT 或 Codex 的本地 Project 中，提供分层磁盘记忆、按关系/用途划分的四档隐私分区（PRIVATE/FAMILY_FRIENDS/WORK/SHARED）、独立于生产者的完成校验器（五阶段证据链与目的地回读）、一分钟存活监督器，以及通过 Computer Use 的洁净外部写入策略。随附 6 个可移植技能。非独立模型或网关，依赖宿主 ChatGPT/Codex 的计划与权限限制；安装通过发布 ZIP 与 INSTALL_FOR_AI.md 完成。
+AutoBot 是一个 MIT 许可的开源 agent harness，运行在本机 ChatGPT 或 Codex 的本地 Project 内，围绕模型添加操作规则、磁盘层级记忆、任务检查点与独立验证器。用户可语音委派长时任务，中断后从检查点恢复，并通过五阶段证据流程与生产者/验证者分离来核验完成情况。它依赖宿主应用的 Voice、Goals 与 Computer Use 能力，受账户套餐、地区与权限限制，本身不是模型或聊天界面。提供发布包下载与本地 CLI 命令。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ MIT 开源项目（v0.5.0），以 agent harness 形式加载到 Mac 上 ChatGPT
 
 ## 能力要点
 
-- 四档隐私分区，默认不自动跨区共享
-- 五阶段证据链 + 独立校验器的完成验证机制
-- 磁盘分层记忆与持久检查点，可中断续作
-- 对连接器默认只读、写入走第一方应用的 fail-closed 策略
+- 五阶段完成流程（research_complete 到 rendered_readback_verified）与独立验证器标签
+- 磁盘上的层级记忆与持久检查点，中断任务可恢复
+- 六个可移植技能（含 Slack/Messages 收件分诊、Delegate and Verify）
+- 隐私分区（PRIVATE/FAMILY_FRIENDS/WORK/SHARED）操作规则
 
 ## 适用场景
 
-- 给 Mac 上的 ChatGPT/Codex 加持久记忆与隐私分区
-- 长任务可靠完成：阶段证据与目的地回读校验
-- 跨天任务中断后由替代 worker 续作
+- 用语音把会议准备、收件箱分诊等任务委派给 Mac 上的 ChatGPT
+- 长时任务中断后从检查点恢复继续执行
+- 要求外部写入操作经过渲染结果核验的工作流
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L59: 2. **The AutoBot workspace:** the operating contract in `AGENTS.md`, privacy zones, selective memory, project statu
-> L61: AutoBot is an agent harness, not a separate model, chatbot, or agent gateway. It depends on current ChatGPT and Cod
-> L140: An agent harness supplies the operating rules, memory, tools, state and verification around a model. AutoBot adds 
+> L75: AutoBot is an agent harness, not a separate model, chatbot, or agent gateway. It depends on current ChatGPT and Cod
+> L158: An agent harness supplies the operating rules, memory, tools, state and verification around a model. AutoBot adds 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `da6a2423fb88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7567678ba968` · [字段定义](../../DATASET.md)*

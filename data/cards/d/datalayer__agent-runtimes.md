@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/datalayer/agent-runtimes) · [官网](https://agent-runtimes.datalayer.tech) · 组织维护
 
-**多协议 AI Agent 部署与管理统一运行时库**
+**托管运行 AI Agent 的 Python 服务器与配套前端组件**
 
-提供 Python 服务端与 React 组件，用于部署、管理与交互 AI agent：一次部署即可通过 ACP、Vercel AI SDK、AG-UI、MCP-UI、A2A 等多协议访问；支持用 Pydantic AI、LangChain、Jupyter AI 等框架编写 agent。包含 Agent Node 注册与隧道路由机制（依赖 Datalayer Runtimes 服务）、预置聊天 UI 组件、MCP 工具集成、OpenTelemetry 观测、DBOS 持久化执行，以及 runtime/快照/评测 CLI。示例需同时安装 Node 与 Python 依赖栈。
+一个 Python 服务器，读取 agentspecs（默认基于 Pydantic AI）构建的 agent 并通过多种协议对外提供服务，附带 MCP 工具、skills、代码沙箱与 guardrails；同时提供 React 聊天/悬浮助手组件与终端 CLI `agent`。可将 Claude Code 等编码 agent 作为 harness 驱动。支持本地用自己的模型 key 运行，或在 Datalayer 托管运行时上运行。安装方式为 pip/npm，许可为 BSD 3-Clause。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一次部署多协议访问（ACP/AG-UI/MCP-UI/A2A/Vercel AI SDK）
-- 支持 Pydantic AI/LangChain/Jupyter AI 框架编写 agent
-- 预置 React 聊天组件与 MCP 工具集成
-- runtime、快照与多 agentspec 评测 CLI
+- Python 服务器托管 agentspecs 构建的 agent，带 MCP 工具、skills、代码沙箱与 guardrails
+- 支持 AG-UI、ACP、A2A、MCP 等多种 agent 协议对外服务
+- 提供 React 聊天组件与终端 CLI `agent`，支持多会话管理（恢复/分叉/导入导出）
+- 可将 Claude Code、Codex、OpenCode 等作为 harness 驱动，带审计与追踪
 
 ## 适用场景
 
-- 将自己的 agent 以多协议形式同时暴露给不同客户端
-- 在 Web 应用中嵌入可执行工具的聊天界面
-- 对多个 agentspec 变体运行评测并生成对比报告
+- 把 Pydantic AI 构建的 agent 通过标准协议部署为服务
+- 在本地用自己的模型 key 运行带 guardrails 的 agent 会话
+- 在网页中嵌入 React 聊天组件与 agent 工作区
+- 统一管理多个 agent 会话并导出导入
 
 ## 场景标签
 
-`Agent 框架` `模型评测` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: **Agent Runtimes** is a unified library for deploying, managing, and interacting with AI agents across multiple pro
-> L16: 1. **Protocol Abstraction**: One agent, multiple protocols - deploy your agent once and access it through ACP, Verc
-> L18: 2. **Framework Flexibility**: Write agents using your preferred framework (Pydantic AI, LangChain, Jupyter AI) whil
+> L10: **Agent Runtimes** runs AI agents and serves them over the protocols the agent world speaks. It is a Python server 
+> L38: - Protocols: AG-UI, the Vercel AI SDK, ACP, A2A, A2UI, MCP-UI, MCP and the agent protocols.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `d3fa471d5f8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7ebe4d5def55` · [字段定义](../../DATASET.md)*

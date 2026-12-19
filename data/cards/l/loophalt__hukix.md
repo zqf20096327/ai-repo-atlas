@@ -2,17 +2,17 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://hukix.dev) · 组织维护
 
-**终端编码 Agent：一个提示词生成 SEO 就绪的网站或应用**
+**终端编码 agent：一条提示生成完整网站/应用并内置安全扫描**
 
-以 Python 3.9+ 标准库实现的终端编码 Agent，工作流为计划→脚手架→写文件→运行构建→自动修复错误→Loophalt 安全扫描→SEO 审计，关键/高危发现回灌修复循环。支持 Anthropic、任意 OpenAI 兼容端点或经 Ollama 运行本地模型。提供 14 个工具（文件操作、shell、网页读取、站点画像、定时自动化）、检查点回滚、会话保存/恢复、MCP 服务器声明与上下文裁剪；不自行驻留进程，定时任务依赖外部 cron/systemd 触发。
+以 Python 3.10+ 标准库实现的终端编码 agent（Claude Code 风格），流程为：规划→选脚手架→写文件→运行构建→自我修复→用内置的 Loophalt 安全扫描器扫描。支持读取任意 URL 做站点画像（技术栈、SEO 信号、sitemap、联系人）。零第三方依赖，自带 Flask/FastAPI/Express/Next.js 脚手架；通过环境变量接入各家模型，支持四种本地运行时预设与 --offline 模式阻止任何提示外发。安装方式为 git clone 后 pip install；REPL 提供 /doctor、/plan、/scan、/undo、/model、技能包与子 agent 定义等命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单提示词完成计划、脚手架、构建、自修复、安全扫描的闭环流程
-- 零依赖：仅用 Python 3.9+ 标准库，可经 Ollama 免 key 运行本地模型
-- 内置 Loophalt 安全扫描与 SEO 审计，发现项进入修复循环
-- 支持自定义 slash 命令、检查点回滚与定时自动化（cron 触发）
+- 单提示全流程：规划→脚手架→构建→自修复→Loophalt 安全扫描
+- 内置 14+ 模型提供方与四种本地运行时预设，--offline 模式仅允许 loopback
+- 支持从 Claude Code、Codex、Cursor、Copilot 等迁移既有配置
+- 技能/命令/子 agent/插件包均可打包为可安装的 bundle
 
 ## 适用场景
 
-- 一句话生成带 SEO 元数据（Open Graph、JSON-LD、sitemap）的落地页
-- 在终端交互式会话中让 Agent 代为修改项目代码
-- 用本地开源模型免 API key 在本机运行编码 Agent
-- 设置定时自动化任务（如定期检查并合并通过验证的 PR）
+- 一条命令生成 SEO 就绪的落地页或 Web 应用
+- 离线环境下用本地模型做不出网的编码任务
+- 把其他编码 agent 的配置一键迁移到 Hukix
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Nexvora is a terminal coding agent (Claude Code-style) built around one
-> L62: nexvora "build a landing page for a bakery"   # one-shot: plan → scaffold → build → scan
+> L9: Hukix is a terminal coding agent (Claude Code-style) built around one
+> L21: > Hukix is the agent shell of a bigger programme: every tool in the
+> L104: are in docs/providers.md. Inside a session,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a4c62b814970` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b79154e95b68` · [字段定义](../../DATASET.md)*

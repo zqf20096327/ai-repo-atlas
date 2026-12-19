@@ -2,15 +2,15 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nialljmiller/SED_Tools) · [官网](https://data.nialljmiller.com/sed_tools/) · 个人维护
 
-**天文学工具包：获取/标准化恒星光谱网格并合成测光数据**
+**天体物理研究者：统一获取恒星光谱并计算合成测光**
 
-面向恒星演化与测光建模研究者的 Python 包：从 SVO、MSG、MAST(BOSZ)、NJM 镜像下载模型光谱与滤光片透过率曲线，统一单位（波长 Å、流量 erg/cm²/s/Å），追踪光路各组件（大气/光学/滤光片/探测器 QE）与探测器响应类型（photon/energy），生成兼容 MESA colors 模块与 SED_Model 的二进制流量立方、HDF5 与查找表，支持多网格合并。ML 为可选功能：神经网络补全/生成 SED（需 PyTorch）。提供 CLI 与 Python API。
+从主要存档（SVO、MSG、MAST、NJM 镜像）获取恒星模型光谱与测光滤光片曲线，统一单位与探测器约定后计算 AB/Vega 合成测光，并以 MESA colors 模块可读取的形式输出。支持命令行 sed-tools 与 Python API 两种方式，可按 Teff/log g/[M/H]/波长范围部分下载光谱网格，记录数据出处与引用信息。可选 [full] 安装加入机器学习工具（补全不完整波长覆盖、由恒星参数生成光谱）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多源（SVO/MSG/MAST/NJM）光谱网格与滤光片曲线下载
-- 单位标准化输出，生成 MESA colors 与 SED_Model 兼容格式
-- 光路组件（大气/光学/QE）分解组合与探测器响应权重追踪
-- 神经网络补全与按恒星参数生成 SED（需 PyTorch）
+- 统一单位与探测器约定，输出可直接粘贴进 MESA &colors inlist 的路径行
+- 光谱网格支持整体或按参数范围部分下载，可重建、合并、加密与插值
+- 滤光片区分光子/能量计数探测器，光学与 QE 分开保存按需相乘
+- 可选机器学习扩展：补全波长覆盖、由 Teff/log g/[M/H] 生成光谱
 
 ## 适用场景
 
-- 为 MESA 模拟准备 colors 模块所需的滤光片与流量数据
-- 下载并合并多个恒星光谱网格构建统一网格
-- 用神经网络补全不完整 SED 或从 Teff/logg/[M/H] 生成 SED
+- 为 MESA 恒星演化计算准备一致的滤光片与光谱网格数据
+- 从一条星表批量生成一表多波段星等
+- 查询 Gaia 等滤光片属性及其出处引用信息
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L17: SED_Tools is a Python package for working with stellar spectral energy distributions (SEDs). It provides unified ac
-> L28: - **ML completion** — Extend incomplete SEDs to broader wavelength ranges using neural networks
-> L75: - numpy, pandas, h5py, astropy, matplotlib
+> L11: SED_Tools fetches stellar model spectra, i.e. spectral energy distributions
+> L87: **Machine learning** (with `sed-tools[full]`)
+> L123: - AI assistants: the Claude skill, `AGENTS.md`, `CLAUDE.md` and `llms.txt`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `69b975540f6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2cee34c8260a` · [字段定义](../../DATASET.md)*

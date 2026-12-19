@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hansipie/ecotokens) · 个人维护
 
-**AI 编码代理的 token 压缩工具：拦截并精简工具输出，TUI 展示节省额**
+**为 Claude Code 等 AI 编码代理压缩工具输出、节省上下文 token 的 Rust CLI**
 
-以 Rust 编写的 CLI 工具，通过 PreToolUse/PostToolUse 钩子拦截 Claude Code、Codex、Gemini CLI、Qwen Code 等代理的 shell 输出与原生工具结果，按命令族过滤压缩后再送入模型上下文，并本地记录前后 token 数。提供增益 TUI 面板、全文恢复（脱敏存储 7 天）、MCP 服务与代码检索；错误与密钥保留/脱敏。可选本地 Ollama 摘要、TypeSafe 路由。需 Rust ≥1.75，一条 ecotokens install 命令完成钩子安装。
+ecotokens 通过 PreToolUse/PostToolUse 钩子拦截 shell 命令与 Read/Grep/Glob 等原生工具结果，按命令族过滤压缩后返回给模型，并在本地记录节省的 token 数。支持 Claude Code、Codex、Gemini CLI、Qwen Code、OpenCode 等多个代理，一条安装命令零配置接入。附加功能包括代码索引与 BM25+向量混合搜索、MCP server、可选的本地 Ollama 摘要、密钥脱敏（33 种模式）、错误与失败段落完整保留，以及提供 gain 仪表盘查看节省情况。作者声明在一台工作站上长期测量得到 84.0% 的整体削减率。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- PreToolUse/PostToolUse 钩子拦截 shell 命令与 Read/Grep/Glob 结果并压缩
-- 本地记录前后 token 数，TUI 面板按命令族/项目展示节省额与历史
-- 支持 Claude Code、Codex、Hermes、Pi、Gemini CLI、Qwen Code、OpenCode 七种代理
-- 错误/堆栈永不删除，33 类密钥模式在过滤前脱敏；可选 Ollama 本地摘要与向量检索
+- PreToolUse/PostToolUse 钩子拦截并压缩 shell 与原生工具输出，本地记录 token 节省
+- 支持 8 个 AI 编码代理（Claude Code/Codex/Gemini CLI/Qwen Code/OpenCode 等）
+- 代码智能：本地索引、BM25+向量搜索、符号定位、调用图追踪、MCP server
+- 精度保证：错误/失败段落不删、密钥先脱敏再过滤、可恢复完整输出
 
 ## 适用场景
 
-- 减少编码代理上下文窗口被冗长命令输出占满
-- 查看各项目/命令族的 token 节省数据
-- 需要时通过 ecotokens show 恢复被压缩的完整输出
+- AI 编码代理会话中频繁产生大量命令输出，想压缩上下文占用
+- 在本地追踪各项目、各命令族的 token 节省情况
+- 通过 MCP 向代理提供代码库搜索与符号定位工具
 
 ## 场景标签
 
- · 领域:开发工具/AI 编码代理基础设施
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L31: |**PreToolUse hook**|Intercepts every shell (`Bash`) command before its output reaches the model - filters, compres
-> L34: |**Multi-agent support**|Works with Claude Code, Codex, Hermes, Pi, Gemini CLI, Qwen Code, and OpenCode out of the 
-> L49: ecotokens installs hooks that intercept tool outputs before they reach the model. Two interception points are suppo
+> L20: Claude Code, Antigravity, Codex, Hermes, Pi, Gemini CLI, Qwen Code, and OpenCode can all dump massive command outpu
+> L51: ecotokens installs hooks that intercept tool outputs before they reach the model. Two interception points are suppo
+> L75: cargo install --git https://github.com/hansipie/ecotokens
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c7b83e830888` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4a07ab8ba528` · [字段定义](../../DATASET.md)*

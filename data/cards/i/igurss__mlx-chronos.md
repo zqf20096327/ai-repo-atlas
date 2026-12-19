@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/igurss/mlx-chronos) · 个人维护
 
-**Apple Silicon 本地 LLM 推理引擎基准测试套件与社区排行榜**
+**Apple Silicon 上 MLX 本地推理引擎的标准化基准测试套件**
 
-面向 Apple Silicon Mac 的本地 LLM 推理基准测试工具：检测硬件与运行中的 OpenAI 兼容引擎服务端，按固定协议测量 TTFT、吞吐、RAM 峰值、交换增长与热状态等指标，输出密封 JSON 结果，可提交至社区公共排行榜。支持 Ollama、oMLX、Rapid-MLX、vllm-mlx、mlx-lm、mlx-serve 及 LM Studio（仅限 MLX 运行时）。提供 CLI（pip 安装）与 SwiftUI macOS 应用（DMG 下载）；工具不负责启动引擎或下载模型权重。
+面向本地 LLM 推理场景的基准测试工具：对 Mac 上已运行的 OpenAI 兼容引擎端点执行固定测试协议，测量冷/缓存 TTFT、端到端吞吐、纯解码速度、系统 RAM 与 swap、macOS 热状态等指标，输出带加密签封与协议版本溯源的 JSON 结果，可本地对比或提交公开排行榜。要求目标引擎已在本地运行（本工具不启动引擎、不下载权重），拒绝 GGUF 与非 MLX 运行时。提供 CLI、终端向导与原生 SwiftUI macOS 应用三种使用方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 固定协议基准：TTFT 冷/缓存、请求吞吐、持续吞吐等指标
-- 测量系统 RAM 峰值、交换增长与热状态等 Mac 环境数据
-- 密封 JSON 结果与公共排行榜提交校验（--publishable 快速失败检查）
-- CLI 向导（wizard）与 doctor 环境诊断命令
+- 统一协议下测试 7 种 MLX 引擎（Ollama/oMLX/Rapid-MLX/vllm-mlx/mlx-lm/mlx-serve/LM Studio）
+- 分离冷/缓存 TTFT 与请求吞吐/解码速度，并监测系统 RAM、swap 与热状态
+- 结果带密码学签封、提示词哈希与服务版本溯源，支持 compare 对比与排行榜提交
+- 提供 CLI、交互式向导与原生 SwiftUI macOS 应用，应用自动配置隔离 Python 运行时
 
 ## 适用场景
 
-- 我在多台 Mac 上对比本地推理引擎的 TTFT 与吞吐表现
-- 我想用可复现的固定协议测出结果并提交社区排行榜
-- 提交前用 submit --dry-run 校验结果是否符合公共排行榜要求
+- 在 Apple Silicon Mac 上对比不同 MLX 推理引擎的延迟与吞吐表现
+- 为公开排行榜生成可验证的本地推理基准结果
+- 排查本地推理服务的缓存命中、内存压力与降频问题
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L67: `mlx-chronos` is a standardized benchmark tool for local LLM inference engines
-> L132: ## Supported Engines
-> L69: an OpenAI-compatible engine endpoint, and writes structured result files for
+> L7: **Standardized benchmark suite, native macOS app, and community leaderboard for local MLX LLM inference on Apple Sil
+> L78: `mlx-chronos` is a standardized benchmark tool for local LLM inference engines
+> L22: - **7 Apple Silicon MLX engines, one protocol:** Benchmark **Ollama** (MLX), **oMLX**, **Rapid-MLX**, **vllm-mlx**,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `02d1a23c5820` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `59bff4738da3` · [字段定义](../../DATASET.md)*

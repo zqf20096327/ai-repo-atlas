@@ -2,15 +2,15 @@
 
 ⭐ 25 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
 
-**RaidZero 媒体可观测性产品的多语言客户端 SDK 集合**
+**通过 API 与 CLI/SDK 让视频可自然语言搜索的服务文档与 SDK 仓库**
 
-Ice Lab 维护的 RaidZero 媒体可观测性产品的官方 SDK 仓库，提供 TypeScript、Python、Rust、Go、Java、Kotlin、Elixir 共 7 种语言的客户端库（均 0.2.1 版本），另有仅源码形式的 C++ helper 与独立 Go module 的可观测性 helper。仓库通过自动化源码导出维护，接受 issue 与 PR，采纳后并入后续导出。各 SDK 目录内含 API、安装与构建说明。
+该仓库承载 Ice Lab——一个视频媒体检索服务——的 SDK、文档与示例应用：用户摄取视频后可用自然语言查询（如检索机械臂抓取失误片段）并导出命中剪辑。接入方式包括 icelab CLI（Homebrew 安装）、七种语言的 SDK（npm/PyPI/crates.io/Maven 等）、MCP server 及编码 agent 注册流程，使用需配置 ICELAB_API_KEY。C++ 侧仅提供源码形式辅助库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,22 +20,26 @@ Ice Lab 维护的 RaidZero 媒体可观测性产品的官方 SDK 仓库，提供
 
 ## 能力要点
 
-- 7 种语言官方客户端库，统一版本 0.2.1
-- C++ helper 为仅源码形式，Go 可观测性 helper 为独立 module
-- 通过自动化源码导出维护，接受 issue 与 PR
+- 七种语言 SDK：TypeScript/Python/Go/Rust/Java/Kotlin/Elixir，另含源码形式 C++ 辅助库
+- icelab CLI 支持 ingest、search、config 命令并可通过 --export 导出剪辑
+- icelab mcp 一条命令完成浏览器登录并向多个编码 agent 注册 MCP
+- 提供 agent 可读文档 llms.txt 与 SKILL.md 技能文件
 
 ## 适用场景
 
-- 在自己的应用中接入 RaidZero 媒体可观测性服务
-- 查阅各语言 SDK 的 API 与安装构建说明
+- 把视频库接入自建应用并做自然语言检索
+- 用 CLI 命令行摄取视频并导出命中片段
+- 在编码 agent 中通过 MCP 直接调用视频搜索能力
 
 ## 场景标签
 
- · 领域:媒体可观测性/开发者工具
+`语义搜索` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: Client libraries for RaidZero, a media observability product by Ice Lab.
+> L5: Ice Lab makes your videos searchable through one API.
+> L7: This repository holds the SDKs, documentation, and example apps for ingesting
+> L30: Run `icelab mcp` to sign in via your browser and register `icelab` in Claude Code, Codex, Gemini CLI, Cursor, Kimi 
 
 ## 星数曲线
 
@@ -51,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 low · 依据 README sha `3848131e8bb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d1aa7c3752ec` · [字段定义](../../DATASET.md)*

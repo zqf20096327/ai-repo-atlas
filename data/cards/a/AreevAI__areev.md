@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/AreevAI/areev) · [官网](https://areev.ai/store) · 组织维护
 
-**构建微垂直 AI 产品的开源引擎：记忆、工作流、人工审批与受治理改进**
+**构建垂直业务 AI 产品的开源引擎：记忆+工作流+人工审批**
 
-面向为特定行业/团队构建聚焦型 AI 产品（如发票处理、对账）的开发者引擎。提供持久化内容寻址记忆、带分支/重试/审批的工作流执行（Areev Run）、CAL 上下文组装语言、假名化/脱敏策略、基于证据的改进回路（提议→评估→审批→可回滚），以及训练语料导出与 adapter 治理。可通过 Python/TypeScript/Rust 嵌入或 MCP 接入。示例用合成数据与模拟集成，无需模型 key 或账户。改进回路默认确定性分析器，Areev 不运行守护进程。
+Areev Core 是面向特定业务工作流（发票处理、对账、单据审核等）构建 AI 产品的开源引擎，以 Python/TypeScript/Rust 库、CLI 与 MCP 服务器形式提供。核心机制包括：内容寻址存储的持久记忆与向量检索、CAL 上下文组装语言（token 预算内装配模型上下文）、 pseudonymization 隐私策略、带审批/回滚的治理化改进循环，以及从执行轨迹导出训练语料的模型调优流程。MIT/Apache-2.0 双许可，本地运行无需 Areev 账号；示例使用合成数据与 mock 集成，无需模型 key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 运行→记录→提议→评估→审批→应用的受治理改进回路，支持回滚
-- CAL 在 token 预算下组装模型上下文，优先级/摘要/可复用查询
-- 假名化与匿名化策略（ingress/egress、审计模式、密封 vault、本地再水化）
-- 内容寻址记忆存储，支持结构化/关键词/向量检索与版本追溯
+- CAL 上下文组装语言：token 预算、优先级与可保存查询
+- 带证据的改进循环：提案→评估→审批→应用/回滚
+- 伪名化出入口策略与本地 rehydration 映射
+- 支持 MCP 连接，嵌入 Python/TypeScript/Rust
 
 ## 适用场景
 
-- 为发票处理、对账等行业流程构建带记忆的 AI agent
-- 在敏感数据场景下对模型可见上下文做假名化管控
-- 从 agent 执行历史导出语料并治理模型调优的晋升与回滚
+- 为某个行业工作流（如发票入账）构建带记忆的 AI 产品
+- 让 agent 运行中的敏感数据在发给模型前被伪名化
+- 把 agent 执行轨迹导出为训练语料并治理 adapter 上线
+- 通过 MCP 在 Claude Code 中接入本地记忆库
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `工作流自动化` `微调` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Areev Core is the **open-source engine behind every product in the
-> L10: You bring the domain rules, integrations, and customer experience. Areev supplies
-> L136: Use individual components with an existing agent, or use **Areev Run** for
+> L7: micro-vertical AI products: software that handles a focused job for a specific
+> L13: Embed it in Python, TypeScript/Node, or Rust, or connect through MCP.
+> L137: execution. Embed through Python, TypeScript/Node, or Rust; connect agent hosts
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f65139c961f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a3ec036bb143` · [字段定义](../../DATASET.md)*

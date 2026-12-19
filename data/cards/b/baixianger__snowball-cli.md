@@ -2,15 +2,15 @@
 
 ⭐ 26 · TypeScript · 推送 2026-11-02 · [GitHub](https://github.com/baixianger/snowball-cli) · [官网](https://www.npmjs.com/package/snowball-cli) · 个人维护 · 中文 README
 
-**雪球股票数据 CLI：30 条命令输出 JSON 供 AI agent 调用**
+**供 AI agent 调用的雪球股票数据 CLI（30 条命令）**
 
-封装雪球（Xueqiu）API 的命令行工具，提供 30 条命令覆盖 A 股、港股、美股与基金的实时行情、K线、财报、股东、资金流、7x24 新闻、热帖/KOL、选股器与基金净值等数据，统一输出 JSON 供 AI agent 与脚本消费。认证通过终端二维码、Chrome 扫码或粘贴 cookie 获取 token，可在机器间导出/导入；部分命令无需登录。npm 全局安装，基于 Bun，附 VPS/Docker 部署指南。
+将雪球（Xueqiu）API 封装为 JSON 输出的命令行工具，面向 AI agent 与脚本使用，覆盖 A 股、港股、美股与基金，共 30 条命令，分为行情、财务、公司 F10、资金流向、社媒资讯与筛选/基金等模块。支持二维码/短信/Cookie 多种登录方式，部分命令需登录。0.3.2 起 snowball 可执行文件依赖 Bun 运行时，不能在 Node 下运行；登录流程需本机 Chrome/Chromium。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 30 条命令覆盖行情、财报、资金流、社交与基金数据
-- 统一 JSON 输出，面向 AI agent 与脚本
-- 二维码/浏览器/cookie 三种登录方式，token 可跨机器迁移
-- 支持 A 股、港股、美股与基金，含 KOL 文章与 7x24 新闻
+- 30 条命令输出 JSON，覆盖 A 股、港股、美股与基金
+- 支持二维码 PNG、短信、Cookie 粘贴、token 导入导出等多种登录/认证方式
+- 提供 agent 工作流示例（如晨报组合命令）
+- 按代码格式 SH600519/AAPL/01810/基金代码统一符号体系
 
 ## 适用场景
 
-- 让 AI agent 获取 A 股/港股/美股行情与财报数据
-- 自动化生成每日市场简报（指数+要闻+热帖）
-- 脚本化拉取资金流、龙虎榜与基金净值数据
+- 让 AI agent 读取实时行情、K 线与财务报表数据
+- 组合命令生成每日市场晨报
+- 查询资金流向、龙虎/大宗与融资融券数据
+- 脚本化抓取雪球热帖与 KOL 文章
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L16: A CLI that wraps Xueqiu (雪球) APIs into JSON for AI agents and scripts.
-> L6:  30 commands | A-shares, HK, US stocks & funds | JSON output
+> L20: **Breaking:** as of 0.3.2 the `snowball` bin requires Bun on `PATH` (`#!/usr/bin/env bun`, Bun-targeted build). It 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `dc9dfa357774` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e71d5c95e4d1` · [字段定义](../../DATASET.md)*

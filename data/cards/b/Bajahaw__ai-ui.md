@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Bajahaw/ai-ui) · [官网](https://bajahaw.com/blogs/better-ai-chat.html) · 个人维护
 
-**轻量多用户 AI 聊天界面（React + Golang）**
+**自托管的轻量多用户 AI 聊天界面**
 
-基于 React 与 Golang 的自托管 AI 聊天界面：支持多会话、历史、编辑与分支，多用户登录，接入 OpenAI 兼容的多种 AI 提供商，并可通过 ChatGPT 账号登录作为提供商；包含 Tools/MCP 集成、Agentic 文档检索与深浅色主题。官方以 Docker 镜像部署，需设置 ENCRYPTION_KEY 环境变量（丢失则已存 API 密钥不可恢复），README 提示安全性有限，建议本地或自有安全环境使用。
+用 React 与 Golang 构建的 AI 聊天界面，支持会话、历史、编辑与分支，多用户登录，接入 OpenAI 兼容的提供商，并可通过 ChatGPT 账号登录将其作为提供商连接；提供 Tools/MCP 集成、文档检索与暗/亮主题。以 Docker 镜像分发，官方称资源占用约 30MB；ENCRYPTION_KEY 为必需配置，丢失后已存 API key 与 token 无法恢复，注册默认关闭。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多提供商支持（OpenAI 兼容接口）
-- 会话分支、编辑与历史管理
-- Tools/MCP 集成与 Agentic 文档检索
-- 内存占用约 30MB
+- 多提供商支持（OpenAI 兼容接口）与 ChatGPT 账号登录接入
+- Tools/MCP 集成与文档检索
+- 多用户支持与默认关闭的注册机制
+- Docker 单容器部署，持久化需绑定 /app/data
 
 ## 适用场景
 
-- 本地或内网自建多用户 AI 聊天入口
-- 统一接入多个 OpenAI 兼容模型服务
-- 带文档检索的团队对话工具
+- 自托管一个轻量的团队/个人聊天界面
+- 把多个 OpenAI 兼容后端与 ChatGPT 账号接入同一入口
+- 需要多用户与多会话分支管理的聊天部署
 
 ## 场景标签
 
-`聊天机器人` `文档问答` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L16: - Multi-provider AI support (OpenAI compatible ones)
-> L17: - Sign in with ChatGPT — connect your ChatGPT account as a provider
+> L3: Lightweight AI chat interface built with React and Golang.
+> L13: - Multi-provider AI support (OpenAI compatible ones)
+> L31: docker run -d -p 8080:8080 -e ENCRYPTION_KEY --name ai-ui ghcr.io/bajahaw/ai-ui:latest
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `edbb943bfb48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d55fe06cf91a` · [字段定义](../../DATASET.md)*

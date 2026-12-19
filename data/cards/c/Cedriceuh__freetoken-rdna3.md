@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
 
-**在 AMD RDNA3 消费级显卡上本地运行 Qwen3.8-Flash-Next 的推理服务器**
+**在 AMD RX 7900 显卡上本地运行大型 MoE 模型的推理服务器**
 
-FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，让用户在一或两块 RX 7900 XTX/XT 上运行 125B 参数 MoE 模型 Qwen3.8-Flash-Next。机制：专家权重驻留系统内存，GPU 保留最常用专家；提供 OpenAI/Anthropic 兼容 API，支持最多 4 个并行请求（262k 上下文）或单会话 1M 上下文，支持 NVFP4 与 EXL3 三种检查点。限制：仅在一台参考机器上实测，其他 RDNA3/RDNA4/NVIDIA 卡未测试；需 Docker、Linux x86_64、128 GB 内存（64 GB 有降级路径）。
+FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，在一张或两张 AMD RX 7900 XTX/XT 上运行 35B-280B 参数的 MoE 模型（Qwen4-35B-A3B、Qwen3.8-Flash-Next、ERNIE 5.5 Flash Preview）。专家权重驻留系统内存、GPU 保留常用专家，超出显存的模型可运行。提供 OpenAI 与 Anthropic 兼容 API，支持工具调用与多路并行会话。仅支持 Linux x86_64 + Docker 部署，README 提供各档位内存占用与速度的实测数据，部分 profile 标注未测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，让用户在一或�
 
 ## 能力要点
 
-- 单/双 RX 7900 卡运行 125B MoE 模型，专家权重放系统内存
-- OpenAI/Anthropic 兼容 API，支持 262k×4 并行或 1M 单上下文
-- NVFP4 与 EXL3（3.05/4.05 bpw）三种检查点可选，含速度实测表
-- rdna3/serve.sh --check 自动检测机器并推荐 profile
+- 本地服务器提供 OpenAI 与 Anthropic 兼容 API，支持工具调用
+- 专家权重驻留系统 RAM，模型可超出显卡显存运行
+- --check 检测机器并推荐适配 profile 与内存占用
+- 最多 4-6 路并行会话，单会话最长 1M token 上下文
 
 ## 适用场景
 
-- 在本地 AMD 显卡上给聊天应用和编码 agent 提供模型服务
-- 用 OpenCode/Claude Code 等编码工具连接本地长上下文模型
-- 并行运行多个 agent 子任务并处理超长文档输入
+- 在 AMD 显卡上本地运行大型 MoE 模型
+- 为 OpenCode、Claude Code 等编码 agent 提供本地 API 后端
+- 处理超长文档输入（262k-1M token 上下文）
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，让用户在一或�
 
 ## 证据(README 行号)
 
+> L11: It is a tuned build of the FreeToken MoE engine for RDNA3 (ROCm). These
+> L94: |System|Linux x86_64 with the in-kernel `amdgpu` driver, and Docker. ROCm, PyTorch and the rest come inside the ima
 > L6: XTX / XT cards.** You get a local server with an OpenAI- and Anthropic-compatible API: chat apps, coding agents
-> L10: It is a tuned build of the FreeToken MoE engine for RDNA3 (ROCm). The model
-> L22: |System|Linux x86_64 with the in-kernel `amdgpu` driver, and Docker. ROCm, PyTorch and the rest come inside the ima
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `de2177d6628c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f60f6b4d5d94` · [字段定义](../../DATASET.md)*

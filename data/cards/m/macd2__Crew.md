@@ -1,16 +1,16 @@
 # macd2/Crew
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 组织维护
 
-**Hermes 插件：一条 /crew 消息变成看板上经证明完成的工作**
+**Hermes Agent 插件：一条消息生成带证明验收的看板任务**
 
-Hermes Agent 的多智能体看板插件：用户发送一条 /crew 消息后，系统生成含目标、产物、完成条件、proof 命令与 token 预算的卡片合同，交给 coordinator 智能体持有至 proof 命令退出 0 才算完成；最多六张卡并行，卡卡带 token 硬预算。安装器创建 coordinator/worker/content/verifier 四个角色 profile（默认模型固定为 Anthropic API），本地仪表盘展示卡片、会话与工具调用。要求 Hermes 0.21.5+ 与 Python 3.11+，Windows 下 proof 在 Git Bash 中运行且无 systemd/cron 相关服务。Apache-2.0，另提供商业支持联系邮箱。
+Hermes Agent 的插件，将一条 /crew 消息转换为看板上的任务卡片：写卡时生成目标、产物、验收命令与 token 预算的卡片契约，由协调者持有卡片直到证明命令退出码为 0 才算完成；支持最多六张卡并行、卡 stuck 时的治愈/重试/重划、本地仪表盘实时展示运行与工具调用。以 lineups JSON 定义专属团队角色，提供 Desktop 原生 UI 与浏览器仪表盘，自托管无遥测。要求 Hermes Agent 0.21.5+ 与 Python 3.11+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Hermes Agent 的多智能体看板插件：用户发送一条 /crew 消息后，
 
 ## 能力要点
 
-- 卡片合同含 proof 命令与 token 预算，proof 通过才算完成（工具守卫强制）
-- coordinator 负责修复、重试、改范围或拆分卡，仅在需要时提问
-- 最多六张卡并行，每张卡独立 writer
-- 本地仪表盘实时展示卡片、运行、会话、工具调用与判定
+- 卡片完成由 proof 命令退出码强制验收（tool guard 保证）
+- 一条消息扇出最多六张并行卡片，每卡设 token 硬预算
+- lineups 机制用一个 JSON 文件定义专用团队角色（内置 security/design/pentest 示例）
+- 本地仪表盘实时展示每张卡的运行、会话、工具调用与裁决
 
 ## 适用场景
 
-- 对 Hermes Agent 说一句话即让一组 agent 交付并验证工作任务
-- 用带 proof 验证的看板替代普通待办流程
-- 在自己的 Hermes 实例上自托管运行，无遥测
+- 用一条对话指令派发并跟踪多步开发任务的完成与验收
+- 按安全/设计/渗透测试等预设角色组组建专属 agent 团队
+- 自托管环境下的多 agent 任务编排与过程可视化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Hermes Agent 的多智能体看板插件：用户发送一条 /crew 消息后，
 ## 证据(README 行号)
 
 > L20: **The smart kanban replacement for Hermes Agent.** Hermes
-> L119: |**Done means proven**|A card cannot be marked done until its proof command passes - enforced by a tool guard, in 
-> L123: |**Self-hosted**|Runs inside your own Hermes, on your own machine. No telemetry.|
+> L28: Crew asks only what it needs to deliver a good result (five questions at most, often none), writes a
+> L30: hands the card to a **coordinator** that owns it until the proof command exits 0. You get the verified
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `ebc5b3f58b6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7cd678f1dc50` · [字段定义](../../DATASET.md)*

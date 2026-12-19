@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/fullread/DeepADB) · 个人维护
 
-**让 AI agent 通过 ADB/Termux 检查与控制 Android 设备的 MCP 服务器**
+**给 AI Agent 提供通过 ADB 检查、控制与诊断 Android 设备的 MCP 服务器**
 
-TypeScript 实现的 MCP server，向 AI agent 暴露 209 个工具、5 个资源与 4 个提示词，覆盖 UI 自动化、应用管理、日志、网络抓包、基带、固件、SELinux 与硬件诊断等 49 个模块。默认在 PC 端经 ADB（USB）桥接设备；检测到 Termux 环境时自动切换为端上直连模式，经 sh/su 本地执行，同一工具面在两种模式下注册。端上特权命令通过冻结的 16 条命令允许列表经 su 提升。v1.1.4 在 Pixel 6a / Android 16 上完成回归（604 通过 / 0 失败 / 17 环境相关跳过）。
+面向 AI Agent 的 MCP 服务器，通过 ADB 或在 Termux 中直接执行的方式对 Android 设备进行巡检、控制、测试与诊断，覆盖 UI 自动化、应用管理、日志、网络抓包、基带、固件、安全与硬件诊断。提供 49 个模块共 209 个工具、5 个资源与 4 个 prompt。支持双模式运行：默认 ADB 模式在 PC 主机上经 USB 与设备通信，检测到 Android 环境时自动切换为 Termux 内经 sh/su 直接执行的 LocalBridge 模式。README 包含 1.1.3 至 1.1.7 各版本在 Pixel 6a/Android 16 上的测试基线记录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TypeScript 实现的 MCP server，向 AI agent 暴露 209 个工具、5 个资�
 
 ## 能力要点
 
-- 209 个工具覆盖 UI、日志、网络抓包、基带、固件、安全等 49 个模块
-- ADB 与 Termux 双模式，启动时自动检测切换
-- 16 条命令允许列表经 su 的特权提升路径，允许列表冻结不可配置
-- 提供 SQLite 只读检查、logcat 持久 watcher、多设备编排与插件扩展
+- 209 个工具、5 个资源、4 个 prompt 覆盖 49 个模块
+- ADB 主机桥接与 Termux 设备端直执行的双模式，启动时自动检测
+- 支持 stdio、认证 HTTP，WebSocket/GraphQL 为可选传输
+- 提供 llama.cpp 等本地模型的客户端配置文档
 
 ## 适用场景
 
-- 让 Claude Code 等 MCP 客户端直接诊断与操作连接的 Android 设备
-- 在 Termux 中端上运行 AI agent 做本地设备诊断与测试
-- 自动化 Android 应用测试、日志采集与崩溃分析
+- 让 AI Agent 通过自然语言对 Android 设备执行 UI 自动化与应用管理
+- 用 AI 辅助诊断设备问题：读取 logcat、dumpsys、设备信息
+- 在 Termux 内直接让本地模型通过 MCP 控制 Android 设备
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ TypeScript 实现的 MCP server，向 AI agent 暴露 209 个工具、5 个资�
 ## 证据(README 行号)
 
 > L8: MCP (Model Context Protocol) server for AI agents that need to inspect, control, test, and diagnose Android devices 
-> L14: DeepADB runs as a local MCP server. It uses ADB by default and automatically switches to direct execution when it d
+> L10: **209 tools, 5 resources, and 4 prompts across 49 modules**—from UI automation and application management to logs, 
+> L68: DeepADB operates in two modes, auto-detected at startup:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `dc4f1fa170a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `547024b1cfdf` · [字段定义](../../DATASET.md)*

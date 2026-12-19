@@ -1,10 +1,10 @@
 # Nano-Collective/prompt-scrubber
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber)
 
-**本地优先的提示词脱敏工具：发送云端 LLM 前替换敏感信息**
+**本地清洗提示词中敏感信息的 CLI/代理工具**
 
-prompt-scrub 在提示词离开本机前检测并替换邮箱、密钥、路径、URL、电话、信用卡、IBAN、SSN、IP 等识别性内容，映射为稳定占位符，并在本地将模型回复还原（rehydrate）。提供 CLI 与 Node.js API，含 inspect（检出实体表）、diff（前后对比）、置信度阈值、会话文件加密与 TTL 回收、剪贴板监听，以及可将 SDK 指向本地的透明脱敏代理（支持 OpenAI 上游与 SSE 流式）。README 明确声明这是内容层的部分防护而非匿名化，不覆盖网络层、风格指纹等。
+本地运行的 Node.js 工具：在提示词发送到云端 LLM 之前，用本地检测器把邮箱、密钥、路径、电话、地址、信用卡号、IP 等标识性内容替换为稳定占位符，并提供 inspect（检测实体与置信度）、diff（前后对比）、--min-confidence 阈值过滤；响应返回后在本地经会话文件还原（rehydrate）为原值。提供 CLI 与 Node.js API，支持剪贴板监听、透明代理模式、会话文件加密与 TTL 自动清理。README 明确声明它只做内容层部分防护，不提供匿名性，检测器可能漏检。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ prompt-scrub 在提示词离开本机前检测并替换邮箱、密钥、路径�
 
 ## 能力要点
 
-- 10 类敏感数据本地替换为稳定占位符并支持回复本地还原
-- inspect/diff/--min-confidence 让用户在发送前审查看检出结果
-- 透明脱敏代理可将 SDK 流量导向本地，出站脱敏、回程还原
-- 会话文件支持加密（PROMPT_SCRUB_KEY）与 TTL 自动回收
+- 本地映射敏感内容为占位符并支持本地还原响应
+- inspect/diff/--min-confidence 提供发送前审查机制
+- 透明代理模式：SDK 指向本地代理转发上游 API
+- 会话文件加密与 TTL 垃圾回收
 
 ## 适用场景
 
-- 把含个人信息的提示词脱敏后再发给云端 LLM
-- 让现有 OpenAI SDK 应用无改动地经过脱敏代理
-- 在发送前用 inspect 审查哪些实体被检出、哪些可能漏检
+- 向云端 LLM 提问前清除邮件、密钥、路径等标识内容
+- 通过本地代理拦截并清洗发往上游 API 的请求
+- 在本地安全还原模型响应中的占位符
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ prompt-scrub 在提示词离开本机前检测并替换邮箱、密钥、路径�
 ## 证据(README 行号)
 
 > L5: `prompt-scrub` is a local-first utility designed to strip identifying content out of prompts and messages before the
-> L133: prompt-scrub proxy --target https://api.openai.com --port 8080 &
+> L16: It maps sensitive data (emails, secrets, paths, URLs, phone numbers, postal addresses, credit cards, IBANs, SSNs, I
+> L130: **CLI: Run a transparent scrubbing proxy**
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `14d80aee6b37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c0a3beb60be` · [字段定义](../../DATASET.md)*

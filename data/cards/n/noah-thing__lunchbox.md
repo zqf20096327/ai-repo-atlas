@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
 
-**多 AI agent 共用协作的桌面工作区（Mac/Win/Linux）**
+**桌面共享 agent 房间：多厂商 CLI agent 协作同一任务**
 
-基于 Electron 的桌面应用：把 Claude Code、Codex、Grok Build、Gemini CLI 等 CLI agent 与本地模型（Ollama/LM Studio/llama.cpp）、16 家 API key 供应商聚合进同一个'房间'，各 agent 共享一段记忆、互相转交任务、接续用量额度，并在声称测试通过时核验是否有成功的运行记录。提供四档权限模式、定时 Flows、用量统计与按房间快照回滚。通过一行脚本或安装包安装，各 agent 沿用用户已有登录，数据存于本地。版本 0.1.6，版权保留未附开源许可说明。
+基于 Electron 的桌面应用，把 Claude Code、Codex、Grok Build、Antigravity、OpenCode 等 CLI agent 与本地模型放进同一会话，共享同一记忆，相互移交任务并校验彼此结果；某个 agent 达到用量上限时由下一个接续。使用用户在各厂商已有的登录与套餐，数据不经 Lunchbox 服务器。提供 Pool 用量汇总、缓存优化 Savings、25 个 Flows 定时任务模板、四级权限模式与命令拦截规则。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多 vendor agent 在同一对话与同一记忆中协作，额度用尽自动交接
-- 对'测试通过'等声明要求匹配的成功命令运行记录（Proof）
-- Plan/Ask/Auto/Full access 四档权限模式与命令黑名单
-- 支持 Ollama、LM Studio、llama.cpp 本地模型及 16 家 API key 供应商
+- 多厂商 agent 同房间协作，共享版本化记忆块，按增量发送
+- 用量上限自动切换接续 agent 并交接任务简报
+- Proof 机制要求测试通过声明附带修改后的 0 退出运行记录
+- Plan/Ask/Auto/Full access 四级模式与 `rm -rf ~` 等命令拦截
 
 ## 适用场景
 
-- 让 Claude Code、Codex、Grok 等多个 agent 共同完成一个开发任务
-- 某个 agent 用量达限时自动由下一个接手同一任务
-- 按计划定时运行测试或 SEO 检查（Flows）
+- 让 Claude、Grok、Codex 在同一任务上分工协作并互相校验
+- 本地模型（Ollama/LM Studio/llama.cpp）与云端 agent 混合编队
+- 按日程自动运行夜间测试、SEO 检查等定时流程
+- 汇总各订阅套餐与 API key 的用量与重置时间
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L34: Lunchbox is a shared agent room: a desktop app where AI agents from different vendors work in one conversation with
-> L36: It supports Claude Code, Codex, Grok Build and Gemini CLI, OpenCode and other command line agents, local models thr
+> L36: It supports Claude Code, Codex, Grok Build, Antigravity, OpenCode and other command line agents, local models throu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `54a21c10a3dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8233732bc219` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Julia · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JuliaAI/DearDiary.jl) · [官网](https://juliaai.github.io/DearDiary.jl/) · 组织维护
 
-**Julia 编写的 ML 实验跟踪器：记录实验环境与指标**
+**Julia 的机器学习实验追踪库，记录训练参数、指标与环境**
 
-面向 Julia 生态的机器学习实验跟踪库：跟踪项目、实验、迭代、参数、指标与带标签资源，迭代形成父子树以支持 HPO 扫描与分布式 worker。内置 REST API 服务端与 Julia 客户端，`with_iteration` 自动标记成功/失败并快照 `Manifest.toml`、Julia 版本与 git SHA，`DearDiary.restore` 可将环境重建到新目录。元数据存于单文件 DuckDB，artifact 可内联、存本地文件系统或 S3 兼容对象存储（AWS S3、MinIO、Cloudflare R2），并提供服务端渲染的 Web 面板与模型注册表。通过 Julia Pkg 安装。
+用 Julia 编写的机器学习实验追踪工具：记录每次训练的参数、指标、保存的文件与完整 Julia 环境（Manifest.toml 快照），默认存于单个 DuckDB 文件，也可通过 HTTP 记录到共享服务器并以内置 web 仪表板浏览。支持迭代管理、指标曲线、环境还原（restore）、模型注册表（staging/production 流转）、项目级权限控制，以及文件系统或 S3 兼容存储的 artifact 后端。面向 Julia 机器学习开发者，需 Julia 1.10 以上。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 项目/实验/迭代四级跟踪面，迭代父子树支持 HPO 与分布式
-- 每次迭代记录 Manifest.toml 快照、Julia 版本与 git SHA，支持环境重建
-- 单文件 DuckDB 元数据存储，artifact 支持本地与 S3 兼容后端迁移
-- 内置 REST API、Web 面板、用户权限管理与模型注册表
+- 每次运行保存完整 Julia 环境快照，可一键还原依赖树
+- 默认单 DuckDB 文件即可运行，无需服务器；多人场景切换 HTTP 共享服务器
+- 模型注册表支持版本 staging/production 流转并归档旧版本
+- 提供 MCP 服务器接口供 Claude Code 等 AI 助手客户端查询与写入
 
 ## 适用场景
 
-- 我在 Julia 中训练模型时记录参数、指标与运行状态
-- 我需要按每次运行快照依赖环境以便复现实验
-- 团队通过远程 REST 客户端与 Web 面板管理实验和模型注册表
+- 记录并对比 Julia 机器学习实验的超参数与指标
+- 团队共享实验结果并按项目分配读写权限
+- 从任意历史迭代还原环境以复现过去的运行
+- 管理模型 checkpoint 版本并追踪其来源迭代
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: # DearDiary.jl
-> L37: Reproducible ML depends on knowing what code, data, and environment produced each result. Established trackers such
+> L14: DearDiary records what you train: the parameters you chose, the metrics you got, the files
+> L117: result. Established trackers such as MLflow, Weights & Biases, and Aim are Python-first,
+> L109: With ModelContextProtocol.jl installed, `DearDiary.run_mcp` serves DearDiary to MCP
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `4f91d9f4f7f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e51366988621` · [字段定义](../../DATASET.md)*

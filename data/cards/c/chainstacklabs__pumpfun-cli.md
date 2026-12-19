@@ -2,15 +2,15 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/chainstacklabs/pumpfun-cli) · 组织维护
 
-**pump.fun 代币发行与交易的命令行工具**
+**在 pump.fun/Raydium LaunchLab 交易与发币的命令行工具**
 
-Chainstack 团队开源的独立 CLI，用于在 Solana 上的 pump.fun 发币、买卖代币、查询代币信息与钱包管理。设计为无状态，面向人类、脚本与 LLM agent 三类使用者，另有配套的 agent 交易 skill。命令分为发现类（浏览/搜索代币，零配置）与交易类（买卖/launch/迁移，需 Solana RPC）。私钥以 AES-256-GCM + scrypt 加密存储。安装需 uv 与 Python 3.12+，支持 macOS/Linux/Windows(WSL)。
+Chainstack Labs 维护的无状态 Solana 交易 CLI：在 pump.fun 与 letsbonk.fun、StonkFun 等 LaunchLab 的 bonding curve 上买卖，跟踪毕业币进入 PumpSwap 与 Raydium CPMM，并可发行代币。每个命令支持 --json 输出，供脚本与 AI agent 调用。钱包以 AES-256-GCM 加密存储，交易经用户自己的 RPC 节点发送，支持 --dry-run 预览。README 声明仅用于学习目的，不可用于生产，交易花费真实资金。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Chainstack 团队开源的独立 CLI，用于在 Solana 上的 pump.fun 发币�
 
 ## 能力要点
 
-- 无状态 CLI，面向人类、脚本与 LLM agent 使用
-- 代币发现命令零配置即可使用
-- 本地钱包管理，私钥 AES-256-GCM + scrypt 加密
-- 配套 Claude Code agent 技能与 hooks（自动 lint、密钥防护）
+- 覆盖 bonding curve、PumpSwap、Raydium CPMM 的买卖与发币
+- 所有命令支持 JSON 输出，供脚本与 AI agent 使用
+- 钱包加密存储（AES-256-GCM + scrypt），私钥不进日志
+- 支持 --dry-run 预览与交易上链状态回报
 
 ## 适用场景
 
-- 通过命令行浏览与搜索 pump.fun 上的新代币
-- 脚本化执行代币的买卖、发行与迁移操作
-- 让 LLM agent 调用 CLI 执行 pump.fun 交易
+- 在 pump.fun 和 LaunchLab 上按命令行买卖代币
+- 发行新代币并在同一交易中完成首笔买入
+- 让脚本或 AI agent 通过 JSON 输出自动化交易流程
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Chainstack 团队开源的独立 CLI，用于在 Solana 上的 pump.fun 发币�
 
 ## 证据(README 行号)
 
-> L5: Built from experience developing pumpfun-bot, distilled into a stateless CLI designed for humans, scripts, and LLM a
-> L7: > Check out also our skill for trading on pump.fun with OpenClaw and other agents.
+> L11: A stateless command-line tool for trading on **pump.fun** and on **letsbonk.fun**, **StonkFun** and every other lau
+> L13: It is distilled from pumpfun-bonkfun-bot and works on macOS, Linux and Windows through WSL; native Windows is not t
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `06bdac2cca1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b2349c4915de` · [字段定义](../../DATASET.md)*

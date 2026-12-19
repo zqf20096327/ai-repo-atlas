@@ -2,9 +2,9 @@
 
 ⭐ 28 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/IrtezaAsadRizvi/article-writing-skills) · 个人维护
 
-**以知名工程师思维为范式的写作提示词/技能合集**
+**以知名工程师思维方式撰文/写博客的提示词技能集**
 
-收录结构化写作技能（SKILL.md 格式的提示词集合），模拟知名工程师与研究者（如 Andrej Karpathy）的思考与写作方式，用于探索主题、起草文章/博客/论文。技能为纯 Markdown，可载入 Claude Code 技能目录，或作为系统提示粘贴到 Claude、ChatGPT、Gemini 等任意 LLM。README 明确声明不用于代笔冒充本人、不追求表层文风模仿、非官方关联。当前含 1 个技能，接受社区贡献。
+一个提示词与系统提示词集合，收录以知名工程师/研究者（如 Andrej Karpathy）思维方式建模的写作技能，每条技能为自包含的 SKILL.md/Markdown 文件。使用方式包括放入 Claude Code 的 skills 目录按名调用，或作为 system prompt 粘贴到 Claude、ChatGPT、Gemini 等任意 LLM。定位为思考框架而非风格模仿，明确不用于冒名代笔。MIT 许可，社区维护，欢迎 PR 贡献新技能。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 以 SKILL.md 形式捕获特定研究者的思考模式
-- 模型无关的纯 Markdown，可用作任意 LLM 的系统提示
-- 提供 Claude Code 技能目录加载与粘贴两种使用方式
-- MIT 许可，接受社区 PR 贡献新技能
+- 技能为纯 Markdown/SKILL.md，模型无关，可用作 system prompt
+- 提供 Claude Code skills 目录的安装使用方式
+- 编码思维模式（框架、类比、展开顺序）而非表面文风
+- 明确声明与被模仿人物无关联、禁止冒名使用
 
 ## 适用场景
 
-- 写技术博客或论文时借用特定专家的思考框架破题
-- 以喜欢的教育者会采用的方式理解难懂概念
-- 为自定义 GPT/Claude Projects/Cursor rules 配置写作提示
+- 工程师写技术博客、设计文档或 RFC 时借用思考框架
+- 研究者起草论文或讲稿时检验论证框架
+- 学习者按某位专家的讲解方式理解难概念
+- 为自定义 GPT/Claude Projects/agent 构建写作提示词
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: > A curated collection of **writing skills, prompts, and system prompts** modeled on how famous engineers, scientist
-> L17: This repo holds **"article-writing skills"** — structured prompts that capture *how* a specific well-known engineer
-> L60: Yes — specifically for *article, blog, and paper writing* through the lens of specific thinkers. Each skill is a se
+> L18: This repo holds **"article-writing skills"** — structured prompts that capture *how* a specific well-known engineer
+> L61: Yes — specifically for *article, blog, and paper writing* through the lens of specific thinkers. Each skill is a se
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `6628b00633c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `be1c883646bd` · [字段定义](../../DATASET.md)*

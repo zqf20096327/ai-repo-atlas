@@ -1,10 +1,10 @@
 # DresdenGman/DresdenGman
 
-⭐ 25 · 推送 2026-12-15 · [GitHub](https://github.com/DresdenGman/DresdenGman) · 个人维护
+⭐ 25 · 推送 2026-12-15 · [GitHub](https://github.com/DresdenGman/DresdenGman) · 个人维护 · 中文 README
 
-**学生开发者个人主页：可信 ML 开源贡献与项目集**
+**可信机器学习方向学生的个人项目档案：预测不确定性校准研究**
 
-个人开发者作品集型 README：作者自述为学生开发者，聚焦应用数学、机器学习与科学软件交叉领域，主题为计算结果的可信性（不确定性、溯源、假设、失效条件）。内容收录 21 个已合并的上游工程 PR（涉及 StatsForecast、SALib、MAPIE、Fairlearn、NeuralForecast 等 14 个仓库），以及 4 个在研/在线项目（GERT 电网极端风险工具、EPSILON 量化决策实验室、回测取证研究、PJM 冬季预测）。页面仅作展示，不含可安装的本体产品。
+作者个人主页式 README，围绕“让系统承认自己可能出错”的主题组织三个项目：QuietFrame 低成本视障辅助眼镜（置信度低于 0.70 不输出引导，OSHWA 认证开源硬件）、QuietForecast 语音播报电网停电预报、GERT 电网极端风险工具（校准门控决定是否发布预测），以及负荷预测区间覆盖与回测泄漏的两项研究和一篇被作者主动终止的量化策略记录。各项目均附调查数据、评估结果、Zenodo DOI 与已知局限说明。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 记录 21 个已合并的上游工程 PR，覆盖 14 个仓库/13 个所有者
-- 在研项目包括 GERT 电网极端风险概率决策系统与 EPSILON 量化决策实验室
-- 明示方法论：负结果、校准与不确定性、溯源可核查、评审记录
+- QuietFrame：低于 0.70 置信度的检测不输出引导，成本 US$32.29
+- GERT：预测需通过预注册校准门，v1.4 未达标即拒绝发布
+- 38 个极端寒潮事件的 conformal 区间覆盖分析，两篇论文在审
+- 主动记录并终止信息系数 0.94 的泄漏策略，修正后为 0.10
 
 ## 适用场景
 
-- 了解该开发者的开源工程贡献与证据记录
-- 查看其电网风险与量化研究项目的入口
-- 作为可信 ML 方法论的参考性工作样本
+- 了解预测区间在极端天气下的覆盖失效研究
+- 参考置信度门控输出的辅助设备设计
+- 查看带 DOI 存档与局限说明的开源硬件/软件项目
 
 ## 场景标签
 
- · 领域:机器学习/科学计算（个人主页）
+ · 领域:科研/个人作品集
 
 ## 证据(README 行号)
 
-> L13: I am a student developer working at the intersection of applied mathematics, machine learning, and scientific softw
-> L21: |Merged upstream engineering pull requests|**21**|
+> L1: Dresden — Applied Mathematics · Trustworthy ML · Scientific Open Source
+> L10: # I build systems that admit when they might be wrong — then test them where they break.
+> L63: **Two solo-author papers, both under review.** *Under review means exactly that — neither has been accepted.*
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `5b9f0152845c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `7cfedc113593` · [字段定义](../../DATASET.md)*

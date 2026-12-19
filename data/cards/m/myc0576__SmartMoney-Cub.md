@@ -2,17 +2,17 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/myc0576/SmartMoney-Cub) · 个人维护 · 中文 README
 
-**只读式交易复盘记录与评审工具：给主观交易者留存证据链**
+**面向个人交易者与 AI agent 的只读交易复盘与规则演进工具**
 
-面向主观 A 股交易者的本地优先交易日志与复盘框架：对市场与执行只读（不下单、不撤单、不连券商），对用户自己的日志可写。外部 Agent 或 CLI 调用产生 Run Envelope 与 Evidence Pack，经确定性重放、D1/D3 结果评审与人工晋级门槛后进入规则演化。支持 Jev（TypeSafe/OpenRouter）可选类型化判断层，内置含 240 案例的冻结离线基准 finance-jev-v1；另提供自托管 OpenAI 兼容网关 alphatech.net.cn（可选，人民币计费）。核心无内嵌 LLM、无券商连接，Python 包不在 PyPI，经 GitHub Releases 的 wheel 或源码 pip -e 安装。
+本地优先的交易日志与复盘引擎：导入成交记录（CSV/TSV/XLSX/PDF，可选本地 OCR），用 Decimal FIFO 重建持仓片段，做七维归因、点时科学评估与 Triple Barrier 结果模拟；核心零第三方依赖、无内嵌 LLM、离线运行，沙箱捕获证据包并支持 Ed25519 签名。Challenger 规则先在 Shadow 观察沉默运行，升级或回滚需人工签署确认。通过 CLI skill 接入 codex/claude/deepseek-harness 等 agent，仅 18 个 JSON 命令且禁止直接访问 SQLite 与凭据。无下单、撤单与荐股功能，明确声明不提供投资建议。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- Run Envelope / Evidence Pack 冻结工件与确定性重放，SHA256 封存清单防篡改
-- 内置 240 案例、四赛道的 finance-jev-v1 冻结离线基准
-- 可选 Jev 类型化判断层（TypeSafe 直连 / OpenRouter 双后端），算术与时间校验仍由确定性 Python 执行
-- 声明式只读策略 READ_ONLY_NO_ORDER_NO_CANCEL_NO_TRADE，规则晋级需人工门槛
+- 30 秒成交清单体检：七维归因矩阵，缺证据的指标留空
+- 点时评估 v2：13 个溯源字段，Triple Barrier 结果模拟，区分过程质量与结果质量
+- 沙箱证据包 + sha256 封存 + 可选 Ed25519 签名，SQLite 任务账本记录恢复检查点
+- agent 经 CLI skill 接入（18 个 JSON 命令），Champion 变更需人工签署确认
 
 ## 适用场景
 
-- 把每日交易计划、持仓截图与成交记录整理成可复盘的证据链
-- D1/D3 结果出来后评审规则应晋级、降级还是删除
-- 用冻结基准离线评测 LLM 在金融判断任务上的表现
-- 让外部 Agent 跑离线任务并生成可审计、可重放的评审工件
+- 导入券商成交记录做结构化复盘与归因
+- 让 AI agent 提出 Challenger 规则并经人工审批演进
+- 团队用 Postgres 自托管多租户交易日志
 
 ## 场景标签
 
-`金融量化` `模型评测` · 领域:评测与运维
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L18: `smartmoney-cub-harness` is a **local-first, agent-agnostic trading journal and review harness**: read-only over ma
-> L20: External Agent or CLI caller → Run Envelope → frozen Benchmark/Evidence Pack → deterministic replay → explicit huma
-> L26: SmartMoney-Cub supports Jev (TypeSafe | OpenRouter) as an optional typed-judgment layer with two pluggable backends
+> L90: - **Original files stay within the local workbench or your chosen tenant deployment.** Local import and OCR keep ra
+> L29: 4. **CLI-only agent integration and MycEvo export.** Install the skill with `smcub skill install --target codex`, o
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `1174ac581b80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `8d79dd4dceca` · [字段定义](../../DATASET.md)*

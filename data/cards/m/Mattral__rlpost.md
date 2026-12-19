@@ -2,44 +2,43 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Mattral/rlpost) · 个人维护
 
-**LLM 后训练代码集：SFT、奖励模型、PPO、DPO 的训练实现**
+**LLM 后训练算法库：SFT/奖励模型/PPO/DPO 从零实现**
 
-面向开发者的语言模型后训练 Python 包（rlhf_platform），提供 LoRA SFT（经 Hugging Face Trainer）、偏好奖励模型训练、PPOTrainer（GAE、裁剪策略损失、KL 惩罚）与 DPOTrainer。四条 Typer 命令中仅 train-sft 与 train-reward 实际训练；run-dpo 打印占位符不训练，train.py 退出码 2。README 自述多项未完成：DPO/PPO 测试 11 个失败、PPO 的 log-prob 采集存在已知 bug、TRL 对齐未做。仅 CPU 单测，无 GPU 基准，未记录安装运行（pip install -e . 未执行）。
+以 Python 包形式实现语言模型后训练四类算法：SFT、Bradley-Terry 奖励模型、PPO 与 DPO，各含独立 trainer 与 Typer CLI 命令。提供 --tiny 路径在 CPU 上训练内置 tiny Llama，不下载模型；支持 checkpoint 写入与跨进程恢复的一致性校验。DPO 损失与 TRL 1.17.1 做了数值对齐测试。限制：默认 CLI 路径仅覆盖 --tiny，非 tiny 命令退出非零；README 记录尚无 GPU 基准与覆盖率数据，train.py 不可用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- PPOTrainer 实现 GAE、裁剪策略损失、价值损失、熵与 KL 项
-- DPOTrainer 实现序列级 DPO 损失（冻结参考策略）
-- toy 模式切 Anthropic HH-RLHF 至 1,000 行
-- 四条 CLI 命令：train-sft/train-reward 可训练，run-ppo/run-dpo 未接线
+- SFT、奖励模型、PPO、DPO 四个独立 trainer 与四个 CLI 命令
+- --tiny 路径在 CPU 训练 tiny Llama，不下载模型
+- DPO 损失与 TRL 1.17.1 对齐测试，误差在 1e-6/1e-5 内
+- 支持 checkpoint 写入与跨进程 resume 的权重一致性校验
 
 ## 适用场景
 
-- 学习或审查 PPO/DPO/RM/SFT 的后训练参考实现
-- 在 CPU 上跑 toy 模式（distilgpt2 + bert-tiny）熟悉流程
-- 按 ROADMAP.md 跟踪修复进度后做二次开发
+- 在 CPU 上学习和验证 RLHF/SFT/DPO 训练流程
+- 对照 TRL 实现核对 DPO/PPO 损失数值行为
+- 基于该代码库继续搭建自己的后训练管线
 
 ## 场景标签
 
-`微调` `强化学习` · 领域:训练与推理
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Code for language-model post-training: supervised fine-tuning, a reward model, PPO, and DPO.
-> L33: |`src/rlhf_platform/ppo_engine.py`|The only PPO implementation: `PPOTrainer`. GAE, a clipped policy loss, an unclip
-> L35: |`src/rlhf_platform/sft_engine.py`|LoRA SFT through the Hugging Face `Trainer`.|
+> L41: |`src/rlpost/cli.py`|Four Typer commands. Each `--tiny` path trains on CPU. See below.|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `befd6c4d04aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9b9aa536de7f` · [字段定义](../../DATASET.md)*

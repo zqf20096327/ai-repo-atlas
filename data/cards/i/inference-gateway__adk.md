@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/inference-gateway/adk) · 组织维护
 
-**Go 语言的 A2A 协议 Agent 开发工具包**
+**Go 库：按 A2A 协议构建可互操作的 AI agent**
 
-一个用 Go 编写的 Agent Development Kit，用于构建符合 Agent-to-Agent (A2A) 协议的智能体服务端与客户端。提供 A2A JSON-RPC 全套方法实现（任务发送、流式响应、取消、推送通知配置、扩展 Agent 卡片等），支持多 LLM 提供商接入（Anthropic、DeepSeek、Ollama、llama.cpp 等）、MCP 客户端、回调生命周期钩子、文件工件存储（文件系统/MinIO）与内存/Redis 队列后端，并集成 OpenTelemetry 观测。README 明确声明项目处于早期阶段，生产环境需使用固定版本。
+A2A ADK 是一个 Go 语言库，用于实现 Agent-to-Agent（A2A）协议的 agent。提供 A2A JSON-RPC 服务端与客户端接口、agent card 元数据、流式/后台任务处理、工具与回调钩子、OIDC/OAuth2 认证、Redis/内存存储后端、文件工件（文件系统与 S3 兼容 RustFS）、OpenTelemetry 可观测性等组件。面向需要在 Go 中构建 agent 服务并跨系统协作、委派任务的开发者。README 标注项目处于早期阶段，API 可能出现破坏性变更，生产环境需固定版本。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- A2A 协议完整实现：JSON-RPC 方法、流式响应、OIDC/OAuth2 认证、Agent 卡片发现
-- 多 LLM 提供商支持（Anthropic、DeepSeek、Groq、Cohere、Ollama、llama.cpp 等）
-- MCP 客户端与回调生命周期钩子（guardrails、缓存、日志）
-- 文件工件（文件系统/MinIO 后端）与内存/Redis 队列存储，支持水平扩展
+- 完整实现 A2A 协议，提供统一 JSON-RPC 接口的 agent 通信
+- 接入多家 LLM 提供商，含流式响应与自定义工具集成
+- MCP 客户端可连接 MCP 服务器并通过 selector 暴露工具
+- 内置 OIDC/OAuth2 认证、任务暂停/恢复与推送通知（webhook）
 
 ## 适用场景
 
-- 用 Go 构建可与其他 AI 智能体互操作的 A2A 服务端
-- 在智能体中接入 MCP 服务器的工具并通过选择器暴露
-- 企业场景下的任务管理、推送通知与 OpenTelemetry 可观测部署
+- 用 Go 构建 A2A 协议兼容的 agent 服务端
+- 让多个 agent 跨系统协作、委派任务并共享能力
+- 为 agent 服务接入流式输出、认证与可观测性组件
+- 连接 MCP 服务器并把其工具暴露给 agent
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L29: The **A2A ADK (Agent Development Kit)** is a Go library that simplifies building Agent-to-Agent (A2A) protocol comp
-> L88:  Anthropic (Claude models), Cloudflare Workers AI, Cohere, DeepSeek, Elevenlabs, Google (Gemini), Groq, llama.cpp, 
+> L86: - 🤖 **A2A Protocol Compliance**: Full implementation of the Agent-to-Agent communication standard
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `424ab738652d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e32844c7d2c7` · [字段定义](../../DATASET.md)*

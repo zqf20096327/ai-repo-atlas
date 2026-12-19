@@ -2,9 +2,9 @@
 
 ⭐ 26 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/filipw/AgentGuard) · [官网](https://filipw.github.io/AgentGuard/) · 个人维护
 
-**.NET AI agent 的声明式安全护栏与防护规则库**
+**为 .NET AI Agent 提供声明式安全护栏与合规控制**
 
-面向 .NET 开发者的 AI agent 护栏库：以可组合、可测试的声明式规则提供 PII 检测与脱敏、提示注入拦截、主题边界、Token 限额、密钥检测、内容安全、检索/工具调用/工具结果护栏及 LLM-as-judge 规则。核心引擎框架无关，可独立使用或经适配器接入 Microsoft Agent Framework、Semantic Kernel 等 .NET AI 技术栈，也可装饰任意 IChatClient。多数规则离线运行（含 ONNX 模型），另有 Azure 与远程分类器可选包，以 NuGet 包分发。
+一个 .NET 类库（NuGet 分发，MIT 许可），以可组合、可测试的声明式规则为 AI Agent 提供输入/输出护栏。核心引擎框架无关，可通过适配器接入 Microsoft Agent Framework、Semantic Kernel 等中间件管线。规则分多层：离线正则规则（输入归一化、提示注入检测、PII 脱敏、密钥检测、Token 预算）、ONNX 本地模型规则（Defender 注入分类、GLiNER NER）、远程 HTTP 分类器、以及基于 IChatClient 的 LLM-as-judge 规则（主题边界、有据性检查、版权检测等）。RAG 检索过滤与工具调用/结果护栏也内置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 声明式可组合规则：PII 脱敏、提示注入、密钥、Token 限额、内容安全
-- 框架无关核心 + Microsoft Agent Framework / IChatClient 适配
-- ONNX ML 规则与 Defender MiniLM 模型随 NuGet 打包、离线运行
-- 检索/工具调用/工具结果三层 Agentic 护栏
+- 正则/ONNX/远程分类/LLM-as-judge 四层可组合规则体系
+- 离线 PII 检测脱敏引擎，含多国实体包与可逆去标识化
+- RAG 检索片段过滤与工具调用参数/结果的注入检测
+- 默认离线可用，无需配置即可使用默认规则
 
 ## 适用场景
 
-- 为 .NET AI agent 添加输入输出安全护栏
-- 在检索内容与工具结果中拦截间接提示注入
-- 对知识库内容与对话输出做 PII 检测与脱敏
-- 离线/主权部署场景下用本地 ONNX 模型做内容安全分类
+- 上线前给 .NET AI Agent 加提示注入与越狱拦截
+- 对话系统中检测并脱敏 PII 与 API 密钥
+- 过滤 RAG 知识库内容中的间接注入与敏感信息
+- 对 Agent 响应做主题边界与版权合规检查
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L3: **Declarative guardrails and safety controls for .NET AI agents**
 > L9: What NeMo Guardrails and Guardrails AI do for Python, **AgentGuard** does for .NET - with the fluent APIs, composabl
 > L15: The core engine is **framework-agnostic** - use it standalone, with Microsoft Agent Framework, Semantic Kernel, or 
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `58ac5e296f96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `72d6c8c40d60` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/social-bro) · [官网](https://www.kenkais.com) · 个人维护
 
-**跨平台搜索 YouTube/TikTok/Instagram 的内容二创工具**
+**一站搜索 YouTube/TikTok/Instagram 并用 AI 改写脚本的工具**
 
-基于 Next.js 的 Web 应用：统一搜索 YouTube、TikTok 与 Instagram 内容，可按 @creator 过滤；支持抓取 YouTube 字幕并用 AI 生成面向其他平台的精简版本，另提供 AI 开场钩子生成与搜索历史保存。面向内容创作者，需 Node.js 18+ 与 Docker，通过 git clone 源码部署，MIT 许可。
+一个聚合三个平台内容搜索的 Web 工具：统一查询 YouTube、TikTok、Instagram，可按 @username 过滤创作者；提取 YouTube 字幕转录并生成适合其他平台的短版本；AI 生成吸引注意力的开头句（Hook）；保存搜索历史。技术栈为 Next.js/React/PostgreSQL/Prisma/NextAuth，通过 git clone 与 Docker 部署，本地运行于 localhost:3000。README 未说明所接入的具体 AI 模型或 API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三平台统一搜索并支持 @creator 过滤
-- 提取 YouTube 字幕并生成跨平台精简版本
-- AI 生成开场钩子
-- 搜索历史保存与回访
+- 统一搜索 YouTube、TikTok、Instagram，支持 @username 过滤
+- 提取 YouTube 转录文本并生成多平台短版本脚本
+- AI 生成开头钩子文案
+- 搜索历史保存
 
 ## 适用场景
 
-- 在一个入口同时搜索三个平台的内容选题
-- 把 YouTube 视频脚本改编成其他平台的短内容
-- 为视频生成开场钩子文案
+- 跨平台找同题材内容并按创作者筛选
+- 把 YouTube 视频字幕改写成其他平台的短脚本
+- 为短视频生成开头钩子文案
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: - **Content Repurposing** - Extract YouTube transcripts and generate shorter versions for other platforms
-> L9: - **Hook Generator** - AI-powered opening lines to grab attention
+> L3: Search YouTube, TikTok & Instagram from one place. Find content, grab transcripts, repurpose scripts.
+> L13: - **Content Repurposing** - Extract YouTube transcripts and generate shorter versions for other platforms
+> L20: - Docker
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `62cf7adc629a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d475e6d717ea` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/trustabl/trustabl-azure-devops) · 组织维护
 
-**在 Azure Pipelines 中扫描 AI agent 代码库可靠性的扩展任务**
+**在 Azure Pipelines 中扫描 AI agent 仓库可靠性问题的 CI 任务**
 
-Azure DevOps 流水线任务，封装专有工具 trustabl：下载其官方发布二进制（Linux/Windows/macOS），扫描源码中的工具、agent、子 agent 与 MCP 服务器，计算 readiness/risk 分数，可按风险分或严重级阈值使构建失败，并发布 trustabl.json/SARIF 构建产物与输出变量。可选 AI enrichment（BYOK，目前仅支持 Anthropic）为发现生成解释与修复建议。面向使用 Azure Pipelines 的 AI agent 开发团队；源码许可为仅限使用，禁止复制与再分发。
+Azure DevOps 流水线任务，封装 trustabl 命令行扫描器：检测源码中 tools、agents、subagents 与 MCP server，计算 readiness/risk 分数，可按分数或严重级别阈值使构建失败，并发布 JSON/SARIF 工件、运行摘要与输出变量。任务在 Linux/Windows/macOS agent 上下载官方 release 二进制并做 sha256 校验。可选 AI enrichment 步骤对 findings 生成解释与修复建议，需自带 Anthropic API key；enrichment 为 best-effort，失败不影响扫描与门禁结果。本扩展为专有许可，仅允许安装使用，不允许复制、分叉或再分发。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Azure DevOps 流水线任务，封装专有工具 trustabl：下载其官方发�
 
 ## 能力要点
 
-- 扫描 Claude Agent SDK、OpenAI Agents SDK、Google ADK、LangChain、CrewAI、AutoGen、MCP 等 agent 代码库
-- readiness/risk 评分与按阈值使流水线失败的门禁机制
-- 发布 trustabl.json、SARIF 产物与可消费的输出变量
-- 可选 AI enrichment（BYOK，Anthropic）生成解释与修复建议
+- 扫描 agent/tools/MCP server 并输出 readiness 与 risk 分数
+- 按 risk 分数或严重级别阈值使流水线失败（可选）
+- 发布 trustabl.json + trustabl.sarif 工件与 markdown 运行摘要
+- 可选 AI enrichment 生成解释与修复建议（BYOK，当前支持 Anthropic）
 
 ## 适用场景
 
-- 在 CI 流水线中对 AI agent 代码做可靠性门禁
-- 获取 agent 项目的就绪度/风险分数用于质量追踪
-- 为扫描发现生成自然语言解释与修复建议
+- 在 Azure Pipelines 中对 AI agent 仓库做可靠性扫描门禁
+- 将扫描结果以 SARIF/JSON 工件形式沉淀到流水线
+- 用 LLM 为扫描发现补充解释与修复建议
 
 ## 场景标签
 
- · 领域:AI agent 可靠性/CI 工具
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: An Azure Pipelines task that runs trustabl,
-> L5: Agents SDK, Google ADK, LangChain, LangGraph, CrewAI, AutoGen, AG2, Pydantic AI,
-> L25: - Scans your sources for tools, agents, subagents, and MCP servers.
+> L24: - Downloads the official `trustabl` release binary (Linux / Windows / macOS agents) and verifies its sha256 against
+> L26: - Computes a **readiness** score and its inverse **risk** score.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `fdc4a41af779` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `31e227d6f4df` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # OpenDataBox/OpenCook
 
-⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护
 
-**给编码代理加项目级个性化的框架：规则、配方与多层记忆**
+**为编码 agent 提供项目级个性化层：技能、记忆与自纠流程**
 
-面向编码代理（coding agent）的项目个性化层：通过 Recipes（领域实现指南）、Rules（项目约束文件）与 4 层记忆栈（Working→Episodic→Project→Long-Term）包装任意编码代理。内置 Plan→Code→Test 多代理流水线（CodeAgent 编排、PlanAgent 定位改动范围、TestAgent 验证），迭代至补丁编译测试通过，输出文件 diff、轨迹记录与结构化报告。以数据库扩展函数（SQLite/PostgreSQL/DuckDB/ClickHouse）为参考场景，机制声明领域无关。Python 3.10+ 源码安装，需 LLM API key，支持多厂商并兼容 Claude Code/Codex 等 agent。
+OpenCook 是包裹现有编码 agent 的个性化层，提供三个项目本地原语：Recipes（步骤式领域指南）、Rules（约束文件）与 4 层记忆栈（Working/Episodic/Project/Long-Term）。运行固定的 Plan→Code→Test 流水线，由 CodeAgent、PlanAgent、TestAgent 三个子代理协作，迭代至补丁编译且测试通过，每次运行输出 diff、轨迹记录与结构化报告。通过 git clone 源码安装，需 Python 3.10+ 与 LLM API key，内置 SQLite/PostgreSQL/DuckDB 内置函数实现的配方库。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Recipes + Rules + 4 层记忆的项目级个性化注入
-- Plan→Code→Test 自纠错流水线，运行至测试通过
-- 每次运行产出 diff、轨迹记录与结构化报告
-- 与 Claude Code/Codex/OpenCode 等 agent 协同工作
+- Recipes/Rules/Memory 三原语的项目级注入机制
+- Plan→Code→Test 自纠循环，三个子代理各角色可用不同模型与供应商
+- 4 层持久记忆栈跨会话保留项目知识
+- 兼容 Claude Code、Codex、OpenCode、TRAE 等多种 agent 接入路径
 
 ## 适用场景
 
-- 让编码代理按项目内部约定实现并交付可合并补丁
-- 在数据库引擎等复杂 C/C++ 代码库中实现函数
-- 跨长会话保持代理对项目约定与决策的记忆
+- 在数据库内核等代码库中注入符合内部约定的功能补丁
+- 为长期编码会话保留项目决策与发现记录
+- 让任意编码 agent 按项目规范生成可合并的补丁
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` `Agent 框架` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L34: **OpenCook is the missing layer.** It wraps any coding agent with three project-local primitives:
-> L181: OpenCook runs a deterministic **Plan → Code → Test** pipeline through three specialized agents:
+> L36: **OpenCook is the missing layer.** It wraps any coding agent with three project-local primitives:
+> L219: **Supports any LLM provider**
+> L229: |Ollama|Any local model (fully offline)|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `8ddb253162e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ca3e53fb6b0c` · [字段定义](../../DATASET.md)*

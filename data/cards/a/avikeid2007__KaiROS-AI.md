@@ -2,9 +2,9 @@
 
 ⭐ 30 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/avikeid2007/KaiROS-AI) · [官网](https://avikeid2007.github.io/KaiROS-AI/) · 个人维护
 
-**Windows/Android 本地 LLM 聊天助手，无需云端、隐私优先**
+**Windows/Android 本地运行 LLM 的离线聊天助手**
 
-基于 .NET 9 的本地 AI 助手：桌面版用 WinUI 3、移动版用 .NET MAUI，通过 LLamaSharp 0.27 在设备上运行 GGUF 格式 LLM（Qwen、Gemma、LLaMA、Phi、Mistral 等 40+ 模型目录），支持视觉模型、本地 RAG 文档对话、联网搜索、CUDA 12 GPU 加速、预检 RAM 与动态上下文。桌面版另提供 OpenAI 兼容的本地 REST API 与 RAG-as-a-Service 端点。经 Microsoft Store/MSIX/APK 分发，自包含无需安装 .NET。旧 WPF 项目已停更，新功能只进 WinUI 版。
+面向 Windows 与 Android 的本地 LLM 助手：内置 40+ 预配置模型目录（Qwen/Gemma/LLaVA 等），支持从仓库内下载 GGUF 模型后离线推理、图片多模态对话、本地文档 RAG（PDF/DOCX/TXT/CSV），并可将文档组合为独立端口的 RAG 服务端点。桌面端提供 OpenAI 兼容本地 REST API、CUDA 12 GPU 层卸载与按内存动态调整上下文；移动端针对 ARM64 优化并支持断点续传下载。分发为 MSIX/APK 安装包，也可用 .NET 9/10 SDK 从源码构建。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLamaSharp 驱动的本地 GGUF 推理，40+ 预配置模型目录
-- RAG 文档对话与 RAG-as-a-Service（每服务独立端口的本地知识库 API）
-- OpenAI 兼容本地 REST API（/chat、/chat/stream SSE）
-- CUDA 12 GPU 加速、硬件自动检测与预检 RAM 上下文动态调整
+- 40+ 模型目录与自定义 GGUF 模型导入
+- 本地 RAG 与 RAG-as-a-Service（每服务独立端口与系统提示词）
+- OpenAI 兼容本地 REST API，附多语言调用示例
+- CUDA 12 GPU 层卸载与加载前内存预检
 
 ## 适用场景
 
-- 在 Windows 或 Android 设备上离线运行 LLM 聊天
-- 用本地 PDF/DOCX 等文档做 RAG 问答
-- 通过本地 OpenAI 兼容 API 把本地模型接入 VS Code 或自研应用
-- 为多份文档各建独立的 RAG 服务端点供代码调用
+- 无网络环境下在手机或电脑上离线运行 LLM 对话
+- 与本地 PDF/DOCX 文档进行检索增强问答
+- 为本地应用暴露 OpenAI 兼容的 /chat 接口
+- 把文档组合成专用 RAG 端点供任意语言调用
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `文档问答` · 领域:对话与助手
+`RAG` `推理引擎` `聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  A powerful local AI assistant for Windows & Android
-> L42: |**Local LLM Inference**|✅|✅|
-> L71: - **Local REST API** — OpenAI-compatible `/chat` endpoint for integration with VS Code (Continue), LM Studio, or cu
+> L45: |**Local LLM Inference**|✅|✅|
+> L129: - 🤖 **Run LLMs Locally** — No internet required after model download
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `6379bb0e42e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9f93d1ae9573` · [字段定义](../../DATASET.md)*

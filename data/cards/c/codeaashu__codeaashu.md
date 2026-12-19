@@ -2,9 +2,9 @@
 
 ⭐ 27 · 推送 2026-12-11 · [GitHub](https://github.com/codeaashu/codeaashu) · [官网](https://github.com/codeaashu) · 个人维护
 
-**个人 GitHub 主页 README：展示项目与接洽方式**
+**个人 GitHub 主页 README：软件工程师的自我介绍与项目展示**
 
-这是 codeaashu（aashuu）的个人 GitHub 档案仓库，README 为个人主页介绍：自述身份为 AI 软件工程师与新兴技术研究者，列出其构建的项目（RepoXray、AVSAR、Antriview、Helpmate AI 等）、过往经历的品牌与机构，以及可承接的合同制/全职合作方向（AI SaaS、快速原型、品牌与增长策略）。仓库本身不含可安装或运行的软件，无代码、无安装说明、无依赖。
+这不是软件产品，而是一份 GitHub 个人主页 README：介绍自己为 AI 软件工程师、新兴技术研究者与写作者，列出其参与的产品（RepoXray、Safenote、Antriview 等）、可承接的合同/全职服务（AI SaaS、原型开发、设计）、技术文章发布渠道，以及社交平台联系方式。无安装、运行或使用说明，内容为个人宣传与链接索引。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 列出 10 余个自建项目（SaaS/工具/库）
-- 说明可承接的合作类型（合同制项目、原型与 MVP）
-- 附个人网站与多个社交平台链接
+- 列出最新构建的多个产品与工具条目
+- 说明可承接 AI SaaS、原型与设计类合同项目
+- 汇总 Twitter/LinkedIn/Medium 等社交与写作渠道
 
 ## 适用场景
 
-- 了解该开发者的项目与技能背景
-- 通过链接接洽合作或查看作品集
+- 了解这位工程师的背景与作品列表
+- 查找其文章与社交账号入口
+- 评估是否与其开展合作或雇用
 
 ## 场景标签
 
- · 领域:个人档案/作品集
+ · 领域:个人主页/宣传页
 
 ## 证据(README 行号)
 
-> L1: codeaashu
 > L5: ### This is aashuu ✦
 > L9: > AI Software Engineer ▪︎ Researcher in Emerging Technologies ▪︎ Writer
+> L25: - tryscribe **AVSAR** - The Intelligence System for Modern Events.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `c06b3960bd66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `868b241f1951` · [字段定义](../../DATASET.md)*

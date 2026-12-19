@@ -1,16 +1,16 @@
 # ragleap/ragleap-core
 
-⭐ 31 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 个人维护
 
-**自托管的企业级 AI 员工系统：46 个岗位角色、审批制自主执行**
+**自托管 AI 员工平台：文档问答+审批门控工具执行**
 
-自托管的 agentic 商务系统 RagLeap 的开源引擎（MIT），提供 46 个岗位角色的 AI 员工（9 个通用角色加 37 个垂直角色），通过 Graph RAG 基于自有文档运行，支持 WhatsApp/Telegram/Discord 与语音呼入。关键机制：三级自主模式（off/semi/full）与逐动作审批门、无网络沙箱内运行 Python/shell、允许清单 MCP 客户端、跨渠道持久记忆、AI Office 仪表盘。可用 Ollama 完全本地运行，或接入 19 种提供商。安装需 Docker；部分组件（voice、agents、memory、security）标注为 alpha/pre-alpha；README 自述『对早期状态诚实』，Windows 安装仅在单机测试过。
+RagLeap Core 是 RagLeap 平台的开源核心引擎，提供自托管的 AI 员工：从自有服务器上的文档回答问题，并在用户审批后才执行发邮件、写 CRM、建日历等动作。包含 50 个角色型员工、off/semi/full 三档自治模式、无网络沙箱工具、MCP 客户端 allowlist、Graph RAG（Neo4j）与 token 预算。以 PyPI/Maven/npm 多语言包发布，提供一键安装脚本与 /office 仪表盘，可用 Ollama 全本地运行。Windows 安装器仅经两台机器验证，macOS/Linux 桌面端未验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 46 个岗位角色的 AI 员工（9 通用 + 37 垂直）
-- off/semi/full 三级自主模式与逐动作审批门
-- 无网络沙箱执行 Python/shell，允许清单 MCP 客户端
-- 可配合 Ollama 完全本地运行（对话与嵌入），文档不出服务器
+- 50 个角色型 AI 员工（9 核心+37 垂直角色+评审小组）
+- 审批门控的三档自治模式，敏感角色不可完全自治
+- Graph RAG（Neo4j）与可插拔向量后端（Chroma/LanceDB/Redis 等）
+- Python/Java/npm 多语言包与 Helm/K8s/Terraform/Ansible 部署库
 
 ## 适用场景
 
-- 在我自己的服务器上用自有文档跑一个企业 AI 员工系统
-- 通过 WhatsApp/Telegram/Discord 与审批制的 AI 员工协作处理业务
-- 不想用托管云、要自持密钥与数据地部署业务 AI
+- 自托管基于自有文档的企业问答助手
+- 需要人工审批后才执行邮件/CRM/日历等动作的自动化
+- 用 Ollama 在本地无 API key 环境运行 AI 员工
+- 用 Helm/K8s 部署整套 RAG 与 agent 栈
 
 ## 场景标签
 
-`工作流自动化` `RAG` `AI 助手` · 领域:效率与自动化
+`工作流自动化` `文档问答` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L28: RagLeap Core is the open-source engine behind RagLeap — a self-hosted, agentic system that runs your business from 
-> L30: **46 role-based AI Employees:** 9 core generalist roles (AI Manager, Secretary, CEO, Sales, Support, HR, Finance, M
-> L40: - Can run fully local with Ollama for chat and embeddings (small models on a CPU are slower and less accurate than 
+> L63: RagLeap Core is the open-source engine behind RagLeap — a self-hosted AI employee platform: AI employees that ask b
+> L11: **RAG and retrieval (Python, Java, npm)**
+> L73: - Safe tools, all opt-in: Python and shell in a network-less sandbox, read-only page fetch, an MCP client with an a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c13bde6528d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5f1661238b43` · [字段定义](../../DATASET.md)*

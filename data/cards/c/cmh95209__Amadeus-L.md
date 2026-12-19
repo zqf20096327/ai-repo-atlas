@@ -2,16 +2,16 @@
 
 ⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cmh95209/Amadeus-L) · [官网](https://cmh95209.github.io/Amadeus-L/) · 个人维护
 
-**还原《命运石之门0》Amadeus 的本地 AI 桌面伴侣应用**
+**本地运行的牧濑红莉栖多模态 AI 陪伴应用**
 
-受《命运石之门0》启发的 AI 伴侣应用，复刻动画中的 Amadeus 助手：内置可本地运行的对话模型（Gemma 经 llama.cpp），语音采用 GPT-SoVITS，日语原生生成回复再翻译为 17 种显示语言；具备长期记忆（CharacterMemory sidecar、SQLite 本地存储）、图片/视频/文档读取、联网搜索与天气查询、Live2D 角色渲染与唇形同步、信任关系系统。提供 Windows/macOS/Linux 安装器，也支持连接任意 OpenAI 兼容模型服务器或云服务商。
+复刻《命运石之门0》Amadeus 系统的开源多模态 AI 陪伴应用，AGPL-3.0 协议，在 Windows/macOS/Linux 本地运行。核心组件包括交互式 Live2D 形象（口型同步、触摸反应）、GPT-SoVITS 神经语音合成（5 种语言）、基于 SQLite 与 CharacterMemory + Qwen3-Embedding sidecar 的长期记忆，以及好感度/情绪追踪系统。对话默认先以日语生成再翻译为 17 种显示语言。内置可选 llama.cpp 本地模型，也可接入本地服务器或云端 API。提供一键安装脚本与 releases 安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置本地模型（Gemma 4 经 llama.cpp），安装即用
-- 日语原生生成回复后单次调用内翻译为 17 种语言，5 种语音
-- 长期记忆 sidecar、本地 SQLite 历史存储、图片/视频/文档读取
-- 自动探测本地模型端口，连接测试显示可用模型列表
+- Live2D 形象带口型同步、情绪动画与触摸反应
+- GPT-SoVITS 本地语音合成支持 5 种语言
+- CharacterMemory + Qwen3-Embedding 长期记忆 sidecar，历史存于本地 SQLite
+- 内置 llama.cpp 本地模型，可自动适配 GPU/Apple Silicon 或切换云端 API
 
 ## 适用场景
 
-- 在自己的电脑上运行一个有长期记忆的动画角色 AI 伴侣
-- 用本地模型或自己的 API key 驱动日式语音对话
-- 通过手机远程访问桌面上的 Amadeus
+- 在本机运行一个带形象和语音的动漫角色陪伴助手
+- 用自己的本地模型服务器或云端 API key 驱动角色对话
+- 通过 Tailscale 在手机上远程访问陪伴应用
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音合成` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: Amadeus-L is a Steins;Gate 0-inspired AI assistant designed to
-> L138:  - a local server on your own GPU (llama.cpp, vLLM, or any OpenAI-compatible server)
-> L179: **Yes it can.** The conversational LLM can run **on your own GPU**
+> L15: **Amadeus-L** is an open-source (AGPL-3.0) multimodal AI companion
+> L18: avatar, **GPT-SoVITS** neural voice synthesis, persistent long-term memory,
+> L34: - **Long-term memory:** Local SQLite chat history plus a dedicated
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `41308d8b7c26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a65be192708f` · [字段定义](../../DATASET.md)*
