@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "flashserve/RAGPulse 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 42 --> 46
-    line [43, 45, 45]
+    title "flashserve/RAGPulse 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
 ```
 
-2026-11-19 43 → 2026-12-18 45（+2）
+2026-11-20 45 → 2026-12-19 45（+0）
 
 
 ---

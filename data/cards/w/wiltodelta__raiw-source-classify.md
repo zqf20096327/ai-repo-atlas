@@ -41,6 +41,18 @@
 > L5: This repository contains the unified (`61.34 MB`), CPU-only, Apache-2.0, pickle-free (`allow_pickle=False`) **AI ima
 > L30: ## Quickstart (NumPy + ONNX Runtime CPU, no PyTorch required)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wiltodelta/raiw-source-classify 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `abe8dc3ebe58` · [字段定义](../../DATASET.md)*

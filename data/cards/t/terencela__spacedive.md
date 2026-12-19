@@ -41,6 +41,18 @@
 > L11: Spacedive is a voice agent for your Mac. Hold ⌃Space, say what you want, let go: it clicks, types, picks menus and 
 > L22: |Controls your computer|✓|Clicks, types, scrolls, drags, picks menus and presses shortcuts in the app in front|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "terencela/spacedive 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-18 10 → 2026-12-19 12（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a6ff0b08e0c6` · [字段定义](../../DATASET.md)*

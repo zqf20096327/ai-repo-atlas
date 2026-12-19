@@ -44,13 +44,13 @@ CHGNet 是在 Materials Project 超过 150 万结构（146k 化合物）的 GGA/
 
 ```mermaid
 xychart-beta
-    title "CederGroupHub/chgnet 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "CederGroupHub/chgnet 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 413 --> 416
-    line [414, 415]
+    line [414, 415, 415]
 ```
 
-2026-11-19 414 → 2026-12-18 415（+1）
+2026-11-20 414 → 2026-12-19 415（+1）
 
 
 ---

@@ -45,13 +45,13 @@ Pi Studio 是 Pi 终端编码 agent 的客户端/管理工具，采用 tmux 式�
 
 ```mermaid
 xychart-beta
-    title "avatsaev/pi-studio 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 16 --> 19
-    line [18, 17]
+    title "avatsaev/pi-studio 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 15 --> 19
+    line [18, 17, 16]
 ```
 
-2026-12-17 18 → 2026-12-18 17（-1）
+2026-12-17 18 → 2026-12-19 16（-2）
 
 
 ---

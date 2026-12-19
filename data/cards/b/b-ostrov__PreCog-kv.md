@@ -46,12 +46,12 @@ PreCogKV 提供 KV-cache 潜空间引导与映射预填充：sender 模型向 re
 ```mermaid
 xychart-beta
     title "b-ostrov/PreCog-kv 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
+    x-axis ["2026-12-16", "2026-12-19"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-18 3（+0）
+2026-12-16 3 → 2026-12-19 3（+0）
 
 
 ---

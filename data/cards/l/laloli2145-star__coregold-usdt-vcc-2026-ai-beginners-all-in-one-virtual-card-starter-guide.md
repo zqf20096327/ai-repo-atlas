@@ -42,6 +42,18 @@
 > L3: # ⚡ 2026 年末 AI 新手入坑全景指南：零基础小白怎么用 CoreGold 搭建第一套全球虚拟卡？
 > L35: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 15 --> 25
+    line [16, 24]
+```
+
+2026-12-18 16 → 2026-12-19 24（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `57546378427c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 414 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/joenorton/comfyui-mcp-server) · 个人维护
 
-**让 AI agent 通过 MCP 调用本地 ComfyUI 生成图像音频视频的服务器**
+**让 AI 客户端通过 MCP 调用本地 ComfyUI 生成与迭代图像/音频/视频**
 
-基于 Python 的 MCP 服务器，向 AI 客户端（Cursor/Claude/n8n）暴露工具调用，委托本地 ComfyUI 实例生成图像、音频与视频。工具覆盖生成（generate_image/generate_song/regenerate）、任务轮询与取消、资产列表与元数据查询、参数默认值配置（运行时/配置文件/环境变量三级优先级）、自定义工作流自动发现（workflows/ 目录 JSON 文件转为工具）及资产发布到项目 web 目录。采用 streamable-http 传输，监听 127.0.0.1:9000/mcp。限制：资产注册表为临时性，asset_id 在重启或 TTL（默认 24 小时）后失效。
+轻量 Python MCP 服务器，将本地运行的 ComfyUI 实例暴露为 MCP 工具，供 Cursor、Claude、n8n 等 AI 客户端以工具调用方式生成图像、音频、视频。提供生成工具（generate_image/generate_song）、迭代工具（regenerate 基于已存工作流参数覆盖重放）、任务管理（轮询/取消/队列状态）、资产管理（元数据、24 小时 TTL）与发布工具（压缩后写入项目 web 目录并更新 manifest）。自定义工作流以 JSON 放入 workflows/ 目录即被自动发现，PARAM_* 占位符暴露参数。资产注册表为会话级，重启后 asset_id 失效。默认仅绑定 localhost。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 委托本地 ComfyUI 生成图像/音频/视频，提供 regenerate 参数覆写式迭代
-- workflows/ 目录 JSON 工作流自动发现并以 PARAM_* 占位符暴露参数
-- 资产发布工具可压缩（默认 600KB 目标）并更新 manifest 到项目 web 目录
-- 三级默认值配置：运行时 → 配置文件 → 环境变量
+- 工作流 JSON 自动发现，PARAM_* 占位符暴露参数
+- regenerate 支持基于 asset_id 的参数覆盖迭代
+- 任务轮询、取消与队列状态查询等异步管理工具
+- publish_asset 确定性压缩并支持 manifest 更新
 
 ## 适用场景
 
-- 在 Cursor/Claude 等 AI 客户端中用自然语言生成并迭代图片
-- 把生成的图片发布到网站项目并更新 manifest
-- 让 agent 轮询、取消长时生成的任务
+- 在 Cursor/Claude 中通过对话生成并迭代修改图片
+- 为网站生成素材并直接发布到项目目录
+- 通过自然语言调用自定义 ComfyUI 工作流
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L5: A lightweight MCP (Model Context Protocol) server that lets AI agents generate and iteratively refine images, audio,
-> L7: You run the server, connect a client, and issue tool calls. Everything else is optional depth.
-> L115: - You still run a local MCP server that delegates execution to ComfyUI
+> L95: This is the primary intended usage mode.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "joenorton/comfyui-mcp-server 星数(近 9 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-19"]
     y-axis "stars" 409 --> 415
     line [412, 411, 412, 410, 411, 412, 413, 414, 414]
 ```
 
-2026-11-19 412 → 2026-12-18 414（+2）
+2026-11-20 412 → 2026-12-19 414（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `9e5af4ea3cce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `7251ecdf5e84` · [字段定义](../../DATASET.md)*

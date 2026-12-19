@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eightBEC/fastapi-ml-skeleton 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 600 --> 603
-    line [602, 601, 601]
+    title "eightBEC/fastapi-ml-skeleton 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 600 --> 602
+    line [601, 601]
 ```
 
-2026-11-19 602 → 2026-12-18 601（-1）
+2026-11-20 601 → 2026-12-19 601（+0）
 
 
 ---

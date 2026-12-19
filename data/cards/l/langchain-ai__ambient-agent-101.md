@@ -45,12 +45,12 @@ LangChain 官方的教学仓库，是 LangChain Academy 内容的浓缩版，面
 ```mermaid
 xychart-beta
     title "langchain-ai/ambient-agent-101 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-19 35 → 2026-12-18 35（+0）
+2026-11-20 35 → 2026-12-19 36（+1）
 
 
 ---

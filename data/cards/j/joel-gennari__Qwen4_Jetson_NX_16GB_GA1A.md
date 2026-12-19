@@ -41,6 +41,18 @@ GA1A 是在无头 NVIDIA Jetson Orin NX 16 GB 上本地运行 Qwen4-35B-A3B IQ1_
 > L131: |Headless API|Use the authenticated GA1A endpoint at `/ga1a/v1` or the raw model at `/v1`|
 > L60: Type `\model` or `/model` in the **GA1A workstation terminal**. Choose **1** for the original **Qwen4** or **2** fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joel-gennari/Qwen4_Jetson_NX_16GB_GA1A 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `620cd440c9db` · [字段定义](../../DATASET.md)*

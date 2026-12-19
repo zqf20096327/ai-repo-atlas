@@ -41,6 +41,18 @@
 > L11: Source First is a platform, not a fixed list. It keeps a catalog of expert sources per domain (vendor guidance, sta
 > L101: |Bundled skill `source-first:consult`|How to query each kind of source. Plugin skills are not listed in the skill 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "talaria-labs/hermes-source-first 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a1248ee92fc0` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L3: > 覆盖学术论文全生命周期的 Prompt 集合（37 个 Prompt，7 个阶段）。
 > L11: 1. 打开对应的 prompt 文件，复制全文（文件页右上角的 Copy raw file）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChenZiHong-Gavin/paper-prompt 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 298 --> 302
+    line [299, 301]
+```
+
+2026-12-18 299 → 2026-12-19 301（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bad0cc835028` · [字段定义](../../DATASET.md)*

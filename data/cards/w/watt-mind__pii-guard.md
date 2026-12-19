@@ -45,13 +45,13 @@ OpenAI 兼容的隐私网关：请求经网关时用规则加本地 NER（XLM-Ro
 
 ```mermaid
 xychart-beta
-    title "watt-mind/pii-guard 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "watt-mind/pii-guard 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-11-19 17 → 2026-12-18 18（+1）
+2026-11-20 17 → 2026-12-19 18（+1）
 
 
 ---

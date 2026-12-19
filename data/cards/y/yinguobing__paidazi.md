@@ -41,6 +41,18 @@
 > L39: - **搭子说话要你自己的 API Key**（DeepSeek 写词 + 阿里百炼合成语音）。
 > L40:  不配也能玩，就是桌上四个人一句话不说。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yinguobing/paidazi 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5f2255fe60ee` · [字段定义](../../DATASET.md)*

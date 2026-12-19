@@ -40,6 +40,18 @@
 > L5: Say or type a task. Skyfall looks at your screen, then clicks and types until it is done. The model runs on your own
 > L104: |Computer use, the default|Qwen3.5 4B by Alibaba, MLX 4-bit build on a Mac, GGUF 4-bit build elsewhere|Apache-2.0|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ToxicShot09/Skyfall 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c92e803b0dbf` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Menpo 是 Menpo Project 的核心 Python 包，用于导入、操作与可视化
 
 ```mermaid
 xychart-beta
-    title "menpo/menpo 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 327 --> 330
-    line [329, 328, 328]
+    title "menpo/menpo 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 327 --> 329
+    line [328, 328]
 ```
 
-2026-11-19 329 → 2026-12-18 328（-1）
+2026-11-20 328 → 2026-12-19 328（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aaryan2304/cctv-video-anomaly-detection 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "Aaryan2304/cctv-video-anomaly-detection 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-19 13 → 2026-12-18 14（+1）
+2026-11-20 14 → 2026-12-19 14（+0）
 
 
 ---

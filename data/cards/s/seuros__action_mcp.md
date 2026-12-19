@@ -1,10 +1,10 @@
 # seuros/action_mcp
 
-⭐ 128 · Ruby · MIT · 推送 2026-12-18 · [GitHub](https://github.com/seuros/action_mcp) · 组织维护
+⭐ 128 · Ruby · MIT · 推送 2026-12-18 · [GitHub](https://github.com/seuros/action_mcp) · 个人维护
 
-**为 Rails 应用添加 MCP 协议服务器能力的 Engine**
+**给 Rails 应用添加 MCP 服务器能力的 Ruby Engine**
 
-ActionMCP 是一个 Ruby on Rails Engine，为应用添加 Model Context Protocol 服务器能力：提供 Tools、Prompts、Resource Templates 基类，带认证的 Gateway，以及 JSON-RPC Rack 端点。单一端点按请求选择无状态（2026-07-28）或有状态（2025-11-25）两种协议版本；支持参数 JSON Schema 校验、用户同意机制（requires_consent!）、表单式输入请求（request_input!）、结构化输出、长任务（MCP Tasks）、分页、自定义 vendor 方法与会话存储配置。面向需要让 LLM 通过 MCP 访问应用数据与操作的 Rails 开发者；仅支持网络部署，STDIO 传输不在范围内。
+ActionMCP 是一个 Rails Engine，为 Rails 应用提供 MCP 服务器功能：提供 Tools、Prompts、Resource Templates 的基类，带认证的 Gateway，以及实现 JSON-RPC 的 Rack endpoint。单个端点同时支持无状态（2026-07-28）与有状态（2025-11-25）两种协议版本；支持工具参数 JSON Schema 校验、用户同意（consent）、表单式 input 请求、结构化输出、长任务（Tasks）、分页、自定义 vendor JSON-RPC 方法和 MCP Apps UI 视图。面向网络部署，STDIO transport 不在范围内。要求 Ruby 4.0+、Rails 8.1.1+，数据库支持 PostgreSQL 或 SQLite3。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ ActionMCP 是一个 Ruby on Rails Engine，为应用添加 Model Context Protoco
 
 ## 能力要点
 
-- 提供 Tools/Prompts/Resource Templates 基类与认证 Gateway
-- 单一端点同时服务无状态与有状态两种协议版本
-- 支持 consent、elicitation 输入请求、结构化输出与 MCP Tasks
-- 支持自定义 vendor JSON-RPC 方法与配置化会话存储
+- 单一端点按请求选择无状态/有状态两种 MCP 协议版本
+- 工具参数支持 JSON Schema 关键字校验，可用 proc 按客户端动态生成枚举
+- 提供 consent 授权、表单式 request_input!、structured output 与有状态长任务（Tasks）
+- 可注册自定义 vendor JSON-RPC 方法，支持配置分页与会话存储类型
 
 ## 适用场景
 
-- 让 LLM 通过 MCP 调用 Rails 应用中的业务工具
-- 为已有 Rails 应用暴露 prompts 与动态资源模板
-- 运行需要用户授权或长时间执行的 MCP 工具任务
+- 把现有 Rails 应用的业务能力通过 MCP 暴露给 LLM 客户端
+- 为 Rails 项目搭建需要认证的 MCP 工具/资源服务端
+- 需要同时服务无状态与有状态 MCP 客户端的部署场景
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 协议
+ · 领域:LLM 基础设施/MCP 服务端框架
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ ActionMCP 是一个 Ruby on Rails Engine，为应用添加 Model Context Protoco
 ```mermaid
 xychart-beta
     title "seuros/action_mcp 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 124 --> 129
+    line [125, 128]
 ```
 
-2026-11-19 125 → 2026-12-18 125（+0）
+2026-11-20 125 → 2026-12-19 128（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `adea98577c77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `92da5f4cfcdd` · [字段定义](../../DATASET.md)*

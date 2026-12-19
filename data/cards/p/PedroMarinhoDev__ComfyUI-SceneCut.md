@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PedroMarinhoDev/ComfyUI-SceneCut 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "PedroMarinhoDev/ComfyUI-SceneCut 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-19 9 → 2026-12-18 10（+1）
+2026-11-20 10 → 2026-12-19 10（+0）
 
 
 ---

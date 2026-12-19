@@ -2,9 +2,9 @@
 
 ⭐ 125 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
 
-**为 MCP 客户端中的 LLM 代理提供实时网球比分与数据的 MCP 服务器**
+**给 MCP 客户端中的 LLM agent 提供实时网球比分与赔率的 MCP 服务器**
 
-Live Tennis API 的 MCP 服务器，通过 stdio 或托管 HTTP 端点向 Claude、Cursor、Zed、Codex 等客户端提供 22 个只读工具：覆盖 ATP/WTA/Challenger/ITF 的实时比分、赛程、球员档案、1968–2022 历史档案、赔率、排名、比赛统计与模型胜率分析，按 FREE/BASIC/PRO/ULTRA 四档订阅分级。针对免费档 100 请求/日的限流与 403 升级错误，工具以普通结果形式返回可读的套餐说明；密钥经环境变量读取，不出本机。需 Node 20+，MIT 许可。
+Live Tennis API 的 MCP 服务器，向 Claude、Cursor、Zed、Codex 等 MCP 客户端暴露约 25 个只读工具：进行中/即将开始的比赛、比分、球员、赛程、排名、赔率、比赛统计，以及 1968–2022 历史战绩档案与模型胜率分析。按 FREE/BASIC/PRO/ULTRA 四档计划分级开放工具，遇档位限制时以普通结果返回可读的升级说明而非错误；提供 stdio（密钥留在本地）与托管 Streamable-HTTP 两种端点。分发方式为 npx 按需拉取，需 Node 20+ 与 API key。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Live Tennis API 的 MCP 服务器，通过 stdio 或托管 HTTP 端点向 Claude
 
 ## 能力要点
 
-- 22 个只读 GET 工具：比分、球员、赛程、1968–2022 结果档案、赔率、排名、图表统计
-- 套餐分级感知：403 时返回可读的升级说明而非裸错误
-- 提供 stdio 本地运行与托管 Streamable-HTTP 端点两种接入方式
-- 捆绑 polymarket-tennis Agent Skill（仅观察，不下单）
+- 约 25 个只读 MCP 工具，覆盖实时比分、赔率、排名、统计与 1968–2022 历史档案
+- 档位感知：命中计划限制时返回可读说明与升级指引，check_api_status 可诊断 key 所在档位
+- 支持 stdio 本地运行（key 不离开本机）与托管 Streamable-HTTP 端点
+- 附带 polymarket-tennis Agent Skill，提供市场对齐与结算规则参考（仅观察，不下单）
 
 ## 适用场景
 
-- 在 Claude/Cursor 中直接询问正在进行的比赛比分与赔率
-- 查询跨时代球员交锋与历史大满贯结果
-- 为网球交易获取 Polymarket/Kalshi 结算规则与价格视图
+- 在 Claude/Cursor 中直接问询正在进行的网球比赛比分与胜负概率
+- 查询球员排名、交手记录与历史大满贯成绩做数据研究
+- 体育交易场景下结合 Polymarket/Kalshi 规则核对网球市场数据
 
 ## 场景标签
 
- · 领域:体育数据/LLM 工具接入
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **MCP server for the Live Tennis API.**
-> L7: Give Claude, Cursor, Zed or any MCP client live tennis scores, players and
-> L23: claude mcp add livetennis -e LIVETENNISAPI_KEY=twjp_… -- npx -y livetennisapi-mcp
+> L9: statistics, charting and model win-probability tools are included, and require
+> L51: ## Tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "livetennisapi/livetennisapi-mcp 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-07", "2026-12-14", "2026-12-18"]
-    y-axis "stars" 124 --> 136
-    line [135, 129, 126, 125, 126, 125, 125]
+    title "livetennisapi/livetennisapi-mcp 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-12-07", "2026-12-14", "2026-12-19"]
+    y-axis "stars" 124 --> 130
+    line [129, 126, 125, 126, 125, 125]
 ```
 
-2026-11-19 135 → 2026-12-18 125（-10）
+2026-11-20 129 → 2026-12-19 125（-4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `7fd049eda422` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `01dacb8567f3` · [字段定义](../../DATASET.md)*

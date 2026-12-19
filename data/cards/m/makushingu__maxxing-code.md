@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "makushingu/maxxing-code 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-18"]
+    title "makushingu/maxxing-code 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-14 4 → 2026-12-18 6（+2）
+2026-12-14 4 → 2026-12-19 6（+2）
 
 
 ---

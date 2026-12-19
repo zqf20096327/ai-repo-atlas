@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 20 --> 52
-    line [22, 24, 50]
+    title "jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 19 --> 60
+    line [22, 24, 50, 57]
 ```
 
-2026-12-16 22 → 2026-12-18 50（+28）
+2026-12-16 22 → 2026-12-19 57（+35）
 
 
 ---

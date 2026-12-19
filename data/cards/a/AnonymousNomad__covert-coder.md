@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnonymousNomad/covert-coder 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    title "AnonymousNomad/covert-coder 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-11-19 53 → 2026-12-18 54（+1）
+2026-11-20 54 → 2026-12-19 54（+0）
 
 
 ---

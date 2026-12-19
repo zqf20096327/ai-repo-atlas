@@ -41,6 +41,18 @@ Audio Imperia Talos Vol 1 的 Windows 参考页面：记录电影铜管采样库
 > L44: * Runs inside the Kontakt player or Kontakt full version on Windows 10 and 11, 64-bit only.
 > L73: Audio Imperia, Talos, and Kontakt are trademarks of their respective owners. This page documents release history fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tendaikuznetsov/audio-imperia-talos-vol-1 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 84 --> 243
+    line [97, 230]
+```
+
+2026-12-18 97 → 2026-12-19 230（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8a50acb9eaab` · [字段定义](../../DATASET.md)*

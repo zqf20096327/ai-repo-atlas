@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 6 --> 85
-    line [12, 28, 50, 58, 78, 77, 79]
+    line [12, 28, 50, 58, 78, 77, 79, 79]
 ```
 
-2026-12-10 12 → 2026-12-18 79（+67）
+2026-12-10 12 → 2026-12-19 79（+67）
 
 
 ---

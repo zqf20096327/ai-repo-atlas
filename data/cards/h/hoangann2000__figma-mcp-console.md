@@ -45,13 +45,13 @@ MCP 服务器，通过本地桥接（端口 2000）与 Figma Desktop 开发插�
 
 ```mermaid
 xychart-beta
-    title "hoangann2000/figma-mcp-console 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-18"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 18]
+    title "hoangann2000/figma-mcp-console 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 21
+    line [14, 15, 18, 20]
 ```
 
-2026-11-19 14 → 2026-12-18 18（+4）
+2026-11-20 14 → 2026-12-19 20（+6）
 
 
 ---

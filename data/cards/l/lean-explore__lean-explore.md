@@ -45,13 +45,13 @@ LeanExplore 为 Lean 4 声明提供搜索服务，已索引 Mathlib、Batteries�
 
 ```mermaid
 xychart-beta
-    title "lean-explore/lean-explore 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-02", "2026-12-13", "2026-12-18"]
-    y-axis "stars" 81 --> 86
-    line [82, 83, 84, 85, 85]
+    title "lean-explore/lean-explore 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-13", "2026-12-19"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85, 85]
 ```
 
-2026-11-19 82 → 2026-12-18 85（+3）
+2026-11-20 83 → 2026-12-19 85（+2）
 
 
 ---

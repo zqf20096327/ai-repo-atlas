@@ -41,6 +41,18 @@
 > L17: - **Clients & Agents**: OpenAI Chat/Responses, Anthropic Messages (Claude Code / Codex / Pi), SystemOne / Jev / Cle
 > L60: npm install -g @gpustack/genie
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gpustack/genie 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5f5907420e95` · [字段定义](../../DATASET.md)*

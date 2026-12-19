@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shokribardiya/Oblivions-Orbital-5.3-V3 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-18"]
+    x-axis ["2026-12-05", "2026-12-19"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-05 5 → 2026-12-18 5（+0）
+2026-12-05 5 → 2026-12-19 5（+0）
 
 
 ---

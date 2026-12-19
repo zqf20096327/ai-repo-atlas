@@ -1,10 +1,10 @@
 # yasakani-dev/yasakani
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 213 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护
 
-**面向个人开发者的本地 LLM 推理引擎，浏览器离线对话并提供 OpenAI 兼容 API**
+**在 Windows/Linux 单卡上本地运行 Qwen3.8 等大模型的推理引擎**
 
-YASAKANI 是一个本地推理引擎，在 Windows/Linux 单卡 NVIDIA RTX GPU 上运行 Qwen3.8-27B、Qwen4-35B-A3B 等模型（并实验性支持 Inkling-2 Mini、Gemma 4 31B），采用 4-bit RotG4 KV、DFlash2 解码与张量并行（TP=2）等机制。安装后经浏览器完成零终端配置，可离线对话、分支会话、运行诊断、附加文件与编辑代码；同时暴露 OpenAI 兼容 API（127.0.0.1:8765/v1）供编码工具接入。Windows 提供预编译 DLL，Linux/V100/AMD ROCm HIP 路径为源码构建。
+YASAKANI 是一个本地 LLM 推理引擎，在装有 NVIDIA RTX GPU 的 Windows 或 Linux PC 上运行 Qwen3.8-27B、Qwen4-35B-A3B，并实验性支持 Inkling-2 Mini 与 Gemma 4 31B。提供浏览器 GUI（离线聊天、分支对话、诊断、附件、代码编辑）与 OpenAI 兼容 API（127.0.0.1:8765/v1），可接入 Cursor、Cline、Roo Code、Claude Code、Continue 等编码工具。采用 4-bit RotG4 KV 量化，支持 2-GPU TP=2、Windows CUDA 预构建二进制及 Linux/V100/AMD ROCm HIP 源码构建；开发者仅在 RTX 5090 上实测。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ YASAKANI 是一个本地推理引擎，在 Windows/Linux 单卡 NVIDIA RTX GPU �
 
 ## 能力要点
 
-- OpenAI 兼容 API（/v1），供 Cursor、Claude Code、Cline 等工具接入
-- 支持 NVIDIA CUDA 与 AMD ROCm HIP（含 RDNA 4 gfx12 FP8 路径）及可选 Vulkan 1.3 后端
-- 2-GPU 张量并行（TP=2）与 4-bit RotG4 KV、DFlash2 投机解码
-- 浏览器离线 GUI：对话、分支、诊断、附加文件、代码编辑
+- OpenAI 兼容 API 供 Cursor/Cline/Claude Code 等工具接入
+- 4-bit RotG4 KV 量化，单块 RTX GPU 运行 27B/35B 模型
+- 支持 2-GPU TP=2 张量并行与 Windows CUDA 构建、Linux/V100/AMD ROCm HIP 源码构建
+- 零终端浏览器设置，完全离线的聊天/分支对话/诊断 GUI
 
 ## 适用场景
 
-- 在没有网络的本地 PC 上离线运行 30B 级模型并对话
-- 为本地编码代理（Cursor/Cline/Roo Code 等）提供 OpenAI 兼容推理后端
-- 在 AMD RDNA 4/ROCm 环境下运行 Qwen4 模型
+- 在本地 Windows/Linux PC 上离线运行并对话大模型
+- 为 Cursor、Cline 等编码代理提供本地 OpenAI 兼容 API 后端
+- 在 AMD ROCm / V100 环境从源码构建推理引擎
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L1: # YASAKANI
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
-> L21:  * **Streaming OpenCC Output Filter (#70) & Opt-In Vulkan 1.3 Qwen4 Source Backend (#71)**: Adds `--opencc` / `YASA
+> L21:  * **AMD RDNA 4 (`gfx12`) Qwen4 2× Prompt-Reading & Decode Speedup (#72, `@avocadori`)**: Adds RDNA 4 (`YSKN_HIP_RD
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yasakani-dev/yasakani 星数(近 9 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 162 --> 215
-    line [166, 180, 183, 194, 204, 207, 208, 209, 211]
+    title "yasakani-dev/yasakani 星数(近 10 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 162 --> 217
+    line [166, 180, 183, 194, 204, 207, 208, 209, 211, 213]
 ```
 
-2026-12-05 166 → 2026-12-18 211（+45）
+2026-12-05 166 → 2026-12-19 213（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2e3f3b632af3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3c06e0144195` · [字段定义](../../DATASET.md)*

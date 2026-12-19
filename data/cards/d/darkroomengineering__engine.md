@@ -45,13 +45,13 @@ Engine 是一个配置安装器：为 Claude Code、Codex CLI 和 Google Antigra
 
 ```mermaid
 xychart-beta
-    title "darkroomengineering/engine 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-17", "2026-12-18"]
+    title "darkroomengineering/engine 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 56 --> 59
-    line [58, 57, 58]
+    line [58, 57, 58, 58]
 ```
 
-2026-12-13 58 → 2026-12-18 58（+0）
+2026-12-13 58 → 2026-12-19 58（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L17: 1. A React web UI and a zero-dependency Node 24 bridge server (`src/` and `server/`). The bridge serves the UI, pro
 > L18: 2. The full-duplex inference stack (`duplex/`). It runs the quantized Thinker (ExLlamaV3), the quantized semantic t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abhinand5/parley-voice-agent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-18 3 → 2026-12-19 7（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `494ad015881e` · [字段定义](../../DATASET.md)*

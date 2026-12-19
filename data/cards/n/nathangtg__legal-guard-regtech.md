@@ -47,12 +47,12 @@ IBM TechXchange Hackathon 2025 提交项目，基于 FastAPI + React/TypeScript 
 ```mermaid
 xychart-beta
     title "nathangtg/legal-guard-regtech 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-19 33 → 2026-12-18 33（+0）
+2026-11-20 33 → 2026-12-19 33（+0）
 
 
 ---

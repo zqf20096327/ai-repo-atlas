@@ -47,12 +47,12 @@ Pusula 是一个本地运行的 AI 网关（TypeScript/Node.js），将 375 个�
 ```mermaid
 xychart-beta
     title "Ferhat-Yasinoglu/pusula 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-18"]
-    y-axis "stars" 17 --> 22
-    line [18, 21, 21]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-19"]
+    y-axis "stars" 17 --> 23
+    line [18, 21, 22]
 ```
 
-2026-12-14 18 → 2026-12-18 21（+3）
+2026-12-14 18 → 2026-12-19 22（+4）
 
 
 ---

@@ -44,13 +44,13 @@ LangSmith 平台的 TypeScript 客户端 SDK：支持记录 LLM 应用运行追�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langsmith-javascript 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-29", "2026-12-10", "2026-12-18"]
+    title "langchain-ai/langsmith-javascript 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-29", "2026-12-10", "2026-12-18", "2026-12-19"]
     y-axis "stars" 18 --> 25
-    line [19, 20, 22, 23, 24]
+    line [19, 20, 22, 23, 24, 24]
 ```
 
-2026-11-19 19 → 2026-12-18 24（+5）
+2026-11-20 19 → 2026-12-19 24（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L10: When you start using AI agents, no-code automation platforms (like Zapier, Make, or n8n), or pay-as-you-go AI APIs,
 > L16: #### Scenario 1: Setting a Strict "Training Wheels" Budget for New AI Agents & APIs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "geraldtrure-create/coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 23 --> 31
+    line [24, 30]
+```
+
+2026-12-18 24 → 2026-12-19 30（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `be43e931e307` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L3: One node that manages every reference for **MiniMax H3 Reference to Video**, writes the prompt for you, and saves th
 > L13: - **Auto prompting.** A multimodal model looks at your references, reads your direction text, and writes a full Min
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hearmeman24/ComfyUI-MiniMaxRefPack 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-18 47 → 2026-12-19 47（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `4cac58654788` · [字段定义](../../DATASET.md)*

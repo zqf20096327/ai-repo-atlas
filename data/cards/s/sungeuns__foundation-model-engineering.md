@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sungeuns/foundation-model-engineering 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-18"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-26", "2026-12-19"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-26 26 → 2026-12-18 26（+0）
+2026-11-26 26 → 2026-12-19 27（+1）
 
 
 ---

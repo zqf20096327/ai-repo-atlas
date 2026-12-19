@@ -40,6 +40,18 @@
 > L5: You don't need a library or a GPU to build a spam filter that works. You need counting and one formula. This is abou
 > L22: Do that for every word and multiply. That's **Naive Bayes**. It's naive because it treats words as unrelated, as if
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oyedelemartins480-lab/spam-classifier 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ff973a2e4f5d` · [字段定义](../../DATASET.md)*

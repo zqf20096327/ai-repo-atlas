@@ -46,12 +46,12 @@ pi coding agent 的记忆扩展，忠实复现论文 Zero-Mem（arXiv:2607.29377
 ```mermaid
 xychart-beta
     title "woolcoxm/zero-mem-pi 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-19 39 → 2026-12-18 39（+0）
+2026-11-20 39 → 2026-12-19 39（+0）
 
 
 ---

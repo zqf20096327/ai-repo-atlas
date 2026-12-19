@@ -46,13 +46,13 @@ SciMLBenchmarks.jl 以网页、PDF 和 notebook 形式发布 SciML 生态的基�
 
 ```mermaid
 xychart-beta
-    title "SciML/SciMLBenchmarks.jl 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-12-13", "2026-12-18"]
+    title "SciML/SciMLBenchmarks.jl 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-13", "2026-12-19"]
     y-axis "stars" 347 --> 350
-    line [349, 348, 349, 348, 348]
+    line [348, 349, 348, 348]
 ```
 
-2026-11-19 349 → 2026-12-18 348（-1）
+2026-11-20 348 → 2026-12-19 348（+0）
 
 
 ---

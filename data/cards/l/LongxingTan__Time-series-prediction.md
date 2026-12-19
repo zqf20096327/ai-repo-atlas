@@ -45,13 +45,13 @@ TFTS 是基于 TensorFlow/Keras 的时间序列软件包，支持预测、分类
 
 ```mermaid
 xychart-beta
-    title "LongxingTan/Time-series-prediction 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 891 --> 894
-    line [892, 893]
+    title "LongxingTan/Time-series-prediction 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 891 --> 895
+    line [892, 893, 894]
 ```
 
-2026-11-19 892 → 2026-12-18 893（+1）
+2026-11-20 892 → 2026-12-19 894（+2）
 
 
 ---

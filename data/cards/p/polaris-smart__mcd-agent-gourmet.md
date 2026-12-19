@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "polaris-smart/mcd-agent-gourmet 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 141 --> 149
-    line [148, 147, 142, 142]
+    title "polaris-smart/mcd-agent-gourmet 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 141 --> 148
+    line [147, 142, 142]
 ```
 
-2026-11-19 148 → 2026-12-18 142（-6）
+2026-11-20 147 → 2026-12-19 142（-5）
 
 
 ---

@@ -44,12 +44,12 @@ GitHub Action 形式的代码审查工具：在 pull_request 工作流的 checko
 ```mermaid
 xychart-beta
     title "sshnaidm/gpt-code-review-action 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-19 18 → 2026-12-18 18（+0）
+2026-11-20 18 → 2026-12-19 18（+0）
 
 
 ---

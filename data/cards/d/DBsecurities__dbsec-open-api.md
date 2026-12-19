@@ -46,12 +46,12 @@ DB证券官方提供的 Open API Python 库与示例集合：异步客户端 DBS
 ```mermaid
 xychart-beta
     title "DBsecurities/dbsec-open-api 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-19 19 → 2026-12-18 19（+0）
+2026-11-20 19 → 2026-12-19 19（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 120 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
 
-**让 AI 编码代理接入 SonarQube 代码质量检查的插件集合**
+**给 AI 编码 agent 接入 SonarQube 代码质量与安全检测的插件集**
 
-由 SonarSource 维护的 SonarQube agent 插件，帮助 Claude Code、Copilot CLI、Codex、Cursor、Antigravity、Devin、Kiro、OpenCode、Pi 等 AI 编码代理连接 SonarQube CLI 与 MCP Server，执行问题检测、质量门检查、测试覆盖率与重复度查询、依赖风险获取和密钥扫描；部分场景支持 Vortex 分析在每次编辑后自动运行。各 agent 均有对应的插件安装方式与 sonar integrate 命令，需先完成 sonar auth login。
+由 SonarSource 维护的插件仓库，让 Claude Code、Copilot CLI、Codex、Cursor、Antigravity、Devin、Pi、OpenCode、Kiro、Factory Droid 等 agent 客户端接入 SonarQube：通过 SonarQube CLI 或 MCP Server 检测问题、检查质量门禁/覆盖率/重复度/依赖风险，并为支持的客户端安装 secrets 扫描与 Vortex 分析钩子。前提是拥有 SonarQube Cloud/Server/Community Build 账号并在本机安装 SonarQube CLI；Claude Code 场景需 Node.js 运行 SessionStart 钩子。许可证为 SSAL-1.0。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 为 9 种 AI 编码代理提供插件包与 sonar integrate 一键接线
-- 通过 MCP Server 与 CLI 提供问题检测、覆盖率、重复度、依赖风险查询
-- 提供 /sonarqube:sonar-* 技能集（onboard、fix-issue、quality-gate 等）
-- 支持的 agent 上可启用密钥扫描与 Vortex 分析钩子
+- 支持约 10 种 agent 客户端的一键集成（sonar integrate <agent>）
+- 提供 sonar-quality-gate、sonar-fix-issue 等 slash 命令技能
+- 在 Claude Code/Copilot CLI/Cursor 附带 sonarqube-reviewer 做 PR/diff 审查
+- secrets 扫描与 Vortex 分析钩子可在 agent 循环内运行
 
 ## 适用场景
 
-- 在 agent 编码循环中自动执行 SonarQube 质量门与密钥扫描
-- 用自然语言让代理查询开放问题、覆盖率或修复指定 issue
-- 对 PR/diff 做一次性的质量、依赖与重复度综合审查
+- 让 agent 编码后自动跑质量门禁与密钥泄漏扫描
+- 在对话中查看/修复 SonarQube 报出的代码问题
+- 接入 CI 之外的 agent 循环做代码安全验证
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: SonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vu
 > L11: The Plugin helps agents connect to SonarQube CLI and SonarQube MCP Server for issue detection, checking project met
+> L17: - A SonarQube account (**SonarQube Cloud**, **Server**, or **Community Build**). Some features (for example Vortex 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SonarSource/sonarqube-agent-plugins 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-18"]
-    y-axis "stars" 114 --> 121
-    line [115, 116, 118, 119, 120]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-04", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 115 --> 121
+    line [116, 118, 119, 120, 120]
 ```
 
-2026-11-19 115 → 2026-12-18 120（+5）
+2026-11-20 116 → 2026-12-19 120（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d88927db37b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `814615e7f135` · [字段定义](../../DATASET.md)*

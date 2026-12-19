@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "filippogiruzzi/voice_activity_detection 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-12-18"]
-    y-axis "stars" 371 --> 375
-    line [374, 373, 372, 372]
+    title "filippogiruzzi/voice_activity_detection 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-19"]
+    y-axis "stars" 371 --> 374
+    line [373, 372, 372]
 ```
 
-2026-11-19 374 → 2026-12-18 372（-2）
+2026-11-20 373 → 2026-12-19 372（-1）
 
 
 ---

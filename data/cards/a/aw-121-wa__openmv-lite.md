@@ -41,6 +41,18 @@
 > L11: Designed as a fast field-debugging companion alongside the official OpenMV IDE, **OpenMV Lite** focuses on **AI-ass
 > L38: ## Native MCP Server (21 Tools for AI Agents)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aw-121-wa/openmv-lite 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `00a1279fdb5e` · [字段定义](../../DATASET.md)*

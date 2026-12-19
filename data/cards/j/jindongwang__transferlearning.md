@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jindongwang/transferlearning 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
+    title "jindongwang/transferlearning 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 14382 --> 14385
-    line [14383, 14384]
+    line [14383, 14384, 14384]
 ```
 
-2026-12-16 14,383 → 2026-12-18 14,384（+1）
+2026-12-16 14,383 → 2026-12-19 14,384（+1）
 
 
 ---

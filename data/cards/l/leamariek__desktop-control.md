@@ -41,6 +41,18 @@
 > L12: It runs the Claude Code, Codex or Grok program already signed in on your computer. No API key, and no server of our
 > L83: |**Not yet**|Wayland|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leamariek/desktop-control 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-18 12 → 2026-12-19 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `16aea3511033` · [字段定义](../../DATASET.md)*

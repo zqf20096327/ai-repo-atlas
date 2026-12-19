@@ -46,13 +46,13 @@ BSD-3-Clause 的 Python 财经数据 SDK，覆盖 A股/港股/美股的 K线、�
 
 ```mermaid
 xychart-beta
-    title "open-winmale/wmshare 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-18"]
-    y-axis "stars" 45 --> 48
-    line [46, 47]
+    title "open-winmale/wmshare 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-12-12 46 → 2026-12-18 47（+1）
+2026-12-12 46 → 2026-12-19 48（+2）
 
 
 ---

@@ -45,12 +45,12 @@ Chrome/Edge 浏览器扩展，在 ChatGPT、DeepSeek Chat、Google AI Studio、G
 ```mermaid
 xychart-beta
     title "MaxITService/OneClickPrompts 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-19 24 → 2026-12-18 25（+1）
+2026-11-20 24 → 2026-12-19 25（+1）
 
 
 ---

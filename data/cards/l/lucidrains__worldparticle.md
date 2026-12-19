@@ -43,13 +43,13 @@ lucidrains 维护的 WorldParticle 官方描述中论文实现：用 Transformer
 
 ```mermaid
 xychart-beta
-    title "lucidrains/worldparticle 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18"]
-    y-axis "stars" 53 --> 63
-    line [54, 55, 58, 61, 62, 62]
+    title "lucidrains/worldparticle 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-19"]
+    y-axis "stars" 54 --> 63
+    line [55, 58, 61, 62, 62]
 ```
 
-2026-11-19 54 → 2026-12-18 62（+8）
+2026-11-20 55 → 2026-12-19 62（+7）
 
 
 ---

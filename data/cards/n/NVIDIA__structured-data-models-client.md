@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/structured-data-models-client 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-12", "2026-12-18"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 16, 17, 17]
+    title "NVIDIA/structured-data-models-client 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-12", "2026-12-19"]
+    y-axis "stars" 13 --> 18
+    line [14, 16, 17, 17]
 ```
 
-2026-11-19 13 → 2026-12-18 17（+4）
+2026-11-20 14 → 2026-12-19 17（+3）
 
 
 ---

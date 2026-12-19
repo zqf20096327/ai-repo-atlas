@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "everton-dgn/carreira-guiada 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-29", "2026-12-18"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    title "everton-dgn/carreira-guiada 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-29", "2026-12-19"]
+    y-axis "stars" 3 --> 6
+    line [4, 5, 5]
 ```
 
-2026-11-19 3 → 2026-12-18 5（+2）
+2026-11-20 4 → 2026-12-19 5（+1）
 
 
 ---

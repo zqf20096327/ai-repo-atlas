@@ -44,13 +44,13 @@ Neuraxle 是一个 Python 机器学习库，提供组件化的流水线抽象：
 
 ```mermaid
 xychart-beta
-    title "Neuraxio/Neuraxle 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 611 --> 614
-    line [613, 612, 612]
+    title "Neuraxio/Neuraxle 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 611 --> 613
+    line [612, 612]
 ```
 
-2026-11-19 613 → 2026-12-18 612（-1）
+2026-11-20 612 → 2026-12-19 612（+0）
 
 
 ---

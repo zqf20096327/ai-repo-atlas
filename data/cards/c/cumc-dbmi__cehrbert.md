@@ -46,12 +46,12 @@ CEHR-BERT 是针对 OMOP/MEDS 格式结构化电子病历数据（EHR）开发�
 ```mermaid
 xychart-beta
     title "cumc-dbmi/cehrbert 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-19 50 → 2026-12-18 50（+0）
+2026-11-20 50 → 2026-12-19 51（+1）
 
 
 ---

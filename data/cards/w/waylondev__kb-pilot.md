@@ -41,6 +41,18 @@ kb-pilot 是一组面向 AI Agent 的技能（kb-ingest/kb-chat，可选 kb-poli
 > L30: kb-pilot is not a universal replacement for every RAG system. It is a focused choice for **bounded, well-structured
 > L48: **Prerequisites**: Python 3.10+, Git. The **core** scripts (`kb-ingest`, `kb-chat`) use only the Python standard li
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "waylondev/kb-pilot 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-18 33 → 2026-12-19 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fc69282c7c10` · [字段定义](../../DATASET.md)*

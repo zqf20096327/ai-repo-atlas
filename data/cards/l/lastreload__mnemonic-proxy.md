@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
 
-**给本地模型编码 agent 的上下文管理代理：保留全文可按需召回**
+**面向 AI 编码 agent 的上下文管理代理，逐字归档并按需召回**
 
-一个位于编码 agent 与本地模型服务器之间的代理层：当上下文窗口将满时，把旧的工具输出替换为带 id 的单行回执，原文逐字存入本地 SQLite 归档，模型通过 recall 工具按需检索回读；支持在能保存引擎状态的服务器上持久化状态以快速恢复会话。面向运行本地模型服务（llama-server、Ollama、LM Studio 等兼容 OpenAI 接口）并用 Claude Code、Codex 等编码 agent 的用户，替代自动压缩（auto-compaction）路径。限制：搜索按词匹配而非语义，快速恢复仅限支持保存状态的服务器。
+Mnemonic Proxy 位于编码 agent 与本地模型服务器之间：当提示增长时，将旧的工具输出与推理内容替换为一行回执，原文逐字存入本地 SQLite 归档，并给模型提供 recall 工具按需检索读回；窗口仍满时模型写交接笔记并开启新段。支持在可保存引擎状态的服务器上把状态落盘以实现快速恢复会话。通过 pip 安装，本地运行，无遥测，数据保留在本机。要求 Python ≥3.10、已运行的模型服务器（上下文 ≥16K）与支持工具调用的模型。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 旧工具输出逐字存入 SQLite 归档，模型用 recall 工具按需读回
-- 单 GPU 12GB 上 3 小时会话 448K tokens 历史、峰值 105K 在窗口内（自述数据）
-- 支持保存引擎状态的服务器上 110K 会话约 1.4 秒恢复
-- 兼容 OpenAI 接口的服务器，配置 Claude Code/Codex/opencode 等多 agent
+- 旧输出逐字归档到 SQLite，模型经 recall 工具按需读回
+- 可保存引擎状态的服务器上会话从磁盘秒级恢复
+- 自带 check 子命令逐行提示上游配置是否就绪
+- 提供 uvx demo 以脚本化假模型演示归档与召回
 
 ## 适用场景
 
-- 本地小上下文模型跑数小时编码会话而不丢失早期细节
-- 替掉 agent 的 auto-compaction，避免'摘要的摘要'
-- 恢复长会话时快速从磁盘载入引擎状态
+- 让本地小上下文模型支撑数小时的编码 agent 长会话
+- 避免 auto-compaction 导致的摘要退化与重复劳动
+- 需恢复数小时前会话细节（如早期代码块原文）
+- 本机隐私环境下归档 agent 全部上下文
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L11: Mnemonic Proxy lets a coding agent work for hours with a local model, even when the model's context window is small
 > L16: Mnemonic Proxy works differently. It sits between your agent and your model server. Old tool outputs leave the
 > L62: The proxy does not run a model itself. It talks to your server.
 
@@ -45,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "lastreload/mnemonic-proxy 星数(近 9 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-19"]
     y-axis "stars" 79 --> 88
     line [80, 81, 82, 83, 84, 85, 86, 87, 87]
 ```
 
-2026-11-19 80 → 2026-12-18 87（+7）
+2026-11-20 80 → 2026-12-19 87（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `039edce608f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7125b57d6eba` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L13: 面向多账号 / GPT 普号池的开箱即用 **OpenAI 兼容 API 网关与可视化管理控制台**。支持本机零 Docker 运行与 Docker Compose 一键部署，内置多格式普号批量导入、凭证自动恢复、文生图 / 改图
 > L24: - **标准 OpenAI 兼容接口**：提供 `/v1/models`、`/v1/chat/completions`、`/v1/responses`、`/v1/images/generations`、`/v1/images/ed
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sineom-1/gpt-pool-studio 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7c1d8a1b88cd` · [字段定义](../../DATASET.md)*

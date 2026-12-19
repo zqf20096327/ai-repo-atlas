@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xdeadf1sh/polyphemus-ai 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-18"]
+    title "0xdeadf1sh/polyphemus-ai 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19"]
     y-axis "stars" 89 --> 92
-    line [90, 91]
+    line [90, 91, 91]
 ```
 
-2026-12-14 90 → 2026-12-18 91（+1）
+2026-12-14 90 → 2026-12-19 91（+1）
 
 
 ---

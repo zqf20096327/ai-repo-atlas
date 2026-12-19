@@ -45,12 +45,12 @@ JeffreysPrompts.com 是一个提示词发现平台，收录源自 Jeffrey Emanue
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/jeffreysprompts.com 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-03", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-03", "2026-12-19"]
     y-axis "stars" 118 --> 122
     line [119, 120, 121, 121]
 ```
 
-2026-11-19 119 → 2026-12-18 121（+2）
+2026-11-20 119 → 2026-12-19 121（+2）
 
 
 ---

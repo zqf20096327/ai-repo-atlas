@@ -40,6 +40,18 @@
 > L2: Following December 15, 2026 reports that NVIDIA paused shipments of several AI GPU models to China, developers and A
 > L10: When on-premise GPU procurement tightens or lead times stretch, software teams and independent builders pivot quick
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 25 --> 34
+    line [26, 33]
+```
+
+2026-12-18 26 → 2026-12-19 33（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2159c80ef29a` · [字段定义](../../DATASET.md)*

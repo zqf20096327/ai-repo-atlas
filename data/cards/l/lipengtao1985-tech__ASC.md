@@ -40,6 +40,18 @@
 > L7: **That’s how you can start your first atomistic model.** Describe the structure you want. A small model running loca
 > L73: ASC connects to local Ollama or LM Studio for inference. Dependency installation, model downloads and online manual
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lipengtao1985-tech/ASC 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c9bac82d70e1` · [字段定义](../../DATASET.md)*

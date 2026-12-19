@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BaohaoLiao/ReOPD 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    title "BaohaoLiao/ReOPD 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-11-19 45 → 2026-12-18 46（+1）
+2026-11-20 46 → 2026-12-19 46（+0）
 
 
 ---

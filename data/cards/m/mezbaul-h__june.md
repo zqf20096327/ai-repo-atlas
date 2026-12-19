@@ -40,6 +40,18 @@ june 是一个本地语音聊天机器人，组合 Ollama（语言模型）、Hu
 > L9: **june** is a local voice chatbot that combines the power of Ollama (for language model capabilities), Hugging Face 
 > L64: This will use llama3.1:8b-instruct-q4_0 for LLM capabilities, openai/whisper-small.en for speech recognition, and `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mezbaul-h/june 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 787 --> 789
+    line [788, 788]
+```
+
+2026-12-18 788 → 2026-12-19 788（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6e5dad989acd` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ Form OCR Test Toolset（FOTT）中的开源标注工具，为 Microsoft Azure Fo
 > L24: * **Train** model with labeled data through Form Recognizer
 > L25: * **Predict/Analyze** a single form with the trained model, to extract key-value predictions/analyses for the form.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/OCR-Form-Tools 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 539 --> 541
+    line [540, 540]
+```
+
+2026-12-18 540 → 2026-12-19 540（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6ba29bdacfd1` · [字段定义](../../DATASET.md)*

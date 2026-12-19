@@ -41,6 +41,18 @@
 > L14: **ONNX Visual Lab** combines a **step-by-step interactive operator laboratory** with an **offline Netron-powered ON
 > L16: Instead of only inspecting static graphs or reading mathematical specs, you can open any local `.onnx` model, click
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Xinyu-Lv/ONNX-Visual-Lab 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-18 4 → 2026-12-19 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d2371e0ee9e9` · [字段定义](../../DATASET.md)*

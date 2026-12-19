@@ -4,7 +4,7 @@
 
 **Java 应用接入 Claude API 的官方 SDK**
 
-Anthropic 官方发布的 Java SDK，通过 Maven Central 分发，供 Java 应用调用 Claude API。README 提供 Gradle 与 Maven 两种依赖引入方式，示例展示通过 AnthropicOkHttpClient 创建客户端并发送 Message 请求。要求 Java 8 及以上。许可证由 MIT 变更为 Apache 2.0，变更前发布的版本及此前合并的第三方贡献仍遵循 MIT。
+Anthropic 官方 Java SDK，从 Java 应用调用 Claude API。通过 Maven Central 发布，支持 Gradle 与 Maven 两种依赖引入方式；内置基于 OkHttp 的同步客户端 AnthropicOkHttpClient，使用 messages 包下的模型类处理消息结构。要求 Java 8+。文档位于 platform.claude.com。许可证由 MIT 变更为 Apache 2.0，早期版本及变更前合并的第三方贡献仍按 MIT 发布。
 
 ## 筛选速览
 
@@ -20,38 +20,36 @@ Anthropic 官方发布的 Java SDK，通过 Maven Central 分发，供 Java 应�
 
 ## 能力要点
 
-- 提供 Gradle 与 Maven 两种依赖引入方式
-- 基于 OkHttp 的客户端实现（AnthropicOkHttpClient）
-- 支持 Java 8 及以上版本
-- Apache 2.0 许可，旧版本保留 MIT 许可
+- 提供访问 Claude API 的 Java 客户端（基于 OkHttp）
+- 支持 Gradle 与 Maven 依赖引入，发布于 Maven Central
+- 要求 Java 8+
 
 ## 适用场景
 
-- 在 Java 后端服务中调用 Claude API 生成或处理消息
-- 为现有 Java 工程添加大模型接入能力
-- 在 Gradle/Maven 构建体系中集成 Claude SDK
+- 在 Java 后端服务中调用 Claude API
+- 在 Java 应用中构建消息对话功能
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:AI 生态/SDK
 
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Java provides access to the Claude API from Java applications.
-> L11: ## Installation
+> L16: implementation("com.anthropic:anthropic-java:3.25.0")
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-java 星数(近 11 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18"]
-    y-axis "stars" 390 --> 399
-    line [393, 392, 393, 391, 392, 394, 396, 397, 396, 398, 398]
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-19"]
+    y-axis "stars" 390 --> 400
+    line [393, 392, 393, 391, 392, 394, 396, 397, 396, 398, 399]
 ```
 
-2026-11-19 393 → 2026-12-18 398（+5）
+2026-11-20 393 → 2026-12-19 399（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1c7cef7b5967` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b9dee448e3d0` · [字段定义](../../DATASET.md)*

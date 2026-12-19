@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "teixeirazeus/fablize-for-hermes 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "teixeirazeus/fablize-for-hermes 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 16 --> 20
-    line [17, 19]
+    line [17, 19, 19]
 ```
 
-2026-11-19 17 → 2026-12-18 19（+2）
+2026-11-20 17 → 2026-12-19 19（+2）
 
 
 ---

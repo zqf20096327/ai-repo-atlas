@@ -41,6 +41,18 @@
 > L5: Theophilus is a personal AI agent for one user, and it runs on the user's own machine. The user talks to it in one c
 > L13: - **It remembers, so the user never explains twice.** Mind Palace, the memory component, records every conversation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abigailzeke/theophilus 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `43f22935a4a4` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/robustlearn 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-18"]
+    title "microsoft/robustlearn 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-18", "2026-12-19"]
     y-axis "stars" 510 --> 513
-    line [511, 512]
+    line [511, 512, 512]
 ```
 
-2026-12-04 511 → 2026-12-18 512（+1）
+2026-12-04 511 → 2026-12-19 512（+1）
 
 
 ---

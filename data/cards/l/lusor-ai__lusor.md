@@ -2,9 +2,9 @@
 
 ⭐ 261 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/lusor-ai/lusor) · [官网](https://lusor.ai) · 组织维护
 
-**把 iOS/Android 应用变成 agent 可用数据的自动化工具**
+**让 coding agent 与代码驱动真实 iOS/Android 应用并抓取数据**
 
-在真实或云端手机上抓取、爬取并操作移动应用数据：已知流程用确定性 page.* 脚本执行，界面变化时回退到 Pi agent。底层运行于 Pi coding agent runtime，通过 InteractEngine 连接编码 agent、SDK 与 CLI。可通过 MCP 服务器接入 Claude Code、Cursor 等 AI 应用；提供 App Skills 与可运行的 Kits，含人工审批暂停门与输出 Schema。仓库部分能力（如 Lusor Cloud 托管手机、Vault）依赖云服务，开源 CLI 本身未做基准测试。
+Lusor 提供本地 CLI（npx lusor-ai）、TypeScript SDK 与远程 MCP 服务器三种入口，把真实手机（自有设备或云端 Lusor Phone）接入 Claude、ChatGPT、Cursor、Codex 等七种 AI 应用，执行 scrape、crawl、交互与视频采集。核心机制是确定性 Playwright 风格 page.* 脚本加 Pi agent 兜底：屏幕可预测时走代码与 { ref, seq } 快照引用，布局变化时移交 agent。仓库另含 MIT 许可的 App Skills（单应用操作手册）与 Kits（可运行任务）。iPhone 本地控制需 Mac + Xcode；云端手机为每月 $40 的付费服务；README 注明开源 CLI 本身未经基准测试。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 确定性 page.* 脚本 + 屏幕变化时 Pi agent 回退的分级执行
-- 通过 MCP 服务器接入 Claude Code、Codex、Cursor、ChatGPT 等 AI 应用
-- App Skills 与 Kits 两层 MIT 许可的知识/任务包，含输出 JSON Schema 与暂停门
-- 支持本地真机（adb/WDA）与云端托管 Android/iPhone
+- 确定性 page.* 脚本 + Pi agent 兜底的分级执行，带 StaleRefError 失效检测
+- 远程 MCP 服务器（mcp.lusor.ai）接入七种 AI 应用，无需向 AI 应用暴露 key
+- MIT 许可的 App Skills 与 Kits 层，含输出 JSON Schema 与人工审批暂停门
+- 本地 --record 保存 recording.mp4 与 steps.json 动作轨迹
 
 ## 适用场景
 
-- 让 coding agent 操作手机 App 抓取商品价格、房源等信息
-- 对移动应用流程做自动化 QA 验证
-- 在真机或云手机上批量采集应用数据并输出结构化 JSON
+- 让 Claude/Cursor 等 coding agent 操作真机上的 App 完成任务
+- 抓取移动应用页面数据为 markdown/JSON 供 agent 使用
+- 用 Kits 做移动端结账流程 QA 与价格比较
 
 ## 场景标签
 
-`GUI 自动化` `网页抓取` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L18: Lusor runs on the Pi coding agent runtime (`@earendil-works/pi-coding-agent`). One shared `InteractEngine` narrow w
-> L65: Connect your phones to AI apps over the Lusor MCP server at `https://mcp.lusor.ai/mcp` (you sign in with your Lusor
-> L120: - **Deterministic scripts plus agent fallback.** Use `page.*` code turns with generational `{ ref, seq }` refs whe
+> L12: **Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with `@
+> L33: Lusor runs on the Pi coding agent runtime (`@earendil-works/pi-coding-agent`). One shared `InteractEngine` narrow w
+> L156: - **Seven AI apps, one setup.** Connect Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi over MCP, or install K
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lusor-ai/lusor 星数(近 8 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "lusor-ai/lusor 星数(近 9 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 140 --> 435
-    line [164, 297, 411, 390, 391, 388, 389, 256]
+    line [164, 297, 411, 390, 391, 388, 389, 256, 261]
 ```
 
-2026-12-09 164 → 2026-12-18 256（+92）
+2026-12-09 164 → 2026-12-19 261（+97）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `098abf413064` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `94267bb52c1c` · [字段定义](../../DATASET.md)*

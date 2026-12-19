@@ -47,12 +47,12 @@ Umbra 从 13 类内置来源（Chrome 历史、shell、git、前台应用、iPho
 ```mermaid
 xychart-beta
     title "spaceylamb/umbra-time-tracker 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-19 9 → 2026-12-18 10（+1）
+2026-11-20 9 → 2026-12-19 10（+1）
 
 
 ---

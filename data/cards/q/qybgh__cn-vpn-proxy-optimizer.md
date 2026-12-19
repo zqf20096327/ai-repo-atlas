@@ -41,6 +41,18 @@
 > L3: **面向中国大陆用户的 Clash / Mihomo、企业内网 VPN 与 iOS 小火箭全栈调优 AI Agent Skill**
 > L19: 中国大陆开发者日常使用出海代理与 AI 工具时，往往不是「连不上」，而是反复踩进隐蔽的工程暗坑。本 Skill 让 AI Agent 按 **5 阶段安全闭环（只读体检 → 交互确认 → 离线预检 → 原子热切换 → 多维验收）*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qybgh/cn-vpn-proxy-optimizer 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-18 19 → 2026-12-19 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `761c89300ed3` · [字段定义](../../DATASET.md)*

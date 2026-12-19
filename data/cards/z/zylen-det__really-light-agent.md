@@ -41,6 +41,18 @@
 > L44: - **Providers** — Fantasy providers, native Codex, and OpenAI-compatible endpoints including `llama.cpp`.
 > L49: One daemon, multiple frontends. Clients attached to the same session share its state and live stream.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zylen-det/really-light-agent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `073437e53705` · [字段定义](../../DATASET.md)*

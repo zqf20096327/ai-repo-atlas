@@ -41,6 +41,18 @@
 > L17: **SeedDive is a Mandarin voice agent for macOS** built by Starixs. This desktop agent uses ByteDance Doubao Seed 2.
 > L92: SeedDive 是一款能读懂图形界面的桌面智能体（GUI agent）。它通过火山方舟 Responses API 把画面、可用控件和普通话指令交给同一个模型。下面列出每个环节的实现与代码入口。逐步查看一轮请求的数据流
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "starixs/SeedDive 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 23
+    line [11, 22]
+```
+
+2026-12-18 11 → 2026-12-19 22（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f468cc6ce13c` · [字段定义](../../DATASET.md)*

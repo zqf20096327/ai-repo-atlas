@@ -44,13 +44,13 @@ RPG OS 是一组指令与战役记录文件的集合，不是独立应用程序�
 
 ```mermaid
 xychart-beta
-    title "croatianrdy2defend-create/RPG-OS 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-18"]
+    title "croatianrdy2defend-create/RPG-OS 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-18", "2026-12-19"]
     y-axis "stars" 6 --> 11
-    line [7, 10]
+    line [7, 10, 10]
 ```
 
-2026-10-18 7 → 2026-12-18 10（+3）
+2026-10-18 7 → 2026-12-19 10（+3）
 
 
 ---

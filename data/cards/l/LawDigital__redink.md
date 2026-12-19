@@ -46,13 +46,13 @@ Red Ink 是运行于 Windows 版 Microsoft Office 的加载项（Word/Excel/Outl
 
 ```mermaid
 xychart-beta
-    title "LawDigital/redink 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-18"]
+    title "LawDigital/redink 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-18", "2026-12-19"]
     y-axis "stars" 103 --> 107
-    line [104, 105, 106]
+    line [104, 105, 106, 106]
 ```
 
-2026-11-19 104 → 2026-12-18 106（+2）
+2026-11-20 104 → 2026-12-19 106（+2）
 
 
 ---

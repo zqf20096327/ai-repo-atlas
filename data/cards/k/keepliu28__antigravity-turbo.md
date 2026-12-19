@@ -42,6 +42,18 @@
 > L62: |**并发与全媒体外包**|同步阻塞（发一单卡死主会话干等）|**4 槽异步并发 + 全媒体外包 + `.ga-brain` 共享外脑**：新增 `dispatch_async(profile=...)` / `collect` 
 > L94: 把仓库里的 `templates/ga-brain/` 复制到你顶层已挂载工作区根目录下并改名为 `.ga-brain/`（按需改成你自己的 UI 审美、作图风格和 BGM 配方）。之后调用 `dispatch_async(dir
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "keepliu28/antigravity-turbo 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8a4a73449ba7` · [字段定义](../../DATASET.md)*

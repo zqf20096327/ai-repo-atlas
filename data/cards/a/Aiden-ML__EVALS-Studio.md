@@ -40,6 +40,18 @@
 > L8: **EVALS-Studio** 是一款面向现代混合型软件（传统后端 / API / 数据库业务 + AI Agent / RAG 模块）的**本地优先自动化评测编排与人机协同工作台**。
 > L67: |**AI 能力与安全评测**|4|RAG 检索召回与精度 (`cap-rag-ret`) · RAG 防幻觉与拒答 (`cap-rag-faith`) · Agent 工具准确率 (`cap-agent-tool`) · Age
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aiden-ML/EVALS-Studio 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-18 3 → 2026-12-19 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d21d20d80967` · [字段定义](../../DATASET.md)*

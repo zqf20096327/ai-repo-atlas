@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeuroDiag/PyNoetic-official 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    title "NeuroDiag/PyNoetic-official 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-18", "2026-12-19"]
     y-axis "stars" 33 --> 37
-    line [34, 35, 36]
+    line [34, 35, 36, 36]
 ```
 
-2026-11-19 34 → 2026-12-18 36（+2）
+2026-11-20 34 → 2026-12-19 36（+2）
 
 
 ---

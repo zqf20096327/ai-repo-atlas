@@ -44,13 +44,13 @@ Node.js 编写的本地服务器，通过 Playwright 与 Chrome DevTools Protoco
 
 ```mermaid
 xychart-beta
-    title "jeffrey-nz/browser-ai-bridge 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18"]
+    title "jeffrey-nz/browser-ai-bridge 星数(近 6 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16]
+    line [12, 13, 14, 15, 16, 16]
 ```
 
-2026-12-07 12 → 2026-12-18 16（+4）
+2026-12-07 12 → 2026-12-19 16（+4）
 
 
 ---

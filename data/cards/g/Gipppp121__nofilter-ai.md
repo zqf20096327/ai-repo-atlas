@@ -46,13 +46,13 @@ Python CLI 工具，提供两条使用路径：通过 AI Horde 众包网络免�
 
 ```mermaid
 xychart-beta
-    title "Gipppp121/nofilter-ai 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 2 --> 10
-    line [3, 9]
+    title "Gipppp121/nofilter-ai 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 13
+    line [3, 9, 12]
 ```
 
-2026-12-17 3 → 2026-12-18 9（+6）
+2026-12-17 3 → 2026-12-19 12（+9）
 
 
 ---

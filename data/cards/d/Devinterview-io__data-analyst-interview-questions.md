@@ -43,13 +43,13 @@ Devinterview.io 维护的数据分析师面试准备题库，以 Markdown 问答
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/data-analyst-interview-questions 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-18"]
-    y-axis "stars" 94 --> 98
-    line [95, 96, 95, 96, 97, 97]
+    title "Devinterview-io/data-analyst-interview-questions 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-19"]
+    y-axis "stars" 94 --> 99
+    line [96, 95, 96, 97, 98]
 ```
 
-2026-11-19 95 → 2026-12-18 97（+2）
+2026-11-20 96 → 2026-12-19 98（+2）
 
 
 ---

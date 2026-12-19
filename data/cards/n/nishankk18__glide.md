@@ -41,6 +41,18 @@
 > L47: |One vendor's models only|One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, DeepS
 > L173: - **Native macOS app.** A menu-bar app with push to talk (hold the talk shortcut, ⌃Space by default), an on-screen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nishankk18/glide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b4fb5c28efa6` · [字段定义](../../DATASET.md)*

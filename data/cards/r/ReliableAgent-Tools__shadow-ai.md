@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ReliableAgent-Tools/shadow-ai 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-18"]
-    y-axis "stars" 5 --> 12
-    line [6, 11]
+    title "ReliableAgent-Tools/shadow-ai 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 18
+    line [6, 11, 17]
 ```
 
-2026-12-12 6 → 2026-12-18 11（+5）
+2026-12-12 6 → 2026-12-19 17（+11）
 
 
 ---

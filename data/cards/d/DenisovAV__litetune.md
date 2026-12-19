@@ -42,6 +42,18 @@
 > L31: "does the converted file still answer like the original?". **It is not for** training a large
 > L32: model from scratch, serving a model on a server, or runtimes other than LiteRT, LiteRT-LM and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DenisovAV/litetune 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-18 11 → 2026-12-19 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c0d6f84f724c` · [字段定义](../../DATASET.md)*

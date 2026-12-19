@@ -44,13 +44,13 @@ Model Context Protocol 服务器，把 Claude（Claude Code、Claude Desktop 或
 
 ```mermaid
 xychart-beta
-    title "valentijnh/livebridge-ableton-mcp 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-11-29", "2026-12-15", "2026-12-18"]
+    title "valentijnh/livebridge-ableton-mcp 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-29", "2026-12-15", "2026-12-18", "2026-12-19"]
     y-axis "stars" 14 --> 21
-    line [15, 16, 17, 18, 20]
+    line [15, 16, 17, 18, 20, 20]
 ```
 
-2026-11-19 15 → 2026-12-18 20（+5）
+2026-11-20 15 → 2026-12-19 20（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L68: |What it does|Runs Perplexity Computer sessions: coding, research, automations, connected devices|Returns Search AP
 > L83: - Migrate from Claude Code and Codex: concept mapping and `perplexity computer import`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "perplexityai/perplexity 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 0 --> 50
+    line [3, 46]
+```
+
+2026-12-18 3 → 2026-12-19 46（+43）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b9659ce32a2c` · [字段定义](../../DATASET.md)*

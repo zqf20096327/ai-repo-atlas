@@ -40,6 +40,18 @@
 > L7: This repository turns ordinary data (spreadsheets, databases, JSON, logs, emails, PDFs and plain text) into knowledg
 > L9: The three parts of the repository: research becomes a catalog and the atlas; the library turns data into graphs; ben
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swaroop-kaza/knowledge_graphs 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-18 14 → 2026-12-19 15（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bcd2b56ad8ab` · [字段定义](../../DATASET.md)*

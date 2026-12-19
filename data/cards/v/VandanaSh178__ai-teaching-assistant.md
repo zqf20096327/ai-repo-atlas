@@ -40,6 +40,18 @@
 > L7: PDF → text extraction → chunking → embeddings → FAISS vector search → LLM → cited answer
 > L51:  - Sends the retrieved chunks + question to the LLM with a strict
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VandanaSh178/ai-teaching-assistant 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b54a62133da3` · [字段定义](../../DATASET.md)*

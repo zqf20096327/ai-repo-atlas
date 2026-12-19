@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NanoNets/nanoindex 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    title "NanoNets/nanoindex 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
 ```
 
-2026-11-19 72 → 2026-12-18 73（+1）
+2026-11-20 73 → 2026-12-19 73（+0）
 
 
 ---

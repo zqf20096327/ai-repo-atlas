@@ -45,13 +45,13 @@ PyKale 是 PyTorch 生态中的 Python 库，定位为降低跨学科研究的�
 
 ```mermaid
 xychart-beta
-    title "pykale/pykale 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 492 --> 495
-    line [494, 493, 493]
+    title "pykale/pykale 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 492 --> 494
+    line [493, 493]
 ```
 
-2026-11-19 494 → 2026-12-18 493（-1）
+2026-11-20 493 → 2026-12-19 493（+0）
 
 
 ---

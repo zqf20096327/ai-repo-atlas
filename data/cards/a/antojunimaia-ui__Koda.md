@@ -46,13 +46,13 @@ Koda 是一个开源 Agent 开发环境（ADE），以 Electron 桌面应用运�
 
 ```mermaid
 xychart-beta
-    title "antojunimaia-ui/Koda 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "antojunimaia-ui/Koda 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-19 32 → 2026-12-18 33（+1）
+2026-11-20 33 → 2026-12-19 33（+0）
 
 
 ---

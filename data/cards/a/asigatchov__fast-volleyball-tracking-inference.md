@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "asigatchov/fast-volleyball-tracking-inference 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-28", "2026-12-16", "2026-12-18"]
+    title "asigatchov/fast-volleyball-tracking-inference 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-28", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 76 --> 82
-    line [77, 78, 79, 80, 81]
+    line [77, 78, 79, 80, 81, 81]
 ```
 
-2026-11-19 77 → 2026-12-18 81（+4）
+2026-11-20 77 → 2026-12-19 81（+4）
 
 
 ---

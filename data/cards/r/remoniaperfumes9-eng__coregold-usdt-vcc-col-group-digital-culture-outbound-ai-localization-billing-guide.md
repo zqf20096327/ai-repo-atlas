@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide 星数(近 7 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 2 --> 83
-    line [8, 33, 41, 65, 67, 77]
+    line [8, 33, 41, 65, 67, 77, 77]
 ```
 
-2026-12-12 8 → 2026-12-18 77（+69）
+2026-12-12 8 → 2026-12-19 77（+69）
 
 
 ---

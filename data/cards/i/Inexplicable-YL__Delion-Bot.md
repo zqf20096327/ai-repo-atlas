@@ -41,6 +41,18 @@
 > L11: Delion Bot 是基于 Pi 的本地优先个人 Agent 工作台。你可以在一个应用里管理项目、处理文件和使用已连接的应用。应用没有自己的账号系统；只有使用相应功能时，才连接你配置的模型或外部应用。
 > L25: Delion Bot Harness 基于 Pi 构建，可以作为一款通用 agent 产品使用，并且 Delion Bot 在 Coding 领域进行了特别加强。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Inexplicable-YL/Delion-Bot 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ffbcecbdc124` · [字段定义](../../DATASET.md)*

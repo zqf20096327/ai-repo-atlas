@@ -41,6 +41,18 @@
 > L11: Antigravity Pro 是非官方社群開發的 Android 客戶端增強版本，把多帳戶管理、Orchestrator 角色配置、系統提示詞、用量分析與工作台整合在同一介面。「Pro」指客戶端功能升級，不等同服務端 Pro 訂
 > L57: 4. **首次使用**：選擇模型開始對話；需要時在「系統提示詞」新增規則，或在 Orchestrator 設定架構師／工程師角色。官方 Orchestrator 是否可用由帳戶權益決定；本地角色配置不解鎖付費模型。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "infycat/android-antigravity-pro 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3f28a0c15170` · [字段定义](../../DATASET.md)*

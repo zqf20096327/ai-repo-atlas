@@ -40,6 +40,18 @@
 > L3: **Research skills for Codex and Claude Code.** Search offline and choose what the model sees.
 > L29: - 1 **Starter** (default) gives you a search router and eight skills you can call by name.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FridrichMethod/awesome-skills 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-18 20 → 2026-12-19 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7702609bd75a` · [字段定义](../../DATASET.md)*

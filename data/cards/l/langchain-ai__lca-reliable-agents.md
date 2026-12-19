@@ -44,12 +44,12 @@ LangChain 官方组织发布的 LangSmith Professional 课程配套代码仓库�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-reliable-agents 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-19 14 → 2026-12-18 14（+0）
+2026-11-20 14 → 2026-12-19 14（+0）
 
 
 ---

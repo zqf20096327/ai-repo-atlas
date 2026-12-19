@@ -1,10 +1,10 @@
 # Galileo-Galilei/kedro-mlflow
 
-⭐ 238 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Galileo-Galilei/kedro-mlflow) · [官网](https://kedro-mlflow.readthedocs.io/) · 组织维护
+⭐ 238 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Galileo-Galilei/kedro-mlflow) · [官网](https://kedro-mlflow.readthedocs.io/) · 个人维护
 
-**Kedro 插件：在 Kedro 项目中集成 MLflow 实验追踪与模型打包**
+**给 Kedro 项目接入 MLflow 跟踪与模型打包能力的插件**
 
-面向使用 Kedro 框架构建机器学习流水线的开发者提供的插件：在 Kedro 运行中以少量配置自动注册参数与数据集到 MLflow Tracking，供事后在 MLflow UI 中浏览检索；并通过 pipeline_ml_factory 等 API 将 Kedro 流水线（含预处理、后处理与训练产物）转换为 MLflow 模型，可一行命令打包并以 API 形式部署。要求 kedro>=0.16.0、mlflow>=1.0.0；当前 2.0.3 版本仅兼容 mlflow 3.x。经 pip、conda-forge 与 GitHub 源码安装，遵循 SemVer。
+kedro-mlflow 是一个 Kedro 插件，将 MLflow 能力集成进 Kedro 项目：在 Kedro 运行中以最小配置记录参数与数据集，并在 MLflow UI 中浏览检索历史运行；提供 API 将 Kedro 管线（含前后处理步骤与训练产物）转换为自包含的 MLflow model，一行代码即可作为 API 服务。要求 kedro>=0.16.0 与 mlflow>=1.0.0，当前 3.0.0 仅兼容 mlflow 3.x；可通过 pip、uv、conda-forge 或 GitHub 源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- Kedro 运行中自动注册参数与数据集到 MLflow Tracking
-- 将 Kedro 流水线打包为自包含 MLflow 模型（含预处理/后处理）并可作为 API 部署
-- MlflowArtifactDataset / MlflowMetricsHistoryDataset 自动记录文件与指标
-- 提供 pip、conda-forge、GitHub 源码三种安装途径
+- 在 Kedro 运行中最小配置记录参数与数据集的实验跟踪
+- 将 Kedro 管线转换为自包含 MLflow model 并一行代码提供 API 服务
+- 支持 MlflowMetricsHistoryDataset、MlflowArtifactDataset 记录指标与本地文件
 
 ## 适用场景
 
-- 在 Kedro 项目里做实验追踪与参数/数据集版本记录
-- 把 Kedro 流水线打包成 MLflow 模型用于生产部署与共享
-- 通过 MLflow UI 浏览和检索历史运行
+- 为 Kedro 机器学习项目添加实验跟踪与运行检索
+- 把训练管线打包成可分享、可部署的 MLflow 模型
+- 以 API 形式提供包含前后处理的完整管线
 
 ## 场景标签
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "Galileo-Galilei/kedro-mlflow 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 237 --> 239
     line [238, 238]
 ```
 
-2026-11-19 238 → 2026-12-18 238（+0）
+2026-11-20 238 → 2026-12-19 238（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `5277f4ad28af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f52f0402417b` · [字段定义](../../DATASET.md)*

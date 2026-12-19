@@ -45,12 +45,12 @@ SWE-bench 基准的官方网站代码库，展示各系统在自动解决 GitHub
 ```mermaid
 xychart-beta
     title "SWE-bench/swe-bench.github.io 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-19 16 → 2026-12-18 16（+0）
+2026-11-20 16 → 2026-12-19 16（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L35: ### 🤖 对接AI能力
 > L113: 字字动画（TypeTale）和 OmniBoard 均由杭州字字动画科技有限公司开发。两端数据互通，使用同一账号登录后，你可以在字字动画客户端和 OmniBoard 网页端编辑同一个画布项目。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TypeTale/TypeTale 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 941 --> 943
+    line [942, 942]
+```
+
+2026-12-18 942 → 2026-12-19 942（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2d8d25f881e0` · [字段定义](../../DATASET.md)*

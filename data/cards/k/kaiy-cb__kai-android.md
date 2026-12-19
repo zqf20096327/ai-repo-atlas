@@ -42,6 +42,18 @@
 > L20: **KAI** is an open-source general-purpose AI agent that runs on an Android phone. It has real terminal
 > L58: KAI 是一个跑在 Android 手机上的 AI Agent，能执行终端与文件操作，也能操作手机 App 界面：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaiy-cb/kai-android 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f915e9c4d214` · [字段定义](../../DATASET.md)*

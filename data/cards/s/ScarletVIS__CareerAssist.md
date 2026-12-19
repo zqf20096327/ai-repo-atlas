@@ -41,6 +41,18 @@ Tauri 2 构建的跨平台求职管理桌面应用，核心机制是把职位要
 > L9: CareerAssist is a desktop app for managing your job search. It matches job requirements to **examples from your own 
 > L58: Connect an AI provider to import a CV, edit a draft, discuss a posting or analyze an interview. Ollama runs locally
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ScarletVIS/CareerAssist 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-18 6 → 2026-12-19 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `21a58a7a981d` · [字段定义](../../DATASET.md)*

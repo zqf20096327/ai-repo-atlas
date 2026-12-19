@@ -44,13 +44,13 @@ Android APK 形式的自动化服务：内置 LLM Agent，接收自然语言任�
 
 ```mermaid
 xychart-beta
-    title "rfdiosuao/Hermes-Agent-phone 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-09", "2026-12-18"]
+    title "rfdiosuao/Hermes-Agent-phone 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-09", "2026-12-18", "2026-12-19"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 11]
+    line [11, 10, 11, 11]
 ```
 
-2026-11-19 11 → 2026-12-18 11（+0）
+2026-11-20 11 → 2026-12-19 11（+0）
 
 
 ---

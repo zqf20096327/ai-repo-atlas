@@ -44,13 +44,13 @@ Stefan Jansen《Machine Learning for Trading》第三版的非官方中文学习
 
 ```mermaid
 xychart-beta
-    title "dreaminate/machine-learning-for-trading-zh 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    title "dreaminate/machine-learning-for-trading-zh 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 32 --> 37
-    line [33, 35, 36]
+    line [33, 35, 36, 36]
 ```
 
-2026-12-16 33 → 2026-12-18 36（+3）
+2026-12-16 33 → 2026-12-19 36（+3）
 
 
 ---

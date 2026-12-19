@@ -40,6 +40,18 @@
 > L6: 这是一个运行在 Muse 环境下的 wechat-official-account skill：账号托管由 Muse 完成，skill 把公众号自动化全链路写成可复用流程。面向想把公众号交给 agent 托管、但不想搬运洗稿的自媒体
 > L25: **运行环境**：需要在 Muse 环境下使用——账号登录态接管和定时群发由 Muse 完成，skill 负责选题 → 写稿 → 配图 → 排版 → 定时群发的全链路。没有 Muse 环境时，skill 只能当流程文档参考，跑不了
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oaze-aigc/wechat-official-account-ops-skill 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
+```
+
+2026-12-18 9 → 2026-12-19 10（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fe63e46f4f08` · [字段定义](../../DATASET.md)*

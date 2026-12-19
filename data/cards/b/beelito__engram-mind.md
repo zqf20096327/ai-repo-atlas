@@ -42,6 +42,18 @@ Engram 是一个面向 AI agent 的长期记忆层：笔记按使用强度增强
 > L214: `engram-mcp` serves it over the Model Context Protocol (MCP), so any MCP
 > L7: dependencies, and plugs into Claude Code, Claude Desktop or any MCP client.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beelito/engram-mind 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-18 8 → 2026-12-19 10（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2d557924d150` · [字段定义](../../DATASET.md)*

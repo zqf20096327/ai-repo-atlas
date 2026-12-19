@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "adipandas/multi-object-tracker 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-13", "2026-12-18"]
-    y-axis "stars" 695 --> 699
-    line [698, 697, 696, 696]
+    title "adipandas/multi-object-tracker 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-13", "2026-12-19"]
+    y-axis "stars" 695 --> 698
+    line [697, 696, 696]
 ```
 
-2026-11-19 698 → 2026-12-18 696（-2）
+2026-11-20 697 → 2026-12-19 696（-1）
 
 
 ---

@@ -39,6 +39,18 @@
 > L8: The purpose of Components Contrib is to provide open, community-driven, reusable components for building distributed
 > L13: Available component types:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dapr/components-contrib 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 604 --> 606
+    line [605, 605]
+```
+
+2026-12-18 605 → 2026-12-19 605（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9fa0c1c8279a` · [字段定义](../../DATASET.md)*

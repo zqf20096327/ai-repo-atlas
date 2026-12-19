@@ -41,6 +41,18 @@
 > L21: - **It actually does the task.** Nuri is a real browser with an agent built in. The agent sees the page, decides th
 > L22: - **Your own AI subscription.** Nuri drives the official command-line tools you already pay for: Claude (Claude Cod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lsszz2100/Nuri 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-18 19 → 2026-12-19 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `73ce91fef3f8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Dharshaneshwaran/hyperpod) · 个人维护
 
-**将多台消费级笔记本组成本地集群，分布式运行 Meta Llama 模型**
+**把多台消费级笔记本组成 Llama 本地推理池的控制器**
 
-本地推理控制平面：通过 UDP 广播发现同一可信局域网内的 worker，采集各机器空闲 VRAM 与遥测数据，按测量值减去 512 MiB 保留量计算确定性张量权重，经 llama.cpp RPC 把 Llama 模型切分到 CUDA 与 Metal 设备上；worker 掉线后重启新拓扑并对同一请求重试。控制器为 Go，worker 为 Rust，附 React 面板展示拓扑、遥测与实际权重分布。自述为黑客松原型：仅限可信内网、无认证加密，分布式模式因 Wi-Fi 明显慢于单机，聚合的是显存容量而非算力。
+Go 控制平面 + Rust worker + React 面板的本地推理编排原型：在同一可信局域网内通过 UDP 广播发现 worker，采集各机器自由 VRAM 遥测，按测得显存减去每设备 512 MiB 保留量计算确定性张量权重，经 llama.cpp RPC 将 Llama 模型分层分布到 CUDA 与 Metal 设备，并监控 llama-server 进程、在 worker 失联时重建流水线。README 附三机实测数据与失败实验，声明其目标是容量与恢复而非加速；仅限可信局域网、无认证加密。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- UDP 广播发现 + HTTP 心跳注册 worker 并刷新遥测
-- 按实测空闲 VRAM 计算确定性分层权重并经 llama.cpp RPC 切分模型
-- worker 掉线后约 3 秒重建拓扑并对同一请求重试（不保留已生成 token/KV cache）
-- React 面板展示拓扑、遥测与模型权重实际落位
+- UDP 发现 + HTTP 心跳注册 worker，按实测自由 VRAM 调度张量分层
+- 通过 llama.cpp RPC 跨 CUDA/Metal 设备分布 Llama 3.2 1B/3B 与 3.1 8B
+- worker 失联约 3 秒重建流水线并重试同一请求
+- React 面板展示拓扑、遥测与每条回答的实际设备归属
 
 ## 适用场景
 
-- 单卡显存不足时，把多台笔记本显存合并运行 8B 模型
-- 在不可靠的家用设备上观测模型部署位置并在掉线后自动恢复
-- 查看集群各节点 GPU/温度/内存等实时遥测
+- 用几台已有笔记本聚合显存跑下单卡放不下的 Llama 模型
+- 在局域网内演示分布式推理的故障恢复流程
+- 观察各节点 GPU/显存/温度等遥测与模型权重实际落点
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: HyperPod is a local inference controller that discovers consumer laptops on the
-> L136: The controller does not implement transformer kernels. llama.cpp performs the
+> L7: HyperPod is a local inference controller that discovers consumer laptops on the
+> L151: The controller does not implement transformer kernels. llama.cpp performs the
+> L152: actual layer/device offload. HyperPod adds discovery, measured placement,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Dharshaneshwaran/hyperpod 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-19 56 → 2026-12-18 56（+0）
+2026-11-20 56 → 2026-12-19 56（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `bbac55a155c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `73aa6825491e` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ Assura 是一种 contract-first 编程语言，编译为 Rust：开发者编写�
 > L5: A contract-first language for the AI era. You write behavioral contracts.
 > L156: The official MCP Registry name is `io.github.assura-lang/assura`. Agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "assura-lang/assura 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b524ef89ad0d` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ MinutesTrace 是一套多租户（workspace_id）会议协作工作台，串联�
 > L67: |Agent & MCP|LangGraph、阿里云百炼兼容接口、官方 `mcp==2.3.0`（stdio + `/mcp/` Streamable HTTP，8 工具）|
 > L176: - **FRAME 事实层**：纪要由原子事实（`facts`，每条强制绑定 `segment_ids`）组装，不直接由原始转写生成；长会议按 `MINUTESTRACE_MINUTES_CHUNK_CHARS` 分块抽取（带重
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UniqueDevJing/minutestrace 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f79dce4d9c7c` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashanpicture-hue/narrowband 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 16 --> 48
-    line [18, 34, 46]
+    title "ashanpicture-hue/narrowband 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 15 --> 51
+    line [18, 34, 46, 48]
 ```
 
-2026-12-16 18 → 2026-12-18 46（+28）
+2026-12-16 18 → 2026-12-19 48（+30）
 
 
 ---

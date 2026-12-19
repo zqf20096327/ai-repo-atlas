@@ -40,6 +40,18 @@ geospatial-learn 是一个 Python 库，用于将 scikit-learn、xgboost 与 ker
 > L12: Geospatial-learn is a Python lib for using scikit-learn, xgb and keras models with geo-spatial data. Some raster an
 > L18: - The 'learning' module is for applying creating ML models and applying them to raster, vector and point cloud data
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CR10-dv/geospatial-learn 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-18 30 → 2026-12-19 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dcfebae390da` · [字段定义](../../DATASET.md)*

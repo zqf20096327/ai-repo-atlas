@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "styrigx/muse-playbook 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "styrigx/muse-playbook 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-12-17 10 → 2026-12-18 12（+2）
+2026-12-17 10 → 2026-12-19 12（+2）
 
 
 ---

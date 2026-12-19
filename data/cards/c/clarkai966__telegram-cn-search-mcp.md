@@ -41,6 +41,18 @@
 > L6: 零第三方依赖、开箱即用的 **中文 Telegram 群组/频道/网盘原帖实时检索 MCP Server**（全面兼容 Claude Desktop、Cursor、Windsurf、Cherry Studio、Cline 等所有 M
 > L18: 100% Python 标准库实现，零外部依赖，直接加入 `claude_desktop_config.json` 或 Cursor MCP 配置：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "clarkai966/telegram-cn-search-mcp 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `230bb772bd69` · [字段定义](../../DATASET.md)*

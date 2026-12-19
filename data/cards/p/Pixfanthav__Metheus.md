@@ -41,6 +41,18 @@ Metheus 是一个 Android 应用，在骁龙手机的 NPU 上以自有引擎 Ken
 > L7: Metheus (formerly Kroma) is an Android app that runs image generation models on the NPU of Snapdragon phones. It can
 > L50: A Snapdragon phone with 12 GB of RAM or more is recommended; phones with 8 GB have not been tested. The image model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pixfanthav/Metheus 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
+```
+
+2026-12-18 38 → 2026-12-19 39（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `abc11a1cf8c7` · [字段定义](../../DATASET.md)*

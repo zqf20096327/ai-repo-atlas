@@ -41,6 +41,18 @@
 > L91: |Deep Agents, LangChain, LangGraph, OpenAI Agents SDK|Actual SDK runs with controlled responses|
 > L119: 2. **Can I use my current agent?** Yes. The host can check final structured output and enforce a delivery decision
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "longevitywxz/OmniAgent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-18 51 → 2026-12-19 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `65f3a2b9fa30` · [字段定义](../../DATASET.md)*

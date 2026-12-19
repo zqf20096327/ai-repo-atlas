@@ -44,13 +44,13 @@ SearchFit.ai 发布的免费 SEO 工具集，以 Claude Code 插件形式安装�
 
 ```mermaid
 xychart-beta
-    title "searchfit/searchfit-seo 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-28", "2026-12-10", "2026-12-18"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 19, 21]
+    title "searchfit/searchfit-seo 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-10", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 19, 21, 22]
 ```
 
-2026-11-19 17 → 2026-12-18 21（+4）
+2026-11-20 17 → 2026-12-19 22（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L18: - **One action per provider:** focused native actions for nine AI coding services, plus an optional CodexBar backen
 > L154: The plugin is a thin rendering layer: it asks `@lenadweb/ai-limits` for a normalized usage summary per provider, t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lenadweb/stream-deck-ai-limits 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-18 32 → 2026-12-19 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8bd7be05d6b7` · [字段定义](../../DATASET.md)*

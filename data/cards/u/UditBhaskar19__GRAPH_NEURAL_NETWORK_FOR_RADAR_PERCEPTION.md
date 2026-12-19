@@ -41,6 +41,18 @@
 > L19: In summary, **given as input the radar measurements**. The **following task are performed** using deep learning:
 > L110: RadarScenes dataset is used in this project
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UditBhaskar19/GRAPH_NEURAL_NETWORK_FOR_RADAR_PERCEPTION 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ed29e205128c` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Leon-Sander/Local-Multimodal-AI-Chat 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 208 --> 210
-    line [209, 209]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 207 --> 210
+    line [209, 208]
 ```
 
-2026-11-19 209 → 2026-12-18 209（+0）
+2026-11-20 209 → 2026-12-19 208（-1）
 
 
 ---

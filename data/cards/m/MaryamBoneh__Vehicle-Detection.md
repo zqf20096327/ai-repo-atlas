@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MaryamBoneh/Vehicle-Detection 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-27", "2026-12-18"]
+    title "MaryamBoneh/Vehicle-Detection 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-19"]
     y-axis "stars" 284 --> 287
-    line [286, 285, 286, 286]
+    line [285, 286, 286]
 ```
 
-2026-11-19 286 → 2026-12-18 286（+0）
+2026-11-20 285 → 2026-12-19 286（+1）
 
 
 ---

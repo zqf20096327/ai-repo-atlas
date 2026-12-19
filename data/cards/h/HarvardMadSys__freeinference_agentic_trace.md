@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HarvardMadSys/freeinference_agentic_trace 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-18"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 20, 21, 22]
+    title "HarvardMadSys/freeinference_agentic_trace 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 20, 21, 22, 24]
 ```
 
-2026-11-19 18 → 2026-12-18 22（+4）
+2026-11-20 18 → 2026-12-19 24（+6）
 
 
 ---

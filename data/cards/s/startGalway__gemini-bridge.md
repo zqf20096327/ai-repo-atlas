@@ -40,6 +40,18 @@
 > L16: **Gemini Bridge** is a zero-dependency, **100% self-contained** local bridge and orchestration layer that turns you
 > L43:   │  stdio MCP Tools:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "startGalway/gemini-bridge 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-18 5 → 2026-12-19 7（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bef1424d0ca6` · [字段定义](../../DATASET.md)*

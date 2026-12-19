@@ -41,6 +41,18 @@
 > L16: - **Your Claude Code sessions, at a glance.** He reacts as each session reads, edits, runs and finishes. Only a que
 > L17: - **Hands.** Ask him to do something on your Mac and he does it while you watch, with his own cursor, asking **Allo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Souravdey777/notchling 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 0 --> 50
+    line [3, 46]
+```
+
+2026-12-18 3 → 2026-12-19 46（+43）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `63312988d952` · [字段定义](../../DATASET.md)*

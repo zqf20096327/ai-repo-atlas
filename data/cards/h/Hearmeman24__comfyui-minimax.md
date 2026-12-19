@@ -41,6 +41,18 @@
 > L11: MiniMax-H3 generates the picture and a 32 kHz stereo soundtrack in one pass. Dialogue, room tone,
 > L43: |`download_minimax_h3`|true|Downloads the models and installs the fourteen MiniMax H3 workflows: six video workflow
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hearmeman24/comfyui-minimax 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bf78918490dc` · [字段定义](../../DATASET.md)*

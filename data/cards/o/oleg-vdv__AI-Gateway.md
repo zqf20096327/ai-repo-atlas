@@ -45,12 +45,12 @@ AI-Gate 是部署在用户与外部 LLM（ChatGPT/Claude/Gemini 及任意 OpenAI
 ```mermaid
 xychart-beta
     title "oleg-vdv/AI-Gateway 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-19 11 → 2026-12-18 11（+0）
+2026-11-20 11 → 2026-12-19 11（+0）
 
 
 ---

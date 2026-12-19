@@ -38,6 +38,18 @@
 > L3: # ⚡ 海外 AI 工具“免费试用”成常态：小白怎么用 CoreGold 专卡防“到期自动扣年费”？
 > L10: ### 🔍 干货拆解：安心体验全球“免费试用”工具的 6 个 CoreGold 妙招
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hecateadis-ux/coregold-usdt-vcc-free-trial-saas-codeant-ai-prevent-auto-renewal-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 15
+    line [6, 14]
+```
+
+2026-12-18 6 → 2026-12-19 14（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `56d24c3c43e9` · [字段定义](../../DATASET.md)*

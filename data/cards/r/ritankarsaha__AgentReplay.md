@@ -41,6 +41,18 @@ AgentReplay 记录 Agent 的每次 LLM 调用与工具调用，在本地以零�
 > L12: - **Record** - one `agentreplay.init()` call patches the Anthropic and OpenAI
 > L49: |`agentreplay/`|Python SDK + CLI (recorder, replay engine, test generator, regression runner)|Apache-2.0|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ritankarsaha/AgentReplay 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 54 --> 126
+    line [60, 120]
+```
+
+2026-12-18 60 → 2026-12-19 120（+60）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cc1a5de4002e` · [字段定义](../../DATASET.md)*

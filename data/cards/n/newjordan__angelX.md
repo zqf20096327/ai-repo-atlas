@@ -2,9 +2,9 @@
 
 ⭐ 55 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
 
-**面向编程与研究 agent 的 Rust 终端驾驶舱，本地模型优先**
+**面向编码与研究 agent 的 Rust 终端驾驶舱，主打本地模型**
 
-用 Rust 编写的终端工具，为编码与研究 agent 提供运行环境（harness）：可自动探测 vLLM、llama.cpp、Ollama、LM Studio、SGLang 等本地服务器，也可接入 OpenAI/Anthropic 兼容 API 或 OAuth。核心机制包括内容哈希锚点与 CACHE_LOCK 前缀缓存、内嵌 V8 运行时执行批处理查询、跨会话仓库记忆（Atlas）、可插拔 Cartridges 扩展，以及 /loop、/goal 等自治命令。安装需 Linux x86_64/arm64 或 macOS Apple silicon；从源码构建需 Rust/Cargo、C/C++ 工具链、Node.js、Python 3。
+用 Rust 编写的终端应用，将本地开源模型接入编码与研究 agent 工作流。提供本地运行时自动探测（/setup）、OpenAI/Anthropic 兼容线路的原生实现、会话中途热切换模型、KV/提示缓存保留、V8 内嵌运行时执行批量仓库查询，以及 /loop 自主循环与测试验证回执。安装脚本支持 Linux x86_64/arm64 与 Apple silicon macOS，也可从源码构建；核心体积约 43–69 MB，含内置 GPU 终端 glass，Delve 副本为可选组件。
 
 ## 筛选速览
 
@@ -21,37 +21,38 @@
 ## 能力要点
 
 - /setup 自动探测 vLLM、llama.cpp、Ollama、LM Studio、SGLang 本地服务器
-- 原生 Rust 线缆层直接实现 OpenAI Responses/Chat Completions 与 Anthropic Messages API
-- 内嵌 rusty_v8 运行时在进程内执行循环、过滤与批量仓库查询
-- 附带原生 Rust GPU 终端 glass，支持 4 个主题实时切换
+- 原生实现 OpenAI Responses/Chat Completions 与 Anthropic Messages API，无需第三方代理
+- V8 内嵌运行时（code_mode）在进程内执行循环与批量仓库查询
+- /loop 自主运行并受时间、迭代与 token 上限约束，每轮输出验证回执
 
 ## 适用场景
 
-- 在本地权重模型上运行编程 agent 修改仓库代码
-- 同一会话内混合本地与云端模型协作（/moa 编队）
-- 在时间、迭代与 token 限制内让 agent 自治循环执行目标
+- 在本地 vLLM/Ollama 服务器上运行编码 agent 修改仓库代码
+- 在同一会话中热切换云端 API 与本地模型
+- 运行长时自主循环并输出带时限与验证的执行回执
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6:  The open-source Rust terminal cockpit for coding and research agents — built to unlock local models and outperform 
-> L36: - **Local models first:** `/setup` auto-detects **`vLLM`**, **`llama.cpp`**, **`Ollama`**, **`LM Studio`**, and **`
+> L37: - **Local models first:** `/setup` auto-detects **`vLLM`**, **`llama.cpp`**, **`Ollama`**, **`LM Studio`**, and **`
+> L116: **Works with any model in the world** — OAuth where approved/supported (ChatGPT & Grok plans), any API key or Open
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "newjordan/angelX 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "newjordan/angelX 星数(近 6 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 44 --> 56
-    line [45, 46, 48, 50, 55]
+    line [45, 46, 48, 50, 55, 55]
 ```
 
-2026-12-14 45 → 2026-12-18 55（+10）
+2026-12-14 45 → 2026-12-19 55（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `09bc35fdd3d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `950d1227535e` · [字段定义](../../DATASET.md)*

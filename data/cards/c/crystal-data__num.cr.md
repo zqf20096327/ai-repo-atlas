@@ -41,6 +41,18 @@
 > L22: `Num.cr` aims to be a scientific computing library written in pure Crystal.
 > L153: `Num::Grad` provides a pure-crystal approach to find derivatives of
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "crystal-data/num.cr 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 162 --> 164
+    line [163, 163]
+```
+
+2026-12-18 163 → 2026-12-19 163（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `07c71932ec04` · [字段定义](../../DATASET.md)*

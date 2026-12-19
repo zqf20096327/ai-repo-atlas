@@ -42,6 +42,18 @@
 > L43: Codex CLI runs directly on your Android phone. Describe a task and codex go decides when to use the command line an
 > L49: **What runs on the phone?** The CLI and virtual screens run locally without a computer. You choose a model provider
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chongyangzhang92-hub/codex-go 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 135 --> 138
+    line [136, 137]
+```
+
+2026-12-18 136 → 2026-12-19 137（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb791f6810b4` · [字段定义](../../DATASET.md)*

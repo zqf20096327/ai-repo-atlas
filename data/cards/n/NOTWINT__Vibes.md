@@ -41,6 +41,18 @@
 > L18: - **Offline Speech-to-Text:** Bundled `Faster-Whisper` (`base.en` `int8`) with studio mic conditioning and automati
 > L21: - **0-VRAM WinRT OCR:** **Scouter Eyes** screen text extraction, **Snip-to-Solve** region capture, and floating **S
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NOTWINT/Vibes 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-18 4 → 2026-12-19 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fd4b6447f571` · [字段定义](../../DATASET.md)*

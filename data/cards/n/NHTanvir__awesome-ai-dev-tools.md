@@ -40,6 +40,18 @@
 > L5: A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local inference, evals, observability and 
 > L9: **150 tools.** Links last checked on 2026-12-14.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NHTanvir/awesome-ai-dev-tools 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 56 --> 84
+    line [58, 82]
+```
+
+2026-12-18 58 → 2026-12-19 82（+24）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `54ac234cdcdc` · [字段定义](../../DATASET.md)*

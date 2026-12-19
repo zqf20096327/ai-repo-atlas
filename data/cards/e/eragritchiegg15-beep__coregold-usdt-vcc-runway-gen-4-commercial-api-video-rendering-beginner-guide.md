@@ -41,6 +41,18 @@
 > L10: When you generate video clips at per-second API pricing, testing 20 different prompts can drain credits faster than
 > L19: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-12-18 3 → 2026-12-19 11（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3c2181a7967d` · [字段定义](../../DATASET.md)*

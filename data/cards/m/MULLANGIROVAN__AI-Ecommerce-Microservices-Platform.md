@@ -41,6 +41,18 @@
 > L164: |AI Recommendation Service|Planned|
 > L240: - Machine Learning and Generative AI Integration
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MULLANGIROVAN/AI-Ecommerce-Microservices-Platform 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-18 12 → 2026-12-19 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6ed785f290b3` · [字段定义](../../DATASET.md)*

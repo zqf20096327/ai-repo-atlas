@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "awekrx/ChatGPT-MidJourney-prompt 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-29", "2026-12-18"]
+    title "awekrx/ChatGPT-MidJourney-prompt 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-29", "2026-12-19"]
     y-axis "stars" 345 --> 348
-    line [346, 347, 346, 346]
+    line [347, 346, 346]
 ```
 
-2026-11-19 346 → 2026-12-18 346（+0）
+2026-11-20 347 → 2026-12-19 346（-1）
 
 
 ---

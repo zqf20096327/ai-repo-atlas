@@ -44,13 +44,13 @@ LobeHub 团队维护的 React 图表库（@lobehub/charts），基于 recharts �
 
 ```mermaid
 xychart-beta
-    title "lobehub/lobe-charts 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-07", "2026-12-18"]
-    y-axis "stars" 122 --> 126
-    line [123, 124, 125, 125]
+    title "lobehub/lobe-charts 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-07", "2026-12-19"]
+    y-axis "stars" 123 --> 126
+    line [124, 125, 125]
 ```
 
-2026-11-19 123 → 2026-12-18 125（+2）
+2026-11-20 124 → 2026-12-19 125（+1）
 
 
 ---

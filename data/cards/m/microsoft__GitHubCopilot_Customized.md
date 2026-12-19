@@ -46,12 +46,12 @@ GitHub Universe 2025 的配套演示仓库：一个 TypeScript 电商应用（Re
 ```mermaid
 xychart-beta
     title "microsoft/GitHubCopilot_Customized 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-23", "2026-12-19"]
     y-axis "stars" 64 --> 67
     line [66, 65, 65]
 ```
 
-2026-11-19 66 → 2026-12-18 65（-1）
+2026-11-20 66 → 2026-12-19 65（-1）
 
 
 ---

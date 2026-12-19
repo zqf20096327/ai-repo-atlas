@@ -41,6 +41,18 @@
 > L9: 做这个插件，是因为用 GPT-6.2 写代码时有个很具体的烦恼：活儿能干，话却常常说得难懂。用 Antigravity CLI（反重力，命令名 `agy`）里的 Gemini 聊需求、定计划，把实现留给 Codex，就不用在两个窗口
 > L35: 需要 Git、带内置 SQLite 的 Node.js（推荐 24 LTS，也支持 22.x 从 22.13 起及 23.4 以上版本）、Codex 桌面端和 CLI，以及 Antigravity CLI 或 Kiro CLI。使
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gooderno1/codex-gemini-relay 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9cc03e153d58` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L16: - Strict mode scores saved observations and opens no socket
 > L20: This is a testing aid, not a penetration test, certification, or legal advice.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fato07/llm-prompt-injection-test-pack 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `db2131301fce` · [字段定义](../../DATASET.md)*

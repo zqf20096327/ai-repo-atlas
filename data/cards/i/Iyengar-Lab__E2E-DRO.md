@@ -41,6 +41,18 @@ Iyengar 实验室发布的论文配套源码（Quantitative Finance 2023），�
 > L8: We propose an end-to-end distributionally robust system for portfolio construction that integrates the asset return 
 > L16: - PyTorch 2.x (CPU)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Iyengar-Lab/E2E-DRO 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-12-18 40 → 2026-12-19 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7b425470433e` · [字段定义](../../DATASET.md)*

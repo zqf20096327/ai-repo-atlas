@@ -45,13 +45,13 @@ Tencent EdgeOne 维护的网站资源合集，同时作为「WorkBuddy × Tencen
 
 ```mermaid
 xychart-beta
-    title "TencentEdgeOne/awesome-website-prompts-and-skills 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18"]
+    title "TencentEdgeOne/awesome-website-prompts-and-skills 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 204 --> 212
-    line [205, 206, 208, 209, 210, 211]
+    line [205, 206, 208, 209, 210, 211, 211]
 ```
 
-2026-11-19 205 → 2026-12-18 211（+6）
+2026-11-20 205 → 2026-12-19 211（+6）
 
 
 ---

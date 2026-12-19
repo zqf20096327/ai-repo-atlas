@@ -41,6 +41,18 @@
 > L8: 无论是做生物信息学、分子模拟、数据分析还是写英文 SCI 论文，如今科研工作者几乎天天都要用到海外专业工具：**Claude / ChatGPT 科研会员、Overleaf 专业排版、Consensus / Elicit 文献检索、
 > L30: ### 🧭 CoreGold 保姆级开卡、充值与绑卡全流程（干货扩充版）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 15
+    line [8, 14]
+```
+
+2026-12-18 8 → 2026-12-19 14（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bdf9af46a7d2` · [字段定义](../../DATASET.md)*

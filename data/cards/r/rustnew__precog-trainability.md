@@ -45,13 +45,13 @@ PyTorch 研究原型，检验未训练网络上的 11 种零成本代理信号�
 
 ```mermaid
 xychart-beta
-    title "rustnew/precog-trainability 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "rustnew/precog-trainability 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-11-19 13 → 2026-12-18 14（+1）
+2026-11-20 13 → 2026-12-19 14（+1）
 
 
 ---

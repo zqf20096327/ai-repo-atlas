@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/diffusers.js 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 57 --> 177
-    line [67, 167]
+    title "huggingface/diffusers.js 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 48 --> 277
+    line [67, 167, 258]
 ```
 
-2026-12-17 67 → 2026-12-18 167（+100）
+2026-12-17 67 → 2026-12-19 258（+191）
 
 
 ---

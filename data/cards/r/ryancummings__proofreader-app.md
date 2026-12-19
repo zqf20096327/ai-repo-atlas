@@ -41,6 +41,18 @@ AutoHotkey v2 脚本，为放射科口述报告提供校对：语言模型读取
 > L26: Proofreader is a free, open-source AutoHotkey script for radiologists who dictate reports. The whole
 > L35: Proofreader has no account, no subscription and no server of its own. You paste your own
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ryancummings/proofreader-app 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a299ccaeb24f` · [字段定义](../../DATASET.md)*

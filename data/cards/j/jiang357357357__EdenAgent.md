@@ -45,13 +45,13 @@ Eden Agent 是本地优先的桌面智能体应用，基于 TypeScript、React �
 
 ```mermaid
 xychart-beta
-    title "jiang357357357/EdenAgent 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 18]
+    title "jiang357357357/EdenAgent 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-19 19 → 2026-12-18 18（-1）
+2026-11-20 18 → 2026-12-19 18（+0）
 
 
 ---

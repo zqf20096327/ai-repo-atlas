@@ -45,13 +45,13 @@ BIMproxy 是一个 MCP 服务器与 Revit add-in 的组合，让 Claude 等 AI �
 
 ```mermaid
 xychart-beta
-    title "bimproxy/bimproxy-mcp 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
+    title "bimproxy/bimproxy-mcp 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 94 --> 99
-    line [95, 97, 98]
+    line [95, 97, 98, 98]
 ```
 
-2026-12-16 95 → 2026-12-18 98（+3）
+2026-12-16 95 → 2026-12-19 98（+3）
 
 
 ---

@@ -46,13 +46,13 @@ cerne 是一个面向 AI agent 协作开发的工程工作流 CLI：将功能、
 
 ```mermaid
 xychart-beta
-    title "henriquesakata/cerne 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-18"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    title "henriquesakata/cerne 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
+    y-axis "stars" 5 --> 8
+    line [6, 7, 7]
 ```
 
-2026-11-19 5 → 2026-12-18 7（+2）
+2026-11-20 6 → 2026-12-19 7（+1）
 
 
 ---

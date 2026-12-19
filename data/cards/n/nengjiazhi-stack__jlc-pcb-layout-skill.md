@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nengjiazhi-stack/jlc-pcb-layout-skill 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-17", "2026-12-18"]
+    title "nengjiazhi-stack/jlc-pcb-layout-skill 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 2 --> 12
-    line [3, 4, 10, 11]
+    line [3, 4, 10, 11, 11]
 ```
 
-2026-12-02 3 → 2026-12-18 11（+8）
+2026-12-02 3 → 2026-12-19 11（+8）
 
 
 ---

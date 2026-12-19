@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-16", "2026-12-19"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-16 21 → 2026-12-18 21（+0）
+2026-12-16 21 → 2026-12-19 22（+1）
 
 
 ---

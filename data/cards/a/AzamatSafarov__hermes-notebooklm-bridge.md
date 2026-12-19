@@ -41,6 +41,18 @@
 > L90: This repo is designed to be called from Hermes Agent as a skill. Typical trigger:
 > L109: |`ffmpeg`|Audio compression (Telegram) and image resize (Bluesky)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AzamatSafarov/hermes-notebooklm-bridge 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-18 11 → 2026-12-19 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2200c8aa7a9f` · [字段定义](../../DATASET.md)*

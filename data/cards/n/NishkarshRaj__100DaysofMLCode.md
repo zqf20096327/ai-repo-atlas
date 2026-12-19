@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "NishkarshRaj/100DaysofMLCode 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 339 --> 342
-    line [341, 340, 340]
+    title "NishkarshRaj/100DaysofMLCode 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 339 --> 341
+    line [340, 340]
 ```
 
-2026-11-19 341 → 2026-12-18 340（-1）
+2026-11-20 340 → 2026-12-19 340（+0）
 
 
 ---

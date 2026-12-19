@@ -2,9 +2,9 @@
 
 ⭐ 98 · 推送 2026-12-18 · [GitHub](https://github.com/PerfectionFormer/Claude-Codex-Multi-Agent-Runner) · 个人维护
 
-**并行运行多个 AI 编码代理的桌面启动器**
+**并行运行多个 AI 编码 agent 的桌面启动器**
 
-面向需要同时管理多项编码任务的开发者的桌面工具：从单一图形界面并行启动多个 AI 编码代理实例，用于重构、样板代码生成、跨模块自动化调试等场景。提供桌面封装界面、按实例的执行状态监控与资源管理、日志实时查看，以及启动/暂停控制。README 说明通过 Releases 页面下载对应操作系统的版本安装。
+一个桌面端启动器，用于在统一图形界面中同时编排多个 AI 编码 agent 实例：支持并行执行多个会话、按实例监控与控制运行状态、实时查看输出日志以及启动/暂停操作。设计上与 Claude、Codex 等编码模型对接，面向需要管理重构、样板代码生成、自动化调试等多任务并行的开发者。安装方式为从 Releases 页面下载对应操作系统的版本，README 标注提供 7 天免费试用 key。
 
 ## 筛选速览
 
@@ -20,27 +20,38 @@
 
 ## 能力要点
 
-- 并行运行多个 AI 编码代理实例
-- 桌面封装界面，不占用终端
-- 按实例监控与控制执行状态
-- 实时查看多会话输出日志，支持启动/暂停
+- 同一界面并行运行多个 AI 编码 agent 会话
+- 逐实例监控与控制各 agent 的执行状态
+- 实时查看多个并发会话的输出日志
+- 对接 Claude、Codex 等编码模型
 
 ## 适用场景
 
-- 同时跑多个重构任务提高完成速度
-- 跨模块并行执行自动化调试会话
+- 同时跑多个模块的重构任务
 - 批量生成大量样板代码
-- 集中管理多个代理会话日志与状态
+- 并行运行自动化调试会话
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: **Claude-Codex-Multi-Agent-Runner** is a powerful desktop launcher designed to run multiple AI coding agents in par
-> L18: - **Flexible Integration:** Designed to interface seamlessly with advanced coding models (Claude, Codex, and others
+> L13: **Claude-Codex-Multi-Agent-Runner** is a powerful desktop launcher designed to run multiple AI coding agents in par
+> L17: - **Parallel Execution:** Run multiple AI coding agents at the same time to speed up development and task completio
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PerfectionFormer/Claude-Codex-Multi-Agent-Runner 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 95 --> 99
+    line [96, 98]
+```
+
+2026-12-18 96 → 2026-12-19 98（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3521695521fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `7e969f9438af` · [字段定义](../../DATASET.md)*

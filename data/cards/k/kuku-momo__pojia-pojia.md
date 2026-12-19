@@ -44,13 +44,13 @@ README 描述一个托管式 API 中转站服务：把 GPT、Claude、Gemini、G
 
 ```mermaid
 xychart-beta
-    title "kuku-momo/pojia-pojia 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    title "kuku-momo/pojia-pojia 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-16", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 6, 8]
 ```
 
-2026-12-07 3 → 2026-12-18 6（+3）
+2026-12-07 3 → 2026-12-19 8（+5）
 
 
 ---

@@ -1,10 +1,10 @@
 # Agentic-System-Lab/harness-relay
 
-⭐ 70 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护 · 中文 README
+⭐ 70 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护
 
-**本地多 agent 协作工作台：编排各 coding agent CLI 组队干活**
+**让多个 AI 编码 CLI 协作组队的本地工作台**
 
-面向 AI-native 用户的本地桌面工作台（macOS/Windows/Linux），将 Claude Code、Codex、Grok、Cursor、Copilot 等专有 CLI 与 OpenCode、Goose、Cline、OpenHands、Pi 五个开源 coding agent 编排成一个团队：lead agent 依模板选组、分配角色与轮次，流式汇入单聊天。提供任务拆分为多子任务项目、并行 git worktree、团队检查、长期记忆、自动化、令牌用量统计、审批与密钥卡片，并自带浏览器、邮件、日历与每目录一台 Linux 虚拟桌面。运行需用户自己的 CLI 登录或 API key，权限外操作需审批。
+本地桌面应用（macOS/Windows/Linux），将用户已有的 Claude Code、Codex、Grok、Cursor 等七个官方 CLI 与五个开源编码代理接入同一工作区：lead agent 从模板挑选或设计团队（角色、模型、回合顺序），消息以单一流汇总；支持分支回复、并行 git worktree、回合级权限审批、长期记忆、自动化与技能（/）调用。也可接入自有 OpenAI 兼容服务器（如 vLLM）。可通过 GitHub Codespaces 免安装试用。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 编排 7 个专有 agent CLI 与 5 个开源 coding agent 在本地组队协作
-- lead agent 自动选组/设计团队，支持回合制、roundtable/parallel/relay 与 @mentions
-- 每工作目录独立 git 仓库与并行 worktree，回复带 diff 与 lead review
-- 自带浏览器/邮件/日历（MCP server）、密钥卡片与每目录 Linux 桌面（Cua）
+- 一个工作区运行 7 个官方 CLI 与 5 个开源编码代理，可混合组队
+- lead agent 自动挑团队、评审回复并支持长期记忆与自动化建议
+- 每目录 git 仓库化，并行模式各成员独立 worktree，diff 展示改动
+- 自带浏览器/邮件/日历 MCP 工具与共享 Linux 桌面（Cua）
 
 ## 适用场景
 
-- 把一次发版拆成多个依赖子任务并行推进
-- 多 agent 对照竞品页面写营销文案、做深度研究并溯源
-- 在自建 vLLM 模型服务上做合同 redline 等敏感文档处理
-- 审批制下让 agent 团队改代码并跑 npm test 等团队检查
+- 让多个编码 CLI 以团队成员身份协作处理开发任务
+- 把发布拆成多子任务项目并行推进
+- 在自有 vLLM 模型服务器上运行代理做合同审阅等敏感工作
+- 数据诊断、深度研究、营销文案等非代码场景的代理协作
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L11: Harness Relay in 83 seconds: a local AI team workspace built for AI-native users, powered by the AI CLIs you use. T
 > L13: **Built for AI-native users.** A local workspace where the real **Claude Code, Codex, Grok, Cursor, Antigravity, Co
-> L15: For each task or question, a lead agent picks a team from your templates (or adapts one, or designs a new one); the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Agentic-System-Lab/harness-relay 星数(近 17 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18"]
+    title "Agentic-System-Lab/harness-relay 星数(近 18 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 32 --> 73
-    line [35, 38, 41, 42, 43, 47, 48, 52, 53, 56, 57, 58, 63, 65, 66, 69, 70]
+    line [35, 38, 41, 42, 43, 47, 48, 52, 53, 56, 57, 58, 63, 65, 66, 69, 70, 70]
 ```
 
-2026-11-19 35 → 2026-12-18 70（+35）
+2026-11-20 35 → 2026-12-19 70（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ca0be0c274a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `a92e1f8833a3` · [字段定义](../../DATASET.md)*

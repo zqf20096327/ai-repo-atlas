@@ -1,16 +1,16 @@
 # ElliotXie/autozyme
 
-⭐ 82 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ElliotXie/autozyme) · [官网](https://www.autozyme.com) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ElliotXie/autozyme) · [官网](https://www.autozyme.com) · 个人维护
 
-**加速科学软件的多智能体框架，CPU 提速且保持结果一致**
+**多智能体框架：为科学计算函数生成 CPU 提速补丁**
 
-AutoZyme 提供两条路径：一是安装 AutoZyme-Library，获得 Seurat、Scanpy 及 30+ 科学计算包的即插即用加速补丁，调用方式与原函数一致；二是运行其多智能体流水线（scaffold、init、validate、iterate、scaling、package 六阶段），由任意可执行 shell 命令的编码 agent（Claude Code、Codex、Cursor 等）驱动，优化框架尚未内置的函数，典型耗时 4-10 小时。优化结果需通过 OOD 与多线程稳健性验证。R 包安装时需编译 C++ 内核，Windows 需先装 Rtools。面向生物信息学与科学计算开发者，附 HuggingFace 基准数据集与预印本。
+AutoZyme 是一个自主多智能体框架，用于在普通 CPU 上加速科学软件并保持输出一致。已对 Seurat、Scanpy 等 30+ 包的 45 个函数提供加速：可直接安装 drop-in 替代包（fastmonocle、fastinfercnv 等），或激活预构建补丁，亦可用任意能运行 shell 命令的编码 agent（Claude Code、Codex、Cursor 等）驱动框架为未收录函数生成新补丁，流程分 scaffold、init、validate、iterate、scaling、package 六阶段，单次运行典型耗时 4–10 小时。R 包安装时需编译 C++ 内核。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@ AutoZyme 提供两条路径：一是安装 AutoZyme-Library，获得 Seurat、Sc
 
 ## 能力要点
 
-- Seurat/Scanpy 等 30+ 包的 drop-in 加速补丁，调用方式不变
-- 六阶段自主优化流水线，可接入任意编码 agent
-- 50 轮迭代优化循环与 OOD/多线程稳健性验证
-- 基准数据集托管于 HuggingFace
+- 提供 drop-in 替代包，保持相同函数、参数与结果
+- 预构建补丁通过 activate 机制按需启用
+- 由编码 agent 驱动的六阶段自动优化流水线
+- 提供 R 与 Python 双语言接口及 dashboard 列出可用补丁
 
 ## 适用场景
 
-- 给现有 Seurat/Scanpy 分析代码提速且不改调用方式
-- 用编码 agent 自动优化尚未有补丁的科学计算函数
-- 生物信息学软件性能优化的基准复现
+- 为单细胞分析流程中的耗时函数加速
+- 用 agent 流水线为自定义科学计算函数生成优化补丁
+- 在不改动现有代码的前提下替换原包获得提速
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **AutoZyme** is an autonomous multi-agent framework that speeds up scientific software on CPUs while preserving the 
-> L39: AutoZyme can also optimize functions it doesn't ship yet, driven by any coding agent that can run shell commands (C
-> L97:   title   = {AutoZyme: An Autonomous Agentic Framework to Optimize Bioinformatics Software},
+> L3: **AutoZyme** is an autonomous multi-agent framework that makes scientific software run faster on ordinary CPUs while
+> L67: AutoZyme can also optimize functions it doesn't ship yet, driven by any coding agent that can run shell commands (C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ElliotXie/autozyme 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-12-05", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-05", "2026-12-19"]
     y-axis "stars" 79 --> 83
     line [80, 81, 82, 82]
 ```
 
-2026-11-19 80 → 2026-12-18 82（+2）
+2026-11-20 80 → 2026-12-19 82（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d5fc0afb3bfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb5a5870bbbc` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ HOUZZkit AI HA 是「小瑞 Agent」智能音箱的 Home Assistant 自定义集�
 ```mermaid
 xychart-beta
     title "houzzkit/houzzkit-ai-ha 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-19 33 → 2026-12-18 33（+0）
+2026-11-20 33 → 2026-12-19 33（+0）
 
 
 ---

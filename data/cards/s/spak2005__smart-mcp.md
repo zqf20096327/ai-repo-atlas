@@ -41,6 +41,18 @@
 > L25: smartmcp is a proxy MCP server that sits between your AI client and your upstream MCP servers. It indexes all avail
 > L41: 1. On startup, smartmcp connects to all your configured MCP servers, collects every tool schema, and builds a FAISS
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "spak2005/smart-mcp 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-18 14 → 2026-12-19 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `34fbc36ab228` · [字段定义](../../DATASET.md)*

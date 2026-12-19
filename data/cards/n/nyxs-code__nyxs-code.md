@@ -41,6 +41,18 @@
 > L25:  Works with the models and agents you already pay for: Claude Code, Codex, Cursor, Gemini, Grok, DeepSeek, Mistral,
 > L37: - **Safe to let loose.** Every change is tracked in a shadow git repository, so you can rewind
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nyxs-code/nyxs-code 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `42c26ffb37c5` · [字段定义](../../DATASET.md)*

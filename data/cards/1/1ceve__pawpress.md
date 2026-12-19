@@ -41,6 +41,18 @@
 > L14: and find out whether it worked. It can also screenshot the simulator, so an AI agent can check its
 > L180: Put `skill/` in `~/.claude/skills/pawpress/` on the server. Claude will install,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1ceve/pawpress 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-18 5 → 2026-12-19 9（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `23b968ac6e1d` · [字段定义](../../DATASET.md)*

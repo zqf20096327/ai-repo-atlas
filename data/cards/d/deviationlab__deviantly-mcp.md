@@ -41,6 +41,18 @@ Deviantly 的官方托管远程 MCP 服务器（streamable-http），无需本�
 > L11: Official Model Context Protocol (MCP) server for **Deviantly**. Connect your AI assistant to live **TikTok Shop pro
 > L13: This is a hosted remote MCP server (`streamable-http`): nothing to install locally, no API key to copy. This reposi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deviationlab/deviantly-mcp 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3b57a9258173` · [字段定义](../../DATASET.md)*

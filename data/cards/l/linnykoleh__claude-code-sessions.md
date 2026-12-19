@@ -41,6 +41,18 @@
 > L47: - **Stays on your machine.** `ccs` reads the files Claude Code keeps in `~/.claude` and writes there only when you
 > L59: `ccs stat` reads the same transcripts as `ccs` and shows, on a board in your browser, how you use Claude Code over
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linnykoleh/claude-code-sessions 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `49e34b5edf62` · [字段定义](../../DATASET.md)*

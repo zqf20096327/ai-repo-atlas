@@ -41,6 +41,18 @@ ComfyUI 自定义节点套件，包含 8 个核心节点：2,275 个姿势的 5 
 > L42:  - `👑 2. 65-Pose Matrix Sequencer (T1-T5)` (`ZITMatrixSequencerNode`) — Cycles 5 tiers / 65 slots × 35 rounds (`2,2
 > L54: 3. **Dataset Balance & Curation Studio** (`python run_studio.py` / `tools/curation/dataset_450_webui.py`, `http://1
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pipe5linger/ComfyUI-Dataset-Workstation 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-18 19 → 2026-12-19 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1c025eb25e97` · [字段定义](../../DATASET.md)*

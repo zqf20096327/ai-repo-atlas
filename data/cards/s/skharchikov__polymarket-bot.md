@@ -46,12 +46,12 @@ Rust Cargo workspace 中的两个独立交易机器人：trading-bot 通过 XGBo
 ```mermaid
 xychart-beta
     title "skharchikov/polymarket-bot 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-19 41 → 2026-12-18 41（+0）
+2026-11-20 41 → 2026-12-19 41（+0）
 
 
 ---

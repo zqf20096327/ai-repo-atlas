@@ -2,9 +2,9 @@
 
 ⭐ 386 · 推送 2026-12-18 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护
 
-**AI 模型评测榜单与基准资源的策展清单**
+**AI 排行榜资源的策展清单（附评估工具与组织）**
 
-由 SAILResearch 维护的 AI 排行榜资源清单，收录 AI 领域的排行榜、评测工具与竞赛平台，按 Tools、Challenges、Rankings（模型排名/文本等）分类组织，并设有收录标准（持续维护、与 AI 相关）。清单配套其关于基础模型排行榜运营工作流的调研论文，接受社区通过 pull request 与 issue 贡献条目。
+由 SAIL（Software Analysis and Intelligence Lab）维护的精选清单，收录 AI 领域的排行榜及相关资源，按 Tools、Challenges、Rankings（Model Ranking 等分类）组织条目；收录标准要求榜单处于活跃维护状态且与 AI 相关。清单配套团队的 LBOps 排行榜运营综述论文，并提供引用条目；条目均为第三方榜单/平台/工具的链接与一句话描述，接受 pull request 与 issue 贡献。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 收录排行榜、开发工具、竞赛平台三类资源并按类别组织
-- 配套 LBOps 调研论文并给出 BibTeX 引用格式
-- 设有收录标准：持续维护且与 AI 相关
-- 开放社区贡献：pull request 与 issue 渠道
+- 按 Tools / Challenges / Rankings 分类的 AI 排行榜资源清单
+- 收录标准：活跃维护且与 AI 相关
+- 配套基础模型排行榜运营（LBOps）综述论文
+- 收录评估工具与竞赛平台等运营侧资源
 
 ## 适用场景
 
-- 查找适合模型能力评测的公开排行榜
-- 了解现有 AI 基准与竞赛平台的分布
-- 调研基础模型评测生态的研究者
+- 查找某个 AI 模型或智能体的基准排行榜
+- 为组织竞赛或评估寻找合适的平台与工具
+- 调研排行榜运营与评估生态的研究者
 
 ## 场景标签
 
-`模型评测` `精选清单` `科研工具` · 领域:评测与运维
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L2:  Awesome AI Leaderboard
 > L13: **Awesome AI Leaderboard** is a curated list of awesome AI leaderboards, along with various development tools and e
 > L39: ## Table of Contents
-> L41: # Tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SAILResearch/awesome-ai-leaderboard 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-19"]
     y-axis "stars" 381 --> 387
     line [383, 382, 383, 384, 385, 386, 386]
 ```
 
-2026-11-19 383 → 2026-12-18 386（+3）
+2026-11-20 383 → 2026-12-19 386（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `09efe8f31d0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8c20be9e1fa5` · [字段定义](../../DATASET.md)*

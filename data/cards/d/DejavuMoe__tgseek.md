@@ -42,6 +42,18 @@
 > L10: - **Model gateway**: OpenAI Chat Completions and Responses, Anthropic and Gemini protocols, ten provider presets (f
 > L24: |**Plugins that do real work**|A plugin can add tools and slash commands, react to messages, joins and reactions, p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DejavuMoe/tgseek 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `33758c6c3bbe` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Google TensorFlow 团队维护的 Python 库，提供 C++ 实现的 range coding
 
 ```mermaid
 xychart-beta
-    title "tensorflow/compression 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-10", "2026-12-13", "2026-12-18"]
-    y-axis "stars" 920 --> 925
-    line [924, 923, 922, 921, 921]
+    title "tensorflow/compression 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-13", "2026-12-19"]
+    y-axis "stars" 920 --> 924
+    line [923, 922, 921, 921]
 ```
 
-2026-11-19 924 → 2026-12-18 921（-3）
+2026-11-20 923 → 2026-12-19 921（-2）
 
 
 ---

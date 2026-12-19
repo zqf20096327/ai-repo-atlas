@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**自托管邮件日历工具：在现有邮箱上做同意优先的自动整理，AI 可选**
+**面向个人用户的同意优先邮件客户端，AI 分拣可选**
 
-ohmail 是连接既有邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP 服务器）的邮件与日历整理工具，提供 Cloud 托管、自托管服务器（Docker Compose）和桌面应用三种运行方式，支持 Mac、Windows、Linux、iOS、Android。核心机制包括：首次来信进入 Screener 由用户决定是否放行、将整理决策存为可撤销规则、规则与设置以 JSON 消息保存在邮箱本身、通过真实 IMAP 移动归档。AI 功能默认关闭，需用户自行启用，可用本地 Ollama 模型或自备 API key。许可为 AGPL-3.0。
+ohmail 是一款 consent-first 邮件客户端，连接用户已有邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP）。首次来信进入 Screener 由用户逐地址或整域决定，通讯/订单/账单归入 News 与 Receipts，允许的发件人进入 Ohbox；每次决定是可读取可撤销的规则，归档为普通 IMAP move，设置以版本化 JSON 存于邮箱内。AI 建议与草稿为可选项，可使用自有 API key 或本地模型。桌面端提供 Linux/macOS/Windows 安装包，另有 Docker Compose 自托管服务端与托管云服务。
 
 ## 筛选速览
 
@@ -13,47 +13,45 @@ ohmail 是连接既有邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任�
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Screener 机制：首次来信需用户按地址或域名一次性批准，自己先写给对方的直接进入
-- 规则与设置以版本化 JSON 存储在邮箱的 ohmail/_meta 文件夹，随邮箱迁移
-- 可选 AI 建议/草稿：桌面端用 Anthropic/OpenAI/OpenCode key 或 Ollama 本地模型，自动归档默认关闭
-- 识别跟踪像素默认拦截；伪装成公司的来信直接进 Spam（非 AI 判定）
+- Screener 逐地址/整域同意机制，规则可读取可撤销
+- AI 建议与草稿可选，支持自有 API key 或本地模型
+- 设置以版本化 JSON 消息存于邮箱内，可随时迁移离开
+- 桌面/手机/浏览器/自托管多端可用，支持英文与德文
 
 ## 适用场景
 
-- 自托管一套连接现有 IMAP 邮箱的隐私邮件客户端
-- 对陌生发件人做逐个批准的收件筛查
-- 用本地模型对邮件生成建议和草稿，而非云 AI
-- 在邮件内保存整理规则并在多设备间携带
+- 对首次来信逐个批准或拦截的收件箱管理
+- 在自托管服务器上运行带可选 AI 的邮件服务
+- 在本地模型上获得邮件建议与草稿而不连云
 
 ## 场景标签
 
- · 领域:效率/邮件工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L26: |ohmail Cloud|Your own server|Desktop app|
-> L91: - **AI only if you want it.** Standalone Desktop uses your own Anthropic, OpenAI or OpenCode Go key, or a local mod
-> L5:  On your own mailboxes. &nbsp;AI accelerated if&nbsp;you&nbsp;want&nbsp;it. On &nbsp;Linux, &nbsp;macOS, &nbsp;Windo
+> L22: ohmail is a consent-first mail client for the mailboxes you already have. People who write to you for the first tim
+> L28: The desktop app is free and uses your own AI key or a local model, if you want AI at all. The builds are not code-s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "trafficflowhq/ohmail 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-19"]
     y-axis "stars" 94 --> 99
     line [95, 96, 97, 98, 98]
 ```
 
-2026-11-19 95 → 2026-12-18 98（+3）
+2026-11-20 95 → 2026-12-19 98（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2ebe183da3c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7fea286e9ec` · [字段定义](../../DATASET.md)*

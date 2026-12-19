@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
+    title "AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 151 --> 154
-    line [153, 152]
+    line [153, 152, 153]
 ```
 
-2026-12-16 153 → 2026-12-18 152（-1）
+2026-12-16 153 → 2026-12-19 153（+0）
 
 
 ---

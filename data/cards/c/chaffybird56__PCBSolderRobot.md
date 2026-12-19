@@ -46,12 +46,12 @@ McMaster University 团队的毕业设计项目：3 轴 CoreXY 定位平台配�
 ```mermaid
 xychart-beta
     title "chaffybird56/PCBSolderRobot 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-18"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-19"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-19 10 → 2026-12-18 11（+1）
+2026-11-20 10 → 2026-12-19 12（+2）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GoatGit/super-survey) · [官网]( https://github.com/GoatGit/super-survey) · 个人维护 · 中文 README
 
-**面向 agent 的多轮调研技能：把模糊问题转为循证研究报告**
+**面向 agent 的多轮证据型调研技能：把模糊问题变成分阶段研究报告**
 
-一个可复用的 agent 研究技能（Skills CLI / Codex 技能目录形式安装），实现论文 Resisting AI Sycophancy in Open-Ended Research 的方法：在检索证据前先重构目标函数、约束与隐含假设，再经 research→brainstorm→redteam→synthesis→evolve 多轮阶段推进，由 evolver 决定是否进入下一轮或生成最终报告。每次调研持久化 markdown 工件与 JSONL 证据注册表（sources/evidence/claims），并提供 quick/standard/deep 三种模式与最低证据数量、报告分数门槛。CLI 仅依赖 Python 标准库（3.9+），Node.js 仅用于可选的 Skills CLI 安装。
+以 SKILL.md 形式安装到 agent/Codex 技能目录的可复用调研技能，配套一个仅用 Python 标准库的 CLI。核心机制是分阶段工作流：重建目标函数与约束、证据计划、研究、头脑风暴、红队批判、综合、evolver 决策，逐阶段门槛解锁下一阶段，最终生成散文式 report.md。提供 quick/standard/deep 三档模式与证据注册表（sources/evidence/claims JSONL），由 check/check-final 校验证据引用与质量分门槛。支持中/英/日三语任务。限制：Python 3.9+，Node.js 仅可选 Skills CLI 安装需要。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多轮阶段工作流：research→brainstorm→redteam→synthesis→evolve，evolver 决策控制是否收敛
-- JSONL 证据注册表（sources/evidence/claims）保证可审计性，check/check-final 校验一致性
-- quick/standard/deep 三档模式，含最低来源/声明/证据数量与报告分数门槛
-- 四种来源范围模式（local-only/local-first/current-first/open）与反谄媚框架检查
+- 分阶段多轮循环：evidence-plan→research→brainstorm→redteam→synthesis→evolve→report
+- 证据注册表（sources.jsonl/evidence.jsonl/claims.jsonl）保证每条结论可溯源到来源
+- quick/standard/deep 三档模式与质量分门槛（≥80/90/95）
+- local-only/local-first/current-first/open 四种来源范围约定
 
 ## 适用场景
 
-- 让 agent 对产品机会或市场做有证据支撑的调研报告
-- 开源项目选型或技术可行性研究
-- 投资式尽调或战略探索（含对抗性红队批判）
+- 调研某个 AI 产品创意是否值得立项
+- 做竞品与市场分析并输出带引用的报告
+- 开源项目选型与技术可行性尽调
+- 投资风格的深度尽调报告（deep 模式）
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L9: Super Survey is a general-purpose research skill for agents. It is not a domain-specific stock, product, or open-sou
 > L11: The project is a concrete implementation of the paper Resisting AI Sycophancy in Open-Ended Research. The paper arg
-> L67: Codex users can also copy this repository into the Codex skills directory:
+> L56: - Python 3.9+ (the CLI runtime uses only the Python standard library).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GoatGit/super-survey 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-19"]
     y-axis "stars" 84 --> 93
     line [92, 91, 92, 85, 85]
 ```
 
-2026-11-19 92 → 2026-12-18 85（-7）
+2026-11-20 92 → 2026-12-19 85（-7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `83539924f588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0870179e8e7f` · [字段定义](../../DATASET.md)*

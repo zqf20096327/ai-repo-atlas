@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Romandredan/odata1c-gate 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-12-18"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 10, 10]
+    title "Romandredan/odata1c-gate 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-25", "2026-12-19"]
+    y-axis "stars" 7 --> 11
+    line [8, 10, 10]
 ```
 
-2026-11-07 7 → 2026-12-18 10（+3）
+2026-11-08 8 → 2026-12-19 10（+2）
 
 
 ---

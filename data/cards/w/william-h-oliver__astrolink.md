@@ -45,12 +45,12 @@ AstroLink 是一个通用聚类算法 Python 包，针对天体物理数据集�
 ```mermaid
 xychart-beta
     title "william-h-oliver/astrolink 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-19 15 → 2026-12-18 15（+0）
+2026-11-20 15 → 2026-12-19 15（+0）
 
 
 ---

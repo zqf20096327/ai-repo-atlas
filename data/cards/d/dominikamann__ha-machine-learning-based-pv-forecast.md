@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dominikamann/ha-machine-learning-based-pv-forecast 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-18"]
-    y-axis "stars" 6 --> 14
-    line [7, 8, 9, 11, 12, 13, 13]
+    title "dominikamann/ha-machine-learning-based-pv-forecast 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-19"]
+    y-axis "stars" 7 --> 14
+    line [8, 9, 11, 12, 13, 13]
 ```
 
-2026-11-19 7 → 2026-12-18 13（+6）
+2026-11-20 8 → 2026-12-19 13（+5）
 
 
 ---

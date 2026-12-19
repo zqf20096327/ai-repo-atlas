@@ -43,13 +43,13 @@ Go 编写的 macOS 终端界面（TUI），用于统一管理 AI 编码 Agent �
 
 ```mermaid
 xychart-beta
-    title "Perpeer/lazychat 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "Perpeer/lazychat 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-19 30 → 2026-12-18 31（+1）
+2026-11-20 30 → 2026-12-19 31（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L40: MCP is the protocol a conversation uses to ask the bridge to run a tool. The bridge changes mapped inputs in a copy
 > L56: - Windows x64, Python 3.12, a local running ComfyUI installation, and a workflow with a literal text input and stan
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lukshys/chatgpt-comfyui-bridge 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9e74b3909eed` · [字段定义](../../DATASET.md)*

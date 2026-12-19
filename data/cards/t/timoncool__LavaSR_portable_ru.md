@@ -45,12 +45,12 @@ LavaSR 语音增强模型的 Windows 便携封装：将 8-48kHz 音频超分辨�
 ```mermaid
 xychart-beta
     title "timoncool/LavaSR_portable_ru 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-19 19 → 2026-12-18 19（+0）
+2026-11-20 19 → 2026-12-19 19（+0）
 
 
 ---

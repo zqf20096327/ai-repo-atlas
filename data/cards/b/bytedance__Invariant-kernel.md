@@ -41,6 +41,18 @@
 > L61: Invariant Kernel delivers its rewritten training and inference kernels through a **plugin and runtime adapter layer
 > L82: ## Installation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bytedance/Invariant-kernel 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 27 --> 37
+    line [28, 36]
+```
+
+2026-12-18 28 → 2026-12-19 36（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb5ac67d6c85` · [字段定义](../../DATASET.md)*

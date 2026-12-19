@@ -46,12 +46,12 @@ Linux 输入法框架 Fcitx5 的 C++20 插件：通过 PulseAudio/PipeWire 采�
 ```mermaid
 xychart-beta
     title "devcxl/fcitx5-voice-input 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-04", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-19"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-19 14 → 2026-12-18 15（+1）
+2026-11-20 14 → 2026-12-19 15（+1）
 
 
 ---

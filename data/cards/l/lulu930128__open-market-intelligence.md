@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lulu930128/open-market-intelligence) · 个人维护 · 中文 README
 
-**本地优先的台湾股市情报与循证投资研究工作台**
+**本地优先的台湾/美股证据型投资研究工作台**
 
-以 FastAPI 与 Next.js 构建的本地研究工作区，将价格、图表、市场结构、观察名单、技术指标、公司数据与数据源状态整合在同一界面。围绕“无来源、时间与局限说明的数字不构成充分证据”的原则组织：数据在后端归一化并附带来源与质量状态，缺失、滞后、部分结果保持标注。Decision Dock 基于当前研究上下文呈现证据、情景、失效条件与反证。Windows 提供含 Python/Node 运行时的打包版本，也可从源码运行；不执行自动交易。
+以 FastAPI 与 Next.js 构建的本地优先市场研究工作台，将价格、专业图表、市场宽度、观察清单、公司数据与数据源状态整合于一处。核心市场为台湾与美股，FX/加密/商品提供按需数据。产品强调证据链：每个数值附带来源、新鲜度、回退与缺失状态标注，不将缺数据静默转为零。含 Decision Dock 问答面板与受用户明确授权规则约束的持仓退出管理；研究功能不自动开新仓位，且当前仅针对 Windows 优化。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 市场宽度、指数、期货与 Radar 候选聚合的仪表盘
-- 数据附带来源、新鲜度、回退与缺失状态标注
-- 多周期专业图表、成交量分布、指标与画线工具
-- Decision Dock 在当前图表上下文中呈现证据与风险
+- 证据驱动的数据质量标注：来源、新鲜度、回退、缺失、部分与最终化状态可见
+- 台湾与美股为核心研究市场，含专业图表（多周期、量价分布、指标、画图工具）
+- Decision Dock 在当前图表上下文中呈现证据、情景、失效条件与反证
+- Windows 打包版内置 Python 与 Node.js 运行时
 
 ## 适用场景
 
-- 研究台湾/美股个股时查看带数据质量标注的证据链
-- 维护观察名单并记录情景、确认与失效条件
-- 本地环境查看加密货币、期货等跨市场参考上下文
+- 在交易前核验某档股票价格与技术状态的数据来源和可用性
+- 将市场观察整理为带失效条件与反证的研究计划
+- 监控台湾/美股持仓并按授权规则自动化退出管理
 
 ## 场景标签
 
-`金融量化` `科研工具` · 领域:学习与行业
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: Open Market Intelligence (OMI) is a local-first workspace for researching markets and individual companies. It bring
-> L68: The Decision Dock works with the current research context and presents evidence, scenarios, invalidation conditions
-> L140: - OMI is local-first and currently optimized for Windows.
+> L144: - The Decision Dock supports research; it does not remove the need for independent judgment.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lulu930128/open-market-intelligence 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-19"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-11-19 62 → 2026-12-18 63（+1）
+2026-11-20 62 → 2026-12-19 63（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4d34318de6af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `1708bc4d64b1` · [字段定义](../../DATASET.md)*

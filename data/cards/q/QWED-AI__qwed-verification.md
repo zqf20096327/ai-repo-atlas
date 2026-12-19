@@ -44,13 +44,13 @@ QWED 以 Python 库、CLI、自托管 API 或 Docker 镜像形式运行，使用
 
 ```mermaid
 xychart-beta
-    title "QWED-AI/qwed-verification 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-18"]
-    y-axis "stars" 77 --> 82
-    line [78, 79, 80, 81, 81]
+    title "QWED-AI/qwed-verification 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-12-19"]
+    y-axis "stars" 78 --> 82
+    line [79, 80, 81, 81]
 ```
 
-2026-11-19 78 → 2026-12-18 81（+3）
+2026-11-20 79 → 2026-12-19 81（+2）
 
 
 ---

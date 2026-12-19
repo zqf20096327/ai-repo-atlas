@@ -41,6 +41,18 @@
 > L74: Install openez once (above), then run `openez setup <agent>` from the project you want indexed. Setup
 > L165: - **One self-contained executable** for Linux (x64, arm64), macOS (Apple Silicon, Intel) and Windows x64, with SQL
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "asta-nguyen/openez-graph 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `02b7d474e15b` · [字段定义](../../DATASET.md)*

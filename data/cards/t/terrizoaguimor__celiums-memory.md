@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "terrizoaguimor/celiums-memory 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-11-19 23 → 2026-12-18 23（+0）
+2026-11-20 23 → 2026-12-19 22（-1）
 
 
 ---

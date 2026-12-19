@@ -47,12 +47,12 @@ Pi-Bot 是在本地机器上运行多个持久化 AI Agent（Bot）的自托管�
 ```mermaid
 xychart-beta
     title "xggaxlc/pi-bot 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-18 3（+0）
+2026-12-16 3 → 2026-12-19 4（+1）
 
 
 ---

@@ -41,6 +41,18 @@ evalid 是面向编码 agent 的运行时验证工具：测试运行时对文件
 > L21: Underneath, a workflow engine (spec → implement → verify loops with per-phase budgets) produces the work that gets 
 > L130: Requires Node.js ≥ 22.5 (for `node:sqlite`) and Python 3 (atoms are small Python scripts).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "surlymochan/evalid 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c4a2cdfd8534` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ IntentProbe 在 CPU 上运行一次冻结的小型语言模型（0.5B/1B），�
 > L40: The model is used as a sensor, not as a judge. Detection, policy and irreversible action stay
 > L91: The tool-poisoning scanner ships on PyPI. The
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mcpware/IntentProbe 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5236ad4228a9` · [字段定义](../../DATASET.md)*

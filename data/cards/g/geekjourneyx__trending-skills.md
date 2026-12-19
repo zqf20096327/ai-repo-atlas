@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geekjourneyx/trending-skills 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-19 67 → 2026-12-18 67（+0）
+2026-11-20 67 → 2026-12-19 68（+1）
 
 
 ---

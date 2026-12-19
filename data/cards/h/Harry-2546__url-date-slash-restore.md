@@ -40,6 +40,18 @@
 > L51: - **Proxy**: a reverse proxy you put in front of vLLM, SGLang, llama.cpp,
 > L53:  agent works with it unchanged; you only change its base URL.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harry-2546/url-date-slash-restore 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-18 10 → 2026-12-19 12（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7bb30de80898` · [字段定义](../../DATASET.md)*

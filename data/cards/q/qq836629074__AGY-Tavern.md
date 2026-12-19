@@ -42,6 +42,18 @@
 > L24: - **想深度导演跑团？** 切入 **完整工作台**，解锁 SillyTavern 兼容世界书、Galgame 视觉小说舞台、社区创意工坊、星轨图谱、世界树 SL 与全能 AI 管家，并支持 **⚡ 多平台 API 直连** 与
 > L55: |**🌌 双引擎直连 & 全能 AI 管家**|原生兼容 OpenAI 协议（DeepSeek / GLM / OpenRouter / 中转站）、Gemini、Claude、Ollama，并支持 **反重力 `agy` CLI 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qq836629074/AGY-Tavern 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
+```
+
+2026-12-18 45 → 2026-12-19 45（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1896f9323c51` · [字段定义](../../DATASET.md)*

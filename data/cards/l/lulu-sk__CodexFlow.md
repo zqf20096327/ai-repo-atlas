@@ -1,10 +1,10 @@
 # lulu-sk/CodexFlow
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护
+⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
 
-**统一管理多个 AI 编码 CLI 代理的桌面工作台**
+**统一桌面工作台：按项目管理多个 AI 编码 CLI 会话**
 
-基于 Electron + React 的桌面应用，把多个 AI 编码代理 CLI（Codex / Claude / Gemini / Antigravity CLI / Grok Build 及自定义引擎）集中到一个图形工作台：按项目目录组织会话、通过 Git Worktree 并行运行任务、提供完整 Git 面板做审查与提交、跨引擎历史记录索引与一键续聊，输入框支持粘贴图片/拖拽文件/@项目文件。仅支持 Windows 与 WSL 环境，需至少一个可运行的代理 CLI。
+基于 Electron + React 的桌面 GUI（UI Host + 最小终端桥，node-pty/xterm），为 Codex/Claude/Gemini/Antigravity CLI/Grok Build 等编码代理 CLI 提供统一入口：顶栏一键切换引擎、按项目目录聚合会话与历史（只读增量索引、Markdown 渲染、全文搜索）、Git worktree 并行运行多任务、完整 Git 面板完成审查到提交，并增强输入框（贴图/拖文件/@引用/全屏编排）。要求本机至少可运行一个编码代理 CLI；推荐 Windows 11 + WSL 或 PowerShell 7。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一键切换多个引擎，各自可配置启动命令与执行环境（WSL/PowerShell 7/CMD）
-- 跨引擎历史记录只读增量索引，支持摘要与全文搜索、Markdown 渲染
-- 基于 Git Worktree 的多引擎并行工作流，含进度面板与合并回收
-- 图形化输入框：粘贴图片、拖拽文件、@ 项目文件、定时与重复消息
+- 一键切换多引擎（含自定义启动命令与 WSL/PowerShell/CMD 执行环境）
+- 跨引擎历史中心：只读增量索引、摘要与全文搜索、Markdown 渲染
+- Git worktree 并行工作流：创建→运行→合并→清理闭环
+- GUI 输入框支持贴图、拖拽文件、@项目文件与定时消息
 
 ## 适用场景
 
-- 在多个 AI 编码 CLI 之间切换并按项目统一管理会话与历史
-- 用 Git Worktree 让多个代理并行处理不同任务后合并结果
-- 在 GUI 中编写富提示词（图片、文件引用）驱动编码代理
-- 不离开应用完成代理输出的 diff 审查、暂存与提交
+- 在同一界面管理多个项目的 AI 编码 CLI 会话
+- 用 Git worktree 并行跑多个代理任务再合并结果
+- 搜索并一键恢复历史对话
+- 在图形面板里审查代理改动并提交推送
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L13: > A "Unified Workbench" crafted for **AI Coding Agents** — switch between **Codex / Claude / Gemini / Antigravity C
-> L22: 1. **Unified Multi-Engine Workbench (Codex / Claude / Gemini / Antigravity CLI / Grok Build / Terminal + Custom)**
+> L23:  Switch engines instantly via the top bar. Built-in engines support **usage monitoring** and **completion notificat
 > L65: - At least one AI Programming Agent CLI runnable in WSL or PowerShell (for example `codex`, `claude`, `gemini`, `ag
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "lulu-sk/CodexFlow 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-03", "2026-12-15", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-15", "2026-12-19"]
     y-axis "stars" 83 --> 86
     line [85, 84, 85, 85]
 ```
 
-2026-11-19 85 → 2026-12-18 85（+0）
+2026-11-20 85 → 2026-12-19 85（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23899ada15b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2ed8551a9a96` · [字段定义](../../DATASET.md)*

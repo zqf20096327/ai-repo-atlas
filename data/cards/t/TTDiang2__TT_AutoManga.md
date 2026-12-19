@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TTDiang2/TT_AutoManga 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 9 --> 14
-    line [10, 13]
+    title "TTDiang2/TT_AutoManga 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 105
+    line [10, 13, 97]
 ```
 
-2026-12-17 10 → 2026-12-18 13（+3）
+2026-12-17 10 → 2026-12-19 97（+87）
 
 
 ---

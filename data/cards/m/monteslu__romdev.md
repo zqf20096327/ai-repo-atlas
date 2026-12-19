@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/monteslu/romdev) · 个人维护
 
-**MCP 工具服务器：让编码代理构建、运行调试复古游戏 ROM**
+**给编码 agent 与开发者的复古游戏 ROM 制作/逆向 MCP 工具服务器**
 
-romdev 是一个工具服务器，通过 MCP 和 HTTP 暴露 38 个工具，供编码代理（或人工、脚本）构建、运行、调试、逆向工程和重新编译复古主机游戏。支持 25 个平台（NES、Game Boy、SNES、Genesis、N64、PS1、PICO-8 等），所有编译器工具链、libretro 模拟器核心与 Rizin/Ghidra 分析引擎以 WebAssembly 形式经 npm 分发，无需额外安装。功能覆盖素材转换、内存检查、字节级反汇编重组装、静态重编译到 wasmcart、基于 splat 的匹配反编译，以及 SDL 窗口人工试玩。Node 24+，跨 Linux/Windows/macOS。
+romdev 是一个通过 MCP 和 HTTP 暴露 38 个工具的服务器，让编码 agent 或人工用户构建、运行、调试、逆向工程并重编译复古主机游戏，覆盖 28 个平台（含 PICO-8、wasmcart、jsgame）。所有编译器、模拟器核心与分析引擎以 WebAssembly 形式经 npm 分发，无需额外安装；支持 NES/SFC/GB 等标准 ROM 输出、内存检查、反编译、静态重编译，以及 SDL 窗口人工试玩。要求 Node 24 以上，Linux/Windows/macOS 通用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ romdev 是一个工具服务器，通过 MCP 和 HTTP 暴露 38 个工具，供�
 
 ## 能力要点
 
-- 38 个工具经 MCP 与 HTTP 暴露，覆盖构建/运行/逆向/反编译
-- 25 个平台，工具链与模拟器核心全部以 WebAssembly 经 npm 分发
-- 静态重编译整卡 ROM 为 wasmcart，并逐帧与参考核心比对
-- decomp 工具驱动 N64/PS1 匹配反编译项目（m2c + 原版编译器 + permuter）
+- 38 个 MCP/HTTP 工具：构建、资产编码、模拟器逐帧检查、断点调试、反编译
+- Rizin/Ghidra 编译为 WebAssembly，提供 18 平台的函数检测与 C 伪代码
+- 支持 NES/Genesis/GB 等整 ROM 静态重编译为 wasmcart 并逐帧校验
+- 工具链/核心全部为 WebAssembly，npx 一条命令启动，无其他依赖
 
 ## 适用场景
 
-- 让编码代理 fork 示例游戏并一键构建、运行、截图
-- 对已有 ROM 做内存搜索、断点调试与反汇编修改（romhack）
-- 把经典主机 ROM 静态重编译为 WebAssembly cart
-- 在无 Python/make 的环境下做 N64/PS1 匹配反编译
+- 让编码 agent 帮我从一个示例游戏 fork 并构建 GB/PICO-8 homebrew
+- 对老卡带做内存搜索、断点与字节级可重建反汇编的逆向分析
+- 把现有 NES/Genesis ROM 重编译成 wasmcart 并逐帧验证一致性
+- 边跑游戏边截帧、检查闪烁和逐帧耗时
 
 ## 场景标签
 
@@ -47,13 +47,13 @@ romdev 是一个工具服务器，通过 MCP 和 HTTP 暴露 38 个工具，供�
 ```mermaid
 xychart-beta
     title "monteslu/romdev 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19"]
     y-axis "stars" 51 --> 57
     line [52, 53, 55, 56, 54, 54]
 ```
 
-2026-11-26 52 → 2026-12-18 54（+2）
+2026-11-26 52 → 2026-12-19 54（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `20b8fac271f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c17d0a0f620f` · [字段定义](../../DATASET.md)*

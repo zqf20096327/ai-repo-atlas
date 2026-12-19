@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "deepset-ai/haystack-integrations 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-14", "2026-12-18"]
+    title "deepset-ai/haystack-integrations 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-14", "2026-12-18", "2026-12-19"]
     y-axis "stars" 113 --> 117
-    line [114, 115, 116]
+    line [114, 115, 116, 116]
 ```
 
-2026-11-19 114 → 2026-12-18 116（+2）
+2026-11-20 114 → 2026-12-19 116（+2）
 
 
 ---

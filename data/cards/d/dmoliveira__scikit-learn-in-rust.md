@@ -2,9 +2,9 @@
 
 ⭐ 106 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dmoliveira/scikit-learn-in-rust) · [官网](https://dmoliveira.github.io/scikit-learn-in-rust/) · 个人维护
 
-**用 Rust 逐步实现 scikit-learn 算法的实验性学习项目**
+**用 Rust 重现 scikit-learn 算法的实验性机器学习学习项目**
 
-个人实验性项目，通过用 Rust 构建 scikit-learn 算法来学习机器学习原理。提供 Rust 库（导入名 sklearn_rust）、CLI（cargo ml 的 fit/predict/score/update/forecast 等子命令）、可选 Python 绑定（uv pip install 本地构建），以及在 GitHub Pages 上的交互式 3D 模型与 Jupyter notebook 课程，可在浏览器中修改参数观察模型行为。状态标注为 Experimental，API 与数值结果可能变化；完整目录与站点构建需要 OpenBLAS，浏览器检查依赖 Chrome/Chromium。
+以教学为目的、用 Rust 实现 scikit-learn 风格算法的实验性项目：提供 Rust 库（导入名 sklearn_rust）、cargo ml 命令行（fit/score/predict/update/forecast/聚类）与可选 Python 绑定，支持岭回归、朴素贝叶斯、K-means、SVM、MLP 等估计器与在线 partial_fit、JSON checkpoint 续训。GitHub Pages 站点提供 3D 模型、Rust notebook 与 Python 对照示例。README 声明项目处于实验状态，API 与数值结果可能变化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖聚类、线性模型、SVM、树模型、神经网络等大量估计器的 Rust 实现
-- cargo ml CLI 支持从 CSV 训练、预测、评分、增量更新与检查点保存
-- 可选 Python 绑定，支持 partial_fit、pickle 保存与流式训练
-- GitHub Pages 提供 3D 模型画廊与 15 个可交互 Jupyter notebook
+- 提供 Rust 库、cargo ml CLI 与可选 Python 绑定三种使用方式
+- 支持流式/在线学习：partial_fit 与 JSON checkpoint 保存续训
+- GitHub Pages 提供交互式 3D 模型与 15 个 Rust notebook
+- 覆盖聚类、分类、回归、降维、异常检测等多类估计器
 
 ## 适用场景
 
-- 通过动手实现算法理解机器学习内部机制
-- 在浏览器中交互式探索 K-means、PCA 等模型行为
-- 用 Rust 或 Python 在流式数据上做增量训练实验
+- 在浏览器中交互式学习 K-means、PCA 等算法的原理
+- 用 Rust 从零实现并与 scikit-learn 在真实数据上对照
+- 用 cargo ml 命令行从 CSV 训练并做预测/聚类/预测下一读数
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L13: **Explore how machine learning works by building scikit-learn algorithms in Rust.**
-> L154: In a Rust project, run `cargo add --git https://github.com/dmoliveira/scikit-learn-in-rust scikit-learn-in-rust`.
+> L163: use sklearn_rust::{array, linear_model::RidgeStats};
 > L178: cargo ml fit ridge cli/examples/trips.csv target/trips.json --target minutes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dmoliveira/scikit-learn-in-rust 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 34 --> 111
-    line [40, 91, 102, 105]
+    title "dmoliveira/scikit-learn-in-rust 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 34 --> 112
+    line [40, 91, 102, 105, 106]
 ```
 
-2026-12-14 40 → 2026-12-18 105（+65）
+2026-12-14 40 → 2026-12-19 106（+66）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fa12edd49f8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aab8f5030d7c` · [字段定义](../../DATASET.md)*

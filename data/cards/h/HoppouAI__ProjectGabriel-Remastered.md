@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HoppouAI/ProjectGabriel-Remastered 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-29", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34, 34]
+    title "HoppouAI/ProjectGabriel-Remastered 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-29", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34, 34]
 ```
 
-2026-11-19 31 → 2026-12-18 34（+3）
+2026-11-20 32 → 2026-12-19 34（+2）
 
 
 ---

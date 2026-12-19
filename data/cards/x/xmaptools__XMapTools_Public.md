@@ -44,13 +44,13 @@ XMapTools 4 的公开稳定版仓库：提供源码以及 macOS 与 Windows 二�
 
 ```mermaid
 xychart-beta
-    title "xmaptools/XMapTools_Public 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "xmaptools/XMapTools_Public 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 19 --> 22
-    line [21, 20]
+    line [21, 20, 20]
 ```
 
-2026-11-19 21 → 2026-12-18 20（-1）
+2026-11-20 21 → 2026-12-19 20（-1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-18"]
+    title "jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-19"]
     y-axis "stars" 1695 --> 1699
-    line [1697, 1696, 1697, 1698, 1697, 1697]
+    line [1696, 1697, 1698, 1697, 1697]
 ```
 
-2026-11-19 1,697 → 2026-12-18 1,697（+0）
+2026-11-20 1,696 → 2026-12-19 1,697（+1）
 
 
 ---

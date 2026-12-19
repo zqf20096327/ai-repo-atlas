@@ -45,13 +45,13 @@ Konductor 以配置（提示词、技能、SOP）形式安装到 Kiro CLI 或 Cl
 
 ```mermaid
 xychart-beta
-    title "aws-solutions/konductor 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 11 --> 14
-    line [12, 13]
+    title "aws-solutions/konductor 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-19 12 → 2026-12-18 13（+1）
+2026-11-20 12 → 2026-12-19 14（+2）
 
 
 ---

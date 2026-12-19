@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shauryagangrade/awesome-ai-prompts 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-04", "2026-12-18"]
-    y-axis "stars" 80 --> 84
-    line [81, 82, 83]
+    title "shauryagangrade/awesome-ai-prompts 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 80 --> 85
+    line [81, 82, 83, 84]
 ```
 
-2026-11-19 81 → 2026-12-18 83（+2）
+2026-11-20 81 → 2026-12-19 84（+3）
 
 
 ---

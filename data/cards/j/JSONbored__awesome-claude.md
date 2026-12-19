@@ -2,9 +2,9 @@
 
 ⭐ 309 · MDX · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**Claude 与 AI 工作流资源的策展目录与分发渠道**
+**Claude 生态资源目录：收录 agent、MCP 服务器、技能等条目**
 
-HeyClaude 收录 MCP 服务器、技能、钩子、代理、规则、命令、指南等资源条目，共 1495+ 条，附来源链接、安装说明与安全提示。面向使用 Claude 构建应用的开发者。通过 npx 命令安装目录条目，支持 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 等编码代理；在 Claude Code 中兼作插件市场。收录流程由维护者审核，拒绝联盟链接与无可用工作流的推广内容。提供只读 MCP 服务器、Raycast 扩展与静态数据导出。
+HeyClaude 是面向 Claude 生态的策展目录，收录 1494+ 条带来源链接、安装说明与安全注释的条目，按 Agents、MCP Servers、Tools、Skills、Rules、Commands、Hooks、Guides 等类别组织。提供 npm 包（@heyclaude/mcp）以单条命令安装 agent、rule 或 MCP server 条目，支持 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 等编码 agent；在 Claude Code 中可作为插件市场接入。收录标准要求提交条目附可复现工作流与来源披露，赞助位置有明确标注且不影响收录。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ HeyClaude 收录 MCP 服务器、技能、钩子、代理、规则、命令、�
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1495+ 文件化条目，覆盖 10 类资源（代理 105、MCP 服务器 555、工具 210、技能 203 等）
-- npx -y @heyclaude/mcp install 一条命令安装任意条目
-- 兼容 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 五种编码代理
-- 在 Claude Code 中兼作插件市场（/plugin marketplace add）
+- 收录 1494+ 条带来源与安全注释的 Claude 生态条目
+- npx @heyclaude/mcp 单命令安装条目，支持 --write 预览
+- 支持 Claude Code/Codex/Cursor/Windsurf/Gemini CLI 五种编码 agent
+- Claude Code 插件市场接入（/plugin marketplace add）
 
 ## 适用场景
 
-- 为 Claude 工作流查找 MCP 服务器与技能包
-- 在终端用一条命令安装代理、规则或 MCP 服务器条目
-- 将常用条目组合为一个链接分享给团队
+- 为 Claude Code 或 Cursor 查找并安装可复用的 agent 提示与规则
+- 检索 Claude 生态的 MCP 服务器与技能包
+- 提交自己的 Claude 工作流资源供社区使用
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ HeyClaude 收录 MCP 服务器、技能、钩子、代理、规则、命令、�
 ## 证据(README 行号)
 
 > L3: HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explor
-> L11: ## Explore The Directory
-> L53: ## Install From The Terminal
+> L58: npx -y @heyclaude/mcp install mcp/context7-mcp-server --write
+> L62: Supported coding agents: Claude Code, Codex, Cursor, Windsurf and Gemini CLI. Share a set of entries as one link wi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "JSONbored/awesome-claude 星数(近 8 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-17", "2026-12-18"]
+    title "JSONbored/awesome-claude 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-17", "2026-12-19"]
     y-axis "stars" 307 --> 311
-    line [310, 309, 310, 309, 308, 309, 308, 308]
+    line [309, 310, 309, 308, 309, 308, 309]
 ```
 
-2026-11-19 310 → 2026-12-18 308（-2）
+2026-11-20 309 → 2026-12-19 309（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b2b4d5fae386` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b44e0643584b` · [字段定义](../../DATASET.md)*

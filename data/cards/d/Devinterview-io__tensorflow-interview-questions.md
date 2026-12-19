@@ -44,13 +44,13 @@ Devinterview.io 维护的 TensorFlow 主题面试问答仓库，收录 70 道题
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/tensorflow-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
+    title "Devinterview-io/tensorflow-interview-questions 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-18", "2026-12-19"]
     y-axis "stars" 26 --> 30
-    line [27, 28, 29]
+    line [27, 28, 29, 29]
 ```
 
-2026-11-19 27 → 2026-12-18 29（+2）
+2026-11-20 27 → 2026-12-19 29（+2）
 
 
 ---

@@ -46,12 +46,12 @@ Kubernetes operator，为 AI agent 工作负载提供集群内治理：通过 gV
 ```mermaid
 xychart-beta
     title "Clawdlinux/agentic-operator-core 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-19 52 → 2026-12-18 52（+0）
+2026-11-20 52 → 2026-12-19 52（+0）
 
 
 ---

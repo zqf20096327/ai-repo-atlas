@@ -2,9 +2,9 @@
 
 ⭐ 196 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
 
-**在本机运行的 AI 短片制作工作室：复现角色、生成镜头并可剪辑导出**
+**在自己电脑上运行的本地 AI 短片制作工作室**
 
-基于 Electron 的桌面应用，覆盖短片制作全流程：给角色固定面孔与声音以实现跨镜头一致性，用 MiniMax H3 及 MAGI-2、Seedance 2.5、LTX 2.5 等模型生成视频镜头、图片、台词与音乐，并提供带时间线的编辑器完成修剪、配乐、字幕与导出。渲染可在本地 ComfyUI 完成，也可接入 RunPod、Modal、Comfy Cloud 或用户自己的 fal.ai/Higgsfield/OpenRouter 账户。内置 247 个 MCP 工具，可由 Claude Code、Codex、Hermes 或本地 Ollama 模型驱动操作。Mac 只能在云端渲染。
+开源（MIT）桌面应用，围绕可复现角色（固定脸与声音）生成视频镜头、图片、配音与音乐，并内置剪辑器完成修剪、字幕、配乐与导出；默认经本地 ComfyUI 渲染，也可接入用户自己的 Comfy.org、Higgsfield、fal.ai、RunPod、Modal 等云端 GPU。内置 250 余个 MCP 工具，可由 Claude Code、Codex、Hermes 或本地 Ollama 模型驱动完成查资料、渲染、剪辑等操作；付费渲染需用户逐次确认或设消费限额。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 复现角色机制：角色面孔与声音跨镜头、跨整部影片保持一致
-- 247 个 MCP 工具，Claude Code/Codex/Hermes 可在应用内或外部驱动
-- 本地 ComfyUI 渲染或自带云 GPU 账户按秒计费
-- 带 Source/Program 监视器的编辑器与 overnight 批量渲染队列
+- 复现角色：同一角色跨镜头保持脸与声音一致
+- 250+ MCP 工具，Claude Code/Codex/Hermes/本地 Ollama 均可驱动
+- 本地 ComfyUI 渲染，或接入 RunPod/Modal/Comfy Cloud 云 GPU
+- 内置剪辑器与导演/剧组流程，从分镜到成片
 
 ## 适用场景
 
-- 制作角色贯穿多镜头的 AI 短片
-- 为产品网页生成带品牌素材的商业短片
-- 通过对话让 agent 完成写脚本、生成镜头到粗剪的流程
-- 无独立显卡时用云 GPU 账户渲染
+- 用固定角色生成一部 AI 短片并直接剪辑导出
+- 在本地 ComfyUI 上离线渲染，素材不出本机
+- 让 Claude Code 等编程代理代为生成镜头、剪辑与配音
+- 用免费本机渲染排过夜批量生成镜头变体
 
 ## 场景标签
 
-`视频生成` `图像生成` `语音合成` · 领域:内容生成
+`编码 Agent` `图像生成` `视频生成` `语音合成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: **A free, open-source AI film studio that runs on your own PC.** Give an actor a face and a voice, write their
-> L35: - **Your agent can drive it.** 247 MCP tools, so Claude Code, Codex or Hermes can make, edit and fix things for
+> L35: - **Your agent can drive it.** 250 MCP tools, so Claude Code, Codex or Hermes can make, edit and fix things for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hollisorg/iv-studio 星数(近 22 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18"]
-    y-axis "stars" 101 --> 201
-    line [109, 111, 112, 115, 116, 121, 122, 124, 125, 152, 156, 159, 170, 172, 174, 175, 180, 183, 185, 186, 189, 193]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 103 --> 204
+    line [111, 112, 115, 116, 121, 122, 124, 125, 152, 156, 159, 170, 172, 174, 175, 180, 183, 185, 186, 189, 193, 196]
 ```
 
-2026-11-19 109 → 2026-12-18 193（+84）
+2026-11-20 111 → 2026-12-19 196（+85）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ba2f52873dcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `49c1b33f16c9` · [字段定义](../../DATASET.md)*

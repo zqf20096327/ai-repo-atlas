@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DresdenGman/the-backtest-that-lied 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-18"]
+    x-axis ["2026-12-12", "2026-12-19"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-12 22 → 2026-12-18 22（+0）
+2026-12-12 22 → 2026-12-19 22（+0）
 
 
 ---

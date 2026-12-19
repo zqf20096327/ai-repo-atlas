@@ -41,6 +41,18 @@ nightskill 是一个开源 agent 工具：指向无 API 的 Web 或桌面应用�
 > L18: Linux, Windows or macOS. A few agents explore the app in a sandbox, and nightskill turns what they learned into an
 > L195: Each role asks for a model as `PROVIDER.TIER`: Anthropic, OpenAI, Gemini, or local models through Ollama or vLLM. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "melih-unsal/nightskill 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 35 --> 44
+    line [36, 43]
+```
+
+2026-12-18 36 → 2026-12-19 43（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1c74647e9a63` · [字段定义](../../DATASET.md)*

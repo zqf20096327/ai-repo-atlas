@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "haoran-zha/Awesome-Spiking-Neural-Networks-Hub 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-16", "2026-12-18"]
+    title "haoran-zha/Awesome-Spiking-Neural-Networks-Hub 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 110 --> 120
-    line [119, 112, 111]
+    line [119, 112, 111, 111]
 ```
 
-2026-11-19 119 → 2026-12-18 111（-8）
+2026-11-20 119 → 2026-12-19 111（-8）
 
 
 ---

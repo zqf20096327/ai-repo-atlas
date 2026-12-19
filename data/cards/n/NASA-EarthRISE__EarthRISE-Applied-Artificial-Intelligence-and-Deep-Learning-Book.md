@@ -44,13 +44,13 @@ NASA EarthRISE 项目发布的 Quarto 在线书籍，为地球观测领域的从
 
 ```mermaid
 xychart-beta
-    title "NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-18"]
+    title "NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-18", "2026-12-19"]
     y-axis "stars" 67 --> 71
-    line [68, 69, 70]
+    line [68, 69, 70, 70]
 ```
 
-2026-11-19 68 → 2026-12-18 70（+2）
+2026-11-20 68 → 2026-12-19 70（+2）
 
 
 ---

@@ -41,6 +41,18 @@ BotRange 是一个 Go 编写的 CLI 工具，向目标站点发送五类自动�
 > L92: - **Providers:** OpenAI, or a local model served by LM Studio on loopback.
 > L188: For deeper testing, the open-source harness compares detector decisions with the actions your application allowed.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WebDecoy/botrange 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-18 3 → 2026-12-19 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `25f8a0bd5541` · [字段定义](../../DATASET.md)*

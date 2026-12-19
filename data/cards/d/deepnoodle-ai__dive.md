@@ -2,9 +2,9 @@
 
 ⭐ 132 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/deepnoodle-ai/dive) · [官网](https://deepnoodle.ai) · 组织维护
 
-**Go 语言的 AI agent 构建库：统一 LLM 接入与工具调用循环**
+**Go 开发者的 AI agent 构建库：多模型接入与工具调用循环**
 
-由 Deep Noodle 开发的 Go 基础库，用于构建 AI agent 与 LLM 应用。提供三部分：8+ LLM 提供商的统一访问（Anthropic/OpenAI/Google/Grok/OpenRouter/Mistral/Ollama，均支持工具调用）、工具调用系统（内置 Read/Write/Edit/Bash 等工具，支持自定义工具与 MCP）、带 hooks 的 agent 循环（生成前后的拦截点）。还提供会话持久化、流式输出、类型化 system reminder、markdown 技能系统。experimental 目录（压缩、子代理、沙箱、CLI 等）无稳定性保证。
+Go 语言 agent 构建库，提供三层能力：统一接入 8+ LLM 提供商的 LLM 层、运行 generate-call-repeat 循环的 agent 层、以及工具与钩子扩展点。内置 Read/Write/Edit/Grep/Bash 等工具集，支持 MCP 工具、结构化输出、会话持久化、流式响应、钩子拦截（前置/后置生成与工具调用）、运行时类型化提醒机制，以及 markdown 格式的 Skills 扩展。用于构建命令行工具或在后端服务中嵌入 AI 能力；experimental/ 目录下 API 无稳定性保证。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 8+ LLM 提供商统一接口，均支持工具调用
-- 内置 Read/Write/Edit/Grep/Bash 等工具与 Claude Code 对齐的工具形态
-- PreGeneration/PreToolUse/PostToolUse 等 8 类 hooks 的 agent 循环
-- markdown 技能系统与类型化 system reminder
+- 统一接入 Anthropic、OpenAI、Google、Grok、OpenRouter、Mistral、Ollama 等提供商，均支持工具调用
+- agent 循环带 PreGeneration/PostToolUse/Stop 等生命周期钩子拦截点
+- 内置文件读写、Grep、Bash、WebFetch 等工具，支持 FuncTool 与 TypedTool 自定义
+- Skills 以 markdown 文件形式存放于 .dive/skills/ 等目录并被自动发现
 
 ## 适用场景
 
-- 在 Go 后端服务中加入 agent 能力
-- 构建 agentic CLI 工具
-- 在 workflow 编排器中运行 agent
-- 需要自定义工具与权限控制的 agent 应用
+- 在 Go 后端服务中加入 LLM 调用与 agent 能力
+- 构建 agent 驱动的命令行工具
+- 通过工作流编排器组合多个 agent 执行流程
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L7: Dive is a foundational Go library for building AI agents and LLM-powered applications.
 > L9: Dive gives you three main things: consistent access to 8+ LLM providers, a
-> L82: Anthropic, OpenAI, Google, Grok, OpenRouter, Mistral, Ollama. All support
+> L26: Use the LLM layer when you want direct access to model capabilities. Use the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "deepnoodle-ai/dive 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-06", "2026-12-16", "2026-12-18"]
+    title "deepnoodle-ai/dive 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 131 --> 134
-    line [133, 132, 133, 132]
+    line [133, 132, 133, 132, 132]
 ```
 
-2026-11-19 133 → 2026-12-18 132（-1）
+2026-11-20 133 → 2026-12-19 132（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `e38dce412b65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aabffca2878b` · [字段定义](../../DATASET.md)*

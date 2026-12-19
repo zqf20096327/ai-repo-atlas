@@ -41,6 +41,18 @@ SchemaShift 提供一个可扩展的模拟器与评测框架，用于多轮 tool
 > L25: The core harness supplies the multi-turn tool loop, preflight mutation guard, deterministic state-transition scorin
 > L36: Teams targeting a different business domain (such as billing refunds or order fulfillment) can subclass `GuardedSch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kiteretsu903/schemashift 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-18 14 → 2026-12-19 15（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9ea893fa9a0d` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ AAAI-2025 论文官方实现：基于 Transformer 的深度学习模型，通过
 
 ```mermaid
 xychart-beta
-    title "CognitiveAISystems/MAPF-GPT 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-22", "2026-12-18"]
-    y-axis "stars" 138 --> 142
-    line [139, 140, 141, 141]
+    title "CognitiveAISystems/MAPF-GPT 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
+    y-axis "stars" 139 --> 142
+    line [140, 141, 141]
 ```
 
-2026-11-19 139 → 2026-12-18 141（+2）
+2026-11-20 140 → 2026-12-19 141（+1）
 
 
 ---

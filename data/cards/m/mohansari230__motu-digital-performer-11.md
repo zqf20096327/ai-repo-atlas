@@ -40,6 +40,18 @@
 > L3:  Status Active&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026.1
 > L72: Digital Performer is a trademark of MOTU, Inc. Windows is a trademark of Microsoft Corporation. Version numbers, re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohansari230/motu-digital-performer-11 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 90 --> 240
+    line [102, 228]
+```
+
+2026-12-18 102 → 2026-12-19 228（+126）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `244ff48bb0aa` · [字段定义](../../DATASET.md)*

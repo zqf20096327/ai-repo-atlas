@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cluster1900/apexo-code) · 个人维护 · 中文 README
 
-**面向开发者的多端编码 agent：TUI/Web/桌面三合一**
+**开源通用编码 agent：TUI/桌面双界面接入多家模型**
 
-Apexo 是一个通用编码 agent，以单一本地运行时同时提供终端 TUI、Web UI 和 Electron 桌面应用三种界面。核心机制包括自主目标循环（/goal）、多会话工作流、后台任务与子 agent 编排、跨会话持久项目记忆、macOS seatbelt/Linux bubblewrap 的命令沙箱以及生命周期 hooks。支持 Gemini、xAI Grok（OAuth 设备码登录）及任意 OpenAI 兼容端点，全部在本地运行、直连所配置的模型服务；npm 分发预构建 CLI，也可用 Bun 从源码构建。
+Apexo 是一个通用编码 agent，由单一本地 agent runtime 同时驱动终端 TUI 与 Electron 桌面应用。提供自主目标迭代（/goal）、多会话工作流、后台任务与子 agent 编排、跨会话持久记忆、OS 级命令沙箱（macOS seatbelt/Linux bubblewrap）、生命周期钩子等功能。通过 OAuth 设备码或 API key 连接模型，全部请求在本地直连供应商；npm 安装预编译二进制，覆盖 macOS/Windows/Linux 五个目标。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Apexo 是一个通用编码 agent，以单一本地运行时同时提供终端 T
 
 ## 能力要点
 
-- 单一本地服务器支撑 TUI、Web、桌面三种界面
-- 自主目标 /goal 与多会话工作流 /workflow
-- OS 级命令沙箱（seatbelt/bubblewrap）与 hook 信任控制
-- 支持 Gemini、xAI Grok OAuth 及任意 OpenAI 兼容端点
+- /goal 自主目标：定义验证标准后 agent 迭代至完成或超预算
+- /sandbox 提供 OS 级命令沙箱（seatbelt/bubblewrap）
+- 本地 OAuth 复用 Antigravity CLI（agy）登录与 xAI 设备码流程
+- TUI 与桌面应用共享同一本地服务器与会话历史
 
 ## 适用场景
 
-- 在终端里让 agent 自主迭代完成带验证标准的编码目标
-- 通过沙箱和权限控制在仓库中安全执行 shell 命令
-- 连接自托管的 vLLM/Ollama 端点进行编码协作
-- 跨会话保留项目记忆并在子会话中跑后台任务
+- 在终端里用自然语言让 agent 完成编码任务
+- 为自托管 vLLM/Ollama 端点配置编码 agent
+- 用后台子 agent 与定时循环任务并行处理工作流
+- 需要命令沙箱安全管控 agent shell 执行的场景
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Apexo 是一个通用编码 agent，以单一本地运行时同时提供终端 T
 
 ## 证据(README 行号)
 
-> L13: Apexo is a **general-purpose coding agent** with a unified terminal UI (TUI), web UI, and Electron desktop app powe
+> L13: Apexo is a **general-purpose coding agent** with a unified terminal UI (TUI) and Electron desktop app powered by a 
 > L15: Rather than being tied to a single model vendor or acting as a thin wrapper, Apexo provides its own deeply engineer
 
 ## 星数曲线
@@ -46,13 +46,13 @@ Apexo 是一个通用编码 agent，以单一本地运行时同时提供终端 T
 ```mermaid
 xychart-beta
     title "cluster1900/apexo-code 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-19"]
     y-axis "stars" 30 --> 327
     line [303, 292, 287, 262, 263, 54, 54]
 ```
 
-2026-11-19 303 → 2026-12-18 54（-249）
+2026-11-20 303 → 2026-12-19 54（-249）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `8e341dae0e62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c7bfdec98143` · [字段定义](../../DATASET.md)*

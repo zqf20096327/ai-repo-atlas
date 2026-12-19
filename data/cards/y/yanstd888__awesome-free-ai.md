@@ -1,10 +1,10 @@
 # yanstd888/awesome-free-ai
 
-⭐ 53 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://yanstd888.github.io/awesome-free-ai/) · 组织维护
+⭐ 53 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://yanstd888.github.io/awesome-free-ai/) · 组织维护 · 中文 README
 
-**免费 AI 服务策展清单：免费 LLM API、聊天应用与生成工具**
+**每日核查的免费 AI 服务清单：免费 LLM API、生成工具与算力**
 
-聚合 166 项免费 AI 服务的清单，分类覆盖 LLM API、聊天应用、编码 agent、图像/视频/音频生成、免费 GPU 与额度计划等。每条目记录免费内容、限制条款、来源链接与最后核查日期；由机器人每日自动检测可用性，人工每 60 天复核条款。提供网站搜索、JSON 数据接口、llms.txt，以及 CLI 和 MCP server 供 agent 检索目录。同团队另提供开源网关 9RouterX，其中内置 30 项 API。
+一份收录 169 个免费 AI 服务的 awesome 清单，分为 LLM API、聊天应用、编码 agent、图像/视频/音频生成、嵌入与 RAG、免费 GPU、信用额度等类别，每条目标注免费内容、限制条件、官方来源链接与最近核查日期。核查机制包括机器人每日检测服务可用性（连续三次失败标记为 down）与人工至少每 60 天复核条款。提供网站搜索、JSON 数据、llms.txt、npx CLI 与 MCP server 供终端或 AI agent 查询，另提供 Telegram 周更渠道与英/印尼/中文三语版本。
 
 ## 筛选速览
 
@@ -20,27 +20,40 @@
 
 ## 能力要点
 
-- 166 项免费 AI 服务分类收录，含限制、条款与来源出处
-- 机器人每日自动检测各服务可用性，人工每 60 天复核
-- 提供 npx CLI 与 stdio MCP server 供终端或 MCP 客户端检索
-- JSON 数据、llms.txt 与 9RouterX 网关导入支持
+- 169 个免费 AI 服务，每条附限制、条件与带日期的来源链接
+- 机器人每日检测可用性，人工每 60 天复核条款
+- npx CLI 与 stdio MCP server 供终端和 Claude Desktop/Cursor 等 agent 查询
+- JSON 数据与 llms.txt 输出，配套开源网关 9RouterX 内置 30 个免费 API
 
 ## 适用场景
 
-- 为项目寻找有免费额度的 LLM API
-- 为 AI agent 配置检索免费 AI 服务的 MCP 工具
-- 挑选免费 GPU/笔记本资源跑实验
+- 想找有免费额度的 LLM API 并比较速率限制
+- 查找免费 GPU/笔记本算力跑实验
+- 在 AI agent 里通过 MCP 查询当前可用的免费服务
+- 挑选免费图像、视频、音频生成工具
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, image, video and audio generators, fr
-> L30: The website has all 166 services on one page. Search by name, model or task, and filter to no credit card, no signu
 > L36: The `awesome-free-ai` CLI and MCP server search this catalog from a terminal or an MCP client. Run `npx awesome-fre
+> L53: 2. **A bot checks every day.** It opens every service and every keyless API. After three failures in a row the entr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yanstd888/awesome-free-ai 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 46 --> 54
+    line [47, 53]
+```
+
+2026-12-18 47 → 2026-12-19 53（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `75f19663c9f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1127f2498a13` · [字段定义](../../DATASET.md)*

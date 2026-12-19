@@ -46,13 +46,13 @@ TypeScript monorepo 形式提供的多模态生成式 AI 应用参考蓝图（�
 
 ```mermaid
 xychart-beta
-    title "damiansire/genai-fullstack-blueprint 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 91 --> 94
-    line [93, 92, 92]
+    title "damiansire/genai-fullstack-blueprint 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 91 --> 93
+    line [92, 92]
 ```
 
-2026-11-19 93 → 2026-12-18 92（-1）
+2026-11-20 92 → 2026-12-19 92（+0）
 
 
 ---

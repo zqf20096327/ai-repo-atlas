@@ -44,13 +44,13 @@ Margelo 出品的移动端聊天应用示例：基于 OpenAI Responses API，通
 
 ```mermaid
 xychart-beta
-    title "margelo/ai-chat-demo 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 192 --> 195
-    line [194, 193, 193]
+    title "margelo/ai-chat-demo 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 192 --> 196
+    line [193, 195]
 ```
 
-2026-11-19 194 → 2026-12-18 193（-1）
+2026-11-20 193 → 2026-12-19 195（+2）
 
 
 ---

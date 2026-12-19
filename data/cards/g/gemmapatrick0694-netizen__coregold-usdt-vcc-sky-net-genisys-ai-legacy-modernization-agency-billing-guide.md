@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gemmapatrick0694-netizen/coregold-usdt-vcc-sky-net-genisys-ai-legacy-modernization-agency-billing-guide 星数(近 8 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "gemmapatrick0694-netizen/coregold-usdt-vcc-sky-net-genisys-ai-legacy-modernization-agency-billing-guide 星数(近 9 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 2 --> 90
-    line [9, 31, 46, 68, 76, 81, 80, 83]
+    line [9, 31, 46, 68, 76, 81, 80, 83, 83]
 ```
 
-2026-12-09 9 → 2026-12-18 83（+74）
+2026-12-09 9 → 2026-12-19 83（+74）
 
 
 ---

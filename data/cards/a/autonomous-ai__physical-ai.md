@@ -46,13 +46,13 @@ PhysicalAI 定位为 agentic robotics 的开源操作系统：为 AI agent 提�
 
 ```mermaid
 xychart-beta
-    title "autonomous-ai/physical-ai 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "autonomous-ai/physical-ai 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 613 --> 618
-    line [614, 617]
+    line [614, 617, 617]
 ```
 
-2026-12-17 614 → 2026-12-18 617（+3）
+2026-12-17 614 → 2026-12-19 617（+3）
 
 
 ---

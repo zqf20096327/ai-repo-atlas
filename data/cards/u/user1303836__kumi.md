@@ -2,9 +2,9 @@
 
 ⭐ 54 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/user1303836/kumi) · 个人维护
 
-**DAW 内通用 AI 代理：读项目、改参数、听混音、学习惯**
+**在 DAW 中协作的音乐制作 AI agent，读取项目、执行修改**
 
-在终端中通过对话与 DAW 协作的通用 AI 代理，当前支持 Ableton Live、REAPER 和 Renoise。它读取工程内容、修改其中大部分设置、监听结果并索引用户的采样、预设与项目库；每次改动记录于历史并支持撤销，大改动前会备份 Live Set。模型由用户自选：可登录 ChatGPT 账户、使用 20 余家 API 提供商、或通过 Ollama/LM Studio/llama.cpp/vLLM 等本地服务运行。音频分析默认本地进行；监听描述、生成与 MIDI 转换任务需额外开启并配置对应模型。
+运行于终端的通用 AI agent，接入 Ableton Live、REAPER 和 Renoise：读取工程内容，按自然语言指令修改项目（节奏、路由、编组、导出等），监听音频结果并建立本地声音索引。每次变更记录于历史并支持撤销，Live 中额外保留保存版本备份。用户自选模型（订阅账号、API key 或本地运行时），音频分析默认本地进行。支持从 Hermes Agent 作为插件调用，提供 `kumi doctor` 诊断命令。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 支持 Ableton Live 12、REAPER 7+、Renoise 3.5+，三个 DAW 能力一致
-- 每次改动进入带撤销的历史；Live 中还纳入 Live 自身撤销并预备份
-- 模型可自选：ChatGPT 账户、Anthropic/OpenAI/Gemini/OpenRouter 等 API、或 Ollama/llama.cpp/vLLM 本地运行
-- 音频分析与素材库索引在本地进行，可通过 /slots 关闭上传
+- 支持 Ableton Live 12、REAPER 7+、Renoise 3.5+，三端能力一致
+- 每次变更带历史记录与撤销，大规模修改前自动备份 Live Set
+- 粘贴 YouTube 链接重建教程音色、音频转 MIDI、生成 VST3 预设、构建 Max for Live 设备
+- 本地模型可选 Ollama、LM Studio、llama.cpp、vLLM 等 OpenAI 兼容服务
 
 ## 适用场景
 
-- 粘贴教程视频链接，让代理在新音轨上复现其中的音色搭建
-- 让代理监听混音、定位频段冲突并逐次调整后复听
-- 从自身素材库中按描述查找采样与预设，或将相似素材聚类成调色板
-- 让代理代为处理命名、着色、路由、冻结、导出等工程杂务
+- 用日常语言让 agent 修复混音中的频率冲突
+- 从参考曲目出发迭代匹配音色
+- 批量整理采样库并按相似度聚类映射
+- 自动完成重命名、路由、冻结、导出等工程杂务
 
 ## 场景标签
 
- · 领域:音乐制作/桌面工具
+ · 领域:音乐制作/AI agent
 
 ## 证据(README 行号)
 
 > L14: **Kumi is a general-purpose AI agent that works alongside you in your DAW.** Kumi currently supports Ableton Live, 
-> L82: - **API key:** Anthropic, OpenAI, Google Gemini, OpenRouter and 20 more, billed by the provider.
+> L79: Kumi is free and open source (MIT). You choose the model:
 > L83: - **Local:** Ollama, LM Studio or any OpenAI-compatible server such as llama.cpp or vLLM, on hardware that can run 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "user1303836/kumi 星数(近 11 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 37 --> 53
-    line [38, 39, 41, 43, 44, 45, 46, 47, 48, 49, 52]
+    title "user1303836/kumi 星数(近 12 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 37 --> 55
+    line [38, 39, 41, 43, 44, 45, 46, 47, 48, 49, 52, 54]
 ```
 
-2026-11-19 38 → 2026-12-18 52（+14）
+2026-11-20 38 → 2026-12-19 54（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `168be060a0ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bed88dd481df` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dataPro-lgtm/fde-interview-fieldbook 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-18"]
-    y-axis "stars" 55 --> 60
-    line [56, 57, 58, 59, 59]
+    title "dataPro-lgtm/fde-interview-fieldbook 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-28", "2026-12-19"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59, 59]
 ```
 
-2026-11-19 56 → 2026-12-18 59（+3）
+2026-11-20 57 → 2026-12-19 59（+2）
 
 
 ---

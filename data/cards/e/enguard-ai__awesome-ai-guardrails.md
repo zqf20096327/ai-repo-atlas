@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "enguard-ai/awesome-ai-guardrails 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-12", "2026-12-18"]
+    title "enguard-ai/awesome-ai-guardrails 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-12", "2026-12-19"]
     y-axis "stars" 120 --> 123
-    line [122, 121, 122, 122]
+    line [121, 122, 122]
 ```
 
-2026-11-19 122 → 2026-12-18 122（+0）
+2026-11-20 121 → 2026-12-19 122（+1）
 
 
 ---

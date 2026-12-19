@@ -45,12 +45,12 @@ causeinfer 是一个用于估计平均与条件平均处理效应的 Python 包�
 ```mermaid
 xychart-beta
     title "andrewtavis/causeinfer 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-19 65 → 2026-12-18 65（+0）
+2026-11-20 65 → 2026-12-19 65（+0）
 
 
 ---

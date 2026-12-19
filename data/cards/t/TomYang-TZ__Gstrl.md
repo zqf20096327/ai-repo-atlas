@@ -41,6 +41,18 @@
 > L115: - Claude Code CLI — enables the AI agent feature (both-fists hold). Everything else works without it.
 > L119: Gstrl uses Apple's Vision framework (`VNDetectHumanHandPoseRequest`) to detect hand landmarks from your webcam fee
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TomYang-TZ/Gstrl 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `97becc6b32f4` · [字段定义](../../DATASET.md)*

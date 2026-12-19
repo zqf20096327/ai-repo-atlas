@@ -46,12 +46,12 @@ TypeScript/JavaScript 编写的视觉小说游戏引擎，UI 可用普通 HTML/C
 ```mermaid
 xychart-beta
     title "EndoHizumi/webTaleKit 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-14", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-14", "2026-12-19"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-19 60 → 2026-12-18 61（+1）
+2026-11-20 60 → 2026-12-19 61（+1）
 
 
 ---

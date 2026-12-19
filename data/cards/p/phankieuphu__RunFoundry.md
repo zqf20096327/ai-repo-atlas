@@ -41,6 +41,18 @@ Go 编写的自托管编排平台，内置 Vue 3 界面与 PostgreSQL 存储，�
 > L26: > **Status (`v1.0.0`).** Shipped today: one-command Homebrew install (`brew install phankieuphu/tap/runfoundry`) an
 > L104: |**Provider**|A way to get text from an AI, such as the `codex`, `claude` or `agy` CLI, or the demo stub. Interfac
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phankieuphu/RunFoundry 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-18 14 → 2026-12-19 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c5a83ece0710` · [字段定义](../../DATASET.md)*

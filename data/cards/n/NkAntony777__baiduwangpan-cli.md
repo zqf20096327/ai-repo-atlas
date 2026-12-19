@@ -47,12 +47,12 @@ Node.js 编写的百度网盘 CLI（npm 包 baiduwangpan-cli），提供全盘�
 ```mermaid
 xychart-beta
     title "NkAntony777/baiduwangpan-cli 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-12", "2026-12-18"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-19"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-05 10 → 2026-12-18 11（+1）
+2026-12-05 10 → 2026-12-19 12（+2）
 
 
 ---

@@ -46,12 +46,12 @@ Microfox 是一组以 @microfox/ 为 scope 发布在 npm 上的开源 TypeScript
 ```mermaid
 xychart-beta
     title "microfox-ai/microfox 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-19 92 → 2026-12-18 92（+0）
+2026-11-20 92 → 2026-12-19 92（+0）
 
 
 ---

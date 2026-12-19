@@ -41,6 +41,18 @@
 > L62: * **Routing**: LiteLLM (Gateway for SFW/NSFW model switching)
 > L76: The system is designed to run locally on a high-performance Linux machine (e.g., Pop!_OS) using **Podman** for secu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hrabanazviking/Viking_Girlfriend_Skill_for_OpenClaw 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e97ee04a80a` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L47: |🔒 **100% on-device**|Every reply is generated on your iPhone's GPU with MLX. No servers, no telemetry, no account.
 > L103: 2. **Download once.** `ModelStore` pulls only the files MLX needs (weights, config, tokenizer and chat template) s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swaraj-khan/pocketfire 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f705aa774335` · [字段定义](../../DATASET.md)*

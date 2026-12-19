@@ -2,9 +2,9 @@
 
 ⭐ 143 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
 
-**并行运行与编排多个 AI coding agent 的桌面/终端工具**
+**桌面/终端并行运行与编排多个 AI 编码 agent 的工具**
 
-以桌面应用和终端 UI 两种客户端形式并行运行多个 AI coding agent（Claude Code、Codex、OpenCode 等），通过后台 daemon 统一跟踪各 agent 的实时状态（Idle/Thinking/Working）。支持在 .dot-agent-deck.toml 中定义 orchestrator/coder/reviewer/release 等角色做编排，dispatcher 通过 git worktree 在独立副本中派发任务而不触碰工作区，另提供 cron 定时任务、ssh 远程运行与 OpenTelemetry 遥测。需用户已安装所接入的 agent CLI。
+DOT Deck 用于在桌面应用或终端 UI 中同时运行多个 AI 编码 agent（如 Claude Code、Codex、OpenCode 等），并展示每个 agent 的实时状态。它支持通过 .dot-agent-deck.toml 定义 orchestrator/coder/reviewer 等角色进行编排，通过 git worktree 分派任务且不触碰用户工作树，支持 cron 定时任务、ssh 远程环境运行 daemon，以及向 OpenTelemetry 后端发送遥测元数据。提供桌面应用（macOS Apple Silicon、Linux amd64）与终端 UI/CLI（Windows 经 WSL），文档可由 AI agent 通过 llms.txt 或 dot-agent-deck docs 命令读取。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 桌面应用与终端 UI 共享同一 daemon，agent 状态互通
-- 基于 git worktree 的 dispatch 模式，任务在仓库副本中执行
-- 角色编排（orchestrator/coder/reviewer/release）由 TOML 配置定义
-- 支持 cron 调度、ssh 远程环境与 OpenTelemetry 遥测
+- 并行运行多个 AI 编码 agent 并跟踪状态（Idle/Thinking/Working）
+- 基于 .dot-agent-deck.toml 的角色编排与 dispatcher 任务分派
+- git worktree 隔离副本执行，不影响用户工作树
+- cron 定时调度、ssh 远程环境与 OpenTelemetry 遥测
 
 ## 适用场景
 
-- 同时运行多个 AI coding agent 并查看各自进度
-- 用角色编排让 orchestrator 把工作分派给 coder/reviewer
-- 在不影响本地工作区的情况下派发任务到独立副本
-- 通过 ssh 在远程机器上运行 agent 并断开连接
+- 同时运行多个编码 agent 并在一个界面观察各自进度
+- 定义编排角色让 agent 协作完成编码、审查、发布
+- 在远程机器上运行 agent 任务并断开连接不中断
 
 ## 场景标签
 
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "vfarcic/dot-agent-deck 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-18"]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-19"]
     y-axis "stars" 140 --> 144
     line [141, 142, 143, 143]
 ```
 
-2026-12-07 141 → 2026-12-18 143（+2）
+2026-12-07 141 → 2026-12-19 143（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0b33f1e02946` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `50c48fa578fc` · [字段定义](../../DATASET.md)*

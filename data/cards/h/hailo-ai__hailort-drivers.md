@@ -43,13 +43,13 @@ Hailo 官方维护的 Linux PCIe 驱动，负责管理 Hailo 设备、将 HailoR
 
 ```mermaid
 xychart-beta
-    title "hailo-ai/hailort-drivers 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "hailo-ai/hailort-drivers 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 99 --> 102
-    line [100, 101]
+    line [100, 101, 101]
 ```
 
-2026-11-19 100 → 2026-12-18 101（+1）
+2026-11-20 100 → 2026-12-19 101（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 63 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
 
-**兼容 Airflow UI/API 的 Go 编写工作流编排器**
+**兼容 Airflow UI/API 的 Go 单二进制工作流编排器**
 
-用 Go 重写的容器原生工作流编排器，运行未修改的 Apache Airflow 3.3 UI 并提供兼容的 /api/v2 REST API，DAG 以 dag.json + 容器镜像的不可变产物形式经 CI 构建与 GitOps 管理。提供两种发行版：Lite 版单机运行（shell 脚本安装，无 Kubernetes，内嵌数据存储），Cluster 版经 Helm 部署到 Kubernetes（需外部 Postgres 与 Redis）。每个任务在独立 pod/进程中执行，每个 DAG 有独立 venv 与镜像；内置面向 ML/AI 的 map-reduce 模式（列表推导式 fan-out + reduce）。当前为 pre-1.0 实验阶段，API 与 chart values 在 v1.0 前可能变动。
+用 Go 重写的容器原生工作流编排器，运行未经修改的 Apache Airflow 3.3 UI 并提供兼容的 /api/v2 REST API，以单二进制控制平面交付。DAG 经 CLI 编译为不可变的 dag.json 加容器镜像（GitOps 流程），每个任务在独立 Pod/进程中执行，每 DAG 独立 venv 与镜像解决依赖隔离。提供原生 map-reduce 语法支持 ML/AI 并行负载（超参搜索、交叉验证、批量推理）。分单机 Lite 与 Kubernetes Cluster 两个版本，Cluster 需外部 Postgres 与 Redis。当前为 pre-1.0 实验阶段，Cluster 版尚在生产认证中。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 运行未修改的 Apache Airflow 3.3 UI 与兼容的 /api/v2 API
-- pod-per-task 隔离：每任务临时 pod，每 DAG 独立镜像与 venv
-- 以 Python 列表推导式表达 ML/AI 的 map-reduce（超参搜索、K 折、集成训练、批量推理）
-- 提供 Lite（单主机）与 Cluster（Helm/Kubernetes）两种发行版
+- 运行未修改的 Airflow 3.3 UI 与兼容 REST API，单二进制控制平面（无 Python GIL）
+- pod-per-task 执行隔离，每 DAG 独立容器镜像与 venv
+- 原生 map-reduce：以 Python 列表推导表达 ML/AI 扇出+归约，无 XCom 管线与 broker
+- GitOps-first：DAG 编译为版本化 artifact，CLI 提供 init/validate/compile/push/runs 等命令
 
 ## 适用场景
 
-- 在保持 Airflow UI 使用习惯的同时以 Go 控制平面运行数据管道
-- 将超参搜索、K 折交叉验证等并行 ML 工作负载表达为两行 map-reduce
-- 以 GitOps 方式版本化 DAG，回滚仅需切换镜像 tag
-- 在单机或内网服务器上以 Lite 版运行轻中型生产负载
+- 用 Go 控制平面替代现有 Airflow 调度且保留原有 UI 操作习惯
+- 在 Kubernetes 上以 pod-per-task 隔离运行数据管道与 ETL
+- 编排超参搜索、k-fold 交叉验证、批量推理等并行 ML 任务
+- 单机上以无 Kubernetes 模式运行本地开发到轻中量生产工作流
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L9:  Native map-reduce for ML/AI — fan-out + reduce as a Python list comprehension, no XCom plumbing, no broker, no spec
-> L132: Dexaflow is a **GitOps-first, container-native workflow orchestrator** written in Go. Each phrase carries weight:
+> L5:  A fast, container-native workflow orchestrator — compatible with the Apache Airflow UI &amp; REST API.
 > L166: ## Native map-reduce for ML/AI
+> L132: Dexaflow is a **GitOps-first, container-native workflow orchestrator** written in Go. Each phrase carries weight:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dexadata/dexaflow 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-19"]
     y-axis "stars" 62 --> 65
     line [64, 63, 63]
 ```
 
-2026-11-19 64 → 2026-12-18 63（-1）
+2026-11-20 64 → 2026-12-19 63（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `72629325f932` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `f7eca6b61ee0` · [字段定义](../../DATASET.md)*

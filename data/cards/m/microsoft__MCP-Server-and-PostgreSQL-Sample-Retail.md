@@ -45,12 +45,12 @@ Microsoft 维护的示例项目，演示如何构建并部署一个 Model Contex
 ```mermaid
 xychart-beta
     title "microsoft/MCP-Server-and-PostgreSQL-Sample-Retail 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-19 22 → 2026-12-18 22（+0）
+2026-11-20 22 → 2026-12-19 22（+0）
 
 
 ---

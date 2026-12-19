@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sozykin/dlpython_course 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 320 --> 323
-    line [322, 321, 321]
+    title "sozykin/dlpython_course 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 320 --> 322
+    line [321, 321]
 ```
 
-2026-11-19 322 → 2026-12-18 321（-1）
+2026-11-20 321 → 2026-12-19 321（+0）
 
 
 ---

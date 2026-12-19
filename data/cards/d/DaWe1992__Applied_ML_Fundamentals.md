@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DaWe1992/Applied_ML_Fundamentals 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "DaWe1992/Applied_ML_Fundamentals 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 68 --> 71
-    line [69, 70]
+    line [69, 70, 70]
 ```
 
-2026-11-19 69 → 2026-12-18 70（+1）
+2026-11-20 69 → 2026-12-19 70（+1）
 
 
 ---

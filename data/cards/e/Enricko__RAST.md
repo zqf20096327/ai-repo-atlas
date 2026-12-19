@@ -2,9 +2,9 @@
 
 ⭐ 109 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
 
-**把 Linux 服务器变为自托管网页桌面的单二进制工具箱**
+**给 Linux 服务器用户的自托管网页桌面：文件/邮件/Docker/终端一体管理**
 
-RAST 以单个 Rust 二进制将 Linux 服务器转为浏览器中的桌面环境：内置文件管理、邮件、终端、资源监控、Docker Compose 栈管理、备份中心与 NAS 式权限控制，前端嵌入且使用 SQLite，无需 Node.js 或外部数据库。通过 App Center 安装运行时、网页应用与 RAST AI 助手；AI 部分接入用户自配的 26 家模型供应商，可在 WordCraft 等应用内写作。要求 Linux x86_64/aarch64 且 systemd，Docker 可选；AGPL-3.0，pre-1.0 阶段 API 可能变动。
+以单个 Rust 二进制（Axum + 内嵌前端 + SQLite）交付的自托管 web desktop，覆盖文件管理、自有域名邮件、实时资源监控、Docker Compose 栈部署、浏览器终端、NAS 级权限与活动日志。App Center 提供签名目录下的语言运行时与应用安装、更新与回滚。其中 RAST AI 可接入 26 个模型提供商，支持多账号轮询、agent 技能、跨会话记忆与沙盒浏览器，并能在 WordCraft 等应用内写作。要求 Linux x86_64/aarch64 + systemd；项目处于 pre-1.0，API 与数据格式可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ RAST 以单个 Rust 二进制将 Linux 服务器转为浏览器中的桌面环�
 
 ## 能力要点
 
-- 单 Rust 二进制，内嵌前端与 SQLite，服务器不运行 Node.js
-- 内置 File Station、Mail、Terminal、Docker 管理等应用
-- RAST AI 支持接入 26 家模型供应商，含代理技能、记忆与沙盒浏览器
-- NAS 级访问控制：组、共享文件夹规则、Effective Access 检查器与活动日志
+- 单二进制部署，服务器端无需 Node.js 与外部数据库
+- RAST AI 接入 26 个模型提供商，带技能、记忆与沙盒浏览器
+- NAS 级访问控制：组、共享文件夹规则、Effective Access 检查器
+- 每个发布提供 SHA256SUMS 与 Sigstore 构建来源证明
 
 ## 适用场景
 
-- 家用服务器/homelab 上自托管文件与 NAS 式共享
-- 在浏览器中统一管理服务器终端、Docker 栈与备份
-- 为团队账户配置受控的应用运行时与文件权限
-- 在自己域名的邮箱上收发邮件
+- 在 homelab 服务器上自托管文件、邮件与终端访问
+- 通过浏览器窗口管理 Docker Compose 应用栈
+- 按用户/组分配存储配额与应用权限并审计操作
+- 在文档应用内让 AI 助手基于服务器文件写作
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ RAST 以单个 Rust 二进制将 Linux 服务器转为浏览器中的桌面环�
 
 ## 证据(README 行号)
 
-> L7: Files, mail, live metrics, Docker Compose stacks, browser terminals, NAS-style permissions, an AI assistant that wor
+> L5: **Turn any Linux server into a fast, self-hosted web desktop — shipped as a single Rust binary.**
 > L34: - **An AI assistant that works in your apps** — **RAST AI** chats with the models you connect, uses your files, a b
 > L63: |**RAST AI**|An AI assistant for every account: 26 model providers (API keys or plan sign-ins, several accounts eac
 
@@ -46,14 +46,14 @@ RAST 以单个 Rust 二进制将 Linux 服务器转为浏览器中的桌面环�
 
 ```mermaid
 xychart-beta
-    title "Enricko/RAST 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-15", "2026-12-16", "2026-12-18"]
+    title "Enricko/RAST 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 65 --> 113
-    line [69, 92, 98, 109]
+    line [69, 92, 98, 109, 109]
 ```
 
-2026-12-06 69 → 2026-12-18 109（+40）
+2026-12-06 69 → 2026-12-19 109（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e7a0eb471d29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `39363537a773` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ AtlasOmnia Hermes Agent 工具集中的一个插件，控制每次聊天发送�
 
 ```mermaid
 xychart-beta
-    title "AtlasOmnia/hermes-tool-router 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-15", "2026-12-18"]
+    title "AtlasOmnia/hermes-tool-router 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-15", "2026-12-18", "2026-12-19"]
     y-axis "stars" 145 --> 152
-    line [146, 150, 151]
+    line [146, 150, 151, 151]
 ```
 
-2026-11-19 146 → 2026-12-18 151（+5）
+2026-11-20 146 → 2026-12-19 151（+5）
 
 
 ---

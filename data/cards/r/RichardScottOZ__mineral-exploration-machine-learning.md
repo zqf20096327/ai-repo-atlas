@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RichardScottOZ/mineral-exploration-machine-learning 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-18"]
+    title "RichardScottOZ/mineral-exploration-machine-learning 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-12-19"]
     y-axis "stars" 360 --> 363
-    line [361, 362, 361, 362, 362]
+    line [362, 361, 362, 362]
 ```
 
-2026-11-19 361 → 2026-12-18 362（+1）
+2026-11-20 362 → 2026-12-19 362（+0）
 
 
 ---

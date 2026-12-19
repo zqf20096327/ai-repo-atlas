@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的原生插件，在任务结束后按开关与额度�
 
 ```mermaid
 xychart-beta
-    title "STARDUSTLC666/dsh-dream 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 13 --> 16
-    line [14, 15]
+    title "STARDUSTLC666/dsh-dream 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-19 14 → 2026-12-18 15（+1）
+2026-11-20 14 → 2026-12-19 16（+2）
 
 
 ---

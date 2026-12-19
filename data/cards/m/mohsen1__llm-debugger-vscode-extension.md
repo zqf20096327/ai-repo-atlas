@@ -45,13 +45,13 @@ VSCode 调试扩展，通过驱动真实调试器（设断点、单步、读取�
 
 ```mermaid
 xychart-beta
-    title "mohsen1/llm-debugger-vscode-extension 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-05", "2026-12-18"]
+    title "mohsen1/llm-debugger-vscode-extension 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-05", "2026-12-19"]
     y-axis "stars" 360 --> 363
-    line [361, 362, 361, 361]
+    line [362, 361, 361]
 ```
 
-2026-11-19 361 → 2026-12-18 361（+0）
+2026-11-20 362 → 2026-12-19 361（-1）
 
 
 ---

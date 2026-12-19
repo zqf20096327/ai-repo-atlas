@@ -41,6 +41,18 @@
 > L37: Development started with an MVP using understand.ai's Anonymizer for its backend. Since then, the project has moved
 > L68: On first launch, the YOLOv8 model is automatically downloaded and fused with the custom weights for face and plate 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tfaehse/DashcamCleaner 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 159 --> 161
+    line [160, 160]
+```
+
+2026-12-18 160 → 2026-12-19 160（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `41bee8625a13` · [字段定义](../../DATASET.md)*

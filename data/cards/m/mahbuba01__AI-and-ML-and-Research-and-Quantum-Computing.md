@@ -45,12 +45,12 @@ README 形式的学习笔记与科普文章合集：涵盖 AI 聊天机器人历
 ```mermaid
 xychart-beta
     title "mahbuba01/AI-and-ML-and-Research-and-Quantum-Computing 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-19 28 → 2026-12-18 28（+0）
+2026-11-20 28 → 2026-12-19 28（+0）
 
 
 ---

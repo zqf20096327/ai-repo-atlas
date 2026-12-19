@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alankudakkad17/AutoRAG 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "alankudakkad17/AutoRAG 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 13 --> 19
-    line [14, 18]
+    line [14, 18, 18]
 ```
 
-2026-12-17 14 → 2026-12-18 18（+4）
+2026-12-17 14 → 2026-12-19 18（+4）
 
 
 ---

@@ -41,6 +41,18 @@
 > L39: LineBridge runs an MCP server on `127.0.0.1` (default port `38571`, local connections only).
 > L49: |Tool|Use|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Saxo0213/LineBridge 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 22 --> 51
+    line [24, 49]
+```
+
+2026-12-18 24 → 2026-12-19 49（+25）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f501f3d865a5` · [字段定义](../../DATASET.md)*

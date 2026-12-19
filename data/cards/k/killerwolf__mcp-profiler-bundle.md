@@ -45,12 +45,12 @@ Symfony Bundle，实现 MCP 协议（JSON-RPC），把 Symfony Profiler 数据�
 ```mermaid
 xychart-beta
     title "killerwolf/mcp-profiler-bundle 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-19 11 → 2026-12-18 11（+0）
+2026-11-20 11 → 2026-12-19 11（+0）
 
 
 ---

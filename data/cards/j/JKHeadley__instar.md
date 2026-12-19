@@ -47,12 +47,12 @@ Instar 将用户已有的 Claude Code / Codex / Gemini CLI 订阅包装为可长
 ```mermaid
 xychart-beta
     title "JKHeadley/instar 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-19 86 → 2026-12-18 86（+0）
+2026-11-20 86 → 2026-12-19 86（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 101 · 推送 2026-12-18 · [GitHub](https://github.com/Snarefrominlet/Hyperliquid-Market-Maker-CLI) · 个人维护
 
-**面向 Hyperliquid 永续市场的命令行做市与网格交易工具**
+**面向 Hyperliquid 永续合约的限价做市与网格交易 CLI 工具**
 
-面向量化交易者的命令行工具，在 Hyperliquid 订单簿永续市场上运行限价单做市与网格交易机器人。围绕中间价自动挂买卖单获取价差并管理库存风险，支持网格区间内低买高卖，内置仓位上限、止损止盈与库存偏斜等风控参数。针对快速下单/撤单/改单做低延迟优化，以预编译二进制形式分发，可运行于无界面服务器。README 未说明具体安装步骤以外的依赖与配置细节。
+命令行形式的交易工具，面向量化交易者与市场参与者：在 Hyperliquid 订单簿永续市场自动围绕中间价挂买卖单进行做市以捕获价差，并提供网格交易策略在设定价格区间内低买高卖。内置风险管理参数（仓位限制、止损、止盈、库存偏移）。以预编译二进制形式从 releases 页面分发，支持无头服务器运行。主题标签含 ai，但 README 未描述 AI 相关功能。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 限价单做市策略：围绕中间价双边报价并管理库存风险
-- 永续市场网格交易机器人
-- 内置仓位限制、止损止盈、库存偏斜等风控参数
-- 提供各操作系统预编译二进制下载
+- 低延迟订单下单、撤单与修改执行
+- 围绕中间价自动报价的做市策略并管理库存风险
+- 永续市场网格交易策略
+- 内置仓位限制、止损、止盈与库存偏移参数
 
 ## 适用场景
 
-- 在 Hyperliquid 永续市场自动化做市获取价差
+- 在 Hyperliquid 永续合约上自动化做市捕获价差
 - 在设定价格区间内运行网格策略
-- 部署在无界面服务器上接入自动交易环境
+- 在无头服务器上集成自动化交易流程
 
 ## 场景标签
 
@@ -37,9 +37,21 @@
 
 ## 证据(README 行号)
 
-> L11: **Hyperliquid-Market-Maker-CLI** is a high-performance, low-latency command-line interface tool designed for quanti
-> L19: * **Grid Trading Bot:** Implements grid trading logic for perpetual markets, systematically buying low and selling 
+> L13: **Hyperliquid-Market-Maker-CLI** is a high-performance, low-latency command-line interface tool designed for quanti
+> L19: * **Low-Latency Execution:** Optimized for rapid order placement, cancellation, and modification to react instantly
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Snarefrominlet/Hyperliquid-Market-Maker-CLI 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 98 --> 102
+    line [99, 101]
+```
+
+2026-12-18 99 → 2026-12-19 101（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `6ad3d4d920ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `0d3686489e89` · [字段定义](../../DATASET.md)*

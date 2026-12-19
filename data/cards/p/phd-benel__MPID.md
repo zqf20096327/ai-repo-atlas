@@ -41,6 +41,18 @@ MPID 是一个融合多个公开数据集构建的绝缘子图像数据集，包
 > L16: MPID stands for **Merged Public Insulator Dataset**. It is an open-source dataset of real-world multi-type insulato
 > L35: MPID contains **4,807 images and 7,850 annotated insulator instances**.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phd-benel/MPID 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-18 42 → 2026-12-19 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d4a347324e32` · [字段定义](../../DATASET.md)*

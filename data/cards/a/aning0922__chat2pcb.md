@@ -41,6 +41,18 @@
 > L82: Ask the agent to call `jlc_eda_doctor`. Check for `0.12.0-alpha.2`, **37 tools** and `editorConnected: true`. Other
 > L96: A full run needs **Apple silicon**, a closed blank `.eprj2` template, library access, a pinned external solver and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aning0922/chat2pcb 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 26
+    line [10, 25]
+```
+
+2026-12-18 10 → 2026-12-19 25（+15）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2985de131187` · [字段定义](../../DATASET.md)*

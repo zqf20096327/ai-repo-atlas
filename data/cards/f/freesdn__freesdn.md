@@ -41,6 +41,18 @@
 > L63: |**AI Assistant**|Multi-provider LLM chat with tool calling against live infrastructure data -- experimental, usefu
 > L46: **Who it is for:** Homelabbers and small MSPs with mixed-vendor stacks who want one UI instead of eight. SMBs that 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "freesdn/freesdn 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `64bbb711b0bf` · [字段定义](../../DATASET.md)*

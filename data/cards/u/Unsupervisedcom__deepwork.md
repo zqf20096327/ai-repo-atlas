@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Unsupervisedcom/deepwork 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-12-18"]
-    y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    title "Unsupervisedcom/deepwork 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-25", "2026-12-19"]
+    y-axis "stars" 51 --> 54
+    line [52, 53, 53]
 ```
 
-2026-11-19 51 → 2026-12-18 53（+2）
+2026-11-20 52 → 2026-12-19 53（+1）
 
 
 ---

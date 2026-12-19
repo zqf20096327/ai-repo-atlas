@@ -2,34 +2,34 @@
 
 ⭐ 117 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ykyritsis/ChatGPT-code-preview) · 个人维护
 
-**在 ChatGPT 页面内实时预览代码块的 Chrome 扩展**
+**为 ChatGPT 代码块添加实时预览的 Chrome 扩展**
 
-Manifest V3 的 Chrome 扩展：用 MutationObserver 监听 ChatGPT 对话中的新代码块，在回复旁注入可拖拽调整大小的预览面板，将 HTML/CSS/JavaScript 写入同页 iframe 实时渲染，并提供 Preview/Code 切换、复制与按扩展名下载。整个扩展仅为 manifest.json、content.js 与 styles.css，无构建步骤、无后台服务、无网络代码。README 明确说明这是 2024 年 7 月的快照实现，ChatGPT DOM 变化后可能需要更新选择器，不承诺长期兼容。
+Manifest V3 的 Chrome 扩展，用 MutationObserver 监视 ChatGPT 页面中新注入的 HTML/CSS/JavaScript 代码块，在回复旁注入可拖拽调整大小的预览面板，将代码写入 iframe 的 srcdoc 中实时渲染。提供 Preview/Code 标签切换、整段复制与按扩展名下载。无构建步骤、无后台服务、无网络代码，仅一个内容脚本加样式表。作者声明针对 2024 年 7 月的 ChatGPT 界面编写，属参考实现快照，新版页面布局可能需更新选择器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- MutationObserver 监听 DOM，自动为代码块注入预览面板
-- HTML/CSS/JS 在同页 iframe 中实时渲染，面板可拖拽调整
-- 无构建步骤、无后台服务、无网络代码，仅需 activeTab 权限
-- 终端类无视觉输出的代码块自动隐藏预览按钮
+- MutationObserver 监测新代码块并注入 iframe 实时预览
+- Preview/Code 双标签切换，支持复制与按扩展名下载
+- 无构建步骤、无后台服务，三个文件即可加载运行
+- 面板可拖拽调整大小，纯 DOM 实现
 
 ## 适用场景
 
-- 在 ChatGPT 中直接查看生成的网页布局、图表或交互组件
-- 不离开对话页面即可切换查看渲染结果与源码
-- 复制或按正确扩展名下载生成的代码片段
+- 在 ChatGPT 里直接查看生成的网页布局或图表效果
+- 不想把代码粘贴到别处就能验证交互小部件
+- 对比渲染结果与源码时切换标签页
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ Manifest V3 的 Chrome 扩展：用 MutationObserver 监听 ChatGPT 对话中的
 ```mermaid
 xychart-beta
     title "ykyritsis/ChatGPT-code-preview 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-11-19 117 → 2026-12-18 117（+0）
+2026-11-20 117 → 2026-12-19 117（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `cff40b72c6cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9963d810183d` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ NexTool 是 GLPI（IT 资产与服务台系统）的插件枢纽，同一安装�
 
 ```mermaid
 xychart-beta
-    title "NexTools-Solutions/nextool 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    title "NexTools-Solutions/nextool 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-11-19 25 → 2026-12-18 26（+1）
+2026-11-20 26 → 2026-12-19 26（+0）
 
 
 ---

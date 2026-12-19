@@ -2,9 +2,9 @@
 
 ⭐ 159 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
 
-**AI 驱动的多集群 Kubernetes 管理仪表盘**
+**AI 多集群 Kubernetes 仪表盘，含 250+ CNCF 项目引导安装任务**
 
-KubeStellar Console 是一个面向多集群 Kubernetes 运维的仪表盘，带 250+ CNCF 项目的引导式安装任务（missions）。支持托管演示（内置演示数据、无需安装）、本地自托管（start.sh 下载预构建二进制）与 deploy.sh 部署进集群。通过本地 kc-agent 守护进程桥接浏览器与 kubeconfig 上下文及 AI 提供方；AI 功能需自托管并配置自己的 key。扩展支持 console-marketplace 社区仪表盘/卡片/主题。GitHub OAuth 登录与 PAT 驱动的社区组件均为可选配置。
+面向多集群 Kubernetes 的 Web 仪表盘：提供引导式安装任务（覆盖 250+ 个 CNCF 项目）、集群切换、可扩展的社区内容市场（仪表盘卡片、预设与主题）。托管版无需安装即可用内置演示数据浏览 UI；自托管时通过 start.sh 下载预编译的 console 与 kc-agent 二进制运行，kc-agent 作为本地 HTTP/WS 守护进程，将浏览器请求转发到 kubeconfig 上下文和 AI 提供商，AI 功能需自托管并配置自己的密钥。支持 GitHub OAuth 登录与 PAT 配置。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ KubeStellar Console 是一个面向多集群 Kubernetes 运维的仪表盘，带
 
 ## 能力要点
 
-- 带 250+ CNCF 项目的引导式安装任务
-- start.sh 一条命令下载预构建 console 与 kc-agent 二进制
-- kc-agent 桥接本地 kubeconfig 上下文与 AI 提供方（HTTP/WS，支持 Bearer token 认证）
-- console-marketplace 提供社区仪表盘、卡片预设与主题
+- 引导式安装任务覆盖 250+ 个 CNCF 项目
+- kc-agent 本地守护进程桥接浏览器与 kubeconfig 集群及 AI 提供商
+- 托管演示站无需安装与集群即可浏览 UI
+- 市场可扩展仪表盘卡片、预设与主题
 
 ## 适用场景
 
-- 无集群环境下通过托管演示探索 UI 与 missions
-- 自托管后连接自己的多个 kubeconfig 集群统一管理
-- 部署进集群并配置 GitHub OAuth 团队登录
-- 通过市场扩展 AI/ML、安全、GitOps 等运维面板
+- 在一个界面管理多个 Kubernetes 集群
+- 按引导任务安装 CNCF 生态项目
+- 不用本地环境直接在线体验仪表盘功能
 
 ## 场景标签
 
- · 领域:云原生/Kubernetes 运维
+ · 领域:云原生/Kubernetes 管理工具
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@ KubeStellar Console 是一个面向多集群 Kubernetes 运维的仪表盘，带
 
 ```mermaid
 xychart-beta
-    title "kubestellar/console 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-12", "2026-12-18"]
-    y-axis "stars" 155 --> 159
-    line [156, 158, 157, 158]
+    title "kubestellar/console 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 155 --> 160
+    line [156, 158, 157, 158, 159]
 ```
 
-2026-12-05 156 → 2026-12-18 158（+2）
+2026-12-05 156 → 2026-12-19 159（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e9f98a8714d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `85f9f31f6000` · [字段定义](../../DATASET.md)*

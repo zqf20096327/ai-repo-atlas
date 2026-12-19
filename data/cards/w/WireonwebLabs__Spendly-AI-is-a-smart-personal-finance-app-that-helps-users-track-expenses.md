@@ -41,6 +41,18 @@
 > L16: - **AI receipt scanner:** scan receipts instead of typing each purchase.
 > L27: 1. Download `spendly.apk` from the latest release.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-18 4 → 2026-12-19 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fe8a24c66a55` · [字段定义](../../DATASET.md)*

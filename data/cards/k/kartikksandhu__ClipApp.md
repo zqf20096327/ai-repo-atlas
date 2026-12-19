@@ -45,13 +45,13 @@ Windows 桌面应用：粘贴 YouTube/Kick 链接或本地视频，经下载→�
 
 ```mermaid
 xychart-beta
-    title "kartikksandhu/ClipApp 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "kartikksandhu/ClipApp 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 9 --> 15
-    line [10, 14]
+    line [10, 14, 14]
 ```
 
-2026-12-17 10 → 2026-12-18 14（+4）
+2026-12-17 10 → 2026-12-19 14（+4）
 
 
 ---

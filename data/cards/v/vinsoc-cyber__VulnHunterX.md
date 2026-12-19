@@ -46,12 +46,12 @@ Python 框架，将 CodeQL/Semgrep/OpenGrep 的 SARIF 发现送入多轮 LLM 验
 ```mermaid
 xychart-beta
     title "vinsoc-cyber/VulnHunterX 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-19 17 → 2026-12-18 18（+1）
+2026-11-20 17 → 2026-12-19 18（+1）
 
 
 ---

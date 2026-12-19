@@ -44,12 +44,12 @@ lucidrains 对 Tiny Recursive Model (TRM) 的非官方 PyTorch 实现。TRM 是 
 ```mermaid
 xychart-beta
     title "lucidrains/tiny-recursive-model 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-12-03", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-25", "2026-12-03", "2026-12-19"]
     y-axis "stars" 192 --> 195
     line [193, 194, 193, 193]
 ```
 
-2026-11-19 193 → 2026-12-18 193（+0）
+2026-11-20 193 → 2026-12-19 193（+0）
 
 
 ---

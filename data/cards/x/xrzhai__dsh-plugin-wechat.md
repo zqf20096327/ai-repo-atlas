@@ -45,12 +45,12 @@ dsh-plugin-wechat 是 DeepSeek Harness（DSH）的微信插件：通过扫码绑
 ```mermaid
 xychart-beta
     title "xrzhai/dsh-plugin-wechat 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
+    x-axis ["2026-12-16", "2026-12-19"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-18 3（+0）
+2026-12-16 3 → 2026-12-19 3（+0）
 
 
 ---

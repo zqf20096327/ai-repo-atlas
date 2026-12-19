@@ -41,6 +41,18 @@
 > L18:  Tools: `shell`, `read_file`, `write_file`, `list_dir`, `open_url`.
 > L126: emulates tool calls, so the official TUI/tools/MCP work again for consumer
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LevapVeeskela/lv24-google-agent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `344c3e0168bc` · [字段定义](../../DATASET.md)*

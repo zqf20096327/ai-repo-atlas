@@ -40,6 +40,18 @@ ESP32 固件 + 本地 Python HTTP 桥：ESP32 不直接调用厂商 API，而是
 > L14: Local token and limit dashboard for an ESP32 2.8-inch TFT touch display. The firmware shows local Codex usage and C
 > L24: - ESP32 firmware for the ESP32-2432S028R / CYD-style 240x320 TFT board.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alestanalves/TokenMeter 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `30f40423d0c1` · [字段定义](../../DATASET.md)*

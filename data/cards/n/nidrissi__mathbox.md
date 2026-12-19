@@ -41,6 +41,18 @@ Mathbox 提供两个可独立安装的工具：一是为 Claude Code、Codex、A
 > L6: - **Mathbox plugin** provides eleven Agent Skills for Claude Code, Codex, and
 > L11: - **Math Scout CLI (`math-scout`)** reviews LaTeX manuscripts through Anthropic,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nidrissi/mathbox 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-18 21 → 2026-12-19 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `400552528f92` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Windows 桌面自动化工具：录制键盘鼠标操作并回放，宏以步骤
 
 ```mermaid
 xychart-beta
-    title "myna-recorder/Myna-Macro-Recorder-Auto-Clicker 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-30", "2026-12-18"]
-    y-axis "stars" 25 --> 63
-    line [60, 29, 28, 28]
+    title "myna-recorder/Myna-Macro-Recorder-Auto-Clicker 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-19"]
+    y-axis "stars" 27 --> 30
+    line [29, 28, 28]
 ```
 
-2026-11-19 60 → 2026-12-18 28（-32）
+2026-11-20 29 → 2026-12-19 28（-1）
 
 
 ---

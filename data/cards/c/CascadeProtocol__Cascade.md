@@ -46,12 +46,12 @@ TypeScript/Bun 实现的自动化套利程序：每 3 秒并行拉取 Jupiter、
 ```mermaid
 xychart-beta
     title "CascadeProtocol/Cascade 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-19 27 → 2026-12-18 27（+0）
+2026-11-20 27 → 2026-12-19 27（+0）
 
 
 ---

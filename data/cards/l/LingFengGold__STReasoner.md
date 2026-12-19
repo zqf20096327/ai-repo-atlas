@@ -44,13 +44,13 @@ ACL 2026 Oral 论文的官方实现：通过三阶段流程（时序对齐 SFT�
 
 ```mermaid
 xychart-beta
-    title "LingFengGold/STReasoner 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 58 --> 62
-    line [59, 61, 61]
+    title "LingFengGold/STReasoner 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 60 --> 62
+    line [61, 61]
 ```
 
-2026-11-19 59 → 2026-12-18 61（+2）
+2026-11-20 61 → 2026-12-19 61（+0）
 
 
 ---

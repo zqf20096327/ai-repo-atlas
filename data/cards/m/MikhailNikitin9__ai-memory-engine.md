@@ -41,6 +41,18 @@
 > L24: - **Three ways in:** MCP (for agents), REST, and the command line `bin/mem`.
 > L199: 2. **Four searches run side by side** (`mem status` calls them *legs*), each returning up to 20 candidates: full t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MikhailNikitin9/ai-memory-engine 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `66000a6225b3` · [字段定义](../../DATASET.md)*

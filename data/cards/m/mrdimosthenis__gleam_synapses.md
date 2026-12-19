@@ -41,6 +41,18 @@
 > L50: net.predict(network, [0.2, 0.6])
 > L57: net.fit(network, 0.1, [0.2, 0.6], [0.9])
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrdimosthenis/gleam_synapses 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-18 42 → 2026-12-19 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9962a1885433` · [字段定义](../../DATASET.md)*

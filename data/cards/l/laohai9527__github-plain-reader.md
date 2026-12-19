@@ -45,13 +45,13 @@ Chrome/Edge 扩展（Manifest V3）：抓取 GitHub 仓库的星标、更新频�
 
 ```mermaid
 xychart-beta
-    title "laohai9527/github-plain-reader 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "laohai9527/github-plain-reader 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-19 3 → 2026-12-18 4（+1）
+2026-11-20 4 → 2026-12-19 4（+0）
 
 
 ---

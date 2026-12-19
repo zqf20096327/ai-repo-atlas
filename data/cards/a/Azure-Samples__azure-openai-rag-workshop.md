@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/azure-openai-rag-workshop 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-05", "2026-12-18"]
+    title "Azure-Samples/azure-openai-rag-workshop 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-05", "2026-12-19"]
     y-axis "stars" 151 --> 154
-    line [153, 152, 153, 153]
+    line [152, 153, 153]
 ```
 
-2026-11-19 153 → 2026-12-18 153（+0）
+2026-11-20 152 → 2026-12-19 153（+1）
 
 
 ---

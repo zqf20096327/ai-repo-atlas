@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "athrael-soju/Snappy 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 90 --> 93
-    line [92, 91, 91]
+    title "athrael-soju/Snappy 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-11-19 92 → 2026-12-18 91（-1）
+2026-11-20 91 → 2026-12-19 91（+0）
 
 
 ---

@@ -46,13 +46,13 @@ HoloHub 作为 Holoscan 生态的中央注册表，连接 SDK、应用、教程�
 
 ```mermaid
 xychart-beta
-    title "nvidia-holoscan/holohub 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
-    y-axis "stars" 246 --> 250
-    line [247, 248, 249]
+    title "nvidia-holoscan/holohub 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 246 --> 251
+    line [247, 248, 249, 250]
 ```
 
-2026-11-19 247 → 2026-12-18 249（+2）
+2026-11-20 247 → 2026-12-19 250（+3）
 
 
 ---

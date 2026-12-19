@@ -41,6 +41,18 @@
 > L4:  One living product guide, versioned in Git, that your team reads in the app and your coding agents read over MCP.
 > L34: |🤖 **In your coding agent**|Codex, Claude Code, Gemini CLI|A built-in read-only MCP server returns a short brief: t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "solo812/Contexture 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-18 6 → 2026-12-19 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ae9ac6fbd17b` · [字段定义](../../DATASET.md)*

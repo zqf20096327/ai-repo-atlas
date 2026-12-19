@@ -42,6 +42,18 @@
 > L7:  Available for the top agent harnesses — pi, Claude Code, opencode — and any MCP client. Postgres + pgvector, four M
 > L105: 2. **MCP server** (`web/src/lib/mcp-tools.ts`) — the four tools, behind OAuth.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zosmaai/kosha 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-18 3 → 2026-12-19 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8bf30a76a750` · [字段定义](../../DATASET.md)*

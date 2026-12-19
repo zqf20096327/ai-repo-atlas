@@ -42,6 +42,18 @@ Brain Core 是挂载在用户私有 Git 仓库（称为 Brain）内的开源引�
 > L43: A personal Brain (command center) for working with AI agents (Claude Code, Codex, Antigravity, others), on code and
 > L81: You don't need a custom orchestrator, database, or always-on server to run autonomous agents. Everything an agent n
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "outer-loop/brain-core 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-18 15 → 2026-12-19 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6ccc17990455` · [字段定义](../../DATASET.md)*

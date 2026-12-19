@@ -1,10 +1,10 @@
 # achetronic/adk-utils-go
 
-⭐ 137 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/achetronic/adk-utils-go) · 个人维护
+⭐ 137 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/achetronic/adk-utils-go) · 组织维护
 
-**Google ADK 的 Go 工具库：LLM 客户端、会话/记忆/工件存储与可观测**
+**为 Go 开发者提供 Google ADK 的 LLM 客户端与会话/记忆工具库**
 
-面向使用 Google Agent Development Kit (ADK) 的 Go 开发者，提供 OpenAI Chat Completions / OpenAI Responses / Anthropic 客户端（含流式、工具调用、图像输入、扩展思考与 provider 方言机制）、基于 Redis 的会话持久化、PostgreSQL+pgvector 语义搜索的长期记忆、agent 可控的记忆工具集、文件系统带版本工件存储、LLM 摘要的上下文窗口管理，以及经 OTLP/HTTP 追踪全部 LLM 调用的 Langfuse 插件。以 Go 模块安装，另有 Docker 相关内容。
+面向 Google Agent Development Kit（ADK）的 Go 工具与实现集合：提供兼容 ADK 的 OpenAI Chat Completions、OpenAI Responses 与 Anthropic 三类 LLM 客户端，支持流式输出、工具调用、图像输入与扩展思考；另含 Redis 会话持久化、PostgreSQL+pgvector 语义记忆及配套记忆工具集、文件系统工件存储（带版本）、基于 LLM 摘要的上下文窗口管理，以及将每次 LLM 调用以 OTLP/HTTP 追踪到 Langfuse 的可观测性插件。通过 go get 安装，以 Go 库形式使用。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 三种 LLM 客户端实现，Chat Completions 含 provider 方言机制（兼容 Ollama/vLLM/Kimi 等）
-- Redis 会话存储与 PostgreSQL+pgvector 语义搜索长期记忆
-- 带版本与用户级作用域的文件系统工件存储
-- Langfuse 插件追踪所有 LLM 调用含完整载荷与 token 用量
+- 兼容 ADK 的 OpenAI 与 Anthropic LLM 客户端，含流式、工具调用、图像输入与扩展思考
+- Provider dialect 机制适配偏离 OpenAI wire 形状的推理后端（Kimi、vLLM、llama.cpp 等）
+- Redis 会话持久化与 PostgreSQL+pgvector 语义记忆及 agent 可调用的记忆工具集
+- Langfuse 插件经 OTLP/HTTP 追踪每次 LLM 调用，支持多种 ADK agent 拓扑
 
 ## 适用场景
 
-- 在 Go 中用 ADK 构建多 agent 应用并接入 OpenAI/Anthropic 或本地网关
-- 为 agent 应用添加持久化会话与语义长期记忆
-- 对 agent 调用链做 Langfuse 可观测追踪
+- 用 Go 构建 ADK agent 并接入 OpenAI/Anthropic 或兼容网关
+- 为 agent 提供跨会话的会话持久化与长期语义记忆
+- 对 agent 的 LLM 调用做 Langfuse 全链路追踪与成本统计
+- 为 agent 提供带版本管理的文件工件存取
 
 ## 场景标签
 
-`Agent 记忆` `LLM 可观测性` `模型网关` · 领域:Agent 开发
+`LLM 可观测性` `Agent 记忆` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Utilities and implementations for Google's Agent Development Kit (ADK) in Go.
 > L9: - **LLM Clients**: OpenAI (Chat Completions), OpenAI Responses, and Anthropic clients compatible with ADK
-> L15: - **Langfuse**: Observability plugin: traces every LLM call to Langfuse with full prompt/response payloads and toke
+> L14: - **Context Guard**: Automatic context window management with LLM-powered summarization
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "achetronic/adk-utils-go 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-19"]
     y-axis "stars" 132 --> 138
     line [133, 134, 135, 136, 137, 137]
 ```
 
-2026-11-19 133 → 2026-12-18 137（+4）
+2026-11-20 133 → 2026-12-19 137（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `400aeee53bd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `def45f9d61ea` · [字段定义](../../DATASET.md)*

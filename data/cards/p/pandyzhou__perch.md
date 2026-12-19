@@ -42,6 +42,18 @@
 > L84: - **OpenAI / Anthropic 兼容接口**：同时提供 OpenAI 和 Anthropic 格式的对话接口，可以接 Cherry Studio、Claude Code、Codex 等客户端。
 > L103: - **对话接口 `/v1`**：把运行中的对话插件同时作为 OpenAI Chat Completions（`/v1/chat/completions`）、OpenAI Responses（`/v1/responses`）和 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pandyzhou/perch 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-18 6 → 2026-12-19 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f519ef04d6a0` · [字段定义](../../DATASET.md)*

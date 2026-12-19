@@ -43,6 +43,18 @@
 > L119: The long-term goal of Mind OS is to build an operating system where the main object is not files
 > L123: This is not Windows with a built-in assistant. The idea is that the command "continue work on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AndriiDiakun/mind_os 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d3b99a9c4e17` · [字段定义](../../DATASET.md)*

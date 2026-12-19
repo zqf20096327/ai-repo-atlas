@@ -2,9 +2,9 @@
 
 ⭐ 142 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kuk-888/aws-quick2api) · 个人维护 · 中文 README
 
-**自托管网关：把自有 AWS Quick 账号适配为 OpenAI/Anthropic 标准 API**
+**自托管网关：把 AWS Quick 账号适配为 OpenAI/Anthropic 标准 API**
 
-Node.js + TypeScript 编写的自托管 API 网关，将个人自有 AWS Quick 账号转换为 OpenAI（Chat/Responses）与 Anthropic（Messages）双协议标准接口，供 Claude Code、Codex CLI、Cursor 等编程客户端直接接入。内置 Web 管理台提供网页 OAuth 授权入池、账号池分组调度、子密钥权限管控、多账号故障切换与 PII 脱敏。提供 quick-fast/balanced/smart 多档位路由与实验性 Opus 5.5 任务流通道；不支持 Embeddings、文生图、TTS 与音频。README 声明与 AWS/Anthropic 无官方关联，仅限自有账号使用。
+Node.js + TypeScript 实现的自托管 API 网关，将用户自有 AWS Quick 账号适配为 OpenAI（Chat/Responses）与 Anthropic（Messages）双协议标准接口，支持流式输出、工具调用、深度思考与多图/PDF 解析。内置原生 Outpost MCP 工具引擎、quick-fast/balanced/smart 多档位路由（底层模型由上游服务端动态路由）、多账号调度与切号、子密钥权限管控，附带中英双语 Web 管理台与 2 步网页 OAuth 授权（90 天自动续期）。支持 Docker Compose 与源码运行；不支持 Embeddings、文生图、TTS、Whisper，采样参数上游不强制执行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Node.js + TypeScript 编写的自托管 API 网关，将个人自有 AWS Quick �
 
 ## 能力要点
 
-- 同时提供 OpenAI 与 Anthropic 双协议标准接口，支持流式、工具调用与联网搜索
-- Web 管理台 2 步网页 OAuth 授权（90 天自动续期）与浏览器 Cookie 导入
-- 账号池余量感知/最少并发/轮询调度，401/429 等错误自动切换账号
-- 子密钥权限/并发管控与上游账号 PII 流式脱敏
+- 同时提供 OpenAI 与 Anthropic 双协议标准端点，支持流式、工具调用、深度思考
+- 原生 Outpost MCP 工具引擎，支持真并行调用与同连接 tool_result 续传
+- 多账号调度（quota-aware/least-busy/round-robin）与 401/429 等错误自动切号
+- Web 管理台支持 OAuth 授权、账号池分组、子密钥管控与一键热更新
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等客户端通过自有 AWS Quick 账号使用标准 API
-- 多账号池化调度并在限流或失效时自动切换
-- 团队内通过子密钥做权限与并发管控
+- 让 Claude Code、Codex CLI、Cursor 等客户端直接使用自有 AWS Quick 账号
+- 多账号池化管理配额并自动故障切换
+- 给团队分发受限权限的网关子密钥
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ Node.js + TypeScript 编写的自托管 API 网关，将个人自有 AWS Quick �
 ## 证据(README 行号)
 
 > L3: **自托管 AWS Quick 的 OpenAI & Anthropic 双协议 API 网关**
-> L5: 将本人合法自有的 AWS Quick 账号适配为标准 API，开箱对接 Claude Code / Codex CLI / Cursor / Cherry Studio，支持 Sonnet 5.5 与实验性 Opus 5.5 任务流
+> L5: 将本人合法自有的 AWS Quick 账号适配为标准 API，开箱对接 Claude Code / Codex CLI / Cursor / Cherry Studio，内置原生 Outpost MCP 工具引擎、多档位与实验性任务
 > L27: |**双协议 API 兼容**|同时提供 OpenAI（Chat / Responses）与 Anthropic（Messages）标准接口，支持流式输出、工具调用、深度思考、联网搜索与多图 / PDF 解析。|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kuk-888/aws-quick2api 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 125 --> 142
-    line [126, 131, 133, 136, 139, 141]
+    title "kuk-888/aws-quick2api 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 125 --> 143
+    line [126, 131, 133, 136, 139, 141, 142]
 ```
 
-2026-12-10 126 → 2026-12-18 141（+15）
+2026-12-10 126 → 2026-12-19 142（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `558010971026` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d63efbeea33f` · [字段定义](../../DATASET.md)*

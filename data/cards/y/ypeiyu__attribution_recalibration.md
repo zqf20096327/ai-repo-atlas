@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ypeiyu/attribution_recalibration 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "ypeiyu/attribution_recalibration 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 32 --> 35
-    line [34, 33]
+    line [34, 33, 33]
 ```
 
-2026-11-19 34 → 2026-12-18 33（-1）
+2026-11-20 34 → 2026-12-19 33（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lorena-bordonaba-pau/youtube-agent 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-12-09", "2026-12-18"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 31, 32, 32]
+    title "lorena-bordonaba-pau/youtube-agent 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-09", "2026-12-19"]
+    y-axis "stars" 28 --> 33
+    line [29, 31, 32, 32]
 ```
 
-2026-11-19 28 → 2026-12-18 32（+4）
+2026-11-20 29 → 2026-12-19 32（+3）
 
 
 ---

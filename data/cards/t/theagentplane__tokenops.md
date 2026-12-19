@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
-**面向多 Agent 系统的运行级 Token 预算治理库**
+**面向 multi-agent 系统的按 run 预算治理库**
 
-以 Python 包（PyPI 名 agent-tokenops）形式提供的 Token 治理工具：为一次完整的 Agent 运行设置单一预算，在每次模型调用前检查余量，超限时抛出 Halt，除停止外还可通过 10 个内置策略调整下一次调用（mutate/inject）。预算可经 agentplane-control-plane 在多进程间共享，工具调用同样计入开销。另提供 `uvx tokenops doctor` 分析 Claude Code 会话日志中的用量分布，本地运行、不发送数据。不含服务器、数据库与 UI，控制面板由配套项目提供。
+为 AI agent 工作流设置单一 run 级预算，在每次模型调用前检查并在超支时抛出 Halt 停止运行，内置 10 条策略，支持跨进程共享账本（经由独立控制面）。另提供 doctor 命令读取本地 Claude Code 会话日志，分析用量构成并给出省钱建议。以 Python 包形式发布（PyPI 名 agent-tokenops），需 Python 3.10+；自身不含服务器、数据库或 UI，控制面需另装 agentplane-control-plane。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 以运行（run）为单位设置预算，每次调用前强制检查，超限抛出 Halt
-- 10 个内置治理策略，支持自定义扩展
-- 通过 control plane 在多进程间共享同一预算账本（ETag 缓存拉取）
-- tokenops doctor 读取本地 Claude Code 会话日志分析用量，不发送数据
+- 每次模型调用前强制预算检查，超支抛出 Halt
+- 10 条内置策略，可自定义扩展
+- 跨进程共享预算账本（控制面 + ETag 缓存拉取）
+- doctor 命令分析本地会话日志的用量构成，纯本地运行不外发数据
 
 ## 适用场景
 
-- 为多步骤 Agent 工作流设置总预算，防止费用失控
-- 在多个 Agent 进程间共享并强制执行同一预算
-- 分析 Claude Code 的用量结构，找出消耗限额的提示
+- 为多步 agent 工作流设置总预算防止账单失控
+- 多进程 agent 共享同一预算上限
+- 分析 Claude Code 会话日志找出高消耗 prompt 与缓存失效原因
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: TokenOps: one budget for one whole agent run, enforced before every model call
-> L34: An AI agent's workflow can run up cost fast: dozens of small, individually
-> L155: TokenOps is not a gateway or a tracing dashboard. It governs the **run**, a full agent workflow, and sits alongsid
+> L20: TokenOps: one budget for one whole agent run, governed before every model call. In the built-in demo, $2.03 spent i
+> L204: TokenOps is not a gateway or a tracing dashboard. It governs the **run**, a full agent workflow, and sits alongsid
+> L237: |**TokenOps (this package)**|the governors: policies, pricing, the ledger view, the hook|a server, a database, a U
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "theagentplane/tokenops 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-03", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
     y-axis "stars" 83 --> 86
     line [84, 85, 85]
 ```
 
-2026-11-19 84 → 2026-12-18 85（+1）
+2026-11-20 84 → 2026-12-19 85（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e950c625fd65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `414444395cf5` · [字段定义](../../DATASET.md)*

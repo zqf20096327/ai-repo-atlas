@@ -44,13 +44,13 @@ TechFest 2026（IIT Bombay）的动手教学工作坊仓库，分三个递进部
 
 ```mermaid
 xychart-beta
-    title "vinayakgavariya/techfest-2026-iitb-workshop 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "vinayakgavariya/techfest-2026-iitb-workshop 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 13 --> 17
-    line [14, 16]
+    line [14, 16, 16]
 ```
 
-2026-12-17 14 → 2026-12-18 16（+2）
+2026-12-17 14 → 2026-12-19 16（+2）
 
 
 ---

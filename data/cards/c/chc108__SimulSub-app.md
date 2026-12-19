@@ -42,6 +42,18 @@ SimulSub 是 macOS 应用，撷取系统音频后即时进行语音辨识并翻�
 > L19: 支援 11 種來源語言與 10 種目標語言，並針對日文翻譯為繁體中文最佳化。完整版另提供本機模式，無需 API key 即可使用。
 > L98: 預設設定即為建議組合：辨識使用 Gemini Live 的 `gemini-transcribe-live-1`，翻譯使用 Gemini 的 `gemini-3.5-flash-lite`，在翻譯品質、成本與速度之間取得最佳平衡。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chc108/SimulSub-app 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2c7fc5ab5a15` · [字段定义](../../DATASET.md)*

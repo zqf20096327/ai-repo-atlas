@@ -2,9 +2,9 @@
 
 ⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader) · 个人维护
 
-**面向加密货币交易者的多交易所统一 CLI 交易终端**
+**加密货币交易者的多交易所统一命令行下单终端**
 
-基于 CCXT 库构建的命令行交易终端，覆盖 100+ 加密货币交易所。支持现货与期货合约下单、实时行情与订单簿数据流、账户余额查看与资产操作，通过统一的命令行界面免除在多个交易所网页间切换。API key 本地安全管理，从 releases 页面下载对应操作系统的版本即可使用，README 未给出从源码运行的方式。
+基于 CCXT 库构建的命令行交易终端，面向加密货币交易者：通过统一接口连接 100+ 家交易所，支持现货与期货/衍生品合约下单、实时行情流（订单簿、ticker、账户余额）读取与资产管理，API 密钥本地安全处理，资源占用低。安装方式为从 releases 页面下载对应操作系统的二进制版本；README 提供 7 天免费试用 key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一标准化接口接入 100+ 加密货币交易所
-- 支持现货与期货/衍生品合约下单
-- 终端内实时流式获取订单簿、行情与余额
-- 统一的命令行交易环境，API key 安全管理
+- 统一接口连接 100+ 加密货币交易所（基于 CCXT）
+- 现货与期货/衍生品合约下单
+- 订单簿、ticker 与账户余额实时流式输出到终端
+- API 密钥安全处理，从 releases 下载安装
 
 ## 适用场景
 
-- 在终端中统一管理多个交易所的现货组合
-- 从命令行直接执行期货合约订单
-- 实时监控多交易所行情与账户余额
+- 在终端里直接对多家交易所下现货和期货单
+- 同时监控多交易所订单簿与账户余额
+- 免去在多个交易所网页界面间切换
 
 ## 场景标签
 
@@ -37,9 +37,21 @@
 
 ## 证据(README 行号)
 
-> L11: **CCXT-Multi-Exchange-CLI-Trader** is a powerful and lightweight command-line interface (CLI) trading terminal desi
-> L25: Ready to start trading from your terminal? Head over to the releases page to download the latest version for your o
+> L13: **CCXT-Multi-Exchange-CLI-Trader** is a powerful and lightweight command-line interface (CLI) trading terminal desi
+> L19: - **Universal Exchange Support:** Connect and trade on 100+ cryptocurrency exchanges using a single, standardized i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 97 --> 101
+    line [98, 100]
+```
+
+2026-12-18 98 → 2026-12-19 100（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0ae1ea417b01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0b21b98ea92f` · [字段定义](../../DATASET.md)*

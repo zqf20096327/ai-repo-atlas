@@ -45,13 +45,13 @@ SAP 官方 CodeJam 活动的教学内容仓库，包含 10 个练习、指南与
 
 ```mermaid
 xychart-beta
-    title "SAP-samples/codejam-cap-llm 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "SAP-samples/codejam-cap-llm 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-19 33 → 2026-12-18 34（+1）
+2026-11-20 34 → 2026-12-19 34（+0）
 
 
 ---

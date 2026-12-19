@@ -48,12 +48,12 @@ semio 是面向建筑与工程设计的 Design-Information-Modeling 生态系统
 ```mermaid
 xychart-beta
     title "usalu/semio 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-19 21 → 2026-12-18 21（+0）
+2026-11-20 21 → 2026-12-19 21（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BelyaevAD/beget-hosting-mcp 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 9 --> 16
-    line [15, 10, 10]
+    title "BelyaevAD/beget-hosting-mcp 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-19 15 → 2026-12-18 10（-5）
+2026-11-20 10 → 2026-12-19 10（+0）
 
 
 ---

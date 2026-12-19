@@ -40,6 +40,18 @@
 > L18: **AsymANN** is a research system for **concurrent graph-based approximate nearest-neighbor (ANN) search and online 
 > L22: - **Asymmetric Topology Maintenance**: Forward edges are persisted to disk immediately, while reverse edges are buf
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CGCL-codes/AsymANN 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ffa74a4f5560` · [字段定义](../../DATASET.md)*

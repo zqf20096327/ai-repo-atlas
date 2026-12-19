@@ -41,6 +41,18 @@ NovaOS 是一个 x86-64 操作系统，带自有内核、驱动与桌面环境�
 > L10: NovaOS is an x86-64 operating system with its own kernel, drivers and
 > L152: - **Kernel** (`kernel/`): an NT-style executive with objects and handles, processes and threads, virtual memory, s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dean-plude/NovaOS 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-18 11 → 2026-12-19 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `913920e35540` · [字段定义](../../DATASET.md)*

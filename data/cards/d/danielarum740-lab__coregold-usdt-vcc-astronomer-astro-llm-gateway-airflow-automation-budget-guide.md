@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 2 --> 62
-    line [7, 29, 32, 57]
+    title "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 69
+    line [7, 29, 32, 57, 64]
 ```
 
-2026-12-14 7 → 2026-12-18 57（+50）
+2026-12-14 7 → 2026-12-19 64（+57）
 
 
 ---

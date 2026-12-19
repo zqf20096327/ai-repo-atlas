@@ -46,12 +46,12 @@ loops 是安装在 Claude Code、GitHub Copilot、Codex、Cursor、Gemini CLI �
 ```mermaid
 xychart-beta
     title "arxdsilva/ai-loops 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-18"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-18 3（+0）
+2026-12-06 3 → 2026-12-19 4（+1）
 
 
 ---

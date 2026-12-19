@@ -41,6 +41,18 @@
 > L57: - Request counts, run totals and cohort summaries cover eight agents, three synthetic tasks, three repetitions and 
 > L62: We selected the example with the largest total input among complete Qwen4 runs. The other two repetitions used 211,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "voracompute/agent-token-traces 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3a732764b6c7` · [字段定义](../../DATASET.md)*

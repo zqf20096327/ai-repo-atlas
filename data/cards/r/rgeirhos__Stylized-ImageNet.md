@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rgeirhos/Stylized-ImageNet 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 528 --> 531
-    line [530, 529, 529]
+    title "rgeirhos/Stylized-ImageNet 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 528 --> 530
+    line [529, 529]
 ```
 
-2026-11-19 530 → 2026-12-18 529（-1）
+2026-11-20 529 → 2026-12-19 529（+0）
 
 
 ---

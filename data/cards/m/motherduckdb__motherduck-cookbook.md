@@ -45,13 +45,13 @@ MotherDuck 官方示例集（cookbook），包含两类条目：仓库根目录�
 
 ```mermaid
 xychart-beta
-    title "motherduckdb/motherduck-cookbook 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-12-06", "2026-12-18"]
+    title "motherduckdb/motherduck-cookbook 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-25", "2026-12-06", "2026-12-18", "2026-12-19"]
     y-axis "stars" 73 --> 76
-    line [74, 75, 74, 75]
+    line [74, 75, 74, 75, 75]
 ```
 
-2026-11-19 74 → 2026-12-18 75（+1）
+2026-11-20 74 → 2026-12-19 75（+1）
 
 
 ---

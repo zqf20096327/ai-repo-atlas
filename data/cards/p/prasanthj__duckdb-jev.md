@@ -45,12 +45,12 @@ C++ 编写的 DuckDB 扩展，通过 SQL 标量函数（jev/jev_choice/jev_score
 ```mermaid
 xychart-beta
     title "prasanthj/duckdb-jev 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-19 15 → 2026-12-18 15（+0）
+2026-11-20 15 → 2026-12-19 16（+1）
 
 
 ---

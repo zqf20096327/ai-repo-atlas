@@ -2,9 +2,9 @@
 
 ⭐ 150 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/easyeda/eext-run-api-gateway) · 组织维护 · 中文 README
 
-**为 AI 编程工具提供 WebSocket 网关桥接嘉立创EDA 专业版**
+**嘉立创EDA专业版扩展：让 AI 编程工具通过 MCP 操作 EDA 工程**
 
-嘉立创EDA 专业版的扩展，在 EDA 与 AI 编程工具之间提供 WebSocket 桥接服务：启动时扫描端口 49620-49629 发现 Bridge Server，通过握手验证服务身份，支持心跳检测、断线自动重连与指数退避重试。接收来自 AI 的代码请求后在 EDA 环境中执行并返回结果。需配合 easyeda-api Skill 使用，该 Skill 负责启动 Bridge Server 并提供 API 文档。运行需 Node.js 22 LTS 及以上。
+嘉立创EDA专业版的扩展，提供 MCP Streamable HTTP 桥接服务（端口 49800–49809），使 Trae、Codex、Claude Code 等 AI 工具能读取和修改当前 EDA 工程。V2 由 WebSocket 改为 MCP 桥接，自带 easyeda-gateway 技能，需手动启动/关闭。提供 eda_project/eda_pcb/eda_schematic/eda_check/eda_export/eda_order 等 MCP 工具，覆盖建工程、布线布铜、DRC、导出 BOM/Gerber 与下单。插件不保存模型账号，写操作审批交由 AI 工具侧管理；服务仅监听 127.0.0.1，需 Bearer 令牌。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动扫描端口范围 49620-49629 发现并连接 Bridge Server
-- 心跳检测与断线自动重连，3s→30s 指数退避持续重试
-- 接收 AI 代码请求，在 EDA 环境中执行并返回结果
-- 提供 Reconnect / Stop Connection / 自动连接切换等菜单操作
+- 以 MCP（HTTP 与 stdio 转发）桥接 AI 工具与 EasyEDA Pro
+- 提供 eda_* 系列语义工具：工程、库、PCB、原理图、DRC、导出、下单
+- 支持 Agent 通过 AGENT-SETUP.md 自助完成安装与 MCP 注册
+- 服务仅监听 127.0.0.1，带 Bearer 令牌与配对码机制
 
 ## 适用场景
 
-- 让 AI 编程工具读写和检查嘉立创EDA 中的原理图
-- 通过对话让 AI 按 easyeda-api skill 绘制电路（如 NE555 最小系统）
-- 在 EDA 与 AI 工具之间建立可自动恢复的 WebSocket 连接
+- 在 Claude Code / Codex 等工具里用自然语言操作 EDA 工程
+- 让 AI 执行 DRC、布线、导出 Gerber/BOM 等流程
+- 通过 AI 完成 PCB 下单与元件查询
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: 嘉立创EDA 专业版扩展 — 为 AI 编程工具（OpenCode、Claude Code、Cursor、Cline、Continue、Windsurf、WorkBuddy、QwenCode、KimiCode、Trae 等）提供 W
-> L14: - 🤖 **代码执行** — 接收来自 AI 的代码请求，在 EDA 环境中执行并返回结果
+> L5: 让嘉立创EDA专业版（EasyEDA Pro）和你自己的 AI 工具连起来。你在 Trae、WorkBuddy、Codex、Claude Code 等 AI 里说人话，它就能读取和修改当前 EDA 工程。
+> L127:                     │        MCP Streamable HTTP            │  HTTP 或 stdio 转发
+> L166: ## MCP 工具
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "easyeda/eext-run-api-gateway 星数(近 15 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18"]
-    y-axis "stars" 117 --> 149
-    line [119, 121, 123, 124, 127, 131, 132, 134, 135, 137, 139, 140, 142, 145, 147]
+    title "easyeda/eext-run-api-gateway 星数(近 16 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 116 --> 153
+    line [119, 121, 123, 124, 127, 131, 132, 134, 135, 137, 139, 140, 142, 145, 147, 150]
 ```
 
-2026-11-19 119 → 2026-12-18 147（+28）
+2026-11-20 119 → 2026-12-19 150（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a7f56ad0aaa2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `212b6a50cdcb` · [字段定义](../../DATASET.md)*

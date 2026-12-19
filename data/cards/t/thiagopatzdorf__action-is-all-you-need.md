@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thiagopatzdorf/action-is-all-you-need 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 7
+    line [4, 6, 6]
 ```
 
-2026-11-19 3 → 2026-12-18 6（+3）
+2026-11-20 4 → 2026-12-19 6（+2）
 
 
 ---

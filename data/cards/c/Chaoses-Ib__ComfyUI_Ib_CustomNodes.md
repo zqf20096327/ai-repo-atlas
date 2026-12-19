@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chaoses-Ib/ComfyUI_Ib_CustomNodes 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-12-18"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    title "Chaoses-Ib/ComfyUI_Ib_CustomNodes 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-12-19"]
+    y-axis "stars" 58 --> 61
+    line [59, 60, 60]
 ```
 
-2026-11-19 58 → 2026-12-18 60（+2）
+2026-11-20 59 → 2026-12-19 60（+1）
 
 
 ---

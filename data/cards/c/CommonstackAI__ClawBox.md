@@ -46,12 +46,12 @@ ClawBox 是面向 OpenClaw Gateway 的开源桌面客户端，将 Tauri v2 外�
 ```mermaid
 xychart-beta
     title "CommonstackAI/ClawBox 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-19 22 → 2026-12-18 22（+0）
+2026-11-20 22 → 2026-12-19 22（+0）
 
 
 ---

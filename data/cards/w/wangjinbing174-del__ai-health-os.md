@@ -45,13 +45,13 @@ Local-First 的个人健康与减脂记录工具：核心是仅依赖 Python 标
 
 ```mermaid
 xychart-beta
-    title "wangjinbing174-del/ai-health-os 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "wangjinbing174-del/ai-health-os 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 5 --> 9
-    line [6, 8]
+    line [6, 8, 8]
 ```
 
-2026-12-17 6 → 2026-12-18 8（+2）
+2026-12-17 6 → 2026-12-19 8（+2）
 
 
 ---

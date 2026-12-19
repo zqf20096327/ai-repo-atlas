@@ -41,6 +41,18 @@ README 以 Google Gemini Decision 2 上线新闻为引子，实际内容是一�
 > L10: Unlike conversational prompts that run a few times per user session, decision-scoring models like **Gemini Decision
 > L65: 👉 **Register on CoreGold Official Site & Issue Your Virtual Card**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 28 --> 36
+    line [29, 35]
+```
+
+2026-12-18 29 → 2026-12-19 35（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `81a9eb6eacd1` · [字段定义](../../DATASET.md)*

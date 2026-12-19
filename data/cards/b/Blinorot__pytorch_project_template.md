@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blinorot/pytorch_project_template 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-10", "2026-12-18"]
+    title "Blinorot/pytorch_project_template 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
     y-axis "stars" 257 --> 260
-    line [258, 259, 258, 258]
+    line [259, 258, 258]
 ```
 
-2026-11-19 258 → 2026-12-18 258（+0）
+2026-11-20 259 → 2026-12-19 258（-1）
 
 
 ---

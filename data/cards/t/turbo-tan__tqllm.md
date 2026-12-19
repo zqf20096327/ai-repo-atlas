@@ -2,9 +2,9 @@
 
 ⭐ 217 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
 
-**自建 GPU 上运行大模型的开源 C++ 推理引擎与服务器**
+**在自有 GPU 上本地运行大模型的 C++ 推理引擎与 API 服务**
 
-单一 C++ 程序，为 NVIDIA（CUDA）、Apple Silicon（Metal）及旧 AMD 卡（Vulkan）提供本地大模型推理：内置 OpenAI 兼容 API 服务器、聊天页面与监控页。特性包括 TurboQuant 等权重量化、MoE 专家溢出到系统内存、多 GPU 层拆分、DFlash2/MTP 投机解码及精确模式、图像输入与 embeddings。提供 macOS 安装脚本/brew、Linux pip、Docker 与源码构建；V100 与 AMD 后端需源码编译。由个人开发者维护，Apache-2.0 许可并附署名要求。
+单一 C++ 程序，覆盖 NVIDIA CUDA、Apple Silicon Metal 与旧 AMD 卡的 Vulkan 后端，内置 OpenAI 兼容 API 服务器、聊天页面与监控页。通过 TurboQuant 权重格式与 MoE 专家溢出到系统 RAM 的方式在小显存卡上运行大模型，支持双卡分层切分、多用户并发与精确投机解码；首轮运行自动下载默认模型 Qwen3.8-27B，用户也可自带 GGUF/EXL3 等权重文件。
 
 ## 筛选速览
 
@@ -20,27 +20,39 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 服务器，支持多用户（--np）与多机聚合地址（--peer）
-- MoE 专家可溢出到系统 RAM，小卡运行大模型
-- DFlash2 与 MTP 投机解码，可开精确模式（--exact on）
-- 内置聊天页、监控页、图像输入与 embeddings
+- OpenAI 兼容服务器 + 聊天页 /monitor 监控页内置
+- MoE 专家溢出到系统 RAM、TurboQuant 量化权重在小显存卡上运行大模型
+- 支持 CUDA/Metal/Vulkan 三种后端与双 GPU `--split layer`
+- 内置 embeddings、图像输入，可对接 claude/codex/opencode 编码代理
 
 ## 适用场景
 
-- 在自己的 NVIDIA/Apple Silicon GPU 上本地运行 Qwen、DeepSeek 等开源模型
-- 为本地应用提供 OpenAI 兼容的推理 API 端点
-- 用较小显存的消费级显卡运行大参数 MoE 模型
-- 为编码 agent 配置本地模型后端（tqllm claude/codex/opencode）
+- 在没有云端 API 的本地 GPU 上部署大模型推理服务
+- 给编码代理配置本地 OpenAI 兼容接口
+- 在 16GB 显存或 Apple Silicon 上运行超大参数 MoE 模型
+- 多用户共享一台多卡推理服务器
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: **Run big open models fast on your own GPU.** One C++ program for NVIDIA (CUDA) and Apple Silicon (Metal): an
-> L56: - **Serving:** OpenAI-compatible API, many users at once (`--np`), two GPUs, and one address in front of several ma
+> L55: - **Serving:** OpenAI-compatible API, many users at once (`--np`), two GPUs, and one address in front of several ma
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "turbo-tan/tqllm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 214 --> 218
+    line [215, 217]
+```
+
+2026-12-18 215 → 2026-12-19 217（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `37ab3816a97d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a87c26cbe6ca` · [字段定义](../../DATASET.md)*

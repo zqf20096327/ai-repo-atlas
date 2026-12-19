@@ -4,7 +4,7 @@
 
 **给 AI 编程助手用的 Minecraft 模组开发 MCP 知识/工具库**
 
-本地运行的 MCP 服务器（stdio，89 个工具）与 Skill 库，供 Cursor、Claude Code 等 AI 编程助手在编写 Minecraft 模组时调用。覆盖 8 个加载器（Forge/Fabric/NeoForge/Quilt/LiteLoader/Rift/ModLoader/基岩）与 2 个服务端面（Paper/Spigot），提供逐版本规则树、官方文档向量检索、六层映射互转、崩溃日志分析、脚手架、Gradle 诊断、移植工作流、反编译与游戏内自测等工具。前置要求 Node.js >= 22.5；写盘等操作经用户确认。
+本地运行的 MCP 服务器（90 个工具）加 CLI 与 Skill 集合，为 Cursor、Claude Code 等 AI 编程助手提供 Minecraft 模组开发的知识与工具链：覆盖 Forge/Fabric/NeoForge/Quilt/LiteLoader/Rift/ModLoader/基岩 8 个加载器与 Paper/Spigot 服务端面的逐版本规则、官方文档向量检索、六层映射互转、崩溃日志分析、脚手架与移植工作流、反编译解析，以及客户端/服务端 driver 的游戏内自测流程。需 Node.js >= 22.5，不配 MCP 时可单独用 CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 8 加载器 + 2 服务端面的逐版本规则与官方文档向量检索
-- 六层映射互转（mojang/mcp/yarn/parchment/obfuscated/intermediary）与崩溃日志分析
-- 移植工作流：先分析路径与风险再执行 Forge↔Fabric 移植
-- 游戏内自测 driver：输出截图、qa.log、state.json 作为验收凭据
+- 8 个加载器 + 2 个服务端面逐版本规则树，经 activate_platform_pack 加载
+- 官方文档原文向量检索，按工程精确版本命中对应页
+- 六层映射互转与崩溃报告分析（mojang/mcp/yarn/parchment/obfuscated/intermediary）
+- 游戏内自测 driver：出截图、qa.log、state.json 的验收流程
 
 ## 适用场景
 
-- 让 AI 编程助手按目标 Minecraft 版本的正确 API 生成模组代码
-- 把 crash-report 交给 AI 解析可能原因
-- 把只有 Forge 版的模组移植到 Fabric
-- 构建前做资源审计与发布前检查
+- 让 Cursor/Claude Code 按 MC 具体版本的正确 API 写模组代码
+- 把只有 Forge 版的模组经移植分析迁到 Fabric
+- 把 crash-report 交给 AI 解析可能原因并分诊
+- 注册方块/物品、数据生成等重复劳动交给工作流模板
 
 ## 场景标签
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "guguzea/MC-AI-Coding-Assistant-Tool 星数(近 11 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 140 --> 154
-    line [141, 142, 143, 144, 147, 148, 149, 151, 152, 153, 153]
+    title "guguzea/MC-AI-Coding-Assistant-Tool 星数(近 10 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 141 --> 154
+    line [142, 143, 144, 147, 148, 149, 151, 152, 153, 153]
 ```
 
-2026-11-19 141 → 2026-12-18 153（+12）
+2026-11-20 142 → 2026-12-19 153（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `08cc358c8499` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b0244ba0bb6f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 315 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/TensorRT-Model-Connect) · [官网](https://nvidia.github.io/TensorRT-Model-Connect/) · 组织维护
 
-**将 HuggingFace 模型经 TensorRT 端到端部署的 C++ 参考实现集**
+**两命令将 PyTorch/HuggingFace 模型构建为 TensorRT 端到端推理 bundle**
 
-NVIDIA 维护的 TensorRT 之上的 AI 模型参考实现集合：从 Hugging Face 或本地 checkpoint 出发，用两条命令构建 TensorRT 引擎（无需中间 ONNX 导出），产出带版本的 .bundle 产物，同一 bundle 可供 Python 与 C++ 任务 API（文本生成、转录、图像/视频生成、分割、嵌入、预测）调用。由 agentic workflow 持续添加新模型支持。项目处于 Public Preview，自述为实验性、API 与范围可能变化，面向希望探索和评测广覆盖模型的开发者。
+NVIDIA 出品的 C++ AI 模型参考实现集合，构建于 TensorRT 之上。用户从支持的 Hugging Face 或本地 PyTorch checkpoint 出发，跳过中间 ONNX 导出步骤直接构建 TensorRT 引擎，产出版本化 .bundle 工件，可在 Python 构建环境与原生 C++ 任务 API（文本生成、转录、图像/视频生成、分割、嵌入、预测）间通用。由 agentic 工作流持续添加新模型支持。当前处于 Public Preview，API、范围与方向可能变化。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ NVIDIA 维护的 TensorRT 之上的 AI 模型参考实现集合：从 Hugging Fa
 
 ## 能力要点
 
-- 两条命令完成 PyTorch→TensorRT 端到端推理，跳过 ONNX 导出步骤
-- 同一 .bundle 产物供 Python-first 构建环境与原生 C++ 任务 API 共用
-- 由 agentic workflow 持续添加新模型支持，降低用户侧集成工作量
-- 提供模型族专属 builders、运行时流水线与验证契约作为定制蓝图
+- 两条命令从 HuggingFace 模型生成 TensorRT 推理 bundle，无需 ONNX 中间导出
+- 同一 bundle 可在 Python 与 C++ 任务 API 中使用
+- agentic 工作流持续接入新模型，提供私有模型教程指导编码 agent 完成部署
+- 模型家族自有的 builder、运行时流水线、辅助内核与验证契约可作修改蓝本
 
 ## 适用场景
 
-- 在 NVIDIA GPU 上快速探索和评测 TensorRT 支持的 HF 模型
-- 从 checkpoint 构建版本化 bundle 交给原生 C++ 应用调用
-- 参考模型族实现定制自己的 TensorRT 集成
+- 快速探索和评估模型在 TensorRT 上的覆盖范围
+- 将私有 PyTorch 模型部署为 TensorRT 端到端推理
+- 以 C++ 任务 API 集成文本生成、转录、分割等任务
+- 为添加新模型家族提供参考实现与定制蓝本
 
 ## 场景标签
 
@@ -37,21 +38,21 @@ NVIDIA 维护的 TensorRT 之上的 AI 模型参考实现集合：从 Hugging Fa
 
 ## 证据(README 行号)
 
-> L51: **TensorRT Model Connect is an extensive collection of AI Model reference implementations in C++, on top of NVIDIA 
-> L74: - Keep native TensorRT and optional TensorRT-RTX execution behind the same
+> L55: **TensorRT Model Connect is an extensive collection of AI Model reference implementations in C++, on top of NVIDIA 
+> L70: - Start from a supported Hugging Face or local checkpoint and build TensorRT
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/TensorRT-Model-Connect 星数(近 15 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 296 --> 314
-    line [297, 298, 299, 300, 301, 303, 305, 306, 307, 308, 309, 311, 312, 313, 313]
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-19"]
+    y-axis "stars" 296 --> 316
+    line [297, 298, 299, 300, 301, 303, 305, 306, 307, 308, 309, 311, 312, 313, 315]
 ```
 
-2026-11-19 297 → 2026-12-18 313（+16）
+2026-11-20 297 → 2026-12-19 315（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `d494d1d24e29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1081debd0c24` · [字段定义](../../DATASET.md)*

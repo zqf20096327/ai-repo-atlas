@@ -46,12 +46,12 @@ BioContextAI Registry 的一部分：把遵循 Claude Skills 格式（含 SKILL.
 ```mermaid
 xychart-beta
     title "biocontext-ai/skill-to-mcp 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-19 30 → 2026-12-18 30（+0）
+2026-11-20 30 → 2026-12-19 30（+0）
 
 
 ---

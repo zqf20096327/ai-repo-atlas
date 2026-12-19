@@ -41,6 +41,18 @@
 > L13: ModelGo model provider for DeepSeek Harness (dsh): adds ModelGo models to the DSH model picker. Install it, paste a
 > L95: - **Each model uses the protocol the site offers for it.** Claude models go to `/v1/messages`; other chat models go
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "modelgo/dsh-modelgo-provider 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `720933840259` · [字段定义](../../DATASET.md)*

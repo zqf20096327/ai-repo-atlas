@@ -1,10 +1,10 @@
 # nostrface/nostrface
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 个人维护
 
-**开放权重模型与数据集的去中心化发布、发现与种子分发层**
+**面向开源权重模型的抗审查发布与发现层（Nostr+BitTorrent）**
 
-面向开放权重 AI 模型与数据集的 Nostr 原生发现与协调层：通过签名的 NIP-35（kind 2003）事件发布和发现 BitTorrent 磁力链，文件传输由内置引擎承担（BEP-52 混合 v1+v2 种子，trackers+DHT，BEP-19/flat web seed 兜底），无中心索引、无遥测。提供 CLI 与 Node 工具（每条命令输出 JSON 供 agent 使用）、可自托管 relay、Torznab 端点、Web 客户端（含 Models/Datasets 分页筛选）与 swarm 健康度机制（kind 2005 scrape 事件，按 Web-of-Trust 标记 trusted/claimed），下载经 SHA-256 校验。
+基于 Nostr 与 BitTorrent 的开放权重模型/数据集发布与发现基础设施：发布方用签名的 NIP-35 kind-2003 事件公告 magnet 链接，文件经内置引擎以 BEP-52 v1+v2 混合种子点对点传输，回退到 BEP-19 或 flat web seed（可固定 Hugging Face revision）；下载按事件内 SHA-256 标签逐一校验。提供 CLI（nf publish/download/scrape 等，输出 JSON）、自动做种器、可自托管 relay 与网页客户端，支持种子健康信任模型（follow 名单区分 trusted/claimed）。无中心索引、无遥测。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- NIP-35 签名事件 + BEP-52 混合种子，无中心索引与遥测
-- CLI 所有命令输出 JSON，附带 Torznab 端点与 agent API
-- swarm 健康度事件（endangered/vulnerable/immortal），Web-of-Trust 信任过滤
-- SHA-256 下载校验与每文件哈希标签作为信任边界
+- NIP-35 kind-2003 签名事件承载模型/数据集元数据与 magnet
+- BEP-52 混合 v1+v2 种子，trackers+DHT 传输，web seed 回退
+- 下载按 SHA-256 逐文件校验，失败文件不参与做种
+- 种子健康 kind-2005 事件与 Web-of-Trust 信任模型
 
 ## 适用场景
 
-- 去中心化发布本地模型/数据集并附签名哈希
-- 按许可证、架构、量化等维度检索开放权重资源
-- 部署常驻 seeder 参与抢救濒危模型的 swarm
-- 通过 JSON CLI 或 Torznab 接入自动化 agent 流程
+- 发布本地或 Hugging Face 仓库的模型权重并生成签名公告
+- 在无中心索引的网络中发现与下载开源权重模型/数据集
+- 运行自动做种器救援濒危模型
+- 自托管 relay 与网页客户端浏览模型/数据集目录
 
 ## 场景标签
 
- · 领域:AI 基础设施/去中心化分发
+ · 领域:AI 基础设施/模型与数据集分发
 
 ## 证据(README 行号)
 
 > L17: A **Nostr-native, censorship-resistant discovery and coordination layer for
-> L18: open-weight AI models**. Publish and discover verified BitTorrent magnets via
-> L22: revisions) as fallback. No central indexer, no website, no telemetry — the
+> L23: network is the relay set you choose. Models **and datasets** are first-class.
+> L191: - `nf download <id> --revision <sha|≥7-char prefix>` picks the event for that
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nostrface/nostrface 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 13 --> 58
-    line [16, 39, 46, 55]
+    title "nostrface/nostrface 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 12 --> 62
+    line [16, 39, 46, 55, 58]
 ```
 
-2026-12-14 16 → 2026-12-18 55（+39）
+2026-12-14 16 → 2026-12-19 58（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e8ecc7c61be7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ed35832914ac` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ TraceRAG 是一款桌面端 RAG 工作平台，支持导入 PDF、DOCX、表格�
 > L3: **一款能追踪检索过程的 RAG 工作平台。** 支持导入文档、PDF、表格或图片，融合使用 Hybrid RAG 和 Advanced RAG 的部分思想，提供可配置的检索优化项。支持用户可视化追踪 RAG 检索过程。
 > L48: 打开「模型设置」，选择服务商，核对模型 ID 和 API Base URL，按需填写 API Key，点击「启用模型问答」。支持 OpenAI、DeepSeek、通义千问、Claude、Gemini、Ollama 和自定义兼容接口
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GroundhogKing/TraceRAG 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b4219d57b35b` · [字段定义](../../DATASET.md)*

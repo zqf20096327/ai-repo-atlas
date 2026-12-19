@@ -45,12 +45,12 @@ Say, Pi 是一款面向最终用户的浏览器扩展，为 Pi.ai、Claude.ai �
 ```mermaid
 xychart-beta
     title "Pedal-Intelligence/saypi-userscript 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-19 25 → 2026-12-18 25（+0）
+2026-11-20 25 → 2026-12-19 25（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L10: ### 🗺️ 小白场景实战手册：在哪些具体场景下怎么用 CoreGold？
 > L38: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 20 --> 28
+    line [21, 27]
+```
+
+2026-12-18 21 → 2026-12-19 27（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e525174cd8c3` · [字段定义](../../DATASET.md)*

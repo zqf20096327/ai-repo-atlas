@@ -44,13 +44,13 @@ Scrapy-LLM 是嵌入 Scrapy 的中间件：用语言模型从网页文本中抽�
 
 ```mermaid
 xychart-beta
-    title "Blacksuan19/scrapy-ai 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "Blacksuan19/scrapy-ai 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 42 --> 45
-    line [43, 44]
+    line [43, 44, 44]
 ```
 
-2026-11-19 43 → 2026-12-18 44（+1）
+2026-11-20 43 → 2026-12-19 44（+1）
 
 
 ---

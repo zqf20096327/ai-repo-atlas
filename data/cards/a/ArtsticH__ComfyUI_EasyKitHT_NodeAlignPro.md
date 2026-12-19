@@ -45,12 +45,12 @@ EasyKit-NodeAlign-Pro 是一款 ComfyUI 自定义节点插件，面向使用 Com
 ```mermaid
 xychart-beta
     title "ArtsticH/ComfyUI_EasyKitHT_NodeAlignPro 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-23", "2026-12-19"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-19 67 → 2026-12-18 68（+1）
+2026-11-20 67 → 2026-12-19 68（+1）
 
 
 ---

@@ -38,6 +38,18 @@ LangChain Academy 官方 Agent Evals 课程的配套代码，提供一个旅行�
 > L1: # LangChain Academy: Agent Evals
 > L3: This is the code for the LangChain Academy agent evals course. You'll evaluate a travel assistant, which is located 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "langchain-ai/lca-evals 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dfce19dd33a7` · [字段定义](../../DATASET.md)*

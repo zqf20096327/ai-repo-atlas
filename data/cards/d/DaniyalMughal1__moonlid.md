@@ -41,6 +41,18 @@
 > L16: Moonlid is a source-only alpha. You’ll need a Mac (macOS 14+), an iPhone (iOS 16.4+), a USB cable, Xcode 27.1 or la
 > L49: 3. Open the agent tray. **Manual Desktop** gives you direct control. Choose **Skydive** if you have it enabled in C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DaniyalMughal1/moonlid 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 27 --> 32
+    line [28, 31]
+```
+
+2026-12-18 28 → 2026-12-19 31（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a269471000e5` · [字段定义](../../DATASET.md)*

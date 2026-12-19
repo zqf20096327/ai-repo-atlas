@@ -1,10 +1,10 @@
 # pirateface/pirateface_cli
 
-⭐ 195 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
+⭐ 195 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
 
-**用 BitTorrent P2P 下载/做种 Hugging Face 模型的 CLI**
+**通过 BitTorrent P2P 下载 Hugging Face 模型的 CLI**
 
-Python 命令行工具，通过 BitTorrent 网络从 Pirate Face 种子网络下载 Hugging Face 模型，同时提供 HF hook：安装后 transformers、diffusers、hf download 等 HF 下载路径改为从 P2P 网络拉取，文件经 HF SHA-256 或 torrent piece hash 校验；不在网络中或对端停滞时回退到 HF 官方源。支持从 magnet/infohash 原始下载、流式构建种子（pf work）、断点续传、通过 BEP 44 在 DHT 上发布模型指针（pf keep）、离线索引镜像，并可对接 qBittorrent/Transmission。需 Python 3.12/3.13，基于 libtorrent。
+Python 编写的命令行工具，用 libtorrent 从 BitTorrent 网络下载 Hugging Face 模型：文件先对照 HF 的 SHA-256 指纹校验，离线时对照 torrent 分片哈希；模型不在 swarm 或对端停滞时回退到 Hugging Face 官方源。提供 hook 模式，使 transformers、diffusers、`hf download` 经由 swarm 拉取。支持断点续传、并行哈希、通过 DHT（BEP 44）发布模型指针使其在 HF 下架后仍可被找到，并可向 qBittorrent/Transmission 做种。需要 Python 3.12/3.13，依赖 Pirate Face 站点的磁力索引与账号 key。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Python 命令行工具，通过 BitTorrent 网络从 Pirate Face 种子网络下
 
 ## 能力要点
 
-- HF hook：transformers/diffusers/hf download 自动改走 P2P 网络并回退官方源
-- SHA-256 与 torrent piece hash 双重文件校验
-- pf keep 基于 DHT (BEP 44) 发布/解析模型指针，模型下架后仍可发现
-- pf work 流式做种，支持并行哈希与断点检查点
+- 经 HF SHA-256 或 torrent 分片哈希校验后写入 HF 缓存
+- hook 模式使 transformers/diffusers/hf download 从 swarm 拉取
+- pf keep 基于 DHT BEP 44 发布/解析模型指针，应对 HF 下架
+- 索引分片本地镜像，站点不可达时仍可下载已列模型
 
 ## 适用场景
 
-- 用 P2P 方式分发/下载大模型权重
-- 在 HF 访问受限时从种子网络获取模型
-- 为模型仓库建立可被他人发现的长期做种备份
+- 网络受限环境下以 P2P 方式获取大模型文件
+- 在训练脚本中让 transformers/diffusers 的下载走 swarm
+- 为模型做种，保证 HF 下架后仍可通过 repo id 找到副本
 
 ## 场景标签
 
- · 领域:模型分发/基础设施
+ · 领域:模型分发/P2P 基础设施
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
 > L19: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
-> L52: `pf keep` stores a pointer from a repo id to a torrent on the BitTorrent DHT (BEP 44), under a key anyone can deriv
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pirateface/pirateface_cli 星数(近 11 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 11 --> 197
-    line [26, 29, 31, 32, 35, 37, 40, 117, 160, 167, 182]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 211
+    line [29, 31, 32, 35, 37, 40, 117, 160, 167, 182, 195]
 ```
 
-2026-11-19 26 → 2026-12-18 182（+156）
+2026-11-20 29 → 2026-12-19 195（+166）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1d96edc78fc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b590fb03365f` · [字段定义](../../DATASET.md)*

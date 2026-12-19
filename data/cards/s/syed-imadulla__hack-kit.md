@@ -41,6 +41,18 @@
 > L20: So Hack Kit does what a good mentor would. It asks you the few questions that matter, writes everything down, and p
 > L135: Your idea goes into a short evidence pack. An AI prosecutor argues it won't work, a defender argues it will, and t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syed-imadulla/hack-kit 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `19e05e51249a` · [字段定义](../../DATASET.md)*

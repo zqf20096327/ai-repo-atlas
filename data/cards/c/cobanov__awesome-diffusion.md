@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cobanov/awesome-diffusion 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 218 --> 221
-    line [219, 220, 220]
+    title "cobanov/awesome-diffusion 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 219 --> 221
+    line [220, 220]
 ```
 
-2026-11-19 219 → 2026-12-18 220（+1）
+2026-11-20 220 → 2026-12-19 220（+0）
 
 
 ---

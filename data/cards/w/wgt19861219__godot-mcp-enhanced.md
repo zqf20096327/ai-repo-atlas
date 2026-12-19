@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/wgt19861219/godot-mcp-enhanced) · [官网](https://godotengine.org/asset-library/asset?user=wgt19861219) · 个人维护 · 中文 README
 
-**给 Godot 开发者的 MCP 工具层：让 AI 读写运行并验证游戏项目**
+**给 AI 客户端提供读写运行验证 Godot 项目的 MCP 工具层**
 
-面向 Godot 4.5–4.7 的 MCP server，通过 npx 提供命令行与 46 个工具（279 个 action），覆盖场景/脚本/UI/动画/物理/粒子/导航/音频/测试/导出等操作。三层架构：headless CLI、editor WebSocket、game bridge（TCP 连接运行中的游戏，读取运行时状态、输入模拟、录制回放与 frame-verify）。内置路径白名单、注入防御、sandbox、确认令牌等安全机制，以及 qa 确定性 playtest（playtest.seed RNG 锁定）与可玩模板、GIF 录制、网页导出等功能。仅限本地可信环境，不提供远程认证或加密。
+面向 Godot 4.5-4.7 的 MCP server，通过 46 个工具（279 个 action）覆盖场景/脚本/UI/动画/物理/音频/测试/导出等操作，接入 Claude Code、Cursor 等 15 个 MCP 客户端。采用 headless + editor + game bridge 三层架构，后者经 TCP 连接运行中的游戏做运行时状态读取、输入模拟与 frame-verify。内置路径白名单、注入防御、sandbox、确认令牌等安全机制，qa 套件支持 RNG 锁定的确定性 playtest。经 npm 分发，本地运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 46 个 MCP 工具 / 279 个 action，覆盖场景、脚本、测试、导出等操作
-- 三层架构：headless CLI + editor WebSocket + game bridge 运行时控制
-- qa 确定性 playtest：playtest.seed RNG 锁定 + fixed_delta + step_until
-- 安全体系：路径白名单、GDScript 注入防御、确认令牌、输出防伪
+- 三层架构：headless CLI / Editor WebSocket / Game Bridge（TCP 连运行中游戏）
+- 确定性 playtest：playtest.seed RNG 锁定 + fixed_delta + snapshot/restore
+- 安全体系：路径白名单 deny-by-default、GDScript 注入防御、危险操作确认令牌
+- editor 层写操作注册进 Godot 原生 undo 栈，可 Ctrl+Z 回退
 
 ## 适用场景
 
-- 用 Claude Code / Cursor 等 MCP 客户端生成并迭代 Godot 游戏项目
-- 对 AI 写的游戏跑确定性 playtest 与交付门禁验证
-- 录制游玩过程为 GIF demo 或导出网页版试玩
+- 用自然语言让 AI 建项目、写脚本并跑通验证，不打开 Godot 编辑器
+- 对 AI 生成的游戏跑确定性回归测试与交付门禁检查
+- 录制游玩过程生成 demo GIF 或导出网页版试玩链接
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L6: 给 AI(Claude Code、Cursor、CodeBuddy 等 MCP 客户端)一个能真正读、写、跑、验证 Godot 项目的
-> L8: (headless + editor + game bridge)+ 路径白名单 / 注入防御 / sandbox 安全体系。
-> L9: 赛道竞品普遍押注「生成」(authoring),本项目押注「验证」(verification)——QA 编排、回归 diff、操作审计与确定性 playtest 共同构成 **AI 游戏开发的持续验证管线**(CI for AI-a
+> L7: 工具层:46 个 MCP 工具(merged,共 279 个 action;完整清单见 capability-matrix)覆盖场景/脚本/UI/动画/物理/粒子/导航/音频/测试/导出/3D 参数化资产(asset:11 shap
+> L75: **下一步:接入 AI 客户端** — 上面所有能力都经 MCP 提供给 AI 使用。先到 **快速开始** 用一分钟完成配置(Claude Code / Cursor / ZCode / CodeBuddy 等 15 个客户端)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wgt19861219/godot-mcp-enhanced 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-18"]
-    y-axis "stars" 103 --> 110
-    line [104, 105, 106, 107, 108, 109, 108]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 104 --> 110
+    line [105, 106, 107, 108, 109, 108, 108]
 ```
 
-2026-11-19 104 → 2026-12-18 108（+4）
+2026-11-20 105 → 2026-12-19 108（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b25a49a13885` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c086e95747e0` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevRico003/youtube_summarizer 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 215 --> 218
-    line [216, 217, 217]
+    title "DevRico003/youtube_summarizer 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 216 --> 218
+    line [217, 217]
 ```
 
-2026-11-19 216 → 2026-12-18 217（+1）
+2026-11-20 217 → 2026-12-19 217（+0）
 
 
 ---

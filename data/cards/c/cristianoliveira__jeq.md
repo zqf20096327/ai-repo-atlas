@@ -44,13 +44,13 @@ jeq 是一个可管道组合的命令行工具，让脚本与 Agent 在终端中
 
 ```mermaid
 xychart-beta
-    title "cristianoliveira/jeq 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-18"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "cristianoliveira/jeq 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-02 9 → 2026-12-18 10（+1）
+2026-11-06 10 → 2026-12-19 10（+0）
 
 
 ---

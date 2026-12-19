@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GarethRichards/Machine-Learning-CPP 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 129 --> 131
     line [130, 130]
 ```
 
-2026-11-19 130 → 2026-12-18 130（+0）
+2026-11-20 130 → 2026-12-19 130（+0）
 
 
 ---

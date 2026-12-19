@@ -46,12 +46,12 @@ Spirit-LoRA-Forge 是一个 LoRA 微调训练工具包，前身概念为 spirit-
 ```mermaid
 xychart-beta
     title "R0650N/spirit-flux-refiner 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-19 55 → 2026-12-18 55（+0）
+2026-11-20 55 → 2026-12-19 55（+0）
 
 
 ---

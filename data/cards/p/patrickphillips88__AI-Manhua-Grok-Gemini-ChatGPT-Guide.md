@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
-    y-axis "stars" 3 --> 8
-    line [4, 7]
+    title "patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 11
+    line [4, 7, 10]
 ```
 
-2026-12-16 4 → 2026-12-18 7（+3）
+2026-12-16 4 → 2026-12-19 10（+6）
 
 
 ---

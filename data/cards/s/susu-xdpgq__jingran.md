@@ -42,6 +42,18 @@
 > L21: - **要有一个 AI 来整理**，两种选一种：复制给已经连上的 AI 助手来做；或者填自己的 API Key，默认用 DeepSeek，费用从你自己的账号扣，半小时的会一次大约 0.1～0.2 元，等一两分钟。
 > L58: Claude Code、Codex、Cursor、Claude 桌面版等支持 MCP 的 AI 助手都能直接连上「井然」，帮你：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "susu-xdpgq/jingran 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `02e072d6fe1a` · [字段定义](../../DATASET.md)*

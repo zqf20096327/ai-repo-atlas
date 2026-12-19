@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "5agado/data-science-learning 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 446 --> 450
-    line [449, 447, 447]
+    title "5agado/data-science-learning 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 446 --> 448
+    line [447, 447]
 ```
 
-2026-11-19 449 → 2026-12-18 447（-2）
+2026-11-20 447 → 2026-12-19 447（+0）
 
 
 ---

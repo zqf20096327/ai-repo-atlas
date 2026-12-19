@@ -41,6 +41,18 @@
 > L10: This paper is widely known for a famous video clip, which surpasses human's playing by a large gap. The paper uses 
 > L14: * Employed ***TensorFlow 2*** with performance optimization
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jihoonkr/Human-level-control-through-deep-reinforcement-learning 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-18 58 → 2026-12-19 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b90a0c47fa46` · [字段定义](../../DATASET.md)*

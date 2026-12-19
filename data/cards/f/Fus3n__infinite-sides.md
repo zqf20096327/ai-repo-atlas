@@ -39,6 +39,18 @@
 > L3: Infinite Craft but in pyside6 and in your computer using local LLM with ollama and also has a dark mode.
 > L22: Make sure you have ollama set up already and have atleast one model, currently infinite-sides uses llama2, all the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fus3n/infinite-sides 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-18 32 → 2026-12-19 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `83dfa53ebe50` · [字段定义](../../DATASET.md)*

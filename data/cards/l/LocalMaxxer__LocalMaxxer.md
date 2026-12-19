@@ -42,6 +42,18 @@
 > L138: Qwen 4 has 35 billion parameters, but each token only needs about 3 billion of them. LocalMaxxer keeps the parts y
 > L160: On top of the engine, it's a complete desktop app, with agent tools, scheduled jobs, offline voice typing and an e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LocalMaxxer/LocalMaxxer 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-18 4 → 2026-12-19 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3ded9daefb46` · [字段定义](../../DATASET.md)*

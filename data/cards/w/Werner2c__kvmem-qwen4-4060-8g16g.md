@@ -41,6 +41,18 @@
 > L6: > 本仓库**不包含** KVMem 完整运行包（约 1.37 GB）、第三方二进制或模型权重；只包含**对 KVMem 的修改文件、补丁、三档启动模板，以及完整调优资料**。完整引擎请从 KVMem 官方 Release 获取，再
 > L81: 1. 从 KVMem v0.20.poly2 Release 下载 Windows x64 NVIDIA 包（文件名 `kvmem-v0.20.poly2-windows-x64-nvidia-gtx10-16-rtx20-30-
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Werner2c/kvmem-qwen4-4060-8g16g 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `851bf934c1ab` · [字段定义](../../DATASET.md)*

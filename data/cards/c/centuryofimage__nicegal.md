@@ -45,13 +45,13 @@ Electron 桌面图库应用，浏览本地照片与视频，支持三种手机�
 
 ```mermaid
 xychart-beta
-    title "centuryofimage/nicegal 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "centuryofimage/nicegal 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-19 16 → 2026-12-18 17（+1）
+2026-11-20 16 → 2026-12-19 17（+1）
 
 
 ---

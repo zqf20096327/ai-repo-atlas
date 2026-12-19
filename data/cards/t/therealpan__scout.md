@@ -40,6 +40,18 @@
 > L7: Scout builds lists of companies from a conversation. You write what you need ("coffee importers in Norway", "pharmac
 > L19: 1. **Understands the request.** A small language model (through OpenRouter) turns the sentence into structured crit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "therealpan/scout 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-18 5 → 2026-12-19 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e0e8a975e0c6` · [字段定义](../../DATASET.md)*

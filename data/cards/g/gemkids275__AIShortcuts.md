@@ -46,12 +46,12 @@ WritingTools 的 fork，由个人维护。在 macOS/Windows/Linux 上运行：�
 ```mermaid
 xychart-beta
     title "gemkids275/AIShortcuts 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-19"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-19 14 → 2026-12-18 15（+1）
+2026-11-20 14 → 2026-12-19 15（+1）
 
 
 ---

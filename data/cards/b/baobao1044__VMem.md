@@ -40,6 +40,18 @@
 > L21:  Pure Rust 27 Crates 0 Dependencies
 > L32: **Version / Phiên bản:** **`v5.5.0` (`main`: `v5.5.2` + `Resonant-ColSlab v7`)** — **27 Pure-`std` & `#![no_std]` R
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baobao1044/VMem 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `fdf10faf9e3c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 133 · Swift · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SyntheticAutonomicMind/SAM) · 个人维护
 
-**给非开发者的本地优先 macOS AI 助手：文档问答/研究/图像/语音**
+**面向非开发者的 macOS 本地 AI 助手：文档问答、语音控制与任务执行**
 
-原生 macOS 桌面应用，面向非技术用户，提供文档问答（PDF/Word/Excel）、联网购物与旅游研究、经 ALICE 的文生图、语音唤醒与语音识别、个性化人格、本地历史语义搜索与文件管理。模型接入采取本地与云端双路径：MLX 或 llama.cpp 本地推理保证数据不出机，也可切换 OpenAI/Gemini/DeepSeek 等云服务商，会话中可随时切换。Homebrew 安装，需 macOS 14+。
+原生 macOS 应用，为非开发者设计，支持语音唤醒（"Hey SAM"）、PDF/Word/Excel 文档问答、在线比价研究、邮件与报告撰写、计算与单位换算、文件语音管理等。核心机制：本地模型（MLX/llama.cpp）保证数据不出机，亦可切换 OpenAI、Gemini、DeepSeek 等云服务商，支持对话中途切换 provider；对话本地存储、API 密钥存于 Keychain、无遥测。通过 Homebrew 安装，需 macOS 14+。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 本地 MLX / llama.cpp 推理，数据保留在 Mac 上，零遥测
-- 同一会话中切换云/本地多个 OpenAI 兼容服务商
-- "Hey SAM" 语音唤醒与离线语音识别/合成
-- 文档问答、LoRA 适配器与自定义模型训练
+- 本地运行 MLX/llama.cpp 模型，数据留在 Mac 上
+- 多 AI provider 接入并支持对话中途切换
+- "Hey SAM" 语音唤醒与语音识别/合成，可离线工作
+- 通过 ALICE 生成图像，支持 CivitAI/HuggingFace 模型与 LoRA 适配器
 
 ## 适用场景
 
-- 上传 PDF 或表格文件后用自然语言提问
-- 在一个对话里跨 Amazon/Walmart/eBay 做购物调研
-- 在离线环境下用语音与本地模型完成写作辅助
+- 不上传文档到云端的前提下在本地问答 PDF 与 Office 文档
+- 在一次对话里跨 Amazon/Walmart/eBay 研究想买的商品
+- 语音免手操作文件与任务管理
+- 用自己的文档微调训练专属模型
 
 ## 场景标签
 
-`AI 助手` `文档问答` `图像生成` `语音 Agent` · 领域:对话与助手
+`AI 助手` `文档问答` `图像生成` `微调` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A native macOS AI assistant that remembers, gets work done, and keeps your data on your Mac.**
 > L15: SAM is a native macOS app for people who aren't developers. Say "Hey SAM" to go hands-free. Upload a PDF and ask qu
-> L17: **Your data stays on your Mac.** Run local models with MLX or llama.cpp and nothing leaves your machine. Switch to 
+> L70:  Choose from local models (MLX, llama.cpp) or cloud providers (OpenAI, GitHub Copilot, Google Gemini, DeepSeek, Min
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SyntheticAutonomicMind/SAM 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-19"]
     y-axis "stars" 132 --> 135
     line [134, 133, 133]
 ```
 
-2026-11-19 134 → 2026-12-18 133（-1）
+2026-11-20 134 → 2026-12-19 133（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c60fe3efaf27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2adb99dc69c1` · [字段定义](../../DATASET.md)*

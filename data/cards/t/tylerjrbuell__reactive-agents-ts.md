@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tylerjrbuell/reactive-agents-ts 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-09", "2026-12-18"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    title "tylerjrbuell/reactive-agents-ts 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-09", "2026-12-19"]
+    y-axis "stars" 32 --> 35
+    line [33, 34, 34]
 ```
 
-2026-11-19 32 → 2026-12-18 34（+2）
+2026-11-20 33 → 2026-12-19 34（+1）
 
 
 ---

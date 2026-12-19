@@ -2,9 +2,9 @@
 
 ⭐ 168 · Python · 推送 2026-12-18 · [GitHub](https://github.com/yeasy/harness_engineering_guide) · [官网](https://yeasy.gitbook.io/harness_engineering_guide) · 个人维护 · 中文 README
 
-**面向工程师的智能体 Harness 工程开源书籍**
+**讲解 Agent Harness 工程原理并用 Python 实现 MiniHarness 的图书**
 
-一本开源电子书，讲解如何设计智能体的运行时、工具、记忆与安全等工程基础设施，并用 Python 逐步实现贯穿全书的实战项目 MiniHarness。面向具备 AI Agent 基础的工程师、架构师和技术决策者，跟做示例需要 Python 经验。全书按基础、核心子系统、工程实践、安全与评估四部分组织，以 Codex、Claude Code、OpenClaw 三个系统作为参考案例。提供在线阅读、GitBook 与 PDF 版本，仓库支持 mdPress 本地预览，采用 CC BY-NC-SA 4.0 许可证。
+一本开源图书，主题为智能体的 Harness 工程基础设施：运行时引擎、工具层、记忆子系统、编排引擎、安全体系与可观测性。全书以 Python 实战项目 MiniHarness 贯穿，每章逐步添加子系统，读者最终得到可运行的 Harness。面向具备 AI Agent 基础与 Python 经验的工程师、架构师和技术决策者，按角色提供选读路径。以三个生产级系统（Codex、Claude Code、OpenClaw）为参考案例比较设计取舍。内容为在线阅读与 PDF，采用 CC BY-NC-SA 4.0 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 贯穿全书的 Python 实战项目 MiniHarness，逐章实现运行时、工具层、记忆、编排等子系统
-- 以 Codex、Claude Code、OpenClaw 三大参考系统对比 Harness 设计取舍
-- 提供在线阅读、GitBook 与 PDF 多种阅读形态，附角色选读路线
-- 支持 mdPress 本地预览与 GitHub 协作勘误
+- 实战项目 MiniHarness 用 Python 从零实现完整 Agent Harness
+- 涵盖运行时、工具、记忆、输出治理、编排、MCP、安全与评估 14 章内容
+- 比较 Codex、Claude Code、OpenClaw 三种 Harness 范式的架构特征
+- 提供 mdPress 本地预览，支持 GitHub 在线阅读与 PDF 发布
 
 ## 适用场景
 
-- 系统学习智能体运行时、工具、记忆与安全机制的工程设计
-- 跟做 MiniHarness 从零构建一个可运行的 Agent Harness
-- 为生产级智能体项目的可靠性、安全与评估方案寻找参考
-- 按岗位角色选读平台工程、架构或决策相关章节
+- 系统学习如何设计与构建驱动智能体的工程基础设施
+- 跟做 MiniHarness 掌握运行时、工具调用与记忆子系统的实现
+- 按平台工程师、架构师等角色选读对应章节内容
+- 了解 Codex、Claude Code、OpenClaw 的 Harness 设计差异
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`Agent 框架` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: # 智能体 Harness 工程指南
 > L3: 设计智能体的运行时、工具、记忆与安全机制，并用 Python 逐步实现 MiniHarness。
-> L25: 本书面向具备 AI Agent 基础的工程师、架构师和技术决策者。跟做 MiniHarness 需要 Python 编程经验。
+> L49: 全书贯穿一个从零构建的实战项目 **MiniHarness**：一个最小但完整的 Agent Harness 系统，使用 **Python** 实现。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yeasy/harness_engineering_guide 星数(近 10 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 157 --> 168
-    line [158, 159, 160, 161, 162, 163, 164, 165, 166, 167]
+    title "yeasy/harness_engineering_guide 星数(近 11 点)"
+    x-axis ["2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 157 --> 169
+    line [158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168]
 ```
 
-2026-11-19 158 → 2026-12-18 167（+9）
+2026-11-20 158 → 2026-12-19 168（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `15ef29883f87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `84b69e5a0021` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bimobudimantoro/Local-LLM-on-your-phone 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "Bimobudimantoro/Local-LLM-on-your-phone 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-12-17 5 → 2026-12-18 7（+2）
+2026-12-17 5 → 2026-12-19 7（+2）
 
 
 ---

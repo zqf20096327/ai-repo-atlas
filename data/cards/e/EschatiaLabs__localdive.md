@@ -2,9 +2,9 @@
 
 ⭐ 419 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/EschatiaLabs/localdive) · [官网](https://localdive.mertkayacs.com) · 组织维护
 
-**全本地语音操控电脑的开源助手，可完全离线运行**
+**给终端用户的本地语音桌面助手：听指令并操作电脑**
 
-localdive 是一款运行在用户本机的语音+GUI 自动化助手，覆盖 macOS/Windows/Linux。由四个可替换的本地部件组成：语音（VoxCPM 或 sherpa-onnx/Kokoro/Piper/Moonshine）、屏幕点击定位模型 Deixis、决策模型（单次前向传播读取首 token logprobs 选动作）、可选语言模型。提供 Do 与 Show me 两种模式、置信度低于阈值时回询用户、风险操作确认、--dry-run 与 JSONL 动作记录等安全机制，并以 MCP server 形式向其他 agent 暴露屏幕/输入/语音工具。Apache-2.0 许可，无遥测。
+本地方案：语音或文字下达任务后，通过决策模型每步在候选动作中打分（读取首 token logprobs），配合屏幕截取、无障碍树与视觉定位模型完成点击、输入、滚动、打开应用等操作；支持 Do 模式执行与 Show me 模式仅指路，语音环节由 VoxCPM/sherpa-onnx 等本地组件承担，语言模型可选。默认经 Ollama 运行模型，作为 MCP server 可被 Claude、Cursor、Codex 等 MCP 客户端调用。Apache-2.0，支持 macOS/Windows/Linux，Linux 限 X11。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ localdive 是一款运行在用户本机的语音+GUI 自动化助手，覆盖 m
 
 ## 能力要点
 
-- 决策模型以单次前向传播+首 token logprobs 选择动作，低于置信度阈值时询问用户
-- 四个本地部件均可替换，可只用 Deixis+决策模型从 CLI/MCP 调用
-- MCP server 向 Claude Desktop/Cursor/Codex 等 agent 暴露屏幕、输入与语音工具
-- 支持 OpenAI 兼容端点接入自定义模型，无遥测、无账户
+- 决策模型单次前向打分选动作，低于置信度阈值时询问用户
+- 本地运行：截图、音频与提示留在本机，无遥测无账号
+- 内置 MCP server，向其他 agent 开放屏幕、输入与语音工具
+- 安全机制：风险动作需确认、--dry-run 预演、JSONL 动作记录
 
 ## 适用场景
 
-- 语音指令让电脑执行打开网页、点按、输入等桌面操作
-- 让 AI 指出并解释界面上某控件的位置（Show me 模式）
-- 把本机屏幕与输入能力作为 MCP 工具接入自己的 agent
-- 离线环境下使用语音助手而数据不出本机
+- 不联网或不想订阅云服务，用本地模型语音操控电脑
+- 让助手帮我打开应用、点击界面完成任务
+- 把屏幕与输入操作作为 MCP 工具挂给我的 agent
+- 只要指路不动手：让它在界面上圈出下一步操作的位置
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7:  Talk to your computer. It listens, answers and does the task, with local models on your own machine.
-> L229: For each action, localdive captures the screen and reads the OS accessibility tree. The decision model scores a sh
-> L240: |Price|Free, Apache-2.0|Pro plans at $100 or $500 per month; Business Premium users are also eligible|
+> L7:  Talk to your computer and it does the task. localdive listens, answers, points and clicks with models that run on y
+> L167: - **Decision loop** picks each action with one forward pass and a probability. The optional brain writes replies, 
+> L206: For each action, localdive captures the screen and reads the OS accessibility tree. The decision model scores a sh
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EschatiaLabs/localdive 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 76 --> 415
-    line [104, 228, 387]
+    title "EschatiaLabs/localdive 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 73 --> 450
+    line [104, 228, 387, 419]
 ```
 
-2026-12-16 104 → 2026-12-18 387（+283）
+2026-12-16 104 → 2026-12-19 419（+315）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fcef9920c6a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0d0a4291a103` · [字段定义](../../DATASET.md)*

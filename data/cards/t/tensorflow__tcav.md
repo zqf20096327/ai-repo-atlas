@@ -44,13 +44,13 @@ TensorFlow 团队的 TCAV（Testing with Concept Activation Vectors）实现：�
 
 ```mermaid
 xychart-beta
-    title "tensorflow/tcav 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-12-18"]
+    title "tensorflow/tcav 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-25", "2026-12-19"]
     y-axis "stars" 652 --> 655
-    line [654, 653, 654, 654]
+    line [653, 654, 654]
 ```
 
-2026-11-19 654 → 2026-12-18 654（+0）
+2026-11-20 653 → 2026-12-19 654（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L27: `GuardedToolRunner` ties the tool-side pieces into one path: **permission check → approval gate → idempotent execut
 > L65: - implement `LlmClient` with Spring AI, LangChain4j or the provider SDK
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raghavsharmatech-rgb/java-agent-guardrails 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-18 7 → 2026-12-19 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a1388867ab3c` · [字段定义](../../DATASET.md)*

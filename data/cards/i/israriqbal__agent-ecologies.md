@@ -46,12 +46,12 @@ Agent-Worlds 是一个基于 FastAPI 与 Model Context Protocol (MCP) 的多智�
 ```mermaid
 xychart-beta
     title "israriqbal/agent-ecologies 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-19"]
     y-axis "stars" 120 --> 123
     line [121, 122, 122]
 ```
 
-2026-11-19 121 → 2026-12-18 122（+1）
+2026-11-20 121 → 2026-12-19 122（+1）
 
 
 ---

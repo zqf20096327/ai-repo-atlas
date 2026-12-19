@@ -41,6 +41,18 @@
 > L8: 对于平时在 **AWS、Google Cloud、Oracle Cloud、DigitalOcean、Cloudflare** 上租用服务器或 GPU 节点的开发者而言，弹性按量计费既方便又危险——很多国内信用卡在海外云厂商绑卡容易
 > L33: 访问 **CoreGold 官方平台**：https://app.coregold.io/signup?invite_code=ADvlj9b，使用常用邮箱注册并登录后台。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 18
+    line [11, 17]
+```
+
+2026-12-18 11 → 2026-12-19 17（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `49d7ea432bf0` · [字段定义](../../DATASET.md)*

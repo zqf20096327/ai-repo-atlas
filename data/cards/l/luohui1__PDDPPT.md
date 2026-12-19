@@ -42,6 +42,18 @@
 > L119: ## 🤖 AI Agent Skill 与 MCP 接入
 > L143: 在支持 MCP（Model Context Protocol）的客户端配置文件中加入以下 `stdio` 服务，即可直接暴露 `openppt_assemble`、`openppt_rewrite`、`openppt_build
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luohui1/PDDPPT 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-18 3 → 2026-12-19 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8d9a40dd0da1` · [字段定义](../../DATASET.md)*

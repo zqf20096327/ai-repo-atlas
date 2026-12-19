@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rokoss21/facet-compiler 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 130 --> 139
-    line [138, 131, 131]
+    title "rokoss21/facet-compiler 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
 ```
 
-2026-11-19 138 → 2026-12-18 131（-7）
+2026-11-20 131 → 2026-12-19 131（+0）
 
 
 ---

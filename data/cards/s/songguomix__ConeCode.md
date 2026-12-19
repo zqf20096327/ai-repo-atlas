@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "songguomix/ConeCode 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 32 --> 41
-    line [33, 40]
+    title "songguomix/ConeCode 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 32 --> 42
+    line [33, 40, 41]
 ```
 
-2026-11-19 33 → 2026-12-18 40（+7）
+2026-11-20 33 → 2026-12-19 41（+8）
 
 
 ---

@@ -44,13 +44,13 @@ DeepSeek Harness（>=0.2.2-rc.3）的数据库插件：统一管理 SQLite/MySQL
 
 ```mermaid
 xychart-beta
-    title "STARDUSTLC666/dsh-sql 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-18"]
+    title "STARDUSTLC666/dsh-sql 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-19"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-25 10 → 2026-12-18 11（+1）
+2026-11-25 10 → 2026-12-19 11（+1）
 
 
 ---

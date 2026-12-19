@@ -40,6 +40,18 @@
 > L3: **Local-first debugging assistant and learning platform.** Traceback ingests application error logs, parses and grou
 > L38: - **Analyze with local AI** (Qwen4 via PolyStrata), structured around six questions: *what happened, where, why, ho
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShervinBabaei2007/Traceback 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-18 6 → 2026-12-19 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e1ac6898e0b3` · [字段定义](../../DATASET.md)*

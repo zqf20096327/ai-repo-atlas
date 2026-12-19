@@ -2,15 +2,15 @@
 
 ⭐ 193 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
-**文档转 Markdown/JSON 的 Rust 引擎，供 LLM 与 RAG 使用**
+**给 RAG/LLM 管线的 Rust 文档转换工具：PDF/Office/音频转 Markdown**
 
-IBM docling 的 Rust 移植：单个静态二进制将 PDF、Office、HTML、扫描件、音视频转换为 Markdown、docling JSON、RAG chunks 等输出，内置布局分析、TableFormer 与 OCR 的 ONNX 模型（合计不足 1 GB），无 Python/PyTorch 依赖。提供 CLI、Rust/Python/Node/C 等多语言绑定、HTTP 服务、wasm 浏览器版与 MCP server；PDF/Office/HTML 转换是 Python 版的直接移植，输出 byte-for-byte 一致。
+Python docling 的 Rust 移植，从单个静态二进制将 PDF、Office、HTML、扫描件、音视频等文档转换为 Markdown、docling JSON、文本、LaTeX、RAG chunks 等格式，输出与 Python docling 字节级一致，无 Python/PyTorch 依赖。提供 CLI、HTTP 服务、Rust/Python/Node/wasm/C FFI 等多语言接口，并内置 MCP 服务器与 LangChain/AutoGen/Microsoft Agent Framework 集成。PDF/图像/音频转换需下载 ONNX 模型（布局、OCR、TableFormer、Whisper，合计不到 1 GB）；视频帧采样为可选功能，依赖系统 ffmpeg。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,40 @@ IBM docling 的 Rust 移植：单个静态二进制将 PDF、Office、HTML、扫
 
 ## 能力要点
 
-- 单二进制运行 docling 同款模型，输出 byte-for-byte 一致
-- CLI、Python/Node/Rust 绑定、HTTP 服务、wasm 浏览器版多形态分发
-- MCP server 供 Claude Desktop/Cursor 等调用文档转换工具
-- LangChain/AutoGen/Microsoft Agent Framework 集成扩展包
+- 单静态二进制，支持 Linux x64/arm64/s390x、macOS、Windows 预编译与 wasm 浏览器端运行
+- 内置 MCP 服务器（docling-rs mcp），可接入 Claude Desktop、Claude Code、Cursor、VS Code
+- 兼容 MarkItDown、Marker、MinerU 的导入 API，换 import 即迁移
+- 提供 docling-serve 兼容服务器，Open WebUI/n8n/Dify/LangChain 客户端可直接对接
 
 ## 适用场景
 
-- 为 RAG 管线批量解析 PDF/Office 文档为 chunks
-- 本地离线 OCR 与表格识别后导出 Markdown
-- 给 AI agent 提供文档转换的 MCP 工具
-- 在浏览器端完成隐私文档转换（数据不出本机）
+- 为 RAG 管线批量转换企业文档库为分块文本
+- 通过 MCP 让编码助手直接读取本地 PDF/Office 文档
+- 在浏览器本地（wasm）离线转换文档，数据不出设备
+- 替换 Python docling 部署，改用单二进制或容器服务
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`RAG` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L16: **docling.rs** converts documents — PDF, Office, HTML, scans, audio — into
-> L25: match. docling.rs runs the same models from a single binary: PDF 4.3× faster
-> L140: - **AI agents (MCP):** `docling-rs mcp` gives Claude Desktop, Claude Code,
+> L17: Markdown, docling JSON and the other shapes an LLM or a RAG pipeline can
+> L135: - **A drop-in server for docling-serve:** Open WebUI uses it as its Docling
+> L144: - **LangChain:** `pip install "docling-rs[langchain]"` — langchain-docling's
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "docling-project/docling.rs 星数(近 21 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 137 --> 194
-    line [141, 142, 143, 145, 148, 149, 152, 155, 156, 157, 162, 169, 171, 173, 177, 180, 184, 185, 187, 188, 190]
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 137 --> 198
+    line [142, 143, 145, 148, 149, 152, 155, 156, 157, 162, 169, 171, 173, 177, 180, 184, 185, 187, 188, 190, 193]
 ```
 
-2026-11-19 141 → 2026-12-18 190（+49）
+2026-11-20 142 → 2026-12-19 193（+51）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fcf7b641936e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `029a403e9cf0` · [字段定义](../../DATASET.md)*

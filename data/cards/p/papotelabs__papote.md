@@ -41,6 +41,18 @@
 > L34: It puts the AI chat as a first class citizen, and gives AI all the tools it needs to work fast and cheap. Just ask 
 > L41: - **Backbone and plugins.** Papote provides the app shell, conversations and agents, providers, notifications, usag
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "papotelabs/papote 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a15a96910bba` · [字段定义](../../DATASET.md)*

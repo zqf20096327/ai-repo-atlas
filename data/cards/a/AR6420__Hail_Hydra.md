@@ -46,13 +46,13 @@ Hail Hydra 是面向 Claude Code、Gemini CLI、Codex CLI 和 GitHub Copilot CLI
 
 ```mermaid
 xychart-beta
-    title "AR6420/Hail_Hydra 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-09", "2026-12-18"]
+    title "AR6420/Hail_Hydra 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-09", "2026-12-18", "2026-12-19"]
     y-axis "stars" 51 --> 55
-    line [52, 53, 54]
+    line [52, 53, 54, 54]
 ```
 
-2026-11-19 52 → 2026-12-18 54（+2）
+2026-11-20 52 → 2026-12-19 54（+2）
 
 
 ---

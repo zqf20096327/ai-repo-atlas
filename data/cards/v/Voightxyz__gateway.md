@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Voightxyz/gateway 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-18"]
+    title "Voightxyz/gateway 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-18", "2026-12-19"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-06 6 → 2026-12-18 7（+1）
+2026-12-06 6 → 2026-12-19 7（+1）
 
 
 ---

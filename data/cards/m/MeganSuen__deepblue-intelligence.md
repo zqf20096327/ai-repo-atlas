@@ -42,6 +42,18 @@
 > L66: Start with a question or quote an intelligence item and follow up about the same event. Standard mode suits focused
 > L113: - **Separate knowledge, assessment and decisions.** A read-only adapter uses the independent knowledge base’s Pyth
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MeganSuen/deepblue-intelligence 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `860587b4acd9` · [字段定义](../../DATASET.md)*

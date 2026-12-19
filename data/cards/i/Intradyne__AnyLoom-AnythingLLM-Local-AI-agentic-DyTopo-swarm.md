@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-18"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 12, 12]
+    title "Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-11-29", "2026-12-19"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 12, 12]
 ```
 
-2026-11-19 11 → 2026-12-18 12（+1）
+2026-11-20 12 → 2026-12-19 12（+0）
 
 
 ---

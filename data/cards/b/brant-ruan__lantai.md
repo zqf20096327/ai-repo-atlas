@@ -45,13 +45,13 @@ macOS 桌面应用（Rust + Tauri），读取本机 Claude Code、Codex CLI、An
 
 ```mermaid
 xychart-beta
-    title "brant-ruan/lantai 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-18"]
+    title "brant-ruan/lantai 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-18", "2026-12-19"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-12-09 8 → 2026-12-18 9（+1）
+2026-12-09 8 → 2026-12-19 9（+1）
 
 
 ---

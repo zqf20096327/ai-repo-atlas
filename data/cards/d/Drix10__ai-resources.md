@@ -2,9 +2,9 @@
 
 ⭐ 141 · JavaScript · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
 
-**面向 AI 从业者的 10 万+ 条 AI 资讯简报存档，41 类可检索**
+**为开发者/AI 用户提供可检索的 AI 新闻简报档案库**
 
-一个开放 AI 新闻存档：每日流水线读取人工挑选的 X 列表，为 41 个类别各写入一条简短简报，并通过事实门（fact gate）核对数字、版本与名称是否来自原帖，被拒简报不予收录。自 2024 年 11 月起累积 100,000+ 条带日期简报，纯 Markdown，CC BY 4.0 许可。提供 npm 上的 MCP 服务器（search_briefings 等 6 个工具）、Agent Skill、JSON API、llms.txt、RSS 及 Hugging Face 数据集，供 Claude Code、Cursor、VS Code 等 agent 客户端接入。流水线与博客代码在本仓库内以 MIT 许可开源。
+每日从人工挑选的 X 列表抓取，按 41 个类别生成简报，经事实门校验数字、版本与名称后以 Markdown 提交，累计 100,000+ 条（2024 年 11 月起）。提供 MCP 服务器（search_briefings 等六个工具）与 Agent Skill 供 Claude、Cursor、VS Code 等客户端检索，也可 git clone 用于 RAG、评测或离线索引，另有博客、RSS、JSON API 与 Hugging Face 数据集。限制：旧简报无来源链接，机器生成内容可能有误。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 100,000+ 条带日期简报，41 个类别，纯 Markdown，CC BY 4.0
-- 事实门机制：数字/版本/名称不在原帖中的草稿被退回
-- MCP 服务器提供 6 个检索工具，结果末尾附来源链接保持可引用
-- SIGNALS.md 每日统计哪些名字的覆盖率高于常态
+- 100,000+ 条简报覆盖 41 个类别，CC BY 4.0 许可
+- 事实门机制拒收数字/版本/名称与来源不符的简报
+- MCP 服务器提供 search_briefings/latest/trending 等六个检索工具
+- 流水线与博客代码 MIT 许可，可用自己的列表自行运行
 
 ## 适用场景
 
-- 让 agent 客户端检索某公司/实验室近期发布了什么
-- 取整个存档做 RAG、评测或离线索引
-- 按主题订阅 RSS 跟踪单一类别的 AI 动态
+- 让 AI 代理检索某个模型或公司本周发布了什么并附来源引用
+- git clone 全量档案用于 RAG、评测或离线索引
+- 按类别订阅 RSS 追踪某主题的 AI 动态
+- 查看 SIGNALS.md 了解本周高频出现的名称
 
 ## 场景标签
 
@@ -39,19 +40,20 @@
 
 > L14: An open archive of AI news. A pipeline reads hand-picked X lists for 41 categories every day, writes one short brie
 > L42:  An agent with the ai-resources MCP server answers what shipped with Nano Banana 3 this week: one search_briefings 
+> L48: |MCP tool|What it does|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Drix10/ai-resources 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18"]
-    y-axis "stars" 132 --> 140
-    line [133, 134, 135, 136, 138, 139, 139]
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-19"]
+    y-axis "stars" 132 --> 142
+    line [133, 134, 135, 136, 138, 139, 141]
 ```
 
-2026-11-19 133 → 2026-12-18 139（+6）
+2026-11-20 133 → 2026-12-19 141（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ff4121c5e989` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8e51afb5f212` · [字段定义](../../DATASET.md)*

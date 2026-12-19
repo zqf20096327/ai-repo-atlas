@@ -42,6 +42,18 @@ Aana SDK 是一个用于构建多模态应用的 Python 框架，基于 Ray 分�
 > L17: - **Scalability**: Aana is designed to be scalable. It is built on top of Ray, a distributed computing framework, a
 > L55:  - Aana SDK has integrations with various machine learning models and libraries: Whisper, vLLM, Hugging Face Transf
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dropbox/aana_sdk 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 56 --> 58
+    line [57, 57]
+```
+
+2026-12-18 57 → 2026-12-19 57（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4c822a60d859` · [字段定义](../../DATASET.md)*

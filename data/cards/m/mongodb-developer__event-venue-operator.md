@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mongodb-developer/event-venue-operator 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-19 76 → 2026-12-18 76（+0）
+2026-11-20 76 → 2026-12-19 76（+0）
 
 
 ---

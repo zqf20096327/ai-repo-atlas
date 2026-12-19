@@ -41,6 +41,18 @@
 > L12: BLACKICE is an open-source **AI desktop agent for 64-bit Windows** built with Electron and Node.js. It equips AI mo
 > L23: - **Flexible model & GPU support:** Run **local LLMs** (bundled `llama.cpp`, Ollama, LM Studio), **remote Google Co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MoonlightClarity/BLACKICE 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-18 11 → 2026-12-19 13（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c1686f4deaee` · [字段定义](../../DATASET.md)*

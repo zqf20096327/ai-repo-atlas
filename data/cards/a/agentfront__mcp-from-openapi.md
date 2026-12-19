@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentfront/mcp-from-openapi 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-18"]
+    title "agentfront/mcp-from-openapi 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-18", "2026-12-19"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-18 13（+1）
+2026-11-26 12 → 2026-12-19 13（+1）
 
 
 ---

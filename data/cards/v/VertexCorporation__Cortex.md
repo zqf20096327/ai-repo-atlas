@@ -45,13 +45,13 @@ Cortex 是三层架构的混合 AI 平台：客户端运行时（对话、上下
 
 ```mermaid
 xychart-beta
-    title "VertexCorporation/Cortex 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 46 --> 50
-    line [47, 49, 49]
+    title "VertexCorporation/Cortex 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-11-19 47 → 2026-12-18 49（+2）
+2026-11-20 49 → 2026-12-19 49（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Install, export and publish skills for AI coding agents: Claude Code, Cursor, GitHub Copilot, Gemini CLI, Codex and 
 > L5: A skill is a folder with a `SKILL.md` file (the open Agent Skills format) plus any scripts or reference files it nee
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DevanshSharmaT-T/AI-Skill-Manager 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5c38f369d362` · [字段定义](../../DATASET.md)*

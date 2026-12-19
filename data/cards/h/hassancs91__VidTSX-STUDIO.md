@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hassancs91/VidTSX-STUDIO 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 10 --> 13
-    line [11, 12]
+    title "hassancs91/VidTSX-STUDIO 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 15]
 ```
 
-2026-12-17 11 → 2026-12-18 12（+1）
+2026-12-17 11 → 2026-12-19 15（+4）
 
 
 ---

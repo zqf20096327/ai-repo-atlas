@@ -41,6 +41,18 @@ Rust（Dioxus）编写的 Windows 桌面应用，将剧本转为分镜页并向�
 > L42: - **Edit**: redraw, remove, extend or sharpen part of a render, or several areas at once, with whichever model your
 > L58: Prompt2Panel draws with your own ComfyUI, at `http://127.0.0.1:8188` unless you set another address in Settings.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fablestarexpanse/Prompt2Panel-Studio 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-18 6 → 2026-12-19 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `37ae369d0bad` · [字段定义](../../DATASET.md)*

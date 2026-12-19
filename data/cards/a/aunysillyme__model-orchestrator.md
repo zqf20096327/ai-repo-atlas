@@ -2,9 +2,9 @@
 
 ⭐ 68 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
 
-**为 AI 编码 agent 做模型分层的路由安装器：日常任务走便宜模型**
+**为 AI 编码 agent 安装模型路由规则与子代理，降低成本**
 
-以 npm 包与 CLI（aunx）形式交付的安装器，向项目写入路由规则、8 个子代理、hooks 与 lane runner，使编码 agent 按任务类别（批量工作、阅读、审查、验证、规划、构建）把例行工作分配给更便宜的模型、规划类工作分配给更强的模型。运行在请求层之上，可与 LiteLLM、OpenRouter 等请求级代理组合使用。提供确定性路由建议、验收检查、配额后的 lane 回退与本地路由统计；安装时备份已有文件，健康检查默认不发提示。
+一个面向 AI 编码 agent 的模型路由安装器：通过 npx/npm 交互式安装，向 Claude Code、Codex、Antigravity CLI 等宿主写入路由规则、8 个子代理、hooks 与 lane runner，把常规任务路由到低层模型、难任务路由到推理模型。提供任务分类决策树、任务简报、验证命令（失败退出码 24）与配额耗尽后的 fallback 车道切换，并记录本地路由指标。运行于请求层之上，可与 LiteLLM 等请求级代理组合使用；无路由文件可用粘贴指引手动加载。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 按任务类别的路由规则与确定性建议命令 aunx route
-- lane runner 记录每轮模型与 effort，配额后按 fallbacks.json 切换 lane
-- 验收检查命令失败时以退出码 24 标记失败并保留输出
-- 交互式安装器检测已有 AI 工具并合并 hooks，备份目录被 gitignore
+- 路由规则决策树 + 8 个具名子代理，按任务类型分配模型层级
+- lane runner 提供退出码、--expect-file/--expect-json 输出契约与配额 fallback
+- 支持 Claude Code/Codex/Antigravity/Grok/Hermes/Qwen Code/OpenCode/Ollama 等宿主
+- 安装过程含预览（--dry-run）、备份、卸载保留与自动健康检查
 
 ## 适用场景
 
-- 让编码 agent 把批量重复任务交给便宜模型以分层使用已订阅的 AI 工具
-- 多个 AI CLI 并存时按能力、计费与选择顺序分配规划/审查/验证角色
-- 为本地或私有数据任务指定本地运行时 lane
+- 把编码 agent 的常规任务交给低成本模型以减少订阅消耗
+- 在多个 AI CLI 之间统一配置任务委派与审查流程
+- 为既有订阅内的可用模型建立确定性任务分配
 
 ## 场景标签
 
-`模型网关` `多智能体` `编码 Agent` `推理引擎` · 领域:Agent 开发
+`模型网关` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Model router for AI coding agents: routes routine work to cheaper models with routing rules, 8 subagents, hooks an
-> L28: The package sits **above the request layer**: your agent reads the rules and picks the lane. Request-level proxies 
+> L100: An HTTP proxy or gateway such as LiteLLM, Portkey, OpenRouter or claude-code-router swaps the model per request un
+> L119: The installer detects your AI tools, shows the proposed setup and asks **Write these files?** with `[Y/n/e]`. Conf
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "aunysillyme/model-orchestrator 星数(近 14 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 15 --> 71
-    line [19, 20, 21, 22, 23, 26, 32, 36, 39, 47, 52, 56, 60, 67]
+    title "aunysillyme/model-orchestrator 星数(近 15 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 15 --> 72
+    line [19, 20, 21, 22, 23, 26, 32, 36, 39, 47, 52, 56, 60, 67, 68]
 ```
 
-2026-11-19 19 → 2026-12-18 67（+48）
+2026-11-20 19 → 2026-12-19 68（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bc7895cd27b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `95f98921ed5a` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L9: Drop an image into the window, pick photo or drawing and get a sharp, enlarged version in seconds. Everything runs l
 > L13: - **Runs on your graphics card (WebGPU)** – half-precision models where the GPU supports them; without WebGPU it fa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "schmarante/upscalr 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0ae8ce7c8c50` · [字段定义](../../DATASET.md)*

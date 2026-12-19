@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mostafaibrahem847-sudo/Professional-Github-profile-skill 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "mostafaibrahem847-sudo/Professional-Github-profile-skill 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-17 5 → 2026-12-18 6（+1）
+2026-12-17 5 → 2026-12-19 6（+1）
 
 
 ---

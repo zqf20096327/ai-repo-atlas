@@ -41,6 +41,18 @@
 > L23: **YOLOv8-Gold** addresses these challenges by integrating the neck architecture of Gold-YOLO into the YOLOv8 detect
 > L89: The pretrained YOLOv8-Gold-M model, trained on the VPMBGI dataset, is available here:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phd-benel/yolov8_gold 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-18 24 → 2026-12-19 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `06ddb2db6477` · [字段定义](../../DATASET.md)*

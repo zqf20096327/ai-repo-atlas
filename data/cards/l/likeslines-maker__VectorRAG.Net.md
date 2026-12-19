@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "likeslines-maker/VectorRAG.Net 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 148 --> 163
-    line [162, 149, 149]
+    title "likeslines-maker/VectorRAG.Net 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 148 --> 150
+    line [149, 149]
 ```
 
-2026-11-19 162 → 2026-12-18 149（-13）
+2026-11-20 149 → 2026-12-19 149（+0）
 
 
 ---

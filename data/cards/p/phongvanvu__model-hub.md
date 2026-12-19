@@ -40,6 +40,18 @@ Abitmodels 的仓库，记录一个以 abliterated（权重层面移除拒答机
 > L8: This repo tracks the project behind Abitmodels, a platform serving abliterated language
 > L16: - OpenAI-compatible `chat/completions` endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phongvanvu/model-hub 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 14
+    line [5, 13]
+```
+
+2026-12-18 5 → 2026-12-19 13（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `97506f1b75f5` · [字段定义](../../DATASET.md)*

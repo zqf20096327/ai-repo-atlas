@@ -45,13 +45,13 @@ LangGraph 的 Swift 移植库，与 LangChain-Swift 配合使用，用于构建�
 
 ```mermaid
 xychart-beta
-    title "bsorrentino/LangGraph-Swift 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-18"]
+    title "bsorrentino/LangGraph-Swift 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-18", "2026-12-19"]
     y-axis "stars" 92 --> 95
-    line [93, 94]
+    line [93, 94, 94]
 ```
 
-2026-12-09 93 → 2026-12-18 94（+1）
+2026-12-09 93 → 2026-12-19 94（+1）
 
 
 ---

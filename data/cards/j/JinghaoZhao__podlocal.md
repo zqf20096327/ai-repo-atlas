@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JinghaoZhao/podlocal 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-18"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-13", "2026-12-19"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-13 5 → 2026-12-18 5（+0）
+2026-12-13 5 → 2026-12-19 6（+1）
 
 
 ---

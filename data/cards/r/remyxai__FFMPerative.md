@@ -45,12 +45,12 @@ FFMPerative 是一个通过 LLM 驱动的聊天界面进行视频编辑的 Pytho
 ```mermaid
 xychart-beta
     title "remyxai/FFMPerative 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 206 --> 208
-    line [207, 207]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 206 --> 209
+    line [207, 208]
 ```
 
-2026-11-19 207 → 2026-12-18 207（+0）
+2026-11-20 207 → 2026-12-19 208（+1）
 
 
 ---

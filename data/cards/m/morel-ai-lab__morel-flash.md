@@ -40,6 +40,18 @@ MoreL AI / 墨理AI 发布的线性时间语言模型研究仓库，机制为 de
 > L12: - `code/` — reproducible experiment scripts (no weights, no data)
 > L16: pip install -r code/requirements.txt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "morel-ai-lab/morel-flash 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 47
+    line [13, 44]
+```
+
+2026-12-18 13 → 2026-12-19 44（+31）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6fcdc415dcb8` · [字段定义](../../DATASET.md)*

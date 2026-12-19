@@ -42,6 +42,18 @@
 > L91: - **Multi-Provider Engine & 3-Layer Model Catalog**: Native OpenAI (Chat Completions & Responses with `prompt_cache
 > L92: - **Built-in Tools, Context Mode, Code Mode & Default OS Sandboxing**: Concurrent read-only tool batching (`read`, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syuchua/zpi 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 8 --> 14
+    line [9, 13]
+```
+
+2026-12-18 9 → 2026-12-19 13（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `86b210f0760f` · [字段定义](../../DATASET.md)*

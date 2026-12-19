@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kushneryk/join.cloud 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 63 --> 67
-    line [66, 64, 64]
+    title "kushneryk/join.cloud 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
 ```
 
-2026-11-19 66 → 2026-12-18 64（-2）
+2026-11-20 64 → 2026-12-19 64（+0）
 
 
 ---

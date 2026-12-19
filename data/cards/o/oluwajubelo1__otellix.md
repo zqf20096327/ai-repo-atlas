@@ -2,9 +2,9 @@
 
 ⭐ 57 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/oluwajubelo1/otellix) · [官网](https://pkg.go.dev/github.com/oluwajubelo1/otellix) · 个人维护
 
-**Go 的 LLM 成本追踪与按用户预算控制库**
+**给 Go 开发者的 LLM 调用成本追踪与按用户预算控制库**
 
-面向 Go 开发者的 LLM 调用成本追踪与预算管理包，基于 OpenTelemetry 记录 span 与指标（含 GenAI 语义约定与 llm.* 双命名）。提供官方 OpenAI/Anthropic SDK 的中间件选项、LangChainGo 回调处理器、Gin/Echo/Fiber 的用户归属中间件，以及 Laravel Go 集成包。支持经 Redis 的分布式预算执行，超限请求返回 429；内置 130+ 模型价格表，可计算提示缓存节省与支出预测。需 Go 1.23+。
+基于 OpenTelemetry 的 Go 库，为 LLM 调用提供实时成本核算、按用户/项目预算执行与提示分析：包装 Anthropic、OpenAI、Gemini、Ollama 的调用，将 spans 与成本指标发送到任意 OTel 后端（Jaeger、Prometheus、Grafana 等），遵循 OTel GenAI 语义约定。预算可经 Redis 在分布式集群共享，超限调用在发送前被拒绝并返回 429。提供 Gin/Echo/Fiber 中间件做身份归因、LangChainGo 回调集成及 Laravel Go 包。需 Go 1.23+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一行式 SDK 中间件为现有 OpenAI/Anthropic Go SDK 调用加上追踪与预算
-- 基于验证身份的按用户预算，经 Redis/Sentinel/Cluster 跨服务器共享，超限返回 429
-- Gin/Echo/Fiber 中间件自动归属 user_id/project_id，防止伪造身份绕过预算
-- 记录 OpenTelemetry GenAI 语义约定并兼容原 llm.* 指标名
+- 一行 SDK 中间件接入官方 OpenAI/Anthropic Go SDK，调用代码不变
+- 按用户预算在调用发送前拒绝超限请求，Redis 支持分布式集群
+- Agent Runs：整任务单 trace，成本/调用数限制可打断循环中的 agent
+- 内置 130+ 模型价格表与 Prompt Caching 节省追踪
 
 ## 适用场景
 
-- 生产环境按用户限额控制 LLM 调用费用
-- 把 LLM 成本指标接入 Grafana/Prometheus 等 OTel 后端
-- 统计提示缓存实际节省的金额
-- Laravel Go 应用中按登录用户计费并查看支出排名
+- 为生产环境 Go 服务的 LLM 调用设置按用户预算上限
+- 在 Jaeger/Prometheus/Grafana 中查看每次调用的成本与 token 指标
+- 分析提示缓存带来的实际节省与更便宜模型的替换建议
 
 ## 场景标签
 
@@ -38,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: **Stop the LLM Bill Shock. Cost tracking and per-user budgets for LLM calls in Go, built on OpenTelemetry.**
 > L21: - **🧩 One-Line SDK Middleware**: Already using the official OpenAI or Anthropic Go SDK? Add `option.WithMiddleware(
-> L110: ## 🏗️ Supported Providers
+> L28: - **📊 Built on OpenTelemetry**: Spans and metrics go to any OpenTelemetry backend, such as Jaeger, Honeycomb, Prome
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oluwajubelo1/otellix 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-18"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-19"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-12-05 56 → 2026-12-18 57（+1）
+2026-12-05 56 → 2026-12-19 57（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `79ced9b9fc78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `01100916e826` · [字段定义](../../DATASET.md)*

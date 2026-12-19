@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "app-dev-panel/app-dev-panel 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "app-dev-panel/app-dev-panel 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 91 --> 94
-    line [93, 92]
+    line [93, 92, 92]
 ```
 
-2026-11-19 93 → 2026-12-18 92（-1）
+2026-11-20 93 → 2026-12-19 92（-1）
 
 
 ---

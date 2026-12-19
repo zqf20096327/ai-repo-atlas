@@ -40,6 +40,18 @@
 > L5: Prompt Optimizer is a Skill for any AI agent that can load Skills. It turns a rough request or an existing prompt in
 > L48: This is a Skill: a set of working instructions written for an AI to read. Any agent that can load skill files can u
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Samuel-Shek/prompt-optimizer-skill 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-18 11 → 2026-12-19 12（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `06e2a270b103` · [字段定义](../../DATASET.md)*

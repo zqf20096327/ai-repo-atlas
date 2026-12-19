@@ -41,6 +41,18 @@
 > L25: 4. **Decision.** Only the criticisms that survived count: dimension scores, overall score, decision (Accept / Minor
 > L45: - **quick**: no subagents; the main session writes the four reviews itself. Cheapest option.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "viniciusNoleto/reviewers-against-you 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8c8f1d884537` · [字段定义](../../DATASET.md)*

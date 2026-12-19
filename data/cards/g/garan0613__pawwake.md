@@ -2,9 +2,9 @@
 
 ⭐ 184 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/garan0613/pawwake) · 个人维护 · 中文 README
 
-**给任意 LLM 加长期记忆的轻量转发网关**
+**给任意 LLM 客户端加长期记忆的轻量转发网关**
 
-部署在用户客户端与 LLM 服务商之间的代理网关：兼容 OpenAI 聊天格式的客户端（Kelivo、ChatBox、NextChat）与服务商，提供三层记忆架构（碎片→事件→核心）、自动记忆提取与注入、MCP 记忆工具、分区缓存以利用 prompt caching 降低 token 开销、对话线管理与 token 统计。记忆功能需 PostgreSQL 数据库，可部署到 Render、Railway 等平台，也提供 Dockerfile；无数据库时可退回纯转发模式。
+位于用户客户端与 LLM 服务商之间的转发代理，通过改写 API 地址即可接入任何 OpenAI 兼容客户端与服务商。核心机制：自动从对话中提取关键信息存入 PostgreSQL，下次对话检索注入；提供碎片/事件/核心三层记忆架构与常驻标记、MCP 记忆工具（九个工具）、A/B 区轮转的分区缓存以利用 prompt caching 节省 token、跨平台固定 session 的对话线管理、Dashboard 热更新配置。支持纯转发模式（无数据库）起步，可部署在 Render/Railway 免费额度。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 三层记忆架构（碎片/事件/核心）+ 常驻标记，支持手动合并与撤回
-- 通过 /mcp 提供九个记忆工具（增删改查、来源查看、常驻等）
-- 分区缓存 A/B 区轮转 + 摘要压缩，利用 prompt caching 省 token
-- 兼容所有 OpenAI 格式客户端与服务商，改 API_BASE_URL 即可切换
+- 三层记忆架构（碎片→事件→核心）与常驻标记注入
+- 通过 /mcp 向兼容前端提供九个记忆管理工具
+- 分区缓存 A/B 区轮转 + 摘要压缩利用 prompt caching 降低 token 费用
+- 兼容所有 OpenAI 格式客户端与 API 服务商，改环境变量即可切换
 
 ## 适用场景
 
-- 给没有长期记忆的聊天客户端补上跨会话记忆
-- 接 OpenRouter/OpenAI/本地 Ollama 等服务商并统计 token 消耗
-- 长对话场景下用分区缓存降低 prompt caching 成本
-- 通过 MCP 前端让 AI 直接管理自己的记忆库
+- 让 ChatBox/Kelivo 等聊天客户端的 AI 记住跨会话的个人信息
+- 通过固定 session 在多个客户端间延续同一段对话
+- 长对话场景下用分区缓存降低 API token 开销
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L15: 一个轻量级转发网关，在你和 LLM 之间加一层记忆系统。支持任何 OpenAI 兼容客户端（Kelivo、ChatBox、NextChat 等）和任何 LLM 服务商（OpenRouter、OpenAI、本地 Ollama 等）。
-> L17: Give your AI long-term memory. A lightweight proxy gateway that adds a memory layer between you and any LLM.
-> L232: |`/v1/chat/completions`|POST|核心转发接口（OpenAI 兼容）|
+> L283: 只要兼容 OpenAI 聊天格式就行。改 `API_BASE_URL` 环境变量即可切换：
+> L296: 1. **你发消息** → 网关从数据库搜索相关记忆
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "garan0613/pawwake 星数(近 12 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18"]
+    title "garan0613/pawwake 星数(近 13 点)"
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-19"]
     y-axis "stars" 171 --> 185
-    line [172, 173, 174, 175, 174, 175, 180, 181, 182, 184, 183, 184]
+    line [172, 173, 174, 175, 174, 175, 180, 181, 182, 184, 183, 184, 184]
 ```
 
-2026-11-19 172 → 2026-12-18 184（+12）
+2026-11-20 172 → 2026-12-19 184（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9c6222af03c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e7b53602e522` · [字段定义](../../DATASET.md)*

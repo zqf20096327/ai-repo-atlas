@@ -39,6 +39,18 @@ Abitmodels 提供一组经 abliteration 处理（通过修改模型权重移除�
 > L5: A collection of abliterated (refusal-removed) language models, served as an uncensored API.
 > L18: - OpenAI-compatible `chat/completions` endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sannyuntwin/uncensored-mistral 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 6 --> 17
+    line [7, 16]
+```
+
+2026-12-18 7 → 2026-12-19 16（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6fb830d2b735` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ macOS 本地 AI 应用：以浏览器界面（localhost:7861）运行 RWKV、Mam
 
 ```mermaid
 xychart-beta
-    title "Dappit-io/birdsnest 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-12", "2026-12-18"]
-    y-axis "stars" 17 --> 22
-    line [21, 18, 19, 19]
+    title "Dappit-io/birdsnest 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-12", "2026-12-19"]
+    y-axis "stars" 17 --> 20
+    line [18, 19, 19]
 ```
 
-2026-11-19 21 → 2026-12-18 19（-2）
+2026-11-20 18 → 2026-12-19 19（+1）
 
 
 ---

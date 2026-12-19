@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "willturner-maker/resolve-ai-workflow 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-17", "2026-12-18"]
+    title "willturner-maker/resolve-ai-workflow 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 37 --> 46
-    line [38, 40, 45]
+    line [38, 40, 45, 45]
 ```
 
-2026-12-10 38 → 2026-12-18 45（+7）
+2026-12-10 38 → 2026-12-19 45（+7）
 
 
 ---

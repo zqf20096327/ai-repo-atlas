@@ -1,10 +1,10 @@
 # OpenSkyDrive/openskydrive
 
-⭐ 80 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/OpenSkyDrive/openskydrive) · [官网](openskydrive.com) · 组织维护
+⭐ 80 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/OpenSkyDrive/openskydrive) · [官网](openskydrive.com) · 个人维护
 
-**macOS 语音助手：看屏幕、对话并代操作鼠标键盘**
+**macOS 语音助手：看屏幕、听指令、代为操作鼠标键盘**
 
-用 Rust 编写的 macOS 语音助手，无聊天窗口与唤醒词，启动后以实时语音对话驱动。它把麦克风音频与主屏截图流式发给实时语音模型，模型以语音和小型命令语言回复，命令逐行即时执行为真实鼠标键盘事件，并可在透明覆盖层上绘制圆圈、箭头与标注指向屏幕位置。内置回声消除、屏幕截图刷新、视觉模型定位小目标、会话日志与安全限制（密码管理器前台拒执行、可随时打断）。依赖 OpenAI API key，会话按 key 计费，非沙箱运行。
+Rust 编写的 macOS 开源语音助手，无聊天窗口、无唤醒词：启动后直接对话，助手截取屏幕画面交给实时语音模型，将模型返回的命令语言逐行执行为真实鼠标键盘事件、窗口操作和屏幕标注涂画，并每次执行后把截图和结果回传给模型继续推理。支持说话打断、Escape 双击急停、密码界面屏蔽与本地会话日志。当前仅接入 OpenAI Realtime API，按 API key 计费，项目自称处于早期实验阶段，非沙盒运行。
 
 ## 筛选速览
 
@@ -20,27 +20,39 @@
 
 ## 能力要点
 
-- 语音对话驱动：模型输出逐行即时执行为 macOS 真实输入事件
-- 屏幕绘制覆盖层（圆圈/箭头/标注）与 zoom/find 视觉定位
-- 回声消除、噪音暂停、双击 Escape 或抢鼠标即停
-- 密码管理器/Keychain 前台拒执行并从截图中排除
+- 实时语音对话加屏幕视觉，命令到达即执行，边思考边操作
+- 屏幕标注覆盖层：圈选、框选、箭头与文字，指向而非描述
+- 命令语言可脱离模型手工驱动，用于测试输入与绘图代码
+- 密码管理器等界面自动拒绝操作并从截图中排除
 
 ## 适用场景
 
-- 语音口述让 Mac 打开应用、输入文字、代点代操作
-- 让助手圈出屏幕上某设置的位置并讲解
-- 读屏辅助：放大识别小字并朗读
+- 语音指挥 Mac 打开应用、输入文字、完成界面操作
+- 让助手指出并解释屏幕上的按钮或报错
+- 通过绘图覆盖层边看视频边听讲解
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: OpenSkyDrive is an open-source voice assistant for macOS, written in Rust. There is no chat
-> L123: 1. The app streams your microphone to a realtime voice model (OpenAI Realtime today; the
-> L125: 2. The model replies with speech and with lines of a small command language, such as
+> L57: |🖱️ **Uses the mouse and keyboard**|Clicks, drags, scrolls, types and presses shortcuts as real macOS events, one l
+> L170: 1. The app streams your microphone to a realtime voice model (OpenAI Realtime today; the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenSkyDrive/openskydrive 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 86
+    line [11, 80]
+```
+
+2026-12-18 11 → 2026-12-19 80（+69）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4c87bcd6a295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f63967f4da7b` · [字段定义](../../DATASET.md)*

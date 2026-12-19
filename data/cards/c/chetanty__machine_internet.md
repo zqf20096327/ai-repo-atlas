@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chetanty/machine_internet 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-12-18"]
-    y-axis "stars" 11 --> 19
-    line [12, 17, 18, 18]
+    title "chetanty/machine_internet 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-12-19"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-19 12 → 2026-12-18 18（+6）
+2026-11-20 17 → 2026-12-19 18（+1）
 
 
 ---

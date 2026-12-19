@@ -41,6 +41,18 @@
 > L5: **Open-source, local-first AI-native video editor — native C++20 & WebGPU at 4K 128 FPS, full-software 87-tool MCP c
 > L34: - 🤖 **100% Full-Software MCP (`87 / 87` Tools + OS GUI Parity)**: Every timeline edit, color grade, 112-item WGSL s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "superfang-119/DirectCut 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 12
+    line [6, 11]
+```
+
+2026-12-18 6 → 2026-12-19 11（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0e3fc974d853` · [字段定义](../../DATASET.md)*

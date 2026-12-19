@@ -39,6 +39,18 @@ AAAI 2026 论文 Jump-teaching 的官方实现，针对样本选择偏差问题�
 > L9: Official implementation of **Jump-teaching**, accepted at **AAAI 2026**.
 > L16: │   └── jumpteaching.py # Main Jump-teaching implementation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ky-ji/Jump-teaching 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-18 11 → 2026-12-19 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `28a3fd8ea4ec` · [字段定义](../../DATASET.md)*

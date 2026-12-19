@@ -40,6 +40,18 @@ Abitmodels 通过托管的 OpenAI 兼容 chat completions 端点提供消融（a
 > L12: removed — through a hosted, OpenAI-compatible endpoint. No jailbreak prompts or system-prompt
 > L18: - OpenAI-compatible chat completions endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rudra-saxena2020/llm-gateway 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 6 --> 14
+    line [7, 13]
+```
+
+2026-12-18 7 → 2026-12-19 13（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2839c431adfe` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L50: scale, and would not be reproducible. In Ethosutra a deterministic world engine runs daily life from each person's
 > L175: uv run ethosutra chronicles start configs/experiments/v3-genesis-local.yaml --detach   # 25 years, all six peoples
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HimanshuMohanty-Git24/Ethosutra 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-18 8 → 2026-12-19 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a56a40071de7` · [字段定义](../../DATASET.md)*

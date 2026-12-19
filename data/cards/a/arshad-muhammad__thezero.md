@@ -41,6 +41,18 @@
 > L41: 1. Open the Control Center page (`http://127.0.0.1:8768`) to pick your provider (`gemini:gemini-3.1-flash-lite`, `o
 > L100: |Local LLMs|`ollama:qwen3-vl:8b`|Ollama, LM Studio, vLLM, OpenAI-compatible|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arshad-muhammad/thezero 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b8d4fb38e6f1` · [字段定义](../../DATASET.md)*

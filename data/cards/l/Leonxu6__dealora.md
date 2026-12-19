@@ -41,6 +41,18 @@
 > L32: An agent waits for your prompt, does what it is told and stops. Dora has a job instead: bring you meetings
 > L155: - **The model you choose.** DeepSeek, Qwen, Kimi, GLM, MiniMax, OpenAI, Anthropic, Gemini, OpenRouter, or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Leonxu6/dealora 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-18 7 → 2026-12-19 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0a31f6c0c4d8` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Pragmatic AI Labs 出品的 9 门课程专项，覆盖 Git 工作流、安全与
 > L6: that takes you from zero GitHub experience through AI-assisted development to
 > L25: All course code and labs live in public GitHub repositories under the paiml organization.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paiml/mastering-github 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f31ec66f6e77` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # CYFARE/Mariana-Studio
 
-⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 个人维护
 
-**本地一体化语言模型研发工作室：训练/微调/对话/Agent/导出**
+**语言模型训练/微调/Agent/部署一体化的本地研发工作台**
 
-一个本地运行的语言模型研发工作室（AGPL-3.0，Python 3.10+），通过八个工作区共享同一本地 UI：从零训练字节级混合扩散-自回归模型、LoRA/全量微调 Hugging Face 检查点、流式对话、AML/AMP Agent 设计与调度、Agentic IDE、评估及 GGUF/ONNX/safetensors 导出。设备自动按 CUDA→XPU→MPS→CPU 选择，支持 8 GB 消费级 GPU；每项技术附白皮书与 runbook。安装方式为 git clone 后运行 python mariana.py setup，仓库不含预训练检查点。
+基于 Python 的本地工作台，通过 python mariana.py 在虚拟环境中完成安装，覆盖数据、训练、微调、聊天、Agent、IDE、评测与部署八个工作区。内置 Sprint-DRV 等自有训练方法并附白皮书与运行手册，支持从零训练字节级混合扩散-自回归模型或微调 Hugging Face 检查点，导出为 GGUF/ONNX/safetensors 供 llama.cpp、Ollama、ONNX Runtime 运行。设备自动按 CUDA→Intel XPU→Apple MPS→CPU 选择，仓库不附带预训练检查点，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 训练、微调、对话、Agent、IDE、评估、导出集成在单一本地 UI
-- 自动设备选择 CUDA→Intel XPU→Apple MPS→CPU，含按设备混合精度
-- 导出 LLaMA 架构 GGUF/ONNX/safetensors，供 llama.cpp/Ollama/ONNX Runtime 运行
-- Sprint-DRV、SAINT、AXIOM、NCM、AML/AMP 各附白皮书与 runbook
+- 八个工作区共享一个本地 UI：训练、微调、聊天、Agent、IDE、评测与部署
+- Sprint-DRV/SAINT/AXIOM/NCM/AML 每项技术附白皮书与运行手册
+- 自动 CUDA→XPU→MPS→CPU 设备选择与按设备混合精度
+- 无损导出 GGUF/ONNX/safetensors，可直接注册到 Ollama
 
 ## 适用场景
 
-- 在小显存 GPU 上从零训练或微调语言模型
-- 搭建并调度本地 Agent 流程与 swarm
-- 将训练好的模型导出为 GGUF/ONNX 供本地运行时使用
-- 在本地工作区中做 Agentic 编码与远程文件夹同步
+- 在 8GB 消费级 GPU 上从零训练小型语言模型
+- 对本地或 Hugging Face 检查点做 LoRA/全量微调
+- 构建并调度本地 Agent 流程与 agentic 编码
+- 导出模型到 llama.cpp/Ollama/ONNX Runtime 运行
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `微调` `模型训练` · 领域:Agent 开发
+`模型训练` `微调` `推理引擎` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "CYFARE/Mariana-Studio 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-16", "2026-12-18"]
+    title "CYFARE/Mariana-Studio 星数(近 12 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 57 --> 66
-    line [58, 59, 62, 61, 62, 63, 65, 64, 63, 65, 64]
+    line [58, 59, 62, 61, 62, 63, 65, 64, 63, 65, 64, 63]
 ```
 
-2026-11-21 58 → 2026-12-18 64（+6）
+2026-11-21 58 → 2026-12-19 63（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e801a89cc687` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `175d869065a1` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L74: |Models|`makerworld_search`, `makerworld_model`, `makerworld_download`, `analyze_model`|
 > L117: Cloud printing uses the networking plugin in your Bambu Studio installation. Cloud-mode pause, resume and stop hav
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abdel-darwish-27/bambu-cloud-mcp 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 44 --> 51
+    line [45, 50]
+```
+
+2026-12-18 45 → 2026-12-19 50（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7b9038ce30a5` · [字段定义](../../DATASET.md)*

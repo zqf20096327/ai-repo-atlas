@@ -42,6 +42,18 @@
 > L59: - **YOU Agent + Voice Control (`⌘K`)** — Connect **any AI API** (**NVIDIA NIM**, **OpenAI**, **Anthropic Claude**, 
 > L64: - **Built-In MCP Server (One-Line Connect for Claude, Cursor & Any AI)** — Give external AI apps full read & write 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SiyabongaDlamini/YOU 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7b3fe659e8f4` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Picklimation 将 Pickle 应用连接为本地 OpenAI 兼容 API（Chat Completio
 
 ```mermaid
 xychart-beta
-    title "remorser58/Picklimation 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 13 --> 16
-    line [14, 15]
+    title "remorser58/Picklimation 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-12-17 14 → 2026-12-18 15（+1）
+2026-12-17 14 → 2026-12-19 16（+2）
 
 
 ---

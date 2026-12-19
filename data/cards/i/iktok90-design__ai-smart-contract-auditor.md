@@ -45,13 +45,13 @@ AuditSentry 是运行于 Claude Code 的安全审计工具，通过 13 个 MCP �
 
 ```mermaid
 xychart-beta
-    title "iktok90-design/ai-smart-contract-auditor 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-30", "2026-12-18"]
-    y-axis "stars" 30 --> 37
-    line [36, 32, 31, 31]
+    title "iktok90-design/ai-smart-contract-auditor 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-19"]
+    y-axis "stars" 30 --> 33
+    line [32, 31, 31]
 ```
 
-2026-11-19 36 → 2026-12-18 31（-5）
+2026-11-20 32 → 2026-12-19 31（-1）
 
 
 ---

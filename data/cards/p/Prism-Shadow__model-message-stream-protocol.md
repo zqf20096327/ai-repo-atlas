@@ -45,13 +45,13 @@ MMSP 提供 Python 与 TypeScript SDK，通过统一的 UniConfig/UniMessage/Uni
 
 ```mermaid
 xychart-beta
-    title "Prism-Shadow/model-message-stream-protocol 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-18"]
+    title "Prism-Shadow/model-message-stream-protocol 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19"]
     y-axis "stars" 123 --> 129
-    line [125, 124, 125, 126, 127, 128]
+    line [125, 124, 125, 126, 127, 128, 128]
 ```
 
-2026-11-19 125 → 2026-12-18 128（+3）
+2026-11-20 125 → 2026-12-19 128（+3）
 
 
 ---

@@ -42,6 +42,18 @@
 > L112: |SKILL.md|Ready-to-load skill definition and task routing for an AI agent|
 > L121: |scripts/web-recon.sh|First-pass HTTP recon, fingerprinting, and directory discovery|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DsokeyyV/web-vuln-skills 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 42
+    line [11, 40]
+```
+
+2026-12-18 11 → 2026-12-19 40（+29）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `495d9eb90802` · [字段定义](../../DATASET.md)*

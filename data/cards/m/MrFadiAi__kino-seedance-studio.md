@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MrFadiAi/kino-seedance-studio 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-18"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-03", "2026-12-19"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-03 13 → 2026-12-18 13（+0）
+2026-12-03 13 → 2026-12-19 14（+1）
 
 
 ---

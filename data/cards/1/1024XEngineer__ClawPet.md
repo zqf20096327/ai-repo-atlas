@@ -44,12 +44,12 @@ Electron + Next.js 前端与 Go 后端（launcher/gateway）组成的三段式�
 ```mermaid
 xychart-beta
     title "1024XEngineer/ClawPet 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-19 15 → 2026-12-18 15（+0）
+2026-11-20 15 → 2026-12-19 15（+0）
 
 
 ---

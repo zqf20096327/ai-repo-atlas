@@ -40,6 +40,18 @@
 > L7: 这是一款开源的 b 站 视频下载器
 > L35: 现在已添加CLI模式支持，具体的使用方式和文档可到 skills/bilidownloader/SKILL.md 中查看。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Majjcom/BiliDownloader 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 971 --> 976
+    line [972, 975]
+```
+
+2026-12-18 972 → 2026-12-19 975（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `c210fe3692ae` · [字段定义](../../DATASET.md)*

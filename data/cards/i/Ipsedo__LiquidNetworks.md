@@ -40,6 +40,18 @@
 > L9: PyTorch implementation of **Liquid Time-Constant networks** (Hasani et al., AAAI 2021), with
 > L10: task-specific heads, a `train` / `predict` command-line interface and MLflow experiment tracking.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ipsedo/LiquidNetworks 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-18 30 → 2026-12-19 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `46bde832c184` · [字段定义](../../DATASET.md)*

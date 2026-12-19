@@ -41,6 +41,18 @@ Awesome 清单，收录苏格拉底式辅导相关资源：方法源头（柏拉
 > L12: ## Contents
 > L53: - Socratui - TUI that runs the Jane Street socratic-tutor method against Claude, OpenAI, Hugging Face or a local ll
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nodo-labs-uk/awesome-socratic-tutor 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8d94c3ef90da` · [字段定义](../../DATASET.md)*

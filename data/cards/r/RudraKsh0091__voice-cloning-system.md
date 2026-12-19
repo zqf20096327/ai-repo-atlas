@@ -40,6 +40,18 @@
 > L12: Built with **ECAPA-TDNN** (speaker encoder) + **XTTS-v2** (zero-shot TTS) + **HiFi-GAN** (vocoder).
 > L5: sdk: docker
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RudraKsh0091/voice-cloning-system 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ebe8848e2b6f` · [字段定义](../../DATASET.md)*

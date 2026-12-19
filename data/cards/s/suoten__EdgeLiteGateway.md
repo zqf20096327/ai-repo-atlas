@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/suoten/EdgeLiteGateway) · 个人维护 · 中文 README
 
-**给工业物联网开发者：开源边缘AI网关，采集+ONNX推理+视觉确认**
+**工业物联网边缘 AI 网关：采集+边缘推理+视觉二次确认**
 
-面向工业物联网场景的 Python 边缘 AI 网关（FastAPI + Vue 前端），覆盖 13 种南向工业协议采集（Modbus/S7/OPC UA/MQTT 等）、6 个北向平台对接、规则引擎与流计算。AI 部分：内置 ONNX Runtime 推理引擎（延迟 < 100ms），提供异常检测、趋势预测、动态阈值 3 个可本地自学习的预置模型，支持传感器异常后调取摄像头做视觉 AI 二次确认，另有 MCP Server 供 Agent 查询设备状态。提供 Docker Compose 部署（约 10 分钟）与 Python 本地开发模式；另存在 Go 社区版（单二进制）与付费企业版（高可用、国密合规等）。
+面向工业 IoT 场景的开源边缘 AI 网关，以 Python/FastAPI 实现后端、Vue 实现前端。功能覆盖 13 种工业协议采集（Modbus、S7、MC、FINS、CIP/PCCC、OPC UA/DA、MQTT、Webhook、ONVIF 等）、6 种北向平台对接、规则引擎与视频联动。AI 部分内置 ONNX Runtime 推理引擎与 3 个自学习预设模型（异常检测/趋势预测/动态阈值），采用传感器 AI 异常→调用摄像头→视觉 AI 二次确认的流程，支持模型热重载与 MCP Server。Docker 部署，声明可在 512MB 内存运行。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 13 种工业协议采集（Modbus TCP/RTU、S7、MC、FINS、CIP、OPC UA/DA、MQTT、ONVIF 等）
-- ONNX Runtime 边缘推理引擎，3 个可自学习预置模型（异常检测/趋势预测/动态阈值）
-- 传感器 AI + 视觉 AI 双确认告警链路
-- 内置规则引擎、告警关联、断网 SQLite 缓存与多网关级联
+- 13 种工业协议统一采集，6 种北向平台对接
+- ONNX Runtime 边缘推理，3 个自学习预设模型（异常检测/趋势预测/动态阈值）
+- 传感器 AI + 视觉 AI 双重确认告警机制
+- MCP Server 供 AI Agent 查询实时设备状态
 
 ## 适用场景
 
-- 在工控机或边缘盒子本地完成设备数据采集与 AI 异常检测
-- 用视觉 AI 交叉验证传感器告警，降低误报
-- 数据不出厂、断网可用的边缘智能监控场景
+- 工厂多协议 PLC/传感器设备的统一采集与边缘告警
+- 断网环境下数据本地缓存并在恢复后重传
+- 传感器告警用摄像头视觉 AI 做二次确认降噪
+- AI Agent 通过 MCP 查询产线设备实时状态
 
 ## 场景标签
 
@@ -37,22 +38,21 @@
 
 ## 证据(README 行号)
 
-> L41: EdgeLite Gateway 是一个面向工业物联网场景的**开源边缘AI网关**。它不是传统网关——只搬运数据；而是在边缘侧完成**设备数据采集 → AI实时推理 → 视频联动确认**的完整闭环，让边缘节点真正会"思考"。
-> L196: - **ONNX Runtime 推理引擎**：原生支持 `.onnx` 模型，边缘侧实时推理，单次延迟 < 100ms，最大并发 4
-> L205: - **传感器AI + 视觉AI 双确认**：传感器异常 → AI确认 → 调取摄像头 → 视觉AI二次确认 → 高置信告警
+> L37: EdgeLite Gateway is an **open-source edge AI gateway** designed for industrial IoT scenarios. It's not a traditiona
+> L189: - **ONNX Runtime Inference Engine**: Native `.onnx` model support, edge-side real-time inference, single-inference
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "suoten/EdgeLiteGateway 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 63 --> 67
+    line [64, 66]
 ```
 
-2026-11-19 64 → 2026-12-18 64（+0）
+2026-11-20 64 → 2026-12-19 66（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a3f68bf86eed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a744f9207ade` · [字段定义](../../DATASET.md)*

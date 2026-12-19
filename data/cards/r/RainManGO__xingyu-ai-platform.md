@@ -40,6 +40,18 @@ vue3-composition-admin 是一个管理端模板解决方案，基于 vue3、Type
 > L24: > vue3-composition-admin 是一个管理端模板解决方案，它是基于vue3,ts和element-plus，项目都是以composition api风格编写。
 > L75: - vue3 + composition api
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RainManGO/xingyu-ai-platform 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3232 --> 3234
+    line [3233, 3233]
+```
+
+2026-12-18 3,233 → 2026-12-19 3,233（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `137a1ee6b273` · [字段定义](../../DATASET.md)*

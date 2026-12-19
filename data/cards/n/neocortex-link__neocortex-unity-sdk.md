@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neocortex-link/neocortex-unity-sdk 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-19 36 → 2026-12-18 36（+0）
+2026-11-20 36 → 2026-12-19 36（+0）
 
 
 ---

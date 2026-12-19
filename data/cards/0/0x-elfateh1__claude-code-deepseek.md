@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0x-elfateh1/claude-code-deepseek 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-19 29 → 2026-12-18 29（+0）
+2026-11-20 29 → 2026-12-19 30（+1）
 
 
 ---

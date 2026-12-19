@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iiinno/RustScrapling 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 128 --> 135
-    line [129, 134]
+    title "iiinno/RustScrapling 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 128 --> 137
+    line [129, 134, 136]
 ```
 
-2026-12-17 129 → 2026-12-18 134（+5）
+2026-12-17 129 → 2026-12-19 136（+7）
 
 
 ---

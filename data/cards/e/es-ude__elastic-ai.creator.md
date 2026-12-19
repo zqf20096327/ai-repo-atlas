@@ -47,12 +47,12 @@ University of Duisburg-Essen 智能嵌入式系统实验室开发的 Python 库�
 ```mermaid
 xychart-beta
     title "es-ude/elastic-ai.creator 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-19"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-19 27 → 2026-12-18 28（+1）
+2026-11-20 27 → 2026-12-19 28（+1）
 
 
 ---

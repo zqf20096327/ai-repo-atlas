@@ -41,6 +41,18 @@
 > L85: 对比 vLLM / SGLang：它们当然更强，但在这张 16 GB 卡上跑 35B 需要 3-bit 级量化、CPU offload 和大量调参。
 > L91: ## 硬件与系统要求
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XuanzhengZhou/qwen4-35b-a3b-5060ti 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f183826ea61f` · [字段定义](../../DATASET.md)*

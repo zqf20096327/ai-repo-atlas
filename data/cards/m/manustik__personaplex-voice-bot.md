@@ -45,12 +45,12 @@ TypeScript 模块化库，将 NVIDIA PersonaPlex（7B 全双工 speech-to-speech
 ```mermaid
 xychart-beta
     title "manustik/personaplex-voice-bot 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-19 10 → 2026-12-18 10（+0）
+2026-11-20 10 → 2026-12-19 10（+0）
 
 
 ---

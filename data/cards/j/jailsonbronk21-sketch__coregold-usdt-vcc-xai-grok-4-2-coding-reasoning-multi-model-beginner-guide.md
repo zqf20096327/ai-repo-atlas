@@ -40,6 +40,18 @@
 > L2: 马斯克旗下 xAI 正式推出 Grok 4.2 升级版，强化复杂代码生成与多步逻辑推理能力——专为新手与全栈玩家整理的保姆级多模型用卡攻略，教你用 CoreGold 虚拟卡 轻松订阅 Grok、ChatGPT、Claude 与 Ge
 > L10: ### 🗺️ 小白场景实战手册：在哪些具体场景下怎么用 CoreGold？
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jailsonbronk21-sketch/coregold-usdt-vcc-xai-grok-4-2-coding-reasoning-multi-model-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 20 --> 29
+    line [21, 28]
+```
+
+2026-12-18 21 → 2026-12-19 28（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bdbf312a751e` · [字段定义](../../DATASET.md)*

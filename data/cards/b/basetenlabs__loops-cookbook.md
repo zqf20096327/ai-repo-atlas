@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "basetenlabs/loops-cookbook 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-14", "2026-12-18"]
+    title "basetenlabs/loops-cookbook 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-14", "2026-12-19"]
     y-axis "stars" 6 --> 9
-    line [8, 7, 8, 8]
+    line [7, 8, 8]
 ```
 
-2026-11-19 8 → 2026-12-18 8（+0）
+2026-11-20 7 → 2026-12-19 8（+1）
 
 
 ---

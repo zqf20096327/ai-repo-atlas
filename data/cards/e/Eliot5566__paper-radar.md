@@ -41,6 +41,18 @@
 > L43: The daily workflow described below uses numeric judgement rather than generated summaries. It asks a model one yes/
 > L57: **Checked against real reviewers, not just claimed:** on four Cochrane reviews it had never seen, screening 19,447 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Eliot5566/paper-radar 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-12-18 49 → 2026-12-19 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `675ce88f6db8` · [字段定义](../../DATASET.md)*

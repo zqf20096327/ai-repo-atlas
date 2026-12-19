@@ -41,6 +41,18 @@ CodeArtist 把绘画风格编码为可复用的 Python 渲染代码：场景定�
 > L50: python -m pip install -e "./engine[video]"
 > L64: Same harbor, 24 ways to paint it. Copy a style ID into your prompt or pass it to `--style`. Reference paintings are
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sirujiang/CodeArtist 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `10e931cd7e04` · [字段定义](../../DATASET.md)*

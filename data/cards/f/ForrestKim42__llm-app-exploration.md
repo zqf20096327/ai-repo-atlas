@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ForrestKim42/llm-app-exploration 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "ForrestKim42/llm-app-exploration 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-19 23 → 2026-12-18 24（+1）
+2026-11-20 24 → 2026-12-19 24（+0）
 
 
 ---

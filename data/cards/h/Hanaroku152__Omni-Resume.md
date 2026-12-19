@@ -42,6 +42,18 @@
 > L103: 编辑和导出无需 API Key。使用 AI 测评时，默认只需填写一个 DeepSeek API Key，也可单独配置视觉模型。服务商可能对自动试连和测评收费。
 > L117: 本项目采用 PolyForm Noncommercial 1.0.0：非商业用途可免费使用、学习、修改和传播，分发原版或修改版时须保留协议文本或链接及 Required Notice。个人制作、导出、分享和投递自己的求职简历免费
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hanaroku152/Omni-Resume 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-18 6 → 2026-12-19 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c61a5e5b8b42` · [字段定义](../../DATASET.md)*

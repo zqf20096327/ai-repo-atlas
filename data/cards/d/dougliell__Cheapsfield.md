@@ -44,13 +44,13 @@ Windows 桌面应用，内置 ComfyUI 以无头子进程方式本地运行，通
 
 ```mermaid
 xychart-beta
-    title "dougliell/Cheapsfield 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-29", "2026-12-18"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    title "dougliell/Cheapsfield 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-29", "2026-12-19"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 11]
 ```
 
-2026-11-19 9 → 2026-12-18 11（+2）
+2026-11-20 10 → 2026-12-19 11（+1）
 
 
 ---

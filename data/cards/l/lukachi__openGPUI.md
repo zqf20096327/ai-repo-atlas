@@ -46,12 +46,12 @@ openGPUI 是 Herdr 终端里的一个原生 UI 渲染 mod：Agent 写一段 Open
 ```mermaid
 xychart-beta
     title "lukachi/openGPUI 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-21", "2026-12-16", "2026-12-19"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-21 3 → 2026-12-18 4（+1）
+2026-11-21 3 → 2026-12-19 4（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L3: This project provides an inventory optimization tool that uses synthetic data and applies demand forecasting, invent
 > L71: This enhanced version now supports **ALL 16 comprehensive inventory metrics**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saru2020/InventoryOptimizer 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-18 11 → 2026-12-19 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5e6061bfdfa9` · [字段定义](../../DATASET.md)*

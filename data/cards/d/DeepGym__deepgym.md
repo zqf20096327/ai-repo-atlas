@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
-**为 RL 训练团队与研究者的可验证奖励环境库**
+**为团队构建可验证奖励的 RL 环境并训练评估模型**
 
-Python 库，用于构建带可验证奖励的 RL 环境并记录 agent 轨迹。关键机制包括：QA 门（用空答案与 reward-hacking 答案攻击环境，得分即失败）、答案与验证器隔离运行（独立进程、无网络）、基础设施故障不计分（无 verdict 而非 0）。内置 38 个环境与多基准导入，支持 Docker/Daytona/Modal/E2B 沙箱，提供 verl、TRL、OpenRLHF、Axolotl、lm-eval 集成与本地 Web UI。许可为 PolyForm Noncommercial。
+DeepGym 是 Python 库与命令行工具，供构建强化学习环境（gym：任务、0-1 评分 grader、参考解答），训练前用 QA gate 校验 grader（参考解答须得分、空答案/作弊答案/破损版本须零分），在本地容器或云端沙箱隔离运行模型与 agent，逐步记录含 token 用量、成本与判定的 trace，并导出为训练数据。gym 可作为奖励函数接入 verl、TRL、OpenRLHF、Axolotl，支持 Harbor 任务格式互导。许可为 PolyForm Noncommercial，商业用途需商业授权。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Python 库，用于构建带可验证奖励的 RL 环境并记录 agent 轨迹�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- QA 门攻击环境：空答案、stub 或 reward-hack 答案得分则环境判失败
-- 答案在独立无网络进程运行，不能读取期望输出或篡改验证器
-- 基础设施故障返回无 verdict，训练集成将其排除在外
-- 轨迹记录含 provenance、token 用量与成本，导出 JSONL/Parquet/ATIF
+- QA gate 在训练前校验 grader：参考解答通过、空/作弊/破损答案零分
+- 模型与 agent 在隔离沙箱运行，grader 与模型代码分离
+- 逐步记录 trace（含 provenance、token 用量、成本、判定），支持 JSONL/Parquet/ATIF 导出
+- gym 作为奖励函数接入 verl/TRL/OpenRLHF/Axolotl，支持 Harbor 任务导入导出
 
 ## 适用场景
 
-- 为 GRPO 等 RL 训练构建通过 QA 检查的奖励环境
-- 将 Claude Code/Codex 等 agent 的多轮任务轨迹导出为训练数据
-- 对比 base 模型与 checkpoint 的 pass@k 并做显著性检验
-- 标注 LLM judge 与专家评审的一致性后再用于训练奖励
+- 为自己的任务构建带可验证奖励的 RL 训练环境
+- 训练前排查 grader 的漏洞与 shortcut
+- 记录并导出模型/agent 运行轨迹作训练与评估数据
+- 评估模型在各 gym 上的得分率与奖励方差
 
 ## 场景标签
 
@@ -38,22 +38,22 @@ Python 库，用于构建带可验证奖励的 RL 环境并记录 agent 轨迹�
 
 ## 证据(README 行号)
 
-> L11: DeepGym is a Python library for teams that build gyms and trace datasets, and for
-> L73: |A QA gate|Before you train, `deepgym qa` attacks each environment with answers that should earn nothing: empty, st
-> L227: |Training and eval|[verl][verl] (reward function and agent loops), [TRL][trl], [OpenRLHF][openrlhf], [Axolotl][axo
+> L11: DeepGym is a Python library and command-line tool for teams that build reinforcement
+> L26: - Exports traces for training and evaluation, and provides gyms as reward functions for
+> L159: A gym's grader is also its reward. DeepGym hands it to [verl][verl], [TRL][trl],
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "DeepGym/deepgym 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-18"]
+    title "DeepGym/deepgym 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-19"]
     y-axis "stars" 16 --> 89
-    line [25, 22, 76, 82, 83, 82, 82]
+    line [22, 76, 82, 83, 82, 82]
 ```
 
-2026-11-19 25 → 2026-12-18 82（+57）
+2026-11-20 22 → 2026-12-19 82（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7f912af8e056` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `04e0077d2df3` · [字段定义](../../DATASET.md)*

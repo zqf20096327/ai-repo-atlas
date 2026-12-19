@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "roampal-ai/roampal-core 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 52 --> 55
-    line [54, 53, 53]
+    title "roampal-ai/roampal-core 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-11-19 54 → 2026-12-18 53（-1）
+2026-11-20 53 → 2026-12-19 53（+0）
 
 
 ---

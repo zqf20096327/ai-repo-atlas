@@ -1,10 +1,10 @@
 # apache/maka
 
-⭐ 6,048 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/apache/maka) · [官网](https://maka.apache.org) · 组织维护 · 中文 README
+⭐ 6,048 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/apache/maka) · [官网](https://maka.apache.org) · 组织维护
 
-**本地优先的 agent 工作区：记录每次执行与工具回执**
+**本地优先的 Rust 原生 AI agent 工作台，多端统一运行**
 
-面向终端与桌面的本地优先 agent 工作区。后台 Rust Runtime Host 负责模型执行、沙箱、权限与 SQLite 状态，将每次运行、审批与工具回执写入可审计记录。提供终端 workbench 与桌面窗口两种外壳，共用同一 Host 进程；包含 NSH workbench UI、CLI、ACP server、插件 SDK、V8/Python 沙箱及容器化评测运行器。以 Apache 源码归档为官方发布，另有 npm 包装的平台二进制。构建需 Rust/Node.js 等工具链，Linux 桌面壳依赖 GTK4 等开发包。
+Apache 孵化项目，以单一 Rust Runtime Host 支撑桌面（macOS/Windows/Linux）、终端、iOS 与自托管 Web 等多端前端，后台负责模型执行、权限与 OS 沙箱，所有运行、审批和工具回执记录在追加式 SQLite 日志中。提供个人 agent（Baka）与待办审批队列、共享房间与并行 Git worktree worker、IM 桥接、笔记、插件与技能系统；70+ 内置模型供应商接入，可驱动 Claude Code/Codex 等外部编码 agent。桌面安装包与 npm CLI 均为便捷构建，正式发布为 ASF 签名源码包。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Rust Runtime Host 统一管理模型执行、沙箱与权限
-- SQLite 事件日志完整记录每次运行、审批与工具回执
-- 终端与桌面外壳运行同一 workbench UI，关窗后台继续执行
-- 提供 plugin-sdk 与容器化 Harbor 评测运行器
+- Rust Runtime Host 统一多端，关闭窗口不中断后台运行
+- 追加式 SQLite 日志记录每次运行、审批与工具回执
+- 70+ 内置模型供应商（含 Anthropic/OpenAI/Ollama 等）与 MCP/ACP 协议支持
+- 基于 Seatbelt/bubblewrap/MXC 的 fail-close 命令级 OS 沙箱
 
 ## 适用场景
 
-- 在本地终端运行 agent 并保留完整执行审计记录
-- 为 agent 开发插件并接入 Host 与 UI
-- 对 agent 在原生 Host 上做容器化评测
+- 在桌面、终端与手机之间切换并接续未完成的 agent 任务
+- 把本地工作区接入微信/飞书/Slack 等 IM 通道
+- 多 agent 并行 worktree 协作与审批队列管理
+- 通过自有服务器 Fleet 控制台管理多台机器
 
 ## 场景标签
 
-`模型评测` `Agent 框架` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Apache Maka (Incubating) is a local-first agent workspace for the terminal and desktop. A background Rust Runtime Ho
-> L50: |platform/|Plugin kernel, SQLite event log, Host runtime, V8/Python sandboxes, OS isolation, and Computer Use|
-> L51: |plugins/|Agent runtime, workspace tools, skills, settings, interactions, and shared domain contracts|
+> L5:  One Rust Runtime Host and one native UI engine across macOS, Windows, Linux, iOS, Terminal, and self-hosted Web ,
+> L20: Most agent tools are either a thin chat box wrapped in Electron or a headless CLI that loses state the moment a ter
+> L45: - **70+ Built-in Model Providers**: Anthropic, OpenAI, Google Gemini, DeepSeek, Kimi, MiniMax, Qwen, GLM, Groq, Ope
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "apache/maka 星数(近 24 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 5982 --> 6048
-    line [5987, 5996, 5995, 5996, 5997, 6000, 6005, 6011, 6014, 6017, 6021, 6026, 6031, 6030, 6028, 6027, 6029, 6033, 6032, 6035, 6036, 6039, 6041, 6043]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 5990 --> 6053
+    line [5996, 5995, 5996, 5997, 6000, 6005, 6011, 6014, 6017, 6021, 6026, 6031, 6030, 6028, 6027, 6029, 6033, 6032, 6035, 6036, 6039, 6041, 6043, 6048]
 ```
 
-2026-11-19 5,987 → 2026-12-18 6,043（+56）
+2026-11-20 5,996 → 2026-12-19 6,048（+52）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a279e0a2cd48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d89b704da7ca` · [字段定义](../../DATASET.md)*

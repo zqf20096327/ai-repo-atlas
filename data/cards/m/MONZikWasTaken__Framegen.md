@@ -2,9 +2,9 @@
 
 ⭐ 266 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MONZikWasTaken/Framegen) · [官网](https://chromewebstore.google.com/detail/framegen-frame-interpolat/hpdpcjakhclhljfdkpjolonjlopbdhfk) · 个人维护
 
-**浏览器视频实时神经插帧扩展：24-30fps 升至 60-240fps**
+**浏览器插件：为视频实时插帧，本地 WebGPU 运行**
 
-Chrome/Firefox 浏览器扩展，对页面任意 <video> 元素做实时神经插帧，输出 2x-6x 倍率或精确对齐显示器刷新率，含动画模式（不做持帧混合）、字幕保护、重复纹理修复与 2x 神经放大。推理由自研 FlyHigh 引擎的 WGSL 内核在 WebGPU 上运行，模型 FlyHighFG2 约 0.77M 参数（集成 GPU 用 0.25M 轻量版），全程本地执行、无服务器无遥测。提供 Web Store/AMO 安装与手动加载解包两种方式；不支持 DRM 视频（Netflix 等）。
+Chrome/Firefox 浏览器扩展，在本地显卡上用 WebGPU 与手写 WGSL 实现视频实时神经插帧，可将 24 fps 视频提升至 2x-6x 帧率，每帧约 3-4 ms。内置 FlyHigh 引擎的 FlyHighFG2（0.77M 参数）与轻量 FlyHighFG2s（0.25M）网络。功能含动画模式、字幕保护、重复纹理修复、神经 2x 放大与画质模式。模型权重采用 CC BY-NC 4.0 许可，不支持 DRM 站点。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Chrome/Firefox 浏览器扩展，对页面任意 <video> 元素做实时神经�
 
 ## 能力要点
 
-- 手写 WGSL 内核运行于原生 WebGPU，单帧插值约 3-4 ms
-- FlyHighFG2 模型约 0.77M 参数，集成 GPU 自动切换 0.25M 轻量版
-- 动画模式识别二/三帧持有的手绘帧，不做跨帧混合
-- 无 shader-f16 的 GPU 回退 f32 内核，画面相同、速度较慢
+- 手写 WGSL 在原生 WebGPU 上实时插帧，模型仅 2.9 MB
+- 支持 YouTube 及多数非 DRM 站点的任意 <video>，2x-6x 插帧
+- 动画模式、字幕保护、重复图案修复等针对性处理
+- 全部计算在本地显卡完成，不收集数据
 
 ## 适用场景
 
-- 在浏览器观看 24fps 电影或动画时实时补帧到 60-240fps
-- 插值屏幕录像、体育等在线视频
-- 用动画模式与 cadence 平滑改善动漫观感
-- 对低分辨率视频做 2x 神经放大
+- 在浏览器里把 24 fps 电影或动画看得更流畅
+- 为高刷新率显示器匹配视频帧率
+- 给录屏和体育视频实时补帧
 
 ## 场景标签
 
@@ -38,23 +37,22 @@ Chrome/Firefox 浏览器扩展，对页面任意 <video> 元素做实时神经�
 
 ## 证据(README 行号)
 
-> L5: **Smooth video in your browser.** An extension that turns 24 to 30 fps video into 60 to 240 fps in real time, with a
-> L6: neural network running on your GPU. No servers, no accounts, nothing leaves your computer.
-> L32: Since 2.0 the generation runs on the FlyHigh engine: its WGSL kernels
-> L33: compiled to WebAssembly, with the engine's Pacer deciding what to show on every display tick. The network is
+> L6: Framegen adds new frames between the real ones, so 24 fps video plays at 60, 120 or even 240 fps.
+> L41: Under the hood is the FlyHigh engine with its FlyHighFG2 network
+> L83: |**Upscale**|Neural 2x upscaling when the player is bigger than the video|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MONZikWasTaken/Framegen 星数(近 19 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18"]
+    title "MONZikWasTaken/Framegen 星数(近 20 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19"]
     y-axis "stars" 215 --> 270
-    line [219, 222, 223, 228, 232, 235, 242, 243, 246, 247, 249, 250, 252, 255, 258, 260, 262, 265, 266]
+    line [219, 222, 223, 228, 232, 235, 242, 243, 246, 247, 249, 250, 252, 255, 258, 260, 262, 265, 266, 266]
 ```
 
-2026-11-19 219 → 2026-12-18 266（+47）
+2026-11-20 219 → 2026-12-19 266（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `483c20c060de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f3e815505ea8` · [字段定义](../../DATASET.md)*

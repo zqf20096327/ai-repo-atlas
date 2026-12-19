@@ -45,13 +45,13 @@ agentloop 是一个轻量级 Python 多 agent 编排框架，将 orchestrator→
 
 ```mermaid
 xychart-beta
-    title "luckeyfaraday/athena-loops 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    title "luckeyfaraday/athena-loops 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
 ```
 
-2026-11-19 61 → 2026-12-18 62（+1）
+2026-11-20 62 → 2026-12-19 62（+0）
 
 
 ---

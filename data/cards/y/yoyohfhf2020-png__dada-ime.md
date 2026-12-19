@@ -42,6 +42,18 @@
 > L26: **用自己的 API 翻译长句或拼音候选。** 右键 **DA** 打开主面板，点 **翻译与快捷键 → 配置 API**。支持 DeepSeek、通义千问、智谱 GLM、豆包、硅基流动、OpenAI、Google Gemini、
 > L69: **首次使用**，在「翻译与快捷键」点「安装 Ollama」，从 Ollama 官网安装并启动。回到达达点「下载 Qwen 1.5B」，确认通过 Ollama 获取 qwen2.5:1.5b（约 1 GB）。下载完成后选中模型，点
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yoyohfhf2020-png/dada-ime 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7db7eded465b` · [字段定义](../../DATASET.md)*

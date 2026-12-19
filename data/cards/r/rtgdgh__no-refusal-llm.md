@@ -40,6 +40,18 @@ Abitmodels 是一个托管模型服务平台：提供三个经 abliteration（�
 > L10: - OpenAI-style request format
 > L23: 1. Sign up at Abitmodels and generate an API key
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rtgdgh/no-refusal-llm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 18
+    line [8, 17]
+```
+
+2026-12-18 8 → 2026-12-19 17（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ceaa9e30dceb` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L11: |`nori-core`|`crates/nori-core`|回合循环、上下文文件、工具、模型接口、插件与钩子、进程插件|
 > L15: |`nori-cli`|`crates/nori-cli`|`nori serve` 启动应用，`nori pkg` 在终端里管理插件|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangyuahn/nori 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `536564e3ced6` · [字段定义](../../DATASET.md)*

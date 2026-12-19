@@ -40,6 +40,18 @@
 > L28: #### Scenario 4: Subscribing to All Major AI Apps on One Clean Dashboard
 > L44: ## Simple Step-by-Step Setup Tutorial
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "keyshadougherty70-dev/coregold-usdt-vcc-beginner-guide-cross-border-shopping-travel-global-subscriptions 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 20 --> 28
+    line [21, 27]
+```
+
+2026-12-18 21 → 2026-12-19 27（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `281bc9fb753a` · [字段定义](../../DATASET.md)*

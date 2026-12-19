@@ -40,6 +40,18 @@
 > L9: Glidewise is a voice and screen agent for Windows. Hold a shortcut, say what you want ("open Notepad and write a sho
 > L15: OpenAI Skydive lets ChatGPT operate your computer by voice, but it runs only in the ChatGPT app for **Mac**. As of 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abdul-haadi/glidewise 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d5ee534ce5fe` · [字段定义](../../DATASET.md)*

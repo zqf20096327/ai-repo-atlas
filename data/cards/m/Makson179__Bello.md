@@ -2,9 +2,9 @@
 
 ⭐ 451 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Makson179/Bello) · 个人维护
 
-**给编程 Agent 加监督/评审/对抗角色的多模型编排 CLI**
+**为编码 agent 提供监督/评审/对抗角色编排以降低用量的 CLI 工具**
 
-Bello 以 CLI 形式围绕一个 coder 运行编程任务，外围提供四个可独立开关的角色：运行时 supervisor、完成度 reviewer、对抗测试者与本地日志蒸馏器（微调 ModernBERT，压缩工具输出）。每个角色可绑定不同模型与推理档位，来源可为 Codex/Claude Code 订阅或 API provider。附带 Goal mode（按可度量目标持续推进）、NNC 上下文压缩与 Smart Execution 并行工具执行。安装需 Python 3.11+，sandbox 依赖 macOS/Linux 的 bubblewrap 或 Windows 一次性准备；README 中的用量/得分对比为其自报测试数据。
+Bello 将一个编码任务交给 coder 执行，并在其外层提供四个可独立开关的角色：运行时监督者（拦截高风险命令、纠偏、重启失败运行）、完成评审者、对抗测试者和本地日志蒸馏器（微调的 ModernBERT，本地压缩工具输出）。各角色可用不同模型，支持 Codex/Claude Code 订阅、ACP harness 或 API provider，多 agent 并行与互相检查。Goal 模式按可测量目标持续运行，NNC 压缩历史上下文。安装为 pipx，Linux 依赖 bubblewrap 沙箱，Windows 需一次性沙箱准备。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Bello 以 CLI 形式围绕一个 coder 运行编程任务，外围提供四个�
 
 ## 能力要点
 
-- 四个可选角色（supervisor/reviewer/adversary/log distiller）独立开关，各自绑定模型
-- log distiller 为本地运行的微调 ModernBERT，压缩工具输出
-- Goal mode 与 NNC 上下文压缩支持长任务持续运行
-- Codex 与 Claude Code 插件内置配置 advisor，按任务推荐配置
+- coder 外四个可选角色（监督/评审/对抗/日志蒸馏）可独立开关，各自使用独立模型
+- 本地运行的微调 ModernBERT 日志蒸馏器压缩工具输出
+- Goal 模式按可测量目标持续运行并记录 GOAL_MAP.md
+- NNC 将旧对话历史压缩为摘要以支持长任务
 
 ## 适用场景
 
-- 用多个订阅/API 账号混搭模型降低编程 Agent 的用量消耗
-- 让 reviewer 与 adversary 独立检查 coder 的产出
-- 对有量化目标的任务（如 benchmark 得分）用 Goal mode 持续推进
-- 在编程 Agent 内通过插件让 advisor 推荐并执行配置
+- 用已有的 Codex/Claude Code 订阅降低每周用量
+- 让多个模型并行编码并互相检查结果
+- 对有可量化目标的任务持续迭代到评审通过
+- 压缩冗长工具输出以降低 API 等效成本
 
 ## 场景标签
 
@@ -39,21 +39,20 @@ Bello 以 CLI 形式围绕一个 coder 运行编程任务，外围提供四个�
 ## 证据(README 行号)
 
 > L16: Bello runs a coding task through a coder and four optional parts: a runtime
-> L19: model and reasoning effort, from a Codex or Claude Code subscription or from
-> L120: adversary rounds is a setting. Roles can use different providers, including
+> L21: Antigravity), or from an API provider. The four components can be enabled or
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Makson179/Bello 星数(近 14 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 388 --> 515
-    line [398, 412, 424, 443, 458, 478, 505, 503, 451, 452, 453, 452, 451, 451]
+    title "Makson179/Bello 星数(近 13 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 403 --> 514
+    line [412, 424, 443, 458, 478, 505, 503, 451, 452, 453, 452, 451, 451]
 ```
 
-2026-11-19 398 → 2026-12-18 451（+53）
+2026-11-20 412 → 2026-12-19 451（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `fdc9cce96cdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b4e9ad8115cb` · [字段定义](../../DATASET.md)*

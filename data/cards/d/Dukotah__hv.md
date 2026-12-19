@@ -41,6 +41,18 @@
 > L16: every agent on your machine, **ranked by who is waiting on you**, and runs them
 > L107: and talk to them, and `hv mcp` exposes the same as an MCP server. See
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dukotah/hv 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-18 4 → 2026-12-19 7（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9af92b194377` · [字段定义](../../DATASET.md)*

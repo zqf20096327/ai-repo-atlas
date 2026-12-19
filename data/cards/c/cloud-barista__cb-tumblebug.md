@@ -1,10 +1,10 @@
 # cloud-barista/cb-tumblebug
 
-⭐ 82 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cloud-barista/cb-tumblebug) · [官网](https://cloud-barista.github.io/cb-tumblebug/) · 组织维护
+⭐ 82 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cloud-barista/cb-tumblebug) · [官网](https://cloud-barista.github.io/cb-tumblebug/) · 组织维护 · 中文 README
 
-**多云基础设施编排系统：统一管理多家云资源并提供自然语言操作接口**
+**多云基础设施编排系统，含 MCP 自然语言管理**
 
-Cloud-Barista 项目下的多云基础设施管理系统，通过 CB-Spider 云 API 控制器对接 AWS、Azure、GCP、阿里巴巴云等，提供资源开通、编排、加密凭据管理（OpenBao）、可视化地图界面与自动化部署推荐。部署方式以 Docker Compose 为主，另提供 Kubernetes Helm chart（Beta）。AI 部分为可选启用的 MCP Server，允许通过 Claude、VS Code 等助手以自然语言操作基础设施。项目未到 1.0，官方声明功能尚不稳定。
+Cloud-Barista 项目的多云基础设施管理系统，用 Go 编写，提供跨 AWS、Azure、GCP、Alibaba Cloud 等云服务商的资源供给、管理与编排，抽象为统一接口与可视化地图 GUI。核心机制包括加密凭证管理（OpenBao/Vault 兼容）、自动部署、docker compose 或 Helm 部署方式。AI 相关功能：通过 MCP Server 支持以自然语言经由 Claude、VS Code 等助手控制基础设施，并提供 GPU 多云 LLM serving、Hermes Agent 部署等用例指南。README 声明尚未到 1.0，生产使用需谨慎。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Cloud-Barista 项目下的多云基础设施管理系统，通过 CB-Spider 云 
 
 ## 能力要点
 
-- 统一界面编排 AWS/Azure/GCP/阿里巴巴云等多云资源
-- MCP Server 支持通过 AI 助手以自然语言管理基础设施
-- 跨多云部署 GPU 实例用于 LLM/ML 工作负载的脚本示例
-- 凭据混合加密与 OpenBao 密钥管理
+- 多云编排：单平台管理 AWS/Azure/GCP/Alibaba 等云资源
+- MCP Server 支持自然语言控制基础设施（3 层 FinOps 护栏）
+- Helm chart 支持 Kubernetes 部署（Beta）
+- 凭证经 OpenBao 加密管理，支持 credentials.yaml 加密流程
 
 ## 适用场景
 
-- 在多家云服务商之间统一开通和管理基础设施
-- 通过 Claude 或 VS Code 用自然语言执行云资源操作
-- 在多个云上并行部署 GPU 实例运行 LLM
+- 在统一平台上供给和管理多个云服务商的资源
+- 通过 Claude/VS Code 等 AI 助手以自然语言操作多云基础设施
+- 跨云部署 GPU 上的 vLLM/Ollama LLM 服务与基准测试
+- 部署跨 AWS/Azure/GCP/OpenStack 的自主 AI agent
 
 ## 场景标签
 
- · 领域:云计算/多云管理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L23: **CB-Tumblebug (CB-TB)** is an advanced **multi-cloud infrastructure management system** that enables seamless prov
 > L31: - **🤖 AI-Powered Management**: NEW! Control infrastructure using natural language via our MCP Server
-> L66: - Control CB-Tumblebug through AI assistants like Claude and VS Code
-> L67: - Natural language interface for infrastructure provisioning and management using MCP (Model Context Protocol)
+> L73: - Natural language interface for infrastructure provisioning and management using MCP (Model Context Protocol, Stre
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cloud-barista/cb-tumblebug 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-19 82 → 2026-12-18 82（+0）
+2026-11-20 82 → 2026-12-19 82（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b53377639bde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9cfce983a618` · [字段定义](../../DATASET.md)*

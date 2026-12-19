@@ -45,12 +45,12 @@ OP.GG 维护的 Laravel/Lumen Composer 包，以路由优先方式注册 MCP 端
 ```mermaid
 xychart-beta
     title "opgginc/laravel-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 330 --> 332
     line [331, 331]
 ```
 
-2026-11-19 331 → 2026-12-18 331（+0）
+2026-11-20 331 → 2026-12-19 331（+0）
 
 
 ---

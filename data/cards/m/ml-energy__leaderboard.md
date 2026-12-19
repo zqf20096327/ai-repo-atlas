@@ -43,13 +43,13 @@ The ML.ENERGY Leaderboard 的源码仓库，提供展示 ML.ENERGY 基准测试�
 
 ```mermaid
 xychart-beta
-    title "ml-energy/leaderboard 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "ml-energy/leaderboard 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-11-19 14 → 2026-12-18 15（+1）
+2026-11-20 14 → 2026-12-19 15（+1）
 
 
 ---

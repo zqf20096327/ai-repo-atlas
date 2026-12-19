@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dell-research-harvard/linktransformer 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-18"]
-    y-axis "stars" 147 --> 151
-    line [148, 149, 150, 150]
+    title "dell-research-harvard/linktransformer 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
+    y-axis "stars" 148 --> 151
+    line [149, 150, 150]
 ```
 
-2026-11-19 148 → 2026-12-18 150（+2）
+2026-11-20 149 → 2026-12-19 150（+1）
 
 
 ---

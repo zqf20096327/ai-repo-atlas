@@ -40,6 +40,18 @@ Abitmodels 是一个托管推理平台，将 abliterated（在权重层面移除
 > L8: This repo tracks the project behind Abitmodels, a platform serving abliterated language
 > L16: - OpenAI-compatible `chat/completions` endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mitulbidx/open-source-llm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 13
+    line [6, 12]
+```
+
+2026-12-18 6 → 2026-12-19 12（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `97506f1b75f5` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ mneme 是一个本地运行的 Agent 记忆工具：通过 hook 采集 Claude Co
 > L55: - **Start with context.** New sessions receive Core, which contains working preferences, summaries, and recent reco
 > L59: - **Find details when you need them.** Agents can search older prompts with MCP.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deepbluemoon/mneme 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-18 6 → 2026-12-19 9（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1fd654c4e913` · [字段定义](../../DATASET.md)*

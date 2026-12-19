@@ -44,13 +44,13 @@ ComfyUI 自定义节点集，在导出环节为生成的图像和视频添加隐
 
 ```mermaid
 xychart-beta
-    title "ariadne-mark/ComfyUI-Ariadne-Mark 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-12-18"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "ariadne-mark/ComfyUI-Ariadne-Mark 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-19 8 → 2026-12-18 10（+2）
+2026-11-20 9 → 2026-12-19 10（+1）
 
 
 ---

@@ -40,6 +40,18 @@ macOS 14+ 上的语音助手，可命名并用唤醒词调用，通过辅助功�
 > L5:  An open-source alternative to OpenAI Skydive for macOS. A voice assistant that uses your apps, runs terminal comman
 > L19: It reads the screen through macOS Accessibility, clicks and types like you would, runs commands in a sandbox, and a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BurdenOff/fluidAct 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d39709532f81` · [字段定义](../../DATASET.md)*

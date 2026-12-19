@@ -2,9 +2,9 @@
 
 ⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
 
-**大型图像/视频数据集的 AI 辅助整理工具，服务 LoRA 训练**
+**AI 辅助的图像/视频数据集标注桌面工具：打标、裁剪、遮罩**
 
-基于 Qt 的桌面应用，为扩散模型/LoRA 训练数据准备提供一站式流程：媒体浏览、图像与掩码编辑、手动与自动打标（支持 grounding 与多轮对话模板）、批量处理与统计过滤。AI 部分通过独立推理子进程在本地或经 SSH 在远程机器上运行多种打标、描述、分割、放大、嵌入模型，支持 GPU 加速、CPU offload 与 NF4/INT8 量化。可仅安装 GUI 而不带 AI 组件，也可在无头服务器上仅装推理后端。
+基于 Qt 的桌面应用，面向大规模图像/视频数据集的训练数据准备：提供媒体浏览、图像/遮罩编辑、手动与自动打标、批量处理、统计过滤等功能。AI 部分支持本地或 SSH 远程推理，可运行打标（JoyTag/WD）、图说（Florence-2/InternVL/Qwen-VL 等）、遮罩（YOLO/SAM3/RMBG-2.0）、放大（spandrel 后端）与嵌入（CLIP/SigLIP）模型，含 GPU 加速、NF4/INT8 量化与独立推理子进程。需 Python 3.10+，通过脚本安装到虚拟环境。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 支持 JoyTag、Florence-2、Qwen-VL、JoyCaption 等多种打标/描述/分割模型架构
-- 本地及多台远程机器 SSH 推理，独立子进程隔离崩溃并完全清理 VRAM
-- 批量打标、裁剪、掩码与缩放，含宏录制与规则化标签变换
-- 安装时可选择纯 GUI（不含 AI 组件）或仅推理后端
+- 支持 JoyTag/WD 打标、Florence-2/InternVL/Qwen-VL 等图说模型、SAM3/YOLO/RMBG-2.0 遮罩模型
+- 本地及多台远程机器 SSH 推理，独立子进程隔离崩溃并清理 VRAM
+- 支持 GGUF 格式模型与 NF4/INT8 即时量化
+- 批量打标、批量遮罩与宏录制，可处理百万级文件
 
 ## 适用场景
 
-- 为 LoRA/扩散模型训练批量生成图像打标与掩码
-- 裁剪、缩放、分割处理训练用图像和视频
-- 按语义提示对大型数据集排序与筛选子集
+- 为 LoRA/扩散模型微调准备图像与视频数据集
+- 批量生成和编辑图片标签与句子级图说
+- 用检测与分割模型半自动生成训练用遮罩
+- 整理、过滤大型图片数据集并导出统计
 
 ## 场景标签
 
-`图像视频处理` `目标检测` · 领域:感知与多模态
+`图像视频处理` `目标检测` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3: **AI-assisted media curator for large image/video datasets. Streamlined captioning, cropping, masking for LoRA/diffu
-> L76:  - Support for state-of-the-art captioning and masking models
-> L145: 2. Run `setup.sh` on Linux, `setup.bat` on Windows.
+> L75: - **🔮 AI Assistance**:
+> L79:  - Run inference locally and/or on multiple remote machines over SSH ?
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FennelFetish/qapyq 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-12-03", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-12-03", "2026-12-19"]
     y-axis "stars" 162 --> 167
     line [163, 164, 166, 166]
 ```
 
-2026-11-19 163 → 2026-12-18 166（+3）
+2026-11-20 163 → 2026-12-19 166（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7664fdb22b20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `92a62a9b917b` · [字段定义](../../DATASET.md)*

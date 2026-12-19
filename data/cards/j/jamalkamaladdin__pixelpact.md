@@ -44,13 +44,13 @@ CLI 与 MCP 服务器组合：用 Playwright 打开参考页，提取每个可�
 
 ```mermaid
 xychart-beta
-    title "jamalkamaladdin/pixelpact 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 10 --> 17
-    line [16, 11, 11]
+    title "jamalkamaladdin/pixelpact 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-19 16 → 2026-12-18 11（-5）
+2026-11-20 11 → 2026-12-19 11（+0）
 
 
 ---

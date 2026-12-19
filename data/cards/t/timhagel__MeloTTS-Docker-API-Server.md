@@ -40,6 +40,18 @@
 > L3:  Turn text into speech in six languages with one HTTP request.
 > L17: docker run --name melotts-server -p 127.0.0.1:8888:8080 timhagel/melotts-api-server:latest
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "timhagel/MeloTTS-Docker-API-Server 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-18 55 → 2026-12-19 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `310c80b4862c` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "stackblitz/query-new 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 36 --> 54
-    line [37, 53]
+    title "stackblitz/query-new 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 33 --> 86
+    line [37, 53, 82]
 ```
 
-2026-12-17 37 → 2026-12-18 53（+16）
+2026-12-17 37 → 2026-12-19 82（+45）
 
 
 ---

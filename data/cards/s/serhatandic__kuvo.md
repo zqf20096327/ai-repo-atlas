@@ -44,13 +44,13 @@ Kuvo Code 是 macOS/Linux/Windows 上的 GPUI 原生桌面应用，作为编码 
 
 ```mermaid
 xychart-beta
-    title "serhatandic/kuvo 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-12-18"]
-    y-axis "stars" 74 --> 78
-    line [75, 76, 77, 77]
+    title "serhatandic/kuvo 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-19"]
+    y-axis "stars" 75 --> 78
+    line [76, 77, 77]
 ```
 
-2026-11-19 75 → 2026-12-18 77（+2）
+2026-11-20 76 → 2026-12-19 77（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L21: Say what you want in your own words. OpenPeeP plans it with a streaming LLM, runs each step the moment it is writte
 > L46: - **Fast paths first.** Accessibility presses, real key-code typing, menus and LaunchServices take milliseconds; th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "the-ternellius/OpenPeeP 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-18 11 → 2026-12-19 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2d1f18cf9104` · [字段定义](../../DATASET.md)*

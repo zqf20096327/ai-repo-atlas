@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Abhinav1004/Distracted-Driver-Detection 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-19 64 → 2026-12-18 64（+0）
+2026-11-20 64 → 2026-12-19 64（+0）
 
 
 ---

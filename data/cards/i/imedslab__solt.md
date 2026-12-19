@@ -2,9 +2,9 @@
 
 ⭐ 269 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/imedslab/solt) · [官网](https://imedslab.github.io/solt/) · 组织维护
 
-**深度学习数据增强库：图像/掩码/关键点等同步变换**
+**深度学习数据增强库：多类型样本同步变换**
 
-solt 是面向深度学习的数据增强库，将图像、分割掩码、距离图、关键点、边界框和标签放入同一容器，经同一条变换管线处理并保持一致性；后端基于 OpenCV，输出可直接用于 PyTorch（含 DataLoader 多进程安全）。支持弹性变换（ThinPlateSpline）、变换流与几何变换融合、管线序列化为 JSON/YAML。限制：图像仅支持 1/3 通道、uint8/uint16 dtype，含关键点时不支持反射填充。以 pip 包分发，附可运行文档与示例。
+面向深度学习的数据增强库，将图像、分割掩码、距离图、关键点、边界框与标签放入同一容器，经同一变换管线保持彼此一致；后端为 OpenCV，输出可直接供 PyTorch 使用。支持 ThinPlateSpline 弹性变换、变换流随机选择、几何变换融合与 JSON/YAML 序列化，并提供基于标签/掩码内容的条件增强（LabelIn、MaskHas 等）。README 详述 dtype/通道约束、多进程可复现性与 macOS fork 问题。以 pip 包发布，MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ solt 是面向深度学习的数据增强库，将图像、分割掩码、距离
 
 ## 能力要点
 
-- 多类型标注同容器处理，变换保持彼此一致，不一致时报错
-- ThinPlateSpline 弹性变换带动图像、掩码、关键点、边界框
-- 连续几何变换融合为一次 warp，管线可序列化为 JSON/YAML
-- 输出 PyTorch 张量，对 DataLoader 多进程可复现
+- 图像、掩码、距离图、关键点、框与标签在同一容器中同步变换
+- 条件增强：按标签或掩码内容选择性地仅增强部分数据
+- 管线可序列化为 JSON/YAML，连续几何变换可融合为一次 warp
+- PyTorch 张量输出，含 DataLoader 多进程复现与线程安全说明
 
 ## 适用场景
 
-- 为图像分割、关键点检测训练准备同步增强的数据
-- 医学影像（MRI）与掩码的增强处理
-- 需要增强管线可复现、可序列化的深度学习训练流程
+- 为图像分割训练同时增强图像与多类掩码
+- 医学影像（MRI）与关键点/边界框检测的数据预处理
+- 需要可复现增强的多进程训练流程
 
 ## 场景标签
 
- · 领域:深度学习工具/数据增强
+ · 领域:机器学习/数据预处理
 
 ## 证据(README 行号)
 
 > L9: A data augmentation library for Deep Learning that treats a training sample as a whole: images, segmentation masks,
-> L11: together, and every transform keeps them consistent with each other. OpenCV is in its backend, and the result
 > L22: - Tensors for PyTorch out of the box, safe for the `DataLoader` workers
+> L165: Aleksei Tiulpin,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "imedslab/solt 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 268 --> 270
     line [269, 269]
 ```
 
-2026-11-19 269 → 2026-12-18 269（+0）
+2026-11-20 269 → 2026-12-19 269（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `13a9161da2d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7a182d3d8082` · [字段定义](../../DATASET.md)*

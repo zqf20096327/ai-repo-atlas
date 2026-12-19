@@ -46,13 +46,13 @@ VeyraX 是连接 AI Agent 与外部工具的基础设施层：单个 API key 让
 
 ```mermaid
 xychart-beta
-    title "VeyraX/veyrax-platform 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "VeyraX/veyrax-platform 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-19 10 → 2026-12-18 11（+1）
+2026-11-20 11 → 2026-12-19 11（+0）
 
 
 ---

@@ -45,13 +45,13 @@ ComfyUI 自定义节点包加内置网页面板，覆盖五件事：LoRA 批量�
 
 ```mermaid
 xychart-beta
-    title "Ararararararaki/comfyui-anima-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-09", "2026-12-18"]
+    title "Ararararararaki/comfyui-anima-toolkit 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-19"]
     y-axis "stars" 41 --> 46
-    line [42, 43, 44, 45]
+    line [42, 43, 44, 45, 45]
 ```
 
-2026-11-19 42 → 2026-12-18 45（+3）
+2026-11-20 42 → 2026-12-19 45（+3）
 
 
 ---

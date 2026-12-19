@@ -41,6 +41,18 @@
 > L38: All statements, measurements, and logs in this study are categorized according to a strict three-tier evidential fr
 > L91: The probe scripts in `scripts/` (mirrored under `part1-the-cage/scripts/`) are standalone Python 3 and are meant to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sys-dissect/gemini-notebook-sandbox-architecture 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-18 9 → 2026-12-19 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9cd508cf52a3` · [字段定义](../../DATASET.md)*

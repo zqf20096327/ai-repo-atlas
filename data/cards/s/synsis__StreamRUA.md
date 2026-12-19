@@ -42,6 +42,18 @@
 > L18: All 187 canonical StreamRUA episodes (`80` LIBERO-PRO + `40` Standard LIBERO + `25` RoboSuite 1.5 + `42` RoboDojo, 
 > L121: ## Quickstart
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "synsis/StreamRUA 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-18 14 → 2026-12-19 16（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `56d6c8874d00` · [字段定义](../../DATASET.md)*

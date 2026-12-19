@@ -2,9 +2,9 @@
 
 ⭐ 368 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DanielOu1208/stardive) · 个人维护
 
-**在 iPhone 本机实时运行的语音操作代理**
+**运行在 iPhone 上的语音 agent：实时操作手机界面**
 
-Stardive 是运行在 iPhone 本机的语音代理：用户说出指令后，通过屏幕读取（截图+编号元素列表）交给视觉模型输出动作行（tap/type/open），经设备上的 runner 执行点击、输入与滑动，Dynamic Island 实时显示状态。语音流式转写由 Soniox 提供，模型经 OpenRouter 调用，密钥存于 Keychain，无 Stardive 自有服务器。需 Mac+Xcode 自行源码构建并用开发者签名安装，要求 iOS 27 及 Developer Mode，标注为实验性项目。
+Stardive 是运行在 iPhone 上的语音控制 agent：语音转写后，视觉模型读取屏幕截图与编号元素列表，输出 tap/type/open 等动作行并流式执行。支持句子未说完即启动、随时语音打断、高风险动作（发送/支付/删除）前三秒倒计时，Dynamic Island 显示状态。分发方式为下载 IPA 并自行签名，或从源码构建（需 Mac+Xcode）；动作模型经 OpenRouter 接入，语音输入可选 Soniox 或 Apple Speech，密钥存于手机 Keychain，无自有服务器。需 iOS 27+，标记为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Stardive 是运行在 iPhone 本机的语音代理：用户说出指令后，通
 
 ## 能力要点
 
-- 句子说了一半即开始执行，安全步骤先行，风险动作等待整句并有三秒倒计时
-- 首动作延迟 0.3–0.5s，动作行随模型流式输出即时执行
-- 支持语音打断，stop/home/scroll 等指令不经模型
-- 无账号，使用用户自己的 Soniox 与 OpenRouter 密钥
+- 语音驱动 tap/type/swipe，动作行随模型流式输出即时执行
+- 早启动与语音打断机制；高风险动作前 3 秒倒计时
+- 动作模型与语音模型可在设置中独立选择（OpenRouter 目录/Soniox/Apple Speech）
+- 提供商密钥仅存于 iPhone Keychain，无 Stardive 服务器
 
 ## 适用场景
 
-- 用语音直接操控 iPhone 打开应用、输入与操作界面
-- 双手不便时通过语音完成手机操作
-- 基于源码研究在设备端运行的语音 agent 架构
+- 语音让手机自动完成跨应用操作（计算、翻译、起草消息）
+- 查看 Dynamic Island 了解听到与执行的实时状态
+- 在手机端用视觉模型驱动 UI 自动化实验
 
 ## 场景标签
 
@@ -37,9 +37,22 @@ Stardive 是运行在 iPhone 本机的语音代理：用户说出指令后，通
 
 ## 证据(README 行号)
 
-> L13: Stardive is a voice agent that operates an iPhone in real time, running on the phone itself. Say "open the calculat
-> L89: Your speech streams to Soniox, which returns words as you say them. The loop reads the screen through the runner (a
+> L15: Stardive is a voice agent that runs on your iPhone. Tell it what you want to do and it taps, types and swipes acros
+> L137: The speech recognizer turns your voice into instructions. The loop reads the screen through the runner (a screensh
+> L137: The speech recognizer turns your voice into instructions. The loop reads the screen through the runner (a screensh
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DanielOu1208/stardive 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 212 --> 382
+    line [226, 368]
+```
+
+2026-12-18 226 → 2026-12-19 368（+142）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `24176ce098f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b7c89cc4ac87` · [字段定义](../../DATASET.md)*

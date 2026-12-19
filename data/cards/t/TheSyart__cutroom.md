@@ -41,6 +41,18 @@
 > L5: Cutroom 是 macOS 上的开源 **AI 原生视频剪辑工作台**，打开即直达剪辑画布，无开屏等待。导入口播或录屏，告诉 Agent 哪些内容值得保留；在场景画布回看剪口、字幕和动效，可以继续提修改，也可以让 Agent 完
 > L12: 2. **告诉 Agent 怎么剪。** 在「设置 › ACP」连接本机官方 CLI（Claude Code、Codex、Antigravity 或 Grok）并同步模型，或在外部 Agent 中通过 MCP 直接操控同一工程。在
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheSyart/cutroom 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ec0f910f60ac` · [字段定义](../../DATASET.md)*

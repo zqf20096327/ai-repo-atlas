@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dwamaker/PatchTicker 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-12-18"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 7, 7]
+    title "dwamaker/PatchTicker 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
+    y-axis "stars" 4 --> 8
+    line [5, 7, 7]
 ```
 
-2026-11-19 3 → 2026-12-18 7（+4）
+2026-11-20 5 → 2026-12-19 7（+2）
 
 
 ---

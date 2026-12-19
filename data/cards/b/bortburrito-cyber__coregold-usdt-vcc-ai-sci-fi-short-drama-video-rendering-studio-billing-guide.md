@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 18 --> 83
-    line [23, 38, 60, 67, 77, 76, 78]
+    line [23, 38, 60, 67, 77, 76, 78, 78]
 ```
 
-2026-12-10 23 → 2026-12-18 78（+55）
+2026-12-10 23 → 2026-12-19 78（+55）
 
 
 ---

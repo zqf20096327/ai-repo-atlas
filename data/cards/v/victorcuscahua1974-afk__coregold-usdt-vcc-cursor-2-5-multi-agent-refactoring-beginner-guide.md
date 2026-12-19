@@ -41,6 +41,18 @@
 > L5: **Cursor 2.5 Launches Parallel Multi-Agent Refactoring: How Beginners Clear Payments & Cap API Spend with CoreGold (
 > L14: Use **CoreGold**. You do not need a foreign bank account or complicated paperwork. In about 3 minutes, you can depo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 14
+    line [5, 13]
+```
+
+2026-12-18 5 → 2026-12-19 13（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3b339f2d8527` · [字段定义](../../DATASET.md)*

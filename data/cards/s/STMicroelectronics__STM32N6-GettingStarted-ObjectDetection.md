@@ -44,13 +44,13 @@ ST 官方提供的 STM32N6 嵌入式目标检测应用包：在 NPU 上运行 ST
 
 ```mermaid
 xychart-beta
-    title "STMicroelectronics/STM32N6-GettingStarted-ObjectDetection 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-05", "2026-12-18"]
+    title "STMicroelectronics/STM32N6-GettingStarted-ObjectDetection 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-05", "2026-12-18", "2026-12-19"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31]
+    line [29, 30, 31, 31]
 ```
 
-2026-11-19 29 → 2026-12-18 31（+2）
+2026-11-20 29 → 2026-12-19 31（+2）
 
 
 ---

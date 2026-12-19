@@ -45,12 +45,12 @@ Windows 桌面哈希破解工具：原生 Python/CPU 哈希路径（MD5、SHA �
 ```mermaid
 xychart-beta
     title "serptail/p0-Password-Cracking-Tool 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-13", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-13", "2026-12-19"]
     y-axis "stars" 17 --> 21
     line [20, 18, 18]
 ```
 
-2026-11-19 20 → 2026-12-18 18（-2）
+2026-11-20 20 → 2026-12-19 18（-2）
 
 
 ---

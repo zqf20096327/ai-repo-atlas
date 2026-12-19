@@ -2,9 +2,9 @@
 
 ⭐ 424 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
-**自托管 AI agent 管理服务器：运行、限制、审批、审计**
+**自托管 AI 代理管理系统：限权、审批、审计每一步**
 
-一个部署在自有基础设施上的 AI agent 管理系统：agent 以版本化 JSON 配置定义（模型、prompt、工具、记忆、审批点），支持 19 个 LLM 提供商、RAG、持久记忆与多 agent 组讨论。核心机制为四要素——运行、限制（速率/成本预算、无 eval）、审批（人工介入 Manager/Slack/MCP）、记录（HMAC 签名的追加式审计台账，内置 GDPR/CCPA 删除导出）。单 Docker 镜像提供 REST API、管理面板与聊天 UI，Apache-2.0 许可，面向需要治理与合规的企业部署。
+EDDI 是一个部署在自有服务器上的 AI 代理管理服务（非库）：代理以版本化 JSON 配置定义模型、提示词、工具与知识库，支持 19 个模型供应商与本地模型、多代理群组讨论、持久记忆、RAG（8 嵌入供应商/6 向量库）、人工审批门与 HMAC 签名的追加式审计账本，内置 GDPR/CCPA 删除导出。以单个 Docker 镜像提供 REST API、管理面板与聊天 UI，可跑在 Docker Compose/Kubernetes/OpenShift，基于 MongoDB 或 PostgreSQL。Apache-2.0，另提供商业支持。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- agent 为版本化 JSON 配置，可 diff、导出 ZIP、跨实例同步
-- MCP server（135 工具）/MCP client、A2A、OpenAI 兼容 /v1 API
-- 审批门：整轮对话、单次工具调用或组讨论阶段等待人工
-- 追加式 HMAC 签名审计台账与 GDPR/CCPA 删除导出
+- 代理即版本化 JSON 配置，可 diff、导出 ZIP、跨实例同步
+- 工具白名单、速率与成本预算限制，无 eval/脚本引擎
+- 审批门（整轮/单工具调用/群组阶段）与 HMAC 签名审计账本
+- MCP server（136 工具）/MCP client、A2A、OpenAI 兼容 API
 
 ## 适用场景
 
-- 在企业自有服务器上运行受治理的 AI agent 团队
-- 为关键决策设置人工审批并保留可审计的操作记录
-- 通过 Claude/Cursor 等 MCP 客户端构建和管理 agent
-- 满足 GDPR/CCPA 合规要求的对话系统部署
+- 在企业自有基础设施上托管并管控 AI 代理团队
+- 代理执行关键操作前插入人工审批流程
+- 对接 Slack/IDE 助手让已有 assistant 治理化地调用内部 API 与知识库
+- 需要合规审计记录的行业部署（HIPAA/EU AI Act 指南）
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `Agent 框架` · 领域:Agent 开发
+`多智能体` `聊天机器人` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **The open-source AI agent management system.** Run teams of AI agents on your own infrastructure, limit what they 
-> L29: - **Open protocols.** EDDI is an MCP server (135 tools) and an MCP client, speaks A2A, and can serve deployed agent
+> L29: - **Open protocols.** EDDI is an MCP server (136 tools) and an MCP client, speaks A2A, and can serve deployed agent
+> L31: EDDI is a service you deploy, not a library you import. If you want agent logic inside your own Java application, a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "labsai/EDDI 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "labsai/EDDI 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 390 --> 427
-    line [393, 394, 416, 421, 422, 423, 424]
+    line [393, 394, 416, 421, 422, 423, 424, 424]
 ```
 
-2026-11-19 393 → 2026-12-18 424（+31）
+2026-11-20 393 → 2026-12-19 424（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `fdc7b4577f02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bff0c79b6417` · [字段定义](../../DATASET.md)*

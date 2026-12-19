@@ -45,12 +45,12 @@ Argoz 部署在用户自己的 Cloudflare 账户（含免费计划），使用�
 ```mermaid
 xychart-beta
     title "williamslml/gtm-auto-event-tracking 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    x-axis ["2026-12-17", "2026-12-19"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-17 4 → 2026-12-18 4（+0）
+2026-12-17 4 → 2026-12-19 4（+0）
 
 
 ---

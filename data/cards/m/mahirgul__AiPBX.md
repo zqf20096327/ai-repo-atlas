@@ -2,9 +2,9 @@
 
 ⭐ 182 · PHP · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
-**自托管企业 IP PBX 电话系统，内置 AI 语音坐席**
+**基于 Asterisk 22 的自托管企业 IP PBX 与统一通信系统**
 
-基于 Asterisk 22 + PHP 8 + MariaDB 的自托管企业电话与统一通信系统，MIT 许可、零坐席费。提供分机/中继/IVR、WebRTC 软电话、团队聊天、传真、呼叫中心队列与报表，配 Android/iOS 应用。AI 部分：STT→LLM→TTS 级联与 Realtime 语音坐席、知识库 RAG、本地 CPU TTS、语音信箱摘要与呼叫评分；另有自然语言拨号计划助手。经安装脚本部署于 Ubuntu，需 2 GB 内存与 10 GB 磁盘。
+自托管企业电话系统，基于原生 Asterisk 22（PJSIP）与 PHP 8 MVC 门户构建，MIT 许可、无按席位收费。功能覆盖分机/中继/IVR/会议/传真、呼叫中心队列与报表、浏览器 WebRTC 软电话、群聊与视频会议，并提供 Android/iOS 原生应用。内置 AI 语音代理采用 Deepgram 流式 STT → LLM → TTS 级联与 Realtime 模式，支持预约冲突检查、知识库 RAG、本地 CPU TTS 与自然语言拨号计划助手。要求 Ubuntu Server 26.04 LTS+、2 GB 内存、10 GB 磁盘，通过一键脚本安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 级联（STT→LLM→TTS）与 Realtime 语音坐席（ARI/AudioSocket）
-- 知识库 RAG 与本地 CPU TTS（EMA、Piper、Kokoro）
-- 呼叫中心：实时队列、监听/耳语/强插、PDF/XLSX 报表
-- Nginx 443 单端口复用 HTTPS/WebRTC/TURNS/SIP-TLS
+- 内置 AI 语音代理：Deepgram STT→LLM→TTS 级联与 Realtime 模式，含知识库 RAG 与本地 CPU TTS
+- 原生 Asterisk 22 + PJSIP，覆盖分机、中继、IVR、传真（T.38/G.711）与呼叫中心队列
+- 浏览器 WebRTC 软电话、Go WebSocket 群聊、SFU 视频会议及 Android/iOS 应用
+- Nginx 443 单端口复用 HTTPS/WebRTC/TURNS/SIP-TLS，支持可选后量子 TLS
 
 ## 适用场景
 
-- 搭建自托管的企业电话系统与呼叫中心
-- 为客服热线配置 AI 语音坐席与知识库问答
-- 统一管理桌面话机、浏览器软电话与手机分机
+- 为中小企业自托管一套完整 IP PBX 与呼叫中心
+- 在电话系统中接入 AI 语音代理处理来电与预约
+- 统一管理桌面话机、浏览器软电话与移动端通话和聊天
+- 需要 GDPR/KVKK 等合规选项（录音提示、PII 脱敏、留存清理）的电话部署
 
 ## 场景标签
 
@@ -38,20 +39,20 @@
 ## 证据(README 行号)
 
 > L31: **AiPBX** is a self-hosted enterprise phone system built on **native Asterisk 22** with built-in AI voice agents, c
-> L34: - **Built-in AI** — Cascade (STT → LLM → TTS) and Realtime voice agents (ARI/AudioSocket), Knowledge Base RAG, loca
+> L34: - **Built-in AI** — Cascade (Deepgram streaming STT → LLM → TTS) and Realtime voice agents (ARI/AudioSocket, includ
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mahirgul/AiPBX 星数(近 18 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 97 --> 186
-    line [104, 106, 109, 111, 112, 126, 140, 149, 153, 155, 156, 158, 165, 166, 168, 175, 178, 179]
+    title "mahirgul/AiPBX 星数(近 19 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 97 --> 189
+    line [104, 106, 109, 111, 112, 126, 140, 149, 153, 155, 156, 158, 165, 166, 168, 175, 178, 179, 182]
 ```
 
-2026-11-19 104 → 2026-12-18 179（+75）
+2026-11-20 104 → 2026-12-19 182（+78）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `454b41551c99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `40d014062a73` · [字段定义](../../DATASET.md)*

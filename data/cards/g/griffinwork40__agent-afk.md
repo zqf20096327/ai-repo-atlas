@@ -2,9 +2,9 @@
 
 ⭐ 70 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/griffinwork40/agent-afk) · [官网](https://agentafk.com) · 个人维护
 
-**可离开键盘的自主编码 agent 守护进程，完成后通知用户**
+**可无人值守运行的自主编码 agent CLI，完成后通知你**
 
-一个以 npm 包分发的开源（Apache-2.0）命令行 agent 框架，围绕 Claude Code / Codex 等已有编码 agent 运行：提供一次性 chat、交互式 REPL、无头 daemon 和 Telegram bot 四种界面，共享同一会话管理器与跨会话记忆（hot memory + SQLite FTS5 档案）。每次运行生成 append-only 审计轨迹，可通过 afk trace 回看工具调用与决策；不确定时停下询问而非猜测。需 Node 22+/24+/26+，状态存于本地 ~/.afk/，无远程遥测。
+以 npm 全局包形式分发的自主编码 agent：提供 REPL、一次性命令、headless daemon、Telegram bot 四种使用界面，共享同一会话管理器。可分派长任务给 daemon 后台运行，通过 send_telegram 在完成后通知用户，并输出每一步的执行记录；不确定时停下询问而非猜测。跨会话记忆分热记忆（markdown 注入系统提示）与 SQLite FTS5 事实档案两层，内置 /mint、/diagnose 等编排技能与子 agent 后台任务。需 Node 22.22.2–22.x / 24.15–24.x / 26+，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 四种界面（chat/REPL/daemon/Telegram）共享同一会话与记忆
-- append-only 运行轨迹与 afk trace 可读回执（工具调用、gate 决策、成本）
-- 跨会话记忆：hot markdown 注入 + SQLite FTS5 全文检索档案
-- 模型槽位可重绑定到任意 OpenAI 兼容端点，包括本地模型
+- 四种界面共享同一会话管理器：REPL、一次性命令、headless daemon、Telegram bot
+- 跨会话记忆：热记忆 markdown + SQLite FTS5 可全文检索的事实档案
+- 模型槽可重绑，local 槽可指向 Ollama/LM Studio 等 OpenAI 兼容后端
+- 本地优先，无遥测，状态全部存于 ~/.afk/
 
 ## 适用场景
 
-- 把长任务交给 daemon 跑过夜，手机 Telegram 收完成通知
-- 审计 agent 每一步做了什么、等自己做什么
-- 在多个 agent 并行方案中按测试/lint 评分选出结果
-- 迁移 Claude Code / Codex 已有插件、技能与 MCP 配置
+- 启动一个功能开发任务后离开，等 daemon 完成后收到通知
+- 从手机通过 Telegram 向 agent 下达和跟进编码任务
+- 多个 agent 并行尝试不同实现方案并按测试/lint 结果择优
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L45: - **Chat from your terminal** — `afk chat "..."` for one-shot, `afk` for an interactive REPL with full tool access 
-> L46: - **Hand long work off to a daemon** — `afk daemon` runs headless. Pair it with `send_telegram` and you get pings o
-> L159: MCP servers (tool-providing plugins over stdio/HTTP) — see `docs/mcp.md` for config, transports, OAuth, and securi
+> L39: - **Chat from your terminal** — `afk` for an interactive REPL with full tool access (god of your computer).
+> L42: - **Built-in orchestration skills** — `/mint`, `/diagnose`, `/spec`, `/research`, `/ship`, `/review` dispatch subag
+> L123: ## Models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "griffinwork40/agent-afk 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-15", "2026-12-18"]
+    title "griffinwork40/agent-afk 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-19"]
     y-axis "stars" 63 --> 71
-    line [64, 66, 67, 68, 69, 70]
+    line [64, 66, 67, 68, 69, 70, 70]
 ```
 
-2026-11-19 64 → 2026-12-18 70（+6）
+2026-11-20 64 → 2026-12-19 70（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `45a82953e776` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5b786f933846` · [字段定义](../../DATASET.md)*

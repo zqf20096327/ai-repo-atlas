@@ -41,6 +41,18 @@
 > L57: FLOVA replaces the monthly budget with one daily answer: **what is safe to spend today**, after keeping aside bills
 > L123: |**AI**|Groq (Whisper, gpt-oss, Qwen vision), Sarvam (Bulbul TTS)|Speech, understanding, receipts, voice replies|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syed-imadulla/FLOVA 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `93bd49ceb2d0` · [字段定义](../../DATASET.md)*

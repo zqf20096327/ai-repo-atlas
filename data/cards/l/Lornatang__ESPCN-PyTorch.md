@@ -41,6 +41,18 @@
 > L17: paper, we present the first convolutional neural network (CNN) capable of real-time SR of 1080p videos on a single 
 > L105: python3 ./inference.py
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lornatang/ESPCN-PyTorch 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 111 --> 114
+    line [112, 113]
+```
+
+2026-12-18 112 → 2026-12-19 113（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e3ecec8c508d` · [字段定义](../../DATASET.md)*

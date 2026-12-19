@@ -2,9 +2,9 @@
 
 ⭐ 194 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/heypinchy/pinchy) · [官网](https://heypinchy.com) · 个人维护
 
-**面向企业的自托管 AI agent 平台，基于 OpenClaw 添加权限与审计**
+**企业自托管 AI Agent 平台：权限、审计与用户管理**
 
-在开源 agent 框架 OpenClaw 之上提供企业层：补足多用户管理、角色访问控制、HMAC 签名的审计日志、按 agent 粒度的工具权限白名单。支持 Web 与 Telegram 两种对话入口，集成邮件（Gmail/Microsoft 365/IMAP）、Odoo ERP、Brave 网页搜索。通过 Docker Compose 部署，无构建步骤，可搭配 Ollama 本地模型完全离线运行。AGPL-3.0 许可，部分功能（分组、按用户成本报表）标注为 Enterprise。
+在开源 Agent 框架 OpenClaw 之上构建的企业层，补充个人运行时缺少的权限、审计、用户管理与治理能力。机制上采用插件架构按 Agent 授予工具白名单而非裸 shell 访问，动作日志以 HMAC 签名防篡改，支持 Web 与 Telegram 双通道，每个 Agent 一个机器人并沿用同一权限与审计。通过 Docker Compose 部署，可配合 Ollama 本地模型离线运行。当前处于早期开发，细粒度 RBAC 尚在路线图中。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 基于 OpenClaw Gateway，按 agent 授予受限工具而非 shell 访问
-- HMAC 签名的加密审计日志，支持完整性校验与 CSV 导出
-- Docker Compose 单命令部署，预构建镜像，可配合 Ollama 离线运行
-- 内置 Odoo ERP 集成与 20+ 模板，邮件与 Telegram 通道
+- 按 Agent 的工具白名单插件架构，替代裸 shell 访问
+- HMAC 签名的防篡改审计日志，支持完整性验证与 CSV 导出
+- Provider 管理：Anthropic、OpenAI、Google、Ollama 及 OpenAI 兼容端点
+- Odoo ERP 集成（20+ 模板）与邮件、Telegram、网页搜索集成
 
 ## 适用场景
 
-- 在欧盟合规要求下于公司内部自托管 AI agent
-- 让团队成员通过 Web 或 Telegram 使用受权限约束的 agent
-- 让 agent 读写 Odoo ERP 数据并保留操作审计记录
+- 在受监管行业内部署不外发数据的自托管 Agent 平台
+- 给团队按角色分配可用 Agent 与工具权限并留审计
+- 让 Agent 以只读方式接入 Odoo ERP 处理业务流程
+- 通过 Telegram 或 Web UI 让成员使用带审计的 Agent
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L23: Pinchy is an enterprise layer on top of OpenClaw — the open-source AI agent framework. OpenClaw is incredibly power
-> L38: Pinchy wraps OpenClaw into something enterprises can trust:
-> L43: - **Web & Telegram** — Reach agents in a web UI or from Telegram on your phone. One bot per agent, with the same pe
+> L41: - **Role-Based Access Control** — Who can use which agent. What each agent can do. Per team, per role.
+> L110: - **Docker Compose deployment** — Single command to run the full stack
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "heypinchy/pinchy 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-19"]
     y-axis "stars" 191 --> 195
     line [192, 193, 192, 193, 194, 194]
 ```
 
-2026-11-19 192 → 2026-12-18 194（+2）
+2026-11-20 192 → 2026-12-19 194（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `357da2761452` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0c381c826ce3` · [字段定义](../../DATASET.md)*

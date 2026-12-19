@@ -41,6 +41,18 @@
 > L140: The benchmark is organized as **tasks** → **dimensions** → **metrics**. A task is an evaluation track (CQ2Onto, CQ
 > L188: This work was supported by the grant SOEL: Supporting Ontology Engineering with Large Language Models PID2023-1527
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oeg-upm/cq4oe-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-18 11 → 2026-12-19 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6d523d7c4524` · [字段定义](../../DATASET.md)*

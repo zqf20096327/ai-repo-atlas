@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kaerozhi/ComfyUI-Waxa-Studio 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
+    title "kaerozhi/ComfyUI-Waxa-Studio 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 4 --> 9
-    line [5, 8]
+    line [5, 8, 8]
 ```
 
-2026-12-16 5 → 2026-12-18 8（+3）
+2026-12-16 5 → 2026-12-19 8（+3）
 
 
 ---

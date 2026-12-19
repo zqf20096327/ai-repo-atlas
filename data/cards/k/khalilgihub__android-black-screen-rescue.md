@@ -42,6 +42,18 @@
 > L38: 5. **(Recommended) A vision-capable AI coding agent** — e.g. **Google Antigravity**, **Claude Code**, **Cursor**, *
 > L53: ## Manual Step-by-Step Guide (No AI Required)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khalilgihub/android-black-screen-rescue 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b982e051a5f4` · [字段定义](../../DATASET.md)*

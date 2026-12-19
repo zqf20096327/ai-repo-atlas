@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShirleyRex/assertify.io 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 119 --> 122
-    line [121, 120, 120]
+    title "ShirleyRex/assertify.io 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 119 --> 121
+    line [120, 120]
 ```
 
-2026-11-19 121 → 2026-12-18 120（-1）
+2026-11-20 120 → 2026-12-19 120（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L18: Team members sign in with their own accounts, open the same Topic, see one shared conversation and continue each ot
 > L58: Registration and team setup do not require model credentials. Real replies require a working CLI on the API host. M
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darelikz/Agent-Relay 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-18 7 → 2026-12-19 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1ac26188d0eb` · [字段定义](../../DATASET.md)*

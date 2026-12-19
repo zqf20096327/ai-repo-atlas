@@ -46,12 +46,12 @@ AgentBench 是一套本地优先的工具调用可靠性评估工具：Next.js �
 ```mermaid
 xychart-beta
     title "ranajahanzaib/local-agent-reliability 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-18"]
+    x-axis ["2026-12-13", "2026-12-19"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-18 3（+0）
+2026-12-13 3 → 2026-12-19 3（+0）
 
 
 ---

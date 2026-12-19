@@ -45,13 +45,13 @@ Electron 桌面应用，支持拼多多、淘宝/天猫、抖店三平台：从 
 
 ```mermaid
 xychart-beta
-    title "XXm222/ecommerce-batch-listing 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
-    y-axis "stars" 41 --> 45
-    line [42, 44]
+    title "XXm222/ecommerce-batch-listing 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 41 --> 46
+    line [42, 44, 45]
 ```
 
-2026-12-16 42 → 2026-12-18 44（+2）
+2026-12-16 42 → 2026-12-19 45（+3）
 
 
 ---

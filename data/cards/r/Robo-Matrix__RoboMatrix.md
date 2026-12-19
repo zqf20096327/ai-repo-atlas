@@ -41,6 +41,18 @@ RoboMatrix 论文的官方实现：以技能为中心的分层框架，用于开
 > L22: We use robots from DJI’s **RoboMaster** series as the hardware platform, including the Engineering Robot (EP) and
 > L30: We developed RoboMatrix using the ROS2 framework on Ubuntu 20.04. You can follow the official installation guidance
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Robo-Matrix/RoboMatrix 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 109 --> 111
+    line [110, 110]
+```
+
+2026-12-18 110 → 2026-12-19 110（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `018e1f9896fe` · [字段定义](../../DATASET.md)*

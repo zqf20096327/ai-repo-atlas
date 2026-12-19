@@ -45,12 +45,12 @@ UMAP 算法的 C# 重新实现，源自 JavaScript 版本、其基础为 Python 
 ```mermaid
 xychart-beta
     title "curiosity-ai/umap-sharp 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-19 51 → 2026-12-18 51（+0）
+2026-11-20 51 → 2026-12-19 51（+0）
 
 
 ---

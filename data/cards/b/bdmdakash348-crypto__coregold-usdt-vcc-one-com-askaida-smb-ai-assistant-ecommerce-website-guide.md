@@ -41,6 +41,18 @@
 > L10: ### 🔍 核心干货：独立站卖家与小微工作室的 6 个 CoreGold 实战妙招
 > L34: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 28 --> 37
+    line [29, 36]
+```
+
+2026-12-18 29 → 2026-12-19 36（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `364d5a24d475` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L27: |**Model agnostic**|LiteLLM under the hood. Swap Claude, GPT-4o, Mistral, or Ollama by changing one env variable.|
 > L35: Traditional coding agents run a single LLM call and hope for the best. `hummcode` runs a structured agent loop:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xchamin/hummcode 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6acff43dd3cc` · [字段定义](../../DATASET.md)*

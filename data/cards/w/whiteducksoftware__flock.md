@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/whiteducksoftware/flock) · [官网](https://whiteducksoftware.github.io/flock/) · 组织维护
 
-**声明式黑板多智能体编排框架，用类型契约替代提示图**
+**为开发者提供的声明式黑板多智能体编排框架**
 
-Flock 是一个 Python 多智能体编排框架：各智能体声明消费与发布的 Pydantic 类型化 artifact，工作流由订阅关系在黑板上自然涌现，无需手工连线。独立智能体并行运行，内置决策模型路由（按概率而非生成文本）、语义订阅（本地嵌入）、可视化控制、实时仪表盘与 OpenTelemetry 追踪。默认引擎为 DSPy，支持 SQLite/Dapr 持久化、可见性访问控制、REST API 与浏览器发布 artifact。以 flock-core 包发布，微软 Foundry 托管适配器需安装额外 extra。
+Flock 是一个基于黑板（blackboard）模式的多智能体编排框架：每个 agent 以 Pydantic 模型声明消费与发布的类型化 artifact，工作流由订阅关系自然产生，无需手工连边。内置决策模型路由（Choice/YesNo/Scale/Checklist）、语义订阅（本地 ONNX 嵌入）、调度、可见性控制、SQLite/Dapr 持久化、实时仪表盘与 OpenTelemetry 追踪，支持 Microsoft Foundry 托管与 MCP 工具接入，以 Python 包形式发布。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Flock 是一个 Python 多智能体编排框架：各智能体声明消费与发
 
 ## 能力要点
 
-- Pydantic 类型契约定义务，Pydantic 校验所有输出，无图无提示词
-- 决策模型在一次前向中输出带校准概率的类型化答案（Choice/YesNo/Scale/Checklist）
-- 基于 all-MiniLM-L6-v2 本地嵌入的语义订阅，无需外部 API
-- 内置仪表盘、OpenTelemetry 追踪、熔断器与自触发防护
+- Pydantic 模型作为契约，agent 按类型订阅自动形成工作流
+- 决策模型在单次前向中给出带校准概率的类型化判定
+- 语义订阅用本地 all-MiniLM-L6-v2 嵌入，无需外部 API
+- 内置仪表盘、REST API、OpenTelemetry 追踪与持久化存储
 
 ## 适用场景
 
-- 用多个专家智能体并行处理工单分诊与告警聚合
-- 按租户/标签控制 artifact 可见性的多租户场景
-- 需要对 100+ 控项做合规检查清单决策
-- 通过仪表盘实时观察并发布 artifact 调试智能体流程
+- 将多角色协作的 LLM 流水线按订阅声明式组合
+- 对工单/文档做分类路由与合规检查清单判定
+- 需要多进程共享黑板或定时触发的 agent 系统搭建
+- 通过仪表盘可视化调试与追踪 agent 运行
 
 ## 场景标签
 
@@ -40,20 +40,19 @@ Flock 是一个 Python 多智能体编排框架：各智能体声明消费与发
 
 > L15: Flock orchestrates AI agents on a **blackboard**. Each agent declares which typed artifacts it consumes and which i
 > L211: - **Engines** decide how an agent turns inputs into outputs: DSPy (the default), decision models or your own logic
-> L220: 📖 Agent components · Orchestrator components · DSPy engine and Azure · Local models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "whiteducksoftware/flock 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-19"]
     y-axis "stars" 126 --> 131
     line [127, 128, 129, 130, 130]
 ```
 
-2026-11-19 127 → 2026-12-18 130（+3）
+2026-11-20 127 → 2026-12-19 130（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7310449ceb14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e95b04e16293` · [字段定义](../../DATASET.md)*

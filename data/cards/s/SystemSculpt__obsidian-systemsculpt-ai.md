@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SystemSculpt/obsidian-systemsculpt-ai 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-14", "2026-12-18"]
-    y-axis "stars" 194 --> 198
-    line [195, 196, 197, 197]
+    title "SystemSculpt/obsidian-systemsculpt-ai 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-14", "2026-12-19"]
+    y-axis "stars" 195 --> 198
+    line [196, 197, 197]
 ```
 
-2026-11-19 195 → 2026-12-18 197（+2）
+2026-11-20 196 → 2026-12-19 197（+1）
 
 
 ---

@@ -1,17 +1,17 @@
 # expiol/pwnterm
 
-⭐ 70 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护
+⭐ 70 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
 
-**面向红队的终端 CLI agent：攻击图持久化与授权测试回放**
+**终端红队 CLI Agent，记住渗透过程并锁定代理与范围**
 
-以单一静态 Go 二进制分发的终端安全测试 agent：本地 SQLite 持久化资产、凭据、假设与发现（攻击图记忆），提供跨 admin/user_b/unauth 多角色请求回放以核验 BOLA/IDOR，将 subfinder/httpx/naabu/nuclei 扫描输出蒸馏为结构化图资产，并将全部出口流量锁定到 fail-closed 代理隧道（隧道断开即切断连接、终止子进程并清除临时文件）。面向授权渗透测试与漏洞赏金场景的用户，可通过自然语言操作，可选启用 /remote 看板与自托管云控制面。README 声明仅限授权安全测试使用。
+以 Go 编写的终端交互式红队 Agent：用本地 SQLite 保存攻击图（资产、凭据、假设、死路），支持会话中断恢复；可跨 admin/user/未认证三种会话重放同一请求以发现授权缺陷（BOLA）；将扫描器输出蒸馏为资产；内置范围检查与代理钉扎，代理断开时关闭连接并锁定直连流量；每条发现附请求/响应与一键复现命令，可导出证据 zip。首次启动需选择模型，通过自然语言对话配置代理、范围与远程机器。仅限授权安全测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,40 @@
 
 ## 能力要点
 
-- 本地 SQLite 攻击图记忆，跨上下文压缩持久保存资产与发现
-- 多角色认证回放矩阵，经状态码/字节/JSON 差异核验 BOLA/IDOR
-- subfinder/httpx/naabu/nuclei 输出蒸馏为结构化图资产
-- fail-closed 代理钉扎：隧道断开时切断套接字、子进程并擦除临时文件
+- 本地 SQLite 攻击图持久化，中断的运行可恢复
+- 多角色请求重放对比以定位授权漏洞
+- 代理钉扎与范围 kill-switch，失联即锁直连流量
+- 发现附复现命令并可导出自包含证据 zip
 
 ## 适用场景
 
-- 在授权渗透测试中记录资产、凭据与发现并形成证据链
-- 批量验证 Web 应用的 BOLA/IDOR 越权问题
-- 将扫描器原始输出整理为结构化攻击面视图
-- 红队作业中强制所有流量经 SOCKS5/HTTP 隧道出口
+- 授权渗透测试中记录资产、凭据与已测假设
+- 批量重放多角色会话查找 BOLA 类授权缺陷
+- 整理扫描器输出为资产清单
+- 汇总带证据包的测试报告
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: **The red-team agent for your terminal. Local SQLite attack graph, multi-role auth replay, fail-closed proxy pinning
-> L26: On first launch, PwnTerm opens the model picker — connect DeepSeek, Claude, OpenAI, Gemini, local Ollama/vLLM, or a
+> L3: **The red-team agent for your terminal. Remembers the engagement, locks your proxy and scope, and backs every findin
+> L31: Pick a model on first launch (DeepSeek, Claude, OpenAI, Gemini, local Ollama/vLLM, or any custom gateway), then tal
+> L35: - **Persistent attack memory** — discovered assets, credentials, tested hypotheses, and dead ends survive long runs
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "expiol/pwnterm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
+```
+
+2026-12-18 69 → 2026-12-19 70（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a23b1c18486b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b109264f2ad6` · [字段定义](../../DATASET.md)*

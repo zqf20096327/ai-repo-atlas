@@ -42,6 +42,18 @@
 > L13: - **Enforce by gate.** Closure, promotion, publication, and reporting are each backed by a mechanical check — a led
 > L29: - **Reference implementations.** The checkers and gates the kit describes are included as runnable scripts and desi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Chisiki1/muse-agent-operations-kit 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 422 --> 428
+    line [423, 427]
+```
+
+2026-12-18 423 → 2026-12-19 427（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1dbdda47480a` · [字段定义](../../DATASET.md)*

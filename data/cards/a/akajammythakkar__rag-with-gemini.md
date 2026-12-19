@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "akajammythakkar/rag-with-gemini 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-19 27 → 2026-12-18 27（+0）
+2026-11-20 27 → 2026-12-19 28（+1）
 
 
 ---

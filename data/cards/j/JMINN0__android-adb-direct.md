@@ -41,6 +41,18 @@
 > L189: > **工具怎么触发？** 这些工具是给 Agent 用的，不是给人敲的。你正常说话，Agent 自己决定调用哪个。你也可以直接点名："用 adb_shell 执行 getprop ro.product.model"。
 > L282: 执行 shell 命令。最常用的一个。**没有拦截、没有白名单、没有二次确认。**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JMINN0/android-adb-direct 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `15366d0f19d3` · [字段定义](../../DATASET.md)*

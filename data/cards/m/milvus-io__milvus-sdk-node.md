@@ -2,9 +2,9 @@
 
 ⭐ 197 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/milvus-io/milvus-sdk-node) · [官网](https://milvus-io.github.io/milvus-sdk-node/) · 组织维护
 
-**Milvus 向量数据库的官方 Node.js SDK 客户端**
+**给 Node.js 开发者提供 Milvus 向量数据库的官方 SDK 客户端**
 
-面向 Node.js 开发者连接 Milvus 向量数据库的官方 SDK，提供 gRPC 与 HTTP 两种客户端。API 覆盖向量相似检索、标量过滤查询、多向量混合检索（带 RRF 重排）、集合/索引/分区/数据库/用户 RBAC/别名/资源组管理、批量导入、flush 与 compaction、健康检查等系统操作。要求 Node.js v18+，按 Milvus 服务端版本提供对应 SDK 版本线（v2.4.9 至 3.0.x），npm/yarn 安装。
+Milvus 向量数据库的官方 Node.js SDK（npm 包 @zilliz/milvus2-sdk-node），提供 gRPC 与 HTTP 两类客户端。API 覆盖向量相似搜索、标量过滤、混合多向量检索与重排、集合/索引/分区/数据库/RBAC 用户与角色/别名/资源组管理，以及批量导入、flush/压实、健康检查等系统操作。支持 5 种向量类型与多种距离度量（L2/IP/余弦/Hamming/Jaccard/BM25），按 Milvus 服务端版本区分 SDK 大版本，要求 Node.js v18+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 提供 MilvusClient（gRPC）与 HttpClient（REST v2）两种客户端
-- 支持多向量 hybridSearch 与 RRF 重排、async iterator 分页检索
-- 覆盖集合/索引/分区/数据库/RBAC/别名/资源组全量管理 API
-- 支持 5 种向量类型（Float/Binary/Float16/BFloat16/Sparse）与 BM25 指标
+- 提供 gRPC（MilvusClient）与 HTTP（HttpClient，REST v2）双客户端
+- 覆盖向量/标量搜索、聚合查询、异步迭代器分页与多向量混合检索（RRF 重排）
+- 完整管理 API：集合、索引、分区、数据库、RBAC、别名、资源组
+- 支持 Float/Binary/Float16/BFloat16/Int8/Sparse 六类向量与版本条件升级
 
 ## 适用场景
 
-- 在 Node.js 服务端为应用接入 Milvus 向量检索
-- 为 RAG 系统读写向量与标量混合数据
-- 通过脚本管理 Milvus 集合、索引与用户权限
+- 在 Node.js/TypeScript 服务中接入 Milvus 做向量相似搜索
+- 为 RAG 应用管理向量集合、索引与数据写入
+- 通过 HTTP-only 环境调用 Milvus REST v2 接口
+- 做多租户分区键路由与批量数据导入
 
 ## 场景标签
 
@@ -39,20 +40,19 @@
 
 > L3: Official Node.js SDK for Milvus vector database. Provides gRPC and HTTP clients for vector similarity search, metada
 > L5: **Package**: `@zilliz/milvus2-sdk-node` | **Node.js**: v18+ | **License**: Apache-2.0
-> L118: #### search
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "milvus-io/milvus-sdk-node 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-18"]
+    title "milvus-io/milvus-sdk-node 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 196 --> 200
-    line [199, 198, 199, 198, 197]
+    line [199, 198, 199, 198, 197, 197]
 ```
 
-2026-11-19 199 → 2026-12-18 197（-2）
+2026-11-20 199 → 2026-12-19 197（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2c356db2a218` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b78fcf235f3e` · [字段定义](../../DATASET.md)*

@@ -43,12 +43,12 @@ Home Assistant 插件（addon）仓库，用于在 Home Assistant 环境中运�
 ```mermaid
 xychart-beta
     title "SirUli/homeassistant-ollama-addon 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-11-19 83 → 2026-12-18 83（+0）
+2026-11-20 83 → 2026-12-19 83（+0）
 
 
 ---

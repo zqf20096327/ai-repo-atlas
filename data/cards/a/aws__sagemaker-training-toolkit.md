@@ -44,13 +44,13 @@ AWS 官方库，可将训练脚本与依赖封装进 Docker 容器并使其兼�
 
 ```mermaid
 xychart-beta
-    title "aws/sagemaker-training-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 530 --> 533
-    line [532, 531, 531]
+    title "aws/sagemaker-training-toolkit 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 530 --> 532
+    line [531, 531]
 ```
 
-2026-11-19 532 → 2026-12-18 531（-1）
+2026-11-20 531 → 2026-12-19 531（+0）
 
 
 ---

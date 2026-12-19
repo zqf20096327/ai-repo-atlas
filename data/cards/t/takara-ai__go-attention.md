@@ -45,13 +45,13 @@ takara.ai 前沿研究团队发布的纯 Go 注意力机制与 Transformer 库�
 
 ```mermaid
 xychart-beta
-    title "takara-ai/go-attention 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-13", "2026-12-18"]
-    y-axis "stars" 477 --> 481
-    line [480, 479, 478, 478]
+    title "takara-ai/go-attention 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-13", "2026-12-19"]
+    y-axis "stars" 477 --> 480
+    line [479, 478, 478]
 ```
 
-2026-11-19 480 → 2026-12-18 478（-2）
+2026-11-20 479 → 2026-12-19 478（-1）
 
 
 ---

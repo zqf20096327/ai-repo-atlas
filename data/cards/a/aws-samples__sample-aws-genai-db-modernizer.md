@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-aws-genai-db-modernizer 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-14", "2026-12-18"]
+    title "aws-samples/sample-aws-genai-db-modernizer 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-14", "2026-12-18", "2026-12-19"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 15]
+    line [15, 16, 15, 15]
 ```
 
-2026-11-19 15 → 2026-12-18 15（+0）
+2026-11-20 15 → 2026-12-19 15（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Windows 桌面端 agentic 编程环境（README 为俄文）：主代理读取�
 ```mermaid
 xychart-beta
     title "frostabuz/hone 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-18"]
+    x-axis ["2026-12-12", "2026-12-19"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-18 3（+0）
+2026-12-12 3 → 2026-12-19 3（+0）
 
 
 ---

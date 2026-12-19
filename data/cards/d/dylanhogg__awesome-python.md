@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dylanhogg/awesome-python 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 469 --> 472
-    line [471, 470, 470]
+    title "dylanhogg/awesome-python 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 469 --> 471
+    line [470, 470]
 ```
 
-2026-11-19 471 → 2026-12-18 470（-1）
+2026-11-20 470 → 2026-12-19 470（+0）
 
 
 ---

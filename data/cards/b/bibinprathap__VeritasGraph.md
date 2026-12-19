@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
 
-**本地运行的知识图谱+GraphRAG框架，答案带来源引用**
+**企业自托管 GraphRAG 框架：知识图谱问答带可验证溯源与治理**
 
-面向企业数据的 GraphRAG 框架：从文档构建本体治理的知识图谱，写入时保存每个实体/关系的来源 chunk，回答时校验引用是否匹配检索结果，无法溯源时显式弃答。提供本体编译器（规范化类型/谓词、去重、规则检查）、SHA-256 哈希链审计日志、PII 策略与角色鉴权，还可只读接入 Postgres/MySQL/Snowflake 等数据库生成带收据的 SQL 回答。以 pip 包、Docker Compose 与 MCP server 形式分发，Studio/MCP/CLI 共享同一存储。
+基于知识图谱的 GraphRAG 与 Agent 框架：从文档抽取实体关系建图，提供确定性图遍历检索、严格引用校验（grounded/unknown_citations/abstained 字段）与 governed 模式下的显式拒答。本体词汇走 proposed→certified 审批流，配 SHA-256 哈希链审计日志、快照、PII 策略（tag/redact/reject）与角色权限。提供 Studio Web 界面、REST API、CLI 与 MCP server（uvx 分发），可与 IDE Agent 集成；Docker Compose 支持本地 Ollama 栈。Python 3.10+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 写入时溯源数据模型，答案携带 grounded/abstained 状态与 answer_id 回执
-- 本体词汇 proposed→certified→deprecated 治理流程与只改明确映射的编译器
+- 严格引用校验与显式拒答：答案带 grounded/abstained 状态与 answer_id 回执
+- 本体治理：certified 词汇驱动抽取，编译器只执行无歧义映射，其余转为可审建议
 - SHA-256 哈希链审计日志、快照/恢复与实体合并
-- PII 四档策略（off/tag/redact_before_extract/reject）与 viewer/editor/admin 角色
+- PII 策略（off/tag/redact_before_extract/reject）与 Bearer 角色、SSRF/CORS 白名单
 
 ## 适用场景
 
-- 在自己的文档上做多跳问答且每条答案可溯源
-- 需要审计日志与本体管控的企业知识库场景
-- 让 IDE 里的 agent 通过 MCP 查询受治理的图谱
-- 对结构化数据库做自然语言查询并生成收据
+- 在企业内网对自己的文档构建可溯源的知识图谱问答
+- 需要答案可审计、可拒答的合规场景（含医疗场景套件）
+- 通过 MCP 将图谱问答接入 IDE 中的 Agent
+- 对数据库建语义层，用自然语言生成受治理的 SQL 查询
 
 ## 场景标签
 
-`知识图谱` `RAG` `数据分析` · 领域:效率与自动化
+`RAG` `知识图谱` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L1: # VeritasGraph — The Governed, On-Prem GraphRAG & Agent Framework
-> L3: **A knowledge graph your agents can trust: every answer cites its sources, the vocabulary is governed by a certified
-> L51: |🧰 **`veritasgraph` CLI**|`serve`, `mcp`, `migrate`, `compile`, `export`, `import --dry-run`, `structured …`.|
+> L38: |🛡️ **Governed answers**|`mode="governed"` answers only when certified terms cover the question, and withholds answ
+> L46: |🗄️ **Structured data layer**|Connect read-only to Postgres, MySQL, SQLite, DuckDB, ClickHouse, Trino, Hive, Snowfl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bibinprathap/VeritasGraph 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-18"]
+    title "bibinprathap/VeritasGraph 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-19"]
     y-axis "stars" 325 --> 329
-    line [327, 326, 327, 328, 326, 327, 327]
+    line [326, 327, 328, 326, 327, 327]
 ```
 
-2026-11-19 327 → 2026-12-18 327（+0）
+2026-11-20 326 → 2026-12-19 327（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `781f07e43d26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6ea99d736305` · [字段定义](../../DATASET.md)*

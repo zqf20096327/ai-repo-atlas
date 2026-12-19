@@ -45,13 +45,13 @@ ComfyUI 自定义节点，针对 MiniMax H3 模型在 V100（sm_70）上的两�
 
 ```mermaid
 xychart-beta
-    title "aaalll12322/ComfyUI-MiniMaxH3-SolAttn-V100 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-18"]
+    title "aaalll12322/ComfyUI-MiniMaxH3-SolAttn-V100 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-18", "2026-12-19"]
     y-axis "stars" 34 --> 39
-    line [35, 36, 38]
+    line [35, 36, 38, 38]
 ```
 
-2026-11-19 35 → 2026-12-18 38（+3）
+2026-11-20 35 → 2026-12-19 38（+3）
 
 
 ---

@@ -45,13 +45,13 @@ TypeScript 编写的 MCP server，向 Claude Desktop、Claude Code、Cursor 等 
 
 ```mermaid
 xychart-beta
-    title "Borys520/gpt-image-2-mcp 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-04", "2026-12-18"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "Borys520/gpt-image-2-mcp 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-19"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-11-19 13 → 2026-12-18 15（+2）
+2026-11-20 14 → 2026-12-19 15（+1）
 
 
 ---

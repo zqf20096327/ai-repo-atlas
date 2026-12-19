@@ -40,6 +40,18 @@
 > L2: 2026 年 12 月 15 日，自动化网络与 AI 基础设施管理平台 NetBox Labs 宣布完成 8,500 万美元 C 轮融资——深度拆解 DevOps 运维工程师、网络架构师与多云开发者在管理海外服务器、域名、CDN 与
 > L10: ### 🔍 核心干货：DevOps 运维与多云架构团队的 6 个 CoreGold 实战法则
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 31 --> 41
+    line [32, 40]
+```
+
+2026-12-18 32 → 2026-12-19 40（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `55630bcdd6de` · [字段定义](../../DATASET.md)*

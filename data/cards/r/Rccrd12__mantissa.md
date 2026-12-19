@@ -41,6 +41,18 @@
 > L94: 3. Pick a model on the Models page and chat. Other apps reach it at `http://127.0.0.1:8080/v1` (OpenAI) or `/v1/mes
 > L121: ## How it works
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rccrd12/mantissa 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6d20156d4a39` · [字段定义](../../DATASET.md)*

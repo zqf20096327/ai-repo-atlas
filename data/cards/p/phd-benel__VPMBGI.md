@@ -40,6 +40,18 @@ VPMBGI 是面向高压输电线路巡检的公开数据集，从多个越南公�
 > L3: **VPMBGI** is a public dataset for broken glass insulator detection in high-voltage power transmission lines. It con
 > L122: **VPMBGI（Vietnamese Public Merged Dataset for Broken Glass Insulator Detection）** 是一个面向高压输电线路巡检的公开计算机视觉数据集，主要用于玻璃绝
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phd-benel/VPMBGI 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `76d57f14233a` · [字段定义](../../DATASET.md)*

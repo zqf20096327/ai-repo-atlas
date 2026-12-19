@@ -46,12 +46,12 @@ NVIDIA Isaac ROS 下的立体视觉深度估计包集合，包含 ESS 与 Founda
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_dnn_stereo_depth 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
     y-axis "stars" 159 --> 162
     line [160, 161, 161]
 ```
 
-2026-11-19 160 → 2026-12-18 161（+1）
+2026-11-20 160 → 2026-12-19 161（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L11: Free, open-source AI code review for pull requests. Nitpick reads the diff and flags
 > L13: Use it as a GitHub Action or from the command line.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NitpickCode/Nitpick 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 39 --> 46
+    line [40, 45]
+```
+
+2026-12-18 40 → 2026-12-19 45（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb8f85c89675` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Tenet Lab 提供 tenet CLI，对本地或 Hugging Face 上的 Dense/Sparse MoE/L
 ```mermaid
 xychart-beta
     title "mrAndreyIsachenko/tenet-lab 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-18 5（+2）
+2026-12-03 3 → 2026-12-19 6（+3）
 
 
 ---

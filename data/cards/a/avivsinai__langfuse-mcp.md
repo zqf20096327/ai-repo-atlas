@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "avivsinai/langfuse-mcp 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 111 --> 114
-    line [113, 112, 112]
+    title "avivsinai/langfuse-mcp 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
 ```
 
-2026-11-19 113 → 2026-12-18 112（-1）
+2026-11-20 112 → 2026-12-19 112（+0）
 
 
 ---

@@ -46,12 +46,12 @@ aw 是一个 agent harness，将 agent loop、模型客户端、工具、上下�
 ```mermaid
 xychart-beta
     title "prettysmartdev/aw 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    x-axis ["2026-12-17", "2026-12-19"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-18 3（+0）
+2026-12-17 3 → 2026-12-19 3（+0）
 
 
 ---

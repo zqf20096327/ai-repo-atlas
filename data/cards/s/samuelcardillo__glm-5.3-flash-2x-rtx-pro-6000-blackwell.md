@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "samuelcardillo/glm-5.3-flash-2x-rtx-pro-6000-blackwell 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-18"]
-    y-axis "stars" 63 --> 68
-    line [64, 65, 66, 67, 67]
+    title "samuelcardillo/glm-5.3-flash-2x-rtx-pro-6000-blackwell 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-12-19"]
+    y-axis "stars" 64 --> 68
+    line [65, 66, 67, 67]
 ```
 
-2026-11-19 64 → 2026-12-18 67（+3）
+2026-11-20 65 → 2026-12-19 67（+2）
 
 
 ---

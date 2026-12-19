@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "willyfh/lightning-hydra-boilerplate 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-28", "2026-12-18"]
+    title "willyfh/lightning-hydra-boilerplate 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-18", "2026-12-19"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10]
+    line [10, 11, 10, 10]
 ```
 
-2026-11-19 10 → 2026-12-18 10（+0）
+2026-11-20 10 → 2026-12-19 10（+0）
 
 
 ---

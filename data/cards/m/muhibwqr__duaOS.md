@@ -40,6 +40,18 @@
 > L3: Match your intent (problem, current du'a, or goal) to Allah's Names and Hadith via semantic search, then refine your
 > L89: - `src/app/api/refine/route.ts` – Mastra Dua agent stream (rate-limited, validated)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muhibwqr/duaOS 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-18 26 → 2026-12-19 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e3b7f31977a9` · [字段定义](../../DATASET.md)*

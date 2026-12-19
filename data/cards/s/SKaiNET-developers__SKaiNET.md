@@ -47,12 +47,12 @@ SKaiNET 是一个 Kotlin Multiplatform AI 框架的核心引擎仓库，提供�
 ```mermaid
 xychart-beta
     title "SKaiNET-developers/SKaiNET 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-17", "2026-12-19"]
     y-axis "stars" 58 --> 61
     line [59, 60, 60]
 ```
 
-2026-11-19 59 → 2026-12-18 60（+1）
+2026-11-20 59 → 2026-12-19 60（+1）
 
 
 ---

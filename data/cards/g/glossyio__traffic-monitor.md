@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/glossyio/traffic-monitor) · [官网](https://www.trafficmonitor.ai) · 组织维护
 
-**开源智慧交通监测设备软件：边缘检测计数与雷达测速**
+**开源路边计数器：摄像头+雷达统计行人/骑行/车辆及车速**
 
-基于 Raspberry Pi 5 与普通硬件构建的交通监测软件，利用边缘机器学习目标检测与多普勒雷达，统计行人、自行车、汽车等道路使用者数量并测量车速；检测在本地推理，无需云端，仅上传用户指定的数据。提供 Node-RED 仪表盘、Frigate 配置界面与 go2rtc 摄像头管理界面，可通过 SSH 脚本安装，支持长期道路部署与低功耗临时部署，并可扩展 Raspberry Pi 兼容传感器（空气质量、噪声、温湿度等）。
+部署在路边的隐私优先交通计数器，由 Raspberry Pi 5、摄像头与多普勒雷达组成，检测经过的人车类型、方向与速度，写入设备本地 SQLite。默认不存图像视频，人脸与车牌识别关闭，数据可经 Wi-Fi 热点用浏览器下载后在 Python/R/SQLite 工具中分析。软件以 Node-RED 流与容器化 Frigate 等组件构成，用 Ansible 与 Podman 一键安装到 Raspberry Pi OS，安装耗时约 20-30 分钟。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 边缘机器学习目标检测：本地推理，无需云端
-- 多普勒雷达测速，捕获事件图像与视频
-- 支持 Raspberry Pi 兼容传感器扩展（空气质量、噪声、光照、温湿度、PM 颗粒物）
-- Node-RED 仪表盘展示事件计数与速度统计
+- 摄像头物体检测 + 多普勒雷达测速融合为同一事件记录
+- 边缘运行无需云，数据本地 SQLite 存储，无图像/视频入库
+- 默认关闭人脸与车牌识别，隐私优先设计
+- GPL-3.0 开源，Node-RED 流可打开与改接
 
 ## 适用场景
 
-- 长期部署在道路旁统计车流、人流利用率
-- 监测并记录车辆超速事件
-- 低功耗电池供电的临时 remote 路况采集
-- 加装空气质量等传感器做环境监测
+- 在街道/校门口统计步行、骑行与机动车流量和车速
+- 交通倡导者采集并分享街道使用数据
+- 评估广场改造等街道变化前后的通行状况
 
 ## 场景标签
 
@@ -38,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L7: TrafficMonitor.ai, the Traffic Monitor, is an open source smart city traffic monitoring software built with commodit
-> L29: The Traffic Monitor is designed on the Raspberry Pi 5 and a variety of commodity hardware to keep it accessible, lo
+> L6:  A Raspberry Pi, a camera, a Doppler radar, and this open source software count everyone who goes by, and how fast.
+> L97: |See and follow each object|Frigate, on a Hailo or Coral accelerator|`container/frigate`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "glossyio/traffic-monitor 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-12-18"]
-    y-axis "stars" 136 --> 139
-    line [137, 138, 138]
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
+    y-axis "stars" 136 --> 140
+    line [137, 138, 139]
 ```
 
-2026-11-19 137 → 2026-12-18 138（+1）
+2026-11-20 137 → 2026-12-19 139（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `8d1457176334` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d057f0495567` · [字段定义](../../DATASET.md)*

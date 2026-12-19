@@ -41,6 +41,18 @@
 > L5: Dens transpiles to idiomatic, `gofmt`-formatted **Go** with no runtime library to install (the few helpers a program
 > L118: - **Modular LLM Manual:** docs/manual/core.md (`+ http.md, sql.md, fsm.md, concurrency.md`) and docs/HELPDEV.md
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nextmind-srl/dens-lang 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1e4566509903` · [字段定义](../../DATASET.md)*

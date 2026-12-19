@@ -41,6 +41,18 @@ Pi Bot 是一个 Electron 桌面应用，用户可创建多个具名 Bot（开�
 > L28: Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
 > L30: commands, edit files and hand work to each other, while every risky step waits for your approval.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pibotspace/PiBot 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 1010 --> 1020
+    line [1011, 1019]
+```
+
+2026-12-18 1,011 → 2026-12-19 1,019（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5ab40f40fb93` · [字段定义](../../DATASET.md)*

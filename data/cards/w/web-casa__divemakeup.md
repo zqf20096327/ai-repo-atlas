@@ -42,6 +42,18 @@
 > L25: If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need 
 > L112: - **Zero Self-Pollution**: Excludes its own floating LiveBar and annotation windows via native OS capture filters 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "web-casa/divemakeup 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 120 --> 724
+    line [170, 674]
+```
+
+2026-12-18 170 → 2026-12-19 674（+504）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `dd187b8365a4` · [字段定义](../../DATASET.md)*

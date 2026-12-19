@@ -40,6 +40,18 @@
 > L13: This project implements a combined Principal Component Analysis (PCA) and Convolutional Neural Network (CNN) approa
 > L47: - CNN-based fault classification
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alidi24/deep-learning-fault-diagnosis 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-18 11 → 2026-12-19 12（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bf6bf12ed4ce` · [字段定义](../../DATASET.md)*

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "VincentGranville/Machine-Learning 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 122 --> 125
-    line [124, 123, 123]
+    title "VincentGranville/Machine-Learning 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 122 --> 124
+    line [123, 123]
 ```
 
-2026-11-19 124 → 2026-12-18 123（-1）
+2026-11-20 123 → 2026-12-19 123（+0）
 
 
 ---

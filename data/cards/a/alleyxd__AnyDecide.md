@@ -45,13 +45,13 @@ Python 库，基于本地 Hugging Face 对话模型提供决策接口：以选�
 
 ```mermaid
 xychart-beta
-    title "alleyxd/AnyDecide 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 14 --> 18
-    line [17, 15, 15]
+    title "alleyxd/AnyDecide 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-19 17 → 2026-12-18 15（-2）
+2026-11-20 15 → 2026-12-19 15（+0）
 
 
 ---

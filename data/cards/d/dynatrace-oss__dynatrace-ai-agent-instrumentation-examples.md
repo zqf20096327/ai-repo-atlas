@@ -47,12 +47,12 @@ Dynatrace 官方维护的示例仓库，演示如何为 AI agent 接入可观测
 ```mermaid
 xychart-beta
     title "dynatrace-oss/dynatrace-ai-agent-instrumentation-examples 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
     y-axis "stars" 90 --> 93
     line [91, 92, 92]
 ```
 
-2026-11-19 91 → 2026-12-18 92（+1）
+2026-11-20 91 → 2026-12-19 92（+1）
 
 
 ---

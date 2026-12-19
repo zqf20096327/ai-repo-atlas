@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "gugarosa/opytimizer 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 631 --> 634
-    line [633, 632, 632]
+    title "gugarosa/opytimizer 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 631 --> 633
+    line [632, 632]
 ```
 
-2026-11-19 633 → 2026-12-18 632（-1）
+2026-11-20 632 → 2026-12-19 632（+0）
 
 
 ---

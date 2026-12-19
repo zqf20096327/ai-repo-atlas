@@ -41,6 +41,18 @@
 > L33: **Progress** shows each person and department. Nothing is sent to us or to any third party; every feature works
 > L123: - **AI is optional.** Without a connected AI, the AI screens are hidden and everything else works. AI keys are sto
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hungga1711/workaio 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-18 7 → 2026-12-19 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `06a4aaff0e2c` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PoxenStudio/MyNexus 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
-    y-axis "stars" 9 --> 19
-    line [10, 18]
+    title "PoxenStudio/MyNexus 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 23
+    line [10, 18, 22]
 ```
 
-2026-12-16 10 → 2026-12-18 18（+8）
+2026-12-16 10 → 2026-12-19 22（+12）
 
 
 ---

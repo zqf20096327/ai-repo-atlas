@@ -46,12 +46,12 @@ Node.js 20+ 编写的 OpenRouter API 命令行客户端，零 npm 依赖，将 O
 ```mermaid
 xychart-beta
     title "aaronjmars/openroutercli 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-12-18"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-19 14 → 2026-12-18 15（+1）
+2026-11-20 14 → 2026-12-19 16（+2）
 
 
 ---

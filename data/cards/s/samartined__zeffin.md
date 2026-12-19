@@ -45,13 +45,13 @@ Zeffin 在自托管 Linux 服务器上运行 agent，并把 Flipper Zero 作为�
 
 ```mermaid
 xychart-beta
-    title "samartined/zeffin 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-07", "2026-12-18"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "samartined/zeffin 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-07", "2026-12-19"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-11-19 4 → 2026-12-18 6（+2）
+2026-11-20 5 → 2026-12-19 6（+1）
 
 
 ---

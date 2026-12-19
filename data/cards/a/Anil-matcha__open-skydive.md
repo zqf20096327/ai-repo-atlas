@@ -42,6 +42,18 @@
 > L7: Open Skydive is an open-source voice-and-screen agent. It watches your screen, listens to you (or reads what you typ
 > L118: 1. A change-gated, downscaled stream of screenshots and your request go to the planner model.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anil-matcha/open-skydive 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3889 --> 4120
+    line [3908, 4101]
+```
+
+2026-12-18 3,908 → 2026-12-19 4,101（+193）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2184a9db5445` · [字段定义](../../DATASET.md)*

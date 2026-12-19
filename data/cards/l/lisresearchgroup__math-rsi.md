@@ -2,9 +2,9 @@
 
 ⭐ 77 · Lean · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
 
-**数学发现的自我改进 agent 工作流：引导 Claude Code/Codex 完成研究与证明**
+**面向数学研究者的自改进 agent 研究工作流框架**
 
-为 Claude Code 与 Codex 提供可读的 Markdown 技能与领域校验器，将共享的基础工作流与领域插件、任务工作区 wiki 组合，引导 agent 从文献调研、路线选择走到证明开发、审查、验证（Lean 4、DRAT 证书）与交接。研究证据经 mathrsi-meta-evolve 维护流程回流改进基础与插件。提供 7 个案例研究与 6 个领域插件；工作流与脚本 MIT 许可。依赖 Git、Python 3.10+、pipx 与已登录的 agent CLI。
+为 Claude Code 和 Codex 提供的数学发现与证明 agent 框架：共享的五阶段研究循环（Prepare→Route→Prove→Verify→Handoff）、六个领域插件（ECC、度-直径、超图等）、按问题的 workspace 记忆，以及可验证证明支持（Lean 4、DRAT 证书）。研究结果通过维护流程回灌改进基础工作流与插件。安装依赖 Git、Python 3.10+、pipx 与已登录的 agent CLI，部分案例证明尚待独立评审或缺少 Lean 形式化。
 
 ## 筛选速览
 
@@ -21,38 +21,38 @@
 ## 能力要点
 
 - 五阶段研究循环：Prepare → Route → Prove → Verify → Handoff
-- 领域插件与校验器，可验证证明（Lean 4、DRAT）
-- 任务工作区 wiki 记忆与恢复状态，研究结果回流改进工作流
-- 支持 Claude Code 与 Codex，可通过 MCP 接入跨模型独立审查者
+- 六领域插件与每问题 workspace 记忆（规范/wiki/证书/恢复状态）
+- 可验证证明：Lean 4 形式化与 DRAT 证书
+- mathrsi-meta-evolve 维护流程将研究证据回灌改进工作流
 
 ## 适用场景
 
-- 让 agent 系统地调研文献并推进数学问题的证明
-- 用 Lean 4 / DRAT 证书校验候选证明与组合构造
-- 把研究结果沉淀为可复用的插件与共享工作流
+- 在 Claude Code 或 Codex 中开展组合数学问题的文献调研与证明开发
+- 对候选证明或证书进行检查与修复
+- 将已确立的研究结果沉淀为可复用的插件方法
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` `科研工具` · 领域:效率与自动化
+`Agent 框架` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **A self-improving agent harness for mathematical discovery and proof.** Readable Markdown skills and domain verifie
 > L7: MathRSI pairs a shared base workflow with domain plugins and a per-problem research wiki, guiding Claude Code and Co
-> L76: The main `mathrsi-research` skill coordinates **Prepare → Route → Prove → Verify → Handoff**, entering from current
+> L77: The main `mathrsi-research` skill coordinates **Prepare → Route → Prove → Verify → Handoff**, entering from current
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lisresearchgroup/math-rsi 星数(近 12 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18"]
-    y-axis "stars" 38 --> 80
-    line [41, 58, 63, 64, 66, 69, 71, 72, 74, 75, 76, 77]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 57 --> 78
+    line [58, 63, 64, 66, 69, 71, 72, 74, 75, 76, 77, 77]
 ```
 
-2026-11-19 41 → 2026-12-18 77（+36）
+2026-11-20 58 → 2026-12-19 77（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `353def7f5ba8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2235a100d12a` · [字段定义](../../DATASET.md)*

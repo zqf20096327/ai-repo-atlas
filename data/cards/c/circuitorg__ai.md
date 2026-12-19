@@ -41,6 +41,18 @@
 > L11: This repository is the open-source home for Circuit's MCP manifests (`server.json`, `smithery.yaml`, `.mcp.json`), 
 > L38: Connect any MCP client to **`https://api.circuit.org/mcp`** (Streamable HTTP, OAuth 2.1 + PKCE with a 30-day passke
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "circuitorg/ai 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0e0131c82967` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TseringYuu/anyviz) · [官网](https://anyviz.aiware.store) · 个人维护 · 中文 README
 
-**为编码 agent 提供数据可视化技能与模板的 npm 包**
+**为编程 agent 提供数据可视化语法与模板的技能包**
 
-anyviz 以 agent skill 形式发布（MIT 许可，v2.1.0），为 Claude Code、Cursor、Codex、Windsurf 等 30+ 编码 agent 提供一套可视化语法：38 个模板（图表/图谱/地图/3D/数字孪生 L1–L4）、4 个 2D 主题与 5 个 3D PBR 光照预设、6 个期刊预设（Nature/Science 等）及 13 个渲染适配器（D3、ECharts、Three.js 等）。机制上按任务路由到最小产物类型（表格/单图/出版物图/监控看板/3D 孪生），附带离线 Chrome 校验脚本与压缩英文 skill 树以减少 token 用量，输出 WCAG AA 对比度与色盲安全双编码。
+以 Agent Skill 形式分发的可视化工具：将任务路由到最小合适数据产物（答案、表格、图表、出版级图形、监控大屏、3D 数字孪生），提供 38 个模板、4+5 套主题与光照预设、6 种期刊预设（Nature/Science/IEEE 等）及 13 个渲染适配器（D3、ECharts、Three.js、Plotly、Matplotlib 等）。内置离线 Chrome 校验脚本与压缩英文技能文件以节省 token，支持色盲友好双编码。安装方式覆盖 30+ agent 的 CLI、Claude 插件市场、零安装提示词与 shell 安装脚本。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ anyviz 以 agent skill 形式发布（MIT 许可，v2.1.0），为 Claude Code�
 
 ## 能力要点
 
-- 38 个模板与 13 个渲染适配器（D3/ECharts/Three.js/Matplotlib 等）
-- 3D 数字孪生能力：静态 GLB + 数据驱动 InstancedMesh，附 3D 能力分级建议
-- scripts/ 下的 wallboard/publication/twin 三类离线 Chrome 自动校验门
-- 安装途径包括 npx skills、Claude 插件市场、llms.txt 零安装与 SHA-256 固定的 shell 安装器
+- 38 个模板与 13 个渲染适配器（D3/ECharts/Three.js/Plotly/Matplotlib 等）
+- L1–L4 分级的 3D 数字孪生能力，含物理连续性与碰撞零穿插校验
+- 6 种期刊预设与 WCAG AA 对比度、色盲安全双编码
+- 离线 Chrome 门禁脚本（wallboard/publication/twin gate）自动校验产物
 
 ## 适用场景
 
-- 让编码 agent 生成符合出版规范的期刊图表
-- 构建监控指挥大屏与运营 wallboard
-- 制作物流/医院等场景的 3D 数字孪生可视化
-- 为需要色盲友好与 WCAG AA 对比度的可视化输出做校验
+- 让 Claude Code/Cursor 等编程 agent 生成出版级图表与报告
+- 构建监控大屏与 3D 数字孪生可视化
+- 为论文产出符合期刊预设的印刷级图形
 
 ## 场景标签
 
- · 领域:开发工具/数据可视化
+`编码 Agent` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Data visualization for AI agents
-> L58: |**Deliverable Routing**|Routes each task to the minimal honest artifact: direct answer, table, single chart, publi
 > L66: **One-line install via Agent Skills CLI** (Claude Code, Cursor, Codex, Windsurf, Antigravity & 30+ agents):
+> L69: npx skills add TseringYuu/anyviz
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TseringYuu/anyviz 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 59 --> 89
-    line [61, 62, 87]
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 60 --> 89
+    line [62, 87, 87]
 ```
 
-2026-11-19 61 → 2026-12-18 87（+26）
+2026-11-20 62 → 2026-12-19 87（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f141f1b7941e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8405f97c1ab4` · [字段定义](../../DATASET.md)*

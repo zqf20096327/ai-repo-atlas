@@ -2,9 +2,9 @@
 
 ⭐ 461 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/awslabs/graphstorm) · 组织维护
 
-**面向 ML 科学家的十亿级图机器学习训练框架**
+**为ML科研者训练十亿级图机器学习模型的框架**
 
-AWS 开源的企业级图机器学习（GML）框架，用于在数十亿节点/边规模的工业图上训练与部署 GML 模型。提供内置 GML 模型集合，支持单命令零代码训练与推理、分布式训练/推理，以及通过编程接口分布式训练用户自定义 GML 模型；支持 CPU 或 NVIDIA GPU。要求 Python 3.8+、PyTorch 1.13+、DGL 1.0+ 与 transformers 4.3.0+，可通过 pip 本地安装，分布式场景推荐配合 Amazon SageMaker AI 使用。附带 OGB arxiv 节点分类与链接预测的快速上手示例。
+面向大规模图的图机器学习框架，简化在数十亿节点/边的图上开发与部署 GML 模型。提供内置模型集合，单条命令即可训练而无需写代码；通过大量配置项自定义模型实现与训练流水线；也提供编程接口以分布式方式训练自定义模型。安装需 Python 3.8+、PyTorch 1.13+、DGL 1.0+、transformers 4.3.0+；分布式训练推荐使用 Amazon SageMaker AI。支持 CPU 或 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ AWS 开源的企业级图机器学习（GML）框架，用于在数十亿节点/
 
 ## 能力要点
 
-- 单命令完成 GML 模型训练与推理，无需编写代码
-- 十亿级节点/边的分布式训练与推理
-- 内置 GML 模型集合与大量配置项
-- 提供编程接口以分布式方式训练自定义 GML 模型
+- 单命令完成 GML 模型训练与推理，无需写代码
+- 支持在十亿级节点/边的图上分布式训练与推理
+- 提供内置 GML 模型集合与自定义模型的分布式训练接口
+- 与 AWS（SageMaker）开箱即用集成
 
 ## 适用场景
 
-- 我在工业规模图数据上训练节点分类或链接预测模型
-- 我需要用自定义 GNN 模型实现扩展到大规模图
-- 我用一条命令完成 GML 模型的训练与推理流程
+- 对论文引用网络等大图做节点分类
+- 预测图中边关系（如 author-writes-paper 的链接预测）
+- 生成节点嵌入用于节点相似度查询
+- 在 SageMaker 上做分布式 GNN 训练
 
 ## 场景标签
 
@@ -39,20 +40,20 @@ AWS 开源的企业级图机器学习（GML）框架，用于在数十亿节点/
 
 > L9: GraphStorm is an enterprise-grade graph machine learning (GML) framework designed for scalability and ease of use.
 > L12: GraphStorm provides a collection of built-in GML models and users can train a GML model
-> L20: - Single-command GML model training and inference
+> L21: - Distributed training/inference on industry-scale graphs (billions of nodes/edges)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "awslabs/graphstorm 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-18"]
-    y-axis "stars" 455 --> 462
-    line [456, 458, 459, 460, 461, 461]
+    title "awslabs/graphstorm 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-19"]
+    y-axis "stars" 457 --> 462
+    line [458, 459, 460, 461, 461]
 ```
 
-2026-11-19 456 → 2026-12-18 461（+5）
+2026-11-20 458 → 2026-12-19 461（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `44fcc39297ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b937925dc108` · [字段定义](../../DATASET.md)*

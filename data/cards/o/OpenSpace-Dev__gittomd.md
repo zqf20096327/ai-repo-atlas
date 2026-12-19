@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenSpace-Dev/gittomd 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "OpenSpace-Dev/gittomd 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-19 15 → 2026-12-18 16（+1）
+2026-11-20 16 → 2026-12-19 16（+0）
 
 
 ---

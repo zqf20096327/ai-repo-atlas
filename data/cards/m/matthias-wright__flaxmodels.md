@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "matthias-wright/flaxmodels 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 266 --> 269
-    line [267, 268, 268]
+    title "matthias-wright/flaxmodels 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 267 --> 269
+    line [268, 268]
 ```
 
-2026-11-19 267 → 2026-12-18 268（+1）
+2026-11-20 268 → 2026-12-19 268（+0）
 
 
 ---

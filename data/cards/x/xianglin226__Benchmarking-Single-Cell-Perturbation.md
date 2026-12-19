@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xianglin226/Benchmarking-Single-Cell-Perturbation 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-30", "2026-12-04", "2026-12-18"]
-    y-axis "stars" 132 --> 137
-    line [133, 134, 135, 136, 136]
+    title "xianglin226/Benchmarking-Single-Cell-Perturbation 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-04", "2026-12-19"]
+    y-axis "stars" 133 --> 137
+    line [134, 135, 136, 136]
 ```
 
-2026-11-19 133 → 2026-12-18 136（+3）
+2026-11-20 134 → 2026-12-19 136（+2）
 
 
 ---

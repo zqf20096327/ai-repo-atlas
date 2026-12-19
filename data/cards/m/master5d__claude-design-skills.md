@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "master5d/claude-design-skills 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-12-18"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    title "master5d/claude-design-skills 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-19"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-11-19 42 → 2026-12-18 44（+2）
+2026-11-20 43 → 2026-12-19 44（+1）
 
 
 ---

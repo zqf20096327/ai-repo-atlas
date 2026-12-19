@@ -2,9 +2,9 @@
 
 ⭐ 253 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/VictoriaMetrics/mcp-victoriametrics) · [官网](https://victoriametrics.com/) · 组织维护
 
-**连接 MCP 客户端与 VictoriaMetrics 实例的 MCP 服务器**
+**为 MCP 客户端接入 VictoriaMetrics 实例的 MCP 服务器**
 
-为 VictoriaMetrics 实现的 Model Context Protocol 服务器，向 MCP 客户端暴露 VictoriaMetrics 的只读 API 与嵌入式文档检索，覆盖指标查询与画图、指标/标签列举与导出、告警与记录规则分析、基数探索、查询解释与 relabel/降采样/保留策略调试等。支持 stdio、SSE、Streamable HTTP 三种运行模式，可通过环境变量连接自建实例或 VictoriaMetrics Cloud，提供二进制、Docker、源码构建与 Helm 安装途径，并附公开测试实例。
+VictoriaMetrics 官方的 Model Context Protocol 服务器实现，让 MCP 客户端（如 Claude Desktop 等）调用 VictoriaMetrics 的只读 API：查询与绘图指标、导出序列、分析与测试告警/记录规则、探查基数与指标使用统计、调试 relabel/降采样/保留策略，并集成 VictoriaMetrics Cloud。内置可离线搜索的最新文档。支持 stdio/SSE/Streamable HTTP 三种传输模式，通过环境变量配置，提供二进制、Docker、源码构建与 Helm 多种安装方式。
 
 ## 筛选速览
 
@@ -22,37 +22,38 @@
 
 - 暴露 VictoriaMetrics 几乎全部只读 API（VMUI 可用功能）
 - 内嵌可离线搜索的 VictoriaMetrics 文档
-- 支持 stdio/SSE/Streamable HTTP 三种传输模式
-- 支持 VictoriaMetrics Cloud API key 接入
+- 支持 stdio、SSE、Streamable HTTP 三种传输模式
+- 支持接入 VictoriaMetrics Cloud（VMC_API_KEY）
 
 ## 适用场景
 
-- 在 MCP 客户端中用自然语言查询和调试 VictoriaMetrics 指标
-- 让 AI 助手分析告警与记录规则、解释查询语句
-- 无网络环境下检索内嵌的 VictoriaMetrics 文档
+- 在 MCP 客户端对话中查询和调试 VictoriaMetrics 指标
+- 让 AI 助手分析告警/记录规则与 relabel 配置
+- 探索指标基数与使用统计做监控排查
+- 离线检索 VictoriaMetrics 文档辅助运维
 
 ## 场景标签
 
-`AI 助手` `数据分析` · 领域:效率与自动化
+ · 领域:监控/可观测性
 
 ## 证据(README 行号)
 
 > L10: The implementation of Model Context Protocol (MCP) server for VictoriaMetrics.
-> L13: It can give you a comprehensive interface for monitoring, observability, and debugging tasks related to your Victor
-> L163: - `stdio` - Standard input/output mode, where the server reads commands from standard input and writes responses t
+> L12: This provides access to your VictoriaMetrics instance and seamless integration with VictoriaMetrics APIs and docume
+> L17: This MCP server allows you to use almost all read-only APIs of VictoriaMetrics, i.e. all functions available in VMU
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "VictoriaMetrics/mcp-victoriametrics 星数(近 8 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 245 --> 253
-    line [246, 247, 249, 248, 250, 251, 252, 252]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 245 --> 254
+    line [246, 247, 249, 248, 250, 251, 252, 253]
 ```
 
-2026-11-19 246 → 2026-12-18 252（+6）
+2026-11-20 246 → 2026-12-19 253（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8665d9397652` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f44a8bf26bc9` · [字段定义](../../DATASET.md)*

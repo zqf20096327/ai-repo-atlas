@@ -2,9 +2,9 @@
 
 ⭐ 80 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/OpenSourceAGI/qwksearch-research-agent) · [官网](https://qwksearch.com) · 个人维护
 
-**面向研究者的搜索与文献提取 Agent 套件，含 MCP 服务**
+**研究型搜索代理套件：检索、摘要、引用与写作辅助**
 
-一个以'将互联网重组为自组织思维导图'为目标的搜索研究套件：STREAM 提供多类别站点搜索、文章/PDF/YouTube 预览摘要与追问；REASON 提供基于 Lexical 的富文本研究编辑器，含文档树、AI 改写与团队协作；Tractor 抽取网页正文、YouTube 字幕与 PDF 结构化文本并生成 APA 引用。技术栈为 Bun/Next.js/Cloudflare Workers，另提供 Tauri 桌面端、浏览器扩展、VS Code 插件及十余个 npm 子包（含 MCP server 与 API client）。安装需 bun 拉取源码。
+面向研究者的 AI 搜索与文献处理平台，包含多个可独立使用的组件：STREAM 搜索（100+ 站点、10 类目，文章预览与 APA 引用摘要）、REASON 富文本写作编辑器（基于 Lexical，支持文档树、全文检索、AI 改写、团队协作）、Tractor 正文/PDF/YouTube 字幕抽取，以及约 15 个 npm 包（引用抽取、域名排名、MCP 服务器等）。支持多种语言模型选择，可部署到 Cloudflare Workers，提供桌面端与 VS Code 扩展。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- STREAM 搜索：100+ 站点、10 类别，支持 PDF/DOCX/Google Docs/Youtube 文件提问
-- Tractor 文本抽取：正文识别、YouTube 时间戳字幕、PDF 转 HTML、引用元数据提取（9 万姓名库校验）
-- REASON 编辑器：文档树、AI 改写、全文搜索、团队权限与 Google Docs 集成
-- 多形态分发：桌面端（Tauri）、浏览器扩展、VS Code 插件、MCP server
+- STREAM 搜索覆盖 100+ 站点 10 类目，支持 PDF/DOCX/YouTube 文件提问
+- Tractor 抽取器结合 Mozilla Readability 与 Postlight Mercury，含 100+ 站点适配器
+- extract-cite 支持 APA/MLA/Chicago/Harvard/IEEE/BibTeX 多格式引用并做置信度评分
+- 提供 qwksearch-mcp-server，可被 Claude Desktop 等客户端调用来搜索网页
 
 ## 适用场景
 
-- 阅读长文章前先抽取摘要与引用
-- 组织研究笔记并让 AI 改写润色
-- 让 Claude Desktop 等 MCP 客户端通过 QwkSearch 搜索网页
+- 搜索学术论文并自动生成带引用的摘要与主题大纲
+- 上传 PDF 或粘贴 YouTube 链接直接提问
+- 用 REASON 编辑器整理研究笔记并让 AI 改写润色
+- 把网页搜索与抽取能力作为 MCP 工具接入自己的 agent
 
 ## 场景标签
 
-`知识库管理` `科研工具` `文档解析` · 领域:知识与检索
+`科研工具` `RAG` `文档问答` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L47: ## 🤖🔎 STREAM: Search with Top Result Extraction & Answer Model
-> L78: 1. **Main Content Detection**: Extract the main content from a URL by combining Mozilla Readability and Postlight M
-> L118: - Monthly Downloads **qwksearch-mcp-server** — An MCP server that exposes web search, page extraction and JavaScri
+> L41: ## 🤖🔎 STREAM: Search with Top Result Extraction & Answer Model
+> L46: - 📝 **Article Preview** - Extract, format with APA cite, and summarize articles, PDFs, Youtube, and URLs before rea
+> L112: - Monthly Downloads **qwksearch-mcp-server** — An MCP server that exposes web search, page extraction and JavaScri
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OpenSourceAGI/qwksearch-research-agent 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-04", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-19"]
     y-axis "stars" 78 --> 81
     line [79, 80, 80]
 ```
 
-2026-11-19 79 → 2026-12-18 80（+1）
+2026-11-20 79 → 2026-12-19 80（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `09022f2dd6cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `38049ef81dca` · [字段定义](../../DATASET.md)*

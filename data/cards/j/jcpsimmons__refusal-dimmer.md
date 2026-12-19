@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jcpsimmons/refusal-dimmer 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 55 --> 61
-    line [56, 60]
+    title "jcpsimmons/refusal-dimmer 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 55 --> 64
+    line [56, 60, 63]
 ```
 
-2026-12-17 56 → 2026-12-18 60（+4）
+2026-12-17 56 → 2026-12-19 63（+7）
 
 
 ---

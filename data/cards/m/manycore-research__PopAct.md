@@ -41,6 +41,18 @@ Electron 桌面应用：导入 .glb 模型后，通过本地 MCP (stdio) 服务�
 > L32: **Scope note:** PopAct focuses on getting real 3D product shots accurate and painless to revise—it is not a video g
 > L61: > **Local-first & optional services:** Core scene editing, 3D preview, local MP4/MOV/PNG/GLB export, and MCP contro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "manycore-research/PopAct 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 17
+    line [5, 16]
+```
+
+2026-12-18 5 → 2026-12-19 16（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f602845cc045` · [字段定义](../../DATASET.md)*

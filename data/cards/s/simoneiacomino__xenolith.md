@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "simoneiacomino/xenolith 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-30", "2026-12-18"]
-    y-axis "stars" 39 --> 44
-    line [40, 41, 43, 43]
+    title "simoneiacomino/xenolith 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-19"]
+    y-axis "stars" 40 --> 44
+    line [41, 43, 43]
 ```
 
-2026-11-19 40 → 2026-12-18 43（+3）
+2026-11-20 41 → 2026-12-19 43（+2）
 
 
 ---

@@ -45,13 +45,13 @@ Bloume Studio 是 Bloume SAS 出品的桌面应用，面向创作者、无脸频
 
 ```mermaid
 xychart-beta
-    title "BloumeSAS/bloume-studio-app 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-18"]
-    y-axis "stars" 6 --> 14
-    line [7, 13]
+    title "BloumeSAS/bloume-studio-app 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 6 --> 16
+    line [7, 13, 15]
 ```
 
-2026-12-16 7 → 2026-12-18 13（+6）
+2026-12-16 7 → 2026-12-19 15（+8）
 
 
 ---

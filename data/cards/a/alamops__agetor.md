@@ -2,9 +2,9 @@
 
 ⭐ 147 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alamops/agetor) · [官网](https://agetor.dev) · 个人维护
 
-**本地看板编排器：并行运行多个 CLI 编码 agent**
+**为并行运行多个 CLI 编码 agent 提供本地看板编排**
 
-本地优先的看板应用，把 Claude Code、Codex、Cursor 等 8 种编码 agent CLI 作为 harness 并行运行：每张卡片对应一个提示词、仓库与 harness，运行时创建隔离的 git worktree 并在其中启动 agent 自身的 CLI，对话流式显示在面板上。提供 Pipeline 编排、多账号备份切换、用量统计、diff 审查与 GitHub/GitLab/Bitbucket 集成。无账号、无云中继、无遥测，不安装 hooks 或 MCP server。基于 Bun 构建，MIT 许可，提供 macOS 与 Windows 桌面安装包。
+本地优先的桌面看板应用，将 Claude Code、Codex、Cursor、Gemini CLI、fx、Antigravity、GitHub Copilot、OpenCode 等 agent CLI 汇集到一个控制面：每张卡片对应一条提示、一个仓库和一个 harness，运行时在独立 git worktree 中启动真实 CLI 并将对话流式展示到看板。支持多账号备份堆栈、Agent 配置档案、画布式 Pipeline 编排、问答/审批卡片、diff 审查与 GitHub/GitLab/Bitbucket 集成。无账号、无云端中继、无遥测，不安装 hook 或 MCP 服务器，不替代用户已有的 agent 登录与设置。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 8 种 harness 并行运行，每任务独立 git worktree 与分支
-- Agent host 后台进程保证重启安全，退出后可恢复进行中的回合
-- Pipeline 画布把多个 Agent 串成 Plan→Implement→Review 图
-- 同 harness 多账号 stack，配额耗尽自动按序切换并延续对话
+- 每个任务在独立 git worktree 与后台 agent host 进程中运行，重启安全
+- 八种 harness 并行驱动，支持同 harness 多账号堆栈自动切换
+- 画布式 Pipeline 将 Agent 链成 Plan→Implement→Review 等图结构
+- 运行时从 harness CLI 发现模型与 effort 列表
 
 ## 适用场景
 
-- 同时开多个编码 agent 在同一仓库的不同任务上并行干活
-- 在一张看板上审查、答复和合入多个 agent 的产出
-- 用备份账号避免单个 Claude Code/Codex 账户限额中断任务
+- 在同一仓库上并行运行多个编码 agent 而互不冲突
+- 用看板集中审查、回复和合入多个 agent 的工作
+- 将多个账号组成堆栈，配额耗尽时自动接力继续任务
+- 把终端里已开始的 Claude Code/OpenCode 会话导入看板继续
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: **The harness orchestrator.**
-> L20: Coding agents are good enough now that the limiting factor is you: one terminal, one conversation, one branch at a 
-> L34: - **Eight harnesses, many accounts.** Run Claude Code, Codex, Cursor, Gemini CLI, fx, Antigravity, GitHub Copilot a
+> L6: A local-first kanban for running Claude Code, Codex, Cursor, Gemini CLI, fx, Antigravity, GitHub Copilot and OpenCod
+> L22: **Agetor doesn't replace your agents, and it doesn't replace your harness.** Claude Code is still Claude Code, with
+> L63: A **harness** is the agent CLI Agetor drives. Agetor launches the real binary on your `PATH` with your existing log
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "alamops/agetor 星数(近 10 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18"]
+    title "alamops/agetor 星数(近 11 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-19"]
     y-axis "stars" 135 --> 148
-    line [136, 137, 139, 140, 142, 143, 144, 145, 146, 147]
+    line [136, 137, 139, 140, 142, 143, 144, 145, 146, 147, 147]
 ```
 
-2026-11-19 136 → 2026-12-18 147（+11）
+2026-11-20 136 → 2026-12-19 147（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f2f9beb762e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `1f6400057da8` · [字段定义](../../DATASET.md)*

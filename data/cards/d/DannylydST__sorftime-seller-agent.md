@@ -1,10 +1,10 @@
 # DannylydST/sorftime-seller-agent
 
-⭐ 56 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 组织维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 个人维护 · 中文 README
 
-**面向电商卖家的 MCP 服务器：让 AI Agent 查询亚马逊等平台数据**
+**跨境电商卖家的 MCP 数据服务器：147 个工具做多平台选品与竞品分析**
 
-Sorftime 的 MCP 服务器，通过 133 个工具、8 个平台端点（Amazon/Walmart/TikTok Shop/Shopee/TEMU/1688/Mercado/social）向 MCP 兼容的 AI Agent 提供选品、竞品分析、关键词研究与社媒聆听数据，含 Hidden Profit Index 选品算法、亚马逊评论过滤、专利检索（数据来自 Zhihuiya）等工具。支持 Claude Code、Codex、Cursor、OpenClaw 等客户端，官方提供双站点注册与免费额度。数据调用消耗积分，提供 $29.9/mo 等付费方案，MIT 许可，需 Python 3.10+。
+Sorftime Seller Agent 是一个 MCP 服务器，提供 147 个工具、覆盖 8 个平台端点（Amazon、Walmart、TikTok Shop、Shopee、TEMU、1688、Mercado Libre 及 Reddit/Quora 社交渠道），读取 Sorftime 的电商与社媒数据，生成产品研究、竞品分析、关键词情报、类目报告、消费者需求与专利检索结果。通过 install.py 自动配置到 Claude Code、Codex、Cursor、Google Antigravity、OpenClaw 等 MCP 兼容 agent。账号按积分计费，新账号提供 500 积分/7 天试用；MIT 许可，Python 3.10+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Sorftime 的 MCP 服务器，通过 133 个工具、8 个平台端点（Amazon/W
 
 ## 能力要点
 
-- 133 个 MCP 工具覆盖 8 个平台端点，单 Account-SK 共享配额
-- 多站点全球上线规划工具对比 11 个站点的品类与价格带
-- 自然语言关键词匹配、卖家画像、SP 广告结构逆向等工具
-- 双通道数据接入：官方原生 MCP 服务或内置 bridge（install.py）
+- 147 个 MCP 工具、8 个平台端点，覆盖 Amazon/Walmart/TikTok Shop/Shopee/TEMU/1688/Mercado Libre
+- Hidden Profit Index 选品算法与消费者/未满足需求分析工具族
+- install.py 自动检测并配置 Claude Code / OpenClaw / Google Antigravity 等 agent 的 MCP 配置
+- 官方 MCP Registry 发布（io.github.DannylydST/sorftime-seller-agent）
 
 ## 适用场景
 
-- 用对话式 AI 做亚马逊选品与竞品调研
-- 多平台（Shopee/TEMU/1688 等）卖家做市场情报分析
-- 通过 Reddit/Quora 做海外需求聆听
-- 检索亚马逊相关专利做合规排查
+- 为 Amazon FBA 卖家做选品与高利润产品挖掘
+- 分析竞品的广告结构、评价与销售趋势
+- 跨 11 个站点规划产品全球上架并核验 1688 供应商
+- 监测 Reddit/Quora 上的海外用户需求信号
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Sorftime 的 MCP 服务器，通过 133 个工具、8 个平台端点（Amazon/W
 
 > L11: > Open source. Free trial. Works with any MCP-compatible AI agent — Claude Code, Codex, Cursor, Google Antigravity,
 > L22: Sorftime Seller Agent MCP server
-> L102: - **🌐 MCP split by platform (8 endpoints)**: Sorftime MCP now ships one endpoint per platform — `mcp.sorftime.com/
+> L45: - **📦 Zero-binary root package builder**: Removed two unreferenced workflow PNG files from source and added fail-cl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DannylydST/sorftime-seller-agent 星数(近 10 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-19"]
     y-axis "stars" 47 --> 57
     line [48, 49, 50, 51, 52, 53, 54, 55, 56, 56]
 ```
 
-2026-11-19 48 → 2026-12-18 56（+8）
+2026-11-20 48 → 2026-12-19 56（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7b5de3dba51d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f14e1f3c97fc` · [字段定义](../../DATASET.md)*

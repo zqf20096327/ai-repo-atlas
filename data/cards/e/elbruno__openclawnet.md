@@ -44,13 +44,13 @@ Microsoft Reactor 直播系列（4 场，每场 50 分钟）的配套仓库，�
 
 ```mermaid
 xychart-beta
-    title "elbruno/openclawnet 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "elbruno/openclawnet 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 65 --> 68
-    line [66, 67]
+    line [66, 67, 67]
 ```
 
-2026-11-19 66 → 2026-12-18 67（+1）
+2026-11-20 66 → 2026-12-19 67（+1）
 
 
 ---

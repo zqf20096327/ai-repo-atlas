@@ -40,6 +40,18 @@ Audio Imperia Chorus 的 Windows 10/11 参考页与发布说明：一个以 VST3
 > L3:  Status Stable&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026
 > L44: * Run the library as VST3 or AAX inside your DAW on Windows 10/11.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kenneth-bhatt/audio-imperia-chorus 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 93 --> 246
+    line [105, 234]
+```
+
+2026-12-18 105 → 2026-12-19 234（+129）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e072770b6d4c` · [字段定义](../../DATASET.md)*

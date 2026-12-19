@@ -44,13 +44,13 @@ IdeaTaste 是一个评测研究品味的 benchmark：LLM agent 阅读冻结在 2
 
 ```mermaid
 xychart-beta
-    title "cxcscmu/IdeaTaste 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-18"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    title "cxcscmu/IdeaTaste 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-19 33 → 2026-12-18 35（+2）
+2026-11-20 34 → 2026-12-19 35（+1）
 
 
 ---

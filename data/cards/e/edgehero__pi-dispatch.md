@@ -1,10 +1,10 @@
 # edgehero/pi-dispatch
 
-⭐ 205 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
+⭐ 205 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/edgehero/pi-dispatch) · 个人维护
 
-**在自有基础设施上批量运行与管理编码 agent 的控制平面**
+**在自有基础设施后台批量运行 coding agent 的控制平面**
 
-pi-dispatch 让用户从陪伴单个编码 agent 转向在后台同时运行多个：作业由触发器（定时、issue 标签、评论）启动，运行在用后即弃的隔离容器中，受花费上限约束，进度在本地网页控制台实时展示。GitHub/GitLab 项目上默认停在提案变更处，由人决定是否合入；可选第二个 agent 做评审。本身免费开源，模型调用费用由用户自己的 AI provider key 或订阅承担。
+pi-dispatch 是一个免费开源的控制平面，让用户从'守着一个 AI coding agent'过渡到在自有电脑或服务器上后台运行多个 pi coding agent。每个任务在用后即弃的隔离容器中运行，按用户设定的消费限额停止，状态实时显示在一个网页控制台。GitHub/GitLab 项目上的改动默认停在提议变更阶段，由人决定是否合入；可对每类任务设置触发器（定时、issue 标签、评论），并有第二个 agent 做审查。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ pi-dispatch 让用户从陪伴单个编码 agent 转向在后台同时运行多�
 
 ## 能力要点
 
-- 作业在一次性密封容器中运行，到期自动停止
-- 支持 in loop / near loop / out of loop 三级参与度，按工作类型分别设置
-- 标签、评论、定时等触发器自动启动作业，附带排队与合流机制
-- Zero touch 指标按项目统计 7/30/90 天内需要人工介入的频率
+- 任务在一次性隔离容器（sealed box）中运行，任务结束即销毁
+- 消费限额与触发器规则：按标签、定时或评论自动启动任务
+- GitHub/GitLab 上默认停在 proposed change，合入决定权保留给人
+- Zero touch 指标统计每项目 7/30/90 天内需要人工介入的频率
 
 ## 适用场景
 
-- 给 issue 打标签自动触发修复作业并人工审核变更
-- 夜间定时批量整理代码
-- 在自有服务器上以预算上限托管多个编码 agent
+- 夜间定时或按 issue 标签自动修复代码问题
+- 在自有服务器上同时看管多个后台运行的 coding agent
+- 设置支出上限控制 AI 调用成本
+- AI 审查过的变更仍由人工最终决定是否合入
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
 > L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
-> L74: npm install --save-exact @edgehero/pi-dispatch@5.7.7 @edgehero/pi-dispatch-admin@5.7.7 @earendil-works/pi-coding-ag
+> L82: **3. Finish the checklist in your browser.** The link opens a live list of what is ready and what is not: the queue
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "edgehero/pi-dispatch 星数(近 14 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19"]
     y-axis "stars" 195 --> 206
     line [197, 196, 197, 198, 199, 200, 201, 202, 203, 202, 203, 204, 205, 205]
 ```
 
-2026-11-19 197 → 2026-12-18 205（+8）
+2026-11-20 197 → 2026-12-19 205（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `bce7b49da390` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c8d73a2b0998` · [字段定义](../../DATASET.md)*

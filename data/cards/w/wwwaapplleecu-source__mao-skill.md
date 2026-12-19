@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wwwaapplleecu-source/mao-skill 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    title "wwwaapplleecu-source/mao-skill 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 112 --> 114
+    line [113, 113]
 ```
 
-2026-11-19 112 → 2026-12-18 113（+1）
+2026-11-20 113 → 2026-12-19 113（+0）
 
 
 ---

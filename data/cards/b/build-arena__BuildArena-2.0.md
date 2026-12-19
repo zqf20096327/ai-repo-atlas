@@ -45,13 +45,13 @@ BuildArena 2.0 将已安装的 Steam 版 Besiege 游戏接入 AI agent 工作流
 
 ```mermaid
 xychart-beta
-    title "build-arena/BuildArena-2.0 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-18"]
-    y-axis "stars" 40 --> 45
-    line [41, 42, 43, 44, 44]
+    title "build-arena/BuildArena-2.0 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-05", "2026-12-19"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44, 44]
 ```
 
-2026-11-19 41 → 2026-12-18 44（+3）
+2026-11-20 42 → 2026-12-19 44（+2）
 
 
 ---

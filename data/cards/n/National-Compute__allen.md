@@ -41,6 +41,18 @@
 > L34: - **Five-dialect streaming, post-quantum TLS, and SSRF defense (`allen-model`, `allen-credentials`, `allen-http`):*
 > L51: - Layer 3 & 4 — Headless Runtime, Harness & High-Level Agent SDK — `SessionRuntime`, `ToolRegistry`, `RuntimeHook`/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "National-Compute/allen 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-18 21 → 2026-12-19 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `96183cda98d8` · [字段定义](../../DATASET.md)*

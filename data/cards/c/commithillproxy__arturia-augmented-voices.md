@@ -40,6 +40,18 @@
 > L3:  Status Active&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Release 2026
 > L11:  <a href="https://commithillproxy.github.io/arturia-augmented-voices/">
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "commithillproxy/arturia-augmented-voices 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 86 --> 247
+    line [99, 234]
+```
+
+2026-12-18 99 → 2026-12-19 234（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `51a766f76b25` · [字段定义](../../DATASET.md)*

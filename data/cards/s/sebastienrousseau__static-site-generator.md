@@ -2,9 +2,9 @@
 
 ⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sebastienrousseau/static-site-generator) · [官网](https://docs.static-site-generator.com/) · 个人维护
 
-**面向开发者的 Rust 静态站点生成器，构建时内置可访问性与安全检查**
+**给站点开发者提供内置可访问性校验与本地 LLM 内容管线的 Rust 静态站点生成器**
 
-用 Rust 编写的静态站点生成器，从 Markdown、YAML frontmatter 与 MiniJinja 模板生成静态 HTML，经 32 插件流水线处理 SEO、i18n、搜索、图片与 CSP/SRI。核心特点是把 WCAG 2.2 AA 校验、15 项审计门等检查放入每次构建而非 CI 阶段。另含基于本地 LLM（Ollama）的 agentic 可读性修复流水线（--ai-fix）。无预置 async 运行时（tokio-free），用 Rayon 并行；提供预编译二进制，从源码构建需 Rust 1.89+。
+用 Rust 编写的静态站点生成器：读取 Markdown/YAML frontmatter 与 MiniJinja 模板，编译为带 SEO 元数据的 HTML，32 插件管线处理 i18n、全文搜索、图片优化、CSP/SRI、RSS/sitemap、CycloneDX SBOM 等。其差异化机制是把 WCAG 2.2 AA 校验、15 门审计等检查放入每次构建而非 CI 阶段，无障碍违规默认仅报告、可经 STRICT_A11Y 设为构建失败。AI 部分为可选能力：通过本地 LLM（Ollama）运行 --ai-fix 管线审计并修复内容可读性、生成 alt 文本与 JSON-LD。支持增量构建、10 万页级有界内存批编译、WebAssembly/Edge 运行时目标，需 Rust 1.89+ 从源码构建或使用预编译二进制。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- WCAG 2.2 AA 校验与 15 项审计门在每次构建时执行
-- --ai-fix 经本地 Ollama 审计、诊断并修复内容可读性
-- 有界内存批处理编译支持 100K+ 页面站点
-- 编译到 wasm32，提供 Cloudflare Workers/Vercel Edge 适配器
+- WCAG 2.2 AA 校验与 15 门审计在 ssg build 内执行，输出 accessibility-report.json 等报告
+- --ai-fix 经本地 Ollama 生成内容可读性修复并产出 JSON 报告，支持 dry-run
+- 增量构建（FNV-1a 内容指纹+依赖图）与 10 万页有界内存批编译
+- 编译到 wasm32，提供 Cloudflare Workers / Vercel Edge 适配器与 ISR
 
 ## 适用场景
 
-- 从 Markdown 构建多语言静态网站并输出可访问性报告
-- 在构建阶段拦截违反 WCAG 或 CSP 的页面
-- 用本地 LLM 自动生成替代文本与 meta 描述
+- 构建需要每次构建即校验无障碍合规的多语言站点
+- 内网/离线环境下用本地 LLM 批量修复内容可读性与生成元数据
+- 把 Markdown 内容部署到 Cloudflare Workers / Vercel Edge 运行时
+- 需要生成 SBOM 与供应链审计 attest 的企业站点流水线
 
 ## 场景标签
 
- · 领域:Web 开发/静态站点生成
+ · 领域:Web 开发/站点构建工具
 
 ## 证据(README 行号)
 
-> L5:  AI-augmented, accessibility-first static site generator built in Rust.
-> L75: - **Agentic AI pipeline** -- audit, diagnose, fix, and verify content readability via local LLM
-> L170: |**AI Pipeline**|Agentic LLM pipeline (`--ai-fix`): audit content readability, diagnose failing files, generate fi
+> L72: SSG generates static websites from Markdown content, YAML frontmatter, and `MiniJinja` templates. It compiles every
+> L169: |**AI Pipeline**|Agentic LLM pipeline (`--ai-fix`): audit content readability, diagnose failing files, generate fi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sebastienrousseau/static-site-generator 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-19 61 → 2026-12-18 61（+0）
+2026-11-20 61 → 2026-12-19 61（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `129a67e8907e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8b5be64782a9` · [字段定义](../../DATASET.md)*

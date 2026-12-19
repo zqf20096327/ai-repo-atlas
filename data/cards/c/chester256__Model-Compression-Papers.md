@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chester256/Model-Compression-Papers 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "chester256/Model-Compression-Papers 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 401 --> 404
-    line [402, 403]
+    line [402, 403, 403]
 ```
 
-2026-11-19 402 → 2026-12-18 403（+1）
+2026-11-20 402 → 2026-12-19 403（+1）
 
 
 ---

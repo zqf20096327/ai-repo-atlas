@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DonDebonair/slack-machine 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 768 --> 771
-    line [770, 769, 769]
+    title "DonDebonair/slack-machine 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 768 --> 770
+    line [769, 769]
 ```
 
-2026-11-19 770 → 2026-12-18 769（-1）
+2026-11-20 769 → 2026-12-19 769（+0）
 
 
 ---

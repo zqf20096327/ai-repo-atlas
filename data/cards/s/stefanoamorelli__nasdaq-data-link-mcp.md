@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stefanoamorelli/nasdaq-data-link-mcp 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "stefanoamorelli/nasdaq-data-link-mcp 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 67 --> 70
-    line [68, 69]
+    line [68, 69, 69]
 ```
 
-2026-11-19 68 → 2026-12-18 69（+1）
+2026-11-20 68 → 2026-12-19 69（+1）
 
 
 ---

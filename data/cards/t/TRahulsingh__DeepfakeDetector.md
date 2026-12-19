@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TRahulsingh/DeepfakeDetector 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 39]
+    title "TRahulsingh/DeepfakeDetector 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-11-19 40 → 2026-12-18 39（-1）
+2026-11-20 39 → 2026-12-19 39（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Rust 编写的单二进制 CLI 工具：读取 ChatGPT 数据导出包（ZIP 或
 ```mermaid
 xychart-beta
     title "NextStat/chatgpt2md 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-19 20 → 2026-12-18 20（+0）
+2026-11-20 20 → 2026-12-19 21（+1）
 
 
 ---

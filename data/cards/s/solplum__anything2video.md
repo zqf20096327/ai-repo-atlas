@@ -41,6 +41,18 @@
 > L3: **用代码把一个故事、一篇文档或一段产品演示做成动画。** AI Agent 写脚本，用 Remotion 逐镜头编排画面和声音，导出 30 fps 的横屏或竖屏 MP4。
 > L47: 将 SKILL.md 加载到支持技能的 AI Agent 后，可以给它一句话，也可以附上网页、PDF、Markdown、GitHub 仓库或本地代码目录。例如，指定黑板风格解释一个原理，或让 Agent 为怪谈挑选画风。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "solplum/anything2video 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-18 18 → 2026-12-19 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `81de888baf0e` · [字段定义](../../DATASET.md)*

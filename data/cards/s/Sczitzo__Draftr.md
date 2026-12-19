@@ -42,6 +42,18 @@
 > L46: - **CPU & RAM (offline English dictation):** 64-bit Windows 10 or 11 (x64) or **Apple Silicon macOS 14.2 Sonoma+** 
 > L37: |**Consult your AI about meetings & notes with zero copy-pasting**|Record a call and jot notes in **Live Notepad** 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sczitzo/Draftr 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5e3ae626c9f6` · [字段定义](../../DATASET.md)*

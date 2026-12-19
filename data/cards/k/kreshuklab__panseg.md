@@ -2,9 +2,9 @@
 
 ⭐ 141 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kreshuklab/panseg) · [官网](https://kreshuklab.github.io/panseg/latest/) · 组织维护
 
-**给研究人员做密集 3D 体积图像细胞实例分割的工具**
+**3D 显微图像中密集细胞实例分割工具**
 
-PanSeg 面向高度密集的 3D 体积显微图像中的细胞实例分割，采用神经网络+分割的两阶段流水线，针对共聚焦与光片显微镜获取的植物细胞组织调优，并随附预训练模型。项目由 PlantSeg 更名而来，自 2.0 起同时覆盖植物与动物细胞。提供图形安装器（内置 python 与 conda）、开发用 conda 环境文件、示例数据、自动化测试及论文定量评估的复现脚本。
+PanSeg 是面向密集排布三维体数据的细胞实例感知分割工具，流程采用两阶段策略：先用神经网络分割，再执行实例分割。针对共聚焦与光片显微镜获取的植物细胞组织调优，并随附预训练模型。安装方式为图形安装包（自带 python 与 conda），开发者可克隆仓库用 conda 环境文件安装；仓库含源码、文档、示例、测试、复现评估脚本与 conda 打包配置。项目前身为 2020 年的 PlantSeg，2.0 起更名以覆盖动植物细胞。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PanSeg 面向高度密集的 3D 体积显微图像中的细胞实例分割，采
 
 ## 能力要点
 
-- 两阶段流水线：神经网络 + 分割
+- 两阶段分割流程：神经网络 + 实例分割
 - 提供预训练模型
-- 针对共聚焦/光片显微镜植物组织调优
-- 含评估脚本与自动化测试
+- 提供带 python 与 conda 的安装包，开发者可用 conda 环境文件安装
+- evaluation 目录含复现 Wolny et al. 定量评估的脚本
 
 ## 适用场景
 
-- 对光片/共聚焦显微图像做细胞级 3D 实例分割
-- 复现 Wolny et al. 论文中的定量评估
-- 分割植物或动物组织的密集细胞结构
+- 对共聚焦/光片显微镜获取的植物组织三维图像做细胞实例分割
+- 对动物细胞密集排布的三维体数据做分割
+- 复现论文中的定量分割评估结果
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ PanSeg 面向高度密集的 3D 体积显微图像中的细胞实例分割，采
 
 > L16: PanSeg is a tool for cell instance aware segmentation in densely packed 3D volumetric images.
 > L17: The pipeline uses a two stages segmentation strategy (Neural Network + Segmentation).
+> L18: The pipeline is tuned for plant cell tissue acquired with confocal and light sheet microscopy.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kreshuklab/panseg 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-18"]
-    y-axis "stars" 137 --> 142
-    line [138, 139, 140, 141, 141]
+    title "kreshuklab/panseg 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-03", "2026-12-19"]
+    y-axis "stars" 138 --> 142
+    line [139, 140, 141, 141]
 ```
 
-2026-11-19 138 → 2026-12-18 141（+3）
+2026-11-20 139 → 2026-12-19 141（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9074e3ca0f89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bb58fce7b0aa` · [字段定义](../../DATASET.md)*

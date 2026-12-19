@@ -2,9 +2,9 @@
 
 ⭐ 147 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/humanspeak/svelte-markdown) · [官网](https://markdown.svelte.page) · 组织维护
 
-**Svelte 5 的 Markdown/HTML 渲染组件，面向 AI agent 流式输出**
+**给 Svelte 5 应用的 Markdown/HTML 渲染器，面向流式 AI 输出**
 
-为 Svelte 5 提供的 Markdown 与 HTML 渲染组件库，基于 HTMLParser2 与 Marked 解析，默认启用 URL 协议白名单与 on* 属性剥离的安全处理。针对 AI agent 输出场景提供增量解析与 LRU token 缓存的流式渲染、乱序数据包的 writeChunk 组装，以及将 markdown 与 HTML 混合渲染的能力；支持自定义 renderer、Svelte 5 snippet 内联覆盖、任意自定义 HTML 标签渲染及 Shiki/TanStack Highlight 语法高亮（可 tree-shaking）。要求 Svelte 5 与 Node.js 22+，通过 npm 安装。
+Svelte 5 组件形式的 Markdown 与 HTML 渲染器，基于 HTMLParser2 与 Marked 解析。面向渲染 AI agent 输出（Claude Code、Codex 等产生的混合 markdown+HTML）的场景：默认剥离 javascript: URL 与 on* 事件属性，流式渲染时同步执行消毒；提供 writeChunk 增量解析、乱序分片重组与 LRU token 缓存；支持自定义渲染器、Svelte 5 snippet 覆盖、自定义 HTML 标签路由及 marked 扩展（如 KaTeX）。要求 Svelte 5 与 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 流式增量解析与 LRU token 缓存，支持乱序/迟到数据包的 writeChunk 组装
-- 默认 XSS 安全处理：协议白名单与 on* 处理器剥离，流式过程中同样生效
-- 支持自定义 HTML 标签（如 <thinking>）路由到自有组件，snippet 优先级高于组件 renderer
-- 可选语法高亮引擎（Shiki/TanStack Highlight），从核心包 tree-shaken
+- 流式增量解析，writeChunk 支持乱序分片与 LRU token 缓存
+- 默认 URL/属性消毒（协议白名单、on* 剥离），流式渲染时同步生效
+- 可自定义 HTML 标签到组件的路由（如 <tool-call>、<thinking>）
+- 完整的 TypeScript 类型与 marked 扩展支持
 
 ## 适用场景
 
-- 在 Svelte 应用中渲染 Claude Code、Codex 等 agent 的 markdown+HTML 流式输出
-- 对 LLM 输出中的自定义标签（如 tool-call、thinking）映射到自有组件
-- 按 allow/deny 策略限制可渲染的 HTML 标签与 markdown 元素
+- 在 Svelte 5 应用中渲染 LLM 流式返回的 markdown 回复
+- 渲染 AI agent 输出的混合 markdown+HTML 内容并做 XSS 防护
+- 将 <thinking> 等自定义标签渲染为自有组件
+- 需要自定义渲染器或片段级覆盖的 markdown 展示场景
 
 ## 场景标签
 
- · 领域:前端开发/AI 应用 UI
+ · 领域:前端开发/UI 组件
 
 ## 证据(README 行号)
 
-> L32: - 📡 LLM streaming with incremental parsing and token reuse (about 2–3 ms per frame on the mixed-prose benchmark bel
+> L3: A powerful, customizable markdown renderer for Svelte with TypeScript support. Built as a successor to the original 
+> L78: ## Rendering AI Agent Output
 > L80: Modern AI coding agents — Claude Code, Codex, agentic workflows — increasingly emit HTML alongside markdown for ric
 
 ## 星数曲线
@@ -45,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "humanspeak/svelte-markdown 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-19"]
     y-axis "stars" 145 --> 149
     line [146, 147, 148, 147, 147]
 ```
 
-2026-11-19 146 → 2026-12-18 147（+1）
+2026-11-20 146 → 2026-12-19 147（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `206b266f7149` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4d08e2a6173f` · [字段定义](../../DATASET.md)*

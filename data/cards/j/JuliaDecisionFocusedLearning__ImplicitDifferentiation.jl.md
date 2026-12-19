@@ -44,13 +44,13 @@ Julia 包，为隐式定义的前向映射 y(x)（由条件 c(x,y(x))=0 确定�
 
 ```mermaid
 xychart-beta
-    title "JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-18"]
-    y-axis "stars" 147 --> 151
-    line [148, 149, 150, 150]
+    title "JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
+    y-axis "stars" 148 --> 151
+    line [149, 150, 150]
 ```
 
-2026-11-19 148 → 2026-12-18 150（+2）
+2026-11-20 149 → 2026-12-19 150（+1）
 
 
 ---

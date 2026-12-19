@@ -39,6 +39,18 @@ Abitmodels 是一个托管 API 服务，提供移除拒绝行为（abliterated�
 > L11: Abitmodels serves abliterated language models — open-weight models with refusal behavior
 > L18: - OpenAI-compatible chat completions endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "santiagodaglio/llm-api 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 15
+    line [6, 14]
+```
+
+2026-12-18 6 → 2026-12-19 14（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2839c431adfe` · [字段定义](../../DATASET.md)*

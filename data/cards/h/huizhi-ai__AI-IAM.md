@@ -42,6 +42,18 @@
 > L44: |**MCP Governance**|Application-specific ad-hoc wrappers|Built-in `mcp-gateway` with scope-filtered `tools/list` an
 > L143: No. APISIX is the recommended edge for zero-trust `forward-auth`, but the IAM core, token exchange, and MCP gatewa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huizhi-ai/AI-IAM 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 425 --> 689
+    line [447, 667]
+```
+
+2026-12-18 447 → 2026-12-19 667（+220）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ba440a5eff1b` · [字段定义](../../DATASET.md)*

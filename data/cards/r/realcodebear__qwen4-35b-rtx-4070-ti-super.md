@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "realcodebear/qwen4-35b-rtx-4070-ti-super 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-18"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6]
+    title "realcodebear/qwen4-35b-rtx-4070-ti-super 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 6, 7]
 ```
 
-2026-12-13 3 → 2026-12-18 6（+3）
+2026-12-13 3 → 2026-12-19 7（+4）
 
 
 ---

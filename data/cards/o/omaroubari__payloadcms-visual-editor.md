@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "omaroubari/payloadcms-visual-editor 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-15", "2026-12-18"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21]
+    title "omaroubari/payloadcms-visual-editor 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-19 18 → 2026-12-18 21（+3）
+2026-11-20 18 → 2026-12-19 22（+4）
 
 
 ---

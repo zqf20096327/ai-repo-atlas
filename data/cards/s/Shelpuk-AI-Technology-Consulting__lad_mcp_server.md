@@ -46,12 +46,12 @@ Shelpuk AI Technology Consulting 开源的 MCP 服务器，为 Claude Code、Cod
 ```mermaid
 xychart-beta
     title "Shelpuk-AI-Technology-Consulting/lad_mcp_server 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-19 22 → 2026-12-18 22（+0）
+2026-11-20 22 → 2026-12-19 22（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L43: **Colab Studio** 是由独立开发者工作室 isdou 打造的 **macOS 原生风格 Google Colab 图形化创作工作台**，基于 **Antigravity MCP App** 与官方 `google-c
 > L89: |**工具（5）**|搭建临时大模型接口|**llama.cpp Server + Qwen2.5**（7B / Coder-14B / 32B GGUF，OpenAI 兼容）|L4|本地兼容 API|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "isdou/colab-studio 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `34763c1ff61a` · [字段定义](../../DATASET.md)*

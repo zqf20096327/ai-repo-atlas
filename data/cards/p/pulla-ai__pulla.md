@@ -44,13 +44,13 @@ Pulla 是自托管的 pull 式 AI 工单平台：工单只声明业务意图、�
 
 ```mermaid
 xychart-beta
-    title "pulla-ai/pulla 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-18"]
-    y-axis "stars" 2 --> 6
-    line [3, 5]
+    title "pulla-ai/pulla 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 9
+    line [3, 5, 8]
 ```
 
-2026-12-10 3 → 2026-12-18 5（+2）
+2026-12-10 3 → 2026-12-19 8（+5）
 
 
 ---

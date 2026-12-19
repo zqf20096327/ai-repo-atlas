@@ -45,12 +45,12 @@ Classpresso 是一个在项目构建（npm run build）之后运行的 CLI 工�
 ```mermaid
 xychart-beta
     title "TheDecipherist/classpresso 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
     y-axis "stars" 77 --> 80
     line [79, 78, 78]
 ```
 
-2026-11-19 79 → 2026-12-18 78（-1）
+2026-11-20 79 → 2026-12-19 78（-1）
 
 
 ---

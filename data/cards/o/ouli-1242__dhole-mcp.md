@@ -41,6 +41,18 @@
 > L20: Dhole 把这条断掉的路接回来：一个 MCP 服务器，装进任何宿主，AI 自己挑工具，你不用记命令。
 > L98: |`web_search`|12 个免密引擎并行 + 本地重排，可顺带抓回前三条全文；另开八类纵向源（新闻 / 论文（arXiv + Crossref + OpenAlex）/ 问答 / 代码 / 社区 / 参考（Wikipedi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ouli-1242/dhole-mcp 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4699dd893587` · [字段定义](../../DATASET.md)*

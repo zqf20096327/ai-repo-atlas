@@ -42,6 +42,18 @@
 > L36: Compiler options (`aot-llm compile --help`): `--model PATH|hf://org/repo[:QUANT|/file.gguf]`, `--lib [static|shared
 > L42: aot-llm is about **first-response latency and packaging**, not raw throughput. Same GGUF, same Apple M1 Pro, 8 thre
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "p10node/aot-llm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
+```
+
+2026-12-18 19 → 2026-12-19 20（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1fcd952634c3` · [字段定义](../../DATASET.md)*

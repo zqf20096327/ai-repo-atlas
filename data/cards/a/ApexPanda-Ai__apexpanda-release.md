@@ -46,12 +46,12 @@ ApexPanda 是一个自托管的多 Agent 协作平台，面向个人开发者与
 ```mermaid
 xychart-beta
     title "ApexPanda-Ai/apexpanda-release 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-19 26 → 2026-12-18 26（+0）
+2026-11-20 26 → 2026-12-19 26（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "decisionbox-io/decisionbox-platform 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-04", "2026-12-18"]
+    title "decisionbox-io/decisionbox-platform 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-18", "2026-12-19"]
     y-axis "stars" 122 --> 125
-    line [123, 124, 123]
+    line [123, 124, 123, 123]
 ```
 
-2026-11-19 123 → 2026-12-18 123（+0）
+2026-11-20 123 → 2026-12-19 123（+0）
 
 
 ---

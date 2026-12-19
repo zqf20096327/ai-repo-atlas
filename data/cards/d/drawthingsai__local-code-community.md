@@ -2,9 +2,9 @@
 
 ⭐ 197 · C · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/drawthingsai/local-code-community) · [官网](https://getlocalcode.app) · 组织维护
 
-**Mac/iPad/iPhone 上的本地私有 AI agent，设备端运行大模型**
+**Mac/iPad/iPhone 上的本地 AI agent 应用，端侧推理+沙盒工具**
 
-以 Swift 编写的应用，将 Apple Silicon 上的 LLM 推理引擎、按模型调校的编码 harness 与内置 Python/Node.js/shell 的 agent 运行时合并在一个应用中。Agent 可在用户指定的文件夹内完成数据分析、图表绘制、文档与幻灯片生成、软件开发等任务。模型量化检查点随应用下载，设备端推理可离线运行；也可选用 Anthropic、OpenAI、OpenRouter 或 OpenAI 兼容服务器的云端模型。工具在应用沙箱内运行，只能访问用户授权的文件夹。
+以 Swift 编写的本地 AI agent 应用，内置三部分：面向 Apple Silicon 的 LLM 推理引擎、按模型调优的编码 harness、集成 Python/Node.js/shell 等工具的 agent 运行时。模型量化检查点随应用下载，支持离线推理，也可接入 Anthropic/OpenAI/OpenRouter 或 OpenAI 兼容云端模型。agent 命令运行在 App Sandbox 内，仅能访问用户授权的工作区文件夹。提供持久化任务、可恢复生成、中期转向与磁盘上下文缓存等机制；应用从 getlocalcode.app 下载，本仓库为源码。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 内置 Apple Silicon LLM 推理引擎，支持离线设备端推理
-- 内置 Python 3.14、Node.js 24、shell、Lean 4/Z3、LibreOffice、FFmpeg 等工具并运行于 App Sandbox
-- 权重流式加载：检查点大于内存时按需从磁盘流式读取专家权重
-- 支持持久任务线程、可续写生成、中途转向与磁盘化长上下文缓存
+- 内置 Apple Silicon LLM 推理引擎，支持离线运行与权重流式加载（内存不足时从磁盘流式读取专家权重）
+- 沙盒内集成 Python/Node.js/shell/LibreOffice/FFmpeg/WebKit 浏览器等工具，agent 可完成数据分析、文档、视频生成等任务
+- 支持 draft model 投机解码与上下文磁盘缓存
+- 可接入 Anthropic/OpenAI/OpenRouter 及 OpenAI 兼容服务器，并支持 MCP 服务器连接
 
 ## 适用场景
 
-- 在 Mac 上离线运行本地 agent 处理文件与写代码
-- 让 agent 分析数据并生成图表、文档与幻灯片
-- 在沙箱内用内置 Python/Node.js/shell 完成软件构建任务
-- 接入云端模型或将请求发往 OpenAI 兼容服务器
+- 在 Mac 上离线运行 agent 完成数据分析、图表和文档制作
+- 用本地模型进行代码编写与重构等编码任务
+- 让 agent 在沙盒中生成/编辑图片和视频（Draw Things CLI）
 
 ## 场景标签
 
-`数据分析` `编码 Agent` `推理引擎` `模型量化` · 领域:效率与自动化
+`编码 Agent` `数据分析` `图像生成` `视频生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "drawthingsai/local-code-community 星数(近 17 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 168 --> 198
-    line [170, 171, 172, 178, 179, 181, 182, 183, 184, 187, 188, 191, 192, 194, 195, 196, 196]
+    title "drawthingsai/local-code-community 星数(近 16 点)"
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19"]
+    y-axis "stars" 169 --> 199
+    line [171, 172, 178, 179, 181, 182, 183, 184, 187, 188, 191, 192, 194, 195, 196, 197]
 ```
 
-2026-11-19 170 → 2026-12-18 196（+26）
+2026-11-20 171 → 2026-12-19 197（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5e49cc31f135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `53e81dd3424d` · [字段定义](../../DATASET.md)*

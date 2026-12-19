@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuzawa-san/onnxruntime-java 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "yuzawa-san/onnxruntime-java 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-19 36 → 2026-12-18 37（+1）
+2026-11-20 37 → 2026-12-19 37（+0）
 
 
 ---

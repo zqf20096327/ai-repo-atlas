@@ -41,6 +41,18 @@
 > L228: Stratum checks your logs every minute against the rules in `config/anomaly-rules.toml` and alerts you when:
 > L263: 2. Each message pattern gets a small embedding, so search works by meaning
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YEDASAVG/Stratum 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2026-12-18 52 → 2026-12-19 52（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2452d6019b67` · [字段定义](../../DATASET.md)*

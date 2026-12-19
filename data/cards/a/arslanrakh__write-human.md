@@ -46,13 +46,13 @@ writehuman 以 CLI 与 Agent Skill 形式提供，检测文本中机器味浓的
 
 ```mermaid
 xychart-beta
-    title "arslanrakh/write-human 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-17", "2026-12-18"]
+    title "arslanrakh/write-human 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 13]
+    line [13, 12, 13, 13]
 ```
 
-2026-11-19 13 → 2026-12-18 13（+0）
+2026-11-20 13 → 2026-12-19 13（+0）
 
 
 ---

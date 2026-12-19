@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "prpcabsr/CourseNoteStudio 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-18"]
-    y-axis "stars" 2 --> 14
-    line [3, 13]
+    title "prpcabsr/CourseNoteStudio 星数(近 3 点)"
+    x-axis ["2026-10-30", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 17
+    line [3, 13, 16]
 ```
 
-2026-10-30 3 → 2026-12-18 13（+10）
+2026-10-30 3 → 2026-12-19 16（+13）
 
 
 ---

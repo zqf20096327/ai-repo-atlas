@@ -42,6 +42,18 @@ pnpm monorepo 下的三套前端应用与共享包：Vue 3.5 运营中后台、R
 > L8: |**Forge · AI Agent 工作台**|`apps/agent-nuxt`|Nuxt 4 SSR、Three.js、Nitro SSE、@xyflow/vue、DOMPurify、Shiki|炽焰激光橙视觉、Three.
 > L54: - **Mock 优先**：MSW 拦截全部请求；Agent 工作台使用服务端确定性 Mock LLM（真实提供商通过环境变量开启，密钥只在服务端）。演示可复现、无外网依赖。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qlheric/frontend-showcase 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ebc1f6b5a3df` · [字段定义](../../DATASET.md)*

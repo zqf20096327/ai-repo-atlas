@@ -40,6 +40,18 @@ DRB（原名 PKBoost）以 Rust 实现直方图梯度提升，结合 Shannon 熵
 > L7: A Rust-native gradient boosting project for imbalanced data and changing distributions.
 > L18: DRB combines histogram-based gradient boosting with Shannon entropy guidance, class-imbalance tools, and experiment
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pushp-Kharat1/DRB 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
+```
+
+2026-12-18 73 → 2026-12-19 73（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `938ee7fc62d8` · [字段定义](../../DATASET.md)*

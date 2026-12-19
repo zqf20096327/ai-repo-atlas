@@ -2,9 +2,9 @@
 
 ⭐ 59 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/xflops/flame) · [官网](https://xflops.io) · 组织维护
 
-**面向 AI Agent、强化学习等弹性工作负载的分布式运行引擎**
+**面向 AI Agent、强化学习与推理负载的分布式弹性引擎**
 
-Flame 是一个分布式引擎，为 AI Agent、强化学习和量化计算等弹性工作负载提供大规模运行的核心机制：以 Session 组织任务组、由 Session Scheduler 通过资源管理器（如 Kubernetes）拉起 executor，executor 通过 gRPC 回连拉取任务并可在会话间复用。安全上采用 microVM 运行时与 mTLS 组件间通信，通过 gRPC 支持 Rust、Go、Python 多语言应用。提供 Docker Compose 单机启动、安装脚本部署（构建需 Rust 与 uv）、flmctl/flmping CLI 工具及 Python/Rust SDK。
+以 Rust 实现的分布式工作负载引擎，为核心机制提供会话级调度、高吞吐任务执行、对象缓存、应用卷与隔离运行时（gVisor 沙箱 flmbox）。提供统一 gRPC API 与 Rust/Python SDK，组件间可用 mTLS 通信，资源管理可对接 Kubernetes 或本地执行器。安装提供 Docker Compose 开发模式与裸机/VM 集群的安装脚本，附 flmctl/flmping/flmbench 等 CLI 工具与覆盖 Agent、RL、LLM serving、计算的示例集。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ Flame 是一个分布式引擎，为 AI Agent、强化学习和量化计算等�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Session/Task/Executor 模型：任务组调度、executor 复用与空闲释放
-- microVM 运行时隔离会话，组件间 mTLS 通信
-- gRPC shim 支持多协议（gRPC/RESTful/stdio），提供 Rust 与 Python SDK
-- 提供 flmctl/flmping CLI 与单节点 3 万任务基准示例
+- 会话作用域调度：客户端持续提交任务，无需预声明副本数
+- 对象缓存共享大 payload，执行器实例可在兼容会话间复用
+- flmbox 通过 gVisor 沙箱运行不受信代码，支持 mTLS
+- gRPC API 与 Rust/Python SDK，支持 Host/CRI shim
 
 ## 适用场景
 
-- 在多节点集群上大规模运行 AI Agent 工作负载
-- 运行含大量短任务的强化学习作业并公平共享资源
-- 多租户环境下隔离执行量化计算任务
+- 跨节点弹性运行 AI Agent 工作负载
+- 执行强化学习训练任务（含 TorchRL DQN 等示例）
+- 部署 vLLM 离线与在线模型服务
+- 运行虚拟筛选等科学计算任务
 
 ## 场景标签
 
@@ -37,21 +38,21 @@ Flame 是一个分布式引擎，为 AI Agent、强化学习和量化计算等�
 
 ## 证据(README 行号)
 
-> L10: Flame is a distributed engine for elastic workloads, including AI agents, reinforcement learning, and quantitative 
-> L38: **Session:** A `Session` represents a group of related tasks. The `Session Scheduler` allocates resources to each s
+> L10: Flame is a distributed engine for elastic workloads — AI agents, reinforcement learning, model serving, and quantit
+> L19: * **Flexibility**: A common gRPC API and first-class Rust and Python SDKs cover clients, services, agents, serving 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xflops/flame 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-16", "2026-12-19"]
     y-axis "stars" 56 --> 60
     line [57, 58, 59, 59]
 ```
 
-2026-11-19 57 → 2026-12-18 59（+2）
+2026-11-20 57 → 2026-12-19 59（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `54e8e73f4592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `80522f9a5f21` · [字段定义](../../DATASET.md)*

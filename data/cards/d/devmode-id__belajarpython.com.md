@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "devmode-id/belajarpython.com 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 418 --> 422
-    line [421, 419, 419]
+    title "devmode-id/belajarpython.com 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 418 --> 420
+    line [419, 419]
 ```
 
-2026-11-19 421 → 2026-12-18 419（-2）
+2026-11-20 419 → 2026-12-19 419（+0）
 
 
 ---

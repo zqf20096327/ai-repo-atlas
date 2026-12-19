@@ -42,6 +42,18 @@ aiq 是一个单一用途的命令行工具：把问题发送到任意 OpenAI �
 > L19: - **Works with anything that speaks `/chat/completions`**: OpenAI, OpenRouter,
 > L124: |Name|Default `base_url`|Key|Default model|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "malakhovskiy/aiq 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-18 4 → 2026-12-19 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ce96d114c57b` · [字段定义](../../DATASET.md)*

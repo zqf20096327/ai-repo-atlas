@@ -41,6 +41,18 @@
 > L19: **`whitebox-live2d`** 把整条流水线封装成一个开箱即用的开源 Agent Skill（支持 Antigravity / Claude Code / Codex / OpenCode 等任意 Agent）：
 > L31:  - **标准分层 PSD + 真 `.moc3` 进 VTube Studio**：同一套透明图层自动合成规范 PSD，直接喂给免费开源的 **PSD2Live** 编译标准 Cubism 5 `.moc3` 模型，丢进 Ste
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "whiteboxlab/whitebox-live2d 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3e693aa5d395` · [字段定义](../../DATASET.md)*

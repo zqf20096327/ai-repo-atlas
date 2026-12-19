@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sami-mag07/ultimate-scraper-agent 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-30", "2026-12-18"]
-    y-axis "stars" 34 --> 42
-    line [41, 36, 35, 35]
+    title "sami-mag07/ultimate-scraper-agent 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-19"]
+    y-axis "stars" 34 --> 37
+    line [36, 35, 35]
 ```
 
-2026-11-19 41 → 2026-12-18 35（-6）
+2026-11-20 36 → 2026-12-19 35（-1）
 
 
 ---

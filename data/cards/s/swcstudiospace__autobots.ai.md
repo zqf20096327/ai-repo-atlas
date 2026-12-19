@@ -45,12 +45,12 @@ Kled.io 是一个开源平台，用于管理 Kubernetes 工作区、集群与策
 ```mermaid
 xychart-beta
     title "swcstudiospace/autobots.ai 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-18"]
+    x-axis ["2026-12-12", "2026-12-19"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-12-12 38 → 2026-12-18 38（+0）
+2026-12-12 38 → 2026-12-19 38（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 243 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/holtwood/awesome-cursorrules-zh) · [官网](https://holtwood.github.io/awesome-cursorrules-zh/) · 个人维护 · 中文 README
 
-**中文开发者的 Cursor AI 编程规则精选集（132 条）**
+**Cursor AI 编程规则的中文翻译精选集（132 套，32 个领域）**
 
-Awesome Cursor Rules 的中文本地化版本，收录 132 个 .cursorrules 规则文件，按前端、后端、移动端、AI、DevOps、区块链等 32 个技术领域组织，附 190 个技术文档与中英双语对照。用户通过 git clone 获取仓库后，将对应技术栈的 .cursorrules 文件复制到项目根目录，Cursor 编辑器中的 AI 助手即按该规则生成代码。提供合并规则、目录级规则等使用方式与在线文档站点，基于 MIT 许可，由个人维护并跟踪与上游 PatrickJS/awesome-cursorrules 的同步。
+基于 PatrickJS/awesome-cursorrules 做的中文本地化仓库，收集 132 套 Cursor 编辑器规则文件并按前端、后端、移动端、AI、DevOps 等 32 个技术方向分类。每个规则目录含旧版 .cursorrules、新版 .mdc 格式及说明文档，用户通过 git clone 获取后将所需规则复制到项目对应目录，在 Cursor 中打开即生效。README 提示规则是起始模板需按项目删减，并提醒规则过多会带来冲突和噪音。附带在线文档站点与本地维护的 lint/测试命令。
 
 ## 筛选速览
 
@@ -20,37 +20,38 @@ Awesome Cursor Rules 的中文本地化版本，收录 132 个 .cursorrules 规�
 
 ## 能力要点
 
-- 132 个 .cursorrules 规则文件，覆盖 32 个技术领域
-- 100% 中英双语翻译，190 个技术文档
-- 支持单技术栈复制、多技术栈合并与目录级规则三种用法
+- 132 套规则覆盖 32 个技术方向，提供旧版 .cursorrules 与新版 .mdc 两种格式
+- 按领域分类存放于 docs/rules/ 目录，支持多技术栈项目按目录拆分规则
+- 中英双语文档（docs/zh 与 docs/en 同步维护）
+- 提供 npm ci/lint/test 的本地维护流程
 
 ## 适用场景
 
-- 为我的 React/TypeScript 项目配置 Cursor AI 编码规范
-- 在单体仓库中为前后端目录分别放置不同规则
-- 按技术栈查找现成的 Cursor 规则并自定义追加
+- 给 Cursor 里的项目复制一套符合技术栈约定的规则模板
+- 为多技术栈仓库分别配置前后端规则
+- 查阅某技术栈在 Cursor 中的规则写法参考
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: 为中文开发者打造的 Cursor AI 编程规则集合
-> L26: Awesome Cursor Rules 是优秀的 Cursor AI 编程助手规则集合。本项目是其**中文本地化版本**，专为中文开发者优化：
+> L3: Awesome Cursor Rules 的中文本地化版本，收集了 132 套 Cursor 规则，覆盖前端、后端、移动端、AI、DevOps 等 32 个方向。
+> L11: Cursor 可以读取项目里的规则文件，让 AI 按项目约定写代码。这个仓库把社区整理好的规则翻成中文，并按技术领域分类，方便直接复制到自己的项目里使用。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "holtwood/awesome-cursorrules-zh 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-26", "2026-12-12", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-12-12", "2026-12-19"]
     y-axis "stars" 241 --> 245
     line [242, 243, 244, 243, 243]
 ```
 
-2026-11-19 242 → 2026-12-18 243（+1）
+2026-11-20 242 → 2026-12-19 243（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `e93b24a3a668` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `160ece049b6f` · [字段定义](../../DATASET.md)*

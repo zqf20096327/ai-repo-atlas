@@ -41,6 +41,18 @@
 > L3: **一个核心，接入所有 AI** —— 运行在本地的桌面 AI Agent，支持 Windows、macOS 与 Linux。
 > L7: 用 API Key 接入任意模型（30+ 家国内外厂商、本地模型、各类中转站），挂载一个文件夹，让它读代码、改文件、跑命令、联网查资料，把任务真正做完。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joyfulneurob/SLB-Agent-open-source 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-18 3 → 2026-12-19 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `750891be6048` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PalenaAI/litellm-operator 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-19 16 → 2026-12-18 16（+0）
+2026-11-20 16 → 2026-12-19 17（+1）
 
 
 ---

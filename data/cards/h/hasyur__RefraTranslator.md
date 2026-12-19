@@ -41,6 +41,18 @@ Windows 桌面工具：通过 DXcam 捕获屏幕区域，用 GPU OCR（PaddleOCR
 > L74: |三种 OCR 触发方式|原生整区识别、默认的动态 ROI 局部识别，以及鼠标移动并停稳后的一次性按需识别。|
 > L76: |外部翻译服务|可选接入 OpenAI-compatible API，自行配置服务地址、密钥和模型。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hasyur/RefraTranslator 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-18 18 → 2026-12-19 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `45f7c7154d6d` · [字段定义](../../DATASET.md)*

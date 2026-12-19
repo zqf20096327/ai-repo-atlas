@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/claude-code-essentials-vs-code 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
-    y-axis "stars" 66 --> 69
-    line [67, 68, 68]
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
+    y-axis "stars" 66 --> 70
+    line [67, 68, 69]
 ```
 
-2026-11-19 67 → 2026-12-18 68（+1）
+2026-11-20 67 → 2026-12-19 69（+2）
 
 
 ---

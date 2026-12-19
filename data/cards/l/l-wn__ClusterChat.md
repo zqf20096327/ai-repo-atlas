@@ -2,15 +2,15 @@
 
 ⭐ 69 · JavaScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
 
-**把大模型切分到多人 GPU 上、在浏览器里共同运行聊天**
+**把一个 LLM 拆分到多个浏览器/终端节点上联合推理的 P2P 聊天工具**
 
-ClusterChat 将一个模型按层切分到多名用户或个人多台机器的 GPU 上，各浏览器通过 WebRTC 协作推理，凑齐单卡放不下的显存。可直接在 /create 页面加载任意受支持的 Hugging Face 仓库（含 MoE 的 RAM/磁盘 expert offloading），q8 在线量化并用 commit hash 固定权重；通过本地 Anthropic/OpenAI 兼容 API 供 Claude Code、opencode 等编码 agent 接入，带共享 KV prefix caching 与推测解码。邀请码存于链接 fragment 不经过服务器；聊天仅保存在各自浏览器 IndexedDB。
+ClusterChat 在浏览器（WebGPU）与 CLI 节点之间通过 WebRTC 分割执行模型：将 embedding、transformer 块与 LM head 划分为连续层段分配给各节点，逐 token 以流水线方式传输激活。支持直接从 Hugging Face 加载并在线量化到 q8，层段冗余容错节点掉线，最多 64 个节点共享分页 int8 KV 缓存与前缀缓存，结合 MTP 投机解码。CLI 可在本地暴露 OpenAI/Anthropic 兼容 API 供编码 agent 调用。聊天记录存于各用户浏览器 IndexedDB，邀请码存于 URL 片段不发给信令服务器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@ ClusterChat 将一个模型按层切分到多名用户或个人多台机器的 G
 
 ## 能力要点
 
-- 模型切分跨多台机器协作推理，任意成员中途退出不中断回复
-- 直接加载 Hugging Face 仓库（Qwen 3/3.5/3.8/4 含 MoE、Llama 3.x），浏览器内运行免安装
-- npx 一条命令暴露本地 Anthropic/OpenAI API，供编码 agent 使用
-- 推测解码每次往返最多校验 7 个 token，q8 全量权重切分结果 bit-identical
+- 模型层段在节点间流水线执行，输出与分割方式无关且逐位一致
+- 层段重叠冗余 + 无固定主机，节点中途掉线可恢复生成
+- 本地暴露 OpenAI 与 Anthropic 兼容 API，可接入编码 agent
+- 邀请码存于 URL fragment，默认经中继转发以隐藏节点 IP
 
 ## 适用场景
 
-- 朋友/团队/实验室凑多台机器的显存共同跑一个大模型聊天
-- 用现有 2+ 台个人电脑组私有集群，给编码 agent 当后端
-- 无 GPU 的笔记本通过 WebRTC 借用家里台式机的显卡跑 Claude Code
+- 多台设备的显存合并起来在浏览器里跑大模型
+- 为本地编码 agent 提供集群推理的 API 桥接
+- 无固定服务器、节点可动态加入退出的自组网推理
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L34: ClusterChat splits a model across the machines of a group, a team, or just your
-> L40: with the link can **chat** in a browser tab, and anyone with a terminal can
-> L41: **run their coding agents** on it through local Anthropic and OpenAI APIs with
+> L7: Distributed LLM inference across browsers and terminals over WebGPU and WebRTC. Pool VRAM across multiple machines t
+> L54: ClusterChat splits a model into sequential positions (embedding, transformer blocks, and LM head) and distributes c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "l-wn/ClusterChat 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18"]
-    y-axis "stars" 55 --> 66
-    line [56, 57, 58, 63, 64, 65, 65]
+    title "l-wn/ClusterChat 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-19"]
+    y-axis "stars" 56 --> 70
+    line [57, 58, 63, 64, 65, 69]
 ```
 
-2026-11-19 56 → 2026-12-18 65（+9）
+2026-11-20 57 → 2026-12-19 69（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c36b6ebaa219` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `69dd46971de2` · [字段定义](../../DATASET.md)*

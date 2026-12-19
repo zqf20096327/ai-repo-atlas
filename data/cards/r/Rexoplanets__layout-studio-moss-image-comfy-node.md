@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rexoplanets/layout-studio-moss-image-comfy-node 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-18"]
+    title "Rexoplanets/layout-studio-moss-image-comfy-node 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-18", "2026-12-19"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-11-25 5 → 2026-12-18 8（+3）
+2026-11-25 5 → 2026-12-19 8（+3）
 
 
 ---

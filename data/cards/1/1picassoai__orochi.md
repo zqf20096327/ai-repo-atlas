@@ -42,6 +42,18 @@
 > L13:  A single 958 KB native binary (<code>393 KB</code> <code>.tar.gz</code>) with built-in GPU probing, on-the-fly str
 > L46: 4. **Starts Serving Immediately** — launches both the local **Web Chat UI** (`http://127.0.0.1:8080`) and **OpenAI-
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1picassoai/orochi 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 14
+    line [5, 13]
+```
+
+2026-12-18 5 → 2026-12-19 13（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8ee87e6609ca` · [字段定义](../../DATASET.md)*

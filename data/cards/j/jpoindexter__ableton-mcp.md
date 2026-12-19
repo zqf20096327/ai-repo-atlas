@@ -45,13 +45,13 @@ AbletonMCP 将 Codex、Claude Desktop 等 MCP 客户端接入 Ableton Live，提
 
 ```mermaid
 xychart-beta
-    title "jpoindexter/ableton-mcp 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-18"]
+    title "jpoindexter/ableton-mcp 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 59 --> 65
-    line [60, 61, 62, 63, 64]
+    line [60, 61, 62, 63, 64, 64]
 ```
 
-2026-11-19 60 → 2026-12-18 64（+4）
+2026-11-20 60 → 2026-12-19 64（+4）
 
 
 ---

@@ -45,13 +45,13 @@ BrainOS 提供一套本地优先的纯 Markdown 目录基座（协议中枢、�
 
 ```mermaid
 xychart-beta
-    title "youcan-huang/brainos 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 11 --> 37
-    line [13, 35]
+    title "youcan-huang/brainos 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 11 --> 42
+    line [13, 35, 40]
 ```
 
-2026-12-17 13 → 2026-12-18 35（+22）
+2026-12-17 13 → 2026-12-19 40（+27）
 
 
 ---

@@ -42,6 +42,18 @@ VN-Design 是一个开放源码的 agent 技能（Apache-2.0），通过 VN（Vl
 > L28: agent decides a look and builds the project step by step through VN MCP from VN's own
 > L34: That way of working is open and extensible. VN-Design is Apache-2.0 and gives you an agent skill, rules for what to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cawcut/vn-design 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b50a5836163b` · [字段定义](../../DATASET.md)*

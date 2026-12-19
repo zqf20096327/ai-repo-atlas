@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Bobby-Gray/open-tabletop-gm) · [官网](https://neuralinitiative.ai) · 个人维护
 
-**面向桌面RPG玩家的LLM无关跑团GM框架，本地持久化战役**
+**给桌面跑团玩家用的 LLM-agnostic 游戏主持人框架**
 
-将跑团中机械部分全部交由 Python 本地处理的 GM 框架：骰子、先攻、HP/状态追踪、日历、战役检索零 LLM 参与，LLM 只负责叙述与裁决。战役状态、世界、NPC 与角色卡以纯 Markdown 文件跨会话持久保存，附带可选 Flask 展示伴生应用（浏览器/电视投屏）与类型边关系图。内置 D&D 5e、PF2e 兼容、BRP、Cities Without Number 兼容四个规则模块，通过 system.md 模板可移植其他 TTRPG。需先安装 OpenCode 并配置 LLM 提供方，支持 LM Studio、Ollama 等本地端点。
+将跑团的机制部分交给本地 Python 工具链（骰子、先攻、HP、状态、日历、战役搜索），让 LLM 专注叙述与裁定。通过 OpenCode 运行，支持本地 LM Studio 模型或任意 OpenAI 兼容端点；战役状态以纯 Markdown 文件持久化。内置 D&D 5e 参考系统及 PF2e、BRP、Cities Without Number 兼容模块，可通过填写 system.md 模板接入其他 TTRPG。可选 Flask 显示伴侣在浏览器/电视上渲染会话面板。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 机制全部本地 Python 化：骰子、先攻、HP、定时效果、日历与战役检索
-- 纯 Markdown 持久化战役与带源锚点的关系图
-- 四个开箱规则模块，一个 system.md 即可移植任意 TTRPG
-- 可选 Flask 展示伴生应用支持局域网投屏
+- SKILL.md（GM 核心）+ system.md（游戏规则）双层插件架构
+- 骰子、先攻、HP 等机制全部本地 Python 执行，零 LLM 参与
+- 战役、NPC、角色表以纯 Markdown 文件持久化
+- 带类型边的战役关系图，支持场景上下文查询
 
 ## 适用场景
 
-- 用本地小模型跑一场跨周持久的桌面 RPG 战役
-- 把自己喜欢的 TTRPG 规则移植成系统模块来跑团
-- 把当前战况实时投到客厅电视上供玩家查看
-- 导入预先写好的 PDF/Markdown 模组开始结构化战役
+- 用本地模型或 API 模型跑持续多会话的桌面跑团战役
+- 为自制或小众 TTRPG 编写系统模块接入 GM 框架
+- 在浏览器或电视上展示实时战斗与角色状态面板
+- 导入预写 PDF/DOCX 模组生成结构化战役
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:游戏/桌面角色扮演
 
 ## 证据(README 行号)
 
 > L5: An LLM-agnostic Game Master framework for persistent tabletop RPG campaigns. Built to run on any model available thr
 > L15: A GM framework that offloads everything mechanical to Python so the LLM can focus on narration and judgment:
+> L17: - **Persistent campaigns** — state, world, NPCs, and character sheets survive across sessions in plain Markdown fil
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Bobby-Gray/open-tabletop-gm 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-18"]
+    title "Bobby-Gray/open-tabletop-gm 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-19"]
     y-axis "stars" 70 --> 77
-    line [71, 72, 73, 74, 75, 76]
+    line [71, 72, 73, 74, 75, 76, 76]
 ```
 
-2026-11-19 71 → 2026-12-18 76（+5）
+2026-11-20 71 → 2026-12-19 76（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `f80e4069cc29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `bdc031192357` · [字段定义](../../DATASET.md)*

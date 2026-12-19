@@ -2,9 +2,9 @@
 
 ⭐ 165 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aahl/skills) · [官网](https://skills.sh/aahl/skills) · 个人维护 · 中文 README
 
-**个人智能体技能集合：智能家居、TTS、搜索、飞书等工具技能**
+**面向智能体的多场景技能集合（智能家居/TTS/搜索/比价等）**
 
-AAHL 维护的 agent 技能仓库，收录十余个 SKILL 类技能：通过 MCP 协议控制与查询 Home Assistant 智能家居、基于 Edge TTS 与智谱 GLM-TTS 的文本转语音、Qwen ASR 音频转写（无需 API key）、DuckDuckGo 搜索、DeepWiki 文档检索、飞书/Lark 开放平台管理、EdgeOne 页面部署、Google Trends、加密货币行情、中国天气与国家统计局数据查询、影视搜索与电商比价。技能通过 npx skills add 命令安装，面向 Claude 类 agent 框架使用。
+以 SKILL.md 形式组织的 agent 技能集合，通过 npx skills add 安装。包含约 16 个技能，覆盖：MCP 协议控制 Home Assistant 及配置生成、Edge TTS/GLM-TTS 文本转语音、Qwen ASR 音频转写、DuckDuckGo 搜索、DeepWiki 文档检索、飞书/Lark OpenAPI 管理、EdgeOne 部署、Google Trends、加密货币行情、中国天气预报、国家统计局数据查询、剪映剪辑、影视搜索播放、全网商品比价。部分技能标注无需 API key。面向 Claude 类 agent 框架用户。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@ AAHL 维护的 agent 技能仓库，收录十余个 SKILL 类技能：通过 MCP
 
 ## 能力要点
 
-- 十余个技能覆盖智能家居控制、TTS/ASR、搜索、飞书、数据查询等
-- Qwen ASR 与 EdgeOne 部署无需配置或 API key
-- npx skills add aahl/skills 一条命令安装
+- 16 个左右的 agent 技能，覆盖智能家居、TTS/ASR、搜索、数据查询等
+- 基于 MCP 协议的 Home Assistant 控制与配置构建技能
+- 多个技能无需配置或 API key（Qwen ASR、EdgeOne）
+- 针对中国场景的技能：天气预报、国家统计局数据、全网比价
 
 ## 适用场景
 
-- 为 Claude 类 agent 增加智能家居与飞书办公能力
-- 让 agent 具备语音合成与音频转写能力
-- 查询天气、统计数据、影视与电商比价信息
+- 让 agent 控制和管理 Home Assistant 智能家居
+- 给 agent 添加网页搜索、文档检索能力
+- 查询中国经济/人口/房价等公开统计数据
+- 让 agent 追剧追番或比价购物
 
 ## 场景标签
 
@@ -36,22 +38,22 @@ AAHL 维护的 agent 技能仓库，收录十余个 SKILL 类技能：通过 MCP
 
 ## 证据(README 行号)
 
+> L1: # AAHL's Agent Skills
 > L3: ## 📥 Install Skills
-> L9: ## 🏠 Home Assistant (mcp-hass) Require
-> L15: ## 🗣️ Edge TTS (edge-tts) Require
+> L6: npx skills add aahl/skills
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aahl/skills 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-30", "2026-12-15", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-15", "2026-12-19"]
     y-axis "stars" 164 --> 167
     line [165, 166, 165, 165]
 ```
 
-2026-11-19 165 → 2026-12-18 165（+0）
+2026-11-20 165 → 2026-12-19 165（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `b5b347ec1105` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ac756b807b7` · [字段定义](../../DATASET.md)*

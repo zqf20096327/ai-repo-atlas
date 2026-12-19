@@ -42,6 +42,18 @@
 > L44: 2. **论文发现与 AI 文献检索**：方向订阅追更、快速临时检索，以及对话式 AI 文献检索（PaperTable）——支持多轮调整条件、切换模型、相关性评分、**`+ Add columns` 结构化信息批量抽取**（如 D
 > L80: |配置模型|多 Provider 管理、模型列表与连通性测试、`fast / balanced / reasoning` 路由和回退，兼容 OpenAI 风格 API 与 Ollama|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HanWu0430/AiReadLab 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `45055f0f5a60` · [字段定义](../../DATASET.md)*

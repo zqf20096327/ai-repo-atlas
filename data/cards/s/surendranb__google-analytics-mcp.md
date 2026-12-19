@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "surendranb/google-analytics-mcp 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-12-18"]
-    y-axis "stars" 241 --> 245
-    line [244, 243, 242, 242]
+    title "surendranb/google-analytics-mcp 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-19"]
+    y-axis "stars" 241 --> 244
+    line [243, 242, 242]
 ```
 
-2026-11-19 244 → 2026-12-18 242（-2）
+2026-11-20 243 → 2026-12-19 242（-1）
 
 
 ---

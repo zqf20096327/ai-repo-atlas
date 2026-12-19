@@ -41,6 +41,18 @@
 > L17: 1. **Stop prompt injection and accidental rules.** Plain prose, regular blockquotes, and agent notes stay passive. 
 > L154: |`src/`|Zero-dependency TypeScript parser, compiler, linter, serializer, and CLI|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "danielwh2/afm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `618f8e3128c6` · [字段定义](../../DATASET.md)*

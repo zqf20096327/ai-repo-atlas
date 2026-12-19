@@ -44,13 +44,13 @@ vouch 以 MCP server、JSONL tool server 与 CLI 形式提供 LLM agent 的持�
 
 ```mermaid
 xychart-beta
-    title "vouchdev/vouch 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-18"]
-    y-axis "stars" 65 --> 70
-    line [69, 66, 67, 68, 68]
+    title "vouchdev/vouch 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-29", "2026-12-19"]
+    y-axis "stars" 65 --> 69
+    line [66, 67, 68, 68]
 ```
 
-2026-11-19 69 → 2026-12-18 68（-1）
+2026-11-20 66 → 2026-12-19 68（+2）
 
 
 ---

@@ -41,6 +41,18 @@ Nums AI 发布的表格基础模型，以 scikit-learn 风格 API 提供分类�
 > L3:  Tabular classification and regression with a scikit-learn API.
 > L52: `fit` prepares preprocessing and an inference context from your labeled table. `predict` uses that context with fix
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nums-ai/causilo 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 150 --> 154
+    line [151, 153]
+```
+
+2026-12-18 151 → 2026-12-19 153（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d0984eb1af5d` · [字段定义](../../DATASET.md)*

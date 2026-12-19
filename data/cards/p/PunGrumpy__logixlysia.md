@@ -2,9 +2,9 @@
 
 ⭐ 278 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
 
-**为 ElysiaJS 提供请求日志、文件轮转与多后端输出的日志插件**
+**ElysiaJS 框架的日志插件，含 AI 调用用量与成本记录**
 
-以 ElysiaJS 插件形式提供的日志库：为每个请求输出访问行，支持 mergeContext 累积请求上下文、按路径 glob 过滤路由（include/exclude）、dev/prod/json 三种预设输出。提供文件日志（按大小或时间轮转）、9 个内置日志目的地适配器（Axiom、Datadog、Loki、Sentry、ClickHouse 等）、采样、脱敏（autoRedact）、请求 ID、OpenTelemetry trace 关联，以及面向测试的内存 transport（logixlyslysia/testing）。附带 AI SDK 调用的 token 计数与成本记录功能。
+面向 ElysiaJS 的日志插件，以 bun add 安装后作为插件挂载即可在 handler 中记录访问日志。支持按路径 glob 过滤（include/exclude）、dev/prod/json 三种预设输出、文件落盘与按大小/年龄轮转、采样控制、自动脱敏（按键名与 PII 模式掩码）、请求 ID、OpenTelemetry 追踪关联，以及内置 9 个远端目的地适配器（Axiom、Datadog、Loki、Sentry 等）。AI 相关能力：记录 AI SDK 调用的 token 数、耗时、工具执行结果与嵌入 token，传入价格表可输出 costUsd。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 按路径 glob 的 logFilter 路由日志过滤，exclude 优先于 include
-- 9 个内置日志目的地适配器（Axiom、Datadog、Loki、OTLP、Sentry 等）
-- 文件日志按大小或时间轮转，按数量或时间保留
-- autoRedact 按键名与模式脱敏，支持测试用内存 transport
+- 内置 9 个日志目的地适配器（Axiom/Datadog/Loki/Sentry 等）
+- logFilter 按路径 glob 排除健康检查与静态资源
+- autoRedact 按键名与模式掩码敏感值，另有 neural redaction 扩展
+- 记录 AI SDK 调用的 token 数、工具耗时与成本（costUsd）
 
 ## 适用场景
 
-- 为 ElysiaJS/Bun 后端服务接入结构化请求日志
-- 将日志集中发送到 Datadog、Loki 等日志平台
-- 在测试中断言某路由实际输出的日志内容
+- 为 ElysiaJS 服务加上访问日志与错误结构化目录
+- 按路径过滤掉健康检查日志并对敏感字段脱敏
+- 记录应用中 AI 调用的 token 消耗与成本
+- 将日志送往 Datadog/Loki 等既有观测平台
 
 ## 场景标签
 
- · 领域:开发工具/日志与可观测性
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L2:  Logixlysia is a logging library for ElysiaJS
-> L81: - **AI usage**: token counts and timings from AI SDK calls on the request's log. Docs
-> L64: ## `✨` Features
+> L82: - **AI usage**: token counts and timings from AI SDK calls, plus each tool's duration and outcome and embedding tok
+> L83: - **AI cost**: pass a price table and each AI line also carries `costUsd`. Docs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PunGrumpy/logixlysia 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-30", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-17", "2026-12-19"]
     y-axis "stars" 275 --> 279
     line [276, 277, 278, 278]
 ```
 
-2026-11-19 276 → 2026-12-18 278（+2）
+2026-11-20 276 → 2026-12-19 278（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e0bc6c9ca62d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c0bdbf1257a7` · [字段定义](../../DATASET.md)*

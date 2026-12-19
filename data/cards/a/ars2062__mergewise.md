@@ -41,6 +41,18 @@
 > L28: - **Any model.** LiteLLM, vLLM, Ollama, OpenRouter, OpenAI, Azure, Anthropic, Gemini, Bedrock.
 > L63: |AI providers|OpenAI-compatible (LiteLLM, vLLM, Ollama, OpenRouter), OpenAI, Azure OpenAI, Anthropic, Google Gemini
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ars2062/mergewise 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `82373fe8969c` · [字段定义](../../DATASET.md)*

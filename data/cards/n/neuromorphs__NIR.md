@@ -2,9 +2,9 @@
 
 ⭐ 199 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/neuromorphs/NIR) · [官网](https://neuroir.org/docs) · 组织维护
 
-**神经形态计算的中间表示：跨框架与硬件平台迁移模型**
+**给神经形态开发者提供跨框架/硬件迁移模型的中间表示**
 
-NIR 提供一组跨神经形态框架与技术栈共享的计算原语，作为平台之间的模型交换格式。用户在源平台用 nir.write 保存模型图，在目标平台用 nir.read 加载，从而在模拟器与神经形态硬件之间移动模型。README 称当前有 9 个模拟器与 5 个硬件平台支持，附带框架读写支持矩阵与示例。安装上随用户所用框架一并安装，另有 NIRData 用于脉冲神经网络的数据交换。
+NIR 是一套跨神经形态框架与技术栈共享的计算原语参考实现，作为平台间的模型交换格式：用户用 nir.write 保存源平台模型为 .nir 文件，再以 nir.read 在目标平台加载，实现模拟器与硬件平台间的模型迁移。README 声明目前有 9 个模拟器和 5 个硬件平台支持，包括 snnTorch、Norse、Nengo、Lava-DL 及 BrainScaleS-2、Xylo、Speck、SpiNNaker2 等。经 PyPI 发布，要求 Python 3.10+，另有论文可引用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NIR 提供一组跨神经形态框架与技术栈共享的计算原语，作为�
 
 ## 能力要点
 
-- 9 个模拟器与 5 个硬件平台支持（README 自述）
-- nir.write / nir.read 的模型保存与加载接口
-- 提供各框架读写支持矩阵与配套示例
-- NIRData 扩展用于 SNN 数据交换
+- 提供计算原语集合与 .nir 格式的读写（nir.write/nir.read）
+- 声明被 9 个模拟器和 5 个硬件平台支持
+- 列出各框架对 NIR 的读写支持矩阵
+- 附带 NIRData 神经形态数据交换中间表示
 
 ## 适用场景
 
-- 把模型从模拟器迁移到神经形态硬件平台
+- 把训练好的脉冲神经网络模型从模拟器迁移到硬件平台
 - 在不同神经形态框架之间交换模型
-- 为团队统一模型描述格式以降低平台耦合
+- 为神经形态工具链提供统一的数据交换格式
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ NIR 提供一组跨神经形态框架与技术栈共享的计算原语，作为�
 ## 证据(README 行号)
 
 > L11: NIR is a set of computational primitives, shared across different neuromorphic frameworks and technology stacks.
-> L14: NIR is useful when you want to move a model from one platform to another, for instance from a simulator to a hardwa
-> L23: NIR serves as a format between neuromorphic platforms and will be installed alongside your framework of choice.
+> L12: **NIR is currently supported by 9 simulators and 5 hardware platforms**, allowing users to seamlessly move between 
+> L39: NIR serves as a format between neuromorphic platforms and will be installed alongside your framework of choice.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "neuromorphs/NIR 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-12-18"]
-    y-axis "stars" 196 --> 199
-    line [197, 198, 198]
+    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
+    y-axis "stars" 196 --> 200
+    line [197, 198, 199]
 ```
 
-2026-11-19 197 → 2026-12-18 198（+1）
+2026-11-20 197 → 2026-12-19 199（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `cdfac211987d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c0872d681abb` · [字段定义](../../DATASET.md)*

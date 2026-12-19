@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mesutpiskin/id-card-detector 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 329 --> 333
-    line [332, 330, 330]
+    title "mesutpiskin/id-card-detector 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 329 --> 331
+    line [330, 330]
 ```
 
-2026-11-19 332 → 2026-12-18 330（-2）
+2026-11-20 330 → 2026-12-19 330（+0）
 
 
 ---

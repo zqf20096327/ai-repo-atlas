@@ -45,13 +45,13 @@ cc-ai-stack 提供一套 skills、工作流、sub-agents 与项目模板，围�
 
 ```mermaid
 xychart-beta
-    title "kiemtn-98/cc-ai-stack 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-18"]
+    title "kiemtn-98/cc-ai-stack 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-18 4（+1）
+2026-12-14 3 → 2026-12-19 4（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L7: 以文档为主，另附两个零依赖的 Python 脚本（可选）：不装 Obsidian，不装插件。任何能读写文件的 AI 助手都能用——Claude Code / Codex / Cursor / Copilot / Windsurf /
 > L9: 记忆是项目里的普通 Markdown 文件，不属于任何一家工具：今天用 Codex，明天换 DSH 或 Claude Code，读的都是同一份 vault。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yihannangua/memory-playbook 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dd280f604afb` · [字段定义](../../DATASET.md)*

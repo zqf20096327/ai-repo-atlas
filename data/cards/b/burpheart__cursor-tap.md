@@ -44,13 +44,13 @@ Go 编写的 MITM 代理与 WebUI：在 Cursor 客户端与 api2.cursor.sh 之�
 
 ```mermaid
 xychart-beta
-    title "burpheart/cursor-tap 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "burpheart/cursor-tap 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 383 --> 388
-    line [387, 384]
+    line [387, 384, 384]
 ```
 
-2026-11-19 387 → 2026-12-18 384（-3）
+2026-11-20 387 → 2026-12-19 384（-3）
 
 
 ---

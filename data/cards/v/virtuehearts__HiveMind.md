@@ -45,13 +45,13 @@ HiveMind SEAR 是一个本地优先的 agentic RAG 系统：知识以可挂载/�
 
 ```mermaid
 xychart-beta
-    title "virtuehearts/HiveMind 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "virtuehearts/HiveMind 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 148 --> 151
-    line [149, 150]
+    line [149, 150, 150]
 ```
 
-2026-11-19 149 → 2026-12-18 150（+1）
+2026-11-20 149 → 2026-12-19 150（+1）
 
 
 ---

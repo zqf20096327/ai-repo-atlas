@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zJay26/douyin-skills) · 个人维护 · 中文 README
 
-**面向 agent 的抖音网页操作技能包：本地浏览器执行、人工确认**
+**给 Agent 技能接抖音网页操作的本地技能包**
 
-以开源 Agent Skills 格式提供 5 个可组合 Skill（登录/搜索/发布/互动/环境诊断），让 OpenClaw 等 agent 客户端通过结构化 JSON CLI 驱动本地 Chrome 完成抖音登录态检查、关键词搜索、热搜读取、图文/视频表单填写与单次评论点赞等操作。会话保存在本机隔离 Chrome profile，CDP 调试端口仅监听 127.0.0.1；发布需页面校验与显式确认，风险页或不确定结果停等人工处理。当前仅实现抖音适配，明确声明非抖音官方产品、不做批量互动。
+以 Agent Skills 开放格式封装抖音网页工作流：把登录验码、关键词搜索、热点读取、发布表单填写与确认、点赞评论收藏拆成 5 个可组合的 Skill，通过结构化 JSON CLI 驱动本地 Chrome（CDP 仅监听 127.0.0.1），发布类操作需人工确认、未知结果不重试。当前实现绑定抖音平台，跨平台适配器与其他 Agent 客户端兼容为方向而非已交付能力。面向不想学 CDP 的普通操作者与 Agent 开发者。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 5 个可组合 Skill 覆盖登录、搜索、发布、互动与环境诊断
-- 本地 Chrome 隔离 profile，调试端点仅监听 127.0.0.1
-- 发布需显式确认；confirmed/unconfirmed/unavailable 状态区分
-- 根 SKILL.md 遵循开放 Agent Skills 规范，OpenClaw 提供文档化安装路径
+- 5 个可组合 Skill：auth/explore/publish/interact/env
+- 本地 Chrome 隔离 profile，调试端口仅监听回环地址
+- 发布需显式确认，confirmed/failed/unconfirmed 结果语义分离
+- 提供 openclaw skills install 与 git clone/npm install 两种安装路径
 
 ## 适用场景
 
-- 让 agent 在本地浏览器里检查抖音登录并展示二维码
-- 用自然语言搜索公开帖子、读取热点话题
-- 让 agent 预填发布表单，人工审核后再确认发布
-- 作为 risk-sensitive 网页操作的 human-in-the-loop 模式参考
+- 用自然语言让 Agent 搜索并汇总抖音公开帖子
+- 自动填好发布表单后人工确认再发布
+- 在本地保留登录态、不交给托管服务的前提下自动化创作者流程
 
 ## 场景标签
 
@@ -38,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L23: `douyin-skills` is a concrete attempt to make that boundary easier to inspect and reuse. It packages intent as vers
-> L158: The root `SKILL.md` follows the open Agent Skills specification, which is designed for portable, version-controlle
+> L24: `douyin-skills` is a concrete attempt to make that boundary easier to inspect and reuse. It packages intent as vers
+> L152: |Skill contract|Versioned intent, steps, guardrails, and failure handling in `SKILL.md`|Any client that understand
+> L159: The root `SKILL.md` follows the open Agent Skills specification, which is designed for portable, version-controlle
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zJay26/douyin-skills 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-16", "2026-12-19"]
     y-axis "stars" 59 --> 63
     line [62, 61, 60, 60]
 ```
 
-2026-11-19 62 → 2026-12-18 60（-2）
+2026-11-20 62 → 2026-12-19 60（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5c2dd91b17f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `54b9bfb90541` · [字段定义](../../DATASET.md)*

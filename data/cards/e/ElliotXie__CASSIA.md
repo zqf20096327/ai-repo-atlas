@@ -46,12 +46,12 @@ CASSIA（Collaborative Agent System for Single-cell Interpretable Annotation）�
 ```mermaid
 xychart-beta
     title "ElliotXie/CASSIA 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-12", "2026-12-18"]
-    y-axis "stars" 110 --> 113
-    line [111, 112, 112]
+    x-axis ["2026-11-20", "2026-12-12", "2026-12-19"]
+    y-axis "stars" 110 --> 114
+    line [111, 112, 113]
 ```
 
-2026-11-19 111 → 2026-12-18 112（+1）
+2026-11-20 111 → 2026-12-19 113（+2）
 
 
 ---

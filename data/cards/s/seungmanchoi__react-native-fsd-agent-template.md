@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/seungmanchoi/react-native-fsd-agent-template) · 个人维护
 
-**配合 Claude Code 的 React Native+Expo FSD 应用开发模板**
+**面向开发者的 React Native FSD 模板，内置 Claude Code agent 团队全流程开发**
 
-React Native + Expo + Feature-Sliced Design 项目模板，内置 10 个 Claude Code agent 与 10 个 skill，按阶段管线执行：从创意研究、PRD 规划、设计系统、FSD 模块脚手架、API 集成、界面开发到 QA 验证，agent 间通过 _workspace/ 目录传递上下文。上线后由 /iterate-app 循环持续迭代。模板另预置广告（AdMob）、Firebase 分析、安全令牌存储、应用内评分等生产模块，基于 Anthropic Harness Engineering 指南设计，支持生成-Evaluator 分离与硬性通过阈值。
+React Native + Expo + Feature-Sliced Design 的应用模板，附带 10 个 Claude Code agent 与 10 个技能，覆盖从创意调研、PRD 规划、设计系统、FSD 模块脚手架、API 接入、屏幕开发到 QA 审查的流水线，agent 间上下文通过 `_workspace/` 目录传递。上线后提供 `/iterate-app` 持续改进循环（评估→推荐→开发一个切片→验证）。模板本身还预置 AdMob 广告、Firebase 分析、安全令牌存储、应用内评分等生产模块，基于 Harness Engineering 原则设计，含上下文重置、独立评估器、硬阈值等机制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ React Native + Expo + Feature-Sliced Design 项目模板，内置 10 个 Claude 
 
 ## 能力要点
 
-- 10 个 Claude Code agent 与 10 个 skill 组成的全周期开发管线
-- 生成与评估分离（builder 与 reviewer/inspector 独立）及 0 错误硬阈值
-- 预置 AdMob、Firebase Analytics/Crashlytics、expo-secure-store、应用内评分等生产模块
-- 上线后 /iterate-app 持续改进循环，按 KPI 差距/技术债/覆盖率排序
+- 10 个 Claude Code agent 与 10 个技能构成完整开发流水线（orchestrate 一键编排）
+- 上线后 `/iterate-app` 持续改进循环，按 KPI 差距/技术债/覆盖率排序推荐
+- 预置 AdMob、Firebase Analytics、expo-secure-store 令牌管理、政策引擎控制的应用内评分等生产模块
+- 可选 codegraph（tree-sitter 知识图谱）辅助结构性代码问题，缺失时回退 grep
 
 ## 适用场景
 
-- 用一条 'Make an app' 命令让 agent 管线自动走完从创意到 QA 的开发流程
-- 以 FSD 架构规范新起 React Native + Expo 移动应用项目
-- 上线后通过迭代循环按价值排序持续开发新功能切片
+- 用 Claude Code 从一条命令自动走完移动应用从创意到 QA 的全流程
+- 按 FSD 架构快速搭建带变现与分析模块的 React Native 应用
+- 应用上线后用持续改进循环逐步迭代功能
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ React Native + Expo + Feature-Sliced Design 项目模板，内置 10 个 Claude 
 ```mermaid
 xychart-beta
     title "seungmanchoi/react-native-fsd-agent-template 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-19 52 → 2026-12-18 53（+1）
+2026-11-20 52 → 2026-12-19 53（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `95110d0ad849` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bf051687f3ac` · [字段定义](../../DATASET.md)*

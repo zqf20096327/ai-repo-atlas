@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheMistoAI/MistoLine 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 550 --> 553
-    line [551, 552, 552]
+    title "TheMistoAI/MistoLine 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 551 --> 553
+    line [552, 552]
 ```
 
-2026-11-19 551 → 2026-12-18 552（+1）
+2026-11-20 552 → 2026-12-19 552（+0）
 
 
 ---

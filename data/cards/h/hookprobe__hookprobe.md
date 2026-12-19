@@ -1,10 +1,10 @@
 # hookprobe/hookprobe
 
-⭐ 56 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 个人维护
+⭐ 56 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
 
-**面向家庭/小办公网络的本地优先安全操作系统**
+**面向家庭/高校网络的本地优先安全操作系统与入侵防护**
 
-HookProbe OS 是一个本地优先的安全操作系统（pre-release，生产就绪度自评 63%），在单台设备上完成网络观测、威胁检测、证据关联与响应控制。核心机制包括：统一管理 ABI 与唯一配置写入者 cfgd、持有者签名密钥的配置签名与试用/回滚、hsh 管理外壳、Mission Control 网页界面、共享证据模型。本地防护不以云、账号或 AI 服务为前提；AI 仅作为可选规划器与工具型 copilot。当前运行于树莓派 CM5，自研 RK3588 板尚在设计中。家庭网络与高校研究免费，商用需商业许可。
+HookProbe OS 是一个本地优先的安全操作系统（当前 v0.0-26 预发布），在树莓派 CM5 上运行，提供网络观测、威胁检测（NAPSE/QSecBit/HYDRA）、证据图谱与统一管理界面。所有管理客户端通过统一管理 ABI 与唯一配置写入器 cfgd 交互，配置采用所有者签名与 trial/回滚机制。本地防护不依赖云、账户或 AI 服务；AEGIS 将授权意图确定性收敛为系统状态，AI 仅辅助规划不执行。许可为源码可得：家庭网络与高校研究免费，商用需商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HookProbe OS 是一个本地优先的安全操作系统（pre-release，生产�
 
 ## 能力要点
 
-- 本地检测与强制执行，不依赖云、账号或 AI 服务
-- 签名配置机制：trial 后自动回滚到上一可用配置
-- 共享证据模型连接检测、流量、资产与响应
-- 统一管理 ABI：hsh 外壳、Web UI 与 AI copilot 共用同一接口
+- 统一管理 ABI + 唯一配置写入器 cfgd，配置需所有者签名并支持 trial/自动回滚
+- 本地包检测与阻断，不依赖云或 AI 服务即可防护
+- Mission Control 设备端 Web UI，多工作区共享同一证据模型
+- 未来硬件规划 RK3588 NPU 与 M.2 AI 加速卡插槽，检测模型可本地运行
 
 ## 适用场景
 
-- 家庭或小办公网络部署本地入侵检测与防护
-- 安全运维人员在单一界面完成观测、调查与响应
-- 断网环境下独立运行的本地网关防护
+- 为家庭或小型办公室网络提供本地网关级入侵检测与防护
+- 高校研究环境中部署并研究网络安全检测
+- 以签名配置和可回滚变更方式安全管理网络设备
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ HookProbe OS 是一个本地优先的安全操作系统（pre-release，生产�
 ## 证据(README 行号)
 
 > L41: HookProbe OS is designed to put practical security within reach: a local-first security operating
-> L91: Inspect and respond at the device, without making cloud connectivity, an account, or an AI service a
 > L109: State an outcome instead of hand-editing a pile of device settings. AEGIS is designed to reconcile
+> L132: |**Local packet and policy path**|Examines supported traffic and applies an explicit, locally enforceable verdict.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hookprobe/hookprobe 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-12-10", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-10", "2026-12-19"]
     y-axis "stars" 53 --> 57
     line [54, 55, 56, 56]
 ```
 
-2026-11-19 54 → 2026-12-18 56（+2）
+2026-11-20 54 → 2026-12-19 56（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5ba340a506c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4b946b80e49c` · [字段定义](../../DATASET.md)*

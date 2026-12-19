@@ -41,6 +41,18 @@
 > L39: - **AI-оцінка**: MATCH / REVIEW / REJECT з причинами, score і впевненістю.
 > L57: > **Можна працювати без AI-ключа.** Збір вакансій, фільтри, сортування, перевірка доступності,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Eugene-Stone/AI-Vacancy-Hunter 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a7fb0bfafaf8` · [字段定义](../../DATASET.md)*

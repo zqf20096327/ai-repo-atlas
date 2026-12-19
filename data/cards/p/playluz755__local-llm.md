@@ -41,6 +41,18 @@
 > L14: - Useful for research into model alignment, refusal mechanisms and model interpretability
 > L18: - OpenAI-compatible `chat/completions` endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "playluz755/local-llm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 14
+    line [5, 13]
+```
+
+2026-12-18 5 → 2026-12-19 13（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6fb830d2b735` · [字段定义](../../DATASET.md)*

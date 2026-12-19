@@ -44,13 +44,13 @@ README 内容为一篇营销式使用指南：介绍通过 USDT（TRON/TRC20）�
 
 ```mermaid
 xychart-beta
-    title "leocontasprimes-cpu/coregold-usdt-vcc-petual-series-a-ai-audit-control-testing-saas-ledgers-guide 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18"]
-    y-axis "stars" 0 --> 73
-    line [4, 13, 35, 38, 67]
+    title "leocontasprimes-cpu/coregold-usdt-vcc-petual-series-a-ai-audit-control-testing-saas-ledgers-guide 星数(近 6 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 0 --> 81
+    line [4, 13, 35, 38, 67, 74]
 ```
 
-2026-12-13 4 → 2026-12-18 67（+63）
+2026-12-13 4 → 2026-12-19 74（+70）
 
 
 ---

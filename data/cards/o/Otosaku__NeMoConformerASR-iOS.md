@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Otosaku/NeMoConformerASR-iOS 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 12 --> 17
-    line [16, 13, 13]
+    title "Otosaku/NeMoConformerASR-iOS 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-19 16 → 2026-12-18 13（-3）
+2026-11-20 13 → 2026-12-19 13（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Desktop voice companion powered by Stanford OpenJarvis with an offline wake-word detector, speaker-verified micropho
 > L9: On first launch, Ultron enrolls three short spoken phrases into a local speaker embedding stored under `~/.openjarvi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Open-Ultron/OpenUltron 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-18 3 → 2026-12-19 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c006ff92ad46` · [字段定义](../../DATASET.md)*

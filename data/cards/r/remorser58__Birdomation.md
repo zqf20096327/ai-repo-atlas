@@ -41,6 +41,18 @@ Birdomation 是一个非官方的 Naver Bird 网关，配有 Naver 预订代理�
 > L5: Birdomation is an unofficial NAVER Bird gateway with a Naver Booking proxy, OpenAI-compatible Chat Completions and R
 > L11: Python 3.10 이상과 사용 가능한 버드 계정이 필요합니다. 네이버에서 본인 인증과 서비스 접근 권한을 직접 확인하세요. 로컬 서버는 기본적으로 소유자용 8095 포트와 작업자용 8096 포트를 분리합
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "remorser58/Birdomation 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `952b76d1427a` · [字段定义](../../DATASET.md)*

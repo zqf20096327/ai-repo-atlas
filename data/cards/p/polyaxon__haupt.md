@@ -44,13 +44,13 @@ Polyaxon 平台的组成服务 Haupt，提供谱系元数据 API、artifacts/met
 
 ```mermaid
 xychart-beta
-    title "polyaxon/haupt 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 450 --> 453
-    line [452, 451, 451]
+    title "polyaxon/haupt 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 450 --> 452
+    line [451, 451]
 ```
 
-2026-11-19 452 → 2026-12-18 451（-1）
+2026-11-20 451 → 2026-12-19 451（+0）
 
 
 ---

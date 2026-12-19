@@ -42,6 +42,18 @@ Pulse 是一个自托管的 LLM 应用可观测平台，由 Python/TypeScript SD
 > L14: Pulse shows what the language models inside your product are doing: every model
 > L16: long it took and where it failed. Your app sends it spans with a two-line
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Heek1/pulse 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6e1574482685` · [字段定义](../../DATASET.md)*

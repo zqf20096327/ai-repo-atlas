@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Panchovix/stable-diffusion-webui-reForge 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-18"]
+    title "Panchovix/stable-diffusion-webui-reForge 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19"]
     y-axis "stars" 1043 --> 1047
-    line [1044, 1045, 1046]
+    line [1044, 1045, 1046, 1045]
 ```
 
-2026-12-13 1,044 → 2026-12-18 1,046（+2）
+2026-12-13 1,044 → 2026-12-19 1,045（+1）
 
 
 ---

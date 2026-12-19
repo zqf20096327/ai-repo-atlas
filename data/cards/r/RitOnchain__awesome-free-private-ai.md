@@ -41,6 +41,18 @@
 > L94: git clone https://github.com/RitOnchain/awesome-free-private-ai
 > L216: While it runs, your computer also offers the same kind of API that most AI apps already speak. Any app that lets y
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RitOnchain/awesome-free-private-ai 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 17 --> 73
+    line [21, 69]
+```
+
+2026-12-18 21 → 2026-12-19 69（+48）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a7a31812cb5a` · [字段定义](../../DATASET.md)*

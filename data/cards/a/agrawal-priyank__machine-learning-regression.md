@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "agrawal-priyank/machine-learning-regression 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-19 96 → 2026-12-18 96（+0）
+2026-11-20 96 → 2026-12-19 96（+0）
 
 
 ---

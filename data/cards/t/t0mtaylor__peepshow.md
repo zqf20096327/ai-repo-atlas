@@ -45,13 +45,13 @@ peepshow 是一个 Node CLI（npm 安装，要求 Node ≥22），将视频、GI
 
 ```mermaid
 xychart-beta
-    title "t0mtaylor/peepshow 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-18"]
+    title "t0mtaylor/peepshow 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-18", "2026-12-19"]
     y-axis "stars" 69 --> 74
-    line [70, 72, 73]
+    line [70, 72, 73, 73]
 ```
 
-2026-11-19 70 → 2026-12-18 73（+3）
+2026-11-20 70 → 2026-12-19 73（+3）
 
 
 ---

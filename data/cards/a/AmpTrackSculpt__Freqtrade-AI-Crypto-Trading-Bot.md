@@ -1,10 +1,10 @@
 # AmpTrackSculpt/Freqtrade-AI-Crypto-Trading-Bot
 
-⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/AmpTrackSculpt/Freqtrade-AI-Crypto-Trading-Bot) · 组织维护
+⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/AmpTrackSculpt/Freqtrade-AI-Crypto-Trading-Bot) · 个人维护
 
-**开源 Python 加密货币算法交易机器人，含回测与模拟交易**
+**给加密货币交易者的 Python 算法交易机器人**
 
-用 Python 编写的开源加密货币算法交易机器人，面向新手与有经验的交易者。核心机制包括：对历史行情数据做回测评估策略表现、实时模拟盘（dry-run）在不承担真实资金风险的情况下验证策略、用超参数优化算法自动寻找策略最优参数，并支持接入机器学习模型与自定义 Python 策略（入场/出场信号、风险管理）。支持连接主流交易所获取行情与执行订单。仓库通过 Releases 页面提供版本下载。
+以 Python 编写的加密货币算法交易机器人，提供回测引擎、Dry-Run 模拟交易和 Hyperopt 策略参数优化三项核心机制；声称支持接入主流交易所进行行情数据获取与下单执行，策略以 Python 编写，可自定义指标、进出场信号与风险管理。面向新手与有经验的交易者。需注意 README 以发放限时激活密钥（FREE 7 DAYS KEY）的方式分发，安装途径仅为仓库 Releases 下载，未见源码安装或包管理器安装说明。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 基于历史行情数据的回测引擎
-- 实时模拟盘模式（dry-run）无资金风险验证策略
-- Hyperopt 超参数优化自动搜索策略参数
-- 支持接入 AI/机器学习模型与自定义 Python 策略
+- 回测引擎支持用历史行情数据检验策略
+- Dry-Run 模式在无资金风险下模拟实时交易
+- Hyperopt 自动搜索交易策略参数
+- 支持接入主流交易所获取数据与执行订单
 
 ## 适用场景
 
-- 上线前用历史数据回测交易策略
-- 用模拟盘在真实行情下无风险验证策略
-- 自动优化自定义交易策略的参数
-- 连接交易所执行自动化交易策略
+- 在实盘前用历史数据回测新的交易假设
+- 用 Dry-Run 模式验证策略在实时行情中的表现
+- 自动化运行加密货币交易策略
 
 ## 场景标签
 
@@ -38,10 +37,21 @@
 
 ## 证据(README 行号)
 
-> L11: **Freqtrade-AI-Crypto-Trading-Bot** is an advanced, open-source algorithmic cryptocurrency trading bot built in Pyt
-> L20: - **AI & Machine Learning Ready:** Easily integrate AI-driven models and indicators to adapt to changing market dyn
-> L21: - **Exchange Integration:** Connect seamlessly with major cryptocurrency exchanges for data fetching and order exec
+> L13: **Freqtrade-AI-Crypto-Trading-Bot** is an advanced, open-source algorithmic cryptocurrency trading bot built in Pyt
+> L22: - **AI & Machine Learning Ready:** Easily integrate AI-driven models and indicators to adapt to changing market dyn
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmpTrackSculpt/Freqtrade-AI-Crypto-Trading-Bot 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 96 --> 101
+    line [97, 100]
+```
+
+2026-12-18 97 → 2026-12-19 100（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3d807c937c33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `845d8666e6c8` · [字段定义](../../DATASET.md)*

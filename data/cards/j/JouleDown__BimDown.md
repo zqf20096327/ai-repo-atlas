@@ -42,6 +42,18 @@
 > L13: This repository holds the format spec, the `bimdown` CLI (validate, build, render, SQL query, IFC import), the brow
 > L61: ## Use with AI agents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JouleDown/BimDown 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-18 21 → 2026-12-19 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8eddd7c64a3d` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ Atlas 以 SKILL.md 形式分发的 agent 技能，帮助开发者与 AI agent �
 
 ```mermaid
 xychart-beta
-    title "suwuee/atlas 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "suwuee/atlas 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-17 3 → 2026-12-18 4（+1）
+2026-12-17 3 → 2026-12-19 5（+2）
 
 
 ---

@@ -41,6 +41,18 @@
 > L39: The LLM processes your receipt to extract transaction details and convert it into a Beancount transaction. `beanhan
 > L76: *Access to an AI:* You'll need an OpenAI-compatible LLM (private like Open-WebUI / Ollama or cloud like OpenAI) and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rudd-O/beanhand 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dc252dc1dd05` · [字段定义](../../DATASET.md)*

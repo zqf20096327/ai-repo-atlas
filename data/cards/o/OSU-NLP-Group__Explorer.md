@@ -46,12 +46,12 @@ ACL 2025 Findings 论文 Explorer 的官方代码库，由俄亥俄州立大学�
 ```mermaid
 xychart-beta
     title "OSU-NLP-Group/Explorer 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-19 29 → 2026-12-18 29（+0）
+2026-11-20 29 → 2026-12-19 29（+0）
 
 
 ---

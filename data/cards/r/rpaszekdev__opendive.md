@@ -40,6 +40,18 @@
 > L6: **OpenDive is a free, open-source (MIT) voice and screen agent for macOS, and an alternative to OpenAI Skydive.** Ho
 > L34: - **Sees the screen and acts.** It clicks, types, scrolls, drags and opens apps, inside the app it works on while y
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rpaszekdev/opendive 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9a9747fb8202` · [字段定义](../../DATASET.md)*

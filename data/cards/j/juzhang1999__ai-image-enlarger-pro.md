@@ -41,6 +41,18 @@ Windows 10/11 桌面应用，将低分辨率图片与照片放大至更高像素
 > L37: * Upscale JPEG, PNG, TIFF, WebP, HEIC, and RAW camera files up to 8x in a single pass.
 > L43: * Run inference on DirectML capable GPUs with automatic fallback to CPU processing.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "juzhang1999/ai-image-enlarger-pro 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 83 --> 253
+    line [97, 239]
+```
+
+2026-12-18 97 → 2026-12-19 239（+142）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c0d8c9f17fcd` · [字段定义](../../DATASET.md)*

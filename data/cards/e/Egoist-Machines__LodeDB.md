@@ -47,13 +47,13 @@ Apache-2.0 许可的嵌入式向量数据库，由 Egoist Machines, Inc. 维护�
 
 ```mermaid
 xychart-beta
-    title "Egoist-Machines/LodeDB 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 106 --> 109
-    line [108, 107, 107]
+    title "Egoist-Machines/LodeDB 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 106 --> 108
+    line [107, 107]
 ```
 
-2026-11-19 108 → 2026-12-18 107（-1）
+2026-11-20 107 → 2026-12-19 107（+0）
 
 
 ---

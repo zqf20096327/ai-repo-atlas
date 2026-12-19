@@ -42,6 +42,18 @@
 > L84: |**Main agent**|LangGraph loop with native tool calling, self-correction, sessions that survive restarts|Claude, GP
 > L157: **Models:** Ollama, Anthropic, OpenAI, Gemini, OpenRouter, any OpenAI-compatible server, the Claude CLI ·
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Markus864/nymrax 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-18 4 → 2026-12-19 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1ad8a8c7816b` · [字段定义](../../DATASET.md)*

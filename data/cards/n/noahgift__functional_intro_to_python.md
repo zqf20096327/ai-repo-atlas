@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noahgift/functional_intro_to_python 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-13", "2026-12-18"]
-    y-axis "stars" 314 --> 319
-    line [318, 315, 316, 316]
+    title "noahgift/functional_intro_to_python 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-13", "2026-12-19"]
+    y-axis "stars" 314 --> 317
+    line [315, 316, 316]
 ```
 
-2026-11-19 318 → 2026-12-18 316（-2）
+2026-11-20 315 → 2026-12-19 316（+1）
 
 
 ---

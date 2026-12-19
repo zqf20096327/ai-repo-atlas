@@ -41,6 +41,18 @@ Abitmodels 是一个通过 API 提供去审查（abliterated）LLM 推理访问�
 > L25: The API follows the familiar chat-completions shape, so most existing OpenAI-client code only
 > L30: Auto-generated repository. See the website for live model availability and pricing.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "palileo/llm-finetuning 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 17
+    line [8, 16]
+```
+
+2026-12-18 8 → 2026-12-19 16（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c273b8e611aa` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/retrieval-agent-template 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 182 --> 184
-    line [183, 183]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 182 --> 185
+    line [183, 184]
 ```
 
-2026-11-19 183 → 2026-12-18 183（+0）
+2026-11-20 183 → 2026-12-19 184（+1）
 
 
 ---

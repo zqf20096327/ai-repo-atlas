@@ -43,13 +43,13 @@ Taiga UI 家族维护的 Model Context Protocol 服务器，面向使用 Taiga U
 
 ```mermaid
 xychart-beta
-    title "taiga-family/taiga-ui-mcp 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-28", "2026-12-18"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "taiga-family/taiga-ui-mcp 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-19"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-11-19 15 → 2026-12-18 17（+2）
+2026-11-20 16 → 2026-12-19 17（+1）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "adiag321/Data-Science-CheatSheets-and-Resources 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-18"]
+    title "adiag321/Data-Science-CheatSheets-and-Resources 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-18", "2026-12-19"]
     y-axis "stars" 44 --> 48
-    line [45, 46, 47]
+    line [45, 46, 47, 47]
 ```
 
-2026-11-19 45 → 2026-12-18 47（+2）
+2026-11-20 45 → 2026-12-19 47（+2）
 
 
 ---

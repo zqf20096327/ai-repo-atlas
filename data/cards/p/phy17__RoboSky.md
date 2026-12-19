@@ -41,6 +41,18 @@
 > L31: robot-specific training. The key vocabulary follows Show-Harness
 > L36:     subgraph cell["Cell server (Python, on the GPU machine)"]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phy17/RoboSky 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 29 --> 34
+    line [30, 33]
+```
+
+2026-12-18 30 → 2026-12-19 33（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `839d6a4176b2` · [字段定义](../../DATASET.md)*

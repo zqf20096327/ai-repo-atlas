@@ -42,6 +42,18 @@
 > L29: - **It works on what you have.** It reads Inspect AI logs, and
 > L35:  benchmarks, it gives confidence intervals for failure rates, compares models and harness
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "datasciapps/safety-stats 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 34 --> 44
+    line [35, 43]
+```
+
+2026-12-18 35 → 2026-12-19 43（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f76d1d31b00c` · [字段定义](../../DATASET.md)*

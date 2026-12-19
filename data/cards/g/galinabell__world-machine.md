@@ -42,6 +42,18 @@
 > L23: |Spec|Minimum|Recommended|
 > L116: World Machine licensing is per seat and tied to the machine it activates on. Coordinate with your studio's license
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "galinabell/world-machine 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 188 --> 190
+    line [189, 189]
+```
+
+2026-12-18 189 → 2026-12-19 189（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0d8833f51655` · [字段定义](../../DATASET.md)*

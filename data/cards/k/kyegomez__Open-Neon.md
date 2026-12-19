@@ -2,9 +2,9 @@
 
 ⭐ 114 · Python · 推送 2026-12-17 · [GitHub](https://github.com/kyegomez/Open-Neon) · [官网](https://kyegomez.com) · 个人维护
 
-**单文件 PyTorch 实现的 Gemini 4 Neon 风格研究架构**
+**研究者的 Gemini 4 Neon 风格架构单文件 PyTorch 实现**
 
-以单文件 PyTorch 包形式提供的研究导向模型实现：Sparse Mixture-of-Experts 主干、局部滑窗/全局注意力 5:1 交错、Attention Residuals、Gemma 4 风格 MTP 草拟器，以及可选的无编码器多模态通路（原始图像块与音频波形直接投影进解码器嵌入空间）。通过 uv pip 从 PyPI 或 GitHub 源码安装，附 example.py 端到端示例；架构设定依据公开披露与推断合成，作者声明非官方复现。
+以单文件 PyTorch 包形式提供的开源模型架构实现，供研究用途：组合 Sparse Mixture-of-Experts 主干（默认 128 专家、每 token 激活 8 个）与 Gemma 4 风格的混合注意力（局部滑窗与全局注意力按 5:1 交错）、Attention Residuals、多 token 预测草稿器，并可选开启无编码器的多模态通路（原始图像 patch 与音频波形直接投影到解码器嵌入空间）。通过 PyPI 或 GitHub 源码安装，附带端到端示例脚本。README 声明其架构为基于公开资料与推断的合成，非 Google 官方实现。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 单文件实现：Sparse MoE 主干 + Gemma 4 混合注意力（5:1 交错）
-- Gemma 4 MTP 草拟器，支持 Clustered Top-K 投机解码
-- 可选无编码器多模态：原始图像块与 16 kHz 音频帧直接投影
-- Attention Residuals 提供 Block/Full 两种实现
+- 单文件 PyTorch 实现，uv pip install 安装
+- Sparse MoE 主干（128 专家、8 激活）+ Switch 式负载均衡辅助损失
+- Gemma 4 风格混合注意力（p-RoPE、QK-Norm、K=V 共享）与 MTP 草稿器
+- 可选无编码器多模态（图像/音频原始输入投影）
 
 ## 适用场景
 
-- 研究 Sparse MoE 与混合注意力架构的实现细节
-- 实验 MTP 投机解码与 KV cache 交叉注意机制
-- 试验无独立编码器的图像/音频多模态输入
+- 研究 MoE 与混合注意力架构的实现细节
+- 试验多 token 预测推测式解码
+- 作为参考实现搭建自己的 Transformer 变体实验
 
 ## 场景标签
 
- · 领域:机器学习/模型架构实现
+ · 领域:AI 模型实现/研究
 
 ## 证据(README 行号)
 
 > L12: A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a
-> L65: - **Gemma 4 Hybrid Attention** — Interleaves local sliding-window attention and global full attention at a `5:1` ra
-> L66: - **Sparse Mixture-of-Experts (MoE)** — Top-`k` routed GeGLU experts (default `128` experts, `8` active per token) 
+> L68: - **Sparse Mixture-of-Experts (MoE)** — Top-`k` routed GeGLU experts (default `128` experts, `8` active per token) 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kyegomez/Open-Neon 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 0 --> 103
-    line [4, 94]
+    title "kyegomez/Open-Neon 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 0 --> 125
+    line [4, 94, 114]
 ```
 
-2026-12-17 4 → 2026-12-18 94（+90）
+2026-12-17 4 → 2026-12-19 114（+110）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c89e15b8ca50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `03927e4c19ce` · [字段定义](../../DATASET.md)*

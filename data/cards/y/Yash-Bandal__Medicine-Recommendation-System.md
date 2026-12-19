@@ -45,12 +45,12 @@ Flask 后端加 React 前端的机器学习 Web 应用：用户输入症状，�
 ```mermaid
 xychart-beta
     title "Yash-Bandal/Medicine-Recommendation-System 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-19 21 → 2026-12-18 21（+0）
+2026-11-20 21 → 2026-12-19 21（+0）
 
 
 ---

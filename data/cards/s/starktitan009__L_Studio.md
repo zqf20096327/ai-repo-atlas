@@ -40,6 +40,18 @@
 > L5: A private AI workspace for Windows. Chat with models that run **on your own PC** through Ollama, search the web, att
 > L15: - Knowledge base (search your own documents), model compare, agent mode
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "starktitan009/L_Studio 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `47ad21519e3a` · [字段定义](../../DATASET.md)*

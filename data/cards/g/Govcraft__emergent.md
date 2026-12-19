@@ -42,6 +42,18 @@ Emergent 是一个事件驱动运行时：Agent 将拟执行的动作作为事�
 > L22: It all runs on one Linux or macOS machine with no broker or database server
 > L68: The engine runs on **one machine**. It uses Unix sockets for delivery and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Govcraft/emergent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-18 24 → 2026-12-19 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b0f6f90eaadd` · [字段定义](../../DATASET.md)*

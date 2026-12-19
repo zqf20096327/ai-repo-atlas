@@ -44,13 +44,13 @@ XIMS（X-Interactive Media Simulation）是一个基于 Next.js 的 Twitter 模�
 
 ```mermaid
 xychart-beta
-    title "tecmie/rettiwt 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-29", "2026-12-18"]
-    y-axis "stars" 70 --> 75
-    line [74, 73, 71, 71]
+    title "tecmie/rettiwt 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-29", "2026-12-19"]
+    y-axis "stars" 70 --> 74
+    line [73, 71, 71]
 ```
 
-2026-11-19 74 → 2026-12-18 71（-3）
+2026-11-20 73 → 2026-12-19 71（-2）
 
 
 ---

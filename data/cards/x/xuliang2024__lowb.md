@@ -42,6 +42,18 @@
 > L50: |**Lowb CLI & Agent Skill**|单文件零依赖 CLI（自动校验 SHA-256，公开查询免 Key），一键接入 Claude Code / Codex / OpenCode / Cursor 直接完成比价与
 > L114:   -> 本开源前端 (React + Vite) / Lowb 单文件 CLI & Agent Skill
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuliang2024/lowb 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 157 --> 547
+    line [189, 515]
+```
+
+2026-12-18 189 → 2026-12-19 515（+326）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5c80e6fb1947` · [字段定义](../../DATASET.md)*

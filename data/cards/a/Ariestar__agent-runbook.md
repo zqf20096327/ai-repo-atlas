@@ -44,13 +44,13 @@ Rust 编写的命令行工具，在 AI 编码 agent 修改文件前执行预检�
 
 ```mermaid
 xychart-beta
-    title "Ariestar/agent-runbook 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 12 --> 15
-    line [14, 13, 13]
+    title "Ariestar/agent-runbook 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-19 14 → 2026-12-18 13（-1）
+2026-11-20 13 → 2026-12-19 13（+0）
 
 
 ---

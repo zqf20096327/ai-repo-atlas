@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NightFrost42/agent-compaction-bench 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-18"]
+    title "NightFrost42/agent-compaction-bench 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-13 3 → 2026-12-18 5（+2）
+2026-12-13 3 → 2026-12-19 5（+2）
 
 
 ---

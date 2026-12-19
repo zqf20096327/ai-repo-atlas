@@ -2,16 +2,16 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RISys-Lab/RedSage) · [官网](https://risys-lab.github.io/RedSage/) · 组织维护
 
-**网络安全领域 8B 开源助手模型，可本地私有化部署**
+**可在本地运行的 8B 网络安全领域大模型**
 
-ICLR 2026 论文的官方仓库，发布 RedSage 系列 8B 模型（基于 Qwen3-8B，含 Base/Ins/DPO 三个阶段变体）、配套数据集与评测套件。模型在 11.8B token 的网络安全语料 CyberFineWeb 上做持续预训练，并用 266,000 条多轮对话做后训练；提供 Transformers 推理示例与 vLLM 部署指南，评测基于 lighteval 实现。训练部分（Axolotl 配置、硬件要求）尚未发布，部分清单项仍在进行中。
+RedSage 是基于 Qwen3-8B 的开源网络安全助手模型，在约 11.8B tokens 的网络安全文本上继续预训练，并在 266K 多轮对话上微调；README 称其在网络安全基准与 Open LLM Leaderboard 上相比基线 8B 模型分别提升至多 5.59 与 5.05 分。提供 Base/Ins/DPO/CFW 四个模型变体与四个配套数据集，支持 transformers 推理和 vLLM 部署 OpenAI 兼容 API。训练配置尚未发布，模型仅限研究与教育用途，包含攻击性安全知识，需遵守当地法律。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,17 @@ ICLR 2026 论文的官方仓库，发布 RedSage 系列 8B 模型（基于 Qwen3
 
 ## 能力要点
 
-- 发布 Base/Ins/DPO 三档 8B 模型权重及模型卡（Hugging Face）
-- 配套发布 CFW/Seed/Conv 三个数据集与数据生成代码
-- RedSage-Bench 评测套件：30K+ MCQ 与 240 道开放题，LLM-as-judge 评分
-- 提供 vLLM OpenAI 兼容 API 部署指南
+- 提供 Base/Ins/DPO/CFW 四个 Qwen3-8B 模型变体
+- 配套 CFW/Seed/Dump/Conv 四个数据集与 RedSage-MCQ 等基准
+- vLLM 部署 OpenAI 兼容 API，支持多 GPU serving
+- 基于 lighteval 的基准评测脚本与评测指南
 
 ## 适用场景
 
-- 本地私有化部署安全助手，分析威胁与漏洞管理流程
-- 在安全基准上复现并评测 8B 模型表现
-- 基于发布的语料与对话数据继续训练领域模型
+- 在本地硬件上运行网络安全问答助手，安全数据不出本地环境
+- 部署为 OpenAI 兼容 API 供安全团队调用
+- 在网络安全任务基准上评测 8B 模型
+- 基于 Base 模型做领域适配与进一步微调
 
 ## 场景标签
 
@@ -37,21 +38,22 @@ ICLR 2026 论文的官方仓库，发布 RedSage 系列 8B 模型（基于 Qwen3
 
 ## 证据(README 行号)
 
-> L64: **RedSage** is an open-source, 8B-scale cybersecurity assistant engineered to tackle complex security workflows wit
-> L8: **Official repository for "RedSage: A Cybersecurity Generalist LLM" (ICLR 2026).**
+> L43: RedSage is an open-source, 8B cybersecurity assistant that you can run on your own hardware, so sensitive security 
+> L45: It is pretrained on **11.8B tokens** of cybersecurity text and fine-tuned on **266K multi-turn dialogues**. It outp
+> L91: pip install vllm
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RISys-Lab/RedSage 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-19"]
     y-axis "stars" 68 --> 75
     line [69, 70, 71, 74, 74]
 ```
 
-2026-11-19 69 → 2026-12-18 74（+5）
+2026-11-20 69 → 2026-12-19 74（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7000e634c4cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `52783c159bb2` · [字段定义](../../DATASET.md)*

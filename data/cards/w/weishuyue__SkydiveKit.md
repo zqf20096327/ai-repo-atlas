@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weishuyue/SkydiveKit 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 24 --> 44
-    line [25, 43]
+    title "weishuyue/SkydiveKit 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 22 --> 59
+    line [25, 43, 56]
 ```
 
-2026-12-17 25 → 2026-12-18 43（+18）
+2026-12-17 25 → 2026-12-19 56（+31）
 
 
 ---

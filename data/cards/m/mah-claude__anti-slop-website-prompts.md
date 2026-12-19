@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mah-claude/anti-slop-website-prompts 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-02", "2026-12-18"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    title "mah-claude/anti-slop-website-prompts 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-19"]
+    y-axis "stars" 10 --> 13
+    line [11, 12, 12]
 ```
 
-2026-11-19 10 → 2026-12-18 12（+2）
+2026-11-20 11 → 2026-12-19 12（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L10: It's a small local proxy that is compatible with any LLM SDK like the OpenAI Python SDK. Any app in any language ca
 > L195: `POST /v1/chat/completions` only (no legacy completions/embeddings yet). Binds localhost by default; widen `host` 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GoSlowPoke168/openrouter-free-model-proxy 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `17534a792a70` · [字段定义](../../DATASET.md)*

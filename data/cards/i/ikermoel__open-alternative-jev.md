@@ -46,12 +46,12 @@ Python 包 `open-alternative-jev`（导入名 so1），实现 TypeSafe Jev 所�
 ```mermaid
 xychart-beta
     title "ikermoel/open-alternative-jev 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-17", "2026-12-19"]
     y-axis "stars" 79 --> 84
     line [80, 82, 83, 83]
 ```
 
-2026-11-19 80 → 2026-12-18 83（+3）
+2026-11-20 80 → 2026-12-19 83（+3）
 
 
 ---

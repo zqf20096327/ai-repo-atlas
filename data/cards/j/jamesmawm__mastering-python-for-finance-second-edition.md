@@ -45,13 +45,13 @@ Packt 出版书籍的代码仓库，提供全书各章节示例源码，内容�
 
 ```mermaid
 xychart-beta
-    title "jamesmawm/mastering-python-for-finance-second-edition 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 471 --> 474
-    line [473, 472, 472]
+    title "jamesmawm/mastering-python-for-finance-second-edition 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 471 --> 473
+    line [472, 472]
 ```
 
-2026-11-19 473 → 2026-12-18 472（-1）
+2026-11-20 472 → 2026-12-19 472（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L27: Use Oh My Blender from any project. Install Git, Node.js 18+ and Python 3.13+, then run **one** of the following bl
 > L91: The table covers **244** After Effects, Resolve and Fusion entries. Of these, **195** use kit calls, **30** describ
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pandluto/oh-my-blender 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 29 --> 35
+    line [30, 34]
+```
+
+2026-12-18 30 → 2026-12-19 34（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e4bb495c85a` · [字段定义](../../DATASET.md)*

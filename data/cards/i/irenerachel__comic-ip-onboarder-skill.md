@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "irenerachel/comic-ip-onboarder-skill 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-12", "2026-12-18"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72, 72]
+    title "irenerachel/comic-ip-onboarder-skill 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-12", "2026-12-19"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 72, 72]
 ```
 
-2026-11-19 69 → 2026-12-18 72（+3）
+2026-11-20 70 → 2026-12-19 72（+2）
 
 
 ---

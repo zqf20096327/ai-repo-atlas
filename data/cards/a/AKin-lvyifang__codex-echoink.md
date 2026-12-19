@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 个人维护 · 中文 README
 
-**Obsidian 笔记 AI Agent 插件：对话笔记、整理知识、可编辑长期记忆**
+**Obsidian 笔记 AI agent 插件：对话笔记、整理知识并保留可编辑记忆**
 
-面向 Obsidian 的 AI Agent 插件：围绕个人知识库问答（回答引用实际使用的笔记来源）、将新资料整理为知识体系并提供体检与修复预览、长期记忆的浏览/修正/置顶/遗忘，以及日志、待办、记账等日常模块。采用多 Agent 团队机制：助手规划分派、角色 Agent 执行、用户审批。笔记默认留在本地 vault；通过自带 API key 或内置模型 AI credits 接入模型。桌面与移动端（Beta）可用，PRO 订阅解锁 PDF 阅读、@Agent、财务等功能。
+以 Obsidian 插件形式安装（社区插件商店或 Releases 手动安装，需 Obsidian 1.11.4+），提供笔记问答（回答引用实际使用的来源）、知识库组织与健康检查、可浏览/修正/遗忘的长期记忆，以及多 agent 团队（助手规划分派、角色 agent 执行、用户确认）。另有日志、待办、财务、英文日记等生活模块。笔记默认留在本地 vault；模型接入方式为自带 API key 或登录使用内置模型（xiaoecho，AI credits 计费）。采用 Free/PRO/Max 分级功能，PRO 需账号。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 知识问答引用实际使用的笔记来源
-- 长期记忆可浏览、修正、置顶、遗忘
-- 多 Agent 团队：助手分派、角色 Agent 执行、用户审批
-- 本地 MCP 服务器让外部 Agent 读取授权的知识与记忆
+- 笔记问答引用实际使用的来源，知识库组织含健康检查与预览修复
+- 长期记忆可浏览、修正、固定、遗忘与恢复
+- 多 agent 团队：助手规划分派，角色 agent 执行，用户确认
+- EchoInk MCP server 可与本地其他 AI 助手共享授权知识与记忆
 
 ## 适用场景
 
-- 在 Obsidian 中直接向自己的笔记提问并获得带出处回答
-- 把新资料增量整理进知识库并做一致性体检
-- 让 Agent 团队按分工执行项目任务并逐项审批
-- 通过 MCP 把笔记与记忆作为上下文供其他 Agent 使用
+- 在 Obsidian 中直接向自己的笔记提问并获得带来源的回答
+- 把新资料增量整理成知识库并做一致性检查
+- 让 agent 团队代为执行任务并在确认后写回笔记
+- 跨多个 AI 助手共享记忆与偏好设置
 
 ## 场景标签
 
-`文档问答` `知识库管理` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`知识库管理` `Agent 记忆` `多智能体` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  An AI agent plugin for Obsidian. Chat with your notes, get answers with sources, keep your knowledge base organized
-> L30: |🤖 **A small AI team**|An assistant plans and delegates, role agents do the work, and you approve the decisions.|
 > L34: Your notes stay in your vault. Bring your own model API key, or use the built-in models with AI credits.
+> L45: 1. **Install.** Open EchoInk in Obsidian, or search `EchoInk` in Community plugins. Requires Obsidian 1.11.4+.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AKin-lvyifang/codex-echoink 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 47 --> 57
-    line [48, 50, 49, 50, 51, 52, 53, 54, 55, 56, 56]
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 47 --> 58
+    line [48, 50, 49, 50, 51, 52, 53, 54, 55, 56, 57]
 ```
 
-2026-11-20 48 → 2026-12-18 56（+8）
+2026-11-20 48 → 2026-12-19 57（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `57c0f9daaff3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7677d9a4cf61` · [字段定义](../../DATASET.md)*

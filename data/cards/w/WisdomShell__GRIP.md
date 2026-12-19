@@ -46,12 +46,12 @@ ACL 2026 Main Conference 论文的官方代码库，发布 GRIP（Generation-gui
 ```mermaid
 xychart-beta
     title "WisdomShell/GRIP 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-19 38 → 2026-12-18 38（+0）
+2026-11-20 38 → 2026-12-19 38（+0）
 
 
 ---

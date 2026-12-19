@@ -44,13 +44,13 @@ Pragmatic AI Labs 出版的《minimal Python》一书的公开源码仓库，按
 
 ```mermaid
 xychart-beta
-    title "paiml/minimal-python 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-18"]
+    title "paiml/minimal-python 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-18", "2026-12-19"]
     y-axis "stars" 72 --> 75
-    line [74, 73, 74]
+    line [74, 73, 74, 74]
 ```
 
-2026-11-25 74 → 2026-12-18 74（+0）
+2026-11-25 74 → 2026-12-19 74（+0）
 
 
 ---

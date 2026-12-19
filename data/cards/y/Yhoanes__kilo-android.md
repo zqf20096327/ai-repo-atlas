@@ -46,12 +46,12 @@ Kilo for Android 是 Kilo Desktop agentic IDE 工作台在 arm64-v8a Android 上
 ```mermaid
 xychart-beta
     title "Yhoanes/kilo-android 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-18"]
+    x-axis ["2026-12-12", "2026-12-19"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-12 4 → 2026-12-18 4（+0）
+2026-12-12 4 → 2026-12-19 4（+0）
 
 
 ---

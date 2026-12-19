@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
 
-**可崩溃恢复的终端/浏览器编码 agent 框架**
+**给开发者提供崩溃后可恢复的持久化编码 agent 运行环境**
 
-以 2,200 行 TypeScript 内核为底的 durable agent harness：会话以 JSONL 追加日志持久化，崩溃或 kill -9 后 `kiso resume` 从已提交前缀继续，未知结果的副作用交由人工确认而非重复执行。内置终端编码 agent 与本地浏览器版 kiso web，支持后台任务、四种审批模式、上下文压缩、项目记忆笔记与 .mjs 扩展（内置 MCP、skills、subagents 等）。要求 Node ≥ 22，仅支持 macOS 与 Linux，不支持 Windows。
+以 2,200 行上限的 TypeScript 内核为底座的持久化 agent 框架：会话以 JSONL 日志追加式存储，崩溃或 kill -9 后可从已提交前缀恢复；支持审批模式链、后台任务、上下文自动压缩（上限 400K）、项目记忆笔记与五种内置扩展（MCP/skills/subagents 等）。在此内核之上提供终端与浏览器（本机 Web 应用）两形态的编码 agent，另以 SDK（kiso-runtime/kiso-core/provider 适配器）供自建 agent。仅支持 macOS/Linux，Node ≥ 22，暂不支持 Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 崩溃后从 durable committed prefix 恢复会话，JSONL 日志可读
-- 终端与浏览器共用同一 agent，会话可在两端交接
-- 内置 MCP、skills、subagents 等五个 .mjs 扩展
-- SDK 形式提供 durable session store、agent factory 与类型化事件流
+- 会话持久化：崩溃或 kill -9 后 kiso resume 从已提交前缀继续
+- 支持多模型接入：DeepSeek/Claude/GPT、ChatGPT 订阅登录、任意 OpenAI 兼容端点
+- 浏览器版 kiso web 支持跨设备接管会话与 Work 之间互发消息
+- 以 SDK 形式暴露会话存储、agent 工厂与类型化事件流供自建 agent
 
 ## 适用场景
 
-- 长任务中途崩溃或合上笔记本后继续编码会话
-- 在 DeepSeek/Claude/GPT 等模型间切换完成终端编码任务
-- 基于内核库自建带持久化与审批机制的 agent
+- 在终端里运行编码任务，崩溃后无损恢复上下文
+- 在手机或浏览器上接管并继续终端里开启的会话
+- 基于 kiso-runtime SDK 自建持久化 agent
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: ### A durable agent harness that picks up where it left off.
 > L21: - **You build agents yourself.** The harness is a library: a durable session store, an agent factory and a typed ev
+> L142: The agent is built on `@vincemakes/kiso-runtime`: a durable, append-only session store, an agent factory and a typ
+> L5: **In your terminal or your browser. Any model you have. A `kill -9` costs you nothing.**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vincemakes/kiso 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-12-04", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-25", "2026-12-04", "2026-12-19"]
     y-axis "stars" 96 --> 100
     line [97, 98, 99, 99]
 ```
 
-2026-11-19 97 → 2026-12-18 99（+2）
+2026-11-20 97 → 2026-12-19 99（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d9e1cb8917d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `64067e8d8639` · [字段定义](../../DATASET.md)*

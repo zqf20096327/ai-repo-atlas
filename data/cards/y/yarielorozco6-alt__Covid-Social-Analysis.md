@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yarielorozco6-alt/Covid-Social-Analysis 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    x-axis ["2026-12-17", "2026-12-19"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-17 19 → 2026-12-18 19（+0）
+2026-12-17 19 → 2026-12-19 19（+0）
 
 
 ---

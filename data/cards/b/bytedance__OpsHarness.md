@@ -41,6 +41,18 @@ OpsHarness 为通用编码 agent（Codex/Claude Code）提供 SRE 排查微服�
 > L7: OpsHarness equips general-purpose coding agents with the system knowledge, diagnostic tools and workflows an SRE use
 > L28: - **Claude Code** — run `claude --plugin-dir .`. Use `/ops-harness:setup` for `$setup` and the same prefix for othe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bytedance/OpsHarness 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-18 13 → 2026-12-19 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e8c6634fa4d8` · [字段定义](../../DATASET.md)*

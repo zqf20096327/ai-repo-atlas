@@ -45,13 +45,13 @@ FedRAG 是由 Vector Institute 维护的开源框架，用于在集中式或联�
 
 ```mermaid
 xychart-beta
-    title "VectorInstitute/fed-rag 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-06", "2026-12-18"]
-    y-axis "stars" 148 --> 152
-    line [151, 150, 149, 149]
+    title "VectorInstitute/fed-rag 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-06", "2026-12-19"]
+    y-axis "stars" 148 --> 151
+    line [150, 149, 149]
 ```
 
-2026-11-19 151 → 2026-12-18 149（-2）
+2026-11-20 150 → 2026-12-19 149（-1）
 
 
 ---

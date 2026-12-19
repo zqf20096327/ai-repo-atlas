@@ -42,13 +42,13 @@ Emgu TF 是 Google TensorFlow 库的跨平台 .Net 封装，使 TensorFlow 函�
 
 ```mermaid
 xychart-beta
-    title "emgucv/emgutf 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "emgucv/emgutf 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 219 --> 222
-    line [221, 220]
+    line [221, 220, 220]
 ```
 
-2026-11-19 221 → 2026-12-18 220（-1）
+2026-11-20 221 → 2026-12-19 220（-1）
 
 
 ---

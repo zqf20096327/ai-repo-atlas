@@ -42,6 +42,18 @@ Electron 桌面应用（macOS/Windows），把多个智能体（Claude、GPT、G
 > L38: VibeBoss 最早是给产品经理做的，现在更像一个个人办公助手：写方案、做 Demo、跟进飞书里的事、整理资料，都可以交给它。全程不用碰命令行，也不用记每家智能体的参数，开发者才用得到的设置都收起来了。
 > L140: 2. **登录智能体**：在设置里登录 Claude、Codex、Antigravity，用的都是你自己的账号。Claude Code 和 Codex 的命令行工具要先装在本机，Antigravity 由 VibeBoss 自动
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AKin-lvyifang/vibeboss 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 44 --> 49
+    line [45, 48]
+```
+
+2026-12-18 45 → 2026-12-19 48（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5422e384e468` · [字段定义](../../DATASET.md)*

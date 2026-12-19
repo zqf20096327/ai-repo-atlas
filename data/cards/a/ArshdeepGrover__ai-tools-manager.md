@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArshdeepGrover/ai-tools-manager 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 41 --> 44
-    line [43, 42, 42]
+    title "ArshdeepGrover/ai-tools-manager 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-19 43 → 2026-12-18 42（-1）
+2026-11-20 42 → 2026-12-19 42（+0）
 
 
 ---

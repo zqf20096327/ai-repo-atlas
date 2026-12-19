@@ -42,6 +42,18 @@
 > L89: - **让主 agent 直接操作浏览器** —— 内置 `browser_agent`，主 agent 可驱动本机 Chrome/Edge 完成导航、点击、输入、拖动、滚动与多标签页管理；面向**纯文本 LLM**（无需多模态 
 > L186: > A **local multi-agent workbench** built on the LangGraph General-Use Multi-Agent Framework: Supervisor–Worker or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ColtM1873/multi-agent-studio 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `54beddaddf01` · [字段定义](../../DATASET.md)*

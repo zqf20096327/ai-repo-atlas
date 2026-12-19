@@ -2,9 +2,9 @@
 
 ⭐ 156 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
 
-**给实时音频应用加载运行 NAM 等神经网络放大器模型的 C++ 库**
+**给实时音频应用加载运行神经音箱建模的 C++ 库**
 
-面向实时音频应用的 C++ 库，用于加载和运行神经网络机器学习模型（如吉他放大器 captures/profiles）。内部实现针对 NAM WaveNet 与 LSTM 的多种静态架构做了优化，不支持的架构回退到动态实现或 NAM Core / RTNeural 库；支持模型质量缩放、过采样率适配、输入输出电平校准与元数据读取。通过 CMake 从源码构建，编译优化与目标 CPU 向量化由使用者自行配置。
+NeuralAudio 是一个 C++ 库，用于在实时音频应用中加载和运行神经网络音频模型，重点支持 Neural Amp Modeler（NAM）的 WaveNet 与 LSTM 架构（A1/A2），以及 RTNeural keras 模型（LSTM、GRU）。提供模型加载器 API、缓冲区上限设置、输入输出电平校准、质量缩放、过采样与元数据读取等接口；不被内部静态实现支持的模型回退到动态实现或 NAM Core/RTNeural。性能依赖使用者自行配置编译优化参数，通过 CMake 从源码构建。面向需要在音频应用中集成 NAM 类模型的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 NAM WaveNet（A1/A2 多架构）与 LSTM 模型的加载与实时处理
-- 不支持的架构回退到动态实现或 NAM Core / RTNeural
-- 模型质量缩放因子可在性能与质量之间调整
-- 提供输入/输出电平校准与过采样率适配接口
+- 支持 NAM WaveNet/LSTM（A1/A2）与 RTNeural keras 模型，多级回退加载策略
+- 质量缩放因子可在性能与音质间调整（0.0-1.0）
+- WaveNet 过采样支持外部采样率为模型采样率偶数倍
+- 提供 ModelTest 等性能/精度测试工具（BUILD_UTILS）
 
 ## 适用场景
 
-- 在实时音频应用中加载吉他放大器捕获模型
-- 按目标 CPU 架构优化运行 NAM WaveNet/LSTM 模型
-- 在性能受限设备上通过质量缩放调整模型开销
+- 在实时音频应用中加载 NAM 吉他音箱模型
+- 按目标 CPU 架构优化神经网络音频模型的运行性能
+- 读取模型元数据与感受野大小做应用层处理
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L3: NeuralAudio is a C++ library designed to make it easy to use neural network machine learning models (ie: guitar ampl
 > L13: - Neural Amp Modeler (NAM) WaveNet and LSTM models, A1 and A2 support
-> L41: model->Process(pointerToFloatInputData, pointerToFloatOutputData, int numSamples);
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mikeoliphant/NeuralAudio 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 150 --> 156
-    line [151, 152, 153, 152, 153, 155, 155]
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 150 --> 157
+    line [151, 152, 153, 152, 153, 155, 156]
 ```
 
-2026-11-19 151 → 2026-12-18 155（+4）
+2026-11-20 151 → 2026-12-19 156（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8ae85ef33885` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c242d9a7015f` · [字段定义](../../DATASET.md)*

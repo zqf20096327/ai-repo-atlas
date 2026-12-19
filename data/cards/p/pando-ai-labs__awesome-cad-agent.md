@@ -41,6 +41,18 @@
 > L3:  The definitive map of AI agents, funded startups, MCP servers, benchmarks, commercial EDA/CAD tools, and research
 > L25: Most "awesome CAD" lists are either static paper dumps or mechanical-only toy demos. Real hardware engineering brea
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pando-ai-labs/awesome-cad-agent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-18 8 → 2026-12-19 9（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e071ed5a368c` · [字段定义](../../DATASET.md)*

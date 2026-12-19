@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "scottmartinanderson/clearfront 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-25", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15]
+    title "scottmartinanderson/clearfront 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-25", "2026-12-16", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-19 12 → 2026-12-18 15（+3）
+2026-11-20 12 → 2026-12-19 16（+4）
 
 
 ---

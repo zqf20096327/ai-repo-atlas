@@ -38,6 +38,18 @@
 > L5: A collection of abliterated (refusal-removed) language models, served as an uncensored API.
 > L18: - OpenAI-compatible `chat/completions` endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sannyuntwin/open-source-llm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 19
+    line [8, 18]
+```
+
+2026-12-18 8 → 2026-12-19 18（+10）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6fb830d2b735` · [字段定义](../../DATASET.md)*

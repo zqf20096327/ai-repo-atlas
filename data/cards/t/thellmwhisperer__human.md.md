@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thellmwhisperer/human.md 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-12-18"]
-    y-axis "stars" 21 --> 26
-    line [22, 24, 25, 25]
+    title "thellmwhisperer/human.md 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-11-23", "2026-12-19"]
+    y-axis "stars" 23 --> 26
+    line [24, 25, 25]
 ```
 
-2026-11-19 22 → 2026-12-18 25（+3）
+2026-11-20 24 → 2026-12-19 25（+1）
 
 
 ---

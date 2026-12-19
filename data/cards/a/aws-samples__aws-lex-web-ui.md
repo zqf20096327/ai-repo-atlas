@@ -45,13 +45,13 @@ Amazon Lex 的示例聊天界面：提供可直接集成到网站的聊天 UI �
 
 ```mermaid
 xychart-beta
-    title "aws-samples/aws-lex-web-ui 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "aws-samples/aws-lex-web-ui 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 815 --> 818
-    line [816, 817]
+    line [816, 817, 817]
 ```
 
-2026-11-19 816 → 2026-12-18 817（+1）
+2026-11-20 816 → 2026-12-19 817（+1）
 
 
 ---

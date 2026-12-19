@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**自托管的 Claude Code 常驻 Agent 插件，可定制可多用户**
+**本地自托管的常驻 Claude Code 代理插件，供个人或团队使用**
 
-hermitd 是以 Claude Code 插件形式分发的常驻 Agent 运行环境：在用户自己的机器和 Claude 订阅上运行，无独立包装层，可继续使用 Claude Code 的会话、插件、Artifacts 与 evals。提供持续性状态与看门狗恢复、心跳/例程/监视等主动工作机制，接入 Discord、Telegram、iMessage 等聊天渠道，并支持自管浏览器、技能/MCP/hooks 扩展与 Docker 部署。安装支持插件市场、bootstrap 脚本与 Docker Compose。
+以 Claude Code 插件形式部署在自有机器上的常驻 agent：复用用户的 Claude 订阅或 API key，无需新包装层。可自定义提示词、容器、skills、hooks、MCP 服务器与 mods，提供心跳/routines/watches 的主动式任务、watchdog 会话恢复、聊天渠道接入（Discord/Telegram/iMessage 等）、专属 agent-browser、任务仪表盘与用量控制。支持 Linux/macOS/WSL2，本机或 Docker 运行，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ hermitd 是以 Claude Code 插件形式分发的常驻 Agent 运行环境：在�
 
 ## 能力要点
 
-- 作为 Claude Code 插件运行，复用其会话、插件、Artifacts 与 evals
-- 心跳、例程、监视实现主动式任务，Monitor 与 prechecks 可在模型外运行
-- 多用户聊天渠道接入与聊天级权限、审批策略
-- 自管 agent-browser，重复查询可保存为可重放流程
+- 作为 Claude Code 插件直接运行，无新 wrapper 或独立 agent loop
+- 心跳、routines、watches 实现主动式与定时任务，Monitor 使部分检查不消耗模型 token
+- 多用户多渠道接入，含权限与审批策略、聊天级权限隔离
+- 自带 agent-browser，重复查询可保存为可重放的浏览器流程
 
 ## 适用场景
 
-- 在团队聊天渠道中部署常驻助手分配与跟踪任务
-- 把定时例程、页面监视和提醒交给本地 Agent 执行
-- 从 OpenClaw/Hermes 等其他 Agent 迁移配置与插件
+- 在自有机器上运行常驻 agent 处理定时与被动任务
+- 让团队成员通过聊天渠道向 agent 派活并接收结果
+- 通过 skills、hooks、MCP 定制属于自己的 Claude Code agent
+- 用 evals 评估自己 agent 的行为表现
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ hermitd 是以 Claude Code 插件形式分发的常驻 Agent 运行环境：在�
 
 ## 证据(README 行号)
 
+> L2:  Claude Code Plugin
 > L8: # Always-on Claude Code agent, local, fully customizable.
-> L12: Make it yours: change its prompt and container, add skills, routines, hooks, MCP servers and mods, and build your o
-> L18: **It's Claude Code.** No new harness, no wrapper. Continue the same session in your terminal or the Claude app via 
+> L10: Run it on your own machine and your **Claude subscription**, for **you** or **your team**.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gtapps/hermitd 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-19"]
     y-axis "stars" 84 --> 89
     line [85, 86, 87, 88, 88]
 ```
 
-2026-11-19 85 → 2026-12-18 88（+3）
+2026-11-20 85 → 2026-12-19 88（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cfcc3ed35f2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b0ab5725e1ca` · [字段定义](../../DATASET.md)*

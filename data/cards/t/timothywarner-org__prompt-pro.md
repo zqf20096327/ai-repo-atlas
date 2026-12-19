@@ -44,12 +44,12 @@ O'Reilly Live Learning 课程 "How to Prompt Like a Pro" 的配套仓库，讲�
 ```mermaid
 xychart-beta
     title "timothywarner-org/prompt-pro 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-19 50 → 2026-12-18 50（+0）
+2026-11-20 50 → 2026-12-19 51（+1）
 
 
 ---

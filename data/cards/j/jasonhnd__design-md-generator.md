@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jasonhnd/design-md-generator 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-12", "2026-12-18"]
+    title "jasonhnd/design-md-generator 星数(近 4 点)"
+    x-axis ["2026-11-20", "2026-12-12", "2026-12-18", "2026-12-19"]
     y-axis "stars" 17 --> 22
-    line [18, 19, 21]
+    line [18, 19, 21, 21]
 ```
 
-2026-11-19 18 → 2026-12-18 21（+3）
+2026-11-20 18 → 2026-12-19 21（+3）
 
 
 ---

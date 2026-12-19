@@ -41,6 +41,18 @@
 > L8: 对于每天都在使用 **ChatGPT、Claude、Gemini、Midjourney、AWS、Shopify、Facebook Ads** 的个人用户与跨境团队而言，美元走强意味着每笔海外账单的实际折算成本都在上升。如果还使用传统
 > L13: 直接通过 **USDT（TRON / TRC20 网络）** 向 **CoreGold「我的钱包」** 充值，开出以美元计价的美国发行虚拟卡，专门用于承接全球美元 SaaS 与 AI 账单。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 19
+    line [10, 18]
+```
+
+2026-12-18 10 → 2026-12-19 18（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8ae026b640ee` · [字段定义](../../DATASET.md)*

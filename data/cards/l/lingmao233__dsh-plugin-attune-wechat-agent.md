@@ -47,12 +47,12 @@ Attune（原名 Weave）是一个 cordis 插件，挂载在 DeepSeek Harness 桌
 ```mermaid
 xychart-beta
     title "lingmao233/dsh-plugin-attune-wechat-agent 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-18"]
+    x-axis ["2026-11-19", "2026-12-19"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-18 3 → 2026-12-18 3（+0）
+2026-11-19 3 → 2026-12-19 3（+0）
 
 
 ---

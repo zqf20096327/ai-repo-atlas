@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Extremesarova/data-science-resources 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 170 --> 172
     line [171, 171]
 ```
 
-2026-11-19 171 → 2026-12-18 171（+0）
+2026-11-20 171 → 2026-12-19 171（+0）
 
 
 ---

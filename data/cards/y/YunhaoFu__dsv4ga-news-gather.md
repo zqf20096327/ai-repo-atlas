@@ -39,6 +39,18 @@
 > L3: > **DeepSeek V4 正式版/灰度测试** 哔哩哔哩视频信息汇集
 > L5: `📹 灰测视频 167`　`👤 UP主 49`　`🔗 共享链接 65`　`📦 下载链接 32`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YunhaoFu/dsv4ga-news-gather 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-18 42 → 2026-12-19 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9e9e2ca4c704` · [字段定义](../../DATASET.md)*

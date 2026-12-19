@@ -39,6 +39,18 @@
 > L11: `Rust-3D-CAD-MCP-Server` is a lightweight, high-performance 3D modeling CLI server written in Rust. It is specifica
 > L16: - **AI-Ready Architecture:** Tailored to work as an MCP (Model Context Protocol) server, allowing LLMs and AI assis
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArcticCassowary/Rust-3D-CAD-MCP-Server 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 98 --> 102
+    line [99, 101]
+```
+
+2026-12-18 99 → 2026-12-19 101（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7373596cd81e` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Silicon Labs 维护的嵌入式机器学习应用集合，按用例类别组织�
 ```mermaid
 xychart-beta
     title "SiliconLabsSoftware/machine_learning_applications 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-19 13 → 2026-12-18 13（+0）
+2026-11-20 13 → 2026-12-19 12（-1）
 
 
 ---

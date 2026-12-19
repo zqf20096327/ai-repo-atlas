@@ -44,13 +44,13 @@ sklearn-porter 读取已训练的 scikit-learn 估计器与变换器，将其转
 
 ```mermaid
 xychart-beta
-    title "nok/sklearn-porter 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 1302 --> 1305
-    line [1304, 1303, 1303]
+    title "nok/sklearn-porter 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 1302 --> 1304
+    line [1303, 1303]
 ```
 
-2026-11-19 1,304 → 2026-12-18 1,303（-1）
+2026-11-20 1,303 → 2026-12-19 1,303（+0）
 
 
 ---

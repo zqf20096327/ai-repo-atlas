@@ -42,6 +42,18 @@
 > L55: ### 🤖 4 智能体编辑部接力
 > L90: 2. **接上你的模型**：进入「⚙️ 模型连接」，支持 DeepSeek、Claude、OpenAI、通义千问、硅基流动或零费用本机 **Ollama**，自动拉取模型列表、测试通过即可开写。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "z19910928-afk/MoyuAINovelCreation 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-18 10 → 2026-12-19 12（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d9553f339931` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L9: > scan-to-bind a WeChat bot, forward messages to your Muse agent,
 > L121: daemon 版可接任意 OpenAI 兼容接口。一个微信 bot 只能有一个长轮询驱动，两版不要同时跑。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "firstdreamlh/wechat-ilink-muse-kit 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-18 6 → 2026-12-19 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8fddca97372d` · [字段定义](../../DATASET.md)*

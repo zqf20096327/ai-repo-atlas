@@ -45,12 +45,12 @@ Tameru 提供确定性的、查询感知的上下文压缩：将日志、diff、
 ```mermaid
 xychart-beta
     title "0xWhiteMage/tameru-compaction-system 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-18"]
+    x-axis ["2026-12-14", "2026-12-19"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-18 10（+0）
+2026-12-14 10 → 2026-12-19 10（+0）
 
 
 ---

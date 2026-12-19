@@ -40,6 +40,18 @@
 > L10: AI voice platforms usually charge both a **monthly membership** and **extra character/credit packs** when you hit y
 > L19: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 13
+    line [4, 12]
+```
+
+2026-12-18 4 → 2026-12-19 12（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5eae0c958699` · [字段定义](../../DATASET.md)*

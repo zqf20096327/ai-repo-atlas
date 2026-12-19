@@ -1,10 +1,10 @@
 # aw3703/batchin-public
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 组织维护 · 中文 README
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 组织维护
 
-**面向 agent 开发者的可验证开源模型 API 网关**
+**面向开发者的可验证模型 API 网关，统一 OpenAI/Anthropic 协议接入开源模型**
 
-BatchIn 是一个以开源前沿模型为主的 USD 计费 API 网关，同时兼容 OpenAI（/v1/chat/completions、/v1/responses）与 Anthropic（/v1/messages）双协议，供使用 Claude Code、Cursor 等 coding agent 的开发者通过改 BASE_URL 方式接入。每次计费执行生成 Ed25519 签名的 VaaS 回执，可经网页或 vaas-sdk 离线验证；另含 AltData 物理世界基准（v0.2-dev 预览）。monorepo 提供 TS/Python SDK、Vercel AI SDK provider、MCP server、CLI 与回执验证包，Apache-2.0 许可。
+BatchIn 是一个 USD 计费的模型 API 网关，提供 OpenAI（/v1/chat/completions、/v1/responses）与 Anthropic（/v1/messages）双协议兼容接口，聚合 Kimi、DeepSeek、Qwen、GLM、MiniMax 等开源模型目录。用户通过设置 ANTHROPIC_BASE_URL 或 OPENAI_BASE_URL 指向其端点接入，无需改写 SDK。每次计费执行生成 Ed25519 签名的 VaaS 执行凭据，可离线验证；附带物理世界基准评测样例与 TS/Python SDK、MCP Server、CLI 等包。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@ BatchIn 是一个以开源前沿模型为主的 USD 计费 API 网关，同时�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 双协议兼容，改环境变量即可接入，无需改 SDK
-- 每次计费执行生成 Ed25519 签名的 VaaS 执行回执，可离线验证
-- monorepo 提供 TS/Python SDK、Vercel AI SDK provider、MCP server 与 CLI
-- AltData 物理世界基准套件用于检测静默量化与模型降级
+- OpenAI 与 Anthropic 双协议兼容 API，改环境变量即可接入
+- 每次计费执行生成 Ed25519 签名的 VaaS 执行凭据，支持离线验证
+- 开源模型目录（Kimi/DeepSeek/Qwen/GLM/MiniMax 等）含上下文与 USD 定价表
+- monorepo 内含 TS/Python SDK、Vercel AI SDK Provider、MCP Server、CLI 与 VaaS 验证 SDK
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等 agent 工具换一个统一计费的模型网关
-- 需要为每次模型调用获取可验证签名的执行回执
-- 通过一套 API 同时访问多家开源前沿模型
+- 让 Claude Code/Cursor 等编码 agent 通过单一网关调用多个开源模型
+- 为需要可验证执行凭据的计费/审计场景提供 VaaS 接入
+- 本地运行物理世界基准评测样例对比不同后端模型
 
 ## 场景标签
 
-`模型网关` `模型评测` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L11: ### Verifiable Open-Source Model Gateway · OpenAI & Anthropic Dual-Protocol API · VaaS Execution Receipts
 > L22: Coding agents (**Claude Code**, **Cline**, **Roo Code**, **Cursor**, **OpenHands**) burn millions of tokens on long
-> L26: - **Verifiable AI as a Service (VaaS)**: Every billable execution emits a cryptographically signed **RFC 8032 Ed255
-> L75: |Vercel AI SDK Provider|`packages/ai-sdk`|Drop-in provider for Vercel AI SDK|
+> L25: - **Drop-In Claude Code & Agent Harnesses**: Point `ANTHROPIC_BASE_URL` or `OPENAI_BASE_URL` to `api.batchin.tech`—
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aw3703/batchin-public 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-16", "2026-12-19"]
     y-axis "stars" 80 --> 90
     line [89, 81, 81]
 ```
 
-2026-11-19 89 → 2026-12-18 81（-8）
+2026-11-20 89 → 2026-12-19 81（-8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8a1597a0262f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f8ef5ceb647d` · [字段定义](../../DATASET.md)*

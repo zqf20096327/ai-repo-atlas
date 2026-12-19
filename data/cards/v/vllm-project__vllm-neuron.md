@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vllm-project/vllm-neuron) · 组织维护
 
-**在 AWS Trainium/Inferentia 硬件上运行 vLLM 的后端插件**
+**vLLM 的 AWS Neuron 硬件插件：在 Trainium/Inferentia 上提供 LLM 推理服务**
 
-vLLM 官方组织下的社区维护硬件插件，通过为 vLLM 扩展 Neuron 后端，使其在 AWS Trainium/Inferentia 实例上以相同的 vLLM API 与配置提供 LLM 推理服务。从源码 pip 安装并同时装入 Neuron SDK；提供连续批处理、OpenAI 兼容 API、多种并行策略、FP8/MXFP4 量化、推测解码（EAGLE3/MTP）与多模态输入，支持模型经端到端正确性与性能测试验证，版本号跟随所适配的 vLLM 版本。面向在 AWS Neuron 硬件上部署推理服务的工程师。
+vLLM 的 Neuron 后端插件，为 AWS Trainium/Inferentia 实例上的大模型推理服务扩展 vLLM，提供与 vLLM 相同的 API 与配置体系。支持连续批处理、OpenAI 兼容 API、张量/序列/数据并行、Paged KV cache、前缀缓存、结构化输出、工具调用、LoRA 适配器、多模态输入（图像/视频/音频）、EAGLE3/MTP 投机解码及 BF16/FP8/MXFP4 量化。模型实现直接位于插件内，0.21.0+ 版本不再依赖 NxD Inference；0.5.x 版本处于维护状态。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ vLLM 官方组织下的社区维护硬件插件，通过为 vLLM 扩展 Neuron �
 
 ## 能力要点
 
-- 为 vLLM 提供 Neuron 后端，沿用相同 vLLM API 与配置
-- 支持张量/序列/数据/专家等多种并行策略与 FP8、MXFP4 量化
-- 支持推测解码（EAGLE3、MTP）、LoRA 适配器与结构化输出
-- 测试模型清单（Llama 3、GPT-OSS、Qwen3 系列）含正确性与性能验证
+- 扩展 vLLM 增加 Neuron 后端，提供相同的 vLLM API 与配置
+- 支持 OpenAI 兼容 API、结构化输出、工具调用与多模态输入
+- 支持张量/序列/数据/专家并行与 Paged KV cache、前缀缓存
+- 提供已验证模型清单（Llama 3、GPT-OSS、Qwen3 系列等）与兼容矩阵
 
 ## 适用场景
 
-- 在 AWS Trainium/Inferentia 实例上部署大模型推理服务
-- 复用现有 vLLM OpenAI 兼容 API 迁移到 Neuron 硬件
-- 按官方 model-recipes 查找经测试的模型部署配置
+- 在 AWS Trainium 实例上部署开源大模型推理服务
+- 将已有 vLLM 服务迁移到 Neuron 硬件后端
+- 需要 OpenAI 兼容 API 的多模态与音频模型服务
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ vLLM 官方组织下的社区维护硬件插件，通过为 vLLM 扩展 Neuron �
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-neuron 星数(近 9 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19"]
     y-axis "stars" 67 --> 77
     line [68, 69, 70, 71, 72, 73, 75, 76, 76]
 ```
 
-2026-11-19 68 → 2026-12-18 76（+8）
+2026-11-20 68 → 2026-12-19 76（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `20ab310fdad5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9ca1d41f9538` · [字段定义](../../DATASET.md)*

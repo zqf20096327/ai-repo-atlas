@@ -2,9 +2,9 @@
 
 ⭐ 178 · Python · 推送 2026-12-18 · [GitHub](https://github.com/ljxpython/ai-agent-platform) · [官网](https://www.bilibili.com/video/BV1hFW36LEDv/) · 个人维护 · 中文 README
 
-**给企业团队的开箱即用 AI Agent 平台二次开发底座**
+**企业二次开发用的 AI Agent 平台底座（LangGraph 生态）**
 
-基于 LangGraph/LangChain 生态的 AI Agent 平台工程底座，定位为可直接二次开发、搭建企业私有 Agent 平台的模板。控制面提供认证鉴权、双层 RBAC、多租户隔离、模型 Catalog 与预算熔断；运行面以 LangGraph 状态机驱动 Agent，内置上下文防爆、Token 预算停机、Docker 沙箱、HITL 审批与状态持久化；另含 LightRAG 知识中台、MLflow/Langfuse 可观测与独立评测模块。技术栈 FastAPI + Vue 3 + PostgreSQL + Redis。README 未含安装步骤细节（快速开始为目录链接）。
+基于 LangGraph/LangChain 生态二次开发的企业 AI Agent 平台工程底座，分为平台控制面（FastAPI：认证鉴权、双层 RBAC、多租户隔离、审计、模型 Catalog、AI 网关预算熔断）与 Agent 运行时（LangGraph 图编排、MCP 工具装配、状态持久化）两层，通过 60 秒委托 JWT 通信。附带 Vue 3 管理控制台、独立评测中台（DeepEval 裁判与 Head-to-Head 打擂）、LightRAG 知识中台、MLflow/Langfuse 可观测栈与 Docker 沙箱工作区。内置教学、生产级调研、运维排障与评测出题/诊断等智能体及 20+ Skills。面向需要搭建私有 Agent 平台的企业开发者，供其作为模板进行二次开发。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 平台治理与 Agent 运行时解耦，60 秒 Delegation JWT 受管通信
-- 内置多类 Agent：教学 demo、DeerFlow 生产级、运维排障助手、评测双专家
-- 上下文防爆体系：Spill-to-Disk、历史工具折叠、Head+Tail 截断
-- AI 网关 USD 预算控制与逐调用记账熔断
+- 平台治理与 Agent 运行时解耦，经 Delegation JWT 通信
+- 上下文防爆体系：溢出落盘、历史折叠、Token 预算软停机
+- 独立评测中台：题库、多图并发打擂、DeepEval 裁判与防偏见
+- AI 网关按日/周/月 USD 预算配置与逐调用记账熔断
 
 ## 适用场景
 
-- 企业搭建自有垂直业务的 Agent 平台
-- 需要多租户权限与审计的 Agent 落地
-- 对 Agent 运行做评测、归因与可观测监控
+- 拉取仓库作为模板快速搭建企业私有 Agent 平台
+- 对自研 Agent 图做多轮评测、打擂与失败归因
+- 统一管理多模型调用的预算、限流与链路排障
 
 ## 场景标签
 
-`Agent 框架` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`Agent 框架` `多智能体` `模型评测` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L37: 本项目为解决这一痛点而生，提供一个**可直接用于二次开发、快速搭建企业私有 AI Agent 平台**的工程底座：
-> L40: - **拥抱主流开源生态，不造封闭轮子**：全面基于 `LangGraph / LangChain` 系列生态设计，深度吸收 `open-swe`、`deepagents` 与 `deer-flow` 的工程思想，原生支持复杂图编
 > L52: |**Runtime Service**|`apps/runtime-service`|**Agent 执行引擎**：LangGraph 图注册、工具与 MCP 装配、会话调度、六大防爆中间件、评测双专家（出题/诊断）、KV Ca
 
 ## 星数曲线
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "ljxpython/ai-agent-platform 星数(近 12 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18"]
-    y-axis "stars" 154 --> 180
-    line [156, 158, 159, 164, 166, 169, 170, 172, 174, 175, 176, 178]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 156 --> 180
+    line [158, 159, 164, 166, 169, 170, 172, 174, 175, 176, 178, 178]
 ```
 
-2026-11-19 156 → 2026-12-18 178（+22）
+2026-11-20 158 → 2026-12-19 178（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e864d0ceb3ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb0ec4022086` · [字段定义](../../DATASET.md)*

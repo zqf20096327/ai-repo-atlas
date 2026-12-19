@@ -1,10 +1,10 @@
 # kydlikebtc/awesome-jev
 
-⭐ 126 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
+⭐ 126 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护
 
-**基于 Jev 决策模型的产品发布榜与用例目录（1,583 条）**
+**基于 Jev 决策模型的产品发布榜与用例目录，附引用核验**
 
-本仓库是一个发布板叠加目录：每周由开发者提交基于 TypeSafe AI 决策模型 Jev 构建的产品，社区在 Discussions 中投票排名；底层的 Jev Decision Atlas 按决策模式组织公开用例索引，每条记录标注来源、调用点引用与限制说明。仓库明确声明非 Jev 官方产品、不隶属 TypeSafe AI，排名只是票数统计；保存的是链接与证据记录，运行时与性能未经独立测试。提供 JSON 数据、MCP 服务器的 launch_board 与 top_launches 工具，以及自托管发布板的方式。
+本仓库是一个发布榜叠加目录的结构：每周由制作者提交基于 Jev（TypeSafe AI 的决策模型）构建的产品，社区在 Discussions 中投票排出名次；目录（Jev Decision Atlas）按决策模式组织公开的 Jev 用例索引。每条记录标注来源与调用点引用，区分'人工读过代码'与'仅文本信号'两类计数，并声明不构成运行时或性能背书；本仓库与 TypeSafe AI 无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每周发布投票板： maker 提交、thumb-up 投票、周日 UTC 截止排名
-- Jev Decision Atlas：按决策模式组织的公开用例索引，附调用点引用记录
-- 记录人工阅读代码与仅文本信号两类证据计数，二者不相加
-- 提供 JSON 数据接口与 MCP 服务器工具（launch_board / top_launches）
+- 1,597 条产品记录、1,743 条调用点引用记录
+- 每周发布榜：提交、点赞投票、周一出排名，投票与证据分开计数
+- 按决策模式组织的 Jev 用例目录（Jev Decision Atlas）
+- 提供 JSON 数据、MCP 服务器工具与自托管榜单说明
 
 ## 适用场景
 
-- 查找基于 Jev 决策模型的真实调用案例与代码引用
-- 为自己的 Jev 项目参与每周发布并获取社区投票
-- 在 GitHub Pages 上自托管同款发布板
+- 发布我基于 Jev 构建的产品并参与每周投票
+- 按决策模式查找 Jev 的公开用例和示例项目
+- 在集成 Jev 前查看带来源引用的记录与已知局限
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L140: - **This repo** is a launch board over a catalogue. The board above: products built on Jev, launched by their make
 > L144: > Not the product, not an SDK, not affiliated with TypeSafe AI, and not a recommendation. Inclusion is a source re
+> L3:  awesome-jev — Jev Launches: 1,597 products built on Jev by 1,399 makers, with 1,743 call-site citation records. Cou
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kydlikebtc/awesome-jev 星数(近 8 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18"]
+    title "kydlikebtc/awesome-jev 星数(近 9 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 79 --> 652
-    line [603, 605, 463, 464, 465, 466, 456, 126]
+    line [603, 605, 463, 464, 465, 466, 456, 126, 126]
 ```
 
-2026-11-19 603 → 2026-12-18 126（-477）
+2026-11-20 603 → 2026-12-19 126（-477）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a0c8bc56c369` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5af50c225520` · [字段定义](../../DATASET.md)*

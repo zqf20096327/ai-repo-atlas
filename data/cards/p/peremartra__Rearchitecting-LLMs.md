@@ -2,9 +2,9 @@
 
 ⭐ 85 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/peremartra/Rearchitecting-LLMs) · [官网](https://hubs.la/Q040tvsK0) · 个人维护
 
-**LLM 结构化优化书籍官方代码：让 AI 工程师学习剪枝蒸馏**
+**LLM 结构化优化教程书配套代码：剪枝/蒸馏/量化实践**
 
-Manning 图书《Rearchitecting LLMs》的官方笔记本仓库，提供将大型预训练模型转化为高效小型模型（SLM）的结构化技术实践：深度/宽度剪枝、知识蒸馏、LoRA/DoRA 微调与量化、注意力优化、MoE 动态路由及偏差感知的 Fair Pruning。13 章配套 hands-on lab，多数笔记本可在免费 Colab T4 上运行，其余在章节 README 标注所需 GPU；另提供 NotebookLM 伴随空间与基于 GitHub Discussions 的课程/读书会实验流程。内容为书籍的教学代码，最佳体验需配合原书。
+Manning 图书《Rearchitecting LLMs》官方代码仓库，包含 13 章配套 Jupyter notebook，覆盖深度/宽度剪枝、知识蒸馏恢复、LoRA/DoRA 微调与量化、注意力优化、MoE 动态路由、神经元级偏差剪枝（Fair Pruning）等内容。面向需要理解 LLM 内部结构并优化模型的 AI 从业者；多数 notebook 可在免费 Colab T4 上运行，部分需 L4/A100，也支持在 Apple Silicon Mac 上经 MPS 本地运行，并提供面向课程/读书会的 GitHub Discussions 实验室流程。最佳使用体验需配合书籍本体。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Manning 图书《Rearchitecting LLMs》的官方笔记本仓库，提供将大�
 
 ## 能力要点
 
-- 13 章笔记本覆盖剪枝、蒸馏、微调、量化、注意力优化与 MoE
-- 多数实验可在免费 Colab T4 运行，需要更强 GPU 的章节有标注
-- 支持 Apple Silicon（MPS）本地运行，含 M1/M2 训练问题的规避方案
-- 提供 NotebookLM 对话式伴随空间与课程教学 fork 工作流
+- 13 章 notebook 覆盖深度/宽度剪枝、蒸馏恢复、LoRA/DoRA 与量化
+- Fair Pruning：神经元级偏差感知剪枝（原始方法论）
+- 设备自适应代码：CUDA→MPS→CPU 顺序选择，经 torch.accelerator API
+- 提供课程/读书会 fork 与 Discussion 实验室 seeding 工作流
 
 ## 适用场景
 
-- 系统学习把大模型剪枝蒸馏成领域专用小模型
-- 在课程或读书会中组织 hands-on 优化实验
-- 在免费 Colab 或 Mac 上复现模型优化流程
+- 学习将大型预训练模型压缩为专用小型模型
+- 对 Llama/Gemma/Qwen 做结构剪枝后用蒸馏恢复能力
+- 在教学场景组织学生完成剪枝/蒸馏实验并互评结果
+- 用领域数据微调替代生产中的 agent API 调用
 
 ## 场景标签
 
@@ -39,20 +40,20 @@ Manning 图书《Rearchitecting LLMs》的官方笔记本仓库，提供将大�
 
 > L16: *This is the official repository for the book [Rearchitecting LLMs - Structural techniques for efficient models](
 > L21: The book teaches **optimization techniques** for transforming large pre-trained models into efficient Small Languag
-> L23: Beyond these foundational techniques, the book introduces **original methodologies** like Fair Pruning (bias-aware 
+> L43: |✅|4 · Building smaller and faster LLMs with depth pruning|Block removal, caputure block importance with python hoo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "peremartra/Rearchitecting-LLMs 星数(近 8 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-18"]
+    title "peremartra/Rearchitecting-LLMs 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-19"]
     y-axis "stars" 79 --> 86
-    line [81, 80, 81, 82, 83, 84, 85, 85]
+    line [80, 81, 82, 83, 84, 85, 85]
 ```
 
-2026-11-19 81 → 2026-12-18 85（+4）
+2026-11-20 80 → 2026-12-19 85（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fdbd97276551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9a303c664997` · [字段定义](../../DATASET.md)*

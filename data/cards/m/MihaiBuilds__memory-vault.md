@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
 
-**给 AI 应用的自托管记忆库：混合检索+知识图谱+MCP**
+**给 AI 应用与 Claude 会话提供的自托管持久记忆数据库**
 
-基于 PostgreSQL 16 + pgvector 的本地优先记忆存储层，用单库同时承载向量嵌入、全文索引与关系数据，提供语义+关键词混合检索（RRF 融合）、自动实体抽取的知识图谱、多命名空间记忆空间。通过 MCP 向 Claude Desktop/Claude Code 暴露 6 个读写工具，另提供 REST API、React 仪表盘与经 LM Studio 的本地 LLM 问答（答案附来源）。CPU 即可运行嵌入与实体抽取，支持 Docker 一键部署或 uv/pip 源码安装，远程 MCP 支持 SSE 与 Streamable HTTP 双传输并带 token 鉴权与主机名校验。
+以 PostgreSQL + pgvector 为核心的自托管记忆层：提供语义+关键词混合检索、自动抽取实体与关系的知识图谱、按项目划分的记忆空间，并通过 MCP 向 Claude 暴露 recall/remember/forget 等 6 个工具，使模型在会话中读写记忆。另有内置 React 仪表盘（聊天/搜索/图谱页面）、带鉴权的 REST API 与 CLI，本地 LLM 聊天走 LM Studio 且每条回答展示来源。Docker 一键部署，无 Docker 路径需 Python 3.11+ 与 PostgreSQL 16 + pgvector。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 单 Postgres 库承载向量、全文与关系数据，无需独立向量库
-- MCP 集成：recall/remember/forget/purge_forgotten/move_memory/memory_status 六工具
-- 本地 LLM 问答（LM Studio）每条答案显示可点击的来源记忆
-- 远程 MCP 支持 SSE 与 Streamable HTTP，默认关闭、带 token 与主机白名单
+- MCP 集成：Claude 会话内原生平用 6 个记忆工具（recall/remember/forget 等）
+- 混合检索（向量+全文+RRF）与自动抽取的知识图谱共存于单个 Postgres 库
+- CPU-only 运行：sentence-transformers 嵌入与 spaCy 实体抽取均无需 GPU
+- MCP 支持 stdio 与远程 HTTP（Streamable HTTP/SSE）双传输，带 token 鉴权与主机名校验
 
 ## 适用场景
 
-- 让 Claude 在会话中记住并召回项目决策与上下文
-- 自托管存储个人笔记与对话记忆并用本地 LLM 检索问答
-- 通过 REST API 为自己的 AI 应用接入持久记忆层
+- 让 Claude 在长期项目协作中记住决策与上下文，避免每次重新解释
+- 通过本地 LLM 私密地检索自己的笔记与对话记录
+- 为自建 AI 应用接入带来源引用的记忆后端（REST API）
+- 在多项目间用记忆空间隔离不同领域的知识
 
 ## 场景标签
 
-`知识图谱` `RAG` `语义搜索` `Agent 记忆` · 领域:Agent 开发
+`知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "MihaiBuilds/memory-vault 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-30", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-30", "2026-12-19"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-19 67 → 2026-12-18 68（+1）
+2026-11-20 67 → 2026-12-19 68（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4e76e11cf92a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6f7756ea6740` · [字段定义](../../DATASET.md)*

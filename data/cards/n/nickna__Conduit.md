@@ -45,12 +45,12 @@ ConduitLLM 是用 .NET 构建的 LLM 网关：以一套 OpenAI 兼容 REST API �
 ```mermaid
 xychart-beta
     title "nickna/Conduit 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-19 14 → 2026-12-18 14（+0）
+2026-11-20 14 → 2026-12-19 14（+0）
 
 
 ---

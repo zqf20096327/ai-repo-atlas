@@ -2,9 +2,9 @@
 
 ⭐ 121 · CSS · 推送 2026-12-18 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
 
-**面向 Hyprland/Omarchy 用户的桌面 dotfiles 与本地 AI 配置合集**
+**Hyprland/Omarchy 桌面 dotfiles 与主题截图档案，含本地 AI 组件**
 
-个人 dotfiles 展示仓库，收录 2024-2026 年间的 Hyprland 桌面配置与主题存档，涵盖 Waybar、Quickshell（Noctalia/Caelestia/DankMaterialShell 等 shell）、Rofi 主题、配色方案与截图归档。另含 local-ai 部分：基于 rs-agent CLI 构建的 RailBot Rust UI（单二进制内嵌网页界面，支持 ChatGPT/Claude/AI Studio 主题 JSON），以及 Qwen 模型在本地运行的截图记录。MIT 许可，README 说明需自行适配系统。
+以 Hyprland 桌面配置（dotfiles）为主的个人仓库，按时间线归档 Waybar/Quickshell/Noctalia/Caelestia 等桌面的主题、Rofi 配色与截图；另含 local-ai 部分：基于 rs-agent 的 RailBot Rust 单二进制聊天 UI（内嵌 ui.html，无 npm/打包器），以及 Qwen 模型在 Zed Local 中运行的记录。仓库声明为自定义集成配置，需自行适配系统，MIT 许可。面向希望复用这些桌面配置与本地 AI 界面的 Linux 用户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Hyprland 桌面多年度主题与配置存档（Waybar/Quickshell/Rofi）
-- RailBot：rs-agent CLI 构建的约 7.8 MiB Rust 单二进制聊天 UI
-- 主题以独立 .json 文件组织，可自定义颜色、圆角、字体等
-- 包含 Noctalia/Caelestia/DankMaterialShell 等 Quickshell shell 配置
+- RailBot：Rust 单二进制聊天 UI，内嵌 HTML，启动 <1ms
+- 多套 Hyprland/Waybar/Quickshell 主题与配色配置归档
+- 本地运行 Qwen 3.6 35B-A3B gguf 模型的使用记录
+- ChatGPT/Claude/Gemini/AI Studio 风格的 RailBot 主题 JSON
 
 ## 适用场景
 
-- 为 Hyprland/Omarchy 桌面寻找现成主题与 bar/shell 配置
-- 参考本地运行 LLM 的桌面端聊天 UI 方案
-- 借鉴 Rofi 主题与 Matugen 配色模板
+- 复用 Hyprland/Omarchy 桌面主题与 Rofi 配色
+- 参考 Noctalia/Caelestia shell 的配置方式
+- 获取本地 LLM 聊天界面的 Rust 实现参考
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L1: # Hyprdots
-> L254: # Ai local-ai
-> L401:  - These are custom integrated. Adapt to your system. MIT license
+> L5: RailBot is built on the rs-agent CLI as a standalone ~7.8 MiB Rust binary. No need for Tauri or React. Security and 
+> L404:  - These are custom integrated. Adapt to your system. MIT license
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "j5onrf/dots 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 120 --> 122
     line [121, 121]
 ```
 
-2026-11-19 121 → 2026-12-18 121（+0）
+2026-11-20 121 → 2026-12-19 121（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `cb0dc4160684` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `18e37d4d0b3c` · [字段定义](../../DATASET.md)*

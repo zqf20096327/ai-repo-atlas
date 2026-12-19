@@ -45,12 +45,12 @@ LyricEcho AI 是 Android 与 Windows 平台的音乐伴侣应用：检测受支�
 ```mermaid
 xychart-beta
     title "shinigami6669/LyricEcho-AI 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-19 3 → 2026-12-18 3（+0）
+2026-11-20 3 → 2026-12-19 3（+0）
 
 
 ---

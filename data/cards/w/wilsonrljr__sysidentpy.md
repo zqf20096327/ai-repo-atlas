@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wilsonrljr/sysidentpy 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 525 --> 528
-    line [527, 526, 526]
+    title "wilsonrljr/sysidentpy 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 525 --> 527
+    line [526, 526]
 ```
 
-2026-11-19 527 → 2026-12-18 526（-1）
+2026-11-20 526 → 2026-12-19 526（+0）
 
 
 ---

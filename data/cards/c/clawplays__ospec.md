@@ -1,10 +1,10 @@
 # clawplays/ospec
 
-⭐ 382 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/clawplays/ospec) · [官网](https://ospec.ai) · 个人维护
+⭐ 382 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/clawplays/ospec) · [官网](https://ospec.ai) · 组织维护 · 中文 README
 
-**为 AI 编码 CLI 提供规格驱动工作流的本地工作台**
+**本地编排 AI 编码 Agent 的工程工作台与控制面**
 
-Ospec 是本地优先、零 LLM API key 的 AI 工程工作台（CLI、桌面端、Web 端、移动端）：复用用户已登录的本地 AI 编码 CLI（Claude Code、OpenAI Codex、Antigravity/Gemini CLI 及可插拔外部 CLI），在隔离的 Git worktree 中并发运行最多 6 个 AI 对话，编排并行 DAG 波次，提供可视化 diff 审查与冲突解决、实时预览、4 层知识库与 4 级权限沙箱。数据存于本地 SQLite，桌面版打包 Electron。需 Node.js ≥18（Web 工作台 ≥22.5）。
+以本地优先、零 API key 为前提的 AI 工程工作台：复用用户已登录的本地 AI 编码 CLI（Claude Code、Codex、Gemini CLI、OpenCode 等），在隔离 Git worktree 中并发运行最多 6 个对话，提供 DAG 画布并行调度、看板任务树、Diff 审查与合并门禁、内置实时预览。团队侧提供中心化语义与双时态记忆中心（SQLite FTS5 + 向量嵌入）、RBAC、PAT 与 QR/PIN 配对。以 CLI（npm）、Web 服务端与 Electron 桌面客户端、移动端形态分发，要求 Node.js >= 18（Web 服务端 >= 22.5）。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Ospec 是本地优先、零 LLM API key 的 AI 工程工作台（CLI、桌面端
 
 ## 能力要点
 
-- 复用本地已登录 AI 编码 CLI，无需 LLM API key，并发 6 个隔离 Git worktree 对话
-- 2D DAG Canvas 与 Wave Auto-Pilot 并行任务编排，含手动门与自动重试
-- 可视化 diff/合并冲突解决与 Layer-0 确定性规则检查、Layer-1 跨模型盲审
-- 4 层渐进式知识库，可非破坏性迁移 CLAUDE.md、AGENTS.md、Cursor 规则等
+- 零 API key：直接复用本地已登录的 AI 编码 CLI（Claude Code/Codex/Gemini/OpenCode 等）
+- 每个对话隔离在独立 Git worktree，最多 6 个并发面板
+- 团队语义与双时态记忆中心（SQLite FTS5 + 本地向量嵌入），无需向仓库提交 .md 文件
+- DAG 画布与 Wave Auto-Pilot：并行派发、自动合并、失败自动重试与手动门禁
 
 ## 适用场景
 
-- 用已有的 Claude Code/Codex 订阅并行推进多个编码任务
-- 以 spec 驱动方式管理多阶段目标与验收门
-- 团队内统一 AI 编码任务的审查、验证与知识沉淀
+- 在本地统一调度多个 AI 编码 CLI 并并行推进多个任务
+- 团队共享架构决策与修复经验，供成员与 Agent 实时检索
+- 用 DAG 与门禁流程管理多阶段目标的自动化执行与合并
+- 将已有 CLAUDE.md/.cursorrules 等规范无损迁移为 .ospec/ 分层文档
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L29: **Ospec 4.0** (`@clawplays/ospec-cli`) is a local-first, zero-API-key **AI Engineering Workbench, CLI, Desktop Clie
-> L63: ### 2. Zero-API-Key Local AI Engines, Pluggable CLIs & Live Quota
+> L48: **Ospec 4.1** (`@clawplays/ospec-cli`) is a local-first, zero-API-key **AI Engineering Workbench, Control-Plane Ser
+> L50: Instead of asking for LLM API keys or polluting your clean Git repository with mandatory Markdown boilerplate, Ospe
+> L102: - **Built-in Core Runners**: **Claude Code** (`claude`), **OpenAI Codex** (`codex`), and **Antigravity / Gemini CL
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "clawplays/ospec 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18"]
+    title "clawplays/ospec 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 380 --> 394
-    line [391, 392, 393, 392, 393, 381, 382]
+    line [391, 392, 393, 392, 393, 381, 382, 382]
 ```
 
-2026-11-19 391 → 2026-12-18 382（-9）
+2026-11-20 391 → 2026-12-19 382（-9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `cb241140d176` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `bbadb4eefa58` · [字段定义](../../DATASET.md)*

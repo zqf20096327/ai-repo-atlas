@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SciML/DeepEquilibriumNetworks.jl 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-19 59 → 2026-12-18 59（+0）
+2026-11-20 59 → 2026-12-19 59（+0）
 
 
 ---

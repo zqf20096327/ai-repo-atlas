@@ -45,13 +45,13 @@ Kairon 是构建在 Rasa 开源框架之上的对话式数字助手平台，面�
 
 ```mermaid
 xychart-beta
-    title "digiteinfotech/kairon 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 282 --> 285
-    line [283, 284]
+    title "digiteinfotech/kairon 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 282 --> 286
+    line [283, 284, 285]
 ```
 
-2026-11-19 283 → 2026-12-18 284（+1）
+2026-11-20 283 → 2026-12-19 285（+2）
 
 
 ---

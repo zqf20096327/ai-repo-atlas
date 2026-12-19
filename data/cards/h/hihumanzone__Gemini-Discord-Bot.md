@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hihumanzone/Gemini-Discord-Bot 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-09", "2026-12-18"]
-    y-axis "stars" 104 --> 108
-    line [105, 106, 107, 107]
+    title "hihumanzone/Gemini-Discord-Bot 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-09", "2026-12-19"]
+    y-axis "stars" 105 --> 108
+    line [106, 107, 107]
 ```
 
-2026-11-19 105 → 2026-12-18 107（+2）
+2026-11-20 106 → 2026-12-19 107（+1）
 
 
 ---

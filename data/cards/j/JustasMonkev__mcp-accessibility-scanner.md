@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
 
-**供编程 agent 调用的网页无障碍审计 MCP 服务器**
+**让编码 Agent 对网页执行 axe 无障碍审计的 MCP 服务器**
 
-基于 axe-core 的 MCP 服务器，接入 Claude Desktop、VS Code、Claude Code 等编程 agent，提供 scan_page、audit_keyboard、audit_screen_reader、audit_text_spacing 等工具，对网页执行 WCAG 2.0/2.1/2.2 检查、键盘焦点测试与可访问性树审计，输出 JSON 报告和带标注截图。支持 stdio 与 HTTP 传输、交互式 REPL、浏览器扩展模式与移动设备模拟。README 明确自动检查不能证明 WCAG 合规，仍需人工测试；audit_screen_reader 不使用真实屏幕阅读器。
+基于 axe-core 的 MCP 服务器，供编码 Agent（Claude Code、Claude Desktop、VS Code 等）调用：扫描页面 WCAG 2.0/2.1/2.2 违规项、执行键盘焦点检查、读取浏览器无障碍树、检查文本间距，并保存 JSON 报告与带标注的整页截图。通过 npm 全局安装或 Docker 镜像运行，以 stdio 或 HTTP 方式接入 MCP 客户端，另提供终端交互 REPL 与浏览器扩展连接模式。README 声明自动检查不能替代人工测试与 WCAG 合规认证，也不使用真实读屏器。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 提供 axe 扫描、键盘操作、表单校验、文本间距、可访问性树审计等 MCP 工具
-- scan_page 可生成带规则标注的全页截图（annotateScreenshot）
-- npm/Docker/VS Code 多种安装方式，Docker 镜像内置 Chromium
-- 支持交互式 REPL 终端模式与浏览器扩展连接模式
+- scan_page/audit_keyboard/audit_screen_reader 等工具覆盖自动审计、键盘操作、无障碍树与文本间距检查
+- 支持标注截图输出与 JSON 审计报告保存
+- npm、Docker 镜像、Docker Compose 与 VS Code CLI 多种安装方式
+- 交互 REPL 模式可在终端直接调用工具，输出过滤终端控制字符
 
 ## 适用场景
 
-- 在编程 agent 里对本地开发中的网页跑无障碍检查
-- 生成带违规标注的截图和 JSON 审计报告供团队复查
-- 用 REPL 手动逐页测试键盘导航与屏幕阅读器树
+- 让编码 Agent 在开发流程中自动运行网页无障碍检查
+- 批量生成带修复建议的 JSON 审计报告供团队复查
+- 在终端用交互模式手动执行键盘与读屏树审计
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+ · 领域:开发者工具/无障碍测试
 
 ## 证据(README 行号)
 
 > L9: This MCP server lets your coding agent inspect a page, run axe checks, exercise keyboard focus and save findings for
-> L23: Add this stdio server to your coding agent's MCP configuration, then restart or reconnect the client:
+> L25: Add this stdio server to your coding agent's MCP configuration, then restart or reconnect the client:
+> L169: When launched without a subcommand, the process starts an MCP server that communicates over stdio. This is the mod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "JustasMonkev/mcp-accessibility-scanner 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-19 59 → 2026-12-18 59（+0）
+2026-11-20 59 → 2026-12-19 59（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2502e0257f2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ce5b67ff5da1` · [字段定义](../../DATASET.md)*

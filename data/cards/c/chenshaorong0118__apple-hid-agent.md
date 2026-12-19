@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · 个人维护 · 中文 README
 
-**无 jailbreak iPhone/iPad 的硬件 AI 代理，单 ESP32-S3 触控输入**
+**用一块 ESP32-S3 硬件控制 iPhone/iPad 的 AI agent**
 
-基于一块约 $4 的 ESP32-S3 与 Linux 主机，通过 BLE HID 实现 5 指绝对触控（0x0D）与 UTF-16LE 原生 Unicode 输入（0x10），对未越狱的 iPhone/iPad 执行免 App 的自动化操作。视觉侧经 AirPlay（UxPlay+GStreamer）取本地 30fps 画面，配合 Gemini Live 或 OpenAI+本地 OCR 驱动操作决策；可选 Classic BT HFP 通话与 MCP/Web KVM 接入。安装走 install.sh 脚本，Manual Web KVM 与 MCP 不需模型 API key；完整端到端验证仅限 Linux 主机。
+面向未越狱 iPhone/iPad 的零 App 硬件自动化方案：单块 ESP32-S3 作为 BLE HID 设备，通过自研 0x0D 五指绝对坐标多点触控报告与 0x10 UTF-16LE 原生 Unicode 注入实现输入，无需剪贴板与开发者模式；主机侧经 UxPlay+GStreamer 获取 AirPlay 画面，以 VFR 帧稳定检测（MAD≥12 阈值）决定动作时机，并可接入 Gemini Live / OpenAI+OCR 后端驱动 agent 执行任务；提供 MCP stdio 接口、Web KVM 与可选 Classic BT HFP 通话。AGPL-3.0-or-later，另可联系作者商业授权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自研 0x0D 5 指绝对触控与 0x10 UTF-16LE 输入，零剪贴板改动
-- AirPlay 镜像 + 本地 30fps 画面检测（MAD≥12 门控）
-- 可选 Classic BT HFP 通话（PipeWire 隔离上下行音频）
-- MCP stdio 与 Web KVM 接入，无需模型 API key 即可手动操控
+- 自研 0x0D 五指绝对坐标多点触控与 0x10 UTF-16LE 原生 Unicode 输入，零剪贴板改动
+- VFR 帧稳定检测，MAD≥12 阈值阻止画面未稳定时的动作
+- MCP stdio 接口可被 Claude Code/Codex 等客户端调用，Web KVM 无需模型 API key
+- 可选 Classic BT HFP-HF 通话，PipeWire 隔离上下行音频
 
 ## 适用场景
 
-- 在未越狱 iPhone/iPad 上让 AI 代理代为完成设置导航、文本输入等操作
-- 免越狱自动化多语言与 emoji 文本输入测试
-- 通过蓝牙 HFP 搭建 AI 免提通话流程
+- 在未越狱 iPhone 上用自然语言驱动 agent 操作界面完成任务
+- 向设备注入多语言文本与 Emoji 而不改动剪贴板
+- 低成本（约 $4 ESP32-S3）搭建 iOS 自动化硬件控制台
 
 ## 场景标签
 
@@ -38,9 +38,21 @@
 ## 证据(README 行号)
 
 > L3:  Zero-app hardware AI agent for unjailbroken iPhone &amp; iPad · AirPlay + Gemini Live + MCP / Web KVM
-> L35: |**Vision**|Screenshots or UI snapshots via the driver|Requires a separate capture source|**Local 30 fps settle & p
-> L99: - **Gemini Live (recommended)**. Set `VISION_BACKEND=live` and `GEMINI_API_KEY` in Quick Setup. Try `uv run --no-sy
+> L19: - **Gemini Live · 6.6 MB** · One prompt checks London weather and finds the rain window. Uncut at 1× speed, with no
+> L46: - **Two rates.** Local frames detect settling and screen conditions. Live drains pending messages before capture an
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chenshaorong0118/apple-hid-agent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 16 --> 66
+    line [20, 62]
+```
+
+2026-12-18 20 → 2026-12-19 62（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `029bf27d9733` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fae6225a6e45` · [字段定义](../../DATASET.md)*

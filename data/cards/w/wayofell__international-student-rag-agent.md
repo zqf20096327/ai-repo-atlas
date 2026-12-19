@@ -41,6 +41,18 @@
 > L34: - A LangChain agent chooses a category and query, reads the tool result, and can reformulate its search. The first 
 > L35: - Draft statements cite sentence keys. The server resolves each key against this turn's evidence and copies the ori
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wayofell/international-student-rag-agent 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `41d95bb62177` · [字段定义](../../DATASET.md)*

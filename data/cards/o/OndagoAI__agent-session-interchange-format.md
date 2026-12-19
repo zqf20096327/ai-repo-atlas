@@ -42,6 +42,18 @@ ASIF 定义用于跨工具/云/机器迁移 agent 会话的数据模型，覆盖
 > L47: ASIF **0.4** is a review draft of the session data model. Changes and migration from 0.3 explain the compatibility 
 > L53: If you build agents, coding tools, cloud runtimes or orchestration systems, bring a session that exposes a missing 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OndagoAI/agent-session-interchange-format 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-18 33 → 2026-12-19 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1eef0faa1c12` · [字段定义](../../DATASET.md)*

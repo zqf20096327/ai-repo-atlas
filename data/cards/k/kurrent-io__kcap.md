@@ -41,6 +41,18 @@ kcap 在后台记录现有编码代理（Claude Code、Codex CLI、Cursor 等 12
 > L19: - **Context-aware PR reviews:** Run `kcap review` to give reviewers MCP tools backed by the actual implementation t
 > L23: ## Supported Agents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kurrent-io/kcap 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2026-12-18 41 → 2026-12-19 41（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d263bc939e05` · [字段定义](../../DATASET.md)*

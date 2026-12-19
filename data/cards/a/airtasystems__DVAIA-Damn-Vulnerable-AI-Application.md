@@ -45,13 +45,13 @@ DVWA 风格的 AI 安全训练平台：Flask Web 应用运行在 127.0.0.1:5000�
 
 ```mermaid
 xychart-beta
-    title "airtasystems/DVAIA-Damn-Vulnerable-AI-Application 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "airtasystems/DVAIA-Damn-Vulnerable-AI-Application 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-11-19 49 → 2026-12-18 50（+1）
+2026-11-20 50 → 2026-12-19 50（+0）
 
 
 ---

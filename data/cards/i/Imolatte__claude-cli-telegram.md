@@ -45,12 +45,12 @@ Node.js 编写的 Telegram bot，在用户本机或服务器上启动真实的 C
 ```mermaid
 xychart-beta
     title "Imolatte/claude-cli-telegram 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-19 37 → 2026-12-18 37（+0）
+2026-11-20 37 → 2026-12-19 37（+0）
 
 
 ---

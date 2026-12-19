@@ -2,9 +2,9 @@
 
 ⭐ 205 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/LayerNorm/overlay) · [官网](https://overlay.works/) · 组织维护
 
-**团队与 AI agent 协作的工作台，分配任务并监督执行**
+**团队与 AI agent 协作的统一工作区，分配任务并监督执行**
 
-面向团队的多 agent 协作工作台：用户把任务分配给各有指令、工具与记忆的 agent，人员与 agent 共用任务列表、看板、时间线与频道，可随时介入。通过 Gmail、GitHub、Slack 等 100+ 应用连接与自定义 MCP 服务器扩展 agent 能力；同步线程运行在服务器并逐步保存进度，私有线程仅在本地 Mac 运行。提供 Web、Mac、Chrome、iPhone 多端共享同一 Convex 后端，支持自托管（需 Docker）。以 Business Source License 1.1 发布，非开源。
+将团队成员、AI agent 与其工作产物放在同一工作区：每个 agent 有独立指令、工具与记忆，可自主工作、互相求助或向人提问；任务以列表/看板/时间线呈现，人与 agent 共享同一计划。提供 Web、Mac（Electron）、iPhone（Expo）、Chrome 扩展等多端，共用同一 Convex 后端；同步线程在服务器以工作流运行并逐步保存进度，私有线程仅在本机运行与存储。采用 Business Source License 1.1，source-available 而非开源。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 人员与 agent 共用任务看板、时间线与组织图
-- 100+ 应用连接、可复用技能与自定义 MCP 服务器
-- 同步线程跑服务器逐步保存进度，私有线程仅存本地 Mac
-- 多端共享同一后端：Web、Mac（Apple silicon）、Chrome、iPhone
+- 每个 agent 具备独立指令、工具与记忆，可互相协作并请求人工确认
+- 100+ 应用连接、自定义 MCP 服务器与定时自动化
+- 同步/私有双线程模式：服务端工作流或仅存本机
+- Web、Mac、iPhone、Chrome 共用一套后端与代码库
 
 ## 适用场景
 
-- 把产品发布等任务拆给多个 agent 并跟踪它们的进展
-- 让 agent 连接 Gmail/GitHub/Slack 等团队工具自动干活
-- 在自有基础设施上自托管整套 agent 工作区
+- 让 agent 分担产品发布中的具体任务并跟进状态
+- 在频道中 @ agent 参与团队讨论并产出报告
+- 通过 Gmail/GitHub/Slack/Notion 等连接器让 agent 操作现有工具
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`工作流自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: Most AI tools give each person a separate chat. The work then gets copied into docs, task boards and messages. **Ov
-> L48: |**Your choice of AI**|Use Overlay's models, or connect a supported subscription or API key|
+> L3: ### One workspace for your team and its AI agents
+> L19: Each agent has its own instructions, tools and memory. They can work on their own, ask each other for help, and com
 > L151: Overlay is **source-available**, not open source, under the Business Source License 1.1.
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "LayerNorm/overlay 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-19"]
     y-axis "stars" 200 --> 206
     line [201, 202, 203, 204, 205, 205]
 ```
 
-2026-11-28 201 → 2026-12-18 205（+4）
+2026-11-28 201 → 2026-12-19 205（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `16f311d4c80c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `725377e22fc4` · [字段定义](../../DATASET.md)*

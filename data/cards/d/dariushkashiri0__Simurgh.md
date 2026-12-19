@@ -41,6 +41,18 @@
 > L25: The device runs on the ESP32-S3. Speech recognition, the LLM and the voice run in the cloud through DeepSeek's API.
 > L31: |ESP32-S3 DevKitC N16R8 (16 MB flash, 8 MB PSRAM)|Brain, Wi-Fi, audio buffers|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dariushkashiri0/Simurgh 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-18 4 → 2026-12-19 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `dfa2d2a23250` · [字段定义](../../DATASET.md)*

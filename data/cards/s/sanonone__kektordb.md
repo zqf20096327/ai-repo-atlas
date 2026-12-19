@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sanonone/kektordb 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 89 --> 92
-    line [91, 90, 90]
+    title "sanonone/kektordb 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
 ```
 
-2026-11-19 91 → 2026-12-18 90（-1）
+2026-11-20 90 → 2026-12-19 90（+0）
 
 
 ---

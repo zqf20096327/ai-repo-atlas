@@ -45,13 +45,13 @@ TypeScript 实现的 Telegram 机器人：通过 grammY 路由，把超级群的
 
 ```mermaid
 xychart-beta
-    title "LuKresXD/claw-skeleton 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-03", "2026-12-18"]
+    title "LuKresXD/claw-skeleton 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
     y-axis "stars" 20 --> 23
-    line [22, 21, 22, 22]
+    line [21, 22, 22]
 ```
 
-2026-11-19 22 → 2026-12-18 22（+0）
+2026-11-20 21 → 2026-12-19 22（+1）
 
 
 ---

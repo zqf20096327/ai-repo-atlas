@@ -39,6 +39,18 @@ Abitmodels 以托管 API 形式提供一组无对齐限制的模型，包括无�
 > L3: Uncensored. Abliterated. Unrestricted.
 > L22: Models are served from GPU-backed inference nodes with per-key rate limiting and usage metering.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "notGOKU/uncensored-ai 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 7 --> 17
+    line [8, 16]
+```
+
+2026-12-18 8 → 2026-12-19 16（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `83c259665c74` · [字段定义](../../DATASET.md)*

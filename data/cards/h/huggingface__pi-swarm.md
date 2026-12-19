@@ -41,6 +41,18 @@ Pi 编码代理的扩展，把一个编码任务拆分给一个小团队：协�
 > L40: - Each member is a Pi process on your session's model, and your session is the coordinator. Members post to a share
 > L41: - In a git repository, each member works in its own worktree and lands commits on the branch `swarm/<run-id>/main`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/pi-swarm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 8 --> 44
+    line [11, 41]
+```
+
+2026-12-18 11 → 2026-12-19 41（+30）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `66f0a4a48a09` · [字段定义](../../DATASET.md)*

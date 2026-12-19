@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wiltodelta/ComfyUI-remove-ai-watermarks 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-04", "2026-12-18"]
+    title "wiltodelta/ComfyUI-remove-ai-watermarks 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-04", "2026-12-18", "2026-12-19"]
     y-axis "stars" 34 --> 40
-    line [35, 36, 37, 39]
+    line [35, 36, 37, 39, 39]
 ```
 
-2026-11-19 35 → 2026-12-18 39（+4）
+2026-11-20 35 → 2026-12-19 39（+4）
 
 
 ---

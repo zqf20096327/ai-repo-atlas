@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "belliedmonkey/belliedmonkey-translator 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-18"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 21]
+    title "belliedmonkey/belliedmonkey-translator 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 15 --> 23
+    line [16, 17, 18, 19, 21, 22]
 ```
 
-2026-11-19 16 → 2026-12-18 21（+5）
+2026-11-20 16 → 2026-12-19 22（+6）
 
 
 ---

@@ -45,12 +45,12 @@ NVIDIA 维护的 agent 技能包：通过 NVIDIA Broadcast 2.3+ 在本地回环�
 ```mermaid
 xychart-beta
     title "NVIDIA/Broadcast-Skills 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-12-19"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-19 22 → 2026-12-18 22（+0）
+2026-11-20 22 → 2026-12-19 22（+0）
 
 
 ---

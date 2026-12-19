@@ -2,9 +2,9 @@
 
 ⭐ 397 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zilliztech/knowhere) · [官网](https://github.com/milvus-io/milvus) · 组织维护
 
-**Milvus 内核中的向量检索引擎库，面向开发者构建**
+**Milvus 内部核心向量检索引擎，面向开发者从源码构建**
 
-Knowhere 是用 C++ 编写的独立项目，作为 Milvus 向量数据库的内部核心组件，集成 FAISS、HNSW、DiskANN 等索引实现。README 主要面向从源码构建与单元测试的开发者：提供依赖安装脚本、统一 Makefile 构建入口、可选 GPU 支持（默认关闭，通过 WITH_GPU/WITH_CUVS 启用，需 CUDA 13.2 工具链），并支持构建 Python wheel（pip 安装）以及可选的 C ABI 与 Java 11 JNI 绑定。文档以 Ubuntu/CentOS/MacOS 构建验证为主。
+Knowhere 是以 C++ 编写的向量检索引擎，作为 Milvus 的内部核心（L7）。README 面向构建与测试该库的开发者：提供 install_deps.sh 依赖安装脚本、顶层 Makefile 统一构建接口、Conan 编译器配置说明与单元测试运行方式。GPU 支持默认关闭，可通过 WITH_GPU/WITH_CUVS 启用 CUDA 13.2 的 Cardinal 或 cuVS 后端（L39-L48）。另提供 Python wheel 打包（make wheel 后 pip 安装）以及可选的 C ABI 与 Java 11 JNI 绑定（L165-L166），并含 SiftMax 文档检索索引的构建与搜索用法说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Knowhere 是用 C++ 编写的独立项目，作为 Milvus 向量数据库的内�
 
 ## 能力要点
 
-- 集成 FAISS、HNSW、DiskANN 等向量索引实现
-- 可选 GPU 支持：Cardinal GPU 与 NVIDIA cuVS，默认关闭
-- 提供 Python wheel、C ABI 与 Java 11 JNI 绑定
-- 统一 Makefile 构建接口，支持 gcc/clang 多编译器配置
+- C++ 编写的向量检索引擎，作为 Milvus 内部核心
+- 支持 FAISS/HNSW/DiskANN 等索引集成（主题标签）
+- GPU 支持默认关闭，可启用 Cardinal 或 cuVS（CUDA 13.2）
+- 提供 Python wheel 及可选 C ABI / Java 11 JNI 绑定
 
 ## 适用场景
 
-- 为 Milvus 向量数据库构建或定制底层检索内核
-- 需要 GPU 加速向量索引构建与检索的场景
-- 通过 Python/C/Java 绑定在其他应用中调用向量检索
+- 在 Milvus 中定制或修改向量索引核心
+- 以库形式集成向量最近邻检索能力
+- 构建 GPU 加速的向量索引（Cardinal/cuVS）
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Knowhere 是用 C++ 编写的独立项目，作为 Milvus 向量数据库的内�
 
 > L7: Knowhere is written in C++. It is an independent project that act as Milvus's internal core.
 > L39: GPU support is disabled by default, including with `WITH_CARDINAL=True`.
+> L147: ## Python Wheel
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zilliztech/knowhere 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 392 --> 398
-    line [393, 394, 395, 396, 397, 397]
+    title "zilliztech/knowhere 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-19"]
+    y-axis "stars" 393 --> 398
+    line [394, 395, 396, 397, 397]
 ```
 
-2026-11-19 393 → 2026-12-18 397（+4）
+2026-11-20 394 → 2026-12-19 397（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `bda5a5294d32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `544725eca80c` · [字段定义](../../DATASET.md)*

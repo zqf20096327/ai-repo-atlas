@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ratneshjha/local-director 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 35 --> 65
-    line [37, 63]
+    title "ratneshjha/local-director 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 35 --> 68
+    line [37, 63, 66]
 ```
 
-2026-12-17 37 → 2026-12-18 63（+26）
+2026-12-17 37 → 2026-12-19 66（+29）
 
 
 ---

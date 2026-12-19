@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlayaDB-AI/AlayaLite 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 209 --> 212
-    line [211, 210, 210]
+    title "AlayaDB-AI/AlayaLite 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 209 --> 211
+    line [210, 210]
 ```
 
-2026-11-19 211 → 2026-12-18 210（-1）
+2026-11-20 210 → 2026-12-19 210（+0）
 
 
 ---

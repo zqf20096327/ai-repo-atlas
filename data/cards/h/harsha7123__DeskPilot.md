@@ -40,6 +40,18 @@
 > L15: It runs on Claude through Anthropic's computer-use API, with your own Anthropic API key. **Auto** picks the model p
 > L54: - **Accurate clicks.** Reads the Windows accessibility tree to click buttons, links and fields by name, and fills t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "harsha7123/DeskPilot 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-18 5 → 2026-12-19 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7cfd1073101f` · [字段定义](../../DATASET.md)*

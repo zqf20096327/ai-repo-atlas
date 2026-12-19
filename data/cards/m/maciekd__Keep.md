@@ -41,6 +41,18 @@
 > L16: Keep learns from your messages and photos and has excellent long-term memory: it remembers all the names, the place
 > L20: You own it. Keep runs on your Mac or Linux machine, on a local model if you like, and its memory is plain Markdown 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maciekd/Keep 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
+```
+
+2026-12-18 13 → 2026-12-19 15（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e65a033e70d8` · [字段定义](../../DATASET.md)*

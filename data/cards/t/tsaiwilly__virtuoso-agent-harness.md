@@ -43,6 +43,18 @@
 > L34: **Who it is for:** analog, mixed-signal and SerDes designers who already have Virtuoso, Spectre and a PDK, and want
 > L36: **What it is not:** it is not a Cadence product, it includes no PDK or Cadence software, and it does not take desig
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tsaiwilly/virtuoso-agent-harness 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0fd260db0805` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ Abitmodels 的项目仓库，托管经 abliterated 处理的语言模型：在�
 > L8: This repo tracks the project behind Abitmodels, a platform serving abliterated language
 > L16: - OpenAI-compatible `chat/completions` endpoint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nickcoglia/jailbroken-llm 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 5 --> 15
+    line [6, 14]
+```
+
+2026-12-18 6 → 2026-12-19 14（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `97506f1b75f5` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ PWC-Net 光流估计网络的个人 PyTorch 复现，通过使用官方 Caffe �
 
 ```mermaid
 xychart-beta
-    title "sniklaus/pytorch-pwc 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 659 --> 662
-    line [661, 660, 660]
+    title "sniklaus/pytorch-pwc 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 659 --> 661
+    line [660, 660]
 ```
 
-2026-11-19 661 → 2026-12-18 660（-1）
+2026-11-20 660 → 2026-12-19 660（+0）
 
 
 ---

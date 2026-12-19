@@ -2,9 +2,9 @@
 
 ⭐ 565 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
-**Python 多智能体框架：构建、运行、组合独立 agent 与团队**
+**构建与运行 agent 及多 agent 团队的 Python 框架与应用**
 
-定位为 agent 框架而非 agent 产品：把控制循环、工具分发、触发器、子代理、会话持久化、多代理接线等底层组件集中到一个运行时，新 agent 形态通过配置文件与少量自定义模块实现。核心抽象为 creature（独立 agent，含六模块），由 Terrarium 图引擎托管，上层 Studio 提供目录、会话与 Web/桌面/API 管理面，可选 Laboratory 层跨机部署。通过 pip 安装，提供 CLI、TUI、Web 仪表盘与桌面应用，支持 MCP 服务器接入、会话持久化与恢复、包系统与市场，部署路径含 Docker、systemd 与反向代理。
+面向需要定制 agent 形态的开发者：框架把控制器循环、工具分发、触发器、子 agent、会话持久化等底层机制统一封装，新 agent 形态通过配置文件加少量自定义模块实现。核心抽象为 creature（六模块独立 agent），由 Terrarium 引擎托管，支持多 agent 图组合、MCP 接入、包市场与管道运算符。提供 CLI、TUI、web 仪表盘与桌面应用，默认鉴权关闭。不适用需要低于 50ms 单次延迟的场景。
 
 ## 筛选速览
 
@@ -12,48 +12,47 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- creature 六模块模型（controller/input/output/tool/trigger/sub-agent）为一级抽象
-- 内置会话持久化与恢复，kt resume 续跑、SessionReader 离线回放
-- MCP 支持：按 agent 或全局连接 stdio / streamable-HTTP 服务器
-- 组合代数（>>, &, |, *, .iterate）将 agent 拼接为管道
+- creature 六模块模型：controller/input/output/tools/triggers/sub-agents
+- 会话持久化与恢复，kt resume 与 SessionReader 离线回放
+- MCP 支持（stdio/streamable-HTTP）与四个元工具控制提示体积
+- CLI、TUI、web 仪表盘、原生桌面应用多运行时界面
 
 ## 适用场景
 
-- 需要新 agent 形态而不想从零重写运行时
-- 用 Python 把 agent 嵌入批处理任务、机器人或流水线
-- 组合多 agent 团队并做拓扑与生命周期管理
-- 在多台机器上部署分布式 agent 工作负载
+- 用 Python 把 agent 嵌入自己的批处理、机器人或流水线
+- 组合多个 agent 成团队协作完成任务
+- 基于官方 kt-biome 包定制自己的编码 agent
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L45: KohakuTerrarium is a framework for building agents, not another agent.
-> L62: |**Agent**|***kt-biome***, Claude Code, Codex, OpenCode, OpenClaw, Hermes Agent…|***KohakuTerrarium***, smolagents|
-> L87: - **MCP support.** Connect stdio / streamable-HTTP MCP servers per-agent or globally; four meta-tools keep the prom
+> L51: The core abstraction is the **creature**: a standalone agent with its own controller, tools, sub-agents, triggers, 
+> L90: - **Multiple runtime surfaces.** CLI, TUI, web dashboard, and native desktop app out of the box.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Kohaku-Lab/KohakuTerrarium 星数(近 11 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 554 --> 564
-    line [555, 556, 555, 556, 557, 558, 559, 560, 561, 562, 563]
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 554 --> 566
+    line [556, 555, 556, 557, 558, 559, 560, 561, 562, 563, 565]
 ```
 
-2026-11-19 555 → 2026-12-18 563（+8）
+2026-11-20 556 → 2026-12-19 565（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `aa94d9326fe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `557b5a85f90d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/carrythroughsystems/omp-session-gateway) · [官网](https://carrythroughsystems.github.io/omp-session-gateway/) · 组织维护
 
-**在手机浏览器中统一查看与响应终端 OMP 编码代理会话的网关**
+**在手机浏览器集中查看并接管终端 OMP 编码会话的网关**
 
-面向在终端使用 Oh My Pi（OMP）编码代理的开发者：网关在主机上自动发现启用了协作的 omp 进程，按 10 秒轮询生成私有会话目录；当会话等待输入时切换到 Needs you 视图并优先展示最旧请求，点击即打开 OMP 自带的加密 View（只读）或 Control（可回复）客户端。安全机制包括仅绑定回环地址的守护进程、Tailscale tailnet HTTPS 访问、链接按次获取不存储、仅传元数据不存转录。要求 Bun 1.4.5+、OMP 18.1.20+ 与主机及手机上的 Tailscale TUN 模式，仅支持单用户工作站部署。
+一个围绕 Oh My Pi（OMP）终端编码代理的会话网关：在主机上自动发现协作开启的 omp 进程，以私有 Web 页面列出全部活跃会话，会话等待输入时切换到 Needs you 状态并按时间排序请求，一键打开 OMP 自带的加密 View/Control 客户端在手机上查看或回复。守护进程仅绑定回环地址，访问经由 Tailscale tailnet HTTPS 与登录允许名单限制，不存储链接或转录。要求 Bun 1.4.5+、OMP 18.1.20+ 与主机和手机上的 Tailscale。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每 10 秒自动发现主机上的协作会话，无需逐会话扫码或复制链接
-- Needs you 视图按最旧优先整理等待输入的会话
-- 通过 OMP 原生加密 View/Control 客户端打开会话，链接按次获取且不存储
-- 仅回环守护进程 + Tailscale Serve + 精确登录白名单的私有设计
+- 每 10 秒自动发现主机上的 omp 会话，无需二维码或复制链接
+- 会话等待输入时置顶最旧请求，一键打开 OMP 加密 View/Control 客户端
+- 仅回环守护进程 + Tailscale Serve + 登录允许名单，链接按次获取且不存储
+- 支持最多 8 台主机的多主机会话目录与后台告警
 
 ## 适用场景
 
-- 在手机上查看哪些终端代理会话正在等待我的输入
-- 外出时通过 Control 客户端远程回复代理请求或附加照片
-- 一台设备管理最多八台主机上的 OMP 会话与后台提醒
+- 离开电脑时在手机上处理编码代理的审批和提问请求
+- 在私有页面集中跟踪多个正在运行的 omp 会话
+- 经 Tailscale 在手机浏览器安全访问工作站上的会话
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "carrythroughsystems/omp-session-gateway 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18"]
+    title "carrythroughsystems/omp-session-gateway 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19"]
     y-axis "stars" 50 --> 58
-    line [51, 52, 54, 55, 56, 57]
+    line [51, 52, 54, 55, 56, 57, 57]
 ```
 
-2026-11-19 51 → 2026-12-18 57（+6）
+2026-11-20 51 → 2026-12-19 57（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `eb47ec5202ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `42fe95c99dab` · [字段定义](../../DATASET.md)*

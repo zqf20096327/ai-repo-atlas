@@ -42,6 +42,18 @@
 > L24: SanBuff 追求极致简洁的架构，实现了native层高度自洽，在不使用agent、设备指纹功能的情况下，在java层一个函数调用就能直接接入。
 > L84: SanBuff将所有底层能力封装成可以用脚本调用的skills，面对新的网站、新的app，SanBuff在并不掌握先验知识的情况下，就能利用丰富的skills围绕用户下达的指令对新网站、app进行深入探索，强力执行任务。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaosan133/sanbuff 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 24 --> 28
+    line [25, 27]
+```
+
+2026-12-18 25 → 2026-12-19 27（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `68b082998567` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "freeman42x/awesome-artificial-general-intelligence 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 333 --> 336
-    line [335, 334, 334]
+    title "freeman42x/awesome-artificial-general-intelligence 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 333 --> 335
+    line [334, 334]
 ```
 
-2026-11-19 335 → 2026-12-18 334（-1）
+2026-11-20 334 → 2026-12-19 334（+0）
 
 
 ---

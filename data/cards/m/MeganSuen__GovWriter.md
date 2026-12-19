@@ -41,6 +41,18 @@
 > L174: - `app/` runs the Prepare, Select, Write, and Deliver nodes for ordinary news. A durable graph checkpoint and SQLi
 > L76: The presentation brief uses the finalized speech as its source and specifies a template, a slide count, whether to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MeganSuen/GovWriter 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-18 3 → 2026-12-19 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `584bc8b72ef3` · [字段定义](../../DATASET.md)*

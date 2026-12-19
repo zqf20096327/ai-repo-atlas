@@ -40,6 +40,18 @@
 > L103: |`mecha-core`|The library: the loop, tools, MCP client, sessions, security. Knows nothing about any CLI or applica
 > L117: Personal context is wired in over MCP, which is what keeps it open-ended:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ljchang/mecha 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-19 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `78282219b2e9` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L4: JigsawStack MCP (Model Context Protocol) Server is a versatile platform designed to facilitate the integration and m
 > L31: ## What is MCP?
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "InterfazeAI/jigsawstack-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-18 23 → 2026-12-19 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `21aea1d51d77` · [字段定义](../../DATASET.md)*

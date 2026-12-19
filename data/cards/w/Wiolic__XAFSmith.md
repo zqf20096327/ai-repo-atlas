@@ -42,6 +42,18 @@
 > L9: - **🖱 鼠标**：图形界面覆盖全部功能，不需要写代码、不需要命令行；
 > L134: AI 助手（agent）是能在你电脑上读文件、运行程序的 AI，例如 **Claude Code**、**Codex**、**Cursor**。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wiolic/XAFSmith 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-19 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `075217bc2b17` · [字段定义](../../DATASET.md)*

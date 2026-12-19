@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AKDworks/Synapane 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
+    title "AKDworks/Synapane 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
     y-axis "stars" 3 --> 10
-    line [4, 9]
+    line [4, 9, 8]
 ```
 
-2026-12-17 4 → 2026-12-18 9（+5）
+2026-12-17 4 → 2026-12-19 8（+4）
 
 
 ---

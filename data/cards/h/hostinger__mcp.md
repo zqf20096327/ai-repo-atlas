@@ -2,9 +2,9 @@
 
 ⭐ 184 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hostinger/mcp) · [官网](https://developers.hostinger.com) · 组织维护
 
-**面向 MCP 客户端的 Hostinger API 服务器：用 AI 管理域名/VPS 等**
+**把 Hostinger API 封装为 MCP server 供 AI 客户端调用**
 
-Hostinger API 的 MCP 服务器实现，提供托管远程服务器与本地 npm 包两种接入方式。本地包含 18 个二进制命令，按 hosting、VPS、DNS、domains、billing、wordpress 等产品域拆分，共 552 个操作，统一暴露 search 与按风险分层的 execute 工具，支持批量执行与 $steps 参数引用。认证支持 OAuth 2.0 with PKCE 浏览器登录或 HOSTINGER_API_TOKEN 环境变量；stdio 与 Streamable HTTP 两种传输模式。需 Node.js 24 及以上。
+Hostinger 官方发布的 Model Context Protocol server，把 Hostinger API 的 555 个操作以 MCP 工具形式暴露给 Claude Code、Codex、Gemini CLI、Cursor 等 MCP 兼容客户端。提供托管远程服务器（OAuth 浏览器登录，无需本地安装）与本地 npm 包两种方式；本地支持 stdio 与 HTTP 两种传输、API Token 或 OAuth 2.0 + PKCE 认证，并按产品域（域名、VPS、DNS、WordPress 等）提供多个范围化二进制。工具按 read/write/destructive 风险分级执行，支持批量执行与步骤间参数引用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Hostinger API 的 MCP 服务器实现，提供托管远程服务器与本地 npm
 
 ## 能力要点
 
-- 提供托管远程服务器（mcp.hostinger.com，OAuth 登录，无需本地安装）
-- 本地包含 18 个二进制，覆盖 552 个 Hostinger API 操作
-- 7 个工具按 read/write/destructive 风险分层控制执行权限
-- 支持 API Token 与 OAuth 2.0 PKCE 两种认证方式
+- 托管远程服务器支持 OAuth 浏览器登录，无需本地安装
+- 统一 server 覆盖 555 个 API 操作，另按域名/VPS/WordPress 等 16 个域提供范围化二进制
+- 工具按 read/write/destructive 三级风险分层，读可一次批准、破坏性操作单独确认
+- 支持 stdio 与 Streamable HTTP 传输及批量执行（最多 20 个操作按序运行）
 
 ## 适用场景
 
-- 在 Claude Code / Cursor 中用自然语言管理 Hostinger VPS、域名与 DNS
-- CI 脚本中用 API Token 调用 Hostinger 操作
-- 批量部署静态站点或 PHP 应用到托管主机
+- 在 Claude Code 或 Cursor 中用自然语言管理我的 Hostinger 域名、VPS 与网站部署
+- 在 CI 脚本中用 API Token 调用 Hostinger 操作
+- 通过 MCP 客户端批量执行 DNS、邮箱、WordPress 等 Hostinger 资源配置
 
 ## 场景标签
 
- · 领域:云服务/MCP 服务器
+ · 领域:开发者工具/云服务 API 接入
 
 ## 证据(README 行号)
 
 > L3: Model Context Protocol (MCP) server for Hostinger API.
-> L98: - `hostinger-api-mcp` — unified server over every operation (552 total)
+> L98: - `hostinger-api-mcp` — unified server over every operation (555 total)
 > L205: This server implements the Model Context Protocol (MCP) and can be used with any MCP-compatible consumer.
 
 ## 星数曲线
@@ -46,13 +46,13 @@ Hostinger API 的 MCP 服务器实现，提供托管远程服务器与本地 npm
 ```mermaid
 xychart-beta
     title "hostinger/mcp 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18"]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19"]
     y-axis "stars" 181 --> 185
     line [182, 183, 184, 184]
 ```
 
-2026-12-13 182 → 2026-12-18 184（+2）
+2026-12-13 182 → 2026-12-19 184（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5d51e7a022ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b7302f089c2c` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "M-Jigar/SAM3D-HMR-App 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 2 --> 8
-    line [3, 7]
+    title "M-Jigar/SAM3D-HMR-App 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 2 --> 10
+    line [3, 7, 9]
 ```
 
-2026-12-17 3 → 2026-12-18 7（+4）
+2026-12-17 3 → 2026-12-19 9（+6）
 
 
 ---

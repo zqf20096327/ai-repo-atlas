@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kpshinnik/docs_masked 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 23 --> 28
-    line [24, 27]
+    title "kpshinnik/docs_masked 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 23 --> 30
+    line [24, 27, 29]
 ```
 
-2026-11-19 24 → 2026-12-18 27（+3）
+2026-11-20 24 → 2026-12-19 29（+5）
 
 
 ---

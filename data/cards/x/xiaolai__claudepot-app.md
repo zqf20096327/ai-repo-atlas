@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaolai/claudepot-app 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 129 --> 132
-    line [131, 130, 130]
+    title "xiaolai/claudepot-app 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 129 --> 131
+    line [130, 130]
 ```
 
-2026-11-19 131 → 2026-12-18 130（-1）
+2026-11-20 130 → 2026-12-19 130（+0）
 
 
 ---

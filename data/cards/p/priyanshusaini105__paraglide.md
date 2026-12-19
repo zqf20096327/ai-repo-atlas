@@ -41,6 +41,18 @@
 > L14: Paraglide listens all the time, transcribes on your machine as you talk, and acts on your
 > L148: 1. **Hear.** Voice detection and Whisper run on your machine, so audio never leaves it.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "priyanshusaini105/paraglide 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 33 --> 40
+    line [34, 39]
+```
+
+2026-12-18 34 → 2026-12-19 39（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fd83b6d8db54` · [字段定义](../../DATASET.md)*

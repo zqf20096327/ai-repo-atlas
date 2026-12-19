@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shengyanlin/claude-overlay) · 个人维护
 
-**面向终端用户的悬浮屏幕感知 Claude Code 聊天窗**
+**悬浮屏感知的 Claude Code 聊天窗口：读屏作答并代为操作**
 
-一个置顶悬浮聊天窗口，随消息携带各显示器（或活动窗口）截图，驱动用户已有的 claude CLI 登录运行完整 Claude Code agent，可在订阅内使用而无需 API key；支持粘贴图片、附加 PDF/Word/PowerPoint 文件、多会话持久化、多实例并行、Claude/Codex 一键切换。基于 Python/Tkinter 与 claude-agent-sdk，Windows 与 macOS 通过 setup 脚本安装。默认 PERMISSION_MODE 为 bypassPermissions，README 提示其可无确认编辑文件与运行命令的安全风险，提供只读模式与 plan 模式。
+一个置顶悬浮聊天窗，随消息携带各显示器截图，让 Claude Code agent 看到真实屏幕作答，并可编辑打开的文档/表格/幻灯片、改文件、执行命令。驱动用户已有的 claude CLI 登录，使用现有订阅，无需 API key；标题栏切换可用 OpenAI Codex 或 Google AGY。基于 Tkinter 与 claude-agent-sdk，Windows 10/11 与 macOS 可用，默认 bypassPermissions，需注意其可自主改文件的安全提示，另支持只读模式与遥测退出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条消息携带每显示器最新截图以感知屏幕上下文
-- 驱动用户自身 claude CLI 登录，无需 API key
-- 可编辑已打开的幻灯片/文档/表格、修改文件并运行命令
-- 标题栏一键切换 Claude 或 Codex（各自登录）
+- 每条消息携带显示器截图，屏幕感知回答
+- 运行完整 Claude Code agent，可编辑文件与执行命令
+- 复用用户自有 claude/codex/agy CLI 登录与订阅，无 API key
+- 会话重启可恢复，支持多实例与文件/图片附件
 
 ## 适用场景
 
-- 在任意应用中直接向 Claude 提问当前屏幕内容
-- 让 agent 直接修改正在编辑的文档或表格
-- 多任务并行运行多个命名的悬浮对话
+- 不切换窗口向 Claude 提问当前屏幕上的报错
+- 让 agent 直接修改打开的幻灯片或表格
+- 在自有 Claude 订阅额度内使用桌面悬浮助手
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L16: **Claude Overlay** is a small always-on-top chat window that floats over whatever you're
-> L29: - 👁️ **Sees what you see.** Every message carries a fresh screenshot of each monitor (or
-> L147: The overlay is not an API client. It starts the `claude` CLI you already have installed
+> L149: Overlay (Tkinter UI)  →  claude-agent-sdk  →  your `claude` CLI  →  Anthropic
+> L155: The overlay is not an API client. It starts the CLI you already have installed
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "shengyanlin/claude-overlay 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-03", "2026-12-07", "2026-12-18"]
+    title "shengyanlin/claude-overlay 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-19"]
     y-axis "stars" 103 --> 109
-    line [104, 105, 106, 108]
+    line [104, 105, 106, 108, 108]
 ```
 
-2026-11-19 104 → 2026-12-18 108（+4）
+2026-11-20 104 → 2026-12-19 108（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `98dc865ea56d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dfc6a69d366a` · [字段定义](../../DATASET.md)*

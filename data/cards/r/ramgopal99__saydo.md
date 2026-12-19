@@ -41,6 +41,18 @@
 > L17: Tell your computer what to do, by voice or by typing, in your own language. Saydo looks at the screen, makes a plan
 > L19: It is free, it runs on your computer, and you bring your own AI: OpenAI, Claude, Gemini, Grok, OpenRouter, or a mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ramgopal99/saydo 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-18 5 → 2026-12-19 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `31c720ef122d` · [字段定义](../../DATASET.md)*

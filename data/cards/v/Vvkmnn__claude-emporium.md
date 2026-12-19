@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vvkmnn/claude-emporium 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 77 --> 81
-    line [80, 78, 78]
+    title "Vvkmnn/claude-emporium 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
 ```
 
-2026-11-19 80 → 2026-12-18 78（-2）
+2026-11-20 78 → 2026-12-19 78（+0）
 
 
 ---

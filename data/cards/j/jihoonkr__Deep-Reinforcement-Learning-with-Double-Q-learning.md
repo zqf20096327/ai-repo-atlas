@@ -40,6 +40,18 @@
 > L5: This repository implements the paper: **Deep Reinforcement Learning with Double Q-learning**.
 > L45: You can run Atari 2600 game with `main.py`. Running environment needs to be `NoFrameskip` from `gym` package.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jihoonkr/Deep-Reinforcement-Learning-with-Double-Q-learning 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
+```
+
+2026-12-18 62 → 2026-12-19 62（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `93a215d5ff58` · [字段定义](../../DATASET.md)*

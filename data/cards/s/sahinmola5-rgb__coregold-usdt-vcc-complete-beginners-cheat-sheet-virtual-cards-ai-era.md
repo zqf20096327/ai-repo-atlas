@@ -41,6 +41,18 @@
 > L5: **The Complete Beginner's Cheat Sheet to Virtual Cards in the AI Era: How to Use CoreGold Across Every Scenario**
 > L10: A virtual card works just like a physical Visa or Mastercard—it has a 16-digit card number, an expiration date, a 3
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 19 --> 28
+    line [20, 27]
+```
+
+2026-12-18 20 → 2026-12-19 27（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `309a941cf6cb` · [字段定义](../../DATASET.md)*

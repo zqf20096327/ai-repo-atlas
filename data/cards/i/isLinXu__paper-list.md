@@ -2,9 +2,9 @@
 
 ⭐ 175 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护
 
-**为 CV/AI 研究者自动追踪并按主题归类 arXiv 论文**
+**每日自动追踪并分类 arXiv 论文的清单站，供研究者查阅**
 
-一个自动化 arXiv 论文追踪系统：每 8 小时由 GitHub Actions 调用 Papers with Code API 拉取最新论文，补充 arXiv 链接、翻译服务、代码仓库等元数据后生成 Markdown 列表，同时输出 GitHub README 与 Jekyll 驱动的 GitHub Pages 双端页面。覆盖 20+ 计算机视觉与 AI 主题（从目标检测到扩散模型、LLM、具身智能），附带趋势图表、主题排名、高产量作者与代码覆盖率的分析面板，关键词过滤可通过 config.yaml 自定义。论文数据来自 arXiv 与 Papers with Code。
+自动化 arXiv 论文追踪系统：GitHub Actions 每 8 小时轮询 Papers with Code API，抓取 20+ 个计算机视觉与 AI 主题的最新论文，补充 arXiv 链接、翻译服务与代码仓库链接，生成 GitHub README 与 GitHub Pages 两种 Markdown 输出。附带趋势图表、主题排名、作者统计与代码覆盖率的分析面板，支持 config.yaml 自定义检索关键词与 ?view=agent 紧凑阅读模式。用户需 Python 3.10+，可 clone 后自行运行或 fork 定制。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 每 8 小时经 GitHub Actions 自动抓取与更新，零人工干预
-- 覆盖 20+ CV/AI 研究主题并按月归档
-- 自动附加 arXiv PDF、翻译、阅读、alphaXiv 讨论与代码链接
-- 提供趋势图表、主题排名、Top 作者与代码覆盖率分析面板
+- GitHub Actions 每 8 小时自动抓取与分类，覆盖 22 个研究主题
+- 自动附加 arXiv PDF、翻译、alphaXiv 讨论与代码仓库链接
+- 研究洞察面板：每日趋势、主题排名、高产作者、开源代码覆盖率
+- config.yaml 可配置检索关键词，支持 --dry-run 预览与按主题抓取
 
 ## 适用场景
 
-- 每天快速浏览自己研究方向的最新 arXiv 论文
-- 按月份档案回溯某主题的历史论文
-- 查看各研究方向的活跃度趋势与开源代码覆盖率
-- Fork 后自定义关键词过滤，追踪个性化主题列表
+- 按主题浏览最新的计算机视觉与 AI 论文
+- 为特定研究方向配置关键词自动追踪文献
+- 查看某领域的月度存档与研究趋势统计
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "isLinXu/paper-list 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-19"]
     y-axis "stars" 169 --> 176
     line [170, 171, 172, 173, 174, 175, 175]
 ```
 
-2026-11-19 170 → 2026-12-18 175（+5）
+2026-11-20 170 → 2026-12-19 175（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6e4cdd969424` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `67e7c086976e` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Microblink 维护的 iOS 原生证件扫描 SDK，含核心 BlinkID 框架与可
 
 ```mermaid
 xychart-beta
-    title "microblink/blinkid-ios 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-09", "2026-12-18"]
+    title "microblink/blinkid-ios 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-09", "2026-12-19"]
     y-axis "stars" 399 --> 402
-    line [401, 400, 401, 401]
+    line [400, 401, 401]
 ```
 
-2026-11-19 401 → 2026-12-18 401（+0）
+2026-11-20 400 → 2026-12-19 401（+1）
 
 
 ---

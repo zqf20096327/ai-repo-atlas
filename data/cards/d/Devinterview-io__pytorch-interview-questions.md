@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/pytorch-interview-questions 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-12-05", "2026-12-18"]
+    title "Devinterview-io/pytorch-interview-questions 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-05", "2026-12-18", "2026-12-19"]
     y-axis "stars" 363 --> 366
-    line [364, 365, 364, 365]
+    line [364, 365, 364, 365, 365]
 ```
 
-2026-11-19 364 → 2026-12-18 365（+1）
+2026-11-20 364 → 2026-12-19 365（+1）
 
 
 ---

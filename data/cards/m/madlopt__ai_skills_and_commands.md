@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "madlopt/ai_skills_and_commands 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-18"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-13", "2026-12-19"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-13 4 → 2026-12-18 4（+0）
+2026-12-13 4 → 2026-12-19 5（+1）
 
 
 ---

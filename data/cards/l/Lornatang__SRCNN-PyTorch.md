@@ -41,6 +41,18 @@
 > L61: python ./inference.py --inputs_path ./figure/butterfly_lr.png --output_path ./figure/butterfly_sr.png --weights_pat
 > L83: We propose a deep learning method for single image super-resolution (SR). Our method directly learns an end-to-end 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lornatang/SRCNN-PyTorch 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 151 --> 153
+    line [152, 152]
+```
+
+2026-12-18 152 → 2026-12-19 152（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e64de4c0724c` · [字段定义](../../DATASET.md)*

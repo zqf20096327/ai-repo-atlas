@@ -40,6 +40,18 @@
 > L3: A scratch-built Rust Vim-native TUI for the AI era. `vix` leverages the native Ghostty/Kitty Keyboard Protocol, feat
 > L218: |`:agent [cmd]`|Open a PTY session tagged as an AI Agent (known CLIs like `claude`, `agy`, `codex`, `aider`, `open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "danielnadar75/vix 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-18 13 → 2026-12-19 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `497a8a2e38af` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Vuetify 官方维护的 Model Context Protocol 服务器，把 Vuetify 组件库
 
 ```mermaid
 xychart-beta
-    title "vuetifyjs/mcp 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
+    title "vuetifyjs/mcp 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
     y-axis "stars" 114 --> 117
-    line [115, 116]
+    line [115, 116, 116]
 ```
 
-2026-11-19 115 → 2026-12-18 116（+1）
+2026-11-20 115 → 2026-12-19 116（+1）
 
 
 ---

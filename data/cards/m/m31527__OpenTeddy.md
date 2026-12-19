@@ -42,6 +42,18 @@
 > L26: - **Local-first.** Planning and execution run on your own hardware through
 > L36: - **One runtime, many doors.** Web dashboard, `openteddy` CLI, REST Task API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "m31527/OpenTeddy 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-18 24 → 2026-12-19 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a855dca66e6d` · [字段定义](../../DATASET.md)*

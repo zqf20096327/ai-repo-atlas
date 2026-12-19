@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "p-nickzhang-q/photo-ledger 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 14 --> 18
-    line [15, 17]
+    title "p-nickzhang-q/photo-ledger 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 14 --> 19
+    line [15, 17, 18]
 ```
 
-2026-11-19 15 → 2026-12-18 17（+2）
+2026-11-20 15 → 2026-12-19 18（+3）
 
 
 ---

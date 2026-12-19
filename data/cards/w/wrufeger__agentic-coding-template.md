@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wrufeger/agentic-coding-template 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-23", "2026-12-18"]
-    y-axis "stars" 3 --> 12
-    line [4, 10, 11]
+    title "wrufeger/agentic-coding-template 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-23", "2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 13
+    line [4, 10, 11, 12]
 ```
 
-2026-10-27 4 → 2026-12-18 11（+7）
+2026-10-28 4 → 2026-12-19 12（+8）
 
 
 ---

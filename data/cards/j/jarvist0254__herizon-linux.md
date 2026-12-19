@@ -40,6 +40,18 @@
 > L5: Herizon Linux is a Debian 13 desktop with an AI assistant built into the operating system. The assistant can run loc
 > L15: - **Local AI assistant.** Ask for help on your own machine. It works offline, and in Settings you control what it c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jarvist0254/herizon-linux 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-19"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-18 4 → 2026-12-19 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ce1dd338cd45` · [字段定义](../../DATASET.md)*

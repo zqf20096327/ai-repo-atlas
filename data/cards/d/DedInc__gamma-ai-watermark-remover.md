@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DedInc/gamma-ai-watermark-remover 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-18"]
-    y-axis "stars" 171 --> 174
-    line [172, 173, 173]
+    title "DedInc/gamma-ai-watermark-remover 星数(近 2 点)"
+    x-axis ["2026-11-20", "2026-12-19"]
+    y-axis "stars" 172 --> 174
+    line [173, 173]
 ```
 
-2026-11-19 172 → 2026-12-18 173（+1）
+2026-11-20 173 → 2026-12-19 173（+0）
 
 
 ---

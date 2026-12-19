@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "caralhoa5de5-blip/Gemini-Canvas-Proxy 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-18"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-17", "2026-12-19"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-12-17 13 → 2026-12-18 13（+0）
+2026-12-17 13 → 2026-12-19 12（-1）
 
 
 ---
