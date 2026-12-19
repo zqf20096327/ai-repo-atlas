@@ -2,15 +2,15 @@
 
 ⭐ 39 · Elixir · MIT · 推送 2026-12-13 · [GitHub](https://github.com/agoodway/html2markdown) · 个人维护
 
-**Elixir 库：把 HTML 转成 Markdown，供内容提取与 RAG 使用**
+**给开发者的 Elixir HTML 转 Markdown 库，过滤非正文元素**
 
-Elixir 语言的 HTML 转 Markdown 库，面向内容提取场景：自动过滤导航、脚本、广告等非内容元素，支持 HTML5 语义元素、表格、嵌套列表、实体解码，并可通过选项自定义 navigation_classes、non_content_tags 等过滤行为。以 Hex 依赖（~> 0.3.2）安装，文档发布于 hexdocs.pm。README 列出网页抓取、内容迁移、邮件处理三类用例，主题标签含 rag，可作为 RAG 管道中的文档预处理环节。MIT 许可。
+Elixir 编写的 HTML→Markdown 转换库，面向内容提取场景：移除导航、广告、脚本等非正文元素，支持 HTML5 语义标签、表格转 Markdown、HTML 实体解码，并可配置过滤规则（如指定导航 CSS 类、非正文标签）。通过 Hex.pm 依赖引入，README 给出网页抓取、内容迁移、HTML 邮件清理三类用法示例，覆盖标题、列表、链接、图片、代码块、引用等元素。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ Elixir 语言的 HTML 转 Markdown 库，面向内容提取场景：自动过滤
 
 ## 能力要点
 
-- 自动移除导航、广告等非内容元素的内容提取
-- 表格、嵌套列表、HTML5 语义元素与实体解码支持
-- 可通过选项配置过滤与处理行为
+- 自动移除导航、广告等非正文元素的内容提取
+- HTML 表格转 Markdown 表格与实体解码
+- 可配置过滤行为（navigation_classes、non_content_tags）
+- 通过 mix.exs 依赖引入，支持 Elixir 1.15-1.17 / OTP 25-27
 
 ## 适用场景
 
-- 抓取网页后提取可读正文并转为 Markdown
-- 把存量 HTML 内容迁移为 Markdown 格式
-- RAG 管道中清洗 HTML 文档供向量化使用
+- 抓取网页后提取正文为 Markdown
+- 将存量 HTML 博客内容迁移为 Markdown
 - 清理 HTML 邮件为纯文本存储
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: Convert HTML to clean, readable Markdown. Designed for content extraction, this library handles common HTML patterns
-> L12: Add `html2markdown` to your list of dependencies in `mix.exs`:
+> L33: - **Smart Content Extraction**: Automatically removes navigation, ads, and other non-content elements
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c0217e437439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b2e10b3d6ac2` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Wlaeg/antigravity-pet
 
-⭐ 39 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Wlaeg/antigravity-pet) · [官网](https://wlaeg.github.io/antigravity-pet/) · 个人维护 · 中文 README
+⭐ 39 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Wlaeg/antigravity-pet) · [官网](https://wlaeg.github.io/antigravity-pet/) · 个人维护
 
-**Google Antigravity 桌面像素宠物插件，实时显示 agent 任务状态**
+**Google Antigravity 的开源像素桌面宠物插件，实时展示 agent 状态**
 
-为 Google Antigravity 设计的 Windows/macOS 桌宠插件，通过 hooks.json 接入 Antigravity 生命周期事件，按优先级显示多会话状态（Needs Input/Blocked/Ready/Running/Idle），支持气泡内审批高危命令、双击反向派活。内置 8 款像素角色，支持 1 张图片孵化自定义宠物、社区宠物包、11 种语言界面与 GitHub Releases 自更新。Windows 端用系统自带 csc.exe 编译，macOS 端用 swiftc 编译，无第三方运行时依赖。
+以 Antigravity 插件形式安装的桌面宠物，通过生命周期钩子（SessionStart/PreToolUse 等）接收 agent 工具调用事件，在悬浮窗口以气泡、徽章与不同姿态展示 agent 正在执行的任务，支持内联批准/拒绝操作。内置 8 个像素角色、社区工坊一键安装自制宠物、单张 PNG 生成程序化动画。原生编译（Windows 用 C#/.NET，macOS 用 Swift），零运行时遥测，本地 IPC 仅绑定回环地址；Node.js 18+ 为 MCP、设置面板与配件生成所必需。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 通过 hooks.json 接入 Antigravity 生命周期，多会话状态按优先级仲裁显示
-- 气泡内 ✓允许/✕拒绝 审批按钮，双击桌宠向 Antigravity 派活
-- 内置 8 款像素角色，1 张图即可经 hatch-pet 技能孵化自定义宠物
-- 11 种语言本地化与 GitHub Releases 一键自更新
+- 通过 Antigravity 生命周期钩子实时映射 agent 工具调用状态
+- 内置社区工坊，可在设置内浏览并一键安装自制宠物
+- 单张 PNG 经程序化动画引擎生成呼吸、跳跃与挤压拉伸动作
+- 支持 11 种语言本地化与应用内自更新
 
 ## 适用场景
 
-- 后台运行 Antigravity 任务时通过桌宠获知状态变化
-- 在桌宠气泡里直接批准或拒绝 agent 的高危命令
-- 用自定义图片生成专属像素桌宠
+- 编码时在不切换窗口的情况下查看 agent 当前执行的步骤
+- agent 请求工具批准时直接在宠物气泡上批准或拒绝
+- 下载或自制像素宠物装扮桌面
 
 ## 场景标签
 
- · 领域:桌面工具/开发辅助
+ · 领域:桌面工具/agent 配套工具
 
 ## 证据(README 行号)
 
-> L5: **A native Windows & macOS pixel desktop companion plugin for Google Antigravity — zero third-party runtime dependen
-> L18: **Antigravity Pet** brings a lightweight, reactive pixel-art companion directly to your Windows & macOS desktop whi
-> L63: |**4**|`Running`|Thinking, file edits, commands (`PreInvocation` / `PostToolUse`)|Cyan halo + busy working animatio
+> L10: An open-source, native pixel-art desktop pet for **Google Antigravity** on **Windows** and **macOS**. It lives quie
+> L46: Antigravity agent ──hooks.json──▶ scripts/hook-bridge.mjs ──▶ HTTP 127.0.0.1:47821
+> L187: - **What is Antigravity Pet?** A free, open-source pixel desktop pet for Google Antigravity on Windows and macOS. 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `232d44dcf0e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `92a40a4b3fde` · [字段定义](../../DATASET.md)*

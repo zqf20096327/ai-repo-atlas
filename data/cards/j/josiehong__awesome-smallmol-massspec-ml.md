@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/josiehong/awesome-smallmol-massspec-ml) · 个人维护
 
-**小分子质谱机器学习论文与代码策展清单**
+**小分子质谱机器学习论文与数据集的策展清单**
 
-由个人研究者维护的 awesome 类策展仓库：持续收录小分子质谱相关机器学习的论文与代码链接。内容按数据库与论文两大板块组织：数据库部分覆盖分子性质（QM9/GEOM 等）、MS/MS、EAD MS/MS、保留时间、碰撞截面积五类数据集；论文部分含综述、数据库讨论、分子表示学习（点基/图基/序列基）及质谱性质预测，多数条目附代码仓库链接。定位为学术资源导航，不含可安装运行的软件本体。
+面向小分子质谱与色谱领域的机器学习论文列表：按综述、数据库讨论、分子表示学习（点基/量子基、图基自监督与监督、序列基）等类别组织条目，每条论文附代码仓库链接，并单列所用数据集（分子性质、MS/MS、保留时间、碰撞截面等）。清单声明经过筛选而非完备（附选择标准），欢迎贡献。面向质谱/代谢组学方向的研究者查找方法与基准数据。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录 QM9、GNPS、NIST23、MassSpecGym 等多类质谱与分子性质数据库
-- 按点基/图基（自监督与监督）/序列基组织分子表示学习论文
-- 多数论文条目附 GitHub 代码链接
+- 论文按方法类别组织并附代码仓库链接
+- 单列数据集章节，覆盖 MS/MS、保留时间、CCS 等基准
+- 附引用增长统计（OpenAlex 2020–2026）与筛选政策说明
 
 ## 适用场景
 
-- 查找小分子质谱机器学习方向的论文与对应代码
-- 为质谱谱图预测、分子表示学习选型调研数据集与方法
-- 跟踪该领域的综述与数据库讨论
+- 查找小分子质谱预测方向的可复现论文与代码
+- 为分子表示学习选择合适的基准数据集
+- 了解质谱 ML 领域综述与代表性模型脉络
 
 ## 场景标签
 
@@ -36,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L9: Keep updating the awesome machine-learning papers and codes related to small molecules mass spectrometry. Please not
-> L65: - [Annu. Rev. Anal. Chem. 2025] Hong, Yuhui, et al. Machine Learning in Small-Molecule Mass Spectrometry
+> L9: Machine learning papers with code for small-molecule mass spectrometry and chromatography, plus the datasets they us
+> L63: ## Papers
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `401b34704b53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d2a03dff56d7` · [字段定义](../../DATASET.md)*

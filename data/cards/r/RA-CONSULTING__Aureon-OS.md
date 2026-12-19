@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/RA-CONSULTING/Aureon-OS) · [官网](https://aureonzorzatechnologies.pl) · 组织维护
 
-**面向交易研究与可控自治任务的 AI 操作层系统**
+**面向证据密集型工作的自主 AI 操作层，含交易研究**
 
-由 R&A Consulting（Aureon Zorza Technologies）发布的 Python 3.11+ 项目，定位为证据密集型工作的 AI 操作层，包含自治 operator、交易研究、行星/HNC 研究与编码组件。README 明确当前发布边界与 go-live 均为 HOLD：守护式 smoke 关闭实盘交易与外部 LLM，exchange key 未设置则不产生真实订单；公开 MCP 仅开放只读的阶段 1-2，阶段 3-4（矿工、交易）保持关闭，并提供 require-pin 提交校验机制。提供 install.sh/install.cmd 安装脚本与离线 pytest 路径，附操作手册文档。
+Aureon OS（Harmonic Nexus Core）是一个 Python 3.11+ 与 Node.js 20 的本地栈，包含 operator API、公共 MCP 服务器、前端仪表盘与 HNC/Auris/QGITA 内进程报告，定位为证据密集、高控制度工作的 AI 操作层，覆盖交易研究、自主操作与研究场景。默认 guarded 模式关闭实盘交易与外部 LLM（离线适配器），发布边界与 go-live 状态标记为 HOLD，提供 require-pin 提交哈希校验机制。源码经 install.sh/install.cmd 安装，Windows 路径声明尚未经实测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 守护式 smoke（--smoke）以离线适配器运行，强制关闭实盘交易与外部模型 HTTP
-- 公开 MCP 服务器分 4 阶段开放，当前仅只读阶段 1-2 开放
-- require-pin 机制校验源码与固定 commit（bb04503）的一致性
-- 提供确定性的 HNC/Auris/QGITA 认知报告端点（evaluate_brain）
+- 提供 operator API、MCP 服务器与仪表盘的本地栈一键 smoke 脚本（Linux/Windows）
+- guarded 模式默认禁用实盘交易、真实订单与外部模型 HTTP
+- require-pin 机制按固定提交哈希校验源码后才允许启动
+- 发布边界与 go-live 状态持续标记 HOLD，并声明无交易 track record
 
 ## 适用场景
 
-- 在不连接交易所与外部 LLM 的前提下本地运行守护式验证栈
-- 以只读模式获取行情数据与认知评估报告
-- 按文档流程评估该项目当前可运行的边界状态
+- 在离线 guarded 模式下本地运行并评估该 AI 操作栈
+- 通过公共 MCP 服务器的只读阶段（1-2 阶段）接入
+- 在未设置交易所密钥的条件下做只读行情获取与测试
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **The operating system for evidence-heavy, high-control work: a grounded AI operating layer.**
+> L8: Trading research · autonomous operator · planetary/HNC research · a coding organism — one auditable system.
 > L41: The smoke sets `AUREON_AUTONOMY_MODE=guarded`, `AUREON_LIVE_TRADING=0`, `AUREON_DISABLE_REAL_ORDERS=1`, `AUREON_DIS
-> L71: - **Public MCP stages 3 and 4.** `OPEN_PLAN_THROUGH` is 2. Stages 1 and 2 are the open read-only surface. Miner is 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `1dc6ce358244` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `d33e4736c321` · [字段定义](../../DATASET.md)*

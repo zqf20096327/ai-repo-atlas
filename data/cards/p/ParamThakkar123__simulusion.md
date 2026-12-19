@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://simulusion.co/docs) · 个人维护
 
-**研究者的 PyTorch 世界模型库：统一 API 训练与部署多种算法**
+**模块化 PyTorch 世界模型库：统一 API 训练与部署多种世界模型**
 
-以统一 PyTorch API 收录世界模型主要算法族（Dreamer v1-v3、PlaNet、IRIS、JEPA、DIAMOND、DiT、Genie），通过 create_config/create_model/make_env 工厂调用，可下钻到编码器、解码器与潜动力学骨干自行组合架构。内置 Gym/Gymnasium、DMC、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配器与 ONNX/TorchScript/TensorRT 导出；支持 YAML 运行配置、LeRobot 机器人数据读取、可自托管的训练监控平台。从 PyPI 安装，依赖 PyTorch。
+将 Dreamer、PlaNet、JEPA、IRIS、DIAMOND、DiT、Genie 等世界模型算法族整合在同一 PyTorch 接口下，通过 create_config/create_model 工厂调用，也可拆用编码器、解码器与潜在动力学组件自行组合。内置 Gym/Gymnasium、DeepMind Control、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配器与 ONNX/TorchScript/TensorRT 导出；支持 YAML 运行配置、从录制数据（含 LeRobot 机器人数据）离线训练世界模型，以及自托管的训练看板。模型可在笔记本 GPU 上从头训练演示。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 14 个算法注册表条目，统一 WorldModel 协议与共享 Trainer
-- 环境适配器（Gym/DMC/MuJoCo/Brax/Atari/Unity ML-Agents）内置
-- 支持 ONNX / TorchScript / TensorRT 导出
-- 每个模型自带可在笔记本 GPU 上从头训练的 demo，检查点发布在 Hugging Face Hub
+- 统一 WorldModel 协议与 Trainer，一套 YAML 配置覆盖各算法族
+- 支持从录制片段与 LeRobot 转换的机器人数据离线训练世界模型
+- 内置环境适配器与 ONNX/TorchScript/TensorRT 导出
+- 训练看板记录想象回放与真实片段的 PSNR 对比
 
 ## 适用场景
 
-- 在相同代码路径下对比多种 model-based RL 算法
-- 从录制片段（含 LeRobot 机器人数据）训练世界模型
-- 自托管训练仪表盘跟踪指标与想象回放
-- 组合编码器/解码器/动力学模块搭建自定义世界模型
+- 在同一套代码下切换与对比不同世界模型算法
+- 在 Atari、DMC、MuJoCo 等环境中训练 model-based RL 智能体
+- 用机器人录制数据离线训练世界模型后做目标图像规划
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L9:  Modular PyTorch library for world models — many algorithms, one consistent API.
 > L14: **Simulusion brings the major world-model families together under a single PyTorch API.** Train Dreamer, PlaNet, JE
-> L143: - Unified interfaces across world-model algorithms: one `WorldModel` protocol,
+> L168: |`dreamer`|**Dreamer**|Model-based RL with latent dynamics (alias for `dreamer-v1`)|Imagination, actor-critic|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c760c1615e54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4acb613f77dc` · [字段定义](../../DATASET.md)*

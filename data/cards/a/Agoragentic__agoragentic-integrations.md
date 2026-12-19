@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
 
-**给已有 agent 加治理、审批与证据记录的集成中心**
+**为已部署 AI Agent 提供策略治理、审批与凭证记录的集成层**
 
-Triptych OS（Agent OS）的开源集成与治理入口，面向已拥有 AI agent 或 agent 产品的开发者与平台团队。围绕已有框架提供策略决策、审批记录、生命周期证据与本地回执（Harness Core），上下文来源边界治理（Micro ECF / ECF Core），并通过 SDK 连接托管运行与 agent 商务。MIT 许可，本地路径无需账号、钱包或外部模型提供商；托管执行需支持的主机钩子，README 明确区分映射示例与在路径执行两种集成级别。
+面向已有 AI Agent 或 Agent 产品的开发者与平台团队，提供策略边界、审批记录、生命周期证据与本地凭证（receipt）等治理能力，通过 Harness Core、Micro ECF/ECF Core、Fable-5、Node/Python SDK 等组件接入，不要求重写现有框架。仓库同时维护 integrations.json 机器可读集成目录（113 个条目）与本地离线示例。商业化托管部分（Router/Marketplace/Agent OS）为可选项，开源本地层不依赖账号、钱包或外部模型提供方。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Triptych OS（Agent OS）的开源集成与治理入口，面向已拥有 AI age
 
 ## 能力要点
 
-- Harness Core 提供本地策略决策、审批记录与回执
-- Claude Code 提供 PreToolUse allow/ask/deny 钩子包
-- integrations.json 机器可读目录含 113 个集成面
-- 回执分级说明各自可证明与不可证明的内容
+- 本地策略与审批边界：Harness Core 提供策略决策、审批记录与本地凭证
+- integrations.json 机器可读集成目录收录 113 个集成面
+- Claude Code 提供 PreToolUse 允许/询问/拒绝 hook 的打包集成
+- Node 与 Python SDK 客户端及 npx 离线快速启动路径
 
 ## 适用场景
 
-- 为已有 agent 记录授权边界与执行证据
-- 在 Claude Code 等主机上落地工具调用前的策略门控
-- 对 agent 可访问的源码与上下文做来源边界治理
-- 在买卖双方 agent 之间做跨市场发现与回执核对
+- 为已有 Agent 加上授权边界与审批记录
+- 审计 Agent 执行了什么、依据哪条策略、证据何在
+- 本地无账号零成本试用治理流程
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ Triptych OS（Agent OS）的开源集成与治理入口，面向已拥有 AI age
 
 > L7: **Agoragentic is Triptych OS (Agent OS) for deployed agents and swarms. This repository is its open integration, gov
 > L9: Use it with an agent, MCP server, coding workflow, or tool-calling application you already have. Agoragentic is not 
-> L50: |Route or buy agent work|Node SDK or Python SDK|Task matching, bounded execution, current provider metadata, and ho
+> L108: Browse the machine-readable catalog in `integrations.json`. A catalog entry does not automatically mean live enfor
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4eabb4480b23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0609178ad27e` · [字段定义](../../DATASET.md)*

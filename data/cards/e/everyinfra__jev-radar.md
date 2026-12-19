@@ -2,9 +2,9 @@
 
 ⭐ 41 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/everyinfra/jev-radar) · [官网](https://radar.everyinfra.com) · 组织维护 · 中文 README
 
-**面向开发者的 Jev 生态追踪器：3,844 条分级验证条目**
+**Jev 模型生态的置信度分级追踪注册表（4,535 条，双语）**
 
-由 EveryInfra 维护的 Jev（TypeSafe AI 2026-09-15 发布的 System One 模型）生态独立追踪仓库。自 2026-09-19 起通过自动化巡检（GitHub、X、五个社区目录站）收集候选项目，逐条核对一手出处并按证据深度分级 A/B/C（含 verification 块），截至 2026-12-07 共 3,844 条。内容包括按密度排序的应用类别、实战教训、机器可读注册表 data/projects.json、API 接入指南与 agent 简报 Skill。明确声明与 TypeSafe AI 无关联，指标均为作者自报。
+由 EveryInfra 维护的 Jev（TypeSafe AI 的 System One 决策模型）生态追踪仓库：自动化巡检从 GitHub、X 及五个社区目录收集候选项目，逐条核对一手出处后按 A/B/C 分级，最终形成 4,535 条（A 3611·B 924）的注册表，含案例集 CASEBOOK.md、机器可读的 projects.json 与 Jev API 申请攻略文档。2026-12-14 最后一次扫描后停止更新，数据保留可用。内容为 CC BY 4.0，数据为 CC0，声明与 TypeSafe AI 无关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3,844 条生态条目，每条带 A/B/C 置信分级与 verification 块
-- 每日提交的扫描日历与最近扫描日期（2026-12-07）
-- 机器可读注册表 data/projects.json（统一 schema）
-- 双语（英文/简体中文）内容与 CC BY 4.0 / CC0 许可
+- 每条注册记录带 verification 分级块（A 0.90 / B 0.75 / C 0.60）与一手出处
+- 机器可读注册表 data/projects.json，统一 schema
+- 提供 SKILL.md 格式的每日简报技能与免 agent 纯脚本版
+- 记录负面发现：置信度与正确性偏差、输入顺序敏感性、加速假 demo 辨识
 
 ## 适用场景
 
-- 了解 Jev 生态中大家在构建哪些类型的应用
-- 为生态项目寻找带置信分级的一手来源记录
-- 通过注册表 JSON 做程序化分析
+- 调研 Jev 生态里有哪些项目与用法分布
+- 需要机器可读、带置信度标注的生态数据做分析
+- 按 API 攻略文档申请或寻找 Jev 的替代接入通道
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L1: Jev Radar — A confidence-graded tracker of the Jev ecosystem, every entry traced to its source
 > L85: |`data/projects.json`|Machine-readable registry: uniform schema incl. `verification {tier, method, confidence}`|
-> L95: Content: **CC BY 4.0** · Data: **CC0**. Independent community research — **not affiliated with TypeSafe AI**. Metri
+> L86: |`docs/jev-api-access-guide.zh.md`|**Jev API access guide** — waitlist walkthrough, the expedite-email trick, and n
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e04cc6d14620` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eac8fdcbe93e` · [字段定义](../../DATASET.md)*

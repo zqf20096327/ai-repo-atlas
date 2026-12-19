@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/boldaxolotl/booley) · 组织维护
 
-**面向 RTL 设计与验证的开源 Agent 开发环境**
+**给 RTL 硬件设计的开源 Agent 开发环境**
 
-Booley 将 agentic 工作流与确定性 EDA 检查结合，用于 RTL 设计与验证：为编码 Agent 提供仿真、综合、lint、FPGA 构建等统一命令，配以波形查询、变异测试与独立 Reviewer Agent 的二重审查。每个 Agent 在容器沙箱中运行，网络仅限 LLM provider；多 Agent 并行时各自使用独立 git worktree。内置基于 FuseSoC 的测试化配方，直接从工具报告读取指标，并按 area/timing/coverage 等限制度量每次提交。要求 Python 3.11+、Docker 与 Claude Code 或 Codex CLI，仅支持 Windows 与 Linux。
+Booley 是面向 RTL 设计与验证的 Agentic Development Environment：将编码 agent 沙箱化（Docker 容器，仅放行 LLM provider 网络访问），统一封装 simulate/synthesize/lint/FPGA build 等 EDA 命令，底层基于 FuseSoC 运行 Verilator、Icarus Verilog、Yosys、OpenROAD、Vivado 等工具并直接读取工具报告而非让 agent 解读日志。支持多 agent 并行（git worktree 隔离）、变异测试、指标门限度量与独立 reviewer 审查。通过 pipx 安装，需 Python 3.11+、Docker 与 Claude Code 或 Codex CLI，仅支持 Windows/Linux。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Booley 将 agentic 工作流与确定性 EDA 检查结合，用于 RTL 设计与
 
 ## 能力要点
 
-- 每 Agent 容器沙箱隔离，网络仅限 LLM provider
-- 多 Agent 并行，各自独立 git worktree 与分支
-- 内置 FuseSoC 配方，从工具报告直接读取指标
-- 变异测试与独立 Reviewer Agent 复查
+- 每 agent 独立容器沙箱，网络仅限 LLM provider
+- 基于 FuseSoC 的内置 EDA 配方，直接从工具报告读取数据
+- 多 agent 并行：独立 worktree/branch + 内存感知调度器
+- 指标门限驱动：area/timing/coverage/mutation score 度量
 
 ## 适用场景
 
-- 在沙箱中让 Agent 并行处理 RTL 设计任务
-- 对仿真、综合、lint 用统一命令驱动不同 EDA 工具
-- 按 area/timing/coverage 指标度量每次设计变更
-- 用变异测试评估 testbench 的检出能力
+- 让 agent 在沙箱中自主编写和验证 SystemVerilog/Verilog 设计
+- 多人团队统一 EDA 工具版本并行运行多个 agent
+- 对 RTL 提交自动测量 area、timing、coverage 等指标
+- 通过变异测试评估 testbench 的检错能力
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: Booley combines the speed of agentic workflows with strict, deterministic EDA
 > L3: **The open-source Agentic Development Environment (ADE) for RTL design and verification**
+> L10: Booley combines the speed of agentic workflows with strict, deterministic EDA
+> L122: or Verilog designs. It needs Python 3.11+, Git, Docker, a Claude Code or Codex
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `eb88db8125a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5dd8cfafbd23` · [字段定义](../../DATASET.md)*

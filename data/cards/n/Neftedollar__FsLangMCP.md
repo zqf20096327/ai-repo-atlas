@@ -2,9 +2,9 @@
 
 ⭐ 39 · F# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Neftedollar/FsLangMCP) · [官网](https://neftedollar.com/FsLangMCP/) · 个人维护
 
-**为 AI 编码代理提供 F# 语义级编译器智能的 MCP 服务器**
+**给 AI 编码代理提供 F# 编译器语义的本地 MCP 服务器**
 
-FsLangMCP 是一个 MCP 服务器，通过进程内 FCS（F# Compiler Service）与 FSAC LSP，为 Claude Code、Cursor、Copilot、Codex 等编码代理提供基于真实编译器的 F# 语义工具，共 35 个工具分 8 组，覆盖跨项目符号查找、编译检查、类型解析、语义重命名预览、死代码清单、诊断解释、项目概览、NuGet 程序集类型枚举等。安装方式为 dotnet 全局工具，前置要求 .NET SDK 10+，通过 --bootstrap-tools 安装匹配版本的 FSAC、ProjInfo、Fantomas。A/B 测试报告称可降低代理回退到 grep 的比例。
+FsLangMCP 是一个本地 MCP 服务器，通过 FCS（进程内编译器）与 FSAC（LSP）解析符号，为 Claude Code、Codex、Cursor、GitHub Copilot 等 MCP 客户端提供跨项目语义搜索、类型检查与重命名预览能力。提供 35 个工具，分 8 组：导航/理解、诊断/修复、重构预览、评审/清理、分析器、NuGet/类型、精确位置助手与元信息。安装为 .NET 全局工具，要求 .NET SDK 10+，通过 `--bootstrap-tools` 安装固定版本的 FSAC、ProjInfo、Fantomas 运行时工具。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ FsLangMCP 是一个 MCP 服务器，通过进程内 FCS（F# Compiler Service）
 
 ## 能力要点
 
-- 35 个 MCP 工具分 8 组：find/check、导航理解、诊断修复、重构预览、审查清理、分析器、NuGet 类型、精确位置辅助
-- 基于 FCS 进程内编译与 FSAC LSP 双通道，check 返回 clean/errors/unknown 类型化判定
-- 重构影响预览（blast-radius）与语义重命名预览，不写入磁盘
-- 内置 Workstation GC + Concurrent GC 配置，支持并行代理使用的项目路径隔离缓存
+- 35 个 MCP 工具（8 组）：语义搜索 find、类型检查 check、重命名预览、诊断解释与修复
+- 基于真实编译器（FCS 进程内 + FSAC LSP）解析符号，覆盖跨项目引用、别名 open、遮蔽绑定
+- dotnet tool 全局工具安装，--bootstrap-tools 引导固定版本的 FSAC/ProjInfo/Fantomas
+- 内置 Workstation + Concurrent GC 运行时配置，支持环境变量覆盖 GC 选项
 
 ## 适用场景
 
-- 让 AI 编码代理对 F# 项目做跨项目语义查找与编译验证
-- 在重构前预览符号重命名与影响的测试/公共 API 范围
-- 为代理解释编译器诊断代码并建议修复与 open 指令
-- 扫描死代码与 API 签名漂移用于代码审查清理
+- 让编码代理做跨项目符号追踪，替代文本搜索的误匹配
+- 编辑后立即让代理类型检查当前改动
+- 重命名前预览全量影响范围而不写文件
+- 扫描死代码、公共 API 面与 .fsi 签名漂移
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/编程语言工具链
 
 ## 证据(README 行号)
 
-> L1: # FsLangMCP — semantic F# for your AI coding agent
+> L3: **Give your agent the F# compiler.** Trace a symbol across projects, type-check an edit, or preview a rename before 
 > L20: Text search misses the semantics F# depends on — partial application, aliased `open`s, shadowed bindings, cross-pro
-> L41: Add to your MCP client config:
+> L26: **Prerequisites:** .NET SDK 10 or later on PATH. Install FsLangMCP as a .NET global tool.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `18202a23ae7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e6a33b31c6ad` · [字段定义](../../DATASET.md)*

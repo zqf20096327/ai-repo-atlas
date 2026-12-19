@@ -2,9 +2,9 @@
 
 ⭐ 51 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
 
-**硬件工程师角色技能库：为 AI agent 提供 PCB/电源/EMC 等领域技能文档**
+**为 AI 代理提供硬件工程技能文档库，覆盖 PCB/嵌入式/电源/EMC**
 
-由 51 个硬件角色技能、8 个设计评审技能和 5 个专项技能构成的技能文档库，覆盖 PCB 实现、嵌入式硬件、电源、热与机械协同设计、EMC/合规、验证、SoC/FPGA 与通信接口等 10 个工程领域，全部提供中英双语版本。安装方式为 shell 脚本（macOS/Linux/Git Bash）或 PowerShell（Windows），可按角色与语言过滤安装，支持 Codex 与 Claude Code 两类 agent。数据表/BOM/原理图评审可直接基于用户提供的文件工作，另有 KiCad CLI、JLCEDA Pro MCP、LCSC MCP 三个可选工具集成。仓库声明其内容仅作讨论与评审参考，非官方内置库。
+以 Markdown 技能文档组织的硬件工程技能库：51 个角色技能、8 个设计评审技能、5 个专项技能，中英双语，按 10 个工程领域划分（PCB、嵌入式硬件、电源、热/机械协同、EMC 合规、验证、SoC/FPGA、通信接口）。通过 curl 脚本或 PowerShell 安装器把 SKILL.md 装入 Codex 或 Claude Code 的技能目录。专项技能接受数据手册、BOM、原理图、日志、波形 CSV 等输入并给出带溯源的分析；文档强调结论需用户对照数据手册与实测验证，非项目正确性保证。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 51 个角色技能 + 8 个设计评审技能 + 5 个专项技能，中英双语同步维护
-- 专项技能可分析数据表、BOM、原理图、日志与示波器波形并溯源到证据
-- 可选集成 KiCad CLI、JLCEDA Pro MCP、LCSC MCP 提取设计数据与器件目录信息
-- 支持按 --lang/--role 过滤安装到 Codex 或 Claude Code
+- 51 个角色技能 + 8 个设计评审技能 + 5 个专项技能，全部中英双语
+- 专项技能覆盖数据手册对比、BOM 审计、原理图评审、日志分析、波形分析
+- 可接 KiCad CLI、JLCEDA Pro MCP、LCSC MCP 提取设计数据与器件信息
+- 提供 curl/PowerShell 安装器，支持按语言与角色筛选安装
 
 ## 适用场景
 
-- 给 AI agent 安装硬件角色技能辅助原理图与 PCB 约束评审
-- 用 BOM Audit 技能核查装配表的重复、缺漏与数量错误
-- 用示波器波形分析技能从 CSV 重新计算边沿时序与纹波
-- 板卡发布前的 EVT/DVT 问题闭环与设计评审准备
+- STM32 控制板原理图评审时让 AI 代理按角色给出评审意见
+- 用 BOM Audit 技能核对装配表的位号重复与缺料问题
+- 板卡放行前做 EVT/DVT 阶段的硬件设计评审
+- 示波器波形 CSV 让代理重算边沿时序与过冲
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L14: `hardware-agency-agents` is an open-source library of hardware engineering skills. Choose a design or review role b
-> L79: - 51 hardware role skills, 8 hardware design review skills and 5 specialized skills, all available in English and C
-> L72: - This repository is a collection of hardware skill documents, not an official built-in library for any single agen
+> L76: - This repository is a collection of hardware skill documents, not an official built-in library for any single agen
+> L83: - 51 hardware role skills, 8 hardware design review skills and 5 specialized skills, all available in English and C
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e287807fff77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b21bf0eb00b8` · [字段定义](../../DATASET.md)*

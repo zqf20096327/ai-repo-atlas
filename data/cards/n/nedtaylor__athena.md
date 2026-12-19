@@ -2,9 +2,9 @@
 
 ⭐ 41 · Fortran · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nedtaylor/athena) · 个人维护
 
-**面向物理应用的 Fortran 神经网络库：CNN、图网络与 PINN**
+**给 Fortran 科学计算用户提供神经网络训练部署库**
 
-ATHENA 是以 Fortran 编写的神经网络开发库，侧重卷积神经网络，支持 1/2/3 维卷积、批归一化、dropout/dropblock 正则化层与平均池化等层类型；通过消息传递层支持图神经网络，并借助自动微分支持物理信息神经网络（PINN）。主要面向材料科学等物理领域研究场景，利用 Fortran 的数组运算与高性能计算生态。提供 fpm、CMake、Spack 三种构建途径，含 MNIST 示例与可选 Weights & Biases 集成；需要 Fortran 2018 及以上编译器与 graphstruc 库。
+ATHENA 是一个用于开发、训练和部署神经网络的 Fortran 库。核心能力包括通过抽象接口扩展层/激活/优化器/损失函数、图神经网络与物理信息神经网络等科学 ML 架构、原生图数据支持与内置自动微分。面向材料科学、等离子体物理、计算流体力学等需要与大型 Fortran 模拟代码集成的场景。构建依赖 Fortran 2018 编译器、fpm/CMake/Spack 及 coreutils/graphstruc/diffstruc 库，支持 OpenMP 线程化构建与可选 wandb 集成。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ATHENA 是以 Fortran 编写的神经网络开发库，侧重卷积神经网络�
 
 ## 能力要点
 
-- 支持 1/2/3 维卷积、批归一化、dropout/dropblock 与平均池化层
-- 消息传递层实现图神经网络，自动微分支持物理信息神经网络（PINN）
-- 提供 fpm/CMake/Spack 构建与 MNIST 示例程序
-- 可选 wandb-fortran 集成，支持训练日志与超参扫描
+- 通过抽象接口实现扩展，无需修改核心代码
+- 支持图神经网络、PINN、神经算子与逆设计架构
+- 内置自动微分与图数据原生支持
+- 纯 Fortran 端到端工作流，支持 OpenMP 并行
 
 ## 适用场景
 
-- 在 Fortran/HPC 项目中构建卷积或图神经网络
-- 材料科学中基于电荷密度与原子结构的学习任务
-- 以 PINN 求解物理问题（如 Burgers 方程示例）
+- 在大型 Fortran 模拟代码中嵌入神经网络训练与推理
+- 基于 PINN 求解物理问题
+- 图结构数据的消息传递神经网络建模
+- MNIST 等基准上的网络训练实验
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ ATHENA 是以 Fortran 编写的神经网络开发库，侧重卷积神经网络�
 
 ## 证据(README 行号)
 
-> L14: ATHENA (Adaptive Training for High Efficiency Neural network Applications) is a Fortran library for developing and 
-> L30: Building on this, the library also supports strongly physics-focused architectures through providing capabilties of
-> L32: One of the primary intended applications of athena is in materials science, which heavily utilises convolutional an
+> L11: ATHENA (Adaptive Training for High Efficiency Neural network Applications) is a Fortran library for developing, tra
+> L22: - __Scientific ML architectures__ — graph neural networks, physics-informed neural networks, neural operators, and 
+> L24: - __End-to-end workflows in Fortran__ — no cross-language integration layers, suited to large-scale codes in materi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ccfce2f7c8ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8ffa93f40d75` · [字段定义](../../DATASET.md)*

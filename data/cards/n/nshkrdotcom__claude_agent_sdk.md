@@ -1,10 +1,10 @@
 # nshkrdotcom/claude_agent_sdk
 
-⭐ 38 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 个人维护
+⭐ 38 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
 
-**给 Elixir 开发者接入 Claude Code CLI 的 SDK**
+**Elixir 开发者的 Claude Code CLI SDK，提供流式消息处理**
 
-面向 Elixir/Erlang (BEAM) 生态的 SDK，将 Claude Code CLI 作为运行时契约，声称对标官方 claude-agent-sdk-python。以 Hex 包形式通过 mix.exs 安装；不捆绑 CLI，需另行以 npm 安装 Claude Code CLI（依赖 Node.js）。提供流式消息处理、生命周期 hooks、权限回调、SDK MCP 路由与 query/Streaming/Client 三层 API；认证支持 API key、OAuth token、CLI 登录三种方式；后端支持 Anthropic 直连及 AWS Bedrock、Google Vertex、Ollama 环境变量接入。MIT 许可。
+面向 Elixir/Erlang VM 生态的第三方 SDK，以 Claude Code CLI 为运行时契约，提供流式响应、生命周期钩子、权限控制与经 MCP 的进程内工具执行，目标与官方 Python SDK 保持高对等。需单独安装 Claude Code CLI（依赖 Node.js）方可运行。支持三种认证方式（OAuth/环境变量 API Key/CLI 登录），并可切换 AWS Bedrock 与 Google Vertex AI 后端；还支持通过注入 Anthropic 兼容环境变量使用 Ollama 作为传输后端。SDK 本身不默认模型策略，由共享核心 cli_subprocess_core 管理。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 以 Claude Code CLI 为权威运行时，流式消息处理与会话管理
-- 生命周期 hooks、权限回调与 SDK MCP 工具执行
-- 支持 AWS Bedrock、Google Vertex 云后端及 Ollama 本地后端
-- query/Streaming/Client 三层 API：批量查询、实时输出、多轮控制
+- 以 Claude Code CLI 为权威运行时契约的 Elixir SDK，对齐官方 Python SDK
+- 流式响应、生命周期钩子、权限回调与 SDK MCP 路由等 Claude 原生控制
+- 支持 Anthropic API、AWS Bedrock、Google Vertex AI 后端及 Ollama 传输
+- 三种认证方式（OAuth / API Key / CLI 登录）与 governed 模式
 
 ## 适用场景
 
-- 在 Elixir 应用中构建流式输出的 AI 编码助手
-- 编排多 agent 工作流与工具增强应用
-- 以自定义权限策略构建自动化代码审查管线
+- 在 Elixir 应用中构建带实时流式输出的 AI 编码助手
+- 搭建多 agent 工作流与工具增强的 MCP 应用
+- 在企业 CI 中通过环境变量认证调用 Claude Code CLI
+- 通过 Bedrock/Vertex 云端后端访问模型
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: An Elixir SDK aiming for high parity with the official claude-agent-sdk-python while treating the Claude Code CLI a
 > L12: > **Note:** This SDK does not bundle the Claude Code CLI. You must install it separately (see Prerequisites).
-> L194: Install the Claude Code CLI (requires Node.js):
+> L173: Claude Agent SDK 0.21.2 requires Elixir 1.19 or later and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2e2beb1be0dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b310835fe1f1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · 推送 2026-12-17 · [GitHub](https://github.com/remdek/mcp-router) · 个人维护
 
-**MCP 服务器路由代理：工具混合搜索与懒加载调用**
+**MCP 代理路由：让 agent 按需搜索并调用大量 MCP 工具**
 
-面向运行多个 MCP 服务器的团队与 Agent 开发者的 HTTP 代理：将下游 MCP 服务器（stdio/HTTP/SSE/WebSocket）注册到单一 URL，工具索引进 SQLite，通过 search_tools、call_server_tool 等少量元工具暴露给 MCP 客户端，客户端无需逐个配置本地 MCP。搜索采用 BM25 + 向量混合检索，凭据保留在路由主机。技术栈为 FastAPI + SQLite（FTS5/sqlite-vec），支持 Docker Compose 部署、注册表热重载、严格白名单面 /mcp/v2 与本地 review/feedback 审计。
+在共享主机上运行的 MCP 代理路由：注册多个下游 MCP 服务器（stdio/HTTP/SSE/WebSocket），将工具索引进 SQLite，暴露 search_tools、call_server_tool 等精简路由接口，agent 通过单一 URL 接入，无需在本地逐个安装 MCP。检索采用 BM25+向量混合搜索，带 30 分钟缓存回退；支持 Bearer 鉴权、严格白名单、调用策略、输出截断（超限结果落盘可读）。面向维护多 MCP 服务器的团队/运维与需要大量工具的 agent 构建者；README 明确说明它不是单一直连本地 MCP 的替代品。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单一 URL 聚合多个下游 MCP 服务器（stdio/HTTP/SSE/WebSocket）
-- SQLite 索引上的 BM25 + 向量混合搜索与按需取 schema
-- 严格面 /mcp/v2 支持白名单与只读工具过滤，结果超限截断落盘
-- CLI 含 token 税估算（mcp-router tax），可选用 Anthropic count_tokens 精确计数
+- 混合搜索（BM25+向量）按需查找工具，避免全量加载上下文
+- 单一 HTTP 端点代理多个下游 MCP 服务器，凭证留在路由主机
+- 输出守卫：超限结果截断为 JSON 并落盘，可用 read_call_artifact 读取
+- tool tax 估算工具定义 token 开销，支持 Anthropic count_tokens 精确统计
 
 ## 适用场景
 
-- 在共享主机上统一管理多个 MCP 服务器，客户端只配一个 URL
-- Agent 需要大量工具但不想在每个客户端配置里粘贴服务器与密钥
-- 对不可信客户端只暴露经筛选的工具子集
+- 在共享主机统一管理多个 MCP 服务器，给 Cursor/Claude Desktop 一个稳定 URL
+- agent 需要几十个工具但不想在客户端配置每个服务器
+- 公网暴露时通过 Bearer 鉴权与白名单控制可访问工具子集
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/MCP 工具路由
 
 ## 证据(README 行号)
 
 > L7: MCP proxy with lazy tool loading and hybrid search. Clients connect by URL only — no local MCP install on the agent 
 > L21: - exposes a small router surface (`search_tools`, `call_server_tool`, …) so agents find and call tools without load
+> L44: |Index|SQLite + FTS5 (BM25) + sqlite-vec ANN (cosine fallback if sqlite-vec unavailable)|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4cb03574c677` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `641b0fcc737e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Kotlin · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/HnDK0/MiruTime) · [官网](https://github.com/HnDK0/MiruTime/releases) · 个人维护
 
-**Android 上的开源小说/漫画/视频阅读器，支持 Lua 插件源与内置翻译**
+**安卓开源小说/漫画/视频阅读器，内置 LLM 翻译与离线阅读**
 
-面向 Android 8.0+ 的免费开源阅读器，覆盖小说、漫画、有声书与视频。内容源以 Lua 插件形式安装（来自仓库或本地 .lua 文件），本地支持 EPUB/FB2/TXT/PDF/CBZ 导入并规定各格式的内存上限。阅读器内置文本翻译（标准与对照模式、章节级翻译队列），提供带后台播放的 TTS、下载管理、书源迁移、备份恢复与 EPUB 导出。翻译需通过外部后端，免费后端与付费 API 均可配置。APK 安装或 Android Studio 源码构建。
+面向 Android 8.0+ 的开源阅读应用，覆盖小说、漫画与视频三类内容。内容源以 Lua 插件形式从仓库或本地 .lua 文件安装；本地支持 EPUB/FB2/TXT/PDF 导入（各格式有大小上限）及 OPDS 目录。AI 相关功能包括：阅读器内文本翻译（Google/Gemini/OpenAI/Anthropic/DeepL/Yandex 等后端，支持并行对照模式）、漫画页的端侧文字检测+OCR+擦除+重排版翻译流程，以及带后台播放的 TTS。提供 APK 下载与源码构建两条路径，漫画翻译为独立实验版 APK，需约 2.5 GB 空闲内存。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Lua 插件书源，支持仓库安装与本地 .lua 文件
-- 内置章节翻译，支持 OpenAI/Anthropic/Gemini/DeepL/Yandex 等 11 种后端
-- TTS 后台播放、下载管理、书源迁移与备份恢复
-- 本地 EPUB/FB2/TXT/PDF/CBZ 导入与 OPDS 目录、有声书支持
+- Lua 插件制内容源，支持仓库安装与本地 .lua 文件校验安装
+- 阅读器内翻译支持 11 种后端，OpenAI 兼容模式可接 OpenRouter/DeepSeek/Ollama/本地 LLM
+- 漫画翻译端侧运行：检测、识别（PP-OCRv6，约 68 MB 模型下载）、擦除、回排，仅识别文本上传翻译服务
+- 本地 EPUB/FB2/TXT/PDF 导入与 OPDS 2.0/Atom 目录支持，含有声书流式播放
 
 ## 适用场景
 
-- 在 Android 上通过插件源读小说、看漫画和视频
-- 阅读外文书籍时在阅读器内直接翻译并保留原文对照
-- 下载章节后离线阅读并用 TTS 听书
-- 从其他阅读器应用迁移书源与备份
+- 在安卓上通过 Lua 插件源阅读轻小说与漫画并离线下载章节
+- 用本地 LLM 或免费翻译后端将外文小说翻译成母语对照阅读
+- 端侧翻译漫画对话气泡且不上传页面图片
+- 管理本地 EPUB/FB2 图书库并使用 TTS 听书
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Free and open source reader for novels, manga and video on Android.
 > L38: - In-reader translation with standard and parallel (original next to translation) modes
-> L92: OpenAI-compatible mode works with OpenRouter, Mistral, DeepSeek, Ollama and any compatible endpoint, including loca
+> L43: - Manga page translation: on-device text detection, OCR and lettering; only the recognised text goes to the transla
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `59f3d22e31a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b1df640bbada` · [字段定义](../../DATASET.md)*

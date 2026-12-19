@@ -1,10 +1,10 @@
 # tianyi-zhang-02/cooking-agi
 
-⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 个人维护 · 中文 README
 
-**面向 ML/LLM 学习者的中英双语图解笔记站**
+**中英双语 ML/LLM 学习笔记网站，免费阅读**
 
-免费阅读的中英双语机器学习与大模型学习笔记站，内容覆盖 Transformer、BERT、CLIP 多模态、深度强化学习、Post-training、推理与服务、Agent 等主题，配有逐步图示、 worked examples 与编码练习。按入门/面试复习/专题深挖/技术史等阅读路线组织，记录阅读进度并支持备份导出。社区可通过 issue 反馈、PR 修正内容；笔记为 CC BY 4.0，代码为 MIT。Python 3.12 本地构建即可运行，无需数据库。
+以静态站点形式发布的机器学习与大语言模型双语学习笔记，覆盖 Transformer 架构、训练与后训练、推理与 Agent、AI 基础设施等主题，配有逐步图示、手推公式示例和编码练习，附带技术时间线与面试自查路线。无需注册即可阅读，进度保存在浏览器本地。本地运行只需 Python 3.12 与几个 pip 包，无数据库；提供脚本将笔记检索接入 Claude/Codex 等编程助手的对话（本地搜索，Node.js 22.13+）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 中英双语对照笔记，含逐步图示与编码练习
-- 覆盖模型原理、训练（RLHF/Post-training）、推理部署与 Agent 等主题
-- 按读者目标提供入门/面试/专题等阅读路线
-- Python 3.12 本地构建站点，无需数据库
+- 中英双语笔记，含逐步图示与手推梯度/Token 追踪示例
+- 按学习目标组织路线：面试准备、ML 入门、专题深入、历史脉络
+- 可本地构建运行，无数据库依赖，进度存于浏览器
+- 提供脚本把本地笔记检索接入编程助手对话（含 CLI/MCP）
 
 ## 适用场景
 
-- 零基础入门机器学习并动手训练一个小模型
-- 面试复习时用自测题检验对各主题的解释能力
-- 系统学习 Transformer、RLHF 等某一专题
-- 浏览芯片、网络等技术发展时间线
+- 准备 ML/LLM 岗位面试，自查 Q、K、V 等基础概念
+- 从头学习 Transformer 架构与训练原理
+- 查阅某个主题的论文、讲义与可运行示例的对照笔记
+- 在编码时让 AI 助手引用本地笔记检索结果
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Bilingual notes on ML and language models.** Work through a training step on paper, follow a token through a Trans
+> L3: **Bilingual notes on ML and language models.** Work out a gradient by hand or follow a token through a Transformer.
+> L9: Free to read, no sign-up. Progress stays in your browser. Export a backup from My reading before switching devices.
 > L52: These are working notes, not an official curriculum. We share public knowledge, never company-specific material. No
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c5dc72a0c4d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f983e7edf490` · [字段定义](../../DATASET.md)*

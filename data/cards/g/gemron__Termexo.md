@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 128 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 128 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
 
-**本地终端工作台：为多个编码 Agent 提供终端管理与手机重连**
+**给编码 agent 提供本地终端工作台：多 agent 并行、会话恢复与手机接管**
 
-基于 Tauri 2 与 Angular 构建的本地优先终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 八个编码 Agent 各分配一个项目终端，支持会话恢复、跨 Agent 任务交接、浮动状态提示、MCP 本地控制（让一个 AI 操作另一个 Agent 的终端）、通过自建 relay 或局域网/VPN 从手机重连，另有配套的 Fleet 多机任务路由应用。MIT 许可，不包含模型订阅，需自行安装各 Agent CLI 与模型访问。
+基于 Tauri 2 + Angular 22 的本地终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 八种 agent 各开一个项目终端；核心机制包括本地 MCP 服务器（让一个 AI 操作另一个 agent）、原生会话搜索恢复、跨 agent 会话交接包、浮动 HUD 提示待处理终端、自建 relay/局域网/VPN 的手机远程接管，以及配套的 Fleet 多机任务路由应用。MIT 许可，无需账号，不包含模型订阅；MCP 与远程访问默认关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 八个编码 Agent 的并列终端管理与原生会话恢复
-- MCP 本地服务器：用自然语言让 AI 列出/操作工作区与终端
-- termexo-relay 手机远程重连，会话帧 AES-256-GCM 加密
-- Termexo Fleet 按任务难度在多机节点间路由任务
+- 本地 MCP 服务器让 AI 用自然语言控制工作台与终端
+- 支持八种编码 agent CLI，自动连接免配置
+- 原生会话搜索恢复与跨 agent 交接（handoff）
+- 自建 relay 或可信 LAN/VPN 从手机重连终端，AES-256-GCM 加密会话
 
 ## 适用场景
 
-- 同时运行多个编码 Agent 分工实现、测试与审查
-- 离开电脑后从手机查看进度并回复批准请求
-- 在多个项目间用工作区组织终端、布局与配置
-- 多台机器之间按模型与账户分配任务
+- 同时给多个 agent 分派实现、测试、代码审查并跟进进度
+- 离开工位后用手机查看输出、回应审批和发送指令
+- 把一段会话连同上下文交接给另一个 agent 或接手的工程师
+- 用 Fleet 在多台机器间按难度路由任务并做限额故障转移
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  A local terminal workbench for your coding agents.
 > L25: Let Claude Code implement a change while Codex reviews the diff beside it. Termexo gives each agent a terminal in y
-> L85: ## Let one AI operate another: start in three steps
 > L89: 1. Open **Settings → AI control (MCP)**. Enable the local server, keep automatic connection checked, and allow term
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dc6db359c4a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `326132da18d8` · [字段定义](../../DATASET.md)*

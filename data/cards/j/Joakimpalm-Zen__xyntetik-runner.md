@@ -2,9 +2,9 @@
 
 ⭐ 34 · C · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
 
-**单二进制 GGUF 本地推理引擎：拟合预估、量化、签名可复现**
+**给本地跑 LLM 的开发者：单文件 C 语言 GGUF 推理引擎**
 
-用纯 C 编写的单文件 GGUF 推理引擎，无 Python 依赖。核心能力包括：下载前读取模型前几 MB 预判是否适配本机（--info fit）、按目标体积自行量化生成模型文件（runner derive）、KV 缓存压缩（--kv k8v4/q8）、空闲时低内存驻留、token 用尽时工具调用仍可解析，以及运行记录签名与重放。提供 HTTP 服务与终端交互，兼容 OpenAI/Anthropic API，CPU/CUDA/Metal 后端，Apache 2.0 许可。
+用纯 C 从零实现的单一二进制 GGUF 推理引擎，提供 HTTP 服务、OpenAI/Anthropic 兼容 API、终端交互聊天，支持量化文件制作（derive/rewrite）、KV 缓存压缩、LoRA 训练与可签名重放的运行记录。特色机制包括下载前读取文件头部预测模型能否装下、空闲内存占用低、token 耗尽时工具调用仍可解析。支持 CPU、NVIDIA GPU 与 Apple Silicon（Linux/macOS/Windows），Apache 2.0 许可。模型按清单验证，未知模型按名称拒绝。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 下载前用模型头 16 MB 预判 GPU/CPU 层切分（70/72 测试命中）
-- runner derive 一条命令量化模型并写入保真度测量
-- --kv k8v4 将上下文缓存压至约 41% 体积
-- 每次运行可签名并字节级重放；工具调用在 token 耗尽时仍可解析
+- 读取模型前 16 MB 即预测在本机的 GPU/CPU 分层方案（72 例测试中命中 70 例）
+- 单一 C 语言二进制，无 Python 与其他底层依赖
+- 兼容 OpenAI 与 Anthropic API，标准 GGUF 文件
+- 运行可签名重放，微调输出逐字节可复现
 
 ## 适用场景
 
-- 下载 20GB 模型前先判断本机显存/内存是否装得下
-- 本地起一个兼容 OpenAI API 的推理服务供 agent 调用
-- 自行生成经过保真度测量的量化模型文件
+- 在本地笔记本/工作站起一个兼容 OpenAI API 的模型服务
+- 下载大模型前先判断它能否装进我的显卡和内存
+- 自己量化压缩模型文件并测量与原模型的偏差
+- 给编码 agent 接一个本地推理后端
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` `微调` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L41: - **One file.** A single program written from scratch in plain C. No Python,
 > L45: - **Speaks what your tools speak.** Standard GGUF model files and the OpenAI
-> L46:  and Anthropic APIs, so your apps and coding agents connect without changes.
+> L52: - **Yours.** Free forever under Apache 2.0, built in Sweden, and your prompts
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `84141e07c9eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5f84837f0635` · [字段定义](../../DATASET.md)*

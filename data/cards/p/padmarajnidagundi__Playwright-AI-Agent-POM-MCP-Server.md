@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server) · 个人维护
 
-**基于 POM 的 Playwright 测试框架，经 MCP 服务器供 AI agent 运行与分析**
+**基于 POM 的 Playwright 测试框架，带 MCP Server 供 AI agent 调用**
 
-以 Playwright 为核心的 Web/API/移动测试框架，采用 Page Object Model 组织代码：selectors 与 UI 动作集中在 tests/pages，场景断言放在 spec，测试数据集中在 tests/data。提供 e2e、无障碍、契约、安全、移动、韧性等分类目录及对应 npm 脚本，CI 输出 HTML 报告、trace、JSON/JUnit 结果。AI 侧通过本地 MCP 服务器暴露 run_tests、analyze_failures、propose_locator_repair 等工具，供兼容 agent 在框架约束下运行测试、分析失败并提案定位器修复；运行需 Node.js 20+。
+一个将 Playwright、Page Object Model（POM）架构与 MCP Server 结合的 Web/API/无障碍/安全/韧性/移动端自动化测试框架。测试按 e2e、accessibility、contract-tests、security-tests 等目录分类组织；Reporter 生成 AI 可读的 ai-report.json 归一化失败报告；MCP server 暴露 run_tests、analyze_failures、propose_locator_repair 等 11 个工具，让兼容 agent 在 POM 护栏内运行测试、分析失败并提案定位器修复。要求 Node.js 20+，通过 npm 安装运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 服务器暴露 11 个工具：运行测试、读取结果、失败分析、trace 摘要、定位器修复提案等
-- Reporter 生成 AI 可读的 test-results/ai-report.json，含归一化状态与根因提示
-- 按 QA 需求划分 tests/ 目录：e2e、无障碍、契约、安全、移动、网络韧性等
-- 修复工具仅限 POM 范围，定位器变更经护栏审批后应用并复跑验证
+- MCP server 提供 11 个工具：运行测试、分析失败、追踪摘要、定位器修复提案等
+- 修复工具限定为 POM-only，定位器变更经护栏审批后应用
+- 生成归一化的 ai-report.json 失败报告，含根因提示
+- 测试分类覆盖 e2e、无障碍、API 契约、安全、移动端、网络韧性等
 
 ## 适用场景
 
-- 团队将 Web 应用按 POM 约定接入自动化回归测试
-- AI agent 通过 MCP 工具代为运行测试套件并归因失败
-- CI 中以格式化、类型检查与冒烟套件作为合并门槛
+- 让 AI agent 通过 MCP 协议运行和分析 Playwright 测试套件
+- 以 POM 架构组织团队 Web 应用自动化测试并接入 CI 质量门禁
+- AI 辅助的测试失败分诊与定位器自愈修复
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L255: - **MCP server** lets compatible agents run tests and inspect results without bypassing framework guardrails.
+> L3: A practical Playwright, Page Object Model (POM), and AI-agent testing framework for web, API, accessibility, securit
 > L298: The MCP server exposes tools for listing specs, running tests, reading results, analyzing failures, generating tes
-> L303: npm run mcp:server
+> L306: The server exposes these MCP tools:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `9cd875b60fd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c8e2242d30d2` · [字段定义](../../DATASET.md)*

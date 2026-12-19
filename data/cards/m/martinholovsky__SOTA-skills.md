@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/martinholovsky/SOTA-skills) · [官网](https://probably.group) · 个人维护
 
-**为 AI 编码助手提供 43 项工程实践技能库**
+**给 AI 编码代理装载工程最佳实践的 43 项技能库**
 
-面向 Claude Code 等编码 agent 的技能指令库：43 个技能（350 文件）覆盖安全编码、云、合规、UX 写作等，按 BUILD/AUDIT 两种模式路由，仅在任务命中时加载对应规则文件，并在每轮重新陈述规则以在长上下文中保持生效。安装方式为 Claude Code 插件市场或 git clone 后运行 install.sh 软链到 .claude/skills。带 7 个 slash 命令（初始化、审计、深度审计、无人值守等）。作者给出 59%→98% 的覆盖度测量；非 Claude Code 的 agent 不支持逐轮重述机制。
+面向 Claude Code 及读取 AGENTS.md 的代理的技能库，含 43 项技能（351 文件，约 9.5 万行），覆盖安全编码、供应链、云与身份、合规（GDPR/HIPAA/PCI DSS 等）与 UX 写作，提供 BUILD 与 AUDIT 两种模式。核心机制为路由器按任务加载匹配规则文件、每轮重申指令并在交付前复查。自述以未加引导的模型为基准测得最佳实践覆盖率约 59% 升至约 98%。经 Claude Code 插件市场或 git clone 加符号链接安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 43 个技能按任务路由加载，规则每轮重述（Claude Code hook 实现）
-- BUILD + AUDIT 双模式与 7 个 slash 命令
-- 内置 OWASP、SLSA、GDPR、NIST 等标准条目引用
-- 提供 git clone + install.sh 的源码安装方式
+- 43 项技能（351 文件、约 95k 行），BUILD + AUDIT 双模式
+- 路由器按任务加载规则，每轮重申以在长上下文中保持约束
+- 内置 7 个斜杠命令（/sota-init、/sota-audit、/sota-deep-audit 等）
+- 内置标准覆盖 OWASP、SLSA、CIS、NIST、WCAG 等多项规范
 
 ## 适用场景
 
-- 让 Claude Code 按安全与合规标准生成代码
-- 对不熟悉的代码库做结构化审计
-- 长期 agent 会话中保持工程规范不遗忘
+- 让编码代理按安全与合规规范构建新服务
+- 对已有代码库执行按条目的最佳实践审计
+- 长会话代理开发中防止规则被遗忘
 
 ## 场景标签
 
-`提示工程` `代码审查` `编码 Agent` `网络安全` · 领域:Agent 开发
+`提示工程` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  43 skills
 > L9:  SOTA Engineering Skills — 40+ Claude Code skills to build and audit software at state-of-the-art practices
-> L31: Under the hood: **43 skills (350 files, ~95k lines)** of state-of-the-art 2026
-> L47: Skills are discovered from `.claude/skills/` (per project) or `~/.claude/skills/`
+> L31: Under the hood: **43 skills (351 files, ~95k lines)** of state-of-the-art 2026
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ca6c216c51c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `57a7251be9e6` · [字段定义](../../DATASET.md)*

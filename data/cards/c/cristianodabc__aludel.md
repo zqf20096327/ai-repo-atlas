@@ -2,9 +2,9 @@
 
 ⭐ 41 · Elixir · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/cristianodabc/aludel) · [官网](https://hexdocs.pm/aludel) · 个人维护
 
-**为 Elixir/Phoenix 应用提供 LLM 评测与提示词测试工作台**
+**Elixir 应用内嵌的 LLM 评测、提示词测试与观测工作台**
 
-Aludel 是面向 Elixir 应用的 Phoenix 原生 LLM 评测工作台，将提示词测试、模型对比、回归套件、红队数据集、质量门禁与 LLM 可观测性整合到可嵌入面板和独立部署中。提供 Dashboard UI、Mix CLI（aludel.install/aludel.seed/aludel.eval）与 Elixir API 三种接口，支持 ExUnit 断言、CI 报告（JUnit/GitHub 注解）、重复采样降级规则、模型裁判与版本化提示词演进分析。需嵌入现有 Phoenix 应用或以独立发布运行。
+面向 Elixir/Phoenix 应用的 LLM 评测工作台：提供提示词版本管理、跨多供应商的模型对比、回归测试套件、红队数据集、质量门禁与观测仪表盘，可通过嵌入 Phoenix 路由或独立发布方式运行。评测支持确定性断言、基于模型的裁判、重复采样（可配 pass reducer）、CSV/JSON 用例导入，CLI 可从 JSON/YAML 清单以 console/JSON/JUnit/GitHub 报告执行套件并接入 CI 门禁。维护者为个人/团队（README 未明示），发布于 Hex.pm。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Aludel 是面向 Elixir 应用的 Phoenix 原生 LLM 评测工作台，将提示
 
 ## 能力要点
 
-- 同一提示词跨 OpenAI、Anthropic、Gemini、Ollama、xAI、Groq、OpenRouter 对比，输出延迟、token 用量与成本
-- 确定性断言与模型裁判结合的评测套件，支持 ExUnit 直接断言与 CI 质量门禁
-- 版本化红队目录（提示注入/数据泄露/不安全操作/误信息），生成候选需显式审核才导入
-- 每测试用例最多 20 次重复采样，支持 all/any/majority/最低通过率 reducer
+- 同一提示词跨 OpenAI、Anthropic、Gemini、Ollama、xAI、Groq、OpenRouter 对比输出、延迟、token 与成本
+- ExUnit 断言、JSON/YAML 套件清单、JUnit XML 与 GitHub annotations 报告的 CI 质量门禁
+- 版本化红队目录物化与受限生成的对抗用例（须显式审核后导入）
+- 滚动分析、Pareto 前沿与失败驱动的提示词建议
 
 ## 适用场景
 
-- 为 Elixir 应用的 LLM 调用建立可重复的评测与回归套件
-- 在 CI 中以 JSON/YAML 清单无头执行评测并设置质量门禁
-- 对比多个供应商模型的成本、延迟与质量权衡（Pareto 分析）
-- 用策划的红队数据集检测提示注入与敏感信息泄露
+- 为 Elixir 生产 LLM 工作流建立可重复的回归评测套件
+- 在 CI 中以质量门禁拦截提示词退化
+- 对比多个模型供应商的成本、延迟与质量取舍
+- 构建和维护版本化红队对抗测试数据集
 
 ## 场景标签
 
-`提示工程` `模型评测` `LLM 可观测性` · 领域:Agent 开发
+`模型评测` `提示工程` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Aludel is a Phoenix-native LLM evaluation workbench for Elixir applications. It combines prompt testing, model compa
-> L38: |Mix CLI|Install Aludel with `mix aludel.install`; create deterministic demo data with `mix aludel.seed`; execute p
+> L21: - Use it inside an existing Phoenix app or run it standalone.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ea533f27fa22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `afb626b0c781` · [字段定义](../../DATASET.md)*

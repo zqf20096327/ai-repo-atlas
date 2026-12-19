@@ -2,9 +2,9 @@
 
 ⭐ 39 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Hakubisual/pase-omo) · [官网](https://github.com/code-yeongyu/omo) · 个人维护
 
-**在 Paseo 中接入 OmO 5 agent 并可视化其 DAG 工作流的插件**
+**在 Paseo 中原生运行 OmO agent 的插件：DAG 工作流看板与移动端 UI**
 
-Paseo 桌面/移动端的插件：将 OmO 5 注册为 Paseo 的 agent provider，出现在模型选择器中，支持流式输出、工具调用与 task() 子会话；OmO 的提问通过 Paseo 原生问题卡呈现，回答直接回传。workflow 运行以看板展示：每波一列、每节点一卡，边上有运行动画，卡片显示状态、耗时、tokens/秒与进度；另提供审批面板、会话文件夹树与一键更新 OmO。要求 Paseo 0.8.0+ 与已安装的 OmO 5，通过 paseo plugin add 安装；插件无沙箱，以 daemon 用户权限运行。
+为 Paseo 宿主提供的插件，将 OmO 5 作为引擎接入：在 Paseo 模型选择器中注册 OmO 的模型、支持流式输出与 tool calls、task() 子会话显示为 Paseo 会话。每个 workflow 运行以看板形式呈现——按 wave 分列、节点卡片显示状态/耗时/tokens per second，边上有流动动画；OmO 提问经 Paseo 原生问题卡回答，每轮结束生成一张 todo 卡。界面适配手机（横向滚动布局）。要求 Paseo ≥0.8.0 与已安装的 OmO 5（Bun 全局安装或 PATH 中的 omo），通过 paseo plugin add 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Paseo 桌面/移动端的插件：将 OmO 5 注册为 Paseo 的 agent provider�
 
 ## 能力要点
 
-- OmO 注册为 Paseo 模型选择器中的 provider，支持流式与工具调用
-- workflow 运行以 DAG 看板展示（波次列、节点卡、运行动画、活动日志）
-- OmO 提问走 Paseo 原生问题卡，每轮收敛为单张 todo 卡
-- 提供韩语分支（ko ref）与移动端适配的看板视图
+- OmO 作为 provider 接入 Paseo 模型选择器，支持流式、tool calls 与子会话
+- workflow 运行的 DAG 看板：按 wave 分列、节点状态/耗时/吞吐展示
+- OmO 提问经 Paseo 原生问题卡回答，每轮一张 todo 卡
+- 手机端同一看板，横向滚动与子任务抽屉适配
 
 ## 适用场景
 
-- 在 Paseo 中直接运行并观察 OmO 的多节点工作流
-- 通过原生问题卡回答 agent 的审批与选择
-- 在手机上查看 DAG 运行进度与子任务
+- 在 Paseo 中运行 OmO agent 并可视化其工作流执行过程
+- 在手机上查看与审批 agent 的进行中任务和提问
+- 集中浏览、分组管理 OmO 的会话、运行与任务记录
 
 ## 场景标签
 
- · 领域:AI agent 工具/桌面插件
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L16: - **OmO 5 is the engine.** Sessions open on OmO's own default model, the model
+> L14: OmO 5 changed how it talks to its hosts, and this plugin now speaks it directly:
 > L99: |**OmO provider**|OmO in Paseo's model picker, with streaming, tool calls and child sessions in Paseo's chat|
-> L173: |`index.server.ts`|Daemon side: the agent provider, DAG and approval RPCs, the timeline publisher|
+> L109: - **Paseo 0.8.0 or newer** (declared in `paseo-plugin.json`). The plugin is
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `524d26764ea1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `efd4ef54a074` · [字段定义](../../DATASET.md)*

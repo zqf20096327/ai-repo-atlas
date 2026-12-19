@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Abhiix0/Spawn) · [官网](https://spawnio.pages.dev) · 个人维护
 
-**Python 项目脚手架 CLI：创建、检查、诊断仓库并生成 agent 上下文**
+**面向开发者与 AI agent 的 Python 项目脚手架与仓库诊断 CLI**
 
-本地运行的 Python 开发者 CLI，覆盖两条路径：通过 8 类模板（后端 API、CLI、自动化、AI 聊天机器人、AI Agent、RAG、数据项目、MCP Server）或粘贴任意目录结构来生成项目骨架，自动执行依赖安装、git init、uv 初始化；对已有仓库提供 inspect（只读结构摘要）、onboard（入口点与开发命令指南）、doctor（135 分健康评分与 --fix 自动修复）与 diagnose（Python 配置检查）。每个项目自带 AGENTS.md，非交互模式以命令行标志或 JSON 配置驱动。要求 Python 3.12+、uv 与 Git。
+本地运行的 Python 开发者 CLI：spawn create 按意图模板生成项目（Backend API、CLI、自动化、AI Chatbot、AI Agent、RAG、数据项目、MCP Server 共 8 类），支持粘贴自定义目录结构、自动 git init 与 uv 依赖安装；spawn doctor 体检打分并可 --fix，inspect/onboard/diagnose 以只读方式分析现有仓库的语言、依赖、入口点与配置。每个生成项目附带 AGENTS.md，支持 --config JSON 的非交互模式，面向开发者、脚本与 AI coding agents。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 8 类模板 + 自定义目录结构粘贴生成，自动运行 uv add 安装依赖
-- 每个项目生成 AGENTS.md，可选 --claude-md 生成 CLAUDE.md
-- doctor 子命令给出 135 分制健康评分与优先修复建议，--fix 自动补齐缺失文件
-- 非交互模式（--name/--template/--config JSON）适合脚本与 agent 调用
+- 8 类意图模板生成项目，含 AI Chatbot/Agent/RAG/MCP Server
+- 粘贴 Tree/Markdown/缩进三种文本格式即按结构生成
+- doctor 体检 135 分制并自动修复缺失文件与配置
+- inspect/onboard 只读输出仓库语言、依赖与入口点分析
 
 ## 适用场景
 
-- 快速初始化带测试、lint、CI 配置的 Python 项目骨架
-- 接手陌生仓库时用 inspect/onboard 了解结构与入口
-- 为 Claude 类编码 agent 准备带上下文文件的项目
-- 用 doctor --fix 批量修复缺失的配置与文件
+- 初始化带 ruff/pytest/CI 配置的 Python 项目
+- 接手陌生仓库时快速了解结构与开发命令
+- 为 AI agent 生成带 AGENTS.md 的项目底座
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L5: Spawn is an open-source, local-first developer toolkit built to simplify how you start, understand, and work with so
 > L39: |**Intent-based templates**|Backend API (FastAPI / Flask / Django), CLI Application (Typer / Click / Argparse), Aut
-> L44: |**Non-interactive mode**|Scaffold with `--name`/`--template`/etc. flags or a `--config` JSON file — zero prompts, 
+> L45: |**Agent context files**|Every project ships an `AGENTS.md`; add `--claude-md` for an identical `CLAUDE.md` alongsi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `5f0497ef2763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `08334b88fdad` · [字段定义](../../DATASET.md)*

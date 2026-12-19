@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/osbytes/reelsaw) · [官网](https://reelsaw.com/) · 组织维护
 
-**自托管 AI 视频剪辑器：长视频自动生成竖屏短片**
+**自托管 AI 剪辑工具：长视频转竖版短视频**
 
-自托管的长视频转短视频工具：粘贴 YouTube 链接或上传视频后，系统转录内容，由 LLM 挑选可剪辑片段，渲染 9:16（或 4:5、1:1、16:9）竖屏短片，带逐字高亮字幕与 hook 覆盖层。核心机制包括五队列流水线（ingest→transcribe→refine→pick→render，worker 中断后从检查点恢复）、基于强制对齐的填充词切除、YuNet 人脸检测与 LR-ASD 说话人识别驱动的自动重新构图。同一代码另有托管服务按源视频分钟计费。支持按范围剪辑、MCP server 接口与 CLI。
+自托管应用：粘贴 YouTube 链接或上传视频后，进行转录、按评分规则筛选亮点并两两排序，通过人脸跟踪与说话人检测重构成 9:16 竖版画面，烧录逐词高亮字幕，并做填充词删除。流水线各阶段为 Postgres 中可断点续跑的检查点任务。Docker Compose 部署，可本地运行（Ollama + Whisper）或接云端供应商，同时作为 MCP server 供 agent 调用。AGPL-3.0，另有同代码的托管版（付费）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多供应商模型配置：语言/转录/字幕对齐模型均为 provider:model 字符串，可全本地无 API key 运行
-- YuNet + LR-ASD 驱动的 face/split/stack/fit 自动重构图与说话人跟随裁切
-- 五队列流水线，worker 中断后从检查点恢复渲染
-- 强制对齐定位并逐缝校验的填充词跳剪与卡拉OK逐字字幕
+- 人脸跟踪、说话人检测、分屏与幻灯片+摄像头布局的自动竖版重构
+- 每个阶段为 Postgres 检查点任务，worker 崩溃后从断点恢复
+- 全部功能以 MCP 工具暴露，可由 Claude/Cursor/n8n 驱动
+- 语言模型与转录模型分开配置，可在管理后台不重启切换
 
 ## 适用场景
 
-- 把播客或访谈长视频批量切成竖屏短片发布
-- 本地无 API key 环境下用 Ollama/vLLM 完整跑通剪辑流程
-- 只对长视频的指定时间段生成剪辑以节省转写分钟数
-- 通过编辑器手动调整构图分段、字幕位置与冷开场
+- 把播客、访谈等长视频自动切成分发的竖版短片
+- 在没有外网 API key 的本地环境下用 Ollama + Whisper 跑剪辑流水线
+- 通过 MCP 让 Claude Code 或 n8n 自动完成剪辑、编辑与发布
+- 多用户托管部署时管理配额、留存与计费
 
 ## 场景标签
 
-`语音识别` `人脸识别` `图像视频处理` · 领域:感知与多模态
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: Self-hosted, AI-powered long-form → short-form video clipper. Paste a YouTube link or upload a video; Reelsaw trans
-> L35: - **Any AI vendor** – language model, transcription model and caption-alignment model are each a `provider:model` s
+> L11:  Turn long videos into short clips, on your own machine.
+> L12:  Paste a YouTube link or upload a video. Reelsaw transcribes it, picks the best moments,
+> L13:  reframes them to vertical and burns in captions.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e85ef1363cc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ba7f7e8d8638` · [字段定义](../../DATASET.md)*

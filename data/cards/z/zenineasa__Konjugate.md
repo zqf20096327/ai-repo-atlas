@@ -1,10 +1,10 @@
 # zenineasa/Konjugate
 
-⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
+⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 组织维护
 
-**图式动力系统仿真工具：LaTeX 写方程并运行数字孪生**
+**工程仿真工具：把动力学系统画成图并用 C++ 引擎求解**
 
-将动力系统建模为节点加关系的图，每条关系用 LaTeX 写微分方程，由原生 C++ 引擎求解，内置显式、自适应、Rosenbrock、BDF 与辛方法。运行中可改参数、分叉场景，支持拟合测量数据、连接 MQTT/OPC UA 等数据源作数字孪生、按 CSV 做因果推断、以自然语言经 Model Assistant 生成模型改动，并可导出 C++/Python/FMU 或以 MCP 接入 AI agent。macOS/Windows/Linux 有安装包，另有浏览器版（去掉部分功能）。README 声明处于公开测试期。
+以图结构建模集总参数动力学系统：节点持有状态，关系用 LaTeX 写方程，由内置 C++ 引擎用显式/隐式/Rosenbrock/BDF/辛等方法求解。支持运行中调参、分叉运行、参数拟合、经 MQTT/OPC UA 接入实时数据作数字孪生、导出 C++/Python/FMU。桌面版覆盖 macOS/Windows/Linux，另有浏览器版（裁剪 C++ provider、FMU 与 Model Assistant）。目前为公开 beta。MPL 2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 图中每条关系用 LaTeX 写方程，C++ 引擎按节点局部项组装求解
-- 运行中改参数、分叉运行分支、重放结果，大模型分区并行
-- 连接 MQTT/OPC UA/数据日志作数字孪生并随漂移重拟合
-- 导出 FMI 2.0/3.0 FMU 与独立 C++/Python，提供 MCP 服务给 AI agent
+- LaTeX 方程图建模，原生 C++ 引擎含 Rosenbrock/BDF/辛方法
+- 运行中转向、分叉运行、数字孪生同步与 FMU 导入导出
+- CSV 导入后因果推断提出变量关系供人工审核
+- MCP 接口供 Claude Code/Claude Desktop 等 agent 调用引擎建模
 
 ## 适用场景
 
-- 把热网络、电路、控制器等集总参数系统画成图直接仿真
-- 把运行中模型同步到现场传感器数据做数字孪生
-- 从论文方程重建已发表结果并与原文对比
-- 用自然语言描述需求生成可审查的模型改动
+- 把热网络、电路、控制器等系统画成图并仿真
+- 接 MQTT/OPC UA 数据源给真实设备建数字孪生
+- 从测量数据拟合模型参数或由因果推断提议结构
+- 让 AI agent 通过 MCP 建模并调用仿真引擎
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:工程仿真/系统建模
 
 ## 证据(README 行号)
 
-> L7: Draw a system as components connected by relationships, write each one's equations, and run it. The same model can b
-> L87: - **Describe it in words.** The Model Assistant turns a plain-language request into model changes you can review an
-> L143: - **AI agents:** let your own agent (Claude Code, Claude Desktop or another MCP client) build models, run them and
+> L5: **Simulate dynamical systems as graphs: each relationship an equation you write in LaTeX, the whole system solved by
+> L90: - **Describe it in words.** The Model Assistant turns a plain-language request into model changes you can review an
+> L146: - **AI agents:** let your own agent (Claude Code, Claude Desktop or another MCP client) build models, run them and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `631fe8159d57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8138f75d50ba` · [字段定义](../../DATASET.md)*

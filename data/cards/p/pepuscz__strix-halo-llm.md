@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
 
-**在 Strix Halo 迷你主机上部署本地大模型的 Ansible 配方与实测数据**
+**在 BOSGAME M5 + RX 7900 XTX 上部署运行 DeepSeek/GLM/Qwen 的 Ansible 配方集**
 
-面向 BOSGAME M5（Ryzen AI Max+ 395，128 GiB 内存）及外接 RX 7900 XTX 显卡的本地 LLM 部署工程：提供 DeepSeek-V4.1-Flash、GLM-5.3-Flash、Qwen3.8-Flash-Next、DeepSeek-V4-Flash-0731 四个模型的固定版本 Ansible 安装配方，附每秒 token 的 decode/prefill 实测表和 30 项质量检查结果。安装器校验硬件与模型文件、构建运行时并启用本地推理服务（127.0.0.1:18109）。要求 Ubuntu 26.04 LTS 与特定内核版本；模型文件需 120–457 GB 磁盘。
+面向 BOSGAME M5（Ryzen AI Max+ 395，128 GiB 内存）及可选双 RX 7900 XTX 外接显卡的本地大模型部署仓库：提供 DeepSeek-V4.1-Flash、GLM-5.3-Flash、Qwen3.8-Flash-Next、DeepSeek-V4-Flash 四个模型的 Ansible 安装配方，附各硬件组合下的 prefill/decode 速度与 30 项质量任务实测数据。安装器校验硬件与模型工件、构建运行时并启用本地推理服务（127.0.0.1:18109）。主机需 Ubuntu 26.04 LTS，模型权重需 120–457 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四个模型的固定版本 Ansible 配方，支持 M5 单机与 1–2 张外接 RX 7900 XTX 配置
-- EXL3 量化支持最高 1M token 输入上下文
-- 逐硬件配置的 decode/prefill 速度与 30 项编码/数学质量检查实测数据
-- 安装器校验硬件与文件后构建运行时并启用本地推理服务
+- 四个模型的钉版 Ansible 配方，一键安装并启动本地推理服务
+- 五种 DeepSeek 量化（EXL3/GSQ-RCO/Maya 等）的实测速度、困惑度与质量对比
+- 支持 1M 上下文输入与多路 256K 会话的配置档案
+- GPU 降压/功耗墙调参参数与完整硬件清单
 
 ## 适用场景
 
-- 在同一台 Strix Halo 设备上复现这些本地大模型部署
-- 用 Ansible 一键切换不同模型与量化方案
-- 参考实测数据选择适合自己硬件的量化配置
+- 在 Strix Halo 迷你主机上复现实测过的本地大模型部署
+- 对比不同量化与外接显卡方案的长上下文吞吐
+- 搭建单会话本地推理服务供客户端调用
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L5: Installable recipes, measured results and pinned sources for four models on a **BOSGAME M5 / Ryzen AI Max+ 395**, tw
-> L106: Install one recipe at a time; `STRIX_SYSTEM` selects it from the table below.
 > L127: The installer verifies the hardware and artifacts, builds the runtime, and enables `strix-halo-inference.service` 
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ed991b9659c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6aeacf0b8c60` · [字段定义](../../DATASET.md)*

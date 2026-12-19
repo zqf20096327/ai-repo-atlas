@@ -1,10 +1,10 @@
 # AI-Hub-Admin/Craftsman-Agent
 
-⭐ 41 · Python · 推送 2026-11-02 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护 · 中文 README
+⭐ 41 · Python · 推送 2026-11-02 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护
 
-**创意设计 Agent 平台：把想法生成为 3D 模型、拼装图纸与实体产品**
+**把创意转为3D拼装图纸与按需制造商品的 Agent 平台**
 
-Craftsman Agent 是一个创意设计 Agent 应用与商店：通过 20+ 个 Agent 技能，从文字提示与参考图生成乐高/Minecraft 分步搭建图、3D 模型（Tripo/Meshy 等 API 经 OneKey Agent Gateway 调用）、特斯拉车衣、拼豆图案、海报、社交媒体帖子及珠宝/服装/鞋包设计等；并连接 1000+ 工匠与工坊的按需制造（MOD/POD）平台，可将数字资产一键转为实体成品。提供在线 Studio、Gallery 与 Marketplace，技能支持 API/Skills/CLI/MCP 方式调用。
+面向用户与 Agent 的创意转化平台：从文本提示或参考图生成乐高/Minecraft 分步拼装图纸、拼豆图案、Tesla 车贴、首饰/服装/包/鞋设计、海报与社交媒体图片等 20+ 技能输出；3D 生成调用 Tripo/Meshy 等外部 API（经 OneKey Agent Gateway 路由）。数字资产可发布到 Gallery 与 Marketplace，并对接按需制造/按需印刷平台生产实体商品。两个核心技能提供 TypeScript 与 Python 版本，支持 API、Skills、CLI、MCP 四种调用方式，可用 agtm 或 vercel skills 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Craftsman Agent 是一个创意设计 Agent 应用与商店：通过 20+ 个 Age
 
 ## 能力要点
 
-- 20+ 设计类 Agent 技能（图像/3D/乐高/Minecraft/车衣/拼豆等）
-- 3D 生成经 OneKey Agent Gateway 调用 Tripo/Meshy 等 API
-- 数字资产可经 MOD/POD 平台转为实体产品
-- 技能支持 API、Skills、CLI、MCP 四种调用方式
+- 20+ Agent 技能：3D/玩具/首饰/服装/海报/社交帖等生成器
+- 乐高与 Minecraft 文本/图像转分步拼装图纸
+- 数字资产发布到 Gallery 与 Etsy 式 Marketplace，对接 MOD/POD 制造平台
+- generate_lego_build_plan 等技能提供 API、Skills、CLI、MCP 四种调用方式
 
 ## 适用场景
 
-- 把一句话创意变成乐高或 Minecraft 分步搭建图纸
-- 生成可下单制造的定制珠宝、服装、鞋包设计
-- 批量制作小红书、Instagram、X 的 AI 帖子与知识卡片
-- 将 AI 生成的数字资产发布到 Gallery 或 Marketplace 展示售卖
+- 把一个创意提示生成乐高/Minecraft 分步拼装说明
+- 设计首饰、服装、鞋包等并下单按需制造实体产品
+- 为 Agent 接入 MCP 调用生成技能
+- 生成海报、社交媒体帖等营销图片素材
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Craftsman Agent 是一个创意设计 Agent 应用与商店：通过 20+ 个 Age
 
 ## 证据(README 行号)
 
-> L6: Craftsman Craftsman Agent helps turn your ideas into digital assets and agentic manufacture on demand platform help 
+> L7: 20+ active Agents and Skills are release: Image Generator, 3D Generator, Toy Generator, Perler Beads Pindou Art Desi
 > L17: |3d-generator|AI Generated 3D Models using SOTA APIs such as Tripo/Meshy/TripoSR/etc served on OneKey Agent Gateway
 > L104: |generate_lego_build_plan|API, Skills, CLI, MCP|Call Craftsman Agent API OneKey Router to generate a LEGO 3D step-
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2b8f2633c1d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4b216040565e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zb-ss/servonaut) · [官网](https://servonaut.dev) · 个人维护
 
-**服务器运维 TUI：在一个界面管理多云主机并内置 AI 助手**
+**给运维/开发者的服务器管理 TUI，内置 AI 助手与 MCP 服务器**
 
-面向 AWS EC2、OVHcloud、Hetzner Cloud 及任意 SSH 主机的终端 UI 与 CLI 工具：统一列出服务器、双面板文件传输、SSH 连接、控制台命令与日志跟踪。内置 AI 聊天面板与 97 个工具的 MCP 服务器，供 Claude Code、Cursor 等编码代理接入，通过 guard 级别（standard/readonly/dangerous）限制代理权限，并将每次调用写入审计日志。本产品用 MIT 许可开源，无需账号即可运行；可选的 Servonaut Cloud 账户增加同步、托管 AI 与监控功能。
+一个终端 UI 和 CLI，用于在统一列表中管理 AWS EC2、OVHcloud、Hetzner Cloud 及任意自定义 SSH 主机，支持 SSH 连接、双窗格文件传输、命令执行、日志跟踪与实时资源监控。通过内置 AI 助手和本地 MCP 服务器把同一套工具暴露给 AI agent，提供 standard/readonly/dangerous 三级 guard 控制与 JSONL 审计日志。MIT 协议开源，无需账号即可使用；可选 Servonaut Cloud 账号增加同步、托管 AI 与监控功能，部分功能按 Solo/Teams 计划提供。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个列表聚合 AWS/OVH/Hetzner 与自定义 SSH 服务器
-- 内置 MCP 服务器（97 个工具）与三级 guard 权限及 jsonl 审计日志
-- 支持自选模型后端：OpenAI、Anthropic、Gemini 或本地 Ollama
-- SSH 密钥库、Bitwarden 集成与数据库凭据保管
+- 内置本地 MCP 服务器，支持 Claude、Cursor 等编码 agent 一键接入（stdio 与 Streamable HTTP）
+- guard 三级权限控制（standard/readonly/dangerous）与全部调用审计日志
+- 自选模型后端：OpenAI、Anthropic、Gemini 或本地 Ollama，本地无需 API key
+- 支持本地语音输入与语音回复（可选 extras）
 
 ## 适用场景
 
-- 在一个终端里查看和操作分布在不同云厂商的服务器
-- 让编码代理通过 MCP 安全地执行服务器巡检与命令
-- 在 CI 或 cron 中用脚本化 CLI 完成运维任务
+- 在一个终端里统一查看和连接多家云厂商的服务器
+- 让 AI agent 在权限控制下执行服务器诊断与运维操作
+- 审计 agent 对服务器做过的每一次调用
+- 在 CI 机器上用无 TUI 的 CLI 与 MCP 服务器管理服务器
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: A terminal UI and CLI for AWS, Hetzner, OVHcloud and any SSH host. List every server in one place; connect, move fil
-> L185: Servonaut includes an MCP server with 97 tools. Some appear only when the matching provider is configured. Install
+> L154: - **Servonaut AI** *(Solo+)*: a hosted assistant for your fleet with no local API key. Commands need your confirma
+> L185: Servonaut includes a local MCP server for inventory, diagnostics and server
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6e52208782c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `afbd79cec8e8` · [字段定义](../../DATASET.md)*

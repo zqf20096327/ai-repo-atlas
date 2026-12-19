@@ -2,45 +2,45 @@
 
 ⭐ 40 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MarimerLLC/rockbot) · 组织维护
 
-**面向开发者的云原生事件驱动多智能体 AI 系统框架**
+**云端自主运行的私人 AI agent：代管邮件日历与定时任务**
 
-RockBot 是构建多智能体 AI 系统的框架，agent 之间仅通过基于主题的 pub/sub 消息总线（RabbitMQ，本地开发可用进程内总线）通信，无共享内存、无进程内运行 LLM 生成的代码。仓库内含主 agent（聊天、记忆、技能、定时任务、子 agent）、研究/顾问 MCP 服务器、A2A 网关、Blazor 聊天 UI 与 CLI 等。关键机制包括三层记忆、经验学习技能系统（BM25 召回、dream 优化）、Kubernetes 临时 Pod 隔离脚本执行、最小权限设计（agent 仅持有 LLM 密钥）。
+以三个容器运行的云端个人 agent：host（内核、会话、模型循环、定时任务）、bridge（集中保管全部凭据并作为访问 MCP/A2A 的唯一出口）、sandbox（模型生成代码的隔离执行环境）。模型本身不持有任何密钥，写出的命令只能在无外网的沙箱内运行，安全边界由代码实现（审批门、预算、沙箱）。支持 MCP 服务器接入、A2A agent 互通、OAuth 登录、文件暂存传输，通过 Docker Compose 部署，用 CLI 或浏览器客户端交互；Windows 下初始化脚本需 Git Bash。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 事件驱动架构：agent 通过 RabbitMQ/进程内消息总线通信，进程隔离
-- 三层记忆系统（会话/长期/工作）与经验学习技能系统（BM25 召回、dream 优化）
-- 脚本在临时 Kubernetes Pod 中隔离执行，LLM 生成代码不与宿主同进程
-- MCP 服务器代理、A2A v1 HTTP 网关、服务统一 BM25 搜索
+- bridge 集中持有全部密钥，agent 内核与模型均不接触凭据
+- 模型生成的命令仅在无外网的沙箱容器中运行
+- 通过 MCP 与 A2A 双向集成，支持审批门、文件暂存与 OAuth 登录
+- Docker Compose 三容器部署，CLI 与浏览器客户端两种交互方式
 
 ## 适用场景
 
-- 搭建多 agent 协作的自主 AI 系统并通过消息总线协调任务
-- 需要隔离运行 LLM 生成代码以限制权限与故障影响
-- 将 agent 接入 MCP 工具生态并通过 A2A 协议对外委派任务
-- 在容器化分布式环境中独立扩展推理与工具组件
+- 让 agent 读写邮件、日历与文件并执行定时任务
+- 接入自己的 MCP 服务器并限制可用工具
+- 让 agent 在沙箱里生成并执行脚本处理工作区文件
+- 在本地运行 OpenAI 兼容端点作为模型后端
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: An event-driven autonomous agent framework.
-> L9: RockBot is a framework for building **multi-agent AI systems** where agents communicate exclusively through a messag
-> L13: Each agent is an isolated process that reacts to messages, invokes tools, calls LLMs, delegates work to other agent
+> L9: RockBot is a personal AI agent that works for you around the clock: it chats with you, reads
+> L20: - **MCP and A2A are the integration surfaces,** in both directions, including callbacks:
+> L27: works with frontier models (Anthropic) and self-hosted ones (any OpenAI-compatible endpoint).
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `37a068eb90f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c72d36d097b6` · [字段定义](../../DATASET.md)*

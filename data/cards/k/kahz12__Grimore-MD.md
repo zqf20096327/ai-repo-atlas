@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kahz12/Grimore-MD) · 个人维护
 
-**本地优先的 Markdown 知识库自动管理守护进程：语义索引、自动打标、问答**
+**本地优先的 Markdown 知识库自动管理守护进程**
 
-监视用户文档库（Markdown、PDF、EPUB、DOCX、ODT、RTF、HTML、TXT），通过本地 LLM 自动打标签、生成摘要与层级分类，构建 SQLite+FTS5 与向量混合检索（BM25 与余弦经 RRF 融合），并在交互 shell 中对文档库流式回答带引用的问题。默认拒绝非回环地址的 LLM 调用，破坏性操作默认 dry-run，二进制格式以 sidecar 写回、不改原文件。支持 MCP、HTTP API、Obsidian 插件和 OpenAI 兼容后端。项目因硬件限制暂时暂停。
+监听文档库（Markdown、PDF、EPUB、DOCX 等 8 种格式），用本地 LLM 自动打标签、生成摘要与层级分类，构建 SQLite FTS5 + 向量的混合语义索引，并以 BM25 与余弦相似度 RRF 融合检索回答带引用的问题。默认拒绝非回环地址的 LLM 调用，含 PII 检测、提示注入中和与 git 快照。需 Python 3.11+ 与 Ollama；项目因作者硬件限制暂停。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 监视混合格式文档库，本地 LLM 自动打标、摘要与归类
-- BM25+向量经 RRF 融合检索，问答带 [[Title#p.42]] 式引用
-- 默认 loopback-only、--dry-run、PII 检测与 prompt-injection 中和
-- MCP/HTTP API/Obsidian 插件/Graphviz 与 Canvas 导出等多入口
+- 8 种格式适配器 + 两级哈希变更检测，未变文档重扫零开销
+- 混合检索：BM25 与向量余弦经 RRF 融合，单侧可用时降级
+- 按 category/tag/format 过滤提问，Oracle 仅引用过滤后内容
+- 只读 stdio MCP 与 Obsidian 插件作为终端之外的入口
 
 ## 适用场景
 
-- 在本地对个人知识库提问并保留出处引用
-- 自动为 Markdown 笔记库生成标签、摘要与分类
-- 导出笔记链接图为 Graphviz 或 Obsidian Canvas
+- 让 AI 自动为我的 Obsidian/Markdown 笔记库打标签和分类
+- 在完全本地环境下向自己的文档库提问并获取带出处回答
+- 在 Termux/Android 上管理轻量知识库
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L16: Grimore watches your vault — **Markdown, PDF, EPUB, DOCX, ODT, RTF, HTML, TXT** — auto-tags every document, builds 
-> L113: - **Cognition** — local LLM tags, summarises and files each document into one hierarchical category. Section-aware
+> L119: - **Cognition** — local LLM tags, summarises and files each document into one hierarchical category. Section-aware
+> L126: Local-first by construction: with `cognition.allow_remote = false` (the default), LLM calls are rejected unless th
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3add627fb50a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `275179438a32` · [字段定义](../../DATASET.md)*

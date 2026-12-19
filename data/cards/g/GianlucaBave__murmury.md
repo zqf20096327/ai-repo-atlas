@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
-**Mac 视频通话中从自有文档实时生成答案的桌面助手**
+**通话中从自有文档实时生成带出处答案的桌面 AI 助手**
 
-面向 Zoom、Meet、Teams 通话场景的 macOS 桌面应用：通过 ScreenCaptureKit 在系统内部读取通话音频，本地 Whisper 转录，将问题文本连同用户文档交给所选模型，在屏幕共享不可捕获的悬浮窗口中输出带来源引用的答案。支持 PDF/Excel/Word/PowerPoint 等文档格式，可接入 Claude、OpenAI、Gemini、Grok、Groq、Mistral、OpenRouter 的 API key，或通过 Ollama/LM Studio 使用本地模型。提供 dmg 安装包与源码运行两种方式，未公证（需手动放行），限 Apple Silicon 与 macOS 13+。
+面向 Mac（Apple Silicon）与 Windows 10/11 的开源通话辅助应用：通过 ScreenCaptureKit 在本机读取通话音频，用本地 Whisper 转录，仅将问题文本连同用户文档发给所选模型，实时输出逐条标注来源（页/表/单元格/时间戳）的答案；窗口经 NSWindowSharingNone 排除于屏幕共享之外，不做本地保存。支持 Anthropic/OpenAI/Gemini 等云服务 API key，或经 Ollama/LM Studio/任意 OpenAI 兼容服务器接入本地模型；提供 dmg/zip 安装包与源码运行方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 窗口经 NSWindowSharingNone 排除于 ScreenCaptureKit/screencapture/CGWindowListCreateImage 捕获之外
-- 本地 Whisper 转录，无会议 bot 加入，转录与答案仅在内存中、退出即消失
-- 每条答案标注来源（页码、表格、单元格），文档未涵盖时明确说明而非编造
-- Anthropic 走专属 SDK 支持 prompt 缓存与通话前预备答案
+- 答案逐条标注文档来源（页、单元格、字幕时间），文档未覆盖时明示而非猜测
+- 窗口经 NSWindowSharingNone 排除于屏幕共享，提供 ScreenCaptureKit/screencapture/CGWindowListCreateImage 三途径的 0 像素检测脚本
+- 本地 Whisper 转录，音频不出本机；仅问题文本与文档发送至所选服务
+- 支持云 API、本机/远程 Ollama 与 LM Studio、任意 OpenAI 兼容服务器，并支持 MDM 下发托管配置
 
 ## 适用场景
 
-- 投资人通话前携带商业计划书，被问到时实时取用其中数据
-- 客户演示中对照产品规格文档即时回答提问
-- 谈判场景中检索合同条款原文及页码
+- 投资人会议前把商业计划书放进去，对方提问时实时获得带出处的回答
+- 客户演示中从产品规格文档即时核对细节
+- 企业 IT 通过 MDM/注册表统一配置员工的模型接入策略
 
 ## 场景标签
 
-`语音识别` `文档问答` · 领域:知识与检索
+`AI 助手` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  Live answers from your own documents during Zoom, Meet and Teams calls,
-> L33: Speech is transcribed on your Mac with Whisper. No bot joins the call and nothing is saved. With Ollama or LM Studi
-> L35: **Your AI, your choice.** Use your own key for Claude, OpenAI, Gemini, Grok (xAI), Groq, Mistral or
+> L38: **A harness, not another AI.** Murmury is an audio harness for calls: it takes the call's audio, transcribes
+> L39: it on your computer, runs the real questions through the model you choose with the documents you trust, and
+> L6:  Live answers with their source during Zoom, Meet and Teams calls, in a window screen sharing doesn't capture.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `48aa10fff28e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0e7d65cfbd0c` · [字段定义](../../DATASET.md)*

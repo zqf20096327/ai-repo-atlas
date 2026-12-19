@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Musheer360/SwiftSlate-Desktop) · 个人维护
 
-**Windows 全局 AI 文本改写工具：任意应用内触发词即时替换文本**
+**Windows 系统级 AI 文本变换工具：任意输入框触发即时改写**
 
-面向 Windows 桌面用户的系统级文本变换工具：通过 Windows Raw Input API 监听全局键盘输入，用户在任意应用的文本框末尾输入如 ?fix、?formal、?translate:es 等触发词，AI 响应经 Ctrl+A/Ctrl+V 直接替换原文本。内置 9 个 AI 命令、离线文本替换器与剪贴板命令，支持 Google Gemini、Groq 及任意 OpenAI 兼容端点（含 Ollama、LM Studio、vLLM 等本地 LLM）。提供多 API key 轮换、配置热重载、自定义命令；限制：仅支持 Windows 10/11 64 位，启动需至少一个 API key，replacer-shell 命令无沙箱运行。
+面向 Windows 用户的系统级文本变换桌面工具：通过 Windows Raw Input API 在任意应用中捕获键盘输入，在文本末尾键入触发词（如 ?fix、?formal、?translate:es）即可调用 AI 提供方完成语法修正、语气改写、翻译等变换并原地替换。内置 9 个 AI 命令、3 个离线文本替换器与剪贴板命令，支持自定义命令。支持 Gemini、Groq 及任意 OpenAI 兼容端点，多 API key 轮换，托盘 UI 管理，热重载配置，SHA-256 校验的自动更新。限制：仅支持 Windows 10/11，AI 命令需 API key，shell 命令无沙箱。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Raw Input API 系统级监听，任意应用内行内替换文本
-- 9 个内置 AI 命令 + 离线替换器 + 剪贴板命令
-- 多 API key 轮换，429/401/403 自动处理
-- 兼容任意 OpenAI 兼容端点，支持本地 LLM（Ollama/LM Studio/vLLM）
+- 系统级键盘捕获（Raw Input API），任意应用中原地替换文本
+- 支持 Gemini、Groq 及任意 OpenAI 兼容端点（Ollama/LM Studio/vLLM）
+- 多 API key 轮换、限流与无效 key 自动处理
+- 配置热重载与 SHA-256 校验的自动更新
 
 ## 适用场景
 
-- 在聊天、邮件等任意应用里即时修正语法或改写语气
-- 不切换应用完成多语言翻译
-- 配置本地命令快速插入签名、邮箱等固定文本
+- 在聊天或邮件中输入触发词即时修正语法与语气
+- 任意应用内快速翻译文本到指定语言
+- 用 ?date/?time/?ip 等离线命令即时插入日期、时间或公网 IP
+- 接入本地 Ollama/LM Studio 端点进行文本变换
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: ### System-wide AI text transformation for Windows
-> L26: You type:     "i dont no whats hapening ?fix"
-> L28: Result:       "I don't know what's happening."
+> L7: Type a trigger like **`?fix`** at the end of any text, in any app, and watch it get replaced — instantly.
+> L61: Ships with Google Gemini, Groq, or connect **any OpenAI-compatible endpoint** — cloud providers, or **local LLMs** 
+> L192: |**Custom (OpenAI-compatible)**|Any model your endpoint supports|Works with Ollama, LM Studio, vLLM, any `/v1/chat
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d1584507324f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fe22e5179dcb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 个人维护
 
-**面向 AI Agent 的 OKF 知识目录 CLI：创建、校验、检索与图分析**
+**供 AI agent 驱动的 OKF 知识目录 Go CLI 工具**
 
-okf 是 Open Knowledge Format（OKF）的 Go 实现命令行工具，覆盖 bundle 的创建、规范校验、lint、索引生成、标签/文本搜索、反链与图结构检查。为使 AI Agent 无需读文档即可驱动，提供三机制：`okf schema` 输出机器可读的完整 CLI 元数据、默认 JSON 输出、结构化错误信封与稳定退出码。单静态二进制、无运行时依赖，validate 支持 SARIF 2.1.0 供 GitHub 代码扫描接入。项目处于早期开发，`serve`/`render`/`okf-go` 库尚在计划中。
+实现 Open Knowledge Format（OKF）v0.2 规范的单二进制 Go CLI：对 markdown + YAML frontmatter 形式的知识 bundle 执行创建、校验、lint、索引生成、搜索、交叉链接图与反向链接查询。为让 AI agent 无需读文档即可操作，提供 okf schema 输出机器可读命令元数据、默认 JSON stdout 输出、带稳定 kind 字段与退出码的结构化错误封装；validate 可输出 SARIF 供 GitHub code scanning 摄取。单个静态二进制、无运行时依赖，声明可校验数百万概念。Apache 2.0 许可，处于早期开发阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ okf 是 Open Knowledge Format（OKF）的 Go 实现命令行工具，覆盖 bund
 
 ## 能力要点
 
-- `okf schema` 输出每条命令的机器可读元数据，供 Agent 一次调用掌握全部 CLI 表面
-- 所有命令默认输出 JSON，错误以结构化信封与稳定退出码返回
-- validate 支持 SARIF 2.1.0 输出，可直接被 GitHub Code Scanning 摄取
-- 实现 OKF v0.2 的溯源、信任层级、生命周期与证明计算等一等特性
+- okf schema 输出全部命令的机器可读元数据（flags/输出格式/退出码）
+- 所有命令默认输出 JSON，错误带稳定 kind/code 的结构化封装
+- validate 支持 SARIF 2.1.0 输出并集成 GitHub code scanning
+- 实现 OKF v0.2 的溯源、信任层级、生命周期与 attested computations 校验
 
 ## 适用场景
 
-- 让 AI Agent 自主编写并校验数据目录概念文档的流水线
-- 迁移或收购后对大型 OKF bundle 做健康度审计
-- 在 CI 中以 `okf validate` 作为 PR 质量门禁
-- 新成员由 Agent 引导浏览团队知识图谱
+- 让 AI agent 自主编写、校验并修复知识文档 bundle
+- 用 CI 门禁校验每个触及 bundle 的 PR 并自动评论
+- 用 AI agent 审计大型 OKF bundle 的链接与元数据健康状况
+- 新成员通过 agent 按索引逐级浏览团队知识地图
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ okf 是 Open Knowledge Format（OKF）的 Go 实现命令行工具，覆盖 bund
 
 ## 证据(README 行号)
 
-> L9: Google's reference OKF implementation is Python + Gemini + BigQuery - vendor-locked to Google's cloud. `okf` is the 
 > L11: **Agentic-first** means an AI agent can discover, understand, and drive the entire CLI without reading documentatio
+> L13: 1. **`okf schema`** - emits a complete machine-readable description of every command: name, description, flags, arg
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0da07a872486` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9f4289cc3d48` · [字段定义](../../DATASET.md)*

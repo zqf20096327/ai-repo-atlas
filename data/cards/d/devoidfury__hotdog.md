@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/devoidfury/hotdog) · 个人维护
 
-**面向本地开源模型的零依赖 AI agent 运行框架**
+**零依赖的本地模型 agent harness，面向个人硬件运行**
 
-一个基于 Bun 的 agent harness，通过 TypeScript 源码直接运行，无任何 npm 依赖、无构建步骤。指向 llama.cpp/llama-swap/vllm 等 OpenAI 兼容端点，在本地硬件上跑完整 agent 栈。提供工具调用、扩展架构、Profile 组合、MCP 客户端、子代理与工作流图、JSONL 机器接口、工具调用审批门控，并以进程外执行器与 bwrap/seatbelt 沙箱执行工具命令。支持 one-shot CLI、交互式 CLI、Web UI 与 stdio RPC 四种模式。
+面向本地开源权重模型的 agent harness（coding agent）：通过 Bun 直接从源码运行，零依赖、无构建步骤，也可经 npm 安装同名包。接入 llama.cpp、llama-swap、vllm 或任意 OpenAI 兼容端点，在自有硬件上跑完整 agent 栈。提供工具调用、扩展架构、profiles、skills、上下文压缩、MCP 客户端、子代理与工作流图、工具调用审批、JSONL 机器接口，以及 one-shot/交互式 CLI/Web UI 多种模式。安全方面默认进程外执行工具，Linux/macOS 可启用 bwrap/seatbelt 沙箱围栏；Windows 未测试。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 零运行时依赖，依赖 Bun 从源码直接运行
-- 支持 MCP 客户端（HTTP + stdio）与子代理/工作流图
-- 工具调用审批门控与 bwrap/seatbelt 沙箱隔离
-- one-shot/交互式 CLI/Web UI/JSONL RPC 四种运行模式
+- 零依赖：仅要求 Bun ≥1.4.3，从源码直接运行，无 npm install 与构建步骤
+- 接入 llama.cpp/llama-swap/vllm 等本地后端及任意 OpenAI 兼容端点
+- 扩展架构、profiles、MCP 客户端、子代理与工作流图
+- 工具进程外执行，Linux/macOS 支持 bwrap/seatbelt 围栏，默认 userGate 审批
 
 ## 适用场景
 
-- 在本地硬件上运行编码类 AI agent，不依赖云服务
-- 通过扩展和 Profile 定制自己的 agent 行为与工具集
-- 以 JSONL 机器接口将 agent 集成到其他程序
+- 在自己的硬件上用本地开源模型跑 coding agent，不经云服务
+- 通过 profiles 和扩展组合出定制的 agent 工具集与行为
+- 以 JSONL over stdio 机器接口将 agent 集成到其他程序
+- 对供应链敏感的场景：从可读源码运行、锁定 git tag、npm provenance 验证
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **agent harness built for local, open-weight models.** Point it at llama.cpp, llama-swap, vllm, or any OpenAI-compat
-> L78: - **Tool calling** -- File operations, bash, HTTP requests, web search, and more
-> L84: - **Subagents and Workflow graphs** -- Delegate work to background task agents, workflows for long-horizon tasks wi
+> L5: **Zero dependencies** - bring your own Bun and hotdog will run from source code. No `npm install`, no `node_modules`
+> L178: |llama.cpp / llama-swap|daily-driven, supported|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bfbc30da5f83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a0bdb3f2018b` · [字段定义](../../DATASET.md)*

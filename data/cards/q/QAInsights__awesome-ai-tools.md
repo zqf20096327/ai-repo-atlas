@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/QAInsights/awesome-ai-tools) · [官网](https://ai.dosa.dev) · 组织维护
 
-**550+ 款 AI 编程工具的分类参考清单**
+**AI 编码工具分类目录：550+ 工具按 12+ 类别编目**
 
-由 AI Dosa 维护的手工策展清单，收录 550+ 款 AI 编程工具，覆盖 AI 原生 IDE、编辑器扩展、终端 agent、自主 agent、浏览器构建器和代码评审平台等 12+ 类别。配套网站 ai.dosa.dev 提供搜索、过滤、对比和逐工具评审（定价、特性、裁决）。声明不通过 PR 提交新工具，需走表单触发的自动化流水线更新数据文件，并载有赞助与广告入口。
+由 AI Dosa 维护的手工精选清单，截至 2026 年 12 月收录 550+ 个 AI 编码工具，覆盖完整 IDE、编辑器扩展、终端 agent、自主 agent、浏览器构建器与代码评审平台等 12+ 类别。条目以表格列出工具名称、公司与说明。配套网站 ai.dosa.dev 提供搜索、过滤、价格对比与迁移指南；不接受 PR 提交，需通过 Tool Submission 表单走自动化管道更新数据文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 550+ 工具，覆盖 12+ 类别
-- 目录组织涵盖 IDE、编辑器扩展、终端 agent、浏览器构建器等
-- 配套交互式目录网站支持搜索/过滤/对比与逐工具评审
-- 收录条目含维护方、开源许可与定价等事实信息
+- 550+ 工具跨 12+ 类别，含 IDE、终端 agent、自主 agent 等
+- 配套 ai.dosa.dev 站点提供搜索、过滤与逐工具评测信息
+- 条目标注公司归属、开源许可与定价信息
+- 明确不接受 PR 提交，走自动化提交管道
 
 ## 适用场景
 
-- 查找某类 AI 编程工具的全部候选
-- 对比各 IDE 与 agent 的定价和功能
-- 提交自己的 AI 编程工具进入目录
+- 挑选 AI 编码 IDE 或终端 agent 时做横向检索
+- 了解某个类别下有哪些工具及其公司背景
+- 通过提交表单把新工具收录进清单
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: > A curated, categorized reference of AI-powered coding tools as of **December 2026**, maintained by **AI Dosa** (`
-> L12: > Covers full IDEs, editor extensions, terminal agents, autonomous agents, browser-based builders, and code review 
 > L14: > **550+ tools** across 12+ categories.
+> L24: ## 🖥️ AI-Native IDEs & Editors
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f7c5b02943c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `485090c9c5de` · [字段定义](../../DATASET.md)*

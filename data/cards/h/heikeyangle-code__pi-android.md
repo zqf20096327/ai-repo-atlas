@@ -2,9 +2,9 @@
 
 ⭐ 47 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
 
-**基于官方 Pi SDK 的原生 Android AI 编程代理客户端**
+**在 Android 上原生运行 Pi 编码 Agent 的第三方客户端**
 
-第三方 Android 前端，直接运行上游 Pi Coding Agent 1.10.0 SDK（Node.js sdk-host 原样调用），提供 Ubuntu 24.04 容器与可选原生 Termux 双 Linux 运行时、多标签 PTY 终端、字级 diff、/tree 会话分支与 Mobile Virtual TUI。面向希望在手机上进行代理式编程的开发者。要求 Android 8.0+ arm64；推荐 targetSdk=28 的 sideload APK，Termux 子系统仅限该变体。
+基于官方 Pi Coding Agent SDK（@earendil-works/pi-coding-agent 1.10.0）的第三方 Android 原生前端，MIT 许可。内置 Ubuntu 24.04 容器（TAWCROOT/PRoot/Proroot/Chroot 四种引擎）与可选原生 Termux 双 Linux 环境，通过薄 Node.js sdk-host 调用官方 SDK，桌面端 ~/.pi 配置、扩展、技能、MCP 服务器直接可用。提供 120Hz Compose 界面、词级 diff、多标签 PTY 终端、/tree 会话分支与 80 列虚拟 TUI。会话数据全部本地存储，无遥测；不上架 Google Play，需侧载 APK。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 直接运行官方 Pi 1.10.0 SDK，~/.pi 扩展/技能/模板与桌面端一致
-- Ubuntu 24.04 容器（TAWCROOT/PRoot/Proroot/Chroot 四引擎）+ 可选原生 Termux 双系统
-- OAuth / API key / 自定义中转接入模型，会话以 JSONL 本地存储并支持 /tree 分支
-- 支持 MCP 2026-07-28 协议与 80 列 Mobile Virtual TUI
+- 直接运行官方 Pi 1.10.0 SDK，~/.pi 扩展/技能/MCP 与桌面端兼容
+- Ubuntu 24.04 容器（4 种引擎）+ 可选原生 Termux 双 Linux 运行时
+- OAuth / API key / 自定义中转接入模型，会话本地 JSONL 存储并支持 /tree 分支
+- 词级内联 diff、多标签 PTY 终端与 80 列移动虚拟 TUI
 
 ## 适用场景
 
-- 在手机上让 AI 代理读取、编辑项目文件并运行测试
-- 复用桌面 Pi 的扩展、技能与 MCP 服务器配置
-- 通过 Ubuntu/Termux 本地环境执行命令行工具链
+- 在手机上运行编码 Agent 读写项目文件、应用编辑并跑测试
+- 复用桌面端已有的 Pi 扩展、技能与 MCP 服务器配置
+- 本地管理 Ubuntu/Termux 两套 Linux 开发环境
+- 按 OAuth 订阅账号或自定义中转端点连接自己的模型
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5:  A native Android AI coding agent built directly on the official Pi SDK — Dual-System Linux (Ubuntu 24.04 + Native T
 > L31: - **Official Pi 1.10.0 Core, 100% Desktop Parity**: Runs `@earendil-works/pi-coding-agent` directly over a typed JS
-> L51: Point Pi at any internal project or external folder so the agent can read files, apply edits with word-level inline
+> L107: Pi for Android is a third-party native Android client built directly on top of the official upstream Pi Coding Age
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ff774b49517e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `47ad0b9365a6` · [字段定义](../../DATASET.md)*

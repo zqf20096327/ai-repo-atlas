@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AlirezaMehrara/note_map) · 个人维护
 
-**本地笔记分析工具：聚类整理文本文件并支持与笔记对话**
+**本地笔记问答应用：索引文档并与笔记对话**
 
-读取 PDF、TXT、DOCX 等文本文件的应用：按指定簇数对文件聚类分组，支持关键词搜索，可视化组织信息，并提供聊天窗口与笔记对话。本地运行保障隐私，可在设置中选择 TinyLlama 或 Llama2 模型（首次运行时下载）。通过 git clone 源码 + pip 安装依赖 + python main.py 运行。待办清单含会话日志、自动摘要、NER 等未完成项。MIT 许可。
+本地运行的 Web 应用，索引用户选择的文件夹后支持以带来源引用的方式问答。读取 TXT、Markdown、RST、CSV、PDF 与 DOCX 文件，采用语义加关键词的混合检索，嵌入由 FastEmbed 在本地 CPU 上生成。LLM 部分通过任意 OpenAI 兼容 API 服务器接入，地址与 key 在设置中配置。首次同步下载嵌入模型；索引含文件文本与 API key 以未加密方式存于 SQLite；另有 PyQt 旧版保留在 v1-legacy 标签。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- PDF/TXT/DOCX 文件的聚类分组与关键词搜索
-- 聊天界面与笔记对话（Brainstorming）
-- 本地 LLM 支持：TinyLlama / Llama2，模型首次运行时下载
+- 读取 TXT/Markdown/RST/CSV/PDF/DOCX 六种格式
+- 语义+关键词混合检索，处理波斯语拼写变体
+- 嵌入本地 CPU 运行（FastEmbed），LLM 走任意 OpenAI 兼容服务器
+- 可精确选择参与对话的文件或全库提问
 
 ## 适用场景
 
-- 整理大量笔记与文档并发现模式
-- 与自己的笔记对话获取想法
-- 在本地保护隐私地处理个人知识库
+- 在本地对自己的笔记和文档进行带来源的问答
+- 按文件夹/分类/主题浏览并检索个人知识库
+- 对不想被索引的文件设置忽略列表
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12: - Note Interaction: Chat with your notes to stay productive.
-> L48: - You can use NoteMap locally to keep your information private. Just select TinyLlama or Llama2 in settings before 
+> L3: Chat with your own notes and documents. NoteMap is a small local web app that indexes the folders you choose and ans
+> L12: - Embeddings run locally on CPU with FastEmbed
+> L35: NoteMap expects an OpenAI-compatible API at `http://localhost:8888/v1`. Change the address and API key in **Setting
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `dd82d33aa774` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a45dbc90c742` · [字段定义](../../DATASET.md)*

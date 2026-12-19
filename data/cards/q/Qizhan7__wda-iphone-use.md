@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Qizhan7/wda-iphone-use) · 个人维护 · 中文 README
 
-**让 AI 通过 MCP 控制真实 iPhone 的服务器**
+**让 AI 通过 MCP 操控真实 iPhone 的服务器**
 
-基于 WebDriverAgent 的 MCP 服务器，提供 22 个工具，按 setup/learn/core/wechat/util 分组加载以控制 token 开销；AI 可读取屏幕文本、截图、点击、滑动、输入、打开应用与 URL，并内置微信消息读写一体化调用。支持 Claude Code、claude.ai、Codex、ChatGPT 等 MCP 客户端，本地 stdio 或带 OAuth/Bearer 的 HTTP 远程模式。需 Mac+Xcode 或仅 Windows PC 部署 WDA（免费 Apple 开发者账号签名），经 WiFi 或 Tailscale 远程访问，无需越狱。
+在 WebDriverAgent 之上构建的 MCP 服务器，向 AI 客户端暴露 22 个工具：点击、滑动、输入、截屏、读取屏幕文本与 UI 元素树，支持按组选择性加载以节省上下文 token。设备连接走 WiFi 或 Tailscale 远程访问；WDA 部署支持 Mac+Xcode 签名，或仅用 Windows PC 通过预构建包与 Sideloadly 完成。提供 Claude Code/Codex 的 stdio 与 claude.ai/ChatGPT 的 HTTP 两种接入入口，另含微信专用读写工具与 App 布局坐标缓存。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 22 个工具按场景分组，可通过 WDA_TOOLS 环境变量选择性加载
-- App 布局学习：扫描一次 UI 坐标并缓存复用
-- 微信消息读写单次 MCP 往返完成，附端到端耗时数据
-- 支持 Tailscale 远程访问，Windows PC 无 Mac 部署路径
+- 22 个 MCP 工具按 setup/learn/core/wechat/util 分组，可经 WDA_TOOLS 环境变量选择性加载
+- 支持 stdio 与 streamable HTTP（含 OAuth/Bearer token）两种连接模式，兼容任意 MCP 客户端
+- App 布局学习：扫描一次缓存坐标复用，微信读信约 3 秒、发信约 2-5 秒
+- 无需越狱；WDA 部署支持 Mac+Xcode 或仅 Windows PC（Sideloadly 预构建路径）
 
 ## 适用场景
 
-- 让 Claude 或 ChatGPT 代替我操作真机 iPhone 应用
-- 远程通过 Tailscale 让 AI 读取和回复微信消息
-- 自动化测试或演示中的 iPhone 屏幕交互流程
+- 让 Claude Code / ChatGPT 等客户端远程操作一部真实 iPhone
+- 在 Tailscale 网络下从异地控制手机执行点击、输入等任务
+- 批量读取与回复微信消息
+- 自动化测试或演示 iPhone 上的 App 流程
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L3: # wda-iphone-use — Let AI Use a Real iPhone
 > L11: - **Let the AI drive it.** Tap, swipe, type, take screenshots and read what is on the screen, through an MCP server
-> L138: - **Python 3.12+** with `mcp[cli]` installed
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `e281e84934a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4808519c7f62` · [字段定义](../../DATASET.md)*

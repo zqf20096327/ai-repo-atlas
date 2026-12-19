@@ -2,9 +2,9 @@
 
 ⭐ 43 · C# · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NYBaywatch/AgrusScanner) · [官网](https://github.com/NYBaywatch/AgrusScanner/releases/latest) · 个人维护
 
-**扫描局域网发现未登记 AI 服务与 MCP 服务器的 Windows 工具**
+**扫描局域网发现 AI/ML 服务与 MCP 服务器的 Windows 工具**
 
-面向安全团队、IT 管理员与研究者的 Windows 网络侦察工具：内置 ping 扫描、TCP 端口扫描与主机名解析，并通过 135 条探测定义识别 100+ AI/ML 服务与 MCP 服务器（本地推理引擎、图像/语音生成、RAG 平台、向量库、GPU 导出器等），主动调用服务 API 提取模型名、版本、GPU 与容器信息。检测签名经签名 feed 自动更新，可离线使用内置基线。另可作 MCP 服务器运行，供 AI agent 调用扫描工具。
+用 C#/.NET WPF 编写的网络侦察工具，提供 ping 扫描、TCP 端口扫描与主机名解析；核心是 AI 服务探测——通过 136 条探针定义识别 100+ 种 AI/ML 服务与 MCP 服务器，提取模型名、GPU 信息与容器细节。检测签名与主程序分离，通过签名验证的订阅源自动更新。可作 MCP 服务器运行，让 Claude Code 等 agent 调用扫描工具；另提供无 UI 的跨平台控制台构建与 Docker 镜像。仅支持 Windows 10/11 桌面端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 135 条探测定义识别 100+ AI/ML 服务与 MCP 服务器，含模型名/GPU/容器信息提取
-- 签名与应用分离，经签名 feed 每周自动更新，支持自动/通知/关闭三种模式
-- 提供 WPF GUI 与无头 MCP Server（stdio/Streamable HTTP）两种运行形态
-- 扫描结果可导出为 CSV/TXT/JSON
+- 136 条探针识别 100+ 种 AI/ML 服务，覆盖 LLM、图像/语音生成、向量库、GPU 基础设施等类别
+- 检测签名与主程序分离，经签名验证的订阅源自动更新
+- 可作 MCP 服务器运行，向 AI agent 暴露扫描/探测/导出工具
+- GUI 与 Docker/stdio 无头 MCP 构建共享同一扫描引擎与工具面
 
 ## 适用场景
 
-- 排查公司内网中未报备的 LLM 部署与自托管 AI 服务
-- 发现家庭实验室/工作站的 GPU 基础设施与推理端点
-- 让 Claude Code 等 agent 通过 MCP 自动执行网络扫描
-- 作为常规网络扫描器做 ping 扫描与端口探测
+- 排查内网中未经登记的 LLM 部署与 GPU 基础设施
+- 以 MCP 服务器形式让 agent 自动执行网络扫描与主机探测
+- 盘点家庭实验室里的自托管 AI 服务与 AI 容器
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L10: Network reconnaissance tool with deep AI/ML service detection. Scans your network to discover hosts, open ports, an
 > L18: It also works as a straightforward network scanner — ping sweeps, port scanning, and hostname resolution are all bu
-> L64: - **MCP Server** - Expose scanning tools to AI agents via Model Context Protocol
+> L20: It also runs as an MCP server, so AI agents like Claude Code and OpenClaw can use it as a tool — scan networks, pro
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `6d780456e505` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `507a47ff930f` · [字段定义](../../DATASET.md)*

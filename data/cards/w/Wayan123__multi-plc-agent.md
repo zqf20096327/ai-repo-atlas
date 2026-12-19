@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Wayan123/multi-plc-agent) · 个人维护
 
-**统一 MCP 服务器：让 AI agent 在 10 种 PLC 工程软件中编写梯形图**
+**让 AI agent 在 9 家 PLC 编程工具中写梯形图的 MCP 服务器**
 
-为工业自动化开发者提供的 MCP 服务器聚合层：对 Mitsubishi GX Works2、Siemens TIA Portal、Omron CX-Programmer/Sysmac Studio、CODESYS、Schneider、Delta、Beckhoff TwinCAT、Outseal、Haiwell 共 10 种工具各起一个后端，加厂商前缀后以单一服务器暴露。写入方式包括驱动 UI、官方 API、ScriptEngine、直接编辑工程文件与 UI Automation。每后端保留各自审批流程与安全检查，路由层不暴露作用于在线 PLC 或删除项目内容的工具。部分后端复用第三方项目，其余位于 backends/ 目录。勾选项均经真实软件编译 0 错误并回读匹配验证；未验证组合列为计划项。
+以 MCP 协议把多套 PLC 工程软件接入 AI agent：为每个工具启动独立 MCP 服务器并加厂商前缀（如 mitsubishi_、siemens_），聚合为一个服务器暴露。GX Works2、TIA Portal、CX-Programmer 三个后端复用既有第三方项目，其余位于 backends/ 目录。每个后端保留各自的审批流程与安全检查，路由层不暴露操作在线 PLC 或删除项目内容的工具。支持状态标注要求经真实软件验证：程序写入、0 错误编译、读回一致。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 10 种 PLC 工具（9 厂商/平台）统一为一个 MCP 服务器
-- 共享安全规则：作用于在线 PLC 或删除项目内容的工具不予暴露
-- 支持状态仅在真实软件上写入、编译 0 错误、回读匹配后勾选
-- 提供 7 类教育示例：数字 I/O、模拟量、Modbus、交通灯等
+- 11 个工具、9 家厂商平台的梯形图写入后端，统一 MCP 暴露
+- 每个后端独立审批流与安全检查，不暴露操作在线 PLC 或删除项目的工具
+- 支持条目需经真实软件验证（写入、0 错误编译、读回匹配）
+- 提供按厂商组织的可复现示例目录与证据清单
 
 ## 适用场景
 
-- 让 Claude 类 agent 直接在现有 PLC 工程软件中生成梯形图程序
-- 跨多厂商 PLC 平台复用同一套 AI 编程接入方式
-- 教学场景下生成数字/模拟 I/O 与交通灯等示例工程
+- 让 Claude 等 agent 在 GX Works2/TIA Portal 中生成并编译梯形图程序
+- 按示例目录复现数字/模拟 I/O、交通灯等 PLC 教学案例
+- 为多个厂商 PLC 工具统一接入一套 MCP 工具集
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5f70bd370c95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8d1f03b06959` · [字段定义](../../DATASET.md)*

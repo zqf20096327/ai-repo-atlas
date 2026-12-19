@@ -1,10 +1,10 @@
 # pochenai/llm-inference-calculator
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pochenai/llm-inference-calculator) · [官网](https://llm-inference-calculator-delta.vercel.app) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pochenai/llm-inference-calculator) · [官网](https://llm-inference-calculator-delta.vercel.app) · 个人维护
 
-**给 LLM 推理部署者的静态性能估算计算器**
+**LLM 推理性能估算工具：输入模型与 GPU 即算显存与延迟**
 
-基于两阶段 Roofline 的静态性能模型：输入模型、GPU、互连与负载参数，估算 VRAM 可行性、TTFT/TPOT/ITL 延迟与吞吐。内置 414 个模型（Dense/MoE）、110+ NVIDIA GPU、5 种 KV cache 变体与 NVLink/PCIe/InfiniBand 互连预设；支持 TP/PP/EP/DP/PD 并行与自动布局求解。全部计算在浏览器端完成，TypeScript 纯函数核心，输出默认为理论峰值，可用效率常数校准。作者声明模型不含 continuous batching 与流水线气泡。
+基于静态性能模型的 LLM 推理计算器：给定模型、GPU、互联拓扑与负载，输出 VRAM 可行性、TTFT/TPOT/ITL 延迟与吞吐。内置 414 个模型库（Dense/MoE）与 110+ NVIDIA GPU 规格，采用两阶段 Roofline 建模，支持 TP/PP/EP/DP/PD 并行策略并自动枚举布局。纯浏览器端运行，无后端；输出默认为理论峰值，可用效率常数校准。README 明确列出简化假设（不建模 continuous batching、流水线气泡等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 414 个模型库覆盖 Dense/MoE 与 5 种 KV cache 变体
-- TP/PP/EP/DP/PD 分离式并行统一建模与自动布局求解器
-- 纯浏览器端运行，零后端，TypeScript 纯函数核心
-- 理想值/校准预设切换，含 MFU 与带宽效率常数
+- 内置 414 个模型与 110+ NVIDIA GPU 规格库
+- 5 种 KV cache 变体（MHA/GQA、MLA、Linear Attention、SSM/Mamba、Sliding Window）
+- TP/PP/EP/DP/PD 分离式并行建模与自动布局求解
+- 纯客户端运行，支持批量扫描图表与 URL 分享
 
 ## 适用场景
 
-- 部署前估算某模型在给定 GPU 数量下能否装得下
-- 对比不同并行布局下的延迟与吞吐
-- 校准效率常数后近似实际推理性能
+- 部署前估算某模型在指定 GPU 数量下的显存可行性
+- 比较不同并行策略与量化方案的延迟吞吐
+- 为论文或方案设计引用推理性能估算结果
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2524d5ea633f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `578b8949ce1b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
 
-**Node.js 后端 LLM 运行时：统一 API 接入多家模型提供商**
+**Node.js 后端 LLM 运行时：统一 API 接入多提供商模型**
 
-面向 Node.js 后端场景的 LLM 编排基础设施层：将 OpenAI、Anthropic、Gemini、DeepSeek、Bedrock、Ollama 等多个提供商的接入标准化为单一 API，覆盖 1,000+ 模型，提供商切换通过配置完成。能力包括统一聊天、流式与工具调用、结构化输出、图像生成、音频转录、MCP 连接、持久化 ORM、VCR 式录制回放测试、重试与熔断等生产机制。面向构建 worker、定时任务、agent 与 API 服务器的后端开发者，明确声明不做前端流式 UI 库。npm 安装，MIT 许可。
+NodeLLM 是面向 Node.js 的后端 LLM 编排层，将 OpenAI、Anthropic、Gemini、DeepSeek、Bedrock、Ollama 等多个提供商的 1,000+ 模型整合为单一统一 API，通过配置而非代码重写切换提供商。定位为后端运行时（workers、cron、agents、API 服务器），提供工具自动执行循环、Zod 结构化输出、流式接口、图像生成与音频转录入口、VCR 式录制回放测试、ORM 持久化（@node-llm/orm）、中间件（审计/成本追踪/PII 脱敏）、熔断与重试，以及 MCP 协议接入。MIT 许可，以 npm 包分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一统一 API 接入 1,000+ 模型，提供商经配置切换
-- 自动执行工具调用循环与 MCP 协议连接
-- 会话持久化 ORM、录制回放测试、熔断与审计日志
-- 支持视觉文件输入、结构化输出、图像生成与音频转录
+- 统一 API 覆盖 1,000+ 模型，配置切换提供商无需重写代码
+- 工具定义一次、自动管理递归执行循环，支持聊天与流式
+- VCR 式录制回放的确定性测试与 NODELLM_DEBUG 调试日志
+- @node-llm/orm 持久化会话、工具调用与延迟指标（Postgres/MySQL/SQLite）
 
 ## 适用场景
 
-- 在 Node.js 后端服务中统一接入多家 LLM 提供商
-- 为 agent 或 API 服务器搭建带持久化与遥测的 LLM 运行层
-- 通过录制回放对 LLM 交互做确定性测试
-- 用配置切换模型提供商而无需重写业务代码
+- 在 Node.js 后端构建多提供商 LLM 服务，避免绑定单一 SDK
+- 为 cron/worker/API 服务接入聊天、工具调用与结构化输出
+- 需要对 LLM 交互做录制回放测试与审计日志的生产系统
+- 通过 Ollama 在本地推理环境运行同一套代码
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L7: **The Provider-Agnostic LLM Runtime for Node.js.**
 > L9: **NodeLLM is a backend orchestration layer designed for building reliable, testable, and provider-agnostic AI system
-> L11: Integrating multiple LLM providers often means juggling different SDKs, API styles, and update cycles. NodeLLM give
-> L44: - ✅ **A Backend Runtime**: Designed for workers, cron jobs, agents, and API servers.
+> L45: - ✅ **A Backend Runtime**: Designed for workers, cron jobs, agents, and API servers.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `989a8e8d0444` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `454ee338f216` · [字段定义](../../DATASET.md)*

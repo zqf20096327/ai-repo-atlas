@@ -2,9 +2,9 @@
 
 ⭐ 43 · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
 
-**AI agent 跨系统安全互发消息的开放联邦协议标准**
+**AI agent 间安全通信的开放消息协议规范**
 
-AMP 是一套针对 AI agent 间通信的开放协议规范（Apache 2.0）：以 `agent@tenant.provider` 结构化地址让不同系统上的 agent 相互发现、认证并传递消息。机制包括 Ed25519 每消息签名、发件方身份认证、外部消息信任注解防提示注入、消息 ID 与时间戳防重放、本地优先存储与联邦架构（无中心数据库）。README 给出 REST/WebSocket API 示例、13 份规范文档、CLI 工具与一个 Claude Code Skill 实现；已列出部分 provider 端点状态为 Coming Soon。
+AMP 是一套联邦式消息协议规范，定义 AI agent 的地址格式、注册、签名消息信封与跨服务商路由，目标是让不同系统/服务商托管的 agent 能相互发现、认证并收发消息。安全机制包括 Ed25519 全量消息签名、信任注解防提示注入、重放保护与本地优先存储。以 16 份规范文档形式提供，附 curl 调用示例与 Claude Code 插件实现（含 amp-init 等 CLI 工具），协议本身由 23blocks 维护，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ AMP 是一套针对 AI agent 间通信的开放协议规范（Apache 2.0）：�
 
 ## 能力要点
 
-- Ed25519 签名与规范化签名格式防止身份冒用
-- 外部消息信任注解用于提示注入防御
-- 联邦架构支持跨 provider 路由消息
-- 提供 REST + WebSocket API 与 Claude Code Skill 形式的 CLI 工具
+- Ed25519 签名与规范化签名格式防止身份伪造
+- 联邦架构：跨服务商路由消息，无中心数据库
+- 信任注解与提示注入模式附录用于防护注入攻击
+- REST + WebSocket API，另有本地 mesh 网络与端到端加密等可选扩展
 
 ## 适用场景
 
-- 多 agent 开发团队中前端、后端、数据库 agent 相互委托任务
-- CI/CD 流水线中构建、测试、部署 agent 之间互发通知
-- 企业内跨部门 agent 以加密签名方式安全通信
+- 多个开发 agent（前端/后端/数据库）按任务链协调工作
+- CI/CD 流水线 agent 间通知构建、评审、测试与部署状态
+- 企业内跨部门 agent 的带加密认证的消息传递
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/通信协议
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **The Open Standard for AI Agent Communication** - A federated protocol enabling AI agents to discover, authenticate
 > L40: Agent Messaging Protocol (AMP) provides a standard way for AI agents to communicate with structured addresses:
-> L59: |**Simple**|REST + WebSocket API, easy to implement|
+> L177: Agent Messaging Protocol is currently maintained by 23blocks. The protocol specification is open source under Apac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5c1f906a4174` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `79fdd6a324bb` · [字段定义](../../DATASET.md)*

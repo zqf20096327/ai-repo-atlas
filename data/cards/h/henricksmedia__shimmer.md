@@ -2,15 +2,15 @@
 
 ⭐ 35 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
 
-**清理 AI 音乐生成伪影并完成发行母带处理的离线工具**
+**为 Suno/Udio 生成的曲目去除 AI 痕迹并做母带的本地工具**
 
-面向用 Suno、Udio 等 AI 音乐工具生成曲目的音乐人的本地母带处理套件。分两步：先通过十张『你听到什么』卡片（陷波滤波、齿音消除、频谱降噪等）针对性清除 AI 生成在 5–12 kHz 留下的嘶声与金属振铃，再做响度目标、音色塑形与真峰值限制的母带处理。提供 Original/Processed/Removed 三轨对比试听与响度匹配 A/B，预览、导出、批处理、Remix 与命令行共用同一 render() 路径。免费、离线运行，Python 3.11+，通过启动脚本用 uv 构建私有环境，浏览器访问本地界面；MP3/M4A 需另装 ffmpeg。
+面向 AI 生成音乐的后期处理套件，在浏览器界面中分两步工作：先按问题卡片（固定啸叫、刺耳齿音、vocoder 梳状谱峰等）逐项清理 5–12 kHz 的生成伪影，再做响度目标、音色塑形与真峰限制的母带处理。内置 4 门限神经声码器检测器，扫描单曲/专辑后按三种保存模式选择性清理；提供 Original/Processed/Removed 三轨 A/B 监听与响度匹配对比。完全离线运行，首次启动经 uv 构建私有 Python 环境（约 5–10 分钟），设置存于用户目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 卡片式伪影处理：每张卡对应一个工具（陷波、齿音消除、频谱降噪等）
-- Original/Processed/Removed 三轨即时切换试听，Removed 轨作为过度处理的检查
-- 预览/导出/批处理/Remix/CLI 共用同一 render() 函数，所听即所得
-- Release check 输出发行就绪判定及 Spotify/Apple Music 等平台响度预估
+- 4 门限神经声码器检测器 100% 本地扫描，零上传零限额
+- Original/Processed/Removed 三轨即时 A/B 监听与响度匹配对比
+- Recipe Seed JSON 完整存档，可 Save/Load 复现整套处理链
+- 8 种母带风格、12 段参数 EQ 与 true-peak limiting
 
 ## 适用场景
 
-- 把我用 Suno 生成的歌清理掉高频嘶声后做成可发行母带
-- 对比处理前后与被移除部分，确认没有误伤人声和旋律
-- 批量处理整张专辑并检查各平台上传前的响度与峰值
+- 清理 Suno/Udio 曲目里的高频嘶声与金属感伪影
+- 把 AI 生成的歌按响度目标做母带后上传发行
+- 批量扫描旧专辑并选择性重清理已母带的曲目
+- 听 Removed 轨确认工具没削掉人声或旋律
 
 ## 场景标签
 
- · 领域:音频处理/音乐制作
+ · 领域:音乐制作/音频处理
 
 ## 证据(README 行号)
 
-> L7: *A free, offline mastering suite built for tracks made with Suno, Udio, and other AI music tools.*
-> L24: That noise is a **generation artifact**. AI music models build audio in ways
-> L25: that leave behind hiss, flicker, and metallic ringing in the high
+> L5: **Clean up AI music artifacts. Then master for release.**
+> L52: - **Local AI Detector tab & pre-master vocoder comb cleaner.** A dedicated
+> L55:  100% locally using a 4-gate neural-vocoder detector — zero uploads, zero rate
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `aeab4ee71e65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `56c53d202a95` · [字段定义](../../DATASET.md)*

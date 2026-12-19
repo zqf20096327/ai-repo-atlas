@@ -2,9 +2,9 @@
 
 ⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/nv-embedding-cache) · 组织维护
 
-**推荐系统的高性能分层 embedding 查找缓存 SDK**
+**面向推荐系统的分层嵌入查表加速 SDK**
 
-面向推荐系统的领域专用 SDK，处理超出单卡 GPU 显存容量的 embedding 查找。机制上组合 GPU/主机内存的多级软件缓存与定制 CUDA 内核，提供四种内存分配配置：全量 GPU 线性内存、GPU 缓存加线性内存、含远程参数服务器的分层缓存、纯 CPU 主机内存查找。提供 Python 绑定与 C++ 接口（如 NVEmbedding/HierarchicalEmbeddingLayer），附带样例、基准测试脚本与文档。构建需 CUDA 12.8+、CMake、C++17 编译器，Redis 仅部分测试可选。
+NVIDIA 出品的领域专用 SDK，用于推荐系统推理中的嵌入查表加速：通过 GPU/主机内存软件缓存与定制 CUDA 内核组合，处理超出单卡显存容量的嵌入表。提供四种层级配置（全 GPU、GPU 缓存+线性内存、含远程参数服务器的分层缓存、纯 CPU 查表），提供 Python 绑定与 C++ 层（GPUEmbeddingLayer 等类），附文档、示例与基准测试脚本。需 CUDA 12.8+、C++17 编译器、CMake、Python 3.10+ 与 Torch，Redis 仅为部分测试所需的可选依赖；推荐经 Docker 环境构建。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 四种分层内存配置（GPULayer/LinearUVM/Hierarchical/HostLayer）
-- GPU/主机内存多级缓存与定制 CUDA 内核加速 embedding 查找
-- 提供 Python 绑定与 C++ 接口及样例、基准测试脚本
+- 四种内存层级配置（GPULayer/LinearUVM/Hierarchical/HostLayer）
+- Python 绑定与 C++ 层双接口
+- 含 docs/overview、samples、benchmarks 文档与基准脚本
+- 提供 Dockerfile 满足全部构建前置条件
 
 ## 适用场景
 
-- 推荐系统推理时 embedding 超出 GPU 显存容量的场景
-- 需要 GPU 缓存加主机内存或远程参数服务器分层存放 embedding
-- 纯 CPU 环境下通过多线程查找 embedding
+- 推荐模型推理时嵌入表超出单卡显存容量
+- 需要在 GPU/主机内存间做分层嵌入缓存
+- 对嵌入查表做基准测试与配置选型
 
 ## 场景标签
 
-`推荐系统` · 领域:学习与行业
+`推荐系统` `推理引擎` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: NV Embedding Cache is a domain-specific SDK for high performance recommender systems embedding lookup.
+> L8: We accelerate embedding lookups with a combination of SW caches in GPU/Host memory and customized CUDA kernels.
 > L9: The main focus is recommender inference with embeddings that exceed the local GPU's memory capacity.
-> L24: - CUDA 12.8+ (earlier version will work with minor code changes)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `32d728099090` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `fd7c4b112d7c` · [字段定义](../../DATASET.md)*

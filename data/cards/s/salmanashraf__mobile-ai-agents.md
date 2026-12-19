@@ -2,9 +2,9 @@
 
 ⭐ 41 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
 
-**为 AI 编码客户端装上移动端工程全流程的系统**
+**移动应用开发的 AI 代理工具集：规划到真机验证**
 
-面向移动端产品开发的 AI 工程系统：以 19 个 agent、59 个可组合技能、17 条端到端工作流的形式，为 Claude Code、Codex、Cursor、GitHub Copilot、Windsurf 提供从想法/设计/Issue 到规格、任务、实现、代码审查、设备测试、发布准备的可重复流程（Mobile Harness）。通过 npx 提供构建、恢复上下文、设备测试（mobile-test）、自然语言设备控制（基于 Minitap mobile-use，执行需另行配置）与网站 API 发现到移动端集成的能力。要求已安装并登录相应 AI 客户端；平台 SDK 与设备由用户自备。
+面向移动端开发的 AI 代理编排工具集（agent harness），通过可复用的 skills 与 workflows 在用户的 AI 编码工具（Claude Code、Codex、Cursor 等）内提供需求澄清、任务拆分、实现、代码与安全审查、真机/模拟器测试及交付报告的全流程。从产品简报、Figma 设计、网站或既有应用出发，保存项目上下文以便跨会话延续。支持 Android、iOS、Flutter、React Native、Kotlin Multiplatform。需 Node.js 18+ 与既有应用项目；setup 不安装 SDK、不构建应用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 19 个 agent、59 个技能、17 条端到端工作流
-- 通过 npx 为 5 种 AI 编码客户端一键安装
-- mobile-test 一条命令发起设备测试，结果需证据（测试/截图/文件）方可判 PASS
-- 网站 API 发现→生成移动端 API 契约，支持 HAR 与 OpenAPI 导入
+- 一条 setup 命令安装到 Claude Code/Codex/Cursor/Antigravity 等编码工具
+- Plan→Build→Review→Verify→Prepare delivery→Save context 的代理编排流程
+- 设备测试：连接模拟器或真机执行检查、截图并输出报告
+- 支持 Android/iOS/Flutter/React Native/Kotlin Multiplatform 五种技术栈
 
 ## 适用场景
 
-- 把一个想法或 Figma 设计推进到可发布的移动应用
-- 在已有 App 代码库中继续规划、审查与设备测试
-- 用移动设备验证 AI 生成的 App 是否真的可用
-- 从网站交互流程推导 App 所需的 API 契约
+- 在 Claude Code 中用 /mobile-harness 描述需求并由 AI 完成功能实现
+- 让代理在 Android 模拟器上验证新功能的运行结果
+- 从 Figma 设计出发把界面集成进既有应用
+- 对发布候选做代码、安全、UI 与设备检查并生成交付报告
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: Turn an idea, design, issue, or existing codebase into a planned, implemented, reviewed, device-tested, and release-
-> L9: 19 personality-driven agents · 59 composable skills · 17 end-to-end workflows
-> L44: ## Install
+> L5: An open-source **AI agent harness** for end-to-end mobile app development: planning, implementation, code review, se
+> L7: Start with a product brief, Figma design, website, or existing app. **Mobile Harness** provides agent orchestration 
+> L100: Connect the services your project needs—such as GitHub, Jira, Figma, and device tools—during setup. Your coding to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `6103a030d672` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `853e4259f6fb` · [字段定义](../../DATASET.md)*

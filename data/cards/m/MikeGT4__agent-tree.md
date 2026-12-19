@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
 
-**Claude Code 终端侧栏：以实时树视图管理各终端中的 agents**
+**Claude Code 终端侧栏：实时树形查看并管理各终端中的 agents**
 
-为 Claude Code 提供的终端侧边面板插件，将一个会话的 agents 显示为实时树结构。可停止或纠正运行中的 sub-agents、为其和主会话切换模型与 effort、开关 advisor、查看用量限额。标签页覆盖完整报告、文件、日志、成本与终端。可选功能：把简单任务交给本地模型（Ollama、LM Studio）以节省 token。通过 claude plugin install 安装，需 Claude Code 2.1.292+，每日检查一次插件更新。
+作为 Claude Code 插件运行的终端侧边栏，将一个会话中的 agents 以实时树形展示，并覆盖所有打开的终端。提供报告、文件、日志、成本与终端五个标签页，按 agent 显示 token 与费用。用户可停止或重定向子 agent、切换模型与 effort 等级、开关 advisor。可选功能：将简单任务交给本地模型（Ollama、LM Studio）以节省 token。每日从 raw.githubusercontent.com 检查新版本并自动执行 plugin update。需 Claude Code 2.1.292+。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 跨会话实时树状展示 agents，可停止/纠正 sub-agents
-- 报告、文件、日志、成本、终端多标签页视图
-- 可将简单任务转交本地模型（Ollama、LM Studio）以节省 token
-- 按 agent 统计 token 与成本，支持查看限额
+- 跨所有打开终端的实时 agent 树视图
+- 按 agent 统计 token 与成本的标签页
+- 停止/重定向子 agent、切换模型与 effort
+- 可选将简单任务交给本地模型（Ollama、LM Studio）
 
 ## 适用场景
 
-- 同时运行多个 Claude Code 终端时统一监控各 agents 状态
-- 按 agent 查看 token 消耗与成本
-- 把简单任务交给本地模型以节省 Claude 额度
+- 同时运行多个 Claude Code 子 agent 时集中监控与干预
+- 查看各 agent 的 token 消耗与费用
+- 用本地模型处理简单任务以减少 API token 用量
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `LLM 可观测性` `推理引擎` · 领域:Agent 开发
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: A side pane for Claude Code that shows a session's agents as a live tree.
-> L11: Optional: Claude Code hands simple tasks to your local model (Ollama, LM Studio) and saves tokens.
+> L3:  A side pane for Claude Code that shows a session's agents as a live tree.
+> L21: Stop and correct running sub-agents, switch model and effort for them and the main session, toggle the advisor, cha
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `58d12c7c58ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9bcdf7410588` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/open-PASO/openPASO) · [官网](https://open-paso.github.io/openPASO/) · 组织维护
 
-**MCP 服务器：让 AI 模型调用并运行 9 个有限元/多物理求解器**
+**让 AI 模型运行九种有限元/多物理场求解器的 MCP 服务器**
 
-open Platform for Agentic Simulation and Optimization：一个 MCP server，把 scikit-fem、NGSolve、Kratos、DUNE-fem、FEniCSx、deal.II、FEBio、4C、SPARTA 九个求解器统一接入。用户用自然语言描述物理问题，AI 模型选择求解器、编写输入文件、运行求解并校验结果，支持跨求解器耦合与 24 个工具。需 Python 3.10–3.13，通过 pip 安装，可接入既有 AI 应用或使用自己的 OpenRouter key。项目自述处于活跃开发早期。
+openPASO（前身为 OASiS）是一个 MCP 服务器，将 scikit-fem、NGSolve、Kratos、FEniCSx、deal.II 等九个有限元与多物理场求解器统一接入 AI 模型：用户用自然语言描述物理问题，模型选择求解器、编写输入文件、运行并核验结果，另提供跨求解器耦合能力与整理好的求解器知识。提供 28 个工具，通过 Claude Code、Claude Desktop、Cursor 等 AI 应用连接，或用 OpenRouter key 直接调用模型。需 Python 3.10–3.13；项目处于活跃开发期，作者声明其尚年轻、接口可能变动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ open Platform for Agentic Simulation and Optimization：一个 MCP server，把 
 
 ## 能力要点
 
-- 九个有限元/多物理求解器统一接入一个 MCP server
-- AI 模型完成选求解器、写输入、运行、校验答案的闭环
-- 提供 openpaso install 命令与 setup_backend 工具按需安装求解器
-- 支持在同一个问题上耦合两个求解器
+- 九个求解器统一通过 MCP 接入 AI 模型
+- 自然语言描述物理问题，模型自动选求解器、写输入、运行并核验
+- openpaso install 子命令检查并补装缺失求解器
+- 支持在单一问题上耦合两个求解器
 
 ## 适用场景
 
-- 用自然语言驱动物理仿真而无需学习各求解器的输入格式
-- 在 Claude Code/Cursor 等 AI 应用中直接运行有限元仿真
-- 对比或耦合多个求解器求解同一物理问题
+- 让 Claude Desktop/Cursor 直接执行有限元仿真
+- 用自然语言描述物理问题并获得核验过的计算结果
+- 在同一问题上跨多个求解器做耦合计算
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ open Platform for Agentic Simulation and Optimization：一个 MCP server，把 
 
 ## 证据(README 行号)
 
-> L15:  An AI model picks a solver, writes its input, runs it, and checks the answer.
-> L33: it: you describe what you want in a normal sentence, and the model picks a solver, writes the input,
+> L32: format and its own traps. openPASO puts **nine of them behind one door** and lets an AI model open
+> L43: openpaso                         # starts the MCP server on stdio; Ctrl-C to stop
+> L49: `openpaso` is the command your AI app's MCP configuration points at. Working from a checkout
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `dce694a7415f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0bed15ea7a29` · [字段定义](../../DATASET.md)*

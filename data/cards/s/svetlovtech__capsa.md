@@ -2,9 +2,9 @@
 
 ⭐ 49 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
-**自托管的 AI agent 个人记忆与知识库，经 MCP 提供语义与词面检索**
+**给 AI agent 的自托管个人记忆与知识库（MCP 服务）**
 
-面向个人或小团队及其 agent 的记忆/知识库：OKF Markdown 概念存于单个用户自管的 PostgreSQL 库，通过 MCP（Streamable HTTP 或 stdio）向 agent 提供按语义与按词的检索、整读概念、版本检查下的写入与审计 feed。检索路径仅一次 embeddings 调用加排序，无 LLM 参与检索；知识内容本身由 agent 自行决定写入。导入/导出以目录为边界，字节级还原。安装路径含安装脚本、Docker Compose、go install 与 Linux 包；可选本地 embeddings 服务（BAAI/bge-m3，CPU）。无内置 OCR，扫描件只存储不读取。
+以单个自托管 PostgreSQL 数据库存储 OKF Markdown 知识包的 MCP 服务器，面向个人或小团队及其 agent。检索仅含一次 embeddings 调用加排序，无模型介入；agent 通过 MCP 工具按版本检查写入概念、任务与笔记。提供语义与词法双路搜索、Obsidian 类目录导入导出（字节一致）、62 规则 linter 与写操作审计流。支持 Docker Compose、go install、Linux 包与安装脚本部署；语义搜索需另接 embeddings 端点。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- OKF Markdown 概念存于单个自托管 PostgreSQL，import/export 字节级还原
-- 检索无模型介入：一次 embeddings 调用加排序，词面搜索开箱即用
-- 经 MCP 提供检索/写入工具，附带 capsa-setup/checkpoint/curate 等 skills
-- 61 条规则的 linter 与 memory_changes 审计 feed，结果体积受字节数预算限制
+- MCP 接入：Streamable HTTP 与 stdio 两种传输
+- 无模型检索：一次 embeddings 调用加排序，词法搜索开箱即用
+- OKF Markdown 目录字节级导入导出，Obsidian vault 可整包导入
+- 支持本地 embeddings profile（CPU 运行 BAAI/bge-m3），文本不出机器
 
 ## 适用场景
 
-- 让编码助手跨会话记住项目决策并在下次会话中检索到出处
-- 把现有 Obsidian vault 作为目录一次性导入为知识库
-- 小团队用自托管数据库存放 agent 可读写的项目知识
-- 在本地部署 embeddings 服务实现不外传文本的语义搜索
+- 让 agent 保存项目决策，新会话或另一个 agent 可检索到并给出出处
+- 把现有 Obsidian 笔记目录整体导入为 agent 可用的知识库
+- 小团队本地自托管共享项目记忆，不依赖托管服务
 
 ## 场景标签
 
-`Agent 记忆` `语义搜索` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: # capsa — project memory for your AI assistant
 > L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL database you run yourself: not
-> L28: - **No model in retrieval.** A search costs one embeddings call and a sort. A raw note becomes a concept by the age
-> L36: capsa decides nothing for an agent, forgets nothing by itself (`stale_after` is the author's to write) and keeps no
+> L29: - **One binary, one database.** OKF Markdown bundles live in one PostgreSQL database — the concepts, the vectors an
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3acd2c38b789` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `dd69703e8f90` · [字段定义](../../DATASET.md)*

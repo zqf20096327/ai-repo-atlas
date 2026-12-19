@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/abdel-darwish-27/bambu-cloud-mcp) · 个人维护
 
-**让 AI 助手在云模式下搜索、切片并打印 Bambu 3D 模型的 MCP 服务器**
+**MCP 服务器：让 AI 助手搜索、切片并打印 Bambu 云模式打印机**
 
-面向拥有 Bambu Lab 打印机的用户的 MCP 服务器：助手可搜索/下载 MakerWorld 模型、分析悬垂、用本地 Bambu Studio 预设切片、预览板材并通过 Bambu 官方插件发送打印；打印机保持云模式，Handy 应用继续可用。内建基于 libBambuSource 的云模式摄像头取流、X1 归零并降床检查料床、打印配方存档复打等工具；发送打印受 preview_id 一次性校验限制。依赖 Linux 上的 Bambu Studio、Node.js 18+ 与 Python3/Pillow。
+面向 Bambu Lab 打印机用户的 MCP 服务器，保持打印机处于云模式以继续使用 Bambu Handy。提供 MakerWorld 模型搜索与下载、按用户 Bambu Studio 预设切片、悬空检查与板材预览、AMS 料盘检查与多色映射、打印前确认与打印控制、摄像头快照与床面检查等工具。运行依赖 Node.js 18+、Bambu Studio、make/g++、ffmpeg 及 Python 3 与 Pillow；通过 git clone 后 npm 构建安装。打印仅在切片并预览后放行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MakerWorld 搜索、下载与本地预设切片的完整工作流
-- 云模式摄像头取流（libBambuSource）与 X1 归零降床检查
-- preflight_print 与 preview_id 机制防止未经预览的打印
-- 约 40 个 MCP 工具覆盖监控、控制、文件与多机管理
+- MakerWorld 搜索/下载 + 按 Bambu Studio 预设切片
+- AMS 全料盘读取与多色映射，preflight 打印前校验
+- 云模式下摄像头快照与床面检查（libBambuSource 读取直播帧）
+- print_file 仅接受一次有效的 preview_id，防止未预览打印
 
 ## 适用场景
 
-- 在助手对话中从 MakerWorld 找模型、切片并直接下发打印
-- 打印前让 AI 查看料床是否清空
-- 保存切片配方以便日后重打同一模型
+- 在 Claude 等助手对话里搜索模型并直接发送到 Bambu 打印机
+- 打印前让助手检查悬空、板材预览与 AMS 料盘匹配
+- 多色打印时由助手完成料盘到 AMS 托盘的映射
+- 通过助手查看打印进度与腔体快照
 
 ## 场景标签
 
- · 领域:3D打印/硬件控制
+ · 领域:3D 打印/工具
 
 ## 证据(README 行号)
 
-> L29: { "mcpServers": { "bambu": { "command": "node", "args": ["/path/to/bambu-cloud-mcp/dist/index.js"] } } }
-> L74: |Models|`makerworld_search`, `makerworld_model`, `makerworld_download`, `analyze_model`|
-> L117: Cloud printing uses the networking plugin in your Bambu Studio installation. Cloud-mode pause, resume and stop hav
+> L1: Bambu Cloud MCP. Print with your assistant. Keep Bambu Handy.
+> L8: Find a model on MakerWorld, check how it will print, slice it with your Bambu Studio presets, and send it from your 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7b9038ce30a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f2fd09c4d5d1` · [字段定义](../../DATASET.md)*

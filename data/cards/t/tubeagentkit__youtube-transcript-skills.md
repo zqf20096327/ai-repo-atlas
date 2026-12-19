@@ -2,9 +2,9 @@
 
 ⭐ 42 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-skills) · [官网](https://getyoutubetranscript.com) · 组织维护
 
-**给 AI agent 获取 YouTube 字幕/频道/播放列表数据的技能包**
+**面向 AI agent 的 YouTube 转录与频道检索技能**
 
-以 Agent Skill 形式发布的技能包：教 Claude、Cursor、Antigravity、Windsurf、Cline、Codex 及 70+ 兼容 agent 运行时通过 getyoutubetrancript.com 公共 API 完成抓取视频字幕、站内/频道内搜索、解析频道句柄、浏览上传与 Shorts/直播/播放列表/帖子、获取视频详情与评论等任务。通过 npx skills 或 git clone 安装到 agent 技能目录；API 按次计费（1 credit/次，AI 转写另计），首次使用由 agent 引导获取 API key，无字幕视频可走 AI 语音转写。另提供 MCP server 与 REST API 版本，MIT 许可。
+一个 Agent Skill 包，通过 getyoutubetranscript.com 公共 API 为 Claude Code、Cursor、Codex、OpenClaw 等 agent 运行时提供 YouTube 能力：抓取视频转录（含时间戳、翻译、无字幕时的 AI 语音转写）、搜索视频与频道、解析频道句柄、浏览上传/Shorts/直播/播放列表/帖子、读取频道统计与评论等。API 按成功请求计费（1 credit/次，AI 转写按视频分钟计费），首次使用由 agent 引导注册并保存 API key 到本地文件。另以 REST API 和 MCP 服务器形式提供同一后端。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一套 API 覆盖字幕、搜索、频道、播放列表、视频详情与评论
-- 无字幕视频支持 AI 语音转写（3 credits/分钟，最长 4 小时）
-- 支持 70+ agent 运行时，另有 MCP server 与 REST API 形态
-- API key 由 agent 引导获取并仅写入本地配置文件
+- 覆盖转录、搜索、频道/播放列表浏览、评论读取等 10+ 端点
+- 无字幕视频可用 AI 语音转写生成转录（按视频分钟计费）
+- Agent 引导注册流程：邮件验证码获取 API key，无需浏览器
+- 兼容 skills.sh 生态的 70+ agent 运行时与 OpenClaw/ClawHub
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 agent 直接总结 YouTube 视频字幕
-- 批量拉取播放列表或频道的完整上传历史做研究
-- 在对话中搜索并梳理某个主题的热门视频
+- 让 AI agent 直接读取并总结 YouTube 视频内容
+- 在对话中检索某个主题的相关视频并批量抓取转录
+- 追踪频道的订阅与播放量增长数据
+- 无需 Google YouTube Data API 配额即可访问 YouTube 数据
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L9: An Agent Skill that teaches Claude, Cursor, Antigravity, Windsurf, and any other Agent Skills-compatible tool how to
 > L11: Works with Claude Code, Cursor, Antigravity, Windsurf, Cline, Codex, and 70+ other agent runtimes via skills.sh, an
-> L95: All of these are documented in `SKILL.md` and wrapped by a bundled script in `scripts/`. Base URL: `https://getyout
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `67a31385c295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0d21a99397c0` · [字段定义](../../DATASET.md)*

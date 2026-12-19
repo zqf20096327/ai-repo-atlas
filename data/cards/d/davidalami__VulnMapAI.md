@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
 
-**为渗透测试者生成可读漏洞报告的 nmap+LLM 工具**
+**结合 nmap 扫描与 LLM 生成漏洞报告的安全评估工具**
 
-VulnMapAI 将 nmap 网络扫描与 OpenAI 兼容的 LLM 端点结合，对目标主机自动发现与服务扫描后，基于服务与版本给出潜在利用建议并生成漏洞报告，报告通过本地 Web 端口访问。集成 Metasploit 进行利用搜索与验证；主动利用为 opt-in，仅执行版本确认且在允许清单内的模块。面向 HackTheBox/TryHackMe 练习者与开发者，依赖 Python、Nmap、Metasploit，亦提供 Docker 镜像运行方式。
+以 nmap 做自动化网络发现与扫描，通过 OpenAI 兼容的 Chat Completions 端点（可指向自托管模型服务器）生成漏洞报告。报告写入前先对 OSV、NVD、GitHub advisory API 做查询，模型仅在查询命中时才给出 CVE 并附记录 URL。利用建议由 Baseten 决策模型排序，执行需 --authorize-module 且限版本确认的白名单模块。依赖 Metasploit 框架与 Nmap，提供 Docker 镜像与源码两种运行方式，支持交互式命令与 coding agent 接入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ VulnMapAI 将 nmap 网络扫描与 OpenAI 兼容的 LLM 端点结合，对目标
 
 ## 能力要点
 
-- nmap 自动扫描 + LLM 生成漏洞报告
-- Metasploit 集成进行利用搜索与验证
-- 主动利用 opt-in：仅执行版本确认且 allowlist 内模块
-- 指向任意 OpenAI 兼容端点（vLLM/Ollama/LocalAI/LM Studio）
+- nmap 扫描 + OpenAI 兼容 LLM 端点生成漏洞报告
+- OSV/NVD/GitHub advisory 查询作为 CVE 依据并附 URL
+- Baseten 决策模型对 exploit 模块排序，执行需显式授权
+- 支持 Claude Code/Cursor/Codex 等 coding agent 经 npx skills 调用
 
 ## 适用场景
 
-- 对 HackTheBox/TryHackMe 靶机生成漏洞报告
-- 扫描内网主机并获取可读的利用建议
-- 配合 Metasploit 验证候选利用模块
+- 对 HackTheBox/TryHackMe 靶机做扫描并生成易读的漏洞报告
+- 授权执行版本确认的 exploit 模块验证漏洞
+- 从 coding agent 中直接发起批量扫描或交互式评估
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ VulnMapAI 将 nmap 网络扫描与 OpenAI 兼容的 LLM 端点结合，对目标
 ## 证据(README 行号)
 
 > L2: VulnMapAI combines the power of nmap’s detailed network scanning with the natural language processing capabilities o
-> L5: - **Automated Network Scanning:** Uses Nmap for automated discovery and scanning of systems.
-> L7: - **Report Generation:** Creates comprehensive reports based on discovery and suggested exploits.
+> L24: VulnMapAI talks to an **OpenAI-compatible Chat Completions endpoint**, so you can point it at any self-hosted model
+> L35: Before the model writes a report, VulnMapAI looks up the service against public advisory sources. The model is told
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2ae797e90fb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `02a4396b4274` · [字段定义](../../DATASET.md)*

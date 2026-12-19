@@ -1,10 +1,10 @@
 # wasabihu/sessfork
 
-⭐ 46 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
+⭐ 46 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
-**给 AI agent 用的 Rust 浏览器 MCP：省 token 并复用已登录 Chrome 会话**
+**给 AI 编码代理省 token 的 Rust 浏览器 MCP 与 Chrome 会话分叉工具**
 
-以 MCP server 形式接入 Claude Code、Cursor、Codex CLI 等 AI 编码工具的浏览器自动化组件：Mode A 提供预编译 Rust 二进制（通过 npx/Homebrew 分发），经 CDP 连接本地 Chromium 并以精简工具集降低 token 与内存占用；Mode B 的 Python CLI 可将指定域名_allowlist_的 Chrome cookie/localStorage 分叉为 Playwright storageState 供 agent 使用。全部本地运行，README 声称零运行时依赖（CLI 需 Python 3.9+，Rust 二进制零依赖），提供 MIT 许可与安全审计文档。
+提供两种使用方式：一是纯 Rust 实现的浏览器 MCP 服务器（sessfork-mcp），可作为 @playwright/mcp 的替换接入 Claude Code、Cursor 等代理，通过 --toolset core 缩减工具 schema、差分同步等方式降低 token 与内存占用；二是 Chrome 会话分叉（sessfork CLI），按域名白名单将 Cookie 与 LocalStorage 提取为 Playwright storageState（0600），供代理复用已登录会话。本地运行、无云端遥测，README 提供安全审计报告与基准数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两种使用模式：纯 Rust MCP（不触碰 Chrome cookie/Keychain）与可选的域名级会话分叉
-- 通过 npx 或 Homebrew 分发预编译二进制（约 2.25 MiB），零运行时依赖
-- 支持 chrome/canary/brave/edge/arc 浏览器与多 profile 定向分叉
-- install.sh 可自动探测 8 种 AI 工具并注册 MCP server 与 SKILL.md
+- 纯 Rust 浏览器 MCP，通过 npx/Homebrew 分发，零运行时依赖
+- 按域名白名单分叉 Chrome/Edge/Brave/Arc 登录会话为 Playwright storageState
+- 同源站点过程记忆（~/.sessfork/sites）自动自愈 UI 变动
+- 128 步 Flight Recorder、--guard-destructive 破坏性操作门与人工交接工具
 
 ## 适用场景
 
-- 让 AI agent 在后台以已登录会话检查 GitHub PR 与 CI 状态
-- 自动化读取 Linear/Notion/Jira 等需登录的仪表盘
-- 为 Crawl4AI 或 agent-browser 提供单域名的已认证会话状态
+- 让 AI 代理后台访问我已登录的 GitHub/Linear/Notion 而不抢占 Chrome 窗口
+- 给代理喂单域登录态做认证后的爬取或 RAG 数据抓取
+- 在 Claude Code/Cursor 中用更低 token 消耗做网页自动化
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L3: **Drop-in Rust browser MCP for Claude Code, Cursor & AI agents — 85% fewer tokens & 90% less RAM than Playwright MCP
 > L36: > 1. **Pure Rust Browser MCP only *(never touches Chrome cookies or OS Keychain)*:** Use `sessfork-mcp` as a drop-i
 > L105: Auto-detects installed AI tools (**Antigravity**, **Claude Code**, **Cursor**, **OpenCode**, **Gemini CLI**, **Wor
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f1e33bb6a705` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1d41793a7531` · [字段定义](../../DATASET.md)*

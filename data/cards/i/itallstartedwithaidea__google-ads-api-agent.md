@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/itallstartedwithaidea/google-ads-api-agent) · [官网](https://itallstartedwithaidea.com/work/buddy-google-ads-agent/) · 个人维护 · 中文 README
 
-**广告投放者的 Claude 驱动 Google Ads 管理 Agent**
+**基于 Claude 的 Google Ads 管理代理，含 28 个工具与 6 个子代理**
 
-基于 Python 的 Google Ads 管理 Agent，通过 Google Ads API v23 对广告账户进行实时读写，包含 28 个自定义工具与 6 个专用子 Agent，由 Claude 的 Messages API 编排工具调用与结果解读。提供三种部署路径：Anthropic API 编程接入（本仓库开箱内容）、Agent 平台手动部署、Cloudflare 生产版（googleadsagent.ai 的 Buddy，含语义记忆、加密密钥存储、计费系统）。支持 pip 安装、CLI 交互、FastAPI REST 服务与 Docker 部署。需自备 Anthropic API key、Google Ads/MCC 账户及多个第三方服务凭据。
+开源 Python 代理，通过 Anthropic Messages API 与工具调用对 Google Ads 账户进行读写管理：提供 28 个自定义工具、6 个子代理，覆盖广告系列查询、创意生成等操作。部署方式有三种：Anthropic API 编程式运行（CLI/Python 调用/FastAPI/Docker）、代理平台 UI 粘贴部署、Cloudflare 托管生产版（托管部分闭源、专利待定，仅开源本仓库代码）。需要 Anthropic API key、Google Ads API 凭证及多个第三方服务账号。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 28 个工具 + 6 个子 Agent，经 Google Ads API v23 实时读写广告账户
-- 适配层将原平台 action 文件转为可独立运行的 Anthropic API 部署
-- 内置 FastAPI REST 服务与 Docker Compose 部署方式
-- 多语言 README（含中文）与云厂商生产架构参考文档
+- 28 个自定义工具与 6 个子代理，经 Google Ads API 读写账户
+- 支持 CLI 交互、Python 嵌入与 FastAPI REST 接口三种运行方式
+- 提供 docker compose 部署与会话管理端点
+- v2.0 加固安全：CORS、限流、GAQL 注入防护
 
 ## 适用场景
 
-- 投放人员用自然语言查询与管理 Google Ads 广告系列
-- 在自己的应用中通过 REST API 集成广告管理 Agent
-- 自动化广告投放流水线（SaaS、自动化管道）
+- 用自然语言查询和管理多个 Google Ads 广告系列
+- 将广告管理代理嵌入自有 SaaS 或自动化流水线
+- 通过 REST API 为前端提供广告账户对话入口
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: An enterprise-grade, AI-powered Google Ads management system with **28 custom tools**, **6 specialized sub-agents**,
-> L61: This is the **programmatic deployment** — no manual UI, no clicking. Everything runs through Claude's Messages API 
-> L113: That's it. The agent is running, making real Google Ads API calls through your credentials, with Claude orchestrat
+> L42: |**A: Anthropic API (Programmatic)**|Production apps, SaaS, automation pipelines|Anthropic API key + Python|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9c0e6fc79c6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b10af14cbc6f` · [字段定义](../../DATASET.md)*

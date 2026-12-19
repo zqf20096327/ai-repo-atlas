@@ -1,10 +1,10 @@
 # ilang-ai/Mem-Forever
 
-⭐ 37 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 组织维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 组织维护
 
-**给 AI agent 的 Git 原生持久记忆引擎**
+**为 AI 编码 Agent 提供跨工具持久记忆的 Git 原生引擎**
 
-基于 iLang v5.0 协议的 Git 原生持久记忆引擎：一个私有 Git 仓库作为可携带的 agent 大脑，通过 Kolmogorov 式生成推导、里程碑交接文件与三态密钥账本（plain/encoded/sealed）维护跨会话状态，启动时仅加载约 400 token 的 BRAIN.md 索引并按需读取主题文件。密钥授权存放在仓库外的机器 .git/config 中，恢复路径仅需 Python 3.10+ 标准库。支持无工具的网页聊天（粘贴消息）与带 shell 的 agent 两种接入方式，无外部 Python 依赖、无遥测。
+基于 iLang v5.0 协议的 Git 原生持久记忆引擎：用一个私有 Git 仓库承载 Agent 的记忆，包含里程碑交接（handoff/CURRENT.md）、凭证三态账本（plain/encoded/sealed）与仓库外的机器授权（brain.grant）。记忆不存代码状态，仅存推理线索；启动通过约 400 token 的 BRAIN.md 加按需加载。要求 git 与 Python 3.10+，零外部 Python 依赖，通过克隆模板仓库初始化。支持 Claude Code、Codex、Cursor、Gemini CLI 等工具，也支持纯粘贴对话场景。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- K→T→C 生成推导记忆，启动固定约 400 token，主题文件按需懒加载
-- 三态密钥账本 + 仓库外机器授权（brain.grant），敏感门（root/payment/dns/registrar）需人工 OTP
-- 恢复路径零口令、零 LLM 参与：python tools/brain.py ledger decode 仅需仓库与标准库
-- 八种指令文件镜像（CLAUDE.md/AGENTS.md/GEMINI.md/.cursorrules 等）逐字节对齐 SKILL.md
+- Kolmogorov 式生成推导记忆：BRAIN.md 启动约 400 token，主题文件按需加载
+- 三态凭证账本（plain/encoded/sealed）+ 仓库外机器授权与 OTP 门控
+- ::BOUNDARY 边界的来源（provenance）标注与写/读时审查
+- 所有者零口令恢复路径（brain.py ledger decode，仅依赖 Python 标准库）
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编码 agent 在会话关闭后接续此前的工作状态
-- 在 agent 工作流中安全管理服务器与 API 凭据并控制其访问范围
-- 在无工具的网页聊天中通过粘贴消息携带记忆上下文
+- 在多个 AI 编码工具间迁移并延续同一份工作记忆
+- 让 Agent 安全持有服务器/API 凭证且防止提示注入
+- 终端崩溃或换机后由下一个 Agent 从精确步骤继续任务
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L48: > **Mem-Forever (v3.3)** is a Git-native persistent memory engine built on the iLang v5.0 protocol. One private Git
+> L50: ## Why Mem-Forever? Four Algorithmic Breakthroughs
 > L119: Both blocks end in the same place: a private brain on your disk, checked, on branch `main`, ready to push to an em
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `bedb7b355de3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `61ea81623192` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 40 · Vue · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pileax-ai/pileax) · [官网](https://www.pileax.ai) · 组织维护 · 中文 README
 
-**本地优先的一体化 AI 知识库：AI 对话、笔记与电子书阅读管理**
+**本地优先的 AI 知识库：整合 AI 聊天、笔记与电子书阅读管理**
 
-PileaX 是 local-first 的全功能 AI 知识库应用，整合 AI 聊天助手、Notion 风格的块编辑器笔记与电子书阅读管理。阅读器支持 EPUB、MOBI、AZW3、FB2、CBZ、PDF 格式，提供目录、书签、高亮、批注及阅读中的 AI 功能，并借助 AI agent 技术优化交互体验。数据由用户掌控：提供 Windows/macOS/Linux 离线桌面应用，也可通过 Docker Compose 部署 Web 版（启动后访问 localhost:9610）。MIT 许可。
+本地优先的一体化 AI 知识库应用，集成 AI 聊天、Notion 风格笔记编辑器与电子书阅读管理三大功能，阅读支持目录、书签、高亮、标注并接入 AI。支持离线桌面应用（Windows/macOS/Linux）与 Docker Compose 部署的 Web 应用两种形态，数据由用户本地掌控。阅读器接受 EPUB、MOBI、AZW3、FB2、CBZ、PDF 六种格式。MIT 许可，致谢中列明借助 Dify、RAGFlow、foliate-js 等开源组件构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ PileaX 是 local-first 的全功能 AI 知识库应用，整合 AI 聊天助手�
 
 ## 能力要点
 
-- AI 聊天助手与 Notion 风格编辑器笔记
-- 阅读器支持 EPUB/MOBI/AZW3/FB2/CBZ/PDF，带目录、书签、高亮、批注与 AI 功能
-- 本地优先，数据由用户掌控
-- 提供离线桌面应用（Windows/macOS/Linux）与 Docker Compose Web 部署
+- AI 聊天、笔记、电子书阅读管理三合一
+- 阅读器支持 EPUB/MOBI/AZW3/FB2/CBZ/PDF 格式及书签高亮标注
+- 提供桌面安装包与 Docker Compose 两种部署方式
+- 本地优先，支持离线使用
 
 ## 适用场景
 
-- 搭建个人统一知识库，整合聊天、笔记与阅读
-- 在电子书阅读中做批注并获得 AI 辅助
-- 以本地或自托管方式掌控自己的数据
+- 把电子书与笔记统一放进一个本地知识库
+- 阅读电子书时通过 AI 提问与标注
+- 用 Docker 在私有环境部署个人知识库 Web 应用
 
 ## 场景标签
 
-`知识库管理` `文档问答` `聊天机器人` · 领域:对话与助手
+`知识库管理` `聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L24: PileaX is a local-first, all-in-one AI knowledge base that integrates AI chat, smart notes, and e-book reading & ma
-> L47: 🚀 **AI Chat** – Your AI assistant, ready to answer questions and tackle tasks.
-> L49: 🤖 **Reading** – Build your personal library and enjoy AI-powered reading.
+> L52: 🤖 **Reading** – Build your personal library and enjoy AI-powered reading.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `35b3fcc4a7d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `535429ae5f8f` · [字段定义](../../DATASET.md)*

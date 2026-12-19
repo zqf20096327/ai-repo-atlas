@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · LGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/khromalabs/ainara) · [官网](https://ainara.app) · 组织维护
 
-**本地优先的桌面 AI 伙伴框架：编排 AI agent 并热切换本地/远程模型**
+**本地优先的 AI 伴侣/Agent 编排框架：对话、技能与调度**
 
-客户端-服务器架构的模块化 AI 集成平台：Electron 桌面端 Polaris、技能路由服务 Orakle、承载记忆与语音的 Python 桥 PyBridge、以及负责 DAG agent 编排与定时任务（Sentinel 模式）的 Bureau。技能与 LLM 均可在本地或远程运行且运行时可热切换，支持 MCP 第三方服务器，对话持续记录为单一长会话。通过 Nexus Apps 机制安装第三方技能包（Solana 链上签名与本地许可校验），从源码运行需 Python 3.12 + Node.js，首次 setup 下载约 354 MB 的 Kokoro TTS 模型。
+由客户端-服务器架构组成的模块化 AI 集成平台：Electron 桌面前端、REST API 服务器（技能系统、MCP 兼容）、Python 桥接层（持久记忆、STT/TTS、加密密钥库）与 Agent 编排服务器（DAG 计划与定时执行）。交互数据留在本地，技能与 LLM 提供方可在运行时热切换，技能可本地或远程（MCP）。需 Python 3.12 与 Node.js ≥ 18，从源码启动，首启动有图形配置向导；内置股票、搜索、文件查找、剪贴板等技能，支持用户自写技能与第三方 Nexus Apps（Solana 签名验证）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- LLM 提供方与技能均可在运行时本地/远程热切换
-- GREEN 持久化记忆网络与持续对话记录（可随时关闭）
-- MCP 兼容的技能系统与第三方 Nexus Apps（链上签名校验）
-- 无 UI 的 Sentinel 无头模式用于定时 agent 编排任务
+- 四组件架构：Electron 前端 + 技能 API 服务器 + Python 桥 + Agent 编排服务器
+- 客户端侧 LLM 提供方热切换，本地或远程模型均可
+- GREEN Memory 持久记忆与 Sentinel 定时 Agent 编排模式
+- Nexus Apps 经 Solana 密钥签名、链上身份校验、哈希验证原子更新
 
 ## 适用场景
 
-- 在桌面运行一个数据保留在本地的 AI 伙伴与助手
-- 定时执行编排好的 agent 任务计划
-- 通过编写 Python 模块扩展自定义技能
+- 在桌面端通过自然语言与技能协作完成日常任务
+- 本地运行 AI 伴侣并保持数据私有
+- 用 Sentinel 模式定时执行多 Agent 计划
+- 为框架编写 Python 自定义技能
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` · 领域:Agent 开发
+`AI 助手` `Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **Ainara is an AI assistant, but not only an assistant. It's an AI companion, but not only an AI companion. It's no
-> L19: - **Skills can be local or remote** (MCP protocol); the AI model can be local or remote — everything hot-swappable 
-> L80: - Individual agentic tasks and DAG-based agent orchestration plans
+> L14: Ainara is a modular AI integration platform that reimagines human-computer interaction through natural conversation
+> L45: Ainara follows a client-server architecture with four components:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `9bcd42aa45dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cdfc9ccf2c15` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/matrixorigin/Astra) · 组织维护
 
-**面向企业的自托管 agent 运行时：上下文组装、策略准入与执行证据**
+**企业级 agent 的自托管运行时：管上下文、权限与执行**
 
-Astra 是自托管的长时间运行 agent Work 运行时：每次模型请求由可 EXPLAIN 的预算化管道组装，每次尝试留下可检查、diff、回滚的证据，工具执行由 Runner 在用户自身环境中完成。提供 CLI、TUI、Server 单一二进制及 Web 面板与 TypeScript SDK；支持持久 Work（会话、检查点、恢复）、Context Pipeline 上下文组装、策略与 provider 准入。提供托管 Server 快速路径，BYOK 接入任意模型端点。1.0 前公共接口可能变更。
+面向企业的自托管 agent 运行时，将长时 agent 任务（Work）的上下文组装、策略准入、执行与审计纳入运行时本身：每次模型请求由可 EXPLAIN 的预算化流水线组装，每次尝试留下可检查、可 diff、可回滚的证据；执行由绑定用户的 Runner 在私有环境中完成，Server 只协调。单二进制提供 CLI/TUI/Server，附 Web 仪表盘与 TypeScript SDK，BYOK 接任意模型端点。可选集成 Jev 判断模型；当前处于 1.0 前活跃开发期，接口可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Astra 是自托管的长时间运行 agent Work 运行时：每次模型请求�
 
 ## 能力要点
 
-- Context Pipeline 五阶段上下文组装，附 EXPLAIN ANALYZE 追踪
-- Server 准入 + User Runner 在私有环境执行的边界设计
-- 每次尝试、配置变更与检查点均版本化，可 diff 与重放
-- 可选 Jev 判断层接入四个决策点，普通 LLM 可通过共享契约替代
+- Context Pipeline 五阶段上下文组装（Plan/Bind/Optimize/Execute/Feedback），EXPLAIN ANALYZE 可检查
+- Server 准入 + User Runner 执行的边界设计，代码与凭证留在私有环境
+- 单二进制交付 CLI、TUI、Server，另有 Web 仪表盘与 TypeScript SDK
+- 可选 Jev 判断层，普通 LLM 可通过共享契约承担同一角色
 
 ## 适用场景
 
-- 将 agent 作为跨用户与信任边界的共享基础设施运营
-- 在私有代码仓库与内网系统中执行工具调用而不暴露凭据
-- 排查 agent 行为：查看模型收到的上下文与执行耗时
-- 对长时间任务做检查点、恢复与跨会话交接
+- 为跨用户/应用/信任边界的共享 agent 搭建治理型基础设施
+- 私有仓库与内网系统不能暴露给托管 agent 时的执行边界方案
+- 长时任务需要断点恢复、重试与审计追踪的企业场景
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ Astra 是自托管的长时间运行 agent Work 运行时：每次模型请求�
 ## 证据(README 行号)
 
 > L19: Astra is a self-hosted runtime for long-running agent Work. Every model
-> L91: |**You are choosing**|A ready-to-use agent and embeddable harness|A composable agent harness|A shared, self-hosted 
-> L93: |**Execution boundary**|The local or cloud environment selected for the task|Configured tools, sandboxes, storage, 
+> L96: Use Astra when an agent becomes shared infrastructure across users,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `64d21e561053` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3723d06172b5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/InternLM/Sage-Evolve) · [官网](https://sage-evolve.github.io/) · 组织维护 · 中文 README
 
-**给模型训练者的自动化后训练自进化框架：诊断→建数据→训练→评测闭环**
+**面向模型训练者的自动后训练自进化框架**
 
-将后训练编排为自动化研究循环的框架：给定目标能力后，agent 执行诊断、规划、数据构建、训练、评测的七阶段流水线，引擎只依赖 Python 标准库，通过 state.json 持久化进度并支持恢复与专家中断。核心机制是双环协同：固定基准提供稳定基线，动态能力矩阵持续暴露新短板；测试集与训练隔离，agent 仅见黑盒评测反馈。需 Python 3.11+ 与至少一个支持的 Agent CLI，训练依赖外部框架（XTuner/verl/slime/miles/AReaL）。已在 35B 规模、13 个文本基准上做过测试。
+以后训练自动化循环的形式组织模型改进流程：agent 按“诊断→规划→数据构建→训练→评估”七个阶段运行，固定基准给出基线，Sage Atlas 动态能力矩阵暴露新的薄弱点，测试集与训练隔离，agent 只接触黑盒评估反馈。编排引擎（仅 Python 标准库）与 10 个 SKILL.md 技能、5 个训练框架适配器和 4 个 Agent CLI 适配器分离；实验状态持久化到 state.json 支持断点续跑，实验结果会被蒸馏为可复用技能。当前仓库为部分发布版本（L62）。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 双环机制：固定基准基线 + 动态能力矩阵，黑盒评测反馈驱动
-- 4 种 Agent CLI 适配（Claude Code、Codex、OpenCode、DeepSeek Harness）
-- 5 个开源训练框架统一封装于 oss-sft-runner 技能
-- 实验树与技能持久化：假设、结果与修复策略跨轮次复用
+- 双环共进化：固定基准 + 动态能力矩阵，测试集与训练隔离
+- 统一适配 5 个开源训练框架（XTuner/verl/slime/miles/AReaL）与 4 个 Agent CLI
+- 实验树、记忆与技能跨轮持久化并蒸馏为可复用技能
+- state.json 持久化，支持 resume、--watch 与专家中断注入
 
 ## 适用场景
 
-- 对开源模型做持续的后训练能力补强
-- 自动化多轮实验管理并沉淀可复用训练策略
-- 隔离测试集条件下通过黑盒评测信号迭代模型
+- 对开源模型跑多轮自动化后训练，定位并补齐能力短板
+- 用同一套流程在不同训练框架和 Agent CLI 间切换实验
+- 积累实验轨迹并蒸馏成技能供后续轮次复用
 
 ## 场景标签
 
-`模型训练` `模型评测` `微调` · 领域:评测与运维
+`模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5:  An automated post-training loop where agents run <code>diagnosis → planning → data construction → training → evalua
-> L45: |Backends|`oss-sft-runner`, `oss-eval-runner`|Wrappers for 5 training frameworks (`xtuner`, `verl`, `slime`, `miles
+> L32: Sage Evolve 1.0 turns post-training into an automated research loop driven by black-box dynamic observation. Given 
+> L47: |Backends|`oss-sft-runner`, `oss-eval-runner`|Wrappers for 5 training frameworks (`xtuner`, `verl`, `slime`, `miles
+> L60: - **Multi-harness & multi-trainer**: Runs the same evolution loop across 4 Agent CLIs (Claude Code, Codex, OpenCode
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `dd10a590d9ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f9e583c6b6e9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · 推送 2026-12-10 · [GitHub](https://github.com/tinh2/skills-hub-registry) · [官网](https://skills-hub.ai) · 组织维护
 
-**面向 AI 编程工具的社区技能注册表：430 个 SKILL.md 技能分类收录**
+**skills-hub.ai 的社区 AI 编码技能注册表（554 个 SKILL.md）**
 
-skills-hub.ai 的官方技能集合仓库：收录 430 个以 SKILL.md 格式交付的 AI 编程技能，按 15 个类别组织，覆盖软件开发全生命周期、40 个行业垂直领域及游戏与移动开发；每日同步到 skills-hub.ai。多数类别采用主技能+子技能的编排模式，由主技能扫描缺口并路由到专门子技能；技能兼容 Claude Code、Cursor、Codex CLI 等 MCP 兼容工具，通过一条命令安装。
+skills-hub.ai 的官方技能集合仓库：收录 554 个社区贡献的 SKILL.md 编码技能，按 analysis、build、test、security、ux 等 15 个类别组织，覆盖软件开发全生命周期与 40 个行业方向。多数类别采用主技能+子技能的编排模式（如 /devops 路由到 docker、k8s、terraform 等子技能），每个技能页面提供评分、安装量与一键安装；每日同步至 skills-hub.ai 平台。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ skills-hub.ai 的官方技能集合仓库：收录 430 个以 SKILL.md 格式交
 
 ## 能力要点
 
-- 430 个技能按 15 个类别组织，每日同步到 skills-hub.ai
-- 主技能+子技能编排模式（如 /integrate、/devops、/secure 路由到专门子技能）
-- 技能版本均为 v2.0.0+，内置自愈校验与自演化遥测
-- 跨 Claude Code、Cursor、Codex CLI、Windsurf、Copilot 等 MCP 兼容工具安装
+- 554 个 SKILL.md 技能按 15 个类别组织，每日同步至 skills-hub.ai
+- 主技能+子技能编排模式（如 /integrate、/devops、/secure）
+- 跨 Claude Code、Cursor、Codex CLI、Copilot 等 MCP 兼容工具一键安装
+- v2.0.0+ 技能内置自愈校验与自演化遥测
 
 ## 适用场景
 
-- 为 Claude Code 等 AI 编程工具查找和安装现成技能
-- 按类别浏览覆盖开发全生命周期的技能目录
-- 游戏与移动应用开发场景寻找对应脚手架技能
+- 为 Claude Code 等 AI 编码工具查找并安装现成技能
+- 按类别浏览软件开发各环节的社区技能目录
+- 用 /build、/qa 等编排技能运行完整流水线
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`编码 Agent` `精选清单` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `2409e0aec3e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `802e70d1a9d5` · [字段定义](../../DATASET.md)*

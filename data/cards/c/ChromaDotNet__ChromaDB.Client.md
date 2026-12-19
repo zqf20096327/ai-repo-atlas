@@ -2,9 +2,9 @@
 
 ⭐ 37 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Client) · [官网](https://chromadotnet.org) · 组织维护
 
-**给 .NET 开发者提供 Chroma 向量数据库的客户端库**
+**.NET 开发者的 Chroma 向量数据库客户端库**
 
-以 NuGet 包 ChromaDotNet.Client 发布的 .NET 客户端，面向使用 Chroma 与 Chroma Cloud 的 .NET 开发者，覆盖集合、租户与数据库的读写，带过滤条件的最近邻查询，分布式 Chroma 的 Search API 与 BM25 混合搜索，以及 OpenTelemetry 追踪与指标。为独立社区项目，与 Chroma Inc. 无隶属关系，是已废弃的 ssone95/ChromaDB.Client 的延续版，测试覆盖 Chroma 0.4.10 至 1.5.9，并附带备份恢复 CLI、依赖注入包与浏览器快速上手示例。
+发布于 NuGet 的 ChromaDotNet.Client 是 .NET 平台的 Chroma 客户端，覆盖单节点与分布式 Chroma（1.5.9 版本内经 CI 测试）。提供集合、租户与数据库管理，记录读写、带过滤条件的最近邻查询，分布式 Search API 与 BM25 混合搜索，以及 OpenTelemetry 追踪与指标。附带依赖注入包、备份恢复库与独立 CLI 命令 chromadotnet，支持 NativeAOT 与裁剪。声明为独立社区项目，与 Chroma Inc. 无隶属关系，是已弃用的原 ChromaDB.Client 包的延续。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持集合/租户/数据库、记录读写与带过滤的最近邻查询
-- 支持分布式 Chroma 的 Search API 与 BM25 混合搜索
-- 提供 OpenTelemetry 追踪与指标
-- 附带备份恢复库与独立 CLI 命令 chromadotnet
+- 覆盖集合/租户/数据库管理与带过滤的最近邻查询
+- 支持分布式 Chroma Search API 与 BM25 混合搜索
+- 提供依赖注入包、备份恢复库与无需 .NET 运行时的 chromadotnet CLI
+- OpenTelemetry 追踪与指标，支持 trimming 与 NativeAOT
 
 ## 适用场景
 
-- 在 .NET 应用中读写 Chroma 集合并执行相似度检索
-- 构建 RAG 示例时接入 Chroma 向量数据库
-- 备份与恢复 Chroma 集合
-- 连接 Chroma Cloud 并使用其专属操作
+- 在 .NET 应用中接入 Chroma 向量数据库做相似度检索
+- 为 RAG 应用提供 Chroma 的 .NET 存储层
+- 用 chromadotnet 命令备份与恢复 Chroma 集合
+- 接入 Chroma Cloud 或自托管单节点/分布式 Chroma
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L13: _ChromaDB.Client_, published on NuGet as `ChromaDotNet.Client`, is a .NET client for Chroma and Chroma Cloud. It co
-> L26: - CommunityToolkit.VectorData.Chroma: the Chroma provider for Microsoft.Extensions.VectorData, in the AI Community 
+> L13: _ChromaDB.Client_, published on NuGet as `ChromaDotNet.Client`, is a .NET client for Chroma, on a single node and d
+> L20: > ChromaDotNet is an independent community project that provides .NET libraries and tools for Chroma. Independent p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2a0c3b4ded55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5a3fe8f332f5` · [字段定义](../../DATASET.md)*

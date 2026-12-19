@@ -2,9 +2,9 @@
 
 ⭐ 39 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sunholo-data/ailang) · [官网](http://ailang.sunholo.com/) · 组织维护
 
-**为 AI 编码代理设计的确定性函数式编程语言及 CLI**
+**供 AI 编码智能体使用的确定性函数式编程语言**
 
-AILANG 是一种纯函数式、效应类型的编程语言，定位为 AI 生成代码的确定性执行基底。语言本身支持 Lambda 演算、Hindley-Milner 类型推断、基于能力的效应系统与可重放执行。配套提供 ailang CLI（run/repl/prompt/lsp 子命令）、面向 Claude Code 与 OpenAI Codex 的插件集成，打包技能、MCP 工具（ailang_check/ailang_run 等）与语法指导，供编码代理编写与运行 .ail 代码。安装方式为官方 shell 脚本或手动下载二进制，含 macOS/Linux 预编译包。
+AILANG 是纯函数式、效果类型语言，作为 AI 生成代码的确定性执行基底，提供 CLI、REPL、LSP 与能力式效果系统，配合 Z3 检查的 requires/ensures 契约与内联测试。设计面向 AI 编码智能体：通过 Bootstrap 包向 Claude Code 与 OpenAI Codex 打包技能、MCP 工具（ailang_check/run/eval 等）与语法教学提示。另附基于 Gemma 微调的 12B 开放权重本地模型。CLI 经 shell 脚本或发布包安装，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ AILANG 是一种纯函数式、效应类型的编程语言，定位为 AI 生成
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯函数式、效应类型、能力安全机制（IO/FS/Net/Clock/AI）
-- 二进制内置 LSP，一条命令安装 VS Code 扩展
-- 为 Claude Code 与 Codex 提供 Bootstrap 插件与 MCP 工具
-- CLI 带 repl、prompt 语法指导与 lint/测试工作流
+- 纯函数式、效果类型语言，可重放执行与结构化追踪
+- 向 Claude Code 与 OpenAI Codex 打包插件、技能与本地 MCP 工具
+- 基于 Gemma 微调的 12B 开放权重本地模型（Apache 2.0）
+- 二进制内置 LSP，支持 VS Code 一键安装
 
 ## 适用场景
 
-- 让 AI 编码代理生成可验证、可重放的函数式代码
-- 在 VS Code 中获得 .ail 文件的诊断与跳转支持
-- 通过 REPL 交互式运行与调试 AILANG 程序
+- 让 AI 编码智能体在确定性语义下生成并验证代码
+- 本地运行针对 AILANG 微调的开源模型
+- 多智能体协作开发中做可校验的执行基底
 
 ## 场景标签
 
- · 领域:编程语言/开发者工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: AILANG is a purely functional, effect-typed language designed as a **deterministic execution substrate** for AI-gen
 > L25: AILANG is designed to be used by AI coding agents. The
-> L27: current language guidance, reusable skills, and local MCP tools for Claude Code
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b746dcf4e21e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e626c7793bdb` · [字段定义](../../DATASET.md)*

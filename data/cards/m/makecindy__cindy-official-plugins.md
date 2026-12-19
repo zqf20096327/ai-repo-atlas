@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/makecindy/cindy-official-plugins) · 组织维护 · 中文 README
 
-**Cindy 插件市场官方插件源码仓：提交合入即自动上架**
+**Cindy 客户端官方插件（Ghost）源码仓与插件市场投稿入口**
 
-Cindy 插件市场全部官方插件（Ghost）的源码仓库，收录约 30 个插件，覆盖邮件（Gmail/163/QQ 等）、云服务（GitHub/Notion/Google 系列）、图像生成、设备模拟、模型任务分发等。面向两类人群：Cindy 用户经客户端一键安装；插件开发者按 PR 流程提交，CI 校验清单与本地化，Greptile+Codex 自动审查，合入 main 即提交 Global Plugin Platform，审批通过后上架。要求四语言 locale、DCO 签名，并按 L1/L2/L3 分级审查。
+收录 Cindy 插件市场的全部官方插件（Ghost）源码：涵盖 GitHub/GitLab/Gitea 工作流、多邮箱 IMAP/SMTP 收发、Google 全家桶、Slack/企业微信、图像与短视频生成、模型评测（Evaluation Lab）与模型探测等约 35 个插件。外部贡献者可提交插件：PR 合入 main 即自动提交到 Global Plugin Platform，审批通过后上架；README 定义了三级评审流程（L1 例行/L2 边界变更/L3 仓库治理）、四条安全设计原则与四语言本地化要求。普通用户无需本仓，直接在 Cindy 客户端一键安装插件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Cindy 插件市场全部官方插件（Ghost）的源码仓库，收录约 30 �
 
 ## 能力要点
 
-- 收录约 30 个官方插件：邮件、GitHub/GitLab/Gitea、Notion、Google 全家桶、Web 搜索等
-- 插件经 PR 合入 main 后自动提交 Global Plugin Platform，审批通过即上架
-- 三级审查体系（L1 快速通道/L2 边界变更/L3 仓库治理）配合 Greptile+Codex 自动审查
-- sandbox 默认隔离、/secrets 通道与 node.secretBindings 的密钥所有权规范
+- 约 35 个官方插件源码，覆盖代码托管、邮件、网盘、消息与设计工具
+- PR 合入 main 自动提交市场，审批后上架（CN 渠道已移除）
+- 三级评审流程与四条安全设计原则（沙箱、密钥归属、工具契约、错误可读）
+- ghost.json 清单声明最小能力，CI 校验清单、本地化与打包
 
 ## 适用场景
 
-- 在 Cindy 客户端一键安装邮件、代码托管、搜索等官方插件
-- 为 Cindy 编写新插件并提交到官方市场
-- 参考 ghost.json 规范了解插件的能力声明与密钥管理方式
+- 在 Cindy 客户端一键安装官方插件扩展能力
+- 为 Cindy 提交自建插件并进入插件市场
+- 按评审标准与安全原则开发合规的 Ghost 插件
 
 ## 场景标签
 
- · 领域:AI Agent 插件生态
+`工作流自动化` `视频生成` `模型评测` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: This is the source for every official plugin (Ghost) in the
-> L22:  CN package submission has been removed. Merging to `main` automatically submits
-> L69: ||Decision Gate|`decision-gate`|Decides by your rules: picks a model when a new task starts and judges before an au
+> L15: Cindy plugin marketplace.
+> L21: - **Want to build a plugin?** This repository accepts external contributions.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5396f286e7a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `296c08b693c6` · [字段定义](../../DATASET.md)*

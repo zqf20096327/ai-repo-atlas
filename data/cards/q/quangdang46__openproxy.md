@@ -2,9 +2,9 @@
 
 ⭐ 36 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/quangdang46/openproxy) · 个人维护
 
-**本地单二进制 AI 代理路由：把编码工具接入 40+ 供应商并自动降级**
+**本地 AI 网关：为编码工具聚合 40+ 提供商并自动回退路由**
 
-以单一二进制形式运行在 127.0.0.1:4623 的本地 AI 路由器，对外提供 OpenAI 兼容 API。Claude Code、Cursor、Codex、Copilot 等编码 CLI 将 base URL 指向它后，OpenProxy 把请求路由到已配置的供应商（OAuth 订阅 / API key / 免费层），在一个供应商限流或出错时按 combo 链自动降级，多账号轮询，并通过 RTK 压缩工具调用结果（典型节省 20-40% 输入 token）。内嵌本地仪表盘用于配置、配额追踪与请求日志，所有状态存于 ~/.openproxy/ 的 SQLite，无需云端组件。部分常量编译进二进制，修改需重新构建。
+以 Rust 编写的本地 AI 网关与 Web 面板：对外暴露 OpenAI/Anthropic/Gemini 兼容 API（/v1、/v1beta），后端对接大型提供商目录（171/173 条目已接入），支持自定义 OpenAI/Anthropic 兼容节点、带回退与账号轮换的 combo、按 API key 的模型访问控制。面板管理提供商、用量、OAuth/web-login 账号与 CLI 工具配置。提供安装脚本（暂无 release）、Docker 与源码三种运行方式；Windows/macOS Intel 无可安装产物，Windows/macOS 运行时未经验证。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 40+ 供应商接入，支持 OAuth 订阅 / API key / 免费层三类认证
-- combo 有序模型链，限流或出错时自动降级，多账号轮询
-- RTK 压缩工具调用结果，典型减少 20-40% 输入 token
-- 面向 AI agent 的无人值守安装与 --robot JSON 输出、声明式 provider apply
+- OpenAI/Anthropic/Gemini 兼容 API（含流式、工具调用、embeddings、图像、音频）
+- 171/173 条提供商目录接入，支持 combo 回退与账号轮换
+- 面板密码登录、OIDC/SAML SSO、OAuth/device-code 账号接入
+- 内置 browsermcp MCP 服务器，经 CDP 驱动 Chromium 池
 
 ## 适用场景
 
-- 让 Claude Code / Cursor / Codex 等编码工具共用一套本地路由与多供应商降级链
-- 先用完订阅配额，再降级到付费或免费供应商
-- 通过本地仪表盘管理多账号配额与请求日志
+- 将 Claude Code、Cursor 等编码工具指向本地 /v1 端点并统一管理密钥
+- 配置多个提供商账号，在配额或故障时自动回退轮换
+- 在仪表盘查看用量并按 key 设置配额与访问控制
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: **Single-binary AI router for AI coding tools.**
-> L41: OpenProxy runs as one binary on `127.0.0.1:4623`. Point any tool that speaks the OpenAI Chat Completions API at it 
-> L43: - routes the request to a provider you've configured (OAuth, API key, or free)
+> L5: OpenProxy is a local AI gateway + dashboard: an
+> L17: - **Compatible APIs** — `/v1/chat/completions` (streaming + tool
+> L21: - **Providers & routing** — a large provider catalog (171 of 173
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `2e845c386284` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f284ae2bb5d5` · [字段定义](../../DATASET.md)*

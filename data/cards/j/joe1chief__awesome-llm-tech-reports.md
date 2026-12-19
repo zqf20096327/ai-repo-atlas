@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · 推送 2026-12-18 · [GitHub](https://github.com/joe1chief/awesome-llm-tech-reports) · [官网](https://joe1chief.github.io/awesome-llm-tech-reports/) · 个人维护
 
-**大模型与多模态模型发布与技术报告的持续维护编目清单**
+**面向研究者的大模型技术报告与模型卡聚合档案库**
 
-以 almanac 形式聚合模型发布、系统卡与技术报告：GitHub Actions 每 8 小时扫描配置的 Hugging Face 组织与厂商发布源，解析模型卡中的报告链接并匹配 arXiv 论文与官方文档，归档 PDF。目录覆盖 2025-01 至 2026-12，收录 371 个模型、111 份归档 PDF，提供发布时间线、按年份组织的模型索引表、按机构归档的 PDF 链接，以及基于报告文档词频生成的技术词云。参数量低于配置下限的模型被排除。
+收录语言与生成式多模态模型的公开技术报告、系统卡、模型卡与官方技术页面，目录含 391 个模型发布记录、111 份存档 PDF，提供发布时间线、按年份组织的模型索引、按机构归档的 PDF 目录及基于文档词频的技术词云。通过 Fast Track 每 8 小时检查发布方与 Hugging Face 组织的 feed 重建目录，Deep Track 做有界全文证据核验，未核验的抽取结果标注为未确认。支持 make phase5-preview 离线预览。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- GitHub Actions 每 8 小时自动扫描 Hugging Face 组织与厂商发布源
-- 371 个已记录模型、111 份归档 PDF，覆盖语言与生成式多模态模型
-- 按年份折叠的模型索引表，含发布日期、机构、摘要与来源链接
-- 基于报告 PDF 与模型卡文档频率的技术词云
+- 391 条模型发布记录与 387 份来源文档，111 份存档 PDF
+- Fast Track 每 8 小时自动检查发布方与 Hugging Face feed 重建目录
+- 发布时间线、按机构/年份归档的 PDF 目录、基于文档频率的术语词云
+- Deep Track 对全文做证据核验，未核验内容不标记为确认结论
 
 ## 适用场景
 
-- 按时间线追踪各厂商 LLM 与多模态模型的发布节奏
-- 查找某机构历年模型的技术报告或系统卡 PDF
-- 通过词云了解报告文档中出现的技术术语分布
+- 查找某模型官方技术报告或系统卡的原始出处
+- 按时间线追踪各机构模型发布节奏
+- 浏览按公司归档的技术报告 PDF 库
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: Awesome LLM Technical Reports: A living technical almanac
-> L20: GitHub Actions schedules scans of configured Hugging Face organizations and vendor release sources every eight hour
-> L16: **Catalog coverage** · 2025-01 to 2026-12 · 371 documented models · 111 archived PDFs
+> L16: Find public technical reports, system cards, model cards, and official technical pages for language and generative 
+> L20: **Fast Track** checks configured publisher feeds and Hugging Face organizations, then rebuilds the catalog, timelin
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3d5502d9f740` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0dcb3d9a6bd2` · [字段定义](../../DATASET.md)*

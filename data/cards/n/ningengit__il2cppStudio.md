@@ -2,9 +2,9 @@
 
 ⭐ 37 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ningengit/il2cppStudio) · 个人维护
 
-**面向逆向工程者的 Unity IL2CPP 反编译与分析工具套件**
+**Unity IL2CPP 二进制的纯 C# 反编译与分析套件**
 
-纯 C# 编写的 Unity IL2CPP 游戏反编译与二进制分析套件，目标是把游戏二进制或主机存档直接还原为可读、可编译的 C# 代码。内置 6 个反汇编 lifter（x86/x64/ARMv7/ARM64/Wasm32/asm.js），支持从 .apk/.ipa/PS4 .pkg/Switch .nsp/WebGL 构建直接加载，无需 Il2CppDumper 等外部工具；提供 GUI（Avalonia）与专用 CLI，CLI 面向 AI agent 与 CI 无头使用。项目自述仍在进行中，边缘用例输出可能不完善；Switch 加载需用户自备 prod.keys，工具本身不附带主机密钥。
+针对 IL2CPP 后端编译的 Unity 游戏构建的 C# 反编译与二进制分析套件：解析 global-metadata.dat、将 x86/x64/ARM/Wasm 等原生指令提升回 CIL 并反编译为 C#，支持 Windows/Linux/Android/iOS/macOS/WebGL/PS4/Switch 等目标格式。提供 GUI、CLI 与内置 stdio MCP server（暴露 14 个工具）供 AI agent 调用；纯 C# 实现、无原生依赖，源码构建需 .NET 11 SDK。作者声明输出可能存在边界情况需人工检查。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 纯 C# 核心，零原生依赖，编译一次多平台运行
-- 支持 Windows/Linux/Android/WebGL/PS4/Switch 多目标直接加载
-- 专用 CLI 支持无头导出完整 C# 工程，便于 AI agent 与 CI 脚本调用
-- 元数据版本覆盖 v16–v108（Unity 5.3 至 6000.6）
+- 6 个纯 C# lifter（x86/x64/ARMv7/ARM64/Wasm32/asm.js），无原生依赖
+- 直接打开 apk/xapk/ipa/nsp/pkg/wasm 等存档格式
+- 内置 MCP server，14 个工具供 AI agent 检索类型与反编译方法
+- 元数据版本支持 v16–v112（Unity 5.3–7000.0）
 
 ## 适用场景
 
-- 把 Unity IL2CPP 游戏二进制还原为可编译的 C# 工程
-- 在 Android 设备上直接反编译已安装的 IL2CPP 游戏
-- 通过 CLI 在自动化流水线中批量加载与导出游戏构建
+- 查看 IL2CPP 游戏的类、字段偏移、方法 RVA 与交叉引用以制作模组
+- 恢复自己丢失源码的已编译 Unity 项目
+- 跨 PC/移动/WebGL/主机目标分析构建行为
+- 让 AI coding agent 通过 MCP 检索元数据并反编译方法
 
 ## 场景标签
 
- · 领域:开发者工具/逆向工程
+ · 领域:开发工具/逆向工程
 
 ## 证据(README 行号)
 
-> L3: Il2CppStudio is a high-performance, 100% MIT-licensed, pure-C# decompiler and binary analysis tool built specificall
-> L14: - **First-Class CLI for AI Agents & Automation:** Alongside the GUI, Il2CppStudio ships with a dedicated CLI (`Il2C
-> L13: - **Runs Natively Everywhere:** Built on .NET 11 and Avalonia UI, Il2CppStudio runs natively on **Windows (`x64`/`a
+> L3: **Il2CppStudio** is a fast, 100% MIT-licensed, pure-C# decompiler and binary analysis suite built specifically for *
+> L17: - **AI-Assisted Reverse Engineering:** Run Il2CppStudio headlessly via CLI or its built-in **MCP server** so AI cod
+> L80: `Il2CppStudio.Cli` includes a built-in stdio MCP server (JSON-RPC 2.0 over `stdin`/`stdout`, with diagnostics stric
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e7a4a834b92e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `abe0d51c50c9` · [字段定义](../../DATASET.md)*

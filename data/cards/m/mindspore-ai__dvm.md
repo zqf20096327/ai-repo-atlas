@@ -2,9 +2,9 @@
 
 ⭐ 209 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/mindspore-ai/dvm) · 组织维护 · 中文 README
 
-**面向深度学习框架的微秒级实时算子编译执行引擎**
+**面向动态工作负载的微秒级 AI 算子实时编译框架**
 
-DVM 是一个实时 AI 算子编译器与设备虚拟机：在运行时按具体 shape 编译并执行手写或融合算子，原生支持动态 shape 与动态图下的算子融合，也覆盖静态图融合与自定义算子。提供 Python 与 C++ 接口，通过 torch_dvm wheel 或 TorchNPU 集成到 PyTorch，被 MindSpore 与 TorchNPU 用作图模式与 eager 模式的自动算子融合后端。硬件支持华为 Ascend NPU（c220/c310）与计算能力 7.0 以上的 NVIDIA GPU，Linux 环境从源码构建，季度发版。
+DVM（Device Virtual Machine）在运行时按具体 shape 编译与执行手写或融合算子，原生支持动态 shape、动态图与 eager 模式下的算子融合，也覆盖静态图融合与自定义算子场景。宿主编译器将算子图翻译为 tile 级字节码，由设备虚拟机解释执行；提供 Python 与 C++ 接口。被 MindSpore 与 TorchNPU 用于图模式和 eager 模式的自动算子融合。支持华为 Ascend NPU（c220/c310）与算力 7.0 以上的 NVIDIA GPU；Linux 环境从源码构建，Ascend 后端需 CANN 8.5+。每季度发布一个稳定版本。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ DVM 是一个实时 AI 算子编译器与设备虚拟机：在运行时按具体
 
 ## 能力要点
 
-- 运行时按执行 shape 生成算子，支持动态 shape 与 eager 执行的融合
-- host 编译器将算子图编译为 tile 级字节码，由设备虚拟机解释执行
-- Python 与 C++ 双接口，可表达自定义算子并接入下游框架编译执行路径
-- 支持 Ascend NPU（c220/c310）与 NVIDIA GPU（compute capability ≥7.0）
+- 运行时按具体 shape 编译算子，支持动态 shape 与 eager 融合
+- tile 级字节码 + 设备虚拟机解释执行
+- Python 与 C++ 双接口，可接入下游框架编译执行路径
+- 支持 Ascend NPU 与 NVIDIA GPU（算力 7.0+），提供 torch_dvm 独立 wheel
 
 ## 适用场景
 
-- 为 PyTorch/Ascend 训练推理自动融合算子以降低端到端时延
-- 用 @dvm.kernel 编写并实时编译自定义算子
-- 动态 shape 模型的高性能算子编译执行
-- 通过 C++ API 将 DVM 集成到自有框架的编译执行链路
+- 为动态 shape 模型在 Ascend NPU 上做自动算子融合
+- 通过 torch_dvm 在 NVIDIA GPU 上对 eager 模式 CUDA 算子自动融合
+- 用 @dvm.kernel 编写自定义算子与融合计算
 
 ## 场景标签
 
-`推理引擎` `模型训练` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L21: DVM (Device Virtual Machine) is currently the industry's only framework for microsecond-scale real-time AI operator
-> L26: used by downstream AI frameworks including MindSpore and
-> L30: DVM supports Huawei Ascend NPU hardware, covering the c220 and c310 chip architectures.
+> L20: DVM (Device Virtual Machine) is currently the industry's only framework for microsecond-scale real-time AI operator
+> L25: used by downstream AI frameworks including MindSpore and
+> L34: - **Compilation for runtime shapes:** Generate operators using the shapes available at execution time, enabling
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fdba3ccf80c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `407befd34d9d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · 推送 2026-12-14 · [GitHub](https://github.com/DimplesY/fastapi-ai-starter) · 个人维护 · 中文 README
 
-**构建 AI 应用的 FastAPI 后端项目模板（Celery+pgvector+Redis）**
+**面向 AI Web 应用的生产级 FastAPI 项目模板**
 
-生产就绪的 FastAPI 项目模板：集成 Celery+Redis 异步任务队列、PostgreSQL 16 + pgvector 向量存储与搜索、JWT 认证（bcrypt 加密）、Alembic 自动数据库迁移、Docker Compose + Nginx + Supervisord 容器化部署。采用服务工厂模式管理依赖注入，服务通过 ServiceManager 自动发现注册。面向希望快速搭建带 AI 能力（向量检索）后端服务的 Python 开发者。环境要求 Python 3.12+ 与 Docker。
+FastAPI 项目脚手架，集成 SQLModel 异步数据栈、JWT 双令牌认证（刷新令牌轮换与失效）、OpenAI 兼容 LLM 对话端点（SSE 流式与非流式，含 usage 计量与成本护栏）、Celery 任务、PostgreSQL/pgvector 与 Redis。自带数据库迁移解耦、健康探针与指标端点、可选 OTLP 追踪、多阶段非 root Docker 镜像及 CI 门槛。对话设计为无状态，历史持久化与 RAG 留给业务扩展；未配置 LLM API Key 时 chat 返回 503。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 服务工厂架构，自动管理服务生命周期与依赖注入
-- PostgreSQL + pgvector 扩展，支持向量存储和搜索
-- FastAPI + SQLModel 异步全栈 + Celery 任务队列
-- Docker Compose + Nginx + Supervisord 容器化部署
+- OpenAI 兼容 LLM 客户端，换 provider 只改 base_url，支持 SSE 流式
+- JWT 双令牌认证：刷新令牌落库轮换，token_version 支持全设备登出
+- 迁移与应用解耦：migrate 服务执行迁移，版本不一致拒绝启动
+- 内置 /healthz /readyz /metrics 与可选 OTLP 追踪，CI 含 80% 覆盖率门槛
 
 ## 适用场景
 
-- 快速启动一个带向量检索能力的 AI 应用后端
-- 搭建含异步任务队列的生产级 Web 服务
-- 基于模板学习 FastAPI 服务分层与依赖注入架构
+- 快速搭建带认证与 LLM 对话的 AI Web 应用后端
+- 需要生产级 FastAPI 工程结构（迁移、可观测性、CI）的团队起步
+- 基于 Celery + Redis 处理异步任务的应用开发
 
 ## 场景标签
 
- · 领域:Web 后端/AI 应用基础设施
+ · 领域:Web 开发/LLM 应用脚手架
 
 ## 证据(README 行号)
 
-> L3: 一个生产就绪的 FastAPI 项目模板，集成 Celery 异步任务、PostgreSQL/pgvector 和 Redis，适合构建 AI 应用。
-> L15: - **AI 就绪** - PostgreSQL + pgvector 扩展，支持向量存储和搜索
+> L5: 面向 AI Web 应用的生产级 FastAPI 模板：异步 SQLModel 栈、JWT 双令牌认证、OpenAI 兼容的 LLM 对话（流式 / 非流式）、Celery 任务、PostgreSQL/pgvector + Redi
+> L15: - **LLM 对话**：OpenAI 兼容客户端（换 provider 只改 base_url），非流式 + SSE 流式，usage 计量与成本护栏
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `91e1415cf696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0c85d29af10b` · [字段定义](../../DATASET.md)*

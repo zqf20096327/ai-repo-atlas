@@ -2,9 +2,9 @@
 
 ⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
 
-**单二进制 Rust HTTP 文件服务器：目录秒变带 Web UI 的站点**
+**面向团队与个人的单二进制 HTTP 文件服务器：Web UI + WebDAV 挂载**
 
-以 Rust 编写的轻量 HTTP 文件服务器，将任意目录变成带 Web UI 的小型站点：浏览器内预览图片/音视频、链接与二维码分享、上传/重命名/删除/移动等文件管理，并以读写 WebDAV 暴露同一目录，可挂载为 Finder/Explorer 网络盘。单二进制、零运行时依赖，支持 Basic Auth、HTTP Range、文件夹 ZIP 流式下载、限速与路径穿越防护；另提供构建期可选的 egui 桌面控制面板（英文/简体中文双语）。
+用 Rust 编写的轻量 HTTP 文件服务器，把任意目录变成带现代 Web UI 的小型站点：浏览器内预览图片/音视频、生成分享链接与二维码、在线管理文件（上传/重命名/删除/移动），同一目录通过可读写 WebDAV 挂载为 Finder/Explorer 网络盘。单二进制、零运行时依赖，跨 Linux/macOS/Windows 预编译发布；可选桌面 GUI（egui，构建时 --features gui）用于免命令行操作；提供 Basic Auth、路径穿越防护、上传限速与 JSON API。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单二进制零运行时依赖，覆盖 Linux/macOS/Windows 预编译包
-- 读写 WebDAV 挂载为网络盘（PROPFIND/PUT/MOVE 等 10 种方法）
-- 浏览器文件管理与媒体预览、二维码/链接分享
-- 可选 egui 桌面控制面板，构建期 --features gui 启用
+- 单二进制零运行时依赖，Linux/macOS/Windows 预编译发布（含 dmg 安装包）
+- 读写 WebDAV：挂载为网络盘，支持 PROPFIND/PUT/DELETE/MOVE 等 10 种方法
+- Web UI 内置媒体预览、分享链接/二维码、文件夹 ZIP 流式下载与在线文件管理
+- 可选 egui 桌面控制面板（构建时 --features gui），中英双语自动检测
 
 ## 适用场景
 
-- 团队/朋友间跨设备共享文件，PC 与手机互传
-- 作为轻量 NAS 在大屏上管理与串流影片
-- 在 Finder/Explorer 中把远程目录挂载为网络盘进行读写
+- 团队/朋友间通过链接或二维码分享文件
+- 手机、平板、电脑之间互传和管理文件
+- 当轻量 NAS 用，在电视大屏上播放电影
+- 把目录挂载成本地网络盘直接读写
 
 ## 场景标签
 
- · 领域:文件共享/自托管服务
+ · 领域:文件服务/网络存储工具
 
 ## 证据(README 行号)
 
 > L10: EchoFS is a lightweight HTTP file server written in Rust: it turns any directory into a tiny site with a modern web
-> L14: - **Single Binary** — Tiny footprint, zero runtime dependencies, blazing-fast startup
+> L18: - **Desktop GUI** *(optional)* — A native control panel (egui) to configure and run the server without the command 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 low · 依据 README sha `94a696c89120` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e424990e2173` · [字段定义](../../DATASET.md)*

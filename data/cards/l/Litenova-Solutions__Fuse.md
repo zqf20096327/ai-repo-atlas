@@ -2,9 +2,9 @@
 
 ⭐ 38 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Litenova-Solutions/Fuse) · [官网](https://fuse.codes) · 组织维护
 
-**为 AI 编码 agent 提供更快的 .NET 构建与测试回路**
+**为 AI 编码代理加速 .NET/前端构建与测试回路**
 
-Fuse 面向使用 AI 编码 agent 的 .NET 开发者：它把解决方案常驻后台引擎，编辑后只报告本次引入的编译错误并只运行受影响的测试，README 给出的中位数据称比 dotnet build 快 3.4x–16.9x。通过 `fuse init` 向 Claude Code、Cursor、Codex 等环境注册 hooks，或以 MCP server 暴露工具；支持多 agent/git worktree 共享一个引擎以避免文件锁冲突。限制包括内存占用（闲置 338–698 MB）、仅检查 C#、部分场景仍需完整 build/test。
+以 .NET 全局工具形式分发的 CLI：在仓库内以每个仓库一个后台引擎保持解决方案与前端包常驻内存，编辑后向代理报告自 HEAD 起新引入的 C#/TypeScript/Svelte/ESLint 错误、跨栈 API 合同破坏与受影响测试。通过 fuse init 向 Claude Code、Cursor 等代理运行环境注册 hooks 或 MCP server 集成；限制包括常驻内存开销、首次跨项目检查较慢，且不执行自定义 MSBuild 目标与浏览器套件。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@ Fuse 面向使用 AI 编码 agent 的 .NET 开发者：它把解决方案常驻�
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 编辑后只报告引入的编译错误，跨项目列出受破坏的调用方
-- 只运行受改动影响的测试，`.cs` 变更时无需重建
-- 一条 `fuse init` 为 8 种 harness 自动注册集成（hooks/plugin/MCP）
-- 多 agent 与 git worktree 共享一个引擎，输出被截短至 agent 所需
+- subtract-at-HEAD 机制：只报告本次编辑引入的错误
+- shadow-copy 方式运行受影响的 .NET 测试，配合 warm Vitest 重跑前端用例
+- fuse init 自动检测并注册 8 类代理运行环境的 hooks，或提供 12 工具 MCP server
+- 计划/集群机制：wave 编排、worktree 池、内存中三路合并验证与 landing
 
 ## 适用场景
 
-- 让 Claude Code 等编码 agent 在 .NET 仓库中更快地自检编辑结果
-- 多个子 agent 并行开发时避免文件锁冲突与重复构建
-- 大型解决方案中只运行受改动影响的测试以缩短回路
+- 让 Claude Code 等代理在编辑后只看到自己引入的编译错误
+- 多个并行子代理共享一个构建引擎，避免文件锁与内存争用
+- ASP.NET Core 端点变更后检查 OpenAPI 文档与生成的 TypeScript 客户端是否过期
 
 ## 场景标签
 
- · 领域:开发者工具/构建与测试加速
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: Fuse gives AI coding agents a faster .NET build and test loop.
-> L18: Run `fuse init` once. After that, the harness, the program your agent runs in (Claude Code, Cursor, Codex and other
-> L128: |`fuse mcp`|Serves `fuse_check`, `fuse_test`, `fuse_build`, `fuse_inspect` and `fuse_refactor` over stdio to an MC
+> L9: Fuse gives AI coding agents a faster full-stack build, test and swarm loop across .NET, TypeScript and Svelte reposi
+> L19: Run `fuse init` once. After that, the harness your agent runs in (Claude Code, Cursor, Codex, Gemini CLI, GitHub Co
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b122a76aac08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `65f7e56a23b4` · [字段定义](../../DATASET.md)*

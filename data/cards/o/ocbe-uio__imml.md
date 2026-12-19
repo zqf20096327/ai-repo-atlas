@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/ocbe-uio/imml) · [官网](https://imml.readthedocs.io) · 组织维护
 
-**处理不完整多模态数据的机器学习 Python 库**
+**面向研究者的不完整多模态数据机器学习 Python 库**
 
-面向含缺失数据的多模态学习场景的 Python 包：提供 25 种以上方法，覆盖多模态数据集的整合、处理与分析，如 MOFA 分解、NEMO 聚类、Amputer 缺失模拟。接口兼容常用机器学习与数据分析工具，编程开销低，并提供统一框架供研究者贡献新方法。部分功能依赖可选组件。由 ocbe-uio（奥斯陆大学）团队维护，附带论文引用信息，BSD 3-Clause 许可。
+iMML 是一个 Python 包，用于整合、处理和分析不完整的多模态数据集，提供 25 种以上方法的统一接口，缺失可发生在模态级或特征值级，也适用于完整数据。兼容常用机器学习工具，支持研究者贡献新方法。通过 pip/uv 安装，部分功能依赖可选依赖。附论文（Nat Commun）与文档站点，BSD 3-Clause 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 25 种以上不完整多模态学习方法，统一接口
-- MOFA 分解、NEMO 聚类、Amputer 缺失数据模拟
-- 可扩展框架，研究者可贡献并集成新方法
-- 兼容常用机器学习与数据分析工具
+- 25 种以上不完整多模态方法的统一接口（MOFA 分解、NEMO 聚类等）
+- 支持模态级与特征值级两类缺失，也可用于完整数据
+- 提供 Amputer 工具模拟缺失多模态数据用于评估
+- BSD 3-Clause 许可，配套 Read the Docs 文档与论文
 
 ## 适用场景
 
-- 对含缺失值的多模态数据做聚类或分解分析
-- 用 Amputer 模拟不完整数据集以评估方法
-- 在研究项目中整合多种数据类型的分析方法
+- 整合含缺失模态的多模态研究数据并做聚类
+- 用 MOFA 从多模态数据中提取联合信息
+- 模拟缺失数据以评估多模态算法
 
 ## 场景标签
 
-`数据分析` `多模态` `科研工具` · 领域:效率与自动化
+`多模态` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  A Python package for integrating, processing, and analyzing incomplete multi-modal datasets.
-> L32: To address this gap, we have developed *iMML*, a Python package designed for multi-modal learning with incomplete d
-> L41: - **Coverage**: More than 25 methods for integrating, processing, and analyzing incomplete multi-modal
+> L43: - **Coverage**: More than 25 methods for integrating, processing, and analyzing incomplete multi-modal
+> L90: labels = NEMO().fit_predict(Xs)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `37e70530c9c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a391543881f0` · [字段定义](../../DATASET.md)*

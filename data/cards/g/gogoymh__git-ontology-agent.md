@@ -1,10 +1,10 @@
 # gogoymh/git-ontology-agent
 
-⭐ 39 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护 · 中文 README
 
-**把每次请求做成 git 分支、用本体决定重做与合并的 agent 运行框架**
+**用 git 分支与本体管理 agent 任务中插话的请求**
 
-面向 agent 开发者的框架：将用户请求映射为 git 分支（req/<n>），工作状态以类型化 claim 记录，配合本体追踪依赖图，判断新消息与进行中任务的关系（补充/更正/独立/取消/进度），只重做受影响的步骤；合并按 claim 类型规则解决冲突，并以状态决定中间回答措辞。用 git plumbing 操作提交，无需 checkout。Python 3.9+ 实现，声明零依赖，通过 MCP 与终端 UI 提供接口，需外接 LLM 与决策模型。
+一个 Python 实现的 agent 运行机制库：把每条用户请求开成 git 分支（req/<n>），用类型化 claim 记录工作状态（Assumption/Constraint/Decision 等），由决策模型判定新请求与进行中任务的关系（补充/纠正/独立/取消/进度），据此只重做受依赖影响的步骤，并按类型规则做 claim 级三方合并。提供中期回答与最终回答两种输出，中期回答按 claim 状态决定措辞。Python 3.9+、零依赖、MIT 许可；另支持 MCP，提交仅用 git plumbing 完成。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每请求一个 git 分支，claim 级三向合并与类型化冲突规则
-- 依赖图驱动：变更只重做受影响的 claim，不从头开始
-- 中间/最终回答分离，按 claim status 决定表述
-- 声明零依赖，支持 MCP 接入与终端 UI
+- 每请求一个 git 分支，claim 级三方合并与按类型合并规则
+- 决策模型判定五种请求关系（supplement/correction/independent/cancel/progress），置信度低于阈值时向用户追问
+- 依赖图决定只重做受影响的 claim，其余保留
+- 中期回答按 claim status 措辞，不将未定工作当作事实陈述
 
 ## 适用场景
 
-- 任务进行中追加约束，只重算受影响步骤而不推倒重来
-- 并行处理独立请求并各自合并返回结果
-- 需要追溯最终答案中每个结论来自哪条请求
+- 对话中途给 agent 补充约束而不重跑整个任务
+- 纠正错误前提时自动作废依赖该前提的结果
+- 并发处理与当前任务无关的请求并合并结果
+- 追溯最终答案中每条结论来自哪条请求
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L22: Git lets the agent keep working on one branch while it handles a separate request on another. The ontology tracks d
-> L145: |#|Step|Engine|What happens|
-> L167: // what the agent sends the decision model (Typesafe Jev)
+> L1: Git Ontology Agent: every request is a branch, every answer is a merge.
+> L21: Git lets the agent keep working on one branch while it handles a separate request on another. The ontology tracks d
+> L149: |4|Process|LLM + ontology|one claim commit per step, any working style (ReAct or other); only dependents of a chan
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `284073a08347` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e371a9f680e7` · [字段定义](../../DATASET.md)*

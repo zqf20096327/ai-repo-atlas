@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/redhat-community-ai-tools/harness-eval) · 组织维护
 
-**为 AI 编码 agent 配置提供确定性检查的评估工具**
+**给 AI 编码代理配置文件做检查的静态分析工具**
 
-针对 AI 编码 agent 运行所用配置（指令文件、skills、commands、hooks、MCP 配置、agent 定义、pipeline harness）的确定性检查工具。自动检测仓库使用的工具，构建统一组件图并运行 93 条确定性规则，按 block/policy/signal/advice 四类效果组织，提供 harness-autonomy、harness-gate、harness-security、harness-lint 四个命令及可选 LLM 评审。默认离线、不执行被扫描文件内容。面向使用 agent 驱动开发流程（ADLC）的团队，可接入 GitHub Actions 等做自动合并决策的输入。通过 PyPI 安装，需 Python 3.11+。
+harness-eval 读取引导 AI 编码代理的文件（CLAUDE.md、AGENTS.md、skills、hooks、settings、MCP 配置等），对 Claude Code、Cursor、Copilot、Gemini CLI 等多种代理的配置自动定位并运行 101 条确定性规则，输出 lint 报告、安全审计风险评级（SAFE/CAUTION/UNSAFE）与 CI 门禁。不调用 LLM、不联网、结果可复现。提供 pip 包、GitHub Action、Tekton Task、pre-commit hook、Claude Code 插件与 Cursor 命令等集成方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 93 条确定性规则跨 13 类别，离线运行、结果可复现
-- 自动检测 Claude Code、Cursor、Copilot、Gemini CLI 等 9 类工具配置并构建组件图
-- harness-autonomy 输出 PASS/FAIL/REVIEW_REQUIRED 三种裁决及可审计的证据块
-- 支持 GitHub Action、Tekton Task、pre-commit hook 等多种接入形式
+- 101 条确定性规则，无 LLM、无网络、结果可复现
+- harness-security 输出 SAFE/CAUTION/UNSAFE 风险评级
+- harness-gate 以退出码适配 CI 门禁流程
+- 支持 GitHub Action、Tekton、pre-commit 等多种集成
 
 ## 适用场景
 
-- 在自动合并策略中检查 agent 配置是否损坏或扩大信任边界
-- 安全评审前筛选应重点阅读的配置项
-- 对 agent 配置做 lint 与健康度检查
+- 在代理运行前检查我的 agent 配置是否损坏或有风险
+- 安装第三方 skill 前做安全审计
+- 在 CI 中拦截含缺陷的 agent 配置变更
 
 ## 场景标签
 
-`编码 Agent` `模型评测` `网络安全` · 领域:编码与开发
+ · 领域:开发者工具/AI 代理配置检查
 
 ## 证据(README 行号)
 
-> L9: Deterministic checks for the configuration that AI coding agents run with:
-> L13: builds one component graph across them, and runs 93 deterministic rules
-> L42: pip install harness-eval
+> L9: harness-eval checks the files that steer an AI coding agent: instruction
+> L14: It works with Claude Code, Cursor, Copilot, Gemini CLI, Codex, OpenCode,
+> L16: 101 deterministic rules against them. No LLM, no network, the same answer on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4151435b7699` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `592b9bcba69c` · [字段定义](../../DATASET.md)*

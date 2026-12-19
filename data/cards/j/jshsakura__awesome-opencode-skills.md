@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jshsakura/awesome-opencode-skills) · [官网](https://github.com/VoltAgent/awesome-codex-subagents) · 个人维护
 
-**给 OpenCode 用户的 176+ 开发向 Codex 子代理技能移植集**
+**面向 OpenCode 用户的 Codex 子代理技能集移植清单（179+ 个）**
 
-将 VoltAgent/awesome-codex-subagents 的 176+ 个 Codex .toml 子代理 1:1 转换为 OpenCode 的 SKILL.md 格式，按核心开发、语言专家、基础设施、质量与安全等 13 个类别组织。通过 GitHub Actions 每周日自动同步上游仓库；提供 PowerShell/Shell 一键安装脚本把技能装入 OpenCode 的技能目录，也可克隆后用 Python 脚本安装，重跑安装命令即可更新。技能本身为提示词描述，针对具体开发任务由 OpenCode 加载使用。
+将 VoltAgent/awesome-codex-subagents 的 179+ 个 Codex `.toml` 子代理自动转换为 OpenCode 原生 `SKILL.md` 格式的技能集合，覆盖核心开发、语言专家、基础设施、质量与安全等 13 个类别。仓库通过与上游 1:1 同步（每周日运行的 GitHub Actions 任务 scripts/sync.py）保持更新；OpenCode 从本机指定目录自动加载技能，用户可通过 PowerShell/bash 一键安装脚本或克隆后运行 python install.py 部署全部技能。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 176+ 个 Codex 子代理转换为 OpenCode SKILL.md 格式
-- 13 个类别覆盖前端/后端/语言/基础设施/安全等开发任务
-- GitHub Actions 每周自动同步上游仓库
-- 提供 Windows/macOS/Linux 一键安装脚本与 Python 备选安装
+- 179+ 个子代理 1:1 转换为 OpenCode SKILL.md 格式
+- 提供 Windows/macOS/Linux 一键安装脚本及 python install.py 方式
+- GitHub Actions 每周自动同步上游 VoltAgent 仓库
+- 技能按 13 个类别组织（核心开发、语言专家、基础设施、质量与安全等）
 
 ## 适用场景
 
-- 为 OpenCode 工作流批量装开发向技能
-- 在 OpenCode 中调用针对特定语言/框架的专项代理
-- 跟踪上游 Codex 子代理集合的更新
+- 为 OpenCode 工作流批量安装现成的专业化子代理技能
+- 在开发任务中调用针对特定语言或框架的专家代理
+- 跟进上游 Codex 子代理集合的持续更新
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L22: **This repository is the automated OpenCode-converted version of the original Codex Subagents.**
-> L31: OpenCode loads skills automatically from specific directories on your machine. You can install all 176+ skills via 
+> L20: # Awesome OpenCode Skills (Codex Subagents Port)
+> L23: It takes the 179+ highly specialized Codex `.toml` subagents and translates them 1:1 into the native OpenCode `SKIL
+> L31: OpenCode loads skills automatically from specific directories on your machine. You can install all 179+ skills via 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `3c25d9270e2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `05ef55421eee` · [字段定义](../../DATASET.md)*

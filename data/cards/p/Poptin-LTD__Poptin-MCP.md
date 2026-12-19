@@ -2,9 +2,9 @@
 
 ⭐ 37 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Poptin-LTD/Poptin-MCP) · [官网](https://poptin.com/) · 组织维护
 
-**让 AI agent 通过自然语言管理 Poptin 邮件营销与弹窗的 MCP 服务器**
+**Poptin 官方 MCP 服务器：用 AI 管理邮件营销与表单**
 
-Poptin 官方 MCP 服务器，托管在 https://mcp.popt.in/mcp，通过 Streamable HTTP 与 OAuth 连接 AI 客户端到用户的 Poptin 账户。能力覆盖：创建与发送邮件营销活动（模板或自定义 HTML、测试发送、确认后定时）、分析邮件与弹窗/表单的浏览与转化数据、构建受众分群、管理已有弹窗和表单及联系人属性。仓库本身含文档、注册表元数据与客户端包；需有权限的 Poptin 账户及支持远程 MCP 的客户端。当前版本不支持通过 MCP 创建弹窗或编辑其视觉设计。
+Poptin 官方托管的 MCP 服务器，将用户的 AI 客户端连接到 Poptin 账户，通过自然语言创建与发送邮件营销活动、分析 popup 与表单的浏览/转化数据、构建受众分层、管理联系人属性与订阅主题。采用 Streamable HTTP 传输与 OAuth 认证，服务器由 Poptin 托管无需本地安装；当前版本仅支持管理已存在的 popup 与表单，不支持通过 MCP 创建或编辑其视觉设计；发送与破坏性操作需显式确认。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Poptin 官方 MCP 服务器，托管在 https://mcp.popt.in/mcp，通过 Streama
 
 ## 能力要点
 
-- 自然语言创建、测试并确认发送或定时邮件营销活动
-- 对比弹窗与表单的浏览、转化与转化率数据（按设备/流量来源）
-- 基于联系人属性与订阅状态构建并保存受众分群
-- 支持 ChatGPT、Claude、Cursor、Gemini CLI 等多种客户端接入
+- OAuth 认证的远程 MCP 服务器，Poptin 托管、无需安装
+- 自然语言创建/发送/排期邮件营销活动并支持测试发送
+- 分析 popup 与表单的浏览量、转化数与转化率
+- 构建与管理受众分层及联系人属性
 
 ## 适用场景
 
-- 用自然语言准备并定时发送邮件营销活动
-- 让 AI 助手分析弹窗和表单的转化表现
-- 为订阅用户快速构建可复用的受众分群
+- 查询表现最好的 popup 与表单并按设备拆解转化数据
+- 通过对话准备并确认发送邮件营销活动
+- 保存可复用的订阅受众分层
+- 重命名、暂停或恢复现有的 popup 与表单
 
 ## 场景标签
 
- · 领域:营销/邮件自动化
+ · 领域:营销自动化/SaaS 集成
 
 ## 证据(README 行号)
 
 > L17: **Poptin MCP is the official connection between your AI agent and your
-> L153: No. Poptin runs the server at `https://mcp.popt.in/mcp`. Your client connects to
-> L154: it directly. This repository contains public documentation, registry metadata,
+> L44: Poptin hosts the server. Sign in with OAuth, choose your account, and get started.
+> L99: The current release works with existing popups and forms. Creating popups or
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3dc5ead067c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `de74c1765c8f` · [字段定义](../../DATASET.md)*

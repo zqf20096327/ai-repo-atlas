@@ -1,10 +1,10 @@
 # lsszz2100/Codex_King
 
-⭐ 52 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsszz2100/Codex_King) · 个人维护
+⭐ 52 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsszz2100/Codex_King) · 组织维护
 
-**面向韩语初学者到开发者的 Codex CLI 教程书（100 课）**
+**面向韩语读者从 Codex CLI 到 1 人 SaaS 的 100 节 Vibe Coding 教程**
 
-由 AI_Innovation_Studio 编写的 100 课韩语教程，覆盖从终端基础到单人 SaaS 开发的 vibe coding 流程。内容组织为入门/进阶/高级/实战项目/附录五部分，讲解 Codex CLI 安装、config.toml、AGENTS.md、沙箱与审批策略、MCP、Skills、Hooks 及 SDK，并以 TaskFlow（AI 待办 SaaS）贯穿全书的规划、构建、部署与复盘。全文在 WikiDocs 免费阅读，另有付费 PDF/EPUB 电子书；内容基于 GPT-5.6 与 Codex CLI 0.172 版本。
+一部韩语电子书/开源教程仓库，共 100 节、约 19 万字，覆盖 Codex CLI 安装、config.toml 与 AGENTS.md 配置、沙箱与批准策略、MCP、Skills、Hooks、SDK（TS/Python）等主题，贯穿项目为 AI 待办 SaaS「TaskFlow」（FastAPI 后端、前端、数据库、认证、测试与部署）。正文可在 Wikidocs 免费阅读，PDF/EPUB 电子书售价 9,000 韩元；仓库内容为分节 Markdown 与样例模板。面向零基础入门者到想深入 Codex 设置、MCP 与 SDK 的实务开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 100 课独立 Markdown 文件，附完整目录与合并版单文件
-- 每课配练习，[Practice] 课产出实际制品
-- 提供 AGENTS.md、config.toml、hooks 的可用模板
-- 以 TaskFlow 项目贯穿规划到部署的完整单人开发流程
+- 100 节分章 Markdown，含合订本与 Wikidocs 免费全文
+- 贯穿实战项目 TaskFlow：规划到部署的 1 人开发流程
+- templates/ 提供 AGENTS.md、config.toml、Hook 样例
+- 覆盖 Codex 内部机制：Rust 核心、沙箱、execpolicy、系统提示词
 
 ## 适用场景
 
-- 零基础用户从安装 Codex CLI 开始学习 AI 编程
-- 已使用 Codex 的开发者系统掌握 MCP、配置与 Skills
-- 进阶读者了解 Codex Rust 内核、SDK 与 subagent 机制
-- 跟随实战章节完成一个单人 SaaS 项目
+- 我想从零开始学习安装和使用 Codex CLI
+- 我想正确配置 AGENTS.md、MCP 和 Skills 提升编码效率
+- 我想跟着一个完整项目体验用 AI 代理做出一个 SaaS
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L19: > **Language note** — the 100 lessons are written in Korean. The full text is free to read on WikiDocs (book/20375)
-> L23: - 013 — Installing Codex CLI (Mac / Linux / Windows)
-> L71: - `001_*.md` … `100_*.md` — the 100 lessons (filename = lesson number and title)
+> L5: AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 SaaS까지
+> L44: 분량: 100개 절, 본문 약 19만 자
+> L88: - 001_*.md … 100_*.md — 본문 100개 절(파일명은 절 번호와 제목)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f5912797a31c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `70e10f4aa250` · [字段定义](../../DATASET.md)*

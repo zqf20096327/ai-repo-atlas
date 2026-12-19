@@ -2,43 +2,44 @@
 
 ⭐ 41 · Cuda · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
 
-**LLM BF16 权重无损压缩编解码器与 CUDA 推理运行时**
+**LLM BF16 无损权重压缩库与多后端推理运行时**
 
-用纯 Rust 与 CUDA 实现的无损 BF16 权重压缩编解码器及推理运行时：按指数实际所需位数编码权重，压缩至约 67% 原始大小，SHA-256 往返位级一致，无需校准数据。权重在 VRAM 中保持压缩态，在 GEMV kernel 寄存器内即时解码。支持作为 mistral.rs 的 ISQ 编解码器（--isq amaf）接入，覆盖 Qwen、Llama、Gemma、LFM3 等架构；另有独立 persistent megakernel（--hz）。核心编解码器 amafloat-core 零依赖。Apache-2.0 许可。
+纯 Rust 编写的 BF16 权重无损压缩编解码器与多后端推理运行时：按指数实际所需位宽编码权重，在 VRAM 中保持 Huffman 编码并在 GEMV kernel 内寄存器中即时解码，输出位级一致、无需校准数据。提供 pip 安装的 CLI（终端聊天）、OpenAI/Ollama/Anthropic 兼容 API 服务器（amafloat serve）、ComfyUI/diffusers 节点，以及 mistral.rs 的 --isq amaf 集成。CUDA 路径需从源码构建，pip 轮子捆绑 Vulkan 引擎。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- BF16 权重压缩至约 67%，SHA-256 位级一致，零校准数据、零量化误差
-- 独立 persistent megakernel 支持 Huffman 编码权重驻留 VRAM 解码
-- 作为 mistral.rs ISQ 编解码器 drop-in 集成（--isq amaf）
-- 支持 CUDA（sm_75+）、CPU、Vulkan 后端，Metal 已实现未实测
+- BF16 权重压缩至原大小 67% 左右，SHA-256 位级一致往返，无校准数据与困惑度损失
+- CUDA（sm_75+）、Vulkan 1.2、Metal 3、CPU 多后端
+- 投机解码（--spec/--mtp）、无损 KV cache（--kvz）与 MoE 专家缓存（--expert-cache）
+- amafloat serve 提供 OpenAI / Ollama / Anthropic 兼容 API
 
 ## 适用场景
 
-- 在 4 GB 显存 GPU 上运行放不进 BF16 的模型
-- 降低 LLM 服务部署的权重显存与内存占用
-- 为 mistral.rs 用户开启 --isq amaf 压缩推理
+- 在显存有限的 GPU 上加载原本放不下的 BF16 模型
+- 为本地模型启动 OpenAI/Ollama/Anthropic 兼容的 API 服务
+- 在 ComfyUI/diffusers 工作流中对扩散模型做无损压缩以降低显存峰值
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L33: **AmaFloat** is a lossless compression codec and CUDA inference runtime for BF16 LLM weights written in pure Rust a
-> L40: - 🧩 **Drop-in `mistral.rs` ISQ codec (`--isq amaf`).** Integrated as `QuantMethod` / `IsqType::AmaFloat` so every `
+> L38: **AmaFloat** is a lossless compression codec and multi-backend inference runtime for BF16 LLMs and diffusion models
+> L49: - 🌐 **One-line install & broad ecosystem.** `pip install amafloat` (Vulkan on Windows & Linux), portable CUDA megak
+> L79: |Backend|Status|Notes|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `8ca9be1a1ecc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a5442a2b4ad0` · [字段定义](../../DATASET.md)*

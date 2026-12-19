@@ -2,15 +2,15 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/a-r-j/CPDB) · 个人维护
 
-**供科研开发者把 PDB 蛋白结构文件解析为 DataFrame 的 Cython 库**
+**为 Python 用户提供 PDB 蛋白质结构文件的快速解析库**
 
-用 Cython 实现的 PDB 文件解析库：将 PDB 结构文件读取并转换为 pandas DataFrame 或 dict[str, numpy.ndarray]，支持本地文件、.pdb.gz/.ent.gz 压缩文件、PDB 字符串、四字符 PDB 编号（自动从 RCSB 下载）以及 UniProt ID（自动从 AlphaFold DB 下载 AF2 模型）。README 给出与 ProDy、RDKit、Biotite、BioPandas、Biopython 的解析耗时基准并附可复现的 benchmark notebook。Python 3.11–3.13 支持，MIT 许可。
+用 Cython 实现的 PDB 文件解析库，将蛋白质结构文件转换为 pandas DataFrame 或 numpy 字典。支持四种输入源：本地 .pdb/.pdb.gz 文件、PDB 字符串、RCSB 四字符 PDB 编号（自动下载）、UniProt 登录号（自动下载 AlphaFold DB 预测结构，可选模型版本）。输出包含原子坐标、占据率、B 因子、元素符号等字段。以 PyPI 包发布，支持 Python 3.11–3.13，附 benchmark.ipynb 复现基准。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Cython 实现，支持 PDB 文件→pandas.DataFrame / numpy dict 转换
-- 支持 gzip 压缩文件、RCSB 在线下载、AlphaFold DB (AF2) 模型获取
-- 提供基准对比（ProDy/RDKit/Biotite/BioPandas/Biopython）及可复现 notebook
-- PyPI 发布（cpdb-protein），uv 开发工作流，CI 覆盖 Python 3.11–3.13
+- Cython 实现的 PDB → DataFrame 解析
+- 四种输入源：文件/.gz、字符串、PDB 编号、UniProt ID（含 AlphaFold DB 下载）
+- 输出 pandas DataFrame 或 numpy 字典两种格式
+- 提供 benchmark.ipynb 基准复现
 
 ## 适用场景
 
-- 把本地或 RCSB 上的蛋白结构文件读成 DataFrame 做结构分析
-- 下载 UniProt 对应的 AlphaFold 预测结构并解析
-- 为结构生物学/机器学习流程准备结构化蛋白坐标数据
+- 把蛋白质结构文件解析成表格数据供下游处理
+- 通过 PDB 编号或 UniProt ID 直接拉取并解析结构
+- 批量解析 PDB 文件为 DataFrame 做结构数据分析
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:生命科学/结构生物信息
 
 ## 证据(README 行号)
 
 > L13: Cython implementation of PDB -> DataFrame parsing
-> L71: |`uniprot_id`|`str`|`None`|UniProt accession (e.g. `"Q8W3K0"`). The AlphaFold prediction is downloaded from AlphaFo
-> L19:  Bar chart of time to parse 15 PDB files (4.9M atoms): CPDB 1.04 s (0.74 s returning a dict), ProDy 3.44 s, RDKit 4
+> L71: |`pdb_code`|`str`|`None`|Four-character PDB identifier (e.g. `"3eiy"`). The structure is downloaded from RCSB (`fil
+> L72: |`uniprot_id`|`str`|`None`|UniProt accession (e.g. `"Q8W3K0"`). The AlphaFold prediction is downloaded from AlphaFo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `a95e7d4894cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ef10da2b8ae7` · [字段定义](../../DATASET.md)*

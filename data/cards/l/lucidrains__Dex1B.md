@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucidrains/Dex1B) · 个人维护
 
-**Dex1B 论文 DexSimple 生成模型与数据管线的 PyTorch 实现**
+**灵巧手抓取位姿生成模型 Dex1B/DexSimple 的 PyTorch 实现**
 
-lucidrains 对 UCSD Ye 等人 Dex1B 论文（Learning with 1B Demonstrations for Dexterous Manipulation）中 DexSimple 生成模型与数据生成管线的实现。以 Python 包形式提供，支持手部姿态采样生成、基于局部物体点特征的去偏数据生成（associate_pose_with_object_point/debias_sample），以及对采样姿态的梯度后优化（post_optimize/HandGeometry）。README 标注 wip 状态，引用 RSS 2025 论文与 Point Transformer V3。
+论文 Dex1B 中 DexSimple 组件的复现仓库：基于带重要性加权自编码器与瓶颈自注意力 PointNet 的模型，生成灵巧手抓取位姿，并提供去偏数据生成（结合物体点特征条件）与采样位姿的梯度后优化接口。附带训练脚本，自动下载并缓存 DexGraspNet 数据集（约 235 MB）。以 pip 包安装，通过 Python API 调用。仓库标注 wip，工作仍在进行中。
 
 ## 筛选速览
 
@@ -16,28 +16,29 @@ lucidrains 对 UCSD Ye 等人 Dex1B 论文（Learning with 1B Demonstrations for
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- DexSimple 生成模型的手部姿态采样
-- 基于局部物体点特征的去偏数据生成（debias_sample）
-- 采样姿态的梯度后优化（post_optimize 与 HandGeometry）
+- DexSimple 模型实现（IWAE + 瓶颈自注意力 PointNet）
+- 结合物体点云特征的去偏抓取采样
+- 采样位姿的梯度后优化接口
+- 训练脚本自动下载缓存 DexGraspNet 数据集
 
 ## 适用场景
 
-- 灵巧手操作研究中生成合成手部姿态数据
-- 复现 Dex1B 论文的数据生成管线
-- 对采样姿态做几何约束的后优化
+- 为灵巧手操作研究生成抓取位姿数据
+- 复现 Dex1B 论文中的数据生成流程
+- 在 DexGraspNet 数据集上训练抓取生成模型
 
 ## 场景标签
 
- · 领域:机器人/灵巧操作研究
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: Implementation of **DexSimple**, the generative model and data generation pipeline from Dex1B: Learning with 1B Demo
-> L16: import torch
+> L5: Implementation of **DexSimple** (with Importance Weighted Autoencoders and bottleneck self-attention in PointNet) an
+> L15: ```python
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `03a0688c86ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `15562364ac1c` · [字段定义](../../DATASET.md)*

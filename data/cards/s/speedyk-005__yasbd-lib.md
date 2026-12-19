@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
 
-**面向 NLP 管线的多语言规则句子边界检测库**
+**为 NLP/RAG 流水线提供多语言规则式句子边界检测的 Python 库**
 
-从零实现的指针式规则 SBD 库，采用两遍管线：先过宽收集候选边界，再用 9+ 类句中模式（缩写、称谓、小数、引号嵌套、目录点线等）剔除误判，支持 39 种语言与运行时语言切换，v1.x 冻结内置语言集、新语言通过外部语言包分发。提供 pysbd 兼容适配器，可无重构替换；detect() 输出边界偏移、segment() 输出句子串，支持流式处理大文档；另附 StreamCleaner 文本清洗与 CLI。源自 chunklet-py 项目。
+从零实现的指针式句子边界检测库，采用两遍流水线：先过筛所有候选边界位置，再交叉比对 9 类句中模式（缩写、头衔、引号嵌套、目录点线等）剔除误判。内置 39 种语言规则，支持流式处理大文档、运行时切换语言与 auto 自动检测，并提供 pysbd 直接替换适配器与 CLI。v1.x 冻结内置语言集，新语言以外置语言包分发；语言检测与规范化需另行安装可选依赖。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 两遍管线：候选边界过宽收集 + 9+ 句中模式剔除误判
-- 支持 39 种语言，运行时切换，语言规则全局缓存
-- 提供 pysbd drop-in 适配器，无需重构即可替换
-- 流式惰性处理大文档，附 StreamCleaner 清洗与 CLI
+- 两遍流水线：候选边界过筛 + 9 类句中模式交叉剔除误判
+- 39 种语言内置规则，支持外置语言包扩展
+- detect() 输出边界偏移、segment() 输出句子字符串，支持流式懒处理
+- 提供 pysbd 直接替换适配器与 CLI 批量分句
 
 ## 适用场景
 
-- 新闻文章切句，保留 Dr.、小数、引用不被切碎
-- 为 RAG 向量库入库与检索做文档分块的句子切分
-- 作为 NER、情感分析等管线的快速预处理
-- OCR/抓取噪声文本先清洗再切分
+- RAG 入库前做干净的句子级分块
+- 新闻文章切分时不切断 Dr.、小数、引用等结构
+- OCR/噪声文本先清洗再分句
+- 作为分词、NER、情感分析前的预处理步骤
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L27: **Y**et **A**nother **S**entence **B**oundary **D**etector is a pair of smart scissors for text. Pointer-based, fro
 > L69: - **🤖 NLP Pipelines & Text Analytics**: A fast preprocessor for tokenizers, NER, and sentiment analysis across 39 l
-> L143: Tested against 7 competitors (pysbd, sentencex, sentsplit, nupunkt, blingfire, sentence-splitter, spaCy-sentencize
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `58786977b0bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `000ead015700` · [字段定义](../../DATASET.md)*

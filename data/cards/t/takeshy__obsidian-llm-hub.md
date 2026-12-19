@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
 
-**Obsidian 插件：多后端 AI 聊天、工作流自动化与语义搜索**
+**Obsidian 的 AI 插件：笔记对话、RAG 语义搜索与工作流自动化**
 
-面向 Obsidian 用户的免费开源 AI 助手插件，提供聊天、可视化节点工作流（25 种节点）与本地向量语义搜索（RAG）。通过统一的 Provider 表接入 Gemini、OpenAI、Anthropic、OpenRouter、Grok、OpenCode Zen/Go、本地 LLM（Ollama/LM Studio/vLLM/AnythingLLM）及 CLI 工具，各后端在流式输出、function calling、联网搜索、图像生成等能力上支持程度不同。还提供语音对话、笔记读写工具、编辑历史 diff 追踪、聊天历史密码加密；语音对话依赖外部 speech-popup 应用。
+Obsidian 的开源 AI 插件，提供三大功能：与笔记对话的 LLM 聊天界面、本地向量检索的语义搜索（RAG）、以及 25 种节点类型的可视化工作流构建器。支持多提供商同时配置（Gemini/OpenAI/Anthropic/OpenRouter/Grok/本地 LLM/CLI 工具），AI 通过 function calling 读写、搜索和编辑笔记，提供编辑历史 diff 追踪、聊天历史加密、语音对话与朗读、网页搜索和图像生成。桌面端支持 Ollama 等本地运行时与 CLI 工具，iOS/Android 为实验性支持。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 Provider 支持：云 API、本地 LLM 与 CLI 后端可同时配置并随时切换
-- 可视化节点编辑器工作流自动化（25 种节点类型）
-- 本地向量语义搜索，含独立搜索标签页与 PDF 预览
-- AI 笔记编辑历史追踪与 diff 恢复，聊天记录可密码加密
+- 多提供商 LLM 聊天，含流式输出与聊天中自由切换模型
+- 本地向量语义搜索（RAG），带专用搜索页、PDF 预览与结果转聊天
+- 可视化工作流构建器，25 种节点类型自动化多步任务
+- AI 编辑历史 diff 追踪与还原，聊天记录密码加密
 
 ## 适用场景
 
-- 在 Obsidian 笔记库内直接与多个 LLM 提供商对话
-- 用节点编辑器自动化多步骤笔记处理任务
-- 对个人笔记库和 PDF 做本地语义检索并接入聊天
-- 通过 Claude Code/Codex 等 CLI 以账号而非 API key 使用模型
+- 在 Obsidian 里与自己的笔记对话并让 AI 改写、整理笔记
+- 用 RAG 按语义检索整个知识库并定位到 PDF 原文
+- 用可视化工作流自动执行多步笔记处理任务
+- 本地 LLM 离线使用，聊天记录不上云
 
 ## 场景标签
 
-`聊天机器人` `工作流自动化` `RAG` `语义搜索` · 领域:效率与自动化
+`知识库管理` `RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Free and open-source** AI assistant for Obsidian with **Chat**, **Workflow Automation**, and **Semantic Search (RA
-> L26: |Provider|Chat|Vault Tools|Web Search|Image Gen|RAG|
+> L16: - **Semantic Search (RAG)** - Local vector search with dedicated search tab, PDF preview, and result-to-chat flow
+> L24: ## Supported Providers
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `3692a54ec5cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `46702df689de` · [字段定义](../../DATASET.md)*

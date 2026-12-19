@@ -2,15 +2,15 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-HarmonyOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
-**HarmonyOS 实时交互视频生成 SDK：接入 Xmax 模型 API**
+**为 HarmonyOS 开发者提供实时交互式视频生成接入的 SDK**
 
-面向 HarmonyOS 5.1+（ArkTS）开发者的原生 SDK，通过 Xmax 模型 API 实现实时交互视频生成：覆盖媒体采集、视频流、逐帧生成与端侧渲染的端到端管线。支持角色替换、虚拟换装、视频风格重绘、AI 伴伴、动态照片等场景，需在 Xmax 平台获取 API key，依赖 VolcEngine RTC SDK 与腾讯云 COS SDK。以 HAR 包分发，需手动集成，附带 XLab 示例工程，MIT 许可。
+面向 HarmonyOS 5.1+ 平台的 ArkTS 原生 SDK，通过 Xmax 模型实现实时交互式视频生成，管线覆盖媒体采集、视频流传输、逐帧生成与端上渲染。开发者需从 Xmax Platform 获取 API key，以 HAR 包形式手动集成，并依赖 VolcEngine RTC SDK 与腾讯云 COS SDK。提供角色替换、虚拟试衣、视频风格化、AI 陪伴、Live Photo 等示例场景及 X-Lab 示例工程。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 端到端管线：媒体采集→视频流→逐帧生成→端侧渲染
-- 角色替换、虚拟换装、风格重绘、AI 伴伴、动态照片等实时用例
-- 端到端延迟为数百毫秒，支持最高 1080p 实时生成
-- 以 HAR 形式分发，附 XLab 完整示例工程
+- 端到端管线：媒体采集、视频流、逐帧生成、端上渲染
+- 端到端延迟为数百毫秒级，支持最高 1080p 实时生成（L99-L101）
+- 以 HAR 包分发，手动集成 VolcEngine RTC 依赖
+- 提供 X-Lab 完整示例工程（摄像头/静态图/本地视频输入）
 
 ## 适用场景
 
-- 在直播或摄像头画面中实时替换人物为指定角色
-- 短视频应用中实时换装或改换画面风格
-- 在摄像头画面中召唤可手势交互的虚拟角色
-- 通过绘制运动轨迹让静态图片动起来
+- 在直播画面中实时替换角色或服装
+- 按参考图对视频进行风格化重绘
+- 在应用内嵌入可交互的虚拟角色
+- 通过绘制运动轨迹让静态图像动起来
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L8: We introduce XmaxSDK, a native HarmonyOS SDK designed for real-time interactive video generation via Xmax models. Xm
 > L106: - An Xmax API key from the Xmax Platform
-> L99:  End-to-end latency is measured in hundreds of milliseconds, ensuring that updates to generation conditions and int
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `35e1bbdb93bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8e4efa2acb22` · [字段定义](../../DATASET.md)*

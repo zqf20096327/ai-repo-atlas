@@ -2,15 +2,15 @@
 
 ⭐ 48 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
 
-**AI agent 游戏开发 harness：整合 Godot/Blender 等供 agent 做完整游戏**
+**让 AI agent 端到端开发游戏的桌面 harness**
 
-将 Godot 4、Blender、GIMP、SuperCollider 打包为单一桌面应用的 agent harness，内置 56 个游戏开发 add-on（地形、角色动画、物理、NPC、UI、音频等类别），agent 通过 MCP 服务器以 headless 方式调用这些工具，读取截图、日志与错误进行运行-测试-调试循环。支持接入用户已有的订阅 agent（Claude Code、Codex 等经 MCP 连接），提供玩家托管与按月付费的专用服务器两种多人模式，游戏可导出到 Windows/Mac/网页/Steam/移动端，每个项目为 Git 仓库。
+将 Godot、Blender、GIMP、SuperCollider 打包进一个开源 agent harness，用户描述想做的游戏后，agent 规划、写代码、生成模型/贴图/音频并进行 play-test。内置 56 个游戏开发 add-on，经 MCP 接入 Claude Code、Codex 等外部 agent；每个项目是 Git 仓库，支持多人游戏服务器、多平台导出与自动生成的 devlog 视频。提供 macOS/Windows 桌面应用，也可从源码运行；免费层开源，付费层提供内置 AI 用量与专属服务器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 捆绑 Godot/Blender/GIMP/SuperCollider 为 headless MCP 工具链
-- 56 个内置 add-on 覆盖环境、角色、物理、玩法、UI、音频
-- patched LibGodot 运行时使 agent 运行并试玩自己的游戏
-- 支持 Claude Code/Codex 等任意 agent 经 MCP 接入
+- 打包 Godot/Blender/GIMP/SuperCollider 为无头 MCP 工具供 agent 调用
+- 内置 56 个游戏开发 add-on，覆盖地形、角色、物理、玩法、UI、音频
+- 经 MCP 接入自带订阅的外部 agent（Claude Code/Codex 等）
+- 提供玩家托管与专属服务器两种多人模式，含语音聊天
 
 ## 适用场景
 
-- 用自然语言描述游戏，由 agent 完成代码、美术、音频到发布
-- 为已有游戏一键添加最多 100 人在线与语音聊天
-- 自动生成带解说与剪辑的开发日志视频
-- 将游戏导出到 Steam、itch.io 或移动端
+- 用自然语言描述并让 agent 一步步做出可玩的游戏
+- 给已有订阅的编码 agent 配上游戏开发工具链
+- 为做出的游戏一键导出桌面/网页/手机版本并提供多人服务
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L10:  into a single open-source agent harness, so any AI agent can build complete games.
 > L159: Connect your existing subscription to WASD Engine for free using MCP. Claude Code, Codex, or any other agent gets 
-> L176: - **A real game engine in the loop.** A patched LibGodot runtime runs each game in its own process. The agent read
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `96dffc78eb1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7a56421333f` · [字段定义](../../DATASET.md)*

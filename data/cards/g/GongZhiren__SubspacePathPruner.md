@@ -1,10 +1,10 @@
 # GongZhiren/SubspacePathPruner
 
-⭐ 34 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GongZhiren/SubspacePathPruner) · [官网](https://gongzhiren.github.io/SubspacePathPruner-website/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GongZhiren/SubspacePathPruner) · [官网](https://gongzhiren.github.io/SubspacePathPruner-website/) · 组织维护
 
-**ICML 2026 推理时免训练 LLM 结构化剪枝工具**
+**给 LLM 做推理时免训练结构化剪枝的工具**
 
-对冻结 LLM 在推理时生成场景特定的注意力头剪枝掩码：离线阶段训练逐层线性探针、温度校准并计算轴向头重要度与白名单；在线阶段从首轮对话诊断场景域混合，数毫秒编译二值头掩码并在整个会话复用，全程无梯度更新。随附 4 个模型（Qwen2.5-7B/14B、Llama-3.1-8B、Llama-2-13B）的预训练探针与重要度工件，可开箱运行剪枝推理，也提供完整离线复现管线。评估采用精确关键词匹配，无 LLM 裁判；单 GPU 设计，模型权重需自行下载。面向 LLM 压缩方向的研究者与开发者。
+ICML 2026 论文的配套代码库：离线阶段为每个模型训练轻量线性探针、计算注意力头重要性并识别白名单头（基础权重保持冻结）；在线阶段对场景的领域混合做诊断，数十毫秒内编译出结构化头掩码并在多轮间复用。附带 4 个模型（Qwen2.5-7B/14B、Llama-3.1-8B、Llama-2-13B）的预训练产物，可直接运行剪枝推理或用自带数据池复现离线流程。模型权重需自行从 HuggingFace 下载，单 CUDA GPU 运行，评估采用精确匹配关键词。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 免训练、免场景数据，推理时编译场景特定头剪枝掩码
-- 掩码全会话复用，零逐轮开销，编译耗时数十毫秒
-- 预置 4 个模型的探针/重要度/白名单工件，开箱即跑
-- 包含离线阶段（探针训练→校准→重要度→白名单）完整复现管线
+- 推理时剪枝：无微调、无梯度，场景编译耗时数十毫秒
+- 剪枝结果为原始冻结权重上的结构化头掩码，学习产物仅数 MB
+- 自带 4 个模型的探针/头重要性/白名单产物，可开箱运行剪枝推理
+- 提供离线阶段复现脚本与输入-only 数据池（无需标签）
 
 ## 适用场景
 
-- 在预算内对冻结 LLM 做场景化结构化剪枝推理
-- 复现论文的剪枝强度扫描与跨数据集评估
-- 在自己的模型上重新生成探针与重要度工件
+- 按场景领域对自用 LLM 生成头级剪枝掩码以降低推理开销
+- 复现论文的剪枝-准确率扫描实验
+- 在自己的模型上重跑探针训练与头重要性计算
 
 ## 场景标签
 
@@ -37,8 +37,10 @@
 
 ## 证据(README 行号)
 
-> L5: **SubspacePath Pruner compiles a scenario-specific pruned subnetwork of a frozen
-> L43: Structured pruning usually needs fine-tuning or scenario-specific training data.
+> L43:  4 models Qwen2.5-7B/14B · Llama-3.1-8B · Llama-2-13B
+> L46: The released code lets you **run pruned inference out of the box** using the shipped
+> L101: Tested with Python 3.10+, PyTorch ≥ 2.0, Transformers ≥ 4.40, on a single CUDA GPU.
+> L218: - Single-GPU by design; select the device with `--gpu`. For large models, load with
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `929d41b12560` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6327895a4058` · [字段定义](../../DATASET.md)*

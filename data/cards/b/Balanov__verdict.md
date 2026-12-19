@@ -2,15 +2,15 @@
 
 ⭐ 40 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Balanov/verdict) · 个人维护
 
-**给 AI agent 的 CLI 工具调用结果做本地语义核验的分类器**
+**为 AI agent 的 CLI 工具调用提供本地语义结果分类，补充退出码判断**
 
-一个 197 KB 的本地语义结果分类器，读取命令、exit code、stdout 与 stderr，将 CLI 工具调用结果判定为 success/failure/blocked/unknown 四类，解决「exit code 0 不等于真正成功」的问题（如 pytest 收集 0 个测试仍返回 0）。基于字符 n-gram + 逻辑回归，int8 权重，纯 Python 标准库运行，无网络、无第三方依赖，可在 CI 与本地使用。作者声明其为研究预览版，属建议性分类器，需保留确定性检查作为最终依据；语料为合成数据且偏英文。
+Verdict 是一个 197 KB 的本地语义结果分类器，用于判定 CLI 工具调用的实际结果。它读取命令、stdout、stderr 与退出码，输出 success/failure/blocked/unknown 四类标签及原因说明，弥补进程退出码 0 不代表任务完成的场景。模型为哈希字符 n-gram 加多类逻辑回归的 int8 量化线性模型，纯 Python 标准库运行于 CPU，无网络调用、无第三方依赖。README 声明其为研究预览版本，基准语料为合成数据且偏英文，属咨询性分类器，不能替代确定性校验。提供 Python API、CLI 与浏览器演示。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 读取命令、stdout、stderr 与 exit code 输出四分类结果，并给出可解释理由
-- 197 KB int8 权重，纯 Python 标准库，无网络调用与遥测
-- 提供 Python API 与 CLI 两种使用方式，含可复现的基准测试脚本
-- 浏览器端演示运行同一量化权重，日志不上传
+- 197 KB int8 线性模型，纯 Python 标准库本地 CPU 推理，无网络与遥测
+- 输出 success/failure/blocked/unknown 四标签并给出可解释原因
+- 合成数据基准：held-out 上准确率 93.2%，中位推理 0.54 ms（自报数据）
+- 提供 pip 包、源码安装、CLI 与浏览器演示，含训练复现脚本
 
 ## 适用场景
 
-- 在 CI 中核验测试命令是否真正执行了测试
-- 让 coding agent 在重试或宣告完成前区分失败与环境阻塞
-- 本地评估 agent 工具调用的实际产出证据
+- 在 coding agent 重试或上报完成前判定命令的真实执行结果
+- CI 流水线中识别收集到 0 个测试却退出码为 0 的假成功
+- 作为工具调用结果审计与评估流水线的一层咨询性分类
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L2:  A 197 KB local semantic outcome classifier for CLI tool calls.
 > L22: - A local semantic classifier for CLI tool calls - 197 KB, no model, no network.
 > L32: Verdict is a research preview of a semantic outcome layer for coding agents, CI runners, and tool-using systems. It
-> L38: A process can exit successfully while running zero tests, returning an HTTP 500, waiting for a worker, or producing
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `93bf5b284e49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d56620220b7f` · [字段定义](../../DATASET.md)*

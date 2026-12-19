@@ -2,15 +2,15 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langfuse/langfuse-examples) · [官网](https://langfuse.com/docs) · 组织维护
 
-**Langfuse 部署与使用示例及社区 SDK 汇编**
+**Langfuse 的部署与使用示例合集目录**
 
-Langfuse 官方维护的示例仓库，收录社区贡献者与合作伙伴的使用示例：Spring AI、Quarkus Langchain4j、Go Langchain、DSPy.rb、Pipecat、MCP Server、RAG 可观测与评测、用户反馈收集、Laravel 集成等追踪（tracing）接入示例；另含 AWS Terraform/CDK、GCP Terraform 等 Langfuse v3 自托管部署示例，并列出 Rust、Ruby、Elixir、PHP、JVM、Go 等社区维护 SDK。示例以 as-is 方式提供，官方声明不承担相关责任。
+Langfuse 官方维护的示例索引仓库，收录三类内容：使用示例（Spring AI、Quarkus Langchain4j、Go、Ruby DSPy、Pipecat、RAG 观测与评测、用户反馈收集、自定义标注 UI、IDE hooks 集成等 12 个，来自社区贡献者）、部署示例（AWS Terraform/CDK、GCP Terraform 的社区自托管配置），以及社区维护的多语言 SDK 清单（Rust/Ruby/Elixir/PHP/Laravel/.NET/JVM/Go）。仓库本身为索引与免责声明，不含产品代码。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ Langfuse 官方维护的示例仓库，收录社区贡献者与合作伙伴的�
 
 ## 能力要点
 
-- 10+ 个应用框架接入 Langfuse 追踪的示例（Spring/Quarkus/Go/Laravel 等）
-- AWS/GCP 多种 IaC 形式的 Langfuse 自托管部署示例
-- 10 个社区维护的非官方语言 SDK 清单
-- 非 Python/JS 场景可通过 OpenTelemetry SDK 发送追踪数据
+- 12 个使用示例，覆盖多语言框架的 Langfuse 接入
+- 3 个云平台自托管部署示例（AWS/GCP）
+- 11 个社区维护 SDK 清单，非 Python/JS 可走 OpenTelemetry 端点
+- 另指向官方维护的 langfuse-terraform-aws/gcp 模块
 
 ## 适用场景
 
-- 查找自己所用语言/框架接入 Langfuse 的参考实现
-- 获取 Langfuse 在云上自托管的 Terraform/CDK 部署模板
-- 了解 Langfuse 生态中社区维护的 SDK 覆盖情况
+- 查看某语言/框架如何向 Langfuse 发送 trace
+- 参考 Terraform/CDK 配置自托管部署 Langfuse
+- 为非 Python/JS 语言寻找社区 SDK
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L3: # langfuse-examples
 > L5: Examples on how to deploy and use Langfuse.
-> L18: |RAG Observability and Evals|A RAG application that uses Langfuse for tracing and evals.|@aabedraba|
+> L56: All examples are provided as-is and are meant to illustrate how to deploy and use Langfuse.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `63d5a72c4b03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dbbb60836226` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 组织维护
 
-**家庭本地 AI 推理编排平台：按显存自动配参并热切换模型**
+**家庭本地 AI 推理平台：自动算参数、按显存调度并热切换模型**
 
-以单个 Go 二进制加一个 YAML 文件部署的本地推理编排平台：读取 GGUF 头部按架构计算 KV 缓存、GPU offload 与 CPU-MoE 分割，按实测空闲显存做加载规划，并在一个 OpenAI/Anthropic 兼容 API 后热切换模型。本身不运行模型，编排 llama-server、vLLM、stable-diffusion.cpp 等推理服务器，闲置时回收。内置带逐人登录的聊天前端，覆盖网页搜索、图像生成、语音、音乐与决策模型页面。自述是 llama-swap 的分支后独立发展，不回合并上游。
+Quartermaster 是本地一体化推理编排平台：指向模型文件夹后读取 GGUF 头部，按架构计算 KV cache、GPU offload、CPU-MoE 分层等参数并对照实际空闲显存做加载规划，按需在多个推理服务器之间热切换，统一暴露 OpenAI 与 Anthropic 兼容 API。自带聊天前端，提供网页搜索、图像生成、语音、音乐与 3D 生成等功能，按用户登录区分。本体不运行模型，编排 llama-server、vLLM、stable-diffusion.cpp、whisper.cpp 等后端并在闲置时关闭。单 Go 二进制加一个 YAML 文件，源自 llama-swap 的 fork。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 GGUF 头部按架构自动计算上下文、KV 缓存与 MoE 放置参数
-- 基于实测空闲显存的加载规划，权重/缓存/计算缓冲分项估算
-- 单一 OpenAI/Anthropic 兼容端点下的按需模型热切换
-- 内置聊天应用：网页搜索、图像/视频生成、语音、音乐、决策模型
+- 读取 GGUF 头部按架构自动计算参数，适配实际空闲显存
+- 统一 OpenAI 与 Anthropic 兼容 API，按需热切换模型
+- 自带聊天前端：网页搜索、图像、语音、音乐与 3D 生成
+- 后端从上游 GitHub releases 自动安装，也可指向自编译二进制
 
 ## 适用场景
 
-- 在家用一块 GPU 上运行聊天、图像与语音模型并供全家用登录访问
-- 免去为每个模型手写显存与上下文参数配置
-- 在同一端口下切换文本/图像/音频模型而无需手动启停
+- 在家庭 GPU 上一站式运行聊天、图像与语音模型
+- 不想为每个模型手写显存与参数配置
+- 多人共用一台本地模型服务器并各自登录
+- 用 Strata 后端运行超出显存的 MoE 模型
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` · 领域:内容生成
+`推理引擎` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L13: Quartermaster is an all-in-one local inference platform. Point it at your models folder: it works
 > L21: It is a single Go binary and one YAML file. It does not run models itself: it orchestrates the
+> L22: inference servers you already trust (llama-server, Strata, stable-diffusion.cpp, whisper.cpp,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5c83f8932ea0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c8f814284d8f` · [字段定义](../../DATASET.md)*

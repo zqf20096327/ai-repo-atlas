@@ -1,10 +1,10 @@
 # hwdsl2/scribecrate-live
 
-⭐ 41 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/scribecrate-live) · [官网](https://scribecrate.live) · 组织维护 · 中文 README
+⭐ 41 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/scribecrate-live) · [官网](https://scribecrate.live) · 个人维护 · 中文 README
 
-**自托管实时语音转写服务器，WebSocket 与 OpenAI 兼容 API**
+**自托管实时语音转写服务器：WebSocket 流式转写与文件转写 API**
 
-基于 WhisperLive 与 faster-whisper 的自托管语音转文字服务器：通过 WebSocket 对实时麦克风音频与音频流做渐进式转写及译为英语的翻译，另提供 OpenAI 兼容的 `/v1/audio/transcriptions` REST 接口转录上传文件。支持全部 Whisper 模型、VAD 静音跳过、API key 认证、`WHISPERLIVE_LOCAL_ONLY` 离线模式（预缓存模型）。以 Docker 镜像发布，CPU 或 NVIDIA GPU 部署，支持 amd64/arm64，API key 可从挂载文件加载。
+基于 WhisperLive 与 faster-whisper 的自托管语音转文字服务器，提供 WebSocket 实时转写与语音译英（适用于直播麦克风/音频流），以及 OpenAI 兼容的 REST API（POST /v1/audio/transcriptions）用于上传文件转写。支持全部 Whisper 模型、VAD 静音跳过、离线模式（预缓存模型）与 API key 认证。通过 Docker 部署于 CPU 或 NVIDIA GPU（:cuda 镜像），镜像基于 Debian（python:3.12-slim），另有 Colab 在线试用入口。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- WebSocket 实时转写与语音译英，渐进式分段更新
-- OpenAI 兼容 REST API 转录音频文件，带 Bearer 认证
-- 支持全部 Whisper 模型与 VAD，`WHISPERLIVE_LOCAL_ONLY` 离线运行
-- Docker 部署，CPU 与 `:cuda` GPU 镜像，amd64/arm64
+- WebSocket 实时转写与语音译英（渐进式分段输出）
+- OpenAI 兼容 REST API 转写上传音频文件
+- 支持所有 Whisper 模型、VAD 与离线运行（WHISPERLIVE_LOCAL_ONLY）
+- Docker 镜像支持 CPU 与 NVIDIA GPU（:cuda），架构 amd64/arm64
 
 ## 适用场景
 
-- 会议直播或 RTSP 流的实时字幕生成
-- 自托管转录上传的音频文件，兼容 OpenAI SDK 应用
-- 无外网/隔离环境的本地语音转文字
-- 从兼容 OpenAI 的客户端接入自有转写服务
+- 会议或直播场景的实时字幕转写
+- 批量转写上传的音频文件（兼容 OpenAI SDK 调用）
+- 内网/离线环境下本地处理音频，不出服务器
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: ScribeCrate Live is a self-hosted real-time speech-to-text server powered by WhisperLive and faster-whisper. It prov
-> L16: - **Speech-to-English translation:** translate speech into English over WebSocket with a suitable multilingual Whis
-> L116: - A Linux server (local or cloud) with Docker installed
+> L17: - **OpenAI-compatible API:** `POST /v1/audio/transcriptions` for uploaded-file transcription from compatible OpenAI
+> L21: - **CPU and GPU support:** run on CPU or use the `:cuda` image for NVIDIA GPU acceleration.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `8a06b9c35428` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `cbfd96741ea7` · [字段定义](../../DATASET.md)*

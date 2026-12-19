@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
 
-**给持久化 agent 提供结构化上下文运行的 Rust 运行时**
+**给 agent 开发者的结构化上下文运行时（Rust）**
 
-Morphz 是一个用 Rust 编写的开源 agent 运行时，将对话原始日志与活跃认知状态分离：模型负责语义推理与提议，确定性内核执行原子 context_tx 事务、并发线程、跨设备执行与原生 OS 沙箱。可单机以单一原生二进制运行（内嵌 SQLite、Web Dashboard、TUI），也可经 Docker 与外部 PostgreSQL 部署为多实例云服务，并提供 TypeScript/Rust SDK 与 HTTP/WebSocket 契约接入。附研究预印本与冻结评测工件；沙箱在 Windows 上需额外 helper bundle。
+纯 Rust 实现的 agent 运行时，用事务化的结构化认知状态（Mind Frames）替代聊天转录式记忆：模型提议 context_tx 原子事务，确定性内核执行演化、线程并发与跨设备调度；单机以原生二进制内嵌 SQLite 运行，也可用 Docker 加外部 PostgreSQL 部署为多实例云服务。带原生 OS 沙箱（macOS Seatbelt/Bubblewrap/Windows）、morphz-edge 远程执行节点、TypeScript 与 Rust SDK、Web Dashboard 与 TUI，附双语研究预印本与冻结评测工件。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Morphz 是一个用 Rust 编写的开源 agent 运行时，将对话原始日志
 
 ## 能力要点
 
-- 原子 context_tx 事务管理结构化工作记忆，保留只读原始历史用于溯源召回
-- 单 agent 并发推进多 Thread/Objective，帧级乐观并发自动 rebase
-- Fail-closed 原生 OS 沙箱（macOS Seatbelt、Linux Bubblewrap+AppArmor、Windows）与一次性审批
-- 模型无关路由支持 OpenAI/Anthropic/Gemini 及兼容端点，附仓库内冻结评测工件
+- 原子 context_tx 事务管理结构化工作记忆，保留原始日志用于溯源召回
+- 单 agent 多因果线程并发，Frame 级乐观并发自动重订基
+- 原生 OS 沙箱（macOS/Linux/Windows）+ allow-once 审批 + Secret Store 隔离
+- 仓库内置双语研究预印本与 SHA-256 校验的冻结评测工件
 
 ## 适用场景
 
-- 单机运行带持久记忆与并发任务的终端 agent
-- 以 Docker + PostgreSQL 部署多实例云服务并隔离执行节点
-- 通过 SDK 将业务 API 以 host tool 形式暴露给 agent
-- 复现或审计仓库内发布的评测基准工件
+- 单机本地跑长任务 agent 并跨设备接续执行
+- 把 agent 认知状态部署为集中服务，执行留在各终端机器
+- 为业务系统通过 SDK/HTTP-WS 接入 agent 运行时
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Morphz 是一个用 Rust 编写的开源 agent 运行时，将对话原始日志
 ## 证据(README 行号)
 
 > L5:  Structured Context Runtime for Durable Agents.
-> L32: **Morphz** is an open-source, pure-Rust agent runtime designed to run **standalone on a single machine** (single na
-> L188: |**L4 · Execution**|Native OS sandboxes, SSH / `morphz-edge`, Secret Store & LLM routing|`morphz/src/sandbox.rs` ·
+> L33: **Morphz** is an open-source, pure-Rust agent runtime designed to run **standalone on a single machine** (single na
+> L189: |**L4 · Execution**|Native OS sandboxes, SSH / `morphz-edge`, Secret Store & LLM routing|`morphz/src/sandbox.rs` ·
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0190418aefa2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4033df91dd31` · [字段定义](../../DATASET.md)*

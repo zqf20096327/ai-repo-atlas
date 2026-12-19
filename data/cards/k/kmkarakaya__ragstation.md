@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
 
-**自托管多租户 RAG 服务器：文档检索与有据回答后端**
+**自托管多租户 RAG 服务器：上传文档即可检索与溯源问答**
 
-RAGStation 是一个自托管、LLM 无关的 RAG 服务器：上传或只读挂载本地文档（TXT/PDF/DOCX/PPTX 等，OCR 可选），为每个集合独立建立索引与嵌入模型，应用或助手通过 REST API 检索最相关片段并附来源位置。可选接入任意 OpenAI 兼容聊天 API 生成仅基于检索片段的有据回答。内置 EmbeddingGemma（CPU 运行）、混合检索、重排序、邻近片段合并、用户角色与审计日志；向量可存 Chroma/pgvector/Qdrant/Weaviate。以 Docker Compose 一键部署，Apache-2.0 许可。
+以服务器形式运行的检索增强后端：上传 TXT/PDF/DOCX/EPUB 等文件或绑定本地只读文件夹，自动索引并提供 REST API 供应用、脚本与 AI 助手查询相关片段；可选接入 OpenAI 兼容聊天 API 生成仅基于检索片段的答案。内置 EmbeddingGemma 嵌入模型（CPU 运行）、可选重排序器与混合检索，向量存储支持 Chroma/PostgreSQL/Qdrant/Weaviate，带 Web 管理面板、用户角色、访问密钥与审计日志。运行依赖 Docker，不内置聊天模型。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ RAGStation 是一个自托管、LLM 无关的 RAG 服务器：上传或只读挂
 
 ## 能力要点
 
-- 多集合管理，每集合独立索引与嵌入模型，内置 EmbeddingGemma 免配置
-- 混合检索+内置多语言重排序，检索结果附文件、页码与距离
-- 可选接入任意 OpenAI 兼容聊天 API 生成有据回答，文档无答案时会说明
-- 用户角色、访问密钥、审计日志，向量库可切换 Chroma/pgvector/Qdrant/Weaviate
+- 多 collection 管理，各自独立嵌入模型与索引
+- 内置 EmbeddingGemma 嵌入与可选多语言重排序器、混合检索
+- 可选 OCR（Tesseract，最多五语言）读取扫描页与图片
+- 向量存储可切换 Chroma/PostgreSQL/Qdrant/Weaviate，REST API 带 OpenAPI 描述
 
 ## 适用场景
 
-- 在自己的服务器上为手册、政策、产品文档建内部问答搜索
+- 在公司自有服务器上对手册、政策、产品文档做检索问答
 - 为聊天机器人或客服组件提供文档检索后端
-- 在本地检索个人文档库，数据不出本机
+- 在本地电脑搜索自己的文档库
+- 把自有文档接入 AI 助手或 agent
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `文档问答` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L1: RAGStation: a self-hosted, LLM-agnostic RAG server with easy multi-collection management and a web admin panel
 > L5: An LLM-agnostic retrieval server that finds the evidence in your documents. Run it on your own computer or server an
-> L39: - **One command to run.** `docker compose up -d` starts RAGStation and Chroma (amd64 and arm64), and a sample colle
+> L38: - **What runs inside RAGStation, and what is a service.** Inside the server, on your own CPU (in-process inference)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `53ba8041e000` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9611e76665f8` · [字段定义](../../DATASET.md)*

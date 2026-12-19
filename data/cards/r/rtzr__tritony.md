@@ -1,10 +1,10 @@
 # rtzr/tritony
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/rtzr/tritony) · 组织维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/rtzr/tritony) · 个人维护
 
-**简化 Triton Inference Server 客户端配置的 Python 库**
+**为 Triton 推理服务器提供极简配置的异步客户端库**
 
-面向使用 NVIDIA Triton Inference Server 的开发者：官方示例配置繁琐，本库以极少代码完成连接配置，仅需 host:port 与 model_name 即可生成请求；基于 asyncio.Queue 生成异步请求，支持 async tritonclient 与简单模型切换，异步任务数可通过 TRITON_ASYNC_TASKS/ASYNC_TASKS 环境变量配置，默认为 4。以 pip 包形式从 PyPI 安装，依赖 tritonclient[all]，并附带示例脚本与 pytest 测试。
+面向使用 NVIDIA Triton Inference Server 的开发者，将官方客户端示例中繁琐的接入代码简化为短代码调用：只需提供 host:port 与模型名即可发起异步推理请求。基于 asyncio.Queue 生成异步请求，支持 async tritonclient 与模型切换，通过 TRITON_ASYNC_TASKS 等环境变量配置异步任务数。以 Python 包发布，要求 Python 3.12 以上，测试需配合运行中的 Triton 服务。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 仅需 host:port 与 model_name 即可完成配置
-- 基于 asyncio.Queue 生成异步请求
-- 支持 async tritonclient 与简单模型切换
+- 仅需 $host:$port 与 $model_name 两项配置
+- 基于 asyncio.Queue 生成异步请求，支持 async tritonclient
+- 支持模型切换与 TRITON_ASYNC_TASKS 环境变量配置
 
 ## 适用场景
 
-- 以更少代码接入 Triton Inference Server 做推理请求
-- 需要异步批量发送推理请求的场景
-- 在多个模型间快速切换测试
+- 为 Triton 上的模型批量发起异步推理请求
+- 在多个模型之间切换客户端调用
+- 用少量代码替代官方示例的冗长客户端配置
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:机器学习推理基础设施
 
 ## 证据(README 行号)
 
-> L24: - [x] Simple configuration. Only `$host:$port` and `$model_name` are required.
-> L27: - [x] Support async tritonclient
+> L1: # tritony - Tiny configuration for Triton Inference Server
+> L26: - [x] Simple configuration. Only `$host:$port` and `$model_name` are required.
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `314d9b609707` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e1b6cb425e23` · [字段定义](../../DATASET.md)*

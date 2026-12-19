@@ -2,9 +2,9 @@
 
 ⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Yachiyo-5i/xLyra) · [官网](https://xlyra.yachiyo.im) · 组织维护 · 中文 README
 
-**自托管多站点 AI 网关与控制平面：统一路由多家上游**
+**面向多站点团队的 AI 网关与控制平面：统一路由多家模型服务**
 
-面向需要聚合多个 AI 提供商、中转站与 OAuth 账号的开发者和团队：以单一 OpenAI 兼容端点代理 OpenAI、Anthropic、Gemini、Grok、Codex、DeepSeek 等上游，支持 Chat/Responses/Messages/Gemini 协议互转、OAuth 令牌编排与刷新、基于健康/延迟/价格的路由评分与故障转移冷却、API key 配额与模型权限、用量成本统计与实时流量图。附带 Web 控制台、JS 插件扩展与对话式 Agent 工作区。Docker Compose 部署两个服务（xlyra 单镜像 + PostgreSQL）。插件与 Agent 文档为中文。
+据仓库描述，xLyra 是多站点 AI 网关与控制平面，提供跨 OpenAI、Anthropic、Codex、Grok、Gemini 等服务的统一路由、协议转换、OAuth 编排、成本追踪与实时流量可观测性。当前 README 已全部替换为仓库迁移公告：本仓库永久迁移至 Yachiiiiyo/xLyra，仅作历史归档保留，不再接收更新、发布或 Issue 回复，迁移方式为更新 Git 远程地址并切换至新账号下的 Docker 镜像。
 
 ## 筛选速览
 
@@ -13,35 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Chat/Responses/Messages/Gemini 多协议透明转换
-- 按健康、延迟、价格、冷却状态评分的多站点路由与故障转移
-- Codex/Antigravity/Claude Code/Grok OAuth 账号编排与令牌刷新
-- 下游 API key 配额、模型/站点权限与用量成本可观测
-- JS 插件扩展（配额探测、自定义协议、自动化等）
+- 统一路由 OpenAI、Anthropic、Codex、Grok、Gemini 等多服务商
+- 协议转换与 OAuth 编排
+- 成本追踪与实时流量可观测性
+- 提供官方 Docker 镜像
 
 ## 适用场景
 
-- 把多个中转站与官方账号聚合成一个统一 API 端点给下游应用
-- 按下游 key 控制可访问的模型和站点并统计成本
-- 上游故障时自动冷却与故障转移保障生产流量
-- 在自托管控制台里管理上游凭据、价格与流量观测
+- 多站点部署中统一接入多家模型服务商
+- 按团队追踪模型调用的成本与流量
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: xLyra is a self-hosted AI gateway, LLM proxy, and control plane for aggregating multiple AI providers, relay statio
-> L17: It provides one API endpoint for OpenAI, Anthropic, Claude Code, Codex, Gemini, Grok, Antigravity, DeepSeek, NewAPI
-> L31: - Self-hosted deployment with Docker Compose
+> L16: > **This repository has permanently moved to Yachiiiiyo/xLyra.**
+> L18: > This repository is kept as an archive for historical reference and will **no longer receive updates, releases, or
+> L31: |**Docker Image / Docker 镜像**|https://hub.docker.com/r/yachiiiiyo/xlyra|
 
 ## 星数曲线
 
@@ -57,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `338c7aace047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `137c6f296759` · [字段定义](../../DATASET.md)*

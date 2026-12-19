@@ -2,9 +2,9 @@
 
 ⭐ 40 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/jerry-token/serialbot) · [官网](http://serialbot.aiany.cc/) · 个人维护 · 中文 README
 
-**嵌入式开发者的串口调试助手，内置 MCP 让 AI agent 操作串口**
+**内置 MCP 服务器的跨平台串口调试助手，供 AI agent 读写与验证开发板**
 
-跨平台（Windows/macOS/Linux，含 x64 与 arm64）桌面串口调试工具，提供多端口标签会话、TCP/UDP 连接、HEX/文本收发、ANSI 彩色日志、时间戳与帧间隔、实时曲线绘制、终端模式（可登录板子 shell）、CRC 校验附加与定时发送。AI 部分：内置 MCP 服务器（HTTP 与 stdio），暴露约 20 个工具供 Claude Code、Claude Desktop 等 agent 列举/打开端口、收发数据、等待匹配回复、切换 DTR/RTS、把端口暂时交给烧录工具；每次操作需用户批准并在日志中标记 AI。分发为安装包/便携可执行文件，标注 Beta。
+以 Rust 构建的轻量串口工具，覆盖多端口标签、TCP/UDP 连接、日志绘图、Modbus/SLCAN 解帧、XMODEM/YMODEM 文件传输与测试序列脚本。AI 侧通过内置 MCP 服务器让 Claude Code、Claude Desktop 等 agent 列举/打开端口、发送数据、等待回复；每次端口变更需用户批准，agent 发送的行在日志中标记 AI。MCP 服务器默认关闭、仅监听本机并需 token；应用本体在无 AI 时也是完整串口工具。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 MCP 服务器（HTTP/stdio），提供 port.list、io.write、io.wait_for 等 20 个工具
-- agent 每次操作需用户批准（allow once/session/deny），日志标记 AI 行
-- 支持热插拔续接会话、多端口并行、TCP 客户端/服务器/UDP
-- 实时曲线绘制与 VT100 终端模式（可操作板上 shell）
+- 内置 MCP 服务器，agent 可打开端口、收发数据、等待期望回复
+- agent 每次端口操作需用户批准，操作行标记 AI
+- wait_for/query 等工具在本地过滤，减少进入模型上下文的字节数
+- 应用、serialbot-cli 与 MCP 服务器共享同一核心
 
 ## 适用场景
 
-- 让 Claude Code 自己烧录固件、读串口日志并验证代码是否工作
-- 调试 ESP32/STM32 开发板的多路串口与网络连接
-- 通过曲线实时查看传感器数据输出
-- 用终端模式登录运行 Linux 的板子 shell
+- 让编码 agent 自行刷写固件并读取串口日志验证 ESP32/STM32 代码
+- 调试 Modbus/SLCAN 设备并按自定义协议解码帧
+- 在生产线上运行 send/expect 测试脚本做老化测试
+- 作为无 AI 依赖的日常串口终端与日志绘图工具
 
 ## 场景标签
 
- · 领域:嵌入式开发工具/串口调试
+ · 领域:嵌入式开发/串口工具
 
 ## 证据(README 行号)
 
-> L5: **The verification loop for embedded hardware: a lightweight serial assistant whose built-in MCP server lets AI agen
-> L37: **SerialBot only moves the data; your skills bring the knowledge.** SerialBot passes raw bytes between the device a
-> L67: - 🤖 A built-in MCP server lets Claude Code, Claude Desktop and other agents list and open ports, send data, wait fo
+> L45: - 🧰 **A complete serial tool, even without AI**: live plots, test sequences and XMODEM / YMODEM transfers; decoding
+> L81: - 🤖 A built-in MCP server lets Claude Code, Claude Desktop and other agents list and open ports, send data, wait fo
+> L82: - ✅ Before an agent sends data, toggles a line or opens, closes or reconfigures a port, SerialBot asks you: **allow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `66a747c5de6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `99b1b18d957d` · [字段定义](../../DATASET.md)*

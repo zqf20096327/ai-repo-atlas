@@ -2,9 +2,9 @@
 
 ⭐ 41 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/croit/aiplane) · [官网](https://www.croit.io/solutions/aiplane) · 组织维护
 
-**自托管企业 AI 网关与 agent 平台：接入模型、工具与数据**
+**企业自托管 AI 工作台与模型网关，连接应用、用户与模型**
 
-面向企业的自托管 AI 基础设施平台，整合员工工作区、多提供商模型网关与业务 agent。网关侧提供 OpenAI 兼容 API 与 Anthropic Messages 格式、多后端池化、健康检查与自动路由、别名、配额与令牌管理；平台侧提供服务器端工具执行、MCP 集成、RAG 知识检索、记忆、浏览器控制扩展、agent 构建器、测试发布流程与审批收件箱；管理侧提供 OIDC 身份、按组权限、ISO 27001/TISAX/TLP 数据分级与 Prometheus 监控。依赖外部 OIDC 身份提供者与 OpenAI 兼容模型服务，自身不含模型服务器。
+自托管的组织级 AI 平台，包含三部分：员工工作区（持久对话、文件与画布文档、语音/图像、个人记忆与技能）、多后端模型网关（上游池、健康检查与副本间重试、别名与按质量/成本自动路由、OpenAI 与 Anthropic 兼容 API、服务端工具执行）以及业务 agent（可视化构建、测试套件、网站组件/A2A 发布、审批收件箱、定时与 webhook 触发）。管理员侧提供 OIDC 登录、按组授权、token 配额、ISO 27001 等数据分级。要求外部 OIDC 身份提供方与 OpenAI 兼容模型服务，自身不含模型服务器与密码登录。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- OpenAI 兼容与 Anthropic Messages 双格式网关，多后端池化、健康检查与自动路由
-- 服务器端 agent 执行：agent 构建器、测试套件、A2A/网站组件发布、人工审批收件箱
-- MCP 与技能集成、Git/WebDAV/Google Drive 知识检索、浏览器控制扩展
-- OIDC 身份、按组权限、令牌配额、ISO 27001/TISAX/TLP 数据分级
+- OpenAI 兼容与 Anthropic Messages API 的多后端模型网关，支持池化、健康检查与自动路由
+- 服务端 agent 执行：构建器、可重复测试、审批收件箱、定时与 webhook 触发
+- 通过 MCP 与技能接入外部工具，支持 Git/WebDAV/Google Drive 知识库检索
+- OIDC 身份、按组权限、token 配额与 ISO 27001/TISAX/BSI/TLP 数据分级
 
 ## 适用场景
 
-- 企业统一接入托管与自托管模型并按成本/质量路由请求
-- 为现有应用提供受治理的 OpenAI 兼容 API 与工具调用
-- 构建内部业务 agent 并接入公司文档知识库
-- 按数据分级与配额管控员工和应用的模型访问
+- 为组织统一接入托管与自托管模型并控制谁能用哪些模型
+- 让员工在合规边界内使用 AI 对话与公司文档问答
+- 把内部业务流程封装为可发布、可审批的 agent
+- 为已有应用提供统一的模型 API 入口与配额管理
 
 ## 场景标签
 
-`模型网关` `RAG` `Agent 框架` · 领域:Agent 开发
+`模型网关` `文档问答` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: ## Your organization's AI workspace, gateway and agent platform.
+> L5: Put AI to work across your organization with one self-hosted platform. AIplane
 > L38: - 🔀 **One model gateway across providers.** Connect hosted and self-hosted
 > L47: - 🔌 **Familiar APIs for existing clients.** Connect OpenAI-compatible chat,
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7d07301e74e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `becdba2070db` · [字段定义](../../DATASET.md)*

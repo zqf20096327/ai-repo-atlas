@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](http://www.epics-lab.ca/BrainFMBench/) · 组织维护
 
-**结构脑 MRI 基础模型的持续评测基准与公开排行榜**
+**脑结构 MRI 基础模型的开放持续基准，供研究者提交评测**
 
-面向结构脑 MRI 基础模型的开源基准：所有模型以冻结编码器形式在五个 Reproducible Brain Charts 数据集的同一批被试上提取特征，再用线性探针与随机森林预测性别、年龄、BMI 及心理健康评分等任务。特征抽取在 Alliance 集群上运行，评分通过 GitHub Actions 公开复现；贡献者以 PR 提交 model.yaml 与 extract.py，排行榜自动更新。每季度发布新版本，模型经维护者审核后才在集群上执行。
+一个面向结构性脑 MRI 基础模型的开放基准与排行榜：所有模型作为冻结编码器在五个 Reproducible Brain Charts 队列的同一批被试上运行，用统一的线性探针与随机森林从其特征预测性别、年龄、BMI 及心理健康分数。贡献者通过 pull request 提交 model.yaml 与 extract.py 即可上榜，特征提取在 Alliance 计算集群执行，打分在 GitHub Actions CI 中公开可复现地运行。排行榜按季度发布，新模型 PR 合并后立即更新；代码 MIT 许可，标签 CC BY-NC-SA 4.0（非商业）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 17 个模型在同一被试与同一探针协议下评分，排行榜公开可复现
-- 评分在 GitHub Actions CI 中运行，任何人可验证结果来源
-- 贡献模型走 PR 流程，合成数据预校验后才进入集群执行
-- 依赖版本固定以保证运行间可复现
+- 冻结特征 + 线性/随机森林双探针的统一评测协议
+- PR 提交制：合并即上榜，CI 公开复现打分
+- 覆盖 5 个 RBC 数据集、性别/年龄/BMI/心理分数等多任务
+- 每季度发布新数据集与任务，历史版本可回溯
 
 ## 适用场景
 
-- 为基础脑 MRI 模型查找公开排行榜上的可比结果
-- 提交自己的模型进入统一协议的评测流程
-- 在论文中引用现成的模型对比 LaTeX 表格
+- 提交自己的脑 MRI 基础模型与同行模型横向比较
+- 为论文选取具有公开评测结果的脑 MRI 表征模型
+- 复现排行榜分数或核查评测协议细节
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3:  A living benchmark for structural brain MRI foundation models
 > L16: Every model runs as a frozen encoder on the same subjects from five Reproducible Brain Charts cohorts,
-> L126: Dependencies are pinned (scikit-learn 1.7.1, numpy 2.4.2, pandas 2.2.3) so the
+> L18: To add a model, open a pull request: see CONTRIBUTING.md. The leaderboard updates automatically.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2d1750f27b9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b984bf69b2fe` · [字段定义](../../DATASET.md)*

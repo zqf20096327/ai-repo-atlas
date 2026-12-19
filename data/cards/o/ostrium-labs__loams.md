@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ostrium-labs/loams) · [官网](https://loams.dev) · 组织维护
 
-**面向 agent 开发团队的自托管 Rust 数据平台与开发环境**
+**自托管混合检索引擎：对象存储上的关键词+向量+图检索**
 
-由 Ostrium Labs 开发的开源工具集：底层是基于 Rust、以对象存储桶（S3/GCS/Azure/RustFS/本地目录）为唯一数据源的数据平台，提供混合检索（向量+BM25+过滤，RRF 融合）、响应式文档、图、SQL/Postgres 兼容层与持久化 agent 任务执行；上层包含 Loams Studio（并排运行 coding agent 的开发环境，每个 agent 在独立 git worktree）与 Software Factory（Forgejo/Zulip/Plane 等工具链集成）。通过 Docker Compose 自托管运行，或 cargo 构建单机引擎。0.x 阶段 API 与磁盘格式可能在次版本间变更。
+以 Rust 编写的自托管搜索引擎，在本地目录或自有对象存储的集合上组合关键词搜索、向量搜索、过滤与图扩展；底层用 Lance 做向量、Tantivy 做全文，通过倒数排序融合两类结果。提供原生 API 及 TypeScript/Python SDK，并内置 Elasticsearch 与 Qdrant 适配器覆盖其文档化 API 子集；写路径经共享日志保证一致性读。从源码 cargo 构建，另有 Compose 私有部署与桌面版预览。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 混合检索（向量、BM25、过滤器经 RRF 融合）在单个 DataFusion 查询中完成
-- 兼容 Qdrant/Elasticsearch 客户端及 LangChain/LlamaIndex，无需修改即接入
-- Loams Studio 以 git worktree 隔离运行 Claude Code、Codex 等多个 coding agent
-- 数据存于自有对象存储桶的开放格式，计算跑在自有账户
+- 关键词+向量混合检索，倒数排序融合结果
+- 支持本地目录与自有对象存储作为集合后端
+- 原生 API 加 TypeScript/Python SDK，另含 Elasticsearch 与 Qdrant 兼容适配器
+- 图扩展 API 可从匹配文档探索关联关系
 
 ## 适用场景
 
-- 以 AI agent 交付服务、需控制每次运行成本的公司自托管基础设施
-- 团队在同一界面并排运行多个 coding agent 并对比合并结果
-- 用对象存储替代多套有状态集群承载检索与数据库负载
+- 在自有对象存储上搭建自托管的混合检索服务
+- 用 Arrow Flight SQL 或 SDK 查询文档集合
+- 从检索结果出发做图关系探索
 
 ## 场景标签
 
-`编码 Agent` `语义搜索` `RAG` · 领域:编码与开发
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L13: Loams is open-source tooling for building software with AI agents: **Loams Studio (The Field)** runs your coding ag
-> L33: Underneath the products is the data platform. A typical AI application runs Elasticsearch, Qdrant, a graph database
-> L38: - **Drop-in APIs.** Existing Qdrant and Elasticsearch clients (and LangChain and LlamaIndex on top of them) work un
+> L7: Loams is a self-hosted search engine written in Rust. It combines keyword search, vector search, filters, and graph 
+> L9: - **Hybrid retrieval.** Collections use Lance and Tantivy for vectors and full-text search. A query can fuse keyword
+> L12: - **Client APIs.** Use the native API and the TypeScript or Python SDK. The Elasticsearch and Qdrant adapters cover
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `83580f132464` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8ecb763a6fbf` · [字段定义](../../DATASET.md)*

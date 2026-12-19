@@ -2,9 +2,9 @@
 
 ⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
 
-**为 Grasshopper3D 提供 AI 组件、画布助手与 MCP 服务的插件**
+**Grasshopper3D 的 AI 组件与画布助手插件，支持 8 家模型提供商**
 
-SmartHopper 是 Rhino/Grasshopper3D 的开源插件，把 AI 能力嵌入参数化建模流程：提供 90+ 原生 Grasshopper 组件（Text/Image/File/Web to AI 输入端与 AI to Text/Number/JSON/Script 等输出端），一个可访问 80+ 工具的画布 Agent 助手，以及内置 MCP 服务器供 Claude Desktop、Cursor、VS Code 等外部代理审阅并提交画布改动（分阶段 diff 审核与 Ctrl+Z 撤销）。支持 6 个云端与 2 个本地模型提供商，API 密钥经 OS 加密存储，可完全离线运行。需 Rhino 8.0 及以上，Windows/macOS 可用。
+面向 Grasshopper3D/Rhino 用户的开源插件，提供三种使用方式：嵌入参数化数据流的 AI 原生组件（Text/Image/File to AI → AI to Number/JSON/Script 等）、可访问 80+ AI 工具的画布 Agentic 助手（带分步审查与 Ctrl+Z 撤销）、以及向 Claude Desktop/Cursor 等外部 Agent 暴露画布的内置 MCP 服务器。连接 OpenAI、Anthropic、Gemini、DeepSeek 等 6 家云厂商（API 密钥经 OS 加密）或本机 Ollama/LocalAI 离线运行。要求 Rhino 8/9；通过 Rhino Package Manager、Food4Rhino 或手动解压安装；LGPL v3 许可，名称与商标另行管理。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ SmartHopper 是 Rhino/Grasshopper3D 的开源插件，把 AI 能力嵌入参数�
 
 ## 能力要点
 
-- 90+ 原生 Grasshopper 组件，AI 输出直接接入数据树与原生类型
-- 画布 Agent 助手：读组件、诊断运行错误、搜索 McNeel/Ladybug 论坛、暂存画布改动
-- 内置本地 token 保护的 MCP 服务器，供外部代理经审核管道提交改动
-- 支持 8 个模型提供商，含 Ollama/LocalAI 离线本地运行
+- 90+ Grasshopper 组件，AI 输入/输出组件产出原生类型数据
+- 分步画布审查与 Ctrl+Z 撤销的编辑管线
+- 内置 MCP 服务器，本地 token 保护端点供外部 Agent 接入
+- 支持 6 家云提供商与 Ollama/LocalAI 离线运行
 
 ## 适用场景
 
-- 在 Grasshopper 参数化定义中直接嵌入文本、图像、脚本生成能力
-- 用 AI 助手诊断画布上组件的运行错误并逐项审核其改动
-- 通过 MCP 让 Claude Desktop/Cursor 等外部代理操作 Grasshopper 定义
-- 离线环境下用本地模型处理脚本生成与文档转 Markdown
+- 在 Grasshopper 定义内直接调用 AI 生成文本、脚本或图像
+- 用画布助手诊断组件报错并分步应用修改建议
+- 让外部 Agent（Claude Code/Cursor）通过 MCP 检查并提议画布编辑
+- 无网络环境下用本机模型完成 AI 调用
 
 ## 场景标签
 
-`AI 助手` `代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # SmartHopper - AI-Powered Tools and Assistant for Grasshopper3D
 > L18: **80+ AI tools · 90+ Grasshopper components · 8 AI providers · MCP Server**
-> L103: - **Rhino 8.0 or newer** on Windows or macOS
+> L22: - **Native parametric components — AI inside your data flow, not just on top of it.** Most AI tools only talk to th
+> L51: Start the **SmartHopper MCP Server** component to expose your canvas over a local, token-protected Model Context Pr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7dc20a4b621d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1e0d0d03bb3d` · [字段定义](../../DATASET.md)*

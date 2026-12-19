@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ArnauMiro/pyLowOrder) · [官网](https://arnaumiro.github.io/pyLowOrder/) · 组织维护
 
-**面向 CFD/流体力学的并行降阶模型与深度学习代理建模库**
+**面向 CFD 研究者的并行降阶建模库（POD/DMD/自编码器）**
 
-pyLOM 是一个 Python 编写的降阶建模（ROM）库，面向流体动力学与空气动力学应用。提供大规模并行实现的经典算法：本征正交分解（POD）、动态模态分解（DMD）、谱 POD（SPOD），以及变分自编码器等用于模型降阶与代理建模的深度学习架构；所有模块支持 GPU。由多所机构团队维护（作者列表含 UPC 等十余名研究者），研究受欧盟 NextSim 与西班牙科研项目资助。README 以引用论文为主，安装说明指向 wiki，仓库内可见测试套件与 DOI 徽章。
+面向大规模并行的降阶建模 Python 库，提供 POD、DMD、SPOD 等经典并行算法，以及用于模型降阶和代理建模的深度学习架构（如变分自编码器），所有模块支持 GPU。部署方式、文档与示例见其 wiki。相关论文覆盖并行实现、验证与 CPU/GPU 性能分析，并有气动噪声、尾迹动力学、结构疲劳寿命预测等应用案例。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ pyLOM 是一个 Python 编写的降阶建模（ROM）库，面向流体动力学
 
 ## 能力要点
 
-- 并行实现的 POD/DMD/SPOD 经典降阶算法
+- 并行 POD/DMD/SPOD 经典降阶算法
 - 变分自编码器等深度学习降阶与代理建模架构
-- 所有模块 GPU 启用
-- 配套十余篇期刊/会议论文描述实现与应用
+- 全部模块支持 GPU
+- 配套论文、文档与示例（wiki）
 
 ## 适用场景
 
-- 对 CFD 仿真数据做降阶分解与模态分析
-- 构建流场/空气动力学问题的深度学习代理模型
-- HPC 环境下大规模 SVD 与降阶计算
+- 对 CFD 仿真数据做 POD/DMD 模态分解
+- 构建流场代理模型用于气动优化
+- 开展大规模并行降阶建模研究
 
 ## 场景标签
 
- · 领域:科学计算/流体力学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: pyLOM is a high-performance-computing enabled tool for massively parallel reduced order modelling. This tool includ
-> L23: Miró, A., Eiximeno, B., Gasparino, L., Kutz, N., Rodriguez, I., & Lehmkuhl, O. 2026. Toward a GPU-enabled billionai
+> L25: Eiximeno, B., Miró, A., Begiashvili, B., Valero, E., Rodriguez, I., Lehmkhul, O., 2025. PyLOM: A HPC open source re
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6d5273901e5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ef8306ff8833` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
-**给 AI agent 用的 FEM/CAE 治理技能：网格无关性与 V&V 纪律**
+**为 AI agent 提供 FEM/CAE 结果治理规则的文本化技能包**
 
-一个文本可移植的 Agent Skill（SKILL.md + references/ + 无依赖 Python 脚本），把 AI 编码 agent 约束为有纪律的有限元分析师。核心机制包括 GCI 网格无关性检查、ASME V&V 10/20/40 对齐的验证确认层、SMOKE/DEBUG/ENGINEERING/SIGNOFF 执行模式门控，以及 headless 自动化与人工 GUI 操作的契约划分。本体是治理/决策层而非求解器驱动，需搭配 PyMAPDL、OpenFOAM MCP 等执行器使用。主要在 Claude Code 与 OpenAI Codex 下测试，个人/项目级通过复制或 git clone 安装到 skills 目录。
+以 SKILL.md + 参考文档 + 无依赖 Python 计算器构成的 Agent Skill，将 AI 编码 agent 约束为有纪律的有限元分析流程：强制 5 条工程硬规则、GCI 网格无关性计算、V&V 与 ASME/NAFEMS 方法层，并把运行状态区分为 DIAGNOSTIC 与 VERIFIED 两态；同时定义 headless 自动化与人工 GUI 操作的边界契约及 fail-closed 求解器 MCP 约束。本体是治理/决策层而非求解器驱动，需与 PyMAPDL、MCP server 等执行器搭配。面向使用 Claude Code/Codex 类 agent 做结构、热、CFD、电磁仿真的工程师。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GCI 网格无关性检查与 pre-claim 自检模板
-- SMOKE/DEBUG/ENGINEERING/SIGNOFF 四级执行模式门控
-- headless-vs-human 契约：明确 agent 可自动运行与需人工 GUI 完成的边界
-- 无依赖 Python 3.10+ stdlib 计算器（GCI、y+、units、rainflow 等）
+- GCI 网格无关性计算器（scripts/gci.py）与 DIAGNOSTIC/VERIFIED 两态声明模型
+- headless-vs-human 契约：明确 agent 可无人执行与必须由人完成的操作
+- 无依赖 Python 3.10+ 标准库计算器（y+、单位、雨流、MAC/COMAC 等）
+- 文本可移植：SKILL.md 可前置到任意可读 Markdown 的 agent 上下文
 
 ## 适用场景
 
-- 让 agent 做网格无关性研究并给出收敛证据
-- 自动化热接触等仿真时避免 headless 模式下算得出但算错的情况
-- 为 sign-off 级别的工程结论准备证据包交人工审核
+- 让 Claude Code 类 agent 执行网格无关性研究时不引用未收敛的单网格结果
+- 团队为 FEA 仿真声明建立统一的可信度审查与溯源流程
+- 为 Ansys/Abaqus/OpenFOAM 等多求解器的自动化流程添加执行模式门禁
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L8: > It is a **governance / decision layer, not a solver driver**. The entrypoint `SKILL.md` is plain instruction text 
-> L39: **How it fits.** femis is the *methodology / decision layer*, not a solver driver. Pair it with an executor (PyMAPD
+> L22: An open **Agent Skill** (`SKILL.md` + `references/` + `scripts/`) that turns an AI coding agent into a disciplined
+> L38: **How it fits.** femis is the *methodology / decision layer*, not a solver driver. Pair it with an executor (PyMAPD
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `5e64c54dae70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4a721e6a8e66` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # ziya-ai/ziya
 
-⭐ 42 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ziya-ai/ziya) · [官网](https://github.com/ziya-ai/ziya) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ziya-ai/ziya) · [官网](https://github.com/ziya-ai/ziya) · 组织维护
 
-**自托管本地 AI 工作台：聊天 UI 与编码代理合一**
+**自托管 AI 工作台：聊天 UI 与编码 agent 一体的本地工具**
 
-一个在本地运行的 Python 工具，把聊天界面与编码代理合并：读取磁盘上的项目、提出可点击应用/撤销的 diff、运行 shell 工具、内联渲染图表与数学公式。支持多线程并行、线程持久化与 fork 续接、后台任务、终端 shadow 包装、大文件（如 10,000 页 PDF）入上下文。接入 Bedrock/Anthropic/OpenAI/Gemini/z.ai 及 Ollama/LM Studio 本地模型，可在会话中途切换模型；工具结果带签名以拒绝伪造输出。MIT 许可，无账号与遥测。
+本地运行的 Python 工具，将聊天界面与编码 agent 结合：可并行运行多个对话与后台任务并保留各自文件、模型与历史；针对仓库提出变更时输出可点击应用、可撤销的 diff；依赖图、时序图、数学排版等在对话内渲染；支持 PDF/Word/Excel/图片/抓包文件直接进入上下文；线程可持久化、分叉并跨周恢复，模型被告知期间文件变化。通过 pip 安装后运行 ziya 命令打开 localhost:6969，无需账号与遥测，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多会话并行与持久化：线程 fork、续接，模型被告知离开期间的项目变化
-- diff 提出→点击应用→可撤销的代码修改流程
-- PDF/Word/Excel/图像/抓包文件直接入上下文，支持超大 PDF
-- 工具结果密码学签名，伪造的工具输出被拒绝
+- 多线程并行与后台任务，各线程保留文件、模型与历史
+- 变更以可审阅、可一键应用、可撤销的 diff 呈现
+- 支持任意模型并可在会话中途切换（云厂商与本地 Ollama/LM Studio）
+- 工具结果带密码学签名，伪造的工具输出被拒绝
 
 ## 适用场景
 
-- 在本地对仓库提出修改并审阅应用 diff
-- 同时推进多个调查/迁移/设计任务而不丢上下文
-- 通过本地模型（Ollama/LM Studio）在无云账号下使用编码代理
-- 阅读大型 PDF、抓包等材料并结合代码提问
+- 同时推进多个项目分支与后台任务而不丢失上下文
+- 让 agent 修改仓库代码并通过 diff 审阅应用
+- 阅读大型 PDF 或抓包文件并就代码结构提问
+- 长会话分叉与摘要素材交接，数周后恢复继续工作
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `AI 助手` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: A self-hosted AI harness for technical work — the chat UI and the coding agent in one local tool.
+> L11: - **Point it at a repo and ask for a change.** You get validated diffs to review, apply with a click, and undo if t
 > L16: - **Use any model, and switch mid-thread.** Bedrock, Anthropic, OpenAI, Gemini, z.ai, or a local model through Olla
-> L19: `pip install ziya`, then run `ziya` in your project and open `localhost:6969`. Quick start · Coming from another to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a7aebe265ad1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `32e82ef050db` · [字段定义](../../DATASET.md)*

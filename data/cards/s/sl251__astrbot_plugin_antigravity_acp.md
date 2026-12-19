@@ -1,10 +1,10 @@
 # sl251/astrbot_plugin_antigravity_acp
 
-⭐ 35 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护 · 中文 README
 
-**把 Google Antigravity 经 agy CLI 接成 AstrBot 原生 Provider 的插件**
+**让 AstrBot 通过 ACP 协议接入 Google Antigravity 中 Gemini 模型的插件**
 
-AstrBot 插件，通过本机官方 agy 客户端的 ACP 协议（stdio 管道）将 Antigravity 模型接入 AstrBot 作为对话提供商。免 API Key 与反向代理，登录凭证由官方 CLI 管理；插件启动时强制关闭 agy 自带的本地文件与终端工具，外部工具调用交由 AstrBot 权限体系托管。支持识图、MCP 桥接工具调用、WebUI 运行监控、429 限流熔断与上下文退役机制。依赖 AstrBot >=4.29.4,<4.30 与 Python 3.11+。
+一个 AstrBot 插件，通过 ACP 协议与本机官方 agy CLI 以 stdio 通信，将 Antigravity 的模型能力接入 AstrBot 对话，无需 API Key 或反向代理，账号认证由官方客户端完成。功能包括思考强度调节、图片识别、MCP 工具调用（默认拒绝内置工具，外部工具由宿主审批）、WebUI 管理面板（运行监控、额度查询、会话管理与受控重建）。要求 AstrBot 4.29.4–4.31 与 Python 3.11+，README 明示存在账号验证/限流/停用风险。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ AstrBot 插件，通过本机官方 agy 客户端的 ACP 协议（stdio 管道�
 
 ## 能力要点
 
-- 经官方 agy CLI 的 stdio 管道与 ACP 协议直连，免 API Key 与第三方反代
-- 支持多模态识图与 MCP 桥接工具调用，工具/图片需插件与宿主双开关
-- 429 快速熔断、错误提前中断与上下文退役机制
-- WebUI 分层展示会话池、近 24 小时用量与上下文缓存（只读脱敏快照）
+- 通过官方 agy CLI 以 stdio/ACP 通信接入，无需 API Key
+- 支持图片识别（Vision）、思考强度调节与 MCP 工具调用
+- 内置 WebUI：运行监控、额度窗口、用量热力图与会话受控重建
+- 工具权限控制：内置工具默认拒绝，外部工具经宿主审批
 
 ## 适用场景
 
-- 在 AstrBot 里接入 Antigravity 模型做日常对话
-- 为 QQ 机器人提供免 API Key 的模型通道
-- 需要对插件运行状态和 Token 用量做只读监控
+- 在 AstrBot 机器人里使用 Antigravity 账号的 Gemini 模型对话
+- 管理多个模型实例的会话池与额度用量监控
+- 为聊天机器人配置受审批控制的 MCP 工具调用
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: 通过 Google 官方 `agy` 客户端内置的 ACP（Agent Client Protocol）协议，把 Antigravity 模型安全、稳定地接入 AstrBot，作为日常对话主力。
-> L76: 之后想换模型，用 `/agy use <provider_id>`，或直接在 AstrBot 的提供商列表里切换。纯聊天建议在首次设置中选 `chat` 角色，避免工具 schema 额外占用上下文空间。
+> L8:  通过 ACP 协议，让 AstrBot 直接使用 Google Antigravity 中的 Gemini 模型。
+> L28: 相比反代和直接调用非公开接口，本插件选择了更简单的接入方式：通过 ACP 协议与本机官方 `agy` 客户端通信，将 Antigravity 的模型能力接入 AstrBot。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `d3c2117b8149` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `675234cefba1` · [字段定义](../../DATASET.md)*

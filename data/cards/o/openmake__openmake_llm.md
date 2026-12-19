@@ -1,10 +1,10 @@
 # openmake/openmake_llm
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护 · 中文 README
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
-**自托管 AI 工作区：编排本地模型、Agent 与 MCP 工具**
+**自托管 AI 工作区：编排本地/开放权重模型与 agent 协作**
 
-开源、可自托管的 AI 工作区与 agent 运行时，通过 LiteLLM 网关接入 vLLM、Ollama 或任意 OpenAI 兼容端点。Planner 将单条请求拆分为搜索、推理、图像生成等任务并路由到按能力分配的模型，合成最终带引用的回答。Agent 运行时支持多轮工具调用、审批策略、Docker 沙箱执行、并行子代理与任务恢复；内置 Deep Research（并行子主题搜索并生成可导出 PDF/DOCX 的引用报告）、23 个内置工具、MCP 目录、Claude Code 风格插件/技能适配、OpenAI 兼容 API 与 Discord bot。单机部署：应用跑在 PM2，PostgreSQL、Redis 与沙箱跑在 Docker。
+OpenMake 是自托管的开源 AI 工作区与 agent 运行时，通过 LiteLLM 网关接入本地 vLLM、Ollama 或任意 OpenAI 兼容端点，支持 BYOK。Planner 将单个请求拆分为搜索、推理、图像生成等多能力任务并行执行。Agent 运行时支持多轮工具调用、审批策略、Docker 沙箱代码执行、并行子代理与目标判定；提供 Deep Research、23 个内置工具、MCP 服务器目录与技能扩展安装。通过一键安装脚本部署，依赖 Docker、PostgreSQL、Redis，经 PM2 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Planner 按 role/capability 将请求拆分并路由到多模型（agent/judge/research/planner 等 7 个角色）
-- Agent 运行时：审批收件箱、Docker 沙箱代码执行、并行子代理、持久任务与恢复
-- Deep Research 生成带引用报告，导出 HTML/PDF/DOCX
-- BYOK：密钥 AES-256-GCM 加密，支持本地 vLLM/Ollama 或任意 OpenAI 兼容端点
+- Planner 将请求拆分为多能力任务并路由到指定模型
+- Agent 运行时：审批策略、Docker 沙箱执行、并行子代理、目标判定
+- 模型角色与按能力分配（视觉/图像/语音/代码），未分配能力明确报告不可用
+- Deep Research 引用报告可导出 PDF/DOCX，MCP 服务器可运行于隔离容器
 
 ## 适用场景
 
-- 在自有服务器上用本地/开源模型搭一个多模型协作工作区
-- 让 Agent 在沙箱里执行多步任务并按审批策略放行风险步骤
-- 跨多个搜索源做深度研究并导出带引用的报告
-- 通过 MCP 接入外部服务并安装 Claude Code 风格的技能插件
+- 在自有服务器上编排多个本地模型协作完成复杂请求
+- 给 agent 下达目标并按审批策略控制风险步骤
+- 跨多个搜索源做带引用的深度研究报告
+- 通过 MCP 接入外部服务并隔离运行
 
 ## 场景标签
 
-`模型网关` `多智能体` `AI 助手` `图像生成` · 领域:Agent 开发
+`AI 助手` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Open-source AI workspace and agent runtime for local, open-weight, and OpenAI-compatible models.
 > L5:  OpenMake orchestrates specialized models, agents, MCP tools, research, and sandboxed execution
-> L50: |**OpenMake**|**Orchestrate models, agents, and tools for general AI work**|
+> L42: Most self-hosted AI interfaces help you **talk to a model**. OpenMake is designed to **coordinate models, tools, an
+> L52: These projects sit at different layers, and they are not mutually exclusive: OpenMake serves local models through v
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8d1d17e062e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `68fbe36c2134` · [字段定义](../../DATASET.md)*

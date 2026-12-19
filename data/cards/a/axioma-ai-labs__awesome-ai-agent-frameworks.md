@@ -2,9 +2,9 @@
 
 ⭐ 37 · 推送 2026-12-11 · [GitHub](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks) · 组织维护
 
-**AI Agent 框架策展清单：按评测维度排序并给出选型分析**
+**面向开发者的 AI Agent 框架策展清单（按生产经验排序）**
 
-由 NeuroAPI 团队维护的 AI Agent 框架聚合清单：收录 8 个经生产实践或深度评审的框架，按偏好排序，逐条给出关键事实（开源状态、语言）、优缺点与使用要点，并附按可靠性、易用性、部署、生态四维度评估的标准说明；排序列表之后提供社区驱动的框架补充表格（AgentScope、DSPy、LangChain、smolagents 等 20 条）。内容为清单/知识整理，本身不安装运行任何框架。
+由 NeuroAPI 团队维护的 AI Agent 框架清单，收录其在 40+ 客户生产系统中实测或评审过的框架，按偏好排序并逐条给出评估维度（可靠性、工程体验、部署、生态适配）、适用场景与使用要点；排名列表之后附社区驱动的其他框架表格，任何人可按贡献指南添加条目。清单本身不含代码与安装命令，定位为选型参考资料。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个深度评审框架，含关键事实、优缺点与使用要点
-- 按可靠性、易用性、部署、生态四维度声明评估标准
-- 社区驱动补充表格收录约 20 个其他框架
-- 标注框架维护状态（如 AutoGen 已被归档及其继任者）
+- 基于 40+ 客户生产系统的实测经验排序
+- 统一的评估维度：可靠性、DX、部署、生态适配
+- 每个框架给出适用场景（Where it shines）与注意事项
+- 社区表格收录 AgentScope、DSPy、Mastra 等更多框架
 
 ## 适用场景
 
-- 为项目选型 AI Agent 框架时对比各框架适用场景
-- 了解各框架的部署与可观测性支持情况
-- 查找特定语言（Python/TypeScript/Java/Rust）的 Agent 框架
+- 为新 agent 项目选型框架时对比各框架的取舍
+- 从 AutoGen 迁移前了解其归档状态与后继框架
+- 查找特定语言（Java/Rust/TypeScript）的 agent 库
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI Agent Frameworks Awesome
 > L10: This repository lists AI agent frameworks we've battle-tested or reviewed while building production systems for 40+
 > L204: This part of the list is community-driven. These frameworks aren't ranked or reviewed in depth here, but they come
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `553a1682953d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `184c5b7199b7` · [字段定义](../../DATASET.md)*

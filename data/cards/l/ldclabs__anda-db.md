@@ -4,7 +4,7 @@
 
 **面向 AI Agent 的 Rust 嵌入式知识记忆数据库**
 
-一个模块化 Rust 工作区，核心是内嵌、带 schema 的文档数据库，内置 B-Tree 精确/范围过滤、BM25 全文检索和 HNSW 向量相似度三种检索模式，并通过 reciprocal-rank fusion 做混合检索。持久化基于 object_store trait，可切换本地文件系统、S3、GCS、Azure Blob 等后端，支持增量刷盘、检查点、崩溃恢复与可选 AES-256-GCM 静态加密。上层提供 KIP 2.0 认知状态协议 SDK 及 Rust/TypeScript 两个参考引擎，用于记录 Agent 的断言、证据与信念投影。需要 Rust 1.95+，0.13/0.14 各版本间存在破坏性升级。
+模块化 Rust workspace，核心是嵌入式、带 schema 的文档数据库，内置三种检索方式：B-Tree 精确/范围索引、BM25 全文检索、HNSW 向量相似度检索，并通过倒数排名融合实现混合检索。持久化基于 object_store trait，可在本地文件系统与 S3/GCS/Azure 等云对象存储间迁移，支持增量刷写、checkpoint、崩溃恢复与可选 AES-256-GCM 静态加密。上层提供 KIP 2.0 认知状态协议 SDK 及 Rust/TypeScript 两个参考引擎，面向给 Agent 做长期记忆的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- B-Tree + BM25 + HNSW 三种索引内嵌，无需外部数据库服务
-- 基于 object_store 的可移植持久化：本地/云对象存储/内存多后端
-- KIP 2.0 SDK 与两个参考引擎共享一致性测试套件
-- 多部署形态：嵌入式库、HTTP 服务、分片代理、Cloudflare Durable Objects、Python 绑定
+- B-Tree + BM25 + HNSW 三索引内置，支持混合检索融合
+- 基于 object_store 的可移植持久化，本地/云对象存储同一数据模型
+- KIP 2.0 协议 SDK 与 Rust/TypeScript 双参考引擎共享一致性测试套件
+- 可选静态加密（AES-256-GCM）与多租户分片代理
 
 ## 适用场景
 
-- 为 AI Agent 持久化长期记忆（事实、偏好、事件、向量）
-- 在 Rust 服务内做结构化+词法+语义的混合检索
-- 记录知识图谱式的断言与证据溯源（谁在何时依据什么主张什么）
-- 私有化/受监管环境下部署自带加密的存储
+- 为 AI Agent 持久化事实、偏好、事件与向量等长期记忆
+- 在 Rust 服务内做结构化、词法、语义数据的混合检索
+- 私有化/合规部署中把存储留在自有环境
+- 多租户记忆平台通过服务层与分片代理扩展
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `向量数据库` `多模态` · 领域:Agent 开发
+`Agent 记忆` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Anda DB is a modular Rust workspace for building durable AI memory systems.
-> L56: Anda DB is designed for applications that need more than a plain key-value
-> L59: - long-term memory for AI agents
+> L57: Anda DB is designed for applications that need more than a plain key-value
+> L60: - long-term memory for AI agents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ee20db8deace` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a65030641cc7` · [字段定义](../../DATASET.md)*

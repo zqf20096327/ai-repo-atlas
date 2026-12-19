@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/koltyakov/browser-bridge) · 个人维护
 
-**让编码 Agent 访问真实 Chrome 标签页的本地桥接工具**
+**让编码 agent 检查与操作已打开浏览器标签页的扩展与 CLI**
 
-由 Chrome 扩展、原生 CLI 守护进程与 MCP/CLI 接口组成的本地桥接层：把当前已打开的真实浏览器标签页（含登录态、存储、SPA 状态）以结构化数据暴露给编码 Agent，提供 DOM/样式/布局/控制台/网络/可访问性读取、原生输入与对话框处理、可回滚页面补丁、HAR 导出与录制。按窗口显式授权、本地运行、不依赖云服务。通过 Chrome 商店安装扩展，脚本安装原生 CLI，接入 MCP 客户端使用。
+由浏览器扩展、本地服务和 bbx CLI 组成的工具链：agent 通过 MCP 或 CLI 技能向本地 BBX 服务发请求，服务转交扩展在用户授权共享的标签页内读取页面结构、样式、控制台错误、截图并操作表单。按窗口或标签粒度授权访问，本地运行、无云服务。安装方式包括 Chrome 商店扩展加安装脚本或 npm 全局安装（独立安装器不依赖 Node.js）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从真实标签页出发的检查：保留登录态、feature flag、SPA 状态
-- 结构化 DOM/样式/布局/网络/可访问性读取，截图为后备
-- 可回滚的页面补丁机制与按文档回滚历史
-- MCP 模式自包含，支持旧版与 2026-07-28 无状态修订
+- 扩展+本地服务+CLI 三件套，agent 经 MCP 或 CLI 技能接入
+- 读取页面结构、计算样式、控制台错误、截图并操作表单
+- 窗口/标签两级授权控制 agent 可访问范围
+- 本地默认运行、无云服务
 
 ## 适用场景
 
-- 调试 localhost UI 时让 Agent 读取 DOM、控制台与网络状态
-- 在真实页面上打补丁验证修复后再改源码
-- 导出脱敏的 metadata-only HAR 1.2 证据
-- 从任意本地 Agent 或 IDE 运行结构化浏览器检查
+- 在保持登录态与表单填写的页面上让 agent 调试问题
+- 让 agent 沿页面操作流程生成带截图的文档
+- 让 agent 对比多个标签页中 API 文档的破坏性变更
+- 复现 bug 时让 agent 监控网络请求定位失败请求
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Browser Bridge (BBX): Connect AI Agent and Browsers
-> L7: A local bridge between your coding agent and a real Chrome tab. Browser Bridge gives the agent structured access to 
-> L118: MCP mode is self-contained: the dual-era stdio server supports legacy MCP clients and modern stateless MCP revisio
+> L64: Your agent sends a request through MCP or the CLI. The local BBX service passes it to the browser extension, which 
+> L74: BBX supports Claude Code and Claude Desktop, Codex (OpenAI), OpenCode, Cursor / Grok Build, GitHub Copilot, Antigra
+> L139: BBX runs locally by default and has no cloud service. If you configure a remote browser, results travel over your 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `28bd9702c214` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dcc88bef0636` · [字段定义](../../DATASET.md)*

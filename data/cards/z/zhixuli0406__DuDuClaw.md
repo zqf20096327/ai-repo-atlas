@@ -1,10 +1,10 @@
 # zhixuli0406/DuDuClaw
 
-⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 个人维护 · 中文 README
+⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
 
-**把 AI 编码 CLI 接入 11 个聊天渠道的自托管 Agent 网关**
+**把 AI 编码 CLI 变成聊天应用里的 AI 员工的自托管网关**
 
-以单个 Rust 二进制运行的自托管网关：将 Claude Code、Codex 等 CLI 后端作为『AI 员工』接入 Telegram、LINE、Discord、Slack、飞书等 11 个消息渠道，内置多账号轮换与跨提供商故障转移、SQLite 时序记忆与知识图谱检索、253 个 MCP 工具、Web 仪表盘。结果由独立评审环节复核，成本逐条记录，配置与记忆留在本地。需自备 AI 后端（CLI、API key 或本地 OpenAI 兼容服务），本体不含 LLM。
+DuDuClaw 是一个自托管的 Rust 网关，把 Claude Code、Codex 等 11 种 AI CLI 运行时接入 Telegram、LINE、Discord、Slack、飞书、钉钉等 11 个聊天渠道，每个 agent 配独立 bot token。内置 SQLite 时序记忆与分层 wiki、4 种多账号轮换与跨 provider 故障转移、253 个 MCP 工具、策略内核与 OS 沙箱、Web 仪表盘与任务板；独立 judge 在交付前审查产出，成本逐条记录。本体不含 LLM，需自备 CLI、OpenAI 兼容 API key 或本地推理服务；核心 Apache 2.0。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Rust 二进制内置渠道路由、记忆、安全策略与 Web 仪表盘
-- 11 个运行时后端可切换，上下文在后端切换后保留
-- 253 个 MCP 工具通过 stdio 与 HTTP/SSE 传输，可作独立 MCP 记忆服务器
-- SQLite 时序记忆 + HippoRAG-lite 图检索 + 遗忘曲线归档
+- 11 个聊天渠道与 11 种 CLI 运行时，后端可热切换且上下文保留
+- 253 个 MCP 工具，stdio 与 HTTP/SSE 传输，外部客户端按 scope 授权
+- SQLite 时序记忆 + 分层 wiki 自动注入，本地保存
+- 4 种轮换策略与跨 provider failover，价格注册表与成本记录
 
 ## 适用场景
 
-- 让团队在 Telegram/Discord/飞书里直接使用编码 Agent
-- 多个 Agent 分担不同岗位任务并支持定时派发
-- 本地运行模型时无需云账号即可驱动 Agent
-- 用任务板把工作交接给 AI 并跟踪进度
+- 让 AI agent 驻守团队的 Telegram/LINE/Discord/飞书账号接活
+- 多个不同岗位的 agent 共享同一套工具、记忆与权限体系
+- 在本地或服务器上自托管 agent 网关并审计每笔开销
+- 用 DuDuClaw OS 整机镜像把 agent 部署成一插即用设备
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: All you need is one Rust binary. Channel routing, conversation memory, multi-account rotation, behavioral guardrails
-> L47: The AI runtime is the brain, DuDuClaw is the plumbing, and MCP (JSON-RPC 2.0) is the bridge. Swap the brain, keep t
-> L152: |Channels|11 channels (Telegram / LINE / Discord / Slack / WhatsApp / Feishu / Google Chat / Teams / WeCom / DingT
+> L7: DuDuClaw turns AI command-line tools such as Claude Code and Codex into AI employees who actually deliver: they staf
+> L50: AI Runtime (brain) — Claude Code / Codex / Grok / … (10 CLIs) / OpenAI-compat
+> L155: |Multi-runtime|11 runtime ids: Claude Code / Codex / Grok / Qwen Code / Kimi Code / GitHub Copilot CLI / Kiro / Cu
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e0d0e86e2c75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0b02f7878d64` · [字段定义](../../DATASET.md)*

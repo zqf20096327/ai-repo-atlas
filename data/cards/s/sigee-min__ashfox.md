@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sigee-min/ashfox) · [官网](https://ashfox.io) · 个人维护
 
-**给开发者与编码 Agent 的确定性游戏资产编译器**
+**给游戏开发者与编码 Agent 的确定性资产即代码编译器**
 
-以 .ashfox 源文件形式编写模型、建筑、精灵、VFX 与立体音效五类游戏资产，经 Git 版本管理后由 CLI 编译为确定性交付物：GLB（含 LOD）、Three.js/Unity/Godot SDK 包与 Minecraft 资源。内置 211 模块标准库、几何连接与表情门限校验、基于心理声学 FFT 的音效验证门。支持 ashfox dev 实时监视、headless 预览渲染，无需账号或 API key，MIT 许可。
+Ashfox 是一个将 .ashfox 源文件编译为游戏资产的命令行编译器，覆盖五个领域：3D 模型（GLB/LOD、骨骼、PBR）、参数化建筑、精灵与地砖、VFX 与立体音效。输出对接 Three.js/Unity/Godot SDK 与 Minecraft 资源包。强调字节级稳定的确定性构建、几何与绑定完整性门控、FFT 频谱校验的音频合成，以及可复用的 std/ 标准库。CLI 基于 Node.js 24+，无需账号或 API key，源文件可纳入 Git 做差异审查。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 单一 .ashfox 源文件编译五类资产（Model/Structure/Sprite/VFX/Sound）
-- 字节级稳定构建，输出可经 Git diff 审查
-- 211 模块标准库（param/for/variant），LOD0–2 输出
-- 内建几何/表情/音效频谱校验门限
+- 五种资产领域（模型/建筑/精灵/VFX/音效）统一 DSL 编译
+- 字节级确定性构建，源文件可 Git 版本管理与差异审查
+- 输出 GLB、Three.js/Unity/Godot SDK 包与 Minecraft 资源
+- 内置 std/ 标准库与 LOD0–2、OBB 连接性门控
 
 ## 适用场景
 
-- 让编码 Agent 以代码方式生成可审查的 3D 模型与音效资产
-- 为 Three.js/Unity/Godot/Minecraft 项目批量交付多引擎资产
-- 在 Git 中对游戏资产做版本管理与代码评审
+- 为游戏项目用代码方式管理可复现的 3D 模型与音效资产
+- 让编码 Agent 以源文件形式生成并审查游戏资产
+- 向 Unity/Godot/Minecraft 交付带 LOD 与碰撞元数据的资产
 
 ## 场景标签
 
- · 领域:游戏开发/资产工具链
+ · 领域:游戏开发/内容创作工具
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `f9771b5ed99b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0471733db815` · [字段定义](../../DATASET.md)*

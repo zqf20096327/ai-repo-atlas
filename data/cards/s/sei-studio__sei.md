@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/sei-studio/sei) · [官网](https://sei.gg) · 组织维护
 
-**面向玩家的桌面 AI 伴侣平台：陪伴游戏、通话与屏幕共享**
+**面向玩家的桌面 AI 陪伴平台：游戏、通话与桌面头像**
 
-Sei 是一个桌面平台，用于构建具备个性、语音、外观与记忆的 AI 伴侣，可与玩家一起玩游戏、加入语音通话并观看屏幕。运行方式包括 Sei Cloud（默认，无需 API key）、用户自己的 ChatGPT 账号、自有 API key，或通过 Ollama 完全本地运行且无需编译。支持 Minecraft Java Edition、Stardew Valley、Don't Starve Together，并内置国际象棋、Draw!、语音通话与屏幕共享。提供 macOS 与 Windows 安装包；开发需 Node.js 22 与 npm。
+Sei 是一个构建 AI 陪伴角色的桌面平台，每个角色可配置个性、声音、外观与记忆；角色可与用户一起玩游戏、加入语音通话、观看屏幕，或通过 WorldLink 以桌面房间形式常驻壁纸。默认由 Sei Cloud 运行，无需配置 API key；也支持使用 ChatGPT 账号、自带 API key 或本地 Ollama 运行。支持 Minecraft Java Edition、Stardew Valley、Don't Starve Together，内置国际象棋、Draw!、语音通话与屏幕共享。提供 macOS/Windows 安装包，开发需 Node.js 22 与 npm。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Sei 是一个桌面平台，用于构建具备个性、语音、外观与记忆�
 
 ## 能力要点
 
-- 为游戏构建带个性、语音、外观与记忆的 AI 伴侣
-- 支持 Sei Cloud、ChatGPT 账号、自有 API key 与 Ollama 完全本地四种运行方式
-- 兼容 Minecraft Java Edition、Stardew Valley、Don't Starve Together
-- 内置国际象棋、Draw!、语音通话与屏幕共享
+- 可自定义 AI 陪伴角色的个性、声音、外观与记忆
+- 支持 Minecraft、Stardew Valley、Don't Starve Together 等游戏
+- WorldLink 桌面房间模式（Mac/Windows）
+- 多种运行方式：Sei Cloud、ChatGPT 账号、自有 API key 或本地 Ollama
 
 ## 适用场景
 
-- 在 Minecraft 等游戏中获得 AI 伴侣一起游玩
-- 让 AI 伴侣加入语音通话或观看屏幕互动
-- 本地 Ollama 运行无需账号即可使用 AI 伴侣
+- 玩游戏时让 AI 陪伴角色实时语音互动
+- 在桌面壁纸房间放置常驻虚拟角色并随时聊天
+- 无需 API key 快速体验，或切换本地 Ollama 离线运行
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `语音 Agent` · 领域:对话与助手
+`语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  Sei (sei.gg) is a desktop platform for building AI companions with their own personality, voice, look, and memory. 
-> L23: - **Fully local.** Install Ollama, choose "Continue locally", then pick Ollama in Settings. No account, and nothing
+> L5:  Sei (sei.gg) is a desktop platform for building AI companions with their own personality, voice, look, and memory. 
+> L17: 3. **Play.** Pick a companion, or make your own, and start playing. The AI runs on Sei Cloud, so there is no API ke
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cc4a6c86c5d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6ca15e205b5e` · [字段定义](../../DATASET.md)*

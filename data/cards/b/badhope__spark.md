@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
 
-**自托管的本地编程 agent：对话驱动读写代码，可审批回滚**
+**自托管的浏览器原生 AI 编码应用：一套 agent 循环跑多端**
 
-以对话为首界面的本地 agent MVP：读写工作区代码、执行 shell（真实 PTY）、通过 Playwright 操作浏览器页面、连接并管理 MCP 服务器，工具调用默认全局自动批准，但 deny 规则、保护路径与沙箱仍然生效；每轮对话可整体回滚并恢复文件。手机（390×844）与桌面共享同一 agent loop。Python 3.12 + uv 运行，Web UI 跑在 127.0.0.1；支持 OpenAI 兼容端点配置单模型，并内置从不伪装真实模型的 Mock 演示模式。
+Spark 1.5 是一个可自托管的浏览器原生 AI 编码应用，同一 agent 后端服务于 Web 工作台、CLI/TUI、桌面 shell、IDE 桥接和 ACP/A2A 端点。它可读写代码、运行命令与测试、检查 diff、回滚回合、连接 MCP 服务器、加载 Skills 与提示词、使用项目记忆与知识库、生成/编辑图片，并可通过手机配对令牌继续会话。内置真实 PTY 终端与 Playwright 浏览器视口；模型接入走 OpenAI 兼容端点，含 18 个 provider 预设。默认全局自动批准，但 deny 规则、保护路径与沙箱仍生效。源码以 PolyForm 非商业许可发布，商业使用需另行授权。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 全局自动批准默认开启，deny 规则、保护路径与沙箱仍拦截危险操作
-- 每轮 checkpoint 回滚：文件与对话状态一起恢复
-- 内置真实 PTY 终端与 Playwright 实时浏览器视口，agent 与面板共用同一页面
-- MCP 服务器管理页含 MCP Registry 浏览与一键预填
+- 同一 agent 后端支持 Web/CLI/桌面/IDE/ACP/A2A 多入口
+- MCP 服务器管理与 MCP Registry 浏览、工具 allowlist glob 配置
+- 回合级 checkpoint：文件与会话一起回滚，中断可恢复
+- admin/member 双角色账户与一次性配对码的远程设备令牌
 
 ## 适用场景
 
-- 在自选工作区里让 agent 读写代码、跑命令并检查 diff
-- 手机或桌面远程继续同一 agent 会话
-- 接入多个 MCP 服务器并按 glob 配置工具白名单
+- 自托管一个可从手机继续对话的编码 agent
+- 在浏览器工作台内跑命令、看 diff、操作内置浏览器页面
+- 通过 MCP 与 Skills 扩展 agent 能力而不改核心代码
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Spark — a local agent you can stop, roll back and let run
-> L11: Spark 1.4 is a deliberately small, complete local agent MVP: talk to it, let it read and write code, let tool calls
-> L137: Writes are sandboxed, protected paths stay protected, a failed turn can be rolled back, and auto-approve still res
+> L11: Spark 1.5 is a browser-native, self-hostable AI coding application: the same agent runs in the Web workbench, CLI/T
+> L101: - **One agent, several entry points.** The same backend serves Web, CLI/TUI, desktop shell, IDE bridges and ACP/A2
+> L108: - **Model choice is a configuration, not a code path.** 18 provider presets plus any OpenAI-compatible endpoint; m
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3a2626b2ad74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cee0bfcf4e21` · [字段定义](../../DATASET.md)*

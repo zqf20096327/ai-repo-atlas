@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
 
-**为分析型 agent 构建和扩展数据本体（ontology）的技能集**
+**为分析型 agent 构建与扩展本体定义的技能包**
 
-提供两个编码代理技能：ontology-bootstrap 从既有数据资产（schema 导出、dbt 项目、仪表盘导出、语义层）构建初始本体，ontology-expansion 扩展已维护的本体。运行过程以证据为核心：列描述优先沿用用户自己的文档，无法证实则留空并生成问题；每条声明标注来源并有 judge 复核环节。输出为可像代码一样评审的文件树，运行在四个 checkpoint 处暂停交由用户裁决商业含义。在 GitLab 公开分析项目上覆盖 97.4% 列。
+Cassis 提供 ontology-bootstrap 与 ontology-expansion 两个编码 agent 技能：读取 schema 导出、dbt 项目、仪表盘导出、语义层模型与文档等既有数据资产，生成可像代码一样评审的本体文件树（域、指标、过滤器），每条声明标注来源，无证据支持的列留空并归入待答问题。运行经四个检查点由用户裁决业务含义，变更可经 Git 评审。提供 npx 安装与手动 Python 脚本路径，本地运行、无遥测，模型调用费用随运行规模变化。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- ontology-bootstrap / ontology-expansion 两个技能从 schema、dbt、仪表盘、语义层构建与扩展本体
-- 每条声明标注来源并经 judge 复核，无证据的定义留空并生成问题
-- 四个人工 checkpoint：范围、域树、指标佐证、阻塞性问题
-- 本地运行，无账号、无 key、无遥测；可 --emit dbt 合并回 dbt 项目
+- 从 schema/dbt/仪表盘/语义层生成证据可溯的本体文件树
+- 无证据支持的定义留空并生成 blocking questions 而非猜测
+- 四个人工检查点决定业务含义，输出可经 Git 评审
+- judge 阶段重读每条草拟声明与其来源比对
 
 ## 适用场景
 
-- 为分析 agent 生成带证据的数据本体与指标定义
-- 给现有 dbt 项目批量补齐列文档并暴露矛盾点
-- 把 Power BI/Cube/LookML 等语义层指标纳入统一本体
-- 分批（每次 20-30 表）渐进扩展仓库的语义层
+- 为分析 agent 生成数据仓库的首个语义本体
+- 增量扩展团队已维护的指标与域定义
+- 发现文档与 SQL 不一致、无人佐证的指标等流水线缺陷
+- 把结果合并回既有 dbt 项目
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`数据分析` `知识图谱` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Skills for building and expanding the context an analytics agent needs. Both start from
 > L68:    npx skills add GetCassis/ontology-skills --skill ontology-bootstrap --full-depth
-> L140: The skill drives these steps for you. To drive them yourself, clone this repository and install
+> L79: 3. Open your coding agent in a folder next to them and ask:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `280eff68738b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `5e2ad789c9eb` · [字段定义](../../DATASET.md)*

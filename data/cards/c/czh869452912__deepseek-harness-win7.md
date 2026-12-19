@@ -2,9 +2,9 @@
 
 ⭐ 39 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/czh869452912/deepseek-harness-win7) · [官网](https://github.com/czh869452912/deepseek-harness-win7/releases/latest) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的 Windows 7 Python 移植版，供 Win7 用户运行 AI 编程助手**
+**DeepSeek Harness 的 Win7 兼容 Python 移植版 AI 编程助手**
 
-将 DeepSeek Harness (DSH) 以 Python 3.8.10 移植到 Windows 7 SP1 及更新的 Windows，作为可在项目目录中读取和编辑文件、运行 Shell 命令、保存会话的 AI 编程助手。提供桌面安装包（Standard/AIO 离线补齐前置组件）、Portable ZIP（自带 Python）和 CLI 三种分发形式，模型凭据支持 DeepSeek API 或 OpenAI 兼容端点。架构上以 Cordis 插件组织，Web 界面复用固定版本的上游 React 前端；创造模式支持 Python Host 与 JavaScript Client 插件。上游采用 MIT 许可证。
+将 DeepSeek Harness (DSH) 移植到 Windows 7 SP1 及更新系统的非官方 Python 3.8.10 实现：可读取和编辑项目文件、运行 Shell 命令、保存会话。提供 Desktop 安装包（Standard/AIO）、Portable ZIP（自带 Python）和 CLI 三种形态；Web 界面复用固定版本的上游 React 18 前端；组件以 Cordis 插件挂载。模型接入走 DeepSeek API 或 OpenAI 兼容端点。已知问题包括 Win7 工作区 ACL 继承导致的文件读取问题（Issue #4）。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 支持 Windows 7 SP1，Desktop AIO 安装包可离线补齐系统前置组件
-- 提供桌面应用、Web GUI 和 CLI 三种使用方式
-- 以 Cordis 插件架构组织，支持 Python/JavaScript 插件扩展
-- 配置 DeepSeek API 或 OpenAI 兼容端点即可使用
+- Desktop 安装包、Portable ZIP（自带 Python）与 CLI 三种分发形态
+- 标准模式提供文件、搜索、Shell、技能、规划与子智能体等工程工具
+- 创造模式支持 Python Host 与 JavaScript Client 插件（七个 Cordis 工具）
+- 兼容 DeepSeek API 与 OpenAI 兼容端点，可在设置页配置模型提供商
 
 ## 适用场景
 
-- 在 Windows 7 旧机器上运行 AI 编程助手
-- 通过 CLI 无头模式执行项目检查任务
-- 以插件方式扩展 AI 助手的工具能力
+- 在 Windows 7 SP1 老机器上运行 AI 编程助手
+- 在终端用 headless profile 执行项目检查任务
+- 通过 Web GUI 管理工作区、会话与权限确认
+- 开发 Cordis 插件扩展助手能力
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `9d32904aa1ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9b2fe7047c17` · [字段定义](../../DATASET.md)*

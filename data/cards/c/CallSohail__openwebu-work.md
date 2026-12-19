@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CallSohail/openwebu-work) · [官网](https://openwebui.com/u/callsohail_) · 个人维护
 
-**为 Open WebUI 提供的 15 个插件扩展集合**
+**给 Open WebUI 用户的 15 个插件：增强界面与工作流**
 
-面向 Open WebUI 平台的 15 个扩展（Tools/Filters/Actions/Event functions），源自一所大学的部署。每个扩展为单个 Python 文件，粘贴进 Open WebUI 的 Tools 或 Functions 即可启用，各文件夹附 README、CHANGELOG、测试与架构图。功能覆盖答案结构化与图标渲染、生成式 UI 卡片、邮件撰写、RAGFlow 检索接入、Zimbra 邮件/日历代理、引导式学习与测验、用户自定义 Mods（沙箱内生成并试运行）等。不同扩展对 Open WebUI 版本有不同最低要求（0.11.1–0.13.4）。
+为 Open WebUI 服务器部署构建的 15 个扩展，源于一所大学的实际部署。每个扩展是单个 Python 文件，粘贴进 Open WebUI 的 Tools 或 Functions 面板即可启用，密钥等配置写入 Valves。扩展覆盖四类挂载点：Filters 修改请求与流式回答、Tools 供模型调用（含 Generative UI 与 RAGFlow 检索）、Actions 在回答下加按钮、Event functions 借 Shared Assets Protocol 发布浏览器脚本。部分扩展有 Open WebUI 版本最低要求，浏览器端扩展依赖 /static/loader.js。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 15 个单文件 Python 扩展，覆盖 Filter/Tool/Action/Event 四种插件位
-- Mods：用户描述功能，模型生成代码，沙箱试运行后才可用
-- Generative UI：模型输出 JSON spec，工具端校验并自渲染卡片，无 CDN 依赖
-- Chat Inspector 估算并可视化上下文窗口占用与工具调用
+- 15 个单文件扩展，含架构图、changelog 与测试
+- Generative UI：模型写 JSON spec，Tool 校验并渲染交互卡片，无 CDN 依赖
+- RAGFlow 连接器支持多数据集检索与知识图谱，API key 留在服务端
+- Mods 允许用户描述功能，模型生成代码经沙箱测试后安装
 
 ## 适用场景
 
-- 在自托管 Open WebUI 中添加邮件/日历代理与检索连接器
-- 为聊天回答添加图表卡片、图标与导出面板
-- 给大学或团队的部署配置引导式用户上手流程
-- 让用户用自然语言为自己生成小型自定义功能
+- 为机构部署的 Open WebUI 添加文件管理、画廊等界面功能
+- 在聊天中接入 RAGFlow 知识库检索
+- 让模型以交互卡片形式输出图表与检查清单
+- 通过自然语言为 Open WebUI 定制小功能
 
 ## 场景标签
 
-`AI 助手` `RAG` `代码生成` · 领域:编码与开发
+`RAG` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Fifteen extensions for Open WebUI, built for a university deployment and written so anyone can install them. Some ch
-> L143: Open the extension's README for its steps. In short: copy its `.py` file into Open WebUI (Tools under **Workspace 
 > L19: Open WebUI gives plugins four places to run, and this repository uses all of them.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a7fb4b0bdb61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `51bec1dac6e6` · [字段定义](../../DATASET.md)*

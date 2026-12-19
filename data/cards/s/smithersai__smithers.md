@@ -2,9 +2,9 @@
 
 ⭐ 470 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
-**为开发者提供带构建式缓存的持久化 TypeScript 编码代理工作流引擎**
+**给开发者的持久化 TypeScript 编码 agent 工作流引擎**
 
-基于 Effect 4 的持久化工作流引擎，将 coding-agent 编排以类型化 flow 表达：先经 Action.make/Flow.make 生成可打印的步骤图再执行；步骤通过 idempotencyKey、fileBoundary、implementationVersion 标识，下游按上游输出字节哈希判定复用，编辑 flow 或重跑后保留未变更步骤的结果。提供 smthrs CLI、smithers-ci 增量 CI 基准工具与 smithers.sh 浏览器界面，可经 BYOA MCP 接入外部 agent。仅支持 TypeScript 项目，需 Node.js 22.19+。
+基于 Effect 4 的持久化工作流引擎，把编码 agent 流程定义为类型化 flow：先以纯 schema 声明步骤并生成可打印的步骤图，再按读取内容（idempotencyKey、fileBoundary 哈希、implementationVersion）标识步骤，上游输出字节不变时复用已完成步骤而非从头重跑。以 npm 库、smthrs CLI 与 smithers-ci 增量 CI 工具形式分发，另提供 smithers.sh 网页端浏览仓库并接入自有 agent（BYOA MCP）。发布候选版认证于 Linux，需 Node.js 22.19+。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 计划先行的 flow 构建机制，执行前可打印步骤图
-- 按读取内容标识步骤，上游输出不变时复用已完成步骤
-- smithers-ci 提供基于内核记录的增量 CI 重放基准
-- smithers.sh 支持经 BYOA MCP 挂接 Claude Code、Codex 等 agent
+- 步骤按输入字节哈希缓存，编辑 flow 保留未变更步骤的结果
+- Flow.make 在内存中先构建步骤图，可打印后再执行
+- smithers-ci 追踪文件输入复用未变更检查并预测失败顺序
+- smithers.sh 支持 fork 与通过 BYOA MCP 挂接 Claude Code/Codex 等代理
 
 ## 适用场景
 
-- 将 issue 自动转为带测试的代码改动供人工审查
-- 修改 agent flow 后无需从头重跑未变更步骤
-- 对 agent 驱动的 CI 流程做增量重放与耗时对比
+- 把 issue 转成带测试的代码变更供人工审查
+- 修改编码 agent 流程而不重跑未变化的步骤
+- 为 TypeScript 项目运行增量 CI 并回放比较耗时
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fd815185f784` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `935d0c7c89c0` · [字段定义](../../DATASET.md)*

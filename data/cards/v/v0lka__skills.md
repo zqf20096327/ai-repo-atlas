@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/v0lka/skills) · 个人维护
 
-**面向研究与开发任务的 AI agent 技能集合**
+**面向研发任务的 AI agent 技能合集（研究/安全/开发）**
 
-一组按 SKILL.md 形式组织的 AI agent 技能，分为 Research（深度研究、论文研读、TRIZ、SCAMPER 等 9 项）、Engineering Research（迭代工程研究方法论 7 项）、Agentic（提示词审查、技能创建）、Security（SECURITY.md 生成、OWASP 安全审查）、Writing（俄语 AI 文本人性化）、Development（代码/架构/性能审查、规范驱动开发、Go 编写实践）等类别；通过 skills.sh 的 CLI 安装，可整体或按单项安装。作者为个人维护者，MIT 许可。
+一组以 SKILL 形式组织的 AI agent 技能合集，按研究、工程研究、Agentic、安全、写作、开发六大类组织：覆盖多源引证研究、FORDEC 工程实验、论文研读、TRIZ 与 SCAMPER 方法论、假设卡与实验管理、安全审查与 SECURITY.md 生成、代码/架构/性能评审、规范驱动开发以及 11 个惯用 Go 专项技能。通过 skills.sh 的 Skills CLI 安装，也可由 agent 界面手动加载；MIT 许可，个人维护。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 涵盖研究、工程研究、安全、开发六大类共 30 余项独立技能
-- 迭代工程研究方法论工作流（假设卡片、实验跟踪、综合报告）
-- 安全审查技能映射 CWE、按 CVSS v4.0 排序并运行生态扫描器
-- 通过 npx skills add 命令整体或单项安装
+- 研究类技能覆盖 Tree of Thoughts 多源研究、FORDEC 实验循环、TRIZ/SCAMPER 方法论
+- 安全类技能生成含威胁模型与 OWASP ASI01–ASI10 覆盖的 SECURITY.md，并运行 govulncheck/npm audit 等扫描器
+- 工程研究方法论技能链：立项→现有工作编目→假设图→实验→决策→综合报告
+- 11 个惯用 Go 技能覆盖并发、错误管理、性能调优与测试
 
 ## 适用场景
 
-- 让 agent 执行多源调研并生成带引用的综合报告
-- 对代码变更做安全审查与架构评审
-- 在项目中建立并维护规范驱动开发流程
-- 学习并规避 Go 常见编码错误
+- 让 agent 按方法论开展多源引证的深度研究并产出报告
+- 对代码变更做安全审查与性能评审
+- 为项目建立并维护规范驱动开发体系
+- 撰写安全、惯用的 Go 应用
 
 ## 场景标签
 
-`网络安全` `代码审查` `科研工具` · 领域:编码与开发
+`网络安全` `科研工具` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: # AI agents skills set
 > L3: A set of AI agent skills designed to solve research and development tasks.
-> L116: These skills can be installed using the Skills CLI from skills.sh:
+> L39: Skills for building and maintaining AI agent systems.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `24350a9ffa34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e8a5e22e9331` · [字段定义](../../DATASET.md)*

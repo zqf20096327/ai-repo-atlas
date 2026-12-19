@@ -2,15 +2,15 @@
 
 ⭐ 48 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
 
-**面向个人投资者与 AI Agent 的 A股/港股/美股财经数据 SDK**
+**个人投资者的 A股/港股/美股财经数据 Python SDK**
 
-BSD-3-Clause 的 Python 财经数据 SDK，覆盖 A股/港股/美股的 K线、分时、资金流、财报、估值分位：40 个数据域、484 个底层函数、3056 个指标码，估值分位等指标服务端预计算直出。免注册匿名取数，按 EC 计量计费并提供 cost_estimate 预估。提供 MCP server（本地 stdio 与官方远程托管两种接入）、随包分发的 Agent Skill 与 llms.txt 机器可读目录。限制：面向日常研究与轻量生产，非逐笔 Level-2/高频数据；云端数据服务按档位收费。
+开放平台 winmale.com 的官方 Python 封装：读取 A股/港股/美股的行情、资金流、财报、股东、转债、宏观等 40 个数据域、484 个底层函数、3056 个指标码，估值分位等服务端预计算直出。免注册可用 `Client.from_env()` 取真实数据，长期使用需配 AppID/API Key 并按 EC 计费。附带 CLI（导出 md/csv/xlsx）、MCP server（本地 stdio 与远程托管）、Agent skill 与 llms.txt。边界：非 Level-2/高频数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ BSD-3-Clause 的 Python 财经数据 SDK，覆盖 A股/港股/美股的 K线、�
 
 ## 能力要点
 
-- 40 数据域 · 484 底层函数 · 3056 指标码，指标服务端预计算直出
-- 免注册匿名取数，按 EC 计量计费，提供取数前成本预估
-- MCP server 支持本地 stdio 与官方远程托管（api.winmale.com/v1/mcp）两种接入
-- 随包分发 Agent Skill 与 llms.txt 机器可读索引
+- 覆盖 40 个数据域、484 个底层函数、3056 个指标码，统一口径与单位校验
+- 估值分位、多窗口均值等行业指标服务端预计算直出
+- 提供 MCP server（本地 stdio + 远程托管）与随包分发的 Agent skill
+- 不注册即可匿名取真实数据，附 CLI 与 52 个编号示例
 
 ## 适用场景
 
-- 用 Python 或命令行拉取 A股/港股/美股行情与财报数据做研究
-- 让 Cursor、Claude Code 等 AI 客户端通过 MCP 查询行情与基本面
-- 按条件筛选高股息、低估值的股票并导出 xlsx
-- 生成可转债日报等图文成品
+- 筛出高股息 + 低估值分位的股票
+- 查询单票估值指标与财报十年序列
+- 生成可转债全景日报等投研图文
+- 在 AI 客户端中用自然语言查询市场数据
 
 ## 场景标签
 
-`金融量化` `数据分析` · 领域:效率与自动化
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L11: - **数据覆盖全**：40 个数据域 · 484 个底层函数 · 3056 个指标代码（SDK 内置目录全量，含内部保留码；开放平台对外公开目录以 open.winmale.com 当前快照为准）；A 股深度覆盖（行情/资金/两
 > L16: - **AI 亲和**：机器可读目录 + llms.txt + MCP server + Agent 技能；国内客户端优先 WorkBuddy、CodeBuddy、TRAE、通义 / Qoder，豆包工作、千问办公走 MCP
 > L213: - **MCP server**：29 个 task tools + **全部 287 个 friendly API**（263 核心 + 24 个组合接口，`wmshare_call(target=..., mode="api
-> L48: **本 SDK 是开放平台的官方 Python 封装**：取数走同一套接口与额度，但把目录、单位换算、
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b81429d73f9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `642be84509f2` · [字段定义](../../DATASET.md)*

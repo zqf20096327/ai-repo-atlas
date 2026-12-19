@@ -2,15 +2,15 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wan-huiyan/agent-review-panel) · 个人维护
 
-**Claude Code 插件：4–6 个 AI 评审员对抗式审查代码与方案**
+**Claude Code 插件：多 agent 对抗式评审团审查代码与方案**
 
-以 Claude Code 插件形式提供的多智能体评审工具：4–6 个评审员从 Correctness Hawk、Security Auditor、Devil's Advocate 等指定立场独立评审代码、方案或文档，经 1–3 轮对抗辩论、盲评打分与命令验证后，由 judge 裁决分歧，输出 Markdown 报告与交互式 HTML 仪表盘。运行于 Claude Code CLI/IDE 扩展/Desktop Code 标签页及 Claude Agent SDK，不在 claude.ai 网页聊天或裸 Anthropic API 上运行；单次约花费 $3–$20 Opus token、耗时 6–15 分钟。可自动接入 VoltAgent 专家 agent 替换通用角色。
+以 Claude Code 插件形式运行的结构化多视角评审工具：4–6 个 reviewer 先独立评审代码、计划或文档，再进行 1–3 轮对抗式辩论，最后由独立 judge 基于核实证据裁决分歧。包含 9 组自动检测信号、领域清单与反群体思维机制（盲评、谄媚检测、相关偏差警告），每轮成本约 $3–$20 Opus tokens、耗时 6–15 分钟，面向高风险评审而非日常代码审查。运行于 Claude Code CLI/IDE/Desktop Code 标签页及 Agent SDK，不支持 claude.ai 网页聊天与裸 Anthropic API。可选安装 VoltAgent 专家 agent 将通用 persona 升级为领域专家。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 16 阶段流水线：独立评审→辩论→盲评→验证→裁决
-- 内置反群体思维机制（盲评、谄媚检测、相关偏差警告）
-- 输出 Markdown 报告与可交互 HTML 仪表盘（含辩论转录与裁决）
-- 自动检测 9 组信号并按内容选择评审角色，可选升级 VoltAgent 专家
+- 4–6 个独立 reviewer 并行评审后进行对抗式辩论，judge 裁决分歧
+- 反群体思维机制：盲终评、谄媚检测、相关偏差警告
+- 9 组自动检测信号与内置领域清单，按内容匹配专家 persona
+- 输出 Markdown 报告、过程日志与交互式 HTML 仪表盘三个文件
 
 ## 适用场景
 
-- 高风险实现方案在拍板前做多视角压力测试
-- 安全敏感代码或难以逆转的架构决策收集多份独立意见
-- 对必须正确的文档做对抗式评审
+- 安全敏感代码或难以回退的架构决策需要多视角评审
+- 自己太接近项目，需要压力测试方案或文档
+- 高风险计划需要第二/第三/第四方意见
 
 ## 场景标签
 
-`代码审查` `多智能体` · 领域:Agent 开发
+`多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `607d28a696cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `75762717cf60` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Java · 推送 2026-12-09 · [GitHub](https://github.com/piomin/spring-ai-apps) · [官网](https://piotrminkowski.com) · 个人维护
 
-**演示 Spring AI 框架集成的 Spring Boot 示例应用集**
+**展示 Spring AI 框架集成的 Spring Boot 示例应用集**
 
-一组基于 Spring Boot 的示例工程，演示如何通过 Spring AI 框架在 Java 应用中接入 AI 能力。包含 MCP（Model Context Protocol）客户端与服务端示例，展示 @Tools 与 Prompts 的暴露与外部 MCP 服务器的连接方式。运行方式为 Maven 的 spring-boot:run 命令，连接模型前需导出 SPRING_AI_OPENAI_API_KEY 环境变量。README 配有配套教程文章链接、CircleCI 持续集成与 SonarCloud 代码质量检查徽章。
+该项目以多个示例模块演示在 Spring Boot 应用中通过 Spring AI 框架集成 AI 能力：spring-ai-mcp 目录提供 MCP 客户端/服务端示例，spring-ai-agent 目录使用 Spring 官方实验性的 Spring AI Agent 构建多智能体（类型化图、子代理、并行执行、检查点、human-in-the-loop），其中 agent-travel 模块以 REST 服务形式提供旅行规划多代理编排。运行前需导出 OpenAI API key，本地通过 Maven Spring Boot 插件运行。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- MCP 客户端与服务端示例，暴露 @Tools 与 Prompts
-- 演示连接外部 MCP 服务器的客户端实现
-- 通过环境变量 SPRING_AI_OPENAI_API_KEY 接入模型
+- MCP 客户端/服务端示例，暴露 @Tools 与 Prompts 给其他服务
+- Spring AI Agent 多代理旅行规划：analyst/research/advisor 子代理并行执行与用户选择
+- 以 REST 接口提供行程规划，配合 H2 内存数据库演示数据
 
 ## 适用场景
 
-- 学习 Spring AI 框架的 MCP 集成方式
-- 参考 Spring Boot 应用接入 AI 模型的工程结构
-- 配合配套文章做 Spring AI 入门实践
+- 学习如何在 Spring Boot 中接入 Spring AI 与 MCP
+- 参考多智能体编排（并行子代理、检查点）的实现方式
+- 作为构建 AI 代理 REST 服务的起点
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 ## 证据(README 行号)
 
 > L10: This project demonstrates the integration of AI capabilities within a Spring Boot application, utilizing the Spring
-> L33: 1. Getting started with the Spring AI **MCP** concept. Implement a client-side and a server-side application that e
+> L34: The examples are available in the `spring-ai-agent` directory. They are built with Spring AI Agent, an experimental
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `3b4a12fd2cd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `91d037f1225d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 个人维护
 
-**本地运行的视频转短视频剪辑器：自动选段、加字幕并发布**
+**本地运行的视频切片工具：自动产出可发布的短视频**
 
-桌面应用：拖入视频文件或粘贴 Kick、Twitch、YouTube 链接后，自动寻找精彩片段、裁成 9:16 并生成字幕、屏蔽脏话、撰写标题，用户勾选后一键分享到 YouTube（TikTok/Instagram 为预填上传页）。语音识别、标题生成与视频剪辑均在本地 PC 运行，首次安装时按硬件下载匹配的 AI 组件，之后可离线工作。支持英雄联盟/Delta Force 等游戏对局数据定位片段、Telegram 手机审批、应用内更新；Windows 提供安装包，macOS 提供脚本安装，Linux 仅可从源码运行，不接受 PR 贡献。
+面向主播与游戏玩家的桌面应用：拖入视频或粘贴 Kick/Twitch/YouTube 链接后，自动识别精彩片段并裁为 9:16 竖屏、加字幕、消音脏话、生成标题；一键分享到 YouTube，TikTok/Instagram 填充上传页。语音识别、标题生成与剪辑均在本地运行，无账号与订阅，视频不离开本机。支持 League of Legends 等游戏的比赛事件读取、12 种语言界面，Windows 提供安装包，macOS 经脚本安装，Linux 需源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本地完成语音识别、标题生成与剪辑，视频不上传服务器
-- 12 语言字幕、标题与脏话屏蔽，支持按频道风格生成标题
-- 英雄联盟/Delta Force 对局数据与 13 款游戏屏幕识别（beta）定位片段
-- 内置 OBS 录像文件夹监听与 Telegram 手机审批
+- 本地语音识别与标题生成，安装时按硬件下载适配的 AI 模型
+- 读取 League of Legends/Delta Force 局内事件并对齐切片起点
+- 12 种语言的脏话消音与成片复检机制
+- 整场录像自动剪为 10-14 分钟带章节的 YouTube 长视频
 
 ## 适用场景
 
-- 把长直播录像自动切成可直接发布的 Shorts
-- 游戏玩家按击杀/团战等事件快速生成精彩集锦
-- 本地处理视频，隐私优先，避免上传原始素材
+- 把直播录像自动切成可发布的 Shorts
+- 从 Kick/Twitch/YouTube 往期链接下载并切片
+- 打游戏时喊 clip it 标记精彩瞬间并事后生成切片
+- 为 YouTube/TikTok/Instagram 批量产出带标题的竖屏视频
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L34: 2. **Clips appear.** SharkyClips finds the best moments, cuts them to 9:16 with captions, bleeps
+> L18:  Drop a video, get ready-to-post Shorts. Free, local, no subscriptions.
 > L42: No account, no subscription, no watermark and no clip limits. Speech recognition, the AI that writes
-> L121: 1. Download **SharkyClips-Setup-1.2.108.exe** with the button above (about 390 MB).
+> L122: ## Install
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `39a363f96cf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `076346f58647` · [字段定义](../../DATASET.md)*

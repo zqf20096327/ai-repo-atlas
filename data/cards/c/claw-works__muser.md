@@ -2,15 +2,15 @@
 
 ⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/claw-works/muser) · 组织维护 · 中文 README
 
-**面向 AI agent 的无界面音乐编曲引擎，JSON 进音频出**
+**为 AI agent 设计的无头音乐编排引擎**
 
-无图形编辑器的 headless 编曲引擎：以结构化项目 JSON + CLI + MCP server 为接口，AI agent 通过写/改 JSON 表达编曲意图，引擎确定性地渲染成音频。内建 100+ 合成乐器、SFZ 采样器、效果链与总线混音、自动化、humanize、按小节编曲层，支持 CLAP/VST3/LV2 第三方插件。提供 audition/mix-report/analyze 等让无听觉能力的 agent 获取文本反馈的命令，可导出 WAV/MIDI/ABC，支持本地声卡播放与实时 live 演奏，也带给人工使用的网页混音/歌词/录音页面。安装为 GitHub 安装脚本。
+把音频编排做成数据驱动的工程：agent 通过编写/编辑项目 JSON 表达音乐意图，CLI 或 MCP server 将其确定性地渲染为音频，不需要鼠标操作编辑器。支持多轨编排、100+ 内置合成乐器、SFZ 采样器、CLAP/VST3/LV2 插件、效果链与总线混音、自动化曲线，并提供 audition/mix-report/analyze 等面向 agent 的文字反馈接口，支持导出 WAV/MIDI/ABC，附 live 演奏、歌词编辑、自录音色库与歌声训练（实验性）等页面。安装通过 GitHub 安装脚本，官方提供 SKILLS.md 指导 agent 使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 结构化项目 JSON + CLI + MCP server 三种 AI 接口（L88）
-- audition/mix-report/analyze 为 agent 输出文本化听觉报告
-- 100+ 内建实时合成乐器，无需系统 MIDI 合成器
-- 支持 SFZ 采样器与 CLAP/VST3/LV2 第三方插件
+- 结构化项目 JSON + CLI + MCP server 三层接口，引擎确定性渲染音频
+- 面向 agent 的文字化感知接口：muser audition、mix-report、analyze 生成可读报告
+- 100+ 内置实时合成乐器、SFZ 采样器与 CLAP/VST3/LV2 第三方插件支持
+- 导出标准 MIDI/ABC/WAV，可对接 DAW 与记谱工具
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 用自然语言写并渲染一首曲子
-- 对话式迭代编曲并导出 WAV/MIDI 到 DAW
-- 录制自己的普通话音库让歌声唱歌词
-- 远程 SSH 场景下通过浏览器播放并调音
+- 用自然语言让 AI agent 作曲、编曲并渲染成曲
+- 对话式迭代混音：描述听感让 agent 修改工程
+- 远程通过 SSH 用 muser view 播放并实时调整混音
+- 录制自己的语音音色库或训练个人歌声模型（实验性）
 
 ## 场景标签
 
- · 领域:音频/音乐制作
+ · 领域:音乐创作/音频工程
 
 ## 证据(README 行号)
 
 > L7: **A headless music-arrangement engine built for AI.**
 > L10: **a structured project format + a CLI + an MCP server**: an AI agent expresses musical intent by writing or editing
-> L13: Design principle: **the engine owns the deterministic "audio truth", the AI owns "intent translation", and the inte
+> L89: - Two AI interfaces: **CLI** (shell calls) and **MCP server** (direct tool calls from the agent)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `4ae31f26ac46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dd3290d6235e` · [字段定义](../../DATASET.md)*

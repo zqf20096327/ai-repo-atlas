@@ -2,9 +2,9 @@
 
 ⭐ 41 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
-**自托管 LLM 推理引擎：本地运行 GGUF 并提供 OpenAI/Anthropic 兼容 API**
+**Rust 编写的自托管 LLM 推理引擎，支持 CUDA 与 Metal**
 
-用 Rust 编写、支持 CUDA 与 Apple Silicon Metal 的自托管 LLM 推理引擎，读取 GGUF 模型文件，提供零拷贝 mmap 权重加载、投机解码、连续批处理，以及 OpenAI 与 Anthropic 格式的 HTTP API 和内嵌 Web UI。安装途径包括 GitHub Releases 预编译包、cargo 源码构建和 Docker 镜像；Linux NVIDIA 主机源码构建需 CUDA Toolkit 12.8+，Apple Silicon 需 Xcode 命令行工具。`loopy pull` 从 Hugging Face 拉取模型并校验 SHA-256。README 中大部分篇幅为与 llama.cpp、Ollama 在 RTX 5090 及 Apple M 系列芯片上的基准对比数据。
+用 Rust 编写的自托管 LLM 推理引擎，读取 GGUF 模型，提供零拷贝 mmap 权重加载、推测解码、连续批处理，并内置 OpenAI 与 Anthropic 兼容 HTTP API 及 Web UI。支持 NVIDIA CUDA 与 Apple Silicon Metal 后端，可从预编译包安装或以 Rust 1.88+ 从源码构建；Linux NVIDIA 主机需 CUDA Toolkit，Docker 镜像面向多架构 CUDA 12.9。模型可从 Hugging Face 拉取并做 SHA-256 校验，服务默认绑定 127.0.0.1，可配置 API key 与 CORS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取 GGUF 模型，支持零拷贝 mmap 加载、投机解码与连续批处理
-- 提供 OpenAI /v1/chat/completions 与 Anthropic /v1/messages 兼容 API 及内嵌 Web UI
-- 预编译 tarball、cargo 源码构建、Docker 多架构镜像三种安装方式
-- 模型拉取校验 GGUF 头与 SHA-256，支持 HF_TOKEN 访问受限仓库
+- 读取 GGUF 模型，零拷贝 mmap 加载与推测解码（MTP/DSpark drafter）
+- 内置 OpenAI /v1/chat/completions 与 Anthropic /v1/messages 兼容 API、SSE 流式与 tool calling
+- 支持 CUDA（含 Blackwell sm_120 FP4 MMA kernel）与 Apple Silicon Metal/MLX 后端
+- 提供预编译 tarball、cargo 源码构建与 docker compose 部署三种途径
 
 ## 适用场景
 
-- 在自己 NVIDIA GPU 或 Apple Silicon 机器上本地运行 GGUF 模型
-- 用 OpenAI 或 Anthropic SDK 指向本地推理服务做开发
-- 需要带 API key 与端口绑定控制的私有推理部署
+- 在本地 NVIDIA GPU 或 Apple Silicon 上自托管运行 GGUF 模型
+- 以 OpenAI/Anthropic 兼容 API 为下游应用提供推理服务
+- 在 RTX 5090 或 Mac 上做多用户连续批处理推理
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L8: Self-hosted LLM inference engine in Rust, CUDA, and Apple Silicon Metal. Runs GGUF models with zero-copy mmap weight
-> L37: Prebuilt macOS Apple Silicon and Linux CUDA 12.9 tarballs with SHA-256 checksums live on GitHub Releases. Building 
-> L64: `loopy serve` exposes OpenAI `/v1/chat/completions`, `/v1/completions`, `/v1/models`, Anthropic `/v1/messages`, plu
+> L66: `loopy serve` exposes OpenAI `/v1/chat/completions`, `/v1/completions`, `/v1/models`, Anthropic `/v1/messages`, plu
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1e1ef9cce665` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `311bb2e0a2d8` · [字段定义](../../DATASET.md)*

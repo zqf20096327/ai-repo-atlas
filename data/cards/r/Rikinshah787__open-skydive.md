@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
 
-**macOS 开源实时计算机操作 agent，语音指挥电脑自动执行任务**
+**macOS 上的实时语音+屏幕 computer-use agent，手机亦可操控**
 
-以 Rust 编写的 macOS 实时 computer-use agent：用户语音或文字下达指令，程序读取屏幕并执行鼠标点击、键盘输入等操作，可展示每一步过程。内含三个引擎：通用 agent loop（任意聊天模型）、实验性 Live 全双工语音通话（Gemini Live / OpenAI Realtime）、本地 reflex 引擎（无模型参与、42 ms 反应）。支持本地模型（Ollama/LM Studio/vLLM）或托管 API，内置 12 个技能并支持 SKILL.md 自定义与 MCP 服务器工具；敏感步骤倒计时确认，屏幕/音频默认不落盘。需 Rust 1.85+、macOS 12.3+。
+以 Rust 编写的开源 computer-use agent：读取屏幕画面与语音输入，由模型决定并执行点击、输入等操作，可直接对计算机下指令并观看执行过程。默认走本地 Ollama 模型，也可配置 OpenAI/Anthropic/OpenRouter/vLLM 等托管模型；内置 42ms 本地反射引擎、点击校验、危险操作审批机制；提供手机浏览器页面经 Tailscale 远程操控，支持 Skills 与 MCP 工具扩展。Linux 为实验性支持。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 语音或文字指令驱动模型读取屏幕并执行鼠标键盘操作
-- reflex 本地引擎无需模型回路，毫秒级反应
-- 支持 Ollama/LM Studio/vLLM 本地模型及 OpenAI 兼容托管服务
-- 12 个内置技能与 MCP 服务器工具接入
+- 42ms 本地 reflex 引擎（无模型参与循环）
+- Skills (SKILL.md) 与 MCP server 工具扩展
+- 危险操作（发送/支付/删除）需用户 Approve
+- 默认全本地 Ollama 路径，无需 API key
 
 ## 适用场景
 
-- 口头指挥电脑完成发消息、整理文件等操作
-- 本地模型运行使屏幕数据不出本机
-- 接入 MCP 服务器扩展 agent 可用工具
-- 需要快速反应的点击类任务交给本地 reflex 引擎
+- 语音对 Mac 下指令并观看执行
+- 手机浏览器远程操控 Mac
+- 自动化桌面多步任务
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **An open-source, real-time computer-use agent for macOS, written in Rust.**
-> L4: Talk or type. It sees your screen, moves the mouse, clicks, types, talks back, and shows you what it is doing.
-> L197: |**Agent loop**|about a second per step|multi-step tasks: “reply to Sam”, “rename these files”|any chat model (vis
+> L3: **An open-source, real-time computer-use agent for macOS (Linux experimental), written in Rust. Run it from anywhere
+> L4: Talk or type. It sees your screen, clicks, types and talks back, and you can run it from your phone.
+> L50: **Run it for real.** The default setup is fully local, using Ollama:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e826aaf8ca95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7133f5e95bda` · [字段定义](../../DATASET.md)*

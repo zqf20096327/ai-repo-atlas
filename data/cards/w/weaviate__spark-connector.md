@@ -2,9 +2,9 @@
 
 ⭐ 35 · Scala · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/weaviate/spark-connector) · [官网](https://weaviate.io/developers/weaviate/tutorials/spark-connector) · 组织维护
 
-**Apache Spark 向 Weaviate 向量库写入数据的连接器**
+**向 Weaviate 向量数据库写入 Spark 数据的连接器**
 
-面向 Spark 作业的 Weaviate 连接器，提供 DataFrame 到 Weaviate 向量数据库的批量与流式写入。要求先在 Weaviate 侧手工创建 schema（连接器不自动建）。支持从 DataFrame 列提供向量与自定义文档 ID，支持 apiKey/OIDC 等认证；写模式目前仅 append，不支持 upsert。自动推断 Spark 与 Weaviate 数据类型映射，cross reference 尚不支持。以 JAR（GitHub 下载/sbt 自构建/Maven）方式集成到 spark-shell、spark-submit 或 Databricks。编译需 Java 8+ 与 Scala 2.12。
+Apache Spark 与 Weaviate 向量数据库之间的官方连接器：在 Spark 作业中把 DataFrame 以批量或流式写入 Weaviate 集合，支持自带向量列、自定义文档 ID、apiKey/OIDC 认证、代理与 TLS 配置、多租户写入及一致性级别设置。通过 Maven Central、GitHub Release 下载 JAR、sbt 自建或 Databricks 集群库方式安装。仅支持 append 写入模式，不支持 upsert；1.5.0 起要求 Spark 4.3/Scala 2.13/Java 17。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- DataFrame 批量与流式写入 Weaviate
-- 自动推断 Spark 与 Weaviate 数据类型映射
-- 支持 DataFrame 提供向量与自定义文档 ID
-- apiKey/OIDC/自定义 header 认证
+- 支持 Spark DataFrame 批量与流式写入 Weaviate
+- 可传入已计算的向量列及命名向量/多向量
+- 支持 apiKey、OIDC 多种认证与 TLS/代理配置
+- 自动推断 Weaviate DataType 到 Spark DataType 的映射
 
 ## 适用场景
 
-- Spark 管道中批量导入向量数据到 Weaviate
-- Databricks 集群上向 Weaviate 写入数据
-- 已有向量与 ID 的 DataFrame 直接写入
+- 把 Spark 处理后的数据批量导入 Weaviate 向量数据库
+- 流式写入持续同步数据到向量库
+- 在 Databricks 集群中加载数据到 Weaviate
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:数据工程/向量数据库
 
 ## 证据(README 行号)
 
 > L2: For use in Spark jobs to populate a Weaviate vector database.
-> L84: Both batch operations and streaming writes are supported.
+> L79: For authenticated clusters such as Weaviate Cloud the `apiKey` option can be used. All options, including OIDC, pro
+> L142: Currently only the append write mode is supported. We do not yet support upsert or
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `ce155311d3d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `7c4dd02013b1` · [字段定义](../../DATASET.md)*

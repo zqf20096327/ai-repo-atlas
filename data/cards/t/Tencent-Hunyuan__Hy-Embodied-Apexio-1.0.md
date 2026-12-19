@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [官网](https://tairos.tencent.com/openSourceModels/hy-embodied-apexio-1.0) · 组织维护 · 中文 README
 
-**机器人持续运行的分层具身智能架构与模型权重**
+**机器人的分层常驻感知-行动具身智能架构与模型运行时**
 
-腾讯 Robotics X 与 Hy 团队发布的具身智能系统：分层架构包含常开感知-行动层（PerAction，nano/s/m 三档 0.47B–3.26B 模型）、按需认知层（Router 分流至 Sys1/Sys2）与反射执行层，通过预测误差与任务进度动态分配算力。提供 pip 安装的运行时、模拟闭环演示脚本、Hugging Face 预训练与后训练权重，支持 OpenAI 兼容 VLM 作为 Cognition-Sys2 接入；真实模型推理需 GPU 主机，DINOv3 视觉编码器为 gated 仓库需申请访问。
+腾讯 Robotics X、福田实验室与混元团队发布的具身智能架构与代码/权重发布：PerAction 常驻层持续感知环境与机器人内部状态、执行动作并预测后果，按需 Cognition 层处理复杂任务的理解推理与规划，反射执行层处理高频本体控制；系统依据预测误差与任务进度在各层间动态分配能力。提供 nano/s/m 三个规模的 PerAction 模型（0.47B–3.26B），支持通过 Cognition-Sys2 网关接入任意 OpenAI 兼容 VLM，附无 GPU 的本地模拟闭环演示与编码 agent 操作指南。预训练权重需向 DINOv3 门控仓库申请访问。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 分层架构：常开 PerAction、按需认知（Sys1/Sys2 路由）、反射执行三层协作
-- 0.47B–3.26B 的 nano/s/m PerAction 模型家族（单步动作 7.8–28.1 ms）
-- 任意 OpenAI 兼容 VLM 或 agent harness 经 Cognition-Sys2 网关接入
-- 支持 Policy Protocol v3 服务化与 LeRobot v3 数据集读取
+- 三层架构：常驻 PerAction、按需 Cognition、反射执行，由预测误差与任务进度协调
+- nano/s/m PerAction 模型家族（0.47B–3.26B，单步动作 7.8–28.1 ms）
+- 任意 OpenAI 兼容 VLM/agent 经 Cognition-Sys2 网关接入
+- 提供无 GPU 的本地模拟闭环演示与 Cursor/Claude Code/Codex 指南
 
 ## 适用场景
 
-- 让机器人在开放环境中持续自主感知与执行操作
-- 在 RoboTwin 2.0 等仿真基准上评估双臂操作策略
-- 用自己的机器人数据对模型做后训练
-- 用自己的 VLM 或策略替换默认认知/行动组件
+- 在仿真环境中体验完整的感知-行动闭环运行时
+- 为自有机器人加载并适配预训练 PerAction 检查点
+- 通过编码 agent 按指南完成部署、后训练或评测复现
+- 用自有 VLM 替换 Cognition-Sys2 进行任务规划
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L14: For an embodied agent (an intelligent robot) to run continuously and autonomously in open environments, driven by e
-> L35: - **PerAction (always-on, ≥ 15 Hz, `PerActionCore`):** one MoT backbone with a goal-blind **Perception Expert**, a 
+> L27: - **Any Agent as Cognition-Sys2:** Any OpenAI-compatible VLM or agent harness connects through the Cognition-Sys2 g
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `07ef52e4151e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `35c725fdfbba` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/parkerluxu/Awesome-agent-cases) · [官网](https://agentcaseshare.cn/) · 个人维护 · 中文 README
 
-**面向 agent 开发者与研究者的双语 AI Agent 案例与资讯知识库**
+**双语 AI Agent 案例与资讯知识库，服务开发者与研究者**
 
-以 Markdown 目录组织的中英文 AI Agent 资源库：收录 41 篇可复现 Agent 案例（含教案、行业案例导航）、按日期归档的每日 AI 资讯摘要、按工程/行业/硬件/创意/生态五个领域组织的主题合集，以及论文与开源项目索引；内容通过公共 API 同步生成，并配套 scripts 目录做内容同步与校验。配有独立在线站点 Agent Case Share 供检索与发布，接受社区贡献，仓库采用 MIT 许可（引用的原文章则归原作者所有）。
+以 Markdown 组织的双语知识库：收录可复现 Agent 案例（目录中列出 41 个案例的 Markdown 摘要）、每日 AI 资讯摘要、按任务域组织的专题合集（工程/行业/硬件/创作/生态）以及主题、类型、日期三种索引。配套在线知识库 Agent Case Share 提供检索与分享，仓库内容通过 scripts 从公开 API 同步生成，接受社区贡献并采用 MIT 许可发布策展内容。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 41 篇可复现 Agent 案例，附难度分级与 Markdown 摘要镜像
-- 按日期归档的每日 AI 资讯摘要（daily_news/YYYY/MM/）
-- 五大领域合集（工程/行业/硬件/创意/生态）与主题/类型/时间三重索引
-- 内容经公共 API 同步生成，scripts 提供同步与校验工具
+- 41 个可复现 Agent 案例的 Markdown 摘要目录
+- 每日 AI 资讯摘要归档（daily_news 按年月组织）
+- 按工程/行业/硬件/创作/生态五类组织的专题合集
+- 主题、内容类型、日期三种索引入口
 
 ## 适用场景
 
-- 查找可复现的 AI Agent 落地案例作为参考
-- 按领域或时间线索阅读每日 Agent 资讯与论文
-- 把自己的 Agent 实践案例发布到社区知识库
+- 查找特定领域的 AI Agent 实践案例并引用复用
+- 跟踪每日 AI Agent 领域资讯
+- 按主题阅读路径系统学习 Agent 应用
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A bilingual, continuously updated knowledge base of AI agent cases, daily news, open-source projects, papers, and re
-> L13:  Content: News, cases, projects, and papers
-> L46: Published cases are synchronized as concise Markdown summaries for discovery, citation, and reuse.
+> L44: ## Reproducible Agent Cases
+> L81: Long-lived research is organized by the task domain it serves. A collection can contain cases, tutorials, projects,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `48656c7ad8df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ba2f6bfa1346` · [字段定义](../../DATASET.md)*

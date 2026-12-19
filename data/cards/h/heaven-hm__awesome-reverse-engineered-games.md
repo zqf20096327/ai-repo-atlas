@@ -2,9 +2,9 @@
 
 ⭐ 41 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/heaven-hm/awesome-reverse-engineered-games) · 个人维护
 
-**AI 辅助逆向/反编译/重建游戏的案例清单与指南**
+**AI 辅助逆向工程/反编译/重建游戏的案例清单与指南**
 
-以 awesome list 形式收录由 AI 模型与 agentic 工具驱动的游戏逆向工程、反编译与重建项目：提供 9 个游戏的摘要矩阵与详细档案，记录各项目使用的工具链（Ghidra/IDA Pro/Radare2/Claude Code 等）、方法论、平台结果与耗时，并覆盖 AI 增强反编译、MCP 集成二进制分析工具、文件格式重建、字节码还原等六个主题方向，附工具清单与逆向工程指南文档。许可为 CC0-1.0。
+面向游戏逆向工程与保存领域的策展型清单：汇总由 AI 模型与 agentic 工具驱动的逆向、反编译与重实现项目，覆盖 IGI、SkyRoads、Tomba! 等 9 个游戏的档案，每项记录所用工具、方法论与成果。内容按六大方向组织：AI 增强反编译、MCP 与 Ghidra/IDA/Radare2 集成、二进制格式重建、内存取证、字节码 VM 分析、引擎现代化，并附工具列表与逆向工程文档指南。许可为 CC0-1.0。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 个游戏的逆向/重建项目档案，含工具、方法、结果与耗时矩阵
-- 覆盖 AOT 静态重编译、反编译、引擎重实现等多种方法论
-- 列出 Ghidra、IDA Pro、Radare2、Cheat Engine 等逆向工具与 AI 编码助手
-- 附 AI 辅助逆向工程工作流指南
+- 9 个游戏的逆向/重建项目档案（工具、方法、结果、耗时）
+- 覆盖反编译、内存取证、字节码 VM、引擎现代化六大方向
+- 整理 Ghidra/IDA Pro/Radare2 等工具列表与 AI 工作流文档
+- 含 MCP 集成与可复用提示模板的工作流说明
 
 ## 适用场景
 
-- 查找某款老游戏是否已有 AI 辅助的逆向或移植项目
-- 了解用 LLM agent 做二进制逆向的工作流与工具组合
-- 调研游戏保存（game preservation）领域的 AI 应用案例
+- 查找某个老游戏是否已有反编译或重实现项目
+- 了解用 AI agent 辅助二进制逆向的工作流
+- 为游戏保存项目参考引擎现代化方法
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Awesome
 > L9: A curated list and comprehensive guide of **awesome reverse-engineered, decompiled, and rebuilt games** powered by A
+> L15: Modern game reverse engineering combines classical binary analysis (static disassembly, dynamic debugging, memory h
+> L121: - AI Reverse Engineering Guide - Introduction to reverse engineering workflows assisted by large language models.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `58e7e00bc28e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e16be7a89272` · [字段定义](../../DATASET.md)*

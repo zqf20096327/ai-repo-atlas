@@ -2,9 +2,9 @@
 
 ⭐ 35 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Chatway-app/chatway-mcp-server) · [官网](https://chatway.app/) · 组织维护
 
-**把 ChatGPT/Claude 等 AI agent 接入 Chatway 客服对话的 MCP 服务器**
+**Chatway 客服系统的 MCP 服务器：让 AI 代理管理客服会话**
 
-Chatway 客服平台的官方 MCP 服务器，通过远程 Streamable HTTP 端点（OAuth 2.1 认证，无 API key）让 AI agent 读取与管理 Chatway 收件箱：搜索/总结会话、回复客户、分配坐席、添加内部备注、搜索知识库、整理联系人。无需安装托管，所有套餐含免费版可用；部分工具（标签、自定义数据）需付费套餐。另提供一组 Agent Skills 工作流（工单分诊、回复草拟、智能路由等），经 npx 安装，并支持 webhook 与 MCP Events 两种实时事件机制。
+Chatway Live Chat 平台的官方 MCP 服务器，通过远程 HTTP 端点（OAuth 2.1 认证，无需安装、托管或管理 API key）把 AI 客户端接入 Chatway 收件箱。AI 代理可检索与汇总会话、回复客户、指派代理、添加备注、搜索知识库、管理联系人及 Help Center 文章；配合 webhooks 或 MCP Events 可在收到新消息时触发代理自动回复。所有计划（含 Free）可用，部分能力需付费计划。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Chatway 客服平台的官方 MCP 服务器，通过远程 Streamable HTTP 端�
 
 ## 能力要点
 
-- 远程 MCP 端点，OAuth 2.1 授权，无需安装或托管
-- 会话/回复/分配/联系人/知识库搜索等工具集
-- 7 个 Agent Skills 预置客服工作流，npx 安装
-- webhook 与 MCP Events 两种实时事件订阅方式
+- 远程 MCP 服务器：Streamable HTTP + OAuth 2.1，无需安装托管、无 API key
+- 支持会话检索、回复、指派、备注、知识库搜索与 Help Center 管理
+- 提供 8 个 Agent Skills 预置工作流（工单分流、AI 回复草拟、智能路由等）
+- webhooks 与 MCP Events 双通道实时事件通知
 
 ## 适用场景
 
-- 让 AI 助手代为处理和回复在线客服会话
-- 自动分诊未解决工单并推荐指派对象
-- 结合 webhook 构建 24/7 自动客服工作流
-- 用自然语言为网站安装 Chatway 组件并接入 WhatsApp/Messenger/Instagram 渠道
+- 用自然语言让 AI 助手检索、汇总并回复客户支持会话
+- webhook 触发 AI 代理自动应答新到访客消息
+- AI 分析支持对话、发现常见问题与知识库改进机会
+- 通过 AI 助手在网站上安装并验证 Chatway 聊天组件
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L13: The Chatway MCP server connects AI agents to your Chatway inbox over the
-> L24: Chatway Live Chat is an AI-powered customer support platform for live chat,
 > L30: |Server URL|`https://mcp.chatway.app/mcp`|
+> L49: 1. Using Claude or Claude Code? Connect the official Chatway connector. Using ChatGPT or Codex? Install the officia
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `090363a21a06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1064ad695df3` · [字段定义](../../DATASET.md)*

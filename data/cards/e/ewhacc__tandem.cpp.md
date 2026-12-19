@@ -2,9 +2,9 @@
 
 ⭐ 275 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ewhacc/tandem.cpp) · 个人维护
 
-**让 MoE 大模型在显存/内存装不下时本地推理的 llama.cpp fork**
+**llama.cpp fork：让远超显存与内存的 MoE 模型在单机上本地运行**
 
-基于 llama.cpp（基线 commit 0a069810e）的 fork，通过把高频专家放入 VRAM 缓存、CPU 分担部分计算、其余从 RAM 或 SSD 读取的方式，运行权重远超 GPU 与内存容量的 MoE 模型。支持 llama.cpp 所支持的任意 MoE 模型，单用户使用；附带 tandem-run.py 启动脚本（Linux+NVIDIA，标准库实现）自动生成运行参数并启动 llama-server，提供 OpenAI 兼容 API。提供 CUDA 与 ROCm/HIP 两套构建路径，README 未提供预编译安装包。
+基于 llama.cpp 0a069810e 的独立 fork，通过专家缓存机制运行超出 GPU 与 RAM 容量的 MoE 模型：高频专家驻留 VRAM 缓存，CPU 计算部分缺失专家，其余从 RAM 或 SSD 读取。支持 llama.cpp 兼容的任何 MoE 模型，面向单用户场景；提供 tandem-run.py 启动器与 tandem-server（llama-server 加默认参数），服务 OpenAI 兼容 API。需源码编译，支持 NVIDIA CUDA 与 AMD ROCm；多并发流服务场景引导改用 Tandem-vLLM。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- VRAM 专家缓存 + CPU 分担 + RAM/SSD 读取的 MoE 卸载机制
-- 内存装不下专家时按层逐层处理 prompt（layer-major，自动启用）
-- tandem-run.py 一键生成参数并启动 llama-server，OpenAI 兼容 /v1 API
-- 支持 CUDA 与 ROCm/HIP 构建，含 KL 散度质量指标与选型表
+- VRAM 专家缓存 + CPU/RAM/SSD 分层读取，运行超过显存与内存容量的 MoE 模型
+- tandem-server 读取模型文件与 GPU/RAM/核心数自动补全 llama-server 参数
+- 模型超出 RAM 时逐层处理 prompt（layer-major），每个专家约只读一次
+- 同时提供 CUDA 与 HIP/ROCm 构建，AMD 上由 tandem-server 自动命名 GPU
 
 ## 适用场景
 
-- 在消费级显卡（如 16GB 显存）上本地运行数百 GB 权重的 MoE 模型
-- 为本地 llama-server 提供 OpenAI 兼容接口做单用户推理
-- 按机器的内存/显存条件选择合适的 GGUF 量化文件
+- 在消费级显卡 + 有限内存的 PC 上本地运行 22–300+ GB 的 MoE 模型
+- 单用户本地推理，通过 OpenAI 兼容 API 调用
+- 在 RTX 5050/5060 等 8 GB 卡上运行量化 MoE 模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: tandem.cpp is a fork of llama.cpp that runs MoE models much larger than your
-> L109: `tandem-run.py` is one file (Python 3 standard library; Linux + NVIDIA only). It looks at your machine, picks the 
-> L111: foreground. When it prints `URL: http://127.0.0.1:8080/` the OpenAI-compatible API is ready at `/v1`.
+> L4: GPU, and larger than your RAM too. The most-used experts sit in a VRAM cache, the CPU computes a share of the misses
+> L62: For a big card serving many concurrent streams, use Tandem-vLLM instead.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7938ad578ad8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aac24e24215e` · [字段定义](../../DATASET.md)*

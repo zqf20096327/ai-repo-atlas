@@ -2,9 +2,9 @@
 
 ⭐ 53 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
 
-**Flutter 插件：调系统原生 AI API 实现本地推理，无需打包模型**
+**调用 iOS/Android/Windows 系统自带模型做本地 AI 推理的 Flutter 插件**
 
-为 Flutter 应用提供本地 AI 推理接口：Android 走 ML Kit GenAI（Gemini Nano）/Firebase AI Logic，iOS/macOS 走 Apple FoundationModels 与 Private Cloud Compute，Windows 走 Windows AI Foundry，Web 走 Chrome Prompt API。支持文本生成（阻塞/流式）、JSON Schema 结构化输出、工具调用与生成式 UI。模型由 OS 管理，应用不打包权重；默认策略 onDeviceOnly，云端执行需显式 opt-in。要求 Flutter 3.44+/Dart 3.12+，各平台有硬件与版本门槛。
+面向 Flutter 开发者的插件，通过各平台原生 API 访问操作系统管理的模型：Android 用 ML Kit GenAI（Gemini Nano），Apple 用 FoundationModels（可选 Private Cloud Compute），Windows 用 AI Foundry，Web 用 Chrome Prompt API。应用本身不捆绑模型权重，由系统准备模型资产。API 覆盖文本生成（阻塞/流式）、JSON Schema 约束输出、工具调用与 genUI 模块。默认执行策略为 onDeviceOnly，云回退需显式开启；Windows 端文本生成与流式标注为未在设备上验证。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 通过 iOS/Android/Windows/Web 原生 API 调用 OS 管理的模型，应用不打包权重
-- 支持流式/阻塞文本生成、JSON Schema 约束输出、工具调用与 genUI 模块
-- 双 API 表面：一次性 FlutterLocalAi 与多会话 LocalAiModel/Session（取消、token 计数、快照/压缩）
-- 执行策略显式化：默认 onDeviceOnly，云端/PCC 回退需 opt-in
+- 零捆绑模型：通过 OS 原生 API 使用系统管理的模型权重
+- 支持文本生成、流式、JSON Schema 结构化输出与工具调用
+- genUI：端侧模型生成可渲染的 typed-block UI 模块
+- 默认 onDeviceOnly，云执行（PCC/Firebase）需显式 opt-in
 
 ## 适用场景
 
-- 在 Flutter 应用中接入设备端模型做文本生成，无需分发模型文件
-- 利用 JSON Schema 约束让端侧模型输出结构化数据
-- 为混合应用在本地模型与 Firebase 云端之间做显式路由
-- 用 genUI 让端侧模型生成可渲染的 UI 模块
+- Flutter 应用中接入 iOS/Android/Windows 系统自带模型做端侧推理
+- 生成符合 JSON Schema 的结构化输出并解析
+- 在保持默认端侧执行的同时按需开启云回退策略
 
 ## 场景标签
 
- · 领域:移动/跨平台开发工具
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: A Flutter API for zero-bundled-model AI: Android Gemini Nano/Firebase AI Logic,
 > L17: **This package uses OS-managed models through native APIs, with no app-bundled model checkpoint.**
-> L66: ## Two APIs
+> L155: flutter pub add flutter_local_ai
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3202c257fcef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `be79cd30691c` · [字段定义](../../DATASET.md)*

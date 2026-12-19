@@ -2,9 +2,9 @@
 
 ⭐ 38 · HCL · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langfuse/langfuse-terraform-azure) · 组织维护
 
-**在 Azure 上一键部署 Langfuse 可观测平台的 Terraform 模块**
+**给 Azure 用户提供在 Azure 上一键部署 Langfuse 的 Terraform 模块**
 
-面向需要自托管 Langfuse 的团队：以 Terraform 模块形式在 Azure 上创建完整部署栈，包括 AKS 集群、PostgreSQL Flexible Server、Azure Managed Redis、存储账户、Key Vault、DNS 区域与应用网关（含 WAF 与 SSL 终结）。默认通过 Helm chart v2 部署 Langfuse v4 及 ClickHouse operator；支持外部 ClickHouse、可启用的 AI Gateway Ingress（SSE 流式转发、620s 超时）、可选 DDoS 防护与 LLM API 凭据加密密钥。要求两阶段 apply（先建 AKS 集群），并提供 0.4.x→1.x 升级说明。
+该仓库是一个 Terraform 模块，用于在 Azure 上部署开源 LLM 可观测平台 Langfuse。模块创建 AKS 集群、PostgreSQL Flexible Server、Azure Managed Redis、存储账户、DNS 区域、Key Vault 与 Application Gateway（含 WAF 与 SSL 终止）等资源，并通过 Langfuse Helm chart v2 安装应用，ClickHouse 由官方 Kubernetes operator 部署，支持外接 ClickHouse、可选启用 Langfuse AI Gateway、自定义 TLS 证书与 Langfuse 版本固定。要求执行 terraform apply 的身份具备角色分配写权限，部署需两阶段 apply。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Terraform 模块创建含 AKS/PostgreSQL/Redis/存储/应用网关的完整 Langfuse 栈
-- 可选启用 Langfuse AI Gateway Ingress，关闭响应缓冲以支持 SSE 流式转发
-- 支持 in-cluster ClickHouse（operator 部署）或外部 ClickHouse
-- 默认自签名证书入 Key Vault，支持自带 PKCS#12 证书
+- 创建完整 Langfuse 栈：AKS、PostgreSQL、Managed Redis、存储、DNS、Key Vault、Application Gateway
+- 通过 Helm chart v2 部署 Langfuse v4，app_version 显式固定版本
+- 可选启用 Langfuse AI Gateway（网关域名、TLS、SSE 流式转发不缓冲）
+- 支持外接 ClickHouse（如 ClickHouse Cloud）与自备 TLS 证书
 
 ## 适用场景
 
-- 在 Azure 上生产环境自托管 Langfuse 可观测平台
-- 需要 WAF、私有端点与高可用数据库的企业部署
-- 为 Langfuse 配套部署 AI 网关并对接托管 Redis
+- 在 Azure 上用托管服务自托管 Langfuse 可观测平台
+- 为团队的生产环境部署带 WAF 与高可用配置的 Langfuse 栈
+- 在已有 ClickHouse 的环境中接入 Langfuse 部署
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
-> L8: ## Usage
-> L145: - Azure Kubernetes Service (AKS) cluster with:
+> L82: The module deploys the Langfuse Helm chart v2 (`langfuse_helm_chart_version`), which ships Langfuse v4. The Langfus
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `a984d4a43e4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bf2a07b850d4` · [字段定义](../../DATASET.md)*

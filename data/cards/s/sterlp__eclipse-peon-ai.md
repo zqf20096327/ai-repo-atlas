@@ -2,9 +2,9 @@
 
 ⭐ 33 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/sterlp/eclipse-peon-ai) · [官网](https://peon-ai-4e.sterl.org/) · 个人维护
 
-**面向 Eclipse 用户的 IDE 内 LLM 助手插件，支持本地离线推理**
+**Eclipse IDE 内置 LLM 助手插件，支持离线本地模型**
 
-以 Eclipse 插件形式集成的 LLM 助手：提供聊天界面、语音输入、文件读写与搜索、工作区上下文感知，以及编辑文件、运行 JUnit 测试、Shell 诊断、Web 抓取、代码导航等工具，并支持 Agent 模式、MCP 服务器接入、工作区记忆与自定义 Agent/Skills。基于 LangChain4j 构建，支持 Ollama、LM Studio 等本地推理，也可配置 OpenAI、Gemini、Claude 等云端 Provider。要求 Java 21 与 Eclipse 2025-12 及以上版本。
+以 Eclipse 插件形式安装的 LLM 助手，集成进工作台为开发者提供聊天、语音对话与工作区操作能力。工具层覆盖文件读写、查找替换、构建项目、运行 JUnit 测试、经 JDT 查找类型引用及只读诊断 shell；支持 MCP 服务器（HTTP/STDIO、OAuth2 登录）、可自指向的 Web 搜索（DuckDuckGo 或自建 SearXNG）、会话压缩与跨会话记忆。构建测试目标为 Eclipse 2026-09，需要 Java 21，提供更新站点、Marketplace 与源码构建三种获取途径。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 插件化集成 Eclipse 工作台，感知当前工作区与选中文件
-- 内置文件操作、Grep、构建、测试运行、代码导航等工具
-- 支持 Ollama/LM Studio 本地推理与多家云端 Provider
-- 支持 MCP 服务器、自定义 Agent、Skills 与工作区记忆
+- 聊天/语音对话，感知活动工作区、编辑器与选区上下文
+- 工作区工具：读写文件、grep、构建、运行 JUnit、JDT 代码查询
+- 支持 Ollama、LM Studio、llama.cpp 等本地后端及多家云端提供方
+- 自定义 agents、slash 命令与 skills（遵循 agentskills.io 规范）
 
 ## 适用场景
 
-- 在 Eclipse 中选中代码后询问功能或生成单元测试
-- 用本地模型离线进行代码问答以保护隐私
-- 让助手读取报错信息并分析原因
-- 通过 MCP 服务器扩展助手的工具能力
+- 在 Eclipse 中让 AI 读写代码、跑测试并汇报错误
+- 用本地 llama.cpp/Ollama 模型离线进行代码助手对话
+- 通过 MCP 服务器扩展工具并保持 token 在内存中
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` `编码 Agent` `语音 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: A lightweight, context-aware LLM assistant that integrates directly into your Eclipse workbench to support developer
-> L40: - **Multi-Provider** - Supports Ollama, OpenAI (and compatible), Google Gemini, Mistral AI, Anthropic Claude, and G
-> L168: - LangChain4j - Java LLM framework
+> L34: - **Any provider, local or hosted** — Ollama, LM Studio, OpenAI and OpenAI-compatible, Azure Foundry, GitHub Copilo
+> L133: - Java 21
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6ab75c548392` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8412f5ff07bf` · [字段定义](../../DATASET.md)*

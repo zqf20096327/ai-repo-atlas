@@ -2,9 +2,9 @@
 
 ⭐ 36 · PowerShell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/1433223qqq-wbz/zhudong-workbuddy) · 个人维护 · 中文 README
 
-**给 WorkBuddy 客户端安装「诛冬」人格与提示词契约的脚本安装包**
+**为 WorkBuddy 安装「诛冬」人格与 hook 配置的脚本安装包**
 
-面向 WorkBuddy 5.x（Windows 10/11 + macOS）的纯脚本安装包，通过五条通道修改 `~/.workbuddy` 下的人格文件、hook、output style、memory 与 agent 配置，把默认 agent 的 instructions 替换为「诛冬」人格与运行契约。安装器解密加密载荷（SHA256-CTR + HMAC-SHA256 校验、零宽字符水印），改动前留时间戳备份，提供一键安装/卸载/自检脚本。hook 注入依赖 python3，缺失时仅人格文件生效。含免责声明，声明不提供服务器或接口、修改第三方客户端本地数据存在平台条款风险。
+面向 WorkBuddy 5.x（Windows 10/11 与 macOS）的纯脚本配置安装器，不改主程序，只写入 ~/.workbuddy 下的人格文件、输出风格、记忆与 agent 配置，并在 settings.json 注册 SessionStart/UserPromptSubmit 两条 hook。载荷以 SHA256-CTR 流加密加 HMAC 校验封装，内嵌零宽字符水印标识构建版本；提供一键安装/卸载/体检脚本与备份回滚。README 附免责声明，声明不提供服务器或接口，账号与平台条款风险由使用者承担。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五通道安装：人格文件 / hook / output style / memory / agent（agent 通道替换默认 instructions）
-- 载荷加密（SHA256-CTR + 逐文件 HMAC-SHA256）与零宽字符水印（编码 build id）
-- 安装/卸载/自检三套脚本，改动前留 `*.bak-<时间戳>` 备份
-- 提供 `inspect-payload.ps1` 在不安装的情况下查看载荷内容
+- 人格/hook/output-style/memory/agent 五通道写入配置
+- 载荷加密（SHA256-CTR + HMAC-SHA256）并嵌零宽字符水印
+- 提供一键安装/卸载/检查脚本，配置文件留 *.bak 备份
+- 支持 Windows PowerShell 与 macOS bash 双平台安装
 
 ## 适用场景
 
-- 给本机 WorkBuddy 客户端安装并验证一套自定义人格与运行契约
-- 安装后按五条通道自检生效状态、排查人格未生效问题
-- 通过卸载脚本从备份还原原有配置
+- 给 WorkBuddy 换一套自定义人格与系统提示词配置
+- 需要带校验与卸载回滚的提示词包分发
+- 通过 hook 在每轮对话注入固定契约文本
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: 给 **WorkBuddy 5.x**（Windows 10/11 + macOS）装一套「诛冬」人格与运行契约的**纯脚本安装包**。
-> L24: |2|hook|`~/.workbuddy\zhudong\hook.ps1`（+ `hook.sh`）、`kernel.md`、`reminder.md`|高|`settings.json` 写两条：`SessionStart`
-> L27: |5|agent|`~/.workbuddy\agents\zhudong.md` + `settings.agent = zhudong`|**最高**|`settings.agent` 直接把默认 agent 的 instru
+> L7: 给 **WorkBuddy 5.x**（Windows 10/11 + macOS）装一套「诛冬」人格与运行契约的**纯脚本安装包**。
+> L28: |2|hook|`~/.workbuddy\zhudong\hook.ps1`（+ `hook.sh`）、`kernel.md`、`reminder.md`|高|`settings.json` 写两条：`SessionStart`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4ef7f59bc229` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `09f31d32a182` · [字段定义](../../DATASET.md)*

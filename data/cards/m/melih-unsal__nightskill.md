@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://melih-unsal.github.io/nightskill/) · 个人维护
 
-**让 agent 隔夜学会任意桌面/网页应用，生成 MCP 工具**
+**让 agent 一次学会任意桌面/网页应用并生成 MCP 工具**
 
-nightskill 是一个开源 agent 工具：指向无 API 的 Web 或桌面应用（Linux/Windows/macOS）后，多个探索 agent 在沙箱中通过无障碍树（必要时视觉兜底）遍历应用界面，将学到的操作生成 MCP server 与 Agent Skills，每个工具须在应用新副本上通过测试才发布。运行有 USD 预算控制，支持登录/2FA 会话复用与 CAPTCHA 处理。以 PyPI 包与 Docker Compose 控制室两种方式提供，Claude Code、Codex、Gemini CLI 等 MCP 客户端可直接调用生成的工具。
+nightskill 通过各操作系统的无障碍 API（视觉作回退）在沙箱中探索一次应用，把发现的操作路径转成经过测试的 MCP 服务器与 SKILL.md 技能文件，供 Claude Code、Codex、Gemini CLI 等 MCP 客户端以单次工具调用使用。工具在应用全新副本上测试通过两次才发布；危险操作等待用户 approve；支持 heal 自动修复、record 示范教学、QA 模式和技能 hub 分享。需 Python 3.12；桌面应用在 Linux 上需 Docker 或 xvfb 等系统包；模型可用 Anthropic/OpenAI/Gemini 或经 Ollama/vLLM 本地运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ nightskill 是一个开源 agent 工具：指向无 API 的 Web 或桌面应用�
 
 ## 能力要点
 
-- 通过无障碍 API 探索应用，视觉仅作兜底且每次调用有日志
-- 生成 MCP server 与 Agent Skills，工具在应用新副本上测试后才交付
-- 支持 Anthropic/OpenAI/Gemini 及 Ollama、vLLM 本地模型，按角色回退
-- 危险按钮标记不点击，运行预算默认 $0.50 可暂停/续跑
+- 探索一次应用即生成 MCP 服务器与 Agent Skills，工具经真实副本双重测试后才发布
+- 读无障碍树而非截图，13 个应用中 11 个学习成本低于 $0.40
+- record 示范教学、heal 夜间修复、QA 模式输出 JUnit 报告
+- 内置技能 hub：已学习应用可直接安装，支持社区分享与 SHA-256 校验
 
 ## 适用场景
 
-- 为无 API 的内部后台或老式 ERP 生成可被 coding agent 调用的工具
-- 让 Claude Code 等 MCP 客户端以工具调用操作桌面应用
-- 复用保存的登录与 2FA 会话批量探索内网应用
+- 让编码 agent 用一条工具调用操作无 API 的内部后台或桌面程序
+- 应用界面变更后夜间自动检测并修复失效工具
+- 录制一次浏览器操作，把它固化为可复用的测试工具
+- 为常用 Web 应用生成带测试的 MCP 工具集并与团队分享
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ nightskill 是一个开源 agent 工具：指向无 API 的 Web 或桌面应用�
 
 ## 证据(README 行号)
 
-> L17: nightskill learns an app once and gives your coding agent tools for it. Point it at a web app, or a desktop app on
-> L18: Linux, Windows or macOS. A few agents explore the app in a sandbox, and nightskill turns what they learned into an
-> L195: Each role asks for a model as `PROVIDER.TIER`: Anthropic, OpenAI, Gemini, or local models through Ollama or vLLM. 
+> L13:  Turn any app, even one with no API, into tested MCP tools your coding agent can call.
+> L28: nightskill explores a web or desktop app once, in a sandbox, and writes an MCP server and Agent Skills for it.
+> L29: Every tool is tested on a fresh copy of the app before it ships. Claude Code, Codex, Gemini CLI or any MCP client
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1c74647e9a63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9408fd18fff2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · 推送 2026-12-17 · [GitHub](https://github.com/hcchengithub/peforth) · [官网](https://hcchengithub.github.io/peforth/) · 个人维护
 
-**AI 驱动的 Forth 编程环境：用对话生成并运行 Forth 代码**
+**AI 优先的 Forth 编程环境：对话生成 Forth 代码并在 REPL 执行**
 
-由 Python 承载的 Forth REPL 环境，v2 转为纯 Forth 驱动架构：无外部依赖的微内核 projectk.py、9 行引导 main.py、双模式 REPL（chat> 对话模式与 > Forth 模式）。内置 AI 助手，对话答案流式输出到终端，Forth 代码执行委托给专用词；词级安全机制通过 safe=True 注解控制，仅不安全词触发交互式审批。提供 SQLite 诊断事件追踪、实时监控命令与 5 分钟无进展看门狗告警。需 Python 3.10+、Git，AI 功能需 OpenAI 兼容 API key（可选）。
+由 Python 承载的 Forth 编程环境，v2 转为纯 Forth 驱动架构：9 行引导脚本 main.py、零依赖微内核 projectk.py（仅 2 个种子词）、带 chat> 与 > 双模式切换的 Forth REPL。AI 部分内置对话助手，回答流式输出到终端，Forth 代码执行委托给 peforth_run_forth；词级安全机制按 safe=True 标注词表，不安全词触发交互式审批流程；SQLite 记录诊断事件并配终端实时监控与 watchdog 监督。支持 Ubuntu/WSL 与 Windows 独立运行时，AI 聊天需可选的 OpenAI 兼容 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- chat> 对话模式与 > Forth 模式双模式 REPL，Forth 模式内可用 ai: 直接提问
-- 词级安全：仅带 unsafe 注解的词触发交互式审批流程
-- providers.yaml 多提供商配置，可用 /provider 命令动态切换
-- SQLite 诊断库 + 终端实时事件监控 + 看门狗超时告警
+- chat> 与 > 双模式 REPL，Forth 模式下可用 ai:/aside: 直接向 AI 提问
+- 词级安全：带 safe=True 标注的词表，不安全词触发交互审批流程
+- SQLite 诊断事件追踪，配套终端 emoji 实时监控与 5 分钟无进展的 watchdog 提醒
+- providers.yaml 多供应商配置，可用 /model 命令动态切换模型
 
 ## 适用场景
 
-- 用自然语言让 AI 生成 Forth 代码并在同一会话中执行
-- 交互式学习/实验 Forth 编程
-- 需要审批流与事件日志的 AI 辅助编程环境
+- 用自然语言让 AI 生成 Forth 代码并在同一 REPL 中运行
+- 在受管控的企业网络中配置多个 OpenAI 兼容模型供应商
+- 通过诊断监控观察 AI 会话的 HTTP/SSE/工具调用事件流
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **peforth is an AI-first Forth programming environment hosted by Python.**
-> L10: - **Forth-Level REPL (`repl.f`)**: Multiline interactive input accumulation and dual-mode switching (`chat>` and `>
 > L12: - **Integrated AI Assistant**: Conversational answers stream directly to the terminal; Forth code execution is dele
+> L30: - An OpenAI-compatible API key (optional; only needed for AI chat and pair programming)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b54f18762a37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3144a988aee5` · [字段定义](../../DATASET.md)*

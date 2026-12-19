@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/chohra-med/expo_boilerplate) · [官网](https://aimobilelauncher.com) · 个人维护
 
-**AI 优先的 React Native + Expo 应用脚手架（Lite 版）**
+**面向 React Native 开发者的 AI-first Expo 应用样板工程**
 
-由个人开发者开源的移动应用启动模板：feature-first 目录结构、TypeScript strict、认证、i18n、明暗主题、Redux Toolkit/RTK Query、Firebase 分析与 Crashlytics、RevenueCat 付费墙。内置 CLAUDE.md、AGENTS.md 与 Claude Code 可执行技能 /mobilelauncher，使 Claude Code、Cursor、Antigravity 等编码工具按项目规范生成 feature/screen/component 等代码。可配置 Wire AI 后端驱动的 onboarding，未配置密钥时回退到内置静态问卷。完整版为闭源商业产品。
+开源的 React Native + Expo（SDK 58、New Architecture）项目模板：内置登录认证、引导流程、i18n（英/法）、明暗主题、Redux Toolkit/RTK Query、安全存储、Firebase Analytics 与 Crashlytics、RevenueCat 付费墙等功能模块，按业务功能而非技术分层组织代码。核心差异化是附带 CLAUDE.md、AGENTS.md、Cursor rules 与一个 Claude Code skill，使 AI 编码工具从首次会话起按本仓库约定生成代码。定位为商业产品 AI Mobile Launcher 的精简版。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 CLAUDE.md/AGENTS.md 分层 AI 规则系统，跨工具共享同一规范来源
-- Claude Code 技能 /mobilelauncher 可生成 feature、screen、component、hook、schema 脚手架
-- 预置认证、RTK Query、MMKV、Firebase、RevenueCat 付费墙等生产级配置
-- 六个环境密钥全部可选，未设置时应用仍可启动并降级运行
+- 附带 CLAUDE.md/AGENTS.md/Cursor rules 的分层 AI 规则体系
+- Claude Code skill /mobilelauncher 可脚手架生成 feature/screen/component/hook/schema
+- Feature-first 架构，预置认证、i18n、主题、状态管理与 Firebase 统计
+- 提供 Replit 导入路径与 Expo SDK 55→58 升级记录
 
 ## 适用场景
 
-- 以 React Native + Expo 快速启动一个结构规范的生产级应用项目
-- 让 Claude Code/Cursor 等 AI 编码工具按既有架构约定生成一致代码
-- 在 Replit 容器中进行编辑、类型检查与测试循环
+- 用 Expo 快速启动一个带认证与付费墙的移动应用项目
+- 让 Claude Code/Cursor 按统一架构约定为团队生成代码
+- 作为学习 feature-first React Native 工程结构的参考模板
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:移动开发/开发模板
 
 ## 证据(README 行号)
 
+> L7: Feature-first architecture, TypeScript strict, auth, i18n, theming, Redux Toolkit, and Expo SDK 58 with the New Arch
 > L30: 3. **AI-native by design.** Includes `CLAUDE.md` and `AGENTS.md` so Claude Code, Cursor, and Antigravity understand
-> L36: - **AI activation by default**: Wire AI finds what makes your users stay, and once a key is configured the onboardi
+> L48: - **AI Context Files** — `CLAUDE.md` and `AGENTS.md` for AI coding tools
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `457a81626e1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9190d3393275` · [字段定义](../../DATASET.md)*

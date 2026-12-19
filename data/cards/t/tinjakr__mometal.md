@@ -2,9 +2,9 @@
 
 ⭐ 42 · Objective-C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tinjakr/mometal) · 个人维护
 
-**面向 Apple Silicon 的本地 LLM 推理引擎，ANE+GPU 协同**
+**面向 Apple Silicon 的零依赖本地 LLM 推理引擎**
 
-用 C++20/Objective-C++/Metal 编写的零运行时依赖推理引擎，针对 Apple Silicon（M1–M5）：prompt prefill 跑在 Apple Neural Engine 上，decode 用加载时生成的 Metal GPU 内核，结合 DFlash 2 无损投机解码与 paged Radix KV 前缀缓存。单个原生二进制同时提供 OpenAI 与 Anthropic 兼容的 HTTP API，冷启动 <0.8s。需要 macOS 15+ 与 Xcode 命令行工具，从源码构建；支持 Qwen4-35B-A3B、Qwen3.8 等 MLX 4-bit 检查点。
+用 C++20/Objective-C++/Metal 编写的本地推理引擎，面向 Apple Silicon：GPU 运行离线编译的 Metal 着色器，CoreML 将部分 MLP 通道卸载到神经网络引擎做 prompt prefill，权重在 ANE 与 GPU 间共享；支持推测解码、Radix KV 前缀缓存、20 种量化格式，读取 GGUF 与 safetensors 权重。内置 HuggingFace 下载器与 OpenAI/Anthropic 兼容 HTTP 服务器，附菜单栏助手应用 Lasta。限制：仅支持 macOS 15+ on Apple Silicon，需 Xcode Metal 离线工具链与 CMake 从源码编译。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- ANE prefill 与 Metal GPU decode 异构执行，权重单副本共享
-- Block-8 DFlash 2 无损投机解码与 DynHorizon 动态验证
-- 单二进制提供 OpenAI 与 Anthropic 兼容 API，含流式 reasoning_content、tool calls、vision
-- 零运行时依赖：无 Python、无 MLX、无外部 JSON/HTTP 库
+- ANE 与 GPU 共享同一份权重做异构 prefill（CoreML, SIP-safe）
+- 推测解码：DFlash 2 + Wide-DAG + M=8 Adaptive BTV Tree
+- 零运行时依赖：不依赖 Python/MLX/外部 JSON 与 HTTP 库
+- OpenAI 与 Anthropic 兼容的 HTTP 服务器及多模型 router
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行 Qwen 系列模型并对外提供 API
-- 配合 Open WebUI 搭建本地聊天界面
-- 对吞吐有要求的本地代码补全与文本生成场景
+- 在 Mac 上本地运行 Qwen/Llama 等开源模型并兼容 OpenAI API 的客户端
+- 利用神经网络引擎加速 prompt 处理
+- 通过菜单栏应用做本地视觉、语音与字幕翻译
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: A zero-dependency C++20, Objective-C++, Metal, and Apple Neural Engine (ANE) inference engine for Apple Silicon.
-> L10: `mometal` pairs **Apple Neural Engine prompt prefill** with **load-time-generated Metal GPU decode kernels**, **los
+> L10: `mometal` pairs a universal multi-quant block execution engine (`BlockGraphModel`) with offline-compiled Metal GPU 
+> L21: - **OpenAI & Anthropic HTTP server:** `/v1/chat/completions`, `/v1/completions`, `/v1/responses`, `/v1/models`, `/v
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8b3fd3ad7626` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8f5595565d31` · [字段定义](../../DATASET.md)*

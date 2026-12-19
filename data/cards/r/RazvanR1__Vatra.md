@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/RazvanR1/Vatra) · [官网](https://razvanr1.github.io/Vatra/) · 个人维护
 
-**Home Assistant 本地附加组件：学习居家习惯、发现异常、语音对话**
+**Home Assistant 本地大脑：学习习惯、发现异常、语音 Jarvis**
 
-以 Home Assistant add-on 形式运行的本地家庭自动化大脑：从人的操作（而非已有自动化）中挖掘时间型与序列型习惯，先在历史数据上回测再提议生成原生 HA 自动化（可撤销）；按小时基线检测异常状态；提供审批通知、守卫（失联设备/低电量）、度假模式、周报、死设备清理与电费核算。核心学习与检测不依赖 AI；AI agents 与 Jarvis 对话为可选功能，通过 Ollama 或任意 OpenAI 兼容服务器接入，默认仅产出观察结果，涉及设备的操作必须经审批，并设有不可绕过的安全栏。
+以 Home Assistant add-on 形式运行的家庭自动化辅助组件：从人的行为中挖掘时间型与序列型习惯并在历史数据上回测，经用户批准后生成原生 HA 自动化；按小时基线检测异常状态、清理失效设备、提供设备用电成本统计与周报。习惯与基线学习不依赖 AI；可选接入本地 Ollama 或 OpenAI 兼容服务器驱动领域 Agent 与 Jarvis 对话/语音，所有设备操作经审批与安全护栏。支持 5 种语言，数据存于本地 SQLite。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 习惯挖掘先在历史数据回测，批准后生成可读可撤销的原生 HA 自动化
-- 无需设备清单或阈值，按小时基线自动检测异常（静默传感器、频繁翻转、门窗久开等）
-- 可选本地 AI agents（气候/能源/安全/服务器）与 Jarvis 语音对话，经 Assist 集成
-- 锁/报警/阀门等重要设备强制审批，Shell 命令与 Supervisor 调用被直接阻断
+- 习惯挖掘 + 历史回测，批准后生成可编辑、可撤销的原生 HA 自动化
+- 按小时基线的异常检测，无需设备清单或阈值配置
+- 锁/警报/阀门等重要设备强制审批，Shell 与 Supervisor 调用被阻断
+- 通过 HA Assist 实现语音对话（手机/手表/语音卫星）
 
 ## 适用场景
 
-- 让家庭自动化从我的日常作息中自动生成并逐条审批
-- 在本地检测家中传感器异常和失联设备
-- 通过语音向家里的管家提问或下达指令
-- 统计各设备在账单周期内的真实电费/燃气费
+- 让家庭自动化从日常习惯中自动生成并逐条审批
+- 接收异常状态、设备掉线、电池低电量的分组提醒
+- 通过语音向家里问话或下达经安全护栏的指令
+- 清理长期无数据的僵尸设备实体
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`工作流自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15: Everything runs on your hardware. The AI part (Ollama) is optional and only used when it adds value.
-> L69: - Home Assistant **OS** or **Supervised** (it is an add-on / app).
-> L73:  (tested with `qwen3.5:9b` on a 12 GB GPU). Without it, everything except the agents and Jarvis still works.
+> L14: **Vatra** (Romanian for *hearth* – the heart of the home) **is a local brain for your home.** It watches what happe
+> L17: Everything runs on your hardware. The AI part (Ollama) is optional and only used when it adds value.
+> L33: |🤖 **Local AI agents** (optional)|Climate, Energy, Security and Server/homelab agents analyse the house every few h
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `89d6bfaf77d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `cdd8e950abd9` · [字段定义](../../DATASET.md)*

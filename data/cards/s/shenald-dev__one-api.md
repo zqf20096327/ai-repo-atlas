@@ -2,16 +2,16 @@
 
 ⭐ 36 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/shenald-dev/one-api) · [官网](https://shenald-portfolio.vercel.app) · 个人维护
 
-**统一 20+ LLM 提供商的 OpenAI 兼容边缘 API 网关**
+**面向开发者的多上游 LLM 网关：统一 OpenAI 兼容 API**
 
-Node.js/TypeScript（Hono）实现的单一部署单元 LLM 网关：将 OpenAI、Anthropic、Google Gemini、Azure OpenAI、DeepSeek、Groq、Together AI、Mistral 及 Ollama/LM Studio 本地推理等 20+ 提供商统一到单个 OpenAI 兼容端点，客户端仅需替换 baseURL 即可复用现有 SDK。支持 SSE 流式转发、响应压缩、环境变量配置路由，无需数据库。面向不想为各模型差异重写集成代码的开发者，可通过 npm 源码运行或 Docker 部署。
+单二进制/边缘部署的 LLM 网关与分布式 Agent 运行时：将 20+ 上游（OpenAI、Anthropic、Gemini、DeepSeek、Groq、Ollama 等）聚合到一个 OpenAI 兼容端点，提供自适应 bandit 路由、SimHash LSH 语义缓存、虚拟密钥（模型白名单、限流、USD 预算）、流式 DLP 脱敏、MCP 与 A2A 协议支持、链路录制与 OpenTelemetry 导出。零强制密钥即可启动，含本地 fallback。通过 npx、npm 脚本或 docker 运行，License 为 GPLv3。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,27 @@ Node.js/TypeScript（Hono）实现的单一部署单元 LLM 网关：将 OpenAI�
 
 ## 能力要点
 
-- 20+ LLM 提供商统一为 OpenAI 兼容的 /v1/chat/completions 端点
-- 单一部署单元，无数据库、配置即全部状态
-- 原生 SSE 流式转发与自动响应压缩
-- 提供 Docker 镜像与 npm 两种运行方式
+- 单一 OpenAI 兼容端点接入 OpenAI/Anthropic/Gemini/DeepSeek/Groq/Ollama 等上游
+- 自适应 bandit 路由（fast/smart/reasoning 分层）与 TTFT 触发的 hedge 备援请求
+- SimHash LSH 两级缓存、虚拟密钥限流与 USD 预算、流式 SSE 秘密脱敏
+- MCP 2025-11-25（stdio 与 Streamable HTTP）与 Agent2Agent (A2A) 协议支持
 
 ## 适用场景
 
-- 开发中切换模型时避免重写 SDK 集成代码
-- 在现有 openai-node/LangChain 代码中只改 baseURL 接入多家模型
-- 将 OpenAI/Anthropic/本地推理统一到一个生产端点
+- 用一套 OpenAI SDK 调用多家模型供应商并按 fastest/cheapest 等策略路由
+- 为团队分发带模型白名单与用量预算的虚拟 API 密钥
+- 在流式响应中对密钥/PII 做脱敏并记录可回放的请求 trace
+- 把网关作为 MCP 服务器接入 Claude Desktop 或 Cursor
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: A dead-simple, single-binary gateway that turns **dozens of LLM providers** into one clean, standard OpenAI-compati
-> L26: - **100% OpenAI-Compatible**: Your existing code, libraries, and SDKs (like `openai-node` or `langchain`) work comp
+> L4:  Zero-bloat Edge LLM Gateway &amp; Distributed Agent Runtime
+> L5:  Route OpenAI, Anthropic, Gemini, DeepSeek, Groq, Mistral, xAI, Perplexity, Together, and Ollama behind one OpenAI-c
+> L174: |`/v1/chat/completions`|`POST`|OpenAI-compatible completions, SSE, `tools`, `response_format`, routing & hedging|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `1860993f850c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c7323a6b85c5` · [字段定义](../../DATASET.md)*

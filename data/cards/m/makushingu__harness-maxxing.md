@@ -2,9 +2,9 @@
 
 ⭐ 445 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 组织维护
 
-**自托管的 Claude Code 等编码 Agent 控制台：会话、记忆、定时任务**
+**自托管的 Claude Code Web 控制室：持久会话、记忆与定时任务**
 
-部署在自己服务器上的 Web 控制台，管理多个编码 Agent（默认 Claude Code，另支持 Codex、OpenCode 等引擎）的持久会话：按项目/主题组织对话、自动加载 CLAUDE.md 与 memory.md、定时任务、webhook、Telegram 网关与本地 Whisper 语音转写。用官方 CLI 配用户自己的订阅或 API key，凭据留在服务器。需 2 vCPU/4 GB RAM 的 VPS 与 Claude 订阅，AGPL-3.0 许可，一条 curl 脚本安装。
+部署在自有服务器上的 Web 控制台，为 Claude Code 等编码代理提供持久会话管理：按项目和主题组织多个会话，附带分级记忆文件（CLAUDE.md/memory.md）、定时任务、带预算的 Agent 角色、Telegram 网关与服务器端语音转写。通过 curl 一条命令安装，支持 Ubuntu/Debian/Fedora/Arch、macOS 与 WSL2。运行官方 Claude Code CLI，需用户自有 Claude 订阅或 Anthropic API key；默认以完全权限运行会话，文档建议使用专用服务器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多引擎接入：Claude Code 默认，另接 Codex/OpenCode/Kimi Code 等，带能力矩阵与限额自动切换
-- 按项目/主题的持久会话与自动维护的记忆文件（CLAUDE.md + memory.md）
-- 内置 Telegram 网关、本地 Whisper 语音转写、定时任务与 webhook 通知流
-- 可编排 Agent 角色（预算、触发器、审批）与 2-6 个 Agent 的群组对话
+- 项目→主题→持久会话的会话管理，含消息队列与计划模式
+- CLAUDE.md + memory.md 三级记忆，随附 skills 自动维护
+- 定时任务、webhook、Agent 角色与每日预算，可经 Telegram 审批
+- 多引擎适配：Claude Code/Codex/OpenCode 等，附能力矩阵
 
 ## 适用场景
 
-- 在服务器上长期运行 Claude Code 会话，手机/Telegram 随时接续
-- 为不同项目配置带记忆和预算的常驻 Agent 角色
-- 用定时任务和 webhook 让 Agent 在无人值守时自动干活
-- 把多台服务器的站点/数据库/域名纳入同一管理界面
+- 在服务器上长期运行 Claude Code，手机或 Telegram 接续会话
+- 给 Agent 配置定时任务与 webhook 自动化流程
+- 用服务器端 Whisper 私有转写语音消息
 
 ## 场景标签
 
-`编码 Agent` `语音识别` · 领域:编码与开发
+`编码 Agent` `语音识别` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: **A self-hosted control room for your AI agents** (Claude Code, Codex, OpenCode, Maxxing Code...). Many persistent
+> L42: - **Your server, your account.** It runs the official Claude Code CLI with your own Claude subscription or API key;
 > L104: - **Engines** - one coding agent runs the whole of Harness: Claude Code by default, Maxxing Code (beta), Codex, Op
-> L106:  does, what it cannot do is greyed and refused with the reason; Harness runs each engine as it is and declares wha
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c5dd8e5fbb8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6ca4d526e8e8` · [字段定义](../../DATASET.md)*

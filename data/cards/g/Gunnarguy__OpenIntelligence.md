@@ -2,9 +2,9 @@
 
 ⭐ 36 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Gunnarguy/OpenIntelligence) · [官网](https://apps.apple.com/app/apple-store/id6756559175?pt=127101782&ct=GitHub_Repo&mt=8) · 个人维护
 
-**本地优先的 Apple 平台文档问答应用：引用溯源、离线运行**
+**iOS/macOS 本地文档问答应用，答案附带出处引用**
 
-面向 iPhone/iPad/Mac 的文档智能应用：导入 PDF、Office 文件、代码、图片、音视频后建立本地可搜索索引，以带页码引用的方式回答问题。检索采用向量+BM25 混合搜索、RRF 融合、交叉编码器重排与 MMR 多样化，回答前经过验证门核查是否基于检索文本。摄取、索引、检索、验证全程本地执行，无账号与第三方 AI 服务；iOS/macOS 27+ 可选允许 Apple Private Cloud Compute 撰写最终答案，并显示实际执行位置徽章。限制：Pages/Numbers/Keynote 不可直接读取需先导出；Standard 模式实测 QASPER 精确匹配率 0.410，Deep Think/Maximum 尚无测得分数。
+面向 iPhone、iPad 与 Mac 的文档智能应用：导入 PDF、Office 文件、扫描件、录音或纯文本，建立可搜索的本地资料库并对文档提问，答案引用来源段落且注明页码。核心机制是混合检索（Granite 嵌入 + SQLite FTS5/BM25 + Granite 重排序，经 Core ML 在设备上运行）与三档回答模式（Standard/Deep Think/Maximum），回答由 Apple 端侧模型生成，或经用户批准后走 Private Cloud Compute。需要能运行 Apple Intelligence 的设备（iOS/iPadOS/macOS 26+，PCC 需 27），离线可完成导入、搜索与端侧回答；MIT 开源，App Store 免费下载含付费方案，README 承认 QASPER 问答集上表现较弱。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 向量+BM25 混合检索，RRF 融合、交叉编码器重排、MMR 多样化
-- 每个回答带可点击核查的页码引用，回答前经过落地性验证门
-- 摄取/索引/检索/验证全本地，可选 PCC 撰写答案并显示实际执行位置徽章
-- 支持 500+ 页 PDF 与超大文件的分批断点导入，集成 Siri/Shortcuts/Spotlight
+- 混合检索：Granite 嵌入 + BM25（SQLite FTS5）+ Granite 重排序，经 Core ML 端侧运行
+- 答案带出处引用（页码与得分），无依据时声明无法回答并标注 Unverified
+- 三档回答模式：Standard 九道校验、Deep Think 多轮推理、Maximum 最多 50 次推理会话
+- 完全离线运行，PCC 路径需逐次询问用户且可查看发送内容
 
 ## 适用场景
 
-- 在不联网、不上传文件的前提下问答自己的医学/法律/财务等敏感文档
-- 研究论文库中查找具体零件号或概念性问题并获得可核查的出处
-- 通过 Siri、快捷指令与 Spotlight 直接检索个人文档库
+- 对个人 PDF、扫描件、医疗或法律文档离线提问并核验出处
+- 在多文档资料库中做跨文档的深度问答
+- 通过 Siri/快捷指令/Spotlight 调用文档问答
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: Drop in PDFs, Office files, code, images, audio, or video. OpenIntelligence reads
-> L13: them, builds a private searchable index, and answers questions about them with
-> L18: **It runs on your device.** Ingestion, indexing, retrieval, ranking, and
+> L17: OpenIntelligence is a research librarian for the documents you own. You import PDFs, Office files, scans, code,
+> L24: ranking what it found and checking the answer. It works in airplane mode. Apple's on-device model writes the
+> L52: |**Searches with**|IBM's Granite embedding small English R2 for meaning and SQLite FTS5 (BM25) for exact words, the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d515f1964174` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `de239e3823b5` · [字段定义](../../DATASET.md)*

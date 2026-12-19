@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/thePM001/AEP-agent-element-protocol) · [官网](https://aep.newlisbon.agency) · 个人维护
 
-**给 AI agent 加确定性零信任输出管控的治理协议**
+**AI Agent 输出治理协议：未批准的模型动作不执行**
 
-AEP v2.9 是一个参考协议库：agent 的每次输出（工具调用、API 调用、资金操作、基础设施变更）先封装为加密签名 capsule，经 Base Node 内核的 Unified Validation Envelope 与 Admit Gate 按 15 道 wall 判定，默认拒绝，仅放行合规动作；host 命令在 gVisor 沙箱中执行，并有 SQLite 账本与审计层。面向需要约束 agent 行为的开发者，以 Docker 镜像或 Rust 源码构建提供，含 CLI、20 个组件与就绪度分级标注。
+AEP v2.9 是一套确定性的 Agent 输出控制协议库：任何 Agent 提议的工具调用、API 请求、资金操作或基础设施变更都需封装为签名 capsule，经 Base Node 内核的统一验证（15 个 wall 检查、默认拒绝）后才执行；配套 gVisor 沙箱运行时、内容扫描器、审计账本与多组件架构（20 个主要组件，含准备度分级表）。面向构建 Agent 系统的开发者，提供 Docker 部署与源码构建，含 Claude Code/Cursor/Codex 的治理初始化命令。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@ AEP v2.9 是一个参考协议库：agent 的每次输出（工具调用、API �
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- capsule 密封签名 + 默认拒绝的确定性准入判定
-- Rust CAW 将每条 host 命令运行在 gVisor 沙箱内
-- Evidence Ledger 提供 Merkle 一致性证明与签名见证
-- Claude Code/Cursor/Codex 的 aep init 一键接入治理
+- Agent 输出经 Base Node 准入裁决，未批准动作不成为实际执行
+- capsule 加密签名传输，重复字节拒绝，默认 deny
+- gVisor 沙箱内运行 Agent 宿主命令（CAW）
+- 20 个组件含准备度分级：Active-Hardening/Partial/Standalone/Prototype
 
 ## 适用场景
 
-- 为编码 agent（Claude Code/Cursor/Codex）加一道动作审批与审计层
-- 限制 agent 对 REST API、基础设施或资金操作的越权输出
-- 在沙箱中隔离运行 agent 的 host 命令并留存审计日志
+- 为生产环境 Agent 限制可执行动作范围
+- 要求 Agent 操作留有审计链与可验证证据的场景
+- 在沙箱中运行 Agent 命令并扫描注入/密钥/敏感数据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20: AEP (Agent Element Protocol) is an advanced deterministic mechanism for total control of AI output. An agent does n
-> L48: AEP 2.9 is a reference protocol library: a set of working components a builder attaches to a system. The Base Node 
+> L24: The control mechanism sits in front of interfaces, workflows, REST APIs, event systems, infrastructure as code, sma
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `49cb0eaa979c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `187ffe9fbe6c` · [字段定义](../../DATASET.md)*

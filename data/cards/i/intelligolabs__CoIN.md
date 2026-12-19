@@ -2,15 +2,15 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/intelligolabs/CoIN) · [官网](https://intelligolabs.github.io/CoIN/) · 组织维护
 
-**ICCV 25 论文官方库：协作实例导航任务与不确定性感知方法 AIUTA**
+**面向具身导航研究者的人机协作目标导航方法与基准**
 
-ICCV 2025 论文 'Collaborative Instance Object Navigation' 的官方代码库，作者来自意大利多所机构的团队。提出 CoIN 任务：具身导航中 agent 通过自然、开放式对话主动向用户提问以消除目标实例的不确定性；对应方法 AIUTA 结合 VLM 感知与 LLM 对话，含 Self-Questioner 自对话模块、不确定性估计与 Interaction Trigger 决定提问/继续/停止。基于 VLFM 代码库构建，使用 HM3D 数据集，提供 CoIN-Bench 基准（HuggingFace 下载）与可选的 IDKVQA 数据集复现，LLM 需设置 OpenAI 或 Groq 等 API key。
+ICCV 2025 论文 CoIN 的官方代码库，提出在导航过程中通过开放式对话主动向人类提问以消除目标实例歧义的方法 AIUTA：用 VLM 做目标检测与观测描述，自提问模型生成自对话，不确定性估计缓解感知误差，交互触发模块决定是否询问用户。配套发布 CoIN-Bench（支持真实与模拟人类评估）及可选的 IDKVQA 数据集。代码基于 VLFM 构建，需设置 OpenAI/Groq 等密钥运行 LLM 客户端。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ ICCV 2025 论文 'Collaborative Instance Object Navigation' 的官方代码库�
 
 ## 能力要点
 
-- Self-Questioner 自对话获取完整观测描述，不确定性估计缓解 VLM 感知偏差
-- Interaction Trigger 决定何时向用户提问，减少用户输入
-- CoIN-Bench 基准支持真实与模拟人类用户评估
+- AIUTA 方法：不确定性感知的人机交互触发机制
+- CoIN-Bench 基准，支持真实与模拟人类两种评估
 - 提供多模态不确定性估计的 notebook 示例
+- 附带 IDKVQA 数据集的基线复现脚本
 
 ## 适用场景
 
-- 复现论文中的 CoIN 任务与 AIUTA 方法
-- 在 HM3D 数据集上运行实例目标导航评测
-- 使用 CoIN-Bench 或 IDKVQA 数据集做人机协作导航/VQA 研究
+- 复现论文中的实例目标导航实验
+- 评估不确定条件下的人机对话导航策略
+- 在 IDKVQA 数据集上运行与评测 LLaVA 基线
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: Collaborative Instance Object Navigation: Leveraging Uncertainty-Awareness to Minimize Human-Agent Dialogues [ICCV 2
-> L13: Existing embodied instance goal navigation tasks, driven by natural language, assume human users to provide complet
+> L14: ## Abstract
+> L26: ## Download CoIN-Bench
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `857828beb459` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2be1ba78b008` · [字段定义](../../DATASET.md)*

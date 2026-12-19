@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
 
-**带副作用评分的故障注入工具环境：评测与后训练 LLM agent**
+**故障注入的 agent 评测与后训练环境：从服务端状态给 LLM agent 评分**
 
-围绕一个真实 HTTP 票务服务（CaseDesk）构建的 agent 评测与训练环境：服务注入分页近似命中、If-Match 412、Retry-After 429、提交后 502 等故障，评分器从服务器状态、提交日志与读取版本判定回合结果，而非采信 agent 自述。环境同时提供可重放验证的教师标注，产出 DAgger 训练数据；研究先注册后运行，测试输入与权重哈希锁定，可离线复跑审计。Quick start 无 GPU、无 API key，复现训练实验需一块 8 GB GPU。
+向真实 HTTP 服务注入故障（412/429/502/403 等），让工具调用型 agent 在其中执行任务，并从服务端状态、提交日志和读取版本进行副作用评分，不采信 agent 自述。同一环境提供经重放验证的教师标注，可生成 DAgger/行为克隆训练数据，并暴露 RL 环境 API。附注册式研究协议、哈希锁定的可复现审计脚本与 pytest/GitHub Actions 集成。面向 agent 评测研究者与后训练实验者；评测自用模型无需 GPU，复现训练需一块 8 GB GPU。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 从服务器状态/提交日志做副作用评分，写错记录、重复提交、假成功均判失败
-- 研究注册、输入哈希锁定、已发布回合可无 GPU 重放
-- 提供 CaseDeskEnv RL 环境（reset/step、稀疏可验证奖励）与 resolvelab CLI
-- 已发布 Qwen3-0.6B/1.7B + LoRA 的 BC 与 DAgger 对比研究及方言迁移研究
+- 故障注入 HTTP 服务 + 从服务端状态的副作用评分（冗余提交、错误记录、假成功均判失败）
+- 重放验证的教师标注可生成 DAgger 训练数据，并暴露 CaseDeskEnv RL 环境 API
+- 研究预注册、输入哈希锁定，发布的 episode 可在无 GPU 下重放与全量审计
+- 支持本地 Transformers、Ollama、OpenAI 兼容服务器与 Claude 作为被评测模型
 
 ## 适用场景
 
-- 评测工具调用 agent 在故障注入下的实际系统行为
-- 为后训练生成重放验证的 DAgger/BC 数据
-- 在 held-out API 方言上测 agent 技能是否迁移
-- 把 CaseDeskEnv 当 RL 环境训练策略
+- 测试我的 agent 在 502 后会不会重复提交退款
+- 为自己的模型跑故障注入基准并对比已注册研究的口径
+- 用可验证教师标签做 DAgger 后训练实验
+- 在 CI 中以 pytest 方式回归测试 agent 行为
 
 ## 场景标签
 
-`模型评测` `微调` `强化学习` · 领域:评测与运维
+`模型评测` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L18: that hid a lost acknowledgement. ResolveLab runs agents against a real HTTP service that
-> L91: ## Quick start (no GPU, no API key)
-> L140: Every model sees the study's prompt, demonstration and tool contract; reports and traces use
+> L55: that hid a lost acknowledgement. ResolveLab runs agents against a real HTTP service that
+> L179: Transformers (`hf:`), Ollama, any OpenAI-compatible server and Claude are supported.
+> L206: **As an RL environment:** `CaseDeskEnv` exposes the same service step by step
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f4086641d935` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c31e08cc19ba` · [字段定义](../../DATASET.md)*

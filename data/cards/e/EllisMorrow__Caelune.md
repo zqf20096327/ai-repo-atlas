@@ -2,15 +2,15 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/EllisMorrow/Caelune) · [官网](https://ellismorrow.github.io/Caelune/) · 个人维护 · 中文 README
 
-**本地优先的私人文档检索工具，含 Windows 桌面应用与只读 MCP 服务器**
+**Windows 本地知识检索工具：索引私有文档并经 MCP 供 AI 客户端查询**
 
-面向在本地保管 Markdown、PDF、Tika 支持文档的个人用户：从本地文件构建可搜索索引，混合 SQLite FTS5 词法召回、LanceDB 向量检索（BAAI/bge-m3）、结构信号与可选重排（bge-reranker-v2-m3），查询各阶段可见并可复制带来源标签的上下文。桌面端管理数据根目录、Runtime 组件、模型与实时监视；MCP 服务器以两个只读工具向 AI 客户端暴露检索，不能建索引或改配置。需 64 位 Windows，CPU 可运行，GPU 加速可选。
+本地优先的 Windows 桌面应用，对用户本机的 Markdown、PDF 及 Tika 支持的文档建立可搜索索引，混合 SQLite FTS5 词法召回、结构信号、LanceDB 语义向量检索与可选 BGE 重排，结果带来源标签供直接审阅。可选的只读 MCP 服务器把同一检索核心暴露给 MCP 客户端，可查询状态与检索结果但不能建索引或修改数据。数据、模型与运行时组件均保存在本地数据根目录，更新检查默认关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 混合检索：FTS5 词法召回 + LanceDB 向量检索 + 可选重排
-- 只读 MCP 服务器，支持 Claude Desktop、Cursor、Cline 等客户端接入
-- Markdown/Logseq 结构感知与 PDF、Tika 扩展索引
-- 事件驱动实时监视与增量更新，本地优先存储
+- 混合检索：FTS5 词法召回 + LanceDB 向量搜索 + BAAI/bge-m3 与可选 bge-reranker-v2-m3
+- 只读 MCP 服务器（status/search/read 三个工具）供 Claude Desktop、Cursor 等客户端接入
+- 事件驱动 live watch，增量更新在一次性 worker 进程中执行
+- PDF 与 Tika 扩展索引，Tika 目录覆盖 1,290 种格式条目
 
 ## 适用场景
 
-- 为本地 Obsidian/Logseq 笔记库构建可搜索索引
-- 让 MCP 类 AI 客户端检索私人文档并带来源引用
-- 离线/本地环境下对 PDF 与多种格式文档做语义搜索
+- 为 Obsidian/Logseq 等 Markdown 笔记建立本地可搜索索引
+- 让 MCP 兼容的 AI 客户端基于私有文档检索证据
+- 审阅带来源标签的检索结果并复制上下文片段
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **A local-first Windows desktop app and read-only MCP server for searching private Markdown, PDF, and Tika-backed kn
-> L22: Caelune builds searchable indexes from knowledge you already keep on your own computer. It combines exact-text retr
-> L90: - **Read-only MCP access** — MCP clients can inspect readiness and search, but cannot build indexes, delete data, o
+> L24: The desktop app manages data roots, Runtime components, models, knowledge-base builds, live watch, queries, and res
+> L83: - **Hybrid retrieval** — combines SQLite FTS5, structure-aware scoring, LanceDB vector search, `BAAI/bge-m3`, and o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `616178d5f60b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7cc641c0d1aa` · [字段定义](../../DATASET.md)*

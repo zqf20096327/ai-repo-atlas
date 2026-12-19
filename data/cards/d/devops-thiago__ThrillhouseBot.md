@@ -2,9 +2,9 @@
 
 ⭐ 40 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
-**自托管 GitHub App：用 AI 审查 PR 差异并在线贴建议**
+**AI 审查 GitHub PR 的 Quarkus GitHub App，行内建议与仪表盘**
 
-以 Quarkus 构建并以 GraalVM 原生二进制分发的 GitHub App，读取 PR 差异发送到 OpenAI 兼容聊天 API 进行审查，按 critical/high/medium/low 标记发现，生成可一键应用的内联建议；大差异按 token 预算分批并行审查，第二轮复核发现与描述句；支持 /review、/summary、/generate-tests 等 14 个评论命令，按仓库记忆约定，配 Next.js 实时仪表盘与 OpenTelemetry 指标导出。面向自托管维护者，模型由所配置的 API 决定可审查的语言。
+以 GitHub App 形式部署的 PR 审查机器人：将 diff 发送到 OpenAI 兼容的 chat API，按正确性、安全、回归等维度产出分级发现，发布可一键应用的行内建议，并对发现做第二遍核验。支持 13 种斜杠命令（审查、摘要、生成测试、变更日志等）与 @ 提及对话，提供批次并行、token 预算控制、follow-up 复查与仓库级记忆。以 GraalVM 原生二进制分发，附带 Next.js 实时仪表盘与 OpenTelemetry/Prometheus 指标。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 差异审查与分级标记，内联建议一键应用
-- token 预算内分批并行审查，第二轮复核发现
-- 14 个评论命令与 @thrillhousebot 对话式回复
-- Next.js 实时仪表盘与 OTLP/Prometheus 指标导出
+- diff 审查并发布可一键应用的行内建议，发现按 critical/high/medium/low 分级
+- 13 种斜杠命令与 @thrillhousebot 对话交互，支持 /remember 仓库级约定记忆
+- 任何 OpenAI 兼容端点均可接入，DeepSeek 为默认 provider，支持 Ollama 本地模型
+- Next.js 实时仪表盘与 OTLP/Prometheus 可观测性导出
 
 ## 适用场景
 
-- 给自托管仓库自动审查每个 PR 并追踪发现是否被修复
-- 用 /generate-tests 与 /add-docs 为变更代码补测试与文档注释
-- 通过仪表盘跟踪审查次数、成本与 token 用量
+- 给团队仓库自动审查每个 PR 并给出行内修复建议
+- 用本地 Ollama 模型自托管跑代码审查
+- 跟踪早期审查发现是否已在后续提交中修复
+- 统计各模型审查成本与 token 消耗
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `3bc572bcf394` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7f7de0ca388c` · [字段定义](../../DATASET.md)*

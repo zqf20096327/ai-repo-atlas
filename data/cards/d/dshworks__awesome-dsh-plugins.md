@@ -1,10 +1,10 @@
 # dshworks/awesome-dsh-plugins
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 组织维护 · 中文 README
 
-**DeepSeek Harness 插件/技能的开源数据化注册表**
+**面向 dsh 用户的 DeepSeek Harness 插件/技能开源注册表**
 
-以 JSON 为事实来源的 dsh（DeepSeek Harness）插件、bundle 与技能注册表，收录 36,924 条来自 22,269 位作者的条目，按形态（plugin/skill/bundle/theme/tool）与功能标签两个维度组织。每条目记录安装路径证据（path#key）与验证版本/日期（verifiedAgainst/lastVerified），validate 脚本强制要求引用证据；npm 名称字段通过双向解析校验（package repository URL 与 repo 声明一致）。对 GitHub topic 中的仓库逐个开封审核，拒绝条目连同理由发布在 rejected.json。README 自 JSON 渲染，并发布 dsh 0.2.1+ Discover 标签页可订阅的 market index。
+以开放数据形式发布的 DeepSeek Harness (dsh) 插件、bundle 与 skill 注册表：收录 44,890 条来自 27,042 位作者的条目，覆盖 17 个功能领域，每条记录安装路径证据文件与校验所用的 dsh 版本。数据源为 plugins.json，README 由其渲染；提供 curl 接口直接读取 JSON 与统计。收录流程含人工审核过滤，拒绝条目连同理由发布于 rejected.json。dsh 0.2.1+ 用户可在 Discover 标签页添加该索引源浏览并安装插件。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 36,924 条经开封审核的条目，83% 覆盖率统计公开可复核
-- 每条目携带安装路径证据（path#key）与验证版本/日期字段
-- npm 名称双向所有权校验，失名条目停靠在 unpublished.json
-- 发布可被 dsh Discover 标签页直接订阅的 market index JSON
+- 44,890 条条目附 verifiedAgainst/lastVerified 版本校验字段与 evidence 路径
+- data/plugins.json 为唯一数据源，支持 curl 直接读取 JSON 与统计
+- 发布 44,099/45,243 的逐仓审核覆盖率与 rejected.json 拒绝清单
+- 发布 market/index.json，可在 dsh 0.2.1+ Discover 标签页添加为自定义插件市场
 
 ## 适用场景
 
-- 为 dsh 查找经过验证的插件、技能与主题
-- 把 registry 作为插件市场索引接入 dsh 的 Discover 标签页
-- 直接基于 plugins.json 构建自己的插件检索或分析工具
+- 在 dsh 的 Discover 标签页浏览并安装经过校验的插件
+- 基于 plugins.json 构建自己的插件检索或统计工具
+- 为 dsh 插件查找特定功能领域（UI/记忆/视觉等）的可用组件
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: A spam-filtered, open-data registry of DeepSeek Harness (`dsh`) plugins, bundles, and skills — 36,924 entries from 2
+> L7: A spam-filtered, open-data registry of DeepSeek Harness (`dsh`) plugins, bundles, and skills — 44,890 entries from 2
 > L11: Most awesome lists are prose. This one is data: `data/plugins.json` is the source of truth, this README is rendered
-> L18: Each entry carries two orthogonal dimensions: `category` is the form factor (bundle, plugin, skill, theme, tool — w
+> L35: DeepSeek delegates the ecosystem to the community. There is no first-party marketplace yet (announced 2026-11-05, n
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `ebe044429246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cf691501a168` · [字段定义](../../DATASET.md)*

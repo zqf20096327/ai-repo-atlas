@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/arturict/tagvico-ai) · [官网](https://tagvico.arturf.ch/) · 个人维护
 
-**Paperless-ngx 的自托管行动中心与审批门控 AI 伴侣**
+**为 Paperless-ngx 家庭用户提供文档行动管理与审批式 AI 助手**
 
-部署在 Paperless-ngx 旁的单容器应用：把信件和 PDF 转成带负责人、期限、最多 100 步清单的行动案件，面向家庭多成员与角色分工。AI Companion 可读取许可文档并准备变更，但每次写入都需所有者或成年人审批，由确定性执行器落账并记录审计。可选的元数据归档工具轮询新文档、读取 OCR 文本后请求模型生成结构化归档建议，支持 Review first 或自动模式。模型侧通过 Vercel AI SDK 接入 OpenRouter、Ollama、OpenAI、ChatGPT 订阅等。部分 v2 功能已进入维护模式。
+自托管的 Paperless-ngx 伴侣应用：将信件与 PDF 转为带责任人、截止日期和最多 100 步清单的 Action Case，提供全家庭待办页、审批卡片、审计日志，以及可选择的 Telegram/Discord 通道。AI 伴侣可读取授权文档并起草修改，所有写入须经 owner/成人审批（Review first 默认模式）；可选的元数据填写工具在 Review 或 Automatic 模式下运行。依赖运行中的 Paperless-ngx 实例与 API token，单容器加 SQLite 部署，v2 时代的部分功能（OCR rescue、部分适配器）处于维护模式。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 文档→行动案件：负责人、期限、审计轨迹与最多 100 步清单
-- 所有 Companion 写入均需审批，模型无 shell/文件系统工具
-- 可选 AI 元数据归档：Review first 队列、恢复快照、成本感知模式
-- 单容器 + SQLite + 持久卷，支持本地推理端点
+- Action Case：每个文档一个案件，含优先级、责任人、截止日期、审计日志与清单步骤
+- AI 伴侣所有写入须经审批，无 shell/文件系统工具
+- 支持 OpenRouter、Ollama 本地推理、OpenAI、ChatGPT 订阅登录等多种模型接入
+- 单容器+持久卷+SQLite，面向 homelab 部署
 
 ## 适用场景
 
-- 把家庭信件 PDF 转成待办并分派给家人跟进
-- 在自托管环境给 Paperless 文档做需审批的 AI 自动打标归档
-- 通过 Telegram/Discord 让家人查询、上传并审批提案
+- 家庭文档（信件/账单）产生期限与任务后自动分派给成员跟进
+- 在 Paperless-ngx 上以审批制方式自动填写标题、标签等元数据
+- 通过 Telegram/Discord 让家庭成员搜索、上传并批准 AI 提议
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`AI 助手` `文档解析` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L29: - **Chat first** — Tagvico opens on a chat with suggestions built from your real documents. Answers cite the Paperl
-> L33: - **AI with approval boundaries** — the Companion can read permitted documents and prepare changes; only an owner o
-> L184: The optional metadata filing utility works alongside this: when enabled, Tagvico polls Paperless-ngx for new docum
+> L10: **The private Action Center and Household Companion for Paperless-ngx.** Turn
+> L34: - **Your choice of model** — the Companion uses Vercel AI SDK v6 for OpenCode Go, OpenRouter, OpenAI, and compatibl
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `821b09272618` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d0edb6a8bbd2` · [字段定义](../../DATASET.md)*

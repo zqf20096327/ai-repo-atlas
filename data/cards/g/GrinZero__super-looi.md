@@ -1,46 +1,46 @@
 # GrinZero/super-looi
 
-⭐ 42 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/GrinZero/super-looi) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/GrinZero/super-looi) · 组织维护 · 中文 README
 
-**面向 LOOI 机器人的本地优先 BLE 控制 SDK 及配套 Expo 应用**
+**把 iOS/Android 手机变成可对话执行任务的桌面 AI 伴侣**
 
-monorepo 包含三部分：`@sourcebug/looi-sdk`（早期 alpha 的 TypeScript SDK，封装 LOOI 机器人的高层运动、头部位置、灯光、吸附状态回调与 raw BLE 写入）、React Native/Expo 应用（验证语音、记忆、感知与身体控制组合体验）以及本地 server（提供记忆、LLM 编排、会话与设备工具调用 API）。本地视觉服务基于 llama.cpp Metal 构建运行 MiniCPM-V 2.6 GGUF 模型；需 Node.js+pnpm、Docker Compose，配置 LLM_API_KEY 与 MiniMax 凭据。SDK 标注为早期 alpha，行为可能变化。
+运行在手机端的个人 AI agent 应用：带 72 种表情的桌面伴侣形象，通过「Hey LOOI」唤醒进行实时语音对话；agent 可读写工作区文件、执行 shell 命令、联网检索、控制智能家居设备，并可通过蓝牙连接 LOOI 底座驱动转头、点头与灯光。内置 Debian 13.8 Linux 环境（PRoot/iSH），预装 python3、pip、jq、curl。模型与语音服务使用用户自有的云服务商账号；提供 v0.2.14 预构建安装包与源码构建两种途径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | GPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `viral` | GPL-3.0 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- looi-sdk 封装 BLE 控制：高层运动、头部、灯光、吸附回调与 raw 写入
-- 本地 server 提供记忆、LLM 编排、会话与设备工具调用 API
-- 视觉服务基于 llama.cpp Metal + MiniCPM-V 2.6 GGUF 本地运行
-- 中英双语 README，含验收记录与 smoke test 脚本
+- 72 种声明式表情，随状态眨眼、注视与动作
+- 本地唤醒词加多路实时语音（Doubao Duplex V3 / MOSS-Live / OpenAI Realtime / SenseVoiceSmall 级联本地语音）
+- 手机内嵌 Debian Linux，可运行 shell 命令与 Python 脚本
+- 蓝牙连接 LOOI 底座，agent 可代为控制转头与灯光
 
 ## 适用场景
 
-- 通过 TypeScript/Web Bluetooth 控制 LOOI 机器人本体
-- 在移动端组合语音、记忆、感知驱动机器人完整体验
-- 本地部署视觉模型做机器人感知实验
+- 把闲置手机放在桌面做语音对话伴侣
+- 用自然语言让它整理文件、跑 Python 分析 CSV
+- 语音或文字控制小米/Home Assistant 智能家居设备
+- 连接 LOOI 底座获得可转头的实体形态
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: Super LOOI 是一个以 **looi-sdk** 为核心、面向 LOOI Robot 的本地优先实验仓库。当前仓库同时包含：
-> L9: - `packages/looi-sdk`：早期提供的核心之一，封装 LOOI Robot 的 BLE 控制能力。
-> L11: - `server`：本地服务端，提供记忆、LLM、会话和设备工具调用等能力。
-> L135: - React Native / Expo app: one application scenario for `looi-sdk`, validating how voice, memory, perception, and 
+> L10: Super-LOOI is a personal AI agent that runs on your phone. Warm, expressive eyes keep you company on your desk; say
+> L12: Connect a LOOI dock to give your companion a body that can turn, tilt its head, and adjust its light. The agent and
+> L23: |🎙️ **Wake word and live voice**|Local “Hey LOOI” detection while the app is in the foreground, with in-app switchi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `11769dae3fe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `611b8d28690e` · [字段定义](../../DATASET.md)*

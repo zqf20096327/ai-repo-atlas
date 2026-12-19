@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kochetkov-ma/claude-brewcode) · [官网](https://doc-claude.brewcode.app/) · 个人维护
 
-**面向 Claude Code 用户的插件套件：技能编写、审查与文档同步**
+**Claude Code 插件套件：技能/代理/规则生成与代码审查工作流**
 
-由 4 个插件、27 个技能、10 个 agent 组成的 Claude Code 插件套件。brewcode 提供 skill/agent/rule 的创建、审查与同步命令、semble 语义代码搜索（MCP）、superreview 深度审查与领域子代理团队生成；brewdoc 提供文档同步钩子、Markdown 转 PDF 与 BrewPage 发布；brewtools 提供文本压缩、密钥扫描、部署、SSH、子代理预算护栏与任务看板。安装依赖 Claude Code 2.1.301 以上，mod 命令钩子需 Node.js 14.13.1 以上。
+面向 Claude Code 的三插件套件（brewcode、brewdoc、brewtools），含 15 个技能与 7 个代理：占位符提示块（++r 审查纪律）、计划模式提效、文件化提醒、skill/agent/hook/mod 创建代理、按项目生成领域子代理团队、文档同步钩子、语义代码搜索（semble MCP）、BrewPage 发布、子代理预算与路由守卫。安装依赖 Claude Code 2.1.301+，mods 的钩子需 Node.js 14.13.1+，经 claude plugin marketplace/install 命令安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 4 个插件、27 个技能、10 个 agent，通过 claude plugin marketplace 安装
-- ++ 占位符机制向提示注入审查/架构/经理模式等纪律块
-- 子代理护栏：时钟预算、报告大小预算与任务路由
-- docsync 钩子在文档过期时阻塞并提示同步
+- 用创建代理（skill-creator/agent-creator/hook-creator/mod-creator）生成技能、子代理、钩子与 mods
+- /brewcode:teams-setup 按项目读取代码生成六段式领域代理团队，含 intent-guard 审查代理
+- docsync 三钩子追踪 .md 编辑与读取并在过期时阻断同步；memory-sync 对齐 CLAUDE.md 等自加载文件
+- semble MCP 语义代码搜索；superreview 深度审查流程与压缩后计划重注入钩子
 
 ## 适用场景
 
-- 为 Claude Code 项目批量生成和管理领域子代理团队
-- 在长任务中防止计划漂移并在压缩后恢复任务图
-- 扫描 git 仓库中泄露的密钥并走修复流程
-- 发布本地文档草稿为可分享的 BrewPage 链接
+- 为 Claude Code 项目批量生成与维护 skills、agents、hooks
+- 大任务用 ++m 任务图加计划模式推进，合并前跑 superreview
+- 让文档随会话中的代码改动保持同步
+- 通过 /brewdoc:publish 免账号发布页面并分享链接
 
 ## 场景标签
 
-`提示工程` `代码审查` · 领域:Agent 开发
+`提示工程` `代码审查` `代码生成` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **Claude Code plugin suite.** Keeps big tasks on track: bounded units, a six-field brief per spawn, the plan re-anc
 > L22: 1. claude plugin marketplace add https://github.com/kochetkov-ma/claude-brewcode
+> L50: ❗ **Update Claude Code first:** mods need Claude Code 2.1.301 or newer (`claude --version`; `claude update`, then r
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `15e62f3c1513` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9ca4567fb881` · [字段定义](../../DATASET.md)*

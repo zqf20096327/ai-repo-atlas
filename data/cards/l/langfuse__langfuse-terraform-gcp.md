@@ -4,7 +4,7 @@
 
 **在 GCP 上一键部署 Langfuse 可观测平台的 Terraform 模块**
 
-面向需要在 Google Cloud 上自托管 Langfuse 的团队，提供声明式 Terraform 模块：创建 VPC、GKE 集群、Cloud SQL PostgreSQL、Memorystore Redis、Cloud Storage、由官方 operator 管理的 ClickHouse 集群，以及 TLS 证书、Cloud DNS、IAM 与防火墙等完整栈。要求两阶段 apply（先建集群再全量部署），支持接入外部 ClickHouse、注入自定义环境变量，并可开关部署 Langfuse AI Gateway。模块版本 1.0.17 起基于 Helm chart v2，部署 Langfuse v4，不提供旧版自动迁移。
+面向需要在 Google Cloud 上自托管 Langfuse（开源 LLM 可观测平台）的团队，提供生产就绪的 Terraform 模块。通过托管服务构建完整技术栈：VPC、GKE 集群、Cloud SQL PostgreSQL、Memorystore Redis、Cloud Storage、经官方 operator 部署的 ClickHouse（或外接 ClickHouse Cloud）、TLS 证书与 Cloud DNS、IAM 与防火墙规则。安装采用两阶段 apply：先建 DNS zone 与 GKE 集群，再应用全栈。支持通过变量升级 Langfuse 版本、启用 AI Gateway、注入自定义环境变量，默认开启删除保护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条 terraform apply 创建完整 Langfuse 栈（VPC/GKE/SQL/Redis/存储/ClickHouse）
-- 支持外部 ClickHouse（如 ClickHouse Cloud）替换内置集群
-- 可选部署 Langfuse AI Gateway（独立 Ingress，620s 后端超时）
-- 通过 app_version 变量固定或升级 Langfuse 应用版本
+- 两阶段 apply 的官方支持安装流程（先建集群后建全栈）
+- ClickHouse 集群由官方 Kubernetes operator 管理，支持外接 ClickHouse Cloud
+- 可选启用 Langfuse AI Gateway（独立 GKE Ingress 与专用 SSL 证书）
+- 通过 app_version 变量显式固定并升级 Langfuse 应用版本
 
 ## 适用场景
 
-- 在自有 GCP 账号上生产化自托管 Langfuse 可观测平台
-- 使用已有 ClickHouse Cloud 实例作为后端数据仓库
-- 需要 AI Gateway 与 Langfuse 一同部署的场景
+- 在 GCP 上自托管 LLM 可观测平台 Langfuse
+- 用 Terraform 声明式管理 Langfuse 全套云资源
+- 需要可升级、带删除保护的生产部署
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
-> L79: This module creates a complete Langfuse stack with the following components:
+> L6: This module aims to provide a production-ready, secure, and scalable deployment using managed services whenever poss
+> L89: - Optional Langfuse AI gateway behind a dedicated GKE Ingress
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `53b52b948ec9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7ef2f0cc22fa` · [字段定义](../../DATASET.md)*

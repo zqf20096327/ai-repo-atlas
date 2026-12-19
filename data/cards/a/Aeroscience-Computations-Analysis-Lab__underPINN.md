@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Aeroscience-Computations-Analysis-Lab/underPINN) · [官网](http://docs.underpinn.dev/) · 组织维护
 
-**面向科研的 JAX 物理信息神经网络（PINN）可扩展求解框架**
+**给科研人员做物理信息神经网络求解 PDE 的 JAX 框架**
 
-基于 JAX + Flax + Optax 的模块化 PINN 研究引擎：将经典配点法与 FBPINN 有限基分解、注意力增强网络、残差自适应加权/重采样、时间推进迁移学习、可学习人工黏性激波捕捉、非牛顿血流变与反问题求解组合在一个流水线中，全部经 XLA JIT 编译，可在 CPU/GPU/TPU 上运行。配套 l ax.scan 融合训练核、L-BFGS 精修、断点续训（RestartManager 与 resume CLI）以及覆盖 Burgers、扩散、波、Helmholtz、不可压/可压 Navier-Stokes、湍流模型等十余类 PDE 的算例库。面向科学与工程计算科研人员。
+基于 JAX + Flax + Optax 的模块化物理信息神经网络（PINN）引擎，将传统配点法 PINN 与 FBPINN 域分解、注意力网络、KAN、PINNsFormer/PINNMamba 序列模型及神经算子（FNO/DeepONet/CViT）统一在同一接口下。训练侧提供 lax.scan 融合核、RAR/RAD 自适应重采样、可学习人工黏性、Gauss-Newton/L-BFGS 优化与 RestartManager 断点续训，经 XLA 在 CPU/GPU/TPU 上 JIT 编译运行。内置 Burgers、波动、Helmholtz、Navier-Stokes、RANS k-ε 等 PDE 库与算子学习示例。
 
 ## 筛选速览
 
@@ -21,13 +21,16 @@
 ## 能力要点
 
 - 多种网络架构：MLP/GatedMLP/FourierMLP/FBPINN/KAN/PirateNet/PINNsFormer/PINNMamba
-- 神经算子支持：FNO1D/FNO2D、DeepONet、CViT，跨初值/PDE 参数分布泛化
-- 自适应训练机制：RAR/RAD/QR-DEIM 重采样、RBA 加权、因果训练、可学习人工黏性
-- restart/resume 断点续训系统与 10 余类 PDE 算例库
+- 神经算子支持：FNO 1D-3D、DeepONet、PODDeepONet、CViT，经 network.type 配置选择
+- 训练机制：RAR/RAD/QR-DEIM-R 自适应重采样、RBA 加权、可学习人工黏性、时间步进迁移学习
+- RestartManager 断点保存与 resume CLI，自动关闭 XLA 预分配 GPU 显存
 
 ## 适用场景
 
-- 血流动力学（Carreau 血液流变、AAA 案例仿真）
+- 求解正问题：用 PINN/算子学习拟合 Burgers、波动、Navier-Stokes 等方程
+- 做反问题：从数据反推热扩散率等物理参数
+- 长时间非定常流动模拟：窗口化时间步进迁移学习
+- 在 GPU/TPU 上批量训练与断点续训大规模 PDE 约束学习任务
 
 ## 场景标签
 
@@ -37,6 +40,7 @@
 
 > L2: > A modular, GPU-accelerated Physics-Informed Neural Network framework built on JAX + Flax + Optax
 > L6: underPINN is a research-grade PINN engine that combines classical collocation-based PINNs with Finite Basis decompos
+> L60: ### PDE Library
 
 ## 星数曲线
 
@@ -52,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bff190d5487b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `76f21b8afec7` · [字段定义](../../DATASET.md)*

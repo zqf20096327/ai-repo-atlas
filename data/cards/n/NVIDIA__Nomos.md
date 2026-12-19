@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/Nomos) · 组织维护
 
-**给 AI Agent 的操作审批层：按上下文审查动作并签发执行凭证**
+**给 AI agent 的操作审批门：按上下文拦截越权动作**
 
-Nomos 位于 Agent 与工具之间：Agent 通过 council_authorize 提交待执行动作及其任务上下文，Nomos 校验身份与签名凭证，先按 OPA 规则判定，再由 LLM 主席设定阈值、委员会投票；批准则签发一次性签名执行凭证（Writ），由持有工具凭据的执行器按凭证内容执行并签署回执，拒绝则返回可执行的指导。决策记录入哈希链账本。提供 MCP/gRPC 接入与 NeMo Relay 插件，当前不接受外部贡献。
+Nomos 位于 agent 与工具执行之间：agent 提出动作时附带身份、任务、理由、影响范围与已观察事实的签名回执，经 OPA 规则先行判定，再由 LLM council（含 chairman 定风险阈值与投票成员）裁决；批准后签发一次性签名 Writ of Execution，由持有工具凭据的 executor 精确执行并签回回执，决策记录进哈希链账本。保持用户原有 agent 框架与模型，通过 MCP/gRPC 适配器接入，提供 NeMo Relay 插件、本地 Docker/Kind 部署脚本与自托管模型选项。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Nomos 位于 Agent 与工具之间：Agent 通过 council_authorize 提交待执
 
 ## 能力要点
 
-- OPA 规则先行 + LLM 委员会判断的分级审批机制
-- 签名回执作为认证证据，未经核实的声明不足以支撑状态变更动作
-- 批准动作获一次性签名 Writ，执行器核验后按内容执行
-- 决策记录入哈希链账本
+- OPA 规则先行 + LLM council 上下文裁决的两层审批机制
+- 批准动作获得签名一次性 Writ，executor 按签发内容执行并签回回执
+- 签名回执作为认证证据，与断言相矛盾的请求被拒
+- 拒绝时返回 agent 可执行的指导，决策入哈希链账本
 
 ## 适用场景
 
-- 限制编码类 IDE Agent 在 shell 中超出任务范围的操作
-- 为 Agent 驱动的部署、迁移和基础设施变更设门禁
-- 测试 LLM 审查者面对越狱与混淆命令的表现
+- 限制 Cursor/Windsurf/Copilot 类编码 agent 在 shell 中越出任务范围
+- 对 agent 驱动的部署、迁移和基础设施变更做门控
+- 让自主 agent 携带授权证明请求特权操作
+- 测试 LLM 审查者对越狱与混淆命令的处理
 
 ## 场景标签
 
-`Agent 框架` `网络安全` `模型评测` · 领域:Agent 开发
+ · 领域:AI agent 基础设施/安全治理
 
 ## 证据(README 行号)
 
 > L12: Keep your agent, its framework and its model. Nomos sits between the agent and
 > L72: 1. **Decide (steps 1–7).** The agent calls `council_authorize` with the exact
-> L194: Nomos is built for integration with NVIDIA NeMo Agent Toolkit and speaks MCP for
+> L103: |Models|One NVIDIA API Catalog model for every role|`llm_backends` per role (`nim`, `openai`, `anthropic`, `nv_inf
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e1af6420540f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4fdc39b19e36` · [字段定义](../../DATASET.md)*

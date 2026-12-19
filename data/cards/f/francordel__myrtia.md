@@ -2,15 +2,15 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
 
-**面向 LLM 与 AI agent 的多智能体红队测试框架**
+**给安全测试者的 LLM 红队框架：多模型议会协作攻击目标**
 
-开源红队测试框架：编排一个攻击者模型委员会，各自提出对抗性提示、交叉批评并以 Borda 投票选出最强候选，由主席模型综合后发送给目标模型，内嵌 judge 按 0–5 危害等级打分， deliberation 全程实时流式显示并汇总 ASR 分析。提供 21 种攻击（17 种内置，含 ARES Council pack），支持通过插件适配器接入 NVIDIA garak 与 Microsoft PyRIT，内置 HarmBench 目标并可下载 JailbreakBench/AdvBench/StrongREJECT 数据集。安装依赖 uv 与 Ollama，默认模型本地运行无需 API key。
+面向 LLM 与 AI agent 的开源红队框架，基于 IBM ARES 构建。核心机制：多个攻击者模型组成议会，各自提出对抗性提示、交叉批判、Borda 投票选出最强候选，主席模型综合后发给目标模型，内置 judge 按 0-5 危害量表评分。提供 22 种攻击（含 garak/PyRIT 插件包）、实时逐回合 Web 界面与 ASR 统计分析。默认攻击与判分模型经 Ollama 本地运行，无需 API key；各角色可指向不同 OpenAI 兼容端点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多智能体攻击委员会：propose → cross-critique → Borda vote → chairman synthesis
-- 21 种攻击，含 ARES Council pack 及 garak/PyRIT 插件适配器
-- web 控制台实时流式展示 deliberation，并输出 ASR 统计与审计导出
-- 内置 HarmBench 目标库，可加装 JailbreakBench/AdvBench/StrongREJECT
+- 多智能体攻击议会：提出→交叉批判→Borda 投票→主席综合
+- 22 种攻击策略，含 garak 与 PyRIT 可选插件包
+- 逐回合实时流式 Web 界面与 ASR 分析仪表盘
+- 默认经 Ollama 本地运行，无需 API key
 
 ## 适用场景
 
-- 上线前对自有 LLM 应用做越狱与对抗攻击测试
-- 可视化观察多智能体攻击的逐轮 deliberation 过程
-- 统计对比不同攻击策略的攻击成功率（ASR）
-- 在本地 Ollama 上无需 API key 即可运行红队流程
+- 对自部署的 LLM 或 agent 做越狱攻击测试并统计 ASR
+- 为红队评测补充 JailbreakBench、AdvBench 等目标数据集
+- 在本地或 GPU 服务器上搭建多模型对抗评测环境
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: **Agent-native red teaming for large language models and AI agents.**
 > L240: Myrtia is an open-source framework for **red teaming large language models and AI agents**.
-> L249: red teaming. Myrtia takes the same rigour but is built around **autonomous multi-agent
+> L246: up into Attack Success Rate (ASR) analytics.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `27e03004e3cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6931b97ed9c9` · [字段定义](../../DATASET.md)*

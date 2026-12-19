@@ -2,9 +2,9 @@
 
 ⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
 
-**Windows/Linux 桌面端一键运行本地 LLM 并提供 OpenAI 兼容 API**
+**给 Windows/Linux 用户的本地 LLM 一键推理与 OpenAI 兼容 API 网关**
 
-桌面应用与命令行，面向想在本地运行语言模型的用户：读取 Hugging Face 上 GGUF/safetensors 头部判断硬件能否运行、估算显存并推荐量化档位；下载经 SHA-256 校验、支持断点续传与硬链接去重；自动选择引擎（llama.cpp、Strata、PolyStrata、Basalt）并暴露固定本地地址 /v1 的 OpenAI 兼容 API 及 Anthropic Messages 格式；内置监控（速度、显存、GPU 利用率）与引擎基准测试。支持一键更新与回滚、可选局域网共享与管理页，中英文界面。
+Tauri/Rust 桌面应用加命令行，下载 Hugging Face（可选 ModelScope）上的 GGUF/safetensors 模型，先读文件头判断本机硬件能否运行并给出显存与量化建议，再启动内置推理引擎（llama.cpp、Strata、PolyStrata、Basalt，含 CUDA/AMD HIP 构建），在固定的 127.0.0.1:17870 地址提供 OpenAI 兼容与 Anthropic Messages 接口。带每秒采样的速度/显存监视、引擎基准对比、一键可回滚的引擎更新、可选 LAN 共享与管理页。Windows 免管理员安装，Linux 需 glibc 2.39+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 下载前读取模型头部判断本机可运行性与显存需求
-- 固定本地地址的 OpenAI 兼容与 Anthropic Messages 双格式网关
-- SHA-256 校验、断点续传与内容寻址硬链接去重
-- 内置引擎基准测试与一键更新回滚
+- 下载前读取模型头文件判断硬件兼容性与所需显存
+- 固定本地地址提供 OpenAI 兼容与 Anthropic Messages API
+- 内置引擎基准测试与一键更新/回滚机制
+- SHA-256 校验、断点续传与内容寻址硬链接导入
 
 ## 适用场景
 
-- 在 Windows/Linux 本地一键运行 GGUF 模型
-- 给 Cherry Studio、Chatbox、VS Code 等客户端提供统一本地 API 地址
-- 下载模型前先判断显存是否够用
-- 在局域网内让多台设备共用本机推理服务
+- 在 Windows/Linux 上一键运行本地模型并通过 API 接入客户端
+- 为 Cherry Studio、Chatbox、VS Code、Claude Code 等提供统一本地后端
+- 下载前评估模型在本机 GPU 上的可运行性与量化选择
+- 在可信局域网内共享模型服务并管理连接设备
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2342a61d5d20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6b58c39dcf37` · [字段定义](../../DATASET.md)*

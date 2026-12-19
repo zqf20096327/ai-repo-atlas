@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jgillick/genesis-forge) · [官网](https://genesisforge.io) · 个人维护
 
-**机器人强化学习训练框架，基于 Genesis 物理仿真**
+**基于 Genesis 仿真器的机器人强化学习训练与部署框架**
 
-基于 Genesis 物理仿真器构建的模块化机器人强化学习框架，受 Isaac Lab 与 Gymnasiium 启发，提供 managers、MDP 函数、环境与部署导出器，训练依赖 Genesis 与 torch。仓库同时发布第二个包 genesis-forge-runtime，仅在机器人端用 numpy 重放训练好的观测与动作管线，无需仿真器与 torch。支持大规模并行运动训练、手柄控制接口、复杂地形与避障，并附连接真机的部署路径。
+构建在 Genesis 物理仿真器上的开源机器人强化学习框架，采用管理器模块化结构组织奖励、观测、动作、指令、地形、接触等训练要素。训练支持 RSL-RL 与 skrl 两种算法库，过程记录 tensorboard 日志并自动录制视频。训练完成后可将策略连同观测/动作处理管线导出为单一 bundle 文件，机器人端用仅依赖 numpy 的 genesis-forge-runtime 包加载执行，可在 Raspberry Pi 上运行。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@
 
 ## 能力要点
 
-- managers/MDP 函数/环境与部署导出器组成的框架结构
-- genesis-forge-runtime 仅用 numpy 在机器人端重放策略管线
-- 大规模并行运动训练与手柄控制接口
+- 管理器模块化配置环境：奖励/观测/动作/指令/地形/接触/事件
+- 支持 RSL-RL 与 skrl 训练，自动记录 tensorboard 与训练视频
+- 一键导出策略 bundle，机器人端仅用 numpy 回放管线
+- 无需 NVIDIA GPU，可选纯 CPU 训练
 
 ## 适用场景
 
-- 在 Genesis 仿真中训练机器人运动与避障策略
-- 将训练好的策略导出并部署到实体机器人
-- 用统一框架管理强化学习环境与 MDP 组件
+- 训练四足/轮式机器人的行走与平衡策略并部署到实机
+- 在无 GPU 的普通电脑上做大规模并行仿真训练
+- 用游戏手柄直接测试训练好的策略
+- 通过课程学习与域随机化提升策略在粗地形上的表现
 
 ## 场景标签
 
@@ -36,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A powerful and easy to use robotics reinforcement learning framework built on the Genesis physics simulator, plus th
-> L21: |**genesis-forge**|your training machine|The framework: managers, MDP functions, environments, and the deployment e
+> L5: Genesis Forge is an open-source reinforcement learning framework for robotics, built on the Genesis physics simulato
+> L17: Today, modern robots learn to balance, walk, and manipulate objects using Reinforcement Learning algorithms. You cr
+> L100: |**genesis-forge**|your training machine|The framework: managers, MDP functions, environments, and the deployment 
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6010a13faecd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7a336556bbb7` · [字段定义](../../DATASET.md)*

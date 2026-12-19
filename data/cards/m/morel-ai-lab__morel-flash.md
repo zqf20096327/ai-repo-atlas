@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/morel-ai-lab/morel-flash) · [官网](https://morel.run) · 组织维护 · 中文 README
 
-**线性时间语言模型的开放研究：复现实验脚本与论文**
+**为语言模型研究者提供线性时间注意力替代架构的开源研究代码**
 
-MoreL AI / 墨理AI 发布的线性时间语言模型研究仓库，机制为 delta-rule 矩阵记忆 + 衰减门控 + 半滑动窗口注意力。README 给出合成召回与真实文本的实验指标（seq4096 下与 Transformer 的 val 损失对比）。仓库包含论文（paper/morel-flash.md 及博客链接）与 code/ 下的可复现实验脚本（不含权重与数据），通过 pip 安装依赖后运行数学验证与 runner 脚本复现。采用自定义 MoreL Open License v1。
+MoreL AI 发布的线性时间语言模型架构研究仓库：在半数层用 delta-rule 矩阵记忆替代全注意力，配合 alpha 下限 0.9 的衰减门控与半数滑窗注意力层的混合布局，状态与每 token 更新复杂度为序列长度 O(1)。当前为 research release：论文与数学验证代码公开，权重与训练数据未发布，0.3B 模型正在 AMD ROCm 硬件上预训练（约 35%）。README 明确声明未在真实文本上超过 Transformer（seq 2048 仍落后）。提供 pytest 测试套件与复现文档，但完整 bake-off 需未公开的内部 Rust binary。
 
 ## 筛选速览
 
@@ -16,19 +16,20 @@ MoreL AI / 墨理AI 发布的线性时间语言模型研究仓库，机制为 de
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- delta-rule 矩阵记忆 + 衰减门控 + 半滑动窗口注意力机制
-- 提供可复现实验脚本（不含权重与数据）
-- 论文随仓库提供并附博客链接
+- delta-rule 矩阵记忆：固定大小每头状态，每 token 常数时间更新，无 KV cache 增长
+- 衰减门控 alpha 下限 0.9，长训练预算无 NaN
+- 混合布局：一半滑窗注意力层 + 一半 delta-memory 层
+- 公开论文、数学验证脚本与 pytest 测试，含负结果文档
 
 ## 适用场景
 
-- 复现论文中的线性注意力实验结果
-- 研究 delta-rule 矩阵记忆机制
-- 在自有实验中对比线性注意力与 Transformer 表现
+- 复现/验证线性注意力架构的数学实现
+- 研究 delta-rule 记忆层与滑窗注意力的混合设计
+- 跟踪 0.3B 模型预训练进展与结果更新
 
 ## 场景标签
 
@@ -36,9 +37,9 @@ MoreL AI / 墨理AI 发布的线性时间语言模型研究仓库，机制为 de
 
 ## 证据(README 行号)
 
-> L5: Open linear-time language model research by MoreL AI / 墨理AI.
-> L12: - `code/` — reproducible experiment scripts (no weights, no data)
-> L16: pip install -r code/requirements.txt
+> L7: Open linear-time language model research by MoreL AI / 墨理AI.
+> L9: **Bind, don't attend.** MoreL Flash replaces full attention in half its layers
+> L46: - **Scale of the current model** — 16 heads, d = 1024, 20 layers, ~0.3B
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6fcdc415dcb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a47a39370ce9` · [字段定义](../../DATASET.md)*

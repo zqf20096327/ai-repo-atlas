@@ -2,9 +2,9 @@
 
 ⭐ 39 · Zig · MIT · 推送 2026-12-17 · [GitHub](https://github.com/JonathanRiche/verde) · [官网](https://verdeai.dev) · 个人维护
 
-**编码 agent 的原生平铺桌面工作区：多 agent 并排协作**
+**AI 编程 agent 的本地桌面平铺工作区：多 agent 并排运行**
 
-用 Zig 构建的原生桌面应用，把 Codex、Claude Code、Cursor、OpenCode 等多个编码 agent 以 GUI 聊天或内嵌 TUI 的形式并排运行在同一窗口中，可平铺聊天、终端与内置浏览器。通过本地 CLI 或 ACP 协议驱动机器上已有的 agent，不托管模型、不代理提示、无遥测。提供会话守护进程使任务在关闭窗口后继续运行，配套 iOS/Android/Web 客户端可在手机上审批和转向。MIT 许可，提供 Linux/macOS/Windows 安装包。
+用 Zig 编写的原生桌面应用，把多个编码 agent（Codex、Claude Code、Cursor、OpenCode 等）以 GUI 聊天或终端 TUI 形式并排平铺在同一窗口，与终端、内置浏览器共存。通过本地 CLI、ACP 协议或 Agent SDK 驱动用户已安装的 agent，不托管模型、不经代理转发、无遥测。支持审批与中途转向、无头会话守护进程（关窗后任务继续运行）、手机端审批与续聊、Changes 面板按聊天查看并提交改动。提供 Linux/macOS/Windows 安装脚本与安装包，需用户先安装并登录至少一个 provider CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 11 种 agent（GUI 聊天或 TUI）并可通过 ACP 接入任意自定义 agent
-- 内置浏览器 Design Mode：点击元素即把视觉上下文发给 agent
-- Headless 会话守护进程：关闭窗口后 agent 任务继续运行
-- 移动端/Web 客户端支持远程审批、转向和 diff 审阅
+- 多 agent 并排：GUI 聊天与真实终端 TUI 两种形态
+- 无头会话守护进程，关窗后 agent 回合继续运行
+- 内置浏览器 Design Mode，点选元素即发送视觉上下文给 agent
+- 手机端/Web 客户端远程审批、转向与查看 diff
 
 ## 适用场景
 
-- 在同一个仓库里让多个 agent 各自并行处理不同任务
-- 手机上远程审批 agent 的命令请求并中途调整任务
-- 在一个平铺工作区里同时使用聊天、终端和浏览器预览开发服务器
+- 同时运行多个编码 agent 在同一仓库处理不同任务
+- 离开工位后在手机上审批与转向正在运行的 agent
+- 把聊天、终端、浏览器平铺在一个开发者工作区里
+- 按聊天粒度查看文件改动并提交/开 PR
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编程工作区
 
 ## 证据(README 行号)
 
-> L49: - **Every agent, side by side.** Codex, Claude Code, OpenCode, Cursor, Pi, FX, Grok Build, Antigravity and Muse Cod
 > L50: - **Uses the plans you already have.** Verde drives the provider CLIs on your machine. It does not host models or p
-> L87: |Agent|GUI chat|Terminal TUI|How Verde talks to it|
+> L90: |**Claude Code**|✓|✓|Claude Agent SDK against your installed Claude Code|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f523a0f7e77b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8a8aaedb1363` · [字段定义](../../DATASET.md)*

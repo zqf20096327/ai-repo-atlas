@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
 
-**面向企业的开源本体平台：治理数据身份权限并用 Agent 查询分析**
+**企业本体与 Agent 平台：统一业务语义与权限治理**
 
-基于 Ontomato 核心的开源本体平台发行版，扩展多域身份与 RBAC/ABAC 治理、组织数据范围、身份与花名册插件、企业数据适配器、Praxis 工作流运行时及工作台发行版。部署需 Docker 26+、Python 3.8+ 与 openssl，通过 docker compose 拉取镜像运行，首次使用需创建业务域、配置模型提供方与聊天/嵌入模型、连接数据源并构建本体。内置 20 个 ontoplato-* Agent 技能，可经 npx 安装供平台内外 Agent 使用，支持 Java SPI 数据适配器插件。
+基于已有数据源定义对象、指标、动作与访问策略的企业本体（语义层）与 Agent 平台，让人员、Agent 和应用共享同一套业务含义与权限。运行时由 gateway、workbench、data-engine、agent-runtime 及可选 praxis 工作流服务组成，通过 Docker Compose 单主机部署（PostgreSQL 18 + pgvector）。数据检索 Agent 提交 DSL/Python 配方进行正式重跑，产出数据集与执行回执供核查；行/列级权限在服务端集中执行。使用前必须配置模型服务，模型调用可能产生费用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多域身份与 RBAC/ABAC 治理及组织数据范围
-- 内置数据适配器并支持 Java SPI 加载外部适配器插件（官方含达梦、IBM DB2、Oracle）
-- 20 个 ontoplato-* Agent 技能中英双语，供平台内外 Agent 共用
-- Docker Compose 一键部署，含沙箱预检与随机密钥生成
+- 本体层集中管理对象、指标、动作与访问策略，供人/Agent/应用复用
+- 数据检索 Agent 正式重跑产出执行回执，可核查来源与计算口径
+- 域隔离与行/列数据权限在服务端集中强制，外部接口遵循同一规则
+- 通过技能、SDK、插件与 MCP 扩展，提供关系/文档/搜索/图数据库适配器
 
 ## 适用场景
 
-- 企业多部门数据源的统一本体建模与受权限约束的查询分析
-- 需要按业务域隔离管理身份、角色与数据范围的组织
-- 为平台内或外部 Agent 安装使用本体查询/建模技能
+- 让 Agent 在企业数据上回答问题并执行受控动作，同时遵守权限
+- 统一管理业务指标定义，避免在多个入口重复实现
+- 对 Agent 产出做来源与计算过程的追溯核查
+- 在聊天、仪表盘和应用中复用本体与业务能力
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: OntoPlato is an open-source ontology platform distribution built on top of Ontomato. It extends the Ontomato core wi
-> L47: 2. Sign out and sign in as the domain administrator. Under **System Settings → Models → Providers and Models**, add
-> L62: OntoPlato maintains all **20 built-in `ontoplato-*` Agent Skills** centrally under `skills/` (`skills/zh/` and `ski
+> L19: **OntoPlato** is an open-source enterprise ontology (semantic layer) and agent platform. It organizes business obje
+> L53: |Queries and metrics|Natural-language queries, formal datasets, metric reuse and candidate review|Query and metrics
+> L71: |`agent-runtime`|Agent execution, isolated sandbox, model calls, sessions and file artifacts|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `0eeee53ca0d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a06be9056b4a` · [字段定义](../../DATASET.md)*

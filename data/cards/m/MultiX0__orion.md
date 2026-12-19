@@ -2,9 +2,9 @@
 
 ⭐ 36 · C · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/MultiX0/orion) · [官网](https://joinorion.io/) · 个人维护
 
-**自组桌面语音助手套件：ESP32-S3 板 + 双语唤醒应答**
+**自组装的开源桌面语音助手：ESP32-S3 板上本地唤醒、双语问答**
 
-面向消费者的桌面语音助手项目：用户购买 LilyGO T-CameraPlus-S3 开发板，用一键脚本（Windows 批处理或 curl 命令）刷入固件，再通过 Android/Windows 的 Flutter 应用经蓝牙配网并填入 API key。唤醒词在板上用 TensorFlow Lite Micro 运行，语音出入走 Fish Audio，回答模型支持任意 OpenAI 兼容服务（DeepInfra 默认）。支持阿拉伯语与英语问答、摄像头识物、PC 控制与对话记忆。许可证为 PolyForm Noncommercial，仅限非商业使用；需自购硬件并自备各家服务 key。
+Orion 是一个可自行搭建的桌面语音助手：固件运行在 LilyGO T-CameraPlus-S3 开发板上，唤醒词在板上用 TensorFlow Lite Micro 本地运行，识别阿拉伯语和英语并语音回答。通过一键脚本烧录固件，配 Flutter 应用（Android/Windows）经蓝牙配网并填入 Fish Audio 语音密钥与 OpenAI 兼容模型密钥。可选 PC 控制、手机助手与家庭服务器上的 Orion Hub（Docker 部署）扩展工具与记忆；无官方账号与云服务，密钥存于板载存储与系统钥匙串。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 唤醒词在板上离线运行（TensorFlow Lite Micro），唤醒前音频不出家门
-- 支持任意 OpenAI 兼容模型：DeepInfra/OpenAI/Anthropic/Groq/OpenRouter/本地 Ollama
-- 配套 Flutter 应用（Android/Windows）做蓝牙配网、对话、摄像头直播与 Windows PC 控制（三档信任级别、动作留痕）
-- 附带 3D 打印外壳设计（STL/3MF/Blender 源文件）与一键刷机脚本
+- 板上本地唤醒词（TensorFlow Lite Micro），唤醒前音频不出设备
+- 阿拉伯语与英语语音问答，回答流式输出
+- 支持任意 OpenAI 兼容模型端点与语音端点
+- PC 控制/手机助手/家庭服务器 Hub 三级扩展，操作分级授权并记录日志
 
 ## 适用场景
 
-- 在书桌上放一个自己组装、自备 API key 的语音助手
-- 用阿拉伯语或英语语音提问、让它看摄像头描述眼前事物
-- 让助手代为操作 Windows PC：开关应用、控制媒体、查系统状态
+- 在书桌上放一个自己的语音助手，查天气、开应用、播音乐
+- 用摄像头问它看到的东西是什么
+- 通过语音控制 Windows PC 或查看电脑状态
+- 在家庭服务器上用 Hub 管理 Docker 容器与网络
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L5:  A small voice assistant for your desk that you put together yourself.
 > L42: Orion is a voice assistant that lives on a small board with a screen, a camera, a microphone and a speaker. It list
-> L63: - Works with any OpenAI-compatible model: DeepInfra, OpenAI, Anthropic, Groq, OpenRouter, Ollama on your own networ
+> L58: - A custom wake word, "Orion", trained for Arabic and English speakers and run on the board with TensorFlow Lite Mi
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `991122ad69a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `3d6ae3d13332` · [字段定义](../../DATASET.md)*

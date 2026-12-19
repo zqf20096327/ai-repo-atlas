@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/shreejitverma/The-Distinguished-Engineer) · [官网](https://www.shreejitverma.com/open-source/the-distinguished-engineer) · 个人维护
 
-**从初级到杰出工程师的知识库与可运行课程**
+**程序员进阶知识库：CS/系统设计/量化/Agentic AI 课程路线**
 
-自 2021 年持续维护的个人工程知识库，兼作课程、参考库与可运行代码：覆盖 CS 基础、C++/Python 指南、约 6,800 道 DSA 题解、系统设计、量化金融与低延迟交易系统（129 篇 Obsidian 笔记）、14 卷 agentic AI 课程、16 卷云 AI 课程、开发者工具链与 Shell 工程，另含约 159 篇论文阅读笔记。以 Obsidian vault 形式组织，笔记带类型化 frontmatter，代码各自独立编译运行，无统一构建系统。
+自 2021 年持续维护的个人知识库与课程式仓库，约 21,000 个文件，按轨道组织：CS 基础、约 6,800 道算法题解（C++/Python 等 6 语言）、系统设计 80+ 实现题、量化金融与超低延迟交易（129 则 Obsidian 笔记）、14 卷 Agentic AI 课程（LLM 基础到多智能体、MCP、评测）、约 159 篇论文阅读笔记、开发者工具链与 Shell/Unix 笔记。每条笔记带类型化 frontmatter，配合 Obsidian 的 Dataview 查询与复习队列；按目标岗位给出不同阅读路径。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 约 6,800 道 DSA 题解（C++/Python），按模式组织
-- 14 卷 agentic AI 课程：从 LLM 基础到多智能体、MCP、评测
-- 129 篇低延迟交易系统笔记与量化金融代码（订单簿、回测器）
-- 约 159 篇技术论文的阅读笔记与公开链接索引
+- 约 6,800 道算法题解，Blind 75 覆盖 6 种语言
+- 14 卷 Agentic AI 课程：LLM、工具使用、RAG、MCP、评测、编码 agent
+- 约 159 篇论文阅读笔记并链接公开副本
+- Obsidian vault 组织：frontmatter 元数据、Dataview 查询、复习队列
 
 ## 适用场景
 
-- 按目标岗位（SDE/量化/低延迟/AI 工程）选择学习路径
-- 准备高级别工程面试（系统设计、Raft、无锁编程等实现）
-- 系统学习 agentic AI 与云 AI 工程课程
+- 按 roadmap 系统性准备工程师面试
+- 学习超低延迟交易系统与量化开发
+- 自学 agentic AI 工程全流程
+- 查阅 C++/Python、系统设计与分布式工程参考资料
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A single, opinionated knowledge base for going from junior engineer to distinguished engineer, with dedicated tracks
 > L4: It is part curriculum, part reference vault, part runnable code.
 > L20: |Agentic AI|14-volume curriculum from LLM foundations to multi-agent systems, MCP, evals, and coding agents, plus a
+> L121: A 14-volume curriculum ordered as a dependency graph: LLM foundations, working with LLMs, tool use and the agent l
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `f0a7b858e18b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2e9626547b89` · [字段定义](../../DATASET.md)*

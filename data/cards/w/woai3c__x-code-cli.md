@@ -1,10 +1,10 @@
 # woai3c/x-code-cli
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woai3c/x-code-cli) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woai3c/x-code-cli) · 个人维护
 
-**模型无关的编码 agent 命令行工具，供开发者接入多种 LLM**
+**模型无关的编码 agent CLI：复用 Claude Code 扩展生态**
 
-以 npm 分发的编码 agent CLI：内置文件读写、shell 执行、代码搜索、子代理（explore/plan/worker/goal-verifier）、计划模式、目标循环与会话分支/压缩/记忆等机制，支持 MCP（stdio+HTTP/OAuth）、插件与 SKILL.md 技能扩展。模型接入与 Claude Code 兼容的插件/技能格式互通。使用要求 Node.js >= 22，凭 API key 或 ChatGPT 登录鉴权；ChatGPT 凭据当前以明文文件存储，keyring 尚未实现。项目声明为独立开源项目，与 Anthropic 无关联。
+一个开源命令行编码 agent，支持通过 `/model` 切换或连接任意 OpenAI 兼容端点来接入多家模型；插件加载器同时识别 `.x-code-plugin/` 与 `.claude-plugin/` 格式，可复用为 Claude Code 构建的插件、技能、子代理、MCP 服务器与 hooks。运行时覆盖规划、执行、记忆、上下文压缩与任务验证，提供 3 级权限模型、`/goal` 执行-验证-修复循环、本地 whisper.cpp 音频转录与 PDF 处理。需 Node.js >= 22，凭 ChatGPT 登录或各提供商 API key 使用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- /model 目录接入 Anthropic、OpenAI、DeepSeek、Qwen、Gemini、Grok、GLM、Kimi 等模型家族
-- OpenAI 兼容端点逃生通道（vLLM/OpenRouter/内部网关，custom:<model-id>）
-- 4 个内置子代理与 /goal 执行-验证-修复循环
-- 本地 whisper.cpp 音频转录与本地 PDF 处理，原始文件字节不上传
+- 多模型接入：内置 Anthropic/OpenAI/DeepSeek/Qwen/Gemini/xAI/GLM/Kimi 目录，并可接任意 OpenAI 兼容端点
+- 兼容 Claude Code 插件/技能/子代理/MCP/hooks 格式
+- 4 个内置子代理、Plan 模式与 /goal 执行-验证-修复循环
+- 本地 whisper.cpp 音频转录与本地 PDF 处理，附件原文不上传
 
 ## 适用场景
 
-- 在终端里用自然语言驱动 agent 重构、检索与解释代码
-- 复用已有的 Claude Code 插件、技能与 MCP 服务器
-- 通过 OpenAI 兼容端点接入自建或本地模型服务
+- 在终端中用自然语言让 agent 规划并执行代码修改
+- 复用已有的 Claude Code 插件与技能而无需迁移
+- 按预算在不同模型提供商之间切换编码工作流
+- 本地转录会议/语音附件并让模型基于文本处理
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **A model-agnostic coding agent CLI with Claude Code-compatible extensions.**
-> L20: **Complete agent runtime** — More than a chat wrapper: it covers planning, execution, memory, context management, a
-> L198: - **MCP integration** — stdio + HTTP (with OAuth), `/mcp` management, server tools merge into agent toolset
+> L14: **Model agnostic** — Switch providers at any time with `/model`, or connect any OpenAI-compatible endpoint. One wor
+> L16: **Claude Code-compatible extensions** — Reuse plugins, skills, sub-agents, MCP servers, and hooks built for Claude 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `832aac42cc59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ec02fc601e22` · [字段定义](../../DATASET.md)*

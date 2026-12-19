@@ -2,44 +2,45 @@
 
 ⭐ 40 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/perso-ai/perso-dubbing-plugin) · [官网](https://perso.ai/dubbing) · 组织维护
 
-**供编程 Agent 使用的视频配音/字幕/剪辑技能插件**
+**让编码代理调用 API 为视频配音、做字幕与剪辑的插件**
 
-面向 Claude Code、Cursor、Codex、Antigravity 等编程 Agent 的插件（Agent Skills）：通过对话指令调用 Perso Dubbing API 完成视频多语言配音、唇形同步、人声/伴奏分离、语音转字幕、字幕翻译与烧录、短视频剪辑。字幕样式烧录、SRT 翻译、按时间码剪辑在本地（ffmpeg）免费运行；配音、唇形同步、人声分离、STT 在 Perso 服务器按秒计费。需 Node.js 18+，支持 npx 或 skills.sh 安装。
+一个面向编码代理（Claude Code、Codex、Cursor 等）的 Agent Skills 插件，通过 Perso Dubbing API 提供视频配音（含声音克隆与唇形同步）、语音分离、语音转 SRT、字幕翻译与样式烧录、竖屏短片切割、AI 高光挑选及文本转语音。字幕翻译/烧录/按时间码剪辑在本地执行且免费，配音等服务器任务按秒或按字符计费，需 Perso 账号登录获取密钥；断点续跑且不重复计费已完成分段。运行仅需 Node.js 18+，本地烧录依赖 ffmpeg。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 视频多语言配音与唇形同步（服务器端，按秒计费）
-- 人声/背景分离，多人场景每人一轨
-- 字幕本地免费处理：12 种样式烧录、SRT 翻译保留时间轴
-- 支持文件、文件夹与 YouTube/TikTok URL 输入
+- 配音支持声音克隆与唇形同步，单次上传输出多语言
+- 字幕翻译保留原始时间轴并做超长/过快行 QA 检查
+- 本地字幕样式烧录（12 种预设）不上传、无需账号
+- 中断任务可从断点恢复，不重复计费已完成部分
 
 ## 适用场景
 
-- 在编程 Agent 里一句话给视频配音成其他语言
-- 给无字幕视频生成 SRT 并翻译成多种语言
-- 从长视频按时间码或 AI 选段生成 9:16 竖屏短片
+- 把视频课程或内容批量配音成多种语言
+- 为无字幕视频生成原语言 SRT 并翻译成目标语言
+- 从长视频切出竖屏短片或 AI 挑选高光片段
+- 把脚本或文档转成带所选音色的音频文件
 
 ## 场景标签
 
-`语音合成` `视频生成` `语音识别` · 领域:内容生成
+`语音合成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Every video, every language. Dub, subtitle, and clip right from your coding agent.**
-> L44: **Codex · Antigravity · anything else**: `npx perso-dubbing` detects your hosts and installs into each — or, cross-
-> L84: **MIT, free and open-source.** Everything that runs on your machine costs nothing and needs no account: styling and
+> L80: One run takes a file, a whole folder, or a YouTube/TikTok URL and dubs it into several languages from a single uplo
+> L96: **MIT, free and open-source.** Everything that runs on your machine costs nothing and needs no account: styling and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8955491091f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `59f6ebfc984c` · [字段定义](../../DATASET.md)*

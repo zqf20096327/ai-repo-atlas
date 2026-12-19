@@ -2,9 +2,9 @@
 
 ⭐ 39 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
 
-**将 Google Antigravity CLI 转为多协议 API 的 Go 网关**
+**将 Antigravity CLI 转成 Anthropic/OpenAI/Gemini API 的 Go 网关**
 
-单二进制 Go 网关，把官方 Google Antigravity CLI（agy）的上游流量转换为 Anthropic、OpenAI、Gemini 三种标准 API 端点，并在 ：18891 提供 Web 管理台做多 Google 账号池管理：支持逐账号 HTTP/SOCKS5 代理、模型白名单、受限 API key 与备用故障转移，提供 round-robin/fill-first/weighted-rr 等 5 种路由模式。9 个模型含 8 个对话模型与 1 个图像生成模型。面向需要把 agy 接入 Claude Code、Codex、Cursor 等客户端的开发者。要求 Go 1.26+（源码构建）与已安装的官方 agy CLI；Python 3.10+ 用于 900K 上下文补丁。
+单二进制 Go 网关，把官方 Google Antigravity CLI（agy）与 Google AI Ultra 第三方 OAuth（pi-ultra/*）转为标准 Anthropic、OpenAI、Gemini 协议 API，并在 :18890 提供多协议端点、:18891 提供多账号 Web 管理控制台。支持双官方上游通道、每账号独立代理与配额监控、Quota-Balanced 调度与自动故障转移；核心网关无运行时依赖，支持 Docker Compose 部署与源码构建（Go 1.26+）。需本机安装官方 agy CLI 并完成 Google OAuth 登录方可使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 同时暴露 Anthropic /v1/messages、OpenAI chat/responses/images 与 Gemini /v1beta 端点
-- Web 控制台多账号池：逐账号代理、白名单、受限 key、Standby 备用转移
-- 多轮对话粘滞路由：Turn 2 起固定账号以保持 prompt cache
-- 单静态二进制内置 Web UI，空闲 worker 自动休眠
+- 将 agy ACP 与 pi-ultra OAuth 转为 Anthropic/OpenAI/Gemini 四种 API 协议
+- 多账号池：独立代理、配额监控、Quota-Balanced/round-robin 等调度策略
+- 单静态二进制、内置 Web UI，核心网关零运行时依赖
+- 支持文本 PDF、图片输入及可选扫描件/音视频转发
 
 ## 适用场景
 
-- 让 Claude Code / Codex / Cursor 通过本地网关调用 agy 上游
-- 集中管理多个 Google 账号并按策略路由请求
-- 为客户端提供兼容 OpenAI 格式的图像生成/编辑接口
+- 让 Claude Code、Codex 等客户端接入 Antigravity / Google AI Ultra 配额
+- 团队统一管理多个 Google 账号与配额调度
+- 为 OpenAI SDK 或 Gemini CLI 提供本地兼容端点
 
 ## 场景标签
 
-`模型网关` `图像生成` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Turn the Google Antigravity CLI (<code>agy</code>) into standard Anthropic, OpenAI, and Gemini APIs, with a web con
-> L20: The gateway serves AI APIs on `:18890` and a web admin console on `:18891`. All upstream traffic goes directly thro
-> L24: - **Multi-Account Pool (`:18891`)**: Manage multiple Google accounts in one place, with per-account HTTP/SOCKS5 pro
+> L3:  Turn the official Google Antigravity CLI (<code>agy</code>) and Google AI Ultra third-party OAuth (<code>pi-ultra/*
+> L24: - **Multi-Protocol APIs (`:18890`)**: Anthropic `/v1/messages`, OpenAI `/v1/chat/completions` and `/v1/responses`, 
+> L27: - **Multi-Account Pool (`:18891`)**: Manage multiple Google accounts across both lanes in one console, with per-acc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f2c1031e6d83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e0bf4d284ff0` · [字段定义](../../DATASET.md)*

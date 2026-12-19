@@ -2,9 +2,9 @@
 
 ⭐ 109 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/varium-ai/bosapi) · [官网](https://bosapi.net/) · 组织维护 · 中文 README
 
-**自托管 AI 网关：托管上游密钥、下发团队配额密钥并脱敏**
+**给工程团队的自托管 AI 安全网关：托管密钥、配额与审计**
 
-Go + React 编写的自托管 AI 网关，面向工程团队与编码 agent：在自有服务器保管上游 API 密钥与官方订阅 OAuth 会话，签发按团队隔离、带 QPS 限额与滚动预算的网关密钥，并在内存中对提示中的凭据类内容脱敏后转发。支持 OpenAI Chat Completions、Responses、Anthropic Messages、Gemini 四种接口。MIT 社区版限 2 个组织、10 个网关密钥，0% 加价；商业能力（自动路由、专有检测器等）不在源码树内。通过 Docker Compose 从源码构建部署，依赖 MySQL 8.4 与 Redis 7.4。
+用 Go + React 构建的自托管 AI 网关控制面：在自有服务器上保管上游 API key 与官方订阅 OAuth 会话，向团队发放带 QPS 限制与滚动预算的受限网关 key，在内存中对凭据类模式脱敏，并按 Request ID 记录审计证据。通过 OpenAI Chat Completions、Responses、Anthropic Messages、Gemini 多协议接口接入 Claude Code、Codex、Cursor、Cline、Gemini CLI 及标准 SDK。社区版限 2 个组织与 10 个网关 key，含 MFA/RBAC 管理台与 5 语言本地化。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Go + React 编写的自托管 AI 网关，面向工程团队与编码 agent：�
 
 ## 能力要点
 
-- 保管上游密钥与官方订阅 OAuth 会话，签发带 QPS/滚动配额的团队密钥
-- 内存中凭据脱敏与 Request ID 审计证据（7 天过期、不存原始提示）
-- 多协议路由：OpenAI Chat Completions / Responses、Anthropic Messages、Gemini
-- MFA、RBAC、组织隔离与 5 语言本地化控制台
+- 上游密钥与官方订阅 OAuth 会话自托管保管，0% token 加价
+- 受限团队 key：按 key 限制模型、QPS 限额与日/月滚动配额熔断
+- 内存中凭据脱敏（0 外部 API 调用）与 Request ID 审计证据（7 天过期）
+- 多协议路由：Chat Completions / Responses / Anthropic Messages / Gemini 接口
 
 ## 适用场景
 
-- 为团队的 Claude Code / Codex / Cursor 统一配发受控 API 密钥
-- 防止未撤销的主密钥泄露或重试循环耗尽月度预算
-- 追溯哪个工具消耗了多少 token 并留存安全事件审计
+- 为团队发放受控网关 key，替代在 .env 与笔记本里散落上游主密钥
+- 让 Claude Code / Codex / Cursor 等编码代理统一走自有网关
+- 跟踪各工具的真实 token 用量并设置预算熔断
+- 在提示词转发上游前自动脱敏误粘贴的凭据
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Go + React 编写的自托管 AI 网关，面向工程团队与编码 agent：�
 ## 证据(README 行号)
 
 > L5:  The open-source, self-hosted AI gateway for engineering teams and coding agents.
+> L35: **BOS API** puts a lightweight Go + React control plane on your own infrastructure:
 > L38: - **Built for AI coding agents & multi-protocol routing** — Connect **Claude Code, Codex, Cursor, Cline, Gemini CLI
-> L165: The MIT-licensed **BOS API Community Edition** is **free forever with 0% token markup**—purpose-built for individu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f3da58f8a9c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5996f366dcea` · [字段定义](../../DATASET.md)*

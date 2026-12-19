@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/sudoingX/qwen4-35b-mtp) · 个人维护
 
-**让 llama.cpp 打开 Qwen4-35B MTP 头的本地推理加速脚本与基准**
+**在自有 GPU 上用 llama.cpp 开启 Qwen4 MTP 解码提速**
 
-围绕 llama.cpp 两个 flags（--spec-type draft-mtp / --spec-draft-n-max）的实测配方仓库：启用 unsloth GGUF 内置的多 token 预测头，在 RTX 3090、RTX 5090 笔记本与 AMD Strix Halo（Vulkan）上测得 1.45-2x 的解码加速，附 1M 窗口深度位置的提升数据。仓库提供 serve.sh（启动前检查 llama-server、模型分片与显存，OOM 时自动降窗重试）、probe.py 与 depth.py 测速脚本，维护跨显卡的配对 A/B 速度表，并通过 llama-server 提供 OpenAI 兼容 API。
+面向本地部署者的 llama.cpp 配置与测量脚本集：Qwen4-35B-A3B 的 GGUF 自带 MTP 头，两个 `--spec-type draft-mtp` 相关 flag 即可开启推测解码。仓库提供 serve.sh（启动前检查 VRAM、启动后发真实请求、内存不足时自动下调窗口）、probe.py 与 depth.py 做单卡 A/B 与深度测量，并维护多卡速度表。要求 llama.cpp b12969+，支持 CUDA/Vulkan/ROCm。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 两个 llama.cpp flags 启用 GGUF 内置 MTP 头，无需单独 draft 文件
-- serve.sh 启动前自检引擎/模型/显存，OOM 自动缩减窗口并降级 -bs
-- probe.py/depth.py 配对 A/B 测速，接受社区 PR 扩充速度表
-- 在 CUDA/Vulkan/ROCm 后端与多厂商显卡上均可运行
+- 两个 llama.cpp flag 开启 GGUF 内置 MTP 头，实测单聊 1.45-1.71x、深处约 2x 解码
+- serve.sh 启动前自检 engine/模型/显存，OOM 时按 4,096 token 步进下调窗口
+- probe.py/depth.py 输出 MTP 开关配对 A/B 数据，供向速度表提交各行
+- 以 llama-server 提供 OpenAI 兼容 API（127.0.0.1:8080/v1）
 
 ## 适用场景
 
-- 本地部署 Qwen4-35B-A3B 时提升长上下文解码速度
-- 在自家显卡上复现 MTP 开关的 A/B 基准并提交数据
-- 给聊天 UI 或 agent 提供 OpenAI 兼容的本地推理端点
+- 在自己 RTX 3090/5090 或 Strix Halo 上本地跑 Qwen4 并加速解码
+- 为特定显卡复现或贡献 MTP 基准数据行
+- 在 128GB 统一内存机器上把 1M 窗口整个放进 GPU 运行
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L1: # Qwen4-35B-A3B MTP: up to 2x decode in llama.cpp, on your own hardware
 > L3: Two llama.cpp flags turn on the multi-token-prediction head that already ships inside unsloth's Qwen4-35B-A3B GGUF. 
-> L5: `serve.sh` starts it with the measured config and checks the engine, the model and the VRAM before and after the sta
-> L49: ## Run it
+> L53: ## Run it
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `cd91e552182a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `745403bbb328` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 398 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
-**面向实证研究者的 Agent 原生因果推断与计量经济学 Python 工具包**
+**供研究者与 AI agent 共用的因果推断/计量经济学 Python 工具包**
 
-提供覆盖 Stata/R 日常计量工作流的 Python 工具包，包含回归、DID、IV、断点回归、合成控制、双重机器学习等估计器（2,274 个函数、99 个子模块）。人机共用同一 API：每个函数带机器可读 schema，并捆绑 MCP 服务器供 Agent 直接调用；研究协议文件使 Agent 运行可核验。从 PyPI 安装，Python 3.10–3.13，支持 Linux/macOS，内置 15 个离线数据集。Stata/R 数值一致性按函数分等级标注，非全部逐位一致。
+面向实证研究者的 Python 工具包：一个 `import statspai as sp` 覆盖回归、DiD、IV、断点回归、合成控制、双重机器学习等日常 Stata/R 工作流。人机共用同一 API，每个函数带机器可读 schema，并内置 MCP server 供 agent 直接调用。核心机制是研究协议（protocol）：估计前把分析设计写入文件、分步审批、可验证重跑一致性。限制：部分估计量仅有 API 稳定保证，无数值对齐声明，需查 validation_status。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 人机共用同一 API，函数自带机器可读 schema，捆绑 statspai-mcp 服务器
-- 研究协议：估计前落盘、运行记录完整性与可复现性核验命令
-- Stata 风格 vce 语法与 29 个估计器对 Stata 18 的 1e-6 数值锚定
-- 15 个离线内置数据集及 5 个首次使用时校验 SHA-256 的真实数据集
+- 研究协议机制：预先声明分析、审批节点、verify 命令核验记录完整性与可复现性
+- 内置 statspai-mcp server，暴露估计器给 MCP 客户端；每个函数有机器可读 schema
+- 提供 Stata/R 风格 API 与 sp.stata()/sp.from_stata() 命令翻译，29 个估计量标准误对标 Stata 18（1e-6 预算）
+- 自带 15 个离线数据集，另按 SHA-256 校验拉取 5 个真实数据集
 
 ## 适用场景
 
-- 让 AI Agent 执行计量分析并保留可核查的运行记录
-- 从 Stata/R 迁移到 Python 做实证研究
-- 发表前核验估计结果的可复现性与协议一致性
+- 让 coding agent 跑实证分析，同时用协议文件核查它做过的每一步
+- 从 Stata/R 迁移到 Python 做因果推断，沿用熟悉的命令风格
+- 经济学论文的稳健性检验与发表表格生成（LaTeX/docx 导出）
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L24: StatsPAI is an agent-native Python toolkit for empirical researchers. One `import statspai
 > L29: machine-readable schema, and the bundled MCP server lets an agent call it
-> L82: - Agent-native access: every public function is registered with a
+> L118: StatsPAI is not a promise that every Stata/R command is bit-for-bit identical.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8ad74c6dc86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e1c64bcc82ce` · [字段定义](../../DATASET.md)*

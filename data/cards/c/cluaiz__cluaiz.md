@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cluaiz/cluaiz) · [官网](https://cluaiz.com) · 组织维护
 
-**本地 AI 推理引擎：多模态模型、agent 与统一 API 单进程运行**
+**本地 AI 推理引擎：多模态、代理与工具经统一 API 交付**
 
-用 Rust 编写的推理引擎：GGUF 模型经 llama.cpp 运行，语音与视觉模型经 ONNX Runtime 运行，聊天、视觉、语音、转录与嵌入共享同一进程、模型库与 OpenAI 兼容 API。加载前测量空闲 GPU 内存与 RAM 自动决定层放置与上下文，支持超过显存+内存的 MoE 模型从磁盘流式读取。提供 agent（读写文件、执行命令前询问）、工具/MCP 接入、经确认的项目记忆与审计日志。提供 Windows/macOS/Linux 安装脚本与桌面 App。
+用 Rust 编写的本地 AI 引擎：聊天、视觉、语音合成/转录与嵌入共享一个进程、一个模型库和一个 OpenAI 兼容 API。每次加载模型前测量空闲 GPU 显存与 RAM，自动决定层放置、上下文与 KV cache；MoE 专家在内存不足时可从 SSD 流式读取。代理可读写文件并执行命令，默认沙箱、变更前询问并记录审计日志；技能、插件与 MCP 服务器提供扩展，数据可存于文件、SQLite、Postgres、MySQL 或 MongoDB。通过安装脚本分发，支持 Windows/Linux/macOS。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 聊天、视觉、语音、转录与嵌入共用一个进程与一个 API
-- 每次加载前测量 GPU/RAM 自动放置模型层，MoE 专家可从 SSD 流式读取
-- OpenAI 兼容 API，MCP 客户端可经 cluaiz mcp-server 接入
-- agent 默认沙箱运行、写操作前询问并记录审计日志
+- 每次加载前测量 GPU/RAM 并自动规划模型放置，`cluaiz show` 打印决策依据
+- 聊天、视觉、语音、转录与嵌入共用一个进程、模型库与 OpenAI 兼容 API
+- MoE 模型超过 VRAM+RAM 时从 SSD 流式运行（含专家预取与缓存）
+- 代理默认沙箱运行、变更前询问、全操作写入审计日志
 
 ## 适用场景
 
-- 在一台机器上同时跑聊天、语音与嵌入而不部署多个服务
-- 让 agent 在指定文件夹内读写文件并执行命令
-- 在显存有限的 GPU 上运行超过显存+内存容量的 MoE 模型
-- 把现有 OpenAI 客户端指向本地引擎
+- 在没有独立 GPU 或显存有限的机器上运行大模型
+- 用一个服务同时给应用提供聊天、语音与嵌入接口
+- 让代理在文件夹内读写文件、执行命令并保留审计记录
+- 接入 Claude Desktop、Cursor 等 MCP 客户端
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: The AI engine where models, voice, vision, memory, tools, agents and workflows work as one, under your control, in e
 > L20: Models that think, see, listen, speak and remember, behind one OpenAI-compatible API, on your machine
-> L132: Under the hood, GGUF models run on llama.cpp and speech and vision models on
+> L25: Agents read, edit and run commands, and ask before they touch. Skills, plugins and MCP servers teach it something
+> L66: |**Your existing apps**|OpenAI-compatible routes, plus CEP (JSON-RPC 2.0) over HTTP, MCP or a C library for everyth
+> L134: Under the hood, GGUF models run on llama.cpp and speech and vision models on
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `efde1a9eb979` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e19643f41264` · [字段定义](../../DATASET.md)*

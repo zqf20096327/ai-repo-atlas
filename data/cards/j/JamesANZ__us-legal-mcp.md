@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JamesANZ/us-legal-mcp) · [官网](https://glama.ai/mcp/servers/@JamesANZ/us-legal-mcp) · 个人维护
 
-**向 AI 工作流提供美国法律检索的 MCP 服务器**
+**为 AI 编程环境提供美国法律法规检索的 MCP 服务器**
 
-一个 MCP (Model Context Protocol) 服务器，将 Congress.gov、Federal Register、CourtListener、GovInfo 及 OCC/SEC/CFTC 等监管机构新闻源接入 Cursor、Claude Desktop 等 AI 环境。提供法案检索、法案文本版本、法院判例、多源联合检索与数字资产立法（GENIUS Act、CLARITY Act）策展查询等工具。无需 API key 即可运行（可选 key 获得增强访问），可选设置 Jev/TypeSafe key 做高置信度结果过滤，未设置时回退关键词评分。通过 npm 全局安装或源码构建，需 Node.js 18+。
+基于 Node.js/TypeScript 的 MCP 服务器，向 Cursor、Claude Desktop 等 AI 环境暴露检索工具：搜索国会法案、Federal Register 法规、CourtListener 判决，读取现行 US Code 与 eCFR（经 Pandex，需其 API key），并聚合 OCC/SEC/CFTC 等监管机构新闻与数字资产法案参考。多数数据源无需 API key 即可运行；可选 Jev/TypeSafe key 对搜索命中做相关性过滤。法律文本覆盖仅限当前版本，不含历史版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 Congress/Federal Register/CourtListener/GovInfo 及 6 个监管机构新闻源
-- 无需 API key 开箱即用，可选 key 增强访问
-- 可选 Jev 高置信度过滤（默认阈值 0.85），不可用时回退关键词评分
-- 数字资产立法策展查询（GENIUS Act、CLARITY Act）
+- 约 20 个 MCP 工具：法案/法规/判决检索与条文读取
+- 多源同时搜索（search-all-legal）与数字资产监管专项搜索
+- 可选 Jev 相关性过滤，不可用时回退关键词排序
+- 多数数据源无需 API key，USC/eCFR 五个工具需 Pandex key
 
 ## 适用场景
 
-- 法律研究者快速检索法案、法规与法院判例
-- 政策分析师追踪立法与监管动态
-- 开发者在其应用中接入权威法律数据
+- 在 Cursor 或 Claude Desktop 中检索与项目相关的美国法案
+- 法律研究者快速查阅判决与法规文本
+- 开发者应用内接入权威法律数据源
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: An MCP (Model Context Protocol) server that brings authoritative US legal information into AI coding environments li
-> L220: **Built with:** Node.js, TypeScript, MCP SDK
+> L243: **Built with:** Node.js, TypeScript, MCP SDK
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `dc5e5115cc9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9fb6995ecd2a` · [字段定义](../../DATASET.md)*

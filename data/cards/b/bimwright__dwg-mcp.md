@@ -2,9 +2,9 @@
 
 ⭐ 52 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bimwright/dwg-mcp) · [官网](https://bimwright.dev/dwg-mcp) · 组织维护 · 中文 README
 
-**把 MCP AI 客户端接入本地 AutoCAD 的网关，操控 DWG 图纸**
+**连接 MCP AI 客户端与本地 AutoCAD 的网关，读写 DWG**
 
-通过 AutoCAD 原生 ObjectARX .NET API 将 MCP 客户端连接到本地 AutoCAD 2022-2027 会话，本地 stdio 传输、无云端中转。提供 84 个类型化工具（10 个工具集，裸启动 60 个），覆盖查询审计、绘图修改、块/标注/尺寸、视图截取、DXF 导出、C# 脚本与 ToolBaker。安全机制包括 --read-only 模式（31 个只读工具）、PID/文档确认、原子批处理，并始终阻断 LISP 执行。安装方式为 PowerShell Setup ZIP 或源码构建，依赖 Windows 版 AutoCAD。
+面向使用 MCP 客户端操作 AutoCAD 图纸的工程师：通过 ObjectARX .NET API 连接本地 AutoCAD 2022-2027 会话，提供 84 个类型化工具（默认 60 个），覆盖实体/图层/块查询、几何绘制与修改、标注与尺寸、视图截图、DXF 导出、系统变量读写和 Roslyn C# 脚本执行。传输为本地 stdio 加环回 TCP/命名管道，带会话令牌认证；支持 --read-only 模式（31 只读工具）、PID/文档确认和原子批处理，永久阻止 LISP 执行。支持 Windows 安装包、PowerShell 脚本或源码构建安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 84 个类型化 MCP 工具，分 10 个工具集（裸启动 60 个）
-- --read-only 模式与 32 字节会话令牌认证的本地回环传输
-- Roslyn 同步 C# 脚本与 ToolBaker 工具烘焙
-- 始终阻断 dwg_run_lisp，提供 .lsp 检查替代路径
+- 84 个类型化 MCP 工具（默认 60 个）覆盖查询、绘制、标注、导出
+- 本地 stdio 加环回 TCP/命名管道传输，会话令牌认证，无云中继
+- --read-only 模式、PID/文档确认、原子批处理与 LISP 永久阻止
+- Roslyn C# 脚本执行与 ToolBaker 工具烘焙机制
 
 ## 适用场景
 
-- 让 AI 客户端审计大型 DWG 文件并分层报告
-- 通过自然语言指令在 AutoCAD 中绘图和修改实体
-- 捕获图纸视图图像并导出 DXF
-- 将重复性 CAD 工作流固化为可复用工具
+- 用 AI 客户端审计大型 DWG 文件的图层与实体分布
+- 通过对话让代理绘制、修改几何并添加标注尺寸
+- 捕获 AutoCAD 视口图像用于图纸目视检查
+- 把重复工作流烘焙为可复用工具
 
 ## 场景标签
 
- · 领域:CAD/BIM 工具
+ · 领域:CAD/AEC 工具
 
 ## 证据(README 行号)
 
-> L5:  Local Model Context Protocol (MCP) gateway for Autodesk AutoCAD 2022-2027.
 > L18: `dwg-mcp` connects MCP-capable AI clients (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Herme
-> L27: |MCP protocol|MCP stdio (Tools, Prompts, explicit permission annotations, response budgets)|
+> L5:  Local Model Context Protocol (MCP) gateway for Autodesk AutoCAD 2022-2027.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `84513ab67951` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a1a201846554` · [字段定义](../../DATASET.md)*

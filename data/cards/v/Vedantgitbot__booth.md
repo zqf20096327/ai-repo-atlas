@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
 
-**LLM 输出的零依赖校验检查点层，供开发者把关模型响应**
+**为 LLM 应用提供结构化输出检查点的 Python 库**
 
-BOOTH 是一个 Python 检查点库，插入在 LLM 响应与应用下一步动作之间：对模型输出做解析、歧义检测、置信度阈值（默认 0.7）与自定义校验，返回含 ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED 五种状态的 BoothResult；check_with_evidence() 用调用方提供的比较器核对答案与证据。零依赖、提供商无关，应用自带模型调用函数。附基准说明：作者声明这些是小规模记录运行，非准确率保证。
+零依赖的 Python 检查点层，插在 LLM 响应与应用下一步动作之间，返回结构化 BoothResult（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）。提供同步 check()、异步 acheck() 与基于自备比较器的 check_with_evidence()，覆盖解析、歧义、置信度阈值（默认 0.7）与证据一致性检查，支持自定义输出指令后缀与 provider 原生响应解析。模型调用由应用自持，库本身不接入任何 provider。MIT 许可，经 PyPI 安装，README 明确说明结果不构成事实正确性保证。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ BOOTH 是一个 Python 检查点库，插入在 LLM 响应与应用下一步动�
 
 ## 能力要点
 
-- 三种 API：booth.check()、check_with_evidence()、acheck()（异步）
-- 五种状态码与 result.method/call_failed 等诊断字段
-- check_with_evidence() 本身不调用 LLM，用调用方提供的比较器核验证据一致性
-- 零依赖、provider-agnostic，支持自定义 parse_fn 与 suffix
+- 三种检查点 API：check()、check_with_evidence()、acheck()，输出结构化状态码
+- 证据一致性检查由应用提供比较器（关键词匹配或 NLI 模型）
+- 零依赖、provider 无关，模型调用函数由应用传入
+- 支持自定义输出后缀与 provider 原生响应格式的 parse_fn
 
 ## 适用场景
 
-- 生产应用中拦截低置信度、歧义或解析失败的模型输出
-- 用证据比较器核对模型回答是否与文档/政策一致
-- 为数学与多步推理任务调整输出指令以保留思考空间
+- 拦截 LLM 应用中低置信、歧义或解析失败的输出
+- 用证据比较器阻止与文档相矛盾的回答
+- 本地小模型场景下区分模型调用失败与检查不通过
 
 ## 场景标签
 
- · 领域:LLM 基础设施/输出可靠性
+ · 领域:LLM 基础设施/可靠性
 
 ## 证据(README 行号)
 
 > L36: BOOTH adds a checkpoint between an LLM response and your application's next action. It returns a structured `BoothR
 > L225: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
-> L263:  A reusable decision layer, not another full LLM framework.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `25d657071004` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b49bc6e5f7db` · [字段定义](../../DATASET.md)*

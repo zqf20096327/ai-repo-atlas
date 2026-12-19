@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/conorbronsdon/agent-context-os) · [官网](https://chainofthought.show/go/agent-context-os) · 个人维护
 
-**为编码 Agent 提供跨宿主的 Git 持久化上下文与工作流层**
+**跨编码 Agent 的 Git 托管上下文与工作流层，供开发者使用**
 
-Context OS 将项目持久上下文（身份、进行中工作、决策记录、工作流）保存在 Git 管理的 Markdown 仓库中，供多个编码 Agent 读取和更新。Claude Code、Codex、OpenClaw、OpenCode、Cursor CLI、Devin CLI 与 Hermes Agent 提供一等适配器，适配器路由到共享仓库状态，通过确定性生命周期内核把经审阅的 setup/checkpoint/end 请求转换为带哈希校验的提案与回执。提供从 ChatGPT、Claude、Gemini 等来源的迁移工作流，导入是选择性的，外部能力默认不启用。
+Context OS 将持久项目上下文（身份、当前工作、决策记录、工作流）以纯 Markdown 文件存放在 Git 仓库中，供 Claude Code、Codex、Hermes、OpenClaw、Cursor、Devin 等编码 Agent 读写。各宿主通过一等适配器接入共享仓库状态，由确定性生命周期内核把 setup/checkpoint/end 请求转为哈希校验的提案与回执，更新需人工审查后应用。迁移工作流支持从 ChatGPT、Claude、Gemini 等来源选择性导入上下文。Cursor IDE 路径为实验性。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Context OS 将项目持久上下文（身份、进行中工作、决策记录、
 
 ## 能力要点
 
-- 7 个编码 Agent 的一等适配器共享同一仓库状态
-- 生命周期操作产出哈希校验的提案与回执，经人工审阅后应用
-- 发布资产附带 SHA256SUMS 与离线校验文件
-- 选择性迁移工作流将既有聊天与指令转为可审阅文件
+- Git 托管的持久上下文：身份、项目、决策、工作流以纯 Markdown 存储
+- 确定性生命周期内核：哈希校验提案与回执，变更经审查后应用
+- 多宿主一等适配器（Claude Code/Codex/Devin/Hermes 等），宿主原生记忆保持分离
+- 选择性迁移工作流：清单化→分类（保留/核验/跳过/归档）→映射到规范文件
 
 ## 适用场景
 
-- 在 Claude Code 与 Codex 之间延续同一项目的上下文与决策
-- 把散落在聊天记录中的项目上下文整理为可审阅的仓库文件
-- 团队希望编码 Agent 遵循固定工作流并留存决策日志
+- 在多个编码 Agent 之间延续同一项目的上下文与工作流
+- 整理散落在聊天记录和项目指令中的持久决策
+- 为个人或团队项目建立可审查的 Agent 会话交接机制
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Keep durable project context and workflows in a Git-backed repository that supported coding agents can read and upda
 > L13: Chat history, project instructions, and copied prompts drift apart. Context OS is a Git-backed context and workflow
+> L15: Claude Code, Codex, OpenClaw, OpenCode, Cursor CLI, Devin CLI, and Hermes Agent have
 > L18: adapters route to shared repository state, with a deterministic lifecycle kernel
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `31a18ce6ffe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `823c74545b5f` · [字段定义](../../DATASET.md)*

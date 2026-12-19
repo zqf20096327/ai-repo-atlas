@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sesantanajr/hermes-atlas-evolution) · 个人维护
 
-**Hermes Agent 运维插件：自改进观测、课程沉淀与可撤销维护**
+**Hermes Agent 的日常体检、错误学习与可撤销维护插件**
 
-以 Hermes Agent 插件形式运行，将重复出现的工具错误量化为一句式教训（>=3 次跨会话命中、p<0.10 显著性门槛，无效教训自动退役），按 profile 计算 0-100 演化指数，检测更新后漂移，提供 fleet 视图、每日离线 doctor 检查、网关 systemd 路径修复、插件/技能清理与系统 apt 升级，全部操作带备份与一步撤销。Assist/Auto/Manual 三种模式，零依赖、零遥测、不存储对话文本。要求 Hermes Agent >=0.23.1 与 Python 3.11-3.14。
+以 Hermes Agent 插件形式运行的维护工具：将重复的工具错误与同轮恢复转化为带统计验证的经验教训，按 profile 输出 0–100 演化指数，清理 MEMORY.md/USER.md 重复条目、闲置插件与技能，监控网关内存与更新后漂移，可选 root 权限的 Debian/Ubuntu apt 维护。提供 15 屏终端菜单与 Web 面板，所有自动/批准动作均记录一步撤销。仅依赖 Python 标准库，零遥测，需 Hermes Agent >= 0.23.1 与 git。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 重复失败转化为量化教训（显著性测量、无效自动退役）
-- 每 profile 演化指数 0-100 与 7 天差值
-- 所有变更落盘前复验并记录于 decisions，一步撤销
-- 零依赖（stdlib）、零网络调用、零遥测
+- 错误→恢复因果配对并生成带 %/call 或 /day 度量的 lessons
+- 每日 per-profile Evolution Index（0–100）五维分解
+- Assist/Auto/Manual 三档自治模式与一键撤销审计
+- 跨 profile fleet 观测、离线 doctor 与更新后漂移检测
 
 ## 适用场景
 
-- 管理多个 Hermes profile 的健康与版本漂移
-- 把 agent 重复犯的工具错误沉淀为可复用教训
-- 安全地清理死插件、重复技能与重复记忆条目
+- 长期运行的 Hermes Agent 出现重复工具错误需要总结经验
+- 清理多个 profile 的重复记忆、闲置插件与技能
+- Hermes 更新后检查漂移并保持网关健康
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L1: Atlas Evolution — Self-improvement, fleet observability, and reversible care for Hermes Agent
-> L6: Turns recurring tool errors into measured one-sentence lessons, tracks whether every profile is evolving (`0–100`), 
-> L22: **Atlas Evolution** (`hermes-atlas-evolution`) observes every profile from inside Hermes without storing conversati
+> L1: Atlas Evolution — Causal self-improvement, sub-millisecond fleet observability, and zero-conflict reversible care fo
+> L55: Requires **Hermes Agent `>= 0.23.1`** (fully optimized through **`1.0.0+`**) and `git`. Plugins are loaded per prof
+> L59: hermes plugins install hermes-atlas-evolution
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7f9a855ccae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2c772f5520c5` · [字段定义](../../DATASET.md)*

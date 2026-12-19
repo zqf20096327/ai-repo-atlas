@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdom.oqura.xyz) · 组织维护
 
-**为编码 agent 记录会话并把文件变更链接到请求的工具**
+**记录编码 Agent 会话并链接文件变更来源的本地工具**
 
-本地运行的记录层：通过 hooks/扩展捕获 Claude Code、Codex CLI 和 Pi 的会话事件，存入项目 .wisdom/ 目录（SQLite、diff、transcript 副本），daemon 不在线时不阻塞 agent。每次提交在 .git 中留下变更与产生它的请求、工具调用步骤的链接；提供 Usage 本地查看器逐轮浏览、跨 agent 读取会话的 skill、团队模式（经 git remote 隐藏 refs 共享）以及 CI 检查。需 Node 24+，npm 全局安装。目前仅在 GitHub 上测试过团队流程。
+Wisdom 通过 hooks/扩展接收 Claude Code、Codex CLI 和 Pi 的会话事件，存入本地 .wisdom/ 目录（SQLite、diff、转录副本），并在 .git 中将每次提交链接到产生它的请求与命令。提供 Usage 本地查看器逐轮浏览会话、跨工具搜索、会话导出为 Markdown、团队模式下通过 git remote 共享会话、CI 校验 agent 提交是否带 guide，可用模型为提交撰写 guide。需 Node 24+，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 通过 hooks/扩展记录 Claude Code、Codex CLI、Pi 会话并存本地 SQLite
-- 提交与产生它的请求、工具调用、diff 双向链接（git blame→会话轮）
-- skill 让任一 agent 读取其他 agent 的会话记录
-- 团队模式经 git remote 隐藏 refs 共享会话，推送前自动脱敏
+- 将文件 diff 链接到产生它的请求、工具调用与命令
+- 统一浏览 Claude Code、Codex 与 Pi 会话，支持跨 agent 读取
+- 从 git blame 追溯到写入该行的会话轮次
+- 团队模式经自有 git remote 共享会话，推送前做敏感信息脱敏
 
 ## 适用场景
 
-- 代码评审时查看某个提交背后的 agent 请求与执行步骤
-- 把上一个 agent 会话交接给另一个 agent 继续工作
-- 团队模式下互相查看各自动 agent 的提交依据
-- 用 Markdown 导出会话写进 PR 或 issue
+- 回顾 agent 会话上下文以辅助代码评审与后续工作
+- 让下一个 agent 从上一个 agent 的实际操作记录接续
+- 团队内查看彼此提交背后的会话记录
+- CI 中校验 agent 提交是否附带 guide 与会话推送
 
 ## 场景标签
 
- · 领域:开发工具/Agent 会话记录
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L10: Wisdom records Claude Code, Codex and Pi sessions on your machine and links every file change to the request, the r
 > L25:  Claude Code, Codex CLI and Pi send events through hooks or an extension to a local daemon on 127.0.0.1, which save
-> L104: Wisdom puts a skill in each connected agent that teaches it two moves: `glance` to see a session's turns, and `ope
+> L64: |Agent|Tested with|Records through|Notes|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `02ea9cc52801` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `255145bd7922` · [字段定义](../../DATASET.md)*

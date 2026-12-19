@@ -2,9 +2,9 @@
 
 ⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/swedishembedded/sven) · [官网](https://agentsven.com) · 组织维护
 
-**给开发者用的键盘驱动终端 AI 编码 Agent**
+**终端键盘驱动的 Rust 编码 AI Agent**
 
-用 Rust 编写的终端 AI Agent，以交互式 TUI 和无头 CI 运行器两种形态工作，同一状态机内核驱动所有入口。给一段自然语言任务后，它读取代码、运行命令、写文件、搜索网页、通过子 Agent 分派子任务，也可由 Markdown 工作流文件驱动。支持 30 余个模型供应商、MCP 客户端/服务器与 ACP 编辑器接入，提供 sven-sdk 将内核嵌入自有应用，harness 以 YAML 定义可验证的 Agent 程序。模型须经 sven 账号、自备 API key 或本地 brain 服务提供。
+用 Rust 编写的终端 AI Agent：以交互式 TUI 和 headless/CI 两种形态运行，基于层级状态机内核，模型只提议动作、不驱动执行。给一句自然语言任务，它读取代码、运行命令、写文件、搜索网页并委派子 Agent。提供 agent/research/plan 三种模式、跨会话记忆与技能、YAML harness 定义 Agent、sven-sdk 嵌入内核，支持 30 多个模型 provider、MCP 与 ACP。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- TUI 与 CI 无头运行共享同一分层状态机内核，模型提议动作但不驱动执行
-- agent/chat/research/plan/sdlc 五种模式与审批机制
-- 30 余个模型供应商、MCP 双端、ACP 编辑器接入
-- sven-sdk 嵌入内核 + YAML harness 定义与验证（run/validate/inspect/replay）
+- TUI 交互与 headless/CI 两种运行形态共用同一状态机内核
+- agent/research/plan 模式与审批机制、跨会话持久记忆
+- YAML harness 定义与 validate/inspect/explain/replay 命令
+- sven-sdk 可将内核嵌入自有应用，支持 MCP 客户端/服务端与 ACP
 
 ## 适用场景
 
-- 在终端里用自然语言完成代码阅读、修改与命令执行
-- 在 CI 中用 Markdown 工作流文件无头运行 Agent 任务
-- 通过本地 brain 服务让 Agent 完全离线运行模型
-- 用 sven-sdk 把 Agent 内核嵌入自己的应用
+- 在终端里让 AI 自主完成读代码、改文件、跑命令的任务
+- 用 Markdown workflow 文件在 CI 中无人值守跑 Agent
+- 接入本地模型在离线环境运行编码 Agent
 
 ## 场景标签
 
@@ -38,7 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: Give sven a task in plain English. It reads your code, runs commands, writes
+> L5: **A keyboard-driven AI agent for the terminal.** Built in Rust, sven works as
+> L27: |**sven** (this repository)|**Runs the agent.** A terminal AI agent that reads code, runs tools and works through t
 > L61: - **More than thirty model providers**, MCP client and server, and ACP for editors.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9a0f9eb1d874` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2ebd3791ae99` · [字段定义](../../DATASET.md)*

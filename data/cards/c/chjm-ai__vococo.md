@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/chjm-ai/vococo) · 个人维护 · 中文 README
 
-**基于 Claude 订阅的个人常驻语音 AI 助理**
+**基于 Claude 订阅的单用户常驻语音 AI 助理**
 
-单用户、常驻、语音优先的个人 AI 助理框架，基于 claude-agent-sdk 构建：TUI/CLI/Web 多渠道共享同一主会话，支持按住说话 STT、TTS 朗读与 Omni 实时通话；提供定时任务调度、Agent 分层委托（最多两层五任务）、Markdown 长期记忆、三档危险操作安全闸与手机审批。依赖 Claude Pro/Max 订阅或 Anthropic 兼容端点，可热切换 DeepSeek/Kimi 等供应商。常驻脚本仅覆盖 macOS，Linux 需自行编写 systemd unit。
+个人 AI 助理项目：以 Claude Pro/Max 订阅（或 Anthropic 兼容端点）为模型后端，单用户常驻运行，提供 TUI/CLI/Web 多渠道共用同一主会话。语音优先：STT 按住说话、TTS 朗读、Omni 实时可打断通话。内置任务管理、定时任务（cron/interval/once）、Agent 分层委托、Markdown 长期记忆、多供应商热切换与三档危险操作审批闸。macOS/Linux 部署脚本仅覆盖 macOS 常驻，Windows 未测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 语音优先：STT、TTS 与可打断的 Omni 实时通话
-- TUI/CLI/Web 多渠道共用一个会话，Web 支持 PWA 手机直达
-- Agent 分层委托与 Git worktree 会话隔离
-- 定时任务支持 cron/interval/once 与固定脚本模式
+- 多渠道（TUI/CLI/Web PWA）共享同一主会话与上下文
+- 语音优先：STT、TTS 与 Omni 实时免提通话（可打断）
+- Agent 分层委托：最多两层、同链五任务的自动派单与回执
+- 定时任务推送与 `vococo doctor` 自检、看门狗防假死
 
 ## 适用场景
 
-- 用语音通话给个人助理派活并管理任务
-- 定时让助理主动推送分析或执行脚本
-- 通过飞书 CLI 处理文档与消息
+- 用语音通话给常驻 AI 助理派活并跟进任务
+- 设置每天定时推送的分析/提醒任务
+- 在 Web 界面管理模型、限额与运行花费面板
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`AI 助手` `语音 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  基于 Claude 订阅 的个人 AI 助理，单用户、常驻、语音优先、多渠道共用一个大脑。
-> L25: - **语音优先** — 按住说话（STT）、TTS 朗读、Omni 实时免提通话（可打断）
-> L150: core/                  agent 循环(claude-agent-sdk)· client 保温池 · prompt 组装
+> L23: - **多渠道，一个会话** — TUI / CLI / Web（自建 PWA，手机浏览器直达）；全端共享同一主会话
+> L282: **前置**:Python ≥ 3.11、uv、一份 Claude Pro/Max 订阅
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6c0f020afcd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8eda013a6c90` · [字段定义](../../DATASET.md)*

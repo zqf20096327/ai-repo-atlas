@@ -1,10 +1,10 @@
 # naftiko/ikanos
 
-⭐ 38 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 个人维护
+⭐ 38 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 组织维护
 
-**为 AI Agent 生成统一能力契约的规范驱动集成引擎**
+**给 AI Agent 提供治理化能力引擎：用 YAML 声明并运行集成**
 
-Ikanos 是一个开源的规范驱动集成能力引擎：用户以单个 YAML 文件声明业务能力，引擎消费现有 HTTP API 与上游 MCP 服务器，将响应结构化为 JSON，并聚合成统一契约，同时以 REST 与 MCP 等多协议对外提供。支持 Bearer/API key/Basic/Digest 认证、多种数据格式转 JSON、Mustache/JSONPath 映射、沙箱脚本步骤、持久化执行与 OpenAPI 导入导出。安装提供 installer 脚本与 Docker 镜像两种途径。
+Ikanos 是一个面向 AI Agent 的集成引擎：用户以 YAML 声明"能力"（capability），每个能力对应一个 Agent 任务，包含 consumes（消费现有 HTTP/gRPC/GraphQL/Smithy/JDBC SQL/MCP 上游）、aggregates（流程编排：步骤、条件、循环、并行、提前退出、暂停询问、持久执行）、exposes（同时以 MCP 与 REST 等协议对外服务）和 binds（密钥注入）。支持多种数据格式转 JSON、OpenAPI 导入导出、GraalVM 内联脚本、可观测性与单 Docker 镜像部署。README 未提供完整安装命令细节，仅指向安装文档（安装脚本或 Docker）。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@ Ikanos 是一个开源的规范驱动集成能力引擎：用户以单个 YAML �
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- YAML 声明能力，无需编写 Java 代码，内嵌 Polychro 校验
-- 同一能力同时以 MCP（工具/资源/提示/Agent Skills）与 REST 提供
-- 消费 HTTP API 与上游 MCP 服务器作为数据来源
-- 持久化执行：长时任务可跨重启恢复，并支持向调用方询问输入
+- YAML 声明式能力定义：consumes/aggregates/exposes/binds 四部分
+- 流程编排支持条件、forEach 循环、并行轨道、elicit 暂停询问与基于 PostgreSQL 的持久执行
+- 同一能力同时以 MCP（tools/resources/prompts 等）与 REST 协议服务
+- 支持 HTTP/gRPC/GraphQL/Smithy/JDBC SQL/上游 MCP 上游接入，多格式转 JSON
 
 ## 适用场景
 
-- 为 AI agent 提供受治理的 MCP 工具与上下文
-- 在遗留或杂乱 API 之上封装统一治理契约
-- 一份领域规范同时服务 REST 与 MCP 多类客户端
-- 整合微服务/单体应用的多个端点为聚合流程
+- 为每个 Agent 任务暴露恰好所需的工具与上下文
+- 为遗留或零散 API 加一层干净的治理契约供 Agent 调用
+- 一份领域定义同时服务 REST 与 MCP 客户端
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Ikanos 是一个开源的规范驱动集成能力引擎：用户以单个 YAML �
 
 ## 证据(README 行号)
 
-> L8: **Ikanos** is the open source capability engine for Spec-Driven Integration.
-> L14: - :robot: **You're building AI agents** — give agents governed MCP tools and Agent Skills without writing handlers,
-> L25: |**Multi-Protocol Servers**|Serve one capability as **MCP** (tools, resources, prompts, agent Skills, MCP Apps), **
+> L8: **Ikanos** is the open source engine that integrates the data and APIs you already own into governed, right-sized ca
+> L26: Ikanos is effectively an agentic workflow engine whose flows run as long-lived MCP tasks, survive a restart with du
+> L43: - :robot: **You're building AI agents** — give agents governed MCP tools and Agent Skills without writing handlers,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `72f6beb9b1a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5c7bf1c94987` · [字段定义](../../DATASET.md)*

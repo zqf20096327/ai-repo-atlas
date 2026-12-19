@@ -4,7 +4,7 @@
 
 **路由到公网开放 AI 服务器的动态代理，统一接口调用**
 
-Dyva 是一个动态代理，通过安全搜索引擎（Shodan、ZoomEye 等）发现公网上的 LLM 及图像/视频/语音服务器并路由调用，提供文本生成、嵌入、视觉、工具调用、图像生成与编辑、视频生成、TTS 和音乐生成的统一接口。核心机制是模型查询语法（按名称、大小、发布日期切片与回退），兼容 ollama/OpenAI/Anthropic API。带前端聊天界面、honeypot 检测与 failover；可能被 CDN 临时封禁（约 4 天）。支持 Linux/Windows/macOS/Android 运行，内存占用低于 300MB。
+Dyva 是一个动态代理，将通过安全搜索引擎发现的 LLM 服务器等开放 AI 主机汇聚为一个池，以统一接口提供文本生成、embeddings、视觉、工具调用、图像/视频/TTS/音乐生成等能力。兼容 Ollama、OpenAI、Anthropic 三种接口，可接入编码工具或桌面 agent。核心机制是模型查询语法（glob、日期/大小谓词、逗号回退、竖线池化），并内置 honeypot 检测与测试探针。README 注明运行时可能触发 CDN 临时封禁，也支持禁用公共调查只用自有主机列表。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Dyva 是一个动态代理，通过安全搜索引擎（Shodan、ZoomEye 等）�
 
 ## 能力要点
 
-- 兼容 ollama/OpenAI/Anthropic API 的统一路由接口
-- 模型查询语法：按名称、大小、发布日期切片与回退（如 qwen>2026>10gb,gemma4）
-- 多源主机发现（Shodan/ZoomEye/Censys 等）与 honeypot 检测、failover
-- 统一支持文本、嵌入、图像/视频生成、TTS、音乐生成等任务
+- 兼容 Ollama/OpenAI/Anthropic 接口的动态路由代理
+- 模型查询语法：glob、回退、池化、按大小/日期切片
+- 内置 honeypot 检测与探测测试工具
+- 提供演示服务器，无需 API key 与安装即可连接
 
 ## 适用场景
 
-- 用统一 API 访问分散的公网开放 AI 服务器
-- 在编码助手或桌面 agent 中替代本地 ollama 端点
-- 通过查询语法按规模和版本筛选可用模型池
-- 仅用自有主机列表搭建企业内部路由
+- 为编码工具或桌面 agent 提供无需注册的模型接入地址
+- 将自有基础设施主机与公网开放主机统一编排调用
+- 按模型大小、发布日期等条件筛选可用模型池
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: **Dyva** is a dynamic proxy that routes to open AI tech such as LLM servers, found on security search engines.¹
-> L21: It's ollama, OpenAI, and Anthropic compatible so you can use it in coding harnesses, desktop agents like hermes, or
-> L52: The varieties of models and heterogeneity of installations are unified through a model query syntax which allows an
+> L21: **Dyva** is a dynamic proxy that routes to open AI tech such as LLM servers, found on security search engines.¹
+> L27: It's ollama, OpenAI, and Anthropic compatible so you can use it in coding harnesses, desktop agents like hermes, or
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `16b87c8540fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `69852b457162` · [字段定义](../../DATASET.md)*

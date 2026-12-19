@@ -2,43 +2,44 @@
 
 ⭐ 35 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/initMAX/zabbix-ai-skills) · [官网](https://www.initmax.com) · 组织维护
 
-**Zabbix 运维 AI 技能集：通过 MCP 自动执行监控管理任务**
+**给运维人员的 46 个 AI 技能，通过 MCP 操作 Zabbix 监控**
 
-由 initMAX 维护的 Zabbix AI 技能集合：每个技能是一个结构化 Markdown 提示词，指挥 AI 客户端通过 Zabbix MCP Server（提供 220 个 Zabbix API 工具）串联多次 API 调用完成实际运维任务。技能覆盖监控排障、问题关联分析、主机/用户添加向导、模板升级与 git 管理、配置审计/备份、容量预测等，以斜杠命令或粘贴提示词方式在 Claude Code、VS Code Copilot、ChatGPT、Cursor、JetBrains AI 等 MCP 兼容客户端中使用。依赖已安装并连接的 Zabbix MCP Server 及相应 API 权限。
+initMAX（Zabbix 高级合作伙伴）发布的 46 个 Agent Skills 集合：每个技能是一个 SKILL.md 文件，指示 AI 助手按序调用 Zabbix MCP Server 的工具，完成状态查询、事件历史、主机排查、图表、PDF 报告、容量预测、配置审计、维护窗口等监控运维工作。技能遵循开放的 Agent Skills 格式，同一文件可在 Claude Code（插件或复制到技能目录）、Codex、GitHub Copilot、Gemini CLI 中使用；其他 MCP 客户端可粘贴文件内容作为提示词。写操作技能先预览变更并等待确认，只读令牌下停在预览。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | Apache-2.0 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 技能为自包含 Markdown 提示词，编排多次 MCP 工具调用
-- 覆盖监控、配置管理、模板升级、审计备份等 40+ 个技能
-- 兼容任何支持 Zabbix MCP Server 的 AI 客户端
-- 用户可用 YAML frontmatter 的 .md 文件自定义技能
+- 46 个技能覆盖监控事件、报告、配置变更、模板备份、审计五大类
+- 遵循开放 Agent Skills 格式，同一 SKILL.md 兼容 Claude Code/Codex/Copilot/Gemini CLI
+- 写操作先预览待变更内容并等待确认，四个批量删除/修改技能仅手动触发
+- tools/validate.py 对每次变更校验格式并对照 MCP Server 1.48 工具目录核对工具名
 
 ## 适用场景
 
-- 运维人员用一句话生成 Zabbix 状态总览或值班交接报告
-- 自动检测异常指标、关联故障并定位根因
-- 通过对话向导完成添加主机、创建维护窗口等配置操作
+- 运维值班时用自然语言询问昨晚发生了什么故障并得到可执行的答复
+- 批量添加主机、调整触发器、迁移模板等 Zabbix 配置操作
+- 生成值班交接、SLA、事后复盘等报告
+- 对 Zabbix 配置与安全状况做定期审计与清理
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:DevOps/监控运维
 
 ## 证据(README 行号)
 
-> L45: **Zabbix AI Skills** is a collection of ready-to-use AI workflows that automate common Zabbix operations. Each skil
-> L140: Skills are structured Markdown prompts that orchestrate MCP tool calls. They work with any AI client that supports
+> L45: **Zabbix AI Skills** are 46 procedures that tell an AI assistant how to do real Zabbix work through the Zabbix MCP 
+> L47: Each skill is a `SKILL.md` in the open Agent Skills format, so one file works in Claude Code, Codex, GitHub Copilot
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `bd8f9148e565` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `223acf7fcf09` · [字段定义](../../DATASET.md)*

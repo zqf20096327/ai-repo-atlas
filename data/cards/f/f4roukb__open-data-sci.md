@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/f4roukb/open-data-sci) · 个人维护
 
-**自主完成数据科学与机器学习全流程的 AI agent，本地/云均可运行**
+**面向数据科学/机器学习的自主 AI agent，端到端完成分析建模**
 
-面向数据科学家的自主 AI agent：给定目标后自行规划、写代码、自我纠错并迭代，覆盖 EDA、清洗、特征工程、建模、评估、可视化与报告；洞察与数据画像跨会话持久累积。支持最多 3 个并行子代理、沙箱化 Python 执行、内置技能与自定义 Markdown 技能、Web 搜索与 MCP 连接。提供 TUI 终端界面与 Python SDK，支持主流云厂商与任意 OpenAI 兼容自托管服务器；出厂内置完整 ML 库栈（Polars/sklearn/LightGBM 等）。自报在 Kaggle Playground S6E5 以一次无指导运行进入前 30%。
+OpenDataSci 是一个专注数据科学与机器学习的 AI agent：自动规划、编写并执行代码、自我纠错，并在会话间持久化数据模式、画像与笔记。工作流覆盖 EDA、清洗、特征工程、建模、评估与报告，在沙箱内运行 shell/Python，可并行最多 3 个子代理，通过内置 TUI、Python SDK 和 A2A 三种方式接入。可运行于桌面或 AWS 云（S3/DynamoDB/Bedrock AgentCore 后端），后端接口可替换以支持其他部署，兼容自托管 OpenAI 兼容服务器。安装说明位于 library README。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自主规划-执行-自纠错的完整数据科学工作流
-- 跨会话的按项目知识累积（数据 schema、画像、笔记）
-- 最多 3 个并行子代理的后台非阻塞代码执行
-- 支持 Anthropic/OpenAI/Bedrock/Vertex/Azure/Ollama/vLLM 等提供方，可在单会话内混用模型
+- 完整 ML 工作流：EDA、清洗、特征工程、建模、评估、可视化、报告
+- 跨会话积累项目知识（数据 schema、画像、笔记）
+- 支持 TUI、Python SDK 与 A2A 协议三种接入方式
+- 桌面与 AWS 云双形态，依赖接口可替换
 
 ## 适用场景
 
-- 让 agent 自主完成 Kaggle 类竞赛或 baseline 建模
-- 作为首轮分析师探索数据并跑出基线，我再决定策略
-- 通过技能文件注入领域知识并保持每次运行一致应用
-- 在自有 OpenAI 兼容服务器上合规自托管运行
+- 给定数据文件后自动完成探索性分析与基线建模
+- 减少重复的特征工程与 EDA 工作量
+- 将 agent 以 A2A/HTTP 服务形式接入自有应用
+- 用自有 skill 文件注入领域知识并跨运行复用
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: OpenDataSci is a secure AI agent specialized in data science and machine learning. It works autonomously: plans, cod
 > L36: |**Full workflow**|EDA, cleaning, feature engineering, modelling, evaluation, visualisation, reporting|
+> L73: The agent is one LangGraph state machine (plan, execute, notebook, computer use, self-review) that is handed every 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0e3efac22f57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `590485440e86` · [字段定义](../../DATASET.md)*

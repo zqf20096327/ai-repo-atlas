@@ -2,9 +2,9 @@
 
 ⭐ 58 · C · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tuya/agentic-kit) · [官网](https://agentic-kit.tuya.com) · 组织维护 · 中文 README
 
-**IoT 设备接入涂鸦 AI 平台的多模态端侧 SDK**
+**IoT 设备端多模态 SDK：接入涂鸦 AI 平台**
 
-面向嵌入式开发者的 C SDK，将智能硬件接入 Tuya AI 平台，提供语音/文本对话、图片理解与生成、设备侧 MCP 支持。模块划分包括自研 tRTC 协议的 TCP/UDP 客户端、IoT 客户端（设备激活、MQTT、数据点管理、OTA 协议）、业务客户端（AI 角色管理、音色查询）与 BLE 配网；芯片与操作系统无关，覆盖 macOS、Linux、FreeRTOS/ESP32、MIPS、ARM。需 CMake 从源码编译，mbedTLS 等依赖随仓库捆绑编译。
+面向智能硬件开发者的设备端多模态 SDK，将设备连接到涂鸦 AI 平台，支持语音/文本低延迟对话、图像理解与生成、设备端 MCP。模块包括 tRTC TCP/UDP 客户端（TCP 全开源、UDP 为预编译静态库）、IoT 客户端（设备激活、MQTT、DP 数据点管理、OTA）、BLE 配网（ESP-IDF）及云业务 API 客户端。构建依赖 CMake >= 3.20，捆绑 mbedTLS、cJSON、coreHTTP、coreMQTT 自动编译；含 posix 示例工程。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 语音/文本对话与图片理解/生成的多模态端侧能力
-- 设备侧 MCP（Model Context Protocol）支持
-- 数据点（DP）管理：schema 校验、缓存、批量上报、持久化
-- tRTC TCP 实现开源，UDP 实现以预编译静态库提供
+- 语音/文本低延迟对话与图像理解、生成
+- 设备端 MCP（Model Context Protocol）支持
+- DP 数据点管理：schema 校验、本地缓存、批量上报、下行回调、状态持久化
+- 平台与芯片无关：macOS、Linux、FreeRTOS (ESP32)、MIPS、ARM
 
 ## 适用场景
 
-- 给 ESP32 等嵌入式设备加入语音对话功能
-- 设备端接入 MCP 并管理数据点与 OTA 升级
-- 全球化部署的 IoT 产品多数据中心接入
+- 为 ESP32 等嵌入式设备接入涂鸦 AI 平台的语音对话能力
+- 在设备侧实现 MCP 工具调用
+- 管理设备数据点上报与 OTA 固件升级
 
 ## 场景标签
 
- · 领域:物联网/AI 硬件
+`多模态` `语音 Agent` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: 智能硬件接入 Tuya AI 平台的多模态端侧 SDK，支持语音对话、图片理解/生成、设备侧 MCP。
-> L14: - 芯片和操作系统无关：macOS、Linux、FreeRTOS (ESP32)、MIPS、ARM
+> L5: Multimodal device-side SDK for connecting smart hardware to the Tuya AI platform. Supports voice chat, image underst
+> L11: - Device-side MCP (Model Context Protocol) support
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8820ae185aa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ae2749f0740c` · [字段定义](../../DATASET.md)*

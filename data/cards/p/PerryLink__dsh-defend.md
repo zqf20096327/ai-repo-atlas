@@ -4,7 +4,7 @@
 
 **DeepSeek Harness 的提示注入/越狱/密钥泄露防护插件**
 
-以 DSH 插件形式为 DeepSeek Harness 提供确定性安全防护：Aho-Corasick 模式引擎移植自四个上游资产（62 条注入/越狱规则、12 条密钥语法），在 agent/pre-step、tools/pre-execute、tools/post-execute 三处拦截点对消息、工具参数、工具结果做 allow/ask/block 三档裁决，并输出脱敏的 defend/* 审计事件（不含匹配文本）。另有危险递归删除命令门禁。检测在本地完成、不调用模型、无网络请求；无审批应答者时失败关闭。2026-10-05 起冻结，不再新增功能。
+以 DSH 插件形式为 DeepSeek Harness 提供内容风险防护：72 条确定性规则（Aho-Corasick 实现）在消息进入模型前扫描提示注入与越狱，在工具参数与工具结果中拦截密钥/凭证；命中按 allow/ask/block 三档裁决并写入脱敏审计事件。执行层不接管，决策落在官方 sandbox/审批 seam 上，审批缺失时失败关闭。支持 npm、git、tarball 三种安装通道，纯 host 无网络无原生代码。规则库是确定性的，不调用模型，无法判断全新意图。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三个拦截点（入站消息/工具参数/工具结果）统一 allow/ask/block 裁决模型
-- 纯 TypeScript Aho-Corasick 检测引擎，62 条注入/越狱规则 + 12 条密钥语法
-- 脱敏审计事件：仅规则 id/family/严重度/决策，不含匹配文本
-- 失败关闭设计，无网络、无落盘、有界内存
+- 72 条确定性规则覆盖注入、越狱、22 类密钥语法，扫描前做 NFKC 与零宽字符清理
+- allow/ask/block 三档裁决接入官方审批 seam，critical 密钥一律 block
+- 危险递归删除门禁：仅放行实时工作目录内的显式绝对路径目标
+- 审计事件脱敏：匹配文本与密钥内容不入日志，报告缓冲有界
 
 ## 适用场景
 
-- 给运行 DeepSeek Harness 的编程 agent 加提示注入与越狱拦截
-- 防止 agent 会话中的密钥泄露并留存脱敏审计记录
-- 拦截危险递归删除命令，强制先 dry-run 核对目标
+- 为 DeepSeek Harness 的 agent 会话拦截提示注入与越狱 payload
+- 在工具参数与结果中扫描并阻断 API 密钥等凭证外泄
+- 防止 bash/pwsh 工具执行危险的递归删除命令
+- 以 defend_report 工具或 /defend 命令查看检测统计
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L6: **DeepSeek Harness 的提示注入、越狱与密钥泄露防护。**
 > L34: DeepSeek Harness 的提示注入、越狱与密钥泄露防护。
-> L86: `dsh-defend` 在 agent 面前放了两层相互独立的防线：
+> L40: DeepSeek Harness 的官方 sandbox 与审批系统负责执行层面的删除拦截；本包不替代它，也不接管执行权。本包的检测层负责官方 sandbox 不覆盖的内容风险：**提示注入/越狱**在进入模型前识别，**密钥/凭
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `441a43799bb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1660ecff0428` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/plune-ai/cairn) · [官网](https://plune.ai/cairn) · 组织维护
 
-**自主 QA 代理：探索 Web 应用并生成可运行的 Playwright 测试**
+**自主 QA agent：登录探索 Web 应用并生成 UI/API/单元/文档测试**
 
-基于 Node.js/TypeScript 的自主 QA agent：用保存的登录会话进入 Web 应用，通过 ARIA 快照与截图观察页面，按 ISO/IEC/IEEE 29119-4 方法设计测试用例，生成可运行的 @playwright/test 代码，并带定位符校验、自修复（keep-best）与基于 LLM 评审的自我改进（Langfuse 追踪）。另可从 OpenAPI 3.x 规格生成 API 测试（含负向与对抗用例）。UI+API 已交付，unit/docs 为规划项；需 Node.js 20+ 与 API key，浏览器需单独下载。以 npm CLI 与 TypeScript 库两种形式提供，旧名 Lex-Bot 已改名 Cairn（旧命令保留弃用别名）。
+基于 Node.js/TypeScript 与 Playwright 的自主 QA agent：使用保存的登录会话进入 Web 应用，通过 ARIA 快照与截图观察页面，验证每个 locator 后按 ISO/IEC/IEEE 29119-4 方法（等价类/边界值/判定表/状态迁移）设计测试用例，生成可运行的 @playwright/test 代码并自我校验与修复；可度量 UI 缺陷检查（axe 规则、文字裁剪、视觉 diff）与双身份 API 越权检测（IDOR/提权，输出 WSTG 编号）也可运行。区分 ATC（生成代码）与 MTC（留给人工）两类用例，提供 design/automate/explore 三种模式、TUI 界面与本地 .webm 回放。需 Node.js 20+ 与 API key；记录/管理/评测由独立的 Plune 层负责。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- ARIA+截图观察、定位符逐一校验后再生成测试代码
-- 按 ISO/IEC/IEEE 29119-4 设计 EP/BVA/决策表/状态迁移等用例
-- 自修复采用 keep-best 策略：修复不会让套件变差
-- OpenAPI 规格生成 API 测试，含对抗风格与安全限流（只读默认、300 请求上限）
+- 探索式生成 UI 测试：ARIA 快照+截图观察，逐 locator 验证后设计 29119-4 用例
+- 生成 @playwright/test 代码并带 keep-best 自修复；ATC/MTC 用例分类，人工项不生成代码
+- 双身份 API 安全检查：跨两个 actor 的 IDOR 与提权检测，输出 WSTG-ATHZ-03/04
+- 录制每场景 .webm 与 trace.zip，本地 view.html 离线回放并按步骤跳转
 
 ## 适用场景
 
-- 给我的 Web 应用自动生成可维护的 Playwright UI 测试
-- 从 OpenAPI 规格批量生成含负向/对抗场景的 API 测试
-- 记录登录会话后让 agent 探索页面并产出用例文档供人工评审
+- 为登录后的 Web 应用自动生成并维护 Playwright UI 测试套件
+- 在 CI 前对 staging 环境做 API 越权/IDOR 探测
+- 生成测试录像供人工审查后再批准用例
+- 以库形式嵌入其他 TypeScript 项目做测试生成
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: Autonomous QA agent (Node.js / TypeScript) that logs into a web app with a saved session, explores
 > L16: generates runnable `@playwright/test` code, self-validates, self-repairs, and **self-improves** via
-> L19: **Cairn is the generation layer** — it produces tests across surfaces (UI + API shipped; unit / docs
+> L17: Langfuse. A portable CLI + library for embedding into other TypeScript projects.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7daa4b13af92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2fe37b939add` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Java · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/weaviate/java-client) · 组织维护
 
-**Java 开发者连接 Weaviate 向量数据库的官方客户端**
+**Weaviate 向量数据库的官方 Java 客户端**
 
-Weaviate 官方 Java 客户端（artifactId: client6），通过 Maven 依赖引入，用于连接本地或 Weaviate Cloud 实例，执行集合管理、数据插入（单条与批量）、向量嵌入读写及语义/混合/BM25 查询。API 采用 Tucked Builder 模式以 lambda 表达式构造查询并支持自动补全；提供 CollectionHandle 线程安全句柄、泛型属性类型与内置 ORM；支持 API Key、密码、客户端凭证等多种认证方式。要求服务端至少 v1.32，Java 9+ 需添加 JVM 反射开放参数。
+Weaviate 官方发布的 Java 客户端（client6），供 Java 开发者通过 Maven/Gradle 依赖接入 Weaviate 实例。提供连接管理（本地/Weaviate Cloud/API Key/OAuth 等认证）、集合（collection）管理、数据插入与批量写入、向量嵌入（1 维与多维 Vectors 抽象）以及 nearVector/BM25/hybrid 等查询 API；API 面大量采用 Tucked Builder 模式以支持静态类型与自动补全。要求服务端至少 v1.32，Java 9+ 需添加 JVM --add-opens 参数，不支持旧版客户端的诸多遗留特性。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Weaviate 官方 Java 客户端（artifactId: client6），通过 Maven 依赖引
 
 ## 能力要点
 
-- 支持连接本地实例与 Weaviate Cloud 集群的便捷方法
-- Tucked Builder 模式构造 nearVector/hybrid 等查询
-- Vectors 容器类型支持 1 维与 2 维（ColBERT 类）向量嵌入
-- API Key / 密码 / 客户端凭证 / bearer token 四种认证方式
+- 官方 Maven 依赖（io.weaviate:client6）与 Uber JAR shaded 版本
+- 支持 API Key、资源所有者密码、客户端凭证、bearer token 等认证方式
+- Vectors 抽象支持 1 维与多维（ColBERT 类）向量嵌入
+- 集合管理与数据/查询命名空间，CollectionHandle 线程安全
 
 ## 适用场景
 
-- 在 Java 应用中读写 Weaviate 集合并执行语义检索
-- 构建基于向量数据库的检索类应用后端
-- 向 Weaviate Cloud 集群认证并管理数据
+- 在 Java 应用中连接并操作 Weaviate 向量数据库
+- 向集合写入带向量嵌入的数据并执行语义/hybrid 检索
+- 通过 Weaviate Cloud 接入托管集群
 
 ## 场景标签
 
-`向量数据库` `语义搜索` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Official Weaviate Java Client.
 > L8: > `client6` does not support many of the legacy features supported in other clients. Ensure your instance is running
-> L141: WeaviateClient wcd = WeaviateClient.connectToWeaviateCloud("my-cluster-url.io", "my-api-key");
+> L125: ### Connecting to a Weaviate instance
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8162121c1a74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `437e149de702` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
 
-**磁盘优先的 Python 实验与终端任务运行管理器**
+**给 ML 研究者的批量实验 CLI：排队跑任务并追踪结果**
 
-Pyruns 以 pip 包提供的 CLI 工具（短入口 pyr），把命令、配置、日志、环境变量、运行历史与指标落盘到项目 `_pyruns_` 目录。提供 Git 式一次性 CLI（20 余个子命令）、两种工作区（Shell 与 Script）、argparse 零侵入解析、YAML 批量展开、GPU 空闲等待与多卡排队调度、严格 JSON 输出及可选 Web UI（仅监听本机回环）。面向需要复现实验、批量调参和后台管理长任务的开发者；不是代码沙箱，任务继承当前用户权限。
+轻量级 Python CLI 批量实验管理器：从 argparse 脚本或 YAML 配置自动生成任务，按配置批量展开并并行运行（-j 参数），以 project→workspace→task→run 层级将命令、参数、环境变量、日志、指标和 artifacts 落盘保存。支持 --gpu-queue 按卡数、空闲显存与空闲率等待 GPU 达标后自动启动，提供实时监控 Web UI（图表、运行对比、笔记）与 CSV/JSON 导出。通过 pip 安装，任务按名称精确引用，支持软删除与恢复。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Pyruns 以 pip 包提供的 CLI 工具（短入口 pyr），把命令、配置�
 
 ## 能力要点
 
-- GPU 空闲等待：按卡数/空闲显存/空闲率/持续秒数/最长等待五项条件排队
-- Shell 与 Python 配置实验共用 project→workspace→task→run 生命周期
-- pyruns.load()/record()/track() 等脚本内 API 读写配置与指标
-- CLI 与 Web UI 共享磁盘状态，支持 --json 与 CSV/JSON 导出
+- --gpu-queue 五项条件（卡数/显存/空闲率/持续秒/排队上限）等卡自动启动
+- Git 式 CLI 与显式启动的 Web UI 共享磁盘状态
+- 零侵入 argparse 解析脚本参数生成配置模板
+- --json 机器输出供脚本、CI 和 AI agent 使用
 
 ## 适用场景
 
-- 排队等 GPU 空闲后自动跑训练脚本
-- 批量展开 YAML 配置做网格调参实验
-- 后台运行长任务并随时查看日志与状态
-- 用 CI 脚本或 AI agent 通过 JSON 输出自动化提交任务
+- 训练命令提交后台排队，等 GPU 空出来自动开跑
+- 用 pyr diff 对比两次实验的参数快照
+- Web UI 中查看训练曲线与多 seed 均值标准差
+- CI 或 agent 通过 JSON 输出自动化提交与查询任务
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Pyruns 以 pip 包提供的 CLI 工具（短入口 pyr），把命令、配置�
 
 ## 证据(README 行号)
 
-> L12: Pyruns 是一个磁盘优先、面向复现实验和终端任务的运行管理器。它把命令、配置、日志、环境、运行历史和指标保存在项目的 `_pyruns_` 目录中，并提供 Git 式一次性 CLI、GPU 空闲等待（GPU wait）、显存与
-> L66: - `--gpu-wait` 按卡数、每卡空闲显存和空闲率等待 GPU 达标后自动运行。
+> L12: **GPU 空出来就自动开跑，跑完能查到当时的参数。** 用 `pyr exec` 提交已有的训练命令，在后台等卡，按任务名查日志、重跑。Python 配置任务还会保留每次启动的输入快照，方便用 `pyr diff` 对比两次实验
+> L72: - `--gpu-queue` 按卡数、每卡空闲显存和空闲率等待 GPU 达标后自动运行。
+> L73: - CLI 一次调用完成一件事，适合人、脚本、CI 和 AI agent。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `dee9a218d10f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `785364d929bf` · [字段定义](../../DATASET.md)*

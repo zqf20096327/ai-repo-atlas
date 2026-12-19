@@ -2,9 +2,9 @@
 
 ⭐ 35 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的 15 个工程纪律技能插件，双语描述**
+**为 dsh 用户注入 15 个 obra/superpowers 工程纪律技能的插件**
 
-obra/superpowers 的 DSH 移植版：将 15 个工程方法论技能注入 ctx.skills，覆盖头脑风暴、计划编写、测试驱动开发、系统化调试、代码审查请求等环节。技能正文保持英文原文，面板可将每个技能在模型目录与斜杠命令菜单中显示的描述在中英文间切换，且每个技能可独立开关。以 dsh.bundle 形式分发，需先安装 dsh 运行时，状态存于 profile 的 cordis.patch.yml。
+obra/superpowers 的 DSH 移植：以 dsh.bundle 形式将 15 个工程方法论技能注入 ctx.skills，涵盖头脑风暴、计划编写、测试驱动开发、系统化调试、代码审查与子代理派发等；技能正文保留上游英文原文，每个 SKILL.md 附中英双语描述，插件面板支持切换模型看到的描述语言并逐技能开关，开关状态存于 profile 的 cordis.patch.yml。安装前需全局安装 dsh 运行时（npm 包），Node 与 pnpm 有版本下限；亦支持源码构建后本地路径安装。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ obra/superpowers 的 DSH 移植版：将 15 个工程方法论技能注入 ctx.s
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 15 个技能注入 ctx.skills，含 TDD、调试、代码审查等工程纪律方法
-- 每个技能可独立开关，关闭后模型与斜杠命令两侧同时不可见
-- 描述支持中文/英文/跟随宿主三态切换，技能正文保持英文原文
-- 同层同名冲突时以 rank 10 优先，可通过 HMR 重建
+- 15 个工程方法论技能（brainstorming/TDD/systematic-debugging/code-review 等）
+- 技能描述中英双语自由切换，仅改模型可见描述、不改技能正文
+- 逐技能开关 + 批量启停/恢复默认/搜索，状态随 profile 存储
+- 同层同名技能按 rank 仲裁，本包注册 rank 10 且优先生效
 
 ## 适用场景
 
-- 为 DeepSeek Harness 会话添加设计先行、测试驱动的工程流程
-- 团队中英文成员共用同一套技能但以各自语言查看描述
-- 按需禁用部分技能，控制模型可见的技能目录
+- 在 dsh 中以'设计先行、计划切分、测试驱动'流程驱动编码会话
+- 为中文用户切换模型可见的技能描述语言
+- 在插件面板按需启停单个工程技能
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `28f7f99a3e41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f54b663d0f25` · [字段定义](../../DATASET.md)*

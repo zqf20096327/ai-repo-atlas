@@ -2,9 +2,9 @@
 
 ⭐ 37 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/travsteward/openwriter) · [官网](https://openwriter.io) · 个人维护
 
-**面向 AI agent 协作的 Markdown 编辑器，人工审批 agent 改动**
+**让 agent 起草、人工逐项审阅并发布内容的 Markdown 编辑器**
 
-Markdown 原生的富文本编辑器，定位为人类与编码类 agent（Claude Code、Cursor、Codex 等 MCP 兼容 agent）并肩写作的界面：agent 通过 MCP server 的 24 个工具读写文档，改动以彩色标记形式呈现，用户逐条接受或拒绝。文档为磁盘上的纯 .md 文件，无数据库与专有格式。提供工作区、版本历史、Git 同步与导出（Markdown/HTML/Word/PDF）。通过 npx 安装 skill 与 MCP server，或 npm 全局安装单独运行于 localhost:5050。
+OpenWriter 是一个本地运行的 Markdown 写作与发布工具，编辑器本身不内置 agent，而是通过 MCP 连接 Claude Code、Codex、Cursor、OpenCode 等 agent，由 agent 起草与修改，所有改动以插入/重写/删除的提案形式呈现，用户逐项接受或拒绝后发布到站点、邮件订阅、X 与 LinkedIn。文档以纯 Markdown 文件存储，支持 GitHub 双向同步、多格式导出、版本快照、付费订阅（经用户自己的 Stripe 账户，平台抽成 5%）与图书手稿管理。提供 npx 安装与浏览器版。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Markdown 原生的富文本编辑器，定位为人类与编码类 agent（Claud
 
 ## 能力要点
 
-- MCP 协作的 24 个文档编辑工具，兼容任意 MCP agent
-- pending-change 逐条审批（绿增/蓝改/红删，快捷键接受或拒绝）
-- 文档为磁盘纯 .md 文件，无数据库与专有格式
-- 右键写作动作（Enhance/Shrink/Expand）使用自有 Claude API key 并学习个人文风
+- agent 每次编辑以提案呈现，用户用 j/k/a/r 逐项审阅接受或拒绝
+- 通过 MCP 协议接入 Claude Code、Codex、Cursor、OpenCode 等 agent，不自带 agent
+- 文档为本地纯 Markdown 文件，无数据库无专有格式，支持 GitHub 双向同步
+- 一站式发布到站点、邮件订阅（≤2500 订阅者免费）、X、LinkedIn，支持 EPUB/Word 导出
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 代写文档，自己逐条审阅改动
-- 在无锁定的纯 Markdown 文件上组织多文档写作项目
-- 编辑器内直接推送文档到 GitHub 并保留版本历史
+- 让 agent 按我的文风起草文章，逐条审阅修改后发布到博客
+- 管理付费订阅通讯并向读者收会员费
+- 把笔记整理成书稿并导出 EPUB 或 Word
+- 把成稿改写成 X 推文串或 LinkedIn 帖子并排期发布
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ Markdown 原生的富文本编辑器，定位为人类与编码类 agent（Claud
 
 ## 证据(README 行号)
 
-> L7: OpenWriter is a markdown-native rich text editor built for humans and agents working side by side. Your agent writes
-> L15: Every writing tool is racing to bolt on its own weak agent. They have it backwards. The strongest agents already ex
+> L99: OpenWriter doesn't ship its own agent. It works with Claude Code, Claude Desktop, Codex, Cursor, OpenCode and any o
+> L56: Every edit the agent makes arrives as a proposal: green for insertions, blue for rewrites, red for deletions. Accep
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b248b5653c4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `984980dfa959` · [字段定义](../../DATASET.md)*

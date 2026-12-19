@@ -2,15 +2,15 @@
 
 ⭐ 39 · 推送 2026-12-08 · [GitHub](https://github.com/uxuiprinciples/agent-skills) · [官网](https://uxuiprinciples.com) · 组织维护
 
-**给 AI 编码代理注入 UX 专业能力的 5 个 SKILL.md 技能文件**
+**给 AI 编码代理注入 UX 评估专长的 5 个技能文件**
 
-以 SKILL.md 形式分发的五个技能，让读取该格式的代理框架获得界面评估、UX 反模式检测、AI/LLM 界面审计、流程检查与编码会话注入 UX 上下文的能力。基础功能仅依赖 LLM 推理即可运行；设置 UXUI_API_KEY 后输出增强内容：195 条原则编码、2,400+ 学术引用、严重度分级与修复配方，API key 随 Principles Library 订阅（$59/年）提供。技能通过 curl 复制文件方式安装。
+提供五个 SKILL.md 格式的技能文件，可复制进项目供读取该格式的代理框架使用：界面评估（195 条 UX/UI 原则）、UX 反模式检测（smell 分类）、AI/LLM 界面审计、流程检查清单、编码前注入 UX 上下文。基础功能仅靠 LLM 推理运行、免费；设置 UXUI_API_KEY 后调用 API 返回原则编号、2,400+ 学术引用、严重度与修复方案，API 随 Principles Library 按 $59/年提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 5 个 SKILL.md：界面评估、反模式检测、AI 界面审计、流程检查、vibe coding 顾问
-- 基于 6 部分 195 条 UX/UI 原则分类体系（含 Part 5 的 61 条 AI 原生原则）
-- 无 key 时仅靠 LLM 推理运行；有 key 解锁原则编码、引用与修复配方
-- 配套 MCP 服务器与 Cursor/Claude Code/Windsurf 上下文包（免费）
+- 五个 SKILL.md 技能：界面评估、反模式检测、AI 界面审计、流程检查、vibe-coding 上下文注入
+- 基础路径仅依赖 LLM 推理，免费无 key 可用
+- API key 解锁 195 条原则分类编号、2,400+ 学术引用与修复方案
+- 兼容读取 SKILL.md 的框架：Cursor、Windsurf、Claude Code、kx 等
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 在生成组件前获得 UX 原则上下文
-- 对现有界面做可用性与可访问性审计
-- 检查 AI/LLM 产品界面的 61 条专项原则合规情况
+- 让编码代理在生成组件前按 UX 原则自检
+- 对现有界面做 UX 反模式与可用性审计
+- 审计 AI/LLM 产品界面是否符合专项分类
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5: # UX/UI Principles — Agent Skills
 > L7: Five SKILL.md files that inject UX expertise into AI agents. Works with Cursor, Windsurf, kx, Claude Code, and any f
 > L9: Each skill runs on LLM inference alone. Add a `UXUI_API_KEY` to unlock enriched output: principle codes, 2,400+ acad
+> L15: ## Skills
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cbd5fa9a355d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f3a29926740b` · [字段定义](../../DATASET.md)*

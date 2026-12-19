@@ -2,9 +2,9 @@
 
 ⭐ 50 · Go · EUPL-1.2 · 推送 2026-12-18 · [GitHub](https://github.com/awf-project/cli) · [官网](https://docs.awf-project.ai/cli) · 组织维护
 
-**用 YAML 状态机编排多个 AI Agent 的 Go CLI 工具**
+**用 YAML 状态机编排 AI agent 工作流的 Go CLI**
 
-AI Workflow Framework 的 CLI：把多步骤 Agent 任务定义为 YAML 状态机工作流，支持条件跳转、循环、并行、子工作流、重试与超时。Agent 步骤可通过 CLI 工具（Claude、Codex、Gemini 等）或 HTTP（OpenAI 兼容 API、Ollama、vLLM、Groq）调用，附 token 跟踪、会话续传、MCP 代理审计、JSONL 审计日志与 OTel 追踪，并提供 TUI、REST API 服务器与 ACP Agent 服务器。面向需要确定性编排 AI Agent 的开发者，README 警示无沙箱、命令以用户权限直接执行。
+以状态机方式编排 AI agent 的命令行工具：工作流用 YAML 定义，按退出码、命令输出或表达式做条件转移；通过 CLI 工具或 HTTP 直连方式调用 Claude、Codex、Gemini、GitHub Copilot、Mistral Vibe、OpenCode 等 agent，以及 OpenAI 兼容 API（Ollama、vLLM、Groq）。提供技能与角色注入、多轮会话、MCP 代理审计、并行/循环/子工作流、重试与超时、JSONL 审计日志、OTel 分布式追踪、gRPC 插件系统、TUI 与 REST API 服务。通过安装脚本、go install 或源码构建安装。README 附带安全声明：默认无沙箱，命令以用户权限执行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ AI Workflow Framework 的 CLI：把多步骤 Agent 任务定义为 YAML 状态�
 
 ## 能力要点
 
-- YAML 状态机工作流：条件跳转、并行、循环、子工作流、重试与超时
-- 多 Provider 调用：CLI 工具（Claude/Codex/Gemini 等）与 OpenAI 兼容 HTTP（Ollama/vLLM/Groq）
-- MCP 代理拦截与审计 Agent 工具调用，附 JSONL 审计日志与 OpenTelemetry 追踪
-- 提供 TUI、HTTP REST API 服务器与 ACP Agent 服务器多种运行形态
+- YAML 状态机工作流：条件转移、并行、循环、子工作流、重试与超时
+- 多 provider 接入：CLI 方式（Claude/Codex/Gemini 等 6 种）与 OpenAI 兼容 HTTP 直连
+- MCP 代理拦截与审计 agent 工具调用，OTel 追踪与 JSONL 审计日志
+- gRPC 插件系统与工作流包分发（GitHub Releases + 校验和验证）
 
 ## 适用场景
 
-- 把多步骤 Agent 任务写成可复现的 YAML 工作流
-- 审计和追踪 Agent 对系统 shell 与工具的调用
-- 通过 REST API 或 ACP 编辑器集成触发工作流
+- 把多步 AI agent 任务写成可复现的 YAML 工作流来运行
+- 需要对 agent 工具调用做审计与追踪的自动化流水线
+- 用本地推理后端（Ollama/vLLM）以 OpenAI 兼容接口驱动工作流
+- 在编辑器（Zed、acp.nvim）中通过 ACP 协议调用工作流 agent
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `82e5c0cc4b7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `096aeceeb98e` · [字段定义](../../DATASET.md)*

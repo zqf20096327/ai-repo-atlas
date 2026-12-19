@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nczz/pi-knowledge) · [官网](https://www.npmjs.com/package/pi-knowledge) · 个人维护
 
-**为 Pi 等 coding agent 提供本地 RAG 知识库的服务器**
+**为 Pi 等编码 agent 提供本地 RAG 项目知识库服务**
 
-面向 Pi、OMP 及 MCP 兼容编码代理的本地优先 RAG 知识服务器：将代码库、文档、PDF、URL 与笔记索引为持久知识库，通过共享 daemon 提供检索。混合检索结合 BM25 与语义向量及加权分数融合，支持 AST 代码分块、符号查找、可选 cross-encoder 重排、索引诊断与增量重建。本地嵌入默认无需 API key，数据保持本地；MCP 通道默认只读并可配置能力边界。npm 安装，Pi/OMP 走扩展入口，外部客户端走独立 MCP 命令。
+面向 Pi、OMP 及 MCP 兼容编码 agent 的本地优先 RAG 知识服务器：将代码库、文档、PDF、URL、笔记索引为持久知识库，通过常驻 daemon 共享。检索采用 BM25 + 语义向量加权融合，支持 AST 代码分块、符号/配置键/标题精确查找、可选 cross-encoder 重排、索引质量诊断（knowledge_doctor）与大项目断点续传式索引。本地嵌入默认无 API key；MCP 通道默认只读并带能力开关。npm 分发，支持 Pi/OMP 扩展与独立 MCP 命令两种接入方式。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- BM25 + 语义向量混合检索与加权分数融合
-- 支持 TS/JS/Py/Go/Rust/Java 等 10 种语言的 AST 代码分块与符号索引
-- 本地嵌入运行无需 API key，数据默认留在本地
-- knowledge_doctor 诊断与 persisted 进度的大项目索引稳定性机制
+- BM25 与语义向量的加权混合检索，支持 fast/semantic/hybrid/deep 等模式选择
+- 代码感知 AST 分块（TS/JS/Py/Go/Rust/Java/Bash/C/C++/QML）与符号级精确查找
+- 本地嵌入运行，无需 API key；MCP 传输默认只读并带鉴权 token
+- 增量重索引、文件监听自动更新与 stuck-job 诊断
 
 ## 适用场景
 
-- 让 coding agent 跨会话检索项目代码与文档知识
-- 索引大型仓库并增量更新而非每次全量重建
-- 在私有代码不上传的前提下为 agent 提供语义搜索
+- 让编码 agent 跨会话保留项目代码与文档的可检索记忆
+- 大型仓库超出上下文窗口时按需检索相关知识片段
+- 在本地离线环境下索引私有源码而不外发数据
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `41815f0af999` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0d3e05420668` · [字段定义](../../DATASET.md)*

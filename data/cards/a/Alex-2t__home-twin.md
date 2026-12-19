@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
 
-**为 Home Assistant 生成实时 3D 户型平面图与可视化控制面板**
+**为 Home Assistant 生成实时 3D 户型图的可视化面板**
 
-作为 Home Assistant 集成（HACS 自定义仓库）运行的 3D 户型图插件：在户型照片上描画房间、墙、门窗，或上传照片由 AI 自动生成平面；灯、门帘、温控与传感器映射到 3D 位置，面板支持按房间点击控制与全屋场景。支持多层楼、家具目录、日夜光照、四级画质自适应，需 Home Assistant 2024.7+ 与支持 WebGL 的浏览器；编辑需管理员权限，平面数据存于本地 .storage，仅 AI 构建功能需上传照片到其服务器。
+Home Assistant 集成：在照片底图上描画房间、墙、门、窗生成 3D 户型，或上传户型照片由其 AI 服务读取自动绘制（免费一次，家具布置为付费包）；灯光、窗帘、温控与传感器按位置实时呈现，点选房间即可控制，支持多楼层、家具目录、昼夜光照、10 种语言。计划数据存于 Home Assistant `.storage` 并随备份保存；编辑器限管理员使用，Beta 阶段。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在户型照片上描画或由 AI 读照片生成平面（含视频走房自动布置家具）
-- 灯、门窗、温控、湿度、CO₂ 等设备实时映射到 3D 位置并可控
-- HACS/Marketplace/手动 zip 三种安装方式，支持中文等 10 种语言
-- 本地运行：平面存于 Home Assistant 及其备份，无账号无云（AI 构建除外）
+- 照片描画或 AI 读取户型图两种建图方式（AI 构建免费一次）
+- 3D 面板实时呈现灯光、门窗开合、温湿度与 CO₂，点选房间控制
+- 面板与卡片两种呈现，4 档画质在低端设备自动降级
+- 计划本地存储于 Home Assistant，支持多楼层与家具目录
 
 ## 适用场景
 
-- 在 Home Assistant 仪表盘中以 3D 户型图查看和控制全屋设备
-- 把现有 HA 区域与设备布置到可视化的家中
-- 在旧平板上以自适应画质常驻显示家庭状态面板
+- 在 Home Assistant 仪表盘里按真实位置查看和控制家中设备
+- 不用 Blender 建模即可得到可交互的 3D 户型
+- 向家人展示每个房间的实时灯光、温湿度状态
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3:  A live 3D floor plan of your home, right inside Home Assistant.
 > L30: - **A plan in minutes**: trace rooms, walls, doors and windows over a photo of your floor plan, or let AI read the 
-> L33: - **Runs locally**: the plan lives in Home Assistant and in its backups. No account and no cloud, unless you choose
+> L33: - **Runs locally**: the plan lives in Home Assistant and in its backups. No account needed, and the plan goes to ou
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fb0fd533a81d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `39a0264751a4` · [字段定义](../../DATASET.md)*

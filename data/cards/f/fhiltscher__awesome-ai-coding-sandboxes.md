@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
 
-**为运行 AI 编码代理代码的沙箱做安全分级策展清单**
+**面向运行 AI 编码代理代码的沙箱安全清单**
 
-按安全姿态优先组织的沙箱方案策展清单，收录约 40 个条目，用于隔离运行 AI 编码代理生成的代码。以隔离层级（microVM/gVisor/容器/进程）、出站流量控制强度、凭据处理方式（brokered/env-in）三维构建对比矩阵，每个单元格溯源至项目自身文档，并附结构化数据由 CI 校验。清单另按微虚拟机、容器/gVisor、进程与命名空间三类补充未入矩阵的开源项目，声明不评测冷启动与吞吐。
+按安全态势优先组织的沙箱方案清单：为运行自主 AI 编码代理（Claude Code、Codex、OpenHands 等）生成的代码提供隔离方案编目，覆盖 50 余个项目，按隔离层级（microVM/gVisor/容器/进程）、出站网络控制强度与密钥处理方式（brokered/env-in）构建对比矩阵，并区分自托管与托管部署、状态持久性与许可证。数据来源标注为各项目自身文档，未文档化的字段标 `?`，并说明该排名不测量冷启动、吞吐与定价。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按隔离层级、出站控制、凭据处理三维组织的对比矩阵
-- 每个矩阵单元格溯源至项目自身文档，缺失处标注 ? 而非猜测
-- 矩阵数据由 CI 重新生成并比对，防止结构化数据漂移
-- 明确声明仅读文档不做渗透测试，不测量冷启动/吞吐/定价
+- 50+ 沙箱项目的隔离/出站/密钥三维权对比矩阵
+- 按隔离层级与出站控制强度的安全态势排序
+- 标注 EU 数据驻留、控制面可达性等部署事实
+- 矩阵数据由 CI 生成并 diff 校验结构化 JSON
 
 ## 适用场景
 
-- 为 AI 编码代理选择代码执行沙箱方案
-- 按出站流量默认拒绝与凭据托管需求筛选候选
-- 了解沙箱隔离技术（Firecracker/gVisor/Landlock 等）生态分布
+- 为 AI 编码代理选沙箱时按隔离与出站控制筛选候选
+- 评估自托管沙箱方案的许可证与部署方式
+- 了解 deny-default 出站与 brokered 密钥的项目分布
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L1: # Awesome AI Coding Sandboxes Awesome
 > L3: > A curated list of sandboxing and isolation solutions for running the code of autonomous **AI coding agents** (Clau
-> L18: |Project|Isolation|Egress control|Secrets|Self-host / Managed|State|License|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3cb5ed48cae8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8523b8112d8a` · [字段定义](../../DATASET.md)*

@@ -2,42 +2,44 @@
 
 ⭐ 42 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jax-ml/jax-tpu-embedding) · [官网](https://jax-tpu-embedding.readthedocs.io/) · 组织维护
 
-**为 JAX 用户在 TPU SparseCore 上加速大规模 embedding 计算**
+**为 JAX 提供 TPU SparseCore 大规模 embedding 加速的库**
 
-JAX 生态的库，用于利用 TPU v5p 及之后代际中内置的 SparseCore 加速器。SparseCore 是面向稀疏、不规则内存访问与计算负载的专用处理器，典型用途是深度学习推荐模型中的 embedding lookup，也可加速存于 HBM 的其他动态稀疏负载。通过 pip 从 PyPI 安装，TPU 加速需能访问 TPU v5p+ 环境并安装对应 jax/jaxlib TPU 版本。README 声明这是研究项目而非官方 Google 产品。
+JAX SparseCore（jax-tpu-embedding）使 JAX 用户能调用 TPU v5p 及之后世代中的 SparseCore 加速器，用于 embedding lookup 等稀疏、不规则内存访问工作负载（如深度学习推荐模型），也可加速 HBM 中的其他动态稀疏计算。通过 PyPI 安装；TPU 加速需在可访问 TPU v5p+ 硬件的环境中配合相应 jax/jaxlib TPU 版本运行。README 说明这是研究项目而非 Google 官方产品，自由线程 Python 3.14 支持为实验性，需约束 orbax-checkpoint 版本以避免源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
 - 利用 TPU v5p+ 中的 SparseCore 加速器
-- 面向 embedding lookup 等稀疏不规则负载加速
+- 面向 embedding lookup 与稀疏动态工作负载
 - 提供 Flax 与 Primitives 教程及 SPAX (SparseCore API V2)
-- pip 从 PyPI 安装
+- 支持实验性 free-threaded Python 3.14 wheels
 
 ## 适用场景
 
-- 在 TPU 上训练深度学习推荐模型中的 embedding
-- 加速 HBM 上大规模数据集的动态稀疏计算
+- 在 TPU 上训练大规模推荐模型的 embedding 层
+- 加速存储于 HBM 的大规模稀疏/动态计算工作负载
+- 基于 Flax 的 embedding 模型开发与教程学习
 
 ## 场景标签
 
- · 领域:深度学习/硬件加速
+ · 领域:深度学习基础设施/硬件加速
 
 ## 证据(README 行号)
 
 > L13: JAX SparseCore provides support for leveraging the SparseCore accelerators
-> L32: pip install jax-tpu-embedding
+> L18: computation. While they excel at tasks like embedding lookups (common in deep
+> L23: This is a research project, not an official Google product. Expect sharp edges.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `260368f35095` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3e15c8f1ea13` · [字段定义](../../DATASET.md)*

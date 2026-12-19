@@ -2,9 +2,9 @@
 
 ⭐ 38 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
 
-**个人自用的免费翻译聚合接口，兼容 OpenAI/DeepLX/DeepL 协议**
+**免费翻译聚合接口，兼容 OpenAI/DeepL 协议供客户端直连**
 
-提供翻译聚合服务的接口层：聚合多家公开免费翻译通道，自动在多路引擎间切换，同时暴露 OpenAI 兼容协议与 DeepLX/DeepL 协议端点。通过 Docker Compose 一条命令部署（默认端口 3100），或用 Node.js 20+ 直接运行；可选配置访问令牌、默认目标语言与端口。支持纯文本、HTML 标签、长段落翻译，页面提供多渠道结果对比与模型列表查询。README 声明无 SLA、不记录原文与 IP、仅供个人学习自用。
+以 Node.js/Docker 部署的翻译接口聚合服务，将多家公开免费翻译通道聚合为一个端点，同时暴露 OpenAI 协议与 DeepLX/DeepL 协议，几路引擎自动切换。支持纯文本、HTML 标签、长段落处理，提供多渠道结果对比页面与模型列表查询接口。不记录原文与访问者 IP；无 SLA，声明仅供个人学习自用，本体质是协议转换层，译文由第三方服务提供。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 兼容 OpenAI、DeepLX、DeepL 三种协议的翻译接口
-- 多路免费引擎自动切换，无需申请 Key
-- Docker Compose 一键部署，或 Node.js 20+ 直接运行
-- 页面提供多引擎结果对比功能
+- 同时提供 OpenAI 协议与 DeepLX/DeepL 协议端点
+- 多路引擎自动切换，某引擎失败自动换下一个
+- 提供多渠道结果对比页面与 GET /v1/models 模型查询
+- 支持 ACCESS_TOKEN 令牌与默认目标语言等配置项
 
 ## 适用场景
 
-- 给陪读蛙、沉浸式翻译填一个地址即用的翻译后端
-- 让 Pot、Bob、NextChat、LobeChat 等客户端接入翻译服务
-- 本地部署不记录原文与 IP 的自用翻译接口
+- 给陪读蛙、沉浸式翻译等浏览器翻译工具填一个免 Key 翻译地址
+- 为 NextChat/LobeChat 提供 OpenAI 兼容的翻译端点
+- 本地部署一个不记录原文与 IP 的自用翻译接口
 
 ## 场景标签
 
- · 领域:翻译/工具
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: 不用申请 Key 的翻译接口。几路引擎自动切换，同时支持 **OpenAI 协议** 和 **DeepLX / DeepL 协议**，陪读蛙、沉浸式翻译、Pot 填上地址就能用。
-> L33: 不想用 Docker，装好 Node.js 20+ 跑 `node server.js` 也行。
+> L88: 本项目只做协议转换，译文由第三方服务提供，作者不对内容准确性负责。如相关权利方有异议，删除对应渠道即可。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a30b2074df26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6a4481095928` · [字段定义](../../DATASET.md)*

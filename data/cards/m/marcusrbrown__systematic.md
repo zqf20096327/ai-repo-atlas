@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/marcusrbrown/systematic) · [官网](https://fro.bot/systematic) · 个人维护
 
-**为 OpenCode/Pi/Claude Code 提供工程化 AI 工作流的技能与 agent 插件**
+**为 OpenCode/Pi/Claude Code 提供结构化 AI 编程工作流的技能插件集**
 
-一个复合工程循环插件：将 brainstorm、plan、work、review 四阶段封装为结构化技能，引导 AI 完成需求探索、实现规划、执行与代码评审，并沉淀经验。捆绑 34 个技能与 44 个专职 agent（架构/安全/性能/设计/评审），含编排器与角色 agent。同一份内容通过 npm 或 Claude plugin marketplace 安装到 OpenCode（v1.18.29+/v2.2.5+）、Pi、Claude Code 三种 harness，旧版 OpenCode 不支持；也可经 npx skills 输出纯内容供 Cursor、Copilot 等使用。MIT 许可。
+面向 AI 编程工具的开源插件/技能包：将头脑风暴、规划、执行、评审四个阶段封装为结构化技能，引导 AI 按工程流程完成需求探索、实现规划与代码评审，并沉淀经验。包含 34 个内置技能与 45 个专用 agent（架构、安全、性能、设计、代码评审），在 OpenCode 上含编排器与五个角色 agent。同一内容通过三条原生安装路径运行于 OpenCode、Pi 与 Claude Code，也可用 npx skills 以纯内容形式供给其他 AI 工具。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 34 个捆绑技能与 44 个专职 agent（含编排器与 5 个角色 agent）
-- brainstorm→plan→work→review 四阶段复合工程循环
-- 同一源内容支持 OpenCode、Pi、Claude Code 三种 harness 原生安装
-- npx skills 输出可移植技能内容（仅内容，无工具注册）
+- brainstorm/plan/work/review 四阶段复合工程循环
+- 34 个内置技能与 45 个专用 agent（含编排器）
+- 一份内容源支持 OpenCode、Pi、Claude Code 三种宿主
+- npx skills 提供可移植技能内容（仅内容，不注册工具）
 
 ## 适用场景
 
-- 让 AI 编码工具按团队流程完成规划、实现与评审
-- 在多个 AI 编码 harness 间复用同一套工作流技能
-- 为功能开发运行完整的 brainstorm/plan/work/review 循环
+- 让 AI 编码助手按固定的规划-实现-评审流程完成功能开发
+- 在多个 AI 编程工具间复用同一套工程技能与规范
+- 给团队固化代码评审与安全/性能检查环节
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bf0d421f35f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d9b7b31b39f5` · [字段定义](../../DATASET.md)*

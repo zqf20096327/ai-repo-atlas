@@ -1,10 +1,10 @@
 # Denkocut/denkocut
 
-⭐ 36 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 个人维护
+⭐ 36 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 组织维护
 
-**口播视频创作者的 AI 剪辑工具：agent 经 CLI/MCP 自动剪出成片**
+**本地优先的 AI 视频剪辑器：代理按转录文本剪辑口播视频**
 
-DenkoCut 将口播素材文件夹转为带字幕的成品视频：先分析镜头的词级时间戳、停顿、口头语与重复镜头，再由 agent 通过 CLI 或 MCP 服务执行剪辑，每次修改附理由且可撤销。同一引擎以桌面应用（Tauri/React）、CLI 和 MCP 三种形态提供；转写支持本地 Whisper 或 Parakeet；内置 agent 可接 Claude、OpenRouter、Ollama、LM Studio、llama.cpp。Windows 提供 PowerShell 安装脚本，macOS 提供 .dmg，源码构建需 Rust、Node.js 22+、pnpm、FFmpeg 与 whisper.cpp。本地功能免费、AGPL-3.0，付费计划提供托管 AI 与分享链接。
+面向口播视频、播客与教程的本地视频剪辑器，以转录文本为时间线：用户在聊天中说明意图或直接编辑转录文本，代理执行剪辑并附带理由，每条改动可单独撤销。剪辑、字幕、调色、B-roll 等操作经检查后落入 Changes 面板。同一引擎通过桌面应用、CLI 与 MCP 服务器对外提供，代理（Claude Code、Codex 等）可经 CLI/MCP 驱动。转录用本地 Whisper 或 Parakeet；本地功能免费，付费计划提供托管 AI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DenkoCut 将口播素材文件夹转为带字幕的成品视频：先分析镜�
 
 ## 能力要点
 
-- 同一引擎供人（桌面应用）与 agent（CLI、MCP）共用
-- 词级转写时间戳驱动的剪辑，稿件即时间线
-- 每次修改附理由与撤销记录，项目为可 diff 的纯 JSON
-- 本地转写（Whisper/Parakeet），无上传、无遥测
+- 转录文本即时间线，每条剪辑改动附理由并可单独撤销
+- 代理经 CLI 或 MCP 服务器驱动同一剪辑引擎
+- 本地 Whisper/Parakeet 逐词转录，本地运行无上传无遥测
+- 导出支持 16:9/9:16/方形、4K、ProRes、SRT 字幕
 
 ## 适用场景
 
-- 把一文件夹口播素材一键清理停顿、口头语并输出带字幕成片
-- 让 Claude Code 等 agent 通过 MCP 执行剪辑操作
-- 将横版口播转为跟随人脸的 9:16 竖版并烧录字幕
+- 把一批口播素材自动剪成带字幕的成片
+- 用 Claude Code/Codex 等代理批量清理停顿、口头语与重复条
+- 本地离线环境下剪辑并保护素材隐私
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ DenkoCut 将口播素材文件夹转为带字幕的成品视频：先分析镜�
 
 ## 证据(README 行号)
 
+> L5:  A free, open-source, local-first video editor for talking-head videos, podcasts and tutorials.
 > L32: DenkoCut turns a folder of talking-head takes into a finished, captioned video. Say what you want in the chat or ed
-> L40: - **One engine for people and agents:** the app, the CLI and MCP.
 > L116: Other MCP clients run `denkocut mcp`. The Claude Code plugin adds editing skills. In the app, the built-in agent r
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `66e19e930144` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5049593a24f6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/github/evals) · [官网](https://aka.ms/evals) · 组织维护
 
-**为 Copilot 定制技能/Agent/MCP 工具创建可复现评测的插件**
+**为 Copilot 定制化提供可重复评测的工具**
 
-GitHub 官方的 Copilot 定制评测插件，覆盖六项技能：create（生成评测）、review（查看已保存结果）、improve（补充失败用例）、run（执行）、compare（对比两次运行）、setup（配置评测路径），通过 Copilot CLI /eval 命令、VS Code 扩展的 Evals Canvas 或自然语言调用。运行结果保存到项目内 .copilot/evals/results 以便变更后对比；提供可选的 13 工具 MCP server（默认不注册，仅支持 MCP 协议修订版 2026-07-28）。依赖 Node.js 24/22、@microsoft/vally-cli、Copilot CLI 与 Git，基于 Microsoft Vally 评测引擎。采用 GitHub Limited Use Source License 源码可用许可，预览阶段。
+GitHub 官方维护的 Copilot 评测插件与扩展集：对 skills（SKILL.md）、custom agents（*.agent.md）和本地 MCP 工具运行可重复测试，用确定性检查与打分 grader 验证结果，通过 Evals Canvas 编写与查看运行证据，并以 experiments 对比有无 skill 或不同版本的输出。以插件形式安装在 Copilot CLI、Copilot App、VS Code、Visual Studio 上，依赖 Node.js、Git 与 @microsoft/vally-cli。源码可用许可（GitHub Limited Use Source License），保存与运行分离、运行需批准并披露 token 成本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GitHub 官方的 Copilot 定制评测插件，覆盖六项技能：create（生�
 
 ## 能力要点
 
-- 六项评测技能与 /eval 命令，支持自然语言跨 Plugin 主机调用
-- 保存评测结果并支持变更后对比（/eval compare）
-- 可选 13 工具 MCP server（copilot-evals），需客户端固定协议修订版 2026-07-28
-- 运行前披露执行影响与 token/credit 成本的多轮审批机制
+- 对 skills、custom agents、本地 MCP 工具做确定性检查与打分评测
+- /eval create 等六条命令与 Evals Canvas 两种编写/查看方式
+- experiments 支持有无 skill、skill 版本间的同任务对比
+- 可选 copilot-evals MCP server，默认关闭
 
 ## 适用场景
 
-- 为自己的 Copilot skill 或自定义 agent 建立可重复的评测
-- 修改技能后对比新旧评测结果验证改动
-- 通过 MCP 让其他应用调用评测工具
+- 为自定义 Copilot skill 建立可重复的回归测试
+- 对比修改前后 skill 的表现差异
+- 团队共享带示例 eval 的插件市场仓库
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ GitHub 官方的 Copilot 定制评测插件，覆盖六项技能：create（生�
 
 ## 证据(README 行号)
 
-> L3: Create, run and compare tests for your GitHub Copilot skills, custom agents and
-> L11: |Six skills|`create`, `review`, `improve`, `run`, `compare` and `setup` (model-invocable in natural language across
-> L129: |GitHub Copilot CLI|1.0.85|Native custom-agent and MCP execution|
+> L3: Test your GitHub Copilot skills, custom agents, and local MCP tools across
+> L21: - **Test your customizations:** verify **skills** (`SKILL.md`), **custom agents**
+> L22:  (`*.agent.md`), and **local MCP tools** with deterministic checks and scored
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `01a6cffa8a3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `71c83cc4a8fe` · [字段定义](../../DATASET.md)*

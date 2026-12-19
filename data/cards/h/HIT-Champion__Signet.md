@@ -2,15 +2,15 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/HIT-Champion/Signet) · [官网](https://signet.htechcs.com) · 组织维护
 
-**为学校/机关等小机构提供可自托管的电子办公与数字底座平台**
+**自托管开源电子政务核心平台，附越南法令 30/2020 电子办公应用**
 
-Signet 是一个自托管的开放核心平台，将身份认证、API 网关、结构化/非结构化数据、流程引擎与信任层抽成无界面的核心（Keycloak、APISIX、Hasura、PostgreSQL、Flowable 等），其上运行的第一个应用是符合越南第 30/2020/NĐ-CP 号议定的电子办公系统，覆盖收文、发文、登记、审批流程、督办与归档。平台按 H-P-D-I 四空间组织界面，支持一条命令安装附加应用；内置本地运行的 AI 助手（表单建议、问答、任务建议、隐私遮蔽），四个功能均可在无语言模型条件下运行。
+三层架构的数字转型开放核心：第一层为无界面核心（Keycloak 身份、APISIX 网关、Hasura、Flowable 工作流、Meilisearch、审计哈希链、ClamAV 杀毒、冷存储）；第二层为 H-P-D-I 四空间界面；首个应用是按越南政府法令 30/2020 管理收发公文的电子办公系统。内置四个本地运行的 AI 助手（OCR 填表、问答、任务指派建议、个人信息脱敏），均可无 LLM 运行，也可用本地 Ollama/Qwen3 或兼容 OpenAI 的外部 API。提供在线演示与四命令源码自部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ Signet 是一个自托管的开放核心平台，将身份认证、API 网关、
 
 ## 能力要点
 
-- 无界面核心 + 电子办公应用的三层架构，一条命令安装附加应用（moc app install）
-- 信任机制：SSO 身份、ClamAV 病毒扫描、哈希链审计台账、二维码/SHA-256 验证门户
-- 本地 AI 助手四类任务，默认数据不出组织服务器，且无需语言模型也可运行
-- 支持本地 Ollama（Qwen3 1.7B CPU）与可选的 OpenAI 兼容外部 API
+- 无界面核心平台，可一条命令（moc app install）接入新应用
+- 四大 AI 助手支持无 LLM 纯规则运行；可选本地 Ollama/Qwen3 或 OpenAI 兼容 API
+- 哈希链审计日志、QR 码 + SHA-256 验证、ClamAV 文件隔离
+- 遵循 NĐ 30/2020 公文流转生命周期与多单位隔离
 
 ## 适用场景
 
-- 学校、机关小单位按议定 30/2020 管理公文收发与审批流程
-- 组织希望数据自主可控地自建办公与集成底座
-- 在扫描件上自动识别并建议登记字段
-- 在本地文档库内进行带出处的自然语言问答
+- 学校/机关单位按 NĐ 30/2020 规范公文收发与存档
+- 自托管数字基础设施，实现单点登录、工作流和文件存储
+- 本地 AI 文档 OCR 表单预填与可溯源问答
+- 通过 moc app install 接入通知看板、请假审批等应用
 
 ## 场景标签
 
-`AI 助手` `RAG` · 领域:对话与助手
+`工作流自动化` `OCR` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L38: Signet tách phần dùng chung đó thành một **lõi chạy ngầm, không giao diện**, lắp hoàn toàn từ phần mềm nguồn mở để 
-> L144: (Ollama, Qwen3 1,7B, chạy trên CPU) viết trích yếu và câu trả lời: `make ai-model` rồi `make up-ai`. Riêng bước vi
+> L56: - **Tầng 1 — lõi không giao diện:** định danh, cổng API, dữ liệu có cấu trúc và phi cấu trúc, quy trình, lớp tin cậ
+> L119: `python3 scripts/moc.py app install apps/bang-tin/app.yaml` đọc manifest của ứng dụng rồi tạo client Keycloak, rou
+> L134: AI trong Signet chỉ **gợi ý**, người quyết định; mặc định mọi thứ chạy trên máy chủ của tổ chức, dữ liệu không ra 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 low · 依据 README sha `63e4af622f4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `b4b2b5bf3292` · [字段定义](../../DATASET.md)*

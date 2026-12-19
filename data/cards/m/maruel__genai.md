@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
-**Go 语言的统一 LLM 接入库：多后端客户端与类型化工具调用**
+**面向 Go 开发者的多后端 LLM 统一接入库**
 
-面向 Go 开发者的 LLM 客户端库，统一封装 25+ 后端的同步/流式/实时/嵌入调用。关键机制：基于反射的工具调用（Go struct 直接声明）、原生 JSON struct 序列化解码回复、`Provider.SystemOne()` 类型化决策推断、HTTP 层录制回放的冒烟测试、基于各 provider 实际行为生成的 scoreboard 能力矩阵。设计为无状态、少依赖；限制为后端能力覆盖依赖各 provider 自身支持程度（见 scoreboard 中 ❌/💨 标记）。
+Go 语言 AI 包，通过统一的 Provider 接口接入 20 余个模型后端。提供基于反射的工具调用、Go 结构体原生 JSON 序列化、流式输出、多模态输入（音频/图像/PDF/视频）、Realtime 双向会话、嵌入、批处理、转录、上下文缓存与模型发现等能力。附带基于线上服务实测的 scoreboard 功能矩阵，示例通过 go run 直接运行，需配置各家 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 25+ 后端统一客户端（Anthropic/Gemini/OpenAI/DeepSeek/Ollama/llama.cpp 等），含 sync/stream/realtime/embedding 模式
-- 基于反射的工具调用：以 Go struct 描述工具，无需手写 JSON
-- HTTP 层录制回放冒烟测试，testdata 保存真实调用轨迹
-- 按 provider 实际行为生成 scoreboard 能力矩阵（工具调用/JSON/Batch/引用等）
+- 基于反射的工具调用与 Go 结构体 JSON 序列化，无需手写 JSON
+- 统一 Provider 接口覆盖 20+ 后端，含本地运行时 llamacpp 与 ollama
+- 支持流式输出、Realtime 双向会话、嵌入、批处理与上下文缓存
+- 基于线上实测生成各后端功能支持 scoreboard
 
 ## 适用场景
 
-- 在 Go 服务中接入多家 LLM 后端并保持类型安全
-- 为 LLM 应用注册 Go 结构体形式的工具调用
-- 用录制回放做离线冒烟测试以控制 API 成本
-- 比较各 provider 对工具调用、JSON schema、引用等特性的实际支持情况
+- 在 Go 项目中统一接入多家 LLM 后端
+- 实现带工具调用的 Agent 或结构化输出流程
+- 通过 llamacpp/ollama 后端在本地运行推理
+- 用批处理接口做离峰时段的大规模生成任务
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: The opinionated high performance professional-grade AI package for Go.
-> L13: - **Full functionality**: Full access to each backend-specific functionality.
-> L53: |Provider|🌐|Mode|➛In|Out➛|Tool|JSON|Batch|File|Cite|Text|Probs|Limits|Usage|Finish|
+> L13: The scoreboard lists what each provider and model supports, measured on live services.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `85e54daa693b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d037ec118394` · [字段定义](../../DATASET.md)*

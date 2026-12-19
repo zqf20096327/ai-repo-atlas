@@ -1,10 +1,10 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 50 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护 · 中文 README
+⭐ 50 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
 
-**让编程 Agent 调用 300+ 模型生成图像/视频的技能包**
+**给编码 Agent 接入 Atlas Cloud 生图/视频/LLM 的技能包**
 
-面向 Claude Code、Codex、Gemini CLI 等编程 Agent 的技能集合：通过 Agent Skills 或 MCP 服务器接入 Atlas Cloud API，从编码环境内生成图像、视频、3D、音频并调用 LLM。包含 API 参考文档、Python/Node/cURL 代码模板、计费前报价机制，以及面向 Seedance 视频模型的镜头规划子技能和跨模型的提示词规范编译技能。安装需 npx/shell 脚本/手动复制三种方式，运行需 Atlas Cloud API key。
+为 Claude Code、Codex、Gemini CLI 等 AI 编码 Agent 提供的技能集合，通过 Atlas Cloud API 调用 603 个模型：图像（147）、视频（281）、3D（14）、LLM（89）、音频（18）。atlas-cloud 主技能提供 API 参考、MCP 工具文档、Python/Node.js/cURL 模板与定价信息；另含 Seedance 视频分镜子技能和跨模型的通用视频 prompt 规格技能。安装走 npx 或 shell 脚本，需自备 Atlas Cloud API key，按用量计费。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 300+ 模型经单一 OpenAI 兼容 API key 调用（604 个在线模型）
-- atlas-cloud 技能提供完整 API 参考与 Python/Node.js/cURL 模板
-- 计费前报价（atlas_cancel_quote）与资产库、预测历史等 MCP 工具
-- universal-video-prompt-skill 将提示词规范编译为多模型方言
+- 通过技能向编码 Agent 暴露 603 个模型的生成与聊天调用（MCP 工具、REST 端点）
+- 每次计费前给出报价的生成工具（atlas_generate_image/video/audio 等）
+- Seedance 子技能提供分镜规划、参考素材分配与多语种工作流
+- 提供 MCP Server 与 OpenAI 兼容的 LLM 端点
 
 ## 适用场景
 
-- 在编码 Agent 中直接生成产品图与短视频素材
-- 为 Seedance/Kling 等视频模型做镜头规划与跨模型提示词复用
-- 通过 MCP 在 Cursor、JetBrains 等 IDE 客户端中调用生成能力
+- 在 Claude Code 里直接生成产品图和短视频素材
+- 用同一 API key 在多个视频模型间跑 prompt 对比矩阵
+- 在编码 Agent 中调用 TTS/ASR 与 3D 生成
 
 ## 场景标签
 
-`提示工程` `图像生成` `视频生成` · 领域:Agent 开发
+`图像生成` `视频生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: Use Atlas Cloud's 300+ image / video / LLM models inside Claude Code, Codex, Gemini CLI, and other AI coding agents
-> L47: - Complete API reference for image generation, video generation, LLM chat, media upload, and quick generation
-> L82: npx skills add AtlasCloudAI/atlas-cloud-skills
+> L43: ### atlas-cloud
+> L48: - Every Atlas MCP tool documented, with which clients get which: model discovery (`atlas_list_models`, including re
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `808733d1ce66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `43c5d6bfcf6d` · [字段定义](../../DATASET.md)*

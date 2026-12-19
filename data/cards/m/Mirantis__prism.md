@@ -2,9 +2,9 @@
 
 ⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://mirantis.github.io/prism) · 组织维护
 
-**自托管的持久 AI agent：记忆、定时任务、文件与命令操作**
+**自托管企业 AI agent：聊天结束后持续记忆并执行定时任务**
 
-Mirantis 构建并内部使用的自托管 AI agent，在对话结束后继续工作：维护长期记忆、按自然语言或 cron 计划运行任务与心跳检查、编辑文件并执行 shell 命令。接入面包括 Web UI、终端 UI、Slack、Microsoft Teams、编辑器（Agent Client Protocol）。代理身份由 Soul/User/Memory/Vision 等七份 markdown 文档定义，并提供工具风险门控、锁定模式、Langfuse 追踪与 OpenTelemetry 导出。默认使用 Claude 系列模型，均可配置。安装支持脚本、Docker、Helm 与 Mirantis Agent Platform。
+Mirantis 构建并内部使用的自托管 AI agent，围绕持久化运行设计：长期记忆存储、自然语言或 cron 的定时任务、heartbeat 周期检查（默认 8 小时）、goal 跨轮次持续推进、webhook 事件接入。agent 可运行 shell 命令、读写编辑文件，并可将编码任务委托给 Claude Code/Codex/Antigravity CLI 跟进到结束。接入面覆盖 Web UI、终端 UI、Slack、Microsoft Teams 及支持 Agent Client Protocol 的编辑器。限制：computer use 与语音会议需容器镜像，语音功能需 Realtime 凭据。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Mirantis 构建并内部使用的自托管 AI agent，在对话结束后继续�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对话结束后持续工作：后台目标、定时任务、心跳检查与 Webhook
-- Web/Terminal/Slack/Teams/编辑器多接入面
-- 七份 markdown 文档定义代理身份与长期记忆
-- 工具风险门控与锁定模式等操作员控制
+- 跨重启持续运行：记忆、goal 与定时任务（cron 表达式支持）
+- heartbeat 定时检查，仅发现新情况时推送
+- 工具风险门控按 Agent Guide 策略拦截不安全调用
+- 兼容开放 Agent Skills/Agent Plugins 格式与 MCP 工具服务器
 
 ## 适用场景
 
-- 让团队通过 Slack/Teams 随时调用一个有记忆的助手
-- 定时巡检系统或数据并在发现异常时主动推送
-- 将编码任务交给 Claude Code 等 agent 并跟进到完成
+- 让 agent 定时巡检系统/文档并在有新发现时推送到 Slack 或 Teams
+- 通过聊天下达后台目标，让 agent 跨多轮自主完成
+- 把编码任务委托给 Claude Code/Codex 并由 agent 跟进
+- 团队从 Slack、Teams 或终端直接向 agent 下达操作指令
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`Agent 记忆` `AI 助手` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **Prism Agent is an enterprise-ready AI agent that keeps working after the
-> L8: the AI provider your company already uses, acts within the rules you set, and
-> L64: docker run -it -p 3003:3003 -v prism-data:/home/node -e AWS_BEARER_TOKEN_BEDROCK ghcr.io/mirantis/prism:latest /bin
+> L88: - **Goals** — set a background goal with `/goal` and the
+> L159: ### LLM models
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `bd30b6e00461` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c64f6f0a1c53` · [字段定义](../../DATASET.md)*

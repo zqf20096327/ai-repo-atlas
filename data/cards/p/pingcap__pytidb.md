@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pingcap/pytidb) · [官网](https://docs.pingcap.com/ai) · 组织维护
 
-**面向 AI 应用的 TiDB Python SDK：统一向量/全文/混合检索数据层**
+**给 AI 应用与 Agent 开发者的 TiDB Python 数据 SDK**
 
-PingCAP 维护的 Python SDK，封装 TiDB 作为 AI 应用与 Agent 的统一数据平台：自动将文本字段嵌入并存储为向量，支持向量/全文/混合三种检索模式，提供文本到图像与图像到图像检索、多算子过滤与可选重排、结构化与非结构化数据 Join、事务管理。需连接 TiDB 集群（可在 TiDB Cloud 免费创建）。README 声明包处于快速开发期，API 可能变化，建议安装固定版本。另提供内置 MCP 支持与发布为 AWS Marketplace AI 工具的扩展。
+TiDB 的 Python SDK，面向构建 AI 应用与 Agent 的开发者，将向量搜索、全文搜索、混合搜索统一在同一查询接口下；提供自动嵌入、多模态数据（文本/图像）存储、文本与图像相互检索、过滤与可选重排、事务管理，并支持结构化与非结构化数据的联接查询。通过 pip 安装，连接 TiDB Cloud 使用；README 提示 API 处于快速迭代中，建议固定版本安装。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ PingCAP 维护的 Python SDK，封装 TiDB 作为 AI 应用与 Agent 的统一�
 
 ## 能力要点
 
-- 向量/全文/混合三种统一检索模式
-- 文本字段自动嵌入与多模态存储
-- 文本到图像、图像到图像检索
-- 事务管理与 MCP 支持
+- 统一向量/全文/混合三种搜索模式
+- 自动嵌入文本字段并存储向量，支持文本与图像检索
+- $eq/$gt/$in 等操作符的过滤与可选 reranker
+- 完整事务管理与结构化+非结构化数据联接
 
 ## 适用场景
 
-- 为 RAG 应用构建带检索的数据层
-- 在同一个库中做向量与全文混合搜索
-- 把结构化表与非结构化数据 Join 查询
+- 为 RAG 应用存储和检索文本块
+- 按语义或关键词混合检索业务数据
+- 以自然语言或参考图检索相似图片
+- 在事务一致性要求下联接向量与结构化数据
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`RAG` `语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L21: **Python SDK for TiDB AI**: A unified data platform empowering developers to build next-generation AI applications.
 > L23: - 🔍 **Unified Search Modes**: Vector · Full‑Text · Hybrid
+> L164: - 🔌 Built-in MCP support
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8744e8bd4cdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a9816604cfb9` · [字段定义](../../DATASET.md)*

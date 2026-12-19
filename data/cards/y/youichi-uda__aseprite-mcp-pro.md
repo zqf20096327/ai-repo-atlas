@@ -1,10 +1,10 @@
 # youichi-uda/aseprite-mcp-pro
 
-⭐ 39 · Lua · MIT · 推送 2026-12-16 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护
+⭐ 39 · Lua · MIT · 推送 2026-12-16 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护 · 中文 README
 
-**让 AI 助手通过 MCP 操作 Aseprite 制作像素画**
+**通过 MCP 让 AI 助手操控 Aseprite 像素画编辑器**
 
-一个 Aseprite Lua 扩展，通过 Model Context Protocol 将 AI 客户端（如 Claude Code）连接到运行中的 Aseprite 编辑器，AI 可用自然语言创建精灵、绘制像素画、管理图层/动画/调色板并导出资源。工具按 Sprite/Layer/Drawing/Export/Godot 等类别组织。本仓库含免费扩展部分，完整的 MCP 服务器组件需另行获取（标注 coming soon）。架构上经 stdio 运行 Node.js MCP 服务器。
+由 Aseprite Lua 扩展与 Node.js MCP 服务器组成：将 AI 助手（Claude 等）接入运行中的 Aseprite，通过 129 个工具以自然语言创建精灵、绘制像素画、管理图层/动画帧/调色板/标签，并导出 PNG、精灵表、GIF；含 Godot 集成工具可生成 SpriteFrames .tres、AtlasTexture 与 TileSet 资源。仓库免费提供扩展部分，完整包（含服务器）在 itch.io 与 BOOTH 付费获取。测试环境为 Windows 11 与 Aseprite 1.3.18.6，Linux 已测 1.3.2，macOS 未测试。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 121 个工具覆盖精灵、图层、动画帧、调色板、导出等操作
+- 129 个 MCP 工具覆盖精灵、图层、帧、调色板、导出等 12 类操作
 - Godot 集成：生成 SpriteFrames .tres、AtlasTexture、TileSet
-- 经 stdio/MCP 协议连接 AI 客户端与 Aseprite 编辑器
-- 扩展部分免费提供，完整服务器组件待发布
+- 通过 stdio/MCP 协议连接 AI 客户端与 Node.js 服务器
+- 提供 Godot MCP Pro、Tiled MCP Pro 等相关项目
 
 ## 适用场景
 
-- 用自然语言让 AI 在 Aseprite 中绘制和编辑像素画
-- 为 Godot 项目生成精灵动画与瓦片集资源
-- 通过 AI 管理动画帧、标签与调色板
+- 用自然语言让 AI 在 Aseprite 中绘制和修改像素画
+- AI 生成精灵表并直接导入 Godot 项目
+- 批量管理动画帧、标签与调色板
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:游戏开发/创意工具集成
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e718f204284e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c21d5ee52a39` · [字段定义](../../DATASET.md)*

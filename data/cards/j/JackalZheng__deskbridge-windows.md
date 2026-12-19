@@ -1,10 +1,10 @@
 # JackalZheng/deskbridge-windows
 
-⭐ 35 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JackalZheng/deskbridge-windows) · 个人维护
+⭐ 35 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JackalZheng/deskbridge-windows) · 个人维护 · 中文 README
 
-**为 Windows 用户提供非官方 Muse 桌面应用与本地桥接，控制自己电脑**
+**让 Meta Muse 代理经 Tailscale 远程操作 Windows 电脑的桌面壳**
 
-Windows 上运行 Meta Muse 个人 AI agent 的非官方桌面应用（WebView2 承载），并附带本地 bridge：Muse 可管理文件、运行程序与脚本、驱动 DaVinci Resolve，通信仅经 loopback 与 Tailscale 私有网络。Bridge 绑定 127.0.0.1 与 Tailscale 地址、拒绝外部 peer，调用需 token，带审计日志与暂停开关。提供 Releases 页预编译 zip（未签名），也可从源码构建；由 Muse Desktop for Windows（Tré Shepard）的 MIT 许可 fork 更名而来。
+非官方的 Muse（Meta 个人 AI 代理）Windows 桌面应用，以 WebView2 网页外壳承载 muse.ai，附带本机 bridge：token 授权后 Muse 可经 loopback 或 Tailscale 私有网络调用 /exec/* 端点，执行 shell/脚本、批量处理文件并驱动 DaVinci Resolve，支持无人值守运行。提供 Releases 预构建 zip（x64/ARM64）与源码构建；官方 Windows app 负责聊天与 GUI 逐项核准，本项目补足命令执行能力，两者可并存。安全模型为全有全无 token、绑定 127.0.0.1 与 Tailscale 地址、稽核日志与暂停开关。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Windows 上运行 Meta Muse 个人 AI agent 的非官方桌面应用（WebView2 
 
 ## 能力要点
 
-- 非官方 Muse 桌面应用填补 Meta 无 Windows 官方应用的空白
-- 本地 bridge 支持 Muse 管理文件、运行程序、驱动 DaVinci Resolve
-- 仅绑定 loopback 与 Tailscale 网段，token 鉴权与审计日志
-- Setup 窗口一键安装 Tailscale 与 OpenSSH Server
+- 本机 bridge 提供 /exec/* 完整远程执行（脚本、程式、批次檔案），token 授权后可无人值守运行
+- 仅绑定 127.0.0.1 与 Tailscale 地址（100.64.0.0/10），拒绝局域网与浏览器来源
+- Setup 窗口一键安装 Tailscale 并为 Muse 配置 OpenSSH Server
+- 提供 DaVinci Resolve 免费版 Lua 脚本集成
 
 ## 适用场景
 
-- 让 Muse agent 在自己的 Windows 电脑上整理文件、执行脚本
-- 通过语音或对话驱动 DaVinci Resolve 做剪辑自动化
-- 在外出时经 Tailscale 私有网络访问家中电脑上的 Muse
+- 让 Muse 代理在我不在场时跑脚本、批量处理文件
+- 通过 Muse 远程操控 DaVinci Resolve 做剪辑自动化
+- 在私有 Tailscale 网络内安全地把电脑操作交给 AI 代理
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: An unofficial desktop app for Muse (Meta's personal AI agent) on Windows, plus a local **bridge** that lets your Mus
-> L5: Meta ships Muse apps for Mac, iOS, and Android, but (as of December 2026) there is no official Windows app. Windows 
-> L46: - **Who can connect.** The bridge binds only to `127.0.0.1` and the PC's own Tailscale addresses (`100.64.0.0/10`),
+> L7: 非官方的 Muse（Meta 的個人 AI 代理）Windows 桌面 app，並附帶一個本機 **bridge**，讓你的 Muse 透過只有你能控制的私人網路操作你自己的電腦：管理檔案、執行程式和腳本，以及操控 DaVinci 
+> L29: |操作電腦|GUI 點按，逐項核准|`/exec/*` 完整遠端執行（腳本、程式、批次檔案）|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9b5ff081ac41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c8279539e2b5` · [字段定义](../../DATASET.md)*

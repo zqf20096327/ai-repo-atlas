@@ -2,9 +2,9 @@
 
 ⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nicolay-r/ARElight) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-56069-9_23) · 个人维护
 
-**大规模文档中实体间情感态度的细粒度分析工具**
+**面向研究者的实体间情感态度抽取与细粒度展示工具**
 
-基于 AREkit 构建的应用，对文本中提及的命名实体之间的情感态度进行细粒度分析与可视化。支持通过 Python API 传入内存文本行调用 iter_opinions，也提供命令行入口读取文件推理。NER 识别支持 DeepPavlov 与 Transformers 两类框架的模型，可选接入 googletrans 做文本翻译，关系分类可通过 bulk-chain 框架调用 Replicate 等模型（默认 meta-llama-3-70b-instruct）。以 pip 从 GitHub 源码安装，配套 ECIR-2024 demo 论文与 GUI server 项目。
+基于 AREkit 的文本实体情感态度抽取应用：通过 NER 模型识别实体，用深度学习或 LLM 推断实体间情感态度，输出 TSV 结果并支持 brat 风格的细粒度展示。提供 Python API 与 CLI 两条使用路径，支持采样框架、句子切分（nltk 英/俄语）、NER 框架（DeepPavlov/Transformers）、可选翻译（googletrans）与 Replicate 推理后端等参数配置。作者为 ECIR-2024 demo 论文作者，提供 Colab 演示与 GUI server（独立仓库 ARElight-server）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- API 与 CLI 两种调用方式，读取文本/CSV 文件进行推理
-- NER 支持 DeepPavlov 与 Transformers 框架模型
-- 关系分类可通过 bulk-chain 接入 LLM（默认 Replicate 的 meta-llama-3-70b-instruct）
-- 支持 nltk 英/俄分句、PyMystem 词元化与 googletrans 翻译后端
+- API 与 CLI 双入口，iter_opinions 接收内存文本行进行态度推断
+- NER 框架可选 DeepPavlov 或 Transformers 模型
+- 支持 googletrans 翻译后端与 bulk-chain LLM 关系分类
+- 提供 Colab 演示与独立 GUI server 仓库
 
 ## 适用场景
 
-- 对大规模文档集合中命名实体间的情感态度进行批量推理
-- 为英文文本生成实体间情感关系的表格结果
-- 配合 ECIR-2024 demo 论文复现关系抽取实验
+- 从大规模文档集合中抽取命名实体间的情感态度
+- 分析英文新闻/文本中实体间关系倾向
+- 配合 brat 类标注查看细粒度态度结果
 
 ## 场景标签
 
- · 领域:自然语言处理/关系抽取
+`科研工具` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11: ARElight is an application for a granular view onto sentiments between mentioned named entities
-> L13: This repository is a part of the **ECIR-2024** demo paper:
+> L48: Infer sentiment attitudes from a text file **in English**:
 > L79:  * `deeppavlov` -- [[DeepPavlov]](https://docs.deeppavlov.ai/en/master/features/models/NER.html#6.-Models-list) lis
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `28fe533176a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `46a08fde1753` · [字段定义](../../DATASET.md)*

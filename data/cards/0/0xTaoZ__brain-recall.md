@@ -1,10 +1,10 @@
 # 0xTaoZ/brain-recall
 
-⭐ 39 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护 · 中文 README
 
-**给编码 agent 提供跨工具共享本地记忆的 CLI+MCP 检索框架**
+**为编码代理提供本地共享记忆：检索历史会话原文代替重载**
 
-将 Claude Code、Codex、Gemini CLI、OpenCode、Cursor 等编码 agent 已写入磁盘的会话日志与记忆文件原样索引进本地 SQLite 全文检索库，配合 git 版本化的规则层（CLAUDE.md/AGENTS.md 约定）组成两层记忆。检索走词法三元组索引，无 LLM 调用、无网络请求，命中带 file:line 出处；ingest 前做密钥脱敏与无关内容过滤。通过 pip 安装，提供 CLI 与 MCP server 两种接入方式。
+面向使用 Claude Code、Codex、Gemini CLI、OpenCode、Cursor 等编码代理的开发者：把各代理已有的会话日志与记忆文件去密钥后逐字索引进 SQLite 全文库，代理通过 `brain-recall search` 或 MCP 检索原始片段并附 file:line 出处。零 LLM 调用、无网络、纯 Python 标准库实现；另设一层由人编辑、git 版本化的共享规则文件。不重写、不摘要历史；对已被工具输出等污染的日志做选择性跳过。提供 CLI 与 MCP server 两种形态。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Raw-RAG 路线：原样索引会话日志，写入时不做 LLM 抽取改写
-- 本地 SQLite 全文索引，无 LLM 调用、无服务器、无数据外发
-- ingest 前脱敏密钥，命中带 file:line 可审计出处
-- MCP server 接入（uvx brain-recall mcp）供 Cursor、Claude Desktop 等客户端使用
+- Raw-RAG：逐字索引原始会话，检索 <1ms、每次返回约 2,000 token
+- 零 LLM 调用、无服务器、数据不出本机，Python 3.11+ 且无第三方依赖
+- 入索引前移除密钥，支持按 domain 隔离与 forget 永久删除
+- CLI + MCP server，多代理与团队成员共享同一索引与规则层
 
 ## 适用场景
 
-- 让 Claude Code 直接回答'上次怎么修的这个问题'而不重做调查
-- 团队多个 agent（Codex 周一修的 bug，Claude Code 周五也能查到）
-- 在办公笔记本上本地索引历史会话，密钥不进索引
-- 缩短长会话：用 2k token 检索代替重读 56k token 会话
+- 让编码代理回答上次怎么修的问题而不用重载整个会话
+- Claude Code 与 Codex 等多个代理共享同一份历史记忆
+- 在工作电脑上安全地索引会话历史且数据不外发
+- 把安装前已有的旧会话日志一并纳入检索
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: **One memory framework for every coding agent, every model and every teammate.**
-> L9: Claude Code, Codex, Gemini CLI, OpenCode: each agent keeps its own notes, and
-> L41: In Cursor, Claude Desktop or any MCP client: `uvx brain-recall mcp` (details).
+> L10: every new session starts blank. `brain-recall` turns everything your agents
+> L72: |**brain-recall**|**the conversation, verbatim, redacted**|**Python standard library**|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `eb19d0bf1ecd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `65ee5f336c85` · [字段定义](../../DATASET.md)*

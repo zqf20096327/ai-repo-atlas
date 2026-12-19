@@ -2,9 +2,9 @@
 
 ⭐ 51 · Cuda · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/cuEmbed) · 组织维护
 
-**NVIDIA 的 header-only CUDA embedding lookup 内核库，加速嵌入查表**
+**为 CUDA 开发者加速 embedding lookup 的核函数库**
 
-cuEmbed 是 NVIDIA 开源的头文件式 CUDA C++ 内核库，用于加速深度学习中的 embedding lookup：支持前向传播（fixed-hotness/CSR）、反向传播（COO、全量或压缩梯度）与索引转置。通过少量面向内存级并行的内核与 C++ 模板编译期特化覆盖多种查表配置，目标是在访问嵌入行时最大化在飞加载以提升显存带宽利用率。面向在 CUDA 程序中做嵌入查表的开发者，以 CMake/CPM 方式集成。项目仍在开发中，内核 API 可能变化；当前仅支持单表单 GPU，要求 nvcc 12.0+、C++17、Ampere 及以上架构。
+header-only 的 CUDA 核函数库，面向推荐系统等场景中的 embedding lookup 操作：提供前向传播（fixed-hotness/CSR 索引）、反向传播（COO 索引，全量或压缩梯度）与索引变换（如转置）。通过 C++ 模板与编译期特化，以少量针对内存级并行优化的核覆盖多种 lookup 配置，目标是提高访存带宽利用率。以 CMake/CPM 引入源码使用，另提供 PyTorch ops 封装（含将 SGD/Adam 融合进反向的 FusedEmbeddingBag）及测试与基准工具。要求 nvcc 12.0+、C++17、Ampere+ GPU；项目仍在开发中，host API 保持稳定但 kernel API 可能变动。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ cuEmbed 是 NVIDIA 开源的头文件式 CUDA C++ 内核库，用于加速深度
 
 ## 能力要点
 
-- header-only 设计，头文件可复制进独立库，依赖极少
-- 前向/反向/索引转置内核，面向内存级并行优化
-- 支持 fp32/fp16、int32/int64 索引、weighted sum/concat/mean 归约
-- 自带测试与基准测试（sweep_parameters.sh、manual_benchmark）
+- header-only 设计，核头文件可安全拷贝进其他库
+- 前向/反向传播、索引变换等 lookup 操作，含 fused optimizer 的 PyTorch 封装
+- 支持矩阵明确：fp32/fp16、int32/int64 索引、多种 reduction 类型
+- 提供基准测试脚本与单测用例的手动基准工具
 
 ## 适用场景
 
-- 在自研 CUDA 推理/训练程序中集成高性能 embedding lookup
-- 对查表内核做参数扫描基准测试
-- 构建推荐系统等嵌入密集负载的 GPU 内核组件
+- 在 CUDA 推荐系统/深度学习项目中集成高性能 embedding lookup
+- 通过 PyTorch ops 在训练流程中使用 fused embedding bag
+- 对 lookup 配置做带宽与参数基准测试
 
 ## 场景标签
 
- · 领域:GPU 内核库/深度学习基础设施
+ · 领域:GPU 计算基础设施/深度学习
 
 ## 证据(README 行号)
 
 > L4: cuEmbed is an open-source, header-only CUDA kernel library that accelerates embedding lookup. It aims to achieve hig
-> L16: Core components of cuEmbed are the kernel headers in the `cuembed/include` directory. These files have minimal depe
+> L58: ## PyTorch
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0f2f68b6c1b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a573f4c74606` · [字段定义](../../DATASET.md)*

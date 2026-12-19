@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tylerjrbuell/reactive-agents-ts) · [官网](https://docs.reactiveagents.dev) · 个人维护
 
-**TypeScript agent 开发框架：可控制、可审计、本地/云端模型同代码运行**
+**TypeScript agent 框架：可审计、可控制地构建 agent**
 
-基于 Effect-TS 构建的 TypeScript agent 框架，通过可控、可观测的 harness 层运行 agent。每次运行生成包含工具调用、交付物与结束原因的凭证记录（默认关闭 Ed25519 签名）；每次运行写入 trace，可用 `rax diagnose cause` 定位失败原因，12 个生命周期阶段提供 before/after/on-error 钩子；可选 durable runs 在崩溃后从检查点恢复；本地 Cortex Studio 实时查看运行与构建 agent。支持 8 家 LLM 提供商与 8 种推理策略，Bun 或 Node.js 22.5+ 运行，MIT 许可，pre-1.0 版本可能有破坏性变更。
+开源 TypeScript agent 框架，基于 Effect-TS 构建，提供可控、可观测的运行框架。同一代码可在本地模型（Ollama）与托管 API（Anthropic/OpenAI/Gemini 等 9 家 provider）之间切换，只改模型一行。每次运行生成包含工具调用与交付物的运行回执，可 Ed25519 签名；每次运行写 trace，失败可用 rax CLI 诊断原因；支持 12 个生命周期阶段钩子、trace 回放、可选的崩溃恢复（checkpoint）。Cortex 为本地 studio 用于实时查看运行与检查 trace。安装依赖 Bun 或 Node.js 22.5+，pre-1.0 阶段，小版本可能存在破坏性变更。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 同一份代码可在本地 Ollama 模型与 Claude/GPT/Gemini 上运行，仅需改模型一行
-- 每次运行返回凭证记录（工具调用、交付物、结束判定），可选 Ed25519 签名
-- trace 诊断与快照重放：rax 定位失败原因，重放时固定工具结果
-- 8 家 LLM 提供商与 8 种推理策略（ReAct、Plan-Execute、Tree-of-Thought 等）
+- 9 家 LLM provider 支持，含 Ollama 本地模型与 LiteLLM 桥接
+- 每次运行生成回执（receipt），可选 Ed25519 签名
+- trace 诊断与回放：rax diagnose 定位失败原因，12 个生命周期钩子
+- Cortex 本地 studio 实时查看与调试运行
 
 ## 适用场景
 
-- 用 TypeScript 构建工具调用型 agent 并在本地与云端模型间切换
-- 对 agent 运行做凭证留痕与失败原因诊断
-- 需要崩溃恢复与生产环境运行清单的 agent 部署
-- 本地启动 Cortex Studio 实时调试运行与构建 agent
+- 同一 agent 代码在本地小模型与云端前沿模型间切换运行
+- 需要每次运行留有可审计证据链的 agent 应用
+- agent 生产运行中需要崩溃恢复与失败根因诊断
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L7: An open-source TypeScript framework for building agents, built on a controllable, observable harness that runs relia
-> L22: - **The same code runs on a local or a hosted model.** A 4B Ollama model or Claude, GPT or Gemini: only the model l
-> L31: |**8 LLM providers**|Anthropic, OpenAI, Gemini, Groq, xAI, Ollama (local), LiteLLM (40+ models), Test|
+> L31: |**9 LLM providers**|Anthropic, OpenAI, Gemini, Groq, xAI, Amazon Bedrock (Claude), Ollama (local), LiteLLM (40+ mo
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `50e86403cd38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `755fc35baf82` · [字段定义](../../DATASET.md)*

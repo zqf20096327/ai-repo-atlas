@@ -2,15 +2,15 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/IsValorum/V-Agent) · [官网](https://isvalorum.github.io/V-Agent/) · 个人维护
 
-**Windows 本地优先 AI 桌面代理：运行本地模型并赋予真实工具**
+**Windows 本地优先 AI 代理客户端：跑本地 GGUF 模型并给其真实工具**
 
-面向 Windows 10/11 x64 的桌面 AI 代理应用：通过 Strata、Strata Rust、llama.cpp、Project Maya 四个本地引擎运行 GGUF 模型，或接入 OpenAI/Claude/Azure/OpenRouter 等远程 API。以 Chat/Light/Standard/Full 四级模式提供文件、命令、网页、浏览器、MCP 等工具，访问范围与审批策略由核心强制执行。安装器免管理员权限安装，更新经 Ed25519 签名验证，无遥测、无账号，界面支持 14 种语言。
+面向 Windows 10/11 x64 的开源桌面 AI 代理，支持四种本地引擎（Strata、Strata Rust、llama.cpp、可选 Project Maya）运行 GGUF 模型，也可连接 OpenAI/Claude/Azure/OpenRouter 等远程 API。为模型提供文件、命令、网页搜索、浏览器、桌面控制等工具，通过四级模式（Chat/Light/Standard/Full）与逐操作审批控制权限，内置提示缓存复用、代理记忆、SKILL.md 技能、定时任务与 MCP 服务器扩展，界面支持 14 种语言，更新带 Ed25519 签名校验且无遥测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 四个本地 GGUF 引擎可选，并支持用户自编译引擎可执行文件
-- 分级工具模式与逐操作审批（Ask/Confirm changes/Automatic）
-- 内置 MCP 服务器：网页搜索、文件/OCR、无头浏览器、HTTP、桌面自动化、Hugging Face
-- 从 Hugging Face 浏览下载模型并按显存/内存量化匹配校验 SHA-256
+- 四种本地 GGUF 引擎与远程 API 均可接入，支持自定义预编译引擎
+- 四级代理模式与 Ask/Confirm/Automatic 审批策略，由核心强制执行
+- 提示缓存复用：本地引擎固定前缀，Claude/OpenAI 连接带缓存开关与时长选择
+- 内置 search/pc/web/computer/admin/memory/skills/hf 八个 MCP 服务器，可自加 stdio 或 HTTP 服务器
 
 ## 适用场景
 
-- 在个人电脑上用本地 GGUF 模型做带文件与命令工具的代理任务
-- 以逐操作审批方式让代理安全地操作本机文件与控制台
-- 浏览并下载 Hugging Face 模型，导入已有的 GGUF 文件
-- 接入 OpenAI/Claude 等远程 API 使用代理功能
+- 在本地 PC 上运行 GGUF 模型进行日常对话与文档问答
+- 让代理在受控权限下执行文件、命令、浏览器等实际操作
+- 通过 MCP 与技能文件扩展代理能力并复用流程
+- 管理定时任务、长期记忆与历史会话检索
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A local-first AI agent for Windows.**
-> L66: |Mode|What the agent can use|
-> L68: |**Chat**|Conversation with optional web search and page reading (the globe button). No files, commands or other to
+> L54: |**Remote APIs**|OpenAI-compatible, Anthropic Claude, Azure OpenAI, OpenRouter and OpenCode endpoints, with per-con
+> L86: |Mode|What the agent can use|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `eb8d68f6da26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a95440d25b5c` · [字段定义](../../DATASET.md)*

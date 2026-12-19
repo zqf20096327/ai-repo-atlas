@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
 
-**为 Apple Silicon 上的 mlx_lm 提供 KV-cache 量化压缩的推理库**
+**给 Apple Silicon 上 MLX 模型压缩 KV cache，跑更长上下文**
 
-以 Python 库形式替换 mlx_lm 模型使用的 KV cache，通过 KVCacheConfig 接入 43 种来自已发表研究的压缩方法（量化、token 驱逐/合并、混合三类），关键路径含 Metal GPU kernel，已验证 Llama、Mistral、Qwen、Phi、Gemma、Falcon 等 12 个模型族，视觉语言模型经 mlx-vlm 支持。附带本地 Web 控制面板与 OpenAI 兼容推理服务器、CLI 方法推荐器。README 明确标注各方法成熟度（stable/beta/experimental）与研究改编差异，并给出基准测量口径与限制说明。
+面向 Apple Silicon 的 KV-cache 量化与压缩库：用 KVCacheConfig 替换 mlx_lm 模型的默认 KV cache，聚合 43 种改编自已发表论文的方法（量化 20、令牌淘汰/合并 16、混合 7），关键路径含 JIT 编译的 Metal GPU 内核。集成 mlx_lm、MLX-VLM、本地 OpenAI 兼容推理服务器、CLI 与本地控制面板（veloxquant panel 启动 Web UI 并驱动 serve）。要求 M1+、Python ≥3.10、MLX ≥0.18；README 明确说明部分压缩比仅描述编码表示而非常驻内存下降。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单一 KVCacheConfig API 接入 43 种研究改编压缩方法（量化/驱逐/混合三类）
-- 性能关键路径使用 JIT 编译的 Metal GPU kernel
-- 本地 Web 控制面板与 OpenAI 兼容推理服务器（veloxquant serve / vlm-serve）
-- 按 stable/beta/experimental 标注方法成熟度并记录实现偏差与测量口径
+- 43 种基于研究的方法，统一 KVCacheConfig API 切换
+- Metal JIT 内核加速关键路径（quantize_vq 延迟 228ms→15.6ms）
+- 本地 Web 控制面板驱动 OpenAI 兼容推理服务器
+- 经 12 个模型家族验证，含 Llama/Mistral/Qwen/Phi/Gemma/Falcon
 
 ## 适用场景
 
-- 在 16–24 GB 统一内存的 Mac 上运行更长上下文的本地 LLM
-- 为本地 OpenAI 兼容客户端提供带压缩缓存的推理服务
-- 对 KV-cache 压缩方法做可复现的吞吐与质量基准对比
+- 在 16-24GB 统一内存的 Mac 上运行长上下文推理
+- 为 mlx_lm/MLX-VLM 模型更换压缩 KV cache 后端
+- 通过本地面板选模型与方法并起 OpenAI 兼容服务
+- 对比多种 KV-cache 压缩方法在自用模型上的吞吐与质量
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L31: **VeloxQuant-MLX replaces the KV cache used by an `mlx_lm` model with a configurable compressed cache.** It provide
-> L43: |**Integration**|`mlx_lm`, MLX-VLM, local OpenAI-compatible inference server, CLI, and control panel|
+> L32: **VeloxQuant-MLX replaces the KV cache used by an `mlx_lm` model with a configurable compressed cache.** It provide
+> L44: |**Integration**|`mlx_lm`, MLX-VLM, local OpenAI-compatible inference server, CLI, and control panel|
+> L69: pip install VeloxQuant-MLX
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `cdfb364419df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f500facb949a` · [字段定义](../../DATASET.md)*

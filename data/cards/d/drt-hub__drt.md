@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
 
-**面向 code-first 数据栈的反向 ETL：仓库数据写回业务工具**
+**代码优先数据栈的反向 ETL CLI：仓库数据回写业务工具**
 
-将数据仓库中的数据激活回业务工具（Slack、HubSpot、CRM 等）的反向 ETL 命令行工具：同步以 YAML 声明并版本化在用户自己的仓库中，数据从仓库直达目的地，不经托管中转。与 dbt 工作流衔接，提供 dlt 加载→dbt 转换→drt 激活的定位；`drt plan`/`drt apply` 支持写入前审查与变更守卫（如 max_delete_pct）。提供 16 类源连接器与 38 类目的地连接器、MCP server、Claude Code skills 及 Dagster/Airflow 等调度集成，Apache 2.0 自托管，边界见 OPEN_CORE.md。
+定位为数据栈的反向链路：dlt 负责加载、dbt 负责转换、drt 负责把数仓数据激活到 Slack、HubSpot、REST API 等目的地，同步以 YAML 定义并纳入 Git 与 PR 评审。核心机制包括 plan/apply 评审流（写入前展示变更、delete 守卫、fill_empty 写入策略）、列契约、Dagster/Airflow 等调度集成。内置 MCP 服务器与 Claude Code 技能用于生成和运行同步；同步引擎、CLI 与连接器为 Apache 2.0 开源，边界见 OPEN_CORE.md。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- YAML 声明式同步，版本化在 Git，drt plan/drt apply 写前审查与删除守卫
-- 内置 MCP server（18 个工具）与 Claude Code skills（6 个命令）
-- 13 种源连接器、38 种目的地连接器，write_policy: fill_empty 等写入策略
-- 可从 dbt manifest.json 或 Apache Ossie 语义模型脚手架生成同步文件
+- YAML 声明式同步，drt plan/drt apply 评审式写入与删除守卫
+- 内置 MCP 服务器，可接入 Claude/Cursor 等 MCP 客户端运行与校验同步
+- 提供 Claude Code 官方技能（生成 YAML、调试、从 Census 迁移）
+- 17 个数据源连接器与 39 个目的地连接器，经 PyPI extras 安装
 
 ## 适用场景
 
-- 把数仓中算好的字段回填到 HubSpot/Pipedrive 等 CRM 空缺字段
-- 把数据同步到 Slack/Discord/Google Sheets 供业务团队使用
-- 在 GitHub Actions/Dagster 中以 CI 方式调度与审查数据同步
-- 通过 Claude/Cursor 等 MCP 客户端管理同步的运行与排错
+- 把数仓中的模型结果回写到 CRM/营销/SaaS 工具
+- 在 GitHub Actions 或 Dagster 中以 CI 方式定时运行同步
+- 让 AI 助手通过 MCP 工具生成、校验和执行同步配置
 
 ## 场景标签
 
- · 领域:数据工程/反向 ETL
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: dlt loads data in, dbt transforms it, and **drt** activates it back out — reverse ETL from your warehouse to the too
 > L40: **LLM-native.** A built-in MCP server and Claude Code skills let AI tools author and run your syncs.
+> L42: **Free and open source.** Every connector, the CLI, the MCP server, and the sync engine — Apache 2.0, self-hosted, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c7c2b74da40f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9dcb5f119753` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 42 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护 · 中文 README
 
-**原生 Android 端的 OpenAI 兼容接口聊天客户端（约 2 MB APK）**
+**直连 OpenAI 兼容端点的轻量原生 Android 聊天客户端**
 
-以 Kotlin/Jetpack Compose 编写的原生 Android 聊天客户端，连接任意 OpenAI 兼容端点（OpenAI、OpenRouter 或本地 llama.cpp 服务器）。支持流式 Markdown 输出、可分支的对话树、图片/音频/文本附件、机内工具调用（时间、骰子、抓取网页、自配搜索引擎、JS 沙箱）、远程 MCP 服务器接入、系统提示词与采样参数控制；API 密钥经 AndroidKeyStore 加密、无遥测，历史记录存 Room 可离线浏览。提供 F-Droid 下载；从源码构建需 Android SDK 与 JDK 21。
+Material 3 主题的 Kotlin/Jetpack Compose 原生 Android 客户端，APK 约 2.0 MB，无账号、无遥测、无广告。支持流式 Markdown 回复、会话分支与重生成、图片/音频/文本附件、可折叠推理输出、上下文压缩与用量统计；内置日期、骰子、抓取 URL、网络搜索（自备引擎如 SearXNG）与沙箱 JavaScript 等工具，支持远程 MCP 服务器与工具权限控制。API 密钥设备内加密，历史本地存储并可 JSON 导入导出，界面提供英文与简体中文。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 流式 Markdown 聊天与可编辑/再生的分支对话树
-- 机内工具调用（日期、骰子、Fetch URL、Web search、JS 沙箱）与远程 MCP 服务器接入
-- API 密钥 AndroidKeyStore AES/GCM 加密，无账号/遥测/广告，离线可读历史
-- 子网扫描发现本地 llama.cpp 兼容服务器；含统计脚注与采样/惩罚参数控制
+- 兼容任意 OpenAI-compatible 端点，含局域网扫描发现本地服务器
+- 会话分支、消息重生成与上下文压缩（摘要续聊）
+- 内置工具（日期/骰子/URL 抓取/网络搜索/沙箱 JS）与远程 MCP 支持
+- API 密钥设备内加密、历史本地离线可读、JSON 导入导出
 
 ## 适用场景
 
-- 在 Android 手机上连接自建或云端 OpenAI 兼容端点聊天
-- 接入本地 llama.cpp 服务器实现局域网内私有对话
-- 为模型配置机内工具与 MCP 服务器完成查网页、跑代码等任务
-- 导入导出对话并以系统提示词与采样参数定制模型行为
+- 在手机上连接自建 llama.cpp 本地服务器聊天
+- 用 OpenRouter 等 OpenAI 兼容服务进行多模态对话
+- 无遥测环境下离线查阅历史对话并备份导出
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A lightweight, Material 3 themed native Android client for OpenAI-compatible
-> L79: - **MCP servers** — the **MCP** chip beside Tools adds remote [Model Context
+> L49: - Works with any OpenAI-compatible endpoint
+> L30: - Streaming replies with Markdown rendering
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `cb613ea9e8f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `54fb715c1d70` · [字段定义](../../DATASET.md)*

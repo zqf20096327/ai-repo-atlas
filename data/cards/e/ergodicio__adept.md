@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ergodicio/adept) · 组织维护
 
-**科研用可微分等离子体输运模拟代码库（JAX）**
+**基于 JAX 的可微分等离子体输运求解器库**
 
-ADEPT 是基于 JAX 编写的等离子体输运模拟代码，求解器涵盖 Vlasov-Poisson/Maxwell、Vlasov-Fokker-Planck、激光等离子体包络、粒子胞元等多种动理学模型，端到端可微分，可在 CPU 或 GPU 上运行，结果记录到 MLflow。安装使用 uv 包管理器，通过 git 仓库以依赖方式引入或克隆源码开发。README 给出两个引用文献，说明其已被用于训练神经网络学习驱动力函数和桥接多物理尺度模拟中的微观-宏观差距，即可服务于机器学习与物理模拟结合的研究场景。
+ADEPT 是用 JAX 编写、通过 diffrax 做时间积分的等离子体输运求解器集合，模拟全链路可微分，可在 CPU 或 GPU 上运行。提供 vlasov-1d/2d、vfp-1d、envelope-2d、lpse-2d、pic-1d、tf-1d 等 11 类求解器入口，配置由 configs/ 下 YAML 文件驱动。支持通过 Ergodic Tracker 或 MLflow 跟踪运行，可断点续跑；也可嵌入神经网络训练管线利用可微分模拟。安装依赖 uv 与 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ADEPT 是基于 JAX 编写的等离子体输运模拟代码，求解器涵盖 Vl
 
 ## 能力要点
 
-- 多种动理学与激光等离子体求解器（Vlasov/VFP/LPSE/PIC 等）
-- 基于 JAX + diffrax，模拟端到端可微分
-- 可在 CPU 或 GPU 上运行，runs 记录到 MLflow
-- 可作为依赖引入，也可接入神经网络训练管线利用可微分模拟
+- 11 类 Vlasov/VFP/PIC/双流体/激光等离子体求解器，YAML 配置驱动
+- 基于 JAX+diffrax 的端到端可微分模拟，CPU/GPU 均可运行
+- 支持 Ergodic Tracker 与 MLflow 两种实验跟踪后端
+- 可嵌入神经网络训练管线利用可微分模拟
 
 ## 适用场景
 
-- 运行一维/二维 Vlasov 或 Vlasov-Fokker-Planck 动理学模拟
-- 研究激光等离子体不稳定性（TPD/SRS）的包络模拟
-- 把可微分模拟嵌入神经网络训练管线做物理发现
+- 运行 1D/2D Vlasov-Poisson/Maxwell 等动理学模拟
+- 训练神经网络学习驱动等离子体系统的 forcing 函数
+- 在 MLflow 或 Ergodic Tracker 中跟踪参数扫描实验
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:科研计算/等离子体物理
 
 ## 证据(README 行号)
 
-> L8: ADEPT is an **A**utomatic **D**ifferentiation **E**nabled **P**lasma **T**ransport code.
-> L11: diffrax, so every simulation is differentiable end-to-end and runs on
-> L18: |`vlasov-1d`|1D1V Vlasov-Poisson/Maxwell with Fokker-Planck collisions (`vlasov-1d-iaw` adds kinetic ions with Bolt
+> L10: The solvers are written in JAX and time-integrated with
+> L98: There are other ways to use ADEPT, notably as part of a neural network training pipeline that leverages
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e6a7c5345d66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `811deca85509` · [字段定义](../../DATASET.md)*

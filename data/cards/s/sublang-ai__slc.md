@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sublang-ai/slc) · 组织维护 · 中文 README
 
-**把自然语言工作流编译为可检查、可验证的多智能体状态机程序**
+**把自然语言工作流编译成可验证的多 Agent 状态机程序**
 
-slc 是一个 Node.js 命令行编译器：用户以英文或中文段落描述工作流，编译产物包括规范化文本、GEARS 规格条目、XState 状态机及可由 playbook CLI 运行的注册条目。控制流是可检查的确定性状态机，LLM 判断被限制在各状态内部；无需判断的步骤在编译期改写为普通 shell 命令。编译与执行通过用户已有的 agent CLI（Claude Code、Codex、Gemini、OpenCode）按角色选择，可配第二 agent 审查每步编译。支持增量重编译、逐阶段心跳与失速超时，歧义时以问题清单退出（exit 2）。需 Node.js >= 25.5.0，编译前须认证所选 agent。
+slc 是一个 Node.js CLI 编译器：用户用英文或中文段落描述工作流程（无需 DSL 或编排框架），编译为 GEARS 规范条目、XState 状态机和可运行的 playbook，驱动 Claude Code、Codex、OpenCode 等编码 Agent 执行。控制流确定性可审计，每个中间产物都是可读可编辑的文件；无判断需求的步骤在编译期改写为普通 shell 命令以免除 LLM 调用。支持增量重编译、歧义时的澄清问答机制与机械检查。需 Node.js ≥25.5.0 并预先认证所选 Agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ slc 是一个 Node.js 命令行编译器：用户以英文或中文段落描述�
 
 ## 能力要点
 
-- 散文段落编译为 GEARS 规格 + XState 状态机 + 可运行 playbook
-- 无需判断的步骤编译期改写为 shell 命令，不产生 LLM 调用
-- 支持 Claude Code/Codex/Gemini/OpenCode 按 agent CLI 按角色选择
-- 增量重编译：字节相同输入直接复用，变更阶段带 diff 更新
+- 将中英文散文描述编译为可检查的 XState 状态机与可运行 playbook
+- 编译与执行通过用户已有的 Agent CLI（Claude Code/Codex/OpenCode），按角色可选
+- 无判断步骤编译期降级为纯 shell 命令，不调用 LLM
+- 增量重编译：输入未变的阶段直接复用产物
 
 ## 适用场景
 
-- 把一段文字描述的流程固化成可审计的多 agent 工作流
-- 让 coder 与 reviewer 两个 agent 在真实 Git 仓库中循环评审代码
-- 对中间产物（GEARS/FSM）手工修改后单阶段重编译
+- 用一段中文/英文描述生成由 AI 编码 Agent 执行的工作流
+- 需要对 Agent 流程的控制流做审计与版本化管理的团队
+- 在代码评审循环中让 coder 与 reviewer Agent 自动协作迭代
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ slc 是一个 Node.js 命令行编译器：用户以英文或中文段落描述�
 ## 证据(README 行号)
 
 > L11: orchestration framework. `slc` compiles that paragraph into a spec, a
+> L12: state machine, and a runnable **playbook** that drives AI coding agents
 > L26: - **Your agents, per role.** Compilation and execution run through the
-> L34: that executes its output): prose → GEARS spec items → XState machine →
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a63491526612` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b974da3818ed` · [字段定义](../../DATASET.md)*

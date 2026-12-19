@@ -1,10 +1,10 @@
 # partarstu/agentic-qa-framework
 
-⭐ 39 · Java · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/partarstu/agentic-qa-framework) · 个人维护
+⭐ 39 · Java · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/partarstu/agentic-qa-framework) · 组织维护
 
-**面向 QA 团队的多 Agent 软件测试自动化框架**
+**用多智能体自动执行软件测试流程的 QA 框架**
 
-QuAIA 是一个开源多 Agent 框架，覆盖从需求评审到生成测试执行报告的软件测试生命周期流程。包含需求评审、测试用例设计（生成-评审-修复循环）、事件报告创建等专职 Agent，由中央编排器管理注册、任务路由与工作流；符合 A2A 与 MCP 规范，通过 MCP server 集成 Jira、Zephyr、Xray，用 Qdrant 做向量检索与 RAG（Jira/Confluence 同步），带监控仪表盘、JWT 认证与提示注入防护服务，并生成 Allure 报告。
+QuAIA 是一个多模块 Maven 项目：编排器接收 Jira webhook 与仪表盘请求，将工作路由到需求评审、测试用例设计、事件创建、UI 与 API 测试执行等 A2A 智能体，共享服务包括 RAG 同步、prompt 守卫与嵌入。全部智能体基于共享 agent_core 库（LangChain4j、Avaje Inject、Javalin、A2A Java SDK）构建，提供任务预算与 token 计量、流式进度回报、工具错误重试策略、任务取消与结构化 JSON 日志。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ QuAIA 是一个开源多 Agent 框架，覆盖从需求评审到生成测试执�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模块化多 Agent 架构：需求评审、测试用例设计（生成/评审/分类代理在进程内协作）、事件报告创建
-- Jira 与 Confluence 的 RAG 同步：Qdrant 向量库、版本/哈希变更检测、附件离线 OCR
-- 符合 A2A 与 MCP 协议，通过 MCP server 集成 Jira/Zephyr/Xray
-- 提示注入检测微服务（ProtectAI 模型）与 JWT 认证的监控仪表盘
+- 编排器接收 Jira webhook，路由到需求评审/用例设计/事件创建/UI 与 API 测试执行等 A2A 智能体
+- BudgetManager 按 task/model 计量 token 用量并强制预算与请求/工具调用上限
+- 工具错误回传模型决定重试，支持 A2A tasks/cancel 与流式 SSE 进度
+- UI 测试执行含视觉定位、鼠标/键盘控制与视频录制（使用 OpenCV）
 
 ## 适用场景
 
-- 从 Jira 用户故事自动生成、评审并发布测试用例到测试管理系统
-- 将 Confluence 文档与 Jira 工单摄入向量库做 RAG 检索
-- 通过仪表盘监控各 Agent 状态、任务历史与执行日志
-- 为测试执行结果生成 Allure 报告
+- 用 AI 智能体自动评审需求并生成测试用例
+- 自动执行 UI 与 API 测试并回报步骤级进度
+- 与 Jira/Zephyr/Xray 等测试管理流程集成
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ QuAIA 是一个开源多 Agent 框架，覆盖从需求评审到生成测试执�
 
 ## 证据(README 行号)
 
-> L5: QuAIA™ is an open-source framework for intelligent automation of the most important software testing life cycle
-> L43: * **Orchestration Layer:** A central orchestrator manages agent registration, task routing, and workflow execution.
+> L1: # QuAIA™ - Quality Assurance with Intelligent Agents
+> L3: This repository contains QuAIA™ as one multi-module Maven project: the orchestrator, which receives Jira webhooks an
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b1b509480076` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `b9d0b2d48425` · [字段定义](../../DATASET.md)*

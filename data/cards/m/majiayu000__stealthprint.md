@@ -2,15 +2,15 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/majiayu000/stealthprint) · 个人维护 · 中文 README
 
-**对 OpenAI 兼容端点上的匿名 LLM 做多维指纹识别的 Python 工具库**
+**对 OpenAI 兼容端点上的匿名模型做多维指纹识别的 Python 工具**
 
-stealthprint 是用于对匿名/隐身模型做指纹识别的可复用库：端点、模型 ID 与 API key 均显式传入，不绑定具体模型名，换模型仅需改参数。通过 tokenizer 差分、wrapper 开销、上下文阶梯、错误风格、视觉/视频、分段、truncation 等多层探针收集证据，支持自定义探针集、profile 存档与离线 match、sentinel 低价复测，并可 watch 目录新增模型与 webhook 推送。提供 CLI 与 Python API，README 明确指出匹配结果只是计数路径证据而非权重证明；目标 API 调用可能计费。
+以库和 CLI 形式提供的模型指纹识别工具包：针对任意 OpenAI 兼容端点背后的隐匿/匿名模型，通过 tokenizer 差分、聊天模板开销、上下文长度阶梯、错误文本、视觉/视频模态等多层探针收集证据，输出带稳定英文键的 JSON 结果并存档为可复现的静态调查网站。端点、模型 ID 与 API key 均显式传入，不绑定具体模型名；附带目录监控（watch）在 OpenRouter 等目录中发现新增模型并推送 webhook。目标 API 调用可能产生计费，且匹配结果是对计数路径的证据而非对模型权重的证明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@ stealthprint 是用于对匿名/隐身模型做指纹识别的可复用库：端
 
 ## 能力要点
 
-- 多层探针体系：tokenizer/wrapper/context/errors/vision/video/segmentation/truncation 等
-- profile 分层存档与离线 match，sentinel 约 25 次请求复测变更
-- watch 子命令监控模型目录新增事件并支持 webhook
-- CLI 输出支持 en/zh 本地化，数据键保持英文
+- 12+ 层探针（tokenizer/wrapper/context/errors/vision/video 等）生成多维指纹
+- watch 子命令监控模型目录变更，回测 180 份 OpenRouter 历史目录提前中位 7 天发现隐匿发布
+- profile 保存与 sentinel 复测，区分 unchanged/changed/unverifiable 并以退出码传递结果
+- 内置覆盖中、日、韩、泰、俄等 12+ 语言的自定义探针集，CLI 支持 en/zh 本地化
 
 ## 适用场景
 
-- 对匿名模型端点做 tokenizer 差分比对候选词表
-- 监控 OpenRouter 等模型目录的新增发布
-- 对已存档模型指纹做周期性复测以检测服务变更
+- 识别某个 OpenAI 兼容 API 背后的隐匿模型可能对应的开源词表
+- 监控模型目录中新增/下线的模型 ID 并自动推送事件
+- 为模型溯源调查构建可复现的证据档案网站
+- 用本地 tokenizer 文件零 API 成本地对比候选词表
 
 ## 场景标签
 
- · 领域:LLM 研究/安全分析
+`模型评测` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: A reusable library for fingerprinting stealth / anonymous models served behind
-> L165: |Layer|Command|Answers|
-> L149: `Δ = T(base+probe) − T(base)` cancels the chat-template constant, under the constant-overhead assumption. Local co
+> L6: any OpenAI-compatible endpoint. The library is **bound to no model name** —
+> L171: |Layer|Command|Answers|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ddd2546db761` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2b04d0df5824` · [字段定义](../../DATASET.md)*

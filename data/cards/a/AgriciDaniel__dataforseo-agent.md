@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AgriciDaniel/dataforseo-agent) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
-**终端里的 SEO 问答 agent：自然语言查 DataForSEO 数据并出图表**
+**终端 SEO 问答 Agent：自然语言换取 DataForSEO 图表并先报价**
 
-面向 SEO 从业者的终端 TUI 应用：用户用自然语言提问，主 agent 将问题路由为 DataForSEO API v3 的 576 个端点调用，由 12 个专科 agent（SERP/关键词/外链/本地等）执行，结果以 16 种终端图表（表格、地理网格、州地图等）或单文件 HTML 报告呈现。核心机制是付费前置：每次付费调用前从目录估价并二次确认，会话预算默认 $1 硬上限。支持 Claude、ChatGPT、Gemini、OpenRouter 等 75+ 模型接入；安装需 Bun、Python 3、Node 22+ 与 DataForSEO 账户。已知限制：shell 工具对 API 地址的检查仅读取命令文本。
+运行于终端的 AI Agent 应用：将自然语言 SEO 问题路由为 DataForSEO API v3 的调用（覆盖 12 个 API、576 个端点，每个 API 配一个专职子 Agent），并在发起任何付费请求前展示目录价并等待确认；应用层强制会话预算（默认 $1）并将花费写入磁盘，重启不重置。结果以 16 种终端图表呈现（含本地 SEO geogrid 地图与美国州图），可导出 CSV 与单文件 HTML 报告。依赖 Bun、Python 3、Node 22+ 与 DataForSEO 账户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自然语言路由到 DataForSEO v3 全部 576 个端点，12 个专科 agent 分工
-- 付费前估价与双重确认，会话预算默认 $1 由应用强制执行
-- 16 种终端图表类型，含本地 SEO 地理网格与美国州地图，可导出 CSV/HTML
-- 支持 Claude、ChatGPT、Gemini、OpenRouter 等 75+ 模型接入
+- 付费调用前双重确认：Agent 估价 + 应用展示目录价并等待接受
+- 应用层硬会话预算（默认 $1），并发子 Agent 共享计数且重启不清零
+- 12 个 API 各配专职子 Agent，576 个端点经实机测试
+- 16 种终端图表类型，支持 CSV 导出与单文件 HTML 报告
 
 ## 适用场景
 
-- 用自然语言做关键词研究与竞品排名查询
-- 查看本地商户在 Google Maps 各位置的排名网格
-- 在预算受控的前提下批量跑 SEO 数据查询并导出报告
+- 用自然语言查关键词搜索量、难度与创意
+- 检查网站与竞品的外链差距和 Google 排名
+- 本地商户查看 Google Maps 各区域排名分布
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L15: **DataForSEO Agent turns an SEO question into the right DataForSEO API calls, asks before it spends, and shows the 
+> L6:  It picks the cheapest correct API call and shows you the price before it spends a cent.
 > L21: - **All of DataForSEO:** 576 active v3 endpoints across 12 APIs, every one live-tested, with a specialist agent per
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e90beb5e5dad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `da6d0fc9b380` · [字段定义](../../DATASET.md)*

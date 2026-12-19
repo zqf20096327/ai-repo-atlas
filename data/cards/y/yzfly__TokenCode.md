@@ -2,15 +2,15 @@
 
 ⭐ 39 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/yzfly/TokenCode) · 个人维护
 
-**给终端开发者的极简 Rust 编码 Agent，单静态二进制**
+**终端 Coding Agent 的 Rust 复刻：一个循环加一个 bash 工具**
 
-微软 FreeHand 的 Rust 实现：一个循环把对话发给模型、执行模型返回的 bash 工具调用并回填结果，编译为约 3 MB 的单个静态二进制，沙箱内无需 Python 即可运行。支持 headless 模式（-p/-c/--resume/--fork）、容器模式与三种 provider 通道（OpenAI Responses、Anthropic Messages、OpenAI 兼容 Chat Completions）。已移植 MCP 客户端（stdio/HTTP）、hooks、skills、会话导出与用量统计；交互式 TUI、Web 界面等尚未移植。与 FreeHand 共享会话目录、config.json 与 auth.json，可互相续接会话。
+Microsoft FreeHand 的 Rust 实现：会话循环把对话发给模型、执行其 bash 工具调用并回填结果，构建为约 5 MB 的单个静态二进制。提供交互终端会话、`-p` 无头运行（stdout 输出最终回复或 JSON 事件流）与浏览器 Web 界面三种形态；端口包括 OpenAI/Anthropic/OpenAI-compatible 三类 HTTP 接入、MCP 客户端、hooks、skills、会话压缩与成本统计。会话文件与 FreeHand 共存于 `~/.freehand`，二者可互相续接会话；`PORTING.tsv` 记录各模块移植状态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个循环 + 一个 bash 工具，编译为约 3 MB 单个静态二进制
-- 三种 provider 通道：OpenAI Responses、Anthropic Messages、OpenAI 兼容 Chat Completions
-- 与 FreeHand 会话/配置/密钥互通，可互相续接会话
-- MCP 客户端（stdio 与 streamable HTTP）、hooks、skills、会话导出
+- 单个静态二进制（约 5 MB），沙箱无需 Python 即可运行
+- 与 FreeHand 会话目录/配置/登录凭证互通，可互相续接会话
+- 三种 CLI 形态：交互终端、`-p` 无头执行、`web` 浏览器界面
+- 提供差分测试脚本与 FreeHand 逐请求比对验证
 
 ## 适用场景
 
-- 在终端里用自然语言让 Agent 执行编码任务
-- 在无 Python 的沙箱/容器环境中运行编码 Agent
-- 与 FreeHand 混用，续接或对比同一会话
+- 在终端以无头模式批量执行编码任务并解析 JSON 事件流
+- 在已有 FreeHand 会话/配置的环境中直接换用 Rust 二进制
+- 同时开多个会话并通过 Web 界面管理文件与 Git 工作台
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: A terminal coding agent in Rust: one loop that sends the conversation to the model, runs the `bash` tool calls it
-> L45: - The three providers over HTTP and server-sent events: OpenAI Responses, Anthropic Messages (spoken directly, the
+> L5: A terminal coding agent in Rust: one loop that sends the conversation to the model, runs the `bash` tool calls it
+> L22: `--model`, `--effort`, `--provider {openai-responses,anthropic,openai-chat}`, `--api-base` and `--api-key-env` work
+> L54: - The three providers over HTTP and server-sent events: OpenAI Responses, Anthropic Messages (spoken directly, the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `1f7ee5e320f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2b5d56bb9786` · [字段定义](../../DATASET.md)*

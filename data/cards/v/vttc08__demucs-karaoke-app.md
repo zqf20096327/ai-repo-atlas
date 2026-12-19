@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · 推送 2026-12-18 · [GitHub](https://github.com/vttc08/demucs-karaoke-app) · [官网](https://vttc08.github.io/demucs-karaoke-app) · 个人维护 · 中文 README
 
-**本地运行的家庭卡拉 OK 网页应用：AI 分离人声并生成逐字歌词**
+**自托管家庭卡拉OK应用：本地分离人声并生成逐字对齐歌词**
 
-面向家庭卡拉 OK 场景的自托管网页应用：通过 Demucs 分离歌曲人声、WhisperX 生成逐字歌词时间轴，支持搜索/下载 YouTube 视频、用户点歌队列、舞台显示自定义、媒体编辑器与自带歌曲上传。ML 依赖被解耦为可选的 Demucs 服务，主应用可经 Docker Compose 部署在 Linux 家用服务器，Demucs 服务支持 CUDA 或纯 CPU 运行，需 Python 3.10 与 Hugging Face token（pyannote 模型）。iOS 设备不支持多轨音频同时播放。界面支持中英等多语言。
+面向家庭卡拉OK场景的自托管 Web 应用：使用 Demucs 分离歌曲人声、WhisperX 生成逐字对齐歌词，主应用以 Docker Compose 部署，重 ML 依赖解耦为独立服务，可跑在另一台机器上；无 GPU 的低配 Linux 服务器可改用 CPU 版 Spleeter 镜像（不含歌词对齐）。功能含点歌队列、YouTube/Musixmatch 歌词视频下载、字幕编辑与视频裁剪、界面与歌词多语言（含中文）。完全本地运行，无广告与云订阅。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Demucs 人声分离 + WhisperX 逐字歌词时间轴生成
-- ML 依赖解耦为可独立部署的 Demucs 服务（CUDA/CPU）
-- 点歌队列、舞台显示自定义、字幕编辑器与视频裁剪
-- 自带歌曲上传后进行 AI/ML 卡拉 OK 处理
+- Demucs 人声分离 + WhisperX 逐字歌词对齐
+- ML 依赖与主应用解耦，主应用保持轻量
+- 无 GPU 环境提供 Spleeter CPU 后端（amd64/arm64）
+- 界面与歌词支持英语、中文等多语言
 
 ## 适用场景
 
-- 在家用服务器自建免费无广告的卡拉 OK 系统
-- 把任意有音频和歌词的歌曲转成卡拉 OK 轨道
-- 用手机加入点歌队列、电视/大屏展示歌词舞台
+- 在家用本地设备生成和演唱卡拉OK曲目
+- 为没有预制卡拉OK版的外语歌曲自制伴奏
+- 低配家用服务器上做纯 CPU 人声分离
+- 家庭聚会中多设备点歌与舞台显示
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+ · 领域:音视频/家庭娱乐应用
 
 ## 证据(README 行号)
 
 > L5: DMKaraoke is a lightweight web application for home karaoke. It uses machine learning to separate vocals and create 
-> L183: - **AI/ML karaoke processing**: Remove vocals from songs with Demucs and generate word-by-word karaoke timing with
+> L198: - **AI/ML karaoke processing**: Remove vocals from songs with Demucs and generate word-by-word karaoke timing with
+> L63: The full Demucs service separates vocals and uses WhisperX to align lyrics. You can run it on another computer. An 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `47bd08894d83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4483b720a917` · [字段定义](../../DATASET.md)*

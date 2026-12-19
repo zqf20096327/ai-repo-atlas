@@ -2,9 +2,9 @@
 
 ⭐ 35 · Lean · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Robby955/FormalSLT) · [官网](https://robby955.github.io/FormalSLT/) · 个人维护
 
-**面向科研的统计学习理论 Lean 4 机器校验证明库**
+**给科研人员提供机器可验证的统计学习理论 Lean 4 形式化证明库**
 
-用 Lean 4 逐步机器校验的机器学习数学证明库，覆盖模型误差可信度的多种情形：新数据、多模型择优后、多次重复检验时。内容包括 VC 与 Rademacher 理论、度量熵与 chaining、PAC-Bayes 界、置信序列与 e-processes、自适应/相依轨迹下的学习，以及平稳与马尔可夫风险等。通过 Lake 作为依赖安装，提供定理地图与可搜索声明，附排队控制等端到端应用示例。
+用 Lean 4 逐步机检的机器学习数学证明库：覆盖经验 Bernstein 与 anytime PAC-Bayes 界、VC/Rademacher 理论、度量熵与 chaining、置信序列与 e-process、自适应/平稳轨迹下的风险界，以及 Brier 风险证书 CLI 等示例。通过 Lake 以 git 依赖方式接入 Lean 项目，提供定理地图与声明检索；依赖 Lean 4.32.2 与对应 Mathlib 版本，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Sauer-Shelah、VC 一致偏差与 ERM 超额风险界
-- anytime PAC-Bayes 与经验 Bernstein 界（单一事件覆盖所有样本量）
-- 置信序列、e-processes 与财富加权下注策略主定理
-- 24 状态受控排队等端到端 worked example
+- PAC-Bayes、VC、Rademacher、chaining、置信序列等模块化 Lean 形式化结果
+- 风险证书 CLI 可检验 held-out 预测的 anytime 期望 Brier 上界并搜索混合权重
+- 提供 worked example（8,224 条观测的 Brier 上界 0.073268）与端到端应用
+- lake update/cache/build 标准工作流，发布 v0.5.0 打 tag 依赖
 
 ## 适用场景
 
-- 在 Lean 形式化项目中引入统计学习理论结果
-- 为学习理论证明提供可复用的 Lean 基础库
-- 查找置信序列或 PAC-Bayes 相关定理的机器校验版本
+- 在学习理论研究中引用机器可验证的定理证明
+- 为泛化界/序贯方法的结果构建可复现的 Lean artifact
+- 对预测器或预测混合做 held-out 风险上界证书检验
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: FormalSLT is a library of mathematical proofs about machine learning, checked
 > L17: from adaptive or dependent trajectories. The goal is a coherent Lean
-> L139: FormalSLT currently uses Lean 4.32.2 and Mathlib 4.32.2. The stable topic
+> L145: FormalSLT currently uses Lean 4.32.2 and Mathlib 4.32.2. The stable topic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `81c8b32bfff7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c083422020d` · [字段定义](../../DATASET.md)*

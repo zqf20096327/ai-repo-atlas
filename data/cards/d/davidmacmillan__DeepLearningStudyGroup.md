@@ -2,9 +2,9 @@
 
 ⭐ 43 · 推送 2026-12-16 · [GitHub](https://github.com/davidmacmillan/DeepLearningStudyGroup) · 个人维护
 
-**深度学习论文研读小组的论文与代码清单仓库**
+**深度学习论文研读小组的论文与资料清单**
 
-一个自 2016 年起每周聚会研读深度学习论文的学习小组的官方 GitHub 仓库，收录 500 多篇论文链接，按周次组织，附 arXiv、博客、YouTube、代码等补充材料链接。活动在 Zoom 上进行，具体时间和 Zoom/Discord 链接发布在 Meetup 页面。参与者会前提名并投票选出下周论文。仓库本身不含可安装的软件产品，仅包含论文索引及少量小组自制材料（如 2026-05-19 的讲义 PDF）与成员修改后的代码分支链接。
+一个自 2016 年起每周聚会研读深度学习论文的学习小组的官方仓库，收录 500 多篇已讨论论文的清单，按日期组织并附 arXiv、博客、代码与视频链接。每周二在 Zoom 上进行 2 小时论文研讨，论文由参与者建议并投票选出，附 Meetup 与 Discord 链接。仓库本身不提供可安装的软件，仅汇集论文与相关资料。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按周组织、覆盖 2016 年至今 500+ 篇论文的索引清单
-- 每条记录附论文原文、博客、代码、视频等补充链接
-- 论文由参与者提名并投票选出
-- 每周二晚 Zoom 上进行 2 小时的论文深入讨论
+- 累计收录 500 余篇已研讨论文的按日期清单
+- 每条附 arXiv、博客、代码、视频等补充链接
+- 每周二 Zoom 线上研讨，投票选出下周论文
+- 部分会议附讲义与标注版论文（如 DeepSeek V4）
 
 ## 适用场景
 
-- 查找近期值得精读的深度学习论文及配套资源
-- 了解并加入该论文研读小组的每周活动
-- 作为自组织论文研读会选材的参考清单
+- 查找近期深度学习论文的研读路线参考
+- 了解某篇论文相关的博客、代码与视频资料
+- 组织或参加深度学习论文研讨活动
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 > L2: Official github of papers, code, etc. for our Deep Learning Study Group.
 > L4: Every week we do a 2 hour deep dive into a recent deep learning paper.
 > L5: We have been meeting weekly for over 10 years and done over 500 papers (listed below).
-> L16: ### ======== 2026 ========
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a49a94dbd97d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `39dbbfa03153` · [字段定义](../../DATASET.md)*

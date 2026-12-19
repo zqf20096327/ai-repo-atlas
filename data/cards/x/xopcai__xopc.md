@@ -1,10 +1,10 @@
 # xopcai/xopc
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 个人维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 组织维护 · 中文 README
 
-**本地优先的个人 AI agent：记忆治理+任务交付+浏览器接管**
+**本地优先的个人 AI agent，统一管理工作记忆、任务与浏览器控制**
 
-开源的本地优先个人 AI agent，桌面（Electron）、终端、移动端与 7 类消息渠道可用，核心状态存于 ~/.xopc/。内含 Agent Ada：管理可查证、可修正、删除受保护的用户记忆；支持带验收标准的多步任务委派、中途干预与结果核验；内置浏览器实时观看、审批与一键人工接管。可接入自有 API key 或本地模型，支持 Skills、MCP、50+ Local Apps。文件/语音/图像等能力需相应配置。
+以本地 Gateway（~/.xopc/）为中心的个人 AI agent，桌面、移动、Web、浏览器扩展、终端 CLI/TUI 及 7 个消息渠道连接同一工作区。核心包括 Ada 个人 agent 的任务委托与验收检查、 governed 长期记忆（事实与推断分离、删除墓碑保护）、内置实时浏览器一键接管、外部编码 agent（Claude Code/Codex/Antigravity）接入与会话交接，以及双向 MCP。提供桌面安装包与终端脚本安装，支持接入自有 API key 或本地模型。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 用户记忆可溯源、可编辑、删除后有 tombstone 保护不被悄悄重学
-- 任务委派带明确验收标准，可中途干预并检查实际产出文件
-- 内置浏览器实时观看与一键人工接管（WebRTC/H.264）
-- 本地优先：支持自有 API key 或本地模型（Ollama、LM Studio、vLLM）
+- Governed 长期记忆：事实与推断分离、来源可溯、删除项墓碑保护
+- 内置实时浏览器，移动端可查看 H.264 WebRTC 流并一键接管
+- 一键接入 Claude Code/Codex/Antigravity 编码 agent，跨 agent 传递上下文
+- 23+ 云端模型接入、OpenAI 兼容自定义端点及本地模型（Ollama/LM Studio/vLLM）
 
 ## 适用场景
 
-- 把整理资料、生成报告等多步工作委派给 agent 并核验结果
-- 让 agent 操作浏览器同时保留随时人工接管的能力
-- 在桌面与手机之间同步继续同一个 agent 会话
-- 通过微信/飞书/钉钉等消息渠道远程指挥本地 agent
+- 在手机上继续电脑上的对话并审批 agent 的高影响操作
+- 把多步骤工作委托给后台 agent，按验收标准审查真实产出文件
+- 通过微信、飞书、Telegram 等聊天软件直接对话本地 agent 并审批工具调用
+- 让 agent 操作网页流程，敏感步骤暂停等待人工确认
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  Your open-source, local-first personal AI agent for work and everyday life.
-> L44: **Talk with Ada.** Ada is the personal Agent inside xopc; no separate installation is needed. Share your background
-> L34: - **Local-first across every channel.** Core state stays on your machine under `~/.xopc/` with bring-your-own API k
+> L6:  An open-source, local-first personal AI agent for work and everyday life.
+> L29: Most AI tools reset every time you open a new tab, leave your desk, or switch coding agents. **xopc** runs as a sin
+> L119: - **Any model you choose:** 23+ built-in cloud providers (bring your own API keys or OAuth), custom OpenAI-compati
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `259b8ecfb6b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `00fd27aaf5c3` · [字段定义](../../DATASET.md)*

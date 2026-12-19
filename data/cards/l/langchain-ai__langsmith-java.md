@@ -2,9 +2,9 @@
 
 ⭐ 34 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/langsmith-java) · 组织维护
 
-**LangSmith REST API 的 Java SDK，供 Java 应用接入**
+**给 Java 开发者接入 LangSmith 平台 REST API 的官方 SDK**
 
-面向 Java 开发者的 LangSmith REST API 客户端库，发布于 Maven Central。提供同步与异步客户端、自动分页、文件上传、原始响应访问与按 HTTP 状态码分类的异常体系；客户端经环境变量或系统属性配置，内置指数退避重试（默认 2 次）与 90 秒默认超时，兼容 ProGuard/R8。运行要求 Java 8 及以上，依赖 Jackson 2.13.4+ 做 JSON 序列化，当前版本为 0.1.0-beta.30。
+从 Java 应用访问 LangSmith REST API 的 SDK，经 Maven Central 分发，要求 Java 8 及以上。支持通过系统属性或环境变量（LANGSMITH_API_KEY、LANGSMITH_ENDPOINT 等）配置客户端，提供同步与异步两种客户端、文件上传、原始响应读取、自动与手动分页、按 HTTP 状态码分类的异常体系，并内置指数退避重试（默认 2 次）与 90 秒超时。依赖 Jackson 进行 JSON 序列化，带版本兼容检查；附 ProGuard/R8 keep 规则与可运行的示例模块。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 同步/异步双客户端，支持自动分页（autoPager）
-- 按 HTTP 状态码映射的类型化异常与自动重试机制
-- 环境变量/系统属性配置，支持 ProGuard 与 R8 keep 规则
-- 通过 SandboxClient 为 run 与 OpenTelemetry span 写入 sandbox_id 元数据
+- 访问 LangSmith REST API，支持同步/异步客户端
+- 环境变量或系统属性配置，内置重试与超时机制
+- 自动分页（autoPager）与文件上传（Path/InputStream/byte[]）
+- 按 HTTP 状态码抛出分类异常，支持 ProGuard/R8
 
 ## 适用场景
 
-- 在 Java 服务中查询与上报 LangSmith 的运行记录
-- 将 Java 应用的 LLM 调用追踪接入 LangSmith 平台
-- 为 LangSmith 数据集批量上传示例数据
+- 在 Java 后端中查询和上报 LangSmith 的 run 追踪数据
+- 为 LangSmith 平台构建 Java 侧的集成或内部工具
+- 上传评估数据集示例文件到 LangSmith
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L6: The LangSmith Java SDK provides convenient access to the LangSmith REST API from applications written in Java.
-> L32: This library requires Java 8 or later.
+> L8: To learn more about LangSmith, check out the docs.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0ea60c7835ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `97f40a64209f` · [字段定义](../../DATASET.md)*

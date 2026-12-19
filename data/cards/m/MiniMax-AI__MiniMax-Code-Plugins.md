@@ -2,9 +2,9 @@
 
 ⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-Plugins) · 组织维护 · 中文 README
 
-**MiniMax Code 的社区插件注册表与贡献工具链**
+**MiniMax Code 社区插件注册表与贡献工具链**
 
-MiniMax-AI 维护的 Agent Plugins 社区仓库：开发者将可移植插件放入 plugins/<owner>/<name> 目录，通过一次 pull request 提交，CI 校验（npm run check）与人工审核通过后即可供用户安装。插件可包含 Skills（打包指令、工作流、领域知识）与 MCP server（stdio/streamable-http/sse），仓库提供 npm 脚手架（npm run create）生成模板。当前为 community preview 阶段，契约范围刻意收窄，Hooks、自定义 Agents、TUI Extensions 等暂不在插件能力内。
+MiniMax Code 的社区插件仓库：插件以 `plugins/<owner>/<name>` 单目录形式提交，一个 pull request 即完成发布，CI 在合并前校验用户实际安装的包。插件形态包括 Skills（可复用指令与工作流）、MCP server（stdio/streamable-http/sse 连接本地与远程工具）和仅限 MiniMax Code Desktop 的 Extension。要求 Node.js >= 22.18.0，通过 npm 脚本生成脚手架并执行检查。贡献条款限制提交内容不含密钥、原生二进制与隐藏遥测。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ MiniMax-AI 维护的 Agent Plugins 社区仓库：开发者将可移植插件放
 
 ## 能力要点
 
-- 单目录+单 PR 的插件提交模式，无需独立仓库与 catalog JSON
-- 插件可包含 Skills 与 MCP server（stdio/streamable-http/sse）
-- npm 脚手架创建模板并通过 npm run check 校验
-- 含安全模型、兼容性契约与治理文档
+- 单目录单 PR 的插件发布流程，源码、文档与评审同仓
+- 支持 Skills、MCP server（stdio/streamable-http/sse）与 Desktop Extension 三种插件形态
+- npm run create 脚手架与 npm run check CI 校验
+- 禁止提交密钥、原生二进制、符号链接与隐藏遥测
 
 ## 适用场景
 
-- 为 MiniMax Code 开发并发布 Agent 插件
-- 浏览社区插件源码并按需安装
-- 学习插件契约与提交流程
+- 为 MiniMax Code 打包并发布可复用的 Skill 插件
+- 通过 MCP server 让 MiniMax Code 接入本地工具或远程服务
+- 为 MiniMax Code Desktop 开发扩展模块
 
 ## 场景标签
 
- · 领域:AI 编程工具/插件生态
+ · 领域:AI 编码工具生态/插件分发
 
 ## 证据(README 行号)
 
 > L15: MiniMax Code Plugins is the community home for Agent Plugins that run in MiniMax Code. Put a
-> L62: Connect MiniMax Code to local tools or remote services with `stdio`, `streamable-http`, or `sse`.
+> L64: Connect MiniMax Code to local tools or remote services with `stdio`, `streamable-http`, or `sse`.
+> L80: A Plugin Extension runs only in MiniMax Code Desktop. Scaffold one with the following command.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3823cde3b3b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b77c0f6359a9` · [字段定义](../../DATASET.md)*

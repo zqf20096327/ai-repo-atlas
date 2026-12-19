@@ -1,10 +1,10 @@
 # causalis-causalcraft/Causalis
 
-⭐ 34 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/causalis-causalcraft/Causalis) · [官网](https://causalis.causalcraft.com/) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/causalis-causalcraft/Causalis) · [官网](https://causalis.causalcraft.com/) · 个人维护
 
-**面向实验与观察研究的 Python 因果推断库**
+**面向实验与观察数据的 Python 因果推断库**
 
-Python 因果推断库，按研究场景（Classic RCT、CUPED、Unconfoundedness/DML IRM）组织，提供一致的 fit()→estimate() 工作流与 Pydantic 数据契约。功能包括 CUPED 方差缩减、多臂多结局实验估计、SRM 检查、样本量与 MDE 实验规划，以及带异质性处理效应的 DGP 模拟数据生成器。面向做 A/B 测试与观察研究的数据科学从业者；限制包括聚类/区组实验不适用、置信区间不做多重性校正、历史 API 已移除且无弃用包装。
+Causalis 是一个 Python 因果推断库，按研究场景（经典 RCT、CUPED、Unconfoundedness、GATE、合成控制、DID、IV、Uplift/CATE 等）组织工作流，统一 fit() → estimate() 接口。提供 Pydantic 数据契约、稳健性检验，以及内置的 DGP 数据生成器（含异质处理效应、潜在变量与相关混杂变量）。通过 pip 安装，配套文档站点与基于真实案例的 notebook。维护者为 Ioann Martynov。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Python 因果推断库，按研究场景（Classic RCT、CUPED、Unconfoundednes
 
 ## 能力要点
 
-- 场景化工作流（RCT/CUPED/Unconfoundedness）与一致 fit()→estimate() 接口
-- CUPED 估计、样本量与 MDE 实验规划计算器
-- Pydantic 数据契约与稳健性检查（SRM 检测等）
-- 带异质性处理效应、潜变量与相关混杂的 DGP 模拟生成器
+- 按场景组织的因果推断工作流，统一 fit() → estimate() 接口
+- 覆盖 RCT、CUPED、DML IRM、合成控制、DID、IV、CATE 等估计器
+- Pydantic 数据契约与稳健性检验
+- 内置 DGP 数据生成器，支持连续/二值/Poisson/gamma 结局
 
 ## 适用场景
 
-- A/B 实验效应估计与 CUPED 方差缩减
-- 上线前根据历史对照数据规划样本量与 MDE
-- 观察研究中用 DML/IRM 估计处理效应
+- 分析 A/B 实验并进行 CUPED 方差缩减
+- 对观察数据做 DML 处理效应估计
+- 估计子群平均处理效应（GATE）
+- 生成含真实效应的模拟实验数据用于方法验证
 
 ## 场景标签
 
- · 领域:因果推断/实验科学
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: Robust causal inference for experiments and observational studies in Python, organized around **scenarios** (e.g., 
-> L83: # Quickstart: Observational study (Unconfoundedness / DML IRM)
+> L18: - Scenario-first workflows (you pick the study design; Causalis provides best-practice defaults).
+> L109: |Unconfoundedness|DML IRM|Unconfoundedness, Overlap, SUTVA, No leakage, Score stability|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `b2175357386f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eb7a9bc78c7a` · [字段定义](../../DATASET.md)*

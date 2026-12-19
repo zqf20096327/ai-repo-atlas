@@ -2,9 +2,9 @@
 
 ⭐ 112 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/2389-research/claude-plugins) · [官网](https://2389.ai/research/products/skills-marketplace/) · 组织维护
 
-**为 Claude Code 等 agent 提供的插件与 MCP 服务器合集**
+**面向 Claude Code 用户的插件与 MCP 服务器集合（37 个）**
 
-2389 团队维护的 Claude Code 插件市场仓库，收录 36 个插件与 4 个 MCP 服务器，覆盖开发（CSS/Firebase/iOS）、测试质量（并行探索、Bug 打分、端到端测试）、业务策略（会议摘要、决策推演）、二进制逆向工程等类别。安装方式支持 npx skills 命令（适用 Claude Code、Cursor、Codex 等 agent）与 Claude Code 原生 /plugin 命令；4 个 MCP 服务器仅限 Claude Code 安装。新增插件需按 marketplace.json 格式登记并运行 npm run generate 更新站点。
+2389 团队维护的 Claude Code 插件市场仓库，收录 37 个插件与 MCP 服务器，分为元插件、开发、测试与质量、商业与策略、实用工具、MCP 服务器六类。功能涵盖并行探索、迭代精炼、二进制逆向工程、结构化决策、PR 助手、会议纪要等。插件可通过 vercel-labs/skills 的 npx 命令在任意 agent（Claude Code、Cursor、Codex 等）安装，也可在 Claude Code 内通过 /plugin 命令添加市场后安装；4 个 MCP 服务器仅支持 Claude Code 安装。新增插件需按 marketplace.json 格式提交。MIT 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 36 个插件按元插件、开发、测试质量、业务策略、工具类组织
-- 4 个 MCP 服务器：journal、socialmedia、slack-mcp、agent-drugs
-- npx skills add 一条命令在任意 agent 中安装插件
-- 分层的模型委派插件（Sonnet 规划、Haiku 执行）
+- 37 个插件与 4 个 MCP 服务器，按开发/测试/商业/工具分类
+- 通过 npx skills add 在任意 agent 一条命令安装插件
+- thrifty 插件采用分层委托：Sonnet 规划、Haiku 执行并自验证
+- 提供 marketplace.json 标准结构供社区添加插件
 
 ## 适用场景
 
-- 在 Claude Code 中扩展开发、测试与代码审查工作流
-- 用插件市场分发团队自建的 agent 技能
-- 为二进制逆向工程或 Linux 运维任务加载专用 agent 技能
+- 给 Claude Code 添加 TDD、代码审查、PR 助手等开发工作流插件
+- 在 Cursor/Codex 等 agent 中安装同一套技能
+- 用 subagent 面板对项目做多视角审查
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`工作流自动化` `代码审查` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: 36 plugins and MCP servers for Claude Code — parallel exploration, iterative refinement, binary reverse engineering,
+> L3: 37 plugins and MCP servers for Claude Code — parallel exploration, iterative refinement, binary reverse engineering,
 > L11: Install any plugin in **any agent** (Claude Code, Cursor, Codex, …) with vercel-labs/skills:
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1f32dca588b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bc9518c6f07e` · [字段定义](../../DATASET.md)*

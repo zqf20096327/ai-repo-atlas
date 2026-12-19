@@ -1,10 +1,10 @@
 # theprototype-app/core
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/theprototype-app/core) · [官网](https://theprototype.app) · 组织维护
+⭐ 39 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/theprototype-app/core) · [官网](https://theprototype.app) · 个人维护
 
-**浏览器内多人协作 3D 原型编辑器，P2P 无后端**
+**浏览器内协作 P2P 3D 原型编辑器，可选 AI 场景助手**
 
-运行于浏览器的协作 3D 编辑器：放置基础体或导入 glTF/OBJ/FBX 等模型，用节点图驱动事件、物理与音效，配合 Rapier 物理与 WebXR VR 编辑；场景通过 WebRTC（peerjs mesh）在浏览器间直接同步，加入需逐次批准。服务器仅承担信令、TURN 中继、可选账号与云保存（PocketBase）、资源分发等浏览器无法独立完成的工作，引擎可自托管并指向自己的信令服务器。AI 场景助手与 text-to-3D 为可选功能，需用户自行配置端点与密钥。
+完全运行在浏览器中的协作 3D 编辑器：放置基础体或导入模型，通过节点图接线行为，开启 Rapier 物理，并以 WebXR 在 VR 中编辑和漫游。会话经 WebRTC（peerjs mesh）点对点同步对象、节点图、语音与光标，无账号即可使用；信令/TURN、账户云存档与社区页面等浏览器无法独立完成的部分由可选服务端承担，引擎本身可自托管。AI 为可选功能：场景助手按提示生成与移动物体，支持 ComfyUI/TRELLIS、Meshy 文生 3D 及 MCP 客户端 agent 加入会话，需自行配置端点与密钥。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- P2P 实时协作：对象、材质、节点图、物理、语音全量同步
-- WebXR VR 编辑支持手部/控制器，含激光键盘与头显内网格编辑
-- 节点图 flow 编辑器驱动事件、物理、声音与脚本
-- 可选 AI 场景助手与 ComfyUI/TRELLIS、Meshy text-to-3D 导入
+- P2P 会话实时协作：对象、材质、节点图、物理、语音全量复制，每次加入需审批
+- 完整 WebXR 编辑（手柄/手势），非仅查看模式
+- 节点编辑器驱动事件、物理、声音与脚本，Rapier 物理仿真
+- 可选 AI：提示词建场景、ComfyUI/TRELLIS/Meshy 文生 3D、MCP agent 入会协作
 
 ## 适用场景
 
-- 与伙伴通过 peer ID 实时共同编辑同一 3D 场景
-- 在 VR 中以第一人称构建并预览 3D 原型
-- 自托管信令与资源服务搭建私有协作环境
-- 通过提示词生成 3D 资产并直接导入场景
+- 与同事实时协作搭建并演示 3D 原型场景
+- 在 VR 头显中以手势/手柄直接编辑场景
+- 通过提示词或文生 3D 快速填充场景物体
+- 自托管引擎并指向自己的信令服务器
 
 ## 场景标签
 
- · 领域:3D 工具/原型设计
+ · 领域:3D 设计/浏览器协作工具
 
 ## 证据(README 行号)
 
+> L3: **Build 3D prototypes in your browser, alone or together.**
 > L19: A collaborative 3D editor that runs entirely in the browser. Drop in primitives or your
 > L68: **AI, if you want it 🤖**
-> L88: **Just use it:** open theprototype.app. Nothing to install, no
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `74b92b185d52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4d02d00c3a9a` · [字段定义](../../DATASET.md)*

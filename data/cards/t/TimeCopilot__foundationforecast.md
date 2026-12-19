@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/TimeCopilot/foundationforecast) · [官网](https://docs.timecopilot.dev/foundationforecast) · 组织维护
 
-**时序基础模型统一 Python API：预测、交叉验证与异常检测**
+**为时序基础模型提供统一 Python API 的预测库**
 
-为时序基础模型提供统一接口的 Python 库：一个 FoundationForecast 类、一套数据格式（unique_id/ds/y 三列 DataFrame），所有模型共用 forecast、cross_validation、detect_anomalies 三个方法。支持 18 个模型封装（Chronos、TimesFM、Timestral、TimeGPT、TiRex 等），可传任意 Hugging Face repo_id 或本地 checkpoint；提供 conformal 区间校准、已知未来外生变量、Prophet 适配器。GPU 可用时自动使用。CI 中复现 GIFT-Eval 与 fev-bench 基准做回归测试。
+通过单个 FoundationForecast 类将多个时序基础模型（Chronos、TimesFM、Timestral、TimeH2O、TimeGPT 等）纳入同一 API：统一支持 forecast、cross_validation、detect_anomalies 三个方法，输入为 unique_id/ds/y 三列 DataFrame。提供共形预测区间、已知未来协变量（X_df）支持、Prophet 适配器，模型可按 Hugging Face repo_id 或本地路径加载。GPU 可用时自动使用。各模型权重许可证各异，部分为非商业许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 统一 API 覆盖预测、交叉验证、异常检测，支持 18 个模型封装
-- conformal prediction 区间校准（含 PID/ACI 在线方法）
-- 已知未来外生变量（X_df）在多个模型 checkpoint 上原生支持
-- Prophet 适配器可在现有 Prophet 管线中替换底层模型
+- 同一 API 覆盖 19 个时序基础模型的预测、交叉验证与异常检测
+- ConformalIntervals 为任意模型校准 level/quantiles 预测区间
+- Chronos-2/3、TimesFM-3、TimeGPT 等支持已知未来协变量 X_df
+- FoundationProphet 适配器可在现有 Prophet 管线中替换底层模型
 
 ## 适用场景
 
-- 用同一套代码在不同时序基础模型之间切换与对比
-- 对带节假日、价格等已知未来特征的序列做预测
-- 在现有 Prophet 工作流中接入基础模型
-- 按 GIFT-Eval/fev-bench 复现基准实验
+- 用统一接口对比多个时序基础模型在业务数据上的预测表现
+- 带节假日、价格等协变量的时间序列预测
+- 对时序数据做异常检测与交叉验证
+- 复现 GIFT-Eval 基准测试结果
 
 ## 场景标签
 
- · 领域:时间序列预测/机器学习
+ · 领域:时间序列/机器学习
 
 ## 证据(README 行号)
 
 > L21: **FoundationForecast** removes that friction: one `FoundationForecast` class, one data format, and the same methods
-> L49: ## Supported models
-> L98: **FoundationForecast** itself is Apache-2.0 regardless of which model you plug in.
+> L51: Every model supports **forecast**, **cross-validation**, and **anomaly detection** through the same API. **Interval
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1be7541945dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7e6b864a5a01` · [字段定义](../../DATASET.md)*

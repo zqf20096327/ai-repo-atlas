@@ -2,9 +2,9 @@
 
 ⭐ 37 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sleepinginsummer/agent-database-cli) · [官网](https://www.npmjs.com/package/agent-database-cli) · 个人维护 · 中文 README
 
-**给 AI Agent 提供多数据库查询操作的本地 CLI 工具**
+**给 Agent 提供多数据库 CLI 命令：安全执行查询与元信息读取**
 
-用 Rust 封装 MySQL、PostgreSQL、Redis、Oracle、MongoDB 的连接、SQL/命令执行、元信息读取与连接复用，封装为本地 CLI 命令供 Agent 调用。内置只读模式（默认开启）与命令黑名单两层权限控制，先查黑名单再查只读；密码等敏感信息在首次使用时加密写入本地 secrets.json，配置中以密文引用替代明文。提供 npm 全局安装、源码安装与 AI 一键安装（SKILL.md），并带本地 Web 编辑页面管理连接配置。
+用 Rust 封装 MySQL、PostgreSQL、Redis、Oracle、MongoDB 的本地 CLI，将连接管理、SQL/Redis/MongoDB 命令执行、元信息读取和连接复用（daemon）暴露为 Agent 可调用的命令。默认启用只读模式并提供命令黑名单拦截高危操作；密码明文被动加密为本地密文引用；支持 SSH 隧道、分组/标签筛选和本地网页编辑配置。通过 npm 分发平台二进制子包，需 Node.js >= 20；Oracle 默认走 SQLcl（需自行安装，依赖 Java21）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持 MySQL/PostgreSQL/Redis/Oracle/MongoDB 五类数据库及 Redis 集群模式
-- 默认只读模式加命令黑名单的两层权限控制，拦截高危命令
-- 明文密码自动加密为本地密文引用，不保存或输出脱敏前的密码
-- 本地 daemon 连接复用与查询超时控制，配套 Web 配置编辑页面
+- 默认只读模式加命令黑名单双层拦截，黑名单优先于只读检查
+- 密码/token/secret 被动加密存储，不保存或输出脱敏前明文
+- 本地 daemon 连接复用与查询超时控制（keepAliveSeconds/环境变量）
+- 本地编辑页面：分组/标签筛选、行级 diff、测试连接
 
 ## 适用场景
 
-- 让 AI Agent 以受控只读方式查询生产数据库
-- AI 生成 SQL 后由人工确认再对专用写入连接执行
-- 通过 SSH 隧道访问内网或云上数据库并管理连接配置
+- 让 Claude Code/Codex 等 Agent 安全查询生产数据库
+- 只读日常查询，写入前先由 AI 给 SQL 再人工确认执行
+- 通过 SSH 隧道访问内网或 Redis 集群数据库
+- 用网页编辑器可视化维护多数据库连接配置
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `54896e254f65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6cbd8d572b9c` · [字段定义](../../DATASET.md)*

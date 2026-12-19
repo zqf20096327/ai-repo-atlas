@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/SagarBiswas-MultiHAT/promptVault) · [官网](https://promptvault.multihat.dev/) · 个人维护
 
-**面向 AI 重度用户的离线加密提示词管理与优化库**
+**离线加密的 AI 提示词管理库，供 AI 用户保存与优化 prompt**
 
-本地优先的 AI 提示词库：以 AES-256-GCM 加密存储于浏览器，支持分类、收藏、全文搜索、{{variable}} 模板填空、JSON 备份导入导出与使用统计。内置 AI Librarian 通过后端代理调用 Gemini（多 key 池）与 Groq 回退，对提示词打分、改写并建议标题/分类/标签。可选 Supabase 云同步（Google 登录、LWW 合并）。以 Edge/Chromium 扩展与 Web 应用形式分发，扩展支持 Alt+P 快捷选取与 /pv 命令注入提示词。公开仓库为社区版，云平台、扩展构建与 Pro 功能由 PromptVault MAX Engine 提供。
+浏览器端运行的隐私优先提示词管理工具：以 AES-256-GCM 本地加密存储提示词，支持分类、收藏、全文搜索、使用统计与 {{变量}} 模板填充；内置 AI Librarian 可为提示词打分、改写并生成标题/分类/标签，后端经 Gemini 多密钥池与 Groq 回退提供服务；可选 Supabase 云同步与 JSON 导入导出。以 Microsoft Edge/Chromium 扩展分发，支持 Alt+P 快捷注入与 /pv 命令触发。注意：云平台、扩展构建与部分 Pro 功能由 MAX Engine 提供，不在本仓库内。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AES-256-GCM 本地加密与 PBKDF2（600,000 次迭代）密钥派生
-- AI Librarian 对提示词评分、改写并建议分类标签（Gemini + Groq 回退）
-- 动态 {{variable}} 模板填空后复制到剪贴板
-- Edge 扩展提供 Alt+P 快捷选取、/pv 命令触发与网页剪藏
+- AES-256-GCM 本地加密 + PBKDF2-SHA-256（600,000 次迭代）与恢复密钥机制
+- AI Librarian 对提示词评分、改写、建议标题与标签
+- {{variable}} 模板填充与一键复制到任意 AI 工具
+- Edge 扩展内 Alt+P 选择器与 /pv 命令，支持 ChatGPT/Claude/Gemini 等页面
 
 ## 适用场景
 
-- 把散落在聊天记录里的提示词集中加密管理
-- 让内置 AI 助手评估并改写提示词质量
-- 在 ChatGPT/Claude/Gemini 等聊天框内一键注入提示词
-- 多设备间同步提示词库（可选）
+- 把散落在聊天记录和笔记里的常用提示词集中加密管理
+- 复用模板提示词时快速填空生成变体
+- 让内置 AI 助手评估并改写写得不好的提示词
+- 多设备间可选云同步提示词库
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L126: **PromptVault is a personal library for those prompts.** Think of it like a recipe book, but instead of cooking in
-> L145: Not sure if your prompt is well-written? The **AI Librarian** can:
-> L167: ### ☁️ Optional Cloud Sync
+> L65: PromptVault is a privacy-first, client-encrypted AI prompt workbench and local library built with an offline-first 
+> L124: If you use AI tools like ChatGPT, Gemini, or Claude, you've probably written some really good instructions (called
+> L133: Everything is stored directly in your browser. No sign-up required. No ads. No data sharing. You own your vault.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `7dffca5377d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8e17ebdcd98e` · [字段定义](../../DATASET.md)*

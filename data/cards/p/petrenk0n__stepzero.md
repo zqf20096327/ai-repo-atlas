@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/petrenk0n/stepzero) · 个人维护
 
-**在本地硬件上训练小型 LLM 的教程代码库与实时仪表盘**
+**在自己硬件上训练小型 LLM 的教程代码库与实时仪表盘**
 
-StepZero 是一个小型 PyTorch 代码库，配有一系列课程和一个本地仪表盘：用户在仪表盘中启动训练、实时查看指标/样本/日志，并用训练好的模型做文本续写。代码覆盖分词、decoder-only Transformer 预训练（含 MoE、MLA、局部注意力等）、PPO、SFT、LoRA、DPO、GRPO、玩具安全实验、评测与数据清洗。面向没有 ML 背景但想理解 LLM 学习过程的学习者，可手动完成，也可借助读取 AGENTS.md 的编码代理搭建设置。训练产出为基础模型与 1.2M 参数的窄任务聊天模型，并非通用助手。
+一个 PyTorch 代码库加配套课程与本地仪表盘：代码覆盖 tokenization、decoder-only Transformer 预训练（MoE、MLA、局部注意力、循环块、多残差流）、PPO、SFT、LoRA、DPO、GRPO、模型安全实验、评估与数据清洗；课程以 18 课形式在仪表盘 Labs 页提供可运行实验卡。目标用户是无 ML 背景但想理解 LLM 训练原理的学习者，可手动执行，也可通过读取 AGENTS.md 的编码代理代为配置环境。产出为 28.8M–277M 参数的预设模型。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ StepZero 是一个小型 PyTorch 代码库，配有一系列课程和一个本�
 
 ## 能力要点
 
-- 17 节课程配可运行实验卡片与交互图表，从损失曲线讲到 RLVR 与模型安全
-- 仪表盘实时流式展示 metrics、samples、logs 与 config diff，支持多 run 叠加对比
-- tiny/small/medium 三档预设覆盖 8GB 到 80GB GPU 与 Apple Silicon
-- 附 GPU 吞吐基准、KV-cache 基准与参数/step-0 loss 校验脚本
+- 18 节交互式课程，含可运行实验卡与代码查看按钮
+- 覆盖预训练、SFT、LoRA、DPO、GRPO 与模型安全实验全流程
+- 本地仪表盘实时流式展示指标、样本、日志与配置差异
+- 提供 tiny/small/medium 三档预设，对应不同 GPU 内存
 
 ## 适用场景
 
-- 在自有笔记本或 GPU 上从零跑通小型 LLM 预训练与后训练
-- 通过改一个变量看结果的方式学习 Transformer、优化器与对齐算法
-- 借助编码代理自动完成环境搭建并跟学课程
-- 在自己的 PyTorch 脚本里写入 Monitor 日志并接入仪表盘查看
+- 在自己的 GPU 上动手理解 LLM 训练原理
+- 通过改变单一变量（优化器、损失掩码等）做消融实验
+- 用 TinyStories 快速训练一个能续写短故事的基础模型
+- 配合编码代理自动完成环境配置与实验启动
 
 ## 场景标签
 
-`教程课程` `模型训练` `微调` `强化学习` · 领域:学习与行业
+`教程课程` `模型训练` `强化学习` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: StepZero is a small PyTorch codebase, a set of lessons that walk through it, and a local
+> L151: ## Lessons
 > L18: Anyone who wants to understand how LLMs learn, and who learns best by changing one thing
-> L153: Lessons open in the dashboard's Labs tab with in-browser diagrams and plots alongside
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `90936764cafd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8064ceffc665` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/srbarrios/agentic-test-explorer) · [官网](https://oscarbarrios.tech/agentic-test-explorer/) · 个人维护
 
-**AI 驱动的 Web 应用探索式测试框架：自动找 bug 并生成可复现测试**
+**AI 驱动的探索性 Web 测试框架，自动找 bug 并生成回放脚本**
 
-面向任意 Web 应用的探索式测试框架：通过 config.yaml 配置后，由 LangGraph Swarm 架构的 Supervisor-Worker 多 agent 驱动真实浏览器（Playwright）探索应用、发现 bug 与渲染异常，并将每个 bug 转译为可复现的 Playwright spec 脚本，同时生成 Markdown 测试报告。支持 GitHub PR diff 驱动的定向测试生成、四级跨会话记忆（Langmem）、自愈选择器策略与断点续跑。依赖 Python 3.11/3.12，LLM 支持 Claude（默认）与 Gemini。
+基于 LangGraph Swarm 的 Supervisor-Worker 架构，用多个 QA 人格 agent 通过 Playwright 驱动真实浏览器探索任意 Web 应用，寻找 bug、渲染异常与未脚本化的边界情况。发现 bug 时将动作记录（Action Tape）翻译为可复现的 Playwright spec 脚本并生成 Markdown 测试报告。带四级跨会话记忆（Langmem）、断点续跑、PR diff 驱动的测试任务生成。通过 config.yaml 适配不同应用；Python 3.11/3.12 环境，源码安装。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- Record-and-Translate 引擎：agent 发 JSON 意图，确定性引擎执行并记录 Action Tape，bug 自动生成可复现 spec 脚本
-- 8 个 QA persona 分两档（standard/advanced）图路由执行测试任务
-- Langmem 驱动的四级跨会话记忆（语义/情景/程序化/优先级）与自改进提示
-- 传 PR URL 自动生成覆盖受影响 UI 区域的测试任务
+- Record-and-Translate 引擎：agent 发 JSON 意图，确定性引擎执行并记录，bug 自动生成 reproduction_*.spec.ts
+- 四级跨会话记忆（语义/情景/程序化/优先级），agent 提示词与路由规则可自我优化
+- Bring-Your-Own MCP 与 Agent Skills，框架不内置任何 MCP 服务器
+- GitHub PR URL 自动生成针对性测试任务，可选立即执行
 
 ## 适用场景
 
-- 让 AI agent 自主探索我的 Web 应用找未脚本化的边界 bug
-- 为每个发现的 bug 自动生成可复现的 Playwright 回归测试
-- 根据 GitHub PR 的代码改动自动生成定向 UI 测试任务
+- 让 agent 自动探索 Web 应用找未脚本化的 bug
+- 根据 GitHub PR 的代码改动生成针对性回归测试
+- 从 bug 目录自动生成回归测试任务（--regression）
+- 导出应用模型（页面、选择器可靠性、quirks）作为测试资产
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` · 领域:Agent 开发
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `682456c5141b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `57e1b7828282` · [字段定义](../../DATASET.md)*

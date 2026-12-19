@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ashleykleynhans/faceswap-api) · 个人维护
 
-**给开发者的 GPU 加速人脸替换 API 服务（14 模型+CodeFormer）**
+**给开发者用的 GPU 加速换脸 API：14 模型+人脸修复**
 
-基于 FastAPI 的人脸替换 API 服务，提供 14 种换脸 ONNX 模型（inswapper、simswap、ghost 等）、CodeFormer 人脸修复与 RealESRGAN 背景放大。内置异步任务队列，每次串行处理一个请求以控制显存占用；支持人脸性别/年龄筛选与身份混合权重配置，Swagger 文档自动生成于 /docs。安装需 git clone 后 pip 装依赖，先克隆 CodeFormer 仓库再运行下载脚本获取约 5.3 GB 权重。README 声明仅供教育与研究用途。
+基于 FastAPI 的换脸 HTTP 服务，封装 insightface 检测与 FaceFusion 增强管线，内置 14 个 ONNX 换脸模型（inswapper/simswap/ghost/hififace 等）与 CodeFormer 人脸修复、RealESRGAN 背景放大。提供异步任务队列（串行处理以避免显存溢出）、同步接口、按性别与年龄过滤的人脸选择器、身份混合权重与边缘遮罩控制。支持 Docker 部署与源码运行，需 Python 3.12+ 与 uv，模型权重约 5.3 GB 需先下载。声明仅用于教育与研究用途。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 14 种换脸模型可选（inswapper/simswap/ghost/hyperswap 等）
-- VRAM 安全的串行异步任务队列，支持同步/异步两种模式
-- CodeFormer 人脸修复 + RealESRGAN 背景放大，默认开启
-- 提供 Docker 构建与多平台安装说明（Linux/Mac/Windows/Runpod）
+- 14 个 ONNX 换脸模型，附默认分辨率与来源类型表
+- CodeFormer 人脸修复与 RealESRGAN 背景放大默认启用
+- VRAM-safe 串行异步任务队列，返回 job ID 轮询结果
+- /docs 自动生成 Swagger API 文档
 
 ## 适用场景
 
-- 为应用集成人脸替换能力，通过 REST API 提交与轮询任务
-- 批量处理图片的人脸替换与画质修复
-- 在 GPU Pod（如 Runpod）上部署换脸服务
+- 为自己的应用提供换脸推理 HTTP 接口
+- 批量提交人脸替换任务并轮询获取结果
+- 在 Runpod GPU 环境部署换脸服务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: GPU-accelerated face swapping API with 14 face swap models,
-> L18: - **14 face swap models**: inswapper, simswap, ghost, hififace, hyperswap, blendswap, uniface, alphaface
-> L155: |`POST`|`/faceswap`|Submit async face swap (returns 202 with job ID)|
+> L146: |`POST`|`/faceswap`|Submit async face swap (returns 202 with job ID)|
+> L6: Powered by insightface.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1fad9646c993` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `80bdf044321e` · [字段定义](../../DATASET.md)*

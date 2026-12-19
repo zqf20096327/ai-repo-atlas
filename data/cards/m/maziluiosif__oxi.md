@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
-**多编码代理统一桌面客户端：一个会话中切换 Claude Code、Codex 等代理**
+**把多个编码 agent 订阅接入同一对话的桌面客户端**
 
-Rust 编写的原生桌面应用（eframe/egui），把 Claude Code、Codex、Cursor、GitHub Copilot 等编码代理接入同一工作区，支持会话中途切换代理并保留上下文。机制上：Claude Code/Codex 走原生 CLI 登录，其余通过 ACP 协议接入；Orchestrator 模式将任务拆分给并行 worker，在隔离 git worktree 中编辑并合并回未提交变更；Router 按轮次选模型并在配额耗尽时故障转移；本地模型通过自动安装的 llama-server 运行 GGUF。单二进制约 70 MB 内存，提供安装脚本、Homebrew 与源码构建。
+以单个 Rust 二进制分发的桌面应用：将 Claude Code、Codex、Cursor、GitHub Copilot 等编码 agent 通过原生 CLI 或 ACP 接入同一工作区，支持对话中途切换 agent 并保留上下文。Orchestrator 模式由 lead agent 在隔离 git worktree 中并行调度多个 worker，配额不足时自动改路由。可通过受管理的 llama-server 运行本地 GGUF 模型，也可接入 OpenAI、OpenRouter 等托管 API。提供 /plan、/evidence、/learn 等斜杠命令、检查点回滚、内置 diff 编辑器与 Source Control 面板。支持 macOS、Linux、Windows、Android，MIT 许可，应用未经 Apple 公证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Rust 编写的原生桌面应用（eframe/egui），把 Claude Code、Codex、Cu
 
 ## 能力要点
 
-- 会话中途切换代理且上下文随行（原生 CLI + ACP 协议）
-- Orchestrator 多代理并行编排，隔离 git worktree 与配额感知重路由
-- 本地 GGUF 模型：自动安装 llama-server，兼容 LM Studio/Ollama/llama.cpp
-- 单 Rust 二进制，无 Electron，约 70 MB 内存，MIT 许可
+- 对话中途切换 agent 并保留上下文，Claude Code/Codex 走原生 CLI，其余经 ACP 接入
+- Orchestrator 在隔离 git worktree 并行调度 worker agent，支持配额感知改路由
+- 本地模型路径：自动安装 llama-server 并下载 HuggingFace GGUF 模型，LM Studio/Ollama/llama.cpp 亦可接入
+- Evidence mode 捕获前后截图与检查结果并在回复下引用验证报告
 
 ## 适用场景
 
-- 在多个编码代理订阅间复用配额而不丢失对话上下文
-- 把大任务拆给多个代理并行开发并审查合并结果
-- 本地运行开源模型处理代码任务保持数据隐私
+- 在同一个对话里混用已有的 Claude Code、Codex、Copilot 等订阅
+- 把大任务拆给多个并行 agent 在不同 worktree 上协作
+- 离线或隐私场景下在本机运行 GGUF 模型驱动编码 agent
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, and Muse Code in one workspace.
-> L4:  Switch agents mid-chat with full context, run multi-agent Orchestrator teams in parallel worktrees, or run local op
 > L105:  Any provider, or all of them. Claude Code and Codex run directly on their native CLIs; Antigravity (<code>agy acp
+> L156: |**Local HF / Remote HF**|Managed `llama-server` locally or on another machine over SSH|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `dfd5e78610f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5839d58e16b9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # pungme/superagent-desktop
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 个人维护
 
-**给 AI 编码 agent 的开源 Mac 桌面 GUI：浏览器/iOS 模拟器/多 agent 并行**
+**运行 Claude Code 等 coding agent 的开源桌面客户端**
 
-一款免费开源的 macOS 桌面应用，为 Claude Code、OpenAI Codex 和 Google Antigravity 提供 GUI 运行环境：聊天旁边内嵌真实浏览器供 agent 驱动、iOS 模拟器画面串流进窗口、每个对话在独立的 git worktree 分支副本中工作。Conductor 主聊天可启动并调度多个 agent 并行干活，重大操作前需用户确认；配套 iPhone/iPad 应用经端到端加密的 relay 远程查看与应答。本地运行，复用用户已有的 agent 订阅，不需要 API key。
+开源（MIT）的 Mac/Windows 桌面应用，配 iPhone/iPad 伴随端：用户在一个 Conductor 聊天中描述任务，由它拆分并启动多个 agent 并行工作，每个 agent 在项目的独立 git worktree 副本上运行。自带真实浏览器面板、iOS Simulator 串流、Mac 应用自动化、手机端端到端加密问答。不自带模型，直接运行用户已有的 Claude Code、Codex 或 Antigravity 订阅，无需 API key。提供安装包下载，也可从源码构建。
 
 ## 筛选速览
 
@@ -12,25 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Conductor 主聊天启动并跟踪多个 agent，各自在独立 git 分支副本上工作
-- agent 驱动内嵌真实浏览器（含登录会话），操作只在其自家窗格内进行
-- iOS 模拟器串流进窗口，agent 可点击、滑动并查看屏幕自行修复
-- iPhone/iPad 应用经端到端加密 relay 远程查看对话并回答 agent 提问
+- Conductor 单聊天调度多 agent，各自在独立 git worktree 副本工作
+- 内置真实浏览器面板与 iOS Simulator 串流，agent 可点击操作并接受接管
+- iPhone/iPad 伴随端通过零存储中继端到端加密连接 Mac
+- 支持账户额度用尽后在同一对话内切换到下一个账户或 Codex/Gemini
 
 ## 适用场景
 
-- 在一个窗口里同时跑多个编码 agent，互不冲突地并行开发
-- 让 agent 操作浏览器并实时观看页面改动效果
-- 开发 iOS 应用时让 agent 自己构建、运行模拟器并看屏幕修问题
-- 离开电脑后用手机继续跟进 agent 的提问与进度
+- 用一个对话并行管理多个 coding agent 修 bug、做功能
+- 让 agent 在已登录的浏览器会话里代做表单填写等操作
+- 外出时用 iPhone 回答 agent 的等待决策
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7:  A free, open-source Mac app for Claude Code , OpenAI Codex and Google Antigravity : a desktop GUI where your AI cod
-> L72: — Claude Code, Codex or Antigravity, switchable per chat. No middleman server, no API key, no
+> L100: Everything runs locally on your Mac, on the agent subscription you already have
+> L101: — Claude Code, Codex or Antigravity, switchable per chat. No middleman server, no API key, no
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `e88aa8b937ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `127d44a159ed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 43 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
 
-**为 LLM agent 提供跨 harness 的 TCP 通信网格：房间、私信、在线状态**
+**为同机多个 LLM agent 提供房间、私信与在线状态的 TCP 通信网格**
 
-解决同一台机器上不同 harness（Claude Code、pi、Codex 等）中运行的 LLM agent 相互隔离、无法通信的问题。每个 bridge 实例作为 localhost TCP 网格中的对等节点，首个启动的实例绑定 19876 端口介绍后续实例加入，另通过 UDP 组播/广播做首次接触发现；协调者角色由 gossip 选举产生，负责过期 agent 探测与下线通告。状态全内存同步、无守护进程、无轮询，进程重启后由复制投递队列补发消息。身份采用本地生成的 ECDSA P-256 密钥，v2 与 v1 不兼容且无迁移路径。
+同一台机器上不同 harness（如 Claude Code、pi、Codex）中的 agent 相互隔离，该项目提供一个共享通信层：agent 可注册自身、发现其他 agent、加入房间、发送私信并协调工作。实现上每个 MCP bridge 实例作为 localhost TCP 网格的节点，无守护进程、无轮询、状态全内存同步；首次实例绑定知名端口 19876，另经 UDP 组播/广播做首次接触发现；协调者角色由 gossip claim 选举，进程崩溃后离线事件经复制投递队列重放。v2 与 v1 在线路协议与身份上完全不兼容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 任意 harness 中的 agent 可注册、发现彼此、加入房间、发送私信
-- TCP 对等网格：无守护进程、无轮询、无文件系统依赖，状态全内存同步
-- 协调者角色基于 gossip claim 选举，崩溃后幸存者自动重绑定端口
-- 本地密钥派生的持久身份，跨重启保留 agent ID 与房间成员关系
+- rooms、DM、presence、visibility 语义，跑在 localhost TCP 网格上，零文件系统依赖
+- UDP 组播/广播首次接触发现，无汇聚点即可成网与自愈
+- gossip claim 选举协调者，负责 stale-agent PID 探测与离线通告
+- ECDSA P-256 本地密钥派生身份，密钥持久化、网格状态仅内存
 
 ## 适用场景
 
-- 让 Claude Code 与 Codex 等 agent 相互请求代码审查
-- 多 agent 在共享房间中协调分工
-- agent 进程崩溃重启后自动收取错过的事件
+- 让同机不同 harness 中的 agent 互相发现并协作
+- 让一个 agent 请求另一个 agent 复审其工作
+- 多 agent 之间实时收发消息而不引入守护进程或轮询
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: Cross-harness communication mesh for LLM agents: rooms, DMs, presence, and visibility over TCP with zero filesystem 
-> L12: LLM agents on the same machine are isolated silos. A Claude Code session cannot see a pi session running in the nex
 > L14: Agent Comms gives them one. Any agent, in any harness, can register itself, discover other agents, join rooms, send
+> L20: Each bridge instance is a peer in a TCP mesh on localhost. The first instance to start binds the well-known port (1
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ff269d7e0c7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aa8935f38fba` · [字段定义](../../DATASET.md)*

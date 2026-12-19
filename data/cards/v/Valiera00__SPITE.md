@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Valiera00/SPITE) · [官网](https://spite.run/) · 个人维护
 
-**面向影视创作者的 AI 前期制作节点画布，自托管接入生图生视频模型**
+**面向影视创作者的 AI 前期制作节点画布与生成工具**
 
-开源的 AI 影视前期制作工具：以无限节点画布组织提示词、参考图、生图与生视频节点，另有移动端可用的线性 Flow 对话式生成模式。通过 fal.ai 路由多个图像/视频模型，用户自带 API key 直接付费；支持角色一致性 @提及引用、场景/镜头结构、资产库、生成恢复、成本预估与确认阈值、分场景导出分镜 zip。部署到 Vercel 或自托管，需自备 PostgreSQL 与 S3 兼容存储。不做视频剪辑，单用户设计。
+开源的 AI 影视前期制作工作台，提供节点式无限画布（Canvas）与线性对话式生成模式（Flow，支持手机）。用户接入自己的 fal.ai API key，调用 FLUX、Kling、Veo 等图像/视频模型；支持角色一致性（@文件夹引用）、场景/镜头原语、资产库、成本预估与生成恢复，导出按场景分文件夹的分镜 zip，可放入 Premiere/Resolve。限制：不做视频剪辑、单用户设计、无订阅/积分制。需自备 PostgreSQL 与 S3 兼容存储，通过 Vercel 或 Node 20+ 自托管。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 节点画布编排提示词/参考/生图/生视频节点，一键触发生成
-- 多模型（Nano Banana Pro、FLUX、Kling、Veo 等）经 fal.ai 路由，按节点切换
-- 角色一致性：@FolderName 引用自动接入相关生成
-- 生成中断恢复与成本预估、$25 确认阈值
+- 节点画布上编排多模型图像/视频生成（fal.ai 路由，自有 key）
+- @Folder 角色一致性：命名文件夹引用自动接入每次生成
+- 生成中断恢复：从 fal.ai 24h 保留窗口拉回已完成任务
+- 分镜 zip 导出，按场景分目录、按镜头序命名
 
 ## 适用场景
 
-- 为短片/影片项目搭建分镜与视觉前期规划画布
-- 在画布中保持角色/道具/场景的视觉一致性
-- 自带 API key 直接对接模型提供商，避开积分制平台
-- 导出按场景/镜头命名的分镜包导入剪辑软件
+- 为短片或广告搭建角色与场景的前期视觉板
+- 在一张画布上管理多模型生成的分镜图与视频
+- 团队外部个人创作者绕开积分制直接向模型服务商付费
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: An open-source studio for AI filmmaking — a node-based visual **Canvas**, plus
-> L35: - **Multi-model.** Nano Banana Pro, FLUX, Kling, Seedance, Veo, Wan 3.0,
+> L24: - **Node canvas.** Drag prompts, references, image generators, and video
 > L37:  switchable per node, all routed through fal.ai with your own key.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0c33611658d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `068f6deda3ce` · [字段定义](../../DATASET.md)*

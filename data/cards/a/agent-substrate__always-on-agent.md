@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agent-substrate/always-on-agent) · [官网](https://www.youtube.com/watch?v=D5a9tyPkaPY) · 组织维护
 
-**在 Agent Substrate 上运行常驻消息代理的参考集成**
+**在 Agent Substrate 上运行常驻消息型 agent 的参考实现**
 
-本仓库是运行常驻（always-on）消息代理的参考集成集合，每个集成一个自包含目录。核心模式是将在线呈现与认知计算分离：一个多租户网关持有 WhatsApp/Slack 等渠道连接并保持常驻，代理本体作为可挂起的 Substrate actor 运行，会话空闲时被挂起以回收计算资源，新消息到达时恢复并保留会话状态。含 openclaw（GKE 上的个人 AI 助手）与 hermes（可挂起代理集群）两个集成及共享架构文档，各集成目录内含构建与部署所需全部内容。
+该仓库提供在 Agent Substrate 上运行消息渠道 agent 的参考集成实现，核心模式是将在线存在与推理计算分离：多租户网关常驻持有 WhatsApp/Slack 等渠道连接，agent 本体以可挂起的 actor 运行，会话空闲时挂起以回收算力，新消息到达时恢复并保留会话状态。包含 openclaw（GKE 上的 OpenClaw 助手集成）与 hermes（可挂起 agent 集群）两个自包含目录，各目录自带部署清单与镜像构建，遵循上游治理与 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 在线呈现与认知分离：网关常驻、代理 actor 可挂起恢复
-- 恢复时保留完整会话状态
-- 自包含集成目录：openclaw/ 与 hermes/，含 K8s 清单与镜像构建
-- Apache 2.0 许可，遵循项目治理规范
+- 存在/认知分离模式：常驻网关 + 可挂起 actor，会话状态保留
+- 针对持久 socket 渠道的挂起恢复方案，对比整体实例挂起的局限
+- openclaw 与 hermes 两个自包含集成目录，含 Kubernetes 清单与镜像构建
 
 ## 适用场景
 
-- 在 GKE 上部署常驻 WhatsApp/Slack 个人助理代理
-- 降低大量空闲代理实例的常驻运行成本
-- 为基于持久 socket 的渠道设计代理挂起/恢复方案
+- 在 GKE 上低成本运行大量常驻个人助理 agent
+- 为 WhatsApp 等持久连接渠道部署可挂起的 agent
+- 按此模式为 Agent Substrate 贡献新的集成实现
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Reference integrations that run a real agent on Agent Substrate,
 > L14: **Split presence from cognition.** An always-on gateway holds the channel
+> L15: connections and stays cheap. The expensive part, the agent itself, runs as a
 > L44: |`openclaw/`|OpenClaw personal AI assistant on GKE: a drop-in plugin, the Kubernetes manifests, the image builds an
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `353fd2af1e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ccf9db5fa3a9` · [字段定义](../../DATASET.md)*

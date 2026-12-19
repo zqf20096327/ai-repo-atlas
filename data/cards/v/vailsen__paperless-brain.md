@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vailsen/paperless-brain) · [官网](https://github.com/vailsen/paperless-brain#quick-start-docker) · 个人维护
 
-**给 Paperless-ngx 档案库加上可对话的 AI 阅读层**
+**给 Paperless-ngx 用户让文档档案可对话的本地优先 AI 应用**
 
-以 Paperless-ngx 为文档存储与权限来源的伴生应用：同步时逐页渲染文档交给视觉 LLM 读取，生成摘要、表格、期限与动作，写入 JSON sidecar 与 ChromaDB 嵌入（multilingual-e5）。提供带引用编号的档案聊天、深度研究、Markdown 笔记库、语音备忘、OCR 回写、文档生成与主动提醒等功能。依赖一个视觉模型与一个聊天 LLM 端点；首启需下载约 2.2 GB 嵌入模型。个人 homelab 项目，MIT 许可，非全职维护。
+围绕 Paperless-ngx 档案构建的自托管应用：用视觉 LLM 逐页读取文档生成摘要、表格、期限与动作，存为 JSON sidecar 与 ChromaDB 嵌入；提供带引用编号的对话（点击可打开 PDF 对应页并高亮）、长期记忆的 Markdown 存储、笔记库、语音备忘录、专家角色、深度研究与文档生成。模型按用户在设置中添加，支持 Anthropic 与 OpenAI 兼容两种后端；首次启动需下载约 2.2 GB 嵌入模型；依赖一个 Paperless-ngx 实例与超级用户 API token。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 逐页视觉 LLM 摄取：摘要、表格、期限按文档类型提取
-- 聊天回答带引用编号，一键定位 PDF 原文页并高亮段落
-- 模型注册表按用户配置，支持 anthropic/openai 兼容两种后端与自定义 base URL
-- 可安装 PWA，支持手机与桌面，英语/德语界面
+- 视觉 LLM 逐页摄取：摘要、表格、期限与动作按文档类型提取
+- 每个回答带引用编号，点击打开源页面并高亮，无法匹配时不标注
+- 模型注册表按用户配置，支持本地运行时与云网关，无硬编码 provider
+- 可选功能：OCR 回写、AI 文档命名、主动提醒（端到端加密推送）
 
 ## 适用场景
 
-- 用自然语言检索和问答自己的 Paperless-ngx 文档档案
-- 从合同、证书中自动提取取消期限与付款义务并在仪表板跟踪
-- 扫描件经视觉模型读取后将文本回写以修复全文搜索
-- 在手机上通过 PWA 查阅档案、编辑笔记并接收推送提醒
+- 对家庭文档档案提问并核验答案出处
+- 从证书/合同中提取表格、截止期限并获提醒
+- 手机 PWA 上聊天与查阅档案、整理 Markdown 笔记
 
 ## 场景标签
 
-`OCR` `文档问答` · 领域:知识与检索
+`文档问答` `知识库管理` `文档解析` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L25: Paperless-ngx stores and organizes your documents. PaperlessBrain reads them —
 > L29: - **Chat with your archive** — an agentic tool loop that searches, reads,
-> L139: Models are added **per user** in *Settings > AI Models* — base URL, API key,
+> L35: - **Vision-LLM ingestion** — every page rendered and read by a vision model:
+> L144: Models are added **per user** in *Settings > AI Models* — base URL, API key,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `e40d07a7ca73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ceac24a99ff3` · [字段定义](../../DATASET.md)*

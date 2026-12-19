@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/geminik23/ai-agents) · [官网](https://ai-agents.rs) · 个人维护
 
-**Rust 声明式 AI agent 框架：一份 YAML 定义并运行 agent**
+**Rust 声明式 AI agent 框架：YAML 定义即运行**
 
-Rust 编写的 AI agent 构建框架，通过单一 YAML 规范定义 agent，常见场景无需编码，另提供 Rust API 嵌入。支持 12 个 LLM 提供商（含 OpenAI/Anthropic/Google/Ollama 等）并带自动回退；内置 30 个工具与 MCP 接入；提供状态机、技能、记忆栈（Redis/SQLite 快照，Redis 存储标注为实验性）、多 agent 编排、HITL 审批与 fail-closed 工具授权。含 CLI/TUI、YAML 场景评测与 Prometheus 等可观测性导出。需 Rust 1.88+，Retrieval/RAG、Python 绑定等仍在规划中未提供。
+用 YAML 声明 agent 行为（system_prompt、模型与协议、状态、技能、记忆、多 agent 路由），通过 CLI 校验并运行，或在 Rust 应用中以库形式嵌入同一份定义并注册自己的工具。提供 30 个内置工具 ID（文件、git、web、命令执行等），支持接入托管或本地模型、连接 MCP 服务器，任务 profile 可暂停等待用户确认并依据证据核验完成情况。运行时校验结构与工具权限，但工具授权非操作系统级沙箱，隔离由宿主负责。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ Rust 编写的 AI agent 构建框架，通过单一 YAML 规范定义 agent，�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 YAML 定义 agent，CLI 直接运行，常见场景无需编码
-- 12 个 LLM 提供商接入与自动回退，支持自定义 provider trait
-- 30 个内置工具 + MCP 服务器接入
-- fail-closed 工具授权、HITL 审批与 YAML 场景评测
+- YAML 声明 agent，同一份定义可在 CLI 与 Rust 应用中复用
+- 30 个内置工具 ID（文件读写、git、web_fetch/web_search、command 等）
+- 支持托管或本地模型、MCP 服务器接入与自定义 Rust 工具实现
+- 任务 profile 支持人工确认暂停与基于证据的完成度核验、场景评测
 
 ## 适用场景
 
-- 用一份 YAML 快速定义并运行带工具与状态机的 agent
-- 在 Rust 应用中嵌入多 LLM agent 与多 agent 编排
-- 对 agent 行为做场景化评测与可观测性追踪
+- 用一份 YAML 定义并运行编码 agent 修改仓库代码并跑测试
+- 在 Rust 应用中嵌入带自定义工具与数据的对话 agent
+- 通过对话完成订单增删改查等流程并用 API 读回核验
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: A Rust framework for building AI agents from a single YAML specification. No code required for common use cases.
-> L24: - **Multi-LLM with fallback** - 12 providers (OpenAI, Anthropic, Google, Ollama, DeepSeek, Groq, Mistral, Cohere, x
+> L8: **One YAML = Any Agent.** Define an agent’s behavior in YAML, run it with the CLI, or embed the same definition in a
+> L76: - **Define behavior in YAML.** Add states, reusable skills, memory and multi-agent routing as needed. Models interp
+> L77: - **Connect models and tools.** Choose hosted or local providers, use built-in tools, connect MCP servers, or regis
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `019512e7575e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cf76b482f490` · [字段定义](../../DATASET.md)*

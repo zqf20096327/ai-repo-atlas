@@ -2,9 +2,9 @@
 
 ⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
 
-**团队级 AI 模型统一网关：一个端点接入多家模型供应商**
+**面向团队的 AI 模型 API 网关：统一接入并转发多种上游提供商**
 
-CrewRouter 是可自托管的 AI 模型网关，把 OpenAI、Anthropic、Gemini、DeepSeek 等上游供应商聚合为一个 OpenAI / Anthropic / Gemini 兼容端点，团队成员使用网关下发的 Key 调用，供应商密钥保留在网关内。提供协议自动转换、按团队路由、Fusion 多模型并发裁判、用量统计与计费、Key 管理与代理池。支持 Personal / Team 两种 Edition（初始化后固定）。通过一键包、Docker 或 Node.js 源码部署，依赖 PostgreSQL ≥ 14，并提供 Desktop 安装包、npm 发布的 TypeScript SDK 与 CLI。
+自托管的 AI 模型 API 网关，接受 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini generateContent/Interactions 格式请求并转发到配置的上游提供商，支持按实例配置模型别名与路由规则。设计上提供商配置与用户访问分离，用户可调用模型但无法管理提供商。提供 Docker Compose、GitHub Releases 发布包与源码三种部署方式，含 cr CLI/TUI 与 beta 版 Node/TypeScript SDK。分 personal 与 team 两个版本，初始化后不可切换。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@ CrewRouter 是可自托管的 AI 模型网关，把 OpenAI、Anthropic、Gemini�
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 聚合多供应商为一个 OpenAI / Anthropic / Gemini 兼容端点，只需改 base_url
-- 协议双向自动转换：Gemini 客户端可调其它上游，OpenAI/Anthropic 客户端可调 Gemini 上游
-- Fusion 模式并发多模型并由裁判模型综合回答
-- 团队权限、限额计费、Key 调度与插件商店
+- 接受 OpenAI/Anthropic/Gemini 四种 API 协议请求并转发上游
+- 提供商配置与用户访问分离，服务端强制访问检查
+- 按实例配置模型别名与路由规则
+- 提供 cr CLI/TUI 与 npm 上的 beta SDK
 
 ## 适用场景
 
-- 为团队统一发放模型访问 Key，隐藏供应商密钥
-- 让 Claude Code、Cursor 等客户端只改 base_url 即可接入多供应商
-- 统计各模型、Key、时间的请求量、Token 与成本
-- 通过代理池与密钥轮换管理跨境上游访问
+- 团队统一管理 AI 模型接入与 API Key 分发
+- 让 Claude Code、Cursor 等客户端指向自建网关调用模型
+- 个人自托管部署统一管理多个上游提供商
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ CrewRouter 是可自托管的 AI 模型网关，把 OpenAI、Anthropic、Gemini�
 
 ## 证据(README 行号)
 
-> L5:  一个 API 端点，接入所有 AI 模型。
-> L37: CrewRouter 把多家上游模型供应商收成 **一个 OpenAI / Anthropic / Gemini 兼容端点**。团队成员只拿网关下发的 Key，用 Claude Code、Codex、Cursor、OpenCode
-> L43: - [x] **多供应商聚合** — OpenAI、Anthropic、Gemini、DeepSeek 等，一个端点全部接入
+> L4:  A self-hosted API gateway for AI models
+> L16: CrewRouter is an AI model gateway built for teams. Provider configuration is separate from user access: users can c
+> L18: CrewRouter accepts OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, and Gemini `generateContent` and 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `fb293d93afe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0185c3cfddb1` · [字段定义](../../DATASET.md)*

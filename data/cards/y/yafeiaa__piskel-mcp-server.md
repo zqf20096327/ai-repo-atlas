@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yafeiaa/piskel-mcp-server) · [官网](https://yafeiaa.github.io/piskel-mcp-server/) · 个人维护 · 中文 README
 
-**让 AI 助手通过 MCP 创建和操作像素画的工具服务器**
+**让 AI 助手经 MCP 协议创建与操作像素画的 Piskel 服务器**
 
-Piskel 像素画编辑器的 MCP（Model Context Protocol）服务器，供 AI 助手经 stdio 传输协议接入后用自然语言创作像素画。提供项目管理、图层与动画帧管理、像素/线条/矩形/圆形绘制、洪水填充、像素数据读取等 20 余个 MCP 工具，并支持导出 PNG、GIF 与雪碧图。以 Node.js 源码形式提供，需 git clone 后 npm install 并构建，配置到 Agent 的 mcpServers 中使用。
+基于 Model Context Protocol 的像素画服务器：把画笔、图层、动画帧、色板校验与导出封装为 80 余个 MCP 工具，供支持 MCP 的 AI 客户端调用。支持批量指令（一次最多 4096 条、原子生效）、场景清单导入、PNG/GIF 预览、色板门禁校验，以及 .piskel/.aseprite 工程互通与 Unity/Godot/Phaser 引擎图集、瓦片地图导出与批量换皮。README 明确全部示例不调用文生图模型，由模型生成绘制脚本、服务执行确定性像素操作。需 Node.js 18+ 本地构建，以 stdio 方式接入客户端。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Piskel 像素画编辑器的 MCP（Model Context Protocol）服务器，供 AI �
 
 ## 能力要点
 
-- 20 余个 MCP 工具覆盖项目/图层/帧/绘图/导出
-- stdio 传输协议接入 Agent，自然语言驱动创作
-- 导出 PNG、GIF 与雪碧图三种格式
-- 中英双语 README，Apache-2.0 许可
+- 80+ 个 MCP 工具覆盖绘制、图层、动画、调色与引擎导出
+- execute_batch 一次执行最多 4096 条指令，整批原子生效
+- validate_asset 按尺寸/帧数/显式色板做门禁校验
+- export_piskel/export_aseprite 互通，export_atlas/export_tilemap 直连游戏引擎
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端按自然语言指令生成游戏精灵图
-- 通过对话迭代绘制与修改像素画动画帧
-- 批量导出像素画资产用于游戏开发
+- 让 AI 客户端按色板规范批量生成游戏素材包
+- 为横版游戏导出去重瓦片地图与精灵图集
+- 读取分层 .piskel/.aseprite 工程并做逐层迭代或批量换色
+- 用 Node 脚本直接调用 SDK 生成动画与雪碧图
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:游戏开发/创作工具
 
 ## 证据(README 行号)
 
-> L6: Piskel 像素画编辑器的 MCP（Model Context Protocol）服务器，让 AI 助手能够通过 MCP 协议创建和操作像素画。
-> L34: 服务器使用 stdio 传输协议。将以下配置添加到你的 Agent 设置中：
+> L16: Piskel MCP Server 通过 Model Context Protocol 把画笔、图层、动画帧、色板校验和引擎导出交给 AI 助手。**模型负责想清楚构图与规则，服务负责把每一步变成确定、可校验、可编辑的像素资产。*
+> L69: 把下面的 stdio 配置放进支持 MCP 的 AI 客户端，将 `args` 换成构建产物的**绝对路径**：
+> L94: - **互通与游戏引擎导出**：`export_piskel` / `import_piskel`、`export_aseprite` / `import_aseprite` 读写团队工程；`export_atlas`（带标签/帧
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `966079b1c60c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5646dd6e4b40` · [字段定义](../../DATASET.md)*

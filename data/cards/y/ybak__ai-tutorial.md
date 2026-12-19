@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ybak/ai-tutorial) · [官网](https://ybak.github.io/ai-tutorial/) · 个人维护 · 中文 README
 
-**中文开发者的 AI 应用动手实战教程书架**
+**中文开发者的 AI 应用实战教程书架（在线阅读+源码）**
 
-多本自包含的中文 AI 应用实战教程书合集，每本书含书稿、图片与动手 Demo，源码与在线文档站同仓。覆盖 AgentScope Java、MCP、RAGFlow、FastGPT、CopilotKit、Langfuse、LiteLLM、LangChain/LangGraph 等主题，按开发/测试/运维/产品/运营角色给出学习路线，并按「跨境电商智能体多租户平台」技术域规划书目；示例强调本机实测、可无厂商密钥复跑。文档站由 npm 构建，LiteLLM 演示可用 docker compose 启动。
+一套中文 AI 应用实战教程集合（含英文版），按书组织为 AgentScope Java、MCP、RAGFlow、FastGPT、CopilotKit、Langfuse、LiteLLM、LangChain/LangGraph、LoopForge 等多本'从入门到进阶'书稿，面向想动手搭 AI 应用的中文开发者。在线文档站与源码同仓，每本书自包含书稿、图片与 Demo，作者标注内容经本机实测。提供 npm 站点与单书 PDF 构建脚本；LiteLLM 书的本地演示可用 docker compose 启动。内容声明仅供学习，禁止商用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 10 本书覆盖 Agent 编排、RAG、MCP 协议、LLM 可观测与模型网关
-- 按开发/测试/运维/产品/运营角色提供学习路线
-- 示例本机实测，多本书可无厂商密钥复跑（假模型/模拟上游）
-- npm 构建站点与 PDF，在线阅读与源码同仓
+- 11 本教程书覆盖 Agent 编排、RAG、可观测、模型网关等技术域
+- 在线文档站与源码在同一仓库，每本书自包含
+- 提供按角色（开发/测试/运维/产品/运营）的学习路线
+- npm 脚本构建站点与单书 PDF，含全局搜索
 
 ## 适用场景
 
-- 从零动手搭建 Agent 应用、RAG 知识库
-- 为团队搭建 LLM 可观测与模型网关时照做演练
-- 按角色（开发/测试/运维/运营）规划 AI 平台学习路径
+- 从零动手搭建一个 Agent 应用（AgentScope Java / LangGraph）
+- 为企业知识库选型并学习 RAGFlow / FastGPT 的生产化配置
+- 为团队 LLM 应用补齐追踪、评估与 Prompt 管理实践
+- 搭建多模型网关并配置虚拟密钥、租户配额与降级
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: 中文 AI 应用实战教程，覆盖 MCP、RAG、RAGFlow、FastGPT、Langfuse、LiteLLM、CopilotKit、AgentScope Java、LangChain / LangGraph 等。面向想动手搭 
+> L10: 中文 AI 应用实战教程，覆盖 MCP、RAG、RAGFlow、FastGPT、Langfuse、LiteLLM、CopilotKit、AgentScope Java、LangChain / LangGraph、LoopForge
 > L18: ## 书目
-> L68: 面向「跨境电商智能体多租户平台」建设的团队教程书架：多本"从入门到进阶"的完整教程书并排，每本书自包含（书稿、图片、动手 Demo 与书内文档都在自己的目录下），合在一起覆盖平台建设所需的全部技术域。
+> L20: |书|一句话|章节|在线阅读|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `a869a2df12fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d7cb860fd381` · [字段定义](../../DATASET.md)*

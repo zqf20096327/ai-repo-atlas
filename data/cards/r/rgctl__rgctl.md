@@ -2,15 +2,15 @@
 
 ⭐ 39 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rgctl/rgctl) · [官网](https://rgctl.io) · 组织维护
 
-**为 LLM 编码 agent 提供代码知识图谱查询的 CLI 工具**
+**为编码 Agent 提供代码知识图谱查询的 CLI 工具**
 
-用 Rust 编写的代码知识图谱 CLI：通过 tree-sitter 插件解析 60+ 种语言，一次性索引后以确定性 JSON 输出回答调用链、影响面（blast-radius）、控制/数据流切片、克隆检测、社区划分与 PR 调用路径差异等查询。面向编码 agent 与脚本提供结构化输出与错误信封，附带可装入 Cursor/Claude 等 IDE 的 agent skill 包；人类也可在终端直接使用。需 Rust 1.85+ 源码编译或使用预编译二进制。
+将代码仓库一次性索引为内存映射的列式知识图谱快照，之后以毫秒级回答符号引用、调用链、控制/数据流、安全漏洞可达性与 PR 影响等问题，输出带 schema_version 的紧凑 JSON。通过两层混合 CPG 按需懒计算函数内深层数据流；自带 4 个 Agent Skill 包，可通过一条命令安装到 39 种编码 Agent 适配器（Cursor、Claude Code 等）。提供 macOS/Linux/Windows 预编译二进制与 Rust 源码构建（1.99+）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 索引一次后以确定性 JSON 回答传递可达性、影响面、切片等查询
-- 60+ 语言插件分两层：23 种 Tier-1 深度分析（含 CFG/PDG）+ 35+ 种 tags.scm 查询
-- 捆绑 agent skill 包，一条命令装入 cursor/claude/codex 等 IDE 或 CLI agent
-- 支持增量更新（update/watch）、多仓库合并与 Universe 架构可视化
+- 索引一次生成 .rgctl/graph.snapshot.bin 快照，零拷贝 mmap 查询
+- 两级 Hybrid CPG：全仓发现快而内存有界，函数级 CFG/PDG 按需懒计算
+- OSV/CVE 可达性分诊并导出 SARIF 2.1.0 与 OpenVEX
+- 内置 4 个 Agent Skill，适配 39 种编码 Agent 并提供结构化 JSON 错误恢复契约
 
 ## 适用场景
 
-- 让编码 agent 以少量 token 查询调用关系与改动影响面
-- PR 审查时生成调用路径差异与结构化审查报告
-- 大型仓库的架构盘点、热点与社区结构分析
-- 遗留系统迁移时生成迁移提示路线图
+- 让编码 Agent 精确回答传递调用、blast-radius 等结构问题
+- CI 门禁中检查 PR 引入的调用路径回归
+- 对 lockfile 做 CVE 可达性分诊并生成威胁模型
+- 规划 javax→jakarta 类结构性迁移路线
 
 ## 场景标签
 
-`知识图谱` `代码审查` · 领域:编码与开发
+`编码 Agent` `知识图谱` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # rgctl - Code knowledge graph for LLM agents.
-> L43: > Index once (`discover`), then ask callers, blast radius, control/data-flow slices, clones, communities, and PR ca
+> L21: `rgctl` indexes a repository once into a memory-mapped columnar knowledge graph (`.rgctl/graph.snapshot.bin`) and a
+> L153: Install the bundled **4-skill agent pack** (`rgctl`, `rgctl-review`, `rgctl-migrate`, `rgctl-vuln`) and slash comm
+> L64: rgctl install --skill --tools cursor,claude,codex,antigravity,agents
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `c5ad663d757d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fcd67542d8be` · [字段定义](../../DATASET.md)*

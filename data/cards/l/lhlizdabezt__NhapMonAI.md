@@ -2,9 +2,9 @@
 
 ⭐ 33 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/lhlizdabezt/NhapMonAI) · [官网](https://github.com/lhlizdabezt/NhapMonAI/releases/latest) · 个人维护
 
-**越南车牌识别学术原型：YOLO 检测 + OCR 桌面推理**
+**读取图像/视频中越南车牌并做本地门禁核验的桌面应用**
 
-越南高校（VNUHCM-US 人工智能导论课）第七小组的课程项目归档：用 Ultralytics YOLO 检测车牌区域，配合 FastALPR / fast-plate-ocr 做 OCR 与文本规范化，提供 Tkinter 桌面推理应用，以及通过 HTTP（端口 8765 的 /health 与 /scan）在局域网演示车牌白名单放行的 PlateGate 组件。仓库保留 Jupyter/Kaggle 训练证据、检测器验证集指标、报告与 LFS 托管的检查点。README 声明为学术原型而非生产级系统，且仓库无开源许可证。
+七人课程团队（VNUHCM 大学科学院人工智能导论课）开发的项目仓库：YOLOv9s 检测车牌区域，FastALPR/fast-plate-ocr 对裁剪区域做字符识别，桌面应用用 OpenCV 读取图像与视频并展示归一化后的文本；PlateGate PC 演示通过 HTTP 接收车牌字符串并与本地白名单比对。仓库包含 Kaggle 训练/验证 notebook、9,463 张验证图上的指标记录、报告与打包应用，通过 Git LFS 管理大型文件，复现步骤针对 Windows 命令行编写。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- YOLO 检测 + FastALPR OCR 的完整车牌识别流水线
-- 检测器验证集指标：Precision 0.994 / mAP50 0.995（非 OCR 指标）
-- Tkinter 桌面应用与 PlateGate 局域网白名单演示（GET /health、POST /scan）
-- 保留训练 notebook、Kaggle 证据、检查点与报告等归档资产
+- YOLOv9s 检测 + FastALPR/fast-plate-ocr OCR 的两段式车牌识别流程
+- PlateGate PC 本地白名单门禁演示（HTTP 端口 8765，GET /health、POST /scan）
+- 保存的验证结果检查脚本，仅用 Python 标准库即可复核指标
+- 训练与验证 notebook（Kaggle）及打包应用归档
 
 ## 适用场景
 
-- 课程评审者查看训练证据、指标与报告以复核项目工作
-- 在本地克隆仓库并运行桌面车牌识别演示
-- 通过 PlateGate 接口测试车牌白名单放行流程
+- 在图像或视频中检测并读取越南车牌
+- 用本地白名单演示车辆通行判定流程
+- 复核 notebook 保存的检测器验证指标记录
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L16: `NhapMonAI` is a Group 05 course project for Vietnamese automatic license plate recognition. It combines a YOLO pla
-> L38:   A[Image or video] --> B[YOLO plate detector]
-> L40:   C --> D[OCR and text normalization]
+> L3: Our seven-person team built a desktop application that reads Vietnamese license plates in images and video. A YOLO d
+> L13: The Python app uses OpenCV for images and video. Ultralytics YOLO returns bounding boxes for potential plates. Fast
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `eba2f9aadb7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `65badb24aafa` · [字段定义](../../DATASET.md)*

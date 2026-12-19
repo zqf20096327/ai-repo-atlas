@@ -2,9 +2,9 @@
 
 ⭐ 33 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
 
-**为 AI 编码工具提供跨工具共享长期记忆的 MCP 服务器与 SDK**
+**给多个编码 agent 提供跨会话记忆与文件协调**
 
-由 Memro 团队维护的长期记忆基础设施：通过 MCP 服务器与 Python/JS/Go SDK，让 Claude Code、Cursor、Codex、GitHub Copilot 等 AI 编码工具共享同一份跨会话记忆。Go API 服务器以 PostgreSQL+pgvector 为后端，检索结合向量余弦相似度与全文关键词搜索（RRF 融合）；记忆分为 semantic/episodic/procedural/profile 四类，支持时间加权查询、冲突检测与推理图谱。可托管于 Memro Cloud 或用 Docker Compose 自托管。许可为 PolyForm Noncommercial，非商业免费，商业用途需云订阅或商业授权。
+面向使用多个 AI 编码工具的开发者的长期记忆与协调层：一个工具中保存的决策、修复或偏好会在后续会话及其他工具中回取；规则写入 .memro/rules.md 并在每次提示时展示给所有 agent；跨 worktree 时基于 Git 合并预测与变更行范围做冲突提示，支持 agent 列表查看与消息传递。架构为 Go HTTP API + PostgreSQL/pgvector，混合向量与全文检索（RRF），提供 MCP server、CLI 与 Python/JS/Go SDK，可用 Memro Cloud 或 Docker 自托管。许可证为 PolyForm Noncommercial，商业使用需订阅或商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨工具共享长期记忆（Claude Code/Cursor/Codex/Copilot 等 MCP 客户端）
-- 向量+全文混合检索（RRF 融合），基于 PostgreSQL 与 pgvector
-- 类型化记忆、时间演化查询与冲突检测解析
-- Ed25519 密钥对身份认证，私钥不离开本地
+- 跨会话、跨工具记忆：LongMemEval 496 题中 90% 将所需历史对话置于 top-10 检索结果
+- 规则文件 .memro/rules.md 在每次提示时展示给所有接入的 agent
+- 跨 worktree 冲突协调：memro plan 声明模块、memro land 排队分支、活动 worktree 保护
+- MCP server（stdio 与 SSE HTTP）、CLI 与 Python/JavaScript/Go 官方 SDK
 
 ## 适用场景
 
-- 让 Cursor 会话回忆起在 Claude Code 中做出的项目决策
-- 团队同步 Slack/GitHub/Linear/Notion 等来源的项目上下文
-- 自托管部署，统一管理多个 AI 编码工具的记忆
+- 让 Claude Code 与 Cursor 之间共享项目决策与规则记忆
+- 多个 agent 同时开发时避免相互覆盖文件
+- 接入 Slack/GitHub/Linear 等团队上下文作为记忆来源
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L38: `github.com/memrohq/memro` is the single public repository for Memro: the Go server, official SDKs (Python, JavaScr
-> L120: |`mcp/`|Model Context Protocol server (stdio & SSE HTTP)|MCP Guide|
+> L5: **Your coding agents remember what earlier sessions learned, follow the rules you set in every tool, and stop overwr
+> L118: Memro runs a Go HTTP API backed by PostgreSQL and pgvector. Search queries combine vector cosine similarity and fu
+> L46: `github.com/memrohq/memro` is the single public repository for Memro: the Go server, official SDKs (Python, JavaScr
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b6250767dc27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `84026dfdfead` · [字段定义](../../DATASET.md)*

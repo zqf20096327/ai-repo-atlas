@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
 
-**让 LLM 推理内部状态可编程：迁移、压缩、分叉上下文**
+**把 LLM 内部状态做成可编程快照的推理状态管理库**
 
-Python 运行时库，将模型推理状态（KV/循环记忆/位置）变为可操作对象：捕获上下文、经训练的 bridge 在模型对之间迁移状态、按比例压缩注意力 KV、分叉分支、保存/恢复而无需重放历史。提供 capture/transfer/compact/fork/save 等统一 API、NF4/BF16/GGUF 后端与缓存交接会话策略。仅支持目录中的特定检查点（以 Qwen 系列为主），每个 bridge 有向且绑定精确版本；推理需 CUDA PyTorch。面向做长上下文推理与多模型协作的开发者与研究者。
+将模型工作记忆捕获为可复用快照（capture），支持快照跨模型迁移（bridge.translate）、压缩注意力 KV 存储（compact，默认保留 1/8）、合并、追加与分支（fork），并可持久化到磁盘后直接恢复会话。迁移是定向的，仅支持 README 列出的模型对（如 Qwen3.5-4B→9B）。提供 BF16/NF4/GGUF 权重后端，可在 vLLM 中部署 LPCompact 基座模型。以 PyPI 包分发，要求 Python 3.11+ 与 CUDA 环境，附浏览器 demo 与 cookbook。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Python 运行时库，将模型推理状态（KV/循环记忆/位置）变为可
 
 ## 能力要点
 
-- bridge.translate() 在支持的模型对间迁移推理状态，无需重放历史上下文
-- state.compact() 压缩注意力 KV 并保留循环记忆、卷积状态与逻辑位置
-- state.fork()/save()/load() 支持分支与恢复，快照记录精确模型与运行时身份
-- NF4/BF16/GGUF 三种后端，GGUF 需配套原生库
+- capture/fork/save 的模型状态快照 API，恢复时无需重读原 prompt
+- bridge.translate 将快照迁移到兼容目标模型，无需重放源上下文
+- LPCompact 学习型选择器压缩注意力 KV，保留原始 token 位置
+- 7 个基座模型 profile 支持 BF16/NF4/GGUF 权重在 vLLM 中服务
 
 ## 适用场景
 
-- 把小模型的对话上下文迁移到大模型继续回答，避免重新 prefill
-- 128K 长会话中压缩 KV 存储以腾出上下文空间
-- 同一份上下文分叉给多个 agent 各自推进
-- 保存会话状态后中断并恢复，跳过历史重放
+- 长对话场景压缩 KV 存储后继续推理
+- 把小模型的上下文工作记忆迁移给大模型继续生成
+- 对同一快照分支做多路实验或专家分支
+- 把快照落盘以便后续恢复会话
 
 ## 场景标签
 
-`推理引擎` `Agent 记忆` · 领域:Agent 开发
+ · 领域:LLM 基础设施/推理优化
 
 ## 证据(README 行号)
 
 > L3: **LatentPort makes LLM internal states programmable.**
-> L7: Capture a model's working context, transfer it to another model, compact its
-> L9: operate on inference state so supported models can continue without replaying
+> L7: Capture a model's working memory as a reusable snapshot. Use it to continue
+> L42: with lp.load_model("Qwen/Qwen3.5-4B", backend="bf16") as model:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1039869d0301` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `31b7e570e21f` · [字段定义](../../DATASET.md)*

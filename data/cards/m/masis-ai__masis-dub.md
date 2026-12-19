@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/masis-ai/masis-dub) · [官网](https://masis.ai) · 组织维护
 
-**本地运行的 AI 视频配音工具：翻译为 600+ 种语言并保留原声**
+**本地视频 AI 配音工具：翻译视频到 600+ 语言并保留原声**
 
-命令行与本地 Web 界面形式的视频自动配音工具，本地执行六步流水线：用 Mel-Band RoFormer 分离人声与背景音、faster-whisper 转写、ECAPA 声纹聚类或剧本识别说话人、翻译、零样本声音克隆重新配音、混音输出视频。翻译可接 Claude/OpenAI API、Claude Code CLI 或本地 OpenAI 兼容服务器（Ollama 等）。macOS/Linux 脚本安装，Windows 有安装包，也可 pip 安装。默认语音模型权重为 CC BY-NC 非商业许可。
+在本地机器上对视频进行配音翻译的命令行工具，流程包括：Mel-Band RoFormer 分离对白与背景音、faster-whisper 本地转录、说话人识别（脚本或 ECAPA 声纹聚类）、翻译（Claude/OpenAI API 或本地 OpenAI 兼容服务器）、零样本声音克隆重配音、混音输出。每步产物保存于工作目录，可编辑翻译后仅重跑变更步骤。带本地 Web 界面。默认语音模型许可为 CC BY-NC 非商业用途，qwen3 模型可商业使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六步流水线：分离、转写、说话人识别、翻译、声音克隆、混音
-- 翻译支持 Claude/OpenAI API 或本地模型（Ollama/LM Studio/llama.cpp/vLLM），转写始终本地运行
-- 支持两种可切换语音模型及自定义模型接口
-- 每步结果落盘为中间文件，可编辑翻译后增量重跑
+- 600+ 语言翻译配音，保留原始说话人声音（零样本声音克隆）
+- 分离对白与背景音，配音轨与原声轨双轨输出
+- 翻译支持 Claude/OpenAI API 或 Ollama 等本地 OpenAI 兼容服务器
+- 每步产物落盘，可编辑翻译 JSON 后增量重跑
 
 ## 适用场景
 
-- 把剧集或视频配音成其他语言并保留原说话人音色
-- 离线环境下用本地模型翻译，数据不出本机
-- 对自动翻译结果手动编辑后重新生成配音
+- 把剧集或视频配音翻译成其他语言且保持原角色的声音
+- 完全离线处理视频，内容不出本机
+- 编辑中间翻译文件后重跑生成调整后的配音
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: Dub a video into another language, in the original actors' voices, on your own machine.
-> L23: 4. **Translates** every line with Claude, OpenAI or a local model (Ollama, LM Studio), sized to fit the time the or
-> L28: 6. **Mixes** the new voices over the clean background and writes a video. The dub is the first audio track and the
+> L9: Dub a video into another language, in the original actors' voices, on your own machine.
+> L19: 1. **Separates** the soundtrack into dialogue and background (music + effects) with Mel-Band RoFormer models.
+> L21: 2. **Transcribes** every word with its time (faster-whisper large-v3).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c8acddfd71d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a2c38668906d` · [字段定义](../../DATASET.md)*

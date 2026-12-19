@@ -2,35 +2,34 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zwolf25/tokenminning) · [官网](https://medium.com/@zwolf25) · 个人维护
 
-**面向 AI 系统的上下文工程方法论：最大化每 token 智能密度**
+**给 AI 系统提升每 token 信息密度的上下文工程方法论与工具**
 
-一套上下文工程设计哲学及配套审计工具：核心是通过按需检索、压缩冗余、结构化表达和分级升级阶梯（本地缓存→stub 指针→按需读取），让模型只在需要时获得所需上下文，而非削减 token 总量。仓库提供 7 条原则、12 种技术模式、约 10 个案例研究与若干 stdlib Python 只读审计脚本（测量会话加载内容、上下文成本），数据来自生产 Second Brain 工作流。面向使用 Claude Code 等 coding agent 的开发者；案例数据多为私有，README 自身标注不可复核。
+提出一套上下文工程方法论：通过按需检索、压缩冗余、结构化表达、升级阶梯（本地缓存→stub→按需读取）等原则与技术，降低常驻上下文并保留必要信息。附带可运行的 stdlib Python 工具（如 claude-md-lint、aiwork 本地任务存储，经 MCP 与 Claude 交互），含案例研究与技术指南，数据结果标注 measured/estimated/single run/illustrative 等证据等级。面向使用 Claude Code 等 coding agent 的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 7 条上下文工程原则与 12 种技术模式（Stub Pattern、Escalation Ladder、Compaction 等）
-- stdlib Python 只读审计脚本，测量每次会话加载的上下文
-- 分级检索阶梯：本地缓存→stub 查找→按需读取，默认不加载
-- 10 个案例研究，README 标注 measured/estimated/single run/illustrative 证据级别
+- 7 条上下文工程原则（按需检索、压缩、结构化、升级阶梯等）
+- claude-md-lint 工具审计 CLAUDE.md 上下文栈，stdlib Python 只读运行，无需 API key
+- aiwork 本地任务存储：经 MCP 暂存未完成工作并按需恢复
+- 案例数据区分 measured/estimated/single run/illustrative 证据等级
 
 ## 适用场景
 
-- 优化 Claude Code 的 CLAUDE.md 配置与常驻上下文体积
-- 为知识库/wiki 管道设计按需检索与压缩策略
-- 审计并归因 LLM 会话的 token 成本
-- 为文档处理管道设计零 token 二进制转换流程
+- 精简 Claude Code 的 CLAUDE.md 常驻上下文
+- 为长会话设定上下文压缩阈值以控制成本
+- 构建文档/RAG 流水线时按 token 预算设计检索与过滤
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L44: Tokenminning is a design philosophy; the tools here measure it on your own setup. Three steps, about five minutes:
-> L55: ## Principles
-> L76: > These principles emerged from production Second Brain workflows at a product organization, not theoretical specul
+> L5:  Maximize intelligence per token
+> L66: # Audit a demo CLAUDE.md stack (stdlib Python, read-only, never writes)
+> L106: |**Trim Resident Context**|Remove always-loaded text that is injected elsewhere, duplicated, or rarely needed|CLAU
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e73dec801257` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e1817832e622` · [字段定义](../../DATASET.md)*

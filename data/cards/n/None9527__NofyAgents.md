@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
 
-**声明式 Agent 编排框架：让 coding agent 通过 CLI/MCP 构建并运行其他 agent**
+**为自主 AI Agent 提供持久执行与沙箱隔离的 Rust 微内核**
 
-基于 Rust 内核的声明式框架，将模型、提示、工具、上下文、策略、预算与会话组合为 agent 源项目；通过 104 个操作的开发协议（含 102 个入站 MCP 工具）完成创建、构建、验证、发布、激活与回滚。支持 Rhai、外部脚本、HTTP 与外部 MCP 工具接入，会话状态持久化且可暂停恢复。定位为可用开发者预览：无前端，完整 pi/Codex/OpenCode 行为预设未发布，完整自主改进闭环尚未端到端验收。面向希望以声明式方式构建 agent 系统的开发者。
+Nofy 定位为 Agent-Native OS 的种子：用户态 Rust 微内核包含持久执行（SQLite WAL 事件日志与崩溃后精确恢复）、独立 nofy-proc-daemon 进程/PTY 隔离（Linux namespaces、Landlock、seccomp）、不可绕过的 PolicyFloor 权限下限、令牌记账，以及统一的 nofy.kernel syscall ABI（43 个 SDK 操作，CLI/HTTP/MCP 同构）。可变 userland 通过声明式补丁在 SandboxVerifier、A/B eval 与自动回滚门控下自演进。Linux 为主目标平台，macOS/Windows 隔离受限；当前为开发者预览阶段。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 声明式源项目：模型、工具、策略、预算、会话均可组合与导出（含普通依赖清单）
-- CLI、HTTP 与 MCP 编辑同一源；inbound MCP server 暴露 run/development/operations/full 工具集
-- 递归自我改进以受控声明式循环实现，内核授权、审批、预算与取消作为强制边界
-- 会话状态持久化，支持事件游标续读、审批决策与发布回滚
+- 统一 nofy.kernel ABI：43 个 SDK 操作在 CLI/HTTP/MCP/进程内 SDK 间 100% 同构
+- nofy-proc-daemon 提供 PTY 存活 SIGKILL、零僵尸的进程隔离与恢复
+- 门控自演进（RSI）：隔离验证、A/B 评估、原子提升与自动回滚
+- 内置 OpenAI/Anthropic 协议模块，支持云端与本地 OpenAI 兼容推理服务器
 
 ## 适用场景
 
-- 让 coding agent 通过 MCP 创建、组合并验收新的 agent
-- 以声明式源项目形式构建、发布并回滚 agent 部署
-- 需要会话持久化、审批与预算控制的 agent 运行管理
+- 让自主 Agent 长时运行且崩溃后可精确恢复会话
+- 给多 Agent 并发执行加沙箱隔离与预算/权限硬约束
+- 作为低上下文开销的 MCP 服务器接入编码客户端
+- 在门控与回滚机制下进行可控的 Agent 自我改进实验
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **A declarative framework for composing models, tools, workflows, memory, permissions, and sessions.**
-> L13: - **Create and compose agents.** Configure models, prompts, tools, context, policies, budgets, and sessions. CLI an
+> L5: Nofy is neither a bare-metal kernel replacing Linux nor another prompt-chaining agent framework. It is a **user-spac
+> L52: 6. **Provider-Agnostic Model Support (Cloud & Local LLMs)**
+> L126: - **Linux-first confinement**: Full namespace + Landlock + seccomp isolation targets Linux; macOS/Windows run with
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `74f01cab02f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c5d9f7eba115` · [字段定义](../../DATASET.md)*

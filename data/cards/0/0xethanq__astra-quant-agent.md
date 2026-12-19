@@ -2,9 +2,9 @@
 
 ⭐ 434 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护 · 中文 README
 
-**自托管的 OKX V5 永续合约 AI 量化决策与执行终端**
+**自托管 OKX 永续合约 AI 量化决策与执行终端**
 
-面向 OKX USDT 本位永续合约的自托管算法交易系统：公开工作台提供权益/保证金遥测、K 线与 SL/TP 覆盖层、AI 决策时间线与思维链审计、净 PnL 台账；管理端提供只读诊断的 AI 助手、62 条 fail-closed 风控门、多 playbook 策略路由、V3 策略工作台（含 Deflated Sharpe/CSCV PBO 反过拟合评估、Shadow Runner、回放审计）及 Key-Value Diff 提案与一键回滚。LLM 推理为可选，需 OpenAI 兼容 API key；未配置 OKX 三元组时执行保持 fail-closed。
+面向 OKX V5 USDT 永续合约的自托管算法交易系统，由 FastAPI 后端与 Vue 3 前端组成。核心机制包括确定性微观结构分析、62 道 fail-closed 风控闸门、V3 多 playbook 路由、可选 LLM 推理（Model Council 多席位审议）、Key-Value Diff 提案与一键回滚、回测工作台（Deflated Sharpe、CSCV PBO 等防过拟合评估）及实时 Shadow Runner。提供只读公共看板供零配置浏览，自托管经 Docker Compose 部署，LLM 与交易所凭据可选配置。许可证为 AGPL-3.0 加 Commons Clause，非 OSI 开源。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 62 条 fail-closed 风险门与保守/平衡/激进风险预设
-- AI 助手以只读工具诊断仓位、漏斗流失、决策轨迹，配置变更以 Diff 提案+预应用快照+一键回滚交付
-- 策略工作台含反过拟合评估（Deflated Sharpe、CSCV PBO、块自助法）、Shadow Runner 与实盘-回放一致性审计
-- 可选多席位模型委员会（Macro/Tech/Risk/CIO）与主模型自动回退
+- 62 道 fail-closed 物理风控闸门与风险预设（conservative/balanced/aggressive）
+- AI Assistant 只读诊断 + Key-Value Diff 提案 + 预应用快照与一键回滚
+- 回测工作台含 Deflated Sharpe、CSCV PBO、weekly block bootstrap 95% CI
+- Model Council 多席位模型审议与自动回退主模型
 
 ## 适用场景
 
-- 自托管部署一套 OKX 永续合约的量化决策与执行终端
-- 在实盘前用回测工作台做反过拟合策略评估与影子运行
-- 通过 AI 助手只读审计仓位、风控冲突与决策链路
+- 自托管运行 OKX 永续合约的量化策略回测与实盘执行
+- 通过 AI 助手只读检查持仓、风控冲突与决策链路
+- 在 Claude Code/Cursor 等 agent 环境配合 TradeSkill 技能查询行情
+- 只读浏览公共看板研究策略复盘与回放指标
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L19: **AstraQuant** is a self-hosted algorithmic trading and operations system built natively for **OKX USDT-Margined Pe
 > L37:  - **Strategy Workbench**: New drafts default to `candidate_portfolio_v3`. Upgraded instances retain the `llm_portf
+> L95: |LLM credentials|OpenAI-compatible `LLM_API_KEY` (wizard presets: DeepSeek / OpenRouter / OpenAI / SiliconFlow / Cu
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `117f214b8bfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c97ead66c2d7` · [字段定义](../../DATASET.md)*

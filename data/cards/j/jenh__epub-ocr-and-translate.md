@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jenh/epub-ocr-and-translate) · [官网](https://sevenminuteserver.com/post/2019-10-17-machine-translation-on-a-budget-google-colab-and-aws-spot-instances-with-opennmt-py/) · 个人维护
 
-**本地优先的 PDF/EPUB OCR、翻译与双语电子书构建工具包**
+**本地优先的 PDF/EPUB OCR 翻译与双语书制作工具包**
 
-面向扫描版或数字版 PDF/EPUB 的摄取-翻译-出版流水线：PyMuPDF 提取文本层并检测乱码历史 OCR 层，扫描件走 Tesseract 或 Vision LLM OCR（分页断点续传）；翻译后端支持本地 llama-server/Ollama、离线 NMT（ctranslate2）、OpenRouter 与 Gemini，带 --max-cost 花费熔断与 --dry-run 成本预估；输出 EPUB3、Typst 编译的 6×9" PDF（含双语对照版）及 JSONL/XML/TMX 对齐语料导出。要求 Python 3.11+，OCR 需 Tesseract。
+eoat 是一个 Python CLI 工具链：读取扫描版或数字版 PDF/EPUB，用 Tesseract 或视觉 LLM 做 OCR，通过本地 llama-server/Ollama、OpenRouter、任意 OpenAI 兼容网关、离线 ctranslate2 或 Gemini 翻译，生成 EPUB3、Typst PDF（含双语版）并导出 JSONL/XML/TMX/CSV 数据集。支持 --max-cost 花费上限、--dry-run 预检、逐页断点续跑，以及 --run 多模型 A/B 对比。需要 Python 3.11+，OCR 场景另需 Tesseract；Windows 需 WSL2。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地 $0 运行路径：llama-server/Ollama 自动发现模型，针对 8 GB RAM 主机调优
-- --max-cost 花费熔断与 --dry-run 各阶段 token/成本预估
-- VLM OCR 分页 checkpoint，Ctrl+C 或费用中断后可续跑
-- A/B 模型对比（--run）与 golden-jsonl/chat-jsonl/tmx 等语料导出
+- 支持本地 LLM（llama-server/Ollama）、OpenRouter、OpenAI 兼容网关、ctranslate2、Gemini 多后端翻译
+- --max-cost 花费上限与 --dry-run 预检，VLM OCR 逐页 checkpoint 断点续跑
+- 输出双语 EPUB/PDF，并可导出 golden-jsonl/chat-jsonl/tmx/xml/csv 数据集
+- 内置 eoat-book-workflow 技能供 Claude Code 等编码 Agent 驱动流程
 
 ## 适用场景
 
-- 把扫描版旧书 OCR 后翻译成双语对照电子书
-- 完全离线、零 API 花费地翻译个人藏书
-- 导出对齐语料用于评测、基准或微调数据集
-- 对比多个模型在同一本书上的翻译效果
+- 把扫描版书籍 OCR 后翻译成另一种语言并生成双语 EPUB
+- 在无 API 支出的本地环境下离线翻译图书
+- 为评测/微调导出对齐的源文-译文 JSONL 数据集
+- 用同一本书对比多个翻译模型的效果与成本
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`OCR` `模型评测` `AI 写作` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: **Local-first, zero-cost-friendly toolkit to ingest scanned or digital PDFs/EPUBs, translate them with local LLMs (`
-> L66: - **OpenRouter (Fastest, Pennies per Book):** Calling hosted models via `OPENROUTER_API_KEY` is usually **much fast
-> L69: ## Quickstart 1: Zero-Cost Local (`llama-server` + Typst + EPUB)
+> L63: 3. **Ask naturally for the book, scope, and outputs you want** (chapters vs. full book, source/target/bilingual EPU
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b9767147006b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `fae2a7837e50` · [字段定义](../../DATASET.md)*

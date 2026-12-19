@@ -2,9 +2,9 @@
 
 ⭐ 35 · Julia · EUPL-1.2 · 推送 2026-12-18 · [GitHub](https://github.com/dcelisgarza/PortfolioOptimisers.jl) · [官网](https://dcelisgarza.github.io/PortfolioOptimisers.jl/stable/) · 个人维护
 
-**Julia 投资组合优化库：50+风险度量与层级优化**
+**Julia 投资组合优化库：从价格表到买入股数的完整流程**
 
-面向 Julia 的投资组合优化库，组件为不可变估计器、可组合替换先验/风险度量/约束。提供均值-风险、风险预算、层级风险平价、HERC、嵌套聚类优化等优化器，50+ 风险度量（CVaR/EVaR/RLVaR、回撤类等），四种 Black-Litterman 变体与熵池化，Gerber 等协方差估计及去噪，支持预算/基数/换手等约束，基于 JuMP 构建（不自带求解器，需自行提供），支持 walk-forward 交叉验证与超参调优，离散分配可将权重转为整股数量。通过 Julia 包管理器安装。
+面向 Julia 的投资组合优化库，覆盖从价格数据到最终买入股数的全流程：价格转收益与资产筛选、多种协方差估计与去噪、先验与观点融合（Black-Litterman、熵池化）、50 余种风险度量、多种优化器与在线组合选择，以及约束、交易成本、交叉验证调参、整数股份分配与 Markdown/HTML 报告。基于 JuMP 构建，不内置求解器，需用户自配 Clarabel、HiGHS 等 JuMP 兼容求解器。组件为不可变估计器，可通过构造函数替换。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 50+ 风险度量（方差、CVaR、EVaR、RLVaR、多类回撤、偏度峰度等）
-- 层级风险平价、HERC、嵌套聚类优化、风险预算等优化器
-- 四种 Black-Litterman 变体、熵池化与意见池化先验
-- 基于 JuMP，可接入任何 JuMP 支持的求解器
+- 50 余种风险度量（CVaR、EVaR、RLVaR、回撤、OWA 等）
+- 层级风险平价、HERC、嵌套聚类优化与风险预算
+- 四种 Black-Litterman 变体与熵池化观点融合
+- 基于 JuMP，支持任何 JuMP 兼容求解器
 
 ## 适用场景
 
-- 计算最小方差或风险预算组合权重
-- 用 Black-Litterman/熵池化引入观点做资产配置
-- walk-forward 交叉验证回测组合策略
-- 将权重按现金金额转换为整股买入方案
+- 构建并回测多资产投资组合优化策略
+- 对协方差矩阵做去噪、收缩与因子建模
+- 用 walk-forward 交叉验证调参并生成组合报告
+- 把优化权重转换为可买入的整数股数
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: `PortfolioOptimisers.jl` is a portfolio optimisation (portfolio optimization) library for Julia.
-> L20: - The optimisers include mean-risk, risk budgeting and relaxed risk budgeting, near-optimal centering, hierarchical
+> L78: We compute the returns with `prices_to_returns`. `PortfolioOptimisers.jl` builds its optimisation problems with `Ju
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `cd2eb58f59f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `414339d23492` · [字段定义](../../DATASET.md)*

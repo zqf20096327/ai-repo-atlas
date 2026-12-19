@@ -4,7 +4,7 @@
 
 **面向具身智能与机器人的嵌入式多模态 SQL 数据库**
 
-以单个嵌入式库形式提供的列式存储引擎，支持 ACID 事务、向量检索（DiskANN）、全文检索（BM25 倒排索引）、空间索引（3D 八叉树）与混合检索（RRF 融合）。提供 Rust/Python/Node/Go 多语言 SDK，支持 MCAP 机器人数据导入、episode 表与数据集快照、LeRobot 数据集导出，面向具身智能与机器人场景。状态为 pre-1.0：存储引擎与 Rust 嵌入 API 稳定，SQL 面与多语言 FFI 仍在演进。
+Rust 编写的嵌入式列式存储数据库，单库内提供 ACID 事务、向量检索（DiskANN）、全文检索（BM25 倒排索引）、空间索引（3D 八叉树）与时序能力。提供 RRF 混合检索、ASOF JOIN、episode 建模、数据集快照与 MCAP 机器人数据导入。支持边缘精简构建与多种内存/磁盘预设。提供 Rust、Python、Node.js、Go 多语言绑定；pre-1.0 阶段，SQL 面与 FFI 仍在演进。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单嵌入式库内整合向量/时序/全文/二进制/空间数据，无守护进程
-- 一条 SQL 完成 BM25 ⊕ 向量 RRF 混合检索
-- MCAP 机器人录数据一键导入（按 topic 建表，_uid 去重支持断点续传）
-- Rust/Python/Node/Go 多语言 SDK，Node 提供多平台预编译包
+- 单嵌入式库内含向量/全文/空间/时序四类索引与 ACID 事务
+- RRF 一条 SQL 融合 BM25 与向量检索
+- MCAP 机器人录制数据一键导入，按 topic 建表并支持 Python 解码钩子
+- Rust/Python/Node.js/Go 多语言 SDK，支持无守护进程嵌入
 
 ## 适用场景
 
-- 为机器人采集的传感器时序与向量数据提供本地嵌入式存储与检索
-- 在边缘/低内存设备上以 edge 配置运行嵌入式数据库
-- 对机器人操作数据做帧-状态对齐与轨迹片段检索
-- 将机器人 episode 数据导出为 LeRobot 数据集格式
+- 为机器人项目本地存储和检索多模态传感器数据
+- 导入 MCAP 录制后对轨迹与关节状态做 SQL 查询
+- 边缘设备上的低内存嵌入式数据管理
+- 向量+关键词混合搜索
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: **AI-native embedded multimodal database for embodied intelligence.**
-> L4: Columnar storage engine with ACID transactions, vector search, full-text search, and spatial indexing — in a single 
-> L3: **AI-native embedded multimodal database for embodied intelligence.**
+> L204: |Vector|DiskANN (Vamana graph)|`ORDER BY col <-> query LIMIT k`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `296f98d47551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a1d42101ed11` · [字段定义](../../DATASET.md)*

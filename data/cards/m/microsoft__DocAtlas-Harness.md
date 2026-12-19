@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
 
-**面向长篇多模态文档理解的开源 agent harness，供模型接入**
+**面向开发者的长文档多模态问答 Agent 运行框架**
 
-微软开源的模型无关 agent harness，把 PDF 集合转化为可变工作区：agent 通过 Search/Read/Note/Review 四个遵循 Agent Skills 规范的技能，检索文档树、选择性读取文本与页面图像、记录页锚定证据并回写状态，最终合成有出处的回答。提供交互式 TUI 与本地 Web UI（beta）、非交互 CLI 及单技能直跑入口。默认经 Azure OpenAI 部署访问模型；论文复现需 MinerU 2.5，本地可用 Docling 预处理。配套 XL-DocBench 基准，均被 NeurIPS 2026 接收。
+DocAtlas 是微软开源的 model-agnostic agent harness，将 PDF 集合转为可变工作区：agent 通过 search/read/note/review 四个 Skill 检索文档树、按页读取文本与图像、记录带页码出处的发现并在后续步骤复用。提供交互式 TUI、本地 Web UI 与非交互 CLI（docatlas 命令），Skill 遵循 Agent Skills 元数据约定，执行轨迹为 JSON-over-stdio。论文复现需 MinerU 2.5；本地演示用 Docling 预处理。需 Python 3.11–3.13 与 Azure OpenAI 配置，首装约占 5 GB 磁盘。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Search/Read/Note/Review 四技能驱动可变状态文档工作区，页锚定证据回写改进后续检索
-- Agent Skills 元数据规范兼容，技能可独立于会话直接运行
-- 提供交互式 TUI、本地 Web UI（beta）与非交互 CLI（含 --format json）
-- 配套 XL-DocBench 基准，论文与基准均被 NeurIPS 2026 接收
+- 四个可组合 Skill：search 树导航、read 选择性多模态读取、note 页级证据写入、review 按需召回
+- 会话内自改进检索：发现的证据写回文档树，改变后续检索结果
+- 每个动作为 JSON-over-stdio Skill 调用，持久化会话状态与结构化 trace
+- 附 MMLongBench-Doc 等 14 指标、27 个系统的对比榜单与 arXiv 论文
 
 ## 适用场景
 
-- 让接入的模型对长 PDF（含多文档）做有页级出处的证据型问答
-- 复现论文或用 Docling/MinerU 预处理跑通端到端示例流水线
-- 把文档技能嵌入自己的 agent 集成（JSON-over-stdio Skill 调用）
+- 对多份长 PDF 做多跳问答并要求页码级引用可核查
+- 为长文档理解研究复现论文实验或对比 baseline
+- 在终端以 TUI 方式与 PDF 集合进行会话式查阅
 
 ## 场景标签
 
-`文档问答` `多模态` · 领域:知识与检索
+`多模态` `文档问答` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0c13f31514c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f4c0093b5c93` · [字段定义](../../DATASET.md)*

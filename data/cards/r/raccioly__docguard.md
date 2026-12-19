@@ -2,9 +2,9 @@
 
 ⭐ 36 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
 
-**AI 辅助开发中规范文档的校验与漂移检测 CLI**
+**为 AI 辅助开发校验并强制执行规范化项目文档的 CLI**
 
-DocGuard 实现规范驱动开发（CDD）的文档执行层：读取项目文档并与代码比对，检测漂移、校验 Spec Kit 生成的 spec/plan/tasks 结构，按机械修复与需 Agent 判断的修复两类标注问题，并为 Agent 生成修复提示。分发形态包括 npm 包、PyPI 包装器（需 Node.js 18+）、GHCR 容器镜像的 MCP 服务器、GitHub Action、pre-commit 钩子、Homebrew 与 GitLab CI 组件。检查是确定性的；未声明的语句标记为 unchecked。
+DocGuard 实现 Canonical-Driven Development（CDD）：以文档为唯一事实来源，读取文档声明并与代码比对，检测漂移、校验 spec 结构并给 agent 生成修复提示。分发形态包括 Node.js 核心（npm）、Python 包装器（PyPI，需 Node.js 18+）、GitHub Action、Docker MCP 服务器（只读、stdio 传输、非 root 运行）与 pre-commit/Homebrew/GitLab CI 集成。作为 GitHub Spec Kit 的社区扩展，检查 Spec Kit 生成的 spec/plan/tasks 文件。机械性修复可自动执行，需判断的修复交给 agent；文档明确声明不证明陈述为真、不修改人工写下的需求。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ DocGuard 实现规范驱动开发（CDD）的文档执行层：读取项目文�
 
 ## 能力要点
 
-- diagnose→Agent 修复→guard 验证的文档修复循环，失败转为修复提示
-- 机械漂移由 fix --write 确定性自动修复，无需 AI
-- 作为 GitHub Spec Kit 官方社区扩展，校验 spec.md/plan.md/tasks.md 与 FR/SC/T ID
-- 提供 MCP 服务器（只读、stdio 传输）与 pre-commit/GitLab CI/Homebrew 等多种集成
+- 确定性检查文档与代码的漂移，输出带文件与行号的修复任务
+- 29 个 CLI 命令与 14 个只读 MCP 工具，strict 模式默认开启
+- 机械修复（fix --write，无 AI）与 agent 修复（diagnose 生成提示）双轨分离
+- 多渠道分发：npm/PyPI/Docker/GitHub Action/pre-commit/Homebrew/GitLab CI
 
 ## 适用场景
 
-- CI 中强制校验规范文档质量并阻断漂移合入
-- 让编码 Agent 按 diagnose 输出的提示修复文档
-- 管理 Spec Kit 项目从 specify 到 implement 各阶段的文档结构
-- 审计 AWS AI-DLC 工作区中的可追溯性缺口
+- AI agent 大量写代码后防止文档悄悄过时（drift 检测）
+- 在 CI/pre-commit 中以文档质量门禁守住合并
+- 为 Spec Kit 项目校验 spec.md/plan.md/tasks.md 结构
+- 通过 MCP 让 Claude/Cursor 等 agent 读取与检查文档
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/文档治理
 
 ## 证据(README 行号)
 
-> L38: DocGuard enforces **Canonical-Driven Development (CDD)**. In CDD, the documentation is the source of truth, not an 
-> L130: - **MCP** (Claude, Cursor, any MCP client) — `claude mcp add docguard -- npx -y docguard-cli mcp`; read-only tools
-> L146: diagnose  →  AI reads prompts  →  AI fixes docs  →  guard verifies
+> L5: > **The enforcement tool for Canonical-Driven Development (CDD).**
+> L64: DocGuard reads what your documentation says and checks it against your code. When a statement is wrong, DocGuard gi
+> L131: - **MCP** (Claude, Cursor, any MCP client) — `claude mcp add docguard -- npx -y docguard-cli mcp`; 14 read-only to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f7f9706ec96b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1bd19de40be6` · [字段定义](../../DATASET.md)*

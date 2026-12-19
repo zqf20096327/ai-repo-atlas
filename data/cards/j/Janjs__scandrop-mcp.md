@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/Janjs/scandrop-mcp) · [官网](https://scandrop.janjs.dev/) · 个人维护
 
-**让 LLM 理解 3D 空间的 MCP 服务器：解析户型扫描并提供空间工具**
+**让 LLM 理解室内 3D 扫描的 MCP 服务器**
 
-MCP 服务器，读取 GLB/GLTF 户型扫描文件（如 Polycam 导出），推导出紧凑的场景图：主地板平面、XZ 地板多边形、障碍物足迹与 OBB 及启发式语义标签，并以版本化方式持久化到本地磁盘。通过确定性 MCP 工具（check_fit、find_free_spaces 等）供 Claude 等模型调用，使模型无需自行做几何计算即可回答家具摆放等空间问题。面向配置 MCP 客户端的开发者/用户，附 FastAPI 调试端点与 Web 工作台（含托管演示）。
+Scandrop 是一个 MCP 服务器：接收 .glb/.gltf 房间扫描，用代码计算几何（采样表面点、识别地板与家具、生成带尺寸的场景图），并向 agent 提供放置检查、测距、路径与可达面积等 MCP 工具，使模型基于确定性测量而非猜测作答。支持本地（uv 安装，扫描不离开磁盘）与远程服务器两种运行方式，附带 3D 可视化页面、Web 应用与独立 CLI/HTTP API。限制包括家具标签靠规则推断、放置检查不考虑高度、不检测门。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@ MCP 服务器，读取 GLB/GLTF 户型扫描文件（如 Polycam 导出），推
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 解析 GLB/GLTF 扫描并推导地板平面、障碍物足迹、OBB 与语义标签
-- 确定性 MCP 工具：check_fit 摆放检测、find_free_spaces 空位查找
-- 场景产物版本化持久化于本地磁盘
-- 附带 Web 工作台（模型查看器、空间表示查看器、MCP 聊天面板）
+- 提供 11 个 MCP 工具：onboard/upload、free space 搜索、check_fit、measure、find_path、find_reachable_floor 等
+- 几何在代码中计算，模型读取测量结果而非猜测
+- 本地与远程双模式；远程扫描测量后删除，图最多保留 7 天
+- 附带 3D 可视化页面（蓝/红标注结果与尺寸线）及独立 CLI、HTTP API
 
 ## 适用场景
 
-- 导入手机扫描的房间模型，问 AI 家具能摆在哪里
-- 让 Claude Desktop 读取本地 GLB 并执行空间推理
-- 通过 FastAPI 端点调试场景导入与查询
+- 对着房间扫描问「哪里放得下床头柜/书架」
+- 检查轮椅宽度能否到达厨房等位置
+- 估算扫地机器人可达的地面面积占比
+- 在装修前测量房间尺寸与地板面积
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: Minimal but real MCP server that ingests a GLB/GLTF floorplan scan (for example captured with Polycam https://poly.c
-> L42: - Exposes deterministic MCP tools (`check_fit`, `find_free_spaces`) so the model never does geometry math.
+> L3: Scandrop is an MCP server that lets any LLM answer questions about a 3D scan of a room, like "Where can I fit a beds
+> L374: Your agent sends Scandrop a 3D scan and gets back a graph of the room. The graph holds the floor outline and each 
+> L5: Give it a `.glb` or `.gltf` scan, for example one captured with Polycam. Scandrop finds the floor and the furniture,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `afa1bc4121a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `7a92a96605a9` · [字段定义](../../DATASET.md)*
