@@ -1,6 +1,6 @@
 # airiclenz/apogee
 
-⭐ 13 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/airiclenz/apogee) · [官网](https://airiclenz.com) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/airiclenz/apogee) · [官网](https://airiclenz.com) · 个人维护
 
 **面向本地 LLM 的终端 AI 编码 agent，Go 单二进制**
 

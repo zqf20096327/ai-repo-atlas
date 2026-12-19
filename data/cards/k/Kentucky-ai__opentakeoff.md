@@ -1,6 +1,6 @@
 # Kentucky-ai/opentakeoff
 
-⭐ 1,184 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
+⭐ 1,188 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
 
 **本地运行的建筑算量、估价与投标软件，可选 AI 读图**
 

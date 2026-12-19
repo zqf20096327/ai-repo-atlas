@@ -1,6 +1,6 @@
 # darshi1337/apogee
 
-⭐ 145 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
+⭐ 146 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
 **本地优先的浏览器 AI 摘要扩展：在页面内总结文章/视频/PDF**
 

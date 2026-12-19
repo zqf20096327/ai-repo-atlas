@@ -1,10 +1,10 @@
 # Indras-Mirror/Xolotl
 
-⭐ 631 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
+⭐ 632 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
 
-**在单台游戏 PC 上本地运行 552B MoE 大模型的推理引擎与服务端**
+**单张游戏显卡本地运行 552B MoE 大模型的推理引擎与服务器**
 
-Xolotl 是一个本地 LLM 推理引擎与推理服务端，在一张 RTX 4090 加 110 GB RAM 的 PC 上以 33-41 tok/s 运行 DeepSeek-V4.1-Flash（552B MoE），并提供 Qwen4-35B-A3B、GLM-5.3-Flash、ERNIE-5.5 等多款模型的自有引擎实现。核心机制是把专家分层存放在 VRAM、RAM 与 NVMe 上，支持自有 XQ/XQT 量化格式、运行时 LoRA 叠加、fast mode 模式，并通过 OpenAI/Anthropic 兼容 API 对外提供推理服务，采用 MIT 许可。
+基于 Strata 引擎扩展的本地 LLM 推理与推理服务项目，为 DeepSeek-V4.1-Flash、Qwen4-35B-A3B、GLM-5.3-Flash、ERNIE-5.5-Flash、Inkling-2-Mini 等模型提供自有引擎、量化文件（XQ/XQT/GGUF）与专家分层（VRAM/RAM/NVMe）调度，通过 OpenAI 与 Anthropic 兼容接口对外服务。运行于 Linux/Windows 11 + NVIDIA GPU + CUDA。快速模式以 2-bit 副本换取约 +26% 解码速度；LoRA、张量覆盖、循环层等均为可选开关。源码以 cmake 构建，需自行下载模型文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Xolotl 是一个本地 LLM 推理引擎与推理服务端，在一张 RTX 4090 �
 
 ## 能力要点
 
-- 单张 RTX 4090 运行 552B MoE 模型（专家分层存储于 VRAM/RAM/NVMe）
-- OpenAI- 与 Anthropic- 兼容的服务端
-- 运行时 LoRA 叠加与 tensor override（无需重新量化）
-- 自有 XQ/XQT 量化格式与 fast mode 侧车文件
+- DeepSeek-V4.1-Flash（552B）在单卡 RTX 4090 上以 33-41 tok/s 运行，512K 上下文
+- Qwen4-35B-A3B 在单张 4090 上以 214-264 tok/s 解码并支持完整 1M 上下文
+- 专家跨 VRAM、RAM、NVMe 分层放置；第二张显卡作为专家层（--remote-device）
+- OpenAI 与 Anthropic 兼容服务器；可选 LoRA 堆叠、张量覆盖、fast mode 等开关
 
 ## 适用场景
 
-- 在消费级 GPU 上本地运行超大 MoE 模型做 agent 编码任务
-- 需要 OpenAI 兼容 API 的本地推理服务
-- 在 12 GB 显卡上以较低速度运行大模型
+- 在单张消费级显卡的工作站上本地运行超大 MoE 模型做编码 Agent 任务
+- 通过 OpenAI/Anthropic 兼容接口把本地模型接入现有工具链
+- 在 12 GB 级显卡与有限内存的机器上按文档调配分层运行模型
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Xolotl 是一个本地 LLM 推理引擎与推理服务端，在一张 RTX 4090 �
 ## 证据(README 行号)
 
 > L5:  DeepSeek-V4.1-Flash, all 552 billion parameters, on one gaming PC at 33 tok/s on real agent tasks (41 in fast mode)
-> L112: Linux (or Windows 11 for DeepSeek-V4.1, docs/WINDOWS.md), an NVIDIA GPU, CUDA 12.x/13.x, and as much RAM as you ca
+> L118: bash tools/xolotl/fetch-llama.sh   # llama.cpp at the pinned commit + tools/xolotl/ggml/xolotl-ggml.patch -> third
+> L114: Linux (or Windows 11 for DeepSeek-V4.1, docs/WINDOWS.md), an NVIDIA GPU, CUDA 12.x/13.x, and as much RAM as you ca
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `81670364ccb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `de5217f2fc57` · [字段定义](../../DATASET.md)*

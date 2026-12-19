@@ -1,6 +1,6 @@
 # zhuxian518/mcd-1024-skill
 
-⭐ 491 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zhuxian518/mcd-1024-skill) · 个人维护 · 中文 README
+⭐ 458 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zhuxian518/mcd-1024-skill) · 个人维护 · 中文 README
 
 **给麦当劳常客的 MCP 点餐 Skill：一句话只回一个推荐**
 

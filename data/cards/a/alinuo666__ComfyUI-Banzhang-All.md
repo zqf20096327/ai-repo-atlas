@@ -1,6 +1,6 @@
 # alinuo666/ComfyUI-Banzhang-All
 
-⭐ 170 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/alinuo666/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
+⭐ 172 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/alinuo666/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
 **ComfyUI 插件包：低显存运行 MiniMax H3 视频生成全流程**
 

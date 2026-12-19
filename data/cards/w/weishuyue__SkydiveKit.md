@@ -1,6 +1,6 @@
 # weishuyue/SkydiveKit
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/weishuyue/SkydiveKit) · [官网](https://weishuyue.github.io/SkydiveKit/) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/weishuyue/SkydiveKit) · [官网](https://weishuyue.github.io/SkydiveKit/) · 个人维护 · 中文 README
 
 **Mac 语音控制的桌面助手，接 DeepSeek 执行屏幕操作**
 

@@ -1,6 +1,6 @@
 # Cyberpradeep/ZeroKey
 
-⭐ 17 · Python · 推送 2026-09-18 · [GitHub](https://github.com/Cyberpradeep/ZeroKey) · 个人维护
+⭐ 18 · Python · 推送 2026-09-18 · [GitHub](https://github.com/Cyberpradeep/ZeroKey) · 个人维护
 
 **把 ChatGPT 网页订阅转成本地 OpenAI 兼容 API 的桥接工具**
 

@@ -1,6 +1,6 @@
 # mistralai/cookbook
 
-⭐ 2,379 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mistralai/cookbook) · 组织维护
+⭐ 2,380 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mistralai/cookbook) · 组织维护
 
 **Mistral 模型使用示例与教程笔记本集合**
 

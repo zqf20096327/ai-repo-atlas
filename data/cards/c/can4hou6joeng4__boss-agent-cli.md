@@ -1,16 +1,16 @@
 # can4hou6joeng4/boss-agent-cli
 
-⭐ 2,377 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
+⭐ 2,386 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
 
-**面向真人与 AI Agent 的 BOSS 直聘 CLI 工具**
+**BOSS 直聘求职/招聘 CLI 与 MCP harness：Agent 可调用的结构化工具集**
 
-把 BOSS 直聘的职位搜索、福利筛选、本地简历管理、投递沟通与招聘者候选人处理统一到一个 Python CLI。真人通过终端向导使用；Agent 通过 `boss schema` 发现能力，以 MCP、subprocess JSON 信封或 Python API 调用同一套 workflow。AI 部分提供 JD 分析、简历润色、模拟面试等命令，模型权重外置，支持 Ollama/vLLM 的 OpenAI 兼容接口。长流程受 timeout、retry、预算、checkpoint 与 stop 控制，遇到平台风控码即停止。
+面向 BOSS 直聘的 schema 驱动 CLI 与 MCP harness：覆盖职位搜索、福利/HR 活跃度筛选、候选池整理、简历与 AI 求职增强（JD 分析、简历优化、模拟面试）、可恢复采集与招聘者候选人处理。真人走终端向导；Agent 通过 JSON 七键信封、boss schema、MCP（92 个工具）或 Python API 调用同一 workflow。长流程受 timeout、retry、预算、checkpoint 与平台风控 stop 控制；采集需额外安装 crawl extra，AI 模型权重外置、支持本地模型 OpenAI 兼容接口。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- `boss schema` 为能力真源，stdout 仅输出七键 JSON 信封，可导出 openai-tools/anthropic-tools/mcp-tools 工具定义
-- 福利关键词 AND 逻辑真实匹配与 HR 活跃度筛选
-- AI 求职命令（JD 分析、简历润色、模拟面试等）支持本地模型，权重不进入 Python 包
-- 可恢复采集：SQLite 断点、预算约束、安全点停止与隐私脱敏导出
+- schema 驱动：boss schema 为能力真源，可导出 openai-tools/anthropic-tools/mcp-tools 定义
+- MCP server 提供 92 个工具，已发布到官方 MCP Registry
+- 福利筛选按 AND 逻辑真实匹配并支持本地匹配分排序
+- 可恢复采集：SQLite 断点 + 预算约束 + 安全点停止
 
 ## 适用场景
 
-- 求职者在终端完成职位搜索、筛选与投递沟通全流程
-- 让 MCP 宿主中的 Agent 代为执行求职或招聘者侧命令
-- 批量采集职位数据并导出做离线复盘与漏斗统计
-- 用本地模型做 JD 分析与简历优化，数据不出本机
+- 让 Claude 等 MCP 宿主 Agent 代为搜索和筛选 BOSS 直聘职位
+- 求职前做 JD 分析、简历定向优化与模拟面试
+- 批量采集职位数据并导出 CSV/XLSX 做离线对比复盘
+- 招聘者侧自动化候选人搜索与招呼流程
 
 ## 场景标签
 
- · 领域:招聘求职/效率工具
+`AI 助手` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L25: boss-agent-cli 把职位发现、福利筛选、本地简历与 AI、投递沟通、招聘者候选人处理和可恢复采集统一到一个 CLI。真人直接运行 `boss` 进入纯终端向导；Agent 使用 JSON、schema、MCP 或 Py
-> L41: - **AI 求职增强 + 本地模型**：JD 分析、简历润色、定向优化、候选池匹配、模拟面试、沟通指导；本地模型权重外置，支持 Ollama/vLLM OpenAI 兼容接口 —— `ai analyze-jd` `ai loc
-> L28: 它不是通用 Agent 运行时：接入方负责规划与工具选择，本项目负责执行招聘领域的命令和有状态流程。
+> L5: *🤖 BOSS 直聘的 schema-driven CLI + MCP harness —— 真人终端向导 · Agent 能力发现 · 双角色工作流 · 可恢复执行。*
+> L29: 对 Agent 而言，它是一个可发现、可约束、可恢复的招聘 harness：`boss schema` 暴露能力，七键信封统一结果，MCP 与 Python API 复用同一套 workflow，长流程受平台风控边界与预算约束。
+> L30: 它不是通用 Agent 运行时：接入方负责规划与工具选择，本项目负责执行招聘领域的命令和有状态流程。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `f53bc62a9c0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `80ee10c9caf8` · [字段定义](../../DATASET.md)*

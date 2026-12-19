@@ -1,6 +1,6 @@
 # Ai-Eastern/reuse-before-build
 
-⭐ 96 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Ai-Eastern/reuse-before-build) · 个人维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Ai-Eastern/reuse-before-build) · 个人维护 · 中文 README
 
 **约束编程 Agent 先复用既有代码再新建的 Agent Skill**
 

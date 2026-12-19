@@ -1,6 +1,6 @@
 # yeasy/agentic_ai_guide
 
-⭐ 246 · Python · 推送 2026-12-18 · [GitHub](https://github.com/yeasy/agentic_ai_guide) · [官网](https://yeasy.gitbook.io/agentic_ai_guide/) · 个人维护 · 中文 README
+⭐ 247 · Python · 推送 2026-12-18 · [GitHub](https://github.com/yeasy/agentic_ai_guide) · [官网](https://yeasy.gitbook.io/agentic_ai_guide/) · 个人维护 · 中文 README
 
 **面向工程师与决策者的智能体 AI 中文技术书籍（含代码）**
 

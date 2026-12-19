@@ -1,6 +1,6 @@
 # Mingbird/Mingbird-agent
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Mingbird/Mingbird-agent) · 个人维护 · 中文 README
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Mingbird/Mingbird-agent) · 个人维护 · 中文 README
 
 **本地优先的 agent 运行框架：让 2–9B 小模型在普通电脑上完成任务**
 

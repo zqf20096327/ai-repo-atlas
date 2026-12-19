@@ -1,6 +1,6 @@
 # vertz-dev/vertz
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/vertz-dev/vertz) · [官网](https://vertz.dev) · 组织维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/vertz-dev/vertz) · [官网](https://vertz.dev) · 组织维护
 
 **全栈 TypeScript 框架：一份 schema 驱动 ORM、API、UI 与 AI agent**
 

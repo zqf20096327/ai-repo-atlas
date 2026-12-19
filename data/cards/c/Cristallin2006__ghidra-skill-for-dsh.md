@@ -1,6 +1,6 @@
 # Cristallin2006/ghidra-skill-for-dsh
 
-⭐ 13 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Cristallin2006/ghidra-skill-for-dsh) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Cristallin2006/ghidra-skill-for-dsh) · 个人维护 · 中文 README
 
 **为 dsh 提供基于 Ghidra headless 的逆向工程 agent skill 家族**
 

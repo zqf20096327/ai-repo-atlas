@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/Nemotron
 
-⭐ 2,698 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA-NeMo/Nemotron) · [官网](https://docs.nvidia.com/nemotron/latest/index.html) · 组织维护
+⭐ 2,709 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA-NeMo/Nemotron) · [官网](https://docs.nvidia.com/nemotron/latest/index.html) · 组织维护
 
 **NVIDIA Nemotron 模型的训练配方、用例与数据集资源库**
 

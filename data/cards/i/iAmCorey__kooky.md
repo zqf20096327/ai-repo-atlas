@@ -1,6 +1,6 @@
 # iAmCorey/kooky
 
-⭐ 657 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/iAmCorey/kooky) · 个人维护 · 中文 README
+⭐ 658 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/iAmCorey/kooky) · 个人维护 · 中文 README
 
 **macOS 上为运行 AI 编码 agent 设计的极简终端**
 

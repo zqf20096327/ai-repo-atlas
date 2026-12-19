@@ -1,6 +1,6 @@
 # NafiGit/awesome-rl-environments
 
-⭐ 12 · NOASSERTION · 推送 2026-06-23 · [GitHub](https://github.com/NafiGit/awesome-rl-environments) · 个人维护
+⭐ 13 · NOASSERTION · 推送 2026-06-23 · [GitHub](https://github.com/NafiGit/awesome-rl-environments) · 个人维护
 
 **强化学习环境资源清单：从经典控制到 LLM-agent 训练环境**
 

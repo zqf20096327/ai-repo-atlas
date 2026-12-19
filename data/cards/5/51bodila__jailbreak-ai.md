@@ -1,6 +1,6 @@
 # 51bodila/jailbreak-ai
 
-⭐ 351 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/51bodila/jailbreak-ai) · 个人维护
+⭐ 356 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/51bodila/jailbreak-ai) · 个人维护
 
 **一条命令对开源权重模型做定向消融并生成 Ollama 模型**
 

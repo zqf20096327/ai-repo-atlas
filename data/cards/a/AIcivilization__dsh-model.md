@@ -1,6 +1,6 @@
 # AIcivilization/dsh-model
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AIcivilization/dsh-model) · [官网](https://www.npmjs.com/package/dsh-model) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AIcivilization/dsh-model) · [官网](https://www.npmjs.com/package/dsh-model) · 个人维护 · 中文 README
 
 **给个人开发者的本地网关：自动签到聚合各家免费额度并统一中转模型**
 

@@ -1,6 +1,6 @@
 # ntars/ondra
 
-⭐ 11 · Dart · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ntars/ondra) · [官网](https://ai.ntars.cn/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本地运行的 AI 长期陪伴桌面应用，面向孤独人群**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

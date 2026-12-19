@@ -1,6 +1,6 @@
 # PT-Perkasa-Pilar-Utama/ppu-pdf
 
-⭐ 17 · TypeScript · MIT · 推送 2026-08-29 · [GitHub](https://github.com/PT-Perkasa-Pilar-Utama/ppu-pdf) · [官网](https://pt-perkasa-pilar-utama.github.io/ppu-pdf/) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PT-Perkasa-Pilar-Utama/ppu-pdf) · [官网](https://pt-perkasa-pilar-utama.github.io/ppu-pdf/) · 组织维护
 
 **面向开发者的 PDF 文本提取库，支持扫描件 OCR 与画布渲染**
 

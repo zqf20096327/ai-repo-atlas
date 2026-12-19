@@ -1,6 +1,6 @@
 # Qengineering/RPi-Bullseye-DNN-image
 
-⭐ 31 · BSD-3-Clause · 推送 2026-07-23 · [GitHub](https://github.com/Qengineering/RPi-Bullseye-DNN-image) · [官网](https://qengineering.eu/deep-learning-examples-on-raspberry-32-64-os.html) · 个人维护
+⭐ 32 · BSD-3-Clause · 推送 2026-07-23 · [GitHub](https://github.com/Qengineering/RPi-Bullseye-DNN-image) · [官网](https://qengineering.eu/deep-learning-examples-on-raspberry-32-64-os.html) · 个人维护
 
 **预装深度学习框架与示例的树莓派 4 Bullseye 64 位 SD 镜像**
 

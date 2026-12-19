@@ -1,6 +1,6 @@
 # myYangyunfan/dsh_desktop
 
-⭐ 773 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/myYangyunfan/dsh_desktop) · [官网](https://github.com/myYangyunfan/dsh_desktop/releases) · 个人维护 · 中文 README
+⭐ 776 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/myYangyunfan/dsh_desktop) · [官网](https://github.com/myYangyunfan/dsh_desktop/releases) · 个人维护 · 中文 README
 
 **DSH 插件整合桌面客户端：Windows 等平台双击即用**
 

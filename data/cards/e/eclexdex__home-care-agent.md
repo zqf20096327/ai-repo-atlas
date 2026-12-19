@@ -1,6 +1,6 @@
 # eclexdex/home-care-agent
 
-⭐ 32 · YAML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/eclexdex/home-care-agent) · [官网](https://eclexdex.github.io/home-care-agent/) · 个人维护
+⭐ 33 · YAML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/eclexdex/home-care-agent) · [官网](https://eclexdex.github.io/home-care-agent/) · 个人维护
 
 **独居老人的 Home Assistant 本地照护安全包与可选 AI 日报**
 

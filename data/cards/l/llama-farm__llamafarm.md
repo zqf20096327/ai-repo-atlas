@@ -1,6 +1,6 @@
 # llama-farm/llamafarm
 
-⭐ 836 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/llama-farm/llamafarm) · [官网](https://llamafarm.dev) · 组织维护
+⭐ 837 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/llama-farm/llamafarm) · [官网](https://llamafarm.dev) · 组织维护
 
 **本地优先的开源 AI 平台：自建 RAG、训练分类器、异常检测与文档处理**
 

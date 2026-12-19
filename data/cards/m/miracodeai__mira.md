@@ -1,6 +1,6 @@
 # miracodeai/mira
 
-⭐ 473 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/miracodeai/mira) · [官网](https://docs.miracode.ai) · 组织维护
+⭐ 476 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/miracodeai/mira) · [官网](https://docs.miracode.ai) · 组织维护
 
 **自托管 AI 代码审查器：索引式 PR 评审与漏洞扫描**
 

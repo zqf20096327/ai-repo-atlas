@@ -1,6 +1,6 @@
 # bdaly3412/tokenscope
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bdaly3412/tokenscope) · [官网](https://benjaminbaker.dev/work/tokenscope) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/bdaly3412/tokenscope) · [官网](https://benjaminbaker.dev/work/tokenscope) · 个人维护
 
 **本地优先的 AI Agent token 用量剖析器：定位上下文浪费与缓存低效**
 

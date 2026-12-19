@@ -1,6 +1,6 @@
 # Janson20/FMCL
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Janson20/FMCL) · [官网](https://fmcl-web.xn--44qp25ma834f.org/) · 个人维护 · 中文 README
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Janson20/FMCL) · [官网](https://fmcl-web.xn--44qp25ma834f.org/) · 个人维护 · 中文 README
 
 **带 AI Agent 助手与离线语音输入的 Minecraft 启动器**
 

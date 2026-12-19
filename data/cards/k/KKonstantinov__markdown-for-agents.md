@@ -1,6 +1,6 @@
 # KKonstantinov/markdown-for-agents
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KKonstantinov/markdown-for-agents) · [官网](https://markdown-for-agents.vercel.app) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KKonstantinov/markdown-for-agents) · [官网](https://markdown-for-agents.vercel.app) · 个人维护
 
 **面向 AI agent 的 HTML 转 Markdown 库：降低 token 消耗**
 

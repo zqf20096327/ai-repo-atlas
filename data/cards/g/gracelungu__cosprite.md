@@ -1,6 +1,6 @@
 # gracelungu/cosprite
 
-⭐ 133 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
+⭐ 134 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
 
 **与 Claude Code 等 agent CLI 协作制作游戏像素美术的编辑器**
 

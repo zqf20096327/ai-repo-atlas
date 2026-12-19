@@ -1,6 +1,6 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 50 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
+⭐ 51 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
 
 **给编码 Agent 接入 Atlas Cloud 生图/视频/LLM 的技能包**
 

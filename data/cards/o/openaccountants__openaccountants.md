@@ -1,6 +1,6 @@
 # openaccountants/openaccountants
 
-⭐ 567 · HTML · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/openaccountants/openaccountants) · [官网](https://www.openaccountants.com/connect) · 组织维护
+⭐ 568 · HTML · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/openaccountants/openaccountants) · [官网](https://www.openaccountants.com/connect) · 组织维护
 
 **面向 AI 的 190+ 国家/地区税收技能库，数字逐条引证法律来源**
 

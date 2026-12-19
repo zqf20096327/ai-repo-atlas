@@ -1,6 +1,6 @@
 # Promethe-us/awesome-jev
 
-⭐ 144 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Promethe-us/awesome-jev) · [官网](https://promethe-us.github.io/awesome-jev/) · 个人维护 · 中文 README
+⭐ 138 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Promethe-us/awesome-jev) · [官网](https://promethe-us.github.io/awesome-jev/) · 个人维护 · 中文 README
 
 **面向研究者和开发者的 Jev/System One 资源知识地图**
 

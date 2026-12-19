@@ -1,6 +1,6 @@
 # AkashPriyadarshii/jev-curate
 
-⭐ 118 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AkashPriyadarshii/jev-curate) · [官网](https://jev-curate.vercel.app) · 个人维护
+⭐ 118 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AkashPriyadarshii/jev-curate) · [官网](https://jev-curate.vercel.app) · 个人维护
 
 **面向 LLM 训练数据筛选的 Parquet/JSONL 数据集过滤 CLI**
 

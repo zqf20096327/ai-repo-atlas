@@ -1,6 +1,6 @@
 # filippogiruzzi/voice_activity_detection
 
-⭐ 372 · Python · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/filippogiruzzi/voice_activity_detection) · 个人维护
+⭐ 373 · Python · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/filippogiruzzi/voice_activity_detection) · 个人维护
 
 **基于 MFCC+1D-ResNet 的深度学习语音活动检测项目**
 

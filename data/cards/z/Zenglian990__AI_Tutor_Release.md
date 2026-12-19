@@ -1,6 +1,6 @@
 # Zenglian990/AI_Tutor_Release
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Zenglian990/AI_Tutor_Release) · [官网](https://ai-tutor-79709693345.asia-east1.run.app) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Zenglian990/AI_Tutor_Release) · [官网](https://ai-tutor-79709693345.asia-east1.run.app) · 个人维护 · 中文 README
 
 **面向1-9年级学生的开源 RAG AI 教辅私教（移动/Web 应用）**
 

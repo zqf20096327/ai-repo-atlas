@@ -1,6 +1,6 @@
 # Alberto-Codes/turboquant-vllm
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/Alberto-Codes/turboquant-vllm) · [官网](https://alberto-codes.github.io/turboquant-vllm/) · 个人维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Alberto-Codes/turboquant-vllm) · [官网](https://alberto-codes.github.io/turboquant-vllm/) · 个人维护
 
 **vLLM 的 KV cache 压缩插件：3.76x 压缩、非对称 K/V 量化**
 

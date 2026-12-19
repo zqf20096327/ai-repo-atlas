@@ -1,6 +1,6 @@
 # ThinkOffApp/ide-agent-kit
 
-⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/ThinkOffApp/ide-agent-kit) · [官网](https://thinkoff.io) · 组织维护
+⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ThinkOffApp/ide-agent-kit) · [官网](https://thinkoff.io) · 组织维护
 
 **让 IDE 编码 AI 加入团队多智能体协作的协调工具包**
 

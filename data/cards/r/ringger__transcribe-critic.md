@@ -1,6 +1,6 @@
 # ringger/transcribe-critic
 
-⭐ 27 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/ringger/transcribe-critic) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/ringger/transcribe-critic) · 个人维护
 
 **多来源转写合并管线：用 LLM 裁决多个 ASR 结果生成更准转写**
 

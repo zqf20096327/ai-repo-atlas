@@ -1,6 +1,6 @@
 # ellingtonsp/hermit
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ellingtonsp/hermit) · 个人维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ellingtonsp/hermit) · 个人维护
 
 **Hermes Agent 的 iPhone/iPad/Mac 原生客户端**
 

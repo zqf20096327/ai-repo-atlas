@@ -1,6 +1,6 @@
 # joeseesun/allin-podcast-cn
 
-⭐ 23 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/joeseesun/allin-podcast-cn) · [官网](https://allin.qiaomu.ai) · 个人维护 · 中文 README
+⭐ 23 · HTML · MIT · 推送 2026-12-19 · [GitHub](https://github.com/joeseesun/allin-podcast-cn) · [官网](https://allin.qiaomu.ai) · 个人维护 · 中文 README
 
 **All-In 播客中文伴读站：音频视频、英文文稿与 AI 中文精读**
 

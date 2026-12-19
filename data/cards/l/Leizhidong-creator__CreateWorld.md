@@ -1,6 +1,6 @@
 # Leizhidong-creator/CreateWorld
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Leizhidong-creator/CreateWorld) · [官网](https://createworld.games) · 组织维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Leizhidong-creator/CreateWorld) · [官网](https://createworld.games) · 组织维护 · 中文 README
 
 **把一句话/故事制作成可玩 2D 像素剧情游戏的 AI 平台**
 

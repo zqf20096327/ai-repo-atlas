@@ -1,6 +1,6 @@
 # kyu1204/oh-my-harness
 
-⭐ 17 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/kyu1204/oh-my-harness) · [官网](https://www.npmjs.com/package/oh-my-harness) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/kyu1204/oh-my-harness) · [官网](https://www.npmjs.com/package/oh-my-harness) · 个人维护
 
 **从一句自然语言生成 AI 编码 agent 强制护栏的工具**
 

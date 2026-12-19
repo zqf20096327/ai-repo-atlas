@@ -1,6 +1,6 @@
 # intel/agentsysperf
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/intel/agentsysperf) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/intel/agentsysperf) · 组织维护
 
 **面向端到端 Agentic AI 系统栈的可插拔基准测试套件**
 

@@ -1,6 +1,6 @@
 # mikecovlee/qwen3.8-27b-24gb-recipe
 
-⭐ 13 · PowerShell · MIT · 推送 2026-11-12 · [GitHub](https://github.com/mikecovlee/qwen3.8-27b-24gb-recipe) · 个人维护 · 中文 README
+⭐ 13 · PowerShell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mikecovlee/qwen3.8-27b-24gb-recipe) · 个人维护 · 中文 README
 
 **单张 24GB GPU 上本地运行 Qwen3.8-27B 的 llama.cpp 配置方案**
 

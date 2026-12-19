@@ -1,6 +1,6 @@
 # mrliuzhiyu/Wechat-Claude-bot
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-03-29 · [GitHub](https://github.com/mrliuzhiyu/Wechat-Claude-bot) · 个人维护 · 中文 README
+⭐ 18 · Python · GPL-3.0 · 推送 2026-03-29 · [GitHub](https://github.com/mrliuzhiyu/Wechat-Claude-bot) · 个人维护 · 中文 README
 
 **通过微信远程操控本机 Claude Code 的桌面客户端**
 

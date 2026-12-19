@@ -1,6 +1,6 @@
 # realmorrisliu/nsh-ui-sdk
 
-⭐ 26 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/realmorrisliu/nsh-ui-sdk) · [官网](https://realmorrisliu.github.io/nsh-ui-sdk/) · 个人维护
+⭐ 27 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/realmorrisliu/nsh-ui-sdk) · [官网](https://realmorrisliu.github.io/nsh-ui-sdk/) · 个人维护
 
 **Native Shell 应用的 headless UI SDK 与语义 Agent 桥**
 

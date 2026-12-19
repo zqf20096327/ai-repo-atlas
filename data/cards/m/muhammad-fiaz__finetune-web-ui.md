@@ -1,6 +1,6 @@
 # muhammad-fiaz/finetune-web-ui
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-03-03 · [GitHub](https://github.com/muhammad-fiaz/finetune-web-ui) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/muhammad-fiaz/finetune-web-ui) · 个人维护
 
 **面向 LLM 微调训练与部署的 Web 图形界面**
 

@@ -1,6 +1,6 @@
 # HappyHackingSpace/sindoq
 
-⭐ 10 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/HappyHackingSpace/sindoq) · [官网](https://happyhacking.space) · 组织维护
+⭐ 10 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HappyHackingSpace/sindoq) · [官网](https://happyhacking.space) · 组织维护
 
 **给开发者提供的 AI 代码沙箱执行库：一套 API 多后端隔离运行代码**
 

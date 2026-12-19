@@ -1,10 +1,10 @@
 # askimo-ai/askimo
 
-⭐ 657 · Kotlin · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护
+⭐ 659 · Kotlin · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护 · 中文 README
 
-**本地优先的多模型 AI 桌面聊天与工作流客户端**
+**本地优先的多模型 AI 桌面客户端：聊天、RAG、技能与 Agent**
 
-基于 Compose Multiplatform 的桌面 AI 工具：统一接入 OpenAI、Claude、Gemini、Grok、Ollama 及任意 OpenAI 兼容端点；提供本地 RAG（BM25+向量检索）、MCP 工具连接、表单式多步 Plans 工作流、Python/Bash/JS 脚本执行、以及调用 Claude Code/Codex/Antigravity 等 agent CLI 与跨 agent 复用 Skills。数据本地存储于 SQLite，支持离线语音识别与合成。提供 macOS/Windows/Linux 安装包，源码构建需 JDK 25+。
+Compose Multiplatform 构建的桌面应用，聚合多家 LLM 提供商（含 OpenAI 兼容端点与本地 Ollama/LM Studio），提供聊天、本地 RAG（BM25+向量混合检索）、MCP 工具接入、YAML/自然语言定义的多步 Plans 工作流、聊天内脚本执行与跨 agent CLI 的可复用 Skills。数据（RAG 索引、会话、用量统计）全部存于本地 SQLite。面向希望在单应用内使用多模型并保持数据不出本机的桌面用户。macOS/Windows/Linux 提供下载包；源码构建需 JDK 25+。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 多模型接入：内置多家服务商模板并支持任意 OpenAI 兼容端点自定义 base URL
-- 本地 RAG：混合 BM25+向量检索，数据不出本机
-- MCP 工具集成（stdio/HTTP）与 YAML 定义的多步 Plans 工作流
-- 本地 Whisper（whisper.cpp）语音识别与 Piper 语音合成
+- 多提供商接入：内置 OpenAI/Claude/Gemini/Grok/Ollama，兼容任意 OpenAI 端点
+- 本地 RAG（BM25+向量混合检索），数据不出本机
+- 委托 Claude Code/Codex/Antigravity/Copilot CLI 等 agent 并流式展示工具调用
+- 本地离线语音：whisper.cpp 语音输入与 Piper 语音输出
 
 ## 适用场景
 
-- 在一个桌面应用里切换使用多个云端或本地模型聊天
-- 对本地文件夹建索引后用自然语言检索和问答
-- 把目标委托给 Claude Code 等编码 agent 并流式查看执行过程
-- 用表单串联多步 AI 流水线并导出为 PDF/Word
+- 在单一桌面应用中切换使用多家模型聊天
+- 对本地文件夹和网页建立索引并问答（RAG）
+- 用表单编排多步 AI 工作流并导出 PDF/Word
+- 从同一界面调度多个编码 agent CLI 执行任务
 
 ## 场景标签
 
-`RAG` `工作流自动化` `语音识别` `语音合成` · 领域:效率与自动化
+`工作流自动化` `编码 Agent` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: Askimo - AI toolkit for your workflows.
 > L5:  Chat · Search your files and the web · Run scripts · Build multi-step AI workflows · Execute AI agent skills - all 
 > L41: - **One app, every model.** Stop juggling browser tabs. Chat with OpenAI, Claude, Gemini, Grok, a local Ollama mode
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `1e120b906e9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `70e01bb214af` · [字段定义](../../DATASET.md)*

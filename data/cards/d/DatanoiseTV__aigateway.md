@@ -1,6 +1,6 @@
 # DatanoiseTV/aigateway
 
-⭐ 15 · Go · 推送 2026-03-04 · [GitHub](https://github.com/DatanoiseTV/aigateway) · 个人维护
+⭐ 14 · Go · 推送 2026-03-04 · [GitHub](https://github.com/DatanoiseTV/aigateway) · 个人维护
 
 **自托管 LLM API 网关：按客户端独立配置路由多提供商**
 

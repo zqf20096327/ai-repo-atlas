@@ -1,6 +1,6 @@
 # zhengjim/WhisprRT
 
-⭐ 95 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zhengjim/WhisprRT) · 个人维护 · 中文 README
+⭐ 96 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zhengjim/WhisprRT) · 个人维护 · 中文 README
 
 **本地离线实时语音转写与 AI 会议纪要工作台**
 

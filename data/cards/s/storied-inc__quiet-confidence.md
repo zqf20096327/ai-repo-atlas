@@ -1,6 +1,6 @@
 # storied-inc/quiet-confidence
 
-⭐ 27 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/storied-inc/quiet-confidence) · [官网](https://www.storiedinc.com/storied-ai) · 组织维护
+⭐ 29 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/storied-inc/quiet-confidence) · [官网](https://www.storiedinc.com/storied-ai) · 组织维护
 
 **高风险沟通的语气改写系统：在 Claude/ChatGPT 中运行**
 

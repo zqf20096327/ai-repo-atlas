@@ -1,6 +1,6 @@
 # uncbiag/uniGradICON
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/uncbiag/uniGradICON) · 组织维护
+⭐ 248 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/uncbiag/uniGradICON) · 组织维护
 
 **医学影像配准基础模型：跨数据集/模态对齐医学图像**
 

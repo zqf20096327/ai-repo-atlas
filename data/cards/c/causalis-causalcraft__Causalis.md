@@ -1,6 +1,6 @@
 # causalis-causalcraft/Causalis
 
-⭐ 34 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/causalis-causalcraft/Causalis) · [官网](https://causalis.causalcraft.com/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/causalis-causalcraft/Causalis) · [官网](https://causalis.causalcraft.com/) · 个人维护
 
 **面向实验与观察数据的 Python 因果推断库**
 

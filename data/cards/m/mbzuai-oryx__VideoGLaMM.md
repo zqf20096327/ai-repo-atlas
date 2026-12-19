@@ -1,6 +1,6 @@
 # mbzuai-oryx/VideoGLaMM
 
-⭐ 106 · Python · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/VideoGLaMM) · [官网](https://mbzuai-oryx.github.io/VideoGLaMM/) · 组织维护
+⭐ 107 · Python · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/VideoGLaMM) · [官网](https://mbzuai-oryx.github.io/VideoGLaMM/) · 组织维护
 
 **视频像素级视觉定位的大多模态模型（CVPR 2025）**
 

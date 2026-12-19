@@ -1,6 +1,6 @@
 # efficiencyx/JunOS
 
-⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/efficiencyx/JunOS) · [官网](https://junos.andrealab.it) · 个人维护
+⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/efficiencyx/JunOS) · [官网](https://junos.andrealab.it) · 个人维护
 
 **自托管 AI 伴侣应用：让游戏角色 Jun 以 Live2D 与你语音相处**
 

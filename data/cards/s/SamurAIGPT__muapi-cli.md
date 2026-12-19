@@ -1,6 +1,6 @@
 # SamurAIGPT/muapi-cli
 
-⭐ 24 · Python · 推送 2026-12-09 · [GitHub](https://github.com/SamurAIGPT/muapi-cli) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-cli) · 组织维护
+⭐ 25 · Python · 推送 2026-12-09 · [GitHub](https://github.com/SamurAIGPT/muapi-cli) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-cli) · 组织维护
 
 **muapi.ai 官方 CLI：终端生成图像/视频/音频并充当 MCP 服务器**
 

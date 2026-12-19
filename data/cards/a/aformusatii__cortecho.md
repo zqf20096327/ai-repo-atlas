@@ -1,6 +1,6 @@
 # aformusatii/cortecho
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aformusatii/cortecho) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aformusatii/cortecho) · 个人维护
 
 **为已 root 的 Echo Dot 提供 DIY AI 语音助手大脑**
 

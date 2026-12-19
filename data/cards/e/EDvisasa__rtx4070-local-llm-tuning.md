@@ -1,6 +1,6 @@
 # EDvisasa/rtx4070-local-llm-tuning
 
-⭐ 5 · PowerShell · 推送 2026-12-14 · [GitHub](https://github.com/EDvisasa/rtx4070-local-llm-tuning) · 个人维护 · 中文 README
+⭐ 5 · PowerShell · 推送 2026-12-19 · [GitHub](https://github.com/EDvisasa/rtx4070-local-llm-tuning) · 个人维护 · 中文 README
 
 **8GB显存笔记本跑35B本地LLM的调优配置与实测集合**
 

@@ -1,6 +1,6 @@
 # MadScientist-Labs/little-lantern
 
-⭐ 13 · JavaScript · CC0-1.0 · 推送 2026-07-25 · [GitHub](https://github.com/MadScientist-Labs/little-lantern) · 个人维护
+⭐ 12 · JavaScript · CC0-1.0 · 推送 2026-07-25 · [GitHub](https://github.com/MadScientist-Labs/little-lantern) · 个人维护
 
 **本地自托管的 AI 伴侣聊天应用，自带 API key 使用**
 

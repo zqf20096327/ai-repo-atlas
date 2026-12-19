@@ -1,6 +1,6 @@
 # haczen/ai-dialog-manage
 
-⭐ 59 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/haczen/ai-dialog-manage) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/haczen/ai-dialog-manage) · 个人维护 · 中文 README
 
 **统一管理 10 种 AI 编程工具会话的桌面工具**
 

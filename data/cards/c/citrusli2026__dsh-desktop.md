@@ -1,6 +1,6 @@
 # citrusli2026/dsh-desktop
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/citrusli2026/dsh-desktop) · [官网](https://dsh-desktop.com) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/citrusli2026/dsh-desktop) · [官网](https://dsh-desktop.com) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 官方 WebUI 提供开箱即用的 Electron 桌面外壳**
 

@@ -1,6 +1,6 @@
 # shareefmx/Minomeet
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shareefmx/Minomeet) · [官网](https://www.minomeet.in/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shareefmx/Minomeet) · [官网](https://www.minomeet.in/) · 个人维护
 
 **给开会者的本地优先桌面会议助手：录制转写并生成纪要**
 

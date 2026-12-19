@@ -1,6 +1,6 @@
 # Dukotah/hv
 
-⭐ 7 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Dukotah/hv) · 个人维护
+⭐ 8 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Dukotah/hv) · 个人维护
 
 **为 coding agent 用户提供统一终端收件箱与多会话管理**
 

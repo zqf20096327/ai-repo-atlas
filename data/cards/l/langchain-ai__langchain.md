@@ -1,6 +1,6 @@
 # langchain-ai/langchain
 
-⭐ 150,951 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/langchain) · [官网](https://docs.langchain.com/langchain/) · 组织维护
+⭐ 150,948 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/langchain-ai/langchain) · [官网](https://docs.langchain.com/langchain/) · 组织维护
 
 **面向开发者的构建 agent 与 LLM 应用的框架**
 

@@ -1,6 +1,6 @@
 # wanghuayu666/LycheePro
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wanghuayu666/LycheePro) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wanghuayu666/LycheePro) · 个人维护 · 中文 README
 
 **把多个网页版大模型账号聚合到一窗并派单给本地 Agent 的桌面应用**
 

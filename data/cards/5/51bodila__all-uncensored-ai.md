@@ -1,10 +1,10 @@
 # 51bodila/all-uncensored-ai
 
-⭐ 7,899 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
+⭐ 8,118 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
 
-**一条命令为本地设备挑选并配置 Ollama 无审查模型**
+**一条命令为本机选型、安装并调优 Ollama 本地模型**
 
-一个 Python CLI 工具（uai）：读取设备的 GPU、VRAM、内存与磁盘空间，从排行榜（UGI/NatInt 分数）中挑选适配的无审查或原版模型，安装 Ollama 与模型并生成按可用内存调整上下文长度（8K–64K）的 my-ai 实例。附带模型对比、拒绝率测试（20 题）、硬件适配检查、手机端模型选择指引（PocketPal AI）及与编程 agent 的桥接命令。安装后可离线使用；Windows/macOS/Linux/手机均支持，手机与 Mac/Linux 平台尚无实测数据。
+一个 Python CLI 工具（uai），读取 GPU、RAM、磁盘与 VRAM，从数百个带排名的模型（含去审查版本与原版）中挑选适配本机的模型，自动安装 Ollama 与模型、按可用内存设置 8K–64K 上下文并测速。提供 uai test（20 个常被拒答的问题）、uai compare、uai code（通过 ollama launch 接入 Claude Code/Codex/OpenCode）、手机端 PocketPal AI 指引与 GrokBot 桥接。MIT 许可，设置完成后离线运行；Mac、Linux 与手机端速度尚未实测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 读取硬件后自动挑选并安装适配的模型，按内存调整上下文 8K–64K
-- uai test 用 20 个常见拒绝问题测试模型，uai compare 并排对比两个模型
-- 从 GGUF 头读取聊天内存需求，按 Q4_K_M→Q2_K 顺序尝试量化
-- 提供 --profile 模拟硬件、--json 机器可读输出等脚本化能力
+- 按硬件预算自动选型并给出 uncensored 与原版模型对比及 UGI/NatInt 评分
+- 安装 Ollama 与模型，按可用内存构建 8K–64K 上下文的 my-ai
+- uai test 用 20 个问题检验模型拒答情况，uai compare 并排对比两个模型
+- 支持 --json/--profile 等机器可读与硬件模拟参数，手机端提供 PocketPal AI 步骤
 
 ## 适用场景
 
-- 在自己的电脑上离线运行不拒答的本地模型
-- 不确定自己的显卡/内存能跑哪个模型时自动挑选
-- 对比无审查版与原版模型在同一硬件上的表现
-- 在手机上按 RAM 找到可运行模型文件与安装步骤
+- 在自己的电脑或手机上搭建离线、私有的本地 LLM
+- 根据显存和内存找到能跑得动的模型与量化版本
+- 把本地模型接入 Claude Code、Codex 等编码代理使用
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: Cloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local u
 > L68: 3. It installs Ollama and the model, tunes it, tests the speed, and you chat in the terminal (`ollama run my-ai`) o
+> L94: |`uai code [claude\|codex\|opencode]`|Runs Claude Code, Codex or OpenCode on your local model through `ollama launc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d7815098d994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `40e3ce2996a1` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # modelplan/modelplan
 
-⭐ 41 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 个人维护 · 中文 README
+⭐ 41 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 个人维护 · 中文 README
 
 **帮 AI 编码订阅者查看各模型配额、重置时间并选择模型与推理档位**
 

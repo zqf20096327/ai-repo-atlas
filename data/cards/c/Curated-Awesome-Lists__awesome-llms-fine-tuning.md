@@ -1,6 +1,6 @@
 # Curated-Awesome-Lists/awesome-llms-fine-tuning
 
-⭐ 532 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-llms-fine-tuning) · 组织维护
+⭐ 533 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-llms-fine-tuning) · 组织维护
 
 **LLM 微调资源策展清单：教程、论文、工具与课程汇编**
 

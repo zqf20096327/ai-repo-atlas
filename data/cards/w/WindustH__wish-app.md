@@ -1,6 +1,6 @@
 # WindustH/wish-app
 
-⭐ 18 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/WindustH/wish-app) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/WindustH/wish-app) · 个人维护 · 中文 README
 
 **单二进制 AI agent harness，附手机/桌面通用 Web 界面**
 

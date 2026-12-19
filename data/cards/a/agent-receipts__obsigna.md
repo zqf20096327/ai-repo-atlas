@@ -1,6 +1,6 @@
 # agent-receipts/obsigna
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/agent-receipts/obsigna) · [官网](https://agentreceipts.ai) · 组织维护
+⭐ 23 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/agent-receipts/obsigna) · [官网](https://agentreceipts.ai) · 组织维护
 
 **AI agent 操作的密码学签名审计协议与工具集**
 

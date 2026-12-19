@@ -1,6 +1,6 @@
 # SourceWeft/SourceWeft
 
-⭐ 754 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/SourceWeft/SourceWeft) · [官网](https://SourceWeft.com/) · 组织维护 · 中文 README
+⭐ 760 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/SourceWeft/SourceWeft) · [官网](https://SourceWeft.com/) · 组织维护 · 中文 README
 
 **自托管的开源 ChatGPT/NotebookLM 替代：AI 工作站**
 

@@ -1,6 +1,6 @@
 # olivaresai/olivares
 
-⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
+⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
 
 **企业 AI 工具的自托管治理平台：会话、权限、成本与审计一体化**
 

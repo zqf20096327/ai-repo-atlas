@@ -1,6 +1,6 @@
 # bigsk1/voice-chat-ai
 
-⭐ 475 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bigsk1/voice-chat-ai) · 个人维护
+⭐ 476 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bigsk1/voice-chat-ai) · 个人维护
 
 **本地/云端语音对话应用：与多种 AI 角色实时语音交流**
 

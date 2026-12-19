@@ -1,6 +1,6 @@
 # Majjcom/BiliDownloader
 
-⭐ 975 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Majjcom/BiliDownloader) · 个人维护 · 中文 README
+⭐ 977 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Majjcom/BiliDownloader) · 个人维护 · 中文 README
 
 **给 B 站用户的视频下载 GUI 工具**
 

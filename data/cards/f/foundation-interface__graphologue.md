@@ -1,6 +1,6 @@
 # foundation-interface/graphologue
 
-⭐ 367 · TypeScript · MIT · 推送 2026-03-06 · [GitHub](https://github.com/foundation-interface/graphologue) · [官网](https://graphologue.app) · 组织维护
+⭐ 368 · TypeScript · MIT · 推送 2026-03-06 · [GitHub](https://github.com/foundation-interface/graphologue) · [官网](https://graphologue.app) · 组织维护
 
 **把 LLM 回答实时转为可交互节点连线图的界面系统（UIST 2023）**
 

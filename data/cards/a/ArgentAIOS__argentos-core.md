@@ -1,6 +1,6 @@
 # ArgentAIOS/argentos-core
 
-⭐ 131 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ArgentAIOS/argentos-core) · [官网](https://argentos.ai) · 组织维护
+⭐ 132 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ArgentAIOS/argentos-core) · [官网](https://argentos.ai) · 组织维护
 
 **自托管的个人 AI 操作系统：记忆、多渠道与自主代理**
 

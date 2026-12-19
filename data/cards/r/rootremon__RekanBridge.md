@@ -1,6 +1,6 @@
 # rootremon/RekanBridge
 
-⭐ 6 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rootremon/RekanBridge) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rootremon/RekanBridge) · 个人维护 · 中文 README
 
 **让 AI agent 通过无障碍服务操控你自己的 Android 手机**
 

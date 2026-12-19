@@ -1,6 +1,6 @@
 # calderbuild/MeetSpot
 
-⭐ 542 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/MeetSpot) · [官网](https://meetspot-irq2.onrender.com/) · 个人维护 · 中文 README
+⭐ 541 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/MeetSpot) · [官网](https://meetspot-irq2.onrender.com/) · 个人维护 · 中文 README
 
 **为多人聚会计算公平会面点并推荐场所的 AI Agent**
 

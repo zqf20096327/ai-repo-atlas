@@ -1,6 +1,6 @@
 # GLips/Figma-Context-MCP
 
-⭐ 16,458 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GLips/Figma-Context-MCP) · [官网](https://www.framelink.ai/) · 组织维护
+⭐ 16,461 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GLips/Figma-Context-MCP) · [官网](https://www.framelink.ai/) · 组织维护
 
 **给 AI 编码代理提供 Figma 布局信息的 MCP 服务器**
 

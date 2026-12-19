@@ -1,6 +1,6 @@
 # affifuddin-hazam/ghost-infer
 
-⭐ 278 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/affifuddin-hazam/ghost-infer) · 个人维护 · 中文 README
+⭐ 277 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/affifuddin-hazam/ghost-infer) · 个人维护 · 中文 README
 
 **面向消费级 NVIDIA GPU 的本地 LLM 推理运行时与桌面端**
 

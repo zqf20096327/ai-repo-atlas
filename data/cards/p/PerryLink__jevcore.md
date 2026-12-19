@@ -1,6 +1,6 @@
 # PerryLink/jevcore
 
-⭐ 98 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护 · 中文 README
+⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护 · 中文 README
 
 **为 DSH 与 MCP 宿主提供类型化判断服务的插件库**
 

@@ -1,6 +1,6 @@
 # vladmandic/sdnext
 
-⭐ 7,400 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
+⭐ 7,402 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
 
 **多后端扩散模型的图像视频生成 WebUI**
 

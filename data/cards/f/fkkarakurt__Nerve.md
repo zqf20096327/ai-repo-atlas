@@ -1,6 +1,6 @@
 # fkkarakurt/Nerve
 
-⭐ 57 · C · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/fkkarakurt/Nerve) · [官网](https://fkkarakurt.github.io/Nerve/) · 个人维护
+⭐ 58 · C · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/fkkarakurt/Nerve) · [官网](https://fkkarakurt.github.io/Nerve/) · 个人维护
 
 **零依赖单头文件的 C 语言机器学习库：符号回归、Transformer 推理与嵌入**
 

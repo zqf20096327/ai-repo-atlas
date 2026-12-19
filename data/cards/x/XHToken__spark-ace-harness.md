@@ -1,6 +1,6 @@
 # XHToken/spark-ace-harness
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 组织维护 · 中文 README
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 组织维护 · 中文 README
 
 **让 1.7B 本地模型在笔记本上运行办公 agent 的 harness**
 

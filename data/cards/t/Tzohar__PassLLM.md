@@ -1,6 +1,6 @@
 # Tzohar/PassLLM
 
-⭐ 166 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护
+⭐ 168 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护
 
 **面向安全测试者的定向密码猜测 LLM 工具（PassLLM 复现）**
 

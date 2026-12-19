@@ -1,6 +1,6 @@
 # WagnerAgent/awesome-mcp-servers-devops
 
-⭐ 102 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/WagnerAgent/awesome-mcp-servers-devops) · [官网](https://trywagner.dev) · 组织维护
+⭐ 103 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/WagnerAgent/awesome-mcp-servers-devops) · [官网](https://trywagner.dev) · 组织维护
 
 **面向 DevOps 工作流的 MCP 服务器策展清单**
 

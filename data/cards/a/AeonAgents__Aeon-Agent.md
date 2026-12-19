@@ -1,6 +1,6 @@
 # AeonAgents/Aeon-Agent
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/AeonAgents/Aeon-Agent) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/AeonAgents/Aeon-Agent) · 个人维护 · 中文 README
 
 **开源个人 AI agent：任务持久化、数据自有、结果可验证**
 

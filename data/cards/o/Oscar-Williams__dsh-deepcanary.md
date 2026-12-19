@@ -1,6 +1,6 @@
 # Oscar-Williams/dsh-deepcanary
 
-⭐ 161 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Oscar-Williams/dsh-deepcanary) · [官网](https://www.npmjs.com/package/dsh-deepcanary) · 个人维护 · 中文 README
+⭐ 153 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Oscar-Williams/dsh-deepcanary) · [官网](https://www.npmjs.com/package/dsh-deepcanary) · 个人维护 · 中文 README
 
 **DeepSeek Harness 任务提醒插件：待办收件箱+本地/离席通知**
 

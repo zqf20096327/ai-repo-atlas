@@ -1,6 +1,6 @@
 # cmer81/open-meteo-mcp
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cmer81/open-meteo-mcp) · [官网](https://www.npmjs.com/package/open-meteo-mcp-server) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cmer81/open-meteo-mcp) · [官网](https://www.npmjs.com/package/open-meteo-mcp-server) · 个人维护
 
 **为 LLM 提供天气数据的 MCP 服务器（17 个工具）**
 

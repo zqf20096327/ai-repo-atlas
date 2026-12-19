@@ -1,6 +1,6 @@
 # 441777523/gemini-local-master-hub
 
-⭐ 150 · JavaScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://wool.softsky.site/?sort=new) · 个人维护 · 中文 README
+⭐ 163 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://wool.softsky.site/?sort=new) · 个人维护 · 中文 README
 
 **让 Gemini 等云端 AI 通过 MCP 安全操控本地电脑的工具服务**
 

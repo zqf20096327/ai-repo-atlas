@@ -1,35 +1,35 @@
 # Shpigford/nurb
 
-⭐ 724 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
+⭐ 724 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
 
-**对话式 AI CAD 应用：用自然语言生成可打印 3D 零件**
+**3D 打印用户的对话式 CAD 工具：AI 按描述建模并出可打印文件**
 
-nurb 是面向 3D 打印的对话式 CAD 桌面应用：用户用自然语言描述零件，接入的 AI agent 编写 Python 函数生成 B-rep 实体模型（基于 OCCT 内核），本地实时查看器展示每次修改。内置 15 条可打印性规则检查悬垂、薄壁等，输出嵌入打印参数的 3MF，也可导出 STL/STEP/GLB。提供 Mac/Windows/Linux 安装包及 iOS/Android 伴侣应用；几何建模本地运行无需账户，AI 部分运行在云端订阅上。
+桌面应用：用户用自然语言描述零件，接入的 AI agent（如 Claude Code、Codex、Cursor、Grok，运行在用户自己的订阅上）编写 Python 函数生成 B-rep 实体模型，实时显示于 3D 视图。内置 15 条可打印性规则检查（悬垂、薄壁、浮动岛等）、尺寸滑块、装配与碰撞检测、多色 3MF 导出、打印时间与耗材估算、27 种打印机配置文件。建模与导出全部本地运行，无需账号；设计过程需联网调用云端 AI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 接入用户已有的 AI agent（Claude Code、Codex、Cursor、Grok 等），用自己的订阅
-- 15 条可打印性规则作用于精确实体，发现定位到具体面
-- 基于 OCCT 的真实 B-rep 建模，支持 STEP 导出
-- 长时打印前自动生成小尺寸配合测试件并记录结果
+- AI 编写 Python 零件函数，OCCT 内核生成真实 B-rep 实体
+- 15 条可打印性规则对精确实体运行，结果定位到具体面
+- 3MF 导出内嵌打印设置，可直接发送到 Bambu Studio/OrcaSlicer/PrusaSlicer
+- 支持装配、多色分区、配件试印测试与版本历史
 
 ## 适用场景
 
-- 用自然语言生成适配家里设备的连接件、支架等打印零件
-- 通过滑杆和点选标注手动微调 AI 生成的零件尺寸
-- 管理多零件装配项目并自动排版到打印床导出 3MF
+- 描述一个适配件（如吸尘器软管接到台锯集尘口）并直接打印
+- 长打印前先打印小测试件验证配合尺寸
+- 为多零件装配合成打印板并排布多份副本
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ nurb 是面向 3D 打印的对话式 CAD 桌面应用：用户用自然语言描
 
 > L5: nurb turns the AI you already pay for into a CAD partner for 3D printing. You describe the part in plain words, the 
 > L31: The chat inside the app runs the agent you already have: Claude Code, Codex, Antigravity, Cursor or Grok, on your o
-> L69: **Real CAD underneath.** Parts are true B-rep solids on the OCCT kernel, the same math as commercial CAD, not meshe
+> L71: **Real CAD underneath.** Parts are true B-rep solids on the OCCT kernel, the same math as commercial CAD, not meshe
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dfa39d6798d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `178adc10f299` · [字段定义](../../DATASET.md)*

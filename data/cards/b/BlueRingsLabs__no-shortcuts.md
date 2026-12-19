@@ -1,6 +1,6 @@
 # BlueRingsLabs/no-shortcuts
 
-⭐ 181 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/BlueRingsLabs/no-shortcuts) · 个人维护
+⭐ 182 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/BlueRingsLabs/no-shortcuts) · 个人维护
 
 **面向工程师的免费系统化 AI/ML/DL 课程：173 课、166 可运行实验**
 

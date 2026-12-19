@@ -1,6 +1,6 @@
 # 0xWhiteMage/tameru-compaction-system
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/0xWhiteMage/tameru-compaction-system) · [官网](https://github.com/0xWhiteMage/hermes-tameru-plugin) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/0xWhiteMage/tameru-compaction-system) · [官网](https://github.com/0xWhiteMage/hermes-tameru-plugin) · 个人维护
 
 **为长时运行 AI agent 压缩工具输出上下文的 Python 引擎**
 

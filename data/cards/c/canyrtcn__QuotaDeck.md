@@ -1,6 +1,6 @@
 # canyrtcn/QuotaDeck
 
-⭐ 3 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/canyrtcn/QuotaDeck) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/canyrtcn/QuotaDeck) · 个人维护
 
 **跨平台桌面应用：统一监控 14 个 AI 平台的订阅与 API 配额**
 

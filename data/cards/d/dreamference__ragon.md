@@ -1,6 +1,6 @@
 # dreamference/ragon
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
 
 **在自有硬件上完全本地运行的编码代理，兼容 Claude/OpenAI**
 

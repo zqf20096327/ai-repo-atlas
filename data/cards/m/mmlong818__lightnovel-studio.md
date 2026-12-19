@@ -1,6 +1,6 @@
 # mmlong818/lightnovel-studio
 
-⭐ 51 · TypeScript · GPL-3.0 · 推送 2026-06-08 · [GitHub](https://github.com/mmlong818/lightnovel-studio) · 个人维护 · 中文 README
+⭐ 52 · TypeScript · GPL-3.0 · 推送 2026-06-08 · [GitHub](https://github.com/mmlong818/lightnovel-studio) · 个人维护 · 中文 README
 
 **纯前端中日双语 AI 轻小说生成器，一句话生成全稿**
 

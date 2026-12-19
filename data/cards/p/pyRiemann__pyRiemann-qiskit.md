@@ -1,6 +1,6 @@
 # pyRiemann/pyRiemann-qiskit
 
-⭐ 30 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/pyRiemann/pyRiemann-qiskit) · [官网](https://pyriemann-qiskit.readthedocs.io/) · 组织维护
+⭐ 30 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/pyRiemann/pyRiemann-qiskit) · [官网](https://pyriemann-qiskit.readthedocs.io/) · 组织维护
 
 **面向 BCI/EEG 的量子机器学习分类库（基于 Qiskit 与 pyRiemann）**
 

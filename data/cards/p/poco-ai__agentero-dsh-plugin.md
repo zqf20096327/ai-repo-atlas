@@ -1,6 +1,6 @@
 # poco-ai/agentero-dsh-plugin
 
-⭐ 302 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/poco-ai/agentero-dsh-plugin) · [官网](https://agentero.app) · 组织维护 · 中文 README
+⭐ 303 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/poco-ai/agentero-dsh-plugin) · [官网](https://agentero.app) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 加科研文献库、PDF 阅读与笔记的插件**
 

@@ -1,6 +1,6 @@
 # mishka-group/mishka_cms
 
-⭐ 40 · Elixir · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mishka-group/mishka_cms) · [官网](https://mishka.tools/cms) · 组织维护
+⭐ 41 · Elixir · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mishka-group/mishka_cms) · [官网](https://mishka.tools/cms) · 组织维护
 
 **多租户实时 CMS：一次安装运行多站点，带可视化建页**
 

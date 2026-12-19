@@ -1,6 +1,6 @@
 # TirendazAcademy/Awesome-Data-Science-Resources
 
-⭐ 121 · 推送 2026-11-14 · [GitHub](https://github.com/TirendazAcademy/Awesome-Data-Science-Resources) · 个人维护
+⭐ 121 · 推送 2026-12-19 · [GitHub](https://github.com/TirendazAcademy/Awesome-Data-Science-Resources) · 个人维护
 
 **数据科学与机器学习学习资源清单（书籍/课程/项目）**
 

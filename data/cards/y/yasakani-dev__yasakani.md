@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护
+⭐ 213 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护
 
 **在 Windows/Linux 单卡上本地运行 Qwen3.8 等大模型的推理引擎**
 

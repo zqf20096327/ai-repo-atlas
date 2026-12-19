@@ -1,6 +1,6 @@
 # jkudish/librarium
 
-⭐ 137 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/jkudish/librarium) · [官网](https://librarium.si) · 个人维护
+⭐ 137 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jkudish/librarium) · [官网](https://librarium.si) · 个人维护
 
 **把一个研究问题发给多个搜索与 AI 源并保存答案、引用与成本的工具**
 

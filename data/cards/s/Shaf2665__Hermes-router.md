@@ -1,6 +1,6 @@
 # Shaf2665/Hermes-router
 
-⭐ 122 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Shaf2665/Hermes-router) · [官网](https://hermes-router.vercel.app) · 个人维护
+⭐ 123 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Shaf2665/Hermes-router) · [官网](https://hermes-router.vercel.app) · 个人维护
 
 **面向开发者的多提供商 LLM 路由代理：故障转移与免费额度拼接**
 

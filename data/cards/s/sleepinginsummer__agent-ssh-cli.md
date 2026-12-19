@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-ssh-cli
 
-⭐ 91 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
+⭐ 90 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 SSH 命令行工具：远程执行与文件传输**
 

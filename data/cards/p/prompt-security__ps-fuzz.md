@@ -1,6 +1,6 @@
 # prompt-security/ps-fuzz
 
-⭐ 723 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/prompt-security/ps-fuzz) · [官网](https://www.prompt.security/fuzzer) · 组织维护
+⭐ 724 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/prompt-security/ps-fuzz) · [官网](https://www.prompt.security/fuzzer) · 组织维护
 
 **测试与加固 GenAI 应用系统提示词安全的开源模糊测试工具**
 

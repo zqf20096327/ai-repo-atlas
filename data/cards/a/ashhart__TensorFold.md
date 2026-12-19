@@ -1,10 +1,10 @@
 # ashhart/TensorFold
 
-⭐ 2,782 · Zig · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,794 · Zig · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
-**本地 LLM 推理引擎：为编码 Agent 提供本地模型服务**
+**Zig 单二进制 LLM 本地推理服务：Mac/NVIDIA/AMD GPU 运行模型并接入编码 Agent**
 
-以 Zig 二进制形式在 Apple Silicon、NVIDIA 与 AMD GPU 上提供语言模型推理服务：读取 checkpoint、对请求分词并直接运行 Metal/CUDA/HIP 内核，服务端无需 Python 或 MLX。支持终端聊天、OpenAI/Anthropic 兼容 API 端点与 MCP 工具；`tensorfold setup` 可自动接线 Claude Code、Codex、Cursor、OpenCode、Continue 五种编码 Agent，并保留既有配置、原子写入。安装提供 Homebrew、curl 校验发布包（v1.4.5）及源码构建选项。
+以 Zig 编译的单一二进制提供本地语言模型服务：读取 checkpoint、对请求分词，直接运行 Metal/CUDA/HIP kernel，无需 Python 或 MLX。支持持久化本地服务、终端聊天，提供 OpenAI 与 Anthropic 兼容 API 端点及 MCP 工具；`tensorfold setup` 可将本地端点与 MCP 写入五个主流编码 Agent 的配置，支持原子写入与回滚。模型权重有独立许可；Linux NVIDIA 需 glibc 2.28+ 与驱动 R580+（CUDA 13.0）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Zig 单二进制运行 Metal/CUDA/HIP 内核，无需 Python 或 MLX 环境
-- 提供 OpenAI 与 Anthropic 兼容 API 端点（/v1/chat/completions、/v1/messages 等）
-- 一键接线五种编码 Agent 并配置 MCP 工具（inspect 硬件、拉取模型、启停服务）
-- Living Weights（实验性）：在运行中的模型权重中教授新事实
+- 单二进制服务模型，无需 Python/MLX 环境
+- 兼容 OpenAI 与 Anthropic API 端点（/v1/chat/completions、/v1/messages 等）
+- 内置 MCP 工具：检查硬件、拉取模型、启停本地服务
+- 一条命令为五个编码 Agent 配置本地端点与 MCP
 
 ## 适用场景
 
-- 为 Claude Code/Cursor 等编码 Agent 接入本地模型服务
-- 在 Apple Silicon 上离线运行聊天模型并通过终端对话
-- 统一管理本地模型的下载、启动与停止
+- 在 Apple Silicon/NVIDIA/AMD GPU 上本地运行并服务语言模型
+- 让 Claude Code/Codex/Cursor 等编码 Agent 指向本地模型端点
+- 终端内直接与本地模型流式对话
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `81a4e72be18b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb03166ee46e` · [字段定义](../../DATASET.md)*

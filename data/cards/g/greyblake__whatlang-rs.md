@@ -1,6 +1,6 @@
 # greyblake/whatlang-rs
 
-⭐ 1,091 · Rust · MIT · 推送 2025-12-24 · [GitHub](https://github.com/greyblake/whatlang-rs) · [官网](https://whatlang.org/) · 个人维护
+⭐ 1,092 · Rust · MIT · 推送 2025-12-24 · [GitHub](https://github.com/greyblake/whatlang-rs) · [官网](https://whatlang.org/) · 个人维护
 
 **Rust 自然语言检测库：识别文本的语言与书写系统**
 

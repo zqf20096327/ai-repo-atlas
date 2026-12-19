@@ -1,6 +1,6 @@
 # vailsen/paperless-brain
 
-⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vailsen/paperless-brain) · [官网](https://github.com/vailsen/paperless-brain#quick-start-docker) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/vailsen/paperless-brain) · [官网](https://github.com/vailsen/paperless-brain#quick-start-docker) · 个人维护
 
 **给 Paperless-ngx 用户让文档档案可对话的本地优先 AI 应用**
 

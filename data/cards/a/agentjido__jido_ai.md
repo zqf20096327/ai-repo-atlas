@@ -1,6 +1,6 @@
 # agentjido/jido_ai
 
-⭐ 211 · Elixir · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/agentjido/jido_ai) · [官网](https://jido.run/ecosystem/jido_ai) · 组织维护
+⭐ 211 · Elixir · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/agentjido/jido_ai) · [官网](https://jido.run/ecosystem/jido_ai) · 组织维护
 
 **Elixir agent 的 AI 集成层：LLM 编排与推理策略**
 

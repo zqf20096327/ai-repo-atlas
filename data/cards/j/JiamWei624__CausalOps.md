@@ -1,6 +1,6 @@
 # JiamWei624/CausalOps
 
-⭐ 93 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JiamWei624/CausalOps) · 个人维护 · 中文 README
+⭐ 91 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JiamWei624/CausalOps) · 个人维护 · 中文 README
 
 **面向因果分析与可复现研究的本地 AI 工作台**
 

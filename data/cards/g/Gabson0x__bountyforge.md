@@ -1,6 +1,6 @@
 # Gabson0x/bountyforge
 
-⭐ 472 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Gabson0x/bountyforge) · [官网](https://bountyforge.xyz) · 个人维护
+⭐ 476 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Gabson0x/bountyforge) · [官网](https://bountyforge.xyz) · 个人维护
 
 **Claude Code 漏洞赏金技能：8 个并行安全代理审计并出报告**
 

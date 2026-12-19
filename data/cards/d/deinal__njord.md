@@ -1,6 +1,6 @@
 # deinal/njord
 
-⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/deinal/njord) · [官网](https://arxiv.org/abs/2605.15470) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/deinal/njord) · [官网](https://arxiv.org/abs/2605.15470) · 个人维护
 
 **面向集合海洋预报的概率图神经网络模型实现**
 

@@ -1,6 +1,6 @@
 # kiyeonjeon21/noetaxis
 
-⭐ 27 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kiyeonjeon21/noetaxis) · [官网](https://noetaxis.dev) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kiyeonjeon21/noetaxis) · [官网](https://noetaxis.dev) · 个人维护
 
 **面向人与 agent 的本地数据工作区：沉淀可验证的数据理解**
 

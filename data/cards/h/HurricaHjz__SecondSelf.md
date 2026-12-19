@@ -1,6 +1,6 @@
 # HurricaHjz/SecondSelf
 
-⭐ 152 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HurricaHjz/SecondSelf) · [官网](https://hurricahjz.github.io/) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HurricaHjz/SecondSelf) · [官网](https://hurricahjz.github.io/) · 个人维护
 
 **为 AI 编码 agent 构建个人知识库与多 agent 协作框架**
 

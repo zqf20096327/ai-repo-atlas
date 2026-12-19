@@ -1,6 +1,6 @@
 # liiiiiiiiil/coding-agent-from-scratch
 
-⭐ 103 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/liiiiiiiiil/coding-agent-from-scratch) · 个人维护 · 中文 README
+⭐ 98 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/liiiiiiiiil/coding-agent-from-scratch) · 个人维护 · 中文 README
 
 **教程仓库：教开发者用纯 Python 从零搭建编程 Agent**
 

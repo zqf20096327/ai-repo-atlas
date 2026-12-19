@@ -1,6 +1,6 @@
 # gravion-ux/gravion-hunter
 
-⭐ 6 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/gravion-ux/gravion-hunter) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gravion-ux/gravion-hunter) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向授权赏金猎人的自主漏洞挖掘 agent 框架**
 

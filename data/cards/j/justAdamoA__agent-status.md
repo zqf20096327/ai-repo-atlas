@@ -1,6 +1,6 @@
 # justAdamoA/agent-status
 
-⭐ 4 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/justAdamoA/agent-status) · [官网](macos,swift,swiftui,ai-agents,codex,claude-code,menubar,developer-tools) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/justAdamoA/agent-status) · [官网](macos,swift,swiftui,ai-agents,codex,claude-code,menubar,developer-tools) · 个人维护
 
 **悬浮于 macOS 桌面的 4 色状态灯，显示 AI 编码代理运行状态**
 

@@ -1,6 +1,6 @@
 # oxmumu3/dot-memory
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/oxmumu3/dot-memory) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-memory) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/oxmumu3/dot-memory) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-memory) · 个人维护 · 中文 README
 
 **为多本机 AI Agent 提供跨端共享本地记忆总线的插件**
 

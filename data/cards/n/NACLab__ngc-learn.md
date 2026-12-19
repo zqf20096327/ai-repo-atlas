@@ -1,6 +1,6 @@
 # NACLab/ngc-learn
 
-⭐ 217 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/NACLab/ngc-learn) · [官网](https://ngc-learn.readthedocs.io/en/latest/#) · 组织维护
+⭐ 217 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/NACLab/ngc-learn) · [官网](https://ngc-learn.readthedocs.io/en/latest/#) · 组织维护
 
 **面向计算神经科学与NeuroAI研究的生物可塑性神经网络仿真库**
 

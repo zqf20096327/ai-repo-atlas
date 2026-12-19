@@ -1,6 +1,6 @@
 # PatrikFehrenbach/h1-brain
 
-⭐ 366 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PatrikFehrenbach/h1-brain) · 个人维护
+⭐ 368 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PatrikFehrenbach/h1-brain) · 个人维护
 
 **把 AI 助手接入 HackerOne 的 MCP 服务器，辅助漏洞赏金狩猎**
 

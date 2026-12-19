@@ -1,6 +1,6 @@
 # instructa/browser-echo
 
-⭐ 321 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/instructa/browser-echo) · 个人维护
+⭐ 322 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/instructa/browser-echo) · 个人维护
 
 **把浏览器控制台日志流式传到终端，供 AI 编码助手读取**
 

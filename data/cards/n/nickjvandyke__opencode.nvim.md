@@ -1,6 +1,6 @@
 # nickjvandyke/opencode.nvim
 
-⭐ 3,944 · Lua · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nickjvandyke/opencode.nvim) · 个人维护
+⭐ 3,945 · Lua · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nickjvandyke/opencode.nvim) · 个人维护
 
 **在 Neovim 中接入 OpenCode AI 编程助手的插件**
 

@@ -1,6 +1,6 @@
 # Clod/harnessed-llmwiki
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · [官网](https://youtu.be/8OdnzZdUU-U) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · [官网](https://youtu.be/8OdnzZdUU-U) · 个人维护
 
 **本地运行的 LLM Wiki 实现，兼作 RAG 护栏与验证试验台**
 

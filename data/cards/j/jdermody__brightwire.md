@@ -1,6 +1,6 @@
 # jdermody/brightwire
 
-⭐ 129 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jdermody/brightwire) · [官网](https://github.com/jdermody/brightwire/wiki) · 个人维护
+⭐ 129 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jdermody/brightwire) · [官网](https://github.com/jdermody/brightwire/wiki) · 个人维护
 
 **.NET 机器学习库：神经网络/贝叶斯/聚类等多算法，可选 CUDA/MKL 加速**
 

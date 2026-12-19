@@ -1,10 +1,10 @@
 # NVIDIA/aerial-cuda-accelerated-ran
 
-⭐ 832 · C++ · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
+⭐ 844 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
 
-**面向 NVIDIA GPU 的 5G/6G 基站软件 SDK，构建 O-RAN 合规 gNB**
+**面向开发者的 GPU 加速 5G/6G gNB 软件开发套件**
 
-NVIDIA Aerial CUDA-Accelerated RAN 是用于构建商用级、符合 3GPP 与 O-RAN 规范的 5G/6G gNB 软件的 SDK，属 NVIDIA AI Aerial 产品组合的组成部分。包含 CUDA 物理层处理（LDPC/Polar 编码、MIMO、信道估计）、GPU 加速 MAC 调度器、供 AI/ML 研究使用的 Python 绑定 pyAerial、基于 MATLAB 的 5G 参考模型，以及预构建 Docker 容器的开发部署环境。面向无线通信开发与研究人员，运行依赖 NVIDIA 加速计算平台与 CUDA。仓库以 Apache 2.0 许可，当前不接受社区贡献。
+NVIDIA AI Aerial 组合中的开源 SDK，用于在 NVIDIA 加速计算平台上构建符合 3GPP 与 O-RAN 规范的 5G/6G gNB 软件。包含 CUDA 物理层 cuPHY（LDPC/Polar 编码、调制、MIMO、信道估计）、L2 调度器加速 cuMAC、面向 AI/ML 研究的 Python 绑定 pyAerial（可配合 TensorFlow 与 Sionna）、MATLAB 波形生成工具 5GModel，以及基于 Docker 的容器化开发环境；单元测试通过容器内 CTest 在带 NVIDIA GPU 的服务器上运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ NVIDIA Aerial CUDA-Accelerated RAN 是用于构建商用级、符合 3GPP 与 O-
 
 ## 能力要点
 
-- CUDA 加速 5G 物理层（cuPHY）：LDPC/Polar 编码、调制解调、MIMO、信道估计
-- GPU 加速 L2 MAC 调度器（cuMAC）
-- pyAerial Python 绑定，支持与 TensorFlow、Sionna 集成
-- Docker 预构建容器开发与部署环境
+- GPU 加速 5G 物理层（cuPHY）与 L2 调度器（cuMAC）
+- pyAerial Python 绑定支持 AI/ML 研究并集成 TensorFlow/Sionna
+- MATLAB 5G 波形生成与测试向量工具 5GModel
+- 容器化开发部署环境，镜像由本仓库构建
 
 ## 适用场景
 
-- 在 NVIDIA GPU 平台上构建商用级 5G gNB 软件栈
-- AI/ML 无线研究：用 pyAerial 结合 TensorFlow/Sionna 做实验
-- 生成基于 3GPP 规范的 5G 波形与测试向量
+- 构建符合 3GPP/O-RAN 的 5G gNB 软件
+- 用 pyAerial 做 5G 物理层 AI/ML 研究
+- 生成 5G 测试向量进行一致性测试
 
 ## 场景标签
 
- · 领域:电信/无线通信基础设施
+ · 领域:通信/无线接入网络
 
 ## 证据(README 行号)
 
 > L1: # NVIDIA Aerial™ CUDA-Accelerated RAN
-> L20: - **Python API (pyAerial)**: Python bindings for AI/ML research and integration with frameworks like TensorFlow and
+> L18: - **GPU-Accelerated 5G PHY (cuPHY)**: CUDA-based physical layer processing for 5G NR including channel coding (LDPC
+> L22: - **Containerized Environment**: Docker-based development and deployment; the container image is built from this re
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `2e1d365d2843` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3eb115d33468` · [字段定义](../../DATASET.md)*

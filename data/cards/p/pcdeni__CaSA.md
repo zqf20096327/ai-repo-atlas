@@ -1,6 +1,6 @@
 # pcdeni/CaSA
 
-⭐ 22 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pcdeni/CaSA) · 组织维护
+⭐ 22 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pcdeni/CaSA) · 组织维护
 
 **在 DDR4 内存芯片内以电荷共享 PIM 运行 LLM 的软件栈**
 

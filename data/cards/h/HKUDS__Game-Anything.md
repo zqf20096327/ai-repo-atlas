@@ -1,10 +1,10 @@
 # HKUDS/Game-Anything
 
-⭐ 8,362 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 8,509 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**把想学的知识点转成可玩的浏览器小游戏（AI 生成）**
+**用 AI 把想学的知识生成可玩的浏览器游戏**
 
-通过 npx 一条命令初始化的项目脚手架，配合编码助手由 agent 生成互动式教育游戏：用户给出学习主题，agent 按 Native（自主设计玩法）或 Guided（用户逐步确认机制与美术）两种模式产出可玩场景，并提供 ga verify（真实试玩校验键盘/触控/音频）、ga art（素材生成与组装）、ga arena（多策略对比评测）、ga export（单文件导出）等 CLI。安装器自动配置 Chromium、隔离 Python 环境、音频检查与 FFmpeg。要求 Node.js 20.10+ 与 Python 3.10+，MIT 许可。
+Game-Anything 是一个 agent 原生的学习游戏生成平台：用户提出学习主题，由编码助手（agent）以 Native 或 Guided 两种模式设计并构建交互式浏览器游戏，内置 `ga` CLI 提供素材库（art studio/art assemble）、验证（ga verify 模拟真实键鼠/触屏试玩）、单文件导出、竞技场评测（ga arena）等环节；自带 22 个学科游戏目录 GameHub，并支持 PettingZoo/VecEnv 接口供强化学习策略在同一批游戏上训练与评测。安装需 Node.js 20.10+ 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一条 npx 命令初始化，自动配置 Chromium、Python 环境与 FFmpeg
-- Native / Guided 两种 agent 生成模式，含早期试玩链接预览
-- ga verify 以真实试听试玩校验游戏，ga arena 支持 agent 策略对比评测
-- 附 22 个浏览器游戏组成的 GameHub 目录与离线素材库
+- 通过 npx 一条命令初始化项目，自动配置 Chromium、隔离 Python 环境与 FFmpeg
+- Native/Guided 两种游戏生成模式，生成过程共享本地试玩链接
+- `ga verify` 以真实按键与触屏试玩、监听声音来检查游戏可玩性
+- 提供 PettingZoo 并行环境与 VecEnv 适配器，RL 策略可在生成的游戏上训练评测
 
 ## 适用场景
 
-- 把算法、乐理、法学等知识点做成可试玩的课堂小游戏
-- 教师一键导出单文件游戏分发给学生离线游玩
-- 用 PettingZoo/VecEnv 接口在相同游戏环境里训练与对比 RL 策略
-- 社区共建学科游戏目录并发布模组
+- 把算法、乐理、法学等概念做成课堂可玩的交互游戏
+- 教师将游戏导出为单文件离线分发给学生
+- 在生成的游戏环境中训练与对比强化学习策略
+- 为 GameHub 目录贡献与自定义学科游戏
 
 ## 场景标签
 
-`代码生成` `强化学习` · 领域:编码与开发
+`模型评测` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L86:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new f
-> L103: - **2026-12-10** 🎨 **Design before templates, generated art by default, and three more coding agents** — A one-lin
+> L88:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new f
+> L103:  Agents train on the same games: held-out tasks now differ from the training ones, so a policy that only memorizes
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0e090305b83a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `d1fbf8d09d60` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # krewbot-organization/LocalMuse
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
 
 **开源个人 AI 代理：Mac+iPhone 本地运行，管理邮件日历与浏览器**
 

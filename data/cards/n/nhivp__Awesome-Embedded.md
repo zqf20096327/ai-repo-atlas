@@ -1,10 +1,10 @@
 # nhivp/Awesome-Embedded
 
-⭐ 9,440 · Unlicense · 推送 2026-10-10 · [GitHub](https://github.com/nhivp/Awesome-Embedded) · [官网](https://nhivp.github.io/Awesome-Embedded/) · 个人维护
+⭐ 9,443 · Unlicense · 推送 2026-12-19 · [GitHub](https://github.com/nhivp/Awesome-Embedded) · [官网](https://nhivp.github.io/Awesome-Embedded/) · 个人维护
 
-**嵌入式编程资源策展清单：链接教程、RTOS、裸机开发资料**
+**嵌入式开发资源策展清单：覆盖 MCU、RTOS、Linux 驱动等**
 
-由个人维护的 awesome 类资源清单，收录嵌入式开发学习与参考资源，按面试、嵌入式技能、MCU 编程（MSP430/TM4C123/STM32/STM8/ESP8266）、Raspberry Pi、BeagleBone、Linux 内核与驱动、汇编、RTOS 等类别组织。条目涵盖裸机编程教程、bootloader 项目、FreeRTOS 等实时操作系统移植、开发模板与课程。清单为链接目录形式，不含可安装的本体代码，读者按需跳转外部仓库。
+一个收录嵌入式编程学习与实践资源的清单仓库，按面试准备、嵌入式软件技能、MCU 编程（MSP430/STM32/ESP8266 等）、树莓派与 BeagleBone 裸机开发、Linux 内核与设备驱动、汇编、RTOS 等类别组织外链条目。条目形式为教程、课程、模板项目、示例源码与书籍链接，不含可安装运行的软件本体，也不含安装说明。适合嵌入式开发者按主题查找学习资料。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@
 
 ## 能力要点
 
-- 按 MCU 平台（STM32/TM4C123/MSP430/STM8/ESP8266）分类整理开发资源
-- 覆盖裸机编程、bootloader、RTOS 移植与 Linux 驱动开发主题
-- 收录 FreeRTOS、RT-Thread、AliOS-Things 等多种实时操作系统条目
+- 按 MCU 平台（MSP430/STM32/ESP8266/树莓派/BeagleBone）分类收录教程与示例
+- 覆盖裸机编程、bootloader、RTOS、Linux 内核与设备驱动等主题
+- 含面试题资源与嵌入式工程师技能清单
+- 收录 Rust 嵌入式与部分中文教程条目
 
 ## 适用场景
 
-- 入门嵌入式开发时按平台查找教程与模板项目
-- 为 STM32、Raspberry Pi 等板卡寻找裸机与 RTOS 参考实现
-- 准备嵌入式岗位面试时查阅问题与技能资料
+- 入门嵌入式开发时按平台找系统教程
+- 为 STM32/树莓派裸机项目找模板与示例代码
+- 准备嵌入式岗位面试
+- 查找 RTOS 与 Linux 驱动开发学习资料
 
 ## 场景标签
 
@@ -36,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome-Embedded
 > L3: A curated list of awesome embedded resource.
-> L5: Table of content
+> L7: （目录 36 行略）
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `d0203c647c64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8aebd5ef7cb2` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # rockbenben/subtitle-translator
 
-⭐ 1,232 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rockbenben/subtitle-translator) · [官网](https://tools.newzone.top/en/subtitle-translator) · 个人维护 · 中文 README
+⭐ 1,232 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rockbenben/subtitle-translator) · [官网](https://tools.newzone.top/en/subtitle-translator) · 个人维护 · 中文 README
 
-**给需要批量翻译字幕的用户：整季字幕一次译完且不动时轴**
+**字幕批量翻译工具：整季字幕一次译完且时轴不动**
 
-网页与桌面端字幕批量翻译工具：将时间轴、序号、ASS 头等在本地剥离后仅把台词发给翻译引擎，译后回插，避免时轴被改写。支持 .srt/.ass/.ssa/.vtt/.sbv/.lrc 六种格式、130+ 源/目标语言与双语输出，可整季数百个文件一次投递，每行结果经 IndexedDB 缓存以支持断点续译。内置免费引擎（GTX/Edge）开箱即用，另接入 9 个传统机翻 API、28 个 LLM 提供方与网关；提供 `yarn cli` 命令行与本地历史对比、术语表、逐行校对。运行需 Node.js >= 24。
+面向有批量字幕翻译需求的用户，支持 .srt/.ass/.ssa/.vtt/.sbv/.lrc 六种格式，提供浏览器版、桌面版与 CLI 三种运行形态。关键机制是在本地剥离时间轴、逐行编号等结构信息，仅将台词文本发送给翻译引擎，译文回填后保持原时间轴；逐行缓存于 IndexedDB，中断后可续译。支持双语输出、术语表、逐行审校，以及 9 种传统机器翻译 API 和 28 个 LLM 提供商/网关；部分浏览器端被 CORS 拦截的提供商需经内置或自建中继。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 时轴本地剥离再回插，仅台词进模型
-- 六种字幕格式解析，双语输出与 ASS 样式预设
-- 整季批量处理，逐行缓存可断点续译
-- 9 个机翻 API + 28 个 LLM 提供方/网关，含 OpenAI 兼容自定义端点
+- 本地剥离时间轴后再翻译，时间码不经模型、不被改写
+- 整季批量处理，每集约 1 秒，逐行缓存可断点续译
+- 六种字幕格式内容级识别，全部支持双语输出与 ASS 样式预设
+- 同一引擎提供 CLI（yarn cli），并额外支持 Markdown 与 JSON locale 文件
 
 ## 适用场景
 
-- 一次翻译整季剧集字幕并保留原时间轴
-- 生成原文/译文双语字幕并调整 ASS 样式
-- 用术语表保证人名等术语在全季一致
-- 命令行无头批量翻译 Markdown/JSON 与字幕文件
+- 一次译完整季剧集字幕并保持时间轴不变
+- 生成原文/译文双语字幕并自定义 ASS 样式
+- 对整季字幕统一术语表保证译名一致
+- 在终端批量跑翻译任务并断点续跑
 
 ## 场景标签
 
- · 领域:翻译/字幕工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L13: Paste a subtitle file into a general-purpose translator and two things go wrong: the model rewrites your timecodes,
-> L61: Nine traditional machine-translation APIs, plus 28 LLM providers and gateways. GTX and Edge need no configuration a
-> L75: **LLM providers**: DeepSeek, OpenAI, Claude, Gemini, Qwen, Kimi (Moonshot), Doubao (Volcengine), Xiaomi MiMo, Zhipu
+> L63: Nine traditional machine-translation APIs, plus 28 LLM providers and gateways. GTX and Edge need no configuration a
+> L79: **Gateways**: OpenRouter, OpenCode Console, OpenCode Go, TokenHub (Tencent), Groq, Cerebras, SiliconFlow, Nvidia NI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `57d170d14759` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `577ad7de6e9e` · [字段定义](../../DATASET.md)*

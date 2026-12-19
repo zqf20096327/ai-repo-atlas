@@ -1,6 +1,6 @@
 # neurallayer/roboquant.py
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/neurallayer/roboquant.py) · [官网](https://neurallayer.github.io/roboquant.py/) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/neurallayer/roboquant.py) · [官网](https://neurallayer.github.io/roboquant.py/) · 个人维护
 
 **Python 开源算法交易平台：回测与实盘交易策略开发**
 

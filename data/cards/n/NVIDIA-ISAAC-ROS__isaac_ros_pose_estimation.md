@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation
 
-⭐ 524 · C++ · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
+⭐ 525 · C++ · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
 
 **为机器人开发者提供 GPU 加速的 3D 物体位姿估计 ROS 2 包**
 

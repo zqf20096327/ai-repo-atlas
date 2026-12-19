@@ -1,6 +1,6 @@
 # ilastik/ilastik
 
-⭐ 423 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/ilastik/ilastik) · [官网](https://ilastik.org) · 组织维护
+⭐ 423 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ilastik/ilastik) · [官网](https://ilastik.org) · 组织维护
 
 **交互式机器学习工具：生物图像的分割、分类、追踪与计数**
 

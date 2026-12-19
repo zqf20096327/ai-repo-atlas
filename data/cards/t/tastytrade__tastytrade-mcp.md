@@ -1,6 +1,6 @@
 # tastytrade/tastytrade-mcp
 
-⭐ 47 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tastytrade/tastytrade-mcp) · [官网](https://developer.tastytrade.com/) · 组织维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tastytrade/tastytrade-mcp) · [官网](https://developer.tastytrade.com/) · 组织维护
 
 **让 LLM agent 通过 MCP 访问 tastytrade 券商 API 的服务器**
 

@@ -1,6 +1,6 @@
 # Echo-Smith/LuminWrite-OSS
 
-⭐ 103 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Echo-Smith/LuminWrite-OSS) · [官网](https://app.luminwrite.com) · 个人维护 · 中文 README
+⭐ 98 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Echo-Smith/LuminWrite-OSS) · [官网](https://app.luminwrite.com) · 个人维护 · 中文 README
 
 **面向中文内容创作者的自托管 AI 写作工作台**
 

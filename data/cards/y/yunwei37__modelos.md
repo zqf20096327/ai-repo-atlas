@@ -1,6 +1,6 @@
 # yunwei37/modelos
 
-⭐ 111 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
 
 **直接在裸机上运行大模型推理/训练的操作系统**
 

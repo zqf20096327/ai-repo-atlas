@@ -1,6 +1,6 @@
 # bozsi-debug/AiFrameGenerator
 
-⭐ 70 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bozsi-debug/AiFrameGenerator) · [官网](https://github.com/bozsi-debug/AiFrameGenerator/releases/latest) · 个人维护
+⭐ 71 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bozsi-debug/AiFrameGenerator) · [官网](https://github.com/bozsi-debug/AiFrameGenerator/releases/latest) · 个人维护
 
 **Windows 上对任意窗口做 RIFE 实时补帧的本地工具**
 

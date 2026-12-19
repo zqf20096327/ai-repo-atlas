@@ -1,6 +1,6 @@
 # huggingface/huggingface.js
 
-⭐ 2,646 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/huggingface.js) · [官网](https://hf.co/docs/huggingface.js) · 组织维护
+⭐ 2,648 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/huggingface/huggingface.js) · [官网](https://hf.co/docs/huggingface.js) · 组织维护
 
 **面向 JS/TS 开发者的 Hugging Face API 客户端库集合**
 

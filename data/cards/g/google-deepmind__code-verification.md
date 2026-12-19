@@ -1,10 +1,10 @@
 # google-deepmind/code-verification
 
-⭐ 363 · Lean · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
+⭐ 365 · Lean · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
 
-**用 Lean 4 形式化验证 Signal 机器码安全性的研究证明库**
+**为密码学与形式化验证研究者提供 Signal libsignal 机器码级 Lean 4 安全证明**
 
-包含两套针对 libsignal（v0.105.4 + spqr）AArch64 机器码的机器检验安全证明（Dolev–Yao 符号模型与计算博弈模型各一套），共 23 个 headline 定理、零 sorry，覆盖密码学原语、protobuf 编解码、I/O、内存分配与 Rust panic 路径。附带 CLI 验证工具链：通过 lake comparator 校验定理与可信挑战声明一致、从导出声明流在 Lean 内核重放，并提供 trusted-closure 脚本审计公理与可信基础。构建需固定版本的 Lean 4、Rust、protoc、lld 与 Zig，验证工具要求 Linux 与 bubblewrap。
+仓库包含两套独立机器验证的 Lean 4 安全证明：对象是 libsignal v0.105.4 + spqr v1.6.0 编译生成的 AArch64 机器码（封装为 libsignal-cli），分别在符号（Dolev–Yao）模型与计算（博弈）模型下验证，共 23 个头条定理、零 sorry。附 comparator 工具做独立内核重放，BugInjection 目录含 75 个漏洞注入反证。构建需锁定版本的 Lean 4、Rust、LLVM、Zig 及对应 libsignal 源码检出，运行 comparator 需 Linux 的 bwrap 沙箱。面向形式化验证与密码学研究者。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 23 个 headline 定理（9 计算模型 + 14 符号模型）零 sorry，仅依赖 Lean 三条标准公理
-- 端到端验证链接后的 AArch64 二进制，无外部 hook 与指令覆盖
-- comparator 支持内核级重放与定理声明比对
-- 提供可信基础分级文档与公理审计脚本
+- 23 个头条定理（9 计算 + 14 符号），零 sorry，仅依赖 Lean 三个标准公理
+- 端到端验证链接后的 AArch64 二进制，覆盖密码原语、protobuf 编解码、mallocng 分配与 Rust panic 路径
+- comparator 支持 Lean 4.35 内核重放与可选的 con-ron 快速预筛
+- BugInjection 提供 33 符号 + 42 计算共 75 个漏洞注入反证
 
 ## 适用场景
 
-- 审计 libsignal 编译产物的机器码级安全证明
-- 查看论文各章节与 Lean 声明的对应关系
-- 复现或扩展密码协议的形式化验证流程
+- 审查 Signal 协议安全证明的规格与定理陈述
+- 复现或审计二进制精化证明的可信基
+- 研究符号模型到具体机器码的精化保持方法
 
 ## 场景标签
 
- · 领域:形式化验证/安全
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `003caa642d58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9dc845f60e5d` · [字段定义](../../DATASET.md)*

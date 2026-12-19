@@ -1,6 +1,6 @@
 # freezinlove/Earth-Online
 
-⭐ 21 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/freezinlove/Earth-Online) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/freezinlove/Earth-Online) · 个人维护 · 中文 README
 
 **给旅行者：AI 自动整理照片并在 3D 地球上可视化**
 

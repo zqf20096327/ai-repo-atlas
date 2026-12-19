@@ -1,10 +1,10 @@
 # PenglongHuang/chinese-novelist-skill
 
-⭐ 6,531 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PenglongHuang/chinese-novelist-skill) · 个人维护 · 中文 README
+⭐ 6,548 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PenglongHuang/chinese-novelist-skill) · 个人维护 · 中文 README
 
-**给 Agent 安装的中文长篇小说写作 Skill**
+**为 Agent 提供从零生成完整中文小说的技能包**
 
-以 Claude Code Skill 形式分发的写作技能包，引导 AI 从问答收集设定到逐章生成 10-50 章完整中文小说。核心机制：三层递进式问答、用户偏好记忆、中断续写、串行/子Agent并行/Agent Teams 三种写作模式，以及逐章连贯性审读与字数校验修复。附内置流程文档与写作指南参考资料，并提供本地只读“小说书房”界面浏览进度与审读报告。需在主流 Agent Harness 中安装使用。
+以 Claude Code Skill 形式分发的中文长篇小说创作技能：通过三层递进式问答收集题材与文风偏好，生成大纲后逐章创作 10-50 章并自动校验字数与修复。内置偏好记忆实现跨项目复用、中断续写、串行/子Agent并行/Agent Teams 三种写作模式，并附带本地只读书房查看进度与审读报告。README 附流程文档与章节、悬念钩子、人物塑造等写作指南参考资料。适配 Claude Code、Codex CLI、Cursor 等主流 Agent Harness。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三层递进式问答与用户偏好记忆（跨项目共享偏好文件）
-- 中断续写与三种写作模式（串行/子Agent并行/Agent Teams）
-- 逐章审读连贯性与脚本字数校验，不达标自动修复
-- 本地小说书房界面与审读报告（节奏突变、人物断档检测）
+- 三层递进式问答与偏好记忆系统，支持中断续写
+- 三种写作模式：串行 / 子Agent并行 / Agent Teams
+- 逐章审读连贯性，脚本检查字数并自动修复
+- 本地只读书房实时展示书架、进度与审读报告
 
 ## 适用场景
 
-- 让 Claude Code 等编程 Agent 从零写一部完整中文网文
-- 连载创作中减少重复问答，沿用既有题材与文风偏好
-- 写作中断后从断点继续生成后续章节
-- 浏览已成稿章节并查看全书审读报告
+- 让 AI 从零写一部 10-50 章的完整中文小说
+- 长篇网文连载时保持章节衔接与悬念钩子
+- 复用个人题材与文风偏好减少重复问答
+- 在本地书房浏览创作进度与正文
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: ### 让 AI 为你写一部完整的中文小说
+> L16: 脑子里有个故事，却总卡在“然后呢”？先定人物和大纲，再逐章写到完稿。面向 Coding Agent、Personal Agent 等各类 Agent：
+> L28: 安装 Skill：`npx skills add PenglongHuang/chinese-novelist-skill`
 > L32: > **支持当下主流 Agent Harness**：Claude Code、Codex CLI、Gemini CLI、Cursor、Windsurf、Trae、CodeBuddy、Qwen Code、iFlow CLI、Aide
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `497496164a69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f78df306ec57` · [字段定义](../../DATASET.md)*

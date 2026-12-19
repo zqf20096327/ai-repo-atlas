@@ -1,6 +1,6 @@
 # alirezadir/AIMLInterviews
 
-⭐ 10,800 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alirezadir/AIMLInterviews) · [官网](https://www.aimlinterviews.io/) · 个人维护
+⭐ 10,799 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alirezadir/AIMLInterviews) · [官网](https://www.aimlinterviews.io/) · 个人维护
 
 **AI/ML 技术面试准备指南：题解、系统设计与 MCP 辅导服务器**
 

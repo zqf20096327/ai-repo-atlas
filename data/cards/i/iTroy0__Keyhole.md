@@ -1,6 +1,6 @@
 # iTroy0/Keyhole
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
 **在 16GB AMD GPU 上运行超大 MoE 模型的推理引擎**
 

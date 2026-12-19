@@ -1,10 +1,10 @@
 # qualcomm/ai-hub-models
 
-⭐ 1,289 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/qualcomm/ai-hub-models) · [官网](https://aihub.qualcomm.com/models) · 组织维护
+⭐ 1,291 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/qualcomm/ai-hub-models) · [官网](https://aihub.qualcomm.com/models) · 组织维护
 
-**面向高通设备部署的优化机器学习模型库**
+**面向高通设备部署的优化机器学习模型集合**
 
-高通官方维护的模型集合，收录生成式 AI 与计算机视觉两类模型（图像生成、文本生成、图像分类、图像编辑、超分辨率等），每个模型针对高通设备的延迟与内存做了部署优化。提供 PyPI 包与 qai-hub-models CLI，支持浏览目录、下载可部署资产（tflite/ONNX/QNN 等运行时格式）、从源码导出量化模型，并通过 Qualcomm AI Hub Workbench 在云端托管的高通真机上编译、剖析与评估。导出评估需配置 Qualcomm ID 与 API token。
+Qualcomm AI Hub Models 是针对 Qualcomm 设备优化（延迟、内存等）的机器学习模型集合，覆盖生成式 AI 与计算机视觉等多个类别。提供 pip 安装的 CLI 与 Python API，用于浏览模型目录、下载可部署资产（tflite/ONNX/QNN 等运行时格式）；通过 AI Hub Workbench 在云端托管的高通真机上进行量化、编译、性能剖析与数值评估，并附带端到端 demo（本地 PyTorch CPU/GPU 推理或云端设备加速推理）。使用需注册 Qualcomm ID 并配置 API token。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- CLI 支持目录浏览、模型详情/评估/性能查询与可部署资产下载
-- 支持 Qualcomm AI Engine Direct、LiteRT (TensorFlow Lite)、ONNX 三种端侧运行时
-- 覆盖 CPU/GPU/NPU 计算单元与 FP32/FP16/INT8 等精度组合
-- 各模型附带 Python 端到端 demo（含前后处理），可本地 PyTorch 推理或云端高通设备加速推理
+- pip 提供 CLI 与完整包两种安装形式，支持 Python 3.10–3.13
+- 支持 QNN、LiteRT (TFLite)、ONNX 三类端侧运行时与 CPU/GPU/NPU 多精度目标
+- 云端托管真机上的量化、编译、性能剖析与评估流水线
+- 模型目录含图像生成、文本生成、图像分类、超分辨率等类别
 
 ## 适用场景
 
-- 为骁龙手机/IoT/汽车/X Elite 平台挑选并下载可部署的模型格式
-- 在云端托管高通真机上量化、编译并评估自有模型
-- 用 Python demo 跑通模型端到端推理流程
+- 为 Snapdragon 手机/PC/IoT 设备导出可部署的模型格式
+- 在云端真机上评估模型量化后的精度与性能
+- 用 CLI 浏览模型目录并下载部署资产
+- 运行端到端 demo 验证模型前后处理流程
 
 ## 场景标签
 
@@ -39,7 +40,8 @@
 
 > L8: The Qualcomm® AI Hub Models are a collection of
 > L9: state-of-the-art machine learning models optimized for deployment on Qualcomm® devices.
-> L49: qai-hub-models fetch mobilenet_v2 --runtime tflite --precision float # download a deployable asset
+> L117: # This runs the model using standard PyTorch kernels via your local CPU or GPU (no NPU support).
+> L131: 2. Run **model inference** either locally via PyTorch-CPU, or on a cloud-hosted Qualcomm® device.
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0f196c7f3a5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c2c32eeccc94` · [字段定义](../../DATASET.md)*

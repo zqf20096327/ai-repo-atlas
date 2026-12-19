@@ -1,10 +1,10 @@
 # WSL043/dsh-codex-subscription
 
-⭐ 622 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
+⭐ 627 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护
 
-**DSH 插件：用 ChatGPT Plus/Pro 订阅登录使用 Codex 模型与额度**
+**让 DSH 用户用 ChatGPT 订阅登录使用 Codex 模型的插件**
 
-面向 DeepSeek Harness（DSH）的社区插件，通过 ChatGPT 浏览器登录把 Codex 订阅接入 DSH，无需 OpenAI API Key，也不依赖 Codex CLI。提供模型目录同步与推理档位选择、订阅额度查看与提醒、联网搜索、图片生成与草图画板、ChatGPT 连接器，以及通过 ChatGPT 手机 App 远程控制电脑上的 DSH（Beta，默认关闭）。安装走 DSH 插件页或 dsh 命令；模型与额度以账号实际返回为准，请求失败明确报错，不静默切换付费路由。
+DeepSeek Harness（DSH）的订阅接入插件：用 ChatGPT Plus / Pro 订阅登录后，在 DSH 中选择账号开放的 Codex 模型、推理档位与速度档位，使用订阅联网搜索、图片生成与编辑，并查看额度与用量，无需 OpenAI API Key、不依赖 Codex CLI。通过 ChatGPT 手机 App 可远程控制电脑上的 DSH（Beta）。插件经由 DSH 插件页面或 dsh 命令安装，要求宿主 DSH 版本在 `engines.dsh` 范围内；作者声明已降低日常维护频率。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- ChatGPT 订阅登录使用 Codex 模型，无需 API Key
-- 多账号额度查看、去向拆分、续航预测与提醒
-- 订阅生图、区域标注编辑与 SVG 笔画草图画板
-- ChatGPT 手机 App 配对远程控制 DSH（Beta）
+- 订阅登录后使用账号目录中的 Codex 模型与推理档位，无需 API Key
+- 多账号管理、额度详情、额度去向与续航预测
+- 订阅出图、参考图编辑与草图画板（Beta）
+- ChatGPT 手机 App 远程控制电脑上的 DSH（Beta，默认关闭）
 
 ## 适用场景
 
-- 已有 ChatGPT Plus/Pro 订阅，想在 DSH 里直接用 Codex 模型
-- 需要监控和管理多个 ChatGPT 账号的订阅额度
-- 在手机上远程查看和操作电脑上运行中的 DSH 会话
+- 已有 ChatGPT Plus/Pro 订阅，想在 DSH 中直接使用 GPT 与 Codex 模型
+- 在手机上通过 ChatGPT App 远程指挥电脑端 DSH 会话
+- 查看和管理多个 ChatGPT 账号的订阅额度与用量
 
 ## 场景标签
 
-`图像生成` `模型网关` · 领域:Agent 开发
+`图像生成` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: **把 ChatGPT / Codex 订阅直接接入 DeepSeek Harness**
-> L9: 用 ChatGPT Plus / Pro 订阅登录，即可在 DSH 中使用 GPT-6 等 Codex 模型、查额度、联网搜索和生图。无需 OpenAI API Key，也不依赖 Codex CLI。
-> L38: 请使用官方 DSH 的兼容版本。插件发布前会验证 DSH 在 npm 上的 `latest` 和 `next` 渠道。可安装的 DSH 版本范围见插件清单中的 `engines.dsh`。
+> L60: 1. 打开 DSH 的 **插件 → 添加插件**。
+> L68: 4. 打开 **设置 → Codex 订阅**，登录 ChatGPT，然后在会话中选择 Codex 模型。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `52f9e2fe60fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d1ad6eb29263` · [字段定义](../../DATASET.md)*

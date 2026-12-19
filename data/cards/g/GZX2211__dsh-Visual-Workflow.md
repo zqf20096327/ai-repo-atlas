@@ -1,6 +1,6 @@
 # GZX2211/dsh-Visual-Workflow
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GZX2211/dsh-Visual-Workflow) · 个人维护 · 中文 README
+⭐ 87 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GZX2211/dsh-Visual-Workflow) · 个人维护 · 中文 README
 
 **基于 DeepSeek Harness 的可视化 Agent 编排平台插件**
 

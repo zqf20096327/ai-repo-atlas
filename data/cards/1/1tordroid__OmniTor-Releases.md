@@ -1,6 +1,6 @@
 # 1tordroid/OmniTor-Releases
 
-⭐ 3 · 推送 2026-12-15 · [GitHub](https://github.com/1tordroid/OmniTor-Releases) · [官网](https://omnitor.tordroid.com/) · 个人维护
+⭐ 3 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/1tordroid/OmniTor-Releases) · [官网](https://omnitor.tordroid.com/) · 个人维护
 
 **安卓上的 AI 网关应用：聚合 390+ AI 并带执行助理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

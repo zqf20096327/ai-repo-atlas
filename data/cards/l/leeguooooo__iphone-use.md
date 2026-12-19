@@ -1,6 +1,6 @@
 # leeguooooo/iphone-use
 
-⭐ 584 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/leeguooooo/iphone-use) · [官网](https://iphone-use.leeguoo.com/en/) · 个人维护 · 中文 README
+⭐ 586 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/leeguooooo/iphone-use) · [官网](https://iphone-use.leeguoo.com/en/) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 操作真实 iPhone：读屏、点击、输入**
 

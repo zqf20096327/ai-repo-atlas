@@ -1,6 +1,6 @@
 # pathetic777/irodori-character-asmr-sop
 
-⭐ 7 · 推送 2026-12-18 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
+⭐ 12 · 推送 2026-12-18 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
 
 **供 AI Agent 执行的 3D 双耳 ASMR 生产 SOP 技能包**
 

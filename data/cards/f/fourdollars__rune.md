@@ -1,6 +1,6 @@
 # fourdollars/rune
 
-⭐ 15 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fourdollars/rune) · [官网](https://fourdollars.github.io/rune/) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/fourdollars/rune) · [官网](https://fourdollars.github.io/rune/) · 个人维护
 
 **Rust 单二进制 AI agent：CLI 助手、Concourse CI 资源与 Markdown 交换中心**
 

@@ -1,6 +1,6 @@
 # parkth1026/ssh-easy-link
 
-⭐ 4 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/parkth1026/ssh-easy-link) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/parkth1026/ssh-easy-link) · 个人维护 · 中文 README
 
 **为 AI agent 配置免密 SSH 的配对工具**
 

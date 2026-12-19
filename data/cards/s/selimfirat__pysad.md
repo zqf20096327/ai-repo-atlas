@@ -1,6 +1,6 @@
 # selimfirat/pysad
 
-⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
+⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
 
 **Python 流式异常检测库：逐点在线打分与告警**
 

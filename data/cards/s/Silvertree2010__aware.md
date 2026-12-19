@@ -1,6 +1,6 @@
 # Silvertree2010/aware
 
-⭐ 3 · Shell · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Silvertree2010/aware) · 个人维护
+⭐ 3 · Shell · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Silvertree2010/aware) · 个人维护
 
 **让任意 LLM agent 感知时间、机器、并发会话与用量预算**
 

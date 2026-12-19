@@ -1,6 +1,6 @@
 # Venumadhavmule/LLMate
 
-⭐ 11 · Java · Apache-2.0 · 推送 2026-05-13 · [GitHub](https://github.com/Venumadhavmule/LLMate) · 个人维护
+⭐ 12 · Java · Apache-2.0 · 推送 2026-05-13 · [GitHub](https://github.com/Venumadhavmule/LLMate) · 个人维护
 
 **JVM 版 LLM 网关：统一 REST API 接入 16 家模型服务商**
 

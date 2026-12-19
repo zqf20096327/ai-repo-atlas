@@ -1,6 +1,6 @@
 # huichengh/smartpark-ai-prototype
 
-⭐ 88 · Python · 推送 2026-12-13 · [GitHub](https://github.com/huichengh/smartpark-ai-prototype) · [官网](https://smartpark-prototype.app.workbuddy.host/?sharecode=OZRLZ6WAJN) · 个人维护 · 中文 README
+⭐ 86 · Python · 推送 2026-12-13 · [GitHub](https://github.com/huichengh/smartpark-ai-prototype) · [官网](https://smartpark-prototype.app.workbuddy.host/?sharecode=OZRLZ6WAJN) · 个人维护 · 中文 README
 
 **面向园区运营方的 AI Agent 多租户管理平台原型**
 

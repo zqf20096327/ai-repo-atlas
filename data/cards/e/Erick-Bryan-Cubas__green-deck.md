@@ -1,6 +1,6 @@
 # Erick-Bryan-Cubas/green-deck
 
-⭐ 16 · Vue · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Erick-Bryan-Cubas/green-deck) · 个人维护 · 中文 README
+⭐ 15 · Vue · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Erick-Bryan-Cubas/green-deck) · 个人维护 · 中文 README
 
 **面向 Anki 用户的 AI 抽认卡生成器：从文本/文档自动生成卡片**
 

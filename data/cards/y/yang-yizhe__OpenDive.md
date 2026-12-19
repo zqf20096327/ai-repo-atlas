@@ -1,6 +1,6 @@
 # yang-yizhe/OpenDive
 
-⭐ 22 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yang-yizhe/OpenDive) · 个人维护 · 中文 README
+⭐ 23 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yang-yizhe/OpenDive) · 个人维护 · 中文 README
 
 **macOS 语音优先桌面 AI 操作器：说话即可让 AI 操控 Mac**
 

@@ -1,6 +1,6 @@
 # lab-rasool/MINDS
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-02-23 · [GitHub](https://github.com/lab-rasool/MINDS) · [官网](https://lab-rasool.github.io/MINDS/) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/lab-rasool/MINDS) · [官网](https://lab-rasool.github.io/MINDS/) · 组织维护
 
 **面向肿瘤研究者的多模态肿瘤数据整合与队列构建框架**
 

@@ -1,6 +1,6 @@
 # righteousKayle/civ6-agent-platform
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/righteousKayle/civ6-agent-platform) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/righteousKayle/civ6-agent-platform) · 个人维护 · 中文 README
 
 **连接本地模型与文明6单机对局的 AI agent 平台**
 

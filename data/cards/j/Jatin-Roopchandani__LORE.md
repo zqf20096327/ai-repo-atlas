@@ -1,6 +1,6 @@
 # Jatin-Roopchandani/LORE
 
-⭐ 328 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Jatin-Roopchandani/LORE) · [官网](https://lore.jrvn.site) · 个人维护
+⭐ 329 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Jatin-Roopchandani/LORE) · [官网](https://lore.jrvn.site) · 个人维护
 
 **为自有电子书生成知识图谱并逐句引用作答的 AI 阅读器**
 

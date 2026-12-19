@@ -1,6 +1,6 @@
 # sjxx-pixel/AgentOps-Flow
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sjxx-pixel/AgentOps-Flow) · 个人维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/sjxx-pixel/AgentOps-Flow) · 个人维护 · 中文 README
 
 **为 LLM 与 Agent 应用提供本地 CI/CD、确定性评测与质量门禁的平台**
 

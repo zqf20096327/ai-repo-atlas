@@ -1,6 +1,6 @@
 # dromara/Omega-AI
 
-⭐ 822 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dromara/Omega-AI) · 组织维护 · 中文 README
+⭐ 817 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/dromara/Omega-AI) · 组织维护 · 中文 README
 
 **给 Java 开发者的纯 Java 深度学习框架：搭建网络、训练与推理**
 

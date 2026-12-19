@@ -1,10 +1,10 @@
 # legeling/awesome-codex-pet
 
-⭐ 1,361 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
+⭐ 1,362 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
 
-**为 Codex 用户提供的社区桌宠图鉴：浏览、一键安装像素宠物**
+**Codex 桌宠社区画廊：浏览 399 个像素宠物并一键安装**
 
-面向 Codex 桌面宠物的社区画廊与源目录仓库，收录 388 个宠物包、分 11 类（游戏/动漫/原创/吉祥物等），配套网站 codexpet.top 提供动画预览、创作者署名、周排行与社区统计。每个宠物是一个包含 submission.json、pet.json 与 spritesheet.webp 的可分享包，支持 v1（9 行动画）与 v2（含 16 向注视）两种规格。通过 npx 一条命令安装，无需 clone 仓库，安装器校验清单与 SHA-256 哈希，代码 MIT、素材 CC BY-NC 4.0。
+为 Codex 宠物生态维护的策展目录仓库，收录 399 个社区贡献的像素桌宠包，分 11 个类别（游戏角色、动画角色、原创角色等），含创作者署名、合集元数据与校验工具。宠物包由 submission.json、pet.json 与 spritesheet.webp 组成，支持 v1（9 行动画）与 v2（含 16 方向注视）两种规格。通过 npm CLI 无需克隆仓库即可一键安装，安装器校验清单与 SHA-256 哈希。代码 MIT 许可，宠物素材为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 388 个社区宠物、11 个分类，含动画预览与创作者署名
-- npx 一条命令安装，支持 macOS / Linux / Windows
-- 安装器校验清单与 SHA-256，支持 --force 与可复现安装
-- 宠物包分 v1/v2 规格，v2 含 16 个注视方向
+- 收录 399 个社区宠物，分 11 个类别，支持多语言命名（en/zh/ko/ja/es）
+- npx 一键安装，无需克隆仓库，校验清单与 SHA-256 哈希
+- v2 宠物图集含 16 个顺时针注视方向
+- 宠物可通过 Codex 的 AI 辅助流程创建、修复与提交
 
 ## 适用场景
 
-- 给 Codex 终端挑选并一键安装喜欢的角色桌宠
-- 浏览动画预览后按分类、周排行发现社区宠物
-- 提交想要的角色，由社区贡献者认领制作
+- 为 Codex 客户端挑选并安装像素桌宠
+- 提交角色请求由社区贡献者代为制作
+- 以 PR 形式向画廊贡献自制宠物包
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  Awesome Codex Pet is a free community pet gallery. Browse complete animations like a pet store, install a favorite 
-> L13: pets: 388 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
-> L55: npx --yes @legeling/codex-pet install firefly--lingxiaotian
+> L13: pets: 399 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
+> L22: - **AI-first contributions** — contributors can create, repair, and submit pets with Codex; advanced contributors c
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 low · 依据 README sha `d700bf4647f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6b26c61424b0` · [字段定义](../../DATASET.md)*

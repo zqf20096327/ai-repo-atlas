@@ -1,6 +1,6 @@
 # sam70361/aora-bot
 
-⭐ 728 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sam70361/aora-bot) · [官网](https://aora-bot.vercel.app) · 个人维护 · 中文 README
+⭐ 727 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sam70361/aora-bot) · [官网](https://aora-bot.vercel.app) · 个人维护 · 中文 README
 
 **前端开发者的代码绘制网页角色/表情引擎**
 

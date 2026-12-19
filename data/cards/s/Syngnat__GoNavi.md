@@ -1,10 +1,10 @@
 # Syngnat/GoNavi
 
-⭐ 2,121 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Syngnat/GoNavi) · [官网](https://gonavi.org) · 组织维护 · 中文 README
+⭐ 2,122 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Syngnat/GoNavi) · [官网](https://gonavi.org) · 个人维护 · 中文 README
 
-**多数据源数据库桌面客户端，内置 AI 起草 SQL 并支持 MCP 接入**
+**面向开发者的多数据源数据库客户端，内置 AI 助手与 MCP**
 
-基于 Wails (Go) + React 构建的跨平台数据库客户端，安装包约 20–26 MB，不依赖 Electron。内置支持 MySQL、PostgreSQL、Oracle、Redis、向量库与消息队列等数据源，另可通过可选驱动代理接入达梦、人大金仓、OceanBase 等 40+ 种数据源。AI 部分支持 OpenAI、Gemini、Claude 及 OpenAI 兼容 API，将表结构作为上下文生成、解释、优化 SQL；可检测本地 CLI 后一键接入 Claude Code 等 agent，密钥保留在宿主机。提供 SQL 审计中心、执行日志、桌面与 Web Server 双模式。
+基于 Wails (Go) + React 构建的跨平台数据库客户端，提供桌面、纯 Go 无头 Web Server、CLI 三种形态。支持 50+ 数据源（SQL、缓存、向量库、消息队列、搜索、时序及达梦/人大金仓/OceanBase 等国产数据库），功能覆盖查询、编辑、审计、SSH 隧道、导出等。AI 部分：接入 OpenAI/Gemini/Claude 及自定义 OpenAI 兼容 API，基于表结构生成/解释/优化 SQL，并通过 MCP 一键连接 Claude Code 等 agent CLI，密钥保留在本机不外泄。安装包约 20-26 MB，桌面 GUI 依赖 GTK3/WebKitGTK。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Go + 系统 WebView (Wails) 构建，安装包约 20–26 MB
-- 内置 12 类数据源，40+ 可选驱动代理，覆盖国产数据库
-- AI 助手附表结构上下文，支持生成/解释/优化/审查 SQL 斜杠命令
-- MCP 一键接入 Claude Code/Codex 等 agent，密钥不离开宿主机
+- 内置 12 种数据源 + 40 余种可选驱动 agent，覆盖国产数据库
+- schema 感知 AI 助手：生成/解释/优化/审查 SQL
+- MCP 一键连接 Claude Code/Codex 等本地 CLI 或远程 Streamable HTTP agent
+- 桌面 / 无头 Web Server / CLI 三种运行形态，Docker/K8s/Helm 打包
 
 ## 适用场景
 
-- 用单一客户端管理关系库、缓存、向量库和消息队列
-- 让 AI 依据真实表结构起草并优化 SQL
-- 把数据库结构化上下文交给编码 agent 而不泄露密码
-- 国产数据库（达梦/人大金仓/OceanBase 等）的日常查询与运维
+- 用一个客户端管理 MySQL、Redis、Kafka、Milvus 等多种数据源
+- 让 AI 根据真实表结构起草并优化 SQL
+- 国产数据库（达梦、人大金仓、OceanBase 等）的日常查询运维
+- 无桌面环境的 Linux 服务器上以 Web Server 模式提供数据库访问
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:开发者工具/数据库
 
 ## 证据(README 行号)
 
-> L7:  A high-performance cross-platform database client built with
 > L56: |AI / Agents|Bolt-on or absent|**First-class MCP + multi-provider AI** (draft SQL; GUI still owns schema / edits / 
-> L125: ### 🤖 AI that knows your schema
+> L139: ### 🤖 AI that knows your schema
+> L163: - Desktop + **Web Server** mode
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `258bd5ff27eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d3a5aea120e7` · [字段定义](../../DATASET.md)*

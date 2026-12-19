@@ -1,6 +1,6 @@
 # douglasjordan2/c0
 
-⭐ 25 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/douglasjordan2/c0) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/douglasjordan2/c0) · 个人维护
 
 **给 LLM 的外置记忆：双时态知识图谱与混合检索**
 

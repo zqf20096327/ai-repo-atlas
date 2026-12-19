@@ -1,6 +1,6 @@
 # botAGI/AGmind
 
-⭐ 50 · Shell · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/botAGI/AGmind) · [官网](https://agmind.ai) · 组织维护
+⭐ 50 · Shell · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/botAGI/AGmind) · [官网](https://agmind.dev/dgx-spark/) · 组织维护
 
 **面向 NVIDIA DGX Spark 的一键私有化 RAG 平台安装器**
 

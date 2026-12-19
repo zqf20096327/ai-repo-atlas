@@ -1,6 +1,6 @@
 # Yhoanes/minimax-android
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Yhoanes/minimax-android) · [官网](https://yhoanes.github.io/minimax-android/) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Yhoanes/minimax-android) · [官网](https://yhoanes.github.io/minimax-android/) · 个人维护
 
 **MiniMax Code 桌面版 Agentic IDE 的原生 ARM64 Android 移植**
 

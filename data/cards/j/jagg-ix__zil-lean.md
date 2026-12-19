@@ -1,6 +1,6 @@
 # jagg-ix/zil-lean
 
-⭐ 37 · Lean · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/jagg-ix/zil-lean) · 个人维护
+⭐ 37 · Lean · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jagg-ix/zil-lean) · 个人维护
 
 **面向 AI agent 的 Lean 4 形式化验证 DSL**
 

@@ -1,6 +1,6 @@
 # inikolax/remiqora-video
 
-⭐ 23 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/inikolax/remiqora-video) · [官网](https://remiqora.com/video/) · 个人维护
+⭐ 24 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/inikolax/remiqora-video) · [官网](https://remiqora.com/video/) · 个人维护
 
 **本地 GPU 视频工作室：一句话创意由本地 LLM 写分镜再逐场景生成影片**
 

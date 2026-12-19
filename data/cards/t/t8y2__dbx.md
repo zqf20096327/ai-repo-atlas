@@ -1,10 +1,10 @@
 # t8y2/dbx
 
-⭐ 33,916 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 组织维护 · 中文 README
+⭐ 33,973 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
 
-**面向开发者与DBA的轻量跨平台数据库管理工具，内置AI助手与MCP**
+**面向开发者的轻量跨平台数据库客户端，内置 AI 助手与 MCP**
 
-约 25 MB 的单二进制数据库客户端，无 JRE/Python/Chromium 依赖，覆盖 MySQL、PostgreSQL、Redis、MongoDB、达梦等 100+ 数据库及 Kafka 等消息队列与中间件控制台。核心功能包括 SQL 编辑器、数据网格、模式工具（ER 图、结构 diff、执行计划）、数据导入/迁移/对比，以及插件商店（Go/TypeScript SDK）。AI 部分提供自然语言生成 SQL、查询解释与优化、AI SQL 安全检查，并独立分发 Rust 实现的 MCP Server 供 AI 编码代理查询数据库。提供桌面端、Docker、Web 与 CLI 形态。
+单文件约 25 MB 的跨平台数据库管理工具，覆盖 100+ 数据库与消息队列/中间件控制台，提供桌面端、Docker、Web 与 CLI 形态。SQL 编辑器、数据表格、Schema 工具、数据导入导出与迁移之外，内置 AI SQL 助手（自然语言生成 SQL、解释、纠错，运行前经安全检查），并提供独立分发的 MCP Server，使 Claude Code、Cursor 等 AI agent 通过已有连接查询数据库。支持 SSH 隧道、加密配置导出、签名沙箱插件体系与 Go/TypeScript SDK。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 单二进制约 25 MB，无 JRE/Python/Chromium 运行时
-- 内置 AI SQL 助手：生成/解释/优化 SQL 并带安全检查，支持 Claude、OpenAI、本地模型及 OpenAI 兼容端点
-- 独立分发的 Rust MCP Server，供 Claude Code、Cursor 等 AI 代理复用 DBX 连接查询数据库
-- 支持 100+ 数据库及 Kafka/RocketMQ/RabbitMQ 等消息队列控制台
+- 100+ 数据库驱动（含达梦、人大金仓等），单文件约 25 MB，无捆绑 Chromium/JRE
+- AI SQL 助手：自然语言生成/解释/优化 SQL，运行前内置安全检查，支持 Claude、OpenAI、本地模型
+- 独立 Rust MCP Server，让 AI coding agent 复用 DBX 已配置的连接
+- Kafka/RocketMQ/RabbitMQ/Pulsar/MQTT 等中间件控制台与签名沙箱插件商店
 
 ## 适用场景
 
-- 用一个工具连接和管理多种数据库与消息队列
-- 自然语言描述需求直接生成并执行 SQL
-- 让 AI 编码代理通过 MCP 查询已配置的数据库连接
-- 团队通过 Docker/Web 自托管共享数据库访问
+- 用一个工具连接和管理 MySQL、Redis、MongoDB 等多种数据库
+- 用自然语言描述需求生成并执行 SQL
+- 让 Claude Code / Cursor 通过 MCP 查询我的数据库
+- 通过 Docker 自部署给团队统一访问数据库
 
 ## 场景标签
 
-`数据分析` `AI 助手` · 领域:效率与自动化
+`AI 助手` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: 100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.
-> L128:  🤖 AI that lives in your editor
+> L129:  Highlight a table, describe what you want, get SQL back — no copy-paste between tools. Works with Claude, OpenAI,
 > L131:  🔌 MCP: your databases, AI-ready
+> L155: Describe what you want in plain language — get SQL back. DBX can explain queries, optimize SQL, fix errors, and ru
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `55de15e8dc0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `81cd07186152` · [字段定义](../../DATASET.md)*

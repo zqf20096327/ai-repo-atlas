@@ -1,6 +1,6 @@
 # vietanhdev/bap
 
-⭐ 4 · C · MIT · 推送 2026-11-19 · [GitHub](https://github.com/vietanhdev/bap) · [官网](https://bap.nrl.ai) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-11-19 · [GitHub](https://github.com/vietanhdev/bap) · [官网](https://bap.nrl.ai) · 个人维护
 
 **SenseCAP Watcher 上的语音助手固件，直连 Gemini Live 对话**
 

@@ -1,6 +1,6 @@
 # MemTensor/MemOS
 
-⭐ 12,671 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/MemTensor/MemOS) · [官网](https://memos.openmem.net) · 组织维护 · 中文 README
+⭐ 12,676 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MemTensor/MemOS) · [官网](https://memos.openmem.net) · 组织维护 · 中文 README
 
 **为 LLM 与 AI Agent 提供长期记忆的存储/检索/管理系统**
 

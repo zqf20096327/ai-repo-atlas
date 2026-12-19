@@ -1,6 +1,6 @@
 # andrewbakercloudscale/claude-burst
 
-⭐ 19 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/andrewbakercloudscale/claude-burst) · [官网](https://andrewbaker.ninja/2026/08/28/two-prices-for-the-same-model-building-claude-burst/) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/andrewbakercloudscale/claude-burst) · [官网](https://andrewbaker.ninja/2026/08/28/two-prices-for-the-same-model-building-claude-burst/) · 个人维护
 
 **Mac 上长时间运行 Claude Code/Codex 的本地网关与运维面板**
 

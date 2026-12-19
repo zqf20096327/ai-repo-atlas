@@ -1,6 +1,6 @@
 # rahatarch/brud
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
 **构建 agent 原生软件的可嵌入运行时/内核框架**
 

@@ -1,6 +1,6 @@
 # nsgo-dev/nsgo-ui
 
-⭐ 5 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/nsgo-dev/nsgo-ui) · [官网](https://nsgo.dev/ui/) · 组织维护
+⭐ 6 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/nsgo-dev/nsgo-ui) · [官网](https://nsgo.dev/ui/) · 组织维护
 
 **为 NSGo 开发者提供无样式 UI 组件与语义 Agent 桥接库**
 

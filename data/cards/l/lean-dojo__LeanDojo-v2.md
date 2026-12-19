@@ -1,6 +1,6 @@
 # lean-dojo/LeanDojo-v2
 
-⭐ 175 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lean-dojo/LeanDojo-v2) · [官网](https://leandojo.org/) · 组织维护 · 中文 README
+⭐ 176 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lean-dojo/LeanDojo-v2) · [官网](https://leandojo.org/) · 组织维护 · 中文 README
 
 **面向研究者的 Lean 4 AI 定理证明训练与部署框架**
 

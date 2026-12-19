@@ -1,6 +1,6 @@
 # fivationhq/agentcote
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/fivationhq/agentcote) · [官网](https://agentcote.com/?ref=github) · 组织维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/fivationhq/agentcote) · [官网](https://agentcote.com/?ref=github) · 组织维护
 
 **自托管看板：统一监控并操控多台机器上的编码 agent**
 

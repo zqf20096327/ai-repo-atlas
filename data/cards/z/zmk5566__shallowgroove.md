@@ -1,6 +1,6 @@
 # zmk5566/shallowgroove
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zmk5566/shallowgroove) · [官网](https://zmk5566.github.io/research.html#shallowgroove) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/zmk5566/shallowgroove) · [官网](https://zmk5566.github.io/shallowgroove/) · 个人维护 · 中文 README
 
 **音乐人使用的插件化 LLM 辅助 DAW，支持 MCP 控制**
 

@@ -1,6 +1,6 @@
 # Cedriceuh/freetoken-rdna3
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
 
 **在 AMD RX 7900 显卡上本地运行大型 MoE 模型的推理服务器**
 

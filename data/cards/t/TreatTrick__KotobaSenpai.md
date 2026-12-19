@@ -1,6 +1,6 @@
 # TreatTrick/KotobaSenpai
 
-⭐ 13 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
+⭐ 13 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
 
 **日文 galgame 的 AI 阅读伴侣：注音、音调与译文覆盖显示**
 

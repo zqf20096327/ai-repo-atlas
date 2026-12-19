@@ -1,6 +1,6 @@
 # omnigent-ai/omnigent
 
-⭐ 11,848 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/omnigent-ai/omnigent) · [官网](https://omnigent.ai) · 组织维护
+⭐ 11,866 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/omnigent-ai/omnigent) · [官网](https://omnigent.ai) · 组织维护
 
 **AI agent 元编排框架：统一调度多种 coding agent**
 

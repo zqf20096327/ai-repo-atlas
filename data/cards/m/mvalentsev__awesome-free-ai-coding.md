@@ -1,6 +1,6 @@
 # mvalentsev/awesome-free-ai-coding
 
-⭐ 345 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护
+⭐ 347 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护
 
 **给开发者找免费 LLM API 与编码 Agent 优惠的自动核验清单**
 

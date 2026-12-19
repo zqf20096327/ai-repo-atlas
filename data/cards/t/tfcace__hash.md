@@ -1,6 +1,6 @@
 # tfcace/hash
 
-⭐ 33 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tfcace/hash) · [官网](https://runhash.dev) · 个人维护
+⭐ 33 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tfcace/hash) · [官网](https://runhash.dev) · 个人维护
 
 **内嵌 AI 语法的 shell：命令行里用 ?? 调用 AI 代理**
 

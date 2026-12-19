@@ -1,6 +1,6 @@
 # hooosberg/AgentLimb
 
-⭐ 104 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hooosberg/AgentLimb) · [官网](https://agentlimb.com/) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hooosberg/AgentLimb) · [官网](https://agentlimb.com/) · 个人维护 · 中文 README
 
 **让任意 MCP AI agent 通过本地桥控制真实 Chrome 多标签页**
 

@@ -1,6 +1,6 @@
 # math89423-star/Atelier
 
-⭐ 3 · Vue · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/math89423-star/Atelier) · [官网](https://math89423-star.github.io/Atelier/showcase/) · 个人维护 · 中文 README
+⭐ 3 · Vue · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/math89423-star/Atelier) · [官网](https://math89423-star.github.io/Atelier/showcase/) · 个人维护 · 中文 README
 
 **给短剧/漫画/插画创作者的 AI 分镜与提示词方案工作台**
 

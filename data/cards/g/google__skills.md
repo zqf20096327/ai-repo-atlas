@@ -1,16 +1,16 @@
 # google/skills
 
-⭐ 26,235 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/skills) · 组织维护
+⭐ 26,273 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/google/skills) · 组织维护
 
-**面向 Google 产品与技术的 Agent 技能集合**
+**Google 官方 Agent Skills 集合：为 AI agent 提供操作 Google 产品与 GCP 的技能**
 
-Google 官方维护的 Agent Skills 仓库，收录用于 Google 产品与技术（含 Google Cloud）的技能，按 AI/ML、基础设施、数据库与分析、开发者工具、安全与身份、广告等类别组织，覆盖 Gemini/Agent Platform、GKE、BigQuery、Cloud Run、IAM、SecOps 等条目。通过 skills.sh 的 npx 命令安装，可选择具体技能、目标 agent 与安装范围（项目级或全局），并支持更新与移除过时技能。
+Google 官方维护的 Agent Skills 仓库，收录覆盖 Google Cloud 与 Google 产品的技能包，按入门、多产品方案、AI/ML、基础设施、数据库分析、开发工具、应用开发、管理工具、Well-Architected 框架、安全身份、托管与广告等类别组织。通过 skills.sh 的 npx 命令安装，安装时可选择具体技能、目标 agent 及项目级或全局作用域，并支持更新与移除过时技能。技能内容涵盖 GKE、BigQuery、IAM、Gemini API、Genkit、Cloud Run 等。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,25 +27,26 @@ Google 官方维护的 Agent Skills 仓库，收录用于 Google 产品与技术
 
 ## 能力要点
 
-- 按 10+ 类别组织的大量 Google Cloud 与 Google 产品技能条目
-- npx skills add / update 一条命令安装与更新，可选项目级或全局范围
-- 支持选择目标 agent 进行配置
+- 覆盖 GCP 各产品线的官方 Agent Skills 目录
+- npx skills add 一条命令安装，可选技能、目标 agent 与作用域
+- 支持 npx skills update 更新并移除过时技能
+- 分类组织：AI/ML、基础设施、数据库、安全等十余个类别
 
 ## 适用场景
 
-- 为支持 Agent Skills 的编码 agent 配置 Google Cloud 操作知识
-- 在使用 BigQuery/GKE/Cloud Run 时给 agent 提供对应技能
-- 集中安装并统一更新 Google 官方技能集合
+- 让 AI agent 获得操作 Google Cloud（GKE/BigQuery/IAM 等）的能力
+- 为 agent 配置 Google Cloud 架构与运维排障类技能
+- 按需为项目或全局环境安装选定的技能集
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Install via skills.sh
+> L5: This repository contains Agent Skills for Google
+> L11: npx skills add google/skills
 > L31: ## Available Skills
-> L52: - **AI/ML**
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ec1c00cee3e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4cbcb2238a9e` · [字段定义](../../DATASET.md)*

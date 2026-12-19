@@ -1,6 +1,6 @@
 # AIPMAndy/LivePPT
 
-⭐ 84 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/LivePPT) · [官网](https://aipmandy.github.io/LivePPT/) · 个人维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/LivePPT) · [官网](https://aipmandy.github.io/LivePPT/) · 个人维护 · 中文 README
 
 **给开发者把 Markdown/README 一键生成可翻页分享的 HTML 演示页**
 

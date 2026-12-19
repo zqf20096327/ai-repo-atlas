@@ -1,6 +1,6 @@
 # atfa/duo
 
-⭐ 18 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/atfa/duo) · [官网](https://xduo.dev/) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/atfa/duo) · [官网](https://xduo.dev/) · 个人维护
 
 **协调两个编码 agent 在隔离 Git worktree 中协作与交叉审查的 CLI 工具**
 

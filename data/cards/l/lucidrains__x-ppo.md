@@ -1,6 +1,6 @@
 # lucidrains/x-ppo
 
-⭐ 134 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lucidrains/x-ppo) · 个人维护
+⭐ 134 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/x-ppo) · 个人维护
 
 **研究者在 PyTorch 中实现并组合多种 PPO 变体的强化学习库**
 

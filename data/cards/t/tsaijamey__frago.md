@@ -1,6 +1,6 @@
 # tsaijamey/frago
 
-⭐ 117 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护 · 中文 README
+⭐ 117 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护 · 中文 README
 
 **本地 Agent OS：驻留数字员工驱动机器与浏览器执行任务**
 

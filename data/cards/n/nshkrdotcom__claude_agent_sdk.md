@@ -1,6 +1,6 @@
 # nshkrdotcom/claude_agent_sdk
 
-⭐ 38 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
+⭐ 38 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
 
 **Elixir 开发者的 Claude Code CLI SDK，提供流式消息处理**
 

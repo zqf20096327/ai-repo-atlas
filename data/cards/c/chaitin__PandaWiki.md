@@ -1,6 +1,6 @@
 # chaitin/PandaWiki
 
-⭐ 10,682 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/chaitin/PandaWiki) · [官网](https://pandawiki.docs.baizhi.cloud/) · 组织维护 · 中文 README
+⭐ 10,684 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/chaitin/PandaWiki) · [官网](https://pandawiki.docs.baizhi.cloud/) · 组织维护 · 中文 README
 
 **AI 大模型驱动的开源知识库/Wiki 搭建系统**
 

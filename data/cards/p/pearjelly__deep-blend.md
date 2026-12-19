@@ -1,6 +1,6 @@
 # pearjelly/deep-blend
 
-⭐ 99 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
+⭐ 93 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
 
 **DSH 插件：在 DeepSeek Harness 内用 Blender 制作产品场景**
 

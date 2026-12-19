@@ -1,6 +1,6 @@
 # alexturkey/ozel-uzak-masaustu
 
-⭐ 55 · PowerShell · MIT · 推送 2026-11-23 · [GitHub](https://github.com/alexturkey/ozel-uzak-masaustu) · 个人维护
+⭐ 56 · PowerShell · MIT · 推送 2026-11-23 · [GitHub](https://github.com/alexturkey/ozel-uzak-masaustu) · 个人维护
 
 **面向非程序员、由 AI 代理逐步执行的远程桌面搭建教程（Tailscale+RustDesk）**
 

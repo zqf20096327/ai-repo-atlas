@@ -1,6 +1,6 @@
 # vincenzo-afk/vanta
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/vincenzo-afk/vanta) · [官网](https://vanta-exe.vercel.app) · 个人维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vincenzo-afk/vanta) · [官网](https://vanta-exe.vercel.app) · 个人维护
 
 **自托管多供应商 AI 工作台：聊天/搜索/推理/图像视频生成/语音**
 

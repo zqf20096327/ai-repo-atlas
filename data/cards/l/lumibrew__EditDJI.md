@@ -1,6 +1,6 @@
 # lumibrew/EditDJI
 
-⭐ 14 · Python · 推送 2026-12-18 · [GitHub](https://github.com/lumibrew/EditDJI) · 个人维护 · 中文 README
+⭐ 28 · Python · 推送 2026-12-18 · [GitHub](https://github.com/lumibrew/EditDJI) · 个人维护 · 中文 README
 
 **面向大疆素材的视频剪辑 Agent，本地分析一次即可反复出片**
 

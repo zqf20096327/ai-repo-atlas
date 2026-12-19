@@ -1,6 +1,6 @@
 # weekday-lab/Tuesday-0.1B
 
-⭐ 3 · Python · 推送 2026-11-12 · [GitHub](https://github.com/weekday-lab/Tuesday-0.1B) · [官网](https://modelscope.cn/studios/alimeituan/Tuesday-0.1B-V6) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **从零预训练的 1.1 亿参数中文对话语言模型（V6 DPO 对齐版）**
 

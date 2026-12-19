@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-python
 
-⭐ 39 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/langsmith-python) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/langchain-ai/langsmith-python) · 组织维护
 
 **面向 LLM/Agent 开发者的 LangSmith 平台 Python SDK**
 

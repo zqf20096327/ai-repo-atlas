@@ -1,6 +1,6 @@
 # ibenian/algebench
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ibenian/algebench) · [官网](https://algebench.org) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ibenian/algebench) · [官网](https://algebench.org) · 个人维护
 
 **给自学者和学生的交互式 3D 数学可视化课堂，带实时 AI 讲解**
 

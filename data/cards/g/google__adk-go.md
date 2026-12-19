@@ -1,6 +1,6 @@
 # google/adk-go
 
-⭐ 9,103 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/adk-go) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 9,105 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/google/adk-go) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
 **Go 语言的 AI Agent 开发框架工具包**
 

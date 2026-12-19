@@ -1,6 +1,6 @@
 # AIPMAndy/ai-era-survival-guide
 
-⭐ 16 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/ai-era-survival-guide) · [官网](https://aipmandy.github.io/ai-era-survival-guide/) · 个人维护 · 中文 README
+⭐ 16 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AIPMAndy/ai-era-survival-guide) · [官网](https://aipmandy.github.io/ai-era-survival-guide/) · 个人维护 · 中文 README
 
 **中国职场 AI 时代生存攻略：岗位 AI 用法与第二收入路径**
 

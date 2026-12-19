@@ -1,6 +1,6 @@
 # srk0102/AnimTOON
 
-⭐ 23 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/srk0102/AnimTOON) · [官网](https://huggingface.co/srk0102200/AnimTOON-3B) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/srk0102/AnimTOON) · [官网](https://huggingface.co/srk0102200/AnimTOON-3B) · 个人维护
 
 **将 SVG 动画化为 Lottie 的 3B 文本格式模型与工具链**
 

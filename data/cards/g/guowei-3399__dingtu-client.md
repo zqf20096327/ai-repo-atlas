@@ -1,6 +1,6 @@
 # guowei-3399/dingtu-client
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/guowei-3399/dingtu-client) · [官网](https://dingtu.noyapi.cn/demo?utm_source=github&utm_medium=repo_about&utm_campaign=oss_v022) · 组织维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/guowei-3399/dingtu-client) · [官网](https://dingtu.noyapi.cn/demo?utm_source=github&utm_medium=repo_about&utm_campaign=oss_v022) · 组织维护 · 中文 README
 
 **17 款 AI 工具的多账号切换、多开隔离与配额监控工作台**
 

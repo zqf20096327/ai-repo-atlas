@@ -1,6 +1,6 @@
 # Productive-Superintelligence/lllm
 
-⭐ 99 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Productive-Superintelligence/lllm) · [官网](https://lllm.one/) · 组织维护
+⭐ 98 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Productive-Superintelligence/lllm) · [官网](https://lllm.one/) · 组织维护
 
 **面向开发者的轻量模块化 LLM agentic 系统构建框架**
 

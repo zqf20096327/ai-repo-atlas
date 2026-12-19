@@ -1,6 +1,6 @@
 # Govcraft/emergent
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Govcraft/emergent) · [官网](https://www.rodriguez.today/articles/how-do-you-know-your-ai-agent-did-the-right-thing) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Govcraft/emergent) · [官网](https://www.rodriguez.today/articles/how-do-you-know-your-ai-agent-did-the-right-thing) · 组织维护
 
 **面向 AI Agent 与其调用工具的事件驱动运行时，用策略决定动作**
 

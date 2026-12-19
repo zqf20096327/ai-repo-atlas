@@ -1,10 +1,10 @@
 # Mereithhh/vanblog
 
-⭐ 3,580 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
+⭐ 3,581 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
 
-**自托管 AI 原生博客与无头 CMS：AI 编辑草稿与对话管理站点**
+**自托管的 AI-native 博客与无头 CMS，支持 AI 辅助写作与管理**
 
-VanBlog 是可自托管的开源博客/无头 CMS：编辑器内选段让模型缩写或翻译并逐行对比修改，内置 VanBlog Agent 可按指令整理标签、管理评论（默认改动前询问），并通过 MCP 暴露 50 个工具供 Claude Code、Cursor 等外部客户端操作博客。支持 DeepSeek、OpenAI、Anthropic 或本地 Ollama 模型，也可不接模型纯手写。新站可单容器 + SQLite 运行，已有 MongoDB 站点可保留数据库；公开文章提供 Markdown 版本与 /llms.txt。
+VanBlog 是一个可自托管的开源博客与无头 CMS：编辑器支持选中段落由 AI 改写/翻译并逐行对比修改，内置 VanBlog Agent 可按对话查找文章、打标签、审核评论（默认编辑/发布/审核前需确认），并通过 MCP 暴露 50 个工具供外部客户端操作博客。写作不依赖模型也可用（Markdown/富文本并可随时导出），支持 12 套主题、12 个插件、S3 兼容图床、Waline 评论迁移，可开启纯无头 CMS 模式对接已有前端。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ VanBlog 是可自托管的开源博客/无头 CMS：编辑器内选段让模型�
 
 ## 能力要点
 
-- 编辑器内选段生成修改并逐行对比草稿
-- 内置 Agent 对话管理文章、标签与评论，改动前默认询问
-- 内置 MCP server 提供 50 个工具供外部 AI 客户端接入
-- 单 Docker 容器 + SQLite 即可运行，兼容已有 MongoDB
+- 编辑器内 AI 改写与逐行 diff 对比，⌘J/Ctrl+J 唤起 Agent 讨论
+- 内置 VanBlog Agent 对话式管理文章标签与评论，操作前默认需确认
+- MCP 服务器提供 50 个工具，可接入 Claude Code/Cursor/Codex 等外部客户端
+- 公开文章提供 /llms.txt、/feed.json 与 /post/:id.md 的 Markdown 版本
 
 ## 适用场景
 
-- 搭建个人博客并用 AI 协助写作与排版
-- 把已有前端接成无头 CMS，通过 API 拉取文章
-- 用 Claude Code/Cursor 等客户端通过 MCP 管理博客内容
-- 公开文章以 Markdown 和 llms.txt 供 AI 工具读取
+- 自托管个人博客或作品集站点
+- 作为无头 CMS 为已有前端提供内容 API
+- 用对话式 Agent 批量整理文章标签与审核评论
+- 让 AI 客户端通过 MCP 读取和操作博客内容
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  An open-source, self-hosted AI-native blog and headless CMS.
 > L32: Use DeepSeek, OpenAI, Anthropic or a local Ollama model. You can also write in Markdown or rich text without a mode
-> L128: - **Keep your frontend.** Enable pure headless CMS mode under `/admin/site/setting?tab=cms` (or `VAN_BLOG_CMS_ONLY
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `25a6d34fe614` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f6cbb8cbc1dd` · [字段定义](../../DATASET.md)*

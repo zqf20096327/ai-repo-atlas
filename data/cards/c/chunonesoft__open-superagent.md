@@ -1,6 +1,6 @@
 # chunonesoft/open-superagent
 
-⭐ 8 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/chunonesoft/open-superagent) · [官网](https://github.com/chunonesoft/open-superagent#readme) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给用自建 GitLab 和钉钉的团队接入的编程智能体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

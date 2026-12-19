@@ -1,6 +1,6 @@
 # translate-tools/core
 
-⭐ 90 · TypeScript · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/translate-tools/core) · [官网](https://npmjs.com/anylang) · 组织维护
+⭐ 90 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/translate-tools/core) · [官网](https://npmjs.com/anylang) · 组织维护
 
 **JavaScript 翻译工具库：聚合 Google/Bing/LLM 等多种翻译 API**
 

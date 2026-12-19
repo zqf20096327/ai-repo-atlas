@@ -1,6 +1,6 @@
 # fengshao1227/ccg-workflow
 
-⭐ 6,006 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fengshao1227/ccg-workflow) · [官网](https://ccg.fengshao1227.com) · 个人维护 · 中文 README
+⭐ 6,004 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fengshao1227/ccg-workflow) · [官网](https://ccg.fengshao1227.com) · 个人维护 · 中文 README
 
 **Claude Code 多模型协作工作流引擎：自动编排 Codex/Gemini 等执行**
 

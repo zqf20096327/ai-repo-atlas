@@ -1,10 +1,10 @@
 # qxresearch/qxresearch-event-1
 
-⭐ 3,056 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/qxresearch/qxresearch-event-1) · [官网](https://www.youtube.com/qxresearch) · 组织维护
+⭐ 3,056 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/qxresearch/qxresearch-event-1) · [官网](https://www.youtube.com/qxresearch) · 个人维护
 
-**50+ 个 10 行代码 Python 应用教程集合，含 ML 小应用**
+**面向 Python 学习者的 50+ 段 10 行代码应用教程集**
 
-qxresearch 维护的 Python 实战教程仓库：收录 50 余个用约 10 行代码实现的 Python 应用，覆盖 GUI（tkinter）、计算机视觉、API 开发、PDF 处理、语音录制等，另有一组基于 OpenAI ChatGPT/Whisper API 的机器学习应用（邮件自动化、自定义聊天机器人、语音助手、网页摘要、微调 GPT 等）。每个项目配 YouTube 视频讲解，安装方式为下载 ZIP 后 pip install -r requirements.txt 并在各项目 yml 文件中填入 API key，各项目设置步骤可能不同。
+由 @xiaowuc2 维护的非商业开源学习仓库，收录 50+ 个各约 10 行代码的 Python 应用示例，主题覆盖机器学习、深度学习、GUI、计算机视觉与 API 开发；其中机器学习部分提供 email 自动化、自定义 chatbot、Whisper 语音转文字、finetuned-gpt、语音助手、网页摘要等基于 ChatGPT/OpenAI API 的应用示例。每个项目配 YouTube 视频讲解，依赖通过 requirements.txt 安装，API key 需自行填入 yml 文件，各项目另附单独 setup 指南。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ qxresearch 维护的 Python 实战教程仓库：收录 50 余个用约 10 行�
 
 ## 能力要点
 
-- 50+ 个约 10 行代码的 Python 应用，覆盖 GUI/视觉/API/PDF/语音
-- 一组基于 ChatGPT 与 Whisper API 的机器学习应用（聊天机器人、语音助手、微调等）
-- 每个项目配套 YouTube 视频讲解
+- 50+ 个约 10 行代码的 Python 应用示例，覆盖 ML/DL/GUI/CV/API 开发
+- 9 个基于 ChatGPT/OpenAI API 的应用示例（chatbot、Whisper、finetune 等）
+- 每个项目配 YouTube 视频讲解
+- pip install -r requirements.txt 一条命令安装依赖
 
 ## 适用场景
 
-- 初学者通过短代码样例学习 Python 应用开发
-- 参考 ChatGPT/Whisper API 的快速上手小项目
-- 参与 Hacktoberfest 贡献开源教程项目
+- 初学者通过短代码示例学习 Python 与机器学习
+- 参考 Whisper/ChatGPT API 的调用方式搭建语音助手或 chatbot
+- 配合 YouTube 视频系统学习代码实现细节
 
 ## 场景标签
 
@@ -37,7 +38,8 @@ qxresearch 维护的 Python 实战教程仓库：收录 50 余个用约 10 行�
 ## 证据(README 行号)
 
 > L5: Welcome to our GitHub repository featuring 50+ Python applications with only 10 lines of code! In this repository, y
-> L40: `chatGPT`
+> L11: qxresearch is an independent, non-commercial open-source AI and Python learning initiative maintained by @xiaowuc2.
+> L35: ### Machine Learning Applications
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `906deb913887` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `470c66b0490b` · [字段定义](../../DATASET.md)*

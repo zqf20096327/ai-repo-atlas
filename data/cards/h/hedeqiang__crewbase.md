@@ -1,6 +1,6 @@
 # hedeqiang/crewbase
 
-⭐ 8 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hedeqiang/crewbase) · 个人维护 · 中文 README
+⭐ 8 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hedeqiang/crewbase) · 个人维护 · 中文 README
 
 **本地优先的多 Agent 工作台：可审计地协作完成任务**
 

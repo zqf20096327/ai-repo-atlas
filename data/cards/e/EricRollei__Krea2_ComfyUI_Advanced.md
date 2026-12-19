@@ -1,6 +1,6 @@
 # EricRollei/Krea2_ComfyUI_Advanced
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRollei/Krea2_ComfyUI_Advanced) · 个人维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRollei/Krea2_ComfyUI_Advanced) · 个人维护
 
 **ComfyUI 自定义节点包：运行 Krea2 图像生成模型的全流程节点**
 

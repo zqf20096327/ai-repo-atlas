@@ -1,10 +1,10 @@
 # ximeiorg/Xime
 
-⭐ 1,536 · Kotlin · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ximeiorg/Xime) · [官网](https://ime.ximei.me) · 个人维护 · 中文 README
+⭐ 1,537 · Kotlin · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ximeiorg/Xime) · [官网](https://ime.ximei.me) · 个人维护 · 中文 README
 
-**基于 Rime 的安卓五笔/拼音输入法，含本地 AI 预测**
+**基于 Rime 的安卓中文输入法，带本地 AI 预测与手写/语音**
 
-构建在 Rime 引擎上的 Android 输入法，内置五笔 86/98、拼音及混合方案，支持通过方案市场或无线导入自定义方案（双拼、笔画等）。键盘布局覆盖 QWERTY、T9 拼音、笔画九键、手写、数字键盘与浮动键盘；语音输入为本地离线 zipformer2 ASR，另可通过插件接入在线 ASR。AI 部分为作者自设计的 Transformer 预测模型驱动的联想输入。提供 Lua 插件市场、WebDAV 同步、剪贴板管理；APK 按 arm64/armv7/x86_64/universal 分发，亦上架 F-Droid，并可从源码构建。
+基于 Rime 引擎的安卓输入法，内置五笔 86/98、拼音及混合方案，支持通过方案市场或无线导入自定义方案；键盘布局覆盖 QWERTY 全键盘、T9 拼音、笔画九键、手写、数字键盘与悬浮键盘。AI 部分：基于 Transformer 的本地预测文本模型加速输入，语音输入内置 zipformer2 离线流式 ASR 并可通过插件接入在线 ASR。提供插件市场（Lua 插件）、WebDAV 备份、剪贴板同步；要求 Android 9.0+，APK 按 CPU 架构分发，另有 Windows/Linux 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置五笔 86/98、拼音及混合方案，支持自定义方案导入
-- 本地离线 ASR（zipformer2），可插件扩展在线语音识别
-- Transformer 预测模型驱动的联想输入
-- Lua 插件市场（颜文字、表情、剪贴板同步、在线 ASR 等）
+- 内置五笔 86/98、拼音与混合方案，支持自定义方案导入
+- 基于 Transformer 的本地预测文本模型
+- 内置 zipformer2 离线流式 ASR，可插件扩展在线 ASR（FunAsr、火山）
+- Lua 插件市场、WebDAV 同步与剪贴板历史
 
 ## 适用场景
 
-- 在安卓上使用五笔/拼音输入并自定方案
-- 无网络环境下使用离线语音转文字输入
-- 通过 WebDAV 在多设备间备份与同步方案设置
+- 在安卓手机上使用五笔/拼音高效输入中文
+- 离线使用语音转文字输入
+- 通过 WebDAV 备份和同步输入方案与设置
+- 安装 Lua 插件扩展表情、剪贴板同步等功能
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9cfb1e50f5dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8b21341a0a1f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Interactive-Active-AI/NextTransformer
 
-⭐ 525 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Interactive-Active-AI/NextTransformer) · [官网](https://interactive-active-ai.github.io/NextTransformer/) · 组织维护 · 中文 README
+⭐ 523 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Interactive-Active-AI/NextTransformer) · [官网](https://interactive-active-ai.github.io/NextTransformer/) · 组织维护 · 中文 README
 
-**面向研究者的下一代 Transformer 架构训练与基准评测框架**
+**面向研究者的下一代 Transformer/LLM 统一评测与研究框架**
 
-在同一计算预算协议下训练和比较循环深度、稀疏/线性注意力、残差流变体与混合架构的语言模型：统一 49.152B token 数据、匹配训练 FLOPs 并全程审计，结果以可审计文件记录并提供学习曲线、排行榜与模型卡观测台。提供 PyPI 库统一接入 65 种 Dense/MoE 方法（PyTorch 与 Hugging Face Transformers 双 API），并设 Arena v2 供 AI agent 在相同规则下自主研究新架构。快速上手训练需 Linux、NVIDIA GPU 与约 600 GB 数据集。
+一个用于下一代 Transformer/LLM 架构研究的开源框架与基准平台：在相同数据（49.152B tokens）、相同训练 FLOPs 与相同检查点下训练与评估 65 种 Dense/MoE 架构方法，结果以可审计的文件记录形式发布。提供 PyPI 库与 PyTorch/Hugging Face Transformers 双 API、排行榜、observatory 可视化站点，以及供 AI agent 在同一协议下做架构研究的 Arena（带 MCP 工具、计量算力与研究轨迹）。GPU 训练路径依赖 Linux、NVIDIA GPU 与 uv 环境。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 65 种 Dense/MoE 方法统一 API，同一 ID 兼容 PyTorch 与 Hugging Face Transformers
-- 计算匹配协议：同数据、同 token 数、±1% FLOPs 匹配并全程审计
-- Arena v2 提供 MCP 工具、计量算力与研究轨迹的 agent 原生研究环境
-- 观测台提供学习曲线、排行榜、22 个 CORE 任务与模型卡
+- 统一框架接入 65 种 Dense/MoE 方法，PyTorch 与 HF Transformers 同 ID
+- compute-matched 训练协议（±1% 算力匹配、审计式结果记录）
+- Arena v2 支持 AI agent 自主架构研究（MCP 工具、计量算力、研究轨迹）
+- observatory 提供学习曲线、排行榜、模型图谱与模型卡
 
 ## 适用场景
 
-- 在固定训练预算下比较不同注意力/残差架构的语言模型
-- 在自己的模型中复用 HC、mHC、AttnRes 等方法实现
-- 让 AI agent 在统一协议下自主开展架构研究
-- 查阅已审计的 Dense/MoE 基线训练结果与模型权重
+- 在固定训练预算下公平对比不同注意力/残差/循环深度架构
+- 复现并贡献新的语言模型架构到统一排行榜
+- 让 AI agent 在同一协议下自动探索新架构
 
 ## 场景标签
 
-`模型评测` `模型训练` · 领域:评测与运维
+`模型评测` `模型训练` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3:  The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Tra
+> L25: result is an audited, file-backed record, and AI agents can research new architectures under the very same rules.
 > L50: Agent-native research: hand the arena task to your agent; the full version, Arena v2, has been live since November 
-> L80: (52 Dense, 13 MoE). Each method has the same ID in **PyTorch** and **Hugging Face Transformers**.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6479bfc6fd15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b7f4e0380d1d` · [字段定义](../../DATASET.md)*

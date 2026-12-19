@@ -1,6 +1,6 @@
 # agno-agi/agno
 
-⭐ 43,548 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/agno-agi/agno) · [官网](https://docs.agno.com) · 组织维护
+⭐ 43,554 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/agno-agi/agno) · [官网](https://docs.agno.com) · 组织维护
 
 **给企业构建和运行主动型 agent 的云平台**
 

@@ -1,10 +1,10 @@
 # RooAGI/Membrick
 
-⭐ 550 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
+⭐ 578 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
 
-**为 AI 编码 agent 提供跨会话持久记忆的本地存储层**
+**为 AI 编码 agent 提供跨会话持久化、可判时效的项目记忆层**
 
-开源、本地优先的 agent 记忆层：将项目的会话、决策、文档与代码存入 `.membrick/memory/` 共享存储，跨会话检索当前有效的答案而非相似的历史内容，捕获矛盾、过期声明与术语漂移。关键词加实体/图信号的检索，无嵌入、无向量库、无服务端部署。通过 cargo 安装 CLI，支持 MCP 工具、本地 dashboard、Python/Rust/HTTP 接入，适配 Claude Code、Codex、Gemini CLI 等 8 个 agent 环境。当前 v0.10.1，处于活跃开发中，发布路径使用启发式后端。
+本地优先的 agent 记忆层：把项目中的会话、决策、文档、代码存入 .membrick/memory/ 本地存储，检索时按 supersession 机制将当前有效证据排在被取代内容之前，并检测矛盾、过期声明与术语漂移。搜索为关键词加实体与图信号，无嵌入模型与向量库。提供 MCP 工具、CLI、Python/Rust API、本地 HTTP 服务与只读仪表盘；同一记忆可被 Claude Code、Codex、Gemini CLI 等 8 个 agent 共享。安装用 cargo install，另发布于 crates.io/npm/PyPI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个 agent 共享同一项目记忆存储，一个 agent 记录的决策对其他可见
-- 当前态检索：将现行证据排在被取代的旧指导之前，并附来源
-- 无嵌入/无向量库的关键词+实体+图信号检索，平均单次搜索 3.48ms（自报基准）
-- 本地只读 dashboard 展示记忆内容与搜索反馈
+- supersession 检索：区分当前有效答案与历史版本
+- 8 个 agent 共享同一本地项目记忆存储，数据不出本机
+- 无嵌入/向量库的关键词+实体+图检索，附本地仪表盘
+- 提供 MCP 工具、CLI、Python/Rust API 与 HTTP 服务
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编码 agent 记住架构决策与 API 约定的最新版本
-- 多个编码 agent 工具之间共享同一份项目记忆
-- 本地保存会话记录并检索，数据不出本机
+- 让编码 agent 跨会话记住项目决策的最新有效版本
+- 多个 agent 工具之间共享同一份项目记忆
+- 在本地检查和审计 agent 记忆内容
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: # Membrick: persistent memory for AI coding agents
-> L20: 8 agent harnesses. 1 shared project memory. No embedding, database, or
-> L44: - Remembers sessions, decisions, docs, and code across sessions
+> L17: # Membrick: persistent memory for AI coding agents
+> L24: Membrick is open-source, local-first **AI agent memory** for Claude Code,
+> L82: `membrick install` also installs 20 skills (`.claude/skills/`,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `05f4f11f683a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9224d5f54040` · [字段定义](../../DATASET.md)*

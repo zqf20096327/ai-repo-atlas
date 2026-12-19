@@ -1,6 +1,6 @@
 # volcengine/OpenViking
 
-⭐ 43,839 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
+⭐ 43,859 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
 
 **给 AI Agent 统一管理记忆、知识与技能的上下文数据库**
 

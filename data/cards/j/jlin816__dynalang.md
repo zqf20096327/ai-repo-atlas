@@ -1,6 +1,6 @@
 # jlin816/dynalang
 
-⭐ 425 · Python · 推送 2026-01-07 · [GitHub](https://github.com/jlin816/dynalang) · [官网](https://dynalang.github.io) · 个人维护
+⭐ 426 · Python · 推送 2026-01-07 · [GitHub](https://github.com/jlin816/dynalang) · [官网](https://dynalang.github.io) · 个人维护
 
 **ICML 2024 论文 Dynalang 官方代码：用语言辅助世界模型的强化学习智能体**
 

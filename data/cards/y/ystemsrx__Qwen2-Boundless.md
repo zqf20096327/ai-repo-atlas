@@ -1,6 +1,6 @@
 # ystemsrx/Qwen2-Boundless
 
-⭐ 294 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ystemsrx/Qwen2-Boundless) · [官网](https://huggingface.co/ystemsrx/Qwen2-Boundless) · 个人维护 · 中文 README
+⭐ 295 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ystemsrx/Qwen2-Boundless) · [官网](https://huggingface.co/ystemsrx/Qwen2-Boundless) · 个人维护 · 中文 README
 
 **面向中文对话研究的 Qwen2-1.5B 敏感话题微调模型**
 

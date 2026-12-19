@@ -1,6 +1,6 @@
 # dukeluo/awesome-awesome-ai
 
-⭐ 139 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dukeluo/awesome-awesome-ai) · 个人维护 · 中文 README
+⭐ 140 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dukeluo/awesome-awesome-ai) · 个人维护 · 中文 README
 
 **收集 AI 相关 awesome 清单的元目录（清单的清单）**
 

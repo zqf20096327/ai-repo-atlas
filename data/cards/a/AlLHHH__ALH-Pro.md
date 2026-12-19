@@ -1,6 +1,6 @@
 # AlLHHH/ALH-Pro
 
-⭐ 307 · C# · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/AlLHHH/ALH-Pro) · [官网](https://alhpro.cn/) · 个人维护 · 中文 README
+⭐ 307 · C# · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/AlLHHH/ALH-Pro) · [官网](https://alhpro.cn/) · 个人维护 · 中文 README
 
 **本地离线运行的图片/视频/音频 AI 增强工具**
 

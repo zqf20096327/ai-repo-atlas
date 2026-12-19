@@ -1,6 +1,6 @@
 # clearframes/mcp-observatory
 
-⭐ 113 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/clearframes/mcp-observatory) · [官网](https://clearframecode.com/observatory/?utm_source=mcp-observatory&utm_medium=github&utm_campaign=opensource) · 组织维护 · 中文 README
+⭐ 112 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/clearframes/mcp-observatory) · [官网](https://clearframecode.com/observatory/?utm_source=mcp-observatory&utm_medium=github&utm_campaign=opensource) · 组织维护 · 中文 README
 
 **MCP 服务器安全测试工具：扫描、审计、对比与回放**
 

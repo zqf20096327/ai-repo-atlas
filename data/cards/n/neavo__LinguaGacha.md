@@ -1,10 +1,10 @@
 # neavo/LinguaGacha
 
-⭐ 3,249 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/neavo/LinguaGacha) · [官网](https://github.com/neavo/LinguaGacha/wiki) · 个人维护 · 中文 README
+⭐ 3,281 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/neavo/LinguaGacha) · [官网](https://github.com/neavo/LinguaGacha/wiki) · 个人维护 · 中文 README
 
-**面向个人用户的游戏漫画音视频电子书 AI 翻译应用**
+**游戏/漫画/电子书/音视频全自动 AI 翻译桌面应用**
 
-LinguaGacha 是一个翻译应用：用户将待翻译文件拖入界面，通过接入的 AI 大模型接口自动完成翻译，无需人工介入。支持字幕、文档电子书、漫画图片、音视频等多类格式，以及 RPGMAKER、RenPy、Godot、Tyrano 等多种游戏引擎项目。提供术语表、文本保护、自定义提示词、AGENT 校对等功能，文件更新时可保留已有译文并补译变动内容。发布页提供 Windows/macOS/Linux 安装包；README 声明源码仅作展示，禁止集成、修改、分发与二次开发，发布翻译作品须注明出处。
+以 LLM 为翻译引擎的桌面应用：拖入待翻译文件或文件夹即可自动完成多语言互译，覆盖字幕（srt/ass 等）、文档电子书（pdf/epub 等）、漫画图片、音频视频及多种游戏引擎脚本格式。提供术语表、文本保护、自定义提示词、AGENT 校对等质量控制手段，支持命令行模式与更新后保留已有译文。源码仅作展示，禁止集成、修改与分发，需在发布作品中署名。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ LinguaGacha 是一个翻译应用：用户将待翻译文件拖入界面，通�
 
 ## 能力要点
 
-- 支持字幕、PDF/EPUB 等文档、漫画图片、音视频多类格式翻译
-- 覆盖 RPGMAKER、RenPy、Godot、Unity 等多款游戏引擎项目
-- 提供术语表、文本保护、自定义提示词与 AGENT 校对
-- 文件更新后可保留已有译文，补译新增变动内容
+- 全格式覆盖：字幕、PDF/EPUB、漫画图片、音视频、数十种游戏引擎
+- 术语表、文本保护与 AGENT 校对等质量控制机制
+- 文件更新后可保留已有译文并补译新增内容
+- 提供命令行模式，内置格式可在工作台批量翻译
 
 ## 适用场景
 
-- 把生肉游戏或漫画一键翻成熟肉
-- 批量翻译 EPUB 电子书和 SRT/ASS 字幕
-- 给音视频内容生成翻译
-- 游戏更新后保留旧译文只补译新内容
+- 把日文 GALGAME/RPGMAKER 游戏汉化
+- 批量翻译 EPUB 电子书和视频字幕
+- 翻译漫画图片中的对话文字
 
 ## 场景标签
 
- · 领域:翻译/本地化工具
+ · 领域:翻译工具/本地化
 
 ## 证据(README 行号)
 
 > L10: - LinguaGacha (/ˈlɪŋɡwə ˈɡɑːtʃə/)，翻译特化的次世代 `AGENT Harness` 👉👉 视频介绍 👈👈
-> L13:  - 无需人工介入，全自动多语言互译
-> L50:  - `MTool` `Tyrano` `Godot` `RenPy` `WOLFRPG` `GALGAME` `RPGMAKER` `ACTION GAME MAKER`
+> L73: - 启动应用，将 `待翻译的文件或文件夹` 拖入 `AGENT` 输入框，按下回车！
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d97d502f51f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3fc2e1153013` · [字段定义](../../DATASET.md)*

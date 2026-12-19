@@ -1,6 +1,6 @@
 # numisveinsson/SeqSeg
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/numisveinsson/SeqSeg) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/numisveinsson/SeqSeg) · 个人维护
 
 **给医学影像研究者：从 1-2 个种子点自动分割血管树**
 

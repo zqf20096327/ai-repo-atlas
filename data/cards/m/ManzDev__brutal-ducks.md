@@ -1,6 +1,6 @@
 # ManzDev/brutal-ducks
 
-⭐ 8 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/ManzDev/brutal-ducks) · [官网](https://manzdev.github.io/brutal-ducks/) · 个人维护
+⭐ 9 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/ManzDev/brutal-ducks) · [官网](https://manzdev.github.io/brutal-ducks/) · 个人维护
 
 **回合制大炮对战游戏：Worms 风格的鸭子射击克隆**
 

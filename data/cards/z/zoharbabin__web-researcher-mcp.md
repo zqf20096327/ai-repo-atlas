@@ -1,6 +1,6 @@
 # zoharbabin/web-researcher-mcp
 
-⭐ 108 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zoharbabin/web-researcher-mcp) · [官网](https://zoharbabin.com/web-researcher-mcp/) · 个人维护
+⭐ 109 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zoharbabin/web-researcher-mcp) · [官网](https://zoharbabin.com/web-researcher-mcp/) · 个人维护
 
 **给 Claude/Cursor 等 MCP 客户端提供联网检索与引文核查的本地服务器**
 

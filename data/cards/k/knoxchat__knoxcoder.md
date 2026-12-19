@@ -1,6 +1,6 @@
 # knoxchat/knoxcoder
 
-⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/knoxchat/knoxcoder) · [官网](https://knoxos.com) · 组织维护
+⭐ 50 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/knoxchat/knoxcoder) · [官网](https://knoxos.com) · 组织维护
 
 **内置受治理编码代理的企业 VS Code 衍生编辑器**
 

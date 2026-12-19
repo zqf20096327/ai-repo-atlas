@@ -1,6 +1,6 @@
 # aradfarahani/Remote-Sensing
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
+⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
 
 **Python 遥感图像处理与分析方法示例集：覆盖导入到 CNN 分类**
 

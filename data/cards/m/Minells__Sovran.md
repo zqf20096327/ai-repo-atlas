@@ -1,6 +1,6 @@
 # Minells/Sovran
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Minells/Sovran) · [官网](https://minells.github.io/Sovran-Website) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接自建模型服务器的 VS Code 开源编程 Agent**
 
@@ -11,7 +11,7 @@ VS Code 扩展形式的 AI 编程 Agent，面向已自建模型服务器的开�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

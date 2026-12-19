@@ -1,10 +1,10 @@
 # gptme/gptme
 
-⭐ 4,511 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
+⭐ 4,512 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
 
-**在终端运行的本地优先 AI Agent，可写代码、执行命令、浏览网页**
+**在终端运行的 AI agent：用本地工具写代码、执行命令、浏览网页**
 
-一个在任意有终端的环境（本地笔记本、SSH、tmux、无头服务器、CI）运行的命令行个人 AI Agent。内置 shell、Python、文件读写/patch、Playwright 浏览器、视觉、桌面控制、GitHub、tmux、MCP 等工具集，支持插件、技能（Anthropic 格式）与 Lessons 扩展体系，可作 MCP 客户端与 MCP 服务端，并支持通过 ACP 接入 Zed/JetBrains 编辑器。提供 Web UI、REST API 服务器、gptme-agent-template 持久自主 Agent 脚手架。面向开发者的编码与知识型工作场景。
+以 CLI 为核心的个人 AI agent，可在笔记本、ssh、tmux、无头服务器与 CI 流水线中运行；内置 shell、Python、文件读写补丁、浏览器（Playwright）、视觉、计算机操作等工具，输出回喂以支持自我修正。采用 provider-agnostic 设计，支持多家 LLM API、订阅账号接入或经 Ollama 等本地运行。提供 TUI、Web UI、REST API 服务端与 MCP/ACP 双向集成，并附持久自主 agent 脚手架（agent-template）。通过 pipx 安装，桌面端提供 Linux/macOS/Windows 应用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内置 20+ 工具：shell、ipython、patch/morph、browser、vision、computer、subagent、mcp 等
-- 插件、Skills、Lessons、Hooks 分层扩展体系
-- 双向 MCP（客户端与服务端）与 ACP 编辑器集成
-- gptme-agent-template 提供持久自主 Agent 脚手架（运行循环、记忆、多 Agent 协调）
+- 内置 20+ 工具：shell、ipython、patch/morph、browser、computer、subagent、MCP 等
+- Provider-agnostic：Anthropic/OpenAI/Google/DeepSeek/OpenRouter 等，或本地经 Ollama、llama.cpp 运行
+- 分层扩展系统：Python 插件、Anthropic 格式 skills、lessons 上下文注入、hooks
+- MCP 双向（客户端+服务端）、ACP 协议、跨 harness 共享记忆
 
 ## 适用场景
 
-- 在终端让 Agent 直接写代码、运行命令并自我修正
-- 在 Zed/JetBrains 编辑器中作为编码 Agent 使用
-- 搭建持续运行的持久自主 Agent（定时/事件驱动）
-- 通过 MCP 将本地 shell/Python 工具暴露给 Claude Desktop、Cursor 等客户端
+- 在终端里让 agent 写代码、执行命令并自我修正
+- 在 ssh/无头服务器/CI 中运行脚本化 agent 任务
+- 搭建持续运行的持久自主 agent（定时任务、任务队列、多 agent 协作）
+- 自托管 Web UI 通过浏览器与 agent 对话
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `编码 Agent` `浏览器自动化` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L49: 📜 A personal AI agent that runs anywhere a terminal runs — your laptop,
-> L52: vision, and everything else an agent needs.
-> L153:  - Executes code in your local environment with the [shell][docs-tools-shell] and [python][docs-tools-python] tool
+> L51: Provider-agnostic, local-first, and unconstrained: ships with shell, Python, web,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `eb6e2c6cd0af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e5fc885f4cd2` · [字段定义](../../DATASET.md)*

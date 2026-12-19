@@ -1,6 +1,6 @@
 # adriannoes/awesome-agentic-ai
 
-⭐ 114 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adriannoes/awesome-agentic-ai) · 个人维护
+⭐ 116 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adriannoes/awesome-agentic-ai) · 个人维护
 
 **面向产品构建者的 Agentic AI 资源知识库：技能、论文、教材聚合**
 

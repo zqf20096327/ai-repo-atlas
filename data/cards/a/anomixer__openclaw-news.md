@@ -1,6 +1,6 @@
 # anomixer/openclaw-news
 
-⭐ 41 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/anomixer/openclaw-news) · [官网](https://anomixer.github.io/openclaw-news/) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/anomixer/openclaw-news) · [官网](https://anomixer.github.io/openclaw-news/) · 个人维护 · 中文 README
 
 **面向 OpenClaw 生态的每日新闻志，附 Ollama 安装指南**
 

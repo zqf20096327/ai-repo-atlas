@@ -1,6 +1,6 @@
 # buttercannfly/heizi-shuohua
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/buttercannfly/heizi-shuohua) · [官网](https://heizi-shuohua.pages.dev) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/buttercannfly/heizi-shuohua) · [官网](https://heizi-shuohua.pages.dev) · 个人维护 · 中文 README
 
 **让 AI 编码助手只凭证据毒舌审计网站/仓库/代码的 Agent 技能**
 

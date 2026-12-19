@@ -1,6 +1,6 @@
 # juxhinr/bindwidth
 
-⭐ 109 · JavaScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/juxhinr/bindwidth) · [官网](https://juxhinr.github.io/bindwidth/) · 个人维护
+⭐ 108 · JavaScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/juxhinr/bindwidth) · [官网](https://juxhinr.github.io/bindwidth/) · 个人维护
 
 **面向私有化本地 LLM 部署的约束测算与 TCO 计算器**
 

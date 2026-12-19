@@ -1,6 +1,6 @@
 # MWDLH/kaleidosec
 
-⭐ 27 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MWDLH/kaleidosec) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MWDLH/kaleidosec) · 个人维护 · 中文 README
 
 **给 AI Agent 的渗透测试决策协议插件：取舍路径、控制节奏、及时止损**
 

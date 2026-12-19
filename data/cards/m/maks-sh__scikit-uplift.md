@@ -1,6 +1,6 @@
 # maks-sh/scikit-uplift
 
-⭐ 823 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护 · 中文 README
+⭐ 823 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护 · 中文 README
 
 **面向营销场景的 Python uplift 建模库**
 

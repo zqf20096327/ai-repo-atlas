@@ -1,6 +1,6 @@
 # clidey/deptrust
 
-⭐ 62 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/clidey/deptrust) · 组织维护
+⭐ 62 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/clidey/deptrust) · 组织维护
 
 **面向开发者的多生态包版本漏洞检查 CLI 与 MCP 服务器**
 

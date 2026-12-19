@@ -1,6 +1,6 @@
 # AgentAnycast/agentanycast
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AgentAnycast/agentanycast) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AgentAnycast/agentanycast) · 组织维护
 
 **给 AI Agent 提供跨网络 P2P 互联与任务路由的基础设施**
 

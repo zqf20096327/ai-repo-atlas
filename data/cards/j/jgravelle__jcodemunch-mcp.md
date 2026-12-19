@@ -1,10 +1,10 @@
 # jgravelle/jcodemunch-mcp
 
-⭐ 2,913 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
+⭐ 2,916 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
 
 **为 AI agent 提供符号级代码检索的本地 MCP 服务器**
 
-基于 tree-sitter AST 解析的 MCP 服务器，对代码库建立一次本地索引后，让 agent 按函数、类、方法等符号精确获取源码片段而非整文件读取。提供 search_symbols、get_symbol_source、get_call_hierarchy、get_blast_radius 等工具，默认安装只暴露六个工具门面。通过 uv 安装运行，`init` 自动写入各客户端配置；README 给出基于 tiktoken 的 token 节省基准测试及复现脚本。许可为个人使用免费、商业使用需购买商业许可。
+基于 tree-sitter AST 解析的 MCP 服务器：对代码库建立一次本地索引，存储符号元数据（签名、类型、限定名、字节偏移），agent 通过 search_symbols、get_symbol_source、get_call_hierarchy、get_blast_radius 等工具按符号取回精确代码而非整文件，以降低上下文窗口消耗。本地运行，支持 Claude Code、Cursor、VS Code 等 MCP 客户端，init 可写入各客户端配置。个人使用免费，商业使用需购买许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 基于 tree-sitter 的符号级索引与按需精确取源（字节级偏移）
-- get_blast_radius / find_importers 等结构化查询，无需 IDE 运行
-- 默认六工具门面，`surface` 命令可查看实际暴露的工具集
-- 提供预构建 starter packs 跳过常用框架的首次索引
+- tree-sitter AST 解析，按符号精确取回函数/类源码
+- get_blast_radius 跨索引仓库报告变更影响范围
+- init 自动写入各 MCP 客户端配置，本地索引无需联网
+- starter packs 预建常见框架索引，跳过首次索引
 
 ## 适用场景
 
-- 让 coding agent 按符号取代码，减少上下文窗口占用
-- 改动前评估影响面：哪些文件和符号会受影响
-- 在多个已索引仓库间查询调用层级与死代码
+- 让 coding agent 只取所需函数源码而非整个文件
+- 在改动前查询某符号的调用层级与影响范围
+- 多仓库间通过结构化查询定位代码
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码辅助
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **An MCP server that retrieves source code by symbol, not by file, using tree-sitter AST parsing.** It uses 96.3% fe
-> L28: **jCodeMunch indexes a codebase once and lets agents retrieve only the exact code they need**: functions, classes, 
-> L164: Using Cursor, Windsurf, Codex CLI, JetBrains AI Assistant, Junie, Antigravity, Gemini CLI, Qwen Code, Kiro, Cline,
+> L9: Works with **Claude Code**, **Cursor**, **VS Code**, **Codex CLI**, **Windsurf**, **Continue**, and any MCP-compatib
+> L30: **jCodeMunch indexes a codebase once and lets agents retrieve only the exact code they need**: functions, classes, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d19f53f1e29f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `01bb9fac73b3` · [字段定义](../../DATASET.md)*

@@ -1,17 +1,17 @@
 # theopenco/llmgateway
 
-⭐ 1,784 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/theopenco/llmgateway) · [官网](https://llmgateway.io) · 组织维护
+⭐ 1,785 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/theopenco/llmgateway) · [官网](https://llmgateway.io) · 组织维护
 
-**面向开发者的 LLM API 网关：统一接口路由管理多供应商请求**
+**统一 API 网关：路由、回退并追踪多提供商 LLM 请求**
 
-开源 LLM API 网关，作为应用与各 LLM 供应商之间的中间件：将请求路由到 OpenAI、Anthropic、Google Vertex AI 等多个供应商，集中管理 API key，跟踪 token 用量与成本，分析性能指标。API 兼容 OpenAI 格式以便迁移。提供托管版（llmgateway.io）与自托管两种使用方式；自托管通过 Docker 运行统一镜像（含 PostgreSQL、Redis 卷），开发环境用 pnpm 构建 monorepo（Next.js 前端、Hono 后端、网关路由服务）。采用双许可，企业功能包括计费管理、全量请求留存、团队组织管理等。
+开源 LLM 网关：应用以 OpenAI 或 Anthropic 风格请求发往网关，由其路由到聊天、图像、视频、音频与嵌入模型。提供 drop-in 兼容 API、自动回退、每次响应附带成本、用量分析、预算与限额；可使用托管版本或自托管。自托管以统一容器运行 UI、API、网关、PostgreSQL 与 Redis 全栈，也支持 Docker Compose 或 Kubernetes 部署。核心功能采用 AGPLv3 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一 API 接口，兼容 OpenAI API 格式以便迁移
-- 多供应商路由：OpenAI、Anthropic、Google Vertex AI 等
-- 用量分析：跟踪请求数、token、响应时间与成本
-- 提供托管版与 Docker 自托管两种部署方式
+- OpenAI/Anthropic 风格兼容 API，改 base URL 即接入
+- 自动回退、每次响应返回成本、用量分析、预算与限额
+- 单容器自托管全栈（UI/API/网关/PostgreSQL/Redis）
+- 支持聊天、图像、视频、音频与嵌入模型路由
 
 ## 适用场景
 
-- 用一个网关统一接入多个 LLM 供应商并管理 API key
-- 跟踪和分析团队 LLM 调用的用量与成本
-- 在不改代码的情况下切换或对比不同模型
+- 用一个统一 API 接入多家模型提供商
+- 为 LLM 请求配置自动回退与成本追踪
+- 统计与限制团队/应用的模型用量与预算
+- 自托管网关管理组织内的模型调用
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: LLM Gateway is an open-source API gateway for Large Language Models (LLMs). It acts as a middleware between your app
-> L82: - `apps/gateway`: API gateway for routing LLM requests
-> L94: LLMGateway is available under a dual license:
+> L4:  Open-source gateway to route, fall back, and track the cost of every model request.
+> L15:  Your app sends OpenAI or Anthropic style requests to LLM Gateway, which routes them to chat, image, video, audio a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `19698f3e29b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `43a85224566d` · [字段定义](../../DATASET.md)*

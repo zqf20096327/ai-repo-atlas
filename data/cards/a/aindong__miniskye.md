@@ -1,6 +1,6 @@
 # aindong/miniskye
 
-⭐ 31 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aindong/miniskye) · 个人维护
+⭐ 37 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aindong/miniskye) · 个人维护
 
 **用你选的模型操控 Android/iPhone 的手机 Agent**
 

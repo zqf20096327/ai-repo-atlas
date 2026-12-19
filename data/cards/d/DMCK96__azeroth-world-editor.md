@@ -1,6 +1,6 @@
 # DMCK96/azeroth-world-editor
 
-⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/DMCK96/azeroth-world-editor) · [官网](https://dmck96.github.io/azeroth-world-editor/) · 个人维护
+⭐ 23 · TypeScript · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/DMCK96/azeroth-world-editor) · [官网](https://dmck96.github.io/azeroth-world-editor/) · 个人维护
 
 **AzerothCore 服务器的 3D 世界与任务编辑器，支持 MCP AI 助手**
 

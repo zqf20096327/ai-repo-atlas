@@ -1,10 +1,10 @@
 # antflydb/antfly
 
-⭐ 542 · Zig · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/antflydb/antfly) · [官网](https://antfly.io) · 组织维护
+⭐ 542 · Zig · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/antflydb/antfly) · [官网](https://antfly.io) · 组织维护
 
-**面向搜索/RAG 开发者的内建推理搜索数据库**
+**内置搜索与推理引擎的开源数据库：全文/向量/图检索一体化**
 
-Zig 编写的开源搜索与推理数据库，在同一张表上承载 BM25 全文、稠密/稀疏向量与图遍历索引；分块、嵌入、重排、转录、OCR 等模型以进程内方式运行，写入数据时自动生成向量、分块、实体与图边。支持单文件、单节点热备、多 Raft 集群与对象存储 serverless 四种部署形态，并内建带流式输出的 RAG agent 与自然语言转结构化查询的 agent。提供 CLI、可嵌入 C API 与多语言绑定、SDK、React 组件及 Postgres 扩展，另有托管版 Antfly Cloud。
+用 Zig 编写的搜索与推理数据库，同一张表上承载 BM25 全文、稠密与稀疏向量索引及图遍历；写入数据时自动生成嵌入、分块、实体与图边。分块、嵌入、重排、转录、OCR 等模型在进程内运行，内置带流式输出、工具调用与置信度评分的 RAG Agent 与自然语言转查询的 Agent。部署形态包括单文件 `.aflite`、单节点热备、multi-Raft 集群与（开发中的）对象存储 serverless；提供 CLI、C API 嵌入库及 Go/Python/Rust/TypeScript 绑定，并附 PostgreSQL 扩展与 React 搜索组件。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Zig 编写的开源搜索与推理数据库，在同一张表上承载 BM25 全�
 
 ## 能力要点
 
-- 混合检索：BM25、稠密（RaBitQ 压缩）与稀疏（SPLADE）向量一次查询融合
-- 内建 RAG agent：流式、多轮对话、工具调用（图遍历与 Exa 网络搜索）、置信度打分
-- 内建推理运行时：GGUF、safetensors、ONNX 本地推理，支持 LoRA/QLoRA/DPO 等微调配方
-- 多形态部署：单 .aflite 文件、热备单节点、多 Raft 集群、serverless（开发中）
+- 同一查询内融合 BM25、稠密（RaBitQ/SPFresh）与稀疏（SPLADE）向量检索
+- 进程内推理运行时：嵌入、重排（ColBERT/ColQwen2）、OCR、转录、生成
+- 内置 RAG Agent（流式、多轮、工具调用、Exa 网络搜索）与查询构建 Agent
+- multi-Raft 分布式架构，含 TLA+ 形式化规约与 Jepsen 风格混沌测试
 
 ## 适用场景
 
 - 搭建混合检索与 RAG 问答应用
-- 把 PostgreSQL 表通过 CDC 镜像进搜索引擎
-- 在一个向量空间中索引并检索图像、音频、视频
-- 通过 psql 兼容协议或 SQL 查询搜索索引
+- 将 PostgreSQL 表通过 CDC 镜像进搜索引擎
+- 多模态图像/音频/视频向量检索
+- 为 agent 提供带证据的时间性记忆与检索后端
 
 ## 场景标签
 
-`RAG` `语义搜索` `多模态` · 领域:知识与检索
+`RAG` `语义搜索` `向量数据库` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Antfly is an open-source search-and-inference database written in Zig. One engine carries full-text (BM25), dense, a
-> L69: - **RAG agents** — built-in retrieval-augmented generation with streaming, multi-turn chat, tool calling (graph tra
-> L87: - **Bring your own models** — Ollama, OpenAI, OpenRouter, Cohere, Bedrock, Gemini, Vertex AI, or run models locally
+> L70: - **RAG agents** — built-in retrieval-augmented generation with streaming, multi-turn chat, tool calling (graph tra
+> L88: - **Bring your own models** — Ollama, OpenAI, OpenRouter, Cohere, Bedrock, Gemini, Vertex AI, or run models locally
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `33ef59cc38cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fa9eb35ca482` · [字段定义](../../DATASET.md)*

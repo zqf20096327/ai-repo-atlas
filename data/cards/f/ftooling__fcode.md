@@ -1,6 +1,6 @@
 # ftooling/fcode
 
-⭐ 176 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
+⭐ 179 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
 **面向开发者的原生 Rust 编码 Agent：CLI/TUI/桌面三形态**
 

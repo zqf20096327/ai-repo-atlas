@@ -1,10 +1,10 @@
 # juyterman1000/entroly
 
-⭐ 495 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
+⭐ 495 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
 
-**面向编码 Agent 与 LLM 应用的本地上下文压缩与核验层**
+**给编码 agent 与 LLM 应用做本地上下文预算、证据恢复与核对的效率层**
 
-Entroly 为 AI 编码代理和 LLM 应用提供令牌效率工具：在令牌预算内选择证据片段，生成 Context Receipts 记录保留与省略内容及原因，并从本地内容寻址存储恢复被省略的原始字节；WITNESS 可标记无来源支撑的声明，entroly-work resume 可从仓库证据重建另一代理未完成的工作。通过代理拦截 API 流量或编辑器 prompt hook 运行，不改代码、可保留现有模型与代理配置。提供 pip/npm/brew/docker 等多种安装路径，Apache-2.0 许可。
+Entroly 以本地优先方式为 AI 编码 agent 与 LLM 应用提供 token 效率工具：Context Assurance 在 token 预算内选择证据，Context Receipts 记录保留/省略内容及原因，并可从内容寻址本地存储恢复被省略的原始字节；WITNESS 核对回答与源码，entroly-work resume 支持跨 agent 恢复未完成任务。通过 pip/npm/brew/Docker/Rust 源码构建分发，可经代理路由 API 流量或以 MCP、宿主 hook 集成，无需更换现有模型与 agent。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Entroly 为 AI 编码代理和 LLM 应用提供令牌效率工具：在令牌预
 
 ## 能力要点
 
-- 令牌预算内的上下文选择与可恢复压缩（receipt 记录省略原因）
-- 本地内容寻址存储逐字节恢复被省略源码
-- WITNESS 声明核验与 entroly-work 跨代理工作恢复
-- 本地代理拦截 API 流量并导出 OpenTelemetry 用量/成本指标
+- Context Receipts 记录保留与省略原因，支持从本地存储逐字节恢复省略源码
+- WITNESS 标记无来源支持的声明，配合精确恢复核对源保真度
+- entroly-work resume 从仓库证据重建另一 agent 未完成的工作
+- 本地代理压缩超长会话，前缀字节稳定以保留 provider 缓存
 
 ## 适用场景
 
-- 长会话逼近上下文上限时自动压缩工具输出并保留前缀缓存
-- 核验代理回答是否有源码依据，标记无支撑声明
-- 切换编码代理后从仓库证据恢复未完成任务
-- 检查代理请求的输入/输出/缓存令牌与成本
+- 编码上下文超出预算时选择并恢复被省略的代码片段
+- 核对 agent 回答是否有源码依据
+- 任务中途切换编码 agent 并恢复工作状态
+- 经本地代理检查 provider 用量与账单构成
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Entroly 为 AI 编码代理和 LLM 应用提供令牌效率工具：在令牌预
 
 > L44:  Open source. Works through VS Code, Claude Code, Cursor, Codex, OpenClaw, GitHub Copilot, Aider, and OpenAI/Anthro
 > L65: Entroly provides token-efficiency tooling for AI coding agents and LLM apps.
-> L87: tools that an agent may skip; API traffic is intercepted only when it is routed
+> L191: |**"I have an API key and my own app."** *(proxy user)*|`entroly proxy` → point `ANTHROPIC_BASE_URL` / `OPENAI_BAS
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8521a5716c87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c90a3692d17d` · [字段定义](../../DATASET.md)*

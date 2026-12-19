@@ -1,6 +1,6 @@
 # Mahiron-hq/ai-dns
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 个人维护
 
 **为 ChatGPT/Claude/Gemini 用户自动挑选可用 smart DNS 并精确回滚的 Windows/Linux 工具**
 

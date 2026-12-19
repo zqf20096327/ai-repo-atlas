@@ -1,6 +1,6 @@
 # reacher-z/vidground
 
-⭐ 54 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护
 
 **视频问答数据集的纯文本探针过滤库：剔除无需看视频即可作答的样本**
 

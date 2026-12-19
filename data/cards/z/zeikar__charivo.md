@@ -1,6 +1,6 @@
 # zeikar/charivo
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
 
 **TypeScript 框架：为 AI VTuber/伴侣构建 Live2D 形象与语音**
 

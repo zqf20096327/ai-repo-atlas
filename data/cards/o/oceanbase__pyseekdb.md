@@ -1,6 +1,6 @@
 # oceanbase/pyseekdb
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/oceanbase/pyseekdb) · [官网](https://seekdb.ai) · 组织维护 · 中文 README
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/oceanbase/pyseekdb) · [官网](https://seekdb.ai) · 组织维护 · 中文 README
 
 **面向 seekdb/OceanBase 开发者的向量检索 Python SDK**
 

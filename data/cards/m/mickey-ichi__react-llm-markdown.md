@@ -1,6 +1,6 @@
 # mickey-ichi/react-llm-markdown
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mickey-ichi/react-llm-markdown) · [官网](https://mickey-ichi.github.io/react-llm-markdown/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mickey-ichi/react-llm-markdown) · [官网](https://mickey-ichi.github.io/react-llm-markdown/) · 个人维护
 
 **为 LLM 输出打造的安全 Markdown React/React Native 渲染组件**
 

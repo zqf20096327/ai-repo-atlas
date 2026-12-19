@@ -1,6 +1,6 @@
 # fundamental-research-labs/langdag
 
-⭐ 34 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fundamental-research-labs/langdag) · [官网](https://langdag.com) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fundamental-research-labs/langdag) · [官网](https://langdag.com) · 个人维护
 
 **把 LLM 对话持久化为 DAG 的 Go 工具与 API 服务**
 

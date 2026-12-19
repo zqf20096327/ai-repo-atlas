@@ -1,6 +1,6 @@
 # evilayman/opencode-raven
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/evilayman/opencode-raven) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/evilayman/opencode-raven) · 个人维护
 
 **为 OpenCode 用户将杂乱工具调用委托给子会话，压缩上下文占用**
 

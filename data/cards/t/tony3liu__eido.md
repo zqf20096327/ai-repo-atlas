@@ -1,6 +1,6 @@
 # tony3liu/eido
 
-⭐ 282 · Rust · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/tony3liu/eido) · [官网](https://cairno.cn/eido/) · 个人维护 · 中文 README
+⭐ 268 · Rust · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/tony3liu/eido) · [官网](https://cairno.cn/eido/) · 个人维护 · 中文 README
 
 **面向 macOS 用户的 AI 工作区：会话为中心完成任务**
 

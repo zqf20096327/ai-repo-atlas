@@ -1,6 +1,6 @@
 # kaifaty/GothicAI
 
-⭐ 26 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 组织维护
+⭐ 26 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 组织维护
 
 **为《哥特王朝2》提供 LLM 驱动 NPC 对话与语音的开源模组**
 

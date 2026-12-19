@@ -1,6 +1,6 @@
 # Yunado/dsh-local-qol
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Yunado/dsh-local-qol) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yunado/dsh-local-qol) · 个人维护
 
 **为 DeepSeek Harness 提供本地 Qwen3.8 运行增强的插件**
 

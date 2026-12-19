@@ -1,6 +1,6 @@
 # xggaxlc/pi-bot
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xggaxlc/pi-bot) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/xggaxlc/pi-bot) · 个人维护 · 中文 README
 
 **自托管多智能体平台：在自己的机器上长期运行一队 AI Bot**
 

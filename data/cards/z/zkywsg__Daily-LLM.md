@@ -1,6 +1,6 @@
 # zkywsg/Daily-LLM
 
-⭐ 874 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/zkywsg/Daily-LLM) · 个人维护 · 中文 README
+⭐ 875 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/zkywsg/Daily-LLM) · 个人维护 · 中文 README
 
 **从零系统学机器学习/深度学习/大模型的开源教程仓库**
 

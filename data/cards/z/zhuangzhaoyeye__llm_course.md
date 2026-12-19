@@ -1,6 +1,6 @@
 # zhuangzhaoyeye/llm_course
 
-⭐ 73 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuangzhaoyeye/llm_course) · [官网](https://zhuangzhaoyeye.github.io/llm-course/) · 个人维护 · 中文 README
+⭐ 74 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuangzhaoyeye/llm_course) · [官网](https://zhuangzhaoyeye.github.io/llm-course/) · 个人维护 · 中文 README
 
 **写给算法工程师的大模型课程，用数字把机制算清楚**
 

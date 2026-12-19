@@ -1,6 +1,6 @@
 # vbdi/divprune
 
-⭐ 97 · Python · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/vbdi/divprune) · 个人维护
+⭐ 98 · Python · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/vbdi/divprune) · 个人维护
 
 **面向大型多模态模型的多样性视觉 token 剪枝方法（CVPR 2025）**
 

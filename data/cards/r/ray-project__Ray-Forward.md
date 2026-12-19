@@ -1,6 +1,6 @@
 # ray-project/Ray-Forward
 
-⭐ 37 · Apache-2.0 · 推送 2025-12-25 · [GitHub](https://github.com/ray-project/Ray-Forward) · 组织维护 · 中文 README
+⭐ 38 · Apache-2.0 · 推送 2025-12-25 · [GitHub](https://github.com/ray-project/Ray-Forward) · 组织维护 · 中文 README
 
 **Ray Forward 年度社区活动资源汇总页**
 

@@ -1,6 +1,6 @@
 # magicnight/Mac-MLX
 
-⭐ 92 · Swift · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/magicnight/Mac-MLX) · [官网](https://macmlx.app/) · 个人维护
+⭐ 93 · Swift · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/magicnight/Mac-MLX) · [官网](https://macmlx.app/) · 个人维护
 
 **Apple Silicon 上的原生 macOS 本地 LLM 推理应用与 CLI**
 

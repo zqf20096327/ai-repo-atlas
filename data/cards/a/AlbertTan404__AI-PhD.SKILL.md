@@ -1,6 +1,6 @@
 # AlbertTan404/AI-PhD.SKILL
 
-⭐ 34 · 推送 2026-11-27 · [GitHub](https://github.com/AlbertTan404/AI-PhD.SKILL) · [官网](https://www.xiaohongshu.com/user/profile/673b4c44000000001d02d37e) · 个人维护 · 中文 README
+⭐ 35 · 推送 2026-11-27 · [GitHub](https://github.com/AlbertTan404/AI-PhD.SKILL) · [官网](https://www.xiaohongshu.com/user/profile/673b4c44000000001d02d37e) · 个人维护 · 中文 README
 
 **面向 AI 博士生与研究者的科研方法开放笔记集**
 

@@ -1,6 +1,6 @@
 # theopenbee/openbee
 
-⭐ 56 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/theopenbee/openbee) · [官网](https://www.theopenbee.com/) · 个人维护 · 中文 README
+⭐ 57 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/theopenbee/openbee) · [官网](https://www.theopenbee.com/) · 个人维护 · 中文 README
 
 **把 agent CLI 编排为常驻多智能体团队的自托管协调器**
 

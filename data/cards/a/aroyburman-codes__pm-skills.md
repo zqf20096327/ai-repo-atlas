@@ -1,6 +1,6 @@
 # aroyburman-codes/pm-skills
 
-⭐ 30 · MIT · 推送 2026-02-17 · [GitHub](https://github.com/aroyburman-codes/pm-skills) · 个人维护
+⭐ 31 · MIT · 推送 2026-02-17 · [GitHub](https://github.com/aroyburman-codes/pm-skills) · 个人维护
 
 **面向 AI 产品经理的 17 个结构化工作流技能包**
 

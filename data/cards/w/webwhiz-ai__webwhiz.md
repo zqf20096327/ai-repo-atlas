@@ -1,6 +1,6 @@
 # webwhiz-ai/webwhiz
 
-⭐ 1,044 · TypeScript · AGPL-3.0 · 推送 2026-01-08 · [GitHub](https://github.com/webwhiz-ai/webwhiz) · [官网](https://www.webwhiz.ai/) · 组织维护
+⭐ 1,045 · TypeScript · AGPL-3.0 · 推送 2026-01-08 · [GitHub](https://github.com/webwhiz-ai/webwhiz) · [官网](https://www.webwhiz.ai/) · 组织维护
 
 **自托管工具：用网站数据训练 ChatGPT 构建客服聊天机器人**
 

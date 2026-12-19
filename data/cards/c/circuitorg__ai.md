@@ -1,6 +1,6 @@
 # circuitorg/ai
 
-⭐ 3 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/circuitorg/ai) · [官网](https://docs.circuit.org) · 组织维护
+⭐ 3 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/circuitorg/ai) · [官网](https://docs.circuit.org) · 组织维护
 
 **为 AI 助手接入 Circuit 自托管交易平台提供 MCP 清单与技能**
 

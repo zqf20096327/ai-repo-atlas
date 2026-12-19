@@ -1,6 +1,6 @@
 # Wenaixi/dsh-superpower
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
 
 **为 dsh 用户注入 15 个 obra/superpowers 工程纪律技能的插件**
 

@@ -1,6 +1,6 @@
 # mmis1000/asmr-ai-translator-ja2zh
 
-⭐ 22 · TypeScript · 推送 2026-04-13 · [GitHub](https://github.com/mmis1000/asmr-ai-translator-ja2zh) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · 推送 2026-04-13 · [GitHub](https://github.com/mmis1000/asmr-ai-translator-ja2zh) · 个人维护 · 中文 README
 
 **将日语 ASMR 音频转录并翻译为中文的 CLI 流水线**
 

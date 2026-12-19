@@ -1,6 +1,6 @@
 # Hredo/ai-command-center
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Hredo/ai-command-center) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Hredo/ai-command-center) · 个人维护
 
 **本地桌面控制台：集中管理你的 AI 模型、CLI 代理与项目**
 

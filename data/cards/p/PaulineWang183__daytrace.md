@@ -1,6 +1,6 @@
 # PaulineWang183/daytrace
 
-⭐ 86 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/PaulineWang183/daytrace) · 个人维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/PaulineWang183/daytrace) · 个人维护 · 中文 README
 
 **面向学生与知识工作者的本地优先 AI 桌面时间规划助手**
 

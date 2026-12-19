@@ -1,6 +1,6 @@
 # ServiceNow/BrowserGym
 
-⭐ 1,463 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ServiceNow/BrowserGym) · 组织维护
+⭐ 1,464 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ServiceNow/BrowserGym) · 组织维护
 
 **Web agent 研究的 Gym 环境框架：统一基准与任务接口**
 

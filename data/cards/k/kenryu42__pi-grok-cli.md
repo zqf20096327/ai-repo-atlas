@@ -1,6 +1,6 @@
 # kenryu42/pi-grok-cli
 
-⭐ 28 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/kenryu42/pi-grok-cli) · [官网](https://pi.dev/packages/pi-grok-cli) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/kenryu42/pi-grok-cli) · [官网](https://pi.dev/packages/pi-grok-cli) · 个人维护
 
 **让 pi 编码 agent 使用 X Premium/SuperGrok 订阅的 Grok 扩展**
 

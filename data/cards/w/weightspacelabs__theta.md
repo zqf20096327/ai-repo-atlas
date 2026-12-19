@@ -1,6 +1,6 @@
 # weightspacelabs/theta
 
-⭐ 811 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/weightspacelabs/theta) · [官网](weightspacelabs.ai/theta) · 组织维护
+⭐ 822 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/weightspacelabs/theta) · [官网](weightspacelabs.ai/theta) · 组织维护
 
 **将神经网络权重编码为潜空间并解码还原的基础模型**
 

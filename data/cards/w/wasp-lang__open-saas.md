@@ -1,6 +1,6 @@
 # wasp-lang/open-saas
 
-⭐ 16,615 · MDX · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wasp-lang/open-saas) · [官网](https://opensaas.sh) · 组织维护
+⭐ 16,619 · MDX · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wasp-lang/open-saas) · [官网](https://opensaas.sh) · 组织维护
 
 **给开发者的开源 JS 全栈 SaaS 应用模板**
 

@@ -1,6 +1,6 @@
 # hyunsooseol/snowCluster
 
-⭐ 10 · R · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/hyunsooseol/snowCluster) · [官网](http://www.sthda.com/english/wiki/factoextra-r-package-easy-multivariate-data-analyses-and-elegant-visualization) · 组织维护
+⭐ 10 · R · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/hyunsooseol/snowCluster) · [官网](http://www.sthda.com/english/wiki/factoextra-r-package-easy-multivariate-data-analyses-and-elegant-visualization) · 组织维护
 
 **面向 jamovi 用户的聚类与多元统计分析模块**
 

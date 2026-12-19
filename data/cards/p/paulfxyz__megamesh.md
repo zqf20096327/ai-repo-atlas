@@ -1,6 +1,6 @@
 # paulfxyz/megamesh
 
-⭐ 31 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/paulfxyz/megamesh) · [官网](https://megamesh.sh) · 个人维护
+⭐ 32 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/paulfxyz/megamesh) · [官网](https://megamesh.sh) · 个人维护
 
 **一键脚本/提示词/网页部署器：把 1GB VPS 变成个人 WireGuard VPN**
 

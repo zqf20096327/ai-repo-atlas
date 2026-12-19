@@ -1,6 +1,6 @@
 # atliliw/langchainrust
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
 
 **Rust 开发者的 agent 框架：带崩溃安全工具执行**
 

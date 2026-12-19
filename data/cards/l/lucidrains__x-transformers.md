@@ -1,6 +1,6 @@
 # lucidrains/x-transformers
 
-⭐ 5,970 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucidrains/x-transformers) · 个人维护
+⭐ 5,970 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/x-transformers) · 个人维护
 
 **面向深度学习研究者的一站式 Transformer 架构实验库**
 

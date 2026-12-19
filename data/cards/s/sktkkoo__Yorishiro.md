@@ -1,6 +1,6 @@
 # sktkkoo/Yorishiro
 
-⭐ 88 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sktkkoo/Yorishiro) · 个人维护
+⭐ 89 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sktkkoo/Yorishiro) · 个人维护
 
 **让 Claude Code/Codex 等终端 agent 以 VRM 形象同框栖居的 macOS 终端**
 

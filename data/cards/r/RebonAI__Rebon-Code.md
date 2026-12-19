@@ -1,6 +1,6 @@
 # RebonAI/Rebon-Code
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/RebonAI/Rebon-Code) · [官网](https://reboncode.ai) · 组织维护 · 中文 README
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/RebonAI/Rebon-Code) · [官网](https://reboncode.ai) · 组织维护 · 中文 README
 
 **终端里的 LLM 编码 agent CLI：工具循环、会话与权限管理**
 

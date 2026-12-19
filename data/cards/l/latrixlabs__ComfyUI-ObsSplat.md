@@ -1,6 +1,6 @@
 # latrixlabs/ComfyUI-ObsSplat
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/latrixlabs/ComfyUI-ObsSplat) · [官网](https://docs.latrixlabs.com/obssplat/features/web-studio-and-comfyui) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/latrixlabs/ComfyUI-ObsSplat) · [官网](https://docs.latrixlabs.com/obssplat/features/web-studio-and-comfyui) · 个人维护
 
 **给 ComfyUI 用户的 ObsSplat 视频超分/插帧自定义节点包**
 

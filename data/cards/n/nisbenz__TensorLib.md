@@ -1,6 +1,6 @@
 # nisbenz/TensorLib
 
-⭐ 30 · C · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nisbenz/TensorLib) · 个人维护
+⭐ 31 · C · MIT · 推送 2026-11-25 · [GitHub](https://github.com/nisbenz/TensorLib) · 个人维护
 
 **纯 C 从零实现的 CPU 深度学习张量库，支持训练 Transformer**
 

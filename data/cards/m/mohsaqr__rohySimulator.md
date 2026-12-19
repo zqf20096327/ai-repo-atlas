@@ -1,6 +1,6 @@
 # mohsaqr/rohySimulator
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mohsaqr/rohySimulator) · [官网](https://saqr.me/rohy/) · 个人维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/mohsaqr/rohySimulator) · [官网](https://saqr.me/rohy/) · 个人维护
 
 **AI 虚拟病人模拟平台，供临床与医学教育使用**
 

@@ -1,6 +1,6 @@
 # grayhatdevelopers/vidxp
 
-⭐ 76 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/grayhatdevelopers/vidxp) · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/grayhatdevelopers/vidxp) · 组织维护
 
 **本地优先的视频语义搜索引擎：按语音、画面、人脸搜索视频**
 

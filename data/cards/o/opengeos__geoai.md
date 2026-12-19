@@ -1,10 +1,10 @@
 # opengeos/geoai
 
-⭐ 3,548 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/opengeos/geoai) · [官网](https://opengeoai.org) · 个人维护
+⭐ 3,549 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/opengeos/geoai) · [官网](https://opengeoai.org) · 个人维护
 
-**给地理空间研究者提供 AI 遥感分析的一站式 Python 包**
+**给地理空间研究者用深度学习处理遥感与矢量数据的 Python 包**
 
-GeoAI 是连接人工智能与地理空间数据分析的 Python 包，覆盖遥感影像检索下载、训练数据自动制备（影像切片与标签生成）、分类/检测/分割模型训练、推理管线和交互式可视化六个环节，并提供 QGIS 插件实现无代码工作流。内置 PyTorch Segmentation Models、遥感基础模型适配器（DINOv3、Prithvi 等）、ONNX 导出、CLI、批处理管线与 AI Agent/MCP Server。支持 GeoTIFF、GeoJSON 等多格式，GPU 可用时自动启用；conda-forge 与 PyPI 双渠道分发，另配套书籍与视频教程。
+将 PyTorch、Transformers、PyTorch Segmentation Models、torchange 等框架与地理空间数据处理整合的 Python 包，覆盖数据检索下载、训练集自动制备（切片与标签生成）、分类/检测/分割模型训练、对新数据的推理管线，以及基于 Leafmap/MapLibre 的可视化和 QGIS 插件。支持 GeoTIFF、GeoJSON 等多种格式，含 GPU 可用时自动设备管理、CLI、MCP Server 与 AI Agent 模块，提供 50+ 模块与大量 notebook 示例，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ GeoAI 是连接人工智能与地理空间数据分析的 Python 包，覆盖遥
 
 ## 能力要点
 
-- 六位一体流程：数据下载→数据集制备→训练→推理→可视化→QGIS 集成
-- 遥感基础模型目录与统一适配器，支持 LoRA 微调与嵌入索引
-- 支持 ONNX 导出、流式大影像推理、空间交叉验证防泄漏
-- 含 CLI、YAML 批处理管线、AI Agent 与 MCP Server
+- 六类核心能力：数据下载、数据集制备、训练、推理、可视化、QGIS 无代码工作流
+- 遥感基础模型适配器（DINOv3、Prithvi、TerraTorch 等）与 LoRA 微调
+- PyTorch-to-ONNX 导出、流式分块推理、k-fold 空间交叉验证
+- CLI、YAML/JSON 批处理管线、MCP Server 与自然语言 GeoAI Agent
 
 ## 适用场景
 
-- 从卫星影像提取建筑物足迹或太阳能板
-- 土地覆盖分类与多时相变化检测
-- 为遥感深度学习准备无泄漏的训练数据集
-- 在 QGIS 桌面端零代码运行 AI 分析
+- 从卫星影像提取建筑物轮廓、水体、光伏板等地物
+- 训练土地覆盖分类与变化检测模型并部署到新区域
+- 教学场景中用 notebook 示例演示地理空间深度学习流程
 
 ## 场景标签
 
-`目标检测` `微调` `模型训练` `科研工具` · 领域:学习与行业
+`目标检测` `微调` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L19: GeoAI is a comprehensive Python package designed to bridge artificial intelligence (AI) and geospatial data analysi
 > L25: 3. Model training for tasks such as classification, detection, and segmentation.
-> L78: - Specialized segmentation algorithms optimized for satellite and aerial imagery (buildings, water bodies, wetlands
+> L26: 4. Inference pipelines for applying models to new geospatial datasets.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `aea3c1fd3f7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c798257b1878` · [字段定义](../../DATASET.md)*

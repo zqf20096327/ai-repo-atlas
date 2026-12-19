@@ -1,6 +1,6 @@
 # jianhx189/qwenwork2api
 
-⭐ 10 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jianhx189/qwenwork2api) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jianhx189/qwenwork2api) · 个人维护 · 中文 README
 
 **把千问办公积分转为 OpenAI 兼容 API 的自托管网关**
 

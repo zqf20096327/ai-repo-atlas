@@ -1,6 +1,6 @@
 # managelm/claude-plugin
 
-⭐ 10 · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/managelm/claude-plugin) · [官网](https://www.managelm.com/plugins/claude.html) · 组织维护
+⭐ 10 · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/managelm/claude-plugin) · [官网](https://www.managelm.com/plugins/claude.html) · 组织维护
 
 **让 Claude 通过自然语言管理 Linux/Windows 服务器的插件**
 

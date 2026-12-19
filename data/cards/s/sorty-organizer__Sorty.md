@@ -1,6 +1,6 @@
 # sorty-organizer/Sorty
 
-⭐ 66 · Swift · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/sorty-organizer/Sorty) · [官网](https://sorty-organizer.github.io/Sorty/) · 个人维护
+⭐ 67 · Swift · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/sorty-organizer/Sorty) · [官网](https://sorty-organizer.github.io/Sorty/) · 个人维护
 
 **macOS 原生 AI 文件夹整理应用，按语义归类文件**
 

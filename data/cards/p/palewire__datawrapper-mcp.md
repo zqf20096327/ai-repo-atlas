@@ -1,6 +1,6 @@
 # palewire/datawrapper-mcp
 
-⭐ 64 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/palewire/datawrapper-mcp) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/palewire/datawrapper-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 创建 Datawrapper 图表的服务器与应用**
 

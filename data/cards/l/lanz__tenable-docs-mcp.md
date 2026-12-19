@@ -1,6 +1,6 @@
 # lanz/tenable-docs-mcp
 
-⭐ 3 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/lanz/tenable-docs-mcp) · [官网](https://github.com/lanz/tenable-docs-mcp/releases/latest) · 个人维护
+⭐ 3 · Go · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/lanz/tenable-docs-mcp) · [官网](https://github.com/lanz/tenable-docs-mcp/releases/latest) · 个人维护
 
 **为 MCP 客户端查询 Tenable 产品文档的本地服务器，带引用链接**
 

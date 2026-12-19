@@ -1,6 +1,6 @@
 # PerryLink/dsh-library
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 提供本地文档知识库的 RAG 插件**
 

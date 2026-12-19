@@ -1,6 +1,6 @@
 # cjerzak/LinkOrgs-software
 
-⭐ 18 · R · MIT · 推送 2026-07-13 · [GitHub](https://github.com/cjerzak/LinkOrgs-software) · [官网](https://doi.org/10.1017/psrm.2024.55) · 个人维护
+⭐ 17 · R · MIT · 推送 2026-07-13 · [GitHub](https://github.com/cjerzak/LinkOrgs-software) · [官网](https://doi.org/10.1017/psrm.2024.55) · 个人维护
 
 **R 语言组织名记录链接包：用 5 亿条 LinkedIn 开放协作记录做匹配**
 

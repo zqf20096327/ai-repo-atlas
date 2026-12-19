@@ -1,6 +1,6 @@
 # cszach/awesome-muse
 
-⭐ 55 · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/cszach/awesome-muse) · 个人维护
+⭐ 56 · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/cszach/awesome-muse) · 个人维护
 
 **Meta 个人 AI 代理 Muse 的资源策展清单**
 

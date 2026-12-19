@@ -1,6 +1,6 @@
 # OpenRLHF/OpenRLHF
 
-⭐ 10,229 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/OpenRLHF/OpenRLHF) · [官网](https://openrlhf.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 10,230 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/OpenRLHF/OpenRLHF) · [官网](https://openrlhf.readthedocs.io/) · 组织维护 · 中文 README
 
 **基于 Ray+vLLM 的开源 RLHF 训练框架**
 

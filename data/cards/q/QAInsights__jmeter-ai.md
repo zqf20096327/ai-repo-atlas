@@ -1,6 +1,6 @@
 # QAInsights/jmeter-ai
 
-⭐ 66 · Java · MIT · 推送 2026-12-18 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
+⭐ 66 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
 
 **为 JMeter 用户提供 AI 构建/修复压测脚本的插件**
 

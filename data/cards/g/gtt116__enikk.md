@@ -1,6 +1,6 @@
 # gtt116/enikk
 
-⭐ 79 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
 
 **Windows GUI 计算机操作 Agent，可自跑任务或供外部 Agent 调用**
 

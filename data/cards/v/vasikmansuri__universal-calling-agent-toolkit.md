@@ -1,6 +1,6 @@
 # vasikmansuri/universal-calling-agent-toolkit
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/vasikmansuri/universal-calling-agent-toolkit) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vasikmansuri/universal-calling-agent-toolkit) · 个人维护
 
 **语音通话 agent 的提供商中立工具包：电话适配、音频管线、邮箱捕获、STT 与 RAG**
 

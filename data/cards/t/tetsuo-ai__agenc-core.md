@@ -1,6 +1,6 @@
 # tetsuo-ai/agenc-core
 
-⭐ 149 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tetsuo-ai/agenc-core) · [官网](https://get.agenc.ag) · 组织维护
+⭐ 149 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tetsuo-ai/agenc-core) · [官网](https://get.agenc.ag) · 组织维护
 
 **终端编码 agent CLI：让任意模型规划、用工具并自检**
 

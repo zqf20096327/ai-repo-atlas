@@ -1,6 +1,6 @@
 # brycewang-stanford/StatsPAI
 
-⭐ 398 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
+⭐ 398 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
 **供研究者与 AI agent 共用的因果推断/计量经济学 Python 工具包**
 

@@ -1,6 +1,6 @@
 # inkeep/agents
 
-⭐ 1,516 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/inkeep/agents) · [官网](https://docs.inkeep.com) · 组织维护
+⭐ 1,517 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/inkeep/agents) · [官网](https://docs.inkeep.com) · 组织维护
 
 **可视化+TypeScript 双模式构建 AI Agent 的开发平台**
 

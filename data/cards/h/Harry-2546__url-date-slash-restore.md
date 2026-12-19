@@ -1,6 +1,6 @@
 # Harry-2546/url-date-slash-restore
 
-⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Harry-2546/url-date-slash-restore) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Harry-2546/url-date-slash-restore) · 个人维护
 
 **修复 LLM 抄写 URL 时日期斜杠被改写的 Python 库与代理**
 

@@ -1,6 +1,6 @@
 # pepe-agent/pepe
 
-⭐ 76 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pepe-agent/pepe) · [官网](https://pepe-agent.com) · 个人维护
+⭐ 77 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pepe-agent/pepe) · [官网](https://pepe-agent.com) · 个人维护
 
 **给开发者的自托管 AI agent 运行时：定义 agent、接任意模型、跑工具调用循环**
 

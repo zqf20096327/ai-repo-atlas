@@ -1,6 +1,6 @@
 # frandbf/Onward-generator
 
-⭐ 9 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/frandbf/Onward-generator) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/frandbf/Onward-generator) · 个人维护
 
 **把地球上任意街道生成 Onward（Meta Quest）可玩地图的工具**
 

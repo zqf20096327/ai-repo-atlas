@@ -1,6 +1,6 @@
 # ekristen/guppi
 
-⭐ 15 · Go · MIT · 推送 2026-04-20 · [GitHub](https://github.com/ekristen/guppi) · [官网](https://guppi.sh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器里监控所有 tmux 会话中 AI agent 状态的单用户工具**
 
@@ -11,7 +11,7 @@ Go 后端加嵌入式 React 前端组成单二进制，通过 PTY 与 tmux attac
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

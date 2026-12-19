@@ -1,6 +1,6 @@
 # getcargohq/cargo-skills
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/getcargohq/cargo-skills) · [官网](https://getcargo.ai) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/getcargohq/cargo-skills) · [官网](https://getcargo.ai) · 组织维护
 
 **给 AI 编码 agent 提供 GTM 工程技能：找线索、验证邮箱、CRM 同步**
 

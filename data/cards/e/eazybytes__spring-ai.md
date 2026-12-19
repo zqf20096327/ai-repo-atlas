@@ -1,6 +1,6 @@
 # eazybytes/spring-ai
 
-⭐ 192 · Java · 推送 2026-11-01 · [GitHub](https://github.com/eazybytes/spring-ai) · [官网](https://www.udemy.com/course/java-spring-ai/?referralCode=144430555105E7ADD679) · 组织维护
+⭐ 193 · Java · 推送 2026-11-01 · [GitHub](https://github.com/eazybytes/spring-ai) · [官网](https://www.udemy.com/course/java-spring-ai/?referralCode=144430555105E7ADD679) · 组织维护
 
 **Spring AI 课程的参考资源与工具链接汇总**
 

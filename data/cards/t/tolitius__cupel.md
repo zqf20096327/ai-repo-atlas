@@ -1,6 +1,6 @@
 # tolitius/cupel
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/tolitius/cupel) · [官网](https://cupel.run) · 个人维护
+⭐ 65 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tolitius/cupel) · [官网](https://cupel.run) · 个人维护
 
 **用自定义 prompt 和可配置 judge 给本地/云端 LLM 打分的评测工具**
 

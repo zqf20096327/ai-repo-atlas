@@ -1,6 +1,6 @@
 # spider-rs/spider
 
-⭐ 2,896 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
+⭐ 2,897 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
 
 **给开发者的 Rust 并发爬虫/抓取库，可输出 Markdown 供模型使用**
 

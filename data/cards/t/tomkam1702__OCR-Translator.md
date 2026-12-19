@@ -1,6 +1,6 @@
 # tomkam1702/OCR-Translator
 
-⭐ 83 · Python · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/tomkam1702/OCR-Translator) · [官网](https://tomkam1702.github.io/OCR-Translator/) · 个人维护
+⭐ 83 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/tomkam1702/OCR-Translator) · [官网](https://tomkam1702.github.io/OCR-Translator/) · 个人维护
 
 **给玩家的实时屏幕字幕翻译与离线 AI 配音桌面应用**
 

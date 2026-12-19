@@ -1,6 +1,6 @@
 # microsoft/unilm
 
-⭐ 22,259 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/unilm) · [官网](https://aka.ms/GeneralAI) · 组织维护
+⭐ 22,255 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/unilm) · [官网](https://aka.ms/GeneralAI) · 组织维护
 
 **微软研究院的大规模自监督预训练模型与工具汇总库**
 

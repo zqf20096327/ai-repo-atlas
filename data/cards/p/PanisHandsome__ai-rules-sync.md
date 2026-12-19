@@ -1,6 +1,6 @@
 # PanisHandsome/ai-rules-sync
 
-⭐ 101 · JavaScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/PanisHandsome/ai-rules-sync) · [官网](https://panishandsome.github.io/ai-rules-sync/) · 个人维护
+⭐ 99 · JavaScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/PanisHandsome/ai-rules-sync) · [官网](https://panishandsome.github.io/ai-rules-sync/) · 个人维护
 
 **为开发者同步各 AI 编码代理规则文件的 CLI 工具**
 

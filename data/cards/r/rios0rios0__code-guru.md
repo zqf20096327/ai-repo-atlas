@@ -1,6 +1,6 @@
 # rios0rios0/code-guru
 
-⭐ 15 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rios0rios0/code-guru) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rios0rios0/code-guru) · 个人维护
 
 **用 AI 自动审查 GitHub/Azure DevOps PR 的 CLI 工具**
 

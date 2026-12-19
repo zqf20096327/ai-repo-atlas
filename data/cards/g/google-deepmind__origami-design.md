@@ -1,6 +1,6 @@
 # google-deepmind/origami-design
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
 
 **面向折纸设计者的盒式褶皱折痕图案生成库与 CLI**
 

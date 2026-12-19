@@ -1,10 +1,10 @@
 # NVIDIA/aicr
 
-⭐ 506 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/aicr) · [官网](https://docs.nvidia.com/aicr/) · 组织维护
+⭐ 506 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/aicr) · [官网](https://docs.nvidia.com/aicr/) · 组织维护
 
-**NVIDIA 的 Kubernetes GPU 集群 AI 运行时配置生成与验证工具**
+**为 NVIDIA GPU Kubernetes 集群生成并验证 AI 运行时配置的工具**
 
-NVIDIA 开源的 AI Cluster Runtime：为 Kubernetes 上的 GPU 加速集群提供发现集群能力、匹配配方、生成部署产物与验证基础设施的统一工作流。核心机制是把经验证的驱动、算子、内核、系统配置组合固化为版本锁定的 recipe，并渲染为 Helm、Argo CD、Flux、Terraform 等既有部署工具的产物；支持多阶段验证（部署、性能、一致性）、快照对比的漂移检测，以及基于 SLSA/Cosign 的目录签名与证据验证。提供 CLI 单二进制、REST API 服务端（aicrd）、Go SDK 与集群内快照 Agent。定位为集群配置生成器，本身不是发行版或供应器。
+NVIDIA 开源的 Kubernetes AI 基础设施工具链：将已知可用的驱动、算子、内核与系统配置组合固化为版本锁定的 recipe，再按所选部署工具（Helm、Argo CD、Flux、Helmfile、Terraform、Rancher Fleet）渲染出部署工件，并通过快照代理比对实时集群状态做部署、性能与一致性多阶段验证。提供 aicr CLI 单二进制、REST API 服务 aicrd、Go SDK，附 SLSA 证明、Cosign 签名与离线 bundle 校验。面向平台团队与集群运维者。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ NVIDIA 开源的 AI Cluster Runtime：为 Kubernetes 上的 GPU 加速集群提�
 
 ## 能力要点
 
-- 将已知可用配置固化为版本锁定 recipe 并渲染为 Helm/Argo CD/Flux/Terraform/Fleet 等产物
-- 多阶段验证：部署、性能（训练与推理）与一致性检查
-- SLSA Build Level 3 溯源、签名 SBOM 与 Cosign 离线验证
-- CLI 单二进制 + REST API 服务端 + Go SDK 三种接入形态
+- recipe 引擎将版本锁定配置渲染为六种部署工具的工件
+- 多阶段验证：部署、性能（训练/推理）与一致性
+- 快照代理采集 GPU/驱动/内核/OS 状态用于验证与漂移检测
+- 供应链安全：SLSA L3 证明、签名 SBOM、Cosign 证明与离线校验
 
 ## 适用场景
 
-- 为不同云/OS/GPU 组合批量生成可复现的 K8s GPU 集群部署配置
-- 对已有集群做快照比对，检测配置漂移
-- 平台团队发布并签名自己环境下的验证证据
+- 为 GPU 集群生成可复现的 Helm/Argo CD 部署配置
+- 在 CI/CD 或气隙环境中通过 REST API 生成与校验 recipe
+- 对比集群快照检测配置漂移
+- 验证 AI 基础设施是否达到预期性能特征
 
 ## 场景标签
 
- · 领域:云基础设施/MLOps 基础设施
+ · 领域:AI 基础设施/Kubernetes 运维
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f1e686983e97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `208bee961fd0` · [字段定义](../../DATASET.md)*

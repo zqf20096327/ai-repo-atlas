@@ -1,10 +1,10 @@
 # zhouxiaoka/autoclip
 
-⭐ 24,501 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
+⭐ 24,582 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
 
-**开源本地优先的 AI 长视频切片工具，一键生成可发布短视频**
+**给内容创作者：本地一键把长视频剪成可发布的短视频**
 
-AutoClip 是 MIT 许可的 AI 视频剪辑桌面工具：输入视频链接、本地文件或直播回放，自动选取片段、追踪说话人、烧录字幕、生成封面与发布文案，导出适配 TikTok、Shorts、Reels、抖音、小红书、B 站等平台的成片。剪辑与渲染在本地完成，无上传队列与订阅费；LLM 调用自带 API key 或配合 Ollama/LM Studio + Whisper/SenseVoice 完全离线运行。提供桌面安装包、uvx/pip 的 MCP/CLI 模式（供 Claude Code、Cursor 等代理调用）、Docker/Web 三种运行方式，支持 20 种语言界面与 100+ 字幕样式。
+开源桌面视频剪辑工具，输入视频链接、本地文件或直播回放，自动定位片段、跟踪说话人、裁切 9:16 画幅、烧录字幕，并生成封面、标题与发布文案，导出适配 TikTok/Shorts/Reels/抖音/小红书/B站等平台，含发布日历排期。本地优先设计，剪切的渲染在本地完成；LLM 可自带 API key 或用 Ollama/LM Studio 加 Whisper/SenseVoice 离线运行。另提供 CLI、MCP server 供 AI agent 调用，及 Docker/Web 部署方式。桌面安装包 macOS 签名公证，Windows 当前未签名。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ AutoClip 是 MIT 许可的 AI 视频剪辑桌面工具：输入视频链接、�
 
 ## 能力要点
 
-- 粘贴链接/本地文件/直播回放自动切成短视频，含字幕、封面与文案
-- 本地优先：剪辑渲染在本机完成，可用 Ollama/LM Studio + Whisper/SenseVoice 离线运行
-- MCP server 供 Claude Code/Cursor 等 AI 代理从终端调用剪辑能力
-- 100+ 字幕样式库、Style Cloner 风格克隆与发布日历排期
+- 本地优先：剪切与渲染在本地完成，支持 Ollama/LM Studio + Whisper/SenseVoice 离线运行
+- 内置 MCP server，AI 编码 agent 可通过 uvx autoclip-mcp 直接调用剪辑功能
+- 100+ 字幕样式库与 Style Cloner 参考，支持 .autoclip-style.zip 样式包导入导出
+- 支持 OBS 连接与直播回放导入，21 种界面语言
 
 ## 适用场景
 
-- 把播客、访谈、课程长视频批量切成多平台短视频
-- 为直播回放快速生成高光切片并排期发布
-- 通过 MCP 让 AI 编码代理在终端完成视频剪辑任务
-- 无订阅费离线环境下本地处理视频切片
+- 把播客、访谈、课程长视频批量剪成短视频并生成字幕封面
+- 直播赛后从回放或 OBS 录制中提取高光切片
+- 让 Claude Code 等 AI agent 在终端里代为执行剪辑任务
+- 跨平台分发：一次剪辑适配抖音、小红书、TikTok、Shorts
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:内容创作/视频工具
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a690ac9f2e7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e2cef7908c44` · [字段定义](../../DATASET.md)*

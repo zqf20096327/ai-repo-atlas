@@ -1,10 +1,10 @@
 # ravitemer/mcphub.nvim
 
-⭐ 1,794 · Lua · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ravitemer/mcphub.nvim) · [官网](https://ravitemer.github.io/mcphub.nvim/) · 个人维护
+⭐ 1,793 · Lua · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ravitemer/mcphub.nvim) · [官网](https://ravitemer.github.io/mcphub.nvim/) · 个人维护
 
-**Neovim 的 MCP 客户端与服务器管理器，接入聊天插件工作流**
+**Neovim 的 MCP 客户端与服务器管理器，接入聊天插件**
 
-为 Neovim 提供 MCP 客户端与服务器管理能力：通过 :MCPHub 交互式 UI 管理服务器、Marketplace 搜索与日志；多个 Neovim 实例共享一个本地 mcp-hub Node.js 守护进程，支持 stdio、streamable-http、sse 传输与 OAuth 2.1+PKCE 认证；内置基于编辑器与 LSP 的原生工具服务器，并支持 Lua 自定义服务器。面向 Neovim ≥0.10 与 Node.js ≥22 用户，需配合聊天插件使用。限制：Roots/Sampling 尚未支持。
+以 Neovim 插件形式提供的 Model Context Protocol 客户端与服务器管理器：通过交互式 UI（:MCPHub）与共享本地 mcp-hub 后端管理 MCP 服务器，支持 stdio/streamable-http/sse 传输与 OAuth 2.1 认证，内置 Neovim/LSP 原生工具与 Lua 自定义服务器 API，并与 CodeCompanion、Avante、CopilotChat 聊天插件及 ACP 编码 agent 集成。运行需 Neovim >= 0.10 与 Node.js >= 22，Roots/Sampling 功能尚未支持。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 共享本地 mcp-hub 守护进程，多 Neovim 实例实时同步
-- 内置 Neovim/LSP 原生工具（编辑器状态、诊断、语义导航、diff 编辑）
-- MCP 2025-11-25 传输与认证覆盖（stdio/streamable-http/sse、OAuth 2.1+PKCE）
-- 零外部插件依赖，支持 ACP agent 桥接
+- 交互式 UI 管理、测试 MCP 服务器与 Marketplace 搜索
+- 多 Neovim 实例共享单个本地 mcp-hub 守护进程
+- 零依赖 ACP/Neovim 桥接，向外部编码 agent 暴露 LSP 诊断、缓冲区与编辑器状态
+- 支持 OAuth 2.1 + PKCE、工具过滤、本地回环鉴权与项目级工作区
 
 ## 适用场景
 
-- 在 Neovim 中通过聊天插件调用 MCP 服务器的工具与资源
-- 让外部编码 agent 获取实时编辑器状态与 LSP 诊断
-- 集中管理本机多个 MCP 服务器的生命周期
+- 在 Neovim 聊天插件中调用 MCP 工具与资源
+- 多个 Neovim 实例共享同一组 MCP 服务器
+- 为 ACP 编码 agent 提供编辑器实时 LSP 状态与缓冲区访问
+- 浏览和安装经过验证的 MCP 服务器
 
 ## 场景标签
 
- · 领域:开发工具/编辑器插件
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3ba663cad3c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d01ce97e7d58` · [字段定义](../../DATASET.md)*

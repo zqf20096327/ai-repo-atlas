@@ -1,6 +1,6 @@
 # im-xiangda-li/ProxmoxMCP-Plus
 
-⭐ 703 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) · [官网](https://github.com/RekklesNA/ProxmoxMCP-Plus#readme) · 个人维护
+⭐ 705 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) · [官网](https://github.com/RekklesNA/ProxmoxMCP-Plus#readme) · 个人维护
 
 **让 AI 客户端经 MCP/OpenAPI 安全操作 Proxmox VE 虚拟机与容器**
 

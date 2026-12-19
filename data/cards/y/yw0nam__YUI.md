@@ -1,6 +1,6 @@
 # yw0nam/YUI
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护 · 中文 README
 
 **把已有 AI agent 变成桌面 VRM 伴侣的桌面应用**
 

@@ -1,6 +1,6 @@
 # Nikita3005/taintgate
 
-⭐ 38 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Nikita3005/taintgate) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Nikita3005/taintgate) · 个人维护
 
 **给 AI agent 开发者的运行时安全层：按数据来源对工具调用做 ALLOW/REVIEW/BLOCK 裁决**
 

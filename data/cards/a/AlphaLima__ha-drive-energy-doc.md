@@ -1,6 +1,6 @@
 # AlphaLima/ha-drive-energy-doc
 
-⭐ 7 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AlphaLima/ha-drive-energy-doc) · [官网](https://github.com/AlphaLima/ha-drive-energy-doc) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AlphaLima/ha-drive-energy-doc) · [官网](https://github.com/AlphaLima/ha-drive-energy-doc) · 个人维护
 
 **Home Assistant 车辆加油/充电全自动记录集成**
 

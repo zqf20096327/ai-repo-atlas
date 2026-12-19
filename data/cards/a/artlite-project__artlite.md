@@ -1,6 +1,6 @@
 # artlite-project/artlite
 
-⭐ 38 · Python · LGPL-2.1 · 推送 2026-12-18 · [GitHub](https://github.com/artlite-project/artlite) · 个人维护
+⭐ 39 · Python · LGPL-2.1 · 推送 2026-12-19 · [GitHub](https://github.com/artlite-project/artlite) · 个人维护
 
 **AMD Ryzen AI NPU 上的本地推理引擎，为应用与编码代理提供 OpenAI/Anthropic 兼容服务**
 

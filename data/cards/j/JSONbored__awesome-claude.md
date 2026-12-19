@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 309 · MDX · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
+⭐ 309 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
 **Claude 生态资源目录：收录 agent、MCP 服务器、技能等条目**
 

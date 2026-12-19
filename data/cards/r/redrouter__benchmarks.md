@@ -1,6 +1,6 @@
 # redrouter/benchmarks
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/redrouter/benchmarks) · [官网](https://benchmarks.redrouter.org) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/redrouter/benchmarks) · [官网](https://benchmarks.redrouter.org) · 组织维护
 
 **面向 refusal-reduced 模型 API 的速度/可靠性/价格持续基准测量工具**
 

@@ -1,6 +1,6 @@
 # GoldenLoaf24h/browserpaw
 
-⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · [官网](https://chromewebstore.google.com/detail/browserpaw/kdghgnagnmhiajodpddfjelnfcdmdkac) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · [官网](https://chromewebstore.google.com/detail/browserpaw/kdghgnagnmhiajodpddfjelnfcdmdkac) · 个人维护 · 中文 README
 
 **把 AI agent 接入现有 Chrome/Edge 浏览器的本地桥接扩展与 CLI**
 

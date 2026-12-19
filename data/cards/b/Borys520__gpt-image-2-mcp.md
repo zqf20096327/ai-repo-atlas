@@ -1,6 +1,6 @@
 # Borys520/gpt-image-2-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/Borys520/gpt-image-2-mcp) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Borys520/gpt-image-2-mcp) · 个人维护
 
 **把 OpenAI gpt-image-2 图像生成/编辑暴露给 MCP 客户端的服务器**
 

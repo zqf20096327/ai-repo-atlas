@@ -1,6 +1,6 @@
 # NVIDIA/Megatron-LM
 
-⭐ 18,811 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/Megatron-LM) · [官网](https://docs.nvidia.com/megatron/quickstart) · 组织维护
+⭐ 18,816 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/Megatron-LM) · [官网](https://docs.nvidia.com/megatron/quickstart) · 组织维护
 
 **大规模分布式训练 transformer 模型的 GPU 优化训练框架**
 

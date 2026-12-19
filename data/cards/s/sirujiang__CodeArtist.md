@@ -1,6 +1,6 @@
 # sirujiang/CodeArtist
 
-⭐ 4 · Python · 推送 2026-12-17 · [GitHub](https://github.com/sirujiang/CodeArtist) · [官网](https://sirujiang.github.io/CodeArtist/) · 组织维护
+⭐ 5 · Python · 推送 2026-12-17 · [GitHub](https://github.com/sirujiang/CodeArtist) · [官网](https://sirujiang.github.io/CodeArtist/) · 组织维护
 
 **将绘画风格转为可复用 Python 代码的绘制引擎，供 AI agent 生成插画与动画**
 

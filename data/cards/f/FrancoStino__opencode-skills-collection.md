@@ -1,6 +1,6 @@
 # FrancoStino/opencode-skills-collection
 
-⭐ 96 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/FrancoStino/opencode-skills-collection) · [官网](https://www.npmjs.com/package/opencode-skills-collection) · 个人维护
+⭐ 97 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/FrancoStino/opencode-skills-collection) · [官网](https://www.npmjs.com/package/opencode-skills-collection) · 个人维护
 
 **OpenCode 插件：自动下载并同步 2400+ AI 技能**
 

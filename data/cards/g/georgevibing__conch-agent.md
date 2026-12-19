@@ -1,6 +1,6 @@
 # georgevibing/conch-agent
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/georgevibing/conch-agent) · [官网](https://conchagent.com) · 个人维护
+⭐ 67 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/georgevibing/conch-agent) · [官网](https://conchagent.com) · 个人维护
 
 **自托管个人 AI 助手：在一个应用接入你已有的各模型订阅**
 

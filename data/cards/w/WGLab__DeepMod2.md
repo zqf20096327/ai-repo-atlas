@@ -1,6 +1,6 @@
 # WGLab/DeepMod2
 
-⭐ 61 · Jupyter Notebook · MIT · 推送 2026-07-21 · [GitHub](https://github.com/WGLab/DeepMod2) · 组织维护
+⭐ 60 · Jupyter Notebook · MIT · 推送 2026-07-21 · [GitHub](https://github.com/WGLab/DeepMod2) · 组织维护
 
 **从纳米孔测序读段检测 DNA 5mC 甲基化的深度学习工具**
 

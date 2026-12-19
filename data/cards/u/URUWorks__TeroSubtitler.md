@@ -1,6 +1,6 @@
 # URUWorks/TeroSubtitler
 
-⭐ 476 · Pascal · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/URUWorks/TeroSubtitler) · [官网](https://uruworks.net) · 组织维护
+⭐ 476 · Pascal · MPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/URUWorks/TeroSubtitler) · [官网](https://uruworks.net) · 组织维护
 
 **开源跨平台字幕编辑软件，含自动转录与翻译**
 

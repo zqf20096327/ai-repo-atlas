@@ -1,6 +1,6 @@
 # Jingran96/jr-agent
 
-⭐ 104 · JavaScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Jingran96/jr-agent) · [官网](https://jragent.app) · 个人维护 · 中文 README
+⭐ 106 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Jingran96/jr-agent) · [官网](https://jragent.app) · 个人维护 · 中文 README
 
 **给独立站长的本地优先工作台：AI 把随手记整理成待办供 agent 领取**
 

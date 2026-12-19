@@ -1,6 +1,6 @@
 # zycnbnbnbb/operit-genesis
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zycnbnbnbb/operit-genesis) · [官网](https://github.com/zycnbnbnbb/operit-genesis/releases/latest) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zycnbnbnbb/operit-genesis) · [官网](https://github.com/zycnbnbnbb/operit-genesis/releases/latest) · 个人维护 · 中文 README
 
 **Operit 客户端插件：注入可自定义系统提示词并做拒答检测重试**
 

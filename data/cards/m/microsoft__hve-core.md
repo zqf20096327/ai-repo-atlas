@@ -1,6 +1,6 @@
 # microsoft/hve-core
 
-⭐ 1,699 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
+⭐ 1,699 · PowerShell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/hve-core) · 组织维护
 
 **为开发团队提供的 GitHub Copilot 工程 skills 插件集**
 

@@ -1,6 +1,6 @@
 # woniu9524/open-web-bridge
 
-⭐ 108 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/woniu9524/open-web-bridge) · [官网](https://www.npmjs.com/package/open-web-bridge) · 个人维护 · 中文 README
+⭐ 101 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/woniu9524/open-web-bridge) · [官网](https://www.npmjs.com/package/open-web-bridge) · 个人维护 · 中文 README
 
 **让任意 AI agent 驱动你真实 Chrome 的 CLI 桥接工具**
 

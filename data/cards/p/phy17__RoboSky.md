@@ -1,6 +1,6 @@
 # phy17/RoboSky
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/phy17/RoboSky) · 个人维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/phy17/RoboSky) · 个人维护
 
 **让视觉语言模型实时操控机械臂的屏幕-键盘代理框架**
 

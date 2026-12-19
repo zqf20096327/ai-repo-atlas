@@ -1,6 +1,6 @@
 # grafana/o11y-bench
 
-⭐ 93 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/grafana/o11y-bench) · [官网](https://o11ybench.ai/) · 组织维护
+⭐ 93 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/grafana/o11y-bench) · [官网](https://o11ybench.ai/) · 组织维护
 
 **基于 Harbor 的可观测性 LLM agent 开源基准评测套件**
 

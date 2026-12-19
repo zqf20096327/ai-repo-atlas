@@ -1,6 +1,6 @@
 # tradytics/surpriver
 
-⭐ 1,894 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://tradytics.com/docs/options-flow?utm_source=github&utm_medium=about&utm_campaign=surpriver) · 个人维护
+⭐ 1,895 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://tradytics.com/docs/options-flow?utm_source=github&utm_medium=about&utm_campaign=surpriver) · 个人维护
 
 **用机器学习与异常检测筛选异动股票的工具**
 

@@ -1,6 +1,6 @@
 # OrlandoHVProg/whisper-buddy
 
-⭐ 5 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/OrlandoHVProg/whisper-buddy) · [官网](https://whisperdev.es/#whisperbuddy) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OrlandoHVProg/whisper-buddy) · [官网](https://whisperdev.es/#whisperbuddy) · 个人维护
 
 **面向 macOS 用户的本地会议转录与问答助手**
 

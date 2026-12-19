@@ -1,6 +1,6 @@
 # omergocmen/vibe-coder-kit
 
-⭐ 104 · MIT · 推送 2026-06-04 · [GitHub](https://github.com/omergocmen/vibe-coder-kit) · 个人维护
+⭐ 105 · MIT · 推送 2026-06-04 · [GitHub](https://github.com/omergocmen/vibe-coder-kit) · 个人维护
 
 **把 AI 代码助手配置成结构化开发团队的 agent 框架**
 

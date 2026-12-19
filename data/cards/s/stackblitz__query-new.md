@@ -1,6 +1,6 @@
 # stackblitz/query-new
 
-⭐ 82 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/stackblitz/query-new) · [官网](https://bolt.new/query) · 组织维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/stackblitz/query-new) · [官网](https://bolt.new/query) · 组织维护
 
 **自托管分析 agent：用自然语言查询数据仓库并生成图表**
 

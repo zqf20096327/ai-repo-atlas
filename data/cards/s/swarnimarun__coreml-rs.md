@@ -1,6 +1,6 @@
 # swarnimarun/coreml-rs
 
-⭐ 16 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/swarnimarun/coreml-rs) · [官网](https://crates.io/crates/coreml-rs) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/swarnimarun/coreml-rs) · [官网](https://crates.io/crates/coreml-rs) · 个人维护
 
 **Apple Core ML 的 Rust 绑定库：加载模型并在 CPU/GPU/ANE 上推理**
 

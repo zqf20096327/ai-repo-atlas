@@ -1,6 +1,6 @@
 # polaris-smart/mcd-agent-gourmet
 
-⭐ 142 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/polaris-smart/mcd-agent-gourmet) · [官网](https://polaris-smart.github.io/mcd-agent-gourmet/) · 个人维护 · 中文 README
+⭐ 137 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/polaris-smart/mcd-agent-gourmet) · [官网](https://polaris-smart.github.io/mcd-agent-gourmet/) · 个人维护 · 中文 README
 
 **帮个人用户算清麦当劳点单的 MCP Skill：一句话得核价餐单**
 

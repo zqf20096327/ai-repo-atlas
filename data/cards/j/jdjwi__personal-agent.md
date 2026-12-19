@@ -1,6 +1,6 @@
 # jdjwi/personal-agent
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jdjwi/personal-agent) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jdjwi/personal-agent) · 个人维护
 
 **自托管个人/团队 AI agent，以成员身份进 KakaoTalk 群聊**
 

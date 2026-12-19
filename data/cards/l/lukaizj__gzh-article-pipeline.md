@@ -1,6 +1,6 @@
 # lukaizj/gzh-article-pipeline
 
-⭐ 100 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · 个人维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · 个人维护 · 中文 README
 
 **让 AI Agent 帮公众号作者完成选题写稿到发布草稿的流水线 Skill**
 

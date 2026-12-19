@@ -1,6 +1,6 @@
 # mezentsevs/github-repo-to-single-file
 
-⭐ 12 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/mezentsevs/github-repo-to-single-file) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/mezentsevs/github-repo-to-single-file) · 个人维护
 
 **把任意 GitHub 仓库下载为单个结构化文本文件的 CLI 工具**
 

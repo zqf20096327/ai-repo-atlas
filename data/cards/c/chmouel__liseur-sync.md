@@ -1,6 +1,6 @@
 # chmouel/liseur-sync
 
-⭐ 35 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chmouel/liseur-sync) · [官网](https://chmouel.github.io/liseur-sync/) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chmouel/liseur-sync) · [官网](https://chmouel.github.io/liseur-sync/) · 个人维护
 
 **自托管书库与阅读进度/统计同步服务器，供多端阅读器使用**
 

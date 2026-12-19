@@ -1,6 +1,6 @@
 # czg1225/PEAR-Go
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/czg1225/PEAR-Go) · 组织维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/czg1225/PEAR-Go) · 组织维护
 
 **高效训练机器人使用 agent 的研究代码：RL 后训练 VLM 控制机械臂**
 

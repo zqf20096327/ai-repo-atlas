@@ -1,6 +1,6 @@
 # tskupinski/shotpilot
 
-⭐ 16 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/tskupinski/shotpilot) · [官网](https://shotpilot.video) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/tskupinski/shotpilot) · [官网](https://shotpilot.video) · 个人维护
 
 **无人机航拍素材自动剪辑成片的命令行流水线**
 

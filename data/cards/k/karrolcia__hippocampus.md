@@ -1,6 +1,6 @@
 # karrolcia/hippocampus
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/karrolcia/hippocampus) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/karrolcia/hippocampus) · 个人维护
 
 **自托管 MCP 记忆服务器：让各 AI 平台共享同一持久记忆**
 

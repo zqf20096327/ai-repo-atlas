@@ -1,6 +1,6 @@
 # nvidia-holoscan/holoscan-sdk
 
-⭐ 250 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/nvidia-holoscan/holoscan-sdk) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
+⭐ 251 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/nvidia-holoscan/holoscan-sdk) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
 
 **面向开发者构建低延迟流式传感器处理管线的 C++/Python SDK**
 

@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,258 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,258 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**提示工程与上下文学习的论文/教程资源清单**
+**提示工程与上下文学习的论文与学习资源清单**
 
-由 EgoAlpha Lab 维护的 awesome 类资源清单，按 Survey、Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation & Reliability、Agent、Multimodal Prompt、Prompt Application 等类别组织论文链接，并提供 ChatGPT 提示示例、Prompt Engineering 技术说明、基于 LangChain 的 LLM 上手指南以及可做提示实验的 Playground 入口；每日更新，不包含可安装的软件本体。
+EgoAlpha Lab 维护的 Awesome 类资源仓库：收录关于上下文学习、提示工程、Agent 与基础模型的论文链接，按综述、提示设计、思维链、检索增强生成、评测、多模态提示等类别组织，并每日更新趋势论文。此外提供 ChatGPT 提示示例、通过 LangChain 快速上手大语言模型的使用指南，以及可进行提示实验的 Playground 入口。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 CoT、ICL、RAG、Agent、多模态提示等类别的论文链接合集
-- 提供 ChatGPT 提示示例与提示工程技巧说明
-- 提供基于 LangChain 的 LLM 快速上手指南
+- 按 Prompt Design / CoT / ICL / RAG / Evaluation / Agent 等类别组织的论文列表
 - 每日更新的 Trending Research Papers 栏目
+- 提供 ChatGPT 提示示例与 LLMs 使用指南（基于 LangChain）
+- 提供提示实验 Playground 入口
 
 ## 适用场景
 
-- 查找上下文学习与提示工程方向的入门与前沿论文
-- 为日常与工作场景收集可用的 ChatGPT 提示示例
-- 通过 LangChain 指南开始使用大语言模型
+- 查找上下文学习与提示工程方向的相关论文
+- 按类别了解 RAG、思维链、Agent 等研究进展
+- 寻找可在日常工作与生活中使用的 ChatGPT 提示示例
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`精选清单` `提示工程` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
+> L14: > **⭐️ Shining ⭐️:** This is fresh, daily-updated resources for in-context learning and prompt engineering. As Arti
 > L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
+> L76: # 📜 Papers
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b0831648315b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2bd67483e354` · [字段定义](../../DATASET.md)*

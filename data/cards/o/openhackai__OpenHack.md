@@ -1,10 +1,10 @@
 # openhackai/OpenHack
 
-⭐ 889 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
+⭐ 2,068 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
 
-**本地 AI 安全扫描工具：审查源码并对授权的 Web 应用做渗透测试**
+**本地运行的 AI 代码审计与 Web 渗透测试工具**
 
-OpenHack 是运行于本地的 AI 安全扫描器，包含两类扫描：源码审查（映射代码库、分配专项审查、挑战候选发现并判定证据）与针对运行中 Web 应用的渗透测试（在 Docker 沙箱内映射、测试、独立验证发现并编写运行 PoC）。发现、扫描历史与配置保留在本地工作区，仅将所需源码片段发给所选 AI 提供商。通过浏览器仪表盘或终端命令操作，扫描可在 Windows/macOS/Linux 下载的预编译可执行文件上运行；渗透测试需 Docker。
+OpenHack 是一个在本地运行的 AI 安全扫描工具：对源码执行结构化扫描（映射代码库、分配专项审查、由独立环节挑战候选发现并判定证据），并在 Docker 沙箱中对运行中的 Web 应用做外部渗透测试，每个发现由单独 agent 复现并生成可运行的 PoC。需要连接 AI 提供商（API key 或 Codex/Claude Code 订阅登录）才能扫描；扫描历史、发现与配置保留在本地工作区，无需账号。提供浏览器仪表盘与终端使用方式；macOS/Linux 提供签名安装包，Windows 版暂缓发布；渗透测试依赖 Docker。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OpenHack 是运行于本地的 AI 安全扫描器，包含两类扫描：源码�
 
 ## 能力要点
 
-- 源码审查流程：代码库映射、专项审查、候选发现挑战与证据判定
-- Docker 沙箱渗透测试，含出口代理限制、授权记录与时间/花费限额
+- 源码扫描：多 agent 审查、证据判定、附可运行 PoC
+- 渗透测试在 Docker 沙箱内运行，发现由独立 agent 复现
 - 支持 API key、自定义 OpenAI 兼容端点及 Codex/Claude Code 订阅接入
-- 仪表盘汇总发现、严重度、扫描进度，支持部分扫描恢复
+- 仪表盘含 Assistant、发现收件箱、扫描成本估算与花费上限
 
 ## 适用场景
 
-- 对我有权测试的 Web 应用做自动化渗透测试
-- 扫描本地项目源码并在仪表盘中核查安全发现
-- 通过 OpenRouter/LiteLLM 网关或本地 vLLM/Ollama 模型驱动扫描
+- 对授权项目做自动化源码安全审查并人工复核发现
+- 对运行中的 Web 应用开展带授权记录的渗透测试
+- 通过本地仪表盘统一管理扫描历史与验证过的发现
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized
-> L7: The v2 harness maps your codebase, assigns focused source reviews, challenges candidate findings, and judges the evi
-> L121: A pentest tests a running web app from the outside, as an attacker would, inside a Docker sandbox whose only exit 
+> L9: - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the
+> L10: - **Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `bda68fe8dd7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `7a93fda2d8dd` · [字段定义](../../DATASET.md)*

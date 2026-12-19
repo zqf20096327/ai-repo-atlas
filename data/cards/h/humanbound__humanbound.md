@@ -1,6 +1,6 @@
 # humanbound/humanbound
 
-⭐ 315 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/humanbound/humanbound) · [官网](https://docs.humanbound.ai/) · 组织维护
+⭐ 317 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/humanbound/humanbound) · [官网](https://docs.humanbound.ai/) · 组织维护
 
 **AI agent 的对抗性安全测试引擎、SDK 与 CLI**
 

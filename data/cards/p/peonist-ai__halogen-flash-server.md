@@ -1,10 +1,10 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,654 · Shell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
+⭐ 1,658 · Shell · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
-**在 AMD Strix Halo 上以 OpenAI/Anthropic API 运行 Qwen 模型的本地推理服务器**
+**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地运行 Qwen3.8 模型的推理服务器**
 
-面向 AMD Strix Halo（Ryzen AI Max+ 395）单机平台定制的本地 LLM 推理服务器，内核针对该 GPU 与 Qwen 模型族编写，不含通用运行时与回退路径。通过一个端口同时提供 OpenAI 兼容与 Anthropic Messages API，支持长上下文 prefill、投机解码、多会话并发（HALOGEN_KV_SLOTS）、图像输入、工具调用与 NPU 小模型，也可直接读取 llama.cpp GGUF 权重。以容器镜像分发，权重从 Hugging Face 下载。
+针对 AMD Ryzen AI Max+ 395（Strix Halo）单一硬件与 Qwen3.8 模型家族编写的本地推理服务器：内核为该 GPU 与模型专门实现，无通用运行时层；通过一个端口同时提供 OpenAI 兼容 API 与 Anthropic Messages API，面向 coding agent 场景优化长上下文会话的首 token 延迟。支持投机解码并声明输出与串行贪心解码字节一致；同镜像可直接读取 GGUF 权重，并附带 NPU 小模型服务。通过 Docker/podman 镜像分发，要求将 BIOS 显存 carve-out 设为最小以使用主机内存。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单端口同时提供 OpenAI 兼容 API 与 Anthropic Messages API
-- 投机解码保证 temperature 0 时输出与串行贪心解码逐字节一致
-- 支持多检查点：Flash-Next、Qwen3.8-27B、Qwen4-35B-A3B 及 Flint、Inkling-2-Mini 预览
-- 可直接打开 llama.cpp GGUF 权重文件，无需转换
+- 单一端口同时提供 OpenAI 兼容 API 与 Anthropic Messages API
+- 针对 AMD Strix Halo 与 Qwen3.8 模型家族逐一编写的内核，无通用回退路径
+- 投机解码声明输出与串行贪心解码字节一致，且每个版本验证
+- 支持直接读取 llama.cpp GGUF 权重，无需转换步骤
 
 ## 适用场景
 
-- 在 Strix Halo 机器上为编码 agent 提供本地长上下文推理后端
-- 用 OpenAI 或 Anthropic 客户端接入本地部署的 Qwen 模型
-- 多会话并发场景下本地服务多个 LLM 会话
+- 在 Strix Halo 设备上为 coding agent 提供长上下文本地推理服务
+- 用已有的 GGUF 权重在该硬件上运行同一模型
+- 为需要 OpenAI 或 Anthropic API 接口的客户端提供本地后端
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e9b2410ba14a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c2e5d2034720` · [字段定义](../../DATASET.md)*

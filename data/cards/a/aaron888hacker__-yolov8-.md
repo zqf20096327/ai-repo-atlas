@@ -1,6 +1,6 @@
 # aaron888hacker/-yolov8-
 
-⭐ 101 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aaron888hacker/-yolov8-) · [官网](https://aaron888hacker.github.io/-yolov8-/) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aaron888hacker/-yolov8-) · [官网](https://aaron888hacker.github.io/-yolov8-/) · 个人维护 · 中文 README
 
 **给需要坐姿监测的用户：摄像头实时检测低头/驼背等姿态**
 

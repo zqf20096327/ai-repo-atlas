@@ -1,6 +1,6 @@
 # abacusai/deepagent-releases
 
-⭐ 87 · 推送 2026-12-18 · [GitHub](https://github.com/abacusai/deepagent-releases) · [官网](https://desktop.abacus.ai) · 组织维护
+⭐ 86 · 推送 2026-12-18 · [GitHub](https://github.com/abacusai/deepagent-releases) · [官网](https://desktop.abacus.ai) · 组织维护
 
 **桌面 AI 助手：集成浏览、语音、编码 CLI 与编辑器**
 

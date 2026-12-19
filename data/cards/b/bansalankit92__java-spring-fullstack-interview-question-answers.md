@@ -1,6 +1,6 @@
 # bansalankit92/java-spring-fullstack-interview-question-answers
 
-⭐ 173 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bansalankit92/java-spring-fullstack-interview-question-answers) · [官网](https://interviewprep.ankitbansal.dev/) · 个人维护
+⭐ 174 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bansalankit92/java-spring-fullstack-interview-question-answers) · [官网](https://interviewprep.ankitbansal.dev/) · 个人维护
 
 **给后端/全栈求职者的 Java 等面试题答案学习指南**
 

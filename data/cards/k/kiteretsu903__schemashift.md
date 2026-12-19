@@ -1,6 +1,6 @@
 # kiteretsu903/schemashift
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kiteretsu903/schemashift) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kiteretsu903/schemashift) · 个人维护
 
 **多轮工具调用 Agent 的确定性模拟评测框架与 4B 后训练案例**
 

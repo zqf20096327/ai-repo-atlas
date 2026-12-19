@@ -1,6 +1,6 @@
 # arturict/tagvico-ai
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/arturict/tagvico-ai) · [官网](https://tagvico.arturf.ch/) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/arturict/tagvico-ai) · [官网](https://tagvico.arturf.ch/) · 个人维护
 
 **为 Paperless-ngx 家庭用户提供文档行动管理与审批式 AI 助手**
 

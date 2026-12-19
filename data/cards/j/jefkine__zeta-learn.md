@@ -1,6 +1,6 @@
 # jefkine/zeta-learn
 
-⭐ 40 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jefkine/zeta-learn) · [官网](https://zeta-learn.com/) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jefkine/zeta-learn) · [官网](https://zeta-learn.com/) · 个人维护
 
 **面向学习者与研究者的极简 numpy 机器学习库**
 

@@ -1,6 +1,6 @@
 # mufeedvh/code2prompt
 
-⭐ 7,791 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mufeedvh/code2prompt) · [官网](https://code2prompt.dev) · 个人维护
+⭐ 7,793 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/mufeedvh/code2prompt) · [官网](https://code2prompt.dev) · 个人维护
 
 **把代码库转成单个 LLM 提示词的 CLI 工具**
 

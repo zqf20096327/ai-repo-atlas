@@ -1,6 +1,6 @@
 # mofa-org/mofa
 
-⭐ 307 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/mofa-org/mofa) · [官网](https://mofa.ai) · 组织维护 · 中文 README
+⭐ 307 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mofa-org/mofa) · [官网](https://mofa.ai) · 组织维护 · 中文 README
 
 **面向企业的 Agent 运行时与计费计量一体化 LLM 基础设施**
 

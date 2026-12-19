@@ -1,6 +1,6 @@
 # kimseungdae/agent-longterm-context
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kimseungdae/agent-longterm-context) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kimseungdae/agent-longterm-context) · 个人维护
 
 **给 AI agent 提供单文件 SQLite 长期记忆的 MCP 服务器与 CLI**
 

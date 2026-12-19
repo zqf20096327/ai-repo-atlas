@@ -1,6 +1,6 @@
 # Newiz430/Psi-RAG
 
-⭐ 39 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/Newiz430/Psi-RAG) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/Newiz430/Psi-RAG) · 个人维护
 
 **层次抽象树索引的跨文档 RAG 框架（ICML'26）**
 

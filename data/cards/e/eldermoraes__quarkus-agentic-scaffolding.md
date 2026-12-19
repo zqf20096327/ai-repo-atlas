@@ -1,6 +1,6 @@
 # eldermoraes/quarkus-agentic-scaffolding
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/eldermoraes/quarkus-agentic-scaffolding) · [官网](https://www.skills.sh/eldermoraes/quarkus-agentic-scaffolding) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/eldermoraes/quarkus-agentic-scaffolding) · [官网](https://www.skills.sh/eldermoraes/quarkus-agentic-scaffolding) · 个人维护
 
 **为 Quarkus+LangChain4j 智能体应用提供脚手架技能与编码规范**
 

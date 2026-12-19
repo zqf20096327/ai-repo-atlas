@@ -1,6 +1,6 @@
 # playwolf719/glintab
 
-⭐ 59 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/playwolf719/glintab) · 个人维护 · 中文 README
+⭐ 54 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/playwolf719/glintab) · 个人维护 · 中文 README
 
 **浏览器阅读助手插件：网页旁用自选 AI 模型摘要与追问**
 

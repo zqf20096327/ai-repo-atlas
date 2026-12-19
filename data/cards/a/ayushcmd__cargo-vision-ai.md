@@ -1,6 +1,6 @@
 # ayushcmd/cargo-vision-ai
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/cargo-vision-ai) · 个人维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/cargo-vision-ai) · 个人维护
 
 **铁路货车视频的本地视觉检测平台：识别车号与缺陷**
 

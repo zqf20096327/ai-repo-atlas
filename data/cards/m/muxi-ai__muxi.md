@@ -1,6 +1,6 @@
 # muxi-ai/muxi
 
-⭐ 177 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/muxi-ai/muxi) · [官网](https://muxi.org/docs) · 个人维护
+⭐ 176 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/muxi-ai/muxi) · [官网](https://muxi.org/docs) · 个人维护
 
 **自托管 AI 应用服务器：以声明式 Formation 部署与运行 agent 系统**
 

@@ -1,10 +1,10 @@
 # yurijmikhalevich/rclip
 
-⭐ 1,092 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
+⭐ 1,098 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
 
-**终端本地离线图片搜索：自然语言或示例图检索文件夹**
+**终端本地离线图片搜索工具：用自然语言或示例图检索文件夹**
 
-面向终端用户的命令行图片搜索工具，对本地目录及子目录建索引，支持自然语言文本查询、示例图（路径或 URL）查询及多查询加减与权重组合，输出相似度分数与文件路径。提供交互式 TUI、Kitty/Ghostty 等终端内的结果预览、`--json` 供脚本与 AI agent 调用、`-0/-f` 输出对接 xargs/feh 等 Unix 工具。首次运行按图片量建索引，后续仅增量更新。模型本地运行，数据不离开本机，可在 NAS 与 SSH 无头环境使用。
+以 CLI 形式在本地运行的图片搜索工具：用 CLIP 类模型对目录中图片建立索引，支持自然语言文本查询、以图搜图以及多查询加减与权重组合，输出带相似度分数的文件路径列表。索引与搜索均在用户机器上完成，不导入或上传图片库；结果可经 --json 供脚本与 AI agent 调用，也可管道到 xargs/feh 等 Unix 工具。提供 Linux/macOS/Windows 安装包及 Snap/PyPI 渠道；macOS 仅支持 Apple Silicon，Windows 需 10 及以上。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自然语言、示例图或两者组合（加减与权重前缀）的相似度搜索
-- 本地离线运行，索引留在本机，无需导入照片库或上传
-- 支持 SSH/NAS 使用，结果可管道到 xargs/feh，`--json` 供脚本与 agent 调用
-- Kitty graphics 终端的交互式 UI 与图片预览，支持复制/下载
+- 自然语言文本查询、以图搜图（本地路径或 URL）及多查询加减与权重组合
+- 增量索引：后续运行只处理新增/变更图片，支持 --index-only 预建索引
+- --json 输出供脚本与 AI agent 集成，并提供 Claude Code 等 agent skill 安装
+- 交互式终端 UI（需支持 Kitty graphics 的终端）与结果预览
 
 ## 适用场景
 
-- 不建照片库直接按内容搜本地和 NAS 上的图片文件夹
-- SSH 到无头服务器上检索远程目录的图片
-- 在脚本里用 --json 或管道把搜索结果交给其他工具处理
-- 给 AI agent 安装技能让其代为执行图片搜索
+- 不用导入照片库，直接在本地文件夹或 NAS 上按内容搜图
+- 通过 SSH 在无头服务器上搜索图片并管道到其他命令
+- 写脚本批量筛选相似图片（feh 缩略图、xargs 打开等）
+- 让 AI agent 通过 skill/--json 调用本地图片搜索
 
 ## 场景标签
 
-`语义搜索` `图像视频处理` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Search any folder by what its images contain. Use natural language, an example image, or both – without tagging, upl
-> L7: **Runs on your machine. Works over SSH. Pipes into Unix tools.**
 > L25: - **Nothing leaves your machine.** Unlike cloud photo search, the model runs locally and the index stays on your co
+> L26: - **Built for the terminal.** Use it over SSH on a headless server, pipe results into `xargs` or `feh`, or call it 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `95345e121772` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a1fb1e8961b2` · [字段定义](../../DATASET.md)*

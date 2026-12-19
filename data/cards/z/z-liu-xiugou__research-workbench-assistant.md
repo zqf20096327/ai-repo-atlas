@@ -1,6 +1,6 @@
 # z-liu-xiugou/research-workbench-assistant
 
-⭐ 173 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/z-liu-xiugou/research-workbench-assistant) · 个人维护 · 中文 README
+⭐ 164 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/z-liu-xiugou/research-workbench-assistant) · 个人维护 · 中文 README
 
 **给研究生的本地科研记录助手：跨对话续接研究进度**
 

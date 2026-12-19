@@ -1,6 +1,6 @@
 # open-webui/benchmark
 
-⭐ 28 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/open-webui/benchmark) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/open-webui/benchmark) · 组织维护
 
 **Open WebUI 性能基准测试套件：测并发容量与响应时间**
 

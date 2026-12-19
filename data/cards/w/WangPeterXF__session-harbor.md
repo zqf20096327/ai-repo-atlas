@@ -1,6 +1,6 @@
 # WangPeterXF/session-harbor
 
-⭐ 79 · JavaScript · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/WangPeterXF/session-harbor) · [官网](https://wangpeterxf.github.io/session-harbor/) · 个人维护 · 中文 README
+⭐ 77 · JavaScript · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/WangPeterXF/session-harbor) · [官网](https://wangpeterxf.github.io/session-harbor/) · 个人维护 · 中文 README
 
 **本地优先的 Codex 会话备份/清理/恢复/跨设备上下文管理插件**
 

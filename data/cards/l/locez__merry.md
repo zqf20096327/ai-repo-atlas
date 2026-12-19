@@ -1,6 +1,6 @@
 # locez/merry
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
+⭐ 45 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
 
 **给开发者的轻量终端编码 agent，统一 Rust 运行时**
 

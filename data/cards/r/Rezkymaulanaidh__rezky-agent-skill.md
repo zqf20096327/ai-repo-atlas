@@ -1,6 +1,6 @@
 # Rezkymaulanaidh/rezky-agent-skill
 
-⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Rezkymaulanaidh/rezky-agent-skill) · [官网](https://rezkymaulanaidh.github.io/rezky-agent-skill/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Rezkymaulanaidh/rezky-agent-skill) · [官网](https://rezkymaulanaidh.github.io/rezky-agent-skill/) · 个人维护 · 中文 README
 
 **给 AI agent 产出的论文/幻灯/代码等交付物加质检门禁的技能**
 

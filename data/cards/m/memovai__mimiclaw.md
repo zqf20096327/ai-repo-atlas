@@ -1,10 +1,10 @@
 # memovai/mimiclaw
 
-⭐ 5,864 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
+⭐ 5,865 · C · MIT · 推送 2026-12-19 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
 
-**把 $5 的 ESP32-S3 开发板固件化为 Telegram 个人 AI 助手**
+**在 $5 ESP32-S3 芯片上运行的个人 AI 助手固件**
 
-以纯 C 编写的 ESP32-S3 固件，将开发板变成个人 AI 助手：Telegram、飞书与 WebSocket 消息进入同一 FreeRTOS agent 循环，板端从 flash 选取上下文、调用远端 Anthropic/OpenAI/Gemini 模型、本地执行工具并返回回复。会话历史与记忆（SOUL/MEMORY/HEARTBEAT/cron.json 等文件）持久化在板载 SPIFFS。推理在远端完成，板端不运行模型。需 16MB flash/8MB PSRAM 的板子，通过 ESP-IDF 从源码构建烧录，串口 CLI 支持运行时改配置。
+MimiClaw 将 ESP32-S3 开发板固件化为一个个人 AI 助手：Telegram/飞书/WebSocket 消息进入 FreeRTOS agent 循环，设备从 flash 选取上下文，调用远程 Anthropic/OpenAI/Gemini 模型，本地执行工具并返回回复。会话历史与记忆持久化在板载 SPIFFS/NVS 上，支持 Lua 技能、cron 任务、心跳任务表与查询排序的记忆选择。需 ESP-IDF v5.5+ 编译烧录，提供 Ubuntu/macOS 构建脚本与串口 CLI 运行时配置。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 纯 C 固件运行于 ESP32-S3，无 Linux/Node.js 环境
-- Telegram/飞书/WebSocket 统一进入 FreeRTOS agent 循环，远程调用 Anthropic/OpenAI/Gemini
-- 板载持久记忆：记忆文件、日程 cron.json、心跳任务列表 HEARTBEAT.md
-- 内置 cron 调度与心跳服务，AI 可自主定时触发任务
+- 纯 C 实现，无 Linux/Node.js，0.5W USB 供电 24/7 运行
+- SOUL.md/USER.md/MEMORY.md 等文件构成可编辑人格与长期记忆
+- LLM 可通过 cron_add 自行创建持久化定时任务
+- 内置 τ-bench、PinchBench 等基准的测量数据章节
 
 ## 适用场景
 
-- 用 Telegram 随时给一台常驻小设备下任务
-- 每日总结、定时提醒、周期性签到等自动化
-- 在无 VPS/服务器条件下 24/7 运行个人 agent
+- 用 Telegram 随时给家中常驻的小设备助手发指令
+- 断电重启后仍保留记忆与日程的私人助理
+- 在无主机环境下定时执行摘要、提醒等自动化任务
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: MimiClaw turns a tiny ESP32-S3 board into a personal AI assistant. Plug it into USB power, connect to WiFi, and tal
 > L26: Telegram, Feishu and WebSocket messages enter the same FreeRTOS agent loop. The ESP32-S3 selects context from flash
-> L47: - An **ESP32-S3 dev board** with 16 MB flash and 8 MB PSRAM (e.g. Xiaozhi AI board, ~$10)
+> L240: The agent dispatches registered tools locally. File tools support paged reads. CSV operators scan data on flash an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3fad77822eb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6708e09816a2` · [字段定义](../../DATASET.md)*

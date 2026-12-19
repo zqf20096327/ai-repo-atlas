@@ -1,6 +1,6 @@
 # abdel-darwish-27/bambu-cloud-mcp
 
-⭐ 50 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/abdel-darwish-27/bambu-cloud-mcp) · 个人维护
+⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/abdel-darwish-27/bambu-cloud-mcp) · 个人维护
 
 **MCP 服务器：让 AI 助手搜索、切片并打印 Bambu 云模式打印机**
 

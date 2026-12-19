@@ -1,6 +1,6 @@
 # koltyakov/browser-bridge
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/koltyakov/browser-bridge) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/koltyakov/browser-bridge) · [官网](https://bbx.varro.one) · 个人维护
 
 **让编码 agent 检查与操作已打开浏览器标签页的扩展与 CLI**
 

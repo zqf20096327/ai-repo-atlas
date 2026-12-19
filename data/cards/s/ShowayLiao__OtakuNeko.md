@@ -1,6 +1,6 @@
 # ShowayLiao/OtakuNeko
 
-⭐ 30 · Python · 推送 2026-12-18 · [GitHub](https://github.com/ShowayLiao/OtakuNeko) · 个人维护 · 中文 README
+⭐ 30 · Python · 推送 2026-12-19 · [GitHub](https://github.com/ShowayLiao/OtakuNeko) · 个人维护 · 中文 README
 
 **二次元爱好者的 LLM 番剧管理与聊天助手**
 

@@ -1,10 +1,10 @@
 # lokicorvus/crosspet
 
-⭐ 814 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/lokicorvus/crosspet) · [官网](https://github.com/lokicorvus/crosspet/releases/latest) · 个人维护 · 中文 README
+⭐ 822 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/lokicorvus/crosspet) · [官网](https://github.com/lokicorvus/crosspet/releases/latest) · 个人维护 · 中文 README
 
-**跨 AI 桌宠：跟随你用的 AI 换形象、跟其工作状态做动作**
+**跟随各家 AI 工作状态换形象做动作的桌面宠物**
 
-一款浮在桌面角落的桌宠应用，覆盖 macOS（13+）、Windows（10+）与实验性 Linux 支持。接入 Claude Code、Codex、DeepSeek Harness、Antigravity 等十余个 AI 编程工具后，按当前使用的 AI/模型切换对应角色形象，并根据 AI 的工作状态（读文件、跑命令、出错、等你回答）播放动作；名牌下显示各家额度或余额。通过钩子/插件机制接入，安装后另提供久坐提醒、贴边、多桌宠、皮肤换装等互动功能。非官方同人项目。
+一款浮在桌面角落的桌宠应用，通过钩子、插件或 mod 接入 Claude Code、Codex、DeepSeek Harness、Antigravity 等 AI 编程工具，读取其工作事件（思考、读文件、跑命令、出错、等待回答等）来切换角色形象并播放对应动作，名牌下显示各家额度或余额。提供 macOS、Windows 安装包及实验性 Linux 支持，含多桌宠、好感度、卡册等互动玩法。角色立绘采用 CC BY-NC-SA 4.0，代码为 MIT。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按当前使用的 AI/模型自动切换角色形象（8+ 个角色）
-- 通过钩子/插件读取 AI 工作状态并播放对应动作与动画
-- 名牌下显示各家额度/余额（Claude、Codex、DeepSeek、Gemini）
-- 提供 curl 一键脚本、安装包、源码三种安装方式
+- 通过钩子/插件接入 Claude Code、Codex、DeepSeek Harness 等 AI 工具并跟随其工作状态
+- 按实际使用的模型名自动切换对应角色形象
+- 显示 Claude 额度、Codex 额度、DeepSeek 余额等用量信息
+- 多桌宠同屏、好感度系统与抽卡卡册玩法
 
 ## 适用场景
 
-- 写代码时让桌宠跟着 Claude Code/Codex 的干活状态演动作
-- 同时开多个 AI 工具时让每家各出一只角色
-- 在桌面上直接查看各家 AI 的额度与余额
+- 使用多个 AI 编程工具时在桌面直观看到当前哪个 AI 在干活
+- AI 长时间运行时获得完成或等待授权的声音与视觉提醒
+- 监控各家 AI 服务的额度与余额消耗
 
 ## 场景标签
 
- · 领域:桌面工具/娱乐
+ · 领域:桌面工具/虚拟宠物
 
 ## 证据(README 行号)
 
 > L12: 一只浮在桌面角落的小桌宠，Mac 和 Windows 都能用，也提供实验性的 Linux 支持（由社区维护）。**你切到哪个 AI，她就变成哪个 AI 娘；AI 干什么活，她就跟着做什么动作。**
 > L22: - **跟着 AI 干活**：思考、读文件、写代码、跑命令、上网查资料、画图、派子任务、出错、完成。每个状态都有一张立绘，身边配一个小动画（小终端、浏览器、画板、任务清单……）。一轮里用了 8 次以上工具的大活干完，她会戴上自己的
-> L49: |AI|自动换形象|跟着干活|额度 / 余额|
+> L53: |AI|自动换形象|跟着干活|额度 / 余额|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a28b0301355f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f53359f859e1` · [字段定义](../../DATASET.md)*

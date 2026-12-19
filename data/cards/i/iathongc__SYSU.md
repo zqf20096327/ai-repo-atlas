@@ -1,6 +1,6 @@
 # iathongc/SYSU
 
-⭐ 51 · C++ · 推送 2026-02-25 · [GitHub](https://github.com/iathongc/SYSU) · 个人维护 · 中文 README
+⭐ 52 · C++ · 推送 2026-02-25 · [GitHub](https://github.com/iathongc/SYSU) · 个人维护 · 中文 README
 
 **中山大学信计专业本科课程资料整理合集**
 

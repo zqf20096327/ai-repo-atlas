@@ -1,10 +1,10 @@
 # autonomous-ai/physical-ai
 
-⭐ 617 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
+⭐ 618 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
-**给 AI agent 配身体、给机器人配心智的开源机器人操作系统**
+**给 AI agent 接上机器人身体的机器人操作系统**
 
-PhysicalAI 定位为 agentic robotics 的开源操作系统：为 AI agent 提供眼睛、耳朵、语音与关节等身体接口，为机器人提供看、听、说、思考与行动能力。通过 `pai` CLI 与 Python/JavaScript SDK 编程，程序间以 topics/services/actions 三种方式通信；支持 Lamp、Intern、Reachy Mini、Unitree Go2-W 等机器人，无硬件时可启动虚拟台灯模拟。支持把技能与程序部署到机器人本机运行，需 Python 3.10+ 或 Node.js 22+。
+PhysicalAI 是一个连接 AI agent 与实体机器人的开源机器人操作系统：内置 pai-eyes、pai-voice、pai-body 等程序负责看、听、说、动，用户程序通过 topics/services/actions 三种通信方式与其交互。支持接入 Claude Code、Codex、OpenClaw、Hermes 等 agent，支持 Lamp、Intern、Reachy Mini、Unitree Go2-W 等机器人；无硬件时可用 pai sim 虚拟机器人（部分功能需 API key）。提供 CLI、Python SDK、JavaScript SDK，程序可用 WebSocket 以任意语言接入，并支持 pai deploy 将程序部署到机器人本机运行。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ PhysicalAI 定位为 agentic robotics 的开源操作系统：为 AI agent 提�
 
 ## 能力要点
 
-- 提供 `pai` CLI 与 Python/JavaScript SDK 两类开发入口
-- 程序间以 topics/services/actions 三种方式通信
-- 支持 Lamp、Intern、Reachy Mini、Unitree Go2-W 多款机器人
-- 提供 `pai sim` 虚拟台灯，无硬件也可运行
+- 通过 topics/services/actions 三种机制连接用户程序与机器人内置程序
+- 支持 Python（3.10+）、JavaScript（Node 22+）SDK 及 WebSocket 任意语言接入
+- pai sim 提供无硬件的虚拟 lamp，pai deploy 支持把程序部署到机器人上运行
+- 声明支持 Claude Code、Codex、OpenClaw、Hermes 四种 agent 与四种机器人
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 操控实体机器人
-- 无硬件时用虚拟台灯学习机器人编程
-- 为桌灯机器人开发语音、动作与主动触发的技能
-- 把程序部署到机器人本机脱离笔记本运行
+- 用自然语言 agent 控制桌面机器人说话、点头、看环境
+- 没有机器人时用虚拟 lamp 学习机器人编程
+- 为机器人编写并部署主动触发的物理技能（Physical Skills）
 
 ## 场景标签
 
-`语音 Agent` `Agent 框架` · 领域:Agent 开发
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L19: **PhysicalAI** is the open-source operating system that brings them together. **Give any agent a body**: eyes, ears
 > L108: **Programs** are the robot's apps, one job each: `pai-eyes` sees, `pai-voice` listens and speaks, `pai-body` moves
-> L128: Python, JavaScript or any language over WebSocket.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4eef7b014233` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `490927324160` · [字段定义](../../DATASET.md)*

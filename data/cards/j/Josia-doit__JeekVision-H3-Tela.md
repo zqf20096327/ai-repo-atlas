@@ -1,6 +1,6 @@
 # Josia-doit/JeekVision-H3-Tela
 
-⭐ 5 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/Josia-doit/JeekVision-H3-Tela) · [官网](https://space.bilibili.com/3706973113551694) · 个人维护 · 中文 README
+⭐ 6 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/Josia-doit/JeekVision-H3-Tela) · [官网](https://space.bilibili.com/3706973113551694) · 个人维护 · 中文 README
 
 **基于 tela 引擎的本地 AI 视频生成工作台**
 

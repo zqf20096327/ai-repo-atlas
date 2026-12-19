@@ -1,10 +1,10 @@
 # Ironclad/rivet
 
-⭐ 4,748 · TypeScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/Ironclad/rivet) · [官网](https://rivet.ironcladapp.com) · 组织维护
+⭐ 4,749 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Ironclad/rivet) · [官网](https://rivet.ironcladapp.com) · 组织维护
 
-**可视化 AI 编程环境：用图形构建 AI agent 与提示链并嵌入应用**
+**可视化 AI Agent 与提示链构建 IDE 及 TypeScript 运行库**
 
-包含两部分：一是桌面应用 Rivet，用于以节点图方式创建复杂 AI agent 与提示链（prompt chaining），支持 OpenAI GPT-3.5/GPT-4、Anthropic Claude 各系列模型，以及 OpenAI Embeddings、Pinecone 向量库和 AssemblyAI 语音转文字集成；二是 TypeScript 库 Rivet Core（NPM 发布为 @ironclad/rivet-core 与 @ironclad/rivet-node），可在自有应用中运行 Rivet 图并双向调用。提供 macOS/Linux/Windows 预编译安装包，也可从源码构建。
+包含两部分：Rivet 桌面应用（IDE）通过可视化图方式创建复杂 AI Agent 与提示链并嵌入应用；Rivet Core 是运行这些图的 TypeScript 库（NPM 包 @ironclad/rivet-core 与 @ironclad/rivet-node），可在用户应用中双向调用。内置 LLM、嵌入/向量数据库（Pinecone）与语音转文本（AssemblyAI）集成。提供 macOS/Linux/Windows 预编译安装包，也可从源码构建。README 声明项目已停止维护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 节点图方式构建 AI agent 与提示链的桌面应用
-- 支持 OpenAI GPT-3.5/GPT-4 与 Anthropic Claude 系列模型
-- 嵌入/向量库支持：OpenAI Embeddings、Pinecone
-- Rivet Core TypeScript 库可将图嵌入自有应用运行
+- 可视化图方式创建 AI Agent 与提示链的桌面 IDE
+- TypeScript 库（rivet-core/rivet-node）可将图嵌入自有应用
+- 内置 OpenAI/Anthropic 模型、Pinecone 向量库与 AssemblyAI 语音转文本集成
+- 提供三大平台预编译安装包
 
 ## 适用场景
 
-- 用可视化画布编排多步 LLM 提示链与 agent
-- 把在 Rivet 中构建的图嵌入自己的应用运行
-- 结合向量数据库与语音转文字搭建多模态工作流
+- 用可视化方式搭建并调试多步骤提示链
+- 把创建好的 Agent 图嵌入自己的 TypeScript 应用
+- 为语音数据接入 LeMUR 框架处理流程
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L27: Rivet is a desktop application for creating complex AI agents and prompt chaining, and embedding it in your applica
-> L49: Rivet core is a TypeScript library for running graphs created in Rivet. It is used by the Rivet application, but ca
+> L12:  Rivet, the IDE for creating complex AI agents and prompt chaining, and embedding it in your application.
+> L32: Rivet is a desktop application for creating complex AI agents and prompt chaining, and embedding it in your applica
+> L54: Rivet core is a TypeScript library for running graphs created in Rivet. It is used by the Rivet application, but ca
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `7432a5b49209` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c572556a39af` · [字段定义](../../DATASET.md)*

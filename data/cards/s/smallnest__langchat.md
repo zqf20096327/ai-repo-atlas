@@ -1,6 +1,6 @@
 # smallnest/langchat
 
-⭐ 25 · HTML · Apache-2.0 · 推送 2025-12-23 · [GitHub](https://github.com/smallnest/langchat) · [官网](https://chat.rpcx.io) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 Go 与 LangGraphGo 的智能聊天应用框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

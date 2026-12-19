@@ -1,6 +1,6 @@
 # icodesign/remote-installer
 
-⭐ 180 · Rust · MIT · 推送 2026-09-30 · [GitHub](https://github.com/icodesign/remote-installer) · 个人维护
+⭐ 182 · Rust · MIT · 推送 2026-09-30 · [GitHub](https://github.com/icodesign/remote-installer) · 个人维护
 
 **通过临时 HTTPS 链接把已签名 iOS/Android 包安装到真机的 CLI 工具**
 

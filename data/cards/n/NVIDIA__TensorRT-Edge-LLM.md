@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-Edge-LLM
 
-⭐ 671 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/TensorRT-Edge-LLM) · 组织维护
+⭐ 672 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/TensorRT-Edge-LLM) · 组织维护
 
 **面向 NVIDIA 边缘平台的 C++ LLM/VLM 推理运行时**
 

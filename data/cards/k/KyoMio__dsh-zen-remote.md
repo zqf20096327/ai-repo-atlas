@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **给 DSH 用户加密组网多机会话共享与手机远程操控**
 

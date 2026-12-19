@@ -1,6 +1,6 @@
 # sligter/LandPPT
 
-⭐ 3,673 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 组织维护 · 中文 README
+⭐ 3,672 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 组织维护 · 中文 README
 
 **基于 LLM 的 PPT 生成平台：文档一键转演示文稿**
 

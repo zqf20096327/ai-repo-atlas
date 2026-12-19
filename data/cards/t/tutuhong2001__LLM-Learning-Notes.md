@@ -1,6 +1,6 @@
 # tutuhong2001/LLM-Learning-Notes
 
-⭐ 18 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/tutuhong2001/LLM-Learning-Notes) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/tutuhong2001/LLM-Learning-Notes) · 个人维护 · 中文 README
 
 **中文 AI 学习笔记的最小 RAG Demo：检索评估加演示**
 

@@ -1,6 +1,6 @@
 # StayCurious-Xuan/wayfinder
 
-⭐ 82 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/StayCurious-Xuan/wayfinder) · [官网](https://wayfinder-ai.pages.dev) · 个人维护
+⭐ 77 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/StayCurious-Xuan/wayfinder) · [官网](https://wayfinder-ai.pages.dev) · 个人维护
 
 **本地优先桌面应用：把 AI 协作过程可视化为目标与分支的历史图谱**
 

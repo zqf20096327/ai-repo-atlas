@@ -1,6 +1,6 @@
 # frmoretto/clarity-gate
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-03-02 · [GitHub](https://github.com/frmoretto/clarity-gate) · [官网](https://clarity-gate.org) · 个人维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/frmoretto/clarity-gate) · [官网](https://clarity-gate.org) · 个人维护
 
 **面向 RAG 的预摄取文档认知质量校验协议与 Claude 技能**
 

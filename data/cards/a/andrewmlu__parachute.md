@@ -1,6 +1,6 @@
 # andrewmlu/parachute
 
-⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/andrewmlu/parachute) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/andrewmlu/parachute) · 个人维护
 
 **给 agent 用的 CLI：在后台 Chrome 标签页完成浏览器任务并返回 JSON**
 

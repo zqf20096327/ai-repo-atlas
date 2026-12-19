@@ -1,6 +1,6 @@
 # google-deepmind/concordia
 
-⭐ 1,989 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/concordia) · 组织维护
+⭐ 1,993 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/concordia) · 组织维护
 
 **生成式社会模拟库：构建基于 LLM 的多智能体社会仿真**
 

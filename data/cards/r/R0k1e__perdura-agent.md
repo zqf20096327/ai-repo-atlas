@@ -1,6 +1,6 @@
 # R0k1e/perdura-agent
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/R0k1e/perdura-agent) · [官网](https://r0k1e.github.io/perdura-agent/) · 组织维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/R0k1e/perdura-agent) · [官网](https://r0k1e.github.io/perdura-agent/) · 组织维护 · 中文 README
 
 **自托管个人 agent：等待文件/时间/决策后交付带回执的结果**
 

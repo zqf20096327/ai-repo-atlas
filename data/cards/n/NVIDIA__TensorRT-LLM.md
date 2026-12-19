@@ -1,10 +1,10 @@
 # NVIDIA/TensorRT-LLM
 
-⭐ 15,299 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/TensorRT-LLM) · [官网](https://nvidia.github.io/TensorRT-LLM) · 组织维护
+⭐ 15,308 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/TensorRT-LLM) · [官网](https://nvidia.github.io/TensorRT-LLM) · 组织维护
 
-**在 NVIDIA GPU 上运行 LLM 推理的优化运行时库**
+**为开发者在 NVIDIA GPU 上高效运行 LLM 推理的优化库**
 
-开源的 LLM 与视觉生成模型推理优化库：为 attention、GEMM、MoE 等常见操作提供专用 kernel，含 Prefill-Decode 分离、Wide Expert Parallelism、Speculative Decoding 等运行时优化，提供 Python API 用于定义模型并构建 Python/C++ 推理运行时。2025 年 3 月起完全开源、开发移至 GitHub。README 主体为技术博客与新闻列表，含 KV Cache 管理、4-bit attention、专家并行等主题文章；支持 GPT-OSS、EXAONE 等模型的 Day-0 支持，亦支持扩散模型用于视觉生成。运行依赖 NVIDIA GPU。
+TensorRT LLM 是开源的 LLM 与视觉生成模型推理优化库，提供 Python API 定义模型，并包含面向注意力、GEMM、MoE 等常见算子的定制内核，以及 Prefill-Decode 分离、宽专家并行、投机解码等运行时优化，用于在 NVIDIA GPU 上执行推理。它还包含构建 Python 与 C++ 运行时的组件以编排推理执行。README 主要由技术博客与新闻列表构成，安装方式在可见行号范围内未展示。
 
 ## 筛选速览
 
@@ -25,16 +25,16 @@
 
 ## 能力要点
 
-- 针对 attention/GEMM/MoE 的专用 kernel 与运行时优化（P-D 分离、Wide EP、投机解码）
-- 提供 Python API 定义 LLM，并构建 Python 与 C++ 推理运行时
-- 支持 GPT-OSS-120B/20B、EXAONE 4.0 等 Day-0 模型支持与视觉生成扩散模型
-- 完全开源，开发在 GitHub 进行
+- 提供 Python API 定义 LLM，并生成 Python/C++ 推理运行时
+- 内置定制内核（attention/GEMM/MoE）与投机解码、PD 分离等运行时优化
+- 支持视觉生成扩散模型与多种开源模型（如 GPT-OSS、Llama、DeepSeek）
+- 针对 Blackwell/H200/Jetson 等 NVIDIA GPU 平台提供优化与分支
 
 ## 适用场景
 
-- 在 NVIDIA GPU 上部署和加速大模型推理服务
-- 为 MoE/长上下文/Agent 负载做推理调优
-- 在 Blackwell/Hopper 等硬件上运行量化（INT8/INT4/AWQ/NVFP4）推理
+- 在 NVIDIA GPU 上部署高吞吐 LLM 推理服务
+- 对 DeepSeek/Llama 等开源模型做推理加速
+- 在 Jetson AGX Orin 等边缘设备上运行 LLM
 
 ## 场景标签
 
@@ -42,9 +42,8 @@
 
 ## 证据(README 行号)
 
-> L1: TensorRT LLM
 > L2:  TensorRT LLM optimizes inference for LLMs and Visual Gen models with specialized kernels for common operations, an 
-> L283: TensorRT LLM is an open-sourced library for optimizing LLM and Visual Gen inference. It provides state-of-the-art 
+> L286: TensorRT LLM is an open-sourced library for optimizing LLM and Visual Gen inference. It provides state-of-the-art 
 
 ## 星数曲线
 
@@ -60,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3f6e3ba35030` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cd3ac5a0b502` · [字段定义](../../DATASET.md)*

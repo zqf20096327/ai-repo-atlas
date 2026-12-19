@@ -1,6 +1,6 @@
 # Shimizu233/DSH-LivingMemory-Next
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Shimizu233/DSH-LivingMemory-Next) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Shimizu233/DSH-LivingMemory-Next) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本地长期记忆插件，自动提取与召回对话记忆**
 

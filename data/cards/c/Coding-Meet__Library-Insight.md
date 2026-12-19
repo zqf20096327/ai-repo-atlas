@@ -1,6 +1,6 @@
 # Coding-Meet/Library-Insight
 
-⭐ 21 · Kotlin · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/Coding-Meet/Library-Insight) · [官网](https://coding-meet.github.io/Library-Insight/) · 个人维护
+⭐ 21 · Kotlin · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Coding-Meet/Library-Insight) · [官网](https://coding-meet.github.io/Library-Insight/) · 个人维护
 
 **面向 Java/Kotlin/KMP 的 API 索引与 MCP Server，供 AI IDE 查询**
 

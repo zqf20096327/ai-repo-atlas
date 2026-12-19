@@ -1,6 +1,6 @@
 # yazinsai/localgpt
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yazinsai/localgpt) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yazinsai/localgpt) · 个人维护
 
 **iOS/Android 客户端：连接自托管模型服务器进行本地 LLM 对话**
 

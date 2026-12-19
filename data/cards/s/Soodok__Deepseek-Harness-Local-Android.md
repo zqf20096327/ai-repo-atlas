@@ -1,6 +1,6 @@
 # Soodok/Deepseek-Harness-Local-Android
 
-⭐ 634 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Soodok/Deepseek-Harness-Local-Android) · 组织维护 · 中文 README
+⭐ 633 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Soodok/Deepseek-Harness-Local-Android) · 组织维护 · 中文 README
 
 **在 Android 手机免 Root 本地运行 DeepSeek Harness AI agent 的运行时 App**
 

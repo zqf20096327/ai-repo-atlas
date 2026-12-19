@@ -1,6 +1,6 @@
 # Rinne414/lora-training-skill
 
-⭐ 16 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Rinne414/lora-training-skill) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Rinne414/lora-training-skill) · 个人维护 · 中文 README
 
 **Agent 技能套件：把图片文件夹引导式训练成 LoRA**
 

@@ -1,6 +1,6 @@
 # replikativ/dvergr
 
-⭐ 40 · Clojure · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/replikativ/dvergr) · [官网](https://simm.is) · 个人维护
+⭐ 41 · Clojure · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/replikativ/dvergr) · [官网](https://simm.is) · 个人维护
 
 **面向开发者的 Clojure LLM agent 框架，带类 git 记忆模型**
 

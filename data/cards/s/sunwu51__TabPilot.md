@@ -1,6 +1,6 @@
 # sunwu51/TabPilot
 
-⭐ 29 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/sunwu51/TabPilot) · [官网](https://chromewebstore.google.com/detail/tab-manager/kklpijbnmbkpgcmnldimiagiehbakaec) · 个人维护
+⭐ 29 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/sunwu51/TabPilot) · [官网](https://chromewebstore.google.com/detail/tab-manager/kklpijbnmbkpgcmnldimiagiehbakaec) · 个人维护
 
 **带浏览器感知 AI Agent 的 Chrome 侧边栏标签管理扩展**
 

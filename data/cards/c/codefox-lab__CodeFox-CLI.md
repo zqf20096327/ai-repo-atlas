@@ -1,6 +1,6 @@
 # codefox-lab/CodeFox-CLI
 
-⭐ 42 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/codefox-lab/CodeFox-CLI) · 组织维护
+⭐ 43 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/codefox-lab/CodeFox-CLI) · 组织维护
 
 **面向 git diff 与 CI 的命令行 AI 代码审查工具**
 

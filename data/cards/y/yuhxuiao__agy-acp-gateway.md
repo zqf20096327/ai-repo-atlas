@@ -1,6 +1,6 @@
 # yuhxuiao/agy-acp-gateway
 
-⭐ 39 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
+⭐ 40 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
 
 **将 Antigravity CLI 转成 Anthropic/OpenAI/Gemini API 的 Go 网关**
 

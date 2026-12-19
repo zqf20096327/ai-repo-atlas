@@ -1,6 +1,6 @@
 # Kotlin/Kotlin-AI-Examples
 
-⭐ 274 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kotlin/Kotlin-AI-Examples) · 组织维护
+⭐ 273 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Kotlin/Kotlin-AI-Examples) · 组织维护
 
 **为 Kotlin 开发者提供 Spring AI/LangChain4j 等框架示例与 Notebook**
 

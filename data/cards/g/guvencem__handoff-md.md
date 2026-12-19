@@ -1,6 +1,6 @@
 # guvencem/handoff-md
 
-⭐ 12 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/guvencem/handoff-md) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/guvencem/handoff-md) · 个人维护
 
 **一条命令从任意仓库生成可移植的 AI 上下文文件**
 

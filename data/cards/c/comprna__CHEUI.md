@@ -1,6 +1,6 @@
 # comprna/CHEUI
 
-⭐ 47 · C++ · NOASSERTION · 推送 2026-06-07 · [GitHub](https://github.com/comprna/CHEUI) · 组织维护
+⭐ 46 · C++ · NOASSERTION · 推送 2026-06-07 · [GitHub](https://github.com/comprna/CHEUI) · 组织维护
 
 **从纳米孔直接 RNA 测序数据检测单分子 m6A/m5C 修饰的深度学习软件**
 

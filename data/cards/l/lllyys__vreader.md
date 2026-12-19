@@ -1,6 +1,6 @@
 # lllyys/vreader
 
-⭐ 52 · Swift · 推送 2026-08-06 · [GitHub](https://github.com/lllyys/vreader) · 个人维护 · 中文 README
+⭐ 53 · Swift · 推送 2026-08-06 · [GitHub](https://github.com/lllyys/vreader) · 个人维护 · 中文 README
 
 **iOS 阅读 App：多格式电子书阅读，附带 AI 助手与标注**
 

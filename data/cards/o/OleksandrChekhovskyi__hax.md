@@ -1,6 +1,6 @@
 # OleksandrChekhovskyi/hax
 
-⭐ 1,097 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OleksandrChekhovskyi/hax) · [官网](https://usehax.dev) · 个人维护
+⭐ 1,100 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OleksandrChekhovskyi/hax) · [官网](https://usehax.dev) · 个人维护
 
 **终端原生极简编码 Agent：单个 C 二进制接入多种模型**
 

@@ -1,6 +1,6 @@
 # nethangabrielb/qwen4-ad107-forge
 
-⭐ 16 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nethangabrielb/qwen4-ad107-forge) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nethangabrielb/qwen4-ad107-forge) · 个人维护
 
 **在 6 GB VRAM 笔记本上本地运行 Qwen4-35B-A3B 的推理栈**
 

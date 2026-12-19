@@ -1,6 +1,6 @@
 # official-imvoiid/ComfyUI-H3-LongVideo
 
-⭐ 7 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/official-imvoiid/ComfyUI-H3-LongVideo) · 个人维护
+⭐ 8 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/official-imvoiid/ComfyUI-H3-LongVideo) · 个人维护
 
 **ComfyUI 节点：分段渲染拼接生成最长 1 分钟的 MiniMax H3 视频**
 

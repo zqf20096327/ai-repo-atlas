@@ -1,6 +1,6 @@
 # arxhr007/Aliens_eye
 
-⭐ 5,275 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/arxhr007/Aliens_eye) · [官网](https://arxhr007.github.io/aliens-eye) · 个人维护
+⭐ 5,276 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/arxhr007/Aliens_eye) · [官网](https://arxhr007.github.io/aliens-eye) · 个人维护
 
 **用 ML+启发式扫描 7,700+ 平台定位用户名的 OSINT 引擎**
 

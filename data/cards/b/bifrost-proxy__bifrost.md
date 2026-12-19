@@ -1,6 +1,6 @@
 # bifrost-proxy/bifrost
 
-⭐ 184 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
+⭐ 184 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
 
 **Rust 编写的 AI 友好 HTTP/HTTPS 代理服务器，供开发者抓包调试**
 

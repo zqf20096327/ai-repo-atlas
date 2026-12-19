@@ -1,10 +1,10 @@
 # nudgebee/nudgebee
 
-⭐ 522 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/nudgebee/nudgebee) · [官网](https://nudgebee.com/) · 组织维护
+⭐ 523 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nudgebee/nudgebee) · [官网](https://nudgebee.com/) · 组织维护
 
-**面向云/SRE/DevOps/FinOps 团队的自托管 agentic 运维平台**
+**给云运维/SRE/FinOps 团队的自托管 AI agent 运维平台**
 
-自托管的 agentic 运维平台，将 AI agent 用于重复性运维工作：Nubi 助手从日志、指标、链路与变更中调查告警并给出根因；发现云与 Kubernetes 的闲置/超配资源并给出右侘建议；提供带 kubectl/Helm/Argo CD 工具的 K8s agent 与 AWS/Azure/GCP agent；诊断 Postgres/MySQL/SQL Server/Oracle/ClickHouse；在 Temporal 上运行带审批门禁的自动化 runbook。平台仓库之外，agent、CLI（兼 MCP server）、文档分属独立仓库；源码运行需 Go 1.26+、Node 25+、Docker Compose，生产环境通过 Helm OCI chart 部署。许可为 BSL 1.1。
+自托管的 agentic 运维平台，将 AI agent 用于事件排查、云与 Kubernetes 资源浪费削减、数据库诊断和审批门控的 runbook 自动化，覆盖 Kubernetes、AWS、Azure、GCP。带人工审批与审计日志等生产防护，支持自选 LLM 提供商、无使用遥测。仓库为平台本体，agent、CLI（可作 MCP server）、文档等分布在多个相关仓库；本地开发需 Docker/Go/Node，生产部署经 Helm chart 到 Kubernetes。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 助手 Nubi 基于日志/指标/链路/变更做告警分诊与根因调查
-- 修复与 runbook 步骤支持人工审批门禁与审计日志
-- runbook 运行在 Temporal 上，可由告警、计划或聊天触发
-- 自托管、无使用遥测，可自选 LLM 提供方
+- AI 助手 Nubi 基于日志/指标/追踪/变更/活集群做证据支撑的事件根因排查
+- Kubernetes agent 集成 kubectl、Helm、Argo CD 工具，另有 AWS/Azure/GCP 与五种数据库 agent
+- 基于 Temporal 的持久化 runbook，可由告警/计划/聊天触发并带审批门控
+- 接入 Slack、Teams、Google Chat，并与 Jira/ServiceNow/PagerDuty/Zenduty 双向工单集成
 
 ## 适用场景
 
-- 让 AI agent 分诊告警并产出带证据的根因分析
-- 排查云与 Kubernetes 集群中的闲置与超配资源以降低成本
-- 把重复性修复固化为带审批的自动化 runbook
-- 在 Slack/Teams/Jira 等现有协作渠道中执行运维操作
+- 让 AI agent 分级告警并给出有证据的根因分析
+- 清理云和 Kubernetes 集群中未使用或规格过大的资源以降低成本
+- 把重复性修复固化为带人工审批的自动化 runbook
+- 自托管在自有集群/VPC 内运行运维平台并自选模型提供商
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: The open-source agentic ops platform for cloud, SRE, DevOps, support and FinOps teams: self-hosted, on your own mode
 > L14: Nudgebee puts AI agents to work on your team's repeatable ops work, across incidents, cost, Kubernetes, cloud and d
-> L16: - **Investigate incidents** — Nubi, the AI assistant, triages alerts and works to an evidence-backed root cause fro
+> L27: - **Self-hosted, no usage telemetry** — runs in your cluster or VPC, with the LLM provider you choose.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `eac14fce63ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f3e304e788ad` · [字段定义](../../DATASET.md)*

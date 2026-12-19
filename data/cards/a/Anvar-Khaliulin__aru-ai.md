@@ -1,6 +1,6 @@
 # Anvar-Khaliulin/aru-ai
 
-⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Anvar-Khaliulin/aru-ai) · [官网](https://chat.aru-lab.space) · 个人维护
+⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Anvar-Khaliulin/aru-ai) · [官网](https://chat.aru-lab.space) · 个人维护
 
 **本地优先、注重隐私的个人 AI 助手（Vanilla JS PWA）**
 

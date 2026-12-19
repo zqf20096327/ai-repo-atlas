@@ -1,6 +1,6 @@
 # AKHIL-SAURABH/HealthAI-Project
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AKHIL-SAURABH/HealthAI-Project) · [官网](https://healthai-frontend-aldddrxsrswa59csqqrkij.streamlit.app/) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AKHIL-SAURABH/HealthAI-Project) · [官网](https://healthai-frontend-aldddrxsrswa59csqqrkij.streamlit.app/) · 个人维护
 
 **胸部 X 光多病种检测系统：EfficientNetB0 预测 5 类疾病概率**
 

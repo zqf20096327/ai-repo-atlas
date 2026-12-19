@@ -1,6 +1,6 @@
 # Serg-Norseman/GEDKeeper
 
-⭐ 226 · C# · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Serg-Norseman/GEDKeeper) · [官网](https://gedkeeper.net/) · 个人维护
+⭐ 226 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Serg-Norseman/GEDKeeper) · [官网](https://gedkeeper.net/) · 个人维护
 
 **个人家谱数据库管理软件，支持 GEDCOM 与多平台**
 

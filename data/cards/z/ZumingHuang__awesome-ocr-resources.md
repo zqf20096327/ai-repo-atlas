@@ -1,6 +1,6 @@
 # ZumingHuang/awesome-ocr-resources
 
-⭐ 450 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 个人维护
+⭐ 450 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 个人维护
 
 **OCR 与文档 AI 的论文/数据集/模型资源清单**
 

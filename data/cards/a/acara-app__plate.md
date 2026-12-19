@@ -1,6 +1,6 @@
 # acara-app/plate
 
-⭐ 42 · PHP · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/acara-app/plate) · [官网](https://plate.acara.app) · 组织维护
+⭐ 42 · PHP · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/acara-app/plate) · [官网](https://plate.acara.app) · 组织维护
 
 **自托管饮食/热量/健康追踪器，内置 AI 健康教练**
 

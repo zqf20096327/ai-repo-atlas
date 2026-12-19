@@ -1,6 +1,6 @@
 # ahujasid/mcp-for-blender
 
-⭐ 39,886 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ahujasid/mcp-for-blender) · [官网](https://www.mcp-for-blender.com/) · 个人维护
+⭐ 40,064 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ahujasid/mcp-for-blender) · [官网](https://www.mcp-for-blender.com/) · 个人维护
 
 **通过 MCP 协议让 LLM 控制 Blender 进行 3D 建模**
 

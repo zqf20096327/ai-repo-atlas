@@ -1,10 +1,10 @@
 # flohoeller/affectui
 
-⭐ 1,779 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护 · 中文 README
+⭐ 1,881 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
 
-**为开发者提供渲染 AI agent 运行状态的 React 组件库**
+**面向 AI Agent 界面的 React 组件库（75 个组件）**
 
-affectUI 提供 React 组件，覆盖 agent 的运行、工具调用、trace、handoff、审批与上下文等状态，以及输入、菜单、图表等通用界面元素。每个组件为单个 .tsx 文件、样式内联，无 Tailwind 与 CSS 配置；可通过 shadcn CLI 安装，也可通过其 MCP server 让 Claude Code、Cursor、Codex 等编码助手搜索并添加组件。要求 React 19，支持 Next.js/Vite/Remix 等；标注 Pro 的组件不在本仓库内。
+affectUI 是一个面向 AI Agent 界面的 React 组件库，覆盖 agent 运行树、工具调用、trace 瀑布图、handoff、审批与上下文窗口等场景，另含输入框、菜单、图表等通用组件。每个组件为单个 .tsx 文件、样式内嵌，不依赖 Tailwind 或动画库；通过 shadcn CLI 安装，或经 MCP 服务器由 Claude Code、Cursor、Codex 添加。要求 React 19，Pro 组件不在本仓库内。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ affectUI 提供 React 组件，覆盖 agent 的运行、工具调用、trace、h
 
 ## 能力要点
 
-- 每个组件为单文件 .tsx，样式内联，无需 Tailwind 或 CSS 配置
-- 提供 MCP server 与 llms.txt，供编码助手检索与安装组件
-- agent 专用组件：Agent Tree、Tool Call Card、Trace Waterfall、Agent Handoff、Decision Inbox 等
-- 组件支持暗色模式、键盘访问、容器查询与 prefers-reduced-motion
+- 针对 agent 场景的组件：Agent Tree、Tool Call Card、Trace Waterfall、Decision Inbox、Context Map 等
+- 每个组件为单文件 .tsx，样式内嵌，无需 CSS 框架或动画库配置
+- 提供 MCP 服务器与 llms.txt，供 Claude Code/Cursor/Codex/v0 搜索并安装组件
+- 内置暗色模式、无障碍支持、容器查询响应式与 prefers-reduced-motion
 
 ## 适用场景
 
-- 为 agent 应用展示运行进度、子 agent 树与每步成本
-- 构建人在回路的审批界面，执行前审核 agent 提议的操作
-- 展示 agent 工具调用活动、结果与失败信息
-- 呈现通过 MCP 连接的工具界面
+- 为 agent 应用渲染任务计划、运行进度、审批与 handoff 界面
+- 在产品中展示每次 LLM/工具调用的耗时与成本
+- 搭建 AI 聊天界面（流式回答、引用、回复操作）
+- 让人工在执行前审核 agent 提议的操作
 
 ## 场景标签
 
- · 领域:AI 应用开发/前端组件库
+ · 领域:AI Agent 开发工具/前端组件
 
 ## 证据(README 行号)
 
 > L23: **UI for AI agents.** affectUI is a library of React components for what agents do – runs, tool calls, traces, hand
-> L101: affectUI is the presentation layer of an AI product. Your application supplies runtime data, connects tools and en
-> L161: affectUI is agent-ready. Connect the **MCP server** once and Claude Code, Cursor, VS Code or Codex can search ever
+> L91: - **Made for agents.** Components for what agents actually do: trees of sub-agents, tool calls, traces with cost pe
+> L92: - **Agent-ready.** An MCP server and `llms.txt` let Claude Code, Cursor, Codex or v0 find and add items for you.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a95657d9887e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `54fd4604ba72` · [字段定义](../../DATASET.md)*

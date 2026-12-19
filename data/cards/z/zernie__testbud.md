@@ -1,6 +1,6 @@
 # zernie/testbud
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
 
 **给 Claude Code 配置做体检与测试的 CLI 工具**
 

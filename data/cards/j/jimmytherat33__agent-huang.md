@@ -1,6 +1,6 @@
 # jimmytherat33/agent-huang
 
-⭐ 16 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/jimmytherat33/agent-huang) · 个人维护
+⭐ 18 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/jimmytherat33/agent-huang) · 个人维护
 
 **Chrome 侧边栏 AI agent，用浏览器工具自动执行网页任务**
 

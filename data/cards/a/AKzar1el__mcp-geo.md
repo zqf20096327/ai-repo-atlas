@@ -1,6 +1,6 @@
 # AKzar1el/mcp-geo
 
-⭐ 67 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AKzar1el/mcp-geo) · [官网](https://geo-mcp.digestseo.com/audit) · 个人维护
+⭐ 70 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AKzar1el/mcp-geo) · [官网](https://geo-mcp.digestseo.com/audit) · 个人维护
 
 **自托管 MCP 服务器：监测品牌在 AI 回答中的曝光与引用**
 

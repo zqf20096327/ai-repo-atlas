@@ -1,6 +1,6 @@
 # john-rocky/LiteRT-Models
 
-⭐ 41 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/john-rocky/LiteRT-Models) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 41 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/john-rocky/LiteRT-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **为 Android 端侧运行转换的 120+ TFLite 模型库**
 

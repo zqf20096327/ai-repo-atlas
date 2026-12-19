@@ -1,6 +1,6 @@
 # keon/seq2seq
 
-⭐ 706 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/keon/seq2seq) · 个人维护
+⭐ 705 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/keon/seq2seq) · 个人维护
 
 **给学习研究者的 PyTorch 最小注意力 Seq2Seq 机器翻译实现**
 

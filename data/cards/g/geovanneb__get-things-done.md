@@ -1,6 +1,6 @@
 # geovanneb/get-things-done
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
 
 **本地 Markdown 工作记忆：为 AI 编码代理提供项目上下文**
 

@@ -1,6 +1,6 @@
 # EigenformAI/habitat
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/EigenformAI/habitat) · [官网](https://www.eigenform.ai/habitat) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/EigenformAI/habitat) · [官网](https://www.eigenform.ai/habitat) · 组织维护
 
 **让 agent 操控自身激活并自我微调的本地实验环境**
 

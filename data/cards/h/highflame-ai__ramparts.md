@@ -1,6 +1,6 @@
 # highflame-ai/ramparts
 
-⭐ 101 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/highflame-ai/ramparts) · [官网](https://www.highflame.com) · 组织维护
+⭐ 102 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/highflame-ai/ramparts) · [官网](https://www.highflame.com) · 组织维护
 
 **扫描 MCP 服务器与 AI agent 技能文件的安全扫描器**
 

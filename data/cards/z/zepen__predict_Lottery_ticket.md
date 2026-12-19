@@ -1,6 +1,6 @@
 # zepen/predict_Lottery_ticket
 
-⭐ 1,110 · Python · 推送 2026-12-11 · [GitHub](https://github.com/zepen/predict_Lottery_ticket) · [官网](https://www.ai-spinach.xyz) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用 LSTM+CRF 序列模型实验预测中国彩票号码的 Python 项目**
 

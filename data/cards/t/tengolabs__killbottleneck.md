@@ -1,6 +1,6 @@
 # tengolabs/killbottleneck
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tengolabs/killbottleneck) · [官网](https://killbottleneck.com) · 组织维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tengolabs/killbottleneck) · [官网](https://killbottleneck.com) · 组织维护
 
 **可自托管的目标/流程地图工具，含 AI 助手、REST API 与 MCP 服务**
 

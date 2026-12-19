@@ -1,6 +1,6 @@
 # jalberty2018/awesome-comfyui
 
-⭐ 58 · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护
+⭐ 58 · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护
 
 **ComfyUI 自定义节点目录：AI 研究者与创作者查找生成类节点**
 

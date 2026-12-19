@@ -1,6 +1,6 @@
 # mnfst/awesome-free-llm-apis
 
-⭐ 15,449 · JavaScript · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
+⭐ 15,500 · JavaScript · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/mnfst/awesome-free-llm-apis) · 组织维护
 
 **开发者可长期免费使用的 LLM API 服务清单**
 

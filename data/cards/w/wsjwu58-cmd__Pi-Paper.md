@@ -1,6 +1,6 @@
 # wsjwu58-cmd/Pi-Paper
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wsjwu58-cmd/Pi-Paper) · [官网](https://wsjaly.cn/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/wsjwu58-cmd/Pi-Paper) · [官网](https://wsjaly.cn/) · 个人维护 · 中文 README
 
 **单用户本地优先的 AI 桌面画布创作工具**
 

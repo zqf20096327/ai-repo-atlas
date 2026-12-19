@@ -1,6 +1,6 @@
 # ganfay/spotify-ai
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ganfay/spotify-ai) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ganfay/spotify-ai) · 个人维护
 
 **带 AI 播放列表助手与主题美化的 Spotify 桌面客户端改造包**
 

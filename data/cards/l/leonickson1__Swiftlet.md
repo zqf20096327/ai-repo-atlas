@@ -1,6 +1,6 @@
 # leonickson1/Swiftlet
 
-⭐ 679 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/leonickson1/Swiftlet) · 个人维护
+⭐ 682 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/leonickson1/Swiftlet) · 个人维护
 
 **在 Apple 设备本地运行大型 Qwen MoE 模型的 Swift+Metal 运行时**
 

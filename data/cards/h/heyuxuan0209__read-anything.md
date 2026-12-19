@@ -1,6 +1,6 @@
 # heyuxuan0209/read-anything
 
-⭐ 32 · JavaScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/heyuxuan0209/read-anything) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/heyuxuan0209/read-anything) · 个人维护 · 中文 README
 
 **让 AI agent 读链接/播客/视频并产出中文结构化解读的自包含 skill**
 

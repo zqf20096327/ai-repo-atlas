@@ -1,6 +1,6 @@
 # Heman10x-NGU/skydrift-openskydive
 
-⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Heman10x-NGU/skydrift-openskydive) · [官网](https://getskydrift.pages.dev) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Heman10x-NGU/skydrift-openskydive) · [官网](https://getskydrift.pages.dev) · 个人维护
 
 **macOS 语音与屏幕 Agent：说话即可操作 Mac 应用**
 

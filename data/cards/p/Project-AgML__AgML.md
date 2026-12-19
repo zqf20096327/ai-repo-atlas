@@ -1,6 +1,6 @@
 # Project-AgML/AgML
 
-⭐ 357 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Project-AgML/AgML) · [官网](https://project-agml.github.io) · 组织维护
+⭐ 356 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Project-AgML/AgML) · [官网](https://project-agml.github.io) · 组织维护
 
 **面向农业机器学习研究者/开发者的数据集与基准框架**
 

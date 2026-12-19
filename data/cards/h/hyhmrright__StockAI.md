@@ -1,6 +1,6 @@
 # hyhmrright/StockAI
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hyhmrright/StockAI) · [官网](https://github.com/hyhmrright/StockAI/releases/latest) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hyhmrright/StockAI) · [官网](https://github.com/hyhmrright/StockAI/releases/latest) · 个人维护 · 中文 README
 
 **本地运行的 AI 股票研究桌面应用，覆盖美股与 A 股**
 

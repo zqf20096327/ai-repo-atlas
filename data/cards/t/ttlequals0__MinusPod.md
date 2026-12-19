@@ -1,10 +1,10 @@
 # ttlequals0/MinusPod
 
-⭐ 630 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
+⭐ 640 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](https://minuspod.app) · 个人维护
 
-**自托管播客/YouTube 服务：播放前用转录加 LLM 剪广告**
+**自托管播客/YouTube 去广告服务器，播出前剪掉广告**
 
-MinusPod 是一个自托管服务器，指向 RSS 订阅源、YouTube 播放列表或频道后生成去广告后的替代订阅源。工作流程：本地（faster-whisper 或 NVIDIA Parakeet）或远程 API 转录音频，LLM 在转录文本中标记广告段并二次核验，FFmpeg 完成剪切，Flask 服务修改后的订阅源。用户的边界修正会被学习为模式，后续命中无需再调用 LLM；也可设为无 LLM 模式仅按已学习模式与 SponsorBlock 标记剪切。部署方式为 Docker compose（CPU/GPU 两种镜像），仅限个人使用。
+自托管服务器：订阅 RSS 播客或 YouTube 频道/播放列表，先本地转写音频（faster-whisper、Parakeet 或远程 API），由 LLM 在文稿中标记广告段并用 FFmpeg 剪切，再以改写后的 RSS feed 提供无广告音频。检测支持二审校验、音频线索佐证、人工复核队列；用户修正会沉淀为跨集模式，重复广告无需再调用 LLM。可配 Anthropic、OpenRouter、Ollama、System One 或任意 OpenAI 兼容端点，也可设为无 LLM 模式仅按已知模式与 SponsorBlock 标记剪切。提供 Docker 镜像与 Apple silicon Mac 应用，MIT 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ MinusPod 是一个自托管服务器，指向 RSS 订阅源、YouTube 播放列�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,25 @@ MinusPod 是一个自托管服务器，指向 RSS 订阅源、YouTube 播放列�
 
 ## 能力要点
 
-- LLM 检测广告加二次核验与低置信度剪切的人工审核队列
-- 支持 faster-whisper、NVIDIA Parakeet 本地转录或远程 Whisper/Groq/OpenAI API
-- 可完全不用 LLM 运行：仅按学习到的模式与 SponsorBlock 标记剪切
-- 提供 Web UI、REST API、gPodder 与 Audiobookshelf 同步、OPML 导入导出
+- LLM 检测广告+二次校验，人工修正沉淀为跨集模式后无需再调 LLM
+- 支持有/无 LLM 两种运行模式，provider 可运行时切换并按阶段选模型
+- 本地转写：faster-whisper（默认）或 NVIDIA Parakeet，也可走远程 API
+- Docker（CPU/GPU 镜像）与 macOS 应用两种部署方式
 
 ## 适用场景
 
-- 在播客客户端收听前自动去除赞助段与片头片尾广告
-- 把 YouTube 频道转成纯音频播客订阅源
-- 已有常用播客模式库时以零 LLM 成本运行
-- 在家庭服务器上自托管管理多个播客订阅源
+- 自托管生成无广告的播客 RSS feed 给播客客户端订阅
+- 把 YouTube 频道/播放列表转成播客并按 SponsorBlock 标记剪切
+- 本地转写+本地 Ollama 实现零 API 成本的去广告流水线
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+ · 领域:媒体/音频工具
 
 ## 证据(README 行号)
 
 > L3: MinusPod is a self-hosted server that strips ads from podcasts and YouTube shows before you hit play. Point it at an
-> L66: - Without an LLM (provider None): MinusPod cuts only ads it already knows or that something else marks.
+> L27: - Or no LLM at all. With the provider set to None, MinusPod cuts only ads it already knows: learned patterns, AdSie
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a6f76f6b7c4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `1b47dbf75569` · [字段定义](../../DATASET.md)*

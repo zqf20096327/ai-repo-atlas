@@ -1,6 +1,6 @@
 # zereight/gitlab-mcp
 
-⭐ 2,160 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
+⭐ 2,160 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
 
 **面向 AI 客户端操作 GitLab 的 MCP 服务器（294 个工具）**
 

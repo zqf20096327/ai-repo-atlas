@@ -1,6 +1,6 @@
 # magiccodingman/MagicQuant
 
-⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
+⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
 
 **为 llama.cpp 发现最优混合精度 GGUF 量化方案的 CLI 工具**
 

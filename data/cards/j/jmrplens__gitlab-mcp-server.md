@@ -1,6 +1,6 @@
 # jmrplens/gitlab-mcp-server
 
-⭐ 58 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
+⭐ 58 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
 
 **让 AI 助手通过 MCP 执行 850+ GitLab 操作的服务器**
 

@@ -1,10 +1,10 @@
 # daha1216/dsh-adult-tension
 
-⭐ 758 · Python · 推送 2026-12-04 · [GitHub](https://github.com/daha1216/dsh-adult-tension) · 个人维护 · 中文 README
+⭐ 758 · Python · 推送 2026-12-19 · [GitHub](https://github.com/daha1216/dsh-adult-tension) · 个人维护 · 中文 README
 
-**面向 18+ 用户的互动叙事 Agent Skill，提供成人角色扮演故事生成**
+**面向 Agent 宿主的 18+ 互动叙事 Skill：211 个世界与零漂移存档**
 
-以原生 Agent Skill 形式安装到 Claude Code、Codex、OpenCode、DSH 等宿主中的互动叙事系统：用户在对话中用自然语言开局、推进、调档，模型生成叙事正文；本地运行时（Python 标准库 + SQLite）维护人物、关系、时间线与存档，执行硬边界拦截与普通回合零工具调用的批量记账。内置 211 个世界与 15,000 余项素材，支持自定义世界与尺度分档。仅限 18+ 用户，存档只存本地。
+以原生 Agent Skill 形式分发的成人（18+）互动叙事系统：安装到 DSH、Claude Code、Codex、OpenCode、pi 等可运行本地命令的宿主后，用自然语言开局与推进剧情。内置 211 个世界与 15,753 项叙事素材；NPC 按 5 档态度回应，模型负责正文生成，本地 SQLite 引擎守事实与时间线，上下文常规 ≤6KB；支持命名存档、导入导出、尺度档位切换与硬边界拦截。运行时仅用 Python 标准库，无需 API Key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 211 个内置世界与 15,753 项叙事素材，支持自定义世界现造
-- 本地 SQLite 状态机守事实，常规上下文 ≤6KB，存档不漂移
-- NPC 五档回应（拒绝/协商/有限配合等）与表里双面语态
-- 尺度/节奏/人称随时切换，暂停与硬边界由本地引擎强制执行
+- 原生 Agent Skill，支持 Claude Code/Codex/OpenCode/DSH/pi 等宿主
+- 本地 SQLite 状态机保存人物、关系、时间与事实，存档不漂移
+- 211 个世界、15,753 项叙事素材，支持自定义世界现造
+- 玩家暂停与硬边界由本地引擎强制执行
 
 ## 适用场景
 
-- 在 Agent 宿主里开一局成人互动叙事并持续推进剧情
-- 用存档/读档/导入导出在多台设备间接续同一故事
-- 自定义世界与主角身份后反复开局体验不同剧情线
+- 在 Agent 宿主里玩 18+ 互动叙事
+- 自定义世界与主角身份开局
+- 长线剧情存档、读档与多分支管理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: 支持 Claude Code · Codex · OpenCode · DSH 等
-> L143: 帮我安装这个 skill：https://github.com/daha1216/dsh-adult-tension （Skill 在 skill/adult-tension 目录）
-> L184: - **仅限成年人（18+）。** 所有人物与情节均为虚构，全员明确成年；玩家随时可喊“暂停”或划定硬边界，由本地引擎强制拦截，不靠模型自觉。
+> L136:  安装：只需交给 AI 操作，原生 SKILL
+> L196: 运行时只用 Python 标准库。SQLite 是唯一的状态存储，只有一个写入口。普通回合正文先行（0 工具调用），按 SKILL.md 的批次和提前提交条件原子记账。每个写操作都带 `request_id`，会话内的还带 `e
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `bed68cea89a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a048a7880d00` · [字段定义](../../DATASET.md)*

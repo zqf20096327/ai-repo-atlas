@@ -1,6 +1,6 @@
 # shengyanlin/claude-overlay
 
-⭐ 108 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shengyanlin/claude-overlay) · 个人维护
+⭐ 108 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shengyanlin/claude-overlay) · 个人维护
 
 **悬浮屏感知的 Claude Code 聊天窗口：读屏作答并代为操作**
 

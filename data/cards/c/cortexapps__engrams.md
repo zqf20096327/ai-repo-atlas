@@ -1,6 +1,6 @@
 # cortexapps/engrams
 
-⭐ 82 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cortexapps/engrams) · [官网](https://engramsfactory.com/) · 组织维护
+⭐ 82 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cortexapps/engrams) · [官网](https://engramsfactory.com/) · 组织维护
 
 **企业自托管的 AI 软件工厂：在自己的云里运行编程 agent**
 

@@ -1,6 +1,6 @@
 # Tongjilibo/bert4torch
 
-⭐ 1,322 · Python · MIT · 推送 2026-05-16 · [GitHub](https://github.com/Tongjilibo/bert4torch) · [官网](https://bert4torch.readthedocs.io/) · 个人维护 · 中文 README
+⭐ 1,323 · Python · MIT · 推送 2026-05-16 · [GitHub](https://github.com/Tongjilibo/bert4torch) · [官网](https://bert4torch.readthedocs.io/) · 个人维护 · 中文 README
 
 **PyTorch 版 transformers 训练框架：加载预训练权重微调与部署 LLM**
 

@@ -1,16 +1,16 @@
 # melgarafael/DeskcommCRM
 
-⭐ 5,770 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/melgarafael/DeskcommCRM) · [官网](https://deskcomm.com.br) · 个人维护
+⭐ 5,778 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/melgarafael/DeskcommCRM) · [官网](https://deskcomm.com.br) · 个人维护
 
-**自托管开源 CRM：内嵌 AI 代理经 WhatsApp 接待并销售**
+**自托管开源 CRM，内置 AI 代理通过 WhatsApp 接待与销售**
 
-面向以聊天方式销售的商家，提供可自托管的开源 CRM：AI 代理在 WhatsApp 上接待、资格筛选与销售，配销售漏斗与收件箱，支持多租户与 LGPD 合规，并宣称是 Kommo、Octadesk、Intercom 的开源替代。技术栈为 Next.js/TypeScript/Supabase，MIT 许可。主安装路径是 VPS 上运行 setup-kit 脚本：git clone 后执行 install.sh，应用以预构建镜像交付，不需装 Node 或编译；缺 Docker 时安装器自动安装。更新支持界面内一键回滚或终端脚本，带数据库备份与维护时间窗。
+基于 Next.js/TypeScript/Supabase 的自托管 CRM，AI 代理通过 WhatsApp（经 WAHA）接待、资格筛选并完成销售，支持多租户与 MCP。提供 VPS 一键安装脚本（不编译、自动装 Docker）、幂等的 install.sh、界面内自动更新与回滚机制，另为 Claude Code/Codex/Cursor 等助手提供安装指南。数据库用 Supabase 云端或同机自托管，需自备 OpenRouter/Anthropic/OpenAI 密钥。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AI 代理在 WhatsApp 上接待、资格筛选与销售（经 WAHA 接入）
-- 一键 VPS 安装脚本：预构建镜像、幂等、自动装 Docker、自动 HTTPS
-- 支持 OpenRouter/Anthropic/OpenAI 三种模型密钥，安装时可选择
-- 界面内更新代理：自动备份、失败自动回滚、可设维护时间窗
+- AI 代理经 WAHA 在 WhatsApp 上接待、资格筛选、销售
+- VPS 一键安装：无需装 Node/pnpm、不编译，缺 Docker 自动补装
+- 界面内自动更新，失败自动回滚到上一镜像，支持维护时间窗
+- 提供 Claude Code、Codex、Cursor、OpenCode、Antigravity 五个助手的安装指南
 
 ## 适用场景
 
-- 把 WhatsApp 客服与销售流程搬进自托管 CRM
-- 为多个客户/业务线做多租户聊天销售管理
-- 在 VPS 上用一条命令部署完整 CRM + WhatsApp + 数据库栈
-- 用 Claude Code 等 AI 助手引导完成安装与配置
+- 以 WhatsApp 为主要销售渠道的企业自托管客服与销售 CRM
+- 替代按月付费的商业聊天销售 CRM，数据留在自己服务器
+- 让 AI 代理自动接待与筛选客户，人工跟进意向订单
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: **Agentes de IA que atendem, qualificam e vendem no WhatsApp — dentro de um CRM open source rodando no seu servidor.
 > L85: |**IA**|Uma chave de **OpenRouter**, **Anthropic** ou **OpenAI** — o instalador pergunta qual você quer|
-> L75: É isso. **Você não instala Node, nem pnpm, nem compila nada** — a imagem do app já vem pronta.
+> L143: O repositório traz **guias do assistente** que carregam sozinhos no Claude Code, Codex, Cursor,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c3bc4cf3c828` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `cf823be2e3f7` · [字段定义](../../DATASET.md)*

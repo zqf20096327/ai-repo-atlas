@@ -1,6 +1,6 @@
 # arpitpatel25/ReadAnyDoc
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
 
 **开源文档解析与智能文档处理库：为 LLM 输出带引证的提取结果**
 

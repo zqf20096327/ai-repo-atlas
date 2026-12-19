@@ -1,6 +1,6 @@
 # giacomo-folli/awesome-ai-craft
 
-⭐ 12 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/giacomo-folli/awesome-ai-craft) · 个人维护
+⭐ 13 · CC0-1.0 · 推送 2026-12-09 · [GitHub](https://github.com/giacomo-folli/awesome-ai-craft) · 个人维护
 
 **AI 净室逆向重实现软件产品的策展清单**
 

@@ -1,6 +1,6 @@
 # grf-labs/grf
 
-⭐ 1,123 · C++ · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/grf-labs/grf) · [官网](https://grf-labs.github.io/grf/) · 组织维护
+⭐ 1,124 · C++ · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/grf-labs/grf) · [官网](https://grf-labs.github.io/grf/) · 组织维护
 
 **为统计/计量研究者提供基于森林的异质性处理效应估计**
 

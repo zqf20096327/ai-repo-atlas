@@ -1,6 +1,6 @@
 # opencoredev/agent-drop
 
-⭐ 18 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/opencoredev/agent-drop) · [官网](https://www.agent-drop.co/) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/opencoredev/agent-drop) · [官网](https://www.agent-drop.co/) · 组织维护
 
 **为 AI agent 提供静态站点托管的 MCP/API 服务**
 

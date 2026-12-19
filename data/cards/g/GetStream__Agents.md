@@ -1,6 +1,6 @@
 # GetStream/Agents
 
-⭐ 8,250 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://getstream.io/agents/) · 组织维护
+⭐ 8,251 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://getstream.io/agents/) · 组织维护
 
 **给开发者的 Go 后端：用 YAML 与 SDK 快速搭建文本/语音/视频 Agent**
 
@@ -11,7 +11,7 @@ Stream Agents 是一个以 Go 实现的 Agent 后端，用于构建文本、语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

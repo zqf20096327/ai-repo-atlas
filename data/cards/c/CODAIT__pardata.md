@@ -1,6 +1,6 @@
 # CODAIT/pardata
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/CODAIT/pardata) · [官网](https://pardata.readthedocs.io/en/latest/) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/CODAIT/pardata) · [官网](https://pardata.readthedocs.io/en/latest/) · 组织维护
 
 **供数据科学家与分发者统一加载和共享数据集的 Python API**
 

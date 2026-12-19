@@ -1,6 +1,6 @@
 # crimsondawnacademy-design/romtranslate-studio
 
-⭐ 48 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/crimsondawnacademy-design/romtranslate-studio) · [官网](https://romtranslate-studio.pages.dev) · 个人维护 · 中文 README
+⭐ 49 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/crimsondawnacademy-design/romtranslate-studio) · [官网](https://romtranslate-studio.pages.dev) · 个人维护 · 中文 README
 
 **本地运行的复古游戏 AI 翻译工具：提取、翻译、回写并导出补丁**
 

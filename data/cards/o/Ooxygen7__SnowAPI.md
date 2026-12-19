@@ -1,6 +1,6 @@
 # Ooxygen7/SnowAPI
 
-⭐ 39 · Go · AGPL-3.0 · 推送 2026-10-02 · [GitHub](https://github.com/Ooxygen7/SnowAPI) · 个人维护 · 中文 README
+⭐ 38 · Go · AGPL-3.0 · 推送 2026-10-02 · [GitHub](https://github.com/Ooxygen7/SnowAPI) · 个人维护 · 中文 README
 
 **多模型统一 API 网关：聚合上游、计费订阅与运营控制台**
 

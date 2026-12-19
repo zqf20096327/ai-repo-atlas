@@ -1,6 +1,6 @@
 # AltoRank/altorank
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/AltoRank/altorank) · [官网](https://altorank.co) · 组织维护
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/AltoRank/altorank) · [官网](https://altorank.co) · 组织维护
 
 **自托管 AI SEO 内容引擎：关键词研究到事实核查文章**
 

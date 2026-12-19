@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-java
 
-⭐ 34 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/langsmith-java) · 组织维护
+⭐ 34 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/langchain-ai/langsmith-java) · 组织维护
 
 **给 Java 开发者接入 LangSmith 平台 REST API 的官方 SDK**
 

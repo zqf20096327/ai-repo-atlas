@@ -1,6 +1,6 @@
 # diandiancha/LittleAIBox
 
-⭐ 202 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/diandiancha/LittleAIBox) · [官网](https://littleaibox.com) · 个人维护 · 中文 README
+⭐ 196 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/diandiancha/LittleAIBox) · [官网](https://littleaibox.com) · 个人维护 · 中文 README
 
 **无需注册的跨平台 AI 聊天应用：本地解析文档并调用模型对话**
 

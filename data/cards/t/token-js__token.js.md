@@ -1,6 +1,6 @@
 # token-js/token.js
 
-⭐ 312 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/token-js/token.js) · [官网](https://docs.tokenjs.ai/) · 组织维护
+⭐ 313 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/token-js/token.js) · [官网](https://docs.tokenjs.ai/) · 组织维护
 
 **TypeScript 统一 LLM SDK：以 OpenAI 格式调用 200+ 模型**
 

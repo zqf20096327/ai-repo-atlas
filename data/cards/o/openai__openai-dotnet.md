@@ -1,6 +1,6 @@
 # openai/openai-dotnet
 
-⭐ 2,739 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openai/openai-dotnet) · [官网](https://www.nuget.org/packages/OpenAI) · 组织维护
+⭐ 2,740 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-dotnet) · [官网](https://www.nuget.org/packages/OpenAI) · 组织维护
 
 **.NET 开发者接入 OpenAI API 的官方客户端库**
 

@@ -1,6 +1,6 @@
 # ShaoDingBao/ComfyUI-MoBack
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ShaoDingBao/ComfyUI-MoBack) · [官网](https://orange-3dv-team.github.io/MoBack/) · 组织维护
+⭐ 98 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ShaoDingBao/ComfyUI-MoBack) · [官网](https://orange-3dv-team.github.io/MoBack/) · 组织维护
 
 **ComfyUI 节点：4 步无掩码替换视频背景并重新打光**
 

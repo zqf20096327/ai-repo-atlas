@@ -1,6 +1,6 @@
 # supermandiao/cx-signin-tool
 
-⭐ 5 · 推送 2026-11-17 · [GitHub](https://github.com/supermandiao/cx-signin-tool) · 个人维护 · 中文 README
+⭐ 6 · 推送 2026-11-17 · [GitHub](https://github.com/supermandiao/cx-signin-tool) · 个人维护 · 中文 README
 
 **学习通外挂：自动签到与 AI 填作业的 Android 工具**
 

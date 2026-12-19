@@ -1,10 +1,10 @@
 # google/three-live
 
-⭐ 626 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
+⭐ 628 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
-**给 AI 生成的 Three.js 代码提供沙箱运行、校验与原生编译的工具集**
+**为 AI 生成的 Three.js 提供沙箱、MCP 验证与原生编译的运行时**
 
-基于 Three.js r171 的沙箱化运行与编译工具链：在 Worker/iframe（Web）或 Rust Boa VM（原生/CLI）中执行不可信或 AI 生成的 Three.js 脚本，限制内存/顶点数/超时；提供 7 个参数化领域套件（机械、建筑、室内、家具等）；`three-live-cli` 以单二进制形式提供无 Chrome、无 GPU 的无头渲染、空间 lint 校验、`glb`/`usdz` 导出及 MCP stdio 服务器；并通过 JNI/C FFI 在设备上编译为 Filament/Jetpack XR/RealityKit 原生实体。面向在 Web/移动/XR 应用中运行或校验 AI 生成 3D 内容的开发者。
+在真实 Three.js（r171）之上提供四类机制：Web 端 Worker/iframe 与原生端 Rust Boa VM 的脚本沙箱（带内存/顶点/超时配额）、面向机械/建筑/家居等 7 个领域的参数化套件、无头 CPU 渲染与几何校验的 CLI/MCP 工具（无需 Chrome 或 GPU），以及通过 JNI/C FFI 在设备上编译到 Google Filament、Jetpack XR、Apple RealityKit 并导出 GLB/USDZ。提供 npm 包、Web 组件与 Android/iOS SDK，含运行时 LLM 编辑与语音选择能力。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Worker/iframe 与 Boa VM 沙箱执行不可信 Three.js，带内存/顶点/超时配额
-- MCP 服务器提供 validate/render/convert/from_image 等工具供编码代理调用
-- 无头 4 视角渲染与参考图轮廓 diff 校验，无需 Chrome 或 GPU
-- 设备端编译到 Filament、Jetpack XR SceneCore、RealityKit 与 USDZ，无 WebView
+- Worker/iframe 与 Rust Boa VM 沙箱执行不可信/AI 生成的 Three.js
+- 无头渲染、空间 linting 与 .glb/.usdz 导出的 MCP 工具（无 GPU 依赖）
+- 7 个参数化领域套件（机械/建筑/室内/家具等）
+- 设备端原生编译到 Filament/Jetpack XR/RealityKit，无需 WebView
 
 ## 适用场景
 
-- 让 AI 编码代理生成并通过 MCP 校验 3D 场景后导出 glb/usdz
-- 在 Web 或 R3F 应用中安全运行用户生成的 Three.js 脚本
-- 在 Android/iOS/visionOS 原生应用中免 WebView 运行参数化 3D 内容
-- 为齿轮、柜体、楼梯、管线等场景用参数化套件建模
+- 用 AI 编码代理生成并验证 .glb/.usdz 静态 3D 资产
+- 在 Web/R3F 应用中安全运行用户或 AI 生成的 Three.js 脚本
+- 在 Android/iOS/visionOS 原生应用中承载参数化 3D/XR 内容
+- 构建交互式参数化产品配置器
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:3D 开发工具/空间计算
 
 ## 证据(README 行号)
 
-> L56: ### 1. Give AI coding agents visual & spatial verification (`three-live-cli` & MCP)
-> L63: server (`three-live-cli mcp`).
-> L30: a **strict sandbox** (Worker/iframe on web, Rust `Boa` VM on native and CLI),
+> L3: **Sandboxed Three.js for AI, Mobile, and CAD:** Execute untrusted or AI-generated **Three.js** safely on the web (in
+> L32: **single-binary CLI & MCP tools** for headless visual/spatial verification and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0a61b41bbded` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5b867852beec` · [字段定义](../../DATASET.md)*

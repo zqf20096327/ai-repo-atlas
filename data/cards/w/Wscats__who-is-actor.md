@@ -1,6 +1,6 @@
 # Wscats/who-is-actor
 
-⭐ 32 · Shell · MIT · 推送 2026-06-02 · [GitHub](https://github.com/Wscats/who-is-actor) · [官网](https://clawhub.ai/Wscats/who-is-actor) · 个人维护 · 中文 README
+⭐ 31 · Shell · MIT · 推送 2026-06-02 · [GitHub](https://github.com/Wscats/who-is-actor) · [官网](https://clawhub.ai/Wscats/who-is-actor) · 个人维护 · 中文 README
 
 **生成 Git 仓库级协作模式报告的 Agent 技能插件**
 

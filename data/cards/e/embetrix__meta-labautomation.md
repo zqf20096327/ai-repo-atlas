@@ -1,6 +1,6 @@
 # embetrix/meta-labautomation
 
-⭐ 60 · BitBake · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/embetrix/meta-labautomation) · 组织维护
+⭐ 59 · BitBake · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/embetrix/meta-labautomation) · 组织维护
 
 **为实验室自动化构建嵌入式 Linux 控制器的 Yocto layer**
 

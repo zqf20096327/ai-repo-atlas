@@ -1,6 +1,6 @@
 # igormel81/genealogy-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/igormel81/genealogy-mcp) · [官网](https://github.com/igormel81/genealogy-mcp#readme) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/igormel81/genealogy-mcp) · [官网](https://github.com/igormel81/genealogy-mcp#readme) · 个人维护 · 中文 README
 
 **把 AI 助手变成家谱研究者的 MCP 工具包**
 

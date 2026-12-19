@@ -1,6 +1,6 @@
 # google-deepmind/reaf-sim
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/reaf-sim) · [官网](https://reaf-sim.readthedocs.io/) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/reaf-sim) · [官网](https://reaf-sim.readthedocs.io/) · 组织维护
 
 **面向机器人 sim-to-real 工作流的 MuJoCo PyTorch 仿真框架**
 

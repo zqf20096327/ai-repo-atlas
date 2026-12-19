@@ -1,6 +1,6 @@
 # cresohq/cresoedit
 
-⭐ 39 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
+⭐ 40 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
 
 **给开发者提供内置多 AI 编码 agent 的原生代码编辑器**
 

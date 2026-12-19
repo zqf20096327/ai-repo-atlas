@@ -1,6 +1,6 @@
 # xiaodou-official/xiaodou-open-platform
 
-⭐ 772 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/xiaodou-official/xiaodou-open-platform) · [官网](https://xdfair.cn/) · 组织维护 · 中文 README
+⭐ 737 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/xiaodou-official/xiaodou-open-platform) · [官网](https://xdfair.cn/) · 组织维护 · 中文 README
 
 **个人免营业执照接入支付宝/微信支付的开放平台接入资料**
 

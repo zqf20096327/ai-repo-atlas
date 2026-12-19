@@ -1,6 +1,6 @@
 # melih-unsal/nightskill
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://melih-unsal.github.io/nightskill/) · 个人维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://melih-unsal.github.io/nightskill/) · 个人维护
 
 **让 agent 一次学会任意桌面/网页应用并生成 MCP 工具**
 

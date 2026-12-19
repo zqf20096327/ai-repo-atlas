@@ -1,6 +1,6 @@
 # liaohch3/claude-tap
 
-⭐ 3,392 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/liaohch3/claude-tap) · 个人维护 · 中文 README
+⭐ 3,392 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/liaohch3/claude-tap) · 个人维护 · 中文 README
 
 **本地代理与 Trace 查看器：检查编码 Agent 的真实 API 流量**
 

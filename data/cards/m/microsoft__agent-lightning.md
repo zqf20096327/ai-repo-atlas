@@ -1,6 +1,6 @@
 # microsoft/agent-lightning
 
-⭐ 19,122 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/agent-lightning) · [官网](https://microsoft.github.io/agent-lightning/) · 组织维护 · 中文 README
+⭐ 19,123 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/agent-lightning) · [官网](https://microsoft.github.io/agent-lightning/) · 组织维护 · 中文 README
 
 **让开发者以强化学习训练 AI agent 的轻量框架**
 

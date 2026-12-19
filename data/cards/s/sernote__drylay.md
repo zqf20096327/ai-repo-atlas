@@ -1,6 +1,6 @@
 # sernote/drylay
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sernote/drylay) · [官网](https://drylay.tech/) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sernote/drylay) · [官网](https://drylay.tech/) · 个人维护
 
 **LLM 平台容量规划模拟器：上线前在同一 JSON 上试算变更**
 

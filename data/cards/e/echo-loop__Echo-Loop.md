@@ -1,6 +1,6 @@
 # echo-loop/Echo-Loop
 
-⭐ 5,214 · Dart · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/echo-loop/Echo-Loop) · [官网](https://www.echo-loop.top) · 组织维护 · 中文 README
+⭐ 5,236 · Dart · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/echo-loop/Echo-Loop) · [官网](https://www.echo-loop.top) · 组织维护 · 中文 README
 
 **英语学习者用 AI 辅助的精听训练 App**
 

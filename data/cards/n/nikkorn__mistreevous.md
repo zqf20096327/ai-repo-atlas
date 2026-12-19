@@ -1,6 +1,6 @@
 # nikkorn/mistreevous
 
-⭐ 149 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nikkorn/mistreevous) · 个人维护
+⭐ 150 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nikkorn/mistreevous) · 个人维护
 
 **JavaScript/TypeScript 行为树构建与执行库，面向游戏 AI 开发者**
 

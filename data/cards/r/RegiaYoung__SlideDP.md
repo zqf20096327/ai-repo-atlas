@@ -1,6 +1,6 @@
 # RegiaYoung/SlideDP
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/RegiaYoung/SlideDP) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/RegiaYoung/SlideDP) · 个人维护
 
 **多 GPU 共享主机内存的 LLM 全参数微调运行时**
 

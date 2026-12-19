@@ -1,10 +1,10 @@
 # ritchieng/the-incredible-pytorch
 
-⭐ 12,669 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ritchieng/the-incredible-pytorch) · 个人维护
+⭐ 12,669 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ritchieng/the-incredible-pytorch) · 个人维护
 
-**面向 PyTorch 学习者与开发者的教程/论文/项目策展清单**
+**面向 PyTorch 学习者的教程/论文/项目/社区策展清单**
 
-围绕 PyTorch 生态的策展列表，按目录组织收录教程、示例、项目、库、视频、论文、书籍等资源，覆盖 LLM、Agent 与 AI 安全、表格数据、可视化、目标检测、长尾识别、优化器、量化等类别；接受社区 pull request 贡献条目。本仓库本身不提供代码或模型，仅以链接清单形式供查找学习资料与相关项目使用。
+以清单形式聚合与 PyTorch 相关的资源，条目按主题分区组织：教程、LLM（含 RAG/嵌入/微调/训练/量化）、Agentic AI、安全与护栏、表格数据、可视化、可解释性、目标检测、长尾与分布外识别、优化方法、量子机器学习等。每条为名称加一句简介的链接列表，接受 Pull Request 贡献。本体不含可安装运行的代码，定位是学习与选型的参考入口。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按主题分类的 PyTorch 资源目录（LLM/Agent/安全/检测/优化等）
-- 收录教程、论文、项目、库、视频、书籍多类型条目
-- 开放社区 PR 贡献维护
+- 覆盖教程、论文、项目、书籍、视频、社区等多类型资源
+- 按主题分区：LLM、Agentic AI、AI 安全、目标检测、优化等
+- 开放 Pull Request 贡献条目
 
 ## 适用场景
 
-- 学习 PyTorch 时查找入门到进阶的教程
-- 为目标检测、LLM 微调等任务寻找现成 PyTorch 项目
-- 了解某个方向（如量化、可解释性）有哪些相关库与论文
+- 查找某个深度学习主题的 PyTorch 入门教程
+- 按主题浏览 LLM 微调、量化、推理等开源项目
+- 为研究课题收集相关论文与实现参考
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `e1b92e7c0ae9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3abb2101d32b` · [字段定义](../../DATASET.md)*

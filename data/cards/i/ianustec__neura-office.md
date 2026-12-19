@@ -1,6 +1,6 @@
 # ianustec/neura-office
 
-⭐ 96 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ianustec/neura-office) · [官网](https://ianustec.com) · 组织维护
+⭐ 97 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ianustec/neura-office) · [官网](https://ianustec.com) · 组织维护
 
 **为 Open WebUI 提供原生 Word/PPT/Excel 文件生成的工具套件**
 

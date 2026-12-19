@@ -1,6 +1,6 @@
 # 1038lab/ComfyUI-RMBG
 
-⭐ 2,292 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/1038lab/ComfyUI-RMBG) · [官网](https://1038lab.github.io/ComfyUI-RMBG/) · 组织维护
+⭐ 2,293 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/1038lab/ComfyUI-RMBG) · [官网](https://1038lab.github.io/ComfyUI-RMBG/) · 组织维护
 
 **ComfyUI 背景去除与分割节点集：抠图、matting、视频去背**
 

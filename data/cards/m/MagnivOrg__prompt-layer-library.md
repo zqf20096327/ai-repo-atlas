@@ -1,6 +1,6 @@
 # MagnivOrg/prompt-layer-library
 
-⭐ 792 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/MagnivOrg/prompt-layer-library) · [官网](https://www.promptlayer.com) · 组织维护
+⭐ 792 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MagnivOrg/prompt-layer-library) · [官网](https://www.promptlayer.com) · 组织维护
 
 **面向开发者的提示词版本管理与 LLM 请求追踪 SDK（Python）**
 

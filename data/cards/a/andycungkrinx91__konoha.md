@@ -1,6 +1,6 @@
 # andycungkrinx91/konoha
 
-⭐ 180 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/andycungkrinx91/konoha) · [官网](https://github.com/andycungkrinx91/konoha#readme) · 个人维护 · 中文 README
+⭐ 180 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/andycungkrinx91/konoha) · [官网](https://github.com/andycungkrinx91/konoha#readme) · 个人维护 · 中文 README
 
 **面向 AI 编码客户端的本地 MCP 编排服务器：提供受限工具与多 agent 流水线**
 

@@ -1,6 +1,6 @@
 # ds-kimi/keytremor
 
-⭐ 722 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ds-kimi/keytremor) · 个人维护
+⭐ 749 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ds-kimi/keytremor) · 个人维护
 
 **安全研究演示：用 MacBook 内置运动传感器读取击键内容**
 

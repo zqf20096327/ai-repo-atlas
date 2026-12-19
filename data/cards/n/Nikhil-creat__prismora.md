@@ -1,6 +1,6 @@
 # Nikhil-creat/prismora
 
-⭐ 4 · HTML · 推送 2026-11-03 · [GitHub](https://github.com/Nikhil-creat/prismora) · [官网](https://prismora-rouge.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向图像处理需求的 AI 图像分析编辑平台**
 

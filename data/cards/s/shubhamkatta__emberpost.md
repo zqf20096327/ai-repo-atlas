@@ -1,6 +1,6 @@
 # shubhamkatta/emberpost
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shubhamkatta/emberpost) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shubhamkatta/emberpost) · 个人维护
 
 **自托管邮箱预热工具：逐步提升发件量并把邮件从垃圾箱救回**
 

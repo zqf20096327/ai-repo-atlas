@@ -1,6 +1,6 @@
 # kakarot0105/mac-picks-up
 
-⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kakarot0105/mac-picks-up) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kakarot0105/mac-picks-up) · 个人维护
 
 **让 Mac 通过 FaceTime 接听电话并用语音执行任务的助手**
 

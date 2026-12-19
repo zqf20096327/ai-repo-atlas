@@ -1,6 +1,6 @@
 # Jiaxuan-Ma/MatDesign
 
-⭐ 84 · Python · MIT · 推送 2025-12-24 · [GitHub](https://github.com/Jiaxuan-Ma/MatDesign) · 组织维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2025-12-24 · [GitHub](https://github.com/Jiaxuan-Ma/MatDesign) · 组织维护 · 中文 README
 
 **免编程的 Web 端 AI 材料预测与设计平台**
 

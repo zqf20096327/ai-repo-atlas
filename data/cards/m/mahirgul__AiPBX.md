@@ -1,6 +1,6 @@
 # mahirgul/AiPBX
 
-⭐ 182 · PHP · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
+⭐ 183 · PHP · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
 **基于 Asterisk 22 的自托管企业 IP PBX 与统一通信系统**
 

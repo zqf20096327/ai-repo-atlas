@@ -1,6 +1,6 @@
 # ilo-lang/ilo
 
-⭐ 16 · Rust · MIT · 推送 2026-10-09 · [GitHub](https://github.com/ilo-lang/ilo) · [官网](https://ilo-lang.ai) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ilo-lang/ilo) · [官网](https://ilo-lang.ai) · 个人维护
 
 **供 AI agent 编写的 token 精简编程语言（解释器+编译器）**
 

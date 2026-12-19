@@ -1,6 +1,6 @@
 # loqimean/awesome-claude-code-hooks
 
-⭐ 12 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/loqimean/awesome-claude-code-hooks) · 个人维护
+⭐ 12 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/loqimean/awesome-claude-code-hooks) · 个人维护
 
 **Claude Code hooks 生态的策展清单：钩子、指南与工具聚合**
 

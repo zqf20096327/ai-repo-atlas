@@ -1,6 +1,6 @@
 # lizhiyao/oh-my-knowledge
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lizhiyao/oh-my-knowledge) · [官网](https://oh-my-knowledge.pages.dev) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lizhiyao/oh-my-knowledge) · [官网](https://oh-my-knowledge.pages.dev) · 个人维护 · 中文 README
 
 **面向 agent 用户的知识管理与评估框架**
 

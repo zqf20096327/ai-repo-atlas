@@ -1,6 +1,6 @@
 # fangfufu/LLM-book-generator
 
-⭐ 44 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/fangfufu/LLM-book-generator) · 个人维护
+⭐ 45 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/fangfufu/LLM-book-generator) · 个人维护
 
 **用多 Agent 流水线从主题自动生成整本书的工具**
 

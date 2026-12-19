@@ -1,6 +1,6 @@
 # steveyout/Freebies
 
-⭐ 128 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/steveyout/Freebies) · [官网](https://freeebies.site/) · 组织维护
+⭐ 129 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/steveyout/Freebies) · [官网](https://freeebies.site/) · 组织维护
 
 **社区维护的免费网络资源目录：14000+条分类索引**
 

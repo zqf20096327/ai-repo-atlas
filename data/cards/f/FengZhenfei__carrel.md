@@ -1,6 +1,6 @@
 # FengZhenfei/carrel
 
-⭐ 473 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/FengZhenfei/carrel) · 个人维护 · 中文 README
+⭐ 467 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/FengZhenfei/carrel) · 个人维护 · 中文 README
 
 **为 AI agent 提供自托管知识库与检索服务的基础设施**
 

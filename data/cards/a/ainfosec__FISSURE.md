@@ -1,10 +1,10 @@
 # ainfosec/FISSURE
 
-⭐ 2,096 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ainfosec/FISSURE) · [官网](https://twitter.com/FissureRF) · 组织维护
+⭐ 2,097 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ainfosec/FISSURE) · [官网](https://twitter.com/FissureRF) · 组织维护
 
-**面向射频分析与逆向工程的开源 SDR 框架（含分布式节点）**
+**面向 RF 与逆向工程的开源信号实验框架**
 
-FISSURE 是开源的射频（RF）分析、自动化与分布式作业框架：将 SDR 硬件、信号处理、Sensor Nodes、地理定位、协议分析、目标管理与态势感知整合在一个可扩展环境中。底层 RF 处理由 GNU Radio 等工具提供，FISSURE 负责协调硬件、数据、插件与操作流程。支持单机工作站、分布式 Sensor Nodes、无界面 Hub 及 Apptainer 容器化部署，可通过 ATAK/WinTAK/TAK Server 共享目标与告警。面向操作人员、研究者、教育者与爱好者；Python3 分支为主，旧 Python2 分支已弃用，主要在 Ubuntu 环境测试。AI/ML 以集成接口形式出现，非本体核心。
+FISSURE 是开源的射频与网络实验、自动化与分布式操作框架，整合 SDR 硬件、信号处理、传感器节点、测向定位、协议分析与目标管理于统一环境。核心机制为插件/Action/Operation 的模块化架构，可本地或跨 IP 网络的分布式 Sensor Node 执行工作流，并通过共享信息模型（SOI、Target、Detection、Artifact 等）串联各工作流；支持 TAK 集成与 Apptainer 容器化部署。面向操作人员、研究者、教育者与学生。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ FISSURE 是开源的射频（RF）分析、自动化与分布式作业框架：�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- RF 信号检测、分类、捕获、分析与 IQ 数据回放
-- 单机或跨 IP 网络的分布式 Sensor Nodes 协调与多节点地理定位
-- 插件/Actions 机制在不修改核心的情况下扩展能力
-- 通过 ATAK/WinTAK/TAK Server 共享态势、目标与告警
+- 分布式多传感器集成与辐射源测向定位
+- 插件/Action/Operation 模块化架构，支持本地与远程执行
+- 信号分析工作流：检测、捕获、特征提取、协议发现
+- 与 ATAK/WinTAK/TAK Server 共享态势信息
 
 ## 适用场景
 
-- 用 SDR 硬件进行信号调查、捕获与协议逆向分析
-- 分布式部署多个 Sensor Node 做射频监测与辐射源定位
-- 教学场景中讲授 SDR、DSP、无线安全与逆向工程
-- 对协议实现做模糊测试与漏洞分析
+- 对未知射频信号做检测、捕获与协议逆向分析
+- 部署分布式传感器节点进行辐射源定位与跟踪
+- 搭建 SDR、DSP 与无线安全的教学实验环境
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:射频/信号处理与安全研究
 
 ## 证据(README 行号)
 
-> L33: FISSURE is an **open-source framework for RF analysis, automation, and distributed operations**. It connects SDR ha
-> L77: - Integrate custom analysis, external tools, and emerging AI/ML capabilities
-> L126: - **Automation, Provenance & AI/ML:** Strengthen traceable execution, structured context, workflow automation, and
+> L47: FISSURE is an **open-source framework for RF and cyber experimentation, automation, and distributed operations**. I
+> L84: - **Plugins:** Contain Actions, Operations, and supporting resources that package and deploy new hardware support, 
+> L115: - Integrate custom analysis, external tools, and emerging AI/ML capabilities
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `abab69835f8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7c26dfba39e5` · [字段定义](../../DATASET.md)*

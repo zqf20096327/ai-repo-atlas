@@ -1,6 +1,6 @@
 # abacusai/abacusai-bot
 
-⭐ 692 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/abacusai/abacusai-bot) · [官网](https://bot.abacus.ai) · 组织维护
+⭐ 698 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/abacusai/abacusai-bot) · [官网](https://bot.abacus.ai) · 组织维护
 
 **开源免费桌面应用，为消息与工作工具创建个人 AI agent**
 

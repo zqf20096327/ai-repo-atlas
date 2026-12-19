@@ -1,6 +1,6 @@
 # wananing/voice-agent-handbook
 
-⭐ 36 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/wananing/voice-agent-handbook) · 个人维护 · 中文 README
+⭐ 37 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/wananing/voice-agent-handbook) · 个人维护 · 中文 README
 
 **语音 agent 工程师：实时语音链路架构手册与选型指南**
 

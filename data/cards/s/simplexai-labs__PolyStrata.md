@@ -1,6 +1,6 @@
 # simplexai-labs/PolyStrata
 
-⭐ 2,874 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护 · 中文 README
+⭐ 2,924 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护 · 中文 README
 
 **在个人电脑上一键运行大型开源 LLM 的本地推理服务**
 

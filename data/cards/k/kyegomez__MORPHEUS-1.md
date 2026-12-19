@@ -1,6 +1,6 @@
 # kyegomez/MORPHEUS-1
 
-⭐ 133 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MORPHEUS-1) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 134 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MORPHEUS-1) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **MORPHEUS-1 论文复现：从 fMRI/EEG 生成超声调控的 Transformer**
 

@@ -1,6 +1,6 @@
 # wasabihu/sessfork
 
-⭐ 46 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
+⭐ 46 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
 **给 AI 编码代理省 token 的 Rust 浏览器 MCP 与 Chrome 会话分叉工具**
 

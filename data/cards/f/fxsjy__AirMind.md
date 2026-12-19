@@ -1,6 +1,6 @@
 # fxsjy/AirMind
 
-⭐ 11 · Zig · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fxsjy/AirMind) · 个人维护
+⭐ 11 · Zig · MIT · 推送 2026-12-19 · [GitHub](https://github.com/fxsjy/AirMind) · 个人维护
 
 **在 16GB Apple Silicon 上零依赖运行 Qwen 本地编码代理**
 

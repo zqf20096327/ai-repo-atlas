@@ -1,16 +1,16 @@
 # EKKOLearnAI/ekko-studio
 
-⭐ 12,031 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/EKKOLearnAI/ekko-studio) · [官网](https://ekkostudio.xyz) · 组织维护 · 中文 README
+⭐ 12,039 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/EKKOLearnAI/ekko-studio) · [官网](https://ekkostudio.xyz) · 组织维护 · 中文 README
 
-**本地优先的多 agent 聊天、编码与可视化工作台**
+**本地优先的多 Agent 聊天、编码与可视化工作流工作台**
 
-在本地机器上运行 Ekko Agent、Hermes Agent、Claude Code、Codex 等 agent 的 Studio 工作区，提供单聊、群聊与可视化工作流三种组织方式，覆盖会话持久化、平台频道接入（Telegram/Discord/Slack 等 10 个平台）、模型与 provider 管理、多 profile、文件浏览器、看板、定时任务与用量统计。桌面版支持 Windows/macOS/Linux，可用 npm 或 Docker 自托管，并提供 iOS/Android 伴侣应用。编码类 agent 需在后端所在机器安装其 CLI。
+Ekko Studio 是一个本地优先的 AI 工作台，可在自有机器上运行 Ekko Agent、Hermes Agent 及 Claude Code、Codex 等编码类 Agent，提供单聊、群聊、可视化工作流、定时任务、看板、文件浏览器、用量统计等功能。支持 Windows/macOS/Linux 桌面端、Web 自托管（npm 或 Docker），并配 iOS/Android 伴侣应用实现跨设备跟进。编码类 Agent 的 CLI 需安装在后端所在机器；群聊支持 @mention 路由与上下文压缩，会话数据以本地 SQLite 持久化。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 统一 Agent 目录下的单聊、群聊与 Vue Flow 可视化工作流
-- 接入 14 种编码 agent 集成，通过 Agent Manager 安装与更新 CLI
-- 10 个即时通讯/协作平台的频道配置与网关自启动
-- provider/model 管理、多 profile 与 token 用量/成本统计
+- 连接 14 种编码 Agent，支持流式响应、工具调用轨迹与生成文件预览
+- Vue Flow 可视化工作流，含条件分支、循环与审批门
+- 统一配置 Telegram/Discord/Slack/飞书/钉钉/QQBot/微信等 10 个平台通道
+- 多 Profile 管理，按 Profile 隔离配置、会话、任务与用量
 
 ## 适用场景
 
-- 在一台机器上统一管理多个编码 agent 的会话与配置
-- 把 agent 接入 Telegram/Discord 等平台做消息响应
-- 用可视化工作流串联 outlining/起草/评审等多 agent 步骤
-- 通过手机 App 跟进桌面端聊天与工作流进度
+- 在一台机器上集中管理多个编码 Agent 并跟踪其任务
+- 把多个 Agent 拉进群聊分工协作或编排成可视化流程
+- 通过 Telegram/微信等平台渠道远程触发 Agent 对话
+- 从手机端实时查看桌面/自托管 Studio 的任务进度
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `聊天机器人` `工作流自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  Run Ekko Agent, Hermes Agent, Claude Code, and Codex on your own machine.
 > L43: |Multi-agent runtime|Connects the agents listed below with streaming responses, tool traces, generated-file preview
-> L50: |Distribution|Run Studio on Windows, macOS, or Linux, or self-host with npm or Docker. Connect from the iOS or Andr
-> L176: - Detect, configure, launch, and monitor the 14 coding-agent integrations listed above; install and update support
+> L54: Single chat, group chat, and workflows share the same Agent catalog. Coding agents run on the machine hosting the S
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `ecaad1f42f29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c2caaff3c91e` · [字段定义](../../DATASET.md)*

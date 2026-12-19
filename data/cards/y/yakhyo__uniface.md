@@ -1,6 +1,6 @@
 # yakhyo/uniface
 
-⭐ 2,412 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yakhyo/uniface) · [官网](https://yakhyo.github.io/uniface/) · 个人维护 · 中文 README
+⭐ 2,412 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yakhyo/uniface) · [官网](https://yakhyo.github.io/uniface/) · 个人维护 · 中文 README
 
 **面向开发者的 Python 人脸分析库，覆盖 15 类任务**
 

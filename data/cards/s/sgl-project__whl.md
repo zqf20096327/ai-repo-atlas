@@ -1,6 +1,6 @@
 # sgl-project/whl
 
-⭐ 28 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sgl-project/whl) · [官网](https://docs.sglang.io/whl/) · 组织维护
+⭐ 28 · HTML · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sgl-project/whl) · [官网](https://docs.sglang.io/whl/) · 组织维护
 
 **SGLang 包的预编译 wheel 索引页，简化内核安装**
 

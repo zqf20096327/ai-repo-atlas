@@ -1,6 +1,6 @@
 # khoj-ai/khoj
 
-⭐ 38,484 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/khoj-ai/khoj) · [官网](https://khoj.dev) · 组织维护
+⭐ 38,492 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/khoj-ai/khoj) · [官网](https://khoj.dev) · 组织维护
 
 **自托管的个人 AI 第二大脑：问答、定制 agent 与自动化研究**
 

@@ -1,6 +1,6 @@
 # muend/arcgis-mcp-bridge
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/muend/arcgis-mcp-bridge) · [官网](https://pypi.org/project/arcgis-mcp-bridge/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/muend/arcgis-mcp-bridge) · [官网](https://pypi.org/project/arcgis-mcp-bridge/) · 个人维护
 
 **让 Claude 等 MCP 主机通过 MCP 调用 ArcGIS Pro ArcPy 的本地桥接服务器**
 

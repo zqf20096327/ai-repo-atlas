@@ -1,6 +1,6 @@
 # super-mortal/DeepSeekHarnessGuide
 
-⭐ 14 · MIT · 推送 2026-09-29 · [GitHub](https://github.com/super-mortal/DeepSeekHarnessGuide) · [官网](https://dsh.supermortal.top) · 个人维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/super-mortal/DeepSeekHarnessGuide) · [官网](https://dsh.supermortal.top) · 个人维护 · 中文 README
 
 **DeepSeek Harness (dsh) 实战教程站：从入门到插件发布的蓝皮书**
 

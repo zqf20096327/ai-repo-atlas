@@ -1,10 +1,10 @@
 # gufo-org/gufo
 
-⭐ 1,642 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,655 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
-**面向 AMD Strix Halo 单机的多模态模型推理引擎**
+**面向 AMD Ryzen AI 统一内存设备的开源推理引擎**
 
-为 AMD Strix Halo（Ryzen AI MAX+ 395，gfx1151，最高 128 GiB 统一内存）定制的开源推理引擎：单一二进制内提供文本、嵌入、语音（ASR/TTS）、图像与视频模型的推理服务，通过 OpenAI 兼容 API 暴露。内置面向 coding agents 长对话复用的缓存机制，支持模型扩展注册表、两台机器经 USB4 跨机运行；每个模型经与独立参照的对比质量报告后优化。Linux 发行版为主（提供 Debian/Arch 包、Nix、源码构建），Windows 原生支持；引擎代码 MIT，模型权重遵循各自发布方条款（部分为非商业许可）。
+针对配备统一内存的 AMD Ryzen AI 机器（Strix Halo/Gorgon Halo/Strix Point/Gorgon Point，32–192 GiB）的推理引擎，以单一二进制提供文本、视觉、嵌入、重排序、语音识别/合成、图像、视频与音乐模型服务，内核针对 RDNA 3.5 调优，通过 OpenAI 兼容 API 暴露。每类模型槽位最多两个模型，缓存面向重复发送长对话的编码 agent 设计，支持扩展机制引入自选模型，并可用 USB4 将大模型分布到两台机器。自有代码为 MIT，模型权重保留各自发布方的许可条款。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单一二进制同时服务文本、嵌入、ASR、TTS、图像与视频模型，OpenAI 兼容 API
-- 针对 Strix Halo 芯片调优内核，支持两台机器经 USB4 跨机运行模型
-- 为 coding agents 长对话重发场景设计的缓存
-- 扩展注册表可在不改动引擎的情况下添加自有模型
+- 单一二进制服务文本/嵌入/语音/图像/视频/音乐等多类模型，OpenAI 兼容 API
+- 内核为 AMD 统一内存 APU 编写并在 Strix Halo 上调优
+- 面向编码 agent 的缓存机制与扩展注册表（gufo extension install）
+- 两台机器经 USB4 联合运行单个大模型
 
 ## 适用场景
 
-- 在 Strix Halo 单机上本地运行 LLM、语音与图像视频模型
-- 为本地 coding agents 提供带缓存的 OpenAI 兼容推理端点
-- 用扩展机制接入自定义模型权重
+- 在 Strix Halo 等本地设备上离线运行大语言模型
+- 为本地编码 agent 提供 API 服务与长对话缓存
+- 本地部署语音识别、语音合成与图像生成服务
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
+`推理引擎` `图像生成` `语音识别` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L14: Gufo is an open-source inference engine for one machine: AMD Strix Halo, the
-> L17: OpenAI-compatible APIs, from a single binary with kernels tuned for that chip.
+> L14: Gufo is an open-source inference engine for AMD Ryzen AI machines with
+> L17: recognition, speech synthesis, image, video and music models over
+> L23: and checks each one against the original before optimizing it. Its cache is built for coding agents that
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5e7b82b48f8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `20bd525ff855` · [字段定义](../../DATASET.md)*

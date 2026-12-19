@@ -1,6 +1,6 @@
 # Egoist-Machines/LodeDB
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Egoist-Machines/LodeDB) · 组织维护
+⭐ 107 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Egoist-Machines/LodeDB) · 组织维护
 
 **面向本地 RAG 的进程内嵌入式向量数据库，支持 GPU 与多模态**
 

@@ -1,6 +1,6 @@
 # 0xMulight/human-social-copy
 
-⭐ 54 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/0xMulight/human-social-copy) · 个人维护 · 中文 README
+⭐ 49 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/0xMulight/human-social-copy) · 个人维护 · 中文 README
 
 **让 AI Agent 写出真人风格中文社交文案的规则库**
 

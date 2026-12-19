@@ -1,6 +1,6 @@
 # UnravelSports/unravelsports
 
-⭐ 252 · Python · MPL-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/UnravelSports/unravelsports) · [官网](https://unravelsports.readthedocs.io) · 个人维护
+⭐ 253 · Python · MPL-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/UnravelSports/unravelsports) · [官网](https://unravelsports.readthedocs.io) · 个人维护
 
 **体育追踪数据分析 Python 库：数据转换、GNN 训练与足球战术指标计算**
 

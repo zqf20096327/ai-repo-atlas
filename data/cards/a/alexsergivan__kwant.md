@@ -1,10 +1,10 @@
 # alexsergivan/kwant
 
-⭐ 723 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
+⭐ 724 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI 机器人团队应用：多 bot 协作、审批与例行任务**
+**自托管的 AI 机器人团队二进制：多人协作、审批与例程**
 
-以单个 Rust 二进制（内嵌 React 网页应用）交付的自托管多机器人协作平台：多个各具角色与模型的 bot 通过 @mention 交接工作，任务以卡片形式出现在 Mission board 上，仅当系统亲自运行校验后才标记 Verified。支持按空间隔离 bot/账号/审批规则，多个引擎账号可设优先级与用尽后自动切换，风险步骤（git push、网络调用、支付）弹出审批卡。提供 macOS/Linux/Windows 桌面应用、服务器二进制与 Docker 部署，无遥测、AGPL-3.0 许可。
+以单个 Rust 二进制（内嵌 React Web 应用）分发的自托管 AI 机器人团队工具：多 bot 各有角色与模型，通过 @mention 交接工作，Mission 看板将任务转为卡片，仅当 kwant 自身运行检查（如测试）时任务才标记 Verified；支持多个 Space、按计划的 routines、风险步骤审批卡（支付操作始终询问）、带逐字引文校验的网页事实来源、IMAP/GitHub 只读的未完成事项发现。桌面端覆盖 macOS/Linux/Windows(beta)/手机，也可部署到服务器，AGPL-3.0。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制自托管，无遥测、无注册，AGPL-3.0 开源
-- 多 bot @mention 交接，任务需系统亲自校验才标记 Verified
-- 支持 Claude/Codex/Grok CLI 账号与 Anthropic/OpenAI/xAI API key，多账号优先级与用尽回退
-- 风险步骤与支付操作强制审批，支持定时例行任务与自动化发现
+- 单一 ~40MB Rust 二进制，内嵌 Web 应用，无遥测无注册
+- 任务仅在 kwant 自身运行检查后标记 Verified，附证据回执
+- 多账号故障转移：CLI 登录、API key、自建兼容服务器按优先级切换
+- 风险步骤审批卡机制，支付命令在任何模式下都需确认
 
 ## 适用场景
 
-- 在个人笔记本或服务器上运行自己的多 bot 协作团队
-- 为开发流程配置代码审查、测试与部署前的审批闸门
-- 定时执行巡检、报告生成等例行任务并汇总到收件箱
+- 在一台笔记本或服务器上运行自己的多机器人协作团队
+- 让 bot 执行自动化任务，关键步骤（如 git push）需人工批准
+- 按用途分 Space 管理工作与个人项目及各自的 bot 与账号
+- 定时例程：如每日早晨自动检查结账错误并汇报
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `355f0a31be98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b194e0597a65` · [字段定义](../../DATASET.md)*

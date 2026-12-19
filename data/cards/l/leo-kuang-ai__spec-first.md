@@ -1,6 +1,6 @@
 # leo-kuang-ai/spec-first
 
-⭐ 117 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 组织维护 · 中文 README
+⭐ 118 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 组织维护 · 中文 README
 
 **研发团队的 AI Coding 工作流框架：留存意图、证据与交接**
 

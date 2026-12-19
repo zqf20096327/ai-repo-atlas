@@ -1,6 +1,6 @@
 # VishalRaut2106/mitra
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/VishalRaut2106/mitra) · 个人维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/VishalRaut2106/mitra) · [官网](https://bolomitra.vercel.app/) · 个人维护
 
 **语音控制 Windows/macOS/Linux 桌面的开源助手，支持印地语/英语**
 

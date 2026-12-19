@@ -1,6 +1,6 @@
 # ngiken/KenEasy-Gemini-MCP-Auto-Helper
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ngiken/KenEasy-Gemini-MCP-Auto-Helper) · [官网](https://chromewebstore.google.com/detail/keneasy-gemini-mcp-auto-h/dbhnboponfjmdpmkdnbbkdnibghhgmga?hl=zh_CN) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ngiken/KenEasy-Gemini-MCP-Auto-Helper) · [官网](https://chromewebstore.google.com/detail/keneasy-gemini-mcp-auto-h/dbhnboponfjmdpmkdnbbkdnibghhgmga?hl=zh_CN) · 个人维护 · 中文 README
 
 **Gemini MCP 工作流自动化扩展：自动放行权限并连续对话**
 

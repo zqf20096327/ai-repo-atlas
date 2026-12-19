@@ -1,6 +1,6 @@
 # antonailog/info2action
 
-⭐ 17 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/antonailog/info2action) · [官网](https://info2act.com) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/antonailog/info2action) · [官网](https://info2act.com) · 个人维护 · 中文 README
 
 **可自部署的 AI 信息引擎：多源聚合、跨源去重、信息转行动**
 

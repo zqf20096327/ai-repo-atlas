@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/AdvancedResearch
 
-⭐ 40 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/The-Swarm-Corporation/AdvancedResearch) · [官网](https://swarms.ai) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/The-Swarm-Corporation/AdvancedResearch) · [官网](https://swarms.ai) · 组织维护
 
 **多智能体研究报告生成系统：主控规划、子代理并行检索并核验引用**
 

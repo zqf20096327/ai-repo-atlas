@@ -1,6 +1,6 @@
 # ChinaYouShen/ai-short-drama
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ChinaYouShen/ai-short-drama) · [官网](https://www.fzgcwl.com) · 个人维护 · 中文 README
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ChinaYouShen/ai-short-drama) · [官网](https://www.fzgcwl.com) · 个人维护 · 中文 README
 
 **给 AI 用的中文短剧创作技能包：从选题到分镜提示词**
 

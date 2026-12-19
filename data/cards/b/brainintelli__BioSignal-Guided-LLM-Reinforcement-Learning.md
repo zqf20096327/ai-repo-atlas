@@ -1,6 +1,6 @@
 # brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning
 
-⭐ 800 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) · [官网](https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1) · 组织维护 · 中文 README
+⭐ 755 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) · [官网](https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1) · 组织维护 · 中文 README
 
 **类器官神经信号作为 LLM agent 策略输入的论文复现仓库**
 

@@ -1,6 +1,6 @@
 # Zijian-Ni/awesome-ai-agents-2026
 
-⭐ 260 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护
+⭐ 261 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护
 
 **2026 年 AI Agent 模型/框架/协议/工具的分类策展清单**
 

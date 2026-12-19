@@ -1,6 +1,6 @@
 # deepseek-ai/3FS
 
-⭐ 10,742 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/deepseek-ai/3FS) · 组织维护
+⭐ 10,883 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/deepseek-ai/3FS) · 组织维护
 
 **面向 AI 训练/推理工作负载的高性能分布式文件系统**
 

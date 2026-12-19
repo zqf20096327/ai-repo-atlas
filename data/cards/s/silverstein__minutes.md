@@ -1,6 +1,6 @@
 # silverstein/minutes
 
-⭐ 1,657 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/silverstein/minutes) · [官网](https://useminutes.app) · 个人维护
+⭐ 1,661 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/silverstein/minutes) · [官网](https://useminutes.app) · 个人维护
 
 **本机会议录音转录工具，输出 Markdown 供 MCP 客户端查询**
 

@@ -1,6 +1,6 @@
 # google-deepmind/cryptids
 
-⭐ 83 · Lean · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
+⭐ 84 · Lean · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
 
 **形式化数学猜想检验与 Busy Beaver 图灵机的 Lean 4 证明库**
 

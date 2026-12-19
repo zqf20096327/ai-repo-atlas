@@ -1,6 +1,6 @@
 # Picom-code/ezlm
 
-⭐ 3 · HTML · 推送 2026-11-13 · [GitHub](https://github.com/Picom-code/ezlm) · [官网](https://picom-code.github.io/ezlm/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行自己的大模型，自动选型并给出 OpenAI 兼容接口**
 

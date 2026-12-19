@@ -1,6 +1,6 @@
 # guanyilun/agent-sh
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/guanyilun/agent-sh) · [官网](https://agent-sh.dev) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/guanyilun/agent-sh) · [官网](https://agent-sh.dev) · 个人维护
 
 **可组合 agent 运行时：终端里一键接入任意 agent 后端**
 

@@ -1,6 +1,6 @@
 # sodam-ai/SoDam-RenderBoss
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sodam-ai/SoDam-RenderBoss) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/sodam-ai/SoDam-RenderBoss) · 组织维护
 
 **为建筑/室内图像编辑生成任务书并守护原图像素的 Claude Code 插件**
 

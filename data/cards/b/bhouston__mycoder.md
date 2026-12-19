@@ -1,6 +1,6 @@
 # bhouston/mycoder
 
-⭐ 566 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/bhouston/mycoder) · [官网](https://mycoder.ai) · 组织维护
+⭐ 567 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/bhouston/mycoder) · [官网](https://mycoder.ai) · 组织维护
 
 **命令行 AI 编程代理，驱动编码任务自动化**
 

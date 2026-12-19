@@ -1,6 +1,6 @@
 # M1r0er/moshen
 
-⭐ 105 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/M1r0er/moshen) · 个人维护 · 中文 README
+⭐ 102 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/M1r0er/moshen) · 个人维护 · 中文 README
 
 **本地优先的个人写作 Agent：整理资料、核对设定、追踪伏笔，不代写正文**
 

@@ -1,6 +1,6 @@
 # qhkm/zeptoclaw
 
-⭐ 656 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qhkm/zeptoclaw) · [官网](https://zeptoclaw.com/) · 组织维护
+⭐ 657 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qhkm/zeptoclaw) · [官网](https://zeptoclaw.com/) · 组织维护
 
 **单个 Rust 二进制的本地优先个人 AI 助手基础设施**
 

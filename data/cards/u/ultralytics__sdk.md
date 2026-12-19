@@ -1,6 +1,6 @@
 # ultralytics/sdk
 
-⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ultralytics/sdk) · [官网](https://platform.ultralytics.com/api/docs) · 组织维护 · 中文 README
+⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ultralytics/sdk) · [官网](https://platform.ultralytics.com/api/docs) · 组织维护 · 中文 README
 
 **给开发者用的 Ultralytics Platform API 类型化 Python SDK**
 

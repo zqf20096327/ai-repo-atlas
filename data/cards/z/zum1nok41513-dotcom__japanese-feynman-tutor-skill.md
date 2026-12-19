@@ -1,6 +1,6 @@
 # zum1nok41513-dotcom/japanese-feynman-tutor-skill
 
-⭐ 14 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/japanese-feynman-tutor-skill) · 个人维护 · 中文 README
+⭐ 16 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/japanese-feynman-tutor-skill) · 个人维护 · 中文 README
 
 **面向日语学习者的费曼五步法 Agent Skill，生成注音教学网页与 Obsidian 笔记**
 

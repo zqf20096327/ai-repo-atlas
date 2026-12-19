@@ -1,6 +1,6 @@
 # arjunprabhulal/google-adk-masterclass
 
-⭐ 49 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/arjunprabhulal/google-adk-masterclass) · [官网](https://arjunprabhulal.com/courses/adk-masterclass-hands-on-series/) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/arjunprabhulal/google-adk-masterclass) · [官网](https://arjunprabhulal.com/courses/adk-masterclass-hands-on-series/) · 个人维护
 
 **用 Google ADK 构建 AI agent 的 20 模块实战教程**
 

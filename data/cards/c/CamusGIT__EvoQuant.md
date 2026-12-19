@@ -1,6 +1,6 @@
 # CamusGIT/EvoQuant
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/CamusGIT/EvoQuant) · 组织维护 · 中文 README
+⭐ 124 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/CamusGIT/EvoQuant) · 组织维护 · 中文 README
 
 **量化投研自主 AI 研究代理：从研报到因子实验全流程**
 

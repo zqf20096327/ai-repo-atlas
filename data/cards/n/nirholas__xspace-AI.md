@@ -1,6 +1,6 @@
 # nirholas/xspace-AI
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/nirholas/xspace-AI) · [官网](https://nirholas.github.io/xspace-AI/) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nirholas/xspace-AI) · [官网](https://nirholas.github.io/xspace-AI/) · 个人维护
 
 **让 AI agent 加入 X Spaces 收听并发言的 SDK 与 CLI**
 

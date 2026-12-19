@@ -1,6 +1,6 @@
 # giulianireg-spec/dosync-app-beta
 
-⭐ 7 · Shell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/giulianireg-spec/dosync-app-beta) · [官网](https://dosync.dev/app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **以手机为中控、用自然语言操控智能家居的 Android 应用**
 
@@ -11,7 +11,7 @@ DoSync 是免费的 Android 应用（8.0+），将手机作为智能家居中枢
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

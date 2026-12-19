@@ -1,6 +1,6 @@
 # Thinklab-SJTU/awesome-ml4co
 
-⭐ 2,181 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Thinklab-SJTU/awesome-ml4co) · 组织维护
+⭐ 2,182 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Thinklab-SJTU/awesome-ml4co) · 组织维护
 
 **机器学习求解组合优化的论文资源清单**
 

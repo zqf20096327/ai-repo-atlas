@@ -1,6 +1,6 @@
 # Beovulfo/herd-sdlc
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Beovulfo/herd-sdlc) · [官网](https://github.com/Beovulfo/herd-sdlc/wiki/Quickstart) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Beovulfo/herd-sdlc) · [官网](https://github.com/Beovulfo/herd-sdlc/wiki/Quickstart) · 个人维护
 
 **给 Claude Code/Codex 装的 SDLC 插件：给目标，返回代码加可运行验证证据**
 

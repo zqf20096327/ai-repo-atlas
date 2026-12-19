@@ -1,6 +1,6 @@
 # kova1max/float-claude.nvim
 
-⭐ 3 · Lua · MIT · 推送 2026-11-06 · [GitHub](https://github.com/kova1max/float-claude.nvim) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Neovim 插件：选中代码即可向 Claude Code CLI 提问或改写**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

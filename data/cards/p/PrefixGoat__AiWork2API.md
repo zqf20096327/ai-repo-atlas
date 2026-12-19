@@ -1,6 +1,6 @@
 # PrefixGoat/AiWork2API
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PrefixGoat/AiWork2API) · [官网](https://github.com/PrefixGoat/AiWork2API#readme) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PrefixGoat/AiWork2API) · [官网](https://github.com/PrefixGoat/AiWork2API#readme) · 个人维护 · 中文 README
 
 **给 AiWork 账号提供 OpenAI/Anthropic 兼容 API 的自托管网关**
 

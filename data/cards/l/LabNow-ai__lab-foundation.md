@@ -1,6 +1,6 @@
 # LabNow-ai/lab-foundation
 
-⭐ 41 · Shell · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/LabNow-ai/lab-foundation) · [官网](https://labnow.ai) · 组织维护
+⭐ 42 · Shell · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/LabNow-ai/lab-foundation) · [官网](https://labnow.ai) · 组织维护
 
 **为 Agent 运行时提供可复用容器镜像栈的底层项目**
 

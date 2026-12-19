@@ -1,6 +1,6 @@
 # Souravdey777/notchling
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
+⭐ 96 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
 
 **住进 Mac 刘海区的 Claude Code 会话监控与桌面 AI 助手**
 

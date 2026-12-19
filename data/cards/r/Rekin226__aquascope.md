@@ -1,6 +1,6 @@
 # Rekin226/aquascope
 
-⭐ 31 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护 · 中文 README
 
 **浏览器内水文数据探索与可复现分析平台**
 

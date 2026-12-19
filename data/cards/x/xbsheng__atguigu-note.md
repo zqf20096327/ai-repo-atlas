@@ -1,6 +1,6 @@
 # xbsheng/atguigu-note
 
-⭐ 642 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/xbsheng/atguigu-note) · [官网](https://ai-note.quarkcode.cn/) · 组织维护 · 中文 README
+⭐ 644 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/xbsheng/atguigu-note) · [官网](https://ai-note.quarkcode.cn/) · 组织维护 · 中文 README
 
 **面向学习者的 AI 课程配套课件与代码笔记站**
 

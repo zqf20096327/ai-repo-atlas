@@ -1,6 +1,6 @@
 # nicglazkov/Chalkboard
 
-⭐ 27 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nicglazkov/Chalkboard) · [官网](https://chalkboard.studio/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nicglazkov/Chalkboard) · [官网](https://chalkboard.studio/) · 个人维护
 
 **自托管管线：一个主题生成带旁白的 Manim 数学讲解视频**
 

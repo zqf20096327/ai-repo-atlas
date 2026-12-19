@@ -1,6 +1,6 @@
 # lezi-fun/codex-webui
 
-⭐ 60 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lezi-fun/codex-webui) · 组织维护 · 中文 README
+⭐ 61 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lezi-fun/codex-webui) · 组织维护 · 中文 README
 
 **本地/局域网浏览器界面：在网页中操作 Codex 编码代理**
 

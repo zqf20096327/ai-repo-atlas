@@ -1,6 +1,6 @@
 # token-hunter/CrewVela
 
-⭐ 30 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/token-hunter/CrewVela) · [官网](https://github.com/token-hunter/CrewVela/blob/main/docs/downloads.md) · 个人维护 · 中文 README
+⭐ 30 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/token-hunter/CrewVela) · [官网](https://github.com/token-hunter/CrewVela/blob/main/docs/downloads.md) · 个人维护 · 中文 README
 
 **给开发者的桌面多 Agent 协作工作台：组 Bot 群聊分派任务**
 

@@ -1,6 +1,6 @@
 # Phuket4189/dsh-plugin-pojia-pack
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Phuket4189/dsh-plugin-pojia-pack) · [官网](https://ai.pukitcore.com) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Phuket4189/dsh-plugin-pojia-pack) · [官网](https://ai.pukitcore.com) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 装配 17 个安全技能与人设工具的插件包**
 

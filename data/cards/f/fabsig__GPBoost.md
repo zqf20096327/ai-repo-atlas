@@ -1,6 +1,6 @@
 # fabsig/GPBoost
 
-⭐ 709 · C++ · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/fabsig/GPBoost) · 个人维护
+⭐ 709 · C++ · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/fabsig/GPBoost) · 个人维护
 
 **树提升与高斯过程/混合效应模型组合的机器学习库**
 

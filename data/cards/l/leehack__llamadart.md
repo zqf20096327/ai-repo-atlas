@@ -1,6 +1,6 @@
 # leehack/llamadart
 
-⭐ 97 · Dart · MIT · 推送 2026-12-18 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
+⭐ 97 · Dart · MIT · 推送 2026-12-19 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
 **Flutter/Dart 开发者在设备端离线运行 LLM 的统一 API 库**
 

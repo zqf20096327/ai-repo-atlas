@@ -1,6 +1,6 @@
 # sionic-ai/opengateway
 
-⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sionic-ai/opengateway) · [官网](https://opengateway.ai) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sionic-ai/opengateway) · [官网](https://opengateway.ai) · 组织维护
 
 **为编码 agent 提供调用 OpenGateway 网关 API 的技能参考集**
 

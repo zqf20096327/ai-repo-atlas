@@ -1,6 +1,6 @@
 # Merserk/sd-webui-forge-universal-portable
 
-⭐ 34 · Batchfile · MIT · 推送 2026-08-30 · [GitHub](https://github.com/Merserk/sd-webui-forge-universal-portable) · 个人维护
+⭐ 35 · Batchfile · MIT · 推送 2026-08-30 · [GitHub](https://github.com/Merserk/sd-webui-forge-universal-portable) · 个人维护
 
 **SD WebUI Forge（Classic/Neo）的 Windows 全便携安装器**
 

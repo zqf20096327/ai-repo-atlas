@@ -1,6 +1,6 @@
 # zijinz456/OpenTutor
 
-⭐ 212 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zijinz456/OpenTutor) · 个人维护
+⭐ 213 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zijinz456/OpenTutor) · 个人维护
 
 **本地自托管的 AI 自适应学习工作台，从课件生成笔记/测验/卡片**
 

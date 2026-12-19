@@ -1,6 +1,6 @@
 # Nikhil-creat/OrbitSentry
 
-⭐ 5 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Nikhil-creat/OrbitSentry) · [官网](https://orbit-sentry-wheat.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **航天器遥测异常检测系统：检测、归因、RAG召回与人工审批分诊**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # actionhero/keryx
 
-⭐ 588 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/actionhero/keryx) · [官网](https://www.keryxjs.com) · 个人维护
+⭐ 587 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/actionhero/keryx) · [官网](https://www.keryxjs.com) · 个人维护
 
 **面向开发者的 TypeScript 全栈框架：一套 Action 同时服务 MCP/API**
 

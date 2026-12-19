@@ -1,6 +1,6 @@
 # rollroyces/deepcatch
 
-⭐ 83 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
 
 **面向科研者的 cfDNA 多癌早检开放数据基准与流程库**
 

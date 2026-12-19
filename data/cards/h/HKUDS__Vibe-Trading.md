@@ -1,16 +1,16 @@
 # HKUDS/Vibe-Trading
 
-⭐ 40,245 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 40,541 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护
 
-**给个人交易者的 LLM 交易 Agent：研究、回测与模拟交易**
+**个人量化交易 Agent：研究、回测、模拟盘与多代理交易团队**
 
-以 Python 包（vibe-trading-ai）与 CLI/Web 界面提供的个人交易 Agent：Agent 可执行因子研究、Alpha Zoo 因子排名、按成交量与滑点模拟成交的回测、Paper 与 Shadow 账户跟踪、多 Agent 研究工作台（Desk）、跨会话记忆（用户规则、投资论文、会话日志）与研究报告导出；支持接入行情数据源与券商连接器、Telegram/Discord/邮件通知，并提供 API/MCP 接口。面向希望让 AI 代为执行量化研究与交易流程的个人用户。技术报告以 arXiv 形式发布。
+基于 Python 的个人交易代理系统，通过 pip 安装后提供研究、回测、模拟盘与 Shadow 账户等交易能力：Alpha Zoo 因子排序回测（含成交量上限、费用与滑点模拟）、Paper 账户模拟结算、投资论文与跨会话记忆管理、事件规则触发的定时研究，以及多代理研究工作台 Desk。支持 Web 聊天、CLI、REST 与 MCP 接口，可配置模型、数据源、券商与通知（Telegram/Discord/邮件），依赖 Python 3.15 以下版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- Agent 覆盖研究、回测、Paper/Shadow 账户到券商连接的完整流程
-- 跨会话记忆：USER.md 规则、逐标的投资论文与定期回顾
-- Desk 多 Agent 研究模式，主导 Agent 分派专家并引用证据
-- 工具按需加载与外部 MCP 服务器集成，支持只读工具重试
+- 因子研究到模拟成交的回测链路（Alpha Zoo、Brinson 归因、风险 X-Ray）
+- Paper 与 Shadow 账户模拟交易，自动日常结算不消耗模型 token
+- 跨会话记忆与投资论文管理（USER.md、theses、过期标记）
+- Desk 多代理研究团队与按需加载工具、外部 MCP 接入
 
 ## 适用场景
 
-- 把交易日志交给 Agent 转成策略并回测验证
-- 用 Paper/Shadow 账户在不真实下单的情况下跟踪策略表现
-- 在 Research Lab 中做滑点、费用敏感性分析
-- 让多 Agent 团队协作完成一份带证据引用的研究报告
+- 把交易日志转化为策略并回测、模拟验证
+- 多代理协作完成股票研究报告与证据引用
+- 研究量化因子并比较费用、滑点对收益的影响
 
 ## 场景标签
 
@@ -46,8 +45,8 @@
 ## 证据(README 行号)
 
 > L5:  Vibe-Trading: Your Personal Trading Agent
-> L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
 > L50:  pip install vibe-trading-ai
+> L71:  - **Web chat and `vibe-trading duplex`** — Eligible backtests and data requests move to the background after five 
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bb7765a0ba58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `cae94ae6a680` · [字段定义](../../DATASET.md)*

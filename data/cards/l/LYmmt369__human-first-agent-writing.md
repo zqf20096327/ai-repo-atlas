@@ -1,6 +1,6 @@
 # LYmmt369/human-first-agent-writing
 
-⭐ 64 · MIT · 推送 2026-09-15 · [GitHub](https://github.com/LYmmt369/human-first-agent-writing) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LYmmt369/human-first-agent-writing) · 个人维护 · 中文 README
 
 **面向 Claude Code 的多 Agent 写作工作流 Skill**
 

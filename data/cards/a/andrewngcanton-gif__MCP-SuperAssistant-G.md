@@ -1,10 +1,10 @@
 # andrewngcanton-gif/MCP-SuperAssistant-G
 
-⭐ 966 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
+⭐ 981 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护
 
-**把 Gemini 网页版/AI Studio 订阅接入本地编码 agent 的 Chrome 扩展**
+**把 Gemini 网页版/AI Studio 订阅接入本地 MCP 工具的 Chrome 扩展**
 
-基于 MCP SuperAssistant v0.7.3 的社区增强版 Chrome 扩展，将已有的 Gemini Web / Google AI Studio 订阅接入本地项目：通过本地代理与 WebCodex 或任意标准 MCP 服务器连接，实现读代码、改文件、运行构建测试并把结果回传给聊天，支持自动执行/插入/提交的多轮工具循环。提供零构建 .zip 安装、Windows/macOS/Linux 启动脚本、中英双语 UI、RTK 输出压缩与 Compact 指令控制上下文。依赖已有的 Gemini 订阅或 AI Studio 免费额度，本地代理与 WebCodex 需另行配置运行。
+基于 MCP SuperAssistant v0.7.3 的社区增强分支 Chrome 扩展：将 Google AI Studio 与 Gemini 网页对话连接到本地项目与 MCP 服务器，读取/编辑本地文件、运行 shell 命令并自动执行多轮工具调用循环。内置 Compact 指令控制上下文、可选 RTK 压缩终端输出，提供 WebCodex 集成与 Windows/macOS/Linux 启动脚本。零构建 .zip 安装，无 Git/pnpm；使用 npx 代理时需 Node.js。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 MCP 协议让 Gemini 网页聊天直接读写本地项目并运行 shell 命令
-- 多轮自动工具循环：批处理并发与超 60 秒调用、阻止历史重放、聊天切换隔离
-- 兼容任意标准 MCP 服务器，内置 WebCodex 集成与 RTK 输出压缩
-- 零构建 .zip 安装，中英文 UI 自动跟随浏览器语言
+- 多轮工具调用循环：批量并发与超过 60 秒的调用、阻止历史回放与陈旧结果
+- WebCodex 集成：本地项目文件夹以 MCP 工具形式暴露（读文件、搜代码、跑命令）
+- RTK 可选压缩裁剪搜索/测试/构建等冗长 CLI 输出
+- 简体中文与英文 UI，跨站点 Custom Instructions 持久化与导入导出
 
 ## 适用场景
 
-- 用已有的 Gemini 订阅在本地项目上跑编码 agent 而不付 API 账单
-- 在 AI Studio/Gemini 聊天里让模型批量执行读码、改文件、跑测试
-- 把多个本地 MCP 服务器通过一个 SSE 端点接入网页聊天
+- 复用 Gemini 订阅/AI Studio 免费额度驱动本地编码代理，不付额外 API 账单
+- 在浏览器聊天界面中自动读写本地代码并运行构建与测试
+- 接入任意标准 MCP 服务器扩展聊天页面的工具能力
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L7:  Turn your Google AI Studio and Gemini Web subscription into a hands-free local AI coding agent with zero API-billin
 > L23: **MCP SuperAssistant G** is a community-enhanced Chrome extension (based on MCP SuperAssistant v0.7.3) that plugs a
 > L27: 3. **Zero-build `.zip` install that works with any MCP server.** Extract the `.zip` and load it in Chrome with no G
-> L97: Web AI (Gemini / AI Studio) ←→ Browser Extension ←→ Local Proxy (SSE) ←→ WebCodex (Local Projects)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8f0131be9d7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ca928325d1b2` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # 0xsline/OpenChatCut
 
-⭐ 3,671 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
+⭐ 3,680 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
 
-**本地优先的对话式 AI 视频编辑器，Agent 直接写多轨时间线**
+**对话式 AI 视频编辑器：agent 读写真实多轨时间线项目**
 
-基于 Electron + React + Remotion 的开源（AGPL）桌面/Web 视频编辑器，自称 ChatCut 的开源替代：内置对话 Agent 与外部 MCP 客户端（Claude Code、Codex）共享同一套编辑工具，把自然语言指令转化为可检查、可撤销的真实轨道/片段/转场/字幕编辑，而非一次性生成不可变视频。支持词级转写驱动的剪辑、自动字幕、图像/视频/语音/音乐生成任务、WebGL 特效与 LUT、FCPXML 与硬件加速 H.264 导出，并可经 Upload-Post 发布至多个社交平台。项目与媒体默认留在本机，API key 服务端持有。
+基于 Electron/Remotion 的本地优先视频编辑器，内置多轨时间线与对话 agent，二者共用同一套编辑工具；编辑结果写入真实轨道、片段、转场与字幕，可手动继续修改、撤销或交给外部 agent。支持词级转录驱动的文本剪辑、WebGL 特效/LUT、Motion Graphics 模板、AI 图像/视频/语音/音乐生成任务，导出 MP4、FCPXML 与完整项目数据。通过 Streamable HTTP MCP 供 Codex、Claude Code 等外部客户端读写项目。提供桌面安装包、npm 源码运行与 Docker 三种方式，AGPL 开源，另有 Pro 桌面版（7 天试用）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 Agent 与外部 MCP Agent 共享同一套时间线编辑工具
-- 词级转写驱动的文本剪辑、停顿处理与联动字幕
-- 多轨时间线、WebGL 特效/LUT、运动图形模板与关键帧
-- 导出 MP4/音频/字幕/FCPXML，支持硬件加速与导出队列
+- 内置 agent 与外部 MCP agent 共享同一套编辑工具，编辑以提案形式写入时间线
+- 词级转录驱动的文本剪辑：删词、停顿处理、说话人识别、联动字幕
+- 多轨时间线与 WebGL 特效、LUT、关键帧、Motion Graphics 模板
+- 导出 MP4/音频/字幕/FCFPXML/完整项目，支持硬件加速与导出队列
 
 ## 适用场景
 
-- 口播与访谈视频：转写后用文本删除口误、停顿并自动生成字幕
-- 导入素材后让 Agent 完成粗剪、转场、配乐与节奏
-- 短视频二次构图并批量生成标题、字幕、配音与包装
-- 通过 MCP 让 Codex/Claude Code 自动检查和修改真实工程文件
+- 口播与访谈视频：转录后用文本删错词、停顿并自动生成字幕
+- 让 agent 完成粗剪、转场、配乐，再手动精修时间线
+- 通过 MCP 让 Codex/Claude Code 自动化处理真实项目
+- 短视频多格式分发：改画幅、生成标题字幕配音并发布到社交平台
 
 ## 场景标签
 
- · 领域:视频创作/桌面工具
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L52: OpenChatCut is an **open-source ChatCut alternative**: a video editor that brings **conversational agents** and **p
 > L64: - 🤖 **Agent-native**: the built-in agent and external MCP agents share the same editing tools.
-> L99: Traditional editors excel at precise control. One-shot AI video generators excel at producing results quickly. Open
+> L124: |Timeline|Multitrack editing, move, trim, split, ripple edits, snapping, keyframes, markers, undo, and redo|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f04dfb00362e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d494413f5520` · [字段定义](../../DATASET.md)*

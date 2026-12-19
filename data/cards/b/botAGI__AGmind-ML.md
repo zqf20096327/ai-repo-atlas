@@ -1,6 +1,6 @@
 # botAGI/AGmind-ML
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/botAGI/AGmind-ML) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/botAGI/AGmind-ML) · [官网](https://agmind.dev/models/) · 个人维护
 
 **自托管俄语 RAG 栈的本地微调模型集（切分/查询扩展/检索）**
 

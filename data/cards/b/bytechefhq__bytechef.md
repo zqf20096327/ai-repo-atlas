@@ -1,6 +1,6 @@
 # bytechefhq/bytechef
 
-⭐ 1,071 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/bytechefhq/bytechef) · [官网](https://www.bytechef.io) · 组织维护
+⭐ 1,071 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/bytechefhq/bytechef) · [官网](https://www.bytechef.io) · 组织维护
 
 **自托管/嵌入 SaaS 的开源 AI agent 与工作流自动化平台**
 

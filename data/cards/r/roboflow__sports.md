@@ -1,6 +1,6 @@
 # roboflow/sports
 
-⭐ 5,554 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/roboflow/sports) · 组织维护
+⭐ 5,556 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/roboflow/sports) · 组织维护
 
 **体育场景计算机视觉工具库与数据集集合**
 

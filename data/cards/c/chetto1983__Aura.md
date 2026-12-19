@@ -1,6 +1,6 @@
 # chetto1983/Aura
 
-⭐ 37 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chetto1983/Aura) · 个人维护
+⭐ 37 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chetto1983/Aura) · 个人维护
 
 **自托管多用户 AI agent 平台：时序图记忆+定时任务+MCP 工具**
 

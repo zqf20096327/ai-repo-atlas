@@ -1,6 +1,6 @@
 # mishafyi/Apple-Docs-2.0-MCP
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mishafyi/Apple-Docs-2.0-MCP) · [官网](https://www.npmjs.com/package/apple-docs-2.0-mcp) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mishafyi/Apple-Docs-2.0-MCP) · [官网](https://www.npmjs.com/package/apple-docs-2.0-mcp) · 个人维护
 
 **为 AI 助手接入 Apple 开发者文档的 MCP 服务器**
 

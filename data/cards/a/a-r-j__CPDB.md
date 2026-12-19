@@ -1,6 +1,6 @@
 # a-r-j/CPDB
 
-⭐ 36 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/a-r-j/CPDB) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/a-r-j/CPDB) · 个人维护
 
 **为 Python 用户提供 PDB 蛋白质结构文件的快速解析库**
 

@@ -1,6 +1,6 @@
 # pi-infected/tokenade
 
-⭐ 75 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/pi-infected/tokenade) · [官网](https://tokenade.net) · 个人维护
+⭐ 75 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/pi-infected/tokenade) · [官网](https://tokenade.net) · 个人维护
 
 **为 Claude Code 等 AI 编码代理本地压缩 token 用量的 CLI 代理层**
 

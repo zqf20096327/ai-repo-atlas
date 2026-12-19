@@ -1,6 +1,6 @@
 # Cooksey99/nucleus
 
-⭐ 15 · Rust · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Cooksey99/nucleus) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Cooksey99/nucleus) · 个人维护
 
 **Rust 库：为开发者构建本地 LLM 驱动的工具基础设施**
 

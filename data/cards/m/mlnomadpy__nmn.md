@@ -1,6 +1,6 @@
 # mlnomadpy/nmn
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/mlnomadpy/nmn) · [官网](https://pypi.org/project/nmn/) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/mlnomadpy/nmn) · [官网](https://pypi.org/project/nmn/) · 组织维护
 
 **免激活函数的几何神经网络层库，支持六大框架**
 

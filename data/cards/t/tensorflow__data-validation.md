@@ -1,10 +1,10 @@
 # tensorflow/data-validation
 
-⭐ 788 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/tensorflow/data-validation) · 组织维护
+⭐ 788 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tensorflow/data-validation) · 组织维护
 
-**机器学习数据的统计探索与数据校验 Python 库**
+**面向 ML 工程的数据探索与校验库**
 
-TensorFlow Data Validation (TFDV) 是面向机器学习数据管线的探索与校验库：计算训练/测试数据的汇总统计，自动生成数据 schema（描述必需值、取值范围、词表等期望），检测缺失特征、越界值、特征类型错误等异常，并配套统计/Facets 对比查看器、schema 查看器与异常查看器。基于 Apache Beam 支持分布式计算，设计上与 TensorFlow 及 TFX 配合使用。通过 PyPI 安装，或经 Docker/源码构建 wheel。
+TFDV 是用于探索与验证机器学习数据的 Python 库，提供训练/测试数据的可扩展统计摘要计算、自动生成数据 schema（必填值/取值范围/词表）、异常检测（缺失特征、越界值、类型错误）以及配套的 schema 与异常查看器，并与 Facets 集成做特征分布可视化。设计上与 TensorFlow 和 TFX 配合，借助 Apache Beam 支持本地及分布式计算。通过 PyPI 安装，也可用 Docker 或源码构建，仅支持 macOS 与 Ubuntu 的 64 位系统。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TensorFlow Data Validation (TFDV) 是面向机器学习数据管线的探索与�
 
 ## 能力要点
 
-- 训练/测试数据的可扩展汇总统计计算
-- 自动生成数据 schema 并支持 schema 查看
-- 异常检测：缺失特征、越界值、错误特征类型
-- 基于 Apache Beam，本地或分布式（如 Cloud Dataflow）运行
+- 训练/测试数据统计摘要的可扩展计算
+- 自动生成数据 schema 与异常检测
+- 与 Facets 集成的分布可视化与特征对比
+- 基于 Apache Beam 支持本地与分布式运行
 
 ## 适用场景
 
-- 在训练前校验数据分布与 schema 是否符合预期
-- 对比训练与测试数据的特征分布差异
-- 在 TFX 流水线中做数据质量检查
+- 训练前探索数据分布并生成 schema
+- 检测线上/新批次数据中的异常值
+- 在 TFX 流水线中做数据校验环节
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ TensorFlow Data Validation (TFDV) 是面向机器学习数据管线的探索与�
 ## 证据(README 行号)
 
 > L7: *TensorFlow Data Validation* (TFDV) is a library for exploring and validating
-> L8: machine learning data. It is designed to be highly scalable
-> L20: * Anomaly detection to identify anomalies,
+> L9: and to work well with TensorFlow and TensorFlow Extended (TFX).
+> L16: * Automated data-schema
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `caad5f2e0c3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `59487ccadcf6` · [字段定义](../../DATASET.md)*

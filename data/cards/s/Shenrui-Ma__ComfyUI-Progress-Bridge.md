@@ -1,6 +1,6 @@
 # Shenrui-Ma/ComfyUI-Progress-Bridge
 
-⭐ 98 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Shenrui-Ma/ComfyUI-Progress-Bridge) · 个人维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Shenrui-Ma/ComfyUI-Progress-Bridge) · 个人维护 · 中文 README
 
 **ComfyUI 执行进度监控桥：多端点面板+UDP 镜像+完成提醒**
 

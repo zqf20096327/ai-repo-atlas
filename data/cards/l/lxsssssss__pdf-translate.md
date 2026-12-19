@@ -1,6 +1,6 @@
 # lxsssssss/pdf-translate
 
-⭐ 82 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lxsssssss/pdf-translate) · 个人维护 · 中文 README
+⭐ 78 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lxsssssss/pdf-translate) · 个人维护 · 中文 README
 
 **为 AI Agent 提供高保真 PDF 翻译技能：还原排版并自动审计**
 

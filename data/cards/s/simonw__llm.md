@@ -1,6 +1,6 @@
 # simonw/llm
 
-⭐ 12,965 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonw/llm) · [官网](https://llm.datasette.io) · 个人维护
+⭐ 12,974 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/simonw/llm) · [官网](https://llm.datasette.io) · 个人维护
 
 **命令行调用多家大语言模型的 CLI 工具与 Python 库**
 

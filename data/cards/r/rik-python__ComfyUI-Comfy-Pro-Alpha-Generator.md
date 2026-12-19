@@ -1,6 +1,6 @@
 # rik-python/ComfyUI-Comfy-Pro-Alpha-Generator
 
-⭐ 63 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) · [官网](https://www.comfycompositing.com) · 个人维护
+⭐ 64 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) · [官网](https://www.comfycompositing.com) · 个人维护
 
 **ComfyUI 抠像节点：点击指定人物生成 4K 发丝级 alpha**
 

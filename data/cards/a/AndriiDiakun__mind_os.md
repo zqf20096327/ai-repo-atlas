@@ -1,6 +1,6 @@
 # AndriiDiakun/mind_os
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/AndriiDiakun/mind_os) · [官网](https://revelint.io/en/products/mind-os) · 个人维护
+⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/AndriiDiakun/mind_os) · [官网](https://revelint.io/en/products/mind-os) · 个人维护
 
 **Rust 从零编写的实验性 64 位 AI 原生操作系统，裸机运行 LLM**
 

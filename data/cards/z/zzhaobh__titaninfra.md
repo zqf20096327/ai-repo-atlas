@@ -1,6 +1,6 @@
 # zzhaobh/titaninfra
 
-⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
+⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
 
 **大模型全流程训练框架：统一预训练/SFT/CPT/RL**
 

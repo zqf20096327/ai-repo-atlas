@@ -1,6 +1,6 @@
 # mindsdb/anton
 
-⭐ 755 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mindsdb/anton) · [官网](https://mindsdb.github.io/anton/) · 组织维护
+⭐ 755 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mindsdb/anton) · [官网](https://mindsdb.github.io/anton/) · 组织维护
 
 **开源自改进 agent，终端独立运行或作为 Cowork 默认 agent**
 

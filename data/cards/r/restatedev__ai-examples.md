@@ -1,6 +1,6 @@
 # restatedev/ai-examples
 
-⭐ 103 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/restatedev/ai-examples) · [官网](https://ai.restate.dev) · 组织维护
+⭐ 104 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/restatedev/ai-examples) · [官网](https://ai.restate.dev) · 组织维护
 
 **基于 Restate 的 AI agent 与工作流可运行示例集**
 

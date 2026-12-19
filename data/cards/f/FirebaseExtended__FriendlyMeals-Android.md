@@ -1,6 +1,6 @@
 # FirebaseExtended/FriendlyMeals-Android
 
-⭐ 29 · Kotlin · 推送 2026-11-18 · [GitHub](https://github.com/FirebaseExtended/FriendlyMeals-Android) · [官网](https://www.youtube.com/playlist?list=PLl-K7zZEsYLnfwBe4WgEw9ao0J0N1LYDR) · 组织维护
+⭐ 28 · Kotlin · 推送 2026-11-18 · [GitHub](https://github.com/FirebaseExtended/FriendlyMeals-Android) · [官网](https://www.youtube.com/playlist?list=PLl-K7zZEsYLnfwBe4WgEw9ao0J0N1LYDR) · 组织维护
 
 **Firebase Android 示例应用：演示集成 Firebase AI Logic 等 Firebase 功能**
 

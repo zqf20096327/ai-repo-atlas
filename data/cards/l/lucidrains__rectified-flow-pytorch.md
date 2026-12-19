@@ -1,10 +1,10 @@
 # lucidrains/rectified-flow-pytorch
 
-⭐ 491 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucidrains/rectified-flow-pytorch) · 个人维护
+⭐ 491 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lucidrains/rectified-flow-pytorch) · 个人维护
 
-**研究者与开发者：PyTorch 实现的 rectified flow 及后续改进库**
+**PyTorch 版 rectified flow 生成建模库及后续改进实现**
 
-以 PyTorch 库形式实现 rectified flow 及其后续研究改进（含 reflow、UA Flow、SoFlow、Mean Flow、Laplacian 多尺度 flow matching 等）。提供 RectifiedFlow/Trainer 接口与基于 accelerate 的训练器，附 Oxford Flowers 示例训练脚本，引用三十余篇相关论文。定位为生成建模算法实现库，用户需自行编写训练代码并自备数据与算力。
+以 PyTorch 库形式实现 rectified flow 及其多篇后续研究/改进（如 Mean Flow、SoFlow、一致性流匹配、Laplacian 多尺度流匹配等），提供 RectifiedFlow、Reflow、Trainer 等接口，Trainer 基于 accelerate 构建；附 oxford flowers 示例训练脚本与 Franka Panda 逆运动学实验。面向深度学习研究者与工程师，用于训练流匹配生成模型；README 以代码示例和引用文献为主，未提供预训练模型或服务化部署说明。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- Rectified Flow 及多项后续改进的 PyTorch 实现（reflow、UA Flow、SoFlow、Mean Flow 等）
-- 基于 accelerate 的 Trainer 与 ImageDataset 训练流程
-- 附 Oxford Flowers 示例训练脚本（train_oxford.py）
-- BibTeX 引用 30 余篇 flow matching 相关论文
+- 提供 RectifiedFlow、Reflow 与基于 accelerate 的 Trainer 接口
+- 实现 rectified flow 的多篇后续研究（Mean Flow、SoFlow、一致性流匹配等）
+- 附 oxford flowers 快速训练示例与 IK 实验脚本
 
 ## 适用场景
 
-- 在 PyTorch 中训练 rectified flow 生成模型
-- 复现 flow matching 相关论文方法
-- 在自己的数据集上试验图像生成训练流程
+- 训练流匹配/rectified flow 生成模型
+- 复现论文中的 flow matching 改进方法
+- 将 flow 匹配用于逆运动学等优化任务实验
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: Implementation of rectified flow and some of its followup research / improvements in Pytorch
-> L72:     title   = {Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow},
+> L45: With a `Trainer` based on `accelerate`
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2e7075516d9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e8d977d13f5f` · [字段定义](../../DATASET.md)*

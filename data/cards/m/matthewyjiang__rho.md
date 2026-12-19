@@ -1,6 +1,6 @@
 # matthewyjiang/rho
 
-⭐ 16 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
 
 **Rust 编写的轻量终端编码代理框架，多提供商编排**
 

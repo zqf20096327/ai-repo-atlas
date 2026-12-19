@@ -1,6 +1,6 @@
 # midagedev/bloomery
 
-⭐ 85 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/midagedev/bloomery) · 组织维护
+⭐ 85 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/midagedev/bloomery) · 组织维护
 
 **单工作站运行超大 MoE 模型的混合 GPU+CPU 推理服务器**
 

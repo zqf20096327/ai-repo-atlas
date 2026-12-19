@@ -2,9 +2,9 @@
 
 ⭐ 980 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
-**为 AI 编程 agent 安装与管理技能的 CLI 工具**
+**给 AI 编码 agent 管理技能的 CLI：跨工具安装/搜索/审计技能**
 
-agent-skill-manager（asm）是一个面向 AI agent 与自动化的可脚本化 CLI，支持跨 Claude Code、Codex、Cursor 等 21 个 provider 安装、搜索、审计与组织技能（共 7,298 个技能条目）。每条命令提供 --json 与 --yes 以支持非交互使用，提供安装前安全扫描、token 上下文占用统计、常驻审计与降级机制，以及不安装即可读取技能内容的 asm get。需 Node.js 22+ 与 git 2.20+，通过 npm 或 curl 脚本安装。
+面向 AI agents 与自动化脚本的 CLI 工具（agent-skill-manager），在 Claude Code、Codex、Cursor 等 21 个 provider 间统一安装、搜索、审计与组织 SKILL.md 技能；目录含 7,298 个技能、88 个仓库。所有命令支持 --json 与 --yes 实现非交互使用；提供常驻上下文 token 统计、重复与语义重叠审计、安装前安全扫描（shell 执行/网络访问/凭据暴露）、参考层 asm get 不安装即读取技能正文。MIT 许可，无账号与遥测。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ agent-skill-manager（asm）是一个面向 AI agent 与自动化的可脚本化
 
 ## 能力要点
 
-- 跨 21 个 provider 的统一技能清单与安装
-- 安装前安全扫描（shell 执行、网络访问、凭据暴露）
-- 常驻 token 成本统计与 residency 审计降级阶梯
-- asm get 不安装即可输出技能内容，支持 --path 借用目录
+- 跨 21 个 provider 的统一技能清单与重复审计
+- 常驻上下文 token 统计与 residency 审计降级阶梯
+- 安装前安全扫描（shell exec、网络访问、凭据暴露）
+- asm get 参考层：读取技能正文且零常驻成本
 
 ## 适用场景
 
-- 统一管理多个 AI 编程工具中分散安装的技能
-- 在 CI 或 agent 脚本中用 JSON 输出自动化安装与审计
-- 控制技能对 agent 上下文的常驻 token 占用
-- 按需读取技能内容而不产生常驻开销
+- 让 agent 通过 JSON 输出自主决定安装或移除技能
+- 排查多个 agent 工具里重复、过期的已装技能
+- 统计各工具技能占用的上下文 token 成本
+- 安装前扫描第三方技能的安全风险
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI agent 生态
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `68314925a2f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `85b6cc38a108` · [字段定义](../../DATASET.md)*

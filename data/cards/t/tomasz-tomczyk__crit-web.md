@@ -1,6 +1,6 @@
 # tomasz-tomczyk/crit-web
 
-⭐ 38 · Elixir · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tomasz-tomczyk/crit-web) · [官网](https://crit.md) · 个人维护
+⭐ 38 · Elixir · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tomasz-tomczyk/crit-web) · [官网](https://crit.md) · 个人维护
 
 **为 crit CLI 提供托管分享评论的 Web 服务**
 

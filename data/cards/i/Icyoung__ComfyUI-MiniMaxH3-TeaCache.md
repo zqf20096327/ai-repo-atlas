@@ -1,6 +1,6 @@
 # Icyoung/ComfyUI-MiniMaxH3-TeaCache
 
-⭐ 19 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/Icyoung/ComfyUI-MiniMaxH3-TeaCache) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/Icyoung/ComfyUI-MiniMaxH3-TeaCache) · 个人维护 · 中文 README
 
 **ComfyUI 插件：用 TeaCache 时间步缓存加速 MiniMax H3 视频生成**
 

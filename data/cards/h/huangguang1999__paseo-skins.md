@@ -1,6 +1,6 @@
 # huangguang1999/paseo-skins
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/huangguang1999/paseo-skins) · [官网](https://huangguang1999.github.io/paseo-skins/) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/huangguang1999/paseo-skins) · [官网](https://huangguang1999.github.io/paseo-skins/) · 个人维护 · 中文 README
 
 **面向 macOS Paseo 的主题皮肤画廊、构建器与 CDP 加载器**
 

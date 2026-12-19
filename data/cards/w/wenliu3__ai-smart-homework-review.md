@@ -1,6 +1,6 @@
 # wenliu3/ai-smart-homework-review
 
-⭐ 11 · Python · MulanPSL-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/wenliu3/ai-smart-homework-review) · 个人维护 · 中文 README
+⭐ 12 · Python · MulanPSL-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/wenliu3/ai-smart-homework-review) · 个人维护 · 中文 README
 
 **面向教师/学生/管理员的 AI 作业批改与教学辅助平台**
 

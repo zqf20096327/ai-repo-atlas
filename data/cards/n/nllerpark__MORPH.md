@@ -1,6 +1,6 @@
 # nllerpark/MORPH
 
-⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/nllerpark/MORPH) · 个人维护
+⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/nllerpark/MORPH) · 个人维护
 
 **形式化数学双向编译器：Python/TeX/话语与 Lean 4 互译**
 

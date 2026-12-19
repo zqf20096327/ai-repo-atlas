@@ -1,6 +1,6 @@
 # himovo/movo
 
-⭐ 868 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/himovo/movo) · [官网](https://www.himovo.com) · 组织维护 · 中文 README
+⭐ 869 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/himovo/movo) · [官网](https://www.himovo.com) · 组织维护 · 中文 README
 
 **企业自托管 Agent 平台：知识、深度研究、内容生成与治理**
 

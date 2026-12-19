@@ -1,6 +1,6 @@
 # synrise25/rss-pod
 
-⭐ 66 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/synrise25/rss-pod) · [官网](https://rss-pod.ssyserver.com) · 个人维护 · 中文 README
+⭐ 66 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/synrise25/rss-pod) · [官网](https://rss-pod.ssyserver.com) · 个人维护 · 中文 README
 
 **自托管应用：将 RSS 内容转成对话式播客供通勤收听**
 

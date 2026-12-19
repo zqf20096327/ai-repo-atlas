@@ -1,6 +1,6 @@
 # Zoe4370/TransInterp
 
-⭐ 16 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zoe4370/TransInterp) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zoe4370/TransInterp) · 个人维护
 
 **给机制可解释性研究者：可验证可复现的激活修补实验工具**
 

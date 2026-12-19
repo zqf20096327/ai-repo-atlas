@@ -1,6 +1,6 @@
 # aiverify-foundation/moonshot
 
-⭐ 373 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/aiverify-foundation/moonshot) · [官网](https://aiverify-foundation.github.io/moonshot/) · 组织维护
+⭐ 374 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/aiverify-foundation/moonshot) · [官网](https://aiverify-foundation.github.io/moonshot/) · 组织维护
 
 **面向 LLM 应用与模型的基准评测与红队测试工具**
 

@@ -1,6 +1,6 @@
 # aws-samples/sample-mobile-ai-assistant
 
-⭐ 869 · TypeScript · MIT-0 · 推送 2026-12-08 · [GitHub](https://github.com/aws-samples/sample-mobile-ai-assistant) · 组织维护
+⭐ 869 · TypeScript · MIT-0 · 推送 2026-12-19 · [GitHub](https://github.com/aws-samples/sample-mobile-ai-assistant) · 组织维护
 
 **React Native 跨平台移动 AI 聊天与创作 App（Amazon Bedrock 驱动）**
 

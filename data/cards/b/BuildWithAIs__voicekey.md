@@ -1,6 +1,6 @@
 # BuildWithAIs/voicekey
 
-⭐ 188 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/BuildWithAIs/voicekey) · [官网](https://buildwithais.github.io/voicekey/) · 组织维护 · 中文 README
+⭐ 189 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/BuildWithAIs/voicekey) · [官网](https://buildwithais.github.io/voicekey/) · 组织维护 · 中文 README
 
 **按键说话的本地语音转文字输入工具，支持 Windows/macOS/Linux**
 

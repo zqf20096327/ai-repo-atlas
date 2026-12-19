@@ -1,10 +1,10 @@
 # inkeep/openknowledge
 
-⭐ 5,031 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/inkeep/openknowledge) · [官网](https://openknowledge.com) · 组织维护
+⭐ 5,036 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/inkeep/openknowledge) · [官网](https://openknowledge.com) · 组织维护
 
-**面向知识库/wiki 的 Markdown 编辑器，集成 AI agent 编辑**
+**面向知识库与 wiki 的 Markdown IDE，内置 AI 代理协同编辑**
 
-OpenKnowledge 是一个用于知识库、wiki、规格文档和笔记的 Markdown 编辑器，提供桌面应用（macOS/Windows/Linux）与 Web UI，具备所见即所得编辑、文件导航、搜索、图谱式 wiki 链接查看等功能。AI 侧集成 Claude、Codex、OpenCode 等进行并排 AI 编辑，可通过 MCP/CLI 接入任意 agent，并内置 MCP、skills 与 agentic search，面向 LLM wiki、第二大脑与知识图谱场景。v1 需 Node.js 24.2+ 运行本地 CLI；v0 提供安装包下载。采用 GPLv3+ 许可。
+OpenKnowledge 是一个 Markdown 编辑器/IDE，用于知识库、wiki、规格文档与笔记，提供桌面应用（macOS/Windows/Linux）与本地 Web 编辑器两种形态。编辑体验为所见即所得，支持文件导航、搜索、标签页、图谱式 wiki 链接查看、可嵌入 HTML 与富组件。AI 侧：并排式 AI 编辑可接入 Claude、Codex、OpenCode、Pi 等，并可通过 MCP/CLI 配接任意 agent；内置 MCP、skills 与 agentic search。本地 brain 免费使用，云端协作另行提供。v1 早期 HTTP API/CLI/MCP schema 标注为 beta，可能变动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenKnowledge 是一个用于知识库、wiki、规格文档和笔记的 Markdow
 
 ## 能力要点
 
-- 所见即所得 Markdown 编辑，桌面（macOS/Windows/Linux）与 Web UI 双形态
-- 并排 AI 编辑集成 Claude、Codex、OpenCode、Pi 等，可经 MCP/CLI 接入任意 harness/agent
-- 内置 MCP、skills 与 agentic search，服务 LLM wiki/第二大脑/知识图谱
-- 支持打开 Obsidian vault 等已有 Markdown/MDX 文件夹
+- 并排 AI 编辑，支持 Claude、Codex、OpenCode、Pi，可经 MCP/CLI 接任意 harness/agent
+- 内置 MCP、skills 与 agentic search，面向 LLM wiki、second brain、知识图谱
+- 桌面应用覆盖 macOS/Windows/Linux，另有本地 Web 编辑器（CLI + Node.js 24.2+）
+- 所见即所得编辑与图谱式 wiki 链接查看
 
 ## 适用场景
 
-- 把已有 Markdown 文件夹或 Obsidian vault 变成本地知识库
-- 用 AI agent 辅助编写工程规格与报告文档
-- 搭建团队/公司知识 wiki 并让 LLM 检索使用
+- 把 Obsidian vault 或 Markdown wiki 变成可被 AI agent 检索编辑的知识库
+- 团队用 side-by-side AI 编辑撰写工程规格与可视化报告
+- 在本地维护 second brain / LLM wiki
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ OpenKnowledge 是一个用于知识库、wiki、规格文档和笔记的 Markdow
 
 ## 证据(README 行号)
 
-> L9:  OpenKnowledge is a Markdown editor for knowledge bases, wikis, specs, and notes. Use a local brain for free, or col
-> L33: - Integrated **side-by-side AI-editing** with **Claude, Codex, OpenCode, Pi and others**. Can be used with any harn
-> L34: - Out-of-the-box **MCP**, **skills**, and **agentic search** for LLM Wikis, second brains, and knowledge graphs.
+> L6:  OpenKnowledge is a Markdown editor for knowledge bases, wikis, specs, and notes. Use a local brain for free, or col
+> L30: - Integrated **side-by-side AI-editing** with **Claude, Codex, OpenCode, Pi and others**. Can be used with any harn
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `cb828faf77ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5b3802384f5e` · [字段定义](../../DATASET.md)*

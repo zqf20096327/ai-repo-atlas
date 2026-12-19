@@ -1,10 +1,10 @@
 # ChrisChen667788/wind-comic
 
-⭐ 796 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
+⭐ 777 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
 
-**一句话生成完整短剧的多 Agent AI 创作工作室**
+**多 Agent AI 流水线：一句话文本生成完整短剧成片**
 
-基于 Next.js 的多 Agent AI 创作管线，用户输入一句话文本，产出剧本、角色设定、分镜、配音、时间线与 mp4 成片。核心机制是 Writer/Director/Producer 等 8 个专职 Agent 通过一致性契约交接，配合 LLM 网关（DeepSeek→MiniMax 自动回退）与 12+ 媒体引擎路由；提供实时多人协作时间线、导演级 3D 摆位控片台、逐帧检查与片段重拍、Vision-Audit 重试循环。采用 BYO LLM 模式，媒体引擎调用为付费 API；部分引擎集成在 README 中标注尚未经实际生成验证。
+面向个人创作者与团队的短剧生成工作室：输入一句话，经 8 角色多 Agent 流水线（编剧、导演、制片、角色设计、分镜、口型、剪辑等）产出剧本、角色设定、分镜、配音、时间线与 mp4。采用 LLM 网关与 12+ 媒体引擎路由（多引擎竞速，先产出合格片段者胜），包含 Vision-Audit 重试循环、3D 模型库与导演控片台、实时多人协作时间线。数据库双驱动 SQLite/PostgreSQL，需 Node 20+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 8 个专职 Agent 通过一致性契约交接的多 Agent 管线
-- LLM 网关支持 DeepSeek→MiniMax 无代码修改回退
-- 导演控片台：3D 摆位生成 staging 指令与 layout sketch
-- 片段重拍与逐帧检查，全片时长与音频轨不变
+- 8 角色多 Agent 流水线：文本→剧本→分镜→配音→mp4
+- LLM 网关带回退（DeepSeek→MiniMax），12+ 媒体引擎经统一路由接入
+- Vision-Audit 重试循环（低于 70 分镜头自动重生成）与多引擎竞速
+- 3D 模型库复用（GLB 上传，24 个内置白模，Blender 脚本生成）
 
 ## 适用场景
 
-- 从一句话生成带配音与口型同步的竖屏短剧
-- 多人实时协作编辑影片时间线
-- 长篇小说自动分集改编为短剧系列
-- 对单个镜头做框选重拍而不重新生成整段
+- 把一句创意或长篇小说快速拆分为可成片的短剧集
+- 团队协作编辑时间线并逐镜头导演式重拍
+- 用统一角色设定保证多镜头角色一致性
 
 ## 场景标签
 
-`多智能体` `视频生成` `图像生成` · 领域:Agent 开发
+`多智能体` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  Multi-agent AI studio · reusable characters · novel→season splitting · director's control room · real-time collab ·
+> L5:  One sentence in. A finished short-form drama out — script, cast, storyboards, voiceover, timeline, mp4.
 > L59:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
 > L44: It works because it doesn't try to be one giant model. It's an **honest multi-agent pipeline** where each role (Wri
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2f8a6528af84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a2c6e1913d5a` · [字段定义](../../DATASET.md)*

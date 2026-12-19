@@ -1,6 +1,6 @@
 # Prime-Y01/AstrBot_plugin_companion
 
-⭐ 9 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Prime-Y01/AstrBot_plugin_companion) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Prime-Y01/AstrBot_plugin_companion) · 个人维护 · 中文 README
 
 **给 AstrBot AI 伴偶加作息/情绪/记忆状态系统的插件**
 

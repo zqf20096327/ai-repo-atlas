@@ -1,6 +1,6 @@
 # InternLM/WildClawBench
 
-⭐ 539 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/InternLM/WildClawBench) · [官网](https://internlm.github.io/WildClawBench/) · 组织维护 · 中文 README
+⭐ 540 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/InternLM/WildClawBench) · [官网](https://internlm.github.io/WildClawBench/) · 组织维护 · 中文 README
 
 **在真实 OpenClaw 环境中评测 AI agent 的 60 任务基准**
 

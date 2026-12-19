@@ -1,6 +1,6 @@
 # hiddenstateresearch/visualtorch
 
-⭐ 356 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hiddenstateresearch/visualtorch) · [官网](https://visualtorch.readthedocs.io/en) · 组织维护
+⭐ 356 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hiddenstateresearch/visualtorch) · [官网](https://visualtorch.readthedocs.io/en) · 组织维护
 
 **为 PyTorch 神经网络架构生成结构示意图的 Python 库**
 

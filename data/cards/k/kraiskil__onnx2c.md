@@ -1,10 +1,10 @@
 # kraiskil/onnx2c
 
-⭐ 431 · C · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/kraiskil/onnx2c) · 个人维护
+⭐ 431 · C · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kraiskil/onnx2c) · 个人维护
 
-**面向微控制器的 ONNX 转 C 编译器：把神经网络编译成单个 C 文件**
+**把 ONNX 模型编译为 C 代码的工具，面向微控制器推理**
 
-onnx2c 读取 ONNX 模型文件，生成可嵌入项目的 C 代码，目标场景是微控制器上的 TinyML 推理。生成的代码不依赖 stdio、无动态内存分配、编译期分配缓冲区、除标准 C 数学库外无库依赖，输出为单个 C 文件。目前 166 个 ONNX 算子中 91 个至少部分实现，不支持加速器和训练反向传播。通过 git clone 加 CMake 从源码构建，需系统安装 ProtocolBuffers；支持 float16/bfloat16 映射为 _Float16/__bf16，并提供张量 union 化、去 Cast 节点、AVR 常量放入指令存储等优化。
+onnx2c 读取 ONNX 模型文件并生成单个 C 文件，嵌入用户已有项目运行推理。面向 TinyML/微控制器场景：生成代码不做动态内存分配、编译期分配缓冲区、除标准 C 数学库外无库依赖、单文件便于管理。当前实现 166 个 ONNX 算子中的 91 个，明确不支持加速器与训练。构建需 ProtocolBuffers 库与 CMake；提供 Tensor Arena 内存优化、float16/bfloat16 类型支持及 MCU 开发板辅助脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ onnx2c 读取 ONNX 模型文件，生成可嵌入项目的 C 代码，目标场�
 
 ## 能力要点
 
-- ONNX 模型编译为单个自包含 C 文件，仅依赖标准 C 数学库
-- 无动态内存分配、无 stdio 依赖，适配微控制器资源限制
-- 支持 float16/bfloat16（映射 _Float16/__bf16）与 AVR 常量优化
-- 包含在 MCU 开发板上初步运行 .onnx 的辅助脚本
+- 将 ONNX 模型生成单文件 C 代码，编译期分配缓冲区、无动态内存
+- 多种优化通道：unionize/tensor_arena、Cast 节点折叠、im2col、AVR 常量放入指令内存
+- 支持 ONNX float16 与 bfloat16 数据类型（映射到 _Float16/__bf16）
+- 提供 MCU 开发板运行辅助脚本，用于训练前评估网络是否适配目标
 
 ## 适用场景
 
-- 把已训练的神经网络（PyTorch/TensorFlow 导出的 ONNX）部署到 MCU 项目
-- 设计网络阶段验证模型是否适配目标硬件
-- 嵌入式产品中做本地推理而不引入推理框架运行时
+- 把 PyTorch/TensorFlow 导出的 ONNX 模型部署到微控制器项目
+- 训练前在开发板上试跑网络，确认能装进目标设备
+- 在无操作系统的嵌入式环境中以纯 C 运行神经网络推理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ onnx2c 读取 ONNX 模型文件，生成可嵌入项目的 C 代码，目标场�
 
 > L3: Onnx2c is a ONNX to C compiler. It will read an ONNX file,
 > L6: Onnx2c's target is "Tiny ML", meaning running the inference on microcontrollers. To make this
-> L16: neural network to an ONNX file (e.g. PyTorch and Tensorflow both can) and you have a working microcontroller
+> L76: At the end of the `model.c` there is a function called 'void entry(...)'.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `564a07298c32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `39117a1a0d58` · [字段定义](../../DATASET.md)*

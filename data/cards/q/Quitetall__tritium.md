@@ -1,6 +1,6 @@
 # Quitetall/tritium
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Quitetall/tritium) · [官网](https://docs.rs/tritium-core) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Quitetall/tritium) · [官网](https://docs.rs/tritium-core) · 个人维护
 
 **三元权重模型的量化、训练与推理库（CUDA/CPU）**
 

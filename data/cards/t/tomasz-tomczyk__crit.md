@@ -1,10 +1,10 @@
 # tomasz-tomczyk/crit
 
-⭐ 1,424 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tomasz-tomczyk/crit) · [官网](https://crit.md) · 个人维护
+⭐ 1,426 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tomasz-tomczyk/crit) · [官网](https://crit.md) · 个人维护
 
-**给 coding agent 的产出做浏览器内行级评论评审的本地工具**
+**在浏览器里评审 AI 编码 agent 计划、diff 与运行应用的本地工具**
 
-单一二进制、本地运行的评审工具：对 agent 产出的计划 markdown、git diff、静态 HTML、Excalidraw 图以及运行中的 dev server（live 代理模式）分别提供对应的评审 UI，用户点击行或元素留下评论，agent 读取评论并迭代。通过 Claude Code 插件或各 agent 的 slash 命令集成，支持 story mode 生成分支/PR 章节式讲解（LLM 驱动，单独计费），支持将评审分享为公开 URL 并等待他人回复。评审文件存于本地状态目录。
+Crit 是一个本地优先的评审工具：将 agent 产出的计划文档渲染为可逐行评论的页面、将 git 变更显示为语法高亮 diff、通过代理为运行中的开发服务器叠加评论层。全部功能由单一二进制本地运行，评论写入评审文件供 agent 读取。支持 Brew/Go/Nix/Arch/Windows 等安装方式，通过插件或斜杠命令与各类编码 agent 集成，另有 story mode 分章解读大改动、分享评审获取他人反馈等机制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四类产出各有专属评审 UI：markdown 计划、diff、HTML、Excalidraw
-- live 模式代理 dev server，在运行中的应用上叠加评论层
-- crit share 生成公开评审 URL，可 --wait 等待他人回复并拉回结果
-- story mode 对大分支生成章节化讲解，成本随变更复杂度变化
+- 四类输出各有专用评审 UI：markdown 计划、git diff、运行中应用代理、静态 HTML/Excalidraw
+- 单一二进制本地运行，评论文件存于本地状态目录
+- story mode 以 LLM 生成分章概览解读大型分支/PR 变更
+- 分享评审生成公开 URL，支持等待远端评审者响应后回传给 agent
 
 ## 适用场景
 
-- 让 agent 改完代码后跑 /crit，在浏览器里逐行批注再让它修改
-- 评审 agent 写的实施计划文档而不是直接看代码
-- 把评审链接分享给同事异步审批（Approve/Request changes）
-- 在浏览器里点选页面元素给运行中的应用提修改意见
+- 在 agent 修改代码后逐行留评论让其返工
+- 评审 agent 写出的实施计划并附行级意见
+- 代理运行中的 dev server 对页面元素直接评论
+- 分享评审链接请同事在浏览器中给出反馈
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L8: Review your coding agent's plans, diffs and running apps in the browser. Click a line, leave a comment, and the agen
-> L60: ### 2. Integrate with your agent
+> L24: Everything runs locally from a single binary.
 > L67: Crit also works with Cursor, GitHub Copilot, OpenCode, OMO, omp, Codex, Gemini, Qwen, Hermes, Windsurf, Cline, Grok
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `143e4cf53d31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `75e2570a6b85` · [字段定义](../../DATASET.md)*

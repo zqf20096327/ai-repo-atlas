@@ -1,6 +1,6 @@
 # lacs-project/sysknife
 
-⭐ 370 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lacs-project/sysknife) · [官网](https://lacs-project.github.io/sysknife/) · 组织维护
+⭐ 357 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lacs-project/sysknife) · [官网](https://lacs-project.github.io/sysknife/) · 组织维护
 
 **让 AI 助手在审批与审计下安全执行 Linux 系统管理的 MCP 服务器**
 

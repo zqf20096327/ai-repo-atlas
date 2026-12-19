@@ -1,6 +1,6 @@
 # CUTEPKQ/NEWTON
 
-⭐ 77 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/CUTEPKQ/NEWTON) · [官网](https://newton026.github.io/newton/) · 组织维护
+⭐ 68 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/CUTEPKQ/NEWTON) · [官网](https://newton026.github.io/newton/) · 组织维护
 
 **科研用 agent 规划框架：让视频生成满足物理常识**
 

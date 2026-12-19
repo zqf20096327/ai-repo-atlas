@@ -1,6 +1,6 @@
 # whiteguo233/OpenBiliClaw
 
-⭐ 3,949 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
+⭐ 3,954 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
 
 **本地运行的个人内容推荐 Agent，跨 14 个平台替用户找内容**
 

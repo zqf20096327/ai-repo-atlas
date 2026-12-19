@@ -1,6 +1,6 @@
 # NJUIS-Students/Resources
 
-⭐ 139 · HTML · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/NJUIS-Students/Resources) · [官网](https://njuis-students.github.io/) · 组织维护 · 中文 README
+⭐ 140 · HTML · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/NJUIS-Students/Resources) · [官网](https://njuis-students.github.io/) · 组织维护 · 中文 README
 
 **南京大学智能学院课程资料库：课件、试卷与笔记**
 

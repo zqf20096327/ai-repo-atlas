@@ -1,6 +1,6 @@
 # cosmosomo/WebAI2PC
 
-⭐ 109 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cosmosomo/WebAI2PC) · [官网](https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en) · 组织维护 · 中文 README
+⭐ 106 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cosmosomo/WebAI2PC) · [官网](https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en) · 组织维护 · 中文 README
 
 **自托管 MCP 网关：把 Gemini/ChatGPT 接入本地 PC 执行文件、Shell、Python 与 Office 任务**
 

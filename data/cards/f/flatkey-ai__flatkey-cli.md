@@ -1,6 +1,6 @@
 # flatkey-ai/flatkey-cli
 
-⭐ 799 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
+⭐ 784 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
 
 **媒体团队的终端媒体生成 CLI：统一密钥与额度生成图/视频/音频/文本**
 

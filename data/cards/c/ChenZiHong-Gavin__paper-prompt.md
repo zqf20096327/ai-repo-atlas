@@ -1,6 +1,6 @@
 # ChenZiHong-Gavin/paper-prompt
 
-⭐ 301 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChenZiHong-Gavin/paper-prompt) · 个人维护 · 中文 README
+⭐ 303 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChenZiHong-Gavin/paper-prompt) · 个人维护 · 中文 README
 
 **给论文写作者的学术写作 prompt 集合（37 个，7 阶段）**
 

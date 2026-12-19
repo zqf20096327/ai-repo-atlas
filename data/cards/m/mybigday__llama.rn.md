@@ -1,6 +1,6 @@
 # mybigday/llama.rn
 
-⭐ 1,091 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mybigday/llama.rn) · 组织维护
+⭐ 1,091 · C · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mybigday/llama.rn) · 组织维护
 
 **React Native 开发者在移动端运行 llama.cpp 推理的绑定库**
 

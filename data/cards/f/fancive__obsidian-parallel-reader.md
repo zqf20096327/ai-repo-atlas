@@ -1,6 +1,6 @@
 # fancive/obsidian-parallel-reader
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fancive/obsidian-parallel-reader) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fancive/obsidian-parallel-reader) · 个人维护 · 中文 README
 
 **Obsidian 阅读辅助插件：原文旁显示 AI 摘要卡片并滚动同步**
 

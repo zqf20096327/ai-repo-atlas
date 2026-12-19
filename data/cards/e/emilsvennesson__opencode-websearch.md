@@ -1,6 +1,6 @@
 # emilsvennesson/opencode-websearch
 
-⭐ 77 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/emilsvennesson/opencode-websearch) · 个人维护
+⭐ 79 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/emilsvennesson/opencode-websearch) · 个人维护
 
 **为 OpenCode 提供基于模型服务商内置搜索的网页搜索插件**
 

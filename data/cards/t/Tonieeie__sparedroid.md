@@ -1,6 +1,6 @@
 # Tonieeie/sparedroid
 
-⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Tonieeie/sparedroid) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Tonieeie/sparedroid) · 个人维护 · 中文 README
 
 **把闲置安卓手机变成无接口应用的自动化 API，做群聊机器人**
 

@@ -1,6 +1,6 @@
 # KickItLikeShika/composimplex
 
-⭐ 16 · Python · 推送 2026-10-01 · [GitHub](https://github.com/KickItLikeShika/composimplex) · [官网](https://arxiv.org/abs/2609.34992) · 个人维护
+⭐ 17 · Python · 推送 2026-10-01 · [GitHub](https://github.com/KickItLikeShika/composimplex) · [官网](https://arxiv.org/abs/2609.34992) · 个人维护
 
 **可组合 LLM 解码库：用正则器组合构造解码策略并评测**
 

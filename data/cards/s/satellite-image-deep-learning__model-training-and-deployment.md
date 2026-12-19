@@ -1,6 +1,6 @@
 # satellite-image-deep-learning/model-training-and-deployment
 
-⭐ 75 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/satellite-image-deep-learning/model-training-and-deployment) · 个人维护
+⭐ 76 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/satellite-image-deep-learning/model-training-and-deployment) · 个人维护
 
 **卫星与航拍影像深度学习训练与部署的资源清单**
 

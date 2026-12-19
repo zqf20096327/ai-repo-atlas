@@ -1,10 +1,10 @@
 # academic/awesome-datascience
 
-⭐ 30,420 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/academic/awesome-datascience) · 组织维护
+⭐ 30,422 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/academic/awesome-datascience) · 组织维护
 
-**数据科学学习与应用的开源资源聚合清单**
+**数据科学学习资源清单：为学习者整理概念、工具与课程入口**
 
-以列表形式组织的数据科学入门与学习资源集，回答“什么是数据科学、应该学什么”的问题。内容包含概念定义的文章链接、Python/R 语言与 Pip/Anaconda 包管理介绍、初学者路线图（Python→核心库→Kaggle 项目→数学→机器学习），以及 Agents、研究检索等分类下的第三方工具条目。接受社区贡献（CONTRIBUTING.md）。
+以 awesome-list 形式组织的数据科学学习路径仓库：回答"什么是数据科学、应该学什么"，给出初学者路线图（学 Python、核心库、Kaggle 练习、数学基础、进阶 ML），并提供文章、课程、工具等分类资源链接；其中包含 Agents 章节，收录面向数据科学工作流的 agent 框架、工具与检索类项目。仓库通过 Homebrew tap 提供 `academic` 命令安装，欢迎社区贡献。
 
 ## 筛选速览
 
@@ -27,25 +27,26 @@
 
 ## 能力要点
 
-- 汇总数据科学概念解读与专家文章链接
-- 给出初学者五步学习路线图
-- 列出 Python 核心库（Scikit-Learn、Pandas、NumPy、Seaborn）
-- 含 Agents 与研究知识检索类工具分类
+- 数据科学初学者路线图（Python→核心库→项目→数学→ML）
+- 整理 Python/R 学习资源与 Pandas、NumPy、Scikit-Learn、Seaborn 入门介绍
+- 收录数据科学工作流相关的 agent 框架与工具清单
+- 支持 Homebrew tap 安装并欢迎社区贡献
 
 ## 适用场景
 
-- 作为数据科学初学者规划学习路径
-- 查找学习数据科学概念的入门资料
-- 浏览数据科学工作流相关的 agent 工具清单
+- 我想入门数据科学，按推荐路线图循序渐进学习
+- 查找数据科学领域的学习文章、课程与开源工具
+- 为数据分析工作流挑选 agent 框架与辅助工具
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: **An open-source Data Science repository to learn and apply concepts toward solving real- world problems.**
 > L9: This is a shortcut path to start studying **Data Science**. Just follow the steps to answer the questions, "What is 
+> L60: ## Agents
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3d3fb4479762` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `77907761405c` · [字段定义](../../DATASET.md)*

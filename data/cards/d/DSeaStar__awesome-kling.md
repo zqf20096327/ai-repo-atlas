@@ -1,6 +1,6 @@
 # DSeaStar/awesome-kling
 
-⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DSeaStar/awesome-kling) · [官网](https://dseastar.github.io/awesome-kling/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/DSeaStar/awesome-kling) · [官网](https://dseastar.github.io/awesome-kling/) · 个人维护 · 中文 README
 
 **快手可灵视频模型的提示词与工作流资源合集**
 

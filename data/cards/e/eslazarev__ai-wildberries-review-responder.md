@@ -1,6 +1,6 @@
 # eslazarev/ai-wildberries-review-responder
 
-⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/eslazarev/ai-wildberries-review-responder) · [官网](https://eslazarev.github.io/ai-wildberries-review-responder/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eslazarev/ai-wildberries-review-responder) · [官网](https://eslazarev.github.io/ai-wildberries-review-responder/) · 个人维护
 
 **用 LLM 自动回复 Wildberries 买家评价的服务**
 

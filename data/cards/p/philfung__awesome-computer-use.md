@@ -1,6 +1,6 @@
 # philfung/awesome-computer-use
 
-⭐ 25 · 推送 2026-12-17 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
+⭐ 25 · 推送 2026-12-19 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
 
 **LLM 驱动 GUI 自动化的论文与库精选清单**
 

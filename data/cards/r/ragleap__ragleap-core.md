@@ -1,6 +1,6 @@
 # ragleap/ragleap-core
 
-⭐ 31 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 个人维护
 
 **自托管 AI 员工平台：文档问答+审批门控工具执行**
 

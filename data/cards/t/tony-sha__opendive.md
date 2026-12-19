@@ -1,6 +1,6 @@
 # tony-sha/opendive
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tony-sha/opendive) · [官网](https://tony-sha.github.io/opendive/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tony-sha/opendive) · [官网](https://tony-sha.github.io/opendive/) · 个人维护 · 中文 README
 
 **开源 macOS 桌面 AI Agent，替代 OpenAI Skydive**
 

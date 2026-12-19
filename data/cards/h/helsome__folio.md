@@ -1,6 +1,6 @@
 # helsome/folio
 
-⭐ 265 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/helsome/folio) · 个人维护 · 中文 README
+⭐ 261 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/helsome/folio) · 个人维护 · 中文 README
 
 **面向公开市场投资者的本地优先 AI 投资研究工作台**
 

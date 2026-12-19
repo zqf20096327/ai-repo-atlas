@@ -1,6 +1,6 @@
 # ashishsinha1602/schemagate
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
+⭐ 130 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
 
 **给 Text-to-SQL 场景按调用者权限筛选可读表的 schema 选择库**
 

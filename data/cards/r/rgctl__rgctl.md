@@ -1,6 +1,6 @@
 # rgctl/rgctl
 
-⭐ 39 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rgctl/rgctl) · [官网](https://rgctl.io) · 组织维护
+⭐ 47 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rgctl/rgctl) · [官网](https://rgctl.io) · 组织维护
 
 **为编码 Agent 提供代码知识图谱查询的 CLI 工具**
 

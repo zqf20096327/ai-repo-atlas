@@ -1,6 +1,6 @@
 # yqing004-boop/magpie-android
 
-⭐ 176 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/yqing004-boop/magpie-android) · [官网](https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665) · 个人维护 · 中文 README
+⭐ 180 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/yqing004-boop/magpie-android) · [官网](https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665) · 个人维护 · 中文 README
 
 **无需 Root 在 Android 手机上运行 magpie 本地 AI 网关的客户端**
 

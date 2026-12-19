@@ -1,6 +1,6 @@
 # nyxs-code/nyxs-code
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nyxs-code/nyxs-code) · [官网](https://nyxs.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nyxs-code/nyxs-code) · [官网](https://nyxs.dev) · 个人维护
 
 **在本地机器上与开发者协作编码的桌面 AI Agent**
 

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HyBioBench
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Tencent-Hunyuan/HyBioBench) · [官网](https://hy.tencent.com/research/hybiobench) · 组织维护 · 中文 README
+⭐ 47 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/Tencent-Hunyuan/HyBioBench) · [官网](https://hy.tencent.com/research/hybiobench) · 组织维护 · 中文 README
 
 **评测 AI Agent 解决真实生命科学科研任务的基准（19 项任务）**
 

@@ -1,6 +1,6 @@
 # MaartenGr/BERTopic
 
-⭐ 8,013 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MaartenGr/BERTopic) · [官网](https://maartengr.github.io/BERTopic/) · 个人维护
+⭐ 8,015 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MaartenGr/BERTopic) · [官网](https://maartengr.github.io/BERTopic/) · 个人维护
 
 **给开发者/NLP 研究者的主题建模库：从文本生成可解释主题**
 

@@ -1,6 +1,6 @@
 # supElement/ComfyUI_MinimaxH3_AutoContext
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/supElement/ComfyUI_MinimaxH3_AutoContext) · 个人维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/supElement/ComfyUI_MinimaxH3_AutoContext) · 个人维护 · 中文 README
 
 **ComfyUI 节点：显存受限下用 MiniMax H3 分段生成长视频**
 

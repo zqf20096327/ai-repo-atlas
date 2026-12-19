@@ -1,6 +1,6 @@
 # ArnauMiro/pyLowOrder
 
-⭐ 37 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ArnauMiro/pyLowOrder) · [官网](https://arnaumiro.github.io/pyLowOrder/) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ArnauMiro/pyLowOrder) · [官网](https://arnaumiro.github.io/pyLowOrder/) · 组织维护
 
 **面向 CFD 研究者的并行降阶建模库（POD/DMD/自编码器）**
 

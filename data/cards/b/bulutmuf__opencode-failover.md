@@ -1,6 +1,6 @@
 # bulutmuf/opencode-failover
 
-⭐ 54 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/bulutmuf/opencode-failover) · [官网](https://www.npmjs.com/package/opencode-failover) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bulutmuf/opencode-failover) · [官网](https://www.npmjs.com/package/opencode-failover) · 个人维护
 
 **OpenCode 插件：跨多把 API key 自动故障转移与轮换**
 

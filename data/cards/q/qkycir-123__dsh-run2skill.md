@@ -1,6 +1,6 @@
 # qkycir-123/dsh-run2skill
 
-⭐ 106 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/qkycir-123/dsh-run2skill) · 个人维护 · 中文 README
+⭐ 101 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/qkycir-123/dsh-run2skill) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 会话经验整理成可复用 Skill 的 DSH 插件**
 

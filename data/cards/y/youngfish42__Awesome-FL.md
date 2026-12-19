@@ -1,10 +1,10 @@
 # youngfish42/Awesome-FL
 
-⭐ 2,024 · Python · CC-BY-SA-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/youngfish42/Awesome-FL) · [官网](https://youngfish42.github.io/Awesome-FL) · 个人维护 · 中文 README
+⭐ 2,024 · Python · CC-BY-SA-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/youngfish42/Awesome-FL) · [官网](https://youngfish42.github.io/Awesome-FL) · 个人维护 · 中文 README
 
-**联邦学习学术资源清单：按会议/期刊分类整理论文与材料**
+**联邦学习研究者按会议/期刊检索论文、框架与数据集的资源清单**
 
-以 Markdown 列表形式组织联邦学习学术资源：按顶级期刊与会议（AI/ML/数据挖掘/安全/CV/NLP/IR/数据库/网络/系统等 11 类）收录论文条目，附 PUB/PDF/CODE 链接，标注代码可用性、引用数、发表层级等标记；另含会议/研讨会/特刊信息、更新日志与配套的论文自动追踪项目。2024 年起维护者博士毕业后更新频率降为月度或季度，作者机构与开源代码等信息不再主动维护。
+联邦学习学术资源聚合仓库：按 AI、机器学习、数据挖掘、安全、CV、NLP、IR、数据库、网络、系统等类别整理顶会顶刊论文，覆盖 2024-2020 与更早年份的收录情况，附带 Nature/Cell/Science 系列期刊论文表、关键词统计标记（开源代码、引用数、顶刊标识）以及配套的论文自动更新追踪项目。维护者已于 2024/09/30 博士毕业后降低更新频率，论文列表改为每月或每季度更新，作者机构与开源代码信息不再主动维护，并公开征集贡献者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 11 个学科类别组织顶级会议与期刊的联邦学习论文
-- 条目附代码、引用数、发表层级标记（fire/star/mortar_board）
-- 配套 FL-paper-update-tracker 项目自动追踪论文更新
-- 覆盖 Nature/Science 等顶刊联邦学习论文并附 dblp 检索链接
+- 按 10+ 学科类别组织的联邦学习顶会顶刊论文索引
+- 附 Nature/Cell/Science/PNAS 系列期刊 FL 论文专表
+- 配套 FL-paper-update-tracker 项目自动追踪新论文
+- 统计标记区分有代码、高引用与顶级发表（fire/star/-mortar_board）
 
 ## 适用场景
 
-- 检索联邦学习各方向的顶会顶刊论文与代码
-- 调研联邦学习在医疗、图数据等领域的进展
-- 查找联邦学习相关会议、研讨会与特刊信息
+- 联邦学习方向选题或调研时按会议年份查找论文
+- 寻找 FL 相关顶级研讨会与特刊投稿信息
+- 检索 Nature 等期刊上的联邦学习应用研究
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Federated Learning Resources
 > L7: - Papers
 > L47: # papers
+> L32: > Dear Users, We would like to inform you of a few changes that will affect this open source repository. The owner 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `db35468e1ecf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2815ae7e4cdf` · [字段定义](../../DATASET.md)*

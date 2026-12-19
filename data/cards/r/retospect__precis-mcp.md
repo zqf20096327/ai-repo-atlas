@@ -1,6 +1,6 @@
 # retospect/precis-mcp
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/retospect/precis-mcp) · [官网](https://pypi.org/project/precis-mcp/) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/retospect/precis-mcp) · [官网](https://pypi.org/project/precis-mcp/) · 个人维护
 
 **面向 LLM agent 的 MCP 服务器：读文献写论文并做模拟**
 

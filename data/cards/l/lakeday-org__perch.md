@@ -1,6 +1,6 @@
 # lakeday-org/perch
 
-⭐ 306 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lakeday-org/perch) · [官网](https://perchscan.com) · 组织维护
+⭐ 307 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lakeday-org/perch) · [官网](https://perchscan.com) · 组织维护
 
 **面向开发者的语义代码与安全扫描 CLI**
 

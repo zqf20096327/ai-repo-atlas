@@ -1,10 +1,10 @@
 # guaardvark/guaardvark
 
-⭐ 424 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guaardvark/guaardvark) · [官网](https://guaardvark.com) · 个人维护
+⭐ 427 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/guaardvark/guaardvark) · [官网](https://guaardvark.com) · 个人维护
 
-**自托管 AI 工作室：本地 GPU 上跑 RAG、多模态生成与 agent**
+**自托管本地 AI 工作室：文件对话、多模态生成与 Agent 全在自有 GPU 运行**
 
-以 MIT 许可发布的自托管 AI 工作室，在本机 GPU 上运行语言模型、检索、桌面/浏览器 agent 与图像、视频、音乐、语音生成，无遥测、无云端 API key。内置 MCP 服务器与 17 个 agent 技能，可被 Claude Code、Cursor 等编码 agent 调用。按显存分档给出能力表：16 GB NVIDIA 显卡可运行除两个较大模型外的全部功能，AMD 走 ROCm 镜像，无 NVIDIA 卡时仍支持聊天、RAG、语音与 MCP。安装经 install.sh 脚本克隆仓库运行，也支持 WSL2、Docker、Apple Silicon 与 PyPI CLI。
+一个完全本地运行的自托管 AI 工作室：在自有 GPU 上运行语言模型、RAG、桌面/浏览器 Agent、编码 Agent 集群、LoRA 训练，以及视频、图像、音乐、语音生成。通过 Ollama、ComfyUI 与自有 GPU 服务提供模型；内置 MCP 服务器（50+ 工具）、31 个 agent 技能，可被 Claude Code、Cursor 等编码 Agent 调用。按显卡显存分级给出能力矩阵：无 GPU 也可运行聊天/RAG/MCP，16 GB NVIDIA 可跑全部图像与多数视频模型；AMD 经 ROCm 镜像支持。默认无遥测，出站路径集中在 egress.json 声明。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地 RAG：pgvector 混合检索、交叉编码器重排、页级引用与可检视的检索轨迹
-- 内置 MCP 服务器与 17 个 agent 技能，接入 Claude Code、Cursor 等编码 agent
-- 15 个本地视频模型、多款图像模型、LoRA 训练与音乐/语音生成
-- GPU 编排器按任务分配显存，16 GB 显卡即可运行整个工作室
+- 本地 RAG：pgvector 混合检索、交叉编码器重排、页级引用
+- MCP 服务器（50+ 工具）与 31 个 agent 技能，接入 Claude Code/Cursor/Gemini CLI 等
+- 15 个本地视频模型（Wan 2.2、LTX、HunyuanVideo 等）与多款图像模型
+- 三级路由（Reflex/Instinct/Deliberation）与 GPU 编排器按任务分配显存
 
 ## 适用场景
 
-- 在本机与自己的文档问答，答案带文件与页码出处
-- 用已有的编码 agent 通过 MCP 生成图片、视频或发起代码重构
-- 在自己 GPU 上训练角色 LoRA 并保持跨图像/视频一致性
-- 离线环境下的本地 TTS、语音克隆与语音对话
+- 在自己的电脑上与本地文档对话并追溯引用来源
+- 不使用云 API key 在本地生成视频、图像、音乐与语音
+- 让编码 Agent 通过 MCP 直接调用本地图像/视频/LoRA 能力
+- 在自己设备上运行屏幕/浏览器自动化 Agent
 
 ## 场景标签
 
-`RAG` `文档问答` `图像生成` `视频生成` · 领域:内容生成
+`RAG` `编码 Agent` `图像生成` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **The self-hosted AI studio.** Chat with your own files, hand tasks to agents that use a real desktop and browser, r
 > L26: - **It runs on your machine.** Language models, retrieval, agents and every generator run on your own hardware, thr
-> L45: Guaardvark serves more than 50 tools over MCP and ships 17 agent skills, so the agent you already code with can ask
+> L27: - **One 16 GB card runs the whole studio.** Every image model and every video model except the two larger MiniMax H
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `71b95c64aba3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d01707fea395` · [字段定义](../../DATASET.md)*

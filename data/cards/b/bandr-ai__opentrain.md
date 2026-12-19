@@ -1,6 +1,6 @@
 # bandr-ai/opentrain
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bandr-ai/opentrain) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/bandr-ai/opentrain) · 组织维护
 
 **在私有仓库上微调专属编码智能体的训练工具**
 

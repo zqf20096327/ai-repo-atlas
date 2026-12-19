@@ -1,6 +1,6 @@
 # oxmumu3/dsh-incidental-learn
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/oxmumu3/dsh-incidental-learn) · [官网](https://www.npmjs.com/package/@oxmumu3/dsh-incidental-learn) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/oxmumu3/dsh-incidental-learn) · [官网](https://www.npmjs.com/package/@oxmumu3/dsh-incidental-learn) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：协作中顺手攒经验沉淀个人技能库**
 

@@ -1,6 +1,6 @@
 # JingHao-Leon/blue-whale-voice-agent
 
-⭐ 53 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/JingHao-Leon/blue-whale-voice-agent) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/JingHao-Leon/blue-whale-voice-agent) · 个人维护 · 中文 README
 
 **园区访客登记 AI 语音 Agent：电话/浏览器/小程序三入口，25 秒推企微访客卡**
 

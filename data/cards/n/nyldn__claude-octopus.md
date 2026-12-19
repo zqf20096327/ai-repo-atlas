@@ -1,10 +1,10 @@
 # nyldn/claude-octopus
 
-⭐ 4,588 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,591 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
 
-**Claude Code 多模型协同插件：多模型审查并在交付前暴露分歧**
+**多模型共识编排工具：让多个 AI 模型交叉审查任务结果**
 
-以 Claude Code 为主宿的插件，同时适配 Codex、Cursor、OpenCode、Factory Droid 等宿主环境。默认休眠，用户显式运行 /octo:* 命令后启动升级路径；提供 31 个角色化 agent、56 个命令、64 个技能模块，并设 75% 共识门以标记多模型间的分歧。集成 claude-mem 等实现跨会话记忆，Dark Factory 模式可从规格自主执行研究到交付的流水线。要求 Claude Code v2.1.346+，Windows 需经 WSL 或 SSH 运行。
+以 Claude Code 插件与 CLI 形式提供的多模型编排工具：将同一任务并行派发给 3 个以上模型家族（内置 Claude Code 宿主，另支持 Codex、Antigravity 等 12 个外部 Provider 接入），收集带归属的判定结果并应用 75% 共识门控。核心工作流包括多模型对抗式代码/PR 审查、多 LLM 人格评审团、以及四阶段（Discover→Define→Develop→Deliver）交付流程。默认休眠、需显式 /octo:* 调用；提供费用上限、hook-free 配置与多宿主适配（Codex CLI、Cursor、MCP Server 等）。要求 Claude Code v2.1.346+ 与 Node 20+。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 支持 12 个外部 provider 集成，零外部 provider 亦可运行
-- 75% 共识门在交付前标记多模型分歧
-- 31 个角色 agent、56 个命令、64 个技能，默认休眠、显式调用
-- 支持 Claude Code、Codex、Cursor (MCP)、OpenCode、Droid 等多种宿主安装
+- 并行派发多个模型家族并应用 75% 共识门控
+- 内置 31 个角色、49 个命令、64 个技能
+- 支持 Codex CLI、Cursor、MCP Server 等多宿主适配
+- Ollama 提供免费本地模型参与
 
 ## 适用场景
 
-- 让多个模型对同一研究、设计或编码任务给出意见并对比分歧
-- 对项目做多模型对抗式审查
-- 按任务选择架构、调试或 TDD 等工作流
-- 从规格出发自动执行完整交付流水线
+- 合并 PR 前用多个模型交叉审查代码与安全问题
+- 架构决策时组织多模型评审团讨论并要求多数同意
+- 用四阶段流程驱动一个功能从调研到交付
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Every AI model has blind spots. Claude Octopus supports twelve external provider integrations — Codex, Antigravity C
-> L5: **Claude-native first, Octopus for escalation.** Use Claude-native `/init`, `/review`, and `/security-review` when C
-> L17: 🐙 **Research, build, review, and ship — with twelve external providers checking the host's work.** Claude-native ha
+> L11: Every AI model has blind spots. Claude Octopus supports twelve external provider integrations — Codex, Antigravity 
+> L13: **Claude-native first, Octopus for escalation.** Use Claude-native `/init`, `/review`, and `/security-review` for o
+> L121: Single-model reviews share correlated blind spots. Octopus dispatches independent model families in parallel (for 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1792642711de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `78b8ce318c64` · [字段定义](../../DATASET.md)*

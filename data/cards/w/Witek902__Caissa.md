@@ -1,6 +1,6 @@
 # Witek902/Caissa
 
-⭐ 123 · C++ · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Witek902/Caissa) · 个人维护
+⭐ 123 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Witek902/Caissa) · 个人维护
 
 **UCI 兼容的 C++ 国际象棋引擎，NNUE 评估**
 

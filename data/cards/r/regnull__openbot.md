@@ -1,6 +1,6 @@
 # regnull/openbot
 
-⭐ 49 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/regnull/openbot) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/regnull/openbot) · 个人维护
 
 **自托管多智能体机器人团队运行平台，支持工具与长期记忆**
 

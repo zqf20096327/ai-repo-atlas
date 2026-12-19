@@ -1,6 +1,6 @@
 # SKOHscripts/Kairos
 
-⭐ 29 · Kotlin · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
+⭐ 31 · Kotlin · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
 
 **本地运行的任务管理器：自动排序并学习任务耗时**
 

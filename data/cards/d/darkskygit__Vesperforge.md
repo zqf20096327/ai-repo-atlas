@@ -1,6 +1,6 @@
 # darkskygit/Vesperforge
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/darkskygit/Vesperforge) · [官网](https://vesperforge.dev) · 个人维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/darkskygit/Vesperforge) · [官网](https://vesperforge.dev) · 个人维护
 
 **Apple 芯片原生长上下文 LLM 与图像生成推理引擎**
 

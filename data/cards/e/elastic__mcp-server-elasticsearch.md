@@ -1,6 +1,6 @@
 # elastic/mcp-server-elasticsearch
 
-⭐ 751 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/elastic/mcp-server-elasticsearch) · [官网](https://www.elastic.co/elasticsearch) · 组织维护
+⭐ 752 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/elastic/mcp-server-elasticsearch) · [官网](https://www.elastic.co/elasticsearch) · 组织维护
 
 **连接 AI agent 与 Elasticsearch 数据的 MCP 服务器**
 

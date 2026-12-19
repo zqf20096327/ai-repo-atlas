@@ -1,6 +1,6 @@
 # that-sky-project/that-sky-companionAI
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 组织维护 · 中文 README
+⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 组织维护 · 中文 README
 
 **光遇玩家的小光桌面陪伴客户端：LLM 对话+游戏动作执行**
 

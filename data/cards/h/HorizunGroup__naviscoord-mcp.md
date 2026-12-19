@@ -1,6 +1,6 @@
 # HorizunGroup/naviscoord-mcp
 
-⭐ 25 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HorizunGroup/naviscoord-mcp) · [官网](https://horizunhub.com/apps/naviscoord-pro/) · 组织维护
+⭐ 26 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HorizunGroup/naviscoord-mcp) · [官网](https://horizunhub.com/apps/naviscoord-pro/) · 组织维护
 
 **连接 Navisworks 与 AI 客户端的 BIM 协调 MCP 服务器**
 

@@ -1,16 +1,16 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,793 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,800 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**移除自生成图像/视频/音频中 AI 水印与溯源元数据的 CLI 工具**
+**清除自制 AI 生成内容中可见/不可见水印与溯源元数据的工具**
 
-面向自己生成内容的用户，提供 Python 库、CLI 与 agent skill 三种形态：识别与移除可见 AI 标记（Gemini 星标、Sora/Veo/Kling 等视频标记）、剥离 C2PA/EXIF/XMP/IPTC 元数据、对兼容的公开音频水印做检测与清理；不可见像素水印通过扩散重生成（需 CUDA）处理。按功能拆分为多个 extras 安装档，默认安装仅含元数据能力。声明为研究项目，注明部分地区（含中国）限制移除 AI 标签，另提供付费托管服务版。
+以 Python 库、CLI 和 agent skill 三种形态分发，用于处理用户自有的 AI 生成内容：识别并去除可见水印（Gemini、Sora、Veo、Kling 等视频标记）、通过扩散重生成干扰不可见像素水印、清理兼容的公开音频水印（AudioSeal/WavMark 等）、剥离 C2PA/EXIF/XMP 元数据。按功能拆分为多个 pip extras，不可见水印去除需 CUDA，元数据与可见标记处理可在无 GPU 下运行。作者声明限用于自有内容，并提示部分司法辖区限制去除 AI 标签。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持图像、视频（MP4/MOV/WebM/MKV 等）、音频三类载体的元数据剥离与可见标记清理
-- 提供 agent skill 安装方式（npx skills add），可在 Claude Code/Codex/Cursor 等 agent 中调用
-- 按能力拆分 extras：visible/video/audio/detect/qwen-zimage 等十余种安装档
-- 含 10 提供商来源分类器（61MB ONNX，CPU 可运行）与本地/MLX/Ollama 文本重写后端
+- 图像/视频/音频/文本四类介质的水印与元数据处理
+- 按功能拆分的 pip extras 安装模式（visible/video/audio/source-classify 等）
+- 附带 Apache-2.0 开放权重模型：10 提供方来源分类器与文本改写模型
+- 提供 agent skill，可由 Claude Code、Codex、Cursor 等 agent 调用
 
 ## 适用场景
 
-- 清理自己生成的 AI 图像上的可见水印与元数据
-- 批量检查视频文件中的 AIGC 标签并剥离
-- 检测音频文件中的公开模型水印并验证输出
+- 清理自己生成的 Gemini/Sora/Veo 图片和视频上的可见水印
+- 剥离生成文件中的 C2PA 与 AIGC 溯源元数据
+- 在本地用 CUDA 扩散重生成去除不可见像素水印
 
 ## 场景标签
 
@@ -37,10 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Remove AI Watermarks
 > L5: Remove AI provenance marks from images, video, and audio you generated yourself:
+> L62: |Classify likely AI provider and model version from pixels (opt-in, not provenance)|`classify-source`|No|
 > L17: uv tool install "remove-ai-watermarks[visible]"   # CLI for visible marks and metadata
-> L18: npx skills add wiltodelta/remove-ai-watermarks    # agent skill for Claude Code, Codex, Cursor, and other agents
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7477c2eb5998` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `60e005d3f107` · [字段定义](../../DATASET.md)*

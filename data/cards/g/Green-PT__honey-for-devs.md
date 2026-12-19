@@ -1,10 +1,10 @@
 # Green-PT/honey-for-devs
 
-⭐ 374 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Green-PT/honey-for-devs) · [官网](https://github.com/Green-PT/honey-for-devs) · 组织维护
+⭐ 374 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Green-PT/honey-for-devs) · [官网](https://github.com/Green-PT/honey-for-devs) · 组织维护
 
-**跨工具编码技能包：降低 AI 编码代理的 token 用量与 API 成本**
+**给 AI 编码代理降 token 用量与 API 成本的技能+CLI**
 
-GreenPT 发布的编码技能（skill），安装到 Claude Code、Cursor、GitHub Copilot 等编码代理后，通过三条机制减少输出 token：YAGNI 阶梯式精简代码、去除铺垫性散文、将代理间交接压缩为紧凑 JSON/ESON 格式。内置 lite/full/ultra 强度档位与安全例外（校验、鉴权、删除等不压缩）。README 自述基准显示输出 token −40%、成本 −31%、测试 100% 通过，并注明 23 个任务为作者自写、Exercism 任务上削减幅度较小、真实会话中成本基本持平。
+GreenPT 出的跨工具编码技能，由三部分组成：一个让代理写更少代码与更少说明文字的技能（ lite/full/auto 强度档、安全豁免清单）；一个在模型读取前压缩命令输出的压缩器（可在 Claude Code、Codex、OpenCode 中开启）；以及 honey CLI（doctor 分析每次请求携带内容与成本、usage 报告每日用量含 CO₂e 与水耗、launch 通过本地代理在 GreenPT 模型上运行 Claude Code/Codex）。基准测试为作者自测数据，成本降幅在多轮代理循环中不成立（−1%）。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ GreenPT 发布的编码技能（skill），安装到 Claude Code、Cursor、GitH
 
 ## 能力要点
 
-- 三条削减机制：少写代码、少写散文、压缩代理间交接格式
-- lite/full/ultra 自动强度选择，不消耗推理 token
-- 安全例外清单：校验、鉴权、迁移、删除等永不压缩
-- honey CLI 提供代理启动、API key 管理与本地协议转换代理
+- 技能+输出压缩器+honey CLI 三件套，均附自测基准数据
+- 输出压缩器支持 Claude Code 插件、Codex/OpenCode hooks
+- honey doctor 列出每次请求携带的系统提示、工具定义、MCP 调用频次与成本
+- honey launch 在 127.0.0.1 起本地代理，将 Claude Code/Codex API 转译到 GreenPT 模型
 
 ## 适用场景
 
-- 在使用 Claude Code/Cursor 等 AI 编码工具时降低 token 开销
-- 多代理协作场景压缩代理间交接数据
-- 用 GreenPT API key 统一运行 Claude Code 与 Codex
+- 降低 Claude Code/Cursor 等编码代理的 token 消耗
+- 排查编码会话中哪些请求内容占用成本
+- 用自己的 API key 在 GreenPT 模型上跑 Claude Code/Codex
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: cross-tool coding skill that cuts the output tokens AI coding agents spend —
-> L34: - **A skill family, not one prompt** — an always-on core plus on-demand satellites
-> L83: A GreenPT coding plan gives you an API key. The `honey` CLI runs Claude Code
+> L5: **Coding agents that write less and read less.** Honey by GreenPT
+> L17: The skill works with **Claude (claude.ai and the API), Claude Code, Cursor, GitHub Copilot,
+> L64: Most of a prompt is not tool output. `honey doctor` reads your own Claude Code sessions
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f4361b026400` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9609987e21c5` · [字段定义](../../DATASET.md)*

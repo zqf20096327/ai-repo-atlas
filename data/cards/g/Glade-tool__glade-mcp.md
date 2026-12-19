@@ -1,6 +1,6 @@
 # Glade-tool/glade-mcp
 
-⭐ 201 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Glade-tool/glade-mcp) · [官网](https://www.gladekit.com/) · 组织维护
+⭐ 203 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Glade-tool/glade-mcp) · [官网](https://www.gladekit.com/) · 组织维护
 
 **把 MCP AI 客户端接入 Unity/Godot 编辑器的游戏开发工具服务器**
 

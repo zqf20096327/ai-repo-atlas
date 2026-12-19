@@ -1,6 +1,6 @@
 # belaytzev/Telebrief
 
-⭐ 28 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/belaytzev/Telebrief) · [官网](https://telebrief.ti1orn.com) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/belaytzev/Telebrief) · [官网](https://telebrief.ti1orn.com) · 个人维护
 
 **自托管 bot 读取 Telegram 频道并生成 AI 摘要日报**
 

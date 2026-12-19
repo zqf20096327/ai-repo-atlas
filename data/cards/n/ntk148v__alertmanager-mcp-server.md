@@ -1,6 +1,6 @@
 # ntk148v/alertmanager-mcp-server
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ntk148v/alertmanager-mcp-server) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ntk148v/alertmanager-mcp-server) · 个人维护
 
 **让 AI 助手查询和管理 Prometheus Alertmanager 的 MCP 服务器**
 

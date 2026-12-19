@@ -1,6 +1,6 @@
 # kprompt/kprompt
 
-⭐ 59 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kprompt/kprompt) · [官网](https://kprompt.ai) · 组织维护
+⭐ 60 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/kprompt/kprompt) · [官网](https://kprompt.ai) · 组织维护
 
 **面向 Kubernetes 运维者的 AI Agent 安全门：只读+计划，人工执行**
 

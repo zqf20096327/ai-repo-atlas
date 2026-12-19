@@ -1,10 +1,10 @@
 # tt-a1i/archify
 
-⭐ 112,115 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ 112,331 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
 
-**把想法/计划/代码库变成交互式图表和一页答案的 Agent Skill**
+**让 AI 编码代理把想法或代码库变成可交互 HTML 图表**
 
-以 Agent Skill 形式分发，配合 Claude Code、Codex、Cursor、OpenCode、GitHub Copilot 等编码 agent 运行：通过对话将想法、计划或仓库生成自包含的交互式 HTML 图表（10 种类型）、四种风格的一页解释页、架构诊断（依赖环、耦合、复杂度热点、分层违规）以及 1080p 故事视频和 PR/MR 讲解。诊断支持 JS/TS、Python、Java、Go、Rust、C/C++。输出为单个离线 HTML 文件，查看方无需安装 Archify。Apache 2.0 许可，第三方付费在线服务由其他运营方提供，不代表本项目。
+以 Agent Skill 形式提供的图表生成工具：在 Claude Code、Codex、Cursor 等代理中调用后，可将想法、文档或仓库生成经校验的独立交互式 HTML 图，覆盖 10 种图类型、单页解答（Explainer）、架构诊断（依赖环/耦合/热点分析）与 Story 视频、PR 演练，支持 .excalidraw/.pptx 导出及 archify-action CI 漂移检查。输出为自包含 HTML，离线可看，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@
 
 ## 能力要点
 
-- 10 种图表类型与 4 种风格的一页答案，输出自包含离线 HTML
-- 架构诊断：依赖环、耦合模块、复杂度热点、分层违规，支持 6 类语言
-- PR/MR 讲解：在图表上标注变更并附到 GitHub PR / GitLab MR
-- Story 视频导出 1080p 60fps（WebM/MP4），可导出 PNG/WebP/JPG 长图
+- 10 种图类型与离线直接编辑，输出自包含 HTML
+- 架构诊断：依赖环、耦合模块、复杂度热点并附修复任务
+- Story 模式导出 1080p/60fps 视频与可编辑 .pptx
+- archify-action 提供 CI 架构漂移检查与 PR 图表评论
 
 ## 适用场景
 
-- 让 agent 读取仓库生成带源码出处的架构图
-- 向 agent 提问性能问题并获得结论优先的一页解释
-- 准备 PR 时生成交互式变更讲解并附到 PR/MR
-- 把旅行计划、学习地图等想法做成可分享的交互页面
+- 让代理读取仓库生成带来源引用的架构图
+- 把 PR 或分支变更标注在架构图上做评审
+- 诊断依赖环与模块耦合问题后交回代理修复
+- 生成可分享的单页技术解答与故事讲解视频
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/代码可视化
 
 ## 证据(README 行号)
 
-> L9:  Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive H
-> L28:  Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot
+> L3:  Interactive diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals.
+> L9:  Describe an idea, doc, or repository to Claude Code, Codex, Cursor, or Devin, and Archify generates a validated, st
+> L11:  10 diagram types · Offline Direct Edit · 8 presets (4 hand-drawn) · .excalidraw &amp; .pptx export · 8-language Di
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d700795d423c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4c79d550e49a` · [字段定义](../../DATASET.md)*

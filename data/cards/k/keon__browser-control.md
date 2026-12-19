@@ -1,6 +1,6 @@
 # keon/browser-control
 
-⭐ 3,164 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/keon/browser-control) · 个人维护
+⭐ 3,165 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/keon/browser-control) · 个人维护
 
 **给编码 agent 用的 Rust CLI：通过 CDP 驱动真实浏览器**
 

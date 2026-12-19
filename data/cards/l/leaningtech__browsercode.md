@@ -1,6 +1,6 @@
 # leaningtech/browsercode
 
-⭐ 185 · Svelte · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/leaningtech/browsercode) · [官网](https://browsercode.io) · 组织维护
+⭐ 188 · Svelte · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/leaningtech/browsercode) · [官网](https://browsercode.io) · 组织维护
 
 **在浏览器里通过 WASM 运行 AI 编码 CLI 的沙箱 IDE**
 

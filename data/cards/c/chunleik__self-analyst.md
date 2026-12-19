@@ -1,6 +1,6 @@
 # chunleik/self-analyst
 
-⭐ 12 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/chunleik/self-analyst) · [官网](https://chunleik.github.io/self-analyst/) · 个人维护 · 中文 README
+⭐ 12 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/chunleik/self-analyst) · [官网](https://chunleik.github.io/self-analyst/) · 个人维护 · 中文 README
 
 **本地优先的个人活动记录分析桌面应用，接模型总结提问**
 

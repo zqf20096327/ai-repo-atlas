@@ -1,6 +1,6 @@
 # christian-bick/edugraph-ontology
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/christian-bick/edugraph-ontology) · [官网](https://www.edugraph.io) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/christian-bick/edugraph-ontology) · [官网](https://www.edugraph.io) · 组织维护
 
 **开放教育能力本体：用可互操作术语标注学习内容**
 

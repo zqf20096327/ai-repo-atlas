@@ -1,6 +1,6 @@
 # Maklith/Kitopia
 
-⭐ 29 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
+⭐ 29 · C# · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
 
 **本地 AI 桌面效率工具箱：搜索/截图OCR/传文件/自动化**
 

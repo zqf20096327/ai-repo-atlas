@@ -1,10 +1,10 @@
 # TrenTorch/TrenTorch
 
-⭐ 1,021 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
+⭐ 1,021 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
 
-**用 NumPy 从零构建 ML 框架的学习平台与题库**
+**用 NumPy 从零实现 ML 框架的学习课程：2202 道浏览器编程题**
 
-提供两条学习路径：浏览器端 2197 道编程题（Pyodide 在浏览器内运行 Python 并即时判题，进度存到账号）与 CLI 端 20 个模块（在本地用 NumPy 逐步构建从张量到 capstone 的框架，含里程碑复现）。课程覆盖数学、经典 ML、深度学习、Transformer/LLM、推理、视觉、系统性能、分布式、强化学习与生产 ML 等 12 个领域。每题带题面、理论、起始文件、测试与参考解。CLI 为 Harvard TinyTorch 课程的重新实现，许可为 PolyForm 非商业 1.0.0，商业用途需另行联系。
+以『自己动手实现』为路径的机器学习教育项目：CLI 版提供 20 个模块，用户在 Jupyter 中用 NumPy 逐个实现张量、autograd、优化器、CNN、Transformer 等组件，拼出完整框架；Web 版提供 2202 道覆盖 12 个主题的编程题，代码经 Pyodide 在浏览器内运行并即时判题，无需安装。面向已使用 PyTorch 想了解底层机制的人与准备 ML 面试的人。CLI 基于 TinyTorch（Harvard CS249r）课程重建，许可为 PolyForm 非商业 1.0.0，商业用途未涵盖。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 浏览器端 2197 道编程题，Pyodide 即时判题，无需安装
-- CLI 端 20 模块用 NumPy 从零构建框架，含 6 个历史里程碑复现
-- 12 个主题领域，覆盖推理、量化、分布式与生产 ML
-- 每题含理论讲解、测试与可查看的参考解
+- CLI 20 模块从零构建 ML 框架，全程无 import torch
+- Web 版 2202 道题在浏览器内经 Pyodide 运行与判题
+- 里程碑系统重现感知机、反向传播、Transformer 等历史结果
+- 课程覆盖推理、量化、分布式、RL 对齐与生产 ML 主题
 
 ## 适用场景
 
-- 想理解 PyTorch 底层实现原理的 ML 使用者
-- 准备 ML 面试时刷真实编程题
-- 在浏览器中零安装练习机器学习编程
-- 按模块在本地用 NumPy 亲手实现框架组件
+- 想理解 loss.backward() 底层实现的 PyTorch 用户
+- 准备机器学习面试时通过真实编程题练习
+- 在浏览器里零安装地刷 ML 编程题
+- 在本地笔记本中逐模块搭建自己的框架
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3:  A machine learning framework you build yourself in NumPy, and 2202 coding problems that run in your browser.
 > L23: Most people learn ML frameworks by importing them. TrenTorch goes the other way: every operation traces back to raw
-> L25: It is for people who already use PyTorch and want to know what happens underneath, and for people preparing for ML 
-> L100: |Area|Tracks|
+> L40: > The CLI curriculum is our implementation of TinyTorch (Harvard CS249r), rebuilt and extended in our own style. Th
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2532ee033f37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f737ddc2545e` · [字段定义](../../DATASET.md)*

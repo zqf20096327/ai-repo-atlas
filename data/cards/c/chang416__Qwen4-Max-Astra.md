@@ -1,6 +1,6 @@
 # chang416/Qwen4-Max-Astra
 
-⭐ 146 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/chang416/Qwen4-Max-Astra) · 个人维护 · 中文 README
+⭐ 147 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/chang416/Qwen4-Max-Astra) · 个人维护 · 中文 README
 
 **面向繁中用户、在 8 GB 显卡本地运行的无审查 Qwen4-35B 微调与推理调校工具链**
 

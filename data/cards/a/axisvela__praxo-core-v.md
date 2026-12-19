@@ -1,6 +1,6 @@
 # axisvela/praxo-core-v
 
-⭐ 3 · V · MIT · 推送 2026-12-18 · [GitHub](https://github.com/axisvela/praxo-core-v) · [官网](https://axisvela.github.io/praxo-core/languages/v/) · 组织维护
+⭐ 3 · V · MIT · 推送 2026-12-19 · [GitHub](https://github.com/axisvela/praxo-core-v) · [官网](https://axisvela.github.io/praxo-core/languages/v/) · 组织维护
 
 **V 语言实现的嵌入式 AI agent 框架，含策略、工具与检查点**
 

@@ -1,6 +1,6 @@
 # g1304458637-afk/personal-investment-twin
 
-⭐ 37 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/g1304458637-afk/personal-investment-twin) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/g1304458637-afk/personal-investment-twin) · 个人维护 · 中文 README
 
 **个人投资者的本地 AI 投资决策复盘教练**
 

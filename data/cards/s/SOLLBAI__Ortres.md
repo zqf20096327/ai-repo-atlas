@@ -1,6 +1,6 @@
 # SOLLBAI/Ortres
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SOLLBAI/Ortres) · [官网](https://ortres-web.vercel.app/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SOLLBAI/Ortres) · [官网](https://ortres-web.vercel.app/) · 个人维护 · 中文 README
 
 **给团队统一管理多个 AI 编码 harness 的编排工作台**
 

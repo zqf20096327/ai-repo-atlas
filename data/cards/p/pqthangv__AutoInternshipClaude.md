@@ -1,6 +1,6 @@
 # pqthangv/AutoInternshipClaude
 
-⭐ 427 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pqthangv/AutoInternshipClaude) · 个人维护
+⭐ 431 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pqthangv/AutoInternshipClaude) · 个人维护
 
 **给求职学生：用 Claude/ChatGPT 技能自动找实习、定制简历并填表跟踪**
 

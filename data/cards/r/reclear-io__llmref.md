@@ -1,6 +1,6 @@
 # reclear-io/llmref
 
-⭐ 16 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/reclear-io/llmref) · [官网](https://llmref.org) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/reclear-io/llmref) · [官网](https://llmref.org) · 组织维护
 
 **给 AI 编码工具提供版本化文档与语义检索的服务**
 

@@ -1,6 +1,6 @@
 # zosmaai/kosha
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zosmaai/kosha) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zosmaai/kosha) · 组织维护
 
 **基于 MCP 的公司级 agent 共享记忆库（Postgres+pgvector）**
 

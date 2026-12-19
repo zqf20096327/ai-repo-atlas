@@ -1,6 +1,6 @@
 # flexpa/llm-fhir-eval
 
-⭐ 48 · Python · 推送 2026-12-04 · [GitHub](https://github.com/flexpa/llm-fhir-eval) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/flexpa/llm-fhir-eval) · 组织维护
 
 **面向 FHIR 医疗互操作任务的 LLM 评测框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jamesarslan/eva-agent-workspace
 
-⭐ 10 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jamesarslan/eva-agent-workspace) · [官网](https://jamesarslan.github.io/eva-agent-workspace/) · 个人维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/jamesarslan/eva-agent-workspace) · [官网](https://jamesarslan.github.io/eva-agent-workspace/) · 个人维护
 
 **本地运行的个人 AI 工作台，托管和审批编码 agent 任务**
 
@@ -11,7 +11,7 @@ Eva 是一个运行在用户自己计算机上的私有 AI 工作空间，由后
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

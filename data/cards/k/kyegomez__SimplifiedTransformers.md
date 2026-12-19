@@ -1,6 +1,6 @@
 # kyegomez/SimplifiedTransformers
 
-⭐ 16 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/SimplifiedTransformers) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kyegomez/SimplifiedTransformers) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **简化 Transformer 模块结构的 PyTorch 实现库**
 

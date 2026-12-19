@@ -1,6 +1,6 @@
 # topoteretes/cognee-rs
 
-⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
+⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
 
 **给 AI 应用提供本地持久化记忆的 Rust 引擎**
 

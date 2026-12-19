@@ -1,6 +1,6 @@
 # arturoabreuhd/pinescript-ai
 
-⭐ 376 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/arturoabreuhd/pinescript-ai) · [官网](https://emergence.augmentedjudgment.com) · 个人维护
+⭐ 377 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/arturoabreuhd/pinescript-ai) · [官网](https://emergence.augmentedjudgment.com) · 个人维护
 
 **自托管的 PineScript v6 代码生成器，RAG 检索文献与示例脚本**
 

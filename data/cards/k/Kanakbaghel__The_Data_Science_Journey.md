@@ -1,6 +1,6 @@
 # Kanakbaghel/The_Data_Science_Journey
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Kanakbaghel/The_Data_Science_Journey) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Kanakbaghel/The_Data_Science_Journey) · 个人维护
 
 **数据科学学习者整理的 Python/R 教程与资源策展清单**
 

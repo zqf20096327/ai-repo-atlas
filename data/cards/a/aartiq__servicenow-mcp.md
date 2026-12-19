@@ -1,6 +1,6 @@
 # aartiq/servicenow-mcp
 
-⭐ 344 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/servicenow-mcp) · [官网](https://nowaikit.com) · 组织维护
+⭐ 347 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/servicenow-mcp) · [官网](https://nowaikit.com) · 组织维护
 
 **把 Claude/ChatGPT 等 AI 接入 ServiceNow 实例的 MCP 服务器**
 

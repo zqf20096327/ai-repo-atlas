@@ -1,6 +1,6 @@
 # InfernalAzazel/ghost-job
 
-⭐ 310 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/InfernalAzazel/ghost-job) · 个人维护 · 中文 README
+⭐ 311 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/InfernalAzazel/ghost-job) · 个人维护 · 中文 README
 
 **给求职者的 BOSS 直聘自动投递桌面软件，AI 筛岗并代回 HR**
 

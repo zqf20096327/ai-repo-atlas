@@ -1,10 +1,10 @@
 # ForceInjection/AI-fundamentals
 
-⭐ 3,804 · HTML · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
+⭐ 3,809 · HTML · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
 
-**AI 基础设施与 CUDA/LLM 学习资源集合：给 AI 工程师系统学习路径**
+**AI 基础设施与 GPU/CUDA/大模型知识的学习资源集合**
 
-以中文目录组织的 AI 基础设施学习资源仓库，按 7 个板块收录文章与教程：硬件架构与互连、集群运维与 NCCL 通信、Kubernetes 云原生 AI 平台、CUDA 与 NPU 底层编程、LLM 应用开发与编排、机器学习基础、LLM 理论。全仓库含 11 处可运行 Demo 索引，内容以外部文章链接、源码拆解与实战笔记为主，面向 AI 工程师、GPU 编程开发者与大模型应用开发者提供学习路径。
+以文章/教程形式组织的人工智能基础设施学习仓库，分为硬件架构互连、集群运维与 NCCL 通信、Kubernetes 云原生 AI 平台、GPU 资源虚拟化、CUDA 与 TileLang/NPU 编程、LLM 应用编排、机器学习基础与 LLM 理论等章节。仓库提供 11 处可运行 Demo 的索引及依赖要求，面向 AI 工程师、系统架构师与 GPU 编程开发者提供学习路径。内容以链接式文档为主，非可直接部署的软件产品。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 覆盖 GPU 架构、互连、集群运维到 CUDA/TileLang 编程的完整技术栈目录
-- 提供 11 处可运行 Demo 的总索引（含依赖要求与验证状态）
-- 含华为 Ascend NPU/CANN 编程与 LoRA 微调实战内容
-- LLM 理论板块含手搓 RoPE/Tokenizer/BPE 等实测笔记
+- 覆盖 GPU 架构、CUDA/Triton/TileLang 编程到集群运维的知识体系
+- 包含 HAMi/Kueue/LWS 等云原生 GPU 管理与推理调度专题
+- 提供全仓库 11 处可运行 Demo 的总索引（含依赖要求）
+- 含华为昇腾 NPU/CANN 编程与 DPU/DOCA 编程章节
 
 ## 适用场景
 
-- 系统学习 GPU 架构与 CUDA 编程
-- 搭建 Kubernetes 上的 GPU 调度与推理平台前查阅资料
-- 了解 vLLM、SGLang 等推理栈与存储/通信机制
-- 入门大模型理论与 Agent 工作流编排
+- 系统学习 GPU 架构与 CUDA/TileLang 并行编程
+- 搭建 Kubernetes 上的 GPU 共享与大模型推理调度
+- 了解 NCCL、InfiniBand 等 AI 集群通信与运维实践
+- 入门 LLM 理论与 LangGraph 等 Agent 编排框架
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23132c4762c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4d5f33fa3299` · [字段定义](../../DATASET.md)*

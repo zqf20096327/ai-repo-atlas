@@ -1,6 +1,6 @@
 # 0p9b/TLDR
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
 
 **让 AI 编程助手输出结论先行的极简回复的系统提示词与安装器**
 

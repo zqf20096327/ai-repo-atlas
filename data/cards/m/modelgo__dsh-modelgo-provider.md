@@ -1,10 +1,10 @@
 # modelgo/dsh-modelgo-provider
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
+⭐ 425 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
 
-**DSH 插件：一个 key 把 ModelGo 聊天模型接入模型选择器**
+**把 ModelGo 模型接入 DeepSeek Harness 的插件**
 
-面向 DeepSeek Harness (DSH) 的 ModelGo 模型提供插件：安装并填入 mgk_ 开头的 API key 后，在 DSH 模型选择器中新增 ModelGo 分组，模型列表经 GET /v1/models 按站点读取并缓存 10 分钟。用户可勾选/重命名选择器展示的模型、运行不调用模型的自检（检查版本、网络、key、协议、图像工具）、在会话中用文本生成图像（默认关闭、按张计费、水印保留）。Claude 模型走 /v1/messages，其他聊天模型走 /v1/chat/completions，协议原样透传不翻译；key 仅存于 DSH 凭据库。不提供 embedding、视频与音频模型。
+DeepSeek Harness (DSH) 的 ModelGo 模型提供方插件：安装后填入 mgk_ 开头的 API key，即可在 DSH 模型选择器中出现 ModelGo 分组。插件本地运行、只做路由，按站点发布的协议直连（Claude 走 Anthropic Messages，其他走 OpenAI Chat Completions），不改写内容。支持按厂商分组管理模型显示、自检诊断、对话内图片生成（默认关闭、按张计费）。要求 DSH 0.2.1–0.3.x，不支持 embedding/视频/音频模型。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一个 key 将 ModelGo 聊天模型加入 DSH 模型选择器，无需重启
-- 一键自检覆盖 DSH 版本、网络、key、模型列表、协议与图像工具
-- 模型按站点提供的协议调用：Anthropic Messages / OpenAI Chat Completions 原样透传
-- 可选图像工具：文本生成图片，保存到本机 plugin-data 目录
+- 填 key 后自动通过 GET /v1/models 拉取模型列表，缓存 10 分钟
+- 按站点发布的协议直连，不翻译协议、不替换所选模型
+- Self-check 标签页诊断 DSH 版本/网络/key/协议，不调用模型
+- 图片生成工具本地保存文件，key 存于 DSH credential store
 
 ## 适用场景
 
-- 在 DSH 会话中切换使用 ModelGo 分组下的聊天模型
-- 精简模型选择器，只勾选和重命名自己常用的模型
-- 排查模型不可用原因时运行自检定位是 key、网络还是协议问题
-- 在对话中用文本生成图片并自动保存到本地
+- 在 DSH 对话中选择器里使用 ModelGo 的聊天模型
+- 统一一个 key 访问多厂商模型（含 Claude 与 OpenAI 协议）
+- 排查某模型在 DSH 中不可用的原因
+- 在对话中直接生成并保存图片
 
 ## 场景标签
 
-`模型网关` `图像生成` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: ModelGo model provider for DeepSeek Harness (dsh): adds ModelGo models to the DSH model picker. Install it, paste a
+> L94: - **Models come from the site.** The list is read from `GET /v1/models` with your key, so by default you see every 
 > L95: - **Each model uses the protocol the site offers for it.** Claude models go to `/v1/messages`; other chat models go
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `720933840259` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f3ac8cb959e2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ceyyy427/finathink
 
-⭐ 232 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ceyyy427/finathink) · [官网](https://github.com/ceyyy427/finathink) · 个人维护 · 中文 README
+⭐ 222 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ceyyy427/finathink) · [官网](https://github.com/ceyyy427/finathink) · 个人维护 · 中文 README
 
 **本机运行的量化投研工作台：点内数据因子复算与纸面回测**
 

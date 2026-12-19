@@ -1,10 +1,10 @@
 # onehumanbeing/esp32-iphone-agent
 
-⭐ 6,259 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
+⭐ 6,283 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
 
-**用 $7 ESP32 板让 AI 模型操作真实 iPhone**
+**用 $7 ESP32 让 AI 操控真 iPhone/Android 的开源 agent**
 
-开源的硬件+应用组合：ESP32-S3 板通过 AirPlay 接收 iPhone 屏幕镜像作为"眼睛"，通过 USB/蓝牙 HID 注入点击滑动作为"双手"，配套 iOS/Android 应用运行 planner+actor 模型闭环执行任务，无需 Mac、Xcode、开发者账号或越狱。视觉模型可内置免费线路、Manina API 或任意 OpenAI 兼容端点；提供 /v1/locate 定位 API、MCP 服务器与 CLI（esp32agent、manina），可被 Claude Code、Cursor 等 coding agent 调用。限制：每步需数秒，热点模式消耗蜂窝数据，需另购开发板。
+以 ESP32-S3 板作眼睛（AirPlay 屏幕镜像接收 H.264）与手（USB/蓝牙 HID 注入点击滑动），iPhone 上的 ESP32 Agent 应用内运行 planner+actor 闭环：指针校准、细点微调、屏幕变化校验、运行录制回放。无需越狱、Mac、Xcode 或开发者账号，支持 iOS 16.4+ 与 Android 6.0+。视觉模型可用内置免费线路、Manina API 或任意 OpenAI 兼容端点；亦提供 Manina CLI、MCP server 及 Locate API（$0.0003/次）。限制：每步需数秒，热点模式消耗蜂窝流量。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- ESP32-S3 板以 AirPlay 取屏 + USB/蓝牙 HID 操控替代电脑串流方案
-- 自研 Manina-4B 视觉定位模型，ScreenSpot-v2 mobile 96.81%，另有 /v1/locate 收费 API
-- MCP 服务器与 npm CLI，可从 Claude Code/Cursor 等驱动真实 iPhone
-- 支持浏览器一键刷写固件与 App Store/Google Play 安装应用
+- ESP32-S3 一键网页烧录，手机独立运行任务（无电脑/越狱）
+- 内置 planner+actor 闭环：指针校准、变化验证、逐步回放
+- 支持 USB 与蓝牙 HID 双模式，可接入任意 OpenAI 兼容视觉模型
+- 提供 MCP server、Manina CLI 与付费 Locate API
 
 ## 适用场景
 
-- 让 AI 代我在真实 iPhone 上完成操作任务
-- 对真机上的 App 做自然语言端到端自动化测试
-- 无需 Mac 与开发者账号即可搭建手机 agent 环境
+- 让 AI 自主完成手机 App 内的任务操作
+- 在无 Mac/开发者账号条件下做 iPhone 自动化
+- 通过 MCP 在 Claude Code/Cursor 中驱动真机测试
+- 用 Midscene 在真 iPhone 上跑自然语言 E2E 测试
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L16:  An AI agent that uses a real iPhone like a person.
-> L103: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + a
-> L118: |**Vision model**|Built-in free line, Manina API, or any OpenAI-compatible vision endpoint.|
+> L18:  An AI agent that uses a real iPhone like a person.
+> L111: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + a
+> L126: |**Vision model**|Built-in free line, Manina API, or any OpenAI-compatible vision endpoint.|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `e765ffecf649` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `308d2acfa00e` · [字段定义](../../DATASET.md)*

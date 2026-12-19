@@ -1,6 +1,6 @@
 # LeeFly-cn/TripStar-Java
 
-⭐ 68 · JavaScript · GPL-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/LeeFly-cn/TripStar-Java) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · GPL-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/LeeFly-cn/TripStar-Java) · 个人维护 · 中文 README
 
 **面向旅行者的多智能体旅行攻略生成系统（Java 后端）**
 

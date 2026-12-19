@@ -1,6 +1,6 @@
 # Lxiny-zy/SparkOffer
 
-⭐ 20 · Python · 推送 2026-08-19 · [GitHub](https://github.com/Lxiny-zy/SparkOffer) · 个人维护 · 中文 README
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Lxiny-zy/SparkOffer) · 个人维护 · 中文 README
 
 **面向技术岗求职者的 AI 面试训练系统：跨会话能力建模闭环**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # kowais915/localbrain
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-07-25 · [GitHub](https://github.com/kowais915/localbrain) · 个人维护
+⭐ 21 · TypeScript · NOASSERTION · 推送 2026-07-25 · [GitHub](https://github.com/kowais915/localbrain) · 个人维护
 
 **一行命令在本地跑起 OpenAI 兼容端点，替应用省掉付费 API**
 

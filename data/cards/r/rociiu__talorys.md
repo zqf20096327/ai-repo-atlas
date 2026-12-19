@@ -1,10 +1,10 @@
 # rociiu/talorys
 
-⭐ 1,505 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
+⭐ 1,505 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
 
-**部署到自己 Cloudflare 账户的个人 AI 助手**
+**部署在用户自有 Cloudflare 账户中的个人 AI 助手**
 
-开源的单用户个人 AI 助手，完全运行在用户自己的 Cloudflare 账户内，无开发者运营的服务器、数据库或账号。功能覆盖流式聊天、可检索编辑的持久记忆、任务/笔记/项目管理、基于 Durable Object 定时提醒与自动化、Webhook 事件接入、可选远程 MCP 服务器与网页搜索。聊天模型使用 Workers AI 的 glm-4.7-flash，按免费额度每日分配，AI 不可用时任务、笔记、提醒等基础功能仍可运行。通过 npx 一条命令引导部署，MIT 许可，无遥测。
+开源个人 AI 助手，完全运行在用户自己的 Cloudflare 账户内：聊天（SSE 流式输出、工具调用审批卡）、持久记忆（可检索编辑）、任务/笔记/项目管理、基于 Durable Object 定时器的提醒与自动化。单用户设计，无注册、无遥测，数据存于单个 SQLite Durable Object。聊天模型用 Workers AI 的 GLM-4.7-flash，适配 Cloudflare 免费套餐的每日配额；AI 不可用时任务、笔记等核心功能仍可运行。Web 搜索、语义召回、远程 MCP 为可选功能，默认关闭。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 一条 npx 命令引导部署到自有 Cloudflare 账户，数据存于自己的 Durable Object
-- 持久记忆可查看/搜索/编辑/删除，可选语义召回（默认关闭）
-- 聊天操作带审批卡片，破坏性或外部动作需用户确认
-- 适配 Cloudflare 免费套餐，每日 AI 配额用尽后其余功能不受影响
+- 一条命令部署到自有 Cloudflare 账户（npx create-talorys@latest）
+- 可检视、可编辑的持久记忆与记忆历史追踪
+- 事件 webhook + Trigger→Conditions→Actions 规则引擎，无需 AI 也能运行
+- 免费套餐友好：每日 AI 配额耗尽后其余功能照常工作
 
 ## 适用场景
 
-- 搭建一个数据完全归自己掌控的个人 AI 助手
-- 用自然语言管理个人任务、笔记与日程提醒
-- 通过 Webhook 接入 GitHub、Home Assistant 等触发自动化
+- 在自有云账户中搭建不依赖第三方服务商的个人 AI 助手
+- 通过聊天管理任务、笔记并设定提醒与例行自动化
+- 接收 GitHub / Home Assistant / iOS 快捷指令的 webhook 触发自动化
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c797b5b90551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e76af4b7d974` · [字段定义](../../DATASET.md)*

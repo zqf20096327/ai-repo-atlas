@@ -1,6 +1,6 @@
 # sgl-project/sgl-kernel-npu
 
-⭐ 218 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sgl-project/sgl-kernel-npu) · 组织维护 · 中文 README
+⭐ 219 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sgl-project/sgl-kernel-npu) · 组织维护 · 中文 README
 
 **为 SGLang 在华为 NPU 上提供推理算子的 kernel 库**
 

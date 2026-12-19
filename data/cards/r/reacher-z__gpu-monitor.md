@@ -1,6 +1,6 @@
 # reacher-z/gpu-monitor
 
-⭐ 21 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/reacher-z/gpu-monitor) · [官网](https://reacher-z.github.io/gpu-monitor/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/reacher-z/gpu-monitor) · [官网](https://reacher-z.github.io/gpu-monitor/) · 个人维护 · 中文 README
 
 **NVIDIA GPU 训练监控告警工具：崩溃/过热/OOM 即时通知**
 

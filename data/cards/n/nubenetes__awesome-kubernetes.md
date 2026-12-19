@@ -1,10 +1,10 @@
 # nubenetes/awesome-kubernetes
 
-⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
+⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**为工程师提供 Kubernetes/云原生/Agentic AI 资源的自动化编目档案**
+**面向工程师的 Kubernetes/云原生/Agentic AI 资源策展档案**
 
-始于 2018 年的云原生资源清单，现为双版本知识引擎：V1 档案收录 18,600+ 链接、162 个分类；V2 门户由 Python 编写的 agentic 流水线（Google Gemini + MCP）自动评分、去重、生成成熟度徽章。维护机制包括 GitHub Actions 定时执行、许可变更监控、社区口碑检查、失效链接救援与多语言字幕视频系列。以 Markdown 文档库与 src/ 源码形式组织，无独立可安装产品。
+始于 2018 年的云原生资源清单，收录 21,867+ 条链接、193 个专题页，按 Kubernetes 生态、开发者生态、公有/私有云等支柱组织。采用 V1（docs/，18,600+ 链接全量档案）与 V2（v2-docs/，AI 评分≥3.5、去重、带成熟度徽章）双版本结构。2026 年起使用 Python 3.11+ 与 Google Gemini、MCP 协议驱动 GitHub Actions 上的自动化策展流程，执行健康检查、许可监控与链接抢救，并配套 YouTube 技术短视频系列。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- V1 档案含 18,600+ 链接、162 个专项分类；V2 门户为 AI 评分精选集
-- Python 3.11+ agentic 引擎基于 Google Gemini 与 MCP 做资源评分与分类
-- 许可变更（如转向 BSL）自动触发惩罚标记与复审
-- AI 生成技术短视频系列，支持 20+ 语言字幕
+- 21,867+ 条链接、193 个专题页的云原生资源档案
+- V1 全量档案与 V2 AI 评分精选门户双版本结构
+- 基于 Python 3.11+ 与 Google Gemini、MCP 的自动化策展引擎（GitHub Actions）
+- 许可合规监控、链接健康检查与资源抢救机制
 
 ## 适用场景
 
-- 查找 Kubernetes 与云原生领域的参考资料
-- 跟踪开源项目许可变更与维护状态
-- 系统了解云原生技术分类与生态分布
+- 查找 Kubernetes 及云原生各领域的参考资料入口
+- 为生产决策检索经 AI 评分与去重的精选资源
+- 了解 Agentic AI 驱动的自动化知识策展流水线
+- 按学习路径观看配套技术短视频系列
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L83: In 2026, Nubenetes moved beyond manual curation to an **Agentic AI Architecture**. This ensures:
-> L200: |**Intelligence**|Google Gemini (Multi-model)|Resource evaluation, scoring, and classification.|
+> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|18,600+ links across 162 specialized ca
+> L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `21ebb2e089c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e16563e16c30` · [字段定义](../../DATASET.md)*

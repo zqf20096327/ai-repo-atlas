@@ -1,6 +1,6 @@
 # zhyd1997/poros
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zhyd1997/poros) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zhyd1997/poros) · 个人维护
 
 **面向 AI agent 的多来源职位搜索引擎，支持 MCP 接入**
 

@@ -1,6 +1,6 @@
 # sebastienrousseau/static-site-generator
 
-⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/sebastienrousseau/static-site-generator) · [官网](https://docs.static-site-generator.com/) · 个人维护
+⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/sebastienrousseau/static-site-generator) · [官网](https://docs.static-site-generator.com/) · 个人维护
 
 **给站点开发者提供内置可访问性校验与本地 LLM 内容管线的 Rust 静态站点生成器**
 

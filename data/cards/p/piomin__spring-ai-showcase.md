@@ -1,6 +1,6 @@
 # piomin/spring-ai-showcase
 
-⭐ 73 · Java · MIT · 推送 2026-12-09 · [GitHub](https://github.com/piomin/spring-ai-showcase) · [官网](https://piotrminkowski.com) · 个人维护
+⭐ 73 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/piomin/spring-ai-showcase) · [官网](https://piotrminkowski.com) · 个人维护
 
 **Spring AI 框架示例应用：演示聊天、RAG、多模态等集成**
 

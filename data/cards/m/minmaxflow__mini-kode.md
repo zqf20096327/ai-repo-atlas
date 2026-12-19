@@ -1,6 +1,6 @@
 # minmaxflow/mini-kode
 
-⭐ 305 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/minmaxflow/mini-kode) · 个人维护 · 中文 README
+⭐ 304 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/minmaxflow/mini-kode) · 个人维护 · 中文 README
 
 **教学用 AI 编码代理 CLI，帮助开发者理解 Coding Agent 架构**
 

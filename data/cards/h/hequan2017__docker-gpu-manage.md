@@ -1,6 +1,6 @@
 # hequan2017/docker-gpu-manage
 
-⭐ 17 · Go · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/hequan2017/docker-gpu-manage) · 个人维护 · 中文 README
+⭐ 18 · Go · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/hequan2017/docker-gpu-manage) · 个人维护 · 中文 README
 
 **企业级 Docker GPU 算力资源管理平台：纳管节点、创建与回收 GPU 容器**
 

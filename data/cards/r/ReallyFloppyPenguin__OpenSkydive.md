@@ -1,6 +1,6 @@
 # ReallyFloppyPenguin/OpenSkydive
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ReallyFloppyPenguin/OpenSkydive) · [官网](https://reallyfloppypenguin.github.io/OpenSkydive/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ReallyFloppyPenguin/OpenSkydive) · [官网](https://reallyfloppypenguin.github.io/OpenSkydive/) · 个人维护
 
 **开源 computer-use 桌面 AI agent：看屏幕替你点击输入**
 

@@ -1,6 +1,6 @@
 # Luciole-Studio/Misaka-Agent
 
-⭐ 261 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Luciole-Studio/Misaka-Agent) · 组织维护 · 中文 README
+⭐ 257 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Luciole-Studio/Misaka-Agent) · 组织维护 · 中文 README
 
 **面向人文社科的多智能体研究系统，产出可溯源的研究文章**
 

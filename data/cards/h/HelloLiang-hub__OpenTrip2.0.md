@@ -1,6 +1,6 @@
 # HelloLiang-hub/OpenTrip2.0
 
-⭐ 3 · JavaScript · GPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/HelloLiang-hub/OpenTrip2.0) · [官网](https://120.26.5.224:7865/intro) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · GPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/HelloLiang-hub/OpenTrip2.0) · [官网](https://120.26.5.224:7865/intro) · 个人维护 · 中文 README
 
 **自托管 AI 旅行助手：核验路线并生成可编辑行程路书**
 

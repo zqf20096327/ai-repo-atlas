@@ -1,6 +1,6 @@
 # Sma1lboy/rove
 
-⭐ 203 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
+⭐ 204 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
 
 **在一个终端工作区并排运行多个编程 agent CLI**
 

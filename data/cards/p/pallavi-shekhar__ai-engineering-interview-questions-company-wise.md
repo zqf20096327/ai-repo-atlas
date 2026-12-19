@@ -1,10 +1,10 @@
 # pallavi-shekhar/ai-engineering-interview-questions-company-wise
 
-⭐ 2,287 · Markdown · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
+⭐ 2,289 · Markdown · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
 
-**面向 AI 工程求职者的 35 家公司分司面试题答案集**
+**35 家 AI 公司面试真题库：按公司组织附答案链接**
 
-由 Outcome School 维护的 AI 工程面试题库：汇总 35 家公司公开报道的真实面试题，先列出跨公司高频通用题（每题标注被问及的公司），再按公司分节列出各公司覆盖的岗位、公开报道的面试流程与按主题分组的题目。内容覆盖 LLM 内部机制、推理与服务、GPU 性能、RAG 与检索、Agent 与工具调用等主题，已有答案的题目附带外部答案链接，仓库声明会持续更新。仅提供文本内容，不含可运行代码。
+由 Outcome School 维护的 AI 工程面试题清单：从公开面经汇编 35 家公司（OpenAI、Anthropic、Meta、NVIDIA 等）的真题，先按跨公司高频问题（LLM 内部机制、推理与服务、RAG、Agent 与工具调用）汇总，再按公司分节列出面试流程与分主题问题，有答案的以链接形式给出。面向 AI 工程师、LLM 工程师、MLOps 等职位的求职者。README 声明会持续更新，纯文档形式，无安装与运行步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 35 家公司分节组织的公开面试题，标注每题被问及的公司
-- 跨公司高频题单独汇总，避免重复
-- 主题覆盖注意力机制/KV Cache/推理优化/RAG/Agent
-- 部分题目附带外部答案链接
+- 35 家公司的面试题按公司分节组织
+- 跨公司高频问题汇总并标注提问公司
+- 部分题目附外部答案链接
+- 覆盖 LLM 内部、推理服务、RAG、Agent 等主题
 
 ## 适用场景
 
-- 准备 AI 工程师、LLM 工程师等岗位的面试
-- 了解目标公司面试流程与考察重点
-- 按主题自查 LLM 推理与 RAG 知识盲区
+- 准备 AI 工程师岗位的面试
+- 按目标公司查阅其常问题目与面试流程
+- 查漏补缺学习 LLM 推理与 RAG 知识点
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: > Real interview questions asked in AI Engineering interviews at 35 companies, organized company by company, with an
-> L44: ## How to use this
-> L55: ### LLM Internals and Architecture
+> L46: - Questions are compiled from publicly reported interview experiences. Nothing here is confidential. Interview loop
+> L51: ## Common Questions Asked Across Companies
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8817df91839f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `26a22f2a2f3d` · [字段定义](../../DATASET.md)*

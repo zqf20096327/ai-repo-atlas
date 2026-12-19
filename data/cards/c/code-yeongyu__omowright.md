@@ -1,6 +1,6 @@
 # code-yeongyu/omowright
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/code-yeongyu/omowright) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/code-yeongyu/omowright) · 个人维护
 
 **给 AI agent 用的 Playwright 形态浏览器自动化库**
 

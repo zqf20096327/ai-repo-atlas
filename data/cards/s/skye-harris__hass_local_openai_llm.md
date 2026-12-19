@@ -1,6 +1,6 @@
 # skye-harris/hass_local_openai_llm
 
-⭐ 328 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/skye-harris/hass_local_openai_llm) · 个人维护
+⭐ 329 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/skye-harris/hass_local_openai_llm) · 个人维护
 
 **让 Home Assistant 接入本地 OpenAI 兼容 LLM 服务的集成**
 

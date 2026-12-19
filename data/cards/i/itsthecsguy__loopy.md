@@ -1,6 +1,6 @@
 # itsthecsguy/loopy
 
-⭐ 41 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
+⭐ 42 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
 **Rust 编写的自托管 LLM 推理引擎，支持 CUDA 与 Metal**
 

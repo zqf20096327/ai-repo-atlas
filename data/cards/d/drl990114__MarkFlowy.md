@@ -1,10 +1,10 @@
 # drl990114/MarkFlowy
 
-⭐ 2,475 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/drl990114/MarkFlowy) · [官网](https://www.markflowy.cc) · 个人维护 · 中文 README
+⭐ 2,476 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/drl990114/MarkFlowy) · [官网](https://www.markflowy.cc) · 个人维护 · 中文 README
 
-**本地优先的 Markdown/文本编辑器，可选接入 AI 辅助写作**
+**本地优先的跨平台 Markdown/文本编辑器，内置可选 AI 功能**
 
-基于 Tauri（Rust + Web 前端）构建的跨平台 Markdown 编辑器，支持所见即所得、源码与阅读三种模式，覆盖表格、任务列表、代码、数学公式、Mermaid 图与代码片段；提供工作区文件树、标签与分栏、书签与大纲、本地历史与草稿恢复、主题定制与多语言界面。AI 为可选功能：通过用户配置的 OpenAI 兼容服务、DeepSeek、Google 或 Ollama 提供聊天、摘要、翻译与 Copilot；本地编辑无需账号或 AI 服务商即可使用。三平台提供安装包，另有 Web App Beta。
+基于 Tauri 与 Rust 的桌面 Markdown 与通用文本编辑器，支持 Windows/macOS/Linux。核心覆盖可视化编辑、源码模式与阅读模式切换，表格、任务列表、数学、Mermaid、代码片段，工作区文件树、标签页与分屏、本地历史与草稿恢复、主题与快捷键自定义，可导出 HTML/图片/PDF 并借 Pandoc 导出 DOCX 等。AI 为可选功能：用户自行配置 OpenAI 兼容服务、DeepSeek、Google 或本地 Ollama 端点，提供聊天、摘要、翻译与 Copilot。另提供 VS Code 扩展与 CLI。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 所见即所得/Markdown 源码/阅读三种编辑模式，支持 Mermaid、数学公式与代码片段
-- 本地优先：无需账号或 AI 服务商即可完成本地编辑
-- 可选接入 OpenAI 兼容服务、DeepSeek、Google、Ollama，聊天与 Copilot 分开配置模型
-- 本地历史对比、草稿恢复、工作区搜索与 Quick Open
+- 可视化/源码/阅读三种模式编辑，支持表格、数学、Mermaid 与代码片段
+- 本地优先：直接读写用户自己的文件夹，含本地历史与草稿恢复
+- AI 可选配置：OpenAI 兼容服务、DeepSeek、Google、本地 Ollama，聊天与 Copilot 独立模型设置
+- 提供 VS Code 扩展与 CLI 导出自动化，Windows/macOS/Linux 三平台安装包
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux 上写和管理个人 Markdown 笔记与文档
-- 需要导出 HTML/PDF/DOCX 等格式发布内容
-- 配置本地 Ollama 模型后离线使用 AI 聊天与辅助功能
+- 在本地文件夹中管理和编写 Markdown 笔记与文档
+- 导出或打印文档为 HTML/PDF/DOCX 等格式
+- 在 VS Code 中以可视化编辑器直接修改 README
+- 通过本地 Ollama 离线使用 AI 摘要与翻译
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L25: MarkFlowy is a local-first Markdown editor for **macOS, Windows, and Linux**. Write visually or in source, organize
-> L38: - **Use AI on your terms.** Chat, summarize, translate, or enable Copilot with your configured provider: OpenAI-com
+> L25: MarkFlowy is a local-first Markdown editor. Write in your own folders on **macOS, Windows, or Linux**, or edit your
+> L40: - **Use AI on your terms.** Chat, summarize, translate, or enable Copilot with your configured provider: OpenAI-com
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `a1fa4a601440` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c02d511c2cc` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jackwener/bilibili-cli
 
-⭐ 1,205 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jackwener/bilibili-cli) · 个人维护 · 中文 README
+⭐ 1,207 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jackwener/bilibili-cli) · 个人维护 · 中文 README
 
 **终端里的 Bilibili CLI：供人类与 AI agent 浏览、检索、交互 B 站内容**
 

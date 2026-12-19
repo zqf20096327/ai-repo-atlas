@@ -1,6 +1,6 @@
 # semos-labs/attyx
 
-⭐ 246 · Zig · MIT · 推送 2026-12-05 · [GitHub](https://github.com/semos-labs/attyx) · [官网](https://attyx.sh) · 个人维护
+⭐ 246 · Zig · MIT · 推送 2026-12-19 · [GitHub](https://github.com/semos-labs/attyx) · [官网](https://attyx.sh) · 个人维护
 
 **面向 agent 工作流的 GPU 加速终端，可追踪与驱动 AI agent**
 

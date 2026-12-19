@@ -1,6 +1,6 @@
 # tencentmusic/jugg
 
-⭐ 614 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
+⭐ 614 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
 
 **Android 秒级增量编译与热部署插件，供 IDE 与 AI agent 调用**
 

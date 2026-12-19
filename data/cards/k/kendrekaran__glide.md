@@ -1,6 +1,6 @@
 # kendrekaran/glide
 
-⭐ 145 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kendrekaran/glide) · 个人维护
+⭐ 164 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kendrekaran/glide) · 个人维护
 
 **语音/文字驱动的 macOS 实时电脑操作菜单栏应用**
 

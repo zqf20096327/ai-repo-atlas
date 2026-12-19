@@ -1,6 +1,6 @@
 # alpertarhan/pi-smart-compact
 
-⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
 
 **给 Pi Coding Agent 提供跨压缩轮次的状态化上下文压缩扩展**
 

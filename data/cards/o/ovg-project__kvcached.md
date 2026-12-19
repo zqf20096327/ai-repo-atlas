@@ -1,10 +1,10 @@
 # ovg-project/kvcached
 
-⭐ 2,028 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
+⭐ 2,001 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
 
-**让多个 LLM 在共享 GPU 上弹性分配 KV cache 的库**
+**共享 GPU 上 LLM 服务的弹性虚拟化 KV cache 库**
 
-面向 LLM 推理/训练场景的 KV cache 库，把操作系统式虚拟内存抽象引入 GPU 显存管理：KV cache 先保留虚拟地址，使用时再映射物理显存，实现按需分配与动态回收。作为插件接入现有 SGLang/vLLM 环境，提供 CLI 与生产控制 API 做内存限额、前端路由与空闲休眠，支持前缀缓存与流水线并行，覆盖 NVIDIA 与 AMD ROCm。安装方式含 PyPI、源码与引擎镜像 Docker。
+面向 LLM serving/training 场景的 KV cache 库，将操作系统式虚拟内存抽象引入 LLM 系统：逻辑 KV 与物理显存解耦，先保留虚拟地址、按需回填物理显存，实现弹性分配与多模型共享 GPU。以插件形式接入 SGLang 与 vLLM，无需修改引擎，支持前缀缓存、内存限额控制、路由与休眠、CPU KV offloading 及 AMD ROCm。提供 kvctl CLI 与生产控制 API、Prometheus 指标。依赖 Python 3.10-3.14 与 PyTorch ≥2.10。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- KV cache 虚拟化：逻辑地址与物理显存解耦，按需分配回收
-- 以插件形式接入 SGLang 与 vLLM，无需改引擎
-- 内存限额 CLI 与 revisioned 生产控制 API、路由与休眠模式
-- 支持 AMD ROCm 与 NVIDIA，自动前缀缓存（APC/RadixCache）
+- 虚拟内存抽象实现 KV cache 按需分配与回收
+- 以插件接入 SGLang/vLLM，引擎无需修改
+- kvctl CLI 与版本化 API 做内存预算与水位回收控制
+- 支持 NVIDIA/AMD(ROCm) GPU 与 CPU KV offloading
 
 ## 适用场景
 
-- 在同一块 GPU 上并发部署多个 LLM 而不做静态显存划分
-- 间歇性负载下降低 TTFT 并减少 GPU 采购量
-- 检索/推理/摘要等多模型流水线在小显存机器上部署
-- 推理服务与训练/微调任务共存于同一 GPU
+- 多个 LLM 弹性共享一张 GPU 并发部署
+- Serverless 场景下模型按需拉起与释放
+- 推理与训练/微调等 GPU 负载混部
+- 复合 AI 系统在有限显存上流水线部署多模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L18: kvcached (KV cache daemon) is a KV cache library for LLM serving/training on **shared GPUs**. By bringing OS-style 
 > L29: - **Support mainstream serving engines**: integrate with SGLang and vLLM.
-> L99: kvcached can be installed as a plugin with existing SGLang or vLLM environment.
+> L101: kvcached can be installed as a plugin with existing SGLang or vLLM environment.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `f47b2be883c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9d3dc3a0c345` · [字段定义](../../DATASET.md)*

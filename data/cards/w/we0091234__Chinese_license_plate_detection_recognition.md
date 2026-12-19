@@ -1,6 +1,6 @@
 # we0091234/Chinese_license_plate_detection_recognition
 
-⭐ 1,899 · Python · GPL-3.0 · 推送 2026-06-05 · [GitHub](https://github.com/we0091234/Chinese_license_plate_detection_recognition) · 个人维护 · 中文 README
+⭐ 1,900 · Python · GPL-3.0 · 推送 2026-06-05 · [GitHub](https://github.com/we0091234/Chinese_license_plate_detection_recognition) · 个人维护 · 中文 README
 
 **基于 YOLOv5 的中文车牌检测与识别工具，支持 12 种车牌**
 

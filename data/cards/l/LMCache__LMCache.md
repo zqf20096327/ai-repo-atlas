@@ -1,6 +1,6 @@
 # LMCache/LMCache
 
-⭐ 12,658 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/LMCache/LMCache) · [官网](https://lmcache.ai/) · 组织维护
+⭐ 12,665 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/LMCache/LMCache) · [官网](https://lmcache.ai/) · 组织维护
 
 **为 LLM 推理提供 KV 缓存管理层，降低 TTFT 并提升吞吐**
 

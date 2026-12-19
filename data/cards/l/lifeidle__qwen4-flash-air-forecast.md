@@ -1,6 +1,6 @@
 # lifeidle/qwen4-flash-air-forecast
 
-⭐ 45 · Python · 推送 2026-12-12 · [GitHub](https://github.com/lifeidle/qwen4-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-flash-air-forecast/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **追踪 Qwen4 Flash 发布线索与本地部署实测的观测账本**
 

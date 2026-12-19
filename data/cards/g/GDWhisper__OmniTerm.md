@@ -1,6 +1,6 @@
 # GDWhisper/OmniTerm
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/GDWhisper/OmniTerm) · [官网](https://github.com/GDWhisper/OmniTerm) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/GDWhisper/OmniTerm) · [官网](https://github.com/GDWhisper/OmniTerm) · 个人维护 · 中文 README
 
 **多 AI 编码智能体的统一 Web 监控与操作界面**
 

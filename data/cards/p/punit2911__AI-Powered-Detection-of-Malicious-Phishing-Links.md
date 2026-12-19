@@ -1,6 +1,6 @@
 # punit2911/AI-Powered-Detection-of-Malicious-Phishing-Links
 
-⭐ 76 · Jupyter Notebook · MIT · 推送 2026-11-17 · [GitHub](https://github.com/punit2911/AI-Powered-Detection-of-Malicious-Phishing-Links) · [官网](https://phishprobeai.streamlit.app/) · 个人维护
+⭐ 77 · Jupyter Notebook · MIT · 推送 2026-11-17 · [GitHub](https://github.com/punit2911/AI-Powered-Detection-of-Malicious-Phishing-Links) · [官网](https://phishprobeai.streamlit.app/) · 个人维护
 
 **面向安全研究者的钓鱼 URL 机器学习检测原型与演示**
 

@@ -1,6 +1,6 @@
 # PunGrumpy/logixlysia
 
-⭐ 278 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
+⭐ 278 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
 
 **ElysiaJS 框架的日志插件，含 AI 调用用量与成本记录**
 

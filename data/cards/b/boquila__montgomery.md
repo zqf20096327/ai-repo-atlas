@@ -1,6 +1,6 @@
 # boquila/montgomery
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 组织维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 组织维护
 
 **Rust 计算机视觉推理与训练栈，CPU/GPU 运行**
 

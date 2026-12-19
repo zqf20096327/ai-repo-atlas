@@ -1,6 +1,6 @@
 # LEv145/images-grid-comfy-plugin
 
-⭐ 209 · Python · 推送 2026-09-17 · [GitHub](https://github.com/LEv145/images-grid-comfy-plugin) · [官网](https://civitai.com/models/31126) · 个人维护
+⭐ 208 · Python · 推送 2026-09-17 · [GitHub](https://github.com/LEv145/images-grid-comfy-plugin) · [官网](https://civitai.com/models/31126) · 个人维护
 
 **ComfyUI 的图像网格/X/Y Plot 对比节点插件**
 

@@ -1,6 +1,6 @@
 # Lebbitheplow/open-game-master
 
-⭐ 157 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Lebbitheplow/open-game-master) · [官网](https://opengamemaster.com) · 个人维护
+⭐ 168 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Lebbitheplow/open-game-master) · [官网](https://opengamemaster.com) · 个人维护
 
 **本地运行的 AI 主持 5e 战役的多人跑团服务器与应用**
 

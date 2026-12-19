@@ -1,6 +1,6 @@
 # xin-yi33/RxyCode
 
-⭐ 11 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/xin-yi33/RxyCode) · [官网](https://github.com/xin-yi33/RxyCode/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/xin-yi33/RxyCode) · [官网](https://github.com/xin-yi33/RxyCode/releases/latest) · 个人维护 · 中文 README
 
 **本地优先的编码 Agent CLI，规划/执行/自检不只写代码**
 

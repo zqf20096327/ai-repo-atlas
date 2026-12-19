@@ -1,6 +1,6 @@
 # HenWorks/HenWorks-Agent-PC-Companion
 
-⭐ 159 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/HenWorks/HenWorks-Agent-PC-Companion) · 个人维护 · 中文 README
+⭐ 160 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/HenWorks/HenWorks-Agent-PC-Companion) · 个人维护 · 中文 README
 
 **手机 Hermes Agent 的 PC 端伴侣：本地网络执行任务与对话同步**
 

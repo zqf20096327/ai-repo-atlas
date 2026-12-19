@@ -1,6 +1,6 @@
 # graphersal/graphersal
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/graphersal/graphersal) · [官网](https://graphersal.dev) · 个人维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/graphersal/graphersal) · [官网](https://graphersal.dev) · 个人维护
 
 **Rust 内存图数据库：供应用、AI agent 与 GraphRAG 场景查询图数据**
 

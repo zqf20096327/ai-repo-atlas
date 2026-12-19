@@ -1,10 +1,10 @@
 # Enderfga/claw-orchestrator
 
-⭐ 672 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护
+⭐ 672 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护
 
-**为开发者统一编排多个编码代理 CLI 的运行时**
+**统一运行时调度 Claude Code、Codex 等编码代理 CLI**
 
-Claw Orchestrator 将 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A 代理作为持久会话收拢到单一 API 之下，支持跨引擎委派、计划/执行分离、用量限额时切换引擎、多代理 swarm 与论坛消息。完成判定由运行时执行的验收契约（命令、HTTP 探针、diff 策略）给出，代理自身不可改写；每轮记录模型、token、成本与 CLI 版本，支持 maxBudgetUsd 预算上限。提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK。
+以 Node 服务形式将多个编码代理 CLI（Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode、ACP/A2A 代理）作为持久会话收拢到一套 API 之后：支持跨引擎委派、多引擎 fan-out、会话在用量上限时切换引擎、每轮记录模型/令牌/成本账本，以及由运行时执行、代理无法改写的验收契约检查。通过 npm 安装，提供 CLI、仪表盘、MCP server、ACP agent、OpenAI 兼容端点与 TypeScript SDK 等接入方式。要求 Node 22+ 且至少装好并登录一个引擎 CLI。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Claw Orchestrator 将 Claude Code、Codex、Antigravity、Grok Build、Cursor、
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨引擎 fan-out、delegation 与 session handoff（用量限额时延续会话）
-- 运行时执行的验收契约，判定 verified/refuted/unverified
-- 跨引擎每轮账本与 maxBudgetUsd 预算强制
-- 提供 CLI、MCP、ACP、A2A、OpenAI 兼容端点与 TypeScript SDK 六种接入方式
+- 多引擎统一为一套 CLI 旗标与会话 API，支持跨引擎委派与接力
+- 验收契约由运行时执行，运行结果标记 verified/refuted/unverified
+- 每轮账本记录模型、令牌、成本与引擎 CLI 版本，并有 maxBudgetUsd 开销上限
+- 以 MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK 多方式接入
 
 ## 适用场景
 
-- 在多个编码代理 CLI 之间统一调度任务并跨引擎委派
-- 对代理产出的改动执行不可篡改的验收检查
-- 跨引擎追踪每轮模型、token 与成本并设置预算上限
-- 在编辑器（Zed/JetBrains/Neovim 等）中通过 ACP 切换引擎
+- 让不同厂商的编码代理在同一任务里协作分工
+- 一个模型规划、另一个引擎执行的长时自动化开发流程
+- 为代理运行的改动设置其自身无法改写的验收检查
+- 在某个引擎达到用量上限时自动切换到下一引擎继续会话
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Claw Orchestrator 将 Claude Code、Codex、Antigravity、Grok Build、Cursor、
 
 ## 证据(README 行号)
 
+> L5:  A Unified Runtime for Coding Agent CLIs
 > L18: **Claw Orchestrator** runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode, any
-> L75: - 🔌 **Fits your tools**: a CLI, an MCP server, an ACP agent for editors, an A2A agent, an OpenAI-compatible endpoin
-> L85: Requires Node 22+ and at least one engine CLI installed and logged in (`claude`, `codex`, `agy`, `grok` or `opencod
+> L22: engine when one hits its usage limit. Everything runs headless, from one command to the end. A run counts as done
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5350af64da4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0bc3c69f234a` · [字段定义](../../DATASET.md)*

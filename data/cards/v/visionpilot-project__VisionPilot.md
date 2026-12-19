@@ -1,6 +1,6 @@
 # visionpilot-project/VisionPilot
 
-⭐ 48 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 个人维护
 
 **面向自动驾驶研究者的 BeamNG 仿真感知与控制平台**
 

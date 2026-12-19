@@ -1,10 +1,10 @@
 # EthicalML/awesome-artificial-intelligence-regulation
 
-⭐ 1,484 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) · 组织维护
+⭐ 1,484 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) · 组织维护
 
-**AI 治理资源编目清单：按地区汇总法规、原则与伦理框架**
+**为从业者梳理全球 AI 准则、标准与法规的资源清单**
 
-该仓库为 Awesome 类清单，目标是梳理全球人工智能相关的指南、原则、伦理准则、标准与法规资源。内容按经济体组织国家/地区法规条目（非盟、中国、欧盟、印度、美国等），并收录高层框架与原则、行业标准倡议、交互式实用工具、在线课程、流程与检查表、研究与行业通讯等分类。每条为链接加简要说明，面向需要导航 AI 治理与伦理资源的从业者。仓库本身不包含代码或可安装组件，也未声明对特定模型、框架或运行时的适配。
+以 Awesome 清单形式收录全球 AI 治理相关资源：按经济区域组织国家法规（非洲联盟、欧盟、中国、美国等 20 余个地区），另设高层框架与原则、行业标准、实用工具、在线课程、流程清单与研究简报等板块。条目附简要说明与外链，如 EU AI Act 条文映射、中国生成式 AI 管理办法、加拿大 AIDA 等。面向需要理解 AI 合规与伦理要求的从业者，帮助其在大量已发布的原则与法规文档中定位资料。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 按经济体/国家组织 AI 法规与政策条目（非盟、中国、欧盟、印度、美国等）
-- 收录高层框架与原则、行业标准倡议、实用工具、课程、检查表等分类
-- 每条目附来源链接与内容简介
-- 由 Institute for Ethical AI 相关团队维护的 Awesome 清单
+- 按经济区域组织 20 余个国家/地区的 AI 法规与政策条目
+- 板块覆盖框架原则、行业标准、实用工具、课程与流程清单
+- 条目附说明与链接，如 EU AI Act 条文映射与罚则计算器、中国生成式 AI 管理办法
 
 ## 适用场景
 
-- 查找某国家/地区的 AI 法规与政策文件
-- 为合规或伦理评审收集框架、标准与检查表资源
-- 跟踪 AI 治理领域的课程与行业动态来源
+- 了解某国家或地区已发布的 AI 法规与政策文件
+- 为合规工作查找 EU AI Act 分类、义务映射等工具
+- 检索 AI 伦理框架与流程清单以建立内部规范
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L8:  Awesome AI Regulation, Principles & Guidelines
 > L18: This repository aims to simplify this by mapping the ecosystem of guidelines, principles, codes of ethics, standard
-> L37: |🔍 High Level Frameworks & Principles|📜 Industry standards initiatives|🔨 Interactive & Practical Tools|
+> L44: # Regulation and Policy
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1c0a4f3617f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dbfecb98b192` · [字段定义](../../DATASET.md)*

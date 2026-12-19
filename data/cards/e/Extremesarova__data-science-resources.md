@@ -1,6 +1,6 @@
 # Extremesarova/data-science-resources
 
-⭐ 171 · 推送 2026-11-22 · [GitHub](https://github.com/Extremesarova/data-science-resources) · [官网](https://t.me/data_science_weekly) · 个人维护
+⭐ 171 · 推送 2026-12-19 · [GitHub](https://github.com/Extremesarova/data-science-resources) · [官网](https://t.me/data_science_weekly) · 个人维护
 
 **数据科学面试准备与学习资源清单**
 

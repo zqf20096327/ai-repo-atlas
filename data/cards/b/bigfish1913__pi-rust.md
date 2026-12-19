@@ -1,10 +1,10 @@
 # bigfish1913/pi-rust
 
-⭐ 426 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
+⭐ 427 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**给开发者的 Rust 编码 agent 运行时与终端 CLI**
+**Rust 编写、面向开发者的 coding-agent 运行时与终端 CLI**
 
-以 Rust 编写的 library-first 编码 agent 运行时，含 11 个可组合 crate：provider 适配层、可崩溃恢复的持久化 agent 循环、可复用 runtime、终端 UI 与稳定插件 ABI，同一实现可作为内嵌 SDK 或可执行 CLI 使用。会话以 JSONL 持久化并在崩溃后从最后提交帧恢复；支持 OpenAI 兼容与 Anthropic 兼容网关的自定义模型配置、兼容性 flag、请求/流式超时与诊断环境变量。安装途径覆盖预编译脚本、npm、crates.io、brew/scoop 与源码构建。项目起自对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重实现。
+用 Rust 实现的 coding-agent 运行时与终端 Agent，始于对 Pi TypeScript SDK 的重实现。由 11 个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的 agent 循环、运行时、终端 UI 与插件 ABI，同一实现可作为嵌入式 SDK、CLI 命令或全局加载的插件。会话以 JSONL 持久化，崩溃后从最后提交帧恢复；通过 models.json 配置 OpenAI 兼容网关，内置 faux 离线 provider 供无密钥测试。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 11 个可组合 crate，共享插件 ABI，可嵌入 SDK 或 CLI 运行
-- JSONL 持久会话，崩溃后从最后提交帧恢复
-- 支持 OpenAI/Anthropic 兼容网关与 per-model 兼容 flag
-- 提供离线 faux provider，示例与测试无需 API key
+- 11 个可组合 crate，同一实现可作 SDK、CLI 或插件
+- JSONL 会话持久化，崩溃后从最后提交帧恢复
+- models.json 配置 OpenAI/Anthropic 兼容网关与 compat 标志
+- faux 离线 provider 支持无密钥无网络的确定性测试
 
 ## 适用场景
 
-- 在终端里对项目代码进行 agent 式读写与提问
-- 在自己的 Rust 进程内嵌 agent 循环开发应用
-- 编写扩展工具/插件供所有 rpi 会话使用
-- 通过自定义网关接入 OpenAI 兼容模型服务
+- 在终端用编码 agent 读取项目、修改代码并运行测试
+- 在自己的 Rust 进程内嵌入 agent 循环
+- 通过插件 SDK 为所有会话扩展工具与 provider
+- 接入自定义 OpenAI 兼容网关使用自有模型
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
-> L18: agent built on top of it. Eleven composable crates span provider adapters, a
 > L20: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
+> L283: Build an agent against a deterministic in-process provider — no API key, no
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6ab9c1f5b7a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e57ee02e87a7` · [字段定义](../../DATASET.md)*

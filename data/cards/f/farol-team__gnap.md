@@ -1,6 +1,6 @@
 # farol-team/gnap
 
-⭐ 87 · MIT · 推送 2026-03-17 · [GitHub](https://github.com/farol-team/gnap) · 组织维护
+⭐ 89 · MIT · 推送 2026-03-17 · [GitHub](https://github.com/farol-team/gnap) · 组织维护
 
 **基于 git 仓库的 AI agent 协作协议：四个 JSON 文件协调多 agent 团队**
 

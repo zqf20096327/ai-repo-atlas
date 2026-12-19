@@ -1,6 +1,6 @@
 # nuxt-modules/mcp-toolkit
 
-⭐ 187 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nuxt-modules/mcp-toolkit) · [官网](https://mcp-toolkit.nuxt.dev) · 组织维护
+⭐ 187 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nuxt-modules/mcp-toolkit) · [官网](https://mcp-toolkit.nuxt.dev) · 组织维护
 
 **在 Nuxt 应用内零配置构建 MCP 服务器的模块**
 

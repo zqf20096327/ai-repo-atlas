@@ -1,6 +1,6 @@
 # Hash-7777/HashGentic-CLI
 
-⭐ 9 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Hash-7777/HashGentic-CLI) · [官网](https://hashcortx.com) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Hash-7777/HashGentic-CLI) · [官网](https://hashcortx.com) · 个人维护
 
 **终端里的 Rust 编码 agent：本地优先，改代码前先询问**
 

@@ -1,6 +1,6 @@
 # ChetanXpro/nodejs-whisper
 
-⭐ 213 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ChetanXpro/nodejs-whisper) · [官网](https://npmjs.com/nodejs-whisper) · 个人维护
+⭐ 214 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ChetanXpro/nodejs-whisper) · [官网](https://npmjs.com/nodejs-whisper) · 个人维护
 
 **Node.js 开发者的 Whisper 语音转录绑定库**
 

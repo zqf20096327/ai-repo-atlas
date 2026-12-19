@@ -1,6 +1,6 @@
 # DO0OG/Ari-VoiceCommand
 
-⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DO0OG/Ari-VoiceCommand) · [官网](https://ari-voice-command.vercel.app) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DO0OG/Ari-VoiceCommand) · [官网](https://ari-voice-command.vercel.app) · 个人维护 · 中文 README
 
 **Windows 语音助手与桌面自动化 agent，支持本地 LLM**
 

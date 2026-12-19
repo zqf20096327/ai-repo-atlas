@@ -1,6 +1,6 @@
 # feedbackland/feedbackland
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feedbackland/feedbackland) · [官网](https://feedbackland.com) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/feedbackland/feedbackland) · [官网](https://feedbackland.com) · 组织维护
 
 **开源用户反馈平台：可嵌入组件+反馈看板+AI 洞察**
 

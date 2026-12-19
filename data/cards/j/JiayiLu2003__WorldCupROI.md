@@ -1,6 +1,6 @@
 # JiayiLu2003/WorldCupROI
 
-⭐ 118 · Python · 推送 2026-10-09 · [GitHub](https://github.com/JiayiLu2003/WorldCupROI) · [官网](https://github.com/2417467487-hub/WorldCupROI) · 个人维护
+⭐ 115 · Python · 推送 2026-10-09 · [GitHub](https://github.com/JiayiLu2003/WorldCupROI) · [官网](https://github.com/2417467487-hub/WorldCupROI) · 个人维护
 
 **世界杯赞助 ROI 决策平台：比赛数据+文本信号预测与风险分析**
 

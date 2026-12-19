@@ -1,6 +1,6 @@
 # yuzen9622/mm2t
 
-⭐ 26 · Swift · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/yuzen9622/mm2t) · [官网](https://mm2t.yuzen.dev/en) · 个人维护 · 中文 README
+⭐ 26 · Swift · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yuzen9622/mm2t) · [官网](https://mm2t.yuzen.dev/en) · 个人维护 · 中文 README
 
 **macOS 菜单栏会议录制与转写总结工具**
 

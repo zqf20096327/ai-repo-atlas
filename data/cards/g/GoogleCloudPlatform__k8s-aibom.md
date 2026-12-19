@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/k8s-aibom
 
-⭐ 77 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
+⭐ 77 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
 
 **给 Kubernetes 集群内 AI 工作负载生成 ML-BOM 清单的控制器**
 

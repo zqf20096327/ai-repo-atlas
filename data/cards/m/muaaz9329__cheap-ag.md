@@ -1,10 +1,10 @@
 # muaaz9329/cheap-ag
 
-⭐ 353 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/muaaz9329/cheap-ag) · [官网](https://cheapag.com) · 个人维护
+⭐ 355 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/muaaz9329/cheap-ag) · [官网](https://cheapag.com) · 个人维护
 
-**为 Claude Code/Codex 接入低价模型的编码委托服务器**
+**让 Claude Code/Codex 把写码任务交给廉价模型执行的插件**
 
-以 npm 包与 MCP 服务器/插件形式安装到 Claude Code 或 Codex：将代码改写任务委托给低价模型，前端模型负责规划决策，低价模型在项目副本中先写失败测试再修复代码，Cheap Agent 自行运行测试、仅让通过检查的工作落地。支持 7 个提供方与任意 OpenAI 兼容端点（含本地 Ollama/llama.cpp/vLLM），提供 provider 切换、模型选择、命令允许列表、任务留存清理等配置。要求 Node.js 20+ 与 Claude Code 或 Codex。
+以 MCP 服务器/hooks 形式接入 Claude Code 与 Codex 的一次登录工具：前沿模型负责规划与决策，低成本模型在项目副本中执行具体写码，改动需通过测试后才交付。支持 OpenRouter、DeepSeek、Ollama 等多 provider 切换，可配置接管策略、命令白名单、回合上限与清理周期；每个项目需 /cheapag:allow 同意后才发送代码。运行需 Claude Code 或 Codex 与 Node.js 20+，Windows 需 Git Bash，macOS/Linux/Windows 可运行。作者自述在 SWE-bench Verified 上对比了 token 消耗，并给出最难题解出率略低的说明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 低价模型在项目副本工作，测试通过后才落地（先失败测试后修复）
-- 支持 OpenRouter、DeepSeek、Ollama 等多提供方与任意 OpenAI 兼容端点
-- git worktree 支持与 /cheapag:provider、/cheapag:model 等命令
-- README 附 SWE-bench Verified 对照数据（含未解决 case 披露）
+- 前沿模型规划、廉价模型执行的双层分工，改动须测试通过
+- 7 个 provider 一键登录与 /cheapag:provider 切换
+- Ollama 本机端点支持零外发、零密钥的本地运行
+- cheapag.json 可配置接管模式、命令白名单与回合上限
 
 ## 适用场景
 
-- 在订阅计划内用低价模型承接日常编码任务以延长额度
-- 让 Claude Code/Codex 保留规划角色、减少前端模型 token 消耗
-- 用本地 Ollama 或自建 OpenAI 兼容端点执行编码任务
+- 用 $20 的 Claude 订阅完成更多编码任务、减少 Opus token 消耗
+- 在无 API key 的本地模型上运行编码 agent
+- 多 provider 间按成本切换廉价模型执行任务
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L6:  For Claude Code and Codex
 > L25: Works in Claude Code and Codex. One login covers both.
-> L82: - Claude Code or Codex
-> L165: **Cheap Agent fixes the org chart.** Your frontier model plans and decides. A model that costs half a cent per tas
+> L95: |#|Provider|Get a key|Good to know|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e4824512049c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a798b074ed73` · [字段定义](../../DATASET.md)*

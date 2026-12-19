@@ -1,6 +1,6 @@
 # Gorilla-Lab-SCUT/PaDT
 
-⭐ 167 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/Gorilla-Lab-SCUT/PaDT) · [官网](https://arxiv.org/abs/2510.01954) · 组织维护 · 中文 README
+⭐ 166 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/Gorilla-Lab-SCUT/PaDT) · [官网](https://arxiv.org/abs/2510.01954) · 组织维护 · 中文 README
 
 **MLLM 统一视觉任务范式：视觉 patch 作为可解码 token 输出定位与分割**
 

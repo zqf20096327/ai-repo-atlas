@@ -1,6 +1,6 @@
 # eyan-ai/hermes-agent-vs-code
 
-⭐ 11 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/eyan-ai/hermes-agent-vs-code) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/eyan-ai/hermes-agent-vs-code) · 个人维护
 
 **在 VS Code 侧边栏接入 Hermes Agent 的社区扩展**
 

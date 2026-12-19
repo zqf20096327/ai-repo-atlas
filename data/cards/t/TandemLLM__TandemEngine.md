@@ -1,6 +1,6 @@
 # TandemLLM/TandemEngine
 
-⭐ 104 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
+⭐ 104 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
 **面向 DGX Spark 的本地推理引擎，以自草稿自校验加速 token 生成**
 

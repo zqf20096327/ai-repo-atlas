@@ -1,6 +1,6 @@
 # ArgusLabs-ai/ARGUS
 
-⭐ 39 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
+⭐ 39 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
 
 **LangGraph agent 流水线的静默失败捕获与回放调试工具**
 

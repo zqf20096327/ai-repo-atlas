@@ -1,6 +1,6 @@
 # getalden/alden
 
-⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/getalden/alden) · [官网](https://getalden.dev) · 个人维护
+⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/getalden/alden) · [官网](https://getalden.dev) · 个人维护
 
 **本地运行的 PR 评审助手：排序待审队列并生成评审要点**
 

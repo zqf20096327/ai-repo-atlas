@@ -1,6 +1,6 @@
 # majiayu000/litellm-rs
 
-⭐ 130 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/majiayu000/litellm-rs) · [官网](https://docs.rs/litellm-rs) · 个人维护
+⭐ 131 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/majiayu000/litellm-rs) · [官网](https://docs.rs/litellm-rs) · 个人维护
 
 **自托管 Rust LLM 网关：统一接入 60+ 提供商并负载均衡**
 

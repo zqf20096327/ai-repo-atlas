@@ -1,6 +1,6 @@
 # bilibili/Index-1.9B
 
-⭐ 1,045 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/bilibili/Index-1.9B) · 组织维护 · 中文 README
+⭐ 1,046 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/bilibili/Index-1.9B) · 组织维护 · 中文 README
 
 **哔哩哔哩开源的 1.9B 轻量多语言对话模型系列**
 

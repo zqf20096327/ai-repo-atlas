@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-claude-fable-5-1
 
-⭐ 17 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-claude-fable-5-1) · 组织维护
+⭐ 18 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-claude-fable-5-1) · 组织维护
 
 **Claude Fable 5.1 用例策展清单：104 条案例与迁移/定价证据**
 

@@ -1,6 +1,6 @@
 # darshanbajgain/keepcontext
 
-⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/darshanbajgain/keepcontext) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管跨 AI 应用的共享记忆与任务接续 MCP 服务器**
 
@@ -11,7 +11,7 @@ KeepContext 是一个带 Web 仪表盘和单一 MCP 端点的自托管服务器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

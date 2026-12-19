@@ -1,6 +1,6 @@
 # colinhacks/frizz
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
 
 **给开发者用的本地 AI 编码 agent 管理控制台**
 

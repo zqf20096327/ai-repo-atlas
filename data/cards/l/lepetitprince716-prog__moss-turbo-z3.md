@@ -1,6 +1,6 @@
 # lepetitprince716-prog/moss-turbo-z3
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lepetitprince716-prog/moss-turbo-z3) · [官网](https://lepetitprince716-prog.github.io/moss-turbo-z3/) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lepetitprince716-prog/moss-turbo-z3) · [官网](https://lepetitprince716-prog.github.io/moss-turbo-z3/) · 个人维护 · 中文 README
 
 **给 MOSS-Image-Base 用户提供 10 步加速蒸馏模型与 ComfyUI 工作流**
 

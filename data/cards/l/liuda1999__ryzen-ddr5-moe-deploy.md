@@ -1,6 +1,6 @@
 # liuda1999/ryzen-ddr5-moe-deploy
 
-⭐ 11 · C++ · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/liuda1999/ryzen-ddr5-moe-deploy) · 个人维护 · 中文 README
+⭐ 12 · C++ · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/liuda1999/ryzen-ddr5-moe-deploy) · 个人维护 · 中文 README
 
 **让消费级显卡在 Windows 本机跑动 30B~35B MoE 大模型**
 

@@ -1,6 +1,6 @@
 # fuzzifikation/vLLM-Copilot
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/fuzzifikation/vLLM-Copilot) · 个人维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/fuzzifikation/vLLM-Copilot) · 个人维护
 
 **把 vLLM 自托管模型接入 GitHub Copilot 的 VS Code 扩展**
 

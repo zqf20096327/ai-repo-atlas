@@ -1,10 +1,10 @@
 # pyg-team/pytorch_geometric
 
-⭐ 24,192 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pyg-team/pytorch_geometric) · [官网](https://pyg.org) · 组织维护
+⭐ 24,191 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pyg-team/pytorch_geometric) · [官网](https://pyg.org) · 组织维护
 
-**基于 PyTorch 的图神经网络库，面向科研人员训练 GNN**
+**给研究者和开发者的 PyTorch 图神经网络训练库**
 
-PyTorch Geometric（PyG）是构建于 PyTorch 之上的库，用于为结构化数据相关的应用编写和训练图神经网络（GNN）。它汇集多篇论文的图与非规则结构深度学习方法，提供小图批量加载器、多 GPU、torch.compile、DataPipe 支持、常见基准数据集接口与变换，覆盖任意图、3D 网格与点云学习。架构分层为 engine/storage/operators/models，GNN 层经 nn.MessagePassing 接口实现。面向机器学习研究者及首次使用 ML 工具包的用户。
+PyG 是构建在 PyTorch 之上的库，用于编写和训练面向结构化数据的图神经网络（GNN），覆盖几何深度学习方法。提供消息传递 API（nn.MessagePassing）实现的大量 GNN 层（GCN、GAT、SAGE、GIN 等论文实现）、图池化层、小型与巨型图的 mini-batch 加载器、多 GPU 支持、torch.compile 与 DataPipe 支持、常用基准数据集接口及面向图与 3D 网格/点云的变换。面向 ML 研究者与首次使用 ML 工具包的用户。
 
 ## 筛选速览
 
@@ -26,27 +26,26 @@ PyTorch Geometric（PyG）是构建于 PyTorch 之上的库，用于为结构化
 
 ## 能力要点
 
-- 通过 nn.MessagePassing 接口实现大量 GNN 层（GCNConv、GATConv、SAGEConv 等）
-- 支持大规模图学习：百万节点可扩展 GNN、动态图、异构图
-- mini-batch 加载器、多 GPU、torch.compile 与 DataPipe 支持
-- 内置常见基准数据集与创建自定义数据集的接口
+- 基于 nn.MessagePassing 接口实现大量已发表论文的 GNN 层
+- 支持大规模图：百万节点图的可扩展训练、动态图、异构图
+- 提供 mini-batch 加载器、多 GPU 支持、torch.compile 与 DataPipe 支持
+- 内置常用基准数据集接口及 3D 网格/点云变换
 
 ## 适用场景
 
-- 在引用图等图结构数据上训练图神经网络做分类预测
-- 对 3D 网格或点云做深度学习
-- 在百万节点的大图上训练可扩展 GNN
-- 扩展现有模型实现自定义 GNN 架构做研究
+- 在引文网络等图结构数据上训练节点分类模型
+- 扩展或自定义 GNN 层开展研究
+- 在 3D 点云/网格上做深度学习
+- 在大规模图数据集上做采样训练
 
 ## 场景标签
 
- · 领域:机器学习/深度学习（图数据）
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L13: **PyG** *(PyTorch Geometric)* is a library built upon PyTorch to easily write and train Graph Neural Networks (GNNs
-> L15: It consists of various methods for deep learning on graphs and other irregular structures, also known as *geometric
-> L94: All Graph Neural Network layers are implemented via the **`nn.MessagePassing`** interface.
+> L24: Whether you are a machine learning researcher or first-time user of machine learning toolkits, here are some reason
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f85624cc0471` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4f3f4df454f0` · [字段定义](../../DATASET.md)*

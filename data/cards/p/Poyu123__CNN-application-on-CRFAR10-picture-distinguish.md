@@ -1,6 +1,6 @@
 # Poyu123/CNN-application-on-CRFAR10-picture-distinguish
 
-⭐ 17 · Python · 推送 2026-03-20 · [GitHub](https://github.com/Poyu123/CNN-application-on-CRFAR10-picture-distinguish) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-03-20 · [GitHub](https://github.com/Poyu123/CNN-application-on-CRFAR10-picture-distinguish) · 个人维护 · 中文 README
 
 **TensorFlow/Keras 的 CIFAR-10 图像分类课程项目：训练 CNN 识别 10 类物体**
 

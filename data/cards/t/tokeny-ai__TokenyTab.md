@@ -1,6 +1,6 @@
 # tokeny-ai/TokenyTab
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tokeny-ai/TokenyTab) · [官网](https://tokeny-ai.github.io/TokenyTab/) · 组织维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tokeny-ai/TokenyTab) · [官网](https://tokeny-ai.github.io/TokenyTab/) · 组织维护 · 中文 README
 
 **AI 原生新标签页工作台：把网站变成 AI 可用工具**
 

@@ -1,6 +1,6 @@
 # huggingface/mlintern-plugin
 
-⭐ 11 · JavaScript · 推送 2026-04-26 · [GitHub](https://github.com/huggingface/mlintern-plugin) · 组织维护
+⭐ 12 · JavaScript · 推送 2026-04-26 · [GitHub](https://github.com/huggingface/mlintern-plugin) · 组织维护
 
 **在 Claude Code 中调用 HF ML Intern agent 的插件**
 

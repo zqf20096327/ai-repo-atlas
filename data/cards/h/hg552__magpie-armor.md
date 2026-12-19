@@ -1,6 +1,6 @@
 # hg552/magpie-armor
 
-⭐ 276 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
+⭐ 346 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
 
 **给 Magpie 加请求改写、拒答重试与安全评测的插件**
 

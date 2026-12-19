@@ -1,6 +1,6 @@
 # takeshy/obsidian-local-llm-hub
 
-⭐ 104 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
 
 **Obsidian 本地 LLM 插件：本地聊天/RAG/工作流自动化**
 

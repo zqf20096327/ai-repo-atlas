@@ -1,6 +1,6 @@
 # swirlai/swirl-search
 
-⭐ 3,045 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/swirlai/swirl-search) · [官网](https://swirlaiconnect.com/) · 组织维护
+⭐ 3,044 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/swirlai/swirl-search) · [官网](https://swirlaiconnect.com/) · 组织维护
 
 **企业知识联邦 AI 搜索与 RAG 引擎：数据不动即取答案**
 

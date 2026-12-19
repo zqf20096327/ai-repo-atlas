@@ -1,10 +1,10 @@
 # ikaijua/Awesome-AITools
 
-⭐ 6,450 · Python · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/ikaijua/Awesome-AITools) · [官网](https://ikaijua.github.io/Awesome-AITools-Site/) · 个人维护 · 中文 README
+⭐ 6,452 · Python · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/ikaijua/Awesome-AITools) · [官网](https://ikaijua.github.io/Awesome-AITools-Site/) · 个人维护 · 中文 README
 
-**AI 工具聚合清单：按分类收录并持续更新条目**
+**面向所有用户的 AI 工具聚合清单，按类别组织收录**
 
-以 awesome-list 形式组织的 AI 工具聚合仓库，收录 AI 助手、开源 LLM、决策模型等条目，每条包含名称、描述、链接与费用信息。仓库提供中英双语版本、分类目录、贡献模板与贡献指南，支持通过 Watch→Custom→Releases 或 RSS 订阅每周新增条目。README 中还包含赞助商栏目，列出免费额度汇总与 AI 新闻等板块。
+一个持续更新的 AI 工具聚合仓库（awesome list），以表格形式按类别收录各类 AI 工具，条目包含名称、描述、链接与收费方式（Free/Paid）。收录范围覆盖 AI 助手与专有模型、开源大语言模型、决策模型等分类，README 提供中英双语版本，接受社区推荐投稿并给出推荐模板。仓库赞助区块展示第三方赞助商信息。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@
 
 ## 能力要点
 
-- 多语言（英文/中文）双版本维护
-- 条目含名称、描述、链接、费用四列结构
-- 支持 RSS 与 GitHub Releases 订阅每周新增条目
-- 提供贡献模板与贡献指南供社区推荐工具
+- 按类别组织的 AI 工具清单，条目含描述/链接/收费字段
+- 中英双语 README，接受社区推荐投稿
+- 覆盖 AI 助手、开源 LLM、决策模型等多个分类
 
 ## 适用场景
 
-- 按分类浏览查找某类 AI 工具
-- 跟踪每周新增的 AI 工具条目
-- 按模板推荐新的 AI 工具收录
+- 查找某类任务可用的 AI 工具
+- 了解当前 AI 助手与开源模型的收录情况
+- 按收费方式筛选免费或付费工具
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`AI 助手` `精选清单` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0d4287dcf8f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5a6049f1305f` · [字段定义](../../DATASET.md)*

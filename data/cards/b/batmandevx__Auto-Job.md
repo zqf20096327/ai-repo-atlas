@@ -1,6 +1,6 @@
 # batmandevx/Auto-Job
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/batmandevx/Auto-Job) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **求职者用的浏览器扩展：自动生成简历/求职信并填表投递**
 
@@ -11,7 +11,7 @@ Chrome/Arc 浏览器扩展加一个运行在本机的 Node 服务器：读取职
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

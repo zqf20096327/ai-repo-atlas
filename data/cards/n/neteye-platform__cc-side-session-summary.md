@@ -1,6 +1,6 @@
 # neteye-platform/cc-side-session-summary
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/neteye-platform/cc-side-session-summary) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/neteye-platform/cc-side-session-summary) · 组织维护
 
 **为 Claude Code 提供实时侧边栏：会话目标、进度清单与用量统计**
 

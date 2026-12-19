@@ -1,10 +1,10 @@
 # NVIDIA-NeMo/labs-molt
 
-⭐ 1,435 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
+⭐ 1,436 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
 
-**面向研究者的 Hugging Face 原生多轮智能体 RL 训练框架**
+**面向研究者的 Hugging Face 原生 agentic RL 训练框架**
 
-NVIDIA NeMo 旗下的开源 RL 研究框架，RL 路径约 9.2K 行代码。核心组件为 Ray 负责进程编排、vLLM 生成 rollout、NeMo AutoModel + FSDP2 训练单一 actor；模型保持 PyTorch/HF 布局，一份 checkpoint 同时服务推理与训练。支持 TP/EP/CP 并行、全异步训练、共置模式（vLLM 与训练器分时复用 GPU）、多轮工具调用与 VLM 环境，奖励以 Python 编写。提供 Docker 镜像与本地 pip 安装，要求 CUDA 13。
+NVIDIA NeMo 下的 agentic 强化学习研究框架：以 Ray 编排进程、vLLM 生成 rollout、NeMo AutoModel + FSDP2 训练单一 actor，覆盖 SFT 与 RL 两条训练路径。奖励由用户在 Env 或 ChatAgent 中以 Python 编写，支持多轮工具调用、VLM 环境与 LLM-as-judge；通过 TP/EP/CP 与 Adam CPU offload 扩展到大规模 MoE，支持同卡轮流训练（colocation）。RL 代码约 9.2K 行，推荐以 Docker 容器运行，本地安装需 CUDA 13。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NVIDIA NeMo 旗下的开源 RL 研究框架，RL 路径约 9.2K 行代码。核�
 
 ## 能力要点
 
-- Ray + vLLM + NeMo AutoModel 的全异步 agentic RL 栈
-- Hugging Face 原生布局，checkpoint 无需转换即可双端使用
-- TP/EP/CP 并行支持，最高验证到 1T 级 MoE
-- 奖励即 Python：grader、多轮工具循环、VLM 环境、LLM judge
+- Gymnasium 对齐的 Env.step()/ChatAgent.run() 接口，奖励为任意 Python 代码
+- Ray + vLLM + NeMo AutoModel/FSDP2 的全异步 rollout-训练流水线
+- TP/EP/CP 并行与 colocation 模式，同一入口覆盖 4B 到 753B MoE
+- 单检查点目录同时供 vLLM 与训练器使用，无需权重转换
 
 ## 适用场景
 
-- 对多轮工具调用 agent 做 RLVR 训练研究
-- 在单节点上调试后扩展到大规模 MoE 训练
-- 用自定义 Python 环境与奖励函数做 RL 实验
+- 为多轮工具调用 agent 训练做 RL/RLHF 实验
+- 在单机 4B 到多节点 753B MoE 上沿用同一套训练脚本
+- 用自写 Python 奖励函数（grader、LLM judge）做 RLVR 研究
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: **A Hugging Face-native, minimal, and scalable framework for agentic RL research.**
+> L38: Molt is **agentic-first**, **Hugging Face-native**, **minimal**, and **scalable**. The agent is the
 > L40: multi-turn tool loop, a VLM environment, or an LLM judge. Three components do the rest. **Ray**
-> L41: places the processes and runs the async queues, **vLLM** generates the rollouts, and **NeMo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `154081e8c46a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `45f6ebbe428b` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # rulego/rulego
 
-⭐ 1,656 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/rulego/rulego) · [官网](https://rulego.cc) · 组织维护 · 中文 README
+⭐ 1,656 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/rulego/rulego) · [官网](https://rulego.cc) · 组织维护 · 中文 README
 
-**Go 轻量级组件化规则引擎，用于业务编排与数据集成**
+**Go 轻量组件化规则引擎：编排数据流与业务规则**
 
-用 Go 编写的轻量嵌入式规则引擎框架：以 JSON DSL 定义规则链，内置过滤、转换、分发、HTTP/MQTT 推送等组件，支持动态加载与不重启更新业务逻辑、嵌套子链、AOP 与 Endpoint 数据集成（HTTP/MQTT/TCP/UDP/Kafka 等）。可嵌入现有应用或独立部署，适用于低代码、数据集成、IoT、边缘计算及大模型智能体编排等场景；另有 rulego-components-ai 等扩展组件库与 RuleGo-Server 平台。通过 go get 安装。
+基于 Go 的嵌入式、组件化规则引擎框架，通过 JSON DSL 定义规则链（DAG），对消息进行过滤、转换、分发、聚合等处理；内置 HTTP/MQTT/TCP/UDP/Kafka 等多种 Endpoint 与常用组件，支持动态更新规则链而无需重启应用、Go 插件动态加载、子规则链嵌套与 AOP 扩展。无外部中间件依赖，可嵌入现有应用或独立部署为中间件，附性能测试（树莓派 2 约 19M 内存）。适用场景包括低代码、IoT、边缘计算、数据集成与工作流自动化。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- JSON DSL 定义规则链，DAG 表示消息处理路径
-- 双模式：嵌入现有应用或独立部署
-- 动态加载组件与规则链，不重启更新业务逻辑
-- Endpoint 模块集成 HTTP/MQTT/TCP/UDP/Kafka 等协议
+- JSON DSL 定义规则链，支持运行时动态更新且无需重启
+- 内置 HTTP/MQTT/TCP/UDP/Kafka/Schedule 等 Endpoint 与多种组件
+- 支持嵌入与独立部署双模式，无外部中间件依赖
+- 通过 Go 插件动态加载组件，提供 AOP 与上下文隔离机制
 
 ## 适用场景
 
-- IoT 边缘侧对设备数据做过滤、聚合后再上云
-- 把频繁变化的业务逻辑从代码中解耦，用规则链管理
-- 作为系统间胶水层对接多种协议与第三方应用
-- 编排大模型智能体工作流
+- 在边缘服务器上预处理、过滤和聚合设备数据后再上云
+- IoT 场景按规则链判断设备数据并触发邮件、告警等动作
+- 作为胶水层连接 SSH、webhook、Kafka、数据库等异构系统
+- 将频繁变化的业务逻辑封装为组件进行编排和热替换
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `194da453c606` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f3c28111dff1` · [字段定义](../../DATASET.md)*

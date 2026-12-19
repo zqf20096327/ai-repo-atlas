@@ -1,6 +1,6 @@
 # pipipi-pikachu/PPTist
 
-⭐ 9,551 · Vue · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/pipipi-pikachu/PPTist) · [官网](https://pipipi-pikachu.github.io/PPTist/) · 个人维护 · 中文 README
+⭐ 9,552 · Vue · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/pipipi-pikachu/PPTist) · [官网](https://pipipi-pikachu.github.io/PPTist/) · 个人维护 · 中文 README
 
 **面向开发者的在线 PPT 编辑/演示应用基座，含 AIPPT**
 

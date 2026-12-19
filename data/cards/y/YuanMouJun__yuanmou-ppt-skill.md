@@ -1,6 +1,6 @@
 # YuanMouJun/yuanmou-ppt-skill
 
-⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/YuanMouJun/yuanmou-ppt-skill) · [官网](https://ppt.resourcehub.dpdns.org) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/YuanMouJun/yuanmou-ppt-skill) · [官网](https://ppt.resourcehub.dpdns.org) · 个人维护 · 中文 README
 
 **装进 agent 的一句话生成可编辑 PPTX 的技能**
 

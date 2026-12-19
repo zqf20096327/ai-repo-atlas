@@ -1,6 +1,6 @@
 # jeremylongshore/tons-of-skills-marketplace
 
-⭐ 3,001 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
+⭐ 3,002 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
 **面向 Claude Code 用户的 agent 技能插件市场与 CLI 管理器**
 

@@ -1,6 +1,6 @@
 # scikit-learn-contrib/fastcan
 
-⭐ 31 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/scikit-learn-contrib/fastcan) · [官网](https://fastcan.readthedocs.io/en/latest) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/scikit-learn-contrib/fastcan) · [官网](https://fastcan.readthedocs.io/en/latest) · 组织维护
 
 **基于典型相关性的快速特征选择与数据修剪算法库**
 

@@ -1,6 +1,6 @@
 # mirabarukaso/character_select_stand_alone_app
 
-⭐ 678 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mirabarukaso/character_select_stand_alone_app) · 个人维护
+⭐ 679 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mirabarukaso/character_select_stand_alone_app) · 个人维护
 
 **角色选择与提示词辅助的独立桌面应用，对接 ComfyUI/WebUI 生图**
 

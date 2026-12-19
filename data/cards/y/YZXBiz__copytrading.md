@@ -1,6 +1,6 @@
 # YZXBiz/copytrading
 
-⭐ 104 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/YZXBiz/copytrading) · [官网](https://github.com/YZXBiz/copytrading/releases) · 个人维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/YZXBiz/copytrading) · [官网](https://github.com/YZXBiz/copytrading/releases) · 个人维护 · 中文 README
 
 **macOS 应用：将 Discord 交易信号按风控限制跟单到 Alpaca 账户**
 

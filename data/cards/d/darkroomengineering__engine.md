@@ -1,6 +1,6 @@
 # darkroomengineering/engine
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
 
 **为 Claude Code/Codex/Antigravity 安装统一工程规范与工作流配置**
 

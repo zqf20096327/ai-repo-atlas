@@ -1,6 +1,6 @@
 # rouges78/GameStringer
 
-⭐ 150 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/rouges78/GameStringer) · [官网](https://gamestringer.ai) · 个人维护
+⭐ 150 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/rouges78/GameStringer) · [官网](https://gamestringer.ai) · 个人维护
 
 **面向玩家的游戏文本 AI 翻译桌面应用**
 

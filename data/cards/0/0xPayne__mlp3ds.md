@@ -1,6 +1,6 @@
 # 0xPayne/mlp3ds
 
-⭐ 8 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/0xPayne/mlp3ds) · [官网](https://0xpayne.github.io/mlp3ds/) · 个人维护
+⭐ 10 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/0xPayne/mlp3ds) · [官网](https://0xpayne.github.io/mlp3ds/) · 个人维护
 
 **给 3DS 自制软件开发者的 C99 多层感知机库**
 

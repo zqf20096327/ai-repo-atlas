@@ -1,6 +1,6 @@
 # nielstron/quantulum3
 
-⭐ 152 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nielstron/quantulum3) · [官网](https://nielstron.github.io/quantulum3/) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nielstron/quantulum3) · [官网](https://nielstron.github.io/quantulum3/) · 个人维护
 
 **从非结构化文本中提取数量与单位的 Python 库**
 

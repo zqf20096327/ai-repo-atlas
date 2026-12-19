@@ -1,6 +1,6 @@
 # JGRFW/ComfyUI-Studio
 
-⭐ 5 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/JGRFW/ComfyUI-Studio) · [官网](https://www.aigcsi.cn) · 个人维护 · 中文 README
+⭐ 6 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/JGRFW/ComfyUI-Studio) · [官网](https://www.aigcsi.cn) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 创作客户端：文生图、修图、文生视频一套界面**
 

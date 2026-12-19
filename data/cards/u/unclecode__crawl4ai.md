@@ -1,6 +1,6 @@
 # unclecode/crawl4ai
 
-⭐ 89,154 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/unclecode/crawl4ai) · [官网](https://crawl4ai.com/signin/?ref=github-about) · 个人维护
+⭐ 89,188 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/unclecode/crawl4ai) · [官网](https://crawl4ai.com/signin/?ref=github-about) · 个人维护
 
 **为 AI agent 提供网页抓取、结构化提取与网络搜索的爬虫库及托管 API**
 

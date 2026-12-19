@@ -1,6 +1,6 @@
 # RandalSchwartz/dart-sdk-skills
 
-⭐ 39 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RandalSchwartz/dart-sdk-skills) · 个人维护
+⭐ 39 · Dart · MIT · 推送 2026-12-18 · [GitHub](https://github.com/RandalSchwartz/dart-sdk-skills) · 个人维护
 
 **为 AI 编码代理提供 Dart/Flutter SDK 版本与迁移知识技能**
 

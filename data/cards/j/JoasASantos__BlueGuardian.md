@@ -1,6 +1,6 @@
 # JoasASantos/BlueGuardian
 
-⭐ 53 · Python · 推送 2025-12-23 · [GitHub](https://github.com/JoasASantos/BlueGuardian) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模型驱动的蓝队安全分析框架：恶意软件/钓鱼/日志等分析**
 

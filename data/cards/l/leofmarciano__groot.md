@@ -1,6 +1,6 @@
 # leofmarciano/groot
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/leofmarciano/groot) · [官网](marcianotheory.com) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/leofmarciano/groot) · [官网](marcianotheory.com) · 个人维护
 
 **开源类型化决策模型：长上下文上一次前向给出校准概率分布**
 

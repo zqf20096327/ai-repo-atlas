@@ -1,10 +1,10 @@
 # dbeaver/dbeaver
 
-⭐ 52,730 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dbeaver/dbeaver) · [官网](https://dbeaver.io) · 组织维护
+⭐ 52,731 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dbeaver/dbeaver) · [官网](https://dbeaver.io) · 组织维护
 
-**面向开发者的免费通用数据库工具与 SQL 客户端**
+**面向开发者和数据库管理员的多平台通用数据库工具与 SQL 客户端**
 
-基于 Java/Eclipse RCP 的多平台数据库管理工具，提供 schema/SQL/数据编辑器、ER 图、数据导出导入迁移、执行计划、仪表盘、SSH 隧道等功能，开箱支持 350+ JDBC/ODBC 驱动。社区版内置 AI Chat 视图，可将数据库结构、SQL 方言等上下文提供给 LLM，用于生成/分析/优化 SQL；社区版 AI 提供商为 OpenAI（自定义端点）与 Copilot，Anthropic/Grok/Ollama 等本地支持仅在商业版提供。运行需 Java（发行包内置 OpenJDK 25）。
+基于 Java/Eclipse RCP/OSGI 的开源数据库客户端，提供 schema 编辑、SQL 编辑、数据编辑、ER 图、数据导入导出迁移、执行计划、仪表盘、空间数据查看器、SSH 隧道等功能，开箱支持 350+ JDBC 驱动并兼容任意 JDBC/ODBC 数据源。AI 方面内置 AI Chat 视图，可生成/分析/优化 SQL，通过动态上下文向 LLM 提供数据库结构与方言信息；社区版接入 OpenAI（可自定义端点）与 Copilot，更多提供商在商业版提供。运行需 Java，发行包内置 OpenJDK 25。
 
 ## 筛选速览
 
@@ -28,16 +28,16 @@
 ## 能力要点
 
 - 开箱支持 350+ 数据库驱动，兼容任意 JDBC/ODBC 数据源
-- 内置 AI Chat 视图，注入数据库结构与 SQL 方言上下文
-- 社区版含 130+ 插件，基于 OSGI/Eclipse RCP 架构
-- 支持数据导出/导入/迁移、ER 图与空间数据查看
+- AI Chat 视图：生成/分析/优化 SQL，动态注入数据库结构上下文
+- schema/数据编辑、ER 图、数据迁移、仪表盘等数据库管理工具
+- 社区版 130+ 插件的 OSGI 架构
 
 ## 适用场景
 
-- 用图形界面管理 MySQL、PostgreSQL、Oracle 等多种数据库
-- 让 AI 辅助生成、分析和优化 SQL 查询
-- 跨数据库做数据迁移与导出导入
-- 查看执行计划与管理数据库仪表盘
+- 用统一 GUI 管理多种数据库与执行 SQL
+- 在少量 SQL 知识下通过 AI 对话操作数据库
+- 数据库间数据导入导出与迁移
+- 查看 ER 图与执行计划做数据库分析
 
 ## 场景标签
 
@@ -46,8 +46,8 @@
 ## 证据(README 行号)
 
 > L9: Free multi-platform database tool for developers, SQL programmers, database administrators and analysts.
+> L14: * Integrates AI tools for work with data, SQL and database structure
 > L70: - All DBeaver products contain AI Chat view similar to classic LLM chats.
-> L74: - AI providers in Community version:
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `941cb41dcbe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a420ac11f00e` · [字段定义](../../DATASET.md)*

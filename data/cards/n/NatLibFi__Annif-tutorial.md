@@ -1,6 +1,6 @@
 # NatLibFi/Annif-tutorial
 
-⭐ 52 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-07-20 · [GitHub](https://github.com/NatLibFi/Annif-tutorial) · 组织维护
+⭐ 53 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-07-20 · [GitHub](https://github.com/NatLibFi/Annif-tutorial) · 组织维护
 
 **图书馆员/开发者的 Annif 自动主题标引教学材料**
 

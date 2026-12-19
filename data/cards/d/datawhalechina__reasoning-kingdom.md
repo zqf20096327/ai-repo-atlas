@@ -1,6 +1,6 @@
 # datawhalechina/reasoning-kingdom
 
-⭐ 901 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/datawhalechina/reasoning-kingdom) · [官网](https://datawhalechina.github.io/reasoning-kingdom/) · 组织维护 · 中文 README
+⭐ 904 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/datawhalechina/reasoning-kingdom) · [官网](https://datawhalechina.github.io/reasoning-kingdom/) · 组织维护 · 中文 README
 
 **面向青少年与爱好者的 AI 推理机制开源三部曲书籍**
 

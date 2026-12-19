@@ -1,6 +1,6 @@
 # Lab700xOrg/aisbom
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 个人维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 个人维护
 
 **给开发者静态扫描 ML 模型文件并生成 AI-BOM 的安全工具**
 

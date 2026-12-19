@@ -1,10 +1,10 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 99,666 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
+⭐ 99,929 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
 
-**DSH 免费模型插件/本地网关：免 Key 接入多家模型**
+**本地 AI 网关，聚合免费模型与多账号额度**
 
-OFM 是一个本地网关与 DSH 插件：在本机管理模型与账号、查看用量，并通过兼容 OpenAI 的 API（Chat Completions、Responses、Anthropic Messages 三种线协议）让多个工具共用同一份模型清单。模型来源包括免密免费车道、十一个账号渠道、EAC 渠道（GitHub 登录加 Star 核验）与内置 76 家提供商的聚合渠道；支持路由降级链、tool_result 压缩与插件中心。提供 Windows 桌面安装包、macOS 社区构建、npm 插件与独立服务四种形态。免费额度由上游单方面提供，可能限流或下线，隐私边界文档要求勿发送敏感内容。
+OFM 是一个本地模型路由网关与 DSH 插件：复用各客户端登录态、免费车道与自有 API Key，把多个模型渠道汇入统一清单，经兼容 OpenAI/Anthropic 的本地线协议供本机其他工具共用。提供多账号路由、降级链、签到与用量看板、插件中心，桌面版含运行时开箱即用。免费额度由上游单方面提供，可能限流或下线，EAC 渠道需 GitHub 登录并 Star 核验。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@ OFM 是一个本地网关与 DSH 插件：在本机管理模型与账号、查�
 
 ## 能力要点
 
-- 本地网关提供 Chat Completions、Responses、Anthropic Messages 三种线协议
-- 聚合渠道内置 76 家提供商，免费车道免注册免 API Key
-- 多模型路由链自动降级，tool_result 重写节省 token
-- 本机看板：Token 热力图、输出速度、首字延迟与成功率
+- 本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议
+- 十一个账号渠道与 76 家提供商聚合接入
+- 多模型降级链 combo 与 reasoning_effort 档位下发
+- EAC 渠道经 GitHub 授权与 Star 核验解锁
 
 ## 适用场景
 
-- 在 DSH 里直接切换使用免费模型
-- 为 Codex、Gemini CLI、Claude Code 等工具统一配置模型入口
-- 用自有账号或 API Key 聚合管理多家模型渠道
-- 统计本机多工具的 Token 用量与请求明细
+- 为本地多个开发工具统一提供模型 API
+- 复用已有账号的额度而无需重复购买 Key
+- 用用量看板追踪 Token 消耗与请求成功率
 
 ## 场景标签
 
@@ -47,7 +46,6 @@ OFM 是一个本地网关与 DSH 插件：在本机管理模型与账号、查�
 
 > L57: OFM 可以在本机管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置。桌面版和独立服务都能脱离 DeepSeek Harness（DSH）运行。
 > L75: |让本机其它工具复用|本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议|
-> L160: |聚合渠道|76 家提供商的官方端点|你自己的 Key|
 
 ## 星数曲线
 
@@ -63,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `02a94f634f47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `08b80f2946ab` · [字段定义](../../DATASET.md)*

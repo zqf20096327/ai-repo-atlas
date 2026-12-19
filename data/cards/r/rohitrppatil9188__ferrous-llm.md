@@ -1,6 +1,6 @@
 # rohitrppatil9188/ferrous-llm
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
 
 **在 4GB 显存笔记本上本地运行大 GGUF 模型的 Rust 推理引擎**
 

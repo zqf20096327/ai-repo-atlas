@@ -1,6 +1,6 @@
 # laszapens/Atta
 
-⭐ 72 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/laszapens/Atta) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/laszapens/Atta) · 个人维护 · 中文 README
 
 **给 LLM 用的参数化 CAD 建模内核：规格驱动+量化验证**
 

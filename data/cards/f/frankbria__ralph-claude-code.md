@@ -1,6 +1,6 @@
 # frankbria/ralph-claude-code
 
-⭐ 9,748 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/frankbria/ralph-claude-code) · 个人维护
+⭐ 9,750 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/frankbria/ralph-claude-code) · 个人维护
 
 **为 Claude Code 提供自主开发循环：带退出检测与限流**
 

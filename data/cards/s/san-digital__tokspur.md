@@ -1,6 +1,6 @@
 # san-digital/tokspur
 
-⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
 **在 Apple silicon Mac 本地运行 Qwen 模型的推理服务器**
 

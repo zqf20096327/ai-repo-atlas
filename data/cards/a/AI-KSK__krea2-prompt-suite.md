@@ -1,6 +1,6 @@
 # AI-KSK/krea2-prompt-suite
 
-⭐ 28 · Python · 推送 2026-07-20 · [GitHub](https://github.com/AI-KSK/krea2-prompt-suite) · 组织维护 · 中文 README
+⭐ 29 · Python · 推送 2026-07-20 · [GitHub](https://github.com/AI-KSK/krea2-prompt-suite) · 组织维护 · 中文 README
 
 **面向 Krea 2 文生图的 Codex 技能：提示词创建、反推与修复**
 

@@ -1,6 +1,6 @@
 # DaniyalMughal1/moonlid
 
-⭐ 31 · Swift · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
+⭐ 33 · Swift · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
 
 **iPhone 端遥控器：查看、对话并停止 Mac 上的 AI agent**
 

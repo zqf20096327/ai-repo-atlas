@@ -1,6 +1,6 @@
 # NoHarry/android-agent-runtime
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NoHarry/android-agent-runtime) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **可嵌入 Android/JVM 的 agent 运行时：自带模型即用的完整代理循环**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

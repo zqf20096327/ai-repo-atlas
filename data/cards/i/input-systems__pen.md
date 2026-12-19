@@ -1,6 +1,6 @@
 # input-systems/pen
 
-⭐ 52 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/input-systems/pen) · [官网](https://www.npmjs.com/package/@input/pen) · 组织维护
+⭐ 52 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/input-systems/pen) · [官网](https://www.npmjs.com/package/@input/pen) · 组织维护
 
 **给开发者用的富文本编辑器 SDK，支持人类与 AI Agent 协同写作**
 

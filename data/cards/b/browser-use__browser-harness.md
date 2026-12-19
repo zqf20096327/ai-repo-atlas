@@ -1,6 +1,6 @@
 # browser-use/browser-harness
 
-⭐ 19,530 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/browser-use/browser-harness) · [官网](https://browser-harness.com) · 组织维护
+⭐ 19,536 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/browser-use/browser-harness) · [官网](https://browser-harness.com) · 组织维护
 
 **让编码 Agent 以你的登录态操控真实 Chrome 浏览器**
 

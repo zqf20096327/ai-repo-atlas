@@ -1,6 +1,6 @@
 # kaiserern/Kaiser.charon
 
-⭐ 82 · JavaScript · 推送 2026-10-25 · [GitHub](https://github.com/kaiserern/Kaiser.charon) · 个人维护
+⭐ 83 · JavaScript · 推送 2026-10-25 · [GitHub](https://github.com/kaiserern/Kaiser.charon) · 个人维护
 
 **Solana pump.fun 交易机器人：Telegram 筛选代币并经 Jupiter 执行**
 

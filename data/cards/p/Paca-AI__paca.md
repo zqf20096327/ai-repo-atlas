@@ -1,6 +1,6 @@
 # Paca-AI/paca
 
-⭐ 2,208 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org)
+⭐ 2,214 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org)
 
 **人机同板的 AI 原生开源项目管理平台，自托管可插件扩展**
 

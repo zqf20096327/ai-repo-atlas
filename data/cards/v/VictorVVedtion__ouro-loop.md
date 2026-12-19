@@ -1,6 +1,6 @@
 # VictorVVedtion/ouro-loop
 
-⭐ 20 · Python · MIT · 推送 2026-03-16 · [GitHub](https://github.com/VictorVVedtion/ouro-loop) · [官网](https://victorvvedtion.github.io/ouro-loop/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-03-16 · [GitHub](https://github.com/VictorVVedtion/ouro-loop) · [官网](https://victorvvedtion.github.io/ouro-loop/) · 个人维护
 
 **给 AI 编码代理加约束边界的自治循环框架**
 

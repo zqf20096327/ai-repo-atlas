@@ -1,10 +1,10 @@
 # DanielOu1208/stardive
 
-⭐ 368 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DanielOu1208/stardive) · 个人维护
+⭐ 511 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DanielOu1208/stardive) · 个人维护
 
-**运行在 iPhone 上的语音 agent：实时操作手机界面**
+**在 iPhone 上实时运行的语音驱动手机操作 agent**
 
-Stardive 是运行在 iPhone 上的语音控制 agent：语音转写后，视觉模型读取屏幕截图与编号元素列表，输出 tap/type/open 等动作行并流式执行。支持句子未说完即启动、随时语音打断、高风险动作（发送/支付/删除）前三秒倒计时，Dynamic Island 显示状态。分发方式为下载 IPA 并自行签名，或从源码构建（需 Mac+Xcode）；动作模型经 OpenRouter 接入，语音输入可选 Soniox 或 Apple Speech，密钥存于手机 Keychain，无自有服务器。需 iOS 27+，标记为实验性。
+Stardive 是一款运行在 iPhone 上的语音 agent：用户说出指令后，它通过截图与屏幕元素列表让视觉模型生成 `tap`/`type`/`open` 等动作行，并流式执行，配合 Dynamic Island 显示状态。动作模型经 OpenRouter 接入，语音输入可选 Soniox、Apple Speech 或 OpenRouter 转录模型。发送、支付、删除等高风险动作默认有 3 秒取消倒计时。安装需自签 IPA 或用 Mac + Xcode 从源码构建，并需 OpenRouter API key，标注为实验性项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Stardive 是运行在 iPhone 上的语音控制 agent：语音转写后，视觉
 
 ## 能力要点
 
-- 语音驱动 tap/type/swipe，动作行随模型流式输出即时执行
-- 早启动与语音打断机制；高风险动作前 3 秒倒计时
-- 动作模型与语音模型可在设置中独立选择（OpenRouter 目录/Soniox/Apple Speech）
-- 提供商密钥仅存于 iPhone Keychain，无 Stardive 服务器
+- 流式动作行边生成边执行，首个动作延迟 0.3-0.5 秒（iPhone 15 Pro Max 实测数据）
+- 发送/支付/删除类动作默认 3 秒取消倒计时
+- 无 Stardive 账号，API key 存于 iPhone Keychain
+- 语音输入可在 Soniox、Apple Speech 与 OpenRouter 转录模型间切换
 
 ## 适用场景
 
-- 语音让手机自动完成跨应用操作（计算、翻译、起草消息）
-- 查看 Dynamic Island 了解听到与执行的实时状态
-- 在手机端用视觉模型驱动 UI 自动化实验
+- 动动嘴让手机跨应用完成点击、输入、滑动操作
+- 需要随时语音打断或改指令的免手操作场景
+- 在风险操作前保留取消窗口的自动化控制
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Stardive 是运行在 iPhone 上的语音控制 agent：语音转写后，视觉
 ## 证据(README 行号)
 
 > L15: Stardive is a voice agent that runs on your iPhone. Tell it what you want to do and it taps, types and swipes acros
-> L137: The speech recognizer turns your voice into instructions. The loop reads the screen through the runner (a screensh
-> L137: The speech recognizer turns your voice into instructions. The loop reads the screen through the runner (a screensh
+> L143: The speech recognizer turns your voice into instructions. The loop reads the screen through the runner (a screensh
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b7c89cc4ac87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7a44c839aac2` · [字段定义](../../DATASET.md)*

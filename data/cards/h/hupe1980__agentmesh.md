@@ -1,6 +1,6 @@
 # hupe1980/agentmesh
 
-⭐ 11 · Go · Apache-2.0 · 推送 2025-12-23 · [GitHub](https://github.com/hupe1980/agentmesh) · [官网](https://hupe1980.github.io/agentmesh/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Go 多智能体编排框架，以 Pregel BSP 图执行构建 AI 工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

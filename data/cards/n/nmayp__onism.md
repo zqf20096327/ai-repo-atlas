@@ -1,6 +1,6 @@
 # nmayp/onism
 
-⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nmayp/onism) · [官网](https://onism.online/quickstart/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nmayp/onism) · [官网](https://onism.online/quickstart/) · 个人维护
 
 **分析本地 AI 聊天日志，判断任务该跑本地模型还是付费模型**
 

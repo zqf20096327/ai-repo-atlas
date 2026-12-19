@@ -1,6 +1,6 @@
 # smoosex/pig
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/smoosex/pig) · [官网](https://smoosex.github.io/pig/) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/smoosex/pig) · [官网](https://smoosex.github.io/pig/) · 个人维护 · 中文 README
 
 **基于 Pi SDK 的个人 Agent 桌面应用，统一管理会话与任务**
 

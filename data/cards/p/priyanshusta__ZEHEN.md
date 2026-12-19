@@ -1,6 +1,6 @@
 # priyanshusta/ZEHEN
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/priyanshusta/ZEHEN) · [官网](https://zehen.cloud) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/priyanshusta/ZEHEN) · [官网](https://priyanshusta.github.io/ZEHEN/) · 个人维护
 
 **Windows 手势虚拟鼠标加离线语音桌面助手**
 

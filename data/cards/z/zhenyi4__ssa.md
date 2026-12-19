@@ -1,6 +1,6 @@
 # zhenyi4/ssa
 
-⭐ 33 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/zhenyi4/ssa) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/zhenyi4/ssa) · 组织维护
 
 **论文 SSA 官方实现：用全/稀疏注意力对齐做高效预训练框架**
 

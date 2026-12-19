@@ -1,6 +1,6 @@
 # anthropics/oss-scanner
 
-⭐ 1,983 · Dockerfile · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/anthropics/oss-scanner) · 组织维护
+⭐ 2,000 · Dockerfile · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/anthropics/oss-scanner) · 组织维护
 
 **开源项目维护者的 AI 安全漏洞扫描服务接入目录**
 

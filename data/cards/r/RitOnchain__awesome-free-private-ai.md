@@ -1,6 +1,6 @@
 # RitOnchain/awesome-free-private-ai
 
-⭐ 69 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/RitOnchain/awesome-free-private-ai) · [官网](https://x.com/RitOnchain) · 个人维护
+⭐ 71 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/RitOnchain/awesome-free-private-ai) · [官网](https://x.com/RitOnchain) · 个人维护
 
 **在笔记本本地离线运行 6GB 压缩版大模型的图文安装指南**
 

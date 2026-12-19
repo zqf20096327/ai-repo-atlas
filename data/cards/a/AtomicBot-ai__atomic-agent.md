@@ -1,6 +1,6 @@
 # AtomicBot-ai/atomic-agent
 
-⭐ 3,645 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AtomicBot-ai/atomic-agent) · [官网](https://atomicagent.io) · 组织维护
+⭐ 3,648 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AtomicBot-ai/atomic-agent) · [官网](https://atomicagent.io) · 组织维护
 
 **本地优先的 AI agent：在自己机器上驱动浏览器/文件/命令执行**
 

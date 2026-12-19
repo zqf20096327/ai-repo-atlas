@@ -1,6 +1,6 @@
 # toki-plus/ai-mixed-cut
 
-⭐ 94 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-mixed-cut) · 个人维护 · 中文 README
+⭐ 96 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-mixed-cut) · 个人维护 · 中文 README
 
 **面向内容团队的授权素材 AI 混剪工作流案例文档**
 

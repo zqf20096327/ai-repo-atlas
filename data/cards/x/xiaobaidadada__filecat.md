@@ -1,6 +1,6 @@
 # xiaobaidadada/filecat
 
-⭐ 116 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/xiaobaidadada/filecat) · [官网](https://docs.filecat.xiaobaidadada.fun/#/en/) · 个人维护 · 中文 README
+⭐ 116 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/xiaobaidadada/filecat) · [官网](https://docs.filecat.xiaobaidadada.fun/#/en/) · 个人维护 · 中文 README
 
 **自托管 Web 文件服务器与轻量服务器管理工具**
 

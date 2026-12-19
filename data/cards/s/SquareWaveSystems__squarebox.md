@@ -1,6 +1,6 @@
 # SquareWaveSystems/squarebox
 
-⭐ 73 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SquareWaveSystems/squarebox) · 组织维护
+⭐ 73 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SquareWaveSystems/squarebox) · 组织维护
 
 **打包 CLI/TUI 工具与 AI 编码助手的便携开发容器**
 

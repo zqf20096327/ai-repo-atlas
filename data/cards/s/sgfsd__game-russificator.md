@@ -1,6 +1,6 @@
 # sgfsd/game-russificator
 
-⭐ 95 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/sgfsd/game-russificator) · [官网](https://t.me/TRAPYCHINO) · 个人维护
+⭐ 96 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/sgfsd/game-russificator) · [官网](https://t.me/TRAPYCHINO) · 个人维护
 
 **给俄语玩家一键俄化 PC 游戏：本地或云 AI 翻译游戏文本**
 

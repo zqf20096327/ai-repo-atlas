@@ -1,6 +1,6 @@
 # XYenon/agent37-orb-provider
 
-⭐ 3 · Shell · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/XYenon/agent37-orb-provider) · 个人维护
+⭐ 3 · Shell · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/XYenon/agent37-orb-provider) · 个人维护
 
 **让 Amp 自托管 orbs 运行在 Agent37 云沙箱上的 Bash 提供者**
 

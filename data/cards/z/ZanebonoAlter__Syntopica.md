@@ -1,6 +1,6 @@
 # ZanebonoAlter/Syntopica
 
-⭐ 30 · Go · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ZanebonoAlter/Syntopica) · 个人维护 · 中文 README
+⭐ 30 · Go · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ZanebonoAlter/Syntopica) · 个人维护 · 中文 README
 
 **单用户 AI 信息工作台：RSS 文章自动打标归类、按板块泳道追线索**
 

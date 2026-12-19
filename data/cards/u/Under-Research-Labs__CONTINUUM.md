@@ -1,6 +1,6 @@
 # Under-Research-Labs/CONTINUUM
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 组织维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 组织维护 · 中文 README
 
 **为长时运行 AI agent 提供可验证崩溃恢复与状态持久化**
 

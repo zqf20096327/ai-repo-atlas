@@ -1,6 +1,6 @@
 # Kernel-Hunter/vesper
 
-⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kernel-Hunter/vesper) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Kernel-Hunter/vesper) · 个人维护 · 中文 README
 
 **终端与桌面的 AI 编码代理：计划、改码、自检、可撤销**
 

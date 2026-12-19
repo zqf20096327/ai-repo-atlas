@@ -1,6 +1,6 @@
 # google-deepmind/synthid-text
 
-⭐ 1,280 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google-deepmind/synthid-text) · 组织维护
+⭐ 1,281 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google-deepmind/synthid-text) · 组织维护
 
 **LLM 输出文本的水印嵌入与检测参考实现库**
 

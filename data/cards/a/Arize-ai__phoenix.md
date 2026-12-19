@@ -1,10 +1,10 @@
 # Arize-ai/phoenix
 
-⭐ 12,722 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护
+⭐ 12,734 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
 
-**为 AI agent 开发者提供追踪、评估与改进的观测平台**
+**AI agent 的追踪、评测与改进开源平台**
 
-开源的 AI agent 追踪与评估平台：记录 agent 每次运行的模型调用、检索、工具调用等步骤形成 trace，用 LLM/代码/内置评估器对线上流量打分，结合人工标注与用户反馈；将失败 trace 存为数据集并运行实验对比改动效果。提供 playground 侧边对比 prompt 版本、评估测试接入 CI、内置 PXI agent 与 MCP server。基于 OpenTelemetry 构建，框架与厂商无关，支持 Python/TypeScript/Java/Go 接入，通过 pip/Docker/Kubernetes 部署。
+Arize Phoenix 是用于追踪、评测和改进 AI agent 的开源平台。核心工作流：记录每次 agent 运行的逐步 trace（模型调用、检索、工具调用），用 LLM/代码/内置 evaluator、人工标注和用户反馈打分；将失败运行存为数据集样例，通过实验对比变更前后分数，通过后发布并持续对新流量评分。基于 OpenTelemetry 构建，与框架、语言、供应商无关；提供 Python 与 TypeScript 子包（otel/client/evals/cli），支持 pip/uvx 本地运行及 Docker/Kubernetes 团队部署，内置 MCP 服务器与应用内 agent PXI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 记录模型调用、检索与工具调用的 trace，按会话分组并统计成本
-- 项目评估器对线上 span/trace/session 实时打分，结果存为标注
-- 数据集与实验机制对比改动对各评分指标的影响
-- 内置 PXI agent、MCP server 与 px CLI 供人类与编码 agent 查询数据
+- 逐步 trace 记录模型/检索/工具调用，含会话分组与成本累计
+- 项目 evaluator 对实时流量打分，支持 LLM、代码、内置与决策 evaluator
+- 数据集+实验机制对比变更前后分数，评测可写成 pytest/Vitest/Jest 测试进 CI
+- 基于 OpenTelemetry，提供 Python/TypeScript SDK、MCP 服务器与 px CLI
 
 ## 适用场景
 
-- 排查生产环境 agent 运行失败的具体步骤与 token/耗时分布
-- 用失败 trace 构建数据集，在发布前实验验证改动是否有效
-- 在 CI 中以评估测试拦截指标下降的变更
-- 侧边对比多个 prompt 版本的正确性与忠实度评分
+- 排查 agent 生产环境中失败的具体步骤和耗时/token去向
+- 对线上 agent 流量做持续评测并收集人工标注与用户反馈
+- 将生产失败 trace 沉淀为数据集，用实验验证 prompt 或版本变更
+- 在 CI 中运行评测测试，防止 agent 回归
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L51:  Phoenix is an open-source platform to trace, evaluate, and improve AI agents.
-> L169: Phoenix is built on OpenTelemetry and is vendor, language, and framework agnostic. Add the OpenInference instrumen
-> L171:  How your agents connect to Phoenix. Coding agents, custom agents, and app builders send data over OpenTelemetry a
+> L21:  Phoenix is an open-source platform to trace, evaluate, and improve AI agents.
+> L139: Phoenix is built on OpenTelemetry and is vendor, language, and framework agnostic. Add the OpenInference instrumen
+> L143: Popular integrations include agent frameworks (OpenAI Agents SDK, Claude Agent SDK, LangGraph, Vercel AI SDK, Mast
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b782e560d1f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a0f48e301888` · [字段定义](../../DATASET.md)*

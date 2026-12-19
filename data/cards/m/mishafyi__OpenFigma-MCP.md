@@ -1,6 +1,6 @@
 # mishafyi/OpenFigma-MCP
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mishafyi/OpenFigma-MCP) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mishafyi/OpenFigma-MCP) · 个人维护
 
 **让 Claude Code/Cursor 等 MCP 客户端读写 Figma 文件的服务器与插件**
 

@@ -1,6 +1,6 @@
 # GoodyNick/freqai-custom-models
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/GoodyNick/freqai-custom-models) · [官网](https://www.freqtrade.io/en/stable/) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/GoodyNick/freqai-custom-models) · [官网](https://www.freqtrade.io/en/stable/) · 个人维护
 
 **为 Freqtrade FreqAI 提供即拷即用的 LSTM/TCN 自定义模型文件**
 

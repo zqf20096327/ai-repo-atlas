@@ -1,6 +1,6 @@
 # AkiYangDev/mini-deepinfer
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/AkiYangDev/mini-deepinfer) · 个人维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/AkiYangDev/mini-deepinfer) · 个人维护 · 中文 README
 
 **面向 Ascend 910C 的教学型 LLM 推理引擎，还原 DeepInfer 执行设计**
 

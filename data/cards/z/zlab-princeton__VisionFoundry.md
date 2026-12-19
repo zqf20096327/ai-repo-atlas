@@ -1,6 +1,6 @@
 # zlab-princeton/VisionFoundry
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/zlab-princeton/VisionFoundry) · [官网](https://zlab-princeton.github.io/VisionFoundry) · 组织维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/zlab-princeton/VisionFoundry) · [官网](https://zlab-princeton.github.io/VisionFoundry) · 组织维护
 
 **用合成图像教 VLM 视觉感知：数据生成+SFT/GRPO 训练配方**
 

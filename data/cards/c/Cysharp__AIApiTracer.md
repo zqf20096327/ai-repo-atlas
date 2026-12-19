@@ -1,6 +1,6 @@
 # Cysharp/AIApiTracer
 
-⭐ 49 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Cysharp/AIApiTracer) · 组织维护
+⭐ 48 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Cysharp/AIApiTracer) · 组织维护
 
 **本地开发环境的 AI API 反向代理：拦截并追踪 AI 服务请求响应**
 

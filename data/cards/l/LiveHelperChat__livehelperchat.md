@@ -1,6 +1,6 @@
 # LiveHelperChat/livehelperchat
 
-⭐ 2,262 · PHP · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/LiveHelperChat/livehelperchat) · [官网](http://livehelperchat.com) · 个人维护
+⭐ 2,261 · PHP · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/LiveHelperChat/livehelperchat) · [官网](http://livehelperchat.com) · 个人维护
 
 **为网站提供开源在线客服，含音视频与机器人集成**
 

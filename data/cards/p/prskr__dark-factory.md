@@ -1,6 +1,6 @@
 # prskr/dark-factory
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/prskr/dark-factory) · [官网](https://www.dark-factory.eu/) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/prskr/dark-factory) · [官网](https://www.dark-factory.eu/) · 个人维护
 
 **Kubernetes 原生控制平面：在自有集群运行 AI 编码 agent**
 

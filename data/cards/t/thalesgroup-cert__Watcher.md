@@ -1,6 +1,6 @@
 # thalesgroup-cert/Watcher
 
-⭐ 1,538 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/thalesgroup-cert/Watcher) · [官网](https://thalesgroup-cert.github.io/Watcher/) · 组织维护
+⭐ 1,541 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/thalesgroup-cert/Watcher) · [官网](https://thalesgroup-cert.github.io/Watcher/) · 组织维护
 
 **给安全团队的自托管威胁情报与狩猎平台，AI 生成简报**
 

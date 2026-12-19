@@ -1,6 +1,6 @@
 # kingcharleslzy-ai/deepfall
 
-⭐ 7 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · Swift · 推送 2026-12-19 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
 
 **Mac 语音驱动电脑操作 Agent，按快捷键让 DeepSeek 跨应用替你干活**
 

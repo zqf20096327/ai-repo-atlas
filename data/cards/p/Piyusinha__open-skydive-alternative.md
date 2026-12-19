@@ -1,6 +1,6 @@
 # Piyusinha/open-skydive-alternative
 
-⭐ 8 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Piyusinha/open-skydive-alternative) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Piyusinha/open-skydive-alternative) · 个人维护
 
 **macOS 边说边执行的语音电脑操作 agent，开源替代 Skydive**
 

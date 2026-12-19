@@ -1,6 +1,6 @@
 # liu-zhengdong/heinote
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/liu-zhengdong/heinote) · [官网](https://heinote.shrc.babelgo.cn/s/home) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/liu-zhengdong/heinote) · [官网](https://heinote.shrc.babelgo.cn/s/home) · 个人维护 · 中文 README
 
 **给个人与团队的自托管知识库：文档、数据库、协作与 AI Agent 接入**
 

@@ -1,6 +1,6 @@
 # deathcats4/scholar-ppt-cn
 
-⭐ 73 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/deathcats4/scholar-ppt-cn) · 个人维护 · 中文 README
+⭐ 74 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/deathcats4/scholar-ppt-cn) · 个人维护 · 中文 README
 
 **给 Codex/ChatGPT 的中文学术 PPT 生成技能包**
 

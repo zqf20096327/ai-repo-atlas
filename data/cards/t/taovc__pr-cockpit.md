@@ -1,6 +1,6 @@
 # taovc/pr-cockpit
 
-⭐ 484 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/taovc/pr-cockpit) · 个人维护 · 中文 README
+⭐ 485 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/taovc/pr-cockpit) · 个人维护 · 中文 README
 
 **本地 AI PR 审阅工作台：批量审阅仓库 PR，人工把关后发布**
 

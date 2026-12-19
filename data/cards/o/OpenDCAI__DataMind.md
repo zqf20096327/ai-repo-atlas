@@ -1,6 +1,6 @@
 # OpenDCAI/DataMind
 
-⭐ 457 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/OpenDCAI/DataMind) · [官网](https://opendcai.github.io/DataMind-Doc) · 组织维护 · 中文 README
+⭐ 458 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/OpenDCAI/DataMind) · [官网](https://opendcai.github.io/DataMind-Doc) · 组织维护 · 中文 README
 
 **为 Codex agent 提供共享工作区数据层的插件**
 

@@ -1,6 +1,6 @@
 # TaterTotterson/Tater
 
-⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/TaterTotterson/Tater) · [官网](https://taterassistant.com) · 个人维护
+⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/TaterTotterson/Tater) · [官网](https://taterassistant.com) · 个人维护
 
 **本地自托管的 Siri/Alexa 替代语音助手，语音/智能家居/自动化一体化**
 

@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 580 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
+⭐ 580 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
 
-**开源桌面 AI agent：本机运行、自选模型执行文件/邮件/浏览器任务**
+**本地运行的桌面 AI agent 应用：操作文件、收件箱与浏览器做实际工作**
 
-Electron 桌面应用，面向 macOS 与 Windows，在用户本机运行 AI agent，操作文件、文档、浏览器、邮箱与定时任务。关键机制包括访问配置档（Ask for approval 等四档）决定哪些步骤需人工批准、时间线展示每一步操作、本地 git 目录存储可编辑的记忆，以及通过 WhatsApp/Telegram/Slack/Discord 收发消息的定时 bot。模型接入采用自带 API key 或本地模型方式；安装需 macOS 13+/Node.js 24，安装包未经 Apple 公证或 Windows 签名。
+面向 macOS 与 Windows 的开源桌面 AI agent 应用，在用户自己的机器上执行任务：整理文件并生成电子表格、文档、网页与 PDF，分拣邮件并起草回复，在可见浏览器窗口中检索并输出带来源的报告，运行带独立记忆与定时的机器人，接入 Telegram/Slack/Discord/WhatsApp。每个步骤在时间线可见，默认 Ask for approval 档案下工作区内自主运行，越界动作（发送、联网、凭据、导出）需用户批准。通过 API key、OpenRouter 登录或本地 Ollama/LM Studio 选择模型。提供安装脚本与 npm 全局安装，Linux 有无头服务器包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Electron 桌面应用，面向 macOS 与 Windows，在用户本机运行 AI agen
 
 ## 能力要点
 
-- 四档访问配置档与硬限制控制 agent 权限，每个动作实时可见
-- 本地 Ollama/LM Studio、OpenRouter 免登录、ChatGPT 登录或各家 API key 均可切换
-- 记忆以纯 markdown 存于本地 git 文件夹，可读改删
-- 支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置，可经 ACP 调用既有 agent
+- 桌面应用内生成并就地编辑电子表格、文档、deck、网页与 PDF
+- 时间线显示每步操作，访问档案控制哪些动作等待批准
+- 支持 OpenRouter 登录、ChatGPT 登录、API key 与本地 Ollama/LM Studio 模型切换
+- 可从 Hermes、OpenClaw、Claude Code、Cursor 导入配置
 
 ## 适用场景
 
-- 把文件夹里的发票整理成带汇总的表格并直接编辑
-- 邮箱分诊、总结与起草回复，发送前逐条批准
-- 定时 bot 在 Telegram/Slack/Discord 发晨报摘要
-- 可视化浏览器里做调研并输出带来源的报告
+- 把文件夹里的发票整理成带汇总的电子表格
+- 让 agent 分拣邮件、起草回复，发送前由我批准
+- 定时让机器人向 Telegram 或 Slack 发送晨间摘要
+- 完全用本地模型运行，数据不出本机
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e02ebe0d0b16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f1ee3733e894` · [字段定义](../../DATASET.md)*

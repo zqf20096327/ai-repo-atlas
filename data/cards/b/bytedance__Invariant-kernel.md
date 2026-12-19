@@ -1,6 +1,6 @@
 # bytedance/Invariant-kernel
 
-⭐ 36 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/bytedance/Invariant-kernel) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/bytedance/Invariant-kernel) · 组织维护
 
 **面向 LLM 强化学习的位一致 GPU 算子库：消除 rollout 与训练数值不一致**
 

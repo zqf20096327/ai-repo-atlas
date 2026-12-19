@@ -1,6 +1,6 @@
 # zum1nok41513-dotcom/korean-feynman-tutor-skill
 
-⭐ 15 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/korean-feynman-tutor-skill) · 个人维护 · 中文 README
+⭐ 17 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/korean-feynman-tutor-skill) · 个人维护 · 中文 README
 
 **给韩语零基础学习者的费曼五步教学 Agent Skill**
 

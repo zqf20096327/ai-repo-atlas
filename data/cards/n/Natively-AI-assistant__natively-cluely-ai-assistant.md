@@ -1,6 +1,6 @@
 # Natively-AI-assistant/natively-cluely-ai-assistant
 
-⭐ 3,554 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
+⭐ 3,555 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
 **求职者与开会者的桌面 AI 面试助手与会议记录工具**
 

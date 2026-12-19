@@ -1,10 +1,10 @@
 # lymvista/DeskDive
 
-⭐ 3,115 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 组织维护 · 中文 README
+⭐ 3,893 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 个人维护 · 中文 README
 
-**给开发者与桌面用户的 Rust 开源桌面 AI 自动化与屏幕控制工具**
+**给 AI 模型与编码 Agent 提供低延迟桌面控制的开源 Rust 工具**
 
-编译为单个约 17 MB Rust 二进制的桌面自动化工具，提供本地屏幕捕获（1080p p50 5.74 ms）、桌面点击执行与语音/文本交互，支持接入 DeepSeek、Gemini Live、Ollama 或任意 OpenAI 兼容 API 作为规划模型；通过 `deskdive mcp` stdio JSON-RPC 服务器暴露桌面观察与受门控动作，可挂接 Claude Code、Codex、Cursor、OpenCode。内置物理接管暂停、双 Escape 停止、破坏性点击本地 Confirm 门控；默认运行时无 CUDA 依赖，支持 AMD GPU、Apple Silicon 与 CPU 机器。
+以单个约 14–18 MB 二进制运行于 Linux/macOS/Windows，为 AI 模型或既有编码 Agent 提供 X11/Wayland/macOS/Windows 四种桌面后端的屏幕观察、指针键盘控制与穿透 HUD，无需 Electron 外壳。四层架构含常驻守护进程与 5 角色推理路由（仅 Brain 必需，默认 motor/verify 零 CUDA）。安全机制包括物理输入即暂停、双击 Escape 即停、本地 Confirm 门（MCP 调用方无法代批）。支持独立 TUI、18 条 CLI 命令、MCP 注册与本地 ACP 上行，覆盖语音或文本会话。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- `deskdive mcp` stdio JSON-RPC 服务器，暴露 desktop_observe/desktop_act 等 6 个工具
-- 任意模型可插拔：DeepSeek、Gemini Live、Ollama、OpenAI 兼容 API，本地 GPU worker 可选
-- 安全门控：物理鼠标/键盘接管暂停、双 Escape 停止、破坏性点击需本地 Confirm
-- 单文件二进制、零 CUDA 依赖，Windows/macOS/Linux 提供发布包
+- 单二进制约 14–18 MB，覆盖 Linux X11/Wayland、macOS、Windows
+- MCP 模式提供 6 个工具（desktop_observe/desktop_act/overlay_annotate 等）
+- 本地 Confirm 门与物理输入即暂停的安全机制，HUD 自身从截图帧中排除
+- 5 角色推理路由（Speech/Brain/Decide/Motor/Verify），仅 Brain 必需
 
 ## 适用场景
 
-- 让 AI 检查打开的窗口、总结 UI 报错、跨桌面应用填表
-- 把编码 agent 通过 MCP 指向实时浏览器以复现并验证布局修复
-- 用本地 Ollama + Whisper 离线运行，屏幕帧与音频不出本机
+- 让 Claude Code/Codex 等 Agent 直接操作我的桌面完成 GUI 任务
+- 用本地 Ollama 模型做不出机器的桌面自动化会话
+- 在 Linux Wayland/X11 环境给 AI 添加屏幕观察与鼠标键盘控制能力
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L39: DeskDive compiles to a single **~17 MB** native Rust binary with no Electron or Chromium shell. Local desktop opera
-> L131: `deskdive mcp` exposes desktop observation, gated actions, and overlays over newline-delimited JSON-RPC on `stdin`
-> L158: - **Local `Confirm` lock**: Destructive clicks freeze in `Reviewing` until you physically click `Confirm` on the l
+> L26: DeskDive gives any AI model (or existing coding agent) low-latency screen observation, pointer/keyboard control, an
+> L74: |**Coding agent MCP**|`deskdive connect claude-code` Also: `codex`, `opencode`, `cursor`|Registers `deskdive mcp` w
+> L83: DeskDive is split into four layers: entry points (`ui`, `cli`, `mcp`, `uplink`, native HUD/tray), a single-writer r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5298505c3474` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `760d4f5ce44f` · [字段定义](../../DATASET.md)*

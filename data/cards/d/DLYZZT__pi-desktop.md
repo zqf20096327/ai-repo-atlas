@@ -1,6 +1,6 @@
 # DLYZZT/pi-desktop
 
-⭐ 381 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DLYZZT/pi-desktop) · [官网](https://pi-desktop.app) · 个人维护 · 中文 README
+⭐ 382 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DLYZZT/pi-desktop) · [官网](https://pi-desktop.app) · 个人维护 · 中文 README
 
 **为 Pi Coding Agent 提供跨平台桌面工作台的开发者工具**
 

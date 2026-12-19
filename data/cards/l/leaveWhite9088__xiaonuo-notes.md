@@ -1,6 +1,6 @@
 # leaveWhite9088/xiaonuo-notes
 
-⭐ 12 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/leaveWhite9088/xiaonuo-notes) · [官网](https://space.bilibili.com/150452545) · 个人维护 · 中文 README
+⭐ 12 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/leaveWhite9088/xiaonuo-notes) · [官网](https://space.bilibili.com/150452545) · 个人维护 · 中文 README
 
 **B站AI测评与工程教程的视频资料开源归档库**
 

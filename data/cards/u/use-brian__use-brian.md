@@ -1,6 +1,6 @@
 # use-brian/use-brian
 
-⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/use-brian/use-brian) · [官网](https://usebrian.ai) · 组织维护
+⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/use-brian/use-brian) · [官网](https://usebrian.ai) · 组织维护
 
 **团队共享记忆与 AI agent 协作工作台，可托管或自托管**
 

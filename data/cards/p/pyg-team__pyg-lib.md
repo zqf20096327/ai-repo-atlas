@@ -1,6 +1,6 @@
 # pyg-team/pyg-lib
 
-⭐ 244 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/pyg-team/pyg-lib) · [官网](https://pyg-lib.readthedocs.io) · 组织维护
+⭐ 244 · C++ · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/pyg-team/pyg-lib) · [官网](https://pyg-lib.readthedocs.io) · 组织维护
 
 **为 PyG 提供底层图神经网络算子的 C++/CUDA 库**
 

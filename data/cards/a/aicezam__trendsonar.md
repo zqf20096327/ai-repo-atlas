@@ -1,6 +1,6 @@
 # aicezam/trendsonar
 
-⭐ 48 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/aicezam/trendsonar) · [官网](https://ainews.izam.cn) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aicezam/trendsonar) · [官网](https://ainews.izam.cn) · 个人维护 · 中文 README
 
 **新闻热点聚合与舆情分析系统，自动聚类去重生成报告**
 

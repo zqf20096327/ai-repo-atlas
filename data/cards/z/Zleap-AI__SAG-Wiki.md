@@ -1,6 +1,6 @@
 # Zleap-AI/SAG-Wiki
 
-⭐ 2,192 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Zleap-AI/SAG-Wiki) · [官网](https://sag.wiki) · 组织维护 · 中文 README
+⭐ 2,197 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Zleap-AI/SAG-Wiki) · [官网](https://sag.wiki) · 组织维护 · 中文 README
 
 **面向个人与 agent 的本地知识库：索引检索文档并溯源问答**
 

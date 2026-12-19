@@ -1,6 +1,6 @@
 # tonis2/kiln
 
-⭐ 3 · C3 · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/tonis2/kiln) · 个人维护
+⭐ 5 · C3 · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/tonis2/kiln) · 个人维护
 
 **给 AI Agent 用的纯 CPU 无头 3D 游戏资产生成器**
 

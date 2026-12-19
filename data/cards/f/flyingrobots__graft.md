@@ -1,6 +1,6 @@
 # flyingrobots/graft
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/flyingrobots/graft) · [官网](https://www.npmjs.com/package/@flyingrobots/graft) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/flyingrobots/graft) · [官网](https://www.npmjs.com/package/@flyingrobots/graft) · 组织维护
 
 **给编码 agent 提供最小结构化代码视图的上下文治理工具**
 

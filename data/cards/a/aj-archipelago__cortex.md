@@ -1,6 +1,6 @@
 # aj-archipelago/cortex
 
-⭐ 66 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aj-archipelago/cortex) · [官网](https://www.npmjs.com/package/@aj-archipelago/cortex) · 个人维护
+⭐ 67 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/aj-archipelago/cortex) · [官网](https://www.npmjs.com/package/@aj-archipelago/cortex) · 个人维护
 
 **开源 AI 后端控制平面：多模型路由、agent 工具与私有工作区**
 

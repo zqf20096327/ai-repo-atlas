@@ -1,6 +1,6 @@
 # jimoto-no-llm/rustdsh
 
-⭐ 110 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
+⭐ 111 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
 
 **运行 AI agent 的 Rust CLI：连接云 API 或本地 Ollama**
 

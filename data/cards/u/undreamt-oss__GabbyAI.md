@@ -1,6 +1,6 @@
 # undreamt-oss/GabbyAI
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/undreamt-oss/GabbyAI) · [官网](https://docs.undreamt.in/gabby/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/undreamt-oss/GabbyAI) · [官网](https://docs.undreamt.in/gabby/) · 组织维护
 
 **给开发者的 agent 运行时与治理框架：在策略边界内执行任务**
 

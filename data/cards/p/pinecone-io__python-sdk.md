@@ -1,10 +1,10 @@
 # pinecone-io/python-sdk
 
-⭐ 458 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/pinecone-io/python-sdk) · [官网](https://pinecone-io.github.io/python-sdk/) · 组织维护
+⭐ 458 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/pinecone-io/python-sdk) · [官网](https://pinecone-io.github.io/python-sdk/) · 组织维护
 
-**Pinecone 向量数据库的官方 Python 客户端 SDK**
+**为 Python 开发者提供 Pinecone 向量数据库的官方客户端**
 
-为 Pinecone 向量数据库提供 Python 客户端：创建与管理索引、写入与查询记录、运行推理操作。提供同步与 asyncio 异步客户端两种用法；新版以 schema 声明文档索引并通过 index.documents 读写，旧版索引分别使用 upsert/query 或 upsert_records/search 接口；写入为异步生效，检索结果可能非即时可见。要求 Python 3.10+，通过 API key 连接云服务。
+Pinecone 官方 Python SDK，提供客户端从 Python 创建和管理索引、upsert 与查询记录、运行推理操作。支持 schema 声明的文档索引与遗留的 upsert/query 接口，提供基于 asyncio 的异步客户端与上下文管理器。要求 Python 3.10+，通过 pip 安装，使用 API key 认证，配置支持超时设置与 DEBUG 日志。开发端使用 uv 管理依赖、运行测试/类型检查/lint。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同步与 asyncio 异步客户端
-- 文档索引 schema 声明与 documents 读写接口
-- 内置嵌入的集成索引支持
-- uv 管理的开发依赖与单元/集成测试流程
+- 提供同步与 asyncio 异步两套客户端
+- 支持 schema 声明的文档索引（index.documents 读写）
+- 支持内置嵌入的集成索引与推理操作
+- upsert 异步应用，写入后不保证立即可查
 
 ## 适用场景
 
-- 在 Python 应用中接入 Pinecone 向量检索
-- 构建 RAG 应用的向量索引与查询
-- 通过 asyncio 在异步服务中调用 Pinecone
+- 在 Python 应用中接入 Pinecone 向量数据库做检索
+- 构建 RAG 应用中的向量存储与查询环节
+- 从 Python 管理索引的创建与配置
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: The Pinecone Python SDK provides a client for the Pinecone vector database. Use it to create and manage indexes, ups
-> L5: Requires Python 3.10+.
+> L16: pip install pinecone
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `989114fff577` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8a9c6efd7303` · [字段定义](../../DATASET.md)*

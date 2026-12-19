@@ -1,6 +1,6 @@
 # gilsmt/cache-app
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/gilsmt/cache-app) · [官网](https://www.cachd.app) · 个人维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gilsmt/cache-app) · [官网](https://www.cachd.app) · 个人维护
 
 **为重度收藏者整合多平台书签并提供 AI 检索与自动化的个人平台**
 

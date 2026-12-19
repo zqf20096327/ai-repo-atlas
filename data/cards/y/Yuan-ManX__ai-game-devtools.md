@@ -1,10 +1,10 @@
 # Yuan-ManX/ai-game-devtools
 
-⭐ 1,444 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Yuan-ManX/ai-game-devtools) · [官网](https://yuan-manx.github.io/ai-game-devtools/) · 个人维护 · 中文 README
+⭐ 1,445 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yuan-ManX/ai-game-devtools) · [官网](https://yuan-manx.github.io/ai-game-devtools/) · 个人维护 · 中文 README
 
-**面向游戏开发的 AI 工具资源清单：按 LLM、3D、音频等分类收录**
+**AI 游戏开发工具资源清单：汇聚 LLM/3D/音频等工具目录**
 
-以 awesome-list 形式组织的 AI 游戏开发工具聚合清单，目录按 LLM、World Model、Agent、Code、Image、Texture、Shader、3D Model、Animation、Video、Audio、Music、Singing Voice、Analytics 等类别划分，每个条目以表格列出来源、描述、论文链接、支持的游戏引擎与类型。收录对象涵盖大语言模型、多模态模型、Agent 框架及 Unity/Unreal 引擎集成工具等。README 本身为条目索引，不含本产品自身的安装或运行说明；另提供官方网站入口。
+以 awesome-list 形式组织的 AI 游戏开发资源目录，按 LLM、World Model、Agent、代码、图像、纹理、Shader、3D 模型、动画、视频、音频、音乐、歌声与分析等类别收录项目条目，每条含来源、描述、论文链接、支持的游戏引擎（Unity/Godot/Unreal）与类型标注。本体是清单而非工具，无安装运行步骤；另有官方网站入口。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 14+ 类别组织的 AI 游戏开发工具清单
-- 条目附 Paper、Game Engine 支持与类型字段
-- 覆盖 Unity、Unreal、Godot 引擎相关工具条目
-- 提供官方网站入口
+- 按 LLM/Agent/图像/3D/音频/音乐等多类别组织的项目列表
+- 条目标注 Paper、Game Engine（Unity/Godot/Unreal）与 Type 字段
+- 提供官方网站与目录结构（Table of Contents）
 
 ## 适用场景
 
-- 为游戏项目寻找可接入的 AI 工具或模型
-- 按类别浏览游戏开发相关的 LLM 与 Agent 项目
-- 查找 Unity/Unreal 引擎的 AI 集成方案
+- 为游戏项目查找可接入的 AI 工具与模型
+- 按引擎（Unity/Unreal）筛选适配的开发工具
+- 调研游戏开发各环节的 AI 生态覆盖情况
 
 ## 场景标签
 
@@ -38,7 +37,6 @@
 ## 证据(README 行号)
 
 > L7: The ultimate resource hub for AI-powered game development tools. Discover cutting-edge LLMs, World Model, Agent, Cod
-> L15: ## Table of Contents
 > L17: ## Project List
 
 ## 星数曲线
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `043dde68561f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c45c5522248` · [字段定义](../../DATASET.md)*

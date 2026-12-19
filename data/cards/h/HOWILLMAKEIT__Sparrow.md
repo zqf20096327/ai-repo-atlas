@@ -1,6 +1,6 @@
 # HOWILLMAKEIT/Sparrow
 
-⭐ 12 · Python · 推送 2026-04-09 · [GitHub](https://github.com/HOWILLMAKEIT/Sparrow) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-04-09 · [GitHub](https://github.com/HOWILLMAKEIT/Sparrow) · 个人维护 · 中文 README
 
 **给 LLM 学习者的轻量 MoE 模型三阶段训练实验项目（196M/A106M）**
 

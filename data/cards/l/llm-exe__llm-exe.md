@@ -1,6 +1,6 @@
 # llm-exe/llm-exe
 
-⭐ 139 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/llm-exe/llm-exe) · [官网](https://llm-exe.com) · 个人维护
+⭐ 139 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/llm-exe/llm-exe) · [官网](https://llm-exe.com) · 个人维护
 
 **TypeScript 库：简化 LLM 应用的构建与维护**
 

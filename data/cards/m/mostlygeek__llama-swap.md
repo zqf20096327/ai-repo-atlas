@@ -1,10 +1,10 @@
 # mostlygeek/llama-swap
 
-⭐ 6,533 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mostlygeek/llama-swap) · [官网](https://llama-swap.ai) · 个人维护
+⭐ 6,542 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mostlygeek/llama-swap) · [官网](https://llama-swap.ai) · 个人维护
 
-**本地多 AI 服务器按需热切换的代理层**
+**本地 AI 服务器的模型按需热切换代理：一个二进制管理多模型运行**
 
-以单个 Go 编译的二进制加一份配置文件运行，作为代理在多个本地推理服务器之间按需启动、切换和卸载模型。透明代理 OpenAI API（completions/chat/embeddings/audio/images/realtime）、Anthropic API（messages）、llama-server 扩展端点及 SDAPI 图像端点，请求到达时自动拉起对应模型进程，支持 ttl 自动卸载、profiles 运行时切换路由、并发模型 swap matrix、API key 访问控制、Prometheus metrics、远程日志流和内置 Web UI（含 Playground）。零外部依赖，支持 Docker/Podman 容器化推理后端。
+用 Go 编写的代理层，运行在本地推理服务器之前，按请求自动启动、切换和卸载模型；单二进制加单个 config.yaml 即可部署，无外部依赖。支持 OpenAI 与 Anthropic API 端点、llama-server 扩展端点、SDAPI 与 ComfyUI，提供 Web UI、Profile 路由、swap matrix 并发矩阵、TTL 自动卸载、日志流、Prometheus 指标与 API key 访问控制。安装途径覆盖 Docker、Homebrew、MacPorts、WinGet、预编译二进制与源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一二进制 + 单一配置文件，零外部依赖
-- 按需热切换多推理服务器，支持 ttl 自动卸载与并发 swap matrix
-- 代理 OpenAI/Anthropic API 及 llama-server、SDAPI、audio.cpp、ComfyUI 端点
-- Web UI（/ui）含 Playground、请求指标与日志实时流
+- 按需自动启停本地推理服务器，支持 TTL 自动卸载与并发 swap matrix DSL
+- 代理 OpenAI/Anthropic/llama-server/SDAPI/ComfyUI 端点
+- Web UI 含 Playground、请求指标与日志实时流
+- 单二进制零外部依赖，Docker/Podman、Kubernetes 环境变量配置支持
 
 ## 适用场景
 
-- 在单机上运行多个大模型并按需自动切换加载
-- 统一 OpenAI 兼容接口访问 llama.cpp/vllm 等多种本地推理后端
-- 通过 profiles 按场景切换模型路由并设置自动卸载策略
-- 用 Prometheus 指标和日志流监控本地推理服务运行状态
+- 在本机按需运行多个本地模型并自动切换
+- 为多个推理后端提供统一的 OpenAI API 入口
+- 限制访问并监控本地推理服务的日志与 GPU 指标
 
 ## 场景标签
 
-`模型网关` `推理引擎` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: Run multiple generative AI models on your machine and hot-swap between them on demand. llama-swap works with any Ope
 > L19: - ✅ On-demand model switching for many local AI servers (llama.cpp + forks, vllm, stable-diffusion.cpp, audio.cpp, 
+> L50: - ✅ llama-swap API
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `feb2b001ce3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ded1ecd7fd0e` · [字段定义](../../DATASET.md)*

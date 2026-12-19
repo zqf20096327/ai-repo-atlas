@@ -1,6 +1,6 @@
 # aunysillyme/agent-personalizer
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aunysillyme/agent-personalizer) · [官网](https://agent-personalizer.aunysillyme.dev) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aunysillyme/agent-personalizer) · [官网](https://agent-personalizer.aunysillyme.dev) · 个人维护
 
 **从单一源为多个 AI 客户端生成并同步自定义指令**
 

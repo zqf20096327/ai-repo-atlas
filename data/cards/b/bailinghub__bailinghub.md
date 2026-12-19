@@ -1,6 +1,6 @@
 # bailinghub/bailinghub
 
-⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
+⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
 
 **自托管 Agent 业务执行中枢：让 Agent 安全操作现有后台**
 

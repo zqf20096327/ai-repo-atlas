@@ -1,6 +1,6 @@
 # Forlives/relay-api-hub
 
-⭐ 11 · TypeScript · 推送 2026-04-29 · [GitHub](https://github.com/Forlives/relay-api-hub) · [官网](https://detect.713812.xyz) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · 推送 2026-04-29 · [GitHub](https://github.com/Forlives/relay-api-hub) · [官网](https://detect.713812.xyz) · 个人维护 · 中文 README
 
 **检测 AI API 中转站是否用廉价模型冒充原模型**
 

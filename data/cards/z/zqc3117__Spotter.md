@@ -1,6 +1,6 @@
 # zqc3117/Spotter
 
-⭐ 255 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zqc3117/Spotter) · [官网](https://zqc3117.github.io/Spotter/) · 个人维护 · 中文 README
+⭐ 249 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zqc3117/Spotter) · [官网](https://zqc3117.github.io/Spotter/) · 个人维护 · 中文 README
 
 **机器人操作评测框架：VLM 仅在确认错误时介入修复**
 

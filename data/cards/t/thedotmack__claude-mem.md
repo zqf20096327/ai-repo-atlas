@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 123,330 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
+⭐ 123,442 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护 · 中文 README
 
-**给编码 Agent 提供跨会话持久记忆的插件**
+**为编程 agent 提供跨会话持久记忆的插件工具**
 
-在编码 Agent 旁运行一个记录型 worker：会话中的操作被压缩为观察记录存入本机 ~/.claude-mem，下次会话自动注入上下文索引，并按需检索详情。通过 npx 安装器或插件市场接入 13+ 个 Agent（Claude Code、Codex、Cursor、OpenCode 等），部分 Agent 仅支持记忆检索。提供本地 Web 工作台（请求、焦点区、规则管理），Cloud Sync 为可选付费服务（30 天试用后 $12/月），隐私块与遥测可关闭。
+Claude-Mem 在用户的编程 agent 旁边运行一个记录型 agent，把会话中的操作压缩为观察记录存入本地 ~/.claude-mem，下次会话注入相关上下文。安装器自动发现机器上的受支持 agent 并注册 hooks 与 worker 服务；本地 worker 提供 My Work 页面（请求列表、focus 区域、规则管理、记忆搜索）。支持 13+ 个 agent 接入，部分 agent 仅支持记忆搜索而不记录会话；Cloud Sync 为可选订阅服务（30 天试用后 $12/月），数据默认保存在本机。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 旁路 Agent 自动记录会话并压缩为观察，下一会话自动注入上下文
-- 支持 13+ 编码 Agent 接入，部分仅提供记忆搜索
-- 本地 Web 工作台：请求列表、焦点区、可批准的 My Rules
-- <private> 块在存储与同步前移除敏感内容，遥测可禁用
+- 会话观察自动记录并压缩为分层索引，按需拉取详情
+- npx 一条命令安装器自动发现并配置多个 agent
+- mem-search 技能按 index/timeline/details 三步检索项目历史
+- <private> 块在存储、搜索和同步前被移除
 
 ## 适用场景
 
-- 让 Claude Code 新会话延续上次会话的修复记录与决策
-- 多设备间同步 Agent 工作记忆
-- 在 Web 界面查看各 Agent 正在处理的请求与待办
+- 让编程 agent 记住上次会话修复过的问题和决定
+- 在本地查看各 agent 的待办请求与工作状态
+- 团队共享部分工作记忆与连接的应用
 
 ## 场景标签
 
@@ -45,7 +45,8 @@
 ## 证据(README 行号)
 
 > L104:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
-> L211: - 🧠 **The next session starts where the last one left off.** Each session opens with a compact index of past obser
+> L108: **Installing for someone as an AI agent?** If the user is available, run `npx claude-mem install --setup browser` 
+> L114: The installer finds the agents on your machine and asks which ones to set up. Then just start working: observation
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `998a8f29db0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bc2988aea8ba` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # lucidrains/pi-zero-pytorch
 
-⭐ 589 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucidrains/pi-zero-pytorch) · 个人维护
+⭐ 589 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lucidrains/pi-zero-pytorch) · 个人维护
 
 **π₀ 机器人基础模型架构的 PyTorch 独立实现库**
 

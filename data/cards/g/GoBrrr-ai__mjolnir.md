@@ -1,6 +1,6 @@
 # GoBrrr-ai/mjolnir
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/GoBrrr-ai/mjolnir) · [官网](https://gobrrr-ai.github.io/mjolnir/) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/GoBrrr-ai/mjolnir) · [官网](https://gobrrr-ai.github.io/mjolnir/) · 组织维护
 
 **面向边缘 GPU 的 LLM 推理服务优化镜像、内核与 CLI**
 

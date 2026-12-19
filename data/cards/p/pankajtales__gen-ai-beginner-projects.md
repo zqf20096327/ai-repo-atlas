@@ -1,6 +1,6 @@
 # pankajtales/gen-ai-beginner-projects
 
-⭐ 15 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/pankajtales/gen-ai-beginner-projects) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/pankajtales/gen-ai-beginner-projects) · 个人维护
 
 **生成式 AI 初学者实战项目集合：动手学提示工程/RAG/Agent**
 

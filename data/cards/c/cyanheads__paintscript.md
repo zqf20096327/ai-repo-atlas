@@ -1,6 +1,6 @@
 # cyanheads/paintscript
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/cyanheads/paintscript) · [官网](https://www.npmjs.com/package/paintscript) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/cyanheads/paintscript) · [官网](https://www.npmjs.com/package/paintscript) · 个人维护
 
 **让 AI 模型用 JavaScript 脚本模拟真实颜料作画的引擎**
 

@@ -1,6 +1,6 @@
 # Palm1r/llmqore
 
-⭐ 57 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
+⭐ 58 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
 
 **给 Qt/C++ 开发者接入 LLM、MCP 与编码代理的库**
 

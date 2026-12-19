@@ -1,6 +1,6 @@
 # KyaniteHQ/threadsift
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/KyaniteHQ/threadsift) · 组织维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/KyaniteHQ/threadsift) · 组织维护
 
 **自托管的个人阅读库：贴入链接，agent 提炼要点并生成小型 wiki**
 

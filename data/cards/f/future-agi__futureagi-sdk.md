@@ -1,6 +1,6 @@
 # future-agi/futureagi-sdk
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/future-agi/futureagi-sdk) · [官网](https://app.futureagi.com) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/future-agi/futureagi-sdk) · [官网](https://app.futureagi.com) · 组织维护
 
 **AI 评估/提示词管理/可观测性 SDK，面向开发 AI 应用的团队**
 

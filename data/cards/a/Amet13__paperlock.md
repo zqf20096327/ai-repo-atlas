@@ -1,6 +1,6 @@
 # Amet13/paperlock
 
-⭐ 58 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
+⭐ 58 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
 
 **将 LaTeX 论文数字与实验结果文件绑定核验的 CLI 工具**
 

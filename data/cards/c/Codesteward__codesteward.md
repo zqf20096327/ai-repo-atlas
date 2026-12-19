@@ -1,6 +1,6 @@
 # Codesteward/codesteward
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Codesteward/codesteward) · [官网](https://docs.codesteward.ai/) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Codesteward/codesteward) · [官网](https://docs.codesteward.ai/) · 组织维护
 
 **自托管的 AI 代码评审平台：PR 门禁 + 分支治理**
 

@@ -1,6 +1,6 @@
 # railwise-cn/tender-master
 
-⭐ 17 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/railwise-cn/tender-master) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/railwise-cn/tender-master) · 组织维护 · 中文 README
 
 **供 coding agent 调用的招投标技术标编制 Skill 与智能体**
 

@@ -1,6 +1,6 @@
 # Naruto859/MugenRoutes
 
-⭐ 3 · Python · 推送 2026-12-10 · [GitHub](https://github.com/Naruto859/MugenRoutes) · 个人维护
+⭐ 3 · Python · 推送 2026-12-19 · [GitHub](https://github.com/Naruto859/MugenRoutes) · 个人维护
 
 **自托管 LLM API 网关：管理上游、密钥轮换与代理路由**
 

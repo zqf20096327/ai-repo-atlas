@@ -1,6 +1,6 @@
 # Fangx-AI/fangxin-skills
 
-⭐ 1,077 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
+⭐ 1,033 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
 
 **给一人公司实践者提供可安装的 Agent Skills 与实战记录**
 

@@ -1,6 +1,6 @@
 # open-mmlab/PowerPaint
 
-⭐ 1,123 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/open-mmlab/PowerPaint) · [官网](https://powerpaint.github.io/) · 组织维护 · 中文 README
+⭐ 1,124 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/open-mmlab/PowerPaint) · [官网](https://powerpaint.github.io/) · 组织维护 · 中文 README
 
 **单模型图像修补：插入/移除物体、外扩、形状可控生成**
 

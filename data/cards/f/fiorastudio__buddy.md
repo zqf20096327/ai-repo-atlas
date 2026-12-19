@@ -1,6 +1,6 @@
 # fiorastudio/buddy
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
+⭐ 120 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
 **为 AI 编程客户端提供跨会话虚拟宠物伴侣与推理守护的 MCP 服务器**
 

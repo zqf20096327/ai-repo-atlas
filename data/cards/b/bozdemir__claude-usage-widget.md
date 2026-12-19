@@ -1,6 +1,6 @@
 # bozdemir/claude-usage-widget
 
-⭐ 90 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/bozdemir/claude-usage-widget) · [官网](https://pypi.org/project/claude-usage-widget/) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/bozdemir/claude-usage-widget) · [官网](https://pypi.org/project/claude-usage-widget/) · 个人维护
 
 **给 Claude Code 用户的桌面用量悬浮窗：显示额度、成本与燃烧率告警**
 

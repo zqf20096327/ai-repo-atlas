@@ -1,6 +1,6 @@
 # TTDiang2/TT_Persona
 
-⭐ 93 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
+⭐ 100 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
 
 **给本地大模型换性格的实验台：激活转向+神经元干预**
 

@@ -1,6 +1,6 @@
 # ShuaiKeAng/OpenSuperCV
 
-⭐ 49 · C# · MIT · 推送 2026-09-13 · [GitHub](https://github.com/ShuaiKeAng/OpenSuperCV) · 个人维护 · 中文 README
+⭐ 47 · C# · MIT · 推送 2026-09-13 · [GitHub](https://github.com/ShuaiKeAng/OpenSuperCV) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 剪贴板：自动收集、检索并在旁处理复制内容**
 

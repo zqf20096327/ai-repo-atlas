@@ -1,6 +1,6 @@
 # 7sen1ot/ClawGod_Y
 
-⭐ 165 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/7sen1ot/ClawGod_Y) · [官网](https://github.com/7sen1ot/ClawGod_Y) · 个人维护 · 中文 README
+⭐ 166 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/7sen1ot/ClawGod_Y) · [官网](https://github.com/7sen1ot/ClawGod_Y) · 个人维护 · 中文 README
 
 **给安全测试者提供 Claude Code 补丁运行时的启动器**
 

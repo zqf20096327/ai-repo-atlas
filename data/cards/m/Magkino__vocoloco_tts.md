@@ -1,6 +1,6 @@
 # Magkino/vocoloco_tts
 
-⭐ 26 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Magkino/vocoloco_tts) · [官网](https://magkino.github.io/vocoloco_tts/) · 个人维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Magkino/vocoloco_tts) · [官网](https://magkino.github.io/vocoloco_tts/) · 个人维护
 
 **浏览器内本地运行的文本转语音与声音克隆 Web 应用**
 

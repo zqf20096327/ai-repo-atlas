@@ -1,6 +1,6 @@
 # dvarahq/dvara-ai-gateway
 
-⭐ 10 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dvarahq/dvara-ai-gateway) · [官网](https://dvarahq.com) · 组织维护
+⭐ 10 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dvarahq/dvara-ai-gateway) · [官网](https://dvarahq.com) · 组织维护
 
 **开源 LLM 网关：策略、PII 脱敏、护栏与审计日志**
 

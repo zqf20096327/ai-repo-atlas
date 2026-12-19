@@ -1,6 +1,6 @@
 # zerogpt-net/zerogpt-api
 
-⭐ 15 · PHP · 推送 2026-12-07 · [GitHub](https://github.com/zerogpt-net/zerogpt-api) · [官网](https://zerogpt.net) · 组织维护
+⭐ 15 · PHP · 推送 2026-12-19 · [GitHub](https://github.com/zerogpt-net/zerogpt-api) · [官网](https://zerogpt.net) · 组织维护
 
 **开发者：调用 REST 端点检测文本是 AI 生成还是人工撰写**
 

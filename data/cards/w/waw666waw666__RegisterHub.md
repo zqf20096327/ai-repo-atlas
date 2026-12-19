@@ -1,35 +1,35 @@
 # waw666waw666/RegisterHub
 
-⭐ 525 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
+⭐ 532 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
 
-**给自动化注册工程提供零依赖工作台与 AI Agent 写适配器的框架**
+**给做账号自动化注册的用户一个零依赖 AI Agent 工作台**
 
-账号生命周期自动化框架，提供零 Docker、零 Node.js、纯 Python 标准库驱动的 Web 工作台与 CLI。内置流式 AI Agent 支持 OpenAI/Anthropic/Gemini 原生 REST 协议，通过探测 URL、分析 HAR、写适配器、试跑核验等 24 项工具自动为新站编写注册适配器；并内置加密邮箱池、代理池、离线 OpenCV 滑块求解与混合取票机制。面向账号自动化与协议研究者，主仓库不含商业站点硬编码，附带 6 个独立实战派生仓库。
+基于 Playwright 与纯 Python 标准库的账号注册自动化框架，内含可视化 Web 工作台（端口 18886）、流式 AI Agent（24 项工具、HAR 录制分析、适配器自动生成与 AST 校验）、本地 SQLite 加密邮箱池与代理池，以及 OpenCV 滑块求解与真机过盾取票机制。主仓库不带商业站点硬编码，提供 demo 靶场与 _template 模板；通过 git clone 后运行 python main.py 启动。开源版为 Apache-2.0 单线程串行执行，多并发批跑、定时补货等能力划入 Pro 商业版。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置流式 AI Agent：探测、写适配器、试跑、核验的自动闭环（24 项工具）
-- 内置加密邮箱池（Outlook OAuth2/iCloud/IMAP）与代理池（含出口 IP 打分）
-- 零 Docker、纯 Python 标准库驱动，双击脚本即可启动 Web 工作台
-- 真机过盾混合取票：Turnstile/reCAPTCHA/Cloudflare 5 秒盾取票后切回纯协议提交
+- 内置流式 AI Agent：探测目标站、自动编写并校验注册适配器、试跑自愈闭环
+- 内置加密邮箱池（Outlook OAuth2 / iCloud / IMAP）与代理池（静态/住宅/API 提取源）
+- 混合取票机制：Turnstile / reCAPTCHA / Cloudflare 盾真机取票后切回纯协议提交
+- Token 消耗看板与批次体检指标（成号率 / p95 / 失败分布）
 
 ## 适用场景
 
-- 授权环境下测试网站注册表单自动化流程
-- 用 AI Agent 快速为新站点生成适配器骨架并验收
-- 统一管理批量邮箱与代理资源并做测活打分
+- 在授权测试环境下为新站点自动生成注册适配器
+- 统一管理邮箱池与代理池并批量验证凭据
+- 通过 Web 工作台监控注册任务的耗时与成功率
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L39: 传统自动化脚本往往只有命令行黑框、硬绑死单个网站、或者强依赖一整套 Docker / 第三方收费打码接码平台。**RegisterHub 开源社区版** 把整套生产级工作台做成**零 Docker、零 Node.js、纯 Pyth
+> L3:  零依赖可视化 Web 工作台 · 全自主流式 AI Agent · 工业级账号自动化注册框架
 > L46: - **真能自主跑通新站的内置流式 AI Agent**：
+> L162: 开源社区版已完整开放零依赖 Web 工作台、全自主流式 AI Agent、内置加密双池与全部核心引擎，**个人学习研究与单路开发 100% 免费够用**。若你需要多并发批跑、无人值守补货与团队级网关纳管，可选择 **AutoRe
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d21105a19bd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `820751732946` · [字段定义](../../DATASET.md)*

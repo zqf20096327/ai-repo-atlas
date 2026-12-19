@@ -1,6 +1,6 @@
 # mattermost/mattermost-plugin-agents
 
-⭐ 259 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/mattermost/mattermost-plugin-agents) · [官网](https://mattermost.com/copilot) · 组织维护
+⭐ 259 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mattermost/mattermost-plugin-agents) · [官网](https://mattermost.com/copilot) · 组织维护
 
 **给 Mattermost 加 AI agents 与 MCP 服务的插件**
 

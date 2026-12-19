@@ -1,6 +1,6 @@
 # Joelorbit/code-review
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Joelorbit/code-review) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Joelorbit/code-review) · 个人维护
 
 **GitHub PR 与终端的 AI 代码审查器：行级评论与合并门禁**
 

@@ -1,6 +1,6 @@
 # beizheguangdexiangrikui/SunflowerFlow
 
-⭐ 3 · 推送 2026-11-09 · [GitHub](https://github.com/beizheguangdexiangrikui/SunflowerFlow) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 桌面端 AI 社交机器人：接 QQ/微信/抖音/B站按人设回话**
 

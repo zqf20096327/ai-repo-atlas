@@ -1,6 +1,6 @@
 # axiads/purr
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/axiads/purr) · [官网](https://purr.axiads.com) · 组织维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/axiads/purr) · [官网](https://purr.axiads.com) · 组织维护
 
 **本地优先的桌面 AI agent：聊天、文档与代码，本地运行**
 

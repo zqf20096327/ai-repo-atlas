@@ -1,10 +1,10 @@
 # nicedreamzapp/claude-code-local
 
-⭐ 3,669 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
+⭐ 3,670 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**用完 Claude Code 限额后无缝切到本地模型继续编程的工具**
+**让 Claude Code 在额度用尽后接本地模型继续工作的代理服务器**
 
-核心是一个 Python 代理服务器（proxy/server.py），用 Apple MLX（Linux/Windows 走 llama.cpp）在本地运行开源模型，直接以 Anthropic Messages API 格式响应 Claude Code，并做工具调用 JSON 修复与 prompt 缓存复用。配套 keepgoing 命令在同终端恢复上次 Claude Code 会话（可选 OpenRouter 免费云模型），setup 按内存自动选模型，doctor 脚本检查环境，另有语音、浏览器、手机等可选拓展。
+一个 Python 代理服务器（proxy/server.py），以 Anthropic Messages API 格式响应 Claude Code 请求，后端接 Apple MLX（Mac）或 llama.cpp（Linux/Windows）运行的本地开源模型，无需 API key。附带的 keepgoing 命令可在退出 Claude Code 后恢复上一段对话到本地或免费云模型；setup 脚本按内存选择模型；doctor 脚本做环境体检。要求 Apple Silicon 或 PC、Python 3.12、Claude Code，8 GB 内存即可运行小模型。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 本地服务器直接说 Anthropic API 协议，Claude Code 无需 API key 即可接入
-- 8 个本地模型 36 个真实业务任务的公开评测，Qwen4 35B-A3B 得分 94.3%
-- keep going 命令延续原 Claude Code 会话到本地或免费云模型
-- 按 Mac 内存自动选择 2B 到 27B 档位的模型，8 GB 起可用
+- 服务器直接讲 Anthropic API 格式，中间无需转换层
+- 自动把各家模型工具调用格式转译为 Claude Code 工具调用并修复损坏 JSON
+- keepgoing 命令在原终端恢复上一段 Claude Code 对话
+- 安装脚本按 Mac 内存自动选择适配模型
 
 ## 适用场景
 
-- Claude 用量达到 5 小时或每周限额时继续在本地写代码
-- 离线/隐私敏感环境下保持 Claude Code 工作流
-- 代码与对话数据不出本机
+- Claude Code 用量达到 5 小时或每周限额时继续编码
+- 在无网/离线环境下使用 Claude Code 工作流
+- 代码不出本机的隐私场景开发
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `03f0180aaf7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f6e374763dda` · [字段定义](../../DATASET.md)*

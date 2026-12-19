@@ -1,6 +1,6 @@
 # developerz-ai/spec-lang
 
-⭐ 3 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/developerz-ai/spec-lang) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/developerz-ai/spec-lang) · 个人维护
 
 **面向编程 Agent 的可执行伪代码语言：写逻辑与测试即验证**
 

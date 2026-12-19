@@ -1,6 +1,6 @@
 # Tralser/synodia
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Tralser/synodia) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Tralser/synodia) · 个人维护
 
 **把已有的 AI 订阅与本地模型协调为一个团队的桌面应用/CLI**
 

@@ -1,6 +1,6 @@
 # jamesarslan/local-agent-workbench
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jamesarslan/local-agent-workbench) · [官网](https://jamesarslan.github.io/local-agent-workbench/) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/jamesarslan/local-agent-workbench) · [官网](https://jamesarslan.github.io/local-agent-workbench/) · 个人维护
 
 **按项目文件夹启动编程 agent 的桌面应用，自选模型运行位置**
 
@@ -11,7 +11,7 @@ Electron+Python 桌面应用（v0.6.1，MIT），让用户为每个项目文件�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

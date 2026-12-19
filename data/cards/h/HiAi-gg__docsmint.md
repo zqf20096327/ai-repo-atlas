@@ -1,6 +1,6 @@
 # HiAi-gg/docsmint
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 组织维护
+⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 组织维护
 
 **给个人与 AI agent 用的自托管知识库：编辑、检索、MCP 接入**
 

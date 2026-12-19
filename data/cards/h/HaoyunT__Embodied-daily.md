@@ -1,6 +1,6 @@
 # HaoyunT/Embodied-daily
 
-⭐ 45 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HaoyunT/Embodied-daily) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HaoyunT/Embodied-daily) · 个人维护
 
 **每日精选具身智能 arXiv 论文的 AI 日报工具**
 

@@ -1,6 +1,6 @@
 # jarojarojaro-jaro/7900-xtx
 
-⭐ 15 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jarojarojaro-jaro/7900-xtx) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jarojarojaro-jaro/7900-xtx) · 个人维护
 
 **AMD RX 7900 XTX 单卡本地 LLM 搭建与基准教程**
 

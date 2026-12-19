@@ -1,6 +1,6 @@
 # marcus/td
 
-⭐ 262 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/marcus/td) · 个人维护
+⭐ 263 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/marcus/td) · 个人维护
 
 **AI 编码会话的任务追踪 CLI：跨会话交接状态**
 

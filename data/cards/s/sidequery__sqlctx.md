@@ -1,6 +1,6 @@
 # sidequery/sqlctx
 
-⭐ 150 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/sidequery/sqlctx) · [官网](https://sidemantic.com) · 组织维护
+⭐ 150 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/sidequery/sqlctx) · [官网](https://sidemantic.com) · 组织维护
 
 **语义层运行时：让 SQL/BI/AI agent 统一查询治理指标**
 

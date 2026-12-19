@@ -1,6 +1,6 @@
 # qufei1993/skills-hub
 
-⭐ 1,935 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/qufei1993/skills-hub) · [官网](https://aiskillshub.link) · 个人维护 · 中文 README
+⭐ 1,936 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/qufei1993/skills-hub) · [官网](https://aiskillshub.link) · 个人维护 · 中文 README
 
 **跨平台桌面应用，统一管理并同步 Agent Skills 到多个 AI 编码工具**
 

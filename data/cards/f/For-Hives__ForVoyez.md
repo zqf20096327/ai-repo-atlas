@@ -1,6 +1,6 @@
 # For-Hives/ForVoyez
 
-⭐ 13 · JavaScript · 推送 2026-11-20 · [GitHub](https://github.com/For-Hives/ForVoyez) · [官网](https://forvoyez.com/) · 组织维护
+⭐ 13 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/For-Hives/ForVoyez) · [官网](https://forvoyez.com/) · 组织维护
 
 **为图片自动生成 SEO 元数据（替代文本/标题/说明）的 SaaS 平台**
 

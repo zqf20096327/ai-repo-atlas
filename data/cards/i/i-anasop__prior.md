@@ -1,6 +1,6 @@
 # i-anasop/prior
 
-⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/i-anasop/prior) · [官网](https://i-anasop.github.io/prior/) · 组织维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/i-anasop/prior) · [官网](https://i-anasop.github.io/prior/) · 组织维护
 
 **可解释学生流失概率估算器：贝叶斯模型+浏览器端问答应用**
 

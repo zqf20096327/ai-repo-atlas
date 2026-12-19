@@ -1,6 +1,6 @@
 # VanGong1999/screen-creative-skills
 
-⭐ 558 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/VanGong1999/screen-creative-skills) · 个人维护 · 中文 README
+⭐ 560 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/VanGong1999/screen-creative-skills) · 个人维护 · 中文 README
 
 **面向影视创作者的 31 个影视创作评估 Agent Skills 集合**
 

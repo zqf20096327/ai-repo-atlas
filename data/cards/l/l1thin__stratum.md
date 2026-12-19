@@ -1,6 +1,6 @@
 # l1thin/stratum
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/l1thin/stratum) · [官网](https://l1thin.github.io/stratum/) · 个人维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/l1thin/stratum) · [官网](https://l1thin.github.io/stratum/) · 个人维护
 
 **AI 图像分解工具：把平面图/生成图转成可编辑分层 PSD**
 

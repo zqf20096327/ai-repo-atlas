@@ -1,6 +1,6 @@
 # github/evals
 
-⭐ 44 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/github/evals) · [官网](https://aka.ms/evals) · 组织维护
+⭐ 46 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/github/evals) · [官网](https://aka.ms/evals) · 组织维护
 
 **为 Copilot 定制化提供可重复评测的工具**
 

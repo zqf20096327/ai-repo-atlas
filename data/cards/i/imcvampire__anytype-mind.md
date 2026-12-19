@@ -1,6 +1,6 @@
 # imcvampire/anytype-mind
 
-⭐ 28 · Shell · MIT · 推送 2026-04-07 · [GitHub](https://github.com/imcvampire/anytype-mind) · 个人维护
+⭐ 29 · Shell · MIT · 推送 2026-04-07 · [GitHub](https://github.com/imcvampire/anytype-mind) · 个人维护
 
 **给 AI 编码助手接入 Anytype 结构化记忆库的技能包**
 

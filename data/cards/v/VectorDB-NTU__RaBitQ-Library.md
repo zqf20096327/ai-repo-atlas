@@ -1,6 +1,6 @@
 # VectorDB-NTU/RaBitQ-Library
 
-⭐ 304 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VectorDB-NTU/RaBitQ-Library) · [官网](https://vectordb-ntu.github.io/RaBitQ-Library/) · 组织维护
+⭐ 304 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/VectorDB-NTU/RaBitQ-Library) · [官网](https://vectordb-ntu.github.io/RaBitQ-Library/) · 组织维护
 
 **为开发者提供 RaBitQ 向量量化与近似最近邻搜索库**
 

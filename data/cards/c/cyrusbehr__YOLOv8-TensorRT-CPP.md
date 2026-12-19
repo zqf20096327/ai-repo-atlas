@@ -1,6 +1,6 @@
 # cyrusbehr/YOLOv8-TensorRT-CPP
 
-⭐ 736 · C++ · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cyrusbehr/YOLOv8-TensorRT-CPP) · 个人维护
+⭐ 737 · C++ · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cyrusbehr/YOLOv8-TensorRT-CPP) · 个人维护
 
 **TensorRT C++ 实现 YOLOv8：GPU 上跑检测/分割/姿态估计**
 

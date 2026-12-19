@@ -1,6 +1,6 @@
 # gmidave/ai-motion-studio
 
-⭐ 48 · Shell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/gmidave/ai-motion-studio) · [官网](https://x.com/GMIDave) · 个人维护
+⭐ 170 · Shell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/gmidave/ai-motion-studio) · [官网](https://x.com/GMIDave) · 个人维护
 
 **为编程 Agent 提供 38 个开源动效/3D/音频工具的统一控制面**
 

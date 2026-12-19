@@ -1,6 +1,6 @@
 # lattice1992/Activity2Context-for-openclaw
 
-⭐ 18 · PowerShell · 推送 2026-03-25 · [GitHub](https://github.com/lattice1992/Activity2Context-for-openclaw) · 个人维护 · 中文 README
+⭐ 17 · PowerShell · 推送 2026-03-25 · [GitHub](https://github.com/lattice1992/Activity2Context-for-openclaw) · 个人维护 · 中文 README
 
 **把本地活动转为上下文注入 OpenClaw 的运行时钩子**
 

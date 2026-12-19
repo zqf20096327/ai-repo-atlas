@@ -1,6 +1,6 @@
 # D3-vin/Zcode2Api
 
-⭐ 67 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/D3-vin/Zcode2Api) · [官网](https://t.me/D3_vin) · 个人维护
+⭐ 66 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/D3-vin/Zcode2Api) · [官网](https://t.me/D3_vin) · 个人维护
 
 **为 Z.AI（ZCode）账号提供 OpenAI/Anthropic 兼容代理的网关**
 

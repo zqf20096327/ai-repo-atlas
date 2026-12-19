@@ -1,6 +1,6 @@
 # johnbean393/Sidekick
 
-⭐ 3,326 · Swift · MIT · 推送 2026-09-30 · [GitHub](https://github.com/johnbean393/Sidekick) · [官网](https://johnbean393.github.io/Sidekick/) · 个人维护
+⭐ 3,325 · Swift · MIT · 推送 2026-09-30 · [GitHub](https://github.com/johnbean393/Sidekick) · [官网](https://johnbean393.github.io/Sidekick/) · 个人维护
 
 **macOS 本地 LLM 聊天应用：离线对话并引用本机文件与网页**
 

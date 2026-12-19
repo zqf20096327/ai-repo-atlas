@@ -1,6 +1,6 @@
 # voygr-tech/placecall
 
-⭐ 124 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
+⭐ 124 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
 **让 agent 拨打美国商家电话完成预订、询价并返回结果与转录**
 

@@ -1,6 +1,6 @@
 # jaseyou/tela-rocm
 
-⭐ 7 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
+⭐ 11 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
 
 **AMD RDNA 3/4 GPU 上的图像视频生成推理引擎社区移植版**
 

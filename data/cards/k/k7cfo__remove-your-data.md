@@ -1,6 +1,6 @@
 # k7cfo/remove-your-data
 
-⭐ 330 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/k7cfo/remove-your-data) · [官网](https://github.com/k7cfo/remove-your-data) · 个人维护
+⭐ 334 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/k7cfo/remove-your-data) · [官网](https://github.com/k7cfo/remove-your-data) · 个人维护
 
 **让 AI Agent 免费帮你向数据经纪人提交个人信息删除**
 

@@ -1,6 +1,6 @@
 # Harmix/open-stanley
 
-⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Harmix/open-stanley) · [官网](https://harmix.github.io/open-stanley/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Harmix/open-stanley) · [官网](https://harmix.github.io/open-stanley/) · 组织维护
 
 **为创始人/运营者从会议笔记生成 LinkedIn/X 帖子的 Claude 插件**
 

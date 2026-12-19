@@ -1,6 +1,6 @@
 # magicuidesign/mcp
 
-⭐ 236 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/magicuidesign/mcp) · [官网](https://magicui.design) · 组织维护
+⭐ 236 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/magicuidesign/mcp) · [官网](https://magicui.design) · 组织维护
 
 **面向 AI 编辑器用户的 Magic UI 组件搜索与安装 MCP 服务器**
 

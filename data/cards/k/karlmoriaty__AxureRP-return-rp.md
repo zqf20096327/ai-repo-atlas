@@ -1,6 +1,6 @@
 # karlmoriaty/AxureRP-return-rp
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/try/) · 个人维护 · 中文 README
 
 **把截图/PRD/RP源转成可编辑 Axure 原型的 AI 工具**
 

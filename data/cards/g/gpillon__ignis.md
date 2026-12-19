@@ -1,6 +1,6 @@
 # gpillon/ignis
 
-⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
+⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
 **单卡 RTX 上的 Qwen 系列推理引擎，面向编码 Agent 场景**
 

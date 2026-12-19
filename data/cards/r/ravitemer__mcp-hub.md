@@ -1,6 +1,6 @@
 # ravitemer/mcp-hub
 
-⭐ 530 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ravitemer/mcp-hub) · [官网](https://www.npmjs.com/package/mcp-hub) · 个人维护
+⭐ 531 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ravitemer/mcp-hub) · [官网](https://www.npmjs.com/package/mcp-hub) · 个人维护
 
 **MCP 服务器集中管理器：统一启停、监控与接入**
 

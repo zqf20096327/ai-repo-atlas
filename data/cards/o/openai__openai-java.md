@@ -1,10 +1,10 @@
 # openai/openai-java
 
-⭐ 1,581 · Kotlin · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openai/openai-java) · 组织维护
+⭐ 1,582 · Kotlin · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
-**OpenAI 官方 Java SDK：在 Java 应用中接入 OpenAI REST API**
+**Java 应用访问 OpenAI API 的官方 SDK**
 
-OpenAI 官方发布的 Java 库，通过 Maven Central 分发，提供对 OpenAI REST API 的访问。以 Responses API 为主要接口，支持同步/异步客户端、SSE 流式响应及累积助手、结构化输出（从 Java 类派生 JSON Schema）、工作负载身份认证（Kubernetes/Azure/GCP/X.509 证书换取短期令牌）、系统属性与环境变量配置。提供可选的 openai-java-bedrock artifact 用于经 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容 API。要求 Java 8 或更高。
+OpenAI 官方 Java SDK，通过 Maven Central 发布，供 Java 应用访问 OpenAI REST API。提供同步与异步客户端、流式响应处理、结构化输出（JSON schema 映射到 Java 类）、响应历史归一化等能力；支持系统属性/环境变量配置，支持 Kubernetes、Azure、GCP 的工作负载身份认证与 X.509 证书认证；另有可选 artifact 用于调用 Amazon Bedrock 上的 OpenAI 兼容 API。框架中立 artifact 需 Java 8 或更高版本。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ OpenAI 官方发布的 Java 库，通过 Maven Central 分发，提供对 OpenAI
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,20 +21,19 @@ OpenAI 官方发布的 Java 库，通过 Maven Central 分发，提供对 OpenAI
 ## 能力要点
 
 - 同步与异步客户端，支持 SSE/JSONL 流式响应与 ResponseAccumulator 累积
-- 结构化输出：从 Java 类派生 JSON Schema 并反序列化为实例
-- 工作负载身份认证：K8s 服务账户、Azure Managed Identity、GCP ID token、X.509 证书
-- 可选 openai-java-bedrock artifact，用 AWS 凭证调用 Bedrock 上的 OpenAI 兼容 API
+- 结构化输出：从 Java 类派生 JSON schema 并反序列化响应
+- 支持 Kubernetes/Azure/GCP 工作负载身份认证与 X.509 客户端证书认证
+- 可选 openai-java-bedrock artifact 调用 Amazon Bedrock 上的 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在 Java 后端应用中调用 OpenAI 模型生成文本
-- 在 Kubernetes/Azure/GCP 云环境中用短期令牌替代长期 API key 认证
-- 需要流式输出与结构化 JSON 响应的 Java 应用
-- 通过 AWS 凭证调用 Amazon Bedrock 上的 OpenAI 兼容接口
+- 在 Java 后端服务中集成 OpenAI 文本生成能力
+- 需要流式输出或结构化 JSON 输出的 LLM 应用开发
+- 云环境（K8s/Azure/GCP）下用短令牌替代长期 API key 认证
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:LLM 基础设施/API 客户端
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8ea6cf57caf4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8e706ae4b244` · [字段定义](../../DATASET.md)*

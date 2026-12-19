@@ -1,6 +1,6 @@
 # DhanushNehru/SpaceDive
 
-⭐ 3 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/DhanushNehru/SpaceDive) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/DhanushNehru/SpaceDive) · 个人维护
 
 **macOS 本地模型桌面自动化助手：语音/文字指挥它点击输入**
 

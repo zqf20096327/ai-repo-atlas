@@ -1,6 +1,6 @@
 # nikserg/skim
 
-⭐ 99 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nikserg/skim) · [官网](https://skim-tech.com/) · 个人维护
+⭐ 100 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nikserg/skim) · [官网](https://skim-tech.com/) · 个人维护
 
 **Windows 原生 AI 邮件客户端，BYOK 助手起草与总结邮件**
 

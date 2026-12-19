@@ -1,6 +1,6 @@
 # heikeyangle-code/pi-android
 
-⭐ 47 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
+⭐ 47 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
 
 **在 Android 上原生运行 Pi 编码 Agent 的第三方客户端**
 

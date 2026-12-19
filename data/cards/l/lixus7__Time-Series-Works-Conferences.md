@@ -1,10 +1,10 @@
 # lixus7/Time-Series-Works-Conferences
 
-⭐ 995 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lixus7/Time-Series-Works-Conferences) · 个人维护
+⭐ 995 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lixus7/Time-Series-Works-Conferences) · 个人维护
 
-**时间序列论文清单：按会议/任务/年份检索顶会工作**
+**面向时序研究者的顶会论文分类清单**
 
-计算机顶级会议时间序列研究的论文汇总清单，按会议（NeurIPS、ICML、ICLR、KDD、AAAI、WWW 等十余个）、任务（多变量预测、概率预测、缺失值填补、异常检测、需求预测、生成、轨迹时间估计、事件与股价预测等 11 类）和年份（2014-2026）三种维度组织，给出各会议各年份的论文数量与任务分布统计表，覆盖 2026 年起、2023-2025、2022 年及更早的预测类条目分档。
+按研究任务组织的时序学习论文清单，收录 CS 顶会（NIPS、ICML、ICLR、KDD、AAAI、WWW 等）的工作，任务类别包括多变量预测、概率预测、缺失值填补、异常检测、需求预测、时序生成、行程时间估计、交通位置预测、事件与股票预测等。条目以表格呈现，含任务、数据集、模型名、论文链接、代码链接与发表会议字段。README 同时包含维护者的个人学术背景介绍与待办事项区。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 按会议、任务、年份三种维度组织的论文索引
-- 覆盖 11 类时间序列任务，含数量统计表
-- 时间跨度 2014 至 2026，多变量预测任务收录 915 篇
+- 按任务分类的顶会时序论文表：预测/填补/异常检测/生成等
+- 条目含任务、数据集、模型、论文与代码链接
+- 覆盖时空预测、气象/空气质量/交通/洪水等场景
 
 ## 适用场景
 
-- 做时间序列预测研究前调研顶会相关工作
-- 按任务方向查找同类论文以对比方法
-- 了解各会议时间序列论文的历年分布
+- 检索特定时序任务在顶会的最新论文与代码
+- 为预测模型选型查找相关基准数据集
+- 跟踪时序基础模型方向的会议论文
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Time-Series Works and Conferences
-> L9: ## Browse by Task
-> L11: - Multivariate Time Series Forecasting: 2026 onward / 2023-2025 / 2022 and earlier (915)
+> L13: # Recent Time Series Works Grouped by Task
+> L28: |Task|Data|Model|Paper|Code|Publication|
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dbb292c74ed8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0efe41c1d96e` · [字段定义](../../DATASET.md)*

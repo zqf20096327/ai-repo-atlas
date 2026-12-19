@@ -1,6 +1,6 @@
 # nla-group/classix
 
-⭐ 132 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/nla-group/classix) · [官网](https://classix.readthedocs.io/) · 组织维护
+⭐ 132 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nla-group/classix) · [官网](https://classix.readthedocs.io/) · 组织维护
 
 **Python 快速可解释聚类库，输出带解释的聚类结果**
 

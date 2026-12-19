@@ -1,6 +1,6 @@
 # esrrhs/divvy
 
-⭐ 62 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
+⭐ 62 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
 
 **统一操控多个桌面编程 Agent 应用的单文件代理层**
 

@@ -1,6 +1,6 @@
 # BarYamin/antigravity-mobile-addon
 
-⭐ 7 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/BarYamin/antigravity-mobile-addon) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BarYamin/antigravity-mobile-addon) · 个人维护
 
 **在 Home Assistant 中以移动端聊天界面使用 Google Antigravity 智能体**
 

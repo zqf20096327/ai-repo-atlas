@@ -1,6 +1,6 @@
 # NimbleBrainInc/nimblebrain
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NimbleBrainInc/nimblebrain) · [官网](https://nimblebrain.ai) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NimbleBrainInc/nimblebrain) · [官网](https://nimblebrain.ai) · 组织维护
 
 **自托管运行时：在自有基础设施上运行 MCP 应用与 agent 自动化**
 

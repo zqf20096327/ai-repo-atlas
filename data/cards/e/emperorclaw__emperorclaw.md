@@ -1,6 +1,6 @@
 # emperorclaw/emperorclaw
 
-⭐ 552 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
+⭐ 552 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
 
 **给 AI agent 团队提供自托管控制面：任务、审批、预算与 MCP**
 

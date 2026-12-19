@@ -1,6 +1,6 @@
 # ysenman/feishu-muse-bridge
 
-⭐ 30 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
 
 **把飞书机器人接入 Muse：聊天读文件写文档管任务**
 

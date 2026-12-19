@@ -1,6 +1,6 @@
 # Miracleofwinds/macflash
 
-⭐ 17 · Objective-C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Miracleofwinds/macflash) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Miracleofwinds/macflash) · [官网](https://miracleofwinds.github.io/macflash/) · 个人维护 · 中文 README
 
 **在 24GB Apple Silicon Mac 上本地运行 Qwen4-35B-A3B**
 

@@ -1,6 +1,6 @@
 # cocacola-lab/Recursia
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/cocacola-lab/Recursia) · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/cocacola-lab/Recursia) · 组织维护
 
 **机器人操作递归自我改进研究代码：真机与仿真实验**
 

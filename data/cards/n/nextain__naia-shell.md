@@ -1,6 +1,6 @@
 # nextain/naia-shell
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nextain/naia-shell) · [官网](https://www.naia.land) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nextain/naia-shell) · [官网](https://www.naia.land) · 组织维护
 
 **给任意 AI agent 加上虚拟形象与语音的开源可视化外壳与本地工作区**
 

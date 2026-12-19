@@ -1,6 +1,6 @@
 # innovatorved/realtime-interview-copilot
 
-⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/innovatorved/realtime-interview-copilot) · [官网](https://vedgupta.in/projects/realtime-interview-copilot-desktop/) · 个人维护
+⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/innovatorved/realtime-interview-copilot) · [官网](https://vedgupta.in/projects/realtime-interview-copilot-desktop/) · 个人维护
 
 **为求职者提供实时面试音频转录与自动作答的桌面应用**
 

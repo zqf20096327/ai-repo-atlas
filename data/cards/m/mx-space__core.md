@@ -1,6 +1,6 @@
 # mx-space/core
 
-⭐ 572 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mx-space/core) · 个人维护
+⭐ 572 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mx-space/core) · 个人维护
 
 **面向个人博客与创作者网站的 AI 增强 headless CMS 服务端**
 

@@ -1,6 +1,6 @@
 # OolongMint/agent-beyond-hype
 
-⭐ 28 · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/OolongMint/agent-beyond-hype) · 个人维护 · 中文 README
+⭐ 25 · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/OolongMint/agent-beyond-hype) · 个人维护 · 中文 README
 
 **AI Agent 使用者的思考文集与可复用任务模板**
 

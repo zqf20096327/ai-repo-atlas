@@ -1,6 +1,6 @@
 # ID-Robots/clawbox
 
-⭐ 38 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
+⭐ 38 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
 
 **跑在 NVIDIA Jetson 上的私有 AI 助手整机系统**
 

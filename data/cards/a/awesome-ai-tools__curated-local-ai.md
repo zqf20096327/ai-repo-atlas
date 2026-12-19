@@ -1,6 +1,6 @@
 # awesome-ai-tools/curated-local-ai
 
-⭐ 10 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/awesome-ai-tools/curated-local-ai) · [官网](https://awesome-ai-tools.github.io/curated-local-ai/) · 个人维护
+⭐ 11 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/awesome-ai-tools/curated-local-ai) · [官网](https://awesome-ai-tools.github.io/curated-local-ai/) · 个人维护
 
 **本地运行 AI 模型的工具清单：推理引擎、UI、量化等分类收录**
 

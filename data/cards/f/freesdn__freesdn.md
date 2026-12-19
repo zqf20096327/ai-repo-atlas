@@ -1,6 +1,6 @@
 # freesdn/freesdn
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/freesdn/freesdn) · [官网](https://freesdn.org) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/freesdn/freesdn) · [官网](https://freesdn.org) · 个人维护
 
 **自托管多厂商网络设备统一管理平台，一个 UI 管所有基础设施**
 

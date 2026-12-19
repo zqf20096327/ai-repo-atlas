@@ -1,6 +1,6 @@
 # HuanMeng-official/LumenFlow
 
-⭐ 28 · Dart · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HuanMeng-official/LumenFlow) · 个人维护 · 中文 README
+⭐ 28 · Dart · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HuanMeng-official/LumenFlow) · 个人维护 · 中文 README
 
 **本地优先的多平台 AI 聊天与角色扮演客户端**
 

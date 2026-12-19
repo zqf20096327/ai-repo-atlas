@@ -1,6 +1,6 @@
 # agentty-xyz/agentty
 
-⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
 **开发者在终端运行和管理 AI 编码 agent 的环境**
 

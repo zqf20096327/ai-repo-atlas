@@ -1,6 +1,6 @@
 # norahe0304-art/30x-video
 
-⭐ 61 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/norahe0304-art/30x-video) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/norahe0304-art/30x-video) · 个人维护
 
 **输入品牌网址，自动生成 40 秒产品发布视频的 Claude Code 技能**
 

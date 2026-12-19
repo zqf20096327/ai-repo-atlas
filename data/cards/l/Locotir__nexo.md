@@ -1,6 +1,6 @@
 # Locotir/nexo
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Locotir/nexo) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Locotir/nexo) · 个人维护
 
 **面向开发者的 Rust 终端编码 agent，长会话上下文不溢出**
 

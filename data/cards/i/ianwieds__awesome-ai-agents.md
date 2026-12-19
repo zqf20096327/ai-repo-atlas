@@ -1,6 +1,6 @@
 # ianwieds/awesome-ai-agents
 
-⭐ 11 · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/ianwieds/awesome-ai-agents) · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/ianwieds/awesome-ai-agents) · 个人维护
 
 **AI agent 框架、编码智能体与研究资源的策展清单**
 

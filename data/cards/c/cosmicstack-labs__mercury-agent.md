@@ -1,6 +1,6 @@
 # cosmicstack-labs/mercury-agent
 
-⭐ 4,326 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) · [官网](https://mercuryagent.sh/) · 组织维护 · 中文 README
+⭐ 4,328 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) · [官网](https://mercuryagent.sh/) · 组织维护 · 中文 README
 
 **个人本地常驻 AI agent：代你操作文件/账号并多渠道触达**
 

@@ -1,6 +1,6 @@
 # mokksy/mokksy
 
-⭐ 55 · Kotlin · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mokksy/mokksy) · [官网](http://mokksy.github.io/mokksy/) · 组织维护
+⭐ 55 · Kotlin · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
 **本地 mock 服务器：测试 LLM/agent 客户端的 SSE/NDJSON 流式响应**
 

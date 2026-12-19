@@ -1,16 +1,16 @@
 # citrolabs/ego-lite
 
-⭐ 28,561 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/citrolabs/ego-lite) · [官网](https://lite.ego.app) · 组织维护 · 中文 README
+⭐ 28,693 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/citrolabs/ego-lite) · [官网](https://lite.ego.app) · 组织维护
 
-**供 AI agent 共享登录态并行执行网页自动化的浏览器**
+**供 AI agent 并行运行浏览器自动化、共享登录态的浏览器**
 
-ego lite 是一个面向 AI agent 的浏览器：用户与 agent 在同一浏览器内并行工作，每个 agent 在独立的 Space 隔离工作区运行任务，不打扰用户当前浏览。通过 ego-browser 技能把浏览器能力暴露为页面内 JavaScript 工具（snapshot、fill、click、navigate 等），供 Claude Code、Codex、Cursor 等 agent CLI 调用，并可迁移 Chrome 登录态与数据；数据保存在本地。提供 macOS（Apple Silicon/Intel）与 Windows 安装包，Linux 在路线图中。
+ego lite 是一款为 AI agent 与用户共用设计的桌面浏览器：每个 agent 在独立的隔离 Space 中运行浏览器任务，用户可同时继续使用自己的标签页；通过 ego-browser 技能层，Claude Code、Codex、Cursor 等任意 agent CLI 可以以 JavaScript 工具（snapshot/fill/click/navigate 等）驱动页面。首次启动可迁移 Chrome 数据，使 agent 继承既有登录、Cookie、扩展与书签。提供 macOS 与 Windows 安装包，也可通过 npx 安装 ego-browser 技能；Linux 在路线图中。数据本地存储，MIT 许可（浏览器本体为单独的免费下载）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,16 +27,16 @@ ego lite 是一个面向 AI agent 的浏览器：用户与 agent 在同一浏览
 
 ## 能力要点
 
-- 每个 agent 独立隔离的 Space 并行工作区
-- ego-browser 技能将浏览器能力暴露为页面内 JavaScript 工具
-- 支持迁移 Chrome 登录态、cookies 与扩展，数据存本地
-- 以代码而非 CLI 循环方式执行任务，减少调用次数
+- 每个 agent 拥有独立隔离 Space，可与用户并行使用同一浏览器
+- 代码式而非 CLI 式驱动：agent 直接编写调用 JS 工具的片段，单次执行多步任务
+- 迁移 Chrome 数据后 agent 可使用既有登录、Cookie、扩展与书签
+- 浏览器引擎内定制的页面 Snapshot，将页面转为结构化文本供纯文本模型读取
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 复用我的登录态做网页自动化
-- 多任务并行：多个 agent 在各自 Space 同时抓取或操作网页
-- 我正常浏览的同时让 agent 后台完成网页任务
+- 让 Claude Code/Codex 等代理在后台完成网页操作任务而不占用我的浏览器
+- 复用已登录账号让 agent 执行需登录的网页流程
+- 多个 agent 并行抓取或处理多个网站
 
 ## 场景标签
 
@@ -45,7 +45,7 @@ ego lite 是一个面向 AI agent 的浏览器：用户与 agent 在同一浏览
 ## 证据(README 行号)
 
 > L25: ego (lite) is a browser where you and your AI agents work in parallel. Your agents run their browser tasks in their
-> L91: |**Any agent can drive it through `ego-browser`**|`ego-browser` is the connection layer between any agent CLI (Clau
+> L3: **The fastest browser for AI agents to run web automation**
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `84c5aafd4345` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e2853ba741f0` · [字段定义](../../DATASET.md)*

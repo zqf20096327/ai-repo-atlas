@@ -1,6 +1,6 @@
 # EIGHTfs/DeepSeekHarness-NAS
 
-⭐ 34 · Shell · 推送 2026-12-18 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 个人维护 · 中文 README
+⭐ 35 · Shell · 推送 2026-12-18 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 个人维护 · 中文 README
 
 **把 DeepSeek Agent 框架 dsh 打包为群晖/飞牛 NAS 套件**
 

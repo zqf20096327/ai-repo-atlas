@@ -1,6 +1,6 @@
 # biuworks/bilibili-digest
 
-⭐ 188 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/biuworks/bilibili-digest) · 个人维护 · 中文 README
+⭐ 189 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/biuworks/bilibili-digest) · 个人维护 · 中文 README
 
 **把 B 站视频变成学习资源的浏览器扩展：字幕、双语、概览、笔记**
 

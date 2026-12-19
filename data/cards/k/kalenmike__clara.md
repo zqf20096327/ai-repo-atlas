@@ -1,6 +1,6 @@
 # kalenmike/clara
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/kalenmike/clara) · [官网](https://clara.kalenmichael.com) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kalenmike/clara) · [官网](https://clara.kalenmichael.com) · 个人维护
 
 **多编码 Agent 的工作区聚合：统一接入、远程访问与自托管**
 

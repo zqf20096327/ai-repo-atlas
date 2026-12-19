@@ -1,6 +1,6 @@
 # daizhouchen/book-distiller
 
-⭐ 11 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/daizhouchen/book-distiller) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/daizhouchen/book-distiller) · 个人维护 · 中文 README
 
 **把一本书蒸馏成中文阅读网页的 Claude Code Skill**
 

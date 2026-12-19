@@ -1,6 +1,6 @@
 # XuanzhengZhou/qwen4-35b-a3b-5060ti
 
-⭐ 5 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/XuanzhengZhou/qwen4-35b-a3b-5060ti) · 个人维护 · 中文 README
+⭐ 5 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/XuanzhengZhou/qwen4-35b-a3b-5060ti) · 个人维护 · 中文 README
 
 **在 RTX 5060 Ti 16GB 上一键本地部署 Qwen4-35B 并提供 API**
 

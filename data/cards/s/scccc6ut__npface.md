@@ -1,6 +1,6 @@
 # scccc6ut/npface
 
-⭐ 86 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/scccc6ut/npface) · [官网](https://scccc6ut.github.io/npface/) · 个人维护 · 中文 README
+⭐ 84 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/scccc6ut/npface) · [官网](https://scccc6ut.github.io/npface/) · 个人维护 · 中文 README
 
 **给 AI Agent 用的可表情 SVG 头盔头像组件库**
 

@@ -1,6 +1,6 @@
 # aaryanporwal/uprighthelper
 
-⭐ 33 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/aaryanporwal/uprighthelper) · [官网](https://aaryanporwal.github.io/uprighthelper/) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/aaryanporwal/uprighthelper) · [官网](https://aaryanporwal.github.io/uprighthelper/) · 个人维护
 
 **浏览器端坐姿监测网页：姿势估计识别驼背并提醒**
 

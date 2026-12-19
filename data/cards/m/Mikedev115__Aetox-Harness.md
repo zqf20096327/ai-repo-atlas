@@ -1,6 +1,6 @@
 # Mikedev115/Aetox-Harness
 
-⭐ 153 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 组织维护 · 中文 README
+⭐ 153 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 组织维护 · 中文 README
 
 **让 AI 在本地真实终端/浏览器/项目里执行任务的桌面 Agent 环境**
 

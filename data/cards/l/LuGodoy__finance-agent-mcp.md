@@ -1,6 +1,6 @@
 # LuGodoy/finance-agent-mcp
 
-⭐ 17 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/LuGodoy/finance-agent-mcp) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LuGodoy/finance-agent-mcp) · 个人维护 · 中文 README
 
 **面向家庭/团体开支的 AI 对话问答助手（Gemini+MCP+MySQL）**
 

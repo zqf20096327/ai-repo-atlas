@@ -1,6 +1,6 @@
 # JustineDevs/roblox-ai-os
 
-⭐ 17 · Lua · 推送 2026-12-17 · [GitHub](https://github.com/JustineDevs/roblox-ai-os) · [官网](https://buymeacoffee.com/justinedevs) · 个人维护
+⭐ 18 · Lua · 推送 2026-12-17 · [GitHub](https://github.com/JustineDevs/roblox-ai-os) · [官网](https://buymeacoffee.com/justinedevs) · 个人维护
 
 **给 Roblox 创作者提供的 Codex CLI 工作流与运行时层**
 

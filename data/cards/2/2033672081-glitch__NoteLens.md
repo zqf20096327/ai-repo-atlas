@@ -1,6 +1,6 @@
 # 2033672081-glitch/NoteLens
 
-⭐ 66 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/2033672081-glitch/NoteLens) · 个人维护
+⭐ 70 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/2033672081-glitch/NoteLens) · 个人维护
 
 **乐谱 PDF/图片转可编辑 MusicXML/MIDI 的桌面 OMR 工作台**
 

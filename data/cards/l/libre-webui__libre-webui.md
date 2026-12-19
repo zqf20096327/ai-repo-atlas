@@ -1,6 +1,6 @@
 # libre-webui/libre-webui
 
-⭐ 121 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/libre-webui/libre-webui) · [官网](https://librewebui.org) · 组织维护
+⭐ 121 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/libre-webui/libre-webui) · [官网](https://librewebui.org) · 组织维护
 
 **自托管本地优先的 AI 工作台：聊天、知识库与隔离代理任务**
 

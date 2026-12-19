@@ -1,6 +1,6 @@
 # skkut/SilkStack-Image-Browser
 
-⭐ 37 · TypeScript · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/skkut/SilkStack-Image-Browser) · [官网](https://skkut.github.io/silkstack) · 个人维护
+⭐ 37 · TypeScript · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/skkut/SilkStack-Image-Browser) · [官网](https://skkut.github.io/silkstack) · 个人维护
 
 **本地管理浏览 ComfyUI 生成图片视频的工具，含本地 AI 语义搜索**
 

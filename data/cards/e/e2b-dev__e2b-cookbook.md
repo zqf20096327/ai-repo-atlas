@@ -1,6 +1,6 @@
 # e2b-dev/e2b-cookbook
 
-⭐ 1,440 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/e2b-dev/e2b-cookbook) · [官网](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b-cookbook) · 组织维护
+⭐ 1,441 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/e2b-dev/e2b-cookbook) · [官网](https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b-cookbook) · 组织维护
 
 **E2B 沙箱 SDK 的示例与指南合集，面向 agent 开发者**
 

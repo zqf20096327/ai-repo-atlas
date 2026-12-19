@@ -1,6 +1,6 @@
 # JackalZheng/deskbridge-windows
 
-⭐ 35 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JackalZheng/deskbridge-windows) · 个人维护 · 中文 README
+⭐ 36 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JackalZheng/deskbridge-windows) · 个人维护 · 中文 README
 
 **让 Meta Muse 代理经 Tailscale 远程操作 Windows 电脑的桌面壳**
 

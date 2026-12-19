@@ -1,6 +1,6 @@
 # tarilka0gg/nz-dz-helper
 
-⭐ 10 · Python · 推送 2026-10-05 · [GitHub](https://github.com/tarilka0gg/nz-dz-helper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给乌克兰家长的 Telegram 机器人：读取 nz.ua 作业并生成 LLM 解答**
 

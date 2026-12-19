@@ -1,6 +1,6 @@
 # ssG12333/AI-Infra-Inference-Notes
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-07-14 · [GitHub](https://github.com/ssG12333/AI-Infra-Inference-Notes) · 个人维护 · 中文 README
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-07-14 · [GitHub](https://github.com/ssG12333/AI-Infra-Inference-Notes) · 个人维护 · 中文 README
 
 **AI Infra/LLM 推理系统的中文自学资料库，9 模块配 8 周计划**
 

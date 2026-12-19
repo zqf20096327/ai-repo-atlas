@@ -1,6 +1,6 @@
 # yzfly/awesome-music-prompts
 
-⭐ 53 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/yzfly/awesome-music-prompts) · 个人维护 · 中文 README
+⭐ 54 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/yzfly/awesome-music-prompts) · 个人维护 · 中文 README
 
 **AI 音乐生成工具的提示词与写法示例合集**
 

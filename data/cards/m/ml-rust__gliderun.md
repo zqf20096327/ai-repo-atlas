@@ -1,6 +1,6 @@
 # ml-rust/gliderun
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ml-rust/gliderun) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ml-rust/gliderun) · 组织维护
 
 **三系统桌面 AI 代理：语音/文本下达桌面操作任务**
 

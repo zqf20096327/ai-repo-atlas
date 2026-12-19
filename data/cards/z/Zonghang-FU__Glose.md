@@ -1,6 +1,6 @@
 # Zonghang-FU/Glose
 
-⭐ 3 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Zonghang-FU/Glose) · 个人维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Zonghang-FU/Glose) · 个人维护 · 中文 README
 
 **iPhone/iPad 上的离线实时转录、双语字幕与本地 LLM 助手**
 

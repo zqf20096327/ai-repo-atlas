@@ -1,6 +1,6 @@
 # lucaperret/tidal-cli
 
-⭐ 13 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/lucaperret/tidal-cli) · [官网](https://tidal-cli.lucaperret.ch) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/lucaperret/tidal-cli) · [官网](https://tidal-cli.lucaperret.ch) · 个人维护
 
 **终端控制 Tidal 音乐服务的 CLI，面向脚本与 LLM agent**
 

@@ -1,6 +1,6 @@
 # Awa-sake/AI-at-webpage-searching
 
-⭐ 8 · Python · 推送 2026-12-13 · [GitHub](https://github.com/Awa-sake/AI-at-webpage-searching) · 个人维护 · 中文 README
+⭐ 7 · Python · 推送 2026-12-13 · [GitHub](https://github.com/Awa-sake/AI-at-webpage-searching) · 个人维护 · 中文 README
 
 **给大学生用的 Edge 网页答题悬浮窗扩展**
 

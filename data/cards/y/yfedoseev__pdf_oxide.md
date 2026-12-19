@@ -1,10 +1,10 @@
 # yfedoseev/pdf_oxide
 
-⭐ 1,245 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
+⭐ 1,247 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
 
-**面向 20 种语言的 PDF 处理库：提取、转换与编辑，附 CLI 与 MCP**
+**给开发者的 Rust 内核 PDF 工具库：提取文本/图像、转 Markdown、创建编辑**
 
-以 Rust 核心为基础的 PDF 工具库，提供文本/图像提取、Markdown/HTML 转换、PDF 创建与编辑、表单字段读写等功能，通过 C ABI 封装为 Python、Go、JS/TS、C#、Java 等 19 种语言绑定，另有 22 条命令的 CLI 工具。附带 MCP server，使 Claude、Cursor 等 AI 助手可在本地读取 PDF 内容。提供 pip、cargo、npm、brew 等安装途径，Linux/macOS/Windows 均有预编译产物。基准测试在 3,830 个 PDF 上报告 0.8ms 均值提取耗时；仅做文本提取，不含 OCR。
+以 Rust 为内核、提供 19 种语言绑定（Python、Go、JS/TS、C#、Java 等）的 PDF 工具集，功能覆盖文本与图像提取、Markdown/HTML 转换、PDF 创建与编辑（注释、表单、书签等）。附带 CLI 工具与 MCP server，供 AI 助手读取 PDF。README 声明在 3,830 个 PDF 的一致性语料上 100% 通过，并给出与其他提取库的基准对比及多种限制说明。支持 pip、cargo、npm、brew 等多渠道安装，提供 Linux/macOS/Windows 预编译 wheel。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Rust 核心 + 19 种语言绑定共享同一实现
-- 文本/图像提取、Markdown 转换、PDF 创建与编辑
-- 22 条命令的 CLI（含 REPL 模式）
-- MCP server 供 AI 助手本地读取 PDF
+- Rust 内核 + 19 种语言绑定，另含 CLI 与 MCP server
+- 文本/图像提取、Markdown/HTML 转换、PDF 创建与编辑
+- 3,830 个 PDF 一致性语料测试，Python 3.11–3.15 提供 Linux/macOS/Windows wheel
+- 多渠道安装：pip、cargo、npm、brew、go get、Maven、gem、composer 等
 
 ## 适用场景
 
-- 把 PDF 批量转为 Markdown 供 RAG / LLM 流水线使用
-- 让 Claude、Cursor 等 MCP 客户端直接读取本地 PDF
-- 提取表单、表格与版面结构化数据
-- 程序化生成发票、报告等 PDF 文档
+- 从 PDF 批量提取文本与图像用于数据处理流水线
+- 把 PDF 文档转换为 Markdown/HTML 供下游系统读取
+- 通过 MCP server 让 AI 助手读取本地 PDF 文件
+- 程序化创建或编辑 PDF（注释、表单、书签）
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: The fastest PDF library for text extraction, image extraction, and markdown conversion. A Rust core with bindings fo
-> L282: `pdf-oxide-mcp` lets AI assistants (Claude, Cursor, etc.) extract content from PDFs locally via the Model Context 
+> L3: A fast PDF library for text extraction, image extraction, and markdown conversion. A Rust core with bindings for **1
+> L52: ### MCP Server (for AI assistants)
+> L64: - **Complete** — Text extraction, image extraction, PDF creation, and editing in one library
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d41f189e88ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8b2bcbfa0310` · [字段定义](../../DATASET.md)*

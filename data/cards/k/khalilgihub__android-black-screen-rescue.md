@@ -1,6 +1,6 @@
 # khalilgihub/android-black-screen-rescue
 
-⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/khalilgihub/android-black-screen-rescue) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/khalilgihub/android-black-screen-rescue) · 个人维护
 
 **盲屏安卓手机救援工具：AI/手动开启 USB 调试救数据**
 

@@ -1,10 +1,10 @@
 # niki914/zafiro
 
-⭐ 433 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/niki914/zafiro) · 个人维护 · 中文 README
+⭐ 436 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/niki914/zafiro) · 个人维护 · 中文 README
 
-**Android 上的 BYOK AI Agent：跨应用执行任务**
+**Android 上的 BYOK Agent：手机操控、工具调用与本地 Shell/Python 执行**
 
-运行于 Android 的 BYOK 智能体，通过 Phone-Use（无障碍树、截图、Shizuku 虚拟显示器）跨应用执行任务；内置支持 Skills、MCP、记忆与工作区，可原生运行 Shell、SSH 与 Python 3，通过 Py-Meta-Tool 扩展网页搜索等工具，还能编写 Xposed 代码即时生效。面向需要在本机自动化操作的用户，安装需下载 Release 或用 Android Studio/JDK 17 从源码构建，部分功能需 Root 与 LSPosed。
+运行在 Android 设备上的 BYOK Agent 应用，通过 Phone-Use 跨应用执行任务，支持 Skills、MCP、memory 与 workspace，内置 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 等 API 接入。可原生运行 Shell、SSH 与 Python 3，支持动态编写 Xposed 代码并即时生效（需 Root），可经 LSPosed 接管系统语音助手。构建需 Android SDK 与 JDK 17，面向 Android 8+ 设备。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- Phone-Use 跨应用执行任务，Shizuku 虚拟显示器支持后台运行
+- Phone-Use 跨应用执行任务，Shizuku 虚拟显示屏支持后台运行
 - BYOK 接入 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 等
-- 支持 Skills、MCP、memory，并可自身作为 MCP server 暴露
-- LSPosed 接管系统语音助手（Breeno/XiaoAi），需 Root
+- 内置 Shell、SSH、Python 3 执行与 Py-Meta-Tool 可扩展工具集
+- LSPosed 动态编写 Xposed 代码，可接管 Breeno/XiaoAi 语音助手
 
 ## 适用场景
 
-- 让 Agent 在手机后台代为操作应用完成任务
-- 在设备上原生运行 Shell/SSH/Python 做自动化
-- 通过 LSPosed 让系统语音助手调用 Zafiro 回答问题
+- 让 Agent 在手机上代为操作应用、搜索或下载文件
+- 通过 SSH 连接远程开发机执行命令
+- 移除应用内广告等自定义 Xposed 补丁
+- 把手机作为 MCP server 暴露给编码 Agent
 
 ## 场景标签
 
-`GUI 自动化` `Agent 框架` · 领域:Agent 开发
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `ec09857e6b75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7b8972c6e375` · [字段定义](../../DATASET.md)*

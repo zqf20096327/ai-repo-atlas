@@ -1,6 +1,6 @@
 # niyongsheng/PinShell
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/niyongsheng/PinShell) · [官网](https://pinshell.looplooptech.com/) · 个人维护 · 中文 README
+⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/niyongsheng/PinShell) · [官网](https://pinshell.looplooptech.com/) · 个人维护 · 中文 README
 
 **给 AI Agent 提供置顶 HTML 桌面窗口的 macOS 原生外壳**
 

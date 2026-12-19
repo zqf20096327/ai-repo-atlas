@@ -1,6 +1,6 @@
 # x0doit/claude-codex-mcp
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/x0doit/claude-codex-mcp) · [官网](https://x0do.it) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/x0doit/claude-codex-mcp) · [官网](https://x0do.it) · 个人维护
 
 **把 Claude 客户端接入 OpenAI Codex 生成图片/动图/复核的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # LLM-Coding/Semantic-Anchors
 
-⭐ 554 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/LLM-Coding/Semantic-Anchors) · [官网](https://llm-coding.github.io/Semantic-Anchors/)
+⭐ 555 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/LLM-Coding/Semantic-Anchors) · [官网](https://llm-coding.github.io/Semantic-Anchors/)
 
 **面向 LLM 使用者的 230+ 语义锚点术语编目清单**
 

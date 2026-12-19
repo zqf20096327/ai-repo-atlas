@@ -1,6 +1,6 @@
 # DLDX0528/muse-gateway
 
-⭐ 14 · Python · 推送 2026-12-17 · [GitHub](https://github.com/DLDX0528/muse-gateway) · 个人维护 · 中文 README
+⭐ 20 · Python · 推送 2026-12-17 · [GitHub](https://github.com/DLDX0528/muse-gateway) · 个人维护 · 中文 README
 
 **自托管网关：把 muse.ai 会话转成 OpenAI/Anthropic 兼容 API**
 

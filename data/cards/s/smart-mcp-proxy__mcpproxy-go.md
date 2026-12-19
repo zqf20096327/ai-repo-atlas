@@ -1,6 +1,6 @@
 # smart-mcp-proxy/mcpproxy-go
 
-⭐ 461 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/smart-mcp-proxy/mcpproxy-go) · [官网](https://mcpproxy.app) · 组织维护
+⭐ 463 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/smart-mcp-proxy/mcpproxy-go) · [官网](https://mcpproxy.app) · 组织维护
 
 **给 AI Agent 提供 MCP 服务器统一安全接入的本地代理网关**
 

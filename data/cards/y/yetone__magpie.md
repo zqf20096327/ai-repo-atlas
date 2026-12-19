@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 50,212 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 50,458 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**把已购各 AI 订阅汇成本地网关池，供任意 agent 使用**
+**把多个订阅计划汇聚为本地网关，供任意 agent 共用**
 
-本地网关应用：将用户购买的 Claude/ChatGPT/Copilot 等订阅与各家 API key、本地模型汇入 127.0.0.1:3425 的统一网关，改写各 agent 配置文件中的关键项使其互用；配额用尽时按路由组（smart/order/rotate/usage/pace 五种模式）自动切换账号或模型。提供菜单栏应用、窗口、TUI、Web UI、CLI，支持本地脱敏（密钥/邮箱在请求发出前替换为占位符，回复中还原，默认关闭）。适用于同时使用多个 agent、多个提供方或多个账号的用户；单一 agent 单账号场景 README 明示无需使用。
+magpie 是一个本地应用与本地网关：将用户已付费的 Claude、ChatGPT、GitHub Copilot、GLM Coding Plan、Kimi Code 等订阅与 API key 汇聚到 127.0.0.1:3425 的网关，网关支持 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议并相互转换（含流式、工具调用、推理）。它改写 agent 自身配置中的 key/base URL，使其可选用任一模型；配额用尽时按路由组在账户/模型间故障转移。提供可选的本地隐私掩码（默认关闭），在请求离开本机前遮蔽密钥与邮箱。支持 CLI、TUI、菜单栏、web UI、Docker 与 Termux 运行。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@
 
 ## 能力要点
 
-- 本地网关 127.0.0.1:3425 支持 OpenAI Chat/Responses、Anthropic Messages、Gemini 协议互译，含流式、工具调用与推理
-- 路由组五种调度模式（smart/order/rotate/usage/pace），账号配额耗尽自动接管
-- 本地脱敏：密钥/令牌/邮箱在出机前替换占位符，回复流与工具参数中还原，值仅存内存
-- 订阅发现读取本机 agent 登录态与系统钥匙串，可整体关闭或按次关闭
+- 本地网关在 OpenAI/Anthropic/Gemini 协议间翻译（含流式、工具调用、推理）
+- 多账户故障转移与 smart/order/rotate/usage/pace 五种路由组模式
+- 本地隐私掩码：密钥、邮箱等在请求发出前被占位符替换并在回复中还原
+- 列表式改写 agent 配置文件，保留原有注释、顺序与格式
 
 ## 适用场景
 
-- 把 ChatGPT Pro 订阅的模型接入 Claude Code 使用
-- 多账号轮换避免单个订阅配额中断
-- 对发往云端的 prompt 中密钥与个人数据做本地脱敏
+- 在 Claude Code 上使用 ChatGPT Pro 订阅的模型
+- 某个订阅配额耗尽时自动切换到下一个账户或模型
+- 阻止 prompt 中的密钥与邮箱发送到厂商服务器
+- 用一套配置在多个 agent 间统一切换模型
 
 ## 场景标签
 
@@ -44,8 +45,8 @@
 ## 证据(README 行号)
 
 > L27: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
-> L31: - **Keep going when a quota runs out**: a provider's next account takes over, and a routing group moves on to anoth
-> L79:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:3425, which routes them thr
+> L77: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
+> L36: Runs on macOS, Windows and Linux (menu bar app, window, TUI, web UI and CLI), in Docker, and on Termux.
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e14817ccf5cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `31245acd414f` · [字段定义](../../DATASET.md)*

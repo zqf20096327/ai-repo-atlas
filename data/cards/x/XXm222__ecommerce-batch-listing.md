@@ -1,6 +1,6 @@
 # XXm222/ecommerce-batch-listing
 
-⭐ 45 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
 
 **电商商家批量保存商品草稿的桌面工具，含 MCP 接入**
 

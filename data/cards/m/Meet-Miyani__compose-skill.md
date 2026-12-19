@@ -1,6 +1,6 @@
 # Meet-Miyani/compose-skill
 
-⭐ 308 · Shell · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Meet-Miyani/compose-skill) · [官网](https://compose.avinya.dev) · 个人维护
+⭐ 309 · Shell · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Meet-Miyani/compose-skill) · [官网](https://compose.avinya.dev) · 个人维护
 
 **给 AI 编码代理的 Jetpack Compose 技能包，统一代码风格**
 

@@ -1,6 +1,6 @@
 # r2hu1/openbots
 
-⭐ 28 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/r2hu1/openbots) · [官网](https://openbotss.vercel.app) · 组织维护
+⭐ 29 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/r2hu1/openbots) · [官网](https://openbotss.vercel.app) · 组织维护
 
 **自托管 AI 代理团队平台：让代理操作应用与工具交付成果**
 

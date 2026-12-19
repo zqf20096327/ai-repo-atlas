@@ -1,10 +1,10 @@
 # mudler/LocalAI
 
-⭐ 50,951 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mudler/LocalAI) · [官网](https://localai.io) · 组织维护
+⭐ 50,970 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mudler/LocalAI) · [官网](https://localai.io) · 组织维护
 
-**本地运行各类开源模型的推理服务器：兼容 OpenAI API**
+**本地运行各类开源模型的推理引擎，兼容 OpenAI API**
 
-LocalAI 是一个自托管的 AI 引擎，在用户自己的机器上运行聊天、图像、语音、视频等模型，API 同时提供 OpenAI 与 Anthropic 两种格式，内置聊天、Agent、文件、团队共享与模型画廊。核心服务通过 80 余个后端接入 llama.cpp、vLLM 等引擎，其中 19 个为自研 C++/GGML 后端，推理无需 Python。提供脚本、Docker Compose、桌面应用与 Kubernetes 等安装方式，支持 CPU 运行、GPU 加速与分布式部署，MIT 许可。
+LocalAI 是一个可在自有机器上运行开源模型的引擎：通过 80 余个后端（含自研 C++/GGML 后端）支持文本、视觉、语音、图像、视频、音乐生成、嵌入与重排，API 兼容 OpenAI 与 Anthropic 格式。核心之上提供聊天、Agent（工具/MCP/技能）、文件、知识集合、团队共享与模型画廊，可桌面应用、脚本、容器或 Kubernetes 部署，支持分布式模式与 P2P。无 GPU 可运行，GPU 仅作加速。
 
 ## 筛选速览
 
@@ -26,21 +26,21 @@ LocalAI 是一个自托管的 AI 引擎，在用户自己的机器上运行聊�
 
 ## 能力要点
 
-- 一套 API 以 OpenAI 与 Anthropic 格式调用 80+ 后端，覆盖文本、语音、图像、视频生成
-- 19 个自研 C++/GGML 后端（vllm.cpp、parakeet.cpp 等），推理不依赖 Python
-- CPU 可运行，支持 NVIDIA/AMD/Intel/Apple Silicon/Vulkan 加速与分布式模式
-- 提供桌面应用、模型画廊、MCP 客户端与服务器、Add-ons 库
+- 80+ 后端覆盖文本/视觉/语音/图像/视频/音频生成，兼容 OpenAI 与 Anthropic API 格式
+- 自研 19 个 C++/GGML 后端，推理无 Python 依赖（vllm.cpp、parakeet.cpp 等）
+- 支持 CPU-only、NVIDIA、AMD、Intel、Apple Silicon、Vulkan、Jetson 多类硬件
+- 分布式模式（PostgreSQL + NATS）与 P2P 将模型分布到多台机器
 
 ## 适用场景
 
-- 在内网服务器上为团队提供不外传数据的模型 API
-- 无 GPU 的笔记本或 CPU 服务器上运行聊天与语音模型
-- 部署带用户、角色、配额的团队级 AI 工作台
-- 按需从画廊加载 Hugging Face 模型并自动拉取对应后端镜像
+- 在内网或本地机器部署聊天、语音、图像生成的推理服务
+- 为团队搭建带用户、角色、配额的共享 AI 工作台
+- 在无 GPU 的设备上以 CPU 运行量化模型
+- 通过 OpenAI 兼容 API 接入现有应用
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `9c85432fdf75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9d8ebd40501d` · [字段定义](../../DATASET.md)*

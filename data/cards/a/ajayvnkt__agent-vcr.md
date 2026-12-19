@@ -1,6 +1,6 @@
 # ajayvnkt/agent-vcr
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ajayvnkt/agent-vcr) · [官网](https://www.npmjs.com/package/agent-vcr) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ajayvnkt/agent-vcr) · [官网](https://www.npmjs.com/package/agent-vcr) · 个人维护
 
 **LLM 工具调用的快照测试库：录制一次，CI 回放零 API 成本**
 

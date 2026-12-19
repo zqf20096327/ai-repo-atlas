@@ -1,6 +1,6 @@
 # persephone-tools/persephone
 
-⭐ 160 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/persephone-tools/persephone) · 组织维护
+⭐ 161 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/persephone-tools/persephone) · 组织维护
 
 **为低资源语言记录者提供自动音素转写工具**
 

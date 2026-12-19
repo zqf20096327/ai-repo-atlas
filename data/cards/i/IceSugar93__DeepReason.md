@@ -1,6 +1,6 @@
 # IceSugar93/DeepReason
 
-⭐ 54 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/IceSugar93/DeepReason) · 个人维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/IceSugar93/DeepReason) · 个人维护 · 中文 README
 
 **给开发者的 3-Agent 自纠错 Agentic RAG 推理引擎**
 

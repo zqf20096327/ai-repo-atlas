@@ -1,6 +1,6 @@
 # PreSeen/CoSens-SDK
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/PreSeen/CoSens-SDK) · [官网](https://cosens.ai) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PreSeen/CoSens-SDK) · [官网](https://cosens.ai) · 组织维护
 
 **面向 Agent 开发者的 CoSens SDK：将执行记录转为可复用 Recipe**
 

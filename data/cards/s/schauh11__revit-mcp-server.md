@@ -1,6 +1,6 @@
 # schauh11/revit-mcp-server
 
-⭐ 28 · C# · MIT · 推送 2026-02-05 · [GitHub](https://github.com/schauh11/revit-mcp-server) · 个人维护
+⭐ 27 · C# · MIT · 推送 2026-02-05 · [GitHub](https://github.com/schauh11/revit-mcp-server) · 个人维护
 
 **内嵌于 Revit 的自然语言 AI 助手插件（MCP，53+ 工具）**
 

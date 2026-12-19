@@ -1,6 +1,6 @@
 # code-yeongyu/lazycodex
 
-⭐ 4,019 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/code-yeongyu/lazycodex) · [官网](https://lazycodex.ai) · 组织维护
+⭐ 4,021 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/code-yeongyu/lazycodex) · [官网](https://lazycodex.ai) · 组织维护
 
 **面向复杂代码库的 Codex agent harness 发行包**
 

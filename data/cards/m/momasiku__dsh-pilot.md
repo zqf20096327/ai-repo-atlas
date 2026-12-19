@@ -1,6 +1,6 @@
 # momasiku/dsh-pilot
 
-⭐ 238 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/momasiku/dsh-pilot) · [官网](https://www.npmjs.com/package/@momasiku/dsh-pilot) · 个人维护 · 中文 README
+⭐ 240 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/momasiku/dsh-pilot) · [官网](https://www.npmjs.com/package/@momasiku/dsh-pilot) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加屏幕视觉与鼠标键盘操控的 Windows 插件**
 

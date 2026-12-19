@@ -1,6 +1,6 @@
 # Briella009/Africa-AI-Incident-Observatory
 
-⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Briella009/Africa-AI-Incident-Observatory) · [官网](https://aaio-africa.streamlit.app/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Briella009/Africa-AI-Incident-Observatory) · [官网](https://aaio-africa.streamlit.app/) · 个人维护
 
 **记录非洲 AI 事件的开源数据集：可溯源的结构化证据**
 

@@ -1,6 +1,6 @@
 # dialectmaterial/extensa
 
-⭐ 240 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
+⭐ 245 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
 
 **在 8GB 消费级 GPU 上以交互速度运行 35B MoE 大模型的推理引擎**
 

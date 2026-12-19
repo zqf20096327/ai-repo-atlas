@@ -1,6 +1,6 @@
 # archondevio/archondev
 
-⭐ 166 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/archondevio/archondev) · [官网](https://archondev.io) · 组织维护
+⭐ 167 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/archondevio/archondev) · [官网](https://archondev.io) · 组织维护
 
 **为既有 AI 编码工具提供治理规则与技能包的开发者套件**
 

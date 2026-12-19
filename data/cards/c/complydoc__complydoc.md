@@ -1,6 +1,6 @@
 # complydoc/complydoc
 
-⭐ 34 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
 
 **面向 RAG 开发者的文档加载清洗与摄取链路审计工具**
 

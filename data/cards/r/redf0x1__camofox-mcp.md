@@ -1,6 +1,6 @@
 # redf0x1/camofox-mcp
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/redf0x1/camofox-mcp) · 个人维护
+⭐ 131 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/redf0x1/camofox-mcp) · 个人维护
 
 **给 MCP AI agent 提供反检测浏览器自动化工具集**
 

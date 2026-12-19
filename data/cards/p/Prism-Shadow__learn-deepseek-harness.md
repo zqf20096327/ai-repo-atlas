@@ -1,6 +1,6 @@
 # Prism-Shadow/learn-deepseek-harness
 
-⭐ 16 · TypeScript · 推送 2026-08-23 · [GitHub](https://github.com/Prism-Shadow/learn-deepseek-harness) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · 推送 2026-08-23 · [GitHub](https://github.com/Prism-Shadow/learn-deepseek-harness) · 个人维护 · 中文 README
 
 **逐课构建 DeepSeek agent harness 的 TypeScript 实战教程**
 

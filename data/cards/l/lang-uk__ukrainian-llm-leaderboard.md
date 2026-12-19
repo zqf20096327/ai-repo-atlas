@@ -1,6 +1,6 @@
 # lang-uk/ukrainian-llm-leaderboard
 
-⭐ 12 · Python · 推送 2026-08-24 · [GitHub](https://github.com/lang-uk/ukrainian-llm-leaderboard) · [官网](https://huggingface.co/spaces/lang-uk/ukrainian-llm-leaderboard) · 组织维护
+⭐ 13 · Python · 推送 2026-08-24 · [GitHub](https://github.com/lang-uk/ukrainian-llm-leaderboard) · [官网](https://huggingface.co/spaces/lang-uk/ukrainian-llm-leaderboard) · 组织维护
 
 **乌克兰语 LLM 基准测试排行榜（公平性/翻译/推理等多任务）**
 

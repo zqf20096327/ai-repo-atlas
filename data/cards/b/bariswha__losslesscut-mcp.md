@@ -1,6 +1,6 @@
 # bariswha/losslesscut-mcp
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/bariswha/losslesscut-mcp) · [官网](https://github.com/bariswha/losslesscut-mcp) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/bariswha/losslesscut-mcp) · [官网](https://github.com/bariswha/losslesscut-mcp) · 个人维护
 
 **MCP server：让 Claude 用 FFmpeg 看视频并用 LosslessCut 无损剪切**
 

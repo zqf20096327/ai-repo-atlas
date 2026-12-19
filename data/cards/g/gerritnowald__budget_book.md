@@ -1,6 +1,6 @@
 # gerritnowald/budget_book
 
-⭐ 49 · Jupyter Notebook · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gerritnowald/budget_book) · [官网](https://gerritnowald.wordpress.com/2023/02/23/managing-spending-with-python-pandas/) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gerritnowald/budget_book) · [官网](https://gerritnowald.wordpress.com/2023/02/23/managing-spending-with-python-pandas/) · 个人维护
 
 **个人银行交易下载、ML 自动分类与支出分析脚本**
 

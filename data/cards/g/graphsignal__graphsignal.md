@@ -1,6 +1,6 @@
 # graphsignal/graphsignal
 
-⭐ 279 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/graphsignal/graphsignal) · [官网](https://graphsignal.com) · 组织维护
+⭐ 279 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/graphsignal/graphsignal) · [官网](https://graphsignal.com) · 组织维护
 
 **AI agent 可调用的 GPU 推理性能 profiler，本地侧车采集分析**
 

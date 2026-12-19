@@ -1,6 +1,6 @@
 # Bruce848647703/Atlas-MultiAsset-Advisor
 
-⭐ 212 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
+⭐ 194 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
 
 **面向个人投资者的多资产投研与配置 DeepSeek Agent**
 

@@ -1,6 +1,6 @@
 # pandyzhou/perch
 
-⭐ 7 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/pandyzhou/perch) · [官网](https://pandyzhou.github.io/perch/) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/pandyzhou/perch) · [官网](https://pandyzhou.github.io/perch/) · 个人维护 · 中文 README
 
 **给小团队共用 Colab GPU 的自部署面板：抢机保活并部署生图与对话模型**
 

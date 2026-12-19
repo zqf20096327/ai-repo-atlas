@@ -1,6 +1,6 @@
 # frameIQ/pygaeb
 
-⭐ 27 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/frameIQ/pygaeb) · [官网](https://pygaeb.readthedocs.io/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/frameIQ/pygaeb) · [官网](https://pygaeb.readthedocs.io/) · 个人维护
 
 **给建筑行业用户解析/校验/转换 GAEB XML 工程量清单的 Python 库**
 

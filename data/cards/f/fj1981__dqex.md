@@ -1,6 +1,6 @@
 # fj1981/dqex
 
-⭐ 83 · Go · MIT · 推送 2026-10-10 · [GitHub](https://github.com/fj1981/dqex) · 个人维护 · 中文 README
+⭐ 81 · Go · MIT · 推送 2026-10-10 · [GitHub](https://github.com/fj1981/dqex) · 个人维护 · 中文 README
 
 **离线优先的单文件数据库工作台，含 AI 辅助 SQL 生成**
 

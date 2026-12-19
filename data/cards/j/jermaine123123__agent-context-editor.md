@@ -1,6 +1,6 @@
 # jermaine123123/agent-context-editor
 
-⭐ 65 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/jermaine123123/agent-context-editor) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/jermaine123123/agent-context-editor) · 个人维护 · 中文 README
 
 **跨 Agent 插件：手动排除/编辑/压缩 AI 对话上下文**
 

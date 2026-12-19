@@ -1,6 +1,6 @@
 # CrowdStrike/falcon-mcp
 
-⭐ 293 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CrowdStrike/falcon-mcp) · [官网](https://developer.crowdstrike.com/falcon-mcp/overview/) · 组织维护
+⭐ 294 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CrowdStrike/falcon-mcp) · [官网](https://developer.crowdstrike.com/falcon-mcp/overview/) · 组织维护
 
 **将 AI agent 接入 CrowdStrike Falcon 平台做安全分析的 MCP 服务器**
 

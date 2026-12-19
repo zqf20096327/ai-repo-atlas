@@ -1,6 +1,6 @@
 # pipecat-ai/pipecat
 
-⭐ 17,912 · Python · BSD-2-Clause · 推送 2026-12-18 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
+⭐ 17,936 · Python · BSD-2-Clause · 推送 2026-12-19 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
 
 **面向开发者的实时语音与多模态 AI agent 构建框架**
 

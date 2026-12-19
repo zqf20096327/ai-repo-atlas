@@ -1,6 +1,6 @@
 # benchopt/tsradar
 
-⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/benchopt/tsradar) · [官网](https://benchopt.github.io/tsradar/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/benchopt/tsradar) · [官网](https://benchopt.github.io/tsradar/) · 组织维护
 
 **时间序列基础模型在多任务上的基准评测套件**
 

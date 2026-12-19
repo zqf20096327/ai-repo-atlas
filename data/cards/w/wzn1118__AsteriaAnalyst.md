@@ -1,6 +1,6 @@
 # wzn1118/AsteriaAnalyst
 
-⭐ 145 · Python · 推送 2026-07-28 · [GitHub](https://github.com/wzn1118/AsteriaAnalyst) · 个人维护 · 中文 README
+⭐ 135 · Python · 推送 2026-07-28 · [GitHub](https://github.com/wzn1118/AsteriaAnalyst) · 个人维护 · 中文 README
 
 **面向企业的本地数据分析与统计实验、管理报告工作台**
 

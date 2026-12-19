@@ -1,6 +1,6 @@
 # lifeidle/qwen4-35b-a3b-5090-laptop-24gb
 
-⭐ 14 · 推送 2026-12-14 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-5090-laptop-24gb) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RTX 5090 笔记本 24GB 上 Qwen4-35B 本地推理实测数据集**
 

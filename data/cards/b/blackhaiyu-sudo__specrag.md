@@ -1,6 +1,6 @@
 # blackhaiyu-sudo/specrag
 
-⭐ 55 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/blackhaiyu-sudo/specrag) · [官网](https://github.com/blackhaiyu-sudo/specrag#readme) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/blackhaiyu-sudo/specrag) · [官网](https://github.com/blackhaiyu-sudo/specrag#readme) · 个人维护 · 中文 README
 
 **面向业务文档与产品截图的证据型 RAG 知识库**
 

@@ -1,6 +1,6 @@
 # MieMieeeee/ComfyUI-Mie-Tela
 
-⭐ 190 · Python · 推送 2026-12-18 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
+⭐ 196 · Python · 推送 2026-12-19 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
 **ComfyUI 插件：调用 Tela 运行时生成带音频视频与图像编辑**
 

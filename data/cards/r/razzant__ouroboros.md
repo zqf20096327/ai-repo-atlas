@@ -1,6 +1,6 @@
 # razzant/ouroboros
 
-⭐ 1,823 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/razzant/ouroboros) · [官网](https://ouroboros-agent.ai/) · 个人维护
+⭐ 1,824 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/razzant/ouroboros) · [官网](https://ouroboros-agent.ai/) · 个人维护
 
 **跨任务延续身份与记忆的通用桌面 AI agent，可自我改写**
 

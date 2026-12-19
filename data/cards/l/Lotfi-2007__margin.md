@@ -1,6 +1,6 @@
 # Lotfi-2007/margin
 
-⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lotfi-2007/margin) · 个人维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lotfi-2007/margin) · 个人维护
 
 **Windows 屏幕顶部的 AI 助手：看屏幕、画图讲解、代你操作**
 

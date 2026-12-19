@@ -1,6 +1,6 @@
 # realchendahuang/FlareMo
 
-⭐ 376 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/realchendahuang/FlareMo) · [官网](https://flaremo.app) · 个人维护 · 中文 README
+⭐ 376 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/realchendahuang/FlareMo) · [官网](https://flaremo.app) · 个人维护 · 中文 README
 
 **给个人与团队：在 Cloudflare 上零服务器运行的知识库与 AI Agent 笔记记忆**
 

@@ -1,6 +1,6 @@
 # OrbiqLabs/orbiq-audio-engine
 
-⭐ 21 · C++ · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/OrbiqLabs/orbiq-audio-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
+⭐ 22 · C++ · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/OrbiqLabs/orbiq-audio-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
 
 **在6GB GPU上实时运行Fish Drama-3语音克隆的C++/CUDA推理引擎**
 

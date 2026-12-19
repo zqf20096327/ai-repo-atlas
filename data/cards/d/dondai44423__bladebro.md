@@ -1,10 +1,10 @@
 # dondai44423/bladebro
 
-⭐ 570 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dondai44423/bladebro) · 个人维护
+⭐ 572 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dondai44423/bladebro) · 个人维护
 
-**供 AI agent 或终端驱动真实浏览器的 MCP 驱动器**
+**供 AI Agent 与终端驱动真实浏览器的 Rust MCP 工具集**
 
-以单个 Rust 二进制提供的浏览器驱动，暴露 5 个 MCP 工具（act/see/state/run/vision），支持导航、点击、填表、读取页面、会话保持与截图，CLI 与 MCP 共享同一处理器，首次调用启动本地守护进程以延续标签页与页面状态。通过 CDP 控制真实 Chromium，支持独立 agent 浏览器与接入用户已装浏览器的 real-browser 模式。仅支持 Chromium 系浏览器，不支持扩展与会话录制，交互式挑战可能返回 blocked 结果。
+Bladebro 是一个 Rust 单二进制浏览器驱动，通过 CDP 控制本地 Chromium 系浏览器，向 AI Agent（经 MCP）与终端提供 5 个工具：act、see、state、run、vision，覆盖导航、点击、填表、页面读取、标签与 Cookie 管理、计划执行与截图。保持跨调用的浏览器会话，动作只返回判词与增量以节省 token，并支持反检测的真实浏览器模式。需先安装 Chrome/Chromium；跨域 iframe、扩展与视频录制不在支持范围。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 5 个 MCP 工具（act/see/state/run/vision）由单个 Rust 二进制提供
-- 本地守护进程保持浏览器会话与页面状态跨调用延续
-- 支持独立 agent 浏览器与附加用户已装 Chromium 系浏览器的两种模式
-- 交互返回 verdict 与增量，提供结构化读取与 PNG 截图
+- 单个 Rust 二进制提供 5 个 MCP 工具（act/see/state/run/vision）
+- 从活动 DOM 构建结构化页面模型，引用可跨重渲染存活
+- 支持自有浏览器模式：接入已安装的 Chromium 系浏览器与登录配置
+- 动作返回判词与增量，大结果落盘并分页，降低 token 消耗
 
 ## 适用场景
 
-- 让 MCP 客户端中的 agent 操作浏览器完成网页任务
-- 在终端用 CLI 命令导航并读取网页内容
-- 依赖已登录浏览器配置执行自动化操作
+- 让 AI Agent 通过 MCP 操控浏览器完成点击、填表与信息提取
+- 在终端用 CLI 命令读取页面内容、大纲或结构化记录
+- 依赖本机浏览器登录态执行自动化任务
+- 对页面布局敏感的场景用截图工具辅助判断
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  Drive a real browser from your agent or terminal.
-> L6: Click, fill forms, read pages, and keep a browser session across calls. Five MCP tools in one Rust binary.
 > L89: **Agent or CLI → Bladebro → Chromium DevTools Protocol → live browser.**
+> L94: - **One local driver.** MCP and CLI share the same handlers. Chromium supplies the live browser, and the Rust binar
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `789f4f5b626a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `332c2a0b32a7` · [字段定义](../../DATASET.md)*

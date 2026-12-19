@@ -1,6 +1,6 @@
 # dfbustosus/llmrace
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dfbustosus/llmrace) · [官网](https://dfbustosus.github.io/llmrace/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dfbustosus/llmrace) · [官网](https://dfbustosus.github.io/llmrace/) · 个人维护
 
 **在终端对多个 LLM 提供商做并发延迟基准竞速的 Rust CLI**
 

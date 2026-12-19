@@ -1,6 +1,6 @@
 # ssl/ezAI
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ssl/ezAI) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ssl/ezAI) · 个人维护
 
 **多账号聚合的本地 AI 聊天与代码 Agent 客户端**
 

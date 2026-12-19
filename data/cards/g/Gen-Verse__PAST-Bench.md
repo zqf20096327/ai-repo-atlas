@@ -1,6 +1,6 @@
 # Gen-Verse/PAST-Bench
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Gen-Verse/PAST-Bench) · [官网](https://arxiv.org/abs/2608.04003) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Gen-Verse/PAST-Bench) · [官网](https://arxiv.org/abs/2608.04003) · 组织维护
 
 **评测持久型个人 Agent 跨会话自我改进能力的基准**
 

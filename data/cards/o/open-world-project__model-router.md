@@ -1,6 +1,6 @@
 # open-world-project/model-router
 
-⭐ 32 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/open-world-project/model-router) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/open-world-project/model-router) · 组织维护
 
 **Hermes Agent 的成本感知模型路由插件：按轮次分档选模型**
 

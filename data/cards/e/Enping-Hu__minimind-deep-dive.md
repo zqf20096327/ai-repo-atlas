@@ -1,6 +1,6 @@
 # Enping-Hu/minimind-deep-dive
 
-⭐ 242 · Python · CC-BY-4.0 · 推送 2026-12-14 · [GitHub](https://github.com/Enping-Hu/minimind-deep-dive) · 个人维护 · 中文 README
+⭐ 243 · Python · CC-BY-4.0 · 推送 2026-12-14 · [GitHub](https://github.com/Enping-Hu/minimind-deep-dive) · 个人维护 · 中文 README
 
 **逐行精读 MiniMind 源码并延伸到 LLM 技术体系的中文学习笔记**
 

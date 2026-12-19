@@ -1,6 +1,6 @@
 # ShouChenICU/Wisp
 
-⭐ 27 · C++ · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/ShouChenICU/Wisp) · 个人维护 · 中文 README
+⭐ 26 · C++ · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/ShouChenICU/Wisp) · 个人维护 · 中文 README
 
 **ESP32 掌上 Agent：按语音需求动态生成并安装 Lua 应用**
 

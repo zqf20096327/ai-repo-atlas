@@ -1,6 +1,6 @@
 # double22a/speech_dataset
 
-⭐ 468 · Apache-2.0 · 推送 2026-01-04 · [GitHub](https://github.com/double22a/speech_dataset) · 个人维护
+⭐ 469 · Apache-2.0 · 推送 2026-01-04 · [GitHub](https://github.com/double22a/speech_dataset) · 个人维护
 
 **多语种语音数据集索引清单：ASR/TTS/说话人等任务分类收录**
 

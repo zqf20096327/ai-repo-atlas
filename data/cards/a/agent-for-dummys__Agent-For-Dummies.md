@@ -1,6 +1,6 @@
 # agent-for-dummys/Agent-For-Dummies
 
-⭐ 206 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/agent-for-dummys/Agent-For-Dummies) · 个人维护 · 中文 README
+⭐ 201 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/agent-for-dummys/Agent-For-Dummies) · 个人维护 · 中文 README
 
 **面向零基础学习者的 Agent/RAG 中文学习笔记与编程平台**
 

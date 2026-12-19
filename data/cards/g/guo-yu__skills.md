@@ -1,6 +1,6 @@
 # guo-yu/skills
 
-⭐ 240 · Shell · 推送 2026-01-23 · [GitHub](https://github.com/guo-yu/skills) · [官网](http://skill.guoyu.me/) · 个人维护 · 中文 README
+⭐ 239 · Shell · 推送 2026-01-23 · [GitHub](https://github.com/guo-yu/skills) · [官网](http://skill.guoyu.me/) · 个人维护 · 中文 README
 
 **面向 Claude Code 的个人技能集：端口分配、技能开源、权限分析等**
 

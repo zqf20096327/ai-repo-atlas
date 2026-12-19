@@ -1,6 +1,6 @@
 # langchain-ai/lca-langsmith-essentials
 
-⭐ 10 · Python · 推送 2026-12-02 · [GitHub](https://github.com/langchain-ai/lca-langsmith-essentials) · 组织维护
+⭐ 11 · Python · 推送 2026-12-02 · [GitHub](https://github.com/langchain-ai/lca-langsmith-essentials) · 组织维护
 
 **LangSmith Essentials 课程仓库：用披萨店 Agent 学链路追踪与评测**
 

@@ -1,6 +1,6 @@
 # Aryan-0001/Jarvis-AI
 
-⭐ 159 · Dart · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Aryan-0001/Jarvis-AI) · [官网](https://aryan-0001.github.io/Jarvis-AI/) · 个人维护
+⭐ 162 · Dart · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Aryan-0001/Jarvis-AI) · [官网](https://aryan-0001.github.io/Jarvis-AI/) · 个人维护
 
 **为 Android 与 Windows 提供 JARVIS 风格语音助手的实验项目集**
 

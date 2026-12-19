@@ -1,6 +1,6 @@
 # microsoft/work-iq
 
-⭐ 1,084 · PowerShell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/work-iq) · 组织维护
+⭐ 1,086 · PowerShell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/work-iq) · 组织维护
 
 **连接 AI 助手与 Microsoft 365 数据的 MCP Server 与 CLI**
 

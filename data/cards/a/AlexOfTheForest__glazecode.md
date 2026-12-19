@@ -1,6 +1,6 @@
 # AlexOfTheForest/glazecode
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AlexOfTheForest/glazecode) · [官网](https://alexoftheforest.github.io/glazecode/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AlexOfTheForest/glazecode) · [官网](https://alexoftheforest.github.io/glazecode/) · 个人维护
 
 **自带模型的免费开源 AI 代码编辑器，跨三大平台**
 

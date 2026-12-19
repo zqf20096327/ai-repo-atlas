@@ -1,6 +1,6 @@
 # spinagon/ComfyUI-seamless-tiling
 
-⭐ 297 · Python · GPL-3.0 · 推送 2026-02-12 · [GitHub](https://github.com/spinagon/ComfyUI-seamless-tiling) · 个人维护
+⭐ 298 · Python · GPL-3.0 · 推送 2026-02-12 · [GitHub](https://github.com/spinagon/ComfyUI-seamless-tiling) · 个人维护
 
 **ComfyUI 无缝贴图节点：生成可平铺纹理**
 

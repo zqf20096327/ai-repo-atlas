@@ -1,10 +1,10 @@
 # liyupi/awesome-vibe-coding-websites
 
-⭐ 542 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
+⭐ 545 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
 
-**给建站者的 vibe coding 网站模板库：附提示词与设计文档**
+**AI 生成网站的提示词模板库：750+ 模板配 DESIGN.md 供复现**
 
-收录 757 个由 16 个 AI 模型生成的原创网站模板与 1,603 个在线演示，每条附生成它的完整提示词与 DESIGN.md；用户替换模板中的 [VARIABLES] 后粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具即可复现同类站点。按落地页、SaaS、作品集、电商、3D 场景、浏览器游戏等 10 个类别组织，提供同一提示词跨模型的对比页。许可为 CC BY-NC 4.0，模板使用 React、Tailwind CSS、Vite、Three.js 等真实前端栈。
+收录 757 个由 16 个 AI 模型生成的原创网站模板与 1,603 个在线演示，每个模板附精确 prompt 与 DESIGN.md。用户替换变量后粘贴进 Claude Code、Cursor 或 Codex 等 AI 编码工具重建同款站点。按落地页、SaaS、3D 互动、电商、本地业务等 10 类组织，提供同 prompt 不同模型的成对对比，前端栈含 React、Tailwind、Three.js、Vite 等，采用 CC BY-NC 4.0 许可。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 757 个模板各附生成提示词与 DESIGN.md
-- 同一提示词由两个模型生成的对比展示（共 75 组）
-- 按 10 个站点类别组织，全部 1,603 个演示可在线预览
+- 757 个模板与 1,603 个在线演示，每个附精确 prompt 与 DESIGN.md
+- 同 prompt 由两个模型生成的成对对比（共 75 组）
+- 按 10 个站点类别组织，可按类型、风格或模型浏览
+- 覆盖 React、Tailwind CSS、Motion、Vite、Three.js、纯 HTML 等前端栈
 
 ## 适用场景
 
-- 为落地页/SaaS 站找一个已验证可用的起始提示词
-- 对比不同 AI 模型在同一前端提示词下的输出差异
-- 快速搭建作品集、商店或仪表盘原型
+- 为落地页、SaaS 站点找已验证可用的 prompt 起点
+- 比较不同 AI 模型对同一前端 prompt 的产出差异
+- 粘贴 prompt 到 AI 编码工具快速搭建作品集或商店站点
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `847bbc0af777` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4e82a8818e08` · [字段定义](../../DATASET.md)*

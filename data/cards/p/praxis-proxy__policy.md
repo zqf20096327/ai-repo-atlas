@@ -1,6 +1,6 @@
 # praxis-proxy/policy
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
 
 **给 agent 流量做策略执行：决定谁能调用哪个工具、数据去向**
 

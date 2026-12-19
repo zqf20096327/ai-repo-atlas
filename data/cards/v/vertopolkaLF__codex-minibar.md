@@ -1,6 +1,6 @@
 # vertopolkaLF/codex-minibar
 
-⭐ 57 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
+⭐ 57 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
 
 **让开发者免登录监控 AI 订阅用量限额的托盘工具**
 

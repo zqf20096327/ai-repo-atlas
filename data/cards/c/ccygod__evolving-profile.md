@@ -1,6 +1,6 @@
 # ccygod/evolving-profile
 
-⭐ 25 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ccygod/evolving-profile) · [官网](https://ccygod.github.io/evolving-profile/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ccygod/evolving-profile) · [官网](https://ccygod.github.io/evolving-profile/) · 个人维护 · 中文 README
 
 **给 AI Agent 提供本地化长期记忆的 MCP 记忆系统**
 

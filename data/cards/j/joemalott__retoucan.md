@@ -1,6 +1,6 @@
 # joemalott/retoucan
 
-⭐ 10 · Rust · MIT · 推送 2026-10-14 · [GitHub](https://github.com/joemalott/retoucan) · [官网](https://retoucan.com) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-10-14 · [GitHub](https://github.com/joemalott/retoucan) · [官网](https://retoucan.com) · 个人维护
 
 **给摄影师的本地 AI 批量修图工具，接入 Lightroom Classic**
 

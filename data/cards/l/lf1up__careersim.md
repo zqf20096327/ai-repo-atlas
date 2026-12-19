@@ -1,6 +1,6 @@
 # lf1up/careersim
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lf1up/careersim) · [官网](https://careersim.ai) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lf1up/careersim) · [官网](https://careersim.ai) · 个人维护
 
 **B2C 网页应用：用 AI 人设模拟练习职业谈判与面试对话**
 

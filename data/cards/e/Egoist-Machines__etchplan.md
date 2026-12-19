@@ -1,6 +1,6 @@
 # Egoist-Machines/etchplan
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/Egoist-Machines/etchplan) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Egoist-Machines/etchplan) · 组织维护
 
 **把 agent 重复工作流编译成可免费回放例程的工具，带 agent 兜底**
 

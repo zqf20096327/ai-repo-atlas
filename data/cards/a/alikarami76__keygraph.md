@@ -1,6 +1,6 @@
 # alikarami76/keygraph
 
-⭐ 5 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/alikarami76/keygraph) · [官网](https://github.com/alikarami76/keygraph#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 SQL/数据分析 agent 提供数据库 schema 地图，避免 join 重复计数**
 
@@ -11,7 +11,7 @@ keygraph 读取数据库元数据（键、索引、外键、粒度、状态码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

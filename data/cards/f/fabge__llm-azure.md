@@ -1,6 +1,6 @@
 # fabge/llm-azure
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-09-20 · [GitHub](https://github.com/fabge/llm-azure) · [官网](https://pypi.org/project/llm-azure/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/fabge/llm-azure) · [官网](https://pypi.org/project/llm-azure/) · 个人维护
 
 **为 LLM CLI 提供 Azure AI Foundry 模型接入与 Entra ID 认证的插件**
 

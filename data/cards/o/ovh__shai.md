@@ -1,6 +1,6 @@
 # ovh/shai
 
-⭐ 638 · Rust · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/ovh/shai) · 组织维护
+⭐ 639 · Rust · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/ovh/shai) · 组织维护
 
 **终端 AI 编程助手：对话写代码、修 Bug 与命令修复建议**
 

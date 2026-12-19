@@ -1,6 +1,6 @@
 # apache/maka
 
-⭐ 6,048 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/apache/maka) · [官网](https://maka.apache.org) · 组织维护
+⭐ 6,060 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/apache/maka) · [官网](https://maka.apache.org) · 组织维护
 
 **本地优先的 Rust 原生 AI agent 工作台，多端统一运行**
 

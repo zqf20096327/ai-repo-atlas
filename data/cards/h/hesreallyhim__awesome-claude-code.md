@@ -1,6 +1,6 @@
 # hesreallyhim/awesome-claude-code
 
-⭐ 60,294 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/hesreallyhim/awesome-claude-code) · 个人维护
+⭐ 60,344 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/hesreallyhim/awesome-claude-code) · 个人维护
 
 **为 Claude Code 用户策展的技能、代理、插件与教程资源清单**
 

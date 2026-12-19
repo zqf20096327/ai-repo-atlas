@@ -1,6 +1,6 @@
 # facex-engine/facex
 
-⭐ 356 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/facex-engine/facex) · [官网](https://facex-engine.github.io/facex/demo/) · 组织维护
+⭐ 356 · C · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/facex-engine/facex) · [官网](https://facex-engine.github.io/facex/demo/) · 组织维护
 
 **浏览器与本地运行的人脸检测、识别、防伪全栈库**
 

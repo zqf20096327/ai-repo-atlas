@@ -1,6 +1,6 @@
 # Deali-Axy/llm-ime
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-04-30 · [GitHub](https://github.com/Deali-Axy/llm-ime) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-04-30 · [GitHub](https://github.com/Deali-Axy/llm-ime) · 个人维护 · 中文 README
 
 **面向中文用户的本地 LLM 拼音输入法引擎与练习面板**
 

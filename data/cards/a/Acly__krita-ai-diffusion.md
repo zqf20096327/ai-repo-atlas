@@ -1,6 +1,6 @@
 # Acly/krita-ai-diffusion
 
-⭐ 11,055 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Acly/krita-ai-diffusion) · [官网](https://www.interstice.cloud) · 个人维护
+⭐ 11,062 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Acly/krita-ai-diffusion) · [官网](https://www.interstice.cloud) · 个人维护
 
 **Krita 插件：在绘画流程中生成/修补 AI 图像**
 

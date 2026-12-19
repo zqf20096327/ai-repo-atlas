@@ -1,6 +1,6 @@
 # greatfrontend/black-friday-cyber-monday-deals
 
-⭐ 260 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/greatfrontend/black-friday-cyber-monday-deals) · [官网](https://ctrlfriday.com) · 组织维护
+⭐ 261 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/greatfrontend/black-friday-cyber-monday-deals) · [官网](https://ctrlfriday.com) · 组织维护
 
 **面向开发者与设计师的 2026 黑五优惠清单网站**
 

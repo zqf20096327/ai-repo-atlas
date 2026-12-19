@@ -1,6 +1,6 @@
 # graves/awful_aj
 
-⭐ 15 · Rust · CC-BY-SA-4.0 · 推送 2025-12-23 · [GitHub](https://github.com/graves/awful_aj) · [官网](https://awful-aj.awfulsec.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端里的 LLM 客户端：问答/REPL/RAG/记忆，纯 Rust**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ZHAOoops/AI-Notes
 
-⭐ 340 · 推送 2026-09-29 · [GitHub](https://github.com/ZHAOoops/AI-Notes) · 个人维护 · 中文 README
+⭐ 341 · 推送 2026-09-29 · [GitHub](https://github.com/ZHAOoops/AI-Notes) · 个人维护 · 中文 README
 
 **AI 学习者的课件合集：LLM 与强化学习的数学推导与代码实战笔记**
 

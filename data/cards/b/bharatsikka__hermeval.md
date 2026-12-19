@@ -1,6 +1,6 @@
 # bharatsikka/hermeval
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bharatsikka/hermeval) · [官网](https://bharatsikka.github.io/hermeval/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bharatsikka/hermeval) · [官网](https://bharatsikka.github.io/hermeval/) · 个人维护
 
 **为开发者提供可复现的 LLM 评测：记录并核验分数依赖的全部输入**
 

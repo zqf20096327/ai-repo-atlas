@@ -1,10 +1,10 @@
 # golemcloud/golem
 
-⭐ 1,534 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/golemcloud/golem) · [官网](https://learn.golem.cloud/) · 组织维护
+⭐ 1,536 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/golemcloud/golem) · [官网](https://golem.cloud/) · 组织维护
 
-**分布式运行 WebAssembly 组件与构建 agent 的服务平台**
+**托管应用与 AI agent 的持久执行云：中断恢复+权限强制**
 
-Golem 是一组在分布式云环境中运行 WebAssembly 组件的服务，支持用 Rust、TypeScript、Scala 和 MoonBit 构建应用与 agent，主题标签涉及持久化执行、容错与分布式系统。仓库 README 本身信息较少：入门指引跳转到 Golem Cloud 与开发者文档，本地编译 Golem 服务的方式见贡献指南；docs/ 目录存放基于 Next.js/Nextra 的文档站点源码并由 GitHub Actions 构建部署。具体安装命令与运行细节未在可见 README 中给出。
+面向应用、服务与 AI agent 的应用云：以 durable actor 和函数为构建单元，运行于轻量 WebAssembly VM，服务器故障时基于已记录结果恢复中断的工作流；权限由用户设定、运行时强制执行，可限制 AI 生成代码的能力（如只读文件、禁止外发 HTTP）。空闲 actor 释放算力但保留状态，可缩容到零。本地运行 CLI（golem server run），支持 TypeScript、Rust、Scala、MoonBit、Go 等语言，另有托管云服务（Developer Preview）。
 
 ## 筛选速览
 
@@ -20,23 +20,26 @@ Golem 是一组在分布式云环境中运行 WebAssembly 组件的服务，支�
 
 ## 能力要点
 
-- 分布式云环境中运行 WebAssembly 组件的服务集合
-- 支持 Rust/TypeScript/Scala/MoonBit 构建 agent
-- 文档站点源码位于 docs/（Next.js/Nextra）
+- durable actor 模型：中断后基于记录结果恢复执行
+- 运行时强制权限，可约束 AI 生成代码的网络与文件访问
+- 空闲 actor 释放算力并保留状态，小应用可省去独立数据库
+- 多语言 SDK：TypeScript/Rust/Scala/MoonBit/Go
 
 ## 适用场景
 
-- 在分布式环境中运行 WebAssembly 组件化应用
-- 用多语言构建需要持久化执行的 agent
-- 查阅文档了解 Golem Cloud 平台的入门与开发
+- 部署需要长时间等待人工审批的 AI 工作流
+- 托管 AI 参与编写、需权限隔离的代码
+- 构建故障后可自动恢复的后端服务与临时应用
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: This repository contains Golem - a set of services enable you to run WebAssembly components in a distributed cloud e
+> L3: **Golem is an application cloud for apps, services and AI agents.** Build with durable actors and functions. Golem r
+> L11: - **Control what code can do.** Give an AI-written importer read access to a bank statement and deny outbound HTTP.
+> L44: Run Golem locally, host it yourself or try Golem Cloud, the managed service in Developer Preview.
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `5ebdba08c1fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eb9773d96cca` · [字段定义](../../DATASET.md)*

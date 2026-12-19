@@ -1,6 +1,6 @@
 # YuOS-Labs/Yu-OS
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/YuOS-Labs/Yu-OS) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/YuOS-Labs/Yu-OS) · 组织维护
 
 **以系统级 AI agent 为核心的 Linux 操作系统**
 

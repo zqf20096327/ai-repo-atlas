@@ -1,6 +1,6 @@
 # AnbumathiVendan/WhiteDictate
 
-⭐ 3 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AnbumathiVendan/WhiteDictate) · [官网](https://anbumathivendan.github.io/WhiteDictate/) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AnbumathiVendan/WhiteDictate) · [官网](https://anbumathivendan.github.io/WhiteDictate/) · 个人维护
 
 **macOS 本地语音听写应用，含 AI 后处理与 Markdown 笔记**
 

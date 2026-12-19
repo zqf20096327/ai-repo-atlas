@@ -1,10 +1,10 @@
 # aoci-spec/aoci-code
 
-⭐ 3,341 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 个人维护 · 中文 README
+⭐ 3,343 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
 
-**给编码 agent 提供持久化代码库与数据库结构索引的本地 MCP 服务器**
+**为编程 agent 提供代码库与数据库的持久化索引的本地 MCP 服务**
 
-以 Go 编写的本地 MCP 服务器与 CLI，为编码 agent 维护一份 Git 版本化的代码库索引：每文件一行记录职责、关联依赖、公共契约与不可破坏约束，数据库可另建表级索引。agent 在任务前一次性读取索引，减少重复检索；MCP 服务器检测代码变更并指示更新条目，索引随代码演进。首次建索引约每 20 万行耗时一小时。仅本地运行、只读源码与表结构、不联网、不存凭据。
+以 Go 编写的本地 MCP server + CLI，让编程 agent 在仓库内维护一份 Git 版本化的纯文本代码认知索引：模型逐文件撰写职责、依赖、公开契约与约束条目，agent 任务前一次性读取以掌握整个系统。MCP server 检测代码变更并发出需更新条目，agent 在任务完成时增量维护。支持 MySQL 5.7.6+/PostgreSQL 及带约束的 openGauss 6.0.5、SQLite 的表级索引；仅本地运行、只读、不联网、不存储数据库凭据。通过 GitHub Releases 的签名二进制包分发，源码构建需 Go 工具链。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Git 版本化的每文件一行索引（F/R/A/S 字段），agent 一次读取掌握全系统
-- 支持 MySQL、PostgreSQL、openGauss 6.0.5、SQLite 的表级数据库索引
-- MCP 服务器检测代码变更并指示 agent 增量维护索引
-- 本地运行：只读、不联网、凭据仅以环境变量名引用
+- Git 版本化的纯文本全库索引（aoci.txt/aoci.code.txt 等文件），逐文件记录职责、关联、契约与不可推断约束
+- MCP server 检测代码变更并下发条目更新，agent 增量维护索引
+- 代码索引之外支持 MySQL/PostgreSQL/openGauss/SQLite 的表级数据库索引
+- 本地运行：只读源码与表结构，不联网、不上传、凭据仅以环境变量名引用
 
 ## 适用场景
 
-- 让编码 agent 在大型代码库中接手开发而不丢失全局认知
-- 项目换人、换 agent 或新会话时通过索引快速恢复上下文
-- 让 agent 同时理解代码与数据库表结构
+- 让 Claude Code/Codex/Cursor 等 agent 在大型代码库上开工前先建立系统级认知
+- 接手他人或既有项目时快速交接开发上下文
+- 为使用数据库的项目向 agent 同时提供代码与表结构知识
+- 跨会话、跨成员、跨 agent 复用同一份项目理解而无需重建
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5: **A persistent, Git-versioned map of your entire codebase — written by your coding agent, governed by a local MCP se
 > L101: **AOCI (AI-Oriented Cognition Infrastructure)** is the method and protocol: a layer between coding agents and soft
 > L103: AOCI-CODE distills what actually matters for understanding and changing a system into a dense, plain-text index th
-> L135: - A supported MCP host, such as Codex, Claude Code, Cursor, or OpenCode.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5c3f7ec40e37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0a026f71b53e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # smartboot/feat
 
-⭐ 69 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
+⭐ 69 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
 
 **面向 Java Web 开发者的服务开发框架，含 AI 模块**
 

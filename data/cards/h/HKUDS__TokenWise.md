@@ -1,10 +1,10 @@
 # HKUDS/TokenWise
 
-⭐ 2,306 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
+⭐ 2,307 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
-**为 9 个 AI Agent 压缩工具输出、节省 token 的上下文优化插件**
+**为 AI 编程代理压缩工具输出的 token 节省插件**
 
-以 drop-in 插件与 CLI 形式运行的上下文优化工具：在 Claude Code、Codex、GitHub Copilot CLI、OpenCode 等 9 个 agent 及任意 shell 中裁剪工具输出、压缩上下文并支持按 id 召回被裁剪的原文；从真实使用中学习过滤规则并跨 agent 共享策略；每次回答展示节省的 token 数量与百分比，提供 dashboard、report、doctor 等命令。数据默认留在本地，原文 14 天后删除。要求 Node.js 22 与 pnpm，支持 macOS 与 Linux。
+面向命令行编程代理的上下文优化插件：在工具输出进入模型前裁剪噪声内容，保留任务关键信息，支持被裁剪内容的回读（recall），并从用户实际工作流中学习新的裁剪规则。每个回答末尾展示本次节省的 token 数量。通过 hooks 或进程内集成方式接入九种代理（Claude Code、Codex、pi、DeepSeek Harness 等），也可经 MCP 供任意代理或 shell 使用。要求 Node.js 22 与 pnpm，支持 macOS 与 Linux，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 9 个 agent 与任意 shell 的 drop-in 集成（hooks、in-process、MCP 等方式）
-- 压缩后的输出可按 id 召回原文，本地保存 14 天
-- 从真实工作流学习过滤规则，可用 tokenwise teach/learn 管理
-- 每次回答展示 token 节省数与百分比，含 saved/dashboard/report 统计命令
+- 接入 9 个代理及任意 shell，按代理提供 hooks/进程内/MCP 等集成方式
+- 被裁剪的原始输出可在 14 天内回读，数据保留在本机
+- 支持从用户工作流学习裁剪规则（tokenwise learn/teach），可回滚
+- 提供 saved/dashboard/report/checkup/doctor 等命令查看节省与诊断集成
 
 ## 适用场景
 
-- 在多 agent 编码工作流中减少重复文件读取与日志带来的 token 消耗
-- 长上下文问答场景下压缩历史与文档内容
-- 跨团队共享已验证的上下文优化规则
+- 降低编程代理在多模块代码库长任务中的 token 开销
+- 长文档问答场景下压缩上下文历史
+- 查看代理会话逐条与累计的 token 节省明细
 
 ## 场景标签
 
- · 领域:LLM 基础设施/上下文优化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L57: ## 🤖 Drop-In Plugin for the Agents You Already Use
-> L154: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
-> L175: |`tokenwise run -c '<command>'`|run any command through TokenWise|
+> L58: ## 🤖 Drop-In Plugin for the Agents You Already Use
+> L156: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L118: Available on **macOS and Linux**. Integration depth varies by agent; see connection details.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b17daa3bfcd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `317f89fa81e2` · [字段定义](../../DATASET.md)*

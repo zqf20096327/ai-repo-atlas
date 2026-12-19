@@ -1,6 +1,6 @@
 # thiagodmont/greeg
 
-⭐ 633 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/thiagodmont/greeg) · [官网](https://thiagodmont.dev/) · 个人维护
+⭐ 647 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/thiagodmont/greeg) · [官网](https://thiagodmont.dev/) · 个人维护
 
 **为编码 agent 提供索引化代码搜索的 CLI 工具**
 

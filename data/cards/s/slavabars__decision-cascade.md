@@ -1,6 +1,6 @@
 # slavabars/decision-cascade
 
-⭐ 123 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护 · 中文 README
+⭐ 122 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/slavabars/decision-cascade) · [官网](https://huggingface.co/slavabars/decision-cascade-packs) · 个人维护 · 中文 README
 
 **本地决策引擎：类型化校准决策，仅在必要时升级到大模型**
 

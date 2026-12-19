@@ -1,6 +1,6 @@
 # Practice019/multi2api
 
-⭐ 38 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Practice019/multi2api) · 个人维护 · 中文 README
+⭐ 40 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Practice019/multi2api) · 个人维护 · 中文 README
 
 **把 15 个 AI 上游聚合为 OpenAI 兼容 API 的多账号网关**
 

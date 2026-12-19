@@ -1,6 +1,6 @@
 # rynfar/meridian
 
-⭐ 2,238 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rynfar/meridian) · [官网](https://www.npmjs.com/package/@rynfar/meridian) · 个人维护
+⭐ 2,239 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rynfar/meridian) · [官网](https://www.npmjs.com/package/@rynfar/meridian) · 个人维护
 
 **把 Claude/Antigravity 订阅接入 Pi、OpenCode 等编程客户端的本地 API 桥**
 

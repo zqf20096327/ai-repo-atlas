@@ -1,6 +1,6 @@
 # microsoft/RPG-ZeroRepo
 
-⭐ 555 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/RPG-ZeroRepo) · 组织维护 · 中文 README
+⭐ 551 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/RPG-ZeroRepo) · 组织维护 · 中文 README
 
 **为长程编码 agent 提供持久仓库规划图（RPG）工作区的控制层**
 

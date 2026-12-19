@@ -1,6 +1,6 @@
 # IsaacEryn/humanizer-ko
 
-⭐ 72 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/IsaacEryn/humanizer-ko) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/IsaacEryn/humanizer-ko) · 个人维护
 
 **去除韩文文本中 AI 生成痕迹的 Claude Code 技能**
 

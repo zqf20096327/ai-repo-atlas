@@ -1,6 +1,6 @@
 # ValueCell-ai/ClawX
 
-⭐ 7,582 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ValueCell-ai/ClawX) · [官网](https://claw-x.com) · 组织维护 · 中文 README
+⭐ 7,582 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ValueCell-ai/ClawX) · [官网](https://claw-x.com) · 组织维护 · 中文 README
 
 **OpenClaw AI 代理的桌面图形界面，无需终端即可编排**
 

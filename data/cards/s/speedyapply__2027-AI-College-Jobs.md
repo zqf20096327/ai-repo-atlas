@@ -1,6 +1,6 @@
 # speedyapply/2027-AI-College-Jobs
 
-⭐ 6,760 · 推送 2026-12-18 · [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) · [官网](https://speedyapply.com/discord) · 组织维护
+⭐ 6,764 · 推送 2026-12-19 · [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) · [官网](https://speedyapply.com/discord) · 组织维护
 
 **面向大学生每日更新的 AI/ML 实习与校招岗位清单**
 

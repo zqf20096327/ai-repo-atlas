@@ -1,6 +1,6 @@
 # jangviktor-web/wujutong
 
-⭐ 29 · HTML · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jangviktor-web/wujutong) · [官网](https://jangviktor-web.github.io/wujutong/) · 个人维护 · 中文 README
+⭐ 30 · HTML · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jangviktor-web/wujutong) · [官网](https://jangviktor-web.github.io/wujutong/) · 个人维护 · 中文 README
 
 **温病学派吴鞠通中医知识 Skill：供 AI 角色扮演与辨证参考**
 

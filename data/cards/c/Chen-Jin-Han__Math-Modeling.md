@@ -1,6 +1,6 @@
 # Chen-Jin-Han/Math-Modeling
 
-⭐ 30 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Chen-Jin-Han/Math-Modeling) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Chen-Jin-Han/Math-Modeling) · 个人维护 · 中文 README
 
 **数学建模学习者的竞赛论文与代码资料库**
 

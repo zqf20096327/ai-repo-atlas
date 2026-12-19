@@ -1,6 +1,6 @@
 # ymkdr/GalLens
 
-⭐ 3 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ymkdr/GalLens) · 个人维护 · 中文 README
+⭐ 3 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ymkdr/GalLens) · 个人维护 · 中文 README
 
 **给 Galgame 玩家的 Windows 实时屏幕翻译字幕工具**
 

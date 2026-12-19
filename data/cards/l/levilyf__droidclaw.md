@@ -1,6 +1,6 @@
 # levilyf/droidclaw
 
-⭐ 65 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/levilyf/droidclaw) · 个人维护
+⭐ 64 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/levilyf/droidclaw) · 个人维护
 
 **运行在 Android Termux 中的个人 AI agent，自然语言操控手机**
 

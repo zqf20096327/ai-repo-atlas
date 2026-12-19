@@ -1,6 +1,6 @@
 # YanKaFei/kitten-punch-screenwriting
 
-⭐ 12 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/YanKaFei/kitten-punch-screenwriting) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/YanKaFei/kitten-punch-screenwriting) · 个人维护 · 中文 README
 
 **中文编剧 Agent Skill：剧本开发、续写与证据式诊断**
 

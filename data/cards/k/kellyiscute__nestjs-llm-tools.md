@@ -1,6 +1,6 @@
 # kellyiscute/nestjs-llm-tools
 
-⭐ 166 · TypeScript · 推送 2026-11-01 · [GitHub](https://github.com/kellyiscute/nestjs-llm-tools) · 个人维护
+⭐ 158 · TypeScript · 推送 2026-11-01 · [GitHub](https://github.com/kellyiscute/nestjs-llm-tools) · 个人维护
 
 **用装饰器把 NestJS 方法定义为 LLM 函数调用工具的模块**
 

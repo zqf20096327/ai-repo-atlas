@@ -1,6 +1,6 @@
 # RayenFekih/sanad-agentic-rag
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/RayenFekih/sanad-agentic-rag) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/RayenFekih/sanad-agentic-rag) · 个人维护
 
 **面向伊斯兰文献的 Agentic RAG：检索带出处的经文与圣训证据**
 

@@ -1,6 +1,6 @@
 # lightrivers/dsh-proxy-switch
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lightrivers/dsh-proxy-switch) · [官网](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 DeepSeek Harness 的 web_fetch 在代理软件下正常抓网页的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，解决 Clash/Surge/v2rayN 等代理软件�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # takiAA/twitter-scraper-mcp
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/takiAA/twitter-scraper-mcp) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/takiAA/twitter-scraper-mcp) · 个人维护 · 中文 README
 
 **让 MCP agent 检索 X/Twitter 数据的本地 server**
 

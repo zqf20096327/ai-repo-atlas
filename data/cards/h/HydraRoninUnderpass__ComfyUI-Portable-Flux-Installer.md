@@ -1,6 +1,6 @@
 # HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer
 
-⭐ 99 · 推送 2026-12-18 · [GitHub](https://github.com/HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer) · 个人维护
+⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer) · 个人维护
 
 **给 Windows 用户的 ComfyUI+Flux 预装便携包**
 

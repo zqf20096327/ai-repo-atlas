@@ -1,6 +1,6 @@
 # crisandrews/ClawCode
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
 
 **Claude Code 插件：为其添加持久记忆、人格与多渠道消息**
 

@@ -1,6 +1,6 @@
 # blacklight-foundation/ultraviolet
 
-⭐ 27 · C++ · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/blacklight-foundation/ultraviolet) · [官网](https://ultraviolet-lang.org) · 组织维护
+⭐ 28 · C++ · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/blacklight-foundation/ultraviolet) · [官网](https://ultraviolet-lang.org) · 组织维护
 
 **面向人类与 AI 编写的通用系统编程语言（公开 alpha）**
 

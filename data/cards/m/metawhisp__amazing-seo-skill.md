@@ -1,6 +1,6 @@
 # metawhisp/amazing-seo-skill
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/metawhisp/amazing-seo-skill) · [官网](https://github.com/metawhisp/amazing-seo-skill) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/metawhisp/amazing-seo-skill) · [官网](https://github.com/metawhisp/amazing-seo-skill) · 个人维护
 
 **Claude Code 的 SEO/AEO/GEO 审计技能：站点体检+AI 引用检测**
 

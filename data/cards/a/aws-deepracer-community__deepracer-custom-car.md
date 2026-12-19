@@ -1,6 +1,6 @@
 # aws-deepracer-community/deepracer-custom-car
 
-⭐ 17 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/aws-deepracer-community/deepracer-custom-car) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aws-deepracer-community/deepracer-custom-car) · 组织维护
 
 **DeepRacer/树莓派小车的自定义 ROS2 软件栈**
 

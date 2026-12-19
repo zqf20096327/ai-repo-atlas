@@ -1,6 +1,6 @@
 # aayushdebugging/claude-voice
 
-⭐ 10 · TypeScript · MIT · 推送 2026-07-11 · [GitHub](https://github.com/aayushdebugging/claude-voice) · [官网](https://aayushdebugging.github.io/claude-voice/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-07-11 · [GitHub](https://github.com/aayushdebugging/claude-voice) · [官网](https://aayushdebugging.github.io/claude-voice/) · 个人维护
 
 **为 Claude CLI 加语音层的终端工具：开口说话即可对话**
 

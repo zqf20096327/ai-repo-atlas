@@ -1,6 +1,6 @@
 # HaD0Yun/CozyClay
 
-⭐ 1,758 · JavaScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护 · 中文 README
+⭐ 1,770 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护 · 中文 README
 
 **浏览器 3D 预演（previs）工具：先摆块运镜再交 AI 视频模型生成**
 

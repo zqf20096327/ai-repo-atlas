@@ -1,6 +1,6 @@
 # multivon-ai/multivon-eval
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/multivon-ai/multivon-eval) · [官网](https://multivon.ai) · 组织维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/multivon-ai/multivon-eval) · [官网](https://multivon.ai) · 组织维护
 
 **给 LLM 应用开发者提供带置信区间的本地评测库**
 

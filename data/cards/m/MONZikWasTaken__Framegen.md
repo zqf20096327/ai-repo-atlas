@@ -1,6 +1,6 @@
 # MONZikWasTaken/Framegen
 
-⭐ 266 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MONZikWasTaken/Framegen) · [官网](https://chromewebstore.google.com/detail/framegen-frame-interpolat/hpdpcjakhclhljfdkpjolonjlopbdhfk) · 个人维护
+⭐ 266 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MONZikWasTaken/Framegen) · [官网](https://chromewebstore.google.com/detail/framegen-frame-interpolat/hpdpcjakhclhljfdkpjolonjlopbdhfk) · 个人维护
 
 **浏览器插件：为视频实时插帧，本地 WebGPU 运行**
 

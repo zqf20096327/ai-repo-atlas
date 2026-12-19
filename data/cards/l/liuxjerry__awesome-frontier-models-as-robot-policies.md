@@ -1,6 +1,6 @@
 # liuxjerry/awesome-frontier-models-as-robot-policies
 
-⭐ 9 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies) · 个人维护
+⭐ 9 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies) · 个人维护
 
 **前沿 LLM/VLM 作为机器人策略的论文与基准清单**
 

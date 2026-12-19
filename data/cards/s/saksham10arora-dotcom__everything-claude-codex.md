@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/everything-claude-codex
 
-⭐ 151 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/saksham10arora-dotcom/everything-claude-codex) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
+⭐ 153 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/saksham10arora-dotcom/everything-claude-codex) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
 
 **为多个编码 Agent 提供共享记忆、危险命令防护与协同消息的基础设施**
 

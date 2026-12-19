@@ -1,6 +1,6 @@
 # ENTERPILOT/GoModel
 
-⭐ 1,476 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
+⭐ 1,480 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
 **面向 agent 的自托管 AI 网关：统一多家 LLM API 并集中管控用量**
 

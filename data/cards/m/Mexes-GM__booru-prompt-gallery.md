@@ -1,6 +1,6 @@
 # Mexes-GM/booru-prompt-gallery
 
-⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Mexes-GM/booru-prompt-gallery) · [官网](https://booru-prompt-gallery.vercel.app/) · 个人维护
+⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Mexes-GM/booru-prompt-gallery) · [官网](https://booru-prompt-gallery.vercel.app/) · 个人维护
 
 **为图像生成者从 booru 站点提取并清洗可用提示词**
 

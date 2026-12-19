@@ -1,6 +1,6 @@
 # trymirai/uzu
 
-⭐ 3,659 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
+⭐ 3,661 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
 
 **给开发者的本地模型推理引擎与 CLI/服务端**
 

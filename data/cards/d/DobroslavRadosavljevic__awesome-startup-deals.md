@@ -1,6 +1,6 @@
 # DobroslavRadosavljevic/awesome-startup-deals
 
-⭐ 14 · MIT · 推送 2026-10-27 · [GitHub](https://github.com/DobroslavRadosavljevic/awesome-startup-deals) · 个人维护
+⭐ 14 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DobroslavRadosavljevic/awesome-startup-deals) · 个人维护
 
 **为初创公司整理云与 SaaS 优惠/抵扣额度的策展清单**
 

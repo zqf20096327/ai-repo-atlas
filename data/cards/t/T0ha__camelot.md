@@ -1,6 +1,6 @@
 # T0ha/camelot
 
-⭐ 28 · Elixir · GPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/T0ha/camelot) · [官网](https://camelotai.tech) · 个人维护
+⭐ 29 · Elixir · GPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/T0ha/camelot) · [官网](https://camelotai.tech) · 个人维护
 
 **自托管看板：让编码 Agent 在 GitHub issue 上干活，人审批每个计划**
 

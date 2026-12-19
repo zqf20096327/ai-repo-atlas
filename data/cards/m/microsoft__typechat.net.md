@@ -1,6 +1,6 @@
 # microsoft/typechat.net
 
-⭐ 229 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/typechat.net) · 组织维护
+⭐ 229 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/typechat.net) · 组织维护
 
 **.NET 开发者用强类型与验证构建自然语言接口的库**
 

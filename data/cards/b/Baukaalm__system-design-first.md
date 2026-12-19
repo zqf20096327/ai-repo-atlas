@@ -1,6 +1,6 @@
 # Baukaalm/system-design-first
 
-⭐ 4 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Baukaalm/system-design-first) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Baukaalm/system-design-first) · 个人维护
 
 **让编码 Agent 在写代码前先做系统设计走查的技能包**
 

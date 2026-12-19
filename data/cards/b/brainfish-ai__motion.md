@@ -1,6 +1,6 @@
 # brainfish-ai/motion
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
 
 **给 AI agent 用的 3D 引擎：用 TypeScript 场景生成动画**
 

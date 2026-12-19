@@ -1,10 +1,10 @@
 # AbdoKnbGit/tau
 
-⭐ 438 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
+⭐ 439 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
 
-**开发者的自适应编码 Agent CLI，自带多模型接入与完整工具链**
+**面向开发者的自适应编码 Agent CLI，内置 30 家供应商适配**
 
-以 npm 安装的终端编码 Agent（harness）：内置完整 agent loop（工具、技能、子代理、MCP、LSP、hooks），为 30 个 provider 提供原生适配器直连各家 API，无代理层。支持编排多个本地会话并行工作、终端内渲染 Mermaid/LaTeX/表格/图片、影子 git 快照时间回滚、持久 Python 内核批量处理、Chrome 浏览器自动化、手机远程控制与共享会话。要求 Node.js 24 LTS（20.19+ 可运行）、Git、Bash。
+Tau 是一个终端内运行的编码 Agent 工具（coding harness）：通过 npm 安装后用 `/login` 选择供应商即可使用，内置 30 个供应商的原生适配器（直连各家 API，非路由/代理层）。Agent 循环包含工具、skills、subagents、MCP、LSP 与 hooks；提供会话编排（orchestrate/peer）、终端内渲染（Mermaid/LaTeX/图片/表格）、影子 git 快照与 `/rewind` 回溯、免配置 web 搜索、远程/共享会话、持久 Python kernel 与浏览器自动化。语言服务器默认关闭以降低启动内存，可选开启。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 30 个 provider 原生适配器，直连各 provider API
-- 内置完整 agent loop：工具、技能、子代理、MCP、LSP、hooks
-- 影子 git 快照支持保存、diff 与恢复的时间回溯
-- 持久 Python 内核把多文件工作流压缩为单轮执行
+- 30 个供应商原生适配器，直连 API，支持流式与限流处理
+- 完整 agent 循环：工具、skills、subagents、MCP、LSP、hooks
+- 影子 git 快照与 /rewind 支持代码/对话回滚
+- 持久 Python kernel 将多文件工作流压缩为单轮执行
 
 ## 适用场景
 
-- 在终端里用多个模型 provider 完成编码任务
-- 编排多个并行 agent 会话处理不同文件夹的工作
-- agent 改坏代码后从快照恢复到之前状态
-- 用手机扫码远程查看和推进机器上运行的会话
+- 在终端里让 Agent 规划、执行并自检编码任务
+- 在多个供应商/模型间切换并编排并行会话
+- 让 Agent 通过真实 Chrome 窗口完成网页操作与前端调试
+- 用手机扫码远程查看并控制本机上的 Agent 会话
 
 ## 场景标签
 
-`编码 Agent` `浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11: Tau is an adaptive coding harness that is simple to use. It costs less to run, gives you higher quality output, and
+> L53: 30 providers with native adapters. See the full list and per-provider notes in **PROVIDERS.md**.
 > L63: Everything a full agent loop needs is built in: tools, skills, subagents, MCP servers, LSP and hooks. It all works 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7e29c407d167` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c320abda9662` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # sciknoworg/awesome-neurosymbolic-ai
 
-⭐ 11 · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/sciknoworg/awesome-neurosymbolic-ai) · 组织维护
+⭐ 12 · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/sciknoworg/awesome-neurosymbolic-ai) · 组织维护
 
 **神经符号 AI 基准与数据集的策展目录，供研究者查找评估资源**
 

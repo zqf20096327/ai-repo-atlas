@@ -1,6 +1,6 @@
 # review-bench/ReviewBench
 
-⭐ 134 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/review-bench/ReviewBench) · [官网](https://review-bench.ai) · 组织维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/review-bench/ReviewBench) · [官网](https://review-bench.ai) · 组织维护
 
 **评测 AI 代码审查系统的可复现基准（25/219 真实 PR）**
 

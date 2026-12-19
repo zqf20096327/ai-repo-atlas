@@ -1,6 +1,6 @@
 # thecrazymage/ReCache
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/thecrazymage/ReCache) · [官网](https://arxiv.org/abs/2606.06060) · 组织维护
+⭐ 97 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/thecrazymage/ReCache) · [官网](https://arxiv.org/abs/2606.06060) · 组织维护
 
 **科研者用：REINFORCE 学习扩散模型缓存调度策略以加速推理**
 

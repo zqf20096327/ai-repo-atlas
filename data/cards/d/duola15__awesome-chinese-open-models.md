@@ -1,6 +1,6 @@
 # duola15/awesome-chinese-open-models
 
-⭐ 25 · 推送 2026-12-18 · [GitHub](https://github.com/duola15/awesome-chinese-open-models) · 组织维护 · 中文 README
+⭐ 25 · 推送 2026-12-19 · [GitHub](https://github.com/duola15/awesome-chinese-open-models) · 组织维护 · 中文 README
 
 **面向开发者的中文开源 AI 模型索引清单（187 条，4 类）**
 

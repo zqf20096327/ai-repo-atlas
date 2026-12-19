@@ -1,6 +1,6 @@
 # aliyun/iac-code
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/aliyun/iac-code) · [官网](https://aliyun.github.io/iac-code/) · 组织维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/aliyun/iac-code) · [官网](https://aliyun.github.io/iac-code/) · 组织维护 · 中文 README
 
 **阿里云 IaC 助手：自然语言生成 ROS/Terraform 基础设施代码**
 

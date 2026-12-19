@@ -1,6 +1,6 @@
 # juemu536476849/paper-deck-pipeline
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/juemu536476849/paper-deck-pipeline) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/juemu536476849/paper-deck-pipeline) · 个人维护 · 中文 README
 
 **给课程论文作者的一句话直出文献+论文+PPT 的流水线 skill**
 

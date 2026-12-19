@@ -1,6 +1,6 @@
 # We5ter/Scanners-Box
 
-⭐ 9,280 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/We5ter/Scanners-Box) · [官网](https://we5ter.github.io/ai-tools/) · 个人维护 · 中文 README
+⭐ 9,282 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/We5ter/Scanners-Box) · [官网](https://we5ter.github.io/ai-tools/) · 个人维护 · 中文 README
 
 **为极客、企业与AI智能体编目的开源网络安全工具清单**
 

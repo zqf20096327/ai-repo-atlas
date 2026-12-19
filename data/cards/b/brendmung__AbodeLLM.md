@@ -1,6 +1,6 @@
 # brendmung/AbodeLLM
 
-⭐ 34 · 推送 2026-10-20 · [GitHub](https://github.com/brendmung/AbodeLLM) · 个人维护
+⭐ 35 · 推送 2026-10-20 · [GitHub](https://github.com/brendmung/AbodeLLM) · 个人维护
 
 **Android 端离线运行本地 LLM 的 AI 聊天助手**
 

@@ -1,10 +1,10 @@
 # MemPalace/mempalace
 
-⭐ 61,013 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 61,036 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
-**本地优先的 AI 对话记忆系统：原样存储并语义检索历史**
+**给 AI agent 提供本地化长期记忆的 MCP 记忆服务器**
 
-MemPalace 将用户的 AI 对话历史以原文形式存储并用语义检索，不摘要不改写；索引按人/项目（wings）、主题（rooms）分层（drawers），检索可按范围限定。检索后端可插拔，默认 ChromaDB，另支持 sqlite_exact、rust_exact、milvus、qdrant、pgvector。以 Python CLI、MCP stdio 服务器与 Docker 镜像分发，可接入 Claude Code 等 MCP 客户端。默认路径无需 API 调用，数据默认留在本地；Android 原生安装暂不支持，GPU 镜像仅 x86_64。
+以逐字文本存储对话与项目内容，不做摘要或改写，用语义检索取回；索引按人物/项目（wings）、主题（rooms）分层，可限定范围搜索。检索后端可插拔，默认 ChromaDB，另支持 sqlite_exact、rust_exact、Milvus、Qdrant、pgvector。以 CLI 与 MCP stdio 服务器形式提供，可接入 Claude Code、Gemini CLI 等客户端；数据默认留在本地，嵌入模型（minilm/embeddinggemma）首次调用时下载。基准数字由仓库内脚本复现，重排序阶段需外接 LLM。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ MemPalace 将用户的 AI 对话历史以原文形式存储并用语义检索，
 
 ## 能力要点
 
-- 原文逐字存储加语义检索，默认路径无 API key、无 LLM 调用
-- 可插拔检索后端：ChromaDB 默认，另含 Milvus/Qdrant/pgvector 等
-- 通过 MCP stdio/HTTP 接入 Claude Code 等 MCP 客户端
-- 提供 GPU Docker 镜像（CUDA，x86_64-only）与 Rust 原生向量引擎
+- 逐字存储 + 语义检索，raw 模式全程无 LLM、无 API key
+- 可插拔存储后端：ChromaDB/SQLite/Rust 原生引擎/Milvus/Qdrant/pgvector
+- 以 MCP stdio 服务器接入 Claude Code 等客户端，支持 Docker 镜像与 SSH 远程 stdio
+- LongMemEval/LoCoMo 等基准结果附复现命令与逐题结果文件
 
 ## 适用场景
 
-- 让编码 Agent 在回答前先检索过往会话记录
-- 团队共享一个记忆枢纽（shared-brain hub）
-- 把 Claude Code 会话历史按项目归档并可搜索
+- 给 Claude Code 等编码 agent 挂上可跨会话保留的本地记忆
+- 在团队内通过 HTTP 共享服务器或 shared-brain hub 共用同一记忆库
+- 离线、无云环境下检索历史对话与项目资料
 
 ## 场景标签
 
-`语义搜索` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: MemPalace stores your conversation history as verbatim text and retrieves
-> L125: Wire it into an MCP client (e.g. Claude Code) as a stdio server. Mount
-> L196: ChromaDB is the default and needs no configuration. MemPalace also ships a
+> L127: Wire it into an MCP client (e.g. Claude Code) as a stdio server. Mount
+> L196: ## Storage backends
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `441ac3486179` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d838200d36f7` · [字段定义](../../DATASET.md)*

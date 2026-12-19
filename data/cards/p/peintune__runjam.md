@@ -1,6 +1,6 @@
 # peintune/runjam
 
-⭐ 219 · Rust · MIT · 推送 2026-10-18 · [GitHub](https://github.com/peintune/runjam) · [官网](https://runjam.app) · 组织维护 · 中文 README
+⭐ 214 · Rust · MIT · 推送 2026-10-18 · [GitHub](https://github.com/peintune/runjam) · [官网](https://runjam.app) · 组织维护 · 中文 README
 
 **本地优先桌面端，统一管理多个 AI 编程 Agent CLI**
 

@@ -1,6 +1,6 @@
 # smanx/dsh-proxy
 
-⭐ 32 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/smanx/dsh-proxy) · [官网](https://github.com/smanx/dsh-proxy/releases) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/smanx/dsh-proxy) · [官网](https://github.com/smanx/dsh-proxy/releases) · 个人维护 · 中文 README
 
 **把本地 DSH 服务转发到局域网的 HTTP/WebSocket 反向代理**
 

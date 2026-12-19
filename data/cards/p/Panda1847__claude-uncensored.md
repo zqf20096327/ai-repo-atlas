@@ -1,6 +1,6 @@
 # Panda1847/claude-uncensored
 
-⭐ 19 · MIT · 推送 2026-02-07 · [GitHub](https://github.com/Panda1847/claude-uncensored) · 个人维护
+⭐ 20 · MIT · 推送 2026-02-07 · [GitHub](https://github.com/Panda1847/claude-uncensored) · 个人维护
 
 **名为 claude-uncensored 的项目，README 为模板内容，实际功能未说明**
 

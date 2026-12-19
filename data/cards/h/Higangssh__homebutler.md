@@ -1,6 +1,6 @@
 # Higangssh/homebutler
 
-⭐ 430 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Higangssh/homebutler) · [官网](https://homebutler.dev) · 个人维护
+⭐ 432 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Higangssh/homebutler) · [官网](https://homebutler.dev) · 个人维护
 
 **给 homelab 用户的单二进制服务器变更检测与运维工具，内置 MCP 供 AI agent 查询**
 

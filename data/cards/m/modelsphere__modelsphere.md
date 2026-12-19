@@ -1,10 +1,10 @@
 # modelsphere/modelsphere
 
-⭐ 675 · Shell · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
+⭐ 675 · Shell · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
 
-**面向企业的 LLM 推理部署与运维平台**
+**面向生产的 LLM 推理基础设施：异构加速器上一键部署与调度**
 
-ModelSphere 是一个开源 LLM 推理基础设施，在 Kubernetes 上部署和运维模型服务：通过 helmfile 安装路由层、自动伸缩组件与 sglang/vllm 引擎 charts，支持基于 TTFT 等实时指标的动态限流、Prefill/Decode 分离、L3 KV cache 共享、生成中断恢复与空闲算力 AutoTune。适配 NVIDIA GPU、华为昇腾等异构加速器，提供 GUI 控制台部署模型，并支持 Docker 无 Kubernetes 部署路径与离线安装。
+基于 Kubernetes 的开源 LLM 推理平台，覆盖部署、路由、扩缩容与可观测全链路。核心组件包括 OpenAI 兼容入口 higress、会话亲和路由器、前缀缓存感知路由（CART）、基于 KV-cache 压力与队列深度的 llm-operator 自动扩缩容，以及 sglang/vllm 的 Helm 图表。支持 NVIDIA GPU、华为昇腾、Iluvatar CoreX 等异构加速器，提供 Prefill/Decode 分离与 L3 KV cache 池等架构，另有 GUI 控制台与基于真实负载的 AutoTune（预览版）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ModelSphere 是一个开源 LLM 推理基础设施，在 Kubernetes 上部署和
 
 ## 能力要点
 
-- 基于 TTFT/输出速度等服务质量指标的动态限流
-- Prefill/Decode 分离与统一 L3 KV cache 池
-- 生成中断时迁移请求到健康实例并续写
-- 覆盖 NVIDIA GPU、华为昇腾、Iluvatar CoreX 等异构加速器
+- 支持 NVIDIA/昇腾/Iluvatar CoreX 等异构加速器的统一服务栈
+- 基于 TTFT 与输出速度等实时指标的质量感知动态限流
+- Prefill/Decode 分离与统一 L3 KV cache 池架构
+- 服务 Pod 故障时中断点续传生成中的请求
 
 ## 适用场景
 
-- 在 Kubernetes 集群上生产化部署和扩缩 LLM 服务
-- 混合使用 NVIDIA GPU 与昇腾加速器统一推理运维
-- 通过控制台一键部署新发布模型
-- 离线/内网环境部署 LLM 服务
+- 在 Kubernetes 集群上部署和管理多个 LLM 服务
+- 混合使用 GPU 与昇腾等异构加速器承载推理负载
+- 按 SLO 目标自动扩缩容推理副本
+- 通过 GUI 控制台管理模型部署与用户身份
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `57fa0d6f3ba5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4fe81d4d9669` · [字段定义](../../DATASET.md)*

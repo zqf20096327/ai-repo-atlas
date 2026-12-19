@@ -1,6 +1,6 @@
 # kobaltgit/photocraft-companion
 
-⭐ 72 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kobaltgit/photocraft-companion) · [官网](https://kobaltgit.github.io/photocraft-companion/) · 个人维护
+⭐ 73 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kobaltgit/photocraft-companion) · [官网](https://kobaltgit.github.io/photocraft-companion/) · 个人维护
 
 **为 PhotoCraft 图像编辑器提供本地 AI 工具与插件生态的伴侣应用**
 

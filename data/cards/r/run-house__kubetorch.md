@@ -1,6 +1,6 @@
 # run-house/kubetorch
 
-⭐ 1,230 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/run-house/kubetorch) · [官网](https://run.house) · 组织维护
+⭐ 1,229 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/run-house/kubetorch) · [官网](https://run.house) · 组织维护
 
 **在 Python 中把 ML 工作负载部署到 Kubernetes 的接口**
 

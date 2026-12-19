@@ -1,6 +1,6 @@
 # Vibra-Ingenn/Janus
 
-⭐ 136 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Vibra-Ingenn/Janus) · [官网](https://adeptuscamini.com/janus.html) · 个人维护
+⭐ 137 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Vibra-Ingenn/Janus) · [官网](https://adeptuscamini.com/janus.html) · 个人维护
 
 **单文件本地 LLM 运行器：统一管理本地模型并提供 OpenAI 兼容接口**
 

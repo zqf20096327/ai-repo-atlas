@@ -1,10 +1,10 @@
 # TeleAI-UAGI/Awesome-Agent-Memory
 
-⭐ 761 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
+⭐ 761 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护 · 中文 README
 
-**为构建带记忆的 agent 的开发者提供系统/基准/论文策展清单**
+**AI agent 记忆领域的系统/基准/论文策展清单**
 
-面向 LLM 与多模态 agent 的记忆主题聚合清单，按产品、教程、综述、基准、非参数/参数化记忆论文、agent 进化、记忆安全等板块组织。开源条目按 GitHub star 数排序并由 CI 检查，不足 100 star 的项目归入折叠的 Emerging projects 区；维护者关联条目以 † 标注，失效或存疑项目移入 Archival 子区并附证据链接。由 TeleAI 的 Ubiquitous AGI 团队与 Bloo-Mind AI 维护，Apache 2.0 许可，接受 PR 贡献。
+面向 LLM 与多模态 agent 的记忆（memory）主题 awesome 清单，收录开源系统、评测基准、教程、综述与论文，按产品、非参数/参数化记忆、agent 演化、记忆安全等类别组织。开源条目按 GitHub star 数经 CI 校验排序，条目描述要求事实性；失活或有争议的项目移入归档小节并附状态标签。由 Bloo-Mind AI 与 TeleAI Ubiquitous AGI 团队维护，维护者关联条目以 † 标记。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 34+ 开源记忆产品按 star 数排序，CI 校验，<100 star 进 Emerging projects 区
-- 板块覆盖产品、基准（文本/多模态/动态环境）、非参数与参数化记忆论文、记忆安全
-- API 兼容的 drop-in 替代品作为子条目嵌于原产品之下，不占排名位
-- 失效/存疑项目移入 Archival 子区并附证据链接与核查日期
+- 按 star 数 CI 校验排序的开源产品清单（Mem0、Letta、Cognee、Zep 等）
+- 覆盖文本/图/多模态记忆及参数化记忆的论文分类
+- 含纯文本、多模态、动态仿真三类记忆基准
+- 维护者关联条目以 † 标记，API 兼容替代品作为子条目挂靠
 
 ## 适用场景
 
-- 为在开发的 agent 添加记忆层时挑选产品
+- 为正在构建的 agent 选择一个记忆层产品
 - 为记忆系统评测挑选合适的基准
-- 跟进 agent 记忆架构的研究进展
-- 了解记忆安全与防御方向的工作
+- 了解 agent 记忆领域的研究脉络与分类
 
 ## 场景标签
 
-`Agent 记忆` `精选清单` · 领域:Agent 开发
+`精选清单` `Agent 记忆` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  A curated map of memory for AI agents — the systems, benchmarks, and research that give LLM and multimodal agents l
 > L25:  - Open-source products are ordered by GitHub star count — an objective, CI-checked popularity signal, not a qualit
-> L86: ## 💿 Products
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c77f5834fdab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a35228264ca5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # a2aproject/a2a-go
 
-⭐ 529 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/a2aproject/a2a-go) · [官网](https://a2a-protocol.org/) · 组织维护
+⭐ 530 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/a2aproject/a2a-go) · [官网](https://a2a-protocol.org/) · 组织维护
 
 **供 Go 开发者构建 A2A 协议 Agent 服务的 SDK**
 

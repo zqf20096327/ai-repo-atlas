@@ -1,6 +1,6 @@
 # morel-ai-lab/morel-flash
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/morel-ai-lab/morel-flash) · [官网](https://morel.run) · 组织维护 · 中文 README
+⭐ 78 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/morel-ai-lab/morel-flash) · [官网](https://morel.run) · 组织维护 · 中文 README
 
 **为语言模型研究者提供线性时间注意力替代架构的开源研究代码**
 

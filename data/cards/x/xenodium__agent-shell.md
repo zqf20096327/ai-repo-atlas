@@ -1,10 +1,10 @@
 # xenodium/agent-shell
 
-⭐ 2,168 · Emacs Lisp · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
+⭐ 2,175 · Emacs Lisp · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
 
-**在 Emacs 中接入 26 种 ACP AI 编码代理的客户端**
+**在 Emacs 中运行 AI coding agent 的 ACP 客户端**
 
-一个 Emacs 包，通过 Agent Client Protocol（ACP）将多种 AI 编码代理接入 Emacs 环境，使用用户熟悉的 buffer 与键位绑定，不依赖终端模拟。当前声明兼容 26 种代理（Claude Agent、Codex、Gemini CLI、Goose、Qwen Code 等），并可与任何实现 ACP 的代理配合。依赖同作者的 acp.el 进行 ACP 通信；部分代理需先通过 npm 全局安装对应的 ACP 适配器。通过 MELPA 分发，另有约 30 个社区扩展包（侧边栏、通知、会话管理、Org 集成等）。
+基于 Agent Client Protocol（ACP）的 Emacs 包：将外部 AI 编码代理接入 Emacs 原生 buffer 与键绑定，避免终端模拟。声明支持 26 个讲 ACP 的代理（Claude Agent、Codex、Gemini CLI、Goose 等）及任意 ACP 兼容代理，依赖同作者的 acp.el 做协议通信。通过 MELPA 分发，外部代理（如 claude-agent-acp、codex-acp）需单独用 npm 全局安装。提供多部 YouTube 演示视频，并维护由多包构成的扩展生态。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 ACP 协议接入 26 种 AI 编码代理，兼容任何实现 ACP 的代理
-- 在 Emacs 原生 buffer 与键位绑定中运行代理，无需终端模拟
-- 依赖 acp.el 处理 ACP 通信，拥有约 30 个社区扩展包生态
+- 通过 ACP 协议接入 26 个 AI 编码代理及任意 ACP 兼容代理
+- 在 Emacs 原生 buffer 与键绑定中运行，不使用终端模拟
+- 依赖 acp.el 处理代理通信，MELPA 包形式安装
+- 周边约 30 个扩展包（会话管理、通知、工作区、工作流等）
 
 ## 适用场景
 
-- 在 Emacs 中直接与 Claude Agent、Codex、Gemini CLI 等编码代理交互
-- 统一界面管理多种 AI 代理会话而不切换到外部终端
-- 通过 Org Babel 在 literate 编程流程中执行代理任务
+- 在 Emacs 里不切终端地使用 Claude Agent / Codex 等 coding agent
+- 在熟悉的多会话 buffer 工作流中管理多个 agent 会话
+- 接入自定义的 ACP 兼容代理
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L20: =agent-shell= brings your favorite AI agents to [[https://www.gnu.org/software/emacs/][Emacs]], keeping you at home
 > L22: Works with 26 agents today, and any other that speaks ACP:
-> L86: =agent-shell= relies on [[https://github.com/xenodium/acp.el][acp.el]] to communicate with agents via ACP ([[https:
+> L87: =agent-shell= relies on [[https://github.com/xenodium/acp.el][acp.el]] to communicate with agents via ACP ([[https:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0ffd5c818c5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `3f4461cab60c` · [字段定义](../../DATASET.md)*

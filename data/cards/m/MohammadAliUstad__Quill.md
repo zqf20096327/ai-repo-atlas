@@ -1,6 +1,6 @@
 # MohammadAliUstad/Quill
 
-⭐ 28 · Kotlin · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/MohammadAliUstad/Quill) · 个人维护
+⭐ 28 · Kotlin · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/MohammadAliUstad/Quill) · 个人维护
 
 **Android EPUB 阅读器，内置随读进度防剧透的 AI 伴读**
 

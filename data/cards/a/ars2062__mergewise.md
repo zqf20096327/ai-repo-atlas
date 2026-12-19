@@ -1,6 +1,6 @@
 # ars2062/mergewise
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ars2062/mergewise) · [官网](https://ars2062.github.io/mergewise/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ars2062/mergewise) · [官网](https://ars2062.github.io/mergewise/) · 个人维护
 
 **自托管 GitLab MR 的 AI 代码审查机器人**
 

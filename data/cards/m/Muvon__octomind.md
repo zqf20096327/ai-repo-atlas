@@ -1,6 +1,6 @@
 # Muvon/octomind
 
-⭐ 675 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 组织维护
+⭐ 673 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 组织维护
 
 **给开发者的开源编码 agent 运行时：单二进制、任意模型、TOML 策略**
 

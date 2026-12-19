@@ -1,6 +1,6 @@
 # OndagoAI/agent-session-interchange-format
 
-⭐ 33 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OndagoAI/agent-session-interchange-format) · [官网](https://ondagoai.github.io/agent-session-interchange-format/) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OndagoAI/agent-session-interchange-format) · [官网](https://ondagoai.github.io/agent-session-interchange-format/) · 组织维护
 
 **开放、厂商中立的 AI agent 会话交换格式规范**
 

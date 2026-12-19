@@ -1,6 +1,6 @@
 # scarletkc/seiso
 
-⭐ 195 · Rust · MIT · 推送 2026-10-13 · [GitHub](https://github.com/scarletkc/seiso) · [官网](https://seiso.fog.moe) · 个人维护
+⭐ 196 · Rust · MIT · 推送 2026-10-13 · [GitHub](https://github.com/scarletkc/seiso) · [官网](https://seiso.fog.moe) · 个人维护
 
 **面向 AI 编写文档的 Markdown 规范与 linter，供人与 agent 阅读**
 

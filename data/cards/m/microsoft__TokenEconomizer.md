@@ -1,10 +1,10 @@
 # microsoft/TokenEconomizer
 
-⭐ 9,452 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
+⭐ 9,491 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
 
-**为编码 agent 插件式削减重复会话成本的运行控制工具**
+**为编程 Agent 提供经验驱动的黑盒成本控制的插件**
 
-一个面向编码 agent 的插件：从同一仓库的历史会话中学习，通过微技能记忆仓库运行事实、裁剪长期未用工具、以及失败循环介入（judge 模型判断卡死后注入改向提示）三类机制降低后续会话成本。不改动 agent 本身的模型与代码，插件自身的模型调用走宿主 agent 的登录计费。支持 Claude Code、Codex、GitHub Copilot CLI 与 Pi，另有 7 个实验性宿主；学习数据仅存本机 ~/.tokeneconomizer。
+以插件形式为 Claude Code、Codex、GitHub Copilot CLI、Pi 等编程 Agent 降低重复会话成本，不改动 Agent 本身。三种机制：micro-skills 从跨会话重复失败与定期模型审查中沉淀仓库事实并在会话开始注入；tool pruning 通过 Agent 自身设置停用长期未用工具；loop guard 用 judge 模型判断卡死并注入改向提示，不主动终止会话。学习数据保存在本地 ~/.tokeneconomizer，插件自身模型调用走用户已有登录，各机制可开关，失败时会话照常继续。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 微技能：跨会话记忆仓库构建/测试命令等事实，三次会话确认才注入
-- 工具剪枝：未用工具经 p=10/m=2/s=5 规则后从下一会话移除
-- 失败循环介入：judge 模型判定卡死后注入改向提示，每轮最多 r=1 次
-- 经 277 个 SWE-Bench 任务测量各仓库×组合成本下降 5–40%
+- micro-skills：跨会话沉淀仓库事实，三次确认才注入、被反驳即丢弃
+- tool pruning：跨会话统计未用工具并经 Agent 自身设置移除，可一键恢复
+- loop guard：judge 模型检测失败循环并注入改向提示，最多每轮 1 次
+- 按缓存计价统计成本，包含插件自身模型调用；支持 4 个正式宿主与 7 个实验性宿主
 
 ## 适用场景
 
-- 在常用仓库中反复使用 Claude Code/Codex 等编码 agent 时控制 token 开销
-- 减少 agent 每次会话重复摸索构建命令与测试方式的浪费
-- 发现 agent 卡在同一错误循环时获得改向提示
+- 在常用仓库里反复运行编程 Agent 时降低 token 开销
+- 阻止 Agent 在同一错误上反复循环
+- 减少加载了却从不使用的工具定义带来的请求成本
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+ · 领域:AI 编程工具/Agent 基础设施
 
 ## 证据(README 行号)
 
 > L33: TokenEconomizer makes coding agents cheaper to run in the repositories you work in often,
 > L57: TokenEconomizer is a plugin for **Claude Code**, **Codex**, the **GitHub Copilot CLI** and **Pi**,
-> L106: You need one of these agents, signed in any way it supports, and Python 3.10 or newer on
+> L62: carries on as if it were not installed. Its model calls (the fact proposer, and the judge with the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6f0eae34572a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `89853b7c3aa2` · [字段定义](../../DATASET.md)*

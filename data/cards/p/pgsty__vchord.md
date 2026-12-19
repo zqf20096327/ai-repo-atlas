@@ -1,6 +1,6 @@
 # pgsty/vchord
 
-⭐ 30 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pgsty/vchord) · [官网](https://vchord.pgsty.com/docs/vchord) · 组织维护 · 中文 README
+⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pgsty/vchord) · [官网](https://vchord.pgsty.com/docs/vchord) · 组织维护 · 中文 README
 
 **PostgreSQL 的磁盘友好向量相似度搜索扩展（pgvecto.rs 后继）**
 

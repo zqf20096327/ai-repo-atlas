@@ -1,10 +1,10 @@
 # EthicalML/awesome-production-machine-learning
 
-⭐ 21,167 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/EthicalML/awesome-production-machine-learning) · [官网](https://ethicalml.github.io/awesome-production-machine-learning) · 组织维护
+⭐ 21,169 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthicalML/awesome-production-machine-learning) · [官网](https://ethicalml.github.io/awesome-production-machine-learning) · 组织维护
 
-**生产级机器学习开源库策展清单：部署/监控/版本/扩展选型**
+**生产级机器学习开源库策展清单，面向 MLOps 全流程**
 
-由 EthicalML 维护的 awesome 清单，收录用于部署、监控、版本管理、扩展与保障生产机器学习的开源库。内容按 20+ 个章节组织，涵盖 AutoML、计算与通信优化、数据管道、部署与服务、评估监控、可解释性、特征商店、模型与实验管理等方向；每个条目附一句话简介与仓库链接。通过 watch 仓库的 releases 获取每月新增条目摘要，另提供搜索工具包辅助导航工具链，并有 10 分钟视频概述与相关 GenAI 姊妹清单。
+按月更新的开源库目录，收录用于部署、监控、版本管理、扩缩容与安全加固生产机器学习系统的库，按 AutoML、计算与通信优化、部署与服务、评估监控、可解释性等约 25 个类别组织条目。附带搜索工具包辅助导航，提供每月新增摘要的 release 机制、10 分钟概述视频与每周 ML 工程师 newsletter；收录通过 PR 并按 CONTRIBUTING.md 规范维护。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 按 20+ 个 MLOps 环节分类组织的开源库目录
-- 通过 GitHub releases 提供每月新增库摘要
-- 附搜索工具包辅助快速导航工具链
-- 另维护 Awesome Production GenAI 姊妹清单
+- 约 25 个 MLOps 类别组织的开源库策展清单
+- 提供搜索工具包辅助在工具链中快速导航
+- 通过 GitHub releases 每月汇总新增生产 ML 库
+- 配套 Awesome Production GenAI List 覆盖生成式 AI 部署
 
 ## 适用场景
 
-- 为 ML 项目上线选型部署与监控工具
-- 查找 AutoML、特征商店、模型管理等方向的候选库
-- 跟踪生产级 ML 开源生态的月度更新
+- 为模型上线选型部署、监控与版本管理库
+- 按类别查找 AutoML、特征存储、推理加速等方向的开源工具
+- 跟踪生产机器学习生态的每月新增库
 
 ## 场景标签
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ac65ca1a252f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4f5f104fb8ba` · [字段定义](../../DATASET.md)*

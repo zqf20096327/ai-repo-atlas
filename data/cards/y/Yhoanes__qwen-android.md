@@ -1,6 +1,6 @@
 # Yhoanes/qwen-android
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Yhoanes/qwen-android) · [官网](https://yhoanes.github.io/qwen-android/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Yhoanes/qwen-android) · [官网](https://yhoanes.github.io/qwen-android/) · 个人维护
 
 **在 Android 原生运行 Qwen Code 编码 Agent 的独立 ARM64 APK**
 

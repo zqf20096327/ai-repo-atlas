@@ -1,6 +1,6 @@
 # wenjimods/timeboxed-execution
 
-⭐ 76 · MIT · 推送 2026-08-27 · [GitHub](https://github.com/wenjimods/timeboxed-execution) · 组织维护
+⭐ 73 · MIT · 推送 2026-08-27 · [GitHub](https://github.com/wenjimods/timeboxed-execution) · 组织维护
 
 **给 AI agent 的时间盒执行工作流技能，防止超期与虚假完成**
 

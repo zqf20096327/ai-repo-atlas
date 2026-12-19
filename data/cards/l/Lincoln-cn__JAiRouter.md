@@ -1,6 +1,6 @@
 # Lincoln-cn/JAiRouter
 
-⭐ 28 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Lincoln-cn/JAiRouter) · [官网](https://jairouter.com/) · 个人维护 · 中文 README
+⭐ 29 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Lincoln-cn/JAiRouter) · [官网](https://jairouter.com/) · 个人维护 · 中文 README
 
 **面向 Java/Spring Boot 团队的自托管 LLM 网关**
 

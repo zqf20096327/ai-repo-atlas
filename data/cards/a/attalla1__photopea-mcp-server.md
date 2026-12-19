@@ -1,6 +1,6 @@
 # attalla1/photopea-mcp-server
 
-⭐ 59 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/attalla1/photopea-mcp-server) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/attalla1/photopea-mcp-server) · 个人维护
 
 **让 AI agent 通过 MCP 驱动 Photopea 进行图像编辑的服务器**
 

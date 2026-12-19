@@ -1,6 +1,6 @@
 # JdeRobot/PerceptionMetrics
 
-⭐ 118 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/JdeRobot/PerceptionMetrics) · [官网](https://jderobot.github.io/PerceptionMetrics/) · 组织维护
+⭐ 118 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/JdeRobot/PerceptionMetrics) · [官网](https://jderobot.github.io/PerceptionMetrics/) · 组织维护
 
 **面向感知模型的统一评测工具箱：跨模态跨框架评测检测与分割**
 

@@ -1,6 +1,6 @@
 # smixs/skill-conductor
 
-⭐ 223 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/smixs/skill-conductor) · [官网](https://t.me/aimastersme) · 个人维护
+⭐ 225 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/smixs/skill-conductor) · [官网](https://t.me/aimastersme) · 个人维护
 
 **为 AI agent 技能提供创建/评测/改进全流程的元级技能工具**
 

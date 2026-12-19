@@ -1,6 +1,6 @@
 # wellingfeng/UltraGameStudio
 
-⭐ 358 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/wellingfeng/UltraGameStudio) · 个人维护 · 中文 README
+⭐ 367 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/wellingfeng/UltraGameStudio) · 个人维护 · 中文 README
 
 **面向游戏开发的 AI 编程 agent，含全类游戏资产生成**
 

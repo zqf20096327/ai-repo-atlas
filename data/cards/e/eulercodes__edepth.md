@@ -1,6 +1,6 @@
 # eulercodes/edepth
 
-⭐ 42 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/eulercodes/edepth) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eulercodes/edepth) · 个人维护
 
 **研究者的单目深度估计 PyTorch 训练库**
 

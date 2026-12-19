@@ -1,6 +1,6 @@
 # akshinmrv/Voxa
 
-⭐ 27 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 组织维护
 
 **本地运行的开源视频配音工具：翻译并保持台词与说话者同步**
 

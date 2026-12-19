@@ -1,6 +1,6 @@
 # matthiasn/lotti
 
-⭐ 1,215 · Dart · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/matthiasn/lotti) · [官网](https://matthiasn.github.io/lotti/) · 个人维护
+⭐ 1,215 · Dart · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/matthiasn/lotti) · [官网](https://matthiasn.github.io/lotti/) · 个人维护
 
 **本地优先的个人任务/时间/日志应用，内置多个提案式 AI 助手**
 

@@ -1,6 +1,6 @@
 # ynnyh/jarvis-write
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ynnyh/jarvis-write) · [官网](https://ynnyh.github.io/jarvis-write/) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ynnyh/jarvis-write) · [官网](https://ynnyh.github.io/jarvis-write/) · 个人维护 · 中文 README
 
 **面向长篇网文作者的 AI 小说创作系统：控制层包裹 LLM，管事实、伏笔、大纲与文风**
 

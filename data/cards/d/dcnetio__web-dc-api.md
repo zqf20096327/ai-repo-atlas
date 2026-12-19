@@ -1,6 +1,6 @@
 # dcnetio/web-dc-api
 
-⭐ 509 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
+⭐ 469 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
 
 **给前端开发者的去中心化应用 SDK，无需服务器即可构建应用**
 

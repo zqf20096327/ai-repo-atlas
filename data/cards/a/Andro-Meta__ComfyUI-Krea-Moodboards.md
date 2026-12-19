@@ -1,6 +1,6 @@
 # Andro-Meta/ComfyUI-Krea-Moodboards
 
-⭐ 22 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/Andro-Meta/ComfyUI-Krea-Moodboards) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/Andro-Meta/ComfyUI-Krea-Moodboards) · 个人维护
 
 **给 ComfyUI 用户的 Krea 风格情绪板提示词搜索与应用节点包**
 

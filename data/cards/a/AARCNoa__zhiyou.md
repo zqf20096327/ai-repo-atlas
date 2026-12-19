@@ -1,6 +1,6 @@
 # AARCNoa/zhiyou
 
-⭐ 24 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/AARCNoa/zhiyou) · 个人维护 · 中文 README
+⭐ 25 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/AARCNoa/zhiyou) · 个人维护 · 中文 README
 
 **给微信加 AI 好友记忆与群聊摘要的 LSPosed 模块**
 

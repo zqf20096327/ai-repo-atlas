@@ -1,6 +1,6 @@
 # nshkrdotcom/codex_sdk
 
-⭐ 28 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/codex_sdk) · 个人维护
+⭐ 28 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshkrdotcom/codex_sdk) · 个人维护
 
 **在 Elixir 应用中嵌入 OpenAI Codex agent 的 SDK**
 

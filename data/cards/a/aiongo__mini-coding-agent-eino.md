@@ -1,6 +1,6 @@
 # aiongo/mini-coding-agent-eino
 
-⭐ 43 · Go · MIT · 推送 2026-08-25 · [GitHub](https://github.com/aiongo/mini-coding-agent-eino) · 个人维护 · 中文 README
+⭐ 40 · Go · MIT · 推送 2026-08-25 · [GitHub](https://github.com/aiongo/mini-coding-agent-eino) · 个人维护 · 中文 README
 
 **基于 eino 框架的本地极简编码 agent（Go CLI）**
 

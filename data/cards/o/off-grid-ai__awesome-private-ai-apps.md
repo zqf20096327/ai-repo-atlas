@@ -1,6 +1,6 @@
 # off-grid-ai/awesome-private-ai-apps
 
-⭐ 8 · 推送 2026-11-27 · [GitHub](https://github.com/off-grid-ai/awesome-private-ai-apps) · [官网](https://getoffgridai.co) · 个人维护
+⭐ 8 · 推送 2026-12-19 · [GitHub](https://github.com/off-grid-ai/awesome-private-ai-apps) · [官网](https://getoffgridai.co) · 个人维护
 
 **面向注重隐私的用户，汇总可在本地运行的 AI 应用清单**
 

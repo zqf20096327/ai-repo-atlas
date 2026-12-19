@@ -1,6 +1,6 @@
 # jaylfc/taOS
 
-⭐ 627 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/jaylfc/taOS) · [官网](https://taOS.my) · 个人维护
+⭐ 627 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/jaylfc/taOS) · [官网](https://taOS.my) · 个人维护
 
 **自托管 AI agent 平台：本地记忆、多框架群聊、Web 桌面**
 

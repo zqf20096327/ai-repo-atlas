@@ -1,6 +1,6 @@
 # cyqlelabs/factor
 
-⭐ 13 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
+⭐ 13 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
 
 **运行在本机、可接电话的 AI 智能体（记忆+桌面+语音）**
 

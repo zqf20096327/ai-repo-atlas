@@ -1,6 +1,6 @@
 # 520cxj/dsh-open
 
-⭐ 72 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
+⭐ 73 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：替换系统提示与权限默认、处理拒答重试**
 

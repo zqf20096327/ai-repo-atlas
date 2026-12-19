@@ -1,10 +1,10 @@
 # matt1398/claude-devtools
 
-⭐ 4,089 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/matt1398/claude-devtools) · [官网](https://claude-dev.tools) · 个人维护
+⭐ 4,089 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/matt1398/claude-devtools) · [官网](https://claude-dev.tools) · 个人维护
 
-**Claude Code 会话日志的可视化调试工具，查看工具调用与 token 用量**
+**给 Claude Code 用户的本地会话日志可视化调试工具**
 
-读取本机 ~/.claude/ 目录中已存在的 Claude Code 会话日志与转录文件，在桌面 UI 中重建完整过程：文件读取的具体路径与高亮内容、编辑的内联 diff、子代理执行树、按 7 类划分的逐轮 token 归因与压缩可视化、扩展思考内容及项目记忆浏览。支持 SSH 检查远程会话，不包装或修改 Claude Code 本身，无需 API key。提供 macOS/Linux/Windows 安装包、Homebrew 与 Docker 独立部署，Docker 版在 Node.js 上运行且无对外网络调用。
+读取本机 ~/.claude/ 目录中 Claude Code 已保存的会话日志与 transcript，在可视化界面中重建会话过程：工具调用的输入输出与 diff、扩展思考内容、子 agent 执行树（含 token、耗时、成本）、上下文窗口按 7 类的逐轮归因、压缩过程可视化、项目记忆 MEMORY.md 渲染，并支持 SSH 检查远程会话与本地会话归档。不包装或修改 Claude Code。提供 macOS/Linux/Windows 安装包、Homebrew、Docker 独立部署与源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 逐轮 token 归因（7 类）与上下文压缩可视化
-- 工具调用检查器：语法高亮、内联 diff、子代理执行树
-- SSH 远程会话检查（读 ~/.ssh/config，支持密钥认证与 agent forwarding）
-- 零配置读取本地日志，无需 API key，Docker 独立部署无对外网络调用
+- 读取本地会话日志重建工具调用、thinking 与子 agent 执行树
+- 上下文窗口按 7 类逐轮 token 归因与压缩可视化
+- 支持 Docker 部署、SSH 远程会话检查与本地会话归档
+- 独立运行时零外呼网络请求，README 声明可 --network none 运行
 
 ## 适用场景
 
-- 排查 Claude Code 为什么忘掉上下文或做出意外操作
-- 分析 token 消耗构成以控制成本
-- 检查子代理与团队协作的完整执行过程
-- 远程服务器上检查 Claude Code 会话
+- 排查 Claude Code 会话中工具调用的具体输入输出
+- 分析上下文窗口被什么占用、压缩时丢了什么
+- 查看子 agent 的执行过程与 token/成本开销
+- 在远程服务器上通过 SSH 检查会话日志
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L7:  The debugging tool for Claude Code. Read session transcripts, inspect tool calls, track token usage — directly from
 > L54: **claude-devtools is the debugging tool for Claude Code.** It reads the Claude Code logs and session transcripts al
-> L143: claude-devtools does **not** wrap, modify, or interfere with Claude Code. It reads session logs that already exist
+> L149: claude-devtools does **not** wrap, modify, or interfere with Claude Code. It reads session logs that already exist
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `20af91024871` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `be45d6ab06cd` · [字段定义](../../DATASET.md)*

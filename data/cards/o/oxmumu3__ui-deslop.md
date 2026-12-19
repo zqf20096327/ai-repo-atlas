@@ -1,6 +1,6 @@
 # oxmumu3/ui-deslop
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/oxmumu3/ui-deslop) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/oxmumu3/ui-deslop) · 个人维护 · 中文 README
 
 **给 coding agent 用的 UI AI 味审计 Skill 与独立提示词**
 

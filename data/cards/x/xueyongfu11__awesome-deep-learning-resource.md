@@ -1,6 +1,6 @@
 # xueyongfu11/awesome-deep-learning-resource
 
-⭐ 71 · 推送 2026-12-15 · [GitHub](https://github.com/xueyongfu11/awesome-deep-learning-resource) · 个人维护 · 中文 README
+⭐ 71 · 推送 2026-12-19 · [GitHub](https://github.com/xueyongfu11/awesome-deep-learning-resource) · 个人维护 · 中文 README
 
 **深度学习/大模型/NLP/CV 方向论文笔记与资源清单**
 

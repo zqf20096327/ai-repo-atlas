@@ -1,6 +1,6 @@
 # Cotal-AI/Cotal
 
-⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Cotal-AI/Cotal) · [官网](https://cotal.ai) · 组织维护
+⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Cotal-AI/Cotal) · [官网](https://cotal.ai) · 组织维护
 
 **跨应用与机器协调多个 AI agent 的开源编排工具**
 

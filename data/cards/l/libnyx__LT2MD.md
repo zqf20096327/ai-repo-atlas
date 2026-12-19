@@ -1,6 +1,6 @@
 # libnyx/LT2MD
 
-⭐ 95 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/libnyx/LT2MD) · 个人维护 · 中文 README
+⭐ 92 · Python · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/libnyx/LT2MD) · 个人维护 · 中文 README
 
 **给 AI agent 用的技能：把 PDF 转成可溯源 Markdown 并修复旧转换**
 

@@ -1,6 +1,6 @@
 # nczz/kiro-discord-bot
 
-⭐ 45 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nczz/kiro-discord-bot) · [官网](https://nczz.github.io/kiro-discord-bot/) · 个人维护
+⭐ 45 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nczz/kiro-discord-bot) · [官网](https://nczz.github.io/kiro-discord-bot/) · 个人维护
 
 **把 Discord 频道接入项目绑定 ACP 编程代理的控制平面**
 

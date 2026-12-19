@@ -1,6 +1,6 @@
 # JaydenTeoh/beyond-next-token-prediction
 
-⭐ 43 · 推送 2026-11-22 · [GitHub](https://github.com/JaydenTeoh/beyond-next-token-prediction) · 个人维护
+⭐ 44 · 推送 2026-11-22 · [GitHub](https://github.com/JaydenTeoh/beyond-next-token-prediction) · 个人维护
 
 **超越下一词预测的语言模型研究论文策展清单**
 

@@ -1,6 +1,6 @@
 # KLim141/EDU-helper
 
-⭐ 5 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/KLim141/EDU-helper) · 个人维护
+⭐ 6 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/KLim141/EDU-helper) · 个人维护
 
 **面向 edu.stankin.ru 学生的浏览器 AI 答题助手扩展**
 

@@ -1,6 +1,6 @@
 # Ramakm/AI-Engineering
 
-⭐ 1,497 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Ramakm/AI-Engineering) · [官网](https://growtechie.substack.com/) · 个人维护
+⭐ 1,498 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Ramakm/AI-Engineering) · [官网](https://growtechie.substack.com/) · 个人维护
 
 **从零学习 AI 工程的 Jupyter notebook 教学仓库**
 

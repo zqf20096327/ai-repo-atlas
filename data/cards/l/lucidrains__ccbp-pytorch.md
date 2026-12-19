@@ -1,6 +1,6 @@
 # lucidrains/ccbp-pytorch
 
-⭐ 13 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/lucidrains/ccbp-pytorch) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/ccbp-pytorch) · 个人维护
 
 **PyTorch 优化器包装器：缓解持续学习中的可塑性丧失**
 

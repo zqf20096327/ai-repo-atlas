@@ -1,6 +1,6 @@
 # phongptn93/vi-humanizer
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/phongptn93/vi-humanizer) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/phongptn93/vi-humanizer) · 个人维护
 
 **给 AI agent 与写作者用的越南语文风检查与改写工具**
 

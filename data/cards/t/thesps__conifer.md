@@ -1,6 +1,6 @@
 # thesps/conifer
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/thesps/conifer) · 组织维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/thesps/conifer) · 组织维护
 
 **将提升决策树编译为 FPGA 固件的低延迟推理工具**
 

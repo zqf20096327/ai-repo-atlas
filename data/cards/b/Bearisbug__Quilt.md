@@ -1,6 +1,6 @@
 # Bearisbug/Quilt
 
-⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/Bearisbug/Quilt) · 个人维护 · 中文 README
+⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/Bearisbug/Quilt) · 个人维护 · 中文 README
 
 **本地运行的设计工具：一句话生成多屏 HTML 原型并支持 agent 读写画布**
 

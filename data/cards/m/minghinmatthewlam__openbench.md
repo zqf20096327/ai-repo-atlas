@@ -1,6 +1,6 @@
 # minghinmatthewlam/openbench
 
-⭐ 142 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/minghinmatthewlam/openbench) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/minghinmatthewlam/openbench) · 个人维护
 
 **对比 coding-agent harness 性能的评测基准框架**
 

@@ -1,6 +1,6 @@
 # microsoft/entra-agentid-samples
 
-⭐ 15 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/microsoft/entra-agentid-samples) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/microsoft/entra-agentid-samples) · 组织维护
 
 **微软 Entra Agent ID 的可运行示例集：为 AI agent 配置身份认证**
 

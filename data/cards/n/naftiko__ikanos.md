@@ -1,6 +1,6 @@
 # naftiko/ikanos
 
-⭐ 38 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 组织维护
+⭐ 38 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 组织维护
 
 **给 AI Agent 提供治理化能力引擎：用 YAML 声明并运行集成**
 

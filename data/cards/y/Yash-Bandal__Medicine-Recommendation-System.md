@@ -1,6 +1,6 @@
 # Yash-Bandal/Medicine-Recommendation-System
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Yash-Bandal/Medicine-Recommendation-System) · [官网](https://wellnessweave.netlify.app) · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yash-Bandal/Medicine-Recommendation-System) · [官网](https://wellnessweave.netlify.app) · 个人维护
 
 **基于症状预测疾病并推荐用药/饮食/锻炼的健康仪表盘 Web 应用**
 

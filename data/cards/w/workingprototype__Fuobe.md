@@ -1,6 +1,6 @@
 # workingprototype/Fuobe
 
-⭐ 280 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/workingprototype/Fuobe) · [官网](https://fuobe.com) · 个人维护
+⭐ 281 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/workingprototype/Fuobe) · [官网](https://fuobe.com) · 个人维护
 
 **自托管创意工作室：经 ComfyUI 生成图像、视频、3D 与音频**
 

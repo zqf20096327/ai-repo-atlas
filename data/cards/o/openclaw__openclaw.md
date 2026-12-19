@@ -1,10 +1,10 @@
 # openclaw/openclaw
 
-⭐ 396,403 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openclaw/openclaw) · [官网](https://openclaw.ai) · 组织维护
+⭐ 396,451 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openclaw/openclaw) · [官网](https://openclaw.ai) · 组织维护
 
-**运行在自有设备上的开源 AI 助手，接入常用聊天渠道**
+**运行在自己设备上的开源个人 AI 助手，接入常用聊天渠道**
 
-开源 AI 助手框架，Gateway 作为本地控制面管理会话、工具、事件与频道连接，接入 Discord、iMessage、Slack、Teams、Telegram、WhatsApp 等 20+ 消息服务，并提供 macOS/iOS/Android/Windows/Linux 原生应用。状态、记忆与凭据保存在用户自己的硬件上；模型与 agent harness（Claude、Codex、本地模型）以可替换插件形式接入。默认开启每日更新检查，可通过配置关闭更新遥测。
+开源 AI 助手，运行于用户自己的设备，通过 Gateway 连接 Discord、iMessage、Slack、Telegram、WhatsApp 等 20+ 聊天渠道，并提供 macOS/iOS/Android/Windows/Linux 原生应用。状态、记忆与凭证保存在本地硬件上；模型与 agent harness（Claude、Codex、本地模型）以插件方式可替换。由 OpenClaw Foundation（独立 501(c)(3)）维护，无付费层、托管服务或代币；默认开启每日更新检查（可关闭）。通过安装脚本或 npm 包安装。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- Gateway 本地控制面：会话、工具、事件与频道连接管理
-- 接入 20+ 消息渠道并提供多平台原生应用
-- 模型与 agent harness 以插件形式可替换
-- 状态、记忆与凭据存于用户自有硬件
+- 一个 Gateway 即可在个人单机或多人共享模式运行
+- 支持 Discord/iMessage/Slack/Teams/Telegram/WhatsApp 等 20+ 渠道
+- 模型与 agent harness 为可替换插件（Claude、Codex、本地模型）
+- 状态、记忆、凭证留在本地硬件
 
 ## 适用场景
 
-- 在自有电脑上运行个人 AI 助手并通过聊天软件对话
-- 让助手在多人共享环境作为 shared multiplayer claw 运行
-- 配置本地模型作为后端的自托管助手
+- 在已有聊天工具中直接使用个人 AI 助手
+- 数据不出本地的私有助手部署
+- 手机/桌面端通过配套应用使用语音、相机、屏幕等设备能力
 
 ## 场景标签
 
@@ -45,8 +45,7 @@
 ## 证据(README 行号)
 
 > L11: OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already us
-> L65: - The Gateway is the local control plane for sessions, tools, events, and channel connections.
-> L70: OpenClaw works with hosted and local model providers. Its tools, skills, and plugins extend what an assistant can d
+> L13: **Yours, with no catch.** State, memory, and credentials live on your hardware. Models and agent harnesses (Claude,
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7bba58774bba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `92c370a73f15` · [字段定义](../../DATASET.md)*

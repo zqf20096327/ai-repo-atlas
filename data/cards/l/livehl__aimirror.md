@@ -1,6 +1,6 @@
 # livehl/aimirror
 
-⭐ 219 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/livehl/aimirror) · 个人维护 · 中文 README
+⭐ 218 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/livehl/aimirror) · 个人维护 · 中文 README
 
 **给 AI 工程师的多源下载镜像加速代理服务**
 

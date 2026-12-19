@@ -1,6 +1,6 @@
 # Raytto/codex-web
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Raytto/codex-web) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Raytto/codex-web) · 个人维护 · 中文 README
 
 **自托管的 Codex CLI 网页工作台：语音派活、远程执行、周期任务**
 

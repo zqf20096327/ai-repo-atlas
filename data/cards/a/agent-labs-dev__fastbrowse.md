@@ -1,6 +1,6 @@
 # agent-labs-dev/fastbrowse
 
-⭐ 239 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
+⭐ 239 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
 **给 agent 接入浏览器的工具：逐动作决策、答案逐条引用页面原文**
 

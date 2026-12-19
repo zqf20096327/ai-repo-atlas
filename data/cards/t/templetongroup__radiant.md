@@ -1,6 +1,6 @@
 # templetongroup/radiant
 
-⭐ 121 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/templetongroup/radiant) · [官网](https://templetongroup.dev/showcase/radiant/) · 组织维护
+⭐ 122 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/templetongroup/radiant) · [官网](https://templetongroup.dev/showcase/radiant/) · 组织维护
 
 **Mac 本地编程 Agent 桌面应用：云/本地模型统一对话与终端**
 

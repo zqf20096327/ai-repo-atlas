@@ -1,10 +1,10 @@
 # mirabase/mirabase
 
-⭐ 641 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
+⭐ 914 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
 
-**给 AI agent 提供带引用上下文的文件/知识/记忆系统**
+**给 AI agent 与团队提供带记忆的版本化上下文系统**
 
-开源的 AI agent 上下文系统：一个引擎在同一份数据上维护版本化文件系统、可检索知识库与长期记忆，Context Compiler 按任务返回带引用、受 token 预算约束的上下文包。文件每次修改生成不可变版本可 diff 回滚；记忆在后台提取并跟随源文件更新。MCP 客户端（Claude Code、Codex、Cursor 等）共享同一 Space，应用经 REST API 或 TypeScript/Python/Go SDK 访问。Apache-2.0 许可，可自托管（Docker）或使用运行同一引擎的 Mirabase Cloud。
+开源（Apache-2.0）的 AI agent 上下文系统：一个引擎在同份数据上维护版本化文件系统、可搜索知识库与长期记忆，Context Compiler 按任务的 token 预算返回带引用的上下文包；文件变更后台更新记忆，每条记忆引用源版本与句子，可通过 mirabase web 控制台的交互图追溯。支持自托管（Docker 快速启动、Kubernetes、Helm）或使用运行同一引擎与 API 的 Mirabase Cloud。接入方式包括 MCP、REST API 及 TypeScript/Python/Go SDK，并提供从 Mem0、Zep、Letta 等系统迁移数据的 CLI 工具。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Context Compiler 按任务生成带源引用的上下文包并受 token 预算约束
-- 版本化文件系统：每次修改生成不可变版本，支持 diff 与回滚
-- 长期记忆引用源文件版本与句子，文件变更后后台更新
-- 提供 MCP server、REST API 与 TypeScript/Python/Go SDK 及多个框架集成包
+- Context Compiler 按任务生成带引用、限 token 预算的上下文包
+- 版本化文件系统：每次变更生成不可变版本，可 diff 与回退
+- 长期记忆引用源文件版本与句子，文件变更后自动更新
+- 提供 @mirabase/migrate 从 Mem0/Zep/Letta 等系统一键导入
 
 ## 适用场景
 
-- 让 Claude Code、Codex 等 agent 共享同一份文件、知识与记忆
-- 文件变更后让 agent 自动获得带引用的最新上下文
-- 从 Mem0、Zep、Letta、Hindsight 迁移记忆数据
-- 自托管部署为 agent 团队提供上下文服务
+- 让团队中多个 agent 共享同一份文件、知识与记忆
+- 压缩输入 token 同时保持问答准确率的上下文检索
+- 把既有记忆系统的数据连同来源一并迁移过来
+- 追溯 agent 使用的记忆到源文件的具体版本与句子
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: **Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.**
 > L92: Mirabase is an open-source context system for AI agents, licensed under Apache-2.0: one engine keeps a versioned fi
-> L98: - **File system.** Every change creates an immutable version that agents can diff and revert, on main or on a branc
+> L117:  Where should Mirabase run? On your machine (Docker) → Local starter: Let Claude Code or Codex set it up for you /
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9fcf1419df9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `164a845f5b99` · [字段定义](../../DATASET.md)*

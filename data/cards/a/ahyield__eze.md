@@ -1,6 +1,6 @@
 # ahyield/eze
 
-⭐ 24 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ahyield/eze) · [官网](https://eze.page) · 个人维护
+⭐ 25 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ahyield/eze) · [官网](https://eze.page) · 个人维护
 
 **自托管团队内部静态网站平台：上传 HTML 文件夹即得私有链接**
 

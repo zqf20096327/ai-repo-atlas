@@ -1,6 +1,6 @@
 # yanxi-lin/OpenNPU
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yanxi-lin/OpenNPU) · [官网](https://yanxi-lin.github.io/OpenNPU/) · 组织维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/yanxi-lin/OpenNPU) · [官网](https://yanxi-lin.github.io/OpenNPU/) · 组织维护 · 中文 README
 
 **给开发者用的开源 FPGA NPU 加速器及配套编译器与运行时**
 

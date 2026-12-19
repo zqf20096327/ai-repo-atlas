@@ -1,6 +1,6 @@
 # mutablelogic/go-llm
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/mutablelogic/go-llm) · [官网](https://djthorpe.gitbook.io/go-llm) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mutablelogic/go-llm) · [官网](https://djthorpe.gitbook.io/go-llm) · 个人维护
 
 **Go 语言多供应商 LLM 工具与 SDK，统一 CLI/API/SDK 访问大模型**
 

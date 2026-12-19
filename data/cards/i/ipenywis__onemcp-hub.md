@@ -1,6 +1,6 @@
 # ipenywis/onemcp-hub
 
-⭐ 80 · 推送 2025-12-23 · [GitHub](https://github.com/ipenywis/onemcp-hub) · [官网](https://onemcp.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OneMCP 桌面应用的社区问题与功能请求跟踪仓库**
 

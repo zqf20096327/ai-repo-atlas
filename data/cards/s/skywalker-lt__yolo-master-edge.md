@@ -1,6 +1,6 @@
 # skywalker-lt/yolo-master-edge
 
-⭐ 48 · Swift · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/skywalker-lt/yolo-master-edge) · 个人维护
+⭐ 52 · Swift · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/skywalker-lt/yolo-master-edge) · 个人维护
 
 **多后端跨平台 YOLO 检测/分割边缘推理运行时**
 

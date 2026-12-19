@@ -1,6 +1,6 @@
 # Cobb04/podcast-to-course
 
-⭐ 110 · CSS · 推送 2026-08-11 · [GitHub](https://github.com/Cobb04/podcast-to-course) · 个人维护 · 中文 README
+⭐ 105 · CSS · 推送 2026-08-11 · [GitHub](https://github.com/Cobb04/podcast-to-course) · 个人维护 · 中文 README
 
 **把播客转写稿变成框架卡、决策清单与交互式 HTML 课程的 Claude Code 技能**
 

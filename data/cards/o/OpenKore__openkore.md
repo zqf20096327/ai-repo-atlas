@@ -1,6 +1,6 @@
 # OpenKore/openkore
 
-⭐ 1,569 · Perl · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/OpenKore/openkore) · [官网](https://openkore.com) · 组织维护
+⭐ 1,568 · Perl · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/OpenKore/openkore) · [官网](https://openkore.com) · 组织维护
 
 **仙境传说（RO）的开源客户端与自动化挂机工具**
 

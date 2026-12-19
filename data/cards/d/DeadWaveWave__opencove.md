@@ -1,10 +1,10 @@
 # DeadWaveWave/opencove
 
-⭐ 1,683 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DeadWaveWave/opencove) · 组织维护 · 中文 README
+⭐ 1,684 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/DeadWaveWave/opencove) · 组织维护 · 中文 README
 
-**面向 AI 编码 agent 的无限画布工作台：统一管理会话/终端/任务/笔记**
+**把 AI 编码 agent、终端、任务和笔记放在同一无限画布的工作台**
 
-基于 Electron + React 的空间化开发工作台，将 Claude Code、Codex 等 CLI agent 会话与终端、任务、笔记放在同一张无限 2D 画布上，支持并行运行多个 agent 会话、全局搜索、工作区持久化与 Space 存档快照。0.6.0 起提供 opencove CLI 与 Worker 服务器，agent 可经命令行读取画布、排布窗口并在终端执行命令，权限分 Operator/Collaborator 两级。桌面版覆盖 macOS（13+）、Windows、Linux，macOS 构建未签名需手动解除隔离。
+OpenCove 是一个基于 Electron + React 的桌面工作区，将 AI agent 会话、终端、任务与笔记放到同一无限 2D 画布上，使并行工作状态可见、可恢复。支持同时运行多个 Claude Code 或 Codex 会话，提供持久化工作区、空间归档快照、全局搜索、git worktree 项目隔离，以及 Web UI 浏览器访问。另提供 opencove CLI 供 agent 与人脚本化操作画布节点。当前处于 Alpha 阶段，面向早期采用者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 无限画布统一排布 agent 会话、终端、任务与笔记
-- opencove CLI 让 agent 读写画布、创建节点并在终端跑命令，权限分级
-- 工作区持久化与 Space 存档，重启后恢复视口/布局/终端输出
-- 桌面安装包（macOS/Windows/Linux）+ 独立 CLI/Worker 服务器与实验性 Web UI
+- 无限空间画布：agent 会话、终端、任务、笔记同屏管理
+- 面向 CLI agent 工作流（Claude Code、Codex）优化
+- 工作区持久化与空间归档快照，重启后恢复布局与 agent 状态
+- opencove CLI 支持 JSON 输出、--dry-run 与 agent 权限控制
 
 ## 适用场景
 
-- 并行开多个 Claude Code/Codex 会话并同屏对比监控
-- 把任务计划、笔记与终端输出放在同一工作区保持上下文可见
-- 多项目间切换而不丢失布局与执行历史
-- 在无头服务器上跑 Worker，用浏览器访问画布
+- 在同一画布上并行运行多个 Claude Code / Codex 会话
+- 跨项目切换时不丢失布局与执行历史
+- 通过浏览器在局域网其他设备上访问画布
+- 让 agent 通过 CLI 脚本在画布上创建节点、跑命令、读结果
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L24: OpenCove is a **spatial development workspace** for people who work with AI coding agents every day.
-> L26: Instead of burying work inside tabs, sidebars, and long chat threads, OpenCove puts your **AI agents**, **terminals
 > L39: - **🤖 Built for CLI agents**: Optimized for `Claude Code`, `Codex`, and similar terminal-native agent workflows.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `61ae6b03043c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `caec9eb69de0` · [字段定义](../../DATASET.md)*

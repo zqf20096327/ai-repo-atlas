@@ -1,10 +1,10 @@
 # awdr74100/figwright
 
-⭐ 1,770 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/awdr74100/figwright) · 个人维护
+⭐ 1,774 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/awdr74100/figwright) · 个人维护
 
-**双向 Figma MCP 服务器：让编码代理读取设计生成代码、回写画布**
+**双向 Figma MCP 服务器：读设计生成代码、写画布落地设计**
 
-Figwright 通过本地 WebSocket 中继连接 MCP 服务器与 Figma 插件，使 Claude Code、Cursor、Codex 等 MCP 客户端能与 Figma 双向交互：读取方向将选中设计转为感知框架的代码，复用现有组件与设计令牌；写入方向提供 147 个工具直接创建编辑画布元素。全部在本机运行，支持 Figma 免费版，通过 npx 启动服务器并从 GitHub Release 导入插件，多个代理可各占一个文件并行工作。
+Figwright 通过本地 WebSocket 中继连接 MCP 服务器与 Figma 插件，使 Claude Code、Cursor、Codex 等 MCP 客户端能读写 Figma 文件：读取方向将选中图层转为适配用户技术栈的代码，写入方向直接创建/编辑画布上的框架、组件、变量与样式，共 147 个工具。全部进程在本机运行，无需付费 Dev Mode 席位。要求 Node.js 20.19+/22.12+ 与 Figma 桌面端导入插件，服务器经 npx 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Figwright 通过本地 WebSocket 中继连接 MCP 服务器与 Figma 插件，�
 
 ## 能力要点
 
-- 双向读写：147 个 MCP 工具覆盖读取与编辑画布
-- 检测项目实际技术栈并复用现有组件、令牌与图标
-- 本地 WebSocket 中继，设计数据不外发
-- 以可安装 skills 封装读写工作流
+- 147 个 MCP 工具覆盖画布读取与写入
+- 框架感知代码生成：复用项目已有组件、token 与图标
+- 本地运行：服务器、中继与插件均在本机，设计数据不出本机
+- 多个 agent 可各自认领打开的 Figma 文件并行工作
 
 ## 适用场景
 
-- 把 Figma 设计稿直接生成匹配现有代码库的组件代码
-- 用编码代理在 Figma 画布上从需求描述搭建页面
-- 多个代理同时在不同 Figma 文件上协作
+- 把 Figma 选中图层直接转成 React 等框架组件代码
+- 让 agent 依据代码或描述在 Figma 画布上搭建页面
+- 免费版 Figma 用户无需 Dev Mode 席位接入 MCP 工作流
+- 用 design_diff 对照基线只更新受影响的代码
 
 ## 场景标签
 
@@ -38,7 +39,6 @@ Figwright 通过本地 WebSocket 中继连接 MCP 服务器与 Figma 插件，�
 ## 证据(README 行号)
 
 > L17: Figwright connects an **MCP server** to a **Figma plugin** over a local WebSocket relay, so an AI agent (Claude Cod
-> L34: - **Bidirectional**: not read-only. **147 tools** span reading _and_ writing the canvas, so an agent can both imple
 > L149: Your MCP client launches the `@figwright/mcp` server and talks to it over stdio. The server relays each tool call 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8babc7640ed0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b82b8235f3c4` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # deusyu/translate-book
 
-⭐ 2,598 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
+⭐ 2,603 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
-**面向 Agent Skills 兼容代理的整本书并行翻译技能**
+**供 Agent Skills 兼容代理使用的整本书并行翻译技能**
 
-以 Agent Skill 形式发布的整本书翻译流水线：读取 PDF/DOCX/EPUB/Markdown 输入，经 Calibre 转换、分块后由 8 个并行子代理各以独立上下文翻译，再经 SHA-256 清单校验、合并并生成 HTML/DOCX/EPUB/PDF 及可选双语对照页。支持断点续译与词表敏感的按块重译，相邻块提供只读上下文用于代词与实体解析。需要 macOS/Linux（Windows 走 WSL）、Calibre、Pandoc 与支持子代理的 Agent 运行时；Claude Code、Codex、Cursor 标记为已验证。
+一个面向 Claude Code、Codex、Cursor、OpenClaw 等 Agent Skills 兼容代理的翻译技能：将 PDF/DOCX/EPUB 图书分块后由 8 个并行子代理翻译，每个子代理使用独立上下文窗口，配合 SHA-256 manifest 校验、chunk 级断点续跑与相邻上下文引用，最后合并并输出 HTML、DOCX、EPUB、PDF 及可选双语对照页。运行依赖 macOS/Linux、Calibre、Pandoc 与 Python 3.9+，通过 npx、git clone 或插件市场安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 8 个并行子代理分块翻译，每块独立上下文避免截断
-- chunk 级断点续译与 run_state.json 状态跟踪
-- SHA-256 清单校验防止过期或损坏输出被合并
-- 输出 HTML/DOCX/EPUB/PDF 及可选逐段双语对照页
+- 8 个并行子代理分块翻译，各自隔离上下文窗口
+- SHA-256 manifest 校验与 chunk 级断点续跑（run_state.json）
+- 多格式输出：HTML/DOCX/EPUB/PDF，可选双语对照页
+- 命令仅含固定文本，书名等外部内容经文件传递以防注入
 
 ## 适用场景
 
-- 把整本 PDF/EPUB 书籍翻译成中文或其他语言
-- 为长文档生成逐段双语对照版本
-- 在 Claude Code/Codex/Cursor 中以斜杠命令触发整书翻译流水线
+- 把整本 PDF 或 EPUB 书籍翻译成中文等其他语言
+- 为翻译结果生成带目录的网页版和双语对照版
+- 在多个 Agent Skills 兼容代理之间复用同一套翻译流程
 
 ## 场景标签
 
- · 领域:翻译/文档处理工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates ent
 > L7:  translate-book — a whole book, translated in parallel: split into chunks, translated by 8 parallel sub-agents, veri
-> L126: The skill handles the full pipeline automatically — convert, chunk, translate in parallel, validate, merge, and bu
+> L37: - **macOS or Linux** — native Windows is not supported, and the scripts stop as soon as they start there. On Window
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `a2633b6b3ef2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4bf7135ada63` · [字段定义](../../DATASET.md)*

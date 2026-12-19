@@ -1,6 +1,6 @@
 # gabrielekarra/mcp-anything
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/gabrielekarra/mcp-anything) · 个人维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/gabrielekarra/mcp-anything) · 个人维护
 
 **从 OpenAPI/代码/简报生成 MCP 服务器并给 MCP 服务器评分的 CLI**
 

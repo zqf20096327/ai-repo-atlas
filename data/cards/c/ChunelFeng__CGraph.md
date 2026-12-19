@@ -1,6 +1,6 @@
 # ChunelFeng/CGraph
 
-⭐ 2,325 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ChunelFeng/CGraph) · [官网](http://www.chunel.cn) · 个人维护 · 中文 README
+⭐ 2,326 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ChunelFeng/CGraph) · [官网](http://www.chunel.cn) · 个人维护 · 中文 README
 
 **给开发者用的无依赖跨平台 C++/Python DAG 流程框架**
 

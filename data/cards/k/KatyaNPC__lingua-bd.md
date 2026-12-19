@@ -1,6 +1,6 @@
 # KatyaNPC/lingua-bd
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KatyaNPC/lingua-bd) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KatyaNPC/lingua-bd) · 个人维护 · 中文 README
 
 **把 Discord 变成 AI 翻译工作台的 BetterDiscord 插件**
 

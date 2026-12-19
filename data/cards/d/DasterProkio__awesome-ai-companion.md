@@ -1,10 +1,10 @@
 # DasterProkio/awesome-ai-companion
 
-⭐ 1,411 · HTML · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 个人维护 · 中文 README
+⭐ 1,413 · HTML · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [官网](https://lutopia.app/companion/) · 个人维护 · 中文 README
 
-**长期 AI 伴侣/桌宠开源项目策展清单**
+**面向长期 AI 伴侣关系的开源项目清单**
 
-面向长期 AI 伴侣关系的开源项目清单，收录伴侣客户端、虚拟手机/伴侣空间等类别的软件、基础设施与社区项目。每条条目附经过代码阅读后的功能描述，并标注状态（ready/adapt/infra/verify）、运行平台（Android/iOS/Web/Self-host 等）、语言与许可证；新收录条目自动扫描恶意代码与漏洞依赖。中英双语说明，仓库本身不提供可运行程序，而是供用户按平台与状态筛选项目。
+一份 Awesome 格式清单，收录面向长期 AI 伴侣关系（人机恋）的开源软件、基础设施与社区项目，按伴侣客户端与工作区、虚拟手机与伴侣空间等类别组织。每条注明编程语言、运行平台与状态标签（ready/adapt/infra/verify），并声称逐项目读码核对描述、自动扫描新收录条目的恶意代码模式与已知漏洞依赖。README 本身不含安装步骤，仅提供分类导航与条目说明。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 条目附状态标签：ready/adapt/infra/verify，提示成熟度
-- 平台标签覆盖 Android/iOS/Windows/Web/Self-host/CLI 等
-- 新条目自动扫描恶意代码模式与已知漏洞依赖
-- 每个条目说明基于代码阅读，标注许可证与语言
+- 每条注明语言、平台与 ready/adapt/infra/verify 状态标签
+- 声称逐项目读码并自动扫描恶意代码与漏洞依赖
+- 分类覆盖聊天客户端、桌面伴侣、虚拟手机/伴侣空间等
 
 ## 适用场景
 
-- 想找可自托管的 AI 伴侣/桌宠应用时按平台筛选
-- 挑选 Android 端带长期记忆的聊天客户端
-- 了解 AI 伴侣生态中可复用的基础设施组件
+- 查找可自托管的 AI 伴侣/桌面宠物开源方案
+- 比较各 Android/iOS/桌面伴侣客户端的功能与状态
+- 了解带长期记忆与主动消息机制的伴侣类项目生态
 
 ## 场景标签
 
-`聊天机器人` `精选清单` · 领域:对话与助手
+`精选清单` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8:  Software, infrastructure, and communities for long-term AI companion relationships.
 > L13: We read the code of every project here, and each description says what it actually does.
 > L21: ## Contents
+> L23: ## Companion Clients & Workspaces
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4b2384a4ed3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8f9ed3af39f6` · [字段定义](../../DATASET.md)*

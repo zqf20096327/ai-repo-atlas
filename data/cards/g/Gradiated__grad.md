@@ -1,10 +1,10 @@
 # Gradiated/grad
 
-⭐ 1,480 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 1,509 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
-**开发者后训练工具链：从生产轨迹训练部署任务专用小模型**
+**开发者的开源后训练栈：训练、评估、部署任务专用小模型**
 
-面向开发者的开源后训练（post-training）栈，围绕 CLI 与 SDK 构建：从 Hugging Face、jsonl/parquet 文件或 Langfuse/LangSmith/Braintrust/PostHog 等轨迹源导入数据，套用 Router/SFT/DPO/GRPO 等预置 recipe 生成 100M-27B 参数的任务专用模型，支持训练成本预估、本地/云端/Kubernetes 部署、LoRA 权重下载与自托管。MIT 许可，自托管依赖 Postgres 与 S3，当前处于 beta，API 可能变动。
+`grad` 提供面向任务小模型（100M-27B）的后训练工具链：CLI 管理训练任务，Recipes（SFT/Router/DecisionModel/DPO/GRPO 等）将生产数据转为模型，另提供 Python/TypeScript/Go/Rust 四种 SDK。数据可从 jsonl/parquet、Hugging Face 或 Langfuse、LangSmith、Braintrust、PostHog 等导入。运行方式包括本地（`grad local`）、Kubernetes 自托管（需 Postgres+S3）或使用 Gradiated 云。产物为 LoRA 适配器，可导出 merged_hf/gguf/ollama 格式或用 vLLM/SGLang 自行服务。当前处于 Beta，API 可能变动。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- CLI 管理训练任务并支持 --plan 成本/设备预估
-- 预置 recipe：Router、DecisionModel、SFT 等，含 GRPO/DAPO/GKD 等训练方法
-- 支持 --device cpu/mps/cuda/rocm 本地训练与 LoRA adapter 导出
-- 提供 Python、TypeScript、Go、Rust 四种 SDK
+- CLI + Recipes 覆盖路由、决策模型、SFT 微调与多种 RL 方法（GRPO/DAPO/Dr. GRPO/GKD/SDFT）
+- Trainer API 支持自定义训练循环，训练循环本地运行、权重更新在云端 GPU
+- 导出 LoRA 适配器或 merged_hf/gguf/ollama 格式，支持 --push-to 发布到 Hugging Face
+- 本地队列与仪表盘：grad-server + 私有 Valkey，自动下载 PostgreSQL 17，无需 Docker/Node.js
 
 ## 适用场景
 
-- 用生产环境调用轨迹训练模型路由器以降低推理成本
-- 将长系统提示压缩为可部署的决策模型
-- 下载 LoRA 权重在自己的 GPU 上用 vLLM/SGLang 自行推理
-- 本地跑训练队列与 dashboard 管理数据集和评估
+- 把生产 trace 训练成模型路由或安全分类器
+- 从 Hugging Face 数据集训练任务专用小模型并下载 LoRA 到自有 GPU 服务
+- 用 Trainer API/SDK 在 CI 中自动化训练流程
+- 在本地（CPU/MPS/CUDA/ROCm）跑完整训练与导出流程
 
 ## 场景标签
 
-`微调` `强化学习` `MLOps` · 领域:训练与推理
+`微调` `强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e1c89b2428a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f51108a3bb06` · [字段定义](../../DATASET.md)*

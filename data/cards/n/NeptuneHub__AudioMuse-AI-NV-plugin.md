@@ -1,6 +1,6 @@
 # NeptuneHub/AudioMuse-AI-NV-plugin
 
-⭐ 591 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-NV-plugin) · 组织维护
+⭐ 592 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-NV-plugin) · 组织维护
 
 **将 AudioMuse-AI 声学相似功能接入 Navidrome 的插件**
 

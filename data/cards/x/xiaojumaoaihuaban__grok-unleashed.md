@@ -1,6 +1,6 @@
 # xiaojumaoaihuaban/grok-unleashed
 
-⭐ 81 · Shell · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/xiaojumaoaihuaban/grok-unleashed) · 个人维护
+⭐ 75 · Shell · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/xiaojumaoaihuaban/grok-unleashed) · 个人维护
 
 **去除 x.ai 依赖与遥测的 grok-build CLI 补丁版，可接任意 OpenAI 兼容端点**
 

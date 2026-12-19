@@ -1,6 +1,6 @@
 # gpuvortex/gpuvortex
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/gpuvortex/gpuvortex) · [官网](https://gpuvortex.ai) · 组织维护 · 中文 README
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gpuvortex/gpuvortex) · [官网](https://gpuvortex.ai) · 组织维护 · 中文 README
 
 **面向基础设施团队的 NVIDIA Dynamo Kubernetes 控制平面与运维界面**
 

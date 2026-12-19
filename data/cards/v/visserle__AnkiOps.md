@@ -1,6 +1,6 @@
 # visserle/AnkiOps
 
-⭐ 24 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
 
 **Anki 与 Markdown 双向同步工具，支持 Git 与 LLM 编辑**
 

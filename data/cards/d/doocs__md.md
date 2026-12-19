@@ -1,10 +1,10 @@
 # doocs/md
 
-⭐ 13,618 · TypeScript · WTFPL · 推送 2026-12-18 · [GitHub](https://github.com/doocs/md) · [官网](https://md.doocs.org) · 组织维护 · 中文 README
+⭐ 13,617 · TypeScript · WTFPL · 推送 2026-12-19 · [GitHub](https://github.com/doocs/md) · [官网](https://md.doocs.org) · 组织维护 · 中文 README
 
-**给公众号创作者的微信 Markdown 排版编辑器**
+**微信公众号内容创作者的 Markdown 排版编辑器**
 
-将 Markdown 即时渲染为微信图文的编辑器，减少公众号排版调整工作。功能覆盖标准 Markdown、KaTeX 数学公式、Mermaid/PlantUML 图表、代码高亮主题、本地草稿管理与内容导出导入；支持 13 类图床上传（GitHub、阿里云、腾讯云、S3 协议等）；集成 DeepSeek、OpenAI、通义千问等模型辅助内容创作。在线版可直接使用，另提供 npm CLI 与 Docker 私有化部署方式。
+将 Markdown 即时渲染为微信图文的编辑器，覆盖数学公式（KaTeX）、Mermaid/PlantUML 图表、代码高亮主题、本地草稿管理与账号云同步；支持 13 类图床上传（GitHub、阿里云、腾讯云、S3 协议、Telegram 等）。集成 DeepSeek、OpenAI、通义千问等模型辅助内容创作，并提供文生视频、图生视频、字幕合成等 AI 视频创作功能。可通过在线站点使用，或以 npm CLI、Docker 私有化部署。
 
 ## 筛选速览
 
@@ -26,27 +26,25 @@
 
 ## 能力要点
 
-- Markdown 即时渲染为微信图文，支持 KaTeX、Mermaid、PlantUML、Ruby 注音
-- 13 种图床上传选项（GitHub、阿里云、腾讯云、MinIO、S3、Cloudflare R2 等）
+- Markdown 即时渲染为微信图文，支持 KaTeX 公式与 Mermaid/PlantUML 图表
+- 13 类图床上传，含 GitHub、阿里云、腾讯云、S3 兼容存储、Telegram 等
 - 集成 DeepSeek、OpenAI、通义千问、腾讯混元、火山方舟等模型辅助创作
-- 提供在线版、npm CLI、Docker 三种使用与部署方式
+- 支持 npm CLI 与 Docker 两种私有化部署方式
 
 ## 适用场景
 
-- 为微信公众号文章做 Markdown 排版与样式转换
-- 写公众号时把图片上传到多种图床并生成外链
-- 私有化部署一套自己的 Markdown 图文编辑器
-- 借助 AI 模型辅助内容创作
+- 写公众号文章时用 Markdown 一键生成排版好的图文
+- 把文章配图直接上传到自己的 OSS/R2 图床
+- 本地私有化部署一个团队共用的微信排版工具
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`视频生成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L11: **Markdown 文档自动即时渲染为微信图文**，让你不再为公众号排版发愁。只需掌握基本的 Markdown 语法，即可生成样式简洁、美观大方的微信图文。
 > L37: - 集成主流 AI 模型（DeepSeek、OpenAI、通义千问、腾讯混元、火山方舟、302.AI 等），辅助内容创作
-> L96: docker run -d -p 8080:80 doocs/md:latest
 
 ## 星数曲线
 
@@ -62,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `e483e2f8599e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0546bc15ce63` · [字段定义](../../DATASET.md)*

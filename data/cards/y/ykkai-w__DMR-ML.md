@@ -1,6 +1,6 @@
 # ykkai-w/DMR-ML
 
-⭐ 26 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ykkai-w/DMR-ML) · [官网](https://dmrml.cn/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ykkai-w/DMR-ML) · [官网](https://dmrml.cn/) · 个人维护 · 中文 README
 
 **给 A 股投资者的双动量轮动 + 机器学习风控量化系统**
 

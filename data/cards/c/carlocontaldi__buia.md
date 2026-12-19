@@ -1,6 +1,6 @@
 # carlocontaldi/buia
 
-⭐ 21 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
 
 **本地独立 AI 助手：文本/图像/视频生成、笔记与网络搜索**
 

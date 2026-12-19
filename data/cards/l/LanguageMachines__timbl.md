@@ -1,6 +1,6 @@
 # LanguageMachines/timbl
 
-⭐ 58 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/LanguageMachines/timbl) · [官网](https://languagemachines.github.io/timbl) · 组织维护
+⭐ 59 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/LanguageMachines/timbl) · [官网](https://languagemachines.github.io/timbl) · 组织维护
 
 **记忆学习算法软件包：提供 kNN 与决策树分类器**
 

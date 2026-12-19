@@ -1,10 +1,10 @@
 # chtmp223/topicGPT
 
-⭐ 435 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/chtmp223/topicGPT) · [官网](https://chtmp223.github.io/topicGPT) · 组织维护
+⭐ 435 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chtmp223/topicGPT) · [官网](https://chtmp223.github.io/topicGPT) · 组织维护
 
-**基于 LLM 提示的主题建模框架，为文档生成并分配主题**
+**基于提示的 LLM 主题建模框架，供研究者做文本主题生成与分配**
 
-NAACL'24 论文 TopicGPT 的官方代码库，以 pip 包 topicgpt_python 提供五个核心函数：两级主题生成、主题精炼（合并相似主题、移除低频主题）、主题分配（附支持引文）与主题校正（重新提示使分配贴合主题列表）。支持 OpenAI API、VertexAI、Azure API、Gemini API 与 vLLM 后端。输入为 jsonl 文档文件，另提供 ARI/Harmonic Purity/NMI 指标计算以评估与真实标签的对齐度。README 建议先在子集上用便宜或开源模型调试。
+该仓库是 NAACL'24 论文 TopicGPT 的配套代码与提示集合，以 `topicgpt_python` 包提供五个主函数：生成高层主题、生成低层主题、精炼主题（合并相似项、移除无关项）、为输入文本分配主题并附支撑引文、通过再提示校正分配结果。另提供指标计算函数（ARI、Harmonic Purity、NMI）评估与真值标签的对齐。支持 OpenAI、VertexAI、Azure、Gemini API 及 vLLM 后端；vLLM 推理需 GPU。使用 jsonl 输入格式，官方建议先在子集上用较便宜或开源模型试运行。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ NAACL'24 论文 TopicGPT 的官方代码库，以 pip 包 topicgpt_python 提供
 
 ## 能力要点
 
-- 两级主题生成与精炼（合并/移除）流程
-- 主题分配附带支持引文，并有重提示校正步骤
-- 支持 OpenAI/VertexAI/Azure/Gemini API 及 vLLM（需 GPU 推理）
-- 提供 ARI、Harmonic Purity、NMI 指标计算函数
+- 五函数流水线：生成/精炼/分配/校正主题
+- 主题分配附带支撑引文
+- 提供 ARI、Harmonic Purity、NMI 评估指标
+- 支持 OpenAI、VertexAI、Azure、Gemini API 与 vLLM 后端
 
 ## 适用场景
 
-- 对文档集合做 LLM 驱动的主题建模
-- 评估生成主题与人工标签的对齐度
-- 研究提示式主题建模与论文复现
+- 对文档集合做层级主题发现
+- 把文本分配到生成主题并给出依据引文
+- 评估主题模型与真值标签的对齐度
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `7229f1b3115e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `591b4a2cf4cf` · [字段定义](../../DATASET.md)*

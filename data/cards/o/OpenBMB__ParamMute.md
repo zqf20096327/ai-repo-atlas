@@ -1,6 +1,6 @@
 # OpenBMB/ParamMute
 
-⭐ 64 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护 · 中文 README
 
 **抑制参数记忆 FFN，让 RAG 更忠于检索证据的方法与评测基准**
 

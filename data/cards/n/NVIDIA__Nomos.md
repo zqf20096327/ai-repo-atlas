@@ -1,6 +1,6 @@
 # NVIDIA/Nomos
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/Nomos) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/Nomos) · 组织维护
 
 **给 AI agent 的操作审批门：按上下文拦截越权动作**
 

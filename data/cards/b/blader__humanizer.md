@@ -1,6 +1,6 @@
 # blader/humanizer
 
-⭐ 82,121 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
+⭐ 82,458 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
 
 **给 agent 用的英文文本去 AI 味改写技能**
 

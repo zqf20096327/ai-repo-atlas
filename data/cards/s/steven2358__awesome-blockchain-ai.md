@@ -1,6 +1,6 @@
 # steven2358/awesome-blockchain-ai
 
-⭐ 1,163 · 推送 2026-02-06 · [GitHub](https://github.com/steven2358/awesome-blockchain-ai) · 个人维护
+⭐ 1,162 · 推送 2026-02-06 · [GitHub](https://github.com/steven2358/awesome-blockchain-ai) · 个人维护
 
 **区块链×AI 项目策展清单：收录去中心化 AI 相关项目与论文**
 

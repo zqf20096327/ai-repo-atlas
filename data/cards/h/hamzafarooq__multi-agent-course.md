@@ -1,6 +1,6 @@
 # hamzafarooq/multi-agent-course
 
-⭐ 102 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/hamzafarooq/multi-agent-course) · [官网](https://maven.com/boring-bot/ai-system-design) · 个人维护
+⭐ 101 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/hamzafarooq/multi-agent-course) · [官网](https://maven.com/boring-bot/ai-system-design) · 个人维护
 
 **面向 AI 工程师的六周 Forward Deployed Engineering 课程仓库**
 

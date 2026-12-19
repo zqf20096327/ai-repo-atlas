@@ -1,6 +1,6 @@
 # qxryz/workflowgenerator
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/qxryz/workflowgenerator) · [官网](https://workflow.zhouzhou.dev) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/qxryz/workflowgenerator) · [官网](https://workflow.zhouzhou.dev) · 个人维护 · 中文 README
 
 **给创作者的无限画布 Agent 工作台：生成图片视频短剧**
 

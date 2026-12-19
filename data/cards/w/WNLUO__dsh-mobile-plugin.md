@@ -1,6 +1,6 @@
 # WNLUO/dsh-mobile-plugin
 
-⭐ 1,016 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
+⭐ 1,031 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
 
 **DSH 插件与手机 App：远程查看会话、审批、传文件**
 

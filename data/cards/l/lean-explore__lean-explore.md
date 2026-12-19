@@ -1,6 +1,6 @@
 # lean-explore/lean-explore
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lean-explore/lean-explore) · [官网](https://www.leanexplore.com/) · 个人维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/lean-explore/lean-explore) · [官网](https://www.leanexplore.com/) · 个人维护
 
 **面向 Lean 4 开发者与 agent 的声明搜索引擎**
 

@@ -1,6 +1,6 @@
 # waynegakuo/nova-reel
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/waynegakuo/nova-reel) · [官网](https://nova-reels.web.app/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/waynegakuo/nova-reel) · [官网](https://nova-reels.web.app/) · 个人维护
 
 **AI 驱动的影视浏览与个性化推荐 Web 应用**
 

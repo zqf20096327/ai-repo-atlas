@@ -1,6 +1,6 @@
 # Blockether/spel
 
-⭐ 76 · Clojure · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Blockether/spel) · [官网](https://blockether.github.io/spel/) · 组织维护
+⭐ 76 · Clojure · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Blockether/spel) · [官网](https://blockether.github.io/spel/) · 组织维护
 
 **终端浏览器自动化 CLI：命令行控制真实浏览器与 E2E 测试**
 

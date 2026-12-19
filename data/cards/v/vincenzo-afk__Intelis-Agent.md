@@ -1,6 +1,6 @@
 # vincenzo-afk/Intelis-Agent
 
-⭐ 29 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/vincenzo-afk/Intelis-Agent) · [官网](https://intelis-agent.vercel.app) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/vincenzo-afk/Intelis-Agent) · [官网](https://intelis-agent.vercel.app) · 个人维护
 
 **自跑式定时网络情报研究 agent：LLM 核验并交付报告**
 

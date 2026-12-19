@@ -1,6 +1,6 @@
 # WenyiWU0111/RSIGame
 
-⭐ 182 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/WenyiWU0111/RSIGame) · [官网](https://huggingface.co/spaces/RSIGame/rsigame-page) · 个人维护 · 中文 README
+⭐ 183 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/WenyiWU0111/RSIGame) · [官网](https://huggingface.co/spaces/RSIGame/rsigame-page) · 个人维护 · 中文 README
 
 **给研究者的代理式游戏开发框架：自迭代改进生成的游戏**
 

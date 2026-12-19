@@ -1,6 +1,6 @@
 # vlang-science/vtl
 
-⭐ 176 · V · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vlang-science/vtl) · [官网](https://vlang-science.github.io/vtl/) · 组织维护
+⭐ 176 · V · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vlang-science/vtl) · [官网](https://vlang-science.github.io/vtl/) · 组织维护
 
 **V 语言开发者的纯 V 张量库与神经网络训练模块**
 

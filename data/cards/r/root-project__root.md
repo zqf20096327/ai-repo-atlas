@@ -1,6 +1,6 @@
 # root-project/root
 
-⭐ 3,390 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/root-project/root) · [官网](https://root.cern) · 组织维护
+⭐ 3,391 · C++ · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/root-project/root) · [官网](https://root.cern) · 组织维护
 
 **科研大数据存储、处理与可视化的 C++ 分析框架**
 

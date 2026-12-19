@@ -1,6 +1,6 @@
 # identArk/identark
 
-⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/identArk/identark) · [官网](https://identark.io) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/identArk/identark) · [官网](https://identark.io) · 组织维护
 
 **给 AI agent 开发者的凭据隔离网关 SDK：代理持密钥、带审批与审计**
 

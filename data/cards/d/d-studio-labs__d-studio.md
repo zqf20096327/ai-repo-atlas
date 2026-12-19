@@ -1,6 +1,6 @@
 # d-studio-labs/d-studio
 
-⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/d-studio-labs/d-studio) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **以代码写音乐的音乐框架：JS 定义曲目，SuperDirt 发声**
 
@@ -11,7 +11,7 @@ D-Studio 是一个“以代码写音乐”的框架：曲目是定义 BPM 与 pa
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

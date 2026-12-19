@@ -1,6 +1,6 @@
 # qingshangongzai/Color_Card
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/qingshangongzai/Color_Card) · [官网](https://color-card.hxiaostudio.cn) · 个人维护 · 中文 README
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/qingshangongzai/Color_Card) · [官网](https://color-card.hxiaostudio.cn) · 个人维护 · 中文 README
 
 **给摄影师和设计师的本地图片取色与配色工具**
 

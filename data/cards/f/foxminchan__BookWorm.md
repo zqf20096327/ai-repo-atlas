@@ -1,10 +1,10 @@
 # foxminchan/BookWorm
 
-⭐ 508 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
+⭐ 508 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
 
-**基于 Aspire 微服务构建多智能体应用的参考架构**
+**面向开发者的 .NET Aspire 多智能体应用参考架构**
 
-以 .NET Aspire 微服务为骨架的示例项目（README 声明仅供演示、非生产就绪），采用 DDD 与 Vertical Slice 架构、CQRS、gRPC 服务通信，并演示 outbox/inbox、saga、事件溯源等微服务模式。AI 部分：通过 Microsoft Foundry 使用 LLM 与 embeddings，用 Agent Framework 编排多智能体工作流，以 MCP 标准化工具接入，支持 A2A、AG-UI 与 A2UI 协议及基于策略的智能体治理。前端为 Next.js 微前端（storefront 与 backoffice），本地运行依赖 mise 与 Docker，可部署到 Azure。
+以在线书店为业务载体的云原生参考架构，用于演示如何用 .NET Aspire 构建带 AI 集成的微服务应用：DDD 与 VSA 架构、gRPC 服务间通信、saga/事件溯源/outbox 等微服务模式、Entra ID 认证、Next.js 微前端店面与后台。AI 部分使用 Microsoft Foundry 提供 LLM 与嵌入，经 Agent Framework 编排多智能体，并接入 MCP、A2A、AG-UI、A2UI 协议。README 声明仅供演示，未达到生产可用。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Agent Framework 编排多智能体工作流，MCP 标准化 AI 工具接入
-- 支持 A2A 智能体通信、AG-UI 交互与 A2UI 富 UI 生成协议
-- DDD+VSA+CQRS 与 outbox/inbox、saga、事件溯源等微服务模式
-- Azure 部署流程（az login/aspire deploy）与 GitHub Actions CI/CD
+- 多智能体编排与 MCP/A2A/AG-UI/A2UI 协议集成
+- Aspire 微服务 + DDD/CQRS + 事件溯源等微服务模式
+- Next.js 多区域微前端（店面与后台）与 WCAG 2.1 AA 目标
+- 提供 GitHub Codespaces 入口与 mise 任务化工作流
 
 ## 适用场景
 
-- 学习如何在 Aspire 微服务中编排多智能体工作流
-- 参考 MCP/A2A/AG-UI 协议在 .NET 项目中的集成方式
-- 搭建带 storefront 与 backoffice 的微前端单体仓库项目
+- 学习如何用 Aspire 组织带 AI 代理的微服务架构
+- 参考多协议（MCP/A2A/AG-UI）智能体集成方式
+- 作为 DDD/VSA 微服务工程实践的示例代码库
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ffdc965a261f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2362ec2ab32b` · [字段定义](../../DATASET.md)*

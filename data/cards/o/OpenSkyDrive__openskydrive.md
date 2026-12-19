@@ -1,6 +1,6 @@
 # OpenSkyDrive/openskydrive
 
-⭐ 80 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/OpenSkyDrive/openskydrive) · [官网](openskydrive.com) · 个人维护
+⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/OpenSkyDrive/openskydrive) · [官网](https://openskydrive.com) · 个人维护
 
 **macOS 语音助手：看屏幕、听指令、代为操作鼠标键盘**
 

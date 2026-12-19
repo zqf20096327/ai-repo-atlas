@@ -1,6 +1,6 @@
 # Leonardo1387/tlamati
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Leonardo1387/tlamati) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Leonardo1387/tlamati) · 个人维护 · 中文 README
 
 **面向终端的本地优先 agent 运行框架：以更低 token 成本跑代理任务**
 

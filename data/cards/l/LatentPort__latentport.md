@@ -1,6 +1,6 @@
 # LatentPort/latentport
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
 
 **把 LLM 内部状态做成可编程快照的推理状态管理库**
 

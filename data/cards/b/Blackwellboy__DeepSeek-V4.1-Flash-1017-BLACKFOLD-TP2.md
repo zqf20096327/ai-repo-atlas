@@ -1,6 +1,6 @@
 # Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2) · [官网](https://huggingface.co/BlackwellBoy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-EXL3-2.9bpw-TP2) · 个人维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2) · [官网](https://huggingface.co/BlackwellBoy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-EXL3-2.9bpw-TP2) · 个人维护
 
 **在两台 DGX Spark 上本地部署 DeepSeek-V4.1-Flash 的配方**
 

@@ -1,6 +1,6 @@
 # Antony-Jia/OpenAnyWork
 
-⭐ 11 · JavaScript · MIT · 推送 2026-05-06 · [GitHub](https://github.com/Antony-Jia/OpenAnyWork) · [官网](https://openanywork.cn) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-05-06 · [GitHub](https://github.com/Antony-Jia/OpenAnyWork) · [官网](https://openanywork.cn) · 个人维护 · 中文 README
 
 **面向深度 Agent 的桌面工作台：本地工具调用与任务编排**
 

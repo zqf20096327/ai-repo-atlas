@@ -1,6 +1,6 @@
 # ravixpanchal/prime-batch-apna-college
 
-⭐ 71 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ravixpanchal/prime-batch-apna-college) · [官网](https://tech-wallah.vercel.app) · 个人维护
+⭐ 70 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ravixpanchal/prime-batch-apna-college) · [官网](https://tech-wallah.vercel.app) · 个人维护
 
 **面向学生的 AI/ML 学习笔记与代码仓库**
 

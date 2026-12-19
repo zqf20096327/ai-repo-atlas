@@ -1,10 +1,10 @@
 # guohuiyuan/go-music-dl
 
-⭐ 7,606 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/guohuiyuan/go-music-dl) · [官网](https://music.zkkp.nyc.mn) · 个人维护 · 中文 README
+⭐ 7,632 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/guohuiyuan/go-music-dl) · [官网](https://music.zkkp.nyc.mn) · 个人维护 · 中文 README
 
-**多端音乐搜索下载工具，支持 AI 通过 HTTP 接口操控网页播放器**
+**给音乐搜索下载用户的多平台聚合工具，附 AI 播放器控制接口**
 
-基于 Go 的多平台音乐搜索与下载工具，提供桌面端（Rust/Go）、移动端 APK/IPA、Web、TUI 和 CLI 五种形态，聚合网易云、QQ、酷狗、酷我、咪咕、汽水、Apple Music、Spotify、Bilibili 等 10+ 来源，覆盖单曲/歌单/专辑/排行榜搜索、无损解析、换源与本地音乐管理。AI 侧提供能力索引（/music/api/ai/index 与 llms.txt）和播放器控制接口，通过 SSE 长连接远程操控已打开的网页播放器，多客户端按 client_id 隔离；该接口默认无鉴权，文档提示勿暴露公网。
+基于 Go 的多平台音乐搜索与下载工具，提供 Web、TUI、CLI 与桌面/移动端多种形态，聚合网易云、QQ、酷狗、酷我、咪咕、汽水、Spotify 等来源，支持歌单/专辑解析、排行榜、Cookie/扫码登录、本地音乐管理与 WebDAV 同步。AI 相关机制：Web 服务暴露 AI 能力索引（llms.txt）与播放器控制接口，通过 SSE 长连接让 AI 用 HTTP 请求操控已打开的网页播放器，支持按 client_id 隔离多客户端。接口默认无鉴权，README 提示勿暴露公网。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Web/TUI/桌面/移动端多形态，覆盖 10+ 音乐平台聚合搜索
-- AI 能力索引与播放器控制接口，SSE 实现远程点歌/切歌/调音量
-- 多客户端 client_id 隔离，状态互不覆盖
-- 支持 Cookie/扫码登录、WebDAV 同步、LRC 歌词与元数据写入
+- AI 通过 HTTP 接口远程操控网页播放器（点歌/切歌/暂停/音量/进度）
+- 聚合 10+ 音乐来源，支持多源并发搜索、换源与无损音频
+- 提供 AI 能力索引端点 /music/api/ai/index 与 llms.txt
+- 覆盖 Windows/macOS/Linux/Android/iOS 安装包与 Docker 部署
 
 ## 适用场景
 
-- 命令行下聚合搜索并批量下载各平台歌曲
-- 部署 Web 服务后让 AI 助手直接点歌、控制播放
-- 整理本地音频库并同步到 WebDAV
-- 跨平台歌单收藏与排行榜浏览下载
+- 聚合搜索并批量下载各平台歌曲、歌单与专辑
+- 让 AI Agent 通过接口点播并控制网页播放器
+- Docker 自部署 Web 音乐服务并同步 WebDAV
+- 整理本地音频曲库、读取元数据与歌词
 
 ## 场景标签
 
- · 领域:媒体/音乐工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `a45a1f20a1e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `52b861af8742` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # PoxenStudio/MyNexus
 
-⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PoxenStudio/MyNexus) · [官网](https://mybooks.top) · 组织维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PoxenStudio/MyNexus) · [官网](https://mybooks.top) · 组织维护 · 中文 README
 
 **自托管电子书知识库：将 EPUB/PDF/TXT 转为可问答 RAG**
 

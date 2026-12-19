@@ -1,10 +1,10 @@
 # Generated-Computers/Locals
 
-⭐ 882 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Generated-Computers/Locals) · [官网](https://generatedcomputers.com) · 组织维护
+⭐ 890 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Generated-Computers/Locals) · [官网](https://generatedcomputers.com) · 组织维护
 
-**为多 agent 并发设计的 Mac 本地模型推理服务器**
+**面向 agent 场景的 Mac 本地模型推理服务器，支持多 agent 并行**
 
-面向 coding agent 而非聊天场景的本地推理服务器：在 Apple silicon Mac 上运行 AI 模型，支持多个 agent 同时请求的批量计算、GPU 上的语法约束工具调用、跨轮次会话与长系统提示的磁盘持久化、循环调用与内存守护。兼容 OpenAI/Anthropic/Ollama API 的应用，一条命令接入 OpenCode、Cline、Aider 等编码助手。基于论文 Breaking the Space Barrier 的图路径格式校验机制，宣称约 3MB 即可表达一个格式约束。仅支持 macOS on Apple silicon。
+Locals 是运行在 Apple silicon Mac 上的本地推理服务器，针对 agent 负载而非聊天交互设计：多个请求批量并行计算、按各模型自身工具调用格式在 GPU 上施加语法约束、跨轮次保留会话与长系统提示、自带重复/挂起/OOM 守卫。兼容 OpenAI、Anthropic、Ollama 三种 API 的应用，可与 OpenCode、Cline、Aider、Claude Code 等编码 agent 配合，并提供 `locals run` 多 agent 分工执行。基于图约束的论文方法将格式检查内存降至约 3 MB。仅支持 macOS on Apple silicon。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 agent 并发批处理：为少量并发请求编写的 GPU kernel
-- GPU 上应用语法的工具调用生成，保证按 schema 解析
-- 会话状态落盘，重启后长对话续读
-- locals code/launch/run 提供 agent 工具接入与任务拆分
+- 多 agent 请求批量并行，GPU kernel 针对多请求编写
+- GPU 上的语法约束保证工具调用始终可解析
+- 会话与系统提示跨重启持久化，增量读取
+- `locals code`/`locals launch`/`locals run` 一命令接入各 agent 工具
 
 ## 适用场景
 
-- 在 Mac 上同时跑多个编码 agent 而不串行排队
-- 给 OpenCode/Cline/Aider 等工具接本地模型后端
-- 长上下文、工具调用密集的本地 agent 任务
+- 在 Mac 上同时运行多个编码 agent（OpenCode/Cline/Aider 等）
+- 为依赖 OpenAI/Anthropic/Ollama API 的本地应用提供推理后端
+- 长提示、多轮工具调用的 agent 任务加速
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  A local server made for agents rather than plain chat: tool calls, long
-> L108: Locals runs AI models on your own Mac for agents, not for chatting with a raw
-> L112: teams of agents split one task between them. Locals is built for this work, from
+> L116: Locals runs AI models on your own Mac for agents, not for chatting with a raw
+> L121: the way it computes a batch of requests on your Mac's graphics chip to the way
+> L129: Locals is built on the paper
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2a482cabc77c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `03cd8bb5988d` · [字段定义](../../DATASET.md)*

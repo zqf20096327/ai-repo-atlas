@@ -1,6 +1,6 @@
 # di37/animated-machine-learning-algorithm
 
-⭐ 31 · Python · 推送 2026-11-30 · [GitHub](https://github.com/di37/animated-machine-learning-algorithm) · [官网](https://di37.github.io/animated-machine-learning-algorithm/) · 个人维护
+⭐ 30 · Python · 推送 2026-11-30 · [GitHub](https://github.com/di37/animated-machine-learning-algorithm) · [官网](https://di37.github.io/animated-machine-learning-algorithm/) · 个人维护
 
 **ML 学习者的算法可视化教程库：观看 scikit-learn 模型训练与预测动画**
 

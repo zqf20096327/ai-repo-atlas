@@ -1,6 +1,6 @@
 # skttr87/getsu
 
-⭐ 33 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
 
 **给 Windows 用户在任意应用中实时消除麦克风噪音的离线工具**
 

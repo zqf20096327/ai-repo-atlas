@@ -1,6 +1,6 @@
 # ekoouu/kojoomail
 
-⭐ 136 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ekoouu/kojoomail) · [官网](https://mail.songxxai.com/kojoomail/) · 个人维护 · 中文 README
+⭐ 138 · Rust · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ekoouu/kojoomail) · [官网](https://mail.songxxai.com/kojoomail/) · 个人维护 · 中文 README
 
 **多邮箱合一的桌面邮件客户端，用 AI 读信、摘要、起草回复**
 

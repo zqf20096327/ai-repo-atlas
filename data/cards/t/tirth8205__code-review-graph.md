@@ -1,6 +1,6 @@
 # tirth8205/code-review-graph
 
-⭐ 33,209 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tirth8205/code-review-graph) · [官网](https://code-review-graph.com) · 个人维护
+⭐ 33,220 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tirth8205/code-review-graph) · [官网](https://code-review-graph.com) · 个人维护
 
 **为 AI 编码工具提供代码库知识图谱与精确审查上下文的本地工具**
 

@@ -1,6 +1,6 @@
 # yes999zc/home-mate
 
-⭐ 136 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/yes999zc/home-mate) · [官网](https://harness.fan) · 个人维护 · 中文 README
+⭐ 139 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yes999zc/home-mate) · [官网](https://harness.fan) · 个人维护 · 中文 README
 
 **自托管边缘语音大脑：让旧音箱/手机/ESP32 变成本地语音助手**
 

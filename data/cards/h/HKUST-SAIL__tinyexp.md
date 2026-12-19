@@ -1,6 +1,6 @@
 # HKUST-SAIL/tinyexp
 
-⭐ 34 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
 
 **用 PyTorch 对照实验学习深度学习的教学库**
 

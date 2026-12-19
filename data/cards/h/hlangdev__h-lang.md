@@ -1,6 +1,6 @@
 # hlangdev/h-lang
 
-⭐ 18 · Ruby · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
+⭐ 19 · Ruby · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
 
 **为系统程序员提供可控制内存模型的高阶/低阶混合语言**
 

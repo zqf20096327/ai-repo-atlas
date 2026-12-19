@@ -1,6 +1,6 @@
 # hih24337/tabb2
 
-⭐ 56 · Python · 推送 2026-10-14 · [GitHub](https://github.com/hih24337/tabb2) · 个人维护 · 中文 README
+⭐ 57 · Python · 推送 2026-10-14 · [GitHub](https://github.com/hih24337/tabb2) · 个人维护 · 中文 README
 
 **将 Tabbit 浏览器内部 API 转为 OpenAI/Claude 兼容接口的适配器**
 

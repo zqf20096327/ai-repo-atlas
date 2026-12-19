@@ -1,6 +1,6 @@
 # fjgbue/claude-delegator-deepseek-mcp
 
-⭐ 54 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/fjgbue/claude-delegator-deepseek-mcp) · 个人维护
+⭐ 55 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/fjgbue/claude-delegator-deepseek-mcp) · 个人维护
 
 **Claude Code 的 MCP 委派服务器：把重 token 任务转给低价模型**
 

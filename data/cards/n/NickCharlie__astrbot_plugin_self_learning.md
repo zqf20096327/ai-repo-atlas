@@ -1,6 +1,6 @@
 # NickCharlie/astrbot_plugin_self_learning
 
-⭐ 476 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/NickCharlie/astrbot_plugin_self_learning) · 个人维护 · 中文 README
+⭐ 477 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/NickCharlie/astrbot_plugin_self_learning) · 个人维护 · 中文 README
 
 **AstrBot 插件：让群聊机器人持续学习表达风格与社交关系**
 

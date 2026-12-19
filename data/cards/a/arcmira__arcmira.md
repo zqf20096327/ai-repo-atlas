@@ -1,6 +1,6 @@
 # arcmira/arcmira
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/arcmira/arcmira) · [官网](https://arcmira.com) · 组织维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/arcmira/arcmira) · [官网](https://arcmira.com) · 组织维护
 
 **Arcmira 官方 TypeScript SDK/CLI：搜索 YouTube 转录与品牌提及**
 

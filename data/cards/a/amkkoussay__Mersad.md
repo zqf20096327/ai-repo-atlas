@@ -1,6 +1,6 @@
 # amkkoussay/Mersad
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/amkkoussay/Mersad) · 个人维护
+⭐ 27 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/amkkoussay/Mersad) · 个人维护
 
 **给多个 AI agent 提供共享记忆的本地 MCP 服务器**
 

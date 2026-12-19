@@ -1,6 +1,6 @@
 # VanoPeradze/cutroom
 
-⭐ 38 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/VanoPeradze/cutroom) · [官网](https://cutroom-studio.expo.app) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/VanoPeradze/cutroom) · [官网](https://cutroom-studio.expo.app) · 个人维护 · 中文 README
 
 **本地优先视频剪辑器：创作者可手剪或用 AI 生成初剪草案**
 

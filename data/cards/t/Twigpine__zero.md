@@ -1,6 +1,6 @@
 # Twigpine/zero
 
-⭐ 1,794 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护
+⭐ 1,795 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护
 
 **本地终端里的可自托管 AI 编码代理 CLI**
 

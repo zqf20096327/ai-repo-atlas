@@ -1,6 +1,6 @@
 # athivvat/ai-engineer-guide
 
-⭐ 395 · MDX · MIT · 推送 2026-09-17 · [GitHub](https://github.com/athivvat/ai-engineer-guide) · [官网](https://aiengineer.guide) · 个人维护
+⭐ 394 · MDX · MIT · 推送 2026-09-17 · [GitHub](https://github.com/athivvat/ai-engineer-guide) · [官网](https://aiengineer.guide) · 个人维护
 
 **AI 工程师成长路线图：从零到 AI 工程师的学习指南**
 

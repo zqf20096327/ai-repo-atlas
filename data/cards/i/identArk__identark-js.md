@@ -1,6 +1,6 @@
 # identArk/identark-js
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 个人维护
 
 **零密钥 Agent 执行的 TypeScript SDK：经网关路由 LLM 调用**
 

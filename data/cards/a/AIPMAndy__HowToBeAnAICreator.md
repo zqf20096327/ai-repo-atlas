@@ -1,6 +1,6 @@
 # AIPMAndy/HowToBeAnAICreator
 
-⭐ 36 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/HowToBeAnAICreator) · [官网](https://aipmandy.github.io/HowToBeAnAICreator/) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AIPMAndy/HowToBeAnAICreator) · [官网](https://aipmandy.github.io/HowToBeAnAICreator/) · 个人维护 · 中文 README
 
 **零基础者的 AI 博主起号实操手册：选题实测到商单**
 

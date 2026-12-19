@@ -1,6 +1,6 @@
 # wenb1n-dev/SmartDB_MCP
 
-⭐ 78 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/wenb1n-dev/SmartDB_MCP) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/wenb1n-dev/SmartDB_MCP) · 个人维护 · 中文 README
 
 **连接 10 种数据源的通用数据库 MCP 服务器**
 

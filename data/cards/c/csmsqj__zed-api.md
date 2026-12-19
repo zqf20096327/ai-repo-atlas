@@ -1,6 +1,6 @@
 # csmsqj/zed-api
 
-⭐ 28 · Zig · MIT · 推送 2026-09-27 · [GitHub](https://github.com/csmsqj/zed-api) · 个人维护 · 中文 README
+⭐ 27 · Zig · MIT · 推送 2026-09-27 · [GitHub](https://github.com/csmsqj/zed-api) · 个人维护 · 中文 README
 
 **把 Zed 托管模型转为本地 OpenAI/Anthropic 兼容 API 的代理**
 

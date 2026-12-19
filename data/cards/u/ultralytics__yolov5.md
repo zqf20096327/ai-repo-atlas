@@ -1,6 +1,6 @@
 # ultralytics/yolov5
 
-⭐ 58,380 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
+⭐ 58,386 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
 
 **为开发者提供 PyTorch 实现的目标检测/实例分割/分类模型**
 

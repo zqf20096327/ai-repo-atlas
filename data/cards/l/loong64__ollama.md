@@ -1,6 +1,6 @@
 # loong64/ollama
 
-⭐ 12 · Dockerfile · MIT · 推送 2026-12-17 · [GitHub](https://github.com/loong64/ollama) · [官网](https://github.com/ollama/ollama) · 组织维护
+⭐ 12 · Dockerfile · MIT · 推送 2026-12-19 · [GitHub](https://github.com/loong64/ollama) · [官网](https://github.com/ollama/ollama) · 组织维护
 
 **本地大模型运行时：下载、运行与管理 LLM 及其 API**
 

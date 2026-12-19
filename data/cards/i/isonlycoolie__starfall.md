@@ -1,6 +1,6 @@
 # isonlycoolie/starfall
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/isonlycoolie/starfall) · [官网](https://theskyfall.site) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/isonlycoolie/starfall) · [官网](https://theskyfall.site) · 个人维护
 
 **开源自研桌面 AI 代理：用语音/文字让 AI 操作 Windows/Mac 应用**
 

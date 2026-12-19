@@ -1,6 +1,6 @@
 # kyegomez/Open-Neon
 
-⭐ 114 · Python · 推送 2026-12-17 · [GitHub](https://github.com/kyegomez/Open-Neon) · [官网](https://kyegomez.com) · 个人维护
+⭐ 123 · Python · 推送 2026-12-17 · [GitHub](https://github.com/kyegomez/Open-Neon) · [官网](https://kyegomez.com) · 个人维护
 
 **研究者的 Gemini 4 Neon 风格架构单文件 PyTorch 实现**
 

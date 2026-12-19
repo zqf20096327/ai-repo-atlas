@@ -1,6 +1,6 @@
 # LifeValue/HealthWallet.me
 
-⭐ 77 · Dart · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/LifeValue/HealthWallet.me) · [官网](https://healthwallet.me) · 组织维护
+⭐ 78 · Dart · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/LifeValue/HealthWallet.me) · [官网](https://healthwallet.me) · 组织维护
 
 **患者自控的健康档案应用：聚合 52K+ 机构数据并本地 AI 扫描**
 

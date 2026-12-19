@@ -1,6 +1,6 @@
 # qlheric/frontend-showcase
 
-⭐ 4 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/qlheric/frontend-showcase) · [官网](https://qlheric.github.io/frontend-showcase/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/qlheric/frontend-showcase) · [官网](https://qlheric.github.io/frontend-showcase/) · 个人维护 · 中文 README
 
 **前端开发者：三栈 monorepo 前端工程展示（含 AI Agent 工作台）**
 

@@ -1,6 +1,6 @@
 # liangbm3/AI-ViewNote
 
-⭐ 18 · TypeScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/liangbm3/AI-ViewNote) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/liangbm3/AI-ViewNote) · 个人维护 · 中文 README
 
 **AI 音视频笔记桌面应用：把音视频转成结构化文字笔记**
 

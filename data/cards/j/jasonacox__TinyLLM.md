@@ -1,10 +1,10 @@
 # jasonacox/TinyLLM
 
-⭐ 359 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/jasonacox/TinyLLM) · 个人维护
+⭐ 359 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jasonacox/TinyLLM) · 个人维护
 
-**在消费级硬件上搭建本地 LLM 推理服务与聊天界面**
+**在消费级硬件上搭建本地 LLM 与聊天机器人网页界面**
 
-面向想在本地小系统上运行大语言模型的用户，提供三条推理服务器部署路径（Ollama、vLLM、llama-cpp-python），三者均输出 OpenAI 兼容 API，并附带一个基于 FastAPI 的 ChatGPT 风格 Web 聊天应用，支持多会话、会话历史、URL/PDF 摘要、新闻/股票/天气命令及向量数据库 RAG 查询。README 给出硬件要求、模型推荐表（GGUF 量化与 vLLM 非量化两条线）及 Ollama 模型驻留调优方法；Quickstart 一节标注 TODO，需手动安装。
+该项目指导用户在消费级硬件上部署本地 LLM 推理服务，并提供类 ChatGPT 的聊天网页界面。核心机制：通过 Ollama、llama.cpp 或 vLLM 三种推理服务器建立 OpenAI 兼容 API，聊天端为 FastAPI 应用，支持多会话、对话历史、URL/PDF 摘要、新闻/股票/天气查询及向量数据库 RAG。限制：Ollama 与 llama-cpp-python 服务器单次仅处理一个会话；vLLM 需较大显存的 GPU。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持经 Ollama、llama.cpp、vLLM 三种推理服务器构建本地 OpenAI API 服务
-- FastAPI Web 聊天界面支持多会话、URL/PDF 摘要与 /news /stock /weather 命令
-- 向量数据库 RAG 查询与外部来源接入
-- 提供适配消费级 GPU 的量化模型推荐表与 Ollama 驻留/上下文调优说明
+- 通过 Ollama/llama.cpp/vLLM 三种后端提供 OpenAI 兼容 API
+- 聊天界面支持 URL/PDF 摘要、新闻、股票、天气与向量库 RAG
+- 给出 llama-cpp-python（GGUF 量化）与 vLLM 的推荐模型清单
+- 提供 Ollama 模型常驻内存的环境变量配置方法
 
 ## 适用场景
 
-- 在带消费级 GPU 的家用机器上自托管 LLM 聊天服务
-- 需要 OpenAI 兼容 API 供本地工具接入的场景
-- 通过网页对话总结网页、PDF 或查询新闻股票天气
+- 在没有云端 API 的机器上本地运行 LLM 并通过网页对话
+- 用消费级 GPU 搭建 OpenAI 兼容的本地推理服务
+- 给本地 LLM 接入网页摘要、新闻和向量库检索能力
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `f64f326f2933` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5808a0e6da54` · [字段定义](../../DATASET.md)*

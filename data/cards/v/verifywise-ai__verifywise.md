@@ -1,6 +1,6 @@
 # verifywise-ai/verifywise
 
-⭐ 384 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/verifywise-ai/verifywise) · [官网](https://verifywise.ai) · 组织维护
+⭐ 384 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/verifywise-ai/verifywise) · [官网](https://verifywise.ai) · 组织维护
 
 **面向企业的 AI 治理与 LLM 评测合规平台**
 

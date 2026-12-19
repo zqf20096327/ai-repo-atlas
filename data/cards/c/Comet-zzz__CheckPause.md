@@ -1,6 +1,6 @@
 # Comet-zzz/CheckPause
 
-⭐ 200 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Comet-zzz/CheckPause) · [官网](https://checkpause.com) · 个人维护 · 中文 README
+⭐ 230 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Comet-zzz/CheckPause) · [官网](https://checkpause.com) · 个人维护 · 中文 README
 
 **国际象棋训练桌面应用，用 LLM 解读引擎分析**
 

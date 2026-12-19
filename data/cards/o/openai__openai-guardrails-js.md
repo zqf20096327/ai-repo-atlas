@@ -1,6 +1,6 @@
 # openai/openai-guardrails-js
 
-⭐ 122 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-guardrails-js) · [官网](https://guardrails.openai.com) · 组织维护
+⭐ 121 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-guardrails-js) · [官网](https://guardrails.openai.com) · 组织维护
 
 **给 OpenAI TS/JS 应用加可配置输入输出安全检查的库**
 

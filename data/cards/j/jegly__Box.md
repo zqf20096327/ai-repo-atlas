@@ -1,10 +1,10 @@
 # jegly/Box
 
-⭐ 1,107 · Kotlin · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/jegly/Box) · [官网](https://jegly.xyz) · 个人维护
+⭐ 1,111 · Kotlin · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/jegly/Box) · [官网](https://jegly.xyz) · 个人维护
 
-**Android 全离线端侧 AI 应用：文生图、语音、视觉、RAG 一体**
+**Android 离线端侧 AI 套件，多模态生成与隐私保护**
 
-Google AI Edge Gallery 的安全加固分支，面向 Android 用户提供完全离线运行的端侧 AI 套件：设备端图像生成（Bonsai Image 4B、FLUX.2 klein、Z-Image Turbo、iris-3b Turbo）、语音模式、语音输入与多语言 TTS、视觉 AI、文档分析与问答、人脸识别、抠图/扩图、音乐生成、RAG 与 MCP 服务器支持。通过 LiteRT 与 llama.cpp 混合引擎运行，支持 Snapdragon/Tensor/MediaTek NPU 与 GPU 加速，内置 GGUF 模型导入、生物识别锁与加密聊天记录。以 APK 分发，支持主流 ROM 与无 Google 服务的自定义 ROM 版本。
+Box 是 Google AI Edge Gallery 的一个功能分支，定位为完全离线、端侧运行的 Android AI 套件。集成 llama.cpp、stable-diffusion.cpp、whisper.cpp 与 LiteRT 引擎，支持 GGUF 模型导入与 Vulkan GPU 加速，提供文本聊天、图像生成、语音识别、文档分析、RAG 与 MCP 服务器连接。含生物识别锁、SQLCipher 加密聊天记录等安全特性。通过 APK 或 Obtainium 安装，需较高内存设备运行大模型；从上游分叉后已独立演进 50 余项功能。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Google AI Edge Gallery 的安全加固分支，面向 Android 用户提供完全
 
 ## 能力要点
 
-- 端侧图像生成：iris-3b Turbo 768×768、13.7 GB，纯 GPU 运行不出设备
-- llama.cpp 引擎支持与 GGUF 模型导入
-- Snapdragon/Tensor/MediaTek NPU 与 Vulkan GPU 加速
-- 生物识别锁、SQLCipher 加密聊天记录与 PQC ML-DSA-87 签名发布
+- 集成 llama.cpp / stable-diffusion.cpp / whisper.cpp / LiteRT 混合引擎
+- GGUF 模型导入与 Vulkan / NPU（Snapdragon、Tensor、MediaTek）加速
+- 支持 MCP 服务器与 RAG、视觉 AI、语音对话、图像生成
+- 生物识别锁与 SQLCipher 加密聊天记录的安全加固
 
 ## 适用场景
 
-- 在无网络环境下在手机上运行文本/图像/语音模型
-- 在 GrapheneOS 等无 Google 服务的自定义 ROM 上使用端侧 AI
-- 为视障用户提供语音摄像头辅助（Box Assist）
-- 手机端导入 GGUF 模型做本地推理
+- 无网络环境下在手机端运行多模态 AI 模型
+- 在设备本地生成图像、转录语音、分析文档
+- 面向视力障碍用户的语音相机辅助功能
 
 ## 场景标签
 
-`图像生成` `语音合成` `RAG` `人脸识别` · 领域:内容生成
+`图像生成` `语音识别` `RAG` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `3014c0877ba8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b9793d38b9d2` · [字段定义](../../DATASET.md)*

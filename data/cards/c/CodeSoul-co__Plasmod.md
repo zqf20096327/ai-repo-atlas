@@ -1,6 +1,6 @@
 # CodeSoul-co/Plasmod
 
-⭐ 28 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CodeSoul-co/Plasmod) · [官网](https://plasmod.code-soul.com/) · 组织维护
+⭐ 29 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CodeSoul-co/Plasmod) · [官网](https://plasmod.code-soul.com/) · 组织维护
 
 **面向 AI Agent 的原生数据库：记忆、状态与结构化证据检索**
 

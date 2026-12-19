@@ -1,6 +1,6 @@
 # ziludev/PiLot
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ziludev/PiLot) · [官网](https://earendil.com/posts/pi-durable/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ziludev/PiLot) · [官网](https://earendil.com/posts/pi-durable/) · 个人维护 · 中文 README
 
 **macOS + 飞书上的个人自托管编码助手，任务轮次持久化**
 

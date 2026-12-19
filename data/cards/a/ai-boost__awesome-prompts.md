@@ -1,10 +1,10 @@
 # ai-boost/awesome-prompts
 
-⭐ 9,490 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ai-boost/awesome-prompts) · [官网](https://agentcraft.dev/en/prompts/agents/) · 组织维护 · 中文 README
+⭐ 9,498 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ai-boost/awesome-prompts) · [官网](https://agentcraft.dev/en/prompts/agents/) · 组织维护 · 中文 README
 
-**面向 LLM 与 agent 开发者的提示词、框架与论文清单**
+**面向开发者的 LLM/Agent 提示词、框架与论文精选清单**
 
-一份 awesome 类型的提示词资源清单：收录 3,324 条覆盖写作、编程、营销、学习等 16 类的日常提示词，每条提供英文与中文双语版本（部分为机器翻译并标注），另设 Prompt Engineering 类目、Claude Code 技能目录、图像与视频提示词、Hugging Face 数据集，以及带论文出处的 agent harness / 循环编排 / 权限分类等工程设计类提示词条目。内容以表格浏览为主，可通过 agentcraft.dev 在线画廊预览。
+一个 awesome 类清单仓库，按类别组织 3,324 条日常提示词（覆盖编码、写作、营销、教育等 16 个类别），每条提供中英双语版本并标注机器翻译来源；另收录 Claude Code Skills 目录、提示词工程与上下文工程论文。数据以 CSV 形式提供，并可通过 agentcraft.dev 在线浏览，支持 10 种语言的 README 翻译。内容来自社区收录（PR Welcome），本身不含可运行代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3,324 条日常提示词，按 16 个类别组织，英文/中文双语
-- 收录基于论文与开源项目改写的 agent harness 与循环工程设计提示词
-- 提供 Hugging Face 数据集与在线画廊（agentcraft.dev）
-- 含 Claude Code skills 目录与图像/视频提示词分区
+- 3,324 条中英双语提示词，16 个类别组织
+- 收录 Agent harness、循环工程、权限分类等提示工程专题条目
+- 原始数据以 prompts.csv 开放提供
+- 提供 Hugging Face 数据集与在线画廊浏览
 
 ## 适用场景
 
-- 为编程或写作任务查找现成的双语提示词模板
-- 为编码 agent 设计 harness、循环编排与权限策略时参考提示词范式
-- 检索 prompt engineering 与 context engineering 相关论文条目
+- 为编码 Agent（Claude Code、Codex CLI 等）查找经过整理的系统提示词模板
+- 按类别检索写作、营销、教育等日常场景的提示词
+- 查阅提示工程与 Agent harness 相关论文与资料来源
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Curated prompts, frameworks, and papers for LLMs — with an engineering bias.
+> L31: ## Prompt Library
 > L33: **3,324 everyday prompts** for writing, coding, marketing, study, design and more. Every prompt comes in English an
-> L85: |🧱 Agent Harness Designer|System prompt for designing reliable agent runtimes — tool minimization, approval gates, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ff9edae0d246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c4df7bd62042` · [字段定义](../../DATASET.md)*

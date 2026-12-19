@@ -1,10 +1,10 @@
 # jlcodes99/cockpit-tools
 
-⭐ 21,990 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
+⭐ 22,076 · Rust · 推送 2026-12-19 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
 
-**给 AI IDE 用户的工具：统一管理多款 AI 编程工具的多账号、配额与多开实例**
+**管理 20 种 AI IDE/CLI 账号的切换与配额监控工具**
 
-一款通用 AI IDE 账号管理工具，支持 Antigravity、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、Qoder、Trae、Zed 等 20 个平台，提供一键切号、OAuth/Token/JSON 多种账号导入、配额监控、定时唤醒任务与应用多开。内置仪表盘展示各平台账号状态与配额重置时间；Codex 部分包含 Rust 引擎实现的本地 API 服务，兼容 Responses、Chat Completions、Claude、Gemini、Ollama 协议，并提供账号池兜底与上下文续接。官方支持 macOS、Windows、Linux，界面提供 18 种语言。
+一款通用 AI IDE 账号管理工具，覆盖 Antigravity、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、Qoder、Trae、Zed 等客户端，提供 OAuth/Token/JSON 导入、一键切号、配额与套餐展示、定时唤醒任务，以及各客户端的多实例并行运行与实例目录隔离。内置仪表盘汇总各平台账号状态；Codex 部分带本地 Rust 引擎 API 网关，兼容 Responses、Chat Completions、Claude、Gemini、Ollama 协议。支持 macOS、Windows、Linux 与 18 种语言界面。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 支持 20 个 AI IDE/CLI 平台的账号导入、切号与配额监控
-- 多账号多实例并行运行，各实例独立配置目录
-- Codex 本地 API 服务由 Rust 引擎实现，兼容多种协议
-- 定时唤醒任务与运行中自动切号
+- 支持 20 个 AI IDE/CLI 平台的账号导入、切换与配额监控
+- 多账号多实例并行运行，实例目录与登录状态隔离
+- Codex 本地 Rust 引擎网关兼容 Responses/Chat Completions/Claude/Gemini/Ollama 协议
+- 定时唤醒任务与自动 token 刷新
 
 ## 适用场景
 
-- 管理多个 AI 编程工具的账号并查看配额使用情况
-- 同一台机器上多开 AI IDE 实例分别处理不同项目
-- 账号配额用尽时自动切换到池内其他账号继续任务
+- 多个 AI IDE 订阅账号之间快速切换并监控剩余配额
+- 同一台机器并行运行多个绑定不同账号的 IDE 实例
+- 管理团队或个人的 AI 编程工具凭据与用量
 
 ## 场景标签
 
- · 领域:开发者工具/AI 工具管理
+ · 领域:开发者工具/AI 编程辅助基础设施
 
 ## 证据(README 行号)
 
 > L10: 一款**通用的 AI IDE 账号管理工具**，目前支持 **Antigravity IDE**、**Codex**、**GitHub Copilot**、**Windsurf**、**Kiro**、**Cursor**、**Gr
-> L12: > 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。
 > L93: - **API 服务**：统一由宿主内的 Rust 引擎运行，支持 Responses HTTP/SSE/WebSocket、上下文压缩及 Chat Completions、Claude、Gemini、Ollama 协议兼容。旧 
+> L178: - **OAuth 授权**：支持 xAI 官方 OIDC device flow，在浏览器完成验证后自动保存账号
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `bf7c08d5a13a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4bd302359adf` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # john-rocky/coreai-kit
 
-⭐ 127 · Swift · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护
+⭐ 128 · Swift · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护
 
 **在 iPhone/Mac 上运行 Apple Core AI 模型的 Swift SDK**
 

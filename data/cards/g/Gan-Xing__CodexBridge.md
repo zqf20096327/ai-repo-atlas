@@ -1,6 +1,6 @@
 # Gan-Xing/CodexBridge
 
-⭐ 477 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
+⭐ 476 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
 
 **把微信接入 Codex 引擎的桥接网关：在聊天里运行编码任务**
 

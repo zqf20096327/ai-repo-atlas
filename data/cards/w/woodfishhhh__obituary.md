@@ -1,6 +1,6 @@
 # woodfishhhh/obituary
 
-⭐ 176 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](https://filetomb.woodfish.site) · 个人维护 · 中文 README
+⭐ 174 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](https://filetomb.woodfish.site) · 个人维护 · 中文 README
 
 **为 AI 编码代理产生的临时文件设过期与删除保护的工具**
 

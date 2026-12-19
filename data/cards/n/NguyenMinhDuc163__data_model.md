@@ -1,6 +1,6 @@
 # NguyenMinhDuc163/data_model
 
-⭐ 17 · Jupyter Notebook · 推送 2025-12-23 · [GitHub](https://github.com/NguyenMinhDuc163/data_model) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教育课程场景微调 Qwen 模型的实验代码库**
 

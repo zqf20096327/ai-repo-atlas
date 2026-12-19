@@ -2,9 +2,9 @@
 
 ⭐ 1,216 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cvs-health/uqlm) · [官网](https://cvs-health.github.io/uqlm/latest/index.html) · 组织维护
 
-**开发者用的 LLM 幻觉检测库：为输出打置信度分**
+**给开发者的 LLM 幻觉检测 Python 库：输出置信度评分**
 
-UQLM 是一个 Python 库，基于不确定性量化技术检测 LLM 输出中的幻觉。提供五类响应级评分器：黑盒（多次生成一致性）、白盒（token 概率）、LLM-as-a-Judge、集成加权与长文本 claim 级评分，每类返回 0-1 置信度分数；另含 CodeGenUQ 接口在不执行代码的情况下预测生成代码的正确性，长文本评分器可按阈值删除低置信 claim 后重构响应。任何 LangChain Chat Model 均可接入，从 PyPI 安装，配套示例 notebook 与 API 文档，发表记录包括 JMLR、TMLR 与 EMNLP。
+基于不确定性量化技术检测 LLM 输出幻觉的 Python 库，提供响应级评分器，返回 0-1 之间的置信度分数。评分器分五类：黑盒（多响应一致性）、白盒（token 概率）、LLM-as-a-Judge、集成加权组合、长文本断言级评分，另有代码生成场景的 CodeGenUQ 接口，可在不执行代码的情况下预测生成代码是否功能正确。通过 LangChain Chat Model 接入任意 LLM，支持无监督开箱即用或有监督训练集成权重；长文本评分器可按置信度阈值剔除低分断言并重构响应。以 PyPI 包发布，附示例 notebook，有 JMLR/TMLR/EMNLP 论文支撑。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ UQLM 是一个 Python 库，基于不确定性量化技术检测 LLM 输出中�
 
 ## 能力要点
 
-- 五类评分器：黑盒、白盒、LLM-as-a-Judge、集成、长文本 claim 级
-- 所有评分器返回 0-1 置信度分数，兼容任意 LangChain Chat Model
-- CodeGenUQ 无需执行代码即可预测 LLM 生成代码的正确性
-- 长文本评分器支持按 claim 置信度阈值重构响应
+- 五类评分器：黑盒、白盒、LLM-as-a-Judge、集成、长文本断言级
+- CodeGenUQ 无需执行代码即可预测 LLM 生成代码的功能正确性
+- 集成评分器支持固定权重开箱即用或有监督训练调优
+- 长文本评分支持按置信度阈值剔除断言并重构响应
 
 ## 适用场景
 
-- 为 RAG 或对话系统的 LLM 回答附加幻觉风险分数
-- 对长文本生成做 claim 级检测并过滤低置信内容
-- 在不执行代码的情况下评估 LLM 生成代码的正确性
-- 基于标注数据训练监督式集成评分器
+- 给 RAG 或对话系统的 LLM 回答打幻觉置信分
+- 代码生成流水线中筛选功能可疑的生成结果
+- 长文本生成后按断言置信度精简重构回答
+- 训练定制化的集成不确定性评分器
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ UQLM 是一个 Python 库，基于不确定性量化技术检测 LLM 输出中�
 
 ## 证据(README 行号)
 
-> L22: UQLM is a Python library for detecting hallucinations in Large Language Model (LLM) outputs using state-of-the-art 
-> L32: UQLM provides a suite of response-level scorers, each returning a confidence score between 0 and 1, where higher sc
+> L23: UQLM is a Python library for detecting hallucinations in Large Language Model (LLM) outputs using state-of-the-art 
+> L149: These combine multiple individual scorers via weighted averaging to produce more robust uncertainty estimates. The
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `4326f0491f1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7001efbbb76` · [字段定义](../../DATASET.md)*

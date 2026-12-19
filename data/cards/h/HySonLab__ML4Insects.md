@@ -1,6 +1,6 @@
 # HySonLab/ML4Insects
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-02-18 · [GitHub](https://github.com/HySonLab/ML4Insects) · [官网](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0319484) · 组织维护
+⭐ 15 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HySonLab/ML4Insects) · [官网](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0319484) · 组织维护
 
 **蚜虫取食行为 EPG 信号自动分割与分析的 Python 库**
 

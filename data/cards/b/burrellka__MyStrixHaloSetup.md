@@ -1,6 +1,6 @@
 # burrellka/MyStrixHaloSetup
 
-⭐ 35 · 推送 2026-07-25 · [GitHub](https://github.com/burrellka/MyStrixHaloSetup) · 个人维护
+⭐ 36 · 推送 2026-07-25 · [GitHub](https://github.com/burrellka/MyStrixHaloSetup) · 个人维护
 
 **面向非 ML 工程师的 Strix Halo 本地 LLM 搭建指南（8 步）**
 

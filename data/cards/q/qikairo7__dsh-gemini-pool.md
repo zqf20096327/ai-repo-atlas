@@ -1,6 +1,6 @@
 # qikairo7/dsh-gemini-pool
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/qikairo7/dsh-gemini-pool) · [官网](https://github.com/qikairo7/dsh-gemini-pool/releases) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/qikairo7/dsh-gemini-pool) · [官网](https://github.com/qikairo7/dsh-gemini-pool/releases) · 个人维护 · 中文 README
 
 **把 Google AI Pro 订阅接入 DSH 编程环境的多账号 Gemini 插件**
 

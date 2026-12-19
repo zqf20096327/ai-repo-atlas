@@ -1,10 +1,10 @@
 # yamadashy/repomix
 
-⭐ 30,006 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/yamadashy/repomix) · [官网](https://repomix.com) · 个人维护
+⭐ 30,014 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yamadashy/repomix) · [官网](https://repomix.com) · 个人维护
 
-**把整个代码仓库打包为单个 AI 友好文件的工具**
+**把整个代码仓库打包成单个 AI 友好文件的开发者工具**
 
-Repomix 是一个命令行工具，将整个仓库打包成一个 AI 友好的单文件（默认 XML，另支持 Markdown/JSON/纯文本），供用户粘贴到 LLM 工具中使用。提供 token 计数、Tree-sitter 代码压缩、.gitignore 感知、Secretlint 凭据检测过滤、git 日志纳入、远程仓库打包与 --stdin 文件列表输入等功能。可通过 npm/npx、Docker、repomix.com 网站、Chrome/Firefox 浏览器扩展及社区 VSCode 扩展使用。
+Repomix 以 CLI、网站、浏览器扩展和 VSCode 扩展形式提供，将仓库合并为单一输出文件，供发送给 LLM 使用。输出支持 XML/Markdown/JSON/纯文本四种格式，提供每文件与整仓的 token 计数、基于 Tree-sitter 的 --compress 代码压缩、遵循 .gitignore 等忽略规则、Secretlint 凭据检测，并可通过 --remote 打包远端仓库、--include-logs 附带 git 日志。安装方式为 npm 全局安装、npx 免安装运行或 Docker 镜像。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@ Repomix 是一个命令行工具，将整个仓库打包成一个 AI 友好的�
 
 ## 能力要点
 
-- 一键打包仓库为 XML/Markdown/JSON/纯文本单文件
-- Token 计数与 Tree-sitter 代码压缩降低上下文占用
-- 遵守 .gitignore/.repomixignore 并用 Secretlint 过滤凭据文件
-- 支持远程仓库打包与 git 日志纳入
+- 单条命令打包整个仓库，输出 XML/Markdown/JSON/纯文本格式
+- token 计数与 Tree-sitter 代码压缩降低上下文占用
+- 遵循 .gitignore/.ignore/.repomixignore，内置 Secretlint 凭据检测
+- 支持远端仓库打包、stdin 文件列表与 git 日志附带
 
 ## 适用场景
 
-- 把代码库发给 ChatGPT/Claude 做代码审查与重构建议
-- 基于整库内容生成项目文档或测试用例
-- 评估代码库质量与架构概览
+- 把代码库发给 AI 助手做代码审查与重构建议
+- 基于打包文件生成项目文档或测试用例
+- 量化仓库 token 量以规划 LLM 上下文
+- 以 JSON 输出结合 jq 做程序化处理
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 辅助编程
+ · 领域:开发者工具/LLM 工作流
 
 ## 证据(README 行号)
 
 > L39: 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file.
 > L64: - **AI-Optimized**: Formats your codebase in a way that's easy for AI to understand and process.
-> L91: That's it! Repomix will generate a `repomix-output.xml` file in your current directory, containing your entire
+> L231: Once you have generated the packed file, you can use it with Generative AI tools like ChatGPT, DeepSeek, Perplexit
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ae0182c685f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `01f205361598` · [字段定义](../../DATASET.md)*

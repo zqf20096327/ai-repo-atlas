@@ -1,10 +1,10 @@
 # facefusion/facefusion-docker
 
-⭐ 560 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/facefusion/facefusion-docker) · [官网](https://facefusion.io) · 组织维护
+⭐ 559 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/facefusion/facefusion-docker) · [官网](https://facefusion.io) · 组织维护
 
-**FaceFusion 人脸换脸/口型同步平台的 Docker 部署镜像**
+**FaceFusion 人脸操作平台的 Docker 封装：换脸与口型同步**
 
-facefusion-docker 提供 FaceFusion 平台的容器化分发：通过 docker compose 分别启动 CPU、CUDA、TensorRT、ROCm 四种配置的容器，各容器在固定端口提供 Web 界面访问。安装路径为 git clone 本仓库后按硬件选择 compose 文件运行，文档指向主项目页面。README 未展开具体人脸处理功能细节，需查阅上游文档。
+将 FaceFusion（人脸操作平台）以 Docker Compose 形式交付：克隆仓库后可选择 CPU、CUDA、TensorRT、ROCm 四种容器配置启动，Web 界面分别映射到 localhost 的 7865/7870/7875/7880 端口。README 本身仅覆盖容器构建与运行步骤，平台功能细节需查阅外部文档；适合希望以容器方式部署、避免本地配置环境的用户。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ facefusion-docker 提供 FaceFusion 平台的容器化分发：通过 docker com
 
 ## 能力要点
 
-- 提供 CPU/CUDA/TensorRT/ROCm 四种 docker compose 配置
-- 容器内置 Web 界面（localhost 各端口）
-- git clone + docker compose 即可运行
+- 提供 CPU/CUDA/TensorRT/ROCm 四种 docker compose 容器配置
+- 每个容器提供独立 Web 界面端口（7865/7870/7875/7880）
+- 通过 git clone 获取 compose 文件即可启动
 
 ## 适用场景
 
-- 用 Docker 容器方式部署 FaceFusion 人脸处理平台
-- 在 NVIDIA GPU 环境下以 CUDA/TensorRT 容器运行
-- 在 AMD ROCm 环境下运行人脸换脸与口型同步功能
+- 在容器中运行 FaceFusion 的人脸换脸与口型同步功能
+- 在无 NVIDIA GPU 的机器上用 CPU 容器运行
+- 在 AMD GPU 环境通过 ROCm 容器运行
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L1: FaceFusion Docker
 > L3: > Industry leading face manipulation platform.
-> L20: Run the `CPU` container:
-> L26: Run the `CUDA` container:
+> L23: docker compose -f docker-compose.cpu.yml up
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dcfb9a0f21c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9a0b98086216` · [字段定义](../../DATASET.md)*

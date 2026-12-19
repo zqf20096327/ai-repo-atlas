@@ -1,6 +1,6 @@
 # ivangabriele/mistralai-client-rs
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/ivangabriele/mistralai-client-rs) · 个人维护
+⭐ 49 · Rust · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/ivangabriele/mistralai-client-rs) · 个人维护
 
 **面向 Rust 开发者的 Mistral AI API 客户端库**
 

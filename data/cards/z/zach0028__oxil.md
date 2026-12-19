@@ -1,6 +1,6 @@
 # zach0028/oxil
 
-⭐ 73 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zach0028/oxil) · [官网](https://oxil.dev) · 个人维护 · 中文 README
+⭐ 86 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/zach0028/oxil) · [官网](https://oxil.dev) · 个人维护 · 中文 README
 
 **面向 Apple Silicon 的 Rust/Metal 本地 LLM/VLM 推理引擎**
 

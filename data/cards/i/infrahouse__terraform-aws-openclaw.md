@@ -1,6 +1,6 @@
 # infrahouse/terraform-aws-openclaw
 
-⭐ 20 · HCL · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/infrahouse/terraform-aws-openclaw) · [官网](https://infrahouse.github.io/terraform-aws-openclaw) · 组织维护
+⭐ 20 · HCL · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/infrahouse/terraform-aws-openclaw) · [官网](https://infrahouse.github.io/terraform-aws-openclaw) · 组织维护
 
 **在 AWS 上一键部署 OpenClaw AI agent 网关的 Terraform 模块**
 

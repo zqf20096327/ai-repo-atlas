@@ -1,10 +1,10 @@
 # qwdwqfwq/topconf-paper-figure-gallery
 
-⭐ 3,006 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) · [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · 个人维护
+⭐ 3,024 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) · [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · 个人维护 · 中文 README
 
-**顶会论文主图灵感画廊：为科研人员提供 Figure 1 排版参考**
+**为科研绘图者提供顶会论文主图参考画廊**
 
-收录 ICLR、ICML、NeurIPS、CVPR、ACL、AAAI 2023–2026 共 3,452 张 Figure 1 / Teaser 主图，按会议、年份、录取等级与视觉模式标签（conceptual/framework/pipeline 等）组织，支持全文搜索与本地离线浏览，前端无需构建。数据管线开源：会议索引→PDF 下载→Figure 1 裁剪→质量打分→dHash 去重→人工复核。附带 FigureForge 工具，以 3,452 张图为版式参考做语义检索（CLIP+BM25），经两阶段归纳后生成主图初稿，该功能需联网调用后端与模型 API。图片版权属原作者，仅作非商业署名索引。
+收录 ICLR、ICML、NeurIPS、CVPR、ACL、AAAI 六个会议 2023–2026 年 3,413 篇论文的主图（Figure 1/teaser），每篇一张，标注会议、年份、录取等级与六种视觉模式标签，支持按会议/年份/等级/模式筛选和关键词全文搜索，前端无需构建可本地离线浏览。附带 FigureForge Beta 在线工具：以画廊图为版式参考，经 CLIP+BM25 混合检索后由模型生成论文主图初稿，需联网调用模型 API。另提供主图筛选规则与复核管线（PyMuPDF）供数据复现。图片版权归原作者，限非商业教育研究用途。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 收录六大顶会 2023–2026 共 3,452 张主图，含 Best/Oral/Spotlight 等级角标
-- 按视觉模式（conceptual/framework/pipeline 等 6 类）标签组织，支持关键词全文搜索
-- 数据管线全开源：裁剪、打分、dHash 去重、25 条规则+人工复核
-- FigureForge：CLIP+BM25 混合检索参考图，两阶段归纳后生成 pptx/vsdx/svg/draw.io 可编辑初稿
+- 3,413 张六大顶会主图，标注录取等级（Best/Oral/Spotlight 角标）与六种视觉模式
+- 按会议、年份、录取等级、视觉模式筛选，标题/作者/关键词全文搜索
+- 画廊前端无需构建，支持本地离线浏览
+- FigureForge 以 CLIP+BM25 混合检索画廊图作版式参考生成主图初稿，可导出 pptx/vsdx/svg/draw.io
 
 ## 适用场景
 
-- 写论文前查找同类型主图的排版与配色参考
-- 给论文初稿生成 Figure 1 版式草案再手动编辑
-- 教学或组会中展示顶会主图的设计模式
+- 写论文画 Figure 1 前查找顶会主图的排版与构图参考
+- 按视觉模式（framework/pipeline/architecture 等）筛选同类版式学习
+- 用 FigureForge 根据论文标题摘要生成主图初稿再自行编辑
 
 ## 场景标签
 
-`精选清单` `科研工具` `语义搜索` · 领域:知识与检索
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L90: **顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2026 的 Figure 1 / Teaser：概念图、系统框架、流程图、架构图、任务全景。它是排版设计参考，不是论文排名。每张卡片链接原文，并记录会议、年份、作
-> L101: FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张顶会主图作为版式参考。在浏览器中操作，语义检索由后端服务提供；论文解析、参考图分析与图像生成等模型功能需联网调用 API。**立即试用 →
+> L90: **顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2026 年的 3,413 张论文主图，供科研绘图与排版参考。每篇论文选一张图，卡片链接原文并标注会议、年份、作者和视觉模式。
+> L101: FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,413 张顶会主图作为版式参考。在浏览器中操作，语义检索由后端服务提供；论文解析、参考图分析与图像生成等模型功能需联网调用 API。**立即试用 →
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `143b8121e788` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `79d5696a2594` · [字段定义](../../DATASET.md)*

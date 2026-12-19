@@ -1,6 +1,6 @@
 # mnardit/beetroot-releases
 
-⭐ 208 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mnardit/beetroot-releases) · [官网](https://max.nardit.com/beetroot) · 个人维护
+⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mnardit/beetroot-releases) · [官网](https://max.nardit.com/beetroot) · 个人维护
 
 **给 Windows 用户的开源剪贴板管理器：可搜索历史、标签、OCR 与可选 AI**
 

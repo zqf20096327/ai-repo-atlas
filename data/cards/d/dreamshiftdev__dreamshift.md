@@ -1,6 +1,6 @@
 # dreamshiftdev/dreamshift
 
-⭐ 209 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://taskdesk.dev/) · 组织维护
+⭐ 229 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
 
 **自托管后台 AI agent 运行平台：多端收卡，无需盯守**
 

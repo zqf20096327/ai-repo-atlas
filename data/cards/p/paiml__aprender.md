@@ -1,6 +1,6 @@
 # paiml/aprender
 
-⭐ 156 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/paiml/aprender) · [官网](https://paiml.github.io/aprender/) · 组织维护
+⭐ 156 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/paiml/aprender) · [官网](https://paiml.github.io/aprender/) · 组织维护
 
 **纯 Rust 的 ML 框架，一条命令运行/训练/量化模型**
 

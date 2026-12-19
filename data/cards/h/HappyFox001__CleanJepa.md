@@ -1,6 +1,6 @@
 # HappyFox001/CleanJepa
 
-⭐ 691 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护 · 中文 README
+⭐ 710 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护 · 中文 README
 
 **面向 ML 研究者的纯 PyTorch JEPA 与潜在世界模型库**
 

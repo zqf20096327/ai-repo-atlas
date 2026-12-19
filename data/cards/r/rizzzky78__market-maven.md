@@ -1,6 +1,6 @@
 # rizzzky78/market-maven
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/rizzzky78/market-maven) · [官网](https://maven-ai-webpage.vercel.app) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/rizzzky78/market-maven) · [官网](https://maven-ai-webpage.vercel.app) · 个人维护
 
 **AI 助手帮你研究、比较和推荐电子产品**
 

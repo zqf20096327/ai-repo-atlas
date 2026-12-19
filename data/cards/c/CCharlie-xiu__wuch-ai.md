@@ -1,6 +1,6 @@
 # CCharlie-xiu/wuch-ai
 
-⭐ 90 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/wuch-ai) · [官网](https://wuch-ai.net) · 个人维护 · 中文 README
+⭐ 85 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/wuch-ai) · [官网](https://wuch-ai.net) · 个人维护 · 中文 README
 
 **对话生成界面的画布应用：一句话在画布上流式长出 UI**
 

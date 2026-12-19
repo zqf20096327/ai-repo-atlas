@@ -1,6 +1,6 @@
 # TiagoMarinho/Soph
 
-⭐ 19 · JavaScript · 推送 2025-12-23 · [GitHub](https://github.com/TiagoMarinho/Soph) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 Discord 斜杠命令生成 AI 图像的机器人**
 

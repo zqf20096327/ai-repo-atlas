@@ -1,6 +1,6 @@
 # NVIDIA/model-distillation-finetuning-recipes
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/model-distillation-finetuning-recipes) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/model-distillation-finetuning-recipes) · 组织维护
 
 **LoRA 微调与知识蒸馏的 PyTorch 参考配方，面向 GPU 训练者**
 

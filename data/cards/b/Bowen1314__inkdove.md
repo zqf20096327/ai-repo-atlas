@@ -1,6 +1,6 @@
 # Bowen1314/inkdove
 
-⭐ 38 · JavaScript · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/Bowen1314/inkdove) · 个人维护 · 中文 README
+⭐ 40 · JavaScript · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/Bowen1314/inkdove) · 个人维护 · 中文 README
 
 **给外贸团队统一管理 WhatsApp/LINE/Telegram 客户沟通并用知识库起草回复**
 

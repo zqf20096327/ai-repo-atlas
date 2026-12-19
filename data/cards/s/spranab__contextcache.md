@@ -1,6 +1,6 @@
 # spranab/contextcache
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/spranab/contextcache) · [官网](https://github.com/spranab/contextcache) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/spranab/contextcache) · [官网](https://github.com/spranab/contextcache) · 个人维护
 
 **给 LLM 工具调用开发者的 KV 缓存中间件：缓存工具 schema 预填充**
 

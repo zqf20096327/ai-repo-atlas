@@ -1,6 +1,6 @@
 # caihao373-star/agent-halo
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/caihao373-star/agent-halo) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用一张光环壁纸实时监控多个本地 AI 编程智能体的状态**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # nishant9083/shell-ai
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nishant9083/shell-ai) · [官网](https://www.npmjs.com/package/@shell-ai/cli) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nishant9083/shell-ai) · [官网](https://www.npmjs.com/package/@shell-ai/cli) · 个人维护
 
 **终端里的本地模型编码助手：读改代码、执行命令**
 

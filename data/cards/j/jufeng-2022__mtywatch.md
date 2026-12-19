@@ -1,6 +1,6 @@
 # jufeng-2022/mtywatch
 
-⭐ 48 · 推送 2025-12-23 · [GitHub](https://github.com/jufeng-2022/mtywatch) · [官网](https://mtywatch.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **一句话配置网页内容监控与更新提醒的在线服务**
 

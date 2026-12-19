@@ -1,6 +1,6 @@
 # itseffi/ai-product-evals
 
-⭐ 62 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/itseffi/ai-product-evals) · 个人维护
+⭐ 61 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/itseffi/ai-product-evals) · 个人维护
 
 **面向 AI 产品的端到端 LLM 评测框架，Provider 无关、Agent 友好**
 

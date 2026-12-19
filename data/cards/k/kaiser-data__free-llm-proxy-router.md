@@ -1,6 +1,6 @@
 # kaiser-data/free-llm-proxy-router
 
-⭐ 45 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kaiser-data/free-llm-proxy-router) · 个人维护
+⭐ 45 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kaiser-data/free-llm-proxy-router) · 个人维护
 
 **把多个免费 LLM 额度聚合成一个 OpenAI 兼容端点的本地代理**
 

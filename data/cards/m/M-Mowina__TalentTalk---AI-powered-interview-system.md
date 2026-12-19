@@ -1,6 +1,6 @@
 # M-Mowina/TalentTalk---AI-powered-interview-system
 
-⭐ 17 · Jupyter Notebook · 推送 2026-05-14 · [GitHub](https://github.com/M-Mowina/TalentTalk---AI-powered-interview-system) · [官网](https://talenttalk---ai-powered-interview-system-mhjch3tpnrw7v8hem9z7s.streamlit.app/) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-05-14 · [GitHub](https://github.com/M-Mowina/TalentTalk---AI-powered-interview-system) · [官网](https://talenttalk---ai-powered-interview-system-mhjch3tpnrw7v8hem9z7s.streamlit.app/) · 个人维护
 
 **AI 技术面试系统：动态简历分析、语音交互、自动评估报告**
 

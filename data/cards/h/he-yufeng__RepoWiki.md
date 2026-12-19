@@ -1,6 +1,6 @@
 # he-yufeng/RepoWiki
 
-⭐ 324 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
+⭐ 324 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
 
 **为任意代码库从终端或浏览器生成 wiki 文档的 CLI 工具**
 

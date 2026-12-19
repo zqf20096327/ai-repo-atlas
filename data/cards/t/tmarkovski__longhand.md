@@ -1,6 +1,6 @@
 # tmarkovski/longhand
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/tmarkovski/longhand) · [官网](http://trylonghand.com) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tmarkovski/longhand) · [官网](http://trylonghand.com) · 个人维护
 
 **网页与移动端的神经网络手写生成 SDK**
 

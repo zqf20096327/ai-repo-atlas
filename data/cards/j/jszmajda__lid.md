@@ -1,6 +1,6 @@
 # jszmajda/lid
 
-⭐ 126 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jszmajda/lid) · [官网](https://linked-intent.dev) · 个人维护
+⭐ 126 · HTML · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jszmajda/lid) · [官网](https://linked-intent.dev) · 个人维护
 
 **面向 agentic coding 的规格驱动开发方法论与 Claude Code 插件**
 

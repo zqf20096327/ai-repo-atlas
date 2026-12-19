@@ -1,6 +1,6 @@
 # KelaoHu/dsh-lowtide
 
-⭐ 178 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
+⭐ 176 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
 
 **给 dsh 用户做离峰定时批量执行任务并生成报告的插件**
 

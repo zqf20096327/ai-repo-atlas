@@ -1,6 +1,6 @@
 # TuguiDragos/n8n-ai-call-agent
 
-⭐ 18 · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/TuguiDragos/n8n-ai-call-agent) · [官网](https://tuguidragos.gumroad.com/l/n8n-ai-call-agent) · 个人维护
+⭐ 17 · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/TuguiDragos/n8n-ai-call-agent) · [官网](https://tuguidragos.gumroad.com/l/n8n-ai-call-agent) · 个人维护
 
 **给销售团队的 n8n 无代码 AI 电话外呼工作流**
 

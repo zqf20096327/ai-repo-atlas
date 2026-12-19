@@ -1,10 +1,10 @@
 # amitshekhariitbhu/forward-deployed-engineer-roadmap
 
-⭐ 1,667 · Markdown · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,688 · Markdown · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向 AI Forward Deployed Engineer 的分步学习路线图**
+**面向工程师的 AI Forward Deployed Engineer 逐步学习路线图**
 
-由 Outcome School 创始人 Amit Shekhar 维护的学习路线图，按 FDE 项目生命周期（发现→原型→验证→加固→部署）组织为 Step 0 至 Step 13 的有序步骤，每步附免费博客（部分配视频），内容覆盖 ML 基础、LLM 原理、模型选型、提示与上下文工程、RAG、AI Agent、评测可观测性、安全与延迟成本等主题。面向零 AI 背景也可按序阅读的学习者，README 声明将持续更新新主题与博客。仓库本身不含代码，为内容清单。
+由 Outcome School 创始人 Amit Shekhar 维护的 FDE 职业路线图，按 FDE 交付生命周期（发现、原型、验证、加固、部署）组织为 Step 0 到 Step 13，每步配免费博客与配套视频。内容覆盖机器学习基础、LLM 原理、模型选型、提示与上下文工程、RAG、AI Agent 与工具集成、评测可观测、安全与系统设计。定位为入门友好、零 AI 背景可按序学习，且持续更新新主题。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 路线图顺序对应 FDE 项目生命周期（Discover→Prototype→Prove→Harden→Deploy）
-- 每个主题配有免费博客，部分主题附带视频
-- 覆盖从 ML 基础到评测、安全、延迟成本的完整主题链
-- 声明零背景可按序学习，无前置 AI 知识要求
+- 按 FDE 交付生命周期组织 13+ 个步骤的学习路径
+- 每个主题配有免费博客与对应视频
+- 覆盖 RAG、Agent、MCP、评测、安全等 FDE 主题
+- 声明持续更新并面向零 AI 背景读者
 
 ## 适用场景
 
-- 我想转岗成为面向客户的 AI 交付工程师并寻找系统学习路径
-- 按 FDE 工作流程逐主题查漏补缺阅读对应博客
-- 为客户现场工作准备 LLM/RAG/Agent/评测方面的知识储备
+- 想转型做 AI Forward Deployed Engineer 的工程师按路线自学
+- 准备 FDE 岗位面试前系统梳理知识点
+- 需要向客户解释 LLM、RAG、Agent 概念时查资料
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: > Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with
-> L63: - Inside each step, read the blogs in the given order. Every blog explains one concept in simple words with example
+> L60: This roadmap is designed so that anyone can follow it in the given order, even without any prior background in AI.
 > L66: - Every blog is free to read and is written for beginners. No jargon. No assumptions.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e3fb880758a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `40c6c280da3e` · [字段定义](../../DATASET.md)*

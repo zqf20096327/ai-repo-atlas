@@ -1,6 +1,6 @@
 # gocnn/candy
 
-⭐ 459 · Go · BSD-3-Clause · 推送 2025-12-29 · [GitHub](https://github.com/gocnn/candy) · [官网](https://gocnn.org) · 组织维护
+⭐ 460 · Go · BSD-3-Clause · 推送 2025-12-29 · [GitHub](https://github.com/gocnn/candy) · [官网](https://gocnn.org) · 组织维护
 
 **Go 语言的极简机器学习框架，提供张量与深度学习能力**
 

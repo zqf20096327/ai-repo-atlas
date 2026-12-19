@@ -1,6 +1,6 @@
 # cwmd2026/mcd-meal-butler
 
-⭐ 49 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/cwmd2026/mcd-meal-butler) · [官网](https://github.com/cwmd2026/mcd-meal-butler#readme) · 个人维护 · 中文 README
+⭐ 47 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/cwmd2026/mcd-meal-butler) · [官网](https://github.com/cwmd2026/mcd-meal-butler#readme) · 个人维护 · 中文 README
 
 **麦当劳拼单 Agent Skill：一句话点单、算最优价、AA 分账、出海报**
 

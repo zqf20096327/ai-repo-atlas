@@ -1,6 +1,6 @@
 # nextime/coderai
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/nextime/coderai) · [官网](https://aisbf.cloud/coderai/) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/nextime/coderai) · [官网](https://aisbf.cloud/coderai/) · 个人维护
 
 **多后端本地/云端 GPU 模型编排器，暴露 OpenAI 兼容 API**
 

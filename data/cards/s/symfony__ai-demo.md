@@ -1,6 +1,6 @@
 # symfony/ai-demo
 
-⭐ 48 · PHP · MIT · 推送 2026-12-13 · [GitHub](https://github.com/symfony/ai-demo) · [官网](https://symfony.com/packages/ai-demo) · 组织维护
+⭐ 48 · PHP · MIT · 推送 2026-12-19 · [GitHub](https://github.com/symfony/ai-demo) · [官网](https://symfony.com/packages/ai-demo) · 组织维护
 
 **Symfony AI 组件的演示应用：跑通聊天机器人等 11 个用例**
 

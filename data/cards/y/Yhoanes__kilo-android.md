@@ -1,6 +1,6 @@
 # Yhoanes/kilo-android
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Yhoanes/kilo-android) · [官网](https://yhoanes.github.io/kilo-android/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Yhoanes/kilo-android) · [官网](https://yhoanes.github.io/kilo-android/) · 个人维护
 
 **将 Kilo Desktop agentic IDE 完整移植到 ARM64 Android 的独立 APK**
 

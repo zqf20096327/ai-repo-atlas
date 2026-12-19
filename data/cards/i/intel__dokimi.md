@@ -1,6 +1,6 @@
 # intel/dokimi
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/intel/dokimi) · [官网](https://intel.github.io/dokimi/) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/intel/dokimi) · [官网](https://intel.github.io/dokimi/) · 组织维护
 
 **评测 agent 上下文（技能/MCP 文档/仓库指引）是否有效的 A/B 测试工具**
 

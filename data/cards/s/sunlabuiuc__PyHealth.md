@@ -1,6 +1,6 @@
 # sunlabuiuc/PyHealth
 
-⭐ 1,730 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sunlabuiuc/PyHealth) · [官网](https://pyhealth.dev) · 组织维护
+⭐ 1,730 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sunlabuiuc/PyHealth) · [官网](https://pyhealth.dev) · 组织维护
 
 **面向医疗研究者的临床深度学习工具包：从原始 EHR 到训练评估模型**
 

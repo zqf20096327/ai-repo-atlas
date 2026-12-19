@@ -1,6 +1,6 @@
 # Muvon/octohub
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Muvon/octohub) · [官网](https://octomind.run/product/octohub/) · 组织维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Muvon/octohub) · [官网](https://octomind.run/product/octohub/) · 组织维护
 
 **给团队的 LLM 代理网关：统一 OpenAI 风格 API 接入 20+ 上游**
 

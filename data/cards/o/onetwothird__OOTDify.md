@@ -1,6 +1,6 @@
 # onetwothird/OOTDify
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/onetwothird/OOTDify) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/onetwothird/OOTDify) · 个人维护
 
 **手机端 AI 穿搭助手：管理衣橱、生成搭配与虚拟试穿**
 

@@ -1,6 +1,6 @@
 # radeksixi/laya-as-judge
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/radeksixi/laya-as-judge) · [官网](https://pypi.org/project/laya-as-judge/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/radeksixi/laya-as-judge) · [官网](https://pypi.org/project/laya-as-judge/) · 个人维护
 
 **给 AI 应用与 agent 提供零输出 token 的决策/评判/治理 API**
 

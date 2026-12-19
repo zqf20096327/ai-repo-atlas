@@ -1,10 +1,10 @@
 # jjang-ai/vmlx
 
-⭐ 941 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
+⭐ 941 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
 
-**Apple Silicon 本地 LLM/VLM/图像视频推理引擎与 Studio**
+**Apple Silicon 本地 LLM/VLM/图像生成推理服务器与桌面应用**
 
-面向 Apple Silicon 的自托管推理引擎，运行 MLX 格式的 LLM、VLM、图像生成/编辑与本地视频生成模型，提供 OpenAI、Responses、Anthropic、Ollama 兼容的 HTTP API，100% 离线。支持 Metal 3/4 内核、JANG 混合精度量化、推测解码、分层 KV/磁盘前缀缓存，以及跨多台 Mac 的流水线并行分布式推理。可通过 pip/uv 安装为服务器，另提供带聊天界面的 macOS 桌面应用 MLX Studio（DMG 下载）。
+面向 Apple Silicon 的自托管推理引擎：运行 MLX 格式的 LLM、VLM、图像生成/编辑、TTS/STT 与视频生成，完全离线。提供 OpenAI、Responses、Anthropic、Ollama 兼容 HTTP API，可被现有 SDK 直接调用。关键机制包括连续批处理、前缀/分页 KV 缓存（含纯 SSD 模式）、投机解码、JANG 混合精度量化，以及跨多台 Mac 的流水线并行分布式推理。macOS 14+ 上裸 pip 受系统限制，需用 uv/pipx/venv 安装；另提供免终端的原生 macOS 桌面应用 MLX Studio。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- OpenAI/Responses/Anthropic/Ollama 四种兼容 API，无需云端 key
-- Pure-SSD 前缀缓存：回合间 KV 驻留内存为 0 B
-- 跨多台 Mac 的流水线并行分布式推理（TB5/以太网/WiFi）
-- 图像生成/编辑、Kokoro TTS 与 Whisper STT 集成
+- OpenAI/Responses/Anthropic/Ollama 兼容 API，100% 离线
+- 纯 SSD 与 RAM+SSD 前缀缓存、KV 量化、投机解码
+- 跨 Mac 分布式推理（Thunderbolt 5/以太网/WiFi/Tailscale）
+- 桌面应用 MLX Studio（DMG）与 CLI 双形态
 
 ## 适用场景
 
-- 在 Mac 上离线运行 MLX 模型并接入 OpenAI SDK 工作流
-- 单机内存放不下的大模型拆到多台 Mac 上跑
-- 本地文生图/多参考图编辑与语音转写
-- 搭建本地推理服务器管理多模型并发请求
+- 在 Mac 上离线自托管 LLM 并用现有 OpenAI/Anthropic SDK 调用
+- 单机内存装不下的大模型拆到多台 Mac 上流水线运行
+- 本地生成与编辑图像、TTS/STT 而不依赖云 API
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
+`图像生成` `语音合成` `视频生成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3:  MLX Inference Engine &amp; Studio for Apple Silicon
 > L5:  Self-hosted inference engine for LLMs, VLMs, multi-reference image generation/editing, and local video generation o
 > L6:  OpenAI, Responses, Anthropic, and Ollama compatible HTTP APIs — 100% offline, no cloud API keys required.
+> L118: vMLX runs any MLX model. Point it at a HuggingFace repo or local path and go.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `416ccb0edccb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ec2ae98b6a99` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dynalm-project/dynalm
 
-⭐ 13 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
+⭐ 15 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
 
 **本地 LLM 推理引擎：CPU/GPU 跑 GGUF 模型并提供 OpenAI 兼容 API**
 

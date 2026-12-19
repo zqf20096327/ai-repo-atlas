@@ -1,10 +1,10 @@
 # aa0101181514/tw-legal-rag
 
-⭐ 398 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/aa0101181514/tw-legal-rag) · [官网](https://dr-legal.com.tw) · 个人维护 · 中文 README
+⭐ 399 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/aa0101181514/tw-legal-rag) · [官网](https://dr-legal.com.tw) · 个人维护 · 中文 README
 
-**给 AI 助手接入台湾法律检索的 MCP 服务器与 CLI**
+**台湾法律检索 MCP 服务器与 CLI：供 AI 工具检索 2,294 万笔裁判**
 
-提供 MCP 端点与 Python CLI（twlegalrag）两种接入方式，连接 Dr.Legal 的 2,293 万笔台湾裁判书语义检索服务，另覆盖现行法规、行政函释与劳动裁决。提供裁判检索、全文调阅、审级关联（case_history）、引用白名单（allowed_citations）与 bundle 层级引用检查六个工具。本体不调用 LLM、不生成法律意见，答案由用户自行选择的 AI 生成；需登录 Dr.Legal 免费账号，REST 与 MCP 均需凭证。
+提供 hosted MCP 端点与公开源码 CLI（twlegalrag），连接 Dr.Legal 的 22,943,395 笔台湾裁判书语义检索服务，另覆盖现行法条、行政函释与劳动裁决。提供裁判检索、全文调阅、审级关联、附引用白名单的 bundle 打包六个工具；CLI 的 citation check 做 bundle 层级字串核对，检验引用字号是否在 bundle 内。工具本身不调用 LLM、不生成法律意见；免费使用，连接需登录 Dr.Legal 账号，2026-10-30 起 REST 需带凭证。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 端点可接入 Claude、ChatGPT、Gemini CLI、Codex、Cursor、Microsoft 365 Copilot
-- 语义检索 22,930,375 笔裁判书，每日增量同步司法院公开资料
-- allowed_citations 白名单与 citation check 针对引用捏造做核验
-- CLI 零 LLM 依赖，仅依赖 httpx/typer/rich
+- 22,943,395 笔裁判书语义检索＋词汇精确检索＋案号调卷
+- allowed_citations 白名单与 bundle 层级 citation check，针对引用字号捏造
+- case_history 审级关联附废弃/撤销/驳回旗标
+- MCP 端点接入 Claude/ChatGPT/Gemini CLI/Copilot 等多种 AI 工具
 
 ## 适用场景
 
-- 在 Claude 或 ChatGPT 中用自然语言检索台湾判决
-- 撰写法律文书前核验引用字号是否存在且未被废弃
-- 查询现行法条原文与行政函释效力状态
+- 用自然语言检索台湾判决并调阅全文
+- 把检索结果打包成 bundle 喂给自己的 AI 并核对其引用
+- 引用法条前核对现行条文原文与效力状态
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L13: > **免費、免 API key，連接時登入Dr.Legal 帳號** 的台灣法律 MCP 伺服器：在 Claude、ChatGPT、Gemini CLI、Microsoft 365 Copilot、Codex、Cursor 加入
 > L40: 提供六個工具：裁判檢索、裁判全文與審級關聯、附引用白名單的 bundle、現行法條查詢、行政函釋字號查詢、行政函釋語義檢索。
+> L240: **不做**：本工具**不呼叫任何 LLM、不生成法律意見、不背書**任何模型輸出。答案要由
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `39b9e9802fbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `48511f8bbd17` · [字段定义](../../DATASET.md)*

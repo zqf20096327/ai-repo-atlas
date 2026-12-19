@@ -1,6 +1,6 @@
 # QuoteMem/QuoteMem
 
-⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 组织维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 组织维护 · 中文 README
 
 **为 AI 代理提供带引用溯源的本地长期记忆 MCP 服务器**
 

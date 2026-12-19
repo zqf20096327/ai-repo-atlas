@@ -1,6 +1,6 @@
 # b-data/data-science-devcontainers
 
-⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/b-data/data-science-devcontainers) · 组织维护
+⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/b-data/data-science-devcontainers) · 组织维护
 
 **为数据科学团队提供多架构 GPU 加速的 Dev Containers 开发环境**
 

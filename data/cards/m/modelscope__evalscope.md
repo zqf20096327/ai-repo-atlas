@@ -1,6 +1,6 @@
 # modelscope/evalscope
 
-⭐ 3,829 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护
+⭐ 3,833 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护
 
 **面向开发者的 LLM/VLM/Agent 评测与压测框架**
 

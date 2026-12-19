@@ -1,6 +1,6 @@
 # lambdasec/frame
 
-⭐ 147 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lambdasec/frame) · [官网](https://lambdasec.github.io/) · 组织维护
+⭐ 147 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lambdasec/frame) · [官网](https://lambdasec.github.io/) · 组织维护
 
 **面向应用安全团队的统一 SAST 扫描工具：代码、依赖、密钥、IaC 与 AI 调用一体扫描**
 

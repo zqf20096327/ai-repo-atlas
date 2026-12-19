@@ -1,6 +1,6 @@
 # huggingface/notebooks
 
-⭐ 4,679 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/notebooks) · 组织维护
+⭐ 4,681 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/notebooks) · 组织维护
 
 **Hugging Face 官方库使用示例笔记本集合**
 

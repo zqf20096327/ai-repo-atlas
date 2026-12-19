@@ -1,6 +1,6 @@
 # ZXTLQQ/FactorGPT
 
-⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ZXTLQQ/FactorGPT) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ZXTLQQ/FactorGPT) · 个人维护 · 中文 README
 
 **面向量化研究者的 LLM 驱动因子挖掘与回测平台**
 

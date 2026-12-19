@@ -1,6 +1,6 @@
 # congduan/andagent
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/congduan/andagent) · [官网](https://congduan.github.io/andagent/) · 个人维护 · 中文 README
+⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/congduan/andagent) · [官网](https://congduan.github.io/andagent/) · 个人维护 · 中文 README
 
 **Android 端上 AI 助手：对话直接调用设备能力，自带工具目录**
 

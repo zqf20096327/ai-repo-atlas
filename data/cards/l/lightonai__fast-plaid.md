@@ -1,6 +1,6 @@
 # lightonai/fast-plaid
 
-⭐ 287 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/lightonai/fast-plaid) · [官网](https://github.com/lightonai/fast-plaid) · 组织维护
+⭐ 288 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/lightonai/fast-plaid) · [官网](https://github.com/lightonai/fast-plaid) · 组织维护
 
 **面向 ColBERT/ColPali 的多向量检索引擎（Rust/GPU）**
 

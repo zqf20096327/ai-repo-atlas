@@ -1,6 +1,6 @@
 # syou6162/go-easy-first
 
-⭐ 10 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/syou6162/go-easy-first) · 个人维护 · 中文 README
+⭐ 10 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/syou6162/go-easy-first) · 个人维护 · 中文 README
 
 **面向学习者与开发者的 Java Web 脚手架模板**
 

@@ -1,6 +1,6 @@
 # Task-force-for-AI-agents-in-Healthcare/haarf
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/Task-force-for-AI-agents-in-Healthcare/haarf) · [官网](https://www.medrxiv.org/content/10.64898/2026.04.09.26350519v1) · 组织维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/Task-force-for-AI-agents-in-Healthcare/haarf) · [官网](https://www.medrxiv.org/content/10.64898/2026.04.09.26350519v1) · 组织维护
 
 **医疗自主 AI agent 的监管合规框架与红队评测工具**
 

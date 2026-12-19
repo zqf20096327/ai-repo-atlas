@@ -1,6 +1,6 @@
 # justjavac/convert-anything
 
-⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/justjavac/convert-anything) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/justjavac/convert-anything) · 个人维护 · 中文 README
 
 **面向 AI Agent 的本地文件格式转换技能：1000+ 输入→98 种输出**
 

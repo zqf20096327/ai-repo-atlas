@@ -1,6 +1,6 @@
 # jargonsdev/jargons.dev
 
-⭐ 62 · JavaScript · GPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/jargonsdev/jargons.dev) · [官网](https://jargons.dev) · 组织维护
+⭐ 62 · JavaScript · GPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jargonsdev/jargons.dev) · [官网](https://jargons.dev) · 组织维护
 
 **开发者 literacy 教育平台：社区共建词典与 AI 术语助手**
 

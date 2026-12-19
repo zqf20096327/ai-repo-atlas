@@ -1,6 +1,6 @@
 # mahmoudfalous/eg-drugs
 
-⭐ 59 · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/mahmoudfalous/eg-drugs) · [官网](https://eg-drugs-api.mahmoudfalous.workers.dev/) · 个人维护
+⭐ 60 · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/mahmoudfalous/eg-drugs) · [官网](https://eg-drugs-api.mahmoudfalous.workers.dev/) · 个人维护
 
 **面向开发者/健康应用的 27K+ 埃及药品数据库（含 REST API）**
 

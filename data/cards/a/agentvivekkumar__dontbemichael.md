@@ -1,10 +1,10 @@
 # agentvivekkumar/dontbemichael
 
-⭐ 1,550 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
+⭐ 1,559 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**给小微企业用的本地多 Agent 办公室桌面应用，基于 Claude Code 订阅**
+**为小企业运行一支 AI 代理办公室的桌面应用**
 
-Electron 桌面应用，在本机运行一支由 Claude Code Agent 组成的虚拟办公室：Michael 作为办公室经理接收用户指令并把任务路由给各角色成员（财务、客服、销售、营销等）。每个成员有独立文件夹、邮箱权限与持久记忆，后台整理合并记忆条目；邮件支持 Gmail/IMAP 等多邮箱接入，发信分直接发送、审批发送、仅草稿三档，并有循环失败熔断与重启机制。依赖用户已有的 Claude 订阅或 Anthropic API key，macOS/Windows/Linux 提供安装包，MIT 许可，状态为 early release。
+桌面应用，在本机运行一组按部门组织的 AI 代理团队：每个成员是一个有具体职务（财务、客服、销售、市场等）的 Claude Code 代理，各带独立文件夹与记忆；管理者角色 Michael 负责分派任务、回答代理提问、只把需要决策的事项交给用户。每个代理可绑定一个邮箱，按只读/审批后发送/直接发送/仅草稿的权限收发邮件，支持定时任务、审批流、熔断与记忆整理。运行依赖用户已有的 Claude 订阅或 Anthropic API key；提供 macOS/Windows/Linux 安装包，状态为早期版本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Electron 桌面应用，在本机运行一支由 Claude Code Agent 组成的虚�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个成员是独立 Claude Code Agent，各带角色描述、工作风格与记忆
-- 多邮箱按角色分发，发信分 Can send / Send on approval / Draft only 三档权限
-- 熔断与重启机制：循环失败成员被引导、暂停、停止，卡住的自动重启
-- 按业务类型推荐 Office Pack 起始团队，雇用向导检查岗位重叠
+- 每个团队成员是带独立文件夹与记忆的 Claude Code 代理
+- 按部门组织的可视化办公室界面，实时展示各代理工作状态
+- 邮箱按代理分派，支持审批后发送、仅草稿与免审规则
+- 背景记忆整理合并，循环/卡死的代理被接管或重启
 
 ## 适用场景
 
-- 让 AI 团队分角色处理小企业的客服与销售邮箱
-- 管理员审批或放行成员自动回复邮件
-- 按小时计划自动整理支持收件箱并汇报待决策事项
+- 给小企业按业务类型生成一支客服/财务/销售代理团队
+- 让代理分头处理各业务邮箱来信并由我审批外发
+- 把重复性邮件与任务交给带定时任务的代理处理
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `952813cb44fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `293856dbf63d` · [字段定义](../../DATASET.md)*

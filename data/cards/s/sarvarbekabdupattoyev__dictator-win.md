@@ -1,6 +1,6 @@
 # sarvarbekabdupattoyev/dictator-win
 
-⭐ 1,297 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sarvarbekabdupattoyev/dictator-win) · [官网](https://diktator.uz/) · 个人维护 · 中文 README
+⭐ 1,295 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sarvarbekabdupattoyev/dictator-win) · [官网](https://diktator.uz/) · 个人维护 · 中文 README
 
 **Windows 上的开源 AI agent：控制应用文件 Chrome，经 Telegram 派任务**
 

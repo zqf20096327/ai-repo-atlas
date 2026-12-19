@@ -1,10 +1,10 @@
 # lhz56/bento
 
-⭐ 381 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
+⭐ 384 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
 
-**粘贴 GitHub 仓库生成可运行代码讲解课的 Mac 免费应用**
+**给想读懂真实代码的人：粘贴 GitHub 仓库生成可运行课程**
 
-桌面/网页应用：输入问题或粘贴 GitHub 仓库链接，AI 生成可运行、逐行配白话解释的编程课程，并在本地沙箱中运行代码；支持拆解 30 个知名开源项目的结构蓝图、PR 走读、本地 Git 变更审查与提示词检查。关键机制是驱动本机已登录的官方 AI CLI 并关闭其工具调用，只让模型输出文本；无 API key、无账号、应用无遥测。要求 macOS 13+，Windows/Linux 为早期未签名构建；桌面应用离线部分可不依赖 AI 运行。
+一款开源 Electron 桌面应用（Mac/Windows/Linux，另提供网页版），把 GitHub 仓库解析为可视化蓝图，并将用户提问转化为可在沙箱中运行的课程，逐行解释代码。支持课程生成、拆解 30 个知名项目、PR 走读、本地 Git 变更审查与 prompt 检查等功能，其中变更审查可离线使用。AI 部分调用本机已登录的官方 CLI（Claude/ChatGPT/Gemini/Copilot），无需 API key 与账号，也可指向 Ollama 等本地模型；课程代码以 WebAssembly 版 CPython 在沙箱运行，无遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 驱动本机已登录的 Claude/ChatGPT/Gemini/Copilot CLI，无需 API key 与账号
-- 生成可运行的课程并在本地 WebAssembly CPython 沙箱执行
-- 支持本地模型后端（Ollama、LM Studio、OpenAI chat 协议），数据不出本机
-- 内置 30 个已拆解项目、34 个算法谜题与 MCP 客户端接入
+- 提问生成可运行课程：代码可执行、图示动态、逐行通俗解释
+- 30 个知名项目已拆解为蓝图，文件路径对照真实仓库校验
+- 复用本机已登录的 Claude/ChatGPT/Gemini/Copilot CLI，无需 API key
+- Explain my changes 支持 Git 变更审查，部分功能可完全离线使用
 
 ## 适用场景
 
-- 粘贴任意 GitHub 仓库学习其内部架构与关键机制
-- 让 AI 讲解并演示某个算法或工程问题
-- 审查自己 agent 修改的本地 Git 变更
-- 准备技术面试：做规模化谜题与实时排序竞赛
+- 学习 React、Redis 等知名开源项目的内部工作原理
+- 审查 AI 编程助手提交的本地代码改动
+- 准备技术面试的算法与工程谜题练习
+- 在无法安装应用的设备上通过网页版拆解仓库
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L3:  Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint.
 > L5:  A free, open-source app that teaches how real software is built, using the Claude, ChatGPT, Gemini or Copilot plan 
-> L39:  A question typed into Bento becomes a lesson that writes itself, runs its code, and explains every line in plain E
 > L51:  How it works: you ask, the AI already signed in on your Mac writes a lesson, Bento runs it in a sandbox. All on yo
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7638d4d59b49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `180dceb61345` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Beledarian/mcp-local-memory
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Beledarian/mcp-local-memory) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Beledarian/mcp-local-memory) · 个人维护
 
 **给 AI agent 提供本地持久记忆的 MCP 服务器**
 

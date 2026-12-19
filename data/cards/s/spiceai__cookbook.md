@@ -1,6 +1,6 @@
 # spiceai/cookbook
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/spiceai/cookbook) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/spiceai/cookbook) · 组织维护
 
 **Spice.ai OSS 的示例食谱集：数据与 AI 应用上手教程**
 

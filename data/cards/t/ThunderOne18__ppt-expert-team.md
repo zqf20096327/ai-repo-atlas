@@ -1,6 +1,6 @@
 # ThunderOne18/ppt-expert-team
 
-⭐ 11 · CSS · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/ThunderOne18/ppt-expert-team) · 个人维护 · 中文 README
+⭐ 10 · CSS · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/ThunderOne18/ppt-expert-team) · 个人维护 · 中文 README
 
 **面向内容创作者的八步流程 PPT 生成 Claude/Codex 技能**
 

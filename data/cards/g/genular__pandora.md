@@ -1,6 +1,6 @@
 # genular/pandora
 
-⭐ 141 · Vue · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/genular/pandora) · [官网](https://atomic-lab.org) · 组织维护
+⭐ 141 · Vue · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/genular/pandora) · [官网](https://atomic-lab.org) · 组织维护
 
 **面向生物医学研究者的预测建模与组学数据分析平台**
 

@@ -1,10 +1,10 @@
 # Neywa-Labs/mlx-audio
 
-⭐ 8,459 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
+⭐ 8,469 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
 
-**给 Apple Silicon 用户提供本地语音生成识别的 MLX 库**
+**面向 Apple Silicon 用户的本地语音 TTS/STT/STS 推理库**
 
-基于 Apple MLX 框架的语音库，在 Apple Silicon 上本地运行 TTS、STT、STS，并支持音乐生成与视频转音频。提供 CLI、Python API、带 3D 可视化的 Web 界面、OpenAI 兼容 REST API 及 iOS/macOS 的 Swift 包，支持 3-8 位量化、语速调节与声音克隆。要求 macOS 与 Apple Silicon（M 系列芯片）、Python 3.11+，MIT 许可，由 Neywa Labs 维护。
+基于 Apple MLX 框架的语音处理库，在 Apple Silicon 上本地运行文本转语音、语音转文本、语音转语音、音乐生成与视频转音频。提供 CLI、Python API、带 3D 可视化的 Web 界面、OpenAI 兼容 REST API 及 iOS/macOS Swift 包。支持 30+ TTS 模型与 30+ STT 模型、语音克隆、语速调节与 3-8 位量化；硬件限定 macOS 与 M 系列芯片。MIT 许可，Python 3.11+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持 TTS、STT、STS、音乐生成与视频转音频五类任务
-- 收录数十种模型架构，含 VAD 与说话人分离
-- 提供 OpenAI 兼容 REST API 与 Swift 包
-- 支持 3/4/6/8 位量化与流式输出
+- TTS、STT、STS、音乐生成、视频转音频统一引擎，本地运行于 Apple Silicon
+- 支持语音克隆、语速控制与 3/4/6/8-bit 量化
+- 提供 OpenAI 兼容 REST API 与交互式 Web 界面
+- 收录 30+ TTS、30+ STT 模型及 VAD/说话人分离模型
 
 ## 适用场景
 
-- 在 Mac 上本地生成多语言语音与克隆音色
-- 本地转录音频并生成带时间戳/说话人标签的文本
-- 把语音能力集成到 iOS/macOS 应用
+- 在 Mac 上离线生成语音或克隆音色
+- 本地转录多语言音频为文字
+- 通过 OpenAI 兼容 API 在本地搭建语音服务
+- 集成 Swift 包为 iOS/macOS 应用加入语音功能
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5:  Run audio models on Apple Silicon. Text-to-speech, speech-to-text, speech-to-speech, music generation, and video-to
 > L26: - Fast inference optimized for Apple Silicon (M series chips)
-> L32: - OpenAI-compatible REST API
+> L27: - Multiple model architectures for TTS, STT, STS, music generation, and video-to-audio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `c2a88c5ec2d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d878c1a2517d` · [字段定义](../../DATASET.md)*

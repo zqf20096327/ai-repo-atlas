@@ -1,6 +1,6 @@
 # chenlongapps/opencode-token-usage
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chenlongapps/opencode-token-usage) · [官网](https://www.npmjs.com/package/@chenlongapps/opencode-token-usage) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chenlongapps/opencode-token-usage) · [官网](https://www.npmjs.com/package/@chenlongapps/opencode-token-usage) · 个人维护 · 中文 README
 
 **OpenCode 2 终端插件：监控会话树 token 用量与成本**
 

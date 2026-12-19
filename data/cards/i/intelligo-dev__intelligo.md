@@ -1,6 +1,6 @@
 # intelligo-dev/intelligo
 
-⭐ 435 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intelligo-dev/intelligo) · [官网](https://intelligo.dev) · 组织维护
+⭐ 436 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intelligo-dev/intelligo) · [官网](https://intelligo.dev) · 组织维护
 
 **垂直 AI SaaS 应用框架：提供 auth/租户/计费/积分/执行边界等外围设施**
 

@@ -1,6 +1,6 @@
 # yantrikos/yantrikdb
 
-⭐ 86 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yantrikos/yantrikdb) · [官网](https://yantrikdb.com) · 个人维护
+⭐ 86 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/yantrikos/yantrikdb) · [官网](https://yantrikdb.com) · 个人维护
 
 **为 AI agent 管理持久记忆的嵌入式 Rust 引擎**
 

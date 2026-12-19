@@ -1,6 +1,6 @@
 # genieincodebottle/aiml-companion
 
-⭐ 79 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/genieincodebottle/aiml-companion) · [官网](https://aimlcompanion.ai) · 个人维护
+⭐ 79 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/genieincodebottle/aiml-companion) · [官网](https://aimlcompanion.ai) · 个人维护
 
 **AI/ML 交互式学习平台与配套项目集，边看边学**
 

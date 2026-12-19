@@ -1,6 +1,6 @@
 # Northernaut-AI/crew
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Northernaut-AI/crew) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Northernaut-AI/crew) · 组织维护
 
 **给代码仓库运行 planner/worker/reviewer agent 团队并需人工审批**
 

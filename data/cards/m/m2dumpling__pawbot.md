@@ -1,6 +1,6 @@
 # m2dumpling/pawbot
 
-⭐ 37 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/m2dumpling/pawbot) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/m2dumpling/pawbot) · 个人维护 · 中文 README
 
 **自托管 AI agent 运行时：WebUI/终端/聊天多入口+录制回放评测**
 

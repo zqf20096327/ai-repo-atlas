@@ -1,6 +1,6 @@
 # irinabuht12-oss/n8n-google-meta-ads
 
-⭐ 15 · 推送 2026-09-09 · [GitHub](https://github.com/irinabuht12-oss/n8n-google-meta-ads) · [官网](https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp) · 组织维护
+⭐ 16 · 推送 2026-09-09 · [GitHub](https://github.com/irinabuht12-oss/n8n-google-meta-ads) · [官网](https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp) · 组织维护
 
 **在 n8n 中通过 Ryze MCP 让 AI agent 读取并操作 Google/Meta 广告账户**
 

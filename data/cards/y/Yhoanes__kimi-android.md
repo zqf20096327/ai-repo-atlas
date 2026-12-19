@@ -1,6 +1,6 @@
 # Yhoanes/kimi-android
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Yhoanes/kimi-android) · [官网](https://yhoanes.github.io/kimi-android/) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Yhoanes/kimi-android) · [官网](https://yhoanes.github.io/kimi-android/) · 个人维护
 
 **在 Android ARM64 上本地运行 Kimi Code 自主编程代理工作台**
 

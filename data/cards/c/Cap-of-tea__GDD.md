@@ -1,6 +1,6 @@
 # Cap-of-tea/GDD
 
-⭐ 12 · C# · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Cap-of-tea/GDD) · 个人维护
+⭐ 13 · C# · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Cap-of-tea/GDD) · 个人维护
 
 **给开发者的 AI 浏览器农场：39 个 MCP 工具驱动多 Chromium 实例**
 

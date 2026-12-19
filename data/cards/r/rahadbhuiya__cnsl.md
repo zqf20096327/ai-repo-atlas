@@ -1,6 +1,6 @@
 # rahadbhuiya/cnsl
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/rahadbhuiya/cnsl) · [官网](https://pypi.org/project/cnsl) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/rahadbhuiya/cnsl) · [官网](https://pypi.org/project/cnsl) · 个人维护
 
 **面向 Linux 的自托管 SIEM：跨日志关联检测攻击并自动封禁**
 

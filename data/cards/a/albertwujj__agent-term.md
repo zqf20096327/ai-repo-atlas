@@ -1,6 +1,6 @@
 # albertwujj/agent-term
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
 
 **把 AI CLI 会话变成可视化工作区的 Electron 终端**
 

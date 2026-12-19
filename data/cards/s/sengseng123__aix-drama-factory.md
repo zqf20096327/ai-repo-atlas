@@ -1,6 +1,6 @@
 # sengseng123/aix-drama-factory
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-09-15 · [GitHub](https://github.com/sengseng123/aix-drama-factory) · 个人维护 · 中文 README
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-09-15 · [GitHub](https://github.com/sengseng123/aix-drama-factory) · 个人维护 · 中文 README
 
 **本地 AI 短剧生产 Web 工作台，串联剧本到成片全流程**
 

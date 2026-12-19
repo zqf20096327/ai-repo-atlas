@@ -1,6 +1,6 @@
 # lshadyxxx/ModelForge
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lshadyxxx/ModelForge) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lshadyxxx/ModelForge) · 个人维护 · 中文 README
 
 **面向训练/推理交付流程的模型工程工作台**
 

@@ -1,6 +1,6 @@
 # open-webui/open-terminal
 
-⭐ 3,771 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/open-webui/open-terminal) · [官网](https://openterminal.sh/) · 组织维护
+⭐ 3,779 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/open-webui/open-terminal) · [官网](https://openterminal.sh/) · 组织维护
 
 **给 AI agent 提供远程命令/文件/浏览器执行环境的自托管 REST API**
 

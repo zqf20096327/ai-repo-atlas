@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Agentic-Engineering
 
-⭐ 59 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Agentic-Engineering) · [官网](https://github.com/Hazrat-Ali9/Agentic-Engineering) · 个人维护
+⭐ 60 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Agentic-Engineering) · [官网](https://github.com/Hazrat-Ali9/Agentic-Engineering) · 个人维护
 
 **讲解 Agentic AI 工程学科的知识型指南仓库**
 

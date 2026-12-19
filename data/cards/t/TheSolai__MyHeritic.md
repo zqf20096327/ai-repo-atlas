@@ -1,6 +1,6 @@
 # TheSolai/MyHeritic
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/TheSolai/MyHeritic) · [官网](https://amrree.gumroad.com/l/myheritic) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/TheSolai/MyHeritic) · [官网](https://amrree.gumroad.com/l/myheritic) · 个人维护
 
 **Apple Silicon 本地 LLM 消融解锁与 26 工具自主 Agent 工作台**
 

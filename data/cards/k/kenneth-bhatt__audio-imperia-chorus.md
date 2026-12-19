@@ -1,6 +1,6 @@
 # kenneth-bhatt/audio-imperia-chorus
 
-⭐ 234 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/kenneth-bhatt/audio-imperia-chorus) · [官网](https://kenneth-bhatt.github.io/audio-imperia-chorus/) · 个人维护
+⭐ 365 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/kenneth-bhatt/audio-imperia-chorus) · [官网](https://kenneth-bhatt.github.io/audio-imperia-chorus/) · 个人维护
 
 **面向作曲家与声音设计师的人声合唱采样库（Windows 插件）**
 

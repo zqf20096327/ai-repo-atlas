@@ -1,6 +1,6 @@
 # navado/ESP32MCPServer
 
-⭐ 69 · C++ · MIT · 推送 2026-11-14 · [GitHub](https://github.com/navado/ESP32MCPServer) · 个人维护
+⭐ 69 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/navado/ESP32MCPServer) · 个人维护
 
 **让 AI 助手经 MCP 读取 ESP32 传感器与总线数据的固件服务**
 

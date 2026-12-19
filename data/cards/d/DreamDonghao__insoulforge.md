@@ -1,6 +1,6 @@
 # DreamDonghao/insoulforge
 
-⭐ 58 · C++ · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/DreamDonghao/insoulforge) · 个人维护 · 中文 README
+⭐ 58 · C++ · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/DreamDonghao/insoulforge) · 个人维护 · 中文 README
 
 **给 QQ 群聊部署基于 Agent 架构的智能回复机器人后端**
 

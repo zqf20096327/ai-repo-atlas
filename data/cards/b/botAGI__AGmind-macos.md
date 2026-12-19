@@ -1,6 +1,6 @@
 # botAGI/AGmind-macos
 
-⭐ 17 · Shell · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/botAGI/AGmind-macos) · [官网](https://agmind.dev/macos) · 个人维护
+⭐ 17 · Shell · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/botAGI/AGmind-macos) · [官网](https://agmind.dev/macos/) · 个人维护
 
 **macOS 一键安装本地 AI/RAG 全栈的安装器**
 

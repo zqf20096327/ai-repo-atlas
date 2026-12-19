@@ -1,6 +1,6 @@
 # GroundhogKing/TraceRAG
 
-⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GroundhogKing/TraceRAG) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/GroundhogKing/TraceRAG) · 个人维护 · 中文 README
 
 **可追踪检索过程的 RAG 问答工作平台**
 

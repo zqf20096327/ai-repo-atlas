@@ -1,6 +1,6 @@
 # mikilezen/arsidesk
 
-⭐ 18 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mikilezen/arsidesk) · [官网](https://mikilezen.github.io/arsidesk-web/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mikilezen/arsidesk) · [官网](https://mikilezen.github.io/arsidesk-web/) · 个人维护
 
 **自然语言驱动的 Windows 桌面自动化 AI agent，人人可用**
 

@@ -1,6 +1,6 @@
 # 1broseidon/hotline
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/1broseidon/hotline) · [官网](https://hotline.dev) · 个人维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/1broseidon/hotline) · [官网](https://hotline.dev) · 个人维护
 
 **自托管的 AI agent 团队房间：桌面与手机管理多个命名队友**
 

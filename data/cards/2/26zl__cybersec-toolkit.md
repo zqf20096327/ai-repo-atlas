@@ -1,6 +1,6 @@
 # 26zl/cybersec-toolkit
 
-⭐ 126 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/26zl/cybersec-toolkit) · 个人维护
+⭐ 128 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/26zl/cybersec-toolkit) · 个人维护
 
 **一条命令装 670+ 安全工具，MCP 沙箱供 AI 客户端调用**
 

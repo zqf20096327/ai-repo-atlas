@@ -1,6 +1,6 @@
 # antgroup/ai-vision
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/antgroup/ai-vision) · [官网](https://antgroup.github.io/ai-vision/) · 组织维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/antgroup/ai-vision) · [官网](https://antgroup.github.io/ai-vision/) · 组织维护 · 中文 README
 
 **自托管 AI agent 观测与诊断平台：追踪会话、模型用量与记忆**
 

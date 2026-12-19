@@ -1,6 +1,6 @@
 # DaxingVFX/UE-VFX-Skill
 
-⭐ 60 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DaxingVFX/UE-VFX-Skill) · 组织维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DaxingVFX/UE-VFX-Skill) · 组织维护 · 中文 README
 
 **面向技术美术的 UE5 Niagara 特效 AI 辅助制作技能包**
 

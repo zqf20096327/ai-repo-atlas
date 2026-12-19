@@ -1,6 +1,6 @@
 # Sumit-tech01/DevSphere-Community
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/Sumit-tech01/DevSphere-Community) · [官网](https://github.com/Sumit-tech01/DevSphere-Community/discussions) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 GitHub Discussions 学习协作社区**
 
@@ -11,7 +11,7 @@ DevSphere 是构建在 GitHub Discussions 上的免费开发者社区，提供�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

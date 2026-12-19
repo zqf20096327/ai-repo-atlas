@@ -1,6 +1,6 @@
 # therealacaii/codeberth
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/therealacaii/codeberth) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/therealacaii/codeberth) · 个人维护
 
 **面向 Mac (Apple Silicon) 用户的多聊天窗口 AI 编码桌面客户端**
 

@@ -1,6 +1,6 @@
 # lsdefine/GenericAgent
 
-⭐ 14,582 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsdefine/GenericAgent) · [官网](https://github.com/lsdefine/GenericAgent) · 个人维护 · 中文 README
+⭐ 14,588 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lsdefine/GenericAgent) · [官网](https://github.com/lsdefine/GenericAgent) · 个人维护 · 中文 README
 
 **自进化自主 agent 框架：LLM 接管电脑操作并沉淀技能**
 

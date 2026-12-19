@@ -1,6 +1,6 @@
 # calypso-so/elephant-mcp
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calypso-so/elephant-mcp) · [官网](https://www.calypso.so/elephant) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/calypso-so/elephant-mcp) · [官网](https://www.calypso.so/elephant) · 组织维护
 
 **让 AI 客户端问答你的 PDF 与文档并给出页码出处的 MCP 服务器**
 

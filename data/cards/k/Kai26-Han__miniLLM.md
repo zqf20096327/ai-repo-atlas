@@ -1,6 +1,6 @@
 # Kai26-Han/miniLLM
 
-⭐ 57 · Python · 推送 2026-09-23 · [GitHub](https://github.com/Kai26-Han/miniLLM) · [官网](https://www.modelscope.cn/studios/kayson2026/miniLLM) · 个人维护 · 中文 README
+⭐ 55 · Python · 推送 2026-09-23 · [GitHub](https://github.com/Kai26-Han/miniLLM) · [官网](https://www.modelscope.cn/studios/kayson2026/miniLLM) · 个人维护 · 中文 README
 
 **单卡从零训练 200M 参数语言模型的教学实验项目**
 

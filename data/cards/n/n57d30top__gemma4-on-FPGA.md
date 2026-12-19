@@ -1,6 +1,6 @@
 # n57d30top/gemma4-on-FPGA
 
-⭐ 52 · Verilog · NOASSERTION · 推送 2026-04-05 · [GitHub](https://github.com/n57d30top/gemma4-on-FPGA) · 个人维护
+⭐ 53 · Verilog · NOASSERTION · 推送 2026-04-05 · [GitHub](https://github.com/n57d30top/gemma4-on-FPGA) · 个人维护
 
 **在 Xilinx KV260 FPGA 上运行 Gemma 蒸馏模型推理的部署包**
 

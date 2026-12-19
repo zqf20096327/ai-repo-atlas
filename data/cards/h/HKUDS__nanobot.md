@@ -1,16 +1,16 @@
 # HKUDS/nanobot
 
-⭐ 50,856 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
+⭐ 50,874 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
 
-**自托管的轻量个人 AI agent 工作台（WebUI/TUI/聊天渠道）**
+**自托管个人 AI agent 工作区：浏览器/终端/聊天应用接入模型**
 
-nanobot 提供一个自托管的 AI agent 工作区，以单个 Python 网关加 WebUI 组成，支持浏览器、终端 TUI、单次 CLI 及接入 Telegram、Discord、Slack、飞书、微信等 15+ 聊天应用。多会话并行、中途排队、跨会话 @ 引用上下文，附带记忆、定时任务与 MCP 工具预设。需 Python 3.11+ 并配置云端、OAuth 订阅或本地模型服务；支持 SSH 远程访问、Docker Compose/systemd/LaunchAgent 自托管部署。
+以单个轻量 Python 网关与自研 WebUI 构成的自托管工作区，支持在浏览器、终端 TUI、CLI 单发命令以及 15+ 聊天应用（Telegram、Discord、Slack、飞书、微信、WhatsApp、Email 等）中使用模型完成任务。WebUI 支持四窗格并行会话、流中排队与跨会话 @ 引用；提供记忆、定时任务与触发器、图像生成、MCP 工具预设、Python SDK 与远程 SSH 访问。安装要求 Python 3.11+ 及云服务商、OAuth 订阅或本地模型服务器之一。MIT 许可，由 HKUDS 团队维护。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -27,20 +27,20 @@ nanobot 提供一个自托管的 AI agent 工作区，以单个 Python 网关加
 
 ## 能力要点
 
-- 单 Python 网关（约 149 MiB）承载 WebUI 与 TUI，支持 8 路并行会话
-- 接入 15+ 聊天应用（Telegram、Discord、Slack、飞书、微信等）
-- 提供记忆、定时任务/触发器、MCP 预设与图像生成能力
-- 支持 SSH 远程访问与 Docker Compose、systemd、LaunchAgent 部署
+- WebUI 四窗格并行会话、流中排队与跨会话 @mentions
+- WebUI/TUI/CLI 单发命令共享同一网关与历史
+- 接入 15+ 聊天应用通道（Telegram/Discord/Slack/飞书/微信等）
+- 支持记忆、定时任务与触发器、图像生成与 MCP 工具预设
 
 ## 适用场景
 
-- 在聊天软件里接入一个自托管的个人 AI 助手
-- 在浏览器工作台中并行管理多个 agent 会话
-- 在远程服务器上部署并通过 SSH/WebUI 访问
+- 在浏览器或终端里并行运行多个 AI 会话处理任务
+- 把 agent 接入 Telegram/Discord/飞书等聊天应用
+- 通过 SSH 在远程服务器上自托管网关并本地访问
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` `聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3642fd707ab6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `af720e018143` · [字段定义](../../DATASET.md)*

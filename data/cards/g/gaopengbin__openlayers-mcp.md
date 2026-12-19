@@ -1,6 +1,6 @@
 # gaopengbin/openlayers-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gaopengbin/openlayers-mcp) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gaopengbin/openlayers-mcp) · 个人维护 · 中文 README
 
 **通过 MCP 让 AI Agent 用自然语言控制 OpenLayers 地图**
 

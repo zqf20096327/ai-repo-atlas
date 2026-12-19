@@ -1,6 +1,6 @@
 # yeahhe365/Gemini-Nexus
 
-⭐ 1,138 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yeahhe365/Gemini-Nexus) · 个人维护 · 中文 README
+⭐ 1,137 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yeahhe365/Gemini-Nexus) · 个人维护 · 中文 README
 
 **Chrome 侧栏 AI 助手扩展：网页问答、截图处理与浏览器控制**
 

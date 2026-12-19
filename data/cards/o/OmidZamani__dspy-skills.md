@@ -1,6 +1,6 @@
 # OmidZamani/dspy-skills
 
-⭐ 128 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/OmidZamani/dspy-skills) · 个人维护
+⭐ 129 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/OmidZamani/dspy-skills) · 个人维护
 
 **面向 Claude Code 的 DSPy 开发技能插件（22 个技能）**
 

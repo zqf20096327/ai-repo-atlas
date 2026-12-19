@@ -1,6 +1,6 @@
 # DJC-GO-SOLO/Latent-SFT
 
-⭐ 62 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/DJC-GO-SOLO/Latent-SFT) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/DJC-GO-SOLO/Latent-SFT) · 组织维护
 
 **教 LLM 在词表空间潜链中推理的两阶段训练框架**
 

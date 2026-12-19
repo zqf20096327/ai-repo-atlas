@@ -1,6 +1,6 @@
 # Ssbullock/kicad-pilot
 
-⭐ 81 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
 
 **KiCad 9/10 的 55 工具 MCP 服务器与内置 AI 聊天插件，辅助 PCB/原理图编辑**
 

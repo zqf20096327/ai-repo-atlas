@@ -1,6 +1,6 @@
 # gbessoni/seobuild-onpage
 
-⭐ 269 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gbessoni/seobuild-onpage) · 个人维护
+⭐ 271 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gbessoni/seobuild-onpage) · 个人维护
 
 **给 SEO 从业者的 Claude Code 技能：生成兼顾搜索排名与 LLM 引用的页面草稿**
 

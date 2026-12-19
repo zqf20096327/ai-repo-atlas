@@ -1,6 +1,6 @@
 # mlx-node/mlx-node
 
-⭐ 177 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
+⭐ 177 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
 
 **在 Node.js 中运行 MLX 本地模型的推理引擎与工具库**
 

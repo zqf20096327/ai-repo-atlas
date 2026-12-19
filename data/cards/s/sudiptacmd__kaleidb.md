@@ -1,6 +1,6 @@
 # sudiptacmd/kaleidb
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sudiptacmd/kaleidb) · [官网](https://sudiptacmd.github.io/kaleidb/) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sudiptacmd/kaleidb) · [官网](https://sudiptacmd.github.io/kaleidb/) · 个人维护
 
 **给开发者的桌面数据库查看器，内置 MCP 供 AI agent 访问**
 

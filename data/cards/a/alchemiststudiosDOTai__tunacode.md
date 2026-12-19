@@ -1,6 +1,6 @@
 # alchemiststudiosDOTai/tunacode
 
-⭐ 124 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/alchemiststudiosDOTai/tunacode) · [官网](https://tunacode.xyz) · 组织维护
+⭐ 125 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/alchemiststudiosDOTai/tunacode) · [官网](https://tunacode.xyz) · 组织维护
 
 **终端 AI 编程 agent，多 LLM 支持与文件/命令工具**
 

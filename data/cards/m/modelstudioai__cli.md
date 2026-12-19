@@ -1,6 +1,6 @@
 # modelstudioai/cli
 
-⭐ 389 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/modelstudioai/cli) · [官网](https://bailian.console.aliyun.com/cli) · 组织维护 · 中文 README
+⭐ 391 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/modelstudioai/cli) · [官网](https://bailian.console.aliyun.com/cli) · 组织维护 · 中文 README
 
 **阿里云百炼官方 CLI：把模型与工作流暴露为 Agent 工具调用**
 

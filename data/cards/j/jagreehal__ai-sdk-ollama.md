@@ -1,6 +1,6 @@
 # jagreehal/ai-sdk-ollama
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jagreehal/ai-sdk-ollama) · [官网](https://www.npmjs.com/package/ai-sdk-ollama) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jagreehal/ai-sdk-ollama) · [官网](https://www.npmjs.com/package/ai-sdk-ollama) · 个人维护
 
 **让 Vercel AI SDK 接入 Ollama 的 provider 库**
 

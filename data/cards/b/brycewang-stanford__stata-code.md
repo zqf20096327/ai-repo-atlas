@@ -1,6 +1,6 @@
 # brycewang-stanford/stata-code
 
-⭐ 68 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brycewang-stanford/stata-code) · [官网](https://pypi.org/project/stata-code/) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brycewang-stanford/stata-code) · [官网](https://pypi.org/project/stata-code/) · 组织维护
 
 **面向实证经济学研究者的 Stata 智能体桥接工具**
 

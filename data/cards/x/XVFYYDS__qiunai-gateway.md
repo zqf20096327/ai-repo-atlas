@@ -1,6 +1,6 @@
 # XVFYYDS/qiunai-gateway
 
-⭐ 5 · Java · 推送 2026-12-03 · [GitHub](https://github.com/XVFYYDS/qiunai-gateway) · [官网](https://wg.dtpk.top) · 个人维护 · 中文 README
+⭐ 5 · Java · 推送 2026-12-19 · [GitHub](https://github.com/XVFYYDS/qiunai-gateway) · [官网](https://wg.dtpk.top) · 个人维护 · 中文 README
 
 **Android 本地 AI API 聚合网关：统一接口、密钥隔离与请求脱敏**
 

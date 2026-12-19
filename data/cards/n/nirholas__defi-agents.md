@@ -1,6 +1,6 @@
 # nirholas/defi-agents
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/nirholas/defi-agents) · [官网](https://sperax.click/docs/) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/nirholas/defi-agents) · [官网](https://sperax.click/docs/) · 个人维护 · 中文 README
 
 **面向 DeFi/加密场景的 44 条多语言 AI agent 提示词 JSON API**
 

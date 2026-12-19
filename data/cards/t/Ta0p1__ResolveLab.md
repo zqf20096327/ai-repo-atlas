@@ -1,6 +1,6 @@
 # Ta0p1/ResolveLab
 
-⭐ 104 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
 
 **故障注入的 agent 评测与后训练环境：从服务端状态给 LLM agent 评分**
 

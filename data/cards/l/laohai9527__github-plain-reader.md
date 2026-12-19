@@ -1,6 +1,6 @@
 # laohai9527/github-plain-reader
 
-⭐ 4 · JavaScript · 推送 2026-11-03 · [GitHub](https://github.com/laohai9527/github-plain-reader) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 GitHub 仓库翻译成中文大白话解读的 Chrome 扩展**
 

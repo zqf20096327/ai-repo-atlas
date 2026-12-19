@@ -1,6 +1,6 @@
 # axisvela/praxo-core-r
 
-⭐ 4 · R · MIT · 推送 2026-12-18 · [GitHub](https://github.com/axisvela/praxo-core-r) · [官网](https://axisvela.github.io/praxo-core/languages/r/) · 组织维护
+⭐ 4 · R · MIT · 推送 2026-12-19 · [GitHub](https://github.com/axisvela/praxo-core-r) · [官网](https://axisvela.github.io/praxo-core/languages/r/) · 组织维护
 
 **R 语言的嵌入式 AI agent 框架，含工具与策略**
 

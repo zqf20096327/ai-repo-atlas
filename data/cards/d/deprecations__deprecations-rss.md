@@ -1,6 +1,6 @@
 # deprecations/deprecations-rss
 
-⭐ 21 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/deprecations/deprecations-rss) · [官网](http://deprecations.info/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/deprecations/deprecations-rss) · [官网](http://deprecations.info/) · 组织维护
 
 **AI 厂商模型弃用公告的 RSS/JSON 聚合订阅源**
 

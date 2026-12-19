@@ -1,6 +1,6 @@
 # SchBenedikt/face
 
-⭐ 32 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
 
 **本地人脸检测与人脸搜索工具：在自己的照片集中查找人物**
 

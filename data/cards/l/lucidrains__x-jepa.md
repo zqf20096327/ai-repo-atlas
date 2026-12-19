@@ -1,6 +1,6 @@
 # lucidrains/x-jepa
 
-⭐ 148 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lucidrains/x-jepa) · 个人维护
+⭐ 149 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lucidrains/x-jepa) · 个人维护
 
 **JEPA 世界模型方向的实验代码仓库（wip）**
 

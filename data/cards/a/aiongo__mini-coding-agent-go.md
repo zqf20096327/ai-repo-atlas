@@ -1,6 +1,6 @@
 # aiongo/mini-coding-agent-go
 
-⭐ 82 · Go · MIT · 推送 2026-08-25 · [GitHub](https://github.com/aiongo/mini-coding-agent-go) · 个人维护 · 中文 README
+⭐ 79 · Go · MIT · 推送 2026-08-25 · [GitHub](https://github.com/aiongo/mini-coding-agent-go) · 个人维护 · 中文 README
 
 **Go 编写的极简本地编程 agent，Ollama 后端，无 LLM 框架**
 

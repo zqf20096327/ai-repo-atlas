@@ -1,6 +1,6 @@
 # PierreMarieCurie/rf-detr-onnx
 
-⭐ 105 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/PierreMarieCurie/rf-detr-onnx) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/PierreMarieCurie/rf-detr-onnx) · 个人维护
 
 **RF-DETR 目标检测模型的 ONNX 转换与推理工具集**
 

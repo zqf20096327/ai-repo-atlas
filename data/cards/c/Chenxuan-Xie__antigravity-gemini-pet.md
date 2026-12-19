@@ -1,6 +1,6 @@
 # Chenxuan-Xie/antigravity-gemini-pet
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Chenxuan-Xie/antigravity-gemini-pet) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Chenxuan-Xie/antigravity-gemini-pet) · 个人维护 · 中文 README
 
 **给 Google Antigravity 用户的 Gemini 娘桌面宠物伴侣**
 

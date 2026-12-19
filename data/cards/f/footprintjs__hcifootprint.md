@@ -1,6 +1,6 @@
 # footprintjs/hcifootprint
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/footprintjs/hcifootprint) · [官网](https://footprintjs.github.io/hcifootprint/) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/footprintjs/hcifootprint) · [官网](https://footprintjs.github.io/hcifootprint/) · 组织维护
 
 **为 Web 应用声明 agent 可操作的动作与旅程图谱的 TypeScript 库**
 

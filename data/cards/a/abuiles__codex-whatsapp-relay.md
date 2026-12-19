@@ -1,6 +1,6 @@
 # abuiles/codex-whatsapp-relay
 
-⭐ 54 · JavaScript · 推送 2026-03-31 · [GitHub](https://github.com/abuiles/codex-whatsapp-relay) · 个人维护
+⭐ 55 · JavaScript · 推送 2026-03-31 · [GitHub](https://github.com/abuiles/codex-whatsapp-relay) · 个人维护
 
 **把 Codex 接入 WhatsApp 的插件：手机扫码聊天控制 Codex**
 

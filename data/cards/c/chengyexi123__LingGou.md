@@ -1,6 +1,6 @@
 # chengyexi123/LingGou
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chengyexi123/LingGou) · 个人维护 · 中文 README
+⭐ 4 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chengyexi123/LingGou) · 个人维护 · 中文 README
 
 **手机端产品规划工具：把想法整理成可交给编程 Agent 的开发包**
 

@@ -1,6 +1,6 @@
 # minhdevtry/agy-byom
 
-⭐ 190 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://www.npmjs.com/package/agy-byom) · 个人维护
+⭐ 210 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://www.npmjs.com/package/agy-byom) · 个人维护
 
 **把自有 API key/订阅接入 Google Antigravity 模型选择器的本地网关**
 

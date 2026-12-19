@@ -1,10 +1,10 @@
 # harvard-edge/cs249r_book
 
-⭐ 30,566 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护 · 中文 README
+⭐ 30,562 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护
 
-**哈佛 CS249r 机器学习系统开源教材系列（四卷）配套教学工具**
+**哈佛 CS249r 机器学习系统开源教材系列（四卷）及配套教学工具**
 
-哈佛 CS249r 课程衍生的开源机器学习系统教材系列，分四卷覆盖单机执行、集群扩展、Agentic 系统与物理 AI，第一卷由 MIT Press 出版，第二卷预览、三四卷为开放草稿。仓库围绕教材提供配套工具：TinyTorch（20 个模块从零构建 ML 框架）、MLSys·im 模拟器、硬件套件、学习单、StaffML 题库（9000+ 题）、讲义幻灯片与教师中心。面向学生、自学者与授课教师，材料经从业者评审与多所高校课堂使用。
+一套开源教材，内容覆盖机器学习系统如何构建及其原理：单机执行（Vol I，MIT Press 出版）、分布式集群扩展（Vol II 预览）、Agentic 系统（Vol III 开发中）、物理 AI（Vol IV 开发中）。仓库同时提供配套教学组件：TinyTorch（20 个模块从零构建 ML 框架）、MLSys·im 模拟器、硬件套件（Arduino/树莓派等）、学习清单、题库 StaffML、讲义幻灯片与教师大纲。以网页在线阅读为主，含 MIT Press 引用信息与多语言翻译链接。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -26,18 +26,16 @@
 
 ## 能力要点
 
-- 四卷本教材覆盖从单机、集群到智能体与物理 AI 的系统问题
-- TinyTorch 以 20 个渐进模块让学生从零构建 ML 框架
-- MLSys·im 模拟器与硬件套件（Arduino/Seeed/Raspberry Pi）支持实测约束
-- StaffML 提供 9000+ 系统设计题与练习
-- 提供多语言翻译版本与章节学习单
+- 四卷教材覆盖单机、分布式、Agentic、物理 AI 四个层次
+- TinyTorch 提供 20 个渐进模块从张量到 transformer 自建 ML 框架
+- MLSys·im 模拟器对内存、计算、网络、能耗建模
+- StaffML 提供 9,000+ 系统设计练习题
 
 ## 适用场景
 
-- 系统学习机器学习系统的原理与工程实践
-- 教师开设 ML 系统、TinyML 或 Edge AI 课程
-- 自学者从零构建 ML 框架以理解底层机制
-- 准备系统设计方向的技术面试
+- 作为学生或自学者系统学习机器学习系统课程
+- 教师使用配套大纲、幻灯片和硬件套件授课
+- 为嵌入式或边缘设备上的 ML 部署学习软硬件协同设计
 
 ## 场景标签
 
@@ -46,8 +44,7 @@
 ## 证据(README 行号)
 
 > L10:  An open textbook series on how machine learning systems are built and why they are built that way, with companion 
-> L159: > ⚠️ *Volumes III and IV are open drafts. Chapters are added, reorganized, and rewritten as my understanding grows
-> L163: Around the textbook sit the companion tools that let students build, measure, and practice what they read. The pie
+> L174:  Four volumes that build the mental models, from one machine to fleets, agents, and physical systems.
 
 ## 星数曲线
 
@@ -63,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7a8a69cdc251` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bc3e84696f2c` · [字段定义](../../DATASET.md)*

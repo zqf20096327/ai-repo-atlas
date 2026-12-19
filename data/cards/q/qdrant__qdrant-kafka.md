@@ -1,6 +1,6 @@
 # qdrant/qdrant-kafka
 
-⭐ 13 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/qdrant/qdrant-kafka) · 组织维护
+⭐ 13 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/qdrant/qdrant-kafka) · 组织维护
 
 **Kafka Connect 的 Qdrant Sink 连接器：把向量数据流式写入 Qdrant**
 

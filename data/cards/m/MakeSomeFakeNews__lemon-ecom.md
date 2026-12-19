@@ -1,6 +1,6 @@
 # MakeSomeFakeNews/lemon-ecom
 
-⭐ 39 · Java · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/MakeSomeFakeNews/lemon-ecom) · [官网](https://makesomefakenews.github.io/lemon-ecom-website/) · 组织维护 · 中文 README
+⭐ 43 · Java · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/MakeSomeFakeNews/lemon-ecom) · [官网](https://makesomefakenews.github.io/lemon-ecom-website/) · 组织维护 · 中文 README
 
 **给跨境卖家的开源可私有化部署 ERP，统一管理多平台店铺**
 

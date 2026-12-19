@@ -1,6 +1,6 @@
 # stigmer/stigmer
 
-⭐ 142 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/stigmer/stigmer) · [官网](https://stigmer.ai) · 组织维护
+⭐ 147 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/stigmer/stigmer) · [官网](https://stigmer.ai) · 组织维护
 
 **给产品内嵌 AI Agent 的开源后端：多租户托管与沙箱执行**
 

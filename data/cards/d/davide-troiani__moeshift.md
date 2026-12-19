@@ -1,6 +1,6 @@
 # davide-troiani/moeshift
 
-⭐ 193 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/davide-troiani/moeshift) · 个人维护
+⭐ 200 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/davide-troiani/moeshift) · 个人维护
 
 **Mac 用户：让超过内存的 MoE LLM 在 Apple Silicon 上运行**
 

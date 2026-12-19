@@ -1,10 +1,10 @@
 # shootthesound/Fizgig
 
-⭐ 899 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
+⭐ 902 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
 
-**消费级 GPU 上的 LoRA/微调训练工作台，覆盖图像视频音乐模型**
+**面向消费级 GPU 的 LoRA 训练与微调工作台**
 
-面向消费级 GPU（低至 8 GB 显存）的 LoRA 与全量微调训练工具，支持 Klein 9B、Krea 2、MiniMax H3、Qwen Image 2.1、Ideogram 4.6、Z-Image、SDXL、Anima、ACE-Step 等图像、视频与音乐模型。功能覆盖训练、微调、LoRA/LoKR 修复与提取、自动配文、掩码训练、epoch 样图对比（LoRA Royale）、块交换与 int8 转换以适配低显存；可通过本地安装或 RunPod 一键部署租用 GPU 运行，提供 Windows/Linux 安装器与视频教程。
+Fizgig 是一个针对多款图像、视频与音乐生成模型的 LoRA/LoKR 训练、微调、修复与预览工作台，支持 Klein 9B、Krea 2、MiniMax H3、Qwen Image 2.1、Ideogram 4.6、Z-Image、SDXL、Anima、ACE-Step 等模型，宣称在低至 8 GB 显存的消费级 GPU 上微调基础模型，并提供损坏 LoRA 修复、按 epoch 目测挑选样本、遮罩训练、AI 自动打标、LoRA Royale 渲染对比、RunPod 云端部署等功能，提供 Windows/Linux 安装包与视频教程。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 支持图像、视频、音乐多模态模型的 LoRA、LoKR 与全量微调
-- 消费级 GPU 训练，低至 8 GB 显存，支持块交换与 int8 加载
-- LoRA 修复/隔离、自动重配文、epoch 样图渲染与 Likeness 评分（AdaFace ViT）
-- 提供 RunPod 一键部署，无需本地安装即可租用 GPU 训练
+- 支持多款图像/视频/音乐模型的 LoRA、LoKR 与全量微调训练
+- 低至 8 GB 显存的消费级 GPU 训练，含 block swap 与 int8 转换
+- 损坏 LoRA 修复（LoRA Isolation）与按 epoch 预览挑选
+- RunPod 一键云端部署与数据集从 Hugging Face/Drive 直接下载
 
 ## 适用场景
 
-- 在本地消费级显卡上用自己的照片/视频/音频训练 LoRA
-- 修复或隔离效果不佳的现成 LoRA 而不重新训练
-- 对比不同 epoch 的样图挑选最佳训练节点
-- 在 RunPod 租用 B300/RTX 5090 等显卡做全量微调
+- 用自己的照片/视频/声音为图像或视频模型训练 LoRA
+- 修复或隔离已有 LoRA 而不重新训练
+- 在租用的云端 GPU 上完成从打标到训练的完整流程
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5544c3e69460` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `de46b3263924` · [字段定义](../../DATASET.md)*

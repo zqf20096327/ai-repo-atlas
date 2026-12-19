@@ -1,6 +1,6 @@
 # Yhoanes/hermes-android
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/hermes-android) · [官网](https://yhoanes.github.io/hermes-android/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/hermes-android) · [官网](https://yhoanes.github.io/hermes-android/) · 个人维护
 
 **把 Nous Hermes 自治 AI Agent 以原生 ARM64 APK 跑在 Android 手机上**
 

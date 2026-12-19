@@ -1,6 +1,6 @@
 # bimproxy/bimproxy-mcp
 
-⭐ 98 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bimproxy/bimproxy-mcp) · [官网](https://bimproxy.com) · 组织维护 · 中文 README
+⭐ 98 · C# · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/bimproxy/bimproxy-mcp) · [官网](https://bimproxy.com) · 组织维护 · 中文 README
 
 **MCP 服务器加 Revit 插件：让 AI 助手安全读取和编辑 BIM 模型**
 

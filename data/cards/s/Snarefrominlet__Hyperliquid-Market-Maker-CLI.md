@@ -1,6 +1,6 @@
 # Snarefrominlet/Hyperliquid-Market-Maker-CLI
 
-⭐ 101 · 推送 2026-12-18 · [GitHub](https://github.com/Snarefrominlet/Hyperliquid-Market-Maker-CLI) · 个人维护
+⭐ 102 · 推送 2026-12-18 · [GitHub](https://github.com/Snarefrominlet/Hyperliquid-Market-Maker-CLI) · 个人维护
 
 **面向 Hyperliquid 永续合约的限价做市与网格交易 CLI 工具**
 

@@ -1,6 +1,6 @@
 # NevilPatel01/RVC-WebUI-MacOS
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-01-31 · [GitHub](https://github.com/NevilPatel01/RVC-WebUI-MacOS) · 个人维护 · 中文 README
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-01-31 · [GitHub](https://github.com/NevilPatel01/RVC-WebUI-MacOS) · 个人维护 · 中文 README
 
 **面向 Apple Silicon Mac 的语音变换（RVC）训练与推理 WebUI**
 

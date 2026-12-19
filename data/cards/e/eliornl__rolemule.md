@@ -1,6 +1,6 @@
 # eliornl/rolemule
 
-⭐ 39 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/eliornl/rolemule) · [官网](https://eliornl.github.io/rolemule/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eliornl/rolemule) · [官网](https://eliornl.github.io/rolemule/) · 个人维护
 
 **自托管求职 AI 工具：粘贴职位即可产出分析与求职信**
 

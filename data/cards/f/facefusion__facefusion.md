@@ -1,6 +1,6 @@
 # facefusion/facefusion
 
-⭐ 31,166 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/facefusion/facefusion) · [官网](https://facefusion.io) · 组织维护
+⭐ 31,183 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/facefusion/facefusion) · [官网](https://facefusion.io) · 组织维护
 
 **面向开发者的人脸换脸与唇形同步操作平台**
 

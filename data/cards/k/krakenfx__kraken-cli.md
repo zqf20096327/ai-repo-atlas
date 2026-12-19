@@ -1,6 +1,6 @@
 # krakenfx/kraken-cli
 
-⭐ 1,077 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/krakenfx/kraken-cli) · [官网](https://kraken.com/kraken-cli) · 组织维护
+⭐ 1,091 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/krakenfx/kraken-cli) · [官网](https://kraken.com/kraken-cli) · 组织维护
 
 **在终端或 AI agent 中交易 Kraken 加密资产、股票代币与期货的 CLI**
 

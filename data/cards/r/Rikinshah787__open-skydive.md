@@ -1,6 +1,6 @@
 # Rikinshah787/open-skydive
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
+⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
 
 **macOS 上的实时语音+屏幕 computer-use agent，手机亦可操控**
 

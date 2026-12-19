@@ -1,6 +1,6 @@
 # sys-dissect/gemini-notebook-sandbox-architecture
 
-⭐ 9 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/sys-dissect/gemini-notebook-sandbox-architecture) · 组织维护
+⭐ 9 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sys-dissect/gemini-notebook-sandbox-architecture) · 组织维护
 
 **对 NotebookLM 执行沙箱的实证系统架构拆解研究报告**
 

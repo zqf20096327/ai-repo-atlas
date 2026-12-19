@@ -1,10 +1,10 @@
 # buxuku/SmartSub
 
-⭐ 6,366 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/buxuku/SmartSub) · [官网](https://smartsub.linxiaodong.com/) · 个人维护 · 中文 README
+⭐ 6,367 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/buxuku/SmartSub) · [官网](https://smartsub.linxiaodong.com/) · 个人维护 · 中文 README
 
-**给视频创作者的一站式离线字幕生成、翻译、配音与烧录桌面工具**
+**给视频创作者提供本地离线的字幕生成、翻译、配音与烧录桌面工具**
 
-基于 Electron 的跨平台桌面应用，覆盖「视频下载→转写→翻译→校对→TTS 配音→烧录合成」流水线。转写内置 whisper.cpp、faster-whisper、FunASR、Qwen3-ASR、FireRedASR、Parakeet 等本地引擎，完全离线；另内置 AI 创作助手（快捷键呼出、上下文感知、截图诊断、工具调用），并提供 111 个 MCP 工具与 smartsub CLI 供外部 Agent 与脚本调度。翻译接 20 个服务，配音支持本地 Kokoro/VITS 与 ZipVoice 零样本克隆。本地流水线无需 API Key；GPU 加速包在应用内按需下载。
+开源桌面应用，把语音转文字、字幕翻译、校对、TTS 配音与声音克隆、字幕烧录合成整合为流水线，各环节可独立或批量执行。转写默认由内置 whisper.cpp 完成，另支持 faster-whisper、FunASR、Qwen3-ASR、FireRedASR、NVIDIA Parakeet 等 8 类引擎；本地处理文件不出本机，云端翻译/听写/配音为可选增强。内置 AI 创作助手支持上下文感知与截图诊断，提供 111 个 MCP 工具与 smartsub CLI，供外部 AI 智能体或脚本调度。跨 Windows/macOS/Linux，提供安装包与 Homebrew 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 8 类转写引擎逐任务切换，本地模型离线处理、文件不出本机
-- 111 个 MCP 工具与 CLI 命令，可由 Cursor、Claude Code 等外部 Agent 全自动调度
-- 本地 TTS 与 ZipVoice 零样本声音克隆，免费路线无需 API Key
-- NVIDIA CUDA / AMD·Intel Vulkan / Apple Core ML·Metal 加速，应用内下载加速包
+- 8 类转写引擎逐任务切换，本地引擎完全离线
+- 本地 TTS 配音与 ZipVoice 零样本声音克隆
+- 111 个 MCP 工具与 CLI 命令，可被 Cursor、Claude Code 等调度
+- GPU 加速包应用内下载，失败自动回退 CPU
 
 ## 适用场景
 
 - 给无字幕的外语视频批量生成并翻译双语字幕
-- 把播客、网课、会议录音批量转写成 SRT 存档
-- 给自己的视频用克隆音色配外语配音并烧录导出
-- 用脚本或 AI Agent 批量自动化音视频字幕流水线
+- 整理播客、网课、会议录音为 SRT 字幕
+- 用自己的声音给视频批量配音
+- 通过脚本或外部 AI Agent 全自动跑音视频流水线
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L56: 妙幕（SmartSub）是一款开源的音视频字幕与配音工具，把「语音转文字 → 字幕翻译 → 校对润色 → TTS 配音 → 烧录合成」整条流水线装进一个桌面应用，还内置在线视频下载，粘贴 B 站 / YouTube 等平台链接即可
-> L63: **整条流水线可以完全免费跑通**：本地模型转写、内置免费翻译源、本地 TTS 配音（含声音克隆）、本地 ffmpeg 烧录——不需要 API Key，本地环节也没有用量限制。同时可按需接入 20 个翻译服务、9 家云端听写、6 
-> L111: - 8 类转写引擎逐任务切换：内置 `whisper.cpp`、`faster-whisper`、`FunASR`、`Qwen3-ASR`、`FireRedASR`、`NVIDIA Parakeet`、本地 `Whisper C
+> L42: 妙幕（SmartSub）是一款开源的音视频字幕与配音工具，把「语音转文字 → 字幕翻译 → 校对润色 → TTS 配音 → 烧录合成」整条流水线装进一个桌面应用，还内置在线视频下载，粘贴 B 站 / YouTube 等平台链接即可
+> L46: - **内置 AI 创作助手（智能副驾）**：随时按快捷键呼出，具备全工作台上下文感知、多模态视觉截图诊断、实时字幕润色与自主工具调用（Agentic Tool-Calling）能力，用自然语言即可驱动复杂操作；
+> L97: - 8 类转写引擎逐任务切换：内置 `whisper.cpp`、`faster-whisper`、`FunASR`、`Qwen3-ASR`、`FireRedASR`、`NVIDIA Parakeet`、本地 `Whisper CL
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8a4767263953` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb18fba3c1e1` · [字段定义](../../DATASET.md)*

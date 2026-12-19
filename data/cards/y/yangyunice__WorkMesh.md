@@ -1,6 +1,6 @@
 # yangyunice/WorkMesh
 
-⭐ 92 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/yangyunice/WorkMesh) · 个人维护 · 中文 README
+⭐ 90 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/yangyunice/WorkMesh) · 个人维护 · 中文 README
 
 **开源 AI 时代就业平台原型：连接个人、企业、治理与 AI 助手**
 

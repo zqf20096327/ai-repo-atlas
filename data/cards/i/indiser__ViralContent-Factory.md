@@ -1,6 +1,6 @@
 # indiser/ViralContent-Factory
 
-⭐ 26 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/indiser/ViralContent-Factory) · [官网](https://indiser.github.io/ViralContent-Factory/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/indiser/ViralContent-Factory) · [官网](https://indiser.github.io/ViralContent-Factory/) · 个人维护
 
 **把 Reddit 故事自动转成 TikTok/Shorts 短视频的流水线**
 

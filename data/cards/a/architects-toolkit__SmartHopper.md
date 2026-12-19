@@ -1,6 +1,6 @@
 # architects-toolkit/SmartHopper
 
-⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
+⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
 
 **Grasshopper3D 的 AI 组件与画布助手插件，支持 8 家模型提供商**
 

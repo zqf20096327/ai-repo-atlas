@@ -1,6 +1,6 @@
 # joe960913/Jixu
 
-⭐ 90 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/joe960913/Jixu) · [官网](https://jixu.dev) · 个人维护 · 中文 README
+⭐ 88 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/joe960913/Jixu) · [官网](https://jixu.dev) · 个人维护 · 中文 README
 
 **TypeScript 单 Agent 可恢复运行框架：持久化 Thread 与原生 TUI**
 

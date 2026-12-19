@@ -1,6 +1,6 @@
 # opennote-org/opennote
 
-⭐ 27 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/opennote-org/opennote) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/opennote-org/opennote) · 个人维护
 
 **本地优先的 AI 笔记应用：语义搜索与 MCP 接入 AI 客户端**
 

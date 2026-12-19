@@ -1,10 +1,10 @@
 # LearningCircuit/local-deep-research
 
-⭐ 9,827 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
+⭐ 9,833 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
 
-**本地运行的深度研究助手：多 LLM 多搜索引擎聚合出带引用的报告**
+**本地运行的 AI 深度研究助手，带加密知识库**
 
-AI 研究助手：接收复杂问题后自动检索网页、学术论文（arXiv、PubMed、Semantic Scholar）与用户私有文档，综合生成带引用的研究报告。支持本地与云端 LLM，提供 LangGraph 自主 agent 研究策略与快速 pipeline 模式；可把检索到的来源下载进加密资料库，索引后与实时网络联合提问。数据经 SQLCipher AES-256 按用户隔离加密，内置 egress 范围控制。提供 Docker Compose 与 pip 安装，pip 路径需自行配置 Ollama 与 SearXNG。
+以本地部署为主的深度研究助手：用户提出复杂问题后，系统自动调用多个 LLM 与搜索引擎（arXiv、PubMed、SearXNG 等）完成检索、多源综合并生成带引用的研究报告；支持 LangGraph Agent 自主策略。每次研究会话可将来源下载进 AES-256 加密的个人库，做索引、嵌入与跨库检索。提供 Docker、Docker Compose 与 pip 三种安装方式，含 egress 范围控制（Adaptive/Public/Private/Strict/Unprotected）与 SSRF 防护，Web UI 运行于 localhost:5000。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@ AI 研究助手：接收复杂问题后自动检索网页、学术论文（arXiv
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多策略研究模式：快速 pipeline 与 LangGraph 自主 agent 策略
-- 本地与云端 LLM 皆可接入，检索 arXiv/PubMed 等学术源与私有文档
-- 每用户独立 SQLCipher AES-256 加密数据库，密码不存储
-- egress 范围控制（Adaptive/Public/Private/Strict/Unprotected）限制流量去向
+- 多 LLM + 10+ 搜索引擎（arXiv/PubMed/SearXNG 等）聚合研究与引用报告
+- LangGraph Agent 策略：LLM 自主决定搜索哪些引擎与何时综合
+- 每用户独立的 SQLCipher AES-256 加密数据库，API key 同库加密存储
+- egress 范围控制（Private only 强制本地推理）与 SSRF/重定向防护
 
 ## 适用场景
 
-- 在本地硬件上做隐私优先的深度文献与网络调研
-- 把历次研究来源沉淀为可检索的加密个人知识库
-- 接入自建 Ollama/OpenAI 兼容端点执行聚合问答
+- 隐私优先地在本地硬件上做深度文献与网络研究
+- 把研究找到的论文/网页沉淀为可检索的个人知识库
+- 自托管部署并向团队成员提供隔离的多用户研究服务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ AI 研究助手：接收复杂问题后自动检索网页、学术论文（arXiv
 ## 证据(README 行号)
 
 > L24: **AI-powered research assistant for deep, agentic research**
-> L26: *Performs deep, agentic research using multiple LLMs and search engines with proper citations*
-> L36: AI research assistant you control. Run locally for privacy, use any LLM and build your own searchable knowledge bas
+> L84: You ask a complex question. Local Deep Research (LDR):
+> L91: **LangGraph Agent Strategy** — An autonomous agentic research mode where the LLM decides what to search, which spec
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `7ac5b96bb5e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e32ad3b73947` · [字段定义](../../DATASET.md)*

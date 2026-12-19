@@ -1,6 +1,6 @@
 # rsynnot/magic-lists-for-navidrome
 
-⭐ 246 · Python · 推送 2026-11-23 · [GitHub](https://github.com/rsynnot/magic-lists-for-navidrome) · 个人维护
+⭐ 245 · Python · 推送 2026-11-23 · [GitHub](https://github.com/rsynnot/magic-lists-for-navidrome) · 个人维护
 
 **为自托管 Navidrome 音乐库生成 AI 策展播放列表的工具**
 

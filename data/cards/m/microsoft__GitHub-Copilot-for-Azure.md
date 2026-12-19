@@ -1,6 +1,6 @@
 # microsoft/GitHub-Copilot-for-Azure
 
-⭐ 281 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/GitHub-Copilot-for-Azure) · 组织维护
+⭐ 282 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/GitHub-Copilot-for-Azure) · 组织维护
 
 **为 IDE 与 AI 编码客户端接入 Azure 技能的插件集**
 

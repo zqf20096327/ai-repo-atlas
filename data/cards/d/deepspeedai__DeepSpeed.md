@@ -1,6 +1,6 @@
 # deepspeedai/DeepSpeed
 
-⭐ 43,458 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/deepspeedai/DeepSpeed) · [官网](https://www.deepspeed.ai/) · 组织维护 · 中文 README
+⭐ 43,455 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/deepspeedai/DeepSpeed) · [官网](https://www.deepspeed.ai/) · 组织维护 · 中文 README
 
 **面向大模型开发者的分布式训练与推理优化库**
 

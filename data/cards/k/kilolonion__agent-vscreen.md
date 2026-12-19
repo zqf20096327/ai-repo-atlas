@@ -1,6 +1,6 @@
 # kilolonion/agent-vscreen
 
-⭐ 292 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
+⭐ 293 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
 **安卓后台虚拟屏，供各端 AI agent 操作手机应用**
 

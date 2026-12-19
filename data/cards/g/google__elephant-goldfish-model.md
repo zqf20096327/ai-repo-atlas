@@ -1,45 +1,45 @@
 # google/elephant-goldfish-model
 
-⭐ 27,578 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
+⭐ 27,637 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
 
-**AI 编码助手的插件：用“大象/金鱼”角色分工设计与评审软件方案**
+**为 AI 编码代理提供设计起草与新鲜视角评审的插件**
 
-EGM 是面向 AI 编码助手的开源插件，围绕软件设计文档工作流：Elephant 角色持有项目上下文并起草规格，Goldfish 评审角色在不携带先前对话的新子代理上下文中审查草稿及引用源码，用于暴露未声明假设与盲点。提供 brainstorm、draft、review、drift report、bootstrap、lite 等技能，评审分阶段写出报告文件并等待用户决定。要求会话能创建新子代理，否则停止评审；不能替代代码评审或测试。支持 Antigravity、Claude Code、Codex 等宿主安装。
+EGM 是一个面向 AI 编码助手的开源插件，围绕软件规格设计流程组织工作流："Elephant" 角色持有项目上下文并起草规格文档，"Goldfish" 评审者在不携带此前对话的全新子代理上下文中检查草稿与引用的源码，用于暴露未言明的假设与盲点；用户负责权衡决策并批准规格。提供 brainstorm/draft/review/review-loop/drift-report/bootstrap/lite 等技能命令，评审分阶段输出报告文件。要求宿主能创建全新子代理，否则评审会中止；不替代代码评审或测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Goldfish 评审在无先前对话的新子代理上下文中进行
-- 分阶段评审并输出报告文件，由用户决定是否继续
-- drift report 将文档与当前源码比对生成差异报告
-- 覆盖 Antigravity CLI、Claude Code、Codex CLI 的安装命令
+- 无先验对话的 "Goldfish" 新鲜评审者检查设计草稿与引用源码
+- 评审分五阶段进行，各阶段输出报告文件并等待用户决策
+- drift-report 逐份比对签入文档与当前源码并生成带日期的差异报告
+- 支持 Antigravity、Claude Code、Codex、ChatGPT 等多种宿主安装
 
 ## 适用场景
 
-- 让无上下文的评审代理审查我的设计文档与 PR 计划
-- 在实现前通过头脑风暴到草稿到评审的流程确定规格
-- 定期检查已入库设计文档与代码的漂移
+- 在实现前让无上下文的评审代理检查我的设计文档中的假设缺口
+- 用 /egm-brainstorm 和 /egm-draft 从想法逐步产出并批准规格
+- 定期比对设计文档与代码库，找出文档漂移
 
 ## 场景标签
 
-`多智能体` `提示工程` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Develop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants.
 > L13: **Elephant** holds your project context and drafts the specification. **Goldfish** reviewers examine the draft and 
-> L32: Choose your coding agent. Install the complete plugin so its skills can read the reviewer prompts and document stan
+> L133: Goldfish reviews require fresh subagent contexts. If your agent cannot create them, EGM stops the review. A review
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `117d77c9e640` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a494e6515a01` · [字段定义](../../DATASET.md)*

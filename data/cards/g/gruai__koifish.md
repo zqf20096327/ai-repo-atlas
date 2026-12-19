@@ -1,6 +1,6 @@
 # gruai/koifish
 
-⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/gruai/koifish) · 个人维护 · 中文 README
+⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gruai/koifish) · 个人维护 · 中文 README
 
 **单卡 4090 上微调与推理大模型的 C++ 轻量框架**
 

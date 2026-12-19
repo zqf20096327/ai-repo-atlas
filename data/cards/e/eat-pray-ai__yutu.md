@@ -1,16 +1,16 @@
 # eat-pray-ai/yutu
 
-⭐ 754 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/eat-pray-ai/yutu) · [官网](https://yutu.ifor.dev) · 个人维护 · 中文 README
+⭐ 755 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/eat-pray-ai/yutu) · [官网](https://yutu.ifor.dev) · 个人维护
 
-**面向 YouTube 创作者的 CLI/MCP/AI Agent 自动化工具**
+**给开发者用 AI 自动化 YouTube 工作流的 CLI/MCP/Agent 工具**
 
-yutu 以 Go 编写，封装 YouTube Data/Analytics API，通过终端 CLI、MCP server 与内置 Agent（Miffy）三种形态自动执行上传、评论、播放列表、频道管理等操作，并提供可安装的技能扩展 AI Agent 的 YouTube 领域知识。使用需自备 Google Cloud OAuth 凭证；默认构建含 Gemini 支持，OpenAI/Anthropic/Web UI 需通过构建标签开启。提供 npm、Homebrew、winget、Docker、go install 及脚本等多种安装途径。
+yutu 是一个 Go 编写的工具，同时以三种形态提供：终端 CLI、MCP 服务器和内置 Agent（Miffy）。它调用 YouTube Data API v3（可选 Analytics/Reporting API）来自动化视频上传、评论/播放列表/频道品牌管理等工作流，并内置 YouTube 增长与 SEO 知识；还可通过 npx 安装 skill，为外部 AI Agent 提供 YouTube 领域知识与操作能力。需要 Google Cloud 项目与 OAuth 凭据。默认构建含 Gemini 支持，OpenAI/Anthropic/WebUI 需通过构建标签开启。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ yutu 以 Go 编写，封装 YouTube Data/Analytics API，通过终端 CLI、MCP 
 
 ## 能力要点
 
-- CLI、MCP server、AI Agent 三种形态操作 YouTube 内容
-- MCP setup 命令一键为 claude、codex 等多个 AI Agent 配置
-- 提供 youtube-automation 技能扩展 AI Agent 领域知识
-- 支持 Gemini/OpenAI/Anthropic 多 provider 与自定义 baseUrl
+- CLI、MCP server、AI Agent 三种形态共享同一套 YouTube 操作
+- mcp setup 一条命令接入 claude/opencode 等多个 AI Agent
+- 提供 youtube-automation skill 扩展外部 Agent 的 YouTube 领域知识
+- 提供 cryptographically signed attestation 供验证安装完整性
 
 ## 适用场景
 
-- 从命令行批量管理视频上传、评论和播放列表
+- 从命令行批量上传和管理 YouTube 视频与播放列表
 - 把 YouTube 操作作为 MCP 工具接入自己的 AI Agent
-- 让 Agent 按内置 SEO 策略优化频道内容运营
+- 让内置 Agent 代为执行频道内容管理与 SEO 优化
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ yutu 以 Go 编写，封装 YouTube Data/Analytics API，通过终端 CLI、MCP 
 ## 证据(README 行号)
 
 > L22: `yutu` is a CLI, MCP server, and AI Agent to automate YouTube workflows — from uploading and optimizing videos to m
-> L148: `yutu` provides an Agent mode (Miffy) to automate YouTube workflows. The Agent can retrieve, create, update, and d
-> L178: Before using `yutu` as an MCP server, make sure `yutu` is installed(see Installation section), and you have a vali
+> L159: `yutu` provides an Agent mode (Miffy) to automate YouTube workflows. The Agent can retrieve, create, update, and d
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b98ce84f8bfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5fc5bfef32b7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Ray-zuo/DeepDive
 
-⭐ 27 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ray-zuo/DeepDive) · [官网](https://www.apidetect.top/deepdive/) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ray-zuo/DeepDive) · [官网](https://www.apidetect.top/deepdive/) · 个人维护 · 中文 README
 
 **Windows 原生 AI 桌面 Agent：语音常驻+UIA 感知+MCP**
 

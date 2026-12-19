@@ -1,6 +1,6 @@
 # e-m-b-a/emba
 
-⭐ 3,808 · Shell · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/e-m-b-a/emba) · [官网](https://www.securefirmware.de) · 组织维护
+⭐ 3,809 · Shell · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/e-m-b-a/emba) · [官网](https://www.securefirmware.de) · 组织维护
 
 **给渗透测试与产品安全团队的嵌入式固件分析与 SBOM 工具**
 

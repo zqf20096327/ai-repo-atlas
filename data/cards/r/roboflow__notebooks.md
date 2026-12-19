@@ -1,6 +1,6 @@
 # roboflow/notebooks
 
-⭐ 9,783 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/roboflow/notebooks) · [官网](https://roboflow.com/models) · 组织维护
+⭐ 9,784 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/roboflow/notebooks) · [官网](https://roboflow.com/models) · 组织维护
 
 **计算机视觉模型教程笔记本合集（88+ 本）**
 

@@ -1,6 +1,6 @@
 # dagoSte/squadra
 
-⭐ 1,053 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dagoSte/squadra) · 个人维护
+⭐ 1,054 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dagoSte/squadra) · 个人维护
 
 **协调多窗口编码 agent（Claude Code/Codex/Cursor）协作的本地团队编排工具**
 

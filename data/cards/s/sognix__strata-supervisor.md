@@ -1,6 +1,6 @@
 # sognix/strata-supervisor
 
-⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sognix/strata-supervisor) · [官网](https://github.com/sognix/unraid-templates) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sognix/strata-supervisor) · [官网](https://github.com/sognix/unraid-templates) · 个人维护
 
 **为 Strata 本地 LLM 服务器提供 Web UI，手动管理多个模型配置的加载卸载**
 

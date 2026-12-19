@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,438 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 组织维护 · 中文 README
+⭐ 4,476 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**AI 原生笔记应用：个人知识库与多端同步**
+**自托管的 AI 笔记与知识库应用，可零成本部署**
 
-开源的三栏式（树视图·笔记列表·编辑器）笔记与知识库工作区，支持富文本/Markdown 双模式编辑、白板、思维导图、Mermaid 图表与海报笔记。可部署在 Cloudflare 免费额度（无服务器）或通过 Docker 自托管，提供 macOS/Windows/Linux/Android/iOS 客户端与浏览器剪藏扩展。AI 部分：侧边栏助手（BYOK，兼容 OpenAI/Anthropic/Gemini 端点）、对话式生成表格/思维导图/信息图、音视频转录，以及内置 Remote MCP 与桌面 ACP 协议供外部 Agent 读写笔记。
+开源的三栏式（树视图·笔记列表·编辑器）笔记与知识库工作区，提供多端即时云同步、富文本/Markdown 双模编辑、思维导图、Mermaid 图表、多维表格、白板等块类型，并内置 AI Agent 能力（对话生成图表/信息图、MCP 供跨设备 Agent 读写笔记）。可部署在 Cloudflare 免费额度内（无服务器）或通过 Docker 自托管于 VPS/NAS；提供 macOS/Windows/Linux/Android/iOS 客户端与 Chrome/Edge/Firefox 网页剪藏扩展。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Cloudflare 免费额度无服务器部署，或 Docker 自托管
-- 内置 Remote MCP 与桌面 ACP，跨设备 AI Agent 可直接读写笔记
-- BYOK 侧边栏助手：摘要、校对、翻译、长文续写
-- 一键导入 Evernote/Obsidian/Notion/SiYuan/Joplin 等，支持 20+ 平台剪藏解析
+- Cloudflare 免费额度内 Serverless 部署，或 Docker 自托管
+- AI 对话生成思维导图、Mermaid 图表与信息图海报
+- 20+ 平台的结构化网页剪藏解析器
+- 一键迁移 Evernote/Obsidian/Notion/Joplin 等来源数据
 
 ## 适用场景
 
-- 自托管个人知识库并多设备即时同步
-- 网页内容剪藏并解析为干净的 Markdown 笔记
-- 让外部 AI Agent 通过 MCP 直接读写笔记
-- 将笔记本一键发布为静态知识库站点
+- 把 Evernote/Obsidian/Joplin 笔记迁移到可自托管的云同步笔记应用
+- 让 AI Agent 通过 MCP 直接读写我的笔记库
+- 写笔记时用对话生成流程图、架构图和信息图
+- 把笔记本一键发布为静态知识库网站
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L3:  AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, whiteboar
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
-> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
-> L83: |**AI & Agent Collaboration**|• **Companion AI Assistant & BYOK**: Sidebar AI for summaries, proofreading, translat
+> L84: |**Multi-Modal Rich Notes & Visuals**|• **AI Multi-Dimensional Tables, Formulas, Automations & Public Forms**: Prom
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7a1b23d35cc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ce749f46a0a5` · [字段定义](../../DATASET.md)*

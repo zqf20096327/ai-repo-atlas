@@ -1,6 +1,6 @@
 # LibrePhotos/librephotos
 
-⭐ 8,226 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
+⭐ 8,233 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
 
 **自托管照片管理服务：人脸识别、物体检测与语义搜索**
 

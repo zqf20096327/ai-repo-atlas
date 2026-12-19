@@ -1,6 +1,6 @@
 # 89luca89/clampdown
 
-⭐ 133 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/89luca89/clampdown) · 个人维护
+⭐ 132 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/89luca89/clampdown) · 个人维护
 
 **在加固容器沙箱中运行 AI 编程 agent 的安全工具**
 

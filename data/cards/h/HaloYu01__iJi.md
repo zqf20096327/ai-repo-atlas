@@ -1,6 +1,6 @@
 # HaloYu01/iJi
 
-⭐ 5 · Kotlin · 推送 2026-12-15 · [GitHub](https://github.com/HaloYu01/iJi) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **MIUI/HyperOS 本地优先记账 App，AI 可关闭**
 

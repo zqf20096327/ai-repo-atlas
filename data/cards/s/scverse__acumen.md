@@ -1,6 +1,6 @@
 # scverse/acumen
 
-⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/scverse/acumen) · [官网](https://acumen-skills.readthedocs.io/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/scverse/acumen) · [官网](https://acumen-skills.readthedocs.io/) · 组织维护
 
 **为 Python 包训练和优化编码 agent 技能的工具包**
 

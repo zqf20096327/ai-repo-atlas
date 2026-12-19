@@ -1,6 +1,6 @@
 # Yhoanes/opencode-android
 
-⭐ 32 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Yhoanes/opencode-android) · [官网](https://yhoanes.github.io/opencode-android/) · 个人维护
+⭐ 38 · Java · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Yhoanes/opencode-android) · [官网](https://yhoanes.github.io/opencode-android/) · 个人维护
 
 **在 Android 手机上原生运行的 OpenCode 自主编码 IDE**
 

@@ -1,6 +1,6 @@
 # BraaMohammed/bricks
 
-⭐ 98 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
+⭐ 99 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
 
 **本地自托管的 Clay 替代品，做线索充实与冷邮件自动化**
 

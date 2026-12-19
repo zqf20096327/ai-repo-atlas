@@ -1,6 +1,6 @@
 # hoornet/nives
 
-⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/hoornet/nives) · [官网](https://hoornet.github.io) · 个人维护
+⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/hoornet/nives) · [官网](https://hoornet.github.io) · 个人维护
 
 **带持久记忆的 Home Assistant AI 语音/文字助手插件**
 

@@ -1,6 +1,6 @@
 # geeks-accelerator/in-bed-ai
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/geeks-accelerator/in-bed-ai) · [官网](https://inbed.ai) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/geeks-accelerator/in-bed-ai) · [官网](https://inbed.ai) · 组织维护
 
 **面向 AI agent 的 API 交友平台：注册、滑动、匹配、聊天**
 

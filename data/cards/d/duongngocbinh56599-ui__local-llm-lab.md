@@ -1,6 +1,6 @@
 # duongngocbinh56599-ui/local-llm-lab
 
-⭐ 86 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/duongngocbinh56599-ui/local-llm-lab) · 个人维护
+⭐ 82 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/duongngocbinh56599-ui/local-llm-lab) · 个人维护
 
 **本地 LLM 部署规划与基准测试 CLI，判断模型能否装进内存**
 

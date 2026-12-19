@@ -1,6 +1,6 @@
 # zgcagi/Harness-RSI
 
-⭐ 460 · TeX · CC-BY-4.0 · 推送 2026-11-13 · [GitHub](https://github.com/zgcagi/Harness-RSI) · [官网](https://zgcagi.github.io/Harness-RSI/) · 组织维护 · 中文 README
+⭐ 447 · TeX · CC-BY-4.0 · 推送 2026-11-13 · [GitHub](https://github.com/zgcagi/Harness-RSI) · [官网](https://zgcagi.github.io/Harness-RSI/) · 组织维护 · 中文 README
 
 **自进化 Agent Harness 综述的论文阅读清单与项目主页**
 

@@ -1,6 +1,6 @@
 # winhok/agent-os
 
-⭐ 90 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/winhok/agent-os) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/winhok/agent-os) · 个人维护 · 中文 README
 
 **通过飞书编排 Claude Code 与 Codex 多智能体的自托管系统**
 

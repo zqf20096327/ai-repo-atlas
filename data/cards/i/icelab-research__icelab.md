@@ -1,6 +1,6 @@
 # icelab-research/icelab
 
-⭐ 25 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
+⭐ 25 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
 
 **通过 API 与 CLI/SDK 让视频可自然语言搜索的服务文档与 SDK 仓库**
 

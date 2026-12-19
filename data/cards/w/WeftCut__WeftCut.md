@@ -1,6 +1,6 @@
 # WeftCut/WeftCut
 
-⭐ 795 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/WeftCut/WeftCut) · [官网](https://weftcut.com) · 个人维护 · 中文 README
+⭐ 800 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/WeftCut/WeftCut) · [官网](https://weftcut.com) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 驱动时间线的开源视频编辑器**
 

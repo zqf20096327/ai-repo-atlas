@@ -1,6 +1,6 @@
 # vfaner/jargus
 
-⭐ 34 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vfaner/jargus) · [官网](https://jargus.qqmu.com/) · 个人维护 · 中文 README
+⭐ 33 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vfaner/jargus) · [官网](https://jargus.qqmu.com/) · 个人维护 · 中文 README
 
 **给 Java 团队的单 JAR 代码评审平台，静态分析加可选 AI 评审**
 

@@ -1,6 +1,6 @@
 # Yhoanes/zcode-android
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/zcode-android) · [官网](https://yhoanes.github.io/zcode-android/) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/zcode-android) · [官网](https://yhoanes.github.io/zcode-android/) · 个人维护
 
 **在 Android 手机本地原生运行 ZCode 自主编程 agent 的 IDE**
 

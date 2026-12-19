@@ -1,6 +1,6 @@
 # k1lgor/mega-mind-skills
 
-⭐ 11 · Python · 推送 2026-11-11 · [GitHub](https://github.com/k1lgor/mega-mind-skills) · [官网](https://k1lgor.github.io/mega-mind-skills/) · 个人维护
+⭐ 11 · Python · 推送 2026-12-18 · [GitHub](https://github.com/k1lgor/mega-mind-skills) · [官网](https://k1lgor.github.io/mega-mind-skills/) · 个人维护
 
 **为 AI 编码助手提供 53 个技能/11 个 Agent/9 条工作流**
 

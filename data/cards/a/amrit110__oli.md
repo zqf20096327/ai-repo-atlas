@@ -1,6 +1,6 @@
 # amrit110/oli
 
-⭐ 244 · Rust · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/amrit110/oli) · [官网](https://amrit110.github.io/oli/) · 个人维护
+⭐ 245 · Rust · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/amrit110/oli) · [官网](https://amrit110.github.io/oli/) · 个人维护
 
 **面向开发者的终端 AI 编程助手，支持云端与本地模型**
 

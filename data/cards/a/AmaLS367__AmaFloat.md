@@ -1,6 +1,6 @@
 # AmaLS367/AmaFloat
 
-⭐ 41 · Cuda · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
+⭐ 46 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
 
 **LLM BF16 无损权重压缩库与多后端推理运行时**
 

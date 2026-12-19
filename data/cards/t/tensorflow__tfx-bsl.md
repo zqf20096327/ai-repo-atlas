@@ -1,6 +1,6 @@
 # tensorflow/tfx-bsl
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/tensorflow/tfx-bsl) · 组织维护
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/tensorflow/tfx-bsl) · 组织维护
 
 **TFX 各组件共享的基础 Python 库**
 

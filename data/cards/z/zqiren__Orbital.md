@@ -1,6 +1,6 @@
 # zqiren/Orbital
 
-⭐ 1,330 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/zqiren/Orbital) · [官网](https://orbital.top/) · 个人维护 · 中文 README
+⭐ 1,329 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/zqiren/Orbital) · [官网](https://orbital.top/) · 个人维护 · 中文 README
 
 **把分散在各 CLI agent 的上下文统一管理为可复用资产的工作台**
 

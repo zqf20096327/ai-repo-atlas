@@ -1,10 +1,10 @@
 # google/adk-python
 
-⭐ 22,721 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/adk-python) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 22,729 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/google/adk-python) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
-**面向开发者的 Python 代码优先 AI Agent 构建与部署框架**
+**面向开发者的代码优先 AI Agent 构建框架**
 
-Google 开源的 Agent Development Kit（ADK），以代码优先方式在 Python 中定义、评估与部署 AI Agent。核心机制包括：图执行的 Workflow 运行时（路由、fan-out/fan-in、循环、重试、状态管理、human-in-the-loop）、Agent 间任务委托的 Task API、多 Agent 层级组合、预构建/自定义/OpenAPI/MCP 工具接入。附 adk CLI（run/web/eval/deploy）、内置开发调试 Web UI 与评估集运行方式，可容器化部署到 Cloud Run。要求 Python 3.11+，以 Apache 2.0 许可发布，另有 Java/Kotlin/Go/TypeScript 版本。
+Google 开源的 Python 框架，以软件工程方式构建、评测与部署 AI Agent。核心机制包括图式工作流执行引擎（路由、循环、状态管理、human-in-the-loop）、多 Agent 层级组合、Task API 的 Agent 间委托、A2A 协议互操作，以及内置评测与 CLI/Web UI 调试工具。对 Gemini 优化但保持模型无关，提供部署到 Cloud Run、GKE、Agent Runtime 等多种路径，另支持 Java/Kotlin/Go/TypeScript 版本。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@ Google 开源的 Agent Development Kit（ADK），以代码优先方式在 Pytho
 
 ## 能力要点
 
-- 图执行的 Workflow 运行时，支持路由、循环、重试与 human-in-the-loop
-- Task API 提供结构化的 Agent 间委托模式
-- 工具生态覆盖预构建工具、自定义函数、OpenAPI 与 MCP
-- adk CLI 支持本地运行、评估及 Docker/Cloud Run 部署
+- 图式 Workflow Runtime 支持路由、fan-out/fan-in、循环、重试与状态管理
+- Agent2Agent (A2A) 协议：暴露或调用远程 Agent
+- 内置评测：对最终回复与逐步轨迹按测试用例打分
+- 提供 adk create/run/web/eval/deploy 全套 CLI 与开发 UI
 
 ## 适用场景
 
-- 用 Python 代码构建多 Agent 协作的应用
-- 对 Agent 进行评估与调试后部署到云端
-- 接入 MCP/OpenAPI 工具扩展 Agent 能力
+- 用 Python 代码定义并编排多 Agent 协作系统
+- 构建实时语音/音视频双向流式 Agent
+- 本地调试评测后一键部署到 Cloud Run 或 GKE
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12:  An open-source, code-first Python framework for building, evaluating, and deploying sophisticated AI agents with f
 > L25: Agent Development Kit (ADK) is a flexible and modular framework that applies
-> L28: tasks to complex systems. While optimized for Gemini, ADK is model-agnostic,
+> L28: tasks to complex systems. While optimized for Gemini, ADK is
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0915dc779b7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `42cee3e4f68a` · [字段定义](../../DATASET.md)*

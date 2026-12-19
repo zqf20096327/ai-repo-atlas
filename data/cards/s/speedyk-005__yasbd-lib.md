@@ -1,6 +1,6 @@
 # speedyk-005/yasbd-lib
 
-⭐ 40 · Python · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
+⭐ 40 · Python · MPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
 
 **为 NLP/RAG 流水线提供多语言规则式句子边界检测的 Python 库**
 

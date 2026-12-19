@@ -1,6 +1,6 @@
 # geniusjia666/agent-system-design-cn
 
-⭐ 53 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/geniusjia666/agent-system-design-cn) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/geniusjia666/agent-system-design-cn) · 个人维护 · 中文 README
 
 **Agent 系统设计方法论 Skill：产出可评审的架构方案**
 

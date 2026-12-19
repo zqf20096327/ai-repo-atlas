@@ -1,10 +1,10 @@
 # anhao/ai-pose-gallery-zh
 
-⭐ 10,737 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
+⭐ 10,763 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
 
-**AI 绘画创作者的中文角色参考图库与三合一生图合成工作台**
+**中文 AI 角色参考图库与合成工作台，含 ComfyUI 插件**
 
-将三个日文 AI 绘画参考站（姿势、服装、人像）合并镜像并全量中文化，收录 6,162 条参考数据与 12,022 张本地图片，支持离线浏览与静态托管。在此基础上提供 React 构建的 Web 合成台：从图库组合人像/服装/姿势生成参考拼图与中文结构化提示词，直连 Gemini、GPT Image、Qwen、Doubao 与本地 ComfyUI 五种生图协议。同仓库兼作 ComfyUI 自定义节点插件（4 个节点）并提供 9 个 Agent 技能。图库含 18+ 素体内容，默认开启安全模式。
+将三个日文 AI 绘画参考站（姿势/服装/人像）合并镜像并全量中文化：6,162 条元数据配 12,022 张本地图片，支持离线浏览与静态托管。Web 合成台可将人像+服装+姿势组合为参考拼图，通过 5 种图像协议直连生成；同时可作为 ComfyUI 自定义节点插件在画布内选图。MIT 协议仅覆盖代码，不覆盖 img/ 与 data/ 中的图片数据；图库含 18+ 内容且默认开启安全模式，仅限学习创作用途。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 三库合一全中文索引：6,162 条记录、12,022 张本地图片
-- Web 合成台直连 5 种生图协议（含本地 ComfyUI），记录存 IndexedDB
-- 即插即用 ComfyUI 插件：4 个自定义节点 + 6,162 条中文弹窗选图器
-- 9 个 SKILL.md 格式 Agent 技能供 AI Agent 检索参考图
+- 6,162 条中文元数据 + 12,022 张本地图片，支持离线浏览与 Cloudflare Pages/Workers 部署
+- 5 种图像协议直连（Gemini/GPT Image/Qwen/Doubao/本地 ComfyUI），IndexedDB 本地保存历史
+- ComfyUI 原生插件提供 4 个自定义节点与 6,162 条可视化弹窗选图器
+- 提供 9 个 SKILL.md 格式 Agent 技能供 AI Agent 检索参考图
 
 ## 适用场景
 
-- 为 AI 绘画角色查找姿势、服装、人像的中文参考素材
-- 在合成台组合三张参考图并一键调用云端或本地模型生图
-- 在 ComfyUI 画布内直接选图并输出中英文提示词
-- 部署到 Cloudflare Pages/Workers 搭建自有镜像站
+- 为 AI 绘画挑选姿势、服装、人像参考并组装提示词
+- 在 ComfyUI 画布内直接检索中文参考图并接入 ControlNet Depth
+- 通过 Web 工作台调用各家云端生图 API 批量生成角色图
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > **姿势库（1,439 张素体白模 + 1,439 张深度图 Depth） + 服装库（3,224 套：ギア写实 1,407 + Shisei 中国历代 57 套/227 视角 + ギア动漫 1,320 + CharaDB 二次
+> L35: 3. **三合一 AI 角色合成工作台（Web Studio）** —— 基于 **React 19 + Tailwind CSS 4 + TypeScript 7 + shadcn/ui + TanStack Router** 
 > L38:  - 内置 **5 大 AI 图像协议直连**（Google Gemini、OpenAI GPT Image、阿里云百炼 Qwen、字节火山方舟 Doubao、**本地 ComfyUI**），生成记录通过 **IndexedDB*
+> L39: 4. **原生 ComfyUI 自定义节点插件（`custom_nodes`）** —— 本仓库同时是一个即插即用的 ComfyUI 插件！直接 `git clone` 到 `ComfyUI/custom_nodes/` 即可在 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `c2dfe4a6d6a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c11bf018ef23` · [字段定义](../../DATASET.md)*

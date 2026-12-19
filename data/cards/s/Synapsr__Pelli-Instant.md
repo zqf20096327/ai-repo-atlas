@@ -1,6 +1,6 @@
 # Synapsr/Pelli-Instant
 
-⭐ 30 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
+⭐ 31 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
 
 **面向摄影师的本地 AI 照片筛选工具，自动剔除模糊、闭眼与重复照片**
 

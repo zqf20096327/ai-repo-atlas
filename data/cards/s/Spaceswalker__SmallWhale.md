@@ -1,6 +1,6 @@
 # Spaceswalker/SmallWhale
 
-⭐ 114 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Spaceswalker/SmallWhale) · 个人维护 · 中文 README
+⭐ 112 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Spaceswalker/SmallWhale) · 个人维护 · 中文 README
 
 **QQ 平台上带长期记忆与主动消息的 AI 陪伴角色工程**
 

@@ -1,6 +1,6 @@
 # gianlucamazza/xllama
 
-⭐ 112 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 组织维护
+⭐ 113 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 组织维护
 
 **在 Xbox Series X|S 上本地运行大语言模型的应用**
 

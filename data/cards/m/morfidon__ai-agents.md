@@ -1,6 +1,6 @@
 # morfidon/ai-agents
 
-⭐ 39 · 推送 2026-11-25 · [GitHub](https://github.com/morfidon/ai-agents) · 个人维护
+⭐ 38 · 推送 2026-11-25 · [GitHub](https://github.com/morfidon/ai-agents) · 个人维护
 
 **50+ 只读 AI 审计 agent 清单：审查代码而非修改**
 

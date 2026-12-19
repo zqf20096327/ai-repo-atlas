@@ -1,6 +1,6 @@
 # AlexanderDetkov/droid
 
-⭐ 113 · Kotlin · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://getdroid.app/) · 个人维护
+⭐ 116 · Kotlin · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://getdroid.app/) · 个人维护
 
 **替用户操作 Android 手机应用的 AI agent**
 

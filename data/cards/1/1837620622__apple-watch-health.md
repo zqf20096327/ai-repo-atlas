@@ -1,6 +1,6 @@
 # 1837620622/apple-watch-health
 
-⭐ 8 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/1837620622/apple-watch-health) · 个人维护 · 中文 README
+⭐ 9 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/1837620622/apple-watch-health) · 个人维护 · 中文 README
 
 **给 iPhone 用户的免越狱改定位与国行手表高血压通知解锁工具**
 

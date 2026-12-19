@@ -1,6 +1,6 @@
 # jamesarslan/local-ai-coding-setup
 
-⭐ 22 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jamesarslan/local-ai-coding-setup) · [官网](https://github.com/jamesarslan/pi20-bench) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/jamesarslan/local-ai-coding-setup) · [官网](https://github.com/jamesarslan/pi20-bench) · 个人维护
 
 **RTX 5090 本地 AI 编程环境搭建指南：llama.cpp + Qwen + TurboQuant**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

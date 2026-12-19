@@ -1,6 +1,6 @@
 # PBJ-2/tabripple-desktop
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PBJ-2/tabripple-desktop) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/PBJ-2/tabripple-desktop) · 个人维护
 
 **macOS Rust 浏览器：冻结标签页即时可读，并为 AI agent 提供隐藏工作区**
 

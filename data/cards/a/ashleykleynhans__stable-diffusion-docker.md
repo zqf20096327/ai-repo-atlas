@@ -1,6 +1,6 @@
 # ashleykleynhans/stable-diffusion-docker
 
-⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
+⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
 
 **预装 Stable Diffusion WebUI/Kohya_ss/ComfyUI/InvokeAI 的 Docker 镜像**
 

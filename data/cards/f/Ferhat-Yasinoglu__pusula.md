@@ -1,6 +1,6 @@
 # Ferhat-Yasinoglu/pusula
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ferhat-Yasinoglu/pusula) · [官网](https://pusula.fyajan.com) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ferhat-Yasinoglu/pusula) · [官网](https://pusula.fyajan.com) · 个人维护
 
 **本地 AI 网关：一个端点路由数百个 AI 提供商并自动降级**
 

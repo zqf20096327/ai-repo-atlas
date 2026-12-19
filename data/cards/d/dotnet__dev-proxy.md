@@ -1,6 +1,6 @@
 # dotnet/dev-proxy
 
-⭐ 861 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dotnet/dev-proxy) · [官网](https://aka.ms/devproxy) · 组织维护
+⭐ 861 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dotnet/dev-proxy) · [官网](https://aka.ms/devproxy) · 组织维护
 
 **命令行 API 模拟器：不改代码模拟 API 错误、限流与慢响应**
 

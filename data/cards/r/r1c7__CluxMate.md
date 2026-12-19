@@ -1,6 +1,6 @@
 # r1c7/CluxMate
 
-⭐ 110 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/r1c7/CluxMate) · 个人维护 · 中文 README
+⭐ 98 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/r1c7/CluxMate) · 个人维护 · 中文 README
 
 **给开发者的 AI 编码代理：一个 Python 核心，三种前端**
 

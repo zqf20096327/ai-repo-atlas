@@ -1,6 +1,6 @@
 # benttega/ovo-local-llm
 
-⭐ 104 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/benttega/ovo-local-llm) · [官网](https://ovoment.com) · 个人维护 · 中文 README
+⭐ 105 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/benttega/ovo-local-llm) · [官网](https://ovoment.com) · 个人维护 · 中文 README
 
 **Apple Silicon 本地 LLM 桌面应用：聊天/编码 Agent/图像生成**
 

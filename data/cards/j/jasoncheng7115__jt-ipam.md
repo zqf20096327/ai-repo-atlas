@@ -1,6 +1,6 @@
 # jasoncheng7115/jt-ipam
 
-⭐ 141 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
+⭐ 141 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
 
 **自托管、深度集成的 IPAM，附本地 LLM 自然语言查询**
 

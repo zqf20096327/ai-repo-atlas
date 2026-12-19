@@ -1,10 +1,10 @@
 # mvanhorn/last30days-skill
 
-⭐ 85,603 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
+⭐ 85,844 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护 · 中文 README
 
-**面向 AI agent 的社交平台聚合搜索技能：生成近30天主题简报**
+**给 agent 用户的社交平台聚合搜索技能，30 天话题速览**
 
-以 Agent Skill 形式分发的搜索研究工具：并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket、GitHub 等 20+ 来源，按点赞、浏览、市场赔率等真实参与数据打分，再由 AI agent 合成一份简报。零配置即用 Reddit/HN/Polymarket/GitHub，其余来源需用户自备 API key 或浏览器会话，通过首次运行的设置向导解锁。支持 Claude Code 插件市场与 npx 安装，兼容 50+ Agent Skills 宿主。
+以 Claude Code 插件/Agent Skill 形式分发的社交搜索管道：对 Reddit、X、YouTube、TikTok、HN、Polymarket 等 20+ 来源并行检索，按互动量（点赞、观看、赔率）打分，再由 agent 合成一份简报。零配置即可用 Reddit/HN/Polymarket/GitHub 等免密钥来源，部分来源需用户自备 API key 或登录会话；也支持发现模式输出趋势话题榜单。README 说明其运行时规范以 SKILL.md 为准。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 跨 20+ 社交/数据平台并行搜索并按真实参与度打分
-- AI agent judge 将多源结果合成为单一简报
-- 零配置即用 Reddit/HN/Polymarket/GitHub/专利/招聘页
-- 支持发现模式输出按速度排序的热门话题清单
+- 并行检索 20+ 社交/数据来源并按真实互动指标打分
+- 零配置起步：Reddit、HN、Polymarket、GitHub 免密钥即用
+- setup wizard 30 秒接入 X、YouTube、TikTok、arXiv 等
+- 发现模式输出 5-10 个速度排序的趋势话题
 
 ## 适用场景
 
-- 见面前调研某人最近 30 天的动态与社区评价
-- 公司考察：看招聘岗位、专利申请与市场情绪
-- 发现正在升温的 AI 话题并获取后续查询入口
-- 某事件/产品发布后汇集各平台真实反馈
+- 见面前查一个人最近 30 天的动态和社区讨论
+- 出货前了解某公司正在招聘什么、申请什么专利
+- 问 AI agents 领域最近什么话题在爆发
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`语义搜索` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L19: **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
-> L39: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
-> L31: npx skills add mvanhorn/last30days-skill -g
+> L22: **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
+> L42: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
+> L26: **Claude Code (recommended — auto-updates via marketplace):**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ac00d5174705` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0f88e7f42430` · [字段定义](../../DATASET.md)*

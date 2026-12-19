@@ -1,6 +1,6 @@
 # deepjavalibrary/djl-serving
 
-⭐ 259 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/deepjavalibrary/djl-serving) · 组织维护
+⭐ 260 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/deepjavalibrary/djl-serving) · 组织维护
 
 **通用深度学习模型 HTTP 服务化部署方案（JVM 单机 serving）**
 

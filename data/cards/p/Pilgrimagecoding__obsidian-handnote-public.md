@@ -1,6 +1,6 @@
 # Pilgrimagecoding/obsidian-handnote-public
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Pilgrimagecoding/obsidian-handnote-public) · [官网](https://community.obsidian.md/plugins/handnote) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Pilgrimagecoding/obsidian-handnote-public) · [官网](https://community.obsidian.md/plugins/handnote) · 个人维护 · 中文 README
 
 **Obsidian 手写笔记与文档批注插件，可选接入 AI 代理协作**
 

@@ -1,6 +1,6 @@
 # Avazbek22/DevProjex
 
-⭐ 51 · C# · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Avazbek22/DevProjex) · [官网](https://github.com/Avazbek22/DevProjex) · 个人维护
+⭐ 51 · C# · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Avazbek22/DevProjex) · [官网](https://github.com/Avazbek22/DevProjex) · 个人维护
 
 **为 Claude Code 等 coding agent 提供低 token、脱敏代码上下文的 MCP 服务器**
 

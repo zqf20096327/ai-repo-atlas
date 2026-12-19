@@ -1,10 +1,10 @@
 # OpenOSINT/OpenOSINT
 
-⭐ 2,110 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · [官网](https://openosint.tech) · 组织维护
+⭐ 2,115 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · [官网](https://openosint.tech) · 组织维护
 
-**为调查员和安全研究者提供自然语言对话式 OSINT 查询 agent**
+**给调查员和安全研究者的自然语言 OSINT agent，整合 21 个公开来源工具**
 
-开源 OSINT agent，将 21 个公开来源查询工具封装在自然语言聊天界面之后，每个结论附工具调用出处。默认仅启用被动查询工具，接触目标的主动扫描需 --allow-active 显式开启。提供本地 Web UI（聊天、3D 地球、实体图谱）、REPL、暴露面评级报告，并可作为 MCP server 接入 Claude Code、Cursor 等客户端。uvx 一条命令即可运行，部分工具（Shodan、VirusTotal 等）需自备 API key，部分以本地二进制形式由用户自行安装。
+开源 OSINT agent，将 21 个公开情报工具（DNS/WHOIS/RDAP、泄露查询、Shodan、VirusTotal、sherlock/holehe 等）置于自然语言聊天、CLI、Web UI（含 3D 地球与实体图谱）和 MCP server 之后。默认仅启用被动查询，主动接触目标的工具需 --allow-active 显式开启。依赖 uv/Python 3.10+ 运行，部分工具需用户自行安装本地二进制或配置第三方 API key。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 21 个公开来源工具，默认仅被动查询，主动扫描需显式 opt-in
-- 每条调查结论引用产生它的工具调用
-- MCP server 与 Claude Code 插件双形态分发
-- Web UI 含流式聊天、3D 新闻地球与 FollowTheMoney 实体图谱
+- 21 个公开来源工具，可经自然语言聊天、CLI、Web UI 或 MCP 调用
+- 默认被动模式：主动检查需 --allow-active 且不出现在 MCP tools/list
+- 提供 Claude Code 插件与 MCP server，兼容 Cursor 等 MCP 客户端
+- FindTheMoney 实体图谱带 statement 级溯源与 same_as 审核队列
 
 ## 适用场景
 
-- 对域名或邮件发送方做被动暴露面检查并出具评级报告
-- 在 Claude Code 中用自然语言发起 OSINT 调查
-- 调查员整理公司线索并保留每个结论的来源
-- 本地运行聊天、图谱与地球视图做实体关联分析
+- 用自然语言对邮箱、域名或公司做被动开源情报核查
+- 通过 Claude Code / Cursor 等客户端以 MCP 方式调用 OSINT 工具
+- 生成带评分的外部暴露报告（邮件认证、TLS、安全头）
+- 在 Web UI 中以图谱和 3D 地球追踪调查对象
 
 ## 场景标签
 
-`网络安全` `知识图谱` · 领域:知识与检索
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L2:  OpenOSINT is an open-source OSINT agent for investigators and security researchers: 21 public-source tools behind a
 > L92: Agents and MCP clients are only offered tools that query third-party sources or compute locally. Anything that touc
-> L136: Works in Claude Desktop, Claude Code, Cursor and any MCP client. Client configs
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `fe6f655086e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e836972bdeb1` · [字段定义](../../DATASET.md)*

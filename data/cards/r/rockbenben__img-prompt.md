@@ -1,6 +1,6 @@
 # rockbenben/img-prompt
 
-⭐ 379 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/rockbenben/img-prompt) · [官网](https://prompt.newzone.top) · 个人维护 · 中文 README
+⭐ 379 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rockbenben/img-prompt) · [官网](https://prompt.newzone.top) · 个人维护 · 中文 README
 
 **给非英语用户的 AI 绘图/视频提示词标签编辑器**
 

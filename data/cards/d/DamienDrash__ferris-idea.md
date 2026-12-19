@@ -1,6 +1,6 @@
 # DamienDrash/ferris-idea
 
-⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DamienDrash/ferris-idea) · [官网](https://damiendrash.github.io/ferris-idea/) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/DamienDrash/ferris-idea) · [官网](https://damiendrash.github.io/ferris-idea/) · 个人维护
 
 **Rust 原生 IDE：400+ 操作即 MCP 工具，供自带 AI 代理调用**
 

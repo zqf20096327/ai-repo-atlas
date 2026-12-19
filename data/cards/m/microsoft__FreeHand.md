@@ -1,16 +1,16 @@
 # microsoft/FreeHand
 
-⭐ 13,332 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
+⭐ 13,619 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
 
-**把决策交给模型的极简 coding agent harness（CLI/桌面）**
+**给前沿模型的极简 agent harness：一个 bash 工具加自管上下文**
 
-Microsoft Research AgentOpt 系列中的 agent harness：只给模型约 200 词的描述性 prompt、一个 bash 工具和上下文/成本/时间计量，由模型自行管理上下文与命令超时。面向 frontier 模型设计，README 说明弱模型下传统 harness 反而得分更高。支持终端交互、headless 运行、浏览器界面与 beta 桌面应用，通过 ACP v1 供编辑器接入；无沙箱与审批提示，命令以用户权限直接运行，官方建议在容器/VM 中使用。macOS/Linux 可用，原生 Windows 尚未发布。
+微软研究院 AgentOpt 系列下的编码/终端 agent 运行外壳：只给模型约 200 词描述性提示、单个 bash 工具、模型自行管理的上下文与显示 context/cost/time 的仪表。提供终端 CLI、浏览器界面与桌面应用（beta），支持会话恢复、流式输出、逐轮 undo、模型切换与 ACP 协议暴露。无沙箱与审批提示，命令以用户权限执行；仅支持 macOS/Linux（WSL2 可用），README 自述对较弱模型表现不及传统 harness。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,26 @@ Microsoft Research AgentOpt 系列中的 agent harness：只给模型约 200 词
 
 ## 能力要点
 
-- 仅一个 bash 工具与约 200 词描述性 prompt，模型自管上下文与超时
-- 每轮展示上下文大小、token、成本与时间的计量信息
-- 终端、浏览器（freehand web）与桌面应用共享会话，支持 ACP v1
-- 支持 OpenAI/Anthropic/Bedrock/Azure/Vertex 及任意 OpenAI 兼容 API
+- 单一 bash 工具与约 200 词提示，上下文由模型运行时自行裁剪
+- 每轮展示 context、token、cost 与耗时仪表
+- 终端/浏览器/桌面三端界面，支持会话恢复与逐轮 undo
+- 通过 ACP v1 向编辑器等本地客户端暴露同一 agent
 
 ## 适用场景
 
-- 在终端用对话方式让模型完成编码任务并继续上次会话
-- headless 模式批量执行如修复失败测试的任务
-- 通过 ACP 接入编辑器等本地客户端
-- 在桌面应用中查看文件变更、Git 与会话回放
+- 配合前沿模型在终端完成编码与修复测试任务
+- 用 freehand -p 做无头自动化与基准评测
+- 在浏览器或桌面应用中继续同一线程的 agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L18: **An agent harness that leaves the decisions to the model.**
 > L20: Freehand gives a frontier model a runtime description of about 200 words, one `bash` tool, and control over its own
-> L116: For weaker models these presets are a crutch; for frontier models they become a cage. Freehand follows one rule:
+> L228: Freehand is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent sys
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `938245aa4f84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `146861d846fc` · [字段定义](../../DATASET.md)*

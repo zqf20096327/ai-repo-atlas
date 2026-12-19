@@ -1,10 +1,10 @@
 # mohitagw15856/pm-claude-skills
 
-⭐ 1,709 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
+⭐ 1,709 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
-**1,868 个面向专业任务的 Agent Skills 清单，供多款 AI 助手安装**
+**面向专业工作的 1,876 个 Agent Skills 技能库**
 
-MIT 许可的开源 Agent Skills 库：每个技能是一个纯 markdown 的 SKILL.md 文件，内容为完成一项专业任务的框架、输出模板、质量检查与反模式，覆盖产品、工程、求职、法律、小企业运营等场景。提供 npm 安装器、Claude Code 插件目录入口、MCP 托管服务器、粘贴卡与离线包等多种分发方式；README 说明多数 Duet/Muse 适配未经维护者实测。
+免费开源的 Agent Skills 库，收录 1,876 个技能，每个技能是一个纯 markdown 的 SKILL.md 文件，用于教会 AI 助手完成一项专业任务（写 PRD、解读租约、复盘、付费前设限等），包含框架、输出模板、质检项与反模式。MIT 许可，收录在 Anthropic 官方插件目录。提供 npx 安装器、npm 镜像、Claude Code 插件、MCP 服务器、离线 bundle 等多种分发途径，并附技能卡、多语言说明与更新机制。维护者自述多数 agent 场景未经其实测。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ MIT 许可的开源 Agent Skills 库：每个技能是一个纯 markdown 的 SKI
 
 ## 能力要点
 
-- 1,868 个纯 markdown 技能，每个含框架、模板、质量检查与反模式
-- npx pm-claude-skills 一条命令安装，附中国大陆 npm 镜像与离线包
-- 为常驻 agent 提供 21 个 Duet-ready 技能（审批门、收据、限额）
-- 提供 MCP 托管服务器与注入演练、假应用沙箱等安全测试工具
+- 1,876 个 SKILL.md 技能，MIT 许可
+- 支持 npx 安装器、Claude Code 插件目录与托管 MCP 服务器
+- 21 个为无人值守 agent（Duet）设计的技能，含审批门与 kill-switch 流程
+- 每次发布附带可离线使用的 bundle，提供中国大陆 npm 镜像
 
 ## 适用场景
 
-- 给 Claude/ChatGPT/Gemini/Cursor/Codex 等助手装入专业任务技能
-- 为无人值守 agent 配置审批与限额等安全习惯
-- 中文用户获取豆包/元宝/Kimi/千问可用的中文技能卡
+- 为 Claude、ChatGPT、Gemini、Cursor 等 agent 查找专业任务技能
+- 团队为新 agent 应用挑选并安装技能 starter pack
+- 用注入演练和沙箱测试 agent 是否会越权执行操作
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L31: **PM Skills is a free, open-source library of 1868 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
-> L118: |**豆包小豆, 元宝小元, 千问, Kimi**|中文技能卡：`agents card <技能名> --zh`，或打开中文技能卡扫码复制。中文说明|
+> L31: **PM Skills is a free, open-source library of 1876 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
+> L44: Then just say what you need: *"Decode this job ad and tell me where I am weak."* Nothing here can break your setup:
+> L33: ## ⚡ Install in 30 seconds
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `433eb315cc45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1a58e50760fa` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # longevitywxz/OmniAgent
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/longevitywxz/OmniAgent) · [官网](https://longevitywxz.github.io/OmniAgent/) · 个人维护 · 中文 README
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/longevitywxz/OmniAgent) · [官网](https://longevitywxz.github.io/OmniAgent/) · 个人维护 · 中文 README
 
 **面向 AI agent 的证据核验工具：交付前核查报告数字与引用**
 

@@ -1,6 +1,6 @@
 # tjamet/har-mcp
 
-⭐ 29 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/tjamet/har-mcp) · 个人维护
+⭐ 29 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tjamet/har-mcp) · 个人维护
 
 **供 AI 助手解析分析 HAR 网络抓包文件的 MCP 服务器**
 

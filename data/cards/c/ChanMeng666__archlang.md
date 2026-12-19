@@ -1,10 +1,10 @@
 # ChanMeng666/archlang
 
-⭐ 443 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
+⭐ 448 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
 
-**让编码 Agent 用 DSL 生成带尺寸的户型图（SVG/DXF/PDF）**
+**面向 AI 编码代理的户型图 DSL 编译器**
 
-ArchLang 是一个户型平面图的领域专用语言与编译器（MIT）：`.arch` 源文件经编译输出 SVG、PNG、DXF、PDF，附带 lint、几何校验（房间可达性、面积计算）与带错误码的修复提示，结果可 diff、可复现。面向建筑师/开发者与编码 Agent：官方提供 npm CLI、MCP 服务器、VS Code 扩展、浏览器 Playground 与 ChatGPT 应用接入；同一源文件可由独立的 archlang-3d 包生成 3D 预览。限制：核心仅限平面图，无 BIM/IFC，不读图像，不作为报建图纸。
+ArchLang 是一个开源（MIT）的建筑户型图领域专用语言（DSL）：编译器将 `.arch` 文本源文件编译为 SVG/DXF/PDF 图纸，附带 lint 与几何校验（房间面积计算、可达性检查，错误以带代码的消息返回并常附可修复建议），输出可复现、可 diff。设计目标包含 LLM 可写性：提供 MCP 服务器、agent 提示模板与 `context` 命令供编码代理读写源码。核心不含 BIM/IFC、不读取图片、非许可图纸；3D 预览与 MEP 图纸由独立社区包提供。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ArchLang 是一个户型平面图的领域专用语言与编译器（MIT）：`.
 
 ## 能力要点
 
-- .arch 源码编译为 SVG/PNG/DXF/PDF，输出逐字节确定
-- 几何校验：面积计算与房间可达性检查，错误带错误码与 AI 可应用的修复
-- 提供 MCP 服务器与 agent 技能（AGENTS.md/context 命令）供编码 Agent 调用
-- 发布带 SLSA v1 来源证明与 npm provenance
+- `.arch` 源文件编译为 SVG/PNG/DXF/PDF，同一源文件字节级可复现
+- lint 与几何校验：面积计算、可达性检查，错误带代码与修复建议
+- 提供 MCP 服务器与 `npx @chanmeng666/archlang context`，供 AI 编码代理写入与修正图纸
+- 官方发布带 SLSA v1 来源证明（npm provenance）
 
 ## 适用场景
 
-- 让 Claude Code 等 Agent 按需求描述直接写出户型平面图
-- 在 Playground 里改一个数字看图纸联动变化
-- 需要可 diff、可复现的平面图版本管理流程
+- 让编码代理根据文字需求生成带尺寸标注的户型平面图
+- 以代码方式管理户型设计，变更后用 impact 查看影响范围
+- 在浏览器 playground 中修改参数即时重绘并查看 3D 预览
 
 ## 场景标签
 
- · 领域:建筑设计/开发者工具
+ · 领域:建筑/图纸工具/DSL
 
 ## 证据(README 行号)
 
 > L5: ArchLang is an open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG/DXF/PDF with linting and ge
-> L87: |@chanmeng666/archlang-mcp|An MCP server, so an AI client can write, compile, check and fix plans.|`claude mcp add 
-> L105: This page is all a person needs. Everything else is written for agents: clone the repo and point yours at `AGENTS.
+> L91: |@chanmeng666/archlang-mcp|An MCP server, so an AI client can write, compile, check and fix plans.|`claude mcp add 
+> L67: Limits: plan drawings in the core; no BIM or IFC, not permit drawings; it does not read images; clearances are advi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1fa1c090cd12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c246944698e4` · [字段定义](../../DATASET.md)*

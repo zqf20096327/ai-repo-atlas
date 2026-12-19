@@ -1,6 +1,6 @@
 # hugohe3/ppt-master
 
-⭐ 85,498 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
+⭐ 85,649 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
 
 **让 AI 从文档或主题生成本地可编辑的 PowerPoint 幻灯片**
 

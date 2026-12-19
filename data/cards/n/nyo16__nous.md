@@ -1,6 +1,6 @@
 # nyo16/nous
 
-⭐ 14 · Elixir · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nyo16/nous) · 个人维护
+⭐ 14 · Elixir · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nyo16/nous) · 个人维护
 
 **Elixir 的 AI agent 框架：一个字符串切换 13 家 LLM 供应商**
 

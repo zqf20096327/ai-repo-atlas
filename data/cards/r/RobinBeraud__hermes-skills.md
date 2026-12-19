@@ -1,6 +1,6 @@
 # RobinBeraud/hermes-skills
 
-⭐ 14 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/RobinBeraud/hermes-skills) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/RobinBeraud/hermes-skills) · 个人维护
 
 **为 Hermes Agent 提供 29 个即装即用技能的开源库**
 

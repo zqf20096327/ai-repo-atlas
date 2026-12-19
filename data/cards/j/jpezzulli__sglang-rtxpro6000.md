@@ -1,6 +1,6 @@
 # jpezzulli/sglang-rtxpro6000
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jpezzulli/sglang-rtxpro6000) · [官网](https://msoexpert.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在单卡 RTX PRO 6000 上运行 Qwen3.8 长上下文推理的运行时**
 
@@ -11,7 +11,7 @@ Penny Royal 是一个 SGLang 衍生推理运行时，将 Qwen3.8 Flash-Next NVFP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

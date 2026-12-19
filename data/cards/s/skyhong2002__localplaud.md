@@ -1,6 +1,6 @@
 # skyhong2002/localplaud
 
-⭐ 10 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skyhong2002/localplaud) · [官网](https://skyhong2002.github.io/localplaud/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skyhong2002/localplaud) · [官网](https://skyhong2002.github.io/localplaud/) · 个人维护
 
 **为 Plaud 录音提供自托管的转写、笔记、思维导图与溯源问答**
 

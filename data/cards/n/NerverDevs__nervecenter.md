@@ -1,6 +1,6 @@
 # NerverDevs/nervecenter
 
-⭐ 1,126 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NerverDevs/nervecenter) · [官网](https://nvcenter.cc) · 组织维护 · 中文 README
+⭐ 1,146 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/NerverDevs/nervecenter) · [官网](https://nvcenter.cc) · 组织维护 · 中文 README
 
 **中转站站长与用户的 new-api/sub2api 多站点账号与 Key 监控台**
 

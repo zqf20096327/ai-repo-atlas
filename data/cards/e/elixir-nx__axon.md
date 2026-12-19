@@ -1,6 +1,6 @@
 # elixir-nx/axon
 
-⭐ 1,697 · Elixir · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/elixir-nx/axon) · 组织维护
+⭐ 1,697 · Elixir · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/elixir-nx/axon) · 组织维护
 
 **Elixir 开发者用 Nx 构建和训练神经网络**
 

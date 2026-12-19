@@ -1,6 +1,6 @@
 # openxlings/xlings
 
-⭐ 622 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
+⭐ 622 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
 
 **多版本隔离的通用包管理器，为 agent 提供机器接口**
 

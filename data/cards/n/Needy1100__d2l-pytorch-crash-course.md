@@ -1,6 +1,6 @@
 # Needy1100/d2l-pytorch-crash-course
 
-⭐ 3 · 推送 2026-12-10 · [GitHub](https://github.com/Needy1100/d2l-pytorch-crash-course) · [官网](https://github.com/Needy1100/d2l-pytorch-crash-course/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **D2L 学习者：读 PyTorch 代码前先懂的速成八讲**
 

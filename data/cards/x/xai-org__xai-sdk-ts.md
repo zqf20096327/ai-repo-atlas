@@ -1,6 +1,6 @@
 # xai-org/xai-sdk-ts
 
-⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@grok/sdk) · 组织维护
+⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@grok/sdk) · 组织维护
 
 **Grok/SpaceXSI API 的官方 TypeScript SDK：在 Node 中调用模型能力**
 

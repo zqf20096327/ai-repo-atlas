@@ -1,6 +1,6 @@
 # JGalego/awesome-vericoding
 
-⭐ 14 · Python · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/JGalego/awesome-vericoding) · [官网](https://jgalego.github.io/awesome-vericoding) · 个人维护
+⭐ 14 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/JGalego/awesome-vericoding) · [官网](https://jgalego.github.io/awesome-vericoding) · 个人维护
 
 **形式化验证代码资源清单：人工与 AI 生成代码+证明**
 

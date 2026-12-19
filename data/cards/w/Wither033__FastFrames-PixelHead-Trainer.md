@@ -1,6 +1,6 @@
 # Wither033/FastFrames-PixelHead-Trainer
 
-⭐ 8 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/FastFrames-PixelHead-Trainer) · [官网](https://huggingface.co/collections/pocis/fastframes-zero-vae-direct-pixelheads-comfyui-6b031df8e9212f8bae294154) · 个人维护 · 中文 README
+⭐ 9 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/FastFrames-PixelHead-Trainer) · [官网](https://huggingface.co/collections/pocis/fastframes-zero-vae-direct-pixelheads-comfyui-6b031df8e9212f8bae294154) · 个人维护 · 中文 README
 
 **为 ComfyUI 中 DiT 模型训练直接像素读取头的 PyTorch 工具包**
 

@@ -1,6 +1,6 @@
 # AyushPandey218/swift-speak
 
-⭐ 35 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AyushPandey218/swift-speak) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/AyushPandey218/swift-speak) · 个人维护
 
 **Windows 本地离线语音听写应用，按键说话即转文字**
 

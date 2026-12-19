@@ -1,6 +1,6 @@
 # currenjin/site-for-developers
 
-⭐ 1,242 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/currenjin/site-for-developers) · [官网](https://currenjin.github.io/site-for-developers/) · 个人维护
+⭐ 1,243 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/currenjin/site-for-developers) · [官网](https://currenjin.github.io/site-for-developers/) · 个人维护
 
 **开发者的首个书签：韩语开发资源与 AI 工具目录清单**
 

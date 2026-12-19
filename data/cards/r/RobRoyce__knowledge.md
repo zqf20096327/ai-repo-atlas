@@ -1,6 +1,6 @@
 # RobRoyce/knowledge
 
-⭐ 1,468 · TypeScript · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/RobRoyce/knowledge) · 个人维护
+⭐ 1,469 · TypeScript · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/RobRoyce/knowledge) · 个人维护
 
 **保存/搜索/探索网页文档并可用 LLM 对话的知识管理应用**
 

@@ -1,6 +1,6 @@
 # sangharshadhyeta/Strata-HotRod
 
-⭐ 116 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
+⭐ 117 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
 
 **在 12GB 显卡和低内存 PC 上以 SSD 分层加载运行大 MoE 模型的推理引擎**
 

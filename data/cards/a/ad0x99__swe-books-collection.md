@@ -1,6 +1,6 @@
 # ad0x99/swe-books-collection
 
-⭐ 70 · 推送 2026-11-04 · [GitHub](https://github.com/ad0x99/swe-books-collection) · 个人维护
+⭐ 71 · 推送 2026-11-04 · [GitHub](https://github.com/ad0x99/swe-books-collection) · 个人维护
 
 **软件工程书籍合集仓库，已归档且不再提供书籍**
 

@@ -1,6 +1,6 @@
 # byx020119/Shadowrocket-ADBlock-Rules-AI
 
-⭐ 25 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/byx020119/Shadowrocket-ADBlock-Rules-AI) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/byx020119/Shadowrocket-ADBlock-Rules-AI) · 个人维护 · 中文 README
 
 **面向中国大陆网络的 Shadowrocket 海外 AI 服务分流规则集**
 

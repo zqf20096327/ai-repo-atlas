@@ -1,6 +1,6 @@
 # awesome-mlss/awesome-mlss
 
-⭐ 3,039 · HTML · MIT · 推送 2026-12-16 · [GitHub](https://github.com/awesome-mlss/awesome-mlss) · [官网](https://awesome-mlss.com)
+⭐ 3,039 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/awesome-mlss/awesome-mlss) · [官网](https://awesome-mlss.com)
 
 **面向研究者的全球机器学习暑期学校截止日期追踪清单**
 

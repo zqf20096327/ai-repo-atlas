@@ -1,6 +1,6 @@
 # jimliddle/privatellmlens
 
-⭐ 33 · HTML · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/jimliddle/privatellmlens) · 个人维护
+⭐ 33 · HTML · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/jimliddle/privatellmlens) · 个人维护
 
 **零服务器单文件网页界面：本地使用 Ollama/llama.cpp 模型**
 

@@ -1,6 +1,6 @@
 # sanidhyy/companion-ai
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sanidhyy/companion-ai) · [官网](https://aicompanion.netlify.app/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sanidhyy/companion-ai) · [官网](https://aicompanion.netlify.app/) · 个人维护
 
 **Next.js SaaS 平台：创建并对话 AI 陪伴角色**
 

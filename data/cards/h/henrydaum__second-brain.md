@@ -1,44 +1,45 @@
 # henrydaum/second-brain
 
-⭐ 696 · Python · 推送 2026-12-18 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
+⭐ 698 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
 
-**自托管插件化 AI agent 框架，接入 LLM 执行多模态任务**
+**自托管的插件式 AI 代理系统，像操作系统一样组织代理能力**
 
-一个自托管的 AI agent 框架，自称 'AI agents 的操作系统'：核心是一个小型 kernel，负责插件契约、插件运行的沙箱、安全策略与插件装卸，其余能力全部以插件形式提供。通过 venv 安装源码后运行 main.py 启动终端前端或 headless 模式，并提供 Web 界面（localhost:8765）进行对话；使用前需在 Models 页面添加模型。开发文档包括 KERNEL.md、SDK.md 与 POLICY.md，数据（设置、已装插件、工作区、日志）存放在系统用户数据目录之外部路径。
+自托管的 AI 代理，采用微内核+插件架构：内核（约1万行标准库 Python）负责安全策略与调用链审计，浏览器、文件管理、聊天、代理循环、模型后端全部是可读可替换的插件。代理可在真实 Chrome 中浏览、后台执行定时任务、按需编写并热加载新插件。零第三方依赖、无 pip/npm 安装，需 Python 3.12+ 与 git，源码克隆后直接运行。支持 ChatGPT 计划登录或多家模型后端，含手机通知与 Web 界面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- kernel+插件架构：插件契约、沙箱 boxes、安全策略与装卸机制
-- 提供插件 SDK 与示例模板（docs/SDK.md、templates/）
-- 终端 REPL 与 Web 界面（localhost:8765）两种前端
-- README 明示需先在 Models 页面添加模型才能使用
+- 微内核架构：内核+插件，保存即热加载、删除即卸载
+- 代理与用户共享真实浏览器，可随时接管继续执行
+- 基于调用链的模块化安全策略（free/ask/never 三级裁决）
+- 零第三方依赖：仅标准库，直接对接各模型供应商 API
 
 ## 适用场景
 
-- 自托管一个可扩展插件的 AI agent 运行环境
-- 为 agent 编写自定义插件并遵循安全策略
-- 在终端或浏览器中通过消息平台多模态交互完成任务
+- 在自己电脑上运行可观测、可接管网页操作的 AI 助手
+- 通过对话让代理编写新插件扩展自身能力
+- 需要可控权限与审计的本地代理部署场景
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `浏览器自动化` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: A self-hosted AI agent built on a small *kernel* (the plugin contract, the SDK,
-> L26:  kernel/ the kernel; plugins import only its front door (from kernel import Plugin, capability)
+> L3: Second Brain is a self-hosted AI agent built like an operating system. This GitHub repository comes with two parts: 
+> L5: Second Brain comes with a set of bundled plugins that are an example of what can be built. The AI agent is a set of 
+> L13: **A browser you share with your agent.** The agent browses in a real Chrome on your computer, and you can watch the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bae277f1e080` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `24f19684e4d6` · [字段定义](../../DATASET.md)*

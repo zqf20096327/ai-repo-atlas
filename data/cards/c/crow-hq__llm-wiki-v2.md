@@ -2,15 +2,15 @@
 
 ⭐ 361 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/crow-hq/llm-wiki-v2) · [官网](https://crowllmwiki.com/llm-wiki/) · 组织维护
 
-**把文档与 agent 记忆整理成可编辑 Markdown 笔记的本地 wiki 引擎**
+**把文档与 agent 记忆变成可编辑的链接 Markdown 笔记 wiki 并引用作答**
 
-一个自托管的 Python 库（PyPI 包 llmwiki2），将文档和 AI agent 的记忆转成互相链接、可人工打开编辑的 Markdown 笔记 wiki。核心机制是小分类器决定归档位置与合并对象，LLM 仅负责撰写笔记与回答；文档修订/废止时建立更新链并使用现行版本。提供 MCP server（面向 Claude Code/Codex）、CLI、网页界面及桌面应用 Crow。回答引用笔记来源，可完全本地运行。
+Python 库（PyPI 包 llmwiki2），将文档与 agent 记忆整理为互相链接的 Markdown 笔记 wiki，用户可打开编辑每条笔记。关键机制：小分类器决定文件归类、合并与链接，LLM 只负责写笔记和答案；README 称较由 LLM 决策的模式每文档节省 63% LLM token。文档修订/撤销时建立更新弧，答案采用现行版本。自带 MCP 服务器（面向 Claude Code 与 Codex）、网页界面与 CLI，可接任意 provider 或用 Ollama 完全本地运行；崩溃时已确认写入落盘日志不丢失。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 小分类器做归档决策，LLM 只写笔记与回答（自称省 63% LLM token）
-- 磁盘日志持久化：进程被杀不丢失已确认的记忆，写入约 8 ms 返回
-- 支持文档修订/替换/废止的更新链，回答使用现行版本
-- 提供 MCP server、CLI、网页界面与桌面应用 Crow
+- 小分类器做归档决策、LLM 只写作，每文档省 63% LLM token（自述测量）
+- MCP 服务器接入 Claude Code 与 Codex，多 agent 共享一份记忆，remember 约 8ms 确认
+- 支持任意 provider 或经 Ollama 全本地运行，无 key 数据不出机
+- 文档修订/替换/撤销生成更新弧，答案引用现行版本笔记
 
 ## 适用场景
 
-- 把公司/团队文档建成可引用出处的知识 wiki
-- 为 Claude Code、Codex 或自有 agent 提供共享长期记忆
-- 在无网络、无 API key 的本地环境运行文档问答
-- 机器人记忆跨进程持久化（预览）
+- 把公司/团队的合同、报告、手册建成可引用作答的知识库
+- 给 Claude Code、Codex 或自建 agent 提供跨进程持久记忆
+- 在本地无 API key 环境下管理个人文档与笔记
+- 需要版本追踪的文档场景（修订、替代、撤销）
 
 ## 场景标签
 
-`Agent 记忆` `文档问答` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L30: It's a Python library you run yourself, the base for a brain for a company, a professional practice or one person, 
+> L7:  A small classifier decides where each thing goes and which note it merges into; the LLM only writes the notes and t
 > L31: tune by changing the models, the folders or how many notes an answer reads. It comes with an MCP server for Claude 
-> L92: Your documents and your agents' memories become one wiki of Markdown notes, filed into folders, linked, and cited i
+> L59:  Company and professional brain The documents of a team, a firm or a practice become a wiki that cites them in ever
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d5cd92aa2bbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `bdd7d5d2dfe9` · [字段定义](../../DATASET.md)*

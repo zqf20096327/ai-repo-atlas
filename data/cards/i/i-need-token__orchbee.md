@@ -1,6 +1,6 @@
 # i-need-token/orchbee
 
-⭐ 49 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
+⭐ 52 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
 
 **多 agent CLI 终端复用器：一个空间统一运行并编排各编码 agent**
 

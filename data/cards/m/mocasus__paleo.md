@@ -1,6 +1,6 @@
 # mocasus/paleo
 
-⭐ 22 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/mocasus/paleo) · [官网](https://github.com/mocasus/paleo) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/mocasus/paleo) · [官网](https://github.com/mocasus/paleo) · 个人维护 · 中文 README
 
 **给 LLM agent 省_token 的技能集：压缩输出、裁剪上下文、限定预算**
 

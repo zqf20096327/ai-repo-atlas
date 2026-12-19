@@ -1,6 +1,6 @@
 # huggingface/oppi
 
-⭐ 149 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
+⭐ 178 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
 
 **基于 Pi 1.2.0 并按排行榜发现优化工具与提示词的 agent 运行器**
 

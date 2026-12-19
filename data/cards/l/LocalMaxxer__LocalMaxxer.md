@@ -1,6 +1,6 @@
 # LocalMaxxer/LocalMaxxer
 
-⭐ 5 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
 
 **面向 8 GB GPU 用户的本地 Qwen 4 桌面推理应用**
 

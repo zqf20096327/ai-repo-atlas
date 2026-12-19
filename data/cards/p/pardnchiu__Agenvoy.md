@@ -1,16 +1,16 @@
 # pardnchiu/Agenvoy
 
-⭐ 751 · Go · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
+⭐ 746 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
 
-**本地常驻的 AI agent 工具：一句话交任务并自动建工具**
+**本地常驻 AI Agent 工具：一句话让模型执行任务并自建工具**
 
-以单个 Go 二进制运行的本地 agent harness：以 daemon 形式常驻用户自己的机器，把一句话请求拆解为步骤、调用或自动编写并沙箱测试工具，支持 cron/一次性定时任务、三层记忆、多模型按任务路由、本地文件检索（RAG）、Web 仪表盘实时语音（Gemini Live）。同时作为 MCP server，把工具库共享给 Claude Code、Codex 等 agent。数据与密钥保存在本地 SQLite 与 OS keychain，命令在 macOS sandbox-exec/Linux bubblewrap 沙箱中默认断网执行。
+以单个 Go 二进制运行的本地 agent harness：作为守护进程 24/7 在用户机器上运行，把对话请求拆解为步骤、调用或自动生成工具（沙盒测试后复用），并通过 MCP server 向 Claude Code、Codex 等其他 agent 共享工具库。支持一句话创建 cron 定时任务并推送结果到 Telegram/Discord、三层记忆、按任务路由多模型（含 OpenAI 兼容端点）、七点生命周期钩子与失败工具自我重写。会话与凭据留在本机 SQLite 与系统钥匙串，命令默认在 macOS sandbox-exec / Linux bwrap 沙盒中执行。支持 macOS/Linux 原生运行，Windows 经 WSL，Android 经内置 Terminal 或 Termux+Ubuntu。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 缺工具时自动查找无密钥公共 API 或编写、沙箱测试并注册新脚本工具
-- 内置 MCP server/client，工具库可与 Claude Code、Codex 等 agent 共享
-- 一句话创建定时任务并推送结果（Telegram/Discord），本地 daemon 无需开放入站端口
-- 三层记忆：上下文窗口、语义向量检索与 SQLite 全文归档
+- 无合适工具时自动调用无密钥公共 API 或编写、沙盒测试并注册新工具
+- 作为 MCP server，把全部沙盒工具共享给 Claude Code、Codex 等外部 agent
+- 一句话创建一次性/cron 定时任务，结果推送到 Telegram 与 Discord
+- 三层记忆：上下文窗口、语义向量检索、SQLite 全文归档
 
 ## 适用场景
 
-- 让 agent 查询实时天气、股价等数据并自动生成所需工具
-- 每天定时执行汇报类任务并把结果推送到 Telegram
-- 对本地文件做检索问答（如查找去年发票）
-- 多个 AI agent 共用同一套沙箱工具库
+- 让 agent 查询实时数据、整理本地文件、完成多步任务
+- 用一句话把重复工作变成定时自动化并推送结果
+- 为多个 AI agent 提供统一共享的工具库
+- 通过 Ollama/LM Studio 让提示词不出本机
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `RAG` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Your private, local AI agent — running 24/7 on your own machine
-> L110: Agenvoy is a Taiwan-developed AI Agent Harness by Pardn Chiu, built to turn conversation into completed work on yo
-> L116: - **Turns conversation into deliverable work** — Research live data, organize files, and complete multi-step tasks
+> L121: - **Connects models and external services freely** — Route models by task and configure image generation, STT, TTS
+> L229: OpenClaw, Hermes Agent, DeepSeek Harness and pi are TypeScript or Python projects; Agenvoy's core is a single Go b
+> L235: |Multi-model dispatch|Eleven providers behind one interface plus any OpenAI-compatible endpoint; each task is rout
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `33a9e5aadb04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3bfa2921b951` · [字段定义](../../DATASET.md)*

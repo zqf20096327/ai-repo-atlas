@@ -1,6 +1,6 @@
 # intenseye/intenseye-boun-workshop
 
-⭐ 34 · JavaScript · MIT · 推送 2026-02-04 · [GitHub](https://github.com/intenseye/intenseye-boun-workshop) · 组织维护
+⭐ 33 · JavaScript · MIT · 推送 2026-02-04 · [GitHub](https://github.com/intenseye/intenseye-boun-workshop) · 组织维护
 
 **浏览器内运行深度学习模型做情绪与性别识别的演示应用**
 

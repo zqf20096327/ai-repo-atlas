@@ -1,6 +1,6 @@
 # Lkkisme/winglide
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lkkisme/winglide) · [官网](https://winglide.dev/) · 个人维护 · 中文 README
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lkkisme/winglide) · [官网](https://winglide.dev/) · 个人维护 · 中文 README
 
 **MCP 服务器：后台自动化 Windows 应用，不占用鼠标**
 

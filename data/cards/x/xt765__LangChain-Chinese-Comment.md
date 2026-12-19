@@ -1,6 +1,6 @@
 # xt765/LangChain-Chinese-Comment
 
-⭐ 21 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/xt765/LangChain-Chinese-Comment) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/xt765/LangChain-Chinese-Comment) · 个人维护 · 中文 README
 
 **LangChain 源码中文注释与文档库，助中文开发者理解框架实现**
 

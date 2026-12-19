@@ -1,6 +1,6 @@
 # dluci8441-a11y/Klear
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/dluci8441-a11y/Klear) · [官网](https://dluci8441-a11y.github.io/Klear/) · 个人维护 · 中文 README
+⭐ 6 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/dluci8441-a11y/Klear) · [官网](https://dluci8441-a11y.github.io/Klear/) · 个人维护 · 中文 README
 
 **macOS 隐私优先清理工具：零永久删除、零 sudo、零后台进程**
 

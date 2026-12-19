@@ -1,6 +1,6 @@
 # lobehub/lobe-live2d-editor
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lobehub/lobe-live2d-editor) · [官网](https://live2d.lobehub.com/) · 组织维护 · 中文 README
+⭐ 88 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lobehub/lobe-live2d-editor) · [官网](https://live2d.lobehub.com/) · 组织维护 · 中文 README
 
 **把一张角色立绘在浏览器里变成可动的 Live2D 风格模型**
 

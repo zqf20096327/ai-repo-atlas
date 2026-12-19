@@ -1,6 +1,6 @@
 # BayMaax-0527/Veloom
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/BayMaax-0527/Veloom) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/BayMaax-0527/Veloom) · 个人维护 · 中文 README
 
 **面向个人用户的本地优先桌面 Agent 工作台与主动助理**
 

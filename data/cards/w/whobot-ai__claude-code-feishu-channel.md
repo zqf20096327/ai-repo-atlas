@@ -1,6 +1,6 @@
 # whobot-ai/claude-code-feishu-channel
 
-⭐ 27 · TypeScript · 推送 2026-03-22 · [GitHub](https://github.com/whobot-ai/claude-code-feishu-channel) · 组织维护 · 中文 README
+⭐ 26 · TypeScript · 推送 2026-03-22 · [GitHub](https://github.com/whobot-ai/claude-code-feishu-channel) · 组织维护 · 中文 README
 
 **连接飞书与 Claude Code 的 Channel 插件：飞书消息直达本地会话**
 

@@ -1,6 +1,6 @@
 # 0Chencc/clawgod
 
-⭐ 2,388 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/0Chencc/clawgod) · [官网](http://clawgod.0chen.cc) · 个人维护 · 中文 README
+⭐ 2,387 · JavaScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/0Chencc/clawgod) · [官网](http://clawgod.0chen.cc) · 个人维护 · 中文 README
 
 **给官方 Claude Code 打运行时补丁：解锁功能并增强隐私防护**
 

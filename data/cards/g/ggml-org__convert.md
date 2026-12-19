@@ -1,6 +1,6 @@
 # ggml-org/convert
 
-⭐ 85 · Shell · 推送 2026-12-18 · [GitHub](https://github.com/ggml-org/convert) · [官网](https://huggingface.co/ggml-org) · 组织维护
+⭐ 87 · Shell · 推送 2026-12-19 · [GitHub](https://github.com/ggml-org/convert) · [官网](https://huggingface.co/ggml-org) · 组织维护
 
 **将模型批量转换为 GGUF 并上传 Hugging Face 的自动化流水线**
 

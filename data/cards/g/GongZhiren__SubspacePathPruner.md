@@ -1,6 +1,6 @@
 # GongZhiren/SubspacePathPruner
 
-⭐ 34 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GongZhiren/SubspacePathPruner) · [官网](https://gongzhiren.github.io/SubspacePathPruner-website/) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GongZhiren/SubspacePathPruner) · [官网](https://gongzhiren.github.io/SubspacePathPruner-website/) · 组织维护
 
 **给 LLM 做推理时免训练结构化剪枝的工具**
 

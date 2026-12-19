@@ -1,6 +1,6 @@
 # fancydirty/mediary-scout
 
-⭐ 2,109 · TypeScript · 0BSD · 推送 2026-12-18 · [GitHub](https://github.com/fancydirty/mediary-scout) · [官网](https://mediaryscout.app) · 个人维护 · 中文 README
+⭐ 2,116 · TypeScript · 0BSD · 推送 2026-12-18 · [GitHub](https://github.com/fancydirty/mediary-scout) · [官网](https://mediaryscout.app) · 个人维护 · 中文 README
 
 **给自建网盘用户的 AI agent 自动追更与媒体库整理工具**
 

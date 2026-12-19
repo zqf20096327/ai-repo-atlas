@@ -1,6 +1,6 @@
 # bzsanti/oxidizePdf
 
-⭐ 199 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bzsanti/oxidizePdf) · [官网](https://bzsanti.github.io/oxidizePdf/) · 个人维护
+⭐ 200 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bzsanti/oxidizePdf) · [官网](https://bzsanti.github.io/oxidizePdf/) · 个人维护
 
 **纯 Rust 实现的 PDF 工具库，为 AI/RAG 提供结构感知分块**
 

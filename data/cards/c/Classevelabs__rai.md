@@ -1,6 +1,6 @@
 # Classevelabs/rai
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Classevelabs/rai) · [官网](https://classeve.com/public/rai) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Classevelabs/rai) · [官网](https://classeve.com/public/rai) · 组织维护
 
 **纯 Rust 的 CPU-only LLM 推理引擎，4-bit 量化，自带 HTTP/MCP 服务**
 

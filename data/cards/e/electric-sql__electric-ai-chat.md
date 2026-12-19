@@ -1,6 +1,6 @@
 # electric-sql/electric-ai-chat
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/electric-sql/electric-ai-chat) · [官网](https://electric-sql.com/blog/2025/04/09/building-ai-apps-on-sync) · 组织维护
+⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/electric-sql/electric-ai-chat) · [官网](https://electric-sql.com/blog/2025/04/09/building-ai-apps-on-sync) · 组织维护
 
 **基于 Electric 同步引擎的多用户多 Agent 协作 AI 聊天演示应用**
 

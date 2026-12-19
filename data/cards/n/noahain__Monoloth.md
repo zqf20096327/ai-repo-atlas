@@ -1,6 +1,6 @@
 # noahain/Monoloth
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/noahain/Monoloth) · [官网](https://noahain.xyz/projects/monoloth) · 个人维护
+⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/noahain/Monoloth) · [官网](https://noahain.xyz/projects/monoloth) · 个人维护
 
 **把 OpenCode、Claude Code 等 CLI agent 包进桌面窗口的启动器外壳**
 

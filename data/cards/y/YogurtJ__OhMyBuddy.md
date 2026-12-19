@@ -1,6 +1,6 @@
 # YogurtJ/OhMyBuddy
 
-⭐ 94 · JavaScript · ISC · 推送 2026-12-15 · [GitHub](https://github.com/YogurtJ/OhMyBuddy) · [官网](https://github.com/YogurtJ/OhMyBuddy#readme) · 个人维护 · 中文 README
+⭐ 95 · JavaScript · ISC · 推送 2026-12-15 · [GitHub](https://github.com/YogurtJ/OhMyBuddy) · [官网](https://github.com/YogurtJ/OhMyBuddy#readme) · 个人维护 · 中文 README
 
 **自托管的个人 AI 助理：跨设备访问、可记忆、可接入微信**
 

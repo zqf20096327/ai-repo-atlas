@@ -1,6 +1,6 @@
 # Phoenix0531-sudo/tidy-skill
 
-⭐ 19 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/Phoenix0531-sudo/tidy-skill) · [官网](https://phoenix0531-sudo.github.io/tidy-skill/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/Phoenix0531-sudo/tidy-skill) · [官网](https://phoenix0531-sudo.github.io/tidy-skill/) · 个人维护 · 中文 README
 
 **给 AI Agent 的工作区卫生治理技能：审计、分类、安全清理留痕文件**
 

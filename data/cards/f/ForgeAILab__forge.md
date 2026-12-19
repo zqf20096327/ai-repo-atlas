@@ -1,6 +1,6 @@
 # ForgeAILab/forge
 
-⭐ 30 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ForgeAILab/forge) · [官网](https://forgeailab.github.io/) · 组织维护
+⭐ 30 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ForgeAILab/forge) · [官网](https://forgeailab.github.io/) · 组织维护
 
 **自托管控制平面：多 coding agent 在同一仓库协作与任务治理**
 

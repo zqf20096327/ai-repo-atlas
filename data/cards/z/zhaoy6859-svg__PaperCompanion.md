@@ -1,6 +1,6 @@
 # zhaoy6859-svg/PaperCompanion
 
-⭐ 6 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zhaoy6859-svg/PaperCompanion) · [官网](https://github.com/zhaoy6859-svg/PaperCompanion/releases/latest) · 个人维护 · 中文 README
+⭐ 6 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zhaoy6859-svg/PaperCompanion) · [官网](https://github.com/zhaoy6859-svg/PaperCompanion/releases/latest) · 个人维护 · 中文 README
 
 **给论文精读者的 macOS/Windows 桌面 App：PDF 阅读+AI 问答+LaTeX 译文**
 

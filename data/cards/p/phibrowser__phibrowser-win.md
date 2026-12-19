@@ -1,6 +1,6 @@
 # phibrowser/phibrowser-win
 
-⭐ 74 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/phibrowser/phibrowser-win) · [官网](https://phibrowser.com) · 组织维护
+⭐ 74 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/phibrowser/phibrowser-win) · [官网](https://phibrowser.com) · 组织维护
 
 **面向 Windows 用户的本地优先原生 Chromium 浏览器**
 

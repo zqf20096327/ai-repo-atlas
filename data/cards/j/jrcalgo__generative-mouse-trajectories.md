@@ -1,6 +1,6 @@
 # jrcalgo/generative-mouse-trajectories
 
-⭐ 16 · Rust · MIT · 推送 2026-08-01 · [GitHub](https://github.com/jrcalgo/generative-mouse-trajectories) · [官网](https://crates.io/crates/mouse-collection-environment) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-08-01 · [GitHub](https://github.com/jrcalgo/generative-mouse-trajectories) · [官网](https://crates.io/crates/mouse-collection-environment) · 个人维护
 
 **采集并生成拟真鼠标轨迹的 GAN 系统**
 

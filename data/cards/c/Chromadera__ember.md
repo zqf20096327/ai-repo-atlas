@@ -1,6 +1,6 @@
 # Chromadera/ember
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Chromadera/ember) · 个人维护
+⭐ 6 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Chromadera/ember) · 个人维护
 
 **AMD RDNA GPU 上运行 Qwen 模型的推理引擎**
 

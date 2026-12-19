@@ -1,6 +1,6 @@
 # AthenaCore/AwesomeResponsibleAI
 
-⭐ 160 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AthenaCore/AwesomeResponsibleAI) · 组织维护
+⭐ 160 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AthenaCore/AwesomeResponsibleAI) · 组织维护
 
 **负责任 AI 研究与资源的学术文献策展清单**
 

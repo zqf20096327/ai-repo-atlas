@@ -1,6 +1,6 @@
 # microsoft/onnxruntime-genai
 
-⭐ 13 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/onnxruntime-genai) · 组织维护
+⭐ 14 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/onnxruntime-genai) · 组织维护
 
 **微软的生成式 AI 推理运行时：在设备上运行 LLM**
 

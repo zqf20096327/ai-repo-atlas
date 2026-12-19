@@ -1,6 +1,6 @@
 # QingYunA/answer-me-with-html
 
-⭐ 7,026 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/QingYunA/answer-me-with-html) · [官网](https://answer-me-with-html.com/) · 个人维护 · 中文 README
+⭐ 7,040 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/QingYunA/answer-me-with-html) · [官网](https://answer-me-with-html.com/) · 个人维护 · 中文 README
 
 **让 AI Agent 用一页可读 HTML 回答复杂问题的技能**
 

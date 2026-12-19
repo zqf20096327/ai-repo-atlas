@@ -1,6 +1,6 @@
 # introfini/ZotSeek
 
-⭐ 250 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
+⭐ 250 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
 
 **给 Zotero 用户的本地语义文献搜索插件，带 MCP 服务**
 

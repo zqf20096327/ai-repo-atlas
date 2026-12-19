@@ -1,6 +1,6 @@
 # adsorgcn/DeepSeekHarness
 
-⭐ 25 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/adsorgcn/DeepSeekHarness) · [官网](https://dsh.ilang.guide/) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/adsorgcn/DeepSeekHarness) · [官网](https://dsh.ilang.guide/) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 用户提供记忆、教程、一键安装与技能库的工具包**
 

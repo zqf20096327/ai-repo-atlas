@@ -1,6 +1,6 @@
 # Menghuan1918/drawio2go
 
-⭐ 240 · TypeScript · MIT · 推送 2026-01-04 · [GitHub](https://github.com/Menghuan1918/drawio2go) · [官网](https://drawio2go.vercel.app) · 个人维护 · 中文 README
+⭐ 241 · TypeScript · MIT · 推送 2026-01-04 · [GitHub](https://github.com/Menghuan1918/drawio2go) · [官网](https://drawio2go.vercel.app) · 个人维护 · 中文 README
 
 **带 AI 协作绘图的 DrawIO 编辑器（Electron/Web）**
 

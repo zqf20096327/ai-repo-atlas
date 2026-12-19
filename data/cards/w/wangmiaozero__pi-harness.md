@@ -1,10 +1,10 @@
 # wangmiaozero/pi-harness
 
-⭐ 384 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/wangmiaozero/pi-harness) · [官网](https://wangmiaozero.github.io/pi-harness-website/) · 个人维护 · 中文 README
+⭐ 385 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/wangmiaozero/pi-harness) · [官网](https://wangmiaozero.github.io/pi-harness-website/) · 个人维护 · 中文 README
 
-**Pi Coding Agent 的桌面运维工作台：可观测、治理与多 Agent 编排**
+**为 Pi Coding Agent 提供桌面工作台：可观测、治理与多 Agent 编排**
 
-围绕 Pi Coding Agent 构建的 Electron 桌面应用，Pi 本体仍负责 Agent 执行循环、会话、上下文、工具与模型，Pi-Harness 在其上提供 Runs/Trace/Replay 运行观测、工具策略与预算控制、检查点与恢复、评估与回归基线，以及基于任务依赖图和多 Worktree 隔离的多 Agent 团队编排。另含通用会话历史浏览（聚合多种编码 Agent 的历史）、项目架构图与 Git/文件编辑。安装包自带 Pi 与 Node.js，覆盖 macOS/Windows/Linux，macOS 为 ad-hoc 签名、Windows 安装包未签名。
+围绕 Pi Coding Agent 的桌面应用（Electron），Pi 负责执行 agent 循环、会话、工具与模型，Pi-Harness 在其上提供可视化工作区：运行记录、Trace、Replay、评估与回归基线；通过 Policy、Budget、Checkpoints、Recovery 管理工具权限与花费并支持恢复/分叉/重试；以 Agent Teams 与 Task DAG 协调多个 Pi agent 并用 Worktree 隔离改动。另提供跨工具会话历史浏览（Claude Code、Codex、Cursor、Gemini CLI 等）、项目架构图与 Git 工具。安装器捆绑 Pi 与 Node.js，支持 macOS/Windows/Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Runs、Trace、Replay 与 Run Compare 的运行记录与失败取证
-- 工具策略、每轮预算、检查点与恢复点管理
-- 带任务依赖、结果传递、评审门与 Worktree 隔离的多 Agent 编排
-- 聚合 Claude Code/Codex/Cursor/Gemini CLI 等会话历史的浏览
+- Runs/Trace/Replay/Run Compare 记录并对比每次 agent 运行
+- Policy、Budget、Checkpoints 与 Recovery 支持恢复、分叉或重试
+- Agent Teams 与 Task DAG 依赖调度、结果传递与 Worktree 隔离
+- 统一浏览 Claude Code、Codex、Cursor、Gemini CLI 等会话历史
 
 ## 适用场景
 
-- 在真实项目上查看每次 Pi 运行实际做了什么并从记录中排查失败
-- 出错时从检查点恢复、分叉或重试 Agent 工作
-- 把大任务拆给多个 Pi Agent 并管理依赖与变更隔离
-- 在一个窗口集中管理多个编码 Agent 的对话历史
+- 在真实项目上查看每次 Pi agent 运行做了什么、失败时回溯
+- 把大任务拆给多个 Pi agent，管理依赖与评审门槛
+- 为 agent 运行设置工具权限与花费预算
+- 汇总多个编码工具的会话历史统一检索
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6: Pi still runs every agent. Pi-Harness adds the workspace, run history, recovery and agent teams around it,
-> L29: - **Stay on native Pi**: Pi runs the agent loop, sessions, context, tools, models and thinking. Pi-Harness manages 
+> L5: **Observe, control, and orchestrate native Pi agents in one desktop workspace.**
+> L24: Pi Coding Agent works well in a terminal. On real projects you soon want more: to see what each run actually did, t
+> L30: - **Stay on native Pi**: Pi runs the agent loop, sessions, context, tools, models and thinking. Pi-Harness manages 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `37d715cb7fb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `16cf273e4864` · [字段定义](../../DATASET.md)*

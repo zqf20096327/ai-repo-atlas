@@ -1,6 +1,6 @@
 # JingHao-Leon/TrendRadar
 
-⭐ 44 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/JingHao-Leon/TrendRadar) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/JingHao-Leon/TrendRadar) · 个人维护 · 中文 README
 
 **聚合微博/知乎/B站热点并做情感趋势分析的CLI工具**
 

@@ -1,6 +1,6 @@
 # yuukidach/wayper
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yuukidach/wayper) · [官网](https://yuukidach.github.io/wayper/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yuukidach/wayper) · [官网](https://yuukidach.github.io/wayper/) · 个人维护 · 中文 README
 
 **桌面壁纸管理器：自动下载/轮换 Wallhaven 壁纸，可被 AI 助手控制**
 

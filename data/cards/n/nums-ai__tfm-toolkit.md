@@ -1,6 +1,6 @@
 # nums-ai/tfm-toolkit
 
-⭐ 4 · Python · 推送 2026-12-17 · [GitHub](https://github.com/nums-ai/tfm-toolkit) · 组织维护
+⭐ 4 · Python · 推送 2026-12-19 · [GitHub](https://github.com/nums-ai/tfm-toolkit) · 组织维护
 
 **为 AI agent 与研究者提供表格基础模型的上下文工程与可解释性工具包**
 

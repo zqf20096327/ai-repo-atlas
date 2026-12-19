@@ -1,6 +1,6 @@
 # PyModel/antigravity-mcp
 
-⭐ 156 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 组织维护
+⭐ 157 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 组织维护
 
 **把 Pi/OpenCode/Codex/Claude Code 通过 MCP 接入 Gemini 的桥接服务器**
 

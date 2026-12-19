@@ -1,10 +1,10 @@
 # voxelmorph/voxelmorph
 
-⭐ 2,768 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/voxelmorph/voxelmorph) · 组织维护
+⭐ 2,768 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/voxelmorph/voxelmorph) · 组织维护
 
-**面向医学影像配准的学习库，供研究者训练/运行形变配准模型**
+**给医学影像研究者提供无监督学习的图像配准库**
 
-VoxelMorph 是基于学习的图像对齐/配准通用库，核心为无监督学习的形变配准网络（CVPR/MICCAI 版本），支持微分同胚速度场积分、仿射与稠密形变、概率配准、模板（图谱）构建，以及无需真实数据的 SynthMorph 训练策略。提供预训练模型、register.py 两图配准脚本、Dice 测试脚本与多个教程。数据支持 NIfTI/MGZ/npz 格式。当前主分支为 PyTorch 开发版，接口可能变动，稳定 TensorFlow 版本在 dev-tensorflow 分支。以 pip 包与源码方式提供，面向影像研究与开发者。
+面向图像对齐/配准与形变建模的通用库，主分支为 PyTorch 实现（开发中，接口可能变动），稳定版需切换到 dev-tensorflow 分支。提供 pip 安装、预训练模型、训练脚本、双图配准脚本 register.py 以及基于 Dice 分数的测试脚本；支持 NIfTI/MGZ/npz 数据格式、无监督或半监督损失、diffeomorphic 形变场积分与仿射配准，附 SynthMorph、模板构建等多个教程。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ VoxelMorph 是基于学习的图像对齐/配准通用库，核心为无监督�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 无监督学习形变图像配准（CVPR/MICCAI 网络）
-- SynthMorph：无需采集数据即可训练配准网络
-- 提供预训练模型、训练/配准/Dice 测试脚本
-- 支持 N 维仿射与稠密形变、微分同胚积分与模板构建
+- 提供预训练模型与训练/配准/测试脚本（train.py、register.py、test.py）
+- 支持无监督与半监督学习，数据格式为 NIfTI/MGZ/npz
+- 包含 SynthMorph 无需真实影像数据的配准训练策略
+- 空间变换层支持 N 维仿射与稠密变换、线性/最近邻插值
 
 ## 适用场景
 
-- 配准两张医学影像并输出变形后图像与形变场
-- 在自己的数据集上训练影像配准网络
-- 构建无条件/条件可变形图谱（模板）
-- 跨模态（CT 到 MRI）配准
+- 将受试者脑部影像配准到图谱（atlas）空间
+- 用自己的医学影像数据集训练定制配准模型
+- 构建无条件或条件形变模板
+- 跨模态（CT-to-MRI）配准实验
 
 ## 场景标签
 
-`模型训练` `图像视频处理` · 领域:感知与多模态
+ · 领域:医学影像/计算机视觉
 
 ## 证据(README 行号)
 
 > L3: **VoxelMorph** is a general purpose library for learning-based tools for alignment/registration, and more generally 
-> L66: If you would like to train your own model, you will likely need to customize some of the data-loading code in `voxe
-> L81: ./scripts/tf/register.py --moving moving.nii.gz --fixed atlas.nii.gz --moved warped.nii.gz --model model.h5 --gpu 0
+> L68: For a given image list file `/images/list.txt` and output directory `/models/output`, the following script will tra
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2b3f9329edc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6024f607cd42` · [字段定义](../../DATASET.md)*

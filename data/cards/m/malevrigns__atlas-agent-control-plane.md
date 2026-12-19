@@ -1,6 +1,6 @@
 # malevrigns/atlas-agent-control-plane
 
-⭐ 93 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/malevrigns/atlas-agent-control-plane) · [官网](https://github.com/malevrigns/atlas-agent-control-plane/blob/main/README.md) · 个人维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/malevrigns/atlas-agent-control-plane) · [官网](https://github.com/malevrigns/atlas-agent-control-plane/blob/main/README.md) · 个人维护 · 中文 README
 
 **可审计 AI agent 控制平面：证据记忆、工具门禁与检查点恢复**
 

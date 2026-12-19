@@ -1,6 +1,6 @@
 # ai-job-search-dev/ai-job-search
 
-⭐ 76,520 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ai-job-search-dev/ai-job-search) · 个人维护
+⭐ 76,590 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ai-job-search-dev/ai-job-search) · 个人维护
 
 **基于 Claude Code 的本地求职申请框架：评估职位、定制简历与求职信**
 

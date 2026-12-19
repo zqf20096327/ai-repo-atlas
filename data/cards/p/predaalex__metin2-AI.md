@@ -1,6 +1,6 @@
 # predaalex/metin2-AI
 
-⭐ 14 · Python · 推送 2026-08-30 · [GitHub](https://github.com/predaalex/metin2-AI) · 个人维护
+⭐ 15 · Python · 推送 2026-08-30 · [GitHub](https://github.com/predaalex/metin2-AI) · 个人维护
 
 **Metin2 游戏自动挖矿脚本：OpenCV+Tesseract 检测拾取矿石**
 

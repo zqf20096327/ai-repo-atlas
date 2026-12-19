@@ -1,6 +1,6 @@
 # wenflow-org/wenflow
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
 
 **可自托管的 AI 原生学习平台：从目标澄清到复习闭环**
 

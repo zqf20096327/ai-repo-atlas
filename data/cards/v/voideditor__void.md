@@ -1,45 +1,44 @@
 # voideditor/void
 
-⭐ 28,693 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
+⭐ 28,680 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
 
-**开源 AI 代码编辑器：在代码库上运行 AI agent**
+**给开发者的编码 agent 聊天桌面应用，每会话独立 git worktree**
 
-基于 VS Code 仓库 fork 的桌面应用，用户可在代码库上使用 AI agent、对变更做 checkpoint 与可视化，并接入任意模型或本地托管模型；消息直接发送给模型提供商，产品声明不保留用户数据。仓库包含桌面应用完整源码，提供代码库指南与贡献指南，并说明其扩展 VS Code 构建流水线（React + Tailwind）、自建 AI provider 支持自动补全（FIM）、以及打包签名与自动更新的 GitHub Actions 流程。
+Electron 桌面应用：以侧栏管理项目与 git worktree，用户以 spec 逐项下达任务，agent 在各自 worktree 中读写文件、运行 shell 与后台任务、使用终端和浏览器面板、启动子 agent；文件改动与命令默认需先确认。会话通过 Vercel AI SDK 接入 models.dev 目录中的任意 provider，支持 API key、AWS/Google/Azure 云凭证及本地 Ollama、LM Studio、vLLM。worktree 由 copy-on-write 克隆生成，附带 node_modules 与缓存。需登录 Void 账户，内置遥测可关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在代码库上使用 AI agent，并对变更做 checkpoint 与可视化
-- 可接入任意模型或本地托管模型，消息直达提供商且声明不保留用户数据
-- 基于 VS Code 仓库 fork，自建 AI provider 支持 FIM 自动补全
-- EditCodeService 支持以流式 diff 展示代码编辑
+- 每个聊天 agent 在独立 git worktree 中工作，copy-on-write 克隆复用 node_modules 与缓存
+- 经 Vercel AI SDK 接入 models.dev 目录内任意 provider，含本地 Ollama/LM Studio/vLLM 与 OpenAI 兼容 API
+- agent 可读写文件、运行命令与后台任务、使用终端与浏览器面板、启动子 agent
+- Apple silicon 上支持系统级本地语音听写，音频不上传
 
 ## 适用场景
 
-- 在编辑器中让 AI agent 修改我的代码库
-- 接入自己的模型或本地模型来辅助编码
-- 基于其开源改动构建自己的 VS Code 变体
+- 用 spec 逐项驱动编码 agent 并行处理任务
+- 在隔离 worktree 中审查 agent 的未提交改动
+- 通过本地模型离线运行编码 agent
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L10: Use AI agents on your codebase, checkpoint and visualize changes, and bring any model or host locally. Void sends m
-> L12: This repo contains the full sourcecode for Void's Desktop app. If you're new, welcome!
-> L22: Void is a fork of the vscode repository. For a guide to our codebase, see VOID_CODEBASE_GUIDE.
+> L9: A desktop app for chats with coding agents, each working in its own git worktree. Write what you want as a spec, an 
+> L24: |`apps/desktop`|Electron app (React renderer): a sidebar of projects, each with a folder (a git repository) or none
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `b5b96cf6e8f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3df5a216a705` · [字段定义](../../DATASET.md)*

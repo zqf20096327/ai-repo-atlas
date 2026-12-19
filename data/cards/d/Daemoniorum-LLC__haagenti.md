@@ -1,6 +1,6 @@
 # Daemoniorum-LLC/haagenti
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Daemoniorum-LLC/haagenti) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Daemoniorum-LLC/haagenti) · 组织维护
 
 **Rust 压缩库：用张量压缩在单消费级 GPU 上跑 70B+ 模型**
 

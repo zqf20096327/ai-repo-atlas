@@ -1,6 +1,6 @@
 # BeterXie/ai_price_radar
 
-⭐ 75 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/BeterXie/ai_price_radar) · [官网](https://ai.pricememo.cn/) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BeterXie/ai_price_radar) · [官网](https://ai.pricememo.cn/) · 个人维护 · 中文 README
 
 **AI 订阅商品公开报价聚合与价格追踪平台**
 

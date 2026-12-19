@@ -1,6 +1,6 @@
 # agustin18/fastapi-stream-lease
 
-⭐ 10 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/agustin18/fastapi-stream-lease) · [官网](https://pypi.org/project/fastapi-stream-lease/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/agustin18/fastapi-stream-lease) · [官网](https://pypi.org/project/fastapi-stream-lease/) · 个人维护
 
 **为 FastAPI/Starlette 限流并发 SSE/LLM 流的 Redis 租约管理库**
 

@@ -1,6 +1,6 @@
 # maximpri/mlxtop
 
-⭐ 167 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
+⭐ 167 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
 **本地 LLM 推理性能监控工具：诊断慢因并给出建议**
 

@@ -1,6 +1,6 @@
 # DayuanJiang/next-ai-draw-io
 
-⭐ 37,623 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DayuanJiang/next-ai-draw-io) · [官网](https://next-ai-drawio.jiang.jp/) · 个人维护 · 中文 README
+⭐ 37,630 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DayuanJiang/next-ai-draw-io) · [官网](https://next-ai-drawio.jiang.jp/) · 个人维护 · 中文 README
 
 **用对话生成和编辑 draw.io 图表的工具，支持 Web/桌面/MCP**
 

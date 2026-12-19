@@ -1,6 +1,6 @@
 # SpeedHQ/RaceIQ
 
-⭐ 56 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SpeedHQ/RaceIQ) · [官网](https://getraceiq.com) · 个人维护
+⭐ 59 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/SpeedHQ/RaceIQ) · [官网](https://getraceiq.com) · 个人维护
 
 **开源模拟赛车遥测与圈速分析应用，含 AI 教练**
 

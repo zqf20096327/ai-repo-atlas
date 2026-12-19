@@ -1,6 +1,6 @@
 # datawhalechina/agentic-robotics
 
-⭐ 43 · Python · 推送 2026-12-18 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
+⭐ 44 · Python · 推送 2026-12-18 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
 
 **面向工程师与学生的机器人智能体中文教程：原理、仿真与实战**
 

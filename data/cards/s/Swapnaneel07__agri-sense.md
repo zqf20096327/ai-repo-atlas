@@ -1,6 +1,6 @@
 # Swapnaneel07/agri-sense
 
-⭐ 3 · Python · 推送 2026-11-05 · [GitHub](https://github.com/Swapnaneel07/agri-sense) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向精准农业深度学习课程的多页 Streamlit 推理仪表盘**
 

@@ -1,6 +1,6 @@
 # MaxFreedomPollard/Compartment
 
-⭐ 471 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/MaxFreedomPollard/Compartment) · [官网](https://maxfreedompollard.github.io/Compartment/) · 个人维护
+⭐ 470 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/MaxFreedomPollard/Compartment) · [官网](https://maxfreedompollard.github.io/Compartment/) · 个人维护
 
 **给 AI agent 的加密离线本地记忆库，MCP 接入多客户端**
 

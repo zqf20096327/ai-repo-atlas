@@ -1,6 +1,6 @@
 # metiutek/editorvideo-ai
 
-⭐ 49 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护
 
 **AI 可代替你操作的非线性视频编辑器，本地 ffmpeg 运行**
 

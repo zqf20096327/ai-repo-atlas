@@ -1,6 +1,6 @@
 # lewiswigmore/open-wire
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lewiswigmore/open-wire) · [官网](https://marketplace.visualstudio.com/items?itemName=lewiswigmore.open-wire) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lewiswigmore/open-wire) · [官网](https://marketplace.visualstudio.com/items?itemName=lewiswigmore.open-wire) · 个人维护
 
 **把 VS Code 已注册的语言模型以 OpenAI 兼容 REST API 暴露给本机调用者**
 

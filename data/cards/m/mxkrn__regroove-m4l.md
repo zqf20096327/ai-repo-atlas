@@ -1,6 +1,6 @@
 # mxkrn/regroove-m4l
 
-⭐ 36 · Max · 推送 2025-12-23 · [GitHub](https://github.com/mxkrn/regroove-m4l) · [官网](https://koil.re/regroove) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Max for Live 设备：用深度学习生成带律动表现力的鼓节奏**
 

@@ -1,6 +1,6 @@
 # bilalabic/awesome-turkish-datasets
 
-⭐ 11 · JavaScript · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/bilalabic/awesome-turkish-datasets) · [官网](https://bilalabic.github.io/awesome-turkish-datasets/) · 个人维护
+⭐ 12 · JavaScript · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/bilalabic/awesome-turkish-datasets) · [官网](https://bilalabic.github.io/awesome-turkish-datasets/) · 个人维护
 
 **土耳其语数据集核验目录：覆盖 NLP、语音、视觉与 OCR**
 

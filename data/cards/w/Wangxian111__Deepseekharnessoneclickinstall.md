@@ -1,6 +1,6 @@
 # Wangxian111/Deepseekharnessoneclickinstall
 
-⭐ 13 · PowerShell · 推送 2026-08-16 · [GitHub](https://github.com/Wangxian111/Deepseekharnessoneclickinstall) · 个人维护 · 中文 README
+⭐ 14 · PowerShell · 推送 2026-08-16 · [GitHub](https://github.com/Wangxian111/Deepseekharnessoneclickinstall) · 个人维护 · 中文 README
 
 **Windows 用户一键安装 DeepSeek Harness 的便携安装器**
 

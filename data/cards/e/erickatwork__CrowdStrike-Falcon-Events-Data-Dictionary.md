@@ -1,6 +1,6 @@
 # erickatwork/CrowdStrike-Falcon-Events-Data-Dictionary
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/erickatwork/CrowdStrike-Falcon-Events-Data-Dictionary) · [官网](https://docs.crowdstrike.com/r/en-US/sensormap.ftmap) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/erickatwork/CrowdStrike-Falcon-Events-Data-Dictionary) · [官网](https://docs.crowdstrike.com/r/en-US/sensormap.ftmap) · 个人维护
 
 **Falcon 传感器事件数据字典：CSV/Markdown 机器可读版（998 事件）**
 

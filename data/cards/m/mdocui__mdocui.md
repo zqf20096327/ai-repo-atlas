@@ -1,6 +1,6 @@
 # mdocui/mdocui
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mdocui/mdocui) · [官网](https://mdocui.github.io) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mdocui/mdocui) · [官网](https://mdocui.github.io) · 个人维护
 
 **让 LLM 输出流中嵌入交互式 UI 组件的 React 渲染库**
 

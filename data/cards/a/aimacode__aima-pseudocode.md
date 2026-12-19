@@ -1,6 +1,6 @@
 # aimacode/aima-pseudocode
 
-⭐ 924 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-pseudocode) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 925 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-pseudocode) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法伪代码的 Markdown 编目，链接各语言实现**
 

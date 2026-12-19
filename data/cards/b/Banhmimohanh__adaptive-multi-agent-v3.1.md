@@ -1,6 +1,6 @@
 # Banhmimohanh/adaptive-multi-agent-v3.1
 
-⭐ 5 · Python · 推送 2026-12-16 · [GitHub](https://github.com/Banhmimohanh/adaptive-multi-agent-v3.1) · [官网](https://banhmimohanh.github.io/adaptive-multi-agent-v3.1/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 OpenCode 用的多智能体编排 skill：任务拆分、角色选模与校验交付**
 

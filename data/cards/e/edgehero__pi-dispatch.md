@@ -1,6 +1,6 @@
 # edgehero/pi-dispatch
 
-⭐ 205 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/edgehero/pi-dispatch) · 个人维护
+⭐ 205 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/edgehero/pi-dispatch) · 个人维护
 
 **在自有基础设施后台批量运行 coding agent 的控制平面**
 

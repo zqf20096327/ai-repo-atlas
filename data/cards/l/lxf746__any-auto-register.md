@@ -1,10 +1,10 @@
 # lxf746/any-auto-register
 
-⭐ 3,488 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/lxf746/any-auto-register) · [官网](https://github.com/lxf746/any2api) · 个人维护 · 中文 README
+⭐ 3,490 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/lxf746/any-auto-register) · [官网](https://github.com/lxf746/any2api) · 个人维护 · 中文 README
 
-**批量注册与管理 11+ AI 平台账号的自动化工具**
+**批量自动注册与管理 11+ AI 平台账号的桌面/服务端工具**
 
-面向 ChatGPT、Cursor、Kiro、Grok、Windsurf 等 11+ AI 平台的账号自动注册与管理工具：覆盖邮箱接收验证码（9 种通道）、验证码/接码服务、代理池轮换、注册日志实时追踪、Token 续期与 Trial 预警、成功率统计与错误归因。提供协议/Headless/Headed 三种执行模式，平台、邮箱、验证码、接码、代理均为插件化可扩展。桌面版（macOS/Windows）零配置双击即用，另有 Docker 与源码运行方式；源码版部分高级功能随桌面版发布。激活码需加 QQ 群获取。
+以 FastAPI + React 构建的账号自动化工具，支持 ChatGPT/Cursor/Grok/Windsurf 等平台的批量注册，提供协议（无浏览器）、Headless、Headed 三种执行模式，插件化架构下平台、邮箱、验证码、接码、代理驱动均可热插拔。内置 9 种邮箱通道、验证码/接码服务对接、代理池轮换、账号生命周期管理（定时有效性检测、Token 续期、Trial 预警）与成功率统计。提供 Mac/Windows Electron 桌面版、Docker 与源码三种运行方式；桌面版需激活码（加群获取）。README 声明仅供学习研究，使用需自行遵守目标平台条款。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 11+ 平台注册 + Anything 通用适配器，全插件化热插拔架构
-- 9 种邮箱通道 + YesCaptcha/2Captcha/本地 Solver 三类验证码方案
-- 协议/Headless/Headed 三种执行模式与代理池轮换
-- 生命周期管理：定时有效性检测、Token 续期、Trial 预警
+- 协议/Headless/Headed 三种执行模式，平台/邮箱/验证码/接码/代理全插件化热插拔
+- 账号全生命周期管理：定时有效性检测、Token 续期、Trial 过期预警与风险中心告警
+- 9 种邮箱通道与代理池（静态加权轮询/API 提取/旋转网关）
+- 注册成功后可推送 Any2API 网关，作为 OpenAI/Claude 兼容 API 使用
 
 ## 适用场景
 
-- 批量注册多个 AI 平台账号并统一管理账号池
-- 定时检测账号有效性并自动续期即将过期的 Token
-- 注册成功后经 Any2API 网关转成 OpenAI/Claude 兼容 API 使用
+- 批量注册并集中管理多个 AI 平台账号的凭证与额度
+- 通过代理池和验证码服务提高注册任务成功率
+- 配合 Any2API 网关把注册账号转为统一 API 入口
+- 定期检测账号有效性并自动续期 Token
 
 ## 场景标签
 
-`工作流自动化` `浏览器自动化` `模型网关` · 领域:Agent 开发
+`工作流自动化` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L31: 多数同类项目只解决"怎么注册某一个平台",留下大量工程化空白:邮箱怎么管、验证码怎么过、代理怎么轮换、注册成功后怎么持续用、Token 过期了怎么办、出错了怎么定位。Any Auto Register 把这些都做了。
+> L3: 11+ AI 平台账号自动化注册与管理 · 协议 / 浏览器双模式 · Mac / Windows 桌面版一键启动
+> L44: 配合 `Any2API` 网关可以一键打通:批量注册账号 → 自动推送 → 立即作为 OpenAI / Claude 兼容 API 使用。
 > L80: - **平台**:ChatGPT / Cursor / Kiro / Trae.ai / Tavily / Grok / Blink / Cerebras / OpenBlockLabs / Windsurf,以及 Anythin
-> L41: |API 网关联动|无|注册即推送 Any2API,统一接入 OpenAI 兼容协议层|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c213482e58d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `667d4f547f57` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # OrderG-X/dsh-design-studio
 
-⭐ 350 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
+⭐ 354 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
 
-**DSH 插件：一句话生成三版设计稿并转代码交付**
+**DSH 插件形式的 AI 设计工作台：一句话出三版设计并转代码**
 
-作为 DeepSeek Harness（DSH）的侧栏插件运行：用户描述需求后生成三个设计方向，画布上点选元素、画笔标注或零 Token 手动调参修改，选中一版生成其余页面。提供 155 套模板、168 个组件、1,506 个图标等素材库，支持 14 种载体与 9 个代码目标（React/Vue/Flutter/uni-app/LVGL 等），转码后用 compare_design 做逐屏像素比对。依赖 DSH 桌面版或网页版，预览与自动测量需本机 Chrome/Edge 或配置无头浏览器。
+运行在 DeepSeek Harness 右侧栏中的设计插件：输入需求后由模型生成三个设计方向，用户在画布上点选、画笔标注或手动调参选定一版，再生成其余页面；转代码阶段按 HANDOFF.md 逐屏实现，并用 compare_design 标出设计稿与实现的像素差异。内置 155 套模板、168 个交互组件、1,506 个图标与 14 项设计规范，支持 9 种代码目标（React/Vue/Flutter/uni-app/LVGL 等）。通过 DSH 插件页安装，预览需 Chrome 或 Edge，无浏览器时可回退侧栏抓图。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一句话生成三版设计方向，画布点选编辑后再生成全套页面
-- 9 个代码目标：React/Vue/Next.js/Flutter/uni-app/LVGL 等，逐像素比对交付
-- 素材库含 155 模板、168 组件、1,506 图标（110 离线内置）、18 款字体
-- 手动调参零 Token；导出 PNG/PDF/PPT/离线 HTML 或扫码试用原型
+- 一句话生成三个设计方向，画布点选后补全其余页面
+- 转代码后用 compare_design 逐像素比对设计稿与实现
+- 内置 155 模板、168 组件、1,506 图标、54 风格卡
+- 9 种代码目标覆盖 Web、跨平台、小程序与嵌入式
 
 ## 适用场景
 
-- 快速从需求得到多版 App/网页首页设计并生成全部页面
-- 把设计稿转成 React/Vue/小程序等代码并核对像素差异
-- 制作数据大屏、简历、海报、单据证书等内容载体
-- 导入已有 HTML 项目继续编辑并交给模型改源码
+- 快速为一款 App 生成多屏可编辑的设计稿并导出 PNG/PDF
+- 把设计稿转成 React/Vue/Flutter 等代码并逐屏核对差异
+- 制作数据大屏、简历、单据证书等内容型设计
+- 从已有 HTML 项目出发做局部修改并改写源码
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7f55383bfa9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8516f0fd3725` · [字段定义](../../DATASET.md)*

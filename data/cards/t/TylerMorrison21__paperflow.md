@@ -1,6 +1,6 @@
 # TylerMorrison21/paperflow
 
-⭐ 36 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/TylerMorrison21/paperflow) · [官网](https://paperflowing.com) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/TylerMorrison21/paperflow) · [官网](https://paperflowing.com) · 个人维护
 
 **PDF→Markdown 转换结果的后处理引擎，产出结构化 Markdown**
 

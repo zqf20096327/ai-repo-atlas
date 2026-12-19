@@ -1,6 +1,6 @@
 # opentiny/webmcp-sdk
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/opentiny/webmcp-sdk) · [官网](https://docs.opentiny.design/next-sdk/guide) · 组织维护 · 中文 README
+⭐ 130 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/opentiny/webmcp-sdk) · [官网](https://docs.opentiny.design/next-sdk/guide) · 组织维护 · 中文 README
 
 **前端 WebMCP 工具包：让网页可被 AI Agent 感知与控制**
 

@@ -1,6 +1,6 @@
 # huggingface/diffusers
 
-⭐ 35,137 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers) · 组织维护 · 中文 README
+⭐ 35,140 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers) · 组织维护 · 中文 README
 
 **面向开发者的 PyTorch 扩散模型工具箱，生成图像/音频/分子结构**
 

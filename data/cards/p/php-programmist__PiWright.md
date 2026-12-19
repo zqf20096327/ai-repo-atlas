@@ -1,6 +1,6 @@
 # php-programmist/PiWright
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/php-programmist/PiWright) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/php-programmist/PiWright) · 个人维护 · 中文 README
 
 **pi coding agent 的开源 Windows 桌面 GUI，整合聊天/看板/Git/编辑器**
 

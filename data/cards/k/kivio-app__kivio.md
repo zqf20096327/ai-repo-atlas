@@ -1,10 +1,10 @@
 # kivio-app/kivio
 
-⭐ 698 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
+⭐ 693 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
 
-**统一编排本机编码 CLI 的桌面工作台，内置 Rust Agent 与屏幕工具**
+**给开发者的本地多编码 CLI 编排桌面工作台**
 
-基于 Tauri/Rust 的桌面应用：自动探测本机已装的 10 款编码 CLI（Claude Code、Codex、Gemini CLI、OpenCode 等），在同一工作台切换调用、导入原生会话、跨代理派工审查，并通过内置 MCP 服务与 Git Worktree 隔离并行修改；另含自研 kivio-agent-sdk 引擎（支持 API Key、中转与本地模型，32 路并发子代理）、四模式翻译、系统/离线双 OCR、Lens 视觉问答、数字员工与 13 平台 IM 接入。macOS/Windows 提供安装包，数据保存在本机，无需注册账号。
+基于 Tauri 的原生桌面应用（亦有无头服务端 kivio up），将本机已装的 10 款编码 CLI（Claude Code、Codex、OpenCode 等）统一接入同一工作区，支持会话导入、跨 CLI 派工、Git Worktree 隔离与行级 Diff 审查；内置纯 Rust Agent 引擎（kivio-agent-sdk）提供最高 32 路并发子代理与一问多模型对比。另含数字员工（Bots）对接 13 个 IM 平台、可视化自动化画布、定时任务，以及翻译/截图 OCR/Lens 视觉问答辅助工具。无需注册账号，数据存本机。安装包为临时签名（未公证），macOS 需手动放行并授予辅助功能与屏幕录制权限。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自动探测并编排 10 款本地编码 CLI，支持跨 CLI 派工与会话导入
-- 纯 Rust 内置 Agent 引擎，单进程内 32 路并发子代理
-- 四重翻译模式与系统/离线双 OCR（RapidOCR 可选安装）
-- 数字员工可挂载 13 个 IM 平台，含 n8n 式自动化画布
+- 自动探测并接入 10 款本地编码 CLI，支持导入原生会话续聊
+- 纯 Rust 内置 Agent 引擎，单进程内 32 路并发子代理与多模型并排对比
+- 数字员工对接飞书/企业微信/Telegram 等 13 个消息平台
+- 四重翻译模式与系统/离线双 OCR、Lens 屏幕视觉问答
 
 ## 适用场景
 
-- 在同一个桌面界面管理并切换本机多个编码 CLI 代理
-- 让不同 CLI 互相审查代码并按 Worktree 隔离并行修改
-- 全局热键调用屏幕翻译、截图 OCR 与视觉问答
-- 通过飞书/微信/QQ 等 IM 渠道远程接入数字员工
+- 在同一工作台切换和管理多个编码 CLI 并跨代理派工审查
+- 通过 IM 平台远程调度数字员工处理事项
+- 用截图 OCR 与 Lens 处理屏幕上的外文或公式内容
+- 通过自动化画布和定时任务串联 Bot 与命令流程
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L20: 不必替换本机已装好的 Claude Code、Codex 或 Antigravity——Kivio 用一个 **~33 MiB** 的原生桌面应用，把 **10+ 本地编码 CLI 调度与跨代理派工**、**纯 Rust 内置 A
+> L5: **macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 数字员工与自动化**
 > L42: - **支持 10 款外部 CLI 代理** — 自动探测本机 `Claude Code`、`Codex CLI`、`Antigravity`、`Gemini CLI`、`OpenCode`、`Grok CLI`、`Kimi CL
 > L49: 除编排外部 CLI 代理外，Kivio 内置自研纯 Rust 引擎 `kivio-agent-sdk`。直接使用 API Key、中转服务或本地模型（Ollama / vLLM / LM Studio）时，内置运行时的工具循环与最
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `576a25463be8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `71c05bbf0a22` · [字段定义](../../DATASET.md)*

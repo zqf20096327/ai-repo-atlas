@@ -1,6 +1,6 @@
 # fjenn/antichat
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fjenn/antichat) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fjenn/antichat) · 个人维护
 
 **iPhone/Android 上离线运行的私密本地 LLM 聊天应用**
 

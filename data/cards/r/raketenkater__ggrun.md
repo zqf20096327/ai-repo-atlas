@@ -1,6 +1,6 @@
 # raketenkater/ggrun
 
-⭐ 287 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
+⭐ 288 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
 
 **llama.cpp/ik_llama.cpp 启动器：跨多 GPU 精确分配大 MoE 模型**
 

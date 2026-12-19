@@ -1,6 +1,6 @@
 # ALLENYEUNG365/AI-GO-Community-English-Learning
 
-⭐ 44 · TypeScript · 推送 2026-09-13 · [GitHub](https://github.com/ALLENYEUNG365/AI-GO-Community-English-Learning) · [官网](https://english-learning-circle.vercel.app) · 个人维护
+⭐ 41 · TypeScript · 推送 2026-09-13 · [GitHub](https://github.com/ALLENYEUNG365/AI-GO-Community-English-Learning) · [官网](https://english-learning-circle.vercel.app) · 个人维护
 
 **面向职业教育与终身学习者的社区英语学习平台**
 

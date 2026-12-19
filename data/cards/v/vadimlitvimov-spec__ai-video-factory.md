@@ -1,6 +1,6 @@
 # vadimlitvimov-spec/ai-video-factory
 
-⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vadimlitvimov-spec/ai-video-factory) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vadimlitvimov-spec/ai-video-factory) · 个人维护
 
 **多智能体短视频生成工厂：从文本/链接自动产出带配音的 MP4 与图文轮播**
 

@@ -1,6 +1,6 @@
 # Echoxiawan/Astra
 
-⭐ 291 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Echoxiawan/Astra) · 个人维护 · 中文 README
+⭐ 289 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/Echoxiawan/Astra) · 个人维护 · 中文 README
 
 **测试人员用自然语言编写移动端/UI 自动化测试并由 AI 真机执行的平台**
 

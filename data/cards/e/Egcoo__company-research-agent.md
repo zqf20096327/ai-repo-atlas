@@ -1,6 +1,6 @@
 # Egcoo/company-research-agent
 
-⭐ 50 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Egcoo/company-research-agent) · 个人维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Egcoo/company-research-agent) · 个人维护 · 中文 README
 
 **输入代码与研究问题，生成中文 Markdown 投资研究报告的 Agent 工具**
 

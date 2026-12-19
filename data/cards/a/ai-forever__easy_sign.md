@@ -1,6 +1,6 @@
 # ai-forever/easy_sign
 
-⭐ 37 · Python · CC-BY-SA-4.0 · 推送 2026-09-01 · [GitHub](https://github.com/ai-forever/easy_sign) · [官网](https://habr.com/ru/companies/sberbank/articles/775688/) · 组织维护
+⭐ 36 · Python · CC-BY-SA-4.0 · 推送 2026-09-01 · [GitHub](https://github.com/ai-forever/easy_sign) · [官网](https://habr.com/ru/companies/sberbank/articles/775688/) · 组织维护
 
 **俄语手语识别开源项目：轻量 CPU 模型 + Streamlit 部署**
 

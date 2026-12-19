@@ -1,6 +1,6 @@
 # chaehyun2/claudetuner
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chaehyun2/claudetuner) · [官网](https://claudetuner.com) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chaehyun2/claudetuner) · [官网](https://claudetuner.com) · 个人维护 · 中文 README
 
 **监控 Claude/ChatGPT/Gemini 用量上限与重置预测的浏览器扩展**
 

@@ -1,10 +1,10 @@
 # CodeAlta/CodeAlta
 
-⭐ 412 · C# · BSD-2-Clause · 推送 2026-12-18 · [GitHub](https://github.com/CodeAlta/CodeAlta) · [官网](https://codealta.io) · 组织维护
+⭐ 412 · C# · BSD-2-Clause · 推送 2026-12-19 · [GitHub](https://github.com/CodeAlta/CodeAlta) · [官网](https://codealta.io) · 组织维护
 
-**本地与分布式的 AI 编码 Agent 工作区（桌面/TUI/CLI）**
+**面向开发者的本地与分布式 AI 编码 Agent 工作区**
 
-开源的 agentic 开发环境：把 AI 编码 agent、代码、终端与 Git 集中在一个工作区，提供桌面应用、终端 UI、命令行三种形态，并可通过 Node 与 Server 把会话分布到本机、其他机器或整个组织的设备群。首启动时配置 Claude、ChatGPT 或 GitHub Copilot 订阅或 API key；支持会话迁移、fork/回退、定时自动化、本地 llama.cpp 模型服务器、手机端跟进，以及团队级的登录、预算与审计。README 声明不发送使用遥测数据。
+一个开源的 agentic development environment，把 AI 编码 agent、代码、终端和 Git 放在同一工作区，提供桌面应用、终端 UI（altatui）、命令行（altacli）以及用于多机的 Node 和 Server 组件，覆盖 Windows/macOS/Linux。Fleet 机制支持会话在多台机器间迁移、按标签调度、通过 SSH 远程安装 Node、设备签名的权限规则与审计日志；本地模型服务器按机器 GPU 安装对应 llama.cpp 构建并从 Hugging Face 下载 GGUF 模型。声明无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 桌面、TUI、CLI 三形态共享配置与会话，脚本安装覆盖三者
-- Fleet：会话可在机器间迁移，Node/Server 支持团队分布式运行
-- 本地模型服务器按机器 GPU 安装 llama.cpp 构建，从 Hugging Face 下载 GGUF 模型
-- 会话 fork/rewind、定时自动化、手机端跟进与端到端加密中继
+- 单脚本安装桌面/TUI/CLI 三种形态，配置与会话共享
+- Fleet：会话跨机迁移、自动化按标签调度、端到端加密中继的 Server
+- 本地模型服务器按 GPU（CUDA/ROCm/Vulkan/Metal）安装 llama.cpp 并管理 GGUF 模型
+- 本地统计 token/成本/速度，支持项目级假名化处理敏感信息
 
 ## 适用场景
 
-- 在多个机器上统一管理和接力运行 AI 编码 agent
-- 团队共享机器群运行自动化会话并做预算与审计
-- 用本地 GGUF 模型为编码会话提供离线后端
-- 从手机远程查看并回复 agent 的权限与审查请求
+- 在一个工作区里并行管理多个 AI 编码 agent 会话
+- 把编码任务调度到公司内带 GPU 或特定环境的机器上
+- 用本地 GGUF 模型为 agent 会话提供私有推理后端
+- 通过自动化在 issue/PR 事件或定时触发 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: CodeAlta is an open-source agentic development environment, local and distributed: AI coding agents, your code, term
-> L35: CodeAlta TUI (`altatui`) shares your profile, providers and sessions: install both and continue your work in either
+> L53: - **Local models on your machines**: model servers install the llama.cpp build that fits each machine's GPUs (CUDA,
+> L43: For your fleet, CodeAlta Node runs sessions and automations on an always-on machine, a build machine or a cloud VM,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `05a1aabde0fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0a5c55f4d25e` · [字段定义](../../DATASET.md)*

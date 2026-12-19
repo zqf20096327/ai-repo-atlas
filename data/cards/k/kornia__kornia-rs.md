@@ -1,10 +1,10 @@
 # kornia/kornia-rs
 
-⭐ 778 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护 · 中文 README
+⭐ 779 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护
 
-**Rust 底层 3D/图像视觉库：为 Rust 与 Python 提供图像 I/O 与处理**
+**Rust 低层 3D 计算机视觉库，含 Python 绑定与 GPU 预处理**
 
-面向 Rust 与 Python 双语言的底层计算机视觉库：提供多格式图像读取（JPEG/PNG/TIFF/EXR 等）、SIMD 加速的缩放与颜色变换、V4L2 相机捕获与视频写入、GPU 颜色转换与融合式 CUDA 预处理，并通过 DLPack/CUDA Array Interface 与 PyTorch、TensorRT 零拷贝互操作；另含仿射光束平差求解。Rust 端经 Cargo 引入，Python 端以 PyO3/Maturin 打包发布 wheel，支持 Python 3.9–3.15 包括自由线程构建。CUDA 路径为可选，无 NVIDIA GPU 时 CPU 算子照常运行；v4l/turbojpeg/gstreamer 等系统依赖按功能可选安装。
+以 Rust 编写的低层计算机视觉库，提供线程安全的图像 I/O 与处理算子，同一 API 可在 CPU 或 NVIDIA GPU 上调度。通过 PyO3/Maturin 暴露 Python 绑定，借助 DLPack 与 CUDA Array Interface 与 PyTorch、TensorRT 零拷贝交互；Preprocessor 将 resize/normalize/HWC→CHW 融合为单个 CUDA kernel，面向实时相机推理管线。另含 AprilTag/FAST 检测示例与仿射光束平差模块。
 
 ## 筛选速览
 
@@ -14,23 +14,22 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一 Image API 按 CPU/CUDA 数据驻留自动分派，无需独立 GPU 类型
-- DLPack 与 __cuda_array_interface__ 与 PyTorch 零拷贝互操作
-- Preprocessor 将 resize/normalize/HWC→CHW 融合为单 CUDA kernel，适配实时相机管线
-- PyO3/Maturin 打包，覆盖 Linux(amd64/arm64, 含 Jetson)/macOS/Windows
+- 同一 Image 与算子按数据驻留自动分派 CPU/CUDA kernel
+- DLPack 与 __cuda_array_interface__ 与 PyTorch 零拷贝互通
+- Preprocessor 单 kernel 融合预处理，直连推理引擎
+- Wheel 覆盖 Linux（含 Jetson）/macOS/Windows，懒加载 CUDA
 
 ## 适用场景
 
-- 在 Rust 实时管线中做图像解码、缩放与颜色转换
-- 相机帧在 GPU 上完成预处理后零拷贝送入 TensorRT 推理
-- Python 侧读取 uint16 深度图/科学影像并转 numpy/torch
-- 多视图仿射相机矩阵与 3D 点的光束平差优化
+- 为 Rust 或 Python 实时视觉管线做图像读取与处理
+- 相机帧零拷贝送入 TensorRT/PyTorch 推理
+- 多视图仿射相机矩阵与三维点的光束平差优化
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L13: The `kornia` crate is a low-level computer vision library for Rust 🦀
 > L15: Fast, thread-safe image I/O and processing with a single API that runs on the CPU or an NVIDIA GPU — the same `Imag
-> L48: - 🐍 Python bindings via PyO3/Maturin, packaged for Linux (amd64/arm64, incl. Jetson), macOS and Windows; the same w
+> L46: - 🔌 Zero-copy ML interop: DLPack and `__cuda_array_interface__` to and from PyTorch, plus numpy views.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `47b21c582e38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8349d89378f5` · [字段定义](../../DATASET.md)*

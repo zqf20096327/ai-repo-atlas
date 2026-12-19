@@ -1,6 +1,6 @@
 # wso2/agent-manager
 
-⭐ 122 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wso2/agent-manager) · [官网](https://wso2.github.io/agent-manager/) · 组织维护
+⭐ 123 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/wso2/agent-manager) · [官网](https://wso2.github.io/agent-manager/) · 组织维护
 
 **企业级 AI Agent 部署治理控制平面**
 

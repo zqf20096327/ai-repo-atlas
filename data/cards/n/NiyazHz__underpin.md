@@ -1,6 +1,6 @@
 # NiyazHz/underpin
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NiyazHz/underpin) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NiyazHz/underpin) · 个人维护
 
 **为 AI agent 记录声明-证据账本并在前提失效时标记待复核项**
 

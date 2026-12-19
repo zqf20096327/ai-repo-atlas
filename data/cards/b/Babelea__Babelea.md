@@ -1,6 +1,6 @@
 # Babelea/Babelea
 
-⭐ 9 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Babelea/Babelea) · [官网](https://crates.io/crates/babelea) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Babelea/Babelea) · [官网](https://crates.io/crates/babelea) · 个人维护
 
 **面向 LLM agent 的确定性检索知识层（RAG）**
 

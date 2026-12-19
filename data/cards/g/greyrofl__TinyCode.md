@@ -1,6 +1,6 @@
 # greyrofl/TinyCode
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/greyrofl/TinyCode) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的终端编程 agent：管理 llama.cpp/Ollama 运行 GGUF 模型写代码**
 
@@ -11,7 +11,7 @@ TinyCode 是一个终端 UI 编程 agent，自管模型生命周期：通过托�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

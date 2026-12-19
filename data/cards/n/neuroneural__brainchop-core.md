@@ -1,6 +1,6 @@
 # neuroneural/brainchop-core
 
-⭐ 11 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
+⭐ 12 · C · MIT · 推送 2026-12-19 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
 
 **零依赖脑部 MRI 分割与颅骨剥离工具，可运行于桌面/集群/浏览器**
 

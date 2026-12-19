@@ -1,6 +1,6 @@
 # dotaiz/AI-ML
 
-⭐ 76 · Jupyter Notebook · 推送 2026-11-30 · [GitHub](https://github.com/dotaiz/AI-ML) · [官网](https://www.dotaiz.com) · 个人维护
+⭐ 76 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/dotaiz/AI-ML) · [官网](https://www.dotaiz.com) · 个人维护
 
 **AI/ML 学习者与面试者的动手 notebook 与资源库**
 

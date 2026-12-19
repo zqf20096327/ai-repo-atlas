@@ -1,6 +1,6 @@
 # md2docx/md2docx
 
-⭐ 43 · MDX · MIT · 推送 2026-12-18 · [GitHub](https://github.com/md2docx/md2docx) · [官网](https://md2docx.mayankchaudhari.com/) · 个人维护
+⭐ 44 · MDX · MIT · 推送 2026-12-18 · [GitHub](https://github.com/md2docx/md2docx) · [官网](https://md2docx.mayankchaudhari.com/) · 个人维护
 
 **面向 Node.js 与浏览器的 Markdown/MDAST 转 DOCX 转换引擎**
 

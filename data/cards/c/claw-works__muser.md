@@ -1,6 +1,6 @@
 # claw-works/muser
 
-⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/claw-works/muser) · 组织维护 · 中文 README
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/claw-works/muser) · 组织维护 · 中文 README
 
 **为 AI agent 设计的无头音乐编排引擎**
 

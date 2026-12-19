@@ -1,10 +1,10 @@
 # mflux-community/mflux
 
-⭐ 2,747 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
+⭐ 2,753 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
 
-**Mac 本地原生 MLX 运行多种开源图像生成模型**
+**Mac 用户用 MLX 原生本地运行最新生成式图像模型**
 
-将多个 Hugging Face Diffusers/Transformers 生态的生成图像模型逐行移植为 Apple MLX 原生实现，全部从零编写、仅复用 Transformers 的 tokenizer。提供 CLI（uv tool 安装）与 Python API，支持文生图、图生图、LoRA 微调与多 LoRA、ControlNet、图像编辑、放大、深度估计等功能，并支持量化与本地模型加载。另设 mflux.web 命名空间包机制供第三方构建 UI，mflux.extras 提供可选插件扩展。
+对多个 Hugging Face Diffusers/Transformers 生成式图像模型逐行移植为 Apple MLX 实现，全部从零编写、仅复用 tokenizers，设计保持精简与显式。提供 CLI 与 Python API 两种调用方式，支持文本到图像、图像到图像、LoRA 微调、ControlNet、放大、深度估计（Depth Pro）、抠图填充、量化与本地模型加载等。首次运行自动下载模型；主要面向 Apple Silicon，另给出 DGX/NVIDIA 的安装方式。各模型能力差异需查阅各自 README。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 支持 20+ 模型家族（FLUX.1/.2、Z-Image、Qwen Image、SeedVR2、Depth Pro 等）的 MLX 原生实现
-- LoRA 多加载、LyCORIS LoKr、LoRA 微调训练支持
-- ControlNet、深度条件、inpainting、放大与多图编辑
-- 量化、本地模型加载与 Apple M1 系列 GPU Float16 计算
+- FLUX.1/FLUX.2、Z-Image、Qwen Image、SeedVR2、Depth Pro 等 17 个模型家族的 MLX 从零实现
+- 支持 LoRA（多 LoRA、LyCORIS LoKr）、ControlNet、inpainting、放大与量化
+- CLI 与 Python API 双入口，uv tool install 一条命令安装
+- mflux.web 命名空间包允许独立分发 UI 实现，mflux.extras 支持插件扩展
 
 ## 适用场景
 
-- 在 Mac 上无需 GPU 服务器本地生成图像
-- 为图像生成模型做 LoRA 微调训练
-- 对图像做深度估计或放大处理
-- 基于 mflux.web 命名空间构建自己的图像生成 UI
+- 在 Mac 上本地生成图像而无需依赖云端服务
+- 为 FLUX/Qwen 等模型训练和使用 LoRA 微调
+- 用 SeedVR2/ControlNet 对图片做放大或深度条件控制
+- 基于 mflux.web 命名空间开发自己的图像生成界面
 
 ## 场景标签
 
-`图像生成` `微调` `模型量化` `图像视频处理` · 领域:内容生成
+`图像生成` `微调` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a11f40aaedea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3ce0e532da89` · [字段定义](../../DATASET.md)*

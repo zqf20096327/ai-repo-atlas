@@ -1,6 +1,6 @@
 # BiuboWAF/Biubo
 
-⭐ 65 · HTML · MIT · 推送 2026-04-10 · [GitHub](https://github.com/BiuboWAF/Biubo) · [官网](https://biubo.zplb.org.cn) · 组织维护
+⭐ 66 · HTML · MIT · 推送 2026-04-10 · [GitHub](https://github.com/BiuboWAF/Biubo) · [官网](https://biubo.zplb.org.cn) · 组织维护
 
 **AI 驱动的 Web 应用防火墙，支持攻击会话可视化回放**
 

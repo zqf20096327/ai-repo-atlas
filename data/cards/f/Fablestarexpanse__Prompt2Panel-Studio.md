@@ -1,6 +1,6 @@
 # Fablestarexpanse/Prompt2Panel-Studio
 
-⭐ 6 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Fablestarexpanse/Prompt2Panel-Studio) · [官网](https://github.com/Fablestarexpanse/Prompt2Panel-Studio/wiki) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Fablestarexpanse/Prompt2Panel-Studio) · [官网](https://github.com/Fablestarexpanse/Prompt2Panel-Studio/wiki) · 个人维护
 
 **连接自有 ComfyUI 的 Windows 漫画制作桌面应用**
 

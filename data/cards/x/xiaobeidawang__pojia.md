@@ -1,6 +1,6 @@
 # xiaobeidawang/pojia
 
-⭐ 3 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xiaobeidawang/pojia) · 个人维护 · 中文 README
+⭐ 4 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xiaobeidawang/pojia) · 个人维护 · 中文 README
 
 **大模型越狱提示词分享项目，附图文使用文档**
 

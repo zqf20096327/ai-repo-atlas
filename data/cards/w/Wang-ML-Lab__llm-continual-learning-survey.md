@@ -1,6 +1,6 @@
 # Wang-ML-Lab/llm-continual-learning-survey
 
-⭐ 572 · 推送 2025-12-23 · [GitHub](https://github.com/Wang-ML-Lab/llm-continual-learning-survey) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM 持续学习论文综述清单（CSUR 2025，持续更新）**
 

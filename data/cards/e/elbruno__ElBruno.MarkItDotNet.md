@@ -1,6 +1,6 @@
 # elbruno/ElBruno.MarkItDotNet
 
-⭐ 62 · C# · MIT · 推送 2026-11-19 · [GitHub](https://github.com/elbruno/ElBruno.MarkItDotNet) · 个人维护
+⭐ 64 · C# · MIT · 推送 2026-11-19 · [GitHub](https://github.com/elbruno/ElBruno.MarkItDotNet) · 个人维护
 
 **面向 AI 管线的 .NET 文件转 Markdown 库（15+ 格式）**
 

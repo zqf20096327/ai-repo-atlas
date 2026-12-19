@@ -1,6 +1,6 @@
 # HMAKT99/AKF
 
-⭐ 25 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HMAKT99/AKF) · [官网](https://akf.dev) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HMAKT99/AKF) · [官网](https://akf.dev) · 个人维护
 
 **为 AI 生成的文件附带可信元数据的文件格式与工具链**
 

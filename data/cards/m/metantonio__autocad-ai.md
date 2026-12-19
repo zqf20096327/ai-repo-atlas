@@ -1,6 +1,6 @@
 # metantonio/autocad-ai
 
-⭐ 31 · Python · 推送 2025-12-23 · [GitHub](https://github.com/metantonio/autocad-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言控制 AutoCAD 绘图的 LLM 桥接工具**
 

@@ -1,6 +1,6 @@
 # KuOnoda/AutoRef
 
-⭐ 38 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
 
 **论文代码库：自动优化多参考图像生成的编排程序**
 

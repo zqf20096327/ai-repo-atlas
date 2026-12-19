@@ -1,6 +1,6 @@
 # wan9yu/argus-redact
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wan9yu/argus-redact) · [官网](https://gateway.agilist.cn) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/wan9yu/argus-redact) · [官网](https://gateway.agilist.cn) · 个人维护 · 中文 README
 
 **本地 PII 假名化库：LLM 前加密个人身份信息、保留语义**
 

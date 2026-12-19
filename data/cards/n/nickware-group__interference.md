@@ -1,6 +1,6 @@
 # nickware-group/interference
 
-⭐ 25 · C++ · MIT · 推送 2026-04-19 · [GitHub](https://github.com/nickware-group/interference) · [官网](https://nickware.group/dev/indk/) · 组织维护
+⭐ 27 · C++ · MIT · 推送 2026-04-19 · [GitHub](https://github.com/nickware-group/interference) · [官网](https://nickware.group/dev/indk/) · 组织维护
 
 **基于神经生物学的 C++ 机器学习框架，含模型调试工具**
 

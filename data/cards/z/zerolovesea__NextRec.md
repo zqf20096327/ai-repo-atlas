@@ -1,6 +1,6 @@
 # zerolovesea/NextRec
 
-⭐ 143 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/zerolovesea/NextRec) · [官网](http://zerolovesea.github.io/NextRec/zh/) · 个人维护 · 中文 README
+⭐ 144 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/zerolovesea/NextRec) · [官网](http://zerolovesea.github.io/NextRec/zh/) · 个人维护 · 中文 README
 
 **基于 PyTorch 的统一推荐系统框架，供研究与工程团队建模训练**
 

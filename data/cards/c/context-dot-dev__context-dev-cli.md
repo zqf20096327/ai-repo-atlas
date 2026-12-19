@@ -1,6 +1,6 @@
 # context-dot-dev/context-dev-cli
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
+⭐ 13 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
 
 **为开发者提供终端内网页抓取/搜索并输出 LLM 就绪数据的 CLI**
 
@@ -11,7 +11,7 @@ Context Dev REST API 的官方命令行客户端，由 Stainless 生成。终端
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

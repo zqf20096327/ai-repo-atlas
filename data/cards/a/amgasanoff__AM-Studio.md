@@ -1,6 +1,6 @@
 # amgasanoff/AM-Studio
 
-⭐ 52 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/amgasanoff/AM-Studio) · [官网](https://amgasanoff.github.io/AM-Studio/) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/amgasanoff/AM-Studio) · [官网](https://amgasanoff.github.io/AM-Studio/) · 个人维护
 
 **本地 AI 图像生成/修复/放大的一站式跨平台桌面 GUI**
 

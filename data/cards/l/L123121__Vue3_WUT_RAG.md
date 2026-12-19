@@ -1,6 +1,6 @@
 # L123121/Vue3_WUT_RAG
 
-⭐ 60 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/L123121/Vue3_WUT_RAG) · 个人维护 · 中文 README
+⭐ 60 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/L123121/Vue3_WUT_RAG) · 个人维护 · 中文 README
 
 **面向武理工校园场景的 RAG+Agent 全栈 AI 助手**
 

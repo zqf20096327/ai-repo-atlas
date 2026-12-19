@@ -1,6 +1,6 @@
 # rockyco/OpenWLAN
 
-⭐ 15 · Verilog · 推送 2026-02-05 · [GitHub](https://github.com/rockyco/OpenWLAN) · 个人维护
+⭐ 15 · Verilog · 推送 2026-12-19 · [GitHub](https://github.com/rockyco/OpenWLAN) · 个人维护
 
 **AI 驱动的 MATLAB→HLS 框架：WLAN 同步算法 FPGA 实现**
 

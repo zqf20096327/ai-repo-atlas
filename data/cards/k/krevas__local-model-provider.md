@@ -1,6 +1,6 @@
 # krevas/local-model-provider
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/krevas/local-model-provider) · [官网](https://marketplace.visualstudio.com/items?itemName=krevas.local-model-provider) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/krevas/local-model-provider) · [官网](https://marketplace.visualstudio.com/items?itemName=krevas.local-model-provider) · 个人维护
 
 **把本地 LLM 推理服务器接入 VS Code 的模型提供扩展**
 

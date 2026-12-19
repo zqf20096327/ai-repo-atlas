@@ -1,6 +1,6 @@
 # lucca3447/OpenAmadeus
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
 
 **多模态 AI 伴侣运行时：复现 Steins;Gate 角色对话人格**
 

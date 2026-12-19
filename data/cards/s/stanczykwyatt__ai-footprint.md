@@ -1,6 +1,6 @@
 # stanczykwyatt/ai-footprint
 
-⭐ 4 · Swift · MIT · 推送 2026-11-03 · [GitHub](https://github.com/stanczykwyatt/ai-footprint) · [官网](https://stanczykwyatt.github.io/ai-footprint/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Mac 菜单栏应用：查看 AI 编码工具占用的磁盘、进程与登录项**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

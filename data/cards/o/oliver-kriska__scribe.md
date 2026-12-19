@@ -1,6 +1,6 @@
 # oliver-kriska/scribe
 
-⭐ 73 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
+⭐ 73 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
 
 **开发者的 LLM 自动维护个人知识库 CLI：从代码与 agent 会话提取经验**
 

@@ -1,6 +1,6 @@
 # EthanYoQ/Skill-hub
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/EthanYoQ/Skill-hub) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthanYoQ/Skill-hub) · 个人维护 · 中文 README
 
 **面向 Codex/Claude Code 等的中文 Agent 技能库**
 

@@ -1,6 +1,6 @@
 # vvts-alpha/VERDICT
 
-⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/vvts-alpha/VERDICT) · 组织维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/vvts-alpha/VERDICT) · 组织维护
 
 **面向授权测试者的桌面 AI 渗透测试工具，产出带证据的发现**
 

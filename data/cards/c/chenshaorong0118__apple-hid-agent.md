@@ -1,6 +1,6 @@
 # chenshaorong0118/apple-hid-agent
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · 个人维护 · 中文 README
+⭐ 64 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · 个人维护 · 中文 README
 
 **用一块 ESP32-S3 硬件控制 iPhone/iPad 的 AI agent**
 

@@ -1,6 +1,6 @@
 # TKGEKKOU/charactoid
 
-⭐ 20 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/TKGEKKOU/charactoid) · [官网](https://tkgekkou.github.io/charactoid/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/TKGEKKOU/charactoid) · [官网](https://tkgekkou.github.io/charactoid/) · 个人维护 · 中文 README
 
 **本地优先的角色 Agent 工作台：对话中管理资源、语音与知识任务**
 

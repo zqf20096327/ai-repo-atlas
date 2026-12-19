@@ -1,10 +1,10 @@
 # myccarl/ai-shortVideo-pipeline
 
-⭐ 871 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · 个人维护 · 中文 README
+⭐ 846 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · 个人维护 · 中文 README
 
-**自托管 AI 短视频生产线：一个选题生成可发布视频**
+**给内容创作者的端到端 AI 短视频生产流水线**
 
-面向需要批量产出短视频的个人与团队的自托管流水线：输入选题后依次完成事实核查、脚本撰写、图像关键帧（Kling Image 4.0）、视频生成、TTS 配音与字幕合成，输出成片；每条剪辑可逐段审核并按注释单独重生成。采用 FastAPI 编排 + Spring Boot 网关的多模型故障转移与熔断、按租户计量计费、Langfuse 全链路追踪，并支持多客户工作区隔离。视频模型默认 Kling，可配置多家聚合后端并按序回退。
+以 FastAPI 编排 + Spring Boot 网关构成的短视频生成系统：输入一个主题，经创意、视觉、音频、后期等七层流水线产出可发布视频，支持角色一致性、逐镜头审核与重生成、按租户计费与月度限额、多客户工作区隔离。默认使用 Kling 视频/图像模型，可配置多家聚合后端并按序回退；内置 CLIP 图文一致性门控与音画同步自动修复。部署依赖 Docker Compose、PostgreSQL、Redis、MinIO，可接飞书机器人。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@
 
 ## 能力要点
 
-- 七层解耦流水线（选题→创意→视觉→音频→后期→分发→优化），各层可独立替换
-- 多模型故障转移与熔断：Java 网关聚合 DeepSeek/Qwen/GLM，Resilience4j 保护
-- AI 一致性治理：prompt 锚定、CLIP 图文一致性门控、音画同步四级自动补救
-- 生成前费用预估、逐条计费、按视频预算与月度限额
+- 七层解耦流水线：选题→创意→视觉→音频→后期→分发→优化
+- Java 网关多模型故障转移与熔断（Resilience4j），按租户计量计费
+- CLIP 图文一致性门控 + 四级音画同步自动修复策略
+- 可插拔图像/视频后端按配置切换并带有序回退
 
 ## 适用场景
 
-- 输入一个选题自动产出带配音和字幕的 9:16 短视频
-- 用固定角色/品牌素材批量生成电商带货视频
-- 自托管部署并为多个客户隔离数据与费用限额
-- 用 A/B 脚本在相同分镜下对比多个视频模型的成片效果
+- 一个主题自动生成可发布的带货短视频
+- 品牌吉祥物/固定角色贯穿多镜头的视频制作
+- 自托管环境按客户隔离并控制视频生成预算
+- 对同一分镜做视频模型 A/B 对比选型
 
 ## 场景标签
 
-`视频生成` `语音合成` `图像生成` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  An open-source AI short-video factory: one topic in, a publish-ready video out
-> L117: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
+> L118: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
+> L119: - **Multi-model failover + circuit breaker**: Java gateway aggregates DeepSeek / Qwen / GLM with Resilience4j prot
+> L126: - **Pluggable visual backends**: choose the image and video model by config (`VISUAL_IMAGE_PROVIDER` / `VISUAL_VID
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3efc77025d95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6a6837cb95ea` · [字段定义](../../DATASET.md)*

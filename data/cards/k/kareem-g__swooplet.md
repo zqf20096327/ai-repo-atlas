@@ -1,6 +1,6 @@
 # kareem-g/swooplet
 
-⭐ 68 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kareem-g/swooplet) · [官网](https://huggingface.co/kareemgameel/Swooplet-Omni-2B) · 个人维护
+⭐ 72 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kareem-g/swooplet) · [官网](https://huggingface.co/kareemgameel/Swooplet-Omni-2B) · 个人维护
 
 **本地运行的小型语音/文本控制电脑模型与桌面应用**
 

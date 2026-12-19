@@ -1,6 +1,6 @@
 # pando-ai-labs/awesome-cad-agent
 
-⭐ 9 · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/pando-ai-labs/awesome-cad-agent) · 组织维护
+⭐ 9 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/pando-ai-labs/awesome-cad-agent) · 组织维护
 
 **硬件设计自动化（ECAD/PCB/MCAD）AI 代理与工具策展清单**
 

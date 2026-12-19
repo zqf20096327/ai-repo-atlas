@@ -1,6 +1,6 @@
 # microsoft/copilot-studio-mcp
 
-⭐ 31 · MIT · 推送 2026-10-19 · [GitHub](https://github.com/microsoft/copilot-studio-mcp) · 组织维护
+⭐ 39 · MIT · 推送 2026-10-19 · [GitHub](https://github.com/microsoft/copilot-studio-mcp) · 组织维护
 
 **将 Copilot Studio 工具接入 MCP 客户端的微软官方 MCP 服务器**
 

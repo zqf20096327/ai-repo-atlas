@@ -1,6 +1,6 @@
 # ccmdi/geobench
 
-⭐ 68 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ccmdi/geobench) · [官网](https://geobench.org) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ccmdi/geobench) · [官网](https://geobench.org) · 个人维护
 
 **评测 LLM 图像地理定位能力的 GeoGuessr 基准**
 

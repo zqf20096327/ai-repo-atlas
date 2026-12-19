@@ -1,6 +1,6 @@
 # SeekingDream/DyCodeEval
 
-⭐ 222 · Python · 推送 2025-12-23 · [GitHub](https://github.com/SeekingDream/DyCodeEval) · [官网](https://arxiv.org/abs/2503.04149) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **动态评测代码 LLM 推理能力的基准框架，缓解数据污染**
 

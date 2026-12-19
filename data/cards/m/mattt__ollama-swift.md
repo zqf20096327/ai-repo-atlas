@@ -1,6 +1,6 @@
 # mattt/ollama-swift
 
-⭐ 452 · Swift · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mattt/ollama-swift) · [官网](https://ollama.com) · 个人维护
+⭐ 453 · Swift · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mattt/ollama-swift) · [官网](https://ollama.com) · 个人维护
 
 **给 Swift 开发者接入 Ollama API 的客户端库**
 

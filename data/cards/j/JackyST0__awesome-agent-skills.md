@@ -1,10 +1,10 @@
 # JackyST0/awesome-agent-skills
 
-⭐ 677 · JavaScript · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
+⭐ 677 · JavaScript · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
 
-**面向 AI 编程工具用户的 Agent Skills 策展目录**
+**面向 AI 编程工具用户的 Agent Skills 目录清单**
 
-一个收录 AI Agent Skills 的策展清单，按使用场景分为开发测试、任务效率、部署运维、数据处理、写作、设计等类别组织条目，每条记录类型（单个 skill 或集合）、描述、兼容工具与 GitHub Stars。提供在线目录支持按关键词、兼容工具、用例和类型检索。条目均链接到上游仓库，用户需按上游说明安装并自行检查依赖与权限声明，本仓库本身不提供安装器或运行时。
+以 awesome-list 形式收录 Agent Skills 与技能集合，按开发测试、任务效率、部署运维、数据处理、写作、设计等用例分节组织。每条条目标注类型（单技能/集合）、兼容工具（Claude Code、Cursor、GitHub Copilot 等）、Star 数与上游来源，并强调兼容工具指上游项目支持的载体而非所用模型。提供在线目录站点支持关键词搜索与按用例、类型过滤，使用方式为查看上游 SKILL.md 与安装说明后自行安装，本仓库自身不提供安装器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按使用场景分类组织的 Agent Skills 目录
-- 在线目录支持按关键词、兼容工具、用例、类型检索
-- 每条记录标注兼容工具（Claude Code/Copilot/Cursor 等）与上游链接
-- 区分单个 skill 与 skill 集合两种条目类型
+- 按六大用例分节组织的 Agent Skills 目录
+- 在线目录站点支持按关键词、兼容工具、用例与类型过滤
+- 每条条目标注兼容工具并区分模型与工具概念
+- 中英双语 README
 
 ## 适用场景
 
 - 为 Claude Code 或 Cursor 查找可用的 Agent Skills
-- 按开发、写作、数据处理等场景浏览技能集合
-- 安装技能前查看上游依赖与权限说明
+- 按用例（如代码审查、数据分析、写作）浏览技能集合
+- 安装前核对技能的上游依赖与权限要求
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `11fc8e23e9ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7efee8de7c9` · [字段定义](../../DATASET.md)*

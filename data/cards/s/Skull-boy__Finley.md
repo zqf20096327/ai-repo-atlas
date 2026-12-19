@@ -1,6 +1,6 @@
 # Skull-boy/Finley
 
-⭐ 24 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Skull-boy/Finley) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Skull-boy/Finley) · 个人维护
 
 **Telegram 上的 AI 金融助理：实时行情、基本面与主动提醒**
 

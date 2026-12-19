@@ -1,6 +1,6 @@
 # Poll-The-People/customgpt-integrations
 
-⭐ 16 · Python · 推送 2025-12-23 · [GitHub](https://github.com/Poll-The-People/customgpt-integrations) · [官网](https://customgpt-integrations.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CustomGPT.ai 的官方集成合集：跨消息平台部署 AI 客服机器人**
 

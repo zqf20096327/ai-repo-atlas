@@ -1,6 +1,6 @@
 # aigengame/godot-agent
 
-⭐ 60 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/aigengame/godot-agent) · [官网](https://aigengame.xyz/) · 组织维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/aigengame/godot-agent) · [官网](https://aigengame.xyz/godot-agent/) · 组织维护 · 中文 README
 
 **让 AI 编码代理构建并验证 Godot 项目的自动化 CLI/MCP 工具**
 

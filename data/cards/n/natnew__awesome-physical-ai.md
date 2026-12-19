@@ -1,6 +1,6 @@
 # natnew/awesome-physical-ai
 
-⭐ 185 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/natnew/awesome-physical-ai) · [官网](https://natnew.github.io/awesome-physical-ai/) · 个人维护
+⭐ 186 · MDX · MIT · 推送 2026-12-19 · [GitHub](https://github.com/natnew/awesome-physical-ai) · [官网](https://natnew.github.io/awesome-physical-ai/) · 个人维护
 
 **Physical AI / 具身智能学习资源策展清单（258 条，14 类）**
 

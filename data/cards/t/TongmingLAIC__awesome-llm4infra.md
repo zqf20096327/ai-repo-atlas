@@ -1,6 +1,6 @@
 # TongmingLAIC/awesome-llm4infra
 
-⭐ 3 · Python · 推送 2026-11-03 · [GitHub](https://github.com/TongmingLAIC/awesome-llm4infra) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM/Agent 优化机器学习基础设施的论文与报告清单**
 

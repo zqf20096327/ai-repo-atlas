@@ -1,6 +1,6 @@
 # Entangld/use_my_llm
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Entangld/use_my_llm) · [官网](https://www.usemyllm.dev) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Entangld/use_my_llm) · [官网](https://www.usemyllm.dev) · 组织维护
 
 **让用户自带模型接入 AI 应用的网关服务**
 

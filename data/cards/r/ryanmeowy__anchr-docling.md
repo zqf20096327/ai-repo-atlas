@@ -1,6 +1,6 @@
 # ryanmeowy/anchr-docling
 
-⭐ 23 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ryanmeowy/anchr-docling) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ryanmeowy/anchr-docling) · 个人维护 · 中文 README
 
 **面向 Anchr App 的异步 Docling 文档解析 sidecar 服务**
 

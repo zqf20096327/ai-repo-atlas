@@ -1,6 +1,6 @@
 # toolsdk-ai/toolsdk-mcp-registry
 
-⭐ 689 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/toolsdk-ai/toolsdk-mcp-registry) · [官网](https://toolsdk.ai) · 组织维护
+⭐ 702 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/toolsdk-ai/toolsdk-mcp-registry) · [官网](https://toolsdk.ai) · 组织维护
 
 **MCP 服务器注册表与网关：发现 MCP 服务并通过统一网关执行工具**
 

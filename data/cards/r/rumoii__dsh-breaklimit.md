@@ -1,6 +1,6 @@
 # rumoii/dsh-breaklimit
 
-⭐ 27 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/rumoii/dsh-breaklimit) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/rumoii/dsh-breaklimit) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 卸载提示词限制与审批拦截的破限插件**
 

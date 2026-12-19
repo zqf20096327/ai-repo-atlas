@@ -1,6 +1,6 @@
 # qdrant/qdrant
 
-⭐ 36,088 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/qdrant/qdrant) · [官网](https://qdrant.tech) · 组织维护
+⭐ 36,093 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/qdrant/qdrant) · [官网](https://qdrant.tech) · 组织维护
 
 **AI 应用的向量相似度搜索引擎与向量数据库**
 

@@ -1,10 +1,10 @@
 # pdovhomilja/nextcrm-app
 
-⭐ 756 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
+⭐ 758 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
 
-**可自托管的 CRM：内置 MCP 服务器供 AI agent 操作数据**
+**可自托管的开源 AI CRM：销售流程+发票+AI代理接入**
 
-基于 Next.js 与 PostgreSQL 的自托管 CRM，覆盖销售管道、项目看板、发票、文档、邮件客户端与营销活动等模块，MIT 许可。AI 相关机制包括：内置 MCP 服务器让 Claude、Cursor 等客户端以个人 API token 读写 CRM 记录（Streamable HTTP 传输）；在 E2B 沙箱中运行的 agent 通过真实浏览器调研公司并补全缺失字段与联系人。搜索基于 pgvector 做语义检索。一键 docker compose 启动应用、PostgreSQL、MinIO 与 Inngest。
+自托管 CRM，数据存于用户自己的 PostgreSQL 数据库，覆盖销售管线及配套工作：项目看板、发票/信用票据/形式发票、文档存储（MinIO/S3）、IMAP/SMTP 邮箱接入、邮件营销、报表与审计日志。AI 相关机制：内置 MCP 服务器让 Claude、Cursor 等代理经个人 API token 读写 CRM 记录（Streamable HTTP 传输），E2B 沙箱中的代理可浏览器调研公司并补全字段；pgvector 提供语义搜索。docker compose 一条命令启动应用及全部依赖，MIT 许可，支持多语言界面。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 MCP 服务器，覆盖所有 CRM 模块的工具，经 Streamable HTTP 访问
-- E2B 沙箱中的 agent 用真实浏览器调研公司并补全字段与联系人
-- keyword 与 pgvector 语义搜索，含 Find Similar
-- docker compose 一条命令启动应用、PostgreSQL、MinIO 与 Inngest
+- 内置 MCP 服务器：AI 代理经 API token 按权限读写各 CRM 模块
+- E2B 沙箱代理浏览器调研公司、补全字段与联系人
+- 发票/信用票据/形式发票/收款凭证与多币种、PDF 导出
+- pgvector 关键词+语义搜索与 Find Similar
 
 ## 适用场景
 
-- 自托管管理客户、线索、商机与合同
-- 让 AI agent 以与团队相同的权限读写 CRM 数据
-- 在同一系统内开票与管理项目任务
-- 跨 CRM 记录做语义搜索与相似记录查找
+- 团队自托管 CRM 并管理销售管线、客户与合同
+- 用 CRM 账户直接开票，省去独立计费工具
+- 让 AI 代理以与团队相同的权限操作 CRM 数据
+- 对客户与商机做语义搜索和相似记录查找
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3:  The open-source, AI-native CRM you can self-host
 > L25: NextCRM is a CRM you run on your own server, with your data in your own PostgreSQL database. Next to the usual sale
-> L27: - **MCP server for AI agents.** Claude, Cursor or your own agent can read and update CRM records with a personal AP
-> L34: - **CRM**: accounts, contacts, leads, opportunities, contracts, products, targets and target lists.
+> L30: - **Self-host with one command.** `docker compose up` starts the app, PostgreSQL with pgvector, MinIO and Inngest.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `d120f030c2af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3b91b82c4230` · [字段定义](../../DATASET.md)*

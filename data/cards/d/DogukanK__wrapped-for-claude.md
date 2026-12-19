@@ -1,6 +1,6 @@
 # DogukanK/wrapped-for-claude
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/DogukanK/wrapped-for-claude) · [官网](https://wrapped.kurnaz.dev/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/DogukanK/wrapped-for-claude) · [官网](https://wrapped.kurnaz.dev/) · 个人维护
 
 **为 Claude 用户生成本年度使用数据回顾故事（Wrapped 风格）**
 

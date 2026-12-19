@@ -1,6 +1,6 @@
 # runpod-workers/worker-vllm
 
-⭐ 476 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/runpod-workers/worker-vllm) · 组织维护
+⭐ 476 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/runpod-workers/worker-vllm) · 组织维护
 
 **在 RunPod Serverless 上以 vLLM 部署 LLM 端点的 worker 模板**
 

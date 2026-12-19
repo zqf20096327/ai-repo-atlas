@@ -1,6 +1,6 @@
 # y0sif/whisrs
 
-⭐ 174 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
+⭐ 175 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
 
 **Linux 桌面语音输入工具：热键听写、朗读与语音驱动命令**
 

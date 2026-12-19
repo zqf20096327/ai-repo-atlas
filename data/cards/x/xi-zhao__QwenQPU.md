@@ -1,6 +1,6 @@
 # xi-zhao/QwenQPU
 
-⭐ 3 · Python · 推送 2026-11-08 · [GitHub](https://github.com/xi-zhao/QwenQPU) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 Qwen3.5-4B 内置固定权重 QPU 层以精确模拟量子电路**
 

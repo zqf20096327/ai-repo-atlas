@@ -1,6 +1,6 @@
 # jroth1111/grokbot-BYOK
 
-⭐ 16 · TypeScript · 推送 2026-08-23 · [GitHub](https://github.com/jroth1111/grokbot-BYOK) · 个人维护
+⭐ 17 · TypeScript · 推送 2026-08-23 · [GitHub](https://github.com/jroth1111/grokbot-BYOK) · 个人维护
 
 **本地推理代理：用自己的 LLM API 密钥接管 Grok Bot 的推理调用**
 

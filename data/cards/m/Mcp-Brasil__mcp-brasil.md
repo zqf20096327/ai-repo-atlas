@@ -1,10 +1,10 @@
 # Mcp-Brasil/mcp-brasil
 
-⭐ 1,904 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/Mcp-Brasil/mcp-brasil) · 组织维护
+⭐ 1,904 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Mcp-Brasil/mcp-brasil) · 组织维护
 
-**连接 AI agent 与巴西 70 个公共数据 API 的 MCP 服务器**
+**把 AI agent 接入 69 个巴西公共数据源的 MCP 服务器**
 
-基于 FastMCP 的 Python MCP 服务器，将 533 个工具、131 个资源与 102 个提示词暴露给 Claude Desktop、Claude Code、Cursor、VS Code 等 MCP 客户端，覆盖经济、立法、透明度、司法、选举、健康等 15 个主题的巴西政府与公共数据 API。66 个 API 无需密钥，4 个可免费注册。提供跨 API 查询规划、并行批量执行、BM25 工具发现，以及通过环境变量启用的大数据集本地 DuckDB 缓存（含 TSE、ENEM 等，部分下载数百 MB 至 1.6GB）。项目独立于巴西政府，各数据源许可独立于代码的 MIT 许可。
+基于 FastMCP 的 MCP 服务器，将 Claude、GPT、Copilot 等 AI 客户端接入巴西政府与公共数据：覆盖经济、立法、透明度、司法、选举、环境、卫生、教育、公共安全等 15 个领域，共 524 个 tools、126 个 resources、97 个 prompts。65 个 API 无需密钥，4 个需免费注册密钥；支持 DuckDB 本地缓存大数据集（opt-in 环境变量）、跨源交叉引用规划、批量并行查询与 BM25 工具过滤。独立项目，非巴西政府官方服务；MIT 仅覆盖代码，各数据源另有许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 533 个工具覆盖 70 个数据源、15 个主题领域
-- 66 个 API 无需 API 密钥即可使用
-- planejar_consulta 跨源查询规划与 executar_lote 并行批量执行
-- 大数据集本地 DuckDB 缓存（如 SIAPA 81.3 万条房产、TSE 2014-2024）
+- 524 tools 覆盖 15 个主题领域的巴西公共数据 API
+- 65 个 API 无需密钥，4 个使用免费注册密钥
+- DuckDB 本地缓存大数据集（TSE、INEP、ANP 等，opt-in）
+- BM25 搜索过滤 524 个 tools 并支持批量并行执行
 
 ## 适用场景
 
-- 让 Claude 等客户端用自然语言查询巴西政府公开数据
-- 交叉查询多名议员的支出、投票与提案
-- 本地缓存分析 TSE 选举或 ENEM 教育微观数据
+- 用自然语言查询巴西立法、选举与政府支出数据
+- 交叉对比多个官方数据源（如 TCE-SP 与 IBGE）
+- 在本地 SQL 分析大型公开数据集（候选人、学校、航班）
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **MCP Server para 70 fontes de dados públicas brasileiras**
 > L11: Conecte AI agents (Claude, GPT, Copilot, etc.) a dados governamentais do Brasil — economia, legislação, transparênc
+> L21: - **524 tools** em 69 features cobrindo 15 áreas — economia, legislativo, transparência, judiciário, eleitoral, amb
+> L36: pip install mcp-brasil
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `0ec0bce99ebb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9ccfcf8ce288` · [字段定义](../../DATASET.md)*

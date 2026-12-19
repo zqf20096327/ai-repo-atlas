@@ -1,6 +1,6 @@
 # omarbounawarapy/CrawlViz
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/omarbounawarapy/CrawlViz) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/omarbounawarapy/CrawlViz) · 个人维护
 
 **研究型主题爬虫：链接评分+实时可视化+全程可回放**
 

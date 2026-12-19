@@ -1,10 +1,10 @@
 # strelov1/freehire
 
-⭐ 4,039 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/strelov1/freehire) · [官网](https://freehire.me) · 个人维护
+⭐ 4,060 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/strelov1/freehire) · [官网](https://freehire.me) · 个人维护
 
-**求职者的开源职位搜索引擎：直接从公司官网聚合职位**
+**面向求职者与 AI agent 的公司官网直采职位搜索引擎**
 
-从公司 ATS（Workday、Greenhouse、Lever 等 184 个平台）直接抓取职位的聚合搜索引擎，聚合 8.2M+ 在招职位、100 万+公司、486 个源适配器，统一 schema 并按稳定键去重。提供分面搜索（地区、工作形式、资历、技能、薪资）、公开无密钥 HTTP API、CLI、Telegram 摘要与 MCP server。基于 Go + Fiber、PostgreSQL/pgvector、Meilisearch、langchaingo 构建，Docker Compose 一键启动整栈；爬取/富化/索引由独立的 cron 式 worker 完成。Pro 订阅提供 CV 定制、AI 助手与自动投递。
+从公司自有 ATS（Workday、Greenhouse、Lever、Ashby、iCIMS 等）直接爬取职位，统一 schema 去重后提供分面检索（地区、工作方式、资历、技能、薪资），聚合 8.2M+ 在招职位、486 个来源。除目录外还提供公开 HTTP API、CLI、MCP server、浏览器扩展，以及简历生成、投递跟踪与应用看板。技术栈为 Go + PostgreSQL/pgvector + Meilisearch + langchaingo，支持 Docker Compose 一键自托管。托管站免费，Pro 订阅（$5/月）提供简历定制、AI 助手、表单自动填写与后台自动投递。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 从 486 个源适配器直接抓取公司 ATS 职位，统一 schema 去重
-- 分面全文搜索覆盖地区/工作模式/资历/技能/薪资
-- 公开无密钥 HTTP API、CLI、MCP server 与浏览器扩展
-- Go worker 架构：爬取、富化、索引、通知均为独立 cron 式任务
+- 486 个来源适配器直接爬取 1,026,809 家公司的招聘页
+- 单一 schema 归一化与去重，链接回原始职位页
+- 公开免鉴权 HTTP API 与面向 Claude Desktop/Code 的 MCP server
+- langchaingo + Bifrost 网关接入任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 按地区、工作形式与资历筛选直投公司官网的职位
-- 自托管整套职位聚合与搜索服务
-- 通过 API 或 MCP 让 agent 检索职位数据
+- 直接从公司招聘页搜索并跟踪职位，避开猎头转发与失效链接
+- 让 ChatGPT/Claude 等 agent 通过 MCP 或 API 检索职位
+- 自托管整套爬取、索引与检索管道
+- 用内置工具生成简历并跟踪投递进度
 
 ## 场景标签
 
- · 领域:招聘/求职工具
+`语义搜索` `网页抓取` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L40: - **Straight from the source.** Every listing is crawled directly from a company's
-> L65: for good: every posting and every filter, AI search, alerts by email, Telegram and
-> L91: |**Apply**|CV builder with ATS-safe PDF templates, deterministic CV↔vacancy scoring, AI fit analysis, CV tailoring 
+> L105: - **langchaingo** — LLM access over any OpenAI-compatible endpoint (no vendor baked in)
+> L116: make up        # build + start the whole stack in Docker:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `93c3d1df3406` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7698f8cfbc47` · [字段定义](../../DATASET.md)*

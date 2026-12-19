@@ -1,6 +1,6 @@
 # teddyli18000/mimo-web2api
 
-⭐ 17 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/teddyli18000/mimo-web2api) · 个人维护 · 中文 README
+⭐ 16 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/teddyli18000/mimo-web2api) · 个人维护 · 中文 README
 
 **将小米 MiMo 网页端反代为 OpenAI/Anthropic 兼容 API 的本地网关**
 

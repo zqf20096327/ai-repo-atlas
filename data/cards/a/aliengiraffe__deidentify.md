@@ -1,6 +1,6 @@
 # aliengiraffe/deidentify
 
-⭐ 41 · Go · MIT · 推送 2026-08-20 · [GitHub](https://github.com/aliengiraffe/deidentify) · 组织维护
+⭐ 41 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aliengiraffe/deidentify) · 组织维护
 
 **Go 库：检测文本与结构化数据中的个人身份信息并做确定性匿名化替换**
 

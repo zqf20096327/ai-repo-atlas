@@ -1,6 +1,6 @@
 # DollhouseMCP/mcp-server
 
-⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/DollhouseMCP/mcp-server) · [官网](https://www.npmjs.com/package/@dollhousemcp/mcp-server) · 组织维护
+⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/DollhouseMCP/mcp-server) · [官网](https://www.npmjs.com/package/@dollhousemcp/mcp-server) · 组织维护
 
 **给 AI 模型管理人格/技能/模板等模块化元素的 MCP 服务器**
 

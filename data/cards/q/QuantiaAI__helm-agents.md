@@ -1,6 +1,6 @@
 # QuantiaAI/helm-agents
 
-⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/QuantiaAI/helm-agents) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/QuantiaAI/helm-agents) · 个人维护 · 中文 README
 
 **多智能体 LLM 股票/加密交易决策台：13 位分析师辩论收敛出交易决策**
 

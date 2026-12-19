@@ -1,6 +1,6 @@
 # dosco/aithy
 
-⭐ 109 · TypeScript · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/dosco/aithy) · [官网](https://aithy.dev) · 个人维护
+⭐ 108 · TypeScript · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/dosco/aithy) · [官网](https://aithy.dev) · 个人维护
 
 **本地运行的个人 AI agent 运行时，数据留在本机**
 

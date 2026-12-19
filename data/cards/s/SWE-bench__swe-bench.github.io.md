@@ -1,6 +1,6 @@
 # SWE-bench/swe-bench.github.io
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/SWE-bench/swe-bench.github.io) · [官网](https://www.swebench.com/) · 组织维护
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/SWE-bench/swe-bench.github.io) · [官网](https://www.swebench.com/) · 组织维护
 
 **SWE-bench 基准榜单官网：展示自动解决 GitHub issue 的评测排行**
 

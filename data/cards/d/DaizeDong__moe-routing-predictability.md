@@ -1,6 +1,6 @@
 # DaizeDong/moe-routing-predictability
 
-⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DaizeDong/moe-routing-predictability) · [官网](https://daizedong.github.io/posts/2026/12/moe-routing-predictability/) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DaizeDong/moe-routing-predictability) · [官网](https://daizedong.github.io/posts/2026/12/moe-routing-predictability/) · 组织维护
 
 **测量 18 个 MoE 模型专家路由可预测性的研究代码与预测器集合**
 

@@ -1,10 +1,10 @@
 # intel/AI-Playground
 
-⭐ 1,067 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/intel/AI-Playground) · 组织维护
+⭐ 1,067 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/intel/AI-Playground) · 组织维护
 
-**Intel Arc GPU AI PC 上的本地生图、生视频与聊天应用套件**
+**Intel AI PC 用户的本地生成式 AI 应用套件**
 
-Intel 开源的生成式 AI 桌面应用套件，提供聊天助手、图像生成与编辑、视频生成、代码辅助、语音转换与文档 RAG 等功能，可完全离线运行于带 Intel Core Ultra/Arc GPU 的 PC，也支持 NVIDIA RTX GPU（实验性）。模型侧通过 Llama.cpp（GGUF/Vulkan）与 OpenVINO 加载本地模型，可选 Hybrid Cloud 模式用用户自己的 API key 接入托管的前沿模型。面向消费者与 AI 爱好者，提供 Windows/Linux 安装包，源码方式基于 Node.js/Electron 构建。
+面向 Intel Core Ultra/Arc GPU AI PC 用户的应用套件，覆盖聊天、图像生成、图像编辑、视频生成、代码辅助、文档检索与语音等功能，可离线运行，也可配置 API key 使用云端模型。安装器内置 Set Up 向导，按硬件模式安装 Llama.cpp、OpenVINO、ComfyUI 等后端组件；支持 Telegram/Slack/LAN 远程访问（Home Agent）与 MCP 工具调用。Windows 提供安装包，Linux 为实验性支持，源码需 Node.js ≥20 环境。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Intel 开源的生成式 AI 桌面应用套件，提供聊天助手、图像生�
 
 ## 能力要点
 
-- 聊天、图像生成/编辑、视频生成、语音与 RAG 集成于单一应用，支持离线运行
-- 本地后端支持 Llama.cpp（Vulkan）与 OpenVINO，含 Model Manager 下载管理模型
-- Agentic 聊天与 MCP 工具调用，可连接内置媒体工具与外部应用（如 Blender）
-- Home Agent 支持经 Telegram/Slack/LAN 网页从手机远程操作家中 PC
+- 聊天、图像生成/编辑、视频生成、语音等生成式功能集成于单一应用
+- 后端组件向导式安装：Llama.cpp、OpenVINO、ComfyUI 等
+- 可选 Hybrid Cloud 模式通过 API key 使用云端模型
+- Home Agent 支持通过 Telegram、Slack 或 LAN 网页远程运行本机 AI 任务
 
 ## 适用场景
 
-- 在没有网络的 PC 上离线使用聊天、生图、生视频功能
-- 不将个人照片或敏感文档上传第三方服务的前提下本地处理
-- 通过 Game Agent/Quick Coder 生成 HTML 小游戏
-- 用手机经 Telegram 或局域网网页远程调用家里 PC 上的 AI 功能
+- 在离线环境下本地运行图像生成与聊天助手
+- 不想自行管理多个 AI 后端框架的 PC 用户
+- 通过手机远程调用家中 PC 的 AI 功能
+- 在 Intel Arc GPU 上运行扩散模型与本地 LLM
 
 ## 场景标签
 
-`图像生成` `视频生成` `RAG` `AI 助手` · 领域:对话与助手
+`AI 助手` `图像生成` `视频生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: Welcome to AI Playground open source project and AI PC generative AI application suite. This application provides a 
 > L16: As a local alternative to cloud AI services, AI Playground is intended to give consumers and AI curious prosumers e
-> L17: - Chat Assistant: One preset for vision, reasoning, document RAG, tool calling, and MCP—run image, video, and editi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `97384ba046f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c0e276558eb4` · [字段定义](../../DATASET.md)*

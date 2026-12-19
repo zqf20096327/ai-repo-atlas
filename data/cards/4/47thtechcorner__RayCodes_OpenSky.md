@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_OpenSky
 
-⭐ 3 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/47thtechcorner/RayCodes_OpenSky) · [官网](https://youtu.be/e_Aj5m0U0Y4) · 个人维护
+⭐ 4 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/47thtechcorner/RayCodes_OpenSky) · [官网](https://youtu.be/e_Aj5m0U0Y4) · 个人维护
 
 **本地语音+多模型视觉的 Windows 桌面 AI Agent**
 

@@ -1,6 +1,6 @@
 # nshkrdotcom/gemini_ex
 
-⭐ 36 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 个人维护
+⭐ 36 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 个人维护
 
 **Elixir 开发者的 Google Gemini API 客户端库**
 

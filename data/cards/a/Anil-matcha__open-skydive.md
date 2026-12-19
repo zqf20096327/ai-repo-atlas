@@ -1,10 +1,10 @@
 # Anil-matcha/open-skydive
 
-⭐ 4,101 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
+⭐ 4,229 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
 
-**语音/文字驱动 Mac 鼠标键盘操作的桌面自动化 agent**
+**语音+屏幕驱动的桌面操作 agent，用语音让电脑执行任务**
 
-跨 macOS/Windows/Linux 的开源语音与屏幕 agent：截取屏幕画面流交由规划模型生成命令，经安全门校验后执行鼠标键盘动作，形成闭环；支持 API key、本地模型及通过 Codex/Claude Code CLI 复用 ChatGPT/Claude 订阅（不读取凭证、关闭其工具）。提供 Dry-run/Background/Drive/Guide 四种模式、本地离线语音识别模型下载（parakeet/canary/whisper）、MCP server 及双重 Esc 停止等安全机制。
+开源 voice-and-screen agent，覆盖 macOS/Windows/Linux：截取屏幕画面与用户语音或文本指令，由 planner 模型逐行生成鼠标键盘命令，经安全门校验后在本机执行，形成感知-行动循环。支持 API key 接入 OpenAI/Anthropic/Google/OpenRouter/DeepSeek 或本地模型，也可复用已有 ChatGPT/Claude 订阅的 Codex 与 Claude Code CLI。提供 dry-run/background/drive/guide 四种模式、本地语音转写模型（parakeet/whisper 等）、MCP server 接口与多层安全机制（Esc 双击中止、危险操作确认、密码字段不读取、无遥测）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 屏幕截图流 + 规划模型逐行生成命令的安全门执行循环
-- 四种模式：Dry-run/Background/Drive/Guide，Esc 双击急停
-- 本地离线语音模型（parakeet/canary/whisper）SHA-256 校验下载
-- 提供 MCP server（openskydive_act 及类型化控件）
+- 屏幕截图流+planner 模型逐行生成命令的安全门执行循环
+- 支持 API key、本地模型及 ChatGPT/Claude 订阅复用（Codex/Claude Code CLI）
+- 本地语音转写模型（parakeet/canary/whisper）下载与 SHA-256 校验
+- 提供 MCP server 与 dry-run/background/drive/guide 四种模式
 
 ## 适用场景
 
-- 语音口述让电脑自动打开应用、滚动、输入等桌面操作
-- 任务执行前用 Dry-run 预览将要发生的动作
-- 不希望截图上云时选本地模型运行
-- 通过 MCP server 把桌面控制暴露给其他 agent
+- 用语音让 Mac 自动完成打开应用、搜索、滚动等桌面操作
+- 不想把屏幕内容发到云端时用本地模型与本地语音转写
+- 把 openskydive 的动作控件通过 MCP 集成到其他 agent 流程
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Open Skydive: a voice-and-screen agent for macOS, Windows and Linux
 > L7: Open Skydive is an open-source voice-and-screen agent. It watches your screen, listens to you (or reads what you typ
 > L118: 1. A change-gated, downscaled stream of screenshots and your request go to the planner model.
+> L123: Commands: `move`, `click`, `double`, `drag`, `scroll`, `type`, `press`, `wait`, `open`, `say`, `done`, plus elemen
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2184a9db5445` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `98c50fd382b8` · [字段定义](../../DATASET.md)*

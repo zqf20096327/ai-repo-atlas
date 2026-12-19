@@ -1,6 +1,6 @@
 # recommenders-team/recommenders
 
-⭐ 22,044 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/recommenders-team/recommenders) · [官网](https://recommenders-team.github.io/recommenders/intro.html) · 组织维护
+⭐ 22,042 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/recommenders-team/recommenders) · [官网](https://recommenders-team.github.io/recommenders/intro.html) · 组织维护
 
 **为研究人员与开发者提供推荐系统算法实现与最佳实践库**
 

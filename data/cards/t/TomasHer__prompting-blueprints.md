@@ -1,6 +1,6 @@
 # TomasHer/prompting-blueprints
 
-⭐ 26 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/TomasHer/prompting-blueprints) · [官网](https://tomasher.github.io/prompting-blueprints/) · 个人维护
+⭐ 26 · HTML · MIT · 推送 2026-12-19 · [GitHub](https://github.com/TomasHer/prompting-blueprints) · [官网](https://tomasher.github.io/prompting-blueprints/) · 个人维护
 
 **面向构建 AI 工作流的从业者，提供提示词与 agent 模式集合**
 

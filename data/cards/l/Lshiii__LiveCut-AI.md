@@ -1,6 +1,6 @@
 # Lshiii/LiveCut-AI
 
-⭐ 48 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
+⭐ 47 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
 
 **面向视频创作者的长视频 AI 粗剪工作台**
 

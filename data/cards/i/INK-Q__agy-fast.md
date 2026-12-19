@@ -1,6 +1,6 @@
 # INK-Q/agy-fast
 
-⭐ 5,947 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/INK-Q/agy-fast) · 个人维护
+⭐ 5,992 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/INK-Q/agy-fast) · 个人维护
 
 **给 Google Antigravity 编码代理提速省额度的本地 MCP 插件**
 

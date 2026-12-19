@@ -1,6 +1,6 @@
 # vivichiciudean/uavidplusplus-code
 
-⭐ 13 · Python · 推送 2026-10-09 · [GitHub](https://github.com/vivichiciudean/uavidplusplus-code) · [官网](https://vivichiciudean.github.io/uavidplusplus/) · 组织维护
+⭐ 14 · Python · 推送 2026-10-09 · [GitHub](https://github.com/vivichiciudean/uavidplusplus-code) · [官网](https://vivichiciudean.github.io/uavidplusplus/) · 组织维护
 
 **UAVid++ 论文官方代码：无人机航拍语义分割训练与推理**
 

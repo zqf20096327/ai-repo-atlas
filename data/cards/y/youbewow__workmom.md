@@ -1,6 +1,6 @@
 # youbewow/workmom
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/youbewow/workmom) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/youbewow/workmom) · 个人维护 · 中文 README
 
 **给 WorkBuddy 用户做的本地多协议反代网关，管理账号与模型切换**
 

@@ -1,6 +1,6 @@
 # qdrant/landing_page
 
-⭐ 64 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
+⭐ 64 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
 
 **qdrant.tech 官网的内容管理与本地运行指南**
 

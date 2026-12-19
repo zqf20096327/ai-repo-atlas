@@ -1,6 +1,6 @@
 # awf-project/cli
 
-⭐ 50 · Go · EUPL-1.2 · 推送 2026-12-18 · [GitHub](https://github.com/awf-project/cli) · [官网](https://docs.awf-project.ai/cli) · 组织维护
+⭐ 50 · Go · EUPL-1.2 · 推送 2026-12-19 · [GitHub](https://github.com/awf-project/cli) · [官网](https://docs.awf-project.ai/cli) · 组织维护
 
 **用 YAML 状态机编排 AI agent 工作流的 Go CLI**
 

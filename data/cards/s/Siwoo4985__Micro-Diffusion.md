@@ -1,6 +1,6 @@
 # Siwoo4985/Micro-Diffusion
 
-⭐ 38 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/Siwoo4985/Micro-Diffusion) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Siwoo4985/Micro-Diffusion) · 个人维护
 
 **约150行纯Python的离散文本扩散教学实现**
 

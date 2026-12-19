@@ -1,6 +1,6 @@
 # DocumentAtom/DocumentAtom
 
-⭐ 55 · C# · MIT · 推送 2026-12-08 · [GitHub](https://github.com/DocumentAtom/DocumentAtom) · 组织维护
+⭐ 55 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DocumentAtom/DocumentAtom) · 组织维护
 
 **面向文本处理与 AI 管道的文档解析分块 .NET 库**
 

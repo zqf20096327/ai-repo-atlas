@@ -1,6 +1,6 @@
 # sellemain/galdr
 
-⭐ 10 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/sellemain/galdr) · [官网](https://sellemain.com/listen) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/sellemain/galdr) · [官网](https://sellemain.com/listen) · 个人维护
 
 **面向 AI agent 的确定性音乐感知分析库**
 

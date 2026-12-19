@@ -1,6 +1,6 @@
 # alexandriax/pawvis
 
-⭐ 33 · Swift · MIT · 推送 2026-09-03 · [GitHub](https://github.com/alexandriax/pawvis) · [官网](https://pawvis.app) · 个人维护
+⭐ 34 · Swift · MIT · 推送 2026-09-03 · [GitHub](https://github.com/alexandriax/pawvis) · [官网](https://pawvis.app) · 个人维护
 
 **macOS 免触手势与语音控制应用：用手与语音代替鼠标键盘**
 

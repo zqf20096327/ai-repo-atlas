@@ -1,6 +1,6 @@
 # microsoft/agent-host-protocol
 
-⭐ 528 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/agent-host-protocol) · [官网](https://microsoft.github.io/agent-host-protocol/) · 组织维护
+⭐ 528 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/agent-host-protocol) · [官网](https://microsoft.github.io/agent-host-protocol/) · 组织维护
 
 **AI agent 会话多客户端同步状态协议，配六语言客户端库**
 

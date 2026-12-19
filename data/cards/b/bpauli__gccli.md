@@ -1,6 +1,6 @@
 # bpauli/gccli
 
-⭐ 33 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bpauli/gccli) · 个人维护
+⭐ 32 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bpauli/gccli) · 个人维护
 
 **面向 Garmin 用户的终端 CLI，AI 助手可驱动**
 

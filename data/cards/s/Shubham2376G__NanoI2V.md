@@ -1,6 +1,6 @@
 # Shubham2376G/NanoI2V
 
-⭐ 32 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Shubham2376G/NanoI2V) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Shubham2376G/NanoI2V) · 个人维护
 
 **从零实现图生视频（I2V）模型的教学代码库**
 

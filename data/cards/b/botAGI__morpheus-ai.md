@@ -1,6 +1,6 @@
 # botAGI/morpheus-ai
 
-⭐ 19 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/botAGI/morpheus-ai) · [官网](https://github.com/botAGI/morpheus-ai#readme) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/botAGI/morpheus-ai) · [官网](https://agmind.dev/morpheus-ai/) · 个人维护 · 中文 README
 
 **为编码 agent 编译项目状态（WAKE.md）并核验其声明**
 

@@ -1,6 +1,6 @@
 # beekeeper-studio/bks-ai-shell
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/beekeeper-studio/bks-ai-shell) · 组织维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/beekeeper-studio/bks-ai-shell) · 组织维护
 
 **Beekeeper Studio 插件：用 AI 分析数据库并生成 SQL 查询**
 

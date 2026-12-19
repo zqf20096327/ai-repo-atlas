@@ -1,6 +1,6 @@
 # iiinno/RustScrapling
 
-⭐ 136 · Rust · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/iiinno/RustScrapling) · [官网](https://iiinno.github.io/RustScrapling/) · 个人维护
+⭐ 138 · Rust · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/iiinno/RustScrapling) · [官网](https://iiinno.github.io/RustScrapling/) · 个人维护
 
 **面向人类与 AI agent 的 Rust 单二进制网页抓取与研究引擎**
 

@@ -1,6 +1,6 @@
 # hazelpe/ComptyAI
 
-⭐ 44 · JavaScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/hazelpe/ComptyAI) · [官网](https://www.compty.ai/) · 个人维护
+⭐ 40 · JavaScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/hazelpe/ComptyAI) · [官网](https://www.compty.ai/) · 个人维护
 
 **代币手续费转化为代币持有者 GPU 算力额度的协议原型**
 

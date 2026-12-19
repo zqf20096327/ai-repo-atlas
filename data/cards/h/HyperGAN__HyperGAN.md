@@ -2,9 +2,9 @@
 
 ⭐ 1,181 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
 
-**基于 TOML 配方的 GAN 训练与部署框架，带 CLI 和 Python API**
+**面向开发者的可组合 GAN 训练框架：TOML 配方训练、监控并导出生成模型**
 
-HyperGAN 2.7.0 通过声明式 TOML 配方（hypergan-model/1）训练生成模型，内置 5 个打包配方（gaussian-grid、image-folder-128、colorization-128、CIFAR 相关等）。核心机制：Docker 风格的运行管理 CLI（ps/tag/gc/rm 等命令，带全局运行注册表与 Slug 命名）、lazy-loaded 类型化 Python API（131 个公开符号）、Foldlite DB WebAssembly 训练观测界面、多 GPU NCCL 分布式训练，以及 hypergan build 导出 ONNX/PyTorch/WebGPU-WASM/游戏引擎套件等便携边缘部署工件。MIT 许可，由 255labs 维护，需 Python 3.12+ 与 PyTorch 2.14.0（经测试版本）。
+以 PyPI 包发布的生成对抗网络训练框架（v2.8.0，Python 3.11–3.14，MIT）：通过声明式 hypergan-model/1 TOML 配方与 HNDL 神经图/ParticleGAN 机制训练生成模型，配套 Docker 风格 CLI（train/ps/tag/sample/gc 等子命令）、类型化 Python API（131 个公开符号）、本地 Web Observatory 实时训练面板，以及 hypergan build 导出 ONNX、WebGPU/WASM、游戏引擎套件等边缘部署产物。支持 NCCL 多 GPU 与运行注册表管理；多主机训练标注为实验性。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ HyperGAN 2.7.0 通过声明式 TOML 配方（hypergan-model/1）训练生成模�
 
 ## 能力要点
 
-- 声明式 TOML 配方驱动训练，内置 5 个打包配方与多个入门模板
-- Docker 风格 CLI 管理运行生命周期：ps/tag/gc/rm/runs compare
-- hypergan build 导出 ONNX、PyTorch、WebGPU/WASM、Unity/Unreal/Godot 工件
-- NCCL 多 GPU 训练与本地 Web 训练观测台（hypergan view）
+- 5 个打包配方与声明式 TOML 模型定义，hypergan train/validate/sample 全流程 CLI
+- Run ID/Slug/Tag 的运行注册表与 Docker 风格 ps/gc/rm 生命周期管理
+- 本地 Web Observatory 实时学习曲线与指标监控（127.0.0.1:8765）
+- 导出 ONNX、WebGPU/WASM、Unity/Unreal/Godot 套件、safetensors 等部署产物
 
 ## 适用场景
 
-- 用打包配方或自有图像文件夹训练 GAN 生成模型
-- 将训练好的生成器导出为边缘设备或游戏引擎可用的部署工件
-- 多实验运行的可视化对比、标记与磁盘垃圾回收
-- 通过 Python API 在现有流程中集成生成模型训练与采样
+- 用自己的图片文件夹训练一个生成模型并实时查看训练曲线
+- 把训练好的生成器导出为 ONNX 或 WebGPU/WASM 应用部署到边缘设备
+- 在单机多 GPU 上跑 CIFAR 配方并对比不同运行的超参实验
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ HyperGAN 2.7.0 通过声明式 TOML 配方（hypergan-model/1）训练生成模�
 
 ## 证据(README 行号)
 
+> L18: HyperGAN 2.8.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
 > L8: **Train generative models. Follow their progress. Export the result.**
-> L18: HyperGAN 2.7.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
-> L33: |**Verified Edge-Compute Builds**|Privacy-clean EMA generator builds (`hypergan build`) to canonical `hypergan-arti
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8e5663c6f04c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c56b3c1ece54` · [字段定义](../../DATASET.md)*

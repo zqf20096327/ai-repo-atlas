@@ -1,6 +1,6 @@
 # sdwyersec/Handy-Sign-Language-Detection
 
-⭐ 36 · Python · MIT · 推送 2025-12-23 · [GitHub](https://github.com/sdwyersec/Handy-Sign-Language-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **摄像头实时检测手语手势并输出文字与语音翻译**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

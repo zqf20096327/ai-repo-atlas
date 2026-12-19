@@ -1,6 +1,6 @@
 # dragonked2/alphacode
 
-⭐ 780 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
+⭐ 782 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
 
 **终端里的开源 AI 编码 Agent：理解代码库、改文件、跑测试并自校验**
 

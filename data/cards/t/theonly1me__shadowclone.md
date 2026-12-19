@@ -1,6 +1,6 @@
 # theonly1me/shadowclone
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/theonly1me/shadowclone) · [官网](https://shadowclone.co) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/theonly1me/shadowclone) · [官网](https://shadowclone.co) · 个人维护
 
 **给编码 agent 统一管理技能、项目与运行位置的本地控制平面**
 

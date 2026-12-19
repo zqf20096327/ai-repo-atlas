@@ -1,6 +1,6 @@
 # brillcp/PocketDex
 
-⭐ 134 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
+⭐ 134 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
 
 **SwiftUI 编写的 Pokedex 应用，含规则 AI 对战与本地多人**
 

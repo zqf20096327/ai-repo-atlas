@@ -1,6 +1,6 @@
 # Breeze136/dsh-kb-rag
 
-⭐ 23 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护 · 中文 README
 
 **DSH 插件：本地文献知识库 RAG，答案定位到段落/页码/DOI**
 

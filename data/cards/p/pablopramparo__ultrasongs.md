@@ -1,6 +1,6 @@
 # pablopramparo/ultrasongs
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-10-18 · [GitHub](https://github.com/pablopramparo/ultrasongs) · [官网](https://pablopramparo.github.io/ultrasongs/en/) · 个人维护
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-10-18 · [GitHub](https://github.com/pablopramparo/ultrasongs) · [官网](https://pablopramparo.github.io/ultrasongs/en/) · 个人维护
 
 **本地从音频+歌词生成 Ultrastar Deluxe 歌曲文件的卡拉OK工具**
 

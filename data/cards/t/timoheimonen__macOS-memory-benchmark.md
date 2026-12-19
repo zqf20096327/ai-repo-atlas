@@ -1,6 +1,6 @@
 # timoheimonen/macOS-memory-benchmark
 
-⭐ 27 · C++ · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/timoheimonen/macOS-memory-benchmark) · 个人维护
+⭐ 27 · C++ · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/timoheimonen/macOS-memory-benchmark) · 个人维护
 
 **面向开发者的 Apple Silicon 内存带宽与延迟测量 CLI**
 

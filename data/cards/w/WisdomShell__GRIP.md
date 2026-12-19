@@ -1,6 +1,6 @@
 # WisdomShell/GRIP
 
-⭐ 38 · Python · 推送 2026-04-14 · [GitHub](https://github.com/WisdomShell/GRIP) · 组织维护 · 中文 README
+⭐ 39 · Python · 推送 2026-04-14 · [GitHub](https://github.com/WisdomShell/GRIP) · 组织维护 · 中文 README
 
 **检索即生成框架 GRIP：模型在解码中自主决定何时检索**
 

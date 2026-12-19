@@ -1,6 +1,6 @@
 # QwenLM/Qwen-Image-Bench
 
-⭐ 168 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/QwenLM/Qwen-Image-Bench) · 组织维护 · 中文 README
+⭐ 169 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/QwenLM/Qwen-Image-Bench) · 组织维护 · 中文 README
 
 **文生图模型评测工具包：用 Q-Judger 给生成图像打分**
 

@@ -1,6 +1,6 @@
 # chrisryugj/kordoc
 
-⭐ 3,357 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
+⭐ 3,360 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
 **让 AI 读写韩国公文：HWP/HWPX/PDF 等转 Markdown**
 

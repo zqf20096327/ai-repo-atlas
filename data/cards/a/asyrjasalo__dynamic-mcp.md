@@ -1,6 +1,6 @@
 # asyrjasalo/dynamic-mcp
 
-⭐ 13 · Rust · MIT · 推送 2026-03-26 · [GitHub](https://github.com/asyrjasalo/dynamic-mcp) · [官网](https://pypi.org/project/dmcp) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-03-26 · [GitHub](https://github.com/asyrjasalo/dynamic-mcp) · [官网](https://pypi.org/project/dmcp) · 个人维护
 
 **MCP 代理服务器：按需加载多上游 MCP 工具，降低 LLM 上下文占用**
 

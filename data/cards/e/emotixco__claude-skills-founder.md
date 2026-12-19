@@ -1,6 +1,6 @@
 # emotixco/claude-skills-founder
 
-⭐ 1,070 · Markdown · MIT · 推送 2026-12-17 · [GitHub](https://github.com/emotixco/claude-skills-founder) · 组织维护
+⭐ 1,073 · Markdown · MIT · 推送 2026-12-17 · [GitHub](https://github.com/emotixco/claude-skills-founder) · 组织维护
 
 **给创业者用的 Claude Code 技能包：从终端生成产品与融资文档**
 

@@ -1,6 +1,6 @@
 # timoncool/prompt-warrior
 
-⭐ 28 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
 
 **读取 AI 编码会话日志生成游戏化角色卡的 agent 技能**
 

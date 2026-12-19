@@ -1,6 +1,6 @@
 # heuwels/lector
 
-⭐ 66 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/heuwels/lector) · [官网](https://lector.dev) · 个人维护
+⭐ 67 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/heuwels/lector) · [官网](https://lector.dev) · 个人维护
 
 **语言学习阅读器：EPUB/YouTube 点词翻译、完形 SRS 与 Anki 同步**
 

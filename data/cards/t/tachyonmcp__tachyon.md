@@ -1,6 +1,6 @@
 # tachyonmcp/tachyon
 
-⭐ 41 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tachyonmcp/tachyon) · [官网](https://tachyonmcp.dev) · 组织维护
+⭐ 41 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tachyonmcp/tachyon) · [官网](https://tachyonmcp.dev) · 组织维护
 
 **面向 Java/Kotlin 开发者的 MCP 服务器运行时**
 

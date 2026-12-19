@@ -1,6 +1,6 @@
 # kirby-tools/kirby-copilot
 
-⭐ 11 · PHP · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kirby-tools/kirby-copilot) · [官网](https://kirby.tools/copilot) · 个人维护
+⭐ 11 · PHP · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kirby-tools/kirby-copilot) · [官网](https://kirby.tools/copilot) · 个人维护
 
 **Kirby CMS 的 AI 辅助插件，支持面板生成与 MCP 接入**
 

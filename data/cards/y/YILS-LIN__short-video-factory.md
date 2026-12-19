@@ -1,6 +1,6 @@
 # YILS-LIN/short-video-factory
 
-⭐ 6,503 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/YILS-LIN/short-video-factory) · [官网](https://short-video-factory.yils.blog) · 个人维护 · 中文 README
+⭐ 6,508 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/YILS-LIN/short-video-factory) · [官网](https://short-video-factory.yils.blog) · 个人维护 · 中文 README
 
 **面向营销与内容创作者的AI短视频批量生成桌面工具**
 

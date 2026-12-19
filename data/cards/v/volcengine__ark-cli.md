@@ -1,6 +1,6 @@
 # volcengine/ark-cli
 
-⭐ 160 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/volcengine/ark-cli) · [官网](https://console.volcengine.com/ark/region:cn-beijing/arkcli) · 组织维护 · 中文 README
+⭐ 162 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/volcengine/ark-cli) · [官网](https://console.volcengine.com/ark/region:cn-beijing/arkcli) · 组织维护 · 中文 README
 
 **把火山方舟能力接入终端与本地 AI Agent 的 CLI**
 

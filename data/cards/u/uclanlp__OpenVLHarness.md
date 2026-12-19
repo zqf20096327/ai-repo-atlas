@@ -1,10 +1,10 @@
 # uclanlp/OpenVLHarness
 
-⭐ 725 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/uclanlp/OpenVLHarness) · [官网](https://openvlharness.github.io/) · 组织维护
+⭐ 709 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/uclanlp/OpenVLHarness) · [官网](https://openvlharness.github.io/) · 组织维护
 
-**为多模态大模型加装视觉工具调用与多模态记忆的研究框架**
+**面向科研的可视化 Agent 工具框架：为 MLLM 提供九类视觉工具与多模态记忆**
 
-论文 OpenVLHarness 的官方代码：在骨干多模态模型外围提供九种能力接口（定位、OCR、深度估计、图像/网页搜索、Python 编码代理等）与全程可寻址的多模态记忆（图像、框、掩码、深度图、网页引用），模型通过原生工具调用选择工具并编写代码处理中间证据，无需微调骨干权重。附带 22 个基准的评测层与预设配置，支持 GPT、Kimi、Qwen3-VL 等多个骨干。安装需 Python 3.10+，感知工具以独立 GPU 服务运行，搜索依赖付费 Serper API。
+ICLR 论文配套代码，实现一个视觉 Agent 框架：模型通过原生工具调用选择九项能力（视觉定位、OCR、深度估计、缩放、网页/图像搜索、网页访问、Python 编码），中间产物（图像、框、掩码、深度图、网页引用）在整道题内保持可寻址，编码 Agent 在独立上下文中对存储结果做计算。免训练，不改骨干权重；支持 Qwen3-VL、GPT-5/6、Kimi K3 等骨干，并提供 22 个基准的评测层（eval extra）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 九种能力接口与多模态记忆：图像、框、掩码、深度图、网页引用全程可寻址
-- training-free：通过原生工具调用使用骨干现有权重，不进行微调
-- Python 编码代理在独立上下文中对存储的工具结果进行计算
-- 评测层支持 22 个基准，提供七个骨干的预设配置
+- 九项任务级能力接口，默认后端含 SAM 3、PaddleOCR-VL、Depth Anything 3、Serper 搜索
+- 多模态记忆使图像/框/掩码/深度图/网页引用全程可寻址
+- 免训练：通过原生工具调用使用骨干既有权重
+- 模型注册表支持自定义骨干，提供 7 个论文骨干的预设配置
 
 ## 适用场景
 
-- 让本地或 API 多模态模型执行定位、深度估计、网页验证等多步视觉任务
-- 在视觉问答与幻觉基准上评测带工具的模型表现
-- 按性能/成本/延迟偏好自定义能力组合与后端模型
+- 复现论文中 22 个多模态基准的评测结果
+- 为自己的 MLLM 搭配视觉工具与编码能力做问答
+- 研究工具型 Agent 的轨迹与证据记录
 
 ## 场景标签
 
-`多模态` `模型评测` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型评测` `科研工具` `多模态` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19:  Teach any MLLM to think and code in visual space with precise multimodal evidence
-> L49: - **Training-free.** Works with the backbone's existing weights through native
-> L58: The model chooses tools, inspects their evidence, and continues until it can answer.
+> L59: The model chooses tools, inspects their evidence, and continues until it can answer.
+> L50: - **Training-free.** Works with the backbone's existing weights through native
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `d10cef51c4b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b8f19790c093` · [字段定义](../../DATASET.md)*

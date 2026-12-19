@@ -1,6 +1,6 @@
 # av/skills
 
-⭐ 29 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/av/skills) · [官网](https://github.com/av/skills) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/av/skills) · [官网](https://github.com/av/skills) · 个人维护
 
 **面向 Claude Code 等 coding agent 的技能库（27 个）**
 

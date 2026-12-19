@@ -1,10 +1,10 @@
 # weaviate/recipes
 
-⭐ 955 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/weaviate/recipes) · 组织维护
+⭐ 955 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/weaviate/recipes) · [官网](https://docs.weaviate.io/weaviate/recipes) · 组织维护
 
-**面向开发者的 Weaviate 功能与集成端到端示例集**
+**面向开发者的 Weaviate 向量数据库端到端示例笔记合集**
 
-Weaviate 官方 recipes 仓库，以 Jupyter Notebook 形式提供端到端示例，覆盖四类内容：可导入的数据集、与云厂商/计算基础设施/LLM 与 Agent 框架/数据平台/运维工具的集成教程、Weaviate 自身功能（向量/混合/生成式搜索、重排序、多租户、量化、备份、RBAC 等）以及 Query Agent 的使用。内容为示例与教程合集，不包含可独立安装的产品本体，更新通过 GitHub issue 与社区贡献推进。
+Weaviate 官方示例仓库：以 Jupyter notebook 形式提供覆盖数据集接入、集成方案、核心功能（向量/混合/生成式搜索、重排序、多租户、量化、备份、RBAC）与 Query Agent 的端到端示例。示例与众多云厂商、LLM/Agent 框架（LangChain、LlamaIndex、CrewAI、Ollama 等）、数据平台与评测工具集成，部分示例已发布为 Weaviate 文档页面。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Weaviate 官方 recipes 仓库，以 Jupyter Notebook 形式提供端到端示�
 
 ## 能力要点
 
-- 按 Datasets/Integrations/Weaviate Features/Query Agent 四类组织的 Notebook 示例
-- 覆盖 20+ 个 LLM 与 Agent 框架的集成示例
-- 包含量化、多向量嵌入、备份、RBAC 等功能的用法示例
-- 提供将 Notebook 转换为文档的贡献指南
+- 覆盖向量/混合/生成式搜索、重排序、多租户等 Weaviate 功能的端到端 notebook
+- 集成示例覆盖云厂商、LLM/Agent 框架、数据平台、评测运维工具
+- Query Agent 提供 Ask/Search/Suggest Queries 三种模式
+- 部分 recipe 通过 .docs/index.toml 发布为 Weaviate 文档页面
 
 ## 适用场景
 
-- 学习如何把 Weaviate 与 LangChain 等框架搭配使用
-- 查阅向量搜索、混合搜索与重排序的实操示例
-- 参考多租户、备份与 RBAC 等功能的配置方法
+- 学习如何在项目中使用 Weaviate 的向量与混合搜索功能
+- 查看 Weaviate 与 LangChain、LlamaIndex 等框架的集成方式
+- 参考示例搭建检索增强生成（RAG）流程
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Weaviate 官方 recipes 仓库，以 Jupyter Notebook 形式提供端到端示�
 
 > L5: This repository covers end-to-end examples of the various features and integrations with Weaviate.
 > L10: |Integrations|Notebooks showing you how to use Weaviate plus another technology|
+> L11: |Weaviate Features|Notebooks covering vector, hybrid and generative search, reranking, multi-tenancy, and more|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1b128774946c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `20cd055570f1` · [字段定义](../../DATASET.md)*

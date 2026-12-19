@@ -1,6 +1,6 @@
 # Moxxkidd/foam
 
-⭐ 136 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Moxxkidd/foam) · 个人维护 · 中文 README
+⭐ 137 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Moxxkidd/foam) · 个人维护 · 中文 README
 
 **给授权渗透测试者的 Kali LLM 自动化 harness**
 

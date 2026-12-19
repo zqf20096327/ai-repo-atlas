@@ -1,6 +1,6 @@
 # lightseekorg/tokenspeed
 
-⭐ 3,074 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lightseekorg/tokenspeed) · [官网](https://lightseek.org/tokenspeed/) · 组织维护
+⭐ 3,075 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lightseekorg/tokenspeed) · [官网](https://lightseek.org/tokenspeed/) · 组织维护
 
 **面向 agentic 负载的开源 LLM 推理引擎**
 

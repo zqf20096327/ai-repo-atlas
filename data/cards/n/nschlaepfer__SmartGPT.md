@@ -1,6 +1,6 @@
 # nschlaepfer/SmartGPT
 
-⭐ 68 · TypeScript · 推送 2026-01-22 · [GitHub](https://github.com/nschlaepfer/SmartGPT) · 个人维护
+⭐ 67 · TypeScript · 推送 2026-01-22 · [GitHub](https://github.com/nschlaepfer/SmartGPT) · 个人维护
 
 **TypeScript 双模型 AI agent 框架，可作库或 REST 服务器运行**
 

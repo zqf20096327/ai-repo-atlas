@@ -1,6 +1,6 @@
 # saudademjj/factorio-ai-commander-space-age
 
-⭐ 3 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saudademjj/factorio-ai-commander-space-age) · [官网](https://github.com/saudademjj/factorio-ai-commander-space-age/wiki) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/saudademjj/factorio-ai-commander-space-age) · [官网](https://github.com/saudademjj/factorio-ai-commander-space-age/wiki) · 个人维护 · 中文 README
 
 **为 Factorio 2.1/Space Age 玩家提供 AI 工程师队友，自动规划并建造工厂**
 

@@ -1,6 +1,6 @@
 # zkeq/vibe-cook
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/zkeq/vibe-cook) · [官网](https://cook.corerevive.cn) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/zkeq/vibe-cook) · [官网](https://cook.corerevive.cn) · 个人维护 · 中文 README
 
 **面向下厨用户，把 HowToCook 菜谱做成一步步引导的烹饪 App**
 

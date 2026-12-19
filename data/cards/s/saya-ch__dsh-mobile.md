@@ -1,6 +1,6 @@
 # saya-ch/dsh-mobile
 
-⭐ 1,123 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
+⭐ 1,125 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的手机远程访问插件与 Android App**
 

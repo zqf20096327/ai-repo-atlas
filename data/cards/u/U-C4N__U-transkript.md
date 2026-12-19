@@ -1,6 +1,6 @@
 # U-C4N/U-transkript
 
-⭐ 14 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/U-C4N/U-transkript) · [官网](https://www.uc4n.com) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/U-C4N/U-transkript) · [官网](https://www.uc4n.com) · 个人维护
 
 **YouTube 字幕提取、AI 翻译与视频下载的 Python 库**
 

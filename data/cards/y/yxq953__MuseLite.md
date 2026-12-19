@@ -1,6 +1,6 @@
 # yxq953/MuseLite
 
-⭐ 87 · Python · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/yxq953/MuseLite) · 个人维护 · 中文 README
+⭐ 84 · Python · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/yxq953/MuseLite) · 个人维护 · 中文 README
 
 **Android 原生 AI 工作台：聊天、Agent 工具、沙箱与手机控制**
 

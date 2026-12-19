@@ -1,6 +1,6 @@
 # CanArslanDev/ableton-live-mcp
 
-⭐ 18 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/CanArslanDev/ableton-live-mcp) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/CanArslanDev/ableton-live-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 全面控制 Ableton Live 的服务器**
 

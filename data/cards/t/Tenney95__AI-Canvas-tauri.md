@@ -1,10 +1,10 @@
 # Tenney95/AI-Canvas-tauri
 
-⭐ 495 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Tenney95/AI-Canvas-tauri) · [官网](https://tenney95.github.io/AI-Canvas-tauri/) · 个人维护 · 中文 README
+⭐ 496 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Tenney95/AI-Canvas-tauri) · [官网](https://tenney95.github.io/AI-Canvas-tauri/) · 个人维护 · 中文 README
 
-**面向AI短剧创作者的本地优先无限画布与资产管理工作台**
+**面向短剧创作者的本地优先 AI 无限画布桌面应用**
 
-基于 Tauri 2 + React 19 + React Flow 12 的桌面应用，将文本、图像、视频、音频、分镜、全景等组织为可连接的画布节点；集成 ComfyUI 多服务器、RunningHub 云工作流、对话 Agent 与 MCP 外部控制，完成图像/视频生成、剧本写作、分镜摄影、帧动画编辑与内置视频剪辑；角色库与素材支持跨剧集共用，项目与媒体保存在本地。Web 在线版仅能体验界面，插件、本地模型、3D 导演台等需桌面环境。
+基于 Tauri 2 + React 19 + React Flow 12 的本地优先多模态画布桌面应用，将文本、图像、视频、音频、动画、Markdown、分镜、全景等组织为可连接节点。支持执行 ComfyUI 工作流、接入云端模型 API、剧本写作与分镜生成、角色/场景/道具资产管理、内置多轨视频剪辑，并通过对话 Agent 查询修改画布、生成媒体。项目提供在线体验版与桌面安装包；在线版不具备插件、本地文件、本地模型等桌面能力。当前采用 Source-Available 许可，声明 Stars 达 10k 后转 MIT。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多模态节点画布：文本、图像、视频、分镜、全景等可连接编排
-- 集成 ComfyUI 多服务器与 RunningHub 云工作流执行生成链路
-- 对话 Agent 可查询/修改画布，MCP 供外部 AI 工具控制画布与剪辑
-- 剧集分集画布与整剧共享的角色库、素材管理
+- 多模态节点画布组织文本/图像/视频/分镜/全景/3D 导演台
+- ComfyUI 多服务器、RunningHub 云工作流与本地 ONNX 模型接入
+- 剧本→分镜→视频生成→内置多轨剪辑的短剧流程
+- MCP 外部控制与受限 JS/可信 Python 用户插件系统
 
 ## 适用场景
 
-- 从剧本到分镜到视频完成一部 AI 短剧的制作
-- 用无限画布统一管理图像生成工作流与角色素材库
-- 通过 ComfyUI 工作流批量生成并管理视频任务
+- 编写短剧剧本并生成分镜和视频
+- 在无限画布上编排图像/视频生成工作流
+- 统一管理短剧的角色、场景、道具素材库
+- 用内置多轨编辑器剪辑生成的短剧
 
 ## 场景标签
 
-`工作流自动化` `图像生成` `视频生成` · 领域:效率与自动化
+`图像生成` `视频生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: > 面向 **AI短剧创作、AI资产管理、图像/视频生成与分镜制作** 的本地优先 AI 多模态画布与可视化工作流桌面应用，集成 **ComfyUI、对话 AI Agent 与 MCP**，基于 **Tauri 2 + React
 > L17: AI Canvas Tauri 将文本、图像、视频、音频、逐帧动画、Markdown、分镜、360° 全景和手绘笔记组织成可连接的画布节点。你可以在同一个项目中编排生成链路、统一管理角色库、人物/场景/道具与本地素材、执行 Com
-> L101: |AI 与工作流|连接云端与自定义模型、CCC、LibAPI 的文本/图片/视频/音频模型、ComfyUI 多服务器、RunningHub、通用工作流 API、Dreamina 和本地 ONNX 模型。|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bd33fe5a2528` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `50f31456b055` · [字段定义](../../DATASET.md)*

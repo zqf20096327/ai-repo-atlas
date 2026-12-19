@@ -1,6 +1,6 @@
 # sethyuan/orca-imboss
 
-⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/sethyuan/orca-imboss) · [官网](https://orca-studio.com/imboss/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/sethyuan/orca-imboss) · [官网](https://orca-studio.com/imboss/) · 个人维护 · 中文 README
 
 **聊天窗口里用 AI 员工组建一人公司的桌面应用**
 

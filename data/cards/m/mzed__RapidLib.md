@@ -1,6 +1,6 @@
 # mzed/RapidLib
 
-⭐ 25 · C++ · BSD-3-Clause · 推送 2026-10-29 · [GitHub](https://github.com/mzed/RapidLib) · [官网](https://mzed.github.io/RapidLib/) · 个人维护
+⭐ 26 · C++ · BSD-3-Clause · 推送 2026-10-29 · [GitHub](https://github.com/mzed/RapidLib) · [官网](https://mzed.github.io/RapidLib/) · 个人维护
 
 **轻量级交互式机器学习库：分类/回归/序列分类**
 

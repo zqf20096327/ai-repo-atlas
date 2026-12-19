@@ -1,6 +1,6 @@
 # jtlicardo/bpmn-assistant
 
-⭐ 183 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jtlicardo/bpmn-assistant) · [官网](https://bpmn-frontend.onrender.com) · 个人维护
+⭐ 184 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jtlicardo/bpmn-assistant) · [官网](https://bpmn-frontend.onrender.com) · 个人维护
 
 **用自然语言对话生成与编辑 BPMN 流程图的开源助手**
 

@@ -1,6 +1,6 @@
 # tomaspavlin/rohlik-mcp
 
-⭐ 121 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/tomaspavlin/rohlik-mcp) · 个人维护
+⭐ 121 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tomaspavlin/rohlik-mcp) · 个人维护
 
 **让 LLM 在 Rohlik 集团平台购买生鲜杂货的 MCP 服务器**
 

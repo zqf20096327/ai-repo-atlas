@@ -1,6 +1,6 @@
 # MADEVAL/HumanAI
 
-⭐ 57 · PowerShell · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MADEVAL/HumanAI) · [官网](https://www.skills.sh/madeval/humanai) · 个人维护
+⭐ 57 · PowerShell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MADEVAL/HumanAI) · [官网](https://www.skills.sh/madeval/humanai) · 个人维护
 
 **面向 LLM 用户的提示词技能：将 AI 生成文本改写为人类风格，支持 9 种语言**
 

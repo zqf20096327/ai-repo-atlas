@@ -1,6 +1,6 @@
 # JuankCadavid/akili-specs
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/JuankCadavid/akili-specs) · [官网](https://akili.com.co/) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/JuankCadavid/akili-specs) · [官网](https://akili.com.co/) · 个人维护
 
 **为 AI 编码助手添加规格驱动开发流程的命令与技能包**
 

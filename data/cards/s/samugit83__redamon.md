@@ -1,10 +1,10 @@
 # samugit83/redamon
 
-⭐ 3,841 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/samugit83/redamon) · [官网](https://www.redamon.org) · 个人维护
+⭐ 3,850 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/samugit83/redamon) · [官网](https://www.redamon.org) · 组织维护
 
-**自托管 AI 渗透测试平台：映射攻击面并自动利用、开修复 PR**
+**自托管 AI 渗透测试平台：图化攻击面、代理利用、PR 修复**
 
-自托管的多用户/多租户渗透测试平台，带角色访问控制、交战规则执行与追加式审计日志。工作流为：并行侦察工具将子域、端口、端点等攻击面汇入 Neo4j 知识图谱，AI agent 在人工审批门控下从 Kali 沙箱验证 CVE 可利用性，随后 CypherFix 分诊关联发现，CodeFix agent 用 11 个代码工具实施修复并开 GitHub PR。通过 Docker 部署 8 个以上容器，支持本地模型与 400+ 模型接入，声明适用于授权测试场景。
+RedAmon 是面向授权安全测试的自托管平台，支持多用户/多租户、基于角色的访问控制、RoE 强制与只追加审计日志。工作流为：并行侦察工具将攻击面（子域、端口、端点、参数）合并进 Neo4j 知识图谱，AI 代理在 Kali 沙箱内验证 CVE 可利用性并测试横向移动路径，人在审批门控制下执行；随后 CypherFix 代理对发现去重排序，CodeFix 代理克隆仓库并开出 GitHub 修复 PR。支持本地模型部署，通过 Docker Compose 一键部署，含内存门控检查与 OpenVAS 可选全栈。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 攻击面以 Neo4j 知识图谱形式呈现，支持自然语言查询
-- agent 在人工审批门控下于 Kali 沙箱执行利用
-- CypherFix/CodeFix 关联发现、实施修复并开 GitHub PR
-- 声明在 XBOW web 安全基准上以全黑盒方式完成 101/104
+- 并行侦察管道将攻击面实时合并为 Neo4j 知识图谱，可自然语言查询
+- AI 代理在 Kali 沙箱内执行利用，全程经人工审批门
+- CypherFix/CodeFix 代理对发现分级并开出 GitHub 修复 PR
+- 多用户多租户、RBAC、RoE 强制与只追加审计日志；支持本地模型
 
 ## 适用场景
 
-- 对自有基础设施运行全范围授权渗透评估
-- 把扫描发现转化为可审查的修复 PR
-- 在数据不可外传环境下用本地模型执行安全测试
+- 对自己拥有或书面授权的基础设施运行黑盒/白盒渗透评估
+- 将侦察发现整理为可查询的攻击面知识图谱
+- 自动生成漏洞修复 PR 供团队评审合并
+- 数据不出内网时用本地模型运行安全评估
 
 ## 场景标签
 
-`网络安全` `知识图谱` `工作流自动化` · 领域:效率与自动化
+`知识图谱` `网络安全` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7:  RedAmon is a next-generation, enterprise-grade platform for AI-driven penetration testing, at the forefront of agen
 > L64: RedAmon doesn't stop at finding vulnerabilities, it fixes them. The pipeline starts with a 6-phase reconnaissance e
+> L38: > 🏆 **Flagship result:** RedAmon solves **101 / 104 (97.1%)** of the XBOW web-security benchmark **fully black-box*
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `b333d6e3217e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ebce0de64342` · [字段定义](../../DATASET.md)*

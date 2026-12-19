@@ -1,6 +1,6 @@
 # 2aronS/Duel-Agents
 
-⭐ 681 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/2aronS/Duel-Agents) · [官网](https://duelagents.com) · 个人维护
+⭐ 680 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/2aronS/Duel-Agents) · [官网](https://duelagents.com) · 个人维护
 
 **多模型路由代理的官方集成包：CLI/SDK/IDE 插件接入 Duel API**
 

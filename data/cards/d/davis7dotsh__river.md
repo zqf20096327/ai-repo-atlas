@@ -1,6 +1,6 @@
 # davis7dotsh/river
 
-⭐ 229 · TypeScript · MIT · 推送 2026-03-27 · [GitHub](https://github.com/davis7dotsh/river) · [官网](https://useriver.dev) · 个人维护
+⭐ 228 · TypeScript · MIT · 推送 2026-03-27 · [GitHub](https://github.com/davis7dotsh/river) · [官网](https://useriver.dev) · 个人维护
 
 **为全栈 TypeScript 应用提供类型安全、可恢复的 AI agent 流式传输库**
 

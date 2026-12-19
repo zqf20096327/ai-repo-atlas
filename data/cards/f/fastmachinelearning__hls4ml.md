@@ -1,6 +1,6 @@
 # fastmachinelearning/hls4ml
 
-⭐ 2,251 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/fastmachinelearning/hls4ml) · [官网](https://fastmachinelearning.org/hls4ml) · 组织维护
+⭐ 2,253 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/fastmachinelearning/hls4ml) · [官网](https://fastmachinelearning.org/hls4ml) · 组织维护
 
 **把机器学习模型转为 FPGA 固件的 HLS 转换库**
 

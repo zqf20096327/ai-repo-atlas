@@ -1,6 +1,6 @@
 # Blazity/enterprise-commerce
 
-⭐ 709 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Blazity/enterprise-commerce) · [官网](https://next-enterprise-commerce.vercel.app) · 组织维护
+⭐ 709 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Blazity/enterprise-commerce) · [官网](https://next-enterprise-commerce.vercel.app) · 组织维护
 
 **面向企业的 Next.js 电商店面模板：Shopify 后端 + Algolia 中间层**
 

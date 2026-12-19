@@ -1,6 +1,6 @@
 # micz/ThunderAI
 
-⭐ 382 · JavaScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/micz/ThunderAI) · [官网](https://micz.it/thunderbird-addon-thunderai/) · 个人维护 · 中文 README
+⭐ 382 · JavaScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/micz/ThunderAI) · [官网](https://micz.it/thunderbird-addon-thunderai/) · 个人维护 · 中文 README
 
 **Thunderbird 邮件客户端的 AI 增强扩展**
 

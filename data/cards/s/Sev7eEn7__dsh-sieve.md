@@ -1,6 +1,6 @@
 # Sev7eEn7/dsh-sieve
 
-⭐ 107 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Sev7eEn7/dsh-sieve) · [官网](https://www.npmjs.com/package/dsh-sieve) · 个人维护
+⭐ 102 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Sev7eEn7/dsh-sieve) · [官网](https://www.npmjs.com/package/dsh-sieve) · 个人维护
 
 **DSH 编码 agent 的上下文与 token 优化插件**
 

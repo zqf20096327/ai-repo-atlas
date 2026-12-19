@@ -1,6 +1,6 @@
 # ningg/happy-llm-colab
 
-⭐ 76 · Python · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/ningg/happy-llm-colab) · [官网](http://ningg.top/happy-llm-colab/) · 个人维护 · 中文 README
+⭐ 77 · Python · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/ningg/happy-llm-colab) · [官网](http://ningg.top/happy-llm-colab/) · 个人维护 · 中文 README
 
 **happy-llm 教程的 Colab 笔记本版本，免费 GPU 在线实践**
 

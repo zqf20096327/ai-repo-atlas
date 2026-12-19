@@ -1,6 +1,6 @@
 # Linus-Ma/CryptoPerpML
 
-⭐ 283 · Python · 推送 2026-12-14 · [GitHub](https://github.com/Linus-Ma/CryptoPerpML) · 个人维护
+⭐ 355 · Python · 推送 2026-12-14 · [GitHub](https://github.com/Linus-Ma/CryptoPerpML) · 个人维护
 
 **加密货币永续合约的深度学习 CTA 量化研究与交易系统**
 

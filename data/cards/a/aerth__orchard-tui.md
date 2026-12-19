@@ -1,6 +1,6 @@
 # aerth/orchard-tui
 
-⭐ 5 · Go · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/aerth/orchard-tui) · [官网](https://github.com/aerth/orchard-tui) · 个人维护
+⭐ 5 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/aerth/orchard-tui) · [官网](https://github.com/aerth/orchard-tui) · 个人维护
 
 **终端里的 AI Agent 聊天界面，接本地/远程 LLM 执行工具**
 

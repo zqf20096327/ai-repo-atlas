@@ -1,6 +1,6 @@
 # alisaitteke/photoshop-mcp
 
-⭐ 1,144 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alisaitteke/photoshop-mcp) · [官网](https://photoshop-mcp.com) · 个人维护
+⭐ 1,165 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alisaitteke/photoshop-mcp) · [官网](https://photoshop-mcp.com) · 个人维护
 
 **用自然语言经 AI 助手控制 Photoshop 的 MCP 服务器**
 

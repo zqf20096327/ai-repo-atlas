@@ -1,6 +1,6 @@
 # everyinfra/jev-radar
 
-⭐ 41 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/everyinfra/jev-radar) · [官网](https://radar.everyinfra.com) · 组织维护 · 中文 README
+⭐ 41 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/everyinfra/jev-radar) · [官网](https://radar.everyinfra.com) · 组织维护 · 中文 README
 
 **Jev 模型生态的置信度分级追踪注册表（4,535 条，双语）**
 

@@ -1,6 +1,6 @@
 # bardisty/comfyui-photo-finish
 
-⭐ 9 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/bardisty/comfyui-photo-finish) · [官网](https://registry.comfy.org/nodes/photo-finish) · 个人维护
+⭐ 9 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/bardisty/comfyui-photo-finish) · [官网](https://registry.comfy.org/nodes/photo-finish) · 个人维护
 
 **老照片修复与摄影级润饰的 ComfyUI 自定义节点包**
 

@@ -1,6 +1,6 @@
 # feathery-org/feathery-react
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/feathery-org/feathery-react) · [官网](https://feathery.io) · 组织维护
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/feathery-org/feathery-react) · [官网](https://feathery.io) · 组织维护
 
 **在 React 应用中嵌入与扩展 Feathery 表单的客户端库**
 

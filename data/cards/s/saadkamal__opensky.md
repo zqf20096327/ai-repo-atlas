@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 5,569 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 6,105 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**语音/文本操控桌面的开源 AI 桌面 Agent（macOS/Win/Linux）**
+**开源桌面 AI agent：语音/文字控制 macOS、Windows、Linux 桌面**
 
-Electron 桌面应用，用户通过语音或文本指示其打开应用、指向按钮、点击、滚动和输入，覆盖 macOS、Windows 与 Linux。接入方式四种：ChatGPT 账号登录、本地模型（约 1.9GB 下载）、OpenAI/Google/OpenRouter/DeepSeek 等 API key、或自建 OpenAI 兼容服务器（Ollama、LM Studio、vLLM 等）。内置本地命令识别、敏感操作前确认、按编号选控、可保存的重复工作流，MIT 许可提供三平台安装包并支持自动更新。
+免费的 Electron 桌面 agent，用户通过语音或文字指示它打开应用、定位按钮、点击、滚动和跨窗口输入。接入方式包括 ChatGPT 账号登录、粘贴 OpenAI/Google/OpenRouter/DeepSeek 等 API key、连接 Ollama/vLLM 等 OpenAI 兼容自建服务器，或在本地运行模型（一次 1.9 GB 下载）。Mac 和 Windows 默认在本机完成语音转文字；发送、购买、删除等操作前需用户确认；支持 74 种语言文档与多语言界面。以各平台安装包（.dmg/.exe/AppImage）发布，MIT 许可，支持从源码构建。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Electron 桌面应用，用户通过语音或文本指示其打开应用、指�
 
 ## 能力要点
 
-- 语音或文本控制桌面：打开应用、指向按钮、点击、滚动、输入
-- 四种模型接入：ChatGPT 登录 / 本地模型 / API key / 自建 OpenAI 兼容服务器
-- 付款与删除等敏感操作前强制确认，可配置逐次批准
-- 支持 Hyprland/GNOME Wayland/niri/Sway 等 Linux 桌面环境
+- 语音或文字控制桌面：打开应用、指向按钮、点击、滚动、输入
+- 四类模型接入：ChatGPT 账号、API key、OpenAI 兼容自建服务器（Ollama/vLLM 等）、本地模型
+- Mac/Windows 语音在本机转文字；操作前确认机制与逐次审批选项
+- 本地控件匹配可跳过截图发送；提供 show numbers 编号选择控件
 
 ## 适用场景
 
-- 用语音指挥电脑完成购物、比价等浏览器操作
-- 在离线环境下用本地模型控制桌面保护隐私
-- 把每日重复的本地操作序列保存为工作流一键执行
+- 语音或文字指挥 agent 帮我操作桌面应用和窗口
+- 用本地模型离线控制电脑，数据不出本机
+- 复用已有 ChatGPT 套餐或 API key 驱动桌面自动化
+- 多语言环境下用自己的语言发出桌面指令
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bb1cd3a6edc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e154e503573f` · [字段定义](../../DATASET.md)*

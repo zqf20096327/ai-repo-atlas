@@ -1,6 +1,6 @@
 # zozo-ai-inc/zodiac
 
-⭐ 137 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/zozo-ai-inc/zodiac) · [官网](https://chat.zozo.sh) · 组织维护
+⭐ 137 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/zozo-ai-inc/zodiac) · [官网](https://chat.zozo.sh) · 组织维护
 
 **面向创作者的 AI 角色扮演聊天前端**
 

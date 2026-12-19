@@ -1,16 +1,16 @@
 # CVHub520/X-AnyLabeling
 
-⭐ 11,181 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/CVHub520/X-AnyLabeling) · [官网](https://xanylabeling.com) · 个人维护 · 中文 README
+⭐ 11,182 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/CVHub520/X-AnyLabeling) · [官网](https://xanylabeling.com) · 个人维护 · 中文 README
 
-**跨桌面端 AI 辅助标注工具：标注文本/图像/视频/点云**
+**给视觉/多模态数据标注者的 AI 辅助跨平台标注工具**
 
-X-AnyLabeling 是一个跨平台桌面应用，用于文本、图像、视频、点云及多模态数据的 AI 辅助标注。内置多种标注形状工具，集成模型库对图像分类、检测、分割、姿态估计、OCR、文档解析等任务做自动标注与批量预测；支持 COCO、VOC、YOLO 等多格式导入导出，可接 ONNX Runtime、TensorRT、vLLM 等引擎做本地或远程推理，另提供 X-AnyLabeling-Server 远程推理后端，允许自定义模型集成与二次开发。
+X-AnyLabeling 是一款跨平台桌面应用，用于标注文本、图像、视频、点云和多模态数据。内置多类标注工具，集成 YOLO 系列、SAM 系列、Grounding DINO、OCR/文档解析等模型，提供 AI 辅助标注、自动标注与批量数据集预测；支持通过 ONNX Runtime、TensorRT、vLLM 等进行本地或远程推理，可导入导出 COCO、YOLO、VOC 等多种格式；另有 X-AnyLabeling-Server 作为远程推理后端。界面支持英/中/日/韩四种语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ X-AnyLabeling 是一个跨平台桌面应用，用于文本、图像、视频、
 
 ## 能力要点
 
-- 覆盖文本、图像、视频、点云与多模态数据的统一标注
-- 集成模型库（YOLO 系列、SAM 系列、Grounding DINO、PP-OCR 等）支持自动标注与批量预测
-- 支持 COCO/VOC/YOLO/DOTA/MOT 等多格式导入导出
-- 支持 ONNX Runtime、TensorRT、vLLM、SGLang 等本地与远程推理引擎
+- 覆盖 2D 分类、检测、分割、姿态、跟踪、OCR、文档解析与 3D 点云等标注任务
+- 模型库集成 SAM 1/2/3、Grounding DINO、YOLO 全系、PP-OCR、VLM 等多类模型
+- 支持本地与远程推理（ONNX Runtime/TensorRT/vLLM/SGLang）
+- 支持 COCO/YOLO/VOC/DOTA 等多格式导入导出与自定义模型接入
 
 ## 适用场景
 
-- 为检测/分割模型训练制作带标注的数据集
-- 用内置模型对数据集做批量预标注后人工修正
-- 对 3D 点云做检测与分割标注
-- 文档解析与 OCR 标注流水线
+- 用 AI 辅助快速标注图像检测与分割数据集
+- 对已有数据集做批量模型预标注
+- 进行 3D 点云检测与分割标注
+- 解析文档并标注 OCR 与关键信息
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ X-AnyLabeling 是一个跨平台桌面应用，用于文本、图像、视频、
 
 ## 证据(README 行号)
 
-> L35: **X-AnyLabeling** is a lightweight, efficient, and unified cross-platform desktop application for AI-assisted annot
-> L42: * Integrates a wide range of state-of-the-art deep learning models for AI-assisted annotation, automated labeling, 
+> L36: **X-AnyLabeling** is a lightweight, efficient, and unified cross-platform desktop application for AI-assisted annot
+> L43: * Integrates a wide range of state-of-the-art deep learning models for AI-assisted annotation, automated labeling, 
+> L44: * Supports both local and remote inference through engines and serving frameworks such as `ONNX Runtime`, `TensorRT
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `b0087d87b077` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6bd0d36a7199` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # arrase/ollama-agent
 
-⭐ 32 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/arrase/ollama-agent) · [官网](https://arrase.github.io/ollama-agent/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/arrase/ollama-agent) · [官网](https://arrase.github.io/ollama-agent/) · 个人维护
 
 **本地运行的通用 AI 代理命令行客户端，通过 Ollama 与本地模型交互**
 

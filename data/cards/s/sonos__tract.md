@@ -1,6 +1,6 @@
 # sonos/tract
 
-⭐ 3,160 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/sonos/tract) · 组织维护
+⭐ 3,162 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/sonos/tract) · 组织维护
 
 **Rust 神经网络推理引擎：加载 ONNX/NNEF 模型并运行于多平台**
 

@@ -1,6 +1,6 @@
 # dddimcha/embodiOS
 
-⭐ 15 · C · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/dddimcha/embodiOS) · 个人维护
+⭐ 15 · C · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dddimcha/embodiOS) · 个人维护
 
 **裸机内核内嵌量化 LLM：模型即操作系统的 x86_64/aarch64 单文件**
 

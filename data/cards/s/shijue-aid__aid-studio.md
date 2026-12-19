@@ -1,6 +1,6 @@
 # shijue-aid/aid-studio
 
-⭐ 2,090 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shijue-aid/aid-studio) · [官网](https://www.aidstudio.com.cn/) · 组织维护 · 中文 README
+⭐ 2,098 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shijue-aid/aid-studio) · [官网](https://www.aidstudio.com.cn/) · 组织维护 · 中文 README
 
 **给创作者的开源自托管 AI 漫剧/短剧/漫画制作工作台**
 

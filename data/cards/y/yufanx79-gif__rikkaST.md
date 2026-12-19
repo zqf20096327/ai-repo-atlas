@@ -1,6 +1,6 @@
 # yufanx79-gif/rikkaST
 
-⭐ 31 · Kotlin · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/yufanx79-gif/rikkaST) · 个人维护 · 中文 README
+⭐ 30 · Kotlin · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/yufanx79-gif/rikkaST) · 个人维护 · 中文 README
 
 **安卓原生 AI 聊天客户端，兼容 SillyTavern 角色扮演生态**
 

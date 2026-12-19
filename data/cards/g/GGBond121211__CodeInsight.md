@@ -1,6 +1,6 @@
 # GGBond121211/CodeInsight
 
-⭐ 89 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GGBond121211/CodeInsight) · 个人维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GGBond121211/CodeInsight) · 个人维护 · 中文 README
 
 **面向本地代码仓库的中英文问答与代码理解工具**
 

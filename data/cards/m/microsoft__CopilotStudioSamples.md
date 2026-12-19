@@ -1,6 +1,6 @@
 # microsoft/CopilotStudioSamples
 
-⭐ 813 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/CopilotStudioSamples) · 组织维护
+⭐ 814 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/CopilotStudioSamples) · 组织维护
 
 **Microsoft Copilot Studio 官方示例与构件仓库**
 

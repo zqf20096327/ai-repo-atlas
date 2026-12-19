@@ -1,6 +1,6 @@
 # hypen-lang/hypen
 
-⭐ 62 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hypen-lang/hypen) · [官网](https://hypen.space) · 组织维护
+⭐ 62 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hypen-lang/hypen) · [官网](https://hypen.space) · 组织维护
 
 **声明式 UI 语言与引擎：一次编写，流式渲染到多端**
 

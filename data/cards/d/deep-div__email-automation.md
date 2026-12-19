@@ -1,6 +1,6 @@
 # deep-div/email-automation
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/deep-div/email-automation) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/deep-div/email-automation) · 个人维护
 
 **提取招聘信息并生成个性化求职邮件的自动化工具**
 

@@ -1,6 +1,6 @@
 # batiai/batipanel
 
-⭐ 32 · Shell · MIT · 推送 2026-03-18 · [GitHub](https://github.com/batiai/batipanel) · [官网](https://batipanel.com) · 组织维护
+⭐ 31 · Shell · MIT · 推送 2026-03-18 · [GitHub](https://github.com/batiai/batipanel) · [官网](https://batipanel.com) · 组织维护
 
 **面向 AI 编程的 tmux 终端工作区管理器，一条命令搭建环境**
 

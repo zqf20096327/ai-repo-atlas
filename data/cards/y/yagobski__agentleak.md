@@ -1,6 +1,6 @@
 # yagobski/agentleak
 
-⭐ 416 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
+⭐ 417 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
 
 **给 LLM agent 做隐私泄漏测试的 Python SDK/CLI/MCP 工具**
 

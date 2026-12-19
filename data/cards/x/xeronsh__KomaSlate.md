@@ -1,6 +1,6 @@
 # xeronsh/KomaSlate
 
-⭐ 415 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/xeronsh/KomaSlate) · [官网](https://xeronsh.github.io/KomaSlate/) · 个人维护 · 中文 README
+⭐ 416 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/xeronsh/KomaSlate) · [官网](https://xeronsh.github.io/KomaSlate/) · 个人维护 · 中文 README
 
 **本地优先的 AI 分镜与短片制作工作室，直出剪映/FCPXML 工程**
 

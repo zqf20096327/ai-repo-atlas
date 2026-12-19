@@ -1,6 +1,6 @@
 # makersradar/stormrider-mcp
 
-⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/makersradar/stormrider-mcp) · [官网](https://makersradar.github.io/stormrider-mcp/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/makersradar/stormrider-mcp) · [官网](https://makersradar.github.io/stormrider-mcp/) · 个人维护
 
 **给 MCP agent 提供 Windows 桌面实时视觉与操作的本地服务器**
 

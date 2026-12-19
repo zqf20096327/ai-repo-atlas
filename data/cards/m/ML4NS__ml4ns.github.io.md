@@ -1,6 +1,6 @@
 # ML4NS/ml4ns.github.io
 
-⭐ 12 · Jupyter Notebook · 推送 2026-01-19 · [GitHub](https://github.com/ML4NS/ml4ns.github.io) · [官网](https://ml4ns.github.io/) · 组织维护
+⭐ 12 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/ML4NS/ml4ns.github.io) · [官网](https://ml4ns.github.io/) · 组织维护
 
 **帝国理工神经科学机器学习课程站点入口页**
 

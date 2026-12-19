@@ -1,6 +1,6 @@
 # TTDiang2/TT_AutoManga
 
-⭐ 97 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TTDiang2/TT_AutoManga) · 个人维护 · 中文 README
+⭐ 98 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TTDiang2/TT_AutoManga) · 个人维护 · 中文 README
 
 **从创意到漫画成页的自动化流水线：分镜→生图→排版→竖排CJK→PDF/ZIP**
 

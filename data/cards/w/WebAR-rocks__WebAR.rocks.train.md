@@ -1,6 +1,6 @@
 # WebAR-rocks/WebAR.rocks.train
 
-⭐ 104 · JavaScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/WebAR-rocks/WebAR.rocks.train) · [官网](https://webar.rocks) · 组织维护
+⭐ 105 · JavaScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/WebAR-rocks/WebAR.rocks.train) · [官网](https://webar.rocks) · 组织维护
 
 **浏览器内神经网络训练环境：训练自有物体检测与 6DoF 位姿模型**
 

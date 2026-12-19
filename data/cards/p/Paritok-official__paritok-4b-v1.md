@@ -1,6 +1,6 @@
 # Paritok-official/paritok-4b-v1
 
-⭐ 1,418 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Paritok-official/paritok-4b-v1) · [官网](https://www.paritok.com/) · 组织维护 · 中文 README
+⭐ 1,419 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Paritok-official/paritok-4b-v1) · [官网](https://www.paritok.com/) · 组织维护 · 中文 README
 
 **面向 coding agent 的压缩网关：代理转发并削减输入 token**
 

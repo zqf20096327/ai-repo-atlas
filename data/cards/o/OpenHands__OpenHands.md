@@ -1,10 +1,10 @@
 # OpenHands/OpenHands
 
-⭐ 95,833 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 95,884 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
-**面向开发者的自托管编码 Agent 控制中心**
+**自托管的编码 agent 控制中心：统一运行多种 agent 与自动化**
 
-Agent Canvas 是一个自托管的前端控制中心，用于启动和管理编码 agent 及自动化任务：默认内置开源 OpenHands agent，也可接入 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等任何符合 ACP 协议的第三方 agent。后端可在本地、Docker、VM、云服务器之间切换，agent 可在调度或 webhook 事件触发下运行，并与 Slack、GitHub、Linear、Notion 等第三方服务集成。由 OpenHands Agent Server（REST API）驱动，支持按仓库分工的多仓库架构。
+Agent Canvas 是一个自托管的前端控制中心，用于启动编码 agent 的会话与自动化任务（如生成发布到 Slack 的报告、将 GitHub issue 分解为任务）。底层由 OpenHands Agent Server（REST API）驱动，支持在本地、Docker 容器、虚拟机、云端等多种后端运行 agent，可在前端切换后端；内置自动化服务可按计划或 webhook 触发。默认运行开源 OpenHands agent，也可接入 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等任何 ACP 兼容 agent。LLM 可自选。提供 Docker 镜像与 npm 安装两种方式，另有 OpenHands Cloud 商业托管服务。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ Agent Canvas 是一个自托管的前端控制中心，用于启动和管理编�
 
 ## 能力要点
 
+- 自托管运行时支持本地、Docker、VM、云等多种 agent 后端并可切换
 - 支持 OpenHands、Claude Code、Codex、Gemini CLI、Pi、OpenCode 及任意 ACP 兼容 agent
-- 后端可切换：本地、Docker 容器、VM、远程 Agent Server 或 OpenHands Cloud
-- 自动化工作流按计划或 webhook 触发，集成 Slack/GitHub/Linear 等
-- 提供 npm 包安装与 Docker 沙箱两种启动方式，支持每会话独立容器隔离
+- 自动化工作流按计划或 webhook 触发，集成 Slack、GitHub、Linear 等
+- 多 Docker 沙箱模式下每个会话在独立容器中并发运行
 
 ## 适用场景
 
-- 在自托管环境中统一管理多个编码 agent 会话与后端
-- 把 GitHub issue 自动分解为任务或定时生成报告推送到 Slack
-- 为团队部署共享的代码审查/依赖更新 agent 服务
+- 在自托管环境统一管理团队共享的代码审查与依赖更新 agent
+- 配置定时/webhook 触发的自动化（如 issue 分解、报告推送 Slack）
+- 在笔记本电脑上本地运行编码 agent 并按需切换远端后端
 
 ## 场景标签
 
@@ -44,7 +44,6 @@ Agent Canvas 是一个自托管的前端控制中心，用于启动和管理编�
 ## 证据(README 行号)
 
 > L4:  The self-hosted developer control center for coding agents and automations.
-> L28: Agent Canvas runs the open source OpenHands agent out-of-the-box, but can use third-party agents such as Claude Cod
 > L197: Agent Canvas is powered by the OpenHands Agent Server, a REST API for running multiple agents on a single machine.
 
 ## 星数曲线
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `abf2e7e9e2ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0dee81600f16` · [字段定义](../../DATASET.md)*

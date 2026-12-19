@@ -1,6 +1,6 @@
 # National-Compute/allen
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/National-Compute/allen) · [官网](https://nationalcompute.io) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/National-Compute/allen) · [官网](https://nationalcompute.io) · 组织维护
 
 **Rust agent 运行时与 SDK：策略护栏、精确花费上限、崩溃恢复**
 

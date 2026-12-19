@@ -1,6 +1,6 @@
 # adops-tool/awesome-ai-outreach
 
-⭐ 4 · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/adops-tool/awesome-ai-outreach) · 个人维护
+⭐ 4 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/adops-tool/awesome-ai-outreach) · 个人维护
 
 **面向 B2B 销售的 AI 外联工具策展清单**
 

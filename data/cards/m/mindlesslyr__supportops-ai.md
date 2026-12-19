@@ -1,6 +1,6 @@
 # mindlesslyr/supportops-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mindlesslyr/supportops-ai) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mindlesslyr/supportops-ai) · 个人维护
 
 **本地优先的客服支持自动化 API：文档摄取、RAG 检索与人工审核路由**
 

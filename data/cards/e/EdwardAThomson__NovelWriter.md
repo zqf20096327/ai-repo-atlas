@@ -1,6 +1,6 @@
 # EdwardAThomson/NovelWriter
 
-⭐ 90 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/EdwardAThomson/NovelWriter) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/EdwardAThomson/NovelWriter) · 个人维护
 
 **帮作者用 LLM 生成世界观、大纲与章节的小说写作应用**
 

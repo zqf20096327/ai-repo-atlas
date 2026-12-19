@@ -1,6 +1,6 @@
 # nellaivijay/awesome-agi-aci-asi
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nellaivijay/awesome-agi-aci-asi) · [官网](https://nellaivijay.github.io/awesome-agi-aci-asi/) · 个人维护
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nellaivijay/awesome-agi-aci-asi) · [官网](https://nellaivijay.github.io/awesome-agi-aci-asi/) · 个人维护
 
 **面向研究者与构建者的 AGI/ASI 资源策展清单**
 

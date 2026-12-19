@@ -1,6 +1,6 @@
 # gravion-ux/agent-skills
 
-⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gravion-ux/agent-skills) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gravion-ux/agent-skills) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向 agent 开发者的 1,224 条技能目录与 BM25 路由库**
 

@@ -1,6 +1,6 @@
 # anticipate218/llm-agent-interview-bank
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anticipate218/llm-agent-interview-bank) · [官网](https://anticipate218.github.io/llm-agent-interview-bank/) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anticipate218/llm-agent-interview-bank) · [官网](https://anticipate218.github.io/llm-agent-interview-bank/) · 个人维护 · 中文 README
 
 **面向求职者的大模型与 Agent 面试题库（2845 题）+ 在线刷题站**
 

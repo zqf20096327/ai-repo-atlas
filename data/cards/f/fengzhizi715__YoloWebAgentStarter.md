@@ -1,6 +1,6 @@
 # fengzhizi715/YoloWebAgentStarter
 
-⭐ 174 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fengzhizi715/YoloWebAgentStarter) · 个人维护 · 中文 README
+⭐ 175 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fengzhizi715/YoloWebAgentStarter) · 个人维护 · 中文 README
 
 **本地单用户 YOLO 数据集标注训练评估工作台，带智能助手**
 

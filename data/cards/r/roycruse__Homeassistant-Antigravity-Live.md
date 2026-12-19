@@ -1,6 +1,6 @@
 # roycruse/Homeassistant-Antigravity-Live
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/roycruse/Homeassistant-Antigravity-Live) · [官网](https://github.com/roycruse/Homeassistant-Antigravity-Live) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/roycruse/Homeassistant-Antigravity-Live) · [官网](https://github.com/roycruse/Homeassistant-Antigravity-Live) · 个人维护
 
 **给 Home Assistant 用户的 Gemini 实时语音/视觉对话与服务器工程代理桥**
 

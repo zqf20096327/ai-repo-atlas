@@ -1,6 +1,6 @@
 # PHANTOMTONYT/line
 
-⭐ 25 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PHANTOMTONYT/line) · [官网](https://phantomtonyt.github.io/line/) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PHANTOMTONYT/line) · [官网](https://phantomtonyt.github.io/line/) · 个人维护
 
 **面向 Windows/Android 的语音 agent：一句话打开并操作应用**
 

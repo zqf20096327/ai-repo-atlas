@@ -1,6 +1,6 @@
 # mnemosyne-oss/mnemosyne
 
-⭐ 3,847 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mnemosyne-oss/mnemosyne) · [官网](https://mnemosyne.site) · 组织维护
+⭐ 3,850 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mnemosyne-oss/mnemosyne) · [官网](https://mnemosyne.site) · 组织维护
 
 **给 AI Agent 提供本地 SQLite 记忆层，一个 pip 依赖零云服务**
 

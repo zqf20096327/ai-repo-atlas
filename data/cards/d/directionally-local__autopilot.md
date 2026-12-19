@@ -1,6 +1,6 @@
 # directionally-local/autopilot
 
-⭐ 223 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/directionally-local/autopilot) · [官网](https://directionallylocal.com/autopilot) · 组织维护
+⭐ 223 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/directionally-local/autopilot) · [官网](https://directionallylocal.com/autopilot) · 组织维护
 
 **开源终端编程 Agent 与 SDK，自带密钥接入 25+ 模型服务商**
 

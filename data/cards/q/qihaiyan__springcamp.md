@@ -1,6 +1,6 @@
 # qihaiyan/springcamp
 
-⭐ 29 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qihaiyan/springcamp) · [官网](https://springcamp.cn) · 个人维护 · 中文 README
+⭐ 29 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/qihaiyan/springcamp) · [官网](https://springcamp.cn) · 个人维护 · 中文 README
 
 **面向 Java 开发者的 30+ Spring Boot 可运行示例集**
 

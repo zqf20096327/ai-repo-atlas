@@ -1,6 +1,6 @@
 # OpenHUTB/hutb
 
-⭐ 851 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenHUTB/hutb) · [官网](https://open.hutb.edu.cn) · 组织维护 · 中文 README
+⭐ 853 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenHUTB/hutb) · [官网](https://open.hutb.edu.cn) · 组织维护 · 中文 README
 
 **研究人与载具的物理模拟器，加速算法开发训练验证**
 

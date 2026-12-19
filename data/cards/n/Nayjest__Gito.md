@@ -1,6 +1,6 @@
 # Nayjest/Gito
 
-⭐ 489 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Nayjest/Gito) · [官网](http://gito.bot/) · 个人维护
+⭐ 492 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Nayjest/Gito) · [官网](http://gito.bot/) · 个人维护
 
 **给开发者用的 AI 代码审查工具，自动检测 PR 中的问题**
 

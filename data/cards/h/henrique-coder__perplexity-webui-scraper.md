@@ -1,6 +1,6 @@
 # henrique-coder/perplexity-webui-scraper
 
-⭐ 151 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/henrique-coder/perplexity-webui-scraper) · [官网](https://perplexity-webui-scraper.readthedocs.io) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/henrique-coder/perplexity-webui-scraper) · [官网](https://perplexity-webui-scraper.readthedocs.io) · 个人维护
 
 **面向开发者的 Perplexity WebUI 非官方 Python 客户端、CLI、MCP 与 API 服务**
 

@@ -1,6 +1,6 @@
 # uniplore/llm-notebook-ai4s-uniresearch
 
-⭐ 14 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/uniplore/llm-notebook-ai4s-uniresearch) · [官网](https://uniresearch.ai) · 组织维护 · 中文 README
+⭐ 15 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/uniplore/llm-notebook-ai4s-uniresearch) · [官网](https://uniresearch.ai) · 组织维护 · 中文 README
 
 **面向科研人员的 LLM 一站式科研工作台：文献、知识、写作与实验**
 

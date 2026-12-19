@@ -1,6 +1,6 @@
 # logandax/CoalSeg3D
 
-⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/logandax/CoalSeg3D) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/logandax/CoalSeg3D) · 个人维护
 
 **煤层 CT 三维裂隙分割模型与训练推理工具**
 

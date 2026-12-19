@@ -1,6 +1,6 @@
 # KardelRuveyda/uretken-yapayzeka-chatbot-gelistirme-temelleri
 
-⭐ 61 · 推送 2025-12-23 · [GitHub](https://github.com/KardelRuveyda/uretken-yapayzeka-chatbot-gelistirme-temelleri) · [官网](https://kardelruveyda.github.io/uretken-yapayzeka-chatbot-gelistirme-temelleri) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向大学生的生成式 AI 聊天机器人开发课程讲义仓库**
 

@@ -1,10 +1,10 @@
 # qixing-jk/all-api-hub
 
-⭐ 5,142 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
+⭐ 5,149 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
 
-**浏览器扩展：一站式管理多个 AI 中转站账号与密钥**
+**浏览器扩展：统一管理多个 AI 中转站账号与密钥**
 
-面向使用 New API/Sub2API 等兼容架构中转站的用户，以浏览器扩展（Chrome/Edge/Firefox 商店上架）形式管理多个中转账号：统一余额/用量看板与趋势图表、跨站模型价格对比、多站自动签到、网页快速抓取 Base URL 与 API Key 并测试可用性、一键导出到 CC Switch/Cherry Studio/Claude Code Router 等客户端。另可管理自建 AI 网关（New API、CLIProxyAPI 等）的渠道与模型同步。数据默认本地存储，支持加密 WebDAV 同步。
+面向 New API、Sub2API 等兼容架构中转站用户的浏览器扩展：聚合多账号余额、用量与状态看板，提供跨站模型价格对比、定时自动签到、页面抓取 Base URL 与 API Key 入库、一键连通性与模型可用性测试，并支持将凭据导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端工具。另可对 OmniRoute、CLIProxyAPI、New API 等自托管网关做渠道创建、模型同步与重定向管理。数据默认存于浏览器本地，支持加密 WebDAV 同步。提供 Chrome/Edge/Firefox 商店构建与 GitHub 手动安装包，Safari 需 Xcode 编译。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一看板管理多个中转账号的余额、用量与状态
-- 多站自动签到与跨站模型价格对比
-- 网页抓取凭据并一键导出到 CC Switch、Cherry Studio 等客户端
-- 管理 New API、CLIProxyAPI 等自建网关的渠道与模型同步/重定向
+- 多中转站账号余额/用量/状态统一看板与趋势图表
+- 跨站同模型价格对比与定时自动签到
+- 页面快速抓取 Base URL/API Key 并入库、一键导出到多款客户端
+- 对多款自托管 AI 网关的渠道创建、模型同步与重定向管理
 
 ## 适用场景
 
-- 同时使用多个 AI 中转站时统一查看余额与用量
+- 同时持有多个中转站账号时统一查看余额与用量
 - 定时自动签到领取站点奖励
-- 对同一模型跨站比价并一键测试 Key 可用性
-- 将抓取到的凭据直接导出到常用 AI 客户端
+- 对比同一模型在不同站点的实际价格
+- 把收集的 API Key 集中管理并快速配置到客户端工具
 
 ## 场景标签
 
- · 领域:AI 基础设施/账号与网关管理工具
+ · 领域:AI 基础设施/账号与密钥管理工具
 
 ## 证据(README 行号)
 
 > L5: **One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentia
 > L78: - **Manage Popular AI Gateways in One Place**: Manage OmniRoute, CLIProxyAPI, New API, Sub2API, Magpie, gpt-load, A
+> L187: - **Account-site compatible architectures**: New API, Sub2API, One API, one-hub, Veloera, VoAPI / VoAPI v2, DoneHu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fbe26b027b8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4da55893cc37` · [字段定义](../../DATASET.md)*

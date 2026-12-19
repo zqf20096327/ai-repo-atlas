@@ -1,6 +1,6 @@
 # ydflow/research-trail
 
-⭐ 32 · Python · 推送 2026-10-16 · [GitHub](https://github.com/ydflow/research-trail) · [官网](https://github.com/ydflow/research-trail/releases/tag/v1.0.0) · 组织维护 · 中文 README
+⭐ 30 · Python · 推送 2026-10-16 · [GitHub](https://github.com/ydflow/research-trail) · [官网](https://github.com/ydflow/research-trail/releases/tag/v1.0.0) · 组织维护 · 中文 README
 
 **给个人投资研究者的本地 AI 研究工作台，研究有据、判断留痕**
 

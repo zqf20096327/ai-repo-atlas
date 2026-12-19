@@ -1,6 +1,6 @@
 # gary23w/agent-garrett
 
-⭐ 124 · Zig · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
+⭐ 125 · Zig · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
 **在本地电脑上运行工具的桌面 AI 代理应用**
 

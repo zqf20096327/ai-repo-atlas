@@ -1,6 +1,6 @@
 # willturner-maker/resolve-ai-workflow
 
-⭐ 45 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
 **在 Apple Silicon Mac 上用本地 LLM 驱动 DaVinci Resolve 剪辑的脚本化工作台**
 

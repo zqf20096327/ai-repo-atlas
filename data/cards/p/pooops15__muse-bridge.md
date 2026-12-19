@@ -1,6 +1,6 @@
 # pooops15/muse-bridge
 
-⭐ 45 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pooops15/muse-bridge) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pooops15/muse-bridge) · 个人维护
 
 **把 Muse agent 变成 9Router 内可用模型供 Hermes 调用的桥接器**
 

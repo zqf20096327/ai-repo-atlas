@@ -1,6 +1,6 @@
 # bobazooba/xllm
 
-⭐ 409 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/bobazooba/xllm) · [官网](https://t.me/talequestbot) · 个人维护
+⭐ 410 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/bobazooba/xllm) · [官网](https://t.me/talequestbot) · 个人维护
 
 **面向工程师的大模型微调训练库**
 

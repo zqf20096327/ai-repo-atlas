@@ -1,6 +1,6 @@
 # yuantongkang/modao-d2c
 
-⭐ 3 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yuantongkang/modao-d2c) · 个人维护 · 中文 README
+⭐ 3 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yuantongkang/modao-d2c) · 个人维护 · 中文 README
 
 **给前端开发者与 AI Agent 的墨刀设计稿导出 CLI 与 MCP 服务**
 

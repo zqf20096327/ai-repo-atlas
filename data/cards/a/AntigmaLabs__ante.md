@@ -1,6 +1,6 @@
 # AntigmaLabs/ante
 
-⭐ 2,344 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
+⭐ 2,377 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
 
 **给终端用户的离线优先编码 agent 运行时（Rust 单二进制）**
 

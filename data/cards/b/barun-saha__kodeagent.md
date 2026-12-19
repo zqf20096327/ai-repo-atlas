@@ -1,6 +1,6 @@
 # barun-saha/kodeagent
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/barun-saha/kodeagent) · [官网](https://kodeagent.readthedocs.io/en/latest/) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/barun-saha/kodeagent) · [官网](https://kodeagent.readthedocs.io/en/latest/) · 个人维护
 
 **给开发者的极简 Python AI agent 引擎/构建框架**
 

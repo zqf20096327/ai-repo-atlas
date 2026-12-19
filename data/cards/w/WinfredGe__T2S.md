@@ -1,6 +1,6 @@
 # WinfredGe/T2S
 
-⭐ 97 · Python · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/WinfredGe/T2S) · [官网](https://arxiv.org/abs/2505.02417) · 组织维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/WinfredGe/T2S) · [官网](https://arxiv.org/abs/2505.02417) · 组织维护
 
 **从文本生成高分辨率时间序列的扩散模型官方实现（IJCAI'25）**
 

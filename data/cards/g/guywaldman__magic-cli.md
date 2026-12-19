@@ -1,6 +1,6 @@
 # guywaldman/magic-cli
 
-⭐ 745 · Rust · MIT · 推送 2026-04-21 · [GitHub](https://github.com/guywaldman/magic-cli) · [官网](https://guywaldman.com/posts/introducing-magic-cli) · 个人维护
+⭐ 746 · Rust · MIT · 推送 2026-04-21 · [GitHub](https://github.com/guywaldman/magic-cli) · [官网](https://guywaldman.com/posts/introducing-magic-cli) · 个人维护
 
 **用 LLM 帮你在终端生成与搜索命令的 CLI 工具**
 

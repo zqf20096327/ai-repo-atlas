@@ -1,6 +1,6 @@
 # kubeflow/arena
 
-⭐ 823 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kubeflow/arena) · [官网](https://arena-docs.readthedocs.io) · 组织维护 · 中文 README
+⭐ 824 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kubeflow/arena) · [官网](https://arena-docs.readthedocs.io) · 组织维护 · 中文 README
 
 **面向数据科学家的 Kubernetes 机器学习训练任务 CLI**
 

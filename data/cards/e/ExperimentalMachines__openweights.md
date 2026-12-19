@@ -1,6 +1,6 @@
 # ExperimentalMachines/openweights
 
-⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ExperimentalMachines/openweights) · [官网](https://play.google.com/store/apps/details?id=io.github.alpharomercoma.openweights) · 组织维护
+⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ExperimentalMachines/openweights) · [官网](https://play.google.com/store/apps/details?id=io.github.alpharomercoma.openweights) · 组织维护
 
 **Android 手机上本地运行 Hugging Face 开源权重模型的客户端**
 

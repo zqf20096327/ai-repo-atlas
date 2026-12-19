@@ -1,6 +1,6 @@
 # Yun-BaiBai/plain-to-meta
 
-⭐ 7 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Yun-BaiBai/plain-to-meta) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yun-BaiBai/plain-to-meta) · 个人维护 · 中文 README
 
 **给 AI 编程用户的元知识提示词库：把大白话转译为专业方法钥匙**
 

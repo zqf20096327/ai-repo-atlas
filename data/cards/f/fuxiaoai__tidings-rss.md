@@ -1,10 +1,10 @@
 # fuxiaoai/tidings-rss
 
-⭐ 697 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/fuxiaoai/tidings-rss) · [官网](https://tidings.info/) · 组织维护 · 中文 README
+⭐ 697 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/fuxiaoai/tidings-rss) · [官网](https://tidings.info/) · 组织维护 · 中文 README
 
-**为 RSS 用户提供经活体验证的 AI/科技/研究等 OPML 订阅源合集**
+**为 RSS 用户提供经活体验证的 AI/新闻/研究等 OPML 订阅源合集**
 
-本仓库提供 718 个经生产解析器三轮活体验证的 RSS 源，组织为 Top 200、完整合集及 14 个主题 OPML 包（AI、安全、中文独立博客、播客、视频等），供任何兼容阅读器直接导入；附带 SHA-256 校验与机器可读目录。仓库同时推广配套的 macOS 应用 Tidings（12+），该应用支持 RSS/Atom/JSON Feed 聚合、播客播放、笔记高亮，以及 AI 摘要、AI Radar 分组、逐段翻译等功能，AI 需用户自配模型服务商。
+该仓库是对外提供 OPML 订阅源清单的编目项目：从 718 个来源中组织出 Top 200 精选及 14 个主题包（AI、安全、工程、微信公众账号、播客、视频、中文独立博客等），每个源经过 Tidings 生产解析器三轮在线验证，要求返回文章与真实发布日期；README 说明收录标准（署名与编辑声誉、更新活跃、端点稳定、去重），目录随源失效定期复查并接受建议。许可为 CC0-1.0，提供 OPML 下载与 SHA-256 校验。仓库同时宣传配套的 Tidings 2.0 AI 阅读器。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 718 个源全部经 Tidings 生产解析器三轮活体验证，记录于选择报告
-- Top 200 / 完整合集 / 14 类主题包共 14 种 OPML 下载，附 SHA-256 校验
-- 中英文源平衡覆盖，含 469 个中文语言源与 349 个中文独立博客
-- 目录定期复查，支持提交失效或误分类源的反馈
+- 718 源全目录 + Top 200 精选 + 14 个主题 OPML 包
+- 每个源经生产解析器三轮在线验证可达性与发布日期
+- CC0-1.0 许可，提供 SHA-256 校验与机器可读目录
+- 中英文来源平衡，含微信公众账号与中文独立博客专包
 
 ## 适用场景
 
-- 初次接触 RSS，想一次性导入高质量精选订阅源
-- 为 AI 领域跟踪模型厂商、arXiv 分类与开源项目发布日志
-- 在应用外阅读精选微信公众号文章
-- 批量整理中文技术博客与播客订阅
+- 一次导入 Top 200 开始订阅高质量博客与新闻
+- 按 AI/安全/研究等主题包为阅读器补充特定领域订阅
+- 用微信公众账号 OPML 包在应用外阅读公众号文章
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L4:  High-quality feeds, organized into OPML bundles you can import directly.
 > L5:  Start with the Top 200, then use topic bundles or the 718-source directory when you want more. Catalog last checked
+> L113: All 718 feeds in the complete collection are listed below with their primary category and bundles. This appendix i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3700b181538b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `550902aa07ab` · [字段定义](../../DATASET.md)*

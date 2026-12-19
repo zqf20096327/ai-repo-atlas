@@ -1,6 +1,6 @@
 # py-why/EconML
 
-⭐ 4,885 · Jupyter Notebook · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/py-why/EconML) · [官网](https://www.microsoft.com/en-us/research/project/alice/) · 组织维护
+⭐ 4,887 · Jupyter Notebook · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/py-why/EconML) · [官网](https://www.microsoft.com/en-us/research/project/alice/) · 组织维护
 
 **从观测数据估计异质性处理效应的 Python 因果推断库**
 

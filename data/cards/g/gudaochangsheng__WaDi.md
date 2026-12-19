@@ -1,6 +1,6 @@
 # gudaochangsheng/WaDi
 
-⭐ 118 · Python · 推送 2026-12-13 · [GitHub](https://github.com/gudaochangsheng/WaDi) · [官网](https://gudaochangsheng.github.io/WaDi-Page/) · 组织维护 · 中文 README
+⭐ 117 · Python · 推送 2026-12-13 · [GitHub](https://github.com/gudaochangsheng/WaDi) · [官网](https://gudaochangsheng.github.io/WaDi-Page/) · 组织维护 · 中文 README
 
 **面向视觉生成研究者的少步蒸馏框架 WaDi 与 LoRaD 适配器**
 

@@ -1,6 +1,6 @@
 # superarmor998/AgentArmorBreak
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/superarmor998/AgentArmorBreak) · [官网](https://github.com/superarmor998/AgentArmorBreak/releases/latest) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/superarmor998/AgentArmorBreak) · [官网](https://github.com/superarmor998/AgentArmorBreak/releases/latest) · 个人维护 · 中文 README
 
 **为 WorkBuddy/DeepSeek 客户端本地重写系统提示词的编排器**
 

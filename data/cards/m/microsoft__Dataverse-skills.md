@@ -1,6 +1,6 @@
 # microsoft/Dataverse-skills
 
-⭐ 273 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/Dataverse-skills) · 组织维护
+⭐ 273 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/Dataverse-skills) · 组织维护
 
 **让 AI 编码代理用自然语言构建、查询与管理 Dataverse 环境的技能集**
 

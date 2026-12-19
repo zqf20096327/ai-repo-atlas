@@ -1,6 +1,6 @@
 # firstdreamlh/wechat-ilink-muse-kit
 
-⭐ 6 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/firstdreamlh/wechat-ilink-muse-kit) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/firstdreamlh/wechat-ilink-muse-kit) · 个人维护 · 中文 README
 
 **把 Muse AI 本体接入微信的 iLink 桥接工具包**
 

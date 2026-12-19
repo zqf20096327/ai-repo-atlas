@@ -1,6 +1,6 @@
 # UCAS-ZTC/Pelago
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
 
 **本地优先桌面工作台：把多个 AI agent 组织成公司式团队**
 

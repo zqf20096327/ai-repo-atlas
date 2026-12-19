@@ -1,6 +1,6 @@
 # stanfordnlp/stanza
 
-⭐ 7,953 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/stanfordnlp/stanza) · [官网](https://stanfordnlp.github.io/stanza/) · 组织维护
+⭐ 7,955 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/stanfordnlp/stanza) · [官网](https://stanfordnlp.github.io/stanza/) · 组织维护
 
 **Stanford 官方多语言 NLP 库：分词、句法分析与命名实体识别**
 

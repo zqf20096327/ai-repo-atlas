@@ -1,16 +1,16 @@
 # limbonaut/limboai
 
-⭐ 3,201 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/limbonaut/limboai) · [官网](https://limboai.readthedocs.io/) · 个人维护
+⭐ 3,203 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/limbonaut/limboai) · [官网](https://limboai.readthedocs.io/) · 个人维护
 
-**给 Godot 4 游戏开发者的行为树与状态机插件**
+**为 Godot 4 提供行为树与状态机的游戏 AI 插件**
 
-面向 Godot Engine 4 的开源 C++ 插件，提供行为树与分层状态机两种机制，用于为游戏中的角色/敌人等 agent 构建复杂行为。附带行为树编辑器、内置类文档、可视化调试器、Blackboard 数据共享系统，以及含教程的 demo 工程。支持 GDExtension 方式使用，无需自编引擎；也可作为 C++ 模块编译进引擎；自定义任务可用 GDScript 或 C# 编写。HSM 状态机无 GUI 编辑器，需代码完成初始化。
+面向 Godot Engine 4 的开源 C++ 插件，提供行为树与分层状态机两种机制，可组合使用以构建游戏代理（角色、敌人）的行为逻辑。附带行为树编辑器、内置类文档、可视化调试器、Blackboard 数据共享系统与含教程的演示项目；支持 GDScript 与 C# 编写自定义任务。可通过 GDExtension 预编译构建使用，也可编译为 Godot 模块；HSM 的状态机设置需代码完成，无 GUI 编辑器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 行为树编辑器与可视化调试器，可检查运行中场景的 BT 执行
-- Blackboard 系统支持任务间数据共享、作用域与变量绑定
-- 分层状态机（HSM）基于事件驱动，可与行为树通过 BTState 组合
-- 以 GDExtension 共享库或 C++ 模块两种形式提供，任务/状态支持 GDScript
+- 行为树与分层状态机（HSM）可组合使用
+- 编辑器内行为树编辑、可视化调试器与性能监控
+- Blackboard 系统支持任务间数据共享与变量绑定
+- GDExtension 方式使用，无需自定义引擎构建，支持 GDScript/C#
 
 ## 适用场景
 
-- 为游戏中的敌人/NPC 设计模块化的行为树
-- 用分层状态机管理角色状态与事件驱动的转换
-- 借助 demo 工程的教程入门行为树
-- 在运行中的场景里用可视化调试器排查行为问题
+- 为游戏中的角色和敌人构建模块化行为逻辑
+- 在编辑器中可视化调试运行中的行为树
+- 用状态机与行为树结合实现反应式 AI
+- 通过演示项目与教程学习行为树
 
 ## 场景标签
 
- · 领域:游戏开发/游戏AI工具
+ · 领域:游戏开发/引擎插件
 
 ## 证据(README 行号)
 
 > L14: **LimboAI** is an open-source C++ plugin for **Godot Engine 4** providing a combination of
 > L15: **Behavior Trees** and **State Machines**, which can be used together to create complex AI behaviors.
-> L16: It comes with a behavior tree editor, built-in documentation, visual debugger, extensive demo project with a tutori
+> L84: - **GDExtension:** LimboAI can be used as extension. Custom engine builds are not necessary.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `59238eff4d9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4cbf5893c59f` · [字段定义](../../DATASET.md)*

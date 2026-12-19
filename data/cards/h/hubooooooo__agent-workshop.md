@@ -1,6 +1,6 @@
 # hubooooooo/agent-workshop
 
-⭐ 40 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/hubooooooo/agent-workshop) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/hubooooooo/agent-workshop) · 个人维护 · 中文 README
 
 **本地 Agent 产品推导引擎：点子到 PRD、架构与骨架验收**
 

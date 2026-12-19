@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleClas
 
-⭐ 5,867 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PaddlePaddle/PaddleClas) · 组织维护 · 中文 README
+⭐ 5,866 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/PaddlePaddle/PaddleClas) · 组织维护 · 中文 README
 
 **飞桨图像分类与识别工具集，面向工业落地**
 

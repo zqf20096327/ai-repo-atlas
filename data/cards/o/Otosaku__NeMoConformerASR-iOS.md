@@ -1,6 +1,6 @@
 # Otosaku/NeMoConformerASR-iOS
 
-⭐ 13 · Swift · 推送 2026-06-04 · [GitHub](https://github.com/Otosaku/NeMoConformerASR-iOS) · 个人维护
+⭐ 12 · Swift · 推送 2026-06-04 · [GitHub](https://github.com/Otosaku/NeMoConformerASR-iOS) · 个人维护
 
 **iOS/macOS 端侧语音转文字 Swift 库（NeMo Conformer CTC）**
 

@@ -1,6 +1,6 @@
 # marcoappio/encephalon
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/marcoappio/encephalon) · [官网](https://github.com/isaachinman/encephalon) · 组织维护
+⭐ 94 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/marcoappio/encephalon) · [官网](https://github.com/isaachinman/encephalon) · 组织维护
 
 **为编码 agent 提供仓库内持久化、可 Git 合并的知识记录库**
 

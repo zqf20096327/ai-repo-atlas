@@ -1,10 +1,10 @@
 # nicosuave/memex
 
-⭐ 354 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nicosuave/memex) · 个人维护
+⭐ 354 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nicosuave/memex) · 个人维护
 
-**为开发者检索并续用各编码 agent 本地会话历史的索引工具**
+**为开发者索引和检索本地 AI 编码助手会话记录的工具**
 
-Memex 对本地编码 agent 工具（Claude Code、Codex、Cursor、OpenCode 等十余种）保存的会话记录建立索引，提供关键词（BM25）与可选本地嵌入的语义/混合搜索，支持读取原文转录、在原工具中续会话、跨 SSH 多机查询与本地日志的 token 用量统计。提供 CLI、TUI、Web UI、macOS 与 Qt 桌面应用、MCP server 及 agent 技能等多种接口；续会话需对应 agent 已安装且会话数据仍存在。
+读取本地多种编码 agent 工具保存的会话记录，建立索引后支持关键词（BM25）与可选本地嵌入的语义/混合检索，在 CLI、TUI、Web UI、macOS/Qt 桌面应用中浏览，并可调用原工具的 resume 命令回到会话。提供 MCP server 与 search skill 让 agent 自行检索历史；支持跨机器 SSH 查询、基于本地日志的 token 用量统计、DuckDB SQL 查询，以及实验性的会话跨工具转移。Dream 功能需显式开启，调用 claude/codex CLI 生成带引用的摘要。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Memex 对本地编码 agent 工具（Claude Code、Codex、Cursor、OpenCode 等
 
 ## 能力要点
 
-- BM25 关键词搜索，可选本地嵌入实现语义/混合搜索
-- 跨 SSH 查询多台机器的会话索引，结果标注来源机器
-- MCP server 与可安装技能让 agent 检索历史转录
-- memex dream 将近期历史整理为带引用的总结（需手动开启）
+- 读取 18 种 agent 工具的本地记录，索引/搜索/读取/原工具 resume 能力按引擎不同
+- BM25 关键词搜索，本地嵌入或 OpenAI 兼容 API（含 Ollama）提供语义/混合检索
+- MCP server 与 search skill 使 agent 能结构化检索历史记录
+- SSH 跨机器查询与 token 用量/成本估算报表
 
 ## 适用场景
 
-- 找回之前在 Claude Code 或 Codex 中做过的排查与决策记录
-- 让 agent 通过 MCP 检索既往会话作为上下文
-- 汇总本机与远程机器上各编码工具的 token 消耗
+- 找回之前在 Claude Code/Codex 里做过的改动和讨论原文
+- 让 agent 通过 MCP 检索历史会话再继续工作
+- 统计各 agent 工具的 token 用量与成本估算
+- 在多台机器间汇总搜索本地 agent 历史
 
 ## 场景标签
 
-`语义搜索` `Agent 记忆` · 领域:Agent 开发
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Search, browse, and revisit your local agent history. Memex indexes conversations
-> L62: |Engine|History|Token usage|Resume|Saved memories|Import into|
-> L127: |MCP server|Give agents structured search and transcript retrieval tools|
+> L135: |MCP server|Give agents structured search and transcript retrieval tools|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `26eb195d9953` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `82899c49d28c` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # electerm/electerm
 
-⭐ 15,885 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
+⭐ 15,891 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
 
-**跨平台终端/SSH/SFTP/RDP/VNC 客户端，内置 AI 助手**
+**跨平台终端/SSH/SFTP 客户端，内置 AI 助手与 MCP**
 
-基于 Electron 的开源终端与远程连接客户端，支持终端/文件管理器功能及 ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice 协议，覆盖 Windows/macOS/Linux/Android/HarmonyOS/iOS，含旧系统与国产 Linux 发行版（UOS/Kylin/LoongArch/RISC-V）。提供公钥/密码/证书等多种认证、Zmodem/Trzsz 传输、隧道与跳板、主题定制、代理、书签同步（gist/webdav/自有云）。AI 部分：集成多种 LLM API 格式的助手（命令建议、脚本编写、解释终端内容、agent 模式直接执行终端操作），并提供 MCP widget 供外部工具接入。
+基于 Electron 的开源终端客户端，支持 SSH、SFTP、FTP、Telnet、串口、RDP、VNC、Spice 连接，覆盖 Linux/macOS/Windows/Android/HarmonyOS/iOS。功能包括书签同步（GitHub/Gitee gist/WebDAV/自有服务器）、Zmodem/Trzsz、隧道与跳板、代理、多语言。AI 部分：内置助手支持 OpenAI Chat Completions/Responses 与 Anthropic Messages API 格式，用于命令建议、脚本编写、解释终端选中内容，以及直接执行终端操作的 agent 模式；另提供 MCP widget 供外部工具集成。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 支持 ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice 多协议客户端
-- AI 助手支持 OpenAI Chat Completions/Responses 与 Anthropic Messages 格式，含 agent 模式执行终端操作
-- MCP widget 供 AI 助手与外部工具集成
-- 覆盖 x64/arm64/riscv64/ppc64le/LoongArch 等多架构与多平台
+- AI 助手支持 OpenAI/Anthropic 多种 API 格式与 agent 模式
+- MCP (Model Context Protocol) widget 集成外部工具
+- 终端/文件管理 + SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 多协议
+- 书签数据同步到 gist/WebDAV/自定义服务器
 
 ## 适用场景
 
-- 在统一客户端里管理多台服务器的 SSH/SFTP 连接
-- 让 AI 助手建议命令或直接代为执行终端操作
-- 在 UOS/Kylin/LoongArch 等国产或旧系统环境使用终端工具
-- 通过 MCP widget 把终端能力接入外部 AI 工具
+- 统一管理多协议远程连接与文件传输
+- 让 AI 助手协助编写命令、脚本并解释终端输出
+- 通过 MCP 让外部 AI 工具操作终端
 
 ## 场景标签
 
@@ -45,9 +44,8 @@
 
 ## 证据(README 行号)
 
-> L13: Open-sourced terminal/ssh/sftp/telnet/serialport/RDP/VNC/Spice/ftp client(Linux, Mac, Windows, Android, HarmonyOS, 
-> L53: - AI assistant integration (supporting multiple LLM API formats — OpenAI Chat Completions, OpenAI Responses, and An
-> L54: - MCP (Model Context Protocol) widget for AI assistants and external tools integration - see MCP Widget Usage Guide
+> L13: electerm is an open-source terminal that supports SSH, SFTP, Telnet, serial connections, RDP, VNC, Spice, and FTP (
+> L64: - AI assistant integration (supporting multiple LLM API formats — OpenAI Chat Completions, OpenAI Responses, and An
 
 ## 星数曲线
 
@@ -63,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8e0b7667f988` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `92cf6c0a5ed7` · [字段定义](../../DATASET.md)*

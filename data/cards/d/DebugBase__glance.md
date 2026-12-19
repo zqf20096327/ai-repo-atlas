@@ -1,6 +1,6 @@
 # DebugBase/glance
 
-⭐ 158 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/DebugBase/glance) · 组织维护
+⭐ 159 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/DebugBase/glance) · 组织维护
 
 **给 Claude Code 的浏览器自动化 MCP 服务器**
 

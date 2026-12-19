@@ -1,6 +1,6 @@
 # Hithink-Tech-Org/Financial-API
 
-⭐ 7,045 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Hithink-Tech-Org/Financial-API) · [官网](https://fuyao.aicubes.cn/) · 组织维护 · 中文 README
+⭐ 7,170 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Hithink-Tech-Org/Financial-API) · [官网](https://fuyao.aicubes.cn/) · 组织维护 · 中文 README
 
 **为 AI Agent 与量化研究提供同花顺官方 A 股金融数据**
 

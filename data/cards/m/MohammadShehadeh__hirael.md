@@ -1,6 +1,6 @@
 # MohammadShehadeh/hirael
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MohammadShehadeh/hirael) · [官网](https://hirael.com) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MohammadShehadeh/hirael) · [官网](https://hirael.com) · 个人维护
 
 **为 shadcn/ui 项目补充 80+ 组件、区块与整页模板的组件库**
 

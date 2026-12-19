@@ -1,6 +1,6 @@
 # SeedScientist/molly
 
-⭐ 27 · Python · Apache-2.0 · 推送 2025-12-23 · [GitHub](https://github.com/SeedScientist/molly) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **多组学大语言模型：理解 DNA、RNA 与蛋白质序列**
 
@@ -11,7 +11,7 @@ Molly 是一个由多个编码器组成的语言模型：以增强版 Qwen3 为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

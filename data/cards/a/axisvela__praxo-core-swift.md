@@ -1,6 +1,6 @@
 # axisvela/praxo-core-swift
 
-⭐ 4 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/axisvela/praxo-core-swift) · [官网](https://axisvela.github.io/praxo-core/languages/swift/) · 组织维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/axisvela/praxo-core-swift) · [官网](https://axisvela.github.io/praxo-core/languages/swift/) · 组织维护 · 中文 README
 
 **Swift 可嵌入 AI agent 框架：策略、工具、事件与检查点**
 

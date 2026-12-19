@@ -1,6 +1,6 @@
 # HOWILLMAKEIT/dsh-model-context-catalog
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HOWILLMAKEIT/dsh-model-context-catalog) · [官网](https://www.npmjs.com/package/dsh-model-context-catalog) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HOWILLMAKEIT/dsh-model-context-catalog) · [官网](https://www.npmjs.com/package/dsh-model-context-catalog) · 个人维护 · 中文 README
 
 **给 DSH 用户一键补齐模型上下文窗口与输入模态配置**
 

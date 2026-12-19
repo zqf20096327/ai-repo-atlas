@@ -1,6 +1,6 @@
 # Azure/agent-app-orchestrator
 
-⭐ 110 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Azure/agent-app-orchestrator) · [官网](https://aka.ms/agentlz) · 组织维护
+⭐ 110 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Azure/agent-app-orchestrator) · [官网](https://aka.ms/agentlz) · 组织维护
 
 **为 Azure Agent Landing Zone 编排多 agent 的 Python 服务**
 

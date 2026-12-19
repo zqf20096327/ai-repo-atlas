@@ -1,6 +1,6 @@
 # Allenpandas/BJTU-CS-Notebook
 
-⭐ 411 · Jupyter Notebook · NOASSERTION · 推送 2025-12-23 · [GitHub](https://github.com/Allenpandas/BJTU-CS-Notebook) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **北交大计算机学院研究生课程资料与考试整理合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

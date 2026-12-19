@@ -1,6 +1,6 @@
 # warp-context/rightStage
 
-⭐ 326 · Shell · MIT · 推送 2026-09-07 · [GitHub](https://github.com/warp-context/rightStage) · [官网](https://github.com/warp-context/rightStage) · 个人维护 · 中文 README
+⭐ 325 · Shell · MIT · 推送 2026-09-07 · [GitHub](https://github.com/warp-context/rightStage) · [官网](https://github.com/warp-context/rightStage) · 个人维护 · 中文 README
 
 **跨终端窗口同步 AI 上下文的三个 shell 脚本工具**
 

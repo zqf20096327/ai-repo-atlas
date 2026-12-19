@@ -1,6 +1,6 @@
 # zxh0/vibe-writing
 
-⭐ 45 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/zxh0/vibe-writing) · [官网](https://zxh0.github.io/vibe-writing/) · 个人维护 · 中文 README
+⭐ 45 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/zxh0/vibe-writing) · [官网](https://zxh0.github.io/vibe-writing/) · 个人维护 · 中文 README
 
 **LLM/深度学习图解笔记与多本在写AI书籍集合**
 

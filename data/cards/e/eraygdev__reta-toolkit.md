@@ -1,6 +1,6 @@
 # eraygdev/reta-toolkit
 
-⭐ 3 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/eraygdev/reta-toolkit) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eraygdev/reta-toolkit) · 个人维护
 
 **为开发者提供项目脚手架、密钥扫描与 AI 上下文导出的 CLI 工具箱**
 

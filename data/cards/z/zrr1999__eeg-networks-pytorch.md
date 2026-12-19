@@ -1,6 +1,6 @@
 # zrr1999/eeg-networks-pytorch
 
-⭐ 11 · Python · 推送 2026-12-05 · [GitHub](https://github.com/zrr1999/eeg-networks-pytorch) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-12-19 · [GitHub](https://github.com/zrr1999/eeg-networks-pytorch) · 个人维护 · 中文 README
 
 **基于 PyTorch 的 EEG 分类神经网络实现库**
 

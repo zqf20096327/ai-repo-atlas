@@ -1,6 +1,6 @@
 # rekanara/nara-clipper
 
-⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/rekanara/nara-clipper) · [官网](https://clipper.rekanara.id) · 组织维护
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/rekanara/nara-clipper) · [官网](https://clipper.rekanara.id) · 组织维护
 
 **自托管视频切片引擎：长视频一键生成竖屏字幕短片**
 

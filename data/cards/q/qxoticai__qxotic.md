@@ -1,6 +1,6 @@
 # qxoticai/qxotic
 
-⭐ 225 · Java · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/qxoticai/qxotic) · [官网](https://qxotic.ai) · 组织维护
+⭐ 225 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/qxoticai/qxotic) · [官网](https://qxotic.ai) · 组织维护
 
 **JVM 上的本地 AI 推理栈：纯 Java 运行聊天/语音/嵌入**
 

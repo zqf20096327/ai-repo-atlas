@@ -1,6 +1,6 @@
 # however-yir/tianji-ai-agent
 
-⭐ 45 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/however-yir/tianji-ai-agent) · [官网](https://github.com/however-yir/tianji-ai-agent/tree/main/docs) · 个人维护 · 中文 README
+⭐ 44 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/however-yir/tianji-ai-agent) · [官网](https://github.com/however-yir/tianji-ai-agent/tree/main/docs) · 个人维护 · 中文 README
 
 **面向生产的多 Agent 课程顾问应用：治理、评测与 SSE 全链路**
 

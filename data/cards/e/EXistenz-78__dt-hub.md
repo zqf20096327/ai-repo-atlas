@@ -1,6 +1,6 @@
 # EXistenz-78/dt-hub
 
-⭐ 25 · Swift · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/EXistenz-78/dt-hub) · 个人维护
+⭐ 26 · Swift · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/EXistenz-78/dt-hub) · 个人维护
 
 **Draw Things 的 macOS 配套工作台，管理图像生成输入与提示词**
 

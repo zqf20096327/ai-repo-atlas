@@ -1,6 +1,6 @@
 # areal-project/AReaL
 
-⭐ 5,978 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/areal-project/AReaL) · [官网](https://areal-ai.io) · 组织维护 · 中文 README
+⭐ 5,978 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/areal-project/AReaL) · [官网](https://areal-ai.io) · 组织维护 · 中文 README
 
 **面向 LLM Agent 应用的异步强化学习训练系统**
 

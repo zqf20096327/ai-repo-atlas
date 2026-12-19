@@ -1,6 +1,6 @@
 # simonlin1212/Hiring-Radar
 
-⭐ 42 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/simonlin1212/Hiring-Radar) · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/simonlin1212/Hiring-Radar) · 个人维护 · 中文 README
 
 **供 AI 调用的全球招聘数据读取工具：查公司/市场在招岗位**
 

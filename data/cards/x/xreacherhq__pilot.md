@@ -1,6 +1,6 @@
 # xreacherhq/pilot
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xreacherhq/pilot) · [官网](https://xreacher.com/pilot) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/xreacherhq/pilot) · [官网](https://xreacher.com/pilot) · 组织维护
 
 **终端里的外贸/销售获客 AI agent：找线索、写文案、跑外联活动**
 

@@ -1,6 +1,6 @@
 # le12377/dafeiyu-life-qq
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/le12377/dafeiyu-life-qq) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/le12377/dafeiyu-life-qq) · 个人维护 · 中文 README
 
 **把 DeepSeek 接进 QQ 做陪伴 bot 的脱敏配置与安装教程档案**
 

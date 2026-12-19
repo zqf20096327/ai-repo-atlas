@@ -1,6 +1,6 @@
 # DietrichGebert/ponytail
 
-⭐ 215,937 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护 · 中文 README
+⭐ 216,476 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DietrichGebert/ponytail) · [官网](https://ponytail.dev) · 个人维护 · 中文 README
 
 **让 AI 编码代理按极简原则写代码的提示词/技能包**
 

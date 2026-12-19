@@ -1,10 +1,10 @@
 # the-open-agent/openagent
 
-⭐ 5,790 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/the-open-agent/openagent) · [官网](https://openagentai.org) · 组织维护
+⭐ 5,792 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/the-open-agent/openagent) · [官网](https://openagentai.org) · 组织维护
 
-**自托管个人 AI 助手平台：LLM+RAG+Agent 循环一体化**
+**自托管个人 AI 助手平台：集成 LLM、RAG 知识库与 agent 循环**
 
-单二进制分发的自托管个人 AI 助手平台：可接入 30+ 模型供应商并按会话切换，从上传文档构建 RAG 知识库（分块、嵌入、隔离存储），Agent 循环支持浏览器操控、Shell 执行、Office 文件读写与 MCP 工具接入。附带 BPMN 风格可视化工作流编辑器、任务调度、按供应商/模型/用户的用量与成本统计、OIDC/LDAP 单点登录与多租户。Linux/macOS/Windows 提供 x86_64/arm64 预编译二进制，监听 14000 端口；源码构建需 Go 1.25+ 与 Node.js 20+。
+开源、可自托管的个人 AI 助手平台，将 LLM 接入、个人知识库与自主 agent 循环合并于一个平台。用户可连接任意模型提供商并按会话切换，从文档构建 RAG 知识库，并让 agent 执行浏览器操作、shell 命令、Office 文件读写及 MCP 兼容工具调用。以单个二进制文件分发（Linux/macOS/Windows，x86_64/arm64），无需运行时依赖，也可通过 Docker 或源码构建；平台层提供 SSO、多租户、审计日志、用量分析与可视化工作流编辑器。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 接入 30+ 模型供应商，按会话切换无需改代码
-- Agent 循环：browser-use、shell 执行、Office 自动化、MCP 工具接入
-- 文档摄取与语义检索的 RAG 知识库，支持隔离存储与可插拔嵌入
-- BPMN 式可视化工作流 + 按供应商/模型/用户的用量成本统计
+- 接入 30+ 模型提供商，按会话切换无需改代码
+- 文档摄取自动分块、嵌入并索引，支持隔离知识库
+- Agent 循环支持 browser-use、shell 执行、Office 自动化与 MCP 工具
+- BPMN 风格可视化工作流编辑器与任务调度
 
 ## 适用场景
 
-- 自托管一个可联网、可操作电脑的个人 AI 助手
-- 把团队文档建成知识库做检索增强问答
-- 用可视化工作流编排多步骤定时任务
-- 集中管理多用户/多租户的模型用量与成本
+- 搭建自己的知识库问答助手
+- 让 agent 自动完成网页浏览与信息搜集
+- 用可视化工作流编排多步骤自动化任务
+- 自托管环境统一管理多个 LLM 的用量与成本
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `RAG` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `RAG` `文档问答` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L20: OpenAgent is an open-source personal AI assistant that brings together powerful LLMs, your own knowledge base, and 
-> L77: `OpenAI` · `Azure OpenAI` · `Anthropic Claude` · `Google Gemini` · `DeepSeek` · `Mistral` · `Grok` · `Qwen` · `Doub
+> L76: `OpenAI` · `Azure OpenAI` · `Anthropic Claude` · `Google Gemini` · `DeepSeek` · `Mistral` · `Grok` · `Qwen` · `Doub
+> L111: |**Single Binary**|One executable file — no installer, no runtime dependencies. Download and run instantly on any 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `27b8d1f1a016` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aa14bcb5b301` · [字段定义](../../DATASET.md)*

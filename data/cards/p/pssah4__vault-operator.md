@@ -1,6 +1,6 @@
 # pssah4/vault-operator
 
-⭐ 268 · TypeScript · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/pssah4/vault-operator) · [官网](https://pssah4.github.io/vault-operator/) · 个人维护 · 中文 README
+⭐ 269 · TypeScript · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/pssah4/vault-operator) · [官网](https://pssah4.github.io/vault-operator/) · 个人维护 · 中文 README
 
 **Obsidian 知识库内的智能体 AI 操作层插件**
 

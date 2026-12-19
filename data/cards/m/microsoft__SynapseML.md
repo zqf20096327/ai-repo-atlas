@@ -1,10 +1,10 @@
 # microsoft/SynapseML
 
-⭐ 5,264 · Scala · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/SynapseML) · [官网](http://aka.ms/spark) · 组织维护
+⭐ 5,264 · Scala · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/SynapseML) · [官网](http://aka.ms/spark) · 组织维护
 
-**面向 Spark 的分布式机器学习算法 Python 库**
+**基于 Spark 的分布式机器学习 Python/R/Scala/Java 库**
 
-基于 Apache Spark 构建的机器学习库（前身为 MMLSpark），为文本分析、视觉、异常检测等任务提供可组合的分布式 API，API 与 SparkML/MLLib 一致，可嵌入现有 Spark 工作流。支持单机、多节点与弹性伸缩集群训练，提供 Python、R、Scala、Java 四种语言接口。安装分两部分：语言封装包（PyPI）与 Spark 加载的 JVM 工件（Maven），二者版本与 Spark/Scala 运行时需匹配，否则会出现 JVM 类缺失错误。
+基于 Apache Spark 的分布式机器学习库（前身为 MMLSpark），提供与 SparkML/MLLib 相同 API 风格的可组合分布式接口，覆盖文本分析、计算机视觉、异常检测、深度学习等任务。安装分语言封装层与 JVM 构件两部分，需按 Spark/Scala 版本选择对应 Maven 坐标；支持 PyPI、Maven/SBT、Spark Submit --packages 及 Microsoft Fabric/Synapse/Databricks 等平台。提供 LightGBM、ONNX 推理、Vowpal Wabbit、Isolation Forest、CyberML、Spark Serving 等模块，可在单机与多节点集群上训练和评估模型。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 提供文本分析、视觉、异常检测等分布式 ML 任务的 Spark API
-- 支持 LightGBM、ONNX 推理、Vowpal Wabbit、Isolation Forest 等组件
-- 可用 Python、R、Scala、Java 调用，兼容 Spark 3.5/4.0/4.1 运行时
-- 支持 Databricks、Synapse、Fabric、EMR 等平台的安装路径
+- 基于 Apache Spark 的分布式 ML 管线 API，兼容 SparkML/MLLib
+- 集成 LightGBM、ONNX 分布式推理、Vowpal Wabbit、Isolation Forest 等模块
+- 支持 Python、R、Scala、Java 四种语言接入
+- Spark Serving 可将任意 Spark 计算发布为 Web 服务
 
 ## 适用场景
 
-- 在 Spark 集群上训练和评估大规模机器学习模型
-- 在现有 SparkML 工作流中加入 LightGBM 或 ONNX 推理
-- 将 Spark 计算以 Web 服务形式低延迟提供
+- 在 Spark 集群上大规模训练文本分析与视觉模型
+- 对海量数据执行分布式异常检测（Isolation Forest）
+- 在 Databricks/Synapse/Fabric 笔记本中扩展 SparkML 工作流
+- 通过 ONNX on Spark 在集群上做硬件加速模型推理
 
 ## 场景标签
 
-`MLOps` `模型训练` `推理引擎` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: SynapseML (previously known as MMLSpark) is an open-source library that simplifies the creation of massively scalabl
 > L7: With SynapseML, you can build scalable and intelligent systems to solve challenges in domains such as anomaly detect
+> L36: |**Vowpal Wabbit on Spark**|**The Cognitive Services for Big Data**|**LightGBM on Spark**|**Spark Serving**|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d0074ebf21f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aeea0cace024` · [字段定义](../../DATASET.md)*

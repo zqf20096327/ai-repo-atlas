@@ -1,6 +1,6 @@
 # FutureisinPast/mcp-agent-switchboard
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/FutureisinPast/mcp-agent-switchboard) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/FutureisinPast/mcp-agent-switchboard) · 个人维护
 
 **本地 MCP 桥接层：让 Claude Code/Codex/Gemini/Antigravity 互传任务**
 

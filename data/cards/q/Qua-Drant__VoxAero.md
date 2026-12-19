@@ -1,6 +1,6 @@
 # Qua-Drant/VoxAero
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Qua-Drant/VoxAero) · [官网](https://qua-drant.github.io/VoxAero/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Qua-Drant/VoxAero) · [官网](https://qua-drant.github.io/VoxAero/) · 个人维护 · 中文 README
 
 **面向城市场景的低空三维导航与无人机调度仿真平台**
 

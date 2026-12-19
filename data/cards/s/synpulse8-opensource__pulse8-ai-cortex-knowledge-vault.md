@@ -1,6 +1,6 @@
 # synpulse8-opensource/pulse8-ai-cortex-knowledge-vault
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/synpulse8-opensource/pulse8-ai-cortex-knowledge-vault) · [官网](https://www.synpulse8.com/en/our-solutions/pulse8#pulse8-ai) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/synpulse8-opensource/pulse8-ai-cortex-knowledge-vault) · [官网](https://www.synpulse8.com/en/our-solutions/pulse8#pulse8-ai) · 组织维护
 
 **面向 AI agent 的 Markdown 知识库层：图谱+搜索+MCP**
 

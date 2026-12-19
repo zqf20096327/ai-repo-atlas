@@ -1,6 +1,6 @@
 # samouraiworld/awesome-mistral
 
-⭐ 50 · Python · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/samouraiworld/awesome-mistral) · 组织维护
+⭐ 50 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/samouraiworld/awesome-mistral) · 组织维护
 
 **面向 AI 工程师与开发者的 Mistral 生态资源策展清单**
 

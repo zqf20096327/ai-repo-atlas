@@ -1,6 +1,6 @@
 # bimwright/ipt-mcp
 
-⭐ 32 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bimwright/ipt-mcp) · [官网](https://bimwright.dev/ipt-mcp) · 个人维护 · 中文 README
+⭐ 32 · C# · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/bimwright/ipt-mcp) · [官网](https://bimwright.dev/ipt-mcp) · 个人维护 · 中文 README
 
 **连接 MCP AI 客户端与本地 Autodesk Inventor 的 .NET 网关**
 

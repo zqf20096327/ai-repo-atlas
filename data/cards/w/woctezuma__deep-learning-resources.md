@@ -1,6 +1,6 @@
 # woctezuma/deep-learning-resources
 
-⭐ 46 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/woctezuma/deep-learning-resources) · 个人维护
+⭐ 46 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/woctezuma/deep-learning-resources) · 个人维护
 
 **深度学习书籍、课程、视频与博客的学习资源清单**
 

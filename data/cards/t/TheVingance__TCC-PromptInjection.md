@@ -1,6 +1,6 @@
 # TheVingance/TCC-PromptInjection
 
-⭐ 13 · Python · 推送 2026-12-17 · [GitHub](https://github.com/TheVingance/TCC-PromptInjection) · 个人维护
+⭐ 13 · Python · 推送 2026-12-18 · [GitHub](https://github.com/TheVingance/TCC-PromptInjection) · 个人维护
 
 **金融 LLM agent 提示注入安全测试平台（TCC 学术项目）**
 

@@ -1,6 +1,6 @@
 # Aashritha-2005/MotionIQ-Squat-analysis
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Aashritha-2005/MotionIQ-Squat-analysis) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Aashritha-2005/MotionIQ-Squat-analysis) · 个人维护
 
 **给健身者实时计深蹲次数并提示动作问题的姿态分析工具**
 

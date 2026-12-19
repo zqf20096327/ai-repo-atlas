@@ -1,6 +1,6 @@
 # TypeTale/TypeTale
 
-⭐ 942 · 推送 2026-12-17 · [GitHub](https://github.com/TypeTale/TypeTale) · [官网](https://typetale.top) · 组织维护 · 中文 README
+⭐ 944 · 推送 2026-12-17 · [GitHub](https://github.com/TypeTale/TypeTale) · [官网](https://typetale.top) · 组织维护 · 中文 README
 
 **给小说/剧本创作者做 AI 漫剧、短剧、小说推文视频的桌面工具**
 

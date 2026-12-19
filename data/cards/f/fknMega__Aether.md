@@ -1,6 +1,6 @@
 # fknMega/Aether
 
-⭐ 189 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fknMega/Aether) · [官网](https://aetheria.tools) · 个人维护
+⭐ 190 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fknMega/Aether) · [官网](https://aetheria.tools) · 个人维护
 
 **桌面 AI OSINT agent：输入线索自动侦查并构建知识图谱**
 

@@ -1,6 +1,6 @@
 # Denkocut/denkocut
 
-⭐ 36 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 组织维护
+⭐ 43 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 组织维护
 
 **本地优先的 AI 视频剪辑器：代理按转录文本剪辑口播视频**
 

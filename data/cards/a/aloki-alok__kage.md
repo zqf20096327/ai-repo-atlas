@@ -1,6 +1,6 @@
 # aloki-alok/kage
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/aloki-alok/kage) · [官网](https://aloki-alok.github.io/kage/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Claude Code 会话接入 Slack/电话/浏览器的个人代理网关**
 
@@ -11,7 +11,7 @@ Kage 将用户本机已登录的 Claude Code 会话通过 Slack @提及等方式
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Dataojitori/nocturne_memory
 
-⭐ 1,453 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Dataojitori/nocturne_memory) · [官网](https://misaligned.top/memory) · 个人维护 · 中文 README
+⭐ 1,454 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Dataojitori/nocturne_memory) · [官网](https://misaligned.top/memory) · 个人维护 · 中文 README
 
 **面向 MCP Agent 的长期记忆服务器：跨会话/跨模型的持久化图状记忆**
 

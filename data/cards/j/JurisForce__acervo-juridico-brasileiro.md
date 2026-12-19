@@ -1,6 +1,6 @@
 # JurisForce/acervo-juridico-brasileiro
 
-⭐ 5 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/JurisForce/acervo-juridico-brasileiro) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 5 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/JurisForce/acervo-juridico-brasileiro) · [官网](https://jurisforce.com.br) · 组织维护
 
 **面向法律从业者的巴西法律数据集：4700万判决+120万法规，每日更新**
 

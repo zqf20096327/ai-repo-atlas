@@ -1,6 +1,6 @@
 # LuD1161/codex-review-skill
 
-⭐ 11 · MIT · 推送 2026-05-23 · [GitHub](https://github.com/LuD1161/codex-review-skill) · [官网](https://aseemshrey.in/blog/claude-codex-iterative-plan-review/) · 个人维护
+⭐ 12 · MIT · 推送 2026-05-23 · [GitHub](https://github.com/LuD1161/codex-review-skill) · [官网](https://aseemshrey.in/blog/claude-codex-iterative-plan-review/) · 个人维护
 
 **让 Claude Code 与 Codex CLI 相互审查的 Claude 插件**
 

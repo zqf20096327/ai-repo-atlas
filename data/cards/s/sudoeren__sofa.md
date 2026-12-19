@@ -1,6 +1,6 @@
 # sudoeren/sofa
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sudoeren/sofa) · [官网](https://sofa.erencakar.com) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sudoeren/sofa) · [官网](https://sofa.erencakar.com) · 个人维护
 
 **自托管的群组协作空间：群里直接向 AI 要投票、行程、分账工具**
 

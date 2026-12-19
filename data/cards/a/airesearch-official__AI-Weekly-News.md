@@ -1,6 +1,6 @@
 # airesearch-official/AI-Weekly-News
 
-⭐ 21 · 推送 2026-12-12 · [GitHub](https://github.com/airesearch-official/AI-Weekly-News) · 组织维护
+⭐ 21 · 推送 2026-12-19 · [GitHub](https://github.com/airesearch-official/AI-Weekly-News) · 组织维护
 
 **每周 AI 新闻与开源工具的视频存档清单**
 

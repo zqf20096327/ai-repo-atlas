@@ -1,6 +1,6 @@
 # realmyang/MLView
 
-⭐ 429 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/realmyang/MLView) · [官网](https://github.com/realmyang/MLView#readme) · 个人维护
+⭐ 402 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/realmyang/MLView) · [官网](https://github.com/realmyang/MLView#readme) · 个人维护
 
 **编程助手生成 ML 工作流交互图并在 VS Code 中查看的工具**
 
