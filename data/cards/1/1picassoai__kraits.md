@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/1picassoai/kraits) · 个人维护
 
-**llama.cpp 插件：让 16GB Mac 通过 SSD 流式运行超大 MoE 模型**
+**在 8GB 显卡/16GB Mac 上无损运行更大 MoE 模型的推理工具**
 
-不改 llama.cpp 与模型文件的前提下，在 16 GB Apple silicon Mac 上运行超过 GPU 显存容量的混合专家（MoE）模型：Gemma 4 26B-A4B 将每层最热的 80 个专家在加载时放入 GPU，Qwen3.6-35B-A3B 则从 SSD 流式读取专家。默认等待全部专家以保证输出确定性，KRAITS_FAST=1 提速但牺牲一致性。仅支持两个指定模型文件，需 llama.cpp b11715 构建与 macOS 15+，一次一个请求，提供 OpenAI 兼容 API。
+基于 llama.cpp 构建的 MoE 大模型本地推理工具：指向磁盘上已有的 GGUF 模型文件（Ollama、LM Studio、Hugging Face 缓存或下载目录），通过 VRAM/Metal expert banking 机制无损运行超出显存的 MoE 模型。提供 Windows CUDA 版（免装 CUDA Toolkit）与 macOS Apple Silicon 版（DMG），支持 gemma4、qwen3moe、mixtral、deepseek 等多种 MoE 架构，稠密模型回退到标准 llama.cpp。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SSD 流式读取专家，使 22 GB 模型可在 16 GB Mac 上运行
-- 默认模式同提示词产出逐字节一致的回答
-- Gemma 4 路径按专家热力图将每层最热 80 个专家预载 GPU
-- 提供 llama-server 的 OpenAI 兼容 API（端口 8080）
+- VRAM/Metal expert banking 实现 100% 无损运行大尺寸 MoE GGUF
+- 复用本地已有模型文件（Ollama/LM Studio/HF 缓存），无需重新下载
+- 支持 gemma4、qwen3moe、gpt-oss、glm4moe、mixtral、deepseek 等 MoE 架构
+- Windows 提供 zip 安装包，macOS 提供 DMG 一键安装
 
 ## 适用场景
 
-- 在 16 GB Mac mini 上本地运行 Qwen3.6-35B-A3B 做代码任务
-- 本地运行 Gemma 4 26B 进行 TypeScript 编码
-- 数据不出本机的本地推理
+- 在 8GB 显存的 RTX 显卡上无损运行 20B+ 级 MoE 模型
+- 在 16GB 统一内存的 Apple Silicon Mac 上运行 80B 级模型
+- 直接加载电脑上已有的 GGUF 模型文件进行本地推理
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A plugin for stock llama.cpp that runs mixture-of-experts models bigger than a 16 GB Mac's GPU can hold. It changes 
-> L32: You need an Apple silicon Mac with 16 GB or more on macOS 15 or later, and llama.cpp build b11715 (`llama-b11715-bi
+> L3: > **One engine. Any supported MoE GGUF.** Point Kraits at the model already on your SSD (Ollama, LM Studio, Hugging 
+> L11: |**Windows (NVIDIA CUDA)**|**8 GB+ VRAM** (RTX 20 / 30 / 40 / 50, zero CUDA Toolkit install)|**Gemma 4 26B (`14.25 
+> L22: Built on `llama.cpp` (`MIT`) + Kraits engine (`Apache 2.0`).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8c3fa49e3936` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9ac4a27e6d36` · [字段定义](../../DATASET.md)*

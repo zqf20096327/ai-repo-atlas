@@ -2,15 +2,15 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rmr2024/finextract) · 个人维护
 
-**基准+流水线：LLM 从 SEC 10-K 提取财务数字并测错因**
+**SEC 10-K 财务数据抽取的 LLM 幻觉基准与校验流水线**
 
-针对 LLM 从 SEC 10-K 文件提取财务数字的基准与流水线：BM25 检索定位表格行，LLM 返回 value/scale/quote，确定性离线的 snap-to-source 校验把引用对齐真实申报行并重读数字，将 held-out 精确匹配从 75.0% 提升到 84.1%。答案按错误类别（scale/sign/period 等）分类，标签来自 XBRL。提供 CLI、FastAPI 服务与查错 dashboard，pip 安装并附 Docker。作者自述这是方法基准而非产品，样本仅 5+5 份申报。
+面向金融文本抽取场景的基准与流水线：用 LLM 从 SEC 10-K 文件中提取财务数字，并通过确定性、离线的 snap-to-source 校验把模型答案对回原文行，修正抄写类错误。提供 BM25/嵌入/混合三路检索的评测、错误分类打分、FastAPI 服务与结果仪表盘，含离线测试套件与合成文件演示。README 明确这是对方法的基准而非产品，样本量小，仅深度测试了一个模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 确定性离线校验重读真实申报行，无需额外 LLM 调用
-- 每条答案标注错误类别（correct/near_miss/scale_error 等）
-- CLI 内置离线 demo 与可续跑（--resume）跑批
-- FastAPI 服务 + dashboard 展示值、标签、正误与来源行
+- 确定性、离线、无额外 LLM 调用的引用溯源校验，将 held-out 准确率从 75.0% 提至 84.1%
+- BM25/嵌入/混合（RRF）三种检索器的召回与延迟评测
+- 每条答案输出错误类别（correct/near_miss/scale_error 等）
+- FastAPI 服务与仪表盘展示每个字段值、标签及来源行
 
 ## 适用场景
 
-- 评估 LLM 财务数字提取的幻觉率与失败模式
-- 对无 XBRL 标签的申报类文档提取并核验数字
-- 用 dashboard 逐字段检查提取结果与原文出处
+- 评测 LLM 从 SEC 文件抽取财务数字的幻觉率
+- 对比不同检索器在表格数据召回上的表现
+- 本地部署 API 复现抽取与校验流程
 
 ## 场景标签
 
-`模型评测` `文档解析` · 领域:评测与运维
+`模型评测` `RAG` `金融量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: A benchmark and pipeline for extracting financial figures from SEC 10-K filings with LLMs, and for
-> L10: the number from the real filing line. That fixes these copying errors, taking held-out exact accuracy
-> L62: 4. **Score.** Every answer gets an error class: `correct`, `near_miss`, `scale_error`, `sign_error`,
+> L5: A benchmark and pipeline for extracting financial figures from SEC 10-K filings with LLMs, and for
+> L116: 3. **Ground and verify.** The evaluator checks the quote against the filing. `verify` fuzzy-matches
+> L125: - **This benchmarks a method, not a product.** XBRL already tags these 10 fields, which is exactly
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `9056b7a629f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dc85dd71adcf` · [字段定义](../../DATASET.md)*

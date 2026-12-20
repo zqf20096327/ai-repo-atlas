@@ -2,17 +2,17 @@
 
 ⭐ 22 · Dart · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/zamansheikh/smolflock) · [官网](https://smolflock.zamansheikh.com) · 个人维护
 
-**在自有手机与电脑上组网运行本地小模型，私密聊天与批量任务**
+**把你的手机和电脑组成私有 AI 集群，聊天与批量处理**
 
-用 Dart 编写的分布式本地 AI 运行工具：将多台手机/电脑组成设备群，设备通过加入码自动发现并互相分工，聊天时由最强设备作答，批量工作被拆分为任务、按租约分发、失败重试。模型通过 OpenAI 兼容 API 接入 llama.cpp、Ollama 等服务器或 Mac 内置模型；数据经 X25519/ChaCha20-Poly1305 加密，可经中继跨互联网连接。提供 macOS/Windows/Android 安装包与命令行工具，README 注明加密设计尚未经独立审计。
+用 Dart 编写的开源分布式本地 AI 系统：将用户自己的手机与电脑组成 P2P 集群运行小型语言模型，提供聊天、摘要、翻译、分类、抽取等任务。设备自动发现并按租约机制分派任务，设备掉线后任务由其他设备接管；支持多个"专家"模型组成团队协同。模型通过 OpenAI chat API 兼容服务器（llama.cpp/Ollama）或 Mac 内置模型接入。无订阅、无账号、无数据中心，数据经 X25519/ChaCha20-Poly1305 加密传输。提供 Mac/Windows/Android/Linux 安装包及命令行工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多设备组网分工：任务租约、设备掉线自动转移、技能随任务分发
-- 聊天由最强设备作答，离线时本地模型可独立回答
-- 通过 OpenAI 兼容 API 接入 llama.cpp/Ollama，支持 Mac Apple Intelligence 内置模型
-- 提供 summarize/translate/classify/extract 等批量任务命令与自建中继
+- 多设备 P2P 组网，任务按租约分派，设备掉线自动接管
+- 支持摘要/翻译/分类/抽取等批处理任务拆分分发
+- 通过 OpenAI chat API 兼容服务器接入模型（llama.cpp/Ollama/Mac 内置）
+- 端到端加密（X25519 + ChaCha20-Poly1305），支持自建中继
 
 ## 适用场景
 
-- 在无网络环境下用手机本地模型进行私密对话
-- 把上千条评论分类、摘要、翻译这类批量工作分给家里多台设备
-- 在家庭、教室等已有硬件上运行 AI 而不依赖数据中心
+- 在无网络环境下用本地设备与 AI 聊天
+- 批量处理大量文档摘要或评论标注
+- 让家中闲置手机参与 AI 任务分摊
+- 在无云服务依赖的条件下做文本翻译与信息抽取
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L123: **3. Lend a model.** Use any server with the OpenAI chat API, such as llama.cpp or
-> L160:  Your files are split into small jobs, shared between devices, checked, and joined into a result. A bad answer or 
+> L18: **SmolFlock is AI that belongs to you.** Chat with it, and give it big piles of
+> L19: work. It runs on your own phones and computers, and they help each other: your phone
+> L162: smolflock run summarize letters/*.txt --out summaries.jsonl
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8a017d76d8fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `51a3fd1a6ba4` · [字段定义](../../DATASET.md)*

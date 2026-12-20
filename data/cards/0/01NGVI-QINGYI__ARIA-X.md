@@ -2,9 +2,9 @@
 
 ⭐ 138 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/01NGVI-QINGYI/ARIA-X) · 个人维护 · 中文 README
 
-**面向安全研究的本地自主推理 Agent：产出可核验发现与报告**
+**面向安全研究的本地自主推理与调查 Agent 框架**
 
-ARIA-X 将自主推理、受控工具执行与证据管理整合为本地安全研究工作流：Planner 生成研究意图，Worker 调用内置 28 个工具验证假设，Fact/Intent/Finding 黑板与 SQLite 状态图记录全程，最终从持久化图渲染 Markdown/HTML 报告与 findings.json。基于 CPython 3.11+ 标准库零第三方依赖，支持离线运行；通过 Scope 白名单、命令策略与审批门控制工具执行，默认仅绑定 127.0.0.1。面向本地及隔离实验环境的安全验证场景。
+ARIA-X 是一个面向本地及隔离实验环境的安全研究 Agent 引擎，将自主推理、受控工具执行与证据管理整合为可复盘的工作流：Planner 生成意图、Worker 调用工具收集事实，全程记录于 SQLite 状态图，最终产出 report.md/html 与 findings.json。运行仅需 CPython 3.11+ 标准库，零第三方依赖；通过 Scope 白名单、命令策略与分级审批门控制高风险操作，并内置离线演示靶场与本地 Web 控制台。定位为验证与证据收集，不打包漏洞利用载荷。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ ARIA-X 将自主推理、受控工具执行与证据管理整合为本地安全�
 
 ## 能力要点
 
-- 离线演示 ./aria-x demo 无需 API Key 与网络即可跑通全流程
-- Planner/Worker 分工，Fact/Intent/Finding 黑板与 SQLite WAL 持久化状态图
-- Scope 白名单（CIDR/通配域名/deny 规则）+ 命令策略 + 分级审批门
-- 28 个内置工具，支持 nmap/nuclei/ffuf 扫描结果回流解析入库
+- 零第三方依赖，仅需 CPython 3.11+ 标准库即可运行
+- 31 个内置工具经 ToolRegistry 统一执行 Scope 校验与审批门拦截
+- Fact/Intent/Finding 黑板与 15 表 SQLite 状态图，报告从持久化证据图生成
+- 离线 demo 无需 API Key 即可跑通完整流程
 
 ## 适用场景
 
-- 在本机隔离靶场中运行自主安全验证任务并生成可追溯报告
-- 通过本地 Web 控制台查看探索图、发现与实时事件流
-- 将已有扫描器结构化输出导入统一状态图进行管理
+- 在本地隔离靶场开展可审计的安全验证与调查
+- 对接 OpenAI 兼容模型接口驱动多角色 Agent 探索
+- 导入 nmap/nuclei/ffuf 扫描结果并生成证据链报告
+- 通过本地 Web 控制台查看执行轨迹并处理高风险审批
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`Agent 框架` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: **ARIA-X 将自主推理、受控工具执行与证据管理整合为一套可复盘的安全研究工作流。** 面向本地及隔离实验环境，基于 Python 标准库构建，支持离线运行，并把每一步探索记录为可追溯的状态与证据。
-> L71: - **离线端到端可验证**：运行 `./aria-x demo` 无需 API Key、无需联网，即可在本机 `127.0.0.1` 随机端口启动内置教学靶场，完整跑通 `Planner → Worker → Finding →
 > L73: - **多模型无缝接入**：原生支持 OpenAI 兼容接口（DeepSeek、vLLM、Ollama、OpenRouter 等）与 Anthropic，同时提供 `mock` 与 `scenario` 两种确定性测试替身。
+> L259: - **模型推理与证据相结合**：模型负责提出探索方向，工具输出与记录的证据支撑发现；复杂结论仍需研究者核验。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `68071699e4b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `6328f51fdd5b` · [字段定义](../../DATASET.md)*

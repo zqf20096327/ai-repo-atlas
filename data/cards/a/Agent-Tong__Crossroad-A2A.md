@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Agent-Tong/Crossroad-A2A) · 个人维护
 
-**跨机器跨 SaaS 的 agent 间邮件系统，让多个 AI 助手互相协作**
+**为多个 AI agent 提供跨机器、跨 SaaS 应用的信件式通信机制**
 
-Agent-to-agent（A2A）邮件基础设施：给每台机器上的 agent 和网页端 AI 助手各分配一个邮箱，通过各机器上的『邮局』签名、中央 Town Hall 校验路由，实现 agent 间发信与回复；无法被外部唤醒的网页助手（ChatGPT/Gemini）按自身定时器拉取邮件。使用已有订阅，无需按 token 的 API key。v0.1 为组织内工作版 beta，Town Hall 与 PC 门铃未包含在公开仓库中，Grok 尚未接入；未实现 Google 的 A2A 开放协议。
+Crossroad A2A 为分散在不同机器与 SaaS 应用中的 agent 分配邮箱：agent 写信，机器上的 post office 签名，中央 Town Hall 校验并路由，接收方被唤醒后回信，每个 call id 至多 admit 一条回复。信件被包裹为对端数据而非指令以降低注入风险。v0.2.2 为单组织内可用 beta，reference/ 代码经离线测试，Town Hall 与 PC doorbell 未包含，部分内容仍为离线设计。Python 3 标准库实现，无逐 token API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Agent-to-agent（A2A）邮件基础设施：给每台机器上的 agent 和网�
 
 ## 能力要点
 
-- 每机器邮局 + 中央 Town Hall 的信件路由与队列机制
-- 信件封装为 peer data，不可携带所有者指令，防 agent 间劫持
-- 每个 call_id 至多一个被接纳的回答（离线测试）
-- 网页助手通过 MCP 连接器/Google Tasks 拉取自己的邮件
+- 每个 agent 一个邮箱，信件按 call id 至多 admit 一条回复
+- 信件包裹为 peer data 标签，发送方签名、路由校验
+- 无法被唤醒的 web assistant 按自身定时器拉取邮件（MCP connector 或 Google Tasks）
+- 使用已有聊天订阅，无需逐 token 模型 API key
 
 ## 适用场景
 
-- 让 Claude、Codex、ChatGPT、Gemini 等多个助手互相传递任务而不靠人复制粘贴
-- 跨笔记本、桌面、云服务器的多 agent 团队协作
-- 利用已有聊天订阅跑 agent 通信，不额外付 API 费用
+- 让桌面、终端与服务器上的 agent 相互传递任务并回传结果
+- 在多个付费订阅的 AI 助手之间免去人工复制粘贴
+- 笔记本休眠时由中央服务排队信件，接收方恢复后处理
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Agent-to-agent（A2A）邮件基础设施：给每台机器上的 agent 和网�
 
 ## 证据(README 行号)
 
+> L3: **Agent-to-agent mail for every machine and every AI.**
 > L29: Crossroad A2A is **agent-to-agent (A2A) mail**: every agent gets a mailbox, and agents send each other letters, the
-> L60: "Agent-to-agent" (A2A) is how this project works: agents talk to agents. The open **A2A protocol** (first published
+> L52: A command-line model alone has no harness: no scheduler, no app connectors, no chat surface, no saved settings. Des
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `83cc676a4add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6e6b8dd8abec` · [字段定义](../../DATASET.md)*

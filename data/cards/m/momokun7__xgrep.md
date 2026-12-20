@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/momokun7/xgrep) · [官网](https://crates.io/crates/xgrep-search) · 个人维护
 
-**带 MCP 服务器的索引式代码搜索引擎，供人类与 AI agent 使用**
+**给开发者的三 gram 索引代码搜索引擎，内置 MCP 服务 AI 工具**
 
-Rust 编写的命令行代码搜索工具 xg：首次搜索时自动构建 trigram 倒排索引，重复搜索时命中索引实现毫秒级响应；另提供 --find 文件查找、tree-sitter 语法感知（outline/定义/引用/repo map，覆盖 7 种语言）、git 集成（--changed/--in-diff/--log）与面向 LLM 的 Markdown 输出格式。内置 MCP 服务器（xg serve），向 Claude Code、Cursor 等 AI 编码工具暴露 search、find_references、repo_map 等工具，带分页、token 预算与会话去重。已知限制：单字符查询绕过索引、默认跳过 >10MB 与二进制文件、广泛分布的模式下索引收益下降。通过 cargo/npm/pip 或预编译二进制安装。
+Rust 编写的索引式代码搜索工具：首次搜索时自动构建 trigram 倒排索引，后续重复搜索以毫秒级返回；`--find` 模式定位文件，`--format llm` 输出 token 截断的 Markdown 结果。通过 `xg serve` 暴露 MCP 服务（search、find_definitions、outline、repo_map 等工具），供 Claude Code、Cursor 等 AI 编码工具调用。语法感知功能依赖 tree-sitter（Rust/Python/JS/Go/Java/C/C++/Ruby），npm 与 pip 包默认不含。宽泛分布的模式可能慢于逐行扫描工具。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Rust 编写的命令行代码搜索工具 xg：首次搜索时自动构建 trigr
 
 ## 能力要点
 
-- trigram 倒排索引，重复搜索在实测中达毫秒级响应
-- 内置 MCP 服务器（xg serve），提供 search/outline/repo_map 等 10 个工具
-- tree-sitter 语法感知：定义、引用、代码块展开（Rust/Python/JS/TS/Go/Java/C/C++/Ruby）
-- LLM 优化输出：语言标签、上下文行、token 感知截断
+- trigram 倒排索引，重复搜索毫秒级返回，索引体积约为源码 8%
+- 内置 MCP 服务器，提供 10 个搜索/语法/文件读取工具，按 max_tokens 截断
+- --changed/--since/--in-diff 等 git 感知搜索与 .gitignore 支持
+- 支持 cargo/npm/pip 三种安装方式及 Releases 预编译二进制
 
 ## 适用场景
 
-- 在大型代码库上反复搜索时用索引加速定位代码
-- 为 Claude Code / Cursor 等 AI 编码工具接入快速代码搜索
-- 查找文件、定义与引用，生成代码库结构图
+- 对同一大型代码库反复执行代码搜索
+- 为 Claude Code/Cursor 等 AI 编码工具提供快速索引搜索
+- 快速定位项目中的文件（替代 fd/find）
+- 在 git diff 或提交历史中搜索变更内容
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+ · 领域:开发者工具/代码搜索
 
 ## 证据(README 行号)
 
 > L8: Ultra-fast indexed code search engine with MCP server for AI coding tools.
-> L16: - **MCP server** — built-in Model Context Protocol server for AI coding tools (Claude Code, Cursor, etc.)
-> L95: xgrep runs as an MCP server, giving AI coding tools fast indexed search.
+> L10: Pre-builds a trigram inverted index, then searches in milliseconds. Designed for repeated searches on large codebas
+> L98: xgrep runs as an MCP server, giving AI coding tools fast indexed search.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `395e358686cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e5ebad9567f3` · [字段定义](../../DATASET.md)*

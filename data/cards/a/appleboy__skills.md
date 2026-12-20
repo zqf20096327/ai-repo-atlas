@@ -2,9 +2,9 @@
 
 ⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/appleboy/skills) · 个人维护
 
-**面向 Claude Code/Codex 的 agent 技能插件集合**
+**面向 Claude Code 与 Codex 的 Agent 技能插件集合**
 
-由 appleboy 维护的 Agent Skills 集合，以插件市场（marketplace）形式分发，通过 /plugin 命令或 CLI 安装到 Claude Code 与 Codex 中。收录 7 个技能，覆盖提交信息生成、Copilot/Codex 单轮审查修复循环、提示词审计与重写、PR 描述准备与 AI 署名披露、功能规划文档生成、变更分级判定等开发工作流环节。各插件由宿主工具分别管理，更新需刷新市场并逐个升级插件。
+以插件市场形式分发的 Agent 技能集合，包含 commit-message、copilot-review、codex-review、prompt-audit、pr-prepare、plan-feature、classify-change 七个技能，覆盖提交信息生成、代码审查循环、提示词审计、PR 准备与功能规划等开发环节。通过 Claude Code 的 /plugin 命令或 Codex CLI 的 plugin 子命令安装与更新，各工具独立管理插件，更新后需重启或新开会话加载技能指令。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 以 marketplace 形式分发，Claude Code 与 Codex 各自独立安装
-- 7 个技能覆盖提交信息、代码审查、提示词审计、PR 准备等开发流程
-- copilot-review/codex-review 支持配合 /loop 循环重复执行
+- 7 个开发流程技能，含提交信息生成与 PR 准备
+- 支持 Claude Code 与 Codex 两种插件管理通道
+- copilot-review/codex-review 技能可配合 /loop 重复执行
+- 提供插件市场的添加、安装、更新与列表命令
 
 ## 适用场景
 
-- 在 Claude Code 或 Codex 会话中安装提交信息生成与代码审查技能
-- 用 prompt-audit 按六要素审计并重写提示词
-- 用 pr-prepare 生成带 AI 署名披露的 PR 描述
+- 在 Claude Code 中按规范生成 commit message
+- 对代码变更执行单轮 AI 审查并循环修复
+- 编码前生成功能计划文档并衔接 PR 准备
 
 ## 场景标签
 
-`提示工程` `代码审查` · 领域:Agent 开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: Agent Skills Collection.
+> L10: Claude Code and Codex manage plugins separately. Install or update the plugins in each tool you use. Each plugin in
 > L69: |Skill|Description|
 
 ## 星数曲线
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `74a38cc5ada1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `58e3f1be2624` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LuxorLabs/jardinero) · [官网](https://jardinero.dev) · 组织维护
 
-**常驻自主 AI 工程师：看日志、做工单、维护 PR，产出均回 Pull Request**
+**自托管常驻 AI 工程师：看日志、做工单、推进 PR**
 
-Jardinero 是一个自托管的 AI 编排服务，面向希望代理持续维护代码仓库的开发团队。它本身不运行模型 agent，而是编排外部 Codex（ChatGPT 登录或 OpenAI API key）在 Tenki/Freestyle/Daytona 提供的一次性 VM 沙箱中执行任务。功能有三：定时读 Grafana/Loki 遥测并修复错误、实现指派的 Linear 工单、维护 PR 回应评审。工作流为五个状态机，状态存于 SQLite，结果以 PR 交人审阅。需要 Node 24、pnpm、公网 HTTPS 与 GitHub App；每轮运行产生 VM 与 token 费用。
+自托管的编排器，对代码库做三类工作：定时经 Grafana/Loki 读生产日志并对有把握的错误开修复 PR；认领 Linear 工单，在隔离沙箱中实现、跑测试并迭代到验证器通过；在 PR 上应答评审、修复失败检查。每次产出都是供人评审的 PR。本体不运行模型，编排外部 agent；依赖 GitHub App、webhook 可达的公网 HTTPS、沙箱 VM 提供方与 Codex 凭证，每次运行消耗 VM 与 token 费用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Jardinero 是一个自托管的 AI 编排服务，面向希望代理持续维护
 
 ## 能力要点
 
-- 三大职责：日志审查（Grafana/Loki）、Linear 工单实现、PR 维护
-- 每个任务在 Tenki/Freestyle/Daytona 一次性 VM 沙箱中运行，结果以 PR 返回
-- 五个状态机工作流（RequestRouter/LinearImplementer/FixImplementer/PrMaintainer/LogReviewer），状态存 SQLite
-- 提供 Compose 单机与 Kubernetes kustomize 两种部署示例，自带运营面板
+- 三种工作流：日志修复、Linear 工单实现、PR 维护，均为五状态机工作流
+- 每个任务在一次性隔离沙箱 VM 中运行，结果以 PR 交付
+- 可从 Discord、Linear、GitHub 或仪表盘交互
+- 仪表盘汇总每次运行的 Codex token 与 VM 成本
 
 ## 适用场景
 
-- 让常驻 AI 代理监控生产日志并对可确认的错误开出修复 PR
-- 把 Linear 工单指派给代理，由其写码、跑测试并提交 PR
-- 在 PR 上标记代理，让它回复评审意见、修复失败的检查
+- 让 AI 认领 Linear 工单并产出待评审的 PR
+- 自动筛查生产日志中的真实错误并发起修复
+- 在 PR 上自动回应评审意见、修复失败检查
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Jardinero 是一个自托管的 AI 编排服务，面向希望代理持续维护
 
 ## 证据(README 行号)
 
+> L3: # Jardinero: the always-on AI engineer for your repositories
 > L32: Jardinero orchestrates agents; it does not run them itself. This is what you have to have; `docs/setup.md` is how t
-> L40: |Codex auth|A ChatGPT/Codex login, or an OpenAI API key.|
-> L68: Every piece of work is an instance of one of five workflows, each a state machine: **RequestRouter**, **LinearImple
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2382f1af0395` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `255c2db1b616` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HarvardMadSys/freeinference_agentic_trace) · [官网](https://agent-traces.freeinference.org/) · 组织维护
 
-**人类驱动 Agent 工作负载的大规模追踪数据集与论文复现工件**
+**面向研究者的 Agent 工作负载追踪数据集与论文复现工件**
 
-论文《From Requests to Sessions》的数据集与复现仓库：采集 16 周 FreeInference 平台上 12,002 个编码/助手 agent 会话（267 个账户、209B 输入 token、118 万次 LLM 请求、121 万次工具调用），记录请求时序与延迟、模型与匿名化 provider、token 用量、工具调用及块级前缀哈希（可重放 KV-cache 复用）；不发布任何消息/提示词/工具结果文本。数据托管于 Hugging Face，提供原始 JSONL（约 108GB）与 Parquet 表（约 9GB）两种表示，含前缀缓存模拟代码与论文图表复现流程。面向系统与 LLM 服务方向的研究者。
+收录论文《From Requests to Sessions》的数据集与复现工件：16 周内 12,002 个 Agent 会话、约 1.19M LLM 请求与 1.21M 工具调用的追踪数据，涵盖请求时延、模型与匿名化提供方、token 用量、工具定义与调用、前缀哈希等元数据，不含消息与提示词文本。数据托管于 Hugging Face，提供约 108GB 原始 JSONL 与约 9GB Parquet 两种格式，附带下载、转换与论文图表复现脚本。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 12,002 个 agent 会话 / 209B 输入 token / 1.2M 请求的追踪数据
-- 块级前缀哈希支持 KV-cache 复用重放与前缀缓存模拟
-- 提供 Raw JSONL（约 108GB）与 Parquet 表（约 9GB）两种数据表示
-- make 流水线复现论文图表与缓存模拟
+- 12,002 个 Agent 会话 / 209B 输入 token / 1.2M 工具调用的追踪数据
+- JSONL（约108GB）与 Parquet（约9GB）两种数据表示
+- 附带 prefix-cache 回放与成本仿真、论文图表复现代码
+- 数据经匿名化：不发布消息文本、提示词与原始标识符
 
 ## 适用场景
 
-- 研究 agent 工作负载的会话级特征以指导服务系统设计
-- 重放/评估 LLM 服务的前缀缓存与成本策略
-- 复现论文中的分析图表与模拟结果
+- 研究 Agent/LLM 服务工作负载的时延与请求特征
+- 复现论文中的分析与图表
+- 做 KV-cache 前缀复用相关的仿真实验
 
 ## 场景标签
 
- · 领域:系统研究/LLM 工作负载分析
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L15: This repository contains the dataset and reproducibility artifacts for
-> L31: The dataset is hosted on Hugging Face:
+> L29: ## Dataset
+> L16: **From Requests to Sessions: A Large-Scale Characterization of Human-Driven Agentic Workloads**.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `21fad7960ead` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3c7edbbff218` · [字段定义](../../DATASET.md)*

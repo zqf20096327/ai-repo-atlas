@@ -2,15 +2,15 @@
 
 ⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/doveide/dove) · [官网](https://doveide.com/) · 组织维护
 
-**内置 agent 团队的原生 Rust 代码编辑器，面向开发者**
+**内置多 Agent 团队的原生 GPU 代码编辑器**
 
-用 Rust 编写、GPU 绘制的原生桌面 IDE，内置 agent 团队 Flock：接收任务后可拆分给多个各带模型与角色的 worker 并行工作，运行构建、测试与浏览器验证，产出以 PR 形式呈现的变更供逐行审阅。提供可视化编排的 Flock flows（拖拽节点、分支、循环、预算门控）、真实 Chromium 驱动验证、调试器会话、窗口操作、MCP 与本地 whisper.cpp 语音输入。支持 Claude、ChatGPT、GitHub Copilot、Gemini 等 90+ provider 或本地模型。当前仅支持 Windows 10/11（macOS 安装命令另给出），Apache-2.0 许可。
+用 Rust 编写、GPU 渲染的桌面 IDE，含 Code/Agents/Changes/Run 四个视图。内置 Flock agent 系统：由 lead 规划任务、拆分给多个专职 worker 并行执行，支持在可视化 Flows 画布上以节点图编排团队，每个编辑以 PR 式 diff 逐 hunk 审查。可接入 95+ AI 提供商（API key、订阅登录或本地服务器），无需注册账号。提供 Windows/macOS/Linux 安装包，也可从源码构建；macOS ARM64 需 macOS 11+，Windows 需 10 (1703)+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 agent 团队并行写代码、跑测试与浏览器验证，变更以 PR 形式审阅
-- Flock flows 可视化编排：拖拽 agent 节点、分支、循环与预算门控
-- 接入 90+ provider，可按角色选模型并统计花费；支持本地模型
-- 本地 whisper.cpp 语音听写与 MCP 服务器支持
+- Flock 多 agent 编排：任务看板、实时 transcript、费用追踪与 Guards 异常监视
+- Flows 可视化画布编排 agent 团队，flows 可提交到 .dove/flows 与仓库共享
+- 接入 95+ AI 提供商，含本地 Ollama/llama.cpp 与 OpenAI 兼容端点
+- 内置 DAP 调试器、8 个测试运行器、SSH/WSL 远程项目与 MCP 服务器支持
 
 ## 适用场景
 
-- 让 agent 团队并行实现一个功能并自动跑测试
-- 在画布上编排多 agent 工作流并按预算运行
-- 用已有订阅或 API key 驱动 AI 写代码，不另建账号
+- 让多 agent 团队并行完成功能开发并逐 hunk 审查改动
+- 在编辑器内统一跑构建、测试、调试并一键交给 agent 修复
+- 用本地模型端点做 AI 辅助编码，不上传凭据到第三方
+- 通过 flock CLI 在终端里复用同一 agent 运行时
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: dove is a native desktop IDE written in Rust and drawn on the GPU. Its agent, **Flock**, takes a
-> L18: It uses the AI you already pay for. Sign in with Claude, ChatGPT, GitHub Copilot, Gemini or any of
-> L63: Ask for a feature and the lead agent plans it. When parts can run in parallel it hands them to
+> L28: **dove** is a native desktop IDE written in Rust and rendered on the GPU. Four focused views — **Code**, **Agents**
+> L30: Its built-in agent system, **Flock**, plans a task, splits parallel work across specialist workers, runs your build
+> L108: Open **Settings › AI and models** (`Ctrl+,`) to connect any of **95+ providers** — Claude, ChatGPT, GitHub Copilot
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `7916639d837d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dbb20cfe9524` · [字段定义](../../DATASET.md)*

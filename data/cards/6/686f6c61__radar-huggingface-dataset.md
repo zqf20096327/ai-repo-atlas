@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护
 
-**HuggingFace 模型开源数据集：元数据、许可分类与下架记录**
+**西语策展的 HuggingFace 模型开放数据集：元数据、许可、下架档案**
 
-由 HF//RADAR 生成的版本化开源数据仓库，收录 237,652 个 Hugging Face 模型的规范化元数据、三类许可分类、每日 likes/下载量时间序列、被移除与改名模型记录，以及每个模型的西班牙语技术卡片（93% 有英文版）。每日三次增量更新，数据以 Parquet 表、按模型的 JSON/Markdown 文件、bulk JSONL 与 manifest 四种形态提供，可用 pandas、DuckDB、Polars、datasets 等工具读取；技术卡片由语言模型基于 model card 与网络来源撰写，README 提示可能含错。
+由 HF//RADAR 自动生成的版本化开放数据集，收录 Hugging Face Hub 上 240,756 个模型的规范化元数据、许可三分类（oss/non-commercial/unknown）、每日 likes 与下载时序、20,183 条已下架模型档案（tombstones）与 9,074 条改名记录，并为每个模型生成西语技术卡片（92% 附英译）。数据以 Parquet 六表、按模型 JSON/MD 文件、bulk JSONL 与 manifest 四种形态发布，每日三次增量更新，CI 校验模式一致性，SHA-256 供下载核验。生成方为流水线而非交互应用，卡片由语言模型撰写并自述可能含错。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 6 张 Parquet 表覆盖元数据、指标时间序列、西/英卡片、下架 tombstones 与改名记录
-- 记录 hub 不公开的模型下架（19,720 条）与改名（8,944 条）事件
-- license_family 将许可分为 oss / unknown / non-commercial 三类
-- 每块数据附 manifest.json 含 SHA-256，每轮更新有编号 release 可复现
+- 六张 Parquet 表覆盖元数据、时序指标、双语文案、下架与改名记录
+- license_family 三分类许可归类，可用 list_contains 过滤
+- tombstones 保留 hub 不公告的下架模型及其生命周期模式
+- manifest.json 含每表大小与 SHA-256，CI 校验与每小时失效检查
 
 ## 适用场景
 
-- 分析 Hugging Face 上模型发布的组织、许可与规模分布
-- 追踪模型热度趋势（likes、30 天下载、trending score）
-- 查询已从 hub 消失的模型的历史数据与生命周期
-- 用 DuckDB/SQL 按格式（GGUF 等）筛选下载增长最快的模型
+- 用 pandas/DuckDB 分析 Hugging Face 生态的发布与许可趋势
+- 追踪某模型的 likes/下载历史或下架、改名事件
+- 为模型挑选工作流查找西语或英语的技术说明卡片
 
 ## 场景标签
 
- · 领域:AI/数据集与知识聚合
+ · 领域:AI 生态/开放数据
 
 ## 证据(README 行号)
 
 > L10: Dataset abierto y versionado sobre los modelos que se publican en Hugging
-> L14: inglés.
 > L48: La API de Hugging Face responde cómo está un modelo hoy. Este dataset permite
+> L196: - **Fichas.** Las redacta un modelo de lenguaje a partir de la model card y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `76dd3f7cf082` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `769eee33259f` · [字段定义](../../DATASET.md)*

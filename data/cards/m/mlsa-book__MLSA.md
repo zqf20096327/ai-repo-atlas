@@ -2,9 +2,9 @@
 
 ⭐ 24 · TeX · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mlsa-book/MLSA) · [官网](https://www.mlsabook.com) · 个人维护
 
-**机器学习生存分析开源电子书（CC BY-NC-SA 4.0）**
+**生存分析机器学习的电子版教科书（免费开放阅读）**
 
-由 Bender 与 Sonabend 撰写的《Machine Learning for Survival Analysis》书籍配套仓库，提供该书电子版内容，声明电子版永久免费开放（CC BY-NC-SA 4.0 许可），出版后将持续修订勘误。仓库支持通过 issue 报告错误与建议新内容，接受社区贡献，贡献者可能在在线版前言中被致谢，并附引用格式（含 BibTeX）供学术引用。
+一本由 Bender 与 Sonabend 撰写、Chapman and Hall/CRC 出版的《Machine Learning for Survival Analysis》电子版书籍仓库。电子版以 CC BY-NC-SA 4.0 许可永久免费开放；纸质版另行购买，作者表示出版后会持续修订勘误。读者可通过 GitHub issue 报告错误或建议新内容，贡献者可列入在线版前言致谢，贡献前需阅读行为准则。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 书籍电子版免费开放获取（CC BY-NC-SA 4.0）
-- 出版后持续更新修正错误
-- 提供 BibTeX 引用格式
-- 通过 issue 接受社区贡献并设行为准则
+- 电子版以 CC BY-NC-SA 4.0 许可永久免费开放
+- 提供引用格式与 BibTeX 引用条目
+- 通过 issue 接收勘误与新内容建议
 
 ## 适用场景
 
-- 系统学习机器学习生存分析方法
-- 学术写作中引用该书内容
-- 报告勘误或建议补充章节内容
+- 学习机器学习在生存分析中的应用
+- 查找该书的规范引用格式（含 BibTeX）
+- 向作者反馈书中错误或建议补充内容
 
 ## 场景标签
 
@@ -39,6 +38,7 @@
 
 > L1: # Machine Learning for Survival Analysis
 > L3: This electronic version will always be free and open access (CC BY-NC-SA 4.0).
+> L13: Bender, Andreas, & Sonabend, Raphael. (2027).
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e4d1fd67eea1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d6bfe270b69e` · [字段定义](../../DATASET.md)*

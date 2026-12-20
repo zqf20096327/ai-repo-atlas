@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Danilqa/kombinat) · [官网](https://kombinat.tech) · 个人维护
 
-**在仓库 markdown 文件中定义例程，让 Claude Code/Codex 等 CLI agent 定时或 webhook 运行**
+**给开发者：从仓库 markdown 文件定时/ webhook 运行 AI agent 例程**
 
-以一个 markdown 文件定义一条例程（frontmatter 设定时与设置，正文为 prompt），合并入仓库即部署。守护进程每 30 秒检查到期例程并启动 agent（claude/codex/任意命令），由 macOS launchd 或 Linux systemd 维持运行；Claude 与 Codex 使用已有订阅登录而非 API key。提供浏览器仪表盘、终端 TUI、SSH/Tailscale 远程访问、超时、预算上限、不重叠运行、补跑与 webhook 触发。面向在自有 Mac/Linux 机器上跑自动化 agent 的开发者，Node 24 环境，无需云端与数据库。
+Kombinat 是一个让 AI 编码 agent 按计划或 webhook 持续运行的守护进程工具：每个例程是仓库中的一个 markdown 文件，提交后即生效。支持 cron、定时或 Linear/GitHub 等 webhook 触发，可指定 Claude Code、Codex 或任意 CLI agent 运行在已有订阅账号上，不产生 API 账单。提供仪表盘与终端界面查看运行历史、token 消耗与收件箱，内置超时、预算、重试、等待用量限额、例程链与审批等守护机制。需 Node 24，仅支持 Mac 与 Linux，无云服务与数据库。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- markdown 文件即例程，git 合并即部署，改动无需重启
-- 支持 claude/codex/任意 CLI agent，使用已有订阅登录
-- 浏览器仪表盘 + 终端 TUI + SSH/Tailscale 远程访问
-- 超时、预算上限、防重叠、错过后补跑（最多回溯 7 天）、webhook 触发
+- 例程以 markdown 文件存在于 git，合并后 5 分钟内生效
+- 支持 Claude Code、Codex 或任意 CLI agent，多订阅账号切换
+- 例程链（startsAfter）、多 run 并行/串行、git worktree 隔离
+- 超时、花费/ token 预算、重试与用量限额等待等守护机制
 
 ## 适用场景
 
-- 夜间自动处理带 agent 标签的 issue 并开 PR
-- 定时巡检生产事故、修复 flaky 测试、清理死代码
-- 通过 Linear/GitHub 的 webhook 触发 agent 例程
-- 家用 Mac 上定时查天气、盯网站变更等个人例程
+- 夜间批量处理 issue、修复 bug 与 flaky 测试
+- 定时监控生产环境并在网站变化时通知
+- 自动化起草 release notes 与移除死代码
+- 通过 webhook 在 Linear/GitHub 事件发生时启动 agent
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: > ✨ Run agents on a schedule or webhook, from markdown files in your repo. On any machine and the plan you already p
-> L175: - `agent` is `claude` (default), `codex` or `command`.
-> L127: - A small daemon checks every 30 seconds which routines are due and starts their agent. It also serves a dashboard
+> L3: > 🏃‍♀️ Run AI agents on a schedule or webhook, from markdown files in your repo. On your Mac or Linux machine, with 
+> L11: - **Any agent.** Claude Code, Codex or any other CLI.
+> L88: A small daemon starts the agents of due routines, serves the dashboard and keeps the run history. See How it works.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `19cfa9e18b9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4f76e0bcd87a` · [字段定义](../../DATASET.md)*

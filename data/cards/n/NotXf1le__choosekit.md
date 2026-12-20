@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/NotXf1le/choosekit) · 个人维护
 
-**给开发者的类型化选择评分库：从文本/图像返回概率分布决策**
+**TypeScript 库：从文本/图像打分有限选项并返回类型化概率决策**
 
-TypeScript 库，对有限选项集合打分并返回带概率分布的类型化决策：利用模型在区分选项的 token 分支上的条件对数概率进行评分，支持 labels 与 minimal-prefix 两种模式，结果不可变且无状态调用。后端支持 llama.cpp、Ollama 与 OpenRouter，图像输入支持 PNG/JPEG/WebP（需模型支持视觉）。另提供只含 choose/chooseMany 工具的 MCP 服务器，供 Claude Code、Codex、OpenCode 使用。无运行时依赖、无遥测，要求 Node.js 20+。
+choosekit 是一个 TypeScript 库（另带 MCP server），对调用者提供的有限选项集合，利用模型在各候选分支上的条件 token log 概率打分，返回选中的 key 与归一化概率分布。支持文本与图像输入（PNG/JPEG/WebP），提供 llama.cpp、Ollama、OpenRouter 三种后端及自定义 Scorer 接口；面向需要在已知选项中让 agent 做路由、审批、分类等决策的开发者。返回概率仅做归一化，非校准的正确性估计；要求 Node.js 20+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ TypeScript 库，对有限选项集合打分并返回带概率分布的类型化
 
 ## 能力要点
 
-- 基于条件对数概率的选项评分，返回归一化概率分布
-- 三种后端：llama.cpp / Ollama / OpenRouter，均支持图像输入
-- 提供 MCP 服务器（choose/chooseMany 只读工具）
-- labels（最多 20-26 选项）与 minimal-prefix（llama.cpp 专属）两种评分模式
+- 基于 token 条件 log 概率对有限选项打分并归一化为概率分布
+- llama.cpp/Ollama/OpenRouter 三后端，支持图像输入与 chooseMany 并发多问题
+- 提供 choosekit-mcp 只读 MCP server（choose/chooseMany 工具）
+- 无遥测、无运行时依赖，支持自定义 Scorer 接口
 
 ## 适用场景
 
-- 为 agent 实现动作批准/拒绝、消息路由、工具选择的类型化决策
-- 对多张截图做状态分类（加载中/就绪/错误）
-- 在同一上下文上并发问多个独立问题（chooseMany）
-- 通过 MCP 在 Claude Code/Codex/OpenCode 中调用选择能力
+- agent 在审批/拒绝、消息路由、工具选择等已知选项间做决策
+- 对截图判定界面状态并输出概率分布
+- 通过 MCP server 让 Claude Code 等调用选择工具
 
 ## 场景标签
 
- · 领域:LLM 工具库/Agent 基础设施
+ · 领域:LLM 基础设施/推理工具
 
 ## 证据(README 行号)
 
 > L3: `choosekit` scores a finite set of choices and returns a typed decision with a probability distribution.
-> L55: `choosekit-mcp` provides read-only `choose` and `chooseMany` MCP tools through llama.cpp, Ollama, or OpenRouter for
+> L47: `choosekit` scores choices using the model's conditional log probabilities at the token branches that distinguish t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `b496c3f93c23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a013d1df7254` · [字段定义](../../DATASET.md)*

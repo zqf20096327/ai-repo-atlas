@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/quotentiroler/mcp-generator-4.x) · [官网](https://quotentiroler.github.io/mcp-generator-4.x/) · 个人维护
 
-**从 OpenAPI 规范生成 FastMCP 4 MCP 服务器的代码生成器**
+**为开发者从 OpenAPI 规格生成 FastMCP 4.x 服务器**
 
-面向开发者的 CLI 代码生成器：读取 OpenAPI 3.0.x/3.1.x/Swagger 2.0 规范（JSON/YAML），用纯 Python 客户端生成器产出模块化的 FastMCP 4 MCP 服务器，包含 JWT/JWKS 验证、OAuth2 流程、中间件栈（timing/logging/cache/auth）、自动测试与本地服务器注册表。AI 客户端（如 Claude Desktop）通过 STDIO/HTTP 连接生成的服务器以调用 REST API。需 Python 3.11+，可选特性（存储/缓存/资源/A2A 等）默认关闭，可加参数启用。
+读取 OpenAPI 3.0/3.1 或 Swagger 2.0 规格文件，生成 FastMCP 服务器 Python 包，将每个 API 操作暴露为 MCP 工具。生成物包括按 API tag 划分的子服务器、类型化 API 客户端、认证与日志中间件、运行时配置文件、Dockerfile 和 pytest 测试套件。需 Python 3.11+，纯 Python 实现无需 Java/Node.js 运行时；支持 STDIO 与 Streamable HTTP 传输，可选 JWT/OAuth2 认证、存储缓存、OpenAPI Overlay、A2A 适配器等开关。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 OpenAPI 3.0/3.1/Swagger 2.0 生成模块化 FastMCP 4 MCP 服务器
-- JWT/JWKS 验证、OAuth2 流程与多认证组合支持
-- 可选启用缓存、MCP 资源模板、MCP Apps UI、A2A agent 等特性
-- generate-mcp/register-mcp/run-mcp CLI 命令链与本地服务器注册表
+- 从 OpenAPI/Swagger 规格生成带类型化客户端的 MCP 服务器
+- 每个 OpenAPI tag 生成一个子服务器，挂载在命名空间下
+- 支持 STDIO 与 Streamable HTTP 传输及令牌转发
+- 可选生成存储、缓存、MCP Apps、Overlay、A2A 适配器
 
 ## 适用场景
 
-- 把现有 REST API 封装成 MCP 服务器供 Claude 等 AI 客户端调用
-- 为生产环境 API 生成带认证中间件的 MCP 工具
-- 用 MCP Inspector 调试与测试生成的服务器
+- 把已有 REST API 快速暴露为 MCP 工具供模型调用
+- 为多个内部 API 批量生成可测试的 MCP 服务器
+- 按 tag 组织大规模 API 的 MCP 工具命名空间
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: Transform any OpenAPI specification into a production-ready Model Context Protocol (MCP) server with enterprise-gra
-> L16: MCP Generator 4.x is an advanced code generator that automatically creates FastMCP 4 servers from OpenAPI 3.0.x/3.1
+> L9: MCP Generator reads an OpenAPI 3.0, OpenAPI 3.1 or Swagger 2.0 specification (JSON or YAML)
+> L10: and writes a FastMCP server that exposes each API
+> L13: Dockerfile and a test suite. Generated servers target FastMCP 4 by default and FastMCP 3 with
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `3006628a8afc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `f8df16b5ec68` · [字段定义](../../DATASET.md)*

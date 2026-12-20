@@ -2,9 +2,9 @@
 
 ⭐ 23 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/AgentHosting.Cli) · 组织维护
 
-**Microsoft 官方 CLI：以代码方式开发和管理 Copilot Studio 代理**
+**开发者用 CLI：以代码方式定义和管理 Copilot Studio 代理**
 
-Microsoft.Agents.Hosting.CLI（msagent）将本地开发工作流与 Microsoft Copilot Studio 连接：把代理与工作流定义为代码，支持创建、更新代理，认证与环境管理，测试评估与部署，从而在 Copilot Studio 之上应用 SDLC/ALM 实践。当前处于 Public Preview，功能可能变更；本地测试会调用真实 Copilot Studio 运行时并可能消耗 Copilot Credits；内置遥测可通过命令关闭。以 .NET 工具分发，需 .NET 10 SDK（含两个运行时）。
+Microsoft.Agents.Hosting.CLI（msagent）将本地开发工作流与 Microsoft Copilot Studio 连接，支持把代理与工作流定义为代码，在本地创建、更新代理并与使用 Copilot Studio UI 的开发者协作，对连接管理、代理测试与评估、部署变更应用 SDLC/ALM 实践。提供认证配置、环境选择、代理创建等命令，可搭配可选的编码助手插件。当前为 Public Preview，功能可能变更；本地测试调用真实 Copilot Studio 运行时并消耗 Copilot Credits。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Microsoft.Agents.Hosting.CLI（msagent）将本地开发工作流与 Microsoft C
 
 ## 能力要点
 
-- 以代码定义代理与工作流，并与 Copilot Studio UI 协同
-- 多环境认证配置管理（profile 创建/选择/清除）
-- 代理创建、部署、评估、发布的命令行流程
-- 内置遥测可查看/禁用/启用
+- 代理与工作流定义为代码，支持 SDLC/ALM 管理
+- 多认证配置管理（创建/选择/删除 profile，免 token 元数据查看）
+- 可选 msagent-assistant 插件为编码助手提供引导式工作流
+- 遥测可通过命令或环境变量关闭
 
 ## 适用场景
 
-- 把 Copilot Studio 代理纳入版本控制与 SDLC 流程
-- 团队以代码方式协作开发代理并与 UI 用户配合
-- 本地命令行创建、测试并发布代理
+- 把 Copilot Studio 代理开发纳入代码版本管理与 CI 流程
+- 团队中代码方式与 UI 方式协作管理同一代理
+- 本地创建代理后部署、评估并发布到 Copilot Studio
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发者工具/Agent 开发管理
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `10f6c1cefbf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dd692c2ac634` · [字段定义](../../DATASET.md)*

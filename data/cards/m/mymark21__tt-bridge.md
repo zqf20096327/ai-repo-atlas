@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mymark21/tt-bridge) · 个人维护 · 中文 README
 
-**让 Claude Code 等 Agent 直接接管用户浏览器的 CLI 与 Chrome 扩展**
+**让 Claude Code、Codex 等 Agent 接管本机 Chrome 的桥梁**
 
-由个人开发者 Terry Tang 开源的浏览器控制桥接工具，含 CLI 与 Chrome 扩展两部分：AI Agent 通过 CLI 命令（open/eval/click/screenshot 等）接管用户当前 Chrome 窗口的登录状态、cookie、滚动、点击与输入，无需反复授权；支持以 workspace 隔离自动化任务。安装方式为从 GitHub Release 下载 zip 解压后 npm install -g .，并手动加载扩展，README 明确警告不要使用 npm 上的同名包。面向使用 Claude Code、Codex、Cursor 等 Agent 产品的开发者。
+由 Chrome 扩展、本机 daemon 和 CLI 三部分组成：AI Agent 通过 CLI 发命令，daemon 在 127.0.0.1 上校验 token 并路由到扩展，扩展经 chrome.debugger（CDP）操作用户当前打开的 Chrome，复用登录态与扩展。支持目标锁定、多 Profile 切换、原生键盘输入、视口仿真、截图、Cookie 掩码查看与站点经验库。需 Chrome 与 Node.js ≥18，从 GitHub Release zip 安装，不含云端服务。CC BY-NC 4.0 许可，商业使用需单独授权。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CLI 命令覆盖导航、eval、点击、输入、截图、会话管理
-- 默认操作用户当前可见的 Chrome 窗口，保留登录状态与 cookie
-- 支持 --workspace 隔离自动化任务
-- 面向 Agent 产品的完整安装 Prompt，由 AI 引导用户安装
+- 通过 CDP 接管用户当前 Chrome，复用登录态与扩展，不导出 Cookie
+- instance/window/tab 三层目标锁定，目标离线明确报错
+- CDP 可信键盘输入，支持 Notion、Slate 等富文本编辑器
+- 安全设计：仅绑定回环地址、Bearer token、日志与 Cookie 脱敏
 
 ## 适用场景
 
-- 让 Claude Code 等 Agent 直接在我的浏览器里完成数据采集、填表、发推等任务
-- 复用现有登录态做页面自动化与 RPA
-- 为自动化任务分配隔离 workspace 避免干扰正常浏览
+- 让 Agent 操作依赖已登录账号的后台系统或 SaaS
+- 把网页操作沉淀成可重复的抓取、填表、截图流程
+- 跨多个 Chrome Profile 管理和切换自动化目标
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: > 它干的事情很简单：**你看到什么，AI 就看到什么。** 登录状态、cookie、滚动、点击、输入……AI 全部直接接管，不需要反复授权。
-> L21: 无论你在用 Claude Code、Codex、Cursor、Workbody，还是其他 Agent 类产品，把下面这段话发给它就行：
+> L19: TT Bridge 由三部分组成：一个 Chrome 扩展、一个只监听本机的 daemon、一个给 AI 调用的 CLI。AI 通过 CLI 发命令，daemon 把命令转给扩展，扩展再用 `chrome.debugger`（CD
+> L143: **CLI** 是 AI 实际调用的入口。它只连接本机 daemon，读取 `~/.config/tt-bridge/token`，把命令以 JSON 发出去。
+> L197: - 这是免费核心。云端同步、团队共享、托管站点包、远程中继、审计 / SSO / RBAC、编排、录制回放等商业功能不在这个仓库里。公开版会持续移植免费功能和安全修复，边界见 PORTING.md。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d7c1023fadb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `84858456df46` · [字段定义](../../DATASET.md)*

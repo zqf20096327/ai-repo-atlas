@@ -2,9 +2,9 @@
 
 ⭐ 22 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/snapmeasureai/website) · [官网](https://snapmeasureai.com/) · 组织维护
 
-**面向产品的 3D 人体测量 API：两张照片生成 100+ 尺寸**
+**两张照片生成 100+ 人体尺寸与 3D 模型的商业 API**
 
-商业 SaaS/REST API 服务：用户在产品内拍摄正面与侧面两张照片，提交后返回 100+ 项人体测量数据与可导出为 OBJ 的一万点 3D 人体网格模型，平均误差 1.6 cm，处理时间少于 10 秒。面向健身、制服、服装零售等平台的开发者与企业，提供白标嵌入、自定义测量集、专属区域服务器部署；照片处理后删除。基于 Cambridge 研究与两项已授权专利。README 未给出本地安装或源码构建途径，仅提供线上 demo 与联系接入。
+SnapMeasureAI 提供基于两张普通手机照片的 3D 人体扫描服务：一次 API 调用约 5 秒返回 18 项标准尺寸、100+ 项可自定义尺寸、OBJ/glTF 格式 3D 人体模型、原始几何数据与基于自有尺码表的尺码推荐，平均误差 1.6 cm。面向 GLP-1 减重、制服工装、服装定制与健身平台等行业。集成方式为 REST API 与嵌入网页的拍摄 SDK，支持白标与自选 AWS 区域的专属部署；照片仅在内存中处理、不落盘存储。商业闭源服务，需联系获取 API 访问。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 两张照片生成 100+ 项人体测量与 OBJ 格式 3D 网格
-- REST API 集成：输入两张照片与身高，输出测量与模型
-- 白标 3D 查看器嵌入与自定义测量集（JSON 导出）
-- 共享云或客户指定区域的专属服务器部署
+- 两张照片约 5 秒生成 100+ 人体尺寸与 3D 模型（OBJ/glTF）
+- REST API 与网页端拍摄 SDK，支持白标与自选 AWS 区域专属部署
+- 尺码推荐：将用户映射到客户自有尺码表
+- 照片仅在内存中处理，不写入磁盘或日志
 
 ## 适用场景
 
-- GLP-1 减重用户逐次扫描追踪身体变化
-- 制服与工装企业远程为穿着者量体
-- 服装电商获取尺寸推荐与定制数据
+- 服装电商远程量体并给出尺码推荐
+- 减重/健身平台追踪用户体型变化
+- 制服工装远程为穿着者确定尺码
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:零售科技/计算机视觉
 
 ## 证据(README 行号)
 
-> L3:  3D body scanning from two photos, in everyday clothing.
-> L12: Your users take a front and a side photo inside your product. Your system gets back:
+> L5:  100+ body measurements and a 3D body model in about 5 seconds, inside your product.
+> L20: Your users take a front and a side photo inside your product. One API call returns:
+> L43: - **REST API**: two photos and a height in; measurements, a 3D model and sizes out. Developer docs →
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `991477ab3607` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `051db024aed3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · CSS · MIT · 推送 2026-12-18 · [GitHub](https://github.com/agnilem/parley-astro) · [官网](https://parley.startfrom.co) · 组织维护
 
-**面向 AI/SaaS 初创的网站模板（Astro 与 Next.js 双版本）**
+**面向 AI 创业者与 SaaS 团队的 Astro/Next.js 网站模板**
 
-MIT 许可的静态网站模板，为 AI agent 与 SaaS 产品提供落地页、定价页、工作流页、博客（10 篇 Markdown 文章）、联系/等候名单表单等 22 个页面。基于 Astro 7 静态输出，附带的 Next.js 16 版本由脚本从 Astro 源码生成，并用工具逐元素比对两版构建。含 12 个色彩 token 与 16 级字阶的设计系统，支持 prefers-reduced-motion 降级、可选 Sveltia CMS 管理界面、Vercel 一键部署。模板本身不含 AI 功能，需接入自己的表单、统计与服务。
+Parley 是一个 MIT 许可的静态网站模板，提供 Astro 与 Next.js 两个版本（Next.js 版由源码经工具脚本自动生成并逐元素比对校验）。包含 22 个页面路由：首页、定价、博客（Markdown 内容集合）、联系表单、服务条款等；内置 Sveltia CMS 可选管理界面、可配置的表单端点与 Vercel 分析开关，设计系统含颜色令牌、字阶与 CSS spring 缓动，并支持 prefers-reduced-motion 降级。面向 AI 初创公司、SaaS 创始人等需要产品官网的团队，上线前需自行接入表单与分析服务。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ MIT 许可的静态网站模板，为 AI agent 与 SaaS 产品提供落地页、
 
 ## 能力要点
 
-- 22 个页面：落地页、定价、工作流、博客、表单等
-- Astro 7 与 Next.js 16 双版本，脚本自动生成并逐元素比对
-- 可选 Sveltia CMS 静态管理界面（/admin/）
-- 静态输出，无需环境变量即可 Vercel 部署
+- Astro 7 静态输出与 Next.js 16 双版本，含自动生成与比对工具链
+- 22 个页面路由，博客由 Markdown 内容集合驱动并自动生成站点地图
+- 可选 Sveltia CMS 管理界面（/admin/），支持本地与 GitHub OAuth 两种编辑方式
+- 表单与分析通过环境变量按需启用，未配置时不发送任何请求
 
 ## 适用场景
 
-- AI agent / SaaS 初创快速搭建产品官网
-- 带博客与定价页的静态营销站点
-- 需要 Astro 或 Next.js 两种技术栈可选的落地页起点
+- 为 AI/SaaS 产品快速搭建落地页与官网
+- 用 Markdown 内容集合维护公司博客
+- 通过 Vercel 一键部署静态站点
+- 需要深浅视觉风格区分于常见暗色 AI 站点的团队
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ MIT 许可的静态网站模板，为 AI agent 与 SaaS 产品提供落地页、
 
 ## 证据(README 行号)
 
-> L18: A modern AI agent template built on one idea: AI that works with you, not
-> L64: Parley is a template and demonstration brand. Connect your own forms,
+> L1: Parley: A warm, editorial AI agent and SaaS template for Astro and Next.js. Free and MIT licensed, by Startfrom.
+> L20: A modern AI agent template built on one idea: AI that works with you, not
+> L23: Parley is for AI startups, SaaS founders, and teams that want a site that
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `44a6d5afaf13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2153999eedb7` · [字段定义](../../DATASET.md)*

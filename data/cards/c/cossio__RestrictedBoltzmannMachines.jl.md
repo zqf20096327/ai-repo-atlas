@@ -2,9 +2,9 @@
 
 ⭐ 25 · Julia · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cossio/RestrictedBoltzmannMachines.jl) · 个人维护
 
-**Julia 语言受限玻尔兹曼机（RBM）训练与采样库**
+**Julia 研究者训练与采样 RBM 的程序库**
 
-Julia 包，用于训练与采样受限玻尔兹曼机（RBM）这类概率生成模型。支持 Binary/Spin/Potts/Gaussian/ReLU 系列等多种可见/隐藏层类型，可通过 CUDA 在 GPU 上运行。提供 PCD 与 Parallel Trajectory Tempering 训练、Gibbs 与 Metropolis 采样、自由能/伪似然/配分函数估计等功能，并实现 Centered 与 Standardized RBM 变体。包不导出任何符号，以 Julia Pkg 注册安装，被多篇生物物理与 RNA 建模论文使用。
+Julia 语言编写的受限玻尔兹曼机（RBM）训练与采样库。支持 Binary、Spin、Potts、Gaussian 及多种 ReLU 变体单元类型，训练方法涵盖 PCD、CD 与 PTT，提供 Gibbs 与 Metropolis-Hastings 采样、配分函数估计（精确/AIS）与似然评估，另支持 Centered/Standardized RBM 变体。GPU 加速依赖 CUDA.jl。包已注册进 Julia 通用注册表，用户主要来自科研领域，README 列出多篇使用该包发表的论文并提供引用条目。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Julia 包，用于训练与采样受限玻尔兹曼机（RBM）这类概率生�
 
 ## 能力要点
 
-- 9 种可见/隐藏层类型任意组合构造 RBM
-- PCD 与 Parallel Trajectory Tempering 训练，含正则化与回调
-- Gibbs/Metropolis 采样与 AIS 配分函数估计
-- CUDA GPU 加速，兼容 Adapt.jl 任意 GPU 数组后端
+- 9 种可见/隐藏层类型可任意组合构建 RBM
+- PCD/CD/PTT 三种训练方法与 Optimisers.jl 优化器、L1/L2 正则
+- Gibbs 采样与任意温度 Metropolis-Hastings 采样
+- CUDA.jl 实现 GPU 加速，兼容 Adapt.jl 接口
 
 ## 适用场景
 
-- 在 Julia 中训练 RBM 生成模型并采样
-- 用 GPU 加速的 RBM 做序列家族建模（如 RNA）
-- 计算 RBM 的配分函数与似然评估
+- 在 MNIST 等二值数据上训练 Binary RBM 并生成样本
+- 科研中估计 RBM 配分函数与对数似然
+- 训练 Centered/Standardized RBM 以改善训练稳定性
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习/科研计算
 
 ## 证据(README 行号)
 
 > L7: A Julia package for training and sampling Restricted Boltzmann Machines (RBMs) — a class of probabilistic generative
-> L61: - **Training**: `pcd!` — Persistent Contrastive Divergence with customizable optimizer (via Optimisers.jl), regular
+> L61: - **Training**: `train!` with customizable optimizer (via Optimisers.jl), regularization (L1, L2 on weights/fields)
 > L62: - **Sampling**: `sample_v_from_v`, `sample_h_from_v`, `sample_v_from_h` — Gibbs sampling; `metropolis` — Metropolis
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `94f1d2b8479b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5544cb0bc880` · [字段定义](../../DATASET.md)*

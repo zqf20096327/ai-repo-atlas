@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tenhkspark/langguard) · 个人维护
 
-**让日语用户保持 LLM 输出为日文表记的检查与钩子工具**
+**保持日语 LLM 输出纯净的入口注入与出口检查工具**
 
-以单文件 Python 脚本（Python 3.9+，仅标准库）提供的日文表记守护工具：入口在 OpenAI 兼容网关（LiteLLM 回调）的 system 中注入一行输出语言指令；出口用 CLI 扫描生成文本中的简体字/中文词混入并给出合格/注意/不合格判定，支持 CI、pre-commit、git hook 等部署方式，并提供 Hermes Agent 出口插件自动改写不合格行。仅检查字形与词汇，不判断语义；繁体字、英语/韩语混入不检测。
+面向用日语写作/产出文档与回复的用户，解决多语言模型在日语输出中混入简体字或中文词汇的问题。机制分两段：入口通过 OpenAI 兼容网关（LiteLLM 回调）在 system 顶部注入一行输出语言指令；出口用纯 Python CLI 扫描生成文本，依据约 2,400 字的简体专用字表与中文词汇表给出合格/注意/不合格判定，可接 CI、pre-commit 与 Hermes Agent 插件（后者支持自动改写混入行）。仅依赖 Python 3.9 标准库，不依赖模型或 GPU；只检查字形与词汇，不评判语义。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 入口（LiteLLM 网关回调注入 system 行）+ 出口（CLI 扫描判定）两段机制
-- 提供 tune/calibrate 命令按环境实测输出补充词表与阈值
-- 内置 Qwen4 专用 profile 包（fail_hits=1）与 Hermes 出口插件
-- 含 AGENTS.md，供 Claude Code、Codex、Cursor 等 AI 代理直接集成
+- 入口/出口两段机制：网关注入一行 system 指令 + CLI 字表扫描判定
+- 仅用 Python 3.9 标准库实现，无第三方依赖，CPU 数毫秒级检查
+- tune/calibrate 可按环境实测输出调整词表，附 Qwen4 专用 profile
+- 提供 CI、pre-commit、客户端包装、Hermes 插件等多种出口部署方式
 
 ## 适用场景
 
-- 为日语文档仓库配置 CI 检查，拦截中文混入的提交
-- 通过 LiteLLM 网关为全部客户端自动注入日语输出指令
-- 对中文输出较多的本地模型环境用 calibrate 调整词表
+- 在 CI 或 pre-commit 中拦截混入中文的日语文档提交
+- 通过 LiteLLM 网关统一保证所有客户端的日语回复
+- 为日语输出混入较多中文的模型环境做词表校准
+- 让 AI Agent 按 AGENTS.md 自动集成日语输出检查
 
 ## 场景标签
 
- · 领域:LLM 基础设施/输出质量校验
+ · 领域:LLM 基础设施/输出质量保障
 
 ## 证据(README 行号)
 
-> L7: 1. **入口**: リクエストの先頭 system に「出力言語は日本語。他の言語の語や字形が混ざった箇所は日本語に直す」という1行を足す（OpenAI 互換のゲートウェイ用フック）。どのクライアントから来ても効き、往復は増えない
-> L82: ## OpenAI 互換のゲートウェイ（LiteLLM）の入口フックとして使う
-> L134: 1. **CI**（全員に効く。いちばん確実）: `python3 langguard.py snippet ci` をコピーして `.github/workflows/langguard.yml` に置く。リポジトリ全体を検査
+> L74: |**a) 入口**|`litellm_hook.py`（実体は `langguard.py`）|ゲートウェイの `config.yaml` → `litellm_settings.callbacks` に1行|ゲートウェイを通る
+> L200: langguard は**モデルにもGPUにも依存しません**。検査は文字列を見るPythonだけで、入口はOpenAI互換のAPIに1行足すだけです。以下のうち「推測」と書いた行は実測していません。
+> L10: 想定読者は**日本語で書く人**です。日本語の文書・UI・応答を、日本語の表記（常用漢字・ひらがな・カタカナ）に保つ道具です。判定するのは表記だけで、文の意味や質は見ません。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `34f5a30cfcc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c893166553e9` · [字段定义](../../DATASET.md)*

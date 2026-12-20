@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/skovtun/coherent-design-method) · [官网](https://getcoherent.design) · 个人维护
 
-**治理 AI 编码 agent 前端编辑的验证层：圈定范围、浏览器验证、回滚**
+**治理 AI 编码代理改前端：限定范围、浏览器验证、失败回滚**
 
-面向使用编码 agent 构建 Next.js 前端的开发者：agent 声明编辑范围后，Coherent 基于 TypeScript AST 构建代码图谱并给出影响分析，随后在真实浏览器中执行类型检查（对照基线）、生产构建、桌面/移动截图与像素 diff、水合与身份泄漏检测，输出 verified/failed 等判定；失败编辑不提交并默认回滚。以 npm CLI 与 MCP server 形式提供，需 Node.js 20+ 与 Claude Code 或 Codex。自 v0.27.0 起不再自行生成设计，旧的生成管线（coherent chat 等）已声明弃用，将于未来版本移除。
+面向使用 Claude Code/Codex 等编码代理开发 Next.js 应用的前端开发者，提供治理化编辑层：代理每次修改须声明作用范围与写入文件集，Coherent 基于 TypeScript AST 构建代码图谱并给出影响面，随后运行类型检查、生产构建、桌面/移动端截图、像素 diff、hydration 错误与身份泄漏检测，输出五种裁决，失败编辑默认回滚且只触及该次编辑的文件。经 npm CLI 安装，以 MCP 服务器形式接入代理，也可脱离代理由 CLI 调用。旧生成管线已标记弃用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- TypeScript AST 构建应用代码图谱（页面/布局/共享组件/导入关系）
-- 编辑前声明范围并返回必须改变/不得改变的路由影响
-- 真实浏览器验证：截图、像素 diff、生产构建、水合错误与身份泄漏检测
-- 失败编辑不提交，回滚仅触及该编辑自身文件
+- 基于 TS AST 的代码图谱与影响面分析（作用范围：tokens/component/variant/page/new-component）
+- 真实浏览器验证：构建、截图、像素 diff、hydration 错误与身份泄漏检测
+- 失败编辑回滚仅触及该次编辑自身文件，不影响并发手改
+- MCP 服务器暴露四个治理工具，PreToolUse hook 拦截越界写入
 
 ## 适用场景
 
-- 让 Claude Code/Codex 修改 UI 时自动核验编辑未越界
-- 防止共享组件改动波及其他页面（像素 diff 控制路由）
-- agent 编辑失败时自动回滚且保留并发的人工修改
+- 用 Claude Code 改 UI 时确保改动只影响目标页面
+- 多页面共用组件的像素级回归验证
+- 让代理自动修复被拒绝的编辑或回滚
 
 ## 场景标签
 
- · 领域:前端开发工具/AI agent 治理
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L4:  An open-source platform that governs AI-built frontends: your coding agent designs and builds the UI;
-> L18: 1. **Inventory.** A graph of your app built from the code itself (TypeScript AST): pages, layouts, shared component
-> L62:       ──► (agent writes files)    PreToolUse hook denies writes outside the write set
+> L16: Coherent is that layer. Since v0.27.0 it no longer generates design itself (ADR-0011: in a head-to-head on the same
+> L58: |`.mcp.json`|`coherent mcp --profile agent`: four governance tools|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `96da62a75166` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b3160a569613` · [字段定义](../../DATASET.md)*

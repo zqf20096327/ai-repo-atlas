@@ -2,9 +2,9 @@
 
 ⭐ 24 · MATLAB · BSD-3-Clause · 推送 2026-11-10 · [GitHub](https://github.com/MathWorks-Teaching-Resources/Machine-Learning-for-Regression) · 组织维护
 
-**MATLAB 交互式回归机器学习教学模块（4 个 live script）**
+**MATLAB 回归机器学习交互式课程模块（4 个活脚本）**
 
-MathWorks 教学资源库的课程模块，含 4 个交互式 MATLAB live script，讲授机器学习回归工作流：基线线性回归与交叉验证、特征工程与正则化（Lasso/Ridge）、回归树与集成方法、优化与梯度下降。面向无机器学习基础的教师与学生，可用作课堂演示、课内活动或课后作业。可在 MATLAB Online 打开，或桌面端克隆仓库后打开 MLforRegression.prj；依赖 Statistics and Machine Learning Toolbox 与 System Identification Toolbox，兼容 R2026a 及以上版本。
+MathWorks 维护的课程模块，包含 4 个交互式 MATLAB Live Script，按基线线性回归与残差分析、特征工程与正则化、回归树与集成方法、优化与梯度下降的顺序组织，用于课堂演示、课内活动或课后交互式作业。脚本内置分节练习指引，配套导航 app 组织起点选择。前提是不假设读者具备机器学习背景，依赖 Statistics and Machine Learning Toolbox 与 System Identification Toolbox；可通过 MATLAB Online 或桌面端打开 .prj 项目文件使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MathWorks 教学资源库的课程模块，含 4 个交互式 MATLAB live script
 
 ## 能力要点
 
-- 4 个 live script 覆盖基线建模到梯度下降的回归工作流
-- 支持 MATLAB Online 与桌面端（打开 .prj 工程文件）两种使用方式
-- 不要求学生具备机器学习先修知识
-- 内含分节练习引导，Live Editor 中可逐节运行
+- 4 个交互式 Live Script 覆盖基线建模、特征工程、树模型、梯度下降
+- 可作为课堂演示、课内活动或课后交互式作业使用
+- 不假设任何机器学习先修知识
+- .prj 项目文件自动配置 MATLAB 路径并打开导航 app
 
 ## 适用场景
 
-- 课堂上演示回归建模与模型比较过程
-- 作为学生课后交互式作业或课内活动
-- 自学机器学习回归的基础工作流
+- 给零基础学生讲授回归工作流
+- 在课堂内嵌交互式练习环节
+- 布置课后交互式作业
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ MathWorks 教学资源库的课程模块，含 4 个交互式 MATLAB live script
 
 ## 证据(README 行号)
 
-> L7: **Curriculum Module**
-> L13: This curriculum module contains interactive MATLAB® live scripts that introduce machine learning for regression thr
-> L19: You can use these live scripts as lecture demonstrations, in\-class activities, or interactive assignments outside 
+> L9: **Curriculum Module**
+> L15: This curriculum module contains interactive MATLAB® live scripts that introduce machine learning for regression thr
+> L21: You can use these live scripts as lecture demonstrations, in\-class activities, or interactive assignments outside 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `0adc41c92c67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4737b7b56cd2` · [字段定义](../../DATASET.md)*

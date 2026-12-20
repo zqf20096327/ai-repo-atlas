@@ -2,15 +2,15 @@
 
 ⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
 
-**Mac/iPhone 原生消息客户端：连接 Hermes 网关与 Bot 对话**
+**Mac/iPhone 原生客户端：与 Hermes Bot 对话并审批命令**
 
-面向运行 Hermes 网关的用户的开源原生消息应用（Swift/SwiftUI，Apache-2.0），把 Hermes Bot Mode 里的每个 Bot 呈现为联系人：单聊、多 Bot 群聊（rooms）、流式回复、工具调用审批、/goal 目标、/bg 后台任务、定时 routines、语音通话与 ⌥Space 快捷面板。设置与技能配置保留在官方 Hermes 应用中，本应用只负责对话与审批。需 macOS 26/iOS 26 以上，经 TestFlight 测试版分发或从源码构建，需已开启 Webapp 的 Hermes 网关。
+面向运行 Hermes 网关的用户的原生消息客户端：每个 Bot 呈现为联系人，支持一对一 Bot 聊天、多 Bot 群聊（rooms）、命令审批、目标追踪（/goal）、后台任务、语音通话与例行任务管理，同时可从应用内配置网关的连接、模型、密钥、MCP 服务器等。Mac/iPhone 版通过 TestFlight 分发（需 macOS/iOS 26+），Web 版以 Docker 镜像自托管；也可用 Xcode 从源码构建。依赖用户自建的 Hermes 网关，项目声明与 Nous Research 无隶属关系。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个 Bot 一个联系人聊天，群聊 rooms、@name 点名
-- 命令审批内联在对话中（一次/本聊天/总是/拒绝）
-- /goal、/bg、routines、/btw 侧问等 Bot 交互命令
-- 端上语音或网关 GPT-Live 语音通话
+- 每个 Bot 一个持续聊天，群聊为 rooms，@name 定向发言
+- 命令审批内联在对话中（允许一次/本聊天/总是/拒绝）
+- /btw 侧问不打断 Bot 工作，/bg 后台任务完成推送通知
+- 语音通话使用端侧语音、网关语音提供方或 GPT-Live
 
 ## 适用场景
 
-- 在 Mac/iPhone 上与自托管 Hermes 网关的 Bot 对话并审批其命令
-- 把多个 Bot 拉进一个房间协同回复
-- 用后台任务与推送在应用关闭时接收 Bot 结果
+- 在 Mac/iPhone 上与自建 Hermes 网关的多个 Bot 聊天
+- 审批 Bot 要执行的命令并管理其目标与后台任务
+- 通过 Web 版在 Windows/Linux/Android 浏览器接入同一网关
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `语音 Agent` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5:  A new home for your Hermes Bots.
 > L20: Usual Bot connects to the Hermes gateway you already run and works with Hermes
-> L24: Bots are working and which need you. It does one thing well: talking to your Bots. Settings,
-> L140: - **A Hermes gateway** with its Webapp on (`webapp.enabled`, port 9120), reachable from your
+> L103: - **One chat per Bot.** Each Bot's ongoing Bot Chat from Hermes Bot Mode, with
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `32bd752886d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `de653f58235b` · [字段定义](../../DATASET.md)*

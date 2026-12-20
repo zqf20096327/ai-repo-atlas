@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ratschlab/DeepSpot2Cell) · [官网](https://www.biorxiv.org/content/10.1101/2025.09.23.678121v3) · 组织维护
 
-**从 H&E 病理图像预测虚拟单细胞空间转录组的深度学习模型**
+**从 H&E 图像预测单细胞级空间转录组的研究工具**
 
-DeepSpot2Cell 是一个基于 PyTorch 的计算病理学模型：训练时以分割掩码定义的细胞切片、覆盖该细胞的 55μm spot 切片及邻近 spot 切片为输入，先经病理基础模型（PFM）处理，再回归 spot 级基因表达；推理时仅用细胞切片即可预测细胞级虚拟转录组。支持 UNI、Hoptimus0、Phikon v2 等基础模型权重，配合 HEST-1k 数据集使用，提供预处理/训练/推理三部分教程 notebook。需 Python 3.9+，通过 conda 环境与 pip 源码方式安装。
+DeepSpot2Cell 是一个基于 PyTorch 的深度学习模型实现，以斑点级（spot-level）基因表达作为监督信号，从 H&E 病理图像预测细胞级（虚拟单细胞）空间转录组。训练时输入分割掩码定义的细胞切片、完整 spot 切片及邻近 spot 切片，经病理基础模型（PFM）处理后回归基因表达；推理时仅需细胞切片与上下文切片即可预测单个细胞的转录谱。通过 conda 环境与 pip 安装，提供预处理、训练、推理三个教程笔记本。使用需自行准备病理基础模型权重（UNI、Hoptimus0、Phikon v2）与 HEST-1k 数据集路径配置。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ DeepSpot2Cell 是一个基于 PyTorch 的计算病理学模型：训练时以分
 
 ## 能力要点
 
-- 从 H&E 图像经 PFM 特征预测细胞级虚拟空间转录组
-- 支持 UNI / Hoptimus0 / Phikon v2 等病理基础模型
-- 提供预处理、训练、推理三部分教程 notebook
-- 配套 HEST-1k 数据集使用
+- 以 spot 级监督实现 H&E 图像到细胞级基因表达的预测
+- 支持更换不同病理基础模型（UNI/Hoptimus0/Phikon v2）作为特征提取前端
+- 提供预处理、训练、推理三部分教程笔记本
+- 引用文献列表经 GitHub Actions 每周自动更新
 
 ## 适用场景
 
-- 从常规 H&E 染色切片预测单细胞分辨率基因表达
-- 空间转录组学研究中做细胞级去卷积与表达预测
-- 数字病理分析中结合基础模型做训练与推理
+- 从已有 H&E 切片图像生成单细胞分辨率的空间基因表达预测
+- 在无单细胞测序数据的组织样本上做虚拟空间转录组推断
+- 病理组学研究中将组织形态与分子程序关联分析
 
 ## 场景标签
 
- · 领域:生物信息学/计算病理学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L13: **DeepSpot2Cell predicts virtual single-cell spatial transcriptomics as follows:** (1) During training, the model t
-> L43: DeepSpot2Cell can be used with different pathology foundation models. The ones it was tested with can be found at t
+> L26: conda env create -f environment.yaml
+> L28: pip install -e .
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `1c974bea4562` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d948c826654b` · [字段定义](../../DATASET.md)*

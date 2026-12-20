@@ -2,17 +2,17 @@
 
 ⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Seeed-Studio/AcousticsLab) · [官网](https://seeed-studio.github.io/AcousticsLab/) · 组织维护
 
-**面向 MCU/SBC 的声音与振动分析嵌入式 AI 框架**
+**嵌入式 Linux 上的本地声学 AI 工具包：声音事件检测的开发与部署**
 
-Seeed Studio 维护的跨平台声学与振动分析框架，运行于 ESP32 等微控制器与单板机：内含 GEDAD 轻量异常检测算法（陀螺仪/三轴加速度计数据）与语音命令关键词识别（兼容 Teachable Machine 训练的模型）。采用分层架构：硬件抽象层（HAL）、核心库（DSP/ML）、API 与应用层，可移植到 Arduino、MicroPython 等平台。配套 Python Web 控制台实时可视化音频/振动数据并控制设备；通过 ESP-IDF v5.4.1 工具链构建烧录。GPLv3 许可。
+以 Rust 单二进制守护进程 acousticslabd 为核心的声学分析平台，负责实时音频通路与混合 NPU/CPU 推理管线，配套浏览器 Web 控制台用于数据集管理、模型微调与部署；通过 WebSocket、Unix socket 与 HTTP/JSON+SSE 控制面集成。面向需要在嵌入式 Linux（SBC）上做声音事件检测的开发者。提供 deb/rpm 安装包与 systemd 启动方式，也可从源码构建（需 Rust 1.94+、protoc、cmake）。README 给出 RV1126B 上 1 秒数据约 4.9 ms 的延迟与约 18 MB RSS 的内存占用数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `permissive` | Apache-2.0 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@ Seeed Studio 维护的跨平台声学与振动分析框架，运行于 ESP32 等
 
 ## 能力要点
 
-- GEDAD 轻量级陀螺仪/加速度计异常检测算法
-- 语音命令关键词识别，兼容 Teachable Machine 训练的模型
-- 分层架构：HAL + 核心库 + API + 应用层，支持移植到 Arduino/MicroPython
-- Web 控制台实时可视化音频/振动数据并控制设备
+- 单二进制守护进程内置混合 NPU/CPU 推理管线，支持自动 CPU 回退
+- 浏览器 Web 控制台完成数据集管理、端上微调与直接部署
+- 通过 WebSocket、Unix socket、HTTP/JSON+SSE 控制面集成
+- 零依赖单二进制打包，支持模型热替换与跨架构权重迁移
 
 ## 适用场景
 
-- 在 ESP32 等 MCU 上部署声音事件与关键词识别
-- 对陀螺仪/加速度计数据做设备端异常检测
-- 通过 Web 控制台实时查看声学传感器数据与分析结果
+- 在嵌入式 Linux 板卡上部署实时声音事件检测
+- 在设备端用少量样本微调声学模型
+- 对音频与数据集保留在本机的本地化声学分析
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`微调` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: AcousticsLab is a cross-platform framework for sound and vibration analysis, with advanced algorithms for anomaly de
-> L51: - Gyroscope Euclidean Distance Anomaly Detection (GEDAD): A lightweight algorithm for detecting anomalies in gyrosc
-> L53: - Speech Commands: An algorithm for recognizing keywords and simple audio events, compatible with models trained us
+> L3:  A private, multi-backend, fully-local AI/ML toolkit for the seamless development and deployment of real-time sound 
+> L12: The next generation of AcousticsLab, powered by a self-contained Rust backend with hybrid NPU/CPU inference engine 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `5fd14c830e2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1e4d5f2af9e7` · [字段定义](../../DATASET.md)*

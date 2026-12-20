@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/MRMANASRAKHOLIA/my-linkedin-studio) · 个人维护
 
-**面向个人 LinkedIn 运营的 AI 内容工作台：调研、撰写、排期、发布与分析**
+**面向个人 LinkedIn 运营的 AI 内容工作台：调研到发布到分析**
 
-基于 Next.js 16 + Supabase + Vercel 的个人 LinkedIn 内容管理系统，覆盖选题调研、草稿生成、日历排期、发布与分析全流程。AI 部分通过 provider 抽象接入 Google Gemini 免费层生成草稿与推荐，未配置密钥时回退到确定性本地模板并明确标注。支持 Google News RSS 实时选题、LinkedIn 官方 OAuth 发布与人工回退，默认人工审批，自动模式带频率与话题护栏。提供零配置本地模式（localStorage 后端），仓库标注为私有许可。
+个人 LinkedIn 内容操作系统：从 Google News RSS 拉取实时头条并按内容支柱打分排序，生成选题，AI 写作产出每题 3 份草稿（Gemini 免费层，无 key 时用确定性本地模板），经人工审批后通过 LinkedIn 官方 OAuth 发布，并提供排期日历、失败重试、发布数据与周度 AI 建议。默认审批工作流含 Manual/Assisted/Automatic 三模式与护栏。零配置本地模式用 localStorage 后端运行全部功能；数据持久化需配置 Supabase，许可证为私有。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AI 草稿生成走 provider 抽象，默认 Gemini 免费层，无密钥时回退本地模板并明确标注
-- Google News RSS 实时选题，按内容支柱评分排序，无需 API key
-- 审批工作流三模式（手动/辅助/自动），自动模式带话题排除、每周上限、事实核查等护栏
-- 零配置本地模式：无 Supabase 时以 localStorage 持久化全部功能
+- 每题生成 3 份草稿、覆盖 9 种写法，无 key 时用确定性本地模板
+- Google News RSS 实时调研与 profile-fit 打分（0–100）
+- LinkedIn 官方 OAuth 服务端发布，令牌加密且不进浏览器
+- 零配置本地模式：localStorage 后端支持全部功能
 
 ## 适用场景
 
-- 为个人 LinkedIn 账号做选题调研并批量生成草稿
-- 按内容日历排期发布并追踪互动数据
-- 不配置外部服务即可在本地试用完整流程
+- 从实时热点选题到 AI 起草再到审批排期的一条龙 LinkedIn 内容运营
+- 个人品牌多支柱（技术/金融/商业/领导力）内容规划与数据复盘
+- 无 Supabase/无付费 API 的本地零配置试运行
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: A personal AI-powered LinkedIn content operating system — research, creation, planning, scheduling, publishing, and 
-> L12: - **AI:** Provider abstraction (Google Gemini free tier by default, local templates without a key)
-> L99: - Generates 3 distinct drafts per topic across 9 approaches (educational, personal observation, contrarian, industr
+> L10: A personal AI-powered LinkedIn content operating system — research, creation, planning, scheduling, publishing, and
+> L106: - Generates 3 distinct drafts per topic across 9 approaches (educational, personal observation, contrarian, indust
+> L131: - Default: human approval (Research → AI analysis → Draft → Preview → Approve → Schedule → Publish → Analytics)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `d06e7e853f0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3284bc0d18e2` · [字段定义](../../DATASET.md)*

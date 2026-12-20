@@ -1,10 +1,10 @@
 # nshkrdotcom/claude_agent_sdk
 
-⭐ 38 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
+⭐ 38 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 个人维护
 
-**Elixir 开发者的 Claude Code CLI SDK，提供流式消息处理**
+**Elixir 开发者接入 Claude Code CLI 的 SDK，提供流式消息处理**
 
-面向 Elixir/Erlang VM 生态的第三方 SDK，以 Claude Code CLI 为运行时契约，提供流式响应、生命周期钩子、权限控制与经 MCP 的进程内工具执行，目标与官方 Python SDK 保持高对等。需单独安装 Claude Code CLI（依赖 Node.js）方可运行。支持三种认证方式（OAuth/环境变量 API Key/CLI 登录），并可切换 AWS Bedrock 与 Google Vertex AI 后端；还支持通过注入 Anthropic 兼容环境变量使用 Ollama 作为传输后端。SDK 本身不默认模型策略，由共享核心 cli_subprocess_core 管理。
+面向 Elixir/Erlang VM 的 Claude Agent SDK，以 Claude Code CLI 为权威运行时契约，追求与官方 Python SDK 的高对等。支持流式响应、生命周期 hooks、权限控制、SDK 内 MCP 工具执行，以及 AWS Bedrock/Google Vertex/Ollama 后端。自身不捆绑 CLI，需单独安装 Node.js 版 Claude Code CLI（最低 2.1.0）；要求 Elixir 1.19+，依赖 cli_subprocess_core 共享核心处理查询/流式通道与模型注册。MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 以 Claude Code CLI 为权威运行时契约的 Elixir SDK，对齐官方 Python SDK
-- 流式响应、生命周期钩子、权限回调与 SDK MCP 路由等 Claude 原生控制
-- 支持 Anthropic API、AWS Bedrock、Google Vertex AI 后端及 Ollama 传输
-- 三种认证方式（OAuth / API Key / CLI 登录）与 governed 模式
+- 流式消息处理与子代理事件溯源（parent_tool_use_id）
+- hooks、权限回调、SDK MCP 路由等 Claude 原生控制能力
+- 支持 AWS Bedrock、Google Vertex AI、Ollama 后端切换
+- 三种认证路径：OAuth Token、API Key、CLI 登录
 
 ## 适用场景
 
-- 在 Elixir 应用中构建带实时流式输出的 AI 编码助手
-- 搭建多 agent 工作流与工具增强的 MCP 应用
-- 在企业 CI 中通过环境变量认证调用 Claude Code CLI
-- 通过 Bedrock/Vertex 云端后端访问模型
+- 用 Elixir 构建带实时流式输出的 AI 编码助手
+- 搭建带自定义权限策略的自动化代码审查流水线
+- 构建基于 MCP 的工具增强应用
+- 构建逐字输出的交互式聊天界面
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: # Claude Agent SDK for Elixir
 > L10: An Elixir SDK aiming for high parity with the official claude-agent-sdk-python while treating the Claude Code CLI a
-> L12: > **Note:** This SDK does not bundle the Claude Code CLI. You must install it separately (see Prerequisites).
-> L173: Claude Agent SDK 0.21.2 requires Elixir 1.19 or later and
+> L178: ```elixir
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b310835fe1f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `efe7b91a88b0` · [字段定义](../../DATASET.md)*

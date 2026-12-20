@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kiyeonjeon21/noetaxis) · [官网](https://noetaxis.dev) · 个人维护
 
-**面向人与 agent 的本地数据工作区：沉淀可验证的数据理解**
+**面向 agent 的本地优先数据工作区：理解数据并跨设备续接分析**
 
-以 Rust 构建的本地优先数据工作区，从源码构建两个二进制：CLI `noetaxis`（37 个子命令）与常驻守护进程 `noetaxisd`。读取 SQLite、DuckDB、CSV/Parquet/JSON 与 PostgreSQL，全部只读执行，在数据所在引擎上运行查询。提供列画像、关系发现、语义模型与词表、确定性引擎评估等数据智能能力，学习结果存入用户命名的图文件；守护进程管理工作区、会话与查询工件，支持跨设备会话续接。当前为预发布版本，agent 集成与移动客户端尚未交付。
+Rust 构建的本地优先数据工作区，解决人与 agent 不理解数据结构的问题：通过 schema、query、profile、discover、model 等命令提供数据源发现、只读查询、列画像、关系发现与语义模型，并把学习结果持久化为可人工审批的 Data Context Graph。支持 SQLite、DuckDB、CSV/Parquet/JSON 与 PostgreSQL 源，所有查询强制只读。Phase 4/5 提供持久守护进程 noetaxisd 与 MCP 服务器，agent 可经 MCP 发现数据、执行受策略约束的只读查询、提出需人工批准的语义修正，并支持跨设备会话续接。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 只读查询路由到 SQLite/PostgreSQL/内嵌 DuckDB，多数据文件可作视图联查
-- 关系发现基于值重叠、名称相似性、类型匹配与基数形状四信号置信度打分
-- 学习结果持久化为 Data Context Graph，支持 accept/reject 与修订历史
-- 守护进程会话协议 v1：断连续跑、kill -9 后中断查询标记不重跑
+- MCP 服务器提供 9 个只读发现工具与 execute_query/inspect_artifact 两个查询工具
+- 所有源强制只读，语义修正提案需人工批准才写入图谱
+- 守护进程跨设备会话续接，重启后未完成查询标记为 interrupted
+- 查询策略限制行数、字节、超时与允许的数据源集合
 
 ## 适用场景
 
-- 探索陌生数据库的表结构与表间关系
-- 为数据集建立带人工审批的语义模型与术语表
-- 在守护进程上管理长时查询并跨设备续接会话
+- 让 Claude Code 等 agent 通过 MCP 安全地探索和查询数据库
+- 为团队维护带人工审批流程的数据语义图谱
+- 在一台设备上开始数据分析，换设备后续接会话
 
 ## 场景标签
 
-`数据分析` `知识图谱` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: The unsolved problem is that **people and agents don't understand their data**: which tables exist, what each field 
-> L43: `noetaxis profile`, `discover`, `model`, `resolve`, `metric` and `eval engine` are the data intelligence of Phase 3
-> L73: The test `the_vertical_slice_runs_on_two_clients_against_postgres_and_a_local_dataset` in `crates/noetaxis-cli/test
+> L78: Phase 5 adds `noetaxis mcp`, a Model Context Protocol server over stdio that an external agent launches as a child 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b9c557a64b79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4a9e2b760126` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/fmind/mlops-coding-skills) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
-**配套 MLOps 课程的教学用 Agent Skills 集合（7 个技能）**
+**MLOps 编码课程的 Agent 技能集，供 AI 编码助手加载**
 
-由 MLOps Coding Course 衍生的 Agent Skills 仓库：7 个技能分别对应课程一章，以 SKILL.md 格式（YAML frontmatter + Markdown 指令）提供从项目初始化、原型、生产化、验证、自动化（CI/CD、MLflow）到协作与可观测性的 MLOps 方法论指令。面向使用 AI 编码助手（Antigravity、Gemini CLI、GitHub Copilot、Claude Code）的开发者，通过克隆仓库并 symlink 到 .agents/skills/ 或各工具专属路径加载，也可用 gemini skills install 远程安装。
+配套 MLOps Coding Course 的 Agent Skills 集合：每个技能对应课程一章，以 SKILL.md（YAML frontmatter + Markdown 指令）形式提供项目初始化、原型、包化、验证、CI/CD、协作与可观测性等环节的方法论指导。技能遵循开放 SKILL.md 标准，通过符号链接放入 .agents/skills/ 后可被 Antigravity、Gemini CLI、Claude Code、GitHub Copilot 等助手发现加载。维护端使用 mise 工具链与 dprint/actionlint/gitleaks/trivy 等检查。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 7 个技能各对应课程一章，覆盖初始化到可观测性全流程
-- 遵循开放 SKILL.md 标准，多工具从约定目录发现
-- 提供 Antigravity/Gemini CLI/Claude Code/Copilot 各自的安装路径表
-- 支持 gemini skills install 远程工作区安装
+- 7 个技能对应课程 7 章，覆盖原型到生产流程
+- 遵循开放 SKILL.md 标准，多数 agent 可从约定路径发现
+- 通过 symlink 或 gemini skills install 安装
+- 贡献流程含格式化、lint、密钥扫描与 Agent Skills 规范校验
 
 ## 适用场景
 
-- 让 AI 编码助手按课程方法论搭建 MLOps 项目结构
-- 在原型与生产化阶段约束 AI 遵循可复现与防数据泄漏规范
-- 为多个编码助手统一加载同一套 MLOps 技能
+- 让 AI 编码助手按 MLOps 课程规范指导项目搭建
+- 在团队项目中统一 AI 助手的工程最佳实践指令
+- 学习 MLOps 课程时配合助手逐步实践各章内容
 
 ## 场景标签
 
-`教程课程` `MLOps` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: This project contains a collection of **Agent Skills** designed to accompany the MLOps Coding Course. These skills a
 > L9: Agent Skills are specialized context or instructions that you can load into your AI assistant. Each skill is a folde
-> L13: Each skill derives from one chapter of the MLOps Coding Course:
+> L27: Skills follow the open `SKILL.md` standard, so most agents discover them from a well-known folder. The workspace-st
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9769c41afc9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9d7b87a45854` · [字段定义](../../DATASET.md)*

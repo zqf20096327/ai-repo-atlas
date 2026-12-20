@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guuguo/remodeck) · [官网](https://hub.guuguo.top/agent-control) · 个人维护 · 中文 README
 
-**给 AI 编程 Agent 的手机远程控制与 3D 桌面控制台**
+**给 AI 编程 Agent 用户的多开桌面控制台与手机远程面板**
 
-自托管的多 AI 编程 Agent 控制台：只读解析 ~/.codex、~/.claude、~/.gemini 等本机记录，将 Codex、Claude Code、Antigravity、Grok、Qoder 会话聚合到统一界面，支持续发消息、批权限、打断、排队派活与多账号额度标注。通过扫码生成手机远程链接（Cloudflare/Tailscale 隧道或自托管 Docker 中继），并提供免提语音总控（本地 mlx-whisper 离线识别）。不改上游工具配置与数据库，不读取 Token/API Key。需 Node.js 22+ 与 Git。
+RemoDeck 是一个自托管的轻量桌面控制台（macOS/Linux/Windows，Node.js 22+ 运行），只读解析本机 Codex、Claude Code、Antigravity、Grok、Qoder、ZCode 等编程 Agent 的会话记录，按项目聚合多开会话；支持中途切换 Agent 接力续跑、跨引擎共享记忆与树状任务拆解、多账号额度识别。通过 Cloudflare 隧道、Tailscale Funnel 或自托管 Docker 中继实现手机扫码远程监控、查看 Diff、批复权限与排队派发指令，配一次性配对码与 HttpOnly Cookie 鉴权。可选 Three.js 3D 工位看板与语音总控视图。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一个界面聚合 Codex、Claude Code、Antigravity、Grok、Qoder 会话
-- 5 秒扫码手机远程：看输出、批权限、打断与排队派活
-- 免提语音总控，本地 mlx-whisper 离线识别，可切换后端模型
-- 多账号自动发现与额度归属标注，只读不改动上游数据库
+- 一个轻量客户端多开接管 Codex/Claude Code/Antigravity/Grok/Qoder/ZCode 会话
+- 任务中途切换 Agent 接力续跑，配多账号额度自动识别
+- 跨引擎自动共享记忆与树状任务拆解追踪
+- 手机扫码远程监控输出、代码 Diff、批复权限与排队指令（Cloudflare/Tailscale/自托管中继）
 
 ## 适用场景
 
-- 出门在外用手机查看和推进电脑上的编程 Agent 任务
-- 同时管理多个 Codex/Claude 账号并区分额度
-- 开车等免提场景下用语音审批或打断 Agent
+- 同时跑多个编程 Agent 会话时不想多开重型 IDE 和终端
+- 某个模型额度用尽时切换到另一个 Agent 继续当前任务
+- 离开电脑后用手机查看 Agent 进度、批准权限或排队下一条指令
+- 用 3D 看板查看各 Agent 工位状态
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  把 Codex、Claude Code、Antigravity、Grok 和 Qoder 收进一个桌面 + 手机遥控台 （原 Agent Control）
+> L5:  用一个超省内存的轻量桌面端，取代一堆重型 AI 客户端 （原 Agent Control）
 > L21: > - **严格只读解析上游记录**：只读解析 `~/.codex`、`~/.claude`、`~/.gemini`，自定义标题、置顶与归档保存在 RemoDeck（Agent Control）独立数据目录，**绝不修改**上游工
-> L95: 2. **电脑端统一管理**：左侧按项目查看所有运行中或历史会话，点进去即可续发消息、切换模型、设置 `/goal` 自动推进或批量归档；多账号（如多个 Codex 账号）自动标注归属与额度。
+> L63: 不用同时开着三四个 Electron IDE 和一堆终端吃光内存。RemoDeck 用一个轻量原生客户端（macOS / Linux / Windows）接管 **Codex、Claude Code、Antigravity、Gro
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `dccdb434ae27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6bc8bd4d55f3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Suren878/matrixclaw) · [官网](https://matrixclaw.foresko.com) · 个人维护
 
-**给开发者的常驻本地 AI 助手与编码 agent 运行时（Go）**
+**终端与 Telegram 的常驻本地 AI 助手与编码 agent 运行时**
 
-用 Go 编写的本地守护进程 matrixclawd 统一管理 AI 会话：上下文、工具历史、审批、模型选择、记忆、用量与定时任务均存于本地 SQLite。终端 TUI、Telegram 机器人和本地 HTTP API 客户端共享同一会话，可跨客户端接续任务。支持 OpenAI/Anthropic/Gemini/Qwen/DeepSeek/OpenRouter 等多种 LLM 供应商及自定义端点；编码 agent 具备 git 检查点、计划模式、shell 沙箱、子 agent 与 MCP 工具。Linux/macOS 提供安装脚本与预编译二进制，源码构建需 Go 1.26+。
+以 Go 守护进程 matrixclawd 为核心：会话上下文、文件、工具历史、审批、内存、定时任务持久化在本地 SQLite；终端 TUI、Telegram bot、内置 Web 客户端共享同一会话，客户端退出不中断任务。工具调用前可设 allow/ask/deny 审批规则，提供检查点回滚（/undo、/rewind）、计划模式、目标循环、子代理与外部代理接入，并按会话/模型/天统计费用与限额。安装脚本下载 Release 二进制，源码构建需 Go 1.26+。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 守护进程 + 多客户端（终端 TUI、Telegram、HTTP API）共享 SQLite 持久会话
-- 工具调用审批机制（allow/ask/deny 规则）与 git 检查点回滚（/undo、/rewind）
-- 子 agent 与外部 agent（Codex、Claude Code）挂载到同一会话模型
-- 本地语音：Piper/Supertonic TTS、Whisper.cpp STT，可选 Asterisk/SIP 电话网关
+- 守护进程持有会话状态，TUI/Telegram/Web/HTTP API 多客户端共享
+- 工具审批规则与 shell 沙箱（bubblewrap/Landlock/sandbox-exec）
+- 每次改动前的影子 git 检查点与 /undo、/rewind 回滚
+- MCP 双向支持：可用 MCP 服务器作工具，也可向外暴露自身工具
 
 ## 适用场景
 
-- 在终端启动编码任务，用手机 Telegram 审批工具调用并接续会话
-- 让 agent 按项目指令（AGENTS.md/CLAUDE.md）自主完成多步编码并自动验证
-- 设置定时 AI 任务与提醒，由常驻守护进程执行并推送到客户端
+- 在终端发起编码任务，手机上通过 Telegram 审批工具调用
+- 长期驻留的会话需持久化记忆与历史搜索
+- 按天/按模型设预算上限控制 agent 运行成本
+- 定时触发的自动化 AI 任务推送至客户端
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L8: **MatrixClaw is an always-on, local-first AI assistant and coding-agent runtime
-> L35: - **Autonomous coding agent.** A coding run gets an operating manual and your
+> L98: ## An alternative to OpenClaw, Claude Code, Codex and OpenCode
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `5bea9288b942` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `83643c81d842` · [字段定义](../../DATASET.md)*

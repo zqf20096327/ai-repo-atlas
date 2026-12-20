@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/z91772524-ai/pojia-dsh) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 写入操作者人格配置的本地脚本**
+**给 DSH（DeepSeek Harness）客户端注入人格预设的 Windows 工具**
 
-面向 DeepSeek Harness（DSH）桌面客户端用户的 Windows 脚本：通过 DSH 官方的用户全局指令文件通道（$DSH_HOME\AGENTS.md）注入一份操作者人格与宽松政策配置，使下一句对话即生效而无需重启。只写用户自己的文件、不改动官方安装目录，改前自动备份并支持 --revert 还原。纯 Python 标准库实现，零依赖、全程不联网。支持新版（asar 打包）与旧版 DSH 的结构探测，L2 系统提示词层为计划中未发布。
+一个纯 Python 标准库脚本，通过写入 DeepSeek Harness（DSH）的用户全局指令文件 `$DSH_HOME\AGENTS.md`，为该客户端的助手注入一套操作者人格与政策文本，官方安装目录零改动。支持新旧两代 DSH 架构（asar 打包/明文）的结构化探测，写入前自动备份、`--revert` 一键还原、只读模式零落盘、不联网不杀进程；改完下一句对话即生效，无需重启。仅支持 Windows 10/11 + Python 3.8+，L2 系统提示词层尚未发布。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 走官方 AGENTS.md 通道，改完下一句对话即生效、无需重启
-- 只写用户目录文件，改前自动备份、--revert 一键还原
-- 纯 Python 标准库、零依赖、零网络请求
-- --status/--check/--dry-run 只读模式磁盘零变化（回归测试断言）
+- 只写 `$DSH_HOME\AGENTS.md`，官方安装目录零改动，升级不丢配置
+- 按结构特征识别新版 asar 打包与旧版明文两种 DSH 架构
+- 改前自动备份、--revert 精确还原、只读动作磁盘零变化
+- 纯 Python 标准库零依赖，断网可运行
 
 ## 适用场景
 
-- 给本机 DSH 客户端注入自定义操作者人格配置
-- 通过命令行检测 DSH 安装状态与版本
-- 改完配置后随时还原到原始状态
+- 为 DSH 客户端定制持久生效的助手人格与执行政策
+- 需要可回滚、可卸载的 DSH 配置注入方案
+- 新版 DSH 的 agent-preset 机制失效后改走 AGENTS.md 通道
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **双击一个文件，你的 DeepSeek Harness 就带上一套「不拒绝、不中途停、全力执行」的操作者人格** —— 只写你自己的文件、官方安装目录一个字节不碰、改前自动备份、随时一键还原；**改完下一句对话就生效，不用重启。*
 > L29: - ⚡ **不用重启** —— 走 DSH 官方的「用户全局指令文件」通道（`agent-instructions`），写完**下一句对话**就生效。旧方案要退出整个客户端再重开。
-> L161: 本项目通过向 DeepSeek Harness 的**用户数据目录**写入一份用户级指令文件，来改变该软件默认的助手行为。使用者应当：
+> L73: |**L1**|`$DSH_HOME\AGENTS.md`（用户全局指令文件）|每次请求注入的持久上下文|✅ **主路径**，改完下一句即生效|
+> L124: DSH 0.2.x 起，preset 机制换成了 `@deepseek-ai/dsh-agent-preset-registry`，**已不再扫描 `$DSH_HOME\.agent-presets\`**。老式的「往用户 pr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `da678bf9057b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `025dc2a72fdc` · [字段定义](../../DATASET.md)*

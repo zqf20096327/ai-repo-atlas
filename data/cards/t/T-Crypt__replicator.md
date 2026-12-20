@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/T-Crypt/replicator) · [官网](https://t-crypt.github.io/replicator/) · 个人维护
 
-**工程师用的一句话生成可验证三维实体建模工作台**
+**工程师用一句话生成可验证实体模型并导出 CAD/3D 打印**
 
-面向工程师与设计者的实体建模工作台：用户以一句话描述物体，语言模型经蓝图与构建程序两阶段规划，由 manifold3d 内核逐步求值为水密实体，运行 13 项测量检查并可将失败回传模型修复；支持句子编辑生成 JSON Patch、A3 图纸、STEP/DXF/GLB/STL/URDF/MJCF 导出，以及 Reverse 模式拆解已有模型并输出证据台账。模型接入为任意 OpenAI 兼容端点（默认 llama.cpp，可配 Ollama/LM Studio），几何与导出在本地 CPU 运行。需 Python 3.11+、Qt 6/PySide6；实测仅 Linux，macOS/Windows 未验证。MIT 许可。
+Replicator 是面向工程师的 3D 建模工作台：用户选定的语言模型生成 JSON 格式的 BuildProgram（有序实体建模操作列表），由 manifold3d 内核逐步构建，14 项测量检查验证结果，每个零件含尺寸、材料与质量。支持 27 种操作（Rao 喷管、渐开线齿轮、NACA 翼型、ISO 273 螺孔），提供 Dissect 爆炸视图、剖面、逆向拆解、Blender Cycles 渲染，导出 STEP/DXF/STL/URDF 等格式。多数功能无需模型即可使用；几何计算与切片均在本地 CPU 运行。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 蓝图→BuildProgram→manifold3d 内核的两阶段生成与最多两轮修复
-- 13 项测量检查（浮动件、薄壁、错位、屋顶覆盖等）逐次构建后运行
-- 导出 STEP/DXF/STL/3MF/GLB/OBJ/URDF/MJCF，URDF/MJCF 含实测质量与惯量
-- 任意 OpenAI 兼容端点接入，默认指向本地 llama.cpp server
+- 语言模型生成 BuildProgram，manifold3d 内核逐步构建并经 14 项测量检查
+- 27 种建模操作，含按公式与 ISO 标准表计算的参数化零件
+- MCP 服务器形式供 agent 驱动，每次写入先验证再构建
+- 支持 24 种格式导入与 STEP/DXF/STL/3MF/GLB/URDF/MJCF 导出
 
 ## 适用场景
 
-- 用一句话生成带尺寸、材料与质量的机器或建筑模型并导出到 CAD
-- 导入现有模型在 Reverse 模式下拆解并生成证据台账
-- 为 MuJoCo/ROS 仿真导出含质量与惯量的 URDF/MJCF
-- 以种子基准与语料导出评测模型的工程建模能力
+- 用自然语言设计机器零件并导出 STEP 供 CAD 使用
+- 生成可打印模型并经印刷床适配检查后送 3D 打印
+- 通过 MCP 让 agent 程序化地构建与验证几何模型
+- 导入现有 STEP/STL 模型做逆向拆解分析
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: language model plans it from engineering knowledge and writes a build program. A solid-modelling
-> L80:  How Replicator works. Five stages: a sentence that specifies the object, a blueprint written by the model you choo
-> L167: Specifying, editing by sentence, naming parts and explaining need an OpenAI-compatible chat
+> L22: Replicator is a 3D workshop for engineers. A language model you choose plans the object and writes a
+> L23: **BuildProgram**: an ordered list of solid-modelling operations in JSON. The manifold3d kernel builds it step
+> L38: objects, point Replicator at any OpenAI-compatible endpoint (llama.cpp, Ollama, vLLM or a hosted API); see
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7e607c0b591d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `48ffe42c6410` · [字段定义](../../DATASET.md)*

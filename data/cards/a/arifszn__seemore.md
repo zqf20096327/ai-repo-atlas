@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/arifszn/seemore) · [官网](https://arifszn.github.io/seemore) · 个人维护
 
-**零配置 Markdown 文档渲染工具：把现有文件夹变文档站点**
+**面向 AI 生成 Markdown 文件夹的零配置文档站点渲染工具**
 
-面向已有 Markdown 文件夹（含 AI 生成的笔记/规格/README）的文档站点工具：无需脚手架与配置文件，npx seemore 即可在 localhost 渲染文件夹为站点，文件增删改实时同步更新。提供 macOS/Windows/Linux 桌面应用（含集成终端）、VS Code 兼容编辑器扩展、seemore build 静态导出、单页自包含 HTML 导出、构建时加密的密码保护、静态全文搜索、GFM/Mermaid/D2/MDX 支持与 12 套主题。底层基于 fumadors/Shiki/Vite。另提供 SKILL.md 格式的 agent 技能，供 Claude Code、Codex、Cursor 等 AI 代理调用完成配置。
+seemore 将任意已有的 Markdown/MDX 文件夹原地渲染为站点，无需脚手架、配置文件或构建改动。支持实时预览、浏览器内双击编辑并写回文件、静态构建导出 dist/、单密码加密保护、无服务全文搜索、Mermaid/D2 图表、wikilinks、12 主题。提供 CLI（npx seemore）、macOS/Windows/Linux 桌面应用、VS Code/Cursor 扩展和 agent skill 四种形态。要求 Node.js 22+；不支持版本化文档与翻译，布局不可替换为自定义 React 组件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 零配置：指向任意现有 Markdown 文件夹即渲染，不移动文件
-- 桌面应用（macOS/Windows/Linux）与 VS Code 系编辑器扩展
-- seemore build 静态导出与构建时加密的密码保护（无服务器）
-- 内置静态全文搜索、Mermaid/D2/MDX、12 套主题
+- 零配置：对已有文件夹直接渲染，不移动文件、不改代码
+- 实时预览 + 浏览器内联编辑并写回磁盘
+- seemore build 静态导出，支持密码加密站点
+- CLI、桌面应用、编辑器扩展、agent skill 四种使用形态
 
 ## 适用场景
 
-- 把 AI 代理生成的批量 Markdown 笔记/规格直接变成可浏览站点
-- 让 AI 代理通过 seemore 技能自动搭建文档站点
-- 将项目文档静态导出并部署到任意主机，可加密码保护
+- 为 AI 工具生成的 README/规范/笔记文件夹快速生成文档站点
+- 本地浏览研究笔记或知识库，无需迁移文件
+- 静态托管到 Netlify/Cloudflare Pages/GitHub Pages 并加密码保护
+- 在编辑器中边写 Markdown 边看渲染效果
 
 ## 场景标签
 
- · 领域:开发者工具/文档
+ · 领域:开发者工具/文档生成
 
 ## 证据(README 行号)
 
-> L34: **seemore** points at that folder and renders it as a real site. Other docs frameworks need a project first: a scaf
-> L52: npx seemore   # renders this folder at http://localhost:4040
-> L63: ### Claude Code (Plugin Marketplace)
+> L25: **seemore** points at that folder and renders it as a real site. Other docs frameworks need a project first: a scaf
+> L38: npx seemore   # renders this folder at http://localhost:4040
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `70300bc4fab9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `88b16613c400` · [字段定义](../../DATASET.md)*

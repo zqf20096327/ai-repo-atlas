@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Neon-Sparks/ComfyUI-NeonsStyleExplorer) · 个人维护
 
-**ComfyUI 风格提示词节点：3015 条风格目录与预览图库管理**
+**给 ComfyUI 用户的风格目录节点：内置千余风格与预览画廊**
 
-面向 ComfyUI 用户的风格提示词探索节点组：核心节点接收文本提示并拼接风格前缀（纯风格描述，不含画面内容指令），输出 natural/danbooru 格式文本，可附带 CLIP 编码；另含 LoRA 加载器与 checkpoint 加载器，各带按文件夹组织的预览图库。内置 3015 条风格条目（1419 条手写加 1596 条自 Krea 2 风格集导入），支持命名目录（每个图像模型一套预览）、随机摇选、逐条爬取生成预览、收藏与 JSON 导入导出。通过 ComfyUI Manager 或 git clone 安装，无额外依赖，Python 3.9+。
+一个 ComfyUI 自定义节点包，核心是风格目录：每条风格是一段渲染前缀文本，可附加到提示词上；提供文本输入输出节点、CLIP 编码变体、LoRA 加载器、checkpoint 加载器与画廊截图共多类节点。支持按模型建多个命名目录、收藏/最近使用过滤、随机掷选与逐条爬遍生成预览、JSON 导入导出风格包。通过 ComfyUI Manager 或 git clone 安装，依赖 ComfyUI 自带的 Pillow 与 numpy，需 Python 3.9+，装后需重启 ComfyUI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3015 条风格条目，九大家族、三轴（style/format/finish）组织
-- 命名目录：每个图像模型/项目独立的预览集、收藏与最近记录
-- LoRA/Model Explorer 按文件夹自动归类并维护各自预览图库与触发词
-- random_roll 随机摇选与 crawl 逐条爬取批量生成预览
+- 内置 1,000+ 风格条目，版本 2 节点含 5,870 种风格与 454 个修饰符
+- 每个风格可存最多 8 张生成预览，按模型分目录管理
+- 随机掷选与逐条爬遍（crawl）批量填充画廊
+- LoRA/模型节点按文件夹组织画廊并携带触发词与参数备注
 
 ## 适用场景
 
-- 在 ComfyUI 里浏览和挑选图像生成风格提示词
-- 为不同 checkpoint/LoRA 维护各自的生成效果预览图库
-- 批量爬取风格批量出图，自动填充风格预览库
+- 为不同图像模型分别维护风格预览目录
+- 逐条遍历风格批量生成对比图
+- 给 LoRA 和 checkpoint 挂预览画廊与触发词
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A style catalog node for ComfyUI. A style entry is a **style prefix** and nothing
-> L10: * **Neons Style Explorer** — text in, text out
-> L11: * **Neons Style Explorer (Encode)** — the same plus CLIP encode
+> L8: Nodes (category **Neons**):
+> L46: No extra dependencies: it uses Pillow and numpy, both of which ComfyUI already
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `f272e8b45912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `438233b0ce28` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gtrabanco/pi-nan-provider) · [官网](https://cloud.nan.builders/r/7GK06FX8) · 个人维护
 
-**为 pi agent 接入 NaN 平台模型与媒体工具的提供者插件**
+**为 pi 注册 NaN.builders 模型 provider 与原生媒体工具的插件**
 
-pi 的扩展包：通过 pi.registerProvider() 以 NaN 的 OpenAI 兼容 API 注册 nan 提供者，采用构建时生成的模型快照与运行时 /models 拉取合并的双层目录，按 API key 层级过滤可用模型，并剔除非聊天端点。附带基于 nan-mcp-server 的社区媒体 MCP 桥（图像生成/编辑、TTS/STT、嵌入），提供 /nan-mcp 管理命令；针对截断流自动重试、上下文溢出错误改写等做了适配处理。要求 pi ≥ 1.3.0，通过 pi install 安装并以 NAN_API_KEY 认证。
+该插件面向 pi（≥1.4.0）平台，通过 pi.registerProvider() 注册 NaN.builders 的 OpenAI 兼容 API 作为模型 provider，并注册五个媒体工具（TTS、STT、embed、rerank、voices）与一个延迟加载的 feedback 工具。机制上包含双层模型目录（构建时回退目录合并线上 /v1/models）、严格载荷清洗器、上下文溢出重试、截断流重试、推理强度控制与熔断器、mid-conversation system 消息、模型事实导出与 credits 用量报表。需获取 NaN API key 并通过环境变量或 /login 认证。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ pi 的扩展包：通过 pi.registerProvider() 以 NaN 的 OpenAI 兼容 API 注
 
 ## 能力要点
 
-- 双层模型目录：构建时快照 + 运行时 /models 拉取合并，按 key 层级过滤
-- 注册 flux-2-klein、qwen-image-2.1 等 pi 原生图像模型
-- 社区媒体 MCP 桥：图像生成/编辑、语音合成/转写、文本嵌入等工具
-- 截断流自动重试与上下文溢出 400 错误改写为可压缩信号
+- 注册 nan provider 接入 NaN.builders 的 OpenAI 兼容 API，并注册 5 个原生媒体工具
+- 双层模型目录：构建时回退目录与线上 /v1/models 合并，按 key 过滤可调用模型
+- 严格载荷清洗器将 /chat/completions 请求体重写为 NaN 发布的 schema
+- 上下文溢出与截断流的重试机制、推理-only 熔断器（阈值可配置）
 
 ## 适用场景
 
-- 在 pi agent 中使用 NaN 平台的聊天与图像模型
-- 通过 MCP 工具在会话内生成/编辑图像、合成与转写语音
-- 按 API key 层级动态获取可用模型列表
+- 在 pi 中通过 NaN.builders API 调用聊天与图像生成模型
+- 在会话内直接调用 TTS/STT/embed/rerank 媒体工具
+- 查看 credits 余额与逐模型用量明细
 
 ## 场景标签
 
-`图像生成` `语音合成` `语音识别` · 领域:内容生成
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7: NaN Builders model provider + native media tools for pi.
 > L9: Registers the `nan` provider via `pi.registerProvider()` using NaN's OpenAI-compatible API (`https://api.nan.builder
-> L95: Since pi 0.99.0 ships a built-in MCP client, this package bridges to native MCP (requires **pi >= 1.3.0**, the peer
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `d2ec97702f73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `821648a40fb1` · [字段定义](../../DATASET.md)*

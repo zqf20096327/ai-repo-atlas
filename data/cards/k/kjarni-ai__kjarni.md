@@ -2,9 +2,9 @@
 
 ⭐ 51 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 组织维护
 
-**本地运行 AI 模型的 Rust 推理引擎，多语言绑定**
+**本地运行 transformer 模型的 Rust 推理引擎，多语言绑定**
 
-Kjarni 是用 Rust 编写的推理引擎，可在本地运行语言、语音和视觉模型：转录、说话人分离、语音合成、嵌入、检索、分类、翻译、摘要与对话，提供 Python、C#、Go、C++、Rust、CLI 和浏览器（WASM）接口。本体为一个约 28 MB 的原生库，不依赖 Python 运行时、PyTorch 或 ONNX Runtime；输出与 PyTorch 参考实现逐项比对验证。通过 OpenAI 兼容 API 提供服务端模式，并提供 MCP 工具供 Claude Code、Cursor 等 agent 客户端使用。支持 Linux/Windows/macOS，采用 MIT 或 Apache-2.0 双许可。
+Kjarni 是用 Rust 编写的推理引擎，单库约 28 MB，无需 Python 运行时、PyTorch、ONNX 导出或服务器，自研内核、GPU shader、tokenizer 与模型代码。支持转录、说话人分离、语音合成、嵌入、检索、分类、翻译、摘要与聊天，可从 Python、C#、Go、C++、Rust、浏览器或 CLI 调用，全部绑定走同一 C ABI。提供 OpenAI 兼容 API 的 serve 模式与面向 MCP 客户端的本地工具，模型首次使用时下载，支持离线。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Kjarni 是用 Rust 编写的推理引擎，可在本地运行语言、语音和�
 
 ## 能力要点
 
-- 单一原生库（约 28 MB），无需 Python 运行时或 PyTorch
-- 语音转录（含说话人分离）、TTS、嵌入、重排、分类、翻译、摘要、聊天等能力矩阵
-- OpenAI 兼容 API 服务端（chat/embeddings/audio 等端点）
-- MCP 工具模式，供 Claude Code、Cursor 等客户端调用本地工具
+- 约 28 MB 原生库，自研内核与 WebGPU shader，覆盖 Vulkan/DX12/Metal，无需安装 CUDA
+- 六种语言绑定经同一 C ABI，输出与 PyTorch 对齐（嵌入误差 1e-6 级别，CI 校验）
+- `kjarni serve` 暴露 OpenAI 兼容 API；`kjarni mcp` 为 Claude Code/Cursor 等提供本地工具
+- 支持 safetensors 与 GGUF 内存映射加载，模型首次使用时下载并可离线运行
 
 ## 适用场景
 
-- 在本地离线转录音频并区分说话人
-- 在多语言应用中嵌入推理能力而无需 Python 环境
-- 用 OpenAI 客户端接入本地 LLM 聊天服务
-- 为本地 AI agent 提供文件检索、转录、分类等 MCP 工具
+- 在本地转录音频并做说话人分离，数据不出机器
+- 给应用加嵌入检索、重排、分类或翻译，无需部署 Python 环境
+- 从六种语言调用同一模型，得到一致的输出
+- 为 MCP 客户端提供本地文件搜索、转录、摘要等工具
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Kjarni 是用 Rust 编写的推理引擎，可在本地运行语言、语音和�
 ## 证据(README 行号)
 
 > L20: Kjarni is an inference engine written in Rust. It runs language, speech and vision models on your own machine (tran
-> L152: **As a server.** `kjarni serve` speaks OpenAI's API (chat, completions, embeddings, audio transcriptions and speec
-> L154: **For AI agents.** `kjarni mcp` gives Claude Code, Cursor and other MCP clients local tools: search a folder (docu
+> L22: It is one native library of about 28 MB. There's no Python runtime, no PyTorch, no ONNX export and no server to run
+> L153: **As a server.** `kjarni serve` speaks OpenAI's API (chat, completions, embeddings, audio transcriptions and speec
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `040756844de9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3f9644746601` · [字段定义](../../DATASET.md)*

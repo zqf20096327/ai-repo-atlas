@@ -2,9 +2,9 @@
 
 ⭐ 23 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/joylarkin/My-AI-Resource-List) · 个人维护
 
-**AI 生态资源策展清单：活动日历、论文、榜单、政策等链接汇编**
+**AI 生态资源清单：聚合活动、论文、书籍、榜单等链接**
 
-个人维护的 AI 资源聚合清单，按主题分类收录外部链接：AI 活动日历（按地区）、行业报告、政策文件与政府 AI 战略、论文、书籍、文章、视频、课程、AI 实验室、安全框架、评测与榜单（含 Chatbot Arena、Hallucination Leaderboard 等）、提示词指南、工具与项目。条目多为第三方资源的链接与一句话说明，不提供内容本体，另列出仓库的 MCP Server 地址。
+按主题分类维护的 AI 生态资源链接清单，覆盖 AI 活动日历（含按城市）、政策与政府文件、会议论文截稿日期、论文、书籍、文章、视频、课程、实验室、安全框架、评测与基准榜单、提示词指南及实用工具等类别。以外部资源链接聚合形式组织，附 MCP Server 地址便于接入工具使用。内容本身不运行模型，仅提供索引与出处。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖约 20 个主题分类的 AI 资源链接汇编
-- 收录 17 个以上 AI 榜单与评测资源
-- 收录多国政府 AI 政策与战略文件链接
-- 提供仓库的 MCP Server 访问地址
+- AI 活动日历按全球与城市两级组织
+- 收录多份政府 AI 战略与监管文件链接
+- 聚合 20+ 个模型基准与排行榜
+- 提示词指南覆盖 Anthropic/Google/OpenAI 三家
 
 ## 适用场景
 
-- 查找 AI 会议活动日历与论文截止日期
-- 跟踪 AI 榜单、评测与安全政策资源
-- 为学习路线收集课程、书籍与文章资料
+- 查找近期 AI 会议与社区活动
+- 按类别检索 AI 学习材料与论文
+- 一站式查看各模型评测榜单
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: ## AI Event Calendars
-> L66: ## AI Papers
-> L136: ## AI Benchmarks & Leaderboards
+> L1: # My-AI-Resource-List Ask DeepWiki Last Commit
+> L12: ## AI Event Calendars
+> L149: ## AI Benchmarks & Leaderboards
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `7756dddbeaf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `56680d862ef5` · [字段定义](../../DATASET.md)*

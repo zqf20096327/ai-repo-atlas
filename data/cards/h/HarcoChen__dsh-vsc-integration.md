@@ -2,17 +2,17 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HarcoChen/dsh-vsc-integration) · [官网](https://marketplace.visualstudio.com/items?itemName=HarcoChen.dsh-vsc-integration) · 个人维护 · 中文 README
 
-**在 VS Code 中使用 DeepSeek Harness 编程代理的扩展**
+**在 VS Code 中接入 DeepSeek Harness 的 AI 编程扩展**
 
-将 DeepSeek Harness (DSH) 编程代理接入 VS Code 的扩展：通过官方 DeepSeek Desktop 应用启动 dsh Runtime，在 IDE 内对话执行编码任务，提供原生并排 Diff（无需 Git 仓库）、工具执行前的审批卡与拟写预览、持久会话与 Trace/token 用量面板，内置 Laya/Jev System One 决策插件（循环防护、完成校验等，默认关闭）。面向使用 DeepSeek 凭据的开发者，从 Marketplace/Open VSX 安装，另需 VS Code 1.106+ 与 Desktop 应用。
+将 DeepSeek Harness (DSH) 集成到 VS Code 的扩展：在编辑器内提供带编辑器上下文的对话、工具调用审批卡片、并排原生 Diff 审查、持久会话管理（大纲/搜索/归档/导出），并通过 Trace、Activity、token 用量与模型成本估算跟踪任务。可连接已运行的 Runtime（含 attach-only 模式与 Web UI），内置可选的 Laya/Jev 集成提供循环检测、工具修剪与技能路由，API key 加密存于 SecretStorage。需 VS Code 1.106.0+ 与 dsh 0.2.2-rc.1 Runtime。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- write/edit 工具调用后展示 VS Code 原生并排 Diff，通过重放 Session log 重建前像，非 Git 仓库也可用
-- 审批卡显示命令行、工作目录与目标文件，支持写入前拟改预览
-- 内置 Laya/Jev System One 决策：循环防护、结果折叠、完成校验、工具剪枝等，默认全关
-- 持久会话管理、Trace/Todo/子代理/token 用量的 Activity 面板与账号余额显示
+- 并排工具 Diff 审查与变更审批，支持 Git 之外的文件
+- 编辑器上下文注入：文件、选区、符号、诊断、Git diff、调试暂停状态
+- 持久会话独立标签页，支持导出 Markdown/JSON/ZIP
+- Trace/Activity/token 用量与成本估算的任务可见性
 
 ## 适用场景
 
-- 在 VS Code 内通过对话让代理编写、修改并审查代码
-- 执行命令和写入文件前逐项审批并预览拟改 Diff
-- 附带 Git diff、选区或暂停的调试器状态发起任务
-- 跨会话恢复任务并跟踪 token 消耗与账号余额
+- 在 VS Code 里审批 AI 的工具调用并逐个审查文件改动
+- 延续跨编辑器与 Web UI 的持久会话
+- 按 token 用量与成本估算跟踪 AI 编程任务
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L6:  Bring DeepSeek Harness (DSH) into VS Code: work with your code, review native diffs, and follow each task with buil
-> L51: 2. **Open chat.** Install and launch the official DeepSeek Desktop app, then open and trust your project folder and
-> L53: 4. **Give it a task.** Type `@` to reference a file, or right-click a selection for DSH actions. Follow the task, r
+> L7: Bring DeepSeek Harness (DSH) into VS Code. Work with editor context, approve tool calls, review native diffs, and fo
+> L24: Requires VS Code **1.106.0+**. The Runtime compatibility target is **dsh 0.2.2-rc.1**.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `92aabcbb8abd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e390b7987594` · [字段定义](../../DATASET.md)*

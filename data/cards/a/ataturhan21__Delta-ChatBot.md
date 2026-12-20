@@ -2,16 +2,16 @@
 
 ⭐ 24 · Python · 推送 2026-12-18 · [GitHub](https://github.com/ataturhan21/Delta-ChatBot) · 个人维护
 
-**基于 Streamlit 的本地 PDF/文本文档问答聊天机器人**
+**对上传 PDF/TXT 文档提问的 Streamlit 问答应用**
 
-一个 Streamlit 应用：上传 PDF 或 UTF-8 TXT 文档后，经文档加载、按 256 字符（重叠 32）分块、嵌入与 Chroma 检索，再由会话式 LangChain 链生成回答，可展开查看检索到的原文片段。侧边栏可选 OpenAI 或 Hugging Face 模型，API key 以掩码字段传入各 provider 客户端，每个上传文档集使用独立 Chroma 集合。通过 git clone 加 Poetry 安装依赖从源码运行，面向本地单用户会话；provider 访问与兼容性需部署前自行验证，附离线单元测试。
+基于 Streamlit 的单用户本地文档问答应用：加载上传的 PDF 与 UTF-8 文本，按 256 字符/32 重叠切分，经嵌入与 Chroma 向量库检索后交给对话式 LangChain 链生成回答，并可展开面板查看被检索的原文段落。模型与嵌入调用外部的 OpenAI 或 Hugging Face 服务，API key 仅传入对应客户端不写入环境变量，上传文件在独立临时目录解析后删除。需 Poetry 与 provider 凭据方可运行，仓库无开源许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 上传 PDF/UTF-8 TXT 后的分块、嵌入与 Chroma 检索问答流程
-- 侧边栏选择 OpenAI 或 Hugging Face 模型，API key 传入 provider 客户端而非进程级环境变量
-- 每个上传文档集使用独立临时目录与独立 Chroma 集合
-- 提供离线单元测试（fake provider clients）
+- PDF/TXT 上传、分块、Chroma 检索与对话式问答的完整流程
+- 支持在侧栏选择 OpenAI 或 Hugging Face 模型
+- 回答可展开查看检索到的源文档段落
+- API key 按会话传入客户端，上传文档使用隔离的 Chroma collection
 
 ## 适用场景
 
-- 上传自己的 PDF 或文本文件后提问并获得带原文出处的回答
-- 在本地单用户会话中测试不同 OpenAI/Hugging Face 模型的文档问答效果
+- 对上传的 PDF 报告或文本资料进行问答
+- 本地单用户环境下检索并核对文档出处
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6fc14172ff04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3353efa04119` · [字段定义](../../DATASET.md)*

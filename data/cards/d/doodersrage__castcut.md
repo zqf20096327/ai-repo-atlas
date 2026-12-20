@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
 
-**本地 AI 角色短片创作工具：用 ComfyUI 生成一致角色的图像与影片**
+**本地优先的 AI 影片制作工作台，基于 ComfyUI 生成与剪辑短片**
 
-面向个人创作者的本地角色短片制作应用：先建立角色（Cast），再搭配服装、按一天的时刻规划场景，可选 LLM 生成后续剧情，最终在 Cut 步骤剪辑、配乐、加字幕并导出。生成与渲染依托 ComfyUI 工作流，静态图引擎含 Qwen-Image、FLUX.2 Klein，视频引擎含 LTX-2.5、WAN 2.2，并提供唇同步、重打光、超分插帧等修整工具。提供桌面安装包与 Docker 镜像，需 Node.js 22+ 与可达的 ComfyUI；角色一致性通过单一面部板与服装板机制实现。
+运行于自有电脑的开源 filmmaking 工作台，由 ComfyUI 渲染图片与视频片段。核心机制是角色一致性：一次创建角色后，其面容、服装、场所与声音贯穿整部影片。工作流覆盖剧本编写（Fountain 导入或 LLM 从前提生成）、分镜规划、逐镜头渲染选优、时间线剪辑、调色、配音、字幕到导出。完整工具集需 24 GB GPU，桌面端提供 macOS/Windows/Linux 安装包，也可 Docker 或源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Cast→Outfit→Day→Cut 流程，单一角色面部/服装板保证跨图一致性
-- 依托 ComfyUI 工作流队列与可选 Castcut 自定义节点
-- 内置 llama.cpp 语言/视觉模型，可指向 LM Studio / Ollama
-- 提供 3D 姿态编辑器与镜头参数（高度/方向/景别/镜头）控制
+- 角色面容、服装、场所与声音跨镜头一致性保持
+- 剧本、分镜、镜头渲染与成片剪辑在同一应用内完成
+- Runs 服务端渲染队列，关闭页面或重启应用不中断
+- 内置时间线剪辑、调色、LUT、配音、字幕与 C2PA 凭证
 
 ## 适用场景
 
-- 围绕同一角色创作一组连贯的图像或短片
-- 制作带对白、唇同步与配乐的竖屏/方屏/宽屏短片
-- 在本地 ComfyUI 环境完成从角色设定到剪辑导出的全流程
+- 用 AI 在本地制作角色一致的分镜短片或剧集
+- 从剧本前提自动生成整集剧本并逐镜头拍摄
+- 对生成的镜头做后期调色、配音、字幕与导出
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: **Make a character, give her a day, cut the film — locally, with ComfyUI.** One consistent person across every stil
-> L53: Requires **Node.js 22+** and a reachable **ComfyUI**.
-> L93: |**Stills**|Qwen-Image 2.1 Turbo (default), Qwen-Image 2.1 Noct-Q / Noct-Q Fast, Qwen-Image-Edit 2511, Qwen Rapid A
+> L19: Castcut is a free, open-source filmmaking workbench that runs on your own computer, with
+> L38: |**Short**|Plan a short as moments. Each becomes a still, then a clip. Give a moment a line and it's spoken, lip-sy
+> L126: |**Stills**|Qwen-Image 2.1 Turbo (the default when installed), Qwen-Image-2512 / Qwen-Image-Edit 2511, Qwen-Image 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `4cd38e8e8cf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `faeeb1d6c966` · [字段定义](../../DATASET.md)*

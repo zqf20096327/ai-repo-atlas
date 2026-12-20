@@ -1,16 +1,16 @@
 # oribi-oss/Oribi
 
-⭐ 24 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/oribi-oss/Oribi) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/oribi-oss/Oribi) · 个人维护
 
-**为 AI 分析生成 DataFrame 数据画像与结构化上下文的 Python 库**
+**为 pandas DataFrame 生成 AI 可用数据画像与上下文的 Python 库**
 
-Oribi 是一个本地运行的 Python 库，对 pandas DataFrame 做画像并输出结构化分析上下文，内容包括数据集概况、列的语义角色推断、候选键、可能的数据粒度、列间关系与 SQL 指标定义、分析警告等。所有推断附带证据且为确定性启发式，默认导出不包含原始采样值，可选 include_values 开启。提供 summary/to_markdown/to_dict/to_json/to_context 多种输出格式，并通过 ProfileOptions 控制计算范围。数据在本地处理，不向 AI 提供商发送数据行，也不依赖特定模型或 AI 服务。
+Oribi 是一个开源 Python 库：对 pandas DataFrame 做本地画像，输出数据集形状、列缺失度与基数、语义角色、候选键与粒度、列间关系、SQL 指标定义、聚合建议及分析警告等结构化上下文，供 AI 辅助分析、SQL 生成或图表使用。关键机制包括证据绑定的推断、基于名称与声明的数值语义类型（经纬度/计数/标识符等）、可加性判定（additive/semi_additive/non_additive/uncertain）及通过 df.attrs 注入源知识。画像全程本地运行，不上传原始数据，不绑定特定模型或 AI 服务。推断结果为非保证的估计，需结合证据确认。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ Oribi 是一个本地运行的 Python 库，对 pandas DataFrame 做画像并输
 
 ## 能力要点
 
-- 本地画像 DataFrame，输出语义角色、候选键、粒度、关系与警告等结构化上下文
-- 默认导出省略采样值与精确边界，降低敏感数据泄露面
-- 确定性启发式推断，每条结论附带可核验证据
-- ProfileOptions 可控制 top_k、行数上限等画像参数
+- 本地画像 DataFrame，生成可放入 AI 提示的紧凑上下文（to_context()）
+- 证据绑定的语义角色、候选键、粒度与关系推断
+- 度量可加性分类（可加/半可加/不可加/不确定）与余额、温度、坐标等名称启发式
+- 支持经 df.attrs 声明语义类型与可加性元数据
 
 ## 适用场景
 
-- 把数据集结构化摘要注入 AI 提示词后再开始分析或生成 SQL
-- 在不上传原始数据的前提下让外部工具了解数据集结构
-- 探索陌生数据集的键、粒度与数据质量问题
+- 在把数据交给 AI 分析前生成本地画像上下文
+- 辅助 SQL 指标定义与聚合建议生成
+- 数据探索时发现重复行、时间序列缺口、高基数等警告
+- 不共享原始数据的前提下向 AI 工具描述数据集
 
 ## 场景标签
 
@@ -37,7 +38,6 @@ Oribi 是一个本地运行的 Python 库，对 pandas DataFrame 做画像并输
 
 ## 证据(README 行号)
 
-> L3: **Give AI a useful picture of your data before it starts analyzing it.**
 > L5: Oribi is an open source Python library that profiles a pandas DataFrame and turns what it finds into structured anal
 > L7: Use that context as a starting point for AI assisted analysis, SQL generation, charting, or your own data exploratio
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `82fa8a6aed57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ca1304de4987` · [字段定义](../../DATASET.md)*

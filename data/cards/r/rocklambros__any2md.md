@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rocklambros/any2md) · 个人维护
 
-**将 PDF/DOCX/HTML/URL/TXT 转为面向 RAG 的规范 Markdown 的 CLI 工具**
+**为 RAG 管线把多格式文档转成规范 Markdown**
 
-Python CLI 工具，读取 PDF、DOCX、HTML、URL 与纯文本，输出带固定 YAML frontmatter（SAGE 兼容 schema）的单一 Markdown 流，供下游检索/嵌入/分块管线使用。关键机制：基于 NFC 规范化正文生成可复现的 SHA-256 content_hash、标题层级保证（唯一 H1、不跳级）、token 估算与推荐分块级别。默认轻量安装（pymupdf4llm/mammoth/trafilatura，约 50MB），可选 high-fidelity 安装引入 Docling（约 2GB 模型，首次转换慢 3–10 倍）以处理多栏 PDF、复杂表格与扫描件 OCR。
+any2md 是一个 Python CLI 与库，读取 PDF、DOCX、PPTX、XLSX、HTML、URL 和纯文本，输出带固定 YAML frontmatter 的 Markdown，面向下游检索增强（RAG）管线。frontmatter 遵循 SAGE 兼容模式，含 SHA-256 的 content_hash 用于缓存失效，标题层级保证从 H1 开始不跳级。提供两条安装路径：默认轻量路径约 50 MB 依赖、无 ML 模型；high-fidelity 路径引入 Docling 与约 2 GB 模型，支持复杂表格与扫描件 OCR，速度为 3–10 倍慢。PPTX/XLSX 仅在 high-fidelity 路径可用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python CLI 工具，读取 PDF、DOCX、HTML、URL 与纯文本，输出带固�
 
 ## 能力要点
 
-- 固定 frontmatter 契约 + 确定性 content_hash，两台机器输出字节一致
-- 轻量与 Docling 双后端路径，CLI 自动检测并可用 -H/--strict 强制
-- 标题层级保证（唯一 H1、自动修复跳级）与 token 估算/分块建议
-- 多阶段正文清理（去重 TOC、封面残留、重复 byline、HTML 实体循环解码）
+- 固定 YAML frontmatter 契约（SAGE 兼容）与确定性 content_hash
+- 标题层级保证（单一 H1、不跳级），利于按标题分块
+- Docling 高保真路径处理多栏 PDF、复杂表格与 OCR 扫描件
+- 输出 token 估算与推荐分块级别（h2/h3）启发式
 
 ## 适用场景
 
-- 为 RAG 检索管线把混合格式的源文档统一成一种 Markdown 形态
-- 多栏学术论文、复杂表格 PDF 转换时保留阅读顺序与 GFM 表格
-- 利用 content_hash 做下游嵌入/分块的缓存失效判断
+- 把异构文档库统一转为嵌入管线可用的 Markdown 语料
+- 转换含复杂表格的财报 PDF 并保留表格结构
+- 抓取网页正文并去导航/页脚杂讯后入库
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Python CLI 工具，读取 PDF、DOCX、HTML、URL 与纯文本，输出带固�
 
 ## 证据(README 行号)
 
-> L5: Convert PDFs, DOCX, HTML, URLs, and plain text into structured, machine-consumable Markdown for downstream RAG pipel
+> L5: Convert PDFs, DOCX, PowerPoint (PPTX), Excel (XLSX), HTML, URLs, and plain text into structured, machine-consumable 
 > L20: any2md ingests heterogeneous source documents and emits Markdown with a fixed YAML frontmatter contract. The frontm
+> L74: If your pipeline already consumes element-typed JSON, `unstructured.io` is the better fit. If you need layout-preci
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `5d240191c70d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bbb112d07ad9` · [字段定义](../../DATASET.md)*

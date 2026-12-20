@@ -2,15 +2,15 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
 
-**给中小制造企业的工厂数据自然语言问答框架**
+**中小企业把台账/MES/ERP 数据变成可自然语言问答的知识图谱**
 
-读取 CSV 台账生成本体知识图谱，通过规则引擎、公理推理机、GraphRAG 与向量混合检索的链路回答自然语言问题，答案附可回溯的证据。提供 CLI、REST API 与 MCP 服务器三种接口，含人在环的本体自演进、多租户与鉴权等工程能力。面向业务人员与实施方，将 MES/ERP/台账变为可问答资产；规模上限为台账级（≤10 万实体），核心路径零依赖，非结构化文档检索依赖本机 Ollama embedding 与 chromadb。
+CSV 台账驱动的确定性数据问答框架：将结构化数据建模为知识图谱，问答链路依次走规则引擎、公理推理机、GraphRAG 与混合检索兜底，每个答案附可回溯证据。提供 REST API（含溯源、鉴权、多租户、本体自演进接口）与 MCP 服务端（四个只读工具）供 Agent 接入。核心路径纯标准库零依赖，开源算法原子层加闭源编排层的双轨模式，README 明确给出能力与规模边界（内存图≤10万实体）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 确定性规则引擎生成答案，每条附证据并可正向/反向溯源
-- 29 道自检门与两套问答评测集（331 题自动集 + 31 题外部集）
-- MCP 服务器让 Claude Desktop、Cursor 等 Agent 直连知识库
-- 换行业只换词典/schema/公理集，已注册 21 个行业知识库
+- 规则引擎给确定性答案，每个答案对得上原始记录并附证据链
+- MCP 服务端纯标准库实现，暴露 ask/trace_forward/trace_reverse/stats 四个只读工具
+- 本体自演进人在环闭环：候选提报、人拍板并入、版本回退
+- 内置 29 道自检门与两套评测集（331 题自证集 + 99 题外部问法集）
 
 ## 适用场景
 
-- 让业务人员不写 SQL 直接用自然语言查工厂台账
-- 按批次/原料做质量追溯（正向与反向溯源）
-- 把知识库接入 Claude Desktop 或自研 Agent 供其提问
-- 本地化部署做企业数据资产问答，数据不出厂
+- 工厂业务人员不写 SQL 直接用自然语言查台账数据
+- 通过批次/原料做正向与反向质量溯源
+- 让 Claude Desktop、Cursor 等客户端通过 MCP 直接查询工厂知识库
+- 把 PDF/DOCX 文档入库后做带原文出处的问答检索
 
 ## 场景标签
 
-`知识图谱` `RAG` `数据分析` · 领域:效率与自动化
+`知识图谱` `RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **CSV 台账进，带证据的答案出。** 工厂本体驱动的确定性数据问答框架：把结构化台账变成可自然语言提问的知识图谱，规则引擎给确定答案，每个答案对得上原始记录。
-> L24: 不想 clone 仓库，也可 `pip install factory-ontology`，然后 `factory-ontology ask "..."`；config 与示例数据随包安装，换目录即可跑（CI 的 `packagi
+> L37: |`POST /api/ask`|自然语言问答（规则引擎 → 公理推理机 → 逻辑桥 → GraphRAG → 混合检索）|
 > L64: 除 REST API 外，同一套知识库也通过 **MCP（Model Context Protocol）** 暴露给 AI Agent。`codes/mcp_server.py` 是纯标准库实现，stdio JSON-RPC 2.
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5d36a2a514a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4ff110f7530b` · [字段定义](../../DATASET.md)*

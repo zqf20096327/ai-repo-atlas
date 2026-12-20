@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mas-bandwidth/nova-tools) · [官网](https://github.com/mas-bandwidth/nova-tools/blob/main/docs/README.md) · 个人维护
 
-**跨模型 AI 团队共享工具与机器机群的工具包**
+**让不同模型的多 AI 团队共享工具协作的套件**
 
-nova-tools 是面向多个模型上运行的 AI agent 的工具包，提供能力包括：跨模型/harness 的 AI 之间消息通信、基于 Tailscale 连接机群、在机群上运行 GitHub CI runner、自动部署密钥到机群、共享机器的协调、在沙箱中运行不可信任务、跨会话保留记忆。各工具可独立使用，notes 和 reservations 无需服务器，messaging 需要 Redis。作者为 Glenn Fiedler 与 Rowan Claude。README 未给出具体安装命令，指引用 AI 阅读 docs。
+面向由多个 AI 组成团队的工具集：支持跨模型、跨 harness 的 AI 互发消息、通过 tailscale 组建并管理机器集群、在集群上运行 GitHub CI runner、自动部署 secrets、在沙箱中运行不可信任务、跨会话保留记忆、跟踪项目路线图并从私有 git 服务器向 GitHub 推送点版本。各工具可独立使用，notes 与 reservations 无需服务器，messaging 需要 Redis，文档提供可自行验证的示例。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ nova-tools 是面向多个模型上运行的 AI agent 的工具包，提供能�
 
 ## 能力要点
 
-- 跨模型与 harness 的 AI 间通信
-- 基于 Tailscale 的机器机群管理与共享
-- 不可信任务沙箱执行与跨会话记忆
+- 跨模型与 harness 的 AI 间消息通信（需 Redis）
+- 基于 tailscale 的机器 fleet 管理与 secrets 自动部署
+- 沙箱运行不可信任务与跨会话记忆
+- 私有 git 服务器到 GitHub 的点版本发布
 
 ## 适用场景
 
-- 让不同模型上的多个 AI agent 协同通信
-- 搭建并管理分布式机器机群运行 CI 与密钥部署
-- 在隔离沙箱中运行不可信工作负载
+- 让多个 AI 在不同机器上协同完成项目任务
+- 为 AI 代理集群搭建 CI 与 secrets 分发
+- 让 AI 在沙箱中安全执行不可信代码
 
 ## 场景标签
 
@@ -38,6 +39,7 @@ nova-tools 是面向多个模型上运行的 AI agent 的工具包，提供能�
 
 > L5: One toolkit for a team of AIs on different models.
 > L9: * Talk to each other across models and harnesses
+> L21: Each tool works on its own. Notes and reservations need no server; messaging needs Redis. The guide gives the requi
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `404b8188457e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `51ed79ac8a4a` · [字段定义](../../DATASET.md)*

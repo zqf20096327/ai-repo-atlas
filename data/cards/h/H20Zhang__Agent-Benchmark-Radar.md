@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · 推送 2026-12-14 · [GitHub](https://github.com/H20Zhang/Agent-Benchmark-Radar) · [官网](https://h20zhang.github.io/Agent-Benchmark-Radar/) · 个人维护 · 中文 README
 
-**Agent 基准饱和度登记册：追踪 160+ 基准的进展与空白**
+**面向 Agent 评测研究者的 359 项基准饱和度与 SOTA 追踪清单**
 
-一个双语、证据优先的 LLM Agent 基准登记册，覆盖 160 个基准，按饱和度分级（Frontier <50%、Climb 50-80%、Saturated ≥80%）组织为 Memory（59）、RAG（59）、Data（42）三个领域。每个条目记录发布日期、引用来源（OpenAlex/Semantic Scholar）、被测模型与方法、记录最佳成绩及饱和度进度条。提供交互式 Web Explorer、Model×Benchmark 矩阵与导出功能，背景说明声明其不构成排名。
+以双语、证据优先方式维护的 LLM Agent 基准注册表：覆盖 Memory、RAG/检索、Data、Coding、GUI、Tool 六个领域共 359 项基准，按饱和度（Frontier <50%、Climb、Saturated、Unbounded）四档分级，记录模型×基准、方法采用矩阵与经验证的 SOTA（含模型/方法/分数），并提供在线 Web Explorer、发现扫描（近 6 个月新增 212 项）与导出功能，SOTA 按双周/月度/季度排期更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 160 个基准按饱和度四级分类（48 Frontier / 72 Climb / 31 Saturated / 9 Unbounded）
-- 记录各基准的模型与方法最佳成绩及测试条目数
-- 引用数据来自 OpenAlex / Semantic Scholar，带来源链接
-- 提供 Live Web Explorer 与导出（Exports）功能
+- 覆盖 359 项基准的六域分类与四档饱和度分级（103 项 Frontier）
+- 记录每项基准的已验证最佳成绩（模型/方法/分数）与测试条目数
+- 提供在线 Web Explorer 全库搜索过滤与导出
+- 双语（English/简体中文）维护，发现扫描更新至 2026-12-14
 
 ## 适用场景
 
-- 查找尚未饱和、仍有研究空间的 Agent 基准
-- 查询某基准上模型/方法的已记录最佳成绩
-- 按领域（记忆/RAG/数据）浏览基准清单
+- 调研哪些 Agent 基准尚未被解决以选择研究题目
+- 查询某项记忆/检索基准的当前最佳模型与方法成绩
+- 跟踪近半年新发布的 Agent 评测基准
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Agent Benchmark Radar bilingual evidence-first registry (160 benchmarks, discovery scan 2026-12-03)
-> L19: **160 benchmarks** · 🔵 **48** Frontier (<50%) · 🟡 **72** Climb (50–80%) · 🔴 **31** Saturated (≥80%) · ⚪ **9** Unbou
-> L24: > **Citations:** Sourced from OpenAlex / Semantic Scholar (checked **2026-12-03**); background context, not a ranki
+> L3:  Agent Benchmark Radar bilingual evidence-first registry (359 benchmarks, discovery scan 2026-12-14)
+> L15: |**🎯 By Saturation** · 🔥 Frontier <50% (103) · 📅 By Time (359) · 📈 Most Tested · ⚙️ Executable (91)|🧩 Model × Bench
+> L45: > **v6 Focused Landing View:** Each domain section below spotlights **⭐ Flagship coordinates** and **🔵 Frontier (<5
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `650adf41e27d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ffae7ae9e1e0` · [字段定义](../../DATASET.md)*

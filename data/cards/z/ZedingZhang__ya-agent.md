@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ZedingZhang/ya-agent) · 个人维护 · 中文 README
 
-**专为 DeepSeek 打造的命令行与桌面端 coding agent**
+**面向 DeepSeek 的桌面与 CLI agent，以持久命名 bot 管理任务**
 
-用 TypeScript 编写的共享核心同时提供 CLI 与 Electron 桌面应用，默认调用 DeepSeek API（DeepSeek-V4.1-Flash，可切换 V4-Pro），支持平台账号浏览器 PKCE 登录或 API key。机制上：SEA 通过显式用户反馈生成候选记忆卡、仅批准后生效；ICM 对标注的证据缺口做至多一次追问；有界 Tree of Agents 用根协调者加至多两个临时 worker。命令执行、ToA 启动均需逐任务批准；本地模式仅限单一 workspace 的受限文件工具。支持视觉输入（JPEG/PNG/GIF/WebP）与代码验证闭环。发布 tarball 提供三平台独立二进制；v0.8.0 Windows 安装有已知启动故障，README 建议改用源码安装。
+Ya 是围绕 DeepSeek 模型构建的桌面（Electron）与 CLI 双形态 agent：用户为重复性工作创建持久命名 bot，每个 bot 携带常设指令、会话历史、草稿与单文件夹访问授权，历史存于本地。长期记忆经 octop-memory 以 SQLite 存储并需人工审核后召回；文件工具写入前展示 diff 且不可删除文件；CLI 的 shell 执行需单独确认且不沙箱。支持 ToA 多 agent 协调（最多两个 worker）、SKILL.md 技能、MCP 工具与双语界面。默认模型为 DeepSeek-V4.1-Flash-1017。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SEA 自我进化：显式反馈生成候选记忆卡，仅批准后影响后续任务
-- 有界 Tree of Agents：根协调者 + 至多 2 个临时 worker，带 token/超时上限
-- 视觉输入直发 deepseek-flash，支持本地文件/URL/base64/Files API ID
-- CLI 与 Electron 桌面端共享同一类型化服务层，凭据走 Keychain 或受限存储
+- 持久命名 bot：常设指令、历史、草稿与文件夹授权跨重启保留
+- 本地 SQLite 记忆（octop-memory），仅人工批准的记忆卡被召回
+- 文件工具写入前 diff 审批；CLI shell 执行需独立确认
+- ToA 协调最多两个 worker，SKILL.md 技能与 MCP 工具接入
 
 ## 适用场景
 
-- 在终端或桌面以对话方式做编码与分析任务
-- 经用户批准后让 agent 在单一 workspace 内读写文件并跑测试修复
-- 用 ToA 模式做多 worker 的决策与证据研究
+- 为重复性开发任务维护专属 bot 并保留上下文
+- 让 agent 修改本地代码并逐条审批文件 diff 与命令
+- 通过 SKILL.md 复用既有工作流或接入 MCP 工具
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Ya (丫丫) is a coding agent built specifically for DeepSeek, with a command-line interface and a native desktop applic
-> L7: Ya uses the DeepSeek API (`DeepSeek-V4.1-Flash` by default, with the option to switch to `DeepSeek-V4-Pro-0813`), st
-> L17: - **SEA controlled learning:** explicit user feedback becomes a candidate memory card. Only approved cards can infl
+> L5: Ya is a desktop and CLI agent for DeepSeek built around **persistent named bots instead of disposable sessions**.
+> L7: Rather than opening throwaway chat sessions, you keep dedicated bots for recurring jobs—each with its own name, opti
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `38c1c82e8b11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c452c9745f3a` · [字段定义](../../DATASET.md)*

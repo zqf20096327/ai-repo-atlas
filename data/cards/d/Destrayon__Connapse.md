@@ -1,10 +1,10 @@
 # Destrayon/Connapse
 
-⭐ 24 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://www.connapse.com) · 个人维护
+⭐ 24 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://www.connapse.com) · 组织维护
 
-**给 AI agent 用的自托管知识后端：持久记忆+混合检索**
+**自托管的 AI 代理知识库：MCP 接入、混合检索与代理记忆**
 
-开源自托管知识后端（.NET 10），为 AI agent 提供跨会话的持久可检索记忆：上传 PDF/Office/Markdown 等文档或挂接现有 S3/本地文件系统，经解析、分块、嵌入后支持向量+关键词混合检索（凸组合/DBSF/AutoCut 融合）。agent 可通过 11 个 MCP 工具、REST API、CLI 或 Web UI 访问。嵌入与 LLM 可在 Ollama、OpenAI、Azure OpenAI、Anthropic 间运行时切换。提供多级 RBAC、审计日志与速率限制；项目处于 v0.3.x 活跃开发期，pre-1.0。
+面向 AI 代理的自托管知识库：将本地文件、SFTP、S3、Azure Blob、GitHub、Confluence 与 Jira 接入为可检索数据源，代理通过 MCP 服务器或 REST API 访问。提供向量+关键词的混合检索、可选 cross-encoder 重排、带日期与来源的代理记忆空间（个人/团队、含更正历史），以及按源系统权限裁剪搜索结果。内置 23 个命名 MCP 工具，基于 .NET 10、PostgreSQL、pgvector 与 MinIO，MIT 许可，Docker 一键部署。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 混合检索：向量+关键词，可配置融合策略（凸组合/DBSF/AutoCut）
-- 11 个 MCP 工具供 agent 查询与构建知识库
-- 运行时切换嵌入/LLM 提供商（Ollama/OpenAI/Azure/Anthropic），无需重启
-- 容器级项目隔离 + 多级 RBAC + 审计日志
+- 23 个命名 MCP 工具（搜索、文档、记忆、代码符号、审批等分组）
+- 混合检索+可选重排器，自报 enterprise-v1 评测 nDCG@10 0.677
+- 代理记忆空间：事实带日期与来源，更正保留历史，按权限过滤可见性
+- 搜索结果按读者在源系统中的实际权限裁剪
 
 ## 适用场景
 
-- 让我的 AI agent 跨会话记住并检索研究资料
-- 把现有 S3/本地文件接入为可检索的知识源
-- 团队搭建项目隔离、带权限与审计的知识后端
+- 让 Claude Code、Cursor、VS Code 中的代理检索公司文档与工单
+- 为代理提供跨会话的团队记忆空间并保留更正历史
+- 在源系统权限约束下向不同用户/代理返回不同的检索结果
+- 对 GitHub/Confluence/Jira 数据做带引用的 RAG 检索
 
 ## 场景标签
 
-`知识库管理` `RAG` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `RAG` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: Every time you start a new conversation, your AI agent starts from zero — no memory of past research, no access to 
-> L173: - **🤖 4 Access Surfaces** — Web UI, REST API, CLI (native binaries), and MCP server for Claude. Built for humans, 
+> L15: Connapse is a self-hosted knowledge base for AI agents. Point it at your files, SFTP servers, S3 buckets, Azure Blo
+> L17: **Who it's for:** teams and developers who want Claude, Cursor, VS Code or their own agents to work from the compan
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `5ee48094d2d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `67f58cd2ab32` · [字段定义](../../DATASET.md)*

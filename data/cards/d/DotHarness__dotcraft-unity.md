@@ -2,9 +2,9 @@
 
 ⭐ 24 · C# · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/DotHarness/dotcraft-unity) · 组织维护 · 中文 README
 
-**让 AI agent 在 Unity Editor 内运行 C# 与自动化的集成工具**
+**让 AI agent 操控 Unity Editor 的集成与自动化工具**
 
-面向 Unity 开发者的 AI agent 集成层：agent 可在运行中的 Unity Editor 里执行 C#、编译脚本并读取错误、跟踪 play mode 与重载状态，核心功能无需向项目安装任何内容。可选的 Unity 包（UPM）额外提供编辑器内聊天、面向其他编码 agent 的 MCP Gateway 及项目自定义工具。要求 Unity 2021.3 至 6.6 的 Mono 运行时，不支持 CoreCLR。支持 DotCraft、Codex 插件市场及其他带 Skills 目录的 agent 安装。
+为 Unity Editor 提供 AI agent 集成层：agent 可在运行中的 Unity Editor 里执行 C#、编译脚本并读取编译错误、跟踪 Play Mode 与域重载状态，且无需向项目安装任何内容。支持 Unity 2021 至 Unity 7 Alpha（Windows x64）。安装路径覆盖 DotCraft 插件市场、Codex marketplace，以及其他 agent 通过复制 Skills 目录加 PowerShell 脚本安装 CLI；编辑器内聊天需另装 Unity ACP。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- agent 在运行中的 Unity Editor 内执行 C# 并读取编译错误
-- 无需向项目安装内容即可使用的 CLI 路径
-- 可选 Unity 包提供编辑器内聊天、MCP Gateway 与自定义工具
-- 跟踪 play mode 与域重载状态
+- agent 可在运行中的 Editor 执行 C# 并读取编译错误
+- 跟踪 Play Mode 与 reload 状态，无需向项目安装内容
+- 支持 DotCraft、Codex 插件市场及其他 agent 的 Skills 接入
+- 支持 Unity 2021 至 Unity 7 Alpha（Windows x64）
 
 ## 适用场景
 
-- 让编码 agent 直接操作 Unity 场景与脚本
-- 在编辑器内与 agent 对话完成开发任务
-- 通过 MCP Gateway 接入其他编码 agent
+- 让 agent 检查场景并列出缺失脚本的 GameObject
+- 在 Editor 内编译脚本并自动读取报错
+- 自动化跟踪 Unity 的 Play Mode 与域重载
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: Unified AI agent integration for Unity Editor—in-editor chat, CLI/MCP automation, and the option to use it without i
+> L5: Unified AI agent integration and automation for Unity Editor.
 > L9: Your agent can run C# in a running Unity Editor, compile scripts and read the errors, and keep track of play mode an
-> L11: Requires Unity 2021.3 to 6.6 on the Mono runtime. CoreCLR is not supported yet.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `376811ab0546` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d329f872764a` · [字段定义](../../DATASET.md)*

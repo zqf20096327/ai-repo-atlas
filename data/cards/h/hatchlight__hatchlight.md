@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hatchlight/hatchlight) · [官网](https://hatchlight.app/) · 组织维护
 
-**在本机 GPU 或自有 API key 上并排对比多个 AI 图像/视频模型**
+**本地 GPU 或自有 API key 并行对比多个 AI 画图/视频模型**
 
-Hatchlight 是一个开源图像与视频生成工具，提供桌面应用、CLI、Docker 服务器与 MCP 服务器四种形态。核心机制是将同一提示词发送给多个模型并排展示结果及各自耗时与花费，并按用户选择对模型排序。本地模型按显卡自动选择合适的量化版本（16/8/4 bit），云端模型使用用户自己的 key 直连；结果与密钥数据保留在本机，无账号与遥测。LoRA 训练仅限 Windows/WSL 与 NVIDIA 12 GB 显存。
+Hatchlight 是一个生成图像与视频的应用，提供桌面端、CLI、Docker 服务器与 MCP server 四种形态。一次提示词并行发送给多个模型并排展示耗时与费用；支持本地模型（按显卡内存自动选版本下载运行）与云端服务（用户自有 key 直连）；内置聊天助手可代为选模型、写提示词、生成图像并保持角色一致性；支持 LoRA 加载与 SDXL LoRA 训练、图生图、遮罩重绘、放大；提供画廊与多语言界面。MIT 许可，无遥测，数据留在本机。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Hatchlight 是一个开源图像与视频生成工具，提供桌面应用、CLI
 
 ## 能力要点
 
-- 同一提示词发送多模型并排对比，显示耗时与花费，可盲选排序
-- 本地运行 SDXL、FLUX、Qwen-Image、Wan 2.1/2.2 等图像与视频模型，含多档量化版本
-- LoRA 加载与 SDXL LoRA 训练，可复用 ComfyUI/AUTOMATIC1111/Forge/Stability Matrix 目录
-- MCP 服务器与 OpenAI 图像 API 兼容层，供 Claude Code、Open WebUI 等调用
+- 一次提示词并排对比多个模型，显示耗时与费用，可按偏好排名
+- 本地运行：自动检测显卡并下载适配版本，下载后可离线使用
+- MCP server 与 OpenAI/AUTOMATIC1111 兼容 API，供 Claude Code、Open WebUI 等接入
+- 支持 LoRA 加载、SDXL LoRA 本地训练与角色一致性检查
 
 ## 适用场景
 
-- 用一张卡并排比较多个生成模型的效果、速度和成本
-- 在无账号、数据不出本机的前提下生成图片和视频
-- 训练自己的 SDXL LoRA 并管理角色与风格
-- 让 AI agent 或其他应用（SillyTavern 等）调用本机模型生成图片
+- 在自己的显卡上离线生成图片和视频
+- 并排对比不同模型在相同提示词下的效果、速度与费用
+- 让 AI agent 通过 MCP 调用本地图像模型
+- 自建家庭/小团队图像生成服务器
 
 ## 场景标签
 
-`图像生成` `视频生成` `微调` · 领域:内容生成
+`图像生成` `视频生成` `微调` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L16: Make pictures and videos with many AI models, side by side. Run them on your
-> L44: **Models on your computer.** Picture and video models from the catalog, many
-> L83: 16:9, with FLUX". It picks models, writes the prompts and makes the pictures.
+> L18: Make pictures and videos with many AI models, side by side. Run them on your
+> L47: **Models on your computer.** Picture and video models from the catalog, many
+> L181: The same program makes pictures from the command line, and lets agents that
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ff77317b6062` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3e25473125fc` · [字段定义](../../DATASET.md)*

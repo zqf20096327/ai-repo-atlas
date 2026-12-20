@@ -2,9 +2,9 @@
 
 ⭐ 22 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/xarillian/chorus-llm) · 个人维护
 
-**面向多 agent 应用与游戏的可嵌入本地 LLM 运行时**
+**面向多 agent 应用的嵌入式本地 LLM 推理运行时**
 
-基于 llama.cpp 的可嵌入本地推理运行时，C++/C 语言实现，面向原生应用、模拟与游戏（首发支持 Godot 4.4+）。单模型服务多个独立调度的 agent，由 Chorus 自身实现应用级调度器、请求准备、采样、会话生命周期与批处理布局，提供持续批处理、优先级调度、会话独立历史、JSON Schema/GBNF 结构化输出与文本嵌入。以 Vulkan（Linux/Windows）、Metal（Apple Silicon）或 CPU 运行，无需 CUDA、Python 运行时或独立推理服务器。通过 SCons 从源码构建，C ABI 也可进程外托管。
+基于 llama.cpp 构建的可嵌入式 LLM 运行时，面向原生应用、模拟与游戏：单个加载模型通过共享多序列上下文服务多个独立调度的 agent，提供持续批处理、优先级调度、持久会话状态、JSON Schema/GBNF 结构化输出与文本嵌入。以 C++ API 与稳定 C ABI 链接进宿主进程，也可进程外托管实现故障隔离；Godot 4.4+ 为首个引擎集成。无 CUDA、Python、云服务或独立推理服务器。从源码用 SCons/CMake 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单模型持续批处理服务多个并发 agent，共享多序列上下文
-- JSON Schema/GBNF 结构化输出与逐请求生成参数
+- 单模型并发服务多 agent，共享上下文的持续批处理与优先级调度
 - C++ API 与稳定 C ABI，可进程内嵌入或进程外托管
-- Godot 4.4+ 引擎集成（typed 资源、signals、Project Settings）
+- Linux/Windows Vulkan 与 Apple Silicon Metal 加速，消费级 GPU 为一等目标
+- JSON Schema/GBNF 结构化输出、逐请求生成参数与文本嵌入
 
 ## 适用场景
 
-- 游戏内为多个 NPC/角色并发驱动本地 LLM 对话
-- 原生应用中嵌入本地推理，无需独立推理服务
-- 需要在应用内做结构化输出与相似度检索嵌入的场景
+- 游戏 NPC 由本地 LLM 驱动多角色对话
+- 模拟/多 agent 应用在进程内直接生成文本
+- 为应用生成嵌入向量做本地相似检索
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8560dc074d1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dabeaf877a66` · [字段定义](../../DATASET.md)*

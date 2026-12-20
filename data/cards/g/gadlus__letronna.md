@@ -2,42 +2,42 @@
 
 ⭐ 26 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gadlus/letronna) · [官网](https://letronna.ai) · 组织维护
 
-**自带云与加密钱包的 Rust 编程 Agent 桌面/终端应用**
+**带自有云与加密钱包的 Rust agent：输入提示，产出可访问的在线链接**
 
-用 Rust 编写的 Agent 应用，提供桌面（GPUI）、终端与手机（即将推出）三种形态，共用同一 Rust 核心。用户以提示词下达任务，Agent 可在本地或 Letronna Cloud 构建并托管 Web 应用至可访问的 live link；通过 x402 协议用加密钱包支付 API 费用。本地支持文件、shell、浏览器等工具、子 Agent 协作、本地 GGUF 模型运行，可接入 OpenAI/Anthropic/Gemini/Ollama/OpenRouter 等多种模型来源，支持 MCP 与插件扩展。README 自述处于 Alpha 阶段，会有粗糙之处与破坏性变更。
+Letronna 是一个以 Rust 编写的 agent：可在本地或 Letronna Cloud 上构建 web 应用并把结果部署为在线链接，通过内置加密钱包按 x402 支付所需 API 费用。以 GPUI 桌面应用、终端应用交付，桌面与终端共享同一 Rust 核心，宣称冷启动 7.65 ms、闲置 9.5 MB。支持文件/shell/浏览器/图像等工具、子代理与计划任务、本地 GGUF 模型离线运行，可接入 OpenAI、Anthropic、Gemini、Ollama 等多种模型来源，扩展机制包括 MCP、插件、skills 与 hooks。手机应用标注即将推出。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Letronna Cloud 云端构建并托管 Web 应用，输出 live link
-- 经 x402 协议用加密钱包支付 API 费用
-- 本地运行 GGUF 模型（GPU、无需联网）
-- 支持 MCP 服务器、JavaScript/Python 插件与多种模型来源
+- 任务在本地或 Letronna Cloud 运行，结果部署为在线链接，支持云端后台继续与推送分支/开 PR
+- 内置开源加密钱包，经 x402 为 API 付费；每条回答显示 token 与成本
+- 支持本地模型：按硬件选型、下载校验、GPU 离线推理，可从 Hugging Face 添加任意 GGUF
+- 扩展机制覆盖 MCP（stdio/HTTP）、JavaScript/Python 插件、skills、hooks 与 ACP 编辑器接入
 
 ## 适用场景
 
-- 用自然语言让 Agent 构建 Web 应用并获取在线链接
-- 在终端后台运行长任务并在本地使用 Agent 工具
-- 按需接入自有模型或云服务商，并查看每条回答的 token 成本
+- 用一句提示生成并部署一个 web 应用，得到可分享的在线链接
+- 在本地 GPU 上离线运行 agent，不依赖外部网络
+- 通过 GitHub 仓库会话让 agent 自动推送分支并开 pull request
+- 按计划定时执行 agent 例行任务并接入 OAuth 连接器
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`推理引擎` `模型量化` `编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  An agent with its own cloud and wallet. Prompt in, live link out.
 > L18: Letronna is an agent with its own cloud and wallet. It builds on your computer or in Letronna Cloud, hosts the resu
 > L44: - Hosted models on your Letronna account (frontier models at 70% off, see pricing), your ChatGPT or Claude plan, Op
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4511789812c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `77aff98b967e` · [字段定义](../../DATASET.md)*

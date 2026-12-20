@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark) · 个人维护
 
-**在 3-4 台 DGX Spark 上运行 DeepSeek 1017 EXL3 的推理配方与基准仓库**
+**在 3-4 台 DGX Spark 上运行 DeepSeek 1017 EXL3 量化的部署配方与基准**
 
-TensorFold 项目的部署配方仓库：给出在 3 或 4 台 NVIDIA DGX Spark 上以张量并行（TP3/TP4）运行 DeepSeek 1017（EXL3 约 3.51 bpw 量化、switchless RoCE 互联）的精确构建、安装与启动步骤，并发布各版本（1.2.4–4.0.0）的冷预填、解码吞吐、KV 缓存命中与 agent 工作流基准测量及可复现证据。关键机制包括自适应投机解码、智能 KV 保留控制器与有界 KV 迁移规划。面向具备多节点 DGX Spark 硬件的本地 LLM 部署者，限制为硬件与配置特定。
+提供 DeepSeek 1017 在 DGX Spark 集群上的 TensorFold 部署配方，分 TP3（3 机）与 TP4（4 机）两条独立路线，使用 EXL3 ~3.51 bpw 混合量化路由专家。内含 Smart CUDA Graph / KV Cache / 自适应推测三个控制器、图像感知前缀缓存与带校验修复的 JSON 兼容层，附各版本精确构建源码、可复现基准数据与机器可读测量导出，上下文达 401,408 token。需自备 DGX Spark 硬件并按配方从源码构建。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ TensorFold 项目的部署配方仓库：给出在 3 或 4 台 NVIDIA DGX Spark 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TP3/TP4 两套精确构建与启动配方，含 NCCL 补丁与四rank权重制备
-- 智能自适应 KV 保留与自适应投机解码控制器（CPU 侧学习）
-- 各版本冷预填/解码/工作流基准与可复现测量（如 TP4 4,289 tok/s 冷预填中位数）
-- 7M–9M KV 配置、C12–C16 并发、401,408 上下文与 MAX/8K 视觉网关
+- TP4 4.0.x 配方：4,277 tok/s 冷 prefill、C16 下 331.7/287.5 tok/s 代码/散文解码总和
+- 三个智能控制器：Smart CUDA Graph、KV Cache 与自适应推测控制
+- TP3 1.2.8：32K–128K 冷 prefill 较 1.2.7 提升 51–58%
+- 136/136 冻结 agent/工具工作流任务通过，附机器可读测量与离线审计
 
 ## 适用场景
 
-- 在多台 DGX Spark 上部署 DeepSeek 1017 本地推理服务
-- 查询多节点 TP 部署的预填/解码吞吐实测数据与方法
-- 参考 KV 缓存保留与投机解码的调参经验
+- 在自有 DGX Spark 集群上按精确配方部署 DeepSeek EXL3 推理
+- 参考公开基准数据评估 Spark 集群推理吞吐
+- 查阅推理内核与控制器实现源码
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ TensorFold 项目的部署配方仓库：给出在 3 或 4 台 NVIDIA DGX Spark 
 
 ## 证据(README 行号)
 
-> L1: # DeepSeek V4.1 Flash on 3 or 4 DGX Sparks
-> L9: |Hardware|3 DGX Sparks|4 DGX Sparks, switchless cycle|
-> L77: - **Build / install / launch 1.2.8** · profile · exact source
+> L77: **Current production recipe: 4.0.4.** DeepSeek 1017, four DGX Sparks,
+> L163: **Choose TP3 or TP4 - the same TensorFold foundations, smart adaptive
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `17bc4fec9b14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `52b1f6d026b6` · [字段定义](../../DATASET.md)*

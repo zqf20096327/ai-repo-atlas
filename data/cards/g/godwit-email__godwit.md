@@ -1,10 +1,10 @@
 # godwit-email/godwit
 
-⭐ 237 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/godwit-email/godwit) · [官网](https://godwit.email) · 组织维护 · 中文 README
+⭐ 237 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/godwit-email/godwit) · [官网](https://godwit.email) · 个人维护 · 中文 README
 
-**跨平台桌面邮件客户端，内置 AI 助手并以本地脱敏保护隐私**
+**本地脱敏的 AI 邮件桌面客户端，跨 macOS/Windows/Linux**
 
-以 Go 编写的桌面邮件客户端，支持 macOS/Windows/Linux，接入任意 IMAP/SMTP 账户并提供邮件同步、会话视图、标签规则、搜索与退订等功能。内置助手 Wit 可阅读附件、回答邮件问题、总结、翻译与撰写草稿（只写不发）。发送给云端模型前在本机用本地识别模型对姓名、号码、密钥等做脱敏；所有 AI 能力通过 Skills（SKILL.md）、TypeScript 插件、原生插件与 MCP 服务器等扩展点开放，也向 Claude Code、Cursor 等 MCP 应用提供 `godwit mcp` 接口。安装方式为官网安装包、Homebrew、微软商店或 Linux 脚本。
+Go 编写的跨平台桌面邮件客户端，支持任意 IMAP/SMTP 账户，内置 AI 助手 Wit 可读邮件、读附件（PDF/Office/CSV）、总结、翻译并起草回复（只写草稿、不代发）。发送前在本机用本地识别模型对姓名、账号、电话、密钥等做脱敏并记录日志。AI 能力通过统一扩展点开放：SKILL.md 技能、TypeScript 插件（@godwit/sdk）、C ABI 原生插件、MCP 服务器，并对外提供 `godwit mcp` 让其他 agent 读写邮件。安装走 dmg/installer/deb 或脚本；凭据存系统钥匙串，Linux 无钥匙串可用加密文件替代。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 发送云端模型前在本机对敏感信息做脱敏并记录掩码日志
-- 支持任意 OpenAI/Anthropic 兼容模型服务，含 Ollama 与 LM Studio 本地运行时
-- Skills/插件/MCP 服务器三层扩展机制，AI 功能与应用共享同一扩展点
-- `godwit mcp` 让外部 MCP 应用读取邮件与创建草稿
+- 云模型调用前本机脱敏（本地识别模型+脱敏日志），密钥存系统钥匙串
+- 接入任意 OpenAI 兼容或 Anthropic 兼容服务，含 Ollama、LM Studio 等本地模型
+- 四类扩展：SKILL.md 技能、TypeScript 插件、C ABI 原生插件、MCP 服务器
+- `godwit mcp`/MCP over HTTP 让 Claude、Cursor 等外部 agent 读邮件、建草稿
 
 ## 适用场景
 
-- 在桌面端集中管理多个 IMAP/SMTP 邮箱并离线同步
-- 让 AI 总结、翻译邮件并起草回复，由本人确认后发送
-- 连接本地模型运行时以减少邮件内容外发
-- 为 Wit 编写 SKILL.md 技能或 TypeScript 插件扩展功能
+- 在一个客户端里统一管理 Gmail、Outlook、QQ/163 等多个 IMAP 账户
+- 让 AI 总结、翻译邮件并起草回复，同时敏感信息不出本机
+- 通过 MCP 把邮箱作为工具接入自己的 agent 工作流
+- 用 SKILL.md/插件给邮件客户端添加自定义动作按钮
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `文档解析` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `7b2b9330b480` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4e2c329e3854` · [字段定义](../../DATASET.md)*

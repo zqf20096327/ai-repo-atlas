@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xenofex7/ha-wine-tracker) · [官网](https://xenofex7.github.io/ha-wine-tracker/) · 个人维护
 
-**酒窖管理应用：AI 识别酒标并整合 Vivino 数据**
+**酒窖管理器：AI 标签识别、Vivino 检索、适饮期与统计**
 
-面向葡萄酒收藏者的酒窖管理应用，以 Home Assistant 插件或独立 Docker 容器两种方式部署。核心流程：拍摄酒标照片后由 AI（Anthropic/OpenAI/OpenRouter/Ollama/MiniMax/Mistral 六家可选）填充年份、产区、品种、成熟期、口感画像与配餐建议等字段；也可通过 Vivino 按名称导入评分与价格。附带 AI 侍酒师聊天（可在对话中对酒窖增删改）、多视图/筛选/统计、REST API 供 Home Assistant 传感器使用。AI 功能可选，无 API key 时 Vivino 检索仍可用。
+以 Flask + SQLite 构建的自托管酒窖管理应用，从酒标照片录入开始：AI 识别填写酒款字段（成熟期、口感、配餐），按名称在 Vivino 全目录检索导入评分与产区，追踪瓶数、适饮窗口与价值变化。提供高级过滤、统计图表、3D 产区地球视图与 AI 侍酒师对话页（改动需确认后保存）。可装为 Home Assistant 附加组件或独立 Docker 容器运行，后者支持多用户与只读账户。标签识别与聊天需配置一个 AI 提供商的 API key，其余功能无需账户。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- AI 识别酒标并自动填充成熟期、口感画像与配餐建议
-- 支持 Anthropic/OpenAI/OpenRouter/Ollama/MiniMax/Mistral 六个 AI 提供方，Ollama 可全本地运行
-- Vivino 按名称搜索导入评分与价格，无需账号
-- AI 侍酒师聊天支持在对话中对酒窖做增删改操作
+- AI 酒标识别填写字段，支持 6 家提供商含本地 Ollama
+- Vivino 全目录名称检索与 Vivino ID 管理
+- AI 侍酒师聊天页可直接增删改酒款，改动需确认
+- REST API 暴露酒窖数据供 HA 传感器使用
 
 ## 适用场景
 
-- 拍一张酒标照片就录入一瓶酒的全部信息
-- 追踪库存、饮用窗口和酒窖总值变化
-- 把酒窖数据接入 Home Assistant 仪表盘
+- 拍酒标照片自动录入酒款信息与适饮期
+- 从 Vivino 导入评分与产区建立酒窖档案
+- 在 Home Assistant 仪表盘中展示酒窖库存实体
+- 与 AI 侍酒师对话管理在库酒款
 
 ## 场景标签
 
-`聊天机器人` `图像视频处理` · 领域:对话与助手
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L14: Wine Tracker manages your wine cellar from label photo to tasting note. Snap a
-> L16: prices, then track bottles, drink windows and value over time. It runs as a
-> L17: Home Assistant add-on in the HA sidebar, or as a standalone Docker container
+> L39: - AI label recognition fills in all fields, including maturity phases, taste
+> L79: - Home Assistant ingress: embedded in the HA sidebar
+> L99: - An API key for one AI provider, only if you want label recognition and the
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `853a28d2b1d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `222d67ead7a3` · [字段定义](../../DATASET.md)*

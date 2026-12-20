@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
 
-**跨 Apple Silicon Mac 与 Omarchy Linux 分片运行一个本地模型，聚合为 OpenAI 兼容端点**
+**把一个本地模型拆分到多台 Mac/Linux 上聚合为一个 OpenAI 兼容端点**
 
-omarchy-cluster 将局域网内多台机器（macOS Mac、Omarchy M+ Linux Mac，甚至 iPhone）组成推理集群：discover 用 mDNS 发现节点，probe 测量节点间链路并固定最快线路，place 检查模型与各节点层数容量，serve 通过 token 认证的节点 agent 启动流水线 rank，在 :8020 暴露一个 OpenAI 兼容端点。每台机器只持有自己的层与 KV cache，不跨机共享内存。文档明确分片以速度换容量，单机能装下时应先单机运行。
+在局域网内多台机器（macOS、Omarchy Linux、iPhone）上运行同一个本地模型：通过 mDNS 发现节点、测量节点间路由、按各机内存规划层分配，以流水线方式启动各节点 rank，在网关 8020 端口提供 OpenAI 兼容端点。各节点持有自己的层与 KV cache，不做跨机内存池化；提供 llama.cpp/MLX/Sushi 等多种引擎，带内存守护、token 鉴权与 TLS 节点代理。适用场景是模型放不进单机内存的用户；README 明确拆分会以速度换容量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ omarchy-cluster 将局域网内多台机器（macOS Mac、Omarchy M+ Linux Mac�
 
 ## 能力要点
 
-- 多机流水线分片运行单个本地模型，统一 OpenAI 兼容端点（:8020）
-- mDNS 发现、节点对链路测量与层容量规划，每节点独立内存
-- 四种引擎：mlx（默认）、llama.cpp RPC、Sushi、joint
-- 节点 agent TLS+token 认证，guard 按内存阈值自动停止
+- 跨机流水线切分单一模型，聚合为一个 OpenAI 兼容端点（:8020）
+- mDNS 发现、节点间测速并固定最快路由的自动放置机制
+- 支持 MLX（Metal/Vulkan）、llama.cpp RPC、Sushi、joint 四种引擎
+- 节点代理 TLS+token 认证、内存阈值自动停机
 
 ## 适用场景
 
-- 单个模型在任何一台 Mac 上装不下时跨多机分片运行
-- 用 Mac Studio 加 Omarchy Linux Mac 加 x86 CUDA 机器组本地推理集群
-- 在局域网内提供本地 OpenAI 兼容 API 给应用调用
+- 想跑的模型超出任何一台现有机器的内存
+- 把家里闲置的几台 Mac/Linux 组成推理集群
+- 局域网内为多个客户端提供统一的本地模型 API
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1cb5b7dd1dc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b60a27b5bcd8` · [字段定义](../../DATASET.md)*

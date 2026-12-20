@@ -2,9 +2,9 @@
 
 ⭐ 23 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/fastn-ai/fastn-mcp) · [官网](https://fastn.ai) · 组织维护
 
-**面向 SaaS 的多租户 MCP 网关：给 AI agent 受控接入 250+ 集成**
+**托管 MCP 网关：为 AI agent 提供受治理的工具接入端点**
 
-Fastn 平台的 Model Context Protocol（MCP）服务器：通过单一多租户端点把 AI agent 与应用连接到 Slack、Jira、GitHub、Salesforce 等 250+ 服务，提供 OAuth 2.1 托管认证、基于角色的权限、审计日志与多步 Flow 自动化。面向构建 AI agent 的 SaaS 开发团队。支持 stdio/SSE/Streamable HTTP 三种传输；提供托管端点 mcp.live.fastn.ai，也可 pip 安装或 Docker 自部署。create_flow/update_flow 工具标注为开发中。
+Fastn Connect 的托管 MCP 网关：将多个 MCP server、应用连接器与数据库汇聚到单一 URL，提供 per-user OAuth、RBAC/ABAC 治理、PII/PHI 脱敏、审计日志与 per-tool 配置，供 MCP 客户端以 Streamable HTTP 远程接入。仓库本身不含服务端代码，使用流程为在 connect.fastn.dev 登录并连接工具，复制网关 URL 加入客户端。支持多租户 agent 场景，可通过 access key 以 bearer token 接入无法弹窗登录的客户端。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Fastn 平台的 Model Context Protocol（MCP）服务器：通过单一多租户
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@ Fastn 平台的 Model Context Protocol（MCP）服务器：通过单一多租户
 
 ## 能力要点
 
-- 250+ 连接器，统一 MCP 端点暴露 11 个工具
-- OAuth 2.1 托管认证与基于角色的治理、审计
-- stdio / SSE / Streamable HTTP 多传输，Docker 自部署
-- 多步工作流（Flow）创建、运行与管理
+- 单一托管端点聚合多个 MCP server、连接器与数据库
+- per-user OAuth、RBAC/ABAC、PII/PHI 脱敏与审计日志
+- 支持多租户 agent（一个 agent key 服务多租户与用户）
+- 支持 access key bearer token 方式接入
 
 ## 适用场景
 
-- 让 Claude Desktop / Cursor 等 MCP 客户端直接操作 Slack、Jira、GitHub 等客户系统
-- SaaS 产品为终端客户的 AI agent 提供受治理的集成访问
-- 自托管 MCP 网关并用 Docker 部署到生产环境
+- 让 AI agent 以受治理方式访问企业 SaaS 工具
+- 为多租户 agent 产品提供统一的工具接入网关
+- 为无法交互登录的客户端配置 access key 接入
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/集成平台
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Give your AI agents and apps secure, governed access to your customers' tools and systems through one multi-tenant
-> L5: Part of Fastn, the embedded integration platform for SaaS products and AI agents. Fastn MCP Server is a production-r
+> L1: # Fastn MCP Gateway
+> L3: One hosted MCP endpoint for all your tools. Fastn Connect puts any number of MCP servers, app connectors and databas
+> L5: There is nothing to install or host. This repository holds no server code: it points to the gateway and its docs.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `9062b613d7b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b11f2f5eb0c1` · [字段定义](../../DATASET.md)*

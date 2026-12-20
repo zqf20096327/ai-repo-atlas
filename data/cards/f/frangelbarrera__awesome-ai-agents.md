@@ -2,9 +2,9 @@
 
 ⭐ 23 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/frangelbarrera/awesome-ai-agents) · 个人维护
 
-**AI agent 工具策展清单：覆盖框架、编码/自动化/安全 agent 等 22 类**
+**AI agent 框架与工具的策展索引：22 类分类清单**
 
-CC0 许可的策展清单（awesome list），收录 AI agent 框架、编程与编码 agent、工作流自动化、渗透测试、OSINT、本地自托管 agent、评测基准等 22 个类别的工具条目。每个条目给出仓库描述、技术栈、引擎分类（本地推理/API/Hybrid）与部署方式（CLI/Web UI/Docker/Library）字段，并附术语表定义分类口径。通过 PR/issue 接受新增条目，面向为 agent 技术选型查找工具的开发者。
+以 Awesome 清单形式维护的 AI agent 资源索引，按 22 个类别组织条目，覆盖 agent 框架、编码 agent、自动化工作流、渗透测试与 OSINT、MCP 协议、评测基准、本地自托管 agent 等。每个条目以表格形式给出引擎分类（本地推理/API/混合）与部署形态（CLI/Web UI/Docker/库）两个标准化参数，并标注部分项目的停更状态。清单采用 CC0-1.0 许可，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CC0 许可的策展清单（awesome list），收录 AI agent 框架、编程与
 
 ## 能力要点
 
-- 22 个类别的 agent 工具条目，含技术栈/引擎/部署方式字段
-- 引擎分类术语表：Local Inference / API-based / Hybrid
-- 覆盖编码 agent、道德黑客、OSINT、评测基准等细分领域
-- CC0 许可，PR/issue 方式接受收录
+- 22 个类别的 agent 工具分类索引
+- 统一标注引擎分类（本地/API/混合）与部署形态参数
+- 标注项目的停更与弃用状态（如 SuperAGI、Plandex、Void）
+- 附术语表并接受社区 PR 更新
 
 ## 适用场景
 
-- 查找与对比 AI agent 框架和编码 agent 工具
-- 了解本地推理与 API 型 agent 部署方式的分布
-- 寻找安全测试、OSINT 等专门领域的 agent 项目
+- 为 agent 项目选型时按类别浏览候选框架与工具
+- 查找本地自托管或边缘部署的 agent 方案
+- 了解安全测试、OSINT 方向的 agent 工具生态
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ CC0 许可的策展清单（awesome list），收录 AI agent 框架、编程与
 
 ## 证据(README 行号)
 
-> L14: A curated index of AI agent frameworks, security tools, and autonomous workflows for 2026. Covers offensive securit
-> L27: ## 📑 Index
+> L12: A curated index of AI agent frameworks, security tools, and autonomous workflows for 2026. Covers offensive securit
+> L24: ## 📑 Index
+> L51: |Repository|Description|Stack|Engine|Deployment|Link|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ac24759a0837` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bf0365c93640` · [字段定义](../../DATASET.md)*

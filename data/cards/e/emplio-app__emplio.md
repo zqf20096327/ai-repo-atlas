@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/emplio-app/emplio) · [官网](https://emplio.app) · 组织维护
 
-**给整个团队共享的开源 AI 员工，自动干活并自我学习**
+**团队共享的自学习 AI 员工，供机构分配并跟进工作**
 
-面向企业团队的自托管 AI 员工应用：团队成员通过网页、Telegram 或桌面应用与其对话，它在自己专属的容器计算机与浏览器中执行任务。架构上采用管理者-工作者模式：主对话作为管理者通过 hand-off 派发任务、核验结果，自动创建具名 agent；记忆以 git 仓库（Gitea）存储，支持 diff 与回滚；技能与工具由其自行编写保存。模型仅通过 OpenRouter 接入（默认组合为 Claude Sonnet 管理、Claude Haiku 执行）。需 Docker 部署，计划 4GB 内存加每人 2GB。当前限制：仅 OpenRouter 一个模型提供商、部分应用仍需 Composio、桌面应用较新。
+面向代理公司、会计/律所、咨询工作室等客户服务型团队的单一 AI 员工，全员可通过网页、WhatsApp、Telegram 或桌面应用与之对话。它记录客户信息、分发并跟进任务，在自己的容器计算机与浏览器中执行操作，将所学以 Markdown 写入 git 仓库作为记忆。机制上采用单一 bash 工具加 `emplio` 子命令、管理者-执行者三级交接、自建 agent 角色与技能、按人隔离的容器网络。需要 Docker 与 OpenRouter key，默认按 4 GB 内存规划。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 管理者-工作者 agent 架构：hand-off 派发、结果核验、自动创建具名 agent
-- 记忆以 git 仓库存储，提供 diff、历史与回滚
-- 每人独立容器与 Docker 网络隔离，凭据不进入沙箱
-- 自行编写并保存技能与工具，重复工作一次完成下次单调用复用
+- 管理者-执行者交接机制，线程可三级嵌套，管理者核对完成标准并返工
+- agent 角色、技能、工具由系统在工作中自建，记忆以 git 仓库存储（diff/历史/回滚）
+- 每人独立容器、浏览器与 Docker 网络，敏感网络隔离
+- 通过 OpenRouter 接入模型，请求设置 data_collection: deny
 
 ## 适用场景
 
-- 团队共享一个 AI 员工处理研究、开票、跟进等日常业务
-- 让它自动执行浏览器与命令行任务并按审批规则操作企业应用
-- 把业务规则与经验沉淀为团队共享的 git 记忆
+- 代理公司让 AI 员工统一接待客户并分派跟进任务
+- 团队通过 WhatsApp/Telegram 与共享 AI 协作
+- 将重复性业务流程固化为自动化与自建技能
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L14: Emplio is one agent for a whole business. Everyone on the team talks to it, on the web, on Telegram or in the deskt
-> L104: - **Talk to it:** the web app, a Telegram bot, desktop apps for Mac, Windows and Linux, and an iPhone app for Empl
-> L123: Emplio thinks with a model through OpenRouter, so the model company sees what it works on:
+> L14: Emplio is one agent for a whole client-servicing business: an agency, an accounting or law firm, a consultancy, a s
+> L108: - **Models:** anything on OpenRouter. Settings has three presets (Standard, Smarter, Best), or you pick a model fo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `70bce2f9ff40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ccee8f4fe80e` · [字段定义](../../DATASET.md)*

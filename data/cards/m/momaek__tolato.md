@@ -2,15 +2,15 @@
 
 ⭐ 22 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/momaek/tolato) · 个人维护 · 中文 README
 
-**让已有 AI agent 用自然语言管理服务器机群的自托管平台**
+**自托管服务器管理平台：AI agent 经 CLI/技能安全运维服务器集群**
 
-由 Go 服务端（Gin+Postgres）、节点 agent、CLI 与 Vue 3 Web UI 组成的自托管服务器管理平台：在被管服务器上部署 agent 后，将一段 prompt 粘贴进 Claude Code/Codex 等编码 agent，agent 通过拉取 skill.md 与 tolato CLI 即可用自然语言执行命令、传文件、查询节点指标与网络探测。服务端自身无需配置 LLM；可选 web chat 需管理员配置 OpenAI 兼容端点。提供按密钥分级（只读/可执行）的权限控制、危险命令确认、审计日志与 SSO，Docker Compose 一行部署。
+自托管的服务器集群管理平台，由 server（Go/Gin+Postgres+Vue 3 Web UI）、agent（节点上的常驻二进制）和 CLI 组成，提供节点清单、命令执行、文件传输、Web 终端、审计日志、用户/分组权限与 OIDC SSO。AI 接入方式是把一份技能提示粘贴进 Claude Code/Codex 等编码 agent，由 agent 驱动 tolato CLI；服务器端无需配置 LLM。危险命令需确认、可黑名单，全部命令入审计日志。另支持 Prometheus 指标采集、SSH/API key、HTTP API 脚本调用及可选的服务端 Web 聊天。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 服务端不配置 LLM，模型由用户已有的编码 agent 提供
-- 危险命令（rm -rf/reboot 等）默认需确认，黑名单可直接拒绝，均可编辑
-- 所有命令进入审计日志，密钥按只读/可执行分级并可吊销
-- agent 节点支持系统指标采集与 ICMP/TCP/带宽探测
+- skill+CLI 路径：粘贴提示即让编码 agent 操作服务器，无需在服务端配置 LLM
+- 危险命令确认/黑名单与全量审计日志
+- read-only/read-and-run 授权级别、可撤销密钥、OIDC SSO 与团队分组授权
+- 嵌入式 node_exporter 指标经 WebSocket 上送，Prometheus 抓取认证端点
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 AI agent 直接排查服务器磁盘、502 等问题
-- 通过自然语言推送配置文件、测试并重载服务
-- 小团队以用户/组粒度管理多机群的操作权限与审计
+- 用自然语言查询多台服务器的磁盘、服务状态等指标
+- 让 AI agent 推送配置、执行命令并自动等待人工确认高危操作
+- 团队按节点分组管理权限并留存命令审计记录
+- 用 cloud-init 用户数据让新实例首次启动即加入集群
 
 ## 场景标签
 
- · 领域:运维基础设施/AI agent 工具
+
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `3a18bac63c62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `94c524c676df` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sedulustech/jint) · [官网](https://jint.sh) · 组织维护
 
-**面向开发者的语义化代码 linter：用 AI 分类器执行自定义规则**
+**面向 agent 开发流程的可扩展语义 linter**
 
-jint 用 Treesitter 从源码构造文件/函数/类等词法单元，再通过 Typesafe 的 Jev 分类器按用户自定义规则打分，经 per-rule 回调与 handle 生成 error/warn 级别的 lint 输出与修复指引。以 NPM 包或安装脚本分发，二进制内置 Bun 运行时，无需本地 JS 运行时。支持自带 tree-sitter 语法接入任意语言、jint serve 本地看板校准规则，并为 agent 提供 jint-follow/jint-author 技能。当前 Jev 是唯一支持的分类器，需 TYPESAFE_API_KEY。
+jint 用 Tree-sitter 构建代码状态，将用户自定义规则交由模型端点分类，再经每条规则的回调把分类值转为可操作的输出，验证语法检查无法覆盖的命名、意图、错误处理与注释。定位为 agent 自纠错的验证环节：agent 读取其发现并改正代码。规则按领域打包（comments/complexity/errors/naming/security 等），支持 TS/JSON 配置、自定义 tree-sitter 语法接入、磁盘缓存、本地 UI 面板与 agent skills 导出。二进制内置 Bun 运行时，Linux 仅依赖 glibc。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ jint 用 Treesitter 从源码构造文件/函数/类等词法单元，再通过 
 
 ## 能力要点
 
-- Treesitter 构造状态 + Jev 分类器按规则分类，生成可操作的 lint 结论
-- 多种 target（files/functions/classes/comments 等）与自带语法扩展到任意语言
-- 二进制内置 Bun 运行时，Linux 上仅要求 glibc
-- jint serve 本地看板展示 token 用量、耗时与按规则分组的结果
+- Tree-sitter 状态构建 + 模型端点分类 + 回调输出三段式管线
+- 规则按领域打包，无默认规则集，config 必须显式指定
+- bring-your-own-grammar 机制接入任意 tree-sitter 语法
+- 内置虚拟模块与 Bun 运行时，无需本地 JS 运行时即可写 .ts 规则
 
 ## 适用场景
 
-- 在 CI 中对代码做基于语义规则的质量检查
-- 团队自定义 lint 规则并按严重度与修复指引输出
-- 为 agent 提供运行 linter 并修复发现的技能
+- 在 CI 中对变更集运行语义规则检查（git diff 管道到 jint run paths）
+- 让 agent 依据 lint 发现自我修正代码
+- 为团队代码规范编写并校准自定义规则
+- 用本地 UI 面板校验规则对代码单元的适用性
 
 ## 场景标签
 
@@ -37,7 +38,8 @@ jint 用 Treesitter 从源码构造文件/函数/类等词法单元，再通过 
 
 ## 证据(README 行号)
 
-> L5: `jint` constructs state with Treesitter, and classifies the state against a set of user defined rules using Typesafe
+> L5: `jint` constructs state with Treesitter, and classifies the state against a set of user defined rules using a provid
+> L13: `jint` is the first step: it verifies what a syntax check cannot see (naming, intent, error handling, comments), an
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `0e9622a87f63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5cbc4ce493ac` · [字段定义](../../DATASET.md)*

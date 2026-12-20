@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
 
-**本地优先的持久交互世界运行时引擎**
+**本地优先的交互式叙事世界运行时，以扩展与 AI 驱动**
 
-Rust 编写的本地优先运行时，用于构建持久化交互世界：管理世界状态、扩展执行、权限与呈现层，通过内容寻址的 RTW 包实现可配置体验。核心机制包括 SQLite 支持的状态恢复、带版本契约的隔离扩展执行、扩展提供的可移植 UI。标准 Web 界面与应用包在独立仓库 rtwKit 中维护。自述处于早期开发阶段，完整 0.0.1 体验未发布，需从源码构建。
+Rintawa 是一个本地优先的运行时，用于承载由不可变 RTW 包组装的持久化世界（World）：核心负责包执行、所有者权限、有界扩展传输与原子化世界存储，产品行为与呈现交由扩展包实现。提供 SQLite 四表持久状态、沙箱 WASM 扩展执行、内容寻址安装与世界模板。Web 界面与应用包在 rtwKit 仓库单独开发，本仓库目前处于早期开发阶段，完整体验尚未发布。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Rust 编写的本地优先运行时，用于构建持久化交互世界：管理
 
 ## 能力要点
 
-- 持久世界：权威状态变更、事件与 SQLite 支持的恢复
-- 带版本契约与隔离执行的组合式扩展
-- 内容寻址的 RTW 包，显式安装与激活
-- CLI 管理已安装的 RTW 构件并启动组合
+- 持久化世界：四表 SQLite 状态、有界单写者命令与原子变更集
+- 沙箱 WASM 扩展执行，带精确作用域身份与显式能力声明
+- RTW 包内容寻址安装与可移植世界模板
+- CLI 支持安装 RTW 制品、创建隔离世界并启动组合
 
 ## 适用场景
 
-- 为交互叙事/角色扮演世界搭建状态与扩展运行时
-- 通过 RTW 包分发与组合世界内容
-- 本地运行持久化世界体验（含聊天类工作流）
+- 构建有状态的角色扮演叙事世界
+- 以扩展包方式开发世界内容与界面
+- 本地运行和管理由 RTW 包组装的世界实例
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: Rintawa is a local-first runtime for persistent interactive worlds. It manages
-> L18: - **Composable extensions:** versioned contracts, scoped services and isolated execution.
+> L11: Rintawa is a local-first runtime for persistent Worlds assembled from immutable
+> L33: the end-to-end character, Chat and AI experience is supplied by compatible
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 mid · 依据 README sha `3af0c0a70721` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `60a7c5e3ed67` · [字段定义](../../DATASET.md)*

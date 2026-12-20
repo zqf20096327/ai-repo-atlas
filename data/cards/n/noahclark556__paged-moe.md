@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/noahclark556/paged-moe) · [官网](https://pagedmoe.com) · 个人维护
 
-**Apple Silicon 上按需从 SSD 流式加载 MoE 专家的推理引擎**
+**在 Mac 上运行和微调超出内存的 MoE 大模型**
 
-基于 MLX/mlx-lm 的 MoE 推理引擎：常驻骨干权重在内存中，路由专家按需从 SSD 分页读入，使总参数量超过内存的模型（如 Kimi-K2、GLM-4.7、DeepSeek-V3.2）在 48 GB MacBook 上以约 30 GB 峰值内存运行。提供 OpenAI 兼容服务端、CLI（serve/bench）与 mlx_lm.load 钩子，供本地 agent 与编码助手调用。限制：v0.3.0 预发布、仅 PyPI 外的源码安装、依赖版本锁定、仅支持 Apple Silicon 与 Python 3.10+。
+面向 Apple Silicon Mac 的 MoE 推理与训练引擎：常驻骨干留在内存，路由专家按需从 SSD 分页读入；支持运行 mlx-community safetensors 检查点（与全驻留输出位一致）、内置 bench 基准、以及 LoRA 微调（SFT/DPO/ORPO/GRPO 等方法），适配器可导出为 PEFT 格式。以 clone 安装提供，v0.4.0 为 pre-release，API 在 v1.0 前可能变动；另提供 Global Agent、Paged Trainer 等 Mac 应用封装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按需从 SSD 分页加载 MoE 路由专家，常驻骨干权重
-- 提供 OpenAI 兼容服务端与 mlx_lm.load 钩子，正常 mlx-lm 工作流可用
-- 内置 bench 命令复现编码 agent 负载的内存/速度基准
-- agent 多轮会话只预填充新增 token（0.3-2 秒开轮）
+- 专家从 SSD 按需分页读取，常驻内存仅保留骨干
+- 支持 LoRA 微调超出 RAM 的 MoE 检查点（SFT/CPT/ORPO/DPO/SimPO/CPO/KTO/GRPO）
+- 提供 paged-moe bench 基准与 paged-moe convert 格式转换
+- Agent 多轮对话复用已预填充 token，后续轮次启动亚秒级
 
 ## 适用场景
 
-- 在内存不足的 MacBook 上本地运行数百 GB 的 MoE 模型
-- 为本地编码 agent 提供可承载大模型的 OpenAI 兼容推理服务
-- 在不同 Mac 上复现模型内存峰值与解码速度基准
+- 在 48GB MacBook 上运行数百 GB 的 MoE 模型做本地编码代理
+- 在自己的 Mac 上对超大 MoE 模型做 LoRA 微调
+- 在不同配置的 Mac 间复现和对比推理基准
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L22: the weights. PagedMoE keeps the always-on backbone in memory and pages the
-> L271: Or run the OpenAI-compatible server and point your agent at it:
-> L24: checkpoints you already have (plain mlx-community safetensors), same mlx-lm
+> L29: the weights. PagedMoE keeps the always-on backbone in memory and pages the
+> L31: checkpoints you already have (plain mlx-community safetensors), same mlx-lm
+> L191: **Training.** `pagedmoe.train` fine-tunes MoE checkpoints with LoRA,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `6bd120bfc26f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b83e1bc6c529` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
 
-**在 AMD RX 7900 显卡上本地运行大型 MoE 模型的推理服务器**
+**在 AMD RX 7900 消费级 GPU 上运行大型 MoE 模型的本地推理服务器**
 
-FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，在一张或两张 AMD RX 7900 XTX/XT 上运行 35B-280B 参数的 MoE 模型（Qwen4-35B-A3B、Qwen3.8-Flash-Next、ERNIE 5.5 Flash Preview）。专家权重驻留系统内存、GPU 保留常用专家，超出显存的模型可运行。提供 OpenAI 与 Anthropic 兼容 API，支持工具调用与多路并行会话。仅支持 Linux x86_64 + Docker 部署，README 提供各档位内存占用与速度的实测数据，部分 profile 标注未测试。
+针对 RDNA3（ROCm）调优的 FreeToken MoE 引擎构建：在单卡或双卡 RX 7900 XTX/XT 上运行 Qwen4-35B-A3B、Qwen3.8-Flash-Next（125B）与 Mistral 5 Nano（95B）；专家权重驻留系统 RAM、GPU 保留常用部分，从而突破 VRAM 限制。提供 OpenAI 与 Anthropic 兼容的本地 API，支持工具调用、图像输入与多路并行会话（262k 上下文，最高 1M）。以 Docker 镜像分发，附带机器检查脚本与按卡型划分的 profile 及实测吞吐数据。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，在一张或两张 A
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地服务器提供 OpenAI 与 Anthropic 兼容 API，支持工具调用
-- 专家权重驻留系统 RAM，模型可超出显卡显存运行
-- --check 检测机器并推荐适配 profile 与内存占用
-- 最多 4-6 路并行会话，单会话最长 1M token 上下文
+- 专家权重驻留系统 RAM 的 CPU-GPU 混合推理，模型可大于卡上 VRAM
+- OpenAI/Anthropic 兼容 API，可接入 OpenCode、Claude Code 等编码 agent
+- NVFP4、EXL3、MXFP4 量化 checkpoint，各 profile 附实测读写速度与 RAM 占用
+- 最多 4-6 路并行会话，注意力 K/V 移入 RAM 后单会话可达 1M token
 
 ## 适用场景
 
-- 在 AMD 显卡上本地运行大型 MoE 模型
-- 为 OpenCode、Claude Code 等编码 agent 提供本地 API 后端
-- 处理超长文档输入（262k-1M token 上下文）
+- 在 7900 XTX/XT 上本地运行 95B 级 MoE 模型供聊天应用调用
+- 为 Claude Code、OpenCode 等编码 agent 提供本地 API 后端
+- 处理 262k 以上长文档或多个并行 agent 会话
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，在一张或两张 A
 
 ## 证据(README 行号)
 
-> L11: It is a tuned build of the FreeToken MoE engine for RDNA3 (ROCm). These
+> L5: **Run big Mixture-of-Experts models on your own PC with one or two AMD Radeon RX 7900 XTX / XT cards.** You get a lo
+> L10: It is a tuned build of the FreeToken MoE engine for RDNA3 (ROCm). These
 > L94: |System|Linux x86_64 with the in-kernel `amdgpu` driver, and Docker. ROCm, PyTorch and the rest come inside the ima
-> L6: XTX / XT cards.** You get a local server with an OpenAI- and Anthropic-compatible API: chat apps, coding agents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f60f6b4d5d94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c334171908ca` · [字段定义](../../DATASET.md)*

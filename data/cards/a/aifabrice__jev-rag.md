@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/aifabrice/jev-rag) · [官网](https://aifabrice.github.io/jev-rag/) · 个人维护 · 中文 README
 
-**本地优先的向量无关 RAG 知识搜索引擎，带引用回答**
+**本地知识库 RAG 搜索引擎：无向量库检索并生成带引用答案**
 
-面向开发者的本地知识检索引擎：索引本地文件夹（默认 ~/Documents），默认路径用 SQLite FTS5/BM25 检索后经 Jev 重排，再由远端模型生成带编号文件引用的流式回答；无需向量数据库与 GPU。UI/CLI 提供七种管线（Agentic、Hybrid、Taxonomy、Passage Gate、Line Search 等），支持中英检索与 CJK bigram 分词，可增量索引 Markdown/PDF/DOCX 等 8 种格式。默认端到端路径需 OpenRouter API key；Passage Gate 为公开的负结果实验。自述状态为 alpha，1.0 前 API 与存储结构可能变动。
+本地优先的知识搜索引擎，索引本地文档文件夹，默认采用无需嵌入模型与向量数据库的 SQLite FTS5/BM25 路径，经 Jev 重排后流式输出带文件引用的答案。提供七条可选检索管线（agentic 词法检索、嵌入混合检索、多轮融合、分类路由、Passage Gate、Line Search），发布可复现的 BEIR NFCorpus 基准，并公开负结果与成本、延迟数据。状态为 alpha，API 与存储结构在 1.0 前可能变化。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 七种可选检索管线，默认 BM25 + Jev，无需向量数据库
-- 流式生成带编号文件引用的回答，记录每阶段延迟与成本
-- 支持 Markdown/text/HTML/JSON/CSV/YAML/DOCX/PDF 增量索引
-- 公开 BEIR NFCorpus 323 查询基准，含负结果与成本披露
+- 默认路径无需嵌入模型与向量数据库，仅用 SQLite FTS5/BM25
+- 七条可选检索管线在同一 UI/CLI 中切换
+- 答案流式输出并附文件引用，报告各阶段延迟
+- 发布 323 查询的公开基准与负结果、成本数据
 
 ## 适用场景
 
-- 对本地文档文件夹做带引用的问答检索
-- 在无 GPU、无向量数据库的环境下搭建个人知识库
-- 对比多种检索管线在自有文档上的效果与延迟
+- 在本地文档文件夹上建立可检索的知识库并获取带引用答案
+- 不愿搭建向量数据库的本地 RAG 场景
+- 复现检索管线基准以比较不同检索策略
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: **Jev RAG is an open-source local knowledge search engine with seven selectable pipelines: BM25 + Jev by default, ag
-> L5: Use Jev RAG to search a local document folder, rerank candidate passages with
 > L6: Jev, and stream grounded answers with file citations. The default path is a
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `42f5289b68d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bd824c6fee3e` · [字段定义](../../DATASET.md)*

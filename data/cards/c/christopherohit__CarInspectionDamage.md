@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · 推送 2026-12-14 · [GitHub](https://github.com/christopherohit/CarInspectionDamage) · [官网](https://christopherohit.github.io/CarInspectionDamage/) · 个人维护
 
-**基于 YOLO 与 Detectron2 的车辆损伤自动检测与定损流水线**
+**基于 YOLO/Detectron2 的车辆损伤检测与定损流水线**
 
-面向车辆定损场景的端到端计算机视觉流水线：输入车辆图像/视频，依次完成车辆检测与模糊校验、部位/角落/品牌型号识别、损伤实例分割与维修成本估算。基于 YOLO 与 Detectron2 构建，通过 Flask-RESTful API 暴露 8 个检测端点，另提供 CLI（接收 Base64 图像输入）与图像/视频可视化 Demo。安装依赖走 requirements.txt，支持 GPU 版依赖文件与 docker-compose 部署。曾获 AI Award 2022 Top 10，并发布 VeHIDE 数据集论文。
+端到端计算机视觉流水线：车辆检测与模糊检查、部件检测、视角分类、品牌型号识别、损伤实例分割，并通过 AIEstimate 接口依据损伤估算维修费用。模型基于 YOLO 与 Detectron2 构建，经 Flask-RESTful API、CLI 脚本与图像/视频可视化演示三种方式使用。README 附 VeHIDE 数据集（13,945 张图、32,000+ 实例标注、8 类损伤）信息、论文与会议发表记录。安装通过 pip 安装 requirements（含 GPU 版本），支持 docker-compose 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 8 个 REST 端点覆盖检测、分割、视角分类与成本估算
-- 基于 VeHIDE 数据集（13,945 张图、32,000+ 标注、8 类损伤）
-- 提供 API、CLI 与实时图像/视频可视化三种使用入口
-- 支持 GPU 依赖文件与 docker-compose 一键部署
+- 8 个 REST 端点覆盖车辆区域检测、部件检测、损伤分割与维修费用估算
+- VeHIDE 数据集：13,945 张车辆图像、32,000+ 实例标注、8 类损伤
+- 提供 Flask API、CLI（Base64 图像输入）与图像/视频可视化演示
+- 提供 GPU 版依赖清单与 docker-compose 部署方式
 
 ## 适用场景
 
-- 车险理赔中自动识别车辆损伤部位并估算维修成本
-- 通过 API 批量检测送修车辆的损伤区域
-- 用视频 Demo 可视化查看损伤分割结果
+- 对车辆照片自动检测损伤部位并做实例分割
+- 根据检测到的部件损伤估算维修费用
+- 通过 API 集成车辆外观检查流程
+- 识别车辆品牌型号与拍摄视角
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L10: An end-to-end computer vision pipeline for automated vehicle damage inspection, part detection, instance segmentati
-> L55: |`/AIEstimate`|`AIPredictCost`|Estimate repair cost from detected part damage|
+> L59: |`/AIEstimate`|`AIPredictCost`|Estimate repair cost from detected part damage|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `32dc8948640d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `be562914a0b8` · [字段定义](../../DATASET.md)*

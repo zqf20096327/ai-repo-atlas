@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/buffer121328/vibe-coding-and-agents) · 个人维护 · 中文 README
 
-**面向零基础到进阶开发者的 Vibe Coding 与 Agent 中文教程知识库**
+**中文 Vibe Coding 与 AI Agent 学习教程知识库**
 
-个人编写的开源教程知识库，全书 14 章、140+ 篇文章，以中文系统讲解 AI 辅助编程与 Agent 开发：入门概念扫盲、Dify/OpenCode/Codex/Trae 等工具使用指南、手搓 mini Agent 讲解底层原理、LangChain 与 LangGraph 框架入门、RAG 工程实战，以及 AI 能力界限、Token 计费、面试题体系等。提供在线文档站与三条按时间预算划分的学习路径。采用自定义许可：允许个人学习，禁止商业化，商业使用需另行联系授权。项目声明为初版仍在完善，模型微调实战部分尚未覆盖。
+面向零基础到进阶开发者的中文开源知识库，包含在线文档站（17 章、190+ 篇）。内容分两条线：上半部讲 Dify、OpenCode、Trae、Codex 等 AI 编程工具的使用，下半部讲 Agent 工程——用原生 Python 拆解 mini agent 内核，再覆盖 LangChain、LangGraph、RAG 工程与 MCP 服务开发，末章含 Agent 开发面试题。提供三条按时间预算划分的学习路径；README 自述为初版仍在完善，模型微调实战部分欠缺；采用自定义许可，禁止商用，商用需联系作者授权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 14 章 140+ 篇中文文章，覆盖概念、工具实战、Agent 原理与框架
-- 手搓 mini Agent 章节讲解 Agent 底层运行机制
-- RAG 实战章节含 12 个可跑脚本与总装项目
-- 三条按时间与目标划分的学习路径（快速上手/系统学习/内功修炼）
+- 在线文档站 17 章、190+ 篇，中文撰写
+- 手搓 mini agent 拆解底层原理（第 8 章）
+- 覆盖 LangChain、LangGraph、RAG、FastMCP 框架教程
+- 提供三条按时间与目标划分的学习路径
 
 ## 适用场景
 
-- 零基础入门 AI 辅助编程并快速做出可展示的 Agent 项目
-- 传统开发者转型 AI 驱动的开发方式
-- 准备 Agent 开发岗位的面试与体系化查漏补缺
+- 想快速上手 vibe coding 和 AI 编程工具
+- 从原理到框架系统学习 Agent 开发
+- 准备 Agent 开发岗位面试刷题
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L24: 本项目是一个**完全开源、面向零基础到进阶开发者的现代 AI 辅助编程与 Agent 智能体全景指南**。
-> L3:  用清楚自然的中文讲透原理 · 从 0 到 1 搭建 Agent · 串联 Dify / OpenCode / LangChain / LangGraph / RAG 工程实践
+> L62: - **08-11｜主流 Agent 框架与知识库工程**：第八章从原生 Python 拆解 Agent 内核，第九章进入 LangChain，第十章进入 LangGraph，第十一章完成 RAG 的完整生命周期、检索增强和生产化
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `8a4a4acc58d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4266c32d97f3` · [字段定义](../../DATASET.md)*

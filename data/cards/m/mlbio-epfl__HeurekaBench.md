@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mlbio-epfl/HeurekaBench) · [官网](https://brbiclab.epfl.ch/projects/heurekabench/) · 组织维护
 
-**面向实验科学数据的 AI 共同科学家基准构建与评测框架**
+**为 AI co-scientist 构建基准并做评测的框架**
 
-ICLR 2026 论文配套框架，用于在实验数据集上创建开放式科学探索基准并评测 AI 共同科学家（agent）。每道题锚定一篇科学论文及其代码仓库，通过多 LLM 半自动流水线三阶段生成（洞见抽取→问题生成→自主解题），答案与已发表结论比对。提供单细胞领域实例 sc-HeurekaBench，支持运行开源/闭源 LLM 基线及 CellVoyager、Biomni 等 agent，含数据下载、运行与指标计算脚本，可扩展到其他科学领域。
+HeurekaBench 用于在真实实验数据集上构建探索性、开放式科研问题的基准，并评测 AI co-scientist。每道题基于一篇科学研究及其代码仓库，由半自动流水线借助多个 LLM 抽取洞察并对照论文结论核验生成。框架分三阶段：洞察生成、问题生成（问答对）、问题求解（agent 自主执行多步分析并与已发表结论比对）。附带 sc-HeurekaBench 单细胞领域实例，含数据集下载、基线 agent 运行脚本与 GPT 判分的指标计算流程。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ICLR 2026 论文配套框架，用于在实验数据集上创建开放式科学�
 
 ## 能力要点
 
-- 三阶段流水线：洞见抽取→问题生成→agent 自主多步分析求解
-- 每题锚定真实科学论文与代码仓库，答案对照已发表结论评估
-- 内置单细胞领域实例 sc-HeurekaBench（mcq/oeq 题库与数据集）
-- 提供开源 LLM（vLLM 服务）与闭源 LLM（Claude/GPT）基线运行脚本
+- 半自动基准构建流水线：LLM 抽取洞察并对照已发表结论核验
+- 提供 sc-HeurekaBench 单细胞领域基准实例（MCQ 与开放题两版）
+- 支持开源与闭源 LLM 基线运行，及 CellVoyager、Biomni 等示例 agent
+- 含答案抽取与 LLM judge 指标计算的完整评测脚本
 
 ## 适用场景
 
-- 在单细胞数据基准上评测我的 AI agent 的科学研究能力
-- 为自己的实验科学领域构建新的 AI 共同科学家基准
-- 对比开源与闭源 LLM 作为科学 agent 的表现
+- 在单细胞数据集上评测自己的 AI co-scientist agent
+- 按指南为自己的科研领域构建新基准
+- 以开源或闭源 LLM 作为基线复现评测结果
 
 ## 场景标签
 
-`模型评测` `科研工具` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L10: **HeurekaBench** is a framework to create benchmarks with exploratory, open-ended research questions on experimenta
 > L25: In the question solving stage, an AI agent is provided with the questions from the benchmark and has to autonomousl
-> L145: # :bulb: HeurekaBench for creating new scientific benchmarks
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8723dfd8759e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `be253902443e` · [字段定义](../../DATASET.md)*

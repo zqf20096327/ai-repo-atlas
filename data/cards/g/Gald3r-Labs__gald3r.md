@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
 
-**给 AI 编码工具提供共享任务板/持久记忆的引擎**
+**给多种 AI 编码工具共享同一项目记忆板的本地引擎**
 
-gald3r 是一个 CLI 引擎，把任务、bug、约束与计划存入 PostgreSQL 项目板，供多个 AI 编码工具（Claude Code、Cursor、Copilot 等 22 个平台）读写，避免每个会话重复交代上下文。确定性引擎零 LLM 调用，支持 review 门控、验收清单、升级迁移与 headless 驱动工具执行自主流水线。以各平台预编译安装包分发，需 PostgreSQL 存储。
+在本地项目的 PostgreSQL 数据库中维护任务、缺陷、约束与计划记录，供 Claude Code、Cursor 等多个 AI 编码工具通过 CLI 和 Throne 图形界面共同读写，避免每个会话重复交代上下文。引擎本身零 LLM 调用执行确定性操作，支持预算上限设置、并行 swarm 工作流、中断恢复、headless 驱动编码代理，并可经 openai_compat 接入本地或云端模型后端。提供 Windows/macOS/Linux 安装包。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ gald3r 是一个 CLI 引擎，把任务、bug、约束与计划存入 PostgreSQL
 
 ## 能力要点
 
-- PostgreSQL 共享任务板，跨多个 AI 编码工具读写任务/bug/约束/计划
-- 确定性引擎零 LLM 调用，支持 headless 驱动 Claude Code/Cursor 自主流水线
-- 支持 22 个平台，一条 gald3r platform install 命令生成对应文件
-- 提供 gald3r upgrade 升级迁移与备份机制
+- CLI 与 Throne 共享同一 PostgreSQL 项目板，22 个平台读写同一记录
+- 确定性引擎零 LLM 调用执行任务管理，支持 token/USD 预算上限
+- 可 headless 驱动 Claude Code 与 cursor-agent 实现自主流水线
+- 支持 Ollama/LM Studio/OpenRouter 等本地与云端模型后端
 
 ## 适用场景
 
-- 在 Cursor 与 Claude Code 之间保持同一份任务与约束
-- 管理无人值守的自主编码流水线与 review 门控
-- 为项目沉淀长期约束与计划，防止 AI 会话失忆
+- 在多个 AI 编码工具间保持任务、约束与决策记录同步
+- 为 AI 代理设定 token 与费用上限后执行排程任务
+- 本地离线场景下让编码代理使用本地模型工作
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  gald3r — give your AI coding tools one shared brain
-> L121: gald3r keeps your project board in PostgreSQL. Every AI coding tool you use reads
-> L214: gald3r doesn't just live *inside* Claude Code and Cursor — it can drive them headlessly for
+> L119: gald3r keeps your project board in PostgreSQL. Every AI coding tool you use reads
+> L212: gald3r doesn't just live *inside* Claude Code and Cursor — it can drive them headlessly for
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `10ff27c92916` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0b5472e4515b` · [字段定义](../../DATASET.md)*

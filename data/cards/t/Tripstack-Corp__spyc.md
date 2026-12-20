@@ -2,15 +2,15 @@
 
 ⭐ 24 · Rust · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/Tripstack-Corp/spyc) · 组织维护
 
-**面向编码 agent 的终端文件指挥器：通过本地 MCP 共享工作集**
+**面向编码 agent 的终端工作区：文件管理器与共享上下文**
 
-Rust 编写的双窗格终端程序：上方是 vim 风格、git 感知的键盘驱动文件指挥器；下方是作为子进程运行的编码 agent（默认 Claude Code，Codex、Antigravity、zot 亦可）。spyc 启动时运行本地 MCP 服务器，agent 可查询光标位置、pick 选择、过滤状态、git 分支与 worktree 等结构化状态，无需复制粘贴路径。内置真实终端模拟器（libghostty-vt）、Lua 脚本、多项目多标签、会话自动保存与恢复。macOS 与 Linux 提供预构建二进制。
+用 Rust 编写的终端工作台，将编码 agent 运行在标签页中，旁边是键盘驱动的文件管理器；通过本地 MCP 连接让 agent 读取光标位置、已选文件、暂存状态与 worktree 信息，无需手动粘贴路径，`gf` 可跳转到 agent 提及的文件。每个 agent 标签独立进程运行，断开 SSH 后可 attach 恢复；标签用红点与桌面通知提示哪个 agent 在等待用户。支持 macOS 13+ 与 Linux。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,25 @@ Rust 编写的双窗格终端程序：上方是 vim 风格、git 感知的键盘
 
 ## 能力要点
 
-- 本地 MCP 服务器向 agent 暴露光标/选择/过滤/分支等结构化工作集状态
-- agent 窗格为真实终端模拟器（libghostty-vt），默认运行 Claude Code，兼容 Codex/Antigravity/zot
-- git 操作经 gix 进程内完成，不 shell out 到 git
-- 多 agent 标签、活动状态点、scope registry 防止并行 agent 文件冲突，会话自动保存可恢复
+- 通过本地 MCP 让 agent 读取光标、选中的文件、暂存与 worktree 状态
+- 每个 agent 标签独立进程，detach 后 spyc attach 恢复会话
+- 标签红点与桌面通知提示等待中的 agent
+- Claude Code、Codex、Antigravity、zot 开箱支持，任意终端程序可在标签中运行
 
 ## 适用场景
 
-- 在终端里浏览文件的同时让编码 agent 直接感知我的选择与工作集
-- 同时运行多个编码 agent 并跟踪哪个需要我回应
-- 在文件指挥器内完成 diff、blame、预览与 Lua 脚本化操作
+- 在终端里同时管理多个编码 agent 会话
+- 让 agent 直接基于我选中的文件回答问题而无需粘贴路径
+- SSH 断开后恢复正在运行的 agent
 
 ## 场景标签
 
- · 领域:开发者工具/终端文件管理
+ · 领域:开发者工具/编码 agent 基础设施
 
 ## 证据(README 行号)
 
-> L22: spyc runs the agent in a pane beside a keyboard-driven file commander and gives
-> L36: A two-pane terminal program. The **top pane** is a vim-flavoured file commander
-> L37: with git-aware listings; the **bottom pane** is a child process — Claude Code by
+> L5:  A terminal workspace for coding agents, built around a file commander you share.
+> L22: - **They see your working set.** Over a local MCP connection an agent asks spyc what the cursor is on, which files 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `515cdeb9b725` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `25d6aadd4b6a` · [字段定义](../../DATASET.md)*

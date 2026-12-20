@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/marco-looy/pega-dx-mcp) · 个人维护
 
-**让 GenAI Agent 通过自然语言操作 Pega Infinity 应用的 MCP 服务器**
+**让 GenAI Agent 与 IDE 通过自然语言操作 Pega Infinity 应用的 MCP 服务器**
 
-基于 Model Context Protocol 的服务器，将 Pega DX API 封装为 67 个工具、11 个类别（案件、任务、附件、数据视图、参与者、标签等），使 Claude Desktop、Claude Code、Cline 等 MCP 客户端能用自然语言创建案件、处理任务、查询数据。支持 OAuth 2.1 with PKCE 认证与按类别启用/禁用工具，Constellation DX API V2 完整支持、V1 部分支持。项目自声明为实验性，非官方 Pega 产品，不建议用于生产。通过 npm 安装，需 Node.js 22+ 与 Pega Infinity 23+。
+基于 Model Context Protocol 的服务器，桥接 Pega Infinity 的 DX API 与自然语言接口，使 Claude Desktop、Claude Code、Cline 等 MCP 客户端能通过对话方式执行案例创建、任务处理、附件与数据视图操作等。提供 67 个工具，分 11 类，可经环境变量按类别启停；支持 OAuth 2.1 与 PKCE 认证及基于角色的访问控制模式。Constellation DX API V2 为主要支持对象，V1 仅基础支持。项目自述为实验性质，非 Pegasystems 官方产品，不用于生产。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 67 个工具覆盖案件、任务、附件、数据视图等 11 个类别
-- Constellation DX API V2 完整支持，V1 提供案件基础操作
-- OAuth 2.1 with PKCE 认证，支持 session-only 模式
-- 工具类别可按环境变量逐项启用/禁用
+- 提供 67 个工具、11 个功能类别，可经环境变量按类别启停
+- 支持 Constellation DX API V2（60+ 工具），V1 基础支持中
+- OAuth 2.1 + PKCE 认证，支持启动时认证与 session-only 模式
+- 兼容 Claude Desktop、Claude Code、Cline 等 MCP 客户端
 
 ## 适用场景
 
-- 在 Claude Desktop/Cline 中用对话创建和流转 Pega 案件
-- 让 IDE 里的 AI 助手查询 Pega 任务与数据视图
-- 用 MCP 客户端批量管理 Pega 案件附件与参与者
+- 通过对话在 Pega 中创建和管理保险理赔等案例
+- 让 IDE 内的 AI Agent 直接调用 Pega 案例与任务 API
+- 探索企业业务流程的自然语言交互模式
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: This package transforms Pega Infinity&trade; interactions into intuitive, conversational experiences through the Mo
-> L93: The Pega DX MCP Server bridges GenAI applications with Pega Infinity using the Model Context Protocol:
+> L99: The Pega DX MCP Server provides **67 comprehensive tools** organized into **11 functional categories**. Each catego
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `43c2c0d1d5f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1f07c729967f` · [字段定义](../../DATASET.md)*

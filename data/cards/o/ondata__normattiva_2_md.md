@@ -2,15 +2,15 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ondata/normattiva_2_md) · [官网](https://ondata.github.io/normattiva_2_md/) · 组织维护
 
-**把意大利法律 Akoma Ntoso XML 转成 Markdown 供 LLM 使用**
+**将意大利法律文本转换为 LLM 可用的 Markdown 的命令行工具**
 
-命令行工具兼 Python 库，读取 normattiva.it 的法律文档（Akoma Ntoso 3.0 XML），转换为带 YAML front matter 的结构化 Markdown，面向需要把法条作为 LLM 上下文或接入 AI/RAG 流水线的开发者。支持按条款过滤（--art）、导出实施规定 CSV、通过 Exa AI API 做自然语言法律检索（可选，需 API key）。README 声明转换文本无官方法律效力，以意大利官方公报为准。发布于 PyPI。
+命令行工具与 Python 库，将 normattiva.it 发布的 Akoma Ntoso XML 法律文件转换为带 YAML front matter 的 Markdown，支持按条款过滤（--art）、立法修改高亮、CD 动议导出 CSV，以及基于 Exa AI API 的自然语言检索。输出结构针对 LLM 上下文与 RAG 管线组织。依赖 Python 3.7+、requests、rich；法律文本非官方版本，README 提示以官方公报为准。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Akoma Ntoso 3.0 XML → 结构化 Markdown（H1-H4 层级 + YAML 元数据）
-- --art 按条款提取，支持 16bis/3ter 等编号
-- 可选 Exa AI 自然语言检索法律（-s，需 API key）
-- 导出法律实施规定为 7 列 CSV
+- Akoma Ntoso XML → Markdown 转换，含 YAML 元数据 front matter
+- --art 条款级过滤与 ~artN 单条 URL 提取
+- CD 动议导出为 7 列 CSV
+- 可选 Exa AI API 自然语言法律检索（--search）
 
 ## 适用场景
 
-- 把意大利法条转换成 Markdown 作为 LLM 上下文
-- 构建法律问答/检索流水线时批量整理法条
-- 按条款号快速提取单个法条文本
+- 为法律聊天机器人或问答系统准备意大利法规语料
+- 构建法律文本的 RAG 知识库
+- 将单条法律条款转换为 Markdown 用于文档或研究
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L9: **Normattiva2MD** è uno strumento da riga di comando progettato per convertire documenti XML in formato **Akoma Ntos
+> L25: - **📝 Ottimizzato per LLM**: Il formato Markdown è ideale per modelli linguistici di grandi dimensioni (Claude, Cha
 > L40: - ✅ **Machine-to-machine ready** per LLM, RAG e parsing automatici
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `729187adb9a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e75fd8020cb3` · [字段定义](../../DATASET.md)*

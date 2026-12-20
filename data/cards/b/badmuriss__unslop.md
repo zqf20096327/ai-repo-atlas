@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/badmuriss/unslop) · 个人维护
 
-**模型无关的 LLM 写作技能：清除 AI 文风痕迹并检测评分**
+**给 LLM agent 用的去 AI 腔写作与检测技能包**
 
-以跨 agent 技能文件（SKILL.md）形式提供的写作系统，可在 Claude Code、Codex、OpenCode、Cursor 等遵循指令文件的 agent 中运行，任何 LLM 也可将其作为纯指令集执行。提供 write/edit/detect/score/clean 五种模式：起草并清洗文风、仅审计不改动、按 5 维度量表评分（35/50 截断线）、区分散文改写与水印元数据清理。检测基于两层：维基百科 Signs of AI writing 表面特征与 StoryScope 叙事结构特征，另含强制加载的巴西葡萄牙语层。限制：clean 模式不声称证明人类作者身份，改写不得添加原文没有的事实。
+以跨 agent 技能格式分发的写作系统，含 write/edit/detect/score/clean 五种模式：按 Wikipedia AI 写作特征与叙事层指标改写文本、检测 AI 痕迹、五维评分。v3 将机械可判的检查移入 Python/Node 的确定性 gate（仅依赖标准库），另附葡语 AI 风格线性评分模型与 ONNX 检测器。事实完整性为硬规则：改写不得新增原文没有的事实。内置自评 eval 与基准脚本，工作语言为英语与巴西葡语。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- write/edit/detect/score/clean 五模式，按请求选择最小流水线
-- 表面层（Wikipedia Signs of AI writing）+ 叙事层（StoryScope）双层检测
-- 5 维度量表评分（每维 1-10，总分 35/50 截断），附 20 项二元自检 eval
-- 巴西葡萄牙语专属特征层与作者语音校准（从样本提取句长、语气、节奏）
+- write/edit/detect/score/clean 五模式技能，兼容 Claude Code、Codex、Cursor 等指令文件型 agent
+- Python 与浏览器双实现的确定性检查 gate，仅用标准库，含 parity 测试
+- 改写硬规则：不得新增原文没有的事实、人名、数字、日期或引语
+- 附葡语 AI 风格评分模型与 CPU 可跑的 ONNX 检测器
 
 ## 适用场景
 
-- 让我的 agent 在写完初稿后自动清除 AI 文风痕迹
-- 检测一段文本是否带 AI 写作模式并逐行列出证据
-- 按量表为文案或长文打分，低于阈值自动重写
-- 清理巴西葡萄牙语文本中的本地化 AI 痕迹
+- 让我的 agent 写完稿后自动过一遍去 AI 腔检查
+- 检测一段文字是否由 AI 生成并给出逐条模式证据
+- 按我自己样文的句长、语气、标点习惯校准改写口吻
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L18: Cross-agent skills format — works with Claude Code, Codex, OpenCode, Cursor, and any agent that can follow an instr
-> L30: Then ask for a mode: "write a launch post about X", "unslop this", "is this text AI?", "score this", or "remove the
-> L45: |Mode|You say|It does|
+> L3:  A writing system that drafts, edits, audits and scores prose, with a deterministic gate for the mechanical tells.
+> L20: Cross-agent skills format. Works with Claude Code, Codex, OpenCode, Cursor, and any agent that can follow an instru
+> L49: |**write**|"write a post about X"|brief, voice calibration, draft, unslop pass, rubric, eval, delivery|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `984a66b25441` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `5d60cab1e266` · [字段定义](../../DATASET.md)*

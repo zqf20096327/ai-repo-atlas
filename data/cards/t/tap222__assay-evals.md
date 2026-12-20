@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/tap222/assay-evals) · [官网](https://docai-eval.vercel.app) · 个人维护
 
-**面向 AI 应用与 agent 的行为回归测试框架（pytest 插件）**
+**AI 应用与 agent 的行为回归测试工具库**
 
-为 Python 与 TypeScript 的 AI 应用和 agent 提供行为回归测试：以 pytest 插件和 Jest/Vitest 辅助形式，将每个测试用例与其上一次通过运行对比（检查、工具调用顺序、成本与上下文），输出变更 diff 与严重度；通过重复尝试区分真实回归与噪声，提供 judge 校准、agent 轨迹契约、RAG 忠实度检查、文档抽取字段级指标与逐字段门禁，以及 GitHub Action PR 检查。安装途径为 PyPI 的 assay-server 与 npm 的 assay-evals。
+Assay 提供 AI 应用与 agent 的行为回归测试：Python 侧为 pytest 插件，JS/TS 侧提供 Jest/Vitest 辅助函数，并配 GitHub Action 作 PR 检查。每个测试用例与其上次通过运行逐项比较，输出检查、工具调用顺序、成本与上下文的变化；通过多次重试区分真实回归与随机波动；提供行为 diff、防检查被放宽的 PR 门禁，以及文档抽取的字段级指标（字段、行项目、表格、OCR、分割、置信度）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- pytest 插件 + Jest/Vitest 辅助，逐用例对比上次通过运行
-- 重复尝试区分真实回归、噪声与无法判定（独立退出码 6）
-- 文档抽取字段级指标：类型化匹配、行项目配对、OCR 误差率、逐字段门禁
-- GitHub Action 在 PR 中比较默认分支上次通过运行并发布 diff 评论
+- pytest 插件与 Jest/Vitest 辅助函数，每个用例与上次通过运行对比
+- 多次重试区分真实回归、噪声与无法判定，退出码 0/1/6
+- PR 检查防止删除或放宽断言/检查，需维护者标注才能通过
+- 文档抽取指标：字段、行项目、表格（TEDS）、OCR、分割、置信度门禁
 
 ## 适用场景
 
-- AI 应用改提示词或换模型后，找出哪些用例行为退化
-- 在 CI 中对 agent/RAG/文档抽取变更做回归门禁
-- 审计 PR 是否删除或放宽断言以绕过测试
+- 改 prompt 或换模型后，在 CI 中拦截 AI 行为回归
+- 对文档抽取管道按字段设阈值发布门禁
+- 评估 RAG 回答的忠实性与引用有效性
+- 检测 agent 的循环执行与重复扣款类缺陷
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L4:  Behavioral regression testing for AI apps and agents in Python and TypeScript: a pytest plugin, a Jest and Vitest h
 > L30: changed or whether it matters. Assay compares every test case with its own last passing run, then
+> L61: pytest --assay tests/ai    # each case against its last passing run; exit 1 on a regression
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `793a148f6989` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4dc4e5744313` · [字段定义](../../DATASET.md)*

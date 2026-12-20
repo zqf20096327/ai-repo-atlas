@@ -1,16 +1,16 @@
 # vixl-ai/vixl
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vixl-ai/vixl) · [官网](https://vixl.app/) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vixl-ai/vixl) · [官网](https://vixl.app/) · 个人维护
 
-**本地优先、自带 API key 的桌面编程 agent**
+**本地优先桌面编码 Agent：自带编辑器、BYOK 与 MCP**
 
-基于 Tauri/Vue.js/TypeScript/Rust 构建的本地优先桌面编程 agent 应用，定位为 Cursor、Antigravity 与 VS Code agents 的替代。采用自带 key（BYOK）模式，无账户无订阅；支持接入任意目录服务商或本地主机，提供四种聊天模式、持久化计划、MCP 客户端与工作台。示例中先规划再交给较便宜的子 agent 执行实现，成本约为单次长对话的 30%。通过下载最新发布版安装。
+基于 Tauri/Vue.js/TypeScript/Rust 构建的本地优先桌面编码 Agent 应用，采用 BYOK（自带密钥）方式接入 OpenAI 兼容接口或 Ollama 等本地模型宿主。内置默认的 Orchestration/Ask/Plan/Agent 四种 Agent，可通过 /create-agent 自建 Agent 并指定权限与模型；支持 MCP 服务器热断开重连、持久化计划、/create-rule 规则配置、内置编辑器与终端的工作台，以及 Beta 版 SSH 远程项目接入（宿主机无需装服务器或依赖）。提供 release 下载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- BYOK 模式，无账户与订阅
-- 支持任意目录服务商或本地主机接入
-- 四种聊天模式、持久化计划与 MCP 客户端
-- 规划与实现分离的子 agent 执行方式
+- 默认提供 Orchestration、Ask、Plan、Agent 四种 Agent，可自定义新建
+- MCP 渐进式发现：服务器断开重连无需重建系统提示词
+- 内置编辑器与终端的完整工作台
+- SSH（Beta）远程接入项目，宿主机无需安装依赖
 
 ## 适用场景
 
-- 在桌面端用自带 API key 的 agent 辅助编程
-- 用本地模型运行编程 agent，代码不出本机
-- 通过 MCP 连接外部工具扩展 agent 能力
+- 在桌面端用自带密钥接入多家模型进行编码协作
+- 连接本地 Ollama 模型做本地化编码 Agent
+- 通过 MCP 扩展 Agent 的工具能力
+- SSH 远程管理项目而无需在主机装环境
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L40: **Vixl is a local-first, bring-your-own-key alternative to Cursor, Antigravity, and VS Code agents.** There is no V
-> L42: Use any catalog provider or a local host. Four chat modes, durable plans, MCP, and a workbench. In a worked example
+> L17:  Local-first BYOK
+> L48:  - Build your own agents with `/create-agent` with custom persmissions and models
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `b2e9746b180e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d7ad499a165c` · [字段定义](../../DATASET.md)*

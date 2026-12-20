@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/snowfluke/sentimeter) · [官网](https://sentimeter.my.id) · 个人维护
 
-**印尼股市情绪选股机器人：AI 分析新闻生成每日买入建议**
+**基于新闻情绪的印尼股市每日买入建议生成系统**
 
-面向印尼证券交易所（IHSG/IDX）个人投资者的情绪选股系统：爬取 14 个印尼财经门户新闻，经 Google Gemini 提取股票代码并打情绪/相关度分，从 Yahoo Finance 拉取行情与基本面数据，计算 SMA/ATR/支撑阻力等技术指标后生成含入场价、止损、目标价与持有天数的买入建议（总分≥65 且 BUY 才保存），并跟踪预测状态。LLM 调用经本地 Antigravity Manager 代理路由到 Gemini，需 Bun 运行时，附 REST API 与 React 面板，每日定时运行两次。
+面向印尼证券交易所（IHSG/IDX）的股票分析系统：爬取 14 个印尼财经新闻门户的文章，调用 Gemini 抽取股票代码并打分情绪与相关性，随后从 Yahoo Finance 获取行情、基本面与三个月价格历史，计算 SMA/ATR/支撑阻力等技术指标，生成带入场价、止损、目标价与最长持有天数的买入建议。仅保存总分≥65 且动作为 BUY 的建议，并通过定时任务每日两次自动运行、跟踪建议后续状态（命中目标/止损/过期）。提供 REST API、React 仪表盘、SSE 日志流，使用 Bun 运行，依赖本地 Antigravity Manager 作为 OpenAI 兼容 LLM 代理。README 声明仅供教育用途，不构成投资建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 爬取 14 个印尼财经门户新闻，Gemini 提取代码并打情绪/相关度分
-- 生成含入场价、止损、目标价、持有天数与四类评分的 BUY 建议
-- 预测状态跟踪（pending/entry_hit/target_hit/sl_hit/expired）
-- REST API + React 面板 + SSE 实时日志，每日两次定时分析
+- 5 步流水线：新闻爬取→Gemini 抽取代码与情绪→行情获取→技术分析→建议生成
+- 爬取 14 个印尼财经门户，带速率限制与内容去重
+- 定时任务每日两次自动运行，跟踪 pending/entry_hit/target_hit/sl_hit/expired 状态
+- 提供 REST API、React 仪表盘与 SSE 实时日志流
 
 ## 适用场景
 
-- 每天开盘前获取印尼股市的 AI 买入建议与价格计划
-- 跟踪历史推荐的命中情况与盈亏状态
-- 在自建面板上查看推荐与触发手动分析
+- 每日自动生成印尼股市的候选买入清单与价格目标
+- 跟踪历史建议的命中率与止损/目标触发情况
+- 通过仪表盘查看情绪、基本面与技术面的综合评分
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A sentiment-based stock trading bot for the Indonesian Stock Exchange (IHSG/IDX). Sentimeter crawls financial news f
-> L13: - AI-Powered Analysis: Uses Google Gemini to extract stock tickers and analyze sentiment
+> L16: - Recommendation Engine: Generates buy signals with entry price, stop loss, target price, and max hold days
+> L280: Only recommendations with overall score >= 65 and action = BUY are saved.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `80d30970a202` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b82b43539606` · [字段定义](../../DATASET.md)*

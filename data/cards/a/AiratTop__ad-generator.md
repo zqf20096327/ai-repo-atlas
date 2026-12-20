@@ -1,16 +1,16 @@
 # AiratTop/ad-generator
 
-⭐ 24 · PHP · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/AiratTop/ad-generator) · [官网](https://random.airat.top) · 个人维护
+⭐ 24 · PHP · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/AiratTop/ad-generator) · [官网](https://random.airat.top) · 个人维护 · 中文 README
 
-**WordPress 文本随机化插件：用模板语法批量生成伪唯一广告文案**
+**文本随机化与广告文案批量生成工具（WordPress 插件+CLI）**
 
-提供 WordPress 插件与独立 PHP CLI 两种形式的文本随机化工具：用户在基础文本上应用替代、可选、乱序、分隔符乱序等模板语法（支持无限嵌套与随机数字插入），由程序组合出大量可读的伪唯一变体，示例模板可生成 24,576 种变体。面向需要在多个目录/平台提交不同描述的发布者。插件需 WordPress 与 PHP 8.3+，CLI 版本直接以 php 运行脚本，支持指定模板文件、输出数量与输出文件。生成基于规则组合，不涉及模型调用。
+基于模板语法生成伪唯一文本的工具，以 WordPress 插件和独立 PHP CLI 两种形式提供。模板支持花括号备选、方括排列、分隔符排列、嵌套指令、特殊字符转义与随机数字插入，可从一份基础模板生成数万种变体并保持可读性。插件通过上传 zip 在 WordPress 后台安装，页面中插入 [ad_generator] 短代码使用；CLI 通过 php 命令运行，接受模板文件、输出数量与输出文件参数。要求 PHP 8.3+，许可证为 Apache-2.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 替代/乱序/分隔符乱序等模板语法，支持无限嵌套
-- 插件与独立 PHP CLI 两种运行方式
-- %rand% 随机数字与特殊字符转义
-- 面向批量伪唯一内容生成，保持可读性
+- 模板语法支持备选、排列、分隔符排列与无限嵌套
+- 同一模板可生成 24,576 种唯一变体（示例）
+- CLI 模式无需 WordPress，可批量指定输出数量
+- 提供 %rand% 随机数字与特殊字符转义机制
 
 ## 适用场景
 
-- 向多个目录提交网站时为每个条目生成不同描述
-- 批量制作同一利基的多版广告文案
-- 不装 WordPress 时用 CLI 批量生成文本变体
+- 为多个目录/平台批量提交每份不同的描述文案
+- 生成装修、租赁等垂类的广告标题与正文变体
+- 批量生成日期、数字、字母等枚举文本
 
 ## 场景标签
 
- · 领域:内容生成/WordPress 插件
+ · 领域:内容营销/文本工具
 
 ## 证据(README 行号)
 
-> L9: Professional text randomizer and ad generator by AiratTop.
+> L43: A tool for industrial-level generation of pseudo-unique content. Often used when submitting a website to multiple d
+> L52: 1. If "text 1" can be replaced with "text 2" or "text 3", wrap with: `{text 1|text 2|text 3}`
 > L88: You can run the script via CLI, without installing the WordPress plugin — faster and unrestricted.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `7f201a8a1333` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `307d7cd8ea4f` · [字段定义](../../DATASET.md)*

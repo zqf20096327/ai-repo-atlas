@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · 推送 2026-11-17 · [GitHub](https://github.com/Burakkylmz/llm-token-economics-lab) · 个人维护
 
-**面向学习者的 LLM 工程实验集：token 成本与 API 性能实测**
+**用 10 个可复现 Python 实验学习 LLM token 消耗与 API 成本**
 
-包含 10 个可复现 Python 实验（labs）的动手训练项目，使用真实 Groq API 请求探索 token 经济学、API 成本计算、缓存、上下文增长、延迟、模型路由、限流、并发与批处理。全部实验逻辑由离线单元测试覆盖（mocked Groq 客户端，无需 API key 或网络）；真实 API 调用仅在显式传 `--live` 且配置 `live_api_enabled = true` 时发生。提供 Docker Compose 与 uv 两种运行路径，另含面向参与者和讲师的文档。
+以实验驱动的 Python 实验室形式组织，包含共享 CLI、离线测试、GitHub Actions 质量检查与只读 Streamlit 仪表盘。实验覆盖 token 计量、上下文增长、缓存、输出控制、模型路由、流式、限流、并发、批处理与摘要，其中 Lab07 为离线模拟，其余实验需通过 --live 标志与本地配置双重确认才会发起 Groq 真实调用。仪表盘只读取本地 results/ 目录中的已有结果文件，API 成本为估算值而非账单。Docker 或 Python 3.12+ 与 uv 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 10 个实验覆盖成本、缓存、延迟、路由、限流、并发、批处理
-- 默认离线：单元测试使用 mocked Groq 客户端，无需 API key
-- 真实 API 调用需显式 `--live` 标志加配置双重确认
-- Docker Compose 与 uv 两种运行路径，附讲师文档与预捕获批处理样例
+- 10 个实验覆盖 token 经济、缓存、路由、限流、并发与批处理
+- 默认安全：仪表盘、测试与 Lab07 不发起任何 API 请求
+- 只读仪表盘支持成本/延迟对比、重试模拟器与 CSV/JSON/Markdown 导出
+- 离线校验 CLI 带模式版本化（v1）与兼容性警告
 
 ## 适用场景
 
-- 学习 LLM API 的成本构成与性能权衡
-- 在可控离线环境中练习 API 工程（限流、并发、批处理）
-- 培训场景下作为课程实验材料使用
+- 在不产生费用的情况下学习 LLM API 成本与延迟权衡
+- 用 Lab07 离线模拟限流、重试与指数退避策略
+- 对比不同模型路由下的估算成本与延迟
+- 教学场景中演示可复现的 LLM 工程实验方法
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A hands-on training project covering token economics, API cost calculation,
-> L9: **All 10 labs implemented, on top of the shared Stage 0 foundation.**
-> L10: Every lab's logic is covered by fully offline unit tests (mocked Groq
+> L3: **A reproducible Python lab for understanding LLM token consumption, estimated API costs, and performance trade-offs
+> L5: Explore 10 implemented experiments covering token accounting, context growth, caching, output control, model routing
+> L7: **Live API provider:** Groq. **Lab07:** offline simulation with no provider requests.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `c777f256dc41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `32999f60f1b3` · [字段定义](../../DATASET.md)*

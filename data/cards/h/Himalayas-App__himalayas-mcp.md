@@ -2,9 +2,9 @@
 
 ⭐ 23 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Himalayas-App/himalayas-mcp) · [官网](https://himalayas.app/mcp) · 组织维护
 
-**远程招聘平台 Himalayas 的 MCP 服务器：求职/招聘工具接入 AI 助手**
+**让 Claude/ChatGPT 等 AI 客户端实时搜索与发布远程职位的 MCP 服务器**
 
-通过 Streamable HTTP 端点将 Himalayas 远程工作平台接入 Claude、ChatGPT、Cursor、VS Code、Windsurf、Gemini CLI 等 MCP 客户端。提供 79 个工具：13 个无需账户的公共工具（职位搜索、公司查询、薪资基准、远程工作统计、付费发帖），46 个求职者工具（申请跟踪、简历生成、收件、面试练习），20 个雇主工具（候选人搜索、发帖、站内信）。登录采用浏览器 OAuth 2.1 + PKCE，无需 API key；仅支持 stdio 的客户端需配合 mcp-remote 桥接。旧 SSE 端点已停用。
+Himalayas 提供的托管 MCP 服务器（Streamable HTTP），将 AI 客户端连接到其远程职位市场，共 78 个工具：12 个公开工具（职位搜索、薪资基准、远程工作统计等）无需账号，46 个求职者工具（简历/求职信生成、申请追踪、收件箱回复）和 20 个雇主工具（发布职位、搜索候选人、管理公司资料）需通过 OAuth 2.1 + PKCE 登录。职位发布免费、审核后上线，付费附加项返回 Stripe 结账链接；旧 SSE 端点已停用返回 410。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 79 个工具分公共/求职者/雇主三层，13 个无需账户即可用
-- OAuth 2.1 + PKCE 浏览器登录，无 API key，Token 自动刷新
-- 支持 Claude/Claude Code/ChatGPT/Cursor/VS Code/Windsurf/Gemini CLI 及任意 Streamable HTTP MCP 客户端
-- 提供 Claude Code 与 Gemini CLI 插件包，含求职/招聘命令与技能
+- 78 个工具覆盖求职者与雇主双方工作流，公开工具无需账号与 API key
+- OAuth 2.1 + PKCE 浏览器登录，支持自动刷新 token 与作用域授权
+- 提供 Claude Desktop/Code、ChatGPT、Cursor、VS Code、Windsurf、Gemini CLI 等多客户端接入配置
+- 本地 stdio 客户端可用 @himalayas/mcp 包作桥接（需 Node.js 20.18+）
 
 ## 适用场景
 
-- 用 AI 助手按国家/薪资/技能搜索远程职位与薪资基准
-- 通过 AI 管理求职申请跟踪、生成针对性简历与求职信
-- 雇主经 AI 助手发布职位、搜索候选人并站内沟通
+- 在 AI 助手里按条件搜索远程职位并生成简历与求职信
+- 通过对话追踪和管理自己的职位申请进度
+- 雇主用自然语言发布远程职位并搜索候选人
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:招聘/远程职位
 
 ## 证据(README 行号)
 
-> L7: The Himalayas MCP server connects AI assistants to the Himalayas remote jobs marketplace in real time. It has 79 too
-> L111: Any MCP client with Streamable HTTP support can connect to `https://mcp.himalayas.app/mcp`.
+> L7: The Himalayas MCP server connects AI assistants to the Himalayas remote jobs marketplace in real time. Its catalog i
+> L78: …（5 行代码略）
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ee2924b3d417` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `acf0c721a734` · [字段定义](../../DATASET.md)*

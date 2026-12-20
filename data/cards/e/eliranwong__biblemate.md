@@ -2,9 +2,9 @@
 
 ⭐ 27 · 推送 2026-11-30 · [GitHub](https://github.com/eliranwong/biblemate) · [官网](https://biblemate.ai) · 个人维护 · 中文 README
 
-**自主 AI agent 驱动的圣经研读套件，多接口提供**
+**自主 AI agent 套件：多步骤完成圣经研读任务**
 
-由 UniqueBible App 升级而来的圣经研读套件：自主 AI agent 可制定研读计划、协调多种圣经工具并执行多步任务，如对特定经文的深度研读；另有交互式 AI Partner 模式与三语 AI 生成内容（书卷分析、章节摘要、逐节注释）。提供 CLI/TUI、Web GUI、MCP Server、HTTP/API Server 多种接口，分拆为 biblemate、biblemateweb、biblematedata、biblemateagent 等 pip 包安装，并在 Antigravity IDE 中提供 agent 工作区。包含向量数据库语义搜索与希伯来文/希腊文原文资源。
+BibleMate AI 是一个圣经研读套件，核心为可制定计划并执行多步骤操作的自主 agent，提供 CLI/TUI、Web GUI、MCP Server、HTTP/API Server 及 Go 重写的桌面版多种部署形态。功能涵盖多译本阅读、原文（希伯来/希腊）资源与词形分析、语义搜索、音频圣经与播客、AI 生成书卷分析与逐节注释（3 种语言）、Google 账号云同步笔记。agent 后端可通过 Antigravity CLI、Claude Code、Codex、Grok Build 或 Gemini API 驱动；项目由 CLI、Web、数据、agent、workspace 等多个分仓库组成，主要经 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自主多步执行圣经研读任务的 AI Agent 模式
-- CLI/TUI、Web GUI、MCP Server、HTTP/API Server 多种接口
-- 向量数据库支持的语义搜索与 12 种搜索工具
-- 希伯来文/希腊文原文数据库与逐词音频
+- 自主 Agent Mode 与交互式 Partner Mode 两种研读模式
+- MCP Server 与 RESTful API 支持外部集成
+- 语义搜索与 12 种高级检索工具
+- AI 生成的书卷分析、章节摘要、逐节注释（3 种语言）
 
 ## 适用场景
 
-- 让 AI agent 对特定经文做多步骤深度研读
-- 通过网页或命令行进行圣经阅读、搜索与注释
-- 通过 MCP 将圣经工具接入 AI 助手
+- 对某段经文做多步骤的深入研读
+- 在终端用 CLI/TUI 运行圣经研读助手
+- 通过 MCP 把圣经工具接入 AI 助手
+- 搭建圣经研读的 Web 与 API 服务
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L7: **BibleMate AI** is a groundbreaking, autonomous AI agent designed to revolutionize your Bible study. It can create 
-> L56: - **AI Agent Mode** - Autonomous multi-step Bible study assistance
+> L9: **BibleMate AI** is a groundbreaking, autonomous AI agent designed to revolutionize your Bible study. It can create 
+> L33: 2. **BibleMate Agentic Workspace** — Fully agent-driven Bible study powered by Antigravity CLI (`agy`), Claude Code
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8f107db01667` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `63bd769c01ae` · [字段定义](../../DATASET.md)*

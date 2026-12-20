@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Classic298/mistral-gateway) · 个人维护
 
-**本地代理：让 OpenAI 兼容客户端使用 Mistral Vibe 订阅内的模型**
+**本地 OpenAI 兼容网关，让订阅客户端使用 Mistral Vibe 模型**
 
-单文件 Python 本地代理（仅依赖标准库），读取 Mistral Vibe 官方 CLI 登录生成的订阅密钥（或手动复制的 Vibe API Key），把请求转发到 Mistral 公共 API，并以 OpenAI 兼容格式返回响应，供 Open WebUI、编辑器、脚本等客户端使用。提供 /v1/chat/completions、/v1/responses、/v1/models 等端点，转换 Mistral 与 OpenAI 格式差异（reasoning、tool calls、token 计数），支持 Studio 按量付费密钥作为限流回退，记录用量与配额。需 Python 3.10+ 与含编码功能的 Vibe 订阅（Pro/Team/Enterprise）。项目声明非官方、与 Mistral AI 无关。
+单文件 Python 代理（仅标准库依赖），将 OpenAI 兼容的聊天客户端请求转发到 Mistral 公共 API，并复用官方 Vibe CLI 登录生成的密钥，使请求计入 Vibe 订阅额度。修正 Mistral 与 OpenAI 响应差异，处理 reasoning_effort 级别映射、限流重试与 Studio key 降级备选，提供 /v1/chat/completions、/v1/responses、/v1/models、/usage、/quota 等端点。要求 Python 3.10+ 与含 coding 额度的 Mistral Vibe 计划。README 声明为非官方项目，并含条款解读章节。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单 Python 文件实现，仅依赖标准库
-- 转换 Mistral 与 OpenAI 格式差异（reasoning 级别就近替换、tool calls、token 计数）
-- 可选 Studio API 密钥作为 Vibe 密钥限流/额度耗尽时的回退
-- /usage 与 /quota 端点记录每日 token 用量与订阅配额
+- OpenAI 兼容端点转发至 Mistral API，复用 Vibe CLI 密钥
+- reasoning_effort 级别自动映射到模型支持的最近级别
+- 限流重试与可选 Studio API key 降级备选
+- 按日记录 token 用量并展示订阅额度使用情况
 
 ## 适用场景
 
-- 让 Open WebUI 等本地客户端调用 Mistral Vibe 订阅内的模型
-- 在编辑器或脚本中以 OpenAI 兼容接口访问 Mistral 模型
-- 查看订阅配额使用情况与按模型统计的 token 用量
+- 让 Open WebUI 等客户端接入 Mistral Vibe 订阅内的模型
+- 编辑器与脚本通过 OpenAI 兼容接口调用 Vibe 额度
+- 跟踪 Vibe 密钥的用量与配额消耗
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A small local proxy that lets any OpenAI-compatible chat client (Open WebUI, editors, scripts) use the models includ
-> L199: - Serves `/v1/chat/completions`, `/v1/responses` and `/v1/models` on `127.0.0.1:8788` and passes them to Mistral's
+> L200: - Serves `/v1/chat/completions`, `/v1/responses` and `/v1/models` on `127.0.0.1:8788` and passes them to Mistral's
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `4fe00f12174b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `09a196fdd04a` · [字段定义](../../DATASET.md)*

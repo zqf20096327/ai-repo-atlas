@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/bryan-pakulski/munet-releases) · [官网](https://bryan-pakulski.github.io/munet-releases/) · 个人维护
 
-**MuNet 预编译二进制：将 ONNX 编译为 Vulkan compute kernel 的神经网络运行时**
+**面向多厂商 GPU 的 Vulkan 神经网络训练与推理运行时**
 
-提供 MuNet 引擎的多语言预编译分发：Python wheel、Rust crate、C 库（含头文件、动态/静态库）及原生工具（munet-node、munet-server、C++ SDK）。运行时将 ONNX 导入的模型编译为融合 Vulkan compute kernel，可在任何 Vulkan GPU 上运行（AMD/Intel/NVIDIA/Apple MoltenVK/移动端），支持 fp16/int8 cooperative-matrix kernel、多 GPU 与跨机分布式训练、int8/int4 量化，以及视频零拷贝检测。Linux x86_64/aarch64（glibc 2.28+）每版均有构建；GPU 运行需 Vulkan 1.1 驱动与 glslangValidator。引擎二进制为专有许可，无许可密钥时以评估模式运行。
+基于 Vulkan 驱动的神经网络训练与推理引擎，覆盖 AMD、Intel、NVIDIA、Apple Silicon（经 MoltenVK）与 Android 手机，不依赖 CUDA 或 ROCm。导入 ONNX 与 PyTorch 模型并编译为融合的 Vulkan 计算内核，支持 fp32/fp16/int8/int4 精度、Python PyTorch 风格训练、多厂商混合 GPU 训练与跨机器训练池；提供 Python/Rust/C/C++ 运行时及 Android C API。仓库分发预编译二进制、用户指南与示例；引擎二进制为专有许可，无许可密钥时以评估模式运行。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多语言预编译分发：Python wheel、Rust crate、C 库与原生工具
-- ONNX 导入编译为融合 Vulkan compute kernel，跨厂商 GPU 运行
-- 支持多 GPU（可混用不同显存大小）与跨机训练 swarm
-- 内置诊断命令收集 GPU 信息以协助内核调优
+- 任意 Vulkan 1.1 GPU 上运行，无需 CUDA/ROCm
+- ONNX 导入导出与 PyTorch 模型导入
+- 多厂商混合 GPU 训练与跨机器训练池
+- int8/int4 量化与内核自动调优（autotuning）
 
 ## 适用场景
 
-- 在 AMD/Intel/NVIDIA/Apple 等 Vulkan GPU 上运行和训练神经网络模型
-- 从 Python、Rust、C/C++ 调用统一的推理与训练引擎
-- 跨多台机器组合 GPU 做分布式训练
+- 在 AMD/Intel GPU 上推理 ONNX 模型
+- 跨不同厂商与容量的多 GPU 训练模型
+- 通过 C API 将模型集成到 Android 应用
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Prebuilt MuNet binaries: a neural-network runtime that compiles models (ONNX imports) into fused Vulkan compute
-> L49: |Run models fast (precision, autotuning, batching, `.mnet`)|Inference and performance|
+> L3: MuNet is a neural-network training and inference engine for any GPU with a Vulkan driver: AMD Radeon, Intel Arc and
+> L7: - PyTorch-style training in Python, on one GPU or several of mixed vendors and sizes
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `db7db373f4f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b01b7348b779` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mrdav30/GridForge) · [官网](https://mrdav30.github.io/GridForge/) · 个人维护
 
-**.NET 确定性体素网格库，用于空间划分与游戏开发**
+**.NET 游戏与仿真开发者的确定性体素网格系统**
 
-面向 .NET 游戏与仿真的体素网格运行时库：提供 GridWorld 显式世界所有权、固定点数学（FixedMathSharp）的矩形棱柱与六棱柱网格、密集/稀疏存储、射线与边界追踪、占用者扫描、阻挡器与诊断区域等空间查询能力。核心运行时不绑定游戏引擎，Unity 的编辑与可视化在独立包 GridForge-Unity 中。通过 NuGet 提供 GridForge 与 GridForge.Lean 两种变体，目标框架为 netstandard2.1 与 net8.0。README 未展示任何 AI 模型调用或 AI 功能，仅仓库主题标签含 ai。
+面向 .NET 游戏、仿真与工具开发者，提供确定性的体素世界构建能力：使用定点坐标进行位置吸附，支持矩形与六棱柱网格单元的查询，可存储完整体积或稀疏区域，并将相邻网格接入显式的 GridWorld。功能包括按优先级注册地形与叠加层、线条与形状追踪、邻近占用者追踪、阻挡物应用、在体素上附加类型化状态等。通过 NuGet 安装，目标 .NET Standard 2.1 与 .NET 10，提供 Standard 与 Lean 两种配置，并含 Unity 相关文档。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 固定点数学保证确定性空间运算
-- 多网格拼接、矩形与六边形拓扑混合、密集/稀疏存储
-- 射线追踪、占用者扫描、阻挡器与脏区域诊断内建
-- 引擎无关设计，Unity 支持位于独立包
+- 定点坐标实现确定性位置吸附与网格查询
+- 支持矩形与六棱柱（hex-prism）网格单元
+- 支持完整体积存储与稀疏区域存储，可跨网格流式衔接
+- 提供引擎中立的几何与变更诊断接口
 
 ## 适用场景
 
-- 为 Unity 或自研引擎构建确定性体素世界与空间查询
-- 锁步联机模拟中做可复现的空间划分
-- 大型稀疏地址空间中管理选定体素单元
+- 游戏中的空间划分、寻路与物理网格管理
+- 需要确定性结果的仿真系统（如 lockstep 联机）
+- 在 Unity 项目中使用确定性体素世界
 
 ## 场景标签
 
- · 领域:游戏开发/空间计算
+ · 领域:游戏开发/仿真基础设施
 
 ## 证据(README 行号)
 
-> L12: **Deterministic voxel worlds for .NET games, simulations, tools, and server
-> L16: streamable multi-grid spaces, spatial queries, blockers, occupants, and
+> L13: GridForge gives .NET game, simulation, and tooling developers deterministic
+> L26: dotnet add package GridForge
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 low · 依据 README sha `ced6fe04312f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `440cd685c56d` · [字段定义](../../DATASET.md)*

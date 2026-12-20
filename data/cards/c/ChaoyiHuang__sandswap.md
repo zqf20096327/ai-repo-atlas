@@ -1,10 +1,10 @@
 # ChaoyiHuang/sandswap
 
-⭐ 23 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ChaoyiHuang/sandswap) · [官网](https://chaoyihuang.github.io/sandswap/) · 个人维护 · 中文 README
+⭐ 23 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ChaoyiHuang/sandswap) · [官网](https://chaoyihuang.github.io/sandswap/) · 个人维护
 
-**为 AI agent 提供毫秒级复用的 KVM microVM 沙箱**
+**为 AI agent 提供毫秒级复用的 microVM 沙箱基础设施**
 
-基于 Linux KVM 的计算与磁盘解耦 tinyVM 沙箱运行时：自定义精简 guest kernel 无内置 rootfs，agent 的 SandFS 目录经 virtio-fs 按需挂载，空闲后异步换出并清理状态，官方基准为单个 tinyVM 每秒可复用 183 次。Agent 经 HTTPS（POST /agent/execute 等接口）或 MCP（12 个工具）调用，无需 SDK 与代码改动。要求宿主机 Linux 内核 ≥5.10 与 /dev/kvm、/dev/vhost-vsock。许可证为 BSL 1.1，2028-11-30 起转为 Apache-2.0。
+以计算与磁盘解耦的 tinyVM 架构构建的 agent 沙箱运行时：定制精简 guest kernel 无内置 rootfs，通过 virtio-fs 按需挂载 SandFS 根目录，pip/apt 安装可跨轮次保留；空闲后异步换出并清除状态。Agent 经 MCP 或 HTTP 接口使用沙箱，无需 SDK 与代码改动，支持多网关部署（etcd+DNS 路由）、Prometheus 监控与 Kubernetes 部署。要求 Linux 宿主机提供 KVM 与 vhost-vsock。采用 BSL 1.1 许可，2028-11-30 起转为 Apache-2.0，年营收超 10 亿美元的实体生产使用需授权。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 计算-磁盘解耦 tinyVM：无 rootfs，SandFS 按需挂载/异步换出
-- HTTPS 与 MCP 两种调用面语义一致，agent 无需 SDK 与代码改动
-- 4 层隔离：加固 guest kernel、PID 1 warden、sandvmm、宿主防御
-- 官方基准：~2.3 ms 冷启动、~0.96 ms 热启动、单 tinyVM 每秒复用 183 次
+- tinyVM 复用基准：单实例每秒复用至多 183 次，冷启动约 2.3 ms、温启动约 0.96 ms
+- SandFS 动态换入换出，文件与 pip/apt 安装跨轮次持久
+- 提供 MCP（12 个工具）与 HTTP 两类接口，agent 无需 SDK
+- 4 层隔离：定制 guest kernel、PID 1 warden、sandvmm 与宿主防御
 
 ## 适用场景
 
-- 为执行 shell 命令和文件操作的 AI agent 提供隔离沙箱环境
-- 多个 agent 共享轮转同一 tinyVM 以降低沙箱运行成本
-- 在 bare-metal KVM 或嵌套虚拟化环境部署单机/分布式沙箱服务
+- 为 AI agent 的工具调用提供低延迟隔离执行沙箱
+- 降低按 agent 分配 microVM 的沙箱运行成本
+- serverless 场景下的毫秒级沙箱复用
+- 需要 egress 凭证与网络策略管控的 agent 环境
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 基础设施/agent 沙箱
 
 ## 证据(README 行号)
 
-> L16: A compute-and-disk decoupled tinyVM architecture built from scratch
-> L38: Agents run commands over two surfaces with identical semantics — HTTPS
-> L71: MCP (`POST /mcp`, 12 tools) ·
+> L44: Agents can use Sandswap sandboxes through the HTTPS and MCP interfaces.
+> L80: MCP (`POST /mcp`, 12 tools) ·
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `db55cda2bd30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b44f8c6abf50` · [字段定义](../../DATASET.md)*

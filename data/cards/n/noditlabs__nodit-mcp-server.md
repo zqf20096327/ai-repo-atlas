@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/noditlabs/nodit-mcp-server) · [官网](https://nodit.io) · 组织维护
 
-**让 AI agent 通过 Nodit API 访问多链区块链数据的 MCP 服务器**
+**让 AI agent 通过 MCP 查询 Nodit 多链区块链数据的**
 
-由 Nodit 团队维护的 Model Context Protocol（MCP）服务器，供 AI agent 与开发者以标准化工具调用的方式访问 Nodit 的 Web3 基础设施：RPC Node API、Web3 Data API、Aptos GraphQL 索引与 Multichain API。工具按发现 API 类别、列出操作、获取规范、执行调用四步模块化组织以降低 token 消耗。支持 Ethereum、Arbitrum、Bitcoin、TRON、Solana 等多条 EVM 与非 EVM 链。需 Nodit API Key，本地运行依赖 Node.js 18+，仅支持 stdio 通信，另提供远程 MCP 端点。
+基于 TypeScript/Node.js 的 MCP 服务器，将 Nodit 的 Node API、Web3 Data API、Aptos GraphQL 索引与 Webhook/Multichain API 封装为 9 个 LLM 可调用工具，按列类别、列操作、取规格、调用的模块化步骤组织以降低 token 消耗。通过 JSON-RPC over stdio 通信，支持 npx 本地运行或远程 SSE 端点接入，提供 Cursor、Claude Desktop、Claude CLI/Web 的配置示例。使用需注册获取 Nodit API Key；当前仅支持 stdio 通信。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 四步模块化工具链：列类别→列操作→取规范→调 API，降低 token 消耗
-- 覆盖 EVM（Ethereum/Base/Optimism 等）与非 EVM（Bitcoin/TRON/Solana 等）多链
-- 支持本地 npx 运行与远程 SSE 端点两种接入方式
-- 提供 Cursor IDE、Claude Desktop、Claude CLI 的接入配置说明
+- 9 个 MCP 工具按发现→规格→调用的模块化步骤封装 Nodit Web3 API
+- 支持 19+ 条 EVM 兼容与非 EVM 链的规范化数据访问
+- 本地 stdio 与远程 SSE 端点两种接入方式
+- 提供 Cursor / Claude Desktop / Claude CLI/Web 配置指引
 
 ## 适用场景
 
-- 在 Claude 或 Cursor 中用自然语言查询多链钱包余额、交易与 NFT 持仓
-- 构建分析链上活动、智能合约交互的 AI agent
-- Web3 应用开发中让 LLM 直接生成调用 Nodit API 的代码
-- 生成钱包持仓与资金流向的日常汇总报告
+- 让 AI agent 用自然语言查询多链钱包活动与代币转移
+- 在对话中分析合约交互与近期区块数据
+- 基于链上数据生成钱包日报或开发 Web3 DApp 代码
 
 ## 场景标签
 
- · 领域:区块链/Web3 数据基础设施
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8d79b430ab19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7dc2fae1f36` · [字段定义](../../DATASET.md)*

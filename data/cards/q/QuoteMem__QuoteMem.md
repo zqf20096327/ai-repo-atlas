@@ -1,10 +1,10 @@
 # QuoteMem/QuoteMem
 
-⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 组织维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护
 
-**为 AI 代理提供带引用溯源的本地长期记忆 MCP 服务器**
+**AI agent 的本地长期记忆 MCP 服务器：每条记忆可溯源**
 
-以本地 MCP 服务器形式为 Claude Code、Codex CLI、Cursor 等 AI 工具提供统一长期记忆：将对话转为短陈述并保存原文引用，事实变更保留旧版本，遗忘请求从检索中移除并记录防回归。提供 npm 与 PyPI 安装、Windows/macOS 桌面应用、记忆控制台与 HTTP API，支持多用户隔离与加密照片存储。默认使用 DashScope 密钥，可选本地嵌入运行。
+以本地 MCP 服务器形式运行的长期记忆服务：连接的工具共享一份本地记忆，每条记忆保存其来源原文的字节区间引用；更新时旧记忆保留为 past 并与新记忆链接，遗忘按用户指名的范围执行并保留墓碑记录、后续消息对其复查。处理流程为：保存消息原文→模型提出带引用的事实→程序校验引用与日期→按向量相似度和 BM25 选取对比记忆→judge 模型复核（替换类变更需两次一致）→写入。提供 npm 安装与 Windows/Mac 桌面应用，嵌入模型可选本地运行。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条记忆保存来源原话引用，可回溯到原始对话
-- 事实更新保留历史版本，遗忘操作记录防再次出现
-- 本地 MCP 服务器 + 桌面应用 + HTTP API 三种使用形式
-- 保存前默认遮蔽密钥、邮箱与电话号码
+- 每条记忆链接到源消息的字节区间引用
+- 更新保留旧版本（past 标记），遗忘写入墓碑并复查后续消息
+- 对比检索同时使用向量相似度与 BM25
+- 支持 CLI 与 Windows/Mac 桌面应用，嵌入可选本地模型
 
 ## 适用场景
 
-- 让多个 AI 编码工具共享同一份长期记忆
-- 核验 AI 回答中记忆内容对应的原始出处
-- 要求遗忘的事实不再出现在检索结果中
+- 为 Claude Code、Cursor 等 MCP 客户端提供共享的本地长期记忆
+- 需要每条 AI 记忆都能回溯到原始话语的审计场景
+- 对 AI 助手执行精细的遗忘并核验结果完整性
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: QuoteMem gives your tools one local, long-term memory. It keeps the exact
-> L120: QuoteMem turns a conversation into short statements in English. It checks
-> L162: Connect Claude Code, Codex CLI, Cursor, OpenCode, Gemini CLI, Cline, goose,
+> L11: QuoteMem is a long-term memory service for AI agents that keeps the exact
+> L92: QuoteMem runs one local service. By default, connected tools share one
+> L96: from runs of `quotemem serve` with its defaults: the `agent` Add mode and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5d219b504bc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6c4b05c8790a` · [字段定义](../../DATASET.md)*

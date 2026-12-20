@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Mingye-Lu/AgenticCrawler) · 个人维护
 
-**给开发者的自然语言网页抓取与浏览器自动化 agent**
+**给开发者的浏览器自动化 Agent：自然语言描述即得结构化数据**
 
-单个 Rust 二进制 acrawl：用户用英文描述目标，LLM agent 驱动 43 个工具完成导航、点击、表单填写与结构化数据提取，并可观察网络请求、控制台、性能与无障碍审计。支持 25 个 LLM 提供商（含 OpenAI 兼容端点如 Ollama），内置 MCP server 供 Claude Code、Cursor 等客户端调用；抓取可保存为确定性 JSON 脚本，无模型调用地重放。JavaScript 重页面经 CloakBrowser 处理，浏览器功能需 Node.js 20+。
+acrawl 是单个 Rust 二进制的浏览器自动化 Agent，支持导航、点击、抓取，并将网络流量、控制台错误、性能分析、无障碍审计等 DevTools 能力作为 Agent 工具暴露。运行时循环从 25 个 LLM 提供方流式获取推理，调用 43 个工具；可将抓取过程保存为 JSON 确定性脚本，以无模型调用方式重放。内置 MCP 服务器，可被 Claude Code、Cursor 等 MCP 客户端驱动，也可将其他 MCP 服务器接入为其工具。浏览器功能需 Node.js 20+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自然语言目标驱动的浏览器 agent，43 个工具、25 个 LLM 提供商
-- 内置 MCP server，可被 Claude Code/Cursor/VS Code 等 17 个客户端调用
-- 抓取可存为确定性 JSON 脚本，无 LLM 调用地重放
-- HTTP 优先、按需切换 CloakBrowser 真实浏览器
+- 单一 Rust 二进制，43 个工具、25 个 LLM 提供方
+- Agent 可观测网络、控制台、性能与无障碍信息以调试页面
+- 抓取保存为确定性 JSON 脚本，重放无需 LLM 调用
+- 内置 MCP 服务器，双向 MCP（消费与暴露）
 
 ## 适用场景
 
-- 用一句话描述字段，从任意网站批量抓取结构化数据
-- 让 agent 打开页面、走完流程并报告失败请求与原因
-- 把抓取流程固化为脚本，从 cron/CI 免费重放
+- 用一句自然语言描述从网站上抽取结构化字段
+- 让 Agent 排查本地页面哪些请求失败及原因
+- 填写表单、走完登录后的操作流程
+- 将一次性抓取固化为 cron/CI 中免费重放的脚本
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L24:  Single Rust binary. Full DevTools observability. 43 tools. 25 LLM providers. MCP server built-in.
-> L32: acrawl reads the goal, opens the site, works out the pagination and hands back JSON. Along the way the agent can wa
+> L7:  Browser automation agent that acts and observes. Navigate, click, and extract — or inspect network traffic, debug c
+> L23:  acrawl architecture: the TUI, one-shot prompt, and MCP entry points feed a runtime turn loop that streams from an 
+> L29: acrawl reads the goal, opens the site, works out the pagination and hands back JSON. Along the way the agent can wa
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `a94bf4054916` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `7217f209d084` · [字段定义](../../DATASET.md)*

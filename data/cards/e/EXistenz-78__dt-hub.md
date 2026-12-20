@@ -2,9 +2,9 @@
 
 ⭐ 26 · Swift · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/EXistenz-78/dt-hub) · 个人维护
 
-**Draw Things 的 macOS 配套工作台，管理图像生成输入与提示词**
+**Draw Things 的 macOS 伴侣应用：准备与启动图像生成**
 
-原生 macOS 应用，通过连接 Draw Things 的 gRPC 服务器组织图像生成流程：常驻的起始图像与 Moodboard 输入卡、经 Sidecar 在 iPad 上用 Apple Pencil 绘制修复遮罩的画布、本地 MLX LLM 生成与改进提示词，以及各带独立标签页的插件。结果窗口保留会话图像并在 PNG 内嵌完整配置，提供浏览全部项目图像的 Explore 网格与双图对比。独立社区项目，GPL-3.0，不隶属 Draw Things Technologies。
+原生 macOS 应用，连接 Draw Things 的 gRPC 服务器进行渲染，自身负责渲染之外的环节：常驻可见的起始图与 Moodboard 输入、可通过 Sidecar 在 iPad 上用 Apple Pencil 绘制 inpainting 蒙版的画布、本地 MLX LLM 生成与改进提示词、按标签页扩展的插件。功能还覆盖结果管理（元数据搜索、对比、32-bit float TIFF）、模型与 LoRA 管理、预设流水线及 Kandinsky SR、SeedVR2、Ming-Image 等模型集成。独立社区项目，GPL-3.0，非 Draw Things 官方。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过 Draw Things gRPC 服务器渲染，提供常驻可见的图像与 Moodboard 输入
-- 画布窗口可经 Sidecar 在 iPad 上用 Apple Pencil 绘制修复遮罩
+- 通过 gRPC 连接 Draw Things 服务器渲染，iPad Sidecar 画布绘制蒙版
 - 本地 MLX LLM 生成与改进提示词
-- PNG 内嵌提示词、配置与耗时，Explore 网格可跨项目搜索元数据
+- Moodboard、项目系统与带完整元数据的 PNG 结果管理
+- 集成 Kandinsky SR、SeedVR2、Ming-Image 等模型与 LoRA 管理
 
 ## 适用场景
 
-- 在 Mac 上用 Draw Things 生成图像时集中管理起始图、遮罩与 Moodboard
-- 在 iPad 上手绘 inpainting 遮罩并回传到生成流程
-- 用本地 LLM 辅助编写和改进提示词
-- 按项目整理生成结果并跨项目搜索历史图像
+- 在 Mac 上配合 Draw Things 做图像生成的前期准备与启动
+- 用 iPad 手绘 inpainting 蒙版或直接在图上作画
+- 集中管理生成结果、模型、LoRA 与预设
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L3: A native macOS companion for Draw Things: a dedicated workspace for **preparing and launching image generations**. D
 > L5: This is an independent community project, not affiliated with or endorsed by Draw Things Technologies. It started as
+> L11: - **Canvas on your iPad.** The Canvas card opens in a window of its own that shows nothing but the drawing, as larg
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d2b59409a231` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e6a66276a18c` · [字段定义](../../DATASET.md)*

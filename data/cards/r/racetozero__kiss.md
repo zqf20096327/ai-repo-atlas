@@ -2,15 +2,15 @@
 
 ⭐ 23 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/racetozero/kiss) · 个人维护
 
-**Rust 编写的终端编码 agent，支持 44 个模型接入**
+**极简终端编码 agent 工具，可接多模型并自动化任务**
 
-基于 Pi 工作构建的 Rust 终端编码 agent（harness），用户通过命令行交互驱动模型完成代码任务。内置 44 个 provider（OpenAI Codex/API、Anthropic OAuth/API、Cursor、Bedrock、Databricks、Snowflake、GitHub Copilot 等），并可添加 OpenAI 兼容 provider；支持 1,000+ 目录模型选择、MCP 工具接入、会话持久化（resume/branch/compact/import/export）、定时循环、autoresearch、子 agent 与动态 workflow（最多 1,000 个 agent）。本地运行、不收集遥测。提供 curl 安装脚本与 Homebrew 安装。
+用 Rust 编写的终端编码 agent（TUI），受 Pi 启发。内置 45 个 provider（含 OpenAI、Anthropic、Cursor、OpenRouter 等），支持 1000+ 目录模型与自定义 OpenAI 兼容 provider。提供持久会话（恢复/分支/导入导出）、本地与远程 MCP 服务器接入、定时循环与 autoresearch 自动化、决策模型与 advisor 模型机制，并可通过 Rust/Python/TypeScript/WASM/RPC 嵌入。本地运行、不收集遥测；提供 macOS/Linux/Windows 安装脚本与 Homebrew 安装方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 44 个内置 provider，含订阅登录（ChatGPT/Claude/Cursor）与 API key 两种方式
-- 循环任务、autoresearch、子 agent 与最多 1,000 agent 的动态 workflow 自动化
-- 会话可恢复、分支、压缩、导入导出，并支持续接 Claude Code / Codex / Pi 会话
-- 通过 Rust/Python/TypeScript/WASM/JSONL RPC/WebSocket RPC 嵌入，本地运行不收集遥测
+- 内置 45 个 provider，支持 1000+ 目录模型与 OpenAI 兼容自定义 provider
+- 持久会话管理：恢复、分支、压缩、导入导出，并兼容恢复 Pi/Claude Code/OpenAI Codex 会话
+- 循环与 autoresearch 自动化：以基准度量驱动单步改动并自动提交或回退
+- 可经 Rust、Python、TypeScript、WebAssembly、JSONL/WebSocket RPC 嵌入
 
 ## 适用场景
 
-- 在终端里用自己选定的模型完成编码与仓库理解任务
-- 用订阅账号（ChatGPT/Claude/Cursor）而非 API key 驱动 agent
-- 让 agent 定时循环或并行子 agent 处理长周期任务
+- 在终端里用 ChatGPT/Claude 订阅做编码任务
+- 通过 /loop 定时循环让 agent 反复修复测试
+- 用 autoresearch 基于基准自动做性能优化实验
+- 在 SSH/服务器会话中通过设备登录运行编码 agent
 
 ## 场景标签
 
@@ -38,8 +39,9 @@
 ## 证据(README 行号)
 
 > L11: A ridiculously fast terminal coding agent that keeps the interface simple and gives you
-> L14: KISS has 44 built-in providers. These include OpenAI Codex (ChatGPT
-> L21: KISS is built in Rust and based on incredible work from
+> L14: KISS has 45 built-in providers. These include OpenAI Codex (ChatGPT
+> L35: - **Automate long tasks.** Run scheduled loops, measured autoresearch, parallel
+> L39: - **Build on it.** Embed KISS through Rust, Python, TypeScript, WebAssembly,
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `5eab0006e41b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `279a61340a4f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/pymupdf/langchain-pymupdf4llm) · 组织维护
 
-**将 PyMuPDF4LLM PDF 转 Markdown 能力接入 LangChain 的文档加载器集成包**
+**将 PyMuPDF4LLM 接入 LangChain 的 PDF 文档加载器集成包**
 
-由 PyMuPDF 团队维护的独立 LangChain 集成包，把 PyMuPDF4LLM 封装为 document loader 与 parser API：提取 PDF 中的文本、表格、标题、列表、代码块、多栏、图片与矢量图形为 Markdown，供 LLM 与 RAG 工作流使用。自 v1.28.0 起默认启用增强版面分析；提供可选的图片描述替换（搭配图像解析模型时以描述替代文件名引用）。依赖 Python 3.10+、LangChain Core v1.0+；因直接包装 AGPL/商业双模式的 PyMuPDF 栈，本包以 AGPL-3.0-only 分发。
+把 PyMuPDF4LLM 封装为 LangChain 的 document loader 与 parser：将 PDF 内容（标准文本、表格、页眉、列表、代码块、多栏页、图片与矢量图形）提取为 Markdown，供 LLM 与 RAG 工作流使用。要求 Python 3.11+、LangChain Core v1.0+、PyMuPDF v2.2+，版本号跟随所适配的 PyMuPDF 版本。提供可选的图像描述解析（依赖 langchain-community 的 LLMImageBlobParser）、OCR 开关与页脚过滤选项。本包随 PyMuPDF 栈以 AGPL-3.0-only 分发，商业用途需向 Artifex 另购许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- PDF 内容提取为 Markdown，覆盖表格、多栏、图片、矢量图形
-- 提供 LangChain loader 与 parser 双 API，支持 lazy_load 流式加载
-- 可选图片描述替换（LLMImageBlobParser + 图像模型）
-- 自 v1.28.0 默认启用 pymupdf4llm 增强版面分析
+- PDF 提取为 Markdown，覆盖表格、多栏、代码块、图片与矢量图形
+- 提供 LangChain loader 与 parser 双 API，支持 lazy_load 流式读取
+- 可选图像解析：调用模型生成图像描述替代文件名引用
+- OCR 开关（rapidocr）与页脚/页码过滤选项
 
 ## 适用场景
 
-- 在 LangChain RAG 流程中把 PDF 文档转为 Markdown 供检索
-- 批量加载 PDF 并流式处理文档元数据
-- 提取 PDF 图片并生成图片描述文本
+- 为 RAG 系统准备 PDF 知识库文档
+- 在 LangChain 管道中批量加载并解析 PDF
+- 需要保留表格与多栏版面的 PDF 内容抽取
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: An independent LangChain integration package connecting PyMuPDF4LLM to LangChain
 > L19: `langchain-pymupdf4llm` integrates PyMuPDF4LLM with LangChain as a document
+> L209: by Artifex under AGPL/commercial terms. Because this integration wraps that stack directly, this repository is dis
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `229224071c06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `01a5addc75f7` · [字段定义](../../DATASET.md)*

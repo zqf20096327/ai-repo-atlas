@@ -2,9 +2,9 @@
 
 ⭐ 23 · 推送 2026-12-19 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://maxgfr.github.io/awesome-stars/) · 个人维护
 
-**个人 GitHub Star 清单：按 AI 排序、可搜索、每日重建**
+**由 starsmith 每日自动重建并按 AI 分类的个人 GitHub 星标目录**
 
-由 starsmith 通过 GitHub Action 每日自动重建的个人 Star 收录清单，共 4,621 个仓库、79 种语言，支持全文搜索。内容按主题分类（AI/机器学习、音视频处理、后端框架、密码学、数据库等），提供统计图表与近期收录摘要，摘要由 AI 基于最近 30 天的收录生成。本身不含可安装的软件产物，使用方式是浏览清单或用同一 Action 重建自己的清单。
+本仓库是作者个人 GitHub 星标的自动编目清单：由 starsmith 通过 GitHub Action 每日重建，收录 4,618 个仓库、覆盖 79 种语言，提供全文搜索与 llms.txt 导出。内容按 AI 与机器学习、音视频处理、后端框架、密码学、数据库等主题分类，每类给出代表性条目及全部仓库链接，并附语言分布与年度星标统计图表和基于最近 79 个星标生成的 AI 摘要。使用者是查看者本人及想复用该流程的开发者，自述一键 GitHub Action 即可复制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 4,621 个仓库按主题分类组织，附语言与年份统计图
-- 由 starsmith 通过 GitHub Action 每日自动重建
-- 摘要部分由 AI 基于近 30 天收录的 91 个仓库生成
-- 支持对全部 Star 的搜索
+- starsmith 通过 GitHub Action 每日自动重建并排序
+- 收录 4,618 个仓库、79 种语言，支持全文搜索与 llms.txt
+- 按主题分类组织，附语言分布与年度统计图表
+- 基于最近 30 天星标生成 AI 摘要
 
 ## 适用场景
 
-- 浏览按主题分类的高星开源项目清单
-- 用同一个 GitHub Action 重建自己的 Star 目录
-- 查找 AI/ML、密码学、开发工具等方向的仓库线索
+- 浏览和检索个人 GitHub 星标记录
+- 按主题发现 AI、开发工具等领域的开源仓库
+- 用 GitHub Action 复制一套自己的星标目录
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: > My GitHub stars, sorted and rebuilt every day by starsmith. Want the same for your stars? It takes one GitHub Acti
-> L7: **🔎 Search all 4,621 stars**
+> L7: **🔎 Search all 4,618 stars** · llms.txt
+> L53: ## Contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9f953c2731d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `afc425705dee` · [字段定义](../../DATASET.md)*

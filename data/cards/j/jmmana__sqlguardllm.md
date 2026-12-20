@@ -1,10 +1,10 @@
 # jmmana/sqlguardllm
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 组织维护
 
-**面向 LLM agent 的 SQL 防火墙：校验并重写生成的 SQL**
+**给 LLM 应用与 agent 做基于语法树的 SQL 防火墙**
 
-在模型与数据库之间拦截并校验 LLM 生成的 SQL：基于 sqlglot 解析语法树做判定，而非关键词黑名单，限制为只读语句、表和列白名单、按用户的行级过滤与行数上限，支持 30+ 方言；拒绝写操作、DDL、堆叠语句与无法解析的 SQL，输出重写后的 SQL。以 Python 库为主，提供 npm/NuGet 客户端、只读 MCP server（适配 Claude Desktop/Cursor/VS Code）与 LangChain 集成包。限制仅保护具名列，策略本身需可信，且不阻止注入本身。
+以 Python 包为核心、同时发布 npm 与 NuGet 客户端的 SQL 校验与重写库：用 sqlglot 解析语句后在语法树上判定，强制只读单语句、表/列白名单、按用户的行级过滤与行数上限，覆盖 30+ 方言，无法解析即拒绝。可嵌入代码，也可作为只读 MCP server 供 Claude Desktop、Cursor、VS Code 使用。无模型参与、无网络调用，同输入得同决策；支持 1.2 版核心 API 与 15 个违规码的 semver 承诺。局限包括自由文本列不隐藏、聚合推断、信任策略文件本身。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 sqlglot 语法树判定而非关键词黑名单，30+ SQL 方言
-- 行级安全：表自动改写为带用户过滤的派生表，支持掩码与 k-匿名
-- 只读 MCP server，适配 Claude Desktop/Cursor/VS Code
-- 审计日志中字面量脱敏，提供基准测试与对抗语料
+- 基于 sqlglot 语法树判定，支持 CTE/子查询/UNION 等深度的写操作拦截
+- 行级安全重写与列脱敏（null/redact/hash/partial）、k-匿名、aggregate_only
+- 只读 MCP server，可代理已有数据库 MCP 服务（proxy 模式）
+- 内置 69 攻击/34 合法查询基准与 169 例对抗语料 CI
 
 ## 适用场景
 
-- 为 text-to-SQL / 数据 agent 的 SQL 工具加防护
-- 通过 MCP server 让 AI 助手只读访问数据库
-- 多租户场景下按用户行级过滤模型生成的查询
+- 给 text-to-SQL 与数据 agent 加一道执行前的 SQL 守卫
+- 多租户场景按用户身份自动注入行过滤条件
+- 通过 MCP 让桌面客户端以只读方式查询数据库
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Your model writes SQL. **sqlguardllm** decides on the syntax tree, not on the text, so it can only read what it may 
-> L29: **The pitch.** Give an AI assistant a SQL tool, and a prompt injection is all it takes to make it read `users.ssn`.
+> L3: ### The SQL firewall for LLM apps and agents.
+> L31: **The pitch.** Give an AI assistant a SQL tool, and a prompt injection is all it takes to make it read `users.ssn`.
+> L74: > **New: sqlguardllm is now listed in LangChain's integration catalog.** Since December 1, 2026, `langchain-sqlguar
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2aec78e4ca50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `e71a3466587d` · [字段定义](../../DATASET.md)*

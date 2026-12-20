@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/m31527/OpenTeddy) · [官网](https://openteddy.net/) · 个人维护 · 中文 README
 
-**本地优先的桌面自动化 AI agent：规划-执行-验证循环**
+**本地优先的开源桌面自动化 AI agent，经 Ollama 运行**
 
-开源本地优先 AI agent，接收目标后自动规划步骤并调用工具（shell、文件、Python、数据库、浏览器）执行桌面与数据自动化任务，产出后校验结果。默认经 Ollama 在本地运行 planner/executor 双模型，可选配置云厂商在本地失败时兜底升级。重复工作流可自动生成 Python 技能并经测试后转 ACTIVE。提供安装脚本、Web 仪表盘、CLI、REST Task API、定时任务、Telegram 与 MCP server 入口，macOS 附签名 .dmg。
+面向想在本地跑智能体的个人用户：给出目标后由 planner 分解子任务、executor 以 function calling 调用 shell/文件/Python/浏览器/数据库等工具，并有交付校验与失败重试。规划与执行默认经 Ollama 在本地模型上运行，可配置云厂商作为失败步骤的回退；重复流程可自动生成 Python 技能并从 TESTING 升级到 ACTIVE。通过 Web 面板、CLI、REST API、定时任务、Telegram 与 MCP 接入，默认绑定 127.0.0.1，高危命令需确认。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地优先：local-only 会话不调用云 API，云兜底需显式配置密钥
-- planner→executor→交付物校验的 agent 循环，失败自动重试
-- 重复任务自动生成 Python 技能，经 TESTING→ACTIVE 生命周期
-- 统一内核支持 Web 仪表盘、CLI、REST API+SSE、定时任务、Telegram、MCP
+- planner+executor 双模型架构，产出文件经交付校验不匹配则重试
+- local-only 会话不调用云 API；hybrid 模式仅失败步骤升级到云端
+- 重复流程自动生成 Python 技能并经测试升级为 ACTIVE
+- Web 面板、CLI、REST Task API、定时任务、Telegram、MCP 同一内核
 
 ## 适用场景
 
-- 把 CSV/Excel/PDF 数据自动整理成带图表的 HTML 报告
-- 在个人电脑上定时执行每日摘要等自动化工作流
-- 通过浏览器扩展自动采集网页信息
-- 把重复性工作沉淀为可复用的 Python 技能
+- 本地分析 CSV/Excel 并生成带图表的 HTML 报告
+- 把每天重复的数据整理流程固化成可复用技能
+- 通过浏览器扩展自动读取网页收集信息
+- 定时任务每日自动汇总并推送结果
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: An open-source, local-first AI agent for real work and reusable automation.
-> L26: - **Local-first.** Planning and execution run on your own hardware through
-> L36: - **One runtime, many doors.** Web dashboard, `openteddy` CLI, REST Task API
+> L19: OpenTeddy is not a chat window. You give it a goal — *"analyse this CSV and
+> L30: - **Local-first.** Planning and execution run on your own hardware through
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a855dca66e6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c24cb1069095` · [字段定义](../../DATASET.md)*

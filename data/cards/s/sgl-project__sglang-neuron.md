@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
 
-**在 AWS Trainium NeuronCores 上运行 SGLang 的平台插件**
+**SGLang 在 AWS Trainium 上运行 LLM 与扩散模型的平台插件**
 
-SGLang 的平台插件，使 SGLang 的启动器、调度器与 API 可在 AWS Trainium NeuronCores 上服务 LLM 与扩散模型；提供设备抽象、attention 后端、KV 池与分配器、graph runner 和模型实现，运行于 TorchNeuron，并锁定上游 SGLang 特定 commit。支持聚合与预填充/解码分离部署（KV cache 经 NIXL/EFA 迁移）、多种并行策略、投机解码与多种前缀缓存后端。当前为 public preview，LLM 需 Trn3 实例、扩散模型需 trn2.48xlarge，依赖 Neuron SDK 与 Neuron 驱动，通过容器镜像或源码脚本安装。
+sglang-neuron 是 SGLang 的平台插件，通过 pyproject.toml 入口点被 SGLang 发现，以 SGLANG_PLATFORM=neuron 选中，使 SGLang 自身的 launcher、调度器与 API 在 NeuronCores 上运行；SGLang 本体不被修改。插件提供设备层、attention 后端、KV 池与分配器、graph runner 及模型实现。当前为公开预览，LLM 运行在 Trn3 实例，扩散模型运行在 trn2.48xlarge。提供 ECR 容器镜像与源码两种部署方式，安装脚本固定 SGLang 至指定 commit。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SGLang 的平台插件，使 SGLang 的启动器、调度器与 API 可在 AWS T
 
 ## 能力要点
 
-- 在 NeuronCores 上提供 SGLang 的设备、attention 后端、KV 池与 graph runner，SGLang 本体不修改
-- 聚合与分离式服务（预填充/解码分离，KV cache 经 NIXL 和 EFA 迁移）
-- 启动时编译全部 prefill/decode shape，服务期间不再编译
-- 支持 TP/EP/DP/PP/CP 并行与 MTP、DSPARK 投机解码，多种前缀缓存后端
+- 以平台插件机制接入 SGLang，SGLang 本体无需修改
+- 提供聚合与分离式（prefill/decode 分离）两种服务模式，KV cache 经 NIXL 与 EFA 传输
+- graph runner 启动时编译全部 prefill/decode 形状，服务期间不编译
+- 默认开启 radix 前缀缓存，提供 neuron-chunk 与 kimi-prompt 两种后端
 
 ## 适用场景
 
-- 在 Trainium 实例上用 SGLang 服务 Qwen、GLM、Kimi 等 LLM
-- 跨节点分离预填充与解码以服务大参数模型
-- 在 trn2.48xlarge 上运行 FLUX、Wan 等文生图/文生视频扩散模型
+- 在 AWS Trainium 实例上用 SGLang 部署 Qwen、GLM、Kimi-K3 等已支持模型
+- 跨多节点做分离式 prefill/decode 推理服务
+- 在 trn2.48xlarge 上通过 SGLang Diffusion 运行 FLUX、Wan2.2 等扩散模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ SGLang 的平台插件，使 SGLang 的启动器、调度器与 API 可在 AWS T
 
 > L3: sglang-neuron is an SGLang platform plugin for AWS Trainium. It serves large language models (LLMs) and diffusion
 > L4: models on NeuronCores through SGLang's own launcher, scheduler and APIs. SGLang itself stays unmodified: it finds th
+> L5: plugin through the platform and plugin entry points in `pyproject.toml`, and you select it with `SGLANG_PLATFORM=neu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `e534b85f61f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `062e85a11225` · [字段定义](../../DATASET.md)*

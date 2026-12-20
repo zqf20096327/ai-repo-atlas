@@ -2,9 +2,9 @@
 
 ⭐ 23 · Go · MIT · 推送 2026-11-08 · [GitHub](https://github.com/wunderkind2k1/ai-pdf-renamer) · 个人维护
 
-**离线批量 PDF 智能重命名工具：用本地 Ollama 模型按内容生成文件名**
+**本地 LLM 批量按 PDF 内容生成描述性文件名的工具**
 
-基于 Go 的命令行工具，通过本地运行的 Ollama 模型分析 PDF 内容并生成描述性文件名。默认视觉模式用 qwen2.5vl:7b 将页面转为图像分析（最多 3 页，经 Ghostscript 转换），失败或指定 -novision 时回退到 OCR 模式（ocrmypdf 提取文本后由 gemma3:1b 或 llama3.3 处理）。支持 glob 批量匹配、自定义提示词、输出目录与文件名长度限制，全程无需联网或外部 API。运行依赖 ocrmypdf、curl、jq、Ghostscript 及本地 Ollama 服务（端口 11434），可从 release 下载或用 Go 1.21+ 构建。
+Go 编写的命令行工具：扫描 glob 匹配的 PDF，默认以视觉语言模型将页面转图分析（每文档最多 3 页），失败时回退 OCR（ocrmypdf）提取文本，再由本地 LLM 生成文件名，过滤非法字符并可限制长度。默认对接 LM Studio 本地服务，也可经环境变量指向任意 OpenAI 兼容 API。支持交互确认或 -auto 批量重命名，提供日志与测试套件；需安装 Go 1.21+ 及 ocrmypdf、curl、jq、Ghostscript。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 默认视觉模式（qwen2.5vl:7b）+ OCR 回退（ocrmypdf + gemma3:1b/llama3.3）双处理模式
-- 完全离线运行，无需互联网或外部 API
-- 支持 glob 批量处理、自定义提示词、自动重命名与文件名长度限制（默认 64 字符）
-- 跨平台支持 Linux/macOS/Windows，提供 release 下载与 Go 源码构建两种获取方式
+- 视觉模式（默认）与 OCR 模式双通道，视觉失败自动回退 OCR
+- 默认 LM Studio 本地服务，兼容任意 OpenAI 风格 API（环境变量配置）
+- 交互确认与 -auto 自动重命名两种处理方式，支持自定义 prompt 与文件名长度上限
 
 ## 适用场景
 
-- 批量重命名下载的论文、发票、合同等 PDF 为有意义的文件名
-- 整理杂乱的 Downloads 文件夹，让文件可检索
-- 在无网络或注重隐私的环境下自动整理 PDF 文档库
+- 把下载的论文重命名为含标题与作者的可读文件名
+- 批量整理扫描的发票与合同文件
+- 清理下载文件夹里 document(3).pdf 之类的杂乱命名
 
 ## 场景标签
 
- · 领域:文件管理/自动化工具
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: **AI PDF Renamer** is a powerful tool that automatically renames PDF files based on their content using AI. By lever
-> L27: - Generates concise, descriptive filenames using Ollama's AI models
-> L177: Vision mode uses the qwen2.5vl:7b vision-language model to analyze PDF pages directly as images. This mode:
+> L27: - Generates concise, descriptive filenames using local AI models (LM Studio by default, any OpenAI-compatible API v
+> L42: The default model is `google/gemma-4-e4b`, a small multimodal model used to analyze PDF pages as images.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e0600e83ae0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b11b6c13e0f5` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 23 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/memcode-ai/memcode) · [官网](https://memcode.ai/docs) · 组织维护
 
-**带仓库持久记忆的开源终端编码 Agent 与自托管网关**
+**给开发者的带持久仓库记忆的编码 Agent CLI**
 
-单个 Go 二进制，两种运行方式：Code 是终端交互式编码 agent，在 .memcode 目录维护仓库子系统、历史尝试与用户偏好的持久记忆，随仓库携带供团队共享；Agents 是同一二进制的自托管网关，接入 Telegram、Slack、Discord 等 12 个聊天渠道，并可运行按计划自治的 agent（策略门控、动作日志、文件访问限定）。支持任意 OpenAI 兼容端点：自有 API key、本地 Ollama 或托管账户。还提供持续任务自动化与子 agent 并行。
+单二进制 Go 编写的编码 Agent：终端交互模式 Code 提供任务计划、子代理并行、MCP/Skills/hooks、视觉与 PDF 输入；Agents 模式将同一二进制作为自托管网关，经 Telegram、Slack、Email 等 12 个通道收发消息，并支持带授权哈希、日志与挂起机制的定时自治运行。仓库记忆持久化在 ~/.memcode 与仓库内 .memcode，跨会话保留架构认知与用户偏好。通过 install.sh、go install 或源码构建安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 在 .memcode 中维护仓库子系统、失败尝试与用户偏好的持久记忆
-- 同一二进制可作自托管网关，接入 Telegram/Discord/Slack 等 12 个渠道
-- 自治 agent 运行采用策略门控、动作日志与文件访问限定
-- 通过环境变量接入任意 OpenAI 兼容端点（含本地 Ollama）
+- 持久仓库记忆存于 ~/.memcode 与 .memcode，团队共享
+- 同一二进制支持终端交互与自托管消息网关（12 通道）
+- 自治运行含授权哈希、操作日志、文件访问限定与挂起询问机制
+- 可指向自有 API key、本地端点（Ollama）或托管账户
 
 ## 适用场景
 
-- 在终端里让记住仓库上下文的编码 agent 续接上周的工作
-- 从 Telegram/Slack 等聊天渠道向 agent 下发任务并跟进
-- 让 agent 按计划无人值守处理依赖更新、安全告警分类等持续职责
+- 在终端里让 Agent 跨会话延续对仓库的改动与偏好
+- 通过 Telegram/Slack 等通道远程给 Agent 派任务
+- 让 Agent 定时维护依赖更新、安全通告分诊等常设职责
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` `模型网关` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  The coding agent that remembers your repo.
 > L13: One Go binary, two ways to run it. **Code** is the interactive agent in your terminal. **Agents** is the same binar
-> L166: The CLI is the agent: all model selection, escalation, and recovery run client-side; every backend is a plain serv
+> L23: Run `memcode` in a repo and you get a full terminal coding agent.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `bb0bd624fb57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `79c09560ac2c` · [字段定义](../../DATASET.md)*

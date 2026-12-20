@@ -2,9 +2,9 @@
 
 ⭐ 22 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qdrant/qcloud-cli) · 组织维护
 
-**Qdrant Cloud 官方命令行管理工具**
+**面向 Qdrant Cloud 用户的集群管理命令行工具**
 
-Qdrant 官方维护的 CLI，用于在终端中管理 Qdrant Cloud 的集群、认证等 API 提供的资源。支持通过 Homebrew（macOS/Linux）、安装脚本、GitHub Releases 二进制或 go install 源码安装。提供命名 context 切换多套凭据、配置文件与环境变量三级配置（优先级递增）、--json 机器可读输出。代码基于 hetznercloud/cli 构建。
+qdrant 官方的 Qdrant Cloud 命令行接口，通过终端管理集群的创建、扩缩容、备份、IAM、推理资源与混合云环境，覆盖云 API 的可用能力。提供 OAuth 登录、命名上下文切换多账户、配置文件与环境变量三级配置，支持 --json 机器可读输出。安装方式包括 Homebrew、安装脚本、GitHub Releases 二进制与 go install 源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Qdrant 官方维护的 CLI，用于在终端中管理 Qdrant Cloud 的集群、�
 
 ## 能力要点
 
-- 管理 Qdrant Cloud 集群与认证等 API 资源
-- 三级配置：配置文件 / 命名 context / 环境变量
-- 任何命令可加 --json 输出机器可读结果
-- 四种安装途径（Homebrew/安装脚本/Release 二进制/go install）
+- 管理集群、备份、IAM、推理资源与混合云环境的命令组
+- OAuth 登录与命名上下文，多账户切换
+- 配置文件、环境变量与 --config 三级配置优先级
+- 提供 Homebrew、安装脚本、Release 二进制与 go install 四种安装途径
 
 ## 适用场景
 
-- 在终端创建和管理 Qdrant Cloud 集群
-- 在 CI 或容器中用脚本安装并自动化云资源管理
-- 多账号/多环境间切换凭据
+- 在终端中创建、扩缩容和删除 Qdrant Cloud 集群
+- 为 CI 流水线配置 API key 自动化操作云资源
+- 在多个 Qdrant Cloud 账户与环境之间切换上下文
 
 ## 场景标签
 
- · 领域:数据库/云基础设施管理
+ · 领域:云基础设施/数据库运维工具
 
 ## 证据(README 行号)
 
 > L5:  The official command-line interface for managing Qdrant Cloud
 > L7: `qcloud` is the CLI for Qdrant Cloud. It lets you manage clusters, authentication and anything the API has to offer 
+> L66: |`qcloud cluster`|Clusters: create, describe, list, scale, update, restart, suspend, delete, logs, alerts, API keys
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `21d19854c09f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7e719cc5a072` · [字段定义](../../DATASET.md)*

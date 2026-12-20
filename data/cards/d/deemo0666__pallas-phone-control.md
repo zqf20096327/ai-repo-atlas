@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/deemo0666/pallas-phone-control) · [官网](https://pallas-agent.com/features/iphone-app-control) · 个人维护 · 中文 README
 
-**让 Pallas Agent 在 iPhone/iPad 上操作其他应用的插件**
+**让 Pallas Agent 在 iPhone/iPad 上操控其他应用的插件**
 
-Pallas Agent（TestFlight）的可选插件，让 AI 通过无障碍树、OCR 与点击前像素校验操作已登录的 iPhone/iPad 应用。安装完全在设备上完成：经插件市场或离线 ZIP 导入，配置含 VPN 本地隧道、局域网权限、Apple ID 签名与开发者模式配对。免费 Apple ID 签名的应用 7 天过期，插件默认开启每 15 分钟检查的自动续签。签名器基于 siboot 等 MIT/LGPL 组件，状态页与签名器仅监听本机回环地址。
+Pallas Agent（TestFlight）的可选插件，使 AI 通过无障碍树、OCR 与点击前像素校验操控已登录的 iPhone/iPad 应用，全部流程在本机完成，无需电脑。安装走插件市场或离线 ZIP 包，设置由 agent 逐步引导：添加本地 VPN 隧道、开启本地网络访问、Apple ID 签名、开发者模式配对。免费 Apple ID 签名 7 天过期，插件默认自动续签。签名器基于 siboot、idevice、apple-codesign-quick 等开源组件构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pallas Agent（TestFlight）的可选插件，让 AI 通过无障碍树、OCR �
 
 ## 能力要点
 
-- 通过无障碍树、OCR 与点击前像素校验操作设备上的应用
-- 设备端自包含安装，无需电脑，含内置 Linux shell 运行环境
-- 免费 Apple ID 签名 7 天过期后自动续签（最长 48 小时窗口）
-- 签名器校验 runner 的固定 SHA-256 与描述文件后才安装
+- 通过无障碍树、OCR 与点击前像素校验操控 iOS/iPadOS 应用
+- 全程设备本机运行，无需电脑；状态页与签名器仅监听回环地址
+- 免费 Apple ID 签名自动续签（默认开启，每 15 分钟检查）
+- agent 引导式设置并以计算器测试（37×19）验证安装成功
 
 ## 适用场景
 
-- 让 AI 代为操作手机上已登录的应用
-- 在 iPad 上以对话方式完成跨应用的自动化操作
-- 无需电脑在设备上完成签名与配对的移动端自动化
+- 让 AI 助手代为操作手机上已登录的应用
+- 在 iPhone/iPad 上完成无需电脑的签名与配对流程
+- 对点击操作做像素级校验以避免误触
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Pallas Agent（TestFlight）的可选插件，让 AI 通过无障碍树、OCR �
 ## 证据(README 行号)
 
 > L5: Phone Control is an optional plugin for Pallas Agent. It lets the AI operate other apps on your iPhone or iPad. Setu
-> L25: In an on-device chat, say **"Set up phone control"**. The agent checks what is already done, skips those steps, and
+> L9: - iOS or iPadOS 27 or later (pairing from the device itself arrived in iOS 27).
+> L18: - **Plugin market:** open **Settings → Capabilities → Plugins → Plugin Market**, search for "Phone Control", and ta
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0b9cdd801e23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d3fdca6fc075` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aiandautomations/fusterai) · [官网](https://fusterai.com/) · 组织维护
 
-**自托管开源 AI 帮助台与工单系统，供客服团队使用**
+**自托管 AI 客服工单系统：共享收件箱+AI 回复草稿**
 
-基于 Laravel 12 + React 19 + Inertia 的自托管帮助台/工单系统，覆盖共享收件箱（IMAP/SMTP）、可嵌入在线聊天、WhatsApp Business、客户自助门户、REST API 与 webhook 等渠道；每个新工单可基于 pgvector RAG 知识库生成 AI 回复草稿，并自动打标签与优先级、按需生成摘要。内置 MCP 服务器让外部 agent 读写工单。MIT 许可、无按席位收费，不配置 API key 时除 AI 外功能完整可用。
+基于 Laravel 12 + React 19 的开源客服工单系统，MIT 许可、自托管部署。功能包括共享收件箱（IMAP/SMTP）、可嵌入在线聊天、WhatsApp Business、客户自助门户、SLA 与 CSAT 模块、审计日志与 REST API。AI 部分：新工单自动生成基于知识库（pgvector RAG）的回复草稿、自动打标签与优先级、会话摘要；内置 MCP 服务器供外部 agent 读写工单。不配置 API key 时除 AI 外功能完整可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 回复草稿基于知识库 RAG（pgvector）流式生成
-- 内置 MCP 服务器，外部 agent 可读取/更新工单
-- 支持邮箱、在线聊天、WhatsApp、客户门户等多渠道
-- 模块机制扩展（SLA、CSAT、路由、客户门户）
+- 每个新工单自动生成基于知识库的 AI 回复草稿（pgvector RAG）并流式输出
+- 内置 MCP 服务器，Claude Code/Cursor 等外部 agent 可读取和更新工单
+- 支持 Anthropic、OpenAI 及任意 OpenAI 兼容 API（Ollama/OpenRouter/LM Studio）
+- 模块化扩展机制，内置 SLA、CSAT、路由、客户门户四个模块
 
 ## 适用场景
 
-- 企业自托管客服工单系统，数据留在自己服务器
-- 客服团队用 AI 草稿加速工单回复与分类
-- 通过 WhatsApp 与网站聊天组件接入客户咨询
-- 让 Claude/Cursor 等 agent 通过 MCP 操作工单
+- 自托管搭建客服工单系统，替代按席位收费的 SaaS
+- 让 AI 根据企业知识库为客服生成回复草稿初稿
+- 通过 MCP 让内部 agent 自动查询和处理工单
+- 通过邮件、在线聊天、WhatsApp 多渠道统一收客诉
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: **FusterAI is a free, open-source helpdesk and ticketing system with AI built in.** Shared inboxes, live chat, Whats
 > L17: - **AI in the core, not a paid add-on.** Every new ticket gets an AI reply draft (using your knowledge base), autom
-> L179: Yes. Leave the API key empty and AI features stay off; the rest of the helpdesk works fully.
+> L181: Yes. Leave the API key empty and AI features stay off; the rest of the helpdesk works fully.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `8a79ec032ae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b0677db87653` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wildsurfer/your-mail-mcp) · [官网](https://github.com/wildsurfer/your-mail-mcp#readme) · 个人维护
 
-**只读 MCP 服务器：把 IMAP 邮件镜像到本地并供 AI 助手检索**
+**自托管只读 MCP 服务器：让 AI 搜索你所有 IMAP 邮箱**
 
-自托管的 MCP 服务器，用 Go 编写、以 Docker 镜像分发：通过 mbsync 将一个或多个 IMAP 账户拉取到本地 maildir，用 notmuch 建立全文索引，向 MCP 客户端提供 11 个只读工具（搜索、读线程、取附件、同步状态等）。Claude/ChatGPT 手机应用经 HTTPS+OAuth 连接，Claude Code、Cursor、Codex 等经 stdio 连接。设计上无任何发送/删除/移动邮件的路径，镜像为 pull-only；大账户首同步受 Gmail 每日约 2.5GB 的 IMAP 下载上限限制。
+以 MCP 服务器形式把 AI 应用连接到多个 IMAP 邮箱账户（Gmail、iCloud、Yahoo、Fastmail、Zoho、GMX 及自域名邮箱）。它用 mbsync 将邮件副本下载到本机并建立跨账户统一搜索索引，每 10 分钟同步新邮件，AI 应用对本地副本检索而非每次直连邮箱。只读：不能发送、删除或移动邮件；密码存于本地文件不进入聊天。需 Docker，支持手机端通过带口令保护的网址访问。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- mbsync 镜像 + notmuch 索引，多账户汇入单一索引
-- 11 个只读工具，支持 notmuch 查询语法（from:/to:/date:/and/or/not）
-- 进程无发送、删除或移动邮件的路径，镜像 pull-only
-- 支持 Tailscale Funnel / Cloudflare Tunnel 暴露 HTTPS + OAuth 短语认证
+- 只读 MCP 服务器，支持任意 IMAP+密码/应用密码登录的邮箱
+- 本地保存邮件副本并建立跨账户统一搜索索引，每 10 分钟增量同步
+- 手机端访问：带自定义口令保护的网址，可注册到 Claude/ChatGPT
+- 安装流程通过 AI 应用读取在线文档自动完成
 
 ## 适用场景
 
-- 让 Claude/ChatGPT 等 AI 助手检索自己邮箱里的预订号、发票、承诺记录
-- 每天早晨生成跨账户的邮件摘要，垃圾邮件已过滤
-- 把邮件线程中的需求拉入编码或写作会话作为上下文
-- 配合本地 LLM 的 MCP 客户端实现完全不离机的邮件问答
+- 用 Claude/ChatGPT/Cursor 等应用自然语言搜索所有邮箱
+- 在手机上向 AI 询问邮件中的信息（门牌密码、保修状态等）
+- 邮件副本与密码保留在本地的自托管场景
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L36: A self-hosted MCP server. It mirrors one or more IMAP accounts into a local
-> L39: The Claude and ChatGPT apps attach over HTTPS with OAuth; Claude Code, Codex,
+> L5: Your Mail MCP is a self-hosted, read-only MCP server that connects AI to all
+> L8: Codex or any other app that supports MCP.
+> L70: Your Mail MCP keeps a copy of your mail on your computer and builds one search
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `38b5e119f7a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `cdc1d65f5f73` · [字段定义](../../DATASET.md)*

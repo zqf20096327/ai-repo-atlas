@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
 
-**面向 AI 编程 Agent 的终端复用器：并排运行多个 Agent 并提供通知与浏览器**
+**在 Linux/macOS 终端中并行运行与通知管理 AI 编码 agent**
 
-运行于 Linux 与 macOS 的终端应用，用于并排管理多个 AI 编程 Agent：每个 Agent 占一个工作区，任务完成或需审批时发出桌面通知并可点击跳转。内置可被 Agent 通过 flowmux CLI 控制的 WebKit 浏览器标签（可选 WebDriver 自动化）、分屏与总览模式、Git worktree 面板、Claude/Codex 用量显示、Code Review 反馈发送给 Agent、终端输出跨工作区搜索、SSH 远程工作区，以及由一个主 Agent 调度 Claude Code/Codex 工作进程的 Team workspace 和像素风 AgentOffice 状态视图。通过 curl 安装脚本或源码构建安装，GPL-3.0-or-later 许可。macOS Apple Silicon 为预览版。
+面向 Linux 与 macOS 的终端多路复用器，将 AI 编码 agent（Claude Code、Codex、OpenCode、Gemini CLI、Antigravity CLI）与终端标签、浏览器标签、任务通知集中在同一窗口。提供 agent 完成时的工作区高亮与桌面通知、agent 可通过 CLI 控制的浏览器标签、分屏与总览模式、Git worktree 面板、代码评审反馈回传 agent、会话 fork 树、SSH 工作区，以及由 lead agent 向分屏 worker 委派任务的 Team workspace。Ubuntu 24.04+/amd64 与 Apple Silicon macOS 提供安装脚本，支持源码构建。
 
 ## 筛选速览
 
@@ -16,24 +16,25 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Claude Code/Codex/OpenCode/Gemini CLI/Antigravity CLI 任务通知与跳转
-- flowmux browser CLI 允许 Agent 在可视窗格中打开/读取/填写网页
-- Team workspace：主 Agent 调度多个 Claude Code/Codex 工作进程并汇总结果
-- SSH 远程工作区与跨工作区终端输出搜索
+- 并行运行多个 AI 编码 agent，带工作区高亮与桌面通知
+- agent 可通过 flowmux CLI 打开、读取、填写并点击浏览器页面
+- 会话 fork 与 Session Flow 分支图，可在保留历史的情况下尝试多种修复
+- Team workspace：lead agent 在分屏中委派 worker 并行工作
 
 ## 适用场景
 
-- 同时跑多个 AI 编程 Agent 并在它们需要我时收到通知
-- 让 Agent 在我可见的浏览器窗格里完成网页操作
-- 用一个主 Agent 协调多个 worker 完成研究与实现任务
+- 同时跑多个编码 agent 并第一时间知道哪个需要审批
+- 让 agent 操作浏览器页面同时自己旁观过程
+- 把代码评审意见连同上下文直接发给运行中的 agent
+- 通过 SSH 在远程主机上使用相同的标签与分屏工作流
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f55b4f8dc571` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d54723010e21` · [字段定义](../../DATASET.md)*

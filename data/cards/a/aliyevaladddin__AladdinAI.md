@@ -2,44 +2,44 @@
 
 ⭐ 23 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/aliyevaladddin/AladdinAI) · [官网](https://aladdinai.cc) · 个人维护
 
-**自托管 BYOI AI Agent 平台：接入自有基础设施构建管理智能体**
+**BYOI 自托管 AI Agent 平台：企业自控基础设施可视化构建管理 agent**
 
-开源的自托管 AI Agent 平台（Apache 2.0，个人开发者维护）。用户接入自有服务器、NVIDIA NIM、OpenAI、Anthropic 或 Ollama，通过 Web 界面创建和管理按用户隔离的 Agent（各自模型、系统提示词、工具集与安全栈）。功能包括多 Agent 协作编排、基于 MongoDB Atlas 向量检索的记忆系统、CRM/订单模块、Telegram/WhatsApp/邮件等渠道、语音（Riva ASR）、文档索引、浏览器终端与 Cron 触发任务。安装仅需 Docker，通过 npx aladdin-ai 一条命令拉取 GHCR 镜像启动全栈（Next.js 前端 + FastAPI 后端）。README 自述处于积极开发中，多数功能端到端可用。
+开源 BYOI（自带基础设施）AI Agent 平台，面向需要对数据、模型与客户关系拥有控制权的企业。功能覆盖 per-user agent（独立模型/提示词/工具集）、多 agent 协同、向量记忆（MongoDB Atlas）、CRM、订单、多渠道消息（Telegram/WhatsApp/邮件）、语音（Riva ASR）、文档索引、浏览器终端、cron 触发器与评测框架。通过 npx 单命令以 Docker 拉起完整栈，LLM 接入 provider 无关，安全层含 NemoGuard/Llama-Guard 与 GLiNER PII 脱敏。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- BYOI 架构：接入 NIM/OpenAI/Anthropic/Ollama 等自有 LLM Provider
-- 多 Agent Swarm 编排与 MongoDB Atlas 向量记忆（含安全门控与 PII 脱敏）
-- npx aladdin-ai 一条命令经 Docker 拉起全栈（amd64/arm64 镜像）
-- 内置 CRM、订单、多渠道消息、语音与浏览器终端模块
+- 多 agent 协同编排与 per-agent 模型/工具/安全栈配置
+- MongoDB Atlas 向量检索的私有+共享记忆，gate 决策全程留痕
+- CRM、订单、多渠道消息与语音/文档/Office 工具集成
+- Golden Set 评测框架与分层 agent 行为限制（gate/工具范围/cron 节流）
 
 ## 适用场景
 
-- 在企业自有基础设施上部署数据可控的 AI Agent 平台
-- 通过 Telegram/WhatsApp/邮件等渠道用 Agent 处理客户沟通与 CRM 记录
-- 为 Agent 配置定时任务、工具集与安全门控并审计调用轨迹
+- 在自有 VM/私有基础设施上托管企业 AI agent
+- 用平台管理客户联系人、订单与多渠道消息
+- 自托管推理（NIM/BentoML）避免依赖共享推理 API
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `Agent 框架` `Agent 记忆` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L27: Connect your own servers, NVIDIA NIM, OpenAI, Anthropic, or Ollama — build and manage AI agents visually with compl
-> L49: |**Agents**|Per-user agents with their own model, system prompt, tool set, and safety stack (NemoGuard / Llama-Guar
-> L95: Open `http://localhost:3000`, register a user, and land on the dashboard.
+> L10:  What is AladdinAI? &nbsp;·&nbsp; open-source BYOI (Bring Your Own Infrastructure) AI Agent Platform.
+> L16: AladdinAI is the platform that makes that possible — without building everything from scratch.
+> L37: |**Infrastructure**|Manage LLM providers, MongoDB clusters, cloud VMs (SSH), and BentoML deployments from the UI|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `869cd8bc519b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `83c6014ce7b0` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # efficiencyx/JunOS
 
-⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/efficiencyx/JunOS) · [官网](https://junos.andrealab.it) · 个人维护
+⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/efficiencyx/JunOS) · [官网](https://junos.andrealab.it) · 个人维护 · 中文 README
 
-**自托管 AI 伴侣应用：让游戏角色 Jun 以 Live2D 与你语音相处**
+**自托管 MDRG Jun 虚拟伴侣：本地 LLM 驱动语音与 Live2D 陪伴**
 
-非官方的自托管 Web 应用，将 MDRG 游戏中的角色 Jun 呈现为虚拟伴侣：支持 Live2D 动画、语音对话（TTS 与麦克风输入）、持久记忆与日志、好感/信任等关系动态系统，以及约会、唱歌、换装、成就等互动活动。本地运行语言模型推理（Ollama 或 llama.cpp），默认无云端推理与分析上报；基于 PHP 与 Python，Windows 提供安装包，Linux/macOS/WSL 走 Docker 安装脚本，另提供 Colab 推理模式。
+非官方粉丝项目：基于游戏《!Ω Factorial Omega: My Dystopian Robot Girlfriend》中的角色 Jun，构建自托管的 AI 陪伴 Web 应用。通过本地语言模型生成对话，配合 Live2D 动画、语音输入输出、跨会话持久记忆与好感/信任/张力等关系数值系统。全部运行在用户自己的设备上，默认无云端推理、无分析上报；安装器可自动补齐依赖并下载模型。包含成人内容（游戏为 18+），支持与游戏存档/游戏内实时联动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Live2D 动画与逐词同步的表情、动作、口型
-- 语音对话：TTS、麦克风免提输入、多语言声音与声音克隆
-- 持久记忆、笔记与日志，跨会话回忆内容
-- 好感/信任/紧张关系动态，支持游戏存档桥接（JunBridge 模组）
+- 本地 LLM 驱动对话，支持 Ollama、llama.cpp 等提供方，含推理等级开关
+- Live2D 动画与口型同步的语音对话，支持麦克风免提交流
+- 持久记忆、笔记日志整理，以及好感/信任/张力的关系动态系统
+- 安装器读取用户自己的游戏副本重建 Live2D 模型，可与游戏存档桥接
 
 ## 适用场景
 
-- 在自己设备上本地运行一个有记忆和情绪的 AI 伴侣
-- 与游戏角色 Jun 进行语音对话和约会互动
-- 通过 JunBridge 模组让角色进入游戏内实时互动
-- 用 Colab 在无本地算力时云端推理运行
+- 在自己设备上与 Jun 角色进行带语音与动画的陪伴对话
+- 与游戏 MDRG 存档联动，让角色记住游戏内发生的事
+- 多语言环境下用自己的语言与角色对话并获取语音
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`聊天机器人` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: **Jun OS** is an unofficial, self-hosted **MDRG AI companion**: a simple orchestration system that brings **Jun** f
-> L63: - **You can talk back.** Turn on the mic and it's a hands-free conversation. She can hear audio directly (Ollama or
+> L28: Everything runs **entirely on your own device**.
+> L32: Basically, an AI wrapper with 50 other systems working together to make her feel real.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f2a9ec970cc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `0e547f6caf1c` · [字段定义](../../DATASET.md)*

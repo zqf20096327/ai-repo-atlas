@@ -2,9 +2,9 @@
 
 ⭐ 24 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Nicolas99-9/llm-agent-simulation-papers) · 个人维护
 
-**LLM 智能体仿真方向 arXiv 论文每日精选清单**
+**每日更新的 LLM agent 模拟方向 arXiv 论文清单**
 
-自动化维护的 arXiv 论文聚合清单，覆盖 LLM 智能体仿真、多智能体系统、城市/社会仿真、智能体训练与对齐四大主题；每日更新新论文并按主题分组，由 Claude 自动分类标注。截至 README 统计收录 5808 篇（124 天），其中 948 篇标记为 notable；采用三星评级区分论文重要性，完整时间线存于 papers.md。另设编辑精选区，含维护者本人参与的 UI/UX 合成用户、城市行为仿真、推荐系统评估等论文。适合追踪该方向研究进展的科研人员阅读。
+以日更 arXiv 论文清单形式组织的阅读目录，覆盖 LLM agent 模拟、多智能体系统、城市/社会模拟、agent 训练与对齐四个主题，按 Claude 自动分类的主题分节组织，累计收录 7437 篇论文（162 天），其中 1378 篇以星级标记重要性，另有手工挑选的精选条目。按日期按时间顺序记录在 papers.md。维护者在精选区包含自己的部分工作。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5808 篇论文覆盖 124 天，每日自动更新
-- 按 LLM 智能体仿真/多智能体/城市社会仿真/训练对齐四大主题分组
-- 三星分级标记论文重要性（948 篇 notable）
-- 由 Claude 自动分类，附编辑精选与完整时间线 papers.md
+- 每日自动更新的 arXiv 论文 feed，按 Claude 分类分主题组织
+- 累计收录 7437 篇论文、162 天、1378 篇标记为 notable
+- 三级星级标记区分论文重要性（⭐/⭐⭐/⭐⭐⭐）
+- 覆盖 agent 模拟、城市模拟、RLHF/DPO/PPO 对齐、red-teaming 等方向
 
 ## 适用场景
 
-- 每日追踪 LLM 智能体仿真方向的 arXiv 新论文
-- 按主题快速筛选对齐、红队、可解释性相关研究
-- 作为入门该领域的精选阅读起点
+- 跟踪 LLM agent 模拟与多智能体系统方向的最新论文
+- 查找关于城市/社会模拟的 agent 研究文献
+- 了解对齐训练方法（RLHF/DPO/PPO）与安全研究进展
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # 🧠 Awesome LLM Agent Simulation Papers
-> L5: > Here you'll find new arXiv work on generative-agent simulations of humans and societies, agent-based modelling of 
-> L9: **5808 papers** across **124 days** · **948** flagged as notable (⭐) · Chronological log → `papers.md`
+> L7: > Fresh papers land every day, grouped by topic so you can pick what matters to you and skim the rest.
+> L9: **7437 papers** across **162 days** · **1378** flagged as notable (⭐) · Chronological log → `papers.md`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4713e202cb08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `df3a8fa971be` · [字段定义](../../DATASET.md)*

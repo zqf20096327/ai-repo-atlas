@@ -2,9 +2,9 @@
 
 ⭐ 28 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/itsubaki/autograd) · [官网](https://pkg.go.dev/github.com/itsubaki/autograd) · 个人维护 · 中文 README
 
-**Go 语言实现的自动微分库，支持反向传播与梯度下降**
+**Go 语言的自动微分库，支持反向/双重反向传播**
 
-itsubaki/autograd 是用 Go 编写的自动微分库，提供 variable 与函数式 API（F.Pow/F.Sin 等），支持反向传播（Backward）、复合函数求导、梯度下降、双重反向传播（double backpropagation）、NoGrad 与 Test 模式，并附 Deep Learning 示例（DataLoader、批量训练）。另提供 dot graph 命令，配合 graphviz 生成计算图可视化。面向需要在 Go 中构建与训练神经网络或求导的开发者。
+用 Go 实现的自动微分库：通过 Variable 与函数算子（F.MulC/F.Pow/F.Sin 等）构建计算图，调用 Backward 计算梯度，示例覆盖复合函数求导、梯度下降优化、深度学习训练（含 DataLoader/批量训练）、双重反向传播、NoGrad 与 Test 模式，并可将计算图导出为 Graphviz dot 图。README 注明函数实例不可复用，双重反向传播仅支持部分函数。面向需要在 Go 中做微分/训练的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ itsubaki/autograd 是用 Go 编写的自动微分库，提供 variable 与函数
 
 ## 能力要点
 
-- 反向传播、复合函数求导与梯度下降
-- 支持双重反向传播（double backpropagation）
-- NoGrad 与 Test 模式控制计算行为
-- dot graph 命令生成计算图可视化（需 graphviz）
+- 支持反向传播与双重反向传播（后者仅限部分函数）
+- 提供 DataLoader 与深度学习训练示例
+- 计算图可导出为 Graphviz dot 可视化
+- 支持 NoGrad 与 Test 模式
 
 ## 适用场景
 
-- 在 Go 项目中实现神经网络前向/反向计算
-- 对复合函数做高阶求导
-- 以图形方式检查计算图结构
+- 在 Go 项目中计算函数梯度
+- 用梯度下降求解优化问题
+- 在 Go 中搭建小型深度学习训练流程
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `1656fbb70db4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `eb8158b049de` · [字段定义](../../DATASET.md)*

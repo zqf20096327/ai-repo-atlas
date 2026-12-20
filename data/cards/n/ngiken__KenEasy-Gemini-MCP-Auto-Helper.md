@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ngiken/KenEasy-Gemini-MCP-Auto-Helper) · [官网](https://chromewebstore.google.com/detail/keneasy-gemini-mcp-auto-h/dbhnboponfjmdpmkdnbbkdnibghhgmga?hl=zh_CN) · 个人维护 · 中文 README
 
-**Gemini MCP 工作流自动化扩展：自动放行权限并连续对话**
+**Chrome 扩展：自动放行与续跑 Gemini 网页版 MCP 工作流**
 
-一款 Manifest V3 浏览器扩展，运行于 Google Gemini 网页：自动点击 MCP 工具的「始终允许」授权按钮（黑名单排除 Deny/Delete 等破坏性按钮），任务中断时自动点击「继续」并发送续跑消息，锁定 Gemini 4 系列模型与思考等级。内置 WebRTC/Web Worker/SW 心跳等后台保活防止标签页冻结，配超时桌面通知、每日/单任务上限、高风险操作（git push、删除、发布）暂停门等熔断机制。支持 4 语言界面与明暗主题，100% 本地执行、无数据收集。可通过 Chrome 商店一键安装或开发者模式加载解压包。
+一个运行在 Google Gemini 网页页面的浏览器扩展（Manifest V3），自动点击 MCP 工具的「始终允许」授权按钮与任务中的「继续」按钮，并自动重试瞬时错误；提供 Gemini 4 系列模型与思考级别的锁定与自动发现、双模式后台保活防止标签页冻结、悬浮 HUD 与四语言控制面板。安全机制包括熔断器：配额上限、每日任务数、停滞输出检测，以及 git push/删除/发布等高风险操作前的人工确认门。全部逻辑本地执行，不上传数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动点击 MCP 工具「始终允许」，严格排除破坏性按钮
-- 自动「继续」与瞬态错误重试，配合后台标签页保活机制
-- 6 层熔断保护：配额/完成信号/停滞循环/高风险操作暂停门
-- 4 语言（EN/简体/繁體/日本語）与明暗双主题悬浮 HUD
+- 自动点击 Always allow 与 Continue，支持 Allow once 降级
+- 双模式后台保活（WebRTC/Worker/心跳/Web Lock + 可选 CDP）
+- Gemini 4 模型与思考级别锁定，自动发现新模型
+- 6 层熔断：任务/每日上限、停滞检测、高风险操作暂停门
 
 ## 适用场景
 
-- 在 Gemini 里跑多步编码或 MCP 工具链，不想反复手动点允许
-- 长时间后台运行 Gemini 任务，切走其他应用也不中断
-- 在 `git push`、删除、发布等高风险步骤前要求人工确认
+- 在 Gemini 里跑多步编码或 MCP 工作流时免去反复手动点击
+- 长时间任务最小化浏览器后仍持续推进
+- 为 MCP 工具调用设置安全上限与高风险操作确认
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3:  Hands-free automation for Google Gemini + MCP tools.
 > L24: Running multi-step coding or MCP workflows in Google Gemini usually means babysitting the tab and clicking **Always
-> L26: - **Auto-Approve MCP Tools** — Automatically clicks **Always allow** (with optional **Allow once** fallback) for De
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `85672dab63ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0e8855a0de1d` · [字段定义](../../DATASET.md)*

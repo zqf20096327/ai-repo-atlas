@@ -2,9 +2,9 @@
 
 ⭐ 24 · MIT · 推送 2026-11-17 · [GitHub](https://github.com/bartczernicki/ArtificialIntelligence-Presentations) · 个人维护
 
-**AI 与机器智能主题演讲幻灯片公开存档仓库**
+**AI/机器学习主题演讲材料的公开存档仓库**
 
-存放作者历年交付的 AI/ML 主题演示文稿（.pptx）的公开仓库，分“持续维护”与“按交付日期锁定”两部分，内容覆盖生成式 AI 扩展（准确率/延迟/成本）、决策智能与决策理论、ML.NET 与 Blazor 应用、Azure AI/Cognitive Services 路线图、法律与金融行业 AI 简报等，最早条目至 2018 年。用户可直接下载幻灯片查看，仓库不提供软件、代码或安装运行方式。
+作者将历年交付的 AI 与机器学习演示文稿归档于此：涵盖决策智能、生成式 AI 应用扩展、Azure AI 战略、ML.NET 与 Blazor 集成等主题，按「持续维护」与「按交付日期锁定」两类组织，提供 .pptx 文件及部分示例链接。内容面向会议听众与技术决策者，仓库本身仅为静态材料集合，不含可运行代码。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 按“持续维护/静态锁定”两类组织约 20 个演示文稿条目
-- 主题覆盖生成式 AI、决策智能、ML.NET、Azure AI 平台
-- 每条目附会议名称、交付日期与内容简介
+- 收录 2018-2026 年间多场会议的演讲材料
+- 主题覆盖决策智能、GenAI 扩展、Azure AI 与 ML.NET
+- 分为持续维护与按日期锁定两类内容
 
 ## 适用场景
 
-- 查找决策智能与生成式 AI 结合的会议演讲材料
-- 回顾微软 AI 平台与 ML.NET 的历年演进内容
-- 获取面向法律、金融行业高管的 AI 简报素材
+- 查找 AI 决策智能相关的演讲与讲义材料
+- 了解生成式 AI 应用规模化与 Azure AI 战略的讲法
 
 ## 场景标签
 
- · 领域:AI 知识分享/会议资料
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Artificial Intelligence & Machine Learning Presentations
 > L2: Public location of maintained, delivered & archived Artificial Intelligence Presentations
 > L4: ## Actively Maintained Presentations (Periodicially updated, check version history details)
-> L20: ## Static Presentations (Content locked down as of delivery date)
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `5b82d56965af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `075ffbebd054` · [字段定义](../../DATASET.md)*

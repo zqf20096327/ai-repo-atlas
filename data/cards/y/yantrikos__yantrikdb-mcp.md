@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yantrikos/yantrikdb-mcp) · [官网](https://yantrikdb.com) · 个人维护
 
-**为 AI agent 提供跨会话持久认知记忆的 MCP 服务器**
+**给 AI agent 提供跨会话持久认知记忆的 MCP 服务器**
 
-基于 YantrikDB Rust 引擎的 MCP 服务器，为 MCP 兼容客户端提供跨会话的持久结构化记忆，包含语义召回、知识图谱、时间衰减、矛盾检测与自主整理机制，提供 21 个 MCP 工具。支持嵌入式引擎、网络数据库与 MCP 服务器三种形态，默认本地 SQLite 存储，数据不出本机、无遥测。以 PyPI 包分发，提供 pip 快速安装、Claude Code 插件与 Cursor 仓库导入等 stdio 单客户端安装方式，并可向多个客户端注册共享服务器。
+基于 YantrikDB Rust 引擎的 MCP 服务器，为兼容 MCP 的客户端提供持久化、结构化、可查询的记忆：语义召回、知识图谱、矛盾检测与自动整合，提供 21 个工具（remember/recall/think/graph 等）。默认本地 SQLite 存储，全部数据留在本机、无遥测；亦支持 HTTP 集群模式用于团队/多机。提供三种部署形态：登录自启的本地共享服务器、Claude Code 插件/Cursor 导入的 stdio 单客户端、远程 HTTP 服务器，并用 connect 命令自动写入各客户端配置与全局指令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 21 个 MCP 工具：remember/recall/think/graph/conflict 等
-- 矛盾检测与知识图谱：think() 标记冲突并在下次召回时返回 open_conflicts
-- 共享本地服务器模式：多会话/多客户端即时共享记忆
-- 便携 Agent Skills 技能 persistent-memory，附带多语言嵌入模型选项
+- 21 个 MCP 工具：记忆存取、时间衰减、矛盾检测、知识图谱、过程学习
+- connect 命令自动向 Claude/Codex/Cursor 等客户端注册服务器并写入指令块
+- 三种部署形态：本地共享服务器、stdio 单客户端插件、HTTP 集群
+- 本地 SQLite 存储，无遥测、无外部服务
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 跨会话记住项目上下文
-- 检测 agent 存储的记忆之间的矛盾并提示冲突
-- 团队通过 HTTP 集群共享一个记忆数据库
+- 让 Claude Code/Cursor 等 agent 在多个会话间共享并持久保存记忆
+- 团队通过 HTTP 集群集中管理 agent 记忆
+- 检测 agent 存储信念之间的矛盾并标记冲突
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9d96ad02b572` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5379ed7fe10f` · [字段定义](../../DATASET.md)*

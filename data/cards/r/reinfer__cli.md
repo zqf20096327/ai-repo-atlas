@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/reinfer/cli) · [官网](https://reinfer.io) · 组织维护
 
-**UiPath IXP 平台的官方 CLI 与 Rust API 客户端**
+**UiPath IXP 平台的 CLI 与 Rust 客户端库**
 
-`re` 是 UiPath IXP（原 Re:infer，通信挖掘/NLP 平台）的官方命令行工具，用于管理 sources、datasets、comments 等资源的增删改查，上传 verbatims、批量下载数据与人工标注（用于备份、迁移、转换），并支持多 context 切换不同用户令牌与集群端点，令牌以明文存储于本地配置文件。仓库内 api 目录另含可独立使用的 Rust 客户端库。提供 Linux/macOS/Windows 静态链接二进制、.deb 包与 cargo 安装方式。
+UiPath IXP（原 Re:infer，通信挖掘平台）的官方命令行工具，用于管理 sources、datasets 等资源，导入导出通信数据（含人工标注），并通过 context 机制在多用户 token 与多集群端点间切换。另在 api 目录提供可独立使用的 Rust 客户端库。安装途径包括三平台静态链接二进制（官方推荐）、Debian .deb 包，以及需 Rust 工具链的 cargo install / 手动源码构建（README 提示非贡献者不建议从源码构建）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- sources/datasets/comments 等资源的增删改查操作
-- 多 context 管理：切换用户令牌、集群端点与 HTTP 代理
-- 批量下载 verbatims 及人工标注，用于备份与数据迁移
-- 附带可独立使用的 Rust API 客户端库
+- sources、datasets、comments 等资源的增删改查命令
+- 多 context 状态化认证，支持多端点与 HTTP 代理配置
+- 批量下载含人工标注的原始数据（备份/迁移/转换用途）
+- zsh/bash shell 自动补全与着色终端输出
 
 ## 适用场景
 
-- 通过命令行管理 UiPath IXP 的数据集与来源
-- 批量导出通信数据及标注用于备份或迁移
-- 在同一工具中切换多个租户/用户的认证凭据
+- 从命令行管理 IXP 平台的数据集与数据源
+- 备份或迁移通信数据及其人工标注
+- 在多个账户/集群之间切换认证上下文
 
 ## 场景标签
 
- · 领域:NLP/通信挖掘平台工具
+ · 领域:开发者工具/API 客户端
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `5ae81593aa2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `37539cbcb310` · [字段定义](../../DATASET.md)*

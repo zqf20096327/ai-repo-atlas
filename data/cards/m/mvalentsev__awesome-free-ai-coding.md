@@ -2,9 +2,9 @@
 
 ⭐ 347 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护
 
-**给开发者找免费 LLM API 与编码 Agent 优惠的自动核验清单**
+**为开发者整理免费 LLM API 与编码代理优惠的自动验证清单**
 
-以 awesome 清单形式收录 126 个仍有效的免费 LLM 优惠（其中 121 个无需信用卡）与 143 个免费模型，覆盖编码 Agent/CLI、API 供应商、试用与聚合器等类别。清单由自动流水线每周两次探测供应商 API 或定价页核验每行有效性，失效优惠移入 Archive 并附核验日期与证据链接；提供按模型、按需求（如免账号、单键多模型、Claude Code 免费通道）的索引，并附连接编码 Agent 所需的 base URL 与客户端配置。
+该仓库维护一张免费 LLM 接入清单：128 条实时优惠（123 条无需信用卡）、147 个免费模型、85 条 OpenAI 兼容端点，覆盖编码代理/CLI、带免费层的 LLM API、无卡试用与聚合网关。机制上，流水线每周两次对每条记录向厂商 API 或定价页发起探测验证，失效优惠移入 Archive 并附验证日期与证据链接；模型页按 Artificial Analysis 指数分数对比，并为 Claude Code/Codex CLI 提供 shell 函数与 profile 配置片段。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 126 个 live 优惠、143 个免费模型，84 个 OpenAI 兼容
-- 每周两次自动探测核验，失效优惠移入 Archive
-- 按模型聚合免费供应点并附能力指数对比图表
-- 提供 Codex CLI profile 与 shell function 形式的接入配置
+- 每条优惠每周两次自动探测验证，附验证日期与证据链接
+- 147 个免费模型家族索引与指数分数对比图表
+- 为 Claude Code 与 Codex CLI 提供 shell functions/profile 的免费通道配置
+- 按需求分组：免费 API、一键多模型、免账户、无卡试用
 
 ## 适用场景
 
-- 找无需信用卡的免费编码 Agent 计划
-- 为 Claude Code 或 Codex CLI 找免费模型通道
-- 对比各供应商当前提供的免费模型
+- 寻找无需信用卡的免费 LLM API 层级
+- 给编码代理（Cline/opencode/Kilo Code 等）接入免费模型
+- 为 Claude Code 或 Codex CLI 配置免费路由
+- 查证某免费优惠是否仍然有效及其限制条件
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: awesome-free-ai-coding — 126 live offers, 121 need no card, 143 free models, 84 OpenAI-compatible; every offer probe
+> L1: awesome-free-ai-coding — 128 live offers, 123 need no card, 147 free models, 85 OpenAI-compatible; every offer probe
 > L9: > Live probes check every row against the vendor's API or pricing page twice a week. Ended offers move to the Archiv
+> L65: ## 📋 The list
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f058737d4d54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `aa95311086b6` · [字段定义](../../DATASET.md)*

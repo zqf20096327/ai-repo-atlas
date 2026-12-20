@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/andreibesleaga/GABBE) · [官网](https://andreibesleaga.github.io/GABBE/) · 个人维护
 
-**面向 AI 编码 agent 的软件工程治理套件（技能/模板/多代理团队）**
+**把 AI 编码 agent 组装成有治理的软件工程团队的技能套件**
 
-为各类 AI 编码代理（Claude Code、Cursor、Copilot 等）提供 drop-in 上下文套件：214 个技能、100 个模板、86 个指南、36 个角色与 50+ MCP 服务器配置，将代理组织为受治理的工程团队。含实验性元认知编排 Brain 模式与 30+ 角色的 Loki 多代理蜂群，覆盖 S00–S13 全生命周期门控、预算执行与审计跟踪。通过 npx/pipx/curl/git 一条命令安装，跨平台支持 Linux/macOS/WSL/Windows。
+GABBE 是一套面向软件研发流程的 agentic 工程套件：包含 231 个技能、107 个模板、95 个指南、37 个角色与 66 个 MCP 服务器配置，提供从策略到退役的 S00–S13 生命周期阶段门（其中六个人工审批），工作流为 spec→evals→tests→code。安装器按各工具格式（Cursor .mdc、SKILL.md、AGENTS.md）生成技能文件，可中途切换 agent 并导出/导入项目状态。带 Brain Mode（实验性，本地/远程模型路由）与 Loki Mode（37 角色多 agent 协作）。维护声明为仅安全更新，无新功能计划。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 214 技能 + 100 模板 + 86 指南 + 36 角色 + 50+ MCP 服务器配置
-- 通用技能编译器：一次编写，为各 AI 工具生成对应格式（.mdc/.SKILL.md/.agents 等）
-- Brain 元认知编排与 Loki 多代理蜂群（30+ 角色）
-- 可作为 Claude Code 插件市场条目安装
+- 一次编写的技能安装为多种 AI 工具的原生格式（Cursor/Copilot/Claude Code 等）
+- S00–S13 生命周期阶段门，其中六个人工审批节点
+- Loki Mode：37 个专家角色的多 agent 协作；Brain Mode：实验性元认知编排
+- OpenTelemetry GenAI 规范的决策与成本追踪，及审计回放
 
 ## 适用场景
 
-- 把我的 AI 编码代理纳入有治理门控的软件开发生命周期
-- 在多个编码代理工具间共享同一套工程技能与规范
-- 大型项目中以多代理角色分工执行开发任务
+- 在现有代码库上让 agent 按规范驱动的流程完成功能开发与 bug 修复
+- 团队需要人工审批门与预算/令牌限制来管控 agent 自主操作
+- 在多个 AI 编码工具之间切换而保留项目状态
+- 按 OWASP LLM Top 10、NIST AI RMF 等框架为 AI 输出配置评估与防护栏
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `工作流自动化` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: - Drop-in context kit that turns any AI coding agent into a governed engineering team for developing software.
-> L16: - **Write Once, Run Everywhere**: SKILLS for Cursor (`.mdc`), VS Code / Copilot (`folder/SKILL.md`), Claude (`.clau
-> L80: The installer is a **Universal Skill Compiler** — it generates the correct format for each AI tool:
+> L12: **GABBE turns the AI coding agent you already use into a governed software engineering team.**
+> L21:  Skills are written once and installed in each tool's own format (Cursor `.mdc`, Copilot
+> L22:  `SKILL.md`, `.claude/skills`, and `.agents/skills/` for agentskills.io tools). Switch agents
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `db35aeb60bf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ae79608f64bf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
 
-**自托管模型注册表：镜像一次，从自有基础设施向 HF 客户端提供下载**
+**自托管 AI 模型注册表，Hugging Face 客户端可直接下载上传**
 
-面向 AI 模型与数据集的自托管注册表，角色类似面向模型文件的 Docker registry/Artifactory：可从 Hugging Face 镜像仓库或推送自有模型，经 HF 兼容 API 提供下载与上传。基于 huggingface_hub 的工具（transformers、diffusers、hf CLI）改一个环境变量 HF_ENDPOINT 即可使用。单二进制交付，元数据存 SQLite，模型文件存本地磁盘或 S3 兼容对象存储；提供镜像、按需拉取缓存、版本管理、SHA-256 校验、访问令牌、备份、Prometheus 指标与 Web UI。
+一个单二进制文件的自托管模型与数据集注册表，定位类似面向模型文件的 Docker registry/Artifactory。用户可从 Hugging Face 镜像仓库或推送自有仓库，从自己控制的机器上对外提供服务；基于 huggingface_hub 的工具（transformers、diffusers、hf CLI）只需改一个环境变量即可对接。开箱即用无需其他依赖：元数据存 SQLite，模型文件存本地磁盘，大部署可改用 S3 兼容存储。提供镜像、按需缓存、定时同步、令牌访问控制、备份、Prometheus 监控与 Web UI。当前为早期版本，部分功能尚未支持。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- HF 兼容 API：现有 huggingface_hub 客户端改一个环境变量即可接入
-- 定时同步跟进上游仓库、按需 pull-through 缓存、版本不可变
-- SHA-256 内容寻址存储与校验，文件跨仓库去重
-- 单二进制+SQLite 开箱即用，可选 S3 兼容存储与签名 URL 重定向
+- 单二进制部署，默认 SQLite + 本地磁盘，无外部依赖
+- 兼容 Hugging Face API，客户端改 HF_ENDPOINT 环境变量即可接入
+- 支持镜像、pull-through 缓存、多上游回退与定时同步
+- SHA-256 内容校验、不可变 revision、S3 兼容存储与令牌访问控制
 
 ## 适用场景
 
-- 在企业内网搭建模型仓库，断网后分发已镜像的模型
--  gated/私有仓库用自有 token 镜像到自有基础设施
-- 为 CI 流水线提供模型下载与上传的自托管端点
-- 用 Prometheus 监控模型仓库的缓存命中率与备份状态
+- 内网/离线环境下让团队通过自有基础设施下载模型
+- 镜像 Hugging Face 仓库以应对上游不可用
+- 托管私有模型仓库并配合 HF 工具链上传下载
+- 在家庭服务器或树莓派上搭建个人模型仓库
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L3: **A self-hosted registry for AI models and datasets that existing Hugging Face tools can download from and upload to
 > L7: Think of a Docker registry or Artifactory, built for model files. Mirror
 > L17: It is one binary. Out of the box it needs nothing else: metadata in SQLite,
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `53e900826f06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3b6605219020` · [字段定义](../../DATASET.md)*

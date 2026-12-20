@@ -1,10 +1,10 @@
 # cyeinfpro/codepier
 
-⭐ 24 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cyeinfpro/codepier) · 组织维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cyeinfpro/codepier) · 个人维护 · 中文 README
 
-**自托管 MCP 服务与开发面板：让 ChatGPT 安全操作本地项目**
+**自托管工作台：让 MCP 客户端与编程 CLI 安全操作本地开发环境**
 
-自托管的 MCP 服务与开发面板，由 Hub（接入与管理）和 Agent（在 macOS/Windows/Linux 运行本机工具）组成。通过 MCP 连接 ChatGPT，按授权目录搜索、读取、SHA 校验修改文件，运行命令与测试；支持在网页继续 Pi、Codex、Claude Code 会话，管理多台电脑与 VPS，可接入浏览器与桌面操作（桌面仅验证 macOS）。不提供模型服务，需自带模型客户端；Shell 以 Agent 账号权限执行，非操作系统沙箱。
+CodePier 是自托管的 AI 开发与远程运维工作台，由 Hub（连接、权限、任务与审计）和 Agent（macOS/Windows/Linux 上执行）两部分组成。它把 ChatGPT 等 MCP 客户端、Pi/Codex/Claude Code 原生会话、开发电脑、VPS 和团队协作接入同一面板，在授权范围内读取项目、修改代码、运行测试。自身不提供模型服务，模型与费用沿用客户端原有配置；提供 Web SSH、tmux 持久会话、协作房间、微信接入与细粒度权限。Hub 通过 git clone 安装脚本部署，公网使用需自行配置 HTTPS。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Hub+Agent 架构，项目留在本机、开发电脑无需公网入站端口
-- 按 Space/项目/工具划分 OAuth/PAT 权限，保留操作编号与审计记录
-- 清洁模式使用独立 HOME 与非登录 Shell，可复用已有 GitHub/SSH 登录
-- 通过 MCP 端点将本地项目接入 ChatGPT，支持文件读写与命令执行的分级授权
+- Hub/Agent 架构：源码留在原电脑，开发电脑无需开放公网入站端口
+- MCP 接入与 Pi/Codex/Claude Code 原生 CLI 会话工作台，支持会话恢复
+- Web SSH、tmux 持久会话、VPS 管理与 SFTP 发布包 SHA-256 校验
+- 细粒度授权：Space/项目/工具/执行位置及 OAuth/PAT 范围
 
 ## 适用场景
 
-- 让 ChatGPT 在授权范围内读取和修改本地项目代码、运行测试
-- 在网页中继续管理 Pi、Codex、Claude Code 编程会话
-- 一台 Hub 管理多台开发电脑与已分配的 SSH 服务器
+- 让 ChatGPT 等 MCP 客户端安全读写本地项目并运行测试
+- 通过网页统一管理多台开发电脑与 VPS 终端
+- 团队通过协作房间和微信/dot 渠道分派开发任务
+- 远程交办长任务并按操作编号核对执行结果
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L8: CodePier 是自托管的 MCP 服务和开发面板。**Hub** 负责接入与管理，**Agent** 在 macOS、Windows 或 Linux 上运行本机工具。你也可以在网页里继续 Pi、Codex、Claude Code
-> L72: CodePier **不提供模型服务**。只使用 MCP 文件与命令工具，不需要安装模型 CLI；使用原生会话时，需在 Agent 电脑上自行安装、登录相应 CLI，模型费用沿用其配置。
+> L8: CodePier 是一个自托管的 AI 开发与远程运维工作台。将 ChatGPT 等 MCP 客户端、Pi / Codex / Claude Code 原生会话、开发电脑、VPS 和团队协作接入同一个面板，在明确授权的范围内读取项目
+> L29: CodePier **不提供模型服务，也不是远程沙箱**。MCP 文件与命令工具不依赖模型 CLI；原生编程会话需要在 Agent 所在电脑安装并登录相应 CLI，模型与费用沿用原有配置。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c8562363f592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `198c664de6e8` · [字段定义](../../DATASET.md)*

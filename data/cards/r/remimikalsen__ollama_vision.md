@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/remimikalsen/ollama_vision) · 个人维护
 
-**Home Assistant 集成：用本地 Ollama 视觉模型分析图片**
+**Home Assistant 集成：用本地 Ollama 视觉模型分析图像**
 
-面向 Home Assistant 用户的自定义集成：调用本地 Ollama 服务器上的视觉模型分析图片（HTTP/HTTPS、config 目录本地文件、Frigate、Google Nest 门铃等来源），生成或更新描述传感器，并触发事件供下游自动化使用；可选接入第二个文本模型对视觉描述做润色。通过 HACS 安装，支持多服务器、自定义 prompt 与 keep-alive 配置。注意：动态传感器在 Home Assistant 重启后会显示 unavailable。
+一个 Home Assistant（HACS）集成，通过本地 Ollama 服务器调用视觉模型分析图像，可从 HTTP/HTTPS 外部图片、Frigate、Google Nest 门铃或本地文件读取图像源；可选地调用第二个文本模型润色描述（如生成调侃式开场白）。分析结果写入动态创建的传感器并触发事件，供自动化使用。安装需通过 HACS 添加自定义仓库，要求已运行可访问的 Ollama 服务器与视觉模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 用本地 Ollama 视觉模型分析图片并生成动态描述传感器
-- 可选第二个文本模型增强描述
-- 分析完成时触发 ollama_vision_image_analyzed 事件供下游自动化
-- 支持多 Ollama 服务器与多配置实例
+- 支持连接一个或多个 Ollama 服务器及多个可配置实例
+- 可自定义提示词分析图像，动态创建/更新传感器并触发事件
+- 可选第二文本模型增强描述，支持 Qwen3 等推理模型的 think 开关
+- 提供 Frigate 与 Google Nest 门铃的自动化示例
 
 ## 适用场景
 
-- 门铃或监控检测到人时，让本地视觉模型生成描述并推送到手机
-- 在自动化中对 Frigate 等来源的图片做 AI 分析
-- 用自定义 prompt 让模型读取车牌等特定目标
+- 让本地 LLM 描述安防摄像头画面并推送到手机
+- 在 Home Assistant 自动化中用图像描述做下游触发
+- 为门铃抓拍的人物生成个性化介绍文本
+- 自定义提示词让视觉模型执行车牌识别等特定任务
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L9: This integration enables you to analyze images using a local Ollama server running a vision-enabled LLM. Optionally,
 > L22:  - You must have access to a vision-enabled model running on an Ollama server.
-> L80: You can queue images for analysis via the `ollama_vision.analyze_image` service. When called, it generates or updat
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `04955bb5832f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e368b11d379b` · [字段定义](../../DATASET.md)*

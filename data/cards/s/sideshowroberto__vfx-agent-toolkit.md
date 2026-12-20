@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sideshowroberto/vfx-agent-toolkit) · 个人维护
 
-**面向 Claude Code 的 VFX 制作技能与 MCP 连接器工具集**
+**给 VFX 制作人员的 Claude Code 插件与 MCP 连接器合集**
 
-为 Claude Code 提供的插件市场与 MCP 连接器集合，覆盖 Nuke、Houdini、Unreal Engine、Blender、ComfyUI、Maya、Magnific、Seedance 等 VFX 应用。插件部分是按需加载的技能与专用 agent（70+ 技能），连接器部分通过 MCP 协议将 Claude Code 接入正在运行的制作软件，使其能建节点、驱动程序化生成、控制渲染等。安装以 PowerShell 脚本为主（Windows 优先），技能本身为纯 markdown 可跨平台。需 Claude Code、Node.js 18+、Python 3.12+、uv。
+面向 VFX 制作流程的开源工具包：plugins 目录以 Claude Code 插件形式提供 70+ 个技能与专用 agent，覆盖 Nuke 合成、Houdini 程序化、Unreal、Blender、ComfyUI、Maya 等制作知识；connectors 目录通过 MCP 将 Claude Code 接入正在运行的应用，使 agent 可创建 Nuke 节点、驱动 Houdini、控制 Unreal、调用 Magnific/Seedance 生成。安装走 Claude Code 的 marketplace 命令与 PowerShell 脚本，安装器为 Windows 优先；技能/agent 为纯 markdown，可在任意支持 Claude Code 的平台使用。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 70+ 技能的 Claude Code 插件体系，覆盖 8 个 VFX 应用的制作流程
-- MCP 连接器将 Claude Code 接入运行中的 Nuke/Houdini/Unreal/Blender/Maya/ComfyUI 等应用
-- vfx-core 基础插件注册 brave-search/context7/desktop-commander 三个共享 MCP 服务
-- 连接器注册的 MCP 服务均为第三方独立项目，工具箱本体 MIT 许可
+- 70+ 技能插件覆盖 Nuke/Houdini/Unreal/Blender/ComfyUI/Maya 等制作环节
+- MCP 连接器把 Claude Code 接入运行中的应用，跨多应用协同执行单条指令
+- 声明 VFX 制作经验的技能集合（每个技能有实际项目产出）
+- MIT 许可，README 附第三方 MCP 服务器的归属与许可说明
 
 ## 适用场景
 
-- 让 Claude Code 在 Nuke 中按 CSV 批量搭建镜头合成工程
-- 通过对话驱动 Houdini 程序化生成、UE PCG 图与 Blender 渲染
-- 为 ComfyUI 搭建工作流分析与无头生成指导
-- 开发 ComfyUI 自定义节点时获取 V3 API 结构与发布指引
+- 在 Claude Code 中让 agent 跨 Blender/Houdini 与 Nuke 完成 3D 制作与合成
+- 通过 ComfyUI/Magnific/Seedance 连接器做图像与视频生成批次
+- 为 Nuke/Houdini/Unreal 等配置 MCP 连接，用自然语言驱动制作软件
 
 ## 场景标签
 
-`图像生成` `Agent 框架` · 领域:Agent 开发
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L18: - **Plugins** (`plugins\`) teach Claude Code how to do VFX work. Each plugin is
 > L21: - **Connectors** (`connectors\`) wire Claude Code to your running applications
-> L105: Connectors register MCP servers that bridge Claude Code to your applications.
+> L119: Connectors register MCP servers that bridge Claude Code to your applications.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `3674cb5ee7d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e5c4d7a88f5f` · [字段定义](../../DATASET.md)*

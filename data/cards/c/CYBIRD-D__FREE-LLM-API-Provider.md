@@ -2,9 +2,9 @@
 
 ⭐ 135 · 推送 2026-12-19 · [GitHub](https://github.com/CYBIRD-D/FREE-LLM-API-Provider) · 个人维护 · 中文 README
 
-**免费 LLM API 平台资源清单（含中国平台）**
+**可 API 调用的免费 LLM 平台汇总清单（含中国平台）**
 
-以目录形式汇总可通过 API 免费访问的 LLM 推理平台，覆盖 Google、NVIDIA、Groq、OpenRouter、AMD、ModelScope、Volcengine 等全球与中国大陆平台。每个条目记录 API base URL、免费额度规则、速率限制（RPM/TPM/RPD）与可用模型目录，并区分免费调用、一次性试用额度与按量付费三种形态；标注最近核查日期，提示额度与模型目录可能变动。附部署在线 LLM API 的入门步骤说明。
+以目录形式维护的免费 LLM 推理 API 清单：逐平台记录官方链接、API base URL、免费额度规则、速率限制与模型目录，并区分免费调用、一次性试用额度与 $0/月按量付费三种形态。覆盖 Google、NVIDIA、AMD、Groq、OpenRouter 等国际平台及 ModelScope、火山引擎、Index-Translate 等中国平台，条目标注核查日期并提示额度可能变动。无安装步骤，属文档型资源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 汇总免费 LLM API 平台及其账户要求与速率限制
-- 区分免费调用、一次性试用额度与 $0/月订阅三种模式
-- 覆盖中国大陆平台（AMD 中国站、Index-Translate 等）
-- 条目标注核查日期与 OpenAI 兼容 endpoint
+- 逐平台记录 API endpoint、免费额度与 RPM/TPM/RPD 速率限制
+- 区分免费调用、一次性试用额度与免月费按量付费三类形态
+- 条目带核查日期，标注额度与模型目录可能变化
+- 含中国大陆平台（ModelScope、火山引擎、Index-Translate 等）
 
 ## 适用场景
 
-- 寻找可免费调用的 LLM API 用于个人项目
-- 对比各平台的免费额度与速率限制
-- 查找支持中国大陆访问的免费推理平台
+- 为项目寻找可免费调用的 LLM API 平台
+- 比较各平台免费额度和速率限制
+- 查找中国大陆可直连的模型 API 入口
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L6: This directory tracks **free LLM inference APIs**, their account requirements and rate limits (including CN provider
-> L41:  - ★AI Studio to API Adapter
-> L44: ## Global Platform
+> L11: 免费 LLM API 平台汇总（包括中国大陆平台）。**免费调用、一次性试用额度和按量付费（免月费）应分别判断**。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `eab5e3abdf61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `78eba1f3983e` · [字段定义](../../DATASET.md)*

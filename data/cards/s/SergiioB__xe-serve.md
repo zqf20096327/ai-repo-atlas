@@ -2,9 +2,9 @@
 
 ⭐ 134 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
 
-**面向 Intel Arc Battlemage GPU 的 C++ LLM 推理引擎**
+**面向 Intel Arc Battlemage GPU 的 C++20 LLM 推理引擎**
 
-直接构建在 Intel Level-Zero 上的独立 C++20 LLM 推理引擎，预编译 Xe2 0-spill 内核包，无需 oneAPI/SYCL/Python/PyTorch。直接读取 Hugging Face 公开 EXL3 检查点与 XeBit 量化权重，支持 9 个模型家族、多模态、LoRA、MTP 投机解码与多卡并行；通过 VRAM→RAM→NVMe 三级 MoE 流式加载覆盖 10–16 GB 显存显卡。对外提供 OpenAI Chat、Anthropic Messages 与 OpenAI Responses 三种 API，仅支持 Linux 与独立 Arc Battlemage 显卡。
+基于 Intel Level-Zero 构建的独立 C++20 LLM 推理引擎，面向 Linux 上的 Intel Arc Battlemage 独立显卡（B570/B580/Pro B50/B60/B65/B65 Super/B70）。直接读取 Hugging Face 公开 EXL3 权重并支持 XeBit 量化档位，覆盖 10 个模型架构与多模态；提供 OpenAI Chat、Anthropic Messages、OpenAI Responses 三种兼容 API 供编码 agent 接入。以预编译二进制、安装脚本或 Docker 镜像分发，无需 oneAPI/SYCL/Python/PyTorch；不支持 Windows、iGPU 与非 Battlemage GPU，需另用其关联运行时。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 直接运行 Hugging Face 公开 EXL3 权重，无需离线转换步骤
-- 三级 VRAM→RAM→O_DIRECT NVMe MoE 流式与 NVMe 前缀缓存溢出
-- 同时提供 OpenAI Chat、Anthropic Messages、OpenAI Responses API 及 agent 直连命令
-- 纯 C++20 二进制 + SHA-256 校验的 AOT 内核包，apt 装依赖即可运行
+- C++20 二进制 + AOT kernel 包，无需 oneAPI/SYCL/Python/PyTorch
+- 原生 EXL3 与 XeBit 量化，直接读取 Hugging Face 公开权重
+- 三级 VRAM→RAM→NVMe MoE 流式加载，支持 16 GB 内存 PC 与异构多卡
+- 提供 OpenAI/Anthropic/Responses 三种兼容 API 与 agent 一键接入命令
 
 ## 适用场景
 
-- 在 B570/B580/Pro B50/B60/B65/B70 等 Arc 显卡上本地部署 LLM 服务
-- 16 GB 内存的家用 PC 上运行 MoE 大模型推理
-- 为编码 agent 提供本地 OpenAI/Anthropic 兼容 API 后端
+- 在 Intel Arc B580/B65 等卡上本地跑大模型推理服务
+- 为 Claude Code/Codex 等编码 agent 提供本地模型 API 后端
+- 在 16 GB 内存 PC 上通过 NVMe 卸载运行 MoE 大模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: **`xe-serve`** is a standalone C++20 LLM inference engine built directly on Intel **Level-Zero** with prebuilt, har
-> L19: - **9 architectures + multimodal + agentic APIs:** Qwen4 (text + native vision + `--loop` + `--lora` + **Glimpse v1
+> L17: - **Zero Intel oneAPI, SYCL, Python, or PyTorch:** Ships as a small C++20 binary (`g++` + `libze1`) + SHA-256-verif
+> L19: - **10 architectures + multimodal + agentic APIs:** **Meta Muse Glimmer 1.5 (`30B` dense hybrid SWA/Global-NoPE + 5
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `fffd446dd711` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b66b1a3b9689` · [字段定义](../../DATASET.md)*

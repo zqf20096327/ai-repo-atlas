@@ -2,9 +2,9 @@
 
 ⭐ 174 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hthoene/plainboard) · 个人维护
 
-**自托管多智能体团队：经理 Agent 规划、专职 Agent 构建软件**
+**自托管多智能体看板：代理团队构建并落地你的软件**
 
-自托管的多 Agent 软件开发平台：用户在聊天或看板中提出需求，manager agent 拆解工单并分配给专职 agent，agent 在独立容器中构建与测试，完成的分支合并为一次检查（train），通过后落入 main 分支。支持多人协作（角色权限、@提及）、订阅共享、Ideas 看板、MCP 服务器接入外部 AI 客户端。运行于 Docker 三容器（应用、runner、PostgreSQL+pgvector），面向想用自然语言驱动软件开发的个人与小团队。
+PlainBoard 是一个自托管的多智能体软件开发平台：用户在聊天或看板上提出需求，manager agent 拆解工单并分派给多个专用 agent，agent 在带 shell、sudo 与网络的容器中构建，完成的分支合并为一次检查运行（train），通过检查后自动合入 main。支持多人协作（角色/提及/共享订阅）、Ideas 便签、按语义搜索、MCP server 接入、远程 runner、以及用量与成本统计。部署依赖 Docker，数据库为 PostgreSQL（pgvector）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- manager agent 拆解工单并分配给专职 agent，完成的分支合并检查后自动落入 main
-- agent 运行在独立容器中，PlainBoard 数据库与密钥在容器外且静态加密
-- 多人协作：角色权限（Viewer/Member/Owner）、@提及、订阅共享
-- agent 可运行于 Claude、Codex 订阅、API key 或自托管模型服务器（Ollama、LM Studio、llama.cpp、vLLM）
+- manager 规划工单、专用 agent 构建并通过一次检查运行自动合入 main
+- 多人在同一项目协作：角色权限、@提及、共享 Claude/Codex 订阅
+- agent 运行在独立容器中，PlainBoard 本体与密钥隔离在外且静态加密
+- 本身是 MCP server，可从 Claude Desktop/Claude Code/Cursor 等客户端操作项目
 
 ## 适用场景
 
-- 用自然语言提出需求，让 agent 团队直接产出并合并代码
-- 小团队多人共享同一个经理 agent 协作开发项目
-- 把看板进度通过公开 API 展示到自己的网站
+- 小团队通过对话与看板让 AI 代理团队完成软件需求
+- 多人共享一个项目代理，按角色分工提交工单与决策
+- 在自有服务器上用 API key 或订阅运行代理并统计成本与进度
 
 ## 场景标签
 
@@ -37,10 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: **A team of AI agents that builds your software. You only talk to its manager. Your friends do too.**
 > L5: You say what you want. A manager agent plans the work, specialised agents build it,
-> L6: and PlainBoard checks and lands what they finish. Self-hosted, started with one command.
-> L19: 2. **The manager plans it.** It writes the tickets, builds the team and gives each piece of work to
-> L21: 3. **The agents build it, PlainBoard lands it.** Finished branches are merged together, checked once,
+> L146:  and Codex work side by side, on API keys or on your subscriptions. Agents can also run on a model
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `abeab1472b5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `24d0ce5ec604` · [字段定义](../../DATASET.md)*

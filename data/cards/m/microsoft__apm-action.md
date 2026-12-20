@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/apm-action) · 组织维护
 
-**GitHub Action：安装 APM 并把 agent 资产部署进 CI 流程**
+**为 CI 工作流安装 APM 并部署 agent 原语的 GitHub Action**
 
-微软维护的 GitHub Action，安装 APM（Agent Package Manager）CLI，读取 apm.yml 并执行 apm install，将 instructions/prompts/skills/agents 等 agent 原语部署到 CI 工作区。支持隔离模式、锁定文件驱动的可复现安装与 update 刷新、打包（apm/plugin 两种布局，含 Claude Code 市场格式）、带完整性校验的恢复与多包合并、一键 tag 发布流水线，以及隐藏 Unicode 字符安全扫描（SARIF 报告）。同组织私有仓库认证零配置。面向在 CI 中管理 AI agent 资产的开发者。
+一行引用即可在 GitHub Actions 中安装 APM（Agent Package Manager）CLI 并执行 `apm install`，将 instructions、prompts、skills、agents 等 agent 原语部署到 CI 环境。提供多种模式：按 apm-version 固定 CLI 版本保证可复现、隔离模式内联依赖、setup-only 仅装 CLI、update 刷新分支/标签引用、pack 打包 bundle、release 一键发布（含 sha256 sidecar 与 marketplace.json 漂移检测）、restore 经 lockfile 校验的解包，并自动拦截含隐藏 Unicode 威胁的包。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 读取 apm.yml 运行 apm install，按 apm.lock.yaml 锁定 commit 保证可复现
-- pack 模式产出 .tar.gz 包，支持 Claude Code plugin 市场格式（claude/codex 多格式）
-- 恢复模式经 apm unpack 校验完整性，支持多包按序合并覆盖
-- 安装时自动阻断含严重隐藏字符风险的包，可输出 SARIF 报告
+- 一行 `uses: microsoft/apm-action@v1` 安装 APM 并执行 apm install，零配置
+- 经 apm.lock.yaml 固定依赖 commit，按 action ref 固定 CLI 版本保证可复现
+- 安装时自动阻断含关键隐藏字符发现的包，可生成 SARIF 审计报告
+- 支持 pack/restore/multi-bundle restore 与跨 CI（GitLab/Jenkins/ADO 等价文档）
 
 ## 适用场景
 
-- 在 CI 中一行接入 APM 安装与 agent 资产部署
-- 定时刷新分支/标签引用的 agent 依赖并开 PR
-- 打包并发布 agent 资产包到市场（如 Claude Code 插件市场）
+- 在 CI 中为项目部署和管理 AI agent 配置资产
+- 打包并发布 agent 原语 bundle 到 Claude Code marketplace
+- 定时工作流刷新依赖引用并通过 PR 合入更新
 
 ## 场景标签
 
- · 领域:AI agent 工具链/CI-CD
+ · 领域:开发工具/CI-CD
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ee60c6b5567b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d2fafd30c0b2` · [字段定义](../../DATASET.md)*

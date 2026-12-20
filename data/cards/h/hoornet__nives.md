@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/hoornet/nives) · [官网](https://hoornet.github.io) · 个人维护
 
-**带持久记忆的 Home Assistant AI 语音/文字助手插件**
+**Home Assistant 的持久记忆 AI 助手插件：语音/文本控制家居**
 
-以 Home Assistant 插件形式安装的 AI 助手：通过 HA Assist 以语音或文字对话，跨会话记住用户偏好、例程、设备昵称与传感器基线（记忆库存储在本机，基于 Shodh Memory 语义检索）。支持自然语言创建/修改自动化并在执行前强制确认与风险提示，可读取摄像头快照、跨多个传感器历史做归因分析。模型接入两途：托管的 Nives Cloud（当前新注册暂停）或自带 key（Anthropic/OpenAI/OpenRouter/Mistral/本地 Ollama），要求模型支持 function calling，本地运行建议 8k 以上上下文与约 14B 规模模型。
+以 Home Assistant add-on 形式安装的 AI 助手，通过 HA Assist 支持语音与文本对话，持久保存用户偏好、习惯、设备昵称与传感器基线于本地 SQLite 数据库。可跨多个传感器历史做归因推理、以自然语言创建和编辑自动化（服务端强制确认后生效）、作为 AI Task 提供方被自动化调用。需用户自备模型密钥（Anthropic/OpenAI/OpenRouter/Mistral 或本地 Ollama），模型须支持 function/tool calling；仅支持 HA OS/Supervised 的 amd64/aarch64，需 8k 以上上下文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨会话持久记忆，存储在本机 Home Assistant 机器上，无遥测
-- 自然语言创建/编辑自动化，服务器端强制确认并提示条件缺失等风险
-- 支持语音与文字，可处理名字误听、多语言回复与麦克风重开
-- BYOK 支持 Anthropic/OpenAI/OpenRouter/Mistral/本地 Ollama，亦可作为 HA AI Task 提供方
+- 跨对话持久记忆存储于本地 SQLite，重启保留，可按确认删除
+- 自然语言创建/编辑 HA 自动化，服务端强制确认并预先警示风险
+- 兼容任意 Assist 管线，可自动重开麦克风实现追问
+- 支持本地 Ollama 模型实现数据不出户
 
 ## 适用场景
 
-- 用一句话让助手建立或修改家庭自动化并在确认后执行
-- 询问空气质量等传感器异常原因并获得多传感器归因分析
-- 让助手记住家庭偏好与设备昵称，无需重复说明
+- 用一句话让助手创建或调整家居自动化
+- 跨传感器追问空气异常等问题的原因
+- 让助手记住设备昵称与偏好，免去重复说明
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  Nives (pronounced Nee-wes - traditional Slovenian female name) is an AI assistant for Home Assistant that remembers
-> L12: Talk to your home in plain language, by voice or text through HA Assist, and Nives recalls your preferences, routin
-> L83: Nives needs a language model to do the thinking. You have two options, picked in the add-on's **Configuration** tab
+> L40: - **Runs on your own key.** Anthropic, OpenAI, OpenRouter, Mistral, or a local Ollama model. Whichever you pick, th
+> L96: You need Home Assistant OS or Supervised (the add-on store), on amd64 or aarch64. A Raspberry Pi 4/5 is fine. Runni
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d2fa83852b58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2be9f9d4eb52` · [字段定义](../../DATASET.md)*

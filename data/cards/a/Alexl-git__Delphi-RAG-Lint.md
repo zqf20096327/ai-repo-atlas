@@ -2,15 +2,15 @@
 
 ⭐ 24 · Pascal · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Alexl-git/Delphi-RAG-Lint) · [官网](https://www.delphi-rag-lint.com) · 个人维护
 
-**Delphi/Pascal 源码的符号索引、检索、lint 与重构工具**
+**给 Delphi 开发者与 AI 助手提供代码索引、lint 与重构查询**
 
-纯 Object Pascal 运行时的 Delphi 代码智能工具：基于 tree-sitter-delphi13 建立符号级索引，提供 AST 精确与模糊查询、调用者查找、lint 与自动修复、语义编译检查（独立进程执行避免 IDE 卡顿）。可作为 CLI、LSP 服务器（Zed/VS Code）、MCP 服务器（Claude/Cursor）及 RAD Studio 13 插件使用；含 25 种形式化问答图表（change-impact/deps/butterfly 等），每行结果带文件与行号。作者声明为早期 alpha，不建议无人值守/生产使用。
+面向 RAD Studio、VS Code/Zed 与 AI 助手的 Delphi 代码索引、linter 与重构工具，当前版本含 631 条 lint 规则（490 条默认启用，161 条可自动修复）。基于 tree-sitter-delphi13 构建符号索引，支持 CLI、LSP、MCP 服务器与 RAD Studio 插件四种形态，可输出 45 类代码关系图表（调用、依赖、变更影响等）。运行时纯 Object Pascal，无 Python/Node/Rust，无云端 AI；README 声明为 Alpha 阶段，不建议无人值守/生产使用，文档主体已迁移至官网。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 符号级索引与 AST 精确查询（find-callers/surface/context 等 CLI 动词）
-- CLI / LSP / MCP / RAD Studio 插件四种使用形态
-- 25 种形式化问答图表，结果均带文件与行号溯源
-- AI agent 经 CLI 或 MCP 调用，读取 token 比打开整个单元少约 10-60 倍
+- 631 条 lint 规则，161 条自动修复
+- CLI / LSP / MCP 服务器 / RAD Studio 13 插件四种使用形态
+- 45 类基于索引事实的代码问题与图表（change-impact、deps、butterfly 等）
+- 运行时纯 Object Pascal，无云 AI 依赖
 
 ## 适用场景
 
-- 在大型 Delphi 项目中查询符号、调用者与变更影响
-- 为 Claude/Cursor 等 agent 提供低 token 消耗的代码上下文
-- 对 Delphi 源码运行 lint 并自动修复可修复项
+- 让 Claude/Cursor 等 AI 助手通过 MCP 查询调用关系而非 grep 全文
+- 在 RAD Studio 内查看实时编译诊断与代码图
+- 分析符号调用方、变更影响与架构依赖
+- 批量检查与自动修复 Delphi 代码风格问题
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: A symbol-aware retrieval + lint + refactoring + IDE-integration tool for Delphi.
-> L16: **Use it as:** CLI tool &middot; LSP server (Zed / VS Code) &middot; MCP server (Claude / Cursor) &middot; RAD Stud
-> L18: **Driving it from an AI agent? See docs/AI-USAGE.md** -- copy-paste instructions so your AI uses drag-lint over CLI
+> L20: A Delphi code index + linter + refactorer (current release 1.70.0-alpha: 631 lint rules, 490 on by default, 161 aut
+> L23: **Use it as:** CLI tool &middot; LSP server (Zed / VS Code) &middot; MCP server (Claude / Cursor) &middot; RAD Stud
+> L25: **Driving it from an AI agent? See docs/AI-USAGE.md** -- copy-paste instructions so your AI uses drag-lint over CLI
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `2c630b39bc7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `962d7062795e` · [字段定义](../../DATASET.md)*

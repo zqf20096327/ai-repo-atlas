@@ -1,16 +1,16 @@
 # JupyterPS/VBAF
 
-⭐ 23 · PowerShell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JupyterPS/VBAF) · 组织维护
+⭐ 23 · PowerShell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JupyterPS/VBAF) · 个人维护
 
-**纯 PowerShell 编写的教学用 AI 与强化学习框架**
+**用纯 PowerShell 学习 AI 与强化学习的教学框架**
 
-面向学习者的动手型 AI 教学框架，全部代码以 PowerShell 5.1 编写，不依赖 Python、Jupyter 或云服务。核心模块从零实现神经网络、反向传播、Q-learning、DQN、PPO、A3C，并包含监督学习模块（回归、决策树、聚类、AutoML、SHAP/LIME 可解释性）与实时可视化仪表盘。另提供 26 个企业自动化支柱（DQN agent 解决 IT 运维问题，默认模拟环境）与配套教学材料（4 周课程大纲、119 步学习路径、考试题）。通过 PowerShell Gallery 安装，要求 Windows 10/11。
+一个完全用 PowerShell 5.1 编写、面向学习的 AI/强化学习教学框架，无需 Python 或任何依赖，Windows 自带环境即可运行。从零实现神经网络、Q-learning、DQN、PPO、A3C，附 119 步学习路径、6 个示例、交互式教师与实验台工具、训练可视化仪表盘，以及 14 个基于 DQN 的企业 IT 自动化教学支柱。另有课程大纲、考题等教学材料，模块仅限 Windows PowerShell 5.1 桌面版。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 从零实现 Q-learning、DQN、PPO、A3C 等强化学习算法，代码以可读性为设计目标
-- 含监督学习模块：回归、决策树/随机森林、聚类、AutoML、SHAP/LIME
-- 14 个企业自动化支柱：DQN agent 处理自愈、容量规划、异常检测等 IT 场景
-- 配套教学工具：控制台教师、无代码实验站、4 周课程与学期计划
+- 从零实现的神经网络与 Q-learning/DQN/PPO/A3C 模块，代码面向逐行阅读
+- 119 步学习路径与 Teach/Playground 交互式教学工具
+- 训练曲线、市场竞赛、演化过程等可视化仪表盘
+- 含 4 周课程大纲、分级考题与学期计划等教学材料
 
 ## 适用场景
 
-- 在 Windows 上不装 Python 直接动手学习神经网络与强化学习原理
-- 课堂教学：按课程大纲授课并让学生用 Playground 自主实验
-- 逐行阅读 .ps1 源码理解算法实现
+- 在没有任何 Python 环境的 Windows 机器上学习机器学习基础
+- 按 119 步路径系统入门强化学习
+- 教师用现成课程大纲和实验组织 AI 教学
+- 观察 Q-learning agent 如何通过奖励信号自发形成策略
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L17: VBAF is a **hands-on educational framework** for learning artificial intelligence and reinforcement learning concep
-> L23: - How neural networks learn through backpropagation
-> L120: |`VBAF.Core.AllClasses.ps1`|Neural network architecture -- layers, weights, activations, backpropagation|
+> L38: |Learning Path|Complete beginners -- 119 steps, hand-holding all the way|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `004f652f4691` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4a4d0d866a8e` · [字段定义](../../DATASET.md)*

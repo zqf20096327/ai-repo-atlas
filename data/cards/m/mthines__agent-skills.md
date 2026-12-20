@@ -2,15 +2,15 @@
 
 ⭐ 24 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mthines/agent-skills) · 个人维护
 
-**个人维护的 AI 编程助手技能集：工作流、评审与调试技能**
+**为 AI 编码助手提供技能集：从意图到合并的守门工作流**
 
-面向使用编码 agent 的开发者的技能（Skills）集合，按 workflow/quality/delivery/testing/design/analysis/authoring 七类组织，覆盖端到端自主工作流 aw（任务定级→简报→构建到检查通过→新鲜视角评审→草稿 PR）、bug 定位修复、PR 评审循环、UI 与遥测验证、UX/视觉审计等。技能通过 git clone 加 symlink 脚本或 npx skills add 安装到 Claude Code、Cursor、Codex、Copilot 等兼容工具；作者以有无技能的对比评估决定去留，README 载明删减了 400KB 以上提示词。MIT 许可。
+一组安装到 AI 编码助手（Claude Code、Cursor 等 Agent Skills 兼容工具）的技能集合，覆盖 49 个技能，按 workflow/quality/delivery/testing/design/analysis/authoring 七类组织。核心机制是以 PR 中的密封验收标准（Done 行与证据方式）为唯一契约：Intent 写标准、Build 循环构建、Prove 用浏览器/遥测验证、Review 独立评审、Ship 经脚本门禁合并；另有 /atelier 实验性命令接管从请求到合并的全流程。每个技能经有/无对比评测筛选，评测数据在 README 中给出。安装方式为 git clone 后运行符号链接脚本，或 npx skills add 安装冻结副本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- aw 自主工作流：一句话任务到经评审的草稿 PR
-- 技能以有无自身的对比评估筛选，未改变结果的被删除
-- 安装为 symlink 活链接，git pull 即完成升级
-- 兼容 Claude Code、Cursor、Codex、Gemini CLI 等多种工具
+- 49 个技能按 7 类组织，安装到 Claude Code 等 9 种 Agent Skills 兼容工具
+- Intent→Build→Prove→Review→Ship 的密封验收标准工作流
+- /atelier 命令从请求到 squash-merge 全流程，脚本门禁拒绝未闭环评审线程
+- 每个技能经有/无对比评测筛选，给出 recall/误报率等评测数据
 
 ## 适用场景
 
-- 让编码 agent 端到端完成从任务到 PR 的工作流
-- 为 PR 增加独立评审与验证循环
-- 对 UI 变更做浏览器与遥测层面的验证
+- 让编码助手按密封验收标准完成从开发到合并的流程
+- 对 PR 做独立的只读评审或收敛式评审循环
+- 用 Playwright 验证 UI 标准、用遥测验证数据链路
+- 管理技能本身：创建、诊断和剪枝技能
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: These skills encode how I build software with agents: scope the task, build against checks, get a second pair of ey
-> L13: They install into Claude Code, Cursor, Codex, Gemini CLI, Copilot, Windsurf, OpenCode, and any other Agent Skills-c
+> L18: The skills install into Claude Code, Amp, Cursor, Codex, Gemini CLI, Copilot, Windsurf, OpenCode, and any other Age
+> L86: |Skill|What it does|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2fda33393395` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0458b6e61b6e` · [字段定义](../../DATASET.md)*

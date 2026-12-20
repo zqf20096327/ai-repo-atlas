@@ -2,9 +2,9 @@
 
 ⭐ 50 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
-**给 AI agent 的自托管个人记忆与知识库（MCP 服务）**
+**自托管的 AI agent 个人记忆与知识库，经 MCP 提供检索与读写**
 
-以单个自托管 PostgreSQL 数据库存储 OKF Markdown 知识包的 MCP 服务器，面向个人或小团队及其 agent。检索仅含一次 embeddings 调用加排序，无模型介入；agent 通过 MCP 工具按版本检查写入概念、任务与笔记。提供语义与词法双路搜索、Obsidian 类目录导入导出（字节一致）、62 规则 linter 与写操作审计流。支持 Docker Compose、go install、Linux 包与安装脚本部署；语义搜索需另接 embeddings 端点。
+capsa 面向个人或小团队及其 agent：以 OKF Markdown（带 YAML frontmatter 的类型化概念与链接）存入一个用户自有的 PostgreSQL 数据库，经 MCP（Streamable HTTP `/mcp` 或 stdio）供 agent 读写。检索由 embeddings 调用加排序与词法搜索完成，检索环节无模型；写入由 agent 用工具完成，附 62 条规则的 linter、审计 feed 与结果字节上限。支持目录整体导入导出（逐字节还原）、配套 setup/resume/checkpoint/curate 技能。文件文本读取不经模型，OCR 由操作者自备。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 接入：Streamable HTTP 与 stdio 两种传输
-- 无模型检索：一次 embeddings 调用加排序，词法搜索开箱即用
-- OKF Markdown 目录字节级导入导出，Obsidian vault 可整包导入
-- 支持本地 embeddings profile（CPU 运行 BAAI/bge-m3），文本不出机器
+- 语义+词法双重检索，检索环节无 LLM 调用
+- OKF Markdown 目录整体导入/导出，文件逐字节还原
+- 单二进制+单 PostgreSQL 数据库，docker compose 一键启动
+- 62 条规则的 linter、memory_changes 审计 feed 与结果字节预算
 
 ## 适用场景
 
-- 让 agent 保存项目决策，新会话或另一个 agent 可检索到并给出出处
-- 把现有 Obsidian 笔记目录整体导入为 agent 可用的知识库
-- 小团队本地自托管共享项目记忆，不依赖托管服务
+- 让 agent 跨会话记住项目决策并可溯源展示
+- 将 Obsidian vault 一次性导入为 agent 可检索知识库
+- 小团队私有部署 agent 共享记忆，数据不出本机
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # capsa — project memory for your AI assistant
 > L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL database you run yourself: not
+> L28: - **No model in retrieval.** A search costs one embeddings call and a sort. A raw note becomes a concept by the age
 > L29: - **One binary, one database.** OKF Markdown bundles live in one PostgreSQL database — the concepts, the vectors an
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `dd69703e8f90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `93e13711a877` · [字段定义](../../DATASET.md)*

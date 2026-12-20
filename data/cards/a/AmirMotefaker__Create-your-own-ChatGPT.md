@@ -2,9 +2,9 @@
 
 ⭐ 23 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/AmirMotefaker/Create-your-own-ChatGPT) · 个人维护
 
-**用 Python 调用 OpenAI Responses API 自建命令行 ChatGPT 示例**
+**用 Python 调用 OpenAI API 构建自己的 CLI 聊天工具**
 
-提供现代入口 chat.py 与 openai_service.py：基于官方 OpenAI Python SDK 的 responses.create 调用，通过 OPENAI_API_KEY 鉴权，用 previous_response_id 维持多轮对话，默认模型 gpt-5.5 且可用 OPENAI_MODEL 或 --model 覆盖。安装走 git clone 加 venv 与 requirements.txt，支持单条 prompt 与交互式会话两种运行方式。同时保留 2023 年代的历史 Jupyter 笔记本作为教育存档，README 注明其含过时 API 用法。仓库带离线单测与 GitHub Actions 验证（Python 3.10/3.12），CI 不发起付费 API 请求。
+该项目提供基于官方 OpenAI Python SDK 的命令行聊天程序 chat.py，通过 Responses API 生成回答，支持多轮会话（previous_response_id 维持状态）、默认模型 gpt-5.5 且可用 OPENAI_MODEL 或 --model 覆盖；另保留两份 2023 年代的 Jupyter 教程笔记本作为历史档案，README 提示其中可能含已弃用 API 用法。附离线单元测试与 GitHub Actions CI（Python 3.10/3.12），CI 会检查意外提交的 API key 并阻止旧式调用进入现代入口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于官方 OpenAI SDK 的 Responses API CLI（chat.py）
-- previous_response_id 维持多轮对话状态
-- 默认模型 gpt-5.5，可用环境变量或 --model 覆盖
-- 保留 2023 年历史 Jupyter 笔记本作为教育存档，并有离线单测与 CI 验证
+- 基于官方 OpenAI SDK 的 CLI 单轮/多轮聊天入口 chat.py
+- previous_response_id 维持多轮会话状态，模型可用 --model 切换
+- 保留两份历史 Jupyter 教程笔记本作为教学档案
+- 离线单元测试与 CI 校验，含 API key 泄漏检测
 
 ## 适用场景
 
-- 学习如何用 OpenAI Responses API 构建对话 CLI
-- 在终端跑单条 prompt 或交互式多轮会话
-- 查阅早期 ChatGPT 实验的历史笔记本文档
+- 在终端用一条命令向 OpenAI 模型提问
+- 学习 Responses API 的多轮会话实现方式
+- 查阅 2023 年代 Python 调用 ChatGPT 的教程笔记本
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L7: A modern OpenAI Responses API CLI plus the orignal historical Jupyter notebooks that documented the project's early 
 > L11: The supported entry point is `chat.py`, backed by `openai_service.py`.
-> L16: - `client.responses.create(...)`
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `30681c010da2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1c3becadd0ec` · [字段定义](../../DATASET.md)*

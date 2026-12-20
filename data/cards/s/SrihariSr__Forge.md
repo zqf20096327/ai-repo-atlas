@@ -2,15 +2,15 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SrihariSr/Forge) · 个人维护
 
-**从零实现的 Python 可微机器学习框架，含生成 C 的深度学习编译器**
+**从零实现的 ML 框架：Python 自动微分 + 生成 C 的编译器**
 
-不依赖 PyTorch/TensorFlow/NumPy，从第一性原理实现反向模式自动微分张量库、Module 神经网络框架与 decoder-only transformer（多头因果注意力、pre-norm 残差块）。其上层的深度学习编译器构建计算图、规划算子融合、生成 C 源码并用 gcc 编译后经 ctypes 加载。矩阵乘法可分发到 Apple Metal、cuBLAS（NVIDIA）、rocBLAS（AMD）或 Accelerate BLAS，另含手写 CUDA/HIP 内核与蒙特卡洛期权定价示例。面向研究框架内部机制与编译器优化的开发者。
+Forge 是用 Python 从零编写的机器学习库，核心无 PyTorch/TensorFlow/NumPy 依赖：包含反向模式自动微分引擎、define-by-run 类型化张量后端、Module 式神经网络框架，以及基于该引擎构建的 decoder-only transformer（多头因果自注意力、LayerNorm、GELU、pre-norm 残差块）。其深度学习编译器分析计算图、执行算子融合、生成 C 源码并经 gcc 编译、ctypes 回载运行。矩阵乘法按机器硬件与问题规模分派到 Metal、cuBLAS、rocBLAS、Apple Accelerate 或纯 Python 回退。面向学习实现原理与训练小型 GPT 的开发者，pip 安装，核心零依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 核心不依赖 PyTorch/TensorFlow/NumPy，autograd 到注意力全部自行实现
-- 深度学习编译器：图分析、算子融合、生成并编译 C 代码（融合实测 2.36x 加速）
-- 矩阵乘法多硬件后端：Metal/cuBLAS/rocBLAS/Accelerate/纯 Python
-- 手写 CUDA 与 HIP 矩阵乘内核（naive/共享内存分块/寄存器分块三种）
+- 核心零依赖的可微分张量库与自动参数注册的神经网络框架
+- 深度学习编译器：算子融合计划、生成 C、gcc 编译、ctypes 加载
+- 矩阵乘多后端分派：Metal/cuBLAS/rocBLAS/Accelerate/纯 Python
+- 手写 CUDA/HIP 矩阵乘内核及 ARM64 NEON、Apple M4 SME 内核
 
 ## 适用场景
 
-- 研究自动微分、注意力机制等深度学习底层实现原理
-- 学习深度学习编译器的图构建与算子融合流程
-- 在张量库上训练小规模 GPT 或做蒙特卡洛衍生品定价
-- 对比手写内核与厂商 BLAS 库的性能
+- 训练字符级小型 GPT 模型并观察训练过程样本
+- 在无 NumPy/PyTorch 环境下做自动微分实验
+- 学习算子融合与手写 GPU 内核的优化思路
+- 在 Apple silicon 上测试 SME 矩阵乘性能
 
 ## 场景标签
 
-`模型训练` `教程课程` · 领域:学习与行业
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `157f614b6614` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `957a4f07ff95` · [字段定义](../../DATASET.md)*

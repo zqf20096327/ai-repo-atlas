@@ -2,9 +2,9 @@
 
 ⭐ 23 · Java · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/FalkorDB/JFalkorDB) · [官网](https://www.falkordb.com/) · 组织维护
 
-**FalkorDB 图数据库的 Java 客户端库**
+**FalkorDB 图数据库的官方 Java 客户端**
 
-FalkorDB（基于 Redis 协议的图数据库）的官方 Java 客户端：提供 Cypher 查询、管道与事务、UDF 加载和图管理等 API。连接配置可从环境变量解析（FALKORDB_URL/HOST/PORT、Sentinel 变量），默认 localhost:6379；自动探测 Redis Sentinel 与 Redis Cluster 端点并跟随故障转移与重新分片。内部基于 Jedis，可配置连接池、TLS 与凭据；库保持 Java 8 兼容，同时支持 JDK 21+ 虚拟线程并发及可选的 CompletableFuture 门面。通过 Maven Central 以依赖坐标安装。
+FalkorDB 图数据库的 Java 客户端库，通过 Maven Central 发布。提供图的查询（Cypher）、pipeline 与事务接口，支持从环境变量解析连接配置（FALKORDB_URL/SENTINEL 等），自动探测 Redis Sentinel 与 Redis Cluster 端点并跟随主从切换与槽迁移。0.17.x 起以新的 Pipeline/Transaction API 替代基于 Jedis 类型的旧接口，旧 API 在 0.18.0 移除。面向在 Java 服务中读写 FalkorDB 图数据的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ FalkorDB（基于 Redis 协议的图数据库）的官方 Java 客户端：提�
 
 ## 能力要点
 
-- Cypher 查询参数化编码以防注入，非法类型以 IllegalArgumentException 拒绝
-- Sentinel 与 Redis Cluster 端点自动探测，跟随故障转移与重分片（最多重试三次）
-- 环境变量驱动的连接配置，同一构件可跨 dev/CI/staging/prod 部署
-- Java 8 兼容，同时支持 JDK 21+ 虚拟线程并发与可选 AsyncGraph 门面
+- 通过 Maven Central 依赖引入的 FalkorDB Java 客户端
+- pipeline 与事务队列接口，可混合 Redis 命令
+- 环境变量驱动的连接配置（URL/Sentinel/Host 等解析顺序）
+- 自动探测并接入 Redis Sentinel 与 Redis Cluster，跟随 failover 与 MOVED/ASK 重定向
 
 ## 适用场景
 
-- 在 Java 服务中连接并查询 FalkorDB 图数据库
-- 在 Redis Sentinel 或 Redis Cluster 部署下高可用访问图数据
-- 用虚拟线程并发执行大量图查询
+- 在 Java 应用中执行 Cypher 查询读写 FalkorDB 图数据
+- 构建以知识图谱为存储的 LLM 应用后端
+- 在 Redis Cluster 或 Sentinel 部署上管理图数据的高可用访问
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+ · 领域:数据库/开发工具
 
 ## 证据(README 行号)
 
+> L12: # JFalkorDB
 > L16: FalkorDB Java client
-> L239: You can customize the connection pool to optimize performance and resource usage. JFalkorDB uses Jedis internally,
+> L63: A transaction is the `MULTI`/`EXEC` of Redis (or Valkey) applied to graph commands; FalkorDB itself has no
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `276a6f55f357` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `840f8513fd66` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/momijineko/llm-retry-proxy) · 个人维护 · 中文 README
 
-**LLM API 本地反向代理：上游过载/限流时自动重试与多 key 切换**
+**面向 LLM API 的本地反向代理：上游过载自动重试**
 
-面向 LLM API 的本地反向代理转发工具，对客户端透明透传请求、响应与 SSE 流式。上游返回 503/429 等错误时按固定间隔、指数退避或 Retry-After 自动重试；支持多上游路由、号池多 key 故障转移、JSONL 日志与内置可视化面板，另含 Codex Responses 的 WebSocket↔SSE 桥接。适用讯飞 Coding Plan 用户及中转站/多 Key 用户，提供一键脚本、手动 pip 与 Docker Compose 三种部署方式。竞速模式未经人工测试，README 提醒慎用。
+本地反向代理工具，将客户端请求透传到上游 LLM API：重试仅发生在首字节前，完整透传 SSE 流并在响应头附加重试次数。支持按状态码（503/502/504/529/429）以固定间隔、指数退避或 Retry-After 重试，支持多上游前缀路由、CSV 号池与在线同步号池的 Key 冷却切换，并按天输出 JSONL 日志（含 DLP 脱敏）与网页分析面板。README 提示竞速模式可能触发上游封号，项目仅供学习研究使用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 503/502/504/529/429 自动重试，支持固定间隔、指数退避与 Retry-After
-- CSV 号池多 key 故障转移，遇 429/5xx 自动冷却切换并记录尝试
-- SSE 流式透传，重试只发生在首字节之前
-- Codex Responses 的 SSE2WS 双向桥接与 /settings 配置中心页面
+- 上游 5xx/429 自动重试（固定间隔、指数退避、Retry-After）
+- SSE 流式透传，重试仅发生在首字节前
+- 号池多 Key 故障转移与在线同步（Sub2API / AIHub / New API）
+- JSONL 日志、DLP 脱敏与可视化分析面板
 
 ## 适用场景
 
-- Coding Plan 用户把 API 地址换成本地代理，上游过载时自动等待重试
-- 中转站部署多 key 号池，请求失败自动切换到下一个可用 key
-- 通过内置面板查看按天日志与 Token 用量统计
+- 客户端调用上游 LLM API 遇到 503/429 时自动等待重试
+- 中转站场景下管理多个 Key，异常时自动切换
+- 本地统一代理多个上游 LLM API 地址
+- 留存请求明细日志并做可视化分析
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: 一个面向 LLM API 的本地反向代理转发工具。它对客户端透明透传请求、响应和 SSE 流式响应，在上游临时过载或限流时自动重试；也支持多上游路由、号池故障转移、JSONL 日志和可视化分析。
-> L9: 把本项目当作一个本地“自动重试层”：配置 `UPSTREAM_URL`（默认就是讯飞 Coding Plan 地址），启动代理后，只需将客户端的 API 地址从上游地址改为 `http://127.0.0.1:8080`，鉴权、请求
+> L3: 面向 LLM API 的本地反向代理转发工具：透明透传请求、响应与 SSE 流，在上游临时过载或限流时自动重试，并支持多上游路由、号池故障转移、JSONL 日志与可视化分析。
+> L14: - 多上游前缀路由（`EXTRA_UPSTREAMS`）、号池多 Key 降级与在线同步（Sub2API / AIHub / New API）
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `3f7e66dbbf7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `faecce6de686` · [字段定义](../../DATASET.md)*

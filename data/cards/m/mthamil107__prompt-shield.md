@@ -2,35 +2,35 @@
 
 ⭐ 24 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mthamil107/prompt-shield) · [官网](https://mthamil107.github.io/prompt-shield/) · 个人维护
 
-**面向 LLM 应用的提示注入防火墙：35 个输入检测器+9 个输出扫描器**
+**为 LLM 应用拦截提示注入攻击的开源检测层**
 
-Python 库，为 LLM 应用提供提示注入防护：35 个输入检测器（10 语言、7 种编码混淆、Smith-Waterman 序列对齐、多轮话题漂移等）、9 个输出扫描器（毒性、PII、幻觉/接地、schema 校验等），辅以 DeBERTa 语义分类器、NFKC+同形字规范化管线、滑窗限流与 Prometheus 指标。提供 OpenAI/Anthropic 包装器、LangChain/LlamaIndex/CrewAI/Haystack 等框架集成、Docker REST API、GitHub Action 与 MCP 服务器；v0.7.0 增加 ToolResultGuard 扫描工具返回内容，检测器默认 flag 不拦截。附 ed25519 签名的联邦威胁情报源。
+以 Python 库形式提供的提示注入检测层，定位为纵深防御体系中的一层而非保证。包含 35 个输入检测器（覆盖 10 种语言、7 种编码、Smith-Waterman 序列比对、多轮话题漂移等）、9 个输出扫描器（毒性、代码注入、PII、幻觉等）、DeBERTa 语义分类器与多编码预处理管线；v0.6.0 起提供 ed25519 签名的联邦威胁情报源，v0.7.0 起提供 ToolResultGuard 处理工具结果注入。支持 OpenAI/Anthropic 客户端包装器、GitHub Action、Docker REST API 与多框架集成，声明 1844 个测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 35 个输入检测器覆盖 10 语言、7 种编码混淆方案
-- 9 个输出扫描器（PII/毒性/幻觉接地/schema 校验等）
-- ToolResultGuard 扫描工具返回内容中的注入（默认 flag 模式）
-- 提供 9 个数据集 10,700+ 样本评测与对比基准
+- 35 个输入检测器与 9 个输出扫描器，覆盖 10 种语言与多类编码混淆
+- ed25519 签名的联邦威胁情报源（CC0 数据，离线签名）
+- ToolResultGuard：针对工具结果间接注入的扫描+分类+执行管线
+- 提供 MCP server、GitHub Action、Docker REST API 与 Prometheus 指标
 
 ## 适用场景
 
-- 在 LLM 应用入口拦截提示注入与越狱攻击
-- 扫描 agent 工具返回内容中的间接注入
-- CI 中用 GitHub Action 扫描 PR 的注入与 PII
-- 通过 MCP 服务器为 Claude Desktop/Cursor 提供防护
+- 为我的 agent 应用在用户输入与工具返回内容处拦截提示注入
+- 在 CI 中扫描 PR 中的注入与 PII 内容
+- 给 LLM 应用加输出侧的 PII/越狱/幻觉检测
+- 接入 LangChain/CrewAI 等框架作为防护回调
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ Python 库，为 LLM 应用提供提示注入防护：35 个输入检测器（10
 
 ## 证据(README 行号)
 
-> L29: The most comprehensive open-source prompt injection firewall for LLM applications. Combines **35 input detectors** 
-> L182: |**OpenAI / Anthropic**|Drop-in client wrappers (block or monitor mode)|
-> L207: ## Tool-Result Injection Defense (v0.7.0)
+> L29: An open-source prompt-injection detection layer for LLM applications — one layer of a defense-in-depth setup, not a
+> L194: |**OpenAI / Anthropic**|Drop-in client wrappers (block or monitor mode)|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `73da87d60137` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5fa2081ffa09` · [字段定义](../../DATASET.md)*

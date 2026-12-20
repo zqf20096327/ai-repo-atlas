@@ -2,15 +2,15 @@
 
 ⭐ 24 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sphinxid/ocd) · 个人维护
 
-**opencode v2 终端 AI 编码代理的 Rust 重写替代实现**
+**为 opencode 用户提供 Rust 重写的同接口终端 AI 编码代理**
 
-将 opencode v2 终端 AI 编码代理用 Rust 重写，提供单文件自包含二进制，包含 TUI、服务器与 Web UI，兼容上游 CLI、HTTP API（173 个端点）、配置文件与数据目录，可直接读取既有会话、凭据与插件。通过安装脚本部署，支持自升级；README 给出与上游 2.2.7/2.3.1 的启动时间与内存对比数据，及 274/280 场景输出一致的对拍结果。提供沙箱以避免改动真实数据。
+将终端 AI 编码代理 opencode v2 用 Rust 重写为单一自包含二进制，宣称包含 TUI、HTTP 服务器与 Web UI。保持与上游相同的 CLI、TUI、HTTP API、配置文件与数据目录（读取 opencode.json、会话、凭据、插件），跟踪上游 2.5.1 版本并以 502 个并排场景做一致性对比（476 个输出一致）。提供 install.sh 脚本安装、 Releases 的 Windows zip、cargo 源码构建路径，以及 ocd upgrade 自升级。共用上游数据目录，提供 sandbox 隔离试用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单文件二进制集成 TUI、服务器与 Web UI
-- 兼容上游 CLI、HTTP API、配置与数据目录
-- 提供 `ocd upgrade` 自升级与沙箱模式
-- 给出与上游的启动/内存对比及对拍场景结果
+- 单二进制包含 TUI、服务器与 Web UI，支持 ocd upgrade 自升级
+- 与 opencode 2.5.1 并排对比：476/502 场景输出一致
+- 兼容上游的配置、会话、凭据、插件与 MCP servers
+- 附带自测的启动时间与内存占用数据表
 
 ## 适用场景
 
-- 在终端中使用 AI 编码代理且希望减少启动时间与内存占用
-- 复用现有 opencode 的配置、会话与凭据而无需迁移
-- 需要单二进制部署 TUI、服务器与 Web UI 的环境
+- 在终端用 TUI 与 AI 编码代理协作开发项目
+- 通过 HTTP API 与 Web UI 集成编码代理到工作流
+- 在低配机器上以占用更少资源的二进制运行同类代理
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **ocd is opencode v2, the terminal AI coding agent, rewritten in Rust.**
-> L4: It has the same CLI, TUI, HTTP API, config files and data folders, and it starts faster and uses far less memory.
+> L68: |✅ **Same as upstream**|Sessions and history, the agent loop, permissions, built-in tools, Code Mode, agents/comman
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `60ba3a46e1ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f2bdbc9b17fd` · [字段定义](../../DATASET.md)*

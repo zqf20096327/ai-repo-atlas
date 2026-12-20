@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
 
-**多智能体 Harness 的 TypeScript SDK 与 CLI：隔离运行可观测**
+**给开发者构建多智能体 Harness 的 TypeScript SDK 与 CLI**
 
-提供 SDK 与 CLI 两种形态，用于构建多个隔离 Agent 协作的 Harness。核心机制是分离协作层与运行时层：宿主治理的 Service（JSON Schema 校验、按 Profile 的 ACL、caller 身份）、Agent Profile 与权限、TypeScript 编排与事件、独立验收检查；运行时负责 OpenSandbox 隔离执行、模型密钥仅留宿主、分区归档与 Stop→Export→Delete 清理，并内置浏览器 Trace Viewer。需要 Node.js ≥22.19、Git 与运行中的 Docker 引擎。
+AnySwarm 将智能体协作方式（Harness）与隔离运行时分离：用户用 TypeScript 编写 Harness，定义宿主治理的 Services、Agent Profile 与权限、编排与事件及独立验收检查；Runtime 负责 OpenSandbox 隔离执行、模型凭证的宿主侧管控、Service 桥接与 Stop→Export→Delete 清理。CLI 支持 spawn/send/inspect/close 等 run 操作，内置零依赖浏览器 Trace Viewer 查看时间线与模型交互，提供 Subagents/TaskPool/Substrate/AutoResearch 等编排模式，文档含中文版。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 宿主治理的 typed Service：JSON Schema 校验 + per-profile ACL + 不可伪造 caller 身份
-- 模型 API 密钥仅存宿主 Controller，不注入容器
-- 内置零依赖浏览器 Trace Viewer（anyswarm trace），支持 SSH 端口转发
-- 同一运行时可切换 Subagents/TaskPool/Substrate/AutoResearch 编排契约
+- Host-governed Services：JSON Schema 校验、per-profile ACL 与 caller 身份
+- OpenSandbox 隔离执行，模型 API key 保留在宿主不注入容器
+- 内置浏览器 Trace Viewer（anyswarm trace），分区归档+可回放 Service 状态
+- 同一 Runtime 可切换 Subagents/TaskPool/Substrate/AutoResearch 编排契约
 
 ## 适用场景
 
-- 用 TypeScript 定义多 Agent 分工流程并产出可检查的运行结果
-- 让 Coding Agent（Claude Code/Codex/Cursor）按 Runbook 自行完成环境安装
-- 本地浏览器中回放与诊断 Agent 运行时间线与 Service 交接
+- 让本地编码智能体以 swarm 方式并行审查、修复或对比同一 diff
+- 用 SDK 编写两智能体协作的 Harness 并做字节级验收
+- 在浏览器 Trace Viewer 中回放与诊断多智能体运行的停滞
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Build teams of isolated Agents that share findings, use host Services, and leave inspectable results. Define the wo
-> L21: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
+> L5:  Give your coding agent a swarm.
+> L48: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
+> L55: - **OpenSandbox isolation, host-only keys** — Run `anyswarm setup` to prepare local Docker OpenSandbox (and scale t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `3d347c9adb3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f14e02b15692` · [字段定义](../../DATASET.md)*

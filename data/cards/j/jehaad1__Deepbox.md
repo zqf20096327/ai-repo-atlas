@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jehaad1/Deepbox) · [官网](https://deepbox.dev) · 个人维护
 
-**TypeScript 的张量/线代/ML/神经网络/统计数值计算工具库**
+**给 JS/TS 开发者的张量、机器学习与数值计算工具库**
 
-Deepbox 是零运行时依赖的 TypeScript 库，覆盖张量与自动微分、线性代数、DataFrame、经典机器学习、神经网络、统计、数据集与绘图，API 设计对齐 NumPy/pandas/scikit-learn/PyTorch。提供 15 个子路径模块；张量带 device 概念，WebGPU 后端以 WGSL compute kernel 加速部分算子，WASM 后端对 float32 逐元素运算做 SIMD 加速，其余算子需回 CPU。要求 Node.js >= 24.13.0，1.5 相对 1.0 有 dtype 规则等行为变更，另附面向编码 agent 的 SKILL.md 指南。
+一个零运行时依赖的 TypeScript 库，覆盖张量运算、线性代数、DataFrame、统计、经典 ML、神经网络、数据集与绘图 13 个模块，同时提供 ESM 与 CommonJS 构建。API 仿照 NumPy、pandas、scikit-learn 和 PyTorch 设计，含 autograd、优化器与 transformers 等组件。张量可指定 cpu/webgpu/wasm 设备，WebGPU 后端以 WGSL 计算内核加速部分算子；未实现的设备算子抛出 DeviceError。要求 Node.js >= 22.12.0。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Deepbox 是零运行时依赖的 TypeScript 库，覆盖张量与自动微分、
 
 ## 能力要点
 
-- 张量/自动微分/神经网络训练与经典 ML（fit/predict/score 模式）
-- WebGPU 后端以 WGSL kernel、WASM 后端以 SIMD 加速部分算子
-- 15 个子路径模块：ndarray/linalg/dataframe/stats/metrics/preprocess/ml/nn/optim/datasets/plot 等
-- 零运行时依赖，提供 ESM 与 CommonJS 构建及类型声明
+- 13 个模块覆盖张量、线性代数、DataFrame、统计、ML、神经网络与绘图
+- 支持 cpu/webgpu/wasm 三种后端，WebGPU 以 WGSL 内核运行矩阵乘、卷积等算子
+- API 仿照 NumPy/pandas/scikit-learn/PyTorch，含 autograd 与 fit/predict/score 模式
+- 附 SKILL.md 供编码 agent 阅读，随包安装在 node_modules 中
 
 ## 适用场景
 
-- 在 TypeScript/JavaScript 项目中做张量运算与训练神经网络
-- 用 DataFrame 处理表格数据并做统计分析与绘图
-- 在浏览器或 Node 环境用 WebGPU/WASM 后端加速数值计算
+- 在 Node.js 或浏览器中做张量运算与神经网络训练
+- 用 TypeScript 处理表格数据与统计分析
+- 通过 WebGPU 在前端设备上加速部分算子
 
 ## 场景标签
 
- · 领域:科学计算/机器学习
+`模型训练` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11: Deepbox is a TypeScript library for tensors, linear algebra, tabular data, machine learning, neural networks, stati
-> L140: |`deepbox/ml`|Linear models, trees, ensembles, SVM, neighbors, Naive Bayes, clustering, manifold, pipelines, model
-> L141: |`deepbox/nn`|Modules, layers, recurrent models, transformers, losses, training utilities, initialization|
+> L143: |`deepbox/nn`|Modules, layers, recurrent models, transformers, losses, training utilities, initialization|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `bfced086618a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ec55f346f957` · [字段定义](../../DATASET.md)*

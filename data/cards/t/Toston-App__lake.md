@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Toston-App/lake) · [官网](https://toston.app) · 组织维护
 
-**开源个人财务管理器的后端，支持 WhatsApp 记账**
+**开源个人理财管理器后端，通过 WhatsApp 记账并提供 AI 洞察**
 
-Toston（原 Cleverbill.ing）的 Python 后端：个人财务管理器，通过 WhatsApp 集成记录交易，支持支出、收入、转账追踪，按日/周/月/年生成报告，提供自定义分类、导入导出与 OpenAPI JSON Web API。README 标注 AI 驱动的洞察功能为 soon（尚未上线）。部署依赖 Docker、Docker Compose 与 uv，通过 docker-compose 启动完整栈，内含 PostgreSQL、PGAdmin、Swagger UI 与可观测性面板，数据库迁移使用 Alembic。
+Toston（原 Cleverbill.ing）的后端服务：记录支出、收入与转账，支持按日期/类别过滤，生成年度、月度、周度与日报表，支持自定义分类子分类及导入导出，并提供 AI 驱动的洞察。集成 WhatsApp 用于记录交易。提供基于 OpenAPI 的 JSON Web API 及 Swagger UI / ReDoc 文档，支持从 Claude、ChatGPT、Grok 等客户端经 MCP 使用，含 PostgreSQL、PGAdmin、可观测性仪表盘，使用 Docker Compose 与 uv 部署。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@ Toston（原 Cleverbill.ing）的 Python 后端：个人财务管理器，通过
 ## 能力要点
 
 - WhatsApp 集成记录交易
-- 支出/收入/转账追踪与日/周/月/年报告
-- 自定义分类与导入导出能力
-- Docker Compose 一键启动完整栈，含 OpenAPI 文档与 PGAdmin
+- 支出/收入/转账追踪与日/周/月/年报表
+- AI 驱动的财务洞察
+- MCP 支持，可从 Claude、ChatGPT、Grok 等客户端使用
 
 ## 适用场景
 
 - 通过 WhatsApp 快速记录日常收支
-- 自托管个人财务管理后端
-- 按时间段与分类查看财务报告
+- 自动生成多周期的财务报表与洞察
+- 自托管个人财务管理服务
 
 ## 场景标签
 
- · 领域:个人财务/应用后端
+ · 领域:个人理财/金融工具
 
 ## 证据(README 行号)
 
 > L4:  A free, open-source personal finance manager powered by AI
-> L9: - 💬 WhatsApp integration for transaction recording
-> L19: - 🤖 AI-powered insights // soon
+> L19: - 🤖 AI-powered insights
+> L43: 4. Start the stack with Docker Compose: `docker-compose up -d` or `docker compose up -d`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `7846f8aa3b38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8a571d7c2058` · [字段定义](../../DATASET.md)*

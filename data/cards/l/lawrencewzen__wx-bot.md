@@ -2,9 +2,9 @@
 
 ⭐ 259 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lawrencewzen/wx-bot) · 个人维护 · 中文 README
 
-**把微信消息桥接到个人 AI Agent 的消息通道工具**
+**把微信消息接入个人 AI Agent 的桥接工具**
 
-基于 TypeScript + Bun 的微信接入工具，消息经腾讯官方 ClawBot / iLink 进入本机落盘到 SQLite 收件箱，再以 webhook 推送或 pull 拉取两种方式投递给用户的 Agent，Agent 通过 wx-bot send 回发微信。只支持本人扫码登录的账号，不支持好友消息；只出站、不对外开端口，本地 API 仅监听 loopback。支持收发文本、图片、语音（带转写）、文件、视频，提供 chatlog 聊天记录留存与重投、升级、回滚等运维命令，支持 Linux / macOS。
+wx-bot 通过腾讯官方 ClawBot / iLink 接口把微信消息接入本机，先落盘到本地 SQLite 收件箱再通过 webhook 推送或 pull 拉取交付给用户的 Agent，Agent 用 wx-bot send 命令回发微信。支持文本、图片、语音（带转写）、文件、视频，仅本人使用，只出不站监听 loopback。提供 install.sh 脚本安装、Docker（Pi Durable）、Cloudflare Workers 等部署方式，README 给出运维、故障排查与聊天记录归档配置。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- SQLite 收件箱先落盘再确认，投递失败自动重投，按 event_id 去重
-- webhook 推送与 pull 拉取两种投递模式，本地 API 仅监听 loopback
-- 收发文本、图片、语音（带转写）、文件、视频
-- 提供 status/chatlog/health/requeue/update 等运维命令
+- 消息先落盘 SQLite 再确认，投递失败自动重投
+- webhook 推送与 pull 领取（lease/ack 去重）两种投递方式
+- 支持文本、图片、语音（带转写）、文件、视频收发
+- 提供 status/doctor/health/requeue/update 等运维命令
 
 ## 适用场景
 
-- 让自己的 AI Agent（如 Grok Bot）收发微信消息
-- 给个人微信搭建可靠的消息落盘与重投通道
-- 按天留存与检索微信收发记录
+- 让 Grok、Muse 等 Agent 收发我的微信消息
+- 个人微信接入自动化回复流程
+- 在 Linux/macOS 本机部署只出站的微信消息管道
 
 ## 场景标签
 
- · 领域:即时通讯/AI Agent 基础设施
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c6098e2f170d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `18217af62477` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/SyntaxSpirits/rust-lstm) · [官网](https://syntaxspirits.dev/rust-lstm) · 个人维护
 
-**Rust 实现的 LSTM/BiLSTM/GRU 神经网络库，含训练与梯度验证**
+**Rust 开发者的 LSTM/GRU 训练库：纯 Rust 实现序列模型训练**
 
-用 Rust 编写的循环神经网络库，提供 LSTM、双向 BiLSTM、GRU 与线性层，多层堆叠；训练系统支持完整 BPTT、SGD/Adam/RMSprop 优化器、12 种学习率调度器、多种 dropout 与 zoneout 正则化、早停、批处理与 JSON/二进制模型持久化。梯度经有限差分校验，输出与梯度同 PyTorch 对比达 float64 舍入级别（CI 运行）。以 crates.io 包形式分发，面向 Rust 开发者与科研复现场景。
+以 Rust crate 形式发布的 LSTM 神经网络库，提供 LSTM、BiLSTM、GRU 多层网络的构建与完整训练能力，包含 BPTT 反向传播、SGD/Adam/RMSprop 三种优化器、12 种学习率调度器、多种 dropout 正则化、早停、JSON/二进制模型持久化，以及 MSE/MAE/交叉熵损失函数。梯度经有限差分校验，并与 PyTorch 输出比对。通过 Cargo.toml 引入，cargo 命令运行示例与测试，MSRV 1.75。适合在 Rust 工程中做序列建模的研究与开发人员。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- LSTM/BiLSTM/GRU 多层网络与完整 BPTT 训练系统
-- SGD/Adam/RMSprop 与 12 种学习率调度器
-- 多种 dropout、zoneout 正则化与早停
-- 梯度经有限差分校验，与 PyTorch 对比在 CI 中验证
+- LSTM、BiLSTM、GRU 与 Linear 层，完整 BPTT 训练系统
+- 12 种学习率调度器与输入/循环/变分 dropout、zoneout 等正则化
+- 梯度经有限差分校验，输出与梯度同 PyTorch 比对至 1e-15 量级
+- JSON/二进制模型持久化与种子可复现训练
 
 ## 适用场景
 
-- 在 Rust 项目中构建和训练序列模型
-- 需要可复现训练（seed 固定权重与 mask）的研究实验
-- 用 BiLSTM/GRU 做分类或序列建模任务
+- 在 Rust 项目中训练 LSTM/GRU 做序列预测
+- 需要不依赖 Python 栈的神经网络训练库时引入此 crate
+- 做梯度正确性验证或教学演示反向传播实现
 
 ## 场景标签
 
- · 领域:机器学习/科学计算
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: A comprehensive LSTM (Long Short-Term Memory) neural network library implemented in Rust with complete training capa
+> L22: - **LSTM, BiLSTM & GRU Networks** with multi-layer support
 > L24: - **Complete Training System** with full backpropagation through time (BPTT)
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `87a0c7fc1cea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3cb4dc7cd779` · [字段定义](../../DATASET.md)*

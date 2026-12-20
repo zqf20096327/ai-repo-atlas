@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Qredence/fleet-prime-agent) · [官网](https://docs.qredence.ai/fleet-prime-agent/introduction) · 组织维护
 
-**Prime Agent 编码智能体的本地浏览器工作界面**
+**为 Prime Agent 提供本地浏览器界面的编码与研究工作区**
 
-Fleet 是面向编码与研究的本地工作区：在浏览器中打开项目，与 agent 对话并观察其读取文件、执行命令、产出结果的过程。Fleet 提供界面并运行固定版本的 Rust 版 Prime Agent 0.10+ 运行时（首次启动自动下载、校验并缓存）。支持持久会话、工作区文件浏览、托管 IPython 环境、provider/模型配置与规划流程。要求 macOS/Linux（x64/ARM64）、Node.js 22.12+，不支持 Windows；以 npm 全局安装运行。
+Fleet Prime 是一个本地工作区，用于在浏览器中打开项目并与 AI 编码代理对话：可查看代理读取文件、运行命令、编辑代码、生成子代理的过程，浏览工作区文件并检查生成产物，附带托管的 IPython 环境。界面运行固定版本的 Rust 基 Prime Agent 运行时（下载时校验 checksum 并缓存），兼容早期 TypeScript 运行时的设置与会话数据。要求 macOS/Linux（x64/ARM64）与 Node.js 22.12+；仅接受 loopback 连接，非安全沙箱。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Fleet 是面向编码与研究的本地工作区：在浏览器中打开项目�
 
 ## 能力要点
 
-- 浏览器中查看 agent 的响应、命令执行、文件编辑与子 agent 活动
-- 自动下载并固定校验 Rust 版 Prime Agent 运行时
-- 托管 IPython 环境用于交互式分析与文件操作
-- 兼容早期 TypeScript 运行时的设置与会话数据
+- 浏览器界面实时展示代理的工具调用、命令、文件编辑与子代理活动
+- 托管 IPython 环境支持交互式分析与文件操作
+- 固定版本 Rust 运行时，下载时校验 checksum 并本地缓存
+- 通过 legacy 兼容层支持早期 TypeScript 运行时的设置与会话数据
 
 ## 适用场景
 
-- 在浏览器里与编码 agent 协作完成项目任务
-- 跨项目管理 agent 会话并持久恢复
-- 交互式运行分析代码并检查生成的产物
+- 在浏览器中跟随并管理 AI 编码代理对项目的修改
+- 多项目间切换并恢复持久化会话
+- 用 IPython 环境做交互式研究与数据分析
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Fleet Prime is a local workspace for coding and research with AI. Open a project
-> L6: **Rust-based Prime Agent
+> L5: commands, and produces results. Fleet provides the interface and runs the stock,
+> L24: - Configure providers and models, and use planning and refinement flows in the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `5963325b9a4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a71f7f93bb52` · [字段定义](../../DATASET.md)*

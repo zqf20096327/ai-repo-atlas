@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/saeedkolivand/claude-usage-streamdeck-plugin) · [官网](https://claude-usage.iamsaeed.dev/) · 个人维护
 
-**Stream Deck 插件：在按键上实时显示 Claude 用量限额与本地 token/费用**
+**在 Stream Deck 按键上显示 Claude 用量与本地成本**
 
-面向 Elgato Stream Deck 硬件的用量监控插件，服务 Claude Code 用户：一个可配置动作可放到多个按键，分别显示 5 小时/每周/按模型的实时限额百分比、burn rate，或从本地 Claude Code JSONL 转录解析的 token 与费用统计（今日/7 天/会话），历史数据持久化于 ~/.claude-usage/。实时限额通过社区发现的无文档端点 api.anthropic.com/api/oauth/usage 获取，OAuth token 由插件自行刷新并回写。支持多账号 profile、Stream Deck + 拨盘与 Neo infobar；仅运行于 Windows 10+ 与 macOS 12+（需 Stream Deck app 7.6+），Linux 不支持运行插件。费用为估算下界，Pro/Max 显示的是名义等价 API 支出而非真实账单。
+面向 Elgato Stream Deck 硬件的插件，通过读取 Claude Code 的 oauth/usage 端点显示 5 小时会话与每周限额（百分比、环形仪表、重置倒计时、燃尽率），并读取本地 JSONL 转录统计 token 与成本、生成 7 天柱状图。每个按键可配置一种指标，60 秒自动轮询，按键可强制刷新；另输出 stats.json 供 OBS 与脚本使用。运行需官方 Stream Deck app 7.6+（自带 Node 运行时），支持 Windows 10+/macOS 12+，不支持 Linux 运行（但源码构建可在 Linux 进行）；使用前需在本机登录过 Claude Code。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单动作多按键：5h/每周/按模型实时限额、burn rate、token/费用统计
-- token/费用从本地 Claude Code JSONL 转录解析并持久化 7 天历史
-- 每次轮询写出 ~/.claude-usage/stats.json 供 OBS 覆盖层与脚本读取
-- 支持多 Claude 账号 profile 与 Stream Deck +/Neo 的拨盘/infobar 动作
+- 会话/每周/按模型限额仪表与燃尽率预测，超阈值按键闪烁提示
+- 读取本地 JSONL 转录统计 token 与成本，含 7 天柱状图
+- Stream Deck + 触控条拨轮与 Neo infobar 专用动作
+- 每 60 秒写出 stats.json 机器可读文件供 OBS/脚本使用
 
 ## 适用场景
 
-- 在 Stream Deck 按键上实时查看 Claude 5 小时与每周限额余量
-- 跟踪本地 Claude Code 的 token 消耗与估算费用（今日/7 天/会话）
-- 把用量数据接入 OBS 直播覆盖层或自动化脚本
+- 在 Stream Deck 按键上一屏监控 Claude Code 会话与每周限额
+- 跟踪本机 Claude Code 的 token 消耗与美元成本
+- 用 OBS 叠加层展示实时的用量与燃尽率数据
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 用量监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L24: |**Session (5h)**|Limit (live)|`oauth/usage` endpoint (same as Claude Code's `/usage`)|big % + ring gauge + reset c
-> L29: |**Tokens**|Local logs|Claude Code JSONL transcripts on disk|big value (e.g. `1.2M`) + `today` / `7 days` / `sessio
-> L50: Every poll also writes `~/.claude-usage/stats.json` — all profiles' live
+> L3: Stream Deck keys that show your **live Claude usage limits** and your **local
+> L49: Every poll also writes `~/.claude-usage/stats.json` — all profiles' live
+> L55: **To run:** the official Elgato Stream Deck app
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `54ffa493437a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dfce20bc3726` · [字段定义](../../DATASET.md)*

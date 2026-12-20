@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/scverse/acumen) · [官网](https://acumen-skills.readthedocs.io/) · 组织维护
 
-**为 Python 包训练和优化编码 agent 技能的工具包**
+**为 Python 包构建与优化 agent 技能的训练工具包**
 
-acumen 是一个 Python 包，用于为任意 Python 包构建、基准测试和优化 agentic skill——即帮助编码 agent 正确使用该包的简短纯文本指令集。给定包和若干任务，它以类似训练模型的方式迭代训练技能：每个 epoch 中编码 agent 尝试训练任务，acumen 根据其错误重写技能；新版本在留出的验证任务上评分，验证不再提升即停止，最佳版本最终在未触碰的测试集上评估。运行 agent 需要 Claude 或 Codex 后端及相应登录/API key，需 Python 3.12+。
+面向 Python 包维护者的技能开发工具：技能是一组帮助编码 agent 正确使用包的纯文本指令。acumen 仿照模型训练流程迭代生成技能——每轮由编码 agent 尝试训练任务，从其错误中改写技能，在留出的验证任务上评分并按早停规则终止，最优版本最后在测试集上评估。以 pip 包发布，运行后端支持 Claude 或 Codex，需相应 API key 或登录，文档提供入门教程与 API 参考。属 scverse 项目，由 NumFOCUS 财务赞助。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@ acumen 是一个 Python 包，用于为任意 Python 包构建、基准测试和
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- epoch 式技能训练：agent 尝试任务→从错误中重写技能
-- 留出验证集评分与早停机制，最终在测试集上评估
-- 支持 Claude 和 Codex 两种 agent 后端，可按需安装
-- scverse 项目成员，受 NumFOCUS 财政资助
+- 以训练循环方式迭代优化技能：训练/验证/测试三分与早停
+- 从 agent 执行错误中自动改写技能文本
+- 支持 Claude 与 Codex 两种运行后端
+- 随附 arXiv 论文与完整文档教程
 
 ## 适用场景
 
-- 为 Python 包编写让编码 agent 正确调用该包的技能
-- 基准测试技能对不同任务求解成功率的影响
-- 对比有无技能时 agent 使用某包完成任务的表现
+- 为我的 Python 包生成帮助 agent 正确调用的技能
+- 对比带技能与不带技能时 agent 完成包相关任务的成功率
+- 将技能纳入包的发布流程并持续基准化
 
 ## 场景标签
 
-`模型评测` `提示工程` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: `acumen` is a python package to build, benchmark and optimize agentic skills for any Python package.
-> L18: Given a package and a few tasks, `acumen` trains a skill in the same way one would train a model.
+> L19: In every epoch, coding agents attempt the training tasks, and `acumen` learns from the errors they make to rewrite 
 > L43: `acumen` runs its agents with Claude, Codex, or both, and you only need to install the backend you use.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6a6b3b97265b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `72ac6e17d016` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/factorly-dev/factorly) · [官网](https://factorly.com) · 组织维护
 
-**本地 agent 工具链运行时：统一管理工具调用、凭据与治理**
+**给 agent 工具链的本地运行时：管调用、藏凭证、留审计**
 
-Factorly 是面向 AI agent 工具链的本地运行时，用一份配置统一接入 MCP 服务器、REST API 与 CLI 命令，agent 通过单一 MCP 服务器或 CLI 调用已配置的工具。核心机制：从加密 vault 注入凭据，运行时解析 {{vault:KEY}} 引用，agent 只收到工具响应而不接触凭据；内置策略、工作流（逐步策略）、审计日志与 Web UI，可先用 UI 测试工具再开放给 agent。提供 40+ 服务 blueprint（GitHub/Slack/Stripe 等）。以 Go 编写，GPL-3.0 许可。
+以本地运行时形态管理 agent 工具链：用一份配置定义并组合工具，把 MCP server、REST API 与 CLI 命令统一暴露给 agent；调用时从加密 vault 解析凭证引用，agent 只拿到工具响应而不接触密钥；支持按步骤策略的工作流与全量日志审计。内置 40+ 服务蓝图（GitHub、Slack、Stripe 等 41 services 蓝图），提供 Web UI 测试工具。以 brew/npm/pip/go 多渠道分发，Go 实现。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Factorly 是面向 AI agent 工具链的本地运行时，用一份配置统一�
 
 ## 能力要点
 
-- 一份配置统一接入 MCP、REST API 与 CLI 命令
-- 加密 vault 凭据注入，agent 不接触凭据本身
-- 带逐步策略的工作流组合与审计日志
-- 40+ 服务 blueprint，可零配置包裹既有 MCP 服务器
+- 加密 vault 在调用时解析凭证，agent 永不持有密钥
+- 一份配置统一 MCP、REST 与 CLI 三种协议，40+ 蓝图
+- 带逐步策略的确定性工作流组合
+- 全量审计日志与内置治理（策略/日志/vault）
 
 ## 适用场景
 
-- 把分散的 MCP/REST/CLI 工具聚合给 agent 统一调用
-- 给 agent 的工具调用做凭据隔离与权限治理
-- 在 UI 中先测试工具再开放给 agent 使用
+- 让本地 agent 安全调用 GitHub/Slack/Stripe 等服务而不暴露 API key
+- 把已有 MCP server 包一层统一接入与治理
+- 为团队工具调用建立可审计的执行记录
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 基础设施/agent 工具链
 
 ## 证据(README 行号)
 
 > L23: Factorly is a local runtime for agent tool chains. It manages tool calls, injects credentials from an encrypted vau
-> L55: Your agent connects to Factorly as a single MCP server or CLI and sees every tool you've configured. Your agent nev
+> L21: MCP servers, REST APIs, and CLI commands in one config, one UI, one audit log.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2e57f105fb59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `df574df678b8` · [字段定义](../../DATASET.md)*

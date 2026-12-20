@@ -2,9 +2,9 @@
 
 ⭐ 24 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dshakes/compass) · [官网](https://dshakes.github.io/compass/) · 个人维护
 
-**给 AI 编程代理加护栏的本地配置层：预算硬停、命令拦截与自修复 PR 循环**
+**为 Claude Code/Codex/Gemini 编码代理提供护栏、预算上限与自修复 PR 循环的配置层**
 
-面向 Claude Code / Codex / Gemini CLI 的本地优先配置层：在代理运行前拦截危险命令与敏感文件写入，达到美元预算上限（COMPASS_MAX_USD）时在下一次工具调用前硬停会话；对 PR 执行评审、安全检查、测试与双模型交叉审计，并在轮次上限内自动推送修复直至通过，最终停在人工合并门。护栏策略在 CI 中以标注语料评测（61 例基准 + 147 例绕过语料，README 称 100% P/R）。另提供成本路由、供应链 provenance 校验与插件审计命令。通过 Homebrew、git clone 或插件市场安装，替换 ~/.claude 配置为符号链接并先做备份。仓库自标 beta。
+本地优先的配置层，为 Claude Code、Codex 与 Gemini 编码代理提供三类约束：预算硬上限（达到上限后在下一次工具调用前中止会话）、危险命令与密钥写入的前置拦截、以及跨模型审计的 PR 自修复循环（Claude 审查、Codex 与 Gemini 交叉审计，自动推送修复直到检查通过，最终由人工合并）。护栏策略在 CI 中对照标注语料评测（bench/redteam/flow 命令），支持 profile 预设与只允许收紧的仓库级策略。通过 git clone 脚本或 Claude Code 插件市场安装。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 危险命令与敏感写入在执行前拦截，护栏策略经 CI 标注语料评测
 - COMPASS_MAX_USD 预算上限在下次工具调用前硬停会话
-- PR 自修复循环：评审 + 双模型交叉审计 + 自动修复（轮次上限 ×3），停在人工合并门
-- 无遥测、无 curl|sh，安装完全可逆并自动备份原配置
+- PR 自修复循环：审查+安全检查+双模型交叉审计，轮次封顶，人工保留合并权
+- 护栏与红队评测命令（bench/redteam/flow）对照标注语料打分
+- 无遥测、无服务，git pull 更新，发布带 SLSA provenance 校验
 
 ## 适用场景
 
-- 给 Claude Code/Codex/Gemini 代理设置花费上限，防止失控烧钱
-- 拦截 rm -rf / 等灾难性命令与提示注入攻击
-- 让 PR 自动跑评审、安全检查与测试并自我修复到绿再由我合并
-- 安装第三方插件前扫描注入与工具投毒风险
+- 给编码代理设置花费上限，防止无人值守时跑高账单
+- 阻止代理执行 rm -rf 类危险命令或写密钥文件
+- 让 PR 自动接受审查与修复直到检查变绿，再由人工合并
 
 ## 场景标签
 
-`代码审查` `网络安全` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L25: **compass is a local-first config layer for Claude Code, Codex & Gemini that stops your agent from doing three thin
-> L39: Open a PR and compass **reviews it, security-checks it, runs the tests, cross-audits it with two more models — thre
-> L128: **Pick the door that fits — all reversible, version-pinnable, no `curl | sh`.** You need an AI assistant (Claude C
+> L117:  Autonomous SDLC loop: push a PR → Reviewer, Auditor (second model), Security, QA run in parallel → BLOCKING label
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8425cd41f5d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `507e004b5fc8` · [字段定义](../../DATASET.md)*

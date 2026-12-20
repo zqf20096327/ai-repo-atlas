@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/scruge1/stuaim) · 个人维护
 
-**低显存本地模型的命令行 agent harness：项目控制与独立验证**
+**本地低显存模型的 agent 运行框架：持久项目与独立验证**
 
-面向 Linux x86_64 的命令行 harness 与项目控制器，连接既有的本地 OpenAI 兼容模型端点（不内置模型下载）。由 Pi 驱动对话与工具调用，项目级控制器独立检查任务输出后才记录状态；提供源绑定记忆检索、有界上下文、安全恢复与任务看板适配。本地结果上限为 tested 状态，不能自我提升为外部 blessed。附带无需模型/GPU 的离线 SSOT 验证脚本。Windows/macOS 走能力不同的直接安装路径，桌面界面仍在开发中。
+面向低显存本地模型的命令行 agent harness 与项目控制器，通过管理 Pi 助手连接已有的本地 OpenAI 兼容模型端点，提供持久项目、绑定来源的记忆检索、受限上下文与安全恢复。核心机制是独立控制器在记录任务状态前校验输出，本地验证结果上限为 tested、不可自升为 blessed。完整引导脚本目前针对 Linux x86_64 + glibc；Windows/macOS 直装路径能力不同。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 独立控制器在记录前检查任务输出，本地结果封顶为 tested
-- 源绑定记忆检索与有界上下文
-- 连接既有 OpenAI 兼容本地端点，模型下载与安装分离
-- 离线验证脚本 verify_ssot_release.py 无需 GPU 或付费 API
+- 独立控制器在记录状态前校验任务输出（tested/blessed 信任边界）
+- 绑定来源的记忆检索与确定性 Dream 候选审查
+- 接入已有本地 OpenAI 兼容模型端点，模型下载与默认安装分离
+- 离线 SSOT/verifier 门禁与模型无关的任务契约
 
 ## 适用场景
 
-- 在低显存机器上运行有验证边界的本地编码 agent
-- 需要任务输出经独立检查后才记入项目状态的工作流
-- 无模型环境下检验 SSOT/验证器执行路径
+- 在低显存本地硬件上运行带验证的 agent 项目
+- 需要记忆有来源、状态经过校验的长周期任务
+- 以只读方式盘点本机模型文件与 NVIDIA GPU 资源
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: This repository contains the public command-line harness and project controller behind the STUAIM work. The managed 
-> L26: The **complete bootstrap is for Linux x86_64 with glibc**. It attaches to an *existing* local OpenAI-compatible mod
+> L67: **Pi runs the conversation and tools; the project-owned controller decides what the evidence establishes.** An inde
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1471e24425a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1a4df8772a48` · [字段定义](../../DATASET.md)*

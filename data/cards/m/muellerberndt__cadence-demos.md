@@ -2,16 +2,16 @@
 
 ⭐ 22 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/muellerberndt/cadence-demos) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
-**Cadence 学习大脑的示例应用集：演示在线学习与定居机制**
+**在浏览器中实时演示 Cadence 神经网络持续学习的示例集**
 
-muellerberndt 维护的 Cadence 库配套示例仓库，含 7 个演示：Rover Lab（仿真月球车从测量运动中在线适应体模型）、Patch World（浏览器中进化定居大脑）、Atari Arcade（从像素学习 Atari 游戏）、Amen（记录补丁在浏览器合成丛林音乐）、Eyes（单个大脑追踪页面像素中的形状）、Connectome（在实测动物接线上的教学电路）、Robot Arena（零件组装机器人配单个持续大脑对战）。多数演示提供浏览器版本，本地用 Python venv 与 http.server 运行。作者声明项目处于早期研究阶段，示例不完整且随库变动。
+Cadence 神经网络库的示例应用集合：同一套脑设计驱动十余个演示（玩 Freedoom/Tron/Connect Four、机械臂自适应、室内地图记忆、摄像头教学问答等），在浏览器中通过 Pyodide 运行库本体并实时 settles 出动作。每个演示标注其学习机制、运行库版本与证据，并与前馈网络逐项对比（ settlement vs 单次前传、局部修复 vs 反向传播）。README 声明处于早期研究阶段，示例为有界的机制展示而非完整配方。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,15 +20,16 @@ muellerberndt 维护的 Cadence 库配套示例仓库，含 7 个演示：Rover 
 
 ## 能力要点
 
-- 7 个演示分别展示定居、在线学习、进化、记录补丁等机制
-- 多数演示有纯浏览器版本（部分经 Pyodide 运行发布的库本身）
-- 各演示 README 标明所用 Cadence 版本与机制实现
+- 十余个浏览器内实时演示，覆盖游戏、机器人、地图与视觉追踪
+- 每个演示声明其学习规则、运行库版本与对照实验证据
+- 与前馈深度网络的结构化对照表（前传/双向 settle、监督更新/局部修复）
+- 静态站点形式部署，含 SHA-256 哈希清单校验
 
 ## 适用场景
 
-- 研究具身大脑的在线学习与局部修复机制
-- 在浏览器中交互观察大脑定居与预测误差
-- 对比 Cadence 大脑与前馈网络的行为差异
+- 在浏览器里观察一个脑边玩边学的过程
+- 对比 Cadence settle 机制与常规前馈网络的行为差异
+- 按共享标准评估各演示的学习与修复机制
 
 ## 场景标签
 
@@ -36,10 +37,8 @@ muellerberndt 维护的 Cadence 库配套示例仓库，含 7 个演示：Rover 
 
 ## 证据(README 行号)
 
-> L3: Small example applications for Cadence:
-> L104: |Rover Lab|A live body model that adapts from measured motion after a motor bootstrap|The population solver; in th
-> L152: Brains born at server start learn Atari games from the raw screen while you
-> L193: frozen in the page, on the released Cadence wheel in Pyodide.
+> L3:  Cadence live demos: one brain design that sees, moves, plays and keeps learning. A Cadence brain plays the first le
+> L104: |Tron · live|**Strong play, settled in real time.** A deep Cadence brain sees the whole arena and settles on every
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `ead827cfae04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4ea1c8c80f4a` · [字段定义](../../DATASET.md)*

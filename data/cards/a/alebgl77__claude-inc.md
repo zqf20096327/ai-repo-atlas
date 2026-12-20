@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alebgl77/claude-inc) · [官网](https://alebgl77.github.io/claude-inc/) · 个人维护
 
-**围绕用户项目组织虚拟公司的 Claude Code 结构化工作流**
+**为 Claude Code 等 agent 提供 64 份部门技能手册与跨团队任务协调**
 
-以 Claude Code 为宿主的结构化项目工作流插件/CLI：把用户项目组织成一家虚拟公司，CEO/CTO/CAIO 三名同级高管将项目简报拆解为工作流，委派给 9 个部门（64 份技能手册即员工角色），生成本地任务契约与决策记录，提交文件记录 SHA-256 哈希并由不同部门评审，可跨会话恢复。提供 Claude Code 插件安装、curl/git clone 安装脚本（Windows 用 .NET 编译 company.exe），依赖 Bash 与 Python 3.9+。评审检查哈希与门槛但不运行测试、不判断工作质量。
+以 Claude Code 插件（orgware 命名空间）、CLI（company 命令）与浏览器路径三种形式分发：九个部门、64 份技能手册定义角色与指令，CEO agent 将简报转为任务并跨团队协调，项目工作区以 JSON 记录任务契约与决策历史；提交记录文件 SHA-256 哈希，review 要求文件不变；impact 命令本地计算变更波及，无模型调用。最新发布版 v1.5.1 含 8 部门 54 手册，main 分支的 Growth 与 CAIO 为未发布内容。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- CEO/CTO/CAIO 同级高管与 9 部门、64 份技能手册的虚拟公司结构
-- 任务契约 + SHA-256 文件哈希 + 不同部门评审的证据流程
-- 跨会话从本地项目工作区恢复（company project start）
-- 可选 review harness：light/balanced/deep 限制每任务 2/3/5 次提交
+- 九部门 64 份技能手册，CEO agent 协调跨团队任务
+- 项目工作区记录任务契约，提交与验收基于 SHA-256 文件哈希
+- company project impact 本地计算变更影响，无需模型调用
+- 可选 harness 提供分阶段评审门与提交次数上限
 
 ## 适用场景
 
-- 让 AI 按部门分工推进产品或业务项目并留存决策记录
-- 跨会话恢复项目状态继续未完成工作
-- 对需要评审关卡的项目工作启用有界评审循环
+- 用一份简报让 agent 团队生成并跟踪发布计划
+- 在 Claude Code 中按部门手册执行预算检查、设计评审等任务
+- 决策变更后排查哪些已验收工作需要复核
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: The 64 employees are **skill manuals**, not 64 processes running in the
-> L25: background. Claude Code supplies the active assistant session, native agent
-> L44: **Claude Code plugin**: install in Claude Code, then open your project folder:
+> L19: Claude Code provides the session, agent tools, model and permissions.
+> L187: profile. `start` launches a real Claude Code session in that project with the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `10ddf357ad8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `80fee5ec3dee` · [字段定义](../../DATASET.md)*

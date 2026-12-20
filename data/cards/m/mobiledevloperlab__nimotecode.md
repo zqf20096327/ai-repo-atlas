@@ -1,10 +1,10 @@
 # mobiledevloperlab/nimotecode
 
-⭐ 22 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护 · 中文 README
+⭐ 22 · JavaScript · 推送 2026-12-15 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护
 
-**Android/iOS 移动 IDE：编辑器、SSH、Git 与 AI 编码代理**
+**面向开发者的 Android/iOS 移动 IDE：SSH、编辑器、终端、Git 与 AI Agent**
 
-面向手机与平板的移动开发工作区：本地或经 SSH 编辑远程项目、终端、Git 状态/diff/分支查看与 Early Access 的提交推送、LSP 诊断与调试，以及在支持的 Android 设备上通过 PRoot 运行免 root Ubuntu。AI 功能为可选项：AI Chat（自带 API key）、内置 Agent 与 MCP 工具服务器、经 SSH 运行 Claude Code/Codex CLI。商业闭源应用，本仓库仅存放文档与教程；高级功能通过 Early Access 提供，AI 模型访问与 token 不包含在内。
+NimoteCode 是运行在 Android、iPhone 和 iPad 上的移动 IDE，支持本地与 SSH 项目：提供文件浏览编辑、终端、Git 状态与 diff 查看，并提供四种工作区模式（IDE、AI、Terminal、Host）。AI 部分为可选能力：AI Chat、内置 Agent、MCP 工具与外部 ACP Agent，用户接入自己的模型账户；也可通过 SSH 运行主机上已安装的 Agent CLI。Host 服务支持断开后恢复托管会话。安装来自 Google Play 与 App Store；Host 会话、部分高级功能需 Pro。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地编辑 + SSH 远程开发 + 免 root Ubuntu（PRoot，Android 8+ ARM64/x86_64）
-- 内置 AI Agent、MCP 工具服务器（Early Access，每次工具调用需批准）
-- AI Chat 连接用户自有 AI provider 与 API key，模型访问不随应用提供
-- 通过 SSH 终端运行 Claude Code / Codex CLI（需自行安装，不随附）
+- 四种模式：IDE、AI 协作、终端、Host 远程恢复
+- Android 本地 Linux（PRoot Ubuntu，免 root）
+- 内置 Agent 支持 MCP 工具与工具调用审批
+- 接入自有模型 provider，外部 ACP Agent 兼容
 
 ## 适用场景
 
-- 在手机/平板上编辑本地或 SSH 远程项目并查看 Git diff
-- 在外出场景让内置 Agent 完成有边界的代码修改任务
-- 在 Android 设备上运行 Linux 脚本与命令行工具
+- 在手机/平板上继续开发电脑上的 SSH 项目
+- 委托 Agent 修改文件并运行项目检查
+- Android 设备免 root 进行本地 Linux 开发
+- 断开后回到主机上仍在运行的 Agent 会话
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L21:  Free to start. AI setup is optional. Commercial, closed-source app · Official documentation and community resource
-> L101: - **Work with AI:** ask about code, delegate a bounded task to the built-in Agent, or use compatible agents on you
-> L125: **Free to start, with advanced workflows through Early Access:** Free includes local, SSH and Android Local Linux 
+> L27: NimoteCode is a **mobile IDE for local and SSH projects**. Browse source files, make an edit, run project commands 
+> L44: |**Work with AI in context**|AI Chat, the built-in Agent, MCP tools and compatible external ACP agents.|
+> L119: Local Linux is unavailable on iPhone and iPad; use an SSH host for development commands. Git, LSP, debugging, Task
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `eb170db5af8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6a9a4e8b429b` · [字段定义](../../DATASET.md)*

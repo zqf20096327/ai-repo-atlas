@@ -2,34 +2,35 @@
 
 ⭐ 27 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bigduu/Nova) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**Rust 单二进制 MCP 服务器：让 MCP agent 操作真实 macOS/Windows 桌面**
+**Rust 编写的 computer-use MCP 服务器：让 MCP agent 操作真实桌面**
 
-以单个 Rust 二进制提供的 computer-use MCP 服务器，向 Claude Desktop、Cursor、Codex 等 MCP 客户端暴露截图、原生 OCR、键鼠输入、剪贴板、窗口控制与 Accessibility/UIA 操作，支持 stdio 与 HTTP 传输。先读取 AX/UIA 控件树再点击，点击坐标从截图像素空间映射回屏幕；macOS 需屏幕录制与辅助功能权限。附带 nova agent/nova live 命令：经 Bamboo 主机做文本或视觉规划，执行前需终端输入 yes 确认，每个动作重新校验窗口与控件，拒绝过期快照，不自动重试点击。
+单一 Rust 二进制、无需 Python 运行时，为 Claude Desktop、Cursor、Codex 等 MCP 客户端提供 macOS 与 Windows 的截图、原生 OCR、键盘鼠标输入、剪贴板、窗口控制及 Accessibility/UIA 操作。采用“先读后点”机制：读取 AX/UIA 控件树与逐窗口截图，点击坐标在截图像素空间计算后映射回屏幕。内置 Model center 支持自定义 OpenAI 兼容 API、本地模型下载与校验，并提供浮动桌面助手、语音输入与 nova agent 工具规划（含逐操作确认）。本地模型不支持 nova agent 的工具规划。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单 Rust 二进制，无 Python 运行时，stdio 与 HTTP 传输
-- AX/UIA 读取先行，截图像素坐标映射回屏幕
-- 完整 Unicode 键盘输入，含中日韩与 emoji
-- 每步执行需终端 yes 确认，拒绝过期快照，不自动重试点击
+- Accessibility/UIA 优先的桌面控制，拒绝过期快照，batch_actions 上限 64 步
+- 本地模型管理：下载、断点续传、SHA-256 校验，Qwen/Dexter/VLX 本地推理预览
+- 离线 Whisper 语音输入（需 --features local-speech 并自备 ggml 模型）
+- nova agent 支持 --list-tools 检视工具、--execute 逐步确认执行
 
 ## 适用场景
 
-- 让 MCP agent 在真实桌面应用中截图、点击与输入
-- 通过自然语言指令驱动本地窗口内的按钮操作流程
-- 在私有数据敏感场景用 --local-only 保持任务与图像在本机
+- 让 MCP 客户端在真实 Mac/Windows 应用上执行点击、输入与窗口操作
+- 本地运行小模型做窗口控件定位与目标校验预览
+- 通过浮动助手用自然语言启动应用或搜索
+- 用 nova agent 以自然语言查询日历等已接入的 MCP 服务
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d37fba275b04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `b7c02fd91604` · [字段定义](../../DATASET.md)*

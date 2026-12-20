@@ -1,16 +1,16 @@
 # Daily-Nerd/daimon
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Daily-Nerd/daimon) · [官网](https://daily-nerd.github.io/daimon/) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Daily-Nerd/daimon) · [官网](https://daily-nerd.github.io/daimon/) · 个人维护
 
-**AI 编码代理的会话记忆工具：会话末写检查点，会话初生成简报**
+**为 AI 编码 agent 提供跨会话记忆：存档并生成简报**
 
-面向 Claude Code、Codex、Kimi Code、Windsurf、Gemini CLI 等 AI 编码代理宿主的记忆工具。会话结束时写入认知检查点，下次会话开始时自动注入一份可快速浏览的续接简报，使代理从先验状态恢复。每条记忆标注信任类别（逐字引用/推断），逐字项锁定原文不改写；提供全文检索 recall、溯源检查 why、代码锚点 anchor、否定知识台账 refute、可选的团队记忆（git 远端镜像）与离线签名收据。无嵌入、无图数据库、无必需守护进程，按项目存 JSON 加 SQLite FTS5 索引。以 pip/uv 安装的 CLI 与 Claude Code 插件形式提供。
+安装到 Claude Code/Codex/Kimi Code 等编码 agent 宿主后，会话结束时通过 hook 读取会话记录，用 claude CLI 或任意 OpenAI 兼容端点生成检查点，保存已定决策与未结事项；下次会话开始时自动注入简报。每条记忆带 trust class：verbatim 条目钉定原文不可改写，inferred 条目允许演化，另有独立的多会话佐证计数。本地存 JSON 与 SQLite FTS5 索引，无外部记忆后端与常驻进程； recall/why/heal/anchor 等 CLI 提供检索、溯源与修复。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 会话末写检查点、会话初注入续接简报
-- 逐字/推断双信任类别，逐字项不可被改写或截断
-- recall 全文检索、why 溯源检查、anchor 代码锚点、refute 否定知识台账
-- 无嵌入/图数据库/必需守护进程，按项目 JSON + SQLite FTS5，离线优先
+- 会话结束存检查点、会话开始自动注入简报
+- verbatim/inferred 信任分级与佐证计数（≈ corroborated ×N）
+- daimon recall 全文检索、why 溯源、heal 自动重试
+- 无 embeddings、无图数据库、无必需 daemon，离线优先
 
 ## 适用场景
 
-- 跨会话恢复 AI 编码代理的工作上下文
-- 检索与审计代理历史决策及其出处
-- 小团队通过 git 远端共享代理记忆（可选项）
+- 让编码 agent 在新会话继续上次的决策与进度
+- 跨多天项目跟踪哪些决策已被推翻
+- 审计某条记忆的出处与字节完整性
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: Your agent forgets everything between sessions. Daimon writes a small cognitive checkpoint when a session ends and 
-> L85: - **Trust-classed, quote-pinned memory:** every briefing item is marked verbatim (exact quote, immutable everywhere
+> L10: > Daimon gives your coding agent a memory of its past sessions. When a session ends, it saves what was decided and 
+> L12: **What you do:** install it once. On Claude Code the plugin registers the hooks itself. On Codex and Kimi Code you 
+> L101: - **Trust-classed, quote-pinned memory:** every briefing item is marked verbatim (exact quote, immutable everywher
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `9c8c4f70d971` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `682547dbf954` · [字段定义](../../DATASET.md)*

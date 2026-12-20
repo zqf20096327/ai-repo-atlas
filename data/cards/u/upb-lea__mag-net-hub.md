@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/upb-lea/mag-net-hub) · 组织维护
 
-**磁性元件认证模型工具包：预测功率损耗与 H 波形**
+**给电力电子工程师提供 MagNet 挑战赛认证磁元件模型工具包**
 
-统一接口托管 MagNet Challenge 2023/2025 的认证模型，面向电力电子变换器设计场景：损耗模型接收周期性 B 波形、频率、温度与材料，输出标量功率损耗估计（及可选 H 波形）；序列到序列模型根据过去 B/H 样本预热窗口、未来 B 序列与温度预测未来 H 序列，可处理变长波形。模型以带预训练系数的可执行代码提供，不做训练。限制：仅支持稳态、无变化直流偏置，训练数据来自固定尺寸环形铁氧体，序列模型固定 16 MHz 采样率且超出训练范围会告警。以 Python 包形式提供，推荐 Python 3.13。
+统一接口托管 MagNet Challenge 2023 与 2025 的认证磁元件模型：损耗模型接受周期 B 波形、频率、温度与材料，输出功率损耗标量及可选 H 波形；序列模型由过去 B/H 样本窗口加未来 B 序列预测未来 H 序列。模型以已训练系数的可执行代码分发，项目本身不含训练流程。仅支持稳态、无变化直流偏置；训练数据来自固定尺寸环形铁氧体测量。通过 pip 或源码安装，支持 uv 依赖管理。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 损耗模型：输入周期 B 波形/频率/温度/材料，输出功率损耗估计与可选 H 波形
-- 序列到序列模型：从 B/H 预热窗口预测未来 H 波形，支持变长输入
-- 模型自带预训练系数，无需训练即可推理
-- 覆盖 3C90/N87/N49 等十余种铁氧体材料
+- 统一 API 托管两届 MagNet Challenge 共 5 个认证模型
+- 损耗模型支持 15 种铁氧体材料
+- 序列模型接受任意长度波形，固定 16 MHz 采样率假设
+- 训练范围外自动发出 OutOfTrainingRangeWarning
 
 ## 适用场景
 
-- 功率变换器设计中估算磁性元件损耗，作为数据手册的补充
-- 根据 B 波形预测 H 波形用于磁件特性分析
-- 复现或使用 MagNet Challenge 的认证模型结果
+- 电力变换器设计中补充数据手册估算磁芯损耗
+- 从 B/H 波形数据预测未来 H 序列
+- 按材料与模型键快速调用认证模型对比结果
 
 ## 场景标签
 
- · 领域:电力电子/磁件建模
+ · 领域:电力电子/磁性元件建模
 
 ## 证据(README 行号)
 
 > L6: This repository provides a unified interface for certified magnetic component models from both the MagNet Challenge 
 > L9: - **Loss models** accept a periodic $B$ waveform, frequency, temperature, and material to produce a scalar power los
-> L10: - **Sequence-to-sequence models** predict a future $H$ sequence directly from a short warmup window of past $B$ / $
+> L60: Models are provided as executable code with readily trained coefficients.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `344c5c4a4f67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `844ada2ef3db` · [字段定义](../../DATASET.md)*

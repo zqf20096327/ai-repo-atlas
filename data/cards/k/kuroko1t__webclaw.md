@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kuroko1t/webclaw) · [官网](https://github.com/kuroko1t/webclaw) · 个人维护
 
-**运行在真实 Chrome 中的 WebMCP 浏览器 agent，供 MCP 客户端调用**
+**MCP 浏览器代理：让 Claude/Cursor 等 MCP 客户端操控真实 Chrome**
 
-由 Chrome 扩展 + MCP 服务器（WebSocket 桥接）组成的浏览器自动化工具：MCP 客户端（Claude Desktop/Code、Cursor、VS Code Copilot、Windsurf）通过 21 个 MCP 工具（navigate/click/type/screenshot 等）控制用户已登录的真实 Chrome。页面以带 @ref 标签的紧凑无障碍树形式呈现给模型，不依赖像素坐标或 CSS 选择器；支持发现并调用页面声明的 WebMCP 工具（原生 WebMCP 需 Chrome 146+），最多同时运行 10 个 MCP 服务器实例。安装方式为 npm 包（npx webclaw-mcp）配合手动加载扩展，或 pnpm 源码构建。
+由 Chrome MV3 扩展与 MCP 服务器（npm 包 webclaw-mcp）组成的浏览器自动化工具：MCP 服务器经 WebSocket 将工具调用转发到用户真实 Chrome 中运行的扩展，内容脚本读取页面并生成带 @ref 标签的紧凑可访问性树，AI 客户端据此调用 navigate/click/type 等工具完成操作，无需像素坐标或 CSS 选择器。提供 21 个工具，覆盖页面交互、标签页管理、导航与 WebMCP 工具发现调用；支持最多 30 个服务器实例并行。安装方式为 npm/npx 运行 MCP 服务器加 Releases 下载扩展，或源码 pnpm 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以 Chrome 扩展形式运行于真实浏览器，保留用户登录态与 cookies
-- 页面以带稳定 @ref 标签的紧凑无障碍树供模型读取与操作
-- 21 个 MCP 工具覆盖页面交互、标签页管理与导航
-- 原生 WebMCP 工具发现与调用（Chrome 146+ navigator.modelContext）
+- 以 Chrome 扩展形式运行在用户真实浏览器中，复用登录会话与 cookies
+- 页面理解基于 @ref 可访问性树，AI 按标签选择元素操作
+- 提供 21 个 MCP 工具，含 WebMCP 页面工具发现与调用
+- 自动扫描端口 18080–18109，支持最多 30 个 MCP 服务器实例并行
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP 客户端在已登录的真实 Chrome 中执行网页操作
-- 在个人生产力、开发、测试场景中自动化浏览器任务
-- 多会话并行：同时运行最多 10 个 MCP 服务器实例
+- 让 Claude Desktop 或 Claude Code 通过对话自动化网页操作
+- 在已登录的浏览器会话中由 AI 客户端代为填表、上传文件、点击
+- 开发测试中批量操控页面或调用页面声明的 WebMCP 工具
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: A **WebMCP-native** browser agent that runs inside your real Chrome — control it from Claude, Cursor, and any MCP cl
-> L113: 1. The AI calls MCP tools (`navigate_to`, `page_snapshot`, `click`, ...)
+> L21: WebClaw runs as a **Chrome extension**, so it sees exactly what you see — cookies, logins, extensions, and all. No 
 > L114: 2. The MCP server forwards requests to the Chrome extension via WebSocket
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `80619d2b5795` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3a7a7a6caf70` · [字段定义](../../DATASET.md)*

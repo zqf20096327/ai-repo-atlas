@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · 推送 2026-12-17 · [GitHub](https://github.com/mrexodia/logging-proxy) · 个人维护
 
-**记录 LLM 流量的反向/正向代理，附只读 Web 查看器**
+**记录 LLM 请求/响应流量的反向代理与 HTTP 代理**
 
-Go 编写的 HTTP 代理工具：同一二进制可启动基于路由规则的反向代理与支持 MITM 解密 HTTPS 的正向代理，完整捕获请求/响应（含 WebSocket 帧、SSE 事件）到 .bin 与 JSONL 日志。路由可注入/校验后端 API 凭证（如 OpenRouter key），支持上游 SOCKS 代理、include/exclude 主机过滤。另提供只读 Web UI 与 GET HTTP API，用于实时检索、分页浏览与下载历史流量；仅接受 loopback 监听地址。通过 go run 源码运行，含 Windows 独立构建命令与旧格式元数据迁移脚本。
+用 Go 编写的 HTTP 代理工具，同一二进制可运行两种监听器：基于 server/routes 配置的反向代理，以及可作 HTTP_PROXY 使用的正向代理（含 HTTPS MITM 解密）。请求与响应流量完整落盘为 JSONL/JSON 元数据与二进制流文件；配套只读 Web UI 与 HTTP API 可实时检索历史请求、解码 SSE 与 WebSocket 帧。路由支持注入/校验 API key，配置支持环境变量与 .env 文件解析，不支持热重载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 编写的 HTTP 代理工具：同一二进制可启动基于路由规则的�
 
 ## 能力要点
 
-- 反向代理 + 正向代理双监听，MITM 解密记录 HTTPS 请求/响应体
-- 路由级凭证注入与客户端凭证校验（backend_key/client_key）
-- 只读 Web UI：实时请求流、SSE/WebSocket 帧检查、原始文件下载
-- GET 只读 HTTP API 提供历史检索、文件分页下载与 SSE tail
+- 同一二进制提供反向代理与正向代理两种监听器，HTTPS 支持 MITM 解密记录
+- 路由可注入后端凭证并校验多个客户端 key（client_keys 白名单）
+- 只读 Web UI 实时展示请求头/体、SSE 事件与 WebSocket 帧检查
+- MITM 自动生成 CA 层级，叶子证书 24 小时过期并含 CRL 分发点
 
 ## 适用场景
 
-- 调试 LLM API 调用时查看完整请求与响应内容
-- 记录并审计通过代理的第三方 API 流量
-- 检查客户端的 SSE 流与 WebSocket 通信内容
+- 在本地与 LLM API 之间代理流量并完整记录请求/响应用于排查
+- 为团队内的 LLM API 访问做 key 分发与吊销管理
+- 事后检索历史 LLM 调用的头、体与流式事件
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Go 编写的 HTTP 代理工具：同一二进制可启动基于路由规则的�
 ## 证据(README 行号)
 
 > L3: HTTP proxy tooling for capturing full request/response traffic.
-> L33:   openrouter:
+> L7: 1. **Reverse proxy** from `server:` + `routes:`
+> L8: 2. **Forward proxy** from `proxy:` for `HTTP_PROXY` / `HTTPS_PROXY`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `b18016a7821f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2b0f814dc434` · [字段定义](../../DATASET.md)*

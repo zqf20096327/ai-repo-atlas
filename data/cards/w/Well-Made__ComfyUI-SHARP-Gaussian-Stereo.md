@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo) · 个人维护
 
-**ComfyUI 节点：单图生成高斯泼溅并在立体查看器中检视**
+**ComfyUI 节点：单图生成 3D 高斯泼溅并立体预览**
 
-独立的 ComfyUI 自定义节点包，运行 Apple 的 SHARP 单图视图合成模型，将输入照片导出为 .ply 高斯泼溅文件，并内置支持 Parallel/Toe-in 立体与单目模式的交互式查看器，提供焦距、泼溅尺寸、感知深度等控制。节点自动从 Apple 的 Hugging Face 仓库下载约 2.7 GB 权重；权重许可证限定研究用途，排除商业使用。包本身以 GPL-3.0 分发，不含 Python、PyTorch、CUDA 与模型权重，需已有 CUDA GPU 的 ComfyUI 环境。
+独立 ComfyUI 自定义节点包，调用 Apple SHARP 单图视图合成模型，从一张照片生成 3D Gaussian Splat，也可直接预览已有 SPLAT 输入或 PLY/SPLAT/KSPLAT/SPZ 文件而不运行模型。内置交互式立体/单目查看器，支持相机模式、splat 尺寸、感知深度、Dolly Zoom 等控制，可导出 PLY/SPZ/KSPLAT，并输出原生 IMAGE 与 SPLAT。运行需已安装的 CUDA GPU 版 ComfyUI，checkpoint 约 2.7 GB 首次使用时自动下载；批量处理限制为每次 1 张。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单张照片推理生成 3D 高斯泼溅并导出 .ply
-- 交互式立体查看器：Parallel/Toe-in 双目与单目视图切换
-- 查看器侧实时调节泼溅尺寸与感知深度，无需重跑推理
-- 自动从官方 apple/Sharp 仓库下载检查点（约 2.7 GB）
+- 调用 Apple SHARP 模型从单张图像生成 3D Gaussian Splat
+- 独立实现，不依赖 ComfyUI-Sharp、ComfyUI-GeometryPack 等包
+- 交互式立体查看器：Parallel/Toe-in 模式、深度缩放与 Dolly Zoom
+- 支持 PLY/SPZ/KSPLAT 导出与原生 SPLAT 输入直读预览
 
 ## 适用场景
 
-- 把一张照片在 ComfyUI 里转成可交互的 3D 泼溅预览
-- 用立体（红蓝/双目）方式查看单图生成的近视角场景
-- 在 ComfyUI 工作流中对比不同焦距与精度设置的重建结果
+- 把单张照片转成可交互查看的 3D 高斯泼溅场景
+- 在 ComfyUI 工作流中预览和导出已有 SPLAT/PLY 文件
+- 调节深度与相机参数生成立体（side-by-side）图像
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: The package runs Apple's SHARP model on a ComfyUI image and exports the predicted scene as a `.ply` Gaussian Splat. 
-> L15: - Standalone implementation: no runtime dependency on `ComfyUI-Sharp`, `ComfyUI-GeometryPack`, `comfy-env`, or `com
-> L40: - A working ComfyUI installation with a CUDA-capable GPU and its supported PyTorch build.
+> L3: A standalone ComfyUI custom-node package for generating a 3D Gaussian Splat from a single photograph or previewing a
+> L9: The package can run Apple's SHARP model on a ComfyUI image, or accept an existing native ComfyUI `SPLAT` input / Gau
+> L11: SHARP is a **single-image view-synthesis model**, not a full scene-generation or multi-view reconstruction system. 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `077b5f33fd27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f8885a55da64` · [字段定义](../../DATASET.md)*

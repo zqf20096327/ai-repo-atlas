@@ -2,9 +2,9 @@
 
 ⭐ 178 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/liampetti/fulloch) · 个人维护
 
-**全本地家庭语音助手：语音控制家居、笔记与联网搜索**
+**全本地家庭语音助手：离线对话控制家居、笔记与搜索**
 
-以 Docker 容器运行在自有机器上的离线优先语音助手，通过浏览器仪表盘或语音卫星设备交互。语音识别、语音合成、对话与事实记忆均在本地处理；常见家居命令经 HassIL 本地快速路径跳过语言模型，复杂请求交给本地 LLM agent。可读写并语义检索 Obsidian 笔记、通过自托管 SearXNG 获取带来源的回答、连接 Spotify，并经 Home Assistant/HACS 控制灯具、门锁、媒体等设备。README 声明本项目由 AI 编码工具辅助开发。
+以 Docker 镜像分发的自托管语音助手，默认离线运行，语音、笔记、事实与对话历史留在本机。提供浏览器仪表盘与语音卫星两种使用方式，支持多轮上下文与唤醒词打断。通过 HassIL 快速路径让常见指令不经语言模型即时执行；复杂请求交给可配置的本地或 OpenAI 兼容端点模型。集成 Obsidian 语义笔记检索、Home Assistant 设备控制与 HACS 自动化、SearXNG 搜索摘要、Spotify 播放。按 GPU 容量提供 Max/Lite 五档模型预设，Lite 档无需 GPU。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地处理语音、笔记、事实记忆与对话历史，默认离线运行
-- HassIL 快速命令路径支持多语言即时家居控制，无需等待语言模型
-- Obsidian 语音读写与语义检索，记忆跨重启持久化
-- 自托管 SearXNG 提供带来源摘要，支持后台深度研究队列
+- CPU/GPU 两套 Docker 镜像，五档预设按显存容量选择模型
+- HassIL 快速路径：常见命令跳过语言模型即时执行
+- Obsidian 仓库语音读写与语义搜索，记忆跨重启持久化
+- 支持 Ollama、LM Studio 等 OpenAI 兼容端点并自动故障转移
 
 ## 适用场景
 
-- 在家中用自然语言控制 Home Assistant 的灯光、门锁与媒体
-- 通过语音读写和检索 Obsidian 笔记
-- 在本地数据不出设备的前提下使用语音助手
-- 用语音卫星在多个房间进行对话与定时任务
+- 在家庭局域网内离线语音控制灯光、门锁、窗帘与媒体
+- 通过语音对 Obsidian 笔记进行检索、追加与事实记忆
+- 为 Home Assistant 配置主动播报与定时研究任务
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: _The **Ful**ly **Loc**al **H**ome Voice Assistant, a private voice layer for your notes, your home, and the web._
-> L22: - **Smart-home control** - control Home Assistant lights, locks, covers, climate, media, calendars, todos, weather,
 > L20: - **Local processing** - speech, notes, facts, and conversation history stay on your machine unless you enable an i
+> L22: - **Smart-home control** - control Home Assistant lights, locks, covers, climate, media, calendars, todos, weather,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `71d801785f2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `623c1993c9f0` · [字段定义](../../DATASET.md)*

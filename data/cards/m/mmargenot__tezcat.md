@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/mmargenot/tezcat) · 个人维护
 
-**Obsidian 插件：用 AI 嵌入索引笔记库并联想式检索**
+**Obsidian 插件：随写作在面板中召回库内相关段落**
 
-面向 Obsidian 用户的笔记索引与检索插件：以 AI 嵌入向量对 vault 建库，在写作时以 remembrance agent 方式浮现相关笔记与片段，支持向量检索与向量+全文的混合检索。结果可用于插入链接、插入内容或打开来源页面。本地运行依赖 Ollama（推荐，支持 Nomic Embed v1.5 与 BGE M3），也可用 OpenAI 嵌入（非本地，可能产生费用）。安装途径为 Obsidian 社区插件市场或克隆源码 npm 构建。
+以 Obsidian 插件形式提供的「remembrance agent」：写作时根据光标附近文本，从笔记库其他位置检索相关段落，支持插入文本、插入链接、在上下文中打开等操作。默认使用 BM25 关键词检索，无需联网；可选语义与混合检索（RRF 融合），通过任何 OpenAI 兼容 embeddings API 的本地或云端服务实现。索引存储在设备本地 IndexedDB，可随时重建；无遥测。2.0 版要求 Obsidian 1.11.4 及以上，语义搜索需自行启用并配置嵌入服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 嵌入向量索引 vault，写作时浮现相关笔记与片段级内容
-- 支持朴素向量检索与向量+全文混合检索
-- 本地运行支持 Ollama（Nomic Embed v1.5、BGE M3），可选 OpenAI 嵌入
-- 检索结果可插入链接、插入文本或跳转来源页面
+- BM25 关键词检索为默认路径，零网络请求
+- 可选语义/混合检索，支持 Ollama、LM Studio、llama.cpp 等本地或云端 OpenAI 兼容 embeddings 端点
+- 自动过滤模板样板与库内常见措辞
+- 索引存于本地 IndexedDB，可重建，无遥测
 
 ## 适用场景
 
-- 写作时自动联想 vault 中相关的笔记与片段
-- 在 Obsidian 内对个人知识库做语义检索
-- 用本地 Ollama 模型嵌入，避免云端嵌入费用
+- 写作时自动召回库内相关笔记片段并插入或链接
+- 不离开编辑器的本地全文/语义搜索
+- 隐私敏感场景下用本地嵌入服务做语义检索
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Tezcat is an Obsidian plugin that indexes your thoughts. It uses a aritificial intelligence (AI) embedding vectors t
-> L9: This tool works best with Ollama in the current state. It frequently makes calls to generate embeddings and search i
+> L3: Tezcat is a remembrance agent for Obsidian. As you write, it shows passages from elsewhere in your vault that relate
+> L7: Keyword search with a bm25 index is enabled by default and requires no network connection. Semantic and hybrid searc
+> L26: - **Semantic search (optional).**: Semantic embedding vectors are computed from fragments of notes in your vault, u
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0ea7fb4d69f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fb6b84c3b23a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/flyingrobots/graft) · [官网](https://www.npmjs.com/package/@flyingrobots/graft) · 组织维护
 
-**给编码 agent 提供最小结构化代码视图的上下文治理工具**
+**给编程 agent 的上下文治理器：按结构化视图供给代码**
 
-Graft 位于 AI 编码代理与文件系统之间，按策略返回最小结构正确视图：小文件返回全文，大文件返回基于 Tree-Sitter AST 的结构大纲（函数签名、类层级、行范围），二进制/密钥/锁文件直接拒绝并附机器可读原因码。工具响应携带字节消耗与策略决策回执，供 agent 自调节和运维审计。提供 CLI、MCP（repo-local stdio 与 daemon 两种运行时）、进程内 API 三种入口，通过 npx 安装运行。
+Graft 位于 agent 与代码仓库之间，执行读取策略：小文件返回全文，大文件返回 Tree-Sitter AST 摘要加跳转表，对机密、二进制、锁文件与构建产物直接拒绝；每次响应附带计量回执。它将符号、引用与提交历史索引进隔离的 sidecar 图，提供符号级 blame、churn、死代码检测与 PR 审查。以 MCP 服务器、CLI/git 子命令、TypeScript 库三种形态提供，支持 TS/JS、Python、Rust、Go 等语言，面向使用 AI 编程 agent 的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Graft 位于 AI 编码代理与文件系统之间，按策略返回最小结构�
 
 ## 能力要点
 
-- 基于 Tree-Sitter AST 的结构大纲，覆盖 JavaScript/TypeScript/Rust/Python/Go/GraphQL/JSON/TOML/YAML/Markdown 等
-- 工具响应携带版本化 _schema 元数据与决策回执（bytes consumed/avoided、session depth）
-- WARP 结构化历史层：查询 git 历史中的符号增删改名，不向上下文倾倒源码
-- GovernorTracker 会话治理：检测失控工具循环、后期大读取等反模式
+- 治理式读取：按阈值返回 AST outline 并附字节计量回执
+- 机密/锁文件/构建产物硬拒读与读取预算、会话深度上限
+- sidecar 图存储符号级历史，支持 blame/churn/死符号/PR 审查
+- 三种入口：MCP 服务器（含多仓库 daemon）、CLI、TypeScript 库
 
 ## 适用场景
 
-- 让编码 agent 读取大型仓库时不塞满上下文窗口
-- 多 agent 共享 daemon 会话时隔离各 agent 的工作图
-- 审计 agent 会话的上下文消耗与读取策略决策
-- 查询代码库 git 历史中的结构性变更（符号增删改名）
+- 限制 coding agent 的上下文消耗，避免整文件倾倒
+- 对 PR 做符号级结构与破坏性变更审查
+- 多仓库/多 worktree 环境下共享常驻索引服务
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码基础设施
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: A context governor for coding agents. Graft enforces read policy so agents consume the smallest structurally correct
-> L52: Graft exposes capabilities through three official product entry points: CLI, MCP, and API. MCP has two runtimes: re
+> L3: **A context governor for coding agents.** Graft enforces read policy so agents consume the smallest structurally cor
+> L16: 4. **Three Native Surfaces** — Use Graft as an **MCP server** (repo-local or shared multi-repo daemon), a **CLI / `
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2ed3b03015a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bdbd74d42d9e` · [字段定义](../../DATASET.md)*

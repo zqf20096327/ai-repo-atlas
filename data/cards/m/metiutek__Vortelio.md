@@ -1,17 +1,17 @@
 # metiutek/Vortelio
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://vortelio.netlify.app/) · 组织维护
+⭐ 24 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://vortelio.netlify.app/) · 个人维护
 
-**本地多模态 AI 平台：单二进制运行 LLM/图像/语音/视频/3D 模型**
+**本地离线运行 LLM/图像/语音/视频/3D 模型的单二进制 AI 平台**
 
-Go 单二进制加内置 Web UI 的自托管离线 AI 平台，覆盖 GGUF LLM 运行（llama.cpp 后端自动安装更新）、Stable Diffusion/FLUX 图像生成、Whisper 语音转写、Kokoro/Bark TTS、视频与 3D 生成，并集成 CrewAI 多智能体编排和终端编码代理。提供 OpenAI 兼容与 Ollama 兼容 API，可作 OpenAI SDK/LangChain 的 base_url 直接替换；支持 CUDA/ROCm/Metal/CPU 自动检测、后台服务与自动更新。经 uv/PyPI、Windows 安装包或源码构建安装。
+以单个 Go 二进制加内置 Web UI 的形式，在本地运行多模态模型：LLM 走 llama.cpp/GGUF 后端，图像用 diffusers（Stable Diffusion/SDXL/FLUX），语音用 faster-whisper 与 Kokoro/Bark，另有视频与 3D 生成。暴露 OpenAI 兼容与 Ollama 兼容 API，可将云端 API 作为代理。内置 CrewAI 多 agent 编排与终端编码 agent。安装依赖 uv，支持 Windows 安装包与源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@ Go 单二进制加内置 Web UI 的自托管离线 AI 平台，覆盖 GGUF LLM �
 
 ## 能力要点
 
-- 单二进制覆盖 LLM/图像/语音/视频/3D 多模态本地推理
-- OpenAI 兼容与 Ollama 兼容 API 双通道
-- 内置 CrewAI 多智能体编排与终端编码代理 vortelio code
-- 硬件自动检测（CUDA/ROCm/Metal/CPU），无需 Docker
+- 单二进制运行 LLM/图像/语音/视频/3D 多模态模型
+- OpenAI 与 Ollama 兼容 API，改 base_url 即可接入现有 SDK
+- 内置 CrewAI 可视化多 agent 编排与本地编码 agent
+- 自动检测 CUDA/ROCm/Metal/CPU
 
 ## 适用场景
 
-- 在本机离线运行各类开源模型，不依赖云服务与 API key
-- 用现有 OpenAI SDK/LangChain 代码直接指向本地端点
-- 搭建本地多智能体工作流（CrewAI）与编码代理
+- 在无云、无 API key 的本地环境运行和调用各类 AI 模型
+- 为已有的 OpenAI SDK/LangChain 代码切换到本地模型后端
+- 用本地模型搭建多 agent 协作任务流水线
+- 在终端用本地模型运行编码 agent
 
 ## 场景标签
 
-`多模态` `推理引擎` `图像生成` `语音合成` · 领域:内容生成
+`推理引擎` `图像生成` `多智能体` `语音合成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: **Vortelio** is a self-hosted, offline AI platform that replaces Ollama, ComfyUI, Whisper UIs, and CrewAI cloud ser
-> L150: - 🧠 **LLMs** — llama.cpp backend (installed and kept up to date automatically, so new model architectures just wor
-> L156: - 🔌 **API compatibility** — drop-in for OpenAI `/v1/chat/completions` and Ollama `/api/chat`
+> L5: **Vortelio is an open-source, local AI platform** that lets you run LLMs, generate images with Stable Diffusion, tra
+> L155: - 🔌 **API compatibility** — drop-in for OpenAI `/v1/chat/completions` and Ollama `/api/chat`
+> L161: - ⚙️ **Hardware aware** — auto-detects CUDA, ROCm, Metal, CPU
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c14c3b6389ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `668570cbedce` · [字段定义](../../DATASET.md)*

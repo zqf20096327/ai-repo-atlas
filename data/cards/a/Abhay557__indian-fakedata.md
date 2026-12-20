@@ -2,15 +2,15 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Abhay557/indian-fakedata) · [官网](https://abhay557.github.io/indian-fakedata/) · 个人维护
 
-**基于印度 2011 普查统计生成仿真印度人口画像的库**
+**面向测试与研究者生成符合印度人口统计的合成档案数据**
 
-提供 Node.js/TypeScript 与 Python 双实现的模拟数据生成库，按 Census 2011、NFHS-5、MSME Census 等公开统计校准变量间相关性，生成宗教、种姓、职业、外貌、就业时间线等字段一致的虚构印度人口画像，支持人口学约束过滤、结果模拟（含偏差参数）、叙事文本生成与 LLM agent persona。两语言均带 CLI，可输出 json/jsonl/csv，同版本内种子可复现。每个画像带 synthetic 溯源标记，并提供 JSON Schema 校验与 PII 剥离函数。
+提供 Node.js/TypeScript 与 Python 两套实现的合成印度档案生成库，字段间相互关联（宗教、姓名、语言、邦、PIN 码一致），分布依据 2011 年人口普查与 NFHS-5 等公开调查数据校准。支持种子可复现、家庭关联生成、人口学约束过滤、信用/健康等社会经济结果层、印地英混合叙事文档层，以及输出 LLM 可用的 agent 人设提示词。附 CLI、校验与 PII 清除功能，仅限测试、研究、教育用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 基于 Census 2011 等公开统计校准的变量关联生成
-- CLI 与程序 API 双入口，支持人口学约束过滤与种子复现
-- 增强层：结果模拟、叙事文档、LLM agent persona（英语/印地语/印地英语）
-- 内置 JSON Schema 校验与 PII 剥离（stripPII/--strip-pii）
+- 双语言实现（npm 与 PyPI 包）+ 统一 CLI
+- 字段联动生成，避免自相矛盾的档案组合
+- 四层数据：人口学、社会经济结果、叙事文档、agent 人设提示词
+- 种子可复现，含 Verhoeff 校验码的 Aadhaar 格式模拟
 
 ## 适用场景
 
-- 为应用开发测试生成符合印度人口统计的模拟用户数据
-- 构建带真实相关性的 LLM agent persona 测试集
-- 教学或研究中模拟人口学分布与结果偏差实验
+- 为软件测试批量生成印度人口风格的 mock 数据
+- 构建带人口学约束的 ML/AI 研究数据集
+- 为 LLM agent 生成带背景记忆的人设提示词
+- 生成贷款申请、就诊记录等叙事文本用于仿真
 
 ## 场景标签
 
- · 领域:数据生成/测试工具
+ · 领域:数据工具/合成数据生成
 
 ## 证据(README 行号)
 
-> L5: A library that generates culturally accurate, statistically consistent mock Indian demographic profiles backed by **
-> L99: |`--persona`|**[Layer 4]** Generate LLM-ready agent persona (system prompt + full roleplay prompt, beliefs, memory 
-> L8: 1. A **Node.js / TypeScript** package (`@abhay557/indian-fakedata`)
+> L13: A library that generates realistic fake Indian profiles, built to match **Census 2011** and other public survey num
+> L109: |4|**Agent Persona Prompts**|LLM-ready system prompts + full roleplay prompts (education timeline, personality tra
+> L292: This library generates **synthetic** mock data intended for software testing, development, ML/AI research, educati
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2ded15c3f774` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `360f5f3cf288` · [字段定义](../../DATASET.md)*

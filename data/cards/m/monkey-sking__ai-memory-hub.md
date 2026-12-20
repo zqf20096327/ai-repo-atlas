@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/monkey-sking/ai-memory-hub) · [官网](https://amh-hub.app.workbuddy.host/) · 个人维护 · 中文 README
 
-**多 AI 编码工具共享的本地记忆与协调层**
+**为多 AI 编码工具提供本地共享记忆与协作层**
 
-面向同时使用多个 AI 编码工具（Claude Code、Codex、Gemini CLI 等）的开发者的本地优先共享层：所有 agent 通过同一 CLI 读写存于 ~/.ai-memory 的记忆、消息与任务。提供 FTS5 全文检索（支持 CJK）、跨工具消息总线、共享任务队列、多角色工作流、审批门与派发机制，附本地 React 仪表盘。不做 LLM 代理、不读其他工具的密钥、不依赖 MCP 和云。需 Node 24+，从源码安装，npm 同名包为无关项目。
+面向同时运行多个 AI 编码 CLI（Claude Code、Codex、Gemini CLI 等）的开发者：各工具默认彼此不共享上下文，AMH 提供一个本地目录下的共享账本，所有 agent 读写同一份记忆、消息与任务。机制包括 SQLite FTS5 全文检索（支持 CJK）、跨工具消息线程（Agent Radio）、带状态流转的共享任务队列、多角色工作流、派发前置的策略审批门与本地 React 仪表盘。数据为纯 UTF-8 JSONL，全部存于 ~/.ai-memory，无云端。检索基于 FTS5/BM25，对零词面重叠的改写查询召回有限，README 建议此类需求搭配向量层。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨工具共享记忆（core/working/archive 三层，FTS5 全文，支持 CJK）
-- Agent radio 跨工具消息与 replyTo 线程化回复
-- 共享任务队列（open→claimed→in_progress→blocked→done）与审批门
-- 纯 CLI 即可用，不依赖 MCP、不依赖云端
+- 多工具共享记忆账本 + SQLite FTS5 全文检索（含 CJK）
+- Agent Radio 跨工具消息线程与共享任务队列（open→done 状态流转）
+- 本地 React 仪表盘与 CLI 派发（可选隔离 git worktree）
+- 敏感凭据拦截与 SQLite↔JSONL 漂移校验/重建
 
 ## 适用场景
 
-- 让 Codex 与 Claude Code 等工具共享会话间的记忆与决策记录
-- 多 agent 并行开发时协调任务分配与交接
-- 在不接入云端服务的前提下为多个 AI 编码工具建立共享状态
+- 在多个 AI 编码 CLI 之间延续上下文，避免每次重复说明
+- 让多个 agent 通过共享任务队列分工协作
+- 本地留存跨工具的决策与学习记录，可 grep/jq 查询
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: **One shared memory and coordination layer for every AI coding tool you run.**
 > L30: AMH is a local-first ledger + coordination bus that sits *under* your AI tools.
-> L78: amh search "<what am I working on>"     # read before you act
+> L136: Claude Code · Codex · Gemini CLI · Antigravity (`agy`) · opencode · MiMo Code · Marvis · QClaw · OpenClaw · WorkBu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `c724b86b3e37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9a609db220ed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yuch3nE/luciddesk) · [官网](https://luciddesk.bbkingdom365.com) · 个人维护 · 中文 README
 
-**免费开源的 Windows 桌面整理工具，可交由 AI Agent 协助打理**
+**开源 Windows 桌面整理工具，可交 AI Agent 协助管理**
 
-基于 Rust、Win32 与 Direct2D 构建的 Windows 桌面整理工具：用面板与自动分类规则收纳桌面图标（只记录显示分组，不移动原文件），提供文件夹面板、Everything 搜索、空格预览、备份恢复与 7 种界面语言。AI 部分体现为内置 CLI 与配套 Agent 技能：外部 AI Agent 可通过复制提示词完成配置，查看布局、以 --dry-run 预览整理方案后安全执行，无需在应用内配置大模型或 API 密钥。提供安装版与两种 ZIP 包，支持应用内自动更新。
+用 Rust 与 Win32/Direct2D 构建的 Windows 桌面整理工具：以面板与标签收纳桌面图标（不移动磁盘原文件），支持按扩展名/关键字/正则自动分类、文件夹面板、Everything 搜索与 QuickLook 空格预览。提供内置 CLI 输出结构化 JSON，外部 AI Agent 通过复制提示词获得技能配置，可先 --dry-run 预览再应用修改。搜索与预览需另行安装第三方工具；支持 Windows 10 1809+/11 x64。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 桌面面板与自动分类（扩展名/关键字/正则规则），不移动磁盘原文件
-- 内置 CLI 与 Agent 技能：外部 AI Agent 可查询布局并先预览再执行修改
-- Everything 搜索与 QuickLook/PowerToys Peek 空格预览（默认关闭，需单独安装第三方工具）
-- 三种发布包，支持应用内校验更新与布局备份恢复
+- 面板式图标收纳与按扩展名/关键字/正则的自动分类，可一键整理并撤销
+- 内置 CLI 输出 JSON，支持外部 AI Agent 通过技能配置控制桌面整理
+- 修改前 --dry-run 预览，无需配置大模型或 API 密钥
+- Everything 搜索与 QuickLook/PowerToys Peek 空格预览（需单独安装）
 
 ## 适用场景
 
-- 把杂乱的 Windows 桌面图标按项目分组收纳
+- 把杂乱的 Windows 桌面图标按项目整理成面板
+- 让 AI Agent 按指令自动整理桌面布局
 - 在桌面直接浏览常用文件夹并快速搜索预览文件
-- 用脚本或 AI Agent 自动管理桌面面板与备份
 
 ## 场景标签
 
- · 领域:桌面工具/效率
+ · 领域:桌面工具/系统工具
 
 ## 证据(README 行号)
 
-> L19: LucidDesk 是一款免费、开源的原生 Windows 桌面整理工具。你可以用面板和自动分类规则收纳桌面图标，把常用文件夹直接摆在桌面上浏览，随时搜索并预览文件；也可以配合命令行或外部 AI Agent 安全地打理桌面布局。
-> L62: |Agent 与命令行|支持通过内置 CLI 让外部 AI Agent 查看布局、预览整理方案并安全执行，或用脚本自动管理面板与备份|
-> L99: - **开箱即用**：内置命令行工具和结构化 JSON 输出，无需在 LucidDesk 中配置大模型或 API 密钥。
+> L7: **把 Windows 桌面整理成顺手的工作区，也能交给 AI Agent 协助打理。**
+> L27: LucidDesk 是一款免费、开源的原生 Windows 桌面整理工具。你可以用面板和自动分类规则收纳桌面图标，把常用文件夹直接摆在桌面上浏览，随时搜索并预览文件；也可以配合命令行或外部 AI Agent 安全地打理桌面布局。
+> L73: |Agent 与命令行|支持通过内置 CLI 让外部 AI Agent 查看布局、预览整理方案并安全执行，或用脚本自动管理面板与备份|
+> L110: - **开箱即用**：内置命令行工具和结构化 JSON 输出，无需在 LucidDesk 中配置大模型或 API 密钥。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a41615cc0de4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ee91a59a8043` · [字段定义](../../DATASET.md)*

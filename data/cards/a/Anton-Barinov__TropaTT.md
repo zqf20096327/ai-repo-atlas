@@ -2,9 +2,9 @@
 
 ⭐ 30 · PHP · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Anton-Barinov/TropaTT) · [官网](https://tropatt.com) · 个人维护 · 中文 README
 
-**自托管 PHP/MySQL 一体化 CRM 与工作平台，面向 AI agent 协作**
+**自托管 CRM/项目管理平台：为 AI agent 提供工作后端**
 
-基于 PHP 8.1+ 与 MySQL/MariaDB 的自托管开源（AGPL-3.0）工作平台，将 CRM、任务与项目（Kanban/Gantt）、日历、团队聊天、知识库 wiki、客户门户、计费与电商网关整合在单一应用中。内置 MCP 服务器暴露 747 个工具与 9 个资源（默认 63 工具 core 档），共享 REST API 权限体系，支持多步任务编排、跨会话持久记忆、乐观并发控制与 spec 驱动开发。可运行在共享主机、VPS 或 Docker；面向自由职业者、小型机构及使用 AI agent 的团队。
+基于 PHP 8.1+/MySQL 的自托管工作平台，将 CRM、任务与项目（Kanban/Gantt）、团队聊天、知识库 wiki、客户门户、计费价目与 REST/OpenAPI API 集成于单一应用。面向 agent 的机制包括：内置 MCP 服务器暴露 747 个工具与 9 个资源（默认 core 配置 63 个工具）、多步任务编排、跨会话持久记忆、OAuth 2.1 与 RBAC 权限管控。可通过 Docker 或上传到 PHP/MySQL 共享主机安装，另有浏览器安装器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器：747 工具、9 资源，compact 模式宣称最多节省 85% token
-- 多步编排（crm_agent_bundle）、持久记忆（crm_agent_memory）与经验沉淀（crm_agent_experience）
-- REST API、OpenAPI 3.1、OAuth 2.1 与 A2A Agent Card 发现
-- 零运行时 Composer/npm 依赖，cron 调用 web/cron.php，支持共享主机部署
+- 内置 MCP 服务器：747 个工具、9 个资源，支持 compact 模式降低 token 占用
+- 多步任务编排与持久 agent 记忆、经验记录
+- REST API 与 MCP 共享同一套 RBAC 权限
+- 可选电商网关模块连接 11 个电商平台
 
 ## 适用场景
 
-- 为团队与自主 AI agent 提供统一的任务、CRM 与知识操作后端
-- 用一套自托管系统替代多个分散的 CRM/任务/聊天订阅
-- 通过 MCP 将 Claude Code、Cursor 等 agent 接入业务数据操作
-- 电商多店铺订单与库存同步（可选网关模块）
+- 团队把 CRM、任务、聊天和知识库合并到一个自托管系统
+- 让 Claude Code/Cursor 等 agent 通过 MCP 工具操作项目与 CRM
+- 电商商户多店铺订单与库存同步
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **TropaTT is a free, self-hosted, open-source CRM and work platform purpose-built for agentic work — an ideal operat
+> L30: > - **AI & AgentOS Primitives:** Built-in Model Context Protocol (MCP) server (`POST /api/index.php?route=api/v1/mc
 > L90: TropaTT is a free, self-hosted, open-source PHP/MySQL work platform for client projects. It brings CRM, tasks, proj
-> L102: - **Ideal for agentic work — agent-native by design.** Every action an autonomous agent needs (planning, task and 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `672f47ea4ad8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ac55b544f326` · [字段定义](../../DATASET.md)*

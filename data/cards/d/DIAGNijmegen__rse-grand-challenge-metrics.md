@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/DIAGNijmegen/rse-grand-challenge-metrics) · [官网](https://grand-challenge.org) · 组织维护
 
-**医学影像机器学习评估指标计算库**
+**医学影像场景下评估机器学习模型的指标库**
 
-由 DIAG Nijmegen（拉德堡德大学医学中心）维护的 Python 库，提供医学影像场景下机器学习模型评估所需指标的计算：边界框 Jaccard 指数、自助法 ROC 曲线、检测任务评分，以及混淆矩阵、Dice 分数、Hausdorff 距离、绝对/相对体积差异等。与 grand-challenge.org 平台的评估扩展场景配套，支持 SimpleITK 图像读取。要求 Python 3.10 以上，经 pip 安装，MIT 许可。
+面向医学影像任务的评估工具库，以 Python 包形式发布：提供边界框标注的 Jaccard 指数计算、bootstrapped ROC 曲线、检测任务打分，以及混淆矩阵、jaccard、dice、hausdorff 距离、绝对/相对体积差异等指标的高效计算。供在 grand-challenge.org 上构建评估扩展的用户使用，要求 Python 3.11 以上，MIT 许可，附文档站点。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 边界框标注与 Jaccard 指数计算
-- 自助法（bootstrapped）ROC 曲线计算与检测任务评分
-- 混淆矩阵、Dice、Hausdorff 距离、体积差异等指标的高效计算
+- 边界框 Jaccard 指数与检测任务打分
+- bootstrapped ROC 曲线计算
+- 混淆矩阵、dice、hausdorff、体积差异等指标的批量计算
+- MIT 许可并提供文档站点
 
 ## 适用场景
 
-- 为医学影像分割/检测任务计算评估指标
-- 构建 grand-challenge.org 的评估扩展
-- 在论文或竞赛中计算 Dice 与 Hausdorff 等指标
+- 为医学影像检测/分割任务计算评估指标
+- 在 grand-challenge.org 上构建算法评估扩展
+- 生成带 bootstrap 的 ROC 曲线做结果分析
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L9: Grand Challenge Metrics contains useful functions for evaluating machine learning models in the context of medical i
-> L16:  - Bounding box annotations with Jaccard Index calculations
+> L24: Grand Challenge Metrics requires Python 3.11 or above, and can be installed from `pip`.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `beb0f0ee6245` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d7a36232b9bf` · [字段定义](../../DATASET.md)*

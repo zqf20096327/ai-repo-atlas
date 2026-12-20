@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aunysillyme/agent-personalizer) · [官网](https://agent-personalizer.aunysillyme.dev) · 个人维护
 
-**从单一源为多个 AI 客户端生成并同步自定义指令**
+**为多个 AI 编码工具统一生成并同步 custom instructions**
 
-以 npm 包形式提供的 CLI 工具：将一份用户画像（USER.md）与规则源渲染为各 AI 客户端读取的指令文件（CLAUDE.md、AGENTS.md、GEMINI.md、ChatGPT 粘贴文件等），并用漂移检查保持生成副本与源一致。通过经确认的学习条目（LEARNED.md）与可选的本地会话摘要积累偏好；提供三级安装深度、全局安装、渲染器、禁用字符串门与隐私控制。运行于 Node.js，本地执行、无遥测。
+以 npm CLI 形式运行的本地工具：从单一来源（用户档案 USER.md、确认/拒绝条目 LEARNED.md、规则源）渲染出各 AI 工具各自读取的指令文件（CLAUDE.md、AGENTS.md、GEMINI.md、ChatGPT 粘贴文件等），并提供漂移检查、会话开始注入、隐私字符串门禁等三级机制。安装时询问目标 AI 与是否读取历史会话（默认拒绝）；渲染器与安装器不做网络调用、不发送遥测。需要 Node 22+。非 Anthropic/OpenAI/Google/Anysphere/Nous Research 官方产品。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单一画像与规则源渲染为 Claude Code/Codex/Cursor/Gemini CLI/ChatGPT 等各客户端指令文件
-- 漂移检查：生成文件与源不一致时退出非零
-- 经确认/拒绝的学习条目（LEARNED.md）跨所选 AI 目标共享，重跑不覆盖
-- 本地运行，安装器与渲染器无网络调用、无遥测，提供禁用字符串检查与卸载
+- 一份档案与规则源渲染为各 AI 各自的指令文件
+- 漂移检查：生成副本偏离源时检查失败
+- 经确认的条目（LEARNED.md）跨所选 AI 目标共享
+- 安装器/渲染器无网络调用、无遥测
 
 ## 适用场景
 
-- 在多个 AI 编程客户端间保持一致的个人偏好与规则
-- 让 AI 助手通过问答学习我的习惯并固化为规则
-- 分享指令前检查文件中是否含私有字符串
+- 在 Claude Code、Codex、Cursor、Gemini CLI、ChatGPT 之间共享同一份个人偏好与规则
+- 长期使用中防止各工具的 custom instructions 漂移
+- 把每轮对话纠正沉淀为可复用的规则条目
 
 ## 场景标签
 
-`提示工程` `Agent 记忆` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Every AI you use gets the same profile and the rules it can carry:** Claude Code, Codex, Cursor, Gemini CLI, Herme
+> L5: **AI custom instructions kept in sync across every AI you use:** Claude Code, Codex, Cursor, Gemini CLI, Gemini (via
 > L9: **What you get:** One profile and one rule source, rendered into the exact file each AI reads, with a check that fai
+> L92: The tool runs locally after `npx` fetches the package. The installer and renderer make no network calls and send no
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `ad27497f02e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8bb1a5c1997a` · [字段定义](../../DATASET.md)*

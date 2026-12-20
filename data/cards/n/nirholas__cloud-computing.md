@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nirholas/cloud-computing) · [官网](https://nirholas.github.io/cloud-computing/) · 个人维护
 
-**面向 AI/云/数据领域术语的通俗解释词汇表（153 条）**
+**面向开发者/学习者的云与 AI 术语通俗词汇表（153 条）**
 
-一份用通俗语言编写的云计算、AI/ML、数据与基础设施术语词汇表：收录 153 个条目，按 AI 和 ML、AI 应用、应用现代化、云基础、数据分析、数据库、基础设施等主题分组，每条给出术语含义及其重要性的单行解释。文档末尾附带同样内容的 JSON 块，便于工具直接加载；README 声明对 AI agent 友好（主题标签含 agents-md、llms-txt）。以 Markdown 文档形式提供，无需安装。
+以通俗语言解释云计算、AI/ML、数据分析、数据库与基础设施术语的词汇表，共 153 条条目，按 AI/ML、AI 应用、应用现代化、云基础、数据分析、数据库、基础设施等主题分组，每条说明术语含义及其重要性。同一内容以 JSON 块附带在文件末尾，供工具直接加载；另提供无依赖的 Node.js 命令行工具，支持 define 查询单条与按分节 list 列出。运行仅要求 Node.js 22.20+（或 24.5+），无依赖安装。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 153 个术语条目按主题分组，每条含单行解释
-- 文档末尾附同样内容的 JSON 块，供工具直接加载
-- 覆盖 AI/ML、云、数据、基础设施领域
+- 153 条术语按 7 个主题分组，每条含含义与重要性说明
+- 文件末尾附带 JSON 块，可被工具直接加载
+- 无依赖的 Node.js CLI，支持 define/list 查询
+- 仅要求 Node.js 22.20+，无需安装依赖
 
 ## 适用场景
 
-- 查找云与 AI 术语的通俗定义
-- 为 AI agent 或 llms-txt 类工具提供术语知识来源
-- 学习云计算与机器学习领域的基础概念
+- 查找云基础设施或 AI 术语的一句话解释
+- 在脚本或工具中直接加载词汇表的 JSON 数据
+- 通过 CLI 快速查询某个术语（如 federated learning）
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms — 153 entries grouped by topic, 
-> L9: **How to use it:** browse the sections below, or use your browser's find (Ctrl/Cmd-F) to jump to a term. The end of 
+> L5: cloud-computing is a plain-language glossary of cloud computing, AI/ML, data, and infrastructure terms that explains
+> L7: **Contents:** AI and ML · Applications of AI · App Modernization · Cloud Basics · Data Analytics · Databases · Infra
+> L13: The glossary is also a small command-line tool. It needs only Node.js 22.20 or newer (or 24.5 and newer, matching `
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a513f7e11ec5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `503d32a3f2a8` · [字段定义](../../DATASET.md)*

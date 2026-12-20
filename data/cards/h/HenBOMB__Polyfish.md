@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/HenBOMB/Polyfish) · 个人维护
 
-**Polytopia 游戏的 Rust AI 引擎：AlphaZero 式自博弈训练与实时状态提取**
+**Polytopia 开源 Rust 游戏引擎与自对弈 AI 训练工具集**
 
-用 Rust 重写 Polytopia 游戏逻辑的项目，包含混合 MCTS + 神经网络（Gumbel Alpha-Zero）的 AI 引擎，通过自博弈训练模型；配套 Web 模拟器 UI、训练仪表盘、冻结锚点 Elo 天梯评测，以及 C++ 注入脚本从 Steam 版游戏中提取实时状态。训练管线为 Rust 自博弈生成数据 + PyTorch 训练，三种推理后端（candle/tch/MPSGraph）共享同一模型文件。限制：训练仍需大量算力；状态提取器需 g++ 与 sudo 且不在仓库内。
+Polyfish 是用 Rust 实现的《The Battle of Polytopia》游戏引擎，复刻游戏规则、地图生成与战争迷雾观测，供用户构建自己的 bot 与训练管线；引擎可无模型检查点以无头模式运行，并附浏览器模拟器用于对局与检查。仓库包含无模型内置对手、启发式 MCTS agent，以及 AlphaZero 风格的自对弈数据生成、PyTorch 训练、Elo 锚点评估与训练监控仪表盘等工具；神经管线当前仅支持 11×11 棋盘。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Gumbel Alpha-Zero 搜索 + candle ResNet 网络的自博弈训练
-- 三种推理后端（candle/tch/MPSGraph）读取同一 model.safetensors
-- 冻结锚点 Elo 天梯与平台期早停接入训练循环
-- C++ 内存读取器从 Steam 版提取实时游戏状态为 JSON
+- Rust 引擎支持 12 个部落、6 种地图类型、121–900 格棋盘与战争迷雾
+- 内置 Easy/Normal/Expert 无模型对手与启发式 MCTS agent
+- AlphaZero 风格自对弈管线：Rust Gumbel MCTS 生成数据、PyTorch 训练 safetensors 检查点
+- arena 对抗、Elo 锚点天梯与本地训练仪表盘
 
 ## 适用场景
 
-- 训练并评测能玩 Polytopia 的 AI 模型
-- 在 Web 模拟器中交互体验游戏与查看训练数据
-- 从 Steam 版对局提取实时状态用于分析
+- 为 Polytopia 规则开发自己的 bot 或训练强化学习策略
+- 无头模式批量运行种子对局并用回放复现结果
+- 跑通自对弈到训练到评估的完整神经管线
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L8: - **AI Engine**: A hybrid MCTS (Monte Carlo Tree Search) + Neural Network (Alpha-Zero style) approach, trained by se
-> L3: An `AI NN` + MCTS `Rust` capable of playing the award winning `Polytopia` strategy game.
+> L3: Polyfish is an open-source Rust game engine for *The Battle of Polytopia*. Fork it to use the game rules, map genera
+> L5: The repository also includes model-free opponents, MCTS agents, and toolkits for self-play, neural-network training,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ba3e6b095bca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f0c9d184263c` · [字段定义](../../DATASET.md)*

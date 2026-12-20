@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SupratimRK/Ai-rewrite) · [官网](https://smrk.in) · 个人维护
 
-**Chrome 扩展：在任意网页输入框中右键或一键 AI 改写文本**
+**Chrome 扩展：在任意网页输入框中用 AI 改写或撰写文本**
 
-面向普通网页用户的 Chrome 扩展，在任意网页文本框与富文本编辑器内提供 AI 改写：右键菜单选 15 种写作模式（Retone、Humanize、Professional、Grammar 等）、输入框内一键 AI 气泡、行内预览确认工具栏、温度滑杆（0.0–2.0）与自定义模式。兼容 WhatsApp Web、Reddit、ChatGPT、Notion 等站点。通过用户自备 API key 直接从浏览器请求 OpenAI 或 OpenAI 兼容接口，内置 OpenAI、OpenRouter、Groq、DeepSeek、Gemini、Ollama、LM Studio 等一键预设；API key 存于 chrome.storage.sync。安装方式为开发者模式加载解压目录，尚未上架 Chrome Web Store。
+面向 Chrome 浏览器用户的文本改写扩展：在任意文本框与富文本编辑器中提供右键菜单改写、输入框内快捷气泡与键盘快捷键三种入口，内置 15 种改写模式（Retone、Humanize、Professional 等）及自定义模式，支持 0.0–2.0 的 aggressiveness 滑块、原地预览确认与撤销、用量统计。API key 存于 chrome.storage.sync，直接从浏览器发起请求。安装方式为 Chrome Web Store 或开发者模式加载未打包目录，需自备 OpenAI 或兼容 API 的 key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 15 种内置改写模式并支持自定义提示词模式
-- 右键菜单、输入框一键气泡与快捷键三种触发方式
-- 多 Provider 一键预设，支持 OpenAI 兼容接口及 Ollama/LM Studio 本地模型
-- 兼容 WhatsApp Web、Reddit、ChatGPT、Notion 等富文本场景，含撤销与用量统计
+- 15 种内置改写模式与自定义模式（自设 prompt 指令）
+- 输入框快捷气泡、右键菜单、键盘快捷键三种触发方式
+- 内置多提供商预设：OpenAI/OpenRouter/Groq/Gemini/DeepSeek/Ollama/LM Studio
+- 原地预览工具栏（Enter 接受 / Esc 拒绝）与原子撤销
 
 ## 适用场景
 
-- 写邮件或文档时快速调整语气（专业/礼貌/随意）
-- 在 WhatsApp Web、Reddit 等网页应用里直接改写消息
-- 用本地 Ollama/LM Studio 模型做免费私密的文本改写
+- 在网页邮箱或社交平台里把草稿改成正式/礼貌语气
+- 在 Notion、Reddit 等富文本编辑器中一键润色或修正语法
+- 用本地 Ollama/LM Studio 免费私密地改写文本
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L23: **AI Text Rewriter Pro** is a modern Chrome extension that seamlessly integrates AI rewriting into any webpage, tex
-> L28: 2. **Setup**: Add your OpenAI API key or connect to any OpenAI-compatible provider (Gemini, Groq, OpenRouter, DeepS
-> L48: * **🪄 Right-Click Context Menu:** Select text anywhere on the web and pick from 15 curated writing modes
+> L9: # ✨ AI Text Rewriter Pro - Advanced Chrome Extension for AI-Powered Writing ✨
+> L29: **AI Text Rewriter Pro** is a modern Chrome extension that seamlessly integrates AI rewriting into any webpage, tex
+> L61: * **🧠 Universal LLM Support:** Compatible with OpenAI, Google Gemini, Groq, DeepSeek, OpenRouter, Ollama, and LM St
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ee8b63793c6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5a126f9123cb` · [字段定义](../../DATASET.md)*

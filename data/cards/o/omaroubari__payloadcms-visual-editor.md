@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/omaroubari/payloadcms-visual-editor) · 个人维护
 
-**Payload CMS 可视化编辑插件：页内直接改内容并批注反馈**
+**Payload CMS 内联编辑插件：在页面直接改内容、标注反馈**
 
-面向使用 Payload CMS 3.x 的开发团队与内容编辑的插件：内容编辑在前端页面上点击即改文本字段、存草稿或发布，无需回到管理面板；对代码层面的元素（布局、样式、组件）切换到批注模式，放置编号标记并可导出 markdown、发送 webhook（GitHub issues、CI）或经 MCP 连接 AI agent（标注 coming soon）。机制上通过 `_sourceMap` 字段与 `createEditableAttrs` 标记可编辑元素。限制：需启用 Payload draft 模式，仅支持文本字段。
+面向 Payload CMS 的插件，消除前端与后台之间的往返切换：内容编辑者可在真实页面预览中直接编辑 text、textarea 和 Lexical 富文本字段，从工具栏保存草稿或发布；对布局、样式等代码内元素则通过标注模式放置编号标记并导出为 Markdown 反馈。通过 npm 安装，要求 Payload ^3.82.1、React 19 与读取 Local API 的 Next.js 前端。提供可复制的编码 Agent 提示词与 Agent skill 文件用于辅助配置，MCP 与 webhook 支持标注为即将推出。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 页内点击编辑 CMS 文本字段，支持草稿保存与发布
-- 编号标记批注模式，可导出 markdown 或发送 webhook
-- MCP 连接 AI agent（coming soon）
-- 插件为每个 collection 注入虚拟 `_sourceMap` 字段实现内容到路径映射
+- 页面内联编辑 Payload 字段并支持草稿保存/发布
+- 标注模式输出 Markdown 反馈，开发模式下标注 React 组件路径
+- 通过 contentSourceMap 元数据定位字段路径，写入前剥离元数据
+- 提供编码 Agent 提示词与 skill 文件辅助初始化配置
 
 ## 适用场景
 
-- 内容编辑直接在页面上改文案，省去前后台切换
-- 对页面上的代码元素放批注并转 GitHub issue 给开发者
-- 把批注反馈经 webhook 接入 CI 或 AI agent 流程
+- 内容编辑者在真实页面上直接修改 CMS 文本并发布
+- 设计评审时对页面元素添加标注并复制为 Markdown 反馈
+- 对存在于代码而非 CMS 中的组件记录视觉反馈
 
 ## 场景标签
 
- · 领域:Web 开发/CMS 工具
+ · 领域:内容管理/开发工具
 
 ## 证据(README 行号)
 
 > L7: **Payload Visual Editor** eliminates the round-trip between your frontend and the admin panel. Content editors click
-> L13: - **Route Feedback Anywhere** — Export annotations as markdown, send them to a webhook (GitHub issues, CI pipelines
+> L44: Install the package, then paste this prompt into your coding agent. It sets up the plugin on a new site, and connec
+> L34: - Payload CMS `^3.82.1` and React 19
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `f6b9e49a7438` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7854877914ca` · [字段定义](../../DATASET.md)*

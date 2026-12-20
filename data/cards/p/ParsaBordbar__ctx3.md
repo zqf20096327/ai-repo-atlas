@@ -2,17 +2,17 @@
 
 ⭐ 24 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ParsaBordbar/ctx3) · 个人维护
 
-**为开发者与 LLM 生成代码库结构化上下文的 Go CLI**
+**为开发者和 LLM 生成代码库结构化分析的 Go CLI 工具**
 
-用 Go 编写的免费开源 CLI 工具，面向需要理解代码库的开发者与 LLM 使用场景：提供四个命令——context 输出文件大小、类型、依赖与 README 预览的元数据（支持 JSON）、print 打印文件层级、percentage 统计语言占比、pack 将整个仓库打包为单个 LLM 友好的 XML 文件（类似 Repomix），支持 glob 过滤、二进制处理、大小上限与正则脱敏。也可作为 Go 库导入使用。需安装 Go 工具链进行安装。
+单个 Go 二进制的代码分析 CLI，无需配置：指向任意代码目录即可输出符号索引、调用图、反向调用图（变更影响面）、任务级上下文摘要，并可将仓库打包为单个面向模型的文件，各输出支持 token 预算裁剪。精确解析 Go（go/parser），TypeScript/Python/Rust/Java/Ruby 按声明模式匹配，不要求代码可编译。输出可发为 Claude Code 技能或经 MCP 以工具形式提供；含 AGENTS.md/CLAUDE.md 脚手架生成。通过安装脚本或 go install 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- ctx3 pack 将仓库打包为含目录结构与文件内容的单文件（XML）
-- 支持 include/ignore glob、大小上限、二进制文件处理与正则脱敏
-- context 命令输出 JSON 格式的文件与依赖元数据
-- filetree/analyzer/pack 包可作为 Go 库复用
+- 符号索引、调用图与反向调用影响分析（Go 精确解析，多语言按声明模式匹配）
+- 将仓库打包为单个 AI 友好文件，支持 token 预算与二进制文件处理选项
+- 分析结果可导出为 Claude Code 技能或经 MCP 提供为实时工具
+- 生成确定性 AGENTS.md / CLAUDE.md 编码 agent 脚手架
 
 ## 适用场景
 
-- 把整个仓库打包成单文件粘贴给 LLM 分析
-- 快速了解陌生项目的结构与语言构成
-- 在 Go 项目中程序化获取代码库元数据
+- 让 LLM 或编码 agent 快速理解陌生代码库的结构
+- 修改前查看某函数被哪些调用方依赖的影响面
+- 把整个仓库打包成单个文件交给模型分析
+- 在 CI 中守护代码结构或生成 agent 上下文文件
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发工具/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L11: **Context Tree (ctx3)** is a free, open-source CLI tool written in Go that helps you (and your favorite LLM) unders
-> L19: 3. **Pack** – generate a single, LLM‑friendly file that contains the directory structure and the full contents of f
-> L76: **Why?** Handy for LLM workflows where you need to paste or upload a whole repo at once (similar to Repomix).
+> L11:  Read a repo the way an LLM needs it.
+> L13: **ctx3** is one Go binary, no config. Point it at any checkout and get the symbol index, the call graph, what a cha
+> L51: |`mcp`|Serve the analysis as live MCP tools over stdio|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `171f432c9523` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `89930be07b0f` · [字段定义](../../DATASET.md)*

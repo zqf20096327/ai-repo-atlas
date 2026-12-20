@@ -4,7 +4,7 @@
 
 **生产环境 AI agent 治理工具与标准清单**
 
-面向在生产环境中运行 AI agent 的团队，聚合治理相关的工具、标准与监管资源：覆盖策略执行、审计链路、访问控制、成本管理、合规工具与 agent 安全。清单按国际标准（ISO/IEC 42001 等）、监管框架（EU AI Act、NIST AI RMF 等）、行业标准（OWASP、MITRE ATLAS 等）与开源治理工具包分类组织。范围限定运行时治理，不含 AI 安全研究或对齐理论。
+一份策展型 awesome 清单，收录用于治理生产环境 AI agent 的工具、框架、标准与资源，范围限定在运行时治理：策略执行、审计追踪、访问控制、成本管理与合规工具，不含 AI 安全理论。内容按国际标准（ISO 42001 等）、监管框架（EU AI Act、NIST AI RMF）、行业标准与开源治理工具包分节组织，覆盖 MCP 与 Claude Code 安全等主题，条目持续更新并接受社区贡献。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 收录国际标准、监管框架与行业标准三大类条目
-- 开源治理工具包按字母序列出，含许可证信息
-- 范围明确限定运行时治理，排除安全研究与伦理讨论
+- 收录国际/行业/监管三类治理标准与框架条目
+- 开源治理工具包分节，含策略执行、审计与授权工具
+- 范围声明明确排除 AI 安全研究与对齐理论
+- 标注各工具的许可证与安装方式
 
 ## 适用场景
 
-- 为企业 agent 系统查找合规治理工具
-- 对照 EU AI Act、NIST AI RMF 等框架建立治理证据
-- 了解 agent 工具调用授权与审计的现有方案
+- 为企业 agent 系统的 EU AI Act 合规查找治理工具
+- 为 AI agent 的策略执行与审计追踪选型
+- 了解 agent 安全威胁模型与相关标准框架
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: > The definitive curated list of tools, frameworks, standards, and resources for governing AI agents in production.
+> L13: ## Contents
 > L7: **Scope:** Runtime governance of AI agents — policy enforcement, audit trails, access control, cost management, comp
 
 ## 星数曲线
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5db87dad56e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `fe5d8daec892` · [字段定义](../../DATASET.md)*

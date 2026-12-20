@@ -2,9 +2,9 @@
 
 ⭐ 114 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/venkatapgummadi/ascend) · [官网](https://github.com/venkatapgummadi/ascend) · 个人维护
 
-**四层 DevSecOps 框架：安全扫描构建门禁与 AI 同步层**
+**给 CI/CD 团队提供四层安全扫描、构建门禁与 AI 同步的 DevSecOps 框架**
 
-面向 CI/CD 流水线的 DevSecOps 框架：四层架构覆盖源码分析（SAST/SCA/密钥检测）、容器与 IaC 扫描、多轨道部署（蓝绿/金丝雀/滚动）及可选的 AI 驱动代码同步（AST 差分、ML 冲突分类、LLM 解析加属性验证）。提供 GitHub Actions、GitLab CI、Jenkins、Azure DevOps 四平台参考配置，集成 Semgrep、CodeQL、Snyk、Trivy、ZAP 等扫描工具。附公开基准复现脚本与已录用 IEEE CARS 2026 论文，MIT 许可，Python 3.9+。
+ASCEND 是一个四层 DevSecOps 框架：第 1 层在 CI/CD 流水线中集成 SAST/SCA/密钥扫描工具（CodeQL、Semgrep、SonarQube、Snyk 等）作为构建门禁；第 2 层覆盖容器与 IaC（Trivy、Checkov）；第 3 层为蓝绿/金丝雀/滚动部署提供质量门禁编排；第 4 层为可选的 AI 同步模块，用 AST 差异、ML 冲突分类与 LLM 解析处理代码冲突。提供 GitHub Actions、GitLab CI/CD、Jenkins、Azure DevOps 四个平台的参考配置，benchmark/ 下附可复现评估脚本，附 IEEE CARS 2026 论文。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 四层架构：扫描→构建门禁→多轨道部署→AI 同步
-- 四平台 CI/CD 参考配置（GitHub Actions/GitLab/Jenkins/Azure DevOps）
-- AI 同步层：AST 差分 + ML 冲突分类 + LLM 解析 + 属性验证
-- 公开输入的基准复现脚本与已录用论文（IEEE CARS 2026）
+- 四层架构：扫描门禁、容器/IaC 覆盖、多轨部署、AI 同步
+- 提供 GitHub Actions/GitLab CI/Jenkins/Azure DevOps 四平台参考配置
+- AI 同步层为可选模块，基于 AST 差异与 ML 冲突分类
+- 评估基准使用公开输入（OWASP Benchmark），脚本随仓库发布
 
 ## 适用场景
 
-- 在 CI/CD 中把安全扫描变成构建门禁而非被动报告
-- 拦截 AI 编程助手引入的缺陷与依赖漏洞
-- 按阶段渐进式加固既有流水线
+- 在流水线中以构建门禁形式拦截 AI 编码助手引入的漏洞
+- 为蓝绿/金丝雀等部署策略在晋升边界加质量门禁
+- 按分阶段路线图在现有 CI 平台上增量引入安全扫描
+- 多分支并行开发时同步 AI 提出的代码修改并处理冲突
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: A four-layer DevSecOps framework that integrates automated security scanning directly into CI/CD pipelines with buil
-> L17: Modern CI/CD pipelines prioritize velocity. ASCEND's thesis is that velocity and security are not in tension — the 
 > L62: ### 4. Enable the AI synchronization layer (optional)
+> L33: 4. **AI-powered synchronization system** using AST differencing, ML conflict classification, and LLM-based resoluti
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `94a7b9754dce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `60e4ca7e89f1` · [字段定义](../../DATASET.md)*

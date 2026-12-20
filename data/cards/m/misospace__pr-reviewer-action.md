@@ -1,17 +1,17 @@
 # misospace/pr-reviewer-action
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/misospace/pr-reviewer-action) · 个人维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/misospace/pr-reviewer-action) · 组织维护
 
-**AI 辅助 GitHub PR 审查 Action：接入任意 OpenAI/Anthropic 兼容模型**
+**供开发者在 CI 中对 PR 运行 AI 代码审查的 GitHub Action**
 
-可复用的 GitHub Action，在每个 pull request 上运行模型审查：收集 diff、关联 issue、CI 结果与仓库规范，通过有界的只读工具循环让模型读取检出代码、检索 git 历史并调用 GitHub API/MCP，最终以原生 review 或置顶评论发布结构化结论。后端支持 ollama、llama.cpp、vLLM、LiteLLM 或任何 OpenAI/Anthropic 兼容端点（含可选回退模型），可配置正确性/安全/测试三类专业模型角色与独立的置信度评分调用。运行于 GitHub 与 Forgejo，Forgejo 部分功能经 REST 降级。作为 JavaScript Action（node24）由 runner 提供 Node，无需额外安装。
+以可复用 GitHub Action 形式发布的 PR 审查工具：每个 PR 在一个已验证 head 上被审查，单个模型审查者通过有界只读工具循环（读文件、grep、git 历史、GitHub API、白名单网页）收集证据，确定性检查负责引文落地与政策执行，最终产出原生 review 或置顶评论。支持 OpenAI/Anthropic 兼容端点（云端或自托管），支持 GitHub、Forgejo（1.4.x）与实验性 Tangled 平台。不变 diff 跳过模型调用，许可证为 AGPL-3.0-only。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地模型优先：ollama/llama.cpp/vLLM/LiteLLM 或任意 OpenAI/Anthropic 兼容端点，可选回退模型
-- 原生工具循环自行取证：读文件、grep、追 git 历史、调 GitHub API/MCP，预算随 PR 规模伸缩
-- 规则化风险分类与确定性上限；未读完代码的 review 会声明且从不批准
-- diff 未变时跳过模型调用并沿用先前结论；可选独立置信度评分（0–5）为附加建议不改判定
+- 本地模型优先：ollama、llama.cpp、vLLM、LiteLLM 或任意 OpenAI/Anthropic 兼容端点，可配 fallback 模型
+- 原生工具循环自行收集证据：文件读取、grep、git 历史、GitHub API 与白名单网页
+- 不变 diff 直接跳过模型调用并沿用先前结论
+- 支持 GitHub、Forgejo 与实验性 Tangled 三个代码托管平台
 
 ## 适用场景
 
-- 在 CI 中对每个 PR 自动获得带证据的模型审查
-- 用自托管 llama.cpp/ollama 端点做不外发代码的 PR 审查
-- 为正确性/安全/测试角色配置不同的专用模型
+- 在 GitHub Actions 工作流中自动审查每个 pull request
+- 用自托管模型（如 llama.cpp/ollama）做内网 CI 代码审查
+- 在 Forgejo 实例上为 PR 生成 AI 审查意见
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **AI pull request reviews with any OpenAI- or Anthropic-compatible model — cloud or self-hosted.**
-> L13: The action reviews each pull request with the model you point it at. It collects the diff, linked issues, CI result
-> L17: - 🏠 **Local-model-first**: ollama, llama.cpp, vLLM, LiteLLM, or any OpenAI/Anthropic-compatible endpoint, with an o
+> L15: The action reviews each pull request at one verified head. One model reviewer examines the change through a bounded
+> L19: - 🏠 **Local-model-first**: ollama, llama.cpp, vLLM, LiteLLM, or any OpenAI/Anthropic-compatible endpoint, with an o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `fff209d3a637` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f88d971a6076` · [字段定义](../../DATASET.md)*

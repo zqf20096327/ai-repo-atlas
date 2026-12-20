@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/statuser-cloud/mcp) · [官网](https://statuser.cloud) · 组织维护
 
-**Statuser 监控服务的官方 MCP 服务器，供 AI 客户端管理服务器与状态页**
+**Statuser 监控服务的 MCP 服务器：让 AI 客户端直接管理账号**
 
-Statuser 官方发布的 Model Context Protocol 服务器，使 Claude Code、Cursor、VS Code、Windsurf、Claude Desktop 等 MCP 客户端通过 API 密钥直接操作 Statuser 账号：查看服务器状态与检查图表、处理事件（AI 摘要、PDF 报告、评论）、发布状态页事件报告与维护计划、配置通知规则与 Webhook。近 100 个工具分 8 组，可按组开关；写操作默认阻断，需环境变量或 confirm: true 确认。支持远程 Streamable HTTP 接入或本地 npx 运行（需 Node.js 18.17+），远程模式不支持本地文件上传与 SSE 传输。
+Statuser（服务监控/状态页平台）的官方 MCP 服务器，将 Statuser 公开 API 封装为 100+ 个工具，分 8 个工具组（账号、项目、监控、事件、状态页、通知等），供 Claude Code、Cursor、VS Code、Windsurf 等 MCP 客户端调用。支持两种接入：托管地址 https://mcp.statuser.cloud（Bearer key 认证），或本地 npx 运行（需 Node.js 22.19+ 与 STATUSER_API_KEY 环境变量，本地模式才支持上传本地文件）。默认阻止写操作，需 confirm:true 或 STATUSER_ALLOW_WRITE 放开；不支持 SSE 传输与仅 OAuth 的客户端。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Statuser 官方发布的 Model Context Protocol 服务器，使 Claude Code、Cu
 
 ## 能力要点
 
-- 近 100 个工具分 8 组，可按 toolsets 参数裁剪上下文占用
-- 写操作默认阻断，支持永久放行（STATUSER_ALLOW_WRITE）或单次 confirm: true 确认
-- 双接入方式：远程 Streamable HTTP（https://mcp.statuser.cloud）或本地 npx 运行
-- 已发布至 MCP 官方注册表 io.github.statuser-cloud/mcp
+- 100+ 工具分 8 组，可按 toolsets 参数裁剪以减少上下文与 token
+- 托管地址接入无需安装，本地 npx 运行无需全局安装与 Docker
+- 写操作默认阻断，逐次 confirm 或环境变量放行
+- 已收录于官方 MCP 注册表 io.github.statuser-cloud/mcp，支持 MCP-deeplink 一键安装
 
 ## 适用场景
 
-- 在 AI 编程客户端中直接查看服务器监控状态与事件诊断
-- 让助手代为发布状态页事件报告和维护计划
-- 通过对话配置通知规则、Webhook 与邮件渠道
+- 在 Claude Code/Cursor 里用自然语言查看服务器监控状态与事件诊断
+- 通过 AI 客户端在状态页发布事件报告和维护窗口
+- 用 AI 生成事件摘要并配置通知规则
 
 ## 场景标签
 
- · 领域:运维监控/MCP 工具
+ · 领域:运维监控/LLM基础设施
 
 ## 证据(README 行号)
 
-> L7: MCP-сервер для управления Statuser из ИИ-клиента — Claude Code, Cursor, VS Code, Windsurf, Claude Desktop и любого д
-> L9: С ним ассистент работает с вашим аккаунтом Statuser напрямую: смотрит состояние серверов, разбирает инциденты, публи
+> L10: MCP-сервер для управления Statuser из ИИ-клиента — Claude Code, Cursor, VS Code, Windsurf, Claude Desktop и любого 
+> L197: Более 100 инструментов разбиты на **8** логических групп. По умолчанию включены все; оставить только нужные можно 
+> L232: API-ключ Statuser даёт полный доступ к аккаунту, поэтому MCP-сервер по умолчанию блокирует все инструменты, которы
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `64a6bc666ed1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c31665f68f0f` · [字段定义](../../DATASET.md)*

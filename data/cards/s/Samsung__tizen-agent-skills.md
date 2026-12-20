@@ -2,9 +2,9 @@
 
 ⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Samsung/tizen-agent-skills) · [官网](https://github.com/Samsung/tizen-agent-skills#readme) · 组织维护
 
-**让 AI 编码代理安装和操作 Tizen SDK 的技能插件集**
+**为 AI 编码助手提供 Tizen 平台开发技能与插件**
 
-三星开源的 agent 技能与插件集合，把 Tizen 平台开发环境接入 Claude Code、Cline、Codex CLI、Gemini CLI 等编码助手。首个插件 tizen-sdk-skills 含 35 个技能与 29 个 agent，覆盖 SDK 安装、项目创建与构建（Web/.wgt、Native/.tpk、.NET、RPK、RPM）、模拟器与 sdb 设备管理、签名证书、远程调试（GDB/netcoredbg/CDP）、dlog 分析与 Playwright 测试；另含 Tizen Action Framework provider 开发插件。需 Node.js 22+ 与 Git，通过 git clone 后按主机运行 setup 脚本安装。
+Samsung 开源的 agent 技能与插件集合，把 Tizen 开发环境接入 Claude Code、Cline、Codex CLI、Gemini CLI 等 AI 编码助手。每个顶层目录是独立版本化的插件；首个插件 tizen-sdk-skills 包含 36 个技能，让 agent 通过自然语言（英文/韩文）完成 Tizen SDK 安装、Web/Native/.NET/RPK/RPM 项目创建构建、模拟器与设备管理、远程调试（GDB/netcoredbg/CDP）、证书管理、dlog 分析与 Playwright 测试。前置要求 Node.js 22+ 与 Git，通过 git clone 后按主机运行 setup 脚本安装。
 
 ## 筛选速览
 
@@ -13,32 +13,30 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- tizen-sdk-skills 提供 35 个技能、29 个 agent 及独立 tizen-sdk CLI（38 条命令）
-- 以自然语言（英文/韩文）完成 SDK 安装、构建、模拟器、签名与调试流程
-- 支持 Claude Code、Cline、Codex CLI、Gemini CLI、VS Code 及独立 CLI 多种宿主
-- 各插件独立版本化，含 VS Code 扩展（Tizen AI Extension）
+- tizen-sdk-skills 含 36 技能、30 agents 及独立 tizen-sdk CLI（38 命令）
+- 支持 Claude Code、Cline、Codex CLI、Gemini CLI、VS Code 等宿主，各主机有独立 setup 脚本
+- 覆盖 SDK 安装到调试、签名、测试的端到端 Tizen 开发流程
+- tizen-action-skills 支持 C#/C++/JavaScript/Flutter-Tizen 的 Action Provider 生成与注册
 
 ## 适用场景
 
-- 让编码代理从零安装 Tizen SDK 并创建 Web/Native/.NET 项目
-- 用自然语言驱动模拟器、真机 sdb 管理与远程调试
-- 为 Samsung TV 应用做构建、签名与 Playwright 测试
-- 开发并验证 Tizen Action Framework 的 on-device Agent provider
+- 让 AI 编码助手用自然语言完成 Tizen 应用的创建、构建与调试
+- 在 Samsung TV 模拟器上开发并测试 TV 应用
+- 为 Tizen 设备上的 on-device AI Agent 开发 Action Provider
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: **Tizen development skills and plugins for AI coding agents.**
 > L7: `tizen-agent-skills` is Samsung's open-source collection of agent skills and plugins that bring
 > L27: |`tizen-sdk-skills/`|Automates the Tizen SDK end to end: SDK install, project creation, build, emulator and device 
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3cdec5916291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `553dceacd891` · [字段定义](../../DATASET.md)*

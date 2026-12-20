@@ -2,34 +2,34 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
-**网站 AI 可见性扫描 CLI：12 维打分并生成 8 个 AI 可读文件**
+**为开发者扫描网站的 AI 可见性评分与修复文件生成 CLI**
 
-面向网站开发者的 AEO（Answer Engine Optimization）工具：用 npx 运行 aeorank-cli 扫描任意 URL，按 12 个维度（高/中/低权重）给出 0–100 的爬虫可访问性与可提取性评分，并生成 llms.txt、llms-full.txt、CLAUDE.md、schema.json、robots-patch.txt 等 8 个文件。提供 GitHub Action（可因 GPTBot 等被 robots.txt 屏蔽而使 PR 失败）与 GitHub App 两种 CI 途径，另有 11 个框架插件（Next.js/Astro/Nuxt 等）与实验性托管面板（Pro $29）。CLI 无限次免费，面板有配额限制。
+以 CLI/GitHub Action/GitHub App 三种形式运行：扫描指定 URL，按 12 个维度（llms.txt、schema.org、AI 爬虫可访问性等，权重分高/中/低）输出 0–100 分报告，并生成 8 个面向 AI 爬虫的文件（llms.txt、llms-full.txt、CLAUDE.md、JSON-LD、robots-patch.txt 等）。支持 11 个框架插件（Next.js/Astro/Nuxt 等），提供实验性托管仪表盘（免费档 1 站点 3 次/月，Pro $29）。CLI 无限次使用，MIT 许可，可自托管；不承诺引用保证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 维度评分（权重分 high/medium/low），0–100 分输出，支持 JSON 格式
-- 生成 8 个 AI 可读文件（llms.txt、CLAUDE.md、schema.json 等）
-- GitHub Action 可在 GPTBot/ClaudeBot/PerplexityBot/Google-Extended 被 robots.txt 屏蔽时使 PR 检查失败
-- 11 个框架插件（Next.js/Astro/Nuxt/Remix/SvelteKit 等）一键生成同套文件
+- 12 维度 0–100 评分，JSON 输出便于脚本处理
+- 生成 8 个 AI 可读文件（llms.txt/CLAUDE.md/JSON-LD 等）
+- GitHub Action 可在 robots.txt 屏蔽 GPTBot/ClaudeBot 等爬虫时使 PR 检查失败
+- 11 个框架插件一键生成 AEO 文件，支持自托管
 
 ## 适用场景
 
-- 在 CI 中对网站做 AI 爬虫可访问性检查并阻断配置回退
-- 为站点生成 llms.txt 等供 LLM 爬虫读取的文件
-- 检查并修复 robots.txt 中屏蔽 AI 爬虫的规则
+- 在 CI 中设置 AEO 分数门槛，拦截屏蔽 AI 爬虫的 PR
+- 为网站批量生成 llms.txt 等面向 LLM 爬虫的文件
+- 给 Next.js/Astro 等框架项目添加 AEO 文件生成配置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L34: npx aeorank-cli@0.1.1 scan https://your-site.com
-> L111: |`robots-patch.txt`|AI-specific robots.txt rules (GPTBot, ClaudeBot, PerplexityBot, Google-Extended)|
-> L162: |`aeorank-cli`|CLI — `npx aeorank-cli@0.1.1 scan <url>`|
+> L7:  AEOrank scores crawler access and extractability 0–100 across 12 dimensions (<code>aeorank-cli@0.1.1</code>), then 
+> L66: ### 1. CLI — scan any URL
+> L153: ## SaaS Dashboard (experimental)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `3f6019547de0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ea97eccb9625` · [字段定义](../../DATASET.md)*

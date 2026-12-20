@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/sonos/torch-to-nnef) · [官网](https://sonos.github.io/torch-to-nnef) · 组织维护
 
-**把 PyTorch 模型导出为 NNEF 交换格式的工具库**
+**将 PyTorch 模型导出为 NNEF 交换格式的 Python 工具**
 
-面向需要模型移植与部署的开发者：追踪任意 nn.Module（含量化模型），生成可移植的 NNEF 压缩包。NNEF 图为人类可读文本、权重单独存放，便于审计与调试；主要目标推理引擎为 SONOS 开发的 tract，导出时可选 check_io 比对 tract 与 PyTorch 输出。支持 CNN、transformer、LLM、多模态、NeMo ASR 等导出场景。兼容 PyTorch>=1.10，Linux/macOS，MIT/Apache-2.0 双许可。以 pip 包提供。
+torch_to_nnef 追踪任意 nn.Module（含量化模型、transformer、多模态 encoder+decoder），生成可移植的 NNEF 归档：图以人类可读文本保存，权重独立存文件，便于审计与调试序列化后的算子。主要支持目标是 SONOS 开发的推理引擎 tract，提供可选 check_io 步骤在导出时对比 tract 与 PyTorch 输出以验证一致性。通过 pip 安装，要求 PyTorch >= 1.10.0，支持 Linux 与 macOS；JIT 不可用时提供实验性 torch.export 前端。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 追踪任意 nn.Module（含量化模型）生成 NNEF 压缩包
-- 图与权重分离、graph.nnef 为纯文本可读
-- check_io 在导出时比对 tract 与 PyTorch 输出
-- 支持 LLM、多模态、NeMo ASR 等导出教程
+- 支持任意 forward 输入输出为张量的 nn.Module 导出（CNN、transformer、量化模型）
+- NNEF 图为人类可读文本，权重与图分离存放
+- check_io 选项在导出时对比 tract 与 PyTorch 输出
+- 支持动态轴、LLM、多模态与 NeMo ASR 模型导出教程
 
 ## 适用场景
 
-- 把训练好的 PyTorch 模型导出到 tract 等运行时部署
-- 审查模型被序列化的算子内容
-- 导出 LLM 或量化模型用于跨运行时推理
+- 把 PyTorch 模型导出为 NNEF 后在 tract 中运行
+- 审计模型序列化结果，检查具体哪些算子被导出
+- 导出量化或大语言模型用于推理部署
 
 ## 场景标签
 
- · 领域:深度学习工具链/模型交换格式
+ · 领域:深度学习/模型交换与推理
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ac0e36afd6c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e95a5f4360bf` · [字段定义](../../DATASET.md)*

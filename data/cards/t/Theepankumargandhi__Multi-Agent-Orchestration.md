@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Theepankumargandhi/Multi-Agent-Orchestration) · 个人维护
 
-**带证据核验的文档/网页问答研究助手（CiteRight）**
+**带引用溯源与答案校验的文档问答研究助手**
 
-面向需要可溯源回答的用户：读取 PDF/Markdown 建立混合检索（向量+BM25 融合重排），回答前由确定性 grounding 校验器逐条比对接证据，删除无支撑或与来源矛盾的声明，无证据时拒答。问答流经 17 节点的 LangGraph 状态机，含安全检查、网页搜索人工审批、计算器路由与每用户会话持久化；由 FastAPI 后端与 React 前端组成，支持 Docker Compose 部署。需 Groq 或 OpenAI API key，本地嵌入为默认。校验器为启发式而非蕴含模型，存在已知漏检（L120-124）。
+基于 LangGraph 状态机（17 个节点）与 FastAPI/React 构建的问答系统：从上传的 PDF/Markdown 与网页检索证据作答，每个事实声明经 grounding 校验映射到证据，无支持或与来源矛盾的声明被移除，全部不成立时拒绝作答。流程含安全审核、路由（文档/网页/计算器/聊天）、网页搜索人工批准、会话记忆与逐句流式输出。内置约 220 项测试、离线评测门禁与答案准确度评测。仓库原为更大的 agent 平台，旧功能保留在 archive 分支。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- grounding 校验器：逐声明映射证据、拒绝未检索到的引用、检测矛盾后释放/修复/弃答
-- 混合检索（向量+BM25 融合重排）带来源与章节引用
-- 网页搜索前人工审批（HITL），算术走计算器不走 LLM
-- CI 离线质量门（路由≥95%、grounding 14 例、证据质量、记忆隔离）
+- grounding 校验器逐声明映射证据，拒绝未检索页面的引用并捕捉数字/否定类矛盾
+- MCP 服务器模式向 Claude Desktop、Claude Code、Cursor 提供文档搜索与逐条核查两个工具
+- 混合检索（向量 + BM25，RRF 融合），嵌入默认本地运行无需 OpenAI key
+- 离线评测门禁：路由基准 ≥95%、14 例 grounding 评估、注入/重复证据过滤
 
 ## 适用场景
 
-- 用我自己的 PDF/Markdown 文档做带引用的问答
-- 要求每个回答都有来源、拦截编造引用
-- 对时效性问题先审批再联网检索
+- 对自己上传的 PDF 和 Markdown 文档提问并获得页面级引用
+- 让它在回答前核查并剔除无依据或与来源矛盾的声明
+- 作为 MCP 服务器给 Claude Desktop/Cursor 提供文档检索与答案核查
+- 对近期事件提问并在人工批准后进行网页搜索
 
 ## 场景标签
 
-`文档问答` `RAG` `多智能体` · 领域:Agent 开发
+`文档问答` `RAG` `多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: CiteRight checks the answer before you see it. Every factual claim is matched against the evidence
-> L19: - **Checks every answer.** A grounding verifier maps each claim to evidence, rejects citations to
-> L33:                        → draft answer → grounding check → release / repair / abstain
+> L3: A research assistant that answers from your documents and the web, cites where each claim came
+> L43: The flow is a LangGraph state machine with one node per step (17 in total), served by FastAPI
+> L151: **Answer accuracy** is measured by asking the real agent 50 questions (project docs, an uploaded
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ecc1fe02727d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c328f31f2418` · [字段定义](../../DATASET.md)*

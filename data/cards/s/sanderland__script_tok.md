@@ -2,15 +2,15 @@
 
 ⭐ 23 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sanderland/script_tok) · 个人维护
 
-**面向研究者的子词分词算法实现库（BPE/Unigram/MinGram 等）**
+**面向研究者的分词算法工具库：实现 BPE/Unigram/MinGram 等训练与评估**
 
-提供 SCRIPT 编码预分词及多种分词算法的 Python 实现：预分词模块（UTF-8、SCRIPT 编码、混合方案）、BPE（多 worker 训练）、Unigram（EM 训练与 Viterbi 解码）、MinGram、PathPiece、ConvexTok 基线，以及压缩率与形态学对齐评测工具。含 paper_utils 目录复现四篇论文结果，通过 uv 运行训练与实验脚本。面向分词研究与论文复现场景。
+论文配套代码库，提供基于 SCRIPT 编码的预分词与常规 UTF-8 字节分词工具，实现 BPE、Unigram（EM 训练、Trie、Viterbi 解码）、MinGram、PathPiece、ConvexTok 五类分词算法，支持多 worker 训练、预分词语料分区存储、压缩率与形态学评分评估，并附带复现四篇论文全部实验的脚本与 notebook。安装依赖 uv 管理；面向 NLP/tokenization 研究者，用于训练分词器与复现论文结果。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 实现 BPE/Unigram/MinGram/PathPiece/ConvexTok 五种分词算法
-- SCRIPT 编码系列预分词器（含字符边界与继承脚本约束变体）
-- 压缩率与形态学对齐（MorphAlign）评测工具
-- paper_utils 脚本复现四篇论文的表格与图表
+- 实现 BPE/Unigram/MinGram/PathPiece/ConvexTok 五类分词算法
+- 多种预分词器：SCRIPT 编码、字符边界强制、GPT-4 风格正则+UTF-8
+- paper_utils/ 提供四篇论文的完整复现脚本与表格/图表生成
+- 预分词语料分区存储与 SQLite/Parquet 格式的语料计数管理
 
 ## 适用场景
 
-- 训练与比较不同子词分词算法
-- 复现 BPE Stays on SCRIPT 等论文结果
-- 评测分词器的压缩率与形态学对齐
+- 训练多语言 BPE 或 Unigram 分词器并对比压缩率
+- 复现分词相关论文的实验表格与图表
+- 评估不同预分词方案的形态学对齐表现
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3: This repository provides tools for tokenization, focused on SCRIPT encoding, but also supporting UTF-8.
 > L4: It contains implementations for **BPE**, **Unigram**, **MinGram**, **PathPiece**, and **ConvexTok** tokenization alg
-> L14: This repository provides tools for SCRIPT encoding-based pre-tokenization with BPE and Unigram, as well as regular 
-> L72: The `paper_utils/` directory contains scripts to reproduce paper results from scratch:
+> L25: - **`tokenizers/`**: Tokenization algorithms
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e9dfc3d3b286` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `655a9de499c3` · [字段定义](../../DATASET.md)*

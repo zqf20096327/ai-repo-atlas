@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Shikigami-Lab/Shikigami-Protocol) · 组织维护 · 中文 README
 
-**本地优先的 AI 桌面角色伴侣框架，提供持久状态与记忆**
+**本地优先的 AI 桌面角色陪伴框架，带记忆与情绪状态机**
 
-一个本地优先的 AI 桌面角色伴侣应用，面向工作、学习和日常陪伴场景。核心机制包括情绪×精力×好感度状态机、内置记忆管线（事实抽取、向量检索、每日总结）、后台反思与沉默后主动发言、人格演进与一键回滚。提供 Electron 桌面端（从源码运行）与 Docker Web UI 两种方式，支持语音对话、桌面宠物、群聊、todo/计时器/搜索工具，工具默认关闭需手动开启。
+Electron/Vue + FastAPI 的桌面陪伴应用：角色卡定义初始人格，聊天中由模型抽取事实与共同经历形成记忆，情绪/精力/好感度状态跨会话延续；安静时后台反思并按沉默时长、冷却与每日上限主动发言；长期记忆可触发人格缓慢演化且可回滚。任务功能经 Docker 任务容器搜索、写文件、跑代码。无预编译安装包，需源码运行或 Docker 部署；模型可用云端 API 或本地端点。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 情绪×精力×好感度状态机，状态持续并随时间衰减
-- 内置记忆管线：事实抽取＋向量检索＋每日总结
-- 反思与紧迫度阈值触发沉默后的主动发言
-- 本地数据存储（AGPL），支持群聊与桌面宠物（Live2D/Cubism）
+- 记忆管线：事实抽取、ChromaDB 语义检索（可选）、每日日记与滚动摘要
+- 情绪 × 精力 × 好感度状态机，影响后续回复语气与亲疏
+- 后台反思与主动发言，支持 Focus 模式（body doubling）
+- 人格演化：证据驱动的小幅修改、核心锚点、原文永不覆盖
 
 ## 适用场景
 
-- 工作或学习时有一个本地角色陪伴并保持上下文连续
-- 在手机或平板上通过同网络的 Web UI 继续对话
-- 与多个角色人格进行群聊并按角色区分发言
-- 用 todo、提醒和网络搜索工具边聊边记事
+- 工作或学习时让角色安静陪伴并计时提醒
+- 让角色记住长期目标和进度并定期跟进
+- 让角色代办检索、整理文件与运行代码等任务
 
 ## 场景标签
 
-`聊天机器人` `RAG` `AI 助手` · 领域:对话与助手
+`聊天机器人` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **A local-first AI desktop companion for work, study and everyday life**
-> L52: Shikigami bets on **state machines, reflection, proactivity, and an integrated memory pipeline** (**bones**) to giv
-> L63: |**Data & sovereignty**|Keep your own conversations and persona state, and choose your model provider.|**Local-firs
+> L48: |**Right away**|Chat, memory, emotion, energy and affinity, persona evolution, group chat, `/todo`, `/timer` and `/
+> L127: Chat, tool execution, reflection, memory extraction, vision and embeddings can each use their own model, so backgr
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f4ecddab12a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `54d70e12f356` · [字段定义](../../DATASET.md)*

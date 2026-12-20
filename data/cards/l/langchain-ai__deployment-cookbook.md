@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/langchain-ai/deployment-cookbook) · [官网](https://docs.langchain.com/langsmith/deployment) · 组织维护
 
-**LangChain agent 生产部署参考实现集（多平台全栈示例）**
+**在生产环境部署 LangChain agent 的参考实现与示例集**
 
-由 LangChain 官方维护的部署示例集：每个目录是一个自包含的全栈聊天应用（流式 UI、子 agent、线程历史），基于同一 Agent Streaming Protocol，分别部署到 LangSmith、Cloudflare Workers、Next.js/Vercel、SvelteKit、Deno、Nuxt 等平台。统一架构包含 agent 运行时（LangGraph 或 deepagents，配 checkpointer）、实现 /api/threads 端点的协议服务器、会话与运行管理、基于框架绑定（React/Vue/Svelte/Angular）的聊天前端。所有示例共用同一演示 agent（coordinator 委派 researcher 与 math-whiz 子 agent，工具为 mock）。各目录自带 README、环境配置与部署说明。
+langchain-ai 维护的部署示例仓库，提供一个在生产环境运行 LangChain agent 的全栈参考实现：带流式 UI 的聊天应用、子 agent 委派与线程历史。当前示例 js-langsmith 将 deep agent 运行在 LangSmith Agent Server 上，Vite + React 前端通过 @langchain/react 2.0 从服务器流式读取，可部署到 Vercel、Netlify 或 Cloudflare Pages；示例内 search_web 与 calculator 工具均为 mock，无需外部服务即可运行，并附从本地到部署的完整教程。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 统一 Agent Streaming Protocol，跨 6 个托管平台的可对比全栈示例
-- 四个组成部分的参考架构：agent 运行时/协议服务器/会话管理/前端
-- 生产持久化选项：Redis、Postgres、SQLite 或平台存储替换内存 checkpointer
-- LangSmith 两种部署路径：自持 LangGraph Agent Server 与 Managed Deep Agent（工具转为 MCP 服务器）
+- 生产环境运行 LangChain agent 的全栈参考实现（流式 UI + 子 agent + 线程历史）
+- js-langsmith 示例运行在 LangSmith Agent Server，前端部署到 Vercel/Netlify/Cloudflare Pages
+- 内置 mock 工具，示例无需外部服务即可运行
 
 ## 适用场景
 
-- 需要上线 agent 产品的团队选取匹配托管环境的起步模板
-- 学习 Agent Streaming Protocol 服务端端点与 SSE 流式实现
-- 比较不同平台（Cloudflare/Next.js/Deno/Nuxt 等）上部署 agent 的方式
+- 为 LangChain agent 搭建可流式输出的生产级聊天前端
+- 参考 coordinator/researcher 结构组织子 agent 委派
+- 查看部署 agent 与 UI 的完整流程教程
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 部署
+`Agent 框架` `教程课程` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Reference implementations for running LangChain agents in production. Each example is a full-stack chat app — stream
-> L13: The agent itself, typically a LangGraph graph or `deepagents` coordinator, with tools, optional subagents, and midd
-> L102: All examples share the same demo agent: a coordinator that delegates to `researcher` and `math-whiz` subagents wit
+> L3: A reference implementation for running a LangChain agent in production: a full-stack chat app with a streaming UI, s
+> L7: `js-langsmith` runs a deep agent on LangSmith Agent Server. Its Vite + React chat UI streams from the server with `@
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `9a731b544ca4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a2923c2434d0` · [字段定义](../../DATASET.md)*

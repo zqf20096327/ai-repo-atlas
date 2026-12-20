@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/a-tokyo/aiworkspace) · 个人维护
 
-**跨多仓库工作区统一管理 AI 编程工具技能与配置**
+**跨多仓库工作区统一管理 AI 编码工具技能与配置**
 
-以单一 workspace 仓库作为规范来源，通过 npm install 将配置镜像到父级根目录、为各 AI 编程工具（Cursor、Claude Code、Codex、Copilot 等 40+ 工具）symlink 技能与 MCP 服务器，并安装 git hooks 保持同步。提供 skills:add/remove 按注册表安装技能并用 skills-lock.json 锁定，MCP 服务器一次定义多处生成，遵循 nearest-wins 知识层级。要求 Node.js >= 18 与 Git。
+以一个 workspace/ 仓库作为 AI 配置的唯一来源：npm install 时把 root-config/ 下的指令、规则、MCP 服务器镜像/软链接到 Cursor、Claude Code、Codex、Antigravity、VS Code Copilot 等工具的配置路径，并安装 git hook 保持同步。技能从注册表安装并记录在 skills-lock.json，支持最近优先的知识层级与嵌套工作区边界处理；MCP 密钥经 .env.local 管理。需要 Node.js >= 18 与 Git。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- npm install 自动镜像配置、symlink 技能与 MCP 服务器并安装 git hooks
-- skills-lock.json 锁定技能来源与哈希，重装自动恢复
-- MCP 服务器一处定义，为 Claude Code/Cursor/VS Code/Codex 生成对应配置文件
-- nearest-wins 知识层级：越靠近代码的配置优先级越高
+- 一份 .agents/mcp.json 同步生成多编辑器 MCP 配置（symlink/twin）
+- skills:add 从注册表安装技能，skills-lock.json 锁定来源与哈希
+- nearest-wins 知识层级：工作区级与项目级配置就近生效
+- 嵌套工作区作为边界跳过，支持多团队分层管理
 
 ## 适用场景
 
-- 团队统一各项目与成员的 AI 工具配置，避免漂移
-- 为多仓库 monorepo 场景共享技能、规则与 MCP 服务器
-- 按注册表安装并锁定 agent 技能版本
+- 团队统一维护 Cursor 规则与 Claude Code 技能，避免成员间配置漂移
+- 让 Agent 在多仓库中共享 API 约定与 MCP 工具
+- 为工作区统一接入 context7 等 MCP 服务器并管理密钥
 
 ## 场景标签
 
- · 领域:开发者工具/AI 工程化
+ · 领域:开发者工具/AI 编码工作流
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `7a55b8db7169` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `af4eb0bfa22d` · [字段定义](../../DATASET.md)*

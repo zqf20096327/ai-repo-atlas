@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
 
-**面向散户交易者的 Polars 量化交易框架，覆盖回测到实盘**
+**面向个人交易者的 Polars 量化交易框架：回测到实盘全流程**
 
-以 Polars 为核心的算法交易框架，采用基于 DAG 的组件架构（features、models、strategies），覆盖策略原型、向量化回测、模拟/纸面交易到实盘交易与监控的完整流程。支持 tick/秒/分钟级数据回测，兼容任意 ML 框架训练模型，提供 LEGO 式策略与模型组合机制，改一行代码即可从回测切换到实盘。数据工作由姊妹库 pfeed 承担；目前实盘交易短期仅支持 Hyperliquid，事件驱动回测仍在开发中。
+以 Polars 为中心、基于 DAG 组件架构（features/models/strategies）的算法交易框架，覆盖策略原型、向量化回测、模拟/纸面/实盘交易到监控跟踪的全生命周期。支持将组件转为 ray 并行 actor，一等支持 pytorch 与 sklearn 做模型训练与模型回测。当前仅支持向量化回测，事件驱动回测与实盘交易仍在开发中，实盘近期仅支持 Hyperliquid。安装推荐用 uv 并设置依赖冷却期以降低供应链风险。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
--  dataframe 为中心、DAG 组件架构（features/models/strategies）
-- ML-framework agnostic：可接入用户自选框架训练模型
-- LEGO 式策略与模型嵌套组合
-- 回测与实盘仅改一行代码切换
+- DAG 组件架构：features、models、strategies 可自由组合
+- numba 加速的向量化回测，与 vectorbt 做过一致性测试
+- 一等支持 pytorch 与 sklearn，支持模型回测
+- 加一个 num_cpus 参数即可将组件转为 ray 并行 actor
 
 ## 适用场景
 
-- 用 tick/秒/分钟数据做向量化回测验证策略
-- 接入自选 ML 框架训练并部署交易模型
-- 从回测无缝切换到 Hyperliquid 实盘交易
+- 用 Polars DataFrame 做策略原型与向量化回测
+- 训练机器学习模型后接入模型回测流程
+- 研究加密货币或股票的量化交易策略
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: `pfund` (/piː fʌnd/) is a **dataframe-centric** algo-trading framework built around [Polars] with **a DAG-based com
-> L33: - [x] Trains machine learning models using your favorite frameworks, i.e. PFund is **ML-framework agnostic**
-> L25: > - `pfund` currently supports **vectorized backtesting** (event-driven backtesting and live trading are in progres
+> L19: `pfund` bridges the gap between algo-trading, machine learning, and data engineering ― bringing modern tools like [
+> L23: `pfund` (/piː fʌnd/) is a **dataframe-centric** algo-trading framework built around [polars] with **a DAG-based com
+> L34: - [x] **Deep Learning Native** ― First-class support for [pytorch] and [sklearn]
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `878f4fe2d04e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `cae507ba6650` · [字段定义](../../DATASET.md)*

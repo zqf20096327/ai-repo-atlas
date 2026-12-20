@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · 推送 2026-12-03 · [GitHub](https://github.com/spicy-lemonade/zest-cli) · 组织维护
 
-**本地离线小模型驱动的自然语言转 CLI 命令工具（macOS）**
+**Mac 上离线运行的本地小模型：自然语言转 shell 命令**
 
-面向 macOS 用户的命令行助手：输入自然语言（涉及文件管理、网络、Docker、Git、系统等场景），由本地运行的微调小语言模型翻译为 shell 命令。模型为 Qwen3.5-9B（SFT 约 7.4 万条真实样本后 DPO 对齐），量化为 Q5_K_M GGUF（约 6.6GB），内嵌 llama.cpp 推理引擎，通过 Metal 使用 Mac 内置 GPU（自动回退 CPU）。推理完全离线、无 API key、无遥测；训练流程另使用 GCS/Colab。README 提示对单一请求效果更好，仅在 zestcli.com 提供更多信息，未在本 README 中给出安装命令。
+Zest CLI 在 macOS 本地运行一个经 SFT 与 DPO 训练的 Qwen3.5-9B 模型（GGUF Q5_K_M，约 6.6GB），将自然语言翻译为 shell 命令，推理通过内置 llama.cpp 引擎进行，可离线运行、无需 API key，使用 Mac 内置 GPU（Metal）并有 CPU 回退。仅支持 macOS。适用于单条请求式命令生成，作者注明多步复合请求效果较差。README 另含团队训练基础设施（GCP/GCS、Terraform 等）说明。
 
 ## 筛选速览
 
@@ -13,31 +13,31 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言翻译为 shell 命令，覆盖文件/网络/Docker/Git/系统等场景
-- Qwen3.5-9B 经 SFT+DPO 微调，量化为 Q5_K_M GGUF（约 6.6GB）
-- 内嵌 llama.cpp 引擎，Metal GPU 加速并自动 CPU 回退，无需额外安装
-- 推理完全离线，无云依赖、无 API key、零遥测
+- 内置 llama.cpp 引擎与量化 GGUF 模型（约 6.6GB），无需额外安装
+- 本地 Metal GPU 推理，自动 CPU 回退，无需独立显卡
+- 约 74,000 真实样本 SFT 训练并经 DPO 对齐
+- 无云依赖、无遥测、查询不离开设备
 
 ## 适用场景
 
-- 不记得具体命令语法时用自然语言生成 shell 命令
-- 在无网络或注重隐私的环境下做本地命令行操作
-- 快速执行 Docker、Git、磁盘检查等常见终端任务
+- 用自然语言生成网络/端口查看命令
+- 从对话描述生成 Git 查询命令
+- 快速生成磁盘用量等系统管理命令
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`推理引擎` `模型量化` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: Zest CLI translates natural language into shell commands using a local small language model. MacOS only. Learn more 
+> L5: Zest CLI translates natural language into shell commands using a local small language model. MacOS only.
 > L31: Zest CLI runs a single model, Qwen3.5-9B, fine-tuned for natural language to CLI translation with supervised fine-t
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4c2d48f881a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f19381e24f3d` · [字段定义](../../DATASET.md)*

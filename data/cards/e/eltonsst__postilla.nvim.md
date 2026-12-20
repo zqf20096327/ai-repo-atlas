@@ -2,15 +2,15 @@
 
 ⭐ 23 · Lua · MIT · 推送 2026-12-08 · [GitHub](https://github.com/eltonsst/postilla.nvim) · 个人维护
 
-**Neovim 插件：逐行给 AI 代理代码写行内评审注释并导出反馈**
+**Neovim 插件：像审 PR 一样给 AI agent 写的代码留评审意见并导出**
 
-面向 AI-agent 编码工作流的 Neovim 插件：在不修改源文件的前提下给指定行或行区间附加多行注释，在底部分屏编写评论且被审代码保持可见。审阅完成后将全部注释以 revdiff 标注格式复制到剪贴板，可直接粘贴给 Codex 等编码代理。支持注释随代码移动重定位、被审代码变更时警告并阻断导出、会话跨 Neovim 重启恢复。要求 Neovim 0.10+，Git 与剪贴板支持为推荐项。
+面向使用 AI 编码 agent 的 Neovim 用户的代码评审插件：通过 :PostillaDiff 打开自上次提交或分支分叉点以来的变更，支持分屏/统一视图、文件面板分组（实现/测试/文档/生成代码），在行、范围或整个文件上撰写注释；完成后将反馈以 revdiff 注解格式复制到剪贴板，供粘贴回 Claude Code、Codex 等 agent 继续迭代。注释持久化在 Neovim state 目录，代码变动后标记并阻止导出过期反馈。不改动文件、不进行 git 暂存/提交、不连接 GitHub。要求 Neovim 0.10+、Git 与剪贴板提供程序。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对精确行/行区间附加多行注释且不改动源文件
-- 代码移动时保持注释附着，代码变更时警告并阻断导出
-- revdiff 标注格式导出到剪贴板，注释关联文件与行号
-- 评审会话存储在项目外，重启后可恢复
+- 行/范围/整文件三级注释，导出为 revdiff 注解格式到剪贴板
+- :PostillaDiff 按分支分叉点对比整个分支，含文件分组面板
+- 注释随代码行移动保持关联，代码变更后标记并阻断导出
+- 会话可恢复，注释存放于 Neovim state 目录，不触碰用户文件
 
 ## 适用场景
 
-- 在 Neovim 中逐行审查 AI 代理写的代码
-- 把结构化的行级反馈粘贴回 Codex 等编码代理继续对话
-- 中途暂停评审并跨会话恢复未完成的注释
+- 审查 Claude Code / Codex 等 agent 生成的改动并把反馈贴回给 agent
+- 像审 PR 一样在 Neovim 内审查整个分支的修改
+- 与 agent 多轮迭代时保留结构化的行级评审意见
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: **Review the code your agent wrote, line by line, inside Neovim.**
-> L10: When the review is done, it copies structured feedback to your clipboard, ready
-> L11: to paste into Codex or another coding agent.
+> L7: Review the code your agent wrote the way you'd review a pull request, without
+> L12: understand. Paste it back into Claude Code, Codex or whatever you use, and
+> L201: Postilla is for reviewing what an agent wrote and telling it what to change.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `6e40c4fc8f12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `df86666bb315` · [字段定义](../../DATASET.md)*

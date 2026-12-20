@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/schwabauerbriantomas-gif/m2m-vector-search) · 个人维护
 
-**带 GPU 加速与在线学习的向量搜索引擎（Python 库）**
+**边缘设备上的向量搜索引擎：Gaussian splat 索引与 Vulkan/CUDA 加速**
 
-以 pip 包提供的向量搜索引擎：每个向量表示为可学习的高斯 splat（μ/κ/α 三参数），支持基于用户反馈的 Hebbian 在线更新而无需重建索引，提供 HRM2 分层路由、能量模型不确定性量化、SOC 自动剪枝、BM25+向量混合检索（RRF 融合）与 FastAPI REST 接口。后端支持 CPU、NVIDIA CUDA 与 AMD Vulkan，含分布式 edge/cluster 模式，并内置 LangChain BaseRetriever 集成。README 自述为纯 Python/NumPy 单线程实现，原始 QPS 低于 FAISS/HNSW，定位在自适应记忆场景。
+Machine-to-Memory：一个纯 Python/NumPy 实现的向量搜索引擎，每个向量存储为 Gaussian splat（中心 μ、浓度 κ、幅度 α），查询经 HRM2 层次路由到粗簇而非全量扫描；结果附带基于能量的置信度，分布外查询可见饱和上限；元数据过滤器 fail-closed（未知算子抛错）。支持持久化与 HMAC 签名、FastAPI HTTP 服务、LangChain VectorStore 集成、Hebbian 反馈学习与显式调用的 SOC 整合。CPU 默认后端，CUDA/Vulkan 为可选 extra；无多 GPU 支持，LlamaIndex 仅为示例未真正集成。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 高斯 splat 表示 + 基于反馈的在线学习（无需重建索引）
-- CPU / NVIDIA CUDA / AMD Vulkan 多后端统一 API
-- 混合 BM25+向量检索，RRF/加权/纯向量/纯关键词融合
-- 原生 LangChain BaseRetriever 实现与 REST API（FastAPI）
+- 每个向量以 Gaussian splat 表示，HRM2 层次路由代替全量扫描
+- 每个结果输出 energy 与 confidence，分布外查询有可见上限
+- fail-closed 元数据过滤器，在 top-k 之前执行
+- LangChain VectorStore 集成与 BM25+向量 RRF 混合检索
 
 ## 适用场景
 
-- 为 AI agent 构建可随反馈自适应的持久语义记忆
-- 在资源受限设备上做本地向量相似度检索
-- 需要带置信度评分的语义搜索与混合关键词检索
+- 在资源受限的边缘设备上运行本地语义检索
+- 为 RAG 应用提供带置信度标注的向量检索层
+- 对检索结果做基于元数据过滤的精确召回
+- 通过 REST API 在本地提供向量搜索服务
 
 ## 场景标签
 
-`语义搜索` `向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9:  Machine-to-Memory &mdash; A vector search engine with probabilistic Gaussian Splats,
-> L64: - **Multi-GPU Backend** — CPU, NVIDIA CUDA, and AMD Vulkan through a single API. Backend selection is transparent.
-> L66: - **LangChain Integration** — Native `BaseRetriever` implementation with full CRUD support.
+> L9:  Machine-to-Memory &mdash; a vector search engine where every vector is a
+> L39: - **LangChain integration** — a `VectorStore` (`M2MVectorStore`); the retriever is `as_retriever()`.
+> L53: Extras: `[api]` for the HTTP service, `[langchain]`, `[embeddings]` (torch + sentence-transformers, also needed for
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `941d6c454860` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `6e825873ca23` · [字段定义](../../DATASET.md)*

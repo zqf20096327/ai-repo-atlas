@@ -2,9 +2,9 @@
 
 ⭐ 23 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/sailry/sailry-code) · [官网](https://sailry.dev) · 组织维护 · 中文 README
 
-**开发者在自己机器上运行编码 Bot 团队的原生 GPU 桌面工作站**
+**面向开发者的纯 Go 原生 AI 编码工作站与多 Bot 团队桌面**
 
-用纯 Go 编写、原生 GPU 渲染（无 Electron/Node.js/WebView）的 AI 编码工作站与多 Bot 协作桌面应用。用户通过 BYOK 接入模型提供商，运行单个编码 Bot 或多 Bot 小队执行编码任务，桌面端包含文件、Git 分块暂存、终端、数据库与 SSH 工作台；通过 libp2p 端到端加密 P2P 连接远程 Linux/GPU 主机上的 sailry-host 后台服务，手机扫码配对后可审批工具调用、查看 diff 与终端。提供 macOS/Windows 桌面安装包、Linux 主机与移动端 APK/TestFlight，也可从源码构建。README 声明处于 early preview，建议备份重要工作。
+以纯 Go 编写、GPU 原生渲染的桌面应用（无 Electron/Node.js/WebView），在本机或远程 Linux/GPU 服务器上运行编码 Bot 与多 Bot 协作组。核心机制包括：libp2p 端到端加密 P2P 连接桌面与手机（带中继回退，无需端口转发/VPN）、sailry-host 后台服务在断开连接后继续执行任务、BYOK 接入多种模型端点、Git worktree 隔离与任务卡跨仓库分发。桌面端支持 macOS 13+/Windows 10+，Host 支持 macOS/Linux，处于早期预览阶段。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 纯 Go 原生 GPU 桌面，零 Electron/Node.js/WebView
-- 多 Bot 小队：每 Bot 独立模型/提示/技能，@ 提及与并行子代理、内置 Bot Market
-- libp2p 端到端加密 P2P 连接手机与远程主机，无需端口转发或 VPN
-- 工程工作台：Git hunk 暂存、终端、PostgreSQL/MySQL/SQLite/SSH/SFTP，凭据不进入提示
+- 纯 Go 原生 GPU 渲染桌面，零 Electron/Node.js/WebView
+- libp2p 端到端加密 P2P 连接，支持中继回退与手机扫码配对
+- 多 Bot 协作组：每 Bot 独立模型/提示词/技能，Bot Market 内置市场
+- 集成 Files、Git hunk 暂存、终端、数据库（PostgreSQL/MySQL/SQLite）、SSH/SFTP 工作台
 
 ## 适用场景
 
-- 在笔记本或 GPU 服务器上运行编码 Bot 处理本地项目任务
-- 手机远程跟进会话、审批工具调用、查看 Git diff 与实时终端
-- 跨仓库派发任务卡片并用 Git worktree 隔离执行
+- 在笔记本或远程 GPU 服务器上运行编码 Bot 处理仓库任务
+- 通过手机扫码跟进会话、审批工具调用、查看 Git diff
+- 跨多个仓库分发任务卡并保持 Git worktree 隔离
+- 在本地管理数据库、SSH 连接与代码工作流
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `GUI 自动化` `知识库管理` · 领域:Agent 开发
+`编码 Agent` `多智能体` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  An open-source, pure-Go native AI coding workstation and multi-Bot team desk for your own machines.
 > L18: Run dedicated coding Bots and multi-Bot squads right where your code lives—on your laptop, office machine, or remot
 > L50: |**Multi-Bot Squads & Market**|Specialist Bots with per-Bot models, prompts, and skills; `@` mentions, parallel sub
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `36cd9782a90f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7e880efdbb75` · [字段定义](../../DATASET.md)*

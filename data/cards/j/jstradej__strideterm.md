@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jstradej/strideterm) · 个人维护
 
-**把终端、AI 编码代理、Git、Docker 组织进工作区的桌面终端管理器**
+**把终端、AI 编码代理、PR 审查与 Docker 组织进可远程访问的工作区**
 
-面向开发者的桌面终端工作区应用：将 Shell 终端、Claude Code/Codex/Gemini CLI/GitHub Copilot/OpenCode 等 AI 编码代理、GitHub 与 Azure DevOps PR 审查、Git 多仓管理、Docker 容器管理整合到按项目划分的工作区，支持分屏网格、多窗口、SSH、远程访问（LAN/Cloudflare 隧道、手机适配 Web 客户端）、Telegram 机器人控制与命令/代理完成通知（含 Claude Code 可选自动批准并写入 SQLite 审计日志）。本地功能免费，托管移动服务需订阅。提供 Windows/macOS/Linux 预构建安装包，配置存储于 ~/.strideterm/。
+面向开发者的工作区式开发终端：将 shell 标签页、AI 编码代理、PR 审查、Docker 管理与 Git 集成组织为按项目划分的 workspace，支持多仓库工作区、分屏网格、SSH/tmux 会话接入，以及经 LAN 或 Cloudflare 隧道从手机等设备远程访问。关键机制包括：以标签模板接入 Claude Code、Codex、Gemini CLI 等代理，Worker/Judge 任务监督，沙箱隔离运行代理，SQLite 审计的自动批准，以及基于 OSC 133 与静默启发式的代理完成/提问通知。免费本地功能与需订阅的托管移动服务区分发布。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 工作区组织终端标签、AI 编码代理、Git、Docker 与文件管理
-- Agent Task Runner 用 Worker/Judge 代理监督编码任务
-- 远程访问：LAN/Cloudflare 隧道 + 手机适配 Web 客户端，会话可撤销
-- 完成通知区分提问与空闲等待；Claude Code 可选自动批准带 SQLite 审计记录
+- 标签模板接入 Shell、Claude Code、Codex、Gemini CLI、GitHub Copilot、OpenCode 等预设
+- 代理沙箱隔离运行，自动批准带 SQLite 审计记录
+- GitHub/GitLab/Gitea/Azure DevOps PR 审查与 Jira 集成
+- LAN/Cloudflare 远程访问，移动端自适应 Web UI 与触屏文本选择
 
 ## 适用场景
 
-- 把多个项目的终端、AI 代理和 Git 工作集中到一个应用管理
-- 在手机上通过远程访问查看和操控本地工作区
-- 让代理跑任务时收到完成或提问通知，不必盯屏幕
+- 在同一界面按项目管理多个仓库的终端与代理任务
+- 在手机上通过远程访问查看和操作开发工作区
+- 定时或事件触发运行代理，收到任务完成与权限提问通知
 
 ## 场景标签
 
- · 领域:开发者工具/终端
+ · 领域:开发者工具/终端工作区管理
 
 ## 证据(README 行号)
 
 > L3: **strIDEterm** organizes your shells, AI coding agents, code reviews, Docker, and Git into workspaces you can access
 > L10: - **Tab Templates** - quickly add Shell, Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode, Dev Server, File
+> L25: - **Agent Task Runner** - supervise coding tasks with Worker and Judge agents from supported AI coding tools — see 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `fedce104c98d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `43217e28a429` · [字段定义](../../DATASET.md)*

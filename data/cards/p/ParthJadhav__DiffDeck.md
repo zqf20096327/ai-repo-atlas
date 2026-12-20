@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ParthJadhav/DiffDeck) · 个人维护
 
-**在浏览器中查看 Git diff 并可批注导出给 AI agent 的 CLI 工具**
+**在浏览器中审阅 Git diff 并把注释打包发给 AI agent**
 
-npm 全局安装的命令行工具：`diffdeck` 启动本地 Web UI 渲染 `git diff` 输出并自动打开浏览器，参数与 `git diff` 兼容。面向终端与 SSH 环境下缺少可视化 diff 视图的开发者；支持按行评论，评论可连同代码上下文复制为 Markdown 或版本化 JSON，交给 Claude Code、Cursor 等编码 agent 处理。默认只读绑定回环地址，写操作需 `--write` 显式开启并需确认。要求 Node.js 20+ 与 Git。
+从终端启动本地 Web UI，在浏览器中渲染指定的 Git diff，支持逐行评论、已读标记、文件树/提交列表导航、图片对比与键盘快捷键。评论可导出为 Markdown 审查包或版本化 JSON，并可连同周边代码上下文复制或发送到终端供 AI agent 使用。默认只读，--write 启用暂存/还原等仓库写操作；超出 loopback 暴露时生成随机 capability token 保护访问。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ npm 全局安装的命令行工具：`diffdeck` 启动本地 Web UI 渲染 `git 
 
 ## 能力要点
 
-- `diffdeck` 启动本地 Web UI 渲染 Git diff，参数与 git diff 兼容
-- 行级评论可连上下文打包为 Markdown/JSON 复制或发送到终端
-- 支持大 diff（23k+ 文件虚拟化）、图片对比、无障碍线性补丁视图
-- 默认只读回环绑定，`--host` 暴露时自动生成能力 token 鉴权
+- 接受与 git diff 相同的参数，浏览器内渲染补丁
+- 行级评论可标注 Blocking/Nit/FYI 并打包为 Markdown 供 agent 使用
+- --watch 监视 diff 变化并通知浏览器，审查状态本地持久化
+- loopback 之外的暴露通过随机 capability token 保护
 
 ## 适用场景
 
-- SSH 到服务器时仍想用可视化界面审查代码改动
-- 对 diff 行写评论后一次性交给 AI 编码 agent 修复
-- 在没有内置 diff 视图的编辑环境里做代码走查
+- SSH 到服务器时仍想在浏览器里做可视化的 diff 审查
+- 终端里 git diff 输出难以阅读时改用网页界面审阅
+- 把带代码上下文的审查评论一次性交给 AI agent 修改
 
 ## 场景标签
 
- · 领域:开发者工具/代码审查
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: `diffdeck` starts a local web UI for the diff you ask Git for, then opens it in your browser. Use it when:
+> L5: Open a Git diff in your browser from the terminal.
 > L15: Optionally, you can comment on changed lines and copy all of them at once for your AI to resolve — the surrounding 
-> L19: Tell your coding agent (Claude Code, Cursor, etc.):
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `62700b94e6e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `20a85361faac` · [字段定义](../../DATASET.md)*

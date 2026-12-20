@@ -2,9 +2,9 @@
 
 ⭐ 23 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
 
-**本地 AI 网关：用统一端点代理多上游模型服务**
+**本地 AI 网关：统一 Anthropic/Gemini/OpenAI 接口接入多上游**
 
-Go 编写的反向代理，在本地暴露 Anthropic Messages、Gemini 与 OpenAI Chat Completions/Responses 兼容 API，将请求路由至 GitHub Copilot、Azure OpenAI、OpenAI Codex 或通用 OpenAI/Anthropic 兼容上游。支持 schema v2 显式路由、有序故障转移与语义策略路由，可通过 vekil launch 以短时会话启动 Claude Code、Codex CLI、Copilot CLI。提供 Docker 镜像、原生二进制与 macOS 托盘应用（Homebrew 安装，应用未签名）。
+Go 编写的反向代理，把 Anthropic、Gemini 和 OpenAI 兼容 API 暴露在一个本地端点后，可零配置对接 GitHub Copilot，或通过 YAML 配置将指定模型路由到 Azure OpenAI、OpenAI Codex 及通用兼容上游。支持多供应商路由、有序故障转移、语义策略路由、流式与工具调用、token 缓存；另可一键启动 Claude Code、Codex CLI 等编码代理的临时代理会话。提供 Docker、二进制及 macOS 托盘应用（Homebrew cask）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Go 编写的反向代理，在本地暴露 Anthropic Messages、Gemini 与 OpenA
 
 ## 能力要点
 
-- 统一暴露 Anthropic/Gemini/OpenAI 三种客户端 API 面
-- 多上游路由：GitHub Copilot、Azure OpenAI、Codex 与通用兼容服务，含有序故障转移
-- 一条命令启动 Claude Code / Codex CLI / Copilot CLI 的回环代理会话
-- 零配置模式可直接对接 GitHub Copilot 订阅
+- 一个本地端点同时暴露 Anthropic Messages、Gemini、OpenAI Chat/Responses API
+- 多供应商路由：schema v2 支持显式路由、有序故障转移与语义策略路由
+- 一键启动 Claude Code/Codex CLI/Copilot CLI/Antigravity CLI 的临时代理会话
+- 流式、工具调用、并行工具调用与认证/token 缓存
 
 ## 适用场景
 
-- 让 Claude Code 使用 GitHub Copilot 订阅额度
-- 不改客户端配置即可切换上游模型供应商
-- 将 Codex CLI 指向 Azure OpenAI 或自建兼容服务
+- 用 GitHub Copilot 订阅驱动 Claude Code 而不改动客户端配置
+- 将 Codex CLI 指向 Azure OpenAI 等其他上游
+- 在代理层统一切换模型供应商，客户端无感知
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  One local endpoint for Anthropic, Gemini, and OpenAI clients — backed by the provider of your choice.
 > L7: Vekil is a Go reverse proxy that exposes Anthropic, Gemini, and OpenAI-compatible APIs behind one local endpoint. Ru
-> L20: - **Multi-provider routing** across GitHub Copilot, Azure OpenAI, OpenAI Codex, and generic compatible providers; s
+> L18: - **Multi-provider routing** across GitHub Copilot, Azure OpenAI, OpenAI Codex, and generic compatible providers; s
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `3d8a21a5bb67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5d891f6930db` · [字段定义](../../DATASET.md)*

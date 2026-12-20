@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mcsee/Software-Design-Articles) · [官网](https://maximilianocontieri.com/) · 个人维护
 
-**软件设计文章目录：代码坏味道、重构、TDD 等主题文章链接合集**
+**面向开发者的软件设计文章集：代码坏味道与重构**
 
-由 Maxi Contieri 撰写的软件设计相关文章索引仓库，README 即目录：按 Theory、Opinion、Quotes、TDD、Code Smells 等分类列出文章链接，其中 Code Smells 系列编号至 274，覆盖 Anemic Models、God Objects、Singleton 等具体坏味道，另含耦合、Fail Fast、命名等理论主题与面向初中级开发者的建议类文章。仓库为纯清单，不提供代码安装或运行方式。
+由作者 Maxi Contieri 维护的软件设计文章索引仓库，按理论（耦合、解耦、命名）、观点、引言、TDD 与代码坏味道等目录组织，坏味道条目编号至 274，每篇以带代码示例的文章形式呈现，覆盖 TDD、SOLID、重构等主题。仓库本身不含可运行代码或安装步骤，仅作为文章目录链接集合，供学习软件设计知识的读者按主题检索阅读。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Code Smells 系列编号至 274 条
-- 覆盖理论、TDD、观点、名言等多个分类
-- 每条目为带代码示例的文章链接
+- 274 条编号的代码坏味道条目，按目录分类组织
+- 覆盖 TDD、SOLID、耦合解耦、命名等设计主题
+- 每条文章配代码示例
 
 ## 适用场景
 
-- 查找特定代码坏味道对应的讲解文章
-- 系统学习重构、SOLID、TDD 等软件设计主题
-- 按目录浏览作者的文章合集
+- 学习识别和重构代码坏味道
+- 查阅 TDD 与 SOLID 原则的实践文章
+- 代码评审时查找对应坏味道的参考资料
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Software Design Articles
 > L3: In this repository, you will find many articles related to Software Design
 > L77: ### Code Smells
-> L79: * How to Find the Stinky Parts of Your Code
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `c1558973ecd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3aaa75883121` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NotSujanSharma/gputty) · [官网](https://pypi.org/project/gputty/) · 个人维护
 
-**在自己终端里获得 Colab/Kaggle GPU 真实 shell 的 CLI 工具**
+**在自己终端里直接获得 Colab/Kaggle GPU 远程 shell 的 CLI 工具**
 
-一个 Python CLI 工具，将 Google Colab 和 Kaggle 的 GPU/TPU 会话接入用户本地终端：一条命令在远端机器上获得交互式 shell，可执行 pip install、git clone 与训练任务。Colab 后端走官方扩展同款公开 API（OAuth PKCE + websocket TTY），shell 存活于 tmux；Kaggle 后端通过内核 websocket 中转 bash PTY，并可把会话作为远程 Jupyter 服务器供本地 JupyterLab 或 VS Code 使用。凭证存于本机，README 声明为非官方工具，上游接口变更可能失效。
+gputty 是一个命令行工具，让用户在本地终端直接进入 Google Colab 与 Kaggle GPU 会话的远程 shell，无需浏览器或 SSH/ngrok 隧道。会话运行在远程机器的 tmux 中，断开重连后可回到同一 shell；支持 detach 快捷键，并提示配额消耗状态。还提供 gputty kaggle server 子命令输出远程 Jupyter 服务器 URL，供本地 JupyterLab 或 VS Code 连接，使内核运行在 Kaggle GPU 上。基于 Colab 官方扩展公开 API 与 Kaggle SDK API 实现，属非官方工具，接口变更可能导致失效。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一条命令在 Colab/Kaggle 会话中获得真实终端 shell，经 SSH 风格 detach
-- Kaggle 会话可作远程 Jupyter 服务器，供本地 JupyterLab/VS Code 连接
-- Colab shell 运行在 tmux 中，断开重连后仍在
-- 凭证与会话 URL 保存在本机 ~/.config/gputty/（权限 600）
+- 一条命令进入 T4/L4/A100/TPU 机器的远程 shell
+- shell 运行于远程 tmux，断线重连可恢复会话与输出
+- 输出 Jupyter 服务器 URL，本地 JupyterLab/VS Code 可连 Kaggle 内核
+- 基于 Colab 官方扩展 API 与 Kaggle SDK API 实现，凭据本地存储（mode 600）
 
 ## 适用场景
 
-- 在 Colab/Kaggle 免费配额的 GPU 上跑训练脚本而不用浏览器 notebook
-- 用本地编辑器连接 Kaggle GPU 跑 Jupyter 内核
-- 长时间任务detach后通过 tmux/nohup 保持运行
+- 在本地终端直接 pip install、git clone 并在 Colab/Kaggle GPU 上训练
+- 把 Kaggle GPU 作为远程 Jupyter 内核，在本地 JupyterLab/VS Code 中写代码
+- 长时间训练任务在 tmux 中运行，断网后重连恢复
 
 ## 场景标签
 
- · 领域:开发工具/远程 GPU 接入
+ · 领域:开发工具/远程计算
 
 ## 证据(README 行号)
 
 > L6: **A real terminal on Google Colab and Kaggle GPUs, from your own terminal.** Plus Kaggle GPUs as a
-> L87: **Colab** uses the same public API as Google's official
+> L10: T4 / L4 / A100 / TPU machine, ready to `pip install`, `git clone` and train.
+> L63: Kaggle has no VS Code extension, but every session runs a Jupyter server. `gputty kaggle server`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `024cba96b447` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9e57fcb7db52` · [字段定义](../../DATASET.md)*

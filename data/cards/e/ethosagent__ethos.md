@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ethosagent/ethos) · [官网](https://ethosagent.ai) · 组织维护
 
-**TypeScript AI agent 框架：以人格为单位构建多平台运行的专业 agent 团队**
+**TypeScript AI agent 框架：以「专业人格」组织多智能体团队**
 
-以 TypeScript 编写的 agent 框架，核心机制是将'人格'作为架构单位：默认内置 engineer/researcher/reviewer/coach/operator 五种人格，同一人格可跨 CLI、Telegram、Discord、Slack、Email 运行，共享记忆与会话。支持多人格团队通过看板、共享话题文件、审计轨迹等可见工件协作。提供 npm 全局安装的 CLI，配置 provider（Anthropic/OpenAI/OpenRouter/Ollama/本地 LLM），可作 MCP server 暴露给 Claude Desktop 等客户端。README 声明十三条安全边界保证并标注代码位置。macOS 桌面应用未签名，原生 Windows 非主要目标，需 WSL2 + Node 24+。
+Ethos 是一个 TypeScript 编写的 agent 框架，核心理念是将人格（personality）作为架构而非提示词：默认提供 engineer、researcher、reviewer、debug 等 6 种专家人格，可自定义。同一人格可跨 CLI、Telegram、Discord、Slack、Email 运行，共享记忆与会话；多个人格可通过看板、共享文件、审计轨迹等可见工件协作。安装通过 npm 全局 CLI，生产环境提供 PM2 常驻方案，另有 macOS 桌面应用（未签名，需手动解除拦截）与 Docker 部署文档。文档列出 49 项安全保证与迁移工具。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 五种默认人格，同一身份跨 CLI/Telegram/Discord/Slack/Email 运行
-- 团队通过看板、共享文件、审计轨迹等可见工件协作
-- 可作 MCP server 暴露人格给 Claude Desktop、Cursor 等客户端
-- 十三条安全保证清单，每条标注执行位置 file:line
+- 6 种内置专家人格（engineer/researcher/reviewer/debug 等），可自定义
+- 同一身份跨 CLI、Telegram、Discord、Slack、Email 多渠道运行
+- 多人格团队通过看板、共享文件、审计轨迹等可见工件协调
+- 发布 49 项具 file:line 引用的安全保证清单
 
 ## 适用场景
 
-- 构建有明确职责边界的专业 AI agent 团队
-- 在聊天平台长期运行常驻 agent 并保留记忆
-- 从 OpenClaw 或 Hermes 迁移记忆、技能与密钥
+- 为代码、研究、审查等专项任务分别部署专家 agent
+- 在 Telegram/Slack 等渠道接入绑定人格的机器人
+- 在 VPS 或 Raspberry Pi 上用 PM2 常驻运行 agent 服务
+- 将人格以 MCP server 形式暴露给桌面客户端
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L10: Most AIs try to be good at everything. Ethos gives you a team — each one really good at just one thing.
-> L107: |Architecture in 90 seconds|The 12-step `AgentLoop.run()` cycle, the four extension points, what's frozen vs. plug
-> L111: |Building on Ethos — Quickstart|Write a tool, add a provider, build a channel adapter, publish a plugin. Ten minut
+> L12: > **Ethos builds AI agents that have an identity — not a prompt.**
+> L24: Each runs across CLI, Telegram, Discord, Slack, and Email — same identity, same memory, same boundary, every surfac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ca48c7904a17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `070ca7c91118` · [字段定义](../../DATASET.md)*

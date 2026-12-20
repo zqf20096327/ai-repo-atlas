@@ -1,10 +1,10 @@
 # 6Robert123/cmp100-100-unlock
 
-⭐ 23 · C · MIT · 推送 2026-12-16 · [GitHub](https://github.com/6Robert123/cmp100-100-unlock) · 个人维护
+⭐ 23 · C · MIT · 推送 2026-12-16 · [GitHub](https://github.com/6Robert123/cmp100-100-unlock) · 个人维护 · 中文 README
 
-**在 Linux 上将 CMP 100-100 挖矿卡显存从 6GB 解锁到 12GB 的脚本**
+**Linux 下将 NVIDIA CMP 100-100 显存解锁至 12 GiB 的补丁工具**
 
-针对二手约 $25 的 NVIDIA CMP 100-100（GP100/Pascal）挖矿卡的 Linux 显存解锁工具：单个 shell 脚本内嵌 Python 3.8+ 控制器与带源码的 helper，通过向选定 CMP 设备发送 unbind/reset/config/override/bind 写入，使驱动报告 12288 MiB。提供 --check/--apply/--install-boot 流程、离线哈希校验脚本与证据表格，未实现 PCIe Gen2 与物理 x16，混合主机与冷启动路径未经验证。
+针对 NVIDIA CMP 100-100（10de:15c2，GP100）的 Linux 运行时补丁：不触碰 SPI 与 VBIOS，通过 systemd 开机单元在每次启动时重新应用，将显存从 6 GiB 提升到 12 GiB 并启用 PCIe Gen2，另提供实验性的链路宽度（--width）扩宽步骤。以 Python 控制器加现场编译的小型 C 助手形式运行，需 Linux x86_64、systemd、Python 3.8+ 与 NVIDIA 驱动。状态断电即失，卸载可用 --remove 还原。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单文件脚本：内嵌控制器与已开源的 helper C 源码，可自行 gcc 编译复现
-- --check/--apply/--install-boot 分步流程，支持选定 BDF 子集操作
--  refuses 共享 reset 桥或无法归属的活跃客户端，保护同主机其他 GPU
-- 提供 check_bundle.py 离线校验哈希与 helper 一致性
+- 不改写 SPI/VBIOS，开机单元每次启动重新应用补丁，--remove 可完整还原
+- 支持全卡（--all）或按 PCI 地址选择目标卡，附带校验状态服务（链路/容量/CUDA 拷贝测试）
+- 实验性 --width 链路扩宽至 x16/x8，区分焊有耦合电容与原厂卡并给出稳定性边界
+- 提供单文件 .sh 运行方式，glibc 较旧时在机器上从内嵌源码构建助手
 
 ## 适用场景
 
-- 把手头的 CMP 100-100 挖矿卡改造成可用于本地 LLM 推理的 12GB 显存卡
-- 在 Linux x86_64 主机上按脚本流程初始化并校验解锁结果
-- 复现/研究 GP100 CFG1 初始化机制并贡献 Gen2/x16 相关实验
+- 把手头的 CMP 100-100 矿卡改成 12 GiB 显存用于本地 LLM 推理
+- 组建低成本 GP100 双卡推理环境（README 报告两卡跑 Qwen 约 32 tok/s）
+- 在 Proxmox VM 或物理机上研究 GP100 显存初始化与 PCIe 链路行为
 
 ## 场景标签
 
- · 领域:硬件/驱动工具
+ · 领域:硬件/系统工具
 
 ## 证据(README 行号)
 
-> L1: # 🔓 NVIDIA CMP 100-100 12GB unlock (GP100, Linux)
-> L5: Hi, I'm **6Robert123** 👋 I picked up an NVIDIA CMP 100-100 (GP100 / Pascal) second-hand for about $25. It's a mining
-> L11: - **What:** initializes an NVIDIA CMP 100-100 (GP100) on Linux so the driver reports 12288 MiB instead of 6144 MiB.
+> L1: # 🔓 NVIDIA CMP 100-100 patch (GP100, Linux)
+> L5: Hi, I'm **6Robert123** 👋 This is a volatile Linux patch for the NVIDIA CMP 100-100 (`10de:15c2`, GP100). SPI and VBI
+> L76: Linux x86_64 with systemd, Python 3.8+, the NVIDIA driver (`nvidia-smi`), a C compiler (`gcc` and `cc`, `build-esse
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `f14911ea9d09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c0f2f8cab191` · [字段定义](../../DATASET.md)*

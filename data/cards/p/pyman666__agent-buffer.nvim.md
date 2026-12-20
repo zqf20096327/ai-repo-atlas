@@ -2,9 +2,9 @@
 
 ⭐ 24 · Lua · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pyman666/agent-buffer.nvim) · 个人维护 · 中文 README
 
-**把编码 Agent 作为 Neovim 原生终端 buffer 运行的插件**
+**把任意 CLI Agent 作为 Neovim 原生终端 buffer 运行的插件**
 
-一个轻量 Neovim 插件（要求 Neovim 0.11+，零外部依赖），将 Agent 作为运行在 Neovim buffer 中的终端进程管理：提供按 profile 的生命周期命令（打开/新建/重启/终止）、发送行/选区到 Agent 的 Lua API 与 <Plug> 映射、buffer 元数据与 User 事件供 statusline 集成，以及基于 autoread+checktime 的文件变更刷新（不覆盖已修改 buffer）。内置 pi/claude/opencode/codex 四个 profile，可深度合并自定义；不提供聊天 UI，窗口管理交给 Neovim 原生机制。文档记录了 checktime 竞争窗口等已知局限与 E1-E6 实验脚本。
+轻量 Neovim 插件（Lua，零外部依赖，MIT），核心理念是 Agent 只是在 Neovim buffer 中运行的终端进程：不做聊天 UI、不接管 buffer/窗口/标签，全部交给 Neovim 原生机制，只补充面向 Agent 的默认配置、生命周期命令（打开/新建/重启/终止）与扩展点。内置 pi/claude/opencode/codex/copilot 五个 profile，支持发送行/可视选区/当前文件、会话续接、智能 Esc 识别 Agent 内对话框、退出通知，Windows 一等支持（.cmd 变体规避 E903）。要求 Neovim 0.13+，通过 lazy.nvim 安装，版本号与 Neovim 世代对齐并维护旧系列分支。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置 pi/claude/opencode/codex profile，按 OS 适配命令变体
-- 发送行/可视选区到 Agent 的 API 与 <Plug> 映射，支持多 Agent 两级键位绑定
-- 暴露 vim.b.agent_buffer 元数据与 User 事件供状态栏集成
-- Agent 编辑文件后 autoread+checktime 刷新未修改 buffer
+- 任意 CLI Agent 即终端 buffer，零外部依赖（仅 Neovim 内置 API）
+- 内置 5 个 Agent profile，支持自定义 profile 与会话续接
+- send_line/send_visual/open_current_file 上下文发送
+- 智能 Esc：识别 Agent 内对话框时转发 Esc，否则返回 Normal 模式
 
 ## 适用场景
 
-- 在 Neovim 内以原生 buffer/窗口方式运行编码 Agent
-- 向 Agent 发送当前行或选区代码并管理其进程生命周期
-- 同时运行多个 Agent 并用统一键位在 pi/claude/opencode/codex 间切换
+- 在 Neovim 里以原生终端方式运行 Claude Code/codex 等 CLI Agent
+- 把当前行或可视选区作为上下文发给 Agent
+- 同时运行多个 Agent 并用两级键位分别寻址
+- Windows/macOS/Linux 上统一管理 Agent buffer 生命周期
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: A lightweight Neovim plugin: **an Agent is just a terminal process running inside a Neovim buffer.**
-> L8: Neovim's native mechanisms. The plugin only adds a handful of Agent-oriented defaults, lifecycle
-> L25: **Popular Agent profiles are built in, out of the box** (no hand-writing): `pi`, `claude`, `opencode`, `codex`.
+> L15: A lightweight Neovim plugin: **an Agent is just a terminal process running inside a Neovim buffer.**
+> L17: Not tied to any specific Agent, no chat UI, no Agent manager. Buffers, windows, and tabs are left to
+> L75: **Popular Agent profiles are built in, out of the box** (no hand-writing): `pi`, `claude`, `opencode`, `codex`, `co
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `864882c984f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b116e22890be` · [字段定义](../../DATASET.md)*

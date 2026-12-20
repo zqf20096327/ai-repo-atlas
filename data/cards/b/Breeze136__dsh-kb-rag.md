@@ -1,44 +1,46 @@
 # Breeze136/dsh-kb-rag
 
-⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护
 
-**DSH 插件：本地文献知识库 RAG，答案定位到段落/页码/DOI**
+**面向科研者的本地文献 RAG 插件：模糊记忆定位到段落/图表并溯源**
 
-面向 DeepSeek Harness（DSH）桌面端及其他 MCP 客户端的本地文献 RAG 插件：把 PDF、TXT/MD/DOCX 与 Zotero 库分块、嵌入并索引到一个 SQLite 文件，检索时以关键词+向量混合召回，deep 模式追加本地重排（bge-reranker），返回带章节、物理页码、DOI 与引文链的段落证据。索引、嵌入、重排全部本机运行，无 API 费用。支持按 DOI/arXiv ID 拉取文献、增量索引（SHA-256 跳过未变文件）、引文跨库解析与 10 种模板的自包含 HTML 答案页。限制：不做 OCR，扫描版 PDF 需先转换；需 DSH 桌面端 0.2+，首次搜索需下载约 1.2 GB 模型。
+作为 DeepSeek Harness（DSH）插件与 MCP 服务运行：把 PDF 文件夹或 Zotero 库在本地建立可检索索引（SQLite+图注），检索采用词法+稠密混合表示并带重排序，模型基于检索段落生成回答。每条回答附来源论文、期刊、年份、DOI、章节与 PDF 页码及源句；kb_verify 对数值声明给出 matched/author claim/mismatch/not found 四种判定；kb_web/kb_fetch/kb_ingest 支持库外补文献。检索不调用模型 API，文档不上传，初始模型下载约 1.15 GiB。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
-| 硬件要求 | `cpu-ok` | |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 SQLite 索引 + 混合检索 + 本地重排，段落级出处（章节/页码/DOI/引文链）
-- Zotero 库同步（dry_run 预览）与 DOI/arXiv 一键拉取入库
-- 增量索引：按 SHA-256 跳过未变与重复文件
-- 10 种模板的自包含 HTML 答案页，渲染无模型调用
+- 回答带 DOI、章节、PDF 页码与源句的段落级溯源
+- kb_verify 四值声明核验（matched/author claim/mismatch/not found）
+- 混合检索（词法+稠密）+重排序，全部本地运行，文档不上传
+- 图注检索返回原始图像，库外文献自动发现-下载-入库
 
 ## 适用场景
 
-- 把模糊的文献记忆定位到具体段落和图表，DOI 直达原文
-- 跨论文比较方法、梳理综述、追踪引文链
-- 在 DSH 对话中只基于本地文献库回答（strict mode）
+- 写综述时把模糊记忆的数字定位到具体论文、页码和源句
+- 投稿前核验稿中每个数值是原文测量还是作者推断
+- 回复审稿意见时找支持或反驳某声明的原文段落
+- 复用论文原始图片并获取其图注
 
 ## 场景标签
 
-`RAG` `科研工具` `文档问答` · 领域:知识与检索
+`RAG` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L15: kb-rag is a local literature knowledge base for DSH (DeepSeek Harness) and other MCP clients. It indexes PDFs and Z
-> L75: kb-rag runs in the DSH desktop app. Install it from the plugin panel. The command-line routes exist for maintainers
+> L13: kb-rag is a local, offline-first literature retrieval-augmented generation (RAG) system.
+> L16: **DSH** and any **MCP** host. Every answer reports the source publication, journal, year, DOI,
+> L64: - **Claim verification**: every answer keeps the source sentence it is based on; a separate check returns one of fo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `29b1d0fe1fa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1f7985be2d32` · [字段定义](../../DATASET.md)*

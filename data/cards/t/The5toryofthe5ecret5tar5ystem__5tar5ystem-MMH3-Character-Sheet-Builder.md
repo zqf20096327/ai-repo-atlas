@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder) · 个人维护
 
-**给 ComfyUI 用户的 MiniMax H3 角色设定图生成节点包**
+**给 ComfyUI 用户的 MiniMax H3 角色三视图设定表生成节点包**
 
-以独立 ComfyUI 自定义节点包形式发布的 MiniMax H3 角色设定图构建工具：接收最多 9 张图片、3 段视频与 3 段音频作为带角色说明的参考素材，按 15 种视角、13 种姿势、20 种表情勾选生成单元格矩阵，渲染由 ComfyUI 核心 H3 节点完成，本包提供参考角色管理、人脸模糊、单元格间 latent 续接、逐帧挑选与合成拼版，并可导出为 RefMod 参考适配器。需自备四个模型文件加可选人脸检测器，无需其他节点包。
+以 ComfyUI 自定义节点形式安装（任意命名的节点文件夹，需 ComfyUI 0.45+）。输入人物参考图/视频/音频并标注各自用途，勾选 15 种视角、13 种姿势、20 种表情组成单元格矩阵，逐格生成后合成带标注的设定表，同时保留每个单元格的逐帧结果并可重选帧、单格重掷种子。同一节点内含 H3-Image（默认，单帧约 16 MP，6 步 CFG 1）与 H3 视频（22 帧片段+生成音频）两个引擎，一键切换。需自行下载 6 个模型文件（含 21 GB 图像模型与 qwen3vl 文本编码器），支持人脸模糊、单元格间 latent 延续、预设，并可将成品导出为免训练的 RefMod 参考适配器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 带角色的参考素材管理（图片/视频/音频各设用途说明）
-- 15 视角×13 姿势×20 表情的单元格矩阵与逐格重掷种子
-- 非身份参考的人脸模糊（含视频中逐帧跟踪与音频静音替代）
-- 合成设定图导出为含外观与声音的 RefMod，无需训练
+- 同一节点支持 H3-Image（约 16 MP 静图）与 H3 视频两个引擎，切换无需重新连线
+- 15 视角 × 13 姿势 × 20 表情的单元格矩阵，渲染前可在 Prompt 标签查看逐格文本
+- 非身份参考的人脸模糊：自动/手动涂抹区域，作用于图片、视频参考帧与音频（静音替代）
+- 导出为 ComfyUI-MiniMaxH3Mod RefMod（外观+语音），免训练
 
 ## 适用场景
 
-- 为 ref2va 工作流批量生成角色多视角参考图
-- 把人物照片/视频/音频整理成一张可复用的角色设定图
-- 在 ComfyUI 中管理 LoRA 栈并按 hash 查询 Civitai 元数据
+- 从参考图为角色生成一张多视角多表情的合成设定表
+- 为视频生成准备带外观与语音的 RefMod 参考适配器
+- 对参考图中人脸/纹身/第二人做局部模糊后再参与生成
 
 ## 场景标签
 
-`图像生成` `多模态` · 领域:内容生成
+`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L12: Standalone **MiniMax H3 character sheet builder** for ComfyUI: give it photos, videos
-> L17: No other custom node pack is required. The renders are done by **ComfyUI core
-> L19: -> `VAEDecode`); this pack adds the sheet: the cell matrix, the reference roles, the
+> L14: **A character sheet builder for ComfyUI, now drawn by MiniMax-H3-Image.** Give it pictures of a
+> L93: **Export it as a RefMod - appearance *and* voice.** ComfyUI-MiniMaxH3Mod
+> L145: |Image model|`minimax_h3_image_pruned_int8_convrot.safetensors` (**21 GB**, the one the example workflow wires) or
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `2f4cf8a2fd97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c2d483acb899` · [字段定义](../../DATASET.md)*

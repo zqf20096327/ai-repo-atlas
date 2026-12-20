@@ -2,9 +2,9 @@
 
 ⭐ 23 · MATLAB · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/MathWorks-Teaching-Resources/Applied-Linear-Algebra) · 组织维护
 
-**MATLAB 线性代数教学模块：以化学、隐写、力学与机器学习应用教学**
+**用化学配平、隐写、静力学与机器学习应用教线性代数的 MATLAB 课程模块**
 
-MathWorks 教学团队制作的线性代数课程模块，由多个交互式 MATLAB live script 组成，覆盖向量与矩阵运算、矩阵方程求解、零空间、特征值与特征向量，并通过配平化学反应、静力分析、图像加密、马尔可夫建模（僵尸爆发/蜉蝣/HIV）、手写数字识别与机械臂等应用场景组织教学。需 MATLAB R2024a 及以上，可经 MATLAB Online 使用，或在桌面端克隆仓库后打开 AppliedLinAlg.prj 加载；部分脚本依赖 Symbolic Math Toolbox、Image Processing Toolbox、Statistics and Machine Learning Toolbox、Deep Learning Toolbox。
+MathWorks 出品的线性代数课程模块，由多个交互式 MATLAB live scripts 组成，覆盖矩阵运算、矩阵方程、零空间、特征值与特征向量等本科线性代数核心内容，应用场景包括化学配平、马尔可夫建模、图像隐写加密、静力学分析、手写数字识别与机器人学。可作为课堂演示、课堂活动或课后交互式作业使用。要求 MATLAB R2025a 或更新版本，依赖 Symbolic Math、Image Processing、Statistics and Machine Learning、Deep Learning 等工具箱，老版本需改用 legacy MLX 发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MathWorks 教学团队制作的线性代数课程模块，由多个交互式 MAT
 
 ## 能力要点
 
-- 以 7 组应用场景（化学配平、隐写术、静力、马尔可夫建模、数字识别、机器人学）组织线性代数内容
-- 交互式 live script 可分段运行，适用于课堂演示与课后练习
-- 兼容 MATLAB R2024a 及以上版本，支持 MATLAB Online 与桌面端两种获取方式
-- 手写数字识别脚本包含 SVD、形态学预处理与可解释机器学习内容
+- 6 个应用主题的交互式 live scripts（化学配平/马尔可夫/隐写/静力学/数字识别/机器人）
+- 手写数字识别脚本使用 SVD 与形态学预处理（含 Deep Learning Toolbox）
+- 提供 MATLAB Online 与桌面两种使用方式，附导航 App
+- 面向本科第一门线性代数课程的教学设计
 
 ## 适用场景
 
-- 线性代数第一门课的课堂演示与互动作业
-- 用跨学科应用（化学/工程/机器学习）巩固线性代数概念
-- 自学 MATLAB 中矩阵方法的学生按脚本分段练习
+- 线性代数课程中作为应用案例演示或课堂活动
+- 布置交互式课后作业让学生逐步运行脚本
+- 在化学、工程、CS 专业课程中展示线性代数的跨学科应用
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ MathWorks 教学团队制作的线性代数课程模块，由多个交互式 MAT
 
 ## 证据(README 行号)
 
-> L9: **Curriculum Module**
-> L15: This curriculum module contains interactive MATLAB® live scripts that apply fundamental concepts and basic terminol
-> L19: You can use this live script as demonstrations in lectures, class activities, or interactive assignments outside cl
+> L5: Learn linear algebra by applications in stoichiometry, steganography, static force analysis, and machine learning.
+> L17: This curriculum module contains interactive MATLAB® live scripts that apply fundamental concepts and basic terminol
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8aac7b0526f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5bbd06467057` · [字段定义](../../DATASET.md)*

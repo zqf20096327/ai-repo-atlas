@@ -2,9 +2,9 @@
 
 ⭐ 24 · PHP · GPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nitsan-technologies/ns_t3af) · [官网](https://t3planet.de/ai-foundation-fur-typo3) · 组织维护
 
-**TYPO3 的 AI 基础扩展：内置 MCP 服务器与多 LLM 管理**
+**为 TYPO3 CMS 提供 MCP 服务器与多 LLM 管理的扩展**
 
-面向 TYPO3 CMS 的 PHP 扩展（GPL-2.0-or-later，Packagist/TER 分发）。提供内置 MCP 服务器使 TYPO3 成为原生 MCP 端点，Claude Desktop、Cursor、n8n 等可直接读写内容；支持 7 种传输方式、OAuth 2.1 与网关代理模式。后端模块集中管理多 LLM 供应商（OpenAI/Anthropic/Gemini/Ollama 及兼容接口）及优先级、预算、权限、用量日志，并提供 MCP 工具目录、AI 上下文配置、批量操作与 63 个可编辑提示模板。需 TYPO3 12.4+ 与 PHP 8.2+。
+TYPO3 CMS 扩展，内置 MCP 服务器使 Claude Desktop、Cursor、n8n 等 agent 可直接读写 TYPO3 内容，无需自定义中间件；支持 7 种传输方式、OAuth 2.1+PKCE、IP 白名单与多站点代理模式。后端模块集中管理多个 LLM 提供商（含 Ollama 本地运行），按扩展设置预算上限与故障转移顺序，并提供基于角色的权限、请求级用量日志与 63 个可编辑提示模板。GPL-2.0-or-later 许可，经 Composer 安装，自托管于自有基础设施、使用自有密钥。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- TYPO3 原生 MCP 服务器（7 种传输、OAuth 2.1、网关/代理模式）
-- 多 LLM 管理与按扩展的月度预算上限、故障转移排序
-- 请求级用量日志（模型/token/费用/时长）与 CSV 导出
-- 63 个可编辑提示模板、批量 AI 操作与 Symfony Console/Scheduler 自动化
+- 内置 MCP 服务器，支持 7 种传输方式与 OAuth 2.1/PKCE、IP 白名单
+- 多 LLM 管理：OpenAI/Anthropic/Gemini/Ollama 及 OpenAI 兼容提供商，含预算上限与故障转移
+- 63 个可编辑提示模板、角色权限向导与请求级用量日志（30 天汇总、CSV 导出）
+- 批量 AI 操作与 Symfony Console 命令/Scheduler 任务自动化
 
 ## 适用场景
 
-- 让 Claude、Cursor、n8n 等 agent 直接读写我的 TYPO3 站点内容
-- 在 TYPO3 后台统一管理 AI 供应商、预算与权限
-- 批量生成元标签、翻译、alt 文本等内容操作
+- 让 Claude Desktop 或 Cursor 直接读写 TYPO3 内容
+- 多站点机构统一控制 AI 提供商、预算与权限
+- 通过 Ollama 在本地基础设施上运行 AI 功能
+- 批量生成页面元标签、翻译与图片替代文本
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 ## 证据(README 行号)
 
 > L13: AI Foundation gives TYPO3 CMS a built-in MCP server, AI tools and multi-LLM management to connect Claude, Cursor, n
-> L37: * **MCP Server:** TYPO3 becomes a native MCP endpoint. Claude Desktop, Cursor, n8n, Windsurf and VS Code Copilot ca
 > L41: * **Multi-LLM Management:** Configure OpenAI, Anthropic, Gemini, Ollama and any OpenAI-compatible provider. Set pri
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `cfc5f9ff86c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f5bd228d1f80` · [字段定义](../../DATASET.md)*

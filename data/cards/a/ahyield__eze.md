@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ahyield/eze) · [官网](https://eze.page) · 个人维护
 
-**自托管团队内部静态网站平台：上传 HTML 文件夹即得私有链接**
+**给团队自托管私有网站：上传 HTML 文件夹即得带数据库与 AI 的内网站点**
 
-单二进制 Go 服务器加 SQLite 文件的自托管平台：上传一个 HTML 文件夹即可在通配符域名下生成仅限本组织成员访问的私有站点。每个站点通过浏览器 SDK 获得数据库、实时更新、文件上传、多人房间、AI 调用（eze.ai，支持 Anthropic/OpenAI/OpenAI 兼容服务含 Ollama）与访问者身份。认证强制启用，支持 OIDC、header 代理和本地 dev 三种模式；提供 MCP 工具集让 AI 助手读取 SDK 文档并部署站点。面向单一组织内部可信成员，拒绝公共邮箱域名启动；AI 支出按人每日 token 预算限流并记录于 ai_usage 表。
+面向单一组织内部的静态站点托管平台：用户上传 HTML 文件夹或 .zip，生成仅登录成员可访问的 `<site>.域名` 子域站点。每个站点内置数据库、实时更新、文件上传、多人房间与浏览器 SDK。部署即上传 tarball 并原子切换目录；单二进制加单 SQLite 文件即可运行；强制 OIDC/header/dev 三种认证之一，拒绝公网邮箱域名。AI 功能（eze.ai）作为可选能力，需管理员配置 API key 与每人每日 token 预算；提供 MCP 工具让编码代理读 SDK 文档并部署站点。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单二进制 + 单 SQLite 文件，站点即文件夹、原子化替换部署
-- 浏览器 SDK 提供数据库、实时更新、上传、多人房间、AI 与身份，无需配置
-- eze mcp 提供 MCP 工具集（sdk_docs/deploy_folder/query_collection 等）供 AI 客户端调用
-- 强制认证（OIDC/header/dev），AI 使用按人每日 token 预算与并发上限约束
+- 单二进制 + 单 SQLite 文件，可在小型 VM 上运行
+- 每站点内置数据库、实时更新、文件上传与身份 SDK
+- eze mcp 提供 sdk_docs、deploy_folder 等 MCP 工具供编码代理调用
+- AI 调用带每人每日 token 预算与并发上限，用量按人/站/日记录
 
 ## 适用场景
 
-- 团队内部快速发布投票、看板等小型内部网页
-- 让 Claude Code 等 AI 助手通过 MCP 直接构建并部署内部站点
-- 组织内自托管站点托管并统一管控 AI 支出
+- 团队内部投票页、看板等小工具的快速部署
+- 让 Claude Code 等编码代理通过 MCP 直接生成并部署内部站点
+- 替代把内部页面随手放到公网的做法
 
 ## 场景标签
 
- · 领域:部署/内部工具托管
+ · 领域:开发/部署工具
 
 ## 证据(README 行号)
 
 > L6: No frameworks, pipelines or config files. Need data? Every site gets a database, realtime updates, file uploads,
-> L9: An open-source take on the idea behind Shopify's internal Quick platform.
+> L107: |`EZE_AI_PROVIDER`|inferred|`anthropic` or `openai`. Only needed if both providers' settings are present. Without 
+> L143: `eze mcp` gives an MCP client eze's tools, signed in as you through `eze login`. Ask your
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3af87e143065` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `99a42cde2073` · [字段定义](../../DATASET.md)*

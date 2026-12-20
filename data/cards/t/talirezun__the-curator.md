@@ -2,9 +2,9 @@
 
 ⭐ 109 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
-**知识工作者的第二大脑：将文档编译成团队与 agent 共享的 markdown wiki**
+**把文档编译成可持续积累的 Markdown 知识库，供个人、团队与 AI agent 共用**
 
-把阅读资料交给 AI 编译成互链的 markdown wiki：每个来源生成摘要及人物/工具/概念页（通常 18–20 页），新来源加深已有页面而非复制。三个层级：个人大脑、基于自有 GitHub 仓库的团队 Shared Brain（仅选择性地同步）、以及供多个 agent 跨会话/跨机器接续的项目大脑（交接文档与任务）。应用本地运行于 127.0.0.1，提供 Windows/Mac 安装包、Windows 一行安装与 Linux 手动安装，费用仅为所接入 AI 提供商的调用费。
+The Curator 是一个本地优先的知识管理应用：用户投入 PDF/Markdown/文本源，由 AI 编译成互链的 Markdown wiki，文件存储在用户自己的 GitHub 仓库，可用 Obsidian 阅读。分三层场景：个人知识库（Ask 问答带出处引用、3D 地图展示引用页面、Key Facts 保留数字）、团队共享脑（成员按域选择性同步到团队 GitHub 仓库）、agent 上下文（通过 MCP 服务器与 agent harness 连接，agent 以 handoff 文档跨会话/跨机器续接工作）。需接入 AI 供应商密钥；文档承认 agent 保存行为无强制保证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AI 编译式知识管理：每个来源生成摘要加互链实体/概念页
-- Ask 问答引用出处页面，3D Map 可视化答案读取的页面
-- agent 交接机制：跨应用/跨公司/跨机器接续项目
-- 团队 Shared Brain 运行在团队自有 GitHub 仓库
+- 源文档由 AI 编译为互链 wiki（每源约 18-20 页），纯 Markdown 存储
+- Ask 问答带出处引用，3D Map 展示回答读取的页面
+- 通过 MCP 服务器连接 agent harness，跨会话/模型/机器传递 handoff
+- 团队共享脑运行在团队自有的 GitHub 仓库
 
 ## 适用场景
 
-- 把长期阅读资料沉淀成可累积的个人 wiki
-- 研究小组在自有 GitHub 上共建共享知识库
-- 多个 coding agent 在同一项目上跨会话接续工作
+- 把读过的论文和文档积累成个人互链知识库
+- 研究组/小团队共同维护一个共享 wiki
+- 让多个 coding agent 通过 handoff 在项目上接力工作
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: A second brain that compiles what you read into a wiki that compounds, shares it with your team, and gives every AI
+> L31: switch tool, model or computer. The Curator's answer is structural: **compiled knowledge, not retrieval**, kept as
 > L47: |**Agents' brain** *(the newest)*|Anyone who builds with AI agents|Per **project**: your brief, its foundations (ar
-> L53: - **Add a source and watch the wiki grow.** An AI reads it once and writes a summary plus entity and concept pages,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6bded8c604c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c2169980e8f5` · [字段定义](../../DATASET.md)*

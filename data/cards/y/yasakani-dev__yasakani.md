@@ -2,9 +2,9 @@
 
 ⭐ 213 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护
 
-**在 Windows/Linux 单卡上本地运行 Qwen3.8 等大模型的推理引擎**
+**在单张 RTX GPU 上本地运行 Qwen 等大模型的推理引擎**
 
-YASAKANI 是一个本地 LLM 推理引擎，在装有 NVIDIA RTX GPU 的 Windows 或 Linux PC 上运行 Qwen3.8-27B、Qwen4-35B-A3B，并实验性支持 Inkling-2 Mini 与 Gemma 4 31B。提供浏览器 GUI（离线聊天、分支对话、诊断、附件、代码编辑）与 OpenAI 兼容 API（127.0.0.1:8765/v1），可接入 Cursor、Cline、Roo Code、Claude Code、Continue 等编码工具。采用 4-bit RotG4 KV 量化，支持 2-GPU TP=2、Windows CUDA 预构建二进制及 Linux/V100/AMD ROCm HIP 源码构建；开发者仅在 RTX 5090 上实测。
+YASAKANI 是一个本地 LLM 推理引擎，通过 4-bit/混合量化将 Qwen3.8-27B、Qwen4-35B-A3B（实验性支持 Inkling-2 Mini、Gemma 4 31B）运行在 12–32 GB 显存的单卡 PC 上。提供浏览器 GUI（聊天、会话分支、文件附件、诊断、代码编辑），并暴露 OpenAI 兼容 API 供 Cursor、Cline、Claude Code 等工具接入。Windows 提供免编译快速启动包，Linux/V100/HIP 需从源码构建；开发者仅在 RTX 5090 上实测，其他 GPU 速度与兼容性不保证。
 
 ## 筛选速览
 
@@ -15,31 +15,32 @@ YASAKANI 是一个本地 LLM 推理引擎，在装有 NVIDIA RTX GPU 的 Windows
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 API 供 Cursor/Cline/Claude Code 等工具接入
-- 4-bit RotG4 KV 量化，单块 RTX GPU 运行 27B/35B 模型
-- 支持 2-GPU TP=2 张量并行与 Windows CUDA 构建、Linux/V100/AMD ROCm HIP 源码构建
-- 零终端浏览器设置，完全离线的聊天/分支对话/诊断 GUI
+- 10 个量化配置（4 模型家族），目标显存 12–32 GB
+- 浏览器零终端安装向导与离线聊天工作区
+- OpenAI 兼容 API（127.0.0.1:8765/v1）接入编码工具
+- 支持 2-GPU 张量并行、Vulkan 与实验性 AMD HIP 内核
 
 ## 适用场景
 
-- 在本地 Windows/Linux PC 上离线运行并对话大模型
-- 为 Cursor、Cline 等编码代理提供本地 OpenAI 兼容 API 后端
-- 在 AMD ROCm / V100 环境从源码构建推理引擎
+- 在没有网络的电脑上离线运行本地大模型对话
+- 把本地模型接入 Cursor/Cline 等编码助手
+- 在 12–16 GB 显存的消费级显卡上运行量化 MoE 模型
+- 用浏览器界面做模型速度与显存诊断
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: # YASAKANI
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
-> L21:  * **AMD RDNA 4 (`gfx12`) Qwen4 2× Prompt-Reading & Decode Speedup (#72, `@avocadori`)**: Adds RDNA 4 (`YSKN_HIP_RD
+> L52: * **Multi-GPU (`TP=2`), V100 & Linux**: Select one GPU with `--device N` (#20), or split **Qwen3.8-27B** / **Inklin
+> L56: You need 64-bit Windows 11, Python 3.10+, NVIDIA driver 580+, the Visual C++ 2015–2022 x64 runtime, and about 20 GB
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3c06e0144195` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bcae131cfddc` · [字段定义](../../DATASET.md)*

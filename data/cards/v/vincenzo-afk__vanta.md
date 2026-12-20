@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vincenzo-afk/vanta) · [官网](https://vanta-exe.vercel.app) · 个人维护
 
-**自托管多供应商 AI 工作台：聊天/搜索/推理/图像视频生成/语音**
+**仅用免费模型的 Next.js 多模型 AI 聊天工作区**
 
-基于 Next.js App Router 的私有部署 Web 应用：一个界面聚合 OpenRouter、Google AI、xAI、DeepSeek、Perplexity、Hugging Face 等多家文本模型，支持自动意图路由（对话/编程/分析/搜索/图像/视频）、免费 DuckDuckGo 网页搜索增强、结构化思维分析、Hugging Face/Fal.ai 图像生成、Fal.ai 视频生成、Gemini Live 浏览器语音交互。凭据保存在服务端 API 路由；文件上传限 8MB，文本在浏览器本地分块嵌入做语义检索；聊天记录与记忆存于浏览器 Zustand 存储。需 Node.js 22，配置各供应商 API key 后运行。
+基于 Next.js 的 Web 聊天应用，模型列表从 OpenRouter 的 $0 免费模型与 Gemini Flash 免费层实时构建，自动选择可用免费模型并在限流时回退。功能包括流式回答、长期记忆管理、DuckDuckGo 网页搜索与来源引用、文件（图片/PDF/文本）理解、Hugging Face 免费层的 FLUX.1 schnell 图像生成、Gemini Live 语音模式；聊天与记忆数据仅存于浏览器 localStorage。需 Node.js 22+ 与至少一个免费 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多供应商文本生成（OpenRouter/Google AI/xAI/DeepSeek/Perplexity/Hugging Face）
-- 免费 DuckDuckGo 网页搜索增强，抓取公开页面并附来源链接
-- 图像生成（Hugging Face 推理 + Fal.ai 回退）与 Fal.ai 视频生成队列
-- Gemini Live 浏览器语音交互与本地嵌入的记忆/文档语义检索
+- 模型列表实时取自 OpenRouter 免费模型与 Gemini Flash 免费层，付费模型不出现
+- 限流时自动回退到下一个可用免费模型
+- 记忆系统：可查看/添加/删除，并支持召回历史会话相关内容
+- 聊天、记忆、设置仅存储在浏览器 localStorage
 
 ## 适用场景
 
-- 自托管一个聚合多家模型供应商的 AI 聊天工作台
-- 无需付费搜索 API 即可让回答带网页来源
-- 在同一界面完成对话、图像与视频生成、语音交互
+- 用免费模型进行流式 AI 对话与文件问答
+- 带来源引用的网页搜索问答
+- 免费生成图像
+- 浏览器语音交互（Gemini Live）
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `图像生成` `视频生成` · 领域:对话与助手
+`AI 助手` `语音 Agent` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: > A Next.js interface for multi-provider AI chat, search, reasoning, image generation, video generation, and browser
-> L21: - Multi-provider text generation through OpenRouter, Google AI, xAI, DeepSeek, Perplexity, and Hugging Face integra
+> L3: > A fast, clean AI chat app that runs entirely on **free** AI models, with streaming answers, memory, web search, fi
+> L12: - **Free models only.** The model list is built live from OpenRouter's $0 models and the Gemini Flash free tier. Pa
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d06994e72798` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `26425005d410` · [字段定义](../../DATASET.md)*

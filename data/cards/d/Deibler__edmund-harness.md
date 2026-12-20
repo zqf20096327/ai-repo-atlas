@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Deibler/edmund-harness) · 个人维护
 
-**把 Claude Code/Codex 变成亲友可 iMessage 联系的私人助手守护进程**
+**macOS 个人助理守护进程：让亲友经 iMessage 与你的 Claude Code 对话**
 
-macOS 守护进程，将 Claude Code 或 Codex CLI 封装为可通过 iMessage 与亲友对话的助手：每个会话独立模型线程、独立记忆文件与工作目录，读取 chat.db 收消息、经注入 Messages.app 的 imcore-bridge 发送（需关闭 SIP）。记忆为 persona/ 下 markdown，含观察-规则归并与搜索索引归档；主动联络由六个确定性门控与预算控制，默认关闭。对话跑在用户已有的 Claude Code/Codex 订阅上，无独立 API key；发送路径依赖私有框架，macOS 26 后升级可能失效。
+将 Claude Code 或 Codex CLI 包装为可经 iMessage 收发消息的个人助理守护进程：每段对话拥有独立模型线程、记忆与工作目录，可回复私聊与群聊、从故障中恢复，并允许主动发起消息。记忆层按人维护 markdown 文件，含观察累积、规则整合与搜索索引；发送依赖注入 Messages.app 的 dylib，需禁用 SIP。对话运行于现有 Claude Code/Codex 订阅，无需对话用 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ macOS 守护进程，将 Claude Code 或 Codex CLI 封装为可通过 iMessage �
 
 ## 能力要点
 
-- 每会话独立线程/记忆/工作目录，记忆为可编辑的 markdown 规则文件
-- 发送经 imcore-bridge 注入 Messages.app，需 SIP 关闭与 AMFI 引导参数
-- 主动联络前跑六个确定性门控，冷却随互动衰减，决策写入可读日志
-- 发送后核验 chat.db 确认消息落地；OpenRouter 按人计费生成内容
+- 每人独立记忆文件：观察累积、规则整合、搜索归档
+- 六个确定性门控的经济化主动消息机制（冷却、周上限、强度设置）
+- 发送后核验消息落入目标会话，失败分类恢复
+- 29 个按需读取的技能，模型可自写并经同意发布
 
 ## 适用场景
 
-- 让家人朋友直接通过 iMessage 使用我的 Claude Code/Codex 订阅
-- 为每个联系人维护并核验个性化的协作规则记忆
-- 在预算与门控约束下让助手主动发起联络
+- 让家人朋友通过 iMessage 与一个了解他们沟通习惯的助理对话
+- 家庭场景中按人头计费的多媒体生成（OpenRouter + Stripe）
+- 通过 Twilio 通道同时支持短信回复与退订合规
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: edmund-harness is a macOS daemon that turns Claude Code or Codex CLI into
-> L7: someone your family and friends can text. Every conversation gets its own model
-> L10: allow it. The chat brain runs on your existing Claude Code or Codex
+> L8: thread, its own memory, and its own working directory. It replies to DMs and
+> L22: It reaches people through iMessage because that is what everyone in the house
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `614c5fe8239e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b32565223435` · [字段定义](../../DATASET.md)*

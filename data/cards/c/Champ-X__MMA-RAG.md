@@ -1,10 +1,10 @@
 # Champ-X/MMA-RAG
 
-⭐ 23 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Champ-X/MMA-RAG) · [官网](https://tessmora.xiangqingping.com/) · 组织维护 · 中文 README
+⭐ 23 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Champ-X/MMA-RAG) · [官网](https://tessmora.xiangqingping.com/) · 个人维护 · 中文 README
 
-**自托管多模态 RAG 工作台：统一检索文档/图片/音视频并给出带引用回答**
+**自托管多模态知识库：检索文档图片音视频并带引用回答**
 
-Tessmora（仓库沿用 MMA-RAG 名称）是可自托管的多模态 RAG 与 Agent 研究工作台：将文档、表格、图片、音频、视频汇入知识库，经解析、分块与多模态索引（MinIO 存原文件、Qdrant 存索引）后，提供混合检索（Dense、BGE-M3 Sparse、CLIP、CLAP）与重排、常规问答、以及基于 Pi Agent SDK 的自主研究 Agent Mode，回答带可追溯引用。提供 Web UI、REST API、CLI 与飞书接入。限制：默认模型调用依赖外部服务商 API（自托管不等于离线推理）；尚无用户鉴权与租户隔离，面向本机单用户；仓库未附 LICENSE 文件。安装走终端向导 + Docker Compose，或源码开发模式。
+Tessmora 是可自托管的多模态 RAG 知识库：上传 PDF、Office、表格、图片、音频、视频后按自然语言检索，回答中的引用可打开原文、图片或视频具体镜头。问答提供 Direct、Auto、Agent 与 Pi 四种模式，Pi 为多步研究 Agent，支持补充要求、澄清与中断恢复。部署走 Docker 安装向导或源码开发，存储用 MinIO 与 Qdrant，文本问答需 DeepSeek 与 SiliconFlow 的 API 密钥；另有 Apple 芯片 Mac 桌面内测版。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Tessmora（仓库沿用 MMA-RAG 名称）是可自托管的多模态 RAG 与 Age
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 文档/图片/音频/视频统一入库与多模态检索（BGE-M3、CLIP、CLAP 等通道融合重排）
-- Pi Agent Mode 自主规划检索、深读与媒体观察，回答带引用与过程账本
-- 终端向导 + Docker 完整安装，无需手动编辑 .env
-- 提供 Web UI、检索/对话 API、CLI、Codex Skill 与飞书 IM 接入
+- 多模态检索：文档按块、音视频可定位到具体镜头
+- Direct/Auto/Agent 三种问答模式与 Pi 多步研究 Agent
+- 检索 API、知识库 CLI 与飞书 IM/Docx/Wiki 接入
+- 提供桌面端（Apple 芯片 Mac 内测）与 Web 界面
 
 ## 适用场景
 
-- 把研究资料、图片、音视频汇入一个可自托管的知识库做问答
-- 让 Agent 围绕复杂问题多轮检索并整理带引用的证据
-- 通过 API/CLI/飞书在已有工作流中调用多模态检索
+- 搭建带可溯源引用的团队知识库问答
+- 在文档、图片和视频中跨模态查找素材
+- 比较多份材料时让 Agent 自动追加检索
 
 ## 场景标签
 
-`RAG` `文档问答` `多模态` · 领域:知识与检索
+`文档问答` `RAG` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L20: **Tessmora 是可自托管的多模态 RAG 与 Agent 研究工作台。** 将文档、表格、图片、音频和视频放入知识库，用自然语言搜索、比较和提问，再通过原文、图片预览或媒体时间片段核对回答。仓库沿用 `MMA-RAG` 名
-> L31: |**找到关键词之外的内容**|常规检索结合 Dense、BGE-M3 Sparse、CLIP、CLAP 等通道，按问题意图融合召回并重排；未指定知识库时可按主题画像路由|
-> L32: |**围绕复杂问题持续研究**|独立的 Pi Agent Mode 自主选择搜索、深读原文、扩展上下文、查看媒体或计算表格，再提交带引用的回答|
+> L11: Tessmora 是一个可自托管的多模态知识库。上传文档、表格、图片、音频或视频，用自然语言检索，并从回答中的引用打开原文、图片或视频片段。
+> L23: - 常规问答提供 Direct、Auto 和 Agent 三种模式。Pi 可多轮检索、阅读原文和计算表格数据。
+> L157: 完整容器安装用 Nginx 提供网页，FastAPI 处理 API 请求，Pi 研究任务在独立的 Node 进程中运行。MinIO 保存原件和派生文件，Qdrant 保存检索索引。Redis 记录上传进度，Celery work
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `9646b0f59b03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `7833552581d9` · [字段定义](../../DATASET.md)*

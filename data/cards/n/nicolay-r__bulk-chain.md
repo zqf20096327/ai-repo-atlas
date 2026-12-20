@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nicolay-r/bulk-chain) · [官网](https://x.com/nicolayr_/status/1847969224636961033) · 个人维护
 
-**批量文本集合上应用 CoT 提示模式的 LLM 推理框架**
+**LLM 批量推理框架：按 CoT schema 处理大规模文本**
 
-Python 框架 bulk-chain：以 JSON schema 声明 Chain-of-Thought 式提示步骤（prompt 与输出变量链），对大规模文本集合逐条迭代推理，输出经各步骤增强的文本条目。模型不内置，需从第三方 provider 托管服务接入；安装为 pip（--no-deps，依赖自由）。提供同步/异步、流式与批量的 ask 系列 API。README 列出 LangGraph workflow、ETL/dataflow、lite-llm 为相似概念。
+Python 编写的框架，用于将 Chain-of-Thought 风格的 prompt schema 应用于大规模文本集合：schema 以 JSON 声明多步 prompt 与输出变量，通过迭代器处理无限量输入上下文，输出为增强后的 JSONL 条目。LLM 访问依赖第三方 provider 托管服务，不内置模型依赖，支持自定义 venv。提供同步/异步、单条与批量 API（ask/ask_batch/stream 变体），并给出在线 demo。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 框架 bulk-chain：以 JSON schema 声明 Chain-of-Thought 式提示步�
 
 ## 能力要点
 
-- JSON schema 声明多步 CoT 提示链（prompt/out 变量）
-- 迭代器方式处理大规模文本集合
-- ask/ask_stream/ask_async 及 batch 系列 API
-- 模型来自第三方 provider，pip install --no-deps 无强制依赖
+- JSON 格式声明多步 Chain-of-Thought prompt schema
+- 迭代器方式处理无限量输入上下文
+- 提供 sync/async、单条与批量共 6 个 API 方法
+- 无内置 LLM 依赖，可灵活自定义 venv
 
 ## 适用场景
 
-- 对大数据集文本批量执行多步 LLM 推理流水线
-- 在自有应用中接入第三方 LLM 服务做 schema 化推理
-- 构建类似 ETL 的 LLM 数据处理流程
+- 对大规模文本集合按 schema 做多步抽取与标注
+- 批量情感分析等结构化文本推理任务
+- 构建将 LLM 推理接入第三方应用的流水线
 
 ## 场景标签
 
-`提示工程` `工作流自动化` · 领域:Agent 开发
+ · 领域:LLM 基础设施/推理框架
 
 ## 证据(README 行号)
 
 > L10: A no-strings-attached **framework** for your LLM that allows applying Chain-of-Thought-alike prompt `schema` toward
-> L14: * ✅ **Support schemas descriptions** for Chain-of-Thought concept.
+> L33: To declare Chain-of-Though (CoT) schema we use `JSON` format.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `1fc2de9a5ad4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1ee1326da1c0` · [字段定义](../../DATASET.md)*

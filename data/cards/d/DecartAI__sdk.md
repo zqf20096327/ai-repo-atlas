@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/DecartAI/sdk) · [官网](https://docs.platform.decart.ai/sdks/javascript) · 组织维护
 
-**接入 Decart 实时视频生成模型的 JavaScript SDK**
+**接入 Decart 实时视频模型的前端 JS SDK**
 
-面向开发者的 JS/TS SDK，用于调用 Decart 平台模型：基于 LiveKit/WebRTC 的实时视频变换（摄像头流转入、变换流输出）、多人观看（subscribeToken 共享观看凭证）、连接前预检与 glass-to-glass 延迟测量、异步队列式视频生成任务，以及服务端铸造短时客户端令牌并可离线验证。含连接重试、容量退避、fast 模式等机制。需 Decart API key，通过 npm 安装。
+面向 JavaScript/TypeScript 开发者的 Decart 模型接入 SDK：提供实时视频变换（LiveKit 承载的 WebRTC 连接、前摄镜像、远端音频同步）、fast 模式选项、连接重试与并发会话上限处理、观看者订阅 token、连接质量预检与会内质量信号（含 glass-to-glass 延迟测量）、视频生成队列 API，以及客户端短时 token 铸造与 JWKS 离线校验。经 npm/pnpm/yarn 安装，文档托管于 docs.platform.decart.ai。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 实时视频变换会话：传入 MediaStream，选择模型并接收变换后的远端流（LiveKit 通道）
-- subscribeToken 观看模式：观看者无需摄像头即可接收生成流
-- 连接质量分层：preflight 网络预检、会话内质量信号与 glass-to-glass 延迟测量
-- 短时客户端令牌（默认 60 秒过期）与 JWKS 离线验证
+- 实时视频变换：LiveKit 承载的 WebRTC 连接与远端音视频同步
+- 连接重试（指数退避）与并发会话限制处理（1013/session_limit）
+- 连接质量双层报告：网络预检、会内 WebRTC 统计与 glass-to-glass 延迟
+- 客户端短时 token（60s 默认过期）与 JWKS 离线校验
 
 ## 适用场景
 
-- 在 Web 应用中接入 Decart 实时视频风格化/换装模型
-- 为直播或互动场景构建主持人与多个观看者的实时流
-- 通过队列 API 提交异步视频生成任务并轮询结果
-- 服务端铸造短时令牌，避免在前端暴露 API key
+- 网页端摄像头画面的实时风格化/换装变换
+- 让观众通过 subscribeToken 接收主播处理后的视频流
+- 服务端提交视频生成任务并轮询结果
+- 服务端铸造短时客户端 token 避免下发 API key
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+ · 领域:AI 模型接入工具/前端 SDK
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `5deb68784f8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3feb36d79e7d` · [字段定义](../../DATASET.md)*

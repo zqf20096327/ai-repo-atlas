@@ -2,9 +2,9 @@
 
 ⭐ 100 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/heidsoft/itsm) · [官网](https://cloudmesh.top) · 组织维护 · 中文 README
 
-**给国内企业提供覆盖 ITIL 流程的开源 ITSM 平台**
+**面向国内企业的开源 ITIL 流程与工单管理系统**
 
-Go + Next.js 构建的 IT 服务管理系统，覆盖工单、事件、问题、变更、SLA、CMDB、知识库与多租户隔离，流程编排采用 BPMN 2.0 标准，异步操作使用事务 + outbox 模式。AI 能力定位为辅助：LLM Gateway 提供分诊、摘要与 RAG 知识检索，无可用模型时主流程按配置降级运行。通过 Docker Compose 私有化部署，界面中文优先，各模块按「可用/预览」标注成熟度。
+基于 Go + Next.js 的 IT 服务管理系统，覆盖 ITIL 事件、问题、变更、SLA、CMDB 与知识库，用 BPMN 2.0 做审批与流程编排，支持多租户隔离与审计追踪。AI 部分定位为辅助（分诊、摘要、RAG 知识检索），要求可降级并留审计记录，不绕过人工审批；无可用模型时 ITIL 主流程照常运行。提供 docker-compose 开发与生产编排，交付连接器、市场扩展与 MCP server 接入。v1.6.x 处于生产加固阶段，部分模块标注为预览。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Go + Next.js 构建的 IT 服务管理系统，覆盖工单、事件、问题、
 
 ## 能力要点
 
-- 覆盖 ITIL 事件/问题/变更/SLA/CMDB 全流程与 BPMN 2.0 工作流编排
-- LLM Gateway 提供 AI 分诊、摘要与 RAG，支持降级与审计记录
-- CMDB 云发现支持阿里云/腾讯云/AWS/火山引擎/K8s 资源自动发现
-- 内置 MCP server，把 353 条命令暴露给 Claude Desktop 等 Agent 客户端
+- 覆盖 ITIL 事件/问题/变更/SLA/CMDB/知识库流程，BPMN 2.0 做唯一审批编排
+- 支持阿里云/腾讯云/AWS/火山引擎/K8s 五类云资源自动发现（预览）
+- MCP server 暴露 353 条命令供 Claude Desktop 等 Agent 客户端操作 ITSM
+- 向量存储支持 Milvus、Qdrant、PGVector，未配置时回退内存关键词检索
 
 ## 适用场景
 
-- 企业 IT 服务台统一受理和跟踪员工请求
-- 运维团队做事件、变更、SLA 闭环管理
-- 私有化或 MSP 模式下多租户 IT 服务管理
-- 通过 Claude Desktop 等 Agent 直接操作 ITSM 命令
+- IT 服务台统一受理、分派和跟踪员工请求
+- 私有化部署多租户 ITSM，做事件与变更闭环管理
+- 通过 BPMN 配置审批和跨系统流程自动化
+- 让 Agent 通过 MCP 直接操作工单与配置项
 
 ## 场景标签
 
-`工作流自动化` `RAG` · 领域:效率与自动化
+`RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L45: - **AI 是辅助不是替代**：分诊、摘要、知识检索可以用 AI，但必须能降级、有审计记录，不会绕过人工审批
-> L5: 一个面向国内企业的开源 IT 服务管理系统，覆盖 ITIL 核心流程，支持 BPMN 工作流编排、CMDB、SLA、知识库和多租户。
+> L220: 没有可用模型时，ITIL 主流程应保持运行；AI 能力必须按配置降级。
+> L372: |AI/RAG|LLM Gateway、pgvector、OpenAI/兼容接口、Ollama 可选|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f8a7032fffd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c2307bc9c8b8` · [字段定义](../../DATASET.md)*

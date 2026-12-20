@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/evanofslack/pyminion) · [官网](https://pypi.org/project/pyminion/) · 个人维护
 
-**Dominion 卡牌游戏引擎与机器人对局模拟库**
+**为开发者提供 Dominion 卡牌游戏引擎与 bot 对战模拟库**
 
-用 Python 实现的桌游 Dominion 规则引擎：提供 API 操作游戏引擎，支持命令行人机对局、多人对局以及多个 bot 之间的自动对局。bot 通过继承 BotDecider 类并实现 action_priority / buy_priority 策略方法定义，内置 Big Money 等示例；Simulator 类可批量运行上千局对局并输出胜负统计。要求 Python 3.10 及以上，经 pypi 安装，附 /bots 与 /examples 示例目录。策略为规则式优先级列表，非机器学习模型。
+Pyminion 是实现 Dominion（领土）卡牌游戏规则与逻辑的 Python 库，提供与游戏引擎交互的 API。它支持命令行人机或人人交互对局，并支持编写自定义 bot（继承 BotDecider 类实现出牌与购买优先级）以及用 Simulator 批量运行上千局统计 bot 胜负表现。需 Python 3.12 以上，通过 PyPI 安装，开发流程使用 uv 管理。README 未涉及机器学习或外部模型调用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实现 Dominion 完整规则与逻辑并提供 API
-- BotDecider 接口可自定义出牌与购牌策略
+- 实现 Dominion 完整规则逻辑并提供引擎交互 API
+- 继承 BotDecider 实现 action_priority/buy_priority 自定义 bot 策略
 - Simulator 批量模拟对局并输出胜负统计
-- 命令行交互式人机对局
+- 内置 base/intrigue/seaside/alchemy 扩展卡牌
 
 ## 适用场景
 
-- 写 bot 策略并用大量模拟对局验证胜率
-- 通过 API 程序化分析 Dominion 对局
-- 命令行与 bot 或多人进行对局
+- 编写自定义 Dominion bot 并批量模拟检验表现
+- 在命令行与 bot 进行交互对局
+- 对比不同策略 bot 在大量对局中的胜负数据
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: Pyminion is a library for executing and analyzing games of Dominion.
-> L40: Defining new bots is relatively straightforward. Inherit from the
+> L7: Pyminion is a library for executing and analyzing games of Dominion.
+> L10: games through the command line and simulation of games between bots.
+> L56: Simulating multiple games is good metric for determining bot performance.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `15d969b6df23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1d4468752342` · [字段定义](../../DATASET.md)*

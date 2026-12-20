@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/omoresearch/omo-space) · [官网](https://www.omo.sh) · 组织维护
 
-**在 Minecraft 里给 AI agent 安排房间的持久工作区模组**
+**把 Claude Code 等 agent 终端搬进 Minecraft 的桌面工作区 mod**
 
-Fabric Minecraft 模组加本地服务：放置方块即在自己 PC 上开启 Hermes、Claude Code、Codex 或普通 shell 的 tmux 后台会话，终端绘制在游戏内墙上，监视器可运行真实 Chromium 网页（最多 12 页）。会话由 tmux 会话服务器持有，退出游戏后仍在运行，重启后按原标签恢复且不重跑命令。还支持 agent 以玩家身份加入世界（LAN 端口拒绝离线登录）。安装为下载安装包运行 install.sh/install.ps1，Linux 端到端测试，macOS/Windows 仅离线测试；限制包括桌面 agent 不能在世界中行动、工作区仅存在于本机。
+由 Minecraft mod 与本地服务组成的代理工作区：在游戏中放置 Omo Computer / Monitor 方块，即可在墙上呈现真实运行的 Hermes、Claude Code、Codex 终端或 shell，屏幕可显示真实 Chromium 页面。会话由 tmux 后台服务持有，关闭游戏后继续运行，重启后恢复标签页；v1.2.0 起支持 agent 以玩家身份加入世界。需 Minecraft Java 账号、Python 3.11+，提供 Linux/macOS/Windows 安装脚本，也支持 CurseForge/Modrinth 启动器路径。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Fabric Minecraft 模组加本地服务：放置方块即在自己 PC 上开启 H
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 方块放置即在本地开启 tmux 持久会话（Hermes/Claude Code/Codex/shell）
-- 退出游戏或重启后会话保留并按原标签恢复，不重跑命令
-- 游戏内 Chromium 网页墙（最多 12 页，含内存保护策略）
-- agent 可经 LAN 端口以玩家身份加入世界，端口拒绝其他机器的离线登录
+- 游戏方块内启动真实 agent 终端（Hermes/Claude Code/Codex/shell），tmux 会话在退出游戏后持续运行
+- 墙面显示真实 Chromium 页面，一个世界最多 12 页，含内存保护限流
+- agent 会话持久化：重启桥或启动器不中断，20 分钟空闲自动休眠保存
+- 本地 agent 可经 loopback 端口以玩家身份加入世界
 
 ## 适用场景
 
-- 同时管理多个长时运行的编码 agent，用走到桌前的方式定位和恢复会话
-- 在共享 3D 世界里按房间组织多阶段工作流（创意、录制、剪辑、发布）
-- 把终端和网页监视器挂在墙上以查看各 agent 的实时状态
+- 在 Minecraft 世界里同时看管多个长时间运行的编码 agent
+- 把内容生产流程拆成多个房间，每房间一个 agent 工作台
+- 游戏中实时查看网站、仪表盘与终端画面
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Fabric Minecraft 模组加本地服务：放置方块即在自己 PC 上开启 H
 ## 证据(README 行号)
 
 > L8:  Place a computer block in Minecraft and a real Hermes Agent, Claude Code, Codex or plain shell starts on your own P
-> L75:   C --> D["<b>Real agents</b><br/>Hermes, Claude Code, Codex, shell<br/><i>your PC</i>"]
-> L80: 3. **Walk away.** tmux owns every session. Quit Minecraft and the work goes on while your PC is awake.
+> L84:   A["<b>You at a desk</b><br/>computer, pocket or wall<br/><i>in the game</i>"] --> B["<b>Local bridge</b><br/>pain
+> L91: 3. **Walk away.** tmux owns every session. Quit Minecraft and the work goes on while your PC is awake.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `2f5c0796d161` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `66279a82590d` · [字段定义](../../DATASET.md)*

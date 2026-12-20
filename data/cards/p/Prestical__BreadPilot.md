@@ -2,44 +2,43 @@
 
 ⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Prestical/BreadPilot) · 个人维护
 
-**把硬件点子变成 3D 面包板接线步骤与 MicroPython 代码的桌面应用**
+**3D 面包板电子实验室：描述想法，一步步学习搭建电路**
 
-BreadPilot 是面向 Raspberry Pi Pico 2 W 的桌面应用（Electron，macOS/Windows/Linux）：用户用自然语言描述硬件点子，应用生成电路方案、编号的 3D 面包板接线步骤和经交叉检查的 MicroPython 代码，打包成 .uf2 文件拖入板卡即可运行。AI 负责理解点子与撰写计划/代码，引脚选择、布局与安全校验由确定性代码完成，短路、缺电阻、GPIO 过压等检查通过后才展示步骤。模型默认经 Ollama 本地运行，可选 OpenAI；项目数据以 AES-256-GCM 加密存储。支持元件限于内置部件包清单，其他需求输出 handoff 文档。
+面向 Raspberry Pi Pico 2 W 与 Arduino Uno R3 的桌面 3D 电子实验室，含三种模式：Build（AI 生成电路与接线步骤）、Learn（白板课程与练习桌）和 Playground（手动接线，Beta）。AI 生成的电路经校验器检查短路、缺电阻等问题，代码在 3D 板上模拟运行后再输出为 .uf2 文件或经 USB 上传。本地 AI 通过 Ollama 提供，OpenAI 为可选项；课程与 Playground 离线且无需 AI。提供 macOS/Windows/Linux 安装包，源码运行需 Node.js 22。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 点子→计划→安全校验→接线步骤→MicroPython 代码的流水线，AI 生成结果经代码校验后展示
-- 交互式 3D 面包板分步构建，每步附英文解释，悬停可见连接关系
-- 默认本地模型（Ollama，Qwen3 4B 2.5GB），OpenAI 可选，数据加密存本地
-- 内置面包板与 Pico 入门教程及 RAG 硬件文档检索
+- Build 模式将想法转为经校验的电路、编号接线步骤与代码（MicroPython/Arduino C++）
+- 代码在 3D 模拟电路（MicroPython 1.29 / ATmega328P 仿真）上运行验证后再烧录
+- 本地 AI 通过 Ollama 运行，项目数据加密存储在本地
+- 内置 8+8 节课程与手动接线的 Playground 模式，离线可用
 
 ## 适用场景
 
-- 零基础学习在面包板上搭建 Pico 2 W 电路
-- 快速把 LED、按钮、电位器、OLED 等简单点子变成可烧录固件
-- 教学场景中分步演示接线与代码的对应关系
+- 初学者在 3D 面包板上从 LED 点亮学到小型气象站
+- 描述项目想法，按编号步骤接线并生成代码
+- 在 Playground 手动布线并运行自己的代码
 
 ## 场景标签
 
-`RAG` `教程课程` `代码生成` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L20: BreadPilot turns an idea like *"blink an LED when I press a button"* into a checked circuit for
-> L24: > **The AI writes words; code checks the physics.** The AI only understands your idea and drafts
-> L37: |🔒 **Local first**|A desktop app for macOS, Windows and Linux, with a local AI model through Ollama. Your projects 
+> L26: own computer with a local AI model; the lessons and the Playground need no AI at all.
+> L43: |**Local first**|A desktop app for macOS, Windows and Linux, with a local AI model through Ollama. Your projects ar
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `ef88939c0d67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d04bdb6fa506` · [字段定义](../../DATASET.md)*

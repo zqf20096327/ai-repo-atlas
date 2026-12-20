@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Sillyanonymous/ProjectSigma) · [官网](https://discord.gg/YpWrpqT4DF) · 个人维护
 
-**自托管的 AI 角色卡库：百万级卡片管理、搜索、聊天与站点浏览**
+**自托管的 AI 角色卡库：百万级卡片管理、聊天与浏览**
 
-以本地服务器形式运行的角色卡管理应用：将角色卡、聊天记录、lorebook、persona 与媒体存于同一 data/ 目录，支持百万级卡库的网格浏览、前缀搜索与 20+ 字段的过滤预设。聊天通过用户自配的 AI 连接完成，支持流式回复、分支、正则脚本与提示词检查器；另含扩展引擎（git URL/zip 安装）、HTTP API、SillyTavern 全库迁移向导与多用户账户。需 Node.js 22.15+，支持手机浏览器访问。
+在本地以小型服务器形式运行的角色卡管理系统，将角色卡、聊天记录、lorebook、persona 与媒体存于一个数据库，通过浏览器从任意设备访问；针对百万级卡片的库设计，提供标签管理、批量操作、前缀搜索与高级筛选。聊天通过用户自己的 OpenAI 兼容端点或 Anthropic API（捆绑扩展）进行，支持流式回复、swipe、分支与提示词管理。扩展引擎与 250+ 个 HTTP API 操作使脚本、Home Assistant、聊天机器人等可作为客户端接入；提供 SillyTavern 库迁移向导。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 面向百万级角色卡库的搜索与网格管理，含标签合并、去重、批量操作
-- 任何 OpenAI 兼容端点即可聊天，Anthropic 经内置扩展接入，API key 仅存服务器
-- 内置扩展引擎，可从 git URL 或 zip 安装，全部功能经文档化 HTTP API 暴露
-- SillyTavern 全库迁移向导，逐字段校验且只读源目录
+- 面向百万级卡片规模的库：11 种排序、标签合并、去重、批量操作
+- 任何 OpenAI 兼容聊天端点可用，Anthropic 经捆绑扩展接入；密钥仅存于服务器
+- 250+ 个文档化 HTTP API 操作与扩展引擎，脚本/机器人/Home Assistant 可作客户端
+- SillyTavern 用户文件夹整库迁移向导，逐字段校验且源目录只读
 
 ## 适用场景
 
-- 在自有设备上集中管理大量角色卡、lorebook 与聊天记录
-- 接入本地或托管的大模型端点与角色卡对话
-- 从浏览器浏览多个角色卡站点并后台导入
-- 多人共用一台服务器时按账户隔离各自的库
+- 把散落的角色卡文件整理成可搜索、可备份的本地库
+- 在手机浏览器上与自己的 AI 角色继续桌面上的对话
+- 浏览 ChubAI、JanitorAI 等角色站并在应用内导入和同步更新
+- 用 API 脚本化批量打标、定时导入导出和库报告
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L41: - Your own AI connection. Any endpoint that speaks the OpenAI-compatible chat API, local
-> L69: - An API underneath. Everything the app does goes through a documented HTTP API: power users can
+> L4: gallery media in one library on your own machine, lets you search it like a database, chat with your characters thro
+> L48: - Your own AI connection. Any endpoint that speaks the OpenAI-compatible chat API, local
+> L116: message, lorebook and setting, read and written over plain HTTP, through more than 250 documented operations. If y
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `3fca5788fd30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d8de0e54dc55` · [字段定义](../../DATASET.md)*

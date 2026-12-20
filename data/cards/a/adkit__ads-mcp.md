@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/adkit/ads-mcp) · [官网](https://adkit.so) · 组织维护
 
-**通过 MCP 让 AI agent 管理多平台广告活动的服务器**
+**让 AI agent 通过 MCP 管理 Google/Meta 等 9 个平台广告投放**
 
-Ads MCP 是一个 Model Context Protocol（MCP）服务器，托管于 mcp.adkit.so，供 Claude、Claude Code、ChatGPT、Cursor、Codex 等 MCP 客户端连接后管理 Google、Meta、TikTok、LinkedIn、Microsoft、Reddit 与 X Ads 七个平台的广告账户。功能包括创建广告活动、按日期/版位/人群拉取效果指标、检索 Meta/Google/LinkedIn 超 100 万条广告素材库、AI 生成广告图片与文案。采用草稿优先流程，所有变更需用户显式批准才发布，支持代理团队的多账户管理。提供 Claude Code 插件安装、MCP URL 接入、hermes 插件等安装方式。
+一个 Model Context Protocol 服务器，托管于 mcp.adkit.so，让 MCP 兼容的 AI 客户端（Claude、Claude Code、ChatGPT、Cursor、Codex 等）直接创建、编辑、发布广告活动，分析带日期/版位/人群维度的投放数据，检索 Meta/Google/LinkedIn 广告库研究竞品，并从 brief 生成广告图片与文案。采用 draft-first 工作流：所有改动先以草稿存在，需用户明确批准才发布；支持多账户工作区。提供 Claude Code 插件安装方式与各客户端手动接入配置，另含本地 docs-server（npm start 或 Docker 运行）用于解答使用问题。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Ads MCP 是一个 Model Context Protocol（MCP）服务器，托管于 mcp.adkit
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@ Ads MCP 是一个 Model Context Protocol（MCP）服务器，托管于 mcp.adkit
 
 ## 能力要点
 
-- 覆盖 Google/Meta/TikTok/LinkedIn/Microsoft/Reddit/X 七个广告平台
-- 草稿优先流程：变更未经用户批准不发布
-- 检索 Meta/Google/LinkedIn 广告素材库 100 万+ 条广告
-- AI 生成广告图片与文案（adkit_studio）
+- 10 个 MCP 工具：项目管理、投放管理、绩效分析、竞品广告库检索、素材生成等
+- draft-first 工作流，发布需用户明确批准
+- 覆盖 Google/Meta/TikTok/LinkedIn/Microsoft/Reddit/X 广告，Pinterest 处于 beta
+- 多客户端接入：Claude Code 插件、自定义 connector、mcp.json/config.toml 配置
 
 ## 适用场景
 
-- 广告主在对话中让 AI agent 创建、分析和调整广告活动
-- 代理团队在一个工作区管理多客户广告账户
-- 检索竞争对手在 Meta/Google/LinkedIn 投放的广告素材
+- 在对话中直接创建并管理多个广告平台的投放活动
+- 让 AI 分析投放数据并诊断转化问题
+- 检索广告库研究竞品素材与落地页策略
 
 ## 场景标签
 
-`AI 写作` `图像生成` · 领域:内容生成
+ · 领域:营销/广告投放工具
 
 ## 证据(README 行号)
 
-> L9: **Ads MCP** is a Model Context Protocol (MCP) server for managing ad campaigns across **Google Ads, Meta Ads, TikTok
-> L11: > **Draft-first:** every change starts as a draft — nothing goes live without your explicit approval. Multi-account
-> L123: ## How it works
+> L11: **Ads MCP** is a Model Context Protocol (MCP) server for managing ad campaigns across **Google Ads, Meta Ads, TikTo
+> L134: The plugin connects to the AdKit MCP server, which manages your ad accounts across platforms. It follows a **draft
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `753663fb449a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8491f78857e5` · [字段定义](../../DATASET.md)*

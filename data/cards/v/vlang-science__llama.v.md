@@ -1,10 +1,10 @@
 # vlang-science/llama.v
 
-⭐ 24 · V · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 个人维护
+⭐ 24 · V · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 组织维护
 
-**用 V 语言编写的 GGUF 本地文本/多模态推理命令行工具**
+**V 语言编写的 GGUF 模型命令行推理工具**
 
-llama.v 是以 V 语言实现的命令行推理工具，读取小型 GGUF 模型生成文本，支持 Llama、Qwen、Gemma、GPT-2、LFM2 等模型。关键机制包括：采样器管线（top-k/top-p/min-p/mirostat/DRY 重复惩罚）、GBNF 与 JSON Schema 约束生成、投机解码（draft 模型与多种 ngram 模式）、LoRA 适配器与控制向量加载、图像提示与音频转录（Qwen3-ASR）、文本/图像/音频嵌入。推理后端覆盖 CPU 及 Vulkan/CUDA/Metal/OpenCL，从源码用 V 编译构建。
+llama.v 是用 V 编写的命令行工具，生成小体积 GGUF 模型的文本，支持 Llama、Qwen、Gemma、GPT-2、LFM2 等模型，后端覆盖 CPU、Vulkan、CUDA、Metal、OpenCL。功能包括采样器与 mirostat/DRY 采样控制、GBNF/JSON Schema 语法约束生成、图像与音频多模态输入、文本/图像/音频嵌入、推测解码（草稿模型与多种 n-gram 模式）、LoRA 适配器与控制向量加载、CPU-GPU 分层卸载。需 V 0.5.3+，通过 `v install --locked` 安装依赖并编译。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ llama.v 是以 V 语言实现的命令行推理工具，读取小型 GGUF 模型
 
 ## 能力要点
 
-- 支持 GGUF 模型的文本生成、图像提示与 WAV/FLAC/MP3 音频转录
-- 提供 GBNF 语法与 JSON Schema 约束输出、FIM 补全与 Qwen3 思考模式
-- 投机解码支持 draft 模型与 5 种 ngram 投机类型（含 llama.cpp lookup 缓存格式）
-- CPU 与 Vulkan/CUDA/Metal/OpenCL 后端可选，支持 LoRA 与控制向量加载
+- 文本生成、图像提示、音频转录与多模态嵌入（文本/图像/音频）
+- GBNF 与 JSON Schema 约束生成，含触发词延迟约束
+- 推测解码支持草稿模型与多种 n-gram 草稿模式
+- CPU-GPU 分层卸载，`--n-gpu-layers auto` 自动规划
 
 ## 适用场景
 
-- 在本地 CPU 或 GPU 上用小模型生成文本
-- 约束模型输出符合指定 JSON Schema 或语法
-- 对音频文件做本地语音转录并生成嵌入向量
+- 在 CPU 或 GPU 上本地运行 GGUF 小模型的文本生成
+- 用 JSON Schema/语法约束让模型输出结构化内容
+- 对文本、图像、音频批量生成嵌入向量
+- 加载 LoRA 适配器或控制向量调整模型行为
 
 ## 场景标签
 
-`推理引擎` `语音识别` · 领域:感知与多模态
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L26: llama.v is a command-line tool written in V that generates text with small GGUF models, including Llama, Qwen, Gemm
-> L28: ## Run on CPU
-> L155: Select a backend with `--backend vulkan`, `--backend cuda`, `--backend metal`, or `--backend opencl`. The `--gpu` 
+> L35: ./llama-v -m models/stories260K.gguf -p 'Once upon a time' -n 32
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6d5fb2f19ec2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e44d1e26f391` · [字段定义](../../DATASET.md)*

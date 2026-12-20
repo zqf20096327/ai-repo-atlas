@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dream-num/univer-cli) · [官网](https://univer.ai) · 组织维护 · 中文 README
 
-**给 AI agent 用的本地 Office 命令行工具：创建/编辑/审阅文档表格幻灯片**
+**给 AI agent 的本地 Office 命令行工具：创建编辑电子表格/文档/幻灯片**
 
-基于 Univer Office SDK 构建的本地优先命令行应用：AI agent 通过安装官方 univer-cli Skill，创建与编辑电子表格、文档、演示文稿、多维表格和画布，并可导入导出 Excel/Word/PowerPoint/CSV 等格式。所有修改在隔离的 Worktree 草稿中进行，agent 通过 Univer Facade 执行编辑、读取存储模型、截图或运行布局 lint 验证，完成后返回本地 Viewer URL 供用户查看并决定合并或放弃。数据存储于本地 SQLite 的 .univer 文件，文件与 Gateway、Viewer、daemon 均留在本机。需要支持 Agent Skills 的 agent、Node.js 24+ 及 npm/npx；截图、PDF 打印与部分 lint 需 Chrome/Chromium/Edge。
+基于 Univer Office SDK 组装的本地优先 CLI，供支持 Agent Skills 的 agent 安装官方 Skill 后使用，用于创建、编辑、检查与交付 Sheet、Doc、Slide、Base、Board 五类内容，并可导入导出 Excel/Word/PowerPoint/CSV 等格式。所有写入保存在隔离的 Worktree 草稿中，agent 通过 Univer Facade 编辑、读回存储模型、截图与布局 lint 验证，最后返回本地 Viewer URL，由用户决定合并、修改或丢弃。要求 Node.js 24+ 与 npm/npx；截图、PDF 打印与布局 lint 需 Chrome/Chromium/Edge；execute 运行受信 JavaScript，非不可信代码沙箱；Board 暂不支持文件导入导出。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 支持 Sheet/Doc/Slide/Base/Board 五类内容的创建、编辑、检查与导入导出
-- 隔离 Worktree 草稿机制：修改经用户审阅后才能合并或放弃
-- 提供截图、PDF 打印、布局 lint 等验证手段与本地 Viewer 比对视图
-- 40 余个 CLI 命令覆盖文件管理、内容读写、编译 Markdown/Typst/SVG、诊断维护等
+- 五类内容统一存于 .univer 文件，跨 Unit 引用
+- 隔离 Worktree 草稿 + Viewer/Compare 审阅与合并流程
+- 截图、PDF 打印、布局 lint 等视觉验证能力
+- 基于 SQLite 的文件格式，含备份与原子升级机制
 
 ## 适用场景
 
-- 让 agent 按自然语言描述生成带公式、图表与条件格式的电子表格
-- 让 agent 编辑现有 Excel/Word/PowerPoint 文件并导出标准格式
-- 在草稿中隔离审阅 agent 的文档改动，通过差异比对后合并
+- 让 agent 从大纲或数据生成带公式与图表的电子表格
+- 批量导入并编辑现有 Excel/Word/PowerPoint 文件后导出
+- 通过 Viewer URL 人工审阅并合并 agent 的文档修改
+- 对幻灯片与画布做布局 lint 与溢出/重叠检测
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3: > Give agents a local command-line workspace for creating, editing, inspecting, and delivering spreadsheets, documen
 > L12: Univer CLI is a local-first Office CLI for agents. Install the official `univer-cli` Skill, describe the result you
-> L144: Univer CLI is built on the Univer SDK. This repository assembles the SDK into a local Office CLI for agents and im
 > L136: - An agent that supports Agent Skills, plus Node.js 24.0 or later and npm/npx.
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `accf5d6b5ad1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8c4f56b2aa0d` · [字段定义](../../DATASET.md)*

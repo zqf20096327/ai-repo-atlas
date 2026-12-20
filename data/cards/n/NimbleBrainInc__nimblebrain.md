@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NimbleBrainInc/nimblebrain) · [官网](https://nimblebrain.ai) · 组织维护
 
-**自托管运行时：在自有基础设施上运行 MCP 应用与 agent 自动化**
+**自托管 agent 运行时：部署 MCP 应用与定时多代理自动化**
 
-开源运行时平台，用于在自有基础设施上运行 agent 与 MCP 应用：以 MCP 客户端连接远程连接器并用 ToolRegistry 聚合工具，同时以 MCP 服务器形式经 Streamable HTTP 端点对外暴露工具集。提供 agent 循环（迭代上限默认 10、最大 25）、技能驱动的提示注入与工具范围限定、侧边栏交互 UI、按需或 cron 定时运行、工作区隔离配置。通过 Bun 运行，Docker 镜像发布于 GHCR，也支持本地开发模式。运行需配置身份标识文件 instance.json。
+开源的自托管运行时，在用户自有基础设施上运行 agent 与 MCP 应用：安装 MCP 应用后获得工具与侧边栏交互 UI，agent 可按需或按 cron 计划运行，支持多代理委托与技能驱动的提示组合。平台同时作为 MCP 客户端与服务器，通过 ToolRegistry 将连接器工具聚合为统一命名空间，并以 Streamable HTTP 端点向外部 MCP 客户端暴露工具。以 GHCR 容器镜像发布，本地开发需 Bun 与 Node.js 22+；运行时依赖 instance.json 启动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 同时充当 MCP 客户端与服务器，经 ToolRegistry 聚合为统一工具命名空间
-- 技能以 Markdown+YAML 定义，通过触发词与关键词两阶段匹配注入系统提示
-- agent 循环带迭代上限与 token 预算控制，支持 cron 定时运行
-- 实例级与工作区级双层配置实现工作区隔离
+- 同时作为 MCP 客户端与服务器，聚合远程连接器工具为统一命名空间
+- MCP 应用安装后附带侧边栏交互 UI 与 agent-UI 数据同步
+- 按需或 cron 计划运行 agent，支持多代理委托
+- Skills（markdown+YAML）注入系统提示并按任务限定工具访问
 
 ## 适用场景
 
-- 在自有服务器上托管 MCP 应用与 agent 自动化任务
-- 定时调度 agent 运行工具调用流程
-- 将多个远程 MCP 服务器的工具聚合后提供给外部 MCP 客户端
+- 在自己的服务器上托管 MCP 应用与 agent 自动化
+- 通过 cron 计划执行定时 agent 任务
+- 将聚合后的工具集以 MCP 服务器形式提供给外部客户端
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: NimbleBrain Platform is the open-source runtime that runs agents and MCP apps on your systems, in your own infrastru
-> L96: NimbleBrain is both an MCP **client** (connecting to remote connectors over HTTP/SSE, and to the platform's own cap
-> L102: |`ModelPort`|LLM provider|`AnthropicModelAdapter` (prompt caching), `EchoModelAdapter` (tests)|
+> L98: NimbleBrain is both an MCP **client** (connecting to remote connectors over HTTP/SSE, and to the platform's own cap
+> L144: A connector is a remote MCP server the platform connects to over Streamable HTTP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `139a04bd5caf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ca904c6af943` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 139 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yes999zc/home-mate) · [官网](https://harness.fan) · 个人维护 · 中文 README
 
-**自托管边缘语音大脑：让旧音箱/手机/ESP32 变成本地语音助手**
+**自托管边缘语音大脑，把旧音箱/安卓设备变成家庭语音助手**
 
-纯 Rust 实现的三层家庭语音架构：hm-core 边缘大脑可 100% 运行在音箱端（LX06、Echo Dot 2、斐讯 R1、闲置 Android）或以 Docker Hub 形式跑在 NAS/服务器，通过 Northbound Protocol v2 并发管理 Linux、ESP32-S3、Android 多网关，支持隔离会话、分硬件唤醒灵敏度与多房间唤醒仲裁。日常对话、问答、音乐、提醒与 Home Assistant 闭环控制在边缘完成，长任务可异步委托可选的 Household Master Agent。Web 控制台 :8930 配置 LLM/ASR/TTS，可接入云 API 或本地 OpenAI 兼容服务。
+纯 Rust 实现的家庭语音中枢（hm-core），可在 ARM64 智能音箱、斐讯 R1、闲置安卓设备或 NAS Docker 上运行；通过 Northbound Protocol v2 并发管理 Linux、ESP32-S3 与 Android 网关，提供多房间唤醒仲裁、Web 控制台（:8930）与 Home Assistant 闭环控制。语音链路需用户自行配置 LLM/ASR/TTS 云 API 或本地 OpenAI 兼容服务；日常对话留在边缘处理，长任务可异步委托给可选的家庭 Master Agent。提供多架构 Docker 镜像、预签名 APK 与一键安装脚本。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 边缘大脑，可在音箱端（256 MB LX06 / 512 MB Echo Dot 2）独立运行
-- 单核心并发管理 Linux / ESP32-S3 / Android 多网关与多房间唤醒仲裁
-- 多种零编译部署路径：R1 一键安装器、Android 双 APK、NAS Docker
-- 支持云端 API Key 或本地 OpenAI 兼容 LLM/ASR/TTS 服务
+- 纯 Rust 边缘核心，支持 Echo Dot 2、小米 LX06、斐讯 R1、安卓设备与 ESP32-S3 多类网关
+- 多房间唤醒仲裁与按硬件族的唤醒灵敏度/音频 EQ 隔离会话
+- Web 控制台配置 LLM/ASR/TTS，支持云 API 或本地 OpenAI 兼容服务
+- 多种零编译部署路径：Docker、一键安装器、预签名 APK
 
 ## 适用场景
 
-- 把闲置的斐讯 R1 或 Android 手机改造成本地语音助手
-- 在 NAS 上自托管全屋语音中枢并闭环控制 Home Assistant
-- 用 ESP32-S3 自制带屏智能音箱节点
-- 在 2.4 GHz 家庭 Wi-Fi 下做多房间唤醒仲裁
+- 把闲置的斐讯 R1 或安卓手机改造成离线语音助手
+- 在 NAS 上部署全屋多房间语音中枢并接入 Home Assistant
+- 为小米 LX06 / Echo Dot 2 刷入自托管语音固件
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5020a5208157` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4f9cd3c360a7` · [字段定义](../../DATASET.md)*

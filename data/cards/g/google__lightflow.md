@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
-**给 AI agent 用的本地 DAG 工作流编译与执行引擎**
+**为 AI Agent 提供本地 DAG 工作流编排与人审检查点**
 
-将 SKILL.md 类散文清单转换为可执行的 lightflow.yaml DAG：机械步骤用 python_action，需人工或 agent 审批的步骤为 operator_action 检查点（以 exit 2 挂起进程并打印恢复命令）。状态以 append-only 的 passport.json 存于本地磁盘，resume 只重跑失败子图。纯 Python 包，无服务器或守护进程，单线程顺序执行、不支持并发与多用户共享状态。定位为 pre-1.0（0.x），接口可能变动，需固定版本标签安装。
+Lightflow 是一个纯 Python 的本地优先 DAG 工作流编译与执行引擎，把散文式 SKILL.md 检查清单转换为可执行的 lightflow.yaml 清单。机制上以 python_action 承载确定性步骤，operator_action 作为 exit 2 挂起的人/主 Agent 审批检查点，subagent_action 委派隔离子 Agent，中间数据经 passport.json 落盘传递，失败后 lightflow resume 仅重跑失败子图。无服务器或守护进程，状态为本地 JSON 账本。限制：不支持分布式多机执行与共享多用户状态；subagent 的隔离指全新 LLM 上下文而非 OS 沙箱。面向构建和运行 Agent 技能的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- human-in-the-loop 检查点：exit 2 挂起 + lightflow resume 选择性恢复
-- passport.json 本地 append-only 状态账本与审计 stamp 日志
-- run_after 依赖排序 + JSON Schema 门控校验 + 失败子图安全重试
-- README 内附对照基准（N=20，报告 turns/tokens/耗时变化）
+- operator_action 检查点通过 exit 2 挂起进程并输出 JSON Schema 与 resume 命令
+- 中间数据落盘（passport.json），失败后仅重跑失败子图
+- subagent_action 提供受控工具集（READ_WRITE/READ_ONLY/NONE）的子 Agent 委派
+- 提供 8 个可运行示例与 prose 清单转换技能 create_lightflows
 
 ## 适用场景
 
-- 把多步骤 agent 技能改造成可重试、可恢复的工作流
-- 数据报告/发布流程中插入人工审批检查点
-- 跨多次 CLI 调用或压缩后的 agent 会话恢复长时间任务
+- 把含审批环节的多步 Agent 技能改写为可恢复的确定性工作流
+- 需要在人工检查点后跨多次 CLI 调用继续执行的有副作用任务
+- 构建带隔离子 Agent 与工具白名单的委派式 Agent 流程
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Lightflow** replaces the prose checklist with an executable DAG (`lightflow.yaml`). Mechanical steps become Python
 > L44: Lightflow is a pure-Python package (`PyYAML` and `jsonschema`, with stdlib fallbacks from a checkout) with no serve
-> L71: |**Distributed Orchestrators**|Temporal, Prefect, Airflow|Server daemon + database|Distributed workers|Zero daemon 
+> L66: - **You need distributed multi-machine execution.** Local in-process DAG parallelism is supported via `max_concurre
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `75f54efe51da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1a14ed6bb244` · [字段定义](../../DATASET.md)*

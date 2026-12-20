@@ -2,9 +2,9 @@
 
 ⭐ 24 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AbgarSim/sieve-aml) · [官网](https://sieveaml.org) · 个人维护
 
-**开源制裁与反洗钱名单筛查平台：聚合45个官方名单供合规筛查**
+**为合规团队提供基于官方名单的开源制裁与 AML 筛查工具**
 
-从45个官方发布方抓取制裁、出口管制、除名、通缉与PEP名单，规范化为带关系与出处的统一实体模型，通过CLI、两个REST服务器（Vert.x与Spring Boot）和公开仪表盘筛查姓名。匹配引擎含精确、Jaro-Winkler、Double Metaphone与分词，基于统一转写姓名键。需Java 21+与Maven构建，Spring Boot服务器支持PostgreSQL持久化；发布版本尚未打标签，main分支每日构建。
+每日夜间从 117 个官方来源抓取制裁、出口管制、剥夺资格、通缉与 PEP 名单，统一为带关系与来源的实体模型，用于对姓名、加密钱包、客户与支付报文做筛查。以 CLI、两个 REST 服务、面向 AI 助手的 MCP 服务器和公开站点 sieveaml.org 四种形态运行；Spring 服务端筛查记录存入哈希链审计留痕，匹配引擎、阈值与实测精度随仓库公开。MIT 许可，可用内存或 PostgreSQL 存储。
 
 ## 筛选速览
 
@@ -12,33 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 45个名单源，44个每晚自动抓取，含OFAC、UN、EU、World Bank等
-- 精确/Jaro-Winkler/Double Metaphone/分词多引擎匹配与跨名单实体解析
-- CLI退出码0/1/2适配CI/CD流程
-- Vert.x与Spring Boot两种服务器实现，接口一致
+- 117 个官方名单来源，夜间重建统一实体模型
+- 筛查覆盖姓名、钱包地址、客户入职与 ISO 20022 / SWIFT MT103 支付报文
+- 筛查记录哈希链审计留痕，精度可复验
+- 提供 MCP 服务器供 AI 助手接入
 
 ## 适用场景
 
-- 金融合规团队对客户姓名做制裁名单筛查
-- 定期监控制裁名单的 overnight 变更
-- 内部部署REST筛查接口接入业务流程
+- 客户入职时按证件照片与钱包批量筛查官方名单
+- 对支付报文中的当事方与银行做合规筛查
+- 客户名单的每日复筛与审计追溯
+- 在 AI 助手中通过 MCP 查询筛查结果
 
 ## 场景标签
 
- · 领域:金融合规/反洗钱
+ · 领域:金融合规/制裁与反洗钱筛查
 
 ## 证据(README 行号)
 
-> L8: **Open-source sanctions and risk-data screening platform.** A free, open alternative to commercial watchlist screeni
-> L153: - Java 21+
+> L27: Sieve fetches sanctions, export-control, debarment, wanted-person and politically exposed person (PEP) lists from 1
+> L34: - **Free to run anywhere.** In memory for speed, on PostgreSQL as a system of record, in a browser on the published
+> L73: - **Screen**: a typo-tolerant search of every record by name or wallet address with date of birth, country, identif
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 low · 依据 README sha `76ab4c448ffc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a9cd8ba7ca76` · [字段定义](../../DATASET.md)*

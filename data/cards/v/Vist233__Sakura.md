@@ -1,10 +1,10 @@
 # Vist233/Sakura
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护
 
-**用 TypeScript 代码构建 Codex 风格编码 agent 的库**
+**TypeScript 可嵌入编码 agent 框架：组装专属编码代理**
 
-以库形式提供完整编码 agent 循环（工具、会话、压缩、目标、审查、子 agent），通过 createAgent 一行代码创建默认 agent，含 read/write/edit/bash 工具与 AGENTS.md 指令加载。面向要在自己代码中定义 agent 或运行 agent 集群的开发者。核心机制：无状态内核 + 8 个钩子 + 3 个接口，JSONL 树状会话文件支持崩溃后续跑/分叉/回退；review/redaction 安全插件默认关闭且失败即拦截；不自带沙箱，confine 仅约束文件工具。模型接入任意 Chat Completions 端点（README 称试过 DeepSeek、Kimi、OpenCode Go）。
+面向 TypeScript 开发者的可组合、可嵌入编码 agent harness：提供完整 agent 循环、会话日志、上下文压缩、崩溃恢复等公共机制，开发者按需替换工具、环境与执行策略。核心模块分为 kernel/llm/env/session 与插件（review、redaction、limits、sub-agents、MCP 客户端等），通过 createAgent/compose 组装，构建时检查依赖边界。本地、SSH、Docker 是执行环境而非沙箱；不支持调度 agent 与资源配额。另附基于此 SDK 的终端 agent sakuracode。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- createAgent 一行创建含默认工具集的完整编码 agent
-- JSONL 会话文件支持 resume、fork、rewind，崩溃后同一文件继续运行
-- review/redaction 安全插件 opt-in 且 fail closed
-- 支持 SSH 远程环境、agent 集群（Promise.all）、MCP 客户端与子 agent
+- 可组合插件体系：review/redaction/limits/agents 等 11 个插件，经八个 hook 接入
+- append-only 会话文件支持崩溃恢复、rewindTo 分支与 fork
+- 本地/SSH/Docker 三种执行环境，子代理继承父级插件
+- 兼容任何 OpenAI 风格 Chat Completions（流式+tool calls）端点，附 MCP stdio 客户端
 
 ## 适用场景
 
-- 在自己的产品中嵌入执行特定任务的编码 agent
-- 批量运行多个各有分工的 agent（文档、测试、审查并行）
-- 构建带审查与密钥脱敏的无人值守长时运行 agent
+- 在实验平台里同时运行多个编码 agent
+- 为应用内嵌一个只读代码审查 agent
+- 让 agent 通过 SSH 在远程机器上执行工具
+- 构建只有测试全部通过才算完成的自动修复 agent
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Sakura is the Codex-style coding agent as a library.** The whole loop (tools, sessions, compaction, goals, review,
-> L60: |What it is|a terminal agent product; `exec --json` for automation; can run as an MCP server|a "minimal, extensible
-> L100: - **What it is:** a library for TypeScript code, plus a minimal CLI (`sakura run`, `sakura resume`) and, in the re
+> L13: Sakura is a composable, embeddable coding agent harness for TypeScript. Start with a complete agent, then define th
+> L108: Assembly   createAgent · corePlugins · compose
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `39d0ed0554f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a4447aff3aa0` · [字段定义](../../DATASET.md)*

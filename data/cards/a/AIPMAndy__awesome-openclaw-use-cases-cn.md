@@ -2,9 +2,9 @@
 
 ⭐ 24 · Shell · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/AIPMAndy/awesome-openclaw-use-cases-cn) · 个人维护 · 中文 README
 
-**OpenClaw 中文实战案例库：13 个真实工作流与配置示例**
+**OpenClaw 中文实战案例集：13 个可复用工作流与配置**
 
-面向 OpenClaw（agent 框架）用户与 AI 产品人员的中文实战案例策展库：收录 13 个经过验证的真实落地案例（私人助理、内容创作、办公提效、开发者自动化等），每条附提示词、配置与渠道信息，提供 Markdown + JSON 双格式。附 shell 脚本数据管线，构建后生成全量索引、增量追踪、TopN 快速落地手册与风险/可复现性统计，由 CI 每日自动同步维护。收录标准要求真实跑通且可复用。
+收录 13 个经运行验证的 OpenClaw 落地案例，覆盖私人助理、内容创作、办公提效与开发者自动化场景，以 Markdown + JSON 双格式提供提示词与配置，并标注 security_risk 与 reproducibility_score 字段；带 CI 每日自动同步与增量追踪（NEW/UPDATED/REMOVED），可通过 shell 脚本抓取源数据并构建索引、检索案例；面向想参考他人已跑通工作流的 OpenClaw 用户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 13 个分类组织的真实落地案例，附 Prompt 与配置
-- Markdown + JSON 双格式，含 security_risk / reproducibility_score 字段
-- 脚本管线生成全量索引、增量 DIFF、QUICKSTARTS 与统计文档
-- 支持按关键词/风险/置信度检索案例
+- 13 个真实场景案例，按助理/创作/提效/开发者分类
+- Markdown + JSON 双格式输出，含风险与可复现性评分字段
+- CI + 每日自动同步，自动追踪增删改
+- 提供 shell 脚本按关键词、风险、置信度检索案例
 
 ## 适用场景
 
-- 找可直接复制的 OpenClaw agent 工作流模板
-- 了解中文社区里 OpenClaw 的真实落地玩法
-- 按难度与效果挑选先上手的 agent 场景
+- 我想给 OpenClaw 找一个能直接抄的飞书助理配置
+- 查一下哪些案例安全风险低且可复现再动手
+- 把长文改写成多平台内容时参考现成工作流
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: > 13 个真实落地案例 · 可复制的 Prompt & 配置 · Markdown + JSON 双格式
-> L21: - **到底能做什么？** → 看案例
+> L26: ## ⭐ 精选案例（13 个真实场景）
+> L70: |**数据格式**|纯 Markdown|Markdown + JSON 双格式|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `1a10653e84b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c06bf5bc9f00` · [字段定义](../../DATASET.md)*

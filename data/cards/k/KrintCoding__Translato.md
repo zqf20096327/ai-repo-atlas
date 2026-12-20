@@ -2,15 +2,15 @@
 
 ⭐ 24 · C# · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/KrintCoding/Translato) · [官网](https://github.com/KrintCoding/Translato/releases/latest) · 个人维护
 
-**屏幕文字就地翻译覆盖工具，面向游戏与视频字幕用户**
+**Windows 屏幕文本翻译覆盖工具：识别并原地覆盖显示译文**
 
-Windows 桌面应用（WinUI 3，GPL-3.0-or-later）：按 F8 框选屏幕任意文字，通过本地 OCR 识别后在原位置绘制译文覆盖层，适用于游戏、视频字幕与应用界面；可固定区域随文本变化重复翻译，保留原排版样式。识别由内置 PaddleOCR 模型（经 RapidOcrNet 与 ONNX Runtime）或 Windows OCR 在本机完成，截图不保存不上传。翻译服务可选用默认免费的 MyMemory，也可配置 DeepL、Azure、Google、OpenAI、Claude、Gemini、OpenRouter 的 key，或用本机 Ollama / 自建 LibreTranslate、OpenAI 兼容服务器实现离线翻译。未签名安装包可能触发 SmartScreen 拦截，暂无 ARM64 版本。
+Windows 桌面工具，用 F8 框选屏幕任意区域（游戏、漫画、视频、应用），本机 PaddleOCR 模型识别文字，调用所选翻译服务后把译文绘制在原位置的透明窗口中；Shift+F8 可钉住字幕行持续替换。识别离线运行，截图不留存不上传。默认翻译服务 MyMemory 免注册可用，可接入 DeepL、Google、OpenAI、Ollama 等，并支持云端失败时回退。提供安装包、便携版与源码构建（.NET 10）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@ Windows 桌面应用（WinUI 3，GPL-3.0-or-later）：按 F8 框选屏幕任意
 
 ## 能力要点
 
-- F8 框选即译，译文按原排版绘制在原文字位置
-- 内置 PaddleOCR 离线识别 25 种语言，截图不留存不发送
-- 支持固定区域持续翻译变化的字幕与对话框
-- 多翻译服务可配：MyMemory 免费默认，Ollama/自建服务器可全程离线
+- 本机 PaddleOCR 识别 25 种语言，无需联网与语言包
+- 译文按原文布局绘制（栏、菜单、表格），样式可自定义
+- 支持 MyMemory/DeepL/Google/OpenAI/Ollama 等多种翻译服务
+- 安装版自动更新并校验 SHA-256，无遥测
 
 ## 适用场景
 
-- 把无中文的游戏对话或界面文字就地翻译成中文
-- 看外语视频时固定字幕区域持续翻译
-- 翻译外语应用或网页中的界面文本
+- 玩游戏时把日文对话和字幕实时翻成中文
+- 看漫画或文档时框选文字原地查看译文
+- 看视频/直播时钉住字幕行持续显示翻译
+- 用本地 Ollama 翻译避免文本离开本机
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Windows 桌面应用（WinUI 3，GPL-3.0-or-later）：按 F8 框选屏幕任意
 
 ## 证据(README 行号)
 
-> L28: Press F8 , drag a frame around the text and read the translation where the text was. Click anywhere to hide it. No 
-> L34: Built-in PaddleOCR models read the text without an internet connection and without language packs. Only the recogni
-> L37: MyMemory works for free with no sign-up. Add a key for DeepL, Microsoft, Google, OpenAI, Claude, Gemini or OpenRout
+> L25:  Press F8 and drag a frame around the text. The translation appears in its place.
+> L31: Built-in PaddleOCR models read the text without an internet connection and without language packs. Only the recogni
+> L34: MyMemory works for free with no sign-up. Add a key for DeepL, Microsoft, Google, OpenAI, Claude, Gemini or OpenRout
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6954eadda249` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8961a9fb2600` · [字段定义](../../DATASET.md)*

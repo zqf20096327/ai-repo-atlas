@@ -2,9 +2,9 @@
 
 ⭐ 24 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hephaestus-build/Hephaestus) · [官网](https://hephaestus.build) · 组织维护
 
-**给软件团队提供工程实践反馈的 GitHub/GitLab 自托管应用**
+**面向开发者的 AI 导师：基于 PR/issue 提供工程实践反馈**
 
-面向软件团队的工程实践反馈平台：对 pull request、issue、代码评审与团队讨论实时生成反馈，反馈以评论、每周摘要和个人 Practice 档案（按实践维度展示长期进展）三种形式呈现。实践条目来自预置目录或自定义，反馈可配置 Off/Approve first/Automatic 模式。通过 GitHub App 形式接入 GitHub 与 GitLab，可连接 Slack 与 Outline；用 Helm 部署在 Kubernetes 上，MIT 许可，支持自带模型提供方。项目处于 pre-1.0 阶段，次版本可能引入需要动作的配置或 API 变更。
+Hephaestus 是慕尼黑工业大学开发的开源 AI 导师，读取已连接仓库中的 pull request、merge request、issue、review，以及可选的 Outline 集合与 Slack 频道消息，依据团队约定的实践目录（可自建）给出下一步建议并引用证据；反馈以无评分排名的形式呈现在工作、Practice profile 或对话中。支持 GitHub 与 GitLab，用户可按成员选择 In-house、Cloud 或 No AI 模型策略。自托管需 Linux 主机或 Kubernetes 集群及一个 AI provider，通过 k3s 或 Helm chart 安装，目前处于 1.0 候选版本。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 对 PR、issue、代码评审与团队讨论生成带引用和下一步建议的反馈
-- 个人 Practice 档案按实践维度展示长期进展，管理员可查看观察记录
-- 反馈模式可按工作区/实践组/实践配置 Off、Approve first 或 Automatic
-- 支持自带模型提供方（OpenAI、Azure OpenAI 或 OpenAI 兼容端点）
+- 基于实践目录对 PR/issue/review 生成带证据引用的改进建议
+- 成员可选 In-house/Cloud/No AI 三档模型使用策略
+- 支持 GitHub、GitLab、Slack、Outline 及 Chrome 扩展集成
+- 通过 Helm chart 在 k3s 或 Kubernetes 上自托管
 
 ## 适用场景
 
-- 团队希望对每条 PR 和 issue 自动给出工程实践反馈
-- 为开发者提供按实践维度跟踪的个人成长档案
-- 在自有 Kubernetes 集群上自托管并接入自己的模型端点
+- 课程或团队为学习者与开发者配置实践反馈平台
+- 教学者与团队主管用 workspace 管理课程或项目团队的实践设置
+- 管理员在自有 Linux 主机或 K8s 集群上自托管部署
+- 研究人员在 TUM 研究平台上研究 AI 反馈对工程实践的影响
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L18: It reviews pull requests, issues, code reviews and team discussions as the work happens.
-> L54:  Your own model provider: OpenAI, Azure OpenAI, or any OpenAI-compatible endpoint.
+> L4:  Your personal AI mentor.
+> L5:  Get better at the work you already do. Hephaestus reads your pull requests and issues, and it can tell you what mat
+> L50: AI writes it and can make mistakes, so check it against the evidence it cites.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `5712a73a79a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c47eb3a46827` · [字段定义](../../DATASET.md)*

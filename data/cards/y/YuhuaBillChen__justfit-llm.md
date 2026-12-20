@@ -2,9 +2,9 @@
 
 ⭐ 23 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/YuhuaBillChen/justfit-llm) · [官网](https://yuhuachen.com/justfit) · 个人维护
 
-**在 24GB Mac 上运行 Qwen3.8-27B 全 256K 上下文的本地推理服务**
+**在 24GB Apple silicon Mac 上本地运行长上下文 LLM 的推理服务器**
 
-面向 Apple silicon 的长上下文本地 LLM 服务程序：在 24GB 统一内存的 Mac 上以原生可执行文件（Rust/C++/Metal/Swift）运行 27B 语言与视觉模型，推理时无需 Python。首次 serve 时从 Hugging Face 下载 4bit 检查点、DFlash2 草稿与 ANE 视觉程序，提供 OpenAI 兼容 API、草稿树解码、多轮状态复用与请求沙箱。要求 macOS 27.0+，约 22GB 磁盘；从 Splash 1.3.0 派生。
+面向 Apple silicon Mac 的本地 LLM 推理服务器：默认运行 Inkling 2 Mini（语言与视觉模型），`--model` 可切换到 Qwen3.8-27B 或 Bonsai 2 27B，24GB 机型支持约 49 万 token 上下文。`justfit serve` 单端口同时提供 OpenAI（Chat Completions、Responses）、Anthropic（Messages）与 Ollama 兼容 API；推理路径为原生 Rust/C++/Metal/Switt 实现，无 Python。首次启动从 Hugging Face 下载约 20.6GB 权重，支持 draft-tree 解码、ANE 视觉程序与多轮前缀复用。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 OpenAI 兼容 API 与 vLLM/SGLang 兼容的 token-in/token-out 接口
-- 草稿树解码：一次验证多条候选续写
-- 多轮请求复用已完成状态，仅对新尾部 prefill
-- 引擎与原生 worker 沙箱化运行（无出站网络）
+- 24GB 统一内存 Mac 上运行约 491K token 上下文（Inkling 2 Mini）
+- 单端口提供 OpenAI/Anthropic/Ollama 三种兼容 API
+- 原生实现（Rust/C++-Metal/Swift），推理时不运行 Python
+- draft-tree 解码、ANE 编译视觉程序、多轮状态复用
 
 ## 适用场景
 
-- 在 24GB Mac 上本地运行带 256K 上下文的 27B 模型
-- 为本地 Agent 与聊天应用提供 OpenAI 兼容 API
-- 本地处理长文档的多轮对话与视觉输入
+- 在 24GB Mac 上本地跑长上下文对话与文档处理
+- 用 Claude Code、Codex CLI、Ollama 客户端接入本地模型
+- 为本地开发工具提供 OpenAI 兼容端点
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: JustFit serves a 27B language-and-vision model (Qwen3.8-27B) on Apple silicon
-> L18: ~/.justfit/bin/justfit serve
-> L59: - `return_token_ids` (vLLM/SGLang-compatible token-in/token-out), crash-request
+> L11: JustFit serves Inkling 2 Mini, a language-and-vision model, on Apple silicon
+> L22: ~/.justfit/bin/justfit serve
+> L76: `justfit serve` speaks the OpenAI (Chat Completions, Responses), Anthropic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `d8b7d5982c4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7ee49f066582` · [字段定义](../../DATASET.md)*

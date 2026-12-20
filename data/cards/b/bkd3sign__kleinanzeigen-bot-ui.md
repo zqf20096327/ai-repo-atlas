@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/bkd3sign/kleinanzeigen-bot-ui) · 个人维护
 
-** kleinanzeigen-bot 的自托管 Web 管理面板，含 AI 广告生成与自动回复**
+**kleinanzeigen-bot 的自托管 Web 管理面板，含 AI 生成与消息回复**
 
-为二手交易平台 bot kleinanzeigen-bot 提供基于 Next.js 的自托管 Web 界面：广告 YAML 的增删改查、批量操作、图片管理、与线上状态的自动同步与孤儿广告检测；可运行全部 bot CLI 命令，单一并发 FIFO 队列，每任务启动 Chromium 登录，支持 noVNC 实时观看与 MFA 流程；提供 cron 定时任务、自动降价、多用户 JWT 隔离、消息收件箱与统计仪表盘。AI 功能通过 OpenRouter（GPT-4.1-nano/mini）实现商品照片视觉分析与广告文案生成，以及可人工审核的 LLM 自动回复。AI 为可选功能，去掉后广告管理与调度仍可用。
+为 kleinanzeigen-bot 提供的 Next.js 自托管 Web 界面：以手机优先的 PWA 形式管理广告（YAML 文件、批量操作、582 个类目选择器）、通过任务队列运行全部 bot 命令并查看实时日志、设置从每小时到 cron 的定时任务，仪表盘展示浏览量、收藏与销售价值。AI 部分：从照片或一行提示生成广告标题、描述、类目与价格；基于 OpenRouter 的自动消息回复（支持人工审核模式）。Docker 部署，凭证明文存于 config.yaml，设计面向可信内网环境。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 上传商品照片，AI 生成标题、描述、价格估算并自动选类（582 类）
-- LLM 自动回复消息，支持审核模式、升级关键词检测与 AI 消息标记
-- 广告全生命周期管理与线上状态自动同步、孤儿检测
-- cron 定时任务、自动降价策略与多用户工作区隔离
+- 手机优先 PWA：锁屏通知、离线草稿、相机拍照发广告
+- AI 从一行提示或照片生成标题、描述、类目、属性与价格
+- 任务队列运行全部 bot 命令，支持实时日志、MFA 输入与 VNC 实况
+- AI 消息回复经 OpenRouter，支持审核/自动/离开备注四种模式
 
 ## 适用场景
 
-- 在一个面板里管理 kleinanzeigen.de 的广告发布与同步
-- 拍照后让 AI 自动生成完整商品广告文案
-- 让 AI 自动回复买家消息并在发送前人工审核
-- 定时自动重发广告并按策略逐步降价
+- 在手机上集中管理 kleinanzeigen.de 的广告发布与 repost
+- 外出时让 AI 自动回复买家消息并人工审核后再发送
+- 用仪表盘跟踪浏览量、收藏、降价与销售价值
+- 按 cron 定时自动发布与降价，遵守免费发布额度
 
 ## 场景标签
 
-`AI 写作` `浏览器自动化` · 领域:效率与自动化
+`AI 写作` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A self-hosted web interface for kleinanzeigen-bot**
-> L64: - **Vision analysis** — Upload product photos, AI extracts details and generates a complete listing
-> L172: - **AI auto-responder** — Automatic or review-mode reply generation via LLM (OpenRouter)
+> L7: Create and edit your ads in a phone-first web app, and let AI write the title, description, category and price from 
+> L63: - **AI ad generation** — From a one-line prompt or photos: title, description, category, attributes, shipping and p
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `80abed398d28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9bc89c7cde47` · [字段定义](../../DATASET.md)*

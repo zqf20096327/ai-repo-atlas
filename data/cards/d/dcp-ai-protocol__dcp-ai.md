@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dcp-ai-protocol/dcp-ai) · [官网](https://dcp-ai.org) · 组织维护 · 中文 README
 
-**AI agent 问责协议：身份绑定、意图声明与可验证审计**
+**为开放网络上的自主 AI agent 提供可移植问责协议与多语言 SDK**
 
-定义开放网络上 AI agent 的便携问责层：通过责任主体绑定、Agent Passport、意图声明、策略决定与哈希链审计证据，使任意验证者可核验 agent 的责任归属与行为记录。协议由 DCP Core、Profiles（含 A2A、治理、混合后量子加密）与可选服务组成；V2 对 RPR、passport、intent 等分别签名，无需中心化验证服务。提供 TypeScript/Python/Go/Rust/WASM 五种 SDK 与 Express、FastAPI、LangChain、CrewAI、OpenAI、MCP 等框架集成。CLI 向导与 playground 为演示用途，签名是模拟的。
+DCP 定义面向 AI agent 的问责层：通过责任主体绑定、意图声明、策略决策、哈希链审计证据、护照身份与生命周期管理等构件，使任意验证方可核验 agent 的身份、声明与行为证据，无需中心化验证服务，采用 Ed25519 等密码学签名与 Merkle 证明，V2 引入混合后量子密码与 4 级安全分层。提供 TypeScript/Python/Go/Rust/WASM 五种 SDK、CLI、参考规格（DCP-01 至 DC-09）及 Express、FastAPI、LangChain、CrewAI、MCP 等框架集成；CLI 向导与浏览器 Playground 均为演示用途，其 PQ 密钥为模拟生成。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 责任主体绑定、意图声明、哈希链审计与 Merkle 证明构成的可验证问责层
-- V2 支持混合后量子签名与 4 级安全分级（Routine 到 Maximum）
-- TypeScript/Python/Go/Rust/WASM 五语言 SDK
-- 覆盖 LangChain、CrewAI、OpenAI、Anthropic MCP、Google A2A 等框架集成
+- 核心构件含责任主体绑定、Agent 护照、意图声明、策略结果与哈希链审计
+- 5 种语言 SDK 全部支持 DCP v2.0 与混合后量子密码
+- 4 级安全分层按意图与风险评分计算，验证方执行更严格模式
+- 提供 Express/FastAPI/LangChain/CrewAI/OpenAI/MCP 等框架集成
 
 ## 适用场景
 
-- 为自主 AI agent 建立可验证的身份与责任归属
-- 在跨组织 agent 通信中执行意图声明与策略分级验证
-- 为 agent 行为生成防篡改的审计证据链以满足合规需求
+- 为多 agent 系统建立可核验的身份与审计链
+- 金融交易、PII 访问等高敏场景按安全分层强制混合密码验证
+- 在 LangChain/CrewAI 等框架中为 agent 调用附加签名审计回执
 
 ## 场景标签
 
- · 领域:AI 安全/Agent 基础设施
+ · 领域:AI agent 基础设施/协议
 
 ## 证据(README 行号)
 
 > L24: The **Digital Citizenship Protocol (DCP)** defines a portable accountability layer for AI agents, allowing any veri
-> L48: - **Responsible Principal Binding** — links every agent to a human or legal entity that assumes accountability
+> L189: Create, sign, and verify Citizenship Bundles in your preferred language. All SDKs support DCP v2.0 and post-quantu
+> L201: Drop-in DCP governance for popular AI and web frameworks.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `128db96f8948` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `383bc062a734` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/smc2315/harness-memory) · 个人维护
 
-**给 AI 编码助手的本地项目记忆层插件**
+**为 Claude Code 提供触发式项目记忆层，在工具执行前拦截已知错误**
 
-OpenCode 插件，为 AI 编码助手提供持久、可审查的项目记忆：自动捕获工具交互证据，经信号标签分类、空闲时的 Dream 后台整合、LLM 抽取候选记忆，再由人工审查（CLI 逐条或批量 promote/reject）转为激活记忆，通过 4 层激活引擎选择性注入系统提示。存储用 SQLite WASM，检索为向量+BM25 混合。自述 v0.5.0 早期阶段，基准使用 mock embeddings，适合不超过 20 个会话的中小型项目。
+以 Claude Code hooks 形式安装的项目记忆工具：从用户纠正与失败命令等会话事件中提取结构化记忆（类型、作用域 glob、触发签名、置信度、来源），并在 PreToolUse 边界按 advise/confirm/soft_deny/deny 四级 enforcement 生效。数据存于项目内 SQLite（sql.js WASM 实现，无原生依赖），热路径读取预生成 JSON 快照，每次工具调用不产生 LLM 调用；自动学习的记忆带 TTL 与较低信任权重，人工记忆不可被自动路径降级。当前 0.6.0-rc.5 仅支持 Claude Code，Codex 与 OpenCode 支持在后续版本。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ OpenCode 插件，为 AI 编码助手提供持久、可审查的项目记忆：�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@ OpenCode 插件，为 AI 编码助手提供持久、可审查的项目记忆：�
 
 ## 能力要点
 
-- 证据→信号标签→Dream 整合→人工审查→激活记忆的记忆生命周期
-- 4 层激活引擎（Baseline/Startup/Scoped/Diversity）选择性注入记忆
-- SQLite WASM 零原生依赖 + 向量(e5-small)与 BM25 混合检索
-- 单命令 npx install 完成建库、注册插件并导入 CLAUDE.md/.cursorrules
+- 四个生命周期触发点（session_start/before_model/before_tool/after_tool），重点在工具执行前拦截
+- 记忆写入路径：episode→extraction→validation→deterministic reconcile，人工记忆不可被自动降级
+- SQLite 存储（sql.js WASM），无原生依赖、无守护进程、无每次工具调用的 LLM 请求
+- 提供 hm install/doctor/import/review/uninstall 等 CLI 命令
 
 ## 适用场景
 
-- 让 AI 编码助手跨会话记住项目规则、坑点与决策
-- 替代手动维护 CLAUDE.md 的全量提示注入
-- 审查并管理 AI 自动抽取的项目记忆候选
+- 让 Claude Code 记住项目特定的命令与规范（如用 pnpm 而非 npm test）
+- 在工具执行前阻止 agent 重复已知错误
+- 把 CLAUDE.md、AGENTS.md 或 Claude Code 自动记忆中的条目转为可强制执行的规则
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: harness-memory is an OpenCode plugin that gives AI coding assistants persistent, reviewable project memory. It captu
-> L39: - LLM extraction proposes structured knowledge via OpenCode SDK
+> L6: **Trigger-aware project memory for Claude Code.** harness-memory learns policies and pitfalls from your own sessions
+> L25: 1. **Timing.** Knowledge has four lifecycle triggers — `session_start`, `before_model`, `before_tool`, `after_tool`
+> L10: > **0.6.0-rc.5 — Claude Code only.** Codex hooks arrive in 0.6.1 and OpenCode (V2 plugin) in 0.6.2. v0.5 was an Ope
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c959d09faaa5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9f093b96beb5` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # qbtrix/ripple
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/qbtrix/ripple) · [官网](https://ripple.pocketpaw.xyz) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/qbtrix/ripple) · [官网](https://ripple.pocketpaw.xyz) · 个人维护
 
-**生成式 UI 引擎：模型输出 JSON spec，边流式边渲染成可用界面**
+**面向自己应用的开源生成式 UI 引擎：模型写 JSON，Ripple 渲染界面**
 
-面向开发者的开源生成式 UI 引擎：LLM 输出小型 JSON spec，Ripple 在 spec 流式传输过程中将其渲染为可用界面，保持状态、双向绑定输入、求值表达式、运行事件处理，并把 API 调用、导航、toast 等副作用交回宿主应用。包结构分为 core（无框架依赖的引擎与 headless 运行时）、Svelte 渲染器（215 个 widget）、embed 与 React 封装，另提供 MCP 服务器在聊天中内联渲染卡片，以及教 Claude Code/Codex/OpenCode 写 spec 的技能。React 路径无需 Svelte 或 Tailwind，Svelte 渲染器则要求 Tailwind v4。
+Ripple 接收模型生成的 JSON spec，在流式传输过程中渲染为可交互界面；渲染结果保持状态、支持双向输入绑定、表达式求值与事件处理，并将 API 调用、导航、toast 等副作用回传给宿主应用。按引擎/渲染器边界拆分为 core、svelte、react、embed、mcp 五个 npm 包，core 为无框架依赖的 headless 运行时；另提供 MCP server（ripple_render 工具）在聊天中内联渲染卡片，以及供编码 agent 使用的 Ripple skill（渲染-截图-自查-修复循环）。要求宿主应用配置 Tailwind v4（embed 路径除外）。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 流式渲染：首个 chunk 解析后显示骨架，随 token 到达逐步生长 UI
-- 引擎/渲染器分离：core 无框架依赖，含 headless 运行时可在服务端解析 spec
-- Svelte 渲染器提供 215 个 widget 与可视化编辑器
-- 提供 MCP 服务器 ripple_render 在支持 MCP Apps 的聊天宿主中内联渲染卡片
+- 流式渲染：spec 边传输边生长 UI，先显示骨架后逐步成型
+- 引擎/渲染器拆分：core 无框架依赖，支持 headless 解析与 SSR 场景
+- @ripple-ui/mcp 提供 ripple_render 工具，在支持 MCP Apps 的聊天中内联渲染
+- Svelte 5 渲染器含 215 个组件与可视化编辑器
 
 ## 适用场景
 
-- 在我的聊天或 agent 应用中，让模型输出的界面 spec 实时渲染为可交互卡片
-- 在 Svelte/React 项目中集成模型生成的动态表单与仪表盘
-- 让 Claude Code 等编码 agent 编写并自审 Ripple spec 构建 UI
-- 在服务端无 DOM 环境下解析与测试 UI spec
+- 让模型输出直接变成应用里的可交互界面
+- 在 Claude Desktop/Cursor 聊天里让 agent 生成内联卡片
+- 服务端解析 spec、无 DOM 测试或为其他框架编写渲染器
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 应用开发/前端基础设施
 
 ## 证据(README 行号)
 
 > L3: Open-source generative UI for your own app. A model writes a small JSON spec,
+> L120: |`@ripple-ui/core`|The engine: schema, expressions, state, events, motion compilation, and a headless runtime that
 > L99: `@ripple-ui/mcp` is an MCP server with one tool,
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `9ec8c237980c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f190915de160` · [字段定义](../../DATASET.md)*

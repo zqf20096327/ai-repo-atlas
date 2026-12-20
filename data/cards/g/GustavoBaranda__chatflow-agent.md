@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
 
-**面向 WhatsApp/Telegram/Webhook 的轻量异步多智能体框架**
+**Python 多 agent 编排框架：接入 WhatsApp/Telegram/Webhook/CLI**
 
-Python 编写的多智能体编排框架，仅 2 个运行时依赖（pydantic、httpx），提供 WhatsApp（Meta Cloud API）、Telegram、FastAPI Webhook 与 CLI 四类通道连接器。支持 Gemini、Gemma（本地 Ollama）、Grok、OpenAI、Claude 多提供商切换，内置基于 SQLite 的会话存储、agent 间自主转交、HMAC webhook 安全、自动重试与回合回滚。面向构建生产级对话智能体的开发者；Vertex AI 不被支持，并发锁保证范围限于单进程单事件循环。
+异步优先的 Python 框架，用于在真实消息渠道上编排多 agent 对话流程。核心机制包括基于用户意图的 agent 间自主 handoff、SQLite 会话持久化、每会话 asyncio 锁、回合失败时的历史回滚、HMAC webhook 安全与消息去重。核心依赖仅 pydantic 与 httpx，各 LLM 引擎通过原生 httpx REST 调用；无 token 流式输出，无语音/音频处理。以 PyPI 包分发，渠道依赖按 extras 可选安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python 编写的多智能体编排框架，仅 2 个运行时依赖（pydantic�
 
 ## 能力要点
 
-- WhatsApp/Telegram/Webhook/CLI 全通道连接器
-- 单一参数切换 Gemini/Gemma/Grok/OpenAI/Claude 提供商
-- SQLite 会话存储与会话级并发锁、回合超时回滚
-- Meta Anti-500 防重试风暴机制
+- 多 provider 引擎（Gemini/OpenAI/Claude/Grok/DeepSeek/Groq/Ollama/vLLM）经原生 httpx 开箱可用
+- 基于意图的 agent 自主 peer handoff，会话状态跨重启持久化
+- SQLite 持久化、回合事务回滚与 WhatsApp wamid 消息去重
+- WhatsApp/Telegram/CLI 内置适配器与 Starlette webhook 示例
 
 ## 适用场景
 
-- 在 WhatsApp 或 Telegram 上部署多智能体客服/助理
-- 本地 Ollama 跑 Gemma 实现零 API 成本的离线对话 agent
-- Webhook 场景下构建具备回退与重试保护的生产级机器人
+- 在 WhatsApp 或 Telegram 上部署多 agent 客服对话流程
+- 按用户意图将对话分派给不同专家 agent 并保持会话
+- 用本地模型（Ollama/vLLM）运行消息渠道上的 agent
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: > **Build autonomous multi-agent swarms for WhatsApp, Telegram, and Webhooks in seconds without heavy dependency ch
-> L25: * **Multi-Provider Freedom:** Switch between **Google Gemini**, **Google Gemma (100% free local via Ollama)**, **xA
-> L46: `chatflow-agent` is designed for developers who want the multi-agent power of OpenAI Swarm without being locked int
+> L14: > **Build autonomous multi-agent swarms for WhatsApp, Telegram, custom webhook applications, and CLI in Python with
+> L20: `chatflow-agent` is an async-first Python framework for orchestrating multi-agent conversational workflows across r
+> L31: * **Ultra-Lightweight Core:** Only 2 core runtime dependencies (`pydantic>=2.6.0`, `httpx>=0.27.0,<1.0`). All LLM e
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `369649582664` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `948b668b3a63` · [字段定义](../../DATASET.md)*

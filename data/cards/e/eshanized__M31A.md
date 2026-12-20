@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 个人维护
 
-**Rust 编写的自主编程 Agent 运行时，面向开发者自动生成与修复代码**
+**终端里的开源 AI 编码代理：读懂仓库、改代码并自查**
 
-以 Rust 2024（1.85+）实现的 39-crate 单仓库自主编程助手：通过 NVIDIA NIM 接入 Nemotron、DeepSeek、Codestral、Llama 等模型，在 Linux Bubblewrap 沙箱内执行命令，配合 AST 影响域门控、4 级模糊多文件补丁引擎与无头 Chromium 视觉 TDD 验证。提供 Ratatui 全屏终端 UI、54 个子命令的 CLI、JSON-RPC 2.0 服务进程（stdio/UDS/HTTP-SSE）供 IDE 集成，以及 TypeScript 与 Python SDK。需要 NVIDIA NIM API key，Linux 沙箱依赖 bubblewrap。
+M31A 是一个在终端中运行的开源编码代理，用 TypeScript 编写，MIT 许可。它在用户打开的仓库内工作：解释代码、追踪依赖、规划变更、编辑文件、运行命令并复核结果。内置 M31A Impact 静态依赖影响分析（TypeScript/JavaScript、JSON、Python 分析器），支持工作区信任、审批模式与沙箱控制工具执行；可接入 MCP 服务器、Agent Skills、LSP 语言服务器，通过 Telegram 远程处理权限请求，支持无头 JSON 输出与后台调度。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- vibe 模式监听文件系统并自动合成多文件补丁修复编译/类型错误
-- speculate 模式并行执行多个实现方案并按评分自动晋升胜出分支
-- Bubblewrap 沙箱、路径保护掩码、命令策略与 Guardian 熔断的多层安全架构
-- 18 个内置工具与多 Agent 子代理编排（spawn/wait/send 输入）
+- M31A Impact：本地依赖图 + 确定性报告与 AI 影响评估（--json 原始输出）
+- 多提供商路由：NVIDIA NIM（默认）、Groq、OpenRouter 等及自定义 OpenAI 兼容端点
+- 工作区信任、审批模式、策略与可选容器/OS 级沙箱控制工具执行
+- MCP 服务器、Agent Skills、原生 LSP 客户端与实验性 Chrome Browser Agent
 
 ## 适用场景
 
-- 让 Agent 监听工作区，自动修复编译器与类型报错
-- 并行试验多种实现方案后自动合并得分最高的分支
-- 通过 JSON-RPC 或 SDK 将 Agent 接入 IDE 与自动化流水线
+- 在终端里让代理解释陌生代码库并追踪请求路径
+- 改动共享模块前查看静态依赖影响与关联测试
+- 通过 Telegram 远程批准代理的权限请求
+- 以无头 JSON 模式把代理任务接入脚本与后台调度
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L58: **M31A** is a high-performance, sovereign, autonomous agentic coding assistant designed from first principles as an
-> L60: Engineered in modern **Rust 2024 edition (1.85+)** across a **39-crate modular monorepo**, M31A couples low-latency
-> L74: - **Zero-Babysitter Auto-Healing Loop (`m31a-agent-engine::vibe_loop`)**: Background verification catches compiler,
+> L5:  A terminal-based coding agent for understanding repositories, making changes, and checking the work.
+> L30: M31A is an open-source coding agent that runs in your terminal and works in the
+> L36: M31A is written in TypeScript and released under the MIT License. It works with
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `f26a32eeeb02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `017b4033caa8` · [字段定义](../../DATASET.md)*

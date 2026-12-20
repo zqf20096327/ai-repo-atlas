@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/isheng-eqi/dsh-hermes-memory) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的双库持久记忆插件，附网页管理面板**
+**为 DeepSeek Harness 提供双库持久记忆的 DSH 插件**
 
-为 DeepSeek Harness (DSH) 提供 Hermes 风格的持久记忆：把 agent 记忆分为 MEMORY.md（世界事实，2200 字符上限）与 USER.md（用户画像，1375 字符上限）两个独立库，各自预算与淘汰；模型经单一 memory 工具自主策展（add/replace/remove/batch），无内部 LLM 调用；每会话注入冻结快照以保前缀缓存。存储为 DSH 原生 json 单元（原子写、跨重启持久），并附 Web 侧边栏记忆面板供查看/编辑/删除/添加。机制移植自 NousResearch/hermes-agent 的 MemoryStore，未实现 write_approval 审批门与提示注入扫描。
+将 hermes-agent 的记忆机制移植为 DeepSeek Harness（DSH）插件：以 MEMORY.md/USER.md 式双库（user 1375、memory 2200 字符预算）保存用户偏好与环境事实，主模型通过 memory 工具做原子策展，注入采用首次读取的冻结快照；另提供可选的独立后台复盘，默认每 10 个用户回合触发，最多 16 次模型请求，修改/删除旧条目需用户在面板待审批准。默认静态 bundle 形式安装，依赖 DSH 的 tools/timer/sessionProjections 与 JSON 存储后端。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双库分离：MEMORY.md 与 USER.md 各自字符上限与淘汰策略
-- 单一 memory 工具策展，工具内部无 LLM，零额外调用成本
-- 会话开始注入冻结快照，中途写入不改快照以保前缀缓存
-- DSH Web 侧边栏记忆面板，与模型工具读写同一存储
+- 双库有界记忆：user 与 memory 库按 Unicode 码点计预算，超限不自动截断
+- 模型可见 memory 工具支持 add/patch/remove 批次原子落盘
+- 后台复盘独立配置 provider/model，支持确认开关、请求上限与超时预算
+- 面板提供行版本令牌防 ABA 冲突、导出备份与历史压缩
 
 ## 适用场景
 
-- 让 DSH agent 跨会话记住项目约定与我的偏好
-- 在网页面板里查看和修正模型策展的记忆条目
-- 观察两个记忆库的用量占比与淘汰情况
+- 让 DSH 中的 agent 跨会话记住长期偏好与项目环境约定
+- 需要人工审核 AI 修改长期记忆的团队
+- 为付费模型控制复盘用量的 DSH 用户配置独立低成本复盘模型
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: > Persistent memory for DeepSeek Harness (DSH) that keeps
-> L7: **DeepSeek Harness 的双库记忆插件**：把 agent 的记忆分成两个独立的库——MEMORY.md（关于世界的事实：环境、项目约定、工具怪癖）和 USER.md（关于你的画像：偏好、沟通风格、工作习惯），各自独立
-> L83: 安装后插件在**部署级**生效（所有会话可见）：模型获得 `memory` / `memory_search` / `memory_list` / `memory_stats` / `memory_debug` 工具，每个会话开始
+> L5: 将 Hermes 内置记忆 的双库、冻结快照、原子策展与周期后台复盘适配到 DeepSeek Harness。
+> L26: 插件需要 `tools`、`timer`、`sessionProjections` 及 JSON storage backend。Web profile 已带存储组件，不应重复声明它们。缺少存储时返回错误，不会把旧数据当空库覆盖。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `85fe03679c23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `f46f9372e136` · [字段定义](../../DATASET.md)*

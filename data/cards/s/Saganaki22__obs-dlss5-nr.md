@@ -2,9 +2,9 @@
 
 ⭐ 23 · C++ · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Saganaki22/obs-dlss5-nr) · 个人维护
 
-**在 OBS 任意视频源上运行 NVIDIA DLSS 5 神经渲染的滤镜插件**
+**OBS Studio 视频源的 DLSS 5 神经渲染滤镜插件**
 
-非官方 OBS Studio 滤镜插件，调用 NVIDIA DLSS 5 Neural Rendering（NGX feature 18）对 Game Capture、媒体源、摄像头等任意视频源做实时神经渲染处理，提供 Default/Natural/Cinematic 三种风格与强度、色调、时域模式等逐帧参数。需用户自行获取并放置 NVIDIA 专有的 nvngx_dlssnr.dll 运行时文件（发行包不含）。仅支持 Windows x64 与 RTX GPU（官方支持 50 系，旧卡未验证），Linux/macOS 构建为空模块。Linux/macOS 为 no-op。GPL-2.0 许可。
+非官方 OBS Studio 插件，将 NVIDIA DLSS 5 Neural Rendering（NGX feature 18）作为滤镜施加于任意视频源（游戏采集、媒体源、摄像头等）。提供 Default/Natural/Cinematic 风格选择、基于 NVOFA 光流的时序模式、每帧可调的渲染预设与强度滑块、处理分辨率降档与帧率节流。仅支持 Windows x64 与 RTX GPU（官方列明 50 系），且不附带 nvngx_dlssnr.dll 运行时，需用户自行获取；失败时回退为直通视频。以 Windows x64 二进制 ZIP 发布，也可源码编译。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对任意 OBS 视频源实时运行 DLSS 5 神经渲染
-- Temporal Mode 用 NVIDIA Optical Flow 估计运动矢量提升时域稳定性
-- Smooth/Low latency 两种处理模式与处理分辨率选择（默认 1080p）
-- NGX 运行时错误时回退为直通视频的失效保护设计
+- 在任意 OBS 视频源上实时运行 DLSS 5 NR（NGX feature 18）
+- NVOFA 光流驱动的 Temporal Mode 降低运动拖影（仅 CPU staging 路径）
+- 处理分辨率降档（2160p→720p）与 NR 帧率节流作为性能旋钮
+- NGX 错误自动回退直通视频，Status 行显示运行时文件缺失路径
 
 ## 适用场景
 
-- 直播中用 RTX 50 系显卡对摄像头画面做 AI 神经渲染增强
-- 降低 4K 源的处理分辨率以提升处理帧率
-- 为 OBS 视频源添加 DLSS NR 风格化滤镜效果
+- 给直播或录屏的画面做 DLSS 5 神经渲染增强
+- 摄像头画面接入 OBS 后应用 NR 风格滤镜
+- RTX 50 系机器上对游戏采集源做实时增强处理
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2b8e9a82650a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e8cc766d0106` · [字段定义](../../DATASET.md)*

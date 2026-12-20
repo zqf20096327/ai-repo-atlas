@@ -2,15 +2,15 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Antoine-Thomas/UH-Universal-Harness) · 个人维护
 
-**给桌面用户的本地优先 provider 无关 agent 运行框架**
+**本地优先的桌面 agent harness：对话、记忆图与工具执行**
 
-Python 编写的 provider 无关 agent harness：提供同步 run_turn 工具循环、MCP 客户端、SQLite 会话存储（FTS5 全文检索）、记忆图、遥测、备份（S3 写/Google Drive 读）、夜间任务与浏览器驾驶舱 UI。路由链为 ollama→cloudflare→deepseek→omnirouter→免费 router，切换均打印在 stderr；无 Ollama 时可走云 key 或本地 TGI。仅一个运行时依赖 httpx，首启无需 API key，Web UI 限 127.0.0.1 并带进程级 token。
+本地运行的 Python agent harness，包含 agent 循环（run_turn 执行工具并回填结果）、会话持久化（SQLite 全文检索）、记忆图、遥测与备份，可通过 `uh web` 启动三栏式本地驾驶舱（绑定 127.0.0.1）。可选后端 UHB 提供多 provider 路由、审批门（单次 nonce 与文件状态哈希校验）和 RAG 二脑。权限模式（chat/dev/review/observe）与工作区写入限制内建安全机制。通过 pip 或源码安装，需 Python 3.10+，运行时依赖仅 httpx。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@ Python 编写的 provider 无关 agent harness：提供同步 run_turn 工具循
 
 ## 能力要点
 
-- 同步 agent 循环 + JSON-schema 工具契约 + max_iterations 预算
-- 可追溯的多 provider 回退链（ollama→cloudflare→deepseek→omnirouter→router）
-- MCP 客户端：config.toml 挂 stdio MCP 服务器，按服务器白名单与大小上限
-- uh web 三栏本地驾驶舱，uh router serve 提供 OpenAI 兼容本地端点
+- run_turn agent 循环：执行模型请求的工具并在硬性 max_iterations 预算内回填结果
+- MCP 客户端：经 stdio 挂载外部服务器，工具进入循环并带每服务器 allowlist
+- UHB 审批机制：单次 nonce 覆盖动作与目标文件 SHA-256 状态，状态变更即拒绝
+- 自修复命令 uh fix：生成 diff、git apply --check 验证、失败即回滚
 
 ## 适用场景
 
-- 本地优先地跑一个带工具调用的桌面 agent
+- 在桌面本地运行带工具调用的 agent 对话，无需先注册账号或填 API key
+- 用 Ollama 本地模型处理笔记文件夹等本地任务
+- 为危险操作配置带 nonce 与文件状态校验的审批流
 - 通过 MCP 协议接入外部工具服务器
-- 在多个本地/云模型 provider 间做可追溯的回退路由
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Python 编写的 provider 无关 agent harness：提供同步 run_turn 工具循
 
 ## 证据(README 行号)
 
-> L8: A provider-agnostic agent harness in Python: a **cockpit** that opens as its own
-> L44: - **Deterministic routing with a traced fallback** (from UHB). Ollama first,
-> L181: - **Local gateway.** `uh router serve`: an OpenAI-compatible endpoint on
+> L8: A local-first agent harness for your desktop: a conversation with tools, a cockpit in its own
+> L28: - **A real agent loop, not a chat wrapper.** `run_turn` executes the tools the model asks for,
+> L21: |**UH** — `uh-harness`|The harness: agent loop, tools, memory, sessions, cockpit, CLI|Python ≥ 3.10|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `b2c063aa76c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f06748c3804a` · [字段定义](../../DATASET.md)*

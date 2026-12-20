@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/hf-containers) · 组织维护
 
-**HF 容器镜像仓库 CLI 扩展：构建、推送、拉取、运行镜像**
+**HF CLI 扩展：在 Hugging Face 镜像仓库快速构建/推送/拉取/运行容器镜像**
 
-Hugging Face 官方 `hf` CLI 的扩展，面向 cr.hf.co 镜像仓库提供 build/push/pull/run 命令。镜像保持标准 OCI 格式，可与 docker push/pull 互操作。速度机制：层以未压缩 tar 存储，经 Xet 逐块去重；不使用 gzip；数据在本地与 Xet 间多连接直传。实现上是一个驱动 Docker 的 Python CLI，工作在 Rust 编写的 helper 容器中执行。要求 Docker 使用 containerd 镜像存储，不支持 Windows；曾用名 hf container / hf image。
+作为 hf CLI 扩展提供的 Python 容器工具，对接 Hugging Face 镜像仓库 cr.hf.co，提供镜像的创建、构建、推送、拉取与运行命令。镜像保持纯 OCI 格式，可与 docker push/pull 互通。速度机制包括未压缩 tar 层配合 Xet 逐块去重、免 gzip 传输、多连接直传、推拉经 containerd。也支持在 Hugging Face Job 中无 Docker 构建（Kaniko）与 copy。绝大多数命令依赖 Docker（containerd image store），不支持 classic graphdriver 与 Windows。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Hugging Face 官方 `hf` CLI 的扩展，面向 cr.hf.co 镜像仓库提供 buil
 
 ## 能力要点
 
-- 镜像保持纯 OCI 格式，与 docker push/pull 双向互操作
-- 层以未压缩 tar 存储并由 Xet 逐块去重，变更仅上传差异部分
-- Python CLI 驱动 Docker，实际工作在 Rust helper 容器内执行
-- HF token 仅经 stdin 传递，不落入命令行、环境或日志
+- 镜像保持纯 OCI，与 docker push/pull 双向互通
+- 未压缩 tar 层经 Xet 逐块去重，变更 100MB 的 2GB 层只上传约 100MB
+- build --job 用 Kaniko 在 Hugging Face Job 中无 Docker 构建
+- push --preserve-digests 保持 digest 一致，签名与按 digest 固定继续有效
 
 ## 适用场景
 
-- 将 Dockerfile 构建的镜像推送到 cr.hf.co 仓库
-- 在 Hugging Face 仓库与 Docker 本地镜像存储间搬运镜像
-- 多版本镜像迭代时减少重复层的上传与下载量
+- 将模型或应用的 Dockerfile 构建并推送到 cr.hf.co 仓库
+- 在无本地 Docker 的环境通过 Hugging Face Job 构建镜像
+- 从 CI 或集群拉取 HF 仓库中的 OCI 镜像
 
 ## 场景标签
 
- · 领域:开发运维/容器工具
+ · 领域:开发工具/容器镜像基础设施
 
 ## 证据(README 行号)
 
 > L3: Fast build, push, pull and run of container images on the Hugging Face registry (`cr.hf.co`), as
-> L49: `hf containers` is a small Python CLI that drives `docker`. The work runs in a helper container next
+> L4: an `hf` CLI extension.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `e2c94522604b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `57f486b93897` · [字段定义](../../DATASET.md)*

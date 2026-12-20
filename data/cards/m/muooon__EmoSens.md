@@ -1,44 +1,45 @@
 # muooon/EmoSens
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护 · 中文 README
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护
 
-**情感驱动的 PyTorch 系优化器系列（emoPulse 自动学习率）**
+**基于损失值动态调度的自适应学习率调度器**
 
-名为 emo-series 的神经网络优化器集合（EmoSens/EmoTion/EmoAiry/EmoCats/EmoVoid 等），采用自称的 Resonant Contraction 方法，包含 emoPulse 自动学习率调度、无矩（Moment-Free）变体、早停信号与分布式学习支持，面向 Transformer/DiT 模型的 LoRA 与全量微调给出学习率建议。README 含大量理论性声明，且作者已公告 v3.8 之前版本的实验结果与理论主张经其后续验证很可能不成立（含未应用 closure 的实现问题），相关内容标注为未验证草稿。
+emoPulse 是从 EmoSens 系列优化器中独立出来的动态调度器模块，根据损失值判断训练状态并自动控制学习率，描述为两级阻尼机制；在检测到 SNR 下降（收敛时机）时自动切换到余弦衰减（cooldw: 0.0 时启用）。README 说明 EmoSens 系列已由 QPOLA（QPOLARIS）优化器接替，并链接作者的其他仓库（D-RNA、CosPar、CCSVD）。采用 Apache 2.0 许可，引用时可指向官方代码仓库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- emoPulse 自动学习率控制，已单独封装为 Scheduler 类型
-- 多个变体覆盖精度/显存权衡（Adam 型、Adafactor 型、Lion 型、Original 型）
-- v3.8 之前版本的理论与实验声明被作者公告为很可能不成立
-- 对 Transformer/DiT 模型给出 LoRA 与全量微调的学习率起点建议
+- 根据损失值判断训练状态的动态调度器
+- 检测到 SNR 下降时自动切换余弦衰减
+- 由 EmoSens 系列优化器的控制部分独立而成的模块
+- 多 EMA 传感器经非线性变换（tanh）标量化的"情绪机制"设计
 
 ## 适用场景
 
-- 在 LoRA/全量微调中替换现有优化器进行尝试
-- 希望省去学习率调参的自动调度场景
-- 分布式学习中采用免同步的优化器方案
+- 训练过程中按损失状态自动控制学习率
+- 微调场景下作为动态调度器使用
+- 希望调度器在收敛时机自动切换衰减策略
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+ · 领域:深度学习训练工具
 
 ## 证据(README 行号)
 
-> L89: - ###### This is a new generation of optimizers that use the Resonant Contraction Method (Resonant Projection Field
-> L108: - Fully Automatic Value Learning Rate: Achieves both acceleration and refinement while eliminating the need to wor
+> L12: emoPulse is a dynamic scheduler; it judges the training state from the loss value, because loss is the main driver 
+> L13: emoPulse (automatic LR control) isolates the control part of the EmoSens-family optimizer into a standalone module.
+> L19: The EmoSens-family optimizers have been succeeded by the QPOLA (QPOLARIS) optimizer.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `8702e338689c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d4609c38719f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
 
-**LLM abliteration 权重手术完整手册与配套脚本工具集**
+**面向安全研究者的大模型消融（去拒答）方法手册**
 
-面向安全研究者的 abliteration（从 transformer 权重中移除拒答方向）活页手册：覆盖 Arditi 2024 至 ORBA/COSMIC/SOM/SVD 等方法、可运行脚本与 C++26 CLI（estimate/apply/hook/eval），LFM3-1.7B 走查使用 Iced GUI 与 mistral.rs 推理后端。含 94 篇一手论文目录、评测基准来源追踪，以及面向 Ollama/LM Studio 用户的本地模型入门流程。Python 材料保留为历史参考，工具链以 Rust/Node 为主。
+一份关于 LLM abliteration（权重层面移除拒答方向）的活页手册，收录从 Arditi 2024 到 2025–2026 的方法、环境配置、前沿技术与可运行脚本，覆盖 DIM/ORBA/COSMIC 等方法与 94 条原始文献目录。提供 C++26 CLI 工具（estimate/bake/hook/eval）、Rust GUI 工作流与可选 Python 脚本，面向授权安全测试、固件 QA 与基准评测人员。README 多处以研究记录口吻标注未验证结论与风险。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- C++26 CLI 提供 estimate/bake/hook/eval 算子，无需 Python
-- 94 条一手论文目录与按月更新的研究地图（2024–2026）
-- 初学者路径：Ollama/LM Studio 本地模型 GGUF 导入与回滚步骤
-- 支持 LoRA/QLoRA、MoE、投影方向等进阶方法文档
+- 收录 2024–2026 主流 abliteration 方法与 94 条原始文献目录
+- 提供 C++26 CLI（estimate/apply/hook/eval）与可选 Python 脚本
+- 面向初学者的本地模型改进流程（Heretic 路线 + 回滚步骤）
+- 标注各方法的验证状态、风险与可复现性限制
 
 ## 适用场景
 
-- 授权渗透测试/固件分析场景下减少模型误拒答
-- 按手册在本地对开源模型执行权重级去拒答改造
-- 查阅 abliteration 方法谱系与论文原始出处
-- 工厂硬件质检中的 agent 工作流安全评测
+- 在授权渗透测试/固件分析中避免模型误拒合法诊断命令
+- 按教程对本地 Ollama/LM Studio 模型执行去拒答操作并回滚
+- 查阅 abliteration 研究文献地图与各方法的证据记录
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+`网络安全` `科研工具` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: **Goal:** the most complete abliteration guide on the internet — every major **method**, **setup**, **bleeding-edge 
-> L71: ## What is abliteration?
-> L79: |Use case|Doc|
+> L7: Living handbook for **LLM abliteration** (weight-level refusal-direction surgery) plus **agentic security** stacks f
+> L73: ## What is abliteration?
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f5712c11054c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1c792357d736` · [字段定义](../../DATASET.md)*

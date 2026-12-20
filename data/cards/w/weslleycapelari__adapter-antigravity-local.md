@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/weslleycapelari/adapter-antigravity-local) · 个人维护
 
-**让 Paperclip AI 调用本地 Google Antigravity (agy) CLI 的适配器**
+**把本地 Google Antigravity (agy) agent 接入 Paperclip AI 的适配器**
 
-TypeScript 编写的 Paperclip AI 适配器，用于接入本地运行的 Google Antigravity（agy CLI）agent。核心机制：解析 stream-json 事件流（含 thinking 增量、工具调用、子 agent 生命周期）、多账号配额池轮换与 429 自动切换、reasoning effort 级别映射、Paperclip skills 目录挂载（Windows junction/Unix symlink）、token 用量与成本检查点上报。通过 npm 安装到 Paperclip 扩展目录，配置项包括 command、model、effort、accountProfile 等，附 97 项测试。
+一个 TypeScript 编写的 npm 包，作为 Paperclip AI 与本地 Google Antigravity CLI (`agy`) 之间的适配器：解析 `stream-json` 事件流、控制推理努力档位、跟踪工具/MCP/子代理生命周期，提供多账号配额池化、5 小时/7 天滚动窗口记账、429 限流自动切换与技能目录挂载，并向上游回报 token 用量与成本估算。开发者将其安装到 `~/.paperclip/extensions` 后，可在 Paperclip Agent 配置中以 JSON schema 指定模型、effort、账号、超时等参数。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ TypeScript 编写的 Paperclip AI 适配器，用于接入本地运行的 Google
 
 ## 能力要点
 
-- stream-json 事件流解析（tool_call/subagent/thinking 等）
-- 多账号配额池轮换、5 小时/7 天滚动窗口记账与 429 自动切换
-- reasoning effort 级别（low~max）映射到 Antigravity thinking 模型
-- Windows 无管理员权限 junction 挂载 skills 目录
+- 解析 `stream-json` 事件（init/tool_call/thinking/result 等）并做增量 token 检查点
+- 多账号配额池化：profile 轮换、Cloud Code API 配额内省、5h/7d 滚动窗口记账
+- 限流自动切换与过期会话自动恢复
+- 零依赖诊断探针：检测可执行文件、目录权限、API key 与 hello probe
 
 ## 适用场景
 
-- 在 Paperclip AI 中以本地 agy agent 作为执行后端
-- 多账号轮换规避配额与速率限制
-- 追踪 agent 的工具调用、MCP 与子 agent 执行轨迹
+- 在 Paperclip AI 中运行本地 Antigravity (agy) agent
+- 多账号轮换规避 CLI 限流并追踪配额消耗
+- 为 Paperclip 挂载自定义 agent 技能目录（含 Windows 无管理员权限环境）
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: An enterprise-grade, high-performance **Paperclip AI** adapter engineered for modern **Google Antigravity** (`agy` C
-> L10: This adapter serves as a robust, fully typed, production-ready integration supporting the modern Antigravity CLI ar
+> L9: An enterprise-grade, high-performance **Paperclip AI** adapter engineered for modern **Google Antigravity** (`agy` C
+> L11: This adapter serves as a robust, fully typed, production-ready integration supporting the modern Antigravity CLI ar
+> L16: - **🧠 Reasoning / Thinking Effort Control**: Full support for `--effort` levels (`low`, `medium`, `high`, `xhigh`, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `7fc1e9400a3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c14c593fdf57` · [字段定义](../../DATASET.md)*

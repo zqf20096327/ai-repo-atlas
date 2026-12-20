@@ -2,9 +2,9 @@
 
 ⭐ 23 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mdabros/XGBoostSharp) · 个人维护
 
-**.NET 版 XGBoost 封装库，让 C# 训练与预测梯度提升模型**
+**XGBoost 的 .NET 包装库，在 C# 中提供 Python 风格 API**
 
-基于 XGBoost Python API 的 .NET 封装库，目标是让 C# 开发者以与 Python API 相近的方式使用 XGBoost。当前支持 XGBClassifier 与 XGBRegressor 两类估计器，可传入数据与标签训练并预测，另提供 DMatrix 数据结构（可从二维 float 数组创建）。托管包通过 nuget.org 分发，原生库以独立 NuGet 包形式提供，覆盖 win-x64/linux-x64/osx-x64/osx-arm64 的 CPU 版本，以及 Windows 下 CUDA 12.8 的原生包。
+基于 XGBoost Python API 封装的 .NET 库，目标是让 C# 开发者获得与 Python API 相似的使用体验。当前支持 XGBoostClassifier（分类）与 XGBoostRegressor（回归），提供 Fit/Predict 训练预测接口、CrossValidate 交叉验证（输出每轮训练与验证指标均值和标准差）以及 DMatrix 数据结构（可从二维 float 数组构建）。安装通过 nuget.org 提供托管包，附带 CPU（win-x64/linux-x64/osx-x64/osx-arm64）与 CUDA 12.8 Windows 原生包。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提供 XGBClassifier 与 XGBRegressor，API 风格对齐 Python 版 XGBoost
-- DMatrix 支持，可从二维 float 数组创建
-- NuGet 分发，原生包覆盖 win-x64/linux-x64/osx-x64/osx-arm64
-- 提供 Windows 平台 CUDA 12.8 原生包
+- 支持 XGBoostClassifier 与 XGBoostRegressor 两种模型封装
+- CrossValidate 交叉验证输出每轮训练/验证指标均值与标准差
+- DMatrix 数据结构支持从二维 float 数组构建
+- 通过 nuget.org 提供含 CPU/CUDA 原生库的托管包
 
 ## 适用场景
 
-- C#/.NET 项目中直接训练和使用 XGBoost 分类/回归模型
-- 从 Python XGBoost 迁移到 .NET 时保持相近的 API 体验
-- Windows 上用 CUDA 加速 XGBoost 训练
+- 在 C#/.NET 项目中训练和使用梯度提升分类模型
+- 在 .NET 中做回归预测并查看每轮 boosting 指标
+- 复用 XGBoost 经验而无需编写 Python 代码
 
 ## 场景标签
 
- · 领域:机器学习/开发库
+ · 领域:机器学习/通用 ML 库
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `9e0fb209e840` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a81bae56daf7` · [字段定义](../../DATASET.md)*

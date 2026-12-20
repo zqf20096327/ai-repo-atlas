@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/vincenzo-afk/Intelis-Agent) · [官网](https://intelis-agent.vercel.app) · 个人维护
 
-**自跑式定时网络情报研究 agent：LLM 核验并交付报告**
+**定时运行的网页研究 agent，产出可溯源情报报告**
 
-全栈研究应用：用户用自然语言定义研究目标，选择 Web/RSS/NewsAPI 来源并配置 cron 定时，服务端采集候选材料、经 LLM 流水线分析（信号抽取、质量/相关性/可信度/新颖度评分、验证状态），生成情报报告并通过站内通知与 Resend 邮件交付。Ask Mode 基于已存 findings 回答问题并附引用（finding ID、标题、来源 URL）。前端 React 19 + Vite，后端 Express + tRPC，数据存 MySQL（Drizzle ORM），LLM 经 Groq 的 llama-3.3-70b-versatile。限制：无 Docker 配置，Manus 心跳外的宿主需自行接入调度器。
+全栈研究应用：用户以自然语言描述研究目标、选择 Web/RSS/NewsAPI 来源并配置 cron 表达式，服务器按计划执行研究流水线，用 LLM 做信号提取、发现分析、报告综合与语义检索，持久化发现及评分、来源 URL、验证状态。Ask Mode 基于已存储发现回答并附引用。需 Node.js 22、pnpm、Turso/libSQL 数据库及 Groq 或 OpenRouter API key；仓库无 Dockerfile，自动调度依赖部署环境的定时器集成。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 自然语言研究任务 + 五/六字段 cron 定时执行
-- findings 保留来源 URL、摘要与质量/相关性/可信度/新颖度评分
-- Ask Mode 仅基于已存 findings 回答并返回引用
-- 摘要/摘要简报/告警三类报告，支持 PDF 与 CSV 导出
+- 按 cron 定时或手动运行研究流水线，LLM 分析并生成摘要/简报/警报报告
+- 发现可溯源：保留来源 URL、摘要、质量/相关性/可信度/新颖度评分与验证状态
+- Ask Mode 基于存储发现作答并附引用，支持会话历史
+- 应用内通知与可选 Resend 邮件投递，PDF/CSV 导出
 
 ## 适用场景
 
-- 定时监控特定主题的公开网络信息并收邮件简报
-- 追踪公司/人物/话题实体的变更事件与趋势
-- 对已采集的 findings 做带引用的问答检索
+- 定时监控某领域动态并自动生成情报报告
+- 追踪关注的公司、人物或话题的变化趋势
+- 基于已收集发现做带引用的问答
 
 ## 场景标签
 
- · 领域:信息监控/AI 研究自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: > A self-running research agent that monitors the web on a schedule, verifies findings with LLM analysis, and delive
+> L19: Intelis-Agent is a full-stack research application. A user describes a research objective in natural language, sele
 > L27: - LLM-backed task-signal derivation, finding analysis, report synthesis, semantic retrieval, and Ask Mode through G
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `2832d9f594f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1e7d2e76f020` · [字段定义](../../DATASET.md)*

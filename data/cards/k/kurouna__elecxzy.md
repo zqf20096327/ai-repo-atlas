@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kurouna/elecxzy) · 个人维护 · 中文 README
 
-**带 MCP 服务器的 Emacs 键位文本编辑器（Windows）**
+**Windows 上的 Emacs 键位文本编辑器，内建 MCP 供 AI 操作**
 
-基于 Electron + React + TypeScript 的 Windows 文本编辑器，提供 Emacs 键位与窗口布局操作，但不含 Lisp 引擎，配置采用静态 JSON 文件。内置 MCP 服务器，使 Claude Desktop 等 AI 助手能直接控制编辑器。技术实现包括 RB-Tree Piece Table 缓冲管理、Canvas 虚拟渲染（全/半角混排）、IME 组合事件处理；功能覆盖增量搜索、Markdown/HTML 实时预览、文件标签页、侧栏文件管理器、大纲视图、Kill Ring/寄存器/撤销历史侧栏及 Git 集成视图。经 Microsoft Store 或 GitHub Releases 二进制分发，源码仓库未公开。
+基于 Electron + React + TypeScript 的 Windows 专用文本编辑器，内建 Emacs 键位（kill ring、寄存器、矩形编辑、窗口分割等），不含 Lisp，配置仅用 JSON。AI 相关机制：内建 MCP 服务器，Claude Desktop / Claude Code / Google Antigravity 等 AI 助手可读写缓冲区并操作编辑器；也可从编辑器内调用 AI CLI（claude-cli / antigravity-cli / codex-cli）。同捆 Mozc 与 shunti 两个日文输入引擎、Git/Grep/差分/文件管理器/Markdown 预览与 16 个配色主题。提供 Microsoft Store 版与 NSIS 安装包/zip 版，源代码目前未公开。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 MCP 服务器，供 Claude Desktop 等 AI 助手直接驱动编辑器
-- RB-Tree Piece Table 缓冲管理与 Canvas 虚拟渲染，支持全/半角混排文本度量
-- Emacs 键位体系：窗口分割/布局重塑/winner-mode 式布局历史/kill ring
-- 静态 JSON 配置（config.json / keybinds.json），开箱即用默认设置
+- 内建 MCP 服务器，AI 助手可读写缓冲区并操作编辑器
+- Emacs 键位开箱即用，无 Lisp，仅 JSON 配置（config.json/keybinds.json）
+- 同捆 Mozc 与 shunti 独立进程，日文输入与 Emacs 键位不冲突
+- 翻译功能经兄弟应用 elecdex 调用 PLaMo 3 Translate，句子不离开本机
 
 ## 适用场景
 
-- 在 Windows 上获得 Emacs 键位编辑体验而无需配置 Lisp
-- 让 Claude 等 AI 助手通过 MCP 直接执行编辑操作
-- 在同一编辑器内完成 Markdown 预览、大纲导航与 Git 提交管理
+- 在 Windows 上获得无需配置的 Emacs 式编辑体验
+- 让 Claude Desktop 等 AI 助手直接读写编辑器缓冲区
+- 日文文档编辑：Mozc/shunti 输入、migemo 式检索、Shift_JIS/UTF-16 文件处理
+- 编辑器内选定文本直接交给 AI CLI 处理并替换
 
 ## 场景标签
 
- · 领域:开发工具/编辑器
+ · 领域:编辑器/桌面工具
 
 ## 证据(README 行号)
 
-> L7: **A Lisp-free text editor with Emacs keybindings, featuring a built-in MCP server for AI-driven editing.**
-> L15: `elecxzy` is a text editor developed to provide an Emacs-like editing experience within a web technology stack (Ele
-> L21: Microsoft Store
+> L17: - **Emacs の操作を、設定なしで。** `C-x C-f`、キルリング、レジスタ、矩形編集、ウィンドウ分割、`winner-mode` など、手に馴染んだ操作がインストール直後から使えます。Lisp は持たず、設定は JS
+> L18: - **AI から操作できるエディタ。** MCP サーバーを内蔵し、Claude Desktop / Claude Code / Google Antigravity などの AI アシスタントがバッファを読み書きできます。エデ
+> L24: **Windows 専用**です。Microsoft Store 版は自動で更新されます。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `836f90bc1d0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6b2e65d2c9e1` · [字段定义](../../DATASET.md)*

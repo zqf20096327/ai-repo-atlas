@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/uxgnod/yaf) · 个人维护 · 中文 README
 
-**自部署在 Cloudflare 免费套餐上的 flomo 便签替代品，含 AI 语义检索与洞察**
+**可自部署在 Cloudflare 免费套餐上的开源 flomo 替代笔记应用**
 
-运行于 Cloudflare Workers 单 Worker 的快速记事应用，数据存放在用户自己的 Cloudflare 账户中（D1 + Vectorize，可选 R2）。功能覆盖 Markdown 备忘、嵌套标签、混合检索（D1 FTS5 关键词 + Workers AI bge-m3 语义向量，RRF 合并）、定时洞察报告（每条结论附备忘引用）、MCP 服务器、CLI 与 Markdown/JSON 导出；另支持微信消息捕捉（实验性）。README 标注为 Work in progress，API 可能变动；旧版本 v0.1.0 提供无 AI 的简易版。
+yaf 是部署于 Cloudflare Workers（免费套餐即可运行）的快速记录备忘应用，数据存放在用户自己的 Cloudflare 账户中，AGPL-3.0 许可。AI 机制包括：混合搜索（D1 FTS5 关键词 + bge-m3 语义向量，RRF 合并）、按计划生成带引用的 Insights 复盘报告、内置 MCP 服务器供 AI 助手读写备忘、作用域 API token 与 yaf CLI。支持微信图片/语音采集、嵌套标签、热力图、Markdown 导出。作者标注项目仍在进行中，API 可能变动。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 混合检索：D1 FTS5 中文分词 + Workers AI bge-m3 语义向量，RRF 合并
-- 定时洞察报告，每条结论链接回源备忘
-- 内置 MCP 服务器（/mcp），供 AI 助手搜索与写入备忘
-- 部署支持让 AI agent 按 AGENT-INSTALL.md 指南完成
+- 混合搜索：关键词（FTS5 + 中文分词）与语义（bge-m3 + Vectorize）经 RRF 合并，多语言检索
+- Insights 定时复盘备忘并生成带日期引用的 Markdown 报告
+- 内置 MCP 服务器，提供 search_memos/add_memo 等 6 个工具
+- 微信采集（实验性）：图片与语音消息转为备忘，语音保留转写
 
 ## 适用场景
 
-- 自托管部署个人快速记事与标签管理
-- 对备忘库做语义搜索并自动汇总周期性主题
-- 让 Claude Code 等 AI 助手通过 MCP 直接读写备忘
-- 从微信捕获文字、图片与语音转为备忘
+- 自部署一个数据在自己 Cloudflare 账户里的快速备忘工具
+- 用语义搜索找回用不同措辞写下的旧笔记
+- 让 AI 助手通过 MCP 直接搜索和写入备忘
+- 按日/周/月计划让 AI 汇总备忘中的主题与待办
 
 ## 场景标签
 
-`知识库管理` `语义搜索` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: **yaf is an open-source, self-hosted clone of flomo**, the quick-capture memo app. It runs on Cloudflare, works on t
-> L12: - **AI-native**:
-> L31: - Hybrid search: keywords (D1 FTS5 + Chinese word segmentation) + semantics (Workers AI `bge-m3` + Vectorize), merg
+> L14: - **AI-native**:
+> L101: - Hybrid search: keywords (D1 FTS5 + Chinese word segmentation) + semantics (Workers AI `bge-m3` + Vectorize), mer
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `89f079694b4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `11ff4d3daf37` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MissiaL/travel-search-ru) · [官网](https://agentskills.io) · 个人维护
 
-**面向 AI agent 的俄语旅游搜索技能：查机票/旅游/酒店/游览**
+**面向 AI agent 的俄语旅行搜索技能：机票/跟团/酒店/导览**
 
-以 Agent Skill 或远程 MCP 服务器两种方式接入 AI agent 的旅游搜索层：通过 Aviasales、Travelata、Level.Travel、Tutu.ru、Tripster、Sputnik8 等俄语旅游服务检索机票、打包旅游、酒店、火车与游览活动，返回价格、关键参数与预订短链。提供 search-tours、search-flights、search-trains 等 9 个 CLI 命令；仅依赖 Python 3.8+ 标准库。目录与示例面向俄语查询，非俄语请求也可处理；唯一远程端点为 mcp.botclaw.ru，仅传递搜索条件，不执行预订。
+一个供 AI agent 调用的旅行搜索技能（Agent Skill 或远程 MCP 服务器两种接入方式），聚合 Aviasales、Travelata、Level.Travel、Tutu.ru、Tripster、Sputnik8 与 Trip.com 酒店链接，返回价格、关键参数与结果短链接。提供 search-tours、search-flights、search-trains 等 9 个 CLI 命令，仅依赖 Python 3.8+ 标准库；数据经唯一远程只读端点获取，不执行预订或长期存储。目录与示例面向俄语，但支持非俄语请求。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Agent Skill 与远程 MCP 服务器两种接入方式
-- 覆盖 7 个俄语旅游服务的机票/旅游/酒店/火车/游览搜索
-- 9 个 CLI 命令，仅需 Python 3.8+ 标准库
-- MCP 端点只读、不传凭据、不做预订与存储
+- Agent Skill 与远程 MCP 服务器（Streamable HTTP、只读、无鉴权）两种接入方式
+- 9 个 CLI 命令覆盖跟团游、机票价格日历、火车、酒店、导览活动搜索
+- 仅依赖 Python 3.8+ 标准库，无 pip 包
+- 面向俄语目录与请求，回复语言可跟随用户
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等 agent 在规划行程时查实时机票和旅游价格
-- 通过对话查询俄罗斯出发的打包旅游、火车与游览活动
-- 在预订前获取带价格和链接的候选方案
+- 让 AI agent 在行程规划中检索实时机票、跟团游与导览价格
+- 为俄语目的地目录生成带预订链接的行程建议
+- 通过 MCP 端点为无 Agent Skills 支持的 agent 提供旅行搜索工具
 
 ## 场景标签
 
- · 领域:旅游/AI agent 工具
+ · 领域:旅游/出行
 
 ## 证据(README 行号)
 
-> L22: **Два способа подключения:** Agent Skill или удалённый MCP-сервер.
-> L42: Работает с любым AI-агентом, который поддерживает agentskills.io:
+> L8: Поисковый слой для планирования путешествий с популярными туристическими сервисами: **Aviasales**, **Travelata**, **
+> L10: Агент может составить маршрут своими обычными инструментами, а навык найдёт для него авиабилеты, поезда, пакетные т
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `a443389a1dc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bab908b48ffa` · [字段定义](../../DATASET.md)*

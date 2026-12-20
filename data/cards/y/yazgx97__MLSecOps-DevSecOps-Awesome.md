@@ -2,9 +2,9 @@
 
 ⭐ 22 · Groovy · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome) · 个人维护
 
-**MLSecOps/DevSecOps 资源与工具策展清单**
+**MLSecOps 与 DevSecOps 资源与工具清单**
 
-汇集机器学习安全运营（MLSecOps）与开发安全运营（DevSecOps）交叉领域的文章、论文、教程、课程与工具的资源清单。内容按资源类型组织：论文表收录 8 篇涵盖 LLM 流水线证明、SecMLOps 框架、MLOps 攻击调研等；工具表按 MLSecOps 流水线阶段列出 Pre-Commit、Trivy、Gitleaks、SonarQube、Horusec、OWASP Dependency-Check 等安全工具。面向在该领域工作的专业人员、研究者与爱好者，仓库本身无可安装软件。
+面向 ML 安全运维与开发安全运维交叉领域的聚合清单，收录文章、论文、教程、课程、案例与开源安全工具，并按两条流水线（MLSecOps Pipeline / DevSecOps Pipeline）从预提交扫描到监控的 10-12 个阶段组织工具条目。内容定位给安全专业人员、研究者与爱好者，作为集中检索入口；仓库本身不提供可安装的软件，仅包含资源链接与工具目录。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 按流水线阶段（Stage 1-3）组织安全工具清单
-- 收录 8 篇 MLSecOps/DevSecOps 相关论文及摘要
-- 覆盖文章、教程、课程、社区链接等资源类型
+- 按 MLSecOps 与 DevSecOps 两条流水线分阶段组织工具清单
+- 收录论文、文章、教程、课程与案例研究等资源分类
+- 覆盖从代码扫描、秘密检测到模型安全与监控的多个阶段
 
 ## 适用场景
 
-- 查找 ML 系统安全与 DevSecOps 的论文和教程
-- 为 CI/CD 流水线选型安全扫描工具
-- 了解 MLSecOps 领域的研究方向与实践案例
+- 为 ML 系统构建安全流水线时查找对应阶段的工具
+- 检索 MLSecOps / DevSecOps 领域的论文与教程
+- 了解 CI/CD 与 ML 生命周期各环节的安全实践入口
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This project is dedicated to curating a comprehensive list of resources, tools, and best practices at the intersecti
-> L17: * Resources: Articles, papers, and tutorials on MLSecOps and DevSecOps.
+> L19: * Resources: Articles, papers, and tutorials on MLSecOps and DevSecOps.
+> L20: * Tools: A curated list of open-source tools for securing ML models and development pipelines.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `25c75de3d00e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `dea57f92cd9b` · [字段定义](../../DATASET.md)*

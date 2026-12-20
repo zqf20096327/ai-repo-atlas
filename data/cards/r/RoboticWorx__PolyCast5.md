@@ -1,10 +1,10 @@
 # RoboticWorx/PolyCast5
 
-⭐ 24 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/RoboticWorx/PolyCast5) · [官网](https://www.polycast5.com) · 组织维护
+⭐ 24 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/RoboticWorx/PolyCast5) · [官网](https://www.polycast5.com) · 个人维护
 
-**ESP32 开源多协议无线遥控器固件，AI 语音键盘与红外/LoRa 控制一体**
+**ESP32 多功能无线遥控器固件，控制红外/蓝牙/LoRa 设备**
 
-面向 PolyCast5 硬件的开源固件（C 语言，基于 ESP-IDF v6.0.1 与 FreeRTOS 任务架构）：功能包括 LoRa 加密控制 PolyPlug 插座、蓝牙 HID 自动输入脚本引擎、Wi-Fi 嗅探（含 AI 数据包分析生成 .md 报告）、云端 AI 语音转写并蓝牙执行命令的语音键盘、离线密码管理、Meshtastic LoRa 网格通信、红外学习遥控、内置游戏与离线工具，支持 OTA 升级。仓库提供 flash.py 烧写脚本、桌面 LVGL+SDL2 模拟器与预编译固件。许可为 CC BY-NC-SA 4.0。
+面向 ESP32-C5 硬件的开源固件，将设备变为通用无线遥控多工具：控制智能插座（LoRa+AES 加密）、模拟蓝牙 HID 键盘执行自动输入脚本、嗅探 Wi-Fi 网络信息、录制/重放红外信号、接入 Meshtastic/MeshCore LoRa 网状通信、离线密码管理、内置游戏与工具，支持 OTA 升级。AI 相关功能包括云端 API 驱动的语音键盘和 AI 数据包分析工具。固件基于 FreeRTOS 任务架构与 LVGL UI，用 C 语言在 ESP-IDF 上构建，需打补丁方可编译。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- AI 语音键盘：录音经云端 AI 转写并执行，支持听写与自定义命令
-- LoRa 加密插座控制、ESP-NOW 命令、红外学习与 Meshtastic 网格通信
-- Wi-Fi 嗅探并由 AI 解读数据帧，输出 .md 报告
-- FreeRTOS 任务化架构，含桌面模拟器与 OTA 更新
+- 蓝牙 HID 自动输入脚本引擎与媒体遥控模式
+- Wi-Fi 嗅探并支持 AI 数据包分析输出 .md 报告
+- LoRa 加密插座控制与 Meshtastic/MeshCore 网状通信
+- 红外原始波形学习与多虚拟遥控器管理
 
 ## 适用场景
 
-- 用一台设备统一控制插座、电视、空调等红外与自制 ESP32 设备
-- 对着遥控器说话让配对电脑执行打开网页等自定义命令
-- 嗅探并查看 Wi-Fi 网络用户与安全信息，借助 AI 生成分析报告
-- 离线保存密码并通过蓝牙自动填入任意设备
+- 用红外与蓝牙遥控电视、空调等家电设备
+- 在无互联网环境下通过 LoRa 网状网络通信
+- 以语音指令经 AI 解释后控制电脑或手机
+- 嗅探并分析周边 Wi-Fi 网络的安全信息
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:IoT/嵌入式硬件
 
 ## 证据(README 行号)
 
 > L11: PolyCast5 is a open-source multi-tool wireless remote that you can use to control outlets, custom devices, bluetoot
+> L32:  * Sniff network data and beacon frames to view active network users, RSSI, security details (WPA2/WPA3/OWE, PMF, W
 > L69:  * `ai` - Runs `ai_task`: records from the I2S MEMS microphone, sends audio and prompts to a cloud AI API for speec
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `cca060f3c8ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fc3315f5a3d6` · [字段定义](../../DATASET.md)*

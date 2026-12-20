@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · GPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/sheldonrrr/ask_grok) · [官网](https://ask-ai-blog.pages.dev/) · 个人维护 · 中文 README
 
-**calibre 书库 AI 问答插件：对选中书直接提问**
+**向 AI 提问自己书库中书籍内容的 calibre 插件**
 
-calibre 电子书管理器的插件，选中一本书或多本书后直接向 AI 提问，无需复制粘贴元数据；支持 AI 自然语言搜索书库、随机问题、提示模板与按书记录的历史。默认使用 Nvidia AI (Free)（开发者维护的共享通道，无需 API key，可能不稳定），可自配 OpenAI、Claude、Gemini、Grok、DeepSeek、Kimi、Mistral、Perplexity、OpenRouter 及 Ollama/LM Studio/KoboldCpp 等本地推理。要求 calibre 6.0+，无需额外 Python 依赖，API key 存于本地插件设置。
+面向 calibre 用户的提问插件：选中一本书或多本书即可直接提问，无需复制粘贴元数据；支持以自然语言搜索书库、读取 EPUB 并就选中文本提问，提供随机问题、提示词模板与按书的历史记录。安装后默认通过 Nvidia AI（免费共享通道，无需 API key）工作，可自行配置其他提供商或本地模型；本地无额外 Python 依赖，要求 calibre 6.0 以上。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ calibre 电子书管理器的插件，选中一本书或多本书后直接向 AI
 
 ## 能力要点
 
-- 对一本或多本选中书直接提问，无需复制元数据
-- 默认 Nvidia AI (Free) 开箱即用，无 API key
-- 支持 15 种以上云端与本地 OpenAI 兼容 provider
-- 自然语言搜索书库、随机问题、提示模板与按书历史
-- UI 覆盖英/德/西/法/日/简繁中文等 17 种语言
+- 默认 Nvidia AI 免费通道，安装后无需 API key 即可使用
+- 支持单本/多本书提问、自然语言书库搜索与 EPUB 选中文本提问
+- 支持 15 个 AI 提供商及任意 OpenAI 兼容 API，含 Ollama/LM Studio/KoboldCpp 本地选项
+- API key 存于 calibre 本地设置，不上传给插件作者
 
 ## 适用场景
 
-- 读书时对书的内容向 AI 提问而不离开 calibre
-- 用自然语言搜索自己的电子书库
-- 换不同 AI provider（含本地 Ollama）回答图书问题
+- 直接向 AI 提问自己 calibre 书库中的书
+- 阅读 EPUB 时就选中的段落提问
+- 在未注册任何 AI 服务的情况下先免费试用
+- 用本地模型提问，避免内容发往第三方
 
 ## 场景标签
 
-`文档问答` `语义搜索` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: A calibre plugin for asking questions about books in your library. It works immediately after install with **Nvidia 
+> L3: A calibre plugin for asking questions about books in your library. It works after install with **Nvidia AI (Free)** 
 > L11: - Ask about one book or several selected books, without copy-pasting metadata
-> L13: - Search your library in natural language (AI Search)
+> L55: Nvidia AI (Free) needs no setup. For another provider: open the plugin menu, choose **Configure**, click **Add AI**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ed5d7374181d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f83542f2b9e1` · [字段定义](../../DATASET.md)*

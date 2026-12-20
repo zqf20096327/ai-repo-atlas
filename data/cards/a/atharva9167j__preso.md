@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atharva9167j/preso) · [官网](https://preso-ai.vercel.app/) · 个人维护
 
-**AI 驱动的演示文稿生成平台：从提示/文本/文档生成幻灯片**
+**浏览器内 BYOK AI 幻灯片生成与编辑工具**
 
-基于 React 18 + TypeScript 的 Web 演示文稿平台，提供 Prompt-to-Deck、Text-to-Deck、Doc-to-Deck（PDF/MD/Text）三种生成引擎，使用 Google Gemini Pro & Flash 生成内容，Pollinations AI 生成图像。内置 1920x1080 固定画布编辑器，支持拖拽、缩放、旋转与自然语言 AI Remix 修改。可导出交互 HTML、PDF、PPTX、PNG。数据存储于浏览器 IndexedDB，API 密钥本地保存。运行需 Node.js 18+ 与 Google AI Studio、Pollinations API 密钥（Pexels 密钥可选）。面向需要从提示或文档快速生成演示文稿的用户。
+本地优先的演示文稿生成工具：从提示词、文本、文档或 PPTX 模板生成可编辑幻灯片，全部在浏览器中完成，数据存于 IndexedDB，无服务器存储与遥测。AI 调用采用 BYOK 模式，用户自备 Google Gemini API key 直连调用；支持绝对定位矢量画布编辑、动画/转场、导出 PPTX/PDF/HTML/图片及 .presotx 项目包。安装依赖 Node.js v18+ 与 pnpm/npm，以 Vite 开发服务器运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三种生成引擎：提示/文本/文档（PDF、MD、Text）转幻灯片
-- 1920x1080 像素级编辑画布，支持自然语言 AI Remix
-- 导出交互 HTML、PDF、PPTX、PNG 四种格式
-- 浏览器 IndexedDB 本地存储，数据不上传服务器
+- Prompt/Text/Doc/PPTX 模板四种来源生成幻灯片
+- BYOK 直连 Google Gemini，key 存于本地 IndexedDB
+- 基于 react-moveable 的绝对定位矢量画布与元素级 AI Remix
+- 导出 PPTX、PDF、离线 HTML、图片与 .presotx 归档
 
 ## 适用场景
 
-- 用一句话提示快速生成结构化演示文稿
-- 把杂乱笔记或 PDF 文档整理成幻灯片
-- 在浏览器内像素级编辑并用自然语言修改幻灯片
+- 从一份文档或会议笔记快速生成幻灯片初稿
+- 在浏览器中自由拖拽编辑幻灯片并导出 PPTX
+- 不想让演示文稿数据离开本机的隐私敏感用户
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:办公/演示文稿工具
 
 ## 证据(README 行号)
 
-> L3: Preso is a high-fidelity, AI-driven presentation platform that allows users to transform simple prompts, raw text, o
-> L36: - **AI**: Google Gemini Pro & Flash (via `@google/generai`)
+> L5:  Local-first, BYOK AI presentation architect with an absolute-positioned vector canvas.
+> L7:  Transform prompts, raw notes, documents, and PPTX templates into editable, designer-grade slide decks — directly in
+> L121:     B -->|Direct Browser Call| C[Google Gemini API - BYOK]
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `fc4f6a1f9626` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9e50a0a27a37` · [字段定义](../../DATASET.md)*

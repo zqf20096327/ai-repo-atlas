@@ -1,10 +1,10 @@
 # DamaizLabs/lanternist
 
-⭐ 26 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/DamaizLabs/lanternist) · [官网](https://www.damaizlabs.com/portfolio/automatizar-videos-con-ia/) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/DamaizLabs/lanternist) · [官网](https://www.damaizlabs.com/portfolio/automatizar-videos-con-ia/) · 组织维护 · 中文 README
 
-**在本地 GPU 上制作无真人出镜 YouTube 视频的生产引擎**
+**在自家 PC 上用 Claude Code 生成无人出镜 YouTube 视频的引擎**
 
-由 DamaizLabs 开源的 Nichebend Studio 生产引擎：用户给出选题，Claude Code 以技能（.claude/skills/）协作撰写脚本并生成场景 Python 文件，Lanternist 在本机显卡上用 ComfyUI+Qwen-Image 生成插图、Kokoro/Orpheus（llama.cpp）配音、ACE-Step 配乐并渲染 1080p 视频。每个产物写入 assets.json 记录来源与许可，视频带 C2PA 签名与不可见水印，默认不自动上传。仅支持 Windows 11 + NVIDIA CUDA（≥8GB VRAM），需高用量 Claude 订阅；目前提供一种格式（láminas）。
+面向想做无人出镜（faceless）YouTube 频道的创作者：提供主题与频道，Claude Code 协助写脚本，Lanternist 在本机 GPU 上完成插图、配音、配乐与 1080p 渲染，每集场景以 Python 文件形式由代码生成。关键机制：六个内置 skill 驱动安装、建频道、周更产出等流程，脚本与发布前设人工审批点，默认不自动上传。限制：仅测试于 Windows 11，需 NVIDIA CUDA 卡与高用量 Claude 订阅，闭源的 Nichebend 频道定位引擎不包含在内。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Claude Code 技能驱动：从选题到周更视频的端到端流水线
-- 图像/语音/音乐/渲染全部在本机 GPU 完成，产物默认留在本机
-- 每次运行生成 assets.json 记录每件素材的来源、许可与 URL
-- 视频与缩略图自带 C2PA 签名元数据与不可见水印（C2PA/TrustMark），并提供本地检测器
+- 图像用 Qwen-Image（ComfyUI 本地运行）、语音用 Kokoro/Orpheus（llama.cpp）、音乐用 ACE-Step
+- 每集场景写成 Python 文件（escena.py），视频即代码
+- 每个视频与缩略图强制携带 C2PA 元数据与不可见水印
+- 六个 .claude/skills 技能覆盖安装、建频道、周更产出流程
 
 ## 适用场景
 
-- 我想在自家电脑上批量产出无真人出镜的 YouTube 频道视频
-- 我希望每期脚本、画面在花 GPU 时间前由我逐项确认
-- 我需要视频自带 AI 生成标识与素材溯源记录以符合披露要求
+- 在自己的 PC 上批量产出无人出镜的 YouTube 科普视频
+- 建立带 AI 标识与来源溯源的合规视频频道
+- 用 Claude Code 技能半自动化管理从脚本到上传的流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: You bring a topic and your YouTube channel. Claude Code writes each script with you and turns it into a scene, and
+> L3: **Faceless YouTube videos, made on your own PC with Claude Code.** Free and open source (MIT).
+> L6: Lanternist makes the video on your graphics card: the illustrations, the voice, the music and the 1080p render. What
 > L20: - **Images**: Qwen-Image, running in ComfyUI on your PC.
-> L129: Every video and thumbnail that Lanternist makes carries **two machine-readable marks** that say it was made with A
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `039e76527de2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e2d9b6d48c9c` · [字段定义](../../DATASET.md)*

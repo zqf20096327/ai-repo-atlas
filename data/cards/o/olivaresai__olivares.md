@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
 
-**企业 AI 工具的自托管治理平台：会话、权限、成本与审计一体化**
+**在自有 Linux 服务器上集中运行多种 AI 编码工具与本地模型的控制台**
 
-用 Go 编写的单二进制自托管服务，面向已使用 Claude Code、Codex 等编码工具的团队，提供 Web 控制台、CLI 与 REST/gRPC API。功能覆盖 agent/会话/MCP 工具清单盘点、访问映射、四个 deny-closed 执行点（动作前校验）、FinOps 预算、连接 Google Drive/Confluence/Notion 等数据源、跨会话任务记录与签名防篡改审计日志。声称 32 模块、136 集成，支持通过 Ollama 接入本地模型。社区版 AGPL-3.0 完整可用，另有付费 Business/Enterprise 版；状态标注 beta，无 Windows 原生构建。
+自托管的 AI 代理服务器与 Web 控制台：把各家官方编码代理（Claude Code、Codex、OpenCode 等原样程序）与本地模型部署在同一台自有 Linux 服务器上，用户经浏览器发起与管理会话。关键机制包括内核级会话隔离、密钥仅存服务器（每会话发独立令牌）、deny-closed 的动作前置检查、Ed25519 签名的哈希链审计账本与一键急停。开源版（AGPL-3.0）无人数限制，另有付费的 Engineer 与 Business 版本。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四个 deny-closed 执行点：Claude Code 内、模型代理、MCP 工具调用、agent 间
-- 签名防篡改审计日志与 26 个合规框架目录映射（Business）
-- FinOps 预算按团队/agent/模型预警或停止支出
-- 单一 Go 二进制内置控制台，支持 Docker/包管理器/源码多种安装
+- 浏览器内启动、跟随、暂停与恢复服务器上的代理会话，笔记本合上会话持续运行
+- 会话受 Linux 内核隔离，密钥留存服务器、每会话使用独立令牌
+- 四道 deny-closed 检查点（社区版含 Claude Code hook 与 MCP 工具调用门）
+- olivares audit verify 校验哈希链、Ed25519 签名的执行记录
 
 ## 适用场景
 
-- 企业集中管控团队的 AI 编码工具会话与权限
-- 在动作执行前施加审批与拒绝策略
-- 追踪各团队/agent 的 AI 成本并设预算
-- 为审计与合规提供签名证据记录与报告
+- 团队在自有服务器上统一运行多种 AI 编码代理
+- 需要在公司内网管控代理行为并留存可验证审计记录
+- 用自有 GPU 上的本地模型驱动编码代理
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: Olivares AI answers them in one place. It connects to the agents and tools you already use, shows what each one doe
-> L44: - **Stop an action before it does damage.** Olivares AI has **four deny-closed enforcement points** that check each
-> L50: It works with the tools you already have: Claude Code, Codex, Grok, Cursor, gemini-cli, opencode, OpenHands and loc
+> L6: Run the official AI coding agents and your local models on a Linux server you own, for one builder, an engineering t
+> L31: - **Your own providers and local models.** A vendor sign-in, an API key, an OpenAI-compatible endpoint, or a model 
+> L53: Each tool is its vendor's own program, unmodified, from its vendor or the ACP Registry. It signs in with each perso
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `3217029a40f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bed5d3c2cecc` · [字段定义](../../DATASET.md)*

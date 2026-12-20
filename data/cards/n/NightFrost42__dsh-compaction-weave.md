@@ -2,9 +2,9 @@
 
 ⭐ 154 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的长对话上下文压缩插件**
+**为 DeepSeek Harness 提供长对话上下文压缩的插件**
 
-以插件形式为 DeepSeek Harness 提供上下文压缩：在接近窗口阈值时先用零模型调用的 Stage-1 折叠旧工具输出，再生成四节检查点替换历史；被替换内容写入本地 zstd 归档，可通过 history_search/history_read 按需回查。内置确定性审计拦截遗漏要求的摘要，支持断点续压与多种压缩策略预设。要求宿主版本 >=0.2.2-rc.1，Node.js 24.9+，且禁止与其他压缩插件同时启用。
+面向 DeepSeek Harness 的上下文压缩插件，在对话接近窗口阈值、闲置超时或手动 /compact 时执行分层压缩：Stage-1 无模型调用折叠旧工具输出，必要时编译 v2 四节检查点并经 A1 确定性审计守住有效约束；被替换的原始消息写入本地 zstd 归档，支持 BM25F 批量检索与时间序回查。通过 npm、插件市场或离线 tgz 安装，要求 DeepSeek Harness 0.2.2-rc.1 以上与 Node.js 24.9+，并声明不可与其他压缩插件混用。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 滞回分层压缩：Stage-1 零模型调用折叠，检查点按需编译
-- 原始消息写入本地 zstd 归档，支持 BM25F 批量检索与时间序回查
-- 确定性审计红线拦截遗漏有效要求的摘要
-- 支持 /compact 手动触发、断点续传与三种体验预设
+- 滞回分层压缩：Stage-1 零 LLM 折叠，不足时编译 v2 四节检查点
+- A1 确定性审计拦截遗漏有效要求的摘要，zstd 归档支持 BM25F 与时间序回查
+- 支持 /compact 手动触发、断点续传与 /compact migrate 会话迁移
+- 提供 balanced / cost-control / fast-long 三档热保存体验预设
 
 ## 适用场景
 
-- 长会话开发中自动压缩上下文并保留关键约束
-- 压缩后需要回查早期报错、路径或代码细节
-- 控制长对话的 token 费用与窗口占用
+- 长会话 agent 使用中接近上下文窗口时自动压缩腾出输入空间
+- 需要回查早期报错、路径或代码细节时从本地归档精准检索
+- 从 billion-context 等旧压缩方案迁移历史会话到 Weave
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: 面向 DeepSeek Harness 的上下文压缩插件，让长对话带着明确的目标、有效约束和下一步继续推进。
-> L37: 当上下文接近阈值、闲置超时或收到 `/compact` 时，插件先按路由锁窗（`provider/model > 适配器声明 > provider/* > windowFallback`）与双视图计量评估容量，随后尝试滞回 Sta
+> L50: 支持 **DeepSeek Harness `>=0.2.2-rc.1 <1.0.0-0`**（已通过多版本真实宿主兼容与桌面端 RPC 校验，需要 **Node.js 24.9+**）。正式版已发布至 **npm（`latest
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e9bddbe33034` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2d2a81b03923` · [字段定义](../../DATASET.md)*

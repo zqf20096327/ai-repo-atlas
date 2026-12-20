@@ -2,42 +2,44 @@
 
 ⭐ 24 · C# · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/damienbod/McpSecurity) · [官网](https://mcpoauthsecurity-hag0drckepathyb6.westeurope-01.azurewebsites.net/.well-known/oauth-protected-resource) · 个人维护
 
-**MCP OAuth 与安全研究资料汇总（含 Entra ID 示例配置）**
+**.NET 开发者的 MCP OAuth 安全实现示例与资源集**
 
-由 damienbod 维护的 MCP（Model Context Protocol）OAuth、认证、授权与安全主题的研究资料仓库：整理 MCP/OAuth/OIDC/DPoP/SPIFFE 相关博客、演讲、标准草案与参考链接，给出 MCP 概念定义（Host/Client/Server、A2A、RAG 等）与四种流程类型描述，并附带基于 Entra ID 的 MCP 服务器、客户端与桌面客户端应用注册示例配置（ClientID/TenantID/Scope）。不含可运行的本体代码安装途径。
+围绕 Model Context Protocol 的 OAuth 认证、授权与安全流程的研究型仓库：提供基于 Entra ID 与 Duende identity provider 的 MCP 服务器/客户端安全实现示例，包含 4 种授权流类型、基于 Microsoft.Extensions.AI 的 function calling 演示和 Sales Assistant 演示（内含客户端侧写入审批机制），并汇集规范、博客、课程等参考链接。面向需要为 MCP 实现安全认证的 .NET 开发者。运行依赖 .NET 与 Entra ID 应用注册。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP OAuth/认证/授权主题的博客、演讲与标准草案链接汇编
-- MCP 概念定义与 4 种流程类型（Simple/On Behalf Of/Multi Client 等）梳理
-- Entra ID 应用注册示例配置（服务器/客户端/桌面客户端）
+- 4 种 MCP OAuth 授权流：Simple、On Behalf Of、Multi Client、Multi Client Multi Server
+- MEAI function calling 演示含 approval、progressive-discovery 等 11 种启动配置
+- Sales Assistant 演示带客户端强制写入审批与模拟客户/订单工具集
+- 提供 Entra ID 应用注册的 ClientID/Scope 配置清单
 
 ## 适用场景
 
-- 查找 .NET 下实现 MCP OAuth 安全服务器的参考资料
-- 了解 MCP 认证授权相关标准与最佳实践链接
-- 对照示例应用注册配置搭建 Entra ID 测试环境
+- 为 .NET MCP 服务器接入 Entra ID OAuth 认证授权
+- 学习 MCP 客户端工具调用的审批与渐进发现模式
+- 查阅 MCP 安全规范与授权实现参考资料
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Model context protocol (MCP) OAuth, security, authorization, authentication flows
-> L11: - Implement a secure MCP server using OAuth and Entra ID
+> L67: `src/FunctionCallingDemo` shows the function calling settings of MEAI, one demo per launch profile:
+> L82: Run: `dotnet run --project src/FunctionCallingDemo -- parallel`
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `5c923ecd4e8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `979da3fc7989` · [字段定义](../../DATASET.md)*

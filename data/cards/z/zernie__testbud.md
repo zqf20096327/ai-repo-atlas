@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
 
-**给 Claude Code 配置做体检与测试的 CLI 工具**
+**为 Claude Code 配置做检测与测试的 CLI 工具**
 
-面向使用 Claude Code/Codex 的开发者：审计 CLAUDE.md/AGENTS.md、skills、hooks 与 subagents 是否真实存在并被启用，输出 A-F 健康分（Truthfulness/Triggering/Structure/Safety 四维），并以沙箱测试验证钩子是否真正拦截、skill 是否遵守声明的工具。audit/lint/test 三条命令不调用模型、无网络请求；eval 在用户已有订阅上跑真实模型对比。npm 分发，macOS/Linux，Node 22.12+。Codex 部分检查仍在开发中。
+testbud 是一个面向 Claude Code 配置的命令行检测工具：读取 CLAUDE.md、skills、hooks 与 subagents，输出 Integrity 与 Safety 的 A-F 评级并给出修复项。lint 与 test 不调用模型，test 使用脚本化模型并在沙箱中运行 hooks；eval 通过用户自己的 claude 或 codex CLI 调用真实模型。init 将工具添加为 dev dependency 并写入 CI workflow、测试与 hooks。lint 支持 Python、Rust、Go 等 11 种 linter，适用于非 JavaScript 仓库。数据不上传，无服务器、账号与遥测。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- audit/lint/test 不需 API key、不做网络调用，本地只读运行
-- 沙箱内验证 hook 是否真的拦截（如 rm -rf、force-push）
-- eval 在用户已有 Claude/Codex 订阅上做 A/B 对比，结果存 lock 文件供 CI 复核
-- init 以纯文件方式安装 skills/hooks/CI 检查，git revert 可整体撤销
+- audit/lint/test/eval 四类检查，其中 lint 与 test 不调用模型
+- hooks 在沙箱中运行（macOS 内置、Linux 用 bubblewrap 与 socat），无可用沙箱时拒绝运行
+- 全部数据留在本机：无服务器、无账号、无遥测
+- 通过用户自己的 claude 或 codex CLI 运行 eval
 
 ## 适用场景
 
-- 检查仓库里 CLAUDE.md 引用的脚本、规则和工具是否真实生效
-- 在 CI 中固化检查，防止 agent 配置悄悄失效
-- 用真实模型评测某个 skill 是否达到它宣称的效果
+- 检查 Claude Code 配置中 subagent 引用的工具是否存在
+- 在 CI 中验证 CLAUDE.md 标记的路径、脚本与 linter 规则真实有效
+- 评估真实模型触发 skill 或遵守规则的频率
+- 排查可能外泄 .env 等敏感数据的 subagent
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L21: testbud[^name] checks that every linter rule, file, script and tool your harness names exists and is switched on. I
-> L122: |`audit`|How healthy is my setup? (A to F)|No, it only reads[^audit]|
-> L157: A hook can run and still block nothing. A skill can load and still use tools it didn't declare. A plain "did it ru
+> L5:  Lint your CLAUDE.md. Test your skills, subagents and hooks.
+> L6:  For Claude Code. Codex support is in progress.
+> L43: - `eval` runs a real model through your `claude` or `codex` CLI.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `fe6ff2fce296` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c3f54434d3c3` · [字段定义](../../DATASET.md)*

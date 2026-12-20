@@ -1,10 +1,10 @@
 # lfnovo/esperanto
 
-⭐ 230 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护 · 中文 README
+⭐ 230 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护
 
-**统一多种 AI 模型服务商接口的轻量 Python 库**
+**为开发者提供统一接口调用多家 LLM/嵌入/语音模型的 Python 库**
 
-面向开发者的 Python 库，通过直接 HTTP 调用（httpx，不依赖厂商 SDK）为 20+ 家 AI 提供商提供统一接口，覆盖 LLM 对话、Embedding、重排序、语音转文字与文字转语音五类能力。提供 AIFactory 创建实例与模型发现、标准化响应对象、同步/异步 API、流式输出、JSON 结构化输出及 LangChain 转换方法。可选安装 transformers extras 支持本地模型。
+Python 库，为 15+ 家模型提供商（LLM、Embedding、Reranking、语音转文本、文本转语音）提供一致的调用接口，响应对象标准化，切换提供商无需改动应用代码。所有提供商通过 httpx 直接 HTTP 通信，不依赖各厂商 SDK。提供 AI Factory 工厂模式创建实例与模型发现，支持同步/异步、流式输出、JSON 结构化输出，可转换为 LangChain 聊天模型。经 PyPI 安装，transformers 与 LangChain 为可选依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一接口接入 20+ 提供商（OpenAI/Anthropic/Google/Ollama 等），切换不改代码
-- 直接 HTTP 通信，不依赖各厂商 SDK
-- 五类能力矩阵：LLM/Embedding/重排序/STT/TTS
-- 任务感知 Embedding（8 种通用任务类型）与模型发现（结果缓存 1 小时）
+- 统一接口覆盖 LLM、Embedding、Reranking、STT、TTS 五类能力，15+ 提供商
+- 通过 httpx 直接 HTTP 调用，无需各厂商 SDK
+- AI Factory 创建模型实例与缓存式模型发现
+- 同步/异步、流式、JSON schema 输出与 LangChain 转换
 
 ## 适用场景
 
-- 在应用中用同一套代码切换不同 LLM 提供商
-- 接入本地 Ollama/vLLM/LM Studio 等 OpenAI 兼容端点
-- 统一管理 Embedding、重排序与语音能力的多提供商调用
+- 在不改代码的前提下切换不同 LLM 提供商
+- 为 RAG 应用统一接入多家 embedding 与 reranking 服务
+- 通过 OpenAI 兼容端点接入本地部署的模型服务
+- 同一套代码同时调用文本转语音与语音转文本 API
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: Esperanto is a powerful Python library that provides a unified interface for interacting with various Large Language
+> L20: - **Consistent Interface**: Same methods, same response objects, same patterns across all 15+ providers
 > L32: - **Unified Interface**: Work with multiple LLM providers using a consistent API
-> L63: - **Structured Output**: JSON mode + schema-driven outputs across all LLM providers (OpenAI, Azure, OpenAI-compatib
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `47c140f416c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `93b49eb180aa` · [字段定义](../../DATASET.md)*

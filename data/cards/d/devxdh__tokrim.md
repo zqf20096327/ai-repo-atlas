@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
 
-**为 AI coding agent 裁剪 gh/curl 输出、节省 token 的 CLI 工具**
+**为 AI 编码代理清理 CLI 与网页输出的 Rust 代理，削减 token 浪费**
 
-tkr 是一个 Rust 编写的命令行包装器，置于 gh、curl、wget 之前，用固定格式规则在本地清理输出：剥离 base64 图片、badge 表格、ANSI 颜色、时间戳、null JSON 字段、HTML 导航/脚本等噪音，保留代码块、错误行、review 评论与退出码。提供 tkr init 自动向已装的 AI coding agent 写入使用规则，支持 Gemini CLI、Claude Code、Codex CLI、Cursor 等；修剪超过阈值时备份原始输出到 .raw 文件（24 小时后删除）。本地运行，不调用模型 API。
+单二进制 Rust CLI 代理，位于 gh/glab/kubectl/docker/git/pytest/curl/wget 之前，用固定格式规则在本地清理输出：剥离 HTML 噪音、ANSI 颜色、时间戳、null JSON 字段，保留代码块、错误栈、合法 JSON 与退出码，并将原始输出另存为 .raw 备份文件供回查。通过 tkr init 自动写入 Antigravity/Gemini CLI、Claude Code、Codex CLI、Cursor、Windsurf 等代理的配置规则，支持 PreToolUse hook 改写命令；tkr stats 统计累计节省。含已知限制：无法处理纯客户端渲染的 SPA 与 bot CAPTCHAs。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ tkr 是一个 Rust 编写的命令行包装器，置于 gh、curl、wget 之前�
 
 ## 能力要点
 
-- 对 gh/curl/wget 输出做本地格式清洗（Markdown/CI 日志/JSON/HTML 四类规则）
-- tkr init 自动配置多种 AI coding agent 的全局规则文件
-- 超阈值修剪时保存原始输出到 0600 权限 .raw 文件，24 小时自动清理
-- 保留 exit code、stderr 透传，保证 gh api 输出仍是合法 JSON
+- 单二进制 Rust 代理，本地清理 8 类 CLI/网页输出（Markdown/日志/JSON/HTML/Diff/Git/pytest/列表）
+- tkr init 自动配置 6 个全局 AI 代理及 Groq CLI/Aider/Cline 项目级规则
+- 原始输出以 0600 权限保存为 .raw 备份，24 小时自动删除
+- 允许清单路由：未知命令、重定向与二进制文件原样透传，保留退出码
 
 ## 适用场景
 
-- 让 AI coding agent 读取 GitHub PR/issue/CI 日志时减少 token 消耗
-- 用 curl 抓网页文档给 agent 上下文前先去噪
-- 需要回看被修剪内容时通过 .raw 文件本地检索原始输出
+- 让 Claude Code 等编码代理读取 gh/kubectl/docker 输出时减少 token 消耗
+- 代理抓取网页文档时剥离导航与脚本标签
+- 用 tkr stats 跟踪团队代理调用的 token 节省量
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 上下文优化
+ · 领域:开发工具/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L8: **`tkr` strips noise from `gh`, `curl`, and `wget` output before your AI agent reads it.**
-> L12: `tkr` is a small Rust binary that sits in front of `gh`, `curl`, and `wget`. It cleans output locally using fixed f
-> L67: Run `tkr init` to automatically add `tkr` rules to any installed AI coding agent on your machine (or pass `--all` /
+> L15: `tkr` is a small, single-binary Rust proxy that sits in front of `gh`, `glab`, `kubectl`, `docker`, `git`, `pytest`
+> L56: ### 1. Wire it into your AI agent
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5726e69cf985` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e64de0f1620d` · [字段定义](../../DATASET.md)*

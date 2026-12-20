@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Skull-boy/Finley) · 个人维护
 
-**Telegram 上的 AI 金融助理：实时行情、基本面与主动提醒**
+**Telegram 上的 AI 金融分析师：实时行情问答与研究提醒**
 
-Telegram 原生 AI 金融助手：以 Gemini 为模型层，接入 Finnhub、yfinance、SEC EDGAR 实时数据，提供实时报价、市场总览、财报日历、公司基本面与 SEC 文件检索、多公司对比、观察清单与价格提醒、按用户时区的晨报简报；支持语音转录、PDF 分析与图表图像识别。语义记忆用 Qdrant（BM25 稀疏+稠密 RRF 混合检索，MongoDB 兜底），Gemini 多密钥轮换扩展免费额度，全部组件可在免费套餐上运行；本地部署需 Docker 启动数据库并配置 API key。
+以 Telegram bot 形式运行的 AI 金融助手，基于 FastAPI 构建，接入 Gemini 模型与 Finnhub、yfinance、SEC EDGAR 数据源，提供实时报价、基本面、财报日历、SEC 文件检索、语音转写、PDF 分析与图表识别。核心机制包括 Qdrant+MongoDB 的混合语义记忆（BM25 稀疏+稠密向量 RRF 融合）、多 Gemini key 轮转网关以倍增免费额度、主动式价格提醒与晨报。依赖多个免费额度 API key；测试离线可跑（130 个 mock 用例）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Telegram 原生 AI 金融助手：以 Gemini 为模型层，接入 Finnhub、yfi
 
 ## 能力要点
 
-- Gemini 多密钥轮换网关，429 限速冷却与重试退避
-- Qdrant 混合检索语义记忆（稀疏+稠密 RRF 融合，MongoDB 兜底）
-- 实时行情/基本面/SEC 文件/财报日历/分析师评级等数据能力
-- 语音转录、PDF 分析、金融图表模式识别的多模态输入
+- 多 Key Gemini 网关：429 冷却 65 秒自动轮转，3 个账号 3 倍免费额度
+- 混合语义记忆：稀疏+稠密向量 RRF 融合，结构化 payload 可过滤字段
+- 多模态输入：语音消息转写、PDF 分析、财务图表模式识别
+- 启动预检：集成损坏时拒绝启动并指出具体配置项
 
 ## 适用场景
 
-- 在 Telegram 里查询股票行情、基本面和 SEC 文件
-- 跟踪观察清单并接收价格提醒与个性化晨报
-- 发送语音或 PDF 研报让 AI 分析并提取要点
+- 在 Telegram 里用自然语言查股票行情与基本面
+- 自动跟踪自选股价格并按用户时区收晨报
+- 发语音或丢 PDF 让 AI 分析财报内容
+- 检索公司 SEC 文件（10-K/10-Q/8-K）与内部交易
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Telegram 原生 AI 金融助手：以 Gemini 为模型层，接入 Finnhub、yfi
 ## 证据(README 行号)
 
 > L5: Finley is a Telegram-native AI assistant that pairs Gemini with real-time data from Finnhub, yfinance, and SEC EDGAR
-> L142: ## 📊 What Finley Can Do
+> L7: Runs on a 100% free-tier stack: Gemini with multi-key rotation, MongoDB + Qdrant (local Docker or cloud), no paid AP
+> L81: ### Why Finley beats generic LLM wrappers:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `aaaf9ecf97c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7c58a40dbe7` · [字段定义](../../DATASET.md)*

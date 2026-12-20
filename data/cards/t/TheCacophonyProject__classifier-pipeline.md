@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TheCacophonyProject/classifier-pipeline) · 组织维护
 
-**热成像视频动物追踪与分类的 CNN 训练/推理管线**
+**热成像视频中动物识别分类的 CNN 训练与推理流水线**
 
-Cacophony Project 的热成像动物识别管线：提供从 CPTV 热视频构建训练/验证/测试数据集（build.py）、训练 TensorFlow CNN（train.py）、模型评估、TF Lite 与 OpenVINO 转换，以及对 CPTV 文件执行追踪与动物分类（classify.py）的完整脚本。树莓派上支持实时追踪与两级模型分类（FP 模型过滤误检，全量模型经 localhost:8123 服务预测），并可通过 pip 安装 pi_classify 可执行文件连接热像相机。限制：环境为 Ubuntu 18.04/Python 3.6.9，需配置 yaml 与系统依赖。
+TheCacophonyProject 的分类流水线，覆盖热成像（CPTV）动物识别数据的预处理、数据集构建（build.py）、模型训练（train.py）、性能评估（modelevaluate.py）与推理分类（classify.py）。输出 TensorFlow/TFLite 模型，区分假阳性轨迹与动物轨迹，生成 JSON 标签与缩略图；支持部署到 Raspberry Pi（pip 安装 pi_classify）与服务器端预测（Docker 镜像发布）。Ubuntu/Python 3.6 环境安装，GPU 支持与 FFMPEG 为可选配置。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Cacophony Project 的热成像动物识别管线：提供从 CPTV 热视频构�
 
 ## 能力要点
 
-- 从 CPTV 热视频构建数据集并训练 TensorFlow CNN 分类器
-- 树莓派实时追踪与两级分类（FP 模型 + 网络服务预测）
-- TF Lite 与 OpenVINO Neural Compute 模型转换脚本
-- 按相机/地点切分数据集以减少偏差，支持缩略图自动选取
+- CNN 分类模型识别热成像视频中的动物并过滤假阳性轨迹
+- TFLite 转换脚本导出模型，支持 Pi 端与服务器端部署
+- build.py 按相机与地点划分训练/验证/测试数据集以降低偏差
+- 提供 Lila 公开数据集的训练流程与跟踪测试生成工具
 
 ## 适用场景
 
-- 在树莓派上对热成像视频做动物实时追踪与分类
-- 用自己的热视频片段训练动物分类模型
-- 对 CPTV 文件批量离线识别动物并生成 JSON/MPEG 输出
+- 对热成像相机采集的 CPTV 视频做动物物种自动分类
+- 在 Raspberry Pi 上实时跟踪并分类动物轨迹
+- 基于公开数据集训练自己的热成像分类模型
 
 ## 场景标签
 
-`目标检测` `模型训练` · 领域:感知与多模态
+`模型训练` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `730fbe700b71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `011c37d66bfb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Dicklesworthstone/source_to_prompt_tui) · 个人维护
 
-**把源码文件组合成 LLM 提示词的终端界面工具**
+**终端 TUI：把源码文件组合成 LLM 可用的结构化提示词**
 
-面向开发者交互式选取项目源码文件，生成结构化 XML 类标签的 LLM 提示词。功能包括带文件大小与行数的树状文件浏览器（vim 风格按键）、实时语法高亮预览、基于 tiktoken(cl100k_base) 的 token 计数与 API 成本估算、128K 上下文窗口用量条、预设保存/加载、JS/TS/CSS/HTML 代码压缩与多语言注释剥离、递归 .gitignore 支持。由 Bun 编译为单二进制分发，安装脚本提供 macOS/Linux/Windows 预编译产物，其他平台回退到源码构建（需 git + Bun）。
+面向 AI 辅助开发流程的终端工具：以树形浏览器选择项目文件，实时显示语法高亮预览与行数/大小，用 tiktoken（cl100k_base）估算 token 数、上下文占用与 API 成本，最后生成带 XML 风格标签（preamble/goal/files）的结构化提示词，可复制或保存。支持预设保存、.gitignore 递归过滤、二进制文件自动过滤，以及经 Terser/csso 等压缩代码与去除注释以降低 token 量。安装器提供 macOS/Linux/Windows 预编译二进制，其他平台可从源码构建（需 git + Bun）。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 树状文件浏览器 + 实时语法预览的 TUI 选文件流程
-- tiktoken(cl100k_base) 实时 token 计数、成本估算与 128K 上下文用量条
-- XML 类结构化输出（preamble/goal/project_structure/files 元数据标签）
-- Terser/csso/html-minifier 压缩与多语言注释剥离，可降低 30-50% token
+- vim 风格键位的树形文件浏览器，支持按文件类型一键选择
+- tiktoken 实时 token 估算与 128K 上下文用量条、成本估算
+- XML 风格结构化输出与带统计信息的 ASCII 项目树
+- 代码压缩与注释剥离（Terser/csso/html-minifier-terser）
 
 ## 适用场景
 
-- 把项目代码上下文整理成结构化提示词发给 LLM
-- 在发送前确认所选文件是否超出模型上下文窗口与预算
-- 跨多次会话用预设复用同一批文件选择
+- 把项目代码上下文发给 ChatGPT/Claude 等模型前组装提示词
+- 在多轮开发会话间用预设复用同一组文件选择
+- 压缩大文件代码以控制 token 消耗
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/LLM 工作流
 
 ## 证据(README 行号)
 
 > L8: A world-class terminal UI for combining source code files into LLM-ready prompts. Features a tree explorer with file
 > L32: Modern AI-assisted development often requires sharing code context with large language models. But getting that con
-> L52: - **Uses structured XML-like output** that LLMs parse reliably and consistently
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `1a989dd07b55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `08f73025ba62` · [字段定义](../../DATASET.md)*

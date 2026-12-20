@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/langchain-ai/langsmith-javascript) · 组织维护
 
-**面向 LLM 应用的 LangSmith 平台 TypeScript 客户端 SDK**
+**开发者与 LLM 应用追踪、评测的 LangSmith TypeScript 客户端**
 
-LangSmith 平台的 TypeScript 客户端 SDK：支持记录 LLM 应用运行追踪（traces）、创建数据集与评测运行。可通过环境变量或 RunTree 在 LangChain 应用内记录追踪，也可脱离 LangChain，用 traceable/wrapOpenAI/wrapSDK 包装任意函数、OpenAI SDK、Vercel AI SDK 或其他 SDK 实现追踪。底层附带 Stainless 生成的 REST 客户端，提供流式响应、自动重试、超时配置与自动分页。需要 LangSmith 账号与 API key。
+LangSmith 平台的 TypeScript 客户端 SDK，用于与该平台交互：记录 LLM 应用与 Agent 的运行轨迹（traces）、创建数据集并对运行做评估。支持与 LangChain 库原生集成（环境变量即自动上报），也提供 RunTree、`traceable`、`wrapOpenAI`、`wrapSDK` 等方式在不依赖 LangChain 的自有框架或任意 SDK 中埋点。包内还含由 Stainless 维护的生成式 REST 客户端，提供 SSE 流式响应、自动重试、超时配置、自动分页与原始 Response 访问。需注册 LangSmith 账号并配置 API key 才能使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ LangSmith 平台的 TypeScript 客户端 SDK：支持记录 LLM 应用运行追�
 
 ## 能力要点
 
-- traceable/wrapOpenAI/wrapSDK 包装任意函数与 SDK 记录追踪
-- RunTree 结构化追踪（llm/chain/tool 类型，支持嵌套）
-- 从已存运行创建数据集用于评测
-- 底层 REST 客户端支持 SSE 流式、自动重试、自动分页
+- `traceable`/`wrapOpenAI`/`wrapSDK` 包装器可为任意函数与 SDK 添加追踪
+- 与 LangChain 集成：设置环境变量即可自动记录 traces
+- RunTree 结构可在不依赖 LangChain 的框架中手动记录轨迹
+- 内置 REST 客户端支持 SSE 流式、自动重试（默认 2 次）、超时与自动分页
 
 ## 适用场景
 
-- 在 LangChain 应用中接入 LangSmith 记录与调试追踪
-- 在自有框架或 Next.js 应用中记录 LLM 调用追踪
-- 将历史运行转为数据集并评测 LLM 应用
+- 为 LLM 应用和 Agent 记录调用轨迹以便调试
+- 将已有运行转换为数据集并执行评估
+- 在不使用 LangChain 的自有框架中埋点上报 traces
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+`模型评测` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L6: This package contains the TypeScript client for interacting with the LangSmith platform.
-> L23: 2. Log traces.
+> L14: LangSmith helps you and your team develop and evaluate language models and intelligent agents. It is compatible wit
+> L229: ## Evaluation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a39b4eb7aeb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `46f75989fa56` · [字段定义](../../DATASET.md)*

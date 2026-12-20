@@ -1,10 +1,10 @@
 # arpitpatel25/ReadAnyDoc
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护 · 中文 README
 
-**开源文档解析与智能文档处理库：为 LLM 输出带引证的提取结果**
+**开源文档解析与智能抽取库，为 LLM 处理 PDF/扫描件**
 
-以视觉模型读取 PDF、扫描件、照片与 Office 文件的每一页，输出分块结构、表格、Markdown 或按用户 schema 提取的字段，每个值附带页面上位置级引证。默认模型为 Claude Haiku 5.5，可换用 OpenAI 模型或经 Ollama/vLLM/OpenAI 兼容端点接入本地视觉模型。提供 engine 与 model-only 两种模式，以 Python 库、命令行、MCP server 及 Reducto 兼容 HTTP 服务器形式运行；README 同时给出多组公开基准上的与 Reducto 对比数据。
+ReadAnyDoc 用视觉模型逐页读取 PDF、扫描件、照片或 Office 文件，返回带词级引用的块、表格、Markdown 或按用户 schema 抽取的字段；模型外围的引擎补充版面、表单字段、页眉页脚、表格校验与引用。以 Python 库、CLI、兼容 Reducto HTTP API 的服务器及 MCP 服务器形式提供；支持 Claude、OpenAI 或经 Ollama/vLLM 接入的本地视觉模型。README 列明不支持条形码、图表与公式，速度为每页 20-50 秒。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 每个提取值附带页面上边界框级引证
-- 支持 pydantic/JSON Schema 定义字段的结构化提取
-- 提供 Reducto 兼容 API 服务器，现有集成改一个 URL 即可
-- 提供 MCP server 供 Claude、Cursor 等助手调用
+- 解析与 schema 抽取的每个值附页面上位置的词级引用
+- 兼容 Reducto HTTP API，现有集成改一个 URL 即可接入
+- 支持 Claude、OpenAI 及经 Ollama/vLLM 的本地视觉模型
+- 提供 LangChain/LlamaIndex 集成与 MCP 服务器
 
 ## 适用场景
 
-- 把发票、银行对账单、理赔表单解析为带引证的 JSON
-- 为 RAG 流程生成带页码的文档分块
-- 用自有文档和答案键构建评测集并评分不同解析器
-- 在编码助手中通过 MCP 解析本地文件
+- 将发票、银行流水、保险理赔单抽取为带引用的 JSON/CSV
+- 把 PDF 转成带页码的 Markdown 用于 RAG
+- 在本地用自有模型账号替代商业文档解析服务
+- 用自有文档和答案键构建解析器评测集
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7: **Reducto, but open source.** ReadAnyDoc is open-source document parsing for LLMs, a Reducto alternative:
 > L22: ReadAnyDoc reads every page of a PDF, scan, photo or Office file with a vision model (Claude Haiku 5.5 by default;
 > L26: form fields, headers and footers, table checks, word-level citations. It runs as a Python library or as a server
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9a85e3787ce7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1f1e0d095053` · [字段定义](../../DATASET.md)*
