@@ -2,9 +2,9 @@
 
 ⭐ 22 · Swift · 推送 2026-12-14 · [GitHub](https://github.com/lipeng0820/MO-Clean) · [官网](https://ezmodel.cloud) · 个人维护 · 中文 README
 
-**为 macOS Apple Silicon 用户提供系统故障 AI 定位诊断与本地磁盘可视化清理**
+**给 macOS Apple Silicon 用户提供系统故障 AI 诊断与磁盘清理工具**
 
-原生 Swift 6 / SwiftUI 应用，面向 macOS 15+ 与 Apple Silicon 芯片，功能覆盖系统故障只读取证采样、本地脱敏 AI 深度诊断、五道护栏的可逆安全修复、Sunburst/Treemap 双视图磁盘清理，以及免越狱 iPhone 体检与双轨空间减负。AI 部分采用可插拔设计：可经 Google Antigravity 官方 ACP 协议接入 Gemini，或使用 Gemini API、OpenAI、OpenRouter 及本地 Ollama；发送前经 PrivacyRedactor 强制脱敏。DMG 需 Apple 公证，另提供 Xcode 源码编译路径。
+原生 Swift 6 / SwiftUI 编写的 macOS 系统运维应用，功能覆盖三段式 AI 诊断闭环（只读取证采样、本地脱敏 AI 推理、可逆安全修复）、Space Lens 磁盘可视化清理（Sunburst + Treemap 双视图）以及免越狱 iPhone 体检与空间减负。AI 部分支持 Antigravity ACP、Gemini API、OpenAI、OpenRouter 及本地 Ollama，发送前强制 PII 脱敏。仅支持 macOS 15+ 与 arm64 架构，提供公证 DMG 与源码编译两种安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 三段式闭环：只读取证采样 → 本地脱敏 AI 诊断 → 五道护栏可逆修复
-- Sunburst + Treemap 双视图磁盘扫描，删除进回收站且支持一键原路径还原
-- 内置 libimobiledevice 1.4.0 免越狱 iPhone 体检与双轨清理
-- 支持 Gemini/OpenAI/OpenRouter/自定义端点/本地 Ollama 多模型接入，API Key 用 AES-256-GCM 本地保险箱存储
+- 60 秒只读取证采样 + AI 跨指标根因关联诊断
+- 五道防误删护栏 + 回收站/保险箱双重可逆回滚
+- Space Lens 磁盘双视图清理，删除项可一键还原原路径
+- 内置 libimobiledevice 的 iPhone 免越狱体检与双轨清理
 
 ## 适用场景
 
-- 定位 Mac 系统数据暴涨、SSD 写盘异常、日志风暴等故障根因
-- 可视化排查并安全清理磁盘大文件，误删可还原
-- 免越狱给 iPhone 做存储与电池健康体检并减负
-- 离线环境下用本地 Ollama 完成系统诊断
+- 定位 macOS「系统数据」暴涨与 SSD 异常写盘的根因
+- 可视化排查并安全清理磁盘大文件
+- 免越狱给 iPhone 做存储与电池健康诊断
+- 离线环境下用本地 Ollama 做系统诊断
 
 ## 场景标签
 
- · 领域:系统运维/桌面工具
+ · 领域:系统工具/macOS 运维
 
 ## 证据(README 行号)
 
 > L19: **MO-Clean（摩可灵）** 是一款专为 **macOS 15+（Apple Silicon M1 / M2 / M3 / M4）** 打造的开源原生 Swift 6 / SwiftUI 系统运维、清理与 iPhone 深度
 > L39: - **多模型平台、官方 Antigravity ACP 与离线本地 AI 全兼容**：采用左右互斥双模式极简切换——本机已安装并登录 **Google Antigravity** 时，可通过 **官方 ACP 协议（`agy a
+> L46: ## 本地磁盘可视化清理（Space Lens）
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c9e1d9888303` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3f59d945c9bd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Chipagosfinest/software-factory) · 个人维护
 
-**面向工程团队的 agent 原生软件交付研究语料库**
+**面向工程团队的 agent 原生软件交付研究资料库**
 
-一个关于 agent 原生软件交付的研究语料库，记录团队如何接入编码 agent、合并前的验证方式，以及生产环境中出现的拓扑结构。内容组织为模式中心（机制说明）、从业者档案（80 个带引用的团队记录）、周更洞察、行业全景与存档调研快照，覆盖 9 种拓扑模式、失败模式与 agent 安全主题。仓库另含参考实现，agents 可通过解析 docs/index.json 获取内容，以 MIT 许可发布，每周更新。
+一个关于 agent 原生软件交付的研究语料库：汇总 9 种拓扑模式、4 个设计维度、20+ 企业案例研究（Uber、Cloudflare、Meta、Anthropic、Stripe 等）与失败模式、agent 安全内容。按模式枢纽（机制说明）、从业者档案（80 个带引用的团队记录）、周更洞察与存档快照组织，含决策映射表与'规格→agent→验证→合并→学习'闭环说明，另提供工作参考实现。仓库 MIT 许可，agents 可解析 docs/index.json。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 9 种拓扑模式与 4 个设计维度的机制中心文档
-- 80 份带引用的从业者档案，分六类组织
-- 20+ 公司案例研究、失败模式与 agent 安全专题
-- 提供 docs/index.json 供 agent 解析，另有参考实现
+- 9 种 agent 交付拓扑模式与机制枢纽
+- 80 个从业者档案，分 6 类并带引用
+- 20+ 公司案例研究与失败模式记录
+- 提供 docs/index.json 供 agent 解析，附参考实现
 
 ## 适用场景
 
-- 决定何时采用后台 agent、编排或验证模式
-- 参考 Uber、Cloudflare、Meta 等公司的生产实践记录
-- 为编码 agent 的合并前验证设计查找机制参考
+- 团队决定是否/如何用后台 agent 处理独立任务
+- 设计 agent 产出的验证与合并流程时查阅模式与案例
+- 调研企业内 coding agent 的生产部署拓扑
 
 ## 场景标签
 
- · 领域:软件工程/知识聚合
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A research corpus on agent-native software delivery: how teams wire coding agents, what they verify before merge, an
 > L13: - Patterns — mechanism hubs
-> L60: Lookup: key numbers · glossary · project. MIT License.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e70e029f18ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7db5ef16b8f0` · [字段定义](../../DATASET.md)*

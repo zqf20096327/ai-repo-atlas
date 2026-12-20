@@ -2,15 +2,15 @@
 
 ⭐ 20 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zstech-labs/ai-native-software-maker) · [官网](https://www.workbuddy.cn/share/asset?shareCode=Uemn6IGLp8vAo3WLnDiipw&sig=ZTRPDGfmrebfr_u3) · 组织维护 · 中文 README
 
-**面向非程序员把模糊需求变成可交付软件的六阶段 AI 技能**
+**把一句模糊需求变成可交付软件的六阶段 agent 技能包**
 
-一个按 Agent Skills 开放标准打包的软件交付技能（SKILL.md + 六份参考文档），面向不会写代码的产品经理与业务人员：通过四步需求访谈、伪需求识别、流程优化，再由 AI agent 自动完成编码与五层测试（单元/集成/系统/回归/UAT），六阶段每段设用户确认门。限制：需导入支持 skills 目录或可粘贴 prompt 的 AI 工具中运行；纯 prompt 版约为完整版 12% 内容，缺少参考文档深度。
+面向不会写代码的产品经理与业务人员，将一句模糊的"我想做 X"经需求访谈、流程还原、AI 原生优化、编码测试、验收、交付六个阶段推进为可运行的软件，每阶段末设人工确认门。以 SKILL.md + references/ 目录形式分发，遵循 Agent Skills 开放标准，支持 Claude Code、GitHub Copilot、Trae、Cursor、Codex CLI 等工具目录安装；无 skills 目录的环境提供约 12% 内容的粘贴版提示词。AI 自动完成编码与测试，人工仅保留确认与 UAT 环节。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 六阶段交付流程，每阶段末设用户确认门
-- 四步访谈漏斗与伪需求识别（成本/场景/价值检验）
-- 代码与测试用例同步编写，五层测试体系与覆盖率门
-- 遵循 Agent Skills 开放标准，支持多种工具目录导入
+- 六阶段交付流程，每阶段末用户确认（staged confirmation）
+- 四步访谈漏斗与虚假需求识别（成本/场景/价值检验）
+- 五层测试体系（单元/集成/系统/回归/UAT）与测试指标报告
+- 遵循 Agent Skills 开放标准，一套目录可被多个工具读取
 
 ## 适用场景
 
-- 把业务流程口头描述变成可运行、可测试的小工具
-- 非技术用户按分层的 UAT 方式验收 AI 交付的软件
-- 在 Claude Code/Copilot/Trae 等工具中复用同一套交付方法论
+- 把手工业务流程做成可运行的小工具
+- 不会写代码但想把想法变成软件的人做需求到交付
+- 在 Claude Code 或 Copilot 中触发结构化软件交付流程
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L16: > **You think, I do.** — an end-to-end AI-native software delivery skill.
-> L34: - Stages 4–5 coded and tested automatically by the AI agent, with test scripts written to disk and repeatable; huma
-> L123: Follows the Agent Skills open standard, so any tool that reads `SKILL.md` + `references/` works the same way.
+> L3: **Who it's for:** product managers and business people who can't code, but have a real process they want turned into
+> L5: **What it solves:** turns one vague sentence — "I want to build X" — into running, tested, shippable software.
+> L24: - A six-stage delivery workflow with user confirmation at the end of every stage (staged confirmation)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `eb55a147b22c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4598ff6ca961` · [字段定义](../../DATASET.md)*

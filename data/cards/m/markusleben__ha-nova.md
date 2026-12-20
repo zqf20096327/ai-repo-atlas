@@ -2,9 +2,9 @@
 
 ⭐ 20 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/markusleben/ha-nova) · [官网](https://hanova.app) · 个人维护
 
-**让 Claude/ChatGPT 等 AI 应用安全操控 Home Assistant 的本地桥接层**
+**让 Claude/ChatGPT 等 AI 安全操控 Home Assistant 的桥接工具**
 
-运行在用户电脑或 Home Assistant 上的桥接程序：把 Claude Code、Claude Desktop、Codex、OpenCode、ChatGPT 等连接到 Home Assistant，让用户以自然语言查询与操控智能家居。核心机制是分级安全：日常动作直接执行并事后校验，其余改动先出示前后对照预览，开锁/撤防/删除需电脑窗口、手机 Companion 应用或四位数字码确认；删除前保存副本，支持 revert 回滚。每台设备独立配对，Relay 登录凭据不进入 AI，本地模式无云端中转。提供一条命令的安装器与演示房屋体验。
+HA NOVA 在 AI 应用与 Home Assistant 之间提供一层安全连接：简单操作（如关灯）即时执行并事后核查，解锁、开门、关警报、删除等高风险变更需用户在本机窗口、NOVA 页面或手机上一键确认。每个设备独立配对（六位/四位码，10 分钟有效），可随时在 NOVA 页面切断。提供安装器一条命令完成配置，支持自动化检查（40+ 规则）、仪表盘构建带回滚、Zigbee/Matter/Z-Wave 设备配对辅助。README 自述项目尚在早期、快速发展。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 改动分级确认：日常动作直执行，开锁/撤防/删除需窗口/手机/数字码确认
-- 删除与整体替换前自动保存副本，支持 revert 与按名恢复
-- 按 40+ 规则检查自动化，可解释触发失败原因与设备配置
-- 每设备独立配对，Relay 凭据对 AI 不可见，无云端中转与遥测
+- 高风险变更（解锁/开门/删除）需手机或窗口一键确认，拒绝关闭锁的集成等操作
+- 自动化检查器覆盖 40+ 规则，找出冲突与永不触发的触发器
+- 每个设备独立配对连接，可在 NOVA 页面随时切断
+- 支持 Claude Code、Claude Desktop、Codex、OpenCode 等多个客户端
 
 ## 适用场景
 
-- 用 Claude 或 ChatGPT 对话查询和操控家里的 Home Assistant 设备
-- 让 AI 生成/修改自动化与仪表盘，并在保存前人工确认
-- 排查自动化冲突、触发失败和传感器更换迁移
+- 用一句话让 AI 创建并预览 Home Assistant 自动化
+- 解锁前门等敏感操作由手机确认后执行
+- 检查自动化配置问题、备份与更新准备情况
+- 辅助配对 Zigbee/Matter/Z-Wave 新设备并归入房间
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11:  Connect your AI to Home Assistant. Simple things run right away. Other changes show a preview first. Unlocks, the 
+> L11:  Connect your AI to Home Assistant. Simple things run right away. Other changes show a preview first. Unlocks, open
 > L15:  Works with Claude Code · Claude Desktop · Codex · OpenCode · Google Antigravity · Hermes Agent (preview)
-> L16:  and in Claude (also on your phone) and ChatGPT on the web, on a computer, with the NOVA Relay App
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `dd69e715a74b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a1a5397927b1` · [字段定义](../../DATASET.md)*

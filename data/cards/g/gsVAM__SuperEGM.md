@@ -1,10 +1,10 @@
 # gsVAM/SuperEGM
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gsVAM/SuperEGM) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/gsVAM/SuperEGM) · 个人维护
 
-**把 Claude Code 变成 AI 工程团队的插件：从创意到可合并 PR**
+**把 Claude Code 变成 AI 工程团队的插件：从想法到待合并 PR**
 
-SuperEGM 是一个 Claude Code 插件，将仓库中的开发流程组织为多 agent 协作：头脑风暴产出书面 spec，由无上下文的隔离 reviewer 会话审查，拆分为 GitHub issue，并由各自独立分支上的 builder 以测试优先方式并行开发、各自开 PR；每个 PR 再由 foreman 会话对照 spec 与 CI 复审。设计上区分长记忆的 elephant 会话与零上下文的 goldfish 会话，调度记录带隔离证据，人类是唯一可执行合并的角色。要求 Claude Code、git、gh CLI、python3 及带 CI 的自有仓库。
+一个 Claude Code 插件，在用户自己的 GitHub 仓库内组织多个 agent 协作：先与用户头脑风暴形成书面 spec，由未见过对话的隔离 reviewer 多轮评审并按 sha256 冻结，再为每个工作单元生成 GitHub issue，多个 builder 各自分支、测试先行、以 SuperEGM GitHub App 身份并行开发并开 PR，PR 经 foreman 复查与 CI 验证后交用户合并。工作流含 judge 裁决、stale 指令清理、追踪树与事后复盘。依赖 Claude Code、git、gh CLI 与 python3；合并始终只能由人执行。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ SuperEGM 是一个 Claude Code 插件，将仓库中的开发流程组织为多 
 
 ## 能力要点
 
-- elephant/goldfish 双会话机制：长记忆会话与零上下文审查/构建会话分离
-- 隔离以记录而非假设：dispatch 记录 goldfish 报告的上下文暴露状态
-- 仓库规则文件按 blob sha 冻结并在每次调度中记录版本
-- 仓库 ruleset 限制所有 agent 身份不得触碰基础分支，仅人类可合并
+- elephant（长记忆主会话）+ goldfish（隔离 fresh agent）的分工机制
+- spec 评审冻结于 sha256，builder 须在 base 分支字节一致时才启动
+- builder 以 GitHub App 身份提交、一小时 token、删除或削弱测试为 high finding
+- 可选 GPT reviewer/judge 与 Claude 并列，避免单一厂商自证
 
 ## 适用场景
 
-- 在个人 GitHub 仓库中用多 agent 流水线从想法走到可审查 PR
-- 让无上下文的独立会话审查 AI 产出的设计文档
-- 并行处理拆分后的多个工作单元并逐一复审
+- 在个人或团队 GitHub 仓库中并行推进多个测试先行的工作单元
+- 让隔离评审 agent 对 AI 生成的代码做二次检查后再合并
+-  overnight 留守模式下让 judge 代答问题、次日醒来合并 PR
 
 ## 场景标签
 
-`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11:  A Claude Code plugin
 > L16: SuperEGM turns Claude Code into a small, disciplined software team that works in your GitHub repository. You descri
-> L22: **You need** Claude Code, `git`, the GitHub CLI (`gh`) logged in, `python3`, and a GitHub repository you own with C
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `b298a62bddaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9d8d633a08da` · [字段定义](../../DATASET.md)*

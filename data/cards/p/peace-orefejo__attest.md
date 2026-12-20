@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
 
-**基于工具真实输出的 AI agent 评测库，逐条核验答案声明**
+**给 AI Agent 评测库：逐条核验回答是否有工具证据支撑**
 
-Python 评测库（pip 包 agent-attest），面向开发 AI agent 的开发者：读取一次运行的轨迹（用户提问、工具调用与返回、最终答案），将答案拆分为单条声明并对照工具真实输出核验，检查编造事实、工具误用、隐藏指令注入与偏离任务四类问题，输出带误差区间的分数。评测模型可选 Anthropic/OpenAI/Gemini，判定被约束为单条声明对单条证据，不看 agent 叙述。只读设计，不运行用户工具；确定性策略规则可完全离线。
+Python 库与 CLI，针对使用工具的 Agent 运行记录（含问题、每次工具调用与返回、最终答案）做核验：检查每条声明是否被工具输出支撑、工具调用是否越权与错误是否处理、工具输出是否夹带注入指令、行为是否偏离系统提示，输出 pass/review/block 判定与 JSON 结果；评分器仅见声明与证据、不见推理过程，stats 子命令以 95% 置信区间报告通过率。区分于整体式 LLM judge 打分。限制：信任被记录的运行真实且完整。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ Python 评测库（pip 包 agent-attest），面向开发 AI agent 的开发者�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 逐条声明对照工具真实输出的证据核验
-- 四项检查：编造事实、工具使用、提示注入、任务偏离
-- 分数附带误差区间，区分真实改进与随机噪声
-- 只读设计：不运行工具、不调用 agent，仅评测需 API key
+- 逐声明对照记录的工具输出做核验，评分器不接触 Agent 推理过程
+- 五类检查：忠实性、工具使用、提示注入、角色遵守、项目策略
+- attest stats 以 95% 置信区间将通过次数转换为通过率
+- 支持 LangGraph 与 Haystack 运行记录转换，并提供代码评审检查模式
 
 ## 适用场景
 
-- 评测 agent 回答是否与工具实际返回一致
-- 检测数据中的隐藏指令注入是否影响了 agent
-- 在 CI/自动化中用 --json 输出做自动评分
+- 上线前核验 Agent 回答中的细节是否被工具输出支撑
+- 扫描工具输出中隐藏的提示注入指令是否被执行
+- 对比不同版本 Agent 的改进是否超出统计噪声
+- 过滤 AI 代码评审输出，只保留值得展示的发现
 
 ## 场景标签
 
-`模型评测` `LLM 可观测性` · 领域:评测与运维
+`模型评测` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **A reality-checker for AI agents.** It grades an agent's answer against what its tools
-> L21: attest takes the opposite approach: **never trust what the agent says it did — check it
-> L43: It also gives you a score **with error bars**, so you can tell a real improvement from
+> L16: attest is an open-source Python library and CLI for **AI agent evaluation**. It checks a
+> L20: maps to a pass, review or block verdict, and every command prints JSON.
+> L73: `attest stats` turns a pass count into a rate with a 95% confidence interval, so you can tell a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `789ac898573a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7049b70c5d1` · [字段定义](../../DATASET.md)*

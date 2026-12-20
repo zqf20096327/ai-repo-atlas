@@ -2,9 +2,9 @@
 
 ⭐ 20 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/danexpo/chinook) · 个人维护
 
-**面向 V100/RX 6900 XT 的投机解码 LLM 推理引擎**
+**面向旧款 NVIDIA/AMD 显卡的推测解码 LLM 推理引擎**
 
-针对二手 Tesla V100（CUDA sm_70）与 Radeon RX 6900 XT（ROCm HIP gfx1030）的推理引擎，兼容 llama-server 接口，直接读取标准 GGUF 文件，零转换运行 Qwen、Gemma、GLM 等多类模型。机制上内置投机解码（MTP、6-gram lookup、DFlash2 block drafting），支持单卡、双卡张量/专家并行与多节点分段，声称与 stock llama.cpp 100% greedy 一致。多用户场景提供多 slot 服务、host-RAM 状态快照与 CPU 视觉编码。
+以 llama-server 兼容替换形式提供的本地 LLM 推理引擎：读取标准 GGUF 文件，内置推测解码（MTP、6-gram lookup、符号重构草稿）与手写 CUDA/HIP 内核，README 称在 Tesla V100、RX 6900 XT、GTX 1080 Ti 等旧卡上获得无损贪心输出。提供 OpenAI/Anthropic 兼容 API、LoRA 加载、多槽并发服务、双卡张量/专家并行、NVMe 重启持久化与 host-RAM 视觉编码缓存。硬件支持以表格列明 Verified 与 Experimental 两级状态。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- drop-in llama-server 替代，读取标准 GGUF 并自动分发模型
-- 内置投机解码：bundled MTP、6-gram lookup、Q8 DFlash2
-- 单一代码库覆盖 NVIDIA Volta/Pascal 与 AMD RDNA2
-- 多 slot 服务、host-RAM 提示恢复与 CPU 视觉（0 GiB VRAM mmproj）
+- 兼容 llama-server 的 OpenAI/Anthropic API 与 GGUF/LoRA 加载
+- 内置 MTP、6-gram lookup、符号重构与 DFlash2 多种推测解码机制
+- 同一代码库覆盖 NVIDIA Volta/Pascal 与 AMD RDNA2/3/4
+- 多槽并发、1M 级上下文槽位与 NVMe 冷重启恢复
 
 ## 适用场景
 
-- 在 V100/RX 6900 XT 上本地运行 GGUF 大模型
-- 为多用户或 coding-agent 工作负载提供本地推理端点
-- 混合 NVIDIA/AMD 显卡机器共用一个本地推理服务
+- 在二手 V100 / RX 6900 XT 上本地跑 Qwen、Gemma 等 GGUF 模型
+- 为本地编码 agent 提供多槽并发推理服务端
+- 双卡组机跑超模型权重的 MoE 推理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L12:  A drop-in <code>llama-server</code> replacement for standard GGUF models supporting zero-flag auto-configuration, 
-> L25: - **Drop-in `llama-server` replacement:** Speaks the same OpenAI and Anthropic APIs with Jinja tool calling and mul
-> L28: - **One unified codebase across NVIDIA and AMD:** Over **97% shared** across NVIDIA Volta (`sm_70`), AMD RDNA2 (`gf
+> L24: Older workhorse GPUs like used **Tesla V100 32GB** and **Radeon RX 6900 XT 16GB** cards still pack serious memory b
+> L31: ## Supported Hardware
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4fa9de792943` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9ccbf05ec796` · [字段定义](../../DATASET.md)*

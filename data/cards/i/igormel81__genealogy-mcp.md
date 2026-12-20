@@ -1,45 +1,46 @@
 # igormel81/genealogy-mcp
 
-⭐ 20 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/igormel81/genealogy-mcp) · [官网](https://github.com/igormel81/genealogy-mcp#readme) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/igormel81/genealogy-mcp) · [官网](https://github.com/igormel81/genealogy-mcp#readme) · 个人维护
 
-**把 AI 助手变成家谱研究者的 MCP 工具包**
+**把任意 MCP 助手变成家谱研究员的工具集：档案检索+GEDCOM 编辑**
 
-一个 MCP 服务器，为支持 MCP 的 AI 助手提供家谱研究能力：收录 179 个档案与数据库的检索指南，提供 31 个工具，覆盖姓名变体与 9 种转写系统、儒略/希伯来/法国共和历、教会节日日期、教堂斯拉夫语数字、三种语言亲属关系与 DNA 共享度推算、GEDCOM 树审计与原地编辑（先预览后写入并保留副本），并可与 gene-archive 家族网站集成实现经校验的编辑、git 提交与站点重建。研究项目与日志保存在本地。安装依赖 uv/uvx，支持 Docker。
+一个 MCP 服务器，为 Claude、ChatGPT、Cursor 等 MCP 兼容助手提供家谱研究能力：收录 187 个覆盖 55 国的档案馆与数据库及其检索方法，提供 31 个工具（姓名变体与 9 种转写系统、儒略/希伯来/法国共和历、教堂斯拉夫数字、三种语言的亲属称谓、DNA 共享 cM 推断、证据核查规则、树审计）。可直接读取并原位编辑 MyHeritage/Ancestry/Gramps 等导出的 .ged 文件（改动前预览、保留副本），或对接 gene-archive 家族站点（校验、git 提交、重建站点）。本地运行，仅在执行在线搜索时访问对应站点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 179 个跨 55 国档案数据库的检索指南与访问指引
-- 31 个工具：姓名转写、历史历法、亲属关系、DNA、证据核查、树审计
-- GEDCOM 原地编辑：仅改变更行、保留字节级副本、先预览后写入
-- 与 gene-archive 站点集成，编辑经校验并提交 git、重建站点
+- 187 个档案馆/数据库与检索指南，覆盖 55 国
+- 31 个工具：姓名转写、旧历法、教会历日期、DNA 亲属推断
+- GEDCOM 原位编辑：仅改变动行、改动前预览、自动备份
+- 研究项目记忆：来源引文、线索与搜索日志持久化
 
 ## 适用场景
 
-- 让 Claude Desktop 等助手按国家与年代定位祖先档案
-- 审计与修正 MyHeritage/Ancestry/Gramps 导出的 GEDCOM 家谱树
-- 解读旧历法日期与教堂斯拉夫语数字记录
-- 管理带引用与检索日志的家谱研究项目
+- 让 AI 助手规划在哪里、如何查找某位祖先的记录
+- 审计从 Ancestry/Gramps 导出的家谱树并生成待办清单
+- 解读旧文献中的教会历日期与教会斯拉夫数字
+- 把研究成果写回自己的 GEDCOM 家族树文件
 
 ## 场景标签
 
- · 领域:家谱研究/工具
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L11: An MCP server that turns Claude, ChatGPT, Cursor or any MCP-capable assistant into a
-> L28: - **31 tools** for the real work of a genealogist: name variants and 9 transliteration systems, Daitch–Mokotoff,
+> L13: An MCP server that turns Claude, ChatGPT, Cursor or any MCP-capable assistant into a
+> L30: - **31 tools** for the real work of a genealogist: name variants and 9 transliteration systems, Daitch–Mokotoff,
+> L41: - **Any assistant:** Claude Desktop (one-click install), Claude Code, ChatGPT, Cursor, VS Code, Windsurf, Cline.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `08674a677edb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e50f3b145347` · [字段定义](../../DATASET.md)*

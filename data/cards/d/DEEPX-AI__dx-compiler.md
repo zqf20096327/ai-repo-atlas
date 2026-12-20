@@ -2,9 +2,9 @@
 
 ⭐ 24 · Shell · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/DEEPX-AI/dx-compiler) · [官网](https://developer.deepx.ai/tech-docs/) · 组织维护
 
-**DEEPX NPU 编译器：将 ONNX 模型转为 DX-M1 等 NPU 的 .dxnn 二进制**
+**面向 DEEPX NPU 开发者的 ONNX 到 .dxnn 模型编译器**
 
-DEEPX DXNN SDK 的编译器组件（DX-COM），运行在 x86_64 Linux 主机上，将 ONNX 模型转换为面向 DEEPX NPU（如 DX-M1）优化的 .dxnn 二进制，支持 INT8 量化。安装方式包括 curl 一键脚本（自动创建 venv 并安装 PyPI 上的 dx-com 包与 dxcom 命令）、仓库本地 install.sh 与 Docker 镜像两条路径；依赖含 torch 与 onnxruntime，首次安装下载量达数 GB。操作系统覆盖 Ubuntu 20.04–26.04、Fedora 42-45、RHEL 9-10 与 CentOS Stream 9-10。
+DXNN SDK 的编译器组件：读取 ONNX 模型，执行 INT8 量化并编译为可在 DEEPX NPU（如 DX-M1）上由 DX-RT 运行的 .dxnn 文件。提供 dxcom CLI 与 dx_com.compile() Python API 两种入口，支持单输入与多输入模型；量化精度不足时可配合 Q-Master 做量化感知训练，并可导出 HTML 编译报告。仅支持 x86_64 主机，需 DX-RT v3.5.0 以上运行产物。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DEEPX DXNN SDK 的编译器组件（DX-COM），运行在 x86_64 Linux 主机上
 
 ## 能力要点
 
-- 将 ONNX 模型转换为 DEEPX NPU 专用的 .dxnn 优化二进制（含 INT8 量化）
-- curl 一键安装脚本：自动建 venv、链接 dxcom 命令到 PATH，支持版本与路径环境变量
-- 支持 x86_64 架构与 Debian/Fedora/RHEL/CentOS 系发行版
-- 提供本地安装与 Docker 镜像两种部署路径
+- ONNX 模型 INT8 量化并编译为 .dxnn 二进制
+- CLI（dxcom）与 Python API（dx_com.compile）两种使用方式
+- Q-Master 量化感知训练用于精度恢复
+- --export_html 生成自包含编译报告
 
 ## 适用场景
 
-- 在 x86_64 主机上把 ONNX 模型编译为 DEEPX NPU 可执行的 .dxnn 二进制
-- 作为 DXNN SDK（DX-AS）工具链的一部分搭建 NPU 开发环境
-- 团队共享机器上以系统路径做系统级安装
+- 把训练好的 ONNX 模型部署到 DEEPX DX-M1 等 NPU 上
+- 为边缘设备推理做 INT8 量化
+- 用 Python API 把模型编译集成进自动化流水线
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L14:  - Must be installed on the Host machine that will perform the compilation (converting) of ONNX models to our propr
-> L17:  - DX-COM: Converts ONNX models into highly optimized, NPU-ready binaries.
+> L10: DX-Compiler provides **DX-COM**, the compiler of the DXNN® SDK. It quantizes an ONNX model to INT8 and
+> L11: compiles it into a `.dxnn` file that DX-RT runs on any DEEPX NPU. It is the host-side part of
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `434f405dcf44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f69c3ac3ef83` · [字段定义](../../DATASET.md)*

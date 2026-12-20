@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/currents-dev/currents-mcp) · [官网](https://currents.dev) · 组织维护
 
-**让 AI 编码 agent 读取 CI 测试结果的 MCP 服务器**
+**把 CI 测试结果接入 AI 编码代理的 MCP 服务器**
 
-Currents 官方的 MCP Server，把 Currents CI 测试平台的能力暴露给 Cursor、Claude Code、GitHub Copilot 等编码 agent：查询运行、spec 文件与单测结果，聚合错误趋势与性能指标，管理隔离规则与 webhook，从失败测试生成含错误、步骤与 trace 证据的修复上下文，并可创建 Jira 工单与共享证据链接。附 3 个多步工作流 Skills。支持 stdio 本地运行（npx）、托管 HTTP 端点与 Docker 自托管，需 Currents API key。
+Currents 平台的 MCP 服务器，让 Cursor、Claude 等 AI 编码工具直接读取 Currents 仪表盘中的 CI 测试数据：提供约 50 个工具，覆盖查询运行/测试结果、错误趋势与性能指标、管理隔离规则与 webhook、读取失败上下文与证据（截图/视频/trace），以及 Jira/Slack/Linear 集成操作。另以 MCP resource 形式发布 3 个多步骤工作流技能（修失败测试、收集证据等）。支持本地 stdio 与托管 HTTP 两种接入方式，需 Currents API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Currents 官方的 MCP Server，把 Currents CI 测试平台的能力暴露给 C
 
 ## 能力要点
 
-- 40+ MCP 工具覆盖运行查询、错误分析、隔离规则、webhook、Jira 集成
-- 失败测试上下文工具返回错误、步骤与文件，供 agent 修复
-- 3 个 agent Skills（修复失败测试、收集证据、浏览器取证），以 MCP resource 发布
-- 支持 stdio 本地运行、托管 HTTP 端点与 Docker 自托管
+- 约 50 个 MCP 工具覆盖运行查询、失败上下文、证据获取与设置管理
+- 3 个 agent 技能（fix-failing-tests / collect-evidence / browser-evidence）以 MCP resource 发布
+- 支持本地 stdio 与托管 Streamable HTTP 端点两种传输方式
+- 与 Jira、Slack、Linear 的组织集成可通过工具读写
 
 ## 适用场景
 
-- 在编辑器内让 AI agent 诊断并修复 CI 中失败的测试
-- 让 agent 基于真实执行数据分析 flaky 测试与错误趋势
-- 通过 agent 编程式管理隔离规则、webhook 与项目设置
+- 让编码代理基于真实 CI 测试输出定位并修复失败测试
+- 在编辑器内查询测试套件的错误趋势与性能指标
+- 通过代理创建共享链接或 Jira 工单，分享失败证据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/测试基础设施
 
 ## 证据(README 行号)
 
 > L5: Give your AI coding agents full visibility into your CI test results. The Currents MCP Server connects tools like Cu
-> L107: claude mcp add --transport stdio currents --env CURRENTS_API_KEY=<KEY> -- npx -y @currents/mcp
-> L141: In addition to the local stdio transport above, the same server can run as a hosted
+> L7: - Query runs, spec files, and individual test results from CI
+> L12: Install MCP Server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `765cd2be3816` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7862cf3e15dc` · [字段定义](../../DATASET.md)*

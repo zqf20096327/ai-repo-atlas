@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/merakeen/gitmeup) · [官网](https://pypi.org/project/gitmeup/) · 个人维护
 
-**开发者 CLI：用 Gemini 将 git 变更整理为原子提交命令**
+**面向开发者的 CLI：用 Gemini 将 git 改动生成原子化提交命令**
 
-面向开发者的命令行工具：收集 git status 与 git diff 上下文（排除图片、lockfile、压缩产物以控制 token），发送给 Gemini（默认 gemini-2.5-flash-lite，经 google-genai 接入，需 API key），返回按 Conventional Commits 1.0.0 规范分批的 git add / git commit 命令计划。默认 dry-run 不执行，需 --apply 才运行；不生成任何 push 或远程操作，执行前校验提交头格式并规范路径引号与大小写。通过 PyPI 安装，支持 ~/.gitmeup.env 与环境变量配置。
+gitmeup 是一个 Python CLI 工具：聚合 git diff/status 上下文（排除图片、锁文件、压缩产物以防止 token 耗尽），发送给 Gemini 生成符合 Conventional Commits 1.0.0 的分批 git add/rm/mv 与 git commit 命令。默认 dry-run 只展示命令计划，需 --apply 显式执行；从不生成 git push。提供严格路径引号处理、路径大小写自动纠正、commit 头校验、范围限定到指定文件等安全机制。支持 env 文件、环境变量与 CLI 参数三种方式配置 API key 与模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- LLM 将变更分组为原子语义提交并生成 git add/commit 命令
-- 默认 dry-run 模式，--apply 显式执行，不执行任何 push
-- 上下文清洗：排除图片、lockfile、压缩资产以控制 token
-- Conventional Commits 头格式校验与 POSIX 严格路径引号
+- 将改动分组为原子化语义批次并生成 Conventional Commits 命令
+- 默认 dry-run 模式，--apply 才执行，从不输出 git push
+- 排除图片/锁文件等高噪声内容防止 token 耗尽
+- 支持按文件限定范围，校验器拒绝越界命令
 
 ## 适用场景
 
-- 复杂变更后自动拆分为多个语义化原子提交
-- 按 Conventional Commits 规范生成提交信息
-- 处理含空格/特殊字符路径的暂存命令生成
+- 复杂改动需要拆分成多个语义化提交时减少手工整理
+- 为包含空格或特殊字符的文件路径安全生成 git add 命令
+- 团队要求提交信息遵循 Conventional Commits 规范
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: `gitmeup` leverages popular LLMs to organize changes into atomic, semantic batches, and generates precise `git add` 
-> L41: This sanitized context is transmitted to an LLM model _(default: Gemini)_, which returns a single code block contai
-> L44: - Corresponding `git commit -m "..."` commands following the Conventional Commits specification.
+> L9: > It is designed for strict safety: it runs in **dry-run mode by default**, never pushes to remotes, and handles com
+> L74: `gitmeup` interacts with Google Gemini via `google-genai`. It needs:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `17b627b3a32c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b1ca2a616924` · [字段定义](../../DATASET.md)*

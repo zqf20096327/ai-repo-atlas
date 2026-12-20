@@ -1,10 +1,10 @@
 # hodgemann/mondo-music-video
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/hodgemann/mondo-music-video) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/hodgemann/mondo-music-video) · 组织维护
 
-**把歌曲转成完整音乐视频的应用：节拍感知规划+LLM 写提示词+渲染合成**
+**把歌曲渲染成音乐视频的分镜与组装工作室**
 
-面向创作者的音乐视频生成应用：分析上传歌曲的节拍、能量与段落，由 seeded planner 生成四种蒙太奇语法分镜；LLM 负责撰写视觉提示词并由 GPU Laya 审查，随后通过 ComfyUI（本地工作流或官方 Comfy SDK 代理）或付费 API 渲染，最终按帧对齐剪辑并还原原曲音频。支持演员舞蹈、口型同步、乐器演奏、OAP/OPP 演员/道具包、Worlds 设定库与歌词字幕。用户需自备模型、媒体与 API key，模型权重与第三方商业软件不随附。可通过具备终端权限的编码 agent 安装，提供 MCP 工具。
+读取上传的歌曲，检测节拍、下拍、能量与段落，由种子规划器生成蒙太奇段落与镜头时序；LLM 写手据导演指示撰写视觉提示词，Laya 逐段审核后交渲染器出片，最后按精确帧裁剪拼接并还原原曲音频。渲染支持本地模型或托管 API（用户自备 key），一次仅运行一个生产任务，含取消、日志与中断恢复；提供 CLI 引导的 Agent 安装访谈、MCP 工具与 OAP/OPP 协议。模型权重与第三方商业软件不随包分发。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 节拍/能量/段落检测驱动四种蒙太奇语法分镜规划
-- LLM 撰写提示词 + 渲染前后双重质量检查与重试机制
-- Open Actor/Prop Protocol 演员道具包与 Worlds 世界观设定
-- 本地 ComfyUI/Comfy SDK 或付费 API 渲染，帧精确合成还原原曲
+- 节拍感知的四套蒙太奇语法（按段落能量选择视觉结构）
+- OAP/OPP 协议实现参考图一致的角色与道具，含签名导入审核
+- 分层创作控制：自定义视觉词表、Strict Director 模式、Laya 与语义导演评审、prompts-only 工作流
+- 像素级出片检查：静帧/边框回写、本地渲染免费重投，付费渲染不自动重投
 
 ## 适用场景
 
-- 把一首歌自动生成带节拍驱动剪辑的完整音乐视频
-- 用一致的参考图演员和道具制作系列视频
-- 维护共享世界观（Worlds）保持多支视频设定统一
+- 把自己的歌曲做成带节拍剪辑的音乐视频
+- 用参考图角色生成会跳舞、演奏乐器的演员画面
+- 只生成并手工打磨提示词，再决定是否付费渲染
+- 在 RunPod GPU 实例上部署并验证首条视频
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`提示工程` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L50: Turn your song into a complete music video. Mondo listens to the track, detects
-> L53: shots. An LLM writer develops the visuals from your direction, style and cast;
+> L52: Turn your song into a complete music video. Mondo listens to the track, detects
+> L55: shots. An LLM writer develops the visuals from your direction, style and cast;
+> L75: Use local models or supported API providers. One production runs at a time,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `2c8b8ba9230c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1dd88397d35d` · [字段定义](../../DATASET.md)*

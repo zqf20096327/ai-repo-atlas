@@ -2,17 +2,17 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/toniantunovi/lucidshark) · [官网](https://lucidshark.com) · 个人维护
 
-**给 AI 辅助开发团队的本地一体化代码质量门禁工具**
+**AI 生成代码的本地质量门禁工具，集成 MCP 供 AI agent 调用**
 
-面向 AI agent 写生产代码场景的统一质量检查管道：将 lint、类型检查、格式化、安全扫描（SAST/SCA/IaC/容器）、测试、覆盖率与重复检测聚合在一个 CLI 中，支持 14 种语言，结果归一化为统一格式。默认严格模式，缺失工具即报错；部分安全与检查工具可自动下载。默认增量扫描未提交变更。以独立二进制分发，通过 lucidshark.yml 做配置即代码，MCP 集成 Claude Code 使 agent 可直接消费结构化反馈，并生成 git 内提交的 QUALITY.md 质量看板。
+本地运行的统一代码质量检查管道，覆盖 linting、类型检查、格式化、安全（SAST/SCA/IaC/容器）、测试、覆盖率与重复代码检测，支持 14 种语言，结果归一化为 JSON/SARIF 等格式。通过 MCP 服务器与 Claude Code、Cursor、Windsurf 集成，并为 Aider 提供 lint hook，输出供 AI agent 直接处理的 --format ai 格式。采用配置即代码（lucidshark.yml）、增量扫描与下载校验（SHA-256 与构建来源证明）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 聚合 lint/类型/格式化/安全/测试/覆盖率/重复检测为单一 CLI，覆盖 14 种语言
-- MCP 集成 Claude Code，输出 AI agent 可直接执行的结构化反馈
-- 默认增量扫描未提交变更，严格模式下工具缺失即失败
-- 生成 QUALITY.md 质量看板（健康分、趋势图），无需服务器或 SaaS
+- 单一管道覆盖 lint/类型/安全/测试/覆盖率/重复检测等域
+- MCP 服务器与 Claude Code/Cursor/Windsurf 集成，Aider 走 lint hook
+- 本地优先：无服务器无 SaaS 账号，本机与 CI 结果一致
+- 所有下载工具经 SHA-256 固定校验并附构建来源证明
 
 ## 适用场景
 
-- 让写代码的 AI agent 拿到结构化质量反馈自动修复问题
-- 本地与 CI 使用同一套配置做统一质量门禁
-- 跟踪仓库质量趋势并提交质量报告到 git
+- 在 AI agent 写完代码后自动跑质量门禁再让它修复
+- 用一套工具替代多个独立 linter 与安全扫描器配置
+- 在 CI 中生成 QUALITY.md 质量看板并跟踪趋势
 
 ## 场景标签
 
- · 领域:开发者工具/代码质量
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: AI writes code → LucidShark checks → AI fixes → repeat
-> L22: - **AI-native** - MCP integration with Claude Code. Structured feedback that AI agents can act on directly.
-> L24: - **Unified pipeline** - Linting, type checking, formatting, security (SAST/SCA/IaC), tests, coverage, and duplicat
+> L13: **The quality gate for agentic engineering.** As AI agents increasingly write production code, LucidShark ensures h
+> L23: - **AI-native** - MCP integration with Claude Code, Cursor and Windsurf, plus a lint hook for Aider. Structured fee
+> L25: - **Unified pipeline** - Linting, type checking, formatting, security (SAST/SCA/IaC), tests, coverage, and duplicat
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2e9aa876d00e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d6f320ad77f3` · [字段定义](../../DATASET.md)*

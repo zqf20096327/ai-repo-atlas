@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mrsachindixit/agentixit) · [官网](sachindixit.co.in) · 个人维护
 
-**面向在职工程师的 Agentic AI 教学笔记与可运行代码配套模块**
+**面向在职工程师的 Agentic AI 教材与本地可运行示例集**
 
-以教材形式组织的 Agentic AI 教学模块，覆盖 LLM 基础、提示工程、工具调用、RAG、记忆、多智能体系统与生产化议题（安全、评估、企业协议）。概念章节与编号的独立代码模块一一映射，示例代码经协作者简化，默认通过 Ollama 使用本地 LLM 以避免云端依赖。正文采用 CC BY-NC-SA 4.0，代码采用 MIT 许可；作者自述读者需具备基础构件的先验理解。
+以文本为主的 Agentic AI 教学模块：约 1.2 万字教材（5 部分、48 张图）配 104 个可运行脚本、3 个结业项目与 41 个测试，按 8 个递进模块组织，覆盖 LLM 基础、RAG、LangChain/LangGraph/DSPy 框架、生产部署与安全评估、MCP/A2A 协议。代码示例经简化保持自包含，默认通过 Ollama 使用本地 LLM，无需 API key。文本采用 CC BY-NC-SA 4.0 许可，代码为 MIT。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 概念章节与 code/ 下模块化示例代码直接映射
-- 默认经 Ollama 使用本地 LLM，避免云依赖
-- 正文 CC BY-NC-SA 4.0、代码 MIT 的分立许可
-- 附带多篇提示工程与推理综述论文引用
+- 约 1.2 万字教材与 48 张图表
+- 104 个自包含脚本、3 个结业项目、41 个测试
+- 默认经 Ollama 运行本地 LLM，无需 API key
+- 覆盖 LangChain、LangGraph、DSPy、LlamaIndex、MCP、A2A
 
 ## 适用场景
 
-- 作为在职工程师学习 Agentic AI 概念的教材
-- 本地运行模块化示例理解工具调用与多智能体
-- 教学中结合论文深入理解提示工程原理
+- 系统学习 Agentic AI 概念并配合代码练习
+- 在本地环境无云依赖地运行示例代码
+- 了解 RAG、安全评估、MCP/A2A 等工程化主题
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: This is a practical textbook-style guide for building production-ready AI agents.
-> L21: The content below is a structured textbook-style guide: concepts, diagrams, design patterns, and production trade-o
-> L75: In this course, we use **local LLMs via Ollama** to avoid cloud dependencies. Most of the code demos show only the 
+> L1: # Agentic AI — Full Textbook & 100+ Runnable Local Examples
+> L6: *Local-first with **Ollama** (no API keys required) · **Python 3.9+** · **LangChain** · **LangGraph** · **DSPy** · *
+> L29: I started teaching engineers about agentic AI. Over the period I realized that teaching practicing programmers abou
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `13f791c6fb20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `652f69efa49a` · [字段定义](../../DATASET.md)*

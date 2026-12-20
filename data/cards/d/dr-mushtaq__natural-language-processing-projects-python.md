@@ -2,9 +2,9 @@
 
 ⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dr-mushtaq/natural-language-processing-projects-python) · [官网](https://coursesteach.com) · 个人维护
 
-**Python NLP 从入门到进阶的课程与实操清单**
+**面向学生与研究者的 Python NLP 分级课程教程集**
 
-开源 NLP 学习仓库：以课程结构（分类与向量空间、概率模型、序列模型）按周组织教学内容，条目覆盖情感分析、朴素贝叶斯、向量空间模型、隐马尔可夫与 Viterbi、n-gram 语言模型、CBOW 词嵌入、RNN/LSTM/GRU 等主题，每个条目关联视频讲解与 Colab 代码实现，含作业与小型项目（如推文情感分析、Gradio 影评分类器）。面向学生、研究者与 AI 学习者，通过 Fork、贡献与赞助参与。
+开源 NLP 学习课程仓库，按基础→中级→专家的学习路径组织，内容覆盖文本预处理、逻辑回归与朴素贝叶斯情感分析、向量空间模型、n-gram 语言模型、词嵌入与 CBOW、RNN/LSTM/GRU 与 Transformer 等主题；每章以教程表格形式列出视频、讲义 notebook 与 Colab 实现链接，并包含小项目与作业（如 Gradio 电影评论情感分类器）。面向学生、研究人员与数据科学爱好者，通过 Fork/Star、贡献博客与代码等方式参与。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按课程分周组织的结构化 NLP 学习路线（基础→进阶→专家）
-- 每个主题附视频与 Colab 代码/作业/小项目链接
-- 覆盖从文本预处理、经典模型到 RNN/LSTM/Transformer 的内容
+- 按基础→中级→专家的分级学习路径组织课程内容
+- 每节配有视频、讲义 notebook 与 Colab 实现链接
+- 覆盖从文本预处理到 Transformer 的 NLP 主题
+- 包含作业、实验与小型实战项目
 
 ## 适用场景
 
-- 系统学习 NLP 从基础到序列模型的课程内容
-- 在 Colab 中跟做情感分析、词嵌入等实操作业
-- 查找 NLP 各主题的视频教程与代码 notebook
+- 系统学习 NLP 基础与进阶概念
+- 在 Colab 中复现课程代码与实验
+- 查找情感分析、词嵌入、语言建模等主题的教学材料
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Welcome to the Natural Language Processing (NLP) Course, an open-source initiative to learn, implement, and master N
-> L57: ## **🧭 Suggested Learning Path (Basic → Advanced → Expert)**
-> L222: This course dives deep into sequence modeling techniques for Natural Language Processing (NLP), covering foundatio
+> L60: ## **🧭 Suggested Learning Path (Basic → Advanced → Expert)**
+> L228: This course dives deep into sequence modeling techniques for Natural Language Processing (NLP), covering foundatio
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c291ab90eb75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7477bae0dbb1` · [字段定义](../../DATASET.md)*

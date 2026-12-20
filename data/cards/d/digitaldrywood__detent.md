@@ -2,9 +2,9 @@
 
 ⭐ 20 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/digitaldrywood/detent) · [官网](https://digitaldrywood.com) · 组织维护
 
-**基于看板的编码代理工作流编排器：让 agent 在自管机器上执行并合入 issue**
+**看板驱动的编码 Agent 工作编排工具**
 
-以单一 Go 二进制（detent）交付的工程流程编排工具：监视项目看板上的 issue，由用户登记的 Runner 机器认领任务，在隔离的 Git worktree 中启动编码代理（Codex CLI、Claude Code，或经 Ollama 的本地模型），执行仓库定义的 gate 命令校验，再经串行化合并队列逐一落地变更；支持人工审查门与 Web/终端面板。Hub 可用 Detent Cloud 或自托管（免费、无需账号），并通过 MCP 暴露看板与变更数据。许可证为 FSL-1.1-ALv2（两年后转 Apache 2.0），禁止前两年将其作为竞争性商业产品提供。
+以单个 Go 二进制交付的看板驱动 Agent 编排系统：Hub 持有看板、议题、会话历史与策略，Runner 在用户自控机器上为每个就绪议题创建隔离 Git worktree，启动 Codex 或 Claude Code 执行，经过自定义 gate 校验与人工审查后串行落地合并。面向希望让编码 Agent 按既定流程批量处理工程议题的团队。提供 Detent Cloud 与自托管两种模式，Hub 通过 MCP 对外暴露看板与议题操作接口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 看板驱动的 issue 分发：Runner 认领后在隔离 Git worktree 中运行编码代理
-- 配置即代码：detent.yaml 定义 lane/gate/审查策略，WORKFLOW.md 定义代理行为契约
-- 串行化合并队列：一次落地一个变更，失败自动退回 Rework
-- Hub 支持 Detent Cloud 或自托管，并通过 MCP 暴露看板、issue、变更与运行历史
+- 每个议题在隔离 Git worktree 中由编码 Agent 处理
+- gate 命令与人工审查两道闸门决定变更推进
+- 合并串行化，一次落地一个变更
+- Runner 不存模型凭据，复用机器上已有 Agent 登录
 
 ## 适用场景
 
-- 把 GitHub Projects/看板上的 issue 交给编码代理在自有机器上自动完成并通过验证门合入
-- 团队以并行 worktree 同时运行多个代理任务并串行落地变更
-- 通过 MCP 让自有代理提交 issue、读取运行历史并审查 Change Request
+- 把 GitHub Projects 看板上的议题自动分派给编码 Agent 完成
+- 在自建服务器上编排多个并行 Agent 工作流并控制合并节奏
+- 为团队设置人工审查关口后再允许 Agent 变更落地
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: Detent runs your engineering process with coding agents. You write issues on a board; Detent hands each ready issue 
-> L62: 1. **You put an issue in `Todo`.** A runner that holds the project claims it, creates an isolated worktree, and sta
-> L103: - OpenAI Codex CLI, through `codex app-server`.
+> L8: Detent runs your engineering process with coding agents. You write issues on a board; Detent hands each ready issue 
+> L61: 1. **You put an issue in `Todo`.** A runner that holds the project claims it, creates an isolated worktree, and sta
+> L108: The Hub exposes its board, issues, changes, runners, and settings over MCP, so your own agent can file issues, rea
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `153a63b1dc51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d7294d3fdf04` · [字段定义](../../DATASET.md)*

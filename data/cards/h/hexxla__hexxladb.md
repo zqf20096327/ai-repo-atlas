@@ -1,45 +1,46 @@
 # hexxla/hexxladb
 
-⭐ 30 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/hexxla/hexxladb) · [官网](https://hexxladb.mintlify.app/) · 个人维护
+⭐ 30 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/hexxla/hexxladb) · [官网](https://hexxladb.mintlify.app/) · 组织维护
 
-**面向 Go 的嵌入式六边形网格数据库，支持向量检索与矛盾追踪**
+**Go 嵌入式六边形网格数据库：面向记忆场景的检索与修订**
 
-HexxlaDB 是一个用 Go 编写的嵌入式数据库库：记录存放在六边形网格坐标 (q,r) 上，检索按环向外扩展并可设定结果上限与有效期。提供 Cell/Seam/Edge/Facet/Embedding 五种原语，显式存储矛盾与替代关系（seams），支持 MVCC 时间旅行、HNSW 向量近似搜索、混合 ANN+过滤查询、Dijkstra 路径查找，以及 XChaCha20-Poly1305 认证加密与离线迁移。单个二进制、无网络调用。数据库自身不推断语义位置、不调用嵌入 provider。面向需要空间局部性、溯源与有界上下文组装的开发者（如 Agent/LLM 记忆、游戏世界状态、知识图谱）。
+以 Go 库形式进程内运行的嵌入式数据库，将记录存储为稀疏六边形网格上的单元格，支持文本/标签/向量检索、环形邻域扩展、图边遍历、MVCC 版本历史与矛盾/更替记录（seams）。每个单元格可携带来源、置信度与有效期窗口。提供终端 TUI 浏览器，其可选语义检索模式使用本地 Ollama。当前为 alpha 状态，未获生产级签核。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记录位于六边形坐标，环走检索（LoadContext/FOV/Voronoi）且有界
-- 矛盾与替代关系以 seams 显式存储并可检索（FindSeams）
-- 本地维护并搜索 HNSW 向量索引，支持混合 ANN+过滤查询
-- MVCC 时间旅行（ViewAt/SnapshotDiff）与认证加密存储（XChaCha20-Poly1305）
+- 六边形网格坐标存储，Morton 键与环形扫描
+- MVCC 修订历史与有效期窗口
+- seams 记录矛盾与更替关系
+- 可选 HNSW 向量检索（近似）
 
 ## 适用场景
 
-- 为 Agent/LLM 存储对话记忆、事实与偏好，并组装有界上下文候选
-- 管理带时间有效期与矛盾追踪的知识图谱
-- 六边形网格游戏世界状态存储（FOV、Dijkstra 寻路、快照回滚）
-- 需要溯源与置信度的空间标注层（传感器读数、事件）
+- 为 agent 构建带来源与置信度的记忆存储
+- 按主题邻域组织记录并做有界上下文检索
+- 需要版本修订与矛盾追踪的记录管理
 
 ## 场景标签
 
-`向量数据库` `知识图谱` · 领域:知识与检索
+`向量数据库` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: HexxlaDB is an embedded Go library for structured, spatially-organised records. Items live at hex grid coordinates 
-> L136: - **Agent and LLM memory** — store conversation turns, facts, and preferences at hex coordinates; retrieve bounded
+> L5: **An embedded Go database for topic neighborhoods, bounded retrieval, and explicit revisions.**
+> L17: HexxlaDB stores records as cells on a sparse hex grid. Search by text, tags,
+> L116: assistant-response helpers are also available. Embeddings, derived facets,
+> L141: when its content changes; the native library does not generate embeddings.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `fca987aad58c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `469b1d4f7319` · [字段定义](../../DATASET.md)*

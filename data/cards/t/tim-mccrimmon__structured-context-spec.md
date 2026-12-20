@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tim-mccrimmon/structured-context-spec) · [官网](https://structuredcontext.dev) · 个人维护
 
-**AI 系统结构化上下文的开放规范：创建、校验、版本化**
+**为 AI 系统构建、校验与版本化结构化上下文的开放规范**
 
-社区驱动的开放规范（SCS），把 AI 所遵循的上下文（禁令、带 id 的指令、事实）组织为 YAML 结构化上下文文档（SCD），经校验后由指定批准人版本化，`scs compile` 生成确定性运行时工件，可渲染为 CLAUDE.md、AGENTS.md、系统提示或网关策略并溯源到版本。分 Domain 与 Project 两层，提供三种行业本体（sdlc/cdmo/mca）。SCS 不做提示工程、RAG 或运行时投递；运行时只消费其产物。工具 0.6.0 经 pip 从 GitHub 安装，PyPI 上的 scs-tools 是旧版 0.1.0，README 明确告知不要使用。
+SCS 是一份开放规范及其配套 CLI 校验器：将 AI 系统使用的上下文（规则、禁止项、给定事实）组织为 YAML 格式的 SCD 文档，按 Domain 与 Project 两级打包，经命名审批人版本化后通过 `scs compile` 编译为确定性制品，可渲染为 CLAUDE.md、AGENTS.md、系统提示等运行时形态。提供 sdlc/cdmo/mca 三个行业本体起点，附四个示例仓库。通过 GitHub Release 以 wheel 分发，不发布在 PyPI；Agent Skills 与可选 MCP 服务器支持 AI 助手代为构建与版本化。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- YAML SCD 三类内容：prohibitions / directives / facts
-- 带命名批准人的版本化 bundle 与确定性编译工件
-- Domain/Project 两层结构与 sdlc/cdmo/mca 三种行业本体
-- 引用标准仅以条目形式出现（如 std:iso-13485:2016#7.3.9）
+- Domain/Project 两级上下文打包，独立编译、命名审批人版本化
+- 三种 SCD 形式：prohibitions/directives/facts，引用标准以 `std:` 形式表达
+- Policy SCD 可编译为 Cedar `forbid` 策略，digest 使用 RFC 8785 规范化 JSON
+- Agent Skills 与可选 MCP 服务器支持助手参与完整生命周期
 
 ## 适用场景
 
-- 统一管理分散在指令文件与提示中的团队 AI 规则并防止漂移
-- 为受监管组织留存 AI 上下文的审批记录（谁批准、何时、哪个版本）
-- 把同一份已批准上下文渲染为不同运行时所需的 CLAUDE.md/系统提示等格式
+- 受监管组织为 AI 工具留存可审计的上下文审批记录
+- 将分散在各工具中的指令文件、规则文件夹收敛为统一版本化来源
+- 让 AI 助手按规范协助构建并版本化团队上下文仓库
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: SCS is an open specification for the context an AI works within: the rules it follows, the
+> L25: SCS gives that context the discipline of code. It is structured, validated, versioned, and
 > L53: approver. `scs compile` turns it into one compact, deterministic artifact that names its
-> L106: - Not a prompt engineering framework
+> L62: # Python 3.11 or later, and git; installs scs and scs-validate from the GitHub release
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `a54c85e34e9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1fc34a218d10` · [字段定义](../../DATASET.md)*

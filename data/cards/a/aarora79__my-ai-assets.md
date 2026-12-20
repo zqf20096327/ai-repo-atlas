@@ -2,9 +2,9 @@
 
 ⭐ 24 · HTML · MIT-0 · 推送 2026-12-18 · [GitHub](https://github.com/aarora79/my-ai-assets) · 个人维护
 
-**面向 Claude 等 LLM 的提示词模板与 Agent 技能合集**
+**面向 Claude 等 LLM 用户的提示词模板与 Agent 技能合集**
 
-个人维护的 AI 资产仓库，包含两类内容：prompts/ 下的复制即用提示词模板（费曼技巧的学术论文分析、Damodaran 框架的股票估值），以及 skills/ 下可供编码代理加载的 Agent Skills（写作改写、仓库转 A4 海报、技术主题 HTML 讲解页）。模板附带 generate_prompts.py 辅助脚本和示例结果。使用方式为手动复制模板、替换占位符后粘贴给 Claude、Perplexity 等模型；技能放置于 .claude/skills/ 目录加载。README 声明结果质量依赖模型、仅供教育用途、投资决策需自行核实。
+仓库收集两类 AI 资产：可复制粘贴的提示词模板与可被 coding agent 加载的技能。提示词部分包含基于 Feynman 技巧的学术论文分析（附 per-paper 生成脚本与 worked examples）和基于 Damodaran 估值框架的股票组合分析；技能部分提供 writing（含 prose-scan.py 检测脚本）、poster-making（生成 A4 海报 HTML/PNG/PDF）、explainer（生成自包含 HTML 讲解页）。使用方式为复制模板、填入占位符、粘贴到 Claude/Perplexity 等助手。MIT-0 许可，声明仅供教育用途。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 费曼技巧学术论文分析模板（含 generate_prompts.py 批量生成）
-- Damodaran 框架股票估值模板
-- 3 个 Agent Skills：writing 改写、poster-making 海报生成、explainer 讲解页生成
-- 模板遵循结构化框架、分步引导、多视角等 5 条设计原则
+- Feynman 技巧学术论论文分析模板，附批量生成脚本与实例结果
+- Damodaran 估值框架的股票/组合分析模板，个人输入留在本地
+- 三个 Agent Skills：writing、poster-making、explainer，含 prose-scan.py 检测工具
+- 技能可放入 .claude/skills/ 供 Claude Code 等加载
 
 ## 适用场景
 
-- 用固定框架让 LLM 分析学术论文
-- 按 Damodaran 方法做股票与组合估值分析
-- 给 Claude Code 等代理加载写作、海报、讲解页技能
+- 用结构化模板拆解和理解学术论文
+- 按估值框架分析股票与投资组合
+- 让 coding agent 自动改写文案或生成海报/讲解页
 
 ## 场景标签
 
-`提示工程` `金融量化` · 领域:Agent 开发
+`提示工程` `AI 写作` `金融量化` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `64c67ae5398b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `87f5512033fa` · [字段定义](../../DATASET.md)*

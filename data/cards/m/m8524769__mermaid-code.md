@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
 
-**本地优先的 Mermaid 图表编辑器，内置 AI Agent 面板与 MCP 服务器**
+**桌面 Mermaid 图表编辑器，带本地文件管理与 AI Agent 集成**
 
-基于 Mermaid Live Editor 的 fork，用 Tauri 打包为 macOS/Windows 桌面应用。核心是本地 Mermaid 图表编辑：文件树/缩略图侧栏、多标签编辑、Tree-sitter 语法高亮、Vim 模式、自动保存、双击打开 .mmd 文件。AI 部分：内置 Agent 面板可直接与 Claude Code 或 Codex 对话，内置 MCP 服务器（localhost:37079）供 OpenCode、Cursor、Windsurf 等外部 agent 调用 list_diagrams/preview_diagram/search_icons 三个工具读写图表；文件监听实现生成与预览闭环。所有数据留在本地。
+基于 mermaid-live-editor fork 的 Tauri 桌面应用：多标签编辑 .mmd 文件、文件夹侧边栏与缩略图预览、文件变更监听自动刷新预览、可视化配置表单与离线图标包。内置 AI Agent 面板可在应用内与 Claude Code、Codex、Antigravity 对话生成/修改图表，并通过内置 MCP 服务器（端口 37079）让外部 agent 读写图表。提供 macOS/Windows 安装包与 Homebrew 安装；macOS 因未签名需手动放行。开发构建需 Node.js ≥24、pnpm、Rust。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 Claude Code 与 Codex 的 Agent 对话面板（多轮会话、按文件夹恢复历史）
-- 内置 MCP 服务器（3 个工具），外部 agent 可直接读写图表与预览
-- Tree-sitter 语法高亮、颜色色板预览、关键词自动补全
-- 本地文件系统访问与文件监听实时刷新预览
+- 内置 MCP 服务器，提供 list_diagrams/preview_diagram/search_icons 三个工具
+- AI Agent 面板支持 Claude Code/Codex/Antigravity，按文件夹保留会话历史
+- 本地文件系统访问、文件监听自动刷新预览、多标签与自动保存
+- 内置 Iconify 图标包离线渲染，无需 CDN
 
 ## 适用场景
 
-- 在本地编辑和管理 .mmd 架构图、流程图，不让数据出机器
-- 让 Claude Code/Codex 等 agent 根据代码库直接生成和修改图表
-- 通过 MCP 让 Cursor 等编辑器内的 agent 预览与更新图表
+- 让 AI agent 直接读写项目中的 Mermaid 图表并实时预览
+- 本地管理大型 .mmd 图表文件夹（缩略图浏览、多标签编辑）
+- 从代码生成架构图并保存到文档目录
 
 ## 场景标签
 
- · 领域:开发工具/图表编辑
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: A local-first Mermaid diagram editor built on Mermaid Live Editor, enhanced with AI agent integration and desktop-na
-> L15: **Built-in AI Agent panel** — chat with Claude Code or Codex directly inside the app. Ask it to create, modify, or 
-> L17: Other AI agents (OpenCode, Cursor, etc.) can also connect via the built-in MCP server to interact with the app, rea
+> L7: A desktop Mermaid diagram editor app built on Mermaid Live Editor, enhanced with local file management and AI agent 
+> L55: ### Desktop App (Tauri)
+> L88: Mermaid Code includes a built-in MCP server that lets AI agents interact with the app directly.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ae6e47dc4de4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `57c4f7224c66` · [字段定义](../../DATASET.md)*

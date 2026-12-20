@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/2501Pr0ject/RAGnarok-AI) · [官网](https://ra-gnarok-ai-q3an.vercel.app) · 组织维护
 
-**本地优先的 RAG 评测框架：评估、基准与监控 RAG 流水线**
+**本地运行的 RAG 流水线评测框架，无需 API key**
 
-面向 LLM 应用开发者的 Python RAG 评测框架，全部功能本地运行，无需 API key，数据不出本机。提供检索指标（Precision@K、Recall@K、MRR、NDCG）与基于本地 Prometheus 2 的 LLM-as-Judge 生成指标（忠实度、相关性、幻觉、完整性），支持按自有标签校准裁判。支持断点续跑的批量评测、从知识库或生产流量生成测试集、漂移检测、A/B 对比、Prometheus 指标导出与 CI 门控。通过适配器接入 LangChain、LangGraph、LlamaIndex、DSPy 等框架，以及 Ollama、vLLM、OpenAI、Anthropic 等模型后端。核心不含 torch/transformers。CLI 优先设计，提供 JSON 输出与退出码。
+面向构建 RAG 应用的开发者：在本地对检索与生成质量做评测、基准测试与生产监控。核心机制包括检索指标（Precision@K/Recall@K/MRR/NDCG）、基于 Prometheus 2 的本地 LLM-as-Judge 多维评分（忠实度/相关性/幻觉/完整性，支持按自有标注校准）、批量评测断点续跑、漂移检测与 A/B 测试，以及 CLI/JSON 输出与 CI 门禁。要求本地运行 Ollama，数据不出机器；LLM-as-Judge 在 Apple M2 16GB 上单次评测约 20-30 秒。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 100% 本地评测（Ollama + Prometheus 2），无需 API key，支持气隙部署
-- LLM-as-Judge 可按自有标签校准（kappa、错误率、阈值调优）
-- BatchEvaluator 按批次断点续跑，长时评测崩溃后无需重算
-- 提供 LangChain/LangGraph/LlamaIndex/DSPy/vLLM/OpenAI/Anthropic 等适配器
+- 100% 本地运行，依赖 Ollama，无 API key、数据不出本机
+- Prometheus 2 LLM-as-Judge 评分并支持与自有标注做校准（kappa、误差率、阈值调优）
+- BatchEvaluator 断点续跑：崩溃后恢复已评测查询，仅重算剩余部分
+- 固定采样参数（temperature=0、seed、8192 ctx）并检测 Ollama 提示截断，保证可复现
 
 ## 适用场景
 
-- 在 CI/CD 中对 RAG 流水线做持续质量门控
-- 对医疗、法律等敏感数据做不出本机的私有 RAG 评测
-- 对比不同嵌入模型或配置的 RAG 效果并检测回归
-- 监控生产环境 RAG 质量与漂移
+- 在 CI/CD 中对 RAG 流水线做回归测试与质量门禁
+- 医疗/法律等敏感数据场景下不外传文档的本地评测
+- 对比不同嵌入模型或 RAG 配置的效果
+- 生产环境追踪延迟、漂移与 A/B 测试
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Evaluate, benchmark, and monitor your RAG pipelines — 100% locally, no API keys required.
-> L73: Excellent evaluation frameworks exist (RAGAS, DeepEval, TruLens...). ragnarok-ai doesn't try to have more metrics t
-> L81: |**Engineering tool, not a notebook**|CLI-first, JSON output, exit codes, `--fail-under` CI gates, regression detec
+> L3:  Local-first RAG evaluation framework for LLM applications
+> L41: **ragnarok-ai** is a lightweight, local-first framework to evaluate RAG pipelines.
+> L82: |**Engineering tool, not a notebook**|CLI-first, JSON output, exit codes, `--fail-under` CI gates, regression detec
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `9627a2c4131c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9a2678e1e73f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/ayazelrico/Milyonus-Agent-5.5) · [官网](https://www.milyonus.com/milyonus-agent) · 个人维护
 
-**带验证记忆核心的开源自主 Agent，防记忆投毒**
+**带验证记忆核心的自我改进自治 agent，供个人用户持续对话使用**
 
-一个以「验证记忆」为核心机制的开源自主 Agent：所有写入持久记忆的候选内容需经 Ingest → Quarantine → Verify → Promote 流水线，逐条记录来源溯源并存储在哈希链账本上；信任随时间衰减、需人工再确认，操作者权限（T0）依赖 Ed25519 离线签名与两阶段激活。Agent 通过 CLI、Telegram、WhatsApp、Slack、Discord 与编辑器 ACP 六种界面交互，频道默认拒绝未配对用户。内置 PoisonBench 基准。以 Python 包分发，需配置 LLM API key 或本地运行时。
+基于 Python 的开源自治 agent，核心机制是验证记忆管线：所有记忆候选先进入隔离区，经校验后按 T0-T4 信任层级晋升，每条记忆带来源戳并记录在哈希链账本上，支持按来源级联撤销、负记忆与改写检测、信任衰减与限速再确认。同一 agent 核心通过 CLI、Telegram、WhatsApp、Slack、Discord 与编辑器 ACP 六种界面访问，各通道默认拒绝、需一次性配对码。Memory 写入采用 Ingest→Quarantine→Verify→Promote 流程而非直接写入。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记忆写入流水线：Ingest → Quarantine → Verify → Promote，逐条溯源
-- 信任衰减机制与人工再确认（agent 无再确认工具）
-- T0 操作者权限：Ed25519 签名 + 两阶段激活，密钥存于主机之外
-- 六种交互界面：CLI/Telegram/WhatsApp/Slack/Discord/ACP 编辑器
+- 记忆写入走 Ingest→Quarantine→Verify→Promote 管线，带来源戳与哈希链账本
+- 按来源级联撤销（memory revoke --source）与信任衰减机制
+- Ed25519 签名的操作者权限（T0）两阶段确认
+- 六种访问界面：CLI/TUI、Telegram、WhatsApp、Slack、Discord、编辑器 ACP
 
 ## 适用场景
 
-- 需要长期记忆且担心记忆被投毒的自主 Agent 部署
-- 通过 Telegram/Slack 等聊天渠道运行带配对认证的私人 Agent
-- 对记忆来源做审计与按来源级联撤销
+- 需要一个跨会话保留记忆且可审计记忆来源的个人 AI 助手
+- 通过 Telegram/Slack 等聊天工具随时与 agent 对话
+- 对记忆投毒风险有防护需求的自治 agent 场景
 
 ## 场景标签
 
-`Agent 记忆` `聊天机器人` `模型评测` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: An open-source, self-improving autonomous agent with a **verified-memory core** —
-> L26: |Memory write|Agent writes directly|**Ingest → Quarantine → Verify → Promote**|
-> L57: Multi-provider: **Anthropic** (default, most poisoning-resistant), **OpenAI**,
+> L201: Milyonus has **no direct-write path** to durable memory. Every candidate flows
+> L64: The same agent core runs behind **six surfaces**, all default-deny with in-chat approval:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6b1761eeded8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `690f324b4430` · [字段定义](../../DATASET.md)*

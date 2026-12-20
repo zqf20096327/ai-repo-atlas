@@ -4,7 +4,7 @@
 
 **在 AWS 上一键部署 OpenClaw AI agent 网关的 Terraform 模块**
 
-Terraform 模块，在 AWS 上部署 OpenClaw AI agent 网关：EC2 后端挂 ALB，前置 Cognito 认证（可选 MFA），EFS 持久化配置与 agent 数据，API 密钥存 Secrets Manager 并 KMS 加密。LLM 多提供方支持 AWS Bedrock（默认，走 IAM 免密钥）、Anthropic API、OpenAI API 与本地 Ollama。附带 systemd 加固、CloudWatch 365 天日志、按模型规模给出 EC2 实例选型表。面向用 Terraform 管理 AWS 基础设施的开发者/运维。
+该仓库是 Terraform 模块（非独立应用），通过 module 调用在 AWS 上部署 OpenClaw AI agent 网关：EC2 实例置于 ALB 之后，以 Cognito 做用户认证（支持 MFA），EFS 提供实例替换后的配置与数据持久化，API 密钥存于 KMS 加密的 Secrets Manager。LLM 提供方默认走 AWS Bedrock（IAM 认证、无需 API key），可选配置 Anthropic/OpenAI API 密钥或本地安装 Ollama 推理；README 给出各参数量模型对应的 EC2 实例内存与月成本表。要求 Terraform >= 1.5 与 AWS provider ~> 6.0。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Terraform 模块，在 AWS 上部署 OpenClaw AI agent 网关：EC2 后端挂 AL
 
 ## 能力要点
 
-- 多 LLM 提供方：Bedrock 默认（IAM 免 API key）、Anthropic/OpenAI API、本地 Ollama
-- Cognito + ALB 认证替代共享网关令牌，可选 MFA
-- API 密钥 KMS 加密存于 Secrets Manager，systemd 加固
-- Ollama 模型对应的 EC2 实例选型与月成本表
+- ALB + Cognito 认证（可选 MFA）替代共享网关 token
+- 多 LLM 提供方：Bedrock（默认）、Anthropic、OpenAI、Ollama 本地推理
+- EFS 持久化与深合并配置：Terraform 管基础设施，UI 改动保留
+- CloudWatch 日志 365 天保留、Systemd 加固、Secrets Manager 存密钥
 
 ## 适用场景
 
-- 用 Terraform 在自有 AWS 账号生产化部署 OpenClaw 网关
-- 切换/组合云端与本地（Ollama）LLM 后端
-- 满足密钥管理、日志留存等安全合规要求
+- 为团队部署带统一登录认证的 OpenClaw agent 网关
+- 在 AWS 上以 Bedrock IAM 认证方式接入 LLM，避免管理 API key
+- 需要实例替换后配置仍保留的 OpenClaw 部署
+- 用 Terraform 声明式管理 OpenClaw 的 AWS 基础设施
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Terraform 模块，在 AWS 上部署 OpenClaw AI agent 网关：EC2 后端挂 AL
 ## 证据(README 行号)
 
 > L14: Deploys OpenClaw AI agent gateway on AWS
-> L15: using EC2 behind an ALB with Cognito authentication and multi-provider
-> L23: - Multiple LLM provider support: AWS Bedrock, Anthropic API, OpenAI API, Ollama (local)
+> L22: - ALB with ACM certificate and Cognito-based authentication
+> L116: |terraform|>= 1.5|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `94156833d940` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e3e242e32305` · [字段定义](../../DATASET.md)*

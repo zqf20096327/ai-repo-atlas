@@ -2,9 +2,9 @@
 
 ⭐ 21 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/naimjeem/agent-lens) · 个人维护
 
-**本地仪表盘：汇总可视化 8 种 AI 编程 agent 的用量与成本**
+**可视化八个 AI 编码 Agent 本地用量与成本的仪表盘**
 
-读取本机 Claude Code、Codex CLI、Gemini CLI、OpenCode、Kimi Code、Cursor、Antigravity、GitHub Copilot 八种 AI 编程 agent 的本地数据文件/SQLite，生成统一 Web 仪表盘：会话数、消息数、token 用量、按日成本估算、缓存命中率、工具调用分析与提示词历史。数据目录按 OS 自动探测且可用环境变量覆盖；成本按可配置的每百万 token 费率计算（可选拉取 OpenRouter 实时价格）。限制：Cursor/Copilot 订阅制默认费率为 0，Copilot 无 token 计数，Antigravity 仅能读会话元数据。通过 npx 直接运行或 git clone + npm install 运行，需 Node.js 18+；macOS 经过实测，Linux/Windows 按约定路径解析。
+本地运行的仪表盘，读取 Claude Code、Codex CLI、Gemini CLI、OpenCode、Kimi Code、Cursor、Antigravity、GitHub Copilot 八个编码 Agent 的本地日志/数据库，展示会话数、token 用量、成本估算、缓存命中率、工具调用统计与每日分解；支持按 Agent 过滤、日期范围选择、OpenRouter 实时价格刷新与 .env 逐 Agent 费率覆盖；提供 JSON over HTTP API 供脚本集成。依赖 Node.js（SQLite 支持建议 22+），经 npx 直接运行或源码部署，监听 IPv4 回环地址。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取 8 种 AI 编程 agent 的本地数据并统一可视化
-- token/成本/缓存命中率/工具调用/按日活动分析与 HTTP API
-- 数据目录自动探测、环境变量覆盖，OpenRouter 实时定价可选
-- 纯内联 SVG 图表，OpenCode/Cursor 经可选 better-sqlite3 读 SQLite
+- 读取 8 个 AI 编码 Agent 的本地数据并统一展示
+- 成本估算支持 OpenRouter 实时价格与 .env 逐 Agent 费率覆盖
+- 缓存命中率与节省额计算、工具调用明细导出
+- 提供 10 个 JSON HTTP API 端点供脚本集成
 
 ## 适用场景
 
-- 我在多个 AI 编程工具间切换，想在一个面板看总花费和 token 用量
-- 我想按天核对各 agent 的成本与缓存节省效果
-- 我想检索自己发给各 agent 的历史提示词
+- 统计我在各编码 Agent 上每天花了多少钱
+- 查看哪个模型、哪个工具调用用得最多
+- 通过 API 把 Agent 用量数据接入自己的脚本
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Local dashboard for visualizing usage across **eight AI coding agents** — sessions, token costs, cache performance, 
-> L11: |Agent|Default data path|Token data|Tool calls|Models|
-> L54: The dashboard is plain JSON over HTTP — useful for scripting or integrations.
+> L22: OpenCode and Cursor read SQLite via the optional `better-sqlite3` dependency. If the prebuild fails on your platfor
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `1b8f5023a478` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4a446788cf8e` · [字段定义](../../DATASET.md)*

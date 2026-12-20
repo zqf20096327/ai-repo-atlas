@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/CBICA/Brain2Vec) · 组织维护
 
-**结构脑 MRI 的自监督 3D 基础模型：嵌入提取与疾病/脑龄预测**
+**结构脑 MRI 自监督 3D 基础模型：提取嵌入与疾病/脑龄预测**
 
-基于 PyTorch 的脑 MRI 基础模型代码库：模型在 74,425 例 T1 加权脑 MRI 上自监督预训练（遵循 Meta 的 Masked Autoencoders 实现），支持 ViT 编码器微调、768 维嵌入特征提取、用嵌入训练下游 ML 模型（SVM 等做疾病分类与脑龄回归），并提供预训练疾病分类模型的推理。本地使用需先在 HuggingFace 申请模型访问，输入须经去颅骨与线性配准预处理；也可通过 NiChart 云端上传原始扫描免预处理、免 GPU 使用。训练在 SLURM 集群上验证，其他环境未测试。
+Brain2Vec 论文的 PyTorch 实现，模型在 74,425 例 T1 加权脑 MRI 上预训练。用户可本地提取 768 维嵌入、自行预训练、微调 ViT 做疾病分类或脑龄回归，并用嵌入训练 SVM/MLP 等下游模型。本地推理前须做去颅骨与线性配准两步预处理，且需先在 Hugging Face 申请访问权限；也提供 NiChart 云端路径，无需预处理、安装或 GPU。预训练使用 2 块 A100 GPU，代码支持 SLURM 集群并行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 74,425 例 T1w MRI 自监督预训练的 3D 基础模型
-- 冻结编码器输出 768 维嵌入供 SVM/MLP 等下游模型使用
-- 支持 ViT 编码器微调与疾病分类/脑龄回归
-- 提供去颅骨（NiChart_DLMUSE）+ 线性配准（flirt）预处理流水线
+- 在 74,425 例 T1w 脑 MRI 上预训练的自监督 3D 基础模型
+- 冻结编码器生成 768 维嵌入供 SVM/MLP 等下游分类器使用
+- 提供 ViT 微调、attentive probing 与脑龄预测（ViT-BA）流程
+- SLURM 集群并行训练支持；NiChart 云端免 GPU/免安装路径
 
 ## 适用场景
 
-- 提取脑 MRI 嵌入用于疾病分类或脑龄回归研究
-- 用预训练编码器初始化 ViT 做下游任务微调
-- 在 NiChart 云端免安装使用 Brain2Vec 打分
+- 为脑 MRI 提取嵌入并训练疾病分类模型
+- 做脑龄回归研究
+- 在预训练权重基础上微调 ViT 做下游任务
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`模型训练` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L1: # Brain2Vec: A Self-Supervised 3D Foundation Model for Structural Brain MRI
 > L6: Code for the Brain2Vec paper, a 3D foundation model pre-trained on 74,425
 > L10: or perform downstream classification inference using our pre-trained disease
-> L35: We proved that using Brain2Vec embeddings we get superior or on-par classification
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e315d5ab9231` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1af51fd1bf99` · [字段定义](../../DATASET.md)*

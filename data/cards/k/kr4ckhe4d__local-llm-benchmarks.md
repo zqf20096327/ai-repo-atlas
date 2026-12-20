@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kr4ckhe4d/local-llm-benchmarks) · [官网](https://covfefe.au/) · 个人维护
 
-**AMD RDNA4 显卡上 llama.cpp 本地 LLM 实测基准记录**
+**AMD RDNA4 GPU 上 llama.cpp 本地大模型的实测基准数据集**
 
-在消费级 AMD GPU（RX 9070 XT 16GB + Radeon AI PRO R9700，合计 48.9GB VRAM）上以 ROCm 7.2 运行 llama.cpp 的实测数据集：吞吐、VRAM 占用、GGUF 量化质量（对 BF16 的 KL 散度）、MTP 投机解码、128K 长上下文深度表现，以及 Claude Code、aider、Cline 等编码 agent 接本地模型的可用性记录。脚本与原始日志在 benchmarks/ 目录。覆盖 Qwen、Gemma、GLM、gpt-oss 等模型，含 ROCm 与 Vulkan 后端对比及路由预设。
+收录在一套固定硬件（RX 9070 XT + Radeon AI PRO R9700、ROCm、Linux）上对 llama.cpp 与 Radiance 引擎的本地 LLM 实测结果：吞吐、显存占用、GGUF 量化质量（KLD）、MTP/投机解码、128K-256K 长上下文，以及让 Claude Code/aider/Cline/Pi 等编码代理接入本地模型的配置与问题记录。全部数字来自作者实机测量，脚本与原始日志放在 benchmarks/ 目录，另提供同名网站以图表和可检索文章呈现，适合需要在 AMD 消费级显卡上跑本地模型并接编码代理的开发者查阅。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双卡 RDNA4/ROCm 环境下多模型吞吐、VRAM 占用与 128K 深度实测
-- GGUF 量化质量以对 BF16 的 KL 散度量化（如 Qwen3.8 UD-Q6_K 为 0.0020）
-- ROCm 与 Vulkan 后端逐模型对比及 Vulkan 退役决策记录
-- Claude Code / aider / Cline 接本地 llama.cpp 模型的运行记录与预设
+- RDNA4 双卡实测吞吐、显存与 128K/256K 深度衰减数据
+- GGUF 量化质量以对 BF16 的 KLD 散度度量
+- MTP/DFlash2 投机解码与 CPU expert offload 对比数据
+- Claude Code/aider/Cline/Pi 接本地模型的配置脚本与问题记录
 
 ## 适用场景
 
-- 评估 AMD RDNA4 显卡跑本地 LLM 的可行性与选型
-- 选择 GGUF 量化方案时参考 KLD 与吞吐数据
-- 搭建本地编码 agent（Claude Code 等）时参考模型选择与修复经验
+- 在 AMD RDNA4 显卡上选型本地模型的量化等级与上下文长度
+- 为编码代理配置 llama.cpp 本地模型时参考已知问题与修复
+- 评估 MoE 模型双卡部署与 CPU offload 的收益
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Real measurements of local LLMs on consumer AMD GPUs: an **RX 9070 XT (16 GB)**
 > L8: local models. Every figure here was measured on this machine; scripts and raw
 > L9: logs are in `benchmarks/`.
+> L88: |File|What it answers|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `2800a53b0931` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `37a023342071` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MuzzammilShah/Road-to-AI) · [官网](https://docs.muhammedshah.com) · 个人维护
 
-**个人 GPT/神经网络学习路径的文档站与知识笔记**
+**AI 学习笔记文档站：跟练 Karpathy 课程构建 GPT**
 
-由个人维护的 AI 学习文档站：基于 Andrej Karpathy 的 Neural Networks: Zero to Hero 系列，整理反向传播（Micrograd）、Makemore 语言建模（5 部分）、Transformer/GPT 构建、Tokenizer 与 GPT-2 复现等学习笔记与实现索引，分 Set-1 语言建模框架与 Set-2 Transformer 两部分组织，每条含实现主题与视频讲座链接。面向学习者与跟随该系列的读者，定位为个人知识库（复习、实验、分享），明确禁止商业用途的复制与挪用。
+记录作者学习与实现 AI/ML 概念过程的文档站点，核心为基于 Andrej Karpathy《Neural Networks: Zero to Hero》课程的笔记与实现，分 Neural Networks（Micrograd、Makemore 系列、GPT、Tokenizer、复现 GPT-2）与 Library（AI/ML 书籍笔记，起始为 Chip Huyen《AI Engineering》）两栏。Notebook 以保存输出转为静态页面，用 Next.js/Fumadocs 静态导出部署，GitHub Actions 自动构建发布。作者声明为个人知识库，禁止商用复用。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Set-1 语言建模 / Set-2 Transformer 两部分组织学习路径
-- 覆盖 Micrograd、Makemore 5 部分、GPT 构建、Tokenizer、GPT-2 复现
-- 每条目链接对应的视频讲座
-- 基于 Karpathy Zero to Hero 系列整理的笔记与实现
+- 系统整理 Karpathy Zero to Hero 课程笔记与实现（Micrograd/Makemore/GPT）
+- Notebook 已执行输出转为静态页面，站点本身不执行代码
+- Next.js + Fumadocs 静态导出，含 Orama 静态搜索
+- GitHub Actions 自动构建部署至 GitHub Pages
 
 ## 适用场景
 
-- 跟随 Karpathy Zero to Hero 系列时查找结构化笔记与参考
-- 梳理从反向传播到 GPT 复现的学习路径
-- 作为个人复习与实验记录的参考
+- 跟随 Karpathy Zero to Hero 课程学习时对照笔记与实现
+- 查找神经网络与 GPT 构建的实现参考
+- 了解如何用 Fumadocs 搭建个人学习文档站
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: This platform serves as a structured documentation hub for my journey in understanding and implementing artificial i
-> L18: ### 🗃️Documentation structure
+> L1: ## Road to AI: documentation site
+> L8: This platform serves as a structured documentation hub for my journey in understanding and implementing artificial i
+> L82: > - This repository is a personal knowledge base for revision, experimentation, and sharing insights.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `43740c138d9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f8a8f23c64f3` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 21 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ortus-boxlang/bx-ai) · [官网](https://www.boxlang.io) · 组织维护
 
-**BoxLang 语言的官方 AI 模块：统一 API 编排多模型、Agent 与 RAG**
+**BoxLang 官方 AI 模块：统一 API 构建多模型 Agent 与 RAG**
 
-Ortus Solutions 维护的 BoxLang AI 库，为运行在 JVM 上的 BoxLang 语言提供统一接口接入 16+ AI 提供商（OpenAI、Claude、Gemini、Grok、DeepSeek、Ollama 等），支持自主 Agent、RAG 管道、12 种向量数据库记忆、30+ 文档格式加载、函数调用工具、流式输出与 MCP 协议。通过 aiChat/aiAgent 等内建函数以流式链式语法调用，配置切换提供商。以 Apache 2 开源，另提供付费的 BoxLang +/++ 企业版计划。
+BoxLang 语言的官方 AI 库模块，以统一流式 API 编排 16+ 个 AI 提供商的多模型工作流、自主 Agent、RAG 管道与 AI 应用。提供命名 Profile 机制按调用切换模型、多租户记忆（20+ 记忆类型）、12 个向量数据库接入、30+ 文件格式加载器、函数调用工具、流式输出、结构化输出、中间件与 35+ 生命周期事件。运行于 JVM 的 BoxLang 环境，可部署到 OS 应用、AWS Lambda 与 Web 应用。Apache 2 开源，另有付费企业支持版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,21 +20,21 @@ Ortus Solutions 维护的 BoxLang AI 库，为运行在 JVM 上的 BoxLang 语�
 
 ## 能力要点
 
-- 单一 API 接入 16+ AI 提供商，配置即可切换
-- 自主 Agent（记忆/工具/子 Agent）与多租户记忆、12 种向量数据库 RAG
-- 提供 MCP 协议、AI Skills（Claude Agent Skills 标准）与确定性回放测试
-- 运行时能力发现 API，调用不支持的能力抛出明确异常
+- 单一 API 统一 16+ 个 AI 提供商，配置切换即可更换模型
+- 自主 Agent 支持记忆、工具、子代理与多步推理；含 MCP 协议构建与消费
+- 多租户记忆隔离与 12 个向量数据库（ChromaDB/Pinecone 等）的 RAG 支持
+- 运行时能力发现 API，调用不支持操作时抛出明确异常
 
 ## 适用场景
 
-- 在 BoxLang 应用中用统一 API 调用多家模型厂商
-- 构建带记忆、工具与 RAG 的多步 Agent
-- 本地 Ollama 离线运行以避免 API 成本
-- 部署到 AWS Lambda 或 Web 应用的服务端 AI 功能
+- 在 BoxLang/JVM 项目中接入多家大模型而无需改代码
+- 构建带记忆和工具调用的自主 Agent 应用
+- 用 Ollama 或 Docker Model Runner 在本地离线运行模型
+- 在 AWS Lambda 上部署无服务器 AI 应用
 
 ## 场景标签
 
-`Agent 框架` `RAG` `模型网关` · 领域:Agent 开发
+`RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `7a1f10caf159` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `24cd720f7808` · [字段定义](../../DATASET.md)*

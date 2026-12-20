@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/aidreamy/morpheus) · [官网](https://morpheus.aidreamy.com) · 个人维护
 
-**面向终端的 Rust 多智能体编排器：统一管理多个 coding agent**
+**终端内多 agent 编排工作区，统一运行多个编码 agent**
 
-用 Rust（Ratatui）编写的通用终端 coding agent，定位为在既有 agent 之上增加编排层：在单一 TUI 中以分屏运行多个外部 agent（每个保留独立会话、模型与可选 git worktree），主 agent 协调分发任务并汇总报告。另提供经 accessibility tree 读取和操作图形界面的 computer tools、应用内配置 provider/模型，以及 tools/TUI/SDK/recall 等独立可复用 crate。通过脚本安装，支持 Linux/Windows，macOS 未测试。
+用 Rust 与 Ratatui 从零构建的终端 agent 工作区：在同一个 TUI 的分屏面板中运行多个外部 agent（Claude、Gemini、Codex、Cline 等），每个 agent 保持独立会话、模型与可选 git worktree，由主 agent 协调任务分发与结果汇总。通过辅助功能树读取并操作图形界面，仅在必要时回退到截图以减少图像与 token 消耗；提供者、模型与运行模式直接在界面内配置。架构拆分为开发工具、TUI 组件、SDK 与记忆召回等独立 crate，可脱离应用复用。支持 Linux 与 Windows（macOS 未测试），另提供本地 RAG 与语音输出变体。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 多 agent 分屏并行运行，主 agent 统一调度与收集报告
-- 经 accessibility tree 驱动 GUI，减少截图与 token 消耗
-- Provider、模型与模式在 TUI 内直接配置
-- 模块化 crate：工具、TUI 组件、SDK、记忆召回可独立复用
+- 同界面分屏运行多个外部 agent，主 agent 协调任务分发
+- 通过辅助功能树驱动图形界面，减少截图与 token 消耗
+- 模块化 crate：工具、TUI 组件、SDK、记忆召回独立复用
+- 本地语音输出变体（Kokoro，含巴西葡萄牙语支持）
 
 ## 适用场景
 
-- 在多个 coding agent 之间切换与组合，共处同一终端工作区
-- 并行处理多个小任务时在现有 agent 之上叠加编排
-- 让 agent 读取和操作图形界面应用
+- 在多个编码 agent 之间切换与组合，避免绑定单一生态
+- 同时推进多个小任务时在现有 agent 之上叠加管理层
+- 让 agent 操作图形应用界面
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `GUI 自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `9451be2530d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `91c17dc60d05` · [字段定义](../../DATASET.md)*

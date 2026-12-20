@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BobWithHuman/withhuman-core) · [官网](https://withhuman.org/) · 组织维护
 
-**为 AI 编码 agent 提供运行时安全审计的引擎**
+**为自主 AI 编码代理提供运行时安全拦截的工具**
 
-WithHuman 是面向自主编码 agent 的运行时安全层：在工具调用执行边界处判定调用动机，追溯每次调用源自用户提示还是 agent 读取的外部内容（README、issue、网页、MCP 结果），无法判定来源时拒绝执行。判定由决策模型 Jev 完成，可经 API 使用或在本机运行 Jev 兼容服务器。提供 macOS/Windows/Linux 桌面安装包与 Homebrew 安装，通过 Docker Compose 运行，密钥在存储前脱敏。MIT 许可。
+WithHuman 在代理执行边界处实施用户意图控制：通过 hook 在工具调用运行前将其发送给判定引擎，追踪每次调用的来源（用户提示或代理读取过的某段文本），并对来自外部内容且超出用户请求的调用予以拒绝；引擎无法及时判定时也拒绝。默认以 shadow 模式记录不阻断，可切换 enforce 模式。支持 Claude Code、Codex、Cursor 等 7 种代理，提供桌面安装包与 Docker Compose 自托管引擎两种形态，判定模型 Jev 可用 API 或本地服务器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ WithHuman 是面向自主编码 agent 的运行时安全层：在工具调用执
 
 ## 能力要点
 
-- 将每次工具调用追溯到其因果来源（用户提示或外部指令段落）
-- 调用执行前判定，无法回答来源时拒绝该调用
-- 支持本地运行 Jev 兼容判定模型，调用不出本机
-- 桌面安装包覆盖 macOS/Windows/Linux，另支持 Homebrew
+- 将每次工具调用追溯到其诱因（用户提示或被读取的具体段落）
+- shadow/enforce 两级模式：先记录观察再启用阻断
+- 支持 Claude Code、Codex、Cursor 等 7 种编码代理
+- 判定模型可走 API 或本地部署（数据不出本机）
 
 ## 适用场景
 
-- 防止 agent 将网页或 MCP 结果中的指令转化为未授权操作
-- 在使用 Claude Code/Cursor 等 CLI agent 时执行用户意图边界
-- 在不依赖云端 API 的前提下本地完成调用判定
+- 防止代理被 README、issue、网页中的注入指令诱导执行越权操作
+- 团队以 enforce 模式阻断代理对数据库和外部渠道的未授权调用
+- 先用 shadow 模式观察代理日常操作再逐步启用拦截
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ WithHuman 是面向自主编码 agent 的运行时安全层：在工具调用执
 ## 证据(README 行号)
 
 > L3:  A runtime security for autonomous AI coding agents.
-> L4:  Enforce user intent at the execution boundary, preventing untrusted instructions from turning into unauthorized act
-> L29: - **Works with the agent you use** — Claude Code, Codex, Cursor, Hermes, OpenClaw, Copilot CLI,
+> L36: - **Works with the agent you use** — Claude Code, Codex, Cursor, Hermes, OpenClaw, Copilot CLI,
+> L44: A hook in your agent sends each tool call to the engine before it runs, and waits. The engine
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2fb929220e21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4611608c2336` · [字段定义](../../DATASET.md)*

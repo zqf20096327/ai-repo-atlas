@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/greenlogs/aseprite-mcp-live) · 个人维护 · 中文 README
 
-**连接 AI 与 Aseprite 的 MCP 服务，实现像素画实时协作**
+**让 AI agent 通过 MCP 实时读写 Aseprite 画布协作像素画**
 
-通过 Model Context Protocol 将支持 MCP 的客户端（Codex、ClaudeCode 等）与 Aseprite 连接：Python stdio MCP 服务加 Lua 扩展经本机 WebSocket 通信，可读取和编辑打开文档（含未保存画布）、以 PNG 返回预览、撤销重做，可选启用基础动画（加帧/删帧/标签），另保留 116 个 CLI 磁盘文件批处理工具。实时编辑限普通 RGB 图层，不自动保存，仅监听本机回环地址。需 Python 3.13+ 与 uv，经 PyPI/uvx 或源码构建安装，配套 .aseprite-extension 扩展。
+一个 MCP 服务器，将支持 MCP 的客户端（如 Codex、ClaudeCode 等 Agent）与 Aseprite 连接，实时读取和编辑未保存画布、返回 PNG 预览、撤销重做及可选基础动画，同时保留上游 CLI 磁盘文件批处理能力。架构上 Python 服务经 stdio 与客户端通信，Lua 扩展经本机 WebSocket 编辑内存文档。需自行安装 Aseprite 1.3+ 与配套扩展，仅支持本机回环连接，编辑不自动保存，仅验证过 Windows 环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实时读取和编辑打开文档，包括未保存画布
+- 实时读取和编辑已打开的未保存画布，绑定文档与修订
 - 预览以 PNG 图片返回给支持图片内容的 MCP 客户端
-- 撤销重做沿用 Aseprite 原生历史，一次编辑批次对应一次撤销
-- 可选基础动画与 116 个 CLI 磁盘文件批处理工具
+- 可选动画能力集：帧增删、帧时长与动画标签管理
+- 保留上游 116 个 CLI 磁盘文件工具用于批处理
 
 ## 适用场景
 
-- 让 AI agent 在我打开的 Aseprite 画布上协作绘制像素画
-- 通过对话让 AI 批量绘制像素、矩形并即时预览效果
-- AI 批处理磁盘上的 Aseprite 文件
+- 让 AI agent 在同一文档中与我协作绘制像素画
+- 实时预览 AI 生成的场景或物品绘制结果
+- 用 CLI 工具批量处理磁盘上的像素图文件
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L13: Aseprite MCP 将支持 MCP 的客户端如`Codex`，`CluadeCode`，`DeepseekHarness`等Agent与 Aseprite 连接起来，支持读取和编辑未保存画布、图片预览、撤销重做及可选基础动画
-> L144: Python MCP 服务通过 stdio 与客户端通信；Lua 扩展通过本机 WebSocket 连接服务，编辑 Aseprite 中的内存文档。实时编辑绑定明确的文档与修订，切换活动窗口不会改变操作目标。
+> L13: Aseprite MCP 将支持 MCP 的客户端如`Codex`，`CluadeCode`，`DeepseekHarness`等Agent与 Aseprite 连接起来，支持`实时`读取和编辑未保存画布、图片预览、撤销重做及可选
+> L150: Python MCP 服务通过 stdio 与客户端通信；Lua 扩展通过本机 WebSocket 连接服务，编辑 Aseprite 中的内存文档。实时编辑绑定明确的文档与修订，切换活动窗口不会改变操作目标。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `61a417d37dc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e7df986c4aa7` · [字段定义](../../DATASET.md)*

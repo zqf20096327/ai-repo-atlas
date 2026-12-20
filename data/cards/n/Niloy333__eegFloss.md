@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Niloy333/eegFloss) · 组织维护
 
-**自动识别睡眠 EEG 伪迹并评估数据可用性的 Python 包**
+**睡眠研究者的 EEG 伪影检测与数据可用性评估库**
 
-面向睡眠研究者的 Python 包，核心是 eegUsability 机器学习模型：读取 EDF/BDF 格式的睡眠 EEG，检测高噪声、尖峰噪声、M 形噪声等伪迹片段，按多数规则与给定睡眠分期合并生成伪迹剔除后的分期，并计算睡眠统计量；配套 eegMobility 模型基于加速度计数据自动识别 Time-in-Bed。模型基于 Zmax 头环 15 名受试 127 夜人工标注数据训练，可应用于符合 AASM 标准的其他设备数据。不内置自动睡眠分期器；TIB 检测仅在 Zmax 数据上验证。以脚本集合形式在 conda 环境中运行。
+面向睡眠研究的 Python 包，用 eegUsability 机器学习模型检测睡眠 EEG 记录中的伪影段落并判定数据可用性，基于 Zmax 可穿戴头带 15 名受试者 127 晚数据训练并经 Wearanize+ PSG 数据外部验证。附带 eegMobility 模型从加速度计数据估计活动量与在床时间（TIB），可与外部睡眠分期分数合并生成去伪影分数、睡眠统计与可视化。仅支持 EDF/BDF 格式，不含内置自动睡眠分期器，对非 Zmax 设备的应用标注为实验性。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- eegUsability ML 模型检测多类伪迹并输出数据可用性评分
-- 结合用户提供的睡眠分期生成伪迹剔除后的分期与统计量
-- eegMobility 模型从加速度计数据自动检测 Time-in-Bed
-- 提供 4 个版本的 eegUsability 模型（F1 84.87–89.4%，8 小时数据处理约 3–36 秒）
+- eegUsability ML 模型检测睡眠 EEG 伪影段落并输出数据可用性判定
+- eegMobility 模型基于 Zmax 加速度计数据自动检测在床时间（TIB）
+- 结合外部睡眠分数生成去伪影睡眠分数与睡眠统计、可视化
+- 支持 EDF/BDF 输入，提供 Zmax 之外设备的实验性使用路径
 
 ## 适用场景
 
-- 清洗可穿戴设备或 PSG 采集的睡眠 EEG 伪迹
-- 自动评估睡眠数据是否适用于自动分期模型
-- 从 Zmax 加速度计数据自动识别在床时间并计算睡眠统计
+- 睡眠研究前筛查 Zmax 记录中受伪影污染的段落
+- 将已有睡眠分期分数与可用性结果合并生成去伪影分数
+- 基于加速度计数据自动确定 Lights Out/Lights On 与在床时长
 
 ## 场景标签
 
- · 领域:睡眠研究/生物医学信号处理
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L22: eegFloss addresses this challenge with *eegUsability*—a machine learning (ML) model designed to detect artifact-con
-> L60: - Detects artifacts in sleep EEG data using a chosen eegUsability model.
-> L136: eegUsability detects the following artifacts in raw sleep EEG data:
+> L9: **— A Python package to *floss out* artifacts from sleep EEG recordings**
+> L20: eegFloss addresses this challenge with *eegUsability*—a machine learning (ML) model designed to detect artifact-con
+> L80: - Detects artifacts in sleep EEG data using a chosen eegUsability model.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `867e7df0d0e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1349e718d1b9` · [字段定义](../../DATASET.md)*

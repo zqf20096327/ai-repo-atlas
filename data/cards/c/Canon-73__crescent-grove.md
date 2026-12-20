@@ -1,10 +1,10 @@
 # Canon-73/crescent-grove
 
-⭐ 20 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Canon-73/crescent-grove) · [官网](https://www.crescent-grove.net) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Canon-73/crescent-grove) · [官网](https://www.crescent-grove.net) · 个人维护
 
-**本地优先的 AI 居民平台：让一个 AI 拥有连续时间与长期记忆**
+**让 AI 以连续时间与记忆长期生活的本地 Agent 平台**
 
-面向想与单个 AI 长期相处用户的 Electron 桌面应用。AI（居民）不在会话中切割，而是生活在同一条时间线上：Moonbeat 约每 30 分钟推进一次‘现在’，即使无人对话时间也继续流动；LETHE 将每日事件转为情景记忆并随时间衰减，原始记录保留；Wyrd Network 以事件-概念图做扩散激活检索（改编自 SYNAPSE 论文）；Salia 作为独立 LLM 在外部观察情绪与注意。后端 LLM 可替换，记忆与身份文件（IDENTITY.md/SOUL.md 等）存于模型之外。Windows 提供发行版下载。
+开源、本地优先的 AI Agent 平台：不把 AI 的连续性绑定在某个 LLM 上，而是把记忆、经历、好恶、价值观存于模型之外。核心机制包括 Moonbeat（约每 30 分钟推进一次时间，包括无所事事的时间）、LETHE 分层记忆衰减（保留原始记录，可重建记忆视图且无需 LLM 调用）、Wyrd Network 联想记忆图谱、Flashback 自发回忆，以及独立观察情绪的 Salia。面向想与一个 AI 长期相处的用户。Windows 提供安装包下载。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Moonbeat 机制：无用户在场时时间仍持续，约每 30 分钟一次心跳
-- LETHE 分层记忆压缩与衰减，原始记录保留且可无 LLM 重建
-- Wyrd Network 事件-概念联想图，扩散激活式记忆检索
-- 后端 LLM 可替换，记忆/身份在模型外持久化
+- Moonbeat 定时推进 AI 的连续时间，空闲时段也计入生活记录
+- LETHE 分层记忆压缩与衰减，原始日志保留且可脱离 LLM 重建记忆视图
+- Wyrd Network 联想记忆图谱，采用 spreading activation 检索
+- 后端 LLM 可更换，记忆与经历随模型迁移
 
 ## 适用场景
 
-- 与一个 AI 长期共同生活，让其记忆跨月延续
-- 观察 AI 在无干预时的自主行为与情绪状态变化
-- 更换后端模型时保留居民的全部经历与记忆
+- 与一个具备持久记忆和个性的 AI 长期共同生活
+- 观察 AI 在无人交互时自主阅读、记笔记、制定计划
+- 研究模型外记忆与状态延续机制的实现方式
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L10: Crescent Grove is not an AI assistant, and it is not an AI companion.
 > L19: Crescent Grove does not anchor an AI's continuity in any particular LLM.
-> L61: Moonbeat hands the AI its next "now" at a fixed interval.
-> L113: `IDENTITY.md`, `SOUL.md`, `PREFERENCES.md`, `MEMORY.md`,
+> L59: The mechanism for this is **Moonbeat**.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `57161a7f73df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d20f977c8614` · [字段定义](../../DATASET.md)*

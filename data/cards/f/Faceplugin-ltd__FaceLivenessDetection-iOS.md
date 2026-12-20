@@ -2,9 +2,9 @@
 
 ⭐ 20 · Swift · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceLivenessDetection-iOS) · [官网](https://faceplugin.com/face-liveness-detection/) · 组织维护
 
-**iOS 人脸活体检测 SDK 演示应用：设备端反欺诈识别攻击**
+**iOS 端侧人脸活体检测与防伪 SDK，面向 KYC 身份核验**
 
-FacePlugin 面向 iOS 的人脸活体检测 SDK 的官方演示工程：纯设备端（on-premise）被动活体检测，识别打印照片、视频回放、3D 面具与 deepfake 类攻击，自称 iBeta level 2 级别，全部处理留在 iPhone 上，生物特征数据不出设备。运行时框架（facelivenessdk/FaceLivenessEngine/onnxruntime）因体积过大从 Google Drive 以 zip 下载，解压到仓库根目录后用 Xcode 在实体 iPhone 上运行。许可离线且绑定 bundle id，demo 自带 key，自有 app 需联系获取。不支持模拟器。
+面向 KYC 与远程身份核验的 iOS 端侧活体检测引擎：单帧被动活体打分，以及先防伪门控再引导动作序列（眨眼/微笑/转头）的主动活体，检测打印照片、视频回放、3D 面具与 deepfake 类攻击。全部处理在 iPhone 本地完成，生物特征数据不出设备；按 ISO/IEC 30107-3 做过内部测试。仓库含引擎框架（从 Releases 下载）、生命周期管理 Kit、主动活体界面与演示 App，离线许可证绑定 bundle id。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@ FacePlugin 面向 iOS 的人脸活体检测 SDK 的官方演示工程：纯设�
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 设备端被动活体检测（照片/视频回放/3D 面具/deepfake 攻击）
-- 生物特征数据不出设备，无需云端
-- demo 自带绑定 com.faceplugin.facelivenessdk 的离线许可
-- 提供自有 app 集成步骤（Embed & Sign 三框架 + activate 调用）
+- 被动活体单帧打分与主动挑战序列双重防伪机制
+- 随机化挑战顺序与门控前置以抵抗回放攻击
+- 全部处理在设备本地，无云端依赖
+- 提供 Swift 接口与 @objc 桥接两种接入方式
 
 ## 适用场景
 
-- 在 KYC / 远程身份验证流程中集成人脸活体检测
-- 评估 FacePlugin SDK 的检测效果与 API 形态
-- iOS 实体机上运行反欺诈相机演示
+- 在 App 内集成人脸活体检测完成 KYC 流程
+- 识别打印照片、视频回放与 3D 面具等冒用攻击
+- 无网络或对数据合规有要求的本地身份核验场景
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ FacePlugin 面向 iOS 的人脸活体检测 SDK 的官方演示工程：纯设�
 
 ## 证据(README 行号)
 
-> L26: FacePlugin **Face Liveness Detection SDK for iOS** is a fully on-device anti-spoofing engine for KYC and remote ide
-> L61: |1|Xcode 15+ and a **physical iPhone**|
+> L27: FacePlugin **Face Liveness Detection SDK for iOS** is a fully on-device anti-spoofing engine for KYC and remote ide
+> L31: - **Passive** — the engine scores a single frame. Nothing is asked of the user.
+> L34: All processing stays on the iPhone. **No** biometric data leaves the device.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `41e58e58fbc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4daebb53de39` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # OpenSauce/nam-rs
 
-⭐ 21 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OpenSauce/nam-rs) · [官网](https://docs.rs/nam-rs) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OpenSauce/nam-rs) · [官网](https://docs.rs/nam-rs) · 个人维护
 
-**给音频开发者的纯 Rust 实时 NAM 模型推理库**
+**Neural Amp Modeler .nam 模型的纯 Rust 实时推理库**
 
-读取 Neural Amp Modeler 的 .nam 模型文件并执行神经网络前向计算，面向需要实时安全性的音频宿主（JACK 回调、VST3/CLAP process() 等）。音频线程零堆分配，输出与 Python/C++ 参考实现在每样本 1e-5 内一致。支持 WaveNet、LSTM、SlimmableContainer 架构。限制：不做重采样（采样率不匹配会静默出错）、只跑前向计算，DC blocker 等由宿主负责；不附带模型文件。以 cargo crate 形式提供，MSRV 为 Rust 1.71。
+面向音频线程的 NAM 神经放大器模型推理库，供加载 .nam 捕获文件并逐块处理音频，适配 JACK 回调与 VST3/CLAP process() 等实时音频图。纯 Rust 实现，仅三个依赖，处理过程零分配、不加锁、无系统调用，并有测试强制保证实时安全；输出与 Python/C++ 参考实现校验对齐。支持 WaveNet、LSTM、A2（含可调 CPU 占用的 slimmable 模型）等架构，尚不支持 ConvNet 与多通道输入。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 音频线程零堆分配的实时安全推理
-- 输出与 Python/C++ 参考实现每样本误差 1e-5 内
-- 支持 WaveNet（A1/A2）、LSTM、SlimmableContainer（实时宽度调节）
-- 提供 loudness 与输入/输出电平校准查询 API
+- 处理过程零分配、无锁、无系统调用，测试强制实时安全
+- 与 NAM Core 输出校验：109 个捕获误差低于 −129 dBFS RMS
+- 覆盖 WaveNet/LSTM/A2 架构，含可切换子模型的 SlimmableContainer
+- 自动选择最快 CPU 代码路径，无需编译标志
 
 ## 适用场景
 
-- 在 VST3/CLAP 吉他放大器插件中加载 .nam 模型
-- 在 JACK 实时回调中跑 NAM 前向计算
-- 用宽度调节在 CPU 与质量间做实时权衡
+- 在吉他音箱/踏板模拟插件中加载 .nam 模型做实时推理
+- 在 JACK 或 VST3/CLAP 音频宿主的音频线程中运行神经放大器模型
+- 用 Rust 构建需要零分配实时 DSP 的信号链
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L8: Pure-Rust, real-time-safe inference for Neural Amp Modeler (NAM) `.nam` models.
-> L10: Loads a `.nam` file and runs its neural-network forward pass with **no heap allocation
+> L12: `nam-rs` is built for the audio thread: a JACK callback, a VST3/CLAP `process()`, or any
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `175ac2572571` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f7649c847f86` · [字段定义](../../DATASET.md)*

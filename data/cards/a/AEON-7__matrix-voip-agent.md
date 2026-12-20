@@ -1,10 +1,10 @@
 # AEON-7/matrix-voip-agent
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 个人维护
 
-**Matrix 语音/视频通话 AI 代理：自动接听并桥接 STT/LLM/TTS 对话**
+**Matrix 用户可通过 WebRTC 语音/视频通话直接与 AI 对话**
 
-运行于 Linux 的无头 Matrix WebRTC 语音与视频通话代理：自动接听或发起 Matrix VoIP 呼叫，经 PipeWire 虚拟音频设备将通话音频桥接到 STT、LLM 与 TTS 管线，实现实时语音对话。STT/TTS/LLM 各环节可通过环境变量切换（whisper.cpp、OpenAI Realtime、ElevenLabs，或配套的 qwen3-asr/qwen3-tts/vLLM sidecar 镜像组成全离线栈）。可选视频扩展把 VP8 帧采样进内存环形缓冲，为视觉模型提供 look 工具。需已有 Matrix 服务器与 TURN，或用附带脚本从零部署整套服务器。
+Headless 的 Matrix VoIP 代理：自动接听并发起 Matrix WebRTC 语音与视频通话，音频经 PipeWire 桥接到 LLM 管线，链路为本地 STT（whisper.cpp 或 qwen3-asr-server）+ LLM 推理 + 本地或云端 TTS，实测全合成回复约 1–4 秒。视频模式下从 VP8 帧采样到内存 JPEG 环形缓冲，向具备视觉能力的 LLM 提供 look 工具读取实时画面。面向自托管 Matrix 服务器的使用者，需 TURN 服务器与 Linux 主机；支持多实例多人格部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- STT/LLM/TTS 各环节按环境变量切换，支持全离线 qwen3 + vLLM sidecar 栈
-- 视频扩展：摄像头帧存于内存环形缓冲，视觉 LLM 经 look 工具按需取帧
-- 流式 TTS 与逐句合成两种模式实现全双工对话
-- 多实例多房间运行，每个 Matrix 房间可绑定独立人格的 agent
+- 自动接听/发起 Matrix WebRTC 语音与视频通话，经 PipeWire 桥接音频
+- 本地 STT+LLM+TTS 管线，支持流式 TTS 与逐句分块合成
+- 视频模式：VP8 帧采样进内存环形缓冲，LLM 用 look 工具按需取帧
+- 多实例多人格：每个 Matrix 房间可配独立 bot、提示词与音色
 
 ## 适用场景
 
-- 用任意 Matrix 客户端拨打给我的 AI 语音代理对话
-- 搭建不出网的全离线语音对话栈（自管 Matrix 服务器）
-- 为不同聊天房间部署不同人格与音色的语音机器人
+- 在 Matrix 房间里打电话与 AI 实时语音对话
+- 视频通话中让 AI 描述摄像头画面内容
+- 为不同房间部署不同人格与音色的语音 bot
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `4ef14db159ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `3236ce1fcb59` · [字段定义](../../DATASET.md)*

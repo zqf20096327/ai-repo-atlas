@@ -1,10 +1,10 @@
 # HASHIRU-AI/HASHIRU
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/HASHIRU-AI/HASHIRU) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/HASHIRU-AI/HASHIRU) · 个人维护
 
-**带预算管理的企业级多智能体框架：CEO agent 调度 agent 与工具**
+**预算感知的多智能体编排系统，按难度与成本动态雇佣子代理**
 
-提供创建与管理 AI agent 和工具的框架：架构为层级系统，CEO agent 管理一组员工 agent 与工具，两者均可由 CEO 自主创建、调用和删除。内置 BudgetManager 追踪资源与开销预算并强制限额，本地模型（Ollama）成本可回收、云模型（Gemini/Groq/Lambda）不可回收。支持多种语言模型接入，提供 Gradio Web 界面，默认经 Auth0 认证、可 --no-auth 跳过。附 HASHIRUBench 基准（另仓库）。
+HASHIRU 是一个预算感知的多智能体系统：CEO 代理将请求拆分为子任务，雇佣 manager 与 worker 代理，每个雇佣从上级预算池中分配金额，本地 Ollama 代理还计入内存占用。雇佣按难度（easy/medium/hard）路由到本地或云端模型，云端大额支出前需用户批准。v2 基于 A2A 与 MCP 开放协议，每个代理为 A2A 服务、每个工具经 MCP 提供，HASHIRU 自身可作为 OpenAI 兼容模型、MCP 服务器和 A2A 代理被外部应用接入。默认模型无需 API key。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- CEO agent 层级管理员工 agent 与工具，可自主创建/调用/删除
-- BudgetManager 追踪并强制资源与开销预算限额
-- 支持 Ollama/Gemini/Groq/Lambda 多模型接入
-- 内置预定义工具与 agent，Gradio Web 界面交互
+- CEO→manager→worker 分层雇佣结构，预算池逐级分配并在代码中强制执行
+- 按任务难度路由模型，支持成功率驱动的降级与升级（默认最多 2 次）
+- 三种对外接口：OpenAI 兼容 API、MCP 服务器、A2A 代理
+- 云端大额雇佣/加载大模型的支出需用户批准，默认本地运行无需 API key
 
 ## 适用场景
 
-- 搭建需要预算控制的多 agent 协作系统
-- 在本地与云模型之间按成本管理 agent 调用
-- 通过 Web 界面与自建工具的 agent 交互
+- 在设定预算内让多代理系统自动拆解并完成复杂任务
+- 把多代理系统作为 OpenAI 兼容模型接入 Open WebUI 等聊天应用
+- 通过 Claude Code/Cursor 等宿主以 MCP 方式调用代理系统
+- 在本地 Ollama 与云端 API 之间按隐私与成本自动分配任务
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: This project provides a framework for creating and managing AI agents and tools. It includes features for managing 
-> L19: The architecture consists of a hierarchical system where a CEO agent manages a set of employee agents and tools. Bo
+> L9: HASHIRU is a budget-aware multi-agent system. A CEO agent splits your request into subtasks and hires
+> L14: v2 (in development on `develop`) rebuilds HASHIRU on open protocols. Every agent is its own **A2A** service and
+> L44: **As an OpenAI-compatible model.** `/v1/chat/completions` (streaming or not) and `/v1/models` serve one model,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `17af596517b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `9984a81a7bb7` · [字段定义](../../DATASET.md)*

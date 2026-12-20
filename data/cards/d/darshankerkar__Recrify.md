@@ -1,10 +1,10 @@
 # darshankerkar/Recrify
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/darshankerkar/Recrify) · [官网](https://recrify.co) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/darshankerkar/Recrify) · [官网](https://recrify.co) · 组织维护
 
-**面向招聘方与候选人的 AI 辅助招聘平台**
+**面向招聘团队与候选人的端到端 AI 招聘平台**
 
-基于 React 19 + Django 的招聘 Web 平台，覆盖双端角色流程：招聘方管理职位、批量处理简历、安排与监控面试、查看仪表盘；候选人浏览职位、上传简历、用 AI 简历分析器获得评分与改进建议、跟踪申请并进入浏览器端面试间。AI 为嵌入功能（简历分析、聊天助手），集成 Google Generative AI、Firebase 认证、Cashfree 支付与 PeerJS/face-api.js 实时面试工具。通过克隆源码部署，另有在线站点。
+基于 Django + React 的招聘平台，覆盖职位发布、简历批量处理、候选人追踪、面试安排与招聘仪表盘。候选人侧提供 AI 简历分析（评分与改进建议）与嵌入式 AI 聊天助手；面试环节支持浏览器视频通话、限时编程题，并通过 face-api.js 采集人脸、专注度与全屏信号供面试官审查。内置订阅计划、支付（Cashfree）与监控加购等商业化流程，提供在线演示站点。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- AI 简历分析器：角色匹配反馈、评分与改进建议
-- 招聘方批量简历上传与候选人管理
-- 浏览器端面试间与面试监控附加包购买
-- 订阅计划与 Cashfree 支付集成
+- AI 简历分析器提供基于职位的反馈与评分
+- 浏览器端视频面试与限时编程轮
+- 基于 face-api.js 的人脸/专注度/全屏监控信号
+- 招聘方与候选人双角色的任务看板与访问控制
 
 ## 适用场景
 
-- 招聘团队发布职位、筛选简历并管理面试流程
-- 候选人获取简历质量分析并跟踪申请进度
-- 在浏览器中进行线上面试并购买监控额度
+- 批量上传并分析候选人简历辅助筛选
+- 在线安排并主持视频面试与编程测试
+- 候选人上传简历获取 AI 质量分析与改进建议
 
 ## 场景标签
 
-`文档问答` `聊天机器人` · 领域:对话与助手
+`文档解析` `AI 写作` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L3: Recrify is an AI-powered hiring platform built to streamline the full recruitment journey, from job discovery and re
 > L26: - **AI Resume Analyzer** - Candidates can receive role-based feedback, score-oriented analysis, and resume improvem
 > L27: - **AI Chat Assistant** - Embedded assistant for platform guidance and hiring-related interactions.
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `1ab809ea94aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dfa6f1280f02` · [字段定义](../../DATASET.md)*

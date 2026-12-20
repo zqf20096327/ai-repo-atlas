@@ -1,10 +1,10 @@
 # clayrune-io/clayrune
 
-⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/clayrune-io/clayrune) · [官网](https://clayrune.io) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/clayrune-io/clayrune) · [官网](https://clayrune.io) · 个人维护
 
-**本地运行多个 Claude Code agent 的统一仪表盘与调度管理面板**
+**本地运行的多 Claude Code agent 任务管理仪表盘**
 
-面向使用 Claude Code CLI 的开发者，提供单面板管理多项目、多并行 agent 会话的自托管仪表盘。在本地机器上以子进程方式启动 claude CLI，配合订阅而非 API。功能含定时调度（once/daily/cron）、跨会话长期记忆、git worktree 隔离、PreToolUse 钩子拦截不可逆命令、GitHub Issues 双向同步、Token 成本统计及手机端经隧道访问。支持 Gemini、Codex、Aider、OpenCode、Goose 等多后端。提供 Windows/macOS/Linux 安装脚本与源码运行（Python 3.9+、Flask）。
+Clayrune 是在已有 Claude Code 会话之上运行的管理面板：把多个项目的 agent 会话汇总到一个仪表盘，支持定时/间隔/cron 调度无人值守运行、跨会话长期记忆与项目台账、git worktree 隔离并行 agent、token/成本统计与 GitHub Issues 双向同步。通过移动 App 经安全隧道远程访问。架构为 Flask 后端 + 无构建步骤的前端 + JSON 文件存储，以子进程方式调用 claude CLI。源码运行需 Python 3.9+ 和 Claude CLI。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 以子进程运行 Claude Code CLI，单面板管理多项目多并行 agent
-- 定时调度与无人值守运行，含命令拦截钩子与邮件续跑
-- 跨会话长期记忆与按项目的记忆预载
-- git worktree 隔离防止 agent 互相覆盖；支持 Gemini/Codex/Aider/OpenCode/Goose
+- 多项目单仪表盘汇总所有 Claude Code agent 会话
+- 调度器（once/daily/interval/cron）支持无人值守运行，等待用户时发出信号
+- 跨会话长期记忆与每项目记忆 agent
+- 同时支持 Claude Code 之外的 Gemini、Codex、Aider、OpenCode、Goose
 
 ## 适用场景
 
-- 同时推进多个项目的 agent 会话并在一处查看状态
-- 安排 agent 定时或无人值守运行，需要时再介入
-- 在手机上远程查看和干预本地运行的 agent
+- 同时管理多个项目里的多个编码 agent
+- 让 agent 定时自主检查逾期任务并跟进
+- 通过手机远程查看和介入 agent 运行
+- 多 agent 并行时用 worktree 隔离避免覆盖
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Clayrune is a dashboard over the Claude Code sessions you already run. Every
-> L178: instead of a database, and the `claude` CLI spawned as a subprocess. One Python
+> L217: instead of a database, and the `claude` CLI spawned as a subprocess. One Python
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `9a8397d35831` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cd1ceb522caf` · [字段定义](../../DATASET.md)*

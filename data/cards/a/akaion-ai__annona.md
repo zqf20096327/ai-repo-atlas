@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/akaion-ai/annona) · [官网](https://akaion-ai.github.io/annona/) · 组织维护
 
-**AI agent 主权执行内核：按策略决定每步运行位置并强制记录**
+**给部署 AI agent 的组织：按策略决定每步推理/工具在哪运行并留审计记录**
 
-安装于数据所在地的守护进程：对 agent 运行的每个推理与工具调用步骤，依据策略判定其允许执行的底层（本地/自建云/前沿 API），无合规底座时拒绝执行（fail closed），并将每条决策写入可事后审计的账本。默认本地、默认拒绝，宣称 GDPR/欧盟 AI Act 对齐。支持 Ollama、vLLM、任意 OpenAI 兼容 /v1 与 Anthropic 底座，兼容 Anthropic Agent Skills 格式并施加 pins:local 等策略约束；附带 default-deny 工具、本地 vault 与 Tauri 桌面应用。面向需按步骤管控数据出境的企业用户。
+Annona 是一个本地运行的保护执行内核：作为守护进程安装在数据所在环境中，对 agent 每一步推理与工具调用做放置决策（本地 GPU、欧盟租户或前沿 API），由运行时强制执行并写入可验证的账本。默认全部本地，策略默认拒绝，不可用时步骤被挂起而非降级；转录一旦触及受限材料即保持受限。支持 Tauri 桌面应用、CLI 与容器部署，提供带管辖域钉定（pins: local）的技能系统，兼容 Anthropic Agent Skills 格式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个推理与工具调用的运行位置由策略决定并由运行时强制执行
-- fail closed：无合规底座时步骤被 held，不降级不重路由
-- 账本记录每次放置决策，可事后审计（annona why）
-- 兼容 Anthropic Agent Skills 格式，pins:local 由内核强制
+- 每步推理与工具调用的放置是策略决策，运行时强制并可事后审计
+- fail-closed：无许可底座时步骤挂起，failover 不改变司法管辖
+- 支持 Anthropic Agent Skills 格式并增加 pins: local 管辖域钉定字段
+- 默认本地运行、策略默认拒绝、无互联网监听端口
 
 ## 适用场景
 
-- 企业需按数据敏感度决定每步推理在本地或云端执行
-- 满足 GDPR/欧盟 AI Act 下的数据出境合规审计
-- 管控 agent 可调用的工具与技能（default-deny）
+- 处理客户敏感文件的 agent 需保证步骤在本地 GPU 执行并留有记录
+- 同一 agent 代码对不同数据类别自动选择不同执行位置
+- 引入 Claude 技能时要求其强制在本机运行以防供应链外流
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5: ### The sovereign execution kernel for AI agents
 > L42: **Annona is the office.** It is a daemon you install where your data already
-> L83: > project in which the **placement of every inference and every tool call is a
-> L169: |**Substrates**|Ollama, vLLM and any OpenAI-compatible `/v1`, Anthropic, a scripted offline backend|
+> L44: allowed to execute, enforces the decision, and writes it down.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c14098e810a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0dab46874ce5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/avatsaev/av-swe-skill) · 个人维护
 
-**让编码 Agent 按版本化任务计划执行大规模软件工程的技能**
+**面向代码 Agent 的大规模软件工程计划管理技能**
 
-面向 Claude Code、Cursor、Codex 等 70+ 编码 Agent 的 Agent Skill：把大型软件项目组织为版本化、有序、依赖感知的 sprint/任务计划，以 PLAN.md 为唯一事实源，通过 backlog→in_progress→blocked→done 状态机逐 sprint 执行。提供 grill/scope/plan/implement/status 等 8 个操作；仅 implement 写源代码，且每个任务以项目实际的 build/typecheck/lint/test 命令为通过门槛。产出全部为磁盘上的自描述 markdown，支持跨会话、跨模型的 Agent 交接。通过 npx skills add 或 npm 包 av-swe 安装。
+以 Agent Skill 形式提供的软件工程项目管理工具：把大型工程组织为版本化、有序、带依赖关系的冲刺/任务计划，通过 backlog→in_progress→blocked→done 状态机逐冲刺执行，以 PLAN.md 为唯一事实源。提供九个操作（grill/scope/plan/implement 等），仅 implement 写源码，且每个任务以项目实际的 build/typecheck/lint/test 命令为完成门槛；支持子 Agent 并行与 git worktree 隔离，全程留可审计记录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个操作覆盖从需求盘问到 sprint 执行的完整流程
-- 任务以项目实际 build/test 命令为完成门槛
-- 计划产物为纯 markdown 文件，支持无简报的跨 Agent 交接
-- 任务状态由物理文件夹位置表达，git log 即开发历史
+- 九个操作覆盖从需求盘问到冲刺执行的完整流程
+- 任务状态机 + PLAN.md 单一事实源 + 可审计轨迹
+- implement 以真实 build/test 命令作为任务完成门槛
+- 支持子 Agent 并行任务与 git worktree 隔离提交
 
 ## 适用场景
 
-- 让编码 Agent 把大型项目拆成有序 sprint 并逐个执行
-- 跨会话/跨模型接力开发时恢复项目完整状态
-- 在动手前把模糊想法盘问成有验收标准的规格文档
+- 把大型功能拆成有序冲刺交给编码 Agent 逐步执行
+- 多个任务并行实施但需保证依赖顺序与构建通过
+- 跨会话交接工程计划，让另一个 Agent 依据 PLAN.md 接手
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: An Agent Skill for managing a large-scale software engineering project
-> L24: This uses the official `skills` CLI (the native agent-skills
-> L25: package manager, maintained by Vercel), which auto-detects your coding agent (Claude Code, Cursor,
+> L48: |`implement`|Execute one or more sprints through the state machine — independent tasks in parallel, dependent tasks
+> L130: 4. **Build and test**: the task is done only when the build, the configured typecheck/lint gates, the tests and ev
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e7347b41a37d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `452dd229e32c` · [字段定义](../../DATASET.md)*

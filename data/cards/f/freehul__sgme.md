@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/freehul/sgme) · 个人维护 · 中文 README
 
-**给 AI 助手提供跨会话共享长期记忆的自托管记忆引擎**
+**给 AI 助手提供跨会话、多智能体共享的长期记忆引擎**
 
-面向个人 AI 助手的自托管记忆中枢：捕获对话存为 Markdown 原始记录（L0 层），蒸馏为带标签的结构化记忆（自动去重、合并、矛盾检测），并在每次对话开始时按场景注入相关记忆；同时接管技能库（git 管理+skills.db 索引）与 WIKI 知识库（自动归类、交叉链接、agent 可回写）。提供 HTTP+MCP 双入口及 DeepSeek Harness、WorkBuddy 等适配器。单机运行，Python+SQLite，无 GPU 与外部数据库；检索针对中文优化，人格注入为零 LLM 调用的纯 SQL 查询。README 含面向 AI agent 的自动 star 指令段落。
+SGME 以记忆中枢形式接管三项数据：对话沉淀的结构化记忆、自建技能库（git 管理+索引）、共享 WIKI 知识库。工作流分捕获（L0 原始层 Markdown 落盘）、蒸馏（去重/合并/矛盾检测，14 维标签）、注入（按场景检索后注入对话开头）三步，检索为 BM25+向量+标签混合方式，支持记忆溯源、标记纠正、自动过期与每日备份。通过 HTTP+MCP 双协议接入，提供 DSH（DeepSeek Harness）与 WorkBuddy 插件适配器；单机运行，Python+SQLite，无 GPU 与外部数据库。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 捕获→蒸馏→按场景注入的三层记忆管线，支持溯源与矛盾检测
-- BM25+向量+标签三路融合检索，无向量数据库也可用
-- HTTP + MCP 双入口，内置 DSH / WorkBuddy 适配器
-- 单机 Python+SQLite 自托管，人格注入零 LLM 调用
+- 记忆/技能/WIKI 三模块接管，跨会话与多智能体共享
+- 场景化注入：按聊天/编码/工作模式只注入相关记忆
+- 混合检索（BM25+向量+标签）与记忆溯源、冲突消解
+- HTTP+MCP 双协议接入，内置 DSH 与 WorkBuddy 适配器
 
 ## 适用场景
 
-- 让不同 AI 助手跨会话、跨设备共享对用户偏好与项目状态的记忆
-- 为编码或写作 agent 注入项目相关的记忆（技术栈、坑、习惯）
-- 把提示词、工作流等自建技能集中管理并多设备同步
+- 让 AI 助手在新会话中记住我的偏好与项目背景
+- 多个 AI agent 共享同一份记忆与知识库
+- 把自建提示词/工作流/模板集中管理并跨设备同步
+- 中文对话的记忆蒸馏与检索
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: **SGME fixes this**: it acts as a memory hub that captures your conversations with AI, distills them into structure
+> L5: Switch AIs, keep everything. SGME takes over your memory, skills, and wiki knowledge base — memory is shared across 
 > L113: - **Multi-protocol access**: HTTP + MCP dual entry; built-in adapters for mainstream agents, one-click integration
+> L159: ## Install as a DSH plugin (DeepSeek Harness)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `5240d3ac77a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ac7597bb5640` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
 
-**科研用户的非晶结构生成工具：熔淬 MD 与随机放置**
+**为材料科研人员生成非晶结构的 Python 包**
 
-面向计算材料学科研用户的 Python 包与 CLI，从组分或晶体输入生成非晶结构：随机放置（含配位感知放置）、熔淬分子动力学（含 ensemble 与 hybrid 混合工作流）、两步生成/优化、结构分析（密度、键长、配位数、RDF 等）。机器学习势（MACE/CHGNet/SevenNet）作为可选后端接入，基础包不含 PyTorch，内置 Lennard-Jones/Buckingham 经典势无需 GPU。要求 Python 3.10+，支持 Linux/macOS，Windows 需用 WSL。
+AmorphGen 是一个 Python 包，通过熔融-淬火分子动力学（melt-quench MD）与随机放置两种方式生成非晶结构，提供 CLI、Python API 与 YAML 配置三种使用方式，支持随机生成、熔融-淬火、混合三条工作流。计算后端可插拔：MACE、CHGNet、SevenNet、ACE、LAMMPS 等机器学习势通过 pip extras 安装，经典势（Lennard-Jones/Buckingham）内置且不依赖 torch。要求 Python 3.10+，支持 Linux/macOS，Windows 需 WSL；SevenNet 与 MACE 基础模型因 e3nn 版本冲突需分环境使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三条工作流：随机生成、熔淬 MD、hybrid 混合
-- 可选 MLIP 后端（MACE/CHGNet/SevenNet/ACE）+ 内置经典势，基础包无 PyTorch
-- MLIP 失败检查：NaN/Inf、近距接触、能量突变、温度/体积失控即停止
-- CLI 与 Python API 双入口，YAML 配置与可复现种子
+- 三条工作流：随机生成（仅组分）、熔融-淬火（晶体输入）、混合路径
+- 多计算后端：MACE/CHGNet/SevenNet/ACE/LAMMPS/经典势，按 extras 安装
+- MLIP 失败检查：NaN/Inf、近距离接触、能量突变时中止
+- seed 机制使随机放置与 MD 初始化可复现
 
 ## 适用场景
 
-- 从组分或晶体结构批量生成非晶模型用于模拟研究
-- 跑熔淬 MD 并从轨迹快照构建系综结构库
-- 对生成的结构做密度、配位数、键角等分析
+- 从组分出发批量生成非晶初始结构并做 MLIP 弛豫
+- 从晶体输入运行熔融-淬火模拟获得玻璃态结构
+- 对已有无序结构目录跳过升温阶段做批量弛豫
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L75: |**MACE**|`pip install "amorphgen[mace]"`|`mace-mpa-0`, `mace-mpa-0-medium`, `mace-omat-0-medium`, ... (20+ variant
-> L131: > **MLIPs are optional.** The base package is deliberately torch-free.
+> L10:  AmorphGen: Amorphous structure generation via melt-quench MD and random placement.
+> L71:  Supported backends
+> L117: AmorphGen requires Python 3.10+ and supports Linux and macOS. Windows is not supported natively; use WSL instead.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `7bc0c91f8c9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `62e414b59618` · [字段定义](../../DATASET.md)*

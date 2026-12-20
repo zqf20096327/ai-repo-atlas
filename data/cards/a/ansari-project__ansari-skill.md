@@ -1,10 +1,10 @@
 # ansari-project/ansari-skill
 
-⭐ 21 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ansari-project/ansari-skill) · 个人维护
+⭐ 21 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ansari-project/ansari-skill) · 组织维护
 
-**回答伊斯兰教义问题的 Agent Skill，基于 Quran/Hadith 权威来源**
+**伊斯兰知识问答的 Agent 技能：依据古兰经与圣训回答**
 
-符合 Agent Skills 规范的技能包：安装到 Claude Code、GitHub Copilot、OpenAI Codex CLI、Cursor、Gemini CLI、OpenClaw 等平台后，指示 AI agent 调用 Ansari API，输出以 Quran、圣训集与古典伊斯兰学术为依据的回答。API 无需认证与 API key。安装方式包括上传 zip 至 Claude 设置、复制目录到各平台 skills 目录、clawhub 安装器及 npx openskills 通用安装器。MIT 许可。
+一个符合 Agent Skills 规范的技能包，用户提出伊斯兰教义、历史、伦理与实践问题时，技能指示 AI agent 调用 Ansari API 获取基于古兰经、真实圣训集与经典学者著作的答案，API 无需认证与 key。安装方式为将 ansari/ 目录复制到各平台的 skills 目录，或通过 zip 上传、clawhub、npx openskills 安装。注意：该仓库已于 2026-11-25 弃用，迁移至 iaser-ai/ansari，旧安装副本调用的 API 路由将在要求 key 后失效。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 基于 Quran、圣训集与古典学术的 API 检索回答
-- 兼容 Agent Skills 规范的多个平台与 CLI
-- API 无需认证与 API key
-- 支持 npx openskills 通用安装器
+- 基于古兰经、圣训集与经典学术来源回答伊斯兰问题
+- 兼容 Claude、GitHub Copilot、Codex CLI、Cursor、Gemini CLI 等平台
+- Ansari API 无需认证与 API key
+- 提供 npx openskills 与 clawhub 通用安装途径
 
 ## 适用场景
 
-- 在 Claude/Copilot/Cursor 等 agent 中提问伊斯兰教义并获有据回答
-- 查阅 Quran 与圣训关于特定主题的论述
+- 在 Claude Code/Copilot 等 agent 中查询伊斯兰教义与实践问题
+- 向 AI 询问古兰经与圣训出处支撑的答案
+- 为支持 Agent Skills 规范的平台添加宗教知识能力
 
 ## 场景标签
 
- · 领域:宗教知识问答/Agent 技能
+`文档问答` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: An Agent Skill that answers questions about Islamic theology, history, ethics, and practice using authentic sources 
-> L90: When you ask an Islamic question, the skill instructs the AI agent to call the Ansari API — a service that provides
+> L11: An Agent Skill that answers questions about Islamic theology, history, ethics, and practice using authentic sources
+> L98: When you ask an Islamic question, the skill instructs the AI agent to call the Ansari API — a service that provides
+> L13: Works with Claude (web, desktop, and Code), GitHub Copilot, OpenAI Codex CLI, Cursor, Gemini CLI, and any platform 
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `dfdff6b0836b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c418765c9269` · [字段定义](../../DATASET.md)*

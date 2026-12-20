@@ -2,9 +2,9 @@
 
 ⭐ 20 · PHP · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mohamed-ashraf-elsaed/claude-agent-sdk-laravel) · [官网](https://mohamedashrafelsaed.com/projects/claude-agent-sdk-laravel/) · 个人维护
 
-**PHP/Laravel 封装 Claude Code CLI 的 Agent SDK**
+**给 Laravel 开发者提供封装 Claude Code CLI 的 Agent SDK**
 
-面向 Laravel 开发者的 Composer 包，将 Claude Code CLI 包装为 PHP 库，使应用可调用文件操作、bash 命令、代码编辑、web 搜索等工具能力。SDK 提供流式响应、12 种 hook 事件、子代理定义、MCP 服务器接入（stdio/SSE 等）、结构化 JSON 输出、会话恢复、沙箱隔离与进程中断控制。运行需 PHP 8.1+、Laravel 10-13、全局安装的 Claude Code CLI 与 Anthropic API key。
+PHP/Laravel 的 Claude Agent SDK，通过封装 Claude Code CLI 让 Laravel 应用以库的形式调用 AI agent 能力。提供流式与回调式查询、Fluent 选项构建器、系统提示词、四种权限模式及自定义权限回调、12 种 hook 事件、子 agent 委派、schema 校验的结构化输出、会话恢复、MCP 服务器接入、沙箱运行与进程中断控制。依赖 PHP 8.2+、Laravel 12/13、全局安装的 Claude Code CLI 与 Anthropic API key，经 Composer 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过 Fluent Builder 配置工具白名单/黑名单与权限模式（5 种）
-- 12 种 hook 事件与自定义权限回调（可修改工具输入）
-- 子代理委托、MCP 服务器接入与结构化 JSON 输出
-- 沙箱隔离、stderr 监控与进程中断/生命周期控制
+- 封装 Claude Code CLI，提供文件操作、bash、代码编辑、Web 搜索等工具调用
+- 12 种 hook 事件与自定义 canUseTool() 权限回调
+- 子 agent、MCP 服务器、结构化 JSON 输出与会话恢复
+- 沙箱运行、stderr 监控与进程级中断/生命周期控制
 
 ## 适用场景
 
-- 在 Laravel 应用中构建使用工具的 Claude agent
-- 通过 MCP 协议给 agent 接入外部工具
-- 以 schema 校验的方式获取结构化 agent 输出
-- 跨多次请求维持 agent 会话上下文
+- 在 Laravel 应用中以库形式构建带工具调用的 AI agent
+- 对 agent 工具调用做细粒度权限审批与 hook 注入
+- 通过 MCP 接入外部工具并要求模型输出符合 schema 的 JSON
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `5fb159aca1ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e170114353fa` · [字段定义](../../DATASET.md)*

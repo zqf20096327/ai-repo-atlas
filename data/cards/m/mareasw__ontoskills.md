@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
 
-**将 SKILL.md 编译为 OWL 2 本体的神经符号技能编译器**
+**把 SKILL.md 与文档编译为可确定性查询的 OWL 2 本体的 agent 知识工具**
 
-面向企业 AI agent 开发者的工具链：把自然语言技能定义（SKILL.md）编译为经 SHACL 校验的 OWL 2 RDF/Turtle 本体，供 agent 以 SPARQL 查询获得确定性答案。由三个组件构成——Python 编写的编译器 OntoCore、Rust 实现的 MCP 服务器 OntoMCP（内存图、亚毫秒级 SPARQL 查询）、GitHub 上的版本化技能仓库 OntoStore，另配 Node.js CLI 一键安装。需 Python 3.10+ 与 Node.js 18+，MIT 许可。
+由编译器 OntoCore、本地 MCP 服务器 OntoMCP（Rust）与 Node.js CLI 组成：将 SKILL.md 编译为经 SHACL 校验的 OWL 2 本体，将文档文件夹编译为带逐字引文与定位器的原子声明图，通过内存 SPARQL 图以固定工具面（skill/graph/documents 系列工具）供 agent 查询。查询时不调用模型，答案确定性且带引用；编译自身技能需 OpenAI 兼容的 API key。提供预置六文档演示知识库可在无 key 下试用，附 BM25/混合检索的基准测量记录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SKILL.md → OWL 2 本体（.ttl）编译，附 SHACL 校验
-- OntoMCP：Rust MCP 服务器，内存图上亚毫秒级 SPARQL 查询
-- OntoStore：GitHub 托管的版本化技能仓库
-- npx ontoskills 一键安装 MCP 运行时
+- SKILL.md → SHACL 校验的 OWL 2 本体，支持内存图上 SPARQL 查询
+- 文档编译为带逐字引文与定位器的声明图，确定性校验器输出 weak/no 判定
+- OntoMCP 本地 MCP 服务器提供固定工具面，查询时零 token 调用
+- 声明检索基准结果（含未达标记录）公开于 RESULTS.md
 
 ## 适用场景
 
-- 将技能文件编译成本体，让 agent 查询获得确定性结果
-- 通过 MCP 服务器为 Claude 类客户端提供技能知识图查询
-- 降低多技能文件造成的上下文消耗
+- 让 agent 通过 MCP 工具确定性地查询编译后的技能知识
+- 把一批文档编译为带引用的可追溯知识库
+- 用小模型按需查询技能片段，避免整文件上下文溢出
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`知识图谱` `Agent 记忆` `文档解析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L29: OntoSkills transforms natural language skill definitions into **validated OWL 2 ontologies** — queryable knowledge 
-> L37:     CORE["OntoCore<br/>━━━━━━━━━━<br/>SKILL.md → .ttl<br/>LLM + SHACL"] -->|"compiles"| CENTER["OntoSkills<br/>━━━━
-> L73: |**OntoMCP**|Rust|MCP server with sub-ms SPARQL queries|
+> L34: A local MCP runtime, **OntoMCP**, serves both to the agent through a small, fixed tool surface. At query time no mo
+> L78: |**OntoCore**|Python|Neuro-symbolic compiler: SKILL.md → OWL 2 ontology; document folders → claim graph|
+> L79: |**OntoMCP**|Rust|Local MCP server: `skill` / `skill_query` / `graph` / `graph_query` for compiled skills and `docu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2dac55d73972` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c187a2df3ae7` · [字段定义](../../DATASET.md)*

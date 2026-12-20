@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/m365-copilot-eval) · 组织维护
 
-**评估 M365 Copilot Agent 回答质量的 CLI 工具**
+**评测 M365 Copilot agent 与插件的 CLI 工具**
 
-面向已部署 M365 Copilot Agent 的租户开发者：通过 CLI 向 agent 发送提示词并收集回答，再用 Azure AI Evaluation 指标自动打分，覆盖 LLM 类（Relevance/Coherence/Groundedness/Similarity）、非 LLM 类（RetrievalQuery/ToolCall 校验）与字符串匹配类共 12 种评估器。以 npm 全局包形式安装，需 M365 Copilot 许可证、Node.js 24.12+ 与 Python 3.13（自动下载）、Azure OpenAI 端点；支持 API key 或 DefaultAzureCredential 无密钥认证。输入支持命令行列表/JSON 文件/交互模式，输出 console/JSON/CSV/HTML。已知限制：Intel Mac 上 broker 登录失败。
+微软提供的命令行评测工具，用于对已部署的 Microsoft 365 Copilot agent 与插件运行可重复测试，输出 HTML/JSON/CSV 结果。内置 Relevance、Coherence 等 9 种评估器（LLM 类、计数类、字符串匹配类），支持 JSON 数据集定义单轮与多轮对话测试；裁判后端可选 GitHub Copilot 或 Azure OpenAI。需 Node.js 24.12+、M365 Copilot 许可与租户管理员批准；V2 处于 Preview，默认执行行为有变更。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 12 种评估器：LLM 类、非 LLM 类（检索/工具调用校验）与字符串匹配类
-- 支持多轮会话线程评估（每线程 1-20 轮，测上下文保持）
-- Azure OpenAI 双认证模式：API key 或 DefaultAzureCredential 无密钥
-- 输出格式含 console/JSON/CSV/HTML 报告
+- runevals CLI 评估已部署 agent 与插件，输出 HTML/JSON/CSV
+- 9 种内置评估器，含需 LLM 裁判与非 LLM 的确定性检查
+- GitHub Copilot 与 Azure 两种 judge 后端
+- JSON 数据集支持单轮、多轮与逐项/逐轮覆盖评估器
 
 ## 适用场景
 
-- 对已上线的 M365 Copilot Agent 做发布前质量评估
-- 验证 agent 回答的相关性与引用、检索查询正确性
-- 回归测试 agent 的工具选择与执行行为
+- 对部署的 M365 Copilot agent 做回归测试
+- 评估插件在 Copilot 中的调用效果
+- 无人值守批量运行评测并导出结果
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A CLI for evaluating M365 Copilot agents. Send prompts to your agent, get responses, and automatically score them wi
-> L9: |Relevance ⭐|LLM-based|1-5|Yes|Assesses how well the agent's response addresses the user's query.|
+> L5: Evaluate Microsoft 365 Copilot agents and plugins (in V2 Preview). Run repeatable tests and review results in HTML, 
+> L13: **Choose a version:** V1 uses the npm `latest` tag and includes agent evaluations, GitHub Copilot and Azure judges,
+> L137: **Relevance** and **Coherence** run by default. Choose checks based on what you need to verify:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `283cfaf29560` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d7d2c45e94cb` · [字段定义](../../DATASET.md)*

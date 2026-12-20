@@ -2,9 +2,9 @@
 
 ⭐ 22 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/codewithmahad/the-ubit-hub-resources) · 个人维护
 
-**给 UBIT 学生的课程资料归档：讲义 PDF 与学习指南**
+**面向 UBIT 学生的按课程与教师组织的课程笔记资料库**
 
-面向卡拉奇大学 UBIT 学生的课程学习资料仓库，集中收录 5 门课程（软件需求工程、数字逻辑设计、线性代数、沟通与演讲技巧、乌尔都语）共 31 个 PDF 及一份 DLD 逻辑门参考表。每门课程文件夹含 README 作为导读地图，说明文件内容与阅读顺序；接受社区通过 PR 贡献资料，禁止受限考试材料与重复文件，采用 MIT 许可证。
+卡拉奇大学 UBIT 学生整理的课程笔记与解题资料库，按课程和授课教师分类，涵盖应用物理、人工智能、离散数学、操作系统、软件工程等十余门课，以 PDF 形式提供笔记、习题解答与实验材料，另含 DSA 学习路线图（31 页、6 阶段、16 周跟踪表）和一个成绩查询网站。使用方式为在 GitHub 上直接阅读或下载 PDF，无需克隆仓库或安装任何东西。接受学生通过 pull request 贡献笔记，仓库采用 MIT 许可但要求保留原作者署名。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 门课程、31 个 PDF 与 1 份逻辑门参考表的集中归档
-- 每门课程配 README 导读地图，标注起始阅读点
-- 通过 PR 接受贡献，要求清晰命名与内容说明
-- MIT 许可证，由个人维护
+- 按课程+教师组织的笔记、习题与实验 PDF 集合
+- DSA Blueprint：31 页、6 阶段路线图与 16 周可打印跟踪表
+- 配套 UBIT Results 成绩与 GPA 查询网站
+- 接受 PR 贡献笔记，可匿名署名
 
 ## 适用场景
 
-- 考试前集中查阅课程讲义与 MCQ 题库
-- 学期中按课程 README 指引系统地自学
-- 学长学姐贡献自己的笔记供后续学生使用
+- 考前复习时查找某门课的笔记和习题解答
+- 假期自学时按路线图系统学习数据结构与算法
+- 贡献自己的笔记帮助下一届学生
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: There are **5 course folders**, **31 PDFs**, and one DLD logic-gates reference sheet here so far. Each shelf has it
-> L23: |**Software Requirement Engineering**|Course outline, then the comprehensive notes|11 PDFs: typed and handwritten n
+> L5: **A notes bank by UBIT students, for this batch and the next.**
+> L20: Choose your course and check the teacher where listed. The larger collections have a guide to what is covered and w
+> L89: 1. **Choose what you need.** Open the course guide or a PDF from the list above. Check the teacher where listed; fo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e14665a276c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d1073da391f5` · [字段定义](../../DATASET.md)*

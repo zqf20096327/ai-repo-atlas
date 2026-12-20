@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
-**面向 multi-agent 系统的按 run 预算治理库**
+**为多智能体运行的 token 消耗设预算并在每次模型调用前强制执行**
 
-为 AI agent 工作流设置单一 run 级预算，在每次模型调用前检查并在超支时抛出 Halt 停止运行，内置 10 条策略，支持跨进程共享账本（经由独立控制面）。另提供 doctor 命令读取本地 Claude Code 会话日志，分析用量构成并给出省钱建议。以 Python 包形式发布（PyPI 名 agent-tokenops），需 Python 3.10+；自身不含服务器、数据库或 UI，控制面需另装 agentplane-control-plane。
+TokenOps 以单个完整 agent 运行为治理单位：为整个工作流设定一份预算，在每次模型调用与工具调用前检查，超限抛出 Halt 停止，内置十种策略可自行扩展。同一预算可跨进程共享，通过外置控制平面（agentplane-control-plane）存放配置与账本。附带 doctor 工具读取本地会话日志分析 token 开销原因，并提供面向 Claude Code、Codex、Cursor 等 9 个编码代理的插件与 saver 模式。需要 Python 3.10+，无服务器模式不需要 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每次模型调用前强制预算检查，超支抛出 Halt
-- 10 条内置策略，可自定义扩展
-- 跨进程共享预算账本（控制面 + ETag 缓存拉取）
-- doctor 命令分析本地会话日志的用量构成，纯本地运行不外发数据
+- run 级预算：整个多步工作流共享一份预算，每次模型调用前强制检查
+- 十种内置策略（位于 docs/policies/），支持自定义扩展
+- 通过控制平面实现跨进程共享预算与共享账本
+- doctor 工具读取本地会话日志，定位最贵 prompt/会话与缓存失效等开销原因
 
 ## 适用场景
 
-- 为多步 agent 工作流设置总预算防止账单失控
-- 多进程 agent 共享同一预算上限
-- 分析 Claude Code 会话日志找出高消耗 prompt 与缓存失效原因
+- 防止多步 agent 工作流的 token 开销失控
+- 多个 agent 进程共享同一份运行预算
+- 分析个人编码助手的用量花在哪里并给出省钱调整
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L20: TokenOps: one budget for one whole agent run, governed before every model call. In the built-in demo, $2.03 spent i
-> L204: TokenOps is not a gateway or a tracing dashboard. It governs the **run**, a full agent workflow, and sits alongsid
-> L237: |**TokenOps (this package)**|the governors: policies, pricing, the ledger view, the hook|a server, a database, a U
+> L37: a single budget for the whole workflow and enforces it before every step,
+> L205: TokenOps is not a gateway or a tracing dashboard. It governs the **run**, a full agent workflow, and sits alongsid
+> L238: |**TokenOps (this package)**|the governors: policies, pricing, the ledger view, the hook|a server, a database, a U
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `414444395cf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8496677c1627` · [字段定义](../../DATASET.md)*

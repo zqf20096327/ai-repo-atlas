@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/adlerqa/wardeniq) · [官网](https://adlerqa.in/products/wardeniq) · 组织维护
 
-**把需求文档转成测试用例并持续核验代码覆盖的 QA 平台**
+**从需求文档生成测试套件并核查代码覆盖的 QA 平台**
 
-面向 QA 与开发团队的开源测试智能平台：上传 PRD/HLD/LLD 文档（PDF/DOCX/Markdown），生成 Functional/E2E/API/非功能四类测试用例，用例由可复用的原子步骤构成并自动去重；可监听仓库将 commit/PR 映射到受影响的用例并计算覆盖率；Mind Map 模式读取生产代码判定各 feature 覆盖状态；支持构建回归测试 Cycle、生成实现代码开 PR、输出 PDF 报告。模型自选：Ollama/OpenAI/Anthropic/Gemini/Mistral/Groq/Bedrock。以单容器应用部署，云端 MongoDB + 托管 LLM 为推荐路径，另提供捆绑 MongoDB 与本地模型的纯本地试用模式。自述为 Beta（v0.2.3），生成质量依赖本地模型与文档描述性。
+面向 QA 团队的开源测试智能平台：上传 PRD/HLD/LLD 文档后生成 Functional/E2E/API/非功能四类测试用例，再持续监控代码仓库，用 LLM 将 commit/PR 映射到受影响的用例，输出 covered/partial/uncovered 判定及证据文件；支持用原子步骤构建可复用用例、文档版本化、回归周期跟踪、覆盖率仪表盘与 PDF 报告。以单个 Docker 容器部署，需外接 MongoDB 与 LLM 后端，也提供捆绑 MongoDB 与本地模型的一体化本地试用模式。README 仅报告了一次试点数据，明确声明质量测量仍在路线图上。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 从 PRD/HLD/LLD 文档生成四类结构化测试用例
-- commit/PR 到测试用例的映射与覆盖率/自动化率统计
-- Mind Map 读取生产代码判定 feature 覆盖状态
-- 支持 Ollama/OpenAI/Anthropic/Gemini/Mistral/Groq/Bedrock 七种模型来源
+- 从 PRD/HLD/LLD（PDF/DOCX/Markdown）生成四类测试用例，可调数量与比例
+- LLM 将 commit/PR 映射到受影响用例并判定 covered/partial/uncovered，附读取的文件证据
+- 原子步骤构建用例，跨功能去重合并，支持文档版本化保留有效用例
+- 自托管 MIT 许可，模型可选（Ollama、OpenAI、Bedrock 等）
 
 ## 适用场景
 
-- 把产品需求文档快速转成可评审的测试用例库
-- 跟踪每次 PR 对测试用例的影响与新增覆盖
-- 为版本发布组建回归测试 Cycle 并逐条跟踪
-- 审计代码相对需求文档的覆盖与缺口
+- 根据需求文档为 AI 生成的代码建立结构化测试套件
+- 持续监控代码变更对需求覆盖的影响并发现缺口
+- 从选定用例构建回归测试周期并跟踪状态
+- 通过仪表盘汇总各项目的覆盖率与自动化率
 
 ## 场景标签
 
-`RAG` `代码生成` · 领域:编码与开发
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L8: > **QC for AI-built software.** Point wardenIQ at your requirement docs and your
-> L16: Upload a PRD, wardenIQ generates a grounded test suite
-> L44: - **Generate test cases from docs** — upload PRD/HLD/LLD files (PDF, DOCX, Markdown);
+> L23:  Create a project, attach a PRD, and wardenIQ generates a typed test suite from it — functional, E2E, API and non-f
+> L57: |Runs|Hosted service|Self-hosted, MIT, any model (Ollama, OpenAI, Anthropic, Gemini, Mistral, Groq, Bedrock)|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `895a49a1852a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c1cb79390972` · [字段定义](../../DATASET.md)*

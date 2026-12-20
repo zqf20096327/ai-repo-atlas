@@ -1,10 +1,10 @@
 # Coff0xc/coffee-skill
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Coff0xc/coffee-skill) · 个人维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Coff0xc/coffee-skill) · 个人维护
 
-**面向 Codex/AgentSkills 客户端的可安装工作流 skill 包**
+**为 Codex/AgentSkills 助手提供可安装的技能工作流包**
 
-以 SKILL.md 格式组织的 skill pack，含 18 个发布 skill，覆盖软件工程、UI、Office 文档（PPTX/XLSX/DOCX 解包检查）、Agent/RAG、API/数据契约、draw.io 科研图与授权安全审计等领域；跨域任务由 coff0xc-skill-router 选主 skill、排阶段并支持执行中重路由。质量证据通过 trigger eval（131 个 proxy cases）、quality eval 与 golden responses 在 release/CI 阶段验证。采用 PowerShell 脚本本地安装；仓库公开可见但为自定义 source-available noncommercial 授权，商用需书面许可。
+面向 Codex / AgentSkills 兼容助手的可安装 SKILL.md 工作流包，覆盖软件工程、Agent/RAG、API/数据、UI 与 Office 产出、研究图表及授权范围内的安全审查等场景。机制包括：窄任务直接路由到具体技能，跨域任务由 skill-router 组合主/辅技能并定义阶段与门禁；产出需附证据（diff、截图、OOXML 结构检查等）；触发评测、质量评测、golden 响应与 CI 作为发布门禁。技能默认走快速规则路径，深引用按需加载。仓库源码可见但非开源许可，商业使用需书面授权。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 18 个发布 skill 覆盖 dev/UI/Office/Agent-RAG/API-安全等领域
-- router 对跨域任务做主 skill 选择、阶段编排与执行中重路由
-- trigger eval 覆盖 131 个本地 proxy cases，CI 自动运行验证门禁
-- Office skill 解包 OOXML 检查 PPTX/XLSX/DOCX 结构、公式与渲染证据
+- 可安装的 SKILL.md 工作流包，含 skill-router 自动组合主/辅技能
+- 产出要求附证据：diff、截图、PPTX/DOCX/XLSX OOXML 结构检查
+- 触发评测（131 个用例）、质量评测、golden 响应与 CI 发布门禁
+- 快速规则优先，深引用按需加载以减少运行开销
 
 ## 适用场景
 
-- 让 Codex/AgentSkills 客户端按任务直达对应 skill 完成编码、UI 或 Office 交付
-- 跨前后端/数据/安全的复合任务由 router 自动编排 skill 工作流
-- 以证据（diff、截图、OOXML 解包、验证输出）约束 agent 交付质量
+- 让 AI 助手以最小修复+验证的方式完成仓库修复任务
+- 从 Markdown 大纲生成可编辑的 PPTX/DOCX/XLSX 并做结构校验
+- 跨域任务由 router 自动编排多个技能并分阶段执行
+- 授权范围内的安全审查与加固建议生成
 
 ## 场景标签
 
-`提示工程` `网络安全` `代码审查` · 领域:Agent 开发
+`提示工程` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: `coffee-skill` 是给 Codex / AgentSkills 兼容客户端安装的工作流 skill pack。它解决的是 AI vibe coding 的三个高频问题：AI 不知道该用什么能力、做出来的东西没质量证据、
-> L244: `coffee-skill` is an installable `SKILL.md` workflow pack. It is built for the three failure modes that hurt agent
+> L10: Turn Codex / AgentSkills-compatible assistants into reusable, verifiable, recoverable workflows without making ordi
+> L12: `coffee-skill` is an installable `SKILL.md` workflow pack. It is built for the three failure modes that hurt agenti
+> L21: This repository is publicly visible, but it is not open-source licensed. Personal learning, research, evaluation, a
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e2d2f981d17b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2ac81c5e644b` · [字段定义](../../DATASET.md)*

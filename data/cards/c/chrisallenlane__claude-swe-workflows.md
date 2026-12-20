@@ -2,34 +2,35 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/chrisallenlane/claude-swe-workflows) · 个人维护
 
-**Claude Code 的可组合软件工程工作流技能集**
+**面向 Claude Code 用户的可组合软件工程工作流技能集**
 
-面向 Claude Code 的插件，提供一组按命名空间组织的斜杠命令技能：/lead-* 自主编排器（OODA 循环的技术负责人、bug 收敛循环、综合重构、全维度审查）、/implement-* 工单实现、/scope-* 规划出票、/review-* 只读审计（架构/测试/性能/可访问性/安全等）、/think-* 推理技能、以及 /bug-*、/tidy-*、/test-mutation 等。技能采用分层组合：高层技能调用低层技能，可按任务层级进入。通过 claude plugin 命令安装。
+以 Claude Code 插件形式分发的一套可组合软件工程技能，按分层架构组织：/implement 实现工单，/scope 规划并生成工单，/review-* 提供只读审计（测试、性能、安全、可访问性、发布检查），/think-* 提供推理反馈，另有 /bug-*、/tidy-*、/refactor 等。/implement、/bug-hunt、/review-repo 支持在预先授权下自主运行，并共享自主性纪律（指挥官意图、风险预算等）。通过 Claude 插件市场两条命令安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 分层组合架构：从单工单到多批次项目使用同一套技能栈
-- /lead-project 等自主编排器以 commander's intent 驱动 OODA 循环
-- 覆盖规划、实现、审查、推理、bug、整洁与测试的 8 类命名空间技能
-- /review-* 技能只审计不改代码，/think-* 只产出反馈不产出工件
+- /scope→/implement 的规划到实现流水线，支持单工单到多批次项目
+- 6 类 /review-* 只读审计（安全、性能、测试、可访问性、发布、仓库整体）
+- /think-* 六种推理技能（头脑风暴、诊断、对抗决策、预验尸等）仅产出反馈不产工件
+- /implement、/bug-hunt、/review-repo 支持预授权自主运行
 
 ## 适用场景
 
-- 让 Claude Code 自主推进整个项目的规划与实现
-- 对代码库做架构、安全、测试、可访问性等多维审计
-- 以对抗性推理技能压力测试方案与决策
+- 在 Claude Code 中实现单个工单或整批工单
+- 规划项目并生成结构化工单
+- 发布前做安全审计与就绪检查
+- 定位代码库中的技术债并建议重构方向
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: A system of composable software engineering workflows for [Claude Code][cc].
-> L10: claude plugin marketplace add https://github.com/chrisallenlane/claude-swe-workflows.git
+> L20: /implement                                 ← one ticket, a batch, or an open-ended goal
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `89f0eddedb6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7ef400f698f0` · [字段定义](../../DATASET.md)*

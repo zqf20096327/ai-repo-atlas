@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Poushali-02/seedreach) · [官网](https://seedreach.space) · 个人维护
 
-**为求职者查找初创公司并生成个性化 cold email 草稿的 CLI**
+**帮求职者的 CLI：找初创、生成个性化冷邮件存入 Gmail 草稿**
 
-一个 Python CLI：从 YC 目录、Hacker News、Product Hunt 等来源抓取正在招聘的早期初创公司，用 LLM 提取公司信息（Pydantic schema 约束 JSON 输出），查找创始人邮箱，并将个性化 cold email 保存到 Gmail 草稿箱供用户审阅后自行发送，工具本身只调用 drafts().create 从不发送。用户在 profile.json 中一次性描述自己，每封草稿自动匹配最相关项目。需要 Python 3.10+、Gmail 账号、Google Cloud 项目与 LLM API key；邮件仅纯文本，猜测的邮箱地址默认不入草稿。
+一个面向实习/初级岗位求职者的命令行工具：从 YC、Hacker News、Product Hunt、融资新闻等来源抓取正在招聘的早期初创公司，用 LLM 读取其网站并提取信息，查找创始人邮箱（含 Apollo、Hunter 等多个可选查找服务），基于用户 profile.json 生成个性化纯文本冷邮件并写入 Gmail 草稿。核心限制：工具自身永不发送邮件，只调用 drafts().create，且有测试防止加入 send 调用；附带回信跟踪、自动跟进草稿与公司简报生成。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多来源线索抓取：YC 目录、Launch HN、Ask HN 招聘帖、Product Hunt
-- LLM 结构化提取公司信息，无效输出重试，繁忙错误退避重试
-- 邮箱查找分级策略：Apollo 验证→站点创始人地址→格式猜测→通用收件箱，支持收件箱不入草稿
-- 只写 Gmail 草稿从不发送，内置测试防止 send 调用
+- 多来源线索抓取 + LLM 网站提取 + 邮箱查找的流水线，SQLite 去重与状态管理
+- 只写 Gmail 草稿不发送，测试保障不加入 send 调用
+- 回信跟踪（sent/replied/bounced 等阶段）、每周自动跟进草稿、回复时生成公司简报推送 Telegram/Discord/GitHub issue
+- 支持 Gemini（默认）与 Anthropic 双 LLM 后端
 
 ## 适用场景
 
-- 找实习或初创早期岗位时批量生成个性化 cold email 草稿
-- 从 YC 招聘公司与 HN 招聘帖中筛选早期小团队机会
-- 按地区偏好排序求职线索并去重跟踪状态
+- 找实习或初创公司早期职位时批量准备个性化冷邮件
+- 跟踪已发送求职邮件的回复与退信状态
+- 收到创始人回复后快速生成面谈准备简报
 
 ## 场景标签
 
-`网页抓取` `AI 写作` · 领域:效率与自动化
+`AI 写作` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L16: A CLI that finds early-stage startups, reads their website with an LLM, finds a founder's email, and
-> L26: sources (HN / Product Hunt / manual) -> scraper -> LLM extractor -> email finder
-> L162: - **Extraction**: the LLM must return JSON matching a Pydantic schema (company, summary, domain, founder
+> L19: A CLI that finds early-stage startups, reads their website with an LLM, finds a founder's email, and
+> L25: **It never sends email.** The Gmail client only calls `drafts().create`, and a test fails if a `send`
+> L29: sources (YC / HN / Product Hunt / funding news / manual) -> scraper -> LLM extractor -> email finder
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `61d372621d55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `71a5041f77df` · [字段定义](../../DATASET.md)*

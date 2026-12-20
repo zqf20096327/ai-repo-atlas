@@ -1,10 +1,10 @@
 # sawrus/agent-guides
 
-⭐ 21 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sawrus/agent-guides) · [官网](https://sawrus.github.io/agent-guides) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sawrus/agent-guides) · [官网](https://sawrus.github.io/agent-guides) · 个人维护
 
-**为多款编码 agent 统一项目规则与质量门禁的配置包**
+**给多 coding agent 团队统一验收门禁与共享规则集**
 
-面向同时使用多个编码 agent（Codex、Claude Code、OpenCode 等）的团队：提供一套共享项目规则（64 条规则、16 个专业化方向）、在 agent 停止时运行 make test/lint 并记录验收结果的质量门禁、生产/数据库/密钥防护，以及可选的角色团队与工作流、模型路由。通过 npx 交互式安装器写入各 agent 的原生文件，agentic upgrade 保持同步且保留用户修改。默认 lean 配置常驻上下文不超过 2,110 tokens，仅含一个只读 explorer 辅助 agent。
+面向同时使用多个编码 agent 的团队：为 Claude Code、Codex、OpenCode 提供统一的"done"定义——agent 停止时运行 make test/lint、检查 CHANGELOG 并把结果记录到 .agentic/gate/last.json；guardrails 在 prod 上下文拦截 kubectl/helm 等风险命令、写 SQL、.env 访问、force push 与递归删除；附带 64 条规则覆盖 16 个专业方向，按各 agent 原生格式安装，公司规则可覆盖内置规则；提供 GitHub Action/GitLab CI 模板与团队报告。通过 npx 安装器或 Claude Code 插件市场安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 64 条规则覆盖 16 个软件/DevOps 专业化方向，按 paths 按需加载
-- 质量门禁运行测试/lint 并在 .agentic/gate/last.json 记录验收结果
-- 生产/数据库/密钥/强制推送等防护守则
-- 单一安装覆盖 Codex/Claude Code/OpenCode 实测及 Antigravity/Gemini/Cursor 等配置
+- 统一的"done"门禁：运行测试/lint 并记录验收结果到 .agentic/gate/last.json
+- Guardrails 拦截风险命令（prod 上下文 kubectl/helm/oc、写 SQL、.env 与私钥访问、force push）
+- 64 条规则、16 个专业方向，按各 agent 原生格式安装，公司规则优先级高于内置规则
+- GitHub Action / GitLab CI 模板与 agentic report/bench 团队度量
 
 ## 适用场景
 
-- 团队统一多个编码 agent 的行为规则与完成标准
-- 在 agent 停止时自动跑检查并留验收记录
-- 接入公司内部规范并随升级自动重放
-- 防止 agent 误操作生产环境与非本地数据库
+- 让团队内多个编码 agent 遵守同一套完成标准
+- 在 CI 中对每个 PR/MR 运行统一验收门禁
+- 限制 agent 在生产环境执行危险命令
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: > One set of project rules for Claude Code, Codex and OpenCode. A quality gate runs your checks and records acceptan
-> L33: - ✅ **A gate decides "done".** When the agent stops, the quality gate runs `make test` and `make lint` (or your
-> L37: - 🔁 **Install once, keep in sync.** `agentic install` writes the native files of each agent. `agentic upgrade`
+> L1: # agentic — a quality gate and guardrails for teams that use several coding agents
+> L3: > One definition of "done" for Claude Code, Codex and OpenCode. A gate runs your checks and records acceptance. Guar
+> L29: - **One shared rule set.** 64 rules for 16 specializations (8 software, 8 DevOps), installed in the native format
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f5a024c34e2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a6d4e05d5554` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Lionheart005/FluidForge
 
-⭐ 20 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Lionheart005/FluidForge) · 个人维护
+⭐ 20 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Lionheart005/FluidForge) · 个人维护 · 中文 README
 
-**为工程师用代码生成形状并跑 CFD 求解与自动优化**
+**面向研究者的代码化几何 CFD 优化框架，输出可打印 STL**
 
-面向计算工程的开源框架，用 C# 代码替代 CAD 程序定义参数化几何，串联 Gmsh/snappyHexMesh 网格划分、SU2/OpenFOAM 流场求解与贝叶斯优化循环，输出最优参数与可打印 STL。支持 2D/3D 外流、内流与分支血管管道路由，优化器可换（BoTorch/pymoo），配置走 JSON 与物理预设。Windows 端 PowerShell 脚本驱动，计算部署到 Ubuntu 服务器；预设标注为实验性。
+以 C# 编写的参数化形状描述与自动优化框架：用户在代码中定义几何参数、目标函数与约束，框架通过闭环流程（参数提议→几何生成→网格划分→CFD/FEM 仿真→评估）迭代寻找最优设计，并直接导出可 3D 打印的 .stl 模型。几何内核为 PicoGK/Planar2D，仿真通过适配器调用 OpenFOAM、SU2、CalculiX 等开源求解器，优化器含内置贝叶斯优化与 Python 侧 BoTorch/pymoo。定位为小团队与研究人员的开源平台；不自带求解器，且框架与外部 AI 编码代理（Control Room）协作编写几何代码。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 代码优先的参数化几何生成（PicoGK 体素、LEAP71_ShapeKernel 隐式管道、Planar2D）
-- 多目标 Pareto 优化支持 BoTorch qLogNEHVI 与 pymoo NSGA-II
-- 内置物理预设矩阵（External2D/3D、Internal3D）与文献对标数值
-- 一键 Ubuntu 服务器部署脚本（Miniforge3、SU2、MPICH、Gmsh、.NET 9）
+- 闭环优化：参数提议→几何生成→网格→仿真→评估，输出可打印 .stl
+- 模块化可替换：几何内核、求解器（OpenFOAM/SU2/CalculiX）与优化算法均可插拔
+- 内置 C# 贝叶斯优化（单目标 EI 与多目标 ParEGO）及 Python 侧 BoTorch/pymoo
+-  vascular 路由引擎生成绕障分支流道，支持免内支撑 3D 打印
 
 ## 适用场景
 
-- 为机翼、管道弯头等部件自动寻优外形参数并导出 STL
-- 设计分支流道 manifold 与冷却通道
-- 在无 CAD/GUI 依赖的流水线里跑 CFD 优化
+- 自动优化翼型或外形的风阻/体积比并导出打印模型
+- 设计分液到 20 个出口的有机分支流道网络
+- 结合 CFD 压力场做线性静力 FEM 结构校核
+- 小团队以算法化设计替代逐点 CAD 建模流程
 
 ## 场景标签
 
- · 领域:计算工程/流体仿真优化
+`工作流自动化` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L13: Then you decide what objective function (`Objectives` / `Fitness`) the algorithm should optimize for — plus optiona
-> L32: FluidForge is a code-first optimization framework that couples parametric C# geometry generation (3D voxel modeling
+> L11: There are no artificial limits on the number of parameters, the objective function, model complexity, runtime, or c
+> L75: FluidForge serves primarily as an orchestrator and interface between the individual components, while also shipping
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9c547d708256` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `6036a8a940ea` · [字段定义](../../DATASET.md)*

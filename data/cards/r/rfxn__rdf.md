@@ -1,10 +1,10 @@
 # rfxn/rdf
 
-⭐ 20 · Shell · GPL-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/rfxn/rdf) · [官网](https://rfxn.github.io/rdf/) · 组织维护
+⭐ 20 · Shell · GPL-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/rfxn/rdf) · [官网](https://rfxn.github.io/rdf/) · 个人维护
 
-**给 AI 编程 agent 的项目规约治理层：约定、质量门与领域专家注入**
+**为 AI 编码 agent 建立项目规范治理的框架**
 
-RDF 是面向 AI 编程 agent（Claude Code、Codex、Antigravity CLI、Gemini CLI legacy）的规约治理框架：在人与会话之间编码项目约定、质量门与领域专家知识，生成类型化 agent persona。`/r-init` 自动检测技术栈并搭建治理文件；七个通用 agent 的行为由项目治理文件而非提示词决定。提供 rdf doctor 健康检查、canonical→deployed 的生成/同步模型、多 Claude 账号切换（rdf account）、会话生命周期命令（/r-start、/r-save 等）与 token 用量报告（rdf tokens，含 Codex 报告）。以 Bash/Python 脚本与 Claude Code 插件方式安装；GPL v2 许可，社区驱动维护。
+RDF (rfxn Development Framework) 是一套面向 AI 编码工具的规范驱动治理框架：检测仓库技术栈后生成项目治理文件，将每次变更按 spec→plan→build→ship 流水线推进，并按变更规模配置评审门禁（含对抗式 review、测试输出与提交哈希等证据）。支持为 Claude Code、Codex、Antigravity CLI 等工具生成配置，提供 38 个斜杠命令与 rdf CLI，本地运行不外传数据。依赖 git、bash 3.2+、jq 与一个 AI 编码工具。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ RDF 是面向 AI 编程 agent（Claude Code、Codex、Antigravity CLI、Gemini C
 
 ## 能力要点
 
-- `/r-init` 自动检测项目类型并生成治理文件与质量门
-- canonical 编辑→rdf generate→部署目录的生成/同步模型与漂移检测（.rdf-hash）
-- 七个通用 agent，行为由每项目治理文件区分
-- rdf tokens 从本地会话记录报告 token 用量与成本（含 --codex）
+- spec-to-ship 流水线与按变更规模缩放的评审门禁
+- 七类通用 agent 配合仓库级治理文件工作
+- 支持 Claude Code、Codex、Antigravity CLI 及 AGENTS.md 工具
+- rdf tokens 从本地 transcripts 统计用量，数据不出本机
 
 ## 适用场景
 
-- 让 AI 编程 agent 在项目中遵循团队编码约定与质量门
-- 多 Claude Code 账号在同一组项目间切换使用
-- 审计 agent 会话的 token 开销与上下文成本
+- 让 AI 编码 agent 在每个任务前遵守项目规范
+- 对 AI 产出的 diff 运行对抗式审查与 QA
+- 统一管理多个 AI 编码工具的项目规则
 
 ## 场景标签
 
-`Agent 框架` `提示工程` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: RDF is a convention governance layer for AI coding agents. It sits between the human and the AI runtime (Claude Cod
-> L23: Seven universal agents handle every project. Their behavior is shaped by governance files initialized per-project, 
+> L9: **Make Claude Code, Codex and Antigravity CLI follow your project's rules on every task.**
+> L58: - **One source, several tools:** generates for Claude Code, Codex and Antigravity CLI
+> L66: Seven universal agents handle every project, shaped by governance written for your repo.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e840ffefe87d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `63fa2e20c7a7` · [字段定义](../../DATASET.md)*

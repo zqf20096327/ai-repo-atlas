@@ -2,9 +2,9 @@
 
 ⭐ 22 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
 
-**让 AI 编程助手输出结论先行的极简回复的系统提示词与安装器**
+**让 AI 编码代理输出简洁结果优先回复的提示词与安装器**
 
-由一个 2,218 字节的系统提示词 TLDR.md 和多代理安装器组成：提示词仅改变代理的散文风格（默认一句、目标三词），不改动工具、推理与安全行为；install.sh 将提示写入七个标准代理配置路径并安装 /tldr 命令，npx 版 bin/install.js 自动检测已装代理（Claude Code、Cursor、Codex、Gemini 等 30+），按代理安装插件、hooks、skills 与可选 MCP shrink。历史基准显示散文 token 减少 60-75%，但 README 声明当前提示词尚未重测。
+提供一份 1,132 字节的系统提示词 TLDR.md，将 AI 编码代理的回复风格改为先给结论、少冗词，仅改变文风不改变工具、推理与安全行为。提供两条安装路径：install.sh 将提示词写入 8 个标准代理配置位置（备份原规则文件），bin/install.js 自动检测已安装代理并安装对应插件、hooks 与 skills。附带 /tldr 斜杠命令、evals 长度与正确性评测脚本及基准数据。面向使用 Claude Code、Cursor 等代理的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 2,218 字节系统提示词，仅改散文风格，不改工具与安全
-- install.sh 免 Node 写入 7 个标准代理配置路径
-- npx 安装器自动检测并适配 30+ AI 编程代理
-- 提供 /tldr 斜杠命令在长会话中重新应用规则
+- 1,132 字节系统提示词，仅改变回复文风
+- install.sh 写入 8 个标准代理路径并保留 .bak 备份
+- Node 安装器自动检测代理并安装插件/hooks/skills
+- evals 目录含回复长度与正确性评测
 
 ## 适用场景
 
-- 让 AI 编程助手的回答去掉寒暄直接给结论
-- 一条命令为多个已装代理统一配置极简输出风格
-- 减少长会话中的冗余散文 token 消耗
+- 为我的 Claude Code 配置全局简洁回复规则
+- 给多个 AI 编码代理统一安装同套输出风格规则
+- 评测提示词改动对回复长度与正确率的影响
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: Terse, high-signal responses for AI coding agents — less filler, same accuracy on tools, code, and safety.
-> L26: |**`bin/install.js`** (via `npx`)|Detects installed agents; plugins, hooks, skills, optional MCP shrink|Claude Code
-> L81: Node ≥18. Auto-detects agents, installs the right plugin/extension/skills/hooks per agent.
+> L25: |**`TLDR.md` + `install.sh`**|Copies the system prompt (and `/tldr` command) into standard agent config locations|Q
+> L82: Node ≥18. Auto-detects agents, installs the right plugin/extension/skills/hooks per agent.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `762415130f71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `48a21a87a174` · [字段定义](../../DATASET.md)*

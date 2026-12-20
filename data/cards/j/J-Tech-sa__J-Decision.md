@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/J-Tech-sa/J-Decision) · [官网](https://starify.thej.sa/) · 组织维护
 
-**企业级离线决策控制面：本地模型输出经校准、OOD 检测与合规拦截**
+**给本地 LLM 加校准与合规门控的英/阿双语决策控制平面**
 
-将兼容的本地模型（llama.cpp/vLLM/Ollama）或自带 J-Decision-4B 转为确定性、风险受限的决策引擎，完全离线运行。机制包括：单 token 校准决策（System-1 模式 0 输出 token）、共形预测选择性弃答（SAC/LAC）、隐藏态 OOD 流形检测、推理前执行的确定性合规规则（沙特 PDPL 第 29 条、ZATCA Phase-2 标签、NCA ECC-2:2024、OWASP 提示注入拦截），以及不确定案例向本地更大模型的级联升级。TypeScript + Python，声明零第三方运行时依赖。面向需要数据驻留与合规控制的中东双语企业场景。
+将兼容的本地模型（llama.cpp/vLLM/Ollama）或自带 J-Decision-4B 权重封装为输出 0 token 的确定性决策引擎：通过 conformal prediction（LAC/LTT）做选择性弃权，用 PCA 残差做 OOD 检测，内置沙特 PDPL Art.29、ZATCA Phase-2、NCA ECC-2 确定性规则与后量子审计。提供 npm/PyPI 包、CPU/Vulkan/CUDA 二进制与 GHCR 容器，默认零 WAN 出网、零第三方运行时依赖；支持 4B→12B/32B 本地级联升级。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单 token 校准决策与共形预测弃答（SAC@1%/5%、LAC）
-- 推理前确定性合规拦截：PDPL Art.29、ZATCA Tags 1..9、NCA ECC-2:2024
-- 稀疏 JL + PCA 残差马氏距离的 OOD 流形检测
-- 4B→12B/32B 本地级联，声明 0.0 B WAN 出网
+- 在受限 schema 上计算精确 log-probability，实现 0 输出 token 的校准决策（SAC@1%/5%、LAC conformal sets）
+- pca_residual OOD 流形检测，在陌生或对抗输入上弃权
+- 零 token 确定性合规规则：PDPL Art.29、ZATCA Tags 1..9、NCA ECC-2:2024、提示注入双语否定对等检查
+- 分层级联 createTieredDecisionCascade：不确定/OOD/复杂案例 fail-closed 升级到更大本地模型
 
 ## 适用场景
 
-- 在沙特合规（PDPL/ZATCA）要求下做完全离线的双语决策网关
-- 对本地模型输出做校准与不确定性弃答后再放行业务决策
-- 在边缘 GPU（8GB 显存）上部署本地小模型并按需升级到大模型
+- 沙特企业需要在离线环境下做带合规门控的英/阿双语风险判定
+- 给现有本地模型补充弃权、校准与 OOD 防线
+- 对跨境数据出网有零流量要求的部署场景
 
 ## 场景标签
 
- · 领域:企业决策/AI 治理基础设施
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L20: Generative models emit fluent text even when uncalibrated, off-distribution, or wrong. **`J-Decision`** turns any c
-> L45:     Req["Structured Decision Request\n(context + boolean / choice / score questions)"] --> L0["Layer-0 Deterministi
+> L20: **Turn any compatible local model (`llama.cpp`, `vLLM`, `Ollama`) or `J-Decision-4B` into a calibrated, risk-bounde
+> L35: - **Mathematical Selective Abstention (`SAC@1%` / `SAC@5%` & Conformal Sets):** Computes exact candidate log-probab
+> L37: - **Zero-Token Deterministic Compliance & Authorization Rules:** Enforces **Saudi PDPL Article 29** cross-border & 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6c1e0b3d72b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `26ce266d5262` · [字段定义](../../DATASET.md)*

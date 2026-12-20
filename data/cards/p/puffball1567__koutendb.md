@@ -2,9 +2,9 @@
 
 ⭐ 21 · Nim · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/puffball1567/koutendb) · [官网](https://puffball1567.github.io/koutendb/) · 个人维护
 
-**面向 RAG/AI 检索的局部性优先文档+向量数据库**
+**面向 RAG 与 AI 检索的局部性优先文档/向量数据库**
 
-KoutenDB 是用 Nim 编写的嵌入式/自托管文档与向量数据库：应用将相关数据放入显式 ring 坐标，读取时先按 ring 缩小工作集，再做精确余弦向量排序、结构化过滤与投影。面向构建 RAG、AI 检索及租户隔离 Web 服务的开发者。支持子环捆绑读取、dump/import-jsonl 迁移、三节点集群与 TLS 认证服务端；已发布 Rust/JS/PHP/Python/C++/Go 驱动。限制：pre-v1.0 内部 WAL 格式仍在加固，非 Nim 驱动发布进度不一。
+以 Nim 编写的文档与向量数据库，应用可将相关数据放入显式 ring 坐标，读取时先按 ring 缩小工作集，再执行精确余弦排序、过滤、投影与排序，随后构造 LLM 上下文。支持嵌入式模式与 TLS 鉴权的持久化服务器/三节点集群，提供 Rust/TS/Python/PHP/C++/Go 驱动、CLI 与 JSONL 导入导出。README 附带可复现基准与 72 小时集群耐久测试记录，并注明模型权重与语料不随仓库分发。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ KoutenDB 是用 Nim 编写的嵌入式/自托管文档与向量数据库：应�
 
 ## 能力要点
 
-- ring 一级检索边界：先定位局部范围再做向量排序与过滤
-- 子环捆绑读取（各子环独立 limit 与排序）
-- 72 小时三节点强持久集群运行验证（4,213,187 次操作零客户端错误）
-- 提供 ghcr.io Docker 镜像与已发布的多语言驱动
+- ring 一级检索边界 + subring 有界捆绑读取，无需 join 拼装
+- 向量检索无外部依赖：先按 ring 收缩候选集再精确余弦排序
+- 嵌入式 open(dataDir) 与自托管服务器/集群两种运行形态
+- 发布 Rust/JavaScript/TypeScript/PHP/Python/C++/Go 多语言驱动
 
 ## 适用场景
 
-- RAG 检索前按租户/产品/文档族缩小候选集以降低 token 消耗
-- 在 Nim 应用中嵌入式使用文档+向量存储
-- 自托管 TLS 认证的持久化数据库服务端
-- 租户隔离的 Web 系统数据存储与备份边界管理
+- 为 RAG 流水线缩小候选集、降低每查询 token 消耗
+- 多租户系统中把查询、备份与授权边界对齐到 ring
+- 以一个有界捆绑读取用户详情页相关的多类记录
 
 ## 场景标签
 
@@ -38,8 +37,10 @@ KoutenDB 是用 Nim 编写的嵌入式/自托管文档与向量数据库：应�
 
 ## 证据(README 行号)
 
+> L1: # KoutenDB: A Locality-First Database for RAG, AI Retrieval, and Related Data
 > L3: **KoutenDB is a locality-first document and vector database.** It lets an
 > L9: memory, and tokens a request must process. KoutenDB is useful for RAG and AI
+> L126: |Use Rust, TypeScript, Python, PHP, C++, or Go|Driver Installation|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `a72e3189cf04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6489889789ed` · [字段定义](../../DATASET.md)*

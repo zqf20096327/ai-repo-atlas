@@ -2,9 +2,9 @@
 
 ⭐ 21 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Smana/runlore) · 个人维护
 
-**开源 SRE agent：调查事故根因并把经验沉淀为自有知识库**
+**自学习的 SRE agent：调查事故并沉淀根因知识库**
 
-单一 Go 二进制、部署在用户集群内的 SRE agent：由 Alertmanager webhook、GitOps 失败等事件触发，读取集群、指标、日志与网络流做 ReAct 调查，向 Slack/Matrix 发送带置信度评分的根因卡片；默认只读，仅通过需人工审核的 PR 写入用户自有的 Git 知识库。相同故障再次发生时经检索与对抗性验证后即时召回。LLM 后端可插拔（Anthropic、Gemini、任意 OpenAI 兼容端点如 vLLM/Ollama），另支持作为 MCP server/client。
+开源 SRE agent，读取集群、指标、日志与网络流进行事故调查，向 Slack/Matrix 发布带置信度评分的根因结论，默认只读、写操作仅通过人工评审的 Git PR。每次调查在用户自有 Git 仓库开 PR 形成知识库条目，同类事故再次发生时直接召回已有答案（2 次模型调用对比完整调查的 6 次），召回需经结构匹配、领先幅度与对抗校验三道门槛。以单个 Go 二进制运行于集群内，Helm 部署，模型自选。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 事件触发的 ReAct 调查，输出置信度评分的根因与证据链到 Slack/Matrix
-- 每次调查开 PR 沉淀到用户自有 Git 知识库，人工审核合并后可即时召回
-- 默认只读，写入仅限经审核的 Git PR；召回需通过结构匹配、边际胜出与战绩加权三道门槛
-- 单一 Go 二进制，LLM 后端可插拔（Anthropic/Gemini/OpenAI 兼容端点）
+- 事故调查产出带置信度评分的根因结论与证据链
+- 每次调查开 PR 沉淀知识库，同类事故即时召回
+- 召回设三道门槛（结构匹配/领先幅度/对抗校验），失败则回退完整调查
+- 支持 MCP server/client，可接入任意 MCP 工具服务器
 
 ## 适用场景
 
-- SRE 团队让 agent 自动调查告警并给出带证据的根因分析
-- 把历次事故经验沉淀为自托管、可迁移的知识库
-- GitOps（Flux/Argo CD）环境下把『什么变了』定位到具体 commit
+- Kubernetes 集群事故的自动根因分析并推送 Slack
+- 把事故处理经验沉淀为团队自有知识库
+- 通过 Alertmanager/PagerDuty 触发自动调查
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`工作流自动化` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5: **An open-source SRE agent that investigates incidents — and remembers what it learns.**
 > L18: RunLore is an open-source SRE agent that investigates any incident — *what changed? what's wrong?*
-> L33: **First time — a full investigation.** **6 model calls, 79,471 tokens.** A verdict-first card: the
+> L104: The autonomous *alert → RCA → chat* loop is a commodity. What isn't: a knowledge base that
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0d0b33ee9409` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3421b7772042` · [字段定义](../../DATASET.md)*

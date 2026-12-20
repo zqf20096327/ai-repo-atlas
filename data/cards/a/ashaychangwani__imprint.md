@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ashaychangwani/imprint) · [官网](https://github.com/ashaychangwani/imprint) · 个人维护
 
-**录制浏览器操作一次，编译成 AI agent 可调用的确定性 MCP 工具**
+**录制浏览器工作流，编译成 AI agent 可调用的确定性 MCP 工具**
 
-面向开发 MCP 工具链的命令行工具：用 `imprint teach` 录制一次真实浏览器会话，记录网络请求与 DOM 交互，由多 agent 编译流水线逆向 API 工作流并生成类型化 MCP 工具，供 Claude Code/Claude Desktop/Codex 等 MCP 客户端调用；DOM playbook 作为兜底路径。运行时零 token，录制即执行体。支持 `imprint install` 注册、`refine` 隔离环境修复工具、`audit --strict` 严格审计。限制：自动 PII/token 脱敏默认关闭，录制文件不宜公开分享。
+开发者用 `imprint teach` 打开真实浏览器录制工作流（网络请求与 DOM 交互），编译代理将其转换为类型化的 MCP 工具集，运行时由 agent 直接调用，无需在每次执行时用 token 做探索；编译产物优先走 API 工作流，不可行时回退到 DOM playbook。已知登录凭据替换为占位符，cookies/API token 等数据仍对代理可见。提供 `imprint install` 将生成的 MCP 注册到 Claude Desktop、Claude Code、Codex 等客户端；示例含 Google Flights、Southwest 等站点。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 录制一次浏览器会话即编译为确定性 MCP 工具，运行时零 token
-- 多 agent 流水线（master/planner/compiler）逆向 API 工作流并逐工具验证
-- `imprint install` 支持 claude-desktop/claude-code/codex/openclaw/hermes 等平台注册
-- `imprint refine` 隔离修复与 `imprint audit --strict` 严格审计
+- 一次录制编译出确定性 MCP 工具，运行时零 token 探索
+- 编译代理可逆向站点 wire format（如 batchexecute），自动生成多工具链
+- 支持 Claude Desktop、Claude Code、Codex、Hermes 等 MCP 客户端注册
+- 凭据占位符替换与终端问答式登录/MFA 处理
 
 ## 适用场景
 
-- 为 AI agent 教会某个网站的固定工作流并生成可复用工具
-- 避免 agent 在网站上反复探索消耗 token 或点错按钮
-- 将录制的航班/酒店查询等流程作为 MCP server 接入 Claude 类客户端
+- 把常用网站操作封装成工具给 AI agent 复用
+- 为浏览器自动化流程生成可重放的 MCP 服务
+- 在 agent 中查询航班、酒店等实时站点数据
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L24: A browser opens. You drive the workflows and narrate what you're doing. Imprint records every request and interacti
-> L72:  3. Use
-> L73:  A typed MCP tool your agent calls like any other tool. Works with Claude Code, Codex, Claude Desktop, and any MCP 
+> L41: A browser opens. You drive the workflows and narrate what you're doing. Imprint records every request and interacti
+> L90:  A typed MCP tool your agent calls like any other tool. Works with Claude Code, Codex, Claude Desktop, and any MCP 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `cd9cb7e675b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7d530b586bb5` · [字段定义](../../DATASET.md)*

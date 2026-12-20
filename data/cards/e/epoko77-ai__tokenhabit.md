@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/epoko77-ai/tokenhabit) · [官网](https://pypi.org/project/tokenhabit/) · 个人维护 · 中文 README
 
-**扫描 Claude Code 本地日志、定位浪费 token 的使用习惯的 CLI**
+**扫描 Claude Code 日志、定位浪费 token 使用习惯的 CLI**
 
-面向 Claude Code 用户的离线分析 CLI：读取 ~/.claude/projects 下的 JSONL 日志，检测 11 种可定量测量的 token 浪费习惯（上下文过载、文件重复读取、模型中途切换等），输出排名与对应 fix，并给出浪费分数（区分实测/换算/启发式/信号四类）。无 LLM 调用、无依赖，除 opt-in --ccusage 外不联网。另提供 Claude Code 技能包做 31 模式交互式辅导。通过 PyPI/uvx/pipx 安装。
+离线扫描本地 `~/.claude/projects/**/*.jsonl` 日志，量化 11 类可在日志中直接测量的 token 浪费习惯（如重复读文件、会话中切换模型、超限上下文拖行等），输出排名与可粘贴的修复建议；全部 31 个模式目录的深入辅导由配套 Claude Code 技能承担。不做任何 LLM 调用、零第三方依赖；数值为近似趋势而非精确账单，子代理转录默认排除，仅 opt-in 的 `--ccusage` 会联网调用 ccusage。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 离线扫描 ~/.claude 日格日志，检测 11 种 token 浪费习惯并给出 fix
-- 无 LLM 调用、零依赖，除 opt-in --ccusage 外不联网
-- 浪费分数区分 observed/estimated/heuristic/signal 四类口径
-- 附带 Claude Code 技能包覆盖 31 模式的交互式辅导
+- 11 类可定量检测的习惯 + 31 模式目录，输出排序与即时修复项
+- 零 LLM 调用、零依赖，仅读取本地 ~/.claude 日志，离线运行
+- 浪费分四类区分：实测/换算/启发式/信号，并声明为近似值
+- 价格与倍率全部回溯到供应商官方文档
 
 ## 适用场景
 
-- 查看最近哪些使用习惯在消耗 Claude Code token
-- 按报告建议调整 /compact、模型路由等操作降低浪费
-- 配合 ccusage 同时查看用量与习惯诊断
+- 查看自己用 Claude Code 时哪些习惯在消耗 token
+- 以趋势近似了解上下文超载、重复读取等行为占比
+- 配合 ccusage 将总账单与成因习惯对照分析
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/成本监控
 
 ## 证据(README 行号)
 
+> L12: **무엇이 당신의 Claude Code 토큰을 새게 하는가?** 로컬 로그를 스캔해 한 줄로 알려줍니다.
 > L16: LLM 호출 0회. 의존성 0개. 내 `~/.claude` 로그 위에서 오프라인으로 작동합니다 — 네트워크를 쓰는 건
-> L49: 그다음 `tokenhabit --lang ko` 만 실행하면 됩니다. 최근 7일 `~/.claude/projects/**/*.jsonl` 을 스캔해 리포트를 출력합니다.
-> L124: 모두 로컬에서 작동합니다. 내 `~/.claude` 로그 파일만 읽으며 어디로도 전송하지 않습니다. (opt-in `--ccusage` 플래그만 `npx ccusage` 를 호출하며, 이때 npm 레지스트
+> L118: tokenhabit은 전체 31패턴 카탈로그 인터랙티브 코칭(세션 진단·프롬프트 재작성·런타임 가드 훅)을 위한 Claude Code **스킬**로도 제공됩니다. `skill/` 참고. CLI는 빠른 오프
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `3d29f9ecd589` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `189dc71ee326` · [字段定义](../../DATASET.md)*

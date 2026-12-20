@@ -2,9 +2,9 @@
 
 ⭐ 21 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/nesall/phenixcode) · 个人维护
 
-**自托管的代码库 RAG 问答助手，隐私优先，本地或云端模型可选**
+**自托管隐私优先代码库 RAG 问答助手，支持本地或云端 LLM**
 
-面向开发者的自托管 RAG 系统：在本地索引代码库（AST/行级切片、HNSW 向量 + SQLite FTS5 BM25 混合检索、RRF 融合），提供桌面 UI、管理面板与 REST API，输出上下文感知的回答；内置亚毫秒级 C++ 查询分类器自动路由到不同模型档位。支持 llama-server、Ollama、vLLM 等本地运行时及 OpenAI/Anthropic/Mistral/xAI 云端 API，可完全离线运行。以预编译二进制发布，也可用 C++20/CMake/Node.js 自行构建。README 声明不做内联幽灵文本补全，定位为代码库问答与架构探索。
+面向开发者的自托管代码库问答系统：本地索引代码后，通过 HNSW 向量与 SQLite FTS5 BM25 混合检索（RRF 融合）产生上下文感知的回答。嵌入 C++ 亚毫秒查询分类器自动将请求路由到简单/中等/复杂模型层级；提供只读 agent 工具（grep、符号查找、git 查看、依赖图等）供模型追加调查；内置检索评测套件（Recall@k/MRR/NDCG）、JWT 鉴权、HTTP API 与桌面 GUI。预编译二进制分发，需自备模型服务器或云 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- HNSW 向量 + SQLite FTS5 BM25 混合检索（RRF 融合）
-- 嵌入式亚毫秒级查询自动路由器（免 LLM 分类开销）
-- 本地（llama-server/Ollama/vLLM）与云端（OpenAI/Anthropic/Mistral/xAI）多供应商支持
-- 内置检索评测套件（Recall@k/MRR/NDCG）与 FIM 代码补全 API
+- 向量+BM25 混合检索与 RRF 融合，增量索引同步
+- 嵌入式 C++ 亚毫秒查询自动路由到模型层级
+- 只读 agent 工具集（grep/符号/引用/git）扩展检索上下文
+- 支持 llama-server、Ollama、vLLM 及 OpenAI/Anthropic 兼容 API
 
 ## 适用场景
 
-- 在私有基础设施上对代码库做问答与架构探索
-- 完全离线使用本地模型进行代码检索问答
-- 通过 REST API 将代码问答接入自己的工作流
+- 在内网环境对私有代码库做问答与架构探索
+- 完全离线用本地模型检索和问答代码
+- 用评测套件度量代码检索质量（Recall@k/MRR/NDCG）
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: A self-hosted, privacy-first RAG and AI assistance system tailored for codebases. Index your code locally, perform h
-> L47: * **Chat SPA & Native WebView:** Desktop GUI with Markdown table rendering, syntax highlighting, code-block copying
-> L193: |`POST`|`/api/chat`|Streaming SSE endpoint for code completions and chat|
+> L43: * **Local & Cloud Models:** First-class support for `llama-server`, Ollama, vLLM, OpenAI, Anthropic, Mistral, Grok,
+> L34: * **Hybrid Search (Vector + BM25):** Combines HNSW dense vector similarity with SQLite FTS5 full-text indexing usin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `bfd3e0f6a37c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `44f0ccb724f5` · [字段定义](../../DATASET.md)*

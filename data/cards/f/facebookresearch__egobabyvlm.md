@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/facebookresearch/egobabyvlm) · [官网](https://facebookresearch.github.io/egobabyvlm/) · 组织维护
 
-**基于儿童第一视角视频的跨模态学习基准与训练评测基础设施**
+**为研究者提供的婴儿视角视频跨模态 VLM 训练与基准评测套件**
 
-Meta FAIR 等机构随论文发布的挑战赛基础设施：要求参赛者仅用 BabyView 2025.1（约 863 小时头戴相机儿童视频）训练 VLM，在视觉、语言、跨模态 grounding 三类任务上评测并与排行榜对比。仓库提供 DINOv2、BERT/GPT-2、CLIP+、LLaVA 四种参考基线训练器，数据预处理管线（抽帧+WhisperX 转写），以及可通过实现协议接入自定义模型的评测启动器。环境用 Pixi 锁定（Python 3.12、PyTorch 2.8 + CUDA 12.6），代码以 CC BY-NC 4.0 许可。
+Meta FAIR 发布的挑战赛基础设施，配套论文 Benchmarking Cross-Modal Learning from Naturalistic Egocentric Video Data。规则限定仅用 BabyView 2025.1 语料（约 863 小时儿童头戴相机视频）训练 VLM，在固定评测套件上与基线对比。仓库提供数据预处理（抽帧 + WhisperX 转录 + manifest）、6 个参考基线训练器（DINOv2、BERT/GPT-2、CLIP+、LLaVA、EgoVLP、Flamingo）与评测启动器，通过协议接口支持自定义架构接入，提交经 PR 进入排行榜。许可为 CC-BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Meta FAIR 等机构随论文发布的挑战赛基础设施：要求参赛者仅�
 
 ## 能力要点
 
-- 三类评测任务族（视觉/语言/跨模态 grounding，含 Machine-DevBench）
-- 四个参考基线训练器：DINOv2、BERT/GPT-2、CLIP+（四模式）、LLaVA 式生成 VLM
-- 协议化的模型接入：实现 ImageFeatureExtractor 等协议即可被 eval_launcher 调度
-- 视频→帧+WhisperX 转写→(帧,话语) manifest 的数据预处理管线
+- 仅限 BabyView 2025.1 单一语料训练的挑战赛规则与固定三族评测套件
+- 6 个参考基线训练器（CLIP+/LLaVA/EgoVLP/Flamingo 等）与数据预处理管线
+- 通过 feature_extractor 协议接口接入任意自定义架构，评测启动器按配置分发
+- 带可运行训练代码的提交被标记为 reproducible
 
 ## 适用场景
 
-- 参加仅用 BabyView 数据训练 VLM 的挑战赛并提交排行榜成绩
-- 在自然第一视角视频上复现论文基线或开发自己的训练方法
-- 为新的训练语料生成跨模态评测基准
+- 在婴儿视角自然数据上训练并评测跨模态 VLM
+- 复现论文中的对比/生成基线实验
+- 为新的训练语料生成同类基准
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Meta FAIR 等机构随论文发布的挑战赛基础设施：要求参赛者仅�
 ## 证据(README 行号)
 
 > L16: Challenge infrastructure accompanying the paper
-> L31: Submissions are scored on three families of tasks, each with subgroup
-> L120: **Plugging in an alternative architecture.** The eval launcher
+> L103: The `apps/baselines/` trees ship the trainers we used in the paper,
+> L124: **Plugging in an alternative architecture.** The eval launcher
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ed54842ed396` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `af9f20d354f6` · [字段定义](../../DATASET.md)*

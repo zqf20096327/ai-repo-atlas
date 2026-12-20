@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/berkayturanci/voicebridge) · [官网](https://berkayturanci.github.io/voicebridge/) · 个人维护
 
-**手机语音双向操控本地编程 agent 的自托管桥接应用**
+**用手机语音远程对话和操控 Claude Code 等编码代理**
 
-在手机浏览器与电脑上的编程 agent CLI（Claude Code、Codex、Antigravity、Ollama、Aider、Gemini CLI）之间建立语音/文字双向通道：手机端语音输入经 Web Speech 或本地 Whisper 转写，回复逐句流式合成语音；通过 Node 桥接服务与 Tailscale HTTPS 私有网络通信，支持多会话并行、工具审批卡片、Git diff 查看与会话导出。提供 Mac DMG 与 Windows 预览安装包，也可 npm 源码运行；Ollama 后端可全本地，非商业用途免费（PolyForm Noncommercial）。
+基于 Node 的桥接服务：在手机浏览器上通过语音或文字与多个编码代理（Claude Code、Codex、Gemini CLI、Ollama、Aider、Antigravity）并行会话，提供每 30 秒语音进度播报、结束摘要、提交前语音回读和一键工具审批。语音识别默认走手机浏览器 Web Speech，可切换本地 Whisper；语音合成在设备端完成，经 Tailscale HTTPS 访问，支持访问令牌鉴权。提供 Mac/Windows 桌面宿主安装包与源码运行方式，许可为 PolyForm Noncommercial。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 种编程 agent CLI 接入，按会话选择与自主模式切换
-- 浏览器 Web Speech 语音转写 + 本地 Whisper（批量/流式）可选，TTS 全程在设备端
-- Tailscale HTTPS 私有网络暴露 + 可选共享访问令牌，不经第三方语音服务
-- 多设备 WebSocket 实时同步、手机端工具审批与 Git diff 查看
+- 支持 6 个编码代理并行会话，可按会话名语音路由
+- 语音识别可用手机浏览器或本地 Whisper（批量/流式）
+- Tailscale HTTPS + 共享访问令牌访问，语音不经第三方付费语音服务
+- 工具调用一键审批卡与全双工 WebSocket 多设备实时同步
 
 ## 适用场景
 
-- 离开键盘时用手机语音与电脑上的 Claude Code/Aider 等对话式编程
-- 在多台设备上并行查看与操控不同 agent 会话
-- 手机上一键批准/拒绝 agent 的命令与工具调用
+- 长重构跑测试时散步或做家务，用语音听进度和下指令
+- 离开电脑时代理请求审批时用手机一键批准/拒绝
+- 同时管理多个仓库上的编码代理会话
 
 ## 场景标签
 
-`语音 Agent` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `语音合成` `语音识别` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L25: - 🤖 **6 supported agents** — **Claude Code**, **Codex**, **Antigravity**, **Ollama** (fully local), **Aider**, and 
-> L33: - 🎙️ **Speech-to-text** — runs in your phone's browser by default, or through your own local Whisper CLI (`STT_MODE
-> L39: > cloud (that's how those CLIs work); with the **Ollama** backend the model runs
+> L10: **Talk to Claude Code, Codex, Gemini CLI, Ollama and more from your phone.
+> L71: - 🤖 **6 supported agents** — **Claude Code**, **Codex**, **Antigravity**, **Ollama** (fully local), **Aider**, and 
+> L81: - 🧩 **Modular Node architecture** — zero-dependency CommonJS architecture under `src/` (adapters, runners, services
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `c0de2deb798c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `99157f26b4d8` · [字段定义](../../DATASET.md)*

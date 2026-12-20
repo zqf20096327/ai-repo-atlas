@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/WikiTeq/mAItion) · [官网](https://maition.com) · 组织维护
 
-**面向企业的知识聚合 RAG 对话平台，多源连接器统一问答**
+**企业知识聚合 RAG 问答工具：多源连接器+聊天界面**
 
-mAItion 是由 WikiTeq 维护的一体化 AI 知识工具：通过 Connectors 从 S3、MediaWiki、Slack、Notion、Confluence、SharePoint、Jira、Box 等来源异步摄取数据（去重、按源配置调度），转换为 Markdown 后集中存储，用户在聊天界面中检索与对话。架构基于 Open WebUI 前端与 rag-of-all-trades RAG 服务，支持本地与远程 LLM 做嵌入与推理、MCP 服务器、代码执行、语音与图像生成、多用户权限。以 Docker Compose 部署，需 OpenRouter 或 OpenAI API key 及 S3 桶。
+基于 Docker Compose 编排的一体化 RAG 应用栈，由 rag-of-all-trades 摄取服务、Open WebUI 前端、pgvector 与 Redis 组成。通过连接器从 S3、MediaWiki、Slack、GitHub、Notion 等 19 种内置来源及 100 余种按需来源抽取内容，转换为 Markdown，异步去重入库并支持按源定时调度；聊天侧提供文档/图片就地问答、代码解释器、语音与图像生成、MCP 服务器接入、多用户权限。要求 Docker、OpenRouter 或 OpenAI API key 及 S3 桶，另附 Caddy TLS 反代部署方案。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ mAItion 是由 WikiTeq 维护的一体化 AI 知识工具：通过 Connectors �
 
 ## 能力要点
 
-- 内置 11 种连接器，另可请求 100+ 额外连接器
-- 支持本地与远程 LLM 的嵌入与推理
-- 异步数据摄取带去重与按源调度
-- 多用户细粒度分组权限，支持 MCP 服务器与代码执行
+- 19 种内置连接器（S3/MediaWiki/Slack/GitHub/Notion/数据库等）+100 余种按需连接器
+- 支持本地与远程 LLM 做嵌入与推理（默认本地 sentence-transformers 嵌入）
+- Open WebUI 前端：多模态对话、代码执行、TTS/STT、多用户权限
+- MCP 服务器支持及通过 openwebui-mcp 从 Claude Desktop 等 MCP 客户端访问
 
 ## 适用场景
 
-- 把散落在多个外部系统中的企业知识集中到一处对话
-- 为本地部署的 LLM 提供带检索的统一入口
-- 按源配置调度自动同步 S3、Wiki、Jira 等数据
+- 把分散在多个系统里的公司知识聚到一个聊天入口
+- 跨多个知识库集中检索并整理已有资料
+- 作为自托管 LLM 的统一入口并做按模型配置与评估
 
 ## 场景标签
 
-`聊天机器人` `RAG` `知识库管理` · 领域:对话与助手
+`RAG` `聊天机器人` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: mAItion is an all-in-one ready-to-use AI-powered tool that combines your existing knowledge with LLMs,
-> L7: you can aggregate all your knowledge from many sources using Connectors into a central place and
-> L33: * A single place to chat with your company knowledge that's scattered across many external systems
+> L14: * Support for both local and remote LLMs for embedding and inference
+> L129: - **Filter function** (`functions/function.py`) — intercepts every user message and injects ROAT context automatic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `53f7ba87020a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7e600ff91c54` · [字段定义](../../DATASET.md)*

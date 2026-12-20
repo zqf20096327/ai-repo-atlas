@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
 
-**面向 Blackwell GPU 的 Rust 本地 LLM 推理服务器**
+**面向 Blackwell GPU 的 Rust/CUDA 本地 LLM 推理服务器**
 
-以 Rust 编写、零 Python 依赖的 LLM 推理服务器，针对 NVIDIA GB10（DGX Spark）与 SM120 显卡编译定制 CUDA/PTX 内核。提供 OpenAI 与 Anthropic 兼容 API 及 Ollama 模型发现端点，支持 SSE 流式、连续批处理、NVFP4/FP8/BF16 精度、DFlash2 推测解码、radix 前缀缓存、结构化输出（xgrammar）、Prometheus 指标与 TUI/Web UI。基于 atlas 项目经 TheApassy/apathy-atlas 独立维护，AGPL-3.0 授权，附带 Z3 SMT 证明与供应链签名产物。
+基于 Rust 与自研 Blackwell CUDA/PTX 内核的独立维护推理引擎（fork 自 atlas 项目），以单一原生二进制 flux-server 提供服务，推理路径零 Python 依赖。提供 OpenAI 与 Anthropic 兼容 API 及 Ollama 模型发现端点，支持连续批处理、投机解码（MTP/DFlash2）、NVFP4/FP8/QTIP 量化、radix 前缀缓存、结构化输出、Prometheus 指标、TUI 与 Web UI。目标硬件限定 NVIDIA GB10（DGX Spark）与 SM120（RTX 50/PRO 5000/6000），另含 SM103、Apple Metal、WebGPU 后端；附 Z3/TLA+ 形式化验证与签名供应链。AGPL-3.0-only 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 原生 Rust 二进制推理服务，无 Python 运行时依赖
-- OpenAI/Anthropic 兼容 API + Ollama 模型发现端点
-- 支持 NVFP4/FP8/BF16 精度与 DFlash2/Native-MTP 推测解码
-- 19 个 Z3 SMT 证明与 SLSA L3、Cosign 签名供应链
+- 单文件 Rust 原生推理服务器，推理二进制零 Python 依赖
+- OpenAI/Anthropic 兼容 API 与 Ollama 发现端点，含 SSE 流式与连续批处理
+- NVFP4/FP8/QTIP 量化与 DFlash2 投机解码、MTP 验证
+- 19 个 Z3 SMT 证明与 CI 零溢出 PTX/SASS 门禁的形式化保障
 
 ## 适用场景
 
-- 在 DGX Spark (GB10) 或 RTX PRO 6000 上本地部署大模型推理
-- 为现有 OpenAI/Anthropic API 客户端提供本地推理后端
-- 需要结构化 JSON 输出与长上下文（1M 级）的推理服务
-- 部署带 Prometheus 指标与 TUI 的自托管推理服务器
+- 在 DGX Spark 或 RTX PRO 6000 上本地部署 Qwen 等开源模型
+- 为使用 OpenAI/Anthropic API 的客户端提供本地兼容推理端点
+- 多卡 Spark 集群上的 1M 级上下文长文本处理
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5:  Self-contained Rust + custom Blackwell CUDA/PTX LLM inference server.
-> L22: - **Drop-In Serving & Operations:** OpenAI (`/v1/chat/completions`, `/v1/responses`), Anthropic (`/v1/messages`), a
-> L21: - **Native Rust + Blackwell CUDA/PTX:** Single native inference binary (`flux-server` has zero Python runtime depen
+> L6:  Zero Python in the inference binary · OpenAI &amp; Anthropic-compatible API (+ Ollama discovery) · Formally checked
+> L22: - **Drop-In Serving, Zero-Decode Decisions & Operations:** OpenAI (`/v1/chat/completions`, `/v1/responses`), Anthro
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `de4652f08d8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7d284e33de31` · [字段定义](../../DATASET.md)*

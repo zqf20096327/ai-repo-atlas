@@ -1,10 +1,10 @@
 # Relic-Studios/ComfyUI-Universal-LoRA-Hub
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 组织维护
 
-**ComfyUI 多 LoRA 堆叠编排节点，兼容图像/视频模型**
+**ComfyUI 多 LoRA 编排自定义节点：免接线堆叠与过滤**
 
-以 ComfyUI 自定义节点形式提供的 Multi-LoRA 编排工具，包含 5 个节点：9 槽位 LoRA 堆叠节点、零改线内联链过滤器、堆叠扩展总线、步数曲线覆写节点和 A/B 可视化对比节点。通过 ComfyUI 原生 layer key 解析机制动态适配模型架构，支持 Standard LoRA、LoCon、DoRA、LyCORIS 等适配器格式，并提供 .safetensors 导出与 CLI 基准测试脚本。安装途径包括 ComfyUI Manager、comfy-cli 与 git clone。
+一组 ComfyUI 自定义节点（共 5 个），提供 9 槽位多 LoRA 堆叠编排、内联链式过滤（声称无需改动现有工作流接线）、步数调度适配与 A/B 视觉对比及量化指标。通过 ComfyUI 原生 layer key 解析动态适配模型架构，声称开箱支持 README 列出的多个图像与视频扩散模型。安装方式包括 ComfyUI-Manager 一键安装、comfy-cli 或 git clone，需随 ComfyUI 运行，仓库另附基准复现脚本与测试套件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 个节点：堆叠、零改线过滤器、扩展总线、调度覆写、A/B 对比
-- 动态解析 layer key，兼容 ComfyUI 原生支持的图像/视频模型
-- 支持 Standard LoRA/LoCon/DoRA/LyCORIS LoHa & LoKr/DWD 等适配器格式
-- 提供 1-click .safetensors 导出与可复现 A/B 基准脚本
+- UniversalLoRAHub 9 槽位堆叠节点与 1-click .safetensors 导出
+- UniversalLoRAFilter 内联过滤，声称零工作流改线
+- 自动适配少步蒸馏与常规步数调度
+- UniversalLoRAABCompare A/B 对比节点与 4× 热力图、量化指标
 
 ## 适用场景
 
-- 在 ComfyUI 中同时叠加多张 LoRA 而不重新接线工作流
-- 为少步蒸馏模型与标准步数模型自动适配采样调度
-- 在 ComfyUI 内做 LoRA 组合的 A/B 视觉对比
+- 在 ComfyUI 工作流中同时叠加多个 LoRA 而不重排节点连线
+- 对多 LoRA 组合做 A/B 视觉与量化对比验证
+- 适配少步蒸馏模型的步数调度
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A standalone, **architecture-agnostic, 100% source-free** ComfyUI Multi-LoRA Stack Orchestrator, Zero-Rewire Inline 
-> L6: > Because `UniversalLoRAHub` and `UniversalLoRAFilter` resolve layer keys dynamically through ComfyUI's native `comf
+> L81: ### Option 1: ComfyUI Registry / ComfyUI-Manager (1-Click Install — Live!)
+> L97: Restart ComfyUI — find all 5 nodes under **`loaders/UniversalLoRAHub`** or import any workflow from `example_workfl
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `20c5fde3144a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `93a38294a884` · [字段定义](../../DATASET.md)*

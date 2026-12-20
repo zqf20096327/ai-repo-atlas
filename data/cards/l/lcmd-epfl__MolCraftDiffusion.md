@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lcmd-epfl/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 组织维护
 
-**3D 分子生成统一框架：训练、引导生成与评测一体化**
+**3D 分子生成与性质预测的统一计算化学框架**
 
-面向计算化学与药物设计的 3D 分子生成平台：将数据准备、训练与微调、引导生成、checkpoint 管理和评测统一在模块化架构与一致 CLI 之后，覆盖 de novo、性质导向、结构引导（inpainting/outpainting）、形状/口袋/药效团条件化、片段连接等多种生成范式，支持扩散与 flow-matching 骨干。提供模型 zoo（按名称解析权重与数据集）、分析套件（几何优化、有效性指标、量子化学描述符）、12 个教程，以及配套无代码 Web UI AutomaticMolCraft。预训练权重与数据集托管于 Zenodo 与 Hugging Face，zoo 仓库当前需 HuggingFace token 访问。
+以 Hydra 配置栈与单一 CLI（MolCraftDiff）整合 35+ 种 3D 生成与预测架构，覆盖 8+ 计算化学领域：从头 3D 扩散、显式键流匹配、基于口袋的药物设计、构象集合、过渡态生成、光谱到 3D 解析、性质预测与 SSL3D。模型经 `_target_` 组合接入共享核心引擎，切换任务只需改配置。支持训练/微调（EMA、LoRA）、批量预测、生成后分析（优化、对接、偏差审计），提供 Colab 快速开始、文档与 12 篇教程笔记本。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多种 3D 生成范式共用同一配置系统、CLI 与数据管线
-- MolCraftDiff 统一入口：train/generate/predict/analyze/data
-- 模型 zoo 按名称解析预训练权重、数据集与示例配置，sha256 校验
-- 内置分析套件：结构验证、几何优化、电子性质与特征提取
+- 35+ 架构经 Hydra `_target_` 配置接入统一 CLI，切换任务仅需改配置
+- SHA-256 校验的 Model Zoo CLI（list/fetch/config）管理权重与示例配置
+- 三种数据表示（pointcloud/pyg/graph3d）覆盖全部分子任务
+- 统一 CLI 覆盖 train/generate/predict/eval-predict/analyze/data/zoo 七类命令
 
 ## 适用场景
 
-- 在虚拟库构建与逆设计中做性质导向的 3D 分子生成
-- 基于蛋白口袋做结构导向的分子设计
-- 在同一管线内训练、微调并对比多种 3D 生成模型
-- 对生成分子做几何优化与有效性评测
+- 从头生成或按口袋条件生成 3D 配体分子
+- 批量预测分子性质并评估 MAE/RMSE/R²
+- 训练或微调扩散/流匹配模型于自有 XYZ 数据集
+- 从 IR/Raman/NMR 光谱推断 3D 分子结构
 
 ## 场景标签
 
-`微调` `模型评测` `科研工具` · 领域:评测与运维
+`教程课程` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L13: **One platform brings together a broad range of 3D molecular generators for de novo, property-directed, structure-g
-> L21: - **De novo generation** of complete 3D molecules
-> L104: |`generate`|Sample molecules from a trained model|
+> L24: **MolCraftDiffusion** brings **35+ 3D generative and predictive architectures** spanning **8+ computational chemist
+> L89: |`MolCraftDiff generate`|Sample 3D molecules across all paradigms (unconditional, CFG/GG/Bandpass, inpaint/outpaint
+> L91: |`MolCraftDiff predict`|Batch 3D property prediction from `.xyz`, `.sdf`, or ASE `.db` inputs|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c8b1fdda4607` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dafe990b1b75` · [字段定义](../../DATASET.md)*

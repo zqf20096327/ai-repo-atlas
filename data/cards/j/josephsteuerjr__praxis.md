@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护
 
-**面向独立 agent 的桌面宿主：持久记忆、工具、Telegram 与可选本地语音**
+**本地自主 AI 代理桌面应用：语音、记忆与桌面工具**
 
-Hélène 是一个桌面应用，为独立运行的 agent 提供住所：每个 agent 拥有独立人格、以可检查的 Markdown/JSONL 形式保存的持久记忆（配 SQLite 索引）、设置与工作文件。用户可在桌面窗口对话，接入 Telegram（bot 或 MTProto 账号），或在主机在线时经手机/网页访问。Agent 可搜索编辑文件、使用 shell 与已配置的计算机工具；Forge 模块协调工程任务、worker 结果与独立评审。自带打包好的 Python 运行时，下载解压即可运行；模型访问需自备凭证。Whisper 与 XTTS 为可选本地组件，XTTS 权重受 Coqui 非商业许可约束。
+Hélène 是由 Praxis 驱动的桌面代理宿主，为代理提供独立性格、持久记忆、设置与工作文件；可在桌面窗口对话，或接入 Telegram、配对手机与网页界面。按平台分发免安装压缩包，内置 Python 运行时，无需 Git 或编译器。支持多 profile、服务器迁移、Web 搜索与页面读取、SSH/tinyproxy 桥接、Windows MCP、本地 Whisper 与 XTTS/Fish 语音。发布附 SHA256SUMS 与 release-evidence 验证材料；Intel Mac 包不含本地语音组件。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Hélène 是一个桌面应用，为独立运行的 agent 提供住所：每个 
 
 ## 能力要点
 
-- agent 记忆以 Markdown/JSONL 存储，SQLite 建索引，可检查
-- 支持 Telegram bot 或 MTProto 账号接入，以及手机/网页配对访问
-- Agent 可用 shell、文件编辑与已配置计算机工具；Forge 协调多 worker 任务与独立评审
-- 打包自带 Python 运行时，解压即用，无需编译器或另装 Python
+- 下载解压即用，内置 Python 与运行时，无需安装依赖
+- Telegram Mini App、PWA、配对手机多端接入同一代理
+- 本地 Whisper 语音输入与 XTTS/Fish 语音输出（部分平台）
+- 界面与代理上下文支持俄/英/法/中四种语言
 
 ## 适用场景
 
-- 想长期拥有带持久记忆与工作文件的私人桌面 agent
-- 通过 Telegram 或手机远程与自己的 agent 对话
-- 让 agent 在本机执行文件操作与 shell 任务并接受人工监督
+- 在本机运行有持久记忆的对话代理
+- 通过 Telegram 全程操作家中主机上的代理
+- 在桌面与服务器之间迁移代理配置与数据
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `AI 助手` · 领域:Agent 开发
+`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L20: Hélène is a desktop home for agents with their own character, lasting memory,
-> L21: settings and working files. Talk in the desktop window, connect Telegram, or use
+> L24: Hélène is a desktop home for agents with their own character, lasting memory,
+> L25: settings and working files. Talk in the desktop window, connect Telegram, or use
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ea75b91c304c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `73b3599d8086` · [字段定义](../../DATASET.md)*

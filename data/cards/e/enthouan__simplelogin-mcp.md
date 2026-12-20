@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/enthouan/simplelogin-mcp) · [官网](https://simplelogin-mcp.com) · 个人维护
 
-**面向 SimpleLogin 用户的自托管 MCP 服务器：用 AI 客户端管理邮件别名**
+**面向 SimpleLogin 用户的自托管 MCP 服务器，管理邮件别名**
 
-独立开源的 Model Context Protocol 服务器，供已有 SimpleLogin 账号的用户在 MCP 客户端（Codex、Claude Code、Claude Desktop、VS Code、OpenCode）中创建和管理邮件别名、查看别名活动元数据、操作反向别名、管理收件箱与账户设置。支持本地 stdio、Direct Node.js Streamable HTTP 与 Docker Compose 三种运行方式；通过 SL_API_KEY 认证，默认 loopback 监听，非回环启动要求 MCP_AUTH_TOKEN。项目声明与 SimpleLogin/Proton AG 无官方关联；服务器不读取邮件正文，也不代发邮件。
+为已有 SimpleLogin 账户的用户提供的独立 Model Context Protocol 服务器，非 SimpleLogin/Proton 官方产品。兼容 MCP 客户端通过它创建与管理别名、查看别名活动元数据、管理 reverse alias、邮箱、自定义域名设置与账户信息；服务器不读取邮件正文，也不代发邮件。支持本地 stdio 与 Streamable HTTP 两种传输，提供 GHCR/Docker Hub 镜像，默认仅绑定 loopback，非回环启动要求 MCP_AUTH_TOKEN，永久删除操作需显式确认。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖别名、联系人/反向别名、收件箱、自定义域名、通知与账户设置的工具目录
-- 三种运行方式：本地 stdio、Node.js Streamable HTTP、Docker Compose（GHCR 镜像）
-- 支持托管与自托管 SimpleLogin 实例（SL_API_URL 可配置）
-- 永久删除需显式确认，大结果读取操作有分页边界
+- 提供别名、联系人/反向别名、邮箱、自定义域名、通知与账户设置的工具目录
+- 支持 stdio 与 Streamable HTTP 传输，默认绑定 loopback
+- 提供 GHCR 与 Docker Hub 发布镜像（linux/amd64 与 linux/arm64）
+- 可通过 SIMPLELOGIN_ENABLED_TOOLS/DISABLED_TOOLS 限制暴露的工具
 
 ## 适用场景
 
-- 在 MCP 客户端里用对话创建、查找和组织邮件别名
-- 审计别名近期活动（转发、回复、拦截、退信元数据）
-- 为收件场景创建反向别名路由地址
+- 在 MCP 客户端中直接创建、整理与启停 SimpleLogin 邮件别名
+- 审计别名的转发/回复/拦截/退回活动元数据
+- 自托管 SimpleLogin 实例的用户通过 MCP 接入其 API
 
 ## 场景标签
 
- · 领域:邮件隐私/开发者工具
+ · 领域:邮件/隐私工具/MCP基础设施
 
 ## 证据(README 行号)
 
 > L3: An independent, self-hostable Model Context Protocol server for
-> L14: - **Local stdio** is the simplest starting point for one local MCP client. The
-> L197: Codex, Claude Code, Claude Desktop, VS Code, and OpenCode. The
+> L4: existing SimpleLogin users. It lets compatible MCP clients create and
+> L198: |`TRANSPORT`|Literal `stdio` or `http`; defaults to `http`.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `b04819086d39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `45cdd73e9388` · [字段定义](../../DATASET.md)*

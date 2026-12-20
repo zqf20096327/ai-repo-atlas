@@ -1,10 +1,10 @@
 # Wy2926/node-comics
 
-⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Wy2926/node-comics) · [官网](https://comics.nodelane.net/) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Wy2926/node-comics) · [官网](https://comics.nodelane.net/) · 个人维护 · 中文 README
 
-**带 AI 图片翻译的漫画阅读浏览器插件**
+**给漫画读者提供阅读与图片翻译的浏览器插件**
 
-适用于 Chrome、Edge、Firefox 的漫画阅读浏览器插件（NodeLane 漫译）：支持导入本地文件、Google Drive、OPDS 书库与已适配网站漫画进书架，提供漫画发现与搜索、离线缓存续读、多种阅读模式。翻译功能支持浏览器本地翻译（Beta，下载模型后无需部署服务，图片留本机、文字发送所选翻译服务）、官方翻译服务或自建 manga-translator-ui，可原图译图对照。代码采用 GPL-3.0-only，另含后端、计算节点、图像引擎（检测/OCR/LaMa 抹字嵌字）等模块。
+面向 Chrome、Edge、Firefox 的漫画阅读与图片翻译浏览器插件，支持从已适配网站、本地文件、Google Drive 和 OPDS 导入漫画，提供书架管理、离线缓存与阅读进度恢复。翻译可选用官方服务、浏览器本机处理或自建 manga-translator-ui 三种途径。本仓库为插件端，可独立构建，通过 HTTP 连接独立仓库中的后端、官网、管理后台与计算节点。开发要求 Node.js 22.12+，采用 GPL-3.0-only 许可。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器本地翻译（Beta）：下载模型即可用，无需部署服务，图片留在本机
-- 支持本地文件、Google Drive、OPDS 与已适配网站导入
-- 原图与译图并排对照，保留阅读位置
-- 离线缓存网站漫画章节，可暂停续读
+- 支持网站、本地文件、Google Drive、OPDS 四类漫画来源
+- 翻译可选官方服务、浏览器本机处理或自建 manga-translator-ui
+- 提供书架、离线缓存与阅读进度恢复
+- 构建产物为 Chrome MV3 格式扩展
 
 ## 适用场景
 
-- 在浏览器里统一管理并阅读各来源的漫画
-- 阅读外文漫画时即时翻译图片并与原图对照
-- 缓存章节后离线续读
+- 在浏览器里阅读并翻译没有中文版的漫画网站
+- 把本地漫画文件夹导入浏览器阅读并离线缓存
+- 通过 Google Drive 同步自己的漫画库
 
 ## 场景标签
 
- · 领域:漫画阅读/图片翻译工具
+`OCR` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L13: 适用于 Chrome、Edge、Firefox。把本地文件、Google Drive 和已适配网站的漫画放进书架，边看边译，随时对照原图。
-> L15: 在设置中选择「浏览器本地翻译（Beta）」，下载模型和字体后即可使用，无需部署服务。图片留在本机，识别文字发送到所选翻译服务；也可使用官方翻译或连接自建 manga-translator-ui。
-> L22: - **随读随译**：在阅读器或网页中翻译图片，切回原图或并排对照，保留阅读位置。
+> L5: Chrome、Edge、Firefox 漫画阅读与图片翻译插件。支持本地文件、Google Drive、OPDS 和已适配网站，提供书架、离线缓存与阅读进度恢复。翻译可选官方服务、浏览器本机处理或自建 manga-translato
+> L25: - 后端、官网和管理后台：独立仓库 `node-comics-backend`；计算节点与引擎：`node-comics-compute`。本仓库可独立构建，通过 HTTP 协议连接服务。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `5b6ec94ad1ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `7dee2ffbb140` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/directionally-local/hotcell) · [官网](https://directionallylocal.com/hotcell/) · 组织维护
 
-**自托管的 AI agent 沙箱管理工具：硬件上批量隔离运行 agent**
+**给 AI agent 提供自托管隔离沙箱，API 密钥不进入沙箱**
 
-在自有硬件（Mac Mini、云 VM、裸金属机）上创建隔离的 agent 沙箱，支持 Docker、Firecracker（Linux/KVM）与 Apple VZ（macOS）三种运行时。核心机制是网关代发：真实 API key 留在宿主机，沙箱内只见短期令牌，网关换回真实 key 并计量与限额；支持默认拒绝出口、准入控制防超售。可一次创建多个沙箱各挂独立分支，配合 Autopilot 等编码 agent 使用。npm 全局安装，30 秒引导配置；提供 Python SDK。限制：非 HTTP 协议（Postgres/Redis）、SigV4 签名等无法走网关。
+在自有硬件上运行 AI agent 隔离沙箱的 CLI 工具，支持 Docker、Firecracker（Linux/KVM）与 Apple VZ（macOS）三种隔离方式，统一接口管理多个 cell。核心机制是网关换钥：沙箱内只持有短期 token，真实 API 密钥留在宿主机并由 daemon 计量、限额、可吊销。提供 fleet 视图显示每个沙箱的 CPU/内存/成本，以及准入控制避免超载。密钥导入时需逐项确认 gateway/inject/skip 三种策略；非 HTTP 协议与请求签名类凭证不受网关保护。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Docker / Firecracker / Apple VZ 三种运行时统一接口
-- 真实 API key 不进沙箱：网关令牌替换、计量、限额、可吊销
-- 一次创建多个隔离沙箱，各自独立分支克隆同一仓库
-- 默认拒绝出口控制与防超售准入控制
+- 网关换钥机制：沙箱内仅持短期 token，真实密钥留在宿主机并可计量、限额、吊销
+- Docker、Firecracker、Apple VZ 三种隔离后端统一接口
+- 一键创建多个隔离 cell，各自独立分支并预装 Autopilot
+- 准入控制拒绝超量预订，显示每沙箱实时 CPU/内存/成本
 
 ## 适用场景
 
-- 在本地硬件上并行跑多个编码 agent 各做不同特性
-- 避免把真实 API key 暴露给 agent 沙箱
-- 按沙箱计量与限制 LLM 调用开销
+- 在同一台机器上并行运行多个编码 agent，各自隔离互不影响
+- 让 agent 执行不可信代码时不暴露真实 API 密钥
+- 团队协作时按仓库分支批量创建沙箱跑任务
 
 ## 场景标签
 
- · 领域:AI 基础设施/沙箱隔离
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `d80c2b45c63b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d58b2b8de330` · [字段定义](../../DATASET.md)*

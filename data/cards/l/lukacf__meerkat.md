@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lukacf/meerkat) · 个人维护
 
-**Rust 编写的 agent 构建与运维平台：运行、托管、编排多智能体**
+**面向开发者的 Rust 多提供商 agent 运行时平台**
 
-以库优先的 Rust workspace 组织的开源 AI agent 平台，包含四个产品：Core（agent 运行时，含 rkat CLI、REST/JSON-RPC/MCP 服务器与 Rust/Python/TypeScript/Web SDK）、Meta（身份、记忆、路由、访问策略、审批与控制台）、Connect（agent 主导的集成发现与安装）、Forge（引导式设计打包 agent 应用的对话安装器，developer alpha）。Core 提供 agent 执行、typed events、providers、工具、持久化、运行时控制与多 agent 编排，支持 realm 作用域的会话、调度、WorkGraph 与 mob（可复用多 agent 团队）。
+以 Cargo workspace 组织的开源 Rust 平台，包含 Core（agent 运行时与 rkat CLI、REST/JSON-RPC/MCP 服务器、Rust/Python/TypeScript/Web SDK）、Meta（身份、内存、路由、审批与控制台）、Connect（集成安装）与 Forge（agent 应用打包向导）四个产品。运行时统一管理 agent 执行、类型化事件、providers、工具、持久化与多 agent 编排，通过 realm 作用域管理会话、配置与凭证，内置 SQLite/JSONL 存储、持久调度、WorkGraph、Mobs 多 agent 团队与实时音视频通道。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Core 运行时统一管理 agent 执行、providers、持久化与多 agent 编排
-- 四类发布渠道：Homebrew、crates.io、PyPI、npm 及各平台预编译归档
-- 支持 Anthropic/OpenAI/Gemini/Azure/Copilot 及 OpenAI 兼容自托管模型的统一目录
-- realm 机制作用域化会话、配置、凭据绑定、调度与审批记录
+- 单一 Rust 运行时统一 agent 执行、providers、工具、持久化与多 agent 编排
+- 多表面接入：CLI、REST、JSON-RPC、MCP、Rust/Python/TypeScript/Web SDK
+- Anthropic/OpenAI/Gemini/Azure/Copilot/自托管模型共享同一模型目录
+- 持久调度、WorkGraph、审批审计与 Mobs 多 agent 团队机制
 
 ## 适用场景
 
-- 从命令行运行单个 agent 或嵌入到自己的应用中
-- 搭建长期协作的多 agent 系统（mobs）并做调度与审批
-- 通过 MCP 服务器将 agent 能力暴露给 MCP 客户端
-- 在浏览器/WASM 中运行会话与 mobs
+- 在终端或 CI 中运行单个 agent 执行任务
+- 将 agent 嵌入 Rust/Python/TypeScript 应用
+- 运维随时间持续工作的多 agent 协作系统
+- 通过 MCP 服务器向 MCP 客户端暴露 agent 能力
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L18: Meerkat is an open-source, provider-agnostic platform for AI agents. Run an
 > L74: Core is the composable agent runtime: a shared runtime, not a fixed agent user
-> L191: - **Providers and models.** Anthropic, OpenAI, Gemini, Azure and other cloud
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e8a672080f9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f04bb2fe3132` · [字段定义](../../DATASET.md)*

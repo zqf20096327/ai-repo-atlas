@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GodModeAI2025/skill-forge) · [官网](https://godmodeai2025.github.io/skill-forge/) · 个人维护
 
-**通过实验循环迭代改进 agent 技能与代码的工具**
+**以实验驱动迭代优化 agent 技能与代码的自动评测工具**
 
-面向 AI agent 技能与通用代码库的自动化改进工具：运行『分析→假设→变异→评估→打分→保留/回退』的实验循环，Skill Mode 针对 Claude 技能的 SKILL.md 依据 eval 断言优化，Generic Mode 针对任意文件以返回数值的 shell 命令为指标优化。支持全自主与带检查点的引导两种模式；v3 将决策固化为 decide() 函数、引入分辨率下限、噪声底、防奖励篡改的 invariants 检查与受保护区域，并以 410 个测试覆盖。
+Skill Forge 运行一个实验循环：AI agent 修改 SKILL.md 或任意目标文件，用 eval 断言或 shell 指标命令对每次改动评分，保留改进、回退退步，支持全自动与逐步引导两种模式。v3 版本将决策收敛到单一 decide() 函数、引入分辨率下限与实测噪声底线、快照/回退机制、防 reward-hacking 不变量校验、FORGE_KEEP 保护区域与 token 预算统计，并由三个多智能体（Hypothesis/Mutator/Scorer/Meta/Librarian 等）协作执行。附 410 项 pytest 测试。定位为私有研究与训练项目。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Skill Mode / Generic Mode 双模式实验循环，保留改进、回退回归
-- 决策固化为单一 decide() 函数，keep 阈值取 max(阈值, 噪声底, 分辨率)
-- invariants 快照/校验等防奖励篡改机制与 FORGE_KEEP 受保护区域
-- 26 个 composite_score 子命令与 6 个 agent（假设/变异/评分/元/图书管理员等）
+- Skill/Generic 双模式：优化 SKILL.md 或任意文件加 shell 指标
+- 防作弊机制：不变量校验、保护区域、token 预算、NO_OP 检测
+- train/val/test 三路划分与纵向对比，防止聚合分数掩盖退步
+- composite_score.py 提供 26 个子命令与 410 项 pytest 测试
 
 ## 适用场景
 
-- 夜间无人值守地迭代改进自己的 Claude 技能文件
-- 以任意 shell 指标为基准自动优化代码库中的目标文件
-- 以引导模式逐步审查每轮变异再决定保留或回退
+- 夜间自动迭代优化一个 Claude Cowork Skill 直到收敛
+- 对代码库按自定义指标命令做实验式改进
+- 需要保留完整实验日志与回退能力的 agent 技能调优
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`多智能体` `模型评测` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Autonomous improvement of AI skills and generic codebases through iterative experimentation. An AI agent modifies in
 > L9: **Skill Mode**: optimizes a Claude Cowork Skill's SKILL.md against eval assertions:
-> L15: **Generic Mode**: optimizes any file against any shell command that returns a number:
+> L143: `scripts/composite_score.py` has 26 subcommands. Everything the loop decides
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4bcc35b1509c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `880acedcec86` · [字段定义](../../DATASET.md)*

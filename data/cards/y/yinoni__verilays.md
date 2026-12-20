@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/yinoni/verilays) · 个人维护
 
-**核验 agent 声称的数据库写操作是否真实发生的工具**
+**核验 agent 声称成功写入的动作是否真的落库的开源工具**
 
-针对 agent 工具调用自报成功但实际未落库的问题，Verilays 通过装饰器记录工具声称的写入内容，由后台 worker 周期性从用户自己的 Postgres 只读回读记录，输出 verified/mismatch/missing/ambiguous/failed 等八种判定状态。面向开发 agent 的工程师，支持只读连接、重复写入检测、自定义 verify 检查，并可将判定结果作为 score 写回 Langfuse 追踪。当前仅支持 Postgres 存储，且只能检查经过包装的工具调用。
+Verilays 针对 agent 工具调用只返回成功、实际却未生效的问题：通过装饰器记录每个工具声称做的动作，再由后台 worker 以只读连接回读数据库或外部服务，输出 verified/mismatch/missing/failed/ambiguous 五类判定。支持 Postgres、MySQL、MongoDB、Google Calendar、Stripe、Mews、Cal.com，支持自定义 verify= 检查与事务装饰器配合。密钥仅保存变量名不保存值，worker 只读。以 pip 包加 Docker 双容器（动作存储 Postgres + worker）方式部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 装饰器包装工具后自动记录声称结果，worker 每 3-10 秒回读数据库核验
-- 八种判定状态含 mismatch 值差异 diff 与 duplicate 检测
-- worker 以只读连接访问目标数据库，记录失败不中断工具执行
-- 可集成 Langfuse，判定结果作为 score 关联到工具调用
+- 装饰器记录 agent 动作声明，worker 只读回读数据库核验
+- 五类判定：verified/mismatch/missing/failed/ambiguous
+- 内置 Postgres/MySQL/MongoDB/Google Calendar/Stripe/Mews/Cal.com 适配与自定义检查
+- 密钥仅存变量名，worker 使用只读凭证
 
 ## 适用场景
 
-- 检测 agent 预订/下单类工具调用是否真正写入数据库
-- 排查工具返回成功但数据未落库或写错值的情况
-- 在 Langfuse 追踪中查看每个工具调用的落库核验结果
+- 核验预订类 agent 的写入是否真的落到数据库
+- 审计支付类工具调用是否真正完成扣款
+- 检测 agent 重试导致的重复写入（duplicate_window）
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: An agent's "done" is a self-report. Verilays is an open-source tool that checks your database to see if what the age
-> L9: Your agent tells a customer "you're booked for Tuesday at 10:00". The tool returned success, the trace looks fine, a
-> L43: **Let your coding agent do it.** Add the skill, then ask Claude Code, Cursor or Codex to add Verilays to your agent
+> L24: Your agent tells a customer "you're booked for Tuesday at 10:00". The tool returned success, the trace looks fine, 
+> L66: Or skip the worker container and run the worker inside your agent: `verilays.init(dsn, worker_every=10)` checks pen
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `f368907a8a17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `16f9662b26aa` · [字段定义](../../DATASET.md)*

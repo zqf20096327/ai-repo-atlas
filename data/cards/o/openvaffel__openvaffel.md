@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
 
-**让本地大模型把一句话描述变成 macOS/Windows 桌面应用**
+**用自然语言描述即生成并安装桌面应用的工具**
 
-一个从源码构建的桌面工具：用户用自然语言描述应用，选择模型（Claude、OpenRouter/Hugging Face/Together/Groq/Fireworks 等云端通道，或 Ollama/LM Studio/vLLM 本地模型）逐步生成代码，在模拟桌面中检验后保存为带独立窗口、图标与版本历史（保留 20 版）的真实应用。内置消费限额（默认 $50/月、$10/应用）与三级权限模型（离线页面→按需申请权限→完全访问），支持 .vaffel 文件分享与命令行操作。尚无预编译下载，需 Rust 环境自行构建；Windows 处于 preview 阶段。
+OpenVaffel 让用户用一句话描述应用，由 LLM 分步构建（规划、写文件、在模拟桌面中检查），保存为带独立窗口、名称和图标的真实 macOS/Windows 应用；支持应用内对话修改并保留最近 20 个版本。模型来源三种：官方托管 AI（免费/付费积分）、自带 API key（Anthropic/OpenRouter/Hugging Face 等）、本地模型（Ollama/LM Studio/vLLM）。应用按三级权限模型运行，默认离线无网络。需自行克隆仓库构建或从官网下载安装包；Windows 端为 preview。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 描述→模型分步生成→模拟桌面检验→Save as App 的构建流程
-- 自带 Claude、多家云服务商与 Ollama/LM Studio/vLLM 本地模型接入
-- 三级权限模型与按版本授权，分享的应用无完全访问权限
-- 20 个版本历史，修改不触碰应用已存数据
+- 三种模型来源：托管 AI、自带 API key、本地模型（Ollama/LM Studio/vLLM）
+- 生成应用保留最近 20 个版本，可回滚且不覆盖应用数据
+- 三级应用权限模型，默认离线，联网等权限按需申请
+- 命令行工具支持 new/change/undo/list/reinstall
 
 ## 适用场景
 
-- 用一句话生成录屏、抽认卡等日常小工具并安装为桌面应用
-- 用本地模型离线生成应用、不产生 API 费用
-- 通过对话迭代修改应用并回退到任意历史版本
-- 以 .vaffel 文件分享应用源码供他人审阅后安装
+- 描述需求快速生成小工具类桌面应用（录屏、背单词卡片等）
+- 用本地模型在无账号、离线环境下生成私有应用
+- 在应用生成后通过对话迭代修改并保留历史版本
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: **Describe an app. Your model builds it, and it installs as a real app on your Mac or Windows PC.**
-> L115:  describe ──► the builder (a model, in steps) ──► a draft folder ──► Save as App
-> L121: Every app is the same small window program, the Runner, showing its own folder.
+> L22: - **AI on this computer** (Ollama, LM Studio, vLLM). Free and private; no account.
+> L132:  describe ──► the builder (a model, in steps) ──► a draft folder ──► Save as App
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b0f355ab741b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f8125e6cf93d` · [字段定义](../../DATASET.md)*

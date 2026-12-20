@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/neverinfamous/memory-journal-mcp) · [官网](https://adamic.tech/articles/memory-journal-mcp-server) · 个人维护
 
-**为 AI 会话提供持久项目记忆与 GitHub 集成的 MCP 服务器**
+**给 AI 编码客户端提供加密持久化记忆的 MCP 服务器**
 
-面向使用 AI 编程助手的开发者，以 MCP 服务器形式提供跨会话的项目长期记忆：会话开始时通过 memory://briefing 交付约 350 token 的工作区上下文，会话结束时以 session-summary 交接。提供 73 个 MCP 工具（10 组）、19 个工作流提示词、46 个资源，覆盖条目 CRUD、FTS5+语义向量混合检索、知识图谱、Markdown/JSON 导入导出、18 个 GitHub 工具（Issues/PRs/Actions/Kanban）、28 个团队协作工具（共享数据库、Hush 标志）、沙箱化 Code Mode、备份与自动剪枝。安全方面支持 OAuth 2.1、审计日志与 token 计量。通过 npm 或 Docker（Alpine）部署。
+基于 SQLite 的 MCP 记忆服务器：为 Claude、Cursor、Copilot 等 MCP 兼容客户端提供加密的项目记忆，支持多项目动态路由、会话开始时自动组装 briefing（分支/CI/issue/PR 状态、journal 条目、知识图谱枢轴、git 提交）、个人与团队摘要、混合检索与知识图谱，并可挖掘 GitHub 数据（Issues、PR、Actions、里程碑）。通过 npm 包、Docker 镜像或源码运行，支持 stdio 与 HTTP/SSE 传输，HTTP 模式强制文件系统边界、认证与 OAuth（RFC 9728）等安全护栏。面向使用 AI 编码助手的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 73 个 MCP 工具 + 19 个工作流提示词 + 46 个资源
-- FTS5 关键词与语义向量融合（RRF）的三重检索
-- memory://briefing 会话简报与 session-summary 交接机制
-- 18 个 GitHub 工具与 28 个团队协作工具（Hush 标志、共享团队库）
+- 加密 SQLite 项目记忆，跨 MCP 客户端便携，支持多项目路由
+- 会话 briefing 动态组装：仓库状态、journal、团队摘要、14 天知识图谱枢轴
+- GitHub 集成：Issues/PR/Actions/Kanban/里程碑与 git 历史挖掘
+- stdio 与 HTTP/SSE 双传输，HTTP 模式含三条 fail-closed 安全护栏与 OAuth 2.1
 
 ## 适用场景
 
-- 让 AI 编程助手在新会话中自动获取项目历史与决策记录
-- 通过自然语言操作 GitHub Issues、PR 与看板并留痕
-- 团队多成员共享项目记忆与跨项目洞察
-- 生成站会、回顾、周报等报告
+- 在 Claude、Cursor、Copilot 等 AI 客户端间无缝切换而保留项目记忆
+- 让 AI agent 会话开始时自动获取仓库状态与历史决策上下文
+- 团队共享项目记忆与协作摘要
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: 🎯 **AI Context + Project Intelligence:** Bridge disconnected AI sessions with persistent project memory and **autom
-> L49: **73 MCP Tools** · **19 Workflow Prompts** · **46 Resources** · **10 Tool Groups** · **Code Mode** · **GitHub Comma
-> L128: |`codemode`|1|Code Mode (sandboxed code execution) 🌟 **Recommended**|
+> L10: > **Your own private, encrypted SQLite project memory — portable across every AI client.** Switch seamlessly betwee
+> L14: - **npm Package** - `npm install -g memory-journal-mcp` (or `pnpm add -g memory-journal-mcp`)
+> L110: |**Docker**|Replace `"command"` with `"docker"` and add `"args": ["run", "-i", "--rm", "-v", "./data:/app/data", "
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `11994f28fd14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `65a2f71a47b3` · [字段定义](../../DATASET.md)*

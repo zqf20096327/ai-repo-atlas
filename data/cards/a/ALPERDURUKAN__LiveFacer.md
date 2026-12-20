@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ALPERDURUKAN/LiveFacer) · [官网](https://durq.gumroad.com/l/livefacer) · 个人维护
 
-**实时人脸换脸应用：面向主播、创作者与视频通话用户**
+**给主播/创作者的 Windows 实时人脸交换应用，离线运行**
 
-基于 AI 模型的实时人脸替换桌面应用，面向内容创作者、开发者和视频通话用户。功能包括实时摄像头换脸、多脸映射、Convex Hull 动态遮罩（覆盖面部/眼/眉/嘴）、Poisson 融合与色彩校正、运行中 UI 调参。支持 NVIDIA CUDA、AMD DirectML 与 CPU 回退，宣称 100% 离线运行。提供 MIT 许可的源码（Python 3.10+，需自行编译构建）与 Gumroad 上付费的 1-Click 免编译便携版；README 附伦理使用免责声明。
+基于 Python 与 CustomTkinter 的实时人脸交换桌面应用：对摄像头画面、视频与照片进行换脸，保留眼睛、眉毛与嘴部的自然表情（Eyes/Eyebrows/Mouth Mask），内置 GFPGAN 并可选 GPEN-512/256 增强器，可从应用内启动 Virtual Camera 输出到 OBS 等软件。官方渠道是付费订阅的便携版 Windows 安装包（约 4 GB 下载、10 GB 解压空间），随附运行时与模型；仓库同时提供源码构建路径，需自行配置 Python 环境、依赖、模型与 GPU 驱动。README 要求使用他人肖像需获许可并披露 AI 生成内容。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实时摄像头人脸替换，多脸同时映射或指定目标
-- Convex Hull 动态遮罩处理极端表情，含 Poisson 融合与色彩校正
-- 支持 NVIDIA CUDA、AMD DirectML 与 CPU 回退
-- MIT 许可源码 + Gumroad 付费预编译便携版（免安装双击运行）
+- 实时摄像头换脸，30 FPS，虚拟相机输出到 OBS/视频通话应用
+- Eyes/Eyebrows/12 点 Mouth Mask 保留自然表情
+- 内置 GFPGAN 增强，可选 GPEN-512/256，强度可调
+- 提供 NVIDIA/AMD/Intel/CPU 四种启动器，核心功能 100% 离线
 
 ## 适用场景
 
-- 直播或视频通话中实时替换自己的面部
-- 多人群像画面中指定目标进行换脸
-- 影视/短片制作中的实时预览换脸
+- 直播或视频通话中实时换脸并通过虚拟相机推流
+- 为视频素材做批量人脸替换并 GPU 加速导出
+- 多人视频中对不同人物分别指定来源面孔（Many Faces/Map Faces）
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: **LiveFacer** is an advanced, high-performance, real-time face swapping application. Designed for seamless live vide
-> L7: Whether you're a content creator, a developer, or just want to have fun on your next video call, LiveFacer delivers 
+> L3: # LiveFacer | Real-Time AI Face Swap for Windows, Webcam, OBS & Video
+> L9: Keep your **natural eye movements, blinks and facial expressions** while you swap faces on a live webcam, stream thr
+> L41: |**Live webcam face swap**|Live preview, FPS overlay, mirror mode, adjustable resolution and facial masks|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `539a6fac57b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `a649d192a8c3` · [字段定义](../../DATASET.md)*

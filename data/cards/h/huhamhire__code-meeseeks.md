@@ -2,15 +2,15 @@
 
 ⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/huhamhire/code-meeseeks) · [官网](https://huhamhire.github.io/code-meeseeks/) · 个人维护 · 中文 README
 
-**面向个人评审者的本地 AI 代码评审桌面客户端**
+**个人评审者的本地 AI 代码审查桌面客户端**
 
-基于 Electron 的 pr-agent 桌面 GUI：拉取 GitHub/Bitbucket/GitLab 上待评审的 PR/MR，本地运行 pr-agent 生成 AI 评审意见，由评审者逐条确认/编辑后再发布回远端。数据（仓库镜像、PR 元数据、评论草稿）均存本地，支持自托管实例与 HTTP 代理。提供多 LLM 供应商配置、个性化规则目录、Agentic 编排与 AutoPilot 预评审；另带本地 HTTP API 与跨平台 CLI（meebox）。Windows/macOS 提供安装包，pr-agent 内嵌于安装器。
+基于 Electron 的桌面 GUI，封装社区版 pr-agent 命令行工具：自动发现待评审的 PR/MR，在本地运行 pr-agent 生成审查意见草稿，评审者逐条确认或编辑后再发布回 GitHub/Bitbucket/GitLab。安装包内嵌 pr-agent，无需额外环境；仓库镜像与评论草稿保存在本地工作目录，支持企业内网与 HTTP 代理；提供本地 HTTP API 与跨平台 CLI `meebox` 供外部 agent 集成。提供 Windows 安装包与 macOS arm64 dmg，安装器为 ad-hoc 签名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 拉取待评审 PR，本地运行 pr-agent 生成评审意见，人工确认后发布
-- 统一访问 GitHub / Bitbucket / GitLab（含自托管实例），数据全部留在本地
-- 多 LLM 供应商支持（OpenAI/Anthropic/DeepSeek/通义千问/火山方舟/Ollama 等 openai-compatible 端点）
-- 本地 HTTP API 与跨平台 CLI `meebox`，可被外部 agent 工具集成
+- 统一接入 GitHub / Bitbucket / GitLab（含自托管实例），本地内嵌 pr-agent 运行
+- 所有评论须经人工确认/编辑后发布，AI 仅起草（human decides 设计）
+- 支持 /describe /review /improve /ask 命令与自然语言驱动的 agent 编排、AutoPilot 预审查
+- 多 LLM 供应商配置、本地规则目录注入审查，附带本地 HTTP API 与 meebox CLI
 
 ## 适用场景
 
-- 工程师/Tech Lead 在桌面端半自动完成 AI 辅助代码评审
-- 企业内网中连接自托管 Bitbucket/GitLab 并走 HTTP 代理
-- 为本地 agent 工具（claude/codex）暴露 PR 评审能力
+- 在内网自托管的 Bitbucket/GitLab 上用 AI 起草代码审查意见
+- 逐条确认并批量发布 AI 生成的 PR 审查评论
+- 通过本地 API/CLI 把 PR 审查能力接入自动化工作流
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **A desktop GUI for PR-Agent · A local, semi-automated AI code-review client for the individual reviewer**
 > L22: Code Meeseeks (internal codename `meebox`) is a **desktop graphical interface (GUI)** for the command-line tool pr-
+> L26: - **Human decides** — every comment must be confirmed / edited by the reviewer before it reaches the remote; the AI
+> L81: - **Multiple LLM providers** — OpenAI / openai-compatible / DeepSeek / Anthropic / Tongyi Qianwen / Volcengine Ark,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3de1db84263d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `115a5a920b7b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/justjavac/glitch-token) · [官网](https://glitch-token.denohub.com) · 个人维护 · 中文 README
 
-**LLM 故障 token 资料库：103 条异常 token 考据与检索**
+**LLM 故障 token 编目站：166 条异常 token 附复现链接**
 
-收录 103 个已公开记录的大模型故障 token，覆盖 22 个模型系列（GPT-2/3、GPT-3.5/4、o200k、Llama、Qwen、Gemma、Mistral 等）。每条附具体异常表现、来源链接与可复现链接（分享对话、演示帖、实验数据、复现代码），支持按模型与行为类型（欠训练验证/不可说/多义性/指纹）筛选。提供中英双语在线站点，并通过 /tokens.json、/llms.txt 等端点无需 API key 开放程序化访问，另附用指纹 token 鉴别中转 API 的验证指南。
+收录 166 个已公开记录的 glitch token，覆盖 22-23 个模型系列（GPT-2/3/4、Llama、Qwen、Gemma 等），按模型聚合浏览，支持关键词搜索并按欠训练验证/不可说/多义性/指纹四类行为筛选。每条附异常表现、来源与复现链接；提供指纹 token 鉴别中转 API 的验证指南。数据经 /tokens.json、/llms.txt 等端点开放，无需 API key；站点为 Next.js 构建，代码 MIT 许可，接受 issue 贡献新条目。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 103 个故障 token，覆盖 22 个模型系列
-- 逐条考据：异常表现+来源+复现链接
-- /tokens.json、/llms.txt 端点无需 API key 程序化访问
-- 指纹 token 鉴别中转 API 是否掺水的验证指南
+- 166 个故障 token、22 个模型系列的编目
+- 每条附异常表现、来源与在线复现链接
+- 四类行为筛选与关键词搜索
+- 无需 API key 的 JSON/llms.txt 程序化访问
 
 ## 适用场景
 
-- 查找某模型的已知异常 token 及其复现方式
-- 调试分词器或模型异常输出时对照排查
-- 用指纹 token 验证中转 API 返回的模型是否被替换
+- 查某个 token 是否属于已记录的故障 token
+- 用指纹 token 验证中转 API 是否掺水
+- 程序化拉取故障 token 数据做研究
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: > 大模型故障 token（glitch token）资料库：**103 个**已公开记录的异常 token，覆盖 **22 个模型系列**，每条附具体异常表现、来源与复现链接。
-> L27: - **22 个模型系列**：GPT-2/3、GPT-3.5/4、o200k、Llama、Qwen、Gemma、Mistral……按模型聚合浏览
+> L3: > 大模型故障 token（glitch token）资料库：**166 个**已公开记录的异常 token，覆盖 **22 个模型系列**，每条附具体异常表现、来源与复现链接。
+> L25: - **166 个故障 token**：支持关键词搜索，可按模型、按行为类型筛选（欠训练验证 / 不可说 / 多义性 / 指纹）
+> L36: |`/tokens.json`|全量双语目录（JSON）|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a2f77e1cf4bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fba03cd2514c` · [字段定义](../../DATASET.md)*

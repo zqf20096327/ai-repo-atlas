@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Thairu-dev/StealthIt) · [官网](https://stealthit-web.vercel.app/) · 个人维护
 
-**悬浮式隐形 AI 桌面助手：实时会议转录与屏幕分析，屏幕共享中不可见**
+**面向会议/面试的隐形桌面 AI 助手，防截屏检测**
 
-基于 Python/PySide6 的桌面 AI 助手，自称为 Cluely 的免费替代：悬浮窗口在任务栏与屏幕录制/视频会议（Zoom/Teams/Meet/Discord/OBS）中不可见。功能包括本地 Whisper 语音与会议转录并生成纪要、Ctrl+Enter 截图 OCR 多模态分析（用于编码题解析、文档研读）、全局热键与本地加密存储 API 密钥。多提供商支持 Gemini、OpenAI、Anthropic、OpenRouter 及本地 Ollama。仓库同时举办 AI 模型构建竞赛，含两个实现目录；安装需 clone 源码并 pip 安装依赖，计划中的独立安装包尚未发布。
+基于 Electron/React/TypeScript 的 Windows 桌面悬浮助手，自称对任务栏、屏幕共享与录屏（Zoom/Teams/Meet/OBS）不可见（WDA_EXCLUDEFROMCAPTURE）。提供双通道实时语音转录（对话方+本人）、屏幕/区域截图的视觉分析、会议摘要与面试编码辅助，带全局热键与 HUD 面板。API 密钥经系统密钥存储本地加密，转录与日志默认留在本地。处于公开 Beta，提供 Windows 安装包与源码运行两种方式。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地 Whisper 语音/会议转录并生成结构化纪要
-- 内存截图 OCR 多模态分析（不落盘临时文件）
-- 窗口对任务栏与屏幕录制/共享不可见
-- 多提供商：Gemini/OpenAI/Anthropic/OpenRouter/本地 Ollama，密钥本地加密存储
+- 双通道转录（THEM/ME）支持 Deepgram、Groq/OpenAI Whisper、Gemini Audio 与本地离线 Whisper
+- 接入 OpenAI、Anthropic Claude、Gemini、OpenRouter/自定义 OpenAI 兼容端点及 Ollama，带自动降级备援
+- 隐身模式：任务栏隐藏、屏幕捕获排除、点击穿透模式
+- 支持截取选定区域并自动裁剪，截图内存中处理、自身窗口不入截图
 
 ## 适用场景
 
-- 会议中实时转录并生成摘要与行动项
-- 技术面试/刷题时截图题目获取算法分析
-- 演讲/网研会时悬浮提示词且观众不可见
-- 不想让屏幕共享对象看到助手窗口的场景
+- 线上会议中生成实时纪要与应答建议
+- 技术面试/刷题时对屏幕代码做算法分析
+- 销售通话中结合产品资料生成话术
+- 离线环境下用本地 Whisper 做语音转写
 
 ## 场景标签
 
-`AI 助手` `语音识别` `OCR` · 领域:对话与助手
+`AI 助手` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: **StealthIt** is a free, open-source **Cluely alternative** and invisible AI desktop assistant designed for **live m
-> L20: |**🎙️ Live Meeting Assistant & AI Summarizer**|Silently transcribes Zoom, Teams, Google Meet, or in-person audio lo
-> L41: * **🧠 Multi-Provider AI**: Native support for **Google Gemini**, **OpenAI**, **Anthropic Claude**, **OpenRouter/Age
+> L9: **StealthIt** is a free, open-source **Cluely alternative** and invisible AI desktop assistant currently in **public
+> L24: - **🎙️ Dual-Channel Live Audio (`THEM` + `ME`):** Supports **Deepgram Live**, **Groq Whisper** (free tier), **OpenA
+> L25: - **🧠 Multi-Provider AI + Automatic Fallback:** Native support for **OpenAI**, **Anthropic Claude**, **Google Gemin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `8988421ff439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b037286afa55` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kriddss3/kryzz-ai) · [官网](https://github.com/kriddss3/kryzz-ai/releases/latest) · 个人维护
 
-**Android 本地优先 AI 工作台：自带 API key 的聊天/语音/Agent**
+**自带 API key 的本地优先 Android AI 工作区应用**
 
-Kotlin + Jetpack Compose 编写的 Android 应用，以 BYOK（自带 API key）方式提供 Chat 对话、多步工具 Agent 与语音交互三种模式。API key 经 Android Keystore 加密存储，会话、记忆与生成文件保存在本地 Room/DataStore，无遥测与账号。模型本身运行在 OpenRouter、MiniMax 等托管服务商处；模型不在手机本地运行。Agent 可产出 DOCX/XLSX/PDF/SQLite 等文件，带每回合费用上限（默认 $0.25）。通过 GitHub Release 发布 APK（Android 9+），亦可从源码构建。
+面向 Android 用户的私有 AI 工作区应用（APK 发行，Android 9+），提供聊天、多步工具执行的 Agent 运行、语音对话、图像/视频生成、可复用图片搜索与定时运行的个性化 bot 八个功能模块。用户自备 API key（OpenRouter 必需，MiniMax/Parallel/Fish Audio 可选），key 经 Android Keystore 加密存储于设备；会话、记忆、文件存于本地 Room/DataStore，无遥测与账号。模型在云端运行，手机不跑模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Kotlin + Jetpack Compose 编写的 Android 应用，以 BYOK（自带 API key）
 
 ## 能力要点
 
-- Chat/Agent/Voice 三模式，Agent 可生成 DOCX、XLSX、PDF、SQLite 与代码 ZIP
-- API key 经非导出 Android Keystore 密钥 AES-GCM 加密，无遥测无账号
-- 每回合费用上限（默认 $0.25，可调至 $2）
-- 支持 OpenRouter 必选 + MiniMax/Parallel/Fish Audio 可选的 provider 组合
+- 八个模块：Talk 对话、Run 多步工具工作流、Voice 语音、Make 图像生成、Find 图片搜索、Crew 定时 bot 等
+- BYOK：自备 API key，AES-GCM 加密存于 Android Keystore，不外发遥测
+- 生成 DOCX/XLSX/PDF/SQLite/PPTX 等文件输出
+- MIT 开源，780 个单元测试，APK 经 GitHub Release 分发
 
 ## 适用场景
 
-- 在 Android 手机上用自己付费的 API key 进行 AI 聊天与语音对话
-- 让 Agent 执行搜索、研究并产出文档/表格/PDF 等文件
-- 在不上传会话数据、无遥测的前提下使用托管模型服务
+- 在手机上用自己的 API key 与多个模型对话
+- 让 Agent 完成搜索、取网页、生成文档的多步任务并控制单次成本
+- 不希望对话数据上传到第三方服务器的移动端 AI 使用
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `语音 Agent` · 领域:对话与助手
+`AI 助手` `聊天机器人` `语音 Agent` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: **A private AI workspace for Android: chat, autonomous agents, and voice in one app, running on your own API keys.**
-> L35: - **Three modes, one app.** Chat for conversations, Agent for multi-step tool work, Voice for hands-free talking wi
-> L100: **Does it run models on my phone?** No. Kryzz is a client for hosted model APIs. "Local-first" means your conversa
+> L5: **A private AI workspace for Android: chat, autonomous runs, voice, images, free-to-reuse image search and personal 
+> L124: **Does it run models on my phone?** No. Kryzz is a client for hosted model APIs. "Local-first" means your conversa
+> L35: - **Your keys, your data.** You bring the API keys. They are stored encrypted under a non-exportable Android Keysto
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c09e613044eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3734e205d4cd` · [字段定义](../../DATASET.md)*

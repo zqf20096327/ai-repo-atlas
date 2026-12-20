@@ -2,9 +2,9 @@
 
 ⭐ 22 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dante-compass/dante-engine) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
 
-**Dante Cloud 微服务体系的核心 Java 组件库，含 AI Agent 基座组件**
+**给企业开发者提供微服务与 AI Agent 基座的核心组件库**
 
-Dante Engine 是 Dante Cloud 企业级微服务项目的核心组件库工程，从主工程中拆出以便多项目共享代码并发布至 Maven 中央仓库。所属 Dante Cloud 基于 Spring Boot 4.1 / Spring Cloud 2025.1 / Spring AI 2.0.2 构建，采用 DDD 设计，支持阻塞式与响应式服务并行、微服务与单体架构一套代码切换，覆盖 OAuth2 认证、国密数字信封加密、多租户、IoT 设备认证等能力，并面向 AI Agent 开发提供智能基座。协议为 Apache 2.0 并附加补充条款，历史分支已停止维护。
+Dante Engine 是 Dante Cloud 微服务项目的核心组件库工程，从主工程拆分出来以便多项目共享代码；已提前编译并发布至中央仓库，用于提升主工程编译效率。项目整体为基于 Spring 生态（Spring Boot/Spring Cloud/Spring AI）的企业级云原生微服务基座，采用 DDD 设计，支持阻塞式与响应式服务并行，覆盖 IoT 设备认证、等保三级、国密数字信封加密与多租户，并支持一套代码在微服务与单体架构间切换。README 未提供安装命令，通过 Maven 中央仓库引用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Dante Engine 是 Dante Cloud 企业级微服务项目的核心组件库工程，
 
 ## 能力要点
 
-- Dante Cloud 微服务系统的核心组件库，已发布 Maven 中央仓库
-- 支持阻塞式与响应式服务并行、微服务/单体架构一套代码切换
-- 基于 Spring AI 2.0.2，面向 AI Agent 开发的智能基座
-- 包含国密数字信封加解密、多租户、IoT 设备认证等安全体系组件
+- 核心组件库单独发布至中央仓库，供 Dante Cloud 主工程及其他项目复用
+- 支持阻塞式与响应式服务并行的微服务基座
+- 覆盖 IoT 设备认证、国家三级等保、国密数字信封加密等安全体系
+- 宣称一套代码可在微服务与单体两种架构间切换
 
 ## 适用场景
 
-- 作为自研企业微服务系统的可复用组件库
-- 搭建支持 AI Agent 的企业级智能应用基座
-- 复用 OAuth2 认证、国密加密、多租户等基础组件
+- 构建企业级 Spring Cloud 微服务应用底座
+- 搭建面向 AI Agent 的智能应用基座
+- 需要多租户与等保合规的微服务系统
+- IoT 设备接入认证场景
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ Dante Engine 是 Dante Cloud 企业级微服务项目的核心组件库工程，
 
 ## 证据(README 行号)
 
-> L35: **Dante Cloud** 国内首个支持阻塞式和响应式服务并行的、开箱即用的企业级云原生微服务基座和面向 AI Agent 开发的智能基座。是采用**领域驱动模型(DDD)**设计思想，以「**高质量代码、低安全漏洞**」为核
-> L37: Dante Engine 为 Dante Cloud 微服务项目核心组件库，是 Dante Cloud 项目核心内容。单独提取一个工程，一方面便于多项目共享代码，提升代码维护的便捷性；另一方面，Dante Engine 已经提前编
-> L9:  Spring AI 2.0.2
+> L36: **Dante Cloud** 国内首个支持阻塞式和响应式服务并行的、开箱即用的企业级云原生微服务基座和面向 AI Agent 开发的智能基座。是采用**领域驱动模型(DDD)**设计思想，以「**高质量代码、低安全漏洞**」为核
+> L38: Dante Engine 为 Dante Cloud 微服务项目核心组件库，是 Dante Cloud 项目核心内容。单独提取一个工程，一方面便于多项目共享代码，提升代码维护的便捷性；另一方面，Dante Engine 已经提前编
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `d4d39458b8fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `90d47c4dc57d` · [字段定义](../../DATASET.md)*

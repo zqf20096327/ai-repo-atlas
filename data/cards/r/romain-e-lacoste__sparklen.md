@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · BSD-3-Clause · 推送 2026-11-08 · [GitHub](https://github.com/romain-e-lacoste/sparklen) · [官网](https://arxiv.org/pdf/2502.18979) · 个人维护
 
-**高维 Hawkes 过程的 Python 统计学习工具包**
+**为 Python 用户提供高维指数 Hawkes 过程统计学习工具集**
 
-面向指数核 Hawkes 过程的统计学习工具包，聚焦高维框架，提供基于簇结构的事件模拟方法、多元 Hawkes 过程的推断框架（含极大似然与经验风险最小化、正则化）以及监督学习框架下的多分类方法。计算密集部分使用 C++ 核心，通过 SWIG 与 Python 绑定。可用 pip 安装或从源码构建（源码构建需先安装 SWIG）。有配套 arXiv 论文可引用。
+Sparklen 是面向指数 Hawkes 过程的 Python 统计学习工具包，聚焦高维场景。提供基于聚类的仿真方法生成事件，支持多变量 Hawkes 过程推断的通用框架，并在监督学习框架下处理多类分类问题。计算密集部分由 C++ 核心承担，通过 SWIG 生成的包装代码接入 Python；可用 pip 安装，或从源码构建（需 C++ 编译器）。附 arXiv 论文引用信息，由 Veolia-École polytechnique 数学建模与生物多样性讲席支持。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于簇结构的高效事件模拟方法
-- 多元 Hawkes 过程的推断框架（极大似然/正则化）
-- 监督学习框架下的多分类方法
-- C++ 核心 + SWIG 绑定
+- 基于聚类的仿真方法生成 Hawkes 事件
+- 多变量 Hawkes 过程推断的通用框架
+- 高维设置下的多类分类新方法
+- C++ 核心 + SWIG 包装实现计算部分
 
 ## 适用场景
 
-- 对高维事件序列数据做 Hawkes 过程参数估计
-- 模拟生成 Hawkes 过程事件数据
-- 在监督学习框架下做事件多分类分析
+- 生成多变量 Hawkes 过程的事件数据用于研究
+- 对高维 Hawkes 过程做参数推断与估计
+- 在监督学习框架下做多类分类实验
 
 ## 场景标签
 
- · 领域:统计学习/点过程
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L13: The purpose of `Sparklen` package is to provide the `Python` community with
-> L15: the study of exponential Hawkes processes, with a particular focus
-> L20:  * A highly versatile and flexible framework for performing inference of
+> L14: The purpose of the `Sparklen` package is to provide the `Python` community with
+> L16: the study of exponential Hawkes processes, with a particular focus
+> L24:  * Novel approaches to address the challenge of multiclass
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `b11b7b5d101e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e12a4af6fca4` · [字段定义](../../DATASET.md)*

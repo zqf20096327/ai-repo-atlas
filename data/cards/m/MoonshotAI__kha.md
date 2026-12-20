@@ -2,9 +2,9 @@
 
 ⭐ 21 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/MoonshotAI/kha) · 组织维护 · 中文 README
 
-**Kimi Hosted Agents 的官方 Go SDK 与 CLI 客户端**
+**Kimi Hosted Agents 云端 Agent 平台的 Go SDK 与 CLI 客户端**
 
-MoonshotAI 官方出品的 Go SDK 和命令行工具，用于接入 Kimi Hosted Agents 托管平台——在云端沙箱中运行长时异步 AI agent 任务。SDK 从 OpenAPI 契约生成强类型模型，提供分页迭代器、SSE 流断线恢复、资源等待器、幂等重试与 webhook 签名校验；CLI 支持表格/JSON/YAML 输出、GJSON 字段提取、实时事件流与终端交互。注意它是托管平台的客户端而非本地 agent 运行时，模型推理与会话状态均在云端执行。
+KHA 是 MoonshotAI 官方提供的 Go SDK 与命令行客户端，面向 Kimi Hosted Agents 托管平台。开发者可用其创建与管理 Agent、Environment、Session 等资源，在云沙箱中运行长时间异步 Agent 任务；SDK 提供强类型模型、分页迭代器、SSE 流恢复、资源等待器与幂等重试，CLI 支持表格输出、事件实时流、GJSON 字段提取与交互式 YAML 编辑。注意它是托管平台的客户端，模型推理与会话状态均在云端运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MoonshotAI 官方出品的 Go SDK 和命令行工具，用于接入 Kimi Hosted 
 
 ## 能力要点
 
-- 零依赖 Go SDK：强类型生成模型、SSE 流恢复、幂等重试、webhook 签名校验
-- CLI 提供实时事件流 attach、GJSON --transform 提取、终端对话输入
-- RunTools 自定义工具执行：事件 ID 幂等键保证不重复应答
-- 跨平台预编译 CLI 二进制（macOS/Linux/Windows amd64/arm64）
+- 零依赖 Go SDK：强类型客户端、iter.Seq2 分页、SSE 流恢复与幂等重试
+- CLI 支持 live 事件流 attach、--transform GJSON 提取与交互式 YAML 编辑
+- 内置 custom tool 运行器，按事件流回调解结果并防重复执行
+- 为 AI 编码助手提供 kha install-skill 安装技能
 
 ## 适用场景
 
-- 在 Go 应用中编程管理云端 agent 的 Session、任务与事件流
-- 从终端创建会话、发送任务并实时查看 agent 输出
-- 为云端 agent 注册并执行本地自定义工具
+- 通过 CLI 或 Go 代码向 Kimi Hosted Agents 提交并跟踪异步 Agent 任务
+- 实时监听 Session 事件流查看 Agent 输出与工具调用
+- 为应用接入托管 Agent 平台并管理环境与凭据
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ MoonshotAI 官方出品的 Go SDK 和命令行工具，用于接入 Kimi Hosted 
 ## 证据(README 行号)
 
 > L13: **KHA** is the official Go SDK and command-line client for Kimi Hosted Agents, a managed platform for running long-
-> L17: - **Zero-dependency Go SDK** (`github.com/MoonshotAI/kha`): Strongly typed models and resource clients generated fr
 > L29: > **Note:** KHA is a client for the hosted platform, not a local agent runtime. Model inference, sandbox execution,
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `c7b423510983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `28a15d1bba37` · [字段定义](../../DATASET.md)*

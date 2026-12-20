@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
 
-**MCP 服务器：让编码助手内咨询其他厂商模型做代码评审**
+**让编程助手向其他厂商模型征询第二意见的 MCP server 与 CLI**
 
-面向已使用编码助手并订阅了其他模型的个人开发者与小团队：通过 MCP server 让 Claude Code 等宿主咨询 Codex、Grok、Ollama、Gemini 等其他厂商的模型，对代码变更做评审或对方案提出质疑，复用已有订阅、无需 API key。Setup 自动检测宿主并注册工具与工作流，评审以只读模式调用提供方，编辑权保留在宿主助手中。要求 Node.js 24+（Linux/macOS），提供方 CLI 须自行安装登录；本工具不负责安装提供方。
+以 MCP server 和 CLI 形式接入 Claude Code、Codex、Cursor 等编程助手，复用用户已登录的其他厂商 CLI/账号调用 Codex、Claude、Grok、Ollama 本地模型等做代码审查或计划辩论，无需 API key 或复制粘贴。Setup 自动配置宿主连接与工作流，支持 opt-in 的逐编辑 pairing 与只读审查控制；要求 Node.js 24+，并须自行安装并登录各 provider。Gemini 支持已弃用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在编码助手会话内咨询其他厂商模型获取第二意见，无需 API key 或复制粘贴
-- 支持 8 种宿主（Claude Code、Codex、Cursor、Gemini CLI、Grok Build 等）与 6 类提供方接入
-- 评审默认只读，宿主助手保留编辑权，Opt-in 的 per-edit pairing 提供持续反馈
-- 提供 ask-llm setup / doctor 命令做配置与排障
+- 跨厂商模型互审：在一个助手中调用另一厂商已登录的模型
+- npm 一键 setup 自动检测并配置多个宿主与工作流
+- 审查使用只读 provider 控制，宿主仍为编辑者
+- Ollama 支持本地模型，无遥测
 
 ## 适用场景
 
-- 让 Claude Code 咨询 Codex 对我的改动做安全评审
-- 让另一个模型质疑我的技术方案假设
-- 在本地用 Ollama 模型评审代码，不外发数据
+- 让另一厂商的模型审查我已暂存的代码改动
+- 让其他模型挑战并质疑我的技术方案假设
+- 在开发会话内获得第二意见而不切换工具或粘贴代码
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Get a second opinion on your code or plan, inside your coding assistant, using the model subscriptions you already h
-> L42: A host is the assistant you work in; a provider is the model you consult.
-> L73: Calls consume your existing provider plan's quota or follow that account's billing. Grok's xAI API is a separate, m
+> L7: For individual developers and small teams who already use a coding assistant and pay for another model subscription:
+> L18: You need Node.js 24+ on Linux or macOS. Before your first review, both your coding assistant (for example Claude Co
+> L73: ## Supported providers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `7526bb906949` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5ae1dd1f275f` · [字段定义](../../DATASET.md)*

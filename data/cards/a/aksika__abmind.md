@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aksika/abmind) · [官网](https://aksika.github.io/) · 个人维护
 
-**面向 AI agent 的持久记忆与 RAG 引擎：存储、召回、整理、遗忘**
+**给 AI agent 提供持久记忆与 RAG 检索的 Node.js 引擎**
 
-SQLite 存储的 agent 记忆系统，提供 4 层召回（FTS5 全文检索、trigram 模糊匹配、Ollama 或 OpenAI 兼容端点的 embeddings、整合摘要）与跨层相关性排序。夜间 sleep 维护进程自动提取事实、生成日/周/季摘要、检测矛盾并修剪陈旧记忆，每周期约 10-14 次 LLM 调用。附带回合制多分辨率上下文组装、基于 NATO Admiralty Codes 的密级分类与多用户隔离、AES-256-GCM 凭据加密存储、14 类注入检测。接入方式覆盖 Node.js 库、MCP server、CLI 与 agent hooks（Claude Code、Gemini CLI 等）。
+基于 SQLite + FTS5 + embeddings 的 AI agent 持久记忆系统，提供四层召回（全文检索、三元组模糊匹配、语义嵌入、周期性汇总摘要）、夜间 sleep 维护流程（事实抽取、矛盾检测、记忆淘汰）、三级分辨率上下文组装、AES-256-GCM 加密的凭证保管、14 类注入检测与分级访问控制。以库、CLI、MCP server 及 agent hooks 四种形式交付，面向 7×24 运行的多语言 agent。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SQLite 存储的 agent 记忆系统，提供 4 层召回（FTS5 全文检索、t
 
 ## 能力要点
 
-- 4 层召回：FTS5 + trigram + embeddings + 整合摘要，跨层排序
-- 夜间 sleep 维护：事实提取、摘要整合、矛盾检测、陈旧记忆修剪
-- 密级分类（0-3 级）与多用户记忆隔离、凭据 AES-256-GCM 加密
-- trigram 模糊搜索支持日语/土耳其语/匈牙利语等黏着语形态
+- 四层召回：FTS5 + trigram + embeddings + 汇总摘要，按相关性排序
+- 夜间 sleep 维护：每周期 10-14 次 LLM 调用，自动整理与淘汰记忆
+- trigram 模糊匹配支持日语/土耳其语/匈牙利语等黏着语
+- 多种交付形态：Node.js 库、CLI、MCP server、agent hooks
 
 ## 适用场景
 
-- 为 24/7 运行的多语言 agent 提供长期持久记忆
-- 通过 MCP server 给 Claude Code、Gemini CLI、Cursor 等宿主接入记忆
-- 让 agent 安全记忆 API key 等凭据而不泄漏到对话历史
-- 夜间自动整理对话记忆并生成周期性摘要
+- 让长期运行的 agent 记住历史决策与用户偏好
+- 为日语等多语言 agent 提供不依赖分词的记忆检索
+- 通过 MCP 把记忆能力接入 Cursor、Claude Code 等编辑器/CLI
+- 存储 API key 等机密并按权限分级检索
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Persistent memory system for AI agents — store, recall, consolidate, and forget.
-> L63: - **Embeddings** — semantic similarity via Ollama or any OpenAI-compatible endpoint
+> L89: |**Library** (`import { MemoryManager } from "abmind"`)|Any Node.js agent|
 > L90: |**MCP server** (`abmind mcp`)|Editors + hosts with MCP support|
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `557a855fa791` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c7eb520dc97b` · [字段定义](../../DATASET.md)*

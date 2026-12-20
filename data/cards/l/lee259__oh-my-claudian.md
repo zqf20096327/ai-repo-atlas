@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
 
-**在 Obsidian 内接入多种编码 agent 做笔记对话与行内编辑的插件**
+**在 Obsidian 中运行 Codex/Claude Code 等 agent 的插件**
 
-Obsidian 社区插件，将 Claude Code、Codex、Cursor Agent、Grok Build、OpenCode、Pi、Oh My Pi、DeepSeek Harness 等 CLI 编码 agent 引入笔记库：侧边栏对话、@ 附加笔记为上下文、选中文字的行内编辑与词级 diff 审阅、文件编辑卡片展开查看变更、保存对话片段为 Markdown 笔记。各 provider 能力不同（模型发现、权限、历史、MCP 等由 provider 决定）；Claude、Codex、DeepSeek Harness、OpenCode、Pi 可执行 Obsidian 原生库操作（反向链接、frontmatter、文件移动）。需桌面版 Obsidian 1.7.2+，认证与计费留在 provider 自身的 CLI，插件本身不含模型订阅。由 Claudian 分叉而来、独立维护，界面支持 10 种语言包括简繁中文。
+一款 Obsidian 社区插件，在笔记软件内托管 10 种编码 agent CLI（Claude Code、Codex、Antigravity CLI、Cursor Agent、Grok Build、OpenCode、OMP、Pi、DeepSeek Harness、Hermes Agent）。用户以 @ 提及笔记发起请求，查看 agent 读取了哪些文件、审批工具调用、对比文件 diff，将回复保存为 Markdown 或做内联编辑。插件本地运行，请求发往用户已配置的 CLI 与模型账户；需 Obsidian desktop 1.7.2+ 及至少一个受支持的 agent，provider 订阅与 API 费用另计。为 Yishen Tu 的 Claudian 的独立维护 fork，MIT 许可，界面支持 10 种语言。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Obsidian 社区插件，将 Claude Code、Codex、Cursor Agent、Grok Build、Op
 
 ## 能力要点
 
-- 8 种内置 provider 集成（Claude Code/Codex/Cursor Agent/Grok Build/OMP/OpenCode/Pi/DeepSeek Harness）
-- Readiness 检查 provider、CLI、模型目录并提供 CLI 安装/更新动作
-- 行内编辑词级 diff 预览与应用、文件编辑卡片 diff 审阅
-- Obsidian 原生库操作：反向链接检查、frontmatter 管理、带链接更新的文件移动
+- 接入 10 种编码 agent CLI，可在对话中切换或交接给另一 agent
+- @ 提及笔记发起请求，回复中 wikilink 可跳回来源笔记
+- 工具调用审批提示与编辑 diff 展示（支持时）
+- 支持分支会话、子代理任务列表与 Zen 模式阅读
 
 ## 适用场景
 
-- 在笔记库中让已有编码 agent 汇总散乱笔记并链接出处
-- 选中笔记文字请求行内改写并审阅 diff 后应用
-- 在阅读笔记时以浮动面板保持对话可用的长会话工作流
+- 在 Obsidian 里让 agent 汇总多篇笔记并生成带来源链接的行动计划
+- 选中草稿文本让 agent 提出改写并对比 diff 后接受或拒绝
+- 从 PDF 插入指定页文本作为 agent 上下文
+- 回溯某条结论来自哪篇笔记的哪段内容
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` `AI 写作` · 领域:编码与开发
+`编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: Bring your existing Claude Code, Codex, or another supported coding agent into your vault. Compare source notes, dra
-> L80: The built-in provider integrations are:
-> L93: Provider capabilities are intentionally different. The plugin exposes controls only when the selected provider supp
+> L15: Claude Code · Codex · Antigravity CLI · Cursor Agent · Grok Build · OpenCode · Oh My Pi (OMP) · Pi · DeepSeek Harne
+> L110: You need **Obsidian desktop 1.7.2+** and one supported agent. The plugin is free and MIT-licensed, with an interfa
+> L154: Oh My Claudian is an independently maintained fork of Claudian by Yishen Tu. It retains the original MIT license a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `27111d55ee8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `43df9b64064a` · [字段定义](../../DATASET.md)*

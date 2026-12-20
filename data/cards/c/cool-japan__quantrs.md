@@ -2,15 +2,15 @@
 
 ⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/cool-japan/quantrs) · 组织维护
 
-**纯 Rust 量子计算框架：量子模拟、算法与硬件接入**
+**Rust 量子计算框架：量子电路模拟、算法开发与硬件连接工具包**
 
-QuantRS2 是以 11 个 crate 组成的 Rust 量子计算工作区，覆盖量子电路表示（const generics 编译期验证量子比特数）、态矢量与张量网络模拟、量子退火（含 D-Wave 集成）、量子机器学习（QNN/GAN）以及远程硬件连接（IBM Quantum、Azure Quantum）。全程纯 Rust 实现（OxiBLAS 替代 OpenBLAS），无需外部 C/C++ 依赖；支持并行执行与 WGPU GPU 加速等可选特性。所有 crate 均处于 Alpha 状态，另有 PyO3 Python 绑定。
+由多个 crate 组成 workspace 的量子计算框架，覆盖电路构建、态矢量/张量网络模拟、量子退火、远程硬件连接与量子机器学习（QNN、GAN）。支持门模型与退火两种范式，内置 QAOA、Grover、QFT、QPE、VQE 等算法与噪声模型、纠错码。100% 纯 Rust，无 C/C++ 依赖；通过 feature 开启 WGPU GPU 加速、IBM Quantum 与 D-Wave 连接；另经 PyO3 提供 Python 绑定（abi3-py39，最低 Python 3.9）。各 crate 标注为 Alpha 状态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ QuantRS2 是以 11 个 crate 组成的 Rust 量子计算工作区，覆盖量子
 
 ## 能力要点
 
-- 门模型与量子退火双范式支持
-- 态矢量/张量网络/稳定子多种模拟后端
-- 内置 QAOA、Grover、QFT、VQE 等算法与量子纠错码
-- 可选接入 IBM Quantum 硬件与 D-Wave 退火
+- 100% 纯 Rust，无需 C/C++/Fortran 外部依赖即可构建
+- 多后端模拟：态矢量、张量网络（O(n²) 稳定子模拟）、可选 WGPU GPU 加速
+- 通过 ibm/dwave feature 连接 IBM Quantum 真实硬件与 D-Wave 退火服务
+- 内置噪声模型、纠错码与 QAOA/Grover/QFT/VQE 等算法实现
 
 ## 适用场景
 
-- 在纯 Rust 环境中构建与模拟量子电路
-- 运行 QAOA/VQE 等变分量子算法做组合优化或化学模拟
-- 提交电路到 IBM 真实量子硬件
-- 用量子退火求解 MaxCut、TSP 等问题
+- 在本地模拟量子电路并测试量子算法
+- 提交电路到 IBM Quantum 真实设备执行
+- 运行量子退火求解 MaxCut、TSP 等组合优化问题
+- 从 Python 侧调用 Rust 量子模拟能力
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ QuantRS2 是以 11 个 crate 组成的 Rust 量子计算工作区，覆盖量子
 ## 证据(README 行号)
 
 > L18: QuantRS2 (`/kwɒntərz tu:/`) is a comprehensive Rust-based quantum computing framework that provides a modular, high
+> L65: - **quantrs2-sim**: Quantum simulators (state-vector and tensor-network)
 > L68: - **quantrs2-ml**: Quantum machine learning including QNNs, GANs, and specialized HEP classifiers
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 low · 依据 README sha `9f544aa28d3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4188efa1924d` · [字段定义](../../DATASET.md)*

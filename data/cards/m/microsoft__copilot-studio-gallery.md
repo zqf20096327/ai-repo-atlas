@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/copilot-studio-gallery) · 组织维护
 
-**Copilot Studio 智能体与工作流方案的社区画廊站点**
+**Copilot Studio 代理与工作流的社区示例画廊站点**
 
-微软维护的社区画廊：收录完整的 Copilot Studio 智能体与工作流解决方案，每个条目由展开的 Power Platform solution 生成，访客可在下载前查看智能体架构与保存的工作流画布。站点基于 Astro、Tailwind CSS、React Flow 构建并以 GitHub Pages 静态部署，提供按类别/标签/贡献者/组件类型的筛选、确定性重建的可下载 ZIP、贡献者目录、基于 giscus 的评论评分，以及 PR 校验流程。通过 PR 提交展开的 solution 目录即可收录。
+由 Microsoft 维护的社区画廊静态站点，收录 Copilot Studio 应用、代理与工作流示例；条目来自展开的 Power Platform 解决方案或托管应用可移植源码，访客可在安装前浏览架构图、源文件清单与设置说明。提供按类型/分类/贡献者的搜索过滤、工作流设计图渲染、确定性 ZIP 下载、giscus 讨论区与 PR 校验。技术栈为 Astro、Tailwind CSS、React Flow，部署到 GitHub Pages。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 条目由展开的 Power Platform solution 生成，可检查智能体组件（工具、MCP 服务器、技能）与工作流步骤
-- 确定性重建的可下载 ZIP，导入前需勾选信任声明
-- PR 校验：metadata、solution 结构、图表可用性、不安全文件条目
-- giscus/GitHub Discussions 评论与评分，附贡献者通知工作流
+- 可搜索、可过滤的完整提交画廊，区分 Microsoft 与社区两部分
+- 渲染导出的设计器工作流图，保留循环容器与节点详情
+- 从提交的展开解决方案重建确定性可下载 ZIP
+- PR 校验元数据、解决方案结构、图可用性与生成产物
 
 ## 适用场景
 
-- 在导入前浏览并筛选现成的 Copilot Studio 智能体与工作流方案
-- 查看方案的工作流画布与组件构成再决定下载
-- 通过 PR 提交自己的 Power Platform solution 供社区复用
+- 查找并安装 Copilot Studio 代理与工作流示例
+- 在安装前浏览示例的架构与组件构成
+- 向画廊提交完整的 Power Platform 解决方案示例
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`工作流自动化` `精选清单` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: A community gallery for complete **Copilot Studio agent and workflow
-> L4: solutions**. Each entry is generated from an exploded Power Platform solution,
+> L3: A community gallery for **Copilot Studio apps, agents, and workflows**. Agent and
 > L8: The site uses Astro, Tailwind CSS, React Flow, and static GitHub Pages deployment.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `06efb7450039` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7f987d9653c9` · [字段定义](../../DATASET.md)*

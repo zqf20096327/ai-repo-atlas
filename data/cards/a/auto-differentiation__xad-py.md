@@ -2,33 +2,35 @@
 
 ⭐ 22 · C++ · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/auto-differentiation/xad-py) · [官网](https://www.xcelerit.com/xad/docs/) · 组织维护
 
-**XAD 自动微分库的 Python 绑定，计算一阶导数**
+**给 Python 程序计算精确一阶/二阶导数的自动微分库**
 
-C++ 自动微分库 XAD 的 Python 绑定，以 Python 库形式提供一阶前向与伴随（adjoint）模式导数计算，声称具备强异常安全保证并在生产环境使用。面向初学者与高级用户，用于在程序中自动计算从简单算术到复杂计算的各类数学函数的导数。应用领域涵盖机器学习训练、工程与金融优化、数值分析、科学计算、风险管理、计算机图形、机器人、气象与生物技术。通过 pip 安装，支持 Python 3.10–3.14，包版本跟随其构建所基于的 XAD C++ 核心。
+XAD 自动微分库的 Python 绑定：对程序中的函数计算精确导数，提供前向与伴随模式一阶导数、嵌套模式二阶导数，附带 Jacobian/Hessian 辅助函数与异常安全保证。核心以 C++ 实现，NumPy 数组操作在 C++ 层整批执行。面向生产环境使用，采用 AGPL 许可，并提供面向生产场景的年度订阅商业条款。支持 Python 3.10–3.14，可构建 C++ 扩展与活动 tape 共享。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一阶前向与伴随（adjoint）两种模式
-- 强异常安全保证
-- pip install xad 安装，支持 Python 3.10–3.14
+- 前向/伴随一阶模式，嵌套得二阶导数，含 Jacobian/Hessian 辅助函数
+- Checkpointing 与外部函数回调接口可重算嵌套记录、节省 tape 内存
+- NumPy 数组操作以单个 C++ 循环执行，支持 ufunc/broadcasting/视图
+- 随包提供 C++ 头文件与 CMake 配置，扩展模块可共享活动 tape
 
 ## 适用场景
 
-- 在量化金融模型中计算风险敞口的导数
-- 为工程优化与科学计算问题求导
-- 机器学习/深度学习训练中的导数计算
+- 训练神经网络或其他机器学习模型时求梯度
+- 求解工程与金融中的优化问题
+- 金融模型的风险评估与对冲（如 Black-Scholes Greeks）
+- 物理系统仿真、机器人控制与天气预测模型中的导数计算
 
 ## 场景标签
 
@@ -36,8 +38,8 @@ C++ 自动微分库 XAD 的 Python 绑定，以 Python 库形式提供一阶前�
 
 ## 证据(README 行号)
 
-> L6: XAD is a library designed for
-> L28: - **Machine Learning and Deep Learning:** Training neural networks or other
+> L6: XAD is a library for
+> L27: - **Machine Learning and Deep Learning:** Training neural networks or other
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `214aebeaf682` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3a9cf0f112bf` · [字段定义](../../DATASET.md)*

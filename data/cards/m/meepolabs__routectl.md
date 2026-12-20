@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/meepolabs/routectl) · 组织维护
 
-**本地 LLM 路由器：统一 OpenAI/Anthropic 端点，跨供应商故障转移**
+**本地 LLM 网关：多供应商格式转换、重试与回退链**
 
-单个 Rust 二进制，监听 127.0.0.1，同时讲 OpenAI 与 Anthropic API 方言：三种入口方言归一为规范请求，路由器应用重试/能力过滤/缓存策略，再由五类出口供应商（openai-compat、anthropic-api、bedrock、openai-responses、gemini）翻译转发。别名映射到跨供应商回退链，失败按类别（rate-limited/auth 等）分类处理，带熔断与按供应商限速。能力注册表从实际拒绝中学习并跨重启持久化。凭据只存引用（env/file/oauth），默认绑定回环地址。内置 SQLite 用量台账与只读仪表盘。非目标：多用户认证、TLS 终止、缓存层。面向使用多家 LLM 供应商的开发者。
+以单个 Rust 二进制运行的本地 LLM 网关，监听 loopback，将 Anthropic Messages、OpenAI Chat Completions/Responses 三种 API 格式互译，接入方（Claude Code、Codex、SDK）指向 127.0.0.1:8787 即可使用配置的模型：订阅账号、API key 或 AWS Bedrock。提供按序回退链、多账号池（保持会话粘住单账号以维持 prompt cache）、订阅用量读取、流量仪表盘与 usage/doctor 命令。不按成本或速度自动选路；多用户、TLS、缓存层为明确非目标。
 
 ## 筛选速览
 
@@ -13,25 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 别名→跨供应商回退链，按失败类别配置重试与回退策略
-- N+M 架构：三种入口方言×五类出口供应商翻译
-- 能力注册表从实际拒绝中学习并跨重启持久化
-- 凭据仅存引用（env:///file:///oauth://），拒绝明文
-- SQLite 用量台账、只读仪表盘与 routectl usage 成本汇总
+- 三种 API 格式（Anthropic Messages、OpenAI Chat Completions/Responses）互译，含流式、工具调用与 reasoning
+- 按用户定义顺序的回退链与同供应商多账号池，会话保持单账号以维持 prompt cache
+- 读取订阅账号用量限额并按余量分配新会话
+- 本地仪表盘展示流量、用量、成本与故障原因，附 doctor 诊断命令
 
 ## 适用场景
 
-- 让 Claude Code / codex 等客户端不改动代码即接入多供应商
-- 单一配置文件管理多家供应商的密钥与模型别名
-- 请求失败时自动跨供应商回退并追踪成本
-- 作为 Anthropic 网关模式的本地实现运行 Claude Code
+- 让 Claude Code 等编码工具通过订阅账号或 Bedrock 模型运行
+- 为多供应商多账号配置统一的模型名映射与回退链
+- 在一处查看各账号用量、估算成本与失败原因
 
 ## 场景标签
 
@@ -39,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: routectl is a single Rust binary that runs on `127.0.0.1` and speaks
-> L121: 3. One of five egress provider classes translates back out to the
-> L124: N+M translators instead of NxM -- a new ingress dialect or egress
+> L5: routectl is a local LLM gateway. It runs on your machine and translates, routes, retries and falls back
+> L7: Code, Codex, an SDK or any app that speaks the Anthropic or OpenAI API) at `127.0.0.1:8787`, and use it with
+> L130: Anthropic Messages, OpenAI Chat Completions or OpenAI Responses API, so it is expected to work, but it is not
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `ebc7f17b8dfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4d4d6fa4945d` · [字段定义](../../DATASET.md)*

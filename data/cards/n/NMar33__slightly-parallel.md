@@ -1,10 +1,10 @@
 # NMar33/slightly-parallel
 
-⭐ 21 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护 · 中文 README
 
-**自托管的编码 agent 多项目管理仪表盘**
+**自托管的 coding agent 项目管理面板：多项目任务与上下文管理**
 
-运行在本机的开源仪表盘，用于管理跨多个项目的编码 agent（Claude Code、Codex、OpenCode）。通过 hooks 记录聊天与 Git 活动，提供任务看板、聊天搜索、架构管理（#core/#entrypoint/#scan）、经验条目（提示词/规则/技能/问题/决策）的保存与复用，并可通过标签命令在既有终端内操作；可选基于 Electron 的 SP 终端。数据以纯文件（CSV/Markdown）存储于自选数据文件夹，服务器仅监听 127.0.0.1 且无登录。
+运行在本地计算机上的开源仪表盘，用于在同一界面管理多个项目中的编程 agent（Claude Code、Codex、OpenCode）。通过 hooks 记录项目文件夹中的聊天并存储到自选数据文件夹，以纯文件形式保存（CSV + Markdown），无数据库服务器。提供 Kanban 任务板、#rule/#task/#prompt 等聊天命令、每日 standup、架构追踪（#core/#entrypoint/#scan）、规则/技能/prompt 收藏集，以及可选的 Electron SP 终端（需 Node 20+）。服务器默认仅监听 127.0.0.1，无登录功能，支持英语与俄语界面。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 hooks 记录 agent 聊天并存储为 chat.md 与 CSV/Markdown 文件
-- #task/#now/#rule/#prompt 等标签命令在看板与终端内管理任务与经验条目
-- 架构追踪（#core/#entrypoint/#scan）与架构评审机制
-- 本地 Web 仪表盘（25 个页面，英语/俄语）加可选 Electron SP 终端
+- 通过 hooks 自动记录 Claude Code/Codex/OpenCode 聊天并存为纯文件
+- #task/#now/#rule/#skill 等聊天命令直接在 agent 会话中管理任务与经验
+- Kanban、standup、架构追踪（#core/#entrypoint/#scan）与 token 用量监控
+- 数据为 CSV/Markdown 纯文件，可整文件夹备份，无数据库服务器
 
 ## 适用场景
 
-- 在多个项目中同时使用编码 agent 并保留全部聊天记录以便检索
-- 在终端中用标签命令随手建任务、存规则与决策而不打断当前工作
-- 定期做架构检查点并回到此前未完成的任务话题
+- 同时推进多个项目时集中管理各项目中的编程 agent 任务
+- 按标签检索和恢复历史 agent 聊天记录，避免丢失上下文
+- 沉淀项目规则、决策、可复用 prompt 与技能并一键应用到新项目
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: Slightly Parallel is an open-source dashboard that runs on your own computer and helps you to manage projects with m
-> L13: - Claude Code, Codex, OpenCode
-> L166: - Agents write only through the MCP server. For example, they use `write_entry` to record a decision. The contract
+> L7: Slightly Parallel is an open-source dashboard that runs on your own computer and helps you to manage projects with m
+> L11: - Claude Code, Codex, OpenCode
+> L152: - Agents write only through the MCP server. For example, they use `write_entry` to record a decision. The contract
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `a03148a0c68b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6516b3fd4da6` · [字段定义](../../DATASET.md)*

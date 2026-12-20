@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/NekomyaDev/nudge) · [官网](https://github.com/NekomyaDev/nudge) · 组织维护 · 中文 README
 
-**面向 LLM agent 的类型化、可重放、预算约束编程语言**
+**面向 LLM agent 的类型化可回放编程语言，编译到 Python/TypeScript**
 
-一种编译型 DSL：为编写 AI agent 提供静态类型（LLM 输出 schema 为一等类型）、编译期效应检查（14 种效应需在函数签名声明）、内容寻址 NTF 确定性 trace（可 $0 重放、CI 回归）、编译器与运行时共同强制执行的预算契约，以及 par/race 并发原语。可编译到 Python 与 TypeScript，提供原生字节码 VM、沙箱化工作区、持久 KV store、本地 UI 与 fail-closed 进程/认证管控。面向构建生产级 agent 的开发者，通过一键脚本、Snap、Docker 或预编译二进制安装。
+Nudge 是一门为 AI agent 设计的编程语言，自带字节码运行时与独立编译器，可编译到 Python 和 TypeScript。语言层面将 LLM 输出 schema 作为一等类型在编译期校验，函数签名显式声明 14 种副作用（LLM/Tool/IO 等）并由编译器检查，每次运行生成 NTF 确定性 trace 用于 $0 回放与 CI 回归测试，预算作为编译期与运行期强制契约。安装提供一行脚本、Snap、Docker 与预编译二进制，无需 API key 即可用内置 fake provider 本地运行。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLM 输出 schema 为编译期类型，违规自动修复
-- 每次运行写入可 diff、可提交、$0 重放的确定性 NTF trace
-- 预算为编译器与运行时强制执行的硬契约
-- 编译到 Python/TypeScript，含原生字节码 VM 与单二进制打包
+- LLM 输出 schema 为一等类型，违规自动触发修复，编译期校验
+- 14 种类型化副作用在函数签名声明并由编译器检查
+- 每次运行生成确定性 NTF trace，支持 $0 回放与 CI 回归门
+- 预算作为硬契约由编译器与运行时强制执行
 
 ## 适用场景
 
-- 用带类型与回归测试的语言构建生产级 LLM agent
-- 通过 trace 重放在 CI 中做 agent 回归测试
-- 在现有 Python/TypeScript 服务中部署编译后的 agent
+- 为 agent 项目获取编译期类型检查与成本上限
+- 用确定性回放做 agent 回归测试
+- 把 agent 编译进现有 Python/TypeScript 服务
+- 从模板快速生成 triage/chatbot/rag-agent 项目骨架
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6:  A typed, replayable, budget-aware programming language for AI agents.
+> L7:  Native bytecode runtime and standalone compiler. Compiles to Python and TypeScript.
 > L29: Production agents are still held together with glue code: prompt chains parsed by hand, tool calls wrapped in try/e
-> L35: |No regression testing|Record and replay bolted on|Every run writes an NTF trace, and every trace is a deterministi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `79e40c03386c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5a8e7647fb98` · [字段定义](../../DATASET.md)*

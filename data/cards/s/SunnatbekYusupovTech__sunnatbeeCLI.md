@@ -2,9 +2,9 @@
 
 ⭐ 21 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SunnatbekYusupovTech/sunnatbeeCLI) · [官网](https://github.com/SUNNATBEE/sunnatbeeCLI) · 个人维护
 
-**47 个终端 AI CLI 编码代理的交互式统一启动器**
+**终端 AI CLI 启动器：一条命令安装并运行 47 个 AI 编码代理**
 
-Aidevix CLI 是一个 bash 脚本启动器，用单条 aidevix 命令通过 fzf 交互菜单管理 47 个终端 AI CLI 代理（Claude Code、Codex、Gemini、Aider、Ollama 等），覆盖安装、启动、更新、登录指引与本地使用统计。未安装的 CLI 经许可后自动安装；fzf 缺失时回退到数字菜单。作者定位为面向初学者，README 为乌兹别克语。限制：本体不提供模型输出，不保管 API 密钥；Windows 下需在 Git Bash 中运行。提供 curl 脚本、npm、Scoop、git clone 等安装途径。
+基于 bash 脚本与 fzf 的交互式启动器：输入 aidevix 后从统一菜单选择 AI CLI 代理（Claude Code、Codex、Gemini、Aider、Ollama 等 47 个），未安装的自动安装并给出登录/API 密钥指引，密钥不由本工具保存。面向初学者设计，提供本机使用统计、代理自动更新、--doctor 环境检查、--add 自定义代理、shell 补全与 Windows wrapper（cmd/PowerShell 经 Git Bash 运行）。安装脚本会备份 .bashrc/.zshrc。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Aidevix CLI 是一个 bash 脚本启动器，用单条 aidevix 命令通过 fzf 
 
 ## 能力要点
 
-- 单命令交互菜单管理 47 个 AI CLI（含状态、provider、登录要求展示）
-- 未安装的 CLI 自动安装，fzf 自动下载，agent 定期自动更新
-- aidevix --doctor 环境诊断、--add 交互添加 agent、--free 只列免费 agent
-- 本地使用统计（仅本机）与 PATH 自动修正、shell 补全
+- 47 个 AI CLI 代理统一交互菜单（fzf，无 fzf 时退回数字菜单）
+- 未安装的 CLI 自动安装并显示登录/API 密钥要求（🆓/🔑/💳 标记）
+- --doctor 环境检查、--update 批量更新、--add 无代码新增代理
+- Windows 经 Git Bash 运行，提供 aidevix.cmd/.ps1 wrapper 与 shell 补全
 
 ## 适用场景
 
-- 不想记各家安装命令，一条命令安装并启动任意 AI CLI
-- 在多个终端 AI 编码代理之间统一选择和切换
-- 初学者在 Windows/Linux/macOS 上快速搭建 AI 编码环境
+- 一条命令在一台新电脑上快速安装并试用多种 AI 编码 CLI
+- 不想记忆各 AI CLI 安装命令的初学者统一管理代理
+- 用 --free 过滤只查看 22 个免费/开源代理
+- 统计本机各代理使用频次并按使用率排序
 
 ## 场景标签
 
- · 领域:开发者工具/终端
+ · 领域:开发者工具/LLM CLI 管理
 
 ## 证据(README 行号)
 
+> L40: **Aidevix CLI** — terminaldagi 47 ta top AI CLI agentini (Claude Code, Codex,
 > L48: > ⚠️ **Aidevix nima — va nima EMAS.** Aidevix faqat **ishga tushirgich (launcher)**:
-> L60: |🎛️|**Yagona `aidevix` menyusi**|47 ta top AI CLI bitta interaktiv ro'yxatda (status + preview)|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d6fd19c96cd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1f2553733aa1` · [字段定义](../../DATASET.md)*

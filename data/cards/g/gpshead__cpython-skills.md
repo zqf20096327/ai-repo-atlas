@@ -2,38 +2,38 @@
 
 ⭐ 21 · Shell · CC0-1.0 · 推送 2026-11-01 · [GitHub](https://github.com/gpshead/cpython-skills) · 个人维护
 
-**面向 CPython 仓库开发的 Claude Code 技能市场插件**
+**为 CPython 仓库开发提供 Claude Code 技能插件市场**
 
-一个 Claude Code marketplace 仓库，提供一个名为 cpython 的插件，内含六个技能（dev/build/style/docs/backport/scan-triage）加一个协调加载的元技能，覆盖 CPython 的代码结构定位、编译与测试（unittest、--match 过滤）、PEP 7/8 提交规范、ReST 文档与 NEWS 条目、按 cherry_picker 约定做维护分支手工回移、以及把自动 bug 扫描结果整理为 issue 与草稿 PR。另含 /comments 命令审计注释，PreToolUse 钩子阻止使用系统 Python。以 CC0 许可发布。
+一个 Claude Code 插件市场，托管面向 CPython 仓库开发的技能插件。包含一个插件、六个技能（dev/build/style/docs/backport/scan-triage），覆盖代码库结构、构建与测试流程、PEP 7/8 风格检查、文档与 NEWS 条目规范、回溯移植的 cherry-pick 约定，以及将扫描器发现转化为上游 issue 与 PR 的分诊流程。通过 /plugin 命令安装，需在 Claude Code 环境中使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 六技能+元技能：dev/build/style/docs/backport/scan-triage
-- backport 技能按 cherry_picker 约定处理分支命名与冲突改写
-- scan-triage 将扫描器发现以子代理并行分诊为 issue 与草稿 PR
-- PreToolUse 钩子强制使用 build/python 而非系统 Python
+- 六个技能加一个协调加载的元技能
+- backport 技能处理旧分支惯用法与冲突翻译，推送前先构建测试
+- scan-triage 技能以沙箱运行不可信复现脚本并做内存上限控制
+- /comments 命令按时效性审计 diff 中新增注释
 
 ## 适用场景
 
-- 在 CPython 仓库中让 Claude Code 辅助修 bug、编译与跑测试
-- 把合并的变更按机器人约定手工回移到维护分支
-- 批量分诊自动扫描出的 bug 并生成 issue/草稿 PR
+- 在 CPython 仓库中修复 bug 或添加功能时获得流程指引
+- 将合并的改动回溯移植到 3.13/3.14 等维护分支
+- 批量分诊自动化扫描器输出的发现并起草 issue/PR
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `3ed21df9fa56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `33787a1eb89f` · [字段定义](../../DATASET.md)*

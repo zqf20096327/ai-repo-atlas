@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/torrentclaw/torrentclaw-mcp) · 组织维护
 
-**让 AI 助手搜索影视资源与流媒体信息的 MCP 服务器**
+**给 AI 助手接入 TorrentClaw 种子与流媒体搜索的 MCP 服务器**
 
-TorrentClaw 官方维护的 Model Context Protocol 服务器，把 TorrentClaw API 封装为 MCP 标准，供 Claude Desktop、Claude Code 等 MCP 兼容 AI 助手调用。提供 10 个工具：影视搜索（含磁力链接、画质/语言等过滤）、自动补全、热门与最新内容、按国家的流媒体可用性查询、演职员表、.torrent 下载 URL、交互跟踪，以及通过 TrueSpec 提交与查询种子音视频质量分析。无需 API key 即可运行（可选 key 提升速率限制）。以 npx 直接运行或 git clone 源码构建。
+TorrentClaw 的官方 Model Context Protocol 服务器，以 stdio 本地运行（npx），调用公共 TorrentClaw API。提供 5 个工具（带过滤的影视搜索、自动补全、热门/最新内容、由 info hash 获取 .torrent URL）、2 个资源与 5 个提示词，返回种子元数据、magnet 链接与按国家的流媒体上映信息；自身不做下载。无 key 可搜索但结果缺少 info hash 与 magnet 且限速较低，免费 key 由官网注册获取。MIT 许可，提供 npm 包与源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ TorrentClaw 官方维护的 Model Context Protocol 服务器，把 TorrentClaw A
 
 ## 能力要点
 
-- 10 个 MCP 工具：影视搜索返回种子、磁力链接与流媒体信息
-- 按国家查询流媒体观看渠道（Netflix、Disney+ 等）
-- TrueSpec 种子音视频质量分析提交与状态查询
-- 无需 API key 即可运行（可选 key 提升速率限制）
+- 5 个 MCP 工具：过滤搜索、补全、热门/最新、.torrent URL 获取
+- 结果来自聚合 30+ 来源、匹配 TMDB 元数据并按质量评分的 TorrentClaw
+- 按 country 参数返回流媒体/租赁/购买上映信息
+- 兼容任何能启动 stdio 服务器的 MCP 客户端
 
 ## 适用场景
 
-- 在 Claude 等 AI 助手中用自然语言查找影视种子与磁力链接
-- 查询某部影片在哪些流媒体平台可看
-- 对种子提交质量分析并跟踪扫描结果
+- 在 Claude Desktop / Cursor 中用自然语言搜索电影剧集种子
+- 比较各 release 的经过验证的音视频质量
+- 查询某影片在哪些平台可观看
 
 ## 场景标签
 
- · 领域:媒体搜索/MCP 工具
+ · 领域:媒体搜索/种子工具
 
 ## 证据(README 行号)
 
-> L8: Model Context Protocol server for TorrentClaw — giving AI assistants the ability to search movies and TV shows, find
-> L10: torrentclaw-mcp is developed by TorrentClaw as part of its open-source ecosystem. It wraps the TorrentClaw API into
+> L11: **torrentclaw-mcp** (`@torrentclaw/mcp`) is the official Model Context Protocol server for TorrentClaw. It is for p
+> L16: TORRENTCLAW_API_KEY=your-key npx -y @torrentclaw/mcp@0.2.4
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `08a92e866fc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c7f746856598` · [字段定义](../../DATASET.md)*

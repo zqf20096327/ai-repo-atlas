@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · 推送 2026-12-03 · [GitHub](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · [官网](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · 个人维护
 
-**工业机器视觉与异常检测的深度学习论文清单**
+**工业异常检测与缺陷分割的论文策展清单**
 
-策展型论文集合：按工业异常检测（表面缺陷检测与定位）、缺陷分类/检测/分割、半监督与弱监督学习三个板块组织，收录 2019-2026 年发表于 CVPR、ICLR、NeurIPS、IEEE 期刊等处的论文，每条注明年份、标题、发表处与代码可用性（多为 Pytorch，部分未公开代码）。README 声明每周更新新论文，另含工业 AI 背景介绍章节。面向从事智能制造质检方向的科研人员与开发者做文献检索用。
+面向工业检测研究者的社区策展阅读清单，收录 203 篇论文，按工业异常检测（133）、分类/检测/分割（30）、半监督与弱监督学习（40）三个方向组织。条目提供论文与代码链接，覆盖零样本/少样本、视觉语言模型、基础模型适配、3D/多模态等主题。README 明确声明这是社区索引而非经验证的排行榜，部分条目链接为 Scholar 搜索而非出版商页面，提交需经维护者审核。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 三个板块组织论文：异常检测、分类/检测/分割、半监督/弱监督学习
-- 每条目标注年份、发表会议/期刊与代码可用性
-- README 声明每周新增论文
+- 收录 203 篇论文，分三个研究轨道组织
+- 覆盖异常检测、缺陷分割、零样本/少样本、视觉语言模型等主题
+- 提供论文链接与实现代码链接（部分标注 Code not verified）
+- 通过 GitHub Issue 模板提交论文并经人工审核
 
 ## 适用场景
 
-- 查找工业表面缺陷检测与定位的最新论文
-- 调研缺陷分割与弱监督学习方法
-- 按代码可用性筛选可复现的方法
+- 查找工业异常检测方向的研究起点
+- 为零样本或少样本缺陷检测选题找文献
+- 了解工业视觉领域的基础模型适配等研究方向
 
 ## 场景标签
 
@@ -36,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > *A curated collection of state-of-the-art deep learning papers for industrial machine vision and anomaly detection
-> L36: |Year|Title/Source|Journal/Conference|Code|
-> L89: |Year|Title/Source|Journal/Conference|Code|
+> L3: **A curated research library for industrial inspection, defect segmentation, and visual anomaly detection**
+> L17: An organized reading list covering **industrial anomaly detection**, **defect classification, detection and segment
+> L19: > **Metadata note:** This is a community research index, not a verified leaderboard. Some recent entries link to Go
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `7a1121ec6500` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0c77d2830645` · [字段定义](../../DATASET.md)*

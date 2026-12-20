@@ -2,16 +2,16 @@
 
 ⭐ 21 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · 个人维护
 
-**AI 编码工具策展清单：三阶分类收录 IDE、CLI agent、本地 LLM 与基准**
+**AI 编程工具选型指南：对比工具、估算显存与月度成本**
 
-由 Mahmoud Sajjadi 维护的 AI 编码工具 awesome 清单：按初学者/中级/自主系统三个等级组织条目，覆盖 agentic IDE、编辑器插件、终端 CLI 编码 agent、并行 agent 编排器、MCP 服务器与基准评测，并收录研究论文。附 Cursor/Windsurf 等 IDE 对比、AGENTS.md 等上下文标准说明、本地离线运行方案，以及可通过 GitMCP 将本目录作为 MCP 服务器查询。面向工程师与研究者选型查阅。
+面向开发者的 AI 编程工具目录与决策指南，内容为源链接式分类清单：Agentic IDE、编辑器扩展、终端 CLI 编程代理、并行代理管理工具等。配套交互式计算器（GPU 显存估算、月度成本）、配置文档库与可复现测量工具，无需账号。README 声明目录元数据非独立测试，显存计算为估算值。该目录与数据集是 CodeAI Atlas 论文项目的一部分，欢迎 PR 贡献。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三级递进分类（零配置 IDE 到自主 SWE-bench 系统）
-- 收录终端 CLI 编码 agent 与并行 agent 编排器
-- AGENTS.md / CLAUDE.md / .cursor/rules 上下文标准对照
-- 仓库可经 GitMCP 作为 MCP 服务器接入编码环境
+- 按使用场景组织的分类工具目录（IDE/扩展/CLI/并行代理）
+- GPU 显存估算器与月度成本计算器
+- 基于文档来源的本地推理工具清单
+- 附 Mermaid 决策流程图与工具决策矩阵
 
 ## 适用场景
 
-- 按技能等级挑选合适的 AI 编码工具或 agent
-- 对比主流 agentic IDE 与 CLI 编码 agent
-- 了解 agent 上下文文件规范与本地离线方案
+- 为我的 GPU 找到能跑的编程模型
+- 对比各家 AI 编码代理的许可、隐私与定价
+- 寻找支持本地推理的编码助手方案
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > **`awesome-ai-coding-tools`** is the authoritative, curated catalog of state-of-the-art **Awesome AI Coding Tools 
-> L5: > 🚀 **Building an AI Coding Tool or Agent?** **Submit your tool in 30 seconds** — we review, test, and merge qualify
+> L8: **Choose AI coding tools that fit your workflow, hardware and budget.** A free, open developer guide with interactiv
+> L29: **Research & Collaboration:** This catalog and dataset are part of **CodeAI Atlas: An Open Dataset and Framework fo
+> L53: ## How to Choose
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `288f4c7c0106` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `893d966f0c83` · [字段定义](../../DATASET.md)*

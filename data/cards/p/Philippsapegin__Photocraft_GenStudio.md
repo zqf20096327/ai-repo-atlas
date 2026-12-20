@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Philippsapegin/Photocraft_GenStudio) · 个人维护
 
-**为 PhotoCraft 增加 AI 生成/填充/抠图等工具的插件套件**
+**为 PhotoCraft 图像编辑器添加 AI 填充/选择/消除与生图功能**
 
-面向 PhotoCraft（Windows x64）的 AI 图像生成插件套件（GenGate），提供文生图与参考图生成的 Studio、选区内生成的 Ai Fill、Remove Brush 对象移除、Select Subject/Sky/Remove Background 等 AI 选取工具。双引擎：Direct（无需 ComfyUI，自带 CUDA 运行时）与 ComfyUI（可运行浏览器中打开的活动工作流）。支持 Qwen Image 2.1、FLUX 3、FIBO 2.0 Edit Turbo 预设及 YOLO-World/SAM3 选取引擎，模型可复用 ComfyUI/models 目录。以 Windows 附加包 ZIP + Setup.cmd 安装，标注为进行中（WIP）。
+面向 PhotoCraft 图像编辑器的 AI 功能套件，提供选区内生成填充（Ai Fill）、物体移除画笔、主体/天空/背景 AI 选择，以及文生图面板 GenGate。采用三引擎架构：Direct 内置运行时、经本机 ComfyUI Python 运行的预设、连接自定义工作流的 ComfyUI Gate。安装方式为 Windows x64 附加包 ZIP + Setup.cmd，对官方 PhotoCraft 各版本做版本化补丁适配，内置 CUDA 运行时（数 GB），模型文件夹可复用 ComfyUI/models。标注为 Work in progress。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Direct 与 ComfyUI 双引擎，Direct 自带独立 CUDA 运行时
-- Ai Fill、Remove Brush、AI 选取（YOLO-World/SAM3）等原生编辑工具
-- Qwen Image 2.1 / FLUX 3 / FIBO 2.0 Edit Turbo 三套预设，模型文件就地复用
-- LoRA Explorer 支持强度、别名、触发词管理与拖拽引用
+- 三个引擎可选：Direct 内置运行时 / ComfyUI 预设 / ComfyUI Gate 自定义工作流
+- Ai Fill、AI Remove Brush、AI 选择（YOLO-World v2 + SAM3 分割）等原生编辑工具
+- 预设自动匹配模型组件，支持 Qwen Image 2.1 / FLUX 3 / FIBO 2.0 Edit Turbo
+- Constant LoRA 与 LoRA Explorer：浏览、设置强度/触发词并拖拽进提示词
 
 ## 适用场景
 
-- 在照片编辑器内直接做文生图与参考图生成
-- 对选区做 AI 填充或移除画面中的物体
-- 一键选取主体/天空/移除背景
-- 在 ComfyUI 工作流基础上通过 Studio 编辑生成
+- 在 PhotoCraft 选区内做生成式填充与物体移除
+- 以参考图和提示词批量生成新图层
+- 复用已有 ComfyUI 模型目录与自定义工作流
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6: A work-in-progress suite for PhotoCraft, adding AI fill, selection and object removal, alongside a straightforward i
-> L30: |**GenGate**|**Filter → Plugins → GenGate**. Text-to-image and reference-based generation, drag-and-drop references
+> L12: - **Three engines:** Direct uses the built-in runtime; ComfyUI runs GenGate presets through your installed ComfyUI 
+> L46: **Windows x64 · NVIDIA CUDA GPU for local AI processing.**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b2e7253b049a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4320656a6bb0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/oyi77/1ai-skills) · [官网](https://oyi77.github.io/1ai-skills) · 个人维护
 
-**面向 AI agent 的技能库：1188 个跨 19 类工作流技能**
+**为 AI agent 提供 1468 条跨领域工作流技能的技能库**
 
-以 SKILL.md 形式组织的 agent 技能库，覆盖网络安全（800 项）、开发、DevOps、营销、交易等 19 类共 1188 项技能。每个技能含 YAML 元数据、反合理化表、代码示例、工作流步骤与验证清单。内置 8 维度测试脚本（README 报告 1398/1398 通过，技能数与测试数、仓库描述中的 1282 存在不一致）及 13 个自我改进的 meta-skills。提供 Claude Code 插件安装、Cursor/Gemini CLI 及任意读取 SKILL.md 的 agent 接入方式。
+以 SKILL.md 文件组织的 agent 技能库，覆盖网络安全、开发、内容、营销、交易、运维、自动化等 20 个类别，每个技能包含反合理化表、代码示例、工作流步骤、触发条件与验证清单。通过公司组织结构（CEO/C-suite/角色锚点/原子技能四级）组织条目以便 agent 按需导航。提供 Claude Code 插件、Cursor 规则复制、Gemini CLI 与 git clone 四种安装方式，附带 Python 测试脚本（8 个维度校验）与 13 个自演化 meta-skills。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 19 类 1188 个技能，网络安全类占 800 项
-- 每技能含反合理化表、代码示例与验证清单
-- 8 维度测试脚本与 13 个自我改进 meta-skills
-- 兼容 Claude Code、Cursor、Gemini CLI 等多种 agent
+- 1468 个技能覆盖 20 个类别，每个含 YAML 元数据与验证清单
+- 四级公司组织结构（CEO/C-suite/角色/原子技能）供 agent 导航
+- Python 脚本执行 8 维度测试套件并输出校验结果
+- 13 个 meta-skills 记录调用、分析使用模式并更新技能
 
 ## 适用场景
 
-- 让编码 agent 遵循完整测试与安全工作流
-- 为安全运维、DevOps 场景快速扩充 agent 能力
-- 通过 /find、/audit 等命令检索与审计技能库
+- 给 Claude Code 或 Cursor 等 agent 工具装一套跨领域工作流技能
+- 让 agent 在写代码、做安全分析、营销文案时遵循带验证清单的流程
+- 按类别检索网络安全、DevOps、交易等领域的现成 agent 技能
 
 ## 场景标签
 
-`提示工程` `网络安全` · 领域:Agent 开发
+ · 领域:AI 基础设施/技能聚合
 
 ## 证据(README 行号)
 
-> L38: /plugin marketplace add oyi77/1ai-skills
-> L59: # Point your agent to the skills/ directory
-> L194: - Any agent that reads SKILL.md files
+> L62: ## 1468 Skills Across 20 Categories
+> L117: - **YAML frontmatter** — Machine-readable metadata (name, description, domain, tags)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `92a58264741d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0439eb35fb86` · [字段定义](../../DATASET.md)*

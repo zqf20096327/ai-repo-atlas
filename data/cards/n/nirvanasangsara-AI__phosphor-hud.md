@@ -1,10 +1,10 @@
 # nirvanasangsara-AI/phosphor-hud
 
-⭐ 21 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护
+⭐ 21 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护 · 中文 README
 
-**macOS 悬浮 HUD：汇总多个 AI 编码订阅的用量与限额**
+**macOS 菜单栏 HUD：汇总 AI 编码订阅用量与消耗速率**
 
-原生 SwiftUI 编写的 macOS 菜单栏与悬浮面板工具，读取本机已安装 AI 编码工具的本地日志、OAuth token 与官方用量接口，汇总显示各订阅额度百分比、重置时间与消耗速率，并据最近采样拟合斜率预测到达上限的时间。还按 API 牌价折算本地日志成本计算订阅 ROI，通过 gh 登录只读统计 GitHub PR 效率。运行需 macOS 14+ 与 Xcode Command Line Tools，不刮取 cookie、不做浏览器自动化，数据全部留在本地。
+以 SwiftUI 实现的常驻置顶面板，把 Claude Code、Codex、Gemini CLI、Grok、Copilot 等已安装服务用量与重置时间汇总于一处；通过读取本地 CLI 日志与令牌文件获取数据，本地计算每条配额的消耗速率与耗尽时间，并按 API 公开价目表核算订阅 ROI（等效美元与倍数），另提供 14 天用量堆叠图、GitHub PR 效率统计与账单提醒。Windows 版为 Tauri 2 外壳加 Rust 移植的核心。未做 Apple 签名与公证，首次启动需手动放行。
 
 ## 筛选速览
 
@@ -12,25 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自动检测 30+ 提供商（Claude Code、Codex、Gemini CLI、Grok、Copilot 等）并显示限额与重置时间
-- 按最近采样拟合斜率，输出每小时消耗速率与预计触顶时间
-- 按 API 牌价折算本地日志成本，计算订阅 ROI 并绘制 14 天图表
-- 不刮取 cookie、不打印或存储 token，数据保留在本地
+- 自动检测 30+ 服务的已安装 CLI、应用与日志并生成用量行
+- 配额条上的消耗速率斜率与 100% 耗尽时间预测
+- 按 LiteLLM 公开价目表折算订阅 ROI 与 14 天用量图
+- JSON 主题系统与三种折叠模式
 
 ## 适用场景
 
-- 同时订阅多个 AI 编码服务时在一个面板查看各限额与重置时间
-- 预测当前用量何时到达上限以安排编码任务
-- 按 API 牌价核算各订阅方案的实际使用价值
-- 跟踪个人 GitHub PR 合并与提交效率
+- 同时订阅多个 AI 编码服务时集中查看剩余额度
+- 预测当前会话是否会在重置前触顶
+- 核算各订阅相对 API 计费的等效成本与 ROI
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4:  Native SwiftUI for macOS. Claude Code, Codex, Google AI, Grok, Copilot and 30+ more. No cookies scraped, ever.
-> L26: - **Always on top, natively.** A SwiftUI panel with no web runtime that floats over every Space. Compact mode, opac
-> L55: macOS 14+ and the Xcode Command Line Tools. To try it without logging in to anything, run
+> L58: You're on Claude Max, ChatGPT Pro, Google AI and a couple more. Each one hides its limits on a different
+> L69: - **Always on top, natively.** A SwiftUI panel with no web runtime that floats over every Space. Compact mode, opac
+> L119: The privacy rules match the Mac app. Phosphor reads local files. When a CLI has already saved a token in its own f
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3b7739235ee1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `912c793a9a74` · [字段定义](../../DATASET.md)*

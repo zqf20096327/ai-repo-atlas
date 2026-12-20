@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Vecshield/VecShield) · [官网](https://vecshield.org/) · 组织维护
 
-**向量数据库与 RAG 管线的安全与合规扫描工具**
+**为向量库与 RAG 管线提供安全合规扫描的开源工具**
 
-由 Apache 2.0 许可的开源项目，提供两部分：检测库 vecshield（在嵌入前对管道中的敏感数据做检查/脱敏，含 CLI）和带 Web 控制台的 vecshield_platform 服务器，接入已有向量库运行五类评估引擎（PII/PHI 扫描、安全态势、完整性、访问控制、合规映射），退出码面向 CI 设计。支持 chroma、pgvector、qdrant、pinecone 等多种连接器 extras。README 明确声明检测不等于合规、清洁结果不证明无问题、不可观测项不计为通过。
+VecShield 由两部分组成：一个可在自有代码中调用的检测库（vecshield），在嵌入前拦截敏感数据；以及一个带 Web 控制台的服务端（vecshield_platform），连接已有向量存储进行评估。评估运行五类引擎：内容扫描（PII/PHI/支付数据/凭据）、安全态势、完整性（提示注入、投毒、嵌入异常）、访问控制与合规映射（GDPR/HIPAA/PCI-DSS 等）。README 明确声明检测不等于法律合规，并提供面向 CI 的退出码。数据保留在用户自有基础设施内，默认关闭遥测。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 嵌入前入口检测库（check_text / ingest-check / training-check）
-- 服务器端五引擎评估：PII/PHI 扫描、态势、完整性、访问、合规
-- 退出码面向 CI，未读完整个库不计为通过
-- 连接器 extras 覆盖 chroma/pgvector/qdrant/weaviate/milvus/pinecone 等
+- 检测库与服务端双形态，库可独立使用
+- 五引擎评估：扫描/态势/完整性/访问/合规
+- 面向 CI 的退出码，部分不可读的存储不判为通过
+- 支持 chroma/pgvector/qdrant/weaviate/milvus/pinecone 等连接器
 
 ## 适用场景
 
-- 在数据入库向量库前拦截 PII/PHI/凭据等敏感内容
-- 审计已上线向量库中存储数据的安全与合规风险
-- 将安全扫描接入 CI 流水线
+- 嵌入前拦截包含 PII 的文本块进入管线
+- 审计已落库的向量存储中的敏感数据
+- 在 CI 流水线中做安全检查门禁
+- 为 GDPR/HIPAA 等合规审计收集证据
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L7:  Open-source security and compliance scanning for vector databases and RAG pipelines.
 > L25: - **A detection library** (`vecshield`) you call from your own code to keep
-> L27: - **A server with a web console** (`vecshield_platform`) that connects to your
-> L98: |**Scan**|PII, PHI, payment data and credentials in the stored chunks|
+> L103: An assessment runs five engines over a store:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `527e72706d5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3c300b23a0b6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Lyz103/LLM-Agent-Paper-daily) · 个人维护
 
-**LLM-Agent 论文每日自动更新清单，供研究者跟踪前沿**
+**面向研究者的 LLM-Agent 论文日报聚合仓库**
 
-使用 GitHub Actions 每 12 小时自动更新的 LLM-Agent 论文聚合清单：按 Agents 等类别组织表格，条目含发布日期、标题、作者、arXiv PDF 编号与代码链接（多数为 null）。内容覆盖多智能体强化学习、GUI/机器人 agent、医疗/金融 agent、评测基准等方向。仓库本身为静态策展内容，不含可安装的软件组件，更新机制由 Actions 自动驱动。
+通过 GitHub Actions 每 12 小时自动抓取 arXiv 上的 LLM Agent 相关论文，以表格形式按日期列出论文标题、作者、PDF 链接与代码链接。内容按 Agents 等类目组织，仓库随每日抓取自动更新。使用者无需安装运行，直接浏览 README 或 watch 仓库即可跟踪最新论文条目。README 未说明收录筛选标准与条目数量规模。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- GitHub Actions 每 12 小时自动更新
-- 按类别组织的论文表格（日期/标题/作者/PDF/Code）
-- 覆盖多智能体 RL、GUI agent、领域 agent、评测基准等方向
+- GitHub Actions 每 12 小时自动更新论文列表
+- 条目含发布日期、标题、作者、PDF 与代码链接
+- 按 Agents 类目组织论文条目
 
 ## 适用场景
 
-- 每日跟踪 LLM-Agent 领域新出的 arXiv 论文
-- 按类别浏览近期 agent 研究方向
-- 通过 Code 列定位论文的开源实现
+- 每天浏览 LLM Agent 领域最新 arXiv 论文
+- 通过 watch 仓库获取新论文更新通知
+- 按条目附带的 PDF/代码链接快速找到原文
 
 ## 场景标签
 
@@ -36,7 +36,6 @@
 
 ## 证据(README 行号)
 
-> L6: ## Updated on 2026.10.26
 > L13: ## Agents
 > L15: |Publish Date|Title|Authors|PDF|Code|
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `82a39cfb7b34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e14a56e025af` · [字段定义](../../DATASET.md)*

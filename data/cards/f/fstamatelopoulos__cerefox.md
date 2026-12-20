@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/fstamatelopoulos/cerefox) · [官网](https://cerefox.org/) · 个人维护
 
-**AI agent 共享记忆层：多工具共享可检索知识库**
+**为多个 AI agent 提供可共享读写与检索的持久记忆库**
 
-基于 Postgres + pgvector 的持久化共享记忆层，供多个 AI 工具（Claude、ChatGPT、Cursor、Codex、Gemini）读写同一知识库：任一 agent 写入的知识可被其他 agent 跨会话检索。提供全文 BM25 + 语义向量的混合搜索、元数据过滤、版本治理与不可变审计日志，访问路径覆盖本地/远程 MCP、CLI、Web UI 与 GPT Actions。部署支持托管 Supabase 或本地单容器 Docker（Postgres+pgvector 打包）；嵌入默认走 OpenAI API，本地模式可选离线 ONNX 模型。支持 Markdown/.txt/.docx 摄入，不支持 PDF。
+Cerefox 是一个用户自有的共享知识记忆层，基于 Postgres + pgvector 构建，供 Claude、ChatGPT、Cursor 等多个 AI 工具读写与检索，避免上下文在每个会话中重复。核心机制包括全文+语义混合搜索、按标题分块、元数据过滤、乐观锁并发更新、SHA-256 去重、审计日志、版本管理与可选人工审核流程。提供 MCP（本地 stdio 与 Supabase Edge Function 远程端点）、CLI、HTTP API 与 Web UI 四类访问路径。限制：仅支持 Markdown/TXT/DOCX 摄入，PDF 需上游转换；嵌入依赖 OpenAI API 或本地 ONNX 模型。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- BM25+向量混合搜索与元数据过滤，跨 MCP/CLI/Web UI 访问
-- 版本治理：版本归档、保留策略、diff 查看与不可变审计日志
-- 并发安全写入（乐观锁）与 SHA-256 去重、部分文档编辑
-- 两种部署：托管 Supabase 或单容器本地 Docker（含离线嵌入模型选项）
+- 混合搜索：Postgres ts_rank_cd 全文 + 向量语义搜索，可配置权重
+- 多访问路径：MCP（本地/远程）、CLI、HTTP API、Web UI
+- 乐观锁与软删除/恢复，审计日志记录作者类型（user/agent）
+- 两种部署：自有 Supabase 项目或单容器 Docker 自托管
 
 ## 适用场景
 
-- 在 Claude/Cursor/Codex 等多个 AI 工具间共享同一份持久知识库
-- agent 在编码会话中写入决策，其他机器上的 agent 日后检索到
-- 对 agent 写入操作做审计与人工审核（pending_review 工作流）
+- 让多个 AI 编码助手共享项目知识与决策记录
+- 在自托管 NAS 上维护私有知识库供 agent 检索
+- 跨会话、跨机器持久化 agent 产出并追踪修改来源
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`RAG` `语义搜索` `知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **User-owned shared memory for AI agents.** A persistent, curated knowledge layer that multiple AI tools can read an
-> L17: The primary use case is **shared memory across AI agents**: knowledge written by one tool (Claude, ChatGPT, Cursor,
+> L15: Cerefox is a **user-owned knowledge memory layer**: a persistent, curated knowledge base that sits between you and 
 > L28: - **Any agent, anywhere**: local MCP (Claude Code, Codex, Cursor, Gemini, Claude Desktop); remote MCP via Supabase 
+> L45: |**Hybrid search**|Combines full-text (Postgres `ts_rank_cd`) + semantic (vector) search with a configurable alpha 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `346f5e389335` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4527fc0abb01` · [字段定义](../../DATASET.md)*

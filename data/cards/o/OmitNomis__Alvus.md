@@ -2,9 +2,9 @@
 
 ⭐ 22 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/OmitNomis/Alvus) · 个人维护
 
-**零依赖 Go 代理：轮换免费档 AI API 密钥池，消除 429**
+**给 AI agent 轮换免费档 API key、吸收 429 限流的 Go 代理**
 
-用 Go 标准库编写的单二进制 API 代理，部署在 agent/IDE 与上游 OpenAI 兼容 API 之间：维护多个密钥的密钥池，按轮询分发请求，429/502/503 时静默重试并给密钥加冷却，401/403 密钥进入隔离与递增退避重探，支持 RPM 主动限速、流式透传、/health 与 /dashboard 管理面板，并可把 Anthropic Messages API 双向翻译为 OpenAI 格式使 Claude Code 接入任意后端。默认仅绑定 127.0.0.1，LAN 暴露需管理员令牌。需 Go 1.21+ 从源码构建或下载预编译版本。
+单二进制 Go 代理，置于 agent/IDE 与上游 API 之间，通过 key 池轮换、每 key 冷却与限速、静默重试吸收 429/502/503 错误，并支持 SSE 流式透传与 Retry-After 头处理。被拒 key 进入隔离并按指数退避重探。内置健康端点、离线仪表盘与动态配置编辑；默认绑定 127.0.0.1，LAN 暴露需 admin token。提供 Claude Code 模式做 Anthropic Messages API ⇄ OpenAI 双向翻译，另有 TTS 桥接。MIT 许可，依赖纯 Go 标准库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多密钥轮询池：429 静默重试、密钥冷却与隔离退避重探
-- RPM_LIMIT 主动限速（滚动 60 秒窗口按密钥配额放行）
-- Anthropic ⇄ OpenAI 双向翻译模式，支持工具调用与流式 SSE
-- 纯 Go stdlib 单二进制，~2 MB 空闲内存，含 /dashboard 管理面板
+- key 池 round-robin 分发、冷却、隔离重探与可配置 RPM_LIMIT 主动限速
+- Anthropic Messages API ⇄ OpenAI 双向翻译（Claude Code 模式）
+- 零依赖静态二进制（约 5 MB，空闲内存约 2 MB），支持 linux/amd64/arm64/arm/386
+- 离线仪表盘与健康端点，支持 .env 热重载
 
 ## 适用场景
 
-- 免费档密钥（如 NVIDIA NIM）频繁触发 429 时保持 agent 会话不断
-- 让 Cline、Cursor、Aider 等 OpenAI 兼容客户端共享一个密钥池端点
-- 让 Claude Code 运行在 OpenAI 兼容后端上
+- 聚合多个免费档 key 提升 agent 会话的有效 RPM
+- 让 OpenAI 兼容的 agent/IDE 接入不同上游而不中断
+- 在低配硬件（如树莓派 Zero）上长期运行代理
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L4: > A lightweight Go proxy that silently absorbs rate limit errors and keeps your AI agent running.
 > L28: Alvus sits between your agent and the upstream API. You give it a pool of keys. It handles everything else — round-
-> L31: Any OpenAI-compatible agent or IDE
-> L43: If it speaks OpenAI-compatible API, it works with Alvus.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `fe9167f093f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2cf80ef1ca25` · [字段定义](../../DATASET.md)*

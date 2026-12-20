@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
 
-**连接 AI 客户端与 ServiceNow 的 MCP 服务器（500+ 工具）**
+**把 Claude/ChatGPT 等 AI 接入 ServiceNow 的 MCP 服务器**
 
-面向 ServiceNow 用户与开发者的 MCP server：提供 500+ 覆盖 ITSM、ITOM、CMDB、HRSD、CSM、Flow Designer 等领域的工具，让 Claude、ChatGPT、Cursor、Copilot 等 AI 客户端以自然语言读取、查询与自动化 ServiceNow 实例。支持 stdio/SSE/HTTP 多传输与按需工具发现以控制 token 成本；默认只读，写入与脚本变更需显式开启。通过 npm 全局安装并用向导完成 OAuth 配置，也可运行本地 Web 仪表盘。源码依 Elastic License 2.0 提供，托管/转售需商业协议。
+面向使用 ServiceNow 的团队，以 MCP 服务器形式提供 581 个工具，覆盖 ITSM、ITOM、CMDB、HRSD、CSM、Flow Designer、脚本与门户等域，支持自然语言查询与自动化操作。通过向导式 setup 完成实例连接与 AI 客户端配置，提供 stdio/SSE/HTTP 多传输、A2A 协议对接实例内 AI agent、按角色划分的工具包（14 种 persona）与按需工具发现以降低 token 占用。默认只读，写操作需显式开启；以 npm 全局包分发，要求 Node.js 20+。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 500+ ServiceNow 工具，含影响分析与本地同步（4.4-4.7 新增）
-- 多传输（stdio/SSE/HTTP）与按需工具发现，控制 token 成本
-- 默认只读，写入/脚本/CMDB 变更为可选开启
-- 安装向导自动完成 OAuth（含 PKCE）并写入客户端配置
+- 550+ 工具覆盖 ITSM/ITOM/CMDB/HRSD/CSM 等 14 类角色包
+- 多传输支持：stdio、SSE、HTTP，并可经 A2A 与实例内 AI agent 通信
+- search_tools 按需发现工具与 lean 模式，控制上下文占用
+- 默认只读，写/脚本/CMDB 修改均为 opt-in 权限层级
 
 ## 适用场景
 
-- 用自然语言查询和操作 ServiceNow 工单、变更与 CMDB
-- 让 AI 助手创建业务规则或运行 ATF 测试套件
-- 修改表/字段/脚本前查看依赖影响分析
+- 用自然语言查询工单、变更与 CMDB 健康状态
+- 让 AI 客户端代为执行 ATF 测试或创建业务规则
+- 按角色（itsm/admin/developer 等）给不同团队暴露最小工具集
+- 零日漏洞与 KEV 响应的跨 CVE 追踪与合规检查
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`AI 助手` `工作流自动化` `网络安全` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10: **Connect Claude, ChatGPT, Gemini, Cursor, Copilot, or any AI, to ServiceNow.**
-> L12: 500+ tools across ITSM, ITOM, CMDB, HRSD, CSM, Flow Designer, scripting & portal. Read, build, query and automate a
+> L12: 550+ tools across ITSM, ITOM, CMDB, HRSD, CSM, Flow Designer, scripting & portal. Read, build, query and automate a
+> L92: |`WRITE_ENABLED`, `CMDB_WRITE_ENABLED`, `SCRIPTING_ENABLED`, `ATF_ENABLED`, `NOW_ASSIST_ENABLED`|Opt-in permission 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `355611348c66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0f04c70c1a67` · [字段定义](../../DATASET.md)*

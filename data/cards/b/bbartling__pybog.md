@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
 
-**面向楼宇控制工程师：用 Python 生成 Niagara kitControl 线图 .bog 文件**
+**把 CDL 控制序列编译为 Niagara .bog 母线的 Python 工具**
 
-PyBog 是一个 Python 库，将 Niagara kitControl 线图构建为带类型校验的组件图并写入 .bog 文件；链接依据 slot 本体校验，可导入 ASHRAE Standard 231（CDL）JSON 并转换为 kitControl 块，路线图指向完整 CDL-to-Niagara 编译器与离线一致性检查。验证环节由 obc（Normal Framework CDL 编译器）作参考编译检查、OCE 作独立仿真检查，结果按 pass/fail/skip/unsupported 记录。通过 git clone 后 pip/uv 以 editable 模式安装，Python 3.10–3.14 在 CI 中测试；README 未描述 AI 相关功能。
+pybog 读取 CXF（modelica-json 生成的 JSON-LD）或 CDL-JSON 输入，生成由 stock kitControl 块组成的 Niagara 母线文件夹及输入输出说明，不依赖自定义 Niagara 模块。提供 exploratory 与 commissioning 两种策略：前者写入并列出差异，后者拒绝已知不匹配的序列。覆盖 Buildings v14 的 132 个 elementary 类，附带覆盖率追踪表、CLI（pybog convert）与 Python API，支持 --param 设置无默认值的序列参数。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ PyBog 是一个 Python 库，将 Niagara kitControl 线图构建为带类型校�
 
 ## 能力要点
 
-- typed kitControl 组件图构建与 slot 本体链接校验，输出 .bog 文件
-- ASHRAE Standard 231（CDL）JSON 导入为 kitControl 块（41 精确/63 近似映射）
-- obc 参考编译 + OCE 独立仿真的双引擎离线一致性验证
-- 生成文件附 Validation StringWritable 记录三个引擎的判定与锁定版本
+- 读取 CXF（JSON-LD）或 CDL-JSON 并生成 Niagara .bog 母线
+- exploratory/commissioning 双策略：写入并列差异或拒绝已知不匹配
+- 覆盖 Buildings v14 132 个 elementary 类，附覆盖率追踪表
+- 提供 CLI（pybog convert）与 Python API（bog_builder）两种用法
 
 ## 适用场景
 
-- 用 Python 脚本批量生成 Niagara 线图并在 Workbench 导入
-- 将 CDL 控制序列转换为 Niagara kitControl 实现并离线校验一致性
-- 为 HVAC 控制逻辑搭建带校验的组件图工具链
+- 把 ASHRAE 231 CDL 控制序列转成 Niagara 工程可用的 kitControl 母线
+- 在部署到实际 station/JACE 前检查 CDL 与 stock 块之间的差异
+- 需要无默认值参数的序列在转换时通过 --param 传入
 
 ## 场景标签
 
- · 领域:楼宇自动化/控制工程工具
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: PyBog is a Python library for building Niagara `kitControl` wire sheets as a typed component graph and writing them 
-> L42: |Typed `kitControl` graph, slot validation, converters|Done|
+> L5: Translate CDL control sequences (ASHRAE Standard 231) into Niagara `.bog` wire sheets.
+> L23: |Agents|AGENTS.md · CONTRIBUTING.md|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `0ddc9afdabe7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `843a784db61c` · [字段定义](../../DATASET.md)*

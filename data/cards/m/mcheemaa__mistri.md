@@ -2,9 +2,9 @@
 
 ⭐ 20 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mcheemaa/mistri) · [官网](https://mistri.sh) · 个人维护
 
-**Ruby 应用的 AI agent 框架：托管 agent 循环与持久会话**
+**Ruby 应用的 agent 运行框架：持久会话与人工审批**
 
-在 Ruby/Rails/Sinatra/Hanami 应用内运行 AI agent 的 gem：提供持久会话（append-only 日志可跨进程恢复、数天后续跑）、人工审批门控、流式事件输出（SSE/ActionCable）、上下文压缩、结构化输出、子 agent 与 MCP 客户端。通过原生协议接入 Anthropic、OpenAI、Gemini 三家 provider，零运行时 gem 依赖，Ruby 3.2+。处于 pre-1.0 阶段，小版本可能包含契约变更。
+在 Ruby 应用内运行 AI agent 的 harness：提供持久化会话（memory/JSONL/Active Record/自定义 store）、流式事件输出、工具调用的人工审批与跨进程恢复、上下文压缩、结构化 JSON 输出、子代理委派以及 MCP 桥接（Streamable HTTP/stdio）。通过各厂商原生协议接入 Anthropic、OpenAI、Gemini，Gemfile 仅新增一行、零运行时 gem 依赖；支持 Ruby 3.2+，可与 Rails、Sinatra、Hanami 配合。当前为 pre-1.0，小版本可能包含契约变更。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 持久会话：崩溃/中止后可恢复，审批决策可来自不同进程
-- 人工审批门控：工具调用可暂停等待批准后继续
-- MCP 客户端（Streamable HTTP/stdio）与子 agent 委派
-- 零运行时 gem 依赖，支持 Ruby 3.2+
+- 持久会话：append-only 日志可跨进程、跨天恢复与审批
+- 人工在环审批：工具调用可挂起，由其他进程记录决定后恢复
+- Anthropic/OpenAI/Gemini 各自原生协议接入，不做最小公分母抽象
+- MCP 桥接、子代理、上下文压缩、结构化输出，零运行时依赖
 
 ## 适用场景
 
-- 在 Rails 应用中嵌入带人工审批的 agent 工作流
-- 长对话任务的上下文压缩与结构化 JSON 输出
-- 通过 MCP 接入外部工具并对调用施加本地验证与审批
+- 在 Rails 应用中运行需要退款等敏感操作人工审批的 agent
+- 需要崩溃后可恢复的长时间 agent 会话持久化
+- 通过 MCP 接入外部工具并施加本地验证与审批边界
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  mistri , the agent harness for Ruby applications.
 > L14: Mistri runs AI agents inside your own Ruby application, on your models, your
-> L29:  Anthropic, OpenAI, and Gemini, each through its own native protocol.
+> L96: - **Three providers, no lowest common denominator.** Anthropic, OpenAI, and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `ee146ec89eb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `20a3ac3764ad` · [字段定义](../../DATASET.md)*

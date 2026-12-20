@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/GrinZero/super-looi) · 组织维护 · 中文 README
 
-**把 iOS/Android 手机变成可对话执行任务的桌面 AI 伴侣**
+**把手机变成可对话、可执行任务的 AI 桌面伴侣应用**
 
-运行在手机端的个人 AI agent 应用：带 72 种表情的桌面伴侣形象，通过「Hey LOOI」唤醒进行实时语音对话；agent 可读写工作区文件、执行 shell 命令、联网检索、控制智能家居设备，并可通过蓝牙连接 LOOI 底座驱动转头、点头与灯光。内置 Debian 13.8 Linux 环境（PRoot/iSH），预装 python3、pip、jq、curl。模型与语音服务使用用户自有的云服务商账号；提供 v0.2.14 预构建安装包与源码构建两种途径。
+运行在 iOS/Android 手机上的个人 AI agent 应用：72 种声明式表情的桌面伴侣界面，支持“Hey LOOI”唤醒与实时语音，文字/语音任务由手机端 agent 运行时执行，可读写文件、运行 shell 命令、控制智能家居设备，并通过蓝牙连接 LOOI 底座控制转头、俯仰与灯光。内置 Debian 13.8 Linux 环境（PRoot/iSH）。模型与语音使用用户自己的云端账户；提供 Android APK 与未签名 iOS IPA，也可从源码构建（Node.js、Rust、Xcode/Android SDK）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 72 种声明式表情，随状态眨眼、注视与动作
-- 本地唤醒词加多路实时语音（Doubao Duplex V3 / MOSS-Live / OpenAI Realtime / SenseVoiceSmall 级联本地语音）
-- 手机内嵌 Debian Linux，可运行 shell 命令与 Python 脚本
-- 蓝牙连接 LOOI 底座，agent 可代为控制转头与灯光
+- 72 种表情状态机与前台本地唤醒词检测
+- 实时语音可选 Doubao Duplex V3、MOSS-Live、OpenAI Realtime 或本地级联方案
+- provider 插件接入多家模型，按 main/subagent/small 分层绑定与回退
+- 内置 Debian Linux 环境，预装 python3/pip/jq/curl
 
 ## 适用场景
 
-- 把闲置手机放在桌面做语音对话伴侣
-- 用自然语言让它整理文件、跑 Python 分析 CSV
-- 语音或文字控制小米/Home Assistant 智能家居设备
-- 连接 LOOI 底座获得可转头的实体形态
+- 把闲置手机摆在桌面做语音对话伴侣
+- 让 agent 读写文件、跑脚本、整理笔记
+- 连接小米/Home Assistant 控制家中设备
+- 蓝牙连接 LOOI 底座远程操控头部与灯光
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: Super-LOOI is a personal AI agent that runs on your phone. Warm, expressive eyes keep you company on your desk; say
-> L12: Connect a LOOI dock to give your companion a body that can turn, tilt its head, and adjust its light. The agent and
 > L23: |🎙️ **Wake word and live voice**|Local “Hey LOOI” detection while the app is in the foreground, with in-app switchi
+> L24: |🧠 **Bring your own model**|Clean install starts with custom compatible APIs; install optional provider plugins (`a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `611b8d28690e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4e41c172812f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
 
-**自托管视频归档：自动转录与语义搜索的本地 AI 记忆库**
+**自托管视频档案库：自动转录与语义搜索本地视频**
 
-自部署的视频归档系统，由 API、Worker、Frontend 三个服务组成，通过 docker compose 一键启动。用户将视频放入指定目录后，Worker 自动转封装 MTS 文件并用 WhisperX 转录，结果写入共享 SQLite 数据库；前端提供按内容相似度浏览的语义地图。LLM 能力通过外部 Ollama 实例接入（默认 qwen3:8b），语义搜索使用 embedding 模型；支持将 TORCH_INDEX_URL 指向 CUDA 12.4 索引以启用 GPU 加速。
+由 API、Worker、前端三个服务组成的自托管视频档案系统：将视频放入指定目录后由 Worker 用 WhisperX 转录，转写结果写入共享 SQLite 数据库，并以嵌入模型生成转录块的语义地图，支持按内容相似度浏览视频。LLM 相关功能通过连接外部 Ollama 实例完成（默认模型 qwen3:8b），嵌入默认使用 microsoft/harrier-oss-v1-0.6b。通过 docker compose 部署，媒体目录经 .env 配置；GPU 加速需在 compose.yml 中改用 CUDA 12.4 的 PyTorch 索引。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- WhisperX 自动转录视频并写入共享 SQLite 数据库
+- WhisperX 自动转录视频并存入共享 SQLite（WAL 模式）
 - 语义地图按内容相似度浏览视频
-- LLM 功能对接任意可达的 Ollama 实例（默认 qwen3:8b）
-- docker compose 三服务一键部署（Frontend:8765 / API:8000）
+- 通过 OLLAMA_URL 连接任意可达的 Ollama 实例（局域网/远程/宿主机）
+- docker compose 一键部署三服务架构（API/Worker/Frontend）
 
 ## 适用场景
 
-- 把个人视频素材库做成可搜索、可按内容浏览的归档
-- 为大量录像自动生成文字记录
-- 在局域网内自托管视频语义检索系统
+- 把家用摄像机/MTS 视频归档成可搜索的本地库
+- 用语义搜索按内容查找视频而非按文件名
+- 在局域网内自托管管理个人视频档案
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L32: 3. The worker picks them up, remuxes MTS files, transcribes with WhisperX, and writes results to the shared SQLite 
 > L3: A self-hosted video archive with automatic transcription and a semantic memory map.
+> L32: 3. The worker picks them up, remuxes MTS files, transcribes with WhisperX, and writes results to the shared SQLite 
+> L58: MemoryVault uses Ollama for LLM-powered features. Set `OLLAMA_URL` in `.env` to point at any reachable Ollama insta
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1c265464a36d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5d0b23f04d3a` · [字段定义](../../DATASET.md)*

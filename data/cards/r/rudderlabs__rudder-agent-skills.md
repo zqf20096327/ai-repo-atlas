@@ -2,9 +2,9 @@
 
 ⭐ 20 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rudderlabs/rudder-agent-skills) · [官网](https://www.rudderstack.com/) · 组织维护
 
-**教 AI 编程代理操作 RudderStack 的技能与插件集合**
+**让 AI 编码代理驱动 RudderStack 全套工具面的技能集与插件市场**
 
-RudderStack 官方维护的 Claude Code 插件市场与 Agent Skills 集合，含六个插件（rudder-core/CLI/MCP/Terraform/Profiles/AI-events），覆盖数据目录、跟踪计划、数据图、埋点规划与调试、转换管理、Profiles 项目与 AI 事件接入等技能。通过 npx skills 命令或 Claude Code 插件市场安装，兼容 Claude Code、Cursor 及 40+ 代理。各插件附带 setup 技能引导安装工具级前置依赖（rudder-cli、Terraform、pb 等）。
+RudderStack 官方发布的 Agent Skills 集合与 Claude Code 插件市场，包含 6 个插件（rudder-core/rudder-cli/rudder-mcp/rudder-terraform/rudder-profiles/rudder-ai-events），教导 AI 编码代理以正确的预检、命令与恢复路径操作 RudderStack 的 CLI、MCP 服务器、Terraform provider、Profiles 与 AI events。支持 Claude Code、Cursor、Cline、OpenCode 等 40+ 代理，亦提供免安装的 AGENTS.md 模板。工具本身的安装（rudder-cli、Terraform 等）由各插件的 setup skill 引导完成。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ RudderStack 官方维护的 Claude Code 插件市场与 Agent Skills 集合，�
 
 ## 能力要点
 
-- 六个插件覆盖 RudderStack CLI/MCP/Terraform/Profiles/AI 事件全程序化接口
-- npx skills add 一条命令安装，兼容 Claude Code、Cursor 及 40+ 代理
-- 各插件含 setup 技能与 /rudder-environment-check 环境校验
+- 6 个插件按领域知识与工具工作流拆分，避免跨插件重复
+- 通过 npx skills add 安装到 40+ AI 编码代理
+- MCP 连接走浏览器登录，无 token 写入配置文件
+- 提供 AGENTS.md 单文件免安装方案与端到端示例工程
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 AI 代理代替我规划和埋点 RudderStack 事件
-- 通过 AI 代理用 CLI/Terraform 管理 RudderStack 资源
-- 为应用接入 RudderStack AI 事件并获得代理辅助的规划与校验
+- 在应用中规划并埋点 RudderStack 事件与 tracking plan
+- 用 AI 代理管理 RudderStack 资源的 validate→dry-run→apply 循环
+- 为已有应用接入 RudderStack AI events 并验证采集
+- 审查触及分析埋点的代码变更对 tracking plan 的影响
 
 ## 场景标签
 
- · 领域:数据工程/客户数据平台工具链
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: A Claude Code plugin **marketplace** and Agent Skills collection that teaches your AI coding agent how to drive eve
-> L19: One marketplace (`rudder-agent-skills`) bundling six plugins. Install the ones you use.
-> L143: A compatible AI coding agent (Claude Code, Cursor, Cline, OpenCode, or any of the 40+ supported agents).
+> L39: The Skills CLI installs these skills into Claude Code, Cursor, Cline, OpenCode, and 40+ agents:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `790cfcbe05b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5ff303f37825` · [字段定义](../../DATASET.md)*

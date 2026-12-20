@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vuhai2002/zalo-agent) · 个人维护
 
-**自托管的 Zalo 聊天 AI agent，多账号、15 工具、Web 仪表盘**
+**自托管的 Zalo 内 AI 助手：多账号、多工具、网页仪表盘**
 
-部署在自己服务器上的 AI agent，运行于 Zalo 个人账号（zca-js，非官方）或 Zalo Bot 官方账号两种渠道，单进程可混跑多账号且各配独立 persona、模型与工具集。内置 15 个工具（网页搜索/抓取、知识库检索、长期记忆、定时任务、画图、生成 docx/xlsx 等），可外接 MCP server（仅 HTTP），LLM 供应商无关：任意 OpenAI 兼容端点或 Anthropic。技术栈 TypeScript + SQLite + Hono/React，自带 Web 仪表盘（70 项热更配置、Trace 回放）。个人账号渠道有封号风险，README 建议仅用小号。MIT 许可。
+常驻 Zalo 的自托管 AI agent，支持个人账号（zca-js，非官方）与 Zalo Bot 官方账号两种通道，多账号共存于单进程且各有独立 persona、模型与工具配置。内置 17 个工具（联网检索、语音转录、图像生成/编辑、Word/Excel 生成、定时任务等），支持外接 MCP server（默认关闭、按 agent 授权）、SQLite 知识库检索（FTS5+bm25+RRF）、持久记忆与滚动摘要。LLM 端不绑定供应商，接受任意 OpenAI 兼容端点或 Anthropic。附带 Hono+React 仪表盘，含 70 个可热改参数与逐轮调用 Trace。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 个人账号与官方 Bot 双渠道，单进程多账号各自独立“大脑”
-- 15 个内置工具 + 外接 MCP server（仅 HTTP，默认关闭、需逐 agent 授权）
-- SQLite FTS5 + bm25 + RRF 的知识库检索（RAG），内容按需经工具注入
-- Web 仪表盘：QR 登录、会话回放、Trace、70 项免重启配置
+- 单进程多账号，每账号独立 persona/模型/工具/知识源，权限取交集
+- 17 个内置工具 + 外接 MCP server（HTTP 传输，默认拒绝，带 tool 指纹漂移复审核机制）
+- 个人通道将模型 Markdown 翻译为 Zalo 原生 textProperties 格式（粗体/四色文字/emoji）
+- SQLite 记忆体系：按线程历史、rolling summary、token 预算控制
 
 ## 适用场景
 
-- 在自己的 Zalo 账号上跑一个私人 AI 助手，聊天中搜网、画图、记账提醒
-- 小团队把公司政策/价目表喂给 agent，在群聊里做内部问答
-- 给不同账号配不同 persona 与工具权限，多号共管
+- 在 Zalo 个人号或 Bot 上部署一个可联网、可定时的私人助手
+- 为客服/群组机器人加载企业文档做知识库问答
+- 接入外部 MCP 工具服务器并按 agent 粒度授权
+- 多账号统一在一个 Web 仪表盘里管理会话、记忆与日志
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Agent AI thường trú trên Zalo. Chạy được trên hai loại kênh : tài khoản Zalo cá nhân (qua zca-js)
-> L5: mỗi account một "não" riêng, 15 công cụ, dashboard web đầy đủ. Tự host, không phụ thuộc nhà cung cấp LLM nào.
-> L22: Luồng một lượt: **tin Zalo -> lọc (allowlist, @mention) -> gộp theo thread -> agent loop (LLM tự
+> L82: 17 công cụ, bật/tắt từng cái theo account ngay trên dashboard.
+> L187: Hono + React + Tailwind, phục vụ ngay từ chính tiến trình agent tại `http://127.0.0.1:3900`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `cb73e548e7b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `94a9feeb52f8` · [字段定义](../../DATASET.md)*

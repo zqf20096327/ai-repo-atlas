@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/palindrome-rl/AGENT8088) · [官网](https://palindromerl.com) · 组织维护
 
-**面向小模型可靠任务完成的开源 agent 运行框架**
+**让小模型本地可靠完成任务的 agentic harness**
 
-Palindrome Research Labs 开源的 agentic harness，围绕模型处理小模型常见失败模式：上下文预算与压缩、工具调用解析与校验、验证门控的任务完成判定、失败回滚与可恢复任务。提供 59 个内置工具、MCP 客户端/服务端、6 个子代理配置、39 个技能包、12 个 provider 配置，以及 CLI、Web UI 与 Slack/Discord/WhatsApp/Telegram/邮件网关等前端。通过 install.sh/install.ps1 安装，安装器自动配置隔离 Python 环境、Playwright Chromium、Node.js 22 与原生沙箱；支持 macOS/Linux/Windows/WSL2。
+Palindrome Research Labs 开发的开源 agentic harness，针对小模型上下文溢出、工具调用出错、虚假完成、循环失进度等失败模式，提供上下文预算管理、工具调用修复、验证门完成（VERIFIED/PARTLY 等判定）、回滚与可恢复任务等机制。含 67 个内置工具、40 个技能包、12 个 provider 配置，支持 MCP、子 agent、记忆，提供 CLI、Web UI、聊天网关（Slack/Discord/WhatsApp/Telegram）多种前端。可通过安装脚本装于 macOS/Linux/Windows，支持本地 Ollama 模型（需 ≥16K 上下文）或托管 provider。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Palindrome Research Labs 开源的 agentic harness，围绕模型处理小模型
 
 ## 能力要点
 
-- 验证门控完成：任务输出、测试与工具结果核验后才报告完成
-- 上下文预算、压缩保留指令原文与持久任务状态
-- 59 个内置工具、MCP 客户端/服务端、6 子代理、39 技能包
-- 权限模式、SSRF/出网控制、OS 级沙箱与审计日志
+- 验证门完成：每次改动文件的运行以 harness 自身检查给出 VERIFIED/NOT VERIFIED 等判定
+- 67 个内置工具与 40 个技能包，含容错调用解析与混合工具选择
+- 上下文预算与压缩、失败回滚、断点续跑等长任务可靠性机制
+- CLI/Web/Slack/Discord/WhatsApp/Telegram 多前端，一个引擎
 
 ## 适用场景
 
-- 在本地小模型上跑长任务并依赖验证门控确认真实完成
-- 通过 CLI、Web UI 或 Slack/Telegram 等聊天前端运行同一 agent
-- 用 MCP、技能包与子代理扩展 agent 能力
+- 在本地小模型上跑能可靠完成任务的编码/研究 agent
+- 无监督 headless 长任务，结束时给出带证据的完成判定
+- 通过 Slack/Discord 等聊天网关接入 agent
+- Windows WSL 沙箱内做网络隔离的受控执行
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L35: Agent8088 is an open-source agentic harness from Palindrome Research Labs, built to make small local models finish 
-> L43: Apart from focusing on small models reliability, Agent8088 is a complete agentic harness, with broad tooling, web r
+> L31: Agent8088 is an open-source agentic harness from Palindrome Research Labs, built to make small local models finish 
+> L66:  Use the CLI or web UI, connect local or hosted models, and extend the harness through MCP, skills, sub-agents, and
+> L174: The setup wizard stores API keys in `~/.agent8088/.env` rather than `config.txt`. Start with a local Ollama model 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `ce48da472e75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `0b01cfad5102` · [字段定义](../../DATASET.md)*

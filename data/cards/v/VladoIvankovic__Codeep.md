@@ -1,10 +1,10 @@
 # VladoIvankovic/Codeep
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VladoIvankovic/Codeep) · [官网](https://codeep.dev) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VladoIvankovic/Codeep) · [官网](https://codeep.dev) · 个人维护
 
-**面向终端的自主 AI 编码代理：读写代码、跑命令、自我验证**
+**终端里的自主编程 agent：读项目、跑命令、写代码并验证**
 
-运行于终端、macOS 原生应用与 Web 仪表盘的自主编码代理：在项目目录中自动识别项目类型、读取文件与目录结构，按 Plan→Read→Edit→Verify→Summary 流程自主创建/编辑/删除文件、执行 shell 命令并循环至任务完成，支持撤销、检查点与 git 回滚。支持十余家模型提供方（含 Ollama 本地运行与任意 OpenAI 兼容端点），提供会话跨设备同步、跨会话召回、@mentions 上下文附加与 MCP 工具。经 npm、curl 脚本或手动二进制安装。
+Codeep 是一个运行在终端（TUI）与 macOS 原生应用中的自主 AI 编程 agent，工作流为 Plan → Read → Edit → Verify → Summary。它自动检测项目类型、读取文件上下文、执行 shell 命令、生成并验证代码变更，另提供会话管理（自动保存、跨会话检索、checkpoint/rewind）、git 集成（diff/commit）与 @mentions 文件/目录/网页/git ref 注入。不带任何内置 provider 列表：用户自行在 providers.json 中配置任意 OpenAI/Anthropic 兼容 API 或本机 Ollama，密钥存于 OS keychain 并绑定到地址。4.0 为破坏性版本，移除了内置 slash 命令与 VS Code/Zed 集成。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自主 Agent 模式：9 种工具（读写/编辑文件、执行命令、搜索、抓取 URL）循环至任务完成
-- 多提供方支持：Z.AI/OpenAI/Anthropic/DeepSeek/Gemini/MiniMax/Ollama/OpenRouter/自定义 OpenAI 兼容端点
-- @file/@folder/@web/@git 消息级上下文附加，附大小上限与缓存
-- 会话管理：自动保存、跨会话召回、跨设备同步、检查点与 git 回滚
+- 自主 agent 模式：创建/编辑/删除文件、执行 shell 命令、分析代码库
+- Bring your own provider：任意 OpenAI/Anthropic 兼容 API 及本机 Ollama，密钥存于 OS keychain 并按地址绑定
+- 会话管理：自动保存、跨会话检索（/recall）、checkpoint 快照与 git 回滚
+- @mentions 注入文件/目录/网页/git diff，带大小上限与缓存
 
 ## 适用场景
 
-- 让 AI 在我的项目里自主改代码并跑测试修失败
-- 用本地 Ollama 模型在终端完成编码任务，不依赖云端 API
-- 跨设备（CLI 与 Mac 应用）继续同一项目的编码会话
+- 让 agent 自主定位并修复项目中的 bug 并跑测试验证
+- 在终端中用本地 Ollama 模型做离线代码辅助
+- 跨会话检索过往任务记录并恢复现场继续工作
+- 用 AI 审阅未暂存改动并生成规范化 commit 信息
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9:  Autonomous AI coding agent that reads your project, runs commands, and writes &amp; verifies code — deeper than aut
-> L186: Codeep works as a **full AI coding agent** that autonomously:
-> L101: ### Multi-Provider Support
+> L87: Codeep ships no list of providers: you bring your own. On the first start it
+> L243: Codeep works as a **full AI coding agent** that autonomously:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `0147a87ca059` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8b51b7ecd79d` · [字段定义](../../DATASET.md)*

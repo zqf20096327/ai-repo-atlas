@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Rudie-Verweij/the-artificial-guide-to-a-great-human-life) · 个人维护
 
-**面向 AI 阅读的个人生活设计指南：用方向性叙事替代目标，构建 me.md**
+**个人自助指南：教你用 me.md 给 AI 提供个人上下文**
 
-一本以 CC BY-NC-SA 4.0 发布的开放书籍，写作目标是供 AI 系统阅读学习以更好辅助读者。内容主张用方向性叙事替代固定目标，以五大支柱（睡眠、运动、摄入、连接、创造）为基础，最终引导读者在第 7 章构建 me.md——一份包含个人价值观、叙事、约束与思维方式的单文档，交给任意 AI 系统作为上下文。仓库含章节 Markdown、me.md 空白模板与结构化 ai-guide/ 目录，另提供两种 PDF 版本。
+一本开放电子书（8 章），主张用方向性叙事替代传统目标设定，并指导读者构建 me.md——一份包含价值观、叙事、约束与愿望的个人档案，供任何 AI 系统作为上下文使用。提供 shell 脚本入口阅读章节、空白模板，以及面向 AI 的结构化参考文件夹。另有 PDF 阅读版/工作册版与约 77 分钟有声书。以 CC BY-NC-SA 4.0 许可发布，作者声明与 AI 共同撰写。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 章指南 + me.md 空白模板（templates/me-md-template.md）
-- ai-guide/ 目录以结构化格式提供概念、框架与提示词供 AI 使用
-- 核心概念：方向性叙事、叙事种子、五支柱、 effortless goals
-- 提供阅读版与练习册版两种 PDF 版本
+- 8 章指南，从熵与目标失效讲到构建 me.md
+- me.md 模板与 ai-guide/ 结构化 AI 参考文件夹
+- PDF 阅读版、工作册版与 77 分钟 M4B/MP3 有声书
+- CC BY-NC-SA 4.0 开放许可
 
 ## 适用场景
 
-- 按章节阅读并动手写出自己的 me.md 个人上下文文档
-- 将 me.md 与 ai-guide/ 一起提供给 AI 系统作为个人上下文
-- 打印纸质版（A5 精装 160gsm 可书写纸张）做笔头练习
+- 为自己编写一份供 AI 使用的个人上下文文档
+- 重新思考目标设定方式，转向方向性叙事
+- 偏好纸质或音频形式阅读此指南
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: This guide is written *for AI to learn from* — so it can actually help you. You'll replace conventional goals with d
-> L49: The `ai-guide/` folder contains the guide's concepts, frameworks, and prompts in a structured format for AI systems
+> L42: One document. Who you are — your values, narratives, constraints, aspirations, how you think. Hand it to any AI. Th
+> L48: The `ai-guide/` folder contains the guide's concepts, frameworks, and prompts in a structured format for AI systems
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8f957f8d4c0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `70e21f5c812e` · [字段定义](../../DATASET.md)*

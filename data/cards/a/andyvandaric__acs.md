@@ -2,9 +2,9 @@
 
 ⭐ 21 · PowerShell · 推送 2026-11-27 · [GitHub](https://github.com/andyvandaric/acs) · [官网](https://uikode.com/acs) · 组织维护
 
-**本地自主多 Agent 编排系统：统一管理与调度 AI 编码代理**
+**本地自治的 AI 编码 Agent 多体编排与控制台**
 
-以单一 acs 二进制提供的本地 Agent 运行环境与控制台：通过 MCP（stdio JSON-RPC 2.0、27 个核心工具）接入文件系统、浏览器自动化等能力，内置多账户 AI 网关、多提供方负载均衡代理、任务调度器与自动修复 watchdog、看板任务管理、会话与内存检查、自主 bug hunter 等。数据全部留在本地，但需商业许可激活后方可运行，Cockpit 启动于 127.0.0.1:20130。
+以 Go 编写的本地服务栈，为自主 AI 编码代理提供配置、运行与管理底座：包含 23 个 Persona、45 个核心 MCP 工具、子 10ms 三元组搜索，以及无终端弹窗的后台 Swarm 运行。功能覆盖本地 Dashboard 控制台（端口 20130）、多账号 AI 网关与多提供商负载均衡代理、任务调度与自愈 watchdog、混合检索记忆引擎与 git hook 集成。需通过 Member Portal 生成下载码安装二进制，并以专有商业许可激活后运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一 acs CLI 管理服务、网关、MCP 服务器与会话
-- MCP 原生集成：27 个核心工具与 stdio JSON-RPC 2.0 服务框架
-- 多账户网关与多提供方负载均衡代理
-- acs doctor 自检修复与调度器 watchdog
+- 45 个核心 MCP 工具与 23 个 Persona 的本地 Swarm 编排
+- 本地 Dashboard 控制台与用量/缓存效率统计
+- 多账号 AI 网关与多提供商负载均衡路由代理
+- 后台静默运行、watchdog 自愈与本地数据不出机
 
 ## 适用场景
 
-- 统一管理多个 AI 编码代理的工作区、工具与规则
-- 本地跑一套带看板和调度器的 Agent 运行环境
-- 聚合多个 AI 提供方账户额度做负载均衡
+- 本地集中管理多个 AI 编码代理的运行与配置
+- 为团队代理请求做统一网关与负载均衡
+- 保持提示历史与项目数据全部留在本地
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `模型网关` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L99: |`acs gateway`|Manage multi-account AI gateways|
-> L100: |`acs router`|Control multi-provider load-balancing proxy|
-> L107: |`acs mcp [list\|add\|remove\|serve]`|Manage Model Context Protocol (MCP) servers and tools|
+> L23: **Agnostic Config Suites (ACS)** is a high-performance **Local Sovereign Operating System**. It turns unpredictable
+> L78: - **Gateway & Router Consolidation**: Unified model proxy with interactive key reveals, SSOT gateway resolution, an
+> L111: |`acs router`|Control multi-provider load-balancing proxy|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f69bfecb7393` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `eba2cf13220e` · [字段定义](../../DATASET.md)*

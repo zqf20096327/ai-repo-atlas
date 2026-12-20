@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Dendro-Inspector/Dendro-Inspector) · [官网](https://dendroinspector.ai/) · 个人维护
 
-**面向照片树木识别的多模态 agent 参考实现，核心是证据处理与评测**
+**从照片识别树木/木材的多模态评估驱动 agent**
 
-以树木/木材照片识别为参照领域的多模态 agent 参考实现：输入照片经类型化观察、卡片验证候选、对抗式审查后输出五种有界判定状态之一（identified/probable/insufficient_evidence 等），分辨率在 family 到 species 之间且不强制到种。模型节点提案、确定性代码裁决证据上限与最终结论。默认答案为乌克兰语，可 --lang en 切换；提供 fake 模式（fixtures 回放，无需密钥/网络）与多 provider 接入（OpenAI/Anthropic/Gemini/NVIDIA/OpenRouter/Ollama）。自述 v0.9.0 为垂直切片而非生产系统，25 类群知识包未经树木学家审阅。
+以可执行状态机（图）为核心的多模态树木与木材鉴定系统，研究预览阶段：照片先转为类型化观察，候选分类单元须通过参考卡片验证、对抗性复审，由确定性代码而非模型作出最终裁决，输出六种结果状态之一。定位同时是证据处理、校准不确定性与评估/CI 的参考实现。仅在小开发集上测过准确率，28 张分类卡未经独立树木学家复核，明确声明不替代专业鉴定、不用于安全/食用判断。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 可执行类型状态机：照片→类型化观察→卡片验证候选→对抗审查→有界决策
-- 五种结果状态与 family~species 分辨率上限，证据不足时输出补拍计划而非猜测
-- fake 模式用 fixtures 回放，全部测试/评测/CI 无需密钥与网络
-- prompt 为不透明用户管理工件，经 hash 校验后原样传给模型
+- 六种结构化结果状态（identified/probable/insufficient_evidence 等），不强制到种级
+- 确定性代码拥有最终裁决权，七处模型调用仅产出观察/候选/复审
+- 区分已确认名（validated_identity）与未确认假设（visual_hypothesis）
+- --fake 回放机制使全部测试与 CI 无需凭证、网络与费用
 
 ## 适用场景
 
-- 研究多模态 agent 的证据处理、对抗审查与校准不确定性机制
-- 以树木照片识别为例学习带评测与 CI 的 agent 工程实践
-- 接入 OpenAI/Anthropic/Gemini/NVIDIA/OpenRouter/Ollama 运行真实模型端到端流程
+- 根据树皮/叶片/果实照片获取带证据链与置信度的鉴定结论
+- 作为多模态 agent 证据处理与评估的参考实现来学习
+- 复检先前的鉴定结果并提交自己观察到的现场证据
 
 ## 场景标签
 
-`多模态` `模型评测` · 领域:评测与运维
+`多模态` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L13: An eval-driven, evidence-based, multimodal agent for identifying trees, logs, bark, leaves,
-> L24: **What it is:** a reference implementation for evidence handling, adversarial review,
-> L29: calibrated uncertainty, evaluation and CI. The 25-taxon knowledge pack shipped here is
+> L24: **What it is:** a tree and wood identification system in research preview. It names a taxon,
+> L44: Dendro Inspector is a typed state machine. Model nodes propose bounded artifacts;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b9f9011bc6b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `301d26eb8d42` · [字段定义](../../DATASET.md)*

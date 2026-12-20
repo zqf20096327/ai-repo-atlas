@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hemanth/agentu) · [官网](https://hemanth.github.io/agentu-codelab/) · 个人维护
 
-**面向开发者的 Python AI agent 运行时：工具沙箱、自纠错与权限分级**
+**给 Python 开发者的 AI agent 运行时：工具隔离与权限开箱即用**
 
-以 pip 安装的 Python agent 运行时，面向构建 LLM agent 的开发者。提供多轮 agentic 推理循环、子进程隔离的工具沙箱（超时/内存限制/禁网）、输出护栏失败自动回喂重试、结构化输出校验、多模态输入与能力感知降级（视频/音频转 Markdown 文本）、上下文压缩、SQLite 记忆与语义召回、工作流编排（顺序/并行/断点恢复）、YAML/JSON 声明式部署与简单评测。原生 provider 驱动用于不暴露 OpenAI 兼容端点的服务（如 Gemini）。
+零依赖的 Python agent 运行时：提供多轮 agentic 循环、子进程级工具隔离（只读/写入/危险三级权限）、基于 AST 提取断言生成 JSON Schema 的结构化输出校验与自纠错。支持 Code Mode（LLM 在受限沙箱写 Python 调用工具）、FreeHand 模式、多 agent 流水线（>>/&）、MCP 服务器接入、SQLite 长期记忆与上下文压缩，以及 OpenTelemetry 观测与 CLI。四个协议驱动走 Python 标准库原生 REST/SSE，可部署到 Cloudflare Python Workers。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 工具在子进程中隔离运行，支持超时、内存限制与禁网（READONLY/WRITE 权限分级）
-- 护栏与结构化输出校验失败时自动回喂 LLM 自纠错重试
-- Code Mode：LLM 编写 Python 代码串联工具调用，错误自动重试
-- 多模态能力感知降级：文本模型自动将视频/音频转 Markdown 转录
+- 子进程工具隔离与只读/写入/危险权限分级
+- AST 将类断言编译为 JSON Schema，单次 O(n) 修复畸形 LLM JSON
+- Code Mode：LLM 在受限沙箱写类型化 Python 并对运行时错误自纠错
+- 四个协议驱动仅用 Python 标准库 asyncio+ssl 通信
 
 ## 适用场景
 
-- 构建带工具沙箱与权限控制的多轮 LLM agent
-- 用 YAML/JSON 声明式配置零代码部署 agent
-- 长任务 agent 的上下文压缩与断点恢复工作流
-- 对 agent 输出做护栏校验与简单断言评测
+- 在 Python 中构建带权限管控的 tool-use agent
+- 将 agent 以 HTTP/SSE/WebSocket 服务或 Cloudflare Worker 部署
+- 用 >>/& 组合多 agent 顺序与并行流水线
+- 接入 MCP 服务器扩展 agent 工具生态
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 记忆` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: A harness-engineered AI agent runtime. Build agents with tool isolation, self-correction, and permission scoping out
-> L18: `call()` runs a tool. `infer()` runs a multi-turn agentic loop — the LLM picks tools, calls them, sees results, and
+> L3: Run AI agents in Python with zero dependencies, subprocess tool isolation, AST-compiled contracts, and self-correcti
+> L18: `call()` invokes a tool directly. `infer()` runs the async multi-turn agentic loop and returns an `InferResult`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `6137edc5af75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `01a4b88ff62c` · [字段定义](../../DATASET.md)*

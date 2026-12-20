@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · 推送 2026-12-19 · [GitHub](https://github.com/meawoppl/agent-portal) · [官网](https://txcl.io) · 个人维护
 
-**在自有机器上运行编程 agent 并从浏览器远程操控的门户**
+**在自有机器上运行编码 agent 并从浏览器统一管理会话**
 
-Rust 实现的 agent 会话门户：在每台机器部署常驻 launcher 守护进程，连接自托管或官方托管的服务端，通过 Web UI（Yew/WebAssembly）在手机、平板、桌面间实时查看与操控 agent 会话，含断线恢复、转录与成本留存。支持 Claude Code、OpenAI Codex、Meta Muse Code 三种 agent CLI，提供端口转发、会话间消息与工作队列、定时任务、按会话的 token/成本指标、插件系统（KiCad/Verilog/CAD 等）与语音输入。可使用托管服务 txcl.io 或 git clone 后本地运行。
+在每个开发机上部署常驻 daemon，连接自托管或托管的 portal 服务器，为每台机器上的 agent 会话提供可在手机、平板、桌面浏览器访问的实时 Web UI。支持 Claude Code、OpenAI Codex 与 Meta Muse Code 三种 agent CLI，各配专属渲染器；会话输出实时流式传输，断线后从水位线恢复且消息带幂等键防重复。提供端口转发、会话间消息与工作队列、cron 式定时任务、按 turn 的 token/成本指标、权限卡片式交互，插件以独立仓库形式按机器安装。
 
 ## 筛选速览
 
@@ -12,33 +12,35 @@ Rust 实现的 agent 会话门户：在每台机器部署常驻 launcher 守护�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一台仪表盘管理 Claude Code / Codex / Muse 三种 agent CLI，各自协议渲染
-- 跨设备实时会话：断线重连不丢转录，Web 输入带幂等键
-- 会话间消息与工作队列，支持 agent 间协作模式
-- 端口转发（WebSockets/SSE 可穿透）、定时任务、插件运行时与按轮成本指标
+- 支持三种 agent CLI，各自有协议专属渲染器与会话导入/恢复
+- 断线重连不丢 transcript，web 输入带幂等键
+- 端口转发带存活状态芯片、内嵌预览与默认私有令牌保护
+- 会话间消息/工作队列与 cron 定时任务复用同一会话上下文
 
 ## 适用场景
 
-- 把工作站的编程 agent 会话交给手机或笔记本随时接管
-- 在多个自有机器上部署并统一管理编程 agent
-- 让一个 agent 写代码、另一个 agent 审查并互发消息协作
+- 在手机上接续工作站上正在运行的编码 agent 会话
+- 把终端或 IDE 里已在跑的 agent 会话接入统一面板
+- 让一个 agent 写代码、另一个 agent 审查，通过会话间消息协作
+- 为夜间审查等重复任务配置定时运行的 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Run coding agents on your own machines and drive them from any browser.
+> L5: Agent Portal puts a persistent daemon on each of your computers, connects it to
 > L15: Supported agents: **Claude Code**, **OpenAI Codex**, and **Meta Muse Code**
+> L87: - **Three agent CLIs**, each with a renderer that speaks its own protocol:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `b5612f571d07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `52770fa2d53b` · [字段定义](../../DATASET.md)*

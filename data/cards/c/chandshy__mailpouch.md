@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/chandshy/mailpouch) · [官网](https://www.npmjs.com/package/mailpouch) · 个人维护
 
-**让 AI agent 在权限管控下访问 Proton Mail 的本地 MCP 服务器**
+**本地 MCP server：让 AI agent 权限受控地访问 Proton Mail 与 IMAP 邮箱**
 
-面向 Proton Mail（经 Proton Bridge）与普通 IMAP 的本地 MCP 服务器，向 AI agent 暴露最多 86 个类型化工具，覆盖读取、发送、草稿、文件夹、搜索、分析与定时邮件。核心机制：默认只读的 5 档权限预设、破坏性操作经 MCP elicitation 人工确认、按客户端的授权与速率限制、OAuth 2.1 与 PKCE 认证、本地 FTS5 全文索引。需 Node.js ≥22、运行中的 Proton Bridge（付费 Proton 套餐）；自述为非官方工具，Proton ToS §2.10 对自动化访问有禁止条款。支持 macOS/Windows/Linux。
+一个 Node.js/TypeScript 编写的 MCP 服务器，通过 Proton Bridge 的本地 IMAP/SMTP 接口或普通 IMAP，为 AI agent 提供带权限门控与审计日志的邮件工具面：83 个规范工具加 3 个元工具，覆盖读取、发送、草稿、文件夹、搜索、SimpleLogin 别名与 Proton Pass 等。安全机制包括 OAuth 2.1/PKCE、每客户端独立授权（文件夹白名单、IP 固定、速率上限）、默认 read_only 预设、破坏性操作经 MCP elicitation 人工确认、本地 FTS5 全文索引。限制：需 Proton 付费计划与运行中的 Bridge，属非官方第三方工具，README 提示 Proton ToS §2.10 的自动化访问风险。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 最多 86 个工具（83 个常规 + 3 个元工具），覆盖 11 个类别
-- 默认只读权限，破坏性操作需人工确认，agent 不能自行提权
-- 本地运行，经 TLS 连接 Proton Bridge，本地 FTS5+BM25 索引
-- 每个客户端独立授权：文件夹白名单、IP 绑定、按工具限速、过期与账户绑定
+- 86 个工具分 11 类，含 SimpleLogin 别名与 Proton Pass 可选组
+- 默认 read_only，破坏性操作经 MCP elicitation 人工确认，权限升级需人工批准
+- 每客户端独立授权：文件夹白名单、IP 固定、per-tool 速率上限、过期与账户绑定
+- 本地 FTS5 索引（BM25 排序），搜索词不出本机
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端帮我摘要、搜索、整理收件箱
-- 在受控权限下让 AI 代写并定时发送邮件
-- 为不同 agent 设置不同的邮箱访问范围与限速
+- 让 Claude Desktop 只读总结、搜索、分析加密邮箱
+- 人工逐步放行后让 agent 起草并定时发送邮件
+- 多账户场景按 account_id 路由邮件操作
+- 服务器/容器部署时自托管 HTTP 传输供无头 agent 调用
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:邮件/隐私工具
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `0fb0d189012f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5b0c7f46fe0d` · [字段定义](../../DATASET.md)*

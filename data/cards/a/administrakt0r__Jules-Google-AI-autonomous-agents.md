@@ -2,9 +2,9 @@
 
 ⭐ 21 · Shell · MIT · 推送 2026-11-11 · [GitHub](https://github.com/administrakt0r/Jules-Google-AI-autonomous-agents) · [官网](https://julesai.pages.dev/) · 个人维护
 
-**面向任意代码库的可移植自主 AI agent 提示词集（26 个专家）**
+**面向开发者的自主 AI Agent 提示词集合，用于代码库维护**
 
-提供一组可复制粘贴的专职 agent 提示词，用于在任意代码库上部署自主优化代理。每个提示词分为专家策略、仓库适配器与执行三段，要求 agent 先检查 Git 状态、探测实际语言/框架/工具链，将发现分类为 Detected/Not detected/Unknown 而非猜测，并遵循 ORIENT→DISCOVER→…→DOCUMENT 九阶段生命周期。覆盖安全、性能、缺陷、测试、UX、CI/CD、Docker、Kubernetes、Terraform 等 26 个专项。使用方式为将单个提示词复制到 agent 平台，附 validate_agents.sh 校验脚本与 CI 工作流。限制：提示词栈无关，需在目标仓库内使用。
+一组可复制粘贴到 Agent 平台的专用提示词，覆盖 28 个专业方向（安全、性能、测试、文档、CI/CD、容器、Kubernetes 等）。每个提示词遵循统一的生命周期结构（ORIENT→DISCOVER→ADAPT→…→DOCUMENT），要求 Agent 先检查 Git 状态、探测仓库实际技术栈，再按探测结果适配执行，无法探测的专业保持 no-op。仓库自带 validate_agents.sh 与 GitHub Actions 工作流校验提示词合规性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 26 个专项 agent 提示词（安全、性能、缺陷、测试、CI/CD、K8s 等）
-- Specialist Policy → Repository Adapter → Execution 三段式结构
-- 九阶段标准生命周期（ORIENT→DISCOVER→…→DOCUMENT）由 JULES.md 约束
-- 提供 validate_agents.sh 与 GitHub Actions 工作流校验提示词
+- 28 个专业方向的 Agent 提示词，覆盖安全/性能/测试/DevOps 等领域
+- 统一九阶段生命周期契约，跨 Agent 边界由 JULES.md 约束
+- 提供 validate_agents.sh 与 CI 工作流校验所有根提示词
+- 栈无关设计，不假定特定包管理器或构建命令
 
 ## 适用场景
 
-- 为我的代码库部署 24/7 自主优化、安全加固的 AI agent
-- 在 agent 平台上按检测到的范围选择专项 agent 处理代码库
-- 复用一套栈无关的 agent 策略模板适配不同技术栈仓库
+- 把特定专业方向的 Agent 提示词复制到 Jules 等 Agent 平台优化代码库
+- 按仓库探测到的技术栈选择对应专家提示词
+- 参考其 Agent 架构文档设计自己的多 Agent 协作规范
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `79b6dc1b1459` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `265d2579490f` · [字段定义](../../DATASET.md)*

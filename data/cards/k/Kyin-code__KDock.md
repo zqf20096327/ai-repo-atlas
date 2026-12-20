@@ -1,45 +1,46 @@
 # Kyin-code/KDock
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Kyin-code/KDock) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Kyin-code/KDock) · 组织维护 · 中文 README
 
-**面向嵌入式开发者的桌面调试工作台，内置可调用全部工具的 AI Agent**
+**嵌入式开发的 AI Agent 工作台，内置串口/烧录/OTA 等全套工具**
 
-基于 Tauri 2 + Rust 的 Windows 桌面应用，将串口/TCP/UDP/SSH 连接、OpenOCD/J-Link 烧录、设备文件传输、ADB、示波器、逻辑分析仪、ELF/BIN 固件结构分析等调试工具集中在一个窗口，每个工具同时作为 Agent 工具暴露；Agent 支持对话、技能、MCP、权限审批与自动化工作流（AGENTS.md）。固件分析器在独立 Python 子进程中运行（基于 angr/pybingraph）。目前提供跟随 main 的 Pre-release 测试版，需 Windows x64 与 WebView2 Runtime，程序未签名。
+面向嵌入式开发的 Windows 桌面工作台（Tauri 2 + Rust），将串口/TCP/UDP/SSH 通信、固件烧录、OTA、设备文件、逻辑分析仪、示波器、ADB、VNC 等调试工具与 Agent 会话整合在同一窗口。每个工具同时可作为 Agent 的可调用工具，支持配置 OpenAI 兼容或 Anthropic 供应商、扩展自定义 skills 与 MCP。限制：仅支持 Windows x64 并依赖 WebView2，测试版未签名，模型调用会将日志片段与附件发送到所配置供应商。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 串口/网络/烧录/设备/仪器工具集中于一处，且均可被 Agent 调用
-- Agent 支持技能、MCP、工作区与权限审批
-- 固件 ELF/BIN 运行结构、调用链与 CFG 分析（angr，独立 Python 子进程）
-- 可用工作流、AGENTS.md 与技能固化操作与项目规范
+- 串口/网络 I/O、烧录、OTA、逻辑分析仪等工具集成为 Agent 可调用工具
+- 支持配置 OpenAI 兼容或 Anthropic 供应商，Vision 需兼容模型
+- Agent Talk 多房间协作：多人、多模型、外部 Agent 共同讨论与任务分配
+- 固件调用链分析（ELF/BIN）与跨日志/设置/会话的全局搜索
 
 ## 适用场景
 
-- 嵌入式开发中在一个桌面窗口完成串口调试、烧录与设备文件传输
-- 让 Agent 按权限审批流程调用调试工具完成自动化任务
-- 对固件做运行结构与调用链分析
+- 在调试嵌入式板卡时让 Agent 辅助对比串口启动日志、定位初始化回归
+- 通过 UART 抓取并解码波形，配合逻辑分析仪检查 I²C/SPI 重试
+- 管理固件烧录、OTA 与设备文件的日常开发流程
+- 多个 Agent 房间围绕同一项目根目录协作并跟踪并行任务
 
 ## 场景标签
 
- · 领域:嵌入式开发/调试工具
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: **嵌入式调试工作台 + 可调用全部工具的 Agent**
-> L37: - **Agent**：对话、技能、MCP、工作区、权限审批与设备分析。
-> L41: - **Agent**：描述目标，由 Agent 调用工具并按权限请求确认。
+> L16: A board now takes **267 ms** to boot instead of **184 ms**. Capture both runs over UART, search for the first retry
+> L44: - **Connect and capture.** Work with serial ports, TCP, UDP, SSH and file transfers. Inspect USB and network traffi
+> L46: - **Work with an Agent.** Configure an OpenAI-compatible or Anthropic provider under **Settings → Model & provider*
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `a15461b28b97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f6a792560f64` · [字段定义](../../DATASET.md)*

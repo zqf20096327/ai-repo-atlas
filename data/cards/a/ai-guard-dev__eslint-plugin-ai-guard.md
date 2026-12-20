@@ -2,15 +2,15 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) · [官网](https://getaiguard.dev) · 组织维护
 
-**检测 AI 辅助代码缺陷模式的 ESLint 插件与 CI 守护工具**
+**检测 AI 生成 JS/TS 代码缺陷的 ESLint 规则集与 CI 门禁**
 
-面向 JavaScript/TypeScript 项目的 ESLint 插件（eslint-plugin-ai-guard），基于 ESLint 原生 AST 引擎提供 18 条确定性规则，分安全、可靠性、异步稳定性、AI 模式四类，检测硬编码密钥、空 catch、浮动 Promise、缺失路由鉴权、死分支等 AI 辅助开发常见缺陷；提供 recommended/strict/security/agent 四种预设。除编辑器插件外，还提供零配置 CLI（含 changed/integrity/baseline 等命令）、GitHub Action（SARIF 2.1.0）、Claude Code hooks 与 MCP server。注意其自述不是 AI 检测器，也不替代 ESLint。
+面向 AI 辅助开发的 JavaScript/TypeScript 安全层：提供 33 条确定性 ESLint 规则（安全/可靠性/异步/AI 模式四类）与 4 个预设，附 CLI、GitHub Action（SARIF 2.1.0）与 pre-commit 门禁。检查测试削弱（跳过/删除用例、压低覆盖率）、npm/PyPI 包名真实性（防 slopsquatting）与恶意版本（经 OSV），并内置 MCP server 与 Claude Code/Cursor/Codex hooks，把发现回传给 agent。基于 AST、本地运行，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 18 条 AST 确定性规则 + 4 种预设（recommended/strict/security/agent）
-- integrity 命令检测削弱检查的变更（新增抑制、删除测试、降低配置）
-- Claude Code hooks 集成与本地 STDIO MCP server
-- GitHub Action 原生输出 SARIF 2.1.0 接入 Code Scanning
+- 33 条确定性 AST 规则，覆盖硬编码密钥、浮动 Promise、空 catch、SQL 拼接等
+- integrity 检查识别被削弱的测试、被压低的 lint/覆盖率设置与 CI 步骤删除
+- verify-deps 拦截 npm/PyPI 上不存在的包名、typosquat 与 OpenSSF 标记的恶意版本
+- 提供 9 工具的 MCP server 与 Claude Code/Cursor/Codex hooks
 
 ## 适用场景
 
-- 在编辑器与 CI 中拦截 AI 助手生成的安全隐患与异步缺陷
-- Claude Code 等 agent 编辑工作流中实时反馈 lint 结果
-- 安全审计时仅启用 security 预设扫描 6 条安全规则
+- 在 CI 中拦截 AI 助手写入的安全与异步缺陷
+- 检测 PR 中被跳过或删除的测试与降低的检查门槛
+- 阻断依赖清单中不存在或被标记为恶意的包
+- 在 agent 编码过程中实时回传问题并中断一次收尾
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/代码质量与安全
 
 ## 证据(README 行号)
 
-> L26: **AI Guard** (`eslint-plugin-ai-guard`) provides:
-> L31: - **Claude Code integration** with hooks that send findings back to Claude and block finishing once when checks wer
-> L34: It is engineered to detect reliability bugs, async hazards, security vulnerabilities, and code-scaffolding defects 
+> L7:  Deterministic AST safety layer and CI guardrails for AI-assisted JavaScript and TypeScript code.
+> L29: - **ESLint plugin** with 33 deterministic rules and 4 presets (`recommended`, `strict`, `security`, `agent`)
+> L34: - **Hooks for Claude Code, Cursor and Codex** (`ai-guard init-hooks`): findings go back to the agent as it works, a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `7f72b11c6700` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `a11ae5b1774b` · [字段定义](../../DATASET.md)*

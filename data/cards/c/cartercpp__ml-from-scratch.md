@@ -2,9 +2,9 @@
 
 ⭐ 21 · 推送 2026-12-05 · [GitHub](https://github.com/cartercpp/ml-from-scratch) · [官网](https://youtu.be/68MsbnEx7pI?is=-YDftoHjcI_u881I) · 个人维护
 
-**C++ 从零实现的机器学习算法集合索引**
+**C++ 从零实现的机器学习算法仓库索引清单**
 
-cartercpp 维护的算法清单仓库，收录其以现代 C++（C++20/23，部分 C++26）从零实现、不依赖 PyTorch/Eigen 等 ML 库的机器学习算法项目，各条目链接到独立仓库。覆盖神经网络（反向传播、VAE、GAN、JEPA、RBF 等）、分类、聚类、回归、降维、强化学习、NLP、异常检测、进化算法及比特币价格预测等应用。README 仅作索引，不含安装说明，构建要求见各子仓库。
+汇总作者 cartercpp 名下多个独立仓库的索引页，收录无外部机器学习库依赖的 C++ 算法实现，按神经网络、降维、分类、聚类、回归、强化学习、NLP、异常检测、进化算法等类别组织条目，每个链接指向独立仓库。实现为独立 C++ 项目（多为 C++20/C++23，部分使用 C++26），构建要求需查看各仓库 README。本页自身不含代码，仅提供算法清单与配套索引。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ cartercpp 维护的算法清单仓库，收录其以现代 C++（C++20/23，部�
 
 ## 能力要点
 
-- 全部实现仅用 C++ 标准库，无 PyTorch/Eigen 等外部 ML 库
-- 覆盖神经网络、聚类、回归、强化学习、进化算法等 10+ 类算法
-- 每条目链接到 github.com/cartercpp 下的独立仓库
+- 按 10 个类别组织的机器学习算法仓库索引
+- 实现不依赖 PyTorch、Eigen 等外部机器学习库
+- 涵盖神经网络、SVM、聚类、回归、DQN、注意力等算法
+- 另有数据结构、密码学等配套索引清单
 
 ## 适用场景
 
-- 查阅各算法的纯 C++ 参考实现
-- 学习算法底层原理的代码级材料
-- 按类别浏览可复用的独立 C++ 算法项目
+- 查找某个经典算法的纯 C++ 参考实现
+- 学习算法底层实现原理时对照阅读代码
+- 检索无第三方库依赖的 C++ 机器学习项目
 
 ## 场景标签
 
@@ -36,7 +37,6 @@ cartercpp 维护的算法清单仓库，收录其以现代 C++（C++20/23，部�
 
 ## 证据(README 行号)
 
-> L1: # From-Scratch Machine Learning Algorithms
 > L3: A collection of machine learning algorithms implemented from scratch in modern C++ without external ML libraries.
 > L5: Each link goes to its own repository under github.com/cartercpp.
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `99b5c8b5359c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `39699e5cedb6` · [字段定义](../../DATASET.md)*

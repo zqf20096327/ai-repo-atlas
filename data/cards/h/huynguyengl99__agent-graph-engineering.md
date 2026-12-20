@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/huynguyengl99/agent-graph-engineering) · [官网](https://huynguyengl99.github.io/series/agent-graph-engineering/) · 个人维护
 
-**面向开发者的 LLM 客服 agent 生产级参考实现**
+**LLM Agent 生产化参考实现：客服工单场景的声明式图执行**
 
-以客服工单场景演示 AI agent 生产化架构的单仓库参考实现：Django 承载业务记录、FastAPI 承载 agent、React 提供双前端。Agent 流程用 LangGraph 声明为图（可绘制、可暂停、可恢复），Pydantic AI 提供类型化工具与输出，服务边界通过生成的 OpenAPI/AsyncAPI 契约约束。不可逆操作（如退款）需人工审批并可在不同 socket 恢复；自带基于 OpenTelemetry span 的追踪与按次运行成本统计。无 API key 时可用内置脚本模型驱动全流程，just setup / just up 一键运行。README 明确列出上线前需补齐的配置、TLS、限流重试等事项。
+以客服工单场景呈现的 LLM Agent 系统参考实现，含三个服务：Django 业务后端、FastAPI Agent 服务、React 前端。Agent 流程声明为 LangGraph 图，用 Pydantic AI 提供类型化 Agent；服务边界由生成的 OpenAPI/AsyncAPI 契约约束；不可逆操作（如退款）在执行前暂停等待人工审批；每个图节点生成 span 的追踪与每 run 成本统计，可转发至 OTLP 收集器；含 evals（黄金集与级联评审）。README 明确列出部署前需自行补充的事项（TLS、密钥、迁移策略等）与已知缺口。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- LangGraph 声明式流程图：可暂停等待人工审批并在不同连接上恢复
-- OpenAPI/AsyncAPI 生成契约与 TypeScript/Python 客户端，边界类型安全
-- 每图节点一个 span、模型调用嵌套其中，含按次运行成本，可直接转发到 OTLP collector
-- 无 API key 时内置脚本模型驱动全部流程，端到端演示不需要账号
+- Agent 流程为 LangGraph 声明式图，可导出 Mermaid 并在应用内渲染
+- 不可逆工具调用在执行前暂停人工审批，审批可跨 socket/进程恢复
+- OpenAPI 与 AsyncAPI 自动生成，`just gen` 后编译器指出破坏处
+- 无 API key 时内置脚本模型驱动全流程，图/路由/审批/流式行为一致
 
 ## 适用场景
 
-- 学习 LLM agent 系统的生产化架构（流程图、人审、契约生成、追踪）
-- 以此为模板搭建带人工审批的客服或工单自动化系统
-- 了解 agent 运行如何在工作线程中持久化并在部署后存活
+- 参考它搭建需要人工审批环节的 Agent 工单/客服系统
+- 学习 LangGraph + Pydantic AI 的类型化 Agent 工程结构
+- 为 Agent 系统搭建基于生成契约的服务边界与追踪/评测
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **A support desk where an AI agent works the tickets, built as a reference for how to put one in production.**
-> L61: |`agent/`|FastAPI, LangGraph, Pydantic AI, chanx|8001|
+> L63: |`agent/`|FastAPI, LangGraph, Pydantic AI, chanx|8001|
+> L94: |**Flow as a declared graph**|Adding a capability is a node and an edge, not another condition threaded through an 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `02f3b79f2ac8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4ae901196fe0` · [字段定义](../../DATASET.md)*

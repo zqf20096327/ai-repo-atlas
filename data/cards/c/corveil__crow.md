@@ -2,9 +2,9 @@
 
 ⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/corveil/crow) · 个人维护
 
-**自托管 Web 会话管理器：并行编排多个 AI 编码 agent 与 git worktree**
+**自托管的 AI 编码 agent 并行会话管理器，基于 git worktree 与工单看板**
 
-自托管守护进程 crowd 加 Web UI：将 Claude Code、Codex、Cursor、OpenCode 等编码 agent 分别置于独立 git worktree 中并行运行，由 GitHub/GitLab/Jira 看板驱动。选取工单后自动创建 worktree、以工单为上下文启动 agent、更新看板状态并跟踪 PR 直至合并，还支持审查 PR、回应 review 意见、自动 rebase 过期分支。面向已使用编码 agent、想同时处理多个工单的开发者；需 Unix 类主机（macOS 14+/Linux）与 Swift 6 工具链从源码构建，尚无稳定版，Windows 不支持。
+Crow 由守护进程 crowd 与 Web UI 组成：为每个工单创建独立 git worktree、启动编码 agent 并以工单为上下文，跟随 PR 直到合并，期间可自动回复评审、rebase 过期分支。通过 gh/glab/acli 驱动 GitHub、GitLab 或 Jira 看板并更新工单状态。所有 UI（浏览器、Tauri 桌面窗口、CLI）作为纯客户端连接 crowd 的 WebSocket/JSON-RPC 接口。需 Unix 主机、Swift 6 工具链、tmux 与已登录的 agent CLI，目前无稳定版，官方支持源码构建安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每个 agent 会话运行在独立 git worktree，绑定 issue 与 PR 并跟踪至合并
-- 支持 Claude Code、Codex、Cursor、OpenCode、Grok Build 等多 agent 按会话选择
-- 任务后端与代码后端可分离（如 Jira 工单 + GitHub PR）
-- 内置只读 MCP server 与 crow CLI 脚本化接口
+- 每个会话独立 git worktree，多 agent 并行互不干扰
+- 从工单创建到 PR 合并的全流程跟踪与自动评审响应
+- 支持 Claude Code、Codex、Cursor、OpenCode 等 agent 按会话选择
+- 只读 MCP 服务器可让外部程序读取看板
 
 ## 适用场景
 
-- 同时推进多个工单，让每个 AI agent 在独立分支上工作互不干扰
-- 自动把 issue 状态在看板上流转并跟踪 PR 的检查、评审与合并
-- 让 agent 回应 PR 评审意见并自动 rebase 过期分支
+- 同时在多个工单上运行编码 agent 而不丢失进度
+- 让 agent 自主处理 PR 评审意见与分支 rebase
+- 以看板为中心管理 AI 编码会话的生命周期
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Crow is a self-hosted daemon and web UI for running AI coding agents — Claude Code, Codex, Cursor, OpenCode and othe
 > L5: **Why.** One coding agent in one terminal is easy. Five at once is not: each needs its own branch and checkout so th
+> L7: **Who it's for.** Developers who already work with a coding agent and want to run several tickets at once without lo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `499a620e6eed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bedd76f0e307` · [字段定义](../../DATASET.md)*

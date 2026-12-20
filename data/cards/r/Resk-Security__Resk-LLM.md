@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Resk-Security/Resk-LLM) · [官网](https://resk.fr/projects/resk-llm.html) · 组织维护
 
-**LLM 调用安全层：在输入期拦截提示注入并防护输出泄露**
+**LLM API 调用的提示注入防护中间件库**
 
-Python 库，为 LLM API 调用提供安全防护层：由 11 个检测器（直连注入、越狱、记忆投毒、目标劫持、数据渗出、Agent 间注入、TF-IDF/Qdrant/Pinecone/pgvector 向量相似度等）组成管道，在输入期扫描请求；配合 InputSanitizer、OutputValidator（PII/凭据泄露检查）与 CanaryManager（金丝雀令牌检测上下文泄露）。规则集中于可编辑的 patterns.yaml，无需改代码调整。提供 FastAPI 中间件、OpenAI 客户端包装、多轮 ConversationContext 升级检测与 CLI。基础安装仅依赖 pyyaml；含 LLM Guard 归档后的兼容迁移层。给需要为 LLM 应用接入安全扫描的开发者使用。
+Python 库，为 LLM API 调用提供安全层：输入时运行 11 类检测器（直接注入、越狱、记忆投毒、目标劫持、数据外泄等），并做输出验证、金丝雀令牌泄漏检测与多轮对话升级追踪。规则集中在可编辑的 patterns.yaml。基础安装仅依赖 pyyaml，可选安装 OpenAI 包装器与 FastAPI 中间件扩展；另提供与已归档的 LLM Guard 兼容的迁移 shim 和 CLI 扫描命令。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python 库，为 LLM API 调用提供安全防护层：由 11 个检测器（直
 
 ## 能力要点
 
-- 11 个检测器在输入期运行，含注入/越狱/记忆投毒/数据渗出等专项检测
-- 规则集中于用户可编辑的 patterns.yaml，无需改代码
-- Canary 金丝雀令牌检测上下文泄露，OutputValidator 检查 PII/凭据
-- FastAPI 中间件、OpenAI 包装器与 LLM Guard scan_prompt/scan_output 兼容层
+- 输入时运行 11 类专用检测器（模式、行为、语义、结构）
+- 规则集中于可编辑的 patterns.yaml，无需改代码
+- 提供 FastAPI 中间件与 OpenAI 客户端包装集成
+- 为已归档的 LLM Guard 提供同签名兼容层
 
 ## 适用场景
 
-- 为 LLM API 服务加上中间件，拦截提示注入与越狱攻击
-- 从已归档的 LLM Guard 迁移现有扫描器配置
-- 检测响应中的 PII 与凭据泄露并做泄露取证
+- 为 LLM API 服务加上提示注入防护中间件
+- 在用户输入到达模型前拦截注入与越狱尝试
+- 从 LLM Guard 迁移扫描器接口
+- 通过金丝雀令牌检测上下文数据泄漏
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Python 库，为 LLM API 调用提供安全防护层：由 11 个检测器（直
 ## 证据(README 行号)
 
 > L3: > Stops prompt injections before they reach your LLM — in one line.
-> L42: That's it. Add a middleware and every request to your API is scanned:
+> L69: Most LLM security tools inspect prompts with keyword filters or moderate outputs **after** generation — too late. R
 > L91: - **Integrations**: FastAPI middleware, OpenAI client wrapper, resk-logits generation-time shadow ban, multi-turn `
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d5683931a2c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cc6496f471c8` · [字段定义](../../DATASET.md)*

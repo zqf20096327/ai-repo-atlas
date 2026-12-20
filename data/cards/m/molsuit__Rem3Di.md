@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/molsuit/Rem3Di) · [官网](https://arxiv.org/abs/2607.19977) · 组织维护
 
-**从原子级基础模型学习平滑手性 3D 分子表示的研究库**
+**面向科研人员的 3D 分子表示学习库**
 
-Rem3Di 是基于等变原子间基础模型（MACE）学习平滑、手性 3D 分子表示的 Python 库，面向计算化学与材料科学研究者。提供 CPU 与 CUDA 两种安装通道，数据集以 zarr 数组存储以支持超出内存规模的多线程读取；包含数据集生成管线（构象采样、弛豫、MACE 描述符计算）、去噪预训练脚本与下游回归头训练流程。配套论文首发于 NeurIPS 2025 Workshop on Symmetry and Geometry in Neural Representations。要求 Python >=3.12。
+Rem3Di 从等变原子基础模型（MACE）学习平滑、含手性的 3D 分子表示与描述符。提供数据集准备（prepare/select 脚本、统一 dataset.yaml/parquet/atp 格式）、预训练（支持 Slurm 提交至 H200/B200 或本地运行）、基准评估与描述符空间分析流程。以 Python 包发布，要求 Python >=3.12，文档站含安装、快速入门、下游训练等章节。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Rem3Di 是基于等变原子间基础模型（MACE）学习平滑、手性 3D �
 
 ## 能力要点
 
-- 从 MACE 等变基础模型提取分子描述符
-- zarr 数组支撑超出内存的数据集多线程读取
-- 批量数据集生成管线（构象采样/弛豫/描述符计算）
-- 去噪预训练与下游回归训练脚本
+- 从等变原子基础模型学习平滑、含手性的 3D 分子表示
+- 统一数据集格式（memory-mapped structures.atp，微秒级单结构读取）
+- 提供预训练、下游 head 训练与描述符空间分析完整流程
+- 可选 cuEquivariance GPU 内核与 W&B 训练日志
 
 ## 适用场景
 
-- 为分子性质预测生成 3D 表示/描述符
-- 在 Geom Drugs 等数据集上训练下游回归模型
-- 从 SMILES 或 ASE 原子结构批量构建嵌入数据集
+- 为量子化学/材料科学基准生成分子描述符
+- 在自有语料上预训练 3D 分子表示模型
+- 在预训练 checkpoint 上运行基准评估与化学空间导出
 
 ## 场景标签
 
- · 领域:计算化学/材料科学
+`科研工具` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Rem3Di: REpresentation learning for Molecules with 3D Information
 > L3:  Learning smooth, chiral 3D molecular representations from equivariant atomistic foundation models
-> L28: uv pip install "remedi[cpu]"    # PyTorch + MACE, CPU descriptors
+> L28: uv pip install remedi                     # PyTorch + MACE, descriptors on CPU or GPU
+> L72: 2. Submit it to DAIS: `uv run python scripts/submit_job.py <training_config.yaml> --time 06:00:00`. Each config is 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `88ee4644d780` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `10e8da13917f` · [字段定义](../../DATASET.md)*

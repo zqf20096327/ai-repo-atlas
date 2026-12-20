@@ -1,10 +1,10 @@
 # Big-Dao/dsh-plugin-wsl-env
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护 · 中文 README
 
-**让 DeepSeek Harness 桌面会话在 WSL 发行版内执行的插件**
+**DSH 桌面编码代理的 WSL 插件：命令与文件在发行版内执行**
 
-面向 Windows 上 DeepSeek Harness 桌面应用的插件：将 WSL 2 发行版作为执行环境，命令与文件操作经驻留 distro 的 agent（systemd user scope + bubblewrap 沙箱）运行，GUI 与模型调用留在 Windows，两者通过 stdio 管道连接；不安装服务、不开端口。提供 read-only/workspace-write/danger-full-access 三档权限，无 bubblewrap 时受限命令直接失败。安装经应用内 Plugins 页完成，开发需 Node ^22.19.0 || >=24.0.0 与 pnpm。
+面向 Windows 上使用 DeepSeek Harness（DSH）桌面应用的开发者：插件将 shell 命令、文件读写与 GUI 终端路由进 WSL 2 发行版，UI 与模型调用留在 Windows，经单一 wsl.exe stdio 管道通信，不安装守护进程、不开监听端口。在发行版内用 bubblewrap + systemd 用户作用域实现内核级沙箱，支持 denyReads 隐藏 .ssh/.env、socket/网络隔离及三种权限模式；提供侧边栏 Policy Card 与 /wsl-doctor 一键诊断。限制：需 DSH ≥0.3.0-rc.1、WSL 2 与至少一个发行版；缺 bubblewrap 时 fail-closed。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 命令在 distro 登录 shell 运行，PATH/nvm/cargo/pyenv 等环境生效
-- bubblewrap 沙箱三档权限，缺 bwrap 时命令不降级运行
-- GUI 集成：目录选择器列出 distro，终端在 distro 内打开
-- 提供 /wsl-doctor 诊断命令输出 ready/blocked 判定
+- 命令与文件在发行版 ext4 内原生执行，避免 9p 跨界开销
+- 发行版内 bubblewrap 沙箱与 denyReads 凭据隐藏，不可用时 fail-closed
+- 零守护进程、零开放端口，单一 stdio 管道通信
+- 侧边栏 Policy Card 可视化配置沙箱策略并一键安装 bubblewrap
 
 ## 适用场景
 
-- 在 Windows 桌面应用中直接操作 WSL 内的项目文件与命令
-- 需要 POSIX 环境（nvm/pyenv 等）且命令须沙箱化
-- 一个会话同时覆盖 Windows 与 WSL 文件夹
+- 在 Windows 上用 DSH 桌面应用开发 WSL 2 中的代码仓库
+- 需要编码代理在 Linux 登录 shell 中受限沙箱执行命令
+- 单一桌面进程同时操作 Windows 与 WSL 文件夹
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/编码代理执行环境
 
 ## 证据(README 行号)
 
-> L9: Turns a WSL 2 distro into the execution environment of a DeepSeek Harness desktop session: commands, files and the t
-> L95: Commands and file operations go through a resident agent in the distro (systemd user scope + `bubblewrap` profile).
+> L5: **Run the Windows DeepSeek Harness desktop app natively inside WSL 2** — commands, files, and the GUI terminal execu
+> L24: - **In-distro kernel sandboxing & credential hiding**: confined sessions run under `bubblewrap` + a `systemd` user 
+> L67: |DSH `>= 0.3.0-rc.1`|npm `latest` is `0.3.0-rc.3` (checked 2026-12-18), which satisfies the floor; a `dsh --version
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `9b9c1c34e3e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d6b27df8946a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sametkabay/agent-arena) · [官网](https://sametkabay.github.io/agent-arena/) · 个人维护
 
-**浏览器端多智能体 3D 沙盒：在地图上放置 LLM 角色并对话**
+**浏览器内多智能体 3D 沙盒：投放 LLM 人设并与之对话**
 
-纯浏览器运行的多智能体可视化沙盒：在办公室、森林或太空等 3D 地图上生成 LLM 驱动的角色，支持私聊、共享竞技场广播、@提及与可调频率的闲聊（气泡形式），点击/右键可选中或移动角色。内置全屏地图编辑器（.aamf.json 导入导出）与 YAML 配置体系（提示模板、角色、角色预设、地图）。接入 OpenAI、Gemini、Claude、Ollama 或任意 OpenAI 兼容网关，无自建后端，API key 存于 localStorage。需 Node.js 20+ 与 WebGL2 浏览器本地运行，自述为 v0.1.0 早期预览版。
+纯前端单页应用（Vite + React 19 + Three.js），无需后端：在 3D 地图上放置带 persona、模型与技能的智能体，支持点击对话、多智能体轮换聊天（带发言间隔与轮次预算控制）、地图编辑器与自定义 glTF/GLB 模型导入。API key 存于 localStorage，浏览器直连模型端点；对话轮换、提示词与配置均为 YAML/JSON 可改。GitHub Pages 提供在线 demo，本地需 Node.js 20+ 与 WebGL2 浏览器；本地 dev 模式含 Ollama 等本地服务代理。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 3D 地图上的 LLM 角色：私聊、竞技场广播、@提及、闲聊循环
-- 内置全屏地图编辑器，.aamf.json 导入导出
-- 支持 OpenAI / Gemini / Claude / Ollama / 自定义 OpenAI 兼容网关，无后端、key 存 localStorage
-- YAML 配置提示模板、角色与地图，无需重新部署即可实验
+- 100% 浏览器运行，无后端、无注册，key 留在 localStorage
+- 多智能体共享聊天：5 秒间隔、6 轮上限的对话预算机制
+- 地图编辑器支持导入 .glb/.gltf 自定义模型与分区、灯光编辑
+- UI 与内置内容支持 10 种语言，可安装为 PWA
 
 ## 适用场景
 
-- 可视化原型验证 agent 人设与提示词
-- 搭建小型多智能体场景并观察其互动
-- 在同一界面并排对比不同 LLM 提供商的表现
-- 探索带空间感的 agent UX 交互沙盒
+- 直观观察多个 LLM 智能体在共享场景中的轮流对话
+- 用自己的 API key 在浏览器里试验不同模型的人设表现
+- 编辑 3D 地图并导入自己的模型搭建智能体场景
 
 ## 场景标签
 
-`多智能体` `提示工程` · 领域:Agent 开发
+`多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Agent Arena is an open-source, browser-native multi-agent playground.** You place LLM-powered characters on a 3D m
-> L121: Use it to prototype agent personas, stage small multi-agent scenes, compare LLM providers side by side, or explore
+> L6: An open-source, browser-only playground for multi-agent chat. Bring your own model: no backend, no sign-up.
+> L101: Agent Arena is a single-page Vite + React 19 app. The 3D scene is Three.js through React Three Fiber, state lives 
+> L116: - **One provider entry point.** `chatCompletion()` sends Gemini and Claude to their own adapters; OpenAI, Ollama a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e37a922062f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `194d0bd43d23` · [字段定义](../../DATASET.md)*

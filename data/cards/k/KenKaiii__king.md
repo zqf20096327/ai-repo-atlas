@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/king) · [官网](https://www.kenkais.com) · 个人维护
 
-**电商卖家的桌面创作工具：生成产品图并管理店铺与广告**
+**电商卖家的桌面端创意工具：生成商品图并管理店铺与广告**
 
-面向电商卖家的 Mac/Windows 桌面应用，基于 Electron + React 构建。核心功能：以卖家自己的产品参考图生成不同角度与场景的产品图（调用 fal.ai 的 nano-banana-2 / nano-banana-2/edit 模型）、160+ 分类提示词库、产品与人物素材库、以及 Shopify/Amazon/Shopee 数据接入和 Facebook Ads、Google Ads、TikTok Shop 仪表盘。数据存储在本机，API key 存于系统钥匙串。需自备 fal.ai API key，图像生成调用云端。
+面向电商卖家的桌面应用，整合三类工作流：用参考图生成商品图（基于 fal.ai 的 nano-banana-2 系列）、管理店铺（Shopify/Amazon/Shopee 连接）、查看广告面板（Facebook/Google Ads、TikTok Shop）。内置 160+ 分类提示词库、SKU 商品库与人物角色库以保持生成一致性；数据本地存储，API 密钥存于系统钥匙串。提供 Mac（Apple Silicon/Intel）与 Windows 安装包，开发者可从源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于参考图生成多角度/多比例产品图（7 种宽高比）
-- 160+ 提示词库，11 个品类，按使用频率排序
-- 产品/人物素材库与 API key 钥匙串管理
-- 内置 Facebook Ads、Google Ads、TikTok Shop、Shopee 仪表盘
+- 以参考图生成多角度商品图，覆盖 1:1、4:5、9:16 等平台格式
+- 160+ 提示词库按 11 个品类组织并按使用频率排序
+- Shopify/Amazon/Shopee 连接与 Facebook/Google Ads、TikTok Shop 面板
+- 数据本地存储，API 密钥存于 OS keychain
 
 ## 适用场景
 
-- 电商卖家批量生成各平台规格的产品图与广告素材
-- 统一管理产品素材、提示词与店铺/广告账号
-- 用同一人物形象规模化生成一致性产品图
+- 批量生成不同角度与场景的商品图用于上新与广告
+- 在一个应用内查看多个店铺与广告平台的数据
+- 维护 SKU 与模特角色库以批量产出一致风格的素材
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L36: Upload your actual product. King uses it as visual reference and generates new shots — different angles, scenes, li
-> L38: Runs on fal.ai's nano-banana-2 and nano-banana-2/edit. Fast, sharp, actually looks like your product.
-> L100: - Image generation calls go to fal.ai (that's how it works)
+> L13: **King** is where e-commerce sellers generate product shots, run their stores, and manage their ads — all in one de
+> L44: Runs on fal.ai's nano-banana-2 and nano-banana-2/edit. Fast, sharp, actually looks like your product.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c6f271cef9a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c5c47c60aca5` · [字段定义](../../DATASET.md)*

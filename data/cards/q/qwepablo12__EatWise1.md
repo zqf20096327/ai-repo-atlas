@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · 推送 2026-11-02 · [GitHub](https://github.com/qwepablo12/EatWise1) · 个人维护
 
-**AI 文本解析的卡路里/宏量营养追踪应用**
+**面向运动员的 AI 卡路里与宏量营养追踪应用**
 
-面向运动员的卡路里与宏量营养追踪应用，定位为"Nutrition OS"。用户以自由文本输入所吃食物（如"3 个水煮蛋和 100g 鸡胸肉"），由 Google Gemini 2.5 Flash API（结构化输出）解析并计算热量、蛋白质、脂肪与碳水。数据通过 Supabase 云端同步。提供游戏化的每日任务系统与剩余热量仪表盘。技术栈为 React Native (Expo)，README 提供Android APK，iOS 未见安装说明。
+基于 React Native (Expo) 与 Supabase 后端的卡路里与宏量营养追踪应用。用户以自由文本输入所吃食物，由 Gemini 2.5 Flash 通过结构化输出解析出卡路里、蛋白质、脂肪与碳水数值，数据同步至 Supabase 云存储。附加机制包括游戏化的每日任务系统与聚焦剩余卡路里额度的仪表盘；UI 采用终端/新粗野主义风格，提供 Android APK。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 自由文本输入由 Gemini 2.5 Flash 结构化输出解析营养数据
-- 每日任务系统追踪宏量目标（如 >100g 蛋白质）
-- Supabase 云端同步
-- 基于 React Native (Expo) 构建
+- 自由文本输入由 Gemini 2.5 Flash 结构化输出解析出四大营养数值
+- Supabase 云存储同步自定义宏量指标
+- 游戏化每日任务系统与剩余额度仪表盘
+- 提供 Android APK 安装包
 
 ## 适用场景
 
-- 运动员用一句话记录饮食并获得营养分解
-- 追踪每日宏量营养目标完成情况
-- 查看剩余热量额度
+- 运动员记录每日饮食并追踪蛋白质等摄入目标
+- 免手动查找食物营养表的快速录入
+- 按剩余卡路里额度安排每日饮食
 
 ## 场景标签
 
- · 领域:健康/饮食追踪
+ · 领域:健康/生活方式应用
 
 ## 证据(README 行号)
 
+> L3: EatWise is a calorie and macro tracker that acts as a dedicated **"Nutrition OS"** for athletes. Instead of complex 
 > L9: * **AI Engine:** Google Gemini 2.5 Flash API (Structured Outputs)
 > L14: * **AI Cognitive Parser:** Just type what you ate (e.g., *"3 boiled eggs and 100g chicken breast"*), and the AI aut
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f2aefcf0d751` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5a846d19df6b` · [字段定义](../../DATASET.md)*

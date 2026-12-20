@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/paolo-perrone/agent-harness) · 个人维护
 
-**五层 agent harness 可运行示例：演示各层防护及其阻止的故障**
+**用五层可运行示例讲解 agent harness 护栏的教程仓库**
 
-一篇《Agent Harness 完全指南》的配套代码库：以五个层次（执行边界、沙箱、记忆持久化、验证循环、上下文管道）分别演示开启与关闭防护时同一 agent 的行为差异。模型由脚本替身代替，所有示例无需 API key、无依赖即可用 Python 3.8+ 运行。另提供可复制到自有项目的单文件 harness.py，含 allowlist、read_only、dry_run 等组件；README 列出六类常见陷阱与自查清单。
+配套《The Complete Guide to Agent Harnesses》的代码教程：按执行边界、沙箱、记忆持久化、验证循环、上下文管道五层组织，每层提供护栏开启与关闭两种可运行脚本，模型由脚本化替身（约 40 行的 fake_agent）替代，全部示例无需 API key 且差异可复现。附带 run_all.py 与 test_harness.py 断言每个差异，harness.py 单文件可复制到自己项目中包装 execute；另有 n8n 中用 gpt-4.1 重跑失败 1 的 60 次运行记录。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 五层防护，每层提供 guard 开/关对照的可运行脚本
-- 无 API key、无依赖，模型由确定性脚本替身代替
-- test_harness.py 双向断言：故障脚本仍失败、防护脚本仍阻止
-- 单文件 harness.py 可复制进自有 agent 循环，支持同步/异步
+- 五层护栏各有开启/关闭对照脚本，差异可由 test_harness.py 断言
+- 脚本化模型替身使全部示例在无 API key 下可复现
+- harness.py 单文件、零依赖，可复制到自有 agent 项目
+- n8n + gpt-4.1 上 60 次真实模型运行的失败 1 复现数据
 
 ## 适用场景
 
-- 学习 agent harness 各层防护机制并本地复现故障/防护对照
-- 为自己的 agent 循环加入执行边界、路径/网络白名单等确定性防护
-- 按清单审计现有 agent 设置中哪些规则由代码而非 prompt 执行
+- 学习 agent harness 各层护栏及其防止的失败模式
+- 把 harness.py 复制进自己的 agent 循环加执行边界
+- 在不花 provider 费用的情况下做确定性 harness 测试
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: Companion to The Complete Guide to Agent Harnesses (With Code).
+> L8: > Every demo here runs on stock Python with nothing installed. The model is a scripted
 > L14: This repo ships five layers. For each one you can run the layer with its guard on,
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `872078feb7e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `276d7d3acfe3` · [字段定义](../../DATASET.md)*

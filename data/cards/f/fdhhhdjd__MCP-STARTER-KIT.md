@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/fdhhhdjd/MCP-STARTER-KIT) · [官网](https://codewebkhongkho.com) · 个人维护
 
-**为任意项目脚手架安全 MCP 服务器的 TypeScript 模板套件**
+**为任意项目搭建安全 MCP 服务器的 TypeScript 脚手架**
 
-面向开发者的 MCP 服务器脚手架：把 Claude、ChatGPT 等 AI agent 通过 URL + API key 接到用户自己的后端 API，每个 tool 映射一个后端端点。提供 Streamable HTTP 与 stdio 两种传输，以及带 PKCE 的无状态 OAuth 2.0；内置多项安全配置：初始化时校验 key、会话上限与空闲 TTL 清理、按 IP 限流、SSRF 跨主机阻断、stderr 审计与密钥脱敏、非 root Dockerfile。默认只读，写操作需显式添加 scope。使用流程为填写 feature.md 或运行 SKILL.md 引导，再从 templates/ 生成代码，npm install && npm run build 后经 TLS 反代部署。
+MCP Starter Kit 是一个项目无关的脚手架，用于为任意后端 API 生成安全的 MCP（Model Context Protocol）服务器，使 Claude、ChatGPT 等客户端与自有代理能通过 URL + API key 连接后端。每个工具映射一个端点，按请求验证 API key（60 秒缓存）并配 scopes。支持 Streamable HTTP 与 stdio 两种传输、无状态 OAuth 2.0（PKCE）、MCP Skills 扩展（SEP-2640），内置速率限制、Origin 校验、SSRF 防护等安全加固。通过 npm 构建与冒烟测试，Dockerfile 供部署。使用前需自行填写项目配置与工具清单并适配模板代码。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Streamable HTTP 与 stdio 双传输，兼容 Claude Desktop/Web、ChatGPT、OpenAI API 客户端
-- 无状态 OAuth 2.0（PKCE S256）与 header-key 认证并行
-- 内置安全加固：initialize 时验 key、会话上限/TTL、限流、SSRF 阻断、审计脱敏
-- 默认只读，写 scope 需显式添加
+- 项目无关脚手架：填项目名、后端 URL 与工具清单即可生成 MCP 服务器
+- Streamable HTTP + stdio 双传输，兼容协议 2026-07-28 与 2025 时代客户端
+- 无状态 OAuth 2.0（PKCE S256）+ 每请求 API key 验证与 scopes
+- 支持 MCP Skills 扩展（SEP-2640），随服务器分发 SKILL.md 使用指南
 
 ## 适用场景
 
-- 给我的后端 API 快速搭一个可供 AI agent 安全调用的 MCP 服务器
-- 让 ChatGPT/Claude 通过 OAuth 连接我的内部服务
-- 按模板生成带认证与限流的 MCP 工具服务并部署上线
+- 让 Claude Desktop/Web 或 ChatGPT 通过 MCP 调用自己的后端 API
+- 为已有 API-key 体系的项目快速搭建安全 MCP 层
+- 将内部工具以只读 MCP 工具形式暴露给 AI 代理
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:LLM 基础设施/MCP
 
 ## 证据(README 行号)
 
-> L15: **MCP Starter Kit** scaffolds a **secure, online MCP (Model Context Protocol) server**
-> L21: AI agent ──MCP (Streamable HTTP / stdio / OAuth)──▶ <project>-mcp ──REST + Bearer key──▶ Your backend
+> L17: **MCP Starter Kit** scaffolds a **secure, online MCP (Model Context Protocol) server**
+> L19: (Claude Desktop/Web, ChatGPT, or your own agent) and your backend API — each *tool*
+> L31: - **MCP TypeScript SDK v2** — serves protocol **2026-07-28** (stateless, `server/discover`) and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `8e0b952de776` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8f8d66c78df5` · [字段定义](../../DATASET.md)*

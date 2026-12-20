@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/m-zenker/ha-energy-forecast) · 个人维护
 
-**Home Assistant 用电预测应用：48 小时家庭耗电 ML 预报**
+**Home Assistant 电耗预测应用：基于自家用电数据预测 48 小时用电**
 
-运行于 AppDaemon 4.x 的 Home Assistant 应用，基于用户自有电网累计用电数据与本地天气训练两阶段机器学习模型（LightGBM，缺失时回退 scikit-learn GBR），逐小时更新未来 48 小时用电预测并带校准预测区间。包含 SHAP 特征解释、异常用电检测、滚动 MAE、热泵/热水意图建模、用电日模式聚类，以及可叠加电器运行计划的 what-if 场景 API。需要累计 kWh 传感器（total_increasing）、经纬度配置，无回填时需积累 48 小时数据才产出预测，2-4 周后精度提升。树莓派 armv7 需移除 lightgbm 自动回退。
+运行于 AppDaemon 的 Home Assistant 应用，用 LightGBM（无编译环境自动回退 scikit-learn GBR）在用户自有的电网购入电量历史与本地天气上训练，输出逐小时 48 小时预测及 80% 预测区间。机制包括两阶段模型（日模式聚类基线+小时级微调）、热泵/热水物理特征、SHAP 特征解释、异常用电检测、EV 充电剔除与 What-If 场景 API。要求智能电表 total_increasing kWh 传感器、HA 2023.x+ 与 AppDaemon 4.x；历史不足 48 小时需回填，2–4 周后精度提升。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 两阶段模型：日模式聚类先验 + 逐时天气/滞后特征微调
-- 48 小时逐时预测，含校准 80% 预测区间与滚动 MAE
-- Scenario API 可叠加电器运行计划做 what-if 计算
-- SHAP 特征重要度与自然语言解释输出到 HA 传感器
+- 两阶段模型：日模式聚类基线+基于实时天气与滞后特征的小时级微调
+- LightGBM 主模型，armv7 树莓派自动回退 scikit-learn
+- SHAP 特征重要性叙事与滚动 MAE 精度传感器
+- What-If 场景 API：模拟在指定时段运行电器的电量增量
 
 ## 适用场景
 
-- 预测未来 48 小时家庭用电以规划电动车充电时段
-- 对比实际用电检测异常耗电
-- 模拟在不同时段运行洗碗机等电器对用电的影响
+- 提前规划电动车充电时段
+- 预测每日电费、避免账单意外
+- 检测家中异常用电（偏离预测超 σ）
+- 评估晚上 22 点洗碗机的用电影响
 
 ## 场景标签
 
- · 领域:家庭自动化/能源预测
+ · 领域:智能家居/能源管理
 
 ## 证据(README 行号)
 
 > L8: Plan EV charging, avoid bill surprises, and know your daily energy use before the day starts — using a two-stage mac
-> L78: - **LightGBM with scikit-learn GBR fallback** — works on any hardware including armv7 Raspberry Pi (automatic fallb
+> L13: - Trains entirely on *your* historical grid-import data — no generic model, no cloud dependency
+> L78: - **48-hour hourly forecast** — trained on your own consumption history, not generic averages
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `e76edb52d381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c4b359e4669d` · [字段定义](../../DATASET.md)*

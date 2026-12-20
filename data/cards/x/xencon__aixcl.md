@@ -1,10 +1,10 @@
 # xencon/aixcl
 
-⭐ 20 · Shell · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/xencon/aixcl) · [官网](https://www.xenithconsulting.com/) · 个人维护
+⭐ 20 · Shell · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/xencon/aixcl) · [官网](https://www.xenithconsulting.com/) · 组织维护
 
-**自托管本地 LLM 的 Agentic SDLC 平台**
+**本地运行 LLM 的自托管 SDLC 平台：安全栈+推理+监控一体**
 
-面向开发者与团队的本地优先开发平台：以 rootless Podman（或 Docker）为容器引擎，通过 ./aixcl CLI 初始化并启动完整服务栈，包含 Ollama 本地推理、Open WebUI、HashiCorp Vault 密钥管理、pgAdmin、Grafana/Prometheus/Loki 监控。强制要求 GPG 签名提交，Vault 用 GPG 密钥加密 unseal key 与 root token，每次重启需手动 unseal。支持从 Git URL 安装自有应用或脚手架创建，提供模型添加、凭据轮换、日志查看等命令。最低要求 Linux、4 核 CPU、8 GB 内存。
+以 CLI 驱动的容器化自托管平台：一键初始化并启动由 Ollama（推理 API）、Open WebUI、HashiCorp Vault、PostgreSQL、pgAdmin、Grafana、Prometheus、Loki、Alertmanager 组成的本地栈，用于在本地运行 LLM 并支撑应用开发流程。强制安全机制包括 rootless Podman、GPG 签名提交、Vault 动态密钥与轮换、PostgreSQL SSL 与主机防火墙；支持 BYO 应用框架（从 Git URL 安装/脚手架应用）。要求 Linux（Ubuntu 22.04+）、Podman 或 Docker、GPG 2.2+，最低 4 核/8GB/32GB 磁盘；栈默认不装模型，需自行选择下载。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- ./aixcl CLI 一键 init/start 本地 LLM 服务栈
-- Ollama 本地推理 API（localhost:11434）与 Open WebUI
-- HashiCorp Vault 动态密钥管理与自动轮换，GPG 签名提交强制
-- rootless Podman 无特权容器运行
+- ./aixcl CLI 一键初始化/启动含 Ollama、Open WebUI、Vault、监控的全栈
+- 强制安全机制：rootless Podman、GPG 签名提交、Vault 动态密钥自动轮换
+- OpenAI 兼容推理 API（localhost:11434/v1/chat/completions）与模型管理命令
+- BYO 应用框架：从 Git URL 安装、脚手架或管理已有应用
 
 ## 适用场景
 
-- 团队自托管一套带密钥管理与监控的本地 LLM 开发环境
-- 在离线/本地优先环境下运行 Agentic SDLC 工作流
-- 通过 BYO 应用框架把已有项目接入本地 AI 基础设施
+- 在本地/内网环境搭建带密钥管理的自托管 LLM 开发栈
+- 通过 Open WebUI 与本地模型交互测试推理
+- 部署自己的应用并接入本地 LLM API
+- 用 Grafana/Prometheus 监控栈运行状态
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`推理引擎` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **Agentic SDLC. Bring your own app or create it from scratch.**
 > L5: Run Large Language Models locally with HashiCorp Vault, GPG-signed commits, and rootless Podman.
+> L191: |Ollama API|http://localhost:11434|No auth (localhost only)|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `46a25dfbc50b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d6f45c41008a` · [字段定义](../../DATASET.md)*

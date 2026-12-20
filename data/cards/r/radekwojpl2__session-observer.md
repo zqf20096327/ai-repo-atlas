@@ -1,10 +1,10 @@
 # radekwojpl2/session-observer
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护
 
-**Claude Code 用户的会话实时可视化仪表盘插件**
+**为 AI 编码 agent 提供本地实时仪表盘监控**
 
-以 Claude Code 插件形式运行的本地观测面板：通过 33 个异步钩子捕获会话事件写入 JSONL 日志，服务器经 SSE 推送到本地浏览器页面，展示提示、工具调用（含耗时）、子代理分支、MCP 调用、权限请求、上下文压缩、模型切换与逐会话 token 用量等；提供路线图、聊天、上下文全文等视图，支持 10 种界面语言。纯 Node.js（18+）零依赖实现，服务只绑定 127.0.0.1，不联网上传数据。
+一个本地运行的仪表盘，聚合观察 Claude Code、Codex、OpenCode、pi 和 omp 五种编码 agent 的会话：实时展示提示词、工具调用、模型步骤、子代理、上下文占用与失败情况，提供会话对比、按模型/项目统计费用与 token、Analyze 视图让 agent 复盘会话并生成报告。通过 npx 安装为各 agent 的插件/钩子，数据仅存于本机，服务器只监听 127.0.0.1。需要 Node.js 18+，界面支持 10 种语言。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 33 个异步钩子捕获 Claude Code 全部钩子事件，零依赖纯 Node.js 实现
-- 路线视图以地铁线形式呈现 turn 与子代理的分支合并
-- Context 视图从 transcript 完整还原系统提示、指令文件与每条消息
-- 服务仅绑定 127.0.0.1，事件先落 JSONL，面板关闭不丢数据
+- 一个仪表盘同时观察 5 种编码 agent 的会话与工具调用
+- 按天/agent/模型/项目统计费用与 token 用量
+- Route 视图追踪一次回合中的工具调用与并行子代理
+- 数据仅存本地，服务器只监听 127.0.0.1
 
 ## 适用场景
 
-- 调试或复盘 Claude Code 会话中每一步工具调用与返回
-- 观察子代理并行任务的分支与执行路径
-- 查看会话上下文占用与逐 turn 的 token 用量
+- 监控长时间运行的编码 agent 任务并及时响应权限请求
+- 对比不同模型或多个会话的表现与费用
+- 分析会话上下文占用以优化提示与工具使用
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: # Session Observer — a Claude Code plugin
-> L90: Claude Code ──(33 async hooks)──▶ scripts/hook.js ──▶ ~/.claude/session-observer/events.jsonl
+> L5: **One local dashboard for Claude Code, Codex, OpenCode, pi and omp.** Follow prompts, tool calls, model steps, subag
+> L83: - **Analyze**: an agent reviews a session and sends back a report
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `3b97bc424c1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ff4ecb402694` · [字段定义](../../DATASET.md)*

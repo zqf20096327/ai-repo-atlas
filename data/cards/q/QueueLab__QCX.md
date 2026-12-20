@@ -1,10 +1,10 @@
 # QueueLab/QCX
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QueueLab/QCX) · [官网](https://www.core.queue.cx) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QueueLab/QCX) · [官网](https://www.core.queue.cx) · 组织维护 · 中文 README
 
-**面向情报分析师的行星 Copilot：对话式地理空间智能平台**
+**面向情报分析人员的对话式地理空间智能平台**
 
-基于 Next.js 构建的云优化地理空间智能平台，提供对话式 Planetary Copilot：通过 Vercel AI SDK 在 xAI Grok、Google Gemini、AWS Bedrock、OpenAI 间按 key 配置路由请求，支持视觉任务自动切换视觉模型。集成 Mapbox 地图交互、SkyFi 卫星影像（OAuth 2.1+PKCE）、AlphaEarth Foundations 卫星嵌入 API（GCS 范围请求取单像素）、Tavily 实时新闻检索与反向地理编码。采用 Clerk+Supabase 双写同步与行级安全。以 Bun 为包管理器与运行时，提供 Docker Compose 与 Google Cloud Build 部署路径。
+基于 Next.js 与 Mapbox GL 构建的行星副驾驶/地理空间智能平台：用户可通过多轮对话查询坐标、搜索 SkyFi 卫星影像、访问 Google AlphaEarth 64 维时序卫星嵌入（2017-2024，10m 分辨率）、获取时区上下文与位置新闻，并由 Agent 直接操作地图工具。模型请求按任务在 xAI、Gemini、AWS Bedrock、OpenAI 间路由，视觉载荷自动转给视觉模型。要求配置多个外部 API 密钥（SkyFi、Tavily、GCP 等），采用 CC BY-NC 4.0 或 Apache 2.0 双许可。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 多模型统一路由（xAI Grok / Gemini / Bedrock / OpenAI），视觉任务自动切换视觉模型
-- SkyFi 卫星影像任务下单：OAuth 2.1+PKCE、防误扣费的 dry-run 与幂等键
-- AlphaEarth 64 维时序卫星嵌入：GCS 范围请求仅取所需单像素
-- Clerk-Supabase 双写一致性与 8 表行级安全控制
+- 对话式 Agent 直接操作地图：平移、查询坐标、检查位置
+- SkyFi 卫星影像 OAuth 2.1 认证与 WKT 多边形 AOI 查询
+- AlphaEarth 卫星嵌入的 GCS 范围请求与反量化读取
+- 模型请求在 xAI/Gemini/Bedrock/OpenAI 间按配置路由
 
 ## 适用场景
 
-- 情报分析师通过对话查询卫星影像并关联本地时间与近期新闻
-- 研究者按坐标获取全年多传感器卫星嵌入（2017-2024）
-- 下载指定区域观测与影像的综合报告
+- 通过对话检索并分析指定区域的卫星影像
+- 将卫星观测异常与近一周当地新闻关联分析
+- 按坐标获取年度多传感器时序嵌入数据
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L15: **Quality Computer Experience (QCX)** is a production-ready, cloud-optimized **Planetary Copilot and Geospatial Int
+> L19: ### 1. Planetary Copilot (Generative AI/UI)
 > L21: - **Unified Provider Routing**: Seamlessly shifts requests between xAI (Grok-3-mini, Grok-2-vision), Google Gemini 
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `3864f5149da4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `66bcd5786fdd` · [字段定义](../../DATASET.md)*

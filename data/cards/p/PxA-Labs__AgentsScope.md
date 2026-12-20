@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/PxA-Labs/AgentsScope) · 组织维护
 
-**自托管多智能体 AI 管线的可观测性仪表盘**
+**自托管的多智能体流水线可观测性仪表盘**
 
-面向多智能体 AI 管线开发者的开源自托管可观测性工具：在 Python 代码中加入两行回调（AgentScopeCallback），即可在本地仪表盘查看实时事件流、Agent 调用 DAG 图、token 用量与成本估算、事件详情与历史会话。架构为 Python SDK 经 WebSocket 连接 FastAPI 服务端（SQLite 默认/可选 PostgreSQL），Next.js 前端展示。通过 docker compose 一键启动；官方声明主要面向本地开发调试，非生产环境工具；当前集成 LangChain 0.2+，CrewAI 支持在路线图中。
+面向多智能体 AI 流水线的轻量级自托管可观测性工具：通过在代码中加入两行回调（AgentScopeCallback）即可在本地仪表盘查看实时事件流、Agent DAG 调用层级图、token 用量与估算成本、会话历史与对比。架构为 Python SDK + FastAPI 服务器 + Next.js UI，存储默认 SQLite，可切换 PostgreSQL。支持 LangChain/CrewAI/AutoGen/LlamaIndex 集成与 OpenAI/Anthropic/Gemini SDK 自动插桩，提供成本预算熔断、数据保留策略、可选 API key 认证。定位为开发阶段的本地调试工具（FAQ 声明非生产就绪），SDK 尚未发布到 PyPI，需从源码安装。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 两行代码接入，实时事件流与 Agent DAG 可视化
-- token 用量统计、成本估算与延迟热力图
-- 自托管，数据存于本地 SQLite（可选 PostgreSQL），无云依赖
-- SDK 采用 fire-and-forget 后台任务，不阻塞 agent 管线
+- 两行 Python 回调接入，本地仪表盘实时展示事件与 DAG 图
+- token/成本追踪与 budget_limit_usd 超支熔断
+- 集成 LangChain/CrewAI/AutoGen/LlamaIndex，并自动插桩 OpenAI/Anthropic/Gemini SDK
+- 自托管、无云端依赖，默认 SQLite 零配置，支持 docker compose 一键启动
 
 ## 适用场景
 
-- 调试多智能体管线时替代 verbose 日志查看运行过程
-- 追踪 agent 管线的 token 消耗与成本
-- 回放并对比历史会话的运行结果
+- 开发阶段调试多智能体流水线，查看调用层级与错误日志
+- 追踪每次调用与整个会话的 token 用量和成本
+- 对比两次会话运行结果，浏览历史会话
 
 ## 场景标签
 
-`LLM 可观测性` `多智能体` · 领域:Agent 开发
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L30: **AgentScope** is a lightweight, open-source, self-hosted observability dashboard designed specifically for multi-a
-> L62: - **LangChain Integration** — Works with LangChain 0.2+ out of the box
+> L65: - **Integrations** — LangChain, CrewAI, AutoGen and LlamaIndex (docs/INTEGRATIONS.md); OpenAI, Anthropic and Gemini
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `d8588943132b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `0c2b0078c3d3` · [字段定义](../../DATASET.md)*

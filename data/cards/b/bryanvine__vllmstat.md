@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/bryanvine/vllmstat) · 个人维护
 
-**vLLM 推理服务性能的终端监控仪表盘（nvtop 风格）**
+**vLLM 服务性能的交互式终端监控仪表盘**
 
-基于 Textual 的交互式 TUI，直接抓取 vLLM 内置 /metrics 端点在终端渲染：并发与队列、吞吐、前缀缓存命中率与 KV 内存、TTFT/TPOT 延迟分位、投机解码接受率、能效与能耗成本（SQLite 持久化 daemon）、配置建议面板，以及 NVIDIA/AMD/Intel 逐 GPU 状态。支持多实例 fleet 总览、Docker 容器自动发现、--once --json 脚本化输出与代理模式查看完整 prompt/响应。面向运行 vLLM 服务器的开发与运维人员，零基础设施，一条命令启动。
+一个零基础设施的终端 TUI 工具，直接抓取 vLLM 服务器内置的 /metrics 端点并每秒刷新渲染，展示并发、吞吐、缓存与 KV 内存、延迟百分位、投机解码接受率及各 GPU 状态。支持单实例与多实例（fleet）监控、Docker 与本机进程自动发现、--once --json 快照输出用于脚本化，并可通过常驻 daemon 长期累计 GPU 能耗与电费成本。面向运维或开发 vLLM 推理服务的用户，替代 Prometheus+Grafana 的日常监控路径。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从 /metrics 端点直接抓取，每秒刷新，无需 Prometheus/Grafana
-- KV 缓存利用率、量化 KV 压缩比、投机解码接受率等指标面板
-- fleet 多实例总览与 Docker 容器自动发现（零配置回退）
-- 能耗成本长期记录（daemon + SQLite）与配置建议面板
+- 直接抓取 vLLM /metrics 端点，一条命令无需额外基础设施
+- 监控并发、吞吐、KV 缓存、TTFT/TPOT 延迟百分位与投机解码接受率
+- 多实例 fleet 总览与单实例下钻，支持 Docker/进程自动发现
+- 能耗与电费 daemon 长期统计，支持分时电价配置
 
 ## 适用场景
 
-- 在终端实时观察 vLLM 服务的并发、吞吐与延迟
-- 多台机器/多个容器的 vLLM 实例统一总览并下钻查看
-- 用 --once --json 输出快照接入脚本告警
-- 依据 max-context 与配置建议调优 vLLM 参数
+- 日常查看 vLLM 推理服务器是否繁忙、瓶颈在排队还是批次
+- 排查延迟毛刺与 KV 缓存耗尽导致的抢占
+- 监控本地多 GPU 容器与远程服务器组成的实例集群
+- 脚本化采集 JSON 快照做告警
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `5c6d6d25f194` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2dc4f2bd21ca` · [字段定义](../../DATASET.md)*

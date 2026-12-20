@@ -2,9 +2,9 @@
 
 ⭐ 20 · Kotlin · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/springmusk026/locus) · 个人维护
 
-**本地优先的 Android AI Agent，自带模型与工具执行环境**
+**Android 本地优先 AI Agent，自选模型并驱动手机工具**
 
-运行在 Android 手机上的 AI Agent 应用：接入用户自选的模型（API key、ChatGPT 订阅、OpenAI 兼容服务器或端上模型），为模型提供 Linux shell、可控浏览器、SSH、文件与日历等工具，支持子 Agent 并行、任务审批、污点追踪与密钥加密存储。应用本身无账号无服务器，无遥测。安装方式为从 GitHub Releases 获取 APK，需 64 位 Android 8.0+。项目处于活跃开发状态，部分功能标注为 (next) 未进入发布版。
+运行在 Android 手机上的本地优先 AI Agent：用户自带模型（Anthropic/OpenAI API key、ChatGPT 账号登录、OpenAI 兼容服务器或端上 Gemma/GGUF 模型），无 Locus 账号与服务器，密钥加密存于设备。Agent 可使用 Alpine Linux shell、可控浏览器、SSH、MCP 连接器，具备子 Agent 并行、计划模式、任务回执、记忆管理与审批机制。通过 GitHub APK、Google Play 封测分发，需 64 位 Android 8.0+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型可自选：Anthropic/OpenAI key、ChatGPT 订阅登录、OpenAI 兼容服务器、端上 Gemma 与 GGUF
-- Alpine Linux shell 与可观察的 Agent 浏览器作为执行环境
-- 每个工具 Allow/Ask/Deny 审批、污点追踪与 Tink 加密的密钥存储
-- MCP 服务器接入、最多三个并行子 Agent、任务回执与分支/记忆管理
+- 多模型接入：API key、ChatGPT 计划、OpenAI 兼容服务器、端上 Gemma 与 GGUF（llama.cpp）
+- 内置 Alpine Linux shell、可控浏览器与 MCP 服务器连接
+- 每项工具 Allow/Ask/Deny 权限，外发数据先询问
+- 子 Agent 并行、任务回执、模型回退与成本核算
 
 ## 适用场景
 
-- 在手机上让 Agent 代为执行多步研究与代码任务
-- 通过 MCP 和连接器让 Agent 操作 GitHub、邮件等自有服务
-- 端上运行模型，实现无外网的本地 Agent 使用
+- 在手机上让 Agent 操作 shell、浏览器与文件完成多步任务
+- 用自带 API key 或端上模型，不经中间服务器使用 AI
+- 通过 Telegram 远程审批或启动后台定时任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4: **An AI agent that lives on your Android phone and works with the model you choose.**
-> L20: Locus gives a capable model hands on your phone: a Linux shell, a browser you can watch, your files, your calendar 
-> L38: - Anthropic and OpenAI API keys, your **ChatGPT Plus or Pro plan** through OpenAI's official sign-in, any OpenAI-co
+> L6: **An AI agent that lives on your Android phone and works with the model you choose.**
+> L26: Locus gives a capable model hands on your phone: a Linux shell, a browser you can watch, your files, your calendar 
+> L35: - **Your model, your keys, no middleman.** Anthropic, OpenAI, a ChatGPT plan, any OpenAI-compatible server or a mod
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `aa0a4a6710e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `795fa775f410` · [字段定义](../../DATASET.md)*

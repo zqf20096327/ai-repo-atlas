@@ -1,10 +1,10 @@
 # demiralpdev/Caphlon-Model
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/demiralpdev/Caphlon-Model) · [官网](https://caphlon.dev) · 个人维护
+⭐ 23 · HTML · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/demiralpdev/Caphlon-Model) · [官网](https://caphlon.dev) · 个人维护 · 中文 README
 
-**Qwen 3.8 27B 的 6.87 GiB GGUF 轻量版模型权重**
+**6 GB VRAM/8 GB RAM 本地运行 Qwen 3.8 27B 的极小 GGUF 模型**
 
-基于 Qwen 3.8 27B 的单文件 GGUF 量化模型：通过词表裁剪（100k 目标）与删除第 12-15 层的层级剪枝，将体积压至 6.87 GiB，声明不做蒸馏、保留 27B 拓扑。README 给出在 llama.cpp 上的运行命令、自测基准（HumanEval 29/30、MMLU 344/502）及硬件需求表（8 GB RAM/VRAM 起步）。权重托管于 Hugging Face，附 GitHub Release 与 Kaggle 镜像，评测脚本可复现。需注意基准由作者自行测得。
+开源权重模型家族：基于 Qwen 3.8 27B，通过词表剪枝、层间 FFN 宽度剪枝与超块三值量化（PTQ1_SB，1.65 bpw）压缩出两个 GGUF 构建——Caphlon-2（4.52 GiB，需配套补丁版 llama.cpp 运行时）与 Caphlon-1（6.87 GiB，原生 llama.cpp 可跑）。仓库附带 CUDA/Metal/AVX2/NEON 内核补丁、ITI 校准向量、构建与启动脚本，并给出 GPQA-Diamond、Halu-270、HumanEval 等基准数字。面向想在低配 GPU、Apple Silicon 或纯 CPU 上本地推理 27B 级模型的用户。
 
 ## 筛选速览
 
@@ -15,30 +15,31 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 词表裁剪+层级剪枝实现 6.87 GiB 单文件 GGUF，声明无蒸馏
-- 混合架构：gated-delta-net 多数层 + 全注意力少数层，KV cache 仅存全注意力层
-- 提供 llama.cpp 运行命令与可复现评测脚本（eval-en40.sh）
-- 权重托管 Hugging Face，附 GitHub Release 分卷与 Kaggle 镜像
+- Caphlon-2：4.52 GiB、1.65 bpw 超块三值格式，保留全部 64 层
+- 可在 6 GB VRAM GPU、8 GB 统一内存 Apple Silicon 或纯 CPU 运行
+- 附带 PrismML llama.cpp 补丁（CUDA/Metal/AVX2/NEON）与 ITI 校准文件
+- 提供 Ollama 一条命令运行（ollama run univerisr/caphlon）
 
 ## 适用场景
 
-- 在 8 GB 内存笔记本或 8 GB 显存 GPU 上本地运行 27B 级模型
-- 离线环境下的代码生成与英文推理
-- 用 llama.cpp / llama-server 搭建本地单用户推理服务
+- 在 6 GB 显存显卡或 8 GB 内存笔记本上本地推理 27B 模型
+- 在 Apple Silicon MacBook 上用 Metal 后端运行量化模型
+- 对三值量化/层剪枝做后续本地推理与基准测试研究
 
 ## 场景标签
 
- · 领域:LLM 模型/本地推理
+`推理引擎` `模型量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L15: **Caphlon-Model** is a compact, runnable build of **Qwen 3.8 27B** produced by reducing *representation redundancy*
-> L27: |**Format**|GGUF (llama.cpp)|
+> L3: **The lightest Qwen 3.8 27B GGUF model family — `Caphlon-2` (`4.52 GiB` `PTQ1_SB`, all 64 layers via Ternary-Bonsai-
+> L9: **Caphlon** is an open-weight model family engineered to produce the **lightest runnable builds of Qwen 3.8 27B** (*
+> L63: To make **Caphlon-2** immediately useful for local inference, benchmarking, and further ternary research, we includ
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `d93561ab0b19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6fbd7bb56706` · [字段定义](../../DATASET.md)*

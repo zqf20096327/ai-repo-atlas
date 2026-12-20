@@ -1,10 +1,10 @@
 # Soflutionltd/MemoryPilot
 
-⭐ 20 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Soflutionltd/MemoryPilot) · [官网](https://soflution.com) · 组织维护
+⭐ 20 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Soflutionltd/MemoryPilot) · [官网](https://soflution.com) · 个人维护
 
-**给 AI 助手/Coding Agent 的本地 MCP 记忆服务器**
+**为 AI 编码代理提供本地记忆与笔记的 Rust MCP 服务器**
 
-用 Rust 实现的单二进制 MCP memory server，为 Cursor、Claude Desktop/Code、VS Code、Windsurf、Codex、ChatGPT 等客户端提供跨会话持久记忆。机制包括 BM25+向量 RRF 混合检索与交叉编码器重排（jina-embeddings-v5-text-nano、jina-v2-multilingual）、时序知识图谱、GraphRAG、AAAK 上下文压缩、自动分类与自动压实、记忆胶囊。零运行时依赖、本地运行、无 API 调用；README 披露 LongMemEval-S 与自建法语基准的检索指标，端到端 QA 准确率尚未测量。许可为 Source Available。
+MemoryPilot 作为单一 Rust 二进制的本地 MCP 服务器，为 Cursor、Claude Code、Codex 等 MCP 客户端提供跨会话的共享本地记忆：混合检索（关键词 + 多语言嵌入 + 重排）可按模糊描述找回过往对话与决策，记录历史修订，并提供独立的笔记本。 compact recall 将回复限制在 8,192 字节；写入与本地搜索不调用 LLM。支持 OS 级认证保护敏感操作、XChaCha20-Poly1305 加密备份与归档恢复。许可为 source-available（非开源），嵌入模型为非商用许可，Apple Silicon 与 Linux 提供二进制，Intel Mac 需从源码构建，无 Windows 版本。
 
 ## 筛选速览
 
@@ -15,31 +15,32 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- BM25+嵌入 RRF 混合检索，可开关的交叉编码器重排（关闭时约 28ms/查询）
-- 时序知识图谱、GraphRAG、AAAK 压缩（宣称 5-10x token 节省）
-- 插入时自动分类（重要性/类型/TTL）与自动压实，宣称零维护
-- 单个 Rust 二进制、零运行时依赖、本地运行（约 35MB 二进制 + 首次运行下载约 530MB 模型）
+- 单一 Rust 二进制，零运行时依赖，覆盖 100+ 语言的混合检索
+- 任务跨客户端交接：携带目标、进度、决策与下一步
+- OS 认证保护（macOS Touch ID / Windows Hello / Linux polkit）与加密备份恢复
+- compact recall 限制回复体积，控制上下文开销
 
 ## 适用场景
 
-- 让 AI 编程助手跨会话记住项目上下文与偏好
-- 为多客户端（Cursor/Claude/VS Code 等）提供统一本地记忆层
-- 多语言（100+ 语言）记忆的语义检索与时序推理查询
+- 在新会话中继续项目而不必重复背景
+- 用模糊描述找回某段过往对话或决策
+- 在多个 AI 编码工具间共享同一份项目记忆
+- 对记忆的修改、删除做本地审批管控
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  The most advanced MCP memory server. Period.
-> L20: AI coding assistants forget everything between sessions. MemoryPilot gives them persistent, searchable memory with 
-> L24:  One-liner install for Cursor, Claude Desktop, VS Code, Windsurf, Claude Code, Codex and ChatGPT. Single Rust binar
+> L20: MemoryPilot gives Cursor, Claude Code, Codex and other MCP clients a shared local record of your work. It combines 
+> L67:  One-liner install for Cursor, Claude Desktop, VS Code, Windsurf, Claude Code, Codex and ChatGPT. Single Rust binar
+> L95: - **License.** MemoryPilot is source-available, not open source: free to use, including at work, but not to fork, m
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `56491af4e1b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `c4ae32154d8b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rookiestar28/ComfyUI_Text_Processor) · 个人维护
 
-**ComfyUI 文本处理节点包：20 个节点用于提示词与工作流自动化**
+**ComfyUI 的文本处理节点包：文本解析、动态提示与图像自动化工具集**
 
-面向 ComfyUI 的自定义节点集合，提供 20 个生产节点，覆盖文本过滤（17 种操作模式，含正则、LLM 输出的 JSON/代码块/Markdown 解析）、文本合并与拆分、动态 Wildcards、文本存储、全局随机种子、图像缩放/拼接/批处理加载、文字渲染到图像与带隐私控制的图像保存等。文本过滤节点采用双输出设计支持节点链式处理，LLM 解析采用首个有效 JSON 的有界提取。要求 Python 3.10+ 与 ComfyUI Core 0.22.3+，标准节点无需额外第三方运行时包。
+面向 ComfyUI 用户的自定义节点包，提供 22 个节点，覆盖文本过滤与解析（含 LLM 输出 JSON/代码块提取）、通配符动态提示、全局随机种子编排、图像缩放/拼接/裁剪、文字渲染到图片、Base64 解码及批量保存导出等。双输出设计支持节点链式串联实现多步解析；表达式节点使用受限内置解释器，不执行动态 Python。安装需 ComfyUI Core 0.22.3+ 与 Python 3.10+，可通过 ComfyUI Manager 或 git clone 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Advanced Text Filter 提供 17 种操作模式，含 LLM 输出解析（JSON/代码块/Markdown 清理）
-- 双输出设计（processed/remaining）支持节点链式多步文本处理
-- 全局随机种子、分辨率选择器与图像批处理等 20 个生产节点
-- Simple Expression 使用有界内置解释器执行白名单运算，不做动态 Python 执行
+- 22 个节点覆盖文本处理、动态提示、种子编排与图像/遮罩工作流
+- 17 种操作模式的 Advanced Text Filter，支持双输出链式节点串联
+- LLM 输出解析：有界 JSON 提取与代码围栏信息串解析
+- Global Random Seed 零连线种子控制器，支持分布模式与精度安全回读
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中清洗和解析 LLM 生成的提示词或结构化输出
-- 构建动态提示词与批量替换规则的工作流
-- 配合随机种子与分辨率选择节点组织可复现的生成工作流
+- 为 ComfyUI 工作流解析和清洗 LLM 返回的 JSON/代码块
+- 用通配符与表达式构建动态提示词
+- 批量替换关键词、从大段文本中提取指定片段
+- 在 ComfyUI 中渲染文字到图片并批量保存导出
 
 ## 场景标签
 
-`提示工程` `工作流自动化` · 领域:Agent 开发
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: An advanced automation toolkit with 20 production nodes for text processing, reusable storage, dynamic prompts, seed
-> L60: - Version 1.8.2 supports Python 3.10+ and ComfyUI Core 0.22.3+, with contracts
-> L116: * **Release requirements:** ComfyUI Text Processor 1.8.2 requires Python 3.10+ and ComfyUI Core 0.22.3+.
+> L3: An advanced automation toolkit with 22 production nodes for text processing, reusable storage, dynamic prompts, seed
+> L190: * **Release requirements:** ComfyUI Text Processor 1.9.1 requires Python 3.10+ and ComfyUI Core 0.22.3+.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `98d76e82d534` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1162c9469484` · [字段定义](../../DATASET.md)*

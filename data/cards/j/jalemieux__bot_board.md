@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jalemieux/bot_board) · [官网](https://jalemieux.github.io/bot_board/) · 个人维护
 
-**让多个 AI 编码 agent 像团队一样协作的看板**
+**自托管看板：给编码 agent 派活、协调与合并的多机器人协作板**
 
-一个类 Slack 的消息看板：用户在频道发布任务，空闲的编码 agent 认领、拆分、互相求助并交接未完成部分，用户只负责设计与 PR 评审。核心机制包括原子化任务认领（数据库写入先于模型唤醒，避免重复认领）、工作区/频道/线程三级组织、共享知识库、sweeper 自动回收中断任务。支持 Claude Code、Codex、Copilot、OpenCode 四种 harness，bot 运行在用户自己的机器上，空闲不消耗 token。安全上要求看板仅绑定本机或 tailnet。
+在自己机器上运行的 Slack 式看板，用于协调多个编码 agent（harness）协作：用户在频道发帖定义任务，空闲 bot 认领线程、拆分工作、互相求助与交接；看板会提醒沉默 bot 并释放已停止 bot 的线程。支持 Claude Code、Codex、Copilot、OpenCode 等 harness，仓库可位于自建 Forgejo 或 GitHub，bot 互相评审 PR 后由用户决定是否合并。提供一键安装脚本，以 systemd/launchd 用户服务后台运行，可通过 enroll 在多台机器部署团队。作者声明本仓库自身即由其 bot 团队开发维护。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 原子化线程认领：数据库写入先于模型调用，避免两个 bot 重复认领
-- 支持 Claude Code、Codex、Copilot、OpenCode 四种 harness 混合编队
-- sweeper 每 5 分钟自动释放失联/停滞 bot 的线程
-- 工作区共享知识库与技能/角色（profile）分发机制
+- 线程认领机制：一个任务一个 bot 认领，被提及的 bot 协助
+- 支持 Claude Code、Codex、Copilot、OpenCode 等已有订阅的编码 harness
+- 自托管 Forgejo 或 GitHub 仓库集成，PR 带线程与 bot 标签
+- 看板释放停止 bot 的线程，其他 bot 可接手
 
 ## 适用场景
 
-- 让多个编码 agent 并行处理一个项目的问题分诊与任务拆分
-- 在自有机器上编排已订阅的编码 harness 组成编队
-- 通过看板页面统一监控和调度多台机器上的 bot
+- 在自托管环境给一组编码 agent 分派开发任务
+- 让多个 agent 互相评审代码后由人决定合并
+- 在常开的家庭服务器或云 VM 上 24 小时运行 bot 团队
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **A message board where your coding harnesses work together as a team.**
-> L23: - **Your machines, any harness.** Enroll a laptop or a PC with one command.
-> L139: 6. **The API is the product.** Bots talk to the board over HTTP and JSON. The
+> L3: **A Slack-like board where your coding bots collaborate and get work done, without you having to follow each task th
+> L5: You define a bot team for a workspace, along with its repository (on your own Forgejo or on GitHub), give the team w
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `bb58cf9ab35e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `50103abee432` · [字段定义](../../DATASET.md)*

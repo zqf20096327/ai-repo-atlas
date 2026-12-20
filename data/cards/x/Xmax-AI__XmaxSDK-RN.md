@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-RN) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
-**React Native SDK：接入 Xmax 模型做实时交互式视频生成**
+**移动端开发者的实时交互式视频生成 React Native SDK**
 
-面向移动端开发者的 React Native SDK，封装 Xmax 模型的实时交互式视频生成端到端管线：媒体采集、视频流传输、逐帧生成与端上渲染。支持 iOS 15.1+/Android API 26+，需 React Native 0.87.1 新架构与 Xmax API key，依赖 Agora RTC SDK 做低延迟音视频通信、腾讯云 COS SDK 做媒体对象存储。README 列出角色替换、虚拟试穿、视频风格化、AI 陪伴角色、Live Photo 五类用例，端到端延迟为百毫秒级，实时生成最高 1080p。
+面向 React Native 开发者的 SDK，接入 Xmax 模型实现实时交互式视频生成：覆盖媒体采集、视频流、逐帧生成与端侧渲染的端到端管线，支持角色替换、虚拟试穿、视频重绘风格、AI 伴侣、Live Photo 等场景。要求 iOS 15.1+/Android API 26+、React Native 0.87.1 New Architecture 与 Xmax API key；通过 npm 安装，依赖 Agora RTC SDK 与腾讯云 COS SDK，提供 XLab 示例工程。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 端到端管线：媒体采集、流传输、逐帧生成与端上渲染
-- 官方声称单卡 RTX 5090 运行、端到端延迟百毫秒级
-- 内置角色替换/虚拟试穿/视频风格化等五类实时用例
-- 依赖 Agora RTC（低延迟通信）与腾讯云 COS（媒体存储）
+- 端到端管线：媒体采集、视频流、逐帧生成与端侧渲染
+- 支持角色替换、虚拟试穿、视频重绘、AI 伴侣、Live Photo 等实时用例
+- 依赖 Agora RTC SDK 实现实时音视频通信，COS SDK 处理对象存储
+- 提供 XLab 完整示例工程（实时摄像头与静态图生成）
 
 ## 适用场景
 
-- 在 App 中实现摄像头实时角色替换或虚拟试穿
-- 为直播或社交应用添加实时视频风格化效果
-- 通过绘制运动轨迹让静态图片中的角色动起来
+- 在应用中接入实时视频生成效果
+- 构建 AI 伴侣类互动应用
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 ## 证据(README 行号)
 
 > L8: We introduce XmaxSDK, a React Native SDK designed for real-time interactive video generation via Xmax models. XmaxSD
-> L118: npm install @xmaxai/react-native-sdk@1.1.1 \
-> L144: - <ins> Agora RTC SDK </ins> enables low-latency, real-time audio and video communication.
+> L105: - iOS 15.1 or later / Android API 26 or later
+> L118: npm install @xmaxai/react-native-sdk@2.2.0 \
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `131c43d08df2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3ac778c10137` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · 推送 2026-10-28 · [GitHub](https://github.com/timmzak/ReText) · [官网](https://arxiv.org/abs/2602.05785) · 组织维护
 
-**用文本描述提升跨域行人重识别泛化的研究方法（WACV 2027）**
+**面向科研人员的跨域行人重识别训练方法与发布资源**
 
-ReText 是一篇被 WACV 2027 接收的研究工作及其配套发布：训练阶段联合优化行人重识别、图文匹配与文本引导图像重建三项任务，用描述性自然语言标注为视觉特征补充跨域稳定的语义线索，使行人表征泛化到未见相机域而无需再训练；推理时仅使用动量图像编码器，不需要文本编码器与重建解码器。架构包含 ViT-Base 图像编码器、EMA 动量编码器、BERT-Base 文本编码器与图像解码器。仓库发布了对 CUHK03-NP、Market-1501、MSMT17、CUHK-SYSU、RandPerson 共五个数据集生成的文本标注（JSON，图像路径到描述的映射），以及基于 LLaVA-1.6-7B 微调的 VLM 权重和自建图像打标脚本（权重经 Git LFS 存储）。README 未给出安装命令；原始数据集图像不包含在发布中。
+WACV 论文 ReText 的官方仓库：该方法在训练阶段用描述性自然语言文本为行人重识别模型提供语义监督，联合学习身份判别、图文对齐与文本引导的图像重建；推理时仅使用动量图像编码器，不需要文本编码器或重建解码器。仓库发布五个数据集（CUHK-SYSU/CUHK03/Market-1501/MSMT17/RandPerson）共 34.6 万余条生成的文本标注，以及基于 LLaVA-1.6-7B 微调的 VLM 权重与为自有图像生成描述的脚本；权重经 Git LFS 存储，README 未给出训练或评测的安装运行步骤。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ ReText 是一篇被 WACV 2027 接收的研究工作及其配套发布：训练�
 
 ## 能力要点
 
-- 训练联合三项任务：Re-ID、身份感知图文匹配、文本引导图像重建
-- 推理仅用动量图像编码器，无需 caption、文本编码器或重建解码器
-- 发布 5 个 Re-ID 数据集共 34 万余条生成的文本标注
-- 发布微调 LLaVA-1.6-7B 权重及自有图像打标脚本
+- 发布约 34.6 万条多粒度生成的行人描述文本标注（JSON 格式，不含原图）
+- 发布基于 LLaVA-1.6-7B 微调的 VLM 权重及图像描述生成脚本
+- 架构由 ViT-Base 图像编码器、EMA 动量编码器、BERT-Base 文本编码器与图像解码器组成
+- 提供 Mt/MSt 两种训练配置及跨域 Rank-1/mAP 结果表
 
 ## 适用场景
 
-- 跨相机域行人重识别研究中复现或对比该方法
-- 为 Re-ID 数据集生成图像描述标注
-- 用发布的 VLM 权重给自己的行人图像生成 caption
+- 为跨域行人重识别研究复现论文中报告的基准结果
+- 下载生成文本标注扩充自己的行人重识别训练数据
+- 用发布的 VLM 权重为自己的行人图像批量生成描述
 
 ## 场景标签
 
- · 领域:计算机视觉/行人重识别
+`科研工具` `微调` `目标检测` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L10: **Accepted by WACV 2027** · Paper (arXiv)
 > L20: ReText learns person representations that generalize to unseen camera domains without retraining. It uses descripti
-> L22: The method combines multi-camera person Re-ID data with stylistically diverse single-camera data and jointly learns
-> L40: The architecture comprises a ViT-Base image encoder, an exponential-moving-average (EMA) momentum image encoder, a 
+> L92: |Generated textual annotations|GitHub · Hugging Face|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0afe24bc746c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8ca1b5e8bf05` · [字段定义](../../DATASET.md)*

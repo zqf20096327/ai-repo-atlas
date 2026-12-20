@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
 
-**LLM 驱动的地缘政治战略棋盘模拟，三国由 AI 对弈**
+**三大国由 LLM 指挥的地缘战略对战模拟游戏**
 
-基于 TypeScript/Vite/Leaflet/Express 的回合制地缘战略模拟：NATO、俄罗斯、中国三方在交互地图上争夺领土与资源，每个阵营由一个 LLM（Gemini/OpenAI/Anthropic 任选）每回合作出最多 3 条指令，另有一名叙述者 AI 生成新闻式战报。支持按阵营混用不同模型、种子可复现的骰子、存档/回放/分享、模型间锦标赛与 Elo 排行榜，并统计各家 token 花费。每局消耗所配 provider 的 API key；可设 OPENAI_BASE_URL 接入 Ollama/vLLM 等兼容端点。npm 启动，另提供 Docker 只读展示模式。
+基于 TypeScript/Vite/Express/Leaflet 的 AI 地缘战略模拟：NATO、俄罗斯、中国三方在同一地图上竞争，每个阵营由一个 LLM 每回合下达最多 3 条指令（移动、攻击、外交、核打击等），游戏引擎严格校验指令并结算，另有旁白 AI 生成新闻播报。提供 Web 界面（暂停/步进/战况室/回放/Elo 排行榜）、HTTP API、回合存档、成本统计与锦标赛模式（轮换座位、共享骰子种子、预算上限）。运行需配置至少一个 AI 提供商的 API key，每局消耗额度。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三方阵营各由独立 LLM 指挥，可按席位混用不同 provider/model
-- npm run tournament 跑多模型锦标赛：轮换席位、共享种子、预算控制、输出 results.md/json
-- Elo 排行榜汇总所有已完成对局的 provider/model 胜率与成本
-- 存档/回放/单文件 HTML 战报分享，READ_ONLY=1 可零花费公开展示
+- 三方阵营可混合配置不同 LLM 提供商（含免 API key 的 Claude Code 通道）
+- 锦标赛模式：座位轮换消去位置优势，输出胜率/得分/成本对比
+- 每回合存档、可回放，并生成自包含 HTML 复盘页
+- 支持任意 OpenAI 兼容端点接入本地模型
 
 ## 适用场景
 
-- 观看不同 LLM 在同一战略棋盘上的对弈差异
-- 用锦标赛与排行榜对比各家模型的决策质量与成本
-- 向他人分享完整对局回放或静态战报页
+- 在浏览器里观看多个 LLM 阵营的对战回放
+- 用锦标赛模式对比不同模型在固定规则下的表现
+- 配置本地模型端点免付费运行模拟
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L16: AI-powered geopolitical strategy simulation. Three great powers - NATO, Russia, and China - compete for territory, 
-> L73: ## AI Providers
-> L163: ```bash
+> L76: War Games supports three AI providers. Pick whichever you prefer - you only need one.
+> L158: 2. All three AI factions receive their briefing and respond with up to 3 orders (move, attack, fortify, recruit, t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b7d921945dcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `de51493d24b1` · [字段定义](../../DATASET.md)*

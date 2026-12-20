@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/dshakes/distil) · [官网](https://dshakes.github.io/distil/) · 个人维护
 
-**LLM 上下文压缩与成本审计工具：压缩 agent 上下文并核验各压缩器真实账单**
+**为编码 Agent 提供 LLM 上下文压缩与成本审计的工具**
 
-面向使用编码 agent 的开发者，提供缓存感知的上下文压缩与计量：以代理/网关包裹 18 种编码 agent（claude、codex、copilot 等），或以库、MCP server、框架钩子接入；压缩默认无损，摘要内容本地留存并可用 distil_expand 工具逐字节找回，且不改写仍在提示缓存中的字节。同时用 distil audit 在真实账单上评测任意压缩器（含 Anthropic context editing、OpenAI compaction、Headroom）是否改变 agent 行为及成本。限制：自身节省目前基于维护者流量估算，短任务实测成本持平，长会话试点结论未定。
+Distil 是一个面向编码 Agent 的上下文压缩与成本测量工具：通过 wrap 代理、独立 proxy/gateway、MCP server、进程内库四种方式压缩发给 LLM 的上下文，默认无损且每个被折叠字节可恢复；以账单美元与 Agent 下一步决策两个维度审计各压缩器（含自身与厂商自带压缩），用同被审（conformal）证书声明非劣性。在计量计费场景给出约 8.3–9.2% 的估算节省；在短任务基准上报告为成本中性，长会话结果不明确。零运行时依赖，提供 Python/TypeScript SDK。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 无损默认：压缩字节本地留存，distil_expand 可找回原文
-- 不改写 provider 仍缓存的字节，保护提示缓存
-- distil audit 用真实账单评测各压缩器的成本与行为影响
-- 4 种接入方式：agent wrap / 代理网关 / MCP server / 库，覆盖 Anthropic、OpenAI、Azure、Gemini
+- 不破坏 provider 提示缓存的压缩不变式，本地存储保证字节可恢复
+- 以真实账单校准的 hash-chained 回执与 shadow mode 告知压缩何时有害
+- 19 个 Agent wrap 预设及 Anthropic/OpenAI/Azure/Gemini/Bedrock/Vertex 路由支持
+- 框架钩子集成 LangChain/LangGraph/LiteLLM/AutoGen/LlamaIndex 等
 
 ## 适用场景
 
-- 我想知道上下文压缩到底给我的编码 agent 省了还是亏了钱
-- 按量计费下压缩重复工具输出以降低 token 开销
-- 给自研 agent 框架接入可逆的上下文压缩库
+- 给计量计费的 Claude Code/Codex CLI 会话压缩工具输出并降低账单
+- 审计不同上下文压缩器对 Agent 行为与成本的实际影响
+- 在自有 Agent 循环中以库调用方式压缩消息列表
+- 用 MCP server 让 Agent 压缩输出并按需取回原文
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L55: - **Run a proxy** — point any `base_url` client at it. Python, TypeScript, any language, any framework. Sync proxy,
-> L56: - **Call it as a library** — `from distil import compress_messages` in your own agent loop.
-> L79:  Four ways to run distil — agent wrap, proxy/gateway, MCP server, and the in-process library. Wrap, proxy and MCP r
+> L53: - **Referee your context tooling** — `distil audit` replays a capped sample of your own requests as a named compres
+> L57: - **Run a proxy** — point any `base_url` client at it. Python, TypeScript, any language, any framework. Sync proxy,
+> L60: - **Framework hooks** — LangChain · LangGraph · LiteLLM · Agno · Strands · AutoGen · LlamaIndex, in-process, no net
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `42db5207bd83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `60c948e22a5a` · [字段定义](../../DATASET.md)*

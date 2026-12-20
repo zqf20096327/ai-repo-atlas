@@ -2,9 +2,9 @@
 
 ⭐ 21 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/CEIA_Analisis_de_datos) · 组织维护
 
-**FIUBA 数据分析研究生课程的教学材料仓库（notebooks+数据集）**
+**FIUBA 人工智能专业数据分析课程的教学材料仓库**
 
-布宜诺斯艾利斯大学（FIUBA）人工智能专业方向的“数据分析”课程仓库，向在读与往届学生提供课堂 notebook、练习数据集、辅助脚本与函数工具，课程内容涵盖数据导入、Pandas 与探索性数据分析。幻灯片与作业说明存放在 FIUBA 研究生 Campus，仓库内不含。提供三种运行方式：Conda 环境（environment.yml）、Poetry 或 UV（pyproject.toml，需 Python 3.11/3.12）、以及在 Google Colab 中直接打开 notebook。
+FIUBA（布宜诺斯艾利斯大学工程学院）人工智能专业研究生课程《数据分析》的官方仓库，收录课堂 notebooks、数据集、练习与辅助脚本。课程内容按 7 次课组织，覆盖数据导入、探索性分析（EDA）、缺失值与异常值处理、编码、离散化、归一化、降维、特征选择，以及音频/文本/图像的 EDA 与 PCA 应用。提供三种环境配置路径：Conda（environment.yml）、Poetry 或 UV（pyproject.toml），以及 Google Colab 直接打开。幻灯片与作业说明在 FIUBA 校内平台，不在本仓库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按课程进度组织的 Jupyter notebook 与配套数据集
-- 三种环境配置方式：Conda / Poetry / UV（Python 3.11 或 3.12）
-- 支持在 Google Colab 中直接打开运行 notebook
-- 包含 utils 辅助函数目录与往届学生获取内容的说明
+- 7 次课的 Jupyter notebooks，覆盖 EDA、缺失值/异常值处理、编码、降维等
+- 提供 Titanic、SMN 实测数据等示例数据集
+- 三种环境配置方式：Conda、Poetry/UV、Google Colab
+- 含 EDA 自动化、音频、文本、图像等专题实战材料
 
 ## 适用场景
 
-- 修读 FIUBA 数据分析课程的学生随堂练习与复习
-- 往届学生按说明获取对应学期课程内容
-- 在不配置本地环境的情况下用 Colab 运行课程 notebook
+- 按课程结构系统学习数据分析与 EDA 流程
+- 在 Colab 中直接运行课程 notebooks 做练习
+- 复用仓库中的辅助函数处理自己的数据集
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L1: Bienvenidos al repositorio de la materia **Análisis de Datos**! Aquí encontrarán los materiales de clase, notebooks,
-> L24:  Introducción a Pandas. Ejemplos para importar datos desde distintas fuentes
+> L15: ## 📝 Contenido del Curso
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `eac473bed47a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e172af7b47da` · [字段定义](../../DATASET.md)*

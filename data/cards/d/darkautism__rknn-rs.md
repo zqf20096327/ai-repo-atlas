@@ -2,15 +2,15 @@
 
 ⭐ 22 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/darkautism/rknn-rs) · [官网](https://github.com/darkautism/rknn-rs) · 个人维护
 
-**RKNN C API 的 Rust 安全封装，用于 Rockchip NPU 开发**
+**Rockchip RKNN NPU 的 Rust FFI 绑定库**
 
-将 Rockchip RKNN 的 C API 封装为安全 Rust 结构体与方法的 FFI 绑定库，提供资源释放机制以防止内存泄漏。兼容 RKNN Toolkit 2.3.2，通过 Cargo.toml 添加 rknnmrt feature gate 启用 rknnmrt 支持。附有一个使用 Rust 运行 SenseVoice Small RKNN 模型的示例项目。MIT 许可，接受捐赠赞助维护。
+将 Rockchip 的 C 语言 rknn_api 封装为安全 Rust 接口，覆盖模型加载（含加密模型与密钥）、推理输入输出读写、矩阵乘法上下文与资源释放。通过 RknnOptions 暴露 rknn_init 的优先级、SRAM、GPU fallback、权重共享等标志；支持 rknnmrt 特性门控。提供线程安全说明：上下文 Send 非 Sync，需用 duplicate 做并行推理；RV1103 上支持零拷贝 bound tensor memory 推理。版本与 RKNN Toolkit 2.5.0 及 librknnrt 对应。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,14 +20,16 @@
 
 ## 能力要点
 
-- 将 rknn_api C 接口封装为安全 Rust API
-- 实现资源释放机制防止内存泄漏
-- 通过 feature gate 支持 rknnmrt
+- 封装 C rknn_api 为安全 Rust 结构与方法，含资源释放防泄漏机制
+- RknnOptions 覆盖 rknn_init 全部标志：优先级、SRAM、GPU fallback、权重共享、解密密钥
+- 支持加密模型加载与 RV1103 零拷贝 bound tensor memory 推理
+- 线程安全模型：Send 非 Sync，duplicate 支持并行推理
 
 ## 适用场景
 
-- 在 Rust 嵌入式项目中调用 RKNN 运行 NPU 推理
-- 在 RK3588 等 Rockchip 平台上部署 RKNN 模型
+- 在 Rust 项目中调用 Rockchip NPU 运行 RKNN 模型推理
+- 嵌入式设备上做零拷贝推理
+- 运行 RKNN Toolkit 加密后的模型
 
 ## 场景标签
 
@@ -35,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # RKNN for rust dependency status
 > L5:  * **Rusty API**: Encapsulates the C-based `rknn_api` into safe Rust structs and methods.
+> L71: ## RV1103 zero-copy inference
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e39b0ff02a3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7c7a5f0ebcb8` · [字段定义](../../DATASET.md)*

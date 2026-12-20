@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hopeit-git/hopeit.engine) · [官网](https://hopeitengine.readthedocs.io/en/latest/) · 组织维护
 
-**面向 AI/ML 微服务的 Python 后端框架与运行时**
+**给开发者的 Python 事件驱动微服务运行时，面向 ML 应用**
 
-hopeit.engine 是一个用于开发、部署现代微服务化 AI/机器学习应用的 Python 库与运行时。它提供 API 端点、事件驱动的工作流编排、Redis Streams 流处理、指标与追踪、OpenAPI 校验等能力，并通过 hopeit.dataframes 插件与 polars 紧密集成以支持数据驱动应用，强调训练、测试与推理阶段的一致性。可部署于 Kubernetes 或适配 serverless，面向小组织与数据团队。以 pip 安装，附多个可选插件。
+hopeit.engine 是一个 Python 库与运行时，用于构建事件驱动微服务和机器学习应用：提供 HTTP API、流处理、类型化 payload 与数据集，以及测试、监控与可视化工具。应用由 App/Event/Step 组成，事件支持 GET/POST/STREAM/SERVICE 类型，基于 asyncio 并发执行，可经 Redis Streams 在多个服务间通信。以插件形式扩展 Redis 存储、日志流、apps-client 等能力，支持 Docker/Kubernetes 部署，也可适配 serverless。面向小型组织、后端开发者、数据工程师与数据科学家。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ hopeit.engine 是一个用于开发、部署现代微服务化 AI/机器学习�
 
 ## 能力要点
 
-- Python 微服务开发：API、事件编排、流处理、追踪与监控开箱即用
-- hopeit.dataframes 插件支持 polars 数据框作为端点与流负载
-- 通过插件扩展：Redis Streams、apps_client、apps_visualizer 等
-- 支持容器化与 Kubernetes 部署
+- 事件驱动微服务框架：App/Event/Step 结构，HTTP 端点与 Redis Streams 流处理
+- OpenAPI 校验与文档、请求追踪/tracing、事件指标与实时监控
+- 插件机制：redis-streams、apps-client、dataframes（Polars）等 extras 安装
+- ML 友好：兼容 Polars/Pandas、Jupyter 与科学计算栈
 
 ## 适用场景
 
-- 小团队构建可扩展的 ML 微服务后端
-- 用数据流编排事件驱动的数据/AI 应用
-- 需要训练、测试与推理数据一致性的生产 ML 系统
+- 为小型组织搭建模块化、可扩展的微服务后端
+- 部署机器学习模型的服务端组件与数据流水线
+- 通过 Redis Streams 构建响应式异步处理系统
+- 多个 App 组合生成统一 API 规范一起运行
 
 ## 场景标签
 
- · 领域:后端框架/AI 基础设施
+ · 领域:后端框架/微服务
 
 ## 证据(README 行号)
 
-> L3: A comprehensive framework for modular and scalable architectures to develop and serve modern Microservices-based AI/
-> L31: *hopeit.engine* is a library and runtime that allows development and deployment of event-driven applications in Pyt
-> L37: **Data-driven & AI Applications**: it is particularly well-suited for running data-driven applications like machine
+> L3: *hopeit.engine* is a Python library and runtime for event-driven microservices
+> L4: and machine learning applications. It provides HTTP APIs, stream processing,
+> L53: **Data-driven**: *hopeit.engine* was thought keeping in mind that most business logic and decisions are, and will b
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `182a2216a68a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5904337807c9` · [字段定义](../../DATASET.md)*

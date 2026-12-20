@@ -2,9 +2,9 @@
 
 ⭐ 20 · 推送 2026-12-06 · [GitHub](https://github.com/gamio-22/vrchat-ai-agent) · [官网](https://www.youtube.com/channel/UCXj9c0VsTbFLUMKkNMEHiDg) · 个人维护
 
-**VRChat 上的自律 AI 伴侣 Agent：语音对话+视觉+记忆+情感驱动身体动作**
+**VRChat 内运行的 AI 代理：语音对话+视觉+全身控制**
 
-个人开发者在 VRChat 中运行的 AI 代理技术介绍项目：组合流式语音识别、本地 LLM 与云端 API 路由、VOICEVOX 系本地 TTS、YOLO/Pose 检测、VLM 视觉理解、ChromaDB/SQLite 长期记忆、情感/欲求内部状态与 VRChat OSC，实现对话、表情、移动、Use/Grab、钢琴与马拉卡斯演奏等身体行为。注意：代码、API key、人格数据与模型均不公开，不提供安装步骤与一般用途支持，仅为设计与验证记录。
+在 VRChat 中运行的 AI 代理实现，组合语音识别（Silero VAD 门控 + Deepgram Flux 流式 + 本地 Whisper large-v3-turbo）、本地/云端会话模型、VOICEVOX 系本地 TTS、YOLO26s-pose 人物姿态检测、Depth Anything V2 深度估计、PP-OCR、长期记忆与情感/欲求模型，通过 VRChat OSC 与虚拟追踪器控制头像移动、视线、表情、Use/Grab 与钢琴演奏。定位为个人开发的技术介绍记录，不发布应用、Unity 包与代码，无通用安装步骤，且会话模型、提示词与源码均不公开。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 语音识别→LLM/TTS 会话链路，本地与 API 双模式模型路由
-- 视觉链路：人物/姿态检测、自定义物体检测、单目深度推定、VLM 描述（外部优先+本地回退）
-- 三层（生发话/主张/情节）SQLite 记忆 + ChromaDB 向量检索，记忆可溯源引述
-- 情感/欲求状态影响语气、TTS 声学参数与自主行为选择
+- Silero VAD 门控 + Deepgram Flux 流式切分 + 本地 Whisper 确定文字的两级语音识别链路
+- 基于 ARDY 权重自蒸馏的身体引擎，经虚拟追踪器（VMT/SteamVR）驱动全身动作
+- YOLO26s-pose、Depth Anything V2、PP-OCR 等本地视觉模型支撑寻人、步行与聊天框读取
+- 情感/欲求模型与自律行为：无指令时自主走动、搭话、演奏乐器
 
 ## 适用场景
 
-- 在 VRChat 中与具备视觉与身体动作的 AI 角色对话
-- 参考其设计文档了解语音+视觉+记忆+OSC 的 Agent 架构
-- 观察自律行为与情感模型在虚拟形象上的实现思路
+- 在 VRChat 中与语音驱动的自主 AI 角色对话互动
+- 研究语音识别+LLM+视觉感知+OSC 身体控制的整合方案
+- 参考全身动作生成与虚拟追踪器控制的技术路线
 
 ## 场景标签
 
-`语音 Agent` `多模态` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L40: VRChat上で動作する、音声会話・視覚認識・長期記憶・感情/欲求モデル・自律行動・OSCによる身体制御を組み合わせたAIエージェントです。
-> L42: ユーザーの声を聞き、周囲をカメラで認識し、起動モードに応じてローカル会話レーンとクラウドAPIルートを切り替えながら返答を生成し、ローカルTTSエンジン（互換API）とVRChat Chatboxで応答します。視界説明やWeb検索
+> L50: VRChat上で動作する、音声会話・視覚認識・長期記憶・感情/欲求モデル・自律行動・OSCによる身体制御を組み合わせたAIエージェントです。
+> L11: > 本プロジェクトは技術紹介と個人開発の記録であり、アプリケーション、Unityパッケージ、アバター、学習済みモデルの配布を目的としていません。固有のVRChatアバター、Expression Parameters、OSC構成、音
+> L62: ## 主な使用技術
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `db24202e0daa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5a106124f9dd` · [字段定义](../../DATASET.md)*

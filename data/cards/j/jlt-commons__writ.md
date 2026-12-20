@@ -2,9 +2,9 @@
 
 ⭐ 21 · Clojure · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jlt-commons/writ) · 组织维护
 
-**给 Clojure 开发者的规格验证 DSL：用证明和性质检验 LLM 写的代码**
+**为 LLM 生成的 Clojure 代码提供可机器检查规约验证的 DSL**
 
-面向 LLM 生成代码的 Clojure 验证工具：先写问题规格（公共函数签名、状态图、定律），再写普通 Clojure 实现，writ 作为两者之间的门禁。行为检查有两条路径：经 test.check 在规格类型生成的输入上运行定律；以及通过重写、归纳、符号执行加求解器对定律给出证明，证明由独立小检查器回放、求解器答案带可验证证书。静态规则来自 Bend（纯代码、可证终止递归、顺序定义、类型匹配）。它还检查规格本身：拒绝空洞定律，并用替身与变异体暴露规格未钉死的函数。以 test 依赖（deps.edn git 坐标）形式接入，生产代码不加载 writ。
+writ 是一个 Clojure 测试依赖形式的规约 DSL：用户（或 agent）先编写机器可检查的规约——公共函数签名、步骤图与定律，writ 在实现代码与规约之间充当检查关卡。检查手段包括源自 Bend 的静态规则、基于 test.check 的属性测试，以及通过重写归纳或符号执行加求解器进行的证明；每份证明由内置检查器重放并校验证书。报告指出违反的规则与最小失败输入。规约可留在测试套件中随每次变更运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 定律既经 test.check 性质测试，也可由重写/归纳/符号执行加求解器给出证明，证明由独立检查器回放
-- 检查规格本身：拒绝空洞定律，用固定替身家族与可选变异体（:adequacy :mutants）暴露规格缺口
-- 静态规则来自 Bend：纯代码、可证终止递归、按序定义、类型匹配
-- 实现前可单独检查规格（'no implementation yet'），规格作为 clojure.test 命名空间持续把守每次改动
+- 规约先行工作流：先写 header/graph/laws，可在实现代码存在前单独检查规约
+- 两种行为检查：test.check 属性测试与可重放证明（含求解器证书验证）
+- 从源码静态读取各步骤的返回路径与路由，无需框架改造代码
+- 能拒绝平凡定律并报告未被规约约束的函数
 
 ## 适用场景
 
-- AI agent 生成代码后，用规格证明实现是否符合意图，替代逐例测试
-- 在实现前固化问题规格，提前发现规格与示例的矛盾
-- 把规格留在测试套件中，作为每次代码变更的门禁
+- 为 LLM agent 生成的 Clojure 代码建立规约关卡并给出修复建议
+- 用性质定律而非测试样例约束函数的语义
+- 在测试套件中持续把关每次代码变更是否符合行为图
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发工具/程序验证
 
 ## 证据(README 行号)
 
-> L8: It is built for code an LLM writes. The spec is the intent: the problem's
-> L10: person, writes it first; then the implementation. writ is the gate
+> L8: It is built for code an LLM writes. The spec is the intent: what the
+> L11: first; then the implementation. writ is the gate
+> L35: writ runs on jolt.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3a10e149d2d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `24a123ebfe39` · [字段定义](../../DATASET.md)*

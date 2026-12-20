@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · 推送 2026-11-20 · [GitHub](https://github.com/jeromeboivin/ollama-chat) · 个人维护
 
-**面向本地 LLM 的可扩展 Python CLI 聊天工具，带 RAG 与插件系统**
+**本地 LLM 的可扩展 Python CLI 聊天工具，支持 RAG 与插件**
 
-Python 命令行聊天工具：通过本地运行的 Ollama 或 Llama-Cpp 服务器与 OpenAI API 对话，数据不离开本机。集成 ChromaDB 向量数据库提供 RAG 能力，支持文档索引/查询、可配置分块、选择性提取、AI 摘要与全文存储；内置网页搜索命令（/web）将文章分块入库；支持跨会话记忆与自定义插件扩展。提供大量命令行参数（模型、温度、系统提示、对话保存等）。安装方式为 git clone 源码加 pip 依赖，需自行启动 Ollama 或 Llama-Cpp 服务器。
+基于 Python 的命令行聊天工具，通过 Ollama 与 Llama-Cpp 服务器接入本地大模型，也可切换至 OpenAI API。内置基于 ChromaDB 的 RAG：支持命令行文档索引与查询、可配置分块策略、选择性索引、自动摘要增强检索，以及网页搜索后将内容入库。提供插件系统（监听用户输入、注入自定义命令与系统提示词人格）、跨会话对话记忆，会话可自动保存。安装需 git clone 源码并使用 Python 3.11 虚拟环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python 命令行聊天工具：通过本地运行的 Ollama 或 Llama-Cpp 服务
 
 ## 能力要点
 
-- 本地运行 LLM（Ollama/Llama-Cpp）并兼容 OpenAI API
-- 基于 ChromaDB 的 RAG：文档索引、分块、提取、AI 摘要、全文存储
-- 插件系统扩展命令与行为，支持自定义聊天人格（系统提示）
-- 网页搜索结果分块存入向量库供回答引用
+- 通过 Ollama / Llama-Cpp 服务器运行本地模型，数据不出本机
+- ChromaDB 集成的 RAG：命令行索引/查询、高级分块、自动摘要
+- 插件系统：自定义命令、行为与聊天机器人人格
+- /web 网页搜索命令：抓取文章、分块并入库 ChromaDB
 
 ## 适用场景
 
-- 在终端与本地模型对话且数据不出本机
-- 对自己的文档做命令行索引与检索问答
-- 通过插件定制聊天命令与工作流
+- 在终端与本地 LLM 对话而不把数据发到外部
+- 把本地文档夹索引进向量库后做检索问答
+- 通过写插件扩展聊天命令与机器人人格
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Python 命令行聊天工具：通过本地运行的 Ollama 或 Llama-Cpp 服务
 
 ## 证据(README 行号)
 
+> L1: # Ollama-Chat: Extensible CLI for Local Language Models and OpenAI Models
 > L3: **Ollama-Chat** is a powerful, customizable Python CLI tool that interacts with local Language Models (LLMs) via `Ol
-> L137: This guide will explain how to use the `ollama_chat.py` script. This script is designed to act as a terminal-based
-> L149: 5. **Use Ollama or OpenAI API (Llama-CPP)**: By default, the script uses Ollama. If you want to use the OpenAI API
+> L8: - **Local and Private LLM Integration:** Interact with local LLMs through `Ollama` and `Llama-Cpp` for high-performa
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `9b4c11e67be9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `50ae66a0e434` · [字段定义](../../DATASET.md)*

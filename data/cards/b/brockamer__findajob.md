@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/brockamer/findajob) · 个人维护
 
-**自托管求职管道：LLM 筛选职位并生成定制简历与求职信**
+**自托管求职流水线：筛职位并生成定制申请材料**
 
-面向会用 Docker、终端与 git 的求职者/运营者自托管的求职管理系统：每日从 LinkedIn、Indeed、Greenhouse 及 Gmail 拉取职位，AI 按个人背景打分筛出少量值得投递的岗位；对选中的岗位调研公司并生成定制简历、求职信与外联草稿；被拒岗位打上原因标签用于训练次日打分。所有 AI 调用经 OpenRouter 计费（文档称典型月花费约 20–50 美元），通过 Docker Compose 部署，提供 Web UI。项目处于 pre-1.0，2026 年 10 月公告称正在全面审计，文档与行为可能随版本变化。
+在自己机器上运行的求职助手：每晚读取来自 LinkedIn（RapidAPI）、Indeed、Greenhouse/Ashby/Lever 招聘页、Gmail 求职邮件及手动粘贴的职位，按用户背景打 1–10 分，默认展示 7 分以上职位；对选定职位生成公司简报、定制简历、求职信、内推消息与面试准备。固定规则先行过滤不匹配职位以减少 AI 调用。单容器部署（Python 3.12/FastAPI/HTMX/SQLite），Web UI 分诊，AI 调用统一经 OpenRouter，可设月度消费上限与免费模式。项目标注处于活跃开发期，升级前需读 CHANGELOG。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 从 LinkedIn/Indeed/Greenhouse/Gmail 拉取职位并用 LLM 按背景打分过滤
-- 对选中岗位生成定制简历、求职信、公司简报与外联草稿
-- 被拒岗位打原因标签，用于后续打分训练
-- Docker Compose 部署，Web UI 分诊，含候选数据本地 state 目录与 PII 防护钩子
+- 每晚自动抓取多来源职位并按背景 1–10 分打分
+- 生成定制简历、求职信、公司简报、内推消息与面试准备
+- 从固定规则到可审批的学习规则的渐进过滤机制
+- Docker Compose 单容器部署，个人数据留在本地 state/ 目录
 
 ## 适用场景
 
-- 每天自动汇集职位并用 AI 筛出值得投递的少数岗位
-- 为每个目标岗位生成定制简历与求职信草稿
-- 从拒绝结果中归因并调整后续筛选策略
+- 自动筛选每晚新增的职位并只看值得投递的
+- 为看中的职位一键生成定制简历与求职信
+- 跟踪每份申请从匹配到 offer 的进展与拒信
+- 控制 AI 消耗预算或使用免费模式降低成本
 
 ## 场景标签
 
-`AI 写作` `网页抓取` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **Self-hosted job search infrastructure: AI triages thousands of listings down to a handful, generates tailored mate
-> L20: - **Writes the application for you to finish.** Flag a job and findajob researches the company and drafts a briefin
+> L5: findajob is a job-search assistant that you run on your own machine. Each night it reads new job listings and gives 
+> L89: - **Finds and scores jobs each night.** findajob reads listings from the sources you turn on. It gives each job a s
+> L115: findajob runs as one Docker container: Python 3.12, FastAPI and HTMX for the web app, SQLite for the data, and a s
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `6f417df04190` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bdd5a56f3c95` · [字段定义](../../DATASET.md)*

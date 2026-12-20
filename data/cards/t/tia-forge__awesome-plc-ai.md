@@ -2,9 +2,9 @@
 
 ⭐ 21 · Shell · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/tia-forge/awesome-plc-ai) · 组织维护 · 中文 README
 
-**给 PLC 工程师的 AI 工具/MCP 桥接精选清单**
+**面向 PLC 工程师的 AI 工具/MCP 网关策展清单**
 
-由汇智网维护的 awesome 清单，收录面向 PLC 工程的 AI 工具：连接 AI agent 与工程工具或控制器的 MCP 网关、面向 Claude Code/Codex 等的技能包与规则包、工程 Copilot 与代码智能产品、静态校验与仿真工具，以及西门子、罗克韦尔等厂商自研工程智能体。条目按开源/商业/源码可得/on-prem 分类标注，附 SPDX 许可证与星数；开头设有安全声明，强调 AI 输出不得未经审查下装到真实控制器。
+由汇智网维护的「AI × 工业控制」清单，收录连接 AI agent 与 Siemens TIA Portal、CODESYS、TwinCAT、Studio 5000、GX Works 等工程工具的 MCP 服务器/网关、Agent 技能包、工程 Copilot、静态校验、仿真与厂商工程智能体。条目标注 SPDX 许可与星数，声明商业产品的利益披露；收录范围排除无运行内容的营销页；强调 AI 输出需经评审、仿真与上机调试后方可下载到控制器。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 TIA Portal、CODESYS、TwinCAT、Studio 5000、GX Works 六大工程环境的 MCP 桥接目录
-- 条目统一标注开源/商业/源码可得/on-prem、SPDX 许可证与星数
-- 包含安全声明：AI 输出仅为草稿生成器，须经审查、静态分析与仿真后才可使用
-- 维护者自身产品 TiaLink 按同一标准收录并在文末披露
+- 按 MCP 网桥/Agent 技能/Copilot/校验/仿真/厂商 agent 分类组织
+- 条目统一标注 SPDX 许可证与近似 star 数，商业与开源并列收录
+- 维护者自身产品 TiaLink 以同一标准收录并作利益披露
+- 明确收录范围与排除范围（SCADA/MES 分析、机器人学习除外）
 
 ## 适用场景
 
-- 为 TIA Portal 工程找可接入 Claude Code 的 MCP 服务器
-- 给 PLC 代码审查挑选静态校验与 lint 工具
-- 了解各自动化厂商自带的 AI 工程助手现状
+- 为 TIA Portal/CODESYS 等工程环境查找可接入 agent 的 MCP 网关
+- 为 Claude Code/Codex/Copilot 配置 PLC 领域技能包与规则包
+- 调研各自动化厂商自带的工程 AI 助手现状
+- 寻找 IEC 61131-3 结构化文本的 linter 与校验工具
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: > A curated list of AI tools, agents and MCP bridges for **PLC engineering** — writing, reviewing, verifying and doc
-> L5: **中文简介**：面向 PLC / 自动化工程师的「AI × 工业控制」清单：MCP 网关、Agent 技能包、工程 Copilot、静态校验与仿真工具，以及厂商侧的工程智能体。
 > L20: **How entries are written.** *Open source* means the repository carries an open-source licence, named with its SPDX
+> L24: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `cdb10e8d7418` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1b25a9c7bb04` · [字段定义](../../DATASET.md)*

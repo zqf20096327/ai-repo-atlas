@@ -2,9 +2,9 @@
 
 ⭐ 22 · Kotlin · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/battlesbudz/Faraday) · 个人维护
 
-**安卓端完全离线的私人语音助手应用**
+**Android 全离线语音 AI 代理：本地运行 Gemma 对话**
 
-面向 Android 11+ 手机用户的本地语音助手：唤醒词触发对话，语音识别（Whisper）、AI 推理（Gemma via LiteRT-LM）与语音合成（Piper）全部在设备端运行，飞行模式下可用。支持全双工音频、语音打断、电话/媒体控制、自动记忆、照片描述与响应耗时导出。以 APK 安装包形式从 GitHub releases 分发，需下载约 2.6-3.7 GB 模型，推荐 12 GB 内存。采用 PolyForm Noncommercial 许可，商业使用需授权。
+一款 Android 应用，通过 LiteRT-LM 在手机端运行 Gemma 4 模型，配合 Whisper 语音识别与 Piper 语音输出，实现语音与文本对话、唤醒词监听、全双工打断、工具调用（音量/媒体/应用控制）、跨会话自动记忆与照片描述。全部推理在设备上完成，无云服务、无账号、无 API key，模型下载后可飞行模式使用。需 Android 11+，建议 12 GB 内存与约 3 GB 以上存储；以 APK 形式分发，源码可用但禁止商业使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 语音识别、推理、合成全链路在设备端运行，飞行模式可用
-- 全双工音频与 barge-in：可在播报中语音打断
-- 自动跨对话记忆，可查看、修正、删除
-- 响应耗时测量并可导出 JSON/CSV
+- Gemma 4 通过 LiteRT-LM 全程在设备端推理，无云依赖
+- 唤醒词（"Hey Jarvis"）支持锁屏与后台监听，全双工音频可打断回复
+- 自动跨会话记忆，可查看、修正与擦除本地记忆
+- 可导出对话性能指标为 JSON/CSV
 
 ## 适用场景
 
-- 在无网络环境下用语音与我对话并操作手机
-- 离线状态下让助手描述照片内容
-- 查看语音管线各阶段耗时做性能评估
+- 不联网环境下用语音与 AI 对话
+- 隐私敏感场景下本地保存对话与记忆
+- 语音控制手机的音量、媒体与已装应用
+- 离线对照片生成设备端描述
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`语音 Agent` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  A private offline Android voice agent.
 > L5:  The conversation runs on your phone, including speech recognition, AI inference, and the spoken reply.
-> L125: The app uses Kotlin and Jetpack Compose, with Gemma through LiteRT-LM, Whisper for speech recognition, and Piper f
+> L7: Faraday runs Google's Gemma 4 models entirely on your Android phone through LiteRT-LM, with Whisper speech recogniti
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `be1b88ec560f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5187e09d0038` · [字段定义](../../DATASET.md)*

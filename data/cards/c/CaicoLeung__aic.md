@@ -2,15 +2,15 @@
 
 ⭐ 21 · Rust · 推送 2026-12-10 · [GitHub](https://github.com/CaicoLeung/aic) · [官网](https://caicoleung.github.io/aic-web/) · 个人维护 · 中文 README
 
-**Rust CLI：把工作区改动拆成原子提交，复用已有 AI 授权**
+**把工作区改动拆成原子化提交的 Git CLI 工具，开发者使用**
 
-用 Rust 编写的命令行 git 工具：自动检测未暂存的改动，按 hunk 粒度分组并逐组生成符合 Conventional Commits v1.0.0 的提交信息。后端两种：12 个 API 提供商（OpenAI/Anthropic/Gemini/Ollama 等，需 API key），或无头模式驱动本机已登录的 CLI agent（Claude Code、Codex、opencode 等）复用其授权，无需 API key。附带合并冲突解决、一键撤销、发送前的密钥脱敏检查。面向使用 git 的开发者。
+Rust 编写的命令行工具，读取未暂存的 diff，按 hunk 级别分组并生成符合 Conventional Commits 的原子提交，全程非交互且流式输出模型推理。后端可二选一：LLM API（内置 12 个 provider 配置）或本机已登录的 CLI agent（Claude Code、Codex 等 12 种，headless 单次调用、只读不执行工具）。附带 aic resolve 合并冲突建议、aic undo 一键回退，默认在发送 diff 前拦截疑似密钥内容。MIT 许可，macOS/Linux/Windows 可安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- hunk 级原子提交：一个文件的三个改动拆成三个提交
-- 无 API key：无头驱动本机已登录的 CLI agent 复用其授权
-- 12 个 API 提供商可选，含 Ollama 与 OpenAI 兼容端点
-- Redaction Gate：diff 含密钥特征时在发送前拒绝
+- hunk 级拆分：单文件多个不相关改动各自成独立提交
+- 无需 API key：复用本机已登录 CLI agent 的认证
+- 默认 Redaction Gate：密钥形态内容在发送给 LLM 前拒绝
+- aic resolve 按文件提议合并冲突解决方案并完成合并
 
 ## 适用场景
 
-- 把一次写完的多个无关改动自动拆成干净的原子提交
-- 不配 API key，直接复用我本机已登录的 Claude Code / Codex
-- 借助 LLM 逐文件审查并完成 git 合并冲突解决
+- 把混杂多个改动的脏工作区拆成干净的原子提交
+- 生成符合 Conventional Commits v1.0.0 规范的提交信息
+- 借助 LLM 逐文件审查并解决 git 合并冲突
+- 提交前防止密钥误随 diff 发送给模型服务
 
 ## 场景标签
 
- · 领域:开发者工具/git
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: aic turns your messy working tree into a series of clean, atomic commits — powered by the AI you already have.
-> L40: Run `aic` with **nothing staged** and it auto-detects every unstaged hunk, groups them by concern, and commits each
-> L51: - **No API key needed** — drive the CLI agent already logged in on your machine (Claude Code, Codex, pi, opencode, 
+> L81: Config lives at `~/.config/aic/config.toml` — the single source of truth (env vars are **not** read). Two backends,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4ec2ed37ccfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a24a4e3407e6` · [字段定义](../../DATASET.md)*

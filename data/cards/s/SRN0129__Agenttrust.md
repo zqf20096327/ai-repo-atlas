@@ -2,16 +2,16 @@
 
 ⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/SRN0129/Agenttrust) · 个人维护
 
-**给企业开发者的 AI agent 零信任安全网关与审计基础设施**
+**给自主 AI Agent 提供零信任安全防护与审计的网关**
 
-位于 LLM agent 运行时与外部工具执行环境之间的控制平面：拦截每个拟执行动作，检测提示注入与数据泄露，执行细粒度能力策略（如 database:orders:SELECT 级别的动词范围控制），对高危动作要求人工批准（EU AI Act Art. 14），并将事件记录到由 SHA-256 哈希链、Merkle 收据与 NIST FIPS 204 后量子签名保护的审计账本。支持 LangChain/CrewAI/AutoGen 等框架接入，提供 Python/TypeScript/Go/Rust SDK 与 React 仪表盘，另含 LEO 卫星公证、直连卫星紧急冻结等四个独立 npm 防御包（此类卫星机制为 README 声明，真实性未验证）。
+面向运行自主 AI Agent 的团队的安全控制平面：拦截每一次工具调用，扫描提示注入与数据泄露，按 AST 动词粒度做操作范围校验（如 SELECT 与 DROP 区分），对高风险操作引入人工一键审批，并把决策写入基于 NIST FIPS 204（ML-DSA）后量子签名的 Merkle 审计账本。核心网关以 Node.js 实现，防护能力拆分为多个可独立安装的 npm 包，提供 Python/LangChain 包装接口与 SOC 仪表盘，目标用户为需要对 Agent 行为做合规管控的企业。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- deny-by-default 能力匹配与 SQL/REST/云 API 的动词级范围控制（CWE-863）
-- CoT 哈希锚定审计与越狱/认知偏离拦截
-- 审批后运行时看门狗：拦截 SSRF/IMDS 元数据窃取并自动隔离
-- SHA-256 哈希链 + NIST FIPS 204 后量子签名的不可篡改审计账本
+- 拦截工具调用并做提示注入与泄露扫描
+- AST 动词级操作范围校验（SELECT vs DROP）
+- 高风险操作原子化人工审批（HITL）
+- FIPS 204 ML-DSA 后量子签名的 Merkle 审计账本
 
 ## 适用场景
 
-- 企业为接入 bash/SQL/云凭据的自主 agent 设置确定性策略边界
-- 对高危 agent 动作实施一键人工审批与预算上限
-- 满足 EU AI Act 等合规要求的可验证审计留痕
+- 为 LangChain/CrewAI 等框架的 Agent 加一层工具调用防护
+- 满足 EU AI Act 等法规的日志与人工监督要求
+- 防止 Agent 执行删库、泄露密钥等越权操作
+- 对 Agent 决策链路做不可篡改的审计留痕
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L22: > **The Solution**: **AgentTrust** sits between autonomous LLM agent runtimes and external tool execution environme
-> L26: AgentTrust is architected as an **open, modular monorepo**. You do not have to deploy the full enterprise control p
+> L23: **AgentTrust is the open zero-trust security control plane, cognitive black box, and post-quantum policy gateway th
+> L29: > **The Solution**: AgentTrust intercepts every tool invocation, screens payloads for prompt injections and data le
+> L83: |**`@srn0129/agenttrust` (Core Gateway)**|`v2.1.0`|Unified zero-trust control plane, cognitive CoT black box, and p
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `59c8a412e093` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `049a75b4e1cf` · [字段定义](../../DATASET.md)*

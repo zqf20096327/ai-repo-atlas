@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/spences10/nopeek) · 个人维护
 
-**降低 LLM 编码会话中密钥意外泄露的 CLI 工具**
+**让 LLM 编码会话按需读取密钥的 CLI，减少意外泄露**
 
-面向使用 LLM 编码 agent 的开发者的命令行工具。通过本地解析 .env/.tfvars/.tfvars.json 文件，用 `run` 将选定密钥仅注入单个子进程环境，或用 `load` 以 source_file/name_only/export 三种方式报告密钥名与加载状态而非值；另提供 set/list/remove 存取全局明文配置与 init 云 CLI 认证审计。采用 fail-closed 严格语法解析，检测到 agent 会话时拒绝 --allow-values/--value。限制：不做输出脱敏、环境沙箱，--persist 为全局明文存储。
+面向使用 LLM 编码代理的开发者的 CLI 工具：从 .env/.tfvars/.tfvars.json 等密钥文件解析选定的密钥，直接注入单个子进程环境运行命令，避免代理为跑一条命令而读取或打印整个密钥文件。全程不打印值、不生成临时文件、不留第二副本，无需守护进程或密钥存储。附带 audit（递归扫描密钥文件与 Git 跟踪状态）和 init（审计云 CLI 认证方式）两条咨询性命令。明确声明不防护子进程主动泄露或被污染会话等场景。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- `run` 将选定密钥注入单个子进程及其后代，状态输出只报密钥名不报值
-- 严格 fail-closed 语法解析 .env/.tfvars/.tfvars.json，畸形文件整体拒绝
-- 检测到 LLM agent 会话时拒绝 --allow-values 与 --value，防止值进入对话
-- 存储于 ~/.config/nopeek/config.json（0600 文件、0700 目录），含符号链接与所有权校验
+- run 命令将选定密钥直接传入子进程环境，不生成临时文件或 shell 输出
+- fail-closed 严格语法解析 .env/.tfvars/.tfvars.json，畸形输入不打印值即失败
+- audit 递归扫描密钥文件并分类 Git 跟踪状态，不输出匹配值
+- 无需守护进程、账号、密钥存储、会话钩子或代理检测
 
 ## 适用场景
 
-- 让编码 agent 在需要密钥时用 npx nopeek run 执行命令，避免把密钥粘贴进提示词
-- 在 agent 会话中按密钥名单选加载 .env 变量
-- 审计 AWS/hcloud/gcloud/Azure CLI 的认证是否需要迁移到更安全的配置方式
+- 让编码代理运行需 API key 的脚本时不必读取整个 .env
+- 扫描仓库中密钥文件的暴露面与 Git 忽略覆盖情况
+- 审计 aws/gcloud/az 等云 CLI 是否应迁移到原生认证配置
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发者工具/安全
 
 ## 证据(README 行号)
 
 > L6: CLI for reducing accidental secret disclosure in LLM coding sessions.
-> L27: Shell output visible to an LLM coding agent may be sent to a model
+> L13: Tell your coding agent:
+> L16: > `pnpx nopeek run .env --only KEY -- your-command`. Do not read or
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `9c55bb289d94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4a3568caaf21` · [字段定义](../../DATASET.md)*

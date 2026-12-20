@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · [官网](https://pypi.org/project/sqlite-graph-memory/) · 个人维护
 
-**面向编码 Agent 的持久记忆层：MCP 服务器 + SQLite 上的 Graph RAG**
+**为 Claude Code 等 agent 提供基于本地 markdown 笔记的 MCP 记忆服务**
 
-为 Claude Code、Cursor、Codex 等 MCP 客户端提供长期记忆：以 pip 安装的 MCP 服务器加 CLI，索引任意 markdown 笔记文件夹（含 Obsidian vault），向量检索找入口、手写的 [[wikilink]] 构成图、交叉编码器重排，SQLite 为唯一存储，无需图数据库与实体抽取。提供 --ab 双管线对照测量、公开基准 bench/、无标注评测 eval/（以 wikilink 为相关性标签）。自述为 pilot：无增量索引、测试覆盖不均，生产环境为单一约 2.8 万笔记的个人 setup。给开发者和重度笔记用户使用。
+一个 MCP 服务器：读取用户已有的 markdown 笔记文件夹（兼容 Obsidian vault），以其中已有的 [[wikilinks]] 作为图结构，结合向量检索实现关联召回，索引存为单个本地 SQLite 文件。提供 sgm-index/sqm-ask CLI、--ab 对照模式（普通搜索与链接跟随并列输出）及可选 --rerank。通过 uvx/pip 安装，注册到 Claude Code、Cursor、Codex、VS Code、Zed、Windsurf、Gemini CLI 等客户端。仅读取笔记、索引留在本地，无需 LLM API key；[lite] 变体用 ONNX Runtime 避免 PyTorch。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 向量检索 + wikilink 一跳图扩展 + 交叉编码器重排，SQLite 单文件存储
-- MCP 服务器（sgm-mcp）接入 Claude Code、Cursor、Codex、Zed、Windsurf 等
-- --ab 在每条真实查询上对照 vector-only 与 graph 模式并记录到 ab_recall 表
-- 公开可复现基准 bench/（202 笔记合成 vault、91 题、CI 重算）与 eval/ 无 LLM 评测
+- 以用户已写的 [[wikilinks]] 构建图，向量检索找入口、链接跟随做召回
+- --ab 对照模式并列展示 DIRECT 与 ASSOCIATIVE 两种召回结果
+- 单个 SQLite 文件索引，仅读取笔记、无需 API key 与图数据库
+- 支持 Claude Code/Cursor/Codex/VS Code/Zed/Windsurf/Gemini CLI 的 MCP 接入配置
 
 ## 适用场景
 
-- 让 Claude Code/Cursor/Codex 在会话间记住我 Obsidian 笔记里的内容
-- 在自有 markdown 知识库上做带图关联的检索问答
-- 测量 graph 模式相对纯向量检索在自己的笔记上是否有效
+- 让 coding agent 跨会话记住你笔记中已记录的决定
+- 在 Obsidian vault 上做基于链接的关联检索
+- 排查纯向量搜索召回不到的笔记（通过图跳数命中）
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Long-term memory for coding agents that lives in the notes you already keep: an MCP server
-> L51: **From any MCP client** (Claude Desktop, Cursor, Zed, Windsurf): `sgm-mcp` after the install
-> L61: Graph RAG on SQLite for AI agents — a working pilot, not a framework. It is the extracted
+> L8: - **Connect** it to Claude Code, Cursor or Codex, so your assistant looks things up on its own.
+> L36: For people who keep a folder of markdown notes (an Obsidian vault works) and want their coding agent to recall what
+> L121: vector search finds the entry points, the `[[wikilinks]]` you already wrote are the graph.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `790ad2f5fa3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e34f8ceadec8` · [字段定义](../../DATASET.md)*

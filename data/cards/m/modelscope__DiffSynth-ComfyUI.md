@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelscope/DiffSynth-ComfyUI) · 组织维护 · 中文 README
 
-**将 DiffSynth-Studio 生成能力接入 ComfyUI 的自定义节点插件**
+**在 ComfyUI 中以节点方式运行 DiffSynth-Studio 图像/视频/音频生成**
 
-ModelScope 维护的 ComfyUI 自定义节点插件：把 DiffSynth-Studio 的模型配置、量化、LoRA 加载与推理管线能力封装为节点，用户在 ComfyUI 中以节点连线方式完成图像、视频与音频的生成和编辑。节点分 4 类：模型与显存管理（四级显存策略、VRAM 限制、bitsandbytes 量化）、管线加载器、推理节点与 LoRA 链式加载。依赖已安装的 ComfyUI 与 DiffSynth-Studio，示例以 Qwen-Image 文生图演示。
+DiffSynth-ComfyUI 是 DiffSynth-Studio 的 ComfyUI 自定义节点插件，将后者的模型配置、量化、LoRA 与推理管线接入 ComfyUI 节点界面。提供配置、加载器、推理、LoRA 四类节点，支持四级显存管理策略与 bitsandbytes NF4/FP4 量化，附大量预置工作流 JSON 覆盖图像、视频、音频生成与编辑模型。前提是已安装 ComfyUI；量化功能需额外安装 extras。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ ModelScope 维护的 ComfyUI 自定义节点插件：把 DiffSynth-Studio 的模
 
 ## 能力要点
 
-- 四级显存管理策略（offload/onload/preparing/computation）与 VRAM 限制节点
-- 量化配置节点支持 bitsandbytes NF4/FP4，可分模块混合量化
-- LoRA Clear/Load 链式节点支持多 LoRA 叠加
-- 提供模板工作流与从零搭建的节点连线示例
+- 接入 DiffSynth-Studio 的模型配置、量化、LoRA 与推理管线
+- 四级显存管理策略节点（offload/onload/preparing/computation）与 VRAM Limit 节点
+- 支持 bitsandbytes NF4/FP4 等量化方案及分模块混合量化
+- 预置工作流覆盖图像生成/编辑、视频、音视频与音乐生成
 
 ## 适用场景
 
-- 在 ComfyUI 中用节点方式跑 DiffSynth-Studio 的图像/视频/音频生成管线
-- 低显存环境下通过显存策略与量化跑扩散模型
-- 为生成管线叠加多个 LoRA 权重
+- 在 ComfyUI 中用节点工作流做文生图与图像编辑
+- 搭建文生视频、音视频与音乐生成流程
+- 显存有限时通过量化与分级显存策略运行大模型
+- 在流水线中串联加载多个 LoRA 权重
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: A ComfyUI custom node plugin for the open-source framework DiffSynth-Studio. It integrates DiffSynth-Studio's model 
-> L68: #### Example: Qwen-Image Text-to-Image
+> L3: A ComfyUI custom node plugin for the open-source framework DiffSynth-Studio. It integrates DiffSynth-Studio's model 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `cfaf5a97d1bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fa8aefef0a5d` · [字段定义](../../DATASET.md)*

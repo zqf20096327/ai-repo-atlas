@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HabermannR/Nexidion) · 个人维护
 
-**可自托管的多用户私有知识库，带可选 AI 代理**
+**自托管隐私优先知识库，可选 AI 后台任务代理**
 
-基于 Flask + React + PostgreSQL 的自托管知识库应用，面向需要管理敏感信息的用户：多用户隔离的 Vault、层级笔记、Markdown 编辑、完整版本历史、UUID 内部链接与 PDF 导入管道。默认零外部网络调用、无遥测；可选启用后台 Task Runner（需 OpenAI 兼容 API），自动重组笔记、汇总子树、执行批量修改，也可指向本地 Ollama/llama.cpp/LM Studio 保持数据不出本机。通过 Docker Compose 一键部署。
+自托管的多用户知识库 Web 应用，后端 Python/Flask+PostgreSQL，前端 React，通过 Docker 部署。功能包括多 vault 隔离、树形笔记、Markdown 编辑、版本历史、PDF 导入与 UUID 内链。默认零外部网络请求；AI 部分是可选的后台 Task Runner，需配置 OpenAI 兼容 API 或指向本地 LLM，用于重组织笔记、子树摘要和批量修改，不启用则完全离线运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多用户 Vault 隔离与 JWT 认证、管理面板
-- UUID 内部链接，重命名节点不断链
-- 可选 AI Task Runner：重组笔记、汇总子树、批量修改
-- 默认零外部网络调用，LLM 连接为显式 opt-in
+- 多 vault 多用户隔离，JWT 认证与管理后台
+- 默认零外部网络请求，LLM 连接需显式 opt-in
+- 可选后台 AI Task Runner：重组织、摘要、批量修改
+- UUID 内链系统，重命名节点不破坏链接
 
 ## 适用场景
 
-- 在家用 NAS 或 VPS 上自托管私有知识库，管理敏感资料
-- 多用户团队隔离管理各自的知识库
-- 导入 PDF 后让 AI 代理自动整理与汇总笔记
+- 在家庭 NAS 或 VPS 上自托管个人敏感笔记
+- 多成员环境隔离管理不同知识库
+- 配置本地 LLM 后用后台代理整理和摘要笔记
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L41: * **Optional AI Agent Runner:** An autonomous background worker that can reorganize notes, summarize subtrees, or e
-> L107: *(Note: If you do not want to use the AI features, simply run the standard command in Step 3. The worker will rema
+> L7: This repository contains the full source code for the Nexidion application, including the Python/Flask backend, Reac
+> L31: * **Verifiable Privacy:** The application is designed to have **zero external network calls by default**. Any conne
+> L42: * **Optional AI Agent Runner:** An autonomous background worker that can reorganize notes, summarize subtrees, or e
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `049b2aecf99a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4e64342c8381` · [字段定义](../../DATASET.md)*

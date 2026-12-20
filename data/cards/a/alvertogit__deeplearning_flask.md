@@ -2,9 +2,9 @@
 
 ⭐ 21 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/alvertogit/deeplearning_flask) · 个人维护
 
-**用 Flask 将 MNIST 深度学习模型部署为微服务的演示项目**
+**在 Flask 上以微服务部署手写数字识别模型的演示项目**
 
-演示型仓库：在 Jupyter Lab 中用 Keras/TensorFlow 定义并训练 MNIST 手写数字识别模型，再通过 Flask + Gunicorn 部署为 REST API 微服务，客户端上传图片即可返回预测标签。架构采用 Docker Compose 两容器（NGINX 反向代理 + Flask/Gunicorn），CI/CD 由 GitHub Actions 执行 pytest 测试，代码用 Ruff 检查，依赖管理基于 uv。作者定位为技能测试（test to demonstrate skills），非通用产品。
+演示项目：在 Jupyter Notebook 中训练 Keras/TensorFlow 的 MNIST 手写数字识别模型，再以 Flask 微服务形式部署，通过 REST API 接收图片并返回预测结果。部署架构采用 Docker Compose 编排 NGINX 反向代理与 Flask/Gunicorn 两个容器；使用 pytest 和 curl 测试 API，GitHub Actions 实现每次 push 与 PR 的 CI/CD 流程，代码检查使用 Ruff。依赖通过 pyproject.toml 与 uv 配置虚拟环境。定位为技能展示用途（demonstrate skills）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Keras/TensorFlow 训练 MNIST 模型并经 REST API 返回预测
-- Docker Compose 双容器架构（NGINX + Flask/Gunicorn）
-- GitHub Actions CI/CD 自动运行 pytest 测试
-- uv 管理依赖，Ruff 做 lint 与格式化
+- Keras/TensorFlow MNIST 模型经 Jupyter Notebook 训练后以 Flask 微服务部署
+- REST API 接收图片并返回预测结果（POST /api/predictlabel）
+- Docker Compose 编排 NGINX + Gunicorn/Flask 双容器架构
+- GitHub Actions CI/CD 与 pytest 自动化测试
 
 ## 适用场景
 
-- 学习如何把深度学习模型部署为 REST 微服务
-- 参考 Docker Compose + NGINX + Gunicorn 的服务架构
-- 作为 GitHub Actions CI/CD 的示例工程
+- 学习如何将训练好的深度学习模型部署为 REST API 微服务
+- 参考 NGINX + Gunicorn + Flask 的 Docker Compose 架构配置
+- 搭建带 CI/CD 流程的模型服务示例工程
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L9: The goal is to deploy on [Flask] a [Deep Learning] model as a microservice. The model is used to predict handwritten
-> L127: ~/deeplearning_flask$ curl -F file=@app/app/static/4.jpg -X POST 'http://127.0.0.1/api/predictlabel' | json_pp
+> L22: - [Keras] ([TensorFlow] built-in): a high-level neural networks API, written in [Python] and capable of running on 
+> L53: The architecture created with [Docker Compose] uses two different [Docker] containers for:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ab340d2ad2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b479189598c2` · [字段定义](../../DATASET.md)*

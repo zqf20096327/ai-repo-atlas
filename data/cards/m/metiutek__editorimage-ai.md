@@ -2,15 +2,15 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/editorimage-ai) · 个人维护
 
-**用自然语言驱动的开源 AI 图像编辑器，供个人与 agent 使用**
+**自然语言驱动的开源分层图像编辑器，AI 代理可代为操作**
 
-一个 MIT 许可的分层栅格图像编辑器，提供图层、蒙版、混合模式、克隆图章等常规编辑功能，并支持生成式填充、扩图、图生图、文生图、背景移除与放大。编辑器本身即 MCP 服务器，暴露 62 个与 UI 按钮相同的工具，可由 Claude Code、Cursor 等任何 MCP 客户端驱动编辑；本地功能含背景/物体移除（CPU 可离线），在线生成需用户自带 OpenAI、Gemini、Stability、Replicate、OpenRouter 等 API key 或本地运行 ComfyUI。文档明确不支持 CMYK、16-bit 与 PSD。
+pedit 是一个免费开源的分层图像编辑器，提供画布、图层、蒙版、27 种混合模式、调整图层、滤镜等常规编辑功能，并支持生成填充、生成扩展、图生图、文生图、背景移除与放大。其特点是所有鼠标操作均可通过 MCP 工具由 AI 代理执行：编辑器本身即 MCP 服务器（http 模式与 stdio 模式），共 82 个工具与界面按钮调用相同操作。本地 AI（rembg/ONNX、OpenCV）或用户自有 API key 的在线服务均可。文档为 JSON 格式，所有编辑非破坏性，可撤销。以 Python 包形式安装，Web 界面运行于 127.0.0.1:8770。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 62 个 MCP 工具与 UI 按钮调用同一套操作，agent 与鼠标可混用编辑
-- 非破坏性编辑：滤镜、AI 抠图、物体移除均以图层效果/蒙版呈现，可逐步撤销
-- 本地背景移除（rembg/ONNX）与物体移除可在无 GPU 的 CPU 上离线运行
-- 文档为 JSON 文件，预览与导出出自同一渲染函数
+- 82 个 MCP 工具与界面按钮调用同一套操作，AI 与鼠标均可编辑
+- 本地 AI 能力：rembg/ONNX 背景移除、OpenCV 物体移除与修复，可选 ComfyUI 或在线 API
+- 像素图层以 ASCII 网格存储，pixel_read 可让代理核对绘制结果
+- 非破坏性编辑：滤镜为图层效果条目，AI 抠图为蒙版，Ctrl+Z 可撤销
 
 ## 适用场景
 
-- 我用文字描述要求，让 AI agent 在真实图层上完成修图
-- 本地离线抠图与物体移除，无需上传图片或 GPU
-- 为 Claude Code / Cursor 接入图像编辑 MCP 工具
-- 免费替代方案处理图层、蒙版、调色等常规修图任务
+- 用自然语言让 AI 代理完成抠图、扩图、调色等图像编辑
+- 在 Claude Code / Cursor 中通过 MCP 批量或交互式修图
+- 常规分层修图：图层、蒙版、混合模式、调整图层
+- 像素画的网格绘制与调色板编辑
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  pedit — open-source AI image editor you can drive with words (MCP)
-> L5:  A free, layered photo editor — a Photoshop / GIMP alternative — that an AI agent can use for you.
-> L10:  62 MCP tools
+> L51: pedit is an image editor of the ordinary kind: a canvas, a stack of layers, masks, blend
+> L54: The difference is that **everything you can do with the mouse, an AI can also do on command** —
+> L75: |**AI locally, or online with your key**|Background removal (rembg/ONNX), object removal and spot healing (OpenCV, 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `a0bd77dab9d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `34d8ee7e5df1` · [字段定义](../../DATASET.md)*

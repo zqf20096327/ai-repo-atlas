@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/vaibhav-space/vindex) · [官网](https://vaibhav-space.github.io/vindex/) · 个人维护
 
-**本地视频知识编译器：把视频一次性编译成结构化 JSON/Markdown 供 AI 消费**
+**把视频编译成结构化知识工件供 AI Agent 复用的本地 SDK/CLI**
 
-面向 AI 工程师与开发者的本地优先 Python SDK/CLI/REST API：通过 faster-whisper 语音识别、PaddleOCR-VL 文字识别、Qwen2-VL 场景描述、PySceneDetect 场景检测等模块化流水线，将视频编译为带版本化 Pydantic schema 的确定性产物（visual_memory.json、timeline、asr、ocr 等），供 RAG/agent 直接消费。全程本机运行、无 API key、输出字节可复现；每个抽取阶段可通过插件接口替换。限制：v0.1.0 预发布、处于积极开发中，默认面向 macOS Apple Silicon，Linux 为 CPU 推理，需 ffmpeg 与约 3.5GB 模型权重。
+本地优先的 Python SDK、CLI 与 REST API：通过多模态提取管线（场景检测、ASR、OCR、VLM 字幕）把视频处理为带版本化 Pydantic schema 的 JSON 与 Markdown 工件，输出字节级可复现，下游系统无需再读取原始视频。全部推理在本机运行，无 API key、无云依赖；默认路径为 Apple Silicon（MLX），Linux 可用 CPU 推理并经 llama.cpp 插件支持 NVIDIA GPU；每个提取阶段可通过插件接口替换。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多模态流水线产出 6 类版本化 JSON/Markdown 产物，字节级可复现
-- 本地运行、无云端账号与 API key，模型约 3.5GB 下载一次复用
-- 插件接口可替换各抽取阶段的模型/运行时
-- 提供 CLI、Python SDK、FastAPI REST API 与内置 Web UI
+- 一次编译产出 visual_memory.json/md、timeline、scene_index、asr、ocr 等版本化工件
+-  faster-whisper/PaddleOCR-VL/Qwen2-VL 等模型本地运行，无需 API key
+- 各提取阶段为可替换插件，模型或运行时可独立更换
+- 提供 CLI、Python SDK 与带 OpenAPI 文档的 REST API
 
 ## 适用场景
 
-- 把 visual_memory.json 喂给 RAG 流水线或 LLM 上下文，免去自建视频摄取管线
-- 批量索引视频库为纯 JSON 并用标准工具检索与 diff
-- 从讲座录像中提取逐字转录、带时间戳的 OCR 与场景结构
-- 视频剪辑前程序化获知每个剪辑点、场景与屏幕文字位置
+- 给 AI 编码 Agent 喂编译好的 Markdown 而非原始视频
+- 把视频库索引为纯 JSON 做搜索与 diff
+- 为视频 RAG 管线直接导入 JSON 工件
+- 从讲座录像提取每张幻灯片 OCR 文本与带时间戳的语音
 
 ## 场景标签
 
-`语音识别` `OCR` `图像视频处理` `多模态` · 领域:感知与多模态
+`图像视频处理` `语音识别` `OCR` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L14: `vindex` is a local-first, open-source Python SDK and REST API that processes any video file through a modular mult
-> L77: |**Speech Recognition**|faster-whisper (medium, 769M params)|CTranslate2-based; 99 languages; auto language detecti
-> L79: |**Vision-Language Model**|Qwen2-VL via mlx-vlm|Native Apple Silicon (MLX); unified memory; best RAM-to-quality rat
+> L14: `vindex` is a local-first, open-source Python SDK, CLI, and REST API that processes any video file through a modula
+> L92: |**Speech Recognition**|faster-whisper (medium, 769M params)|CTranslate2-based; 99 languages; auto language detecti
+> L114: > **Linux support:** The pipeline runs on Linux with CPU-based inference. Replace `mlx-vlm` with a `llama.cpp` run
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `08e09968dc84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `441e3a74d50b` · [字段定义](../../DATASET.md)*

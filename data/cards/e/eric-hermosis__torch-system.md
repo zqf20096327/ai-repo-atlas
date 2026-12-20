@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/eric-hermosis/torch-system) · [官网](https://eric-hermosis.github.io/torch-system/) · 个人维护
 
-**基于 DDD 的 PyTorch 消息驱动训练系统框架**
+**基于 PyTorch 的消息驱动训练系统构建框架**
 
-以领域驱动设计（DDD）原则构建 PyTorch 训练系统：提供 Aggregate 聚合（网络+损失函数等关联对象的封装）、无状态 Service、Producer/Consumer 与 Pub/Sub 消息模式、依赖注入容器，以及负责设备放置、图编译（默认 Inductor）与并行执行的 Compiler。支持单机多卡与 torchrun 分布式训练，并提供带 checkpoint 保存/恢复的 MNIST、CIFAR-10 示例。要求 Python 3.12+ 与 PyTorch。
+一个用于构建消息驱动训练系统的 Python 框架，基于 PyTorch，按领域驱动设计（DDD）原则组织：将神经网络、损失函数、优化器、指标等封装为聚合（Aggregate），训练/评估作为无状态服务，通过领域事件与消费者解耦副作用（日志、指标、checkpoint 持久化），内置发布/订阅工具、依赖注入系统和用于构建/编译聚合的 Compiler 类。要求 Python 3.12+ 并需自行安装 PyTorch。适合构建复杂的机器学习训练系统。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Aggregate 聚合封装网络及其关联对象，支持跨设备/worker 运行
-- Producer/Consumer 与 Pub/Sub 消息模式解耦训练服务
-- Compiler 负责设备放置、图编译与单进程多卡/分布式并行
-- Registry 捕获构造元数据并生成配置哈希用于 checkpoint 校验
+- 聚合模式封装模型相关组件（网络/损失/优化器/指标）
+- 无状态服务层通过领域事件与消费者解耦通信
+- 内置依赖注入系统（Provider/Depends）支持运行时覆盖
+- Compiler 类以管道方式处理设备迁移、checkpoint 恢复与 torch.compile
 
 ## 适用场景
 
-- 为深度学习训练流程搭建事件驱动的模块化服务
-- 在多 GPU 或分布式环境下组织训练代码
-- 用生产者/消费者模式解耦训练、评估与 checkpoint 保存
+- 将训练流程组织为无状态服务并按 DDD 方式建模
+- 训练服务与日志/存储/监控等基础设施解耦
+- 多配置模型训练时按模型哈希自动区分 checkpoint
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: This framework will help you to create powerful and scalable systems using the PyTorch library. It is designed under
+> L19: While aggregates are in charge of data, in order to perform actions, we need to define services. Services are state
 > L23: With all this in mind, the need for a well-defined framework that defines aggregates and handles service interactio
-> L172: - **Services**: Define stateless operations that fulfill domain-specific tasks using ubiquitous language.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cebb67034696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `972ae18fb423` · [字段定义](../../DATASET.md)*

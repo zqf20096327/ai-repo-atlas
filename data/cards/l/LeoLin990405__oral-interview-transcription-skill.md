@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/LeoLin990405/oral-interview-transcription-skill) · 个人维护 · 中文 README
 
-**口述史逐字稿去口语化的 Claude Skill 流水线，存真优先**
+**面向口述史与播客从业者的访谈逐字稿去口语化整理流水线**
 
-面向口述史研究者、播客与质性研究整理者的转录稿处理工具：输入为已转写的逐字稿（不做 ASR），通过多角色串行流水线将口语稿整理为忠实可读的整理稿（Pass 1），并可在受访人审阅签字后进一步生成书面稿（Pass 2）。机制包括机读执行契约 term_lock、分块与全局术语锚定、consistency/fidelity 双重质量门及对抗式忠实度审计技能；输出逐段字级审阅包。以 Claude/Agent Skill 形式提供，亦可手动运行 Python 脚本；核心流水线仅依赖 Python 3.9+ 标准库，数据本地处理不外传。README 声明工具处于早期阶段，不替代人工审定。
+仓库提供两个 Agent Skills：`oral-history-master` 负责 Pass 1 去口语化整理，`oral-history-quality-guard` 按七个违规类别逐轮次做交付审计。核心机制包括：机器可读的 `term_lock` 术语契约（每块编辑前重读以抵抗上下文漂移）、带重叠的切分长文处理、一致性检查与忠实度检查两道确定性闸门，以及基于真实 diff 生成 Markdown/HTML/Word 修订的审阅包。核心管线仅用 Python 3.9+ 标准库，python-docx/openpyxl 为可选依赖。仓库明确声明机械检查为启发式，最终忠实度判断需人工复核，不做出版级编辑（Pass 2 另行执行）。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- term_lock 机读执行契约 + 分块术语锚定抵抗长文漂移
-- consistency_checker 与 fidelity_checker 双重质量门
-- 对抗式忠实度审计技能逐句核查捏造与方言抹除
-- 逐段字级 diff 审阅包（Markdown/HTML/Word）替代模型自报改动
+- 术语表、语气配置与编辑开关以机器可读 `term_lock.md` 契约固化
+- 一致性检查与忠实度检查双重确定性闸门（长度比、新增数字/专名、被删的不确定表述）
+- 由同一 diff 生成 Markdown 对照、HTML 审阅与 Word 修订稿
+- 本地运行、仅用标准库，无需模型调用即可跑通确定性流程
 
 ## 适用场景
 
-- 口述史访谈逐字稿整理为忠实整理稿
-- 播客与通用访谈转写稿去口语化、书面化
-- 长访谈稿跨块术语与人名一致性校验
-- 整理稿交付前做忠实度审计与人工复核
+- 整理口述历史访谈的逐字稿，产出供受访者签署的 Pass 1 稿
+- 播客访谈文字稿的去口语化编辑与逐轮次忠实度审计
+- 数字人人文研究中的访谈文本整理方法论实践
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9: 口述史研究中，访谈逐字稿的整理是最耗时、且最易引入失真的环节。同一套去口语化问题也出现在播客与通用访谈的逐字稿上。本工具面向**已完成语音转写的逐字稿**（非录音转写本身），提供一条以方法论为约束、以"存真"为最高原则的处理流水线：
-> L86: - **作为 Claude / Agent Skill**：将 `oral-history-master/` 与 `oral-history-quality-guard/` 置入 skills 目录，由 Agent 编排执行（推荐
+> L18: > **Current state.** The repository ships two Agent Skills — `oral-history-master` (the Pass 1
+> L128: |Agent skill (recommended)|The agent performs surveyor and editor judgments, calls the scripts between steps, and 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5767f0e8ade2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e55d61ae72f7` · [字段定义](../../DATASET.md)*

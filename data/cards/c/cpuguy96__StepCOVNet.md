@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · 个人维护
 
-**用深度学习从音频自动生成 StepMania 谱面的工具**
+**将任意歌曲音频生成 StepMania 多难度踏板谱面的深度学习工具**
 
-面向节奏游戏玩家的深度学习项目：用 CNN 与 Transformer 从音频文件检测音符 onset 并预测方向键（上下左右）排列，生成 StepMania 谱面；输出为 .txt 文件，需借助 SMDataTools 转成 .sm。提供命令行脚本与桌面 UI，预训练模型可从 Google Drive 自动下载并缓存；也提供用自有数据训练 onset 与 arrow 模型的脚本。Windows 有预构建可执行文件，GPU 训练在 Windows 下经 WSL 自动分发。
+基于两阶段 PyTorch 模型栈：第一级 Tri-SSL 特征做节拍对齐的步点放置，第二级 Klein-4 等变自回归模型选择箭头，从原始音频直接输出可玩的 StepMania/ITGmania 歌曲文件夹（.sm 文件、音频、封面、Beginner–Challenge 五难度）。内置 Beat This! 节拍追踪（librosa 回退）、版本化预设、SHA-256 校验的检查点自动下载，提供 CLI、桌面 GUI 与预构建 Windows 可执行文件。面向节奏游戏玩家与谱面创作者。训练与评估流程另附数据预处理与 Colab 远程脚本。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CNN + Transformer 检测 onset 并预测箭头排列
-- 预训练模型可从 Google Drive 自动下载缓存
-- 提供桌面 Generator UI 与预构建 Windows 可执行文件
-- 含数据预处理与 onset/arrow 模型训练脚本
+- 从原始音频直接导出含 5 个难度的可播放歌曲文件夹（.sm+音频+封面+预览）
+- 两阶段模型：Tri-SSL 步点放置 + Klein-4 等变自回归箭头选择
+- CLI、桌面 GUI、Windows 预构建可执行文件三种运行方式
+- 支持 cuda/tpu/mps/cpu 多设备与低显存 fast 预设
 
 ## 适用场景
 
-- 给自己喜欢的歌曲快速生成 StepMania 谱面
-- 用自己的谱面数据训练定制模型
-- 不装 Python 直接运行预构建的桌面 UI
+- 把自己喜欢的歌转成 StepMania/ITGmania 可玩谱面
+- 为踏板游玩批量生成多难度曲包
+- 在 Colab GPU/TPU 上训练自己的谱面生成模型
 
 ## 场景标签
 
- · 领域:游戏/音乐 AI
+ · 领域:游戏/音频内容生成
 
 ## 证据(README 行号)
 
-> L15: **StepCOVNet** is a deep learning project designed to automatically generate StepMania charts from audio files. It
-> L16: utilizes Convolutional Neural Networks (CNNs) and Transformers to detect note onsets and predict arrow patterns,
+> L3: **Turn any song into playable, multi-difficulty StepMania / ITGmania pad charts directly from raw audio.**
+> L21: |**Two-stage PyTorch stack**|Beat-aligned Tri-SSL + `.stems48` step placement → Klein-4 equivariant autoregressive 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `9ca409c9305d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d4e15c1a7fe7` · [字段定义](../../DATASET.md)*

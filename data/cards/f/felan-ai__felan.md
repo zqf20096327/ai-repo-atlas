@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/felan-ai/felan) · 组织维护
 
-**面向开发者的本地终端编程 Agent，注重成本与可验证任务**
+**面向开发者的开源编码 agent，以成本可测、结果可验证方式完成软件任务**
 
-开源、可跨模型选用的终端编程 Agent（npm 包 @felan-ai/felan），以任务正确性为约束、API 等效成本为优化目标。提供模型路由（Prewalk 从强规划模型切换到实现模型）、渐进式嵌套上下文、RTK 命令重写与工具输出压缩、依赖感知任务图、异步子代理、本地 Markdown 项目记忆、受限网页/MCP 访问等扩展。基准测试报告各扩展在质量门通过前提下的成本下降。本地运行需 Node.js 22.19+，以用户文件系统与进程权限运行，非沙箱；另有同核心的 Felan 云托管平台。
+Felan Code 是本地终端编码 agent，围绕“优化只有在任务仍成功时才算数”的规则设计：通过模型路由（Prewalk 规划-实现交接）、渐进式上下文、压缩工具输出、显式任务状态等扩展降低成本，并以 /savings 报告估算节省。支持 TUI、text、json、ACP、headless 等运行模式，经 npm 分发，需 Node.js 22.19+。README 声明其非沙箱，以当前用户权限运行。与 felan.ai 云平台共享可移植核心但宿主边界不同。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Prewalk 同会话内从规划模型切换到实现模型的路由机制
-- 渐进式嵌套 AGENTS.md/CLAUDE.md 上下文与受限子代理
-- RTK 命令重写与工具输出压缩，保留失败信息与完整 JSON
-- `/savings`、`felan savings` 报告各优化项的 API 等效节省估算
+- 模型路由：Prewalk 同会话内从规划模型切换到实现模型
+- 渐进式嵌套 AGENTS.md/CLAUDE.md 上下文发现与作用域子 agent
+- 工具输出压缩与 RTK 命令重写，保留失败与完整 JSON
+- /savings 与 felan savings 报告估算的 API 等价成本节省
 
 ## 适用场景
 
-- 在终端用自然语言指派代码检查、修改等软件工程任务
-- 通过模型路由与输出压缩控制 AI 编程的 API 成本
-- 用任务图和异步子代理拆解并跟踪多步骤开发工作
+- 在终端里委托 agent 检查项目、解释测试运行方式并执行软件任务
+- 用异步子 agent 与任务图并行处理带依赖关系的开发工作
+- 在受控基准中比较不同扩展配置的成本与正确性
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L4:  An open-source, model-portable coding agent built for cost-efficient,
-> L13: Felan Code is built around one rule: an optimization only counts when the task still
-> L62: Connect a provider inside the TUI with `/login`, then start working:
+> L99: Felan Code treats correctness as the constraint and cost as the optimization target.
+> L121: `@felan-ai/felan` is the package for Felan Code, the account-free local terminal
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `6b198c89df42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `daf1cb72a2b4` · [字段定义](../../DATASET.md)*

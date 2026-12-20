@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fancive/obsidian-parallel-reader) · 个人维护 · 中文 README
 
-**Obsidian 阅读辅助插件：原文旁显示 AI 摘要卡片并滚动同步**
+**Obsidian 分栏阅读插件：右侧生成 AI 摘要卡并与原文滚动同步**
 
-Obsidian 社区插件，提供分屏阅读：左侧原笔记，右侧 AI 生成的摘要卡片，编辑器滚动时自动高亮对应卡片，点击卡片跳回源段落。摘要由 LLM 输出结构化 JSON，通过锚点引文定位实现不依赖标题的同步；内容 SHA-1 缓存使重开笔记即时显示。支持 20+ 提供商（OpenAI/Anthropic/Gemini/Ollama 等），含 SSE 流式输出，可经社区插件市场安装，需自备 API Key 或本地模型。
+Obsidian 社区插件（TypeScript），将当前笔记分栏显示，调用 LLM 生成右侧摘要卡片：LLM 决定主题分段边界，卡片含 gist 与 bullets，通过原文锚点逐字引用（indexOf 多级回退）实现滚动同步高亮，不依赖 markdown 标题。摘要按内容 SHA-1+配置指纹缓存；支持 SSE 流式、卡片编辑/导出、8 种 UI 语言。需用户提供 API Key 或本地后端；要求 Obsidian 1.8.7+。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Obsidian 社区插件，提供分屏阅读：左侧原笔记，右侧 AI 生成�
 
 ## 能力要点
 
-- LLM 自适应分段生成摘要卡片，滚动同步高亮与源文定位
-- 支持 20+ 提供商，含 Ollama/LM Studio 本地模型与 SSE 流式输出
-- 按内容 SHA-1 + 设置指纹持久缓存，重开即时显示
-- 卡片可复制/编辑/删除/跳转，可导出为 Markdown 笔记
+- LLM 自适应分段，滚动同步高亮靠逐字锚点实现，不依赖标题结构
+- 20+ provider 预设，含 Ollama/LM Studio 本地模型与 Claude Code/Codex CLI 后端
+- 摘要按 SHA-1+配置指纹持久缓存，内容或配置变更显示 stale 提示
+- 卡片可编辑、跳转源文、导出为 vault 内 Markdown 笔记
 
 ## 适用场景
 
-- 长文阅读时分屏对照 AI 摘要与原文
-- 用本地模型（Ollama/LM Studio）无 API Key 生成摘要
-- 将摘要卡片导出到仓库作为阅读笔记
+- 阅读长笔记时在旁边生成摘要卡对照浏览
+- 点击摘要卡快速跳转到原文对应段落
+- 用本地模型离线生成笔记摘要
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3:  Split-view reading for Obsidian — your original note on the left, AI-generated summary cards on the right, with scr
-> L27: - **20+ providers** — Anthropic, OpenAI, Gemini, OpenRouter, Groq, DeepSeek, Moonshot, Ollama, LM Studio, and more.
+> L24: - **Adaptive segmentation** — the LLM decides natural topic boundaries. Short sections merge, long ones split. No d
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `90aa3434112a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `99d1e2054788` · [字段定义](../../DATASET.md)*

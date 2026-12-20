@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/footprintjs/agentfootprint) · [官网](https://agentfootprint.dev/) · 组织维护
 
-**面向开发者的 TypeScript agent 框架：让回答可追溯到执行证据**
+**面向开发者的 agent 框架：记录执行过程并校验回答证据**
 
-基于 FootprintJS 执行溯源的 TypeScript agent 构建框架。将 skills、steering、RAG、memory 等上下文抽象为「Injection = slot × trigger × cache」，3 个固定 LLM slot × 4 种触发器注入；运行时把上下文、工具调用、结果与决策记录为相连的执行记录，用于回答校验、调试与回放。提供 absent()/coverage()/answerValidation() 等可配置检查：工具声明缺失与覆盖边界、确定性检测无支撑数值，enforce 模式可扣留未通过校验的回答。支持 anthropic/openai/bedrock/gemini/ollama 及 mock provider，Quick start 离线运行无需 API key。README 明确框架不暴露模型内部推理，negativeClaims 等 特性未通过基准、标记不推荐。
+TypeScript 编写的 agent 框架，构建于 FootprintJS 执行溯源之上：运行时记录上下文、工具调用、结果与决策为关联记录，支持配置式回答校验—— enforce 模式会暂存候选答案并扣留未通过或未验证的答案。上下文注入抽象为 slot×trigger×cache（3 个 LLM 槽位 × 4 种触发器 × N 种 flavor），使可观测性成为抽象的副产品。提供执行回放调试界面，npm 安装，MIT 许可，可离线运行且示例无需 API key。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Injection = slot × trigger × cache：上下文注入统一抽象，注入即被追踪
-- absent()/coverage() 让工具声明的覆盖边界随回答传递
-- answerValidation enforce 模式可扣留未通过校验的回答
-- 支持 anthropic/openai/bedrock/gemini/ollama provider，quick start 离线运行无需 API key
+- 运行时记录 context、工具调用、结果与决策为关联执行记录
+- 可配置回答校验：enforce 模式扣留未通过或未验证的答案
+- 上下文注入统一抽象为 Injection = slot × trigger × cache（3 槽位 × 4 触发器）
+- 执行记录支持调试与回放（Story Lens 界面）
 
 ## 适用场景
 
-- 构建需要回答可审计、可回放证据链的 agent 应用
-- 在回答交付前按应用自定规则校验并扣留无证据支撑的输出
-- 调试 agent 运行：回放 trace、检查工具描述相似度
+- 审计 agent 回答所依据的工具调用与证据边界
+- 在交付前按规则校验并拦截无证据支撑的 agent 回答
+- 调试与回放 agent 运行的执行轨迹
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  A TypeScript agent framework for connecting answers to recorded evidence, making uncertainty explicit,
-> L8:  Built on FootprintJS execution provenance:
-> L144: Skills, steering, RAG, facts, memory, guardrails — every name for context does one thing: it injects into one of t
+> L5:  An agent framework that compares the model's claims with what actually ran, during the run.
+> L10:  Build with tools, skills, memory, RAG and orchestration; use that record for answer checks, debugging and review.
+> L98: npm install agentfootprint footprintjs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c08ab50ba696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `53dd85053e28` · [字段定义](../../DATASET.md)*

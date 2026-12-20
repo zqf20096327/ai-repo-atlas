@@ -1,10 +1,10 @@
 # Masar-X/Masar-x
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Masar-X/Masar-x) · [官网](https://masarx.vercel.app) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Masar-X/Masar-x) · [官网](https://masarx.vercel.app) · 组织维护
 
-**面向大学生的双语 AI 学习平台：资料、测验与 AI 辅导**
+**面向大学生的双语 AI 学习平台：资料、测验与 AI 导师**
 
-面向大学学生的学习平台，提供学习摘要、互动课程、测验、成绩跟踪与考试资料库，内置 AI 辅助功能，默认支持英文/阿拉伯文双语与 RTL。技术栈为 Next.js 16 + Supabase + Electron + Expo 的 pnpm monorepo，Web、桌面、移动三端共享同一后端与 shared 包。AI 与 service-role 密钥全部保留在服务端，配合 RLS、速率限制与 CI 强制检查。桌面版自动更新，Web 版已上线生产，桌面与移动端标注为开发中。
+基于 Next.js 16 + Supabase 的单仓库多端学习平台，为大学生提供学习摘要、互动课程、测验与成绩跟踪，AI 辅助通过服务端边界提供、供应商密钥不下发客户端。Web 已上线，Electron 桌面端已发布安装包并内置自动更新，Expo 移动端在开发中。英语/阿拉伯语双语设计并支持 RTL。代码 AGPL-3.0 许可，教育内容与品牌不在授予范围。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Web/桌面/移动三端共享一套 Supabase 后端与 shared 包
-- AI 密钥仅存服务端，客户端不接触 provider keys
-- 测验评分由服务端权威执行，防止客户端伪造分数
-- 英/阿双语本地化，next-intl + RTL 支持
+- Web/桌面/移动三端共享一个 Supabase 后端与 shared 包
+- 服务端判分的测验系统，分数不可由客户端伪造
+- AI 请求经加固的服务端边界，供应商密钥留在服务端
+- 英语/阿拉伯语完整本地化并支持 RTL
 
 ## 适用场景
 
-- 大学生查阅课程摘要与考试资料库
-- 通过平台完成学科测验并跟踪成绩
-- 使用 AI 辅助获取学习答疑
+- 大学生查阅课程摘要、参加测验并跟踪成绩
+- 使用 AI 助手获取学习辅导
+- 按周课表安排 1-4 学年的学习计划
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`AI 助手` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: Study summaries, interactive courses, quizzes, AI-powered assistance, and complete learning management — bilingual (
-> L23: - **AI-powered assistance** — study help served through a hardened server-side boundary (provider keys never reach 
-> L25: - **Cross-platform** — one Supabase backend and one shared package powering web, desktop, and mobile apps.
+> L24: - **AI-powered assistance** — study help served through a hardened server-side boundary (provider keys never reach 
+> L26: - **Cross-platform** — one Supabase backend and one shared package powering web, desktop, and mobile apps.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `fcb7ee330a81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `abaeda5e56b4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/huggingface/atif-scan) · 组织维护
 
-**扫描 ATIF agent 轨迹的插件式检测与规则工具**
+**扫描 ATIF 格式 agent 轨迹的检测与审计 CLI 工具**
 
-面向 agent 基准轨迹（ATIF 格式）的离线分析 CLI：静态读取 JavaScript/Python 工具程序与调度台账，执行完整性检查（成本、trial、token 记账）以及针对 benchmark awareness、reward hacking 等的确定性检查，输出评审候选报告（brief/detail/citation/browser）。核心为标准库 Python，不执行轨迹中的内容，仅在传入 --image-model 时调用模型；提供只读 MCP Server 供 judge 检查轨迹。定位为评审优先级而非作弊判定。
+针对 ATIF v1/v2 agent 轨迹的插件式检测器与规则扫描器：读取本地目录、Hugging Face 或 Harbor 源，静态分析工具调用程序与派发台账，执行完整性检查（成本、trial、token 记账），对基准感知、reward hacking 等做确定性检查，输出 brief/detail 报告与证据浏览器。分析核心离线、仅用标准库，不执行轨迹中的内容，除非显式传入 --image-model 才调用模型。发现仅作为人工复核候选而非结论。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 离线、标准库 Python 的确定性检测核心，不执行轨迹中的代码
-- 检测器/规则与 allowances 分层：expected 发现不计分但不隐藏
-- 支持从 Hugging Face bucket 或 Harbor 下载缓存输入，多进程并行扫描
-- 生成 judge 提示词，默认引擎 fast-agent 可换任意 MCP 兼容 CLI agent
+- 离线确定性检测器，核心仅依赖标准库 Python 3.12+
+- 支持本地/HF/Harbor 输入与私有镜像缓存，可并行扫描
+- parity 命令对比两份录制，对不可读证据显式告警而非静默通过
+- 只读 MCP Server 提供对基准轨迹的安全访问，judge 引擎可换任意 MCP CLI agent
 
 ## 适用场景
 
-- 审查 agent 基准跑分轨迹中值得人工复核的可疑行为
-- 对 DeepSWE 等公开 trial 镜像做批量扫描与成本记账核对
-- 通过 hunt/judge 提示词调优检测器与任务 allowances
+- 复核 agent 在基准评测中的轨迹，筛出值得人工审查的可疑行为
+- 对比同一 trial 的两份录制是否一致（parity 检查）
+- 为 hack hunts 生成 judge prompt 并将 judge 发现固化为检查规则
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Plugin-style detectors and simple rules over ATIF agent trajectories. The analysis core
-> L16:  - Cheap deterministic checks for benchmark awareness, reward hacking etc.
-> L19:  - Generate prompts for judging/inspecting traces - read-only MCP Server provides safe access to benchmark traces.
+> L3: Plugin-style detectors and simple rules over ATIF v1 and v2 agent trajectories.
+> L17:  - Cheap deterministic checks for benchmark awareness, reward hacking etc.
+> L115: The default engine is `fast-agent` but is easily switchable to any MCP capable
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dcd373162c03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7a41d338cdf0` · [字段定义](../../DATASET.md)*

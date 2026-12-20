@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bonc-ai/cogseed) · [官网](https://cogseed.ai) · 组织维护 · 中文 README
 
-**把已确认经验转为可复用认知资产的个人伴侣 Agent 桌面应用**
+**个人伴侣 Agent：将确认后的经验转为可复用认知资产**
 
-面向个人开发者的桌面 Agent 工作区（macOS/Windows，Electron）。任务结束后从工作过程提取候选经验（偏好、约束、有效做法），经用户确认成为带来源、版本与作用域的“认知资产”，在后续相关任务或切换其他 Agent（Claude Code、Codex、OpenCode、WorkBuddy）时复用；支持导入历史会话并接力执行、Commander 多 Agent 协作、Skills/MCP 连接器扩展，兼容 IEEE P3394。开源构建可免登录本地使用，提取候选经验需配置模型或可用本地 CLI；资产确认需人工审核，不会静默写入长期记忆。
+Electron 桌面端 Agent 工作区，在任务完成后提取偏好、约束与有效做法作为候选经验，用户确认后生成带来源、版本与作用域的认知资产，并在后续相关任务或切换到其他受支持本地 Agent 时按需注入复用；支持 Claude Code、Codex 等本地 CLI 之间的任务进度延续，含 Commander 多 Agent 协作、Skills/MCP 连接器与知识库扩展，以及与 IEEE P3394 Gateway 的互操作。本地 Agent 需用户自行安装登录；经验提取需配置模型密钥或可用本地 CLI。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 任务后提取候选经验，用户确认后成为带来源/版本/作用域的认知资产
-- 在 Claude Code、Codex、OpenCode、WorkBuddy 间导入会话并接力执行任务
-- Commander 多 Agent 协作，单界面查看计划、进度与交付物
-- 支持 Skills、MCP 连接器与知识库，无需改源码
+- 经验候选需用户确认，资产保留来源、版本与作用域，可编辑、暂停或撤销
+- 跨 Agent 任务延续：在不同受支持 CLI 间携带目标、进度与认知资产
+- KSTAR 学习循环：预期结果→执行→反馈→捕获经验
+- Skills/MCP 连接器可在应用内安装，无需改源码
 
 ## 适用场景
 
-- 不想每次都向 AI 重复解释项目规则与个人偏好
-- 从 Codex 切换到 Claude Code 等其他 Agent 时延续任务进度
-- 跨任务沉淀并受控地复用已验证的工作经验
+- 让新接手的本地 Agent 不再重复解释项目规则与偏好
+- 从 Codex 切换到 Claude Code 时继续未完成的任务
+- 沉淀个人工作流并按作用域控制哪些任务可检索
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: **CogSeed is your personal companion agent.**
-> L101: |Agent|CogSeed version|Import past sessions|Continue execution|
-> L117: |Built-in model execution for the Commander and Task Agent|Configure an available model in **Models & Quota**; you
+> L175: CogSeed saves task goals, workspace, completed progress, known constraints, and execution evidence. A second agent
+> L204: ## 🛠 Build on CogSeed
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `2441190121ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `faa54bb1d85e` · [字段定义](../../DATASET.md)*

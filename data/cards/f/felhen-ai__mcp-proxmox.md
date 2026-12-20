@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/felhen-ai/mcp-proxmox) · 组织维护
 
-**让 AI 助手通过自然语言管理 Proxmox VE 集群的 MCP server**
+**让 AI 助手通过自然语言管理 Proxmox VE 集群的 MCP 服务器**
 
-一个 MCP server，将 Proxmox VE 集群操作暴露为工具供 AI 助手调用，通过 Claude Desktop、Claude Code、Cursor、Cline 接入。提供约 40 个工具，覆盖节点/虚拟机/容器查询、生命周期控制、存储浏览、VM 与 LXC 供应、备份恢复、快照、防火墙、在线迁移、模板与 cloud-init、VNC 截图与按键注入、guest agent 命令执行及指标监控。破坏性操作需二次 confirm 确认。连接需配置 Proxmox 主机地址与 API Token 三项环境变量；1.2.2+ 版本固定 mcp SDK 为 2.x 以下以规避 fastmcp 模块移除问题。
+基于 MCP 协议的服务器，将 Proxmox VE 虚拟化集群的操作封装为工具供 AI 助手调用，覆盖节点/虚拟机/容器发现、启停、快照、存储浏览、备份恢复、创建/克隆、防火墙规则、迁移与模板 cloud-init 等约 30 个工具。通过环境变量配置 Proxmox 主机与 API token 连接；破坏性操作需二次 confirm=true 确认。以 pip/uvx 安装，提供 Claude Desktop、Claude Code、Cursor 的配置示例。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 约 40 个 MCP 工具覆盖 Proxmox 查询、供应、备份、快照、防火墙、迁移等操作
-- 破坏性操作要求显式 confirm=true 二次确认，首次调用返回影响警告
-- vm_screenshot 通过 VNC websocket 隧道实现，仅用标准库（自实现 WebSocket + DES）
-- 提供 uvx 免安装运行、pip 安装及 Docker 镜像发布
+- 约 30 个 MCP 工具覆盖虚拟机/容器全生命周期、存储、备份、防火墙与迁移
+- 破坏性操作需二次 confirm=true，先返回影响警告再执行
+- vm_screenshot 通过 VNC websocket 隧道实现，纯 stdlib 编写
+- 提供 Claude Desktop / Claude Code / Cursor 接入配置
 
 ## 适用场景
 
-- 在 Claude Desktop 里用自然语言查看和管理家庭实验室的 Proxmox 虚拟机
-- 让 AI 助手批量创建、克隆、备份 VM 和 LXC 容器
-- 通过对话截取 VM 控制台画面或在控制台输入按键排查启动问题
-- 查询集群节点资源、存储占用与近期任务状态
+- 用自然语言查看和管理家庭实验室的 Proxmox 集群
+- 让 AI 助手批量创建、克隆虚拟机与容器测试环境
+- 通过对话执行备份、快照与迁移等运维操作
+- 在 AI 助手中查看虚拟机控制台截图并按键操作
 
 ## 场景标签
 
- · 领域:基础设施管理/运维
+ · 领域:基础设施运维/虚拟化管理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5ebc9b411b11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `27faae08d62c` · [字段定义](../../DATASET.md)*

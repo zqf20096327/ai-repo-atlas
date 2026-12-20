@@ -2,15 +2,15 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/adityakamath/ros2-skill) · [官网](kamathrobotics.com) · 个人维护
 
-**让 AI agent 通过自然语言控制 ROS 2 机器人的技能包**
+**让 AI agent 通过 JSON CLI 操作与检查 ROS 2 机器人的技能**
 
-Agent Skill 形式的 ROS 2 机器人控制工具：AI agent 读取 SKILL.md 理解可用命令，通过 ros2_cli.py 以 rclpy 直接与 ROS 2 交互，无需 rosbridge。提供 profile 优先解析与运行时内省两条路径、安全限制与预检、传感器图像捕获、诊断及 Discord 报告等能力。工具无关，可被 nanobot、Claude 等任意能加载 Agent Skills 的运行时使用，常部署在机器人本机。需 Python 3.9+、已 source 的 ROS 2 环境与 tmux；已在 ROS 2 Kilted 与树莓派上测试。
+面向 Claude Code 的 agent 技能，封装单个 CLI（基于 rclpy）用于读取机器人状态与执行运动，无需 rosbridge。静态事实（话题、限位、控制器、测距传感器）来自随技能加载的机器人 profile，实时调用仅用于运行时状态；运动为闭环控制，带速度限幅、运动前检查（控制器、里程计、急停、电池）、障碍停车与 estop。支持视觉目标 track/follow、Nav2 状态、fast daemon 加速读取命令。需要 python3、rclpy、已 source 的 ROS 2 环境与 tmux。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ Agent Skill 形式的 ROS 2 机器人控制工具：AI agent 读取 SKILL.md 理
 
 ## 能力要点
 
-- agent 经 ros2_cli.py 以 rclpy 直接控制 ROS 2，无需 rosbridge
-- Path A profile 优先 / Path B 运行时内省的命令解析双路径
-- 安全限制、预检与 resolve→act→verify 执行循环
-- 传感器图像捕获与 Discord 图像/报告集成
+- 单个 JSON CLI（ros2_cli.py）覆盖话题、服务、动作、TF、Nav2、运动控制
+- 运动闭环控制带障碍停车与 pre-motion 检查，非安全等级功能（文档明示）
+- fast daemon 将只读命令响应从 1-5 s 缩至约 0.3 s
+- profile 从工作空间自动构建并随技能加载进 agent 上下文
 
 ## 适用场景
 
-- 通过对话让 AI agent 查询话题、控制机器人移动或触发急停
-- 在机器人本机运行 agent 会话并远程经消息层接入
-- 为 ROS 2 开发调试提供 agent 可调用的 CLI 工具集
+- 用自然语言让 Claude 查看机器人话题、电池等状态
+- 让 agent 驱动机器人前进指定距离并自动避障
+- 基于颜色/形状/AprilTag 让机器人跟踪并跟随目标
 
 ## 场景标签
 
- · 领域:机器人/Agent 工具
+ · 领域:机器人/AI agent 工具
 
 ## 证据(README 行号)
 
-> L13: An AI agent skill that lets agents control ROS 2 robots through natural language. The agent reads `SKILL.md`, under
-> L19: **ros2-skill** is tool-agnostic: any AI agent/runtime that can load and execute Agent Skills can use ros2-skill to 
+> L5: Agent Skill that lets an AI agent (built for Claude Code) operate and inspect a ROS 2 robot through one JSON CLI on 
+> L11: The agent reads `SKILL.md` (short) and loads `references/` on demand. Static facts (topics, limits, frames, control
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e3ea093b9bbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `acdcf4831a60` · [字段定义](../../DATASET.md)*

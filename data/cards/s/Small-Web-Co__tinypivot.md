@@ -2,34 +2,35 @@
 
 ⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Small-Web-Co/tinypivot) · [官网](https://tiny-pivot.com) · 组织维护
 
-**Vue/React 数据表格与透视表组件，Pro 版含 AI 数据分析**
+**AI Agent 交互式数据分析 IDE（MCP）+ React/Vue 3 数据表格库**
 
-面向 Vue 3 与 React 开发者的数据展示组件包：提供类 Excel 数据格、透视表（Sum 聚合/行列合计/计算字段）、CSV 导出、分页与主题等免费功能；付费 Pro 版解锁全部 9 种聚合、XLSX 导出、图表构建器与 AI Data Analyst——用户以自然语言提问，AI 生成 SQL（支持跨表 JOIN），经 PostgreSQL 后端或 DuckDB WASM 在浏览器端执行后回显到表格。AI 需 Pro License 与 BYOK（OpenAI/Anthropic/OpenRouter），数据不经过官方服务器。
+同一引擎的三种用法：①React/Vue 3 组件库提供类 Excel 的 DataGrid、透视表、图表与导出；②内嵌 BYOK AI Data Analyst，用用户自己的 OpenAI/Anthropic key 做 SQL 自然语言查询；③tinypivot-mcp 让 AI Agent 通过 MCP 加载文件、执行 SQL、生成图表与透视表，过程在本地 TinyPivot Studio 展示每步 SQL，行数据留在本地不计入模型上下文。免费层含无限本地行与数仓直连，Pro 为一次性/订阅付费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 透视表含 Sum 聚合、行列合计、计算字段与钻取（Pro）
-- AI Data Analyst（Pro）：自然语言生成 SQL，支持跨表 JOIN，BYOK 模式
-- SQL 安全校验：仅 SELECT、只读会话、表白名单、函数黑名单
-- Vue 3 与 React 双框架一等支持，pnpm/npm 安装
+- MCP 包一条命令自动配置 Claude Code、Cursor、Codex CLI 等多个 AI 宿主
+- 本地流式传输行数据，仅向 LLM 发送摘要，Token 节省且本地交互 $0
+- 免费直连 BigQuery、Snowflake、Databricks、ClickHouse、MySQL、PostgreSQL 只读查询
+- React/Vue 3 组件支持透视表、CSV 导出等免费功能与 Excel 导出等 Pro 功能
 
 ## 适用场景
 
-- 在我的 Vue/React 应用中嵌入可透视分析的类 Excel 数据表格
-- 让业务用户用自然语言查询数据库并直接看到表格结果
-- 导出带样式的多级透视表 XLSX 报表（Pro）
+- 让 Claude Code 等 AI Agent 交互式分析 CSV/Parquet/数仓数据
+- 在 React/Vue 应用中嵌入数据表格与透视表
+- 用自有 API key 在应用内实现自然语言查询数据
+- 终端中生成 Unicode 图表与 TUI 查看分析过程
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A lightweight data grid with free pivot tables, Pro charts, and optional AI-powered data exploration for Vue 3 and R
-> L233: TinyPivot Pro includes an optional AI Data Analyst that lets users explore data using natural language. Ask questi
+> L17: ### One Engine, Three Ways to Use TinyPivot
+> L32: ## In-Agent Analytics (TinyPivot MCP App & Claude Plugin)
+> L23: |**AI Users & Data Analysts**|`@smallwebco/tinypivot-mcp`|Interactive Charts, Pivot Tables, Terminal Cards, Live Gh
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ed2ec47436c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6ad45af2ca89` · [字段定义](../../DATASET.md)*

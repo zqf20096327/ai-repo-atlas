@@ -2,45 +2,43 @@
 
 ⭐ 20 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kiingxo/slash-ai) · [官网](https://useslash.dev/) · 个人维护
 
-**移动端 AI 工作区：GitHub 变更开发与 VPS 运维一站处理**
+**从手机监控 Linux 服务器的 SSH 客户端，带需确认的 AI 运维代理**
 
-基于 Flutter 的移动优先应用，面向开发者的 GitHub 工作流与 VPS 运维工具：Prompt 模块提供仓库感知的 AI 对话以规划变更、生成编辑草案并自动开 PR；Code 模块为带语法高亮的手动编辑器，可请求 AI 定向修改与审查；Project 模块生成 24h/7d 仓库健康摘要并导出 PDF；Ops 模块通过 SSH 查看 VPS 指标、Docker 容器、systemd 服务并执行终端命令。AI 提供方支持 OpenAI 与 OpenRouter，凭据经 flutter_secure_storage 本地存储；Ops 不支持 Flutter Web。需 Flutter SDK 从源码运行。
+Flutter + Rust 构建的移动端 Linux 服务器运维应用：通过 SSH 添加服务器后，提供每秒流式的 CPU/内存/网络指标、终端、容器与服务查看、日志 tail、磁盘占用、cron、SSH 隧道等功能。安全检查只读取并打分。AI 部分：Agent 支持 Ops（SSH 操作服务器）、Build（GitHub 仓库）、Ask 三种模式，读操作直接执行、变更操作需用户确认；Sentinel 守护进程在服务器端按规则告警并可接入 Slack/Telegram 等通知渠道。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 仓库感知 AI 对话：生成变更草案、审查 diff、批准后自动开 PR
-- SSH 连接查看 CPU/内存/磁盘趋势、Docker 容器、systemd 服务并执行终端命令
-- 生成 24h/7d 仓库健康摘要（摘要/风险/行动项）并导出 PDF
-- PR 收件箱：过滤、搜索、评论、批准与请求修改
+- 每秒流式服务器指标、终端、日志、容器与 cron 管理
+- Agent 三模式（Ops/Build/Ask），变更操作需用户确认后执行
+- Sentinel 服务器端规则告警，支持 Slack/Teams/Telegram/ntfy 等通知
+- slashd 为 Rust 程序，经 SSH 通信、不开端口，并提供只读 MCP server
 
 ## 适用场景
 
-- 在手机上让 AI 生成代码变更并直接开出 PR
-- 移动端浏览仓库健康状态并导出 PDF 摘要
-- 随时 SSH 连接 VPS 查看容器与服务的实时状态
-- 在移动端审查、评论和批准 pull request
+- 在手机上查看多台 Linux 服务器的实时负载与进程
+- 让 Agent 排查某台服务器变慢的原因
+- 服务器磁盘/证书/服务异常时通过 IM 渠道收到告警
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: /slash is a Flutter app for shipping GitHub changes and watching live VPS runtime state from one place.
-> L9: - `Prompt`: repo-aware AI chat for planning changes, generating edits, and reviewing proposed diffs
-> L62: - AI providers supported today: `OpenAI` and `OpenRouter`
+> L3: Slash is an app for keeping an eye on your Linux servers from your phone.
+> L45: **Ask the agent.** Type something like "why is web-1 slow?" or "check every server and fix what's wrong". In Ops mo
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d46ecc9f7373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bddd93443ec2` · [字段定义](../../DATASET.md)*

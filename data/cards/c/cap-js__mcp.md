@@ -2,9 +2,9 @@
 
 ⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cap-js/mcp) · 组织维护
 
-**将 CAP 服务通过 MCP 协议暴露给 AI agent 的适配器插件**
+**给 SAP CAP 开发者的服务 MCP 协议适配插件**
 
-SAP CAP（Cloud Application Programming Model）的协议适配器插件，把 CAP 服务通过 Model Context Protocol 暴露，供 AI agent 以工具方式消费。提供 query 与 call 等通用工具，并支持特性开关：按 action/function 暴露专用工具、以服务名前缀避免多 MCP 服务器连接时的工具名冲突、切换 CQL/CQN 查询输入格式。可通过 @mcp.instructions 注解自定义发送给 agent 的服务器指令，支持 i18n 引用。需注意 SAP API Policy 对暴露 SAP 数据的约束。
+SAP CAP 生态的插件（protocol adapter），将 CAP 服务通过 Model Context Protocol 暴露给 AI agent 消费。README 不含安装与配置步骤，具体用法指向官方文档；使用时须遵守 SAP API Policy 与相关许可条款，在通过 MCP 端点暴露 SAP 服务或数据前确认合规。项目通过 GitHub issues 接收功能建议与缺陷报告，安全漏洞按安全政策私下披露，版权归 SAP SE 及贡献者。
 
 ## 筛选速览
 
@@ -20,25 +20,23 @@ SAP CAP（Cloud Application Programming Model）的协议适配器插件，把 C
 
 ## 能力要点
 
-- 把 CAP 服务以 MCP 工具形式暴露给 agent
-- per_action_tool 将每个 action/function 暴露为专用工具
-- 工具名服务前缀避免多 MCP 服务器连接冲突
-- @mcp.instructions 注解自定义 agent 初始化指令，支持 i18n
+- 将 CAP 服务适配为 MCP 协议端点供 agent 调用
+- 以 CAP plugin 形式集成到现有 CAP 应用
+- README 声明须遵循 SAP API Policy 与许可条款
 
 ## 适用场景
 
-- 让 AI agent 查询和调用已有的 CAP 业务服务
-- 多个 MCP 服务器共存时避免工具命名冲突
-- 通过注解为 agent 提供领域特定的使用说明
+- 把已有 CAP 服务的业务数据与操作暴露给 AI agent
+- 在 SAP BTP/CAP 项目中接入 MCP 生态工具链
+- 企业内通过统一协议向 agent 开放受治理的服务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:企业应用/MCP 基础设施
 
 ## 证据(README 行号)
 
 > L5: This is a protocol adapter for the Model Context Protocol to expose CAP services for agent consumption. For more inf
-> L25: |`per_action_tool`|`false`|Expose each action/function as its own dedicated tool instead of the generic `call` tool
 
 ## 星数曲线
 
@@ -54,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c34c3c374765` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0968af019e71` · [字段定义](../../DATASET.md)*

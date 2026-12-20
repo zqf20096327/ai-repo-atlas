@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hoangann2000/figma-mcp-console) · [官网](https://www.npmjs.com/package/figma-mcp-console) · 个人维护
 
-**让 AI 助手通过 MCP 实时读写 Figma 的本地服务器**
+**让 AI 助手实时读写 Figma 的 MCP server，无需 API token**
 
-MCP 服务器，通过本地桥接（端口 2000）与 Figma Desktop 开发插件通信，使 AI 客户端无需 Figma API token 即可读写设计文件。功能包括：按 Figma 链接实现界面并导出图标/图片到代码项目、按需求描述在 Figma 中绘制界面并截图自检、设计 token 同步、批量图层编辑。支持 Claude、Cursor、Copilot、Codex 等 MCP 客户端，通过 npx 运行，需 Node.js 18+、Figma Desktop 与手动导入插件。多个 Figma 文件与多个项目会话可共享同一本地桥。
+一个通过 Figma 桌面插件与本地桥接通信的 MCP server：AI 客户端经标准 stdio 通道连接后，可读取 Figma 帧并生成代码与资源、根据需求描述在 Figma 中绘制界面并截图自检、绘制 11 种标注法的图表、把网页绘制为可编辑图层、双向同步设计 tokens、运行设计检查。默认只读，需在插件中解除。需要 Node.js 18+ 与 Figma Desktop 应用，经 npx 运行，面向使用 AI 编码工具的前端/设计协作开发者。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ MCP 服务器，通过本地桥接（端口 2000）与 Figma Desktop 开发插�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 免 Figma API token、无速率限制的本地桥接架构
-- Figma→Code 按链接实现界面并导出真实图标与图片
-- Requirement→Figma 按需求绘制界面并截图自检修正
-- 单桥多文件/多项目：通过 file 参数跨文件操作
+- Figma ↔ AI 双向操作：帧转代码、需求转设计、设计 tokens 与 CSS/JSON 互转
+- 11 种图表类型（userflow/BPMN/ERD/sequence/C4 等）绘制为标准标注法的可编辑图层
+- Web → Figma：绘制网页或录制浏览流程为带箭头串联的屏幕序列
+- 默认只读，插件活动日志记录每条 AI 命令
 
 ## 适用场景
 
-- 把 Figma 设计稿交给 AI 在代码项目中实现
-- 让 AI 根据需求描述直接在 Figma 里画界面
-- 在 Figma 与代码之间同步设计 token / 设计系统
+- 把 Figma 设计稿直接实现进项目并导出图标图片
+- 用自然语言在 Figma 中画出页面草图并自动修正
+- 把网页或用户流程录制为 Figma 屏幕流程图
+- 在 Figma 变量与代码侧设计 tokens 之间同步
 
 ## 场景标签
 
- · 领域:开发工具/设计-代码集成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: > **Let your AI assistant design in Figma — no API token, no rate limits.**
-> L12: - 🖥️ **Figma → Code** — paste a link to a Figma frame, and the AI implements that exact screen in your codebase, ex
-> L119: Standard MCP stdio transport — any client works. Set the command to `npx` with args `["-y", "figma-mcp-console@lat
+> L7: > **Let your AI assistant read and design in Figma — no API token, no rate limits.**
+> L121: Standard MCP stdio transport — any client works. Set the command to `npx` with args `["-y", "figma-mcp-console@lat
+> L24: You need Node.js 18+ and the **Figma Desktop** app (the web app cannot run development plugins).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `cbeac866ea70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `de0d507048b5` · [字段定义](../../DATASET.md)*

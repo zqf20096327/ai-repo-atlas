@@ -2,9 +2,9 @@
 
 ⭐ 20 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cubert-hyperspectral/cuvis-ai) · [官网](https://docs.cuvis.ai/) · 组织维护
 
-**构建高光谱视频 AI 处理管线的模块化节点框架**
+**给开发者构建高光谱视频实时 AI 处理管线的模块化框架**
 
-由 Cubert（高光谱相机制造商）维护的开源框架，用于搭建处理高光谱视频数据的 AI 管线：管线由可复用的模块化节点组成，本仓库提供 40+ 领域节点（异常检测、预处理、波段选择等），核心编排、两阶段训练、gRPC 服务与插件系统在 cuvis-ai-core 仓库；数据读取依赖 cuvis-ai-dataloader 插件（含 Cuvis SDK，支持 .cu3s/.cu3 与 TIFF+PNG 格式）。通过 uv/pip 作为库安装，GPU 支持需另参阅安装指南配置 CUDA。
+开源可扩展框架，用于搭建处理高光谱视频数据的 AI 管线：处理与结构化光谱数据、训练与应用机器学习模型、可视化结果并部署到实时环境。管线由可复用模块化节点构成，支持自定义插件与外部集成。项目拆分为三个仓库：core 提供节点基类与管线编排，schemas 提供共享 Protobuf/gRPC 定义，本仓库为目录仓库，内置 160+ 节点（异常检测、预处理、波段选择等）。数据读取在独立 dataloader 插件中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 40+ 领域专用节点（异常检测、预处理、波段选择等）
-- 模块化节点 + 插件系统 + gRPC 服务架构
-- 两阶段训练机制，支持实时环境部署
-- 可插拔数据模块支持 .cu3s/.cu3 与 TIFF+PNG
+- 160+ 内置节点：异常检测、预处理、波段选择等
+- 模块化节点插件系统，可扩展外部集成
+- 支持实时环境部署与两阶段训练
+- gRPC 服务与 Protobuf schema 跨仓库共享
 
 ## 适用场景
 
-- 为高光谱视频数据搭建从预处理到模型应用的管线
-- 在高光谱硬件与应用之间做实时处理与部署
-- 通过插件扩展自定义处理节点或外部集成
+- 搭建高光谱视频的实时异常检测管线
+- 对高光谱数据做预处理与波段选择分析
+- 训练并部署自定义机器学习模型到边缘/实时场景
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: Cuvis.AI is an opensource and extensible framework for building AI powered processing pipelines for hyperspectral v
+> L11: CUVIS.AI is an opensource and extensible framework for building AI powered processing pipelines for hyperspectral v
 > L13: Pipelines are built from reusable modular nodes and can be extended with custom plugins or external integrations.
+> L22: |`cuvis-ai-core`|Framework: base `Node` class, pipeline orchestration, two-phase training, gRPC services, plugin sy
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5636356e87b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `786e0ae907be` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Kotlin · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jaggerjack61/OpenCodeMobile) · [官网](https://github.com/jaggerjack61/OpenCodeMobile/releases/latest) · 个人维护
 
-**OpenCode Go 的原生 Android 聊天客户端**
+**OpenCode Go 的原生 Android 聊天客户端：手机上与多模型对话**
 
-Kotlin + Jetpack Compose 编写的 Android 应用，接入 OpenCode Go 的 OpenAI 兼容端点，可对话 GLM、Kimi、DeepSeek、Qwen、MiniMax 等 25 个内置模型。支持流式 Markdown 渲染、按会话调节思考力度（Auto 到 Max 八档）、可见的思维链与工具调用步骤、免 API key 的 Brave/DuckDuckGo 网络搜索引用、图片与音频附件、沙箱 shell 工具（默认关闭）以及 5 小时/周/月用量面板。API key 用 Android Keystore 加密，对话仅存本地。需 Android 8.0+ 和 OpenCode 订阅，以 APK 形式分发。
+用 Kotlin 与 Jetpack Compose 编写的 OpenCode Go 原生 Android 客户端，通过其 OpenAI 兼容 chat completions 端点流式对话。功能含 Markdown 流式渲染、从服务端拉取并缓存的实时模型列表（含免费模型筛选）、按聊天的 thinking effort 设置、可展开的推理与工具步骤、联网搜索（Brave 回退 DuckDuckGo，无需搜索 API key）、可选沙箱 shell 工具、图像/音频附件、用量面板与重置倒计时。API key 用 Android Keystore 加密。使用需 Android 8.0+ 及 OpenCode Go/Go Plus 订阅与 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Kotlin + Jetpack Compose 编写的 Android 应用，接入 OpenCode Go 的 OpenA
 
 ## 能力要点
 
-- 25 个 OpenCode Go 模型可搜索切换，支持自定义模型 ID
-- 思考力度按会话八档可调，Thought/Searched/Ran 步骤可展开查看
-- 免搜索 API key 的网页搜索与来源引用
-- API key 经 Android Keystore 加密，对话不离开设备
+- 从 OpenCode Go 拉取实时模型列表并缓存，支持 Free/Images/Thinking 筛选
+- 流式 Markdown 渲染与可展开的 Thought/Searched/Ran 步骤
+- web_search 工具无需搜索 API key，Brave Search 回退 DuckDuckGo
+- API key 经 Android Keystore 加密，对话仅保存在本机
 
 ## 适用场景
 
-- 在手机上使用 OpenCode Go 订阅对话各家模型
-- 查看模型回答前的推理与搜索步骤
-- 跟踪订阅的 5 小时/周/月用量限额
+- 在手机上通过 OpenCode Go 订阅与 GLM、Kimi、DeepSeek 等模型对话
+- 跟踪自己套餐的 5 小时/周/月用量与重置时间
+- 让模型联网搜索并引用来源后作答
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A native Android client for OpenCode Go.**
-> L22: - **Streaming chat** with Markdown rendering: headings, lists, tables, inline code and scrollable code blocks.
-> L230: - Chats are sent to `POST {baseUrl}/chat/completions` with `stream: true`, and parsed as server-sent events.
+> L4: Chat with GLM, Kimi, DeepSeek, Qwen, MiniMax and more from your phone, in the same monochrome, monospace style as Op
+> L252: - Chats are sent to `POST {baseUrl}/chat/completions` with `stream: true`, and parsed as server-sent events.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `cf6135cc2830` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `382f4774e4d8` · [字段定义](../../DATASET.md)*

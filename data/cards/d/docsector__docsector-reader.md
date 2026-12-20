@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/docsector/docsector-reader) · [官网](https://docsector.com) · 组织维护
 
-**面向 AI 的文档渲染引擎：Markdown 文档站 + LLM/Agent 友好层**
+**文档渲染引擎：将 Markdown 构建为可导航的文档站并提供 AI 友好特性**
 
-基于 Vue 3、Quasar v2 与 Vite 构建的文档渲染引擎，将 Markdown 转为多语言、带语法高亮、明暗主题与锚点导航的文档站。AI 部分覆盖：面向 LLM 爬虫自动返回纯 Markdown、llms.txt / llms-full.txt 生成、MCP Server 与 WebMCP 浏览器工具、Agent Skills 发现索引、基于 Cloudflare AI Search 的可选文档助手面板，以及 Open in ChatGPT/Claude 链接。构建期编译页面、按需加载内容，以 npm 包形式发布。
+基于 Vue 3、Quasar v2 与 Vite 的文档渲染引擎，把 Markdown 内容渲染为带语法高亮、i18n、深浅主题与锚点导航的文档站，支持静态 SSR/SSG 部署为纯文件。AI 相关特性面向 LLM 与 agent 的内容分发与接入：复制页面为 Markdown、`.md` 后缀与 `Accept: text/markdown` 协商、llms.txt 生成、AI 爬虫识别与 robots.txt 白名单、可选 MCP 服务器与 WebMCP 浏览器工具，以及基于 Cloudflare AI Search 的可选文档助手面板。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 对已知 AI 爬虫（GPTBot、ClaudeBot 等 24 个）自动提供纯 Markdown，robots.txt 显式放行
-- 自动生成 /mcp MCP Server、llms.txt、agent-skills 索引与 WebMCP 浏览器工具
-- 可选文档助手面板（Cloudflare AI Search 后端）
-- Markdown 渲染、i18n、KaTeX/Mermaid、构建期 SSG 与懒水合
+- Copy Page 一键复制页面为原始 Markdown 供粘贴到 LLM
+- 自动生成 MCP 服务器与 llms.txt/llms-full.txt 索引
+- 对已知 AI 爬虫自动返回原始 Markdown 并生成 AI 友好 robots.txt
+- 可选 AI 助手面板经内部同源端点接入 Cloudflare AI Search
 
 ## 适用场景
 
-- 把 Markdown 项目文档发布为可导航的多语言文档站
-- 让文档站对 LLM 爬虫与 AI 助手友好可发现、可问答
-- 为 Claude Desktop/VS Code 等提供文档 MCP 接入
+- 为开源项目构建支持多语言的文档站
+- 让文档内容可被 LLM 与 agent 直接读取和检索
+- 通过 MCP 为 Claude Desktop、VS Code 等接入文档
 
 ## 场景标签
 
- · 领域:开发者文档/Web 工程
+ · 领域:开发者工具/文档构建
 
 ## 证据(README 行号)
 
 > L5:  A documentation rendering engine built with Vue 3, Quasar v2 and Vite with AI features.
-> L32: - 🤖 **AI Assistant Panel** — Optional documentation assistant drawer backed by Cloudflare AI Search through an inte
+> L14: Transform Markdown content into beautiful, navigable documentation sites — with i18n, syntax highlighting, OS-aware
+> L36: - 🔌 **MCP Server** — Auto-generated MCP server at `/mcp` for AI assistant integration (Claude Desktop, VS Code, etc
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ccd17abff074` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `193e66fdd2ee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/albegosu/second-brain) · [官网](https://albegosu.github.io/second-brain/) · 个人维护
 
-**把 UI 灵感收藏自动整理为私有 wiki 与 DESIGN.md 的个人工具**
+**个人 UI 灵感收藏引擎：视觉模型整理成私有 wiki 并生成 DESIGN.md**
 
-从手机或电脑分享 X/Instagram/LinkedIn 帖子、网页、截图或照片，由视觉模型读取画面、从像素测量配色并按 design/features/tools/practices 归档到私有 wiki 仓库；代码统计反复出现的选择生成 taste.md 与 DESIGN.md（经对比度检查的设计 tokens），并产出 AGENTS.md 供编码 agent 遵循。引擎以 git clone 加 bin/setup 安装，worker 默认跑在 GitHub Actions，也可本机或命令行运行；支持 Ollama/OpenAI/Anthropic/Gemini/OpenRouter 作为模型提供方，并附 Claude skill 与只读 MCP 服务器。已知限制：wiki 由模型撰写可能过度概括（每条声明指向逐字源笔记）、时序信息刻意省略、Instagram/LinkedIn 采集使用浏览器 cookie 违反平台条款。
+从任意应用分享帖子、网页、截图或照片，视觉模型读取画面、从像素测量配色，将内容按设计/功能/工具/实践归档到私有 wiki 仓库，并统计重复选择形成 taste profile，生成设计 tokens 形式的 DESIGN.md 与编码 agent 规则的 AGENTS.md。默认通过 GitHub Actions 运行 worker，也可在本地 Mac 或 Supabase inbox 运行；README 列出模型生成 wiki 可能过度概括、静态帧无法测量时长、Instagram/LinkedIn 依赖浏览器 cookies 等已知限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 视觉模型从捕获画面提取特征与配色并按主题归档
-- 自动生成 taste.md 与对比度检查、lint 清洁的 DESIGN.md tokens
-- iPhone/Mac Shortcuts、Android 捕获页、命令行多端采集
-- worker 默认运行于 GitHub Actions，无需依赖个人电脑；提供 Claude skill 与只读 MCP 服务器
+- 视觉模型从像素测量配色并按封闭词表分类归档
+- 生成 contrast-checked、lint-clean 的 DESIGN.md 设计 tokens
+- 通过 MCP 只读服务器接入 Cursor、Codex、VS Code、Gemini CLI 等多个 agent
+- GitHub Actions 默认运行，无需自有电脑常开
 
 ## 适用场景
 
-- 把刷到的界面设计灵感随手收藏并自动整理成个人设计知识库
-- 将个人审美沉淀为 DESIGN.md 供编码 agent 设计时遵循
-- 汇总自己常用的工具与实践成 stack.md 与 agent 规则
+- 把刷到的 UI 灵感自动整理成可检索的私有 wiki
+- 让 Claude Code 等编码 agent 按我的品味生成 DESIGN.md 并据此构建界面
+- 用 iOS Shortcuts 或 Android 分享面板一键收藏设计素材
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: **Save UI inspiration from any app. A vision model curates it into a private wiki
 > L10: - **Curated, not dumped.** A vision model reads the frames, measures the palette
+> L13: - **Your DESIGN.md.** The taste, any saved style or a collection of yours becomes a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `76a788f50c74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `86cf751fc26e` · [字段定义](../../DATASET.md)*

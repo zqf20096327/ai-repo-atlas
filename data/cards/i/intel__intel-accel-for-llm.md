@@ -1,10 +1,10 @@
 # intel/intel-accel-for-llm
 
-⭐ 21 · C · 推送 2026-12-18 · [GitHub](https://github.com/intel/intel-accel-for-llm) · 组织维护
+⭐ 21 · C · 推送 2026-12-18 · [GitHub](https://github.com/intel/intel-accel-for-llm) · 组织维护 · 中文 README
 
-**利用 Intel 硬件加速器提升 LLM 推理性能的 IAXL 库**
+**用 Intel 硬件加速器提升 LLM 推理性能的 KV 缓存加速库**
 
-Intel 维护的 LLM 推理加速库：通过 QAT/IAA 硬件压缩 KV cache（DEFLATE、BF16 字节 shuffle），配合 DSA+GDRCopy 做传输，以 KVShrink vLLM V1 KV connector 形式接入 vLLM；提供容器启动脚本、REST 管理 API（cache 状态/逐出/持久化）与跨节点 RDMA KV Cache 复用。安装需内核参数、QAT 驱动、GDRCopy 驱动与 DSA 配置，容器内可 pip 安装。给在 Intel 平台运行 vLLM 的开发者使用。
+iaxl（intel-accel-for-llm）利用 Intel QAT/IAA 硬件压缩器与 DSA+GDRCopy 传输通道，对 vLLM 的 KV 缓存做 DEFLATE 压缩、DDR 淘汰与跨节点 RDMA 复用。以 vLLM V1 KV connector（KVShrink）形式接入，通过 setvars.sh 按 NUMA 拓扑自动分配每 rank 的 CPU/QAT/DSA 资源，并提供 localhost:18700 管理接口查询缓存状态、开关自动淘汰与持久化缓存组。要求主机内核开启 IOMMU 并安装 QAT 与 GDRCopy 驱动，通过容器化 start.sh 启动服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Intel 维护的 LLM 推理加速库：通过 QAT/IAA 硬件压缩 KV cache（DEF
 
 ## 能力要点
 
-- QAT/IAA/CPU 多后端 KV cache 压缩，环境变量可切换
-- KVShrink：vLLM V1 KV connector，TP/DP 资源按 NUMA 拓扑自动配置
-- REST 管理 API：cache status/evict/persist
-- 跨节点 RDMA KV Cache 存储与复用（remote_pool）
+- QAT/IAA/CPU 三种压缩后端，KV 缓存 DEFLATE 压缩（等级 1-9、BF16 byte-shuffle）
+- 以 vLLM V1 KV connector（KVShrink）接入，setvars.sh 按 GPU NUMA 拓扑自动配置每 rank 资源
+- REST 管理接口：缓存状态查询、DDR 自动淘汰水位控制、缓存组持久化
+- remote_pool 支持经 RDMA 在独立节点存储与复用 KV Cache
 
 ## 适用场景
 
-- 在带 QAT/IAA/DSA 的 Intel 服务器上加速 vLLM 推理
-- 压缩 KV cache 降低显存/内存占用并复用缓存
-- 跨节点部署远程 KVStore 复用 KV Cache
+- 在带 Intel QAT/DSA 的服务器上加速 vLLM 长上下文推理
+- KV 缓存超出显存时配置自动 DDR 淘汰与持久化
+- 跨节点通过 RDMA 复用 KV Cache
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Intel 维护的 LLM 推理加速库：通过 QAT/IAA 硬件压缩 KV cache（DEF
 ## 证据(README 行号)
 
 > L5: `iaxl` uses Intel hardware accelerators to improve LLM inference performance.
-> L91: KVShrink is a vLLM V1 KV connector based on IAXL `KVStore`. Configure `setvars.sh`, then start the container:
+> L98: KVShrink is a vLLM V1 KV connector based on IAXL `KVStore`. Configure `setvars.sh`, then start the container:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `89fecb4167d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f5cf8eff3145` · [字段定义](../../DATASET.md)*

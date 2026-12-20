@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Deathburgerz013/HOLO-Invariant) · 个人维护
 
-**AI 会话/交接场景下的状态连续性验证框架**
+**跨 AI/软件交接保存修正与证据的确定性连续性校验框架**
 
-Python 框架，面向需要在会话、模型、工具与执行环境之间保持可验证状态的开发者。它将连续性外化为可检查的工件：追加式 SHA-256 链接历史、修正谱系保留原始记录、确定性规范 JSON 身份、精确 schema 校验、执行许可与授权分离。提供 18 个 CLI 命令、3 个公共 schema 与 MCP 工具，附 EnvPath 本地界面（搜索与草稿导出无需模型，聊天需已安装的 Ollama 模型）。明确声明不建立真相、权限或通用智能，跨模型连续性仍为实证目标。
+HOLO-Invariant 是一个 Python 框架，用于在会话、模型、工具与执行环境之间保存、重建和校验状态。它将连续性外化为可检查的证据工件（SHA-256 链式追加历史、修正谱系、精确 schema 回执），不把模型上下文或输出视为权威。分三层：可执行不变量校验层、连续性协议层与研究实验层，单向权限边界。提供 19 个 CLI 命令、5 个公开 schema、MCP 工具与资源，以及 LangGraph/Temporal/Letta/in-toto 等无依赖协议适配边界。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python 框架，面向需要在会话、模型、工具与执行环境之间保�
 
 ## 能力要点
 
-- 追加式 SHA-256 链接历史与修正谱系保留原始记录
-- 验证与授权分离：观测回执不授予写/执行权限
-- 面向 LangGraph/Temporal/Letta/in-toto 的无依赖协议适配器
-- 18 个 CLI 命令、公开基准 fixture 与 CI 可复现评测
+- append-only SHA-256 链式历史，修正保留原始记录与谱系
+- 拒绝未声明字段与重哈希伪造体，确定性重放与重建
+- 19 个 CLI 命令与 1 个 MCP 工具（idx_check）、2 个 MCP 资源
+- 面向 LangGraph/Temporal/Letta/in-toto 的无依赖适配边界
 
 ## 适用场景
 
-- 跨会话/跨模型交接时保留并核验修正与证据
-- 对任意连续性系统按公开 fixture 打分评测
-- 为 agent 记忆编辑提供提案边界而非直接写入
+- 为多会话/多模型的 agent 工作流保存修正与证据链
+- 对连续性系统按公开 fixture 做可复现基准评分
+- 在恢复上下文时校验外部保留证据而非信任传入状态
 
 ## 场景标签
 
-`Agent 记忆` `模型评测` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L54: HOLO-Invariant is a Python framework for preserving, reconstructing, and
-> L55: checking state across sessions, models, tools, and execution environments.
-> L62: HOLO is not a model, agent, vector database, or autonomous authority. It is a
+> L57: HOLO-Invariant is a Python framework for preserving, reconstructing, and
+> L65: HOLO is not a model, agent, vector database, or autonomous authority. It is a
+> L289: The adapters are dependency-free protocol boundaries. They accept ordinary
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `58c8797e39e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `20775972b1af` · [字段定义](../../DATASET.md)*

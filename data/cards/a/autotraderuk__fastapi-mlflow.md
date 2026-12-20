@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/autotraderuk/fastapi-mlflow) · 组织维护
 
-**把 MLflow 模型部署为 JSON API 的 FastAPI 库**
+**给开发者提供 MLflow 模型的 FastAPI JSON API 封装**
 
-Python 库，提供 build_app 函数将已加载的 MLflow pyfunc 模型包装为 FastAPI 应用，自动生成 API 文档，通过 Uvicorn 等 ASGI 服务器运行；支持借 FastAPI 子应用托管多个模型，也可直接构建预测函数以自定义路由挂载。限制：仅支持含简单数据类型的扁平 MLflow schema，不支持嵌套对象或数组字段。生产运行需另行搭配 ASGI 服务器（如 Uvicorn/Hypercorn）。面向使用 MLflow 管理模型的开发者。
+Python 库，用 build_app 将本地或远程加载的 MLflow pyfunc 模型包装为 FastAPI 应用，提供 JSON 预测端点并自动生成可交互的 API 文档；支持通过 FastAPI Sub Applications 在同一服务中挂载多个模型，也可自定义预测端点的路由挂载位置。限制为仅支持简单数据类型的扁平 MLflow schema，不支持嵌套对象/数组字段。生产运行需另配 ASGI 服务器（如 Uvicorn/Hypercorn）。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@ Python 库，提供 build_app 函数将已加载的 MLflow pyfunc 模型包装�
 
 ## 能力要点
 
-- build_app 将 MLflow pyfunc 模型包装为 FastAPI 应用
-- 自动生成模型 API 文档并可在线测试
-- 支持子应用托管多个模型与自定义路由挂载
+- build_app 一行封装 MLflow pyfunc 模型为 JSON API
+- 自动生成可交互的 API 文档页面
+- 通过 FastAPI Sub Applications 挂载多个模型
+- 支持自定义预测端点路由
 
 ## 适用场景
 
-- 把训练好的 MLflow 模型快速暴露为 JSON 预测接口
-- 在同一个 FastAPI 服务中托管多个模型
-- 为模型端点定制路由与挂载方式
+- 把训练好的 MLflow 模型快速暴露成 REST 预测接口
+- 在同一 FastAPI 服务中托管多个模型
+- 为模型服务生成可测试的 API 文档
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `a7c2767dee5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cee0eb6b3925` · [字段定义](../../DATASET.md)*

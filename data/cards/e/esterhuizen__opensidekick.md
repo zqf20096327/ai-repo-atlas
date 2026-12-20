@@ -2,9 +2,9 @@
 
 ⭐ 22 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/esterhuizen/opensidekick) · 个人维护
 
-**供用户自带任意 LLM 的 Chrome 开源浏览器操作 Agent 侧边栏扩展**
+**自带模型的 Chrome 侧边栏 AI 浏览器代理扩展**
 
-MV3 Chrome 扩展，在侧边栏提供感知当前页面的对话与代理式浏览器操作：点击、输入、填表、跨标签页导航，支持视觉截图、多标签管理、定时任务、工作流录制回放，并可通过 MCP 连接外部工具服务器。模型由用户自带，经 OpenAI 兼容协议或 Anthropic Messages API 接入 OpenRouter、OpenAI、Gemini、Groq 或本地 Ollama/LM Studio，密钥仅存于浏览器。内置三档自主模式、站点白名单、敏感站点逐次确认等安全层。MIT 许可，可从 Chrome Web Store 安装或以源码加载。
+以 Manifest V3 Chrome 扩展形式运行的浏览器代理，驻留在侧边栏读取当前页面并执行点击、输入、填表、跨标签页导航等操作。通过 OpenAI 兼容 /chat/completions 或 Anthropic Messages API 接入任意服务商，支持 OpenRouter、OpenAI、Claude、Gemini、Groq、Venice AI 及 Ollama/LM Studio 本地模型，API key 保存在浏览器本地。提供三档自主权模式、限定站点模式、支付/删除操作强制确认、页面变更防护与提示注入标记等安全层，另有工作流录制回放、定时任务、MCP 工具服务器接入。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ MV3 Chrome 扩展，在侧边栏提供感知当前页面的对话与代理式浏
 
 ## 能力要点
 
-- 代理式页面操作：点击/输入/滚动/拖拽/快捷键，按元素引用执行
-- 任意提供商接入：OpenAI 兼容协议与 Anthropic Messages API，含本地 Ollama/LM Studio
-- 三档自主模式 + 站点白名单 + 购买/删除类操作强制确认的安全层
-- 定时任务、工作流录制回放与 MCP 工具服务器连接
+- 接入任意模型：OpenAI 兼容协议与 Anthropic Messages API 双协议，含 Ollama/LM Studio 本地模型
+- 三档自主权模式与限定站点模式，支付/删除类点击强制确认
+- 支持多标签页操作、视觉截图理解与页面工作流录制回放
+- 可连接远程 MCP 工具服务器，并允许本地编码代理通过桥接驱动浏览器
 
 ## 适用场景
 
-- 让 AI 代我在网页上填表、点击、跨标签页完成操作
-- 用本地 Ollama 模型在浏览器里跑隐私优先的 Agent
-- 把重复网页任务录制成工作流后按需回放
+- 让 AI 代理代我填写表单、点击页面、跨标签完成浏览器任务
+- 用自己的 API key 或本地模型在浏览器里跑代理，不走第三方中间服务
+- 录制一次操作流程，之后让代理在新页面上智能重放
+- 让 Claude Code/Cursor 等 MCP 客户端驱动我的真实浏览器执行操作
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ MV3 Chrome 扩展，在侧边栏提供感知当前页面的对话与代理式浏
 ## 证据(README 行号)
 
 > L5: **OpenSidekick is an open-source AI agent that lives in Chrome's side panel, reads
-> L7: across tabs — using _any_ model you choose.** OpenRouter, OpenAI, Claude, Gemini,
-> L53: - **Agentic browser control** — reads an accessible map of the page and clicks,
+> L63: - **Any provider, any model** via two protocols:
+> L68: - **Safety layer** — three autonomy modes: **plan-first** (the agent proposes a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `c3941b0cc498` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `658c29826630` · [字段定义](../../DATASET.md)*

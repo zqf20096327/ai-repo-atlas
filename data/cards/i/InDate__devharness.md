@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/InDate/devharness) · 个人维护
 
-**让 AI 助手通过 Chrome DevTools Protocol 直接调试 Web 应用的 MCP 服务器**
+**给 AI 助手接上 Chrome 调试能力的 MCP 服务器**
 
-MCP server，通过 Chrome DevTools Protocol 驱动 Chrome 与 Node.js：为 AI 代理提供独立 Chrome 窗口以打开应用、点击填表，读取浏览器控制台错误与 dev server 日志，支持断点/单步/变量检查、网络与存储检查、页面死链/死按钮检测。操作步骤编号并可保存为 sequence 重放，可导出为 Playwright/Puppeteer 测试；agent 无法自行标记 issue 已修复，需人工确认。需本机安装 Chrome 与 Node.js 18+，以 Claude Code 插件或 npx 运行。
+devharness 是一个 MCP 服务器，通过 Chrome DevTools Protocol 驱动 Chrome 与 Node.js：为 AI agent 提供独立临时配置的浏览器窗口，支持打开应用、点击填表、读取控制台错误与开发服务器日志、设置断点并检查变量。它可启动/重启开发服务器并监视端口，把操作步骤存为可回放的序列，导出为 Playwright/Puppeteer 测试，并提供 bench 面板让用户标注元素与截图反馈。安装依赖 Chrome 与 Node.js 18+，通过 Claude Code 插件、npx 或源码构建使用。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ MCP server，通过 Chrome DevTools Protocol 驱动 Chrome 与 Node.js：为 AI 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 代理在独立 Chrome 配置文件中操作应用并读取控制台错误与服务器日志
-- Chrome 与 Node.js 双端断点调试，source map 支持在 TypeScript 行设断点
-- 操作序列可保存重放并导出为 Playwright/Puppeteer 测试
-- 多 agent 各自驱动同一 Chrome 的独立标签页
+- 断点调试：行断点、条件断点、DOM/事件断点，支持 Chrome 与 --inspect 的 Node.js 同时调试
+- 操作序列可保存回放，并导出为 Playwright 或 Puppeteer 测试
+- bench 面板：点击元素并附截图标注，自动记录 selector 与源文件
+- 开发服务器端口监视，服务器挂掉时阻止浏览器操作以免误报
 
 ## 适用场景
 
-- 让 AI 代理代替我打开应用复现并验证 bug 修复
-- 代理自动检查页面的死按钮、死链接与布局问题
-- 记录可复现步骤并在修复后重放验证
+- 让 AI agent 打开 localhost 应用并验证表单、按钮等功能
+- 让 agent 读取控制台与服务端日志自行定位并修复 bug
+- 记录复现 bug 的步骤序列，修复后自动重放验证
+- 用户通过标注面板把难以描述的界面问题指给 agent
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ MCP server，通过 Chrome DevTools Protocol 驱动 Chrome 与 Node.js：为 AI 
 
 ## 证据(README 行号)
 
-> L109: devharness is an MCP server that drives Chrome
-> L13: devharness gives the agent its own Chrome window. It opens your app, clicks and
+> L104: devharness is an MCP server that drives Chrome
+> L72: You need **Google Chrome** installed in its usual place and **Node.js 18** or
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `590b2981ea7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `65b41f1b89a3` · [字段定义](../../DATASET.md)*

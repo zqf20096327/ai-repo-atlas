@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/srvskr1/stellenpilot) · [官网](https://stellenpilot.dev) · 个人维护
 
-**德国求职者的本地求职助手：每日找岗、评分并生成求职信**
+**德国求职者的本地 AI 求职平台：匹配打分并生成 CV**
 
-面向德国求职市场的本地应用：每日自动从 7 个招聘板和约 200 个公司官网采集新职位、去重，并将职位与用户简历比对给出 0-100 分及差距说明；对高分职位生成定制简历与求职信（Word/PDF），内置 truth guard 拒绝简历无依据的句子。内置 AI 在本地运行（基于 llama.cpp 与 Qwen3.5 模型），也可配置 Ollama 或 Claude/OpenAI；连接 Gmail 后可跟进申请回复，提供模拟面试与准备包。应用不代为投递或联系公司，支持英文与德文界面。
+面向德国求职市场的求职分析与应用平台：每日从 7 个招聘板和约 200 个公司官网采集职位、去重、按 CV 打分 0-100，为高匹配职位生成 Word/PDF 格式的 CV 与求职信，含 Gmail 同步、面试准备、申请看板与求职分析。内置 AI 运行在本地（llama.cpp + Qwen3.5 模型），带 truth guard 拒绝 CV 无依据的句子；也可改用 Ollama 或云端模型。提供 Windows/Mac 安装包、Homebrew 与 pip 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每日自动采集 7 个招聘板与约 200 个公司官网职位并去重
-- 简历-职位评分（0-100）附真实差距说明，truth guard 拦截无依据表述
-- 内置本地 AI（llama.cpp + Qwen3.5）生成定制简历与求职信
-- Gmail 连接跟进申请往来，附模拟面试与准备包
+- 每日自动采集 7 个招聘板与约 200 个公司职位页并去重
+- 按 CV 对职位打分 0-100 并生成 CV 与求职信（Word/PDF）
+- truth guard 拒绝 CV 无法支撑的陈述
+- 内置本地 AI（llama.cpp + Qwen3.5），数据不出本机，支持切换 Ollama/Claude/OpenAI
 
 ## 适用场景
 
-- 在德国找技术或专业岗位，每天自动筛出新职位并按匹配度排序
-- 为心仪职位生成与简历内容一致投简历和求职信
-- 不想把简历上传云端，希望 AI 全程在本机运行
-- 准备面试时用模拟面试和准备包练习
+- 在德国求职时自动追踪新职位并了解自身 CV 差距
+- 为匹配职位生成基于真实经历的 CV 和求职信
+- 通过看板与统计掌握申请进度与回复率
 
 ## 场景标签
 
-`AI 助手` `网页抓取` `AI 写作` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **Every morning it finds new jobs, scores them against your CV and writes a tailored CV and cover letter for the bes
-> L51: How it works: collect from 7 job boards and 200 company sites, score every job 0 to 100, write a CV and cover lette
+> L5: Job analytics and AI job matching in one platform. Its agents find the jobs that fit you, show why your CV misses th
+> L48: * **Private.** The built in AI runs on your computer. Your CV never leaves it.
+> L75: MIT, see LICENSE. Credits for ideas and data are in NOTICE.md. The built in AI uses llama.cpp (MIT) and Qwen3.5 mod
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e55fad39d545` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3341df2a0a50` · [字段定义](../../DATASET.md)*

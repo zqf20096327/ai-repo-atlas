@@ -2,9 +2,9 @@
 
 ⭐ 20 · Lua · MIT · 推送 2026-11-25 · [GitHub](https://github.com/noir4y/comment-translate.nvim) · 个人维护
 
-**Neovim 注释与字符串翻译插件，支持本地 LLM**
+**在 Neovim 内用在线/本地 LLM 翻译代码注释与字符串**
 
-面向 Neovim 用户的翻译插件：通过悬停、沉浸式内联模式或选中替换，翻译代码注释与字符串。基于 Tree-sitter 检测目标（解析失败时回退正则），支持经典翻译 API（Google）与 LLM 后端（OpenAI/Anthropic/Gemini/Ollama），经 Ollama 本地端点可完全离线翻译，不向云端发送文本。API key 经 stdin 传给 curl，缓存仅存内存。要求 Neovim 0.10+、curl 与 plenary.nvim，经 lazy.nvim/packer.nvim 安装。
+一个 Neovim 插件，通过悬浮窗或沉浸式内联两种视图在编辑器内翻译注释与字符串，支持替换选中文本为译文。翻译后端可选经典翻译 API（如 Google）或 LLM（openai/anthropic/gemini/ollama），本地 Ollama 路径不将源文本发送到云端。使用 Tree-sitter 解析定位注释/字符串节点，解析失败时回退到正则；API key 经 stdin 传给 curl，缓存在内存中。要求 Neovim 0.10+、curl 与 plenary.nvim。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 悬停翻译、沉浸式内联翻译与选中替换三种模式
-- LLM 后端支持 openai/anthropic/gemini/ollama，Ollama 本地端点可完全离线
-- Tree-sitter 感知的注释/字符串检测，含注入语言与多种 heredoc 场景
-- API key 与请求体经 stdin 传给 curl，缓存仅内存不落盘
+- 悬浮翻译与沉浸式内联翻译两种模式
+- LLM 后端支持 openai/anthropic/gemini/ollama，本地模型无需联网
+- Tree-sitter 感知的注释/字符串检测，解析失败时正则回退
+- API key 经 stdin 传递，缓存仅存内存
 
 ## 适用场景
 
-- 在 Neovim 中悬停查看外语注释的翻译
-- 沉浸式模式下批量翻译当前缓冲区的注释
-- 敏感仓库中用本地 Ollama 模型做离线翻译
-- 将选中字符串直接替换为译文
+- 阅读外语注释的开源代码时悬浮即译
+- 用本地 Ollama 翻译敏感仓库代码且不外发文本
+- 把选中的注释或字符串直接替换为译文
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L6: Translate comments and strings directly in Neovim using hover or immersive inline views.
 > L7: Supports classic translation APIs as well as LLM backends, including fully local models via Ollama.
+> L21: - LLM translation support (`openai`, `anthropic`, `gemini`, `ollama`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `cd663654a286` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8c7890c9172a` · [字段定义](../../DATASET.md)*

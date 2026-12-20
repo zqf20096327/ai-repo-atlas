@@ -2,9 +2,9 @@
 
 ⭐ 20 · Scala · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/henrietteharmse/uml2semantics) · 个人维护
 
-**将 UML 类图转换为 OWL 2 本体的 Java 命令行工具**
+**把 UML 类图翻译为 OWL2 本体的 Java 命令行工具**
 
-读取 TSV 文件或 UML 工具导出的 XMI 文件中的类图信息（类、属性、关联、泛化集），生成 OWL 2 本体（RDF 文件），供后续对本体进行推理以发现不一致或非预期结果。面向从事概念建模与知识图谱工作的开发者与数据建模人员。支持 TSV 与 XMI 混合输入并用 overrides 选项控制优先级、可用 CURIE 覆盖将类与属性映射到已有链接数据（如 schema.org）。项目自述处于非常早期阶段，目前不支持枚举（XMI 路径）等特性，需 Java 11+ 运行环境。
+读取 TSV 文件或 UML 工具导出的 XMI 文件所描述的 UML 类图，生成 OWL2 本体与 SHACL shapes graph（Turtle 格式），支持类、属性/关联、枚举和泛型集的翻译；本体可配合推理器做一致性检查，shapes graph 用于校验数据。基于 Apache Jena 构建，以 jar 包形式发布，运行需 Java 17 或更新版本。README 自述项目处于早期开发阶段，功能尚不完整。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- TSV/XMI 两种输入格式，可混合并用 --overrides 控制优先级
-- 通过 CURIE/TSV 覆盖将类映射到已有链接数据（如 schema.org）
-- 提供 --no-global-disjointness 处理多继承场景
+- 读取 TSV 或 XMI（含 Enterprise Architect 导出）描述的类图
+- 同时生成 OWL2 本体与 SHACL shapes graph
+- 支持枚举翻译为 one-of 类与泛型集约束（sh:xone/sh:or/sh:not）
+- 提供 CLI 参数控制全局不相交假设与枚举值生成
 
 ## 适用场景
 
-- 把概念层的 UML 类图转成 OWL 2 本体用于逻辑一致性检查
-- 将既有 UML 模型与 schema.org 等链接数据词汇对齐
-- 从 Enterprise Architect 导出的 XMI 批量生成本体文件
+- 把概念模型类图转成 OWL2 本体供推理器发现不一致
+- 为类图生成 SHACL shapes 校验实例数据
+- 从 Enterprise Architect 的 XMI 导出构建本体
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: `uml2semantics` is an application that allows you to convert a UML class diagram to an OWL 2 ontology. Translating a
-> L2: class diagram to an OWL 2 ontology allows one to reason over the ontology and thereby discover possible
+> L1: `uml2semantics` is an application that allows you to translate a UML class diagram to an OWL 2 ontology. Translating
+> L16: This tool assumes that the UML class diagrams are conceptual models and as such they contain no implementation rela
+> L28: Java 17 or newer. Apache Jena 5, which uml2semantics builds on, requires Java 17.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `34f0dac041ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8f7b4c82de8c` · [字段定义](../../DATASET.md)*

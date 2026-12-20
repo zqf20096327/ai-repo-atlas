@@ -2,15 +2,15 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lucidrains/populora) · 个人维护
 
-**PopuLoRA 论文实现：共享基座上协同进化 LoRA 种群**
+**在共享基模型上演化 LoRA 种群的进化训练库**
 
-实现 PopuLoRA（Co-Evolving LLM Populations for Reasoning Self-Play）：在共享基座模型上维护 LoRA 适配器种群，通过选择、交叉、变异演化，并将最优个体合并回基座。支持逐权重矩阵配置算子、torchrun 分布式演化、对 gymnasium/dm_control 等环境的演化（evolve_with_env）、克隆选择（AIS）、多种群协同进化（proposer/solver/judge）与批量自回归生成。以 pip 包形式提供，标注 wip。
+PopuLoRA 论文的 Python 实现（标注 wip）：在共享基模型上维护 LoRA adapter 种群，经选择、交叉、变异进行进化，并将最优个体合并回基模型。支持按 LoRA 目标层配置变异/交叉参数、fitness sharing 小生境维持多样性、torchrun 多卡分布式进化、对接 gymnasium/dm_control 等环境的策略进化循环、Baldwin 式测试时训练、克隆选择超突变，以及多个种群间的协同进化与批量自回归生成。以 pip 包形式分发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 共享基座上的 LoRA 种群演化，最优个体合并回基座
-- torchrun 多 rank 分布式演化（仅同步 LoRA 权重）
-- evolve_with_env 对接 gymnasium/dm_control/isaac/maniskill 等环境
-- 多种群协同进化（probe/fitness 链式依赖）与批量生成
+- 选择-交叉-变异一步进化 LoRA 种群并支持按层配置算子参数
+- fitness sharing 小生境机制防止拥挤盆地挤出稀有个体
+- torchrun 多卡分布式评估与 checkpoint 断点续训
+- coevolve 框架支持 proposer/solver 等多种群协同进化
 
 ## 适用场景
 
-- 在 GPU 上对 LLM 做 LoRA 种群自博弈演化训练
-- 强化学习环境中用演化方法训练策略并合并最优个体
-- 构建 proposer/solver/judge 式协同进化训练流程
+- 对语言模型 LoRA adapter 做种群式进化搜索训练
+- 在 gymnasium/dm_control 等环境中进化策略网络
+- 研究测试时训练与协同进化机制
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Implementation of PopuLoRA: Co-Evolving LLM Populations for Reasoning Self-Play (Roger Castanyer et al., vmax.ai). M
-> L52: ## Environment evolution
+> L20: `pop.evolve_(fitnesses)` runs selection, parent selection, crossover, and mutation in one step. Batch evaluation al
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b00797d3b995` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `963aa6ccdf3d` · [字段定义](../../DATASET.md)*

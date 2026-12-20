@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
 
-**为开发者集中管理 Claude Code/Codex 会话的 macOS 原生应用**
+**为 Claude Code 与 Codex 多会话开发者提供统一管理与实时总览的桌面应用**
 
-面向同时运行多个编码 agent 会话的开发者：将 Claude Code 后台会话按 Space→Project→Chat 三层组织，用颜色状态标出哪些会话在工作、哪些在等待回应，支持全局快捷键发送输入、每 Space 独立账户与 macOS 桌面环境，以及扫码后从手机远程回复等待中的 agent。本地 Node 服务器读取会话列表与转录，不运行自己的 agent 循环。要求 Apple silicon、macOS 13.3+，会话须已安装 Claude Code。
+Real 是一款开源的 Mac/Windows 桌面应用，面向同时运行多个 Claude Code 与 Codex 会话的用户。它将所有会话集中到一个窗口，提供 Map 视图显示各会话状态（工作中/等待回答/空闲），Spaces 按根文件夹组织工作区并隔离各账户登录；AJournal 按项目保存笔记并支持语音转录拆分；手机可通过端到端加密的中继访问同一会话。可选的 Proactive 层提示被遗忘或未完成的工作，须用户确认后才发送。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 状态地图与收件箱显示每个会话的工作/等待/打开状态
-- ⌥Space 全局输入，将文本发送到已有上下文的会话
-- 每 Space 独立的 Claude 与 Codex 账户及桌面环境
-- 手机扫码远程访问，Noise NK 端到端加密
+- Map 视图按颜色显示会话状态（工作中/等待/空闲）
+- Spaces 按根文件夹与账户隔离工作区，聊天与终端/VS Code 共享同一会话
+- AJournal 语音笔记转录并拆分为多条、附加到项目
+- iPhone 通过端到端加密中继访问同一会话
 
 ## 适用场景
 
-- 同时跑多个编码会话时快速找到等待回应的那个
-- 离开电脑时用手机回复 agent 的提问
-- 按公司/客户/个人项目分 Space 隔离账户与文件夹
+- 同时运行多个 Claude Code/Codex 会话时总览谁在做什么
+- 通过手机回答代理在 Mac 上提出的问题
+- 在多个客户/账户之间隔离工作区
 
 ## 场景标签
 
- · 领域:开发者工具/编码 agent 管理界面
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L143: - **Sessions**: regular Claude Code background sessions. Real starts, lists and attaches to them; it never runs it
-> L172: No. Real runs on top of the Claude Code or Codex you have installed. Every chat stays a regular session you can at
+> L3: **Real** is a free, open-source app for Mac and Windows, for people who run many Claude Code and Codex sessions at
+> L55: **13:10, an answer.** Real doesn't wrap the agent in another chat. A chat opens at the question it asks, in the sam
+> L90: Real is a Node server (four dependencies, no framework), a React UI and a Swift shell. CONTRIBUTING.md
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `db4f088e9ccb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `519d0d52d882` · [字段定义](../../DATASET.md)*

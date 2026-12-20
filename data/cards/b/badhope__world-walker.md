@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/badhope/world-walker) · [官网](https://badhope.github.io/world-walker/) · 个人维护 · 中文 README
 
-**给 AI Agent 调用的确定性文字互动游戏规则内核（MCP+CLI+只读面板）**
+**单机 AI 桌面 RPG 引擎：LLM 写场景，引擎管数值**
 
-世界观无关的文字互动游戏规则引擎：命中、伤害、交易、势力消长、谣言传播等全部由确定性规则函数结算，语言模型只负责把 JSON 状态转写为叙事，不得编造数值。对外提供 MCP 服务器（stdio，39 个工具）、14 条命令的 CLI 与离线只读网页主舞台三条通道，共用同一状态文件；同一种子逐字节可复现。附带四套设定包（玄幻/武侠/赛博朋克/悬疑），支持 SillyTavern 角色卡与世界书导入。本体检零第三方依赖，不调用任何模型。
+面向单人玩家的 AI 桌上角色扮演引擎：任何 OpenAI 兼容 /chat/completions 端点可担任 GM（生成叙事），引擎用 221 条规则函数负责数值结算、存档与回放，每回合输出场景卡与有界状态差异。提供 7 个世界、9 个模板、power/balanced/hardcore 三种模式，28 个玩家工具与 74 个 MCP 工具，可通过任意 MCP 客户端接入外部 agent。Python 实现，零运行时依赖（mcp 为可选），支持 Android APK。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 144 个规则函数确定性结算，同种子逐字节可复现
-- 39 个 MCP 工具（stdio）+ CLI + 只读网页面板三通道
-- 四套设定包演示四种玩法循环（freeform/choice/mud/ttrpg）
-- 兼容 SillyTavern 角色卡（PNG/JSON V1–V3）与世界书语义
+- 任何 OpenAI 兼容端点均可担任 GM，无提供商锁定
+- 221 条规则函数负责数值、存档与回放，模型只写场景
+- 提供 74 工具 MCP 接口与 28 玩家工具两条接入路径
+- 同一状态文件驱动回放、Markdown 报告与 Android 版
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 Agent 主持长线文字冒险或跑团
-- 换设定包快速搭建不同世界观的 AI 互动叙事
-- 需要数值可核对、可回退存档的确定性 AI 文字游戏
+- 单人跑 AI 主持的桌上 RPG 战役
+- 通过 MCP 让外部 agent 作为 GM 宿主调用游戏工具
+- 在 Android 手机上本地游玩并保留存档与模型密钥
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:游戏/互动叙事
 
 ## 证据(README 行号)
 
-> L20: - **Agent 作文**：语言模型只把你看到的 JSON 转写成文学描写，不得编造数值；
-> L307: 不需要。它不调用任何模型；模型由你的 Agent 提供。引擎只负责"世界怎么变"。
+> L10:  A single-player AI tabletop RPG engine. The model writes the scene; the engine owns the truth.
+> L97: ## Connect an agent over MCP
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a7f18ea6ecae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1efe95dbc472` · [字段定义](../../DATASET.md)*

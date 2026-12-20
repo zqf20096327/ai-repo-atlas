@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · 推送 2026-12-01 · [GitHub](https://github.com/valohai/tensorflow-example) · [官网](https://valohai.com/) · 组织维护
 
-**Valohai 平台的 TensorFlow 示例项目：手写数字检测全流程**
+**Valohai MLOps 平台的 TensorFlow 手写数字识别示例**
 
-面向 Valohai MLOps 平台的示例仓库，基于 TensorFlow 实现手写数字检测，演示包含数据预处理、模型训练、批量推理、预测对比与在线推理部署五个步骤的完整流水线。提供四条可运行流水线，包括三路并行训练、带人工审批环节的部署流水线及展示节点复用的 'Broken' 流水线。支持在 Valohai 网页端、终端（valohai-cli）或本地（Python 3.9）运行，本地运行需先完成前置步骤的输出。
+作为 Valohai MLOps 平台的示例仓库，基于 TensorFlow 官方示例实现手写数字检测，演示包含预处理、训练、批量推理、预测比较、在线推理部署五个步骤的完整机器学习流水线。可在 Valohai 平台运行四种流水线（基础训练、三路并行训练、带人工审批块的部署流水线、节点复用的'broken'流水线），支持通过 Web 应用或 valohai-cli 命令行运行，也可本地按顺序执行各步骤（需 Python 3.12+）。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 五步骤 ML 流水线：预处理、训练、批量推理、预测对比、在线部署
-- 四条示例流水线，含三路并行训练与人工审批部署流程
-- 支持网页端、vh 命令行与本地 Python 三种运行方式
-- 基于 TensorFlow 官方手写数字示例实现
+- 演示五步机器学习流水线：预处理→训练→批量推理→预测比较→在线部署
+- 四种流水线示例，含并行训练与人工审批块
+- 支持 Web 平台、valohai-cli 命令行、本地三种运行方式
 
 ## 适用场景
 
-- 学习如何在 Valohai 平台组织 ML 训练与部署流水线
-- 体验并行训练、人工审批与部署节点等平台功能
-- 参照示例改造自己的 TensorFlow 项目接入 Valohai
+- 按 Valohai 学习路径上手平台操作
+- 参考流水线编排（并行训练、人工审批、节点复用）搭建自己的训练流程
+- 在本地按步骤运行 TensorFlow 训练与推理
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 ## 证据(README 行号)
 
 > L3: This repository serves as an example for the [Valohai MLOps platform][vh]. It implements handwritten digit detection
-> L29: If you are just starting out, it is recommended to follow [the learning path][lp] in the Valohai documentation. Thi
+> L7: The project demonstrates a complete machine learning pipeline consisting of five distinct steps:
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `bd472ee5660c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f3fbf6c164f8` · [字段定义](../../DATASET.md)*

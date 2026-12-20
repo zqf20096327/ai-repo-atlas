@@ -1,10 +1,10 @@
 # cofy-x/dsh-console
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/cofy-x/dsh-console) · [官网](https://dsh-console.cofy-x.space) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/cofy-x/dsh-console) · [官网](https://dsh-console.cofy-x.space) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的原生终端工作台（TUI 客户端）**
+**面向 DeepSeek Harness 的键盘优先终端 TUI 工作台**
 
-基于 React/Ink 的键盘优先终端界面，接入 DeepSeek Harness（DSH）运行 agent：DSH 负责模型、provider、会话、工具与审批，Console 负责终端交互与展示。提供流式多轮对话、可恢复的持久会话与分支、工具/技能目录、子代理与计划视图、本地 shell 模式。通过 npm 全局安装，需 Node.js 24+ 与 pnpm；当前为公开预发布版（0.1.0-rc.x），部分功能（跨目录会话搜索、通用附件、Web UI）尚未提供。
+DSH Console 是 DSH-native 的终端界面层：通过 React/Ink 提供流式多轮对话、工具调用与审批流、计划与子 Agent 视图、持久化会话的检索/续接/派生，以及本地 shell 模式。它自身不管理模型、凭据与会话数据，这些由 DeepSeek Harness（DSH）负责，Console 仅提供启动器与展示适配器。需 Node.js 24+ 与 pnpm，安装命令将 DSH 与 Console 成对固定版本；当前为公开预发布版，UI 与命令细节可能变动。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 持久 DSH 会话：搜索、预览、恢复与分支（fork）
-- 结构化工具调用、审批流与 /tools、/skills 目录浏览
-- 本地 shell 模式（!command 不提交给模型）
-- 通过 DSH 附件服务接入图片输入，失败不静默降级
+- 持久化会话：搜索、预览、重命名、续接与派生 fork，由 DSH JSONL 日志作为事实来源
+- DSH 工具调用、结果、审批与 /tools、/skills 目录的终端呈现
+- 按 /preset 组合每会话 Agent，支持确定性恢复
+- 图像输入经 DSH attachment service 准入，支持 @path 与剪贴板
 
 ## 适用场景
 
-- 在终端中以键盘操作运行和观察 DSH agent 会话
-- 恢复或分支历史会话继续工作
-- 检查和管理 agent 工具、技能与后台任务
+- 在终端里用 DSH 运行多轮 Agent 任务并审批工具调用
+- 恢复或派生此前工作目录下的 DSH 会话继续工作
+- 在嵌入式终端（如 Orca）或普通 PTY 中操作 Agent 工作流
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f922ca6f8ff1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d14c9a5c34f5` · [字段定义](../../DATASET.md)*

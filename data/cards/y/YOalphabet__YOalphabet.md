@@ -2,15 +2,15 @@
 
 ⭐ 23 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/YOalphabet/YOalphabet) · [官网](https://yoalphabet.github.io/YOalphabet/) · 个人维护
 
-**16 字符的 4-bit 几何文字系统：字形由二进制码生成**
+**由 4-bit 数值规则生成的 16 字形几何文字系统与规范**
 
-一套人造文字（script）：16 个基础字形，每个字形同时对应一个 4-bit 二进制码、0–15 的十进制值、正方形几何形状和一个 IPA 音素。字形由比特位经布尔运算程序化生成，无需查找表与字体资产。提供 5 元音 11 辅音的音素映射、26 字母英文适配（点修饰符）、Canonical 与 Rotational 两种几何剖面，以及可在浏览器离线运行的在线转换器（可导出 .jpg）和点击游戏。MIT 许可。README 明确声明该系统不做文本识别或解析，仅为编码规范。
+YOalphabet 是一套确定性生成的书写系统：每个字形由 4-bit 编码经布尔公式计算出外轮廓与内部对角线，无需查找表或字体资产；每个字形同时对应二进制码、十进制数、几何形状与一个 IPA 音素。核心 16 字形被锁定不变，另提供 26 字母英语适配、规范/旋转两种几何剖面、多种风格开源字体（MIT 许可），并附在线转换器（浏览器离线可用）与点击游戏。README 明确说明它不是语言，也不做识别或解析。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 4-bit 码 ↔ 十进制 ↔ 几何形状 ↔ IPA 音素的一一对应
-- 字形由纯布尔运算程序化生成，零查找表、无内嵌字体资产
-- 提供 4x4 全字形矩阵作为系统校准标识的空间排版规范
-- 实验性标点体系：12 个半元素组合出 435 种可一笔书写形状
+- 字形由 4-bit 编码与布尔公式确定性生成，零查找表、无内嵌字体资产
+- 一字形对应二进制码、十进制数、几何形状与 IPA 音素的四重映射
+- 核心 16 字形规范锁定，引用形状可由算法重建
+- 提供在线转换器（离线可用、可存 .jpg）、点击游戏与多种风格字体
 
 ## 适用场景
 
-- 在浏览器中输入 0-9 与 A-Z 文本并查看、导出对应字形
-- 在微控制器或资源受限显示器上以纯算法渲染字形
-- 构造语言/字体设计爱好者研究二进制编码文字体系
+- 在点阵屏、微控制器等资源受限设备上以极低开销渲染字形
+- 为标识符、显示器编码提供可视化二进制表示
+- 作为人工文字（neography）学习、书写与实验
+- 以 16 个跨语言可用 IPA 音素为基础做音译书写
 
 ## 场景标签
 
- · 领域:文字/字体设计
+ · 领域:设计/文字系统
 
 ## 证据(README 行号)
 
-> L7: # YOalphabet. A 4-Bit Geometric Writing System
-> L17: YOalphabet is a script of 16 core glyphs. Each glyph lives in a square, and the four edges of that square are four 
-> L39: - **Does it recognize or parse text?** No. Encoding is not understanding: the specification defines glyphs and thei
+> L14: YOalphabet is a script of 16 core glyphs. Each glyph lives in a square, and the four edges of that square are four 
+> L42: YOalphabet is a deterministic writing system generated from a 4-bit code.
+> L100: > **Engineering Advantage:** YOalphabet is not a static icon set, but a pure procedural algorithm. The geometry of
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 low · 依据 README sha `14ae834db52f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `28a75df5eb15` · [字段定义](../../DATASET.md)*

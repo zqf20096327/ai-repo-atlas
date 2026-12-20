@@ -2,9 +2,9 @@
 
 ⭐ 20 · Shell · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/tecno-consultores/llm-lab) · [官网](https://www.tecnoconsultores.net/) · 组织维护
 
-**Docker Compose 编排：一键部署 n8n、Ollama、OpenWebUI 等 LLM 工具栈**
+**一套 Docker Compose 编排，一键部署 N8N/OpenWebUI/Ollama 等服务栈**
 
-由 Tecno Consultores 维护的 Docker Compose 工程模板，通过 profile 机制按需启动 n8n（含 worker、runner、AI sandbox）、OpenWebUI、Ollama（Nvidia/AMD/CPU 三种配置）、EvolutionAPI、Opencode、Hermes-agent、Qdrant 等服务，以及 Searxng、Browserless、Postgres、KeyDB、NGINX proxy manager 等配套组件。README 提供各服务的架构支持表（AMD64/ARM64/GPU）、健康检查、端口与访问 URL 对照。给需要自托管 LLM 工作流栈的开发者使用，限 Docker 环境运行。
+面向需要本地自托管 LLM 工作流的团队，通过 docker compose profiles 组织十多个服务：核心栈含 N8N（配 PostgreSQL+KeyDB、worker/runner）、OpenWebUI、Ollama（Nvidia/AMD ROCm/CPU 三种 profile 互斥）、EvolutionAPI、OpenCode、Hermes Agent；补充服务含 Qdrant、SearXNG、Browserless、NGINX Proxy Manager 等。README 给出各服务的架构（AMD64/ARM64/GPU）支持表、健康检查、默认端口与内部 URL，并提供 .env 配置、secrets 占位符生成与停止清理命令。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 以 docker compose profile 按需组合约 18 个服务
-- Ollama 提供 Nvidia/AMD/CPU 三种运行 profile
-- 各服务健康检查、端口与容器内外 URL 对照表
-- 标注各服务的架构支持（AMD64/ARM64/GPU）
+- 按 docker compose profile 启停各服务，核心栈一条命令启动
+- Ollama 提供 Nvidia/AMD ROCm/CPU 三种互斥 profile
+- 表格列出各服务的 AMD64/ARM64/GPU 支持与健康检查
+- 包含 secrets 生成流程与安全文档指引
 
 ## 适用场景
 
-- 本地或服务器自托管 n8n 工作流加 LLM 工具链
-- 按需启停部分服务组成自己的 AI 实验环境
-- 快速拉起带向量库（Qdrant）与模型运行时的组合栈
+- 本地搭建自动化工作流与 LLM 问答服务
+- 统一编排 N8N、向量库与本地模型推理服务
+- 自托管集成 EvolutionAPI 等消息服务
 
 ## 场景标签
 
- · 领域:LLM 基础设施/部署编排
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: To run N8N (with Postgres and KeyDB) and OpenwebUI:
-> L10: docker compose -f docker-compose.yml --env-file env.example --profile n8n --profile n8n-worker --profile n8n-runner
-> L15: |Project|AMD64|ARM64|GPU|Ollama|Depends on|Profile|
+> L17: 3. Start the core automation and UI stack (`N8N` with `PostgreSQL` + `KeyDB`, workers, runners, and `OpenWebUI`):
+> L25: |Project|AMD64|ARM64|GPU|Ollama|Depends on|Profile|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `bb5c56598cf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6442b3b48734` · [字段定义](../../DATASET.md)*

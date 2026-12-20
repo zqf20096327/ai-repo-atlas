@@ -2,15 +2,15 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mit-ll-responsible-ai/equine) · [官网](https://mit-ll-responsible-ai.github.io/equine/) · 组织维护
 
-**为监督分类模型提供校准概率与分布外评分的 PyTorch 库**
+**PyTorch 神经网络不确定性量化库：输出校准概率与 OOD 分数**
 
-MIT Lincoln Laboratory 开发的 PyTorch 扩展库，面向监督标注问题的神经网络：对每个预测标签输出校准后的概率，并给出 in-distribution 分数以判断测试样本是否属于已知标签（OOD 检测）。机制上扩展 pytorch 的 nn.Module 接口，通过 predict 方法同时返回类别预测与 OOD 分数；依赖少，除 torch 外依赖有限。以 pip 安装的 Python 库形式提供，附文档示例与配套 Web 应用。
+MIT 林肯实验室维护的 Python 库，面向有监督标注任务中的深度神经网络，提供两类不确定性量化：各预测标签的校准概率，以及指示测试数据是否属于已知标签的 in-distribution 得分。实现上扩展 PyTorch 的 nn.Module 接口，通过 predict 方法同时返回类别预测与 OOD 分数。以 PyPI 包形式分发，依赖以 torch 为主，并提供文档示例与配套 web 应用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,16 @@ MIT Lincoln Laboratory 开发的 PyTorch 扩展库，面向监督标注问题的
 
 ## 能力要点
 
-- 对预测标签输出校准概率
-- in-distribution 分数指示预测是否可信（OOD 检测）
-- 扩展 pytorch nn.Module，predict 同时返回预测与 OOD 分数
+- 扩展 pytorch nn.Module，predict 方法同时返回类别预测与 OOD 分数
+- 提供标签校准概率与 in-distribution 得分两类不确定性度量
+- 依赖以 torch 为主，pip install equine 即可安装
+- 提供文档示例与配套 web 应用
 
 ## 适用场景
 
-- 给分类模型补充不确定性量化，缓解过度自信预测
-- 检测不属于已知标签的分布外样本
-- 在 PyTorch 训练流程中集成校准与 OOD 评分
+- 为分类模型的每个标签输出校准概率
+- 判断测试样本是否不属于模型已知的标签分布
+- 在 PyTorch 训练流程中直接替换预测环节获取不确定性输出
 
 ## 场景标签
 
@@ -36,8 +37,8 @@ MIT Lincoln Laboratory 开发的 PyTorch 扩展库，面向监督标注问题的
 
 ## 证据(README 行号)
 
-> L18: EQUINE was created to simplify two kinds of uncertainty quantification for supervised labeling problems:
-> L35: EQUINE extends pytorch's `nn.Module` interface using a `predict` method that returns both
+> L17: EQUINE was created to simplify two kinds of uncertainty quantification for supervised labeling problems:
+> L34: EQUINE extends pytorch's `nn.Module` interface using a `predict` method that returns both
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `136a4d45acf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d8c009dbb466` · [字段定义](../../DATASET.md)*

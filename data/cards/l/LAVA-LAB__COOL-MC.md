@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · 推送 2026-12-19 · [GitHub](https://github.com/LAVA-LAB/COOL-MC) · 组织维护
 
-**概率模型检测与数据驱动策略学习的接口工具：形式化验证学习到的策略**
+**面向研究者的策略形式化验证与训练工具：检验策略是否满足规约**
 
-COOL-MC 接受随机系统的形式化环境模型（PRISM 语言）、规约与训练好的策略作为输入，输出该策略是否满足规约。核心机制：在小规模模型上用 Storm 模型检测计算最优策略，再经行为克隆训练函数逼近器泛化到大规模系统，使验证可行；也支持验证强化学习训练的策略。扩展方向含可解释 AI、安全学习（shielding）、对抗鲁棒性验证、策略调试、量子策略验证与 LLM 决策验证。使用需安装 Docker，提供 pip 安装的 Python 客户端（自动构建容器并运行 FastAPI 服务）或 VSCode Dev Container 内的 CLI。
+COOL-MC 连接概率模型检测与数据驱动的策略学习：输入随机系统的形式化模型（PRISM 语言）、规约与训练好的策略，输出策略满足或违反规约的判定。支持行为克隆与强化学习两种训练途径，并提供可解释 AI、安全学习（shielding）、对抗攻击与鲁棒性验证、策略调试、量子机器学习策略验证及 LLM 决策验证等扩展方向。以 Docker 容器运行 Storm 模型检测器，通过 pip 安装的 Python 客户端或 Dev Container 内的 CLI 使用，实验记录写入 MLflow。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ COOL-MC 接受随机系统的形式化环境模型（PRISM 语言）、规约与
 
 ## 能力要点
 
-- 行为克隆：以 Storm 计算的最优策略为示范训练代理并泛化到大规模系统
-- 形式化验证 RL 训练的策略是否满足时序逻辑规约
-- 扩展功能：可解释 AI、shielding 安全学习、对抗鲁棒性验证、策略调试
-- 支持量子策略与 LLM 决策的验证（L34、L36-38）
+- 以 Storm 模型检测器验证策略是否满足 PCTL 等规约
+- 支持行为克隆与强化学习两种策略训练方式
+- 涵盖对抗攻击、shielding、策略调试、量子与 LLM 策略验证等扩展
+- pip 客户端自动管理 Docker 容器与单任务队列
 
 ## 适用场景
 
-- 验证我训练的 RL 策略是否满足安全规约
-- 在小模型上计算最优策略并通过行为克隆泛化到大规模系统
-- 分析策略对对抗噪声的鲁棒性或多策略间的行为差异
+- 验证强化学习训练的策略是否满足安全规约
+- 在小模型上计算最优策略并克隆泛化到大系统
+- 分析训练策略对对抗噪声的鲁棒性
+- 通过 Storm API 远程执行模型检测而无需本地安装 Storm
 
 ## 场景标签
 
-`强化学习` `模型评测` · 领域:评测与运维
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: At a high-level, COOL-MC takes a formal environment model of the stochastic system, a specification, and a trained p
-> L6: Beyond behavioral cloning, COOL-MC also enables verification of policies trained via reinforcement learning (RL). In
+> L40: Together, these capabilities make COOL-MC a comprehensive tool for training, verifying, explaining, debugging, and 
+> L60: The easiest way to use COOL-MC is via the pip-installable Python client. It manages the Docker container automatica
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `6305fb47eed8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b0d38922f50d` · [字段定义](../../DATASET.md)*

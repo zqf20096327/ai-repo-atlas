@@ -2,15 +2,15 @@
 
 ⭐ 23 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jrollin/cartog) · [官网](https://www.cartog.dev) · 个人维护
 
-**本地代码知识图谱 CLI/MCP 服务器：图谱结构查询+RAG 语义检索**
+**给开发者与 AI agent 的本地代码知识图谱索引与查询工具**
 
-用 tree-sitter 与可选 LSP 预计算代码图谱（符号及其调用/导入/继承关系），以单二进制+SQLite 存储，覆盖 18 种语言。提供 CLI 结构查询（search/refs/impact/outline）与 MCP 服务器（16 个工具），供 AI agent 查询代码而非灌入原始文件。可选 RAG 语义检索：FTS5+向量 KNN+cross-encoder 重排，本地 ONNX 运行或切换 Ollama/OpenAI 兼容端点，默认完全本地。安装方式含安装脚本、cargo 与预编译二进制。
+基于 tree-sitter 预构建代码符号图（调用、导入、继承边），以 CLI 提供符号查找、引用追踪与影响分析等结构化查询；可选 RAG 语义检索采用 FTS5+向量 KNN+交叉编码器重排序三级混合管线，模型经 ONNX Runtime 本地运行。亦可作为 MCP server（16 个工具）供 agent 调用，输出按 token 预算压缩。单个静态二进制+SQLite，100% 本地运行；97% 召回率依赖 PATH 上的语言服务器，否则降至约 25-37%。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- tree-sitter 预计算符号图谱，支持调用/导入/继承关系查询与传递性影响分析
-- MCP 服务器提供 16 个工具，兼容 Claude Code/Cursor 等 MCP 客户端，输出默认压缩以节省 agent 上下文
-- 可选三层混合 RAG（FTS5+向量+cross-encoder 重排），本地 ONNX 运行，无需 API key
-- 单一静态二进制+SQLite，100% 本地，支持 18 种语言
+- 预计算符号图支持 who-calls/impact 等结构化查询，8 µs–20 ms 延迟
+- 可选本地 RAG：FTS5+向量 KNN+交叉编码器重排序，无需 API key
+- MCP server 16 个工具，兼容主流编辑器与 agent 客户端
+- 自动检测 PATH 上的 16 种语言服务器提升边解析率
 
 ## 适用场景
 
-- 日常代码导航：查询谁调用了某符号、改动影响范围
-- 为 AI 编程 agent 接入代码图谱，降低 token 消耗
-- 对代码库做本地语义检索，按概念定位函数与类
+- 在大型代码库中查找符号引用与变更影响链
+- 让 Claude Code/Cursor 等 agent 以低 token 成本查询代码结构
+- 离线环境下对私有代码库做语义检索
 
 ## 场景标签
 
-`知识图谱` `RAG` · 领域:知识与检索
+`知识图谱` `RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L16: Cartog pre-computes a code graph (symbols, and the calls, imports, and inheritance between them) so you can query s
 > L18: Use it from the CLI for day-to-day navigation, or as an MCP server so AI agents query the graph instead of flooding
-> L120: cartog serve                     # 16 tools over stdio (+2 opt-in cross-project)
+> L106: Three-tier hybrid pipeline: **FTS5 keyword** + **vector KNN** + **cross-encoder re-ranking**. Indexes both code (f
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `64110b91a79b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5becebd0fbe2` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # zzhaobh/titaninfra
 
-⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
+⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/zzhaobh/titaninfra) · 组织维护 · 中文 README
 
-**大模型全流程训练框架：统一预训练/SFT/CPT/RL**
+**基于 TorchTitan 的大模型全流程训练框架：预训练/SFT/CPT/RL 一体**
 
-基于 TorchTitan 分布式运行时的大模型开发框架，围绕弹性数据流组织：覆盖数据准备（JSONL/Parquet→MDS 转换、双层 packing、三种混合模式、DP 感知分片）→ 模型定义 → 分布式执行 → DCP checkpoint 导出 → 监控诊断的完整路径。同一套 ModelConfig、分布式策略与 checkpoint 格式贯穿 Pretrain、SFT、CPT 与 RL 各阶段；RL 模块提供 GRPO、critic-free PPO、actor-critic PPO，使用 vLLM rollout 后端与 NCCL 权重同步，支持断点恢复与多轮环境交互。面向需要从零预训练到后训练的开发者与科研团队。
+以 TorchTitan 为分布式运行时的大模型开发框架，统一预训练、SFT、CPT 与 RL 训练流程，各阶段共享模型定义、分布式策略与 DCP 检查点格式。提供 Grain 弹性数据流调度、packing/混比、MoE 健康监测、参数与 MFU 统计，以及原生 RL 模块（GRPO、无 critic PPO、actor-critic PPO、多回合 rollout）。以 Python 包形式从源码安装，需要 Python 3.12 与 PyTorch 2.16.0，训练依赖多 GPU 环境。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一个 API 与一套运行时贯穿 Pretrain→SFT→CPT→RL 全生命周期
-- 弹性数据管线：MDS 转换、双层 packing、proportion/repeat/choose 混合、确定性 resume
-- 原生 RL 模块：GRPO/PPO、vLLM rollout、NCCL 权重广播、共置 sleep 模式复用 GPU
-- 支持 Qwen3/Qwen2.5/Llama3/DeepSeek V3/V4/GPT-OSS/Gemma4/Kimi-VL 等模型家族配置
+- 一个运行时贯通 Pretrain → SFT → RL，DCP 检查点跨阶段衔接
+- 原生 RL 模块：GRPO、无 critic PPO、actor-critic PPO 与多回合工具环境
+- Grain 弹性数据流：proportion/repeat/choose 混比、packing 与确定性恢复
+- vLLM rollout 后端配合 NCCL 权重广播与同卡睡眠复用
 
 ## 适用场景
 
-- 从零预训练大模型并沿用同一套代码继续 SFT/CPT/RL
-- 在 4 卡等有限 GPU 上做 GRPO/PPO 强化学习训练
-- 将 JSONL/Parquet 数据转换为可断点续训的 MDS 分片数据流
-- 训练 MoE 模型时监控专家利用率与负载均衡健康度
+- 从零预训练或继续预训练大语言模型
+- 用统一配置跑 SFT/CPT 后训练流水线
+- 在多 GPU 上做 GRPO/PPO 强化学习训练
+- 在 DCP 与 Hugging Face 格式间转换检查点
 
 ## 场景标签
 
-`模型训练` `强化学习` · 领域:训练与推理
+`模型训练` `强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: **A full-stack LM development framework built around elastic data streams.**
 > L9: We built TitanInfra to make large-model training data easier to compose, scale, and resume. We build on TorchTitan a
-> L14: framework—not a thin wrapper around fine-tuning tools. With TorchTitan as the
+> L30: ## One model, one runtime: the full Pretrain → SFT → RL lifecycle
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e62e01201d28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d51ffdffacf4` · [字段定义](../../DATASET.md)*

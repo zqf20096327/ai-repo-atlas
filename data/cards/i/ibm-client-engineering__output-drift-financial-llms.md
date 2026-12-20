@@ -1,10 +1,10 @@
 # ibm-client-engineering/output-drift-financial-llms
 
-⭐ 20 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ibm-client-engineering/output-drift-financial-llms) · [官网](https://ibm-client-engineering.github.io/output-drift-financial-llms/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ibm-client-engineering/output-drift-financial-llms) · [官网](https://ibm-client-engineering.github.io/output-drift-financial-llms/) · 组织维护
 
-**金融场景 LLM 输出漂移与 agent 回放稳定性的可复现基准（DFAH-Bench）**
+**面向金融场景 agent 的可复现基准：测量重复运行的决策与执行路径漂移**
 
-DFAH-Bench 是一个金融 AI 研究工件与 alpha 阶段 Python 包（dfah-bench），测量重复运行的工具调用 agent 是否保持决策与可观测执行路径的一致性：提供决策一致率（DAR）、有序工具名路径一致率（TARseq）、强轨迹一致性等指标，支持回放资格 fail-closed 判定、只追加 episode 存储、OpenTelemetry GenAI spans 与 pytest 插件。面向研究者和 agent 开发者；含 v2 保留结果（4,157 episodes）与配套 workshop 论文。不检验隐藏推理、正确性、安全性或合规性；不构成模型排行榜。
+DFAH-Bench 是一个金融 AI 研究工件，附可安装的 alpha 版 Python 包 dfah，用于测量工具调用型 agent 多次重复运行时最终决策与可观测执行路径是否保持一致，指标包括决策一致率（DAR）与有序工具名路径一致率（TARseq）。仓库同时提供论文、复现脚本（make reproduce-paper）、v2 保留结果语料和动手实验工作坊。强调可复现性与证据边界：不检查隐藏推理，也不判定正确性、安全或合规。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ DFAH-Bench 是一个金融 AI 研究工件与 alpha 阶段 Python 包（dfah-ben
 
 ## 能力要点
 
-- 决策一致率与工具路径/轨迹一致率分列测量（DAR/TARseq/强轨迹）
-- 回放资格 fail-closed：缺失通道不折算为一致，直接判不合格
-- 本地快速验证无需 API key，含确定性冒烟测试
-- 提供版本化套件、只追加 episode 存储、OpenTelemetry GenAI spans 与 pytest 插件
+- DAR/TARseq 双指标测量决策一致与执行路径漂移
+- 提供可安装的 dfah 包与 pytest 插件、OpenTelemetry GenAI spans
+- make reproduce-paper 离线复现 4,157 episodes 的 v2 分析
+- 内置无 API key 的本地冒烟测试与 demo agent
 
 ## 适用场景
 
-- 我在金融 agent 上线前检测重复运行的决策与执行路径漂移
-- 我用它复现论文的 4,157 episode 基准分析（make reproduce-paper）
-- 接入自有 agent（check-agent）做回放捕获与评审
+- 测试已有 tool-using agent 的重复运行稳定性
+- 复现或检验金融 agent 基准论文结果
+- 区分 agent 提议动作与实际完成调用
+- 在本地无模型服务环境下学习基准评测概念
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ DFAH-Bench 是一个金融 AI 研究工件与 alpha 阶段 Python 包（dfah-ben
 
 ## 证据(README 行号)
 
-> L3: **Replay stability measurement for tool-using AI agents**
 > L9: DFAH-Bench is a financial AI research artifact and alpha Python package for
-> L144: |Decision Agreement Rate (DAR)|Modal final-decision share within an eligible replay group|
+> L141: |Measure|Meaning|
+> L155: storage, review-load reporting, OpenTelemetry GenAI spans, and a pytest plugin.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8093fdf0bba7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cf4dcd18c4ed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/essmos/nonodb) · [官网](https://nonodb.com) · 个人维护
 
-**面向小型 VM 与边缘设备的 JSON 文档数据库（MongoDB 风格）**
+**面向小型 VM 与边缘设备的 JSON 文档数据库，一个进程覆盖七种数据库角色**
 
-单个 Rust 二进制守护进程，面向小型 VM（512 MB–2 GB）与边缘设备提供 JSON 文档数据库：存储基于 LMDB，空闲内存约 5 MB（100 万文档+3 个索引），通过 HTTP/JSON 提供 CRUD、SQL、聚合、二级索引、TTL、文档版本历史、多库托管；支持 BM25 全文、模糊三元组/Levenshtein 与精确向量搜索；可选 MongoDB 兼容端点供 PyMongo/Node.js/Go 官方驱动接入；含备份调度、凭据管理与主从复制/故障转移，内嵌浏览器 GUI。MIT 许可，无付费分层。
+用 Rust 编写的单进程 JSON 文档数据库，定位为小型虚拟机与边缘设备上的 SQLite 式方案。在一个守护进程中提供文档存储（LMDB + 列式分片）、SQL、BM25/模糊全文检索、向量检索、图遍历、时间序列与持久化事件流，并通过可选的 MongoDB wire 端点兼容官方 PyMongo/Node.js/Go 驱动。内置浏览器 GUI、加密备份、主从复制与故障转移、凭据管理与 CI 分支克隆。空闲内存约 5 MB，提供 512 MB–2 GB VM 的小型配置档。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单二进制 + LMDB，空闲内存约 5 MB，含面向 512 MB–2 GB VM 的 small/tiny 配置
-- 同一库内提供 BM25 全文、模糊搜索与向量搜索（cosine/dot/l2），无需外部向量服务
-- MongoDB 风格查询语法，可选 wire 端点兼容 PyMongo/Node.js/Go 官方驱动
-- 内嵌 GUI、加密备份（gzip/age，本地/S3/R2）与异步主从复制、自动选举
+- 一个 Rust 守护进程提供文档、SQL、全文/向量/图/时序/事件流七种角色
+- MongoDB 兼容 wire 端点，支持官方 PyMongo、Node.js、Go 驱动
+- 空闲内存约 5 MB（1M 文档 + 3 索引），提供 512 MB–2 GB VM 配置档
+- 内置 GUI、加密备份（age/restic）、异步复制与自动选举
 
 ## 适用场景
 
-- 在小型 VM 或边缘设备上托管应用的共享 JSON 状态
-- 用 MongoDB 风格查询替代部署完整 MongoDB 服务
-- 需要内置全文/模糊/向量搜索的嵌入式文档存储场景
-- 需要轻量复制与故障转移的小型生产部署
+- 在小内存 VM 或边缘设备上替代多个独立数据库服务
+- 需要文档 API 兼容 MongoDB 驱动但不想部署 MongoDB 的应用
+- 单机场景下用 SQL 与 JSON 文档混合查询共享状态
+- 在集合上直接构建 BM25 检索与向量检索功能
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: One Rust daemon for small VMs and edge boxes: owns the LMDB files, speaks
-> L41: - **Search built in** — BM25 full-text search, fuzzy trigram/Levenshtein search, and exact vector search in the sam
-> L170: - Vector search with `cosine`, `dot`, and `l2` metrics. Vectors are stored in
+> L10: NonoDB is the all-in-one JSON document database for small VMs and edge boxes:
+> L71: - **Search built in** — BM25 full-text search, fuzzy trigram/Levenshtein search, and exact vector search in the sam
+> L44: HTTP/JSON, exposes an optional MongoDB-compatible endpoint for official drivers,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `de27fb0109e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `9db56814e0c4` · [字段定义](../../DATASET.md)*

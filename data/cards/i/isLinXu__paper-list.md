@@ -1,10 +1,10 @@
 # isLinXu/paper-list
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护
+⭐ 175 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护 · 中文 README
 
-**每日自动追踪并分类 arXiv 论文的清单站，供研究者查阅**
+**面向研究者的每日自动更新的 arXiv 论文分类清单**
 
-自动化 arXiv 论文追踪系统：GitHub Actions 每 8 小时轮询 Papers with Code API，抓取 20+ 个计算机视觉与 AI 主题的最新论文，补充 arXiv 链接、翻译服务与代码仓库链接，生成 GitHub README 与 GitHub Pages 两种 Markdown 输出。附带趋势图表、主题排名、作者统计与代码覆盖率的分析面板，支持 config.yaml 自定义检索关键词与 ?view=agent 紧凑阅读模式。用户需 Python 3.10+，可 clone 后自行运行或 fork 定制。
+自动化 arXiv 论文追踪系统：通过 GitHub Actions 每 8 小时轮询 Papers with Code API，获取论文元数据并附加 arXiv PDF、翻译、代码仓库与 alphaXiv 讨论链接，按 20+ 个计算机视觉与 AI 主题分类组织，生成 GitHub README 与 Jekyll GitHub Pages 两种输出。提供趋势图表、主题排名、高产作者与代码覆盖率分析面板；关键词搜索过滤器可通过 config.yaml 自定义。需 Python 3.10+，通过 git clone 获取源码运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- GitHub Actions 每 8 小时自动抓取与分类，覆盖 22 个研究主题
-- 自动附加 arXiv PDF、翻译、alphaXiv 讨论与代码仓库链接
-- 研究洞察面板：每日趋势、主题排名、高产作者、开源代码覆盖率
-- config.yaml 可配置检索关键词，支持 --dry-run 预览与按主题抓取
+- GitHub Actions 每 8 小时自动抓取与分类，无需人工干预
+- 20+ 主题分类覆盖 CV/AI，按月归档组织
+- 自动附加 arXiv PDF、翻译、代码与讨论链接
+- 提供 `?view=agent` 紧凑阅读模式与研究洞察仪表盘
 
 ## 适用场景
 
-- 按主题浏览最新的计算机视觉与 AI 论文
-- 为特定研究方向配置关键词自动追踪文献
-- 查看某领域的月度存档与研究趋势统计
+- 按主题浏览最新 CV/AI 论文，跟踪研究动向
+- 为特定研究方向配置关键词过滤器自动追踪论文
+- 查看主题排名、每日趋势与开源代码覆盖率
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L15: **Paper-List-DAILY** is an automated arXiv paper tracking system that fetches, categorizes, and organizes the lates
 > L17: Every day, GitHub Actions automatically polls the Papers with Code API, enriches paper metadata with arXiv links, t
+> L36: |🔄 **Daily Auto-Update**|Runs every 8 hours via GitHub Actions — zero manual intervention|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `67e7c086976e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8274cb519045` · [字段定义](../../DATASET.md)*

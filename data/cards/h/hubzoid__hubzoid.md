@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/hubzoid/hubzoid) · [官网](https://hubzoid.com) · 组织维护
 
-**开源内部 AI agent 平台：知识规则工具一次定义，多端复用**
+**团队内部 AI agent 平台：知识规则文件化，复用于聊天/工作流/MCP**
 
-将一个文件夹中的知识（Markdown）、规则与工具组织为可共享的 agent hub，供团队以三种方式使用：Web/Slack 聊天问答（附来源文件）、按需或定时运行的 Python/Markdown 工作流、以及通过 MCP 接入 Claude Code、ChatGPT、Codex 等已有助手。运行时复用本机已登录的 Claude Code 或 Codex，也可改用模型 API key。以 pip 包提供（含 Web UI），支持 Docker/Compose、systemd、Railway 等部署，带团队登录、按人/agent 授权、操作审批与运行记录。知识仅来自文件，聊天中的纠正不会自动保存。
+将团队的知识、规则与工具整理为 Markdown 文件夹（hub），构建成可共享的内部 agent。使用方式三种：Web 应用聊天（含来源引用）、按需或定时运行工作流、通过 MCP 接入 Claude Code 等既有助手。运行依赖本机已登录的 Claude Code 或 Codex，也可使用模型 API key。提供团队功能：登录与权限、行动前审批、运行记录、评测与预算控制。以 Python 包发布，支持 Docker/Compose、systemd VM、AWS CloudFormation 等部署方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 知识/规则以 Markdown 文件存储，可读、可编辑、可用 Git 版本管理
-- 同一 hub 支持聊天、定时工作流与 MCP 接入三种使用方式
-- 运行时复用已登录的 Claude Code 或 Codex，也可用模型 API key
-- 团队功能：登录、按人按 agent 授权、审批、运行记录与部署校验
+- 知识、技能与 agent 指令以 Markdown 文件组织，可 Git 版本管理
+- 一个 hub 三种使用方式：聊天、工作流、MCP 接入自有助手
+- 团队控制：登录、逐人授权、审批、运行记录、评测与预算
+- 回答附来源文件引用，并可用 eval 检查答案一致性
 
 ## 适用场景
 
-- 把团队规则和知识做成一个可问答、可溯源的内部 agent
-- 把同一套知识通过 MCP 带入我已在用的 Claude Code 或 Codex
-- 定时运行可重复的检查/报告工作流
-- 自托管并按人控制访问与审批
+- 把团队规则和内部知识做成可问答的共享 agent
+- 定时或按需运行重复性报告与检查类工作流
+- 通过 MCP 让 Claude Code 等助手复用同一套团队知识
+- 在自己控制的服务器上部署带权限管理的内部 agent
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `聊天机器人` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: **Hubzoid turns a folder of your knowledge, rules and tools into an agent you can use yourself and share with your 
 > L24: - **One hub, three ways to use it.** Ask in **chat**, run repeatable **workflows** on demand or on a schedule, or b
-> L97: |Bring the same capabilities into your own assistant|**MCP**, with your own access. Connect your assistant|
+> L25: - **Runs on the login you already have.** Claude Code or Codex signed in on your machine is enough. A model API key
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `49fceefe17a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `55f5b0fd74f0` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 21 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rudra496/devroadmaps) · [官网](https://rudra496.github.io/devroadmaps) · 个人维护
 
-**交互式开发者职业学习路线图站点：20 条路径与免费资源**
+**面向开发者的 20 条职业路线图与免费学习资源站**
 
-纯 HTML/CSS/JavaScript 实现的开源 Web 应用，提供 20 条开发方向路线图（前端到 AR/VR、平台工程到 SRE）、2000 余条免费学习资源与交互式进度追踪：点击主题标记完成、写学习笔记、每日编程挑战、技能雷达图、面试题准备、成就徽章与认证进度对照（AWS/GCP/CKA 等）。数据存于浏览器 LocalStorage，支持 PWA 离线使用，无构建步骤，可经 GitHub Pages 直接访问或本地起 Python HTTP 服务运行。
+开源交互式开发者路线图应用，收录 20 条职业路径、900+ 主题与 2000+ 免费学习资源（MDN、freeCodeCamp、官方文档等）。支持点击标记完成、进度追踪、笔记、成就徽章、技能雷达图与每日挑战。纯 HTML/CSS/JavaScript 实现，零依赖、无构建步骤，以 PWA 形式提供离线使用，数据存于 LocalStorage，无需账号。数据可导出导入备份。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20 条路线图与 2000+ 免费资源，可点击标记完成并追踪进度
-- PWA 离线可用，零依赖纯 HTML/CSS/JS，无构建步骤
-- 学习工具：每日挑战、技能雷达图、番茄钟、面试题与项目创意
-- 认证进度对照 AWS/GCP/CKA/Security+ 等考试知识点
+- 20 条职业路线图，2,000+ 策展免费资源
+- 交互式进度追踪、笔记与成就系统
+- PWA 离线可用，零依赖纯前端实现
+- 认证追踪（AWS/GCP/CKA 等）与路线图对比
 
 ## 适用场景
 
-- 按路线图规划从入门到高级的开发者学习路径
-- 记录学习进度、笔记并通过每日挑战保持练习节奏
-- 对照 AWS/GCP 等认证考试大纲检查知识覆盖情况
+- 想从入门到进阶系统规划某个开发方向的学习路径
+- 追踪自己在各路线图上的学习进度并写学习笔记
+- 按认证考试大纲（AWS/GCP/CKA）安排备考进度
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L12: **Free, open-source interactive developer roadmaps**
-> L32: Most developer roadmap repos are just static images or markdown lists. **DevRoadmaps is interactive** — click any t
+> L46: - **Zero dependencies** — Pure HTML, CSS, and JavaScript
+> L86: No build step, no install, no dependencies. Just open `index.html`.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `9ed14f8e68da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7a770cea3a45` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 20 · Kotlin · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/fitguyfitguy/Chompass) · [官网](https://chompass.app/) · 个人维护
 
-**带 AI 食物识别的私有热量追踪应用（PWA/Android）**
+**无广告的隐私优先 AI 卡路里追踪器（Android 与浏览器 PWA）**
 
-面向个人用户的热量与营养记录应用，提供 Android 应用与浏览器 PWA 两种形态。记录方式包括拍照（最多 10 张）、语音、条码（Open Food Facts，460 万+产品离线缓存）与手动输入；AI 部分由用户自带云端 key 或在 Android 上选装端侧 Gemma 4 模型，Coach 对话需云端提供方。支持体重、体脂等趋势记录与 Health Connect 双向同步、WebDAV 自托管同步、JSON/CSV 导出导入。基于 Fud AI 修改，GPL-3.0，通过 F-Droid/Obtainium/Codeberg 分发，无广告、无统计、无账号。
+面向个人用户的饮食记录应用，支持拍照、语音、条形码和手动输入记录食物，AI 字段流式预览后由用户确认保存。数据本地存储，密钥仅存于设备；支持 Open Food Facts 与 USDA 条码/搜索、体重等身体指标趋势、食谱与保存餐、JSON/Markdown/CSV 导出及可选自托管 WebDAV 同步。基于 Fud AI 修改，GPL-3.0 许可，无广告与分析追踪。Android 上可选用 Gemma 4 端侧模型离线分析食物，需 arm64 与 6GB+ 内存；Coach 聊天仍需云端模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 拍照/语音/条码/文字多方式记录食物摄入
-- 自带 API key 的云端 AI 或 Android 端侧 Gemma 4 推理
-- Health Connect 双向同步（步数、睡眠、心率等）与 WebDAV 自托管同步
-- PWA 与 Android 共享同一 JSON 数据格式，本地优先、无广告无账号
+- 拍照/语音/条形码/文本多方式 AI 记录，字段流式预览后确认保存
+- Android 可选 Gemma 4 端侧推理，无需 API key 且不上传照片文本
+- 自带云端密钥（BYOK），密钥加密存储于设备
+- Health Connect 双向同步，支持 Gadgetbridge、openScale 等接入
 
 ## 适用场景
 
-- 记录每餐饮食并追踪热量与宏量营养素
-- 用手机拍照或语音让 AI 估算食物热量
-- 端侧运行 AI 保证饮食照片不离开手机
-- 与体重秤/手环等 Health Connect 应用同步体重与活动数据
+- 用手机拍照或扫码记录每日饮食与热量
+- 在无网络或注重隐私场景下用端侧模型离线分析食物
+- 追踪体重、体脂、饮水、咖啡因等身体指标趋势
+- 从 Fud AI 迁移已有饮食日记数据
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:健康/生活方式追踪
 
 ## 证据(README 行号)
 
-> L7: Bring your own AI key. On Android you can also run Gemma 4 on-device. No ads, no analytics, no account.
-> L85: - **AI**: your own cloud key (a free Google AI Studio key is enough for casual use). Progress steps and a live fiel
+> L82: - **AI**: your own cloud key (a free Google AI Studio key is enough for casual use). Progress steps and a live fiel
+> L107: On Android, open **Settings → AI & Speech** and choose **On-Device (Private)**. Food logging AI then runs on the p
+> L5: Bring your own AI key. On Android you can also run Gemma 4 on-device. No ads, no analytics, no account. Free softwar
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `29bdb7dce880` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `514560336786` · [字段定义](../../DATASET.md)*

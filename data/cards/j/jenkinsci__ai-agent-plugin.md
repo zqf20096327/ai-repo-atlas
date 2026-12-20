@@ -2,9 +2,9 @@
 
 ⭐ 21 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jenkinsci/ai-agent-plugin) · [官网](https://plugins.jenkins.io/ai-agent/) · 组织维护
 
-**Jenkins 插件：在 CI 任务中运行多种自主编码 Agent**
+**Jenkins 插件：在 CI 流水线中运行多种 AI 编码 Agent 的构建步骤**
 
-为 Jenkins 提供 Run AI Agent 可复用构建步骤，支持在 Freestyle 任务与 Pipeline 中运行 Claude Code、Codex CLI、Cursor Agent、OpenCode、Antigravity CLI、Grok Build、Pi、Oh My Pi、Kiro CLI 九种编码 Agent。插件解析各 Agent 的 JSON/stream-json 输出，在构建页实时流式展示对话、工具调用与 thinking 块，提取 token 与成本统计，支持人工审批门、YOLO 模式、模型与推理力度覆盖、setup 脚本及凭证注入。各 Agent 需在 Jenkins 节点单独安装（如 agy、Pi、OMP、Grok Build CLI）；已移除 Gemini CLI 处理器并要求迁移到 Antigravity CLI。通过 Jenkins 插件中心或 .hpi 文件安装。
+为 Jenkins 提供 `Run AI Agent` 可复用构建步骤，可在 Freestyle 任务或 Pipeline（`aiAgent(...)`）中运行 9 种自主编码 Agent。关键机制：按 Agent 的 JSON/stream-json 输出格式解析对话流并在构建页实时展示（含工具调用与 thinking 块）、从日志提取 token/成本/时长统计、可选的工具执行前人工审批门，以及 YOLO 模式跳过确认。Agent CLI 需预先安装在 Jenkins 节点上并配置凭据；插件自述其工具控制不是 OS 沙箱，建议使用隔离节点。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Run AI Agent 构建步骤支持 9 种编码 Agent，Freestyle 与 Pipeline 均可使用
-- 构建页实时流式展示对话、工具调用输入输出与 thinking 块，并渲染 Markdown
-- 从 Agent 日志提取 token 数、成本与耗时按构建展示
-- 可选人工审批门在工具执行前暂停构建等待审核
+- 支持 9 种编码 Agent：Claude Code、Codex CLI、Cursor Agent、OpenCode、Antigravity CLI、Grok Build、Pi、Oh My Pi、Kiro CLI
+- 构建页内嵌实时对话流，结构化展示助手消息、工具调用与 thinking 块
+- 从 Agent 日志提取 token 数量、成本与时长统计
+- 可选审批门：工具执行前暂停构建等待人工审核
 
 ## 适用场景
 
-- 在 Jenkins 流水线中让编码 Agent 执行代码审查、修复测试等任务
-- 在构建页追踪 Agent 对话与 token/成本统计
-- 通过审批门在 CI 中对 Agent 工具调用做人工把关
+- 在 Jenkins 流水线中让编码 Agent 修复失败的测试
+- 让 Agent 审查仓库并提出清理 PR 建议
+- CI 中记录每次 Agent 运行的 token 与成本数据
+- 通过审批门对 Agent 工具调用做人工把关
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A Jenkins plugin that adds a reusable **Run AI Agent** build step for running autonomous coding
 > L15: - **Reusable build step** — add `Run AI Agent` to Freestyle jobs or Pipeline via `aiAgent(...)`.
-> L16: - **Multiple agent support:** Claude Code, Codex CLI, Cursor Agent, OpenCode, Antigravity CLI,
+> L25: ## Supported Agents
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `617cab0d187b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4996b1d1fec8` · [字段定义](../../DATASET.md)*

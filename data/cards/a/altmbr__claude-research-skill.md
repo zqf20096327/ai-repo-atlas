@@ -2,15 +2,15 @@
 
 ⭐ 22 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/altmbr/claude-research-skill) · 个人维护
 
-**Claude Code 技能：把研究问题分解为并行 agent 并综合成文档**
+**Claude Code 技能：将研究问题分解为并行子代理并综合成文**
 
-以 SKILL.md 形式提供的 Claude Code 技能：/research 命令将任意研究问题分解为 2-4 个不重叠的并行研究工作流，经用户批准后启动多个子 agent，各 agent 按严格写后即搜协议向独立 markdown 文件实时写入带内联引用的研究内容；编排器按递增间隔（30s/2min/5min）监控进度，自动杀死并预加载数据重启卡住的 agent；最后由综合 agent 生成含执行摘要、跨主题发现、矛盾点与置信度评估的统一文档。安装方式为复制 SKILL.md 到 Claude Code 命令目录，需 Claude Code CLI，无需 API key 或外部依赖。
+一个安装到 Claude Code 的 /research 技能文件：把任意研究问题分解为 2-4 个互不重叠的工作流，通过 Claude Code 内置 Task 工具并行启动子代理，各代理按「每次搜索后必须写入」的协议实时写 markdown 文件；编排器按递增间隔监控，卡死代理自动杀死并用已有数据重启；最后由综合代理读取全部输出，生成含执行摘要、跨主题发现、矛盾点与置信度评估的统一文档。依赖 Claude Code CLI，无需 API key；可选配合 last30days 技能扫描社交信号。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 问题分解为 2-4 个并行研究工作流，启动前需用户批准计划
-- 写后即搜协议强制 agent 每次搜索后写入文件，防止循环
-- 卡住 agent 自动杀死并以已获数据预加载重启
-- 综合 agent 产出跨主题发现、矛盾点与置信度评估的统一文档
+- 单条 /research 命令并行启动 2-4 个研究子代理
+- search→write 交替协议与字节计数卡死检测自动重启
+- 综合代理输出跨主题发现、矛盾点与置信度评估
+- 可选 last30days 技能接入 Reddit/X/YouTube/HN/Polymarket 社交信号
 
 ## 适用场景
 
-- 在 Claude Code 中用一条命令发起多来源深度研究
-- 自动监控并恢复卡住的研究子 agent
-- 把多份研究产出综合为带内联引用的统一文档
+- 在 Claude Code 里对任意问题快速产出带引用的多代理研究报告
+- 需要并行探索多个子问题并汇总为单一文档的研究任务
+- 监控并恢复长时间运行的研究型 agent 任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A Claude Code skill that decomposes any research question into parallel agent workstreams, launches them simultaneou
-> L46: The skill uses Claude Code's built-in Task tool to launch multiple `general-purpose` subagents in parallel. Each ag
-> L83: - Claude Code (CLI)
+> L16: 6. **Synthesize** — a final agent reads all research outputs and produces a unified document with cross-cutting ins
+> L84: - Claude Code (CLI)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `10b569a35e63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cc11f7dc7628` · [字段定义](../../DATASET.md)*

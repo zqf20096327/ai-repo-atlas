@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
 
-**游戏/影视音效生产技能：AI agent 规划、合成、检测并记录来源**
+**给 AI 编码 agent 的游戏音效规划/生成/校验技能**
 
-sfxwright 是面向 AI 编码 agent 的技能包加一个 Python 标准库脚本，覆盖音效从规划到交付的流程：brief/shot list 生成 sounds.json 排期文件；无模型路径用程序化配方合成脚步、UI 点击、爆炸等；有 ComfyUI 服务器时调用 Stable Audio 系模型生成；提供剪辑、循环、序列编辑与基于测量的检查（削波、循环接缝、近似重复等）、逐文件来源与许可追踪（模型/提示词/种子/许可随文件保存），并输出 cue sheet 等文档。依赖 Python 3.9，ffmpeg 可选。
+面向 AI 编码 agent 的技能包加一个 Python 标准库脚本（sfx.py），覆盖游戏、影视与应用音效的规划、生成、编辑、测量校验与文档。核心机制：sfx.py synth/patch 用程序化配方离线渲染脚步、爆炸、火焰等声音，无需模型与下载；有 ComfyUI 服务器时可调用 Stable Audio 3/Open 生成；check/set/timing/compare 等命令做削波、循环接缝、近似重复等测量检查；每个文件随附来源、许可与处理步骤的溯源记录，ND 许可拒绝编辑、未知许可阻断商用。脚本需 Python 3.9+，ffmpeg 为可选扩展。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ sfxwright 是面向 AI 编码 agent 的技能包加一个 Python 标准库脚本
 
 ## 能力要点
 
-- 程序化合成路径无需模型、GPU 或下载
-- 通过本地 ComfyUI 服务器运行 Stable Audio 3 / Stable Audio Open
-- 基于测量的检查命令（削波、循环接缝、近似重复、音画同步等）
-- 逐文件来源追踪：模型、提示词、种子、许可与处理步骤随文件保存
+- sfx.py synth/patch 程序化渲染音效，无模型、无下载、无 GPU
+- check/set/timing/compare/ship 等测量式校验命令
+- 随文件保存的溯源链：模型、提示、种子、许可与每步处理
+- 通过 claude plugin marketplace 安装，其他 agent 可直接读 SKILL.md 运行脚本
 
 ## 适用场景
 
-- 为游戏事件列表批量生成并管理音效变体
-- 交付前用测量检查与 ship 判定把关音效可用性
-- 追踪每个音频文件的模型来源与许可以确认可发布
+- 按 shot list 或游戏事件表批量规划并生成音效
+- 校验 AI 生成的音效长度、削波、循环接缝等问题
+- 管理音效资产的许可合规与来源记录
+- 从 JSON patch 渲染可复现的分层合成音效
 
 ## 场景标签
 
- · 领域:游戏/影视音频工具
+ · 领域:游戏音频/内容生成工具
 
 ## 证据(README 行号)
 
 > L7: AI sound effects tend to fail in the same ways: a 3 second request returns 1.6 seconds and silence, one footstep get
-> L12: - **Sounds with no model.** `sfx.py synth` renders footsteps, struck objects, UI clicks, wind, fire, explosions, gu
-> L13: - **Your ComfyUI, if you have one.** `sfx.py gen` reads what a server offers and runs Stable Audio 3 or Stable Audi
+> L50: - **Sounds with no model.** `sfx.py synth` renders footsteps, struck objects, UI clicks, wind, fire, explosions, gu
+> L51: - **Your ComfyUI, if you have one** (how to install). `sfx.py gen` reads what a server offers and runs Stable Audio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7295b8ed7488` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e8b271589ec1` · [字段定义](../../DATASET.md)*

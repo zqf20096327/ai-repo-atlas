@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/HPE/torch-hammer) · 组织维护
 
-**面向 CPU/GPU/APU 的 PyTorch 微基准压测套件**
+**基于 PyTorch 的 CPU/GPU/APU 微基准压测套件**
 
-HPE 维护的跨平台硬件压测与性能评估工具：基于 PyTorch 提供 9 种微基准（批处理 GEMM、2D 卷积、3D FFT、Einsum、随机内存访问、热传导、薛定谔方程求解、L2 缓存原子竞争、稀疏矩阵乘），支持 CUDA/ROCm/MPS/CPU 自动选择与多种精度，采集 NVIDIA/AMD 遥测数据（功率、温度、时钟等），含 TIM 老化的 Melt 模式、多 GPU 并行、NUMA 绑核、CSV/JSON/syslog 输出与基线校验。已在 50+ 硬件配置上验证，git clone 源码运行，默认参数面向 80GB+ 显存 GPU。
+HPE 开源的便携式 PyTorch 微基准工具，用 9 种内核（GEMM、卷积、FFT、Einsum、稀疏矩阵乘等）压测 CPU、GPU 与 APU，可推送硬件功耗/温度极限并定位慢组件。跨平台自动选择 CUDA、ROCm、Metal(MPS) 或 CPU 后端；提供 Melt 模式（TIM 热循环沉降判定）、低精度格式校验、实时功耗/温度遥测、CSV/JSON/syslog 输出、NUMA 亲和绑定、多 GPU 并行与基线文件性能校验。默认参数面向 80GB+ 显存，小显存需调参或用 --stress-test 自动缩放。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@ HPE 维护的跨平台硬件压测与性能评估工具：基于 PyTorch 提供 
 
 ## 能力要点
 
-- 9 种 PyTorch 微基准覆盖 GEMM/卷积/FFT/稀疏矩阵等负载
-- CUDA、ROCm、Metal (MPS)、CPU 跨平台自动选择
-- Melt 模式通过 GEMM 热循环判定 GPU 导热界面材料是否 settled
-- NVIDIA/AMD 实时遥测与多 GPU 异常检测、基线性能校验
+- 9 种微基准内核覆盖 GEMM、卷积、FFT、稀疏矩阵乘等
+- 跨平台后端自动选择：CUDA、ROCm、Metal (MPS)、CPU
+- Melt 模式对 GPU TIM 沉降输出 SETTLED/NOT SETTLED 判定
+- 实时遥测（功耗/温度/时钟/利用率）与 CSV/JSON/syslog 多种输出
 
 ## 适用场景
 
-- 新到货 GPU/CPU 服务器做压力测试与性能表征
-- 集群部署前识别慢件或异常硬件
-- 维修后 GPU 模块通过 Melt 模式确认 TIM 沉降状态
+- 新到货或维修后的 GPU 做烤机与 TIM 沉降判定
+- 对比不同硬件平台的 AI/ML 典型算子性能
+- 集群巡检中收集功耗温度遥测并按基线校验性能
+- 小显存消费级卡上用 --stress-test 自动缩放压测
 
 ## 场景标签
 
- · 领域:硬件基准测试/HPC 运维
+ · 领域:系统工具/硬件基准测试
 
 ## 证据(README 行号)
 
 > L16: _A portable, PyTorch micro-benchmark suite for stress testing CPUs, GPUs, and APUs_
 > L22: Torch Hammer is a benchmarking utility designed to stress test and evaluate the performance of CPUs, GPUs, and APUs
+> L33: - **Cross-platform**: CUDA, ROCm, Metal (MPS), CPU – automatically selected.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `49bf9cf35e56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `caec68ed1e57` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Itachi-1824/goblin-ai) · 个人维护
 
-**免注册免费 AI 生图 Python 库，支持 30+ 模型与本地 UI**
+**开发者通过 Python/HTTP 无账号免费生成 AI 图像**
 
-提供 Python API、CLI、本地 Web UI 与 HTTP API 生成 AI 图像，覆盖 Flux、SDXL、动漫、写实等 30+ 模型，普通使用无需账号或个人 API key，首次使用执行建立托管会话，后续复用。附 PNG 增强、多档放大（插值与 SPAN/MoSR/RealPLKSR/DAT2 神经模型，需 cpu/gpu extra），默认输出 768×768 PNG。生成依赖上游服务，可用性受其影响；分发为平台编译 wheel 无源码，采用专有许可。
+Python 库与本地服务，通过上游免费服务生成图像，无需账号或个人 API key；提供 Python API、REST API、CLI 与本地浏览器 UI，支持 30+ 模型别名（flux/anime/realistic/sd）。首次使用自动配置并托管会话。附带本地图像处理：PNG 增强、插值与多种神经网络超分预设（SPAN/MoSR/RealPLKSR/DAT2），需额外安装 CPU/GPU 推理后端。发布平台编译 wheel，采用专有许可证；生成依赖上游服务，可用性受其影响。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Python/CLI/UI/HTTP API 多入口生图，30+ 模型含 Flux、SDXL、动漫、写实
-- 普通使用无需账号或 API key，托管会话复用
-- 多档放大预设：插值 fast 及 SPAN/MoSR/RealPLKSR/DAT2 神经模型
-- 服务器默认绑定 localhost，带 /health 与请求限流，公开暴露需认证反代
+- pip 安装后无需账号/API key 即可生成图像，会话托管复用
+- 提供 Python API、REST API、CLI 与浏览器 UI 四种入口
+- 本地超分后端可选 CUDA/CoreML/DirectML 加速
+- 模型别名目录与自动模型路由（auto_map/detect_model）
 
 ## 适用场景
 
-- 在 Python 脚本或批处理中生成 AI 图像
-- 本地浏览器 UI 中按提示词自动路由模型生图
-- 对生成图像做神经放大与 PNG 增强
+- 在 Python 脚本或批量流程中免费生成图像
+- 本地起一个 REST 服务给其他程序调用图像生成
+- 为生成的图片做放大与增强处理
+- 通过浏览器 UI 快速试不同模型和提示词
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: ### Image generation from Python or a local browser interface
-> L14: Generate AI images from Python or a local browser interface, with optional CPU/GPU upscaling. No account or persona
+> L15: Generate AI images from Python or a local browser interface, with optional CPU/GPU upscaling. No account or persona
+> L51: `generate()` returns image bytes. Use `enhance_output=False` to keep the provider's original bytes. Model aliases i
+> L109: Report a minimal example with Goblin/Python versions, OS and chosen extra in the issue tracker. Keep credentials a
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ad4a1e43ce0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `06e4a77ab1c4` · [字段定义](../../DATASET.md)*

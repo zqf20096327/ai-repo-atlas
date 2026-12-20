@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Will-hxw/QQLore) · [官网](https://github.com/Will-hxw/QQLore/tree/main/docs) · 个人维护 · 中文 README
 
-**QQ 群聊记录的本地 RAG 检索与 Agent 问答系统**
+**把 QQ 群聊蒸馏为可追溯知识的检索与简报引擎**
 
-基于 TypeScript/Node.js 的本地化 IM 聊天记录分析系统：从 QQ NT 桌面客户端本地数据库读取聊天记录（Windows x86_64 / macOS Apple Silicon，Linux 暂不支持），经消息清洗、会话划分、bge-m3 向量化后组织为消息-事件-主题三层知识结构。检索采用查询规划、混合召回（稠密+稀疏）、重排、上下文构建四阶段流水线，Agent 以 ReAct 方式调用语义检索、SQL 筛选、话题追踪等工具并输出带消息引用的回答。兼容 OpenAI 兼容 API 配置生成模型，Ollama 为必需的本地 Embedding 服务。提供 React WebUI 与 Docker Compose 部署，但 data-provider 模块必须在宿主机运行。
+面向即时通讯（QQNT 本地数据库）的知识合成引擎：离线三层知识管线把消息归一化（OCR/Vision、ASR）、切成不可变事件会话并蒸馏为带版本的 Topic 知识单元；在线侧提供四阶段混合检索（BM25 + BGE-M3 稠密/稀疏召回、RRF 融合、重排序）与 LangGraph 纠正式推理循环，输出带 [Topic N] 引用的回答。支持语义搜索、Multi-Query RAG 问答与自主 Agent 三种访问模式，附 React SPA、定时情报简报与 docker-compose 部署。数据源仅支持 Windows x86_64 与 macOS Apple Silicon 的 QQNT 本地客户端，其他环境可跳过 data-provider 运行其余栈。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 消息-事件-主题三层知识组织与周期性摘要合成
-- 查询规划+混合召回+重排的四阶段 Agentic 检索流水线，回答可追溯到具体消息
-- bge-m3 本地向量嵌入（经 Ollama），兼容任意 OpenAI 兼容 API 作为生成模型
-- React WebUI 提供搜索问答、话题浏览、兴趣度排行与日报生成
+- 三层 Message→Event→Topic 知识结构，带版本与完整数据溯源
+- 四阶段混合检索：BM25 + BGE-M3 并行召回、RRF 融合、重排序
+- LangGraph 纠正式推理：证据不足时改写查询并迭代检索
+- 半日/周/月情报简报，确定性 [Topic N]→topicId 引用映射
 
 ## 适用场景
 
-- 回顾并检索长期 QQ 群聊中分散的信息
-- 还原某个事件的完整上下文与时间线
-- 持续追踪兴趣话题的演化并生成日报
+- 检索与追问散落在多个 QQ 群、跨数周的话题讨论
+- 把碎片化群聊蒸馏成带版本、可引用的主题知识库
+- 定期生成有事实依据的群聊情报简报
+- 在本地 WebUI 中做带引用的多路 RAG 问答
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L14: QQLore 以 Agentic Retrieval 为核心思路，将 LLM 的意图理解能力与向量检索的语义匹配能力结合，在消息、事件、主题三个层级上组织知识，让用户能够围绕任意兴趣点获取整合后的信息、还原事件全貌、追踪话题从产生
-> L20: 查询规划、混合召回、相关性重排、上下文构建四阶段流水线。Agent 首先识别用户问题的意图类型，生成时间范围、群组范围、话题关键词等结构化约束。在召回阶段，基于 bge-m3 同时执行稠密向量检索与稀疏关键词检索，覆盖语义相近和精
-> L24: 语义检索、结构化 SQL 筛选、话题追踪和摘要生成以可调用工具形式封装，Agent 在多轮对话中自主决定调用哪些工具及调用顺序。系统在每个检索步骤后评估证据充分性：当已获取的信息不足以支撑可靠结论，或不同来源存在明显冲突时，Age
+> L7:  QQLore is an agentic retrieval and knowledge synthesis engine for instant messaging.
+> L36: QQLore solves this with a dual-plane design: an **offline three-tier knowledge distillation pipeline** (`Message ->
+> L69: |`ai-model`|`7979`|Multimodal enrichment (OCR/Vision, ASR), structured topic distillation, BGE-M3 embedding & index
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `f475fa4b1c56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `fdbed8ee7902` · [字段定义](../../DATASET.md)*

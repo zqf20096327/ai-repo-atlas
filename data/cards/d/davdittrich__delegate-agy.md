@@ -2,9 +2,9 @@
 
 ⭐ 22 · Shell · 推送 2026-12-03 · [GitHub](https://github.com/davdittrich/delegate-agy) · 个人维护
 
-**让 Claude Code 会话接入 Gemini 与联网搜索的插件桥**
+**把 Claude Code 会话桥接到 agy/Gemini 与带引用搜索的插件**
 
-Claude Code 插件，由两部分组成：agy-bridge 脚本包装 Google Antigravity CLI（agy），按 --type（search/code/analysis/review/implement）路由到对应 Gemini 模型并施加工具限制与沙箱约束；agy-delegate 技能告诉 Claude 何时调用该桥（如联网搜索带引用、第二模型评审）。另含兼容 gemini 命令的 shim，供依赖 Gemini CLI 的框架在停服后继续工作。要求已安装并 OAuth 认证的 agy 与 python3，可选 coreutils。
+Claude Code 插件，通过 shell 包装脚本 agy-bridge 调用 agy（Google Antigravity CLI），为 Claude 会话提供 Gemini 模型与带来源引用的联网搜索。按任务类型（search/review/code/analysis/implement）路由到不同模型档位，运行时从 agy models 列表解析最新模型 id 并按账户档位回退；通过 --add-dir 授权与 --sandbox 限制文件访问，按类型限制可用工具；附带 gemini 命名 shim，使依赖 gemini 二进制的框架在 Google 停服后无需改配置继续工作。需已安装并 OAuth 认证的 agy 及 python3。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Claude Code 插件，由两部分组成：agy-bridge 脚本包装 Google Antigra
 
 ## 能力要点
 
-- --type 五类任务路由，运行时从 agy models 解析最新 Gemini 模型 id
-- gemini 名称的 drop-in shim，为依赖 Gemini CLI 的框架提供迁移路径
-- 每次调用写入 0600 GEMINI.md，提示词不出现于 ps/proc cmdline
-- SubagentStart 建议性 hook 默认关闭，默认安装完全不生效
+- agy-bridge 按 5 种 --type 路由并带模型回退阶梯
+- gemini shim 以 gemini 命名接管调用并转发到 agy
+- 按类型限制工具与目录授权（--add-dir + --sandbox）
+- 安装脚本写入带版本校验与备份/还原的固定路径启动器
 
 ## 适用场景
 
-- 在 Claude 会话中获取带来源引用的联网搜索
-- 让 Gemini 作为第二模型做代码评审
-- 在 Gemini CLI 停服后继续使用依赖 gemini 命令的框架
+- 让不同厂商模型独立审查 Claude 生成的代码
+- 搜索需要引用来源 URL 的最新信息
+- 在 gemini CLI 消费档停服后保持现有框架可用
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: A Claude Code plugin that routes tasks to agy (Google Antigravity CLI), giving your Claude sessions access to Gemini
-> L13: The plugin has two parts.
-> L17: **`agy-delegate`** is a Claude Code skill that tells Claude when to reach for the bridge. It triggers on phrases li
+> L12: A Claude Code plugin that routes tasks to agy (Google Antigravity CLI), giving your Claude sessions access to Gemin
+> L26: **`agy-bridge`** is a shell script that wraps `agy` with type routing, reasoning `--effort` selection, `--json-sche
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `a70e79f2102a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dd8ed8c70825` · [字段定义](../../DATASET.md)*

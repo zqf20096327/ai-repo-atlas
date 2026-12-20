@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/raro42/mac-stats) · [官网](https://github.com/raro42/mac-stats/blob/main/docs/GETTING_STARTED.md) · 个人维护
 
-**Apple Silicon 菜单栏系统监视器，可选本地 AI agent**
+**Apple Silicon 菜单栏系统监控器，可选本地 AI 代理**
 
-Rust + Tauri 构建的 macOS Apple Silicon（arm64）专属菜单栏监视器，显示 CPU/SSD/温度等指标，含玻璃窗口主题、进程列表、网站监控与磁盘清理面板（软删除到废纸篓）。可选启用本地 AI agent：通过 Ollama 聊天、Discord bot、调度器与 MCP 等工具，默认关闭、数据留在本机，无云端遥测。提供一键安装脚本、第三方 Homebrew tap cask 与 DMG；应用未签名需清除 Gatekeeper 隔离属性。
+Rust + Tauri 编写的 macOS 菜单栏监控应用，仅支持 Apple Silicon（arm64），本地优先、无云端遥测。核心功能包括菜单栏 CPU/SSD/温度指标、玻璃窗口与九套主题、进程列表、网站监控和磁盘清理（按范围预览、默认软删除到废纸篓）。可选的本地 AI 代理（默认关闭）通过 Ollama 提供本地聊天，并支持 Discord 机器人、任务调度、MCP 与 Agent Ops。应用未做公证，安装后需手动清除 Gatekeeper 隔离。提供安装脚本、Homebrew cask、DMG 与源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Rust + Tauri 构建的 macOS Apple Silicon（arm64）专属菜单栏监视器，
 
 ## 能力要点
 
-- 菜单栏 CPU + SSD（及已知温度）指标，九种主题，约 0.5% 空闲 CPU 占用
-- 磁盘清理面板：多作用域、默认软删除到废纸篓、启动与每 24h 自动运行
-- 可选本地 Ollama AI agent（Discord、调度器、MCP、Agent Ops），默认关闭
-- 无云端遥测，数据存于 ~/.mac-stats/，MIT 许可
+- 菜单栏 CPU/GPU/RAM/SSD 与温度指标，约 0.5% 空闲 CPU 占用
+- 磁盘清理面板：范围化预览回收空间，默认软删除到废纸篓，支持定时自动运行
+- 可选本地 Ollama 聊天与 Discord 机器人、调度、MCP、Agent Ops（默认关闭）
+- 本地优先，无云端遥测，数据保存在 ~/.mac-stats/
 
 ## 适用场景
 
-- 在菜单栏快速查看 Mac 的 CPU/SSD/温度状态
-- 清理可回收磁盘空间（缓存、悬空 Docker 镜像等）
-- 通过本地 Ollama 对话查询机器状态或执行 agent 任务
+- 在 Apple Silicon Mac 的菜单栏随时查看 CPU、磁盘与温度
+- 定期清理可回收磁盘空间且默认先移入废纸篓
+- 用本地 LLM 对话查询本机运行状态（如 CPU 温度）
+- 监控多个网站并在宕机时于菜单栏显示提示
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L22: **Free MIT · local-first · no cloud telemetry.** Core glanceable metrics in the menu bar; optional Ollama / Discord
-> L29: |Needs|macOS on Apple Silicon|+ Ollama + a model|
-> L191: - Ollama chat, Discord (Werner), FETCH_URL, Brave, Perplexity, CDP browser, tasks, scheduler, MCP, Agent Ops.
+> L24: Two products in one binary — pick your path:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `84277f3b0a83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `60ccb4f855c2` · [字段定义](../../DATASET.md)*

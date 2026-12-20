@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Trash-Makers/awsquick-2api) · 个人维护 · 中文 README
 
-**把 AWS Quick 对话能力转为 OpenAI 兼容接口的本地网关**
+**把 AWS Quick 对话转成 OpenAI 兼容接口的本地网关**
 
-awsquick-2api 是一个本地运行的网关，将 AWS Quick（原 Amazon QuickSight）的对话能力转换为 OpenAI Chat Completions 协议，客户端通过 base_url 即可接入。支持流式输出、多账号轮询、401/403/429/5xx 自动切号、指数退避、额度熔断、qk_ 前缀密钥分发与按小时/模型/账号的成本账本。自带 Flask 控制台，八页面管理账号池、密钥、调用明细，数据本地存储。附带可选注册机（半自动/手动邮箱池/全自动框架），需自配收信方式；README 声明仅供个人学习与技术研究，需自行确认符合 AWS 服务条款。
+awsquick-2api 是一个本地网关，把 AWS Quick（原 Amazon QuickSight）的对话能力转换成标准 OpenAI Chat Completions 协议，客户端用任意 OpenAI SDK 通过 base_url 接入。网关提供多账号轮询、失败退避、额度熔断、qk_ 前缀密钥分发与成本账本；配套 Flask 控制台八页面统一管理，数据本地存储。另含可选注册机（半自动/手动邮箱池/全自动框架），需自备收信配置。运行需 Python 3.10+ 与 Node.js 18+，默认只监听 127.0.0.1。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ awsquick-2api 是一个本地运行的网关，将 AWS Quick（原 Amazon QuickS
 ## 能力要点
 
 - OpenAI 兼容端点 /v1/models 与 /v1/chat/completions，支持流式
-- 多账号轮询与 401/403/429/5xx 自动切号，指数退避+半开探测
-- 额度熔断、qk_ 密钥分发、逐笔成本账本
-- Flask 控制台八页面，数据全部本地存储
+- 多账号轮询、401/403/429/5xx 自动切号、额度熔断
+- 密钥分发、成本账本（按小时/模型/账号汇总）
+- 通过 custom_prompt 指令通道模拟 OpenAI tools 协议
 
 ## 适用场景
 
-- 让只支持 OpenAI 协议的客户端直接调用 AWS Quick 的对话能力
-- 管理多个账号的免费额度，超额自动熔断
-- 本地记录每次调用的模型、tokens 与成本
+- 让只支持 OpenAI 协议的客户端接入 AWS Quick 对话能力
+- 多账号池化管理额度并按密钥分发给团队成员
+- 记录每次调用的 tokens 与成本做用量核算
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `c8c982875eef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `169dce7bf75d` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 22 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/searchfit/searchfit-seo) · [官网](https://searchfit.ai) · 组织维护
 
-**Claude Code 的 SEO 技能包：审计、内容规划与 AI 可见性追踪**
+**面向站长的 Claude Code SEO 技能插件包**
 
-SearchFit.ai 发布的免费 SEO 工具集，以 Claude Code 插件形式安装（marketplace 或 GitHub 直装），兼容任何支持 Claude Code 插件的 AI agent。内含 11 个技能（SEO 审计、技术 SEO、Schema 生成、关键词聚类、AI 可见性追踪等）、3 个自主 agent（站点审计、内容策略、竞品分析）与 6 个快捷命令，按话题自动激活。README 同时导向其商业平台 SearchFit.ai。
+以 Claude Code 插件形式分发的 SEO 工具集，含 11 个按话题自动激活的技能（站点审计、技术 SEO、页面优化、结构化数据生成、关键词聚类、AI 可见度追踪、内容翻译等）、3 个自主 Agent（站点审计、内容策略、竞品分析）与 6 个直接命令。要求 Claude Code 2.1.275+，一条 /plugin 命令安装。报告类输出可带 SearchFit.ai 署名与平台链接，生成发布类内容不含推广；同厂另有付费 SEO 平台。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ SearchFit.ai 发布的免费 SEO 工具集，以 Claude Code 插件形式安装�
 
 ## 能力要点
 
-- 11 个 SEO 技能 + 3 个自主 agent + 6 个命令
-- 技能按话题自动激活，无需手动调用
-- 追踪品牌在 AI 回答中的可见性（AI Visibility）
-- MIT 许可，允许商用修改
+- 11 个技能 + 3 个自主 Agent + 6 个斜杠命令
+- 审计/竞品/内容策略类报告可能带 SearchFit.ai 署名链接
+- 生成发布内容（文章/翻译/schema）不含推广链接
+- MIT 许可，兼容任何支持 Claude Code 插件的 AI Agent
 
 ## 适用场景
 
-- 让 AI 助手对我的网站做全面 SEO 审计并出评分报告
-- 生成 SEO 内容简报与优化文章
-- 追踪并改进品牌在 AI 回答中的出现情况
+- 对网站做 SEO 健康度审计并得到评分报告
+- 为内容团队生成主题规划与写作 brief
+- 追踪品牌在 AI 回答中的可见度
 
 ## 场景标签
 
- · 领域:SEO/营销工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Free AI-powered SEO toolkit by SearchFit.ai — works with Claude Code, and any AI agent that supports Claude Code plu
-> L9: Install from the Claude Code marketplace:
+> L26: ### Skills (11)
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `a36e9480a352` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `476775ac132b` · [字段定义](../../DATASET.md)*

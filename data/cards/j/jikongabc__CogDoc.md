@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jikongabc/CogDoc) · 个人维护 · 中文 README
 
-**本地优先的 AI 知识与研究工作台：多源 RAG 与可验证引用**
+**个人与团队的本地优先 RAG 知识与研究工作台**
 
-面向个人与团队的本地 RAG 知识库工作台，基于 LangGraph 多 agent 编排与 Rust（PyO3+maturin）加速核心。支持对 PDF/Markdown/HTML/Office/表格/图片做问答、结构化摘要与多文档对比，每个生成声明绑定版本化来源位置，由 Rust 校验器核查并自愈重生成。提供 Web 工作台（Next.js）、CLI、Streamlit 兼容客户端与 Debug 控制台。检索为向量+BM25 混合并做 RRF 融合，中文分词用 jieba-rs。含派生知识审核闭环、反馈调优、OIDC/SCIM 企业认证与检索 ACL。安装需 pip 安装并 make native 编译 Rust 扩展，Web 需 Node.js 22+，需配置 LLM API key 或 Ollama。
+基于 LangGraph 多智能体编排与 Rust（PyO3）核心的本地知识库控制台：对 PDF、Markdown、Office、表格、图像等多源文档做问答、结构化摘要与多文档对比，生成内容以版本化引用定位并由 Rust 校验器与可选语义门核验，不实引用会被拦截并重新生成。提供向量+BM25 混合检索（RRF 融合）、派生知识审核闭环、反馈驱动的检索调优与评测台账、Deep Research 工作区、细粒度 ACL/OIDC/SCIM。入口包括 Next.js Web 工作区、CLI、Streamlit 兼容客户端与 Debug 控制台；需 Python 环境、make native 编译本地扩展，Web 需 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 生成声明绑定版本化来源位置，Rust 校验器捕获伪造引用并自愈重生成
-- 向量+BM25 混合检索，查询级 RRF 确定性融合，中文 jieba-rs 分词
-- 多知识库/多会话/分层记忆，错误答案不进入 agent 记忆
-- 派生知识审核闭环与证据级检索评测飞轮，企业 OIDC/SCIM 与检索前 ACL
+- 带可验证引用的问答，Rust 校验器拦截伪造文件/页码并自愈重生成
+- 向量+BM25 混合检索与确定性 RRF 融合，中文 jieba-rs 分词
+- 派生知识审核闭环与 trace_id 关联的反馈调优/评测台账
+- 多知识库、分层记忆、细粒度 ACL 与 OIDC/SCIM 企业登录
 
 ## 适用场景
 
-- 把 PDF、Markdown、Office 等资料建成本地知识库做带引用的问答
-- 对多篇文档做多维度对比与结构化摘要
-- 团队场景下管理知识库权限并审核派生知识
+- 为团队文档库搭建带出处的问答系统
+- 对多份文档按维度逐项对比并保留引用
+- 把用户纠错与差评转化为待审核知识卡片
+- 通过 Debug 控制台排查检索与引用链路
 
 ## 场景标签
 
-`RAG` `文档问答` `知识库管理` · 领域:知识与检索
+`RAG` `文档问答` `知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: A local RAG knowledge-base console for individuals and teams, built on **LangGraph multi-agent orchestration** with 
-> L23: - **Hybrid retrieval, query-level fusion** — each original, rewritten, and requirement-specific query searches the 
+> L13: - **Grounded QA with verified citations** — generation is constrained to retrieved document blocks; fabricated file
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `729b3d80853d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1ee3170fe27f` · [字段定义](../../DATASET.md)*

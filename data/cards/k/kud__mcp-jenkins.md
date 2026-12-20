@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kud/mcp-jenkins) · [官网](https://kud.io/projects/mcp-jenkins) · 个人维护
 
-**让 AI 客户端通过 MCP 操作 Jenkins 的服务器（38 工具）**
+**让 AI 客户端经 MCP 操作 Jenkins 的服务器**
 
-TypeScript/Node.js 实现的 Jenkins MCP 服务器：向 Claude 等 MCP 客户端暴露 38 个工具，覆盖 Jenkins API 的任务管理、构建触发与停止、流水线阶段状态、控制台日志、测试结果、构件、队列、节点开关与系统操作。支持 API token 与 bearer token 两种认证，可经逗号分隔环境变量同时连接多个 Jenkins 实例；每请求默认 30 秒超时可用环境变量调整，也可按工具名设置允许/屏蔽清单。通过 npm 全局安装或 npx 免安装运行。
+TypeScript 编写的 Jenkins MCP 服务器，提供 39 个工具，覆盖约 95% 的 Jenkins API，包括任务、构建、节点、视图、队列、插件与系统操作。支持 Basic 与 bearer token 两种认证，可用逗号分隔环境变量同时连接多个 Jenkins 实例；提供逐阶段流水线状态、控制台日志、测试结果与构建产物的读取，以及单屏失败构建诊断。所有请求默认 30 秒超时，可通过环境变量调整，并支持按工具名白/黑名单控制暴露面。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ TypeScript/Node.js 实现的 Jenkins MCP 服务器：向 Claude 等 MCP 客户�
 
 ## 能力要点
 
-- 38 个工具覆盖任务/构建/流水线/队列/节点/插件等操作
-- 支持 classic API token 与 bearer token 认证
-- 多 Jenkins 实例同时连接（逗号分隔环境变量）
-- npx 免安装直接运行，超时与工具可见范围可配置
+- 39 个工具覆盖约 95% 的 Jenkins API
+- 支持 Basic 认证与 bearer token 认证
+- 经逗号分隔环境变量连接多个 Jenkins 实例
+- jenkins_diagnose_build 单屏汇总失败阶段、日志错误行、报告链接与失败测试
 
 ## 适用场景
 
-- 在 AI 客户端中触发构建并跟踪流水线阶段与日志
-- 通过对话管理 Jenkins 任务、节点与队列
-- 统一对接公司内多个 Jenkins 实例
+- 在 AI 客户端里触发构建并查看流水线各阶段状态
+- 让 AI 读取失败构建的日志并定位出错阶段
+- 在对话中管理 Jenkins 节点上下线与队列任务
 
 ## 场景标签
 
- · 领域:开发工具/CI-CD 集成
+ · 领域:开发者工具/CI-CD 集成
 
 ## 证据(README 行号)
 
 > L6: **Jenkins MCP server with bearer token authentication support**
-> L12: - **38 tools** — covers ~95% of the Jenkins API: jobs, builds, nodes, views, queue, plugins, and system operations
+> L12: - **39 tools** — covers ~95% of the Jenkins API: jobs, builds, nodes, views, queue, plugins, and system operations
+> L17: - **Node management** — list agents, toggle nodes online/offline, and inspect system info without leaving your AI c
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e5daa3bc769d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `45229e905fb3` · [字段定义](../../DATASET.md)*

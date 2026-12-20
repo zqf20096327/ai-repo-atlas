@@ -1,10 +1,10 @@
 # CubicLM/CubicLM
 
-⭐ 22 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 组织维护
+⭐ 22 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 个人维护
 
-**跨平台本地 AI 聊天应用：Android/Windows 端侧推理+多云接入**
+**本地 GPU 推理+多云接入的跨平台 AI 聊天应用**
 
-单一 Flutter 代码库的 AI 聊天客户端，发布为 Android 应用与 Windows 桌面应用（Web 版计划中）。本地推理通过 llama.cpp（GGUF、Vulkan/OpenCL GPU 加速）与 Google LiteRT-LM 运行时实现，支持端侧 Stable Diffusion 1.5 图像生成与 Qwen2-VL 等视觉模型；另可连接 23+ 云端服务商。内置 OpenAI 兼容 API 服务器（端口 8080），支持 Skills 扩展与 MCP、网页内容抓取注入上下文。设备智能层按 RAM 分层自动配置上下文并提供 SoC 识别。限制：LiteRT 上下文受硬件限制 4K，Windows 本地推理依赖 llama-server sidecar。
+基于 Flutter 单一代码库的跨平台 AI 聊天应用，提供 Android（arm64/armv7/x86_64 APK）与 Windows x64 构建。核心机制：通过 llama.cpp（GGUF，Vulkan/OpenCL GPU 加速）与 Google LiteRT-LM 在 Android 设备本地推理，支持 24 家云服务商接入与 OpenAI 兼容端点；内置端口 8080 的 OpenAI 兼容 API 服务器、设备端 Stable Diffusion 1.5 图像生成、视觉模型、Skills/MCP 扩展、15 种语言界面。默认无遥测，支持完全离线聊天。
 
 ## 筛选速览
 
@@ -15,31 +15,32 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- llama.cpp（Vulkan/OpenCL）与 LiteRT-LM 双本地推理引擎，GPU 失败自动回退 CPU
-- 端侧 Stable Diffusion 1.5 图像生成（Isolate 处理保持 60fps UI）
-- 23+ 云服务商接入与内置 OpenAI 兼容 API 服务器（端口 8080）
-- 按 RAM 分层自动调参、SoC 识别与量化推荐
+- llama.cpp（Vulkan/OpenCL）与 LiteRT-LM 双引擎本地推理，含 GPU 崩溃自动回退
+- 接入 24 家云服务商，任意 OpenAI 兼容端点可配
+- 内置 OpenAI 兼容 API 服务器，手机可作本地端点（8080 端口）
+- 设备端 Stable Diffusion 1.5 图像生成与 SoC/RAM 自适应参数配置
 
 ## 适用场景
 
-- 在 Android 手机上离线运行 GGUF/LiteRT 模型聊天
-- 同一应用内切换本地与云端模型对话
-- 把手机变成家庭实验室的 OpenAI 兼容接口
-- 在对话中抓取网页链接内容做摘要或事实核对
+- 在 Android 手机上离线运行 GGUF/LiteRT-LM 模型聊天
+- 一个客户端切换多家云模型服务商
+- 把手机作为家庭实验室的 OpenAI 兼容推理端点
+- 在设备端生成 Stable Diffusion 图像
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `推理引擎` · 领域:对话与助手
+`聊天机器人` `推理引擎` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L49: > 📱⚡ A cross-platform AI chat application with local on-device inference and multi-provider cloud AI support. Runs 
-> L63: - 🔒 **Full offline capability** — download a model once, chat forever without internet
+> L233: - **LLM inference** via llama.cpp with **GGUF** models
+> L65: - ☁️ **24 cloud providers** — swap between OpenAI, Anthropic, Gemini, Groq, or any OpenAI-compatible endpoint
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `96e5452b1142` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9805f1348dfb` · [字段定义](../../DATASET.md)*

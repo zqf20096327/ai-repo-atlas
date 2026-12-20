@@ -2,9 +2,9 @@
 
 ⭐ 21 · PowerShell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Krocean/XLHTML-BD) · 个人维护
 
-**AI 技能：把 HTML 嵌入 Excel 工作表并与单元格双向绑定**
+**把交互式 HTML 页面嵌入 Excel 工作表并与单元格双向绑定的 AI 技能**
 
-以 agent skill / Claude Code 插件形式分发的工具：将 HTML 页面嵌入 .xlsm 工作簿，在 Excel 桌面版工作表上直接运行（WebView2/Edge 引擎），并与单元格双向绑定——改单元格页面即时更新，页面滑块、输入框、按钮会写回单元格并触发公式重算，支持 Excel 表格同步为页面表格/图表、行选择联动与调用目标求解。要求 Windows 与桌面版 Excel 制作；Mac 上以浏览器打开（单向），网页版/手机仅显示静态图。也可不经 AI，用 html2xl.cmd 拖放生成。
+提供将 HTML 页面装入 .xlsm 工作簿的脚本工具（html2xl.cmd / html2xl.ps1 / portable_xlsm.py），页面在 Windows Excel 桌面版的工作表上以 WebView2（Edge 引擎）运行，并通过 data-xl 属性与 xl.get/set API 实现单元格与页面的双向读写、表格联动与目标求解调用。可通过 Claude Code、Codex、Gemini CLI 作为 agent skill 由 AI 生成页面并装入工作簿，也可不依赖 AI 拖放 HTML 直接制作。接收方无需安装任何东西；Web 版 Excel 与手机上仅显示静态图。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单元格→页面与页面→单元格的双向绑定（含公式重算、data-xl 属性与 xl.get/set API）
-- 产物为单个 .xlsm 文件，接收方无需安装服务器、加载项或账户
-- 支持 Claude Code、Codex、Gemini CLI 三种 AI 安装途径与无 AI 拖放路径
-- 附带 177 项自动化测试与已确认/未确认行为清单
+- 单元格→页面、页面→单元格的双向绑定（含公式重算与选择联动）
+- 生成的 .xlsm 单文件分发，接收方无需安装插件或服务器
+- 支持 Claude Code / Codex / Gemini CLI 作为 AI 技能安装，也支持无 AI 的拖放制作
+- Mac/Linux 上可用 Python 3.9+ 脚本生成与 Windows 相同格式的文件
 
 ## 适用场景
 
-- 让 AI 根据业绩表格生成可交互的 Excel 仪表板
-- 在 Excel 报告中嵌入滑块驱动的销售模拟器
-- 把已有 HTML 页面打包成随 .xlsm 分发的交互界面
+- 把 Excel 表格做成可滑动调节参数的交互式仪表盘
+- 让 AI 根据 Excel 数据生成嵌入式 HTML 看板
+- 分发单文件报表，接收方打开即见动态页面
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L16: HTML 페이지를 엑셀 통합 문서(`.xlsm`) 안에 넣습니다. 뷰어를 따로 띄우는 것이 아니라 **시트 위 그 자리에서** 페이지가 돌아가고, 셀과 양방향으로 연결됩니다.
 > L17: AI(Claude Code·Codex·Gemini CLI)에게 "이 엑셀 표로 눌러 보는 대시보드 만들어 줘"라고 말하면 `.xlsm` 이 나옵니다. AI 없이 HTML 을 `html2xl.cmd` 에 끌어
-> L33: 만들 때는 **Windows 와 Excel(데스크톱 앱)** 이 필요합니다. 아래 방법 중 하나만 하면 됩니다.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `729ac348b9e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0fa76dbaf375` · [字段定义](../../DATASET.md)*

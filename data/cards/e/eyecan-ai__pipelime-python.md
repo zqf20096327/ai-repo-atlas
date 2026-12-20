@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/eyecan-ai/pipelime-python) · [官网](https://pipelime-python.readthedocs.io/) · 组织维护
 
-**数据处理与数据流构建的 Python 框架，面向数据科学**
+**面向数据科学家/ML 工程师的数据处理流水线库与 CLI**
 
-pipelime 是一个模块化的数据科学框架：通过 SamplesSequence 读取、操作数据集并写回磁盘，内置并行化与 yaml/json 序列化，并提供 pytorch 等集成；Piper 管理和执行有向无环图（DAG）数据流并反馈进度；Choixe 提供带变量、导入、循环和参数扫描的配置管理；还可为自定义命令生成 CLI 并将其作为数据流节点使用。支持 Underfolder 基于文件系统的数据集格式，覆盖图像、numpy 数组、yaml/json 等多种文件类型。以 Python 包形式经 pip 安装，绘制数据流图需可选的 draw 变体和系统安装 Graphviz。
+Pipelime 是构建数据处理工作流的 Python 库和命令行工具：从磁盘读取数据集、惰性变换后写回，支持将命令组合成 DAG 数据流图执行，并可为自己的包生成可配置的 CLI。核心模块包括 SamplesSequence 序列处理、Piper DAG 执行器、Choixe 配置语言、pydantic 工具层。明确不做模型训练/服务、集群调度和 Web UI；数据采用 Underfolder 文件系统格式存储，多进程并行开箱即用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ pipelime 是一个模块化的数据科学框架：通过 SamplesSequence 读取
 
 ## 能力要点
 
-- SamplesSequence 数据集读写管线，并行化开箱即用，可序列化为 yaml/json
-- Piper 执行 DAG 数据流并通过 socket 或回调反馈进度
-- Choixe 迷你配置语言：变量、符号导入、循环、switch、参数扫描
-- 自定义命令自动获得 CLI 与数据流节点双重身份
+- SamplesSequence 数据管道 API，支持多进程并行与 yaml/json 序列化
+- Piper 管理和执行命令 DAG，提供进度回调与 checkpoint 续跑
+- Choixe 配置语言支持变量、循环、switch、参数扫描
+- PipelimeApp 可为用户自己的包复用整套 CLI 机制
 
 ## 适用场景
 
-- 读写与转换基于文件系统的数据集
-- 构建和管理数据处理 DAG 工作流
-- 为数据处理脚本快速生成命令行接口
+- 读写和变换本地数据集，准备训练数据
+- 把多个数据处理命令编排成 DAG 一次执行
+- 给自己的 Python 包快速生成命令行接口
+- 将数据序列包装为 PyTorch dataset 供训练使用
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ pipelime 是一个模块化的数据科学框架：通过 SamplesSequence 读取
 
 ## 证据(README 行号)
 
-> L10: `pipelime` is a full-fledge **framework** for **data science**: read your datasets,
-> L16: - **data processing scripts**: use the powerful `SamplesSequence` and create your own data processing pipelines, wi
-> L19: - **command line interface**: `pipelime` can remove all the boilerplate code needed to create a beautiful CLI for y
+> L8: Pipelime is a Python library and command line tool for building data-processing
+> L17: configuration language. It does not train or serve models, schedule jobs on a cluster
+> L34: - **data processing scripts**: use the powerful `SamplesSequence` and create your own data processing pipelines, wi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `54b9a46d8210` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `55c48d0c4537` · [字段定义](../../DATASET.md)*

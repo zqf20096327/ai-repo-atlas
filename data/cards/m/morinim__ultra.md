@@ -2,9 +2,9 @@
 
 ⭐ 21 · C++ · MPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/morinim/ultra) · [官网](https://ultraevolution.org/) · 个人维护
 
-**C++23 进化算法框架：遗传编程/遗传算法/差分进化**
+**给开发者的 C++23 进化算法框架，覆盖分类/符号回归/优化**
 
-Vita 项目的完全重写版，提供遗传编程、遗传算法与差分进化的 C++23 框架，支持并发。适用场景包括分类、符号回归、基于内容的图像检索、数据挖掘、软件代理控制、数学优化与调度。以 CMake 构建的源码库形式分发，需 C++23 编译器；官方支持 Linux 与 Windows，macOS/BSD 尽力支持但维护者无相应平台可能存在问题。提供预定义数学原语集与详细运行日志，附带教程文档。
+ULTRA 是 Vita 项目的完整重写版，以 C++23 静态库形式提供遗传规划、遗传算法与差分进化三类进化算法实现，内置并发支持、数学原语集与详细运行日志，附带 wopr 命令行工具。构建要求为符合 C++23 标准的编译器、CMake 与 Python 3（构建期使用），支持 Linux 与 Windows，macOS/BSD 为尽力支持。文档含官方站教程与 First 60 minutes 入门指南；GitHub wiki 可能包含尚未进入正式发布版的功能说明。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@ Vita 项目的完全重写版，提供遗传编程、遗传算法与差分进化
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MPL-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 覆盖遗传编程、遗传算法、差分进化三类进化算法
-- 并发支持与 C++23 标准实现
-- 提供分类、符号回归、数学优化的代码示例与教程
-- 产物为静态库与可生成的单一头文件，便于集成
+- 遗传规划、遗传算法、差分进化三类算法，支持并发
+- 提供 wopr CLI 工具，可直接对 CSV 数据集运行实验
+- 最小依赖构建：C++23 编译器 + CMake，可生成单头文件使用
+- 提供 Docker 镜像，无需本地 C++23 工具链即可试用
 
 ## 适用场景
 
-- 用遗传编程做符号回归或分类任务
-- 数学函数优化与调度问题求解
-- 作为 C++ 项目中的进化算法库集成
+- 对声呐、鸢尾花等数据集做分类建模
+- 拟合目标函数做符号回归
+- 求解 Rastrigin 类数学优化与调度问题
 
 ## 场景标签
 
- · 领域:机器学习/优化算法库
+ · 领域:机器学习/进化计算
 
 ## 证据(README 行号)
 
-> L19: ULTRA is a scalable, high-performance C++ framework for evolutionary algorithms, covering genetic programming, gene
-> L21: It is suitable for [classification][classification], [symbolic regression][sr], content-based image retrieval, data
+> L20: ULTRA is a scalable, high-performance C++ framework for evolutionary algorithms, covering genetic programming, gene
+> L22: It is suitable for [classification][classification], [symbolic regression][sr], content-based image retrieval, data
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e90deadf2e8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fb25857cb13c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/doctarock/local-ai-home-assistant) · [官网](https://derek.net.au) · 个人维护
 
-**接入 Home Assistant 的本地自托管 AI 助手（Nova）**
+**本地自托管 AI 助手，接入 Home Assistant 控制设备**
 
-隐私优先的自托管 AI 助手：以宿主机 Node.js 观察进程（nova-observer，node server.js）运行，经 Ollama 端点执行本地模型，LLM 工具调用隔离在 Docker 沙箱容器（只读文件系统、--cap-drop ALL、资源限制）中执行。功能覆盖自然语言分流与多专家路由、任务队列生命周期、语音接口与声纹信任门控、Qdrant 检索、工具治理与风险分级审批、运行时插件系统。面向自托管 Home Assistant 用户；README 声明界面不适用于开放 Web 暴露，语音安全准确性存疑。作者声明这是最后一个 Nova 界面版本，将转向 Omega 桌面项目。
+基于 Node.js 的自托管 AI 助手 Nova，以本地 LLM（经 Ollama）为执行核心，接入 Home Assistant 实现设备发现、状态读取与服务调用。提供队列化任务生命周期、多专家模型路由、语音识别与信任阈值控制、3D 头像界面、Qdrant 检索索引、Docker 沙箱工具执行与插件系统。工具在受限容器内运行，LLM 不直接获得宿主 shell。README 提示语音安全与邮件信任缺乏防欺骗保护，仅建议本地环境使用；L5 表明 Nova 已被新一代 agent 取代。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLM 工具调用隔离于 Docker 沙箱（只读根文件系统、cap-drop ALL、PID/内存/CPU 限制）
-- 跨本地与局域网 Ollama 端点的多大脑路由
-- 声纹信任分级控制语音命令的允许/阻断
-- 运行时插件系统与工具风险分级审批
+- 自然语言任务队列与多专家模型路由（本地及局域网 Ollama 端点）
+- Home Assistant 设备发现、状态读取与服务调用
+- Docker 沙箱工具执行：只读根文件系统、能力丢弃、资源限额
+- 语音指纹识别与基于信任阈值的命令允许/拦截机制
 
 ## 适用场景
 
-- 在本地网络用自然语言驱动 Home Assistant 设备自动化
-- 自托管一个带任务队列与后台作业的私有 AI 助手
-- 通过插件扩展助手能力（邮件、日历、浏览器等）
+- 在家用 Home Assistant 上用本地模型跑隐私优先的语音助手
+- 把自然语言指令转成设备自动化动作
+- 在沙箱内让 LLM 执行工具任务并审批高风险操作
 
 ## 场景标签
 
@@ -37,9 +37,10 @@
 
 ## 证据(README 行号)
 
-> L51: - Multi-specialist routing across local and remote Ollama endpoints
-> L226: - A multi-brain routing layer across local and LAN Ollama endpoints
-> L262: The LLM does not get host shell access directly. Tool execution is isolated in Docker.
+> L54: - Secure IoT / Home Assistant instance registration and worker tools for device discovery, state readout, and servi
+> L217: - Host Node.js observer process (`node server.js`)
+> L218: - Ollama endpoint(s) for model execution
+> L225: - A local AI operations console
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `9be50890539b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `df6549ccef6a` · [字段定义](../../DATASET.md)*

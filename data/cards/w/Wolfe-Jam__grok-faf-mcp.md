@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Wolfe-Jam/grok-faf-mcp) · [官网](https://faf.one) · 个人维护
 
-**面向 xAI Grok 的持久项目上下文 MCP 服务器（.faf 格式）**
+**为 xAI Grok 提供基于 URL 的持久项目上下文 MCP 服务器**
 
-为 Grok/xAI 开发者提供的 MCP 服务器：以 IANA 注册的 .faf（application/vnd.faf+yaml）文件承载项目上下文，让 Grok 会话跨次保留项目信息。支持两种部署：托管在 Cloudflare Workers 的 URL 端点（mcpaas.live/grok/mcp/v1，WASM 纯工具）与本地 stdio 路径（brew/bunx，含文件系统操作）。提供 12 个核心工具（创建/检测/评分/同步/RAG 检索）与 34 个高级工具，评分由 always-33 WASM 内核执行。限制：RAG 查询需 xAI Collection；编排工具设计为偶发调用而非逐轮轮询。
+面向 xAI Grok 开发者的 MCP 服务器，托管于 Cloudflare Workers（mcpaas.live/grok/mcp/v1），也提供本地 stdio 部署。围绕 IANA 注册的 .faf（vnd.faf+yaml）格式，提供 12 个核心工具：faf_init 在项目根目录生成 project.faf，faf_score 给出 AI 就绪度评分，faf_sync 从 project.faf 写出 CLAUDE.md/AGENTS.md 等上下文文件，另有 refresh_faf、.fafm 记忆层刷新与编排推荐工具。服务器指令引导 Grok 先读 project.faf 再回答项目问题，减少每会话重复解释。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- IANA 注册的 .faf 格式（vnd.faf+yaml）承载项目上下文
-- URL 端点托管部署（Cloudflare Workers）与本地 stdio 两种路径
-- 12 个核心工具 + 34 个高级工具（FAF_SHOW_ADVANCED=true）
-- always-33 评分内核（Rust→WASM），本地与托管同分
+- URL 配置即接入的 MCP 服务器，托管端与 npm 包使用同一 always-33 评分内核（WASM）
+- faf_init 仅在项目根目录生成 project.faf，并逐条列出建议供用户确认
+- faf_sync 从 project.faf 单向写出 CLAUDE.md、AGENTS.md、.cursorrules 等上下文文件
+- 提供 refresh_faf/.fafm 记忆层刷新与仅建议、不自动执行的编排工具
 
 ## 适用场景
 
-- 让 Grok 会话跨次保留项目栈与架构信息，避免重复说明
-- 为 xAI 项目生成并评分 AI 可读的项目上下文文件
-- 通过 refresh_faf/refresh_fafm 检测上下文与记忆层漂移
-- 同步 .faf 到 CLAUDE.md 等平台上下文文件
+- 让 Grok 每个会话都能读取持久化的项目栈、目标与命令上下文
+- 为代码仓库生成并持续评分 project.faf 上下文清单
+- 从单一 project.faf 同步生成多工具的上下文文件
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Persistent Project Context for xAI Grok.
-> L53: [mcp_servers.grok-faf-mcp]
-> L87: |**WHERE** does it work?|Cloudflare Workers (`mcpaas.live/grok/mcp/v1`) • Any MCP client supporting native `url=` c
+> L113: |**WHAT** is it?|Persistent project context for xAI Grok — URL-first deployment, IANA-registered .faf format|
+> L168: Tools:   12 core by default (bunx) — re-grounding (refresh_faf/fafm/blend), LAZY-RAG, orchestration substrate, FAF
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `3093ff211085` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e261eea2734a` · [字段定义](../../DATASET.md)*

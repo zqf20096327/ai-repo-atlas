@@ -1,10 +1,10 @@
 # MuseLinn/MusePi
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
 
-**桌面优先的 AI 编程智能体：Electron GUI + TUI/CLI + 守护进程**
+**面向开发者的桌面优先 AI 编程助手，含 GUI/TUI/CLI**
 
-独立维护的编码智能体平台，提供三个使用面：Electron 桌面客户端、终端 TUI/CLI、以及常驻守护进程（musepi serve，GUI 通过 JSON-RPC 与之通信，会话可持久化并跨 GUI 重启恢复）。核心引擎支持 60+ LLM 提供商、32 个内置工具（文件、LSP/DAP 代码智能、并行子代理、浏览器/桌面控制、记忆与技能）、MCP 相关生态与 magic keywords 会话控制。附带常驻桌面宠物、Android 伴侣应用（局域网配对）、任务中心定时调度与技能安装机制。主题标签含 moonshot 与 pi-fork，声明自身为独立上游。
+MusePi 是一个由 pi 分叉而来的编程 agent 项目，组合了编码 agent、Electron 桌面工作台、终端 UI 与远程客户端。桌面端提供可编辑文件工作区、评审工具、受管浏览器、桌面宠物及 Cordis 插件能力中心；agent 引擎支持多模型提供商与路由、LSP/DAP 集成、并行子代理、会话记忆与本地/远程协作。分发覆盖 macOS/Windows/Linux 安装包、Android APK，独立版本管理，采用 Apache-2.0 许可并保留上游 pi 的 MIT 声明。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 60+ LLM 提供商、32 个内置工具（LSP/DAP、子代理、浏览器/桌面控制、记忆）
-- Electron GUI + TUI/CLI + 守护进程三面架构，会话持久化与恢复
-- Android 伴侣应用（局域网配对）与桌面宠物交互面
-- 任务中心：cron 式定时调度（IANA 时区、DST 安全）
+- CLI + Electron GUI + TUI + daemon 四种形态，支持 Android/HarmonyOS 远程接入
+- agent 引擎支持多提供商路由、LSP/DAP、并行子代理与 ACP
+- 原生视频理解、语音听写与会话记忆（持久/隐身/临时模式）
+- Cordis 插件生命周期与能力中心管理技能与市场包
 
 ## 适用场景
 
-- 在桌面 GUI 或终端中用自然语言驱动代码编辑、调试与运行
-- 通过并行子代理与工作树隔离处理多阶段任务
-- 手机端配对远程查看/继续会话
-- 定时执行代理任务并追踪运行历史
+- 在桌面工作台里进行带评审与分支会话的 AI 结对编程
+- 通过终端 CLI/daemon 在远程主机上托管 agent 会话
+- 用手机客户端配对本地主机管理编程任务
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L17: MusePi is a **standalone coding-agent platform** with an **Electron desktop GUI, a daemon service, and an always-on
-> L96: - **60+ LLM providers**, 32 built-in tools, `xd://` device extensions.
+> L15: MusePi combines a coding agent, an Electron workbench, a terminal UI, and remote clients. The desktop app includes 
+> L72: - Multiple model providers and routing controls; LSP and DAP integration; parallel subagents; session memory; ACP; 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e1baa58c6a1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `3951b41c3e89` · [字段定义](../../DATASET.md)*

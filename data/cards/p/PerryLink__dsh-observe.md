@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-observe) · [官网](https://www.npmjs.com/package/dsh-observe) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的 OpenTelemetry/Langfuse 可观测性导出插件**
+**给 DeepSeek Harness 用户把会话导出为 OTLP/Langfuse 观测**
 
-面向 DeepSeek Harness（dsh）的后台导出插件：将 session 事件流转换为 OTLP traces/metrics 与 Langfuse 观测数据，输出 turn/step/tool-call/LLM 生成 span、按模型统计的 token 与 USD 成本计数。发送前对 prompt/completion 做密钥脱敏与截断；含异步批处理、有界离线缓冲、指数退避重试与运行时停止开关；默认关闭，需显式开启。无用户命令面，仅通过配置运行。
+面向 DeepSeek Harness 的社区可观测性插件：将 session/event 流翻译为标准协议，一个 turn 一条 trace，step、工具调用与 LLM 生成各为一个 span，输出 token 计数与 USD 成本指标。正文采集前经三层脱敏（键名脱敏、内置密钥模式、字符预算截断），默认 prompt/completion 不外发。发送为异步批量，带指数退避重试与有界持久离线缓冲，默认总开关关闭。后端支持 OTLP 与 Langfuse 二选一或同时。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- turn/step/tool/LLM span 导出为 OTLP 与 Langfuse 观测
-- token 与 USD 成本计数（可配置定价表）
-- 脱敏（密钥模式+截断）先于任何发送，离线缓冲仅存脱敏记录
-- 异步批处理、有界离线缓冲、指数退避重试、默认关闭
+- turn/step/工具/LLM 四类 span 与 token、USD 成本指标
+- 入队前完成键名脱敏、密钥模式与截断，PII 不在内置覆盖需配合 dsh-mask
+- 异步批量、指数退避重试与 10000 条上限的持久离线缓冲
+- 默认关闭，需显式 enabled 并至少配置一个后端
 
 ## 适用场景
 
-- 为 DeepSeek Harness 会话接入 OpenTelemetry 或 Langfuse 后端
-- 按模型统计 agent 会话的 token 与成本
-- 需要脱敏后再外发观测数据的合规场景
+- 查看 DeepSeek Harness 会话中每次工具调用与 LLM 生成的耗时与 token 成本
+- 把 agent 会话 trace 汇入自建 OpenTelemetry 后端
+- 在不外发对话原文的前提下统计成本指标
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: **OpenTelemetry and Langfuse observability exporter for DeepSeek Harness.**
-> L60: |Backends|OpenTelemetry OTLP/HTTP (traces + metrics, JSON encoding) and Langfuse (LLM observability) — either or bo
-> L67: - **Spans** — turn, step, tool-call (duration, status, retry derivation), and LLM generation spans, linked into per
+> L9: 面向 DeepSeek Harness 的可观测性导出器：turn/step/工具调用/LLM 生成 span，token 与 USD 成本指标，异步批量、有界离线缓冲、指数退避重试；OTLP 与 Langfuse 接其一或两个都接
+> L46: `dsh-observe` 把 harness 的 `session/event` 流翻译成标准可观测协议：一个 turn 一条 trace，step、工具调用与 LLM 生成各是一个 span，token 与成本是累计指标，pr
+> L266: |模型|与模型无关：它导出 session/event 流，自身不调用任何模型|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `503f64799c48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d5a95c941479` · [字段定义](../../DATASET.md)*

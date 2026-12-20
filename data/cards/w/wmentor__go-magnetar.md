@@ -2,9 +2,9 @@
 
 ⭐ 32 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
 
-**单二进制终端 AI 开发环境：对话、RAG 知识库与多智能体**
+**单二进制终端 AI 开发环境：聊天、执行命令与本地 RAG**
 
-以 Go 编写的终端 AI Agent 环境，将聊天、Shell 执行、RAG 知识库、可定制技能文件与多智能体编排打包为单个独立二进制，无外部依赖。内置嵌入向量库（chromem）与 15+ 格式的纯 Go 文档解析器，可对文档和网页建立本地索引并基于内容回答；通过 YAML 配置连接任意 OpenAI 兼容 API；支持双向 MCP（可作服务端或客户端），集成 Confluence、JIRA、GitHub、GitLab（默认关闭）；提供声明式 Flow 引擎编排多步工作流。Windows 需经 WSL 或 Cygwin 运行。
+以 Go 编写的终端 AI 工具，分发为单个自包含二进制，无 Python/Node 等外部依赖。提供交互式 TUI 对话、直接执行 shell 命令（支持 Unix 管道）、将 15+ 格式文档索引到内置向量库（chromem）的本地 RAG、可复用的 SKILL.md 技能文件、子代理与 YAML 声明式工作流引擎。支持双向 MCP（客户端与服务器）、Confluence/JIRA/GitHub/GitLab 集成（默认关闭）、SMTP/Telegram/Slack 通知，并有密钥掩码等安全机制。Windows 需 WSL 或 Cygwin 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单文件二进制分发，零依赖本地 RAG（内置 chromem 向量库与纯 Go 解析器）
-- 双向 MCP：可作 MCP 服务端暴露工具，也可作客户端接入外部 MCP 服务
-- 子智能体与声明式 Flow 引擎编排多步任务（YAML 定义、进度跟踪、卡死检测）
-- 自动掩码密钥并剥离环境变量（TOKEN/KEY/SECRET）
+- 单二进制内置向量库与纯 Go 文档解析器，支持 100% 本地离线运行
+- 双向 MCP：可作服务器向 Claude Code、Cursor 等暴露工具，也可作客户端接入外部 MCP
+- SKILL.md 技能文件与 YAML 声明式多步骤工作流引擎
+- 内置 Confluence/JIRA/GitHub/GitLab/SSH/CVE 工具与自动密钥掩码
 
 ## 适用场景
 
-- 在终端中让 Agent 审查 PR、分析代码质量
-- 索引项目文档后基于自有内容提问（可全程离线）
-- 抓取并分析 JIRA 问题、编辑 Confluence 页面
-- 通过 YAML Flow 编排研究→实现→审查的多步开发流程
+- 在终端里与 OpenAI 兼容 LLM 对话并直接执行 shell 命令
+- 把项目文档索引到本地知识库后基于自有内容问答
+- 用 Ollama 实现数据不出本地的完全离线分析
+- 对 PR 和代码进行审查分析，或总结 JIRA issue
 
 ## 场景标签
 
-`AI 助手` `RAG` `多智能体` · 领域:Agent 开发
+`AI 助手` `编码 Agent` `RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: An AI-powered development environment with an integrated knowledge base, customizable skills, and a multi-agent arch
 > L9: - **Zero-dependency local RAG:** Embedded vector store (`chromem`) and pure-Go parsers for 15+ formats (`.pdf`, `.do
+> L18: - **Index** — `/index <file|url>` adds documents to your RAG knowledge base; documents become immediately available
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6a2f3f0d7ec5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `5ce79ae8e119` · [字段定义](../../DATASET.md)*

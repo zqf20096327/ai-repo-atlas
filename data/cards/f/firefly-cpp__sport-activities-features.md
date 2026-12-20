@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/firefly-cpp/sport-activities-features) · 组织维护
 
-**从 TCX/GPX 运动活动文件中提取特征的最小化 Python 工具箱**
+**Python 工具箱：从运动活动文件提取特征**
 
-面向运动数据分析的 Python 工具箱：读取 TCX/GPX 活动文件及 Overpass API 的 OpenStreetMap 节点，提取总距离、时长、卡路里等整体指标，以及丘陵数量与平均海拔、爬坡比、间歇训练数据、Banister/Lucia TRIMP 训练负荷等地形与阶段特征；支持接入 Visual Crossing 天气 API 获取历史天气、Open-Elevation/OpenTopoData 补全海拔、区域指标提取、死路与中断识别、TCX 转 GPX。提供 pip 与多个 Linux 发行版安装方式，附两个测试数据集、远程 API 与图形界面。发表于 INES 2021 会议（DOI 可查）。
+以 Python 包形式发布的运动活动文件特征提取工具箱，读取 TCX/GPX 文件及 Overpass API 节点，提取总距离、时长、卡路里等整体指标，识别山坡数量、平均海拔、爬坡距离与爬升比，解析区间（次数/时长/心率）并计算 Banister/Lucia TRIMP 训练负荷；集成 Visual Crossing 历史天气 API、Open-Elevation/OpenTopoData 高程数据，支持 TCX 转 GPX、地图可视化、死角识别，附带基准数据集、远程 API 与 GUI。MIT 许可，支持 Python 3.8–3.12。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- TCX/GPX/OSM 节点读取与整体及地形、间歇、训练负荷特征提取
-- 集成 Visual Crossing 历史天气、Open-Elevation/OpenTopoData 海拔补全（可自托管或 Docker）
-- 区域指标提取、死路与中断识别、TCX 转 GPX 转换
-- 附带 pip/Alpine/Fedora/Arch 安装途径、两个基准数据集与远程 API、图形界面
+- 读取 TCX/GPX 文件并提取整体指标与地形特征（山坡数量、海拔、爬升比）
+- 区间提取与 Banister/Lucia TRIMP 训练负荷计算
+- 集成 Overpass API、Open-Elevation/OpenTopoData 与 Visual Crossing 天气数据
+- 提供 pip/Alpine/Fedora/Arch 多种安装途径及远程 API 与 GUI
 
 ## 适用场景
 
-- 批量解析骑行/跑步记录文件并提取地形与训练负荷特征
-- 为运动数据挖掘研究准备结构化特征数据
-- 结合历史天气与海拔数据对活动做上下文分析
+- 从骑行/跑步的 TCX、GPX 记录批量提取地形与训练特征
+- 给活动记录补充历史天气与高程数据
+- 为运动数据挖掘研究准备特征数据集
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:运动分析/数据挖掘
 
 ## 证据(README 行号)
 
-> L40: Fortunately, our sport-activities-framework rises above these limitations, revealing a comprehensive panorama of yo
+> L1: sport-activities-features --- A minimalistic toolbox for extracting features from sports activity files written in P
+> L42: For those seeking to venture further, we invite you to explore the realms of scientific papers on data mining that 
 > L51: Prepare to be astounded by the capabilities of the sport-activities-features framework. It effortlessly handles TCX
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `8908ec93f4e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8149adf8aa4a` · [字段定义](../../DATASET.md)*

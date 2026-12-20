@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/FiredMosquito831/my-claude-code) · [官网](https://myclaudecode.danubelabs.net/) · 个人维护
 
-**面向 AI 编程代理的本地多提供商 LLM 代理与模型路由网关**
+**为 AI 编码代理提供本地多提供商 LLM 代理、路由与控制台**
 
-MCC 是运行在用户本机的 LLM 网关、代理与模型路由器：让 Claude Code、Codex、OpenCode、Gemini CLI 等多个编程代理指向同一地址，统一管理路由分层、回退链、凭证轮换与健康检查、推理控制、视觉适配、网页搜索工具代理及成本溯源与请求日志，覆盖 57 个模型提供商。提供桌面应用（Windows/macOS/Linux）与服务器安装（一键脚本、npm、PyPI），需 Python 3.14（安装脚本可自动配置）。无遥测，密钥保存在本地 .env。
+本地运行的 LLM 网关与模型路由器：Claude Code、Codex、OpenCode、Gemini CLI 等多个编码代理指向同一本机地址，共享一套路由层级与 fallback 链、凭证轮换与健康检查、成本溯源、请求日志与网页搜索工具代理。完全本地运行，无遥测，密钥集中在一个自有 .env 中。通过安装脚本、npm、PyPI 或各平台桌面应用安装，安装 `mcc-server` 与 18 个 `mcc-*` 代理启动器，附带 Web 管理面板。要求 Python 3.14（脚本路线自动经 uv 配置）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MCC 是运行在用户本机的 LLM 网关、代理与模型路由器：让 Clau
 
 ## 能力要点
 
-- 单一本地地址统一代理 20+ 编程代理客户端，覆盖 57 个模型提供商
-- 路由分层、回退链、凭证轮换与健康检查
-- 带成本溯源的完整请求日志与分析面板
-- 提供 Windows/macOS/Linux 桌面应用及 npm/PyPI/一键脚本多种安装途径
+- 多代理共享一个本地地址与控制面板，含 fallback 路由链
+- 凭证轮换与健康检查、成本溯源、完整请求日志
+- 安装脚本自动经 uv 配置 Python 3.14 并校验 SHA-256
+- 无遥测，密钥集中在用户自有的单个 .env 文件
 
 ## 适用场景
 
-- 在多个编程代理间共享一套模型、凭证与回退链配置
-- 将 Claude Code / Codex 流量路由到云端、订阅或本地模型
-- 在本机统一追踪各代理的调用成本与请求日志
+- 多个编码代理共用一套模型配置与 API 密钥
+- 为 Claude Code 等工具配置模型 fallback 路由
+- 追踪各代理调用的模型成本与来源
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6db35db64922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c5a8ada5ed23` · [字段定义](../../DATASET.md)*

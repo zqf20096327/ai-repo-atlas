@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/LilZeeCN/agy-argon-bridge) · 个人维护 · 中文 README
 
-**把 Antigravity CLI 桥接到 Vertex AI 以抵扣 GCP 赠金的本地代理**
+**把 Antigravity CLI 桥接到 Vertex AI 的本地代理服务**
 
-本地运行的反向流式桥接服务，将 Google Antigravity CLI (agy) 的 AI Studio 格式请求转换为 Vertex AI 协议，通过 gcloud ADC 鉴权调用 gemini-4-argon 等模型，费用从 Google Cloud 新账号 $300 赠金抵扣。面向希望用赠金在终端编程智能体中使用 Vertex AI 模型的开发者。机制上处理协议转换、URL-Safe Base64 修复、240s 长超时看门狗、SSE 心跳保活与 TCP 半开重试；支持通过 TARGET_MODEL 切换 Vertex AI 全系模型及多账号轮换。安装经 git clone 与 install.sh 脚本完成，注册 macOS launchd 服务监听 127.0.0.1:8050；需 Python 3.10+ 与本地 gcloud CLI。
+本地反向流式桥接服务（Python 3.10+，MIT，v1.4.0），将 Antigravity CLI（agy）的请求转换为 Vertex AI 协议并通过 OAuth/ADC 调用 Gemini 系模型。机制包括：URL-Safe 到标准 Base64 的转换、240s 长超时看门狗、SSE 心跳保活、TCP 半开死锁自愈重试；支持 TARGET_MODEL 环境变量切换模型，以及基于 usageMetadata 实时计费、$285 熔断自动切号的多账号池轮转。install.sh 创建独立 venv 并注册 macOS launchd 常驻服务监听 127.0.0.1:8050。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- agy 的 AI Studio 格式到 Vertex AI OAuth/ADC 协议的自动转换
-- 240s 深度思考看门狗、20s 间隔 SSE 心跳保活与 TCP 半开自愈重试
-- TARGET_MODEL 环境变量切换 Vertex AI 托管模型（argon/flash/pro 系列）
-- install.sh 创建隔离 venv 并注册 launchd 常驻服务（127.0.0.1:8050）
+- 协议转换：将 agy 的 API 格式转为 Vertex AI OAuth/ADC 鉴权调用
+- 多账号池实时计费与 $285 熔断自动切换（AccountPoolManager）
+- 240s 长超时看门狗与 20s SSE 心跳保活
+- URL-Safe Base64 自动补齐为 Go 标准库可解析格式
 
 ## 适用场景
 
-- 利用 Google Cloud $300 赠金在 agy 终端智能体中调用 gemini-4-argon
-- 让只支持 AI Studio 格式的客户端接入 Vertex AI 企业级鉴权
-- 赠金用尽后通过重新授权快速切换新账号继续使用
+- 用 Google Cloud 300$ 赠金抵扣 agy CLI 的 Gemini 调用
+- 多账号间自动切换避免单账号赠金耗尽或 429 限流
+- 大图多模态长思考任务防止连接被提前掐断
+- 切换 gemini-4-carbon/argon/flash 等不同 Vertex AI 模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/接入代理
 
 ## 证据(README 行号)
 
-> L19: Google 官方推出的 **Antigravity CLI (`agy`)** 是顶级的 Agentic 终端编程智能体，但默认配置下主要调用 `gemini-3.8-flash` 或需配置独立结算的 Google AI Stu
+> L23: 1. **协议与鉴权断层**：`agy` 客户端只支持面向 AI Studio 的 API 格式，不支持 Google Cloud Vertex AI 的企业级 OAuth/ADC（Application Default Cred
 > L28: **`agy-argon-bridge`** 正是为解决上述所有痛点而生的本地企业级反向流式桥接服务：**零侵入、自动转换协议、240s 深度思考防断守护、心跳保活自愈、全自动抵扣 GCP 300$ 赠金！**
-> L99: - 安装 `google-genai`、`fastapi`、`uvicorn`、`httpx` 等所需依赖；
+> L127: ## 🎛 灵活切换模型（不仅是 Argon！）
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b4f0b6f36ae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cec1cecdfbed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/smith-and-web/obsidian-mcp-server) · [官网](https://github.com/smith-and-web/obsidian-mcp-server#readme) · 组织维护
 
-**让 Claude 等 AI 助手读写搜索 Obsidian 笔记库的 MCP 服务器**
+**让 AI 助手读写、检索与管理 Obsidian 笔记库的 MCP 服务器**
 
-基于 Express.js 的 MCP 服务器，通过 HTTP+SSE（无 stdio 模式）向 Claude Desktop、Cursor、Claude Code 等 MCP 客户端暴露 40 余个工具：笔记 CRUD、YAML frontmatter 解析与更新、标签管理与审计、全文搜索、反向链接与断链检测、目录操作及按标题的段落级编辑。可选语义搜索基于 Postgres+pgvector 与 Ollama 本地嵌入，未设置 DATABASE_URL 时该功能关闭。支持 npx、Docker 与源码三种运行方式，可用 API_KEY 或 Tailscale 头做认证。
+以 HTTP+SSE 方式提供 MCP 协议服务的服务器：将 Obsidian vault 暴露为工具集，覆盖笔记 CRUD、批量读取、按标题的段落操作、frontmatter/标签管理、全文检索、反链与坏链检测、正则批量替换与目录管理。可选语义检索基于 Postgres+pgvector 与本地 Ollama 嵌入，数据不出本地网络。写入侧提供 sha 条件写、变更日志与撤销、agent 写入限速与开关。需 Node.js 20.19+，仅支持 SSE，不支持 stdio。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 笔记 CRUD、frontmatter/标签管理、全文搜索、反向链接与断链检测等 40 余个 MCP 工具
-- 可选语义搜索：Postgres+pgvector + Ollama 本地嵌入，嵌入不离开本地网络
-- 仅支持 HTTP+SSE 传输，stdio 客户端经 mcp-remote 桥接
-- 可选紧凑响应模式（响应体积缩小 40-60%）与 API_KEY 认证
+- 30+ 个 MCP 工具：笔记 CRUD、段落操作、标签/ frontmatter、全文检索与链接检测
+- 可选语义检索：混合向量+全文，本地嵌入，仅在设置 DATABASE_URL 时启用
+- 写入安全机制：expectedSha 条件写、变更日志与 undo、agent 写入日上限与冻结文件
+- 仅 HTTP+SSE 传输，支持 API_KEY 认证与 mcp-remote 桥接 stdio 客户端
 
 ## 适用场景
 
-- 在 Claude Desktop 或 Cursor 中用自然语言管理 Obsidian 笔记库
-- 让 AI 助手批量整理标签、frontmatter 和反向链接
-- 在本地网络内对笔记库做语义搜索与相似笔记推荐
+- 通过 Claude Desktop 或 Cursor 用自然语言整理和检索笔记库
+- 让 AI 助手批量打标签、审计缺失标签、修复坏链
+- 在本地网络内部署带语义搜索的私有知识库访问服务
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L12: A Model Context Protocol (MCP) server that enables AI assistants like Claude to interact with your Obsidian vault. 
 > L53: **How clients connect:** the server speaks MCP over **HTTP + SSE only** (there is no stdio mode). You start it (npx
-> L164: **Claude Code** supports SSE servers directly:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `7f066c2e8cce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1509f2a1a3ed` · [字段定义](../../DATASET.md)*

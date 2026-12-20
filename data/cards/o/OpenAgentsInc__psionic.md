@@ -2,9 +2,9 @@
 
 ⭐ 20 · Jai · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
 
-**纯 Coax 语言实现的 ML 推理与训练引擎，支持 Metal/CUDA/CPU**
+**纯 Coax 编写的 ML 推理与训练引擎（Metal 4/CUDA/CPU）**
 
-Psionic 以 Coax 语言实现的机器学习推理与训练引擎，覆盖张量、自动微分、训练、推理、本地 OpenAI 兼容服务与 compute-mesh 协议，平台层提供 Metal/CUDA/CPU 的 native shims 与构建脚本。通过 git clone（含 pin 的 Coax 子模块）从源码获取，或在 GitHub Releases 下载已编译的二进制 sidecar 并以 SHA256 校验；也可作为子模块嵌入其他 Coax 工程。许可证为 Apache 2.0，仓库另含文档书卷与 protobuf schema。
+Psionic 是用 Coax 语言实现的 ML 推理与训练引擎，支持 Metal 4、CUDA、Cloud TPU PJRT 与 CPU 后端，包含张量/自动微分/训练/后训练/推理/服务库与 GPU kernels、平台 shim 及构建脚本。提供 Pylon compute-mesh 网格协议、本地 OpenAI 兼容 serving 命令（psionic-qwen4-serve 等），附《The Psionic Book》文档与 protobuf schema。历史信息显示其由早期 Rust 实现迁移而来，仓库提供预编译 sidecar 二进制与源码子模块两种接入方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Psionic 以 Coax 语言实现的机器学习推理与训练引擎，覆盖张量
 
 ## 能力要点
 
-- 支持 Metal 4 / CUDA / CPU 三种后端的推理与训练
-- 本地 OpenAI 兼容 serving（psionic-inkling-serve、psionic-ergo-metal）
-- Pylon compute-mesh 协议与 protobuf schema（executor.pb 等）
-- 提供编译二进制 Releases 下载与 SHA256 校验
+- 支持 Metal 4 / CUDA / Cloud TPU PJRT / CPU 多后端
+- 提供 OpenAI 兼容的本地 serving 命令
+- 内置 Pylon compute-mesh 协议与 protobuf schema
+- 提供预编译 sidecar 二进制与 SHA256 校验
 
 ## 适用场景
 
-- 在 Apple Metal 或 CUDA 设备上运行本地推理服务
-- 以源码子模块方式把引擎嵌入 Coax 工程
-- 通过 compute-mesh 协议构建分布式计算池
+- 本地运行 OpenAI 兼容的模型推理服务
+- 在 Metal/CUDA/CPU 后端做训练与后训练
+- 以子模块方式将引擎集成到 Coax 项目
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Psionic 以 Coax 语言实现的机器学习推理与训练引擎，覆盖张量
 
 ## 证据(README 行号)
 
-> L3: **Psionic** — pure-Coax ML inference & training engine (Metal 4 / CUDA / CPU), Pylon compute-mesh protocols, local O
-> L16: - `psionic/` — Core tensor/autodiff/training/inference/serving/mesh/robotics Coax libraries (`lib/`), GPU kernels (
+> L5: **Psionic** — pure-Coax ML inference & training engine (Metal 4 / CUDA / Cloud TPU PJRT / CPU), Pylon compute-mesh p
+> L18: - `psionic/` — Core tensor/autodiff/training/post-training/inference/serving/mesh/robotics Coax libraries (`lib/`),
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `9eb0a870b914` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d3bb0cae03ab` · [字段定义](../../DATASET.md)*

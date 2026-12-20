@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mad-lab-fau/tpcp) · [官网](https://tpcp.readthedocs.io/en/latest/) · 组织维护
 
-**面向复杂算法评估的 Python 流水线与数据集辅助框架**
+**面向科研人员的复杂算法评估流水线与数据集工具库**
 
-面向含机器学习成分的复杂算法研究场景（如多参与者传感器数据的 HMM 事件检测），提供面向对象的数据集类与带 run/optimize 接口的算法/流水线类，并内置交叉验证与网格搜索等评估构造。将所有参数/权重修改统一抽象为优化，支持从网格搜索到神经网络超参调优的统一接口。以 Python 库发布于 PyPI，附 JOSS 论文；被 gaitmap、mobgap 等项目用作算法评估基础。
+tpcp 是一个 Python 库，提供面向对象的数据集类和算法/流水线类（带 run 与 optimize 接口），并实现交叉验证、网格搜索等评估构造，用于非表格数据、多数据源、非传统 ML 算法等复杂评估问题。通过 pip 或 uv 安装，附带 JOSS 论文引用与端到端示例；参数优化部分定位为当 sklearn 等专用框架不适用时的统一 API 方案。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 可拆分、迭代、查询的面向对象数据集类
-- run/optimize 接口适配任意算法实现
-- 内置交叉验证与网格搜索并尝试捕获明显错误
-- 统一优化抽象：从网格搜索到神经网络超参调优
+- 对象化 Dataset 类，支持切分、迭代、查询与懒加载/缓存
+- 算法与流水线统一 run/self_optimize 接口，适配无 fit 步骤的传统算法
+- 内置交叉验证、网格搜索等评估构造并检测常见错误
+- 提供 agent skills 打包安装（tpcp install-skills）
 
 ## 适用场景
 
-- 为多模态、非表格数据的研究算法搭建评估流程
-- 实现跨库、非 fit-predict 范式算法的参数优化与交叉验证
-- 以自文档化类封装复杂数据源供团队复用
+- 对多参与者、多天连续传感器记录做按参与者切分的交叉验证评估
+- 开发跨库域、不符合 fit-predict 范式的自定义算法并标准化评估流程
+- 把多模态数据源封装为自文档化的 Python 数据集类
+- 统一复现多个算法在相同训练-测试划分下的对比评估
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: A generic way to build object-oriented datasets and algorithm pipelines and tools to evaluate them.
-> L29: Evaluating Algorithms - in particular when they contain machine learning - is hard.
 > L50: With `tpcp` we want to provide a flexible framework to approach such complex problems with structure and confidence
+> L63:  This allows to use the same concepts and code interfaces from simple algorithms that just require a grid search to
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e42de5a094f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c75683373c7c` · [字段定义](../../DATASET.md)*

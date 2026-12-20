@@ -2,9 +2,9 @@
 
 ⭐ 20 · C++ · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/yoch/sparse-som) · [官网](https://sparse-som.readthedocs.io/) · 个人维护
 
-**面向稀疏高维数据的自组织映射（SOM）C++/Python 实现**
+**稀疏高维数据的快速 SOM 聚类：C++ CLI 与 Python 包**
 
-Kohonen 自组织映射（SOM）的效率导向实现：针对稀疏高维数据（如文本，LIBSVM 格式）设计专用算法，时间复杂度仅取决于非零值。提供 online 与 batch 两种算法，batch 版用 OpenMP 并行。以 C++ 命令行工具（源码 make 编译，无需安装）和 Python 包（pip 安装）两种形式提供；示例使用 scikit-learn 的 digits 数据。C++ API 尚未公开（接口仍可能变动）。GPL v3 许可。
+面向稀疏高维数据（如文本）的 Kohonen 自组织映射实现：采用仅依赖非零值数量的快速算法，支持 online 与 batch 两种训练方式，batch 版本以 OpenMP 并行，运行时按 CPU 自动选择 AVX-512/AVX2/标量指令。提供 C++ 命令行工具（需自行编译，POSIX 系统）与 Python 包（pip 安装，Windows 亦支持），输入采用 LIBSVM 稀疏格式，另附分子指纹交互式演示与两篇论文引用条目。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Kohonen 自组织映射（SOM）的效率导向实现：针对稀疏高维数据
 
 ## 能力要点
 
-- 针对稀疏数据的专用 SOM 算法，复杂度仅取决于非零值
-- online 与 batch 两种算法，batch 版 OpenMP 并行
-- C++ 命令行工具与 Python API 双形态
-- 输入为 LIBSVM 稀疏格式，标签用于网络校准
+- 针对稀疏数据的快速算法，复杂度仅取决于非零值
+- 支持 online 与 batch 两种 SOM 算法，batch 版 OpenMP 并行
+- 运行时自动选择 AVX-512/AVX2/标量指令，结果与线程数无关
+- CLI 与 Python 包（pip install sparse-som）双形态分发
 
 ## 适用场景
 
-- 对高维稀疏文本特征做 SOM 聚类与降维可视化
-- 在 Python 流程中用 pip 安装即用稀疏 SOM
-- 用命令行批量处理 LIBSVM 格式数据
+- 对 LIBSVM 格式的稀疏文本数据训练 SOM 并可视化
+- 对分子指纹等高维稀疏特征做降维映射与邻域分析
+- 需要比经典实现更快的稀疏数据聚类
 
 ## 场景标签
 
- · 领域:机器学习/聚类
+ · 领域:机器学习/无监督学习
 
 ## 证据(README 行号)
 
 > L7: Efficient implementation of the Self-Organizing Map (SOM, Kohonen map) for sparse, high-dimensional data (e.g. text)
-> L17: - Support both online and batch SOM algorithms.
+> L16: - Highly optimized for sparse data (LIBSVM format).
+> L18: - Parallel batch implementation (OpenMP).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f16ad2d5b616` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ecd68bdff95b` · [字段定义](../../DATASET.md)*

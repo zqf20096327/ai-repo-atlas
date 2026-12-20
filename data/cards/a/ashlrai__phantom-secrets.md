@@ -2,15 +2,15 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
 
-**给开发者的密钥隔离代理：AI 编码代理用密钥但看不到真实值**
+**为 AI 编码代理防 API 密钥泄漏的本地代理与 MCP 工具**
 
-面向使用 AI 编码代理的开发者的本地密钥隔离工具：phantom init 将 .env 中的真实密钥存入系统凭据库或加密文件，并把 .env 改写为 phm_ 占位符；phantom exec 启动本地反向代理，拦截 API 请求并在转发前注入该路由对应的确切认证头，客户端 SDK 无需修改。代理会话靠 PHANTOM_PROXY_TOKEN 认证。另提供 MCP 服务器（phantom-mcp），供 Claude Code、Cursor、Windsurf、Codex、Gemini CLI 等客户端进行值盲的清单与诊断操作。README 明确列出安全边界：未纳管文件、同用户进程仍在威胁模型内；phantom_do 仅提案不执行；泄漏率评测为脚本化攻击场景而非真实 LLM。
+Phantom Secrets 将 .env 中的密钥移入本地保险库，留下 phm_ 占位符；本地回环代理仅在匹配路由的 auth 头注入真实值，AI 编码代理（Claude Code、Cursor、Windsurf、Codex、Gemini CLI）只能读到占位符。提供 MCP server 供代理查询无值元数据、扫描日志中的凭证形状，并提供 phantom exec 透过代理运行命令。本机安装无需账号、DNS 或自定义 CA；保险库优先使用 OS 凭证存储，否则用加密文件。面向使用 AI 编码代理的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- phantom init 将 .env 真实密钥替换为 phm_ 占位符并存入 OS 凭据库或加密文件
-- 本地反向代理按路由注入确切认证头，客户端 SDK 无需修改（*_BASE_URL 指向本地）
-- 值盲 MCP 工具与 Claude Code、Cursor、Windsurf、Codex、Gemini CLI 的安装辅助集成
-- 脚本化对手泄漏率评测：phantom init 后 450 次边界内攻击 0 次暴露金丝雀密钥（单机、非外部审计）
+- phantom init 将 .env 值移入本地保险库并替换为 phm_ 占位符
+- 本地 127.0.0.1 代理仅向匹配路由的 auth 头注入保险库值
+- 内置 MCP server，代理可查状态/名称/日志扫描但不返回真实密钥
+- 为 Claude Code、Cursor、Windsurf、Codex、Gemini CLI 提供一键配置命令
 
 ## 适用场景
 
-- 让 AI 编码代理调用付费 API 而不把真实密钥放进代理上下文或转录
-- 团队在采用 AI 编码工具前对项目密钥做隔离与审计
-- 配合 CI 使用 phantom check --staged 与 pre-commit 钩子防止密钥入库
+- 使用 Claude Code/Cursor 等编码代理时防止 .env 密钥进入对话记录
+- 扫描代理日志或 transcript 检查凭证泄漏痕迹
+- 本地开发中让应用经代理拿密钥而仓库不留真实值
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: Phantom replaces project secrets with scoped `phm_` placeholders. Applications use those placeholders through an aut
-> L72: - 🧰 **Agent-native integrations**: setup helpers and value-blind MCP workflows for Claude Code, Cursor, Windsurf, C
-> L182: 1. `phantom init` reads `.env`, stores real secrets in the native OS credential store or encrypted-file fallback, 
+> L5: Phantom Secrets replaces managed secrets in `.env` with `phm_` placeholders. Agents and apps read those placeholders
+> L42: 4. **Connect your AI client.** Run `phantom setup --client claude`. Use `cursor`, `windsurf`, `codex`, or `gemini` 
+> L95: - Claude Code, Cursor, Windsurf, Codex, and Gemini CLI each have a setup command.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `adf4affcd895` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5ff2ebe86c35` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · Kotlin · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PrinceBad/Local-LLM-AI) · [官网](https://github.com/PrinceBad/Local-LLM-AI/releases) · 个人维护
 
-**在 Android 设备上离线运行大语言模型的多模态聊天客户端**
+**Android 离线端侧 LLM 客户端，本地运行 Qwen/Gemma 等模型**
 
-基于 Google AI Edge LiteRT-LM 引擎与 Jetpack Compose 构建的 Android 应用，在本地硬件上编译并运行 Qwen、DeepSeek-R1、Gemma 等轻量级 LLM，提供流式对话、多会话管理、推理过程折叠显示。执行采用三级降级：高通 Hexagon NPU（QNN HTP）→ Vulkan GPU →大核 CPU。支持 100% 离线的图像 OCR（ML Kit）、PDF 逐页渲染、视频关键帧抽取等多模态输入，模型权重不打包在 APK 内，需手动下载（1.5 GB+），建议 6 GB+ RAM 与较新处理器。以 GitHub Releases 的 APK 分发，也可用 JDK 17 与 Android SDK 自行编译。
+基于 Google AI Edge LiteRT-LM 引擎与 Jetpack Compose (Material 3) 构建的 Android 应用，在手机端离线运行 0.6B–4B 参数的 LLM。内置 10 个模型预设，按 NPU（Qualcomm Hexagon）→ Vulkan GPU → 大核 CPU 的三层执行瀑布调度推理，支持流式输出、思维链折叠展示、离线 OCR（Google ML Kit）、PDF/图片/视频输入与推测解码。模型权重不随 APK 分发，需应用内下载或侧载（343 MB–3.7 GB）。要求 4 GB+ 内存（推荐 6 GB+）。提供 GitHub Releases 的 APK 下载，也可用 Java 17 + Android SDK 自行编译。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三级执行降级：Qualcomm Hexagon NPU → Vulkan GPU → 大核 CPU
-- 内置 10 个轻量模型预设（0.6B–4B，含多模态视觉模型）
-- 离线 OCR、PDF 渲染与视频关键帧抽取的多模态输入管线
-- 实时硬件遥测：首 token 延迟（ms）与解码速度（tokens/sec）
+- 内置 10 个移动端模型预设（Qwen 3/2.5、SmolLM2、Gemma 4 等）
+- NPU → Vulkan GPU → 大核 CPU 三层执行瀑布与 GPU 失败自动降级 CPU
+- 离线 OCR、PDF 分页渲染、视频关键帧采样等多模态输入
+- 后台下载服务支持 HTTP 206 断点续传与 SHA-256 校验
 
 ## 适用场景
 
-- 在无网络环境下用手机本地与大语言模型对话
-- 离线识别图片、PDF 与视频中的文字内容
-- 在支持的骁龙设备上利用 NPU 加速推理
-- 运行 DeepSeek-R1 蒸馏模型做离线推理链思考
+- 在无网络环境下本地运行对话式 AI
+- 离线提取图片/PDF 中的文字（OCR）
+- 用支持视觉的模型分析本地图片与视频
+- 按设备内存与性能选择合适规模的本地模型
 
 ## 场景标签
 
-`聊天机器人` `OCR` `多模态` · 领域:对话与助手
+`多模态` `OCR` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L20: Local LLM/AI is a high-fidelity, modern Android client designed to provide a completely private, offline, and secur
-> L24: The app wraps this powerful local engine in a premium, fluid Jetpack Compose (Material 3) user interface featuring 
+> L13: > Local LLM/AI executes AI models entirely on your physical mobile device. Running on-device models is resource-int
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `9b0f48c75633` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d28c0f08e453` · [字段定义](../../DATASET.md)*

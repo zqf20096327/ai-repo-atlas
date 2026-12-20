@@ -1,10 +1,10 @@
 # stufently/gpt-web-gateway
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护 · 中文 README
 
-**把 ChatGPT 网页会话封装成 OpenAI 兼容 API 的自托管网关**
+**将 ChatGPT 网页会话封装为 OpenAI 兼容 API 的自托管网关**
 
-用 patchright（Playwright 补丁分支）驱动真实 Chrome 登录 ChatGPT.com 网页，将其暴露为 OpenAI 兼容的 REST 端点：chat completions（含 thinking 模式与流式 SSE）、Responses 端点、图像生成与编辑（multipart 上传、参考图、批量至 10）。带远程登录 UI（截图流式传输，支持 SSO/2FA）或环境变量自动登录，会话持久化。运维层面提供请求队列、类型化错误、Prometheus 指标、卡死检测与浏览器自愈重置；applied/requested 回显块供客户端检测 UI 静默降级。README 明确警告：自动化网页 UI 违反 OpenAI 使用条款，可能导致封号，需用专用订阅账号。
+以 patchright 驱动的真实 Chrome 浏览器操作 ChatGPT.com 网页界面，并将其暴露为 OpenAI 兼容 REST 端点：chat completions（含 instant/standard/extended/pro 思考模式）、图像生成与编辑、SSE 流式输出、conversation_id 多轮会话。运行机制包括请求队列、类型化错误、Prometheus 指标、存活检测与浏览器自愈重置、层级配额自动降级。限制：自动化 ChatGPT UI 违反 OpenAI 使用条款可能导致账号封禁；需 Plus/Pro 订阅账号；部署必须设置 API_KEY 否则浏览器可被远程操控。Docker 与 docker-compose 部署，Node.js 实现。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 真实浏览器驱动 ChatGPT 网页 UI，选择器带 EN/RU 多重回退
-- 图像生成与编辑（参考图、批量至 10、宽高比）走 Plus 用户同一 UI
-- thinking 模式映射到 intelligence 选择器，Pro 配额耗尽时自动降档并回显差异
-- 请求队列、Prometheus 指标、卡死检测与自愈浏览器重置
+- patchright + 真实 Chrome 驱动 ChatGPT 网页会话，暴露 OpenAI 兼容端点
+- 图像生成与编辑（multipart 上传、参考图、批量至 10、宽高比）
+- 思考模式 applied 回显块与 Pro→Extra High 配额自动降级
+- Prometheus 指标、存活端点、卡死检测与浏览器自愈重置
 
 ## 适用场景
 
-- 把已有的 ChatGPT Plus/Pro 订阅当作 OpenAI 兼容 API 供自己的工具调用
-- 在无头服务器上通过远程登录 UI 完成 SSO/2FA 登录并持久化会话
-- 需要图像生成/编辑与 thinking 模式的自托管场景（接受封号风险）
+- 为已有 OpenAI SDK 的客户端接入 ChatGPT 订阅账号的能力
+- 自托管环境中以 REST 方式调用 ChatGPT 的文本与图像功能
+- 需要多轮会话与流式输出的应用集成
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: OpenAI-compatible API gateway backed by the **ChatGPT.com web UI**. A headless
-> L5: it as familiar REST endpoints: chat completions (with thinking modes), image
+> L93: |POST|`/v1/chat/completions`|Chat Completions-compatible text chat; `thinking_mode`: `instant` / `standard` / `exte
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `77568ca67d89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b2d17ffb4659` · [字段定义](../../DATASET.md)*

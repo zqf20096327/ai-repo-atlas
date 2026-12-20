@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/melgarafael/youtube-growth) · 个人维护
 
-**终端里运行的 YouTube 增长 AI 代理插件，读取自有频道数据**
+**面向 YouTube 创作者的终端内 AI 增长代理插件**
 
-面向 Claude Code 与 OpenClaw 的开源插件，为 YouTube 创作者提供增长代理：通过 YouTube 官方 API 连接用户自己的频道，读取真实数据（views、留存、竞品基准），构建存于本地目录的'第二大脑'（vault），再基于此进行选题、脚本、缩略图、SEO/GEO 元数据生成与视频全流程（主题→脚本→剪辑→排期→上传）。GEO 部分针对被 ChatGPT/Perplexity 引用做文本优化。凭据保存在 ~/.config/ 本地，不发送到第三方服务器。v0.2/v0.3 功能处于真实测试阶段。
+以 Claude Code / OpenClaw 插件形式运行的 YouTube 频道增长工具：通过 YouTube 官方 API 读取频道真实数据，构建本地“第二大脑” vault（基于 Karpathy 方法），支撑选题、脚本、剪辑与 SEO/GEO 优化。工作流为 briefing→连接→enrichment→vault 四步；v1 版新增 11 个 agent 在 VPS 上完成视频剪辑流水线（Remotion 场景、EDL 校验），设三个人工确认门。凭据仅存本机 ~/.config 目录，MIT 许可。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 YouTube 官方 API 读取自有频道真实数据
-- 本地'第二大脑' vault：画像、目标、领域笔记
-- 主题→脚本→剪辑→排期→发布 的视频全流程代理
-- 面向 AI 引用（GEO）的文本优化与 API 上传/排期
+- 接入 YouTube 官方 API 读取频道真实数据并生成个性化 vault
+- GEO 优化：面向被 ChatGPT/Perplexity/Google AI 引用而组织文本
+- 11 个 agent 的 VPS 视频剪辑流水线，三个门控由用户决策
+- 凭据仅存本地，不发送到第三方服务器
 
 ## 适用场景
 
-- YouTube 创作者基于自己频道的数据生成选题与脚本
-- 优化视频文本元数据以提高被 ChatGPT/Perplexity 引用的机会
-- 在本地终端管理从策划到发布的视频制作循环
+- 基于频道真实数据做选题与内容策略规划
+- 为视频生成 SEO/GEO 优化的元数据与文案
+- 在 VPS 上由 agent 团队完成视频粗剪到 master
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+`AI 写作` `知识库管理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: `youtube-growth` conecta no seu canal **de verdade** (pela API oficial do YouTube), lê seus dados reais e monta um 
-> L32: Um comando (`/youtube-growth:start`) e a IA conduz o resto:
-> L116: - [x] **Fase 3 — O Ciclo de Vídeo** *(v0.3, no plugin · em teste real)* — o conductor (`youtube-cycle`) que te lev
+> L88: **Requisitos:** Claude Code **ou** OpenClaw · um canal no YouTube · uma conta Google (pra criar o projeto no Google
+> L137: - [x] **Fase 1 — Onboarding + Conexão** *(v0.1, live)* — briefing, conexão guiada do YouTube, enriquecimento do ca
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `2662cac1de0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cb98ca1ab2e4` · [字段定义](../../DATASET.md)*

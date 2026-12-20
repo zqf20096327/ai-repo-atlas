@@ -2,9 +2,9 @@
 
 ⭐ 22 · HTML · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lingfish/ollama-deb) · [官网](https://lingfish.github.io/ollama-deb/) · 个人维护
 
-**为 ollama 构建 Debian 软件包的 APT 仓库**
+**为 Debian 提供 ollama .deb 包与 APT 仓库的打包项目**
 
-由个人维护的 GitHub 工作流项目，基于 ollama 官方 tag 构建 Debian 软件包并通过 APT 仓库（packages.lingfish.net，支持 extrepo）分发。软件包安装与官方二进制 tarball 相同的文件，并额外配置 systemd/init.d 服务、创建运行用户、附带源文档。库拆分为 libollama-common（CPU+Vulkan，必需）、libollama-nvidia（CUDA，可选）、libollama-amd（ROCm，可选），覆盖 amd64 与 arm64 架构，CPU 推理开箱即用。仅托管最新 release 与 rc 版本包。
+非官方的 ollama Debian APT 仓库：从上游 ollama 每个 release tag 自动构建原生 .deb 包，支持 amd64 与 arm64，可用 `apt install ollama` 安装。安装后自动启用 systemd 或 init.d 服务并以专用系统用户运行，支持 apt 升级与清除；GPU 后端（NVIDIA CUDA、AMD ROCm、Vulkan）拆分为可选包按需安装，CPU 推理开箱即用。可通过 extrepo 或手动添加仓库源。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于 ollama 官方 tag 自动构建 Debian 包（amd64/arm64）
-- 安装时自动配置 systemd 或 init.d 服务并创建运行用户
-- 按 CPU/Vulkan、CUDA、ROCm 拆分为三个库包，GPU 包可选
-- 支持 extrepo 方式接入 APT 仓库
+- apt install ollama 一条命令安装，支持 apt upgrade 升级与 purge 清除
+- 安装后自动配置并启动 systemd/init.d 服务，以专用 ollama 用户运行
+- NVIDIA CUDA / AMD ROCm / Vulkan GPU 后端为可选独立包
+- 从上游每个 release tag 由 GitHub workflow 自动构建
 
 ## 适用场景
 
-- 在 Debian 系统上用 apt 安装和管理 ollama
-- 需要 systemd 服务与专用运行用户的 ollama 部署
-- 为 NVIDIA/AMD GPU 选择性加装推理后端包
+- 在 Debian 及其衍生发行版上用包管理器安装和维护 ollama
+- 希望 ollama 随系统统一升级并作为服务常驻运行
+- 按 GPU 硬件类型选择性安装 CUDA/ROCm/Vulkan 后端
 
 ## 场景标签
 
- · 领域:系统打包/LLM 基础设施
+ · 领域:操作系统/软件分发
 
 ## 证据(README 行号)
 
-> L28: This is a GitHub workflow to build Debian packages of ollama based on tags.
-> L33: It will also install, enable and start a service (`systemd` on systemd systems, `init.d` on sysvinit/OpenRC), as we
+> L1: # ollama-deb: ollama .deb packages and APT repository for Debian
+> L6: `apt install ollama`. This is an unofficial APT repository of native `.deb` packages, built automatically by a GitHu
+> L32: - **GPU backends as optional packages**, so you only install what your hardware needs
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `da46c0a6e650` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f530d39a61a6` · [字段定义](../../DATASET.md)*

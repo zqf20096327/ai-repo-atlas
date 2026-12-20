@@ -1,10 +1,10 @@
 # existential-birds/amelia
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/existential-birds/amelia) · [官网](https://existentialbirds.com/projects/amelia) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/existential-birds/amelia) · [官网](https://existentialbirds.com/projects/amelia) · 个人维护
 
-**软件开发多智能体编排器：规划-开发-审查流程带人工审批**
+**多 Agent 软件开发编排器：人审批门+全链路可观测**
 
-面向开发者的多智能体编排 CLI 工具：任务经 Architect→Developer→Reviewer 专职 agent 在 LangGraph 状态机上执行，审批门由人控制，提供 localhost:8420 仪表盘、工作流队列与 GitHub/Jira issue 集成。LLM 接入支持 OpenRouter API 及 Claude CLI、Codex CLI 驱动，配置存储于 PostgreSQL 且跨项目共享。README 顶部声明该仓库不再积极维护，建议迁移到 Hermes Agent。
+Amelia 是面向软件开发的多 Agent 编排 CLI 工具：任务在 LangGraph 状态机上按 Architect → Developer → Reviewer 流转，在人控制的审批门暂停等待批准。支持三种驱动后端（OpenRouter API、Claude CLI、Codex CLI），可通过 GitHub/Jira issue 触发工作流，配置存于 PostgreSQL 并跨项目共享，仪表盘运行在 localhost:8420。README 声明该仓库已不再积极维护，建议迁移到 Hermes Agent。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Architect→Developer→Reviewer 三段式 agent 流程，LangGraph 状态机驱动
-- 人工审批门 + 仪表盘（端口 8420）
-- GitHub/Jira issue 驱动工作流与队列执行
-- 多种 LLM 驱动：OpenRouter API、Claude CLI、Codex CLI
+- Architect → Developer → Reviewer 的 LangGraph 多 Agent 状态机工作流
+- 人审批门（approve/reject）与端到端可观测性
+- 支持 OpenRouter API、Claude CLI、Codex CLI 三种驱动
+- GitHub/Jira issue 集成与队列化工作流
 
 ## 适用场景
 
-- 从 GitHub/Jira issue 启动自动化开发工作流并人工把关计划
-- 审查未提交的代码变更
-- 按 agent 角色配置不同模型路由
+- 让多 Agent 流水线按 issue 自动生成计划并实现代码
+- 在计划批准环节保留人工把关
+- 对未提交的改动做本地代码审查
 
 ## 场景标签
 
-`多智能体` `代码审查` · 领域:Agent 开发
+`Agent 框架` `多智能体` `代码审查` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: Amelia is multi-agent orchestration for software development with human-in-the-loop approval gates and end-to-end o
-> L88: Amelia runs your task through specialized agents (Architect → Developer → Reviewer) on a LangGraph state machine, p
+> L12: Amelia is multi-agent orchestration for software development with human-in-the-loop approval gates and end-to-end o
+> L90: Amelia runs your task through specialized agents (Architect → Developer → Reviewer) on a LangGraph state machine, p
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `599aece8f307` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b1fc8abb2ec7` · [字段定义](../../DATASET.md)*
