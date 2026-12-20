@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/thediymaker/obleth-gateway) · [官网](https://obleth.com) · 个人维护
 
-**面向共享 GPU 基础设施的多租户 AI 网关**
+**多租户 AI 网关：为共享 GPU 集群做加权公平调度**
 
-以 Rust 编写的 AI 网关，部署在负载均衡器与上游后端（OpenAI 兼容 API 或本地托管服务）之间，为多租户场景提供身份、加权公平准入、自动模型选择、健康探测与成本/能耗/计费核算。支持 Chat、embeddings、rerank、语音、图像/视频生成、Anthropic Messages API 与 MCP 服务器等端点；在 HPC 集群上以 Slurm 作业方式启动模型，在 Kubernetes 上按就绪副本调整池大小。数据面仅依赖 Redis 与进程内缓存，Postgres/ClickHouse 故障不影响请求服务。
+用 Rust 编写的多租户 AI 网关，部署在负载均衡器与上游后端之间，为共享 GPU 基础设施（大学集群、本地部署、云）提供身份、加权公平准入、自动模型选择、健康验证与成本/能耗/计费核算。兼容任何 OpenAI 后端，在 HPC 上以 Slurm 作业启动模型，在 Kubernetes 上按就绪副本调整池大小。数据面仅依赖 Redis 与进程内缓存，Postgres/ClickHouse 故障只降级核算不影响请求服务。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 加权公平排队调度：组→租户→密钥逐层按权重分配，多副本经 Redis 实现集群级限额
-- model: auto 自动选模型：按能力过滤、容量/成本/匹配度打分，可选分类模型判断难度
-- 模型增益（boons）：为缺少能力的模型补 vision、结构化输出、工具循环、投机解码、RAG 等
-- Verdicts 端点：单 token 调用输出带概率分布的布尔/选项/评分型结构化判定
+- 按模型池的加权公平队列调度，组→租户→密钥分层分配容量
+- model:"auto" 自动模型选择，含能力过滤与对话粘性
+- Verdicts 端点用单 token 概率分布输出结构化判定
+- Slurm/Kubernetes 部署管理，遥测 WAL 断电续传
 
 ## 适用场景
 
-- 大学集群/本地部署中多个租户共享 GPU 跑模型
-- 客户端不改 SDK 只换 base URL 即接入 OpenAI 与 Anthropic 后端
-- 让 Claude Code 指向自托管模型使用 Anthropic Messages API
-- 以结构化 verdict 替代解析生成文本做业务判定
+- 大学/机构共享 GPU 集群上多团队公平使用模型
+- 统一一个端点接入自托管与云端 OpenAI 兼容后端
+- 为多租户 AI 服务做配额、预算与计费核算
+- Claude Code 等客户端指向自有模型只需改 base URL
 
 ## 场景标签
 
@@ -40,20 +40,19 @@
 
 > L8: **obleth is a multi-tenant AI gateway for shared GPU infrastructure — university clusters, on-prem deployments, and 
 > L12: Point your clients at obleth and register your models. The gateway adds identity, weighted fairshare admission, aut
-> L5: License: BSL 1.1
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "thediymaker/obleth-gateway 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-17", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-17", "2026-12-20"]
     y-axis "stars" 29 --> 35
     line [30, 31, 32, 33, 34, 34]
 ```
 
-2026-11-20 30 → 2026-12-19 34（+4）
+2026-11-21 30 → 2026-12-20 34（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c3c6c82392a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `558f0f3b4b5f` · [字段定义](../../DATASET.md)*

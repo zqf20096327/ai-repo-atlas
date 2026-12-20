@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "kesimeg/awesome-turkish-language-models 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "kesimeg/awesome-turkish-language-models 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 102 --> 105
-    line [103, 104]
+    line [103, 104, 104]
 ```
 
-2026-11-20 103 → 2026-12-19 104（+1）
+2026-11-21 103 → 2026-12-20 104（+1）
 
 
 ---

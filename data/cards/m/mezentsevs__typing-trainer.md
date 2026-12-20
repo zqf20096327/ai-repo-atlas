@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mezentsevs/typing-trainer 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 30 --> 33
-    line [31, 32]
+    title "mezentsevs/typing-trainer 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-20 31 → 2026-12-19 32（+1）
+2026-11-21 31 → 2026-12-20 33（+2）
 
 
 ---

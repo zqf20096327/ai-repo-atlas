@@ -44,13 +44,13 @@ Telnyx 平台的官方示例代码仓库，每个示例为自包含项目，含�
 
 ```mermaid
 xychart-beta
-    title "team-telnyx/telnyx-code-examples 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 168 --> 171
-    line [169, 170, 170]
+    title "team-telnyx/telnyx-code-examples 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 169 --> 171
+    line [170, 170]
 ```
 
-2026-11-20 169 → 2026-12-19 170（+1）
+2026-11-21 170 → 2026-12-20 170（+0）
 
 
 ---

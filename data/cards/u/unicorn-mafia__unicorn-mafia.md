@@ -44,12 +44,12 @@ Unicorn Mafia 社区的官方网站，基于 Next.js 15（App Router）、TypeSc
 ```mermaid
 xychart-beta
     title "unicorn-mafia/unicorn-mafia 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-20 44 → 2026-12-19 44（+0）
+2026-11-21 44 → 2026-12-20 44（+0）
 
 
 ---

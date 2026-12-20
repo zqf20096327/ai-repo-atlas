@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JackTheGit/hermes-ai-infrastructure-monitoring-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-20 35 → 2026-12-19 35（+0）
+2026-11-21 35 → 2026-12-20 35（+0）
 
 
 ---

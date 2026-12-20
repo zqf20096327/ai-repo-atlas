@@ -46,12 +46,12 @@ ECCV 2024 Oral 论文 'Tackling Structural Hallucination in Image Translation wi
 ```mermaid
 xychart-beta
     title "edshkim98/LocalDiffusion-Hallucination 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-20 28 → 2026-12-19 28（+0）
+2026-11-21 28 → 2026-12-20 28（+0）
 
 
 ---

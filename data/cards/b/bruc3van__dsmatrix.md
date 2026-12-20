@@ -42,6 +42,18 @@
 > L28: 客户端基于上游 `deepseek-harness` 官方桌面底座（`dsh-v0.3.0-rc.3`）构建，采用 `3×3` 圆角点阵鲸鱼 Logo 与独立数据目录 `~/.dsmatrix`，安装包内已包含固定版本的官方 `@
 > L97: - **统一模型库与流式网关加固（协议 v5）**：在控制台「模型库」中集中对接任意 OpenAI 兼容上游或 LiteLLM，配置目录可见性、单价以及与 `@deepseek-ai/dsh-llm-pi-ai` 严格对齐的**上
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bruc3van/dsmatrix 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 113 --> 116
+    line [114, 115]
+```
+
+2026-12-19 114 → 2026-12-20 115（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1adf16ca2136` · [字段定义](../../DATASET.md)*

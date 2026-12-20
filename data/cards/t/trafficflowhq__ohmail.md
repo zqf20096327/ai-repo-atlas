@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**面向个人用户的同意优先邮件客户端，AI 分拣可选**
+**面向个人用户的 consent-first 自动化邮件与日历客户端**
 
-ohmail 是一款 consent-first 邮件客户端，连接用户已有邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP）。首次来信进入 Screener 由用户逐地址或整域决定，通讯/订单/账单归入 News 与 Receipts，允许的发件人进入 Ohbox；每次决定是可读取可撤销的规则，归档为普通 IMAP move，设置以版本化 JSON 存于邮箱内。AI 建议与草稿为可选项，可使用自有 API key 或本地模型。桌面端提供 Linux/macOS/Windows 安装包，另有 Docker Compose 自托管服务端与托管云服务。
+ohmail 是连接用户既有邮箱的邮件客户端：新发件人进入 Screener 待批准，新闻与收据自动分类，批准结果成为可读可撤销的规则；归档通过普通 IMAP 移动实现，设置以版本化 JSON 存在邮箱内便于迁移。支持桌面、手机、浏览器与自托管服务器，提供可选的 AI 建议与草稿（本地模型或自有 API key）。桌面构建未签名，首次启动需手动批准；iPhone 版本在欧盟尚未上架。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ohmail 是一款 consent-first 邮件客户端，连接用户已有邮箱（Gmai
 
 ## 能力要点
 
-- Screener 逐地址/整域同意机制，规则可读取可撤销
-- AI 建议与草稿可选，支持自有 API key 或本地模型
-- 设置以版本化 JSON 消息存于邮箱内，可随时迁移离开
-- 桌面/手机/浏览器/自托管多端可用，支持英文与德文
+- Screener 首次发件人审批，决策转为可读可撤销规则
+- AI 建议与草稿为可选项，可用本地模型或自有 key
+- 设置以版本化 JSON 存于邮箱，随时可迁移离开
+- 支持 Gmail/iCloud/Fastmail/Microsoft 365 及任意 IMAP 服务器
 
 ## 适用场景
 
-- 对首次来信逐个批准或拦截的收件箱管理
-- 在自托管服务器上运行带可选 AI 的邮件服务
-- 在本地模型上获得邮件建议与草稿而不连云
+- 把营销邮件、订单与发票自动归档出收件箱
+- 自托管整套邮件/日历服务并自选 AI 提供方
+- 在桌面与手机间同步同一邮箱的使用状态
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ ohmail 是一款 consent-first 邮件客户端，连接用户已有邮箱（Gmai
 
 > L22: ohmail is a consent-first mail client for the mailboxes you already have. People who write to you for the first tim
 > L28: The desktop app is free and uses your own AI key or a local model, if you want AI at all. The builds are not code-s
+> L47: The whole stack (for web, desktop and phone, Calendar included) runs on your own box with Docker Compose, free and 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "trafficflowhq/ohmail 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-20"]
     y-axis "stars" 94 --> 99
     line [95, 96, 97, 98, 98]
 ```
 
-2026-11-20 95 → 2026-12-19 98（+3）
+2026-11-21 95 → 2026-12-20 98（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7fea286e9ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `02c0fe75747f` · [字段定义](../../DATASET.md)*

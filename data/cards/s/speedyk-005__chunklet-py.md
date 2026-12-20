@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/speedyk-005/chunklet-py) · [官网](https://speedyk-005.github.io/chunklet-py/latest) · 个人维护
 
-**面向 LLM/RAG 开发者的多格式文本、代码、文档分块 Python 库**
+**面向 LLM/RAG 的多语言文本、代码、文档分块 Python 库**
 
-Chunklet-py 是一个 Python 文本分块库，将文本、文档和代码切分为带元数据的块，输出包含来源、span 与结构信息。提供五个工具：SentenceSplitter 句子切分、DocumentChunker 文档分块、CodeChunker 代码分块、SelfTuningChunker 混合语料自适应分块和网页可视化工具。约束式配置允许组合句子、token、行数等限制；支持 60+ 种语言自动检测，可插拔 token 计数器与文档处理器；提供 CLI、库调用和 Web 界面三种使用方式。支持 PDF、DOCX、EPUB 等 15 种文档格式。v3 存在破坏性变更，旧包 chunklet 不再维护。
+提供五个可组合工具：SentenceSplitter（句子切分，底层委托 yasbd-lib）、DocumentChunker（语义边界文档分块）、CodeChunker（保留代码结构的分块）、SelfTuningChunker（混合文本/代码自适应）与 ChunkVisualizer（网页可视化调参）。支持 60+ 语言自动检测、约束式限制（句子/Token/行/函数）、块间重叠与含来源、跨度、AST 的元数据，读取 PDF/DOCX/EPUB/HTML 等 15 种格式。面向开发者、研究者与 AI 工程师，通过 pip、源码或 CLI 安装使用；v3 存在破坏性变更需查阅迁移指南。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Chunklet-py 是一个 Python 文本分块库，将文本、文档和代码切分
 
 ## 能力要点
 
-- 五个分块工具覆盖句子、文档、代码与混合语料场景
-- 约束式配置：可组合句子/token/section/行数/函数数等限制
-- 多格式支持：PDF、DOCX、EPUB、Markdown、HTML、LaTeX 等 15 种
-- CLI、Python 库、Web 可视化三重接口，块附带来源/span/AST 元数据
+- 约束式分块：可组合句子、Token、行、函数等限制
+- 60+ 语言自动检测并应用对应切分规则
+- 读取 PDF/DOCX/EPUB/HTML 等 15 种文档格式
+- CLI、Python 库、Web 可视化三种使用接口
 
 ## 适用场景
 
-- 为 RAG 管道预处理文档并生成带元数据的分块
-- 对源代码做保留结构的分块以供 LLM 处理
-- 多语言文本的句子切分与语言检测
-- 用可视化工具调参观察分块效果
+- 为 RAG 系统准备文本/文档/代码分块数据
+- 多语言语料的句子边界检测与切分
+- 通过可视化界面调参观察分块效果
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -46,13 +45,13 @@ Chunklet-py 是一个 Python 文本分块库，将文本、文档和代码切分
 ```mermaid
 xychart-beta
     title "speedyk-005/chunklet-py 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-20 88 → 2026-12-19 88（+0）
+2026-11-21 88 → 2026-12-20 88（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3d65f0e51179` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `61508cad74b6` · [字段定义](../../DATASET.md)*

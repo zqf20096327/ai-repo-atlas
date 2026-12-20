@@ -40,6 +40,18 @@ ACS Central Science 2024 论文的官方仓库，发布包含 23,961 条沸石�
 > L19: **ZeoSyn** is a large **zeolite synthesis dataset** comprising **23,961 zeolite synthesis routes**, 233 zeolite top
 > L5: **ZeoSyn: A Comprehensive Zeolite Synthesis Dataset Enabling Machine-learning Rationalization of Hydrothermal Parame
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eltonpan/zeosyn_dataset 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-12-19 40 → 2026-12-20 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4cc475d1f37d` · [字段定义](../../DATASET.md)*

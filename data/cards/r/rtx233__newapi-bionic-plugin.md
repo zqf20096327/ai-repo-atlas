@@ -46,12 +46,12 @@ New API 的社区插件，将 Bionic 桌面应用（Element Labs 出品，基于
 ```mermaid
 xychart-beta
     title "rtx233/newapi-bionic-plugin 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-20 3 → 2026-12-19 3（+0）
+2026-11-21 3 → 2026-12-20 3（+0）
 
 
 ---

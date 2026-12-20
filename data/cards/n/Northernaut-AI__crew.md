@@ -41,6 +41,18 @@
 > L14: crew runs a **planner, a worker and a reviewer** on your repo with Pi, the coding agent. You approve the plan. You 
 > L45: **You need:** Node.js 24 (22.19 at least), Pi 1.5.2, `git`, the GitHub CLI `gh` (logged in), and Git Bash on Window
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Northernaut-AI/crew 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 11 --> 16
+    line [12, 15]
+```
+
+2026-12-19 12 → 2026-12-20 15（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ec7a9a172d38` · [字段定义](../../DATASET.md)*

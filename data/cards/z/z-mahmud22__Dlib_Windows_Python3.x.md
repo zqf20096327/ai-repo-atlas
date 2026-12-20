@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "z-mahmud22/Dlib_Windows_Python3.x 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 369 --> 372
-    line [371, 370, 370]
+    title "z-mahmud22/Dlib_Windows_Python3.x 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 369 --> 371
+    line [370, 370]
 ```
 
-2026-11-20 371 → 2026-12-19 370（-1）
+2026-11-21 370 → 2026-12-20 370（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L11: - **Agent routing rules** (`AGENTS.md` + `CLAUDE.md`) so your agent picks the right engine for every shot.
 > L12: - **6 standalone skills** (`skills/`) covering motion graphics, 3D/CAD, AI video & Gaussian splatting, editing/expo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gmidave/ai-motion-studio 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 36 --> 182
+    line [48, 170]
+```
+
+2026-12-19 48 → 2026-12-20 170（+122）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `026dd67a4bb9` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "natnew/Awesome-Data-Science 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 163 --> 166
-    line [164, 165, 165]
+    title "natnew/Awesome-Data-Science 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 164 --> 166
+    line [165, 165]
 ```
 
-2026-11-20 164 → 2026-12-19 165（+1）
+2026-11-21 165 → 2026-12-20 165（+0）
 
 
 ---

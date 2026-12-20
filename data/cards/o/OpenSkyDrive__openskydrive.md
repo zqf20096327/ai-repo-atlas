@@ -45,13 +45,13 @@ Rust 编写的 macOS 开源语音助手，无聊天窗口、无唤醒词：启�
 
 ```mermaid
 xychart-beta
-    title "OpenSkyDrive/openskydrive 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 5 --> 86
-    line [11, 80]
+    title "OpenSkyDrive/openskydrive 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 108
+    line [11, 80, 100]
 ```
 
-2026-12-18 11 → 2026-12-19 80（+69）
+2026-12-18 11 → 2026-12-20 100（+89）
 
 
 ---

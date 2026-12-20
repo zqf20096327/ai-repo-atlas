@@ -45,13 +45,13 @@ Obsidian 社区插件，在 Obsidian 内运行 lilbee 本地引擎：对整个 v
 
 ```mermaid
 xychart-beta
-    title "tobocop2/obsidian-lilbee 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-12-19"]
+    title "tobocop2/obsidian-lilbee 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-19", "2026-12-20"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-20 12 → 2026-12-19 14（+2）
+2026-11-21 12 → 2026-12-20 14（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "erickatwork/CrowdStrike-Falcon-Events-Data-Dictionary 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "erickatwork/CrowdStrike-Falcon-Events-Data-Dictionary 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-20 13 → 2026-12-19 14（+1）
+2026-11-21 14 → 2026-12-20 15（+1）
 
 
 ---

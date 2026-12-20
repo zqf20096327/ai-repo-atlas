@@ -44,13 +44,13 @@ ActionMCP 是一个 Rails Engine，为 Rails 应用提供 MCP 服务器功能：
 
 ```mermaid
 xychart-beta
-    title "seuros/action_mcp 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "seuros/action_mcp 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 124 --> 129
-    line [125, 128]
+    line [125, 128, 128]
 ```
 
-2026-11-20 125 → 2026-12-19 128（+3）
+2026-11-21 125 → 2026-12-20 128（+3）
 
 
 ---

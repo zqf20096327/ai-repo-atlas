@@ -2,15 +2,15 @@
 
 ⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
 
-**预装 Stable Diffusion WebUI/Kohya_ss/ComfyUI/InvokeAI 的 Docker 镜像**
+**预装 A1111/Kohya/ComfyUI/InvokeAI 的 Stable Diffusion Docker 镜像**
 
-面向需要在 GPU 环境（本地或 RunPod 云）运行 Stable Diffusion 工具链的用户，提供打包好的 Docker 镜像：内含 A1111 WebUI（附 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等扩展）、Kohya_ss 训练器、ComfyUI 与 InvokeAI，基于 Ubuntu 22.04 与 CUDA 12.8，附带 Jupyter Lab、code-server 与 TensorBoard。各应用分端口运行并输出独立日志文件；支持 SDXL，模型可从 Hugging Face 下载；镜像可自建（需 32GB 系统内存缓存模型），或通过作者的 RunPod 模板直接部署。
+提供打包了 Stable Diffusion 常用工具链的 Docker 镜像：内置 A1111 Web UI 1.10.1（含 ControlNet、After Detailer、Deforum、ReActor 等 12 个扩展）、Kohya_ss 训练工具、ComfyUI 与 InvokeAI，并附 Jupyter Lab、code-server 与 rclone 等辅助工具。镜像针对 RunPod 平台提供部署模板，也可通过 docker run 在本地 NVIDIA GPU 环境运行；构建镜像自缓存 SDXL 模型时需至少 32GB 系统内存。镜像基于 Ubuntu 22.04，CUDA 12.8，需 R570 以上 NVIDIA 驱动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单镜像预装 A1111 WebUI、Kohya_ss、ComfyUI、InvokeAI 及多个扩展
-- 提供 RunPod 部署模板与网络卷同步等环境变量配置
-- 各应用独立端口与日志文件（webui.log/kohya_ss.log 等）
-- 支持 SDXL 模型下载与缓存
+- 单个镜像集成 A1111 WebUI、Kohya_ss、ComfyUI、InvokeAI 四套应用，分别以独立端口暴露
+- 预装 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等多个扩展
+- 提供 RunPod 部署模板，并内置 runpodctl、文件上传等配套工具
+- 支持 SDXL，各应用日志以文件形式可通过 tail 查看
 
 ## 适用场景
 
-- 在 RunPod GPU 实例上一键部署 Stable Diffusion 绘图与训练环境
-- 本地通过 Docker 同时运行 ComfyUI 与 Kohya_ss 训练
-- 需要 ReActor 换脸、ControlNet 等扩展的 WebUI 使用者
+- 在 RunPod 或本地 GPU 上一键启动 Stable Diffusion WebUI 与 ComfyUI
+- 使用 Kohya_ss 进行模型训练而不自行配置 Python 环境
+- 快速搭建含 ControlNet 与人脸修复扩展的图像生成环境
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/stable-diffusion-docker 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-20 76 → 2026-12-19 76（+0）
+2026-11-21 76 → 2026-12-20 76（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `87ad8aeedd47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5bcd0f2773d2` · [字段定义](../../DATASET.md)*

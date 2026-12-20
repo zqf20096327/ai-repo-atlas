@@ -2,9 +2,9 @@
 
 ⭐ 506 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/stillwater-sc/universal) · [官网](https://stillwater-sc.github.io/universal/) · 组织维护
 
-**C++ 头文件数值类型库：为混合精度算法开发提供自定义算术类型**
+**为 AI/DSP/HPC 混合精度算法提供自定义数值类型运算的 C++ 库**
 
-Header-only C++ 模板库，提供可替换原生整数/浮点类型的算术插拔类型集合：包括 quarter/half/quad 浮点、bfloat16、TensorFloat、定点、posits、对数数系、区间与自适应精度数等，用于 AI、DSP、HPC 等领域的混合精度算法开发与优化。纯模板库无其他依赖，通过 CMake 构建，提供 Docker 容器、命令行检查工具、教育示例与各数系回归测试套件。有 JOSS 论文与 Zenodo DOI。
+header-only C++ 模板库，提供对原生整数和浮点类型的即插即用替代，用于混合精度算法开发与优化。包含 quarter/half/quad 等特殊 IEEE-754 格式、NVIDIA TensorFloat、Google bfloat16、TI fixpnt，以及 posits、valids、对数、区间、自适应精度等数值系统，每种类型带完整回归测试套件。纯 C++ 模板库无额外依赖，通过 CMake 构建，提供 Docker 容器与命令行检查工具，面向 AI、DSP、HPC、HFT 等领域的算法开发者与研究者。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Header-only C++ 模板库，提供可替换原生整数/浮点类型的算术插
 
 ## 能力要点
 
-- 提供 IEEE-754 替代与扩展类型：quarter/half/quad、bfloat16、posits、定点、对数数系等
-- header-only 纯模板库，无其他依赖
-- 提供 Docker 预装容器与命令行数值检查工具（ieee/quarter/half 等）
-- 每个数系自带完整回归测试套件并接入 CI
+- header-only 即插即用替代原生类型的自定义算术类型库
+- 提供 bfloat16、TensorFloat、posits、valids 等多种数值系统
+- 纯 C++ 模板库无额外依赖，每种类型带回归测试套件
+- 提供 Docker 容器环境与命令行数值检查工具
 
 ## 适用场景
 
-- 在 AI/DSP 算法中替换原生浮点以调整精度与动态范围
-- 实验 bfloat16、posits 等替代数系的数值行为
-- 检查开发环境中 IEEE 浮点的表示与截断方式
+- 为深度学习算法探索半精度/bfloat16 等替代精度格式
+- 嵌入式应用中定制算术类型以优化性能与能耗
+- 研究 IEEE-754 之外的数值系统（如 posits）的可复现计算
 
 ## 场景标签
 
- · 领域:数值计算/科学计算库
+ · 领域:数值计算/算术库
 
 ## 证据(README 行号)
 
-> L17: The goal of the Universal Numbers Library is to offer alternatives to native integer and floating-point for mixed-p
-> L21: The Universal Library is a ready-to-use header-only library that provides a plug-in replacement for native types an
+> L16: The goal of the Universal Numbers Library is to offer alternatives to native integer and floating-point for mixed-p
+> L20: The Universal Library is a ready-to-use header-only library that provides a plug-in replacement for native types an
+> L111: The Universal Library is a pure C++ template library without any further dependencies,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "stillwater-sc/universal 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-20"]
     y-axis "stars" 504 --> 507
     line [505, 506, 505, 506, 506]
 ```
 
-2026-11-20 505 → 2026-12-19 506（+1）
+2026-11-21 505 → 2026-12-20 506（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b4c1040c9146` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `014634477802` · [字段定义](../../DATASET.md)*

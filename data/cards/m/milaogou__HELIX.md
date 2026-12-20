@@ -45,13 +45,13 @@ ICML 2026 Spotlight 论文 HELIX 的官方实验代码库：提出可学习特�
 
 ```mermaid
 xychart-beta
-    title "milaogou/HELIX 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "milaogou/HELIX 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-20 11 → 2026-12-19 12（+1）
+2026-11-21 12 → 2026-12-20 12（+0）
 
 
 ---

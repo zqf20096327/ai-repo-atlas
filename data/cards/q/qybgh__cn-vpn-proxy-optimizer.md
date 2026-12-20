@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qybgh/cn-vpn-proxy-optimizer 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 18 --> 25
+    line [19, 24]
 ```
 
-2026-12-18 19 → 2026-12-19 19（+0）
+2026-12-18 19 → 2026-12-20 24（+5）
 
 
 ---

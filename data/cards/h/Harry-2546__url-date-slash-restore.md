@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Harry-2546/url-date-slash-restore 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 9 --> 13
-    line [10, 12]
+    title "Harry-2546/url-date-slash-restore 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 18
+    line [10, 12, 17]
 ```
 
-2026-12-18 10 → 2026-12-19 12（+2）
+2026-12-18 10 → 2026-12-20 17（+7）
 
 
 ---

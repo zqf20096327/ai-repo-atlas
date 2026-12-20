@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "daviddao/awesome-data-valuation 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-28", "2026-12-19"]
-    y-axis "stars" 144 --> 148
-    line [145, 146, 147, 147]
+    title "daviddao/awesome-data-valuation 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-20"]
+    y-axis "stars" 145 --> 148
+    line [146, 147, 147]
 ```
 
-2026-11-20 145 → 2026-12-19 147（+2）
+2026-11-21 146 → 2026-12-20 147（+1）
 
 
 ---

@@ -44,13 +44,13 @@ README 提供两块内容：其一是 HyperSwitch Plugins——可跨回测、�
 
 ```mermaid
 xychart-beta
-    title "Hexroth/juspay-hyperswitch-realtime-dashboard 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-19"]
+    title "Hexroth/juspay-hyperswitch-realtime-dashboard 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-19", "2026-12-20"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-10 10 → 2026-12-19 11（+1）
+2026-12-10 10 → 2026-12-20 11（+1）
 
 
 ---

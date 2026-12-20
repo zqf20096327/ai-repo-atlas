@@ -47,12 +47,12 @@ AnkiOps 将 Anki 牌组映射为 Markdown 文件，提供笔记、笔记类型�
 ```mermaid
 xychart-beta
     title "visserle/AnkiOps 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-20 24 → 2026-12-19 24（+0）
+2026-11-21 24 → 2026-12-20 25（+1）
 
 
 ---

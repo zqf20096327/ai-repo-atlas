@@ -41,6 +41,18 @@ Caliper 本身不是 agent，而是安装在本地、旁路读取 Claude Code �
 > L31: |A layer beside your agents that watches their jobs, read-only|Not an agent. It writes no code, runs no commands an
 > L59: agents (Caliper reads their own log files). The core is rules and statistics on the Python
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIScientists-Dev/Caliper 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 197 --> 199
+    line [198, 198]
+```
+
+2026-12-19 198 → 2026-12-20 198（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4474ce017611` · [字段定义](../../DATASET.md)*

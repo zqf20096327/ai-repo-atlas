@@ -39,6 +39,18 @@
 > L5: **Why You Keep Seeing "Card Declined" on Stripe Checkouts (And How CoreGold Fixes It in 3 Minutes)**
 > L16: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-19 8 → 2026-12-20 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2bb92c8efafa` · [字段定义](../../DATASET.md)*

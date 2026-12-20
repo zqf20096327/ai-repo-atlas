@@ -41,6 +41,18 @@
 > L36: |“Drop-in Cowrie / T-Pot / OpenCanary”|Different product. No Elastic stack, no community hpfeeds, no real command e
 > L45: If you need a multi-protocol appliance with Elastic, use T-Pot. If you need a high-interaction SSH proxy to a real 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Coff0xc/sahara 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `014b072a4f0a` · [字段定义](../../DATASET.md)*

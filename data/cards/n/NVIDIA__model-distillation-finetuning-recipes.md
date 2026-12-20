@@ -47,13 +47,13 @@ NVIDIA 提供的研究型训练代码库：以紧凑的显式训练循环实现 
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/model-distillation-finetuning-recipes 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 12 --> 15
-    line [13, 14]
+    title "NVIDIA/model-distillation-finetuning-recipes 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 16]
 ```
 
-2026-12-18 13 → 2026-12-19 14（+1）
+2026-12-18 13 → 2026-12-20 16（+3）
 
 
 ---

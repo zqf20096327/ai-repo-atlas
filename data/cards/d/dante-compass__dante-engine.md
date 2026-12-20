@@ -46,12 +46,12 @@ Dante Engine 是 Dante Cloud 企业级微服务项目的核心组件库工程，
 ```mermaid
 xychart-beta
     title "dante-compass/dante-engine 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-20 22 → 2026-12-19 22（+0）
+2026-11-21 22 → 2026-12-20 22（+0）
 
 
 ---

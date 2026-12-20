@@ -46,12 +46,12 @@ VS Code 与 Cursor 扩展，把 Claude Code、Codex、opencode、Pi 四个编码
 ```mermaid
 xychart-beta
     title "subhashkhileri/agntree 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    x-axis ["2026-12-16", "2026-12-20"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-19 10（+0）
+2026-12-16 10 → 2026-12-20 10（+0）
 
 
 ---

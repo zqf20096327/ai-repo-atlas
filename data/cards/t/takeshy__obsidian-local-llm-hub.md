@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
 
-**Obsidian 本地 LLM 插件：本地聊天/RAG/工作流自动化**
+**面向 Obsidian 用户的本地 LLM 插件：聊天、RAG 与工作流自动化**
 
-面向在无云环境下使用 Obsidian 的用户，将本地 LLM 接入笔记库：提供流式聊天、@ 笔记引用、基于本地嵌入的 RAG 索引、23 种节点的可视化工作流编辑器（支持 AI 生成/修改工作流、事件触发、快捷键）、MCP 服务器（本地 stdio 子进程）、Vault 工具函数调用（读取/创建/更新/搜索笔记等 13 个工具）、语音输入与朗读。聊天记录存为 Markdown，请求仅发送至 localhost。需要用户自行运行 Ollama/LM Studio/vLLM/AnythingLLM 等本地服务；PDF 扫描页需文本层。
+一个 Obsidian 插件，将 LLM 聊天、RAG、MCP 服务器、工作流自动化与代理技能整合到完全本地环境中，LLM 请求仅指向 localhost（Ollama/LM Studio/vLLM/AnythingLLM），聊天历史与 RAG 索引保存在本地 vault 与工作区文件夹。核心功能为用自然语言描述由 AI 生成与修改工作流（含 plan→generate→review 流程与 YAML 解析错误自动重试），提供 23 种节点的可视化编辑器、事件触发器与热键，并支持语音输入/朗读与 vault 工具函数调用。要求本地运行 LLM 服务器；部分 vault 工具需模型支持 tool calling。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 纯本地架构：聊天、RAG 索引、LLM 请求、MCP 均不离开本机
-- 23 种节点、12 类别的可视化工作流编辑器，AI 生成带 plan→review 流程与 YAML 解析重试
-- Vault 工具函数调用：13 个笔记读写/搜索工具，支持行/页范围读取
-- 支持语音输入、朗读与语音对话（配合 speech-popup）
+- 自然语言生成与修改工作流/skill，含 plan→review 循环与 YAML 错误自动重试（最多 2 次）
+- 23 种节点类型、12 类别的可视化工作流编辑器，支持启动/文件事件触发器与热键
+- RAG 索引与聊天历史均保存在本地，LLM 请求仅发往 localhost
+- 支持 function calling 的模型可通过 read_note/create_note 等 13 个 vault 工具操作笔记库
 
 ## 适用场景
 
-- 公司禁止云 API 时在 Obsidian 中使用 AI 笔记自动化
-- 对笔记库建 RAG 索引并按事件自动同步
-- 让本地模型通过函数调用直接读写、搜索笔记
-- 用自然语言描述并让 AI 生成可复用的工作流
+- 在公司禁止云 API 的环境下在 Obsidian 中使用 AI 笔记自动化
+- 用自然语言生成自动化工作流并按文件事件或启动时自动运行
+- 对 vault 笔记建立 RAG 索引并与本地模型聊天问答
+- 通过语音输入与朗读实现对话式笔记交互
 
 ## 场景标签
 
-`聊天机器人` `RAG` `工作流自动化` `知识库管理` · 领域:效率与自动化
+`工作流自动化` `RAG` `知识库管理` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Local LLM Hub brings the full power of Gemini Helper's workflow automation, RAG, MCP integration, and agent skills t
+> L123: ## AI Chat
 > L125: Streaming chat with your local LLM. Thinking display, file attachments, `@` mentions for vault notes, multiple ses
-> L157: Models with function calling support (Qwen, Llama 3.1+, Mistral) can directly interact with your vault:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "takeshy/obsidian-local-llm-hub 星数(近 9 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-19"]
-    y-axis "stars" 95 --> 105
-    line [96, 97, 98, 100, 101, 102, 103, 104, 104]
+    title "takeshy/obsidian-local-llm-hub 星数(近 8 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-20"]
+    y-axis "stars" 96 --> 105
+    line [97, 98, 100, 101, 102, 103, 104, 104]
 ```
 
-2026-11-20 96 → 2026-12-19 104（+8）
+2026-11-21 97 → 2026-12-20 104（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `36263f2b20ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4d1f917a7476` · [字段定义](../../DATASET.md)*

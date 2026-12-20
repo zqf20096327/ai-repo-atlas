@@ -47,12 +47,12 @@ Diel Cloud 将 agent 运行装载到用户自己的 GitHub 仓库与 Actions 上
 ```mermaid
 xychart-beta
     title "aeonfun/diel-cloud-aeon 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-16", "2026-12-20"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-16 13 → 2026-12-19 13（+0）
+2026-12-16 13 → 2026-12-20 14（+1）
 
 
 ---

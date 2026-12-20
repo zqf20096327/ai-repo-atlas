@@ -46,12 +46,12 @@ ICLR 2025 论文 Stable Hadamard Memory 的官方源码，提供作为独立 PyT
 ```mermaid
 xychart-beta
     title "DA2I2-SLM/SHM 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-19"]
+    x-axis ["2026-12-17", "2026-12-20"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-17 23 → 2026-12-19 23（+0）
+2026-12-17 23 → 2026-12-20 23（+0）
 
 
 ---

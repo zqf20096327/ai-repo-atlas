@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fundamental-research-labs/langdag 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-20 34 → 2026-12-19 34（+0）
+2026-11-21 34 → 2026-12-20 35（+1）
 
 
 ---

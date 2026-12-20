@@ -42,6 +42,18 @@
 > L24: it runs your tests and builds, and can undo what it changed. Connect your tools over MCP: tools
 > L29: no backend and no telemetry. Built on Tauri 2 with a Rust core and a React
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "runningpixels/conduit 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4745c2e7d734` · [字段定义](../../DATASET.md)*

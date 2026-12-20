@@ -40,6 +40,18 @@
 > L3: **The Open-Source, Agent-First "Rack-as-Code" Planning, 5-Stage Validation, Parametric 3D-Print (`.scad`/`.stl`) & L
 > L92: # Validate any rack.yaml and print the ASCII Elevation Plan + Diagnostics
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itAlex240/rack-architect-mcp 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 11 --> 27
+    line [12, 26]
+```
+
+2026-12-19 12 → 2026-12-20 26（+14）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2ab899b0a419` · [字段定义](../../DATASET.md)*

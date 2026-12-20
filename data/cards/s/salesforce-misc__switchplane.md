@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "salesforce-misc/switchplane 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "salesforce-misc/switchplane 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-20 12 → 2026-12-19 13（+1）
+2026-11-21 13 → 2026-12-20 13（+0）
 
 
 ---

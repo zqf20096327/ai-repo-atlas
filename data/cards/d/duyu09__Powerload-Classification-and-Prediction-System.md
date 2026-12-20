@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duyu09/Powerload-Classification-and-Prediction-System 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-10-21"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-10-18", "2026-12-20"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-10-18 31 → 2026-10-21 31（+0）
+2026-10-18 31 → 2026-12-20 32（+1）
 
 
 ---

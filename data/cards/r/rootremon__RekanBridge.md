@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rootremon/RekanBridge 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-14", "2026-12-20"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-14 6 → 2026-12-19 6（+0）
+2026-12-14 6 → 2026-12-20 7（+1）
 
 
 ---

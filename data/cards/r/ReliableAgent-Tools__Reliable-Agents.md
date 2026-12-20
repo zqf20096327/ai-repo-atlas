@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ReliableAgent-Tools/Reliable-Agents 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-18", "2026-12-19"]
+    title "ReliableAgent-Tools/Reliable-Agents 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 27 --> 35
-    line [28, 31, 34]
+    line [28, 31, 34, 34]
 ```
 
-2026-12-10 28 → 2026-12-19 34（+6）
+2026-12-10 28 → 2026-12-20 34（+6）
 
 
 ---

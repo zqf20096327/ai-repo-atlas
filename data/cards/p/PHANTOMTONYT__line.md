@@ -40,6 +40,18 @@
 > L7: **Line is an open-source, Skydive-style voice agent for your Windows PC and your Android phone** (an alternative to 
 > L43: Chain as many as you like in one breath: *"open YouTube, GitHub and Maps, open the calculator and search 30 plus 44
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PHANTOMTONYT/line 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 23 --> 55
+    line [25, 53]
+```
+
+2026-12-19 25 → 2026-12-20 53（+28）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `16a1e24577ae` · [字段定义](../../DATASET.md)*

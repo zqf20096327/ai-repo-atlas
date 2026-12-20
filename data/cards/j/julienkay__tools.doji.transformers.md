@@ -46,12 +46,12 @@ Unity 版的 Hugging Face transformers 移植：通过 Unity Inference Engine（
 ```mermaid
 xychart-beta
     title "julienkay/tools.doji.transformers 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-19"]
+    x-axis ["2026-11-26", "2026-12-20"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-26 25 → 2026-12-19 25（+0）
+2026-11-26 25 → 2026-12-20 25（+0）
 
 
 ---

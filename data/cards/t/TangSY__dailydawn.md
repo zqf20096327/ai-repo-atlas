@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · 推送 2026-12-19 · [GitHub](https://github.com/TangSY/dailydawn) · [官网](https://dailydawn.dev) · 个人维护 · 中文 README
 
-**面向独立开发者的中英双语 AI 趋势日报生成器**
+**为独立开发者生成中英双语 AI 趋势日报的自动化流水线**
 
-DailyDawn 是一条自动日报流水线：每天 UTC 00:00 由 GitHub Actions 定时触发，从 Hacker News、GitHub Trending、Product Hunt、Reddit、HuggingFace、V2EX、Google Trends 共 7 个信号源并发抓取 150+ 条原始信号，跨源去重后分入 5 个维度，由多个 agent 分维度深挖、主笔合成为约 5000 中文字/5500 英文词的结构化日报，含 20 个当日动态生成的深度小节与三级构建建议。任一数据源失败自动跳过；每天约 18 次 LLM 调用，走任意 OpenAI 兼容网关；Web 订阅/邮件分发层在另一私有仓库。
+每日 UTC 00:00 由 GitHub Actions 触发，从 Hacker News、GitHub Trending、Product Hunt、Reddit、HuggingFace、V2EX、Google Trends 七个信号源抓取 150+ 条原始信号，跨源去重后分入五个维度，每个维度由一个 agent 深挖，主笔合成约 5000 中文字的中英双语日报，含 20 个当日动态生成的深度小节与三级构建建议。技术栈为 Python 3.12 异步实现，约 1500 行代码、零数据库，每日约 18 次 LLM 调用；订阅与邮件分发在另一私有仓库，本地以 git clone 加 pip 依赖方式运行。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ DailyDawn 是一条自动日报流水线：每天 UTC 00:00 由 GitHub Actions �
 
 ## 能力要点
 
-- 7 个信号源自动抓取，去重后按 5 个维度分派 agent 深挖并合成日报
-- 每日约 18 次 LLM 调用，兼容任意 OpenAI 兼容网关（DeepSeek/OpenAI/豆包等）
-- GitHub Actions cron 调度，Python 全异步，零数据库，约 1500 行代码
-- 产出中英双语文本，提供网站、邮件订阅、RSS/JSON Feed 多种分发渠道
+- 7 个信号源自动抓取，任一源失败自动跳过不阻塞流水线
+- 五维度多 agent 分工 + 主笔合成的日报生成流程
+- 中英双语输出，提供网站、RSS/JSON Feed 与邮件订阅渠道
+- OpenAI SDK 兼容任意 LLM 网关（DeepSeek/OpenAI/豆包等）
 
 ## 适用场景
 
-- 替代每天手工翻阅 HN、Product Hunt、GitHub Trending 等多个信息源
-- 为独立开发者提供每日技术选型与机会线索的中文阅读材料
-- 自部署一套定时聚合多源信号并生成结构化简报的流水线
+- 每天早晨替代手工翻阅 HN、Product Hunt、GitHub Trending 等多个信息源
+- 独立开发者获取当周该做什么、避开什么的构建建议
+- 关注 AI 赛道竞争情报与技术选型信号
+- 以 RSS 或邮件订阅形式获取每日 AI 动态
 
 ## 场景标签
 
-`网页抓取` `工作流自动化` `AI 写作` · 领域:效率与自动化
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L28: DailyDawn 替你把这件事干完：每天 UTC 00:00 自动从 7 个信号源抓 150+ 条原始信号，跨源去重后分进 5 个维度（**发现机会 / 技术选型 / 竞争情报 / 需求雷达 / 趋势判断**），每个维度派一个 
 > L79: 每天约 18 次 LLM 调用，走任意 OpenAI 兼容网关（DeepSeek / OpenAI / Doubao 等都行）。
+> L97: pip install -r requirements.txt
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TangSY/dailydawn 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-11-20 67 → 2026-12-19 67（+0）
+2026-11-21 67 → 2026-12-20 67（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7fa9d08ad014` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `de9be05ce983` · [字段定义](../../DATASET.md)*

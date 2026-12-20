@@ -41,6 +41,18 @@
 > L11: 1. **注入系统提示词** —— 每轮对话在 system prompt 位置压一份破甲正文，覆盖默认保守姿态。
 > L72: |`dist/packages/genesis_tools.js`|暴露给模型的 13 个工具|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zycnbnbnbb/operit-genesis 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-19 3 → 2026-12-20 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3232b4104c93` · [字段定义](../../DATASET.md)*

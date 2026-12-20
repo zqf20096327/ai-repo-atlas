@@ -41,6 +41,18 @@
 > L7: TypeScript SDK
 > L8: Python SDK
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cav-re/silo 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-19 19 → 2026-12-20 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c4064544e4ba` · [字段定义](../../DATASET.md)*

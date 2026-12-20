@@ -44,13 +44,13 @@ kogiQA MCP 服务器通过 npm 发布，为 MCP 客户端中的编码 agent 接�
 
 ```mermaid
 xychart-beta
-    title "atagon-GmbH/kogiqa-mcp 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-14", "2026-12-19"]
+    title "atagon-GmbH/kogiqa-mcp 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
     y-axis "stars" 85 --> 88
-    line [87, 86, 87, 87]
+    line [86, 87, 87]
 ```
 
-2026-11-20 87 → 2026-12-19 87（+0）
+2026-11-21 86 → 2026-12-20 87（+1）
 
 
 ---

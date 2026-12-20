@@ -2,9 +2,9 @@
 
 ⭐ 276 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
 
-**LLMOps 工具的策展清单：按环节分类收录开源项目**
+**LLMOps 工具策展清单：帮开发者检索推理与运维工具**
 
-面向搭建与运维 LLM 应用基础设施的开发者，按推理引擎、推理平台、中间件、LLM Router、AI Gateway 等目录结构收录相关开源项目，每条附项目简介与 Stars/Contributors/LastCommit 元信息。收录范围覆盖推理服务、Kubernetes 上的模型部署、KV Cache 优化、多供应商网关与路由等环节，并接受通过 issue 提交新项目。清单本身不提供工具功能，仅做分类与链接组织。
+以 awesome list 形式维护的 LLMOps 工具聚合清单，按推理引擎、推理平台、中间件、LLM Router、AI Gateway 等分类组织条目，每条附项目简介与 Stars/Contributors/LastCommit 元数据。面向寻找 LLMOps 工具的开发者与运维人员，支持通过 issue 提交新项目收录。内容为分类链接集合，不包含安装或使用教程。
 
 ## 筛选速览
 
@@ -21,14 +21,14 @@
 ## 能力要点
 
 - 按 Inference Engine / Platform / Middleware / LLM Router / AI Gateway 等类别组织条目
-- 收录本地推理、Kubernetes 部署、KV Cache 优化、模型路由等多环节工具
-- 通过 GitHub issue 接受新项目提交
+- 收录数十个推理与服务框架及多个网关与路由项目
+- 通过 GitHub issue 接受社区提交新条目
 
 ## 适用场景
 
-- 为 LLM 推理部署选型时查找候选工具
-- 了解 LLMOps 各环节有哪些开源项目
-- 想把自己的 LLMOps 项目加入清单曝光
+- 为 LLM 部署与推理选型检索候选工具
+- 了解 LLMOps 各子类别有哪些开源项目
+- 为自己的项目提交收录到 LLMOps 清单
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "InftyAI/Awesome-LLMOps 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-20"]
     y-axis "stars" 271 --> 277
     line [272, 273, 274, 273, 275, 276, 276]
 ```
 
-2026-11-20 272 → 2026-12-19 276（+4）
+2026-11-21 272 → 2026-12-20 276（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5709e3733875` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `76c9c0c23628` · [字段定义](../../DATASET.md)*

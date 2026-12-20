@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xop01/project-progress-mcp 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 11 --> 17
-    line [16, 12, 12]
+    title "xop01/project-progress-mcp 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-20 16 → 2026-12-19 12（-4）
+2026-11-21 12 → 2026-12-20 12（+0）
 
 
 ---

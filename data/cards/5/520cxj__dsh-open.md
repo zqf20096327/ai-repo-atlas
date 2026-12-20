@@ -40,6 +40,18 @@
 > L5: `dsh-open` is the documentation and release repository for a local **DeepSeek Harness (DSH)** plugin. The npm packag
 > L7: **Current release v3.4.1** · supported host **DSH 0.3.x (0.3.0-rc.1 – 0.3.0-rc.4 and 0.3.x stable)** · **101** host 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "520cxj/dsh-open 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 71 --> 74
+    line [72, 73]
+```
+
+2026-12-19 72 → 2026-12-20 73（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `179fd4d37b41` · [字段定义](../../DATASET.md)*

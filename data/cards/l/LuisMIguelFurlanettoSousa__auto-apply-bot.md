@@ -45,13 +45,13 @@ TypeScript 编写的求职自动化 agent：以 Google Gemini 为决策核心，
 
 ```mermaid
 xychart-beta
-    title "LuisMIguelFurlanettoSousa/auto-apply-bot 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-19"]
+    title "LuisMIguelFurlanettoSousa/auto-apply-bot 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-19", "2026-12-20"]
     y-axis "stars" 45 --> 50
-    line [46, 47, 48, 47, 48, 49]
+    line [46, 47, 48, 47, 48, 49, 49]
 ```
 
-2026-11-20 46 → 2026-12-19 49（+3）
+2026-11-21 46 → 2026-12-20 49（+3）
 
 
 ---

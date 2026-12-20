@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "soyenriquerocha/open-carrusel 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-19"]
+    title "soyenriquerocha/open-carrusel 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-19", "2026-12-20"]
     y-axis "stars" 544 --> 548
-    line [545, 546, 547]
+    line [545, 546, 547, 547]
 ```
 
-2026-12-12 545 → 2026-12-19 547（+2）
+2026-12-12 545 → 2026-12-20 547（+2）
 
 
 ---

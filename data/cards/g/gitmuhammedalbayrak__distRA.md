@@ -46,12 +46,12 @@ distRA 以 Debian 为基础提供 Kiosk 模式发行版与 3D/WebXR 空间桌面
 ```mermaid
 xychart-beta
     title "gitmuhammedalbayrak/distRA 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-19"]
+    x-axis ["2026-12-13", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-19 3（+0）
+2026-12-13 3 → 2026-12-20 3（+0）
 
 
 ---

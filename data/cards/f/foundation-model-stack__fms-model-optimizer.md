@@ -45,12 +45,12 @@ FMS Model Optimizer（fms-model-optimizer）是用于开发低精度神经网络
 ```mermaid
 xychart-beta
     title "foundation-model-stack/fms-model-optimizer 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-20 21 → 2026-12-19 21（+0）
+2026-11-21 21 → 2026-12-20 21（+0）
 
 
 ---

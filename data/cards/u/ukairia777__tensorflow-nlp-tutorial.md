@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ukairia777/tensorflow-nlp-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 579 --> 582
-    line [581, 580, 580]
+    title "ukairia777/tensorflow-nlp-tutorial 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 579 --> 581
+    line [580, 580]
 ```
 
-2026-11-20 581 → 2026-12-19 580（-1）
+2026-11-21 580 → 2026-12-20 580（+0）
 
 
 ---

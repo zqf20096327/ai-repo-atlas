@@ -41,6 +41,18 @@ Synodia 是桌面应用加 CLI，协调用户已订阅的 AI 服务与本地模�
 > L56: There are already good tools for orchestrating AI, and Synodia doesn't try to replace them. It focuses on a few
 > L65: |**Coordination at zero tokens**|Routing, memory selection and diffs are plain code. Models are used only for the w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tralser/synodia 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-19 4 → 2026-12-20 7（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `52882c2087b8` · [字段定义](../../DATASET.md)*

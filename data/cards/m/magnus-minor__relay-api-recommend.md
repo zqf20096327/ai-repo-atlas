@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "magnus-minor/relay-api-recommend 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-07", "2026-12-19"]
+    title "magnus-minor/relay-api-recommend 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-25 3 → 2026-12-19 5（+2）
+2026-11-25 3 → 2026-12-20 5（+2）
 
 
 ---

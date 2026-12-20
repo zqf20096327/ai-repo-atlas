@@ -45,13 +45,13 @@ Electron 桌面应用：导入 .glb 模型后，通过本地 MCP (stdio) 服务�
 
 ```mermaid
 xychart-beta
-    title "manycore-research/PopAct 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "manycore-research/PopAct 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 4 --> 17
-    line [5, 16]
+    line [5, 16, 16]
 ```
 
-2026-12-18 5 → 2026-12-19 16（+11）
+2026-12-18 5 → 2026-12-20 16（+11）
 
 
 ---

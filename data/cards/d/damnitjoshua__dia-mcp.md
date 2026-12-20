@@ -41,6 +41,18 @@
 > L15: your agent  →  mcp_server.py  →  bridge.py (127.0.0.1:9777)  →  Dia extension  →  chrome.debugger  →  your tab
 > L267: Yes. It is a plain stdio MCP server, so any client that speaks MCP can run it.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "damnitjoshua/dia-mcp 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b96fca2d3556` · [字段定义](../../DATASET.md)*

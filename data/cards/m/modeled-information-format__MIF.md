@@ -46,12 +46,12 @@ MIF（Modeled Information Format）是一个 MIT 许可的开放规范，为 OKF
 ```mermaid
 xychart-beta
     title "modeled-information-format/MIF 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-12", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-12", "2026-12-20"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-20 13 → 2026-12-19 15（+2）
+2026-11-21 13 → 2026-12-20 15（+2）
 
 
 ---

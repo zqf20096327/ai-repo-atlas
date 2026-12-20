@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "porfeng/ComfyUI-PhotoDeblur 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-14", "2026-12-19"]
-    y-axis "stars" 92 --> 96
-    line [93, 94, 95, 95]
+    title "porfeng/ComfyUI-PhotoDeblur 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
+    y-axis "stars" 93 --> 96
+    line [94, 95, 95]
 ```
 
-2026-11-20 93 → 2026-12-19 95（+2）
+2026-11-21 94 → 2026-12-20 95（+1）
 
 
 ---

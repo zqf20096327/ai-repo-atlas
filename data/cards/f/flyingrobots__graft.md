@@ -41,6 +41,18 @@ Graft 位于 AI 编码代理与文件系统之间，按策略返回最小结构�
 > L3: A context governor for coding agents. Graft enforces read policy so agents consume the smallest structurally correct
 > L52: Graft exposes capabilities through three official product entry points: CLI, MCP, and API. MCP has two runtimes: re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flyingrobots/graft 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-19 25 → 2026-12-20 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2ed3b03015a7` · [字段定义](../../DATASET.md)*

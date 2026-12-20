@@ -45,12 +45,12 @@ Statuser 官方发布的 Model Context Protocol 服务器，使 Claude Code、Cu
 ```mermaid
 xychart-beta
     title "statuser-cloud/mcp 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-20 24 → 2026-12-19 24（+0）
+2026-11-21 24 → 2026-12-20 24（+0）
 
 
 ---

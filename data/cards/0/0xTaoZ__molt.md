@@ -41,6 +41,18 @@
 > L60: MOLT 0.1.2 的 `engines` 覆盖 `@deepseek-ai/dsh >=0.2.0-rc.1 <0.4.0-0`，当前桌面端 **DeepSeek Harness 0.3.0-rc.2** 在兼容范围内。插件入
 > L107: MOLT 把「把一整座方法论图书馆塞进系统提示词」改成了**按需装载**：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xTaoZ/molt 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-18 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `022c6c70f395` · [字段定义](../../DATASET.md)*

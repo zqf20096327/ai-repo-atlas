@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "XMUDeepLIT/Self-Context 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
+    title "XMUDeepLIT/Self-Context 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-19", "2026-12-20"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-12-14 19 → 2026-12-19 20（+1）
+2026-12-14 19 → 2026-12-20 20（+1）
 
 
 ---

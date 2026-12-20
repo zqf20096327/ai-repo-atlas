@@ -40,6 +40,18 @@
 > L58: Requires Everywhere desktop `>=1.0.0-canary.20261214.40` and `<2.0.0`.
 > L124: This independent community mod has no telemetry or network client. It reads `statistics.db`, session metadata from
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Posyra/context-insight 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bdd7bcf5161c` · [字段定义](../../DATASET.md)*

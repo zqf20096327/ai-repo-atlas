@@ -45,13 +45,13 @@ Babelea 是以 Rust 编写的知识检索系统，自称面向 LLM agent 的下�
 
 ```mermaid
 xychart-beta
-    title "Babelea/Babelea 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 5 --> 10
-    line [6, 8, 9]
+    title "Babelea/Babelea 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 5 --> 11
+    line [6, 8, 9, 10]
 ```
 
-2026-12-17 6 → 2026-12-19 9（+3）
+2026-12-17 6 → 2026-12-20 10（+4）
 
 
 ---

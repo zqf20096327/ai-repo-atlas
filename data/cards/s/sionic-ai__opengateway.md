@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sionic-ai/opengateway 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-20"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
 ```
 
-2026-12-14 3 → 2026-12-19 3（+0）
+2026-12-14 3 → 2026-12-20 7（+4）
 
 
 ---

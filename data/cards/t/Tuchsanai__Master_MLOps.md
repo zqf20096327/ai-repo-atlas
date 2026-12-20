@@ -40,6 +40,18 @@
 > L5: Repository ประกอบการเรียนการสอนรายวิชา **06048208 MACHINE LEARNING DEVELOPMENT AND OPERATIONS** ระดับบัณฑิตศึกษา (ปร
 > L33: The end-to-end machine learning lifecycle: data preparation and feature engineering, experiment tracking, model ver
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tuchsanai/Master_MLOps 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e11f1eb9ae38` · [字段定义](../../DATASET.md)*

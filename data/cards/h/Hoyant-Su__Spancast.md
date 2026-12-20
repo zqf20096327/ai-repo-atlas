@@ -40,6 +40,18 @@ Spancast 是用于推测解码的原生非 Transformer 草稿架构，在纯文�
 > L13: **Spancast** is a native non-Transformer draft architecture for speculative decoding. Operating over plain text wit
 > L23: - [x] **Phase 1 — Inference & Evaluation Suite**: Standalone vLLM inference engine, fused Triton/CUDA kernels, Rust
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hoyant-Su/Spancast 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cd1232afcc9c` · [字段定义](../../DATASET.md)*

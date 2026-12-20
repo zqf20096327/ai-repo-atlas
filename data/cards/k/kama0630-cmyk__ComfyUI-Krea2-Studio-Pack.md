@@ -40,6 +40,18 @@
 > L7: All-in-one ComfyUI custom nodes and production-ready workflows for **Krea 2 (12B DiT + Qwen3-VL-4B)**, supporting bo
 > L17: 1. **Multi-Character Reference Studio (`workflows/Krea2_MultiChar_Studio_v2.0.json`)**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kama0630-cmyk/ComfyUI-Krea2-Studio-Pack 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fdc34a7cb168` · [字段定义](../../DATASET.md)*

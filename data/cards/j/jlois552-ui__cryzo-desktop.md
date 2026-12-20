@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jlois552-ui/cryzo-desktop 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "jlois552-ui/cryzo-desktop 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 3 --> 10
-    line [4, 9]
+    line [4, 9, 9]
 ```
 
-2026-12-18 4 → 2026-12-19 9（+5）
+2026-12-18 4 → 2026-12-20 9（+5）
 
 
 ---

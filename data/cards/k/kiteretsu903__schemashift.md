@@ -45,13 +45,13 @@ SchemaShift 提供一个可扩展的模拟器与评测框架，用于多轮 tool
 
 ```mermaid
 xychart-beta
-    title "kiteretsu903/schemashift 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 13 --> 16
-    line [14, 15]
+    title "kiteretsu903/schemashift 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 21
+    line [14, 15, 20]
 ```
 
-2026-12-18 14 → 2026-12-19 15（+1）
+2026-12-18 14 → 2026-12-20 20（+6）
 
 
 ---

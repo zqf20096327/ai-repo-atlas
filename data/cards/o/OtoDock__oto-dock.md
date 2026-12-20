@@ -2,9 +2,9 @@
 
 ⭐ 209 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/OtoDock/oto-dock) · [官网](https://otodock.io) · 组织维护
 
-**企业自托管的 AI agent 运行平台：让团队的 agent 在聊天、定时、电话与自有机器上工作**
+**企业自托管多 agent 平台：让团队的 agent 在聊天、定时、电话与自有机器上工作**
 
-自托管的多租户 agent 平台：一台服务器集中管理 agent、成员、文件与密钥，把 Claude Code 与 Codex 会话调度到沙箱化的 compute machine 或配对的远程/个人电脑上运行。agent 支持定时任务、webhook 触发、电话呼入呼出、部门化委派与会议讨论，可构建并部署内部或对外应用。安全方面默认按 agent 不可信设计：内核沙箱、网络隔离、密钥占位符替换、SSO 与按用户成本预算。通过安装脚本以 Docker Compose 部署，含 Android/iOS 客户端。
+自托管的 agent 运行平台：一台服务器承载 agent、成员、文件与密钥，并在用户自有机器上运行 Claude Code 或 Codex 会话。支持多租户与四种共享模式、每 agent 的角色权限、定时/webhook 触发任务、会议与委派、agent 构建并部署应用、电话接入（Twilio/Asterisk/FreePBX），以及内核沙箱、网络隔离、密钥占位符替换、SSO 与成本预算等安全机制。通过安装脚本以 Docker 部署，另提供 iOS/Android 客户端。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 多租户四模式共享 agent（个人/工作区组合），每 agent 四级角色权限
-- 定时、webhook、电话（Twilio/Asterisk/FreePBX）多入口触达 agent
-- agent 会话可跨配对机器迁移并续接上下文，默认沙箱隔离
-- 支持 Claude Code/Codex 订阅、API key 与 Ollama 等本地模型引擎
+- 多租户设计：四种模式决定 agent 共享方式与工作区归属
+- 会话在自有机器（macOS/Linux/Windows）运行，聊天可跨机迁移
+- agent 可定时、webhook 触发运行，并可构建和部署内外部应用
+- 安全机制：内核沙箱、网络隔离、密钥不进入会话、SSO 与成本预算
 
 ## 适用场景
 
-- 企业内部把 agent 组织成部门并委派协作
-- 给客服或预约类业务配一个可接电话的 agent
-- 在自有服务器上托管团队 agent 并按人核算成本
-- 让 agent 定时巡检并生成报告与通知
+- 企业团队在同一平台协作使用和共享 agent
+- 让 agent 按定时或触发器无人值守执行任务
+- 通过自然语言让 agent 搭建内部或对外应用
+- 给 agent 接电话线路，提供语音客服或外呼
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  The self-hosted platform for your company's AI agents.
+> L53: One server runs the platform. It keeps your agents, your people, your files
 > L54: and your keys. It runs every Claude Code and Codex session on one of your
-> L133: Local models on your own hardware work as well, through Ollama or any
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OtoDock/oto-dock 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20"]
     y-axis "stars" 201 --> 210
     line [202, 203, 204, 205, 206, 207, 208, 207, 208, 209, 209]
 ```
 
-2026-11-20 202 → 2026-12-19 209（+7）
+2026-11-21 202 → 2026-12-20 209（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `1af98cea194d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1302499c546e` · [字段定义](../../DATASET.md)*

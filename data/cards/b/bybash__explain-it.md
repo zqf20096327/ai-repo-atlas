@@ -42,6 +42,18 @@ explAIn-it 接受用户以自然语言或 Mermaid 流程图描述的流程（登
 > L121: Released: v0.8.0. In the web app, a chat with your own LLM key
 > L123: the same over MCP, waiting for your approval at each step, and explain a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bybash/explain-it 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `07e064b273dd` · [字段定义](../../DATASET.md)*

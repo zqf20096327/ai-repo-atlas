@@ -42,6 +42,18 @@
 > L11: - **说人话就行。** 按快捷键直接开口，或点一下小窗打字。Chrome、WPS、Finder 和其他桌面应用，它自己点、自己输、自己核对。
 > L95: 把模型接上截图和鼠标，谁都能做。难的是让 DeepSeek Flash 点得准、跑得快、不添乱。Deepfall 为此做了这几件事：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kingcharleslzy-ai/deepfall 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 6 --> 13
+    line [7, 12]
+```
+
+2026-12-19 7 → 2026-12-20 12（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `af8fe1d61722` · [字段定义](../../DATASET.md)*

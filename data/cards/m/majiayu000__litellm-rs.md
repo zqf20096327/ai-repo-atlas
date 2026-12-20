@@ -2,9 +2,9 @@
 
 ⭐ 131 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/majiayu000/litellm-rs) · [官网](https://docs.rs/litellm-rs) · 个人维护
 
-**自托管 Rust LLM 网关：统一接入 60+ 提供商并负载均衡**
+**自托管 Rust LLM 网关，提供 OpenAI 兼容 API 与负载均衡**
 
-以 Rust 编写的自托管 LLM 网关，对外提供 OpenAI 兼容 HTTP 推理接口，内置负载均衡、failover、成本优化路由、认证、密钥与团队预算账本、速率限制、确定性缓存、prompt-injection 防护与指标/健康端点。核心 crate 可作为可复用 Rust 内核（LLMClient/UnifiedRouter）嵌入应用。README 附与 LiteLLM proxy 的同机基准数据及复现方法，并注明该结果仅针对该工作负载、非通用加速声明。
+用 Rust 编写的自托管 LLM 网关，对外提供稳定的 OpenAI 兼容 HTTP 推理接口和管理面 OpenAPI（密钥、团队、预算、路由、限流、缓存、指标、健康检查）。核心机制包括 60+ 运行时接入的 provider 目录、负载均衡与 failover 路由、熔断器配置、默认开启的 prompt-injection 防护和 SSRF 端点守卫、基于 SQL 预留账本的 API key 预算控制。同时发布可复用的 Rust kernel crate（litellm-rs）。通过 Docker、预编译二进制、Homebrew、cargo 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 60+ runtime-wired 提供商，含 50+ OpenAI 兼容目录
-- OpenAI 兼容推理契约与 admin 控制 plane 双 OpenAPI
-- 负载均衡、failover、熔断与可配置回退
-- SQL 预留账本实现跨网关共享的密钥预算
+- 60+ 运行时接入 provider，另含 50+ OpenAI 兼容 provider 的 Tier 1 目录
+- 负载均衡、failover、成本优化路由与熔断器配置
+- 管理面 OpenAPI 覆盖 auth、keys、teams、budgets、routing、ledger
+- SQL 预留账本实现 API key 生命周期预算，多网关共享余额
 
 ## 适用场景
 
-- 自托管统一接入多家 LLM 提供商并做负载均衡
-- 为多团队下发带预算与速率限制的 API 密钥
-- 以 Rust crate 形式在应用内嵌入 LLM 路由内核
+- 自托管网关统一接入多个 LLM provider 并做负载均衡与 failover
+- 为团队管理 API key、预算与限流
+- 以 Rust crate 形式在应用内复用网关内核做模型调用
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "majiayu000/litellm-rs 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-19"]
-    y-axis "stars" 123 --> 131
-    line [124, 125, 124, 125, 126, 129, 130, 130]
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-20"]
+    y-axis "stars" 123 --> 132
+    line [124, 125, 124, 125, 126, 129, 130, 131]
 ```
 
-2026-11-20 124 → 2026-12-19 130（+6）
+2026-11-21 124 → 2026-12-20 131（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `db11ecccf59d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e28e8b621c2a` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dronefreak/human-action-classification 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-09", "2026-12-19"]
+    title "dronefreak/human-action-classification 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
     y-axis "stars" 267 --> 270
-    line [269, 268, 269, 269]
+    line [268, 269, 269]
 ```
 
-2026-11-20 269 → 2026-12-19 269（+0）
+2026-11-21 268 → 2026-12-20 269（+1）
 
 
 ---

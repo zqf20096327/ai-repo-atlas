@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的 LLM 适配器插件：读取 Codex CLI 登录后写
 ```mermaid
 xychart-beta
     title "yequ172672/dsh-codex-subscription 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31]
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-11-20 29 → 2026-12-19 31（+2）
+2026-11-21 30 → 2026-12-20 32（+2）
 
 
 ---

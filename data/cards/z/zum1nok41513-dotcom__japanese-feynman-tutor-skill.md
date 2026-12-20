@@ -40,6 +40,18 @@
 > L5: Skill Format: SKILL.md
 > L7: > 把**任意日语教材**变成一套可接力、可交互、可沉淀的费曼五步法学习流：单步直白讲解 + 蓝绿自然 Y2K 半调风 HTML 教学页（全汉字 `<ruby>` 注音 + 7 枚侧边轮换贴纸）+ Obsidian 四件套自动归档 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zum1nok41513-dotcom/japanese-feynman-tutor-skill 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-19 14 → 2026-12-20 16（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `df3b41c9726d` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ GASADK 是运行在 Google Apps Script 环境中的 Agent Development Kit，受 
 
 ```mermaid
 xychart-beta
-    title "tanaikech/adk-gas 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-09", "2026-12-14", "2026-12-19"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "tanaikech/adk-gas 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-14", "2026-12-20"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-20 11 → 2026-12-19 14（+3）
+2026-11-21 12 → 2026-12-20 14（+2）
 
 
 ---

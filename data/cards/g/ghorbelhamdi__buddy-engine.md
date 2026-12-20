@@ -41,6 +41,18 @@ C++20 从零编写的本地 LLM 推理引擎，在 Android 手机上离线运行
 > L9: - **The dense layers run on the GPU** (Vulkan compute): attention, the recurrent layers, the output head.
 > L80: `serve` is a chat server on this phone only (127.0.0.1), with the usual `/v1/chat/completions`, streaming and tool 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ghorbelhamdi/buddy-engine 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3dcfa0fc40ea` · [字段定义](../../DATASET.md)*

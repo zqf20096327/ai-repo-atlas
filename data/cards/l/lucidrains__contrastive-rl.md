@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
-**科研用对比强化学习算法的 PyTorch 实现库**
+**对比强化学习研究实现的 PyTorch 库：训练目标可达策略**
 
-lucidrains 对 Eysenbach 等人 2022 年起对比强化学习研究线的 PyTorch 实现，提供 ContrastiveRLTrainer 训练器，目标条件策略可直接产出动作/导航结果。实现多条扩展：折扣因子多时间尺度条件化（Geometric Horizon Models）、正交转移 critic（C-Slerp）、时间距离正则化、基于 Gymnasium 存活信号的安全 CRL；附 CartPole/LunarLander 训练脚本及微duck 公寓立体视觉导航、phone-SLAM real2sim2real 实验。以 PyPI 包发布，实验用 uv 运行脚本。
+lucidrains 维护的 Contrastive RL 系列研究的 PyTorch 训练器实现，跟随 Eysenbach et al. 2022 起的目标条件强化学习研究线。提供 ContrastiveRLTrainer 训练器与多个扩展模块：multi-horizon discount 条件化、C-Slerp 正交转移 critic、双曲空间 H-Bisect 路径规划、ChronoSRL 时间距离正则化、基于存活预测的安全 CRL。附 CartPole、LunarLander、迷宫导航、立体视觉公寓导航及 phone-SLAM real2sim2real 等训练脚本。面向 RL 研究者，以 pip 包分发，依赖 PyTorch。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ lucidrains 对 Eysenbach 等人 2022 年起对比强化学习研究线的 PyTorc
 
 ## 能力要点
 
-- 折扣因子条件化实现多时间尺度学习（Geometric Horizon Models）
-- Cayley 参数化正交转移 critic 与 ChronoSRL 时间正则化
-- 安全 CRL：由 Gymnasium 成功/截断信号训练存活预测器
-- 包含立体视觉导航与 phone-SLAM real2sim2real 实验
+- 提供 multi-horizon discount 条件化（Geometric Horizon Models）
+- C-Slerp 正交转移 critic 与 H-Bisect 双曲路径规划
+- 安全 CRL：基于 Gymnasium success 信号的存活预测器
+- phone-SLAM real2sim2real 导航流程（VGGT + TTT）
 
 ## 适用场景
 
-- 复现对比 RL 相关论文的实验
-- 训练目标条件导航/控制策略
-- 研究 RL 与自监督表征学习的结合
+- 复现与跟进对比强化学习方向的论文结果
+- 在 CartPole/LunarLander/迷宫环境中做目标可达训练实验
+- 研究双曲表示与正交转移等表征设计对 RL 的影响
+- 搭建视觉导航的 sim2real 实验流程
 
 ## 场景标签
 
-`科研工具` `强化学习` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L7: This is important not because of contrastive learning, but because it happens to be a special case where the RL and 
+> L5: For following a new line of research that started in 2022 from Eysenbach et al.
 > L21: from contrastive_rl_pytorch import ContrastiveRLTrainer
+> L75: Following Li et al., attach a survival predictor $Z_\psi$ trained from Gymnasium's `info['success']` / `info['is_su
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lucidrains/contrastive-rl 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-16", "2026-12-20"]
     y-axis "stars" 73 --> 76
     line [75, 74, 75, 75]
 ```
 
-2026-11-20 75 → 2026-12-19 75（+0）
+2026-11-21 75 → 2026-12-20 75（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `52c6d25ef02e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d54b0a19d563` · [字段定义](../../DATASET.md)*

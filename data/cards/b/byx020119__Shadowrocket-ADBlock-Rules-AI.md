@@ -41,6 +41,18 @@
 > L10: |服务 / 模块|说明|纯规则集（`RULE-SET`）|
 > L23: - **每日自动同步**：GitHub Actions 每天定时拉取上游 Johnshall 最新白名单去广告配置并叠加最新规则。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byx020119/Shadowrocket-ADBlock-Rules-AI 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-19 25 → 2026-12-20 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7304de6d74a0` · [字段定义](../../DATASET.md)*

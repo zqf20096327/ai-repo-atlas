@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/sou350121/Spatial-Intelligence-Handbook) · [官网](https://kensou.mintlify.app) · 个人维护 · 中文 README
 
-**面向机器人从业者的空间智能跨平台论文手册与导航**
+**跨机器人平台的空间智能论文手册与对照解读**
 
-以 handbook 形式组织的空间智能知识库：收录 3,665 条论文坐标记录与 133 篇深度解读文章，按 foundations（3DGS/VGGT/Depth Foundation/经典 SLAM 等共用原语）、crossing（跨 embodiment 横向对比）、embodiments（机械臂/无人机/自驾/人形/水下平台）三层目录组织，另设 Atlas 论文地图、benchmarks、deployment、cheat-sheet 与每周进展报告，并与 VLA、物理可控生成两本姊妹手册分工（本册负责 perception 端）。内容以 CC BY 4.0 发布，通过 Issue/PR 接受补充。
+按手册形式组织的空间智能知识库，将 SLAM/VIO、3D 重建、传感器选型与部署经验在机械臂、无人机、自动驾驶、人形、水下等平台间横向对比。内容以 Markdown 深度文章与 Atlas JSONL 论文记录（3,665 条）为主，按 foundations/crossing/embodiments 目录分层，提供六类读者入门路线、每周进展报告与全文检索方式，采用 CC BY 4.0 许可并接受 Issue/PR 贡献。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Atlas 论文地图按 problem/representation/sensor/paradigm/time 五轴组织，以 JSONL 记录
-- crossing 目录要求跨 ≥3 embodiment、附论文来源、含工程数字与 Boundary 段
-- 六类读者入门路线与 ONBOARDING.md 场景分流
-- 每周更新与历史快照，来源日期与补录分开标记
+- Atlas 按五轴（problem/representation/sensor/paradigm/time）组织 3,665 条论文记录
+- crossing 目录要求跨 ≥3 embodiment、附论文来源与 Boundary 段的写入门槛
+- 覆盖 133 篇 dissection 深度文章与 sensor budget matrix 等速查表
+- 与 VLA-Handbook、Physics-Gen-Handbook 构成感知/动作/生成三册分工
 
 ## 适用场景
 
-- 跨 embodiment 转岗的算法工程师了解同源 SLAM/VIO 问题在不同平台的解法差异
-- 研究者从跨平台失败模式对比图中寻找论文选题
-- 传感器/硬件团队查阅 SWaP-C 工程对比
-- 无人机方向读者按 aerial 深度目录系统学习
+- 跨平台转岗的算法工程师对比同一 SLAM/VIO 问题在不同机器人上的解法
+- 研究者通过 failure mode 对比图寻找论文选题
+- 传感器/硬件团队查阅 SWaP-C 工程选型资料
+- 按 benchmarks 目录查看数据集的条件与失败模式拆解
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`教程课程` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L43: ## 用 Atlas 查论文
+> L1: Spatial Intelligence Handbook — cross-embodiment spatial AI
 > L63: > 统计快照：2026-10-20。`foundations/` 为 153 篇（排除 README、overview 与 github_failure_atlas）；全仓有 133 个 `*_dissection.md` 文件。
 > L130: **A cross-embodiment spatial-AI handbook.**
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "sou350121/Spatial-Intelligence-Handbook 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-12-04", "2026-12-19"]
+    title "sou350121/Spatial-Intelligence-Handbook 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-04", "2026-12-19", "2026-12-20"]
     y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42]
+    line [39, 40, 41, 42, 42]
 ```
 
-2026-11-20 39 → 2026-12-19 42（+3）
+2026-11-21 39 → 2026-12-20 42（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `59138660b3bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7f53ecd5e04` · [字段定义](../../DATASET.md)*

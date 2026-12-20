@@ -2,16 +2,16 @@
 
 ⭐ 198 · C# · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Angel2mp3/AudioAuditor) · [官网](https://audioauditor.org/) · 个人维护
 
-**音频质量审计与播放工具：检测假无损、AI 生成音频等**
+**检测无损音质与AI生成痕迹的音频分析工具**
 
-基于 .NET 8 的音频分析应用（GUI 仅 Windows，CLI 支持 Windows/Linux），针对音频文件执行多种检测：假无损识别（FFT 频谱分析与有效频率上限）、数字削波、MQA 编码、AI 生成音频（元数据/C2PA 溯源标记/水印，覆盖 Suno、Udio 等 20 个服务）、BPM、True Peak、LUFS 响度等，并内置带参量均衡器、空间音频与同步歌词的播放器。托管解码器覆盖 FLAC/WAV/MP3 等格式，其余格式经外部 ffmpeg 进程解码。面向音频爱好者与音乐制作者。
+面向 Windows 的桌面音频分析应用（Linux 桌面 Beta、跨平台 CLI），扫描音频库并给出结果：疑似有损转无损转码、削波、MQA 编码、频率截止估计、BPM/响度/动态范围等测量，以及 AI 溯源与水印信号检查（部分为可选、beta、需额外工具或 API key）。附带主题化播放器、10 段均衡器、空间音频、频谱图查看器与实时可视化，提供批量编辑、格式转换与报告导出。扫描按耗时分级，支持缓存与跳过慢项。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 假无损检测：4096 点 FFT 频谱分析判定有效频率上限
-- AI 生成音频检测：元数据、C2PA 溯源标记、水印（AudioSeal/SynthID/WavMark），覆盖 20 个命名服务并给出置信评分
-- 削波/MQA/BPM/True Peak/LUFS/假立体声等多项质量检测
-- 内置播放器：10 段参量均衡器、空间音频、同步歌词、迷你播放器
+- 频率截止分析与可选 MDCT 深度转码检查，输出 REAL/FAKE/UNKNOWN/OPTIMIZED/CORRUPTED 判定
+- AI 证据检查：Content Credentials、本地水印检测包、元数据标记、实验性声学检查与 opt-in 在线服务（COSMIC API）
+- 内置播放器：10 段参量均衡器、空间音频、同步歌词、64 频段可视化器
+- Windows 安装包 + Linux AppImage/.deb/.tar.xz + Windows/Linux CLI
 
 ## 适用场景
 
-- 核验 FLAC 收藏是否为升采样假无损
-- 检查音乐文件是否由 Suno/Udio 等 AI 服务生成
-- 制作母带时检查削波与响度指标
-- 日常听音与浏览曲库（内置播放器）
+- 核验 FLAC 收藏是否存在有损转无损的假无损文件
+- 检查母带是否被 AI 生成或带有水印/溯源信号
+- 用频谱图对比两份音频文件的差异
+- 批量整理音乐库标签并转换格式
 
 ## 场景标签
 
- · 领域:音频处理/桌面工具
+ · 领域:音频/多媒体工具
 
 ## 证据(README 行号)
 
-> L47: **AudioAuditor** is a feature-rich audio analysis app for Windows that analyzes your audio files to detect **fake l
-> L65: - **AI-Generated Audio Detection** — Scans metadata tags, raw byte patterns, and content provenance markers (C2PA) 
+> L64: **AudioAuditor** is an audio analysis app for Windows, with a desktop beta for Linux, that checks for **suspected l
+> L74: - **COSMIC AI detection:** add an optional check for AI-generated music using a personal COSMIC API key, with uploa
+> L95: - **AI evidence (beta)** — Content Credentials, decoded watermarks from an optional local detector pack, metadata m
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Angel2mp3/AudioAuditor 星数(近 14 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 184 --> 199
-    line [185, 186, 187, 188, 190, 191, 192, 191, 192, 194, 195, 196, 197, 198]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 185 --> 199
+    line [186, 187, 188, 190, 191, 192, 191, 192, 194, 195, 196, 197, 198, 198]
 ```
 
-2026-11-20 185 → 2026-12-19 198（+13）
+2026-11-21 186 → 2026-12-20 198（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `5aa148f9c578` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `43c63f04d5ba` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Windows 10/11 桌面应用，将低分辨率图片与照片放大至更高像素
 
 ```mermaid
 xychart-beta
-    title "juzhang1999/ai-image-enlarger-pro 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 83 --> 253
-    line [97, 239]
+    title "juzhang1999/ai-image-enlarger-pro 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 70 --> 394
+    line [97, 239, 367]
 ```
 
-2026-12-18 97 → 2026-12-19 239（+142）
+2026-12-18 97 → 2026-12-20 367（+270）
 
 
 ---

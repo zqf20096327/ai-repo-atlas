@@ -45,12 +45,12 @@ Axis Communications 维护的模型集合，收录可在 Axis 网络摄像头（
 ```mermaid
 xychart-beta
     title "AxisCommunications/axis-model-zoo 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-20 39 → 2026-12-19 39（+0）
+2026-11-21 39 → 2026-12-20 39（+0）
 
 
 ---

@@ -47,12 +47,12 @@ DeepSeek Harness (DSH) 的 ModelGo 模型提供方插件：安装后填入 mgk_ 
 ```mermaid
 xychart-beta
     title "modelgo/dsh-modelgo-provider 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 0 --> 467
+    line [5, 425]
 ```
 
-2026-12-18 5 → 2026-12-19 5（+0）
+2026-12-18 5 → 2026-12-20 425（+420）
 
 
 ---

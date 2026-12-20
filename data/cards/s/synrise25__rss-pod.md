@@ -2,9 +2,9 @@
 
 ⭐ 66 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/synrise25/rss-pod) · [官网](https://rss-pod.ssyserver.com) · 个人维护 · 中文 README
 
-**自托管应用：将 RSS 内容转成对话式播客供通勤收听**
+**自托管 RSS 转对话式播客应用，通勤收听资讯**
 
-rss-pod 是一个自托管的 RSS 转播客应用：抓取 RSS 源后经内容扩展（直接 RSS、派生 RSS、Jina、Crawl4AI），用 OpenAI 兼容 LLM 生成多说话人对话脚本，再通过 Edge TTS 或 Azure Speech 合成音频，提供网页播放器与播客 RSS 输出。任务进度存于 PostgreSQL 并支持断点恢复，音频与脚本存 S3/MinIO。可选内容筛选环节在生成前过滤内容；带 TOTP 保护的隐藏管理页。可用单二进制或 Docker 运行。
+自托管的 RSS 转播客应用：抓取 RSS 内容（支持直接 RSS、派生 RSS、Jina、Crawl4AI 扩展），调用 OpenAI 兼容 LLM 生成多说话人对话脚本，再以 Edge TTS 或 Azure Speech 合成音频，提供网页播放器与播客 RSS 订阅源。任务进度存于 PostgreSQL（River 队列），支持失败重试与断点续作；音频与脚本存 S3/MinIO。可用单个 Go 二进制或 Docker 容器运行，依赖外部 PostgreSQL 与 S3 兼容存储。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ rss-pod 是一个自托管的 RSS 转播客应用：抓取 RSS 源后经内容�
 
 ## 能力要点
 
-- OpenAI 兼容 LLM 生成多说话人对话脚本，Edge TTS/Azure Speech 合成音频
-- PostgreSQL + River 实现持久化进度、自动重试与阶段级断点恢复
-- 有序 LLM fallback 与可选的内容筛选链
-- 支持中英文播放器、自定义对话角色与音色、Cron 定时轮询
+- OpenAI 兼容 LLM 生成多说话人对话脚本，支持有序回退与可选内容筛查
+- Edge TTS / Azure Speech / Azure MultiTalker 合成，可自定义对话角色与音色
+- PostgreSQL + River 持久化进度，重启或临时失败后可从已完成阶段继续
+- 提供 Web 播放器与播客 RSS 订阅，中英文界面，含 TOTP 保护的 admin 页面
 
 ## 适用场景
 
-- 把订阅的 RSS 文章在通勤路上以播客形式收听
-- 自托管服务定期将信息源自动转成每日音频节目
-- 对生成内容做筛选，过滤推广文和无实质内容的帖子
+- 把没时间读的 RSS 订阅转成播客在通勤路上听
+- 自托管定时抓取资讯并自动生成订阅音频
+- 对生成内容做筛查过滤，管理单集的可见性与下载
 
 ## 场景标签
 
-`语音合成` `AI 写作` · 领域:内容生成
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ rss-pod 是一个自托管的 RSS 转播客应用：抓取 RSS 源后经内容�
 ```mermaid
 xychart-beta
     title "synrise25/rss-pod 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-20"]
     y-axis "stars" 62 --> 67
     line [63, 64, 65, 66, 66]
 ```
 
-2026-11-20 63 → 2026-12-19 66（+3）
+2026-11-21 63 → 2026-12-20 66（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4a4053ba614e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4bdc75db9e7c` · [字段定义](../../DATASET.md)*

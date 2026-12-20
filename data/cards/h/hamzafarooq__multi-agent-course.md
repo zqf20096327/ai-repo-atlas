@@ -41,6 +41,18 @@ Forward Deployed Engineering Bootcamp 的官方课程仓库（Maven 平台 cohor
 > L22: Welcome to the official course repository for the **Forward Deployed Engineering Bootcamp** (★ 4.9 from 87 ratings 
 > L65: **Course modules** (in teaching order):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hamzafarooq/multi-agent-course 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 100 --> 103
+    line [102, 101]
+```
+
+2026-12-19 102 → 2026-12-20 101（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e95486ce089b` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5: via-align finds and aligns similar protein structures. A **search** finds and ranks the hits of each query; an **ali
 > L18: - **To build:** Linux with glibc on x86-64 or ARM64, with g++ 11 or later (not clang), make and zlib's headers. Deb
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anthropics/via-align 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 51 --> 64
+    line [52, 63]
+```
+
+2026-12-19 52 → 2026-12-20 63（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `9eec5230d0c0` · [字段定义](../../DATASET.md)*

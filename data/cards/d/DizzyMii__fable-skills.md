@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DizzyMii/fable-skills 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    title "DizzyMii/fable-skills 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-20 57 → 2026-12-19 58（+1）
+2026-11-21 58 → 2026-12-20 58（+0）
 
 
 ---

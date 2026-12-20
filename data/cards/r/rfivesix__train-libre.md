@@ -46,13 +46,13 @@ Flutter 构建的开源健身 App，提供训练记录（PPL/上下分化等模�
 
 ```mermaid
 xychart-beta
-    title "rfivesix/train-libre 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 18 --> 21
-    line [19, 20]
+    title "rfivesix/train-libre 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-20 19 → 2026-12-19 20（+1）
+2026-11-21 19 → 2026-12-20 21（+2）
 
 
 ---

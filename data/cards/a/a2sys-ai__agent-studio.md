@@ -41,6 +41,18 @@
 > L15: Agent Studio is built to bear that weight and, over time, hand more of the workload to the agents themselves. It ru
 > L41: - Agents: pick an agent runtime built into Agent Studio, or, with the `pi`, `openhands-sdk` and `acp` runtimes, add
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "a2sys-ai/agent-studio 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 21
+    line [8, 20]
+```
+
+2026-12-19 8 → 2026-12-20 20（+12）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c169d40030cb` · [字段定义](../../DATASET.md)*

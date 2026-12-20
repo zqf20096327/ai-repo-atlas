@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "khadinakbarlabs/ai-brand-monitor-mcp 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-12", "2026-12-19"]
+    title "khadinakbarlabs/ai-brand-monitor-mcp 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-12", "2026-12-20"]
     y-axis "stars" 21 --> 25
-    line [23, 22, 24, 24]
+    line [22, 24, 24]
 ```
 
-2026-11-20 23 → 2026-12-19 24（+1）
+2026-11-21 22 → 2026-12-20 24（+2）
 
 
 ---

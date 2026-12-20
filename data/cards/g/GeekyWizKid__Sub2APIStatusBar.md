@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GeekyWizKid/Sub2APIStatusBar 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-05", "2026-12-19"]
+    title "GeekyWizKid/Sub2APIStatusBar 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 15, 15]
+    line [14, 15, 15]
 ```
 
-2026-11-20 15 → 2026-12-19 15（+0）
+2026-11-21 14 → 2026-12-20 15（+1）
 
 
 ---

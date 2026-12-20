@@ -44,13 +44,13 @@ Vercel AI Elements 的 React Native 移植版，提供 25 个可复制的 AI 聊
 
 ```mermaid
 xychart-beta
-    title "muratcakmak/expo-ai-elements 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-12-19"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    title "muratcakmak/expo-ai-elements 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    y-axis "stars" 31 --> 34
+    line [32, 33, 33]
 ```
 
-2026-11-20 31 → 2026-12-19 33（+2）
+2026-11-21 32 → 2026-12-20 33（+1）
 
 
 ---

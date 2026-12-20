@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/awesome-gradient-boosting-papers 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 1052 --> 1054
-    line [1053, 1053]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 1051 --> 1054
+    line [1053, 1052]
 ```
 
-2026-11-20 1,053 → 2026-12-19 1,053（+0）
+2026-11-21 1,053 → 2026-12-20 1,052（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # getan/golder
 
-⭐ 35 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 组织维护 · 中文 README
+⭐ 35 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
 
-**面向开发者的开源 Go 语言桌面与终端 AI 编码 agent**
+**面向桌面与终端的 Go 语言开源 AI 编码 agent**
 
-用 Go 编写的 AI 编码 agent，提供三种形态：终端工作区（`golder workspace`，agent、shell 与浏览器同屏）、原生桌面 GUI（项目/会话导航、流式对话、diff 卡片、审批与浏览面板）和 Android 原生应用（Kotlin/Compose 经 JNI 进程内运行同一 Go agent）。内置文件编辑、shell、会话、provider 配置、审批与 OS 沙箱、凭据脱敏等能力；Manager 模式可管理多个 worker 会话并实施每仓库单一写租约。支持通过 `/extensions` 接入 MCP 服务、RPC 插件与 Skills，并提供飞书/Lark、Word 文档等第一方助手及 `golder-extras` 第三方应用仓库。
+以 Go 编写的编码 agent，内置文件编辑、shell、会话、providers、审批与 OS 沙箱等标准能力。提供原生桌面 GUI（项目/会话导航、流式对话、diff 卡片）、agent+shell+浏览器并排的终端工作区、原生 Android 应用（JNI 运行同一 Go Agent），以及 Manager 模式对多个 worker 会话进行任务分配、进度跟踪与每仓库单一写租约管理。附带第一方 MCP 助手（飞书/Lark、docx）与第三方 golder-extras 应用生态。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- agent+shell+浏览器三面板终端工作区，支持命名会话与守护进程分离
-- Manager 模式审查 worker 证据、分配任务并强制每仓库一个写租约
-- 原生桌面 GUI 与 Android 应用（JNI 进程内运行同一 Go agent）
-- 扩展机制统一管理 CLI 工具、MCP 服务、RPC 插件与 Skills，过同一审批门
+- 终端工作区将 agent、shell 与浏览器并排，支持具名会话与分离守护进程
+- Manager 模式管理多个 worker，强制每仓库一个写租约
+- 原生 Android 应用经 JNI 运行同一 Go Agent，含 Keystore 凭据与 GitHub Actions APK 构建
+- 第一方 MCP 助手（飞书/Lark、Word 文档）与 golder-extras 第三方应用生态
 
 ## 适用场景
 
-- 在终端工作区让 agent、shell 与浏览器并排协作完成编码任务
-- 用 Manager 模式拆分任务给多个 worker 并跟踪进度与写租约
-- 在 Android 手机上运行 agent 完成构建 APK 并安装
-- 接入 MCP 服务与插件生态扩展 agent 能力
+- 在终端或桌面 GUI 中让 agent 读写代码、执行 shell 与浏览网页
+- 用 Manager 模式给多个 worker 分配任务并跟踪进度
+- 在 Android 手机上运行 agent 并构建/安装 APK
+- 通过飞书/Lark 与 Word 文档助手处理办公内容
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L9: Golder is an open-source AI coding agent in Go. This page focuses on what other coding agents do not ship together: 
-> L94: - **Terminal workspace with agent, shell and browser in one panel.** `golder workspace` keeps the agent, a shell an
-> L200: - `/provider` switches gateway, `/provider default <name>` sets it for new sessions, `/model` picks model and reas
+> L13: Golder is an open-source AI coding agent in Go. This page focuses on what other coding agents do not ship together:
+> L121: - **Native desktop workspace, not a terminal wrapper.** Golder GUI brings projects, sessions, streamed conversatio
+> L124: - **Manager mode.** `golder manager` opens a Manager session and TUI over the workspace control plane: it reviews 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "getan/golder 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19"]
+    title "getan/golder 星数(近 9 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-20"]
     y-axis "stars" 27 --> 36
-    line [28, 29, 30, 31, 32, 33, 34, 35]
+    line [28, 29, 30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-20 28 → 2026-12-19 35（+7）
+2026-11-21 28 → 2026-12-20 35（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8b3581b0408e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9aed82fa5a2a` · [字段定义](../../DATASET.md)*

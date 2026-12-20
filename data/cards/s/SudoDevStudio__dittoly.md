@@ -45,12 +45,12 @@ Dittoly 是自托管的多应用流程编排平台：Super-Modules 连接应用�
 ```mermaid
 xychart-beta
     title "SudoDevStudio/dittoly 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
+    x-axis ["2026-12-14", "2026-12-20"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-19 4（+0）
+2026-12-14 4 → 2026-12-20 4（+0）
 
 
 ---

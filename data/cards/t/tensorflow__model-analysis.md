@@ -45,12 +45,12 @@ TensorFlow Model Analysis (TFMA) 是用于评估 TensorFlow 模型的 Python 库
 ```mermaid
 xychart-beta
     title "tensorflow/model-analysis 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-09", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
     y-axis "stars" 1270 --> 1273
     line [1271, 1272, 1272]
 ```
 
-2026-11-20 1,271 → 2026-12-19 1,272（+1）
+2026-11-21 1,271 → 2026-12-20 1,272（+1）
 
 
 ---

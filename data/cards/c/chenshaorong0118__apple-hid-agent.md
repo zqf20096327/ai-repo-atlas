@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenshaorong0118/apple-hid-agent 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 16 --> 66
-    line [20, 62]
+    title "chenshaorong0118/apple-hid-agent 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 16 --> 68
+    line [20, 62, 64]
 ```
 
-2026-12-18 20 → 2026-12-19 62（+42）
+2026-12-18 20 → 2026-12-20 64（+44）
 
 
 ---

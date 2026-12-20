@@ -41,6 +41,18 @@
 > L17: `flame-mcp` connects Claude to Autodesk Flame via a lightweight Python bridge. Type what you want to do in plain la
 > L30: **`src/flame_mcp/server.py`** — An MCP server that Claude launches. It exposes tools that Claude can call by name, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abrahamADSK/flame-mcp 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ed1ab5ee66d4` · [字段定义](../../DATASET.md)*

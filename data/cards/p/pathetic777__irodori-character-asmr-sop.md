@@ -41,6 +41,18 @@
 > L5: An open-source **Agent Skill & 7-Stage Engineering SOP** for synthesizing long-form (30–120+ min), character-faithfu
 > L24: Give your AI agent `SKILL.md` directly, or drop this folder into your agent's skills directory (for example `.agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pathetic777/irodori-character-asmr-sop 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 6 --> 13
+    line [7, 12]
+```
+
+2026-12-19 7 → 2026-12-20 12（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `34d99edf1547` · [字段定义](../../DATASET.md)*

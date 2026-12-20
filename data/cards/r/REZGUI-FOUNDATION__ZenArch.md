@@ -45,12 +45,12 @@ ZenArch 是一个本地 Web 指挥面板（cockpit），把分散在终端、任
 ```mermaid
 xychart-beta
     title "REZGUI-FOUNDATION/ZenArch 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-19 3（+0）
+2026-12-18 3 → 2026-12-20 3（+0）
 
 
 ---

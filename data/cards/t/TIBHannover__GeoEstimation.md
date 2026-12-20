@@ -46,12 +46,12 @@ ECCV 2018 论文《Geolocation Estimation of Photos using a Hierarchical Model a
 ```mermaid
 xychart-beta
     title "TIBHannover/GeoEstimation 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-29", "2026-12-13", "2026-12-17", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-29", "2026-12-13", "2026-12-17", "2026-12-20"]
     y-axis "stars" 158 --> 161
     line [159, 160, 159, 160, 160]
 ```
 
-2026-11-20 159 → 2026-12-19 160（+1）
+2026-11-21 159 → 2026-12-20 160（+1）
 
 
 ---

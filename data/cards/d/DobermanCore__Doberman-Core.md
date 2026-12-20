@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DobermanCore/Doberman-Core 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 239 --> 242
-    line [241, 240, 240]
+    title "DobermanCore/Doberman-Core 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 239 --> 241
+    line [240, 240]
 ```
 
-2026-11-20 241 → 2026-12-19 240（-1）
+2026-11-21 240 → 2026-12-20 240（+0）
 
 
 ---

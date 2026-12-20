@@ -44,12 +44,12 @@ Liveblocks 官方发布的 MCP server：把 Liveblocks REST API 的功能暴露�
 ```mermaid
 xychart-beta
     title "liveblocks/liveblocks-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-20 20 → 2026-12-19 20（+0）
+2026-11-21 20 → 2026-12-20 20（+0）
 
 
 ---

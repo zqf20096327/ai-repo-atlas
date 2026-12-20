@@ -44,13 +44,13 @@ promptolution 是一个专注于提示词优化阶段的模块化框架，面向
 
 ```mermaid
 xychart-beta
-    title "gepromptet/promptolution 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 159 --> 162
-    line [161, 160, 160]
+    title "gepromptet/promptolution 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 159 --> 161
+    line [160, 160]
 ```
 
-2026-11-20 161 → 2026-12-19 160（-1）
+2026-11-21 160 → 2026-12-20 160（+0）
 
 
 ---

@@ -45,12 +45,12 @@ DataRobot 官方维护的 Apache Airflow provider 包，提供 operators、senso
 ```mermaid
 xychart-beta
     title "datarobot/airflow-provider-datarobot 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-20 30 → 2026-12-19 30（+0）
+2026-11-21 30 → 2026-12-20 30（+0）
 
 
 ---

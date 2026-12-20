@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
-**面向 Go 开发者的多后端 LLM 统一接入库**
+**Go 开发者接入多 provider 的 LLM 统一接口库**
 
-Go 语言 AI 包，通过统一的 Provider 接口接入 20 余个模型后端。提供基于反射的工具调用、Go 结构体原生 JSON 序列化、流式输出、多模态输入（音频/图像/PDF/视频）、Realtime 双向会话、嵌入、批处理、转录、上下文缓存与模型发现等能力。附带基于线上服务实测的 scoreboard 功能矩阵，示例通过 go run 直接运行，需配置各家 API key。
+genai 是面向 Go 语言开发者的 LLM 接入库：以统一的 Provider 接口封装 20 余个后端（Anthropic、Gemini、OpenAI、DeepSeek、Ollama、llama.cpp 等），支持流式输出、工具调用、结构化 JSON 序列化、多模态输入输出、实时会话、嵌入、批处理与转录等能力，并提供基于实测的 provider 能力 scoreboard。库附带 txt_to_txt_sync、streaming、citations、websearch 等示例，通过 go run 命令可直接运行示例代码，使用前需设置对应 provider 的 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Go 语言 AI 包，通过统一的 Provider 接口接入 20 余个模型后端�
 
 ## 能力要点
 
-- 基于反射的工具调用与 Go 结构体 JSON 序列化，无需手写 JSON
-- 统一 Provider 接口覆盖 20+ 后端，含本地运行时 llamacpp 与 ollama
-- 支持流式输出、Realtime 双向会话、嵌入、批处理与上下文缓存
-- 基于线上实测生成各后端功能支持 scoreboard
+- 统一 Provider 接口覆盖 20+ 云端与本地后端，含 Go 结构体工具调用与 JSON 序列化
+- 支持流式输出、实时双向会话、嵌入、批任务与音频转录
+- 基于线上实测的 provider 能力 scoreboard 与 HTTP 层录制回放的 smoke testing
+- 将 Claude Code、Codex 等 CLI 编码 agent 作为 provider 子进程驱动
 
 ## 适用场景
 
-- 在 Go 项目中统一接入多家 LLM 后端
-- 实现带工具调用的 Agent 或结构化输出流程
-- 通过 llamacpp/ollama 后端在本地运行推理
-- 用批处理接口做离峰时段的大规模生成任务
+- 在 Go 项目中统一接入多家 LLM 服务并可切换后端
+- 让 LLM 通过 Go struct 定义直接调用本地工具函数
+- 本地开发时用 Ollama/llama.cpp 作后端运行推理与嵌入
 
 ## 场景标签
 
@@ -40,19 +39,20 @@ Go 语言 AI 包，通过统一的 Provider 接口接入 20 余个模型后端�
 
 > L3: The opinionated high performance professional-grade AI package for Go.
 > L13: The scoreboard lists what each provider and model supports, measured on live services.
+> L37: - **Coding agents as providers**: Drive the Claude Code, Codex, Pi, OpenCode, Antigravity and DeepSeek Harness
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "maruel/genai 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-12-09", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-09", "2026-12-20"]
     y-axis "stars" 32 --> 36
     line [33, 34, 35, 35]
 ```
 
-2026-11-20 33 → 2026-12-19 35（+2）
+2026-11-21 33 → 2026-12-20 35（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d037ec118394` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4dba9485ca48` · [字段定义](../../DATASET.md)*

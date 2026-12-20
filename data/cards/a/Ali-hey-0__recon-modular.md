@@ -44,13 +44,13 @@ OMNISCIENT V3 是一个 Bash 编写的侦察与对抗模拟框架，将子域名
 
 ```mermaid
 xychart-beta
-    title "Ali-hey-0/recon-modular 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "Ali-hey-0/recon-modular 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-11-20 18 → 2026-12-19 19（+1）
+2026-11-21 18 → 2026-12-20 19（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
-**为 AI 编码代理提供声明与实际改动核验的审计工具**
+**核验 AI 编码代理声明是否属实的审计与 MCP 工具**
 
-Xenon 以审计与 MCP 服务器两种形态运行：读取 Claude Code、Codex、DeepSeek Harness、Pi、OpenHands、SWE-agent 等代理的会话日志，与 Git 工作区对比，区分声明与实测改动，输出 matched/contradicted/out_of_scope 判定。机制上采用单一 LoopRuntime 内核、追加式账本、证据哈希链与确定性校验，不用 LLM 评审；默认只读且 fail-closed。需 Python 3.10–3.12 与 Node.js 20+，声明为 research beta，不可用于生产。
+Xenon 是一个可验证性工具层：当编码代理宣称完成任务后，它将代理的会话日志声明与 Git 工作区实际变更逐条比对，区分『已证实』『矛盾』『无法核验』。核心机制是 append-only 账本与哈希链、单一 LoopRuntime 内核、确定性 Policy/Finalizer（git push 与破坏性命令需人工批准、无审批通道时 fail-closed）。除独立 CLI 外，还以 MCP 服务器形式供 Claude Code 等代理调用，或作为 DeepSeek Harness 插件安装。声明处于 research beta，未在 SWE-bench 重新基准测试，README 明确提示勿用于生产。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Xenon 以审计与 MCP 服务器两种形态运行：读取 Claude Code、Codex�
 
 ## 能力要点
 
-- 审计外部代理日志：将声明与工作区实测改动对比并输出冲突清单
-- 以 MCP 服务器形式提供 xenon_verify/xenon_evidence/xenon_audit 等 5 个工具
-- 追加式账本+哈希链，同一账本前缀重放得到字节一致的投影
-- 确定性策略与审批控制副作用，git push 与破坏性命令需人工批准
+- 将代理声明与工作区实测变更比对，输出 matched/contradicted/out_of_scope 判定
+- append-only 账本 + 哈希链，支持按 ID 回放并产出逐字节一致的结果
+- 确定性策略层：git push、破坏性命令须人工批准，无审批通道时 fail-closed
+- 以 MCP 服务器（4 个核验工具）或 DeepSeek Harness 插件接入其他代理
 
 ## 适用场景
 
-- 核对编码代理声称的文件改动是否真实发生在工作区
-- 在代理回答前通过 MCP 校验文件变更
-- 需要可重放审计证据的代理工作流
+- 代理报告完成后，审计会话日志与 Git 工作区是否一致
+- 在 Claude Code / DeepSeek Harness 中挂载 MCP 工具，交付前核验文件改动
+- 要求代理只读、fail-closed 运行的安全敏感工作区
 
 ## 场景标签
 
- · 领域:AI 编码工具/代理基础设施
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L49: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
-> L85: xenon mcp-serve --workspace /path/to/repo --permission read-only
-> L209: Requires **Python 3.10–3.12** and **Node.js 20+** (the interactive UI is a TypeScript front-end; the wheel ships i
+> L12:  Your agent says it's done. Xenon checks.
+> L55: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
+> L91: xenon mcp-serve --workspace /path/to/repo --permission read-only
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xianyu-sheng/Xenon 星数(近 9 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20"]
     y-axis "stars" 54 --> 72
     line [55, 56, 55, 56, 57, 56, 70, 71, 71]
 ```
 
-2026-11-20 55 → 2026-12-19 71（+16）
+2026-11-21 55 → 2026-12-20 71（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d0f0110216f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2e50d9b7d423` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L23: Tell starfall what you want done. It opens the right app, works in it with your real pointer and keyboard, and tell
 > L27: **Your choice of AI.** Use your Claude plan through Claude Code, your ChatGPT plan through Codex, an API key, or a 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "isonlycoolie/starfall 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-19 4 → 2026-12-20 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c7f67858d044` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "unipds-engenharia-de-ia-aplicada/awesome-unipds-projects 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 261 --> 264
-    line [262, 263]
+    title "unipds-engenharia-de-ia-aplicada/awesome-unipds-projects 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 261 --> 265
+    line [262, 263, 264]
 ```
 
-2026-11-20 262 → 2026-12-19 263（+1）
+2026-11-21 262 → 2026-12-20 264（+2）
 
 
 ---

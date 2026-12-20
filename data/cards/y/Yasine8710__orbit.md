@@ -42,6 +42,18 @@ Rust 编写的桌面工具，用户在任意应用中选中文字后按快捷键
 > L55: 3. Double-click the Orbit icon next to the clock, open **AI provider**, and connect an AI:
 > L60: |**Ollama**|Ollama installed on your PC, no key|Free, works offline|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yasine8710/orbit 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 252 --> 264
+    line [253, 263]
+```
+
+2026-12-19 253 → 2026-12-20 263（+10）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ec1d6826c420` · [字段定义](../../DATASET.md)*

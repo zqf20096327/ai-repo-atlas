@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "anthropics/axt-verify 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-19"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "anthropics/axt-verify 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-07 10 → 2026-12-19 11（+1）
+2026-12-07 10 → 2026-12-20 12（+2）
 
 
 ---

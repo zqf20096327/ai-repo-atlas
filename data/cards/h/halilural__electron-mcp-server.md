@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "halilural/electron-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 70 --> 73
-    line [71, 72, 72]
+    title "halilural/electron-mcp-server 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 71 --> 73
+    line [72, 72]
 ```
 
-2026-11-20 71 → 2026-12-19 72（+1）
+2026-11-21 72 → 2026-12-20 72（+0）
 
 
 ---

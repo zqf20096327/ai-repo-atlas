@@ -2,9 +2,9 @@
 
 ⭐ 49 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NitpickCode/Nitpick) · 个人维护
 
-**开源 AI 代码审查工具：只报真实 bug 与安全问题的 PR 审查**
+**AI PR 审查工具：读取 diff 只报真实 bug 与安全问题**
 
-以 GitHub Action 与 CLI 两种形式运行的 AI 代码审查工具：读取 pull request diff，只标记真实 bug 与安全问题，不对风格、命名、格式发表评论。每次 PR 发一条汇总评论并随推送更新；发现问题则检查失败，无问题则批准。内置 fail-closed 机制（模型回复不可解析、diff 超 60,000 字符均不视为批准），并将 diff 中试图指示模型的文本作为高危发现上报。依赖外部 AI provider 的 API key，默认 Gemini。
+Nitpick 是面向 pull request 的 AI 代码审查工具，读取 diff 后仅标记真实 bug 与安全问题，不评论风格、命名或格式。以 GitHub Action 与 CLI（npx nitpick-cli）两种形态提供；审查以每 PR 一条评论呈现并随 push 更新，发现问题则使检查失败，无问题则批准，并支持 GitHub App 机器人身份发布。依赖外部 AI 提供商 API key，通过 OpenAI 兼容端点接入 Gemini/Groq/OpenRouter/Ollama；diff 超 60,000 字符截断且截断时永不批准，模型调用超时 120 秒。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Action 与 CLI（npx nitpick-cli）两种使用方式
-- 仅报真实 bug 与安全问题，不评论风格与格式
-- fail-closed：异常模型回复或超限 diff 一律不批准
-- diff 中的提示注入文本被报告为高危发现
+- GitHub Action 与 CLI 两种运行方式
+- 兼容 OpenAI 端点，支持 Gemini/Groq/OpenRouter/Ollama 提供商
+- diff 超 60,000 字符截断且截断时永不批准（fail closed）
+- 将 PR 内文本视为不可信数据，提示注入报告为高严重级发现
 
 ## 适用场景
 
-- 在 CI 中对每个 pull request 自动做 bug 与安全审查
-- 用 CLI 在 pre-push hook 中审查未提交或分支变更
-- 用自有 GitHub App 身份发布并批准审查
+- 在 GitHub PR 上自动审查并附带修复建议
+- 用 CLI 在 pre-push 钩子里检查未提交改动
+- 配合 fork 贡献流程用 pull_request_target 审查外部提交
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L11: Free, open-source AI code review for pull requests. Nitpick reads the diff and flags
-> L13: Use it as a GitHub Action or from the command line.
+> L98: |`ai-base-url`|`https://generativelanguage.googleapis.com/v1beta/openai`|Any OpenAI-compatible endpoint.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NitpickCode/Nitpick 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 39 --> 46
-    line [40, 45]
+    title "NitpickCode/Nitpick 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 39 --> 50
+    line [40, 45, 49]
 ```
 
-2026-12-18 40 → 2026-12-19 45（+5）
+2026-12-18 40 → 2026-12-20 49（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb8f85c89675` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a22c58200b13` · [字段定义](../../DATASET.md)*

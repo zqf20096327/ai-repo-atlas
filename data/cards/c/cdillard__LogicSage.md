@@ -45,12 +45,12 @@ SwiftUI 编写的 iOS/iPadOS/macOS/visionOS 应用，通过用户自备的 OpenA
 ```mermaid
 xychart-beta
     title "cdillard/LogicSage 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-20 56 → 2026-12-19 56（+0）
+2026-11-21 56 → 2026-12-20 56（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L9: It mines your own meetings, Slack, email, docs, and notes through whatever MCPs you have connected, drafts LinkedIn 
 > L47: **Does it work with Claude Cowork?** Yes, that is where it was built and where the first account runs it; also Clau
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harmix/open-stanley 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f9f629b41f84` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rebeccaeexu/Awesome-High-Dynamic-Range-Imaging 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 249 --> 251
     line [250, 250]
 ```
 
-2026-11-20 250 → 2026-12-19 250（+0）
+2026-11-21 250 → 2026-12-20 250（+0）
 
 
 ---

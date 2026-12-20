@@ -46,12 +46,12 @@ Python 库与 CLI：从原始 HTML 构建自定义 DOM 树，用 BFS 遍历并�
 ```mermaid
 xychart-beta
     title "carlosplanchon/betterhtmlchunking 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-20 57 → 2026-12-19 57（+0）
+2026-11-21 57 → 2026-12-20 57（+0）
 
 
 ---

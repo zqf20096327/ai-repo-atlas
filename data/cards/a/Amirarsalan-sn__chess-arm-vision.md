@@ -43,12 +43,12 @@ Dchess 是一个机器人国际象棋对弈系统，配合 Dobot Magician 机械
 ```mermaid
 xychart-beta
     title "Amirarsalan-sn/chess-arm-vision 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-20 12 → 2026-12-19 12（+0）
+2026-11-21 12 → 2026-12-20 12（+0）
 
 
 ---

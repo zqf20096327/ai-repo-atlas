@@ -46,12 +46,12 @@ Onde 是以 Rust crate 为核心的端侧推理库，支持 GGUF 与 UQFF 模型
 ```mermaid
 xychart-beta
     title "ondeinference/onde 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-20 31 → 2026-12-19 31（+0）
+2026-11-21 31 → 2026-12-20 31（+0）
 
 
 ---

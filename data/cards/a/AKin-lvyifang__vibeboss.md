@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AKin-lvyifang/vibeboss 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 44 --> 49
-    line [45, 48]
+    title "AKin-lvyifang/vibeboss 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 44 --> 52
+    line [45, 48, 51]
 ```
 
-2026-12-18 45 → 2026-12-19 48（+3）
+2026-12-18 45 → 2026-12-20 51（+6）
 
 
 ---

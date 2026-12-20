@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenweidaben/JLAIharnessos 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-19"]
+    title "chenweidaben/JLAIharnessos 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 7 --> 11
-    line [8, 10]
+    line [8, 10, 10]
 ```
 
-2026-10-18 8 → 2026-12-19 10（+2）
+2026-10-18 8 → 2026-12-20 10（+2）
 
 
 ---

@@ -40,6 +40,18 @@
 > L10: A classic beginner mistake is putting **domain renewals, website hosting, AI subscriptions, AND paid ads (Facebook/
 > L12: ### 🗺️ Quick Guide: The 3-Card Beginner Website Blueprint
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `86385d45a2d1` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "supabase-community/chatgpt-your-files 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
+    title "supabase-community/chatgpt-your-files 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 517 --> 520
-    line [519, 518, 518]
+    line [518, 519]
 ```
 
-2026-11-20 519 → 2026-12-19 518（-1）
+2026-11-21 518 → 2026-12-20 519（+1）
 
 
 ---

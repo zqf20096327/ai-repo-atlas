@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "milanglacier/Helix-Zellij-or-Tmux-AI-REPL-Workflow 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-20 47 → 2026-12-19 47（+0）
+2026-11-21 47 → 2026-12-20 47（+0）
 
 
 ---

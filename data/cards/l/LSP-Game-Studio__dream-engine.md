@@ -46,12 +46,12 @@ TypeScript 编写的 WebGPU 工具箱，用于风格化 3D 网页游戏，设计
 ```mermaid
 xychart-beta
     title "LSP-Game-Studio/dream-engine 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
+    x-axis ["2026-12-14", "2026-12-20"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-19 4（+0）
+2026-12-14 4 → 2026-12-20 4（+0）
 
 
 ---

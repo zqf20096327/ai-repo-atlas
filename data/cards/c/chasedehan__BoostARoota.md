@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chasedehan/BoostARoota 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "chasedehan/BoostARoota 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 229 --> 232
-    line [231, 230]
+    line [231, 230, 230]
 ```
 
-2026-11-20 231 → 2026-12-19 230（-1）
+2026-11-21 231 → 2026-12-20 230（-1）
 
 
 ---

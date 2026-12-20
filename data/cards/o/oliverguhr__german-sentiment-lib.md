@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oliverguhr/german-sentiment-lib 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-20 57 → 2026-12-19 57（+0）
+2026-11-21 57 → 2026-12-20 57（+0）
 
 
 ---

@@ -38,6 +38,18 @@
 > L3: > React client library for Feathery
 > L7: Use this library to embed and extend Feathery forms in your codebase
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "feathery-org/feathery-react 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-19 33 → 2026-12-20 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3f801b5587fc` · [字段定义](../../DATASET.md)*

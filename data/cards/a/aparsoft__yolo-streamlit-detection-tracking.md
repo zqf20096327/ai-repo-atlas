@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aparsoft/yolo-streamlit-detection-tracking 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-30", "2026-12-09", "2026-12-19"]
+    title "aparsoft/yolo-streamlit-detection-tracking 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-30", "2026-12-09", "2026-12-20"]
     y-axis "stars" 431 --> 435
-    line [433, 432, 433, 434, 434]
+    line [432, 433, 434, 434]
 ```
 
-2026-11-20 433 → 2026-12-19 434（+1）
+2026-11-21 432 → 2026-12-20 434（+2）
 
 
 ---

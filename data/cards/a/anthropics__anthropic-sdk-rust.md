@@ -44,13 +44,13 @@ Anthropic 官方维护的 Rust SDK（公共 beta，Apache 2.0 许可），使 Ru
 
 ```mermaid
 xychart-beta
-    title "anthropics/anthropic-sdk-rust 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 144 --> 189
-    line [147, 186]
+    title "anthropics/anthropic-sdk-rust 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 140 --> 224
+    line [147, 186, 217]
 ```
 
-2026-12-18 147 → 2026-12-19 186（+39）
+2026-12-18 147 → 2026-12-20 217（+70）
 
 
 ---

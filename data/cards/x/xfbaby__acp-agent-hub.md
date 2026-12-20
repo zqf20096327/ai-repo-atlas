@@ -46,12 +46,12 @@ Agent Client Protocol (ACP) 的开源多平台实现，为 vscode-acp 的 fork �
 ```mermaid
 xychart-beta
     title "xfbaby/acp-agent-hub 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
     y-axis "stars" 23 --> 27
     line [26, 24, 24]
 ```
 
-2026-11-20 26 → 2026-12-19 24（-2）
+2026-11-21 26 → 2026-12-20 24（-2）
 
 
 ---

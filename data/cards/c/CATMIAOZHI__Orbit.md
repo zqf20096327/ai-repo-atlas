@@ -42,6 +42,18 @@
 > L76: - **Flexible providers**: works with OpenAI, Claude, Gemini, DeepSeek, OpenRouter, Ollama Cloud, and custom endpoin
 > L107: 1. Download the latest APK from Releases. It needs Android 10 or later on an arm64 phone; 6 GB of RAM or more is r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CATMIAOZHI/Orbit 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5c2f2a1921d0` · [字段定义](../../DATASET.md)*

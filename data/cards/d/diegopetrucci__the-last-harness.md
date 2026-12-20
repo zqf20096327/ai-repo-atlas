@@ -45,12 +45,12 @@ TLH 是构建在 Pi 之上的开发工作流 harness，围绕 architect 主 agen
 ```mermaid
 xychart-beta
     title "diegopetrucci/the-last-harness 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-11-20 40 → 2026-12-19 39（-1）
+2026-11-21 40 → 2026-12-20 39（-1）
 
 
 ---

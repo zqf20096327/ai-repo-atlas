@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "commithillproxy/arturia-augmented-voices 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 86 --> 247
-    line [99, 234]
+    title "commithillproxy/arturia-augmented-voices 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 74 --> 383
+    line [99, 234, 358]
 ```
 
-2026-12-18 99 → 2026-12-19 234（+135）
+2026-12-18 99 → 2026-12-20 358（+259）
 
 
 ---

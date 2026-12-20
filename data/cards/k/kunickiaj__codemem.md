@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
-**给 OpenCode/Claude Code 等 AI 编码 agent 提供跨会话持久记忆**
+**为 OpenCode/Claude Code 等 AI 编码代理提供跨会话持久记忆**
 
-codemem 是面向编码 agent（OpenCode、Claude Code、Codex、Pi）的持久化记忆工具：捕获会话中的决策与仓库陷阱，存入本机 SQLite，通过 FTS5 BM25 词汇检索与 sqlite-vec 语义检索合并重排，并在后续提示中自动注入相关上下文。支持 P2P 跨机同步与团队共享、本地 Web 查看器、自托管 OAuth 保护的远程 MCP 端点。需 Node.js 24.15+；观察者处理使用用户配置的模型，可能产生费用；Intel Mac 仅保留词汇检索。
+codemem 为 OpenCode、Claude Code、Codex 与 Pi 编码代理提供跨会话、跨机器的持久化记忆：捕获决策、死路与仓库特有的坑，并通过混合检索（FTS5 BM25 词法 + sqlite-vec 语义）在后续提示中自动注入相关上下文。存储为本机 SQLite，支持 P2P 同步与团队共享；提供本地 Web 查看器与 MCP 远程接入。需 Node.js 24.15+；观察者处理使用用户配置的模型提供方，可能产生费用或消耗额度。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ codemem 是面向编码 agent（OpenCode、Claude Code、Codex、Pi）的持久�
 
 ## 能力要点
 
-- 自动上下文注入，无需手动检索
-- FTS5 BM25 + sqlite-vec 语义检索合并重排
-- OpenCode、Claude Code、Codex、Pi 共享一个项目级存储
-- 本地 SQLite 存储与内置 Web 查看器
+- 混合检索：FTS5 BM25 词法 + sqlite-vec 语义搜索合并重排序
+- 自动上下文注入，OpenCode 1/2 双代插件支持
+- 多代理共享同一项目级存储（OpenCode/Claude Code/Codex/Pi）
+- 本地 SQLite 存储与可选 P2P 同步、团队共享
 
 ## 适用场景
 
-- 让编码 agent 记住项目决策，新会话直接召回
-- 团队间共享项目经验与陷阱知识
-- 在多台机器间同步项目记忆
+- 让编码代理在新会话中自动回忆此前的架构决策
+- 在多台机器间同步项目的编码记忆
+- 与队友共享仓库中的踩坑与修复经验
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ codemem 是面向编码 agent（OpenCode、Claude Code、Codex、Pi）的持久�
 
 > L17: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and 
 > L22: - **Hybrid retrieval** — FTS5 BM25 lexical search + sqlite-vec semantic search, merged and re-ranked
-> L25: - **Multi-agent** — OpenCode, Claude Code, Codex, and pi share one project-scoped store
+> L24: - **Claude Code plugin support** — install from the codemem marketplace source
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kunickiaj/codemem 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20"]
     y-axis "stars" 81 --> 89
     line [82, 83, 84, 85, 86, 87, 88, 88]
 ```
 
-2026-11-20 82 → 2026-12-19 88（+6）
+2026-11-21 82 → 2026-12-20 88（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `557ff19a76d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `eadbd2b5d553` · [字段定义](../../DATASET.md)*

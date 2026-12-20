@@ -41,6 +41,18 @@ SmolSwarm 提供一套三阶段流程：用 Legion 在 HF Sandboxes 中以基座
 > L5: 1. **Collect demonstrations.** Legion runs the base model as a swarm in HF Sandboxes. Grade each agent with the task
 > L6: 2. **Self-distill the swarm.** Fine-tune the same base model with TRL on HF Jobs. Publish the checkpoint to the Hub 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/smol-swarm 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 14 --> 32
+    line [15, 31]
+```
+
+2026-12-19 15 → 2026-12-20 31（+16）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f108114d44c5` · [字段定义](../../DATASET.md)*

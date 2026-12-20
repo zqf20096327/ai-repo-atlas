@@ -1,10 +1,10 @@
 # gusnion/WaifuStudio
 
-⭐ 152 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护 · 中文 README
+⭐ 152 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护
 
-**动漫创作 AI 工作室：本地/私有云 GPU 生成图、角色、音频与短视频**
+**动漫创作工作室：本地/私有云 GPU 生成图像、角色、音视频**
 
-面向动漫内容创作者的开源一体化工作台，覆盖图像生成、重绘蒙版、原创角色（OC）制作、参考图编辑、音频与短视频生成、放大与时间线剪辑导出。底层按需启动本地 ComfyUI 引擎，或连接 Google Cloud/RunPod/Vast.ai 等自有云 GPU；画廊、角色与提示词数据全部保存在本机 SQLite，无账号与遥测。内置 Model Hub 可在应用内浏览 Civitai 与 Hugging Face 并按 VRAM 兼容标记一键安装模型；安装器自包含，不预装第三方模型权重，MIT 许可。
+面向成人创作者的开源动漫内容生成套件，覆盖图像生成、inpaint 蒙版绘制、OC 角色构建、参考图编辑、图生视频、语音与环境音生成、放大与时间线合成导出 MP4。基于 ComfyUI 引擎，支持本地 NVIDIA GPU 或接入 Google Cloud/RunPod/Vast.ai 私有云 GPU；内建 Model Hub 浏览 Civitai 与 Hugging Face 并按 VRAM 兼容性一键安装模型。画廊、角色与数据库全部存于本地 SQLite，无账号与遥测。MIT 许可，不预装第三方模型权重。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 图像/角色/编辑/音频/视频/放大/时间线一体化创作流程
-- 本地 GPU 或自有云 GPU（GCP/RunPod/Vast.ai/远程 ComfyUI）两种运行模式
-- 内置 Model Hub 浏览 Civitai/Hugging Face，带 VRAM 兼容标记与一键安装
-- CPU 本地 LLM 提示词助手，0 VRAM 占用；91k Danbooru 标签自动补全
+- 图像/角色/编辑/视频/音频/时间线全流程模块
+- 内建 Model Hub：Civitai 与 Hugging Face 搜索、VRAM 徽标、一键安装与分类管理
+- 本地优先：SQLite 画廊、无账号、无遥测，数据留在本机
+- 双模式运行：本地 NVIDIA GPU 或自接私有云 GPU（支持低 VRAM 与 macOS）
 
 ## 适用场景
 
-- 在本机生成动漫图像并管理角色设定与画廊
-- 用低配笔记本或 macOS 通过云 GPU 远程出图
-- 从生成素材组装音频、视频片段并导出 MP4 短片
+- 在本地 GPU 上生成动漫图像并管理角色与作品库
+- 笔记本或 macOS 通过私有云 GPU 远程运行生成流程
+- 从 Civitai/Hugging Face 按显存挑选并安装模型
+- 将生成的图像、视频与音频在时间线中合成导出 MP4
 
 ## 场景标签
 
@@ -38,20 +39,21 @@
 ## 证据(README 行号)
 
 > L5:  Open-source anime creation studio for images, characters, editing, audio and short video.
-> L20: - **Your PC or your own Cloud GPU:** run ComfyUI on demand on your local NVIDIA GPU, or connect your own private GP
+> L28: |**Image**|Generate with Anima 2.9B and SDXL / Illustrious / Pony checkpoints, prompt zones with 91k Danbooru tag a
+> L37: |**AI Prompt Assistant**|Optional local LLM running on CPU (0 VRAM used) to expand ideas into prompts or describe r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gusnion/WaifuStudio 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 148 --> 151
-    line [149, 150]
+    title "gusnion/WaifuStudio 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 148 --> 153
+    line [149, 150, 152]
 ```
 
-2026-12-18 149 → 2026-12-19 150（+1）
+2026-12-18 149 → 2026-12-20 152（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fac35bf711b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7413b234d22` · [字段定义](../../DATASET.md)*

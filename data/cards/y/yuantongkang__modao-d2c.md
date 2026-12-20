@@ -41,6 +41,18 @@
 > L5: `modao-d2c` 提供命令行与内置 MCP 服务（支持 `stdio` 和 `Streamable HTTP`）。通过墨刀分享链接和画板 ID，可将整板 PNG、JSX/CSS、图层树与设计规范导出到同一目录，供前端开发者核对
 > L170: `modao-d2c mcp` 内置标准 Model Context Protocol 服务，支持 `stdio`（默认）和 `Streamable HTTP` 两种传输方式，可在 Codex、Claude Code、Curso
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuantongkang/modao-d2c 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a6920d3862f0` · [字段定义](../../DATASET.md)*

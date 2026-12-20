@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vramcalculator/strata-gfx803 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 2 --> 11
-    line [3, 9, 10]
+    title "vramcalculator/strata-gfx803 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 15
+    line [3, 9, 10, 14]
 ```
 
-2026-12-14 3 → 2026-12-19 10（+7）
+2026-12-14 3 → 2026-12-20 14（+11）
 
 
 ---

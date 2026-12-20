@@ -42,6 +42,18 @@ Amem (Agent Memory) 是面向 AI 编码代理的本地记忆中枢：以单个 R
 > L7:  Pick up in Codex, Cursor, or Cline where you left off in Claude Code. Amem gives them one local memory layer over M
 > L20: - **One Rust binary.** The local workspace uses SQLite in WAL mode and a Markdown Wiki, without Docker, Postgres, N
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loyeruio/amem 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c4e3eb410f4c` · [字段定义](../../DATASET.md)*

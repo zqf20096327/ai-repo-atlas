@@ -46,12 +46,12 @@ AWS 官方 samples 出品的 Serverless RAG 示例应用：用户上传 PDF 后�
 ```mermaid
 xychart-beta
     title "aws-samples/serverless-pdf-chat 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
     y-axis "stars" 295 --> 298
     line [296, 297, 297]
 ```
 
-2026-11-20 296 → 2026-12-19 297（+1）
+2026-11-21 296 → 2026-12-20 297（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    title "dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 5 --> 48
-    line [8, 12, 38, 45]
+    line [8, 12, 38, 45, 45]
 ```
 
-2026-12-16 8 → 2026-12-19 45（+37）
+2026-12-16 8 → 2026-12-20 45（+37）
 
 
 ---

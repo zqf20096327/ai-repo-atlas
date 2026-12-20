@@ -45,12 +45,12 @@ Elastic 官方维护的 Python 客户端：以 Pandas 兼容的 DataFrame API �
 ```mermaid
 xychart-beta
     title "elastic/eland 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 692 --> 694
     line [693, 693]
 ```
 
-2026-11-20 693 → 2026-12-19 693（+0）
+2026-11-21 693 → 2026-12-20 693（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Portkey 官方 Node.js SDK，构建在 OpenAI SDK 之上，保持 OpenAI 方法�
 ```mermaid
 xychart-beta
     title "Portkey-AI/portkey-node-sdk 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
     y-axis "stars" 54 --> 57
     line [56, 55, 55]
 ```
 
-2026-11-20 56 → 2026-12-19 55（-1）
+2026-11-21 56 → 2026-12-20 55（-1）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "wendashi/awesome-3D-Generative-Models 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-19"]
-    y-axis "stars" 61 --> 66
-    line [62, 63, 64, 65, 65]
+    title "wendashi/awesome-3D-Generative-Models 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-20"]
+    y-axis "stars" 62 --> 66
+    line [63, 64, 65, 65]
 ```
 
-2026-11-20 62 → 2026-12-19 65（+3）
+2026-11-21 63 → 2026-12-20 65（+2）
 
 
 ---

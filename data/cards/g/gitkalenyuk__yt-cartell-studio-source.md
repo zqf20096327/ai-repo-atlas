@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gitkalenyuk/yt-cartell-studio-source 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-10", "2026-12-19"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10, 10]
+    title "gitkalenyuk/yt-cartell-studio-source 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-10", "2026-12-20"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10, 10]
 ```
 
-2026-11-07 7 → 2026-12-19 10（+3）
+2026-11-08 8 → 2026-12-20 10（+2）
 
 
 ---

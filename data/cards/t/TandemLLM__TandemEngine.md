@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
-**面向 DGX Spark 的本地推理引擎，以自草稿自校验加速 token 生成**
+**面向 DGX Spark 的本地推理引擎，经投机解码加速并提供 OpenAI 兼容 API**
 
-TandemLLM 的推理引擎（配套应用为 TandemApp），面向单台 NVIDIA DGX Spark。核心机制为投机解码：小型 drafter 猜测后续 token，大模型一遍校验，首个不一致处由模型自己补 token，保证输出与贪心解码文本一致（ulp 除外）。引擎以 OpenAI 兼容 API 供模型（Qwen3.8-27B、LFM2.5、Nemotron 系列、Ornith 等），提供 NVFP4 与多档 EXL3 量化 profile，脚本按 profile 下载权重、校验 sha256 并在 8000 端口启动。限制：一次只服务一个模型，部分模型的视觉塔未提供服务，个别 profile 未验证完整加载。
+TandemLLM 的推理引擎，面向单台 NVIDIA DGX Spark 设计：小起草模型猜测后续 token，大模型一次批量校验，输出与模型自身贪心解码一致（docs 记录 ulp 边界例外）。支持 NVFP4 与 EXL3 量化档位，内置 Sha256 权重校验与 profile 一键下载脚本，经 /v1/completions 提供 OpenAI 兼容接口。自带应用层 TandemApp（聊天/模型/集群管理）处于 beta。基准测试均基于该引擎发布页与 Hugging Face 权重卡。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TandemLLM 的推理引擎（配套应用为 TandemApp），面向单台 NVIDIA D
 
 ## 能力要点
 
-- 投机解码：drafter 起草、大模型一遍校验，输出与贪心解码一致
-- 提供 NVFP4 与 EXL3 多档量化 profile，附 KL 与速度表
-- OpenAI 兼容 API（/v1/completions），按 profile 一键下载并校验权重
-- 每个 release 附基准报告，可用一条命令为自己的 GPU 生成同页
+- 小起草模型猜测、大模型单次批量校验的投机解码机制
+- NVFP4 与多档 EXL3 量化 profile，附 KL/BF16 与速度表
+- use-profile.sh 脚本完成下载、sha256 校验并启动 8000 端口服务
+- /v1/completions 提供 OpenAI 兼容接口，基准报告可自测生成
 
 ## 适用场景
 
-- 在 DGX Spark 上自托管大模型并通过 OpenAI 兼容 API 接入应用
-- 在有限显存内选择合适的 EXL3/NVFP4 量化档位运行模型
-- 为本地部署测速并生成可复现的基准报告
+- 在 DGX Spark 上自托管大模型推理服务
+- 按显存/磁盘预算选择量化档位跑 27B–122B 级模型
+- 对齐 OpenAI API 的本地推理接入
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ TandemLLM 的推理引擎（配套应用为 TandemApp），面向单台 NVIDIA D
 ```mermaid
 xychart-beta
     title "TandemLLM/TandemEngine 星数(近 13 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20"]
     y-axis "stars" 80 --> 106
     line [82, 84, 85, 86, 87, 90, 94, 97, 99, 101, 103, 104, 104]
 ```
 
-2026-11-20 82 → 2026-12-19 104（+22）
+2026-11-21 82 → 2026-12-20 104（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `dcafbc800ff4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `192c82bf8ac6` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Stanford snap 组维护的大规模半结构化检索基准：覆盖 Amazon 产�
 
 ```mermaid
 xychart-beta
-    title "snap-stanford/stark 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 337 --> 340
-    line [338, 339, 339]
+    title "snap-stanford/stark 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 338 --> 340
+    line [339, 339]
 ```
 
-2026-11-20 338 → 2026-12-19 339（+1）
+2026-11-21 339 → 2026-12-20 339（+0）
 
 
 ---

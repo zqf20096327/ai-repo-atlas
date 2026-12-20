@@ -43,13 +43,13 @@ Python tkinter 桌面 GUI 工具，通过 ADB 连接已 Root 的 BlueStacks 5 �
 
 ```mermaid
 xychart-beta
-    title "ArturPen/angry-birds-transformers-farmer 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-05", "2026-12-07", "2026-12-19"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 29]
+    title "ArturPen/angry-birds-transformers-farmer 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-05", "2026-12-07", "2026-12-20"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29, 29]
 ```
 
-2026-11-20 26 → 2026-12-19 29（+3）
+2026-11-21 27 → 2026-12-20 29（+2）
 
 
 ---

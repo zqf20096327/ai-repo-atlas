@@ -40,6 +40,18 @@
 > L13: **Poks** are AI agents you host yourself. Each one has a name, a face and a job. You ask the crew something, the ri
 > L15: Bring your own model: any OpenAI-compatible provider, local or hosted. Add a second one and it takes over when the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-pokko/open-pokko 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-19 3 → 2026-12-20 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b781bb29455e` · [字段定义](../../DATASET.md)*

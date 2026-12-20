@@ -2,9 +2,9 @@
 
 ⭐ 55 · Kotlin · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
-**本地 mock 服务器：测试 LLM/agent 客户端的 SSE/NDJSON 流式响应**
+**为开发者提供 LLM/Agent API 的本地 mock 服务器测试方案**
 
-Mokksy 是带真实 SSE/NDJSON 流式的 mock HTTP 服务器，核心为单个独立 Rust 二进制，测试时真实 provider SDK 指向 mock 端点，薄客户端通过管理 API 注册 stub。支持 OpenAI、Anthropic、Gemini、Ollama、A2A、MCP 六类 API 的聊天、流式、工具调用、embeddings 等特性；提供 Java/Kotlin/TypeScript/Python 客户端与 pytest 插件，含请求日志、测试隔离 scope、请求 journal 与 OpenAPI 管理接口。管理 API 无认证，需置于可信网络。
+Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock HTTP 服务器，用于测试 LLM 与 Agent 客户端。核心是一个独立的 Rust 二进制 mock 引擎，通过 admin API 注册 stub，被测的真实 provider SDK 直接与其对话；提供 Java、Kotlin（多平台）、TypeScript、Python 客户端与 pytest 插件，支持测试隔离 scope、请求日志/请求校验（journal）与 plain HTTP stub。支持 OpenAI、Anthropic、Gemini、Ollama、A2A、MCP 六类 API；服务器以 jar 内嵌二进制、Homebrew、Releases 归档或 cargo 源码构建等方式分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mokksy 是带真实 SSE/NDJSON 流式的 mock HTTP 服务器，核心为单个�
 
 ## 能力要点
 
-- 单个独立 Rust 二进制承载 mock 引擎，多语言薄客户端注册 stub
-- 支持 OpenAI/Anthropic/Gemini/Ollama/A2A/MCP 的同步与 SSE/NDJSON 流式响应
-- 测试隔离 scope、请求 journal 与未匹配请求检查
-- Python pytest 插件与 TypeScript/Java/Kotlin 客户端
+- 独立 Rust 二进制 mock 引擎，支持真实 SSE/NDJSON 流式响应
+- Java/Kotlin/TypeScript/Python 四种客户端，Python 含 pytest 插件
+- 支持测试隔离 scope 与请求日志、matchCount/requests 校验
+- 支持 OpenAI、Anthropic、Gemini、Ollama、A2A、MCP
 
 ## 适用场景
 
-- 在 CI 中离线测试调用 OpenAI/Anthropic 等 SDK 的代码
-- 验证 agent 客户端对 SSE 流式与工具调用消息的处理
-- 对被测服务做延迟、截断 JSON 等异常响应的负向测试
+- 本地测试 LangChain4j 等客户端的 OpenAI/Gemini 集成
+- 为 LLM/Agent 集成编写含流式输出的单元测试
+- 用 plain HTTP stub 测试非 LLM 的 HTTP 端点
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ Mokksy 是带真实 SSE/NDJSON 流式的 mock HTTP 服务器，核心为单个�
 ## 证据(README 行号)
 
 > L19: Mokksy is a mock HTTP server with true response streaming and Server-Sent Events (SSE),
-> L21: the mocks; thin Java, Kotlin, TypeScript and Python clients register stubs, and the real provider SDK under test ta
-> L27: ## Supported APIs
+> L20: built for testing LLM and agent clients where WireMock-style mocks fall short. One standalone Rust binary serves
+> L49: The mock engine is a single standalone Rust binary, `mokksy`. Tests in any language
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mokksy/mokksy 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-20"]
     y-axis "stars" 52 --> 56
     line [53, 55, 55]
 ```
 
-2026-12-12 53 → 2026-12-19 55（+2）
+2026-12-12 53 → 2026-12-20 55（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9ba769cc2506` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2f6779e69001` · [字段定义](../../DATASET.md)*

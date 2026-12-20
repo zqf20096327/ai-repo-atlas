@@ -1,16 +1,16 @@
 # helios-base/librcsc
 
-⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/helios-base/librcsc) · 个人维护
+⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/helios-base/librcsc) · 组织维护
 
-**RoboCup 2D 仿真足球队开发基础 C++ 库**
+**给 RoboCup 2D 仿真足球队开发者提供的基础 C++ 库**
 
-为 RoboCup 足球仿真（2D）开发仿真球队及相关工具的基础库，兼容 rcssserver-18。以 C++17 编写，通过 CMake 构建安装到 ~/.local，提供头文件、库文件及 rcg2txt 等工具，支持以 find_package 方式被其他 CMake 项目引用。依赖 Boost（仅头文件）、CMake 3.16+；zlib、libdeflate、CppUnit 为可选项。采用 LGPL v3 许可。
+面向 RoboCup Soccer Simulation 的基础开发库，用于构建仿真足球队及相关工具（如 rcg2txt），兼容 rcssserver-18。提供客户端与服务器通信、比赛日志读写等基础能力，以 C++20 编写，通过 CMake 或 Autotools 从源码构建安装，默认装入 ~/.local；依赖 Boost（仅头文件）、zlib/libdeflate 为可选。LGPL v3 许可，附两篇相关论文引用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,37 @@
 
 ## 能力要点
 
-- 兼容 rcssserver-18 的球队开发基础库
-- CMake 构建流程并提供 cmake-helper.sh 辅助脚本
-- 附带 rcg2txt 等工具处理比赛日志
-- 可被 CMake 项目以 CONFIG 方式引用
+- 与 rcssserver-18 配合的仿真足球队基础库
+- 附带工具（如 rcg2txt）与 gzipped 比赛日志读写
+- CMake 项目可经 find_package 直接链接 librcsc::rcsc
 
 ## 适用场景
 
-- 开发参加 RoboCup 2D 仿真组的球队程序
-- 编写读取/转换比赛日志（game log）的工具
-- 基于该库构建 RoboCup 仿真相关的教学与研究项目
+- 为 RoboCup 2D 仿真比赛开发自己的球队程序
+- 解析和转换 RoboCup 仿真比赛日志文件
+- 基于 HELIOS Base 源码进行多智能体研究实验
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: librcsc is a basic library to develop a simulated soccer team and related tools for the RoboCup Soccer Simulation.
-> L6: All programs can work with rcssserver-18.
+> L13: - A C++20 compiler (GCC or Clang). The programs using librcsc also have to be compiled with C++20.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "helios-base/librcsc 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-20 31 → 2026-12-19 31（+0）
+2026-11-21 31 → 2026-12-20 31（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `c2096da476ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `07cd5ef3af66` · [字段定义](../../DATASET.md)*

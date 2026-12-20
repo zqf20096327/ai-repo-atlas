@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "carbongotfound/altitude 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 0 --> 75
-    line [3, 65, 69]
+    title "carbongotfound/altitude 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 0 --> 81
+    line [3, 65, 69, 74]
 ```
 
-2026-12-17 3 → 2026-12-19 69（+66）
+2026-12-17 3 → 2026-12-20 74（+71）
 
 
 ---

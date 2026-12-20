@@ -45,13 +45,13 @@ Audio Imperia Talos Vol 1 的 Windows 参考页面：记录电影铜管采样库
 
 ```mermaid
 xychart-beta
-    title "tendaikuznetsov/audio-imperia-talos-vol-1 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 84 --> 243
-    line [97, 230]
+    title "tendaikuznetsov/audio-imperia-talos-vol-1 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 71 --> 384
+    line [97, 230, 358]
 ```
 
-2026-12-18 97 → 2026-12-19 230（+133）
+2026-12-18 97 → 2026-12-20 358（+261）
 
 
 ---

@@ -45,12 +45,12 @@ Robot Framework 的 Agent 扩展库：测试步骤用自然语言编写，由 LL
 ```mermaid
 xychart-beta
     title "aidriventesting/robotframework-agent 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-20 19 → 2026-12-19 19（+0）
+2026-11-21 19 → 2026-12-20 19（+0）
 
 
 ---

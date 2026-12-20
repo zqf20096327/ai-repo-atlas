@@ -41,6 +41,18 @@
 > L20: EasyIdea 是给研究生和科研人员用的桌面应用，有 Windows 版和 macOS 版。在里面新建一个课题，就是在你电脑上建一个文件夹：代码、LaTeX 或 Word 稿件、参考文献 PDF、图表和幻灯片都存在这里。灵感、编
 > L22: 模型可以用你自己的 API Key（OpenAI、Anthropic、Google Gemini、DeepSeek、本地的 Ollama，或任何 OpenAI 兼容接口），也可以注册 EasyIdea 账号，直接用我们提供的模型服
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HoneyMeta/EasyIdea 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `850124a4bfbe` · [字段定义](../../DATASET.md)*

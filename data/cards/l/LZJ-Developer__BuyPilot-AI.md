@@ -46,13 +46,13 @@ ByteDance AI Challenge 参赛项目，面向终端购物用户的对话式导购
 
 ```mermaid
 xychart-beta
-    title "LZJ-Developer/BuyPilot-AI 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-09", "2026-12-19"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "LZJ-Developer/BuyPilot-AI 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    y-axis "stars" 27 --> 30
+    line [28, 29, 29]
 ```
 
-2026-11-20 27 → 2026-12-19 29（+2）
+2026-11-21 28 → 2026-12-20 29（+1）
 
 
 ---

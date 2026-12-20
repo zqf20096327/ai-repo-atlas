@@ -45,13 +45,13 @@ SurfSLAM 论文的立体视觉训练与推理代码：用仿真数据加自监�
 
 ```mermaid
 xychart-beta
-    title "umfieldrobotics/SurfSLAM_Stereo 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "umfieldrobotics/SurfSLAM_Stereo 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-20 16 → 2026-12-19 17（+1）
+2026-11-21 16 → 2026-12-20 17（+1）
 
 
 ---

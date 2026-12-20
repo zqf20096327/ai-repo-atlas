@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "parsa-alikhani/bank-marketing-campaign-optimization 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-04", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 7, 6, 6]
+    title "parsa-alikhani/bank-marketing-campaign-optimization 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-04", "2026-12-16", "2026-12-20"]
+    y-axis "stars" 4 --> 8
+    line [5, 7, 6, 6]
 ```
 
-2026-11-20 4 → 2026-12-19 6（+2）
+2026-11-21 5 → 2026-12-20 6（+1）
 
 
 ---

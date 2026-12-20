@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/voice-sandwich-demo 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-05", "2026-12-19"]
-    y-axis "stars" 141 --> 145
-    line [142, 143, 144, 144]
+    title "langchain-ai/voice-sandwich-demo 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
+    y-axis "stars" 142 --> 145
+    line [143, 144, 144]
 ```
 
-2026-11-20 142 → 2026-12-19 144（+2）
+2026-11-21 143 → 2026-12-20 144（+1）
 
 
 ---

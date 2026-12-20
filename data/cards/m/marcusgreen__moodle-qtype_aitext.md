@@ -44,13 +44,13 @@ Moodle 4.5+ 的自由文本问答题型，将学生答案提交给外部 LLM（�
 
 ```mermaid
 xychart-beta
-    title "marcusgreen/moodle-qtype_aitext 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-07", "2026-12-19"]
+    title "marcusgreen/moodle-qtype_aitext 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-07", "2026-12-19", "2026-12-20"]
     y-axis "stars" 31 --> 34
-    line [33, 32, 33]
+    line [33, 32, 33, 33]
 ```
 
-2026-11-20 33 → 2026-12-19 33（+0）
+2026-11-21 33 → 2026-12-20 33（+0）
 
 
 ---

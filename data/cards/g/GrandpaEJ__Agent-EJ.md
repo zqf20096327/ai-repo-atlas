@@ -42,6 +42,18 @@
 > L109: ### Use the APK/DEX tools directly — no AI required
 > L76: ### Autonomous AI Orchestration
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GrandpaEJ/Agent-EJ 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `7250004b99f0` · [字段定义](../../DATASET.md)*

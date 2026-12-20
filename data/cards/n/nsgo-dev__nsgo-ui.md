@@ -41,6 +41,18 @@ Vercel UI SDK 的 NSGo 移植版，提供无样式（headless）UI 组件、可�
 > L23: Install an `agent.Bridge` in your root component, then compose screens from `pkg/nsgoui` wrappers or unstyled headl
 > L37: - Agent skill: task router and conventions for AI coding agents, with focused references under `skills/nsgo-ui/refe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nsgo-dev/nsgo-ui 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-19 5 → 2026-12-20 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9935c72aaff4` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Salesforce AI Research 发布的 XGen 模型族（7B 参数）官方研究版本
 
 ```mermaid
 xychart-beta
-    title "salesforce/xgen 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 725 --> 729
-    line [728, 726, 726]
+    title "salesforce/xgen 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 725 --> 727
+    line [726, 726]
 ```
 
-2026-11-20 728 → 2026-12-19 726（-2）
+2026-11-21 726 → 2026-12-20 726（+0）
 
 
 ---

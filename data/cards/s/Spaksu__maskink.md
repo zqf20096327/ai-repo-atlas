@@ -46,12 +46,12 @@ Maskink 用 95 条内置规则（regex、key=value、字典）把日志、bash/P
 ```mermaid
 xychart-beta
     title "Spaksu/maskink 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-20 3 → 2026-12-19 3（+0）
+2026-11-21 3 → 2026-12-20 3（+0）
 
 
 ---

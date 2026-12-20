@@ -45,13 +45,13 @@ MoreL AI 发布的线性时间语言模型架构研究仓库：在半数层用 d
 
 ```mermaid
 xychart-beta
-    title "morel-ai-lab/morel-flash 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 10 --> 47
-    line [13, 44]
+    title "morel-ai-lab/morel-flash 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 84
+    line [13, 44, 78]
 ```
 
-2026-12-18 13 → 2026-12-19 44（+31）
+2026-12-18 13 → 2026-12-20 78（+65）
 
 
 ---

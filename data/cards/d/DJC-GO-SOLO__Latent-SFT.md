@@ -1,16 +1,16 @@
 # DJC-GO-SOLO/Latent-SFT
 
-⭐ 62 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/DJC-GO-SOLO/Latent-SFT) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/DJC-GO-SOLO/Latent-SFT) · 个人维护
 
-**教 LLM 在词表空间潜链中推理的两阶段训练框架**
+**Latent-SFT 论文官方实现：词表空间潜链推理训练流程**
 
-论文 Latent-SFT 的官方实现，面向研究者的训练框架：将潜推理建模为词表空间的叠加链，每个潜 token 表示为词表上的概率分布。两阶段流程——Stage 1 用编码器-解码器把显式 CoT 蒸馏为 top-k 词表叠加的潜链，Stage 2 丢弃编码器，用 CE 与 KL 目标加可选 Gumbel-Softmax 扰动训练模型自主生成潜链。提供 LoRA 合并与评估脚本，默认 top-k 叠加以兼容后续 Latent-GRPO 训练，数据格式与固定 schema 强耦合。
+提供 Latent-SFT 两阶段框架的完整训练管线：第一阶段用 encoder-decoder 将显式 CoT 轨迹压缩为词表空间的 top-k 叠加潜链（分 encoder、decoder、联合三步训练），随后生成潜标签软标签并合并 LoRA 权重；第二阶段以 CE+KL 目标训练模型自主生成潜链，支持 Gumbel-Softmax 扰动。附 GSM8k/Math500 等任务配置与 Hugging Face 数据下载说明。面向复现论文或研究潜推理方法的研究者，需 Python 3.12、PyTorch 与 DeepSpeed 环境。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 潜 token 约束在词表嵌入空间（top-k 词法叠加）
-- 两阶段训练：潜链蒸馏 + 自主潜推理（CE/KL 目标）
-- 潜软标签生成、LoRA 合并与评估脚本
-- 可选 Gumbel-Softmax 随机扰动增强泛化
+- 两阶段训练管线：潜链蒸馏 + 自主潜推理训练（CE+KL 损失）
+- top-k 词表叠加表示潜 token，默认与 Latent-GRPO 兼容
+- 提供 compression_rate 与 topk_interpolation 等关键参数说明
+- 配套 Hugging Face 数据集与 GSM8k/Math500 任务脚本
 
 ## 适用场景
 
-- 复现论文在 GSM8K/MATH 等任务上的潜推理训练
-- 在自有 CoT 数据上训练压缩式潜推理模型
-- 为后续 Latent-GRPO 强化学习阶段准备潜链模型
+- 复现 Latent-SFT 论文的数学推理实验
+- 研究词表空间潜推理与 CoT 压缩方法
+- 在自己数据上蒸馏压缩推理链做 SFT
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L10:  Official implementation of Latent-SFT, a two-stage framework for teaching LLMs to reason in vocabulary-space laten
-> L16: - **Code release**: This repository provides the training, latent soft-label generation, LoRA merging, and evaluati
+> L29: - **Latent-Vocab**: Constrains latent states to the vocabulary embedding space through top-k lexical superposition.
+> L106: Latent-SFT follows the paper's two-stage procedure:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DJC-GO-SOLO/Latent-SFT 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-20 62 → 2026-12-19 62（+0）
+2026-11-21 62 → 2026-12-20 62（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7ff00929661d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4038763fa78c` · [字段定义](../../DATASET.md)*

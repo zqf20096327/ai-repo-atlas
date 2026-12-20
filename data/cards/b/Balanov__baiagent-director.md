@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Balanov/baiagent-director 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-30", "2026-12-19"]
-    y-axis "stars" 16 --> 24
-    line [23, 18, 17, 17]
+    title "Balanov/baiagent-director 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-30", "2026-12-20"]
+    y-axis "stars" 16 --> 19
+    line [18, 17, 17]
 ```
 
-2026-11-20 23 → 2026-12-19 17（-6）
+2026-11-21 18 → 2026-12-20 17（-1）
 
 
 ---

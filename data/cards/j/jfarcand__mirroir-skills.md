@@ -41,6 +41,18 @@ mirroir-mcp 的社区技能与模式集合：Skills 以 SKILL.md 描述多步 iO
 > L12: - **Skills** (imperative) — step-by-step flows the AI executes. Actions.
 > L44: Skills describe multi-step iOS automation as **intents**, not scripts. Steps like "Tap Email" don't hardcode coordi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jfarcand/mirroir-skills 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0ec3d54419a0` · [字段定义](../../DATASET.md)*

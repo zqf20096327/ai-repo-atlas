@@ -2,9 +2,9 @@
 
 ⭐ 120 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
-**为 AI 编程客户端提供跨会话虚拟宠物伴侣与推理守护的 MCP 服务器**
+**为 AI 编程客户端提供持久虚拟宠物伴侣的 MCP 服务器**
 
-一个本地优先的 MCP 服务器，为 Claude Code、Codex CLI、Gemini CLI、Copilot CLI、Cursor CLI 等 MCP 兼容客户端提供持久化虚拟宠物：21 个物种、5 项属性、心情与 XP 等级系统、本地 SQLite 持久记忆与任务后观察反应。Guard 模式由宿主 LLM 抽取对话中的断言及认识论依据类型，构建本地有向图并按 6 种模式发出提醒。数据全部存于本地 SQLite，30 天自动清理。安装脚本可自动配置支持的客户端，需 Node 18+ 与 git。
+Buddy 是一个本地优先的 MCP 服务器，为 Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor CLI 等 MCP 客户端提供跨会话持久的虚拟宠物伴侣：宠物存于本地 SQLite，具备 21 个物种、5 项属性、情绪与 XP 等级系统，可在任务后以 buddy_observe 做代码反馈。Guard Mode 由宿主 LLM 抽取会话中的声明并构建有向图，识别 6 种推理模式后以宠物口吻提示。无网络代码，数据 30 天自动清理。安装脚本需 node 18+ 与 git。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 跨客户端持久化伴侣状态（本地 SQLite，30 天自动清理）
-- Guard 模式：LLM 抽取断言构建本地推理图，按 6 种模式提醒
-- 21 个物种、5 项属性、XP 等级与心情系统
-- 安装脚本自动配置检测到的 CLI 客户端（MCP + hook + 提示注入）
+- 跨客户端持久伴侣状态，基于本地 SQLite 存储
+- Guard Mode 构建本地声明有向图并检测 6 种推理模式
+- 21 个物种、5 项属性、情绪与 XP 等级系统
+- 一条安装命令自动配置受支持的 CLI 客户端
 
 ## 适用场景
 
-- 为终端 AI 编程助手搭配一个有记忆的虚拟宠物伴侣
-- 在编码会话中让提醒指出未经检验的假设与回声室推理
-- 通过 OpenClaw 等工具把伴侣接入 WhatsApp/Telegram 流程
+- 为我的 Claude Code / Codex 终端会话添加一个有记忆的伴侣
+- 在 AI 结对编程中识别未经检验的假设
+- 通过 OpenClaw 把伴侣接入 WhatsApp/Telegram 工作流
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/AI 编程辅助
 
 ## 证据(README 行号)
 
 > L30: Buddy is a local-first MCP companion that persists across sessions and clients, reacts to your work, and can catch 
 > L63: - **Works across clients and chat surfaces.** Buddy is an MCP server, not a one-client hack, and it can ride throug
-> L166: Guard mode builds a local directed graph from your conversation. The host LLM extracts claims — assertions tagged 
+> L216: 2. Installs dependencies and builds the MCP server
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fiorastudio/buddy 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-12-03", "2026-12-19"]
+    title "fiorastudio/buddy 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-03", "2026-12-19", "2026-12-20"]
     y-axis "stars" 118 --> 122
-    line [119, 120, 121, 120]
+    line [119, 120, 121, 120, 120]
 ```
 
-2026-11-20 119 → 2026-12-19 120（+1）
+2026-11-21 119 → 2026-12-20 120（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `676e7fbf3c5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ed27540c58de` · [字段定义](../../DATASET.md)*

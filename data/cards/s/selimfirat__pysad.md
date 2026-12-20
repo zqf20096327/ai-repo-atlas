@@ -2,9 +2,9 @@
 
 ⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
 
-**Python 流式异常检测库：逐点在线打分与告警**
+**Python 流式异常检测库：单遍实时评分数据流异常点**
 
-针对实时遥测、日志、交易与时序数据的流式异常检测库，提供 50+ 多元/单变量在线检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等），每个数据点到达时即时学习并打分，内存有界。通过 conformal/SPOT 等校准器将分数映射到 [0,1] 并生成二值告警，内置 10 种漂移监控与 prequential 评估工具，可用 `|` 组合预处理、检测、校准流水线，并提供 PyOD/River/scikit-learn/CapyMoa 适配器。核心检测器纯 NumPy/SciPy 实现，无需 JVM。
+PySAD 是面向实时遥测、日志、交易与时序数据的流式异常检测 Python 库，提供 50+ 在线单变量/多变量检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等），每点单遍评分与学习，内存有界。通过 Conformal/SPOT 校准器将原始分数映射为概率以产生告警，支持漂移自适应、DrainLogParser 日志解析、特征归因解释与 prequential 评估。核心为纯 Python/NumPy，可选 Rust 内核加速；另提供 pysad-live CLI、Web 仪表盘与 WebAssembly Playground。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 50+ 在线多变量/单变量检测器，逐点 fit/score 接口（fit_score_partial）
-- Conformal/SPOT 概率校准与阈值过滤器生成统一量纲告警
-- 10 种概念漂移监控与漂移自适应检测器
-- prequential 评估与流重放工具（Kafka/CSV/Pandas/Polars 接入）
+- 50+ 在线检测器与单遍（one-pass）评分-学习流水线
+- Conformal/SPOT 概率校准将原始分数转为可告警阈值
+- DrainLogParser 在线解析日志并检测异常序列
+- 可选 Rust 内核（pip install "pysad[kernels]"）与 WASM 包
 
 ## 适用场景
 
-- 对航天遥测、服务器日志流做逐点实时异常打分
-- 交易系统亚毫秒级欺诈检测并解释告警特征
-- 物联网多传感器流中处理概念漂移的在线检测
-- 在 ODDS/NAB 等公开数据集上做流式检测器基准评测
+- 对航天器遥测、工业传感器数据做实时异常检测
+- 对交易流做亚毫秒级欺诈评分并解释告警特征
+- 在线解析服务器日志检测异常序列（AIOps）
+- 对网络流量包流或图边流做入侵检测
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7:  Streaming anomaly detection in Python for real-time telemetry, logs, transactions, and time series.
-> L8:  PySAD scores and learns from each point as it arrives with bounded memory, calibrated alerts, drift handling, and p
-> L160: Batch detectors train on a fixed dataset. Streaming detectors update as points arrive, without waiting for a compl
+> L43: pip install pysad             # pure Python / NumPy core (zero JVM)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "selimfirat/pysad 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-20"]
     y-axis "stars" 320 --> 329
     line [321, 322, 323, 325, 326, 327, 328, 328]
 ```
 
-2026-11-20 321 → 2026-12-19 328（+7）
+2026-11-21 321 → 2026-12-20 328（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `8d30a774f83f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8f34606954f9` · [字段定义](../../DATASET.md)*

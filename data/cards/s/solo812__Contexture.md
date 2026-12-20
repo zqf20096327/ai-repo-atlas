@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "solo812/Contexture 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 5 --> 8
-    line [6, 7]
+    title "solo812/Contexture 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-18 6 → 2026-12-19 7（+1）
+2026-12-18 6 → 2026-12-20 8（+2）
 
 
 ---

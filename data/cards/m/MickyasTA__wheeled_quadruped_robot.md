@@ -40,6 +40,18 @@
 > L5: The robot stands pitched up, balancing segway-style on its two rear wheels. Using massively parallel simulation in *
 > L45: This project trains a **wheeled quadruped**, a four-legged robot whose rear feet are driven wheels, to **balance an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MickyasTA/wheeled_quadruped_robot 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a57c3914fdd0` · [字段定义](../../DATASET.md)*

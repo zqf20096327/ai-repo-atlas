@@ -45,13 +45,13 @@ abess 实现 Adaptive Best Subset Selection 通用算法框架，在稀疏建模
 
 ```mermaid
 xychart-beta
-    title "abess-team/abess 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-04", "2026-12-19"]
-    y-axis "stars" 465 --> 470
-    line [469, 467, 466, 466]
+    title "abess-team/abess 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
+    y-axis "stars" 465 --> 468
+    line [467, 466, 466]
 ```
 
-2026-11-20 469 → 2026-12-19 466（-3）
+2026-11-21 467 → 2026-12-20 466（-1）
 
 
 ---

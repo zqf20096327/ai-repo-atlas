@@ -45,13 +45,13 @@ Home Assistant 的自定义对话 agent 集成：通过 LiteLLM 兼容多家 LLM
 
 ```mermaid
 xychart-beta
-    title "michelle-avery/custom-conversation 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-17", "2026-12-19"]
+    title "michelle-avery/custom-conversation 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-17", "2026-12-19", "2026-12-20"]
     y-axis "stars" 98 --> 102
-    line [99, 100, 101]
+    line [99, 100, 101, 101]
 ```
 
-2026-11-20 99 → 2026-12-19 101（+2）
+2026-11-21 99 → 2026-12-20 101（+2）
 
 
 ---

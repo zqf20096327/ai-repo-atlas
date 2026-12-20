@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
-**自托管企业 AI 助手运行时：沙箱执行、凭据隔离与审批控制**
+**自托管企业 AI 助手运行时：沙箱执行、凭据隔离、审批与记忆**
 
-HybridClaw 是一个可自托管的 AI 助手运行时，以 npm 包、macOS DMG 安装包和一键脚本形式分发，内置网关、Web 聊天、TUI、管理控制台与 OpenAI 兼容 API。内置 CRM、营销、分析、财务等业务技能助手，凭据保存在加密存储中、执行时经 SecretRef 解析，敏感操作走审批策略并记录审计事件。支持本地代理、托管代理与对等实例间的加密 A2A 通信，业务技能以 Qwen3.6-27B-FP8 为小模型基线验证。要求 Node.js ≥22.23.4，默认沙箱建议 Docker。
+以 Node.js 运行的自托管 AI 助手运行时，提供网关服务、Web 聊天、TUI、管理控制台与 OpenAI 兼容 API 等多种使用面。内置 CRM、营销、分析、财务等业务技能包，带评测场景、凭据边界与审批分级；凭据经加密存储并在执行时以 SecretRef 解析，不进入模型上下文。支持本地/代理/对等实例间的加密 A2A 通信、Apple silicon 上由 MLX 管理的本地模型，以及 Discord、Slack、Teams、Telegram、邮件、语音等渠道接入。要求 Node.js >=22，Docker 推荐用于默认沙箱。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ HybridClaw 是一个可自托管的 AI 助手运行时，以 npm 包、macOS DMG
 
 ## 能力要点
 
-- 加密运行时凭据存储与 SecretRef 执行时解析，密钥不进入模型上下文
-- 多渠道接入：Discord、Slack、Teams、Telegram、邮件、语音、Web 等
-- Apple silicon 上托管 MLX 本地模型，含内存感知模型检查
-- 本地/托管/对等实例间的端到端加密 A2A 信封通信与审批路由
+- SecretRef 凭据隔离：API key 等不进入模型上下文
+- 加密 A2A 信封的多智能体通信与对等实例互信
+- Apple silicon 上内存感知的 MLX 本地模型管理
+- OpenAI 兼容 API 与 Docker/主机两种执行方式
 
 ## 适用场景
 
-- 自托管企业助手处理 CRM、财务、办公文档等业务流程
-- 在 Mac 上用本地模型运行助手并保持凭据不出上下文
-- 多渠道（Slack/Teams/Telegram）接入同一套助手运行时
-- 多智能体实例间加密协作并保留审计轨迹
+- 企业自托管助手并接入 Slack/Teams/邮件等渠道
+- 让小模型通过结构化技能执行 CRM、财务、办公等业务操作
+- 对敏感操作配置审批策略与沙箱边界
+- 在 Mac 上本地运行模型并保持凭据不出上下文
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`AI 助手` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: HybridClaw - Enterprise-ready self-hosted AI assistant runtime
 > L68: |Assistants that can act, not just chat|A gateway, web chat, Apps gallery, TUI, admin console, scheduler, tools, an
+> L109: |Web Chat|`http://127.0.0.1:9090/chat`|Chat, ideas, outputs, notifications, model and agent switching|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HybridAIOne/hybridclaw 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-20"]
     y-axis "stars" 162 --> 167
     line [163, 164, 165, 166, 165, 166, 166]
 ```
 
-2026-11-20 163 → 2026-12-19 166（+3）
+2026-11-21 163 → 2026-12-20 166（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `36599044de98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a3113d532927` · [字段定义](../../DATASET.md)*

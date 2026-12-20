@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 19 --> 28
-    line [20, 27]
+    line [20, 27, 27]
 ```
 
-2026-12-18 20 → 2026-12-19 27（+7）
+2026-12-18 20 → 2026-12-20 27（+7）
 
 
 ---

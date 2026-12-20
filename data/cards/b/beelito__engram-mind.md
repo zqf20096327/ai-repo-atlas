@@ -46,13 +46,13 @@ Engram 是一个面向 AI agent 的长期记忆层：笔记按使用强度增强
 
 ```mermaid
 xychart-beta
-    title "beelito/engram-mind 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 7 --> 11
-    line [8, 10]
+    title "beelito/engram-mind 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 13
+    line [8, 10, 12]
 ```
 
-2026-12-18 8 → 2026-12-19 10（+2）
+2026-12-18 8 → 2026-12-20 12（+4）
 
 
 ---

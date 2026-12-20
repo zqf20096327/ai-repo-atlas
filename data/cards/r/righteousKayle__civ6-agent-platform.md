@@ -42,6 +42,18 @@
 > L119: **Xiaowen works with local models and hosted APIs.** Use an endpoint that supports streaming OpenAI-compatible Cha
 > L138: 1. Install Civilization VI on Windows (Gathering Storm recommended). Enable OpenSSH Server and verify SSH key acce
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "righteousKayle/civ6-agent-platform 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-19 3 → 2026-12-20 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b1feef6a61fc` · [字段定义](../../DATASET.md)*

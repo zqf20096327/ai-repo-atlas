@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
 
-**AI 学习与工具的聚合清单：500+ 资源、指南与路线图**
+**AI 学习与工具资源清单：500+ 条目覆盖课程、框架、数据集**
 
-策展型资源清单：按学习课程、框架库、MLOps、数据集、AI 工具、伦理与社区等类别收录 500+ 条链接；附 LangChain/OpenAI、Hugging Face、LlamaIndex 三个入门代码示例、30 天学习挑战、LLM 与向量数据库对比表、零基础到求职的学习路线图（10-15 个月）、面试题清单。仓库与交互式 Web 门户自动同步，接受 PR 补充条目。面向从入门到进阶的 AI 学习者与开发者。
+以 awesome-list 形式组织的 AI 资源策展仓库，内容分为学习课程、书籍论文、框架库、MLOps 工具、数据集、AI 应用工具、伦理社区等板块，自称收录 500+ 链接。另提供 LangChain/Hugging Face/LlamaIndex 三段快速上手代码、30 天学习挑战、LLM 与向量数据库对比表、学习路线图、面试题与最佳实践。通过 fork 加条目开 PR 的方式接受社区贡献，仓库不含自身可运行的软件。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 500+ 资源按学习/框架/MLOps/数据集/工具等类别组织
-- 含三个可直接运行的入门代码示例（LangChain、Transformers、LlamaIndex）
-- LLM 提供商与向量数据库功能对比表
-- 零基础到求职的分级学习路线图与面试准备题
+- 覆盖课程/论文/框架/数据集/MLOps/社区的多板块资源清单
+- LangChain、Hugging Face、LlamaIndex 三段快速上手示例代码
+- LLM 提供商与向量数据库对比表
+- 五阶段学习路线图与 30 天学习挑战
 
 ## 适用场景
 
-- 查找某类 AI 任务（视觉/NLP/语音/MLOps）的可用工具与数据集
-- 按路线图系统学习机器学习与大模型开发
-- 准备 AI/ML 岗位的技术面试
-- 为项目选型比较不同 LLM 提供商和向量数据库
+- 按路线图从零开始规划 AI/ML 学习路径
+- 查找某个领域的课程、论文或数据集入口
+- 面试前复习常见 AI 技术问题
+- 挑选 MLOps 各环节可用的工具
 
 ## 场景标签
 
@@ -40,20 +40,19 @@
 
 > L3: A curated list of Artificial Intelligence Tools, Resources, References etc. for all of your needs
 > L5: > **The ultimate curated collection of AI tools, frameworks, datasets, papers, courses and communities** — everythin
-> L13: |**One source of truth** for AI tools|500+ vetted links|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DhanushNehru/Ultimate-AI-Resources 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-11-20 44 → 2026-12-19 44（+0）
+2026-11-21 44 → 2026-12-20 45（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `88600438add5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `bf6bd75b8adb` · [字段定义](../../DATASET.md)*

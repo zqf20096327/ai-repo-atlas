@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nietzsci/AiContestInfo 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19"]
+    title "nietzsci/AiContestInfo 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 7
-    line [3, 5, 6]
+    line [3, 5, 6, 6]
 ```
 
-2026-12-16 3 → 2026-12-19 6（+3）
+2026-12-16 3 → 2026-12-20 6（+3）
 
 
 ---

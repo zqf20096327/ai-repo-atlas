@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gbenletoluwase/privacy-preserving-control-plane 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-12-19"]
-    y-axis "stars" 39 --> 43
-    line [42, 41, 40, 40]
+    title "gbenletoluwase/privacy-preserving-control-plane 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-20"]
+    y-axis "stars" 39 --> 42
+    line [41, 40, 40]
 ```
 
-2026-11-20 42 → 2026-12-19 40（-2）
+2026-11-21 41 → 2026-12-20 40（-1）
 
 
 ---

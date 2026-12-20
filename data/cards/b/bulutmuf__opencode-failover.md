@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bulutmuf/opencode-failover) · [官网](https://www.npmjs.com/package/opencode-failover) · 个人维护
 
-**OpenCode 插件：跨多把 API key 自动故障转移与轮换**
+**OpenCode 插件：多 API key 自动轮换与限流故障转移**
 
-面向 OpenCode（TypeScript 编码 agent TUI）的插件，通过全局 fetch 补丁拦截请求，为同一 provider 的多把 API key 做加权轮询分发。命中 429/5xx 时按指数退避（60s–300s 封顶，尊重 retry-after）隔离 key，401/403/402 鉴权与计费错误时永久禁用，隔离到期自动恢复。支持 NVIDIA NIM、OpenRouter、Anthropic、OpenAI、Cloudflare Workers AI 及任何 OpenCode 兼容 provider，提供 keychain-setup/remove/status/reset 四个 LLM 自然语言工具与 /keychain TUI 只读面板，key 保存于 .env。限制：仅做 key 层轮换，provider ID 须与模型配置一致。
+面向 OpenCode 用户的 API key 管理插件。为每个 provider 配置多个 key，按加权轮询分发请求；遇 429 限流时将 key 隔离（60-300 秒指数退避）并切换到下一可用 key，401/权限错误则永久禁用，5xx 临时隔离。提供 LLM 自然语言工具（keychain-setup/remove/status/reset）与 TUI 面板查看 key 状态。基于 OpenCode V2 插件 API 与 session hooks 实现；V1 用户需使用 2.0.7 版本线。通过 npm 或 OpenCode CLI 安装。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 加权轮询多 key 分发，429/5xx 指数退避隔离（60–300s 封顶）
-- 401/403/402 永久禁用并要求手动恢复，尊重 retry-after 头
-- keychain 系列自然语言工具与 /keychain TUI 实时状态面板
-- 支持 NVIDIA NIM/OpenRouter/Anthropic/OpenAI/Cloudflare 及自定义 provider
+- 加权轮询 key 轮换，429 时指数退避隔离（60s-300s 上限）
+- 错误分类处理：401/403 永久禁用，402/5xx 自动恢复
+- LLM 自然语言工具与 /keychain TUI 面板实时监控 key 状态
+- 支持 NVIDIA NIM、OpenRouter、Anthropic、OpenAI 及任意 OpenCode 兼容 provider
 
 ## 适用场景
 
-- 多把 key 池化使用，避开单 key 速率限制
-- 在 OpenCode TUI 里用自然语言增删查 API key
-- 实时查看各 key 的激活/隔离/禁用状态
+- 为单个 LLM provider 配置多个 API key 避免限流中断
+- 团队多账号 key 池化管理与状态监控
+- 本地开发 OpenCode 插件时调试请求注入流程
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L3: OpenCode plugin for automatic API-key failover and rotation across multiple provider keys.
 > L19: **opencode-failover** is a OpenCode plugin that automatically rotates API keys across multiple provider credentials
-> L185: Request    -->  Plugin intercepts via global fetch patch
-> L186:              -->  Identifies provider by existing Authorization header
+> L25: - Built on the native OpenCode V2 plugin API and session hooks
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bulutmuf/opencode-failover 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-12-19"]
+    title "bulutmuf/opencode-failover 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-19", "2026-12-20"]
     y-axis "stars" 51 --> 55
-    line [52, 53, 54]
+    line [52, 53, 54, 54]
 ```
 
-2026-11-20 52 → 2026-12-19 54（+2）
+2026-11-21 52 → 2026-12-20 54（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `dadde4268666` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f5f479c7c2cd` · [字段定义](../../DATASET.md)*

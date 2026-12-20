@@ -44,13 +44,13 @@ Fidelius 是一款围绕"数据可用不可见"理念的隐私计算中间件，
 
 ```mermaid
 xychart-beta
-    title "YeeZTech/YeeZ-Privacy-Computing 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 1058 --> 1063
-    line [1062, 1059, 1059]
+    title "YeeZTech/YeeZ-Privacy-Computing 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 1058 --> 1060
+    line [1059, 1059]
 ```
 
-2026-11-20 1,062 → 2026-12-19 1,059（-3）
+2026-11-21 1,059 → 2026-12-20 1,059（+0）
 
 
 ---

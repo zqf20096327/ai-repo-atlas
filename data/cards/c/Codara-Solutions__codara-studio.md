@@ -2,9 +2,9 @@
 
 ⭐ 96 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Codara-Solutions/codara-studio) · [官网](https://studio.codarasolutions.com) · 组织维护
 
-**AI 编程 Agent 的桌面统一管控台：终端、编排与预览**
+**为开发者统一管理多个 AI 编码 agent 的桌面控制台**
 
-面向已在终端使用编程 Agent 的开发者，把终端、多个 Agent CLI（Claude Code、Codex、Grok、Pi）、内置 Chromium 浏览器和编排 Agent Cora 集中到一个窗口。通过 shell 集成检测命令与 Agent 回合的开始/结束，MCP 工具驱动浏览器，自动化模块按计划或 git 事件运行 Agent 工作流，支持每个 CLI 多账号切换。macOS/Windows 提供安装包，Linux 需从源码构建。
+面向已在终端使用编码 agent 的开发者，将其纳入统一桌面界面：同一会话内切换聊天与实时终端视图，按项目文件夹分组工作区，支持本地与 SSH。内置 shell 集成识别命令/agent 回合边界，每个 CLI 可保存多个账号并切换；agent 可接入内置 MCP 服务器操作浏览器；支持以 CLI+模型+effort 组合编排 worker 的自动化流水线，按计划或 Git/文件夹事件触发。macOS/Windows 提供安装包，Linux 需自行源码构建。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- Claude Code、Codex、Grok、Pi 等 Agent CLI 一键分屏运行
-- Cora 编排 Agent：规划任务、分发给多个 worker 并检查结果
-- Agent 可通过 MCP 工具驱动的内置 Chromium 浏览器
-- 基于 Agent worker 的自动化图，支持计划、git 事件与预算限制
+- 同一会话内聊天与终端双视图共享进程与账号
+- 每个 CLI 管理多账号，切换等效 /login 且保留 MCP 登录与历史
+- 内置 MCP 浏览器：agent 可导航、截图、读取 console 与 network
+- 自动化编排：CLI worker 与 shell/HTTP/文件/通知步骤按事件或计划运行
 
 ## 适用场景
 
-- 在多个项目里并行运行多个终端编程 Agent
-- 把大任务交给 Cora 分发并监管多个 Agent worker
-- 为 Agent 提供可操作的浏览器环境做验证
+- 在同一界面并排运行多个终端编码 agent 与多个项目
+- 为一台机器上的多个 Claude/ChatGPT/Grok 账号做切换管理
+- 把编码任务编排成定时或 Git 事件触发的自动化流水线
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Codara Studio is a desktop app for working with AI coding agents. It puts
-> L9: It is for developers who already use terminal coding agents and want one
-> L64: To connect to your agents, Codara passes its MCP server and hooks on the
+> L3: Codara Studio is a desktop app for working with Claude Code, Codex, Grok,
+> L7: It is for developers who already use terminal coding agents and want one
+> L33: - **A browser agents can use.** Agents connected to Studio's MCP server
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Codara-Solutions/codara-studio 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    title "Codara-Solutions/codara-studio 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 69 --> 99
-    line [71, 84, 97, 96]
+    line [71, 84, 97, 96, 96]
 ```
 
-2026-12-16 71 → 2026-12-19 96（+25）
+2026-12-16 71 → 2026-12-20 96（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0ca78d5c516c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3ff92ec3b47d` · [字段定义](../../DATASET.md)*

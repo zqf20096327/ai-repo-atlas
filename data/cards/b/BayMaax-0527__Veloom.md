@@ -42,6 +42,18 @@
 > L64: ### 2. 多引擎平等对话（ACP + 直连 API）
 > L109: - 至少一项可用推理后端：本机官方 CLI（如 `codex`、`claude`、`agy` 等）或任意 OpenAI 兼容 / Anthropic / Gemini API Key
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BayMaax-0527/Veloom 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `785366894b43` · [字段定义](../../DATASET.md)*

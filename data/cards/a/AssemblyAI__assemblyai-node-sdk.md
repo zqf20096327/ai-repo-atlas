@@ -45,12 +45,12 @@ AssemblyAI 官方 JavaScript SDK，以 TypeScript 编写并导出全部类型，
 ```mermaid
 xychart-beta
     title "AssemblyAI/assemblyai-node-sdk 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-20 77 → 2026-12-19 77（+0）
+2026-11-21 77 → 2026-12-20 77（+0）
 
 
 ---

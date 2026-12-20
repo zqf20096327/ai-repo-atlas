@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
 
-**面向研究者的进化人工脑开源架构与可复现实验集**
+**研究人员运行开源人工脑决策系统与可复现实验**
 
-AlphaMorph 是一个进化式人工脑项目的开源仓库：由 9 个脑启发电路（丘脑、前额叶、海马、杏仁核、基底节 Go/No-Go、ACC、小脑、多巴胺）组成的决策系统，其连接与参数编码为可哈希的基因组，通过有界进化搜索变异与基于统计证据规则的选择进行迭代。仓库内所有实验仅在合成数据上运行，无网络、无凭据、无交易；提供决策追踪、干预、确定性录制回放与哈希链账本等可复现性工具。需 CPython 3.9+，仅用标准库，无需安装依赖。
+AlphaMorph 的开源仓库：构建一个由九个脑启发回路（丘脑、前额叶、海马、杏仁核等）组成的决策系统，连接与参数编码在可哈希验证的基因组中，通过有界进化搜索变异与选择。全部回路在整数算术上确定性结算决策，配套记忆、奖励预测误差学习、哈希链账本、记录重放与完整性校验工具。仅以 CPython 标准库运行在合成数据上，无网络、无凭据、无 GPU；明确声明不展示真实市场交易性能。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AlphaMorph 是一个进化式人工脑项目的开源仓库：由 9 个脑启发
 
 ## 能力要点
 
-- 9 个具名脑电路以整数运算确定性结算决策
-- 基因组编码连接图/阈值/记忆参数，支持有界变异与拓扑编辑
-- 哈希链账本、录制回放与发布校验等完整性工具
-- SHIFT 任务以 OpenEnv 环境暴露，供接入自有 agent
+- 九个命名脑回路构成的确定性决策引擎，整数算术实现
+- 基因组编码连接图/注意力/阈值/记忆参数，支持有界拓扑变异进化
+- 哈希链账本、决策追踪、干预实验与记录-重放等完整性工具
+- E0–E15 系列研究实验含负面与不确定结果，附验证脚本
 
 ## 适用场景
 
-- 在合成环境复现与检验进化决策系统的实验结果
-- 接入自己的 agent 在 SHIFT 任务上对比三个电路
-- 研究神经演化与认知架构的可复现方法论
+- 在合成任务上运行和复现脑启发决策系统的实验
+- 研究进化计算与神经演化机制的实现细节
+- 接入 SHIFT/OpenEnv 环境用自己的 agent 对比已发布回路
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ AlphaMorph 是一个进化式人工脑项目的开源仓库：由 9 个脑启发
 
 > L6: AlphaMorph is building an evolving artificial brain: a decision system assembled from brain-inspired circuits, whose
 > L17: The question behind AlphaMorph is whether an artificial system can improve its own decision architecture (which cir
-> L68: Requirements: CPython 3.9 or later. Standard library only: no network, no credentials, no database, no GPU.
+> L59: |Specialists|Three specialist inputs (awareness, timing, risk). In this repository they are deterministic stand-ins
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "quimorpheus/alphamorph-1.0 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-19"]
+    x-axis ["2026-12-12", "2026-12-20"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-12-12 78 → 2026-12-19 78（+0）
+2026-12-12 78 → 2026-12-20 78（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `43aa41158c45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `cfb1d81f79db` · [字段定义](../../DATASET.md)*

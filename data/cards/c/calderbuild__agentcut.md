@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "calderbuild/agentcut 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    title "calderbuild/agentcut 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-20"]
     y-axis "stars" 70 --> 73
-    line [71, 72]
+    line [71, 72, 72]
 ```
 
-2026-12-16 71 → 2026-12-19 72（+1）
+2026-12-16 71 → 2026-12-20 72（+1）
 
 
 ---

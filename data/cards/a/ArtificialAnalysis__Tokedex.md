@@ -42,6 +42,18 @@ Artificial Analysis 出品的开源路由与令牌管理网关：提供 OpenAI C
 > L15: - 🧩 **One interface to use any model in any agent.** Use OpenAI Chat Completions, OpenAI Responses or Anthropic's M
 > L16: - 📊 **Routing on Artificial Analysis benchmarks.** Use Artificial Analysis intelligence, speed and cost benchmarks 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArtificialAnalysis/Tokedex 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 286 --> 293
+    line [287, 292]
+```
+
+2026-12-19 287 → 2026-12-20 292（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ffb3b7882e4e` · [字段定义](../../DATASET.md)*

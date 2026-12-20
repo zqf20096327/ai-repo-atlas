@@ -46,12 +46,12 @@ Rust（Dioxus）编写的 Windows 桌面应用，将剧本转为分镜页并向�
 ```mermaid
 xychart-beta
     title "Fablestarexpanse/Prompt2Panel-Studio 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-18 6 → 2026-12-19 6（+0）
+2026-12-18 6 → 2026-12-20 6（+0）
 
 
 ---

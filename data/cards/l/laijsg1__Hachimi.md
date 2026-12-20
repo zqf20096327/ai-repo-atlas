@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "laijsg1/Hachimi 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-19"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "laijsg1/Hachimi 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-17 3 → 2026-12-19 4（+1）
+2026-12-17 3 → 2026-12-20 6（+3）
 
 
 ---

@@ -46,13 +46,13 @@ CONTINUUM 以 Python 库与 CLI/MCP 服务器形式，为长时运行 AI agent �
 
 ```mermaid
 xychart-beta
-    title "Under-Research-Labs/CONTINUUM 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-12-16", "2026-12-19"]
+    title "Under-Research-Labs/CONTINUUM 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-16", "2026-12-19", "2026-12-20"]
     y-axis "stars" 25 --> 29
-    line [27, 26, 27, 28]
+    line [27, 26, 27, 28, 28]
 ```
 
-2026-11-20 27 → 2026-12-19 28（+1）
+2026-11-21 27 → 2026-12-20 28（+1）
 
 
 ---

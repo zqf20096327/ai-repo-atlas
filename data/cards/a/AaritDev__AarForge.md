@@ -45,12 +45,12 @@ AarForge 是一条本地 LLM 微调与部署流水线，输入 OpenAI 风格的�
 ```mermaid
 xychart-beta
     title "AaritDev/AarForge 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
+    x-axis ["2026-12-14", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-19 3（+0）
+2026-12-14 3 → 2026-12-20 3（+0）
 
 
 ---

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jaimasih05-commits/swarm-foraging-qlearn 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-20 119 → 2026-12-19 119（+0）
+2026-11-21 119 → 2026-12-20 119（+0）
 
 
 ---

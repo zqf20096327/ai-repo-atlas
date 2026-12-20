@@ -41,6 +41,18 @@
 > L13:  A question passes the guardrails (access limits, NeMo Guardrails, Presidio, a prompt-injection classifier), then a
 > L30: - **Reusable three ways:** a Python library, an MCP server
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RayenFekih/sanad-agentic-rag 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-19 7 → 2026-12-20 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `aa414333287b` · [字段定义](../../DATASET.md)*

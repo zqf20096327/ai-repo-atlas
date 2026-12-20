@@ -41,6 +41,18 @@
 > L19: OpenHuman and other big harnesses build entire apps to solve this. This skill solves the *essential* part in ~50KB:
 > L100: ### RAG (agents using the wiki as a knowledge channel)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "atukunare/Ywiky 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-19 20 → 2026-12-20 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2ed9bb44c36b` · [字段定义](../../DATASET.md)*

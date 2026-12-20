@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jarvist0254/herizon-linux 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "jarvist0254/herizon-linux 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 7]
 ```
 
-2026-12-18 4 → 2026-12-19 5（+1）
+2026-12-18 4 → 2026-12-20 7（+3）
 
 
 ---

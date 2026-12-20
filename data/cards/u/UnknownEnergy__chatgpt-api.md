@@ -43,13 +43,13 @@ Chatworm 是一个单页应用（SPA），用户通过 Web、Android、Windows �
 
 ```mermaid
 xychart-beta
-    title "UnknownEnergy/chatgpt-api 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    title "UnknownEnergy/chatgpt-api 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 105 --> 107
+    line [106, 106]
 ```
 
-2026-11-20 105 → 2026-12-19 106（+1）
+2026-11-21 106 → 2026-12-20 106（+0）
 
 
 ---

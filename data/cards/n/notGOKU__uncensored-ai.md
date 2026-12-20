@@ -43,13 +43,13 @@ Abitmodels 以托管 API 形式提供一组无对齐限制的模型，包括无�
 
 ```mermaid
 xychart-beta
-    title "notGOKU/uncensored-ai 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "notGOKU/uncensored-ai 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 7 --> 17
-    line [8, 16]
+    line [8, 16, 16]
 ```
 
-2026-12-18 8 → 2026-12-19 16（+8）
+2026-12-18 8 → 2026-12-20 16（+8）
 
 
 ---

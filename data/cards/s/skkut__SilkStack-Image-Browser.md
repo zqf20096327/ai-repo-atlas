@@ -2,9 +2,9 @@
 
 ⭐ 37 · TypeScript · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/skkut/SilkStack-Image-Browser) · [官网](https://skkut.github.io/silkstack) · 个人维护
 
-**本地管理浏览 ComfyUI 生成图片视频的工具，含本地 AI 语义搜索**
+**本地浏览管理 ComfyUI/A1111 生成图与视频的工具**
 
-面向 AI 生成内容的本地图片浏览器与管理器：扫描文件夹并解析 ComfyUI、Automatic1111 等工具的元数据，支持按 prompt、模型、采样器、seed 等过滤检索，实时监视输出目录，可将图片拖入 ComfyUI 还原工作流。AI 功能为付费（premium）部分：本地 WebGPU 运行的语义搜索、自动打标、相似度堆叠与 LoRA 图注生成，需许可证密钥解锁（7 天试用/订阅/终身买断，经 Gumroad 销售）。
+面向本地 AI 生成内容的图片浏览器与库管理工具：扫描文件夹并解析 ComfyUI、Automatic1111 等工具写入的元数据（含 WebP），支持按 prompt、模型、base model、sampler、seed 等过滤搜索，实时监听输出目录，支持拖拽图片到 ComfyUI 还原工作流。部分功能为付费（premium）项，其中 AI 功能（语义搜索、自动打标、相似堆叠、LoRA caption 生成）通过 license key 解锁，全部经 WebGPU 在本地 GPU 运行，无需云端与 API key；嵌入模型可从 Qwen3-Embedding 或 Arctic Embed 中选择。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 解析 ComfyUI/Automatic1111 元数据，按 prompt、模型、CFG、seed 等过滤
-- 本地语义搜索：可选 Qwen3-Embedding 0.6B/4B/8B 或 Arctic Embed 嵌入模型
-- 本地视觉模型为相册批量生成 LoRA 训练图注并导出 .txt 文件
-- 相似度堆叠按向量相似度分组近重复生成图，支持提示词差异高亮
+- 解析 ComfyUI/Automatic1111 元数据，按 prompt、模型、seed 等过滤
+- 语义搜索与 AI 自动打标经 WebGPU 全本地运行，无需 API key
+- 相似堆叠按向量相似度归组变体，并高亮 prompt 差异词
+- LoRA caption 生成：本地视觉模型为相册逐图写 .txt 标注导出
 
 ## 适用场景
 
-- 整理和检索大量 ComfyUI 生成图片，按基础模型筛选浏览
-- 为 LoRA 训练从相册导出带图注的数据集
-- 用语义搜索按含义描述找图，支持中日文查询匹配英文 prompt
-- 本地离线管理图片库，不上传云端
+- 整理与检索本地 ComfyUI 生成的图片和视频库
+- 为 LoRA 训练从相册导出带 caption 文件的数据集
+- 按含义描述（跨语言）查找生成图
+- 将生成图拖入 ComfyUI 快速还原 prompt 与工作流
 
 ## 场景标签
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "skkut/SilkStack-Image-Browser 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-12-03", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-03", "2026-12-18", "2026-12-20"]
     y-axis "stars" 33 --> 38
     line [34, 35, 36, 37, 37]
 ```
 
-2026-11-20 34 → 2026-12-19 37（+3）
+2026-11-21 34 → 2026-12-20 37（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2cc61b487e04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2f276db58753` · [字段定义](../../DATASET.md)*

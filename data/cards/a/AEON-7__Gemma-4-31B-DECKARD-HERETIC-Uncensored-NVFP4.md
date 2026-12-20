@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AEON-7/Gemma-4-31B-DECKARD-HERETIC-Uncensored-NVFP4 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    x-axis ["2026-12-16", "2026-12-20"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-19 10（+0）
+2026-12-16 10 → 2026-12-20 10（+0）
 
 
 ---

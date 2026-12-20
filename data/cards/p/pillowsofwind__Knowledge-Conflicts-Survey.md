@@ -46,12 +46,12 @@ EMNLP 2024 主会论文《Knowledge Conflicts for LLMs: A Survey》的官方仓�
 ```mermaid
 xychart-beta
     title "pillowsofwind/Knowledge-Conflicts-Survey 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    x-axis ["2026-12-16", "2026-12-20"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-12-16 163 → 2026-12-19 163（+0）
+2026-12-16 163 → 2026-12-20 163（+0）
 
 
 ---

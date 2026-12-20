@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hanhan758/talos-orbit 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 4 --> 24
-    line [5, 23]
+    title "Hanhan758/talos-orbit 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 27
+    line [5, 23, 25]
 ```
 
-2026-12-18 5 → 2026-12-19 23（+18）
+2026-12-18 5 → 2026-12-20 25（+20）
 
 
 ---

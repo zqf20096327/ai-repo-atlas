@@ -40,6 +40,18 @@
 > L3: **In one sentence:** Little Brother is a set of plain-text files that turns an AI assistant into a personal agent th
 > L9: You give short directions. Your agent keeps everything it learns about you in files you own, so you never explain th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "witg-labs/little-brother 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1fdf3f9daf76` · [字段定义](../../DATASET.md)*

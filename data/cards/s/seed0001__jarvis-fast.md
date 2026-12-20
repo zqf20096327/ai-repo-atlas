@@ -42,6 +42,18 @@ OpenSteward 是一款 Windows 桌面应用，内置可被用户自行命名的 A
 > L40: - **You stay in charge.** Every action goes through a permission gate and is written to an audit log. Looking runs;
 > L132: |Their brain|OpenRouter|Pay as you go, from $5 of credit. A normal day of talking costs cents|Needed|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seed0001/jarvis-fast 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d702e182affc` · [字段定义](../../DATASET.md)*

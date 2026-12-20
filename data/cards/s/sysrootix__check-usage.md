@@ -45,13 +45,13 @@ Swift 6 原生 macOS 应用（需 macOS 14+），在菜单栏与屏幕边缘以�
 
 ```mermaid
 xychart-beta
-    title "sysrootix/check-usage 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 12 --> 23
-    line [22, 13, 13]
+    title "sysrootix/check-usage 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-20 22 → 2026-12-19 13（-9）
+2026-11-21 13 → 2026-12-20 13（+0）
 
 
 ---

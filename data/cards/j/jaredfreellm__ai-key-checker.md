@@ -40,6 +40,18 @@
 > L7: Portable Windows tool. Checks whether AI provider API keys are still valid. No installer, no telemetry.
 > L9: ## Usage
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jaredfreellm/ai-key-checker 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
+```
+
+2026-12-19 104 → 2026-12-20 104（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6f89a1e05199` · [字段定义](../../DATASET.md)*

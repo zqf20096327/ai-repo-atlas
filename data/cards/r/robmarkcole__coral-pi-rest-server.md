@@ -40,6 +40,18 @@
 > L2: Perform inference using tensorflow-lite deep learning models with hardware acceleration provided by a Coral usb acce
 > L79: The data returned by the app is as close as possible in format to that returned by Deepstack object detection endpo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robmarkcole/coral-pi-rest-server 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
+```
+
+2026-12-19 70 → 2026-12-20 70（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6399796947da` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ MLCommons 维护的 MLPerf Client 基准，面向 Windows、macOS（另有 iOS �
 ```mermaid
 xychart-beta
     title "mlcommons/mlperf_client 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-04", "2026-12-09", "2026-12-19"]
-    y-axis "stars" 95 --> 100
-    line [96, 98, 99, 99]
+    x-axis ["2026-11-21", "2026-12-04", "2026-12-09", "2026-12-20"]
+    y-axis "stars" 95 --> 101
+    line [96, 98, 99, 100]
 ```
 
-2026-11-20 96 → 2026-12-19 99（+3）
+2026-11-21 96 → 2026-12-20 100（+4）
 
 
 ---

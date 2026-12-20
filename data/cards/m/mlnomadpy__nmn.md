@@ -45,12 +45,12 @@ NMN 提供 Yat 系列神经网络层（Dense、Conv、Attention、Embedding）�
 ```mermaid
 xychart-beta
     title "mlnomadpy/nmn 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-20 20 → 2026-12-19 20（+0）
+2026-11-21 20 → 2026-12-20 21（+1）
 
 
 ---

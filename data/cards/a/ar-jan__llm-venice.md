@@ -44,13 +44,13 @@ LLM 工具的插件，通过 Venice AI API 提供聊天、结构化输出、图�
 
 ```mermaid
 xychart-beta
-    title "ar-jan/llm-venice 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "ar-jan/llm-venice 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-11-20 29 → 2026-12-19 30（+1）
+2026-11-21 30 → 2026-12-20 30（+0）
 
 
 ---

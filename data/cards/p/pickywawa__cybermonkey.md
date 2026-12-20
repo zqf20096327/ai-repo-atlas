@@ -42,6 +42,18 @@
 > L26: |**Describe a journey**: Claude Code, Codex or GitHub Copilot explore your real devices; you review the synthesis b
 > L40: |**Rich steps**|Tap, **long press**, **double tap**, swipe, **scroll until a component is visible**, launch / relau
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pickywawa/cybermonkey 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f7611deccac5` · [字段定义](../../DATASET.md)*

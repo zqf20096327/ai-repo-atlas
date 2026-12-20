@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/artyomsv/quil) · [官网](https://quil.cc/) · 个人维护
 
-**面向 AI 开发的持久化终端复用器：重启后恢复工作区与 AI 会话**
+**面向 AI 开发者的终端复用器：重启后恢复工作区与 AI 会话**
 
-用 Go 编写的终端复用器，定位为 tmux 的替代品，面向同时编排多个 AI 助手、构建监视器与 SSH 连接的开发者。核心机制：以项目为单位组织标签页与类型化窗格，整个工作区跨重启持久化并按 session id 自动恢复 Claude Code/OpenCode/Codex 会话；内置 MCP 服务器供 AI agent 列出窗格、读取输出、发送按键；支持通过单一 SSH 通道在远程机器运行工作负载（远程仅限 Linux/macOS），可为 Claude Code/Codex/OpenCode 提供 Docker 容器或 microVM 沙箱窗格。跨平台，Apache-2.0。
+用 Go 编写的跨平台终端复用器（Linux/macOS/Windows），以项目为单位组织标签与面板，支持类型化面板（Claude Code、OpenCode、Codex、shell 等）。核心机制：重启后从快照恢复全部面板、工作目录与 AI 会话（按 session id 自动续接）；内置 MCP server，使 agent 可列出面板、读取输出、发送按键；通过 ssh 在远程主机运行面板，本地仅作无状态查看端；支持将 agent 面板放入按面板隔离的 Docker 容器或 Docker Sandboxes microVM。远程主机仅支持 Linux/macOS。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 工作区跨重启持久化，约 30 秒恢复窗格、目录与 AI 会话
-- 内置 MCP 服务器：agent 可列出窗格、读取输出、发送按键
-- SSH 单通道远程模式，远程裸机可被推送安装，无需开放端口
-- 可选 Docker/microVM 沙箱窗格，checkout 以 bind-mount 为边界运行 agent
+- 重启后恢复整个工作区并按 session id 自动续接 AI 会话
+- 内置 MCP server，agent 可列出面板、读取输出、发送按键
+- 通过单一 ssh 通道在远程主机运行面板，无需预先安装服务端
+- 按面板 Docker 容器隔离 agent 运行，.git 关键路径只读挂载
 
 ## 适用场景
 
-- 在多个项目中并行管理 5-10 个 AI 助手与终端会话，重启后原地恢复
-- 让 AI agent 通过 MCP 直接驱动终端窗格执行操作
-- 笔记本合盖时让远程 GPU 主机上的 agent 会话继续运行
+- 管理同一项目中并行运行的多个 AI 编码会话
+- 笔记本合盖后在远程 GPU 主机上保持 agent 任务运行
+- 重启机器后一键找回所有面板、布局与 AI 对话
+- 在隔离容器中运行有文件访问权限的 agent
 
 ## 场景标签
 
- · 领域:开发工具/终端
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
 > L11: A terminal multiplexer built for developers who orchestrate 5–10 sessions per project across AI assistants, build w
-> L13: Type `quil` after a reboot — every tab, pane, working directory, layout split, and AI conversation is right where y
-> L28: |Panes, working dirs, and AI sessions snap back in ~30s.|Expose Quil over MCP — agents list panes, read output, sen
+> L181: `--dangerously-skip-permissions` is how an agent gets useful, and it is also how
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "artyomsv/quil 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-19"]
-    y-axis "stars" 27 --> 35
-    line [28, 29, 30, 31, 32, 34, 34]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-20"]
+    y-axis "stars" 27 --> 36
+    line [28, 29, 30, 31, 32, 34, 35]
 ```
 
-2026-11-20 28 → 2026-12-19 34（+6）
+2026-11-21 28 → 2026-12-20 35（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `fac61d2d3964` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f9cf59829d1e` · [字段定义](../../DATASET.md)*

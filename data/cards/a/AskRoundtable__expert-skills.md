@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AskRoundtable/expert-skills 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
+    title "AskRoundtable/expert-skills 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-19", "2026-12-20"]
     y-axis "stars" 54 --> 58
-    line [55, 56, 57]
+    line [55, 56, 57, 57]
 ```
 
-2026-11-20 55 → 2026-12-19 57（+2）
+2026-11-21 55 → 2026-12-20 57（+2）
 
 
 ---

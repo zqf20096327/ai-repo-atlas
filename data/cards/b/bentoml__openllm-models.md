@@ -45,12 +45,12 @@ BentoML 维护的 openllm 默认模型仓库，main 分支随 openllm 默认内�
 ```mermaid
 xychart-beta
     title "bentoml/openllm-models 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-20 68 → 2026-12-19 68（+0）
+2026-11-21 68 → 2026-12-20 68（+0）
 
 
 ---

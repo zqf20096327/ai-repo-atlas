@@ -45,13 +45,13 @@ npm 全局安装的命令行工具：`diffdeck` 启动本地 Web UI 渲染 `git 
 
 ```mermaid
 xychart-beta
-    title "ParthJadhav/DiffDeck 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "ParthJadhav/DiffDeck 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-20 27 → 2026-12-19 28（+1）
+2026-11-21 28 → 2026-12-20 28（+0）
 
 
 ---

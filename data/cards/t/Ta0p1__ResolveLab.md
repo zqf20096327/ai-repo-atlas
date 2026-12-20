@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
 
-**故障注入的 agent 评测与后训练环境：从服务端状态给 LLM agent 评分**
+**给 LLM agent 注入故障并按副作用评分的评测与后训练环境**
 
-向真实 HTTP 服务注入故障（412/429/502/403 等），让工具调用型 agent 在其中执行任务，并从服务端状态、提交日志和读取版本进行副作用评分，不采信 agent 自述。同一环境提供经重放验证的教师标注，可生成 DAgger/行为克隆训练数据，并暴露 RL 环境 API。附注册式研究协议、哈希锁定的可复现审计脚本与 pytest/GitHub Actions 集成。面向 agent 评测研究者与后训练实验者；评测自用模型无需 GPU，复现训练需一块 8 GB GPU。
+ResolveLab 提供带故障注入的 HTTP 工具环境：在真实服务（FastAPI）上模拟 502、412、429、403 等故障，并从服务器状态、提交日志与读取版本对 agent 的每轮操作评分（重复写入、假成功、未读新版本均判失败）。用于评测工具调用 agent，也可通过教师标注（回放验证的 DAgger 数据）生成训练数据。以 PyPI 包分发，含 CLI 与 CaseDesk 基准，脚本化运行无需模型、GPU 或 API key，支持 pytest 与 CI 集成。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 故障注入 HTTP 服务 + 从服务端状态的副作用评分（冗余提交、错误记录、假成功均判失败）
-- 重放验证的教师标注可生成 DAgger 训练数据，并暴露 CaseDeskEnv RL 环境 API
-- 研究预注册、输入哈希锁定，发布的 episode 可在无 GPU 下重放与全量审计
-- 支持本地 Transformers、Ollama、OpenAI 兼容服务器与 Claude 作为被评测模型
+- 真实 HTTP 服务上的故障注入：502/412/429/403、近失记录、并发操作员等
+- 副作用评分：从服务器状态与提交日志判定，而非采信 agent 自述
+- 教师标签经回放验证，可生成 DAgger 训练数据用于后训练
+- 研究注册、输入哈希锁定、已发布 episode 可本地离线回放审计
 
 ## 适用场景
 
-- 测试我的 agent 在 502 后会不会重复提交退款
-- 为自己的模型跑故障注入基准并对比已注册研究的口径
-- 用可验证教师标签做 DAgger 后训练实验
-- 在 CI 中以 pytest 方式回归测试 agent 行为
+- 测试我的 agent 在 502 后是否会安全重试而不重复退款
+- 用 DAgger 数据做 Qwen3 + LoRA 后训练并对比行为克隆
+- 在 CI 中对 agent 跑隔离测试套件并输出 JSON/JUnit 报告
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L55: that hid a lost acknowledgement. ResolveLab runs agents against a real HTTP service that
-> L179: Transformers (`hf:`), Ollama, any OpenAI-compatible server and Claude are supported.
-> L206: **As an RL environment:** `CaseDeskEnv` exposes the same service step by step
+> L3: **Would your agent refund twice after a 502?** ResolveLab injects failures into HTTP
+> L94: that hid a lost acknowledgement. ResolveLab runs agents against a real HTTP service that
+> L229: Transformers (`hf:`), Ollama, OpenAI-compatible servers, DeepSeek and Claude are supported.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Ta0p1/ResolveLab 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-20 104 → 2026-12-19 104（+0）
+2026-11-21 104 → 2026-12-20 104（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c31e08cc19ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b991cc0a4c57` · [字段定义](../../DATASET.md)*

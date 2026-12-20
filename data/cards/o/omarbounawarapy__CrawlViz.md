@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "omarbounawarapy/CrawlViz 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-19"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-05", "2026-12-20"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-05 11 → 2026-12-19 11（+0）
+2026-12-05 11 → 2026-12-20 12（+1）
 
 
 ---

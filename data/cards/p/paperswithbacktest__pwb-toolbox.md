@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/paperswithbacktest/pwb-toolbox) · [官网](https://paperswithbacktest.com/) · 组织维护
 
-**给量化交易者的回测工具箱：数据集+策略示例+回测框架**
+**面向量化开发者的系统化交易策略开发与回测工具箱**
 
-Python 包（pip 安装，Python 3.10+），为系统性交易策略开发提供数据与回测工具。数据端：通过 API key 或 Hugging Face Hub 加载债券、商品、加密货币、ETF、外汇、股指、股票等资产类别的 parquet 数据集（含 1 分钟线），带按内容哈希的多级磁盘缓存与容量上限/淘汰机制。回测端：基于 Tradewind（backtrader API）引擎的构件，附带 140+ 策略示例；执行端可连接 Interactive Brokers 与 CCXT 实时下单；性能分析模块处理权益序列。免费账号仅可加载展示策略的数据行。
+paperswithbacktest（pwb）Python 包，为开发与回测交易算法提供数据与工具：按资产类别（债券/商品/加密货币/ETF/外汇/指数/股票）加载数据集，经 API key 或 Hugging Face token 获取 parquet 分片并本地缓存；含 PSR/DSR、purged CV/CPCV、HRP 等金融 ML 研究模块、基于 Tradewind/Backtrader API 的回测引擎、实验注册表（按试验次数收缩 Sharpe）、以及连接 Interactive Brokers 与 CCXT 的实时执行助手。要求 Python 3.10+，免费账户仅能读取展示策略的行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python 包（pip 安装，Python 3.10+），为系统性交易策略开发提供
 
 ## 能力要点
 
-- 多资产类别数据集加载（分钟线 parquet 分片，按 start/end/columns 裁剪下载）
-- 多层磁盘缓存：API 数据、预处理结果、期权链数据均按内容哈希落盘
-- 金融 ML 研究模块：PSR/DSR、purged CV/CPCV、CSCV/PBO、HRP 等
-- 执行模块支持 Interactive Brokers 与 CCXT（加密货币）两类券商
+- 多资产类别数据集加载与按月分片的 1 分钟数据读取（start/end/columns 边界控制）
+- 金融 ML 研究模块：PSR/DSR、purged CV/CPCV、CSCV/PBO、事件标签、分数差分、HRP 等
+- 本地实验注册表在计算前记录回测配置并按试验次数收缩 Sharpe 比率
+- 接入 Interactive Brokers 与 CCXT 的实时执行助手及 ib_server 部署脚本
 
 ## 适用场景
 
-- 加载历史行情数据开发并回测交易算法
-- 用金融 ML 研究模块做策略过拟合与验证分析
-- 通过 IB 服务器工具在交易日自动执行实盘策略
+- 开发并回测股票、加密货币、外汇等资产的交易策略
+- 用 Kenneth French 数据库因子做金融 ML 研究
+- 通过 Interactive Brokers 或 CCXT 在真实账户中执行策略
+- 在多个已试策略间做多重检验校正与实验记录管理
 
 ## 场景标签
 
@@ -45,13 +46,13 @@ Python 包（pip 安装，Python 3.10+），为系统性交易策略开发提供
 ```mermaid
 xychart-beta
     title "paperswithbacktest/pwb-toolbox 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-07", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-07", "2026-12-20"]
     y-axis "stars" 82 --> 87
     line [84, 83, 86, 86]
 ```
 
-2026-11-20 84 → 2026-12-19 86（+2）
+2026-11-21 84 → 2026-12-20 86（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `2ebb9fc988e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e1b265772377` · [字段定义](../../DATASET.md)*

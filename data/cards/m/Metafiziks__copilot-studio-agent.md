@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Metafiziks/copilot-studio-agent 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-19"]
+    x-axis ["2026-12-07", "2026-12-20"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-07 9 → 2026-12-19 9（+0）
+2026-12-07 9 → 2026-12-20 9（+0）
 
 
 ---

@@ -44,13 +44,13 @@ DiffOwl 是一个命令行工具，针对 agent 或人编写的 Git 变更执行
 
 ```mermaid
 xychart-beta
-    title "gutierrezje/diffowl 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    title "gutierrezje/diffowl 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-20 11 → 2026-12-19 10（-1）
+2026-11-21 10 → 2026-12-20 10（+0）
 
 
 ---

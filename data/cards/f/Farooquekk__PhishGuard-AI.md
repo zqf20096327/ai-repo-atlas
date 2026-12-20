@@ -42,6 +42,18 @@
 > L33:  **80% of each score is calculated in Python** (verdict accuracy, red-flag picks with penalties for false alarms, a
 > L37:  Generated scenarios must pass JSON schema and safety checks with one retry. If the primary Gemini model hits rate 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Farooquekk/PhishGuard-AI 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `af4bb7331a27` · [字段定义](../../DATASET.md)*

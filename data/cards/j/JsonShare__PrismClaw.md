@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JsonShare/PrismClaw 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-19"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "JsonShare/PrismClaw 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 14
+    line [3, 4, 13]
 ```
 
-2026-12-10 3 → 2026-12-19 4（+1）
+2026-12-10 3 → 2026-12-20 13（+10）
 
 
 ---

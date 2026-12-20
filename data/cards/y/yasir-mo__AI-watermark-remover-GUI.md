@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yasir-mo/AI-watermark-remover-GUI 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 93 --> 95
-    line [94, 94]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 93 --> 96
+    line [94, 95]
 ```
 
-2026-11-20 94 → 2026-12-19 94（+0）
+2026-11-21 94 → 2026-12-20 95（+1）
 
 
 ---

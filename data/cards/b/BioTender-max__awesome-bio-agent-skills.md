@@ -2,9 +2,9 @@
 
 ⭐ 245 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/BioTender-max/awesome-bio-agent-skills) · [官网](https://biotender-max.github.io/awesome-bio-agent-skills/) · 组织维护 · 中文 README
 
-**生物医学 AI agent 技能策展清单（1,723 条，16 类）**
+**为生物医学研究的 AI agent 提供技能目录检索与安装**
 
-由 BioTender 维护的生物医学 AI 技能聚合清单：从 22 个开源仓库去重收录 1,723 个 SKILL.md 格式的 agent 技能，按基因组学、蛋白质组学、单细胞分析、临床 AI、蛋白质设计等 16 个类别组织；条目兼容 Claude 类 agent 框架（OpenClaw/NanoClaw/Biomni），并跟踪 NVIDIA BioNeMo Agent Toolkit 与 Claude Science 内置技能生态；提供 npx/npm 安装的 bioskill 命令行工具按需安装技能。
+由 BioTender 维护的生物医学 AI agent 技能聚合仓库：从 42 个来源仓库收录 1,690 个本地技能文件夹与 72 个外部条目，按文献写作、基因组学、蛋白质组学、单细胞分析、临床医学等 17 个主题组织，附 CSV 索引与离线检索脚本。提供 npm 上的 bioskill CLI，支持搜索、按类列出、安装到 ./skills/ 目录与缓存同步；本地技能需自行检查依赖，28 个条目依赖上游文件。编辑材料采用 CC0，第三方技能保留各自许可。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 1,723 个去重技能来自 22 个开源仓库
-- 16 个生物医学类别组织条目
-- npx bioskill 命令行按需安装技能
-- 跟踪 NVIDIA BioNeMo 与 Claude Science 技能生态
+- 从 42 个来源仓库聚合 1,690 个本地技能与 72 个外部条目
+- bioskill CLI 支持 dry-run 预览、搜索、按类列出与同步
+- Python 脚本离线检索 CSV 目录，无需额外依赖（Python 3.9+）
+- 2026 年 12 月新增 50 个带中文注释的技能
 
 ## 适用场景
 
-- 为 Claude 类 agent 框架查找基因组学、蛋白质组学等生物医学技能
-- 按 SKILL.md 格式批量安装所需的领域分析技能
-- 了解生物医学 agent 技能生态的覆盖范围
+- 为生物医学研究任务查找可直接给 agent 使用的技能
+- 在本地离线检索技能目录并按主题比较来源
+- 用 bioskill 把文献管理、图表审查等技能安装到项目 skills 目录
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L28: > A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analy
-> L32: 1,723 deduplicated skills from 22 open-source repositories, organized into 16 categories. Each skill is a self-cont
+> L3:  Find AI agent skills for biomedical research.
+> L5:  1,690 &nbsp;local&nbsp;folders&nbsp;·&nbsp; 72 &nbsp;external&nbsp;entries
+> L58: ## Browse by Topic
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BioTender-max/awesome-bio-agent-skills 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 224 --> 245
-    line [225, 227, 229, 230, 233, 235, 238, 239, 241, 243, 244]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 226 --> 246
+    line [227, 229, 230, 233, 235, 238, 239, 241, 243, 244, 245]
 ```
 
-2026-11-20 225 → 2026-12-19 244（+19）
+2026-11-21 227 → 2026-12-20 245（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `015d73b196e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fda5967c81d5` · [字段定义](../../DATASET.md)*

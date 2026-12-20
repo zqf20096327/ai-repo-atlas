@@ -46,12 +46,12 @@ Ask Molty 是 OpenClaw 的文档 agent，运行 docs-chat.openclaw.ai 背后的 
 ```mermaid
 xychart-beta
     title "openclaw/ask-molty 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-29", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-29", "2026-12-20"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-20 29 → 2026-12-19 30（+1）
+2026-11-21 29 → 2026-12-20 30（+1）
 
 
 ---

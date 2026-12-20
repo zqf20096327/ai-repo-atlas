@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "experimaestro/experimaestro-python 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
+    x-axis ["2026-12-14", "2026-12-20"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-14 35 → 2026-12-19 35（+0）
+2026-12-14 35 → 2026-12-20 35（+0）
 
 
 ---

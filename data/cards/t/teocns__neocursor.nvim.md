@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "teocns/neocursor.nvim 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    title "teocns/neocursor.nvim 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
 ```
 
-2026-11-20 80 → 2026-12-19 81（+1）
+2026-11-21 81 → 2026-12-20 81（+0）
 
 
 ---

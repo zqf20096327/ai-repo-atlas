@@ -2,9 +2,9 @@
 
 ⭐ 53 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 组织维护
 
-**AI agent 提示词与 /skills 技能书：面向 agent 用户提升日常与编码用法**
+**面向 AI agent 用户的提示词/skills 魔法书合集（50+ /skills）**
 
-一本以提示词形式分发的 agent 技能书：包含 50 余个 /skills、23 个'Council'顾问角色，以及 prompt、.md 文件与设计模式，分三大板块——vibecoding 开发流程、日常生活 AI 集成工具、实验性提示工程。通过 Claude Code 插件市场命令、ChatGPT 插件、Grok Bots 模板或直接把仓库 URL 粘贴给任意 agent 完成安装；内容声明兼容任意 agent 或 harness，主要针对编码类 agent harness 设计与测试。无独立运行时，本体是提示词文本集合。
+以提示词拼写书形式组织的资源库：收录 50 余个 /skills、23 个 Council 成员提示、.md 文件与设计模式，聚焦三类内容——vibecoding 开发流程、日常生活/经营自动化工具、实验性提示工程技巧。设计为可在任意 agent 或 harness 中作为提示运行，主要通过向 agent 粘贴安装指令或 Claude Code 插件市场命令装入；README 自述主要在 Grok Bots 与 Codex/ChatGPT Desktop 两类应用上设计与测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 50+ /skills 与 23 个 Council 成员的提示词集合
-- 提供 /grim:terface:install/help/update 安装与更新技能
-- 兼容任意 agent 或 harness，含 Claude Code 插件市场安装路径
-- 覆盖编码流程、日常生活工具与实验性提示工程三类内容
+- 50+ /skills 与 23 个 Council 成员提示，覆盖编码、生活与提示实验
+- 通过粘贴 GitHub 链接或 Claude Code /plugin 命令即可安装
+- Grimterface 提供安装、帮助与更新三个入口 skill（含 patchNotes 检查）
+- 兼容任意 agent/harness，自述主要针对编码 agent harness
 
 ## 适用场景
 
-- 在 Claude Code 或 Cursor 里装一套现成的编码与工作流提示词技能
-- 用 AI 整理日常事务如买菜清单、餐食计划、待办与邮件
-- 学习与实验提示工程技巧和人类+机器协作模式
+- 给编码 agent 配一套开发流程与代码润色提示
+- 用 AI 管理日常事务如购物清单、餐食计划、邮件与待办
+- 学习与实验提示工程技巧
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L34: An AI Prompt Spellbook. Prompts, /skills & design patterns for getting the most out of any AI agent: everyday life,
 > L44: A collection of prompts, .md files, /skills, artifacts, code & design patterns for working & thinking with AI agent
-> L47: Over 50 /skills
+> L69: This spellbook was designed to work as a prompt.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MindGoblinStudios/grim-tome 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 34 --> 52
-    line [35, 48, 49, 50, 51]
+    title "MindGoblinStudios/grim-tome 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 34 --> 54
+    line [35, 48, 49, 50, 51, 53]
 ```
 
-2026-11-20 35 → 2026-12-19 51（+16）
+2026-11-21 35 → 2026-12-20 53（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b61db3b16e2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6f122c7d918a` · [字段定义](../../DATASET.md)*

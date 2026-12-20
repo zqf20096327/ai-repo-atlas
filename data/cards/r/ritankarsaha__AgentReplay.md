@@ -45,13 +45,13 @@ AgentReplay 记录 Agent 的每次 LLM 调用与工具调用，在本地以零�
 
 ```mermaid
 xychart-beta
-    title "ritankarsaha/AgentReplay 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "ritankarsaha/AgentReplay 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 54 --> 126
-    line [60, 120]
+    line [60, 120, 120]
 ```
 
-2026-12-18 60 → 2026-12-19 120（+60）
+2026-12-18 60 → 2026-12-20 120（+60）
 
 
 ---

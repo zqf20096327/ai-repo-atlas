@@ -1,10 +1,10 @@
 # NON-OS/microkernel
 
-⭐ 220 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 组织维护
+⭐ 220 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 个人维护
 
-**面向 AI 工作负载的隐私后量子能力微内核操作系统**
+**面向 AI 的隐私 Rust 微内核操作系统，本地 CPU 运行 LLM**
 
-以 Rust 编写的能力微内核操作系统，定位为在用户自有硬件上运行的隐私系统：默认走 Nym、可选 Tor，关机时擦除设备缓冲、进程内存、密钥库等状态。核心机制包括 52 位能力位的系统调用检查、capsule 隔离与 spawn gate 校验、ML-DSA-65+Ed25519 双签名与 STARK 证明的加载器校验、1,586 条 Lean 4 定理。内置 Tide 推理运行时在 CPU 上运行本地 LLM，并提供 NOX 代币的应用市场 Agora。0.9.4 尚未发布，未通过外部审计。
+一个用 Rust 编写的 capability 微内核操作系统，以隐私为默认策略：无持久化（关机即清除内存）、默认经 Nym/Tor 联网、后量子签名（ML-DSA-65 + Ed25519）与 STARK 证明校验内核。AI 方面通过内置的 Tide 在 CPU 上运行本地 LLM，支持与 llama.cpp 对比的解码基准；Agent 构建软件需通过预密封的验收测试。配套 Lean 4 形式化证明（1,586 条定理）、Agora/NOX 应用市场机制。当前为 0.9.4 pre-release，未发布、未经外部审计。构建需 Nix flakes，make 命令编译内核与胶囊，QEMU 可启动开发镜像。
 
 ## 筛选速览
 
@@ -20,38 +20,37 @@
 
 ## 能力要点
 
-- 能力微内核：无能力的调用返回 EPERM，越清单的 capsule 被 SIGSYS 结束
-- Tide 在 CPU 上解码本地 LLM，权重共享读取保证任意 CPU 类别输出一致
-- 1,586 条无 sorry 的 Lean 4 定理与 120 个 Kani 有界模型检查
-- 默认 Nym、可选 Tor 的隐私路由，关机即擦除状态（amnesia）
+- Tide 引擎在 CPU 上运行本地 LLM，按硬件类（AVX2/AVX-512/VNNI/AMX）给出与 llama.cpp 的解码对比数据
+- capability 微内核：52 位 capability 逐系统调用检查，无 capability 的调用返回 EPERM
+- Lean 4 形式化证明 1,586 条定理，无 sorry；另有 120 个 Kani 有界模型检查
+- 默认 Nym、备选 Tor 的隐私网络路由，无直接回退
 
 ## 适用场景
 
-- 在自有硬件上运行带本地 LLM 推理的隔离操作系统
-- 需要形式化证明的内核安全研究
-- 通过 NOX 市场发布应用、技能包或模型包
+- 在自有硬件上运行本地 LLM 而不经外部网络
+- 需要形式化验证与后量子签名的操作系统研究环境
+- 以隔离 capsule 方式运行驱动、服务与应用
 
 ## 场景标签
 
- · 领域:操作系统/系统软件
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14:  Private by default Nothing is kept unless the person installs. Nym by default, Tor the alternative, and no silent 
-> L9: The NØNOS desktop, and Files, Editor, Terminal and Processes, from a booted development image
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NON-OS/microkernel 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
-    y-axis "stars" 220 --> 222
-    line [221, 221]
+    x-axis ["2026-12-16", "2026-12-20"]
+    y-axis "stars" 219 --> 222
+    line [221, 220]
 ```
 
-2026-12-16 221 → 2026-12-19 221（+0）
+2026-12-16 221 → 2026-12-20 220（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8d2f1d60e6f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a443d029cad1` · [字段定义](../../DATASET.md)*

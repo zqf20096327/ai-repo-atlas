@@ -2,9 +2,9 @@
 
 ⭐ 103 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**为 AI agent 提供操作前的授权网关：四类决策、人工审核与审计日志**
+**给 AI agent 动作加授权门禁的引擎：审查、人审、全审计**
 
-Go 编写的开源授权引擎，位于 agent 与真实操作之间：动作执行前调用 HTTP 接口，返回 allow/deny/human_review/compute 四种决策，全部决策写入哈希链签名的审计日志。分层管线包括提示注入筛查、置信度门控、YAML/OPA/Rego/Cedar 策略、风险模型与会话污染追踪。声明自身不做强制执行，需 agent 侧遵守决策；单进程、SQLite 存储不支持多副本。提供 TS/Python/Go SDK、MCP server 与 dashboard。
+位于 AI agent 与外部动作之间的授权引擎：动作执行前调用引擎，返回 allow/deny/human_review/compute 四种决定。机制包括分层管线（提示注入筛查、置信度门、YAML/Rego/Cedar 策略、风险模型、会话污染追踪）、绑定到具体调用的人工审批（Slack/Teams/PagerDuty 通知）以及哈希链签名的可验证审计日志。引擎自托管于本地或自有基础设施，单进程运行，状态存于 SQLite；自身只给建议不强制执行，需 agent 侧组件遵从决定。MIT 许可，官网另提供托管版。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 编写的开源授权引擎，位于 agent 与真实操作之间：动作执�
 
 ## 能力要点
 
-- 四类决策：allow / deny / human_review / compute
-- 人工审核绑定具体调用，支持多审核人法定人数与常设授权
-- 哈希链签名审计日志，可验证、重放并导出 SIEM
-- 一次 HTTP 调用即可从任意语言或框架接入
+- 四种决定：allow/deny/human_review/compute
+- signed 哈希链审计日志，支持验证、重放、SIEM 导出
+- 人工审批绑定到具体调用，支持多审批人 quorum 与常设授权
+- 策略支持 YAML 角色、OPA/Rego、Cedar 与 CEL 参数条件
 
 ## 适用场景
 
-- agent 执行退款、发邮件、删记录等敏感操作前要求人工批准
-- 为编码 agent 设置护栏：允许编辑测试，部署与 secrets 转人工审核
-- 为 agent 动作生成可验证的合规审计证据
+- 让 agent 执行退款、发邮件、删记录等敏感动作前经人工审批
+- 给编码 agent 加护栏：编辑测试放行，安装部署转人工审查
+- 将 agent 决策日志导出为合规审计证据
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Go 编写的开源授权引擎，位于 agent 与真实操作之间：动作执�
 
 > L5:  Authorization engine for AI agents.
 > L30: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
-> L37: It's one HTTP call from any language or framework, every decision is written to a signed, hash-chained audit log, a
+> L90: Works with OpenAI, Anthropic, LangChain, LangGraph, CrewAI, Strands Agents, Vercel AI SDK and MCP.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Lelu-ai/lelu 星数(近 19 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 77 --> 104
-    line [79, 80, 81, 82, 85, 86, 88, 89, 90, 92, 93, 95, 97, 99, 100, 102, 101, 102, 102]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20"]
+    y-axis "stars" 77 --> 105
+    line [79, 80, 81, 82, 85, 86, 88, 89, 90, 92, 93, 95, 97, 99, 100, 102, 101, 102, 103]
 ```
 
-2026-11-20 79 → 2026-12-19 102（+23）
+2026-11-21 79 → 2026-12-20 103（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bc2c6fba98d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d2a0306c276b` · [字段定义](../../DATASET.md)*

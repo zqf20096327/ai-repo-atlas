@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/claude-code-essentials-vs-code 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
+    title "AgriciDaniel/claude-code-essentials-vs-code 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-19", "2026-12-20"]
     y-axis "stars" 66 --> 70
-    line [67, 68, 69]
+    line [67, 68, 69, 69]
 ```
 
-2026-11-20 67 → 2026-12-19 69（+2）
+2026-11-21 67 → 2026-12-20 69（+2）
 
 
 ---

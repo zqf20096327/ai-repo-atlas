@@ -45,13 +45,13 @@ Metheus 是一个 Android 应用，在骁龙手机的 NPU 上以自有引擎 Ken
 
 ```mermaid
 xychart-beta
-    title "Pixfanthav/Metheus 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 37 --> 40
-    line [38, 39]
+    title "Pixfanthav/Metheus 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 41]
 ```
 
-2026-12-18 38 → 2026-12-19 39（+1）
+2026-12-18 38 → 2026-12-20 41（+3）
 
 
 ---

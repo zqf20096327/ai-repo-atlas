@@ -41,12 +41,12 @@ openai 名下的 Role-Specific Plugins 仓库，README 仅说明这是即将推�
 ```mermaid
 xychart-beta
     title "openai/role-specific-plugins 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
-    y-axis "stars" 562 --> 565
-    line [564, 563, 563]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
+    y-axis "stars" 562 --> 567
+    line [564, 563, 566]
 ```
 
-2026-11-20 564 → 2026-12-19 563（-1）
+2026-11-21 564 → 2026-12-20 566（+2）
 
 
 ---

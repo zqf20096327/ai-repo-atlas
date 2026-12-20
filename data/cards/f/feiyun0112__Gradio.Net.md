@@ -45,13 +45,13 @@ Python 库 Gradio 的 .NET 移植：通过 gr.Interface / gr.Blocks 工厂函数
 
 ```mermaid
 xychart-beta
-    title "feiyun0112/Gradio.Net 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-12-19"]
-    y-axis "stars" 336 --> 340
-    line [339, 337, 338, 338]
+    title "feiyun0112/Gradio.Net 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
+    y-axis "stars" 336 --> 339
+    line [337, 338, 338]
 ```
 
-2026-11-20 339 → 2026-12-19 338（-1）
+2026-11-21 337 → 2026-12-20 338（+1）
 
 
 ---

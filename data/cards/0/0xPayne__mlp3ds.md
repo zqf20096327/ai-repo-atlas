@@ -41,6 +41,18 @@ mlp3ds 是面向 Nintendo 3DS homebrew 的 C99 神经网络库，构建多层感
 > L7: A network takes a fixed number of floats, such as 60 gyroscope readings or the 784 pixels of a drawing. It gives bac
 > L21: - **Learn from the player.** The console trains while your program runs, on a thread below the main loop's priority
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xPayne/mlp3ds 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-19 8 → 2026-12-20 10（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7ef1b01dfca5` · [字段定义](../../DATASET.md)*

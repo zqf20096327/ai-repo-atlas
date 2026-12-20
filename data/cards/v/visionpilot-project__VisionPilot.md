@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 个人维护
 
-**面向自动驾驶研究者的 BeamNG 仿真感知与控制平台**
+**基于 BeamNG.tech 的模块化自动驾驶仿真与感知研究平台**
 
-基于 BeamNG.tech 模拟器的模块化 Python 项目，用于自动驾驶研究与原型验证。感知侧使用 UFLDv2 车道检测、YOLO 目标/交通灯/标志检测与 CNN 标志分类，控制侧采用 MPC 并以 PID 为基线，配备相机/LiDAR/毫米波雷达多传感器套件，经 Foxglove 实时可视化。运行需先安装 BeamNG.tech，并从 release 下载预训练模型权重。当前架构重构中：传统 CV 车道管线已移除，车辆暂不能自主转向；容器化微服务架构为设计文档，现阶段模型在进程内运行。
+面向自动驾驶研究与原型的模块化 Python 项目，构建于 BeamNG.tech 仿真器之上：使用 UFLDv2 做车道检测、YOLOv11 做多类目标/交通灯/标志检测、CNN 做标志分类，配 MCP 控制（PID 基线）实现转向与速度控制，通过 Foxglove 做实时可视化。使用前需自行下载安装 BeamNG.tech 与预训练模型包；README 声明架构重构进行中，传统 CV 车道管线已移除，重构落地前车辆不能自主转向。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- UFLDv2 车道点投影至地面并拟合 MPC 跟随的车道中心多项式
-- YOLO 多类目标检测（车辆/行人/骑行者）与标志、信号灯检测分类
-- 前向雷达用于紧急制动与巡航控制，LiDAR 用于障碍检测
-- YAML 模块化配置；规划的容器化微服务架构（每感知任务一个 Flask 服务）
+- UFLDv2 车道点投影到地面并拟合为车辆坐标系下的车道多项式
+- YOLOv11 多类目标检测与 CNN 标志分类，输出可由 Foxglove 实时查看
+- MPC 转向与速度控制，PID 作为基线控制器
+- 设计中的容器化微服务架构（Flask 感知服务 + Aggregator 编排）
 
 ## 适用场景
 
-- 在 BeamNG.tech 仿真中测试车道保持与感知管线
-- 搭建 AEB、ACC 等驾驶辅助功能原型
-- 通过 Foxglove 查看 LiDAR 点云与车辆遥测
+- 在 BeamNG.tech 仿真环境中做车道保持与感知算法原型
+- 验证 AEB、自适应巡航等安全辅助功能的仿真表现
+- 通过 Foxglove 查看 LiDAR 点云与车辆遥测数据
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`目标检测` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: A modular Python project for autonomous driving research and prototyping, built on the BeamNG.tech simulator. Vision
-> L11: - **Lane Detection**: UFLDv2 lane points projected to the ground plane and fitted in metric vehicle coordinates
-> L16: - **Control**: MPC for steering and speed, with a PID controller as a baseline
+> L113: The simulation will initialize BeamNG.tech, load the perception models, and begin streaming sensor data and AI pre
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "visionpilot-project/VisionPilot 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-20"]
     y-axis "stars" 42 --> 49
     line [43, 44, 45, 46, 48, 48]
 ```
 
-2026-11-20 43 → 2026-12-19 48（+5）
+2026-11-21 43 → 2026-12-20 48（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fef53f5344c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `79d8c3fbd63c` · [字段定义](../../DATASET.md)*

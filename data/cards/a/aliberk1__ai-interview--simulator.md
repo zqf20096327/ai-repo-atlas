@@ -41,6 +41,18 @@
 > L3: **LangGraph**, **FastAPI**, **PostgreSQL (`pgvector`)** ve **WebRTC / WebSocket** tabanlı, gerçek zamanlı **söz kesi
 > L5: Adayın PDF özgeçmişini anlamlı bölümlere (`Summary`, `Experience`, `Projects`, `Skills`, `Education`) ayırarak `pgve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aliberk1/ai-interview--simulator 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `88b257255d02` · [字段定义](../../DATASET.md)*

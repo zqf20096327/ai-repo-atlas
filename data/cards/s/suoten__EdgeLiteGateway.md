@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "suoten/EdgeLiteGateway 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "suoten/EdgeLiteGateway 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 63 --> 67
-    line [64, 66]
+    line [64, 66, 66]
 ```
 
-2026-11-20 64 → 2026-12-19 66（+2）
+2026-11-21 64 → 2026-12-20 66（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L52: - 📦 **Zero dependencies** — plain Node.js, ~2 000 lines, no `npm install` required.
 > L181: |`image`|Generate or edit a raster image. Modes: `checked` (default — inspect and fix real faults) or `direct` (fa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "x0doit/claude-codex-mcp 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-19 5 → 2026-12-20 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bd3aa0417a9d` · [字段定义](../../DATASET.md)*

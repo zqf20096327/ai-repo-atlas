@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "canyrtcn/QuotaDeck 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-19"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-17", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-17 3 → 2026-12-19 3（+0）
+2026-12-17 3 → 2026-12-20 4（+1）
 
 
 ---

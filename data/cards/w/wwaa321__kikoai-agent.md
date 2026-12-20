@@ -41,6 +41,18 @@
 > L23: KikoAI 是一款以**个人知识管理与长期协作**为核心定位的本地 AI Agent 平台。笔记以标准 Markdown 文件保存在你的文件夹里，对话、记忆、任务与应用数据存放在本地 SQLite 数据库中。
 > L114: - **模型接入**：通过 `openai` SDK 兼容 OpenAI 接口，支持 DeepSeek、通义千问、智谱 AI、OpenAI 以及 Ollama 本地模型
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wwaa321/kikoai-agent 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-19 6 → 2026-12-20 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3a9ce14d851f` · [字段定义](../../DATASET.md)*

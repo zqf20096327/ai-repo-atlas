@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的宿主插件：启动时调用 systemPrompt.section(
 
 ```mermaid
 xychart-beta
-    title "yingjian666/dsh-zh-thinking 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-11-26", "2026-12-19"]
+    title "yingjian666/dsh-zh-thinking 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-19", "2026-12-20"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27]
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-20 24 → 2026-12-19 27（+3）
+2026-11-21 24 → 2026-12-20 27（+3）
 
 
 ---

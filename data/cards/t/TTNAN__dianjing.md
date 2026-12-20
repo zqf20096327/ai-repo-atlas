@@ -41,6 +41,18 @@
 > L85: 填入任意 **OpenAI 兼容的视觉模型**后，会多出两个功能：**AI 识别**（自动认出元素，指出问题并推荐改法）和**三个方案预览**。支持 OpenAI、通义千问、智谱 GLM、Gemini、OpenRouter 和本地
 > L7: AI 生成的界面总差那么一点。把截图拖进来，圈出你觉得不对的地方，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TTNAN/dianjing 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e5aefa0db603` · [字段定义](../../DATASET.md)*

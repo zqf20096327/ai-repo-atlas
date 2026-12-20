@@ -44,13 +44,13 @@ ElevenLabs 官方维护的 monorepo，提供 5 个 npm 包：核心 TS/JS 客户
 
 ```mermaid
 xychart-beta
-    title "elevenlabs/packages 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-29", "2026-12-19"]
-    y-axis "stars" 121 --> 125
-    line [122, 123, 124, 124]
+    title "elevenlabs/packages 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-29", "2026-12-20"]
+    y-axis "stars" 122 --> 125
+    line [123, 124, 124]
 ```
 
-2026-11-20 122 → 2026-12-19 124（+2）
+2026-11-21 123 → 2026-12-20 124（+1）
 
 
 ---

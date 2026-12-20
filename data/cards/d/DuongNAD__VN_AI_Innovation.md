@@ -42,6 +42,18 @@
 > L9: - **AI 3 giai đoạn được kiểm soát chặt (grounded):** nhận diện ý định → khảo sát bằng câu hỏi động lấy từ CSDL quy đ
 > L17: Next.js 16 (App Router) · Prisma 5 + PostgreSQL · Docker · FPT AI Marketplace (LLM `DeepSeek-V4-Flash`, STT `FPT.AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DuongNAD/VN_AI_Innovation 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e1724aa53780` · [字段定义](../../DATASET.md)*

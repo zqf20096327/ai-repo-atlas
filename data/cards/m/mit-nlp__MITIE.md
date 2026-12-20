@@ -41,6 +41,18 @@ MITIE 是一个信息抽取库与工具集，提供命名实体抽取、二元�
 > L5: tools. The current release includes tools for performing [named entity
 > L10: MITIE is built on top of dlib, a high-performance machine-learning library[1], MITIE makes use of several state-of-
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mit-nlp/MITIE 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2958 --> 2960
+    line [2959, 2959]
+```
+
+2026-12-19 2,959 → 2026-12-20 2,959（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `df3cbdb193dc` · [字段定义](../../DATASET.md)*

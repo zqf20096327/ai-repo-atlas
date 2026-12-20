@@ -45,13 +45,13 @@ Rust 编写的本地记忆基座：以 256KB 全息块（.leg3，8192D q/p、BLA
 
 ```mermaid
 xychart-beta
-    title "staticroostermedia-arch/engram 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-19"]
+    title "staticroostermedia-arch/engram 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-19", "2026-12-20"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-20 21 → 2026-12-19 23（+2）
+2026-11-21 21 → 2026-12-20 23（+2）
 
 
 ---

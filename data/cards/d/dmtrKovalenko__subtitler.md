@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "dmtrKovalenko/subtitler 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 388 --> 391
-    line [390, 389, 389]
+    title "dmtrKovalenko/subtitler 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 388 --> 390
+    line [389, 389]
 ```
 
-2026-11-20 390 → 2026-12-19 389（-1）
+2026-11-21 389 → 2026-12-20 389（+0）
 
 
 ---

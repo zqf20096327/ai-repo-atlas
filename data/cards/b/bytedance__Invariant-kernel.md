@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bytedance/Invariant-kernel 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 27 --> 37
-    line [28, 36]
+    title "bytedance/Invariant-kernel 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 27 --> 42
+    line [28, 36, 41]
 ```
 
-2026-12-18 28 → 2026-12-19 36（+8）
+2026-12-18 28 → 2026-12-20 41（+13）
 
 
 ---

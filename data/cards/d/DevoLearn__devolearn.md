@@ -41,6 +41,18 @@
 > L30: seg_pred = segmentor.predict(image_path = "sample_data/images/seg_sample.jpg")
 > L104: model = lineage_population_model(device = "cpu")
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DevoLearn/devolearn 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
+```
+
+2026-12-19 54 → 2026-12-20 54（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0a3eb97d8307` · [字段定义](../../DATASET.md)*

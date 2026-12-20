@@ -44,12 +44,12 @@ Hugging Face 官方维护的 VS Code 扩展，将 Hugging Face Inference Provide
 ```mermaid
 xychart-beta
     title "huggingface/huggingface-vscode-chat 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
     y-axis "stars" 97 --> 100
     line [99, 98, 98]
 ```
 
-2026-11-20 99 → 2026-12-19 98（-1）
+2026-11-21 99 → 2026-12-20 98（-1）
 
 
 ---

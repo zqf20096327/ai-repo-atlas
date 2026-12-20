@@ -41,6 +41,18 @@
 > L11: 本仓库专注于**高保真 Kling 提示词**：Kling 3.0 / Omni、I2V / Seedance（X 精选）、T2I 肖像、电影感、广告、UGC、动漫、短剧、特效，以及 **API / SDK / 生产工作流**，帮
 > L13: 结构与风格参考 awesome-seedance（**sibling 互链**）。欢迎阅读 CONTRIBUTING.md 与 周更日志。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DSeaStar/awesome-kling 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7a42c728021d` · [字段定义](../../DATASET.md)*

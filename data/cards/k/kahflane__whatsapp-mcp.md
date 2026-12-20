@@ -42,6 +42,18 @@
 > L7: Works with **any MCP client** — Claude Code, Claude Desktop, Cursor, Windsurf, VS Code (Copilot), OpenAI Codex CLI, 
 > L125: One process is *both* the MCP server and the WhatsApp client — a single long-lived WebSocket shared by every tool,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kahflane/whatsapp-mcp 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e58de5500aac` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
 
-**给 Pi Coding Agent 提供跨压缩轮次的状态化上下文压缩扩展**
+**Pi Coding Agent 的上下文压缩扩展：跨长会话保留决策与待办**
 
-Pi Coding Agent 的扩展：在长会话中执行有状态压缩，归档旧工具输出为检索标记、以稳定 ID 维护决策/规则/待办的记录、生成可在预算内渲染的摘要，并支持从归档按需读回原文证据；摘要默认需人工审核，附 undo 备份恢复。通过 pi install 从 npm 安装，需 Pi 1.6.1+ 与 Node.js 22.19+。基准为 53 个离线回放点的字节数对比，作者注明未测量真实网络、价格或回答质量。可选 session 导航与项目记忆插件独立工作。
+面向 Pi Coding Agent 的扩展包，将长时间编码会话中的决策、已完成的修复与未完成工作压缩为供下一轮使用的工作集，并为条目分配稳定 ID、用代码规则校验模型提议的变更。清理过程本地运行、不调用模型；压缩按上下文占用（默认 80%）与冷却时间触发，渲染时适配目标模型的 token 预算。需要 Pi 1.6.1+ 与 Node.js 22.19+，另提供 Session 导航与 Memory 记忆两个可选包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pi Coding Agent 的扩展：在长会话中执行有状态压缩，归档旧工�
 
 ## 能力要点
 
-- 归档-摘要分离：清理旧工具输出无需调用模型，保留指令与错误原文
-- Block 引擎以稳定 ID 维护决策与待办记录，并对摘要做证据校验
-- /smart-compact undo 可查看备份并恢复到新会话
-- 离线回放基准：53 个压缩点，请求字节数较原生 Pi 减少 78.8%
+- Block 引擎为决策/规则/问题分配稳定 ID 并对照引用消息校验
+- 本地清理不调用模型，可用 smart_context 搜索归档工具输出并读取原文
+- 自动压缩阈值 80% 上下文占用，10 分钟冷却；支持 undo 备份恢复
+- 提供 Session 锚点导航与 Memory 项目记忆两个独立可选包
 
 ## 适用场景
 
-- 长编码会话中保留早期决策与待办事项
-- 压缩后仍按需找回被归档的工具输出原文
-- 压缩摘要先人工审核再应用，防止信息丢失
+- 长编码会话中让 agent 保留已定决策与未完成事项
+- 压缩后需要检索归档的工具输出原文作为证据
+- 在新会话间进行带上下文的 handoff 交接
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Pi Coding Agent 的扩展：在长会话中执行有状态压缩，归档旧工�
 
 ## 证据(README 行号)
 
-> L5: Smart Compact is a stateful compaction engine for Pi Coding Agent.
-> L20: Pi 1.6.1+ · Node.js 22.19+ · No memory server, extra runtime or add-on required.
-> L23: pi install npm:pi-smart-compact
+> L3: **The context compiler for Pi Coding Agent.**
+> L9: Smart Compact compiles hours of code, commands and conversation into a
+> L28: pi install npm:pi-smart-compact
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "alpertarhan/pi-smart-compact 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-20 40 → 2026-12-19 40（+0）
+2026-11-21 40 → 2026-12-20 40（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `94e18d66abfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fb817be49197` · [字段定义](../../DATASET.md)*

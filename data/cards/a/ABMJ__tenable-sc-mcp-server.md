@@ -40,6 +40,18 @@
 > L10: Production-ready Model Context Protocol (MCP) server for Tenable Security Center Plus. Features intelligent caching
 > L104: MCP Client (OpenCode/Claude)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ABMJ/tenable-sc-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3740daf072b6` · [字段定义](../../DATASET.md)*

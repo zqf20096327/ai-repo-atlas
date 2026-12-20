@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sodam-ai/SoDam-Agent-Desktop-Skills 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-19"]
+    x-axis ["2026-12-09", "2026-12-20"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-19 4（+0）
+2026-12-09 4 → 2026-12-20 4（+0）
 
 
 ---

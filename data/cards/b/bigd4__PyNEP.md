@@ -46,12 +46,12 @@ PyNEP 为 GPUMD 中的机器学习势 NEP 提供 Python 接口：提供 ASE calc
 ```mermaid
 xychart-beta
     title "bigd4/PyNEP 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-10-23"]
+    x-axis ["2026-10-18", "2026-12-20"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-10-18 71 → 2026-10-23 71（+0）
+2026-10-18 71 → 2026-12-20 71（+0）
 
 
 ---

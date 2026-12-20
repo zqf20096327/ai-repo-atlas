@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
 
-**AI 日志压缩工具：更快地无损压缩海量 agent 日志**
+**面向 AI/agent 日志的无损压缩 CLI 与 Python 库**
 
-面向 agent 日志的存储工具，当前聚焦第一步——压缩：利用语言模型实现文本日志的无损压缩，通过 GPU 加速比直接用 LLM 压缩快得多，支持跨机器运行与字节级一致的归档。提供命令行与 Python API 双入口，含 --long 高压缩比模式、逐帧 CRC32 校验、--verify 与 --doctor 一致性检查；二进制或极小输入回退到 xz。筛选（screening）与监控（monitoring）功能标注为即将推出。压缩实现基于 gptzip（Apache-2.0）。
+ilogs 针对日益增多的 agent 日志提出存储、筛选、监控三步规划，当前聚焦第一步：用 LLM 对海量文本日志做压缩。通过自研模型加速 LLM 压缩并支持跨机器解压，提供 CLI 与 Python API，--long 模式换取更高压缩比，归档内记录所用模型，逐帧 CRC32 校验并支持 --verify/--doctor 一致性检查，二进制或极小输入回退到 xz。需要 Python 3.11+ 与 C 编译器，可在 NVIDIA GPU、Apple 芯片 GPU 或 CPU 上运行并产出字节一致的归档。筛选与监控功能尚未发布。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 基于语言模型的无损日志压缩，GPU/CPU 跨平台字节一致
-- CLI 与 Python API 双入口，支持流式处理任意大小文件
-- 逐帧 CRC32 校验，--verify/--doctor 保证归档可复现
-- 二进制或极小输入自动回退 xz 压缩
+- LLM 压缩加速，跨 NVIDIA GPU/Apple 芯片 GPU/CPU 产出字节一致归档
+- --long 模式提升压缩比（14.6 vs 12.7），约慢 7 倍
+- 逐帧长度与 CRC32 校验，--verify 与 --doctor 做解码一致性检查
+- 文本走模型、二进制或极小输入回退 xz，压缩基于 gptzip（Apache-2.0）
 
 ## 适用场景
 
-- 压缩海量的 agent 运行日志以降低存储成本
-- 需要逐字节还原原始日志的归档场景
-- 校验归档在目标机器上可精确复现
+- 压缩堆积的 agent trace 日志以降低存储成本
+- 跨机器无损还原日志（逐字节一致）
+- 复现/研究 LLM 文本压缩的基准与微调（research 目录）
 
 ## 场景标签
 
- · 领域:AI 基础设施/日志工具
+ · 领域:AI 基础设施/日志与可观测性
 
 ## 证据(README 行号)
 
 > L7: We will soon be swamped with agent logs, like agent traces recording how swarms built our software or did something 
 > L11: LLMs are great at compressing text but slow. ilogs makes that **way faster** (blog post) & makes it work across mac
-> L50: # ⏳ Step 2 & 3 (Screening & Monitoring) coming soon!
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "voyage-ai/ilogs 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 14 --> 58
-    line [17, 47, 55]
+    title "voyage-ai/ilogs 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 63
+    line [17, 47, 55, 59]
 ```
 
-2026-12-17 17 → 2026-12-19 55（+38）
+2026-12-17 17 → 2026-12-20 59（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7b792e1f3483` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `46b008842c7a` · [字段定义](../../DATASET.md)*

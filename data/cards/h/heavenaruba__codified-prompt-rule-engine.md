@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "heavenaruba/codified-prompt-rule-engine 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 121 --> 123
     line [122, 122]
 ```
 
-2026-11-20 122 → 2026-12-19 122（+0）
+2026-11-21 122 → 2026-12-20 122（+0）
 
 
 ---

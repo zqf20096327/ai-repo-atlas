@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
 
-**Mac 本地录音转写与 AI 会议纪要，音频不上传**
+**给开会的人：本地录音转文字并生成带时间戳溯源的会议纪要**
 
-面向 Mac 用户的本地优先会议纪要应用：录制 Zoom/Teams/腾讯会议等系统音频与麦克风，在设备端完成语音转写与说话人分离，再由所选 LLM 生成结构化纪要（主题、决策、行动项、风险）。纪要每行带时间戳跳回录音原文，分析因果时生成鱼骨图，每个分支绑定原话引用并标记无证据分支。桌面版无需 Python/ffmpeg，首次启动约下载 644 MB 模型；另有基于 FunASR 的命令行版本需 Python 3.11+ 与 ffmpeg。
+面向 Windows 与 macOS 的开源桌面应用，录制 Zoom/Teams/飞书等会议与麦克风的音频，在本地完成转录与说话人分离，由所选 LLM 生成含主题、决议、待办与风险的结构化纪要，每条结论带时间戳可回听原话，并生成绑定引文的鱼骨图。支持中英混合识别、实时纪要、跨会议搜索、多格式导出（PDF/Word/SRT/Obsidian）与群机器人分享。转录可完全离线，纪要可通过 Ollama 离线生成；桌面安装包约 13 MB，语音模型首次启动另行下载。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 设备端转写与说话人分离，音频不上传
-- 纪要每行带时间戳，鱼骨图分支绑定原话并标记 no evidence
-- 多种本地语音模型可切换（X-ASR/SenseVoice/Paraformer 等）
-- 支持 PDF/Word/SRT/Obsidian/群机器人导出，中英双语界面
+- 本地转录与说话人分离，录音不上传，Ollama 可离线生成纪要
+- 纪要每条带时间戳可回听原话，鱼骨图分支绑定引文并标记无证据结论
+- 多种可换本地语音模型（X-ASR zh-en 默认、SenseVoice、Paraformer 等）
+- 导出 PDF/Word/SRT/Obsidian，支持飞书/钉钉/企业微信群机器人推送
 
 ## 适用场景
 
-- 会议后自动生成带出处的结构化纪要与行动项
-- 在离线或保密环境下处理会议录音
-- 跨会议全文搜索并跳转到原话
-- 将纪要与鱼骨图导出到 Obsidian/Excalidraw 继续编辑
+- 希望录音不上传、在本地完成会议记录与待办提取
+- 中英混合的线上会议需要区分说话人的文字记录
+- 需要一个免费开源的 Otter.ai/飞书妙记类替代工具
+- 复盘会议时按时间戳回听每个结论的原话依据
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5:  Every meeting, heard. Local-first AI meeting notes for Mac. Your audio stays on your machine, and every conclusion 
-> L18: Tingo records the audio of Zoom, Teams, Google Meet, Tencent Meeting or Feishu calls together with your microphone,
-> L22: - **Audio never leaves your Mac.** Speech recognition and speaker diarization run locally; nothing is uploaded. Min
+> L23: Tingo records the audio of Zoom, Teams, Google Meet, Tencent Meeting or Feishu calls together with your microphone,
+> L27: - **Your audio stays on your computer.** Transcription and speaker diarization run locally. A cloud model receives 
+> L33: Looking for a **free, open-source, local alternative to Otter.ai, Granola, Fireflies.ai or Fathom**, an AI meeting 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tancheng33/tingo 星数(近 10 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19"]
-    y-axis "stars" 47 --> 57
-    line [48, 49, 50, 51, 52, 53, 54, 55, 56, 56]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-20"]
+    y-axis "stars" 47 --> 58
+    line [48, 49, 50, 51, 52, 53, 54, 55, 56, 57]
 ```
 
-2026-11-20 48 → 2026-12-19 56（+8）
+2026-11-21 48 → 2026-12-20 57（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ac1ba264dfe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `85c2e4640642` · [字段定义](../../DATASET.md)*

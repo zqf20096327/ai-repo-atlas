@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ranajahanzaib/agent-tool-selection-tester 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-20 4 → 2026-12-19 4（+0）
+2026-11-21 4 → 2026-12-20 4（+0）
 
 
 ---

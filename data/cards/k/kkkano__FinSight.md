@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kkkano/FinSight) · 个人维护 · 中文 README
 
-**面向投资者的多智能体会话式金融研究平台**
+**面向投资者与开发者的证据可溯源 AI 金融研究平台**
 
-FinSight 用真实行情、财报、新闻数据支持提问、追问、股票比较、研究报告与预测复盘，主工作区含 Today、Dashboard、Chat、History。核心机制包括主研究员通过 spawn_agents 并行委派专业角色、ToolResult 统一工具信封、最多 4 轮的只读核查流程、按 owner/session/run 隔离的来源记录，以及用户 Prediction/Outcome 与固定公开账本的预测评分。组合管理、筛选、回测与自动交易明确不属于当前产品范围。
+以证据优先机制组织 AI 金融研究：单一原生 tool-calling 研究运行时协调主研究员与 7 个专家角色，所有引用、财务表格与图表绑定持久化的原始数据记录（RunData）并带整数引用编号；量化计算派发至隔离 Docker Python 容器，正式报告经只读事实校验（限 4 轮/90 秒）并保留版本化修订；另提供公开 US20 五日预测账本。技术栈为 FastAPI、React 19、PostgreSQL 16。明示不做组合管理、选股、回测与自动交易。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FinSight 用真实行情、财报、新闻数据支持提问、追问、股票�
 
 ## 能力要点
 
-- 主研究员 + 专业角色的多智能体研究循环，支持并行委派
-- 正式报告经只读核查流程（最多 4 轮、90 秒上限）后交付
-- 数值图表从真实数据句柄生成，不依赖模型重抄
-- 用户预测与固定 US20 公开账本分别采样与评分
+- 原生 tool-calling 循环 + 7 个声明式专家角色，支持一级并行委派
+- 图表/表格直接绑定真实数据句柄，量化计算在隔离容器中运行
+- 只读事实校验器与整数内联引用，修订保留版本历史
+- 公开 US20 预测账本按冻结评估协议记录每次预测结果
 
 ## 适用场景
 
-- 对股票提出研究问题并获得带编号来源的报告
-- 比较多只股票的基本面与新闻信息
-- 记录个人预测并在后续复盘战绩
+- 查询个股行情、财报与新闻并要求每条结论可溯源
+- 在隔离沙箱中运行确定性金融量化计算
+- 查阅公开预测账本核验历史预测准确度
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ FinSight 用真实行情、财报、新闻数据支持提问、追问、股票�
 
 ## 证据(README 行号)
 
-> L3:  可信行情、可验证 AI 判断与证据化金融研究
-> L5: FinSight 用真实行情、财报、新闻和可回读来源支持提问、追问、股票比较、研究报告和预测复盘。主工作区为 Today、Dashboard、Chat、History，公开战绩和只读分享保持独立。组合管理、筛选、回测与自动交易不属于
-> L41: |自主研究|唯一原生工具调用循环；主研究员与专业角色共用模型协议、资料和预算，工具能力不支持时明确拒绝|
+> L26: **FinSight AI** takes a strict evidence-first approach: a single **native tool-calling research runtime** (`backend
+> L60: - **Native Multi-Role Research Runtime** — One native tool-calling loop (`backend/agent_runtime/loop.py`) shared by
+> L5: **Evidence-Backed AI Financial Research Platform**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kkkano/FinSight 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-03", "2026-12-17", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-17", "2026-12-20"]
     y-axis "stars" 62 --> 67
     line [63, 64, 65, 66, 66]
 ```
 
-2026-11-20 63 → 2026-12-19 66（+3）
+2026-11-21 63 → 2026-12-20 66（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1cd38f2493bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `45d7ad37d519` · [字段定义](../../DATASET.md)*

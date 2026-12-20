@@ -46,12 +46,12 @@ Go 编写的自托管编排平台，内置 Vue 3 界面与 PostgreSQL 存储，�
 ```mermaid
 xychart-beta
     title "phankieuphu/RunFoundry 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-18 14 → 2026-12-19 14（+0）
+2026-12-18 14 → 2026-12-20 14（+0）
 
 
 ---

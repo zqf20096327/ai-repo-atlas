@@ -41,6 +41,18 @@
 > L21:  Built for precision hard-surface coding workflows with zero overhead on local inference engines (such as <code>MyQ
 > L60:  - Streams live collapsible **Thought process** blocks natively from **`MyQwenEngine`** (`reasoning_effort` + `delt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alonlevy01/Poseidon-CLI 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `1e9b813e634f` · [字段定义](../../DATASET.md)*

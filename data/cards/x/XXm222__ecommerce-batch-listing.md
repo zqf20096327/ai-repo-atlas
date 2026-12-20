@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
 
-**电商商家批量保存商品草稿的桌面工具，含 MCP 接入**
+**给电商商家批量整理商品资料并按店保存上架草稿的桌面工具**
 
-Electron 桌面应用，支持拼多多、淘宝/天猫、抖店三平台：从 Excel 导入或采集本店在售商品，在本机 SQLite 资料库核对图片、规格、价格与库存后，按店铺批量保存草稿，正式发布仍由商家后台确认。内置 MCP 通道提供 15 个工具（读取模板、查看商品、保存草稿、查询任务），供外部 AI 客户端接入操作。公开版遵循 PolyForm Noncommercial 1.0.0，多店并发、AI 生图等功能属商业版 Pro，需书面授权。
+基于 Electron 的桌面应用，支持拼多多、淘宝/天猫、抖店三平台：从 Excel 模板导入或采集自家在售商品（1–50 件），在本机核对图片、规格、价格和库存后按店铺批量保存草稿，正式发布仍需商家后台确认。内置 MCP 通道（公开版 15 个工具），外部 AI Agent 可通过 get_template_spec、list_products、save_to_draft 等工具读取模板、查看商品并保存草稿。公开版遵循 PolyForm Noncommercial 许可，多店并发、AI 生图等功能在商业版 Pro 中提供。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Electron 桌面应用，支持拼多多、淘宝/天猫、抖店三平台：从 
 
 ## 能力要点
 
-- 支持拼多多、淘宝/天猫、抖店的批量草稿保存，各平台类目覆盖范围在 README 列明
-- MCP 通道 15 个工具（get_template_spec/list_products/save_to_draft/get_tasks 等），可被 MCP 客户端调用
-- 本机 SQLite 资料库，同平台同类目商品资料可跨店铺复用
-- 提供 Windows x64 与 macOS Apple 芯片安装包，附 SHA-256 校验值
+- 支持拼多多、淘宝/天猫、抖店的草稿批量保存与 Excel 模板导入
+- MCP 通道提供 15 个工具，供外部 AI Agent 采集、整理与保存草稿
+- 同平台同类目商品资料可跨店铺复用，无需重新导入
+- Windows x64 与 macOS Apple 芯片安装包，macOS 已签名并公证
 
 ## 适用场景
 
-- 把 Excel 商品资料批量导入并按店铺保存草稿
-- 采集自己在售商品，导出资料给同事或其他店铺复用
-- 通过 MCP 客户端让 AI 助手自动整理资料并保存草稿
+- 整理一次商品资料后向多家店铺批量上架草稿
+- 采集自家在售商品复用图片和规格
+- 通过 MCP 让 AI Agent 自动整理商品并保存草稿
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Electron 桌面应用，支持拼多多、淘宝/天猫、抖店三平台：从 
 
 > L9: **电商批量上架助手**支持拼多多、淘宝 / 天猫和抖店。导入 Excel 或采集自家在售商品，在本机核对图片、规格、价格和库存，再按店铺批量保存草稿。**正式发布由你在商家后台确认。**
 > L78:  通过 MCP 接入 AI 助手
-> L33: |MCP 接入|15 个工具，覆盖采集、整理与草稿|23 个工具，支持生图、审图和入库|
+> L86: 公开版可用 `get_template_spec` 读取模板规范，用 `list_products` 查看商品。确认店铺和商品后，调用 `save_to_draft` 保存草稿，再用 `get_tasks` 查询结果。完整工具清单
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "XXm222/ecommerce-batch-listing 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 41 --> 46
-    line [42, 44, 45]
+    title "XXm222/ecommerce-batch-listing 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 41 --> 47
+    line [42, 44, 45, 46]
 ```
 
-2026-12-16 42 → 2026-12-19 45（+3）
+2026-12-16 42 → 2026-12-20 46（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5a9f4e55a182` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b3474012ab6a` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ paperpipe 通过 CLI 维护本地论文库，存储 PDF、LaTeX 源码、提取�
 ```mermaid
 xychart-beta
     title "hummat/paperpipe 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-20 39 → 2026-12-19 39（+0）
+2026-11-21 39 → 2026-12-20 39（+0）
 
 
 ---

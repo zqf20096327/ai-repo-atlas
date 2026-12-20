@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · 推送 2026-12-18 · [GitHub](https://github.com/yuxiaopeng/hacker-news-summarizer) · [官网](https://yuxiaopeng.com/hacker-news-summarizer/) · 个人维护 · 中文 README
 
-**面向中文读者的 Hacker News Top100 每日 AI 摘要**
+**用 Gemini 为中文读者总结 Hacker News 热门文章的每日摘要站**
 
-每日通过 Google Gemini API 抓取 Hacker News 热门文章，生成中文摘要并翻译为简体中文，README 即为自动生成的产物，首页展示 Top 10 摘要并链接 Top 100 版本。每条摘要包含原文标题、原文链接与中文内容概括，并以历史记录表形式归档自 2025 年 7 月以来的每日快照（500 余期）。README 内未提供安装、部署或复现运行的说明。
+由 GitHub Actions 类自动化流程生成的 Hacker News 摘要页面：每日调用 Google Gemini API 对热门文章生成中文摘要并翻译，README 内展示 Top 10 条目（含原文标题、原文链接与中文摘要），并提供 Top 100 页面入口与按日期组织的历史记录归档。页面标注最后自动更新时间。本仓库可见内容为生成的 Markdown 摘要页面，README 中未包含安装、部署或运行说明。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 使用 Google Gemini API 生成每日摘要
-- 摘要翻译为简体中文并保留原文标题与链接
-- 覆盖 Hacker News Top 100，README 首页展示 Top 10
-- 按日期归档历史快照（500 余期）
+- 每日自动更新，读取 Hacker News 热门文章生成中文摘要
+- 提供 Top 10 与 Top 100 两级摘要内容
+- 含原文标题与原文链接的逐条对照格式
+- 按日期归档的历史记录列表
 
 ## 适用场景
 
-- 中文读者快速了解 Hacker News 每日热门内容
-- 按日期回溯某天的社区热点文章
-- 浏览 AI 领域新闻的中文摘要
+- 每日浏览 Hacker News 热门文章的中文摘要
+- 对某条摘要感兴趣时跳转原文链接阅读
+- 回溯查看此前某天的热门文章摘要
 
 ## 场景标签
 
-`AI 写作` `精选清单` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L1: # Hacker News 每日摘要
-> L6: ## 1. Mistral 5 Nano 与 Flash 发布
-> L88: ## 历史记录
+> L5: *最后自动更新时间: 2026-12-18 21:18:54*
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yuxiaopeng/hacker-news-summarizer 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-11-29", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-28", "2026-11-29", "2026-12-18", "2026-12-20"]
     y-axis "stars" 31 --> 34
     line [32, 33, 32, 33, 33]
 ```
 
-2026-11-20 32 → 2026-12-19 33（+1）
+2026-11-21 32 → 2026-12-20 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e42bbee5a569` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `99a61e1ec503` · [字段定义](../../DATASET.md)*

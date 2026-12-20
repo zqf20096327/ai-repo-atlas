@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/genaiops-promptflow-template 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 368 --> 371
-    line [370, 369, 369]
+    title "microsoft/genaiops-promptflow-template 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 368 --> 370
+    line [369, 369]
 ```
 
-2026-11-20 370 → 2026-12-19 369（-1）
+2026-11-21 369 → 2026-12-20 369（+0）
 
 
 ---

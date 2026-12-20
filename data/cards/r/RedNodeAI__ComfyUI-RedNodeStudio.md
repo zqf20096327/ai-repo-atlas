@@ -44,13 +44,13 @@ ComfyUI 自定义节点集（62/64 nodes，无 pip 依赖），提供一个分�
 
 ```mermaid
 xychart-beta
-    title "RedNodeAI/ComfyUI-RedNodeStudio 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-12-16", "2026-12-19"]
+    title "RedNodeAI/ComfyUI-RedNodeStudio 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-16", "2026-12-19", "2026-12-20"]
     y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21]
+    line [18, 19, 20, 21, 21]
 ```
 
-2026-11-20 18 → 2026-12-19 21（+3）
+2026-11-21 18 → 2026-12-20 21（+3）
 
 
 ---

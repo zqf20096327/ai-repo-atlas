@@ -1,10 +1,10 @@
 # SubmitGame/awesome-ai-game-dev-tools
 
-⭐ 104 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 组织维护
+⭐ 104 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
-**游戏开发与逆向混改的 AI 工具清单（141 个活跃条目）**
+**游戏开发与游戏逆向改编的 AI 工具清单**
 
-面向游戏开发者的 AI 工具目录：收录 141 个活跃工具（100+ stars 且近一年有提交），数据存于 data/tools.json，星标数通过 GitHub API 实时拉取并每日刷新，另附 60 个非活跃条目，可在网站上按标签筛选。内容分两大板块：一是用 AI agent 对自己拥有的游戏做反编译、重制、混搭与资产重生成（含教学视频与指南清单）；二是编程 agent 与 MCP 服务器，桥接 Unity、Godot、Unreal、Blender 等引擎。
+一份按类别组织的 awesome 清单，收录用于游戏制作以及反编译、混搭自有游戏的 AI 工具，条目为 GitHub 仓库，收录标准为 100+ star 且近一年有推送，星数取自 GitHub API 并每日刷新。共收录 141 个活跃工具与 60 个非活跃工具，数据存于 data/tools.json，配有带标签过滤的网站浏览；分类涵盖 AI 逆向工程、反编译与重编译、Agent 驱动改模、AI 资产生成、编码 Agent 与 MCP 服务器，并附人工挑选的教程视频与指南。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 收录 141 个活跃工具，星标数来自 GitHub API 并每日刷新
-- 覆盖反编译/逆向、agent 改模、游戏混搭、AI 资产重制四大方向
-- MCP 服务器板块桥接 Unity、Godot、Unreal、Blender
-- 配套 Awesome Decomp Games 姊妹清单跟踪反编译游戏项目
+- 141 个活跃工具条目，星数经 GitHub API 校验并每日刷新
+- 覆盖反编译/重编译、Agent 改模、Mashup、AI 资产替换等类别
+- 附人工挑选的解释视频与实操指南（含观看量与日期）
+- 数据以 data/tools.json 提供，网站支持标签过滤浏览
 
 ## 适用场景
 
-- 给游戏项目挑选合适的编程 agent 或引擎 MCP 服务器
-- 查找用 AI 对自有游戏做逆向与重编译的教程和工具
-- 了解把两个游戏混搭的 agent 改模工作流
-- 寻找游戏贴图与模型的 AI 放大重制工具
+- 寻找能读取游戏二进制并辅助逆向的 Agent 工具
+- 了解将两个游戏内容混搭的教程与项目
+- 查找接入 Unity/Godot/Unreal/Blender 的 MCP 服务器
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L7: **141 active tools** · 60 inactive · updated 2026-12-18 · browse with tag filters on the **website** · data in `data
+> L7: **141 active tools** · 60 inactive · updated 2026-12-19 · browse with tag filters on the **website** · data in `data
 > L132: ## 2. Agents & MCP servers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "SubmitGame/awesome-ai-game-dev-tools 星数(近 12 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-19"]
-    y-axis "stars" 88 --> 105
-    line [89, 90, 93, 94, 95, 96, 97, 98, 100, 102, 104, 104]
+    title "SubmitGame/awesome-ai-game-dev-tools 星数(近 11 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-20"]
+    y-axis "stars" 89 --> 105
+    line [90, 93, 94, 95, 96, 97, 98, 100, 102, 104, 104]
 ```
 
-2026-11-20 89 → 2026-12-19 104（+15）
+2026-11-21 90 → 2026-12-20 104（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `53775c34be0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1eb26235c768` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Vector 707 是本地运行的决策支持应用，面向初步机队研究：将
 > L5: Vector 707 is a local decision-support application for preliminary fleet studies. It combines aircraft and engine re
 > L67: The default agent uses a small supervised intent classifier, explicit field parsing and a state-dependent tool poli
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "martian-707/Full-Stack-Agentic-AI-for-Aircraft-Engine-Selection-and-Performance-Optimisation 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-19 5 → 2026-12-20 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `997638d8e994` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 186 · MDX · MIT · 推送 2026-12-19 · [GitHub](https://github.com/natnew/awesome-physical-ai) · [官网](https://natnew.github.io/awesome-physical-ai/) · 个人维护
 
-**Physical AI / 具身智能学习资源策展清单（258 条，14 类）**
+**面向研究者与实践者的 Physical AI / 具身智能资源清单**
 
-面向机器人学与机器学习交叉领域的资源清单，收录 258 个条目并按 14 个规范类别组织，覆盖模拟器、数据集、基准、评估方法、机器人基础模型与 VLA 模型等。为研究者与从业者优先提供学习路径：从 Gymnasium 强化学习入门、MuJoCo 模拟、LeRobot 工作流到 OpenVLA 前沿模型，并按基础、机器人学习、基础模型、评估与安全、硬件五条路线分流。另有 GitHub Pages 在线文档站点，接受 PR 贡献。
+一份面向机器人与 AI 领域研究者、从业者及技术决策者的英文精选清单，按模拟器、数据集、基准、评估方法等 14 个类别组织 269 条资源，覆盖机器人学习、VLA 模型、世界模型、sim-to-real 等方向。README 提供新手快速上手路径（Gymnasium→MuJoCo→LeRobot→OpenVLA）与四条学习路线，并配套在线文档站点。内容为资源目录与简介链接，不包含可运行代码，条目信息以官方仓库为准。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 258 个条目按 14 个规范类别组织，含模拟器/数据集/基准/评估/基础模型
-- 提供零基础快速入门路径（Gymnasium→MuJoCo→LeRobot→OpenVLA）
-- 附 GitHub Pages 在线文档站点并接受社区 PR
-- 条目附简短事实性说明，如数据规模与出处
+- 269 条资源按 14 个规范类别组织，附在线文档站点
+- 提供从仿真到真机的新手学习路径与四条方向路线
+- 收录 MuJoCo、Isaac Sim、CARLA、Open X-Embodiment 等模拟器、数据集与基准条目
 
 ## 适用场景
 
-- 入门 Physical AI 时按路径系统学习模拟与机器人学习
-- 查找机器人策略训练可用的大规模数据集与基准
-- 调研 VLA 模型与通用机器人策略的开源实现
-- 技术选型时浏览模拟器与评估工具选项
+- 查找机器人学习与具身智能方向的学习资源
+- 为 VLA/机器人策略研究寻找数据集与基准
+- 了解 Physical AI 领域的工具与评估方法生态
 
 ## 场景标签
 
@@ -39,21 +37,21 @@
 ## 证据(README 行号)
 
 > L10: Physical AI and embodied AI bring large-scale machine learning to robotics — agents that perceive, reason, and act 
-> L20:  Last updated: 2026-11-12 &middot; 258 entries across 14 canonical categories
-> L59: ## Contents
+> L20:  Last updated: 2026-12-19 &middot; 269 entries across 14 canonical categories
+> L55: ## Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "natnew/awesome-physical-ai 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 176 --> 186
-    line [177, 178, 179, 180, 182, 183, 185, 185]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-20"]
+    y-axis "stars" 176 --> 187
+    line [177, 178, 179, 180, 182, 183, 185, 186]
 ```
 
-2026-11-20 177 → 2026-12-19 185（+8）
+2026-11-21 177 → 2026-12-20 186（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `34c01cc04e8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `82c05a17fb53` · [字段定义](../../DATASET.md)*

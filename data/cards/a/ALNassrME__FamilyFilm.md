@@ -46,12 +46,12 @@ Windows 桌面程序（单文件 exe，免安装），将影片交给 Claude 分
 ```mermaid
 xychart-beta
     title "ALNassrME/FamilyFilm 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-19"]
+    x-axis ["2026-12-12", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-19 3（+0）
+2026-12-12 3 → 2026-12-20 3（+0）
 
 
 ---

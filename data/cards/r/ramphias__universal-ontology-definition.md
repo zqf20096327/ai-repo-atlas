@@ -46,12 +46,12 @@ UOD 是一个开放的四层企业本体框架（L0 平台绑定、L1 核心本�
 ```mermaid
 xychart-beta
     title "ramphias/universal-ontology-definition 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-20 14 → 2026-12-19 14（+0）
+2026-11-21 14 → 2026-12-20 14（+0）
 
 
 ---

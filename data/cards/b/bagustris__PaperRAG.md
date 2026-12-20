@@ -41,6 +41,18 @@
 > L13: - Local LLM via Ollama and Llama.cpp — fully offline
 > L102:  paperrag index -d /path/to/pdfs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bagustris/PaperRAG 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b8a3495d1b73` · [字段定义](../../DATASET.md)*

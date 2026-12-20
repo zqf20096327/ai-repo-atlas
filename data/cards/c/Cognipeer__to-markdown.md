@@ -46,12 +46,12 @@ TypeScript 工具库，将 PDF、DOC/DOCX、Excel、PowerPoint、HTML、EPUB、n
 ```mermaid
 xychart-beta
     title "Cognipeer/to-markdown 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-20 11 → 2026-12-19 12（+1）
+2026-11-21 11 → 2026-12-20 12（+1）
 
 
 ---

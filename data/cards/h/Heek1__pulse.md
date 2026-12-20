@@ -47,12 +47,12 @@ Pulse 是一个自托管的 LLM 应用可观测平台，由 Python/TypeScript SD
 ```mermaid
 xychart-beta
     title "Heek1/pulse 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-19 3（+0）
+2026-12-18 3 → 2026-12-20 3（+0）
 
 
 ---

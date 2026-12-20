@@ -2,9 +2,9 @@
 
 ⭐ 196 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mahmoudrabie/agentic-ai) · 个人维护
 
-**面向开发者与研究者的 Agentic AI 论文/基准/框架策展清单**
+**为开发者与研究者策展 Agentic AI 论文/基准/框架清单**
 
-聚合 300+ 条 Agentic AI 相关资源，覆盖论文、基准、框架与实际系统，按 24 个领域组织（框架、安全、测试、推理、医疗等），并附按机构统计的论文出处表（Stanford、Google、Microsoft 等数十家）。为构建者与研究者提供按路径导航的检索入口，节省散落在论文、代码仓库与基准发布中的调研时间。接受 PR 贡献，MIT 许可，持续维护中。
+一个 Agentic AI 研究资源策展仓库，收录 300+ 条论文、基准、框架与真实系统，按 24 个领域（框架、安全、测试、推理、医疗、机器人等）组织，并给出五条建议阅读路径。另附按机构统计的论文来源表，覆盖 Stanford、Google、Microsoft、NVIDIA 等数十家高校与企业。仓库为静态清单，MIT 许可，欢迎 PR 贡献；不含可运行代码与安装流程。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 300+ 条资源覆盖论文、基准、框架与真实系统，分 24 个领域
-- 按机构/公司统计的论文出处索引（含 Stanford、Google、NVIDIA 等）
-- 提供 Suggested Paths 按研究路径导航领域
-- MIT 许可，接受 PR 贡献
+- 300+ 条资源按 24 个领域组织，含各领域条目数与焦点说明
+- 五条建议阅读路径（核心 AI、工程框架、行业应用、物理系统、伦理学习）
+- 按公司/机构统计论文收录数并合并机构别名
 
 ## 适用场景
 
-- 调研 Agentic AI 领域最新论文与基准
-- 寻找构建 agent 的框架与编排模式资源
-- 按领域（安全/医疗/机器人）查找应用案例研究
+- 快速找到构建 agent 所需的框架与编排参考资料
+- 按领域（如安全、医疗、软件工程）检索论文与基准
+- 了解各机构在 agentic AI 领域的论文产出分布
 
 ## 场景标签
 
@@ -38,20 +37,21 @@
 ## 证据(README 行号)
 
 > L10: **300+ curated agentic AI papers, benchmarks, frameworks, and real-world systems across 24 domains.**
-> L37: |Domain|Researches|Focus|
+> L16: Agentic AI moves fast, and useful work is scattered across papers, code repositories, benchmark releases, technical
+> L35: ## Domain Index
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mahmoudrabie/agentic-ai 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-12-15", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 191 --> 196
-    line [192, 193, 194, 195, 195]
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-15", "2026-12-18", "2026-12-20"]
+    y-axis "stars" 191 --> 197
+    line [192, 193, 194, 195, 196]
 ```
 
-2026-11-20 192 → 2026-12-19 195（+3）
+2026-11-21 192 → 2026-12-20 196（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5c3f30f8b6ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `70a79a6f1918` · [字段定义](../../DATASET.md)*

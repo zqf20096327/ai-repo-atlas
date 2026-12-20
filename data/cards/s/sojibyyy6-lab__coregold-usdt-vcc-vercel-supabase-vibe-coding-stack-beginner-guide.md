@@ -39,6 +39,18 @@
 > L2: New one-click templates from Vercel and Supabase let non-coders launch full-stack AI apps in an afternoon—here is th
 > L10: Even a simple AI web app usually relies on: **a domain name** (Namecheap/Cloudflare), **web hosting** (Vercel), **a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sojibyyy6-lab/coregold-usdt-vcc-vercel-supabase-vibe-coding-stack-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-19 8 → 2026-12-20 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb2171ce6b53` · [字段定义](../../DATASET.md)*

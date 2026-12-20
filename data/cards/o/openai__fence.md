@@ -2,9 +2,9 @@
 
 ⭐ 194 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/fence) · 组织维护
 
-**GitHub Action：为 CI 作业做出站流量过滤与运行器锁定**
+**GitHub Action：过滤 CI runner 出站流量并锁定运行环境**
 
-Fence 是一个 GitHub Action，用于 GitHub 托管 Linux 运行器的出站过滤与锁定。默认阻止未在允许清单中的出站连接、关闭无密码 sudo、默认禁用 Docker，并在作业摘要与日志中输出网络活动报告；提供 audit 模式在不阻断的情况下列出会被阻止的流量以辅助生成允许清单。仅支持 Azure/AWS 托管的 x64 Ubuntu 运行器，GCP 等不受支持平台会停止；使用时需按验证版本的完整 commit SHA 固定引用。
+Fence 是一个 GitHub Action，用于 GitHub 托管 Linux runner 的出站流量过滤与运行环境锁定。默认阻断未允许的出站连接、关闭免密 sudo 与 Docker 访问，并在 job summary 与日志中输出网络活动报告；支持 audit 模式先观察再生成 allowlist。支持 ubuntu-24.04/26.04 托管 x64 runner，仅限经审核的 Azure/AWS 主机，明确声明自身不是完整沙箱。通过在 workflow 中以 commit SHA 固定引用使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Fence 是一个 GitHub Action，用于 GitHub 托管 Linux 运行器的出站过
 
 ## 能力要点
 
-- 出站连接默认阻断，允许清单支持 IPv6、自定义端口、TCP/UDP、CIDR 与主机名通配符（上限 64 条）
-- audit 模式在不阻断的前提下报告将被阻止的活动并建议允许清单条目
-- 阻止模式在返回地址前校验防火墙规则，并在作业生命周期内持续检查
-- 作业结束后生成网络活动表与 FENCE_REPORT_JSON 报告
+- 默认阻断出站连接、关闭免密 sudo 与 Docker 访问
+- audit 模式先观察网络活动并生成 allowlist 建议
+- 支持 IPv6、自定义端口、TCP/UDP、CIDR 与主机名通配符（最多 64 条）
+- job 结束后输出网络活动表与 FENCE_REPORT_JSON 报告
 
 ## 适用场景
 
-- 限制 CI 工作流步骤向意外目的地发送数据
-- 先跑 audit 模式摸清工作流所需的出站目标，再切换到阻止模式
-- 在托管运行器上默认关闭 Docker 与 sudo 访问
+- 在 GitHub Actions CI 中限制工作流的出站网络访问
+- 先以 audit 模式观察 job 所需网络端点，再切换到 block 模式
+- 降低构建流程中被后续步骤外传数据的风险
 
 ## 场景标签
 
@@ -38,21 +38,20 @@ Fence 是一个 GitHub Action，用于 GitHub 托管 Linux 运行器的出站过
 ## 证据(README 行号)
 
 > L12: A GitHub Action for egress filtering and runner lockdown.
-> L29: By default, Fence:
-> L130: - Supported runners must run on a reviewed Azure or AWS host. An Ubuntu label does not identify the cloud. Fence s
+> L18: Add Fence as the first step in a GitHub-hosted Linux job:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openai/fence 星数(近 13 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 176 --> 194
-    line [177, 180, 181, 184, 185, 186, 187, 188, 189, 192, 191, 193, 193]
+    x-axis ["2026-11-21", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-20"]
+    y-axis "stars" 176 --> 195
+    line [177, 180, 181, 184, 185, 186, 187, 188, 189, 192, 191, 193, 194]
 ```
 
-2026-11-20 177 → 2026-12-19 193（+16）
+2026-11-21 177 → 2026-12-20 194（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fdabcf4fb1f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `55b1e65e3673` · [字段定义](../../DATASET.md)*

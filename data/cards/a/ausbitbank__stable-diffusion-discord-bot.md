@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ausbitbank/stable-diffusion-discord-bot 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 210 --> 212
     line [211, 211]
 ```
 
-2026-11-20 211 → 2026-12-19 211（+0）
+2026-11-21 211 → 2026-12-20 211（+0）
 
 
 ---

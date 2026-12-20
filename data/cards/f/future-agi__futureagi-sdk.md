@@ -45,13 +45,13 @@ Future AGI SDK 提供 AI 应用的评估、数据集管理、提示词版本控�
 
 ```mermaid
 xychart-beta
-    title "future-agi/futureagi-sdk 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "future-agi/futureagi-sdk 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 51 --> 54
-    line [52, 53]
+    line [52, 53, 53]
 ```
 
-2026-11-20 52 → 2026-12-19 53（+1）
+2026-11-21 52 → 2026-12-20 53（+1）
 
 
 ---

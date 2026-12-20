@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WeBankFinTech/Prophecis 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 511 --> 514
-    line [513, 512, 512]
+    title "WeBankFinTech/Prophecis 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 511 --> 513
+    line [512, 512]
 ```
 
-2026-11-20 513 → 2026-12-19 512（-1）
+2026-11-21 512 → 2026-12-20 512（+0）
 
 
 ---

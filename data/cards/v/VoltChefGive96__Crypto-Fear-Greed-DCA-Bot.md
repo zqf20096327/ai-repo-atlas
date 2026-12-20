@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VoltChefGive96/Crypto-Fear-Greed-DCA-Bot 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 97 --> 100
-    line [98, 99]
+    title "VoltChefGive96/Crypto-Fear-Greed-DCA-Bot 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 97 --> 101
+    line [98, 99, 100]
 ```
 
-2026-12-18 98 → 2026-12-19 99（+1）
+2026-12-18 98 → 2026-12-20 100（+2）
 
 
 ---

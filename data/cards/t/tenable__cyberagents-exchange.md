@@ -44,13 +44,13 @@ CyberAgents Exchange 是由 Tenable 维护的社区目录仓库，收录开源 A
 
 ```mermaid
 xychart-beta
-    title "tenable/cyberagents-exchange 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-15", "2026-12-17", "2026-12-19"]
+    title "tenable/cyberagents-exchange 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27]
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-20 24 → 2026-12-19 27（+3）
+2026-11-21 24 → 2026-12-20 27（+3）
 
 
 ---

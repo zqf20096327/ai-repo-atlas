@@ -45,13 +45,13 @@ Modulo 是一个 Python 库，向运行本地开源权重模型的 agent 暴露 
 
 ```mermaid
 xychart-beta
-    title "EigenformAI/modulo 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "EigenformAI/modulo 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-20 41 → 2026-12-19 42（+1）
+2026-11-21 42 → 2026-12-20 42（+0）
 
 
 ---

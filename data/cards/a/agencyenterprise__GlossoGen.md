@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agencyenterprise/GlossoGen 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-04", "2026-12-19"]
+    title "agencyenterprise/GlossoGen 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-04", "2026-12-19", "2026-12-20"]
     y-axis "stars" 27 --> 32
-    line [28, 30, 31]
+    line [28, 30, 31, 31]
 ```
 
-2026-11-20 28 → 2026-12-19 31（+3）
+2026-11-21 28 → 2026-12-20 31（+3）
 
 
 ---

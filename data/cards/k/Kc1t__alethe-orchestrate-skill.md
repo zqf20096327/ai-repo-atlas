@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kc1t/alethe-orchestrate-skill 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-19"]
-    y-axis "stars" 208 --> 211
-    line [209, 210]
+    title "Kc1t/alethe-orchestrate-skill 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 208 --> 212
+    line [209, 210, 211]
 ```
 
-2026-12-14 209 → 2026-12-19 210（+1）
+2026-12-14 209 → 2026-12-20 211（+2）
 
 
 ---

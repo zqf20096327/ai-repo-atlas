@@ -45,13 +45,13 @@ ICML 2025 Spotlight 论文《Which Agent Causes Task Failures and When?》的实
 
 ```mermaid
 xychart-beta
-    title "ag2ai/Agents_Failure_Attribution 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-19"]
-    y-axis "stars" 394 --> 400
-    line [395, 396, 397, 398, 399, 397, 397]
+    title "ag2ai/Agents_Failure_Attribution 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-20"]
+    y-axis "stars" 395 --> 400
+    line [396, 397, 398, 399, 397, 397]
 ```
 
-2026-11-20 395 → 2026-12-19 397（+2）
+2026-11-21 396 → 2026-12-20 397（+1）
 
 
 ---

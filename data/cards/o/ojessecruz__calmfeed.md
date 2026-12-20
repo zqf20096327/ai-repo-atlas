@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ojessecruz/calmfeed 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "ojessecruz/calmfeed 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-18 3 → 2026-12-19 5（+2）
+2026-12-18 3 → 2026-12-20 5（+2）
 
 
 ---

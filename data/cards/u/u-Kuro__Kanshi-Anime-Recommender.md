@@ -41,6 +41,18 @@
 > L25: The user enters their username from AniList (a popular anime and manga tracking site). It pulls their entire histor
 > L57: # How the Recommendation Algorithm Works
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "u-Kuro/Kanshi-Anime-Recommender 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2026-12-19 41 → 2026-12-20 41（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2bd520470639` · [字段定义](../../DATASET.md)*

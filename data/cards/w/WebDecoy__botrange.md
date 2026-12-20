@@ -45,13 +45,13 @@ BotRange 是一个 Go 编写的 CLI 工具，向目标站点发送五类自动�
 
 ```mermaid
 xychart-beta
-    title "WebDecoy/botrange 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "WebDecoy/botrange 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-18 3 → 2026-12-19 6（+3）
+2026-12-18 3 → 2026-12-20 6（+3）
 
 
 ---

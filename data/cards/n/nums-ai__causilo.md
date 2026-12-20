@@ -45,13 +45,13 @@ Nums AI 发布的表格基础模型，以 scikit-learn 风格 API 提供分类�
 
 ```mermaid
 xychart-beta
-    title "nums-ai/causilo 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 150 --> 154
-    line [151, 153]
+    title "nums-ai/causilo 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 150 --> 155
+    line [151, 153, 154]
 ```
 
-2026-12-18 151 → 2026-12-19 153（+2）
+2026-12-18 151 → 2026-12-20 154（+3）
 
 
 ---

@@ -44,12 +44,12 @@ Python 3.6+ 编写的 img2txt 命令行脚本，封装 Google Cloud Vision API �
 ```mermaid
 xychart-beta
     title "Carleslc/ImageToText 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-20 81 → 2026-12-19 81（+0）
+2026-11-21 81 → 2026-12-20 81（+0）
 
 
 ---

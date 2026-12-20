@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dev-luigi/neural-network-digits 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-20 43 → 2026-12-19 43（+0）
+2026-11-21 43 → 2026-12-20 44（+1）
 
 
 ---

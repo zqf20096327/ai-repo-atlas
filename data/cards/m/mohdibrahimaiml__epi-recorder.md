@@ -47,12 +47,12 @@ Python 库与 CLI：记录 AI agent 每次决策的输入、工具调用、模�
 ```mermaid
 xychart-beta
     title "mohdibrahimaiml/epi-recorder 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-19"]
+    x-axis ["2026-11-29", "2026-12-20"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-29 29 → 2026-12-19 29（+0）
+2026-11-29 29 → 2026-12-20 29（+0）
 
 
 ---

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "ikks/libreoffice-stable-diffusion 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-12", "2026-12-19"]
+    title "ikks/libreoffice-stable-diffusion 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-12", "2026-12-19", "2026-12-20"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 15]
+    line [15, 16, 15, 15]
 ```
 
-2026-11-20 15 → 2026-12-19 15（+0）
+2026-11-21 15 → 2026-12-20 15（+0）
 
 
 ---

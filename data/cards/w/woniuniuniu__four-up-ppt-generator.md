@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "woniuniuniu/four-up-ppt-generator 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
+    title "woniuniuniu/four-up-ppt-generator 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-19", "2026-12-20"]
     y-axis "stars" 15 --> 18
-    line [17, 16, 17]
+    line [17, 16, 17, 17]
 ```
 
-2026-11-20 17 → 2026-12-19 17（+0）
+2026-11-21 17 → 2026-12-20 17（+0）
 
 
 ---

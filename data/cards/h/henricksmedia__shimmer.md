@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
 
-**为 Suno/Udio 生成的曲目去除 AI 痕迹并做母带的本地工具**
+**清理 Suno 等 AI 音乐生成伪影并母带化的本地工作室**
 
-面向 AI 生成音乐的后期处理套件，在浏览器界面中分两步工作：先按问题卡片（固定啸叫、刺耳齿音、vocoder 梳状谱峰等）逐项清理 5–12 kHz 的生成伪影，再做响度目标、音色塑形与真峰限制的母带处理。内置 4 门限神经声码器检测器，扫描单曲/专辑后按三种保存模式选择性清理；提供 Original/Processed/Removed 三轨 A/B 监听与响度匹配对比。完全离线运行，首次启动经 uv 构建私有 Python 环境（约 5–10 分钟），设置存于用户目录。
+面向用 Suno、Udio 等 AI 音乐工具生成曲目的用户，Shimmer 提供三区信号顺序工作流：清理区用 AI Sweep 扫描并识别生成伪影（中频闪烁、高频光泽、相位失真等），塑形区提供 8 种母带风格、12 段 EQ 与参考轨匹配，导出区设置 LUFS 目标并生成发布文件。内置 4 门本地 AI 检测器，扫描完全离线，支持单轨/专辑/子文件夹批处理，提供四轨同步监听（原始/处理后/被移除内容/参考轨）用于验证。基于 Python 3.11+，浏览器界面运行。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 4 门限神经声码器检测器 100% 本地扫描，零上传零限额
-- Original/Processed/Removed 三轨即时 A/B 监听与响度匹配对比
-- Recipe Seed JSON 完整存档，可 Save/Load 复现整套处理链
-- 8 种母带风格、12 段参数 EQ 与 true-peak limiting
+- AI Sweep 自动扫描并分类 8 类生成伪影，触发 AI Fingerprint Shield
+- 100% 本地运行的 4 门 AI 检测器，零上传、无速率限制
+- 四轨同步监听：原始、处理后、被移除信号（可 +24 dB 监听）、响度匹配参考轨
+- 8 种母带风格、双级真峰限制器与 Custom LUFS（−16 到 −6）
 
 ## 适用场景
 
-- 清理 Suno/Udio 曲目里的高频嘶声与金属感伪影
-- 把 AI 生成的歌按响度目标做母带后上传发行
-- 批量扫描旧专辑并选择性重清理已母带的曲目
-- 听 Removed 轨确认工具没削掉人声或旋律
+- 清理 Suno/Udio 曲目中镲片上的嘶嘶声与人声塑料感
+- 对 AI 生成曲目按目标 LUFS 做母带并导出发布文件
+- 在频谱图上点击具体频率单独试听被移除的音调
+- 批量检测与清理专辑或待发布子文件夹内的曲目
 
 ## 场景标签
 
- · 领域:音乐制作/音频处理
+ · 领域:音频处理/音乐制作工具
 
 ## 证据(README 行号)
 
-> L5: **Clean up AI music artifacts. Then master for release.**
-> L52: - **Local AI Detector tab & pre-master vocoder comb cleaner.** A dedicated
-> L55:  100% locally using a 4-gate neural-vocoder detector — zero uploads, zero rate
+> L7: *A free, offline mastering studio built for tracks made with Suno, Udio, and other AI music tools.*
+> L66:  folder`, e.g. `distribute`) 100% locally with a 4-gate detector — zero
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "henricksmedia/shimmer 星数(近 12 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 22 --> 36
-    line [23, 24, 25, 26, 27, 28, 29, 32, 33, 34, 35, 35]
+    title "henricksmedia/shimmer 星数(近 11 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20"]
+    y-axis "stars" 23 --> 36
+    line [24, 25, 26, 27, 28, 29, 32, 33, 34, 35, 35]
 ```
 
-2026-11-20 23 → 2026-12-19 35（+12）
+2026-11-21 24 → 2026-12-20 35（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `56c53d202a95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `034a5a63a4ee` · [字段定义](../../DATASET.md)*

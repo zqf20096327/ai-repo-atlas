@@ -41,6 +41,18 @@
 > L17: - **AI styling** — image analysis (detection, pose, segmentation) and
 > L22:  Save) with an honest "model not configured" state until a real VTON model is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "onetwothird/OOTDify 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-19 10 → 2026-12-20 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d2464dc3bd77` · [字段定义](../../DATASET.md)*

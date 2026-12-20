@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "abhineet123/Deep-Learning-for-Tracking-and-Detection 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-07", "2026-12-17", "2026-12-19"]
+    title "abhineet123/Deep-Learning-for-Tracking-and-Detection 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-07", "2026-12-17", "2026-12-20"]
     y-axis "stars" 2514 --> 2518
-    line [2516, 2517, 2516, 2515, 2515]
+    line [2517, 2516, 2515, 2515]
 ```
 
-2026-11-20 2,516 → 2026-12-19 2,515（-1）
+2026-11-21 2,517 → 2026-12-20 2,515（-2）
 
 
 ---

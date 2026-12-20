@@ -2,9 +2,9 @@
 
 ⭐ 533 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/BCG-X-Official/facet) · [官网](https://bcg-x-official.github.io/facet) · 组织维护
 
-**面向监督学习模型的人机可解释 AI 检验与模拟库**
+**监督学习模型的可解释性分析库：特征依赖量化与模型仿真**
 
-由 BCG Gamma（BCG-X）维护的 Python 开源库，面向数据科学工作者，对 scikit-learn 监督学习模型提供可解释性分析。核心机制：模型检验算法量化特征两两间的协同（synergy）与冗余（redundancy），补充 SHAP 的局部视角（算法见 arXiv:2107.12436）；模型模拟用 ML 模型做虚拟实验以识别优化预测结果的场景，用平稳与分层 bootstrap 量化不确定性；增强工作流基于 sklearndf 提供 Sample、LearnerSelector 等模型选择组件，支持 pandas DataFrame 端到端特征追溯。经 PyPI 与 Anaconda 安装，支持 macOS/Linux/Windows。
+FACET 是面向监督机器学习模型的可解释性 Python 库，包含三部分：模型检查（新算法量化特征间依赖与交互，提供 Synergy/Redundancy 全局指标，补充 SHAP 的观测级解释）、模型仿真（基于模型做虚拟实验并用 stationary/stratified bootstrap 量化不确定性）、以及扩展 scikit-learn 管线的工作流（配套 sklearndf 增强 pandas 支持）。通过 PyPI 或 conda 安装，以 LearnerSelector 做模型与超参选择，附 diabetes 数据集示例。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 量化特征两两间协同与冗余的全局指标，补充 SHAP 局部解释
-- 基于 bootstrap 的模型模拟虚拟实验，识别优化预测结果的场景
-- LearnerSelector 比较超参数配置与多个学习器
-- sklearndf 增强 scikit-learn，pandas DataFrame 端到端特征追溯
+- 量化特征对之间 Synergy 与 Redundancy 的全局指标
+- 基于 bootstrap 的模型仿真（虚拟实验）
+- 扩展 scikit-learn 管线，配套 sklearndf
+- LearnerSelector 支持多学习器与超参配置比较
 
 ## 适用场景
 
-- 分析监督模型中特征间的依赖与交互关系
-- 通过虚拟实验寻找优化预测结果的输入场景
-- 对多个学习器与超参数配置做选择与性能排名
+- 分析训练好的模型中哪些特征存在交互或信息冗余
+- 为回归/分类任务做超参数与模型选择
+- 用模型仿真寻找优化预测结果的特征场景
 
 ## 场景标签
 
- · 领域:机器学习/可解释性
+ · 领域:机器学习/可解释性工具
 
 ## 证据(README 行号)
 
 > L3: FACET is an open source library for human-explainable AI.
 > L12: ||inspect||FACET introduces a new algorithm to quantify dependencies and|
-> L189: FACET enhances model inspection by providing global metrics that complement
+> L22: ||sim||FACET’s model simulation algorithms use ML models for|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BCG-X-Official/facet 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 532 --> 534
     line [533, 533]
 ```
 
-2026-11-20 533 → 2026-12-19 533（+0）
+2026-11-21 533 → 2026-12-20 533（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `dc5df887eb2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `47f32fd62a08` · [字段定义](../../DATASET.md)*

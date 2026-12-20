@@ -41,6 +41,18 @@
 > L26: - **11 Built-in Agent Tools**: `read_file`, `write_file`, `edit_file`, `list_dir`, `run_command`, `grep`, `glob`, `
 > L28: - **Model Context Protocol (MCP)**: Connect external MCP stdio or HTTP servers for extra tools.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XNCORP/XENIDE-HARNESS 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-19 4 → 2026-12-20 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0d428c2b3105` · [字段定义](../../DATASET.md)*

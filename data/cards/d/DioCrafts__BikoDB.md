@@ -47,12 +47,12 @@ BikoDB 是一个 Rust workspace，组合并发图引擎、文档存储、HNSW �
 ```mermaid
 xychart-beta
     title "DioCrafts/BikoDB 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-20 11 → 2026-12-19 11（+0）
+2026-11-21 11 → 2026-12-20 11（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    title "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 14 --> 57
-    line [17, 19, 47, 54]
+    line [17, 19, 47, 54, 54]
 ```
 
-2026-12-16 17 → 2026-12-19 54（+37）
+2026-12-16 17 → 2026-12-20 54（+37）
 
 
 ---

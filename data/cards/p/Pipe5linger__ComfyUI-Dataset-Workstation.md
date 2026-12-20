@@ -46,12 +46,12 @@ ComfyUI 自定义节点套件，包含 8 个核心节点：2,275 个姿势的 5 
 ```mermaid
 xychart-beta
     title "Pipe5linger/ComfyUI-Dataset-Workstation 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-12-18 19 → 2026-12-19 19（+0）
+2026-12-18 19 → 2026-12-20 20（+1）
 
 
 ---

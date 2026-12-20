@@ -41,6 +41,18 @@ Android 端的离线 AI 伴侣应用：LLM（Gemma 4 E2B，经 llama.cpp 本地�
 > L27: Everything (the language model, speech recognition, the voice and the avatar) runs locally on your
 > L33: - **Local LLM.** Gemma 4 E2B (abliterated, Q4_K_M) through llama.cpp. Her reply starts streaming in about half a se
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SolvAI/PocketCompanion 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ae8ab288f0be` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SlavaSexton/ComfyUI-OCIO 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 117 --> 120
-    line [118, 119, 119]
+    title "SlavaSexton/ComfyUI-OCIO 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 118 --> 120
+    line [119, 119]
 ```
 
-2026-11-20 118 → 2026-12-19 119（+1）
+2026-11-21 119 → 2026-12-20 119（+0）
 
 
 ---

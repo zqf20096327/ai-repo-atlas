@@ -2,9 +2,9 @@
 
 ⭐ 69 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yylo-dev/yylo) · [官网](https://yylo.dev) · 组织维护
 
-**多后端 coding-agent 编排 CLI：统一接入并自动化编码代理**
+**面向开发者的编码 Agent 编排 CLI，统一接入多个官方后端**
 
-一个 Node.js CLI（npm 包 @yylo/cli，命令 yylo/yy），让开发者在终端或浏览器中运行多种官方 coding-agent 后端（Pi、Antigravity、Claude Code、Codex），使用各自的官方 CLI 与用户自己的订阅账号鉴权。提供 Workflows 循环与 YAML 工作流、YYLO Web 本地 Web UI、YYLO Ledger（Git 原生的任务/知识存储）、模型快捷别名、简单与高级两种工作区模式（高级模式用隔离 worktree 与 Git 合并）。运行需 Node.js 20.10+、npm、Git，且需自行安装所选后端官方工具。
+YYLO 是一个终端/浏览器双入口的 coding-agent 编排 CLI（npm 包 @yylo/cli），把执行委托给用户自选并自备订阅的官方后端（Pi、Antigravity、Claude Code、Codex CLI），并配套 Workflows（内联循环与 YAML 工作流）、YYLO Web 本地界面、YYLO Ledger（Git 原生的任务/工作流存储）等组件。依赖 Node.js 20.10+、npm、Git；各后端需自行安装官方 CLI 并登录。附 shell 补全、任务 worktree 合并等开发流程支持。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一 CLI/Web 界面切换 Pi、Antigravity、Claude Code、Codex 四种后端
-- YAML 工作流与多步循环编排，支持迭代上限与循环元数据变量
-- YYLO Ledger：Git 原生的任务/工作流/artifact 存储，提示词可用 ##ID 引用记录自动注入上下文
-- 高级工作区模式：元数据控制器与隔离任务 worktree、确定性 Git 合并
+- 一个 CLI/Web 界面切换 Pi、Antigravity、Claude Code、Codex 四种后端
+- 内联循环与 YAML 工作流，可串联多后端与 shell 检查步骤
+- YYLO Ledger：Git 原生的任务、wiki、工作流存储，提示词可用 ##ID 注入上下文
+- Simple/Advanced 两种工作区模式，Advanced 提供隔离 worktree 与确定性 Git 合并
 
 ## 适用场景
 
-- 在同一界面下切换使用多个编码代理后端而不绑定单一厂商
-- 用 YAML 工作流串联代理步骤与测试命令做可重复的自动化任务
-- 把任务、规格与会话记录保存在自己拥有的 Git 仓库中
+- 在同一终端界面切换使用多种编码 Agent 而不绑定单一厂商
+- 用循环/YAML 工作流把多步 Agent 任务与测试串联成可重复流水线
+- 把任务、决策与自动化流程以 Git 仓库形式自托管管理
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: **An open-source Agent Harness with your choice of official coding-agent backends — without vendor lock-in.**
-> L5: YYLO lets you run coding agents from the terminal or browser using **Pi**, **Antigravity**, **Claude Code**, or **Co
 > L64: YYLO delegates execution to each provider's official backend CLI/runtime. Install and sign in with the official too
+> L70: |**Claude Code**|`yylo claude`|Runs your installed official Claude Code CLI with your subscription/auth.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yylo-dev/yylo 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-20 69 → 2026-12-19 69（+0）
+2026-11-21 69 → 2026-12-20 69（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f6f002813386` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `dbd640d8c9b4` · [字段定义](../../DATASET.md)*

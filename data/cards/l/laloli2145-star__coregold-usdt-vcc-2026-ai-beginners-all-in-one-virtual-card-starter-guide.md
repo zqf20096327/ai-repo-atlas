@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 15 --> 25
-    line [16, 24]
+    line [16, 24, 24]
 ```
 
-2026-12-18 16 → 2026-12-19 24（+8）
+2026-12-18 16 → 2026-12-20 24（+8）
 
 
 ---

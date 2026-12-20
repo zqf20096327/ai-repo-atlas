@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CDDLeiden/QSPRpred 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 96 --> 99
-    line [97, 98, 98]
+    title "CDDLeiden/QSPRpred 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 97 --> 99
+    line [98, 98]
 ```
 
-2026-11-20 97 → 2026-12-19 98（+1）
+2026-11-21 98 → 2026-12-20 98（+0）
 
 
 ---

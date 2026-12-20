@@ -46,12 +46,12 @@ TypeScript 库（MIT，多包组成）：LLM 仅输出受限的 spec（无价格
 ```mermaid
 xychart-beta
     title "clivedsouza1010/rudra-js 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-20 14 → 2026-12-19 14（+0）
+2026-11-21 14 → 2026-12-20 14（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Hermes Agent 插件，将代理回复渲染为可交互的视觉画布：仪表�
 
 ```mermaid
 xychart-beta
-    title "sesantanajr/hermes-atlas-intelligent-ui 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-19"]
+    title "sesantanajr/hermes-atlas-intelligent-ui 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-14 3 → 2026-12-19 5（+2）
+2026-12-14 3 → 2026-12-20 5（+2）
 
 
 ---

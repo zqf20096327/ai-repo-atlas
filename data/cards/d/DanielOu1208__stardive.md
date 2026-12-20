@@ -44,13 +44,13 @@ Stardive 是一款运行在 iPhone 上的语音 agent：用户说出指令后，
 
 ```mermaid
 xychart-beta
-    title "DanielOu1208/stardive 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 212 --> 382
-    line [226, 368]
+    title "DanielOu1208/stardive 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 198 --> 539
+    line [226, 368, 511]
 ```
 
-2026-12-18 226 → 2026-12-19 368（+142）
+2026-12-18 226 → 2026-12-20 511（+285）
 
 
 ---

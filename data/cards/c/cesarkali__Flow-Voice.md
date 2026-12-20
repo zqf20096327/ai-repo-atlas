@@ -41,6 +41,18 @@
 > L25: - **100% offline** com whisper.cpp: modelos de 31 MB a 547 MB baixados sob demanda, incluindo um *Distil Large v3* 
 > L64: Stack: **Tauri 2** (Rust) + **Svelte 5** + Vite. Transcrição local com whisper.cpp via `whisper-rs`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cesarkali/Flow-Voice 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `54bba46601e5` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ABDULMUNAFZ/Hyperlocal-Intelligence-for-Flash-Flood-Prediction-Risk--Response 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-20"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 23, 23]
 ```
 
-2026-11-20 22 → 2026-12-19 23（+1）
+2026-11-21 22 → 2026-12-20 23（+1）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Emo-gml/Awesome-Mental-Health-LLMs 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 145 --> 147
-    line [146, 146]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 144 --> 147
+    line [146, 145]
 ```
 
-2026-11-20 146 → 2026-12-19 146（+0）
+2026-11-21 146 → 2026-12-20 145（-1）
 
 
 ---

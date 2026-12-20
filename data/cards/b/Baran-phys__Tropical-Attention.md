@@ -45,13 +45,13 @@ NeurIPS 2025 论文官方代码：将注意力核提升到热带射影空间，�
 
 ```mermaid
 xychart-beta
-    title "Baran-phys/Tropical-Attention 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "Baran-phys/Tropical-Attention 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-20 34 → 2026-12-19 35（+1）
+2026-11-21 35 → 2026-12-20 35（+0）
 
 
 ---

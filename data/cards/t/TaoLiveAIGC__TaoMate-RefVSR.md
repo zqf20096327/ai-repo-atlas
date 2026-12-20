@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TaoLiveAIGC/TaoMate-RefVSR 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 29 --> 68
-    line [32, 52, 65]
+    title "TaoLiveAIGC/TaoMate-RefVSR 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 28 --> 77
+    line [32, 52, 65, 73]
 ```
 
-2026-12-17 32 → 2026-12-19 65（+33）
+2026-12-17 32 → 2026-12-20 73（+41）
 
 
 ---

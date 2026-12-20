@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · 推送 2026-12-19 · [GitHub](https://github.com/LY2260879/scientific-illustrator-agent) · 个人维护 · 中文 README
 
-**让 AI Agent 在 Adobe Illustrator 中生成可编辑科研插图的技能**
+**让 agent 在 Adobe Illustrator 中绘制可编辑科研插图的 Skill**
 
-该仓库以 Agent Skill 形式连接 AI Agent 与桌面版 Adobe Illustrator：Agent 解读自然语言需求或参考图像后生成经过校验的 FigureSpec JSON，再经 Python COM 桥与可复用 JSX 脚本渲染为原生矢量对象与可编辑文本，输出 .ai 文件、PNG 预览、规格与渲染日志。支持逐元素顺序绘制与可选的 2–30 光标集群演示。Python CLI 本身不含语言模型或 OCR，图像解读由宿主 Agent 完成；仅支持 Windows 10/11 交互桌面会话，需已安装的正版 Illustrator，且不支持位图描摹与复杂插图复原。
+以 Agent Skill 形式提供的科研绘图工具：agent 根据描述或参考图生成 FigureSpec（布局与几何），经渲染在 Windows/macOS 的本地 Adobe Illustrator 中产出原生路径、分组与文本，可在 Illustrator 中逐元素编辑。机制上采用最小充分对象表示保留曲线连续性与层叠顺序，提供交付审计脚本（verify_delivery）核验声明的编辑与文件一致性；CLI 无内置 OCR 或语言模型，截图原始尺寸无法可靠还原，需人工复核科学含义。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- Agent 生成经校验的 FigureSpec，渲染为原生可编辑矢量与文本对象
-- 支持投影 3D 体块、原生渐变与逐元素顺序绘制（可选 GIF 回放）
-- 可选 2–30 彩色光标集群演示（本地 Tk 窗口动画）
-- 每次渲染产出 .ai/.png/.spec.json/.registry.json/.jsx.log
+- 生成原生可编辑对象：路径、分组、文本与原生渐变
+- 顺序逐元素绘制与可选 2–30 光标的多光标演示模式
+- FigureSpec 自动布局与参考图归一化放置
+- 交付审计：预检、编辑映射证据与文件一致性检查
 
 ## 适用场景
 
-- 把工作流程图、示意图重建为 Illustrator 中可继续编辑的矢量图
-- 根据参考图在 Illustrator 中生成可编辑文本的科研图示
-- 演示场景下用多光标展示图形逐区域绘制过程
+- 从文字描述生成可继续编辑的科研流程图
+- 将参考示意图重建为 Illustrator 原生矢量对象
+- 绘制 SOC 图文摘要、仪器与粒子结构示意
+- 清理既有 SVG 的受支持矢量子集
 
 ## 场景标签
 
-`科研工具` `图像生成` · 领域:内容生成
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: Scientific Illustrator Agent connects AI agents to desktop Adobe Illustrator through Python, Windows COM and ExtendS
-> L30: The Python CLI does not contain a language model or an OCR service. Image interpretation and specification authorin
-> L45: - Windows 10/11 with an interactive desktop session.
+> L5: **Create editable scientific figures in Adobe Illustrator on Windows and macOS.** With semantic vector reconstructio
+> L32: Geometry checks cover supported object structure. Optional reference probes compare selected pixels on aligned imag
+> L69: **With Codex** or another agent that can load a Skill and run local commands, try this request.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LY2260879/scientific-illustrator-agent 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 297 --> 321
-    line [299, 303, 306, 307, 310, 312, 316, 319]
+    title "LY2260879/scientific-illustrator-agent 星数(近 9 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 297 --> 329
+    line [299, 303, 306, 307, 310, 312, 316, 319, 327]
 ```
 
-2026-12-10 299 → 2026-12-19 319（+20）
+2026-12-10 299 → 2026-12-20 327（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `50811c3915c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7368b0299841` · [字段定义](../../DATASET.md)*

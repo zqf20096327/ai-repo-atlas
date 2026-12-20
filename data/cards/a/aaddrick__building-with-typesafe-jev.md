@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aaddrick/building-with-typesafe-jev 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 155 --> 159
-    line [156, 158, 158]
+    title "aaddrick/building-with-typesafe-jev 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 157 --> 160
+    line [158, 159]
 ```
 
-2026-11-20 156 → 2026-12-19 158（+2）
+2026-11-21 158 → 2026-12-20 159（+1）
 
 
 ---

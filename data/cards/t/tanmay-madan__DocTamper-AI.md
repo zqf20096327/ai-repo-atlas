@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tanmay-madan/DocTamper-AI 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-19"]
+    title "tanmay-madan/DocTamper-AI 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-19", "2026-12-20"]
     y-axis "stars" 4 --> 7
-    line [6, 5, 6]
+    line [6, 5, 6, 6]
 ```
 
-2026-12-10 6 → 2026-12-19 6（+0）
+2026-12-10 6 → 2026-12-20 6（+0）
 
 
 ---

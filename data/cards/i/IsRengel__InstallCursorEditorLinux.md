@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IsRengel/InstallCursorEditorLinux 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 155 --> 157
     line [156, 156]
 ```
 
-2026-11-20 156 → 2026-12-19 156（+0）
+2026-11-21 156 → 2026-12-20 156（+0）
 
 
 ---

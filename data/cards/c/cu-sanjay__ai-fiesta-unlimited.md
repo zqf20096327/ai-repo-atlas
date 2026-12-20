@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "cu-sanjay/ai-fiesta-unlimited 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 39 --> 42
-    line [41, 40, 40]
+    title "cu-sanjay/ai-fiesta-unlimited 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-20 41 → 2026-12-19 40（-1）
+2026-11-21 40 → 2026-12-20 40（+0）
 
 
 ---

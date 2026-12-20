@@ -41,6 +41,18 @@
 > L21: |imports `utils.net`, which has never existed|**Hallucination**|Tags every fact *Observed / Inferred / Assumed*. Ca
 > L23: |forgets "never overwrite" after the chat gets summarised|**Memory loss**|Writes every rule into `CHART.md`. Re-rea
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AhmadHassan-BTed/MyAgentIsSchizophrenic 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 1387 --> 1389
+    line [1388, 1388]
+```
+
+2026-12-19 1,388 → 2026-12-20 1,388（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e815198f8f1c` · [字段定义](../../DATASET.md)*

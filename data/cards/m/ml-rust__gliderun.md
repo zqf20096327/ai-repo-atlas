@@ -41,6 +41,18 @@
 > L22: |**Tier 0**|Rule engine + `LabelMatchPolicy`|`<1ms`|Instant local commands (`scroll`, `press`, `label`) without a m
 > L95: |**Preview** · default|Plans the first turn without sending desktop input.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ml-rust/gliderun 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 14
+    line [3, 13]
+```
+
+2026-12-19 3 → 2026-12-20 13（+10）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `76803f4198df` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ Devinterview.io 维护的 Random Forest 主题面试题问答集合，覆盖 202
 ```mermaid
 xychart-beta
     title "Devinterview-io/random-forest-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-20 22 → 2026-12-19 22（+0）
+2026-11-21 22 → 2026-12-20 22（+0）
 
 
 ---

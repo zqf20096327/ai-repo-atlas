@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Realistic-Farming/FS25_NPCFavor 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-06", "2026-12-19"]
+    title "Realistic-Farming/FS25_NPCFavor 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-06", "2026-12-19", "2026-12-20"]
     y-axis "stars" 36 --> 41
-    line [37, 39, 40]
+    line [37, 39, 40, 40]
 ```
 
-2026-11-20 37 → 2026-12-19 40（+3）
+2026-11-21 37 → 2026-12-20 40（+3）
 
 
 ---

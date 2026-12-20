@@ -40,6 +40,18 @@
 > L3: `3DWorldBuilding.skill` guides an AI agent to build, inspect, optimize, and render reusable photorealistic 3D worlds
 > L14: npx skills add Newzil-git/3DWorldBuilding.skill --skill 3d-worldbuilding --agent <your-agent> --yes
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Newzil-git/3DWorldBuilding.skill 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 25 --> 76
+    line [29, 72]
+```
+
+2026-12-19 29 → 2026-12-20 72（+43）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb7fb40c218e` · [字段定义](../../DATASET.md)*

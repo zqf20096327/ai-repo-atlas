@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dicklesworthstone/chat_shared_conversation_to_file 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "Dicklesworthstone/chat_shared_conversation_to_file 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-11-20 29 → 2026-12-19 30（+1）
+2026-11-21 29 → 2026-12-20 30（+1）
 
 
 ---

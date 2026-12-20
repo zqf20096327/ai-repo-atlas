@@ -40,6 +40,18 @@ Web3GPT 是一个结合 LLM 与专用 AI agent 的智能合约开发平台，用
 > L3: Web3GPT is an AI-powered smart contract development platform that combines Large Language Models (LLMs) with special
 > L19:  - Web3GPT - Core smart contract development agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "web3-gpt/web3gpt 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-19 20 → 2026-12-20 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d14f2f059b15` · [字段定义](../../DATASET.md)*

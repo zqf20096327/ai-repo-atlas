@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/text-to-sql-agent 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-20 46 → 2026-12-19 46（+0）
+2026-11-21 46 → 2026-12-20 47（+1）
 
 
 ---

@@ -40,13 +40,13 @@ AIcademy 是一个面向学习者的免费 AI 教育社区，主题涵盖机器�
 
 ```mermaid
 xychart-beta
-    title "aicademyorg/AIcademy 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 305 --> 308
-    line [307, 306, 306]
+    title "aicademyorg/AIcademy 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 305 --> 307
+    line [306, 306]
 ```
 
-2026-11-20 307 → 2026-12-19 306（-1）
+2026-11-21 306 → 2026-12-20 306（+0）
 
 
 ---

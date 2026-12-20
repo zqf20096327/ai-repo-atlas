@@ -2,9 +2,9 @@
 
 ⭐ 56 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/monteslu/romdev) · 个人维护
 
-**给编码 agent 与开发者的复古游戏 ROM 制作/逆向 MCP 工具服务器**
+**让编码代理构建、运行、调试复古游戏 ROM 的 MCP 工具服务器**
 
-romdev 是一个通过 MCP 和 HTTP 暴露 38 个工具的服务器，让编码 agent 或人工用户构建、运行、调试、逆向工程并重编译复古主机游戏，覆盖 28 个平台（含 PICO-8、wasmcart、jsgame）。所有编译器、模拟器核心与分析引擎以 WebAssembly 形式经 npm 分发，无需额外安装；支持 NES/SFC/GB 等标准 ROM 输出、内存检查、反编译、静态重编译，以及 SDL 窗口人工试玩。要求 Node 24 以上，Linux/Windows/macOS 通用。
+romdev 是一个工具服务器，通过 MCP 和普通 HTTP 暴露 38 个工具，供编码代理或人工使用：用 WebAssembly 编译的各平台工具链（cc65、SDCC、RGBDS、SGDK 等）构建复古主机游戏，用 libretro WASM 模拟器核心运行、截图、读写内存，并提供逆向工程（断点、反汇编）、静态/匹配反编译（Rizin/Ghidra WASM 版）与性能测量。覆盖 28 个平台。所有组件经 npm 分发，无需额外安装。工具也可由人工或脚本直接调用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ romdev 是一个通过 MCP 和 HTTP 暴露 38 个工具的服务器，让编码 
 
 ## 能力要点
 
-- 38 个 MCP/HTTP 工具：构建、资产编码、模拟器逐帧检查、断点调试、反编译
-- Rizin/Ghidra 编译为 WebAssembly，提供 18 平台的函数检测与 C 伪代码
-- 支持 NES/Genesis/GB 等整 ROM 静态重编译为 wasmcart 并逐帧校验
-- 工具链/核心全部为 WebAssembly，npx 一条命令启动，无其他依赖
+- 38 个 MCP/HTTP 工具覆盖构建、运行、逆向、反编译、测量
+- 各平台编译器与模拟器核心以 WebAssembly 经 npm 分发
+- 支持 28 个平台，含按需插件（DOS/PSP/PS2/NDS/Saturn 等）
+- 字节级可重建反汇编与逐帧验证的静态反编译
 
 ## 适用场景
 
-- 让编码 agent 帮我从一个示例游戏 fork 并构建 GB/PICO-8 homebrew
-- 对老卡带做内存搜索、断点与字节级可重建反汇编的逆向分析
-- 把现有 NES/Genesis ROM 重编译成 wasmcart 并逐帧验证一致性
-- 边跑游戏边截帧、检查闪烁和逐帧耗时
+- 让编码代理帮我从零开发 Game Boy 或 NES 家brew游戏
+- 修改现有 ROM 并重新注入压缩资源
+- 对老游戏做反编译与逐帧差异定位
+- 在终端上用 SDL 窗口试玩代理正在构建的游戏
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ romdev 是一个通过 MCP 和 HTTP 暴露 38 个工具的服务器，让编码 
 ## 证据(README 行号)
 
 > L5: romdev is a tool server that lets a coding agent (or you) build, run, debug, reverse-engineer and recompile retro co
-> L17: romdev exposes 38 tools over MCP and plain HTTP. Each tool is a verb with an operation axis, such as `memory({op:'s
-> L37: The tools work just as well called by hand or from scripts.
+> L41: romdev exposes 38 tools over MCP and plain HTTP. Each tool is a verb with an operation axis, such as `memory({op:'s
+> L61: The tools work just as well called by hand or from scripts.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "monteslu/romdev 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-20"]
     y-axis "stars" 51 --> 57
-    line [52, 53, 55, 56, 54, 54]
+    line [52, 53, 55, 56, 54, 56]
 ```
 
-2026-11-26 52 → 2026-12-19 54（+2）
+2026-11-26 52 → 2026-12-20 56（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c17d0a0f620f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c93dd6351efc` · [字段定义](../../DATASET.md)*

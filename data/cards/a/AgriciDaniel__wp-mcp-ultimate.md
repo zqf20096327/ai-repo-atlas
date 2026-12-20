@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/wp-mcp-ultimate 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 171 --> 174
-    line [172, 173, 173]
+    title "AgriciDaniel/wp-mcp-ultimate 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 172 --> 174
+    line [173, 173]
 ```
 
-2026-11-20 172 → 2026-12-19 173（+1）
+2026-11-21 173 → 2026-12-20 173（+0）
 
 
 ---

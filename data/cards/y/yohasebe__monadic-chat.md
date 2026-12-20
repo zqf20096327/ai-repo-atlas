@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yohasebe/monadic-chat 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "yohasebe/monadic-chat 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 69 --> 72
-    line [70, 71]
+    line [70, 71, 71]
 ```
 
-2026-11-20 70 → 2026-12-19 71（+1）
+2026-11-21 70 → 2026-12-20 71（+1）
 
 
 ---

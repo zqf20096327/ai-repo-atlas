@@ -46,13 +46,13 @@ Trellis 是 macOS 与 Windows 的桌面本地 AI 应用：按任务组织工作�
 
 ```mermaid
 xychart-beta
-    title "0xZKnw/trellis 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    title "0xZKnw/trellis 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-20"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-16 11 → 2026-12-19 12（+1）
+2026-12-16 11 → 2026-12-20 12（+1）
 
 
 ---

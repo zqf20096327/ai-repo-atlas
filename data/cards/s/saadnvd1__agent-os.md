@@ -45,13 +45,13 @@ Mobile-first 的 Web UI，用于运行与管理 Claude Code、Codex、OpenCode �
 
 ```mermaid
 xychart-beta
-    title "saadnvd1/agent-os 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-19"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    title "saadnvd1/agent-os 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-20"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18, 18]
 ```
 
-2026-11-20 15 → 2026-12-19 18（+3）
+2026-11-21 16 → 2026-12-20 18（+2）
 
 
 ---

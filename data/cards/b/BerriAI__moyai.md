@@ -2,9 +2,9 @@
 
 ⭐ 377 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BerriAI/moyai) · 组织维护
 
-**自托管编排层：在 K8s 沙箱中后台运行编码代理**
+**自托管的编码 agent 编排层：在 K8s 沙箱中运行 Claude Code 等工具**
 
-面向团队的编码代理编排层：将 Claude Code、Codex、Hermes 及自定义 ACP harness 运行在 Kubernetes 隔离沙箱中，提供后台任务执行、cron 自动化、bot 对话、会话检索 MCP 与 Hindsight 记忆接入。核心机制包括写入者 epoch 单写者保障、幂等变更去重、SSE 断线重连回放，以及每次模型调用携带用户/团队/会话归属头经 AI 网关（LiteLLM）追踪。默认经 Temporal 执行 turn，提供 portable 与 Firecracker fast-sandbox 两种运行时档位。
+Commit 是一个自托管编排层，将 Claude Code、Codex、Hermes 及自定义 ACP harness 运行在 Kubernetes 上的隔离沙箱中，供团队在后台执行编码任务。机制上提供 warm Pod 池或 Firecracker microVM 两种沙箱运行档、写入者 epoch 单一写者保证、幂等变更去重、断线可续传的 SSE 执行流、空闲回收前的活动探测，以及每次模型调用携带用户/团队/会话归因头。部署依赖 PostgreSQL 与 Temporal，通过 Helm chart 或单进程开发模式运行；支持 LiteLLM Skills Hub 技能注册、bot 会话、cron 自动化与可选 Hindsight 记忆。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 多 harness 支持：Claude Code、Codex、Hermes 与自定义 ACP v1
-- writerEpoch 单写者与幂等去重等一致性保障
-- 基于 Temporal 的后台运行与 cron 自动化调度
-- skill 注册经 LiteLLM Skills Hub，含代理审批流程
+- 将 Claude Code、Codex 等编码 harness 编排进 Kubernetes 隔离沙箱
+- 写入者 fencing、幂等去重、SSE 断线重放等执行保证
+- LiteLLM Skills Hub 技能注册与按消息选用/自动匹配
+- bot 后台任务、cron 自动化与可选 Hindsight 跨会话记忆
 
 ## 适用场景
 
-- 让编码代理在沙箱中后台执行任务，浏览器断开也不中断
-- 团队内集中管理代理 skill 并按团队控制访问
-- 对代理的每次模型调用做归属与追踪
-- 跨用户与 bot 共享决策记忆（Hindsight）
+- 让团队在共享平台上托管并运行 Claude Code/Codex 后台编码任务
+- 通过 bot 会话与 cron 自动化定时执行编码工作流
+- 对企业内模型调用做用户/团队/会话级归因追踪
+- 需要沙箱隔离与可回收运行环境的 agent 执行平台搭建
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: Self-hosted orchestration layer for coding agents (Claude Code, Codex, Hermes, and custom ACP harnesses) running ins
+> L3: Self-hosted orchestration layer for coding harnesses (Claude Code, Codex, Hermes, and custom ACP harnesses) running 
 > L27: - **AI gateway attribution**: Every model call carries user, team, session, run, harness, and W3C `traceparent` hea
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "BerriAI/moyai 星数(近 16 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 347 --> 378
-    line [349, 350, 353, 354, 353, 355, 358, 359, 360, 362, 365, 368, 369, 370, 376, 376]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20"]
+    y-axis "stars" 347 --> 379
+    line [349, 350, 353, 354, 353, 355, 358, 359, 360, 362, 365, 368, 369, 370, 376, 377]
 ```
 
-2026-11-20 349 → 2026-12-19 376（+27）
+2026-11-21 349 → 2026-12-20 377（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c47710a06f35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `36a2c65373b5` · [字段定义](../../DATASET.md)*

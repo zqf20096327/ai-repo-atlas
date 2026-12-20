@@ -41,6 +41,18 @@
 > L7: Vinaval AI solves the challenge of contextual studying by strictly grounding large language models on official State
 > L27:  - **Primary:** Google Gemini (Streaming capabilities)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hariprasath1x/vinaval.AI 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-19 10 → 2026-12-20 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `34fef0cc6022` · [字段定义](../../DATASET.md)*

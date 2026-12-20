@@ -42,6 +42,18 @@
 > L104: - Local: Ollama, LM Studio, vLLM, llama.cpp, Xinference, LocalAI
 > L155:   UI["UI<br/>React"] <--> Host["Host<br/>Rust · Tauri"]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "StablEdge/StablEdge 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-19 29 → 2026-12-20 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `02653de6f522` · [字段定义](../../DATASET.md)*

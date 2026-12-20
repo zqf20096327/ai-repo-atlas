@@ -41,6 +41,18 @@
 > L12: - **Embedded `llama.cpp` JNI (`arm64-v8a`):** Native C++17 NDK bridge loads 1B–3B `.gguf` models (`gemma-2b`, `tiny
 > L14: - **Sovereign LAN Bridge (`OFFLINE` / `LAN` Toggle):** Optionally connect over home Wi-Fi to your desktop LM Studio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AwenGrid/Lumos-Pocket-Android-APK 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `329a15928ee6` · [字段定义](../../DATASET.md)*

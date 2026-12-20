@@ -47,12 +47,12 @@ DeTime 是开源 Python 时序分解工具包，通过统一入口 decompose()�
 ```mermaid
 xychart-beta
     title "systems-mechanobiology/DeTime 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-20 54 → 2026-12-19 54（+0）
+2026-11-21 54 → 2026-12-20 54（+0）
 
 
 ---

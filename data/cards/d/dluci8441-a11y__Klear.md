@@ -42,6 +42,18 @@
 > L41: |**Junk Cleanup (`垃圾清理`) + Chat / AI Models / Dev Artifacts**|Separates safe HTTP/app caches (including Apple Mail 
 > L5: **Clean your Mac clearly — zero permanent deletes, zero sudo, zero background daemons.**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dluci8441-a11y/Klear 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-19 5 → 2026-12-20 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `139dd6aaf533` · [字段定义](../../DATASET.md)*

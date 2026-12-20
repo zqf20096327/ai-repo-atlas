@@ -42,6 +42,18 @@
 > L6:  A turnkey, open-source token relay store written in Go (Kratos) with a React + Ant Design console.
 > L151: AI Panel is a **self-hosted token relay with everything you need to resell API access**. Apps, IDEs and SDKs talk 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ai-dashboad/ai-panel 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 11 --> 30
+    line [12, 29]
+```
+
+2026-12-19 12 → 2026-12-20 29（+17）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2e1cbfb453de` · [字段定义](../../DATASET.md)*

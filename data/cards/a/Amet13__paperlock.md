@@ -2,15 +2,15 @@
 
 ⭐ 58 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
 
-**将 LaTeX 论文数字与实验结果文件绑定核验的 CLI 工具**
+**让 LaTeX 论文数字与实验结果文件保持一致的 CLI 校验工具**
 
-Rust 编写的命令行工具，用于科研论文可复现性：在 .tex 中用 \pl 宏标记来自实验的数字，在 paperlock.toml 中声明其对应的 JSON/CSV 结果文件路径，check 命令逐项比对并报告 stale-number、unknown-key、unverifiable 等规则违例，fix 可自动改写。支持 \input/\include 追踪、图表的 SHA-256 锁定、SARIF 输出与 GitHub Action 集成。明确声明不做任何模型判断，读不到结果即报 unverifiable。当前为早期状态，仅支持 JSON/CSV 与 check/fix。
+面向写学术论文的研究者：用 \pl 宏标记论文中来自实验的数字，在 paperlock.toml 中将键绑定到 JSON/CSV 结果文件路径，check 命令比对论文文本与结果值并报告 stale-number 等规则项，fix 可自动更新。支持图件经 SHA-256 锁定、W&B/MLflow 导入、SARIF 输出与 GitHub Action。README 声明处于 first working slice 阶段，暂不支持表格与图件的部分功能；源文件须在项目目录内且不超过 64 MB。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Rust 编写的命令行工具，用于科研论文可复现性：在 .tex 中用
 
 ## 能力要点
 
-- \pl 宏 + TOML 绑定声明，将论文数字与 JSON/CSV 结果关联
-- check/fix 两步：定位不匹配数字并自动改写，附文件与行号
-- 图表用 SHA-256 锁定，结果变更即报 stale-figure
+- check/fix 比对论文数字与 JSON/CSV 结果文件并给出 file:line 定位
+- 图件用 SHA-256 记录到 paperlock.lock，检测结果过期
+- 支持 Weights & Biases 与 MLflow 导出导入（本地，不联网）
 - 输出 SARIF 2.1.0 与 finding-v1 JSON，可接入 GitHub code scanning
 
 ## 适用场景
 
-- 重跑实验后检查论文摘要与正文数字是否需要更新
-- 投稿前批量校验论文中所有实验数字与图表的一致性
-- 在 CI 中设置数字不一致即构建失败的门禁
+- 重跑实验后检查论文摘要、正文中的数字是否需要更新
+- 提交前确保图件与生成它的结果数据一致
+- 在 CI 中自动校验论文数字并输出 SARIF
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ Rust 编写的命令行工具，用于科研论文可复现性：在 .tex 中用
 
 > L12: 91.2. paperlock finds every number in your `.tex` that no longer matches your results files,
 > L15: No model decides anything: it compares the text in your paper with the value in your JSON or
-> L23: 1. Wrap each number that comes from an experiment. Put `paperlock sty` in your preamble.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Amet13/paperlock 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-19"]
+    x-axis ["2026-12-13", "2026-12-20"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-13 58 → 2026-12-19 58（+0）
+2026-12-13 58 → 2026-12-20 58（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8f7e2a0e5dcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `607a212566d0` · [字段定义](../../DATASET.md)*

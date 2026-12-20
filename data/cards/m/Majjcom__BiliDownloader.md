@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Majjcom/BiliDownloader 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 971 --> 976
-    line [972, 975]
+    title "Majjcom/BiliDownloader 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 971 --> 978
+    line [972, 975, 977]
 ```
 
-2026-12-18 972 → 2026-12-19 975（+3）
+2026-12-18 972 → 2026-12-20 977（+5）
 
 
 ---

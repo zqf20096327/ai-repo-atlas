@@ -46,12 +46,12 @@ OpsHarness 为通用编码 agent（Codex/Claude Code）提供 SRE 排查微服�
 ```mermaid
 xychart-beta
     title "bytedance/OpsHarness 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-18 13 → 2026-12-19 13（+0）
+2026-12-18 13 → 2026-12-20 14（+1）
 
 
 ---

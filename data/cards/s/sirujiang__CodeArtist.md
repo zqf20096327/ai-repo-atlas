@@ -46,12 +46,12 @@ CodeArtist 把绘画风格编码为可复用的 Python 渲染代码：场景定�
 ```mermaid
 xychart-beta
     title "sirujiang/CodeArtist 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-18 4 → 2026-12-19 4（+0）
+2026-12-18 4 → 2026-12-20 5（+1）
 
 
 ---

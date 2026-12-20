@@ -2,9 +2,9 @@
 
 ⭐ 4,621 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
-**Agent 供应链的依赖管理器：统一声明、锁定与治理 skills/MCP**
+**给团队统一管理 agent 技能、插件与 MCP 服务器的依赖管理器**
 
-APM 把 coding agent 加载的 skills、prompts、plugins、MCP servers 等当作依赖来管理：apm.yml 一份清单声明，apm install 按各 harness（Claude Code、Copilot、Cursor、Codex 等）各自的格式写入文件，apm.lock.yaml 记录 commit 与 SHA-256 哈希以实现可复现安装与漂移检测；另提供 Unicode 隐藏字符扫描、hooks/MCP 审批、CycloneDX/SPDX 清单导出与组织级 apm-policy.yml 治理。包来自 git，无注册中心。面向在多仓库、多 agent 工具上规模化协作的团队。
+面向 agent 供应链的依赖管理工具：以 apm.yml 清单声明 coding agent 加载的 skills、prompts、plugins、MCP servers 等资源，apm install 按各 harness 自有格式写入并生成含 commit 与 SHA-256 哈希的锁文件，支持传递依赖解析与 CI 复现；apm audit 做漂移检测与内容扫描，apm-policy.yml 支持组织级来源与可执行文件审批策略。面向在多 harness、多仓库规模使用 coding agent 的团队。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ APM 把 coding agent 加载的 skills、prompts、plugins、MCP servers 等当�
 
 ## 能力要点
 
-- 一份 apm.yml 声明，写入 9 个 harness 各自格式
-- apm.lock.yaml 锁定 commit 与 SHA-256 哈希，支持 --frozen 与 apm audit --ci
-- 组织级 apm-policy.yml 源/服务器/可执行审批，warn→block 模式
-- 依赖解析含传递依赖，包源为 git（GitHub/GitLab/Azure DevOps）
+- 单一清单声明，写入各 harness（Claude Code、Copilot、Cursor 等 10 种）自有格式
+- 锁文件记录 commit 与每文件 SHA-256 哈希，不匹配即拒绝安装
+- 隐藏 Unicode 指令内容扫描与 hooks/MCP server 审批机制
+- 组织级策略文件与 apm audit --ci 拉取请求门禁
 
 ## 适用场景
 
-- 团队统一管理各仓库的 agent skills 与 MCP 配置
-- 在 CI 中锁定并审计 agent 依赖，防供应链篡改
-- 企业中央团队通过 marketplace 发布经审批的插件包
+- 团队多仓库统一管理 agent 技能与 MCP 服务器版本
+- CI 中校验 agent 依赖与锁文件一致
+- 企业集中发布经审批的插件市场
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ APM 把 coding agent 加载的 skills、prompts、plugins、MCP servers 等当�
 
 ## 证据(README 行号)
 
-> L3: **An open-source, community-driven dependency manager for the agent supply chain.**
+> L3: **An open-source dependency manager for the agent supply chain.**
 > L18: **APM treats them as dependencies.** Declare them once in `apm.yml`. `apm install` writes each one in every harness
-> L64: - **One manifest, every harness you target** -- declared once, written for Copilot, Claude Code, Grok Build, Cursor
+> L5: One manifest, one lockfile and one org policy for the skills, plugins and MCP servers your agents load, with the har
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/apm 星数(近 26 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 4393 --> 4636
-    line [4413, 4424, 4428, 4434, 4440, 4452, 4456, 4463, 4467, 4480, 4490, 4496, 4512, 4523, 4524, 4526, 4536, 4546, 4550, 4559, 4561, 4564, 4575, 4582, 4603, 4616]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 4405 --> 4640
+    line [4424, 4428, 4434, 4440, 4452, 4456, 4463, 4467, 4480, 4490, 4496, 4512, 4523, 4524, 4526, 4536, 4546, 4550, 4559, 4561, 4564, 4575, 4582, 4603, 4616, 4621]
 ```
 
-2026-11-20 4,413 → 2026-12-19 4,616（+203）
+2026-11-21 4,424 → 2026-12-20 4,621（+197）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `a5ef66d26c2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2692dc876e96` · [字段定义](../../DATASET.md)*

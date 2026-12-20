@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DaniyalMughal1/moonlid 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 27 --> 32
-    line [28, 31]
+    title "DaniyalMughal1/moonlid 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 27 --> 34
+    line [28, 31, 33]
 ```
 
-2026-12-18 28 → 2026-12-19 31（+3）
+2026-12-18 28 → 2026-12-20 33（+5）
 
 
 ---

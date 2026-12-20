@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NikiforovAll/github-copilot-rules 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 135 --> 138
-    line [136, 137, 137]
+    title "NikiforovAll/github-copilot-rules 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 136 --> 138
+    line [137, 137]
 ```
 
-2026-11-20 136 → 2026-12-19 137（+1）
+2026-11-21 137 → 2026-12-20 137（+0）
 
 
 ---

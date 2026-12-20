@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "priyanshusta/ZEHEN 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-19"]
-    y-axis "stars" 7 --> 11
-    line [8, 10]
+    title "priyanshusta/ZEHEN 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 12
+    line [8, 10, 11]
 ```
 
-2026-11-27 8 → 2026-12-19 10（+2）
+2026-11-27 8 → 2026-12-20 11（+3）
 
 
 ---

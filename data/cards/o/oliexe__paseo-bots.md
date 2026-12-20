@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
 
-**给 Paseo 添加个人 AI 机器人团队的插件：聊天、记忆与定时任务**
+**Paseo 的机器人插件：配置个人 AI 代理聊天与定时任务**
 
-Paseo 的插件，在其界面内提供五个机器人的创建与管理：每个机器人可配置指令、模型与供应商、审批模式，维护 MEMORY.md 记忆与每日日志；支持 cron/间隔/一次性/webhook 的定时例程、由 Chief of Staff 分派任务的机器人团队、按机器人启用的技能与 MCP 工具库，以及来自 Composio 目录的联网应用。通过 paseo plugin install 安装，需要 Paseo 0.18.0 及已配置的 agent provider；例程运行依赖主机上的 paseo CLI。
+为 Paseo 应用提供多机器人功能：每个机器人可配置指令、模型、记忆（MEMORY.md）、技能与工具；支持 cron 定时例程、本地 webhook、由 Chief of Staff 统筹的机器人团队、从 GitHub 导入技能、从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器，以及接入 Composio 目录的应用（Gmail、Slack、Notion 等）。需宿主机安装 Paseo 0.18.0+ 且已配置 agent provider；通过 paseo plugin install 安装 npm 发布版或本地仓库检出。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ Paseo 的插件，在其界面内提供五个机器人的创建与管理：每�
 
 ## 能力要点
 
-- 机器人维护 MEMORY.md 记忆与每日聊天日志
-- cron/间隔/一次性/webhook 定时例程与运行历史管理
-- 团队机制：Chief of Staff 接收请求并分派给其他机器人
-- 从 GitHub 导入技能，从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器
+- 机器人支持指令、模型、记忆与每日日志，/learn 可将任务总结为技能
+- Routines 支持 cron、固定间隔、一次性运行与本地 webhook 触发
+- 团队模式由 Chief of Staff 接收请求并分派给其他机器人
+- MCP 服务器可从 Claude Code、Claude Desktop 或 Cursor 导入
 
 ## 适用场景
 
-- 让机器人按 cron 定时执行研究或邮件分拣例程
-- 组建机器人团队分派任务并汇总结果
-- 给机器人接入 Gmail/Slack/Notion 等 Composio 应用
+- 在 Paseo 中创建负责邮件分拣或调研的常驻机器人
+- 用定时例程按计划自动运行机器人任务并汇总结果
+- 把多个机器人组成团队，由主管机器人分派工作
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` `工作流自动化` `多智能体` · 领域:Agent 开发
+`聊天机器人` `工作流自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Personal bots for Paseo. Give each bot instructions, a model, memory, skills and tools, then chat with it in Bots or
-> L13: |**Routines**|Cron schedules with time zones, fixed intervals, one-time runs and local webhooks. Manage run history
+> L40: Requires Paseo **0.18.0 or later** on the host and connected clients, with plugins enabled and an agent provider co
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "oliexe/paseo-bots 星数(近 14 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 64 --> 100
-    line [67, 69, 70, 74, 75, 76, 77, 78, 80, 82, 85, 89, 94, 97]
+    title "oliexe/paseo-bots 星数(近 15 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 64 --> 102
+    line [67, 69, 70, 74, 75, 76, 77, 78, 80, 82, 85, 89, 94, 97, 99]
 ```
 
-2026-11-20 67 → 2026-12-19 97（+30）
+2026-11-21 67 → 2026-12-20 99（+32）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0dabb84c3c8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d3d04fd74d69` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 253 · Python · Unlicense · 推送 2026-12-19 · [GitHub](https://github.com/snake-aabb-wtf/deepseek-web2api-free) · 个人维护 · 中文 README
 
-**把 DeepSeek 网页版转成 OpenAI/Anthropic 兼容 API 的反向代理**
+**将 DeepSeek 网页版转为 OpenAI/Anthropic 兼容 API 的代理**
 
-基于 FastAPI 的代理服务，读取用户从浏览器提取的 DeepSeek 网页凭证（Token/Cookies），自动完成 PoW（DeepSeekHashV1）鉴权挑战，将网页版私有 API 映射为 OpenAI /v1/chat/completions、Anthropic /v1/messages 与 /v1/responses 接口。支持流式/非流式、reasoning_content 思维链、联网搜索、基于 DSML 提示词注入的工具调用、多账号池轮询与滑动窗口限流。内置 Web 管理面板。README 声明仅供学习研究，需自备 DeepSeek 账号，不保证稳定性。
+基于 FastAPI 的反向代理服务：把 chat.deepseek.com 网页版私有 API 封装为 OpenAI 与 Anthropic 兼容端点，供已有 SDK 与客户端接入。提供流式/非流式对话、思维链（reasoning_content）、联网搜索、基于 DSML 提示词注入的工具调用、多轮会话、多账号池与滑动窗口限流，自动完成 WASM PoW 鉴权挑战。凭证需自行从浏览器提取 DeepSeek 的 Token 与 Cookies，账号存于 data/accounts.json。README 声明仅限学习研究使用，不保证稳定性。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 双协议兼容端点，支持流式 SSE
-- 自动处理 WASM PoW 鉴权（DeepSeekHashV1），无需官方 API Key
-- DSML 提示词注入 + StreamSieve 引擎实现 Function Calling
+- 提供 /v1/chat/completions 与 /v1/messages 双协议兼容端点
+- 自动求解 WASM PoW（DeepSeekHashV1）鉴权挑战，无需官方 API Key
 - 多账号池轮询、健康检查与 WebUI 管理面板
+- DSML 提示词注入 + StreamSieve 流式筛分实现工具调用
 
 ## 适用场景
 
-- 让只支持 OpenAI 格式的客户端接入 DeepSeek 网页版模型
-- 为脚本/CI/代理工具提供非交互式 API 入口
-- 多账号轮询分摊网页版使用压力
+- 让只支持 OpenAI 格式的客户端接入 DeepSeek 网页账号
+- 在脚本或 CI 中通过标准 SDK 调用 DeepSeek 对话
+- 本地部署带账号池与统计面板的 DeepSeek 接入网关
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 接入
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: > 将 DeepSeek Chat (chat.deepseek.com) 的私有 API 转换为 OpenAI / Anthropic 兼容格式。
 > L13: - **OpenAI 兼容** — `/v1/chat/completions` 与 `/v1/models` 接口，支持 `stream` 模式
-> L24: - **PoW 鉴权** — 自动完成 WASM 工作量证明（DeepSeekHashV1）挑战
+> L22: - **Function Calling** — 基于 DSML（DeepSeek Markup Language）提示词注入实现工具调用
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "snake-aabb-wtf/deepseek-web2api-free 星数(近 18 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19"]
-    y-axis "stars" 222 --> 253
-    line [224, 225, 226, 228, 230, 231, 234, 241, 243, 242, 245, 244, 245, 246, 247, 248, 249, 251]
+    title "snake-aabb-wtf/deepseek-web2api-free 星数(近 19 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 222 --> 255
+    line [224, 225, 226, 228, 230, 231, 234, 241, 243, 242, 245, 244, 245, 246, 247, 248, 249, 251, 253]
 ```
 
-2026-11-20 224 → 2026-12-19 251（+27）
+2026-11-21 224 → 2026-12-20 253（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `10db5789dc0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ffcbe51b1960` · [字段定义](../../DATASET.md)*

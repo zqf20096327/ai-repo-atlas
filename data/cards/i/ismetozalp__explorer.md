@@ -40,6 +40,18 @@
 > L3: Explorer turns Cockpit's web console into a
 > L44: - 🧰 **System tools** — an `/etc/fstab` mounts editor (with SMB/NFS discovery),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ismetozalp/explorer 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `42ae2617ea96` · [字段定义](../../DATASET.md)*

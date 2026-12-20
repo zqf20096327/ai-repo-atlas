@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/GEAR 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "Tencent-Hunyuan/GEAR 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 67 --> 70
-    line [68, 69]
+    line [68, 69, 69]
 ```
 
-2026-11-20 68 → 2026-12-19 69（+1）
+2026-11-21 68 → 2026-12-20 69（+1）
 
 
 ---

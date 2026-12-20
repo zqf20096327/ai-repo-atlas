@@ -44,13 +44,13 @@ TypeScript 编写的 GitHub Action，用于在 CI 工作流中安装 Ollama CLI�
 
 ```mermaid
 xychart-beta
-    title "ai-action/setup-ollama 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-18", "2026-12-19"]
+    title "ai-action/setup-ollama 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
     y-axis "stars" 16 --> 19
-    line [18, 17, 18, 18]
+    line [17, 18, 18]
 ```
 
-2026-11-20 18 → 2026-12-19 18（+0）
+2026-11-21 17 → 2026-12-20 18（+1）
 
 
 ---

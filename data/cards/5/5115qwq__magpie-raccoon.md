@@ -41,6 +41,18 @@
 > L51: - 目录可用时按模型能力展示；Magpie 中只暴露你选定的模型（可通过 `magpie provider models` 查看或增加暴露模型）。
 > L65: - 支持流式与非流式聊天、工具调用、推理内容、图片输入等 OpenAI 兼容请求。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "5115qwq/magpie-raccoon 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9b73a020e383` · [字段定义](../../DATASET.md)*

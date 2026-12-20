@@ -40,6 +40,18 @@
 > L5: Type a task or say it out loud. MiniSkye looks at the screen, taps, types and swipes through your apps until the tas
 > L102: 3. The model answers in a small command language, such as `open Settings`, `tap Display & touch` or `type hello`. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aindong/miniskye 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 30 --> 38
+    line [31, 37]
+```
+
+2026-12-19 31 → 2026-12-20 37（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8c850b37ba15` · [字段定义](../../DATASET.md)*

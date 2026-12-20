@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "WuliRuler/AutorizePro 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 628 --> 631
-    line [630, 629, 629]
+    title "WuliRuler/AutorizePro 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 628 --> 630
+    line [629, 629]
 ```
 
-2026-11-20 630 → 2026-12-19 629（-1）
+2026-11-21 629 → 2026-12-20 629（+0）
 
 
 ---

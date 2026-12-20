@@ -40,6 +40,18 @@
 > L8: Powerful agentic retrieval and capture harness for ultra-fast task execution. Parachute does a browser task in a bac
 > L166: Any agent that can run a shell command can use Parachute: Claude Code, Codex, Hermes Agent. For Hermes, copy `inte
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andrewmlu/parachute 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 21 --> 26
+    line [22, 25]
+```
+
+2026-12-19 22 → 2026-12-20 25（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `047925a86c5f` · [字段定义](../../DATASET.md)*

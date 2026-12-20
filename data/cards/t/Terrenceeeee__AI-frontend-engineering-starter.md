@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Terrenceeeee/AI-frontend-engineering-starter 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 53 --> 59
-    line [58, 54, 54]
+    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    y-axis "stars" 52 --> 59
+    line [58, 54, 53]
 ```
 
-2026-11-20 58 → 2026-12-19 54（-4）
+2026-11-21 58 → 2026-12-20 53（-5）
 
 
 ---

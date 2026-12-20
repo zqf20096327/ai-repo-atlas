@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/reinforcement-learning-interview-questions 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-10", "2026-12-19"]
-    y-axis "stars" 67 --> 71
-    line [68, 69, 70, 70]
+    title "Devinterview-io/reinforcement-learning-interview-questions 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
+    y-axis "stars" 68 --> 71
+    line [69, 70, 70]
 ```
 
-2026-11-20 68 → 2026-12-19 70（+2）
+2026-11-21 69 → 2026-12-20 70（+1）
 
 
 ---

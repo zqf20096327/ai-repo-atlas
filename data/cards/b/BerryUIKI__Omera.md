@@ -42,6 +42,18 @@
 > L90: - **CLIP and SigLIP.** Semantic search through local ONNX embeddings, no service in the loop.
 > L76: - **Drag to ComfyUI.** Drop a card on the ComfyUI canvas and the node graph is rebuilt from that image's own metada
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BerryUIKI/Omera 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 101 --> 104
+    line [103, 102]
+```
+
+2026-12-19 103 → 2026-12-20 102（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5644853a68cc` · [字段定义](../../DATASET.md)*

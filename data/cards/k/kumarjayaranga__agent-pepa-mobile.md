@@ -41,6 +41,18 @@
 > L17: - **Phone control without screenshots.** An Android accessibility service ("fast eyes and hands") reads the screen 
 > L45: Requirements: Android 14 phone (built and tested on a Moto G04s, 4 GB RAM), Termux with an Ubuntu proot, Shizuku fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kumarjayaranga/agent-pepa-mobile 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `489d4451fc06` · [字段定义](../../DATASET.md)*

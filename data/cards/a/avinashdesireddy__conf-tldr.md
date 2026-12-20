@@ -42,6 +42,18 @@
 > L110: Every summary is available over MCP through GitMCP. There is nothing to install and no token is needed. `llms.txt`
 > L129: Every talk is also in `data/<series>/<edition>/talks.jsonl`, one JSON object per line. See `schema/talk.schema.jso
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "avinashdesireddy/conf-tldr 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d150ca00ace9` · [字段定义](../../DATASET.md)*

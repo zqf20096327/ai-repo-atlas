@@ -42,6 +42,18 @@
 > L53: EmperorClaw runs a spec-compliant **MCP server at `/mcp`**. Claude Code, Codex, Claude Desktop and any other MCP cl
 > L95: |**MCP**|Built-in server at `/mcp`: OAuth 2.1 + PKCE or a scoped token; reads and writes inside the scope.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emperorclaw/emperorclaw 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 551 --> 553
+    line [552, 552]
+```
+
+2026-12-19 552 → 2026-12-20 552（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `76bbe478defb` · [字段定义](../../DATASET.md)*

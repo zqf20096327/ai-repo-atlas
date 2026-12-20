@@ -47,12 +47,12 @@ desplega.ai 维护的 monorepo，含 18 个独立工具：跟踪 AI 与人类代
 ```mermaid
 xychart-beta
     title "desplega-ai/ai-toolbox 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-20 38 → 2026-12-19 38（+0）
+2026-11-21 38 → 2026-12-20 38（+0）
 
 
 ---

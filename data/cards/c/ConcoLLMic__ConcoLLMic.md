@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ConcoLLMic/ConcoLLMic 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 166 --> 170
-    line [167, 169, 169]
+    title "ConcoLLMic/ConcoLLMic 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 168 --> 170
+    line [169, 169]
 ```
 
-2026-11-20 167 → 2026-12-19 169（+2）
+2026-11-21 169 → 2026-12-20 169（+0）
 
 
 ---

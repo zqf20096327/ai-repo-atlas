@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "swarmclawai/andrej-karpathy-skills 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-28", "2026-12-13", "2026-12-19"]
-    y-axis "stars" 59 --> 64
-    line [60, 61, 62, 63, 63]
+    title "swarmclawai/andrej-karpathy-skills 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-13", "2026-12-20"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63, 63]
 ```
 
-2026-11-20 60 → 2026-12-19 63（+3）
+2026-11-21 61 → 2026-12-20 63（+2）
 
 
 ---

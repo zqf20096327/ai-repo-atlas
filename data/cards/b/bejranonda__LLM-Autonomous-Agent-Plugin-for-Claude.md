@@ -46,12 +46,12 @@ Claude Code 插件，提供 36 个 agent、27 个技能与 41 条 slash 命令�
 ```mermaid
 xychart-beta
     title "bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-05", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-20 28 → 2026-12-19 29（+1）
+2026-11-21 28 → 2026-12-20 29（+1）
 
 
 ---

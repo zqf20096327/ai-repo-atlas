@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Danyhug/DH-TransShot 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    title "Danyhug/DH-TransShot 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-20 16 → 2026-12-19 15（-1）
+2026-11-21 15 → 2026-12-20 15（+0）
 
 
 ---

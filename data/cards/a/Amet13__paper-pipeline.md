@@ -45,12 +45,12 @@ paper-pipeline 是 paperlock、overfull、proofback 三个论文处理工具共�
 ```mermaid
 xychart-beta
     title "Amet13/paper-pipeline 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-19"]
+    x-axis ["2026-12-17", "2026-12-20"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-17 27 → 2026-12-19 27（+0）
+2026-12-17 27 → 2026-12-20 27（+0）
 
 
 ---

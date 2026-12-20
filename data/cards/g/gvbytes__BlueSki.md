@@ -42,6 +42,18 @@ Blueski 是约 9 MB 的原生 macOS 应用（Swift + Rust），基于 AppKit/Swi
 > L20: Blueski is a native macOS app built on AppKit/SwiftUI, ScreenCaptureKit, Apple Vision, Accessibility APIs, and a 15
 > L22: It sits under your notch (or top center) as a small orb. Hold **Option + Space**, say what you want, and let go. Si
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gvbytes/BlueSki 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
+```
+
+2026-12-19 21 → 2026-12-20 22（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bf44865e8cdc` · [字段定义](../../DATASET.md)*

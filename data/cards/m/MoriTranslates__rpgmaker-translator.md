@@ -46,12 +46,12 @@ GUI 桌面应用，支持 11 种游戏引擎（RPG Maker MV/MZ/VX Ace/2000/2003�
 ```mermaid
 xychart-beta
     title "MoriTranslates/rpgmaker-translator 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-20 14 → 2026-12-19 15（+1）
+2026-11-21 14 → 2026-12-20 15（+1）
 
 
 ---

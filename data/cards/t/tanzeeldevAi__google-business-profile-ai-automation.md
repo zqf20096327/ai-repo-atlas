@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tanzeeldevAi/google-business-profile-ai-automation 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-19"]
-    y-axis "stars" 12 --> 19
-    line [13, 15, 16, 17, 18]
+    title "tanzeeldevAi/google-business-profile-ai-automation 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 12 --> 20
+    line [13, 15, 16, 17, 18, 19]
 ```
 
-2026-11-20 13 → 2026-12-19 18（+5）
+2026-11-21 13 → 2026-12-20 19（+6）
 
 
 ---

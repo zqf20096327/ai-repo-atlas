@@ -40,6 +40,18 @@
 > L7:  25 local MCP tools for unreads, threads, workspace search, canvases, files, and replies.
 > L27: |**Every MCP client & runtime**|Works over `stdio`, Docker (`ghcr.io`), or stateless Streamable HTTP in **Cursor**,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jtalk22/slack-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-19 33 → 2026-12-20 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3acf59e9a5e1` · [字段定义](../../DATASET.md)*

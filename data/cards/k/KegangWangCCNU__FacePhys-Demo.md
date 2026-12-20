@@ -45,13 +45,13 @@ FacePhys Demo 是运行于浏览器的远程光电容积描记（rPPG）监测�
 
 ```mermaid
 xychart-beta
-    title "KegangWangCCNU/FacePhys-Demo 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-19"]
+    title "KegangWangCCNU/FacePhys-Demo 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-19", "2026-12-20"]
     y-axis "stars" 64 --> 68
-    line [65, 66, 67]
+    line [65, 66, 67, 67]
 ```
 
-2026-11-20 65 → 2026-12-19 67（+2）
+2026-11-21 65 → 2026-12-20 67（+2）
 
 
 ---

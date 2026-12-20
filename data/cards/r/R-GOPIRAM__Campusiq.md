@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "R-GOPIRAM/Campusiq 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-19"]
+    title "R-GOPIRAM/Campusiq 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-20"]
     y-axis "stars" 8 --> 11
-    line [10, 9]
+    line [10, 9, 9]
 ```
 
-2026-12-17 10 → 2026-12-19 9（-1）
+2026-12-17 10 → 2026-12-20 9（-1）
 
 
 ---

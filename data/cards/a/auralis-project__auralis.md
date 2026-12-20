@@ -40,6 +40,18 @@ Auralis 将室内和户外空间的 3D 模型转换为脉冲响应与双耳音�
 > L16: Auralis turns 3D models of rooms and outdoor spaces into impulse responses and binaural audio.
 > L17: It combines wave simulation at low frequencies with ray tracing at high frequencies.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "auralis-project/auralis 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 108 --> 110
+    line [109, 109]
+```
+
+2026-12-19 109 → 2026-12-20 109（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5b463a636e89` · [字段定义](../../DATASET.md)*

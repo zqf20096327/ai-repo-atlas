@@ -46,12 +46,12 @@ LogLens 读取系统与 Web 日志，先用 Drain3 将日志压缩为签名模�
 ```mermaid
 xychart-beta
     title "ItsAdi22/LogLens-AI-Assisted-Security-Log-Triage 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-20 4 → 2026-12-19 4（+0）
+2026-11-21 4 → 2026-12-20 4（+0）
 
 
 ---

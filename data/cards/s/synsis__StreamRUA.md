@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "synsis/StreamRUA 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 13 --> 17
-    line [14, 16]
+    title "synsis/StreamRUA 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 20
+    line [14, 16, 19]
 ```
 
-2026-12-18 14 → 2026-12-19 16（+2）
+2026-12-18 14 → 2026-12-20 19（+5）
 
 
 ---

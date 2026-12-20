@@ -1,10 +1,10 @@
 # words-with-agents/vite-doctor
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.wordswithagents.com) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.wordswithagents.com) · 个人维护
 
-**给前端开发者的框架级 bug 诊断器，输出供编码 agent 执行的修复**
+**检测 Vite/Nuxt/Vue/Nitro/H3 框架 bug 并供编码 agent 修复**
 
-面向 Vite、Vue、Nuxt、Nitro、H3 项目的诊断工具：读取应用代码、配置、已安装依赖与 server handlers，跟随框架实际加载的运行时版本，产出含诊断码、文件范围、原因与修复方案的报告。无需配置文件，按项目依赖自动激活 Rule Pack；支持按改动行、单条规则或严格预设收窄检查。可作为 Nuxt 模块或 Vite 插件集成，也提供 migrate 子命令列出迁移所需改动而不重写项目，并可由库作者通过 extension API 自定义规则。
+面向 Nuxt、Vue、Vite、Nitro、H3 项目的框架级诊断工具：读取应用代码、配置、已安装依赖与服务器处理器，跟随框架实际加载的运行时版本，按依赖自动激活 Rule Packs，输出含 Diagnostic Code、文件位置、原因与修复方式的报告。支持 --format text/json/sarif/agent 四种输出格式，提供 Nuxt 模块与 Vite 插件两种接入方式，另有 migrate 命令列出迁移 Nuxt 5/Nitro 3/H3 v2 所需变更。可由编码 agent 消费其报告执行修复，也可开发者手动运行；无配置文件即可使用。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 348 条框架诊断，覆盖 Nuxt/Vue/Vite/Nitro/H3
-- 输出面向编码 agent 的报告（诊断码、修复、验证命令）
-- 支持 text/json/sarif/agent 四种输出格式
-- migrate 子命令检查 Nuxt 5/Nitro 3/H3 v2 迁移改动
+- 输出含 Diagnostic Code、文件行范围、原因与修复的报告
+- 按项目依赖自动激活 Rule Packs，支持 --changed/--rules/--strict/--fix
+- 提供 Nuxt 模块与 Vite doctor() 插件接入，及 CI 脚本用法
+- llms.txt 供 agent 索引全部 Rule 与 Diagnostic 文档页
 
 ## 适用场景
 
-- 在 CI 构建前拦截框架相关 bug
-- 让编码 agent 自动修复诊断出的问题
-- 评估项目向 Nuxt 5/Nitro 3/H3 v2 迁移所需的改动
+- 在 CI 中构建前运行框架诊断并阻断告警
+- 让 Claude Code/Cursor 等编码 agent 读取报告自动修复问题
+- 评估项目迁移到 Nuxt 5、Nitro 3 或 H3 v2 的变更清单
+- 库作者通过 Extensions 发布自有规则
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/代码诊断
 
 ## 证据(README 行号)
 
 > L8: Vite Doctor catches the framework bugs a generic linter and an AI agent miss in Nuxt, Vue, Vite, Nitro, and H3 proje
-> L29: When a coding agent runs it, Doctor prints the agent report: Diagnostics grouped by code, severity, and confidence,
+> L14: From the project root, with dependencies installed, paste this prompt into Claude Code, Cursor, or Codex:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "words-with-agents/vite-doctor 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2026-12-19"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2026-12-20"]
     y-axis "stars" 35 --> 42
     line [36, 37, 41, 41]
 ```
 
-2026-12-02 36 → 2026-12-19 41（+5）
+2026-12-02 36 → 2026-12-20 41（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3142d5a0fd7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `46cd528ee1f3` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pandluto/oh-my-blender 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "Pandluto/oh-my-blender 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 29 --> 35
-    line [30, 34]
+    line [30, 34, 34]
 ```
 
-2026-12-18 30 → 2026-12-19 34（+4）
+2026-12-18 30 → 2026-12-20 34（+4）
 
 
 ---

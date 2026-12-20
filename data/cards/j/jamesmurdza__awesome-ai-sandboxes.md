@@ -39,6 +39,18 @@
 > L3: A curated list of sandboxes for running AI agents and AI-generated code in isolated environments.
 > L11: Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jamesmurdza/awesome-ai-sandboxes 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-19 3 → 2026-12-20 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6f5584d694c8` · [字段定义](../../DATASET.md)*

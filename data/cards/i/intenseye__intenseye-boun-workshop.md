@@ -46,12 +46,12 @@ Intenseye 在 Bogazici 大学技术峰会（2019.03.03）工作坊的示例代�
 ```mermaid
 xychart-beta
     title "intenseye/intenseye-boun-workshop 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 32 --> 35
+    line [34, 33]
 ```
 
-2026-11-20 34 → 2026-12-19 34（+0）
+2026-11-21 34 → 2026-12-20 33（-1）
 
 
 ---

@@ -45,13 +45,13 @@ SoCC'26 论文 NemoANN 的官方实现：基于 PipeANN 的 SSD 图索引上做�
 
 ```mermaid
 xychart-beta
-    title "GyuyeongKim/NemoANN-public 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 15 --> 19
-    line [16, 18, 18]
+    title "GyuyeongKim/NemoANN-public 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-20 16 → 2026-12-19 18（+2）
+2026-11-21 18 → 2026-12-20 18（+0）
 
 
 ---

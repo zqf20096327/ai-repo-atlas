@@ -41,6 +41,18 @@
 > L3: A plug-and-play **neural networks** library written in **F#**!
 > L47:     NeuralNetwork.prediction(neuralNetwork, inputValues)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrdimosthenis/FSharp.Synapses 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-19 14 → 2026-12-20 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb9a49d50537` · [字段定义](../../DATASET.md)*

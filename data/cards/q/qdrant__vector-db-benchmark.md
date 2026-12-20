@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qdrant/vector-db-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "qdrant/vector-db-benchmark 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 376 --> 379
-    line [377, 378]
+    line [377, 378, 378]
 ```
 
-2026-11-20 377 → 2026-12-19 378（+1）
+2026-11-21 377 → 2026-12-20 378（+1）
 
 
 ---

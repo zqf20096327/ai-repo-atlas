@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "littlebearapps/outlook-assistant 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-27", "2026-12-19"]
-    y-axis "stars" 39 --> 43
-    line [40, 41, 42, 42]
+    title "littlebearapps/outlook-assistant 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
+    y-axis "stars" 40 --> 43
+    line [41, 42, 42]
 ```
 
-2026-11-20 40 → 2026-12-19 42（+2）
+2026-11-21 41 → 2026-12-20 42（+1）
 
 
 ---

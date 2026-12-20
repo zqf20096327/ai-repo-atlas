@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "sannyuntwin/open-source-llm 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "sannyuntwin/open-source-llm 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 7 --> 19
-    line [8, 18]
+    line [8, 18, 18]
 ```
 
-2026-12-18 8 → 2026-12-19 18（+10）
+2026-12-18 8 → 2026-12-20 18（+10）
 
 
 ---

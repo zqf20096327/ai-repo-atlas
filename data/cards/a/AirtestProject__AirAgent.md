@@ -41,6 +41,18 @@
 > L9: runs; an orchestration service plans work, calls agents and tools, and streams
 > L49: - **Orchestrate multiple digital workers in one run.** Submit a task in natural
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AirtestProject/AirAgent 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-19 15 → 2026-12-20 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `976b4a5ab3f1` · [字段定义](../../DATASET.md)*

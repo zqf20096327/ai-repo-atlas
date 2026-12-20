@@ -46,12 +46,12 @@ codexwright 是面向 Codex SDK 的构建期架构与构造服务，由 Agent Sk
 ```mermaid
 xychart-beta
     title "Jack-mi/codexwright 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-19"]
+    x-axis ["2026-12-13", "2026-12-20"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-13 5 → 2026-12-19 5（+0）
+2026-12-13 5 → 2026-12-20 5（+0）
 
 
 ---

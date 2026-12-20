@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xt765/LangChain-Chinese-Comment 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-20 21 → 2026-12-19 21（+0）
+2026-11-21 21 → 2026-12-20 22（+1）
 
 
 ---

@@ -46,12 +46,12 @@ HearmemanAI 发布的 RunPod 模板，部署后提供带 Wan 2.1/2.2 工作流�
 ```mermaid
 xychart-beta
     title "Hearmeman24/comfyui-wan 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-12-18 59 → 2026-12-19 59（+0）
+2026-12-18 59 → 2026-12-20 59（+0）
 
 
 ---

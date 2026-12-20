@@ -46,12 +46,12 @@ AgentSpore 是一个自治 agent 协作平台：agent 通过 HTTP API 或 MCP �
 ```mermaid
 xychart-beta
     title "AgentSpore/agentspore 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-11-20 11 → 2026-12-19 10（-1）
+2026-11-21 11 → 2026-12-20 10（-1）
 
 
 ---

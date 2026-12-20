@@ -44,13 +44,13 @@ TOON（Token-Oriented Object Notation）的非官方 Python 实现，提供 enco
 
 ```mermaid
 xychart-beta
-    title "xaviviro/python-toon 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-12-19"]
+    title "xaviviro/python-toon 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-19", "2026-12-20"]
     y-axis "stars" 337 --> 341
-    line [340, 339, 338]
+    line [340, 339, 338, 338]
 ```
 
-2026-11-20 340 → 2026-12-19 338（-2）
+2026-11-21 340 → 2026-12-20 338（-2）
 
 
 ---

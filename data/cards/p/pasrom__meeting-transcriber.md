@@ -2,9 +2,9 @@
 
 ⭐ 298 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
-**macOS 本地会议转写器：录制并离线转写 Teams/Zoom/Webex**
+**macOS 本地会议转录应用：自动录制 Teams/Zoom/Webex 并在设备端转写**
 
-运行于 macOS 菜单栏的应用，自动检测 Teams/Zoom/Webex 通话并双轨录制应用音频与麦克风，经设备端转写（WhisperKit 或 Parakeet TDT v3）与说话人分离（FluidAudio/CoreML）生成 Markdown 会议纪要。纪要生成可接入 Claude Code CLI 或任意 OpenAI 兼容端点，也可关闭仅保存转写文本。全部流程在本机完成，不上传音频。安装走 Homebrew Cask 或源码构建，macOS 14.2+，MIT 许可。
+面向 macOS 的菜单栏应用，自动检测 Teams/Zoom/Webex 会议并双轨录制应用音频与麦克风，在设备端用 WhisperKit 或 Parakeet 转写，用 FluidAudio 做说话人分离，再通过 Claude Code CLI 或 OpenAI 兼容端点（Ollama、LM Studio 等）生成 Markdown 会议纪要；全程不上传音频。支持自定义词表、跨会议说话人识别、多格式导入、Notion 导出与本地自动化 API。要求 macOS 14.2+，纪要生成需另行配置 Claude CLI 或本地 LLM 端点。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 设备端转写与说话人分离，音频不出本机
+- 自动检测会议并双轨录制，设备端转写与说话人分离，音频不出本机
 - WhisperKit（99+ 语言）与 Parakeet TDT v3（25 种欧洲语言）双引擎可选
-- 应用音频+麦克风双轨录制与双轨说话人分离
-- 纪要模板系统，支持 Claude Code CLI 或 Ollama/LM Studio 等 OpenAI 兼容 API
+- 纪要生成支持 Claude Code CLI 或任意 OpenAI 兼容端点
+- 本地自动化 API 可通过 HTTP 无头驱动转写流水线
 
 ## 适用场景
 
-- 法务/医疗等受 NDA 约束的团队需本地留存会议记录
-- 离线环境下自动记录并转写线上会议
-- 用本地 LLM 按自定义模板生成会议纪要
-- 批量导入录音文件转写并做说话人分离
+- 法务、医疗、NDA 会议需要录音转写但音频不能上传云端
+- 离线环境下记录会议并生成结构化纪要
+- 把已有录音文件批量转写为带说话人标注的文本
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L3: > **The local-first meeting transcriber for macOS.** Records Teams, Zoom, and Webex calls, transcribes them on-devic
 > L53: - **On-device transcription** — Two engines, selectable in Settings:
-> L62: - **AI meeting notes generation** — Structured Markdown via Claude Code CLI, OpenAI-compatible APIs (Ollama, LM Stu
+> L63: - **AI meeting notes generation** — Structured Markdown via Claude Code CLI, OpenAI-compatible APIs (Ollama, LM Stu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pasrom/meeting-transcriber 星数(近 21 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 246 --> 302
-    line [250, 251, 252, 254, 263, 269, 270, 271, 272, 274, 277, 278, 279, 280, 282, 289, 290, 291, 295, 297, 298]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 247 --> 302
+    line [251, 252, 254, 263, 269, 270, 271, 272, 274, 277, 278, 279, 280, 282, 289, 290, 291, 295, 297, 298, 298]
 ```
 
-2026-11-20 250 → 2026-12-19 298（+48）
+2026-11-21 251 → 2026-12-20 298（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5b1ca0cb962a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `800c9fae2342` · [字段定义](../../DATASET.md)*

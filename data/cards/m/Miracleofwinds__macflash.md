@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Miracleofwinds/macflash 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "Miracleofwinds/macflash 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 14 --> 18
-    line [15, 17]
+    line [15, 17, 17]
 ```
 
-2026-12-18 15 → 2026-12-19 17（+2）
+2026-12-18 15 → 2026-12-20 17（+2）
 
 
 ---

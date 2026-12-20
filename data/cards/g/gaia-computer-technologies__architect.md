@@ -41,6 +41,18 @@
 > L30: Architect is a set of 45 Agent Skills for the work architects actually do in a week: briefs and site reads, plannin
 > L9: **45** skills · **12** tested scripts · **2** agents · **8** tool connectors · **70+** agents supported · **MIT**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gaia-computer-technologies/architect 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb3523806073` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Google JAX 库 Neural Tangents 的 PyTorch 移植：在标准 PyTorch 中构建�
 ```mermaid
 xychart-beta
     title "deoliveirajoshua/torchtangents 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-20 17 → 2026-12-19 17（+0）
+2026-11-21 17 → 2026-12-20 17（+0）
 
 
 ---

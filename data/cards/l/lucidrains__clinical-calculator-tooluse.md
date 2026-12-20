@@ -41,13 +41,13 @@ lucidrains 的研究性探索项目：训练开源大模型根据患者病史调
 
 ```mermaid
 xychart-beta
-    title "lucidrains/clinical-calculator-tooluse 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 315 --> 319
-    line [318, 316, 316]
+    title "lucidrains/clinical-calculator-tooluse 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 315 --> 317
+    line [316, 316]
 ```
 
-2026-11-20 318 → 2026-12-19 316（-2）
+2026-11-21 316 → 2026-12-20 316（+0）
 
 
 ---

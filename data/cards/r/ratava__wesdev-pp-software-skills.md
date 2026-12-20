@@ -41,6 +41,18 @@
 > L3: An Agent Skill for planning and scripting multi-clip AI videos in **VideoExpress 3.5 and later** by PaulPonna.com. I
 > L20: The skill follows the open Agent Skills standard, so the same core method runs in Claude, ChatGPT, Grok, Gemini and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ratava/wesdev-pp-software-skills 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-19 16 → 2026-12-20 17（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6c75175af704` · [字段定义](../../DATASET.md)*

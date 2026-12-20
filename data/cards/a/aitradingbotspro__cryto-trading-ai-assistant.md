@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aitradingbotspro/cryto-trading-ai-assistant 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-20 105 → 2026-12-19 105（+0）
+2026-11-21 105 → 2026-12-20 105（+0）
 
 
 ---

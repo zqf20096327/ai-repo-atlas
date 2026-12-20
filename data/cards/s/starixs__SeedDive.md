@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "starixs/SeedDive 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 10 --> 23
-    line [11, 22]
+    title "starixs/SeedDive 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 10 --> 31
+    line [11, 22, 30]
 ```
 
-2026-12-18 11 → 2026-12-19 22（+11）
+2026-12-18 11 → 2026-12-20 30（+19）
 
 
 ---

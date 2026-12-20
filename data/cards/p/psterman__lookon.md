@@ -42,6 +42,18 @@
 > L53: **过目**帮你记住在网页、AI 对话和本机 Agent 中读过、问过的内容，并继续用起来。总结 / 要点 / 通俗讲 / 翻译 / 追问；对话页有 AI 目录；**会话记忆**可跨 AI 搜索、回看、继续追问；会话与收藏默认保存
 > L96: **对话站：** Kimi、ChatGPT、Gemini、DeepSeek、豆包、元宝、WorkBuddy、MiniMax、Claude、Qwen、Perplexity 等（网页对话可自动入库）。开发侧载可含 `localhost
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "psterman/lookon 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `be21ea5d84c7` · [字段定义](../../DATASET.md)*

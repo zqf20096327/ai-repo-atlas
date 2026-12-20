@@ -40,6 +40,18 @@
 > L5: The Cognitive Foundry is an open-source Java library for building intelligent systems with a focus on machine learni
 > L7: The Foundry contains four primary packages: Common, Learning, Text, and Framework. Common defines many of the basic 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "algorithmfoundry/Foundry 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 134 --> 136
+    line [135, 135]
+```
+
+2026-12-19 135 → 2026-12-20 135（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f435d114f030` · [字段定义](../../DATASET.md)*

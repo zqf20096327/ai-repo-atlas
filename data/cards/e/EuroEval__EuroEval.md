@@ -1,10 +1,10 @@
 # EuroEval/EuroEval
 
-⭐ 207 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EuroEval/EuroEval) · [官网](https://euroeval.com) · 个人维护
+⭐ 207 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EuroEval/EuroEval) · [官网](https://euroeval.com) · 组织维护
 
-**欧洲语言模型评测基准框架与排行榜**
+**为欧洲语言模型提供基准评测框架与排行榜**
 
-前身为 ScandEval 的欧洲语言模型基准框架，对 LLM 与 NLP 模型在欧洲多语言数据集上进行评测，并维护公开排行榜。数据集由 src/scripts/dataset_creation 下的脚本生成，可复现；评测通过 Python 包安装使用，社区可贡献新数据集，并可运行志愿 GPU 评测 worker。论文引用信息以 BibTeX 提供，维护者为个人（Dan Saattrup Smart）。安装与用法详见其文档站点。
+欧洲语言模型评测基准框架（前身为 ScandEval），对 LLM 在多语言 NLU 任务上的表现进行评测并维护排行榜。评测数据集由 src/scripts/dataset_creation 下的脚本生成，可通过 uv 运行对应脚本复现。提供文档与 PyPI 包安装；社区可贡献数据集、以志愿者 GPU worker 形式参与评测，并附学术论文引用信息（BibTeX）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 覆盖欧洲多语言的 LLM/NLP 评测框架
-- 评测数据集由脚本生成，可复现
-- 维护公开排行榜并接受社区新增数据集
-- 提供社区志愿 GPU 评测 worker 机制
+- 欧洲多语言 LLM 评测框架与排行榜
+- 数据集由脚本生成，可通过 uv 运行脚本复现
+- 提供社区志愿者 GPU worker 参与评测的机制
+- 附两篇论文的引用信息（BibTeX）
 
 ## 适用场景
 
-- 评测语言模型在欧洲多语言任务上的表现
-- 查看排行榜比较各模型成绩
-- 为社区贡献新的评测数据集
-- 运行社区评测 worker 参与 GPU 评测
+- 评测 LLM 在欧洲多种语言任务上的表现
+- 为新数据集贡献评测任务并接入框架
+- 以社区 worker 形式提供 GPU 参与评测运行
 
 ## 场景标签
 
@@ -39,21 +38,20 @@
 ## 证据(README 行号)
 
 > L7: ### The robust European language model benchmark
-> L351: - **Volunteer GPU workers**: See the volunteer worker guide
-> L353: - **Adding datasets**: If you're interested in adding a new dataset to EuroEval, we have
+> L367: - **Volunteer GPU workers**: See the volunteer worker guide
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EuroEval/EuroEval 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 204 --> 207
-    line [205, 206, 206]
+    title "EuroEval/EuroEval 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 205 --> 208
+    line [206, 207]
 ```
 
-2026-11-20 205 → 2026-12-19 206（+1）
+2026-11-21 206 → 2026-12-20 207（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `444312ddec54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1dd8fc2b3ff7` · [字段定义](../../DATASET.md)*

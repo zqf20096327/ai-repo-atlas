@@ -42,6 +42,18 @@ Model Context Protocol 服务器，将 Backblaze B2 云存储暴露给任意 MCP
 > L26: **40 tools, assigned by backing category:**
 > L63: The canonical package name is `@backblaze-labs/b2-mcp` and the canonical binary is `b2-mcp` (`b2-mcp-server` is a t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Backblaze/b2-mcp 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-12-19 50 → 2026-12-20 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d4a386f13c26` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xarkstar/awesome-hermes-agent 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-27", "2026-12-19"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61, 61]
+    title "0xarkstar/awesome-hermes-agent 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
+    y-axis "stars" 59 --> 62
+    line [60, 61, 61]
 ```
 
-2026-11-20 59 → 2026-12-19 61（+2）
+2026-11-21 60 → 2026-12-20 61（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/GBeurier/nirs4all) · 组织维护
 
-**近红外光谱数据分析 Python 库：覆盖预处理到建模部署**
+**近红外光谱数据分析的 Python 库，供科研人员建模预测**
 
-面向近红外光谱（NIRS）数据的机器学习框架，提供统一的数据加载、光谱预处理、模型训练与评估流程。内置 30+ 光谱变换（SNV、MSC、Savitzky-Golay 等）与 15+ PLS 变体模型，支持 scikit-learn、TensorFlow、PyTorch、JAX 多后端，通过声明式语法定义 pipeline，集成 Optuna 超参调优与 joblib 并行执行，训练后可导出为 .n4a 便携包。提供 pip 库与桌面版 Studio 两种形态，已在食品农业领域的发表论文中使用。
+面向近红外光谱（NIRS）数据的机器学习框架，覆盖数据加载、预处理、模型训练与评估全流程：内置 SNV、MSC、Savitzky-Golay 等 30+ 光谱变换，15+ 种 PLS 变体模型，以及 Kennard-Stone、SPXY 等划分方法。通过声明式语法定义 pipeline，支持 scikit-learn/TensorFlow/PyTorch/JAX 多后端、Optuna 超参优化、joblib 并行执行，训练后可导出为 .n4a 便携包，并提供 sklearn 兼容包装以接入 SHAP。另提供面向非编程用户的桌面版 nirs4all Studio（独立仓库）。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 30+ NIRS 专用光谱预处理变换与 15+ PLS 变体模型
-- scikit-learn/TensorFlow/PyTorch/JAX 多后端集成
-- 声明式 pipeline 语法，Optuna 调优与 joblib 并行
-- 训练结果可导出为便携 .n4a 部署包
+- 30+ NIRS 专属光谱预处理变换（SNV/MSC/Savitzky-Golay/OSC/EPO 等）
+- AOM-PLS、POP-PLS、OPLS 等 15+ PLS 变体，支持自动算子选择
+- 声明式 pipeline 语法，scikit-learn/TensorFlow/PyTorch/JAX 多后端
+- 训练后导出 .n4a 便携包，NIRSPipeline 兼容 sklearn 与 SHAP
 
 ## 适用场景
 
-- 用近红外光谱做成分含量回归或分类预测
-- 批量比较多种预处理与模型组合的流水线实验
-- 对光谱模型做 SHAP 可解释性分析与交叉验证
-- 将训练好的光谱 pipeline 导出部署
+- 用近红外光谱预测食品/农产品成分含量
+- 在多个 PLS 与深度学习后端间批量对比建模
+- 对光谱回归模型做 SHAP 可解释性分析
+- 将训练好的光谱 pipeline 导出部署做预测
 
 ## 场景标签
 
- · 领域:科研/光谱数据分析
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L7: **A comprehensive Python library for Near-Infrared Spectroscopy data analysis**
 > L39: NIRS4ALL bridges the gap between spectroscopic data and machine learning by providing a unified framework for **dat
-> L47: - **Multi-Backend ML** — Seamless integration with scikit-learn, TensorFlow, PyTorch, and JAX
+> L45: - **NIRS-Specific Preprocessing** — SNV, MSC, Savitzky-Golay, Norris-Williams, wavelet denoise, OSC/EPO, and 30+ sp
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GBeurier/nirs4all 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-20"]
     y-axis "stars" 41 --> 47
     line [42, 43, 44, 45, 46, 46]
 ```
 
-2026-11-20 42 → 2026-12-19 46（+4）
+2026-11-21 42 → 2026-12-20 46（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `29c4bf5bb035` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `10ae44296451` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Acorn 包，封装 laravel/ai 并将其接入 WordPress Abilities API：通过 A
 
 ```mermaid
 xychart-beta
-    title "roots/acorn-ai 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-07", "2026-12-19"]
+    title "roots/acorn-ai 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-07", "2026-12-19", "2026-12-20"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28]
+    line [26, 27, 28, 28]
 ```
 
-2026-11-20 26 → 2026-12-19 28（+2）
+2026-11-21 26 → 2026-12-20 28（+2）
 
 
 ---

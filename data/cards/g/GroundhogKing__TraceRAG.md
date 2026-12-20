@@ -44,13 +44,13 @@ TraceRAG 是一款桌面端 RAG 工作平台，支持导入 PDF、DOCX、表格�
 
 ```mermaid
 xychart-beta
-    title "GroundhogKing/TraceRAG 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "GroundhogKing/TraceRAG 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-19 4（+1）
+2026-12-18 3 → 2026-12-20 4（+1）
 
 
 ---

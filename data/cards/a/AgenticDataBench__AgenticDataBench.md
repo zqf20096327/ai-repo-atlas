@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgenticDataBench/AgenticDataBench 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    x-axis ["2026-12-16", "2026-12-20"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-16 46 → 2026-12-19 46（+0）
+2026-12-16 46 → 2026-12-20 46（+0）
 
 
 ---

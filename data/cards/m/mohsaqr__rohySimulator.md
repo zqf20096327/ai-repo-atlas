@@ -41,6 +41,18 @@
 > L3: Rohy is an AI-enabled virtual patient simulation platform. It combines conversational virtual patients, physiologica
 > L29: Conversation can use hosted or local LLM endpoints. Speech supports Kokoro, Piper, Google and OpenAI providers. The
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohsaqr/rohySimulator 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-19 13 → 2026-12-20 14（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8acb62af0b84` · [字段定义](../../DATASET.md)*

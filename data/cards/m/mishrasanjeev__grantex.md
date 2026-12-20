@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
 
-**为 AI agent 提供委托授权、身份与审计的基础设施**
+**AI agent 的身份授权与审计基础设施，为代理行为提供可撤销权限**
 
-Grantex 是面向 AI agent 的委托授权协议与参考实现：为每个 agent 提供可验证身份，从人或组织获得带范围、限时、可撤销的权限，支持多级 agent 委托、服务端验证与不可篡改审计记录。包含 Apache 2.0 开源的 TypeScript/Python/Go SDK 与 source-available 的授权服务。协议层补位 OAuth 2.0 与 MCP：OAuth 管应用与用户授权，MCP 连接模型与工具，Grantex 证明哪个 agent 可代表谁执行什么操作。另含 agent 预付费钱包与 x402 v2 支付能力。组织商用或自托管需签署商业协议。
+Grantex 提供 AI agent 的委托授权协议与参考实现：为每个 agent 建立可验证身份，发放有范围、有时限、可撤销的授权，支持多级委托、服务端验证与不可篡改审计记录，并实现 OAuth Agent Grants IETF 草案、代理预付费钱包与 x402 支付流。SDK（TypeScript/Python/Go）以 Apache 2.0 开源，服务器与平台采用 Personal Use 许可，组织使用需签署商业协议。面向需验证 agent 权限边界的服务提供方与自托管运营者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Grantex 是面向 AI agent 的委托授权协议与参考实现：为每个 agen
 
 ## 能力要点
 
-- 委托授权协议：范围化、限时、可撤销的 agent 权限与加密身份
-- 实现 OAuth Agent Grants IETF 草案（PAR、PKCE S256、DPoP、RFC 8693/7009）
-- agent 预付费钱包与 x402 v2 支付消息、Base USDC EIP-3009 支付
-- 提供 MCP Tool Server 与 DPDP/EU AI Act 合规映射
+- OAuth Agent Grants Profile：PAR、PKCE S256、DPoP、RFC 9207/8693/7009
+- 代理预付费钱包：多级预算控制、原子预留、人工审批、停用开关
+- 多语言 SDK（TypeScript/Python/Go）与 MCP Tool Server
+- OACP 权限层：签发并验证 ES256 签名的工件与授权委托
 
 ## 适用场景
 
-- 让 AI agent 代表用户调用第三方服务，服务端可验证其权限范围
-- 多 agent 间进行权限委托并保留审计记录
-- 为 agent 配置带预算与人工审批的预付费钱包
-- 满足 DPDP 或 EU AI Act 的合规映射需求
+- 让 AI agent 代替用户执行操作时，服务端精确验证其权限范围
+- 为 agent 发放带预算与商家限制的预付费钱包
+- 满足 DPDP、EU AI Act 等合规映射下的 agent 审计要求
+- 自托管 auth 服务并管理 agent 身份与授权撤销
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Grantex 是面向 AI agent 的委托授权协议与参考实现：为每个 agen
 
 > L57: Grantex is a delegated authorization protocol and reference implementation for AI agents, with open-source SDKs and
 > L59: Grantex complements OAuth 2.0 and MCP: OAuth handles application and user authorization, MCP connects models to too
-> L180: ## OAuth Agent Grants Profile
+> L16: ### AI Agent Authorization and Delegated Access, with Open-Source SDKs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mishrasanjeev/grantex 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-20 34 → 2026-12-19 34（+0）
+2026-11-21 34 → 2026-12-20 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4021259f94b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `39e9bfb2dc95` · [字段定义](../../DATASET.md)*

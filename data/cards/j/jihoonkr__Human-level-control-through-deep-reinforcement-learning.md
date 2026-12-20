@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jihoonkr/Human-level-control-through-deep-reinforcement-learning 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-18 58 → 2026-12-19 58（+0）
+2026-12-18 58 → 2026-12-20 58（+0）
 
 
 ---

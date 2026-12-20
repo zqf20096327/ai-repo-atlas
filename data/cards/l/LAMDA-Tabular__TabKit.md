@@ -1,10 +1,10 @@
 # LAMDA-Tabular/TabKit
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
 
-**表格基础模型的 PyTorch 定义框架：统一训练与推理接口**
+**表格基础模型的 PyTorch 定义与训练推理框架**
 
-面向表格基础模型（TFM）的开源 PyTorch 框架，内置 30 个模型家族、36 个变体（含 TabPFN、TabICL、Kumo、Lattice 等）的原生实现，通过 scikit-learn 风格接口执行分类与回归，支持 in-context learning（用带标签行作上下文、不更新权重地预测）。Trainer 支持从头预训练与检查点微调；网络与预处理/集成/后处理解耦；可独立配置注意力后端与 KV cache 量化。要求 Python 3.12+、PyTorch 2.9+；权重按各发布方条款单独分发。
+TabKit 是一个开源 PyTorch 框架，用于定义、训练和运行表格基础模型（TFM），内置 30 个模型家族、36 个变体的 PyTorch 实现（含 TabPFN、TabICL、Kumo、Lattice 等），通过 scikit-learn 风格接口提供分类与回归。框架将网络与预处理、集成、后处理分离，支持从零预训练与检查点微调（Trainer）、可切换的注意力后端与 KV cache 量化，并提供共形预测、可解释性、无监督学习等扩展。要求 Python 3.12+ 和 PyTorch 2.9+，以包名 tfmkit 发布于 PyPI。
 
 ## 筛选速览
 
@@ -20,27 +20,40 @@
 
 ## 能力要点
 
-- 30 个模型家族 36 个变体的统一 PyTorch 实现与 AutoModel.from_name 接口
-- Trainer 支持从头预训练与微调，可复用数据生成器与基准协议
-- 注意力后端（SDPA/FP8/Triton）与 KV cache 量化可独立配置
-- 扩展覆盖保形预测、Shapley 解释、无监督学习、TabEBM 合成数据
+- 30 个模型家族、36 个变体的原生 PyTorch 实现，统一 AutoModel 接口
+- Trainer 支持从零预训练与微调预训练模型，CPU 可跑基础示例
+- 注意力后端与 KV cache 精度可独立配置（SDPA/FP8/INT8 等）
+- 扩展覆盖共形预测、Shapley 可解释性、TabEBM 合成数据生成等
 
 ## 适用场景
 
-- 用统一接口在多个表格基础模型间切换做分类/回归预测
-- 在自己的表格数据上微调或从头预训练 ICL 类模型
-- 对预测做 Shapley 解释或保形预测校准
-- 在分布偏移下跨模型家族复现同一实验协议
+- 在统一接口下对比和评估多个表格基础模型家族
+- 用自己的表格数据预训练或微调表格基础模型
+- 对表格分类/回归任务做 ICL 预测而不更新权重
+- 做特征消融、分布偏移下的上下文选择策略实验
 
 ## 场景标签
 
-`微调` `模型训练` `模型量化` · 领域:训练与推理
+`微调` `模型训练` `推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L20: **TabKit** is an open-source PyTorch framework for defining, training, and running tabular foundation models. It pr
 > L33: **Tabular foundation models (TFMs)** are neural networks pretrained on a wide range of tabular prediction tasks to 
+> L35: **TabKit** implements each architecture as a PyTorch module and exposes it through a scikit-learn-style interface f
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LAMDA-Tabular/TabKit 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 15 --> 33
+    line [16, 32]
+```
+
+2026-12-19 16 → 2026-12-20 32（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ef3d2a93a423` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d1bedbfcd922` · [字段定义](../../DATASET.md)*

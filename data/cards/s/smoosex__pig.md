@@ -40,6 +40,18 @@ Pig 是构建在 Pi SDK 之上的个人 Agent 桌面应用（Electron），提�
 > L14: Pig is a personal agent desktop app built on the Pi SDK. It supports Pi-style traversable session trees while addin
 > L79: - **Providers & Custom Gateways**: Built-in OAuth/API-key model providers plus custom OpenAI- and Anthropic-compati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smoosex/pig 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 18
+    line [14, 17]
+```
+
+2026-12-19 14 → 2026-12-20 17（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fd81460eef2f` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 96 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
 
-**住进 Mac 刘海区的 Claude Code 会话监控与桌面 AI 助手**
+**Mac 刘海里的开源桌面伴侣：监控 Claude Code 并代为操作电脑**
 
-一个 Electron 桌面应用，在 macOS 刘海区渲染三维角色 Bob：通过 Claude Code 的异步命令 hook 接收会话事件，在刘海下方展示每个会话的卡片（PR 就绪、测试失败、会议临近等）。支持自然语言对话（需自带 Anthropic API key，回复用 Claude Haiku）、本地语音听写（Apple 语音识别或可选 whisper-cli）、本地 TTS（Kokoro-82M，可选 Chatterbox 声音克隆）、以及带 Allow/Cancel 确认的 Mac 桌面操作。服务器仅绑定 127.0.0.1，不落盘事件。
+常驻 Mac 刘海区的 Electron 应用，通过异步 hook 接收 Claude Code 会话事件并在刘海岛展示状态（阅读/编辑/运行/完成/待确认），同时提供两种主动能力：受控的电脑操作（带 Allow/Cancel 确认的鼠标键盘操作）与按住 Fn 的全局听写（本地转写后经 Claude 模型清理格式再输入光标处）。架构为本地 server（127.0.0.1:4848）+ SSE + three.js 页面，事件不落盘。需自带 Anthropic API key；语音转写本地完成，可选 whisper-cli。仅支持 macOS。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 通过 async command hook 监听 Claude Code 会话事件，不阻塞会话
-- ⇧⌘Space 免提交谈；按住 Fn 全局听写，本地转写后由小模型清理格式
-- 执行桌面操作前弹出 Allow/Cancel 二分钟倒计时确认
-- 本地语音：Apple 语音识别/可选 whisper-cli，TTS 用 Kokoro-82M 或 Chatterbox 克隆
+- 监视 Claude Code 会话事件并按优先级展示 8 种状态
+- 带 Allow/Cancel 确认的电脑操作（computer use）
+- 按住 Fn 全局听写：本地转写 + Claude 清理后输入光标处
+- 本地语音：Apple 语音识别 / 可选 whisper-cli，语音回复用 Kokoro-82M
 
 ## 适用场景
 
-- 跑多个 Claude Code 会话时在刘海区一瞥各会话状态
-- 语音口述邮件或聊天消息，自动清理后输入到当前应用
-- 让助手代为操作 Mac 并在执行前逐项确认
+- 不盯屏幕时掌握多个 Claude Code 会话进度与待确认请求
+- 语音指挥应用代为操作 Mac 上的任务
+- 在任何应用的输入处按 Fn 口述邮件/消息/提示词
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `语音识别` `语音合成` · 领域:效率与自动化
+`GUI 自动化` `语音识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5:  A small furry creature who lives in your Mac's notch.
 > L9:  An open-source alternative to OpenAI's Skydive that lives in your notch and runs on the model you choose, including
-> L68: Claude Code --(async command hook: curl POST, 1 s timeout)--> 127.0.0.1:4848/event
-> L112: - Needs `ANTHROPIC_API_KEY`, either in the server's environment or in `~/.bob/.env` (loaded at start; the environm
+> L12:  macOS only (Apple Silicon recommended) · bring your own Anthropic API key · MIT
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Souravdey777/notchling 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 0 --> 50
-    line [3, 46]
+    title "Souravdey777/notchling 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 0 --> 105
+    line [3, 46, 96]
 ```
 
-2026-12-18 3 → 2026-12-19 46（+43）
+2026-12-18 3 → 2026-12-20 96（+93）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b062cdba0b65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `10a1c5ed4346` · [字段定义](../../DATASET.md)*

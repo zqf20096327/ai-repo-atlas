@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 提供本地文档知识库的 RAG 插件**
+**给 DeepSeek Harness agent 提供带引用可核验的本地文档知识库**
 
-DeepSeek Harness 的社区插件（与官方无关），把本地 Markdown、纯文本、PDF、Word 文档按路径导入、滑窗切片并嵌入后写入宿主存储域（JSON 或 SQLite 后端），提供 library_add/remove/list/search、引用逐条核验与索引诊断等工具面。检索采用 BM25+语义 RRF 融合、MMR 多样性重排、相关性过滤与最强切片钉首尾，结果带 [n] 来源标记并可注入调用 agent。默认用确定性哈希嵌入，零模型下载、零网络请求；可配置外部子进程、本地 Ollama 或 OpenAI 兼容端点获得更强语义。
+面向 DeepSeek Harness 的社区插件，把本地 Markdown/纯文本/PDF/Word 文档经滑窗切片与嵌入后写入宿主存储域（JSON 或 SQLite），提供 library_add/remove/list、混合检索（BM25+语义 RRF 融合、MMR 重排、相关性过滤、中段规避）、library_cite_check 引用双重校验与 library_diagnose 诊断共 6 个 agent 工具。默认嵌入为确定性哈希，零模型下载、零网络请求；可通过 command 子进程、本地 Ollama 或 OpenAI 兼容端点获得更强语义。限制：哈希嵌入仅词法级相似，不做 OCR，旧版 .doc 不支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DeepSeek Harness 的社区插件（与官方无关），把本地 Markdown、纯
 
 ## 能力要点
 
-- library_search 混合检索：BM25+语义 RRF 融合、MMR 重排、相关性过滤、中段丢失规避
-- library_cite_check 用模糊词面+语义相似度双重核验答案中的 [n] 引用
-- library_remove 用确定性签名探测残留索引并如实报告清除判定
-- 默认哈希嵌入零下载零网络，支持 ollama/外部命令/OpenAI 兼容端点可选
+- 混合检索管线：BM25+语义 RRF 融合、MMR 多样性重排、最强切片钉首尾规避中段丢失
+- library_cite_check 用模糊词面+语义相似度逐条核验答案中的 [n] 引用
+- library_remove 用确定性签名探测残留索引，清除结果可验证
+- 默认哈希嵌入零下载零网络，可选 ollama/OpenAI 兼容端点/子进程后端
 
 ## 适用场景
 
-- 让 agent 检索并引用我本地 docs 目录里的规范和笔记
-- 核查 AI 回答中的引用编号是否真有出处
-- 在断网或无 GPU 环境下给 agent 搭一个本地知识库
+- 让本地 agent 查询我的文档并带 [n] 引用回答
+- 核验 agent 回答中的引用是否真的来自知识库
+- 完全离线环境下构建本地文档检索库
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ DeepSeek Harness 的社区插件（与官方无关），把本地 Markdown、纯
 
 ## 证据(README 行号)
 
-> L9: **把本地 Markdown、纯文本、PDF 与 Word 文档变成带引用编号、可逐条核验的检索库。**
+> L11: 面向 DeepSeek Harness 的本地文档知识库：按路径导入、滑窗切片、本地嵌入，混合检索返回带、`[n]` 标记的结果页，引用和删除都有可验证的落点。
 > L42: `dsh-library` 把你的 Markdown、纯文本、PDF 与 Word 文档变成 agent 可查询的本地知识库。`library_add` 按路径读入文档（PDF/docx 先抽取文本）、做滑窗切片并写入宿主的 `d
-> L251: |Harness|DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12 已核验；`engines.dsh` `>=0.2.1-0 <0.4.0-0 \|\|>=0.2.2-0 <0.4.0-
+> L87: - **`library_add` / `library_remove` / `library_list`** —— 按路径导入文档（分块 + 嵌入）、删除文档并做**清除验证**（用被删内容的签名探测剩余索引，残留即报告）、列出
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-library 星数(近 9 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-20"]
     y-axis "stars" 29 --> 37
     line [30, 31, 32, 33, 34, 35, 36, 35, 35]
 ```
 
-2026-11-20 30 → 2026-12-19 35（+5）
+2026-11-21 30 → 2026-12-20 35（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ca0f496b9f37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `42c0f936c80a` · [字段定义](../../DATASET.md)*

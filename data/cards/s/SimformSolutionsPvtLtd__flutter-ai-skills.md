@@ -44,12 +44,12 @@ Simform 发布的开源 Flutter agent 技能与自定义 agent 仓库，逐个�
 ```mermaid
 xychart-beta
     title "SimformSolutionsPvtLtd/flutter-ai-skills 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
     y-axis "stars" 2 --> 9
     line [3, 8, 8]
 ```
 
-2026-12-16 3 → 2026-12-19 8（+5）
+2026-12-16 3 → 2026-12-20 8（+5）
 
 
 ---

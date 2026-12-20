@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cognesy/instructor-php 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 327 --> 330
-    line [329, 328, 328]
+    title "cognesy/instructor-php 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 327 --> 329
+    line [328, 328]
 ```
 
-2026-11-20 329 → 2026-12-19 328（-1）
+2026-11-21 328 → 2026-12-20 328（+0）
 
 
 ---

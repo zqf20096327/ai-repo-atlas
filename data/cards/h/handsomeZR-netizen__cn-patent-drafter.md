@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "handsomeZR-netizen/cn-patent-drafter 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-12-04", "2026-12-19"]
+    title "handsomeZR-netizen/cn-patent-drafter 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-04", "2026-12-20"]
     y-axis "stars" 63 --> 67
-    line [65, 66, 65, 64, 64]
+    line [66, 65, 64, 64]
 ```
 
-2026-11-20 65 → 2026-12-19 64（-1）
+2026-11-21 66 → 2026-12-20 64（-2）
 
 
 ---

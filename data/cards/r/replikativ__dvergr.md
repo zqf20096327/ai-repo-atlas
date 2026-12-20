@@ -40,6 +40,18 @@ dvergr 是一个 Clojure 库与开发者守护进程：以基于消息的 room �
 > L18: dvergr is a library and a developer daemon. Simmis
 > L48: - **An agent harness** runs the model and tool loop,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "replikativ/dvergr 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
+```
+
+2026-12-19 40 → 2026-12-20 41（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `13f28b238e4d` · [字段定义](../../DATASET.md)*

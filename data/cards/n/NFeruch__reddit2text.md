@@ -2,15 +2,15 @@
 
 ⭐ 128 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NFeruch/reddit2text) · 个人维护
 
-**把 Reddit 帖子及评论转为结构化文本的 Python 库**
+**把 Reddit 帖子转成文本/JSON/CSV 的 Python 工具库**
 
-基于 PRAW 封装的 Python 库：给定帖子链接与 Reddit 应用凭证（client_id/client_secret），读取帖子正文与全部评论，输出带层级缩进的纯文本，可配置最大评论深度与缩进分隔符。用途面向 LLM 提示词构造、NLP/数据分析与离线存档。功能以文本转换为主，文件保存、评论过滤、图片/视频支持等列入计划功能尚未实现。
+基于 PRAW 的 Python 库：输入 Reddit 帖子 URL，输出保留评论层级的纯文本、嵌套 JSON、扁平 CSV 或关系型双表 CSV，支持限制评论深度、批量处理多个 URL、保存到磁盘，JSON 输出含 ISO 8601 UTC 时间戳。在本地运行，需使用者自备已获批准的只读 Reddit API 凭据。⚠️ Reddit 公共 Data API 停止接受新申请，项目处于维护模式，无凭据的新用户无法使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取帖子与全量评论并输出层级缩进的结构化文本
-- 可配置最大评论深度（max_comment_depth）与缩进分隔符（comment_delim）
-- 通过环境变量或参数传入 Reddit API 凭证
-- 以 pip 包形式提供，Apache 2.0 许可
+- 四种输出格式：txt / 嵌套 JSON / 扁平 CSV / 关系型双表 CSV
+- 保留讨论层级结构，支持 max_comment_depth 深度限制
+- 支持批量 URL 处理与结果落盘，凭据经环境变量/.env/构造参数配置
+- 离线测试使用合成数据，无需 Reddit 凭据
 
 ## 适用场景
 
-- 把 Reddit 讨论串转成文本喂给 LLM 做摘要或分析
-- 对 Reddit 内容做 NLP 或数据分析的预处理
-- 离线存档感兴趣的讨论帖
+- 把 Reddit 讨论串导出为结构化文本数据
+- 为语料构建导出带元数据和嵌套评论的 JSON
+- 导出关系型 CSV 供数据库或分析表关联使用
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L5: Perfect for *prompting to an LLM, performing NLP/data analysis, or simply archiving for offline use*, `reddit2text` 
-> L54: - Convert any Reddit thread (the post + all its comments) into structured text.
+> L7: **Turn Reddit threads into readable text and structured data.**
+> L11: shared API credentials: just a Python library powered by PRAW.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NFeruch/reddit2text 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-03", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
     y-axis "stars" 126 --> 129
     line [127, 128, 128]
 ```
 
-2026-11-20 127 → 2026-12-19 128（+1）
+2026-11-21 127 → 2026-12-20 128（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `1d061745df8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `6c36862b6fe4` · [字段定义](../../DATASET.md)*

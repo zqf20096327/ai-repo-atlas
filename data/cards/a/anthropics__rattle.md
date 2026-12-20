@@ -41,6 +41,18 @@ Rattle 是一种 Rust 风格的依赖类型语言，目标是通过 requires/ens
 > L62: - To work with an AI model, give it the two skills. They follow the Agent Skills format, so you can copy them into 
 > L69: - AnTT and Rattle both have known holes, and there may be more. Please do not use either for production use cases.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anthropics/rattle 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2399 --> 20788
+    line [3931, 19256]
+```
+
+2026-12-19 3,931 → 2026-12-20 19,256（+15,325）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `559997c2af86` · [字段定义](../../DATASET.md)*

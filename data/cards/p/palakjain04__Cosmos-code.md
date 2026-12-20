@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "palakjain04/Cosmos-code 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    title "palakjain04/Cosmos-code 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-20"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-16 5 → 2026-12-19 6（+1）
+2026-12-16 5 → 2026-12-20 6（+1）
 
 
 ---

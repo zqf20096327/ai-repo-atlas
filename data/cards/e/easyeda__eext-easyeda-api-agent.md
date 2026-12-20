@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "easyeda/eext-easyeda-api-agent 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-27", "2026-12-19"]
+    title "easyeda/eext-easyeda-api-agent 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-19", "2026-12-20"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-20 12 → 2026-12-19 14（+2）
+2026-11-21 12 → 2026-12-20 14（+2）
 
 
 ---

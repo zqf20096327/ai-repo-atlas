@@ -42,6 +42,18 @@
 > L57: |**Day Orchestrator**|Генерирует день персонажа: расписание, активности, ограничения, эволюция состояния (граф на L
 > L82: - **AI:** LangChain, LangGraph (checkpoints в Postgres), OpenAI-совместимые API, поддержка локальной LLM
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rumantic/chaos-destroyer-ai 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 99 --> 101
+    line [100, 100]
+```
+
+2026-12-19 100 → 2026-12-20 100（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `11b03658b497` · [字段定义](../../DATASET.md)*

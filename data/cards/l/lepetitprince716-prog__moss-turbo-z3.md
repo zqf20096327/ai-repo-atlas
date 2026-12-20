@@ -40,6 +40,18 @@
 > L5:  10-step CFG-free distillation, Regular-Hadamard H 256 INT8 pre-merge, and systems stacking for OpenMOSS-Team/MOSS-I
 > L22: **MOSS-Image-Base Turbo v1** cuts `OpenMOSS-Team/MOSS-Image-Base` generation from **100 DiT passes** (50 steps, CFG
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lepetitprince716-prog/moss-turbo-z3 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-19 3 → 2026-12-20 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cdccb7a07fe1` · [字段定义](../../DATASET.md)*

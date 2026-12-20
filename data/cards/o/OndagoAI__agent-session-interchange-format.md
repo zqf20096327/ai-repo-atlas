@@ -47,12 +47,12 @@ ASIF 定义用于跨工具/云/机器迁移 agent 会话的数据模型，覆盖
 ```mermaid
 xychart-beta
     title "OndagoAI/agent-session-interchange-format 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-12-18 33 → 2026-12-19 33（+0）
+2026-12-18 33 → 2026-12-20 34（+1）
 
 
 ---

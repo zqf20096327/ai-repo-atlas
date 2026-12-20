@@ -39,6 +39,18 @@
 > L4: - This repo contains a curated list of Python tutorials for Data Science, NLP and Machine Learning.
 > L8: - Comprehensive topic-wise list of Machine Learning and Deep Learning tutorials, codes, articles and other resources
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kanakbaghel/The_Data_Science_Journey 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-19 10 → 2026-12-20 12（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8deaf925cd7a` · [字段定义](../../DATASET.md)*

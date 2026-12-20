@@ -44,13 +44,13 @@ Whai 是集成于原生 shell 的轻量终端 AI 助手，面向在终端工作�
 
 ```mermaid
 xychart-beta
-    title "gael-vanderlee/whai 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "gael-vanderlee/whai 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 35 --> 38
-    line [37, 36]
+    line [37, 36, 36]
 ```
 
-2026-11-20 37 → 2026-12-19 36（-1）
+2026-11-21 37 → 2026-12-20 36（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L29: - **五年级零基础大白话费曼五步推进**：
 > L39: - **Win + macOS 双持原生兼容**：全相对 POSIX 路径、UTF-8 编码、同时覆盖 Mac（`PingFang SC` + `Apple SD Gothic Neo`）与 Win（`Microsoft YaHe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zum1nok41513-dotcom/korean-feynman-tutor-skill 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 14 --> 18
+    line [15, 17]
+```
+
+2026-12-19 15 → 2026-12-20 17（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7e37ce2d8afd` · [字段定义](../../DATASET.md)*

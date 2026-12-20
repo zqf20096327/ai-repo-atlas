@@ -42,6 +42,18 @@
 > L58: 3. **Connect an AI (optional, for full screen vision & voice):**
 > L76: |**Built-in Local Commands**|No AI provider required|Offline app launching, browser searches, scrolling, tab switch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VishalRaut2106/mitra 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 8 --> 12
+    line [9, 11]
+```
+
+2026-12-19 9 → 2026-12-20 11（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fa8fe5d924d3` · [字段定义](../../DATASET.md)*

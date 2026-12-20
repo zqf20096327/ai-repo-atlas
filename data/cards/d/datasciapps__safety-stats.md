@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "datasciapps/safety-stats 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "datasciapps/safety-stats 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 34 --> 44
-    line [35, 43]
+    line [35, 43, 43]
 ```
 
-2026-12-18 35 → 2026-12-19 43（+8）
+2026-12-18 35 → 2026-12-20 43（+8）
 
 
 ---

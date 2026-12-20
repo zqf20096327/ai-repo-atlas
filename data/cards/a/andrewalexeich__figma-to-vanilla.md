@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "andrewalexeich/figma-to-vanilla 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-19"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    title "andrewalexeich/figma-to-vanilla 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-03", "2026-12-20"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11, 11]
 ```
 
-2026-11-20 8 → 2026-12-19 11（+3）
+2026-11-21 9 → 2026-12-20 11（+2）
 
 
 ---

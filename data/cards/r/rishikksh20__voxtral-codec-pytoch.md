@@ -46,12 +46,12 @@ Mistral AI Voxtral TTS 论文中 codec 组件的 PyTorch 实现：将 24 kHz 单
 ```mermaid
 xychart-beta
     title "rishikksh20/voxtral-codec-pytoch 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-20 19 → 2026-12-19 19（+0）
+2026-11-21 19 → 2026-12-20 19（+0）
 
 
 ---

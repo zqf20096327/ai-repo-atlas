@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/m365-copilot-automated-readiness-assessment 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-05", "2026-12-19"]
+    title "microsoft/m365-copilot-automated-readiness-assessment 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-05", "2026-12-19", "2026-12-20"]
     y-axis "stars" 100 --> 105
-    line [101, 102, 103, 104]
+    line [101, 102, 103, 104, 104]
 ```
 
-2026-11-20 101 → 2026-12-19 104（+3）
+2026-11-21 101 → 2026-12-20 104（+3）
 
 
 ---

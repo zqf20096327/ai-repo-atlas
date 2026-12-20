@@ -42,6 +42,18 @@
 > L117: Choose **Connect a model** in the workspace. Pick a connection method, select your provider and enter a model ID.
 > L132: 1. Install a local inference server such as Ollama, llama.cpp or LM Studio. Download a model that fits your machin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AutonomOps/OpenDevv 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 79 --> 82
+    line [80, 81]
+```
+
+2026-12-19 80 → 2026-12-20 81（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `13845f80181c` · [字段定义](../../DATASET.md)*

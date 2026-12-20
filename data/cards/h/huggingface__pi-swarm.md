@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/pi-swarm 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 8 --> 44
-    line [11, 41]
+    title "huggingface/pi-swarm 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 62
+    line [11, 41, 58]
 ```
 
-2026-12-18 11 → 2026-12-19 41（+30）
+2026-12-18 11 → 2026-12-20 58（+47）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ashanpicture-hue/narrowband) · [官网](https://narrowband.us.ci) · 个人维护
 
-**MCP 工具的 stdio 代理：精简 schema 并限制超大响应以省 token**
+**MCP 代理：压缩工具 schema 并限制超长响应，节省 token**
 
-以 stdio MCP 代理形式接入现有 MCP 客户端：读取 mcp 配置后包一层代理，剥离工具定义中的 markdown 格式、样板文本与冗余属性描述，保留约束句（must/never/requires），并对超大 tools/call 文本与 JSON 响应按可配置 token 预算截断（附 _narrowband 标记）。提供 audit 命令统计当前配置每轮消耗的 token。仅支持 stdio 传输，自动跳过 url 型服务器；子进程不经 shell 启动，无网络调用与遥测。
+以 stdio 方式插入现有 MCP 客户端与服务器之间的代理（npm 包 @narrowband/proxy）：对 tools/list 返回的工具 schema 做瘦身，对 tools/call 的超大响应设置上限，使 agent 的 token 花在任务而非工具描述上。提供 wrap 命令改写现有 mcp.json（保留备份，unwrap 可还原）、audit 命令测量每个服务器的 token 开销。README 声明无 shell 执行、无网络调用与遥测、离线运行，错误与图片/资源项不做截断；MIT 许可，README 未说明开发语言细节以外的限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 10 秒审计命令统计各 MCP 服务器的 token 消耗与节省比例
-- 自动包装现有 mcp.json，生成 0600 权限的 .bak 备份
-- 截断时输出 _narrowband 标记，且不截断错误、image、resource 响应
-- 无 shell 执行、无网络调用、日志仅留本地
+- 对 tools/list schema 瘦身、对 tools/call 超大响应设上限
+- wrap 命令改写现有 mcp.json（备份保留，unwrap 可还原），audit 命令测量 token 开销
+- 声明 100% 离线：无 shell 执行、无网络调用与遥测
+- isError 响应、image 与 resource 项不截断，直接透传
 
 ## 适用场景
 
-- Claude Desktop/Claude Code 中 MCP 工具定义占用 token 过多时接入精简
-- Cursor、Windsurf、VS Code、Cline、n8n 等 MCP 客户端复用同一代理
-- 接入前先审计现有 MCP 配置的 token 开销
+- 为 Cursor/Windsurf/VS Code/Cline 等客户端的 MCP 服务器接入瘦身代理
+- 审计现有 mcp.json 中每个服务器的 token 开销
+- 减少多工具服务器场景下的上下文 token 消耗
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L11: **Drop-in stdio MCP proxy that slims tool definitions and bounds oversized responses so AI agents spend tokens on t
-> L58: Wrap any existing `mcp.json` automatically (creates a `0600` `.bak` backup and skips non-stdio `url` servers):
+> L7: A drop-in stdio MCP proxy (`@narrowband/proxy`) that slims `tools/list` schemas and bounds oversized `tools/call` re
+> L18: npx @narrowband/proxy wrap ~/.cursor/mcp.json
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ashanpicture-hue/narrowband 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 15 --> 51
-    line [18, 34, 46, 48]
+    title "ashanpicture-hue/narrowband 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 15 --> 58
+    line [18, 34, 46, 48, 55]
 ```
 
-2026-12-16 18 → 2026-12-19 48（+30）
+2026-12-16 18 → 2026-12-20 55（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `48d4fad7e235` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `797b9b3a15df` · [字段定义](../../DATASET.md)*

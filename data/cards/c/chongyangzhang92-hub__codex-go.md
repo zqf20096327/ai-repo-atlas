@@ -2,9 +2,9 @@
 
 ⭐ 137 · Kotlin · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
-**把 Codex CLI 搬上 Android 手机、用虚拟屏执行跨应用任务**
+**在 Android 手机上本地运行 Codex CLI 并内置虚拟屏引擎**
 
-在 Android 手机本地运行 Codex CLI 的代理应用：描述任务后决定调用命令行或在虚拟屏中打开应用执行，支持最多四个并行虚拟显示器、任务队列与 /status /hub /recall 等命令。附带 17 个个人助理工具（日程摘要、翻译、截图圈搜、收据提取导出 CSV 等）、12 个工作流模板与定时自动化。CLI 与虚拟屏本地运行，模型由用户选择供应商，需网络与 API key；需登录账户，托管模型可选，也可经 CC Switch 接自己的模型。提供 ARM64 APK 与 Obtainium 安装。
+将 Codex CLI 移植到 Android 手机本地运行的工具，内置可在设备上运行的虚拟屏引擎，无需电脑或云端虚拟机。用户描述任务后，由系统决定使用命令行还是打开虚拟屏上的应用；支持最多四个虚拟屏并行操作，提供 /screens、/status、/hub、/recall 等命令管理任务与记忆，附带 17 个个人助理工具、12 个技能模板、圈搜识图、Mac 屏幕镜像等功能。模型由用户自选，可能需要联网与 API key；与 OpenAI 无关联，由个人独立发布。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Codex CLI 直接运行在 Android 手机，本地虚拟屏执行跨应用任务
-- 最多四个虚拟显示器并行工作，支持接管单屏操作
-- 17 个个人助理工具与 12 个技能模板的工作流自动化
-- 用户自选模型供应商（BYOK），可接入兼容 Chat Completions 端点
+- Codex CLI 与虚拟屏引擎在手机本地运行，无需 PC 或云 VM
+- 兼容手机上最多四个虚拟屏可并行或串行执行任务
+- 通过 CC Switch 或兼容 Chat Completions 端点接入自选模型
+- 17 个个人助理工具与 12 个技能模板，支持定时/事件触发自动化
 
 ## 适用场景
 
-- 在手机上比较多个电商店铺的价格、保修并汇总成表格
-- 教一次工作流后定时自动生成周报
-- 拍照圈搜识别植物或翻译菜单
-- 从 Mac 键鼠控制 Android 手机与虚拟屏
+- 在手机上比较多个电商店铺的商品价格与保修条款并生成表格
+- 在虚拟屏上并行运行多个应用工作流，同时可手动接管其中一屏
+- 拍照圈选物体后本地提取线索并搜索识别
+- 录制会议、提取要点并起草跟进邮件
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L13: **Bring Codex to your phone. Run tasks in Android apps on virtual screens.**
-> L43: Codex CLI runs directly on your Android phone. Describe a task and codex go decides when to use the command line an
-> L49: **What runs on the phone?** The CLI and virtual screens run locally without a computer. You choose a model provider
+> L13: **Bring Codex to your phone — with a built-in on-device Skydive-class virtual-screen engine (no PC, no cloud VM).**
+> L55: Codex CLI runs directly on your Android phone. Describe a task and codex go decides when to use the command line an
+> L61: **What runs on the phone?** The CLI and virtual screens run locally without a computer. You choose a model provider
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "chongyangzhang92-hub/codex-go 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "chongyangzhang92-hub/codex-go 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 135 --> 138
-    line [136, 137]
+    line [136, 137, 137]
 ```
 
-2026-12-18 136 → 2026-12-19 137（+1）
+2026-12-18 136 → 2026-12-20 137（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fb791f6810b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2ed80da05bb7` · [字段定义](../../DATASET.md)*

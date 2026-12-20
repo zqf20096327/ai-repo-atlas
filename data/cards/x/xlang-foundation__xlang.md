@@ -46,12 +46,12 @@ XLang 是一门 agent 原生的动态编程语言，采用类 Python 语法与�
 ```mermaid
 xychart-beta
     title "xlang-foundation/xlang 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-20 74 → 2026-12-19 74（+0）
+2026-11-21 74 → 2026-12-20 74（+0）
 
 
 ---

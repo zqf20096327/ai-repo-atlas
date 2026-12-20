@@ -1,10 +1,10 @@
 # john-rocky/coreai-kit
 
-⭐ 128 · Swift · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护
+⭐ 128 · Swift · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护 · 中文 README
 
-**在 iPhone/Mac 上运行 Apple Core AI 模型的 Swift SDK**
+**给 iOS/macOS 开发者的 Swift SDK：一行调用端侧聊天/视觉/语音模型**
 
-社区维护的 Swift 包（非 Apple 官方），封装 iOS 27 / macOS 27 的 Core AI 运行时：内置 80 条模型目录（固定 Hugging Face revision），按设备自动选择构建、下载并缓存模型；提供一行式调用（转录、摘要、检测、语音合成、深度估计、OCR）与模型级 API（ChatSession/KitLanguageModel/KitVisionModel），并通过 KitLanguageModel 接入 Apple FoundationModels 的 LanguageModelSession。需 Xcode 27 与 macOS 27 / iOS 27 真机运行，CoreAI 框架不在模拟器 SDK 中。附带 35 个示例工程。
+社区维护的 Swift 包（BSD-3-Clause，非 Apple 官方），封装 Apple Core AI 端侧运行时：内置 80 条模型目录，按设备选择构建、从 Hugging Face 下载并缓存模型，首次运行无需转换与 API key。提供 CoreAIOps 单行调用（转录/摘要/检测/合成语音等）与 ChatSession、KitVisionModel 等模型级 API；KitLanguageModel 可接入系统 FoundationModels 的 LanguageModelSession，增加工具调用与引导生成。要求 Xcode 27 与 macOS 27/iOS 27 真机，CoreAI 框架不在模拟器 SDK 中。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 内置 80 条目模型目录，自动下载与缓存，无需 API key 与模型转换
-- 一行式调用：transcribe/summarize/detect/speak/estimateDepth 等
-- KitLanguageModel 接入 Apple FoundationModels，增加工具调用与引导生成
-- systemone serve 提供 HTTP 接口供 Swift 之外程序调用
+- 80 条目录条目使用固定 Hugging Face revision，提供自查命令的验证页
+- 单行 API 覆盖转录、摘要、检测、TTS 与类型化决策
+- KitLanguageModel 桥接系统 LanguageModelSession，支持工具调用与引导生成
+- 附 35 个示例工程，含聊天、OCR、目标检测、语音识别等
 
 ## 适用场景
 
-- 在 iOS/macOS 应用内运行本地聊天与视觉模型
-- 真机上做语音转写、OCR、目标检测、深度估计
-- 通过 LanguageModelSession 为系统模型会话挂载本地 Core AI 模型
+- 在 iPhone/Mac 应用里跑端侧 LLM 聊天并保留会话历史
+- 离线做文档 OCR、目标检测或语音转文字
+- 通过 systemone serve 的 HTTP 接口让非 Swift 程序调用类型化决策
+- 用 SwiftUI 快速搭建多平台聊天 demo
 
 ## 场景标签
 
-`语音合成` `语音识别` `OCR` `目标检测` · 领域:内容生成
+`语音合成` `语音识别` `目标检测` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Download a tested Core AI model and run it in your Swift app. Core AI is Apple's on-device ML runtime in iOS 27 / ma
 > L18: Most tasks take one line. CoreAIKit finds the model and caches it for you:
-> L97: `KitLanguageModel` plugs compatible Core AI chat bundles into the system `LanguageModelSession`, the same API you u
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "john-rocky/coreai-kit 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-19"]
-    y-axis "stars" 124 --> 128
-    line [126, 127, 126, 125, 126, 127, 127]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-20"]
+    y-axis "stars" 124 --> 129
+    line [126, 127, 126, 125, 126, 127, 128]
 ```
 
-2026-11-20 126 → 2026-12-19 127（+1）
+2026-11-21 126 → 2026-12-20 128（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a080a303785d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `985c6dce7534` · [字段定义](../../DATASET.md)*

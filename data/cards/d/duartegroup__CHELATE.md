@@ -44,13 +44,13 @@ CHELATE 是针对金属蛋白-配体复合物的机器学习对接后过滤器�
 
 ```mermaid
 xychart-beta
-    title "duartegroup/CHELATE 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 9 --> 14
-    line [10, 13, 13]
+    title "duartegroup/CHELATE 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-20 10 → 2026-12-19 13（+3）
+2026-11-21 13 → 2026-12-20 13（+0）
 
 
 ---

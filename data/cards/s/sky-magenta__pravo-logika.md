@@ -47,12 +47,12 @@ pravo-logika 是一个安装在 AI 助手（Claude Cowork / Claude Code / Cursor
 ```mermaid
 xychart-beta
     title "sky-magenta/pravo-logika 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-18", "2026-12-20"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-20 13 → 2026-12-19 15（+2）
+2026-11-21 13 → 2026-12-20 15（+2）
 
 
 ---

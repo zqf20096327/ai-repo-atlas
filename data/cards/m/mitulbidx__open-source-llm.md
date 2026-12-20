@@ -44,13 +44,13 @@ Abitmodels 是一个托管推理平台，将 abliterated（在权重层面移除
 
 ```mermaid
 xychart-beta
-    title "mitulbidx/open-source-llm 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "mitulbidx/open-source-llm 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 5 --> 13
-    line [6, 12]
+    line [6, 12, 12]
 ```
 
-2026-12-18 6 → 2026-12-19 12（+6）
+2026-12-18 6 → 2026-12-20 12（+6）
 
 
 ---

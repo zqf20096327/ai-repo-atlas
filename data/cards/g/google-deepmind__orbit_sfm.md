@@ -46,12 +46,12 @@ DeepMind 发布的运动恢复结构（SfM）评测基准：提供从预处理�
 ```mermaid
 xychart-beta
     title "google-deepmind/orbit_sfm 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-20 37 → 2026-12-19 37（+0）
+2026-11-21 37 → 2026-12-20 38（+1）
 
 
 ---

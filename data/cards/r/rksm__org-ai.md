@@ -47,12 +47,12 @@ org-mode 的 Emacs minor mode，通过 #+begin_ai 代码块调用生成式 AI：
 ```mermaid
 xychart-beta
     title "rksm/org-ai 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-19"]
+    x-axis ["2026-11-20", "2026-12-20"]
     y-axis "stars" 822 --> 824
     line [823, 823]
 ```
 
-2026-11-19 823 → 2026-12-19 823（+0）
+2026-11-20 823 → 2026-12-20 823（+0）
 
 
 ---

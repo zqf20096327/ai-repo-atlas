@@ -42,6 +42,18 @@
 > L18: - **AI 原生接入（CLI + `SKILL.md` + Remote MCP）**：适配 Claude Code、Cursor、Antigravity、OpenClaw、Windsurf、Cline、Dify、Coze。
 > L82: |`POST /api/mcp`|Token|Streamable HTTP Remote MCP Server（7 个面向 LLM 优化的气象工具）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaoguo123456/qc-meteo 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 159 --> 175
+    line [160, 174]
+```
+
+2026-12-19 160 → 2026-12-20 174（+14）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `81bea06a366f` · [字段定义](../../DATASET.md)*

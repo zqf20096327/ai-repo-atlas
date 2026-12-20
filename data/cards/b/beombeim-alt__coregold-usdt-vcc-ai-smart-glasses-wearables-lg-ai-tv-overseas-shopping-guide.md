@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "beombeim-alt/coregold-usdt-vcc-ai-smart-glasses-wearables-lg-ai-tv-overseas-shopping-guide 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    title "beombeim-alt/coregold-usdt-vcc-ai-smart-glasses-wearables-lg-ai-tv-overseas-shopping-guide 星数(近 9 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 10 --> 86
-    line [16, 32, 54, 62, 78, 77, 79, 80]
+    line [16, 32, 54, 62, 78, 77, 79, 80, 80]
 ```
 
-2026-12-10 16 → 2026-12-19 80（+64）
+2026-12-10 16 → 2026-12-20 80（+64）
 
 
 ---

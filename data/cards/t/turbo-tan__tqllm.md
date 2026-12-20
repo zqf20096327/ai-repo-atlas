@@ -2,9 +2,9 @@
 
 ⭐ 219 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
 
-**在自有 GPU 上本地运行大模型的 C++ 推理引擎与 API 服务**
+**本地 GPU 上的 C++ LLM 推理引擎与 OpenAI 兼容服务器**
 
-单一 C++ 程序，覆盖 NVIDIA CUDA、Apple Silicon Metal 与旧 AMD 卡的 Vulkan 后端，内置 OpenAI 兼容 API 服务器、聊天页面与监控页。通过 TurboQuant 权重格式与 MoE 专家溢出到系统 RAM 的方式在小显存卡上运行大模型，支持双卡分层切分、多用户并发与精确投机解码；首轮运行自动下载默认模型 Qwen3.8-27B，用户也可自带 GGUF/EXL3 等权重文件。
+单一 C++ 程序，在自有 GPU 上运行开源大模型：覆盖 NVIDIA（CUDA）、Apple Silicon（Metal/MLX）与旧款 AMD（Vulkan）后端，内置 OpenAI 兼容 API 服务器、聊天页面和监控页。关键机制包括 TurboQuant 等量化权重格式、MoE 专家卸载到系统内存、多 GPU 层分割（--split layer）、带精确输出模式的投机解码（DFlash2/MTP），以及面向编码 agent 的启动命令。模型文件需自行或由程序下载 GGUF 等权重；V100 与 AMD 需源码构建。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- OpenAI 兼容服务器 + 聊天页 /monitor 监控页内置
-- MoE 专家溢出到系统 RAM、TurboQuant 量化权重在小显存卡上运行大模型
-- 支持 CUDA/Metal/Vulkan 三种后端与双 GPU `--split layer`
-- 内置 embeddings、图像输入，可对接 claude/codex/opencode 编码代理
+- OpenAI 兼容 API 服务器，内置聊天页与 /monitor 监控页
+- MoE 专家可溢出到系统内存，长上下文可将旧内存移出显卡
+- DFlash2 与 MTP 投机解码，提供逐字节一致的精确模式（--exact on）
+- 多 GPU 层分割（--split layer）与跨机器寻址（--peer）
 
 ## 适用场景
 
-- 在没有云端 API 的本地 GPU 上部署大模型推理服务
-- 给编码代理配置本地 OpenAI 兼容接口
-- 在 16GB 显存或 Apple Silicon 上运行超大参数 MoE 模型
-- 多用户共享一台多卡推理服务器
+- 在消费级显卡上本地运行大模型并提供 OpenAI 兼容接口
+- 为编码 agent（Claude Code/Codex/OpenCode）接入本地模型
+- 用两块 RTX 3090 运行超出单卡显存的 MoE 模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: **Run big open models fast on your own GPU.** One C++ program for NVIDIA (CUDA) and Apple Silicon (Metal): an
-> L55: - **Serving:** OpenAI-compatible API, many users at once (`--np`), two GPUs, and one address in front of several ma
+> L38: Then open localhost:8086 to chat, or point your app at `http://localhost:8086/v1`:
+> L52: - **Serving:** OpenAI-compatible API, many users at once (`--np`), two GPUs, and one address in front of several ma
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "turbo-tan/tqllm 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 214 --> 218
-    line [215, 217]
+    title "turbo-tan/tqllm 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 214 --> 220
+    line [215, 217, 219]
 ```
 
-2026-12-18 215 → 2026-12-19 217（+2）
+2026-12-18 215 → 2026-12-20 219（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a87c26cbe6ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `619412a1c314` · [字段定义](../../DATASET.md)*

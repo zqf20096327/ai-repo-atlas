@@ -46,12 +46,12 @@ Python 编写的 provider 无关 agent harness：提供同步 run_turn 工具循
 ```mermaid
 xychart-beta
     title "Antoine-Thomas/UH-Universal-Harness 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-12-15", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-15", "2026-12-20"]
     y-axis "stars" 20 --> 24
     line [22, 21, 23, 23]
 ```
 
-2026-11-20 22 → 2026-12-19 23（+1）
+2026-11-21 22 → 2026-12-20 23（+1）
 
 
 ---

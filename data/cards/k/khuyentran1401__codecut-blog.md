@@ -44,12 +44,12 @@ Khuyen Tran 维护的 CodeCut 博客配套代码仓库，收录 45+ 篇可执行
 ```mermaid
 xychart-beta
     title "khuyentran1401/codecut-blog 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-20 42 → 2026-12-19 42（+0）
+2026-11-21 42 → 2026-12-20 42（+0）
 
 
 ---

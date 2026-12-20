@@ -38,6 +38,18 @@ ONNX 的 R 语言接口，提供对 ONNX 开放模型格式（深度学习与传
 > L6: This is the R Interface to Open Neural Network Exchange (ONNX). ONNX is an open ecosystem that empowers AI developer
 > L8: data types. Currently we focus on the capabilities needed for inferencing (scoring).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "onnx/onnx-r 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-12-19 49 → 2026-12-20 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `68fbc09c911e` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kbhujbal/BRATS_brain_tumor_detection_and_segmentation_twopathwayCNN 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-06", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-06", "2026-12-20"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-20 23 → 2026-12-19 24（+1）
+2026-11-21 23 → 2026-12-20 24（+1）
 
 
 ---

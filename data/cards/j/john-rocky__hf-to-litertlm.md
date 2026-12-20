@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**把 Hugging Face 开源 LLM/VLM 转换为端侧 LiteRT-LM 文件的转换器**
+**把 Hugging Face 开源 LLM/VLM 转成端侧 LiteRT-LM 文件的转换器**
 
-一个模型格式转换工具：将 Hugging Face 上的开放权重模型转换为 Google LiteRT-LM 运行时使用的 .litertlm 文件，覆盖 Android/iOS/macOS/Windows/Linux 端侧运行场景。支持 Qwen3.5、LFM2.5、Falcon-H1、granite-4.0-h 等混合架构的 finetune，自动合并 LoRA/PEFT，拒绝 gated、remote-code 与预量化仓库并说明原因；转换后通过 8 个测试问题或文本续写对比做质量门控，verify_lock.py 可按 lock 文件逐字节复验。已发布 123 个转换，附手机与 Mac 上的实测速度。
+一个自定义转换工具：读取 Hugging Face 上的开放权重模型，生成可在 Google LiteRT-LM 运行时（Android/iOS/macOS/Windows/Linux）加载的 .litertlm 文件，支持 float32、动态 int8、blockwise int4 等量化配方与 GPU composite 输出。覆盖 Qwen、LFM、granite、Falcon-H1 等架构的 finetune，自动合并 LoRA/PEFT，拒绝 gated、remote-code 和预量化仓库；内置 8 题 QA 门控、lock 文件字节级复验（verify_lock.py），并维护 123 个已发布转换的手机/Mac 实测速度表。可用 uvx 从 PyPI 直接调用，混合架构需 clone 源码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条命令转换：uvx hf-to-litertlm <org>/<model>，输出 .litertlm 与 lock 文件
-- 支持 float32 / 动态 int8 / 分块 int4 量化配方及 GPU composite 形式
-- 自动合并 LoRA 与 PEFT finetune，转换后做 8 题质量门控与逐字节复验
-- 已收录 123 个转换，含手机/Mac 的 CPU、GPU、NPU 实测解码速度
+- 123 个已发布转换，附带手机/Mac 实测 decode 速度表
+- 自动合并 LoRA/PEFT，拒绝 gated/remote-code/预量化仓库并说明原因
+- 8 题聊天门控与 verify_lock.py 字节级复验保证转换结果
+- 支持文字、OCR、说话人分离、Kokoro 语音合成、转写翻译等多任务转换
 
 ## 适用场景
 
-- 把开源模型带进 Android/iOS 应用前先转成端侧可运行格式
-- 查找某模型是否已有转换版本并查看真机速度数据
-- 转换自己的 finetune（含 LoRA）用于端侧部署
+- 把开源模型转成 .litertlm 嵌入 Android/iOS 应用
+- 查找某模型是否已有现成端侧转换版本及实测速度
+- 验证自己 finetune 的模型在端侧运行时输出与原模型一致
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L1: # hf-to-litertlm
 > L3: Convert open-weight Hugging Face LLMs and VLMs into `.litertlm` files for Google's LiteRT-LM runtime (Android, iOS, 
-> L42: uvx hf-to-litertlm <org>/<model>
+> L71: `convert.py` handles finetunes of Qwen3.5, LFM2.5, MiniCPM5, granite-4.0-h, Falcon-H1 and Nemotron-H, and every den
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "john-rocky/hf-to-litertlm 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-20 32 → 2026-12-19 32（+0）
+2026-11-21 32 → 2026-12-20 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `578818580f07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `612475c8d632` · [字段定义](../../DATASET.md)*

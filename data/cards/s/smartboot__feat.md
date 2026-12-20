@@ -2,9 +2,9 @@
 
 ⭐ 69 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
 
-**面向 Java Web 开发者的服务开发框架，含 AI 模块**
+**面向 Java 开发者的 Web 服务开发框架，含 AI 模块**
 
-Feat 是一个 Java Web 服务开发框架，定位类似 Vert.x 与 Spring Boot，核心模块基于 smart-socket（Java AIO 网络通信）与 fastjson2 构建，支持注解式 Controller 与响应式/异步风格的服务开发。框架分为 Feat Core、Feat Cloud、Feat AI 三个模块，Feat Cloud 额外依赖 mybatis 与 snakeyaml。README 提供基于 Maven 依赖的快速上手示例，给出与 Spring Boot、Vert.x 的启动时间、内存、吞吐、延迟对比表，并为 AI 编码代理提供 Claude Code/Codex/Cursor 规则文件与 llms.txt 机器可读文档入口。许可上，Core 与 AI 采用 Apache 2.0，Cloud 采用赞助授权模式。
+Feat 是一个 Java Web 服务开发框架，定位介于 Vert.x 与 Spring Boot 之间，提供 Core、Cloud、AI 三个模块：Core 基于 smart-socket（Java AIO）实现网络通信，Cloud 提供注解式 Controller、RequestMapping 与 MyBatis、YAML 配置等集成。README 给出 Maven 依赖引入方式与 Hello World 示例，并列出与 Spring Boot、Vert.x 的启动时间、内存、吞吐、延迟对比表。许可方面：Feat Core 与 Feat AI 采用 Apache 2.0，Feat Cloud 采用赞助制许可，企业使用需获得许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Feat 是一个 Java Web 服务开发框架，定位类似 Vert.x 与 Spring Boot
 
 ## 能力要点
 
-- 基于 smart-socket（Java AIO）的异步 Web 服务框架，分 Core/Cloud/AI 三模块
-- 提供 Claude Code / Codex / Cursor 规则文件与 llms.txt 机器可读文档入口
-- 注解式 Controller 快速上手（Feat Cloud + Maven 依赖）
-- README 附与 Spring Boot、Vert.x 的性能指标对比表
+- 三模块结构：Feat Core（AIO 网络通信）、Feat Cloud（注解式 Web 与持久层集成）、Feat AI
+- 依赖 smart-socket 与 fastjson2 等第三方库
+- 提供面向 AI 编码代理的规则文件与 llms.txt 机器可读文档入口
+- Core/AI 为 Apache 2.0，Cloud 为赞助制企业许可
 
 ## 适用场景
 
 - 用注解方式快速搭建 Java Web 服务
-- 在异步/响应式风格下开发后端接口
-- 为 AI 编码代理配置项目规则以生成符合框架约定的代码
+- 替代传统框架构建低延迟、快启动的后端服务
+- 为 AI 编码代理提供框架使用规则辅助开发
 
 ## 场景标签
 
- · 领域:软件开发框架/Java Web
+ · 领域:软件开发/Web 框架
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ Feat 是一个 Java Web 服务开发框架，定位类似 Vert.x 与 Spring Boot
 ```mermaid
 xychart-beta
     title "smartboot/feat 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-30", "2026-12-15", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-30", "2026-12-15", "2026-12-20"]
     y-axis "stars" 66 --> 70
     line [67, 68, 69, 69]
 ```
 
-2026-11-20 67 → 2026-12-19 69（+2）
+2026-11-21 67 → 2026-12-20 69（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e56449b1e7a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c0c5d66f1327` · [字段定义](../../DATASET.md)*

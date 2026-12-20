@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "romanticamaj/awesome-image-gen-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "romanticamaj/awesome-image-gen-toolkit 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 4 --> 9
-    line [5, 8]
+    line [5, 8, 8]
 ```
 
-2026-12-18 5 → 2026-12-19 8（+3）
+2026-12-18 5 → 2026-12-20 8（+3）
 
 
 ---

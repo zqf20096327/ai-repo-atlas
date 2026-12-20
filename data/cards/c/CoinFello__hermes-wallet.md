@@ -42,6 +42,18 @@
 > L24: You give your agent a daily spending limit, and CoinFello checks it on every
 > L127: hermes plugins install hermes-wallet
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CoinFello/hermes-wallet 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-19 16 → 2026-12-20 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b4e45a0a8b44` · [字段定义](../../DATASET.md)*

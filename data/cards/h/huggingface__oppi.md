@@ -41,6 +41,18 @@ oppi 在 Pi 1.2.0 之上加一个扩展（extension/oppi.ts），替换其四个
 > L10: already among the cheapest harnesses and replays reasoning, so oppi starts from it and changes only the tools
 > L38: bin/oppi --print "fix the failing test"         # any pi flag works; it is pi --extension extension/oppi.ts
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/oppi 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 147 --> 180
+    line [149, 178]
+```
+
+2026-12-19 149 → 2026-12-20 178（+29）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4a9e413f692a` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Packt 出版图书的官方代码仓库，提供全部章节的 Jupyter notebook
 ```mermaid
 xychart-beta
     title "stefmolin/Hands-On-Data-Analysis-with-Pandas-2nd-edition 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-17", "2026-12-19"]
-    y-axis "stars" 738 --> 741
-    line [739, 740, 740]
+    x-axis ["2026-11-21", "2026-12-17", "2026-12-20"]
+    y-axis "stars" 738 --> 742
+    line [739, 740, 741]
 ```
 
-2026-11-20 739 → 2026-12-19 740（+1）
+2026-11-21 739 → 2026-12-20 741（+2）
 
 
 ---

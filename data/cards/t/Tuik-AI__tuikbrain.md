@@ -42,6 +42,18 @@
 > L49: - **2 to 3 keys instead of ten:** OpenRouter handles chat, search, image reading, voice transcription, and rerankin
 > L84: Connect **Gmail, Google Calendar, Outlook (Microsoft 365), Google Drive, Notion, Slack, HubSpot, ClickUp, Granola, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tuik-AI/tuikbrain 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-19 3 → 2026-12-20 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1426869a9d95` · [字段定义](../../DATASET.md)*

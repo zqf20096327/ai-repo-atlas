@@ -45,13 +45,13 @@ Calico 维护的 PyTorch 模型工具库，提供 Cerberus 及其前身 Borzoi�
 
 ```mermaid
 xychart-beta
-    title "calico/baskerville 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-02", "2026-12-19"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "calico/baskerville 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-20"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-20 16 → 2026-12-19 18（+2）
+2026-11-21 17 → 2026-12-20 18（+1）
 
 
 ---

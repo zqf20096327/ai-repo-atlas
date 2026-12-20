@@ -2,9 +2,9 @@
 
 ⭐ 31 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
-**让消费级 PC 联合调度 SSD/RAM/GPU 本地运行大 MoE 模型的推理引擎与桌面应用**
+**消费级 PC 上运行大型本地 MoE 模型的推理引擎与桌面应用**
 
-Expert Streaming Engine（ESE）是基于 ik_llama.cpp 与 llama.cpp 的本地推理引擎和桌面应用（ESE Studio，另有 Android 版）。它将 NVIDIA GPU、系统 RAM 与 NVMe SSD 组成三级内存层级，通过 CUDA Graph 内的两遍 Hit/Miss 重叠执行、专家流式传输、NVMe 4 KiB 槽位打包缓存、推测解码与 KV 压缩等机制，在消费级硬件上运行 26B–95B 级 MoE 模型与长上下文。提供 GGUF 模型查找、本地聊天、OpenAI 兼容 /v1/chat/completions 服务（AI Hotspot）、按模型保存的配置档，也提供 CPU-only 安装包。
+基于 ik_llama.cpp 与 llama.cpp 构建的本地推理引擎及桌面应用 ESE Studio，将 NVIDIA GPU、系统内存与 NVMe SSD 组织为统一的层级存储，用 CUDA Graph 内的专家流式执行在消费级硬件上运行 26B–95B 级 MoE 模型并支持最高 1M token 上下文。提供 Windows/Linux 桌面版与 Android 版（Tauri v2），含模型发现、聊天界面、OpenAI 兼容 API 服务器（AI Hotspot）与 Mission Control 监控 HUD；也提供 CPU-only 包。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Expert Streaming Engine（ESE）是基于 ik_llama.cpp 与 llama.cpp 的本地�
 
 ## 能力要点
 
-- VRAM→Pinned RAM→NVMe 三级专家流式内存层级，含 .ese-expert-store 4 KiB NVMe 缓存
-- CUDA Graph 内 MoE 两遍 Hit/Miss 重叠执行与多 GPU 动态 VRAM 分配（--auto-vram）
-- TurboKV 3.0 KV 压缩，宣称 4.06 GiB KV 承载 1M token 上下文
-- 桌面（Tauri）与 Android 版 ESE Studio，含模型自动发现、OpenAI 兼容局域网服务与保存配置档
+- 跨 VRAM/内存/NVMe 三层专家流式执行，支持 26B–95B MoE 模型与最高 1M token 上下文
+- 桌面（Windows/Linux）与 Android 原生应用，含模型发现、聊天与 OpenAI 兼容 LAN API 服务器
+- 提供 --auto-vram 多 GPU 显存管理与 CPU-only 运行包
+- 附带 Mission Control HUD 监控与每模型配置档案
 
 ## 适用场景
 
-- 在没有大显存的消费级 PC 上本地运行大参数 MoE 模型
-- 在 Android 旗舰手机上本地运行 GGUF 模型并聊天
-- 通过 AI Hotspot 在局域网提供 OpenAI 兼容 API 给其他客户端调用
-- 用 Mission Control HUD 监控多客户端共享前缀推理的吞吐与 KV 用量
+- 在现有消费级 GPU 与 SSD 上本地运行大参数 MoE 模型
+- 需要长上下文（128K–1M）本地推理的场景
+- 在 Android 旗舰手机上本地运行量化 GGUF 模型
+- 通过 LAN 内 OpenAI 兼容端点为其他应用提供本地推理
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ Expert Streaming Engine（ESE）是基于 ik_llama.cpp 与 llama.cpp 的本地�
 ```mermaid
 xychart-beta
     title "xero00000/expert-streaming-engine 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
     y-axis "stars" 20 --> 32
     line [21, 22, 25, 26, 29, 30, 31, 31]
 ```
 
-2026-11-20 21 → 2026-12-19 31（+10）
+2026-11-21 21 → 2026-12-20 31（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `62240b87885a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ff1f49eb58ac` · [字段定义](../../DATASET.md)*

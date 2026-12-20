@@ -44,13 +44,13 @@ Model Context Protocol 服务器，使 Claude Desktop、Claude Code、Cursor 等
 
 ```mermaid
 xychart-beta
-    title "Strom-Capital/mcp-server-db2i 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-28", "2026-12-19"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "Strom-Capital/mcp-server-db2i 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-20"]
+    y-axis "stars" 29 --> 32
+    line [30, 31, 31]
 ```
 
-2026-11-20 29 → 2026-12-19 31（+2）
+2026-11-21 30 → 2026-12-20 31（+1）
 
 
 ---

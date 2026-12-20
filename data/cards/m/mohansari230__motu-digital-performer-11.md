@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohansari230/motu-digital-performer-11 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 90 --> 240
-    line [102, 228]
+    title "mohansari230/motu-digital-performer-11 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 76 --> 394
+    line [102, 228, 368]
 ```
 
-2026-12-18 102 → 2026-12-19 228（+126）
+2026-12-18 102 → 2026-12-20 368（+266）
 
 
 ---

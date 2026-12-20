@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Safiullah-Rahu/knowledge-intelligence 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-06", "2026-12-14", "2026-12-19"]
-    y-axis "stars" 337 --> 342
-    line [341, 340, 339, 338, 338]
+    title "Safiullah-Rahu/knowledge-intelligence 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-06", "2026-12-14", "2026-12-20"]
+    y-axis "stars" 337 --> 341
+    line [340, 339, 338, 338]
 ```
 
-2026-11-20 341 → 2026-12-19 338（-3）
+2026-11-21 340 → 2026-12-20 338（-2）
 
 
 ---

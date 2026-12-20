@@ -46,12 +46,12 @@ Rust 编写的 Alloy SDK，将原 SaaS Shield TSC SDK 与 Cloaked AI 功能统�
 ```mermaid
 xychart-beta
     title "IronCoreLabs/ironcore-alloy 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-20 32 → 2026-12-19 32（+0）
+2026-11-21 32 → 2026-12-20 32（+0）
 
 
 ---

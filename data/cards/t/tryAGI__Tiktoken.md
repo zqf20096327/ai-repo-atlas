@@ -45,12 +45,12 @@ C#/.NET 实现的 BPE 分词器库，以 NuGet 包提供。支持 o200k_base/o20
 ```mermaid
 xychart-beta
     title "tryAGI/Tiktoken 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-20 93 → 2026-12-19 93（+0）
+2026-11-21 93 → 2026-12-20 94（+1）
 
 
 ---

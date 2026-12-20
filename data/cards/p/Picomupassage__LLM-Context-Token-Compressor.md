@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Picomupassage/LLM-Context-Token-Compressor 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 96 --> 99
-    line [97, 98]
+    title "Picomupassage/LLM-Context-Token-Compressor 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 96 --> 100
+    line [97, 98, 99]
 ```
 
-2026-12-18 97 → 2026-12-19 98（+1）
+2026-12-18 97 → 2026-12-20 99（+2）
 
 
 ---

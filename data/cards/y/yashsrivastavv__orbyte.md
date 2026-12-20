@@ -45,12 +45,12 @@ Orbyte 是运行在本机的编码智能体编排工具：Core 智能体将 Jira
 ```mermaid
 xychart-beta
     title "yashsrivastavv/orbyte 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-19 3（+0）
+2026-12-18 3 → 2026-12-20 3（+0）
 
 
 ---

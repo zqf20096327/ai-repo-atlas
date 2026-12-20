@@ -46,12 +46,12 @@ ATOM 是一款 Android 端的开源 AI agent 应用（GPL-3.0，APK 约 7MB）�
 ```mermaid
 xychart-beta
     title "namanwtf/atom 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-19"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-19 3（+0）
+2026-12-10 3 → 2026-12-20 4（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 10 --> 18
-    line [11, 17]
+    line [11, 17, 17]
 ```
 
-2026-12-18 11 → 2026-12-19 17（+6）
+2026-12-18 11 → 2026-12-20 17（+6）
 
 
 ---

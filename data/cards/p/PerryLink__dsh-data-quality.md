@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 提供确定性数据画像/清洗/核查的插件**
+**给 DeepSeek Harness agent 提供确定性数据画像/清洗/核查的插件**
 
-面向 DeepSeek Harness 的社区插件，提供四个工具：data_profile（行列数、混合类型、缺失/重复、分布与 DAMA 六维计分卡）、data_clean（dedupe/fill-missing/coerce-type 等声明式清洗规则，绝不覆盖源文件）、data_verify（行规则与指标期望门禁）、data_report（回读持久化报告与离线 HTML 渲染）。每次运行写入 data_quality 存储域并返回可回查的 reportKey，含 verifyCitations 引用核查契约。所有计算为 harness 进程内纯 TypeScript，无网络、无凭据、无模型调用；限制包括仅支持 CSV/TSV/JSON/JSONL 及 .gz 与经可选 OfficeKit 的 Office 工作簿，行数/文件大小有硬上限。
+面向 DeepSeek Harness 的社区插件，提供 data_profile、data_clean、data_verify、data_report 四个工具与 ctx.dataQuality 服务。读取工作区内 CSV/TSV/JSON/JSONL（含 .gz，Office 经可选 OfficeKit），在 harness 进程内用纯 TypeScript 做行列统计、缺失/重复检测、声明式清洗规则、行级核查规则与 DAMA 六维计分卡；每次运行把报告写入 data_quality 存储域并返回可回查的 reportKey。无网络、无凭据、无模型调用；单次加载上限 maxRows 200000、64MB，accuracy 在未声明 schema 时报 undetermined。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四个工具：画像/清洗/核查/报告，输出可凭 reportKey 回查的持久化报告
-- DAMA 六维计分卡，未声明 schema 时 accuracy 报 undetermined 而非编造
-- verifyCitations 契约核查文档引用数字与数据集快照是否一致
-- 纯 TypeScript 进程内计算，无网络、无凭据、无模型调用
+- 四个工具：数据画像、声明式清洗、行规则核查、报告回读
+- 每次运行持久化报告并返回 reportKey，数字可凭键回查（verifyCitations）
+- 纯 harness 进程内 TypeScript 计算：无网络、无凭据、无模型调用
+- DAMA 六维计分卡，支持行业 preset 与 schema 契约
 
 ## 适用场景
 
-- 让 agent 对工作区 CSV 做数据画像并拿到确定性计分卡
-- 按声明式规则清洗数据且不覆盖源文件
-- 在数据上设置 schema 契约与质量门禁
-- 核查 agent 文档中引用的数字是否与数据集一致
+- 让 agent 对工作区里的 CSV/JSONL 数据集生成画像与质量计分卡
+- 按声明式规则清洗数据并保留逐规则审计日志
+- 核查 agent 生成文档中引用的数字是否与数据集快照一致
+- 渲染自包含离线 HTML 质量报告供交付归档
 
 ## 场景标签
 
@@ -40,19 +40,20 @@
 
 > L11: 面向 DeepSeek Harness 的确定性数据质量插件：四个工具（画像/清洗/核查/报告）、schema 契约与质量门禁、可追溯报告、离线 HTML、命令与可选 Web 卡片，全部围绕 harness 进程内的纯 TypeS
 > L42: 给模型一份工作区数据（CSV/TSV/JSON/JSONL 及其 `.gz` 变体，或经可选 OfficeKit 的 Office 工作簿），`dsh-data-quality` 先把它读成结构化数据集，再用纯函数算出你应该知道的
+> L93: - **`ctx.dataQuality` 服务** —— 其他插件可选消费的 Cordis 服务（`inject = ['dataQuality']`）。实现冻结的 `verifyCitations(request)` 契约，以
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-data-quality 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-25", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-20"]
     y-axis "stars" 53 --> 57
     line [54, 55, 56, 56]
 ```
 
-2026-11-20 54 → 2026-12-19 56（+2）
+2026-11-21 54 → 2026-12-20 56（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `807ea3d58342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b4739babb99e` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chisiki1/muse-agent-operations-kit 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 422 --> 428
-    line [423, 427]
+    title "Chisiki1/muse-agent-operations-kit 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 421 --> 445
+    line [423, 427, 443]
 ```
 
-2026-12-18 423 → 2026-12-19 427（+4）
+2026-12-18 423 → 2026-12-20 443（+20）
 
 
 ---

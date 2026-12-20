@@ -40,6 +40,18 @@
 > L1: > **Note (2026).** This is an early, exploratory experiment from 2023, made while I was developing the ideas that la
 > L9: The CTM is a research project designed to explore adaptive learning systems within computational models, drawing ins
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BoccheseGiacomo/ConvolutionalTuringMachine 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-19 13 → 2026-12-20 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9972779c7972` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Chatway Live Chat 平台的官方 MCP 服务器，通过远程 HTTP 端点（OAu
 ```mermaid
 xychart-beta
     title "Chatway-app/chatway-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-20 34 → 2026-12-19 35（+1）
+2026-11-21 34 → 2026-12-20 35（+1）
 
 
 ---

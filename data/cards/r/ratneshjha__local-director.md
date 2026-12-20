@@ -1,10 +1,10 @@
 # ratneshjha/local-director
 
-⭐ 67 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ratneshjha/local-director) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ratneshjha/local-director) · 个人维护 · 中文 README
 
-**把故事变成分镜、静帧与 AI 视频片段的本地工作流工具**
+**把故事变成分镜、静帧与 AI 视频片段的本地工具**
 
-一个基于 Flask 的本地 Web 应用（浏览器访问 127.0.0.1:7860）：读取用户故事，用本地或 API 的 LLM 拆分场景、撰写对话（默认印地语，限制在单片段约 10 秒语速内）、生成图像提示词与镜头规划（机位、景别、走位、服装计划）。静帧由 Qwen-Image、P-H3 或 Ideogram 生成，视频片段经 ComfyUI 中的 MiniMax H3 工作流渲染后拼接成片。角色与场景照片用于保持人物一致性，支持导出 .edl 时间线供 DaVinci Resolve 使用。需 ComfyUI 在本机运行。
+一个在本地 PC 运行的 Flask 应用（浏览器访问 127.0.0.1:7860），流程为：故事拆分为场景节拍→生成分镜与对白→用 Qwen-Image/P-H3/Ideogram 生成静帧→在 ComfyUI 中用 MiniMax H3 工作流生成视频片段并拼接成片。文本部分可由 Ollama（离线）、Gemini 或 NVIDIA/OpenAI 兼容服务驱动；含角色一致性（照片参考、服装计划）、180 度轴线调度、导演 pass 选镜头、字幕 .srt 输出，并可导出 EDL 与剪辑清单供 DaVinci Resolve 使用。依赖已运行的 ComfyUI 与所选 writer 后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 故事→节拍→对话→静帧→视频片段→成片的完整流程
-- 角色照片、合照引用与服装计划保持人物一致性
-- 支持 Qwen-Image / P-H3 / Ideogram 三种静帧生成模型
-- 导出 .edl 时间线与 shotlist.csv 供 DaVinci Resolve 剪辑
+- 故事→节拍→对白→静帧→视频片段→成片的完整流水线
+- Writer 后端可选 Ollama（离线）、Gemini 或 NVIDIA/OpenAI 兼容服务
+- 静帧模型可选 Qwen-Image 2.1、P-H3 或 Ideogram（JSON 提示词）
+- 导出 .edl、shotlist.csv 与片段供 DaVinci Resolve 剪辑
 
 ## 适用场景
 
-- 把自己的故事脚本制作成分镜与 AI 视频短片
-- 需要角色形象跨场景一致的家庭短片或动画项目
-- 导出带镜头表的剪辑素材交给 DaVinci Resolve 后期
+- 把一段小说或剧本自动做成带分镜的短片
+- 离线环境下用 Ollama + ComfyUI 生成 AI 影片
+- 生成带 EDL 与镜头清单的素材，导入 DaVinci Resolve 继续剪辑
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM.
-> L5: Your story -> beats -> dialogue -> stills -> MiniMax H3 clips in ComfyUI -> one finished film.
-> L18: Everything runs on your own PC. The writer can be Ollama (offline), Gemini, or any NVIDIA / OpenAI-compatible servi
+> L3: Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM. Current version: **v7p**.
+> L21: Everything runs on your own PC. The writer can be Ollama (offline), Gemini, or any NVIDIA / OpenAI-compatible servi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ratneshjha/local-director 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 35 --> 68
-    line [37, 63, 66]
+    title "ratneshjha/local-director 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 34 --> 70
+    line [37, 63, 66, 67]
 ```
 
-2026-12-17 37 → 2026-12-19 66（+29）
+2026-12-17 37 → 2026-12-20 67（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5b9aaf1c38b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ecf174dd0426` · [字段定义](../../DATASET.md)*

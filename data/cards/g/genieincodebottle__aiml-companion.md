@@ -2,9 +2,9 @@
 
 ⭐ 79 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/genieincodebottle/aiml-companion) · [官网](https://aimlcompanion.ai) · 个人维护
 
-**AI/ML 交互式学习平台与配套项目集，边看边学**
+**AI/ML 交互学习平台及 35 个配套实战项目合集**
 
-AI-ML Companion 是一个通过实时动画可视化和可运行代码教授 AI/ML 概念的交互式学习平台，配套 35 个端到端实战项目，覆盖经典 ML、计算机视觉、深度学习、LLM、多 Agent、MLOps 与数据工程。平台提供 32 条 track、500+ 模块、浏览器内 Python 运行、测验与进度跟踪，三语配音，PWA 形式支持手机与桌面离线使用。免费层含 8 条完整 track，Premium 解锁全部内容；项目多为平台模块或博客的可运行配套。
+本仓库是 AI-ML Companion 学习平台的配套项目合集，收录 35 个端到端项目，覆盖经典机器学习、计算机视觉、深度学习、LLM、Agentic AI、推理工程、MLOps 与数据工程等领域。多数项目为平台模块或博客文章的可运行配套，采用行业最佳实践目录结构，每个 Agentic 项目附带运行步骤和系统架构图。平台本身提供 32 条轨道、500+ 模块、实时动画可视化、浏览器内可运行代码与三语旁白，免费层含 8 条完整轨道，Premium 解锁全部内容。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ AI-ML Companion 是一个通过实时动画可视化和可运行代码教授 AI/
 
 ## 能力要点
 
-- 32 条 track、500+ 模块，配实时动画可视化与可运行代码
-- 35 个端到端项目，含 LangGraph/CrewAI 多 Agent 与 AWS Bedrock AgentCore 部署
-- 浏览器内运行 Python，PWA 可安装、离线可用
-- 英语/印地语/西班牙语三语配音
+- 35 个端到端项目覆盖经典 ML 到生产级 LLM 与多智能体系统
+- 平台以实时动画可视化教授概念（梯度下降、注意力权重、网络训练）
+- 浏览器内可运行 Python 代码、测验与进度追踪，支持 PWA 离线使用
+- 三语旁白（英语/印地语/西班牙语），免费层含 8 条完整轨道
 
 ## 适用场景
 
-- 零基础入门建立 ML/LLM 直觉理解
-- 转岗 ML/MLOps/LLM/Agent 方向补齐实战项目
-- 准备 AI/ML 面试
-- 通过可视化直接观察算法运行机制
+- 从零开始建立对 ML/LLM 算法机制的直觉理解
+- 为转入 ML/MLOps/LLM/Agentic AI 岗位做项目实战准备
+- 准备 AI/ML 岗位面试
+- 配合平台课程运行端到端生产级项目代码
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: These 35 projects are the hands-on companion to **AI-ML Companion**, an interactive platform for learning AI and ma
-> L20: - **32 tracks, 500+ modules** from Python and math foundations to deep learning, LLMs, agentic AI, MLOps, and cloud
-> L84: All 13 agentic projects, what each one teaches and a suggested order: projects/agentic-ai/README.md.
+> L12: > 35 end-to-end projects covering the full spectrum, from classical ML to production LLM and agent systems. Most ar
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "genieincodebottle/aiml-companion 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-20"]
     y-axis "stars" 75 --> 80
     line [76, 77, 78, 79, 79]
 ```
 
-2026-11-20 76 → 2026-12-19 79（+3）
+2026-11-21 76 → 2026-12-20 79（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `eb3804475a8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `28b4cacbc4b3` · [字段定义](../../DATASET.md)*

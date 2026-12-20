@@ -43,12 +43,12 @@ DasLearning 的官方仓库，用于存放 daslearning.in 视频及 DIY-Try 频�
 ```mermaid
 xychart-beta
     title "daslearning-org/devops-youtube 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-20"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-27 10 → 2026-12-19 11（+1）
+2026-11-27 10 → 2026-12-20 11（+1）
 
 
 ---

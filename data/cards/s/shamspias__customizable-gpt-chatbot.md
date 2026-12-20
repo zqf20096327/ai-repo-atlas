@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shamspias/customizable-gpt-chatbot 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-27", "2026-12-19"]
+    title "shamspias/customizable-gpt-chatbot 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
     y-axis "stars" 409 --> 412
-    line [411, 410, 411, 411]
+    line [410, 411, 411]
 ```
 
-2026-11-20 411 → 2026-12-19 411（+0）
+2026-11-21 410 → 2026-12-20 411（+1）
 
 
 ---

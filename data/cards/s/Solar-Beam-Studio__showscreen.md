@@ -41,6 +41,18 @@
 > L51: - **The person giving help (and their AI)**: types the 6-digit code (or pastes an offline `SHOW-...` ticket), conne
 > L66: - **Native AI debugging bridge (`showscreen mcp` and `showscreen ai`)**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Solar-Beam-Studio/showscreen 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a74b88c9dd28` · [字段定义](../../DATASET.md)*

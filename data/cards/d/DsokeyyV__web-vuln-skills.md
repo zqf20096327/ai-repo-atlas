@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DsokeyyV/web-vuln-skills 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 9 --> 42
-    line [11, 40]
+    title "DsokeyyV/web-vuln-skills 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 6 --> 74
+    line [11, 40, 69]
 ```
 
-2026-12-18 11 → 2026-12-19 40（+29）
+2026-12-18 11 → 2026-12-20 69（+58）
 
 
 ---

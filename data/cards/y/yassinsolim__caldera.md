@@ -41,6 +41,18 @@
 > L11: - **Native AMD ROCm/HIP backend** across **RDNA 4** (`gfx1201`, `gfx1200`), **RDNA 3.5** (`gfx1151`, `gfx1150`), **
 > L45: - **16 GB VRAM and lower-RAM hosts:** Caldera's main advantage today is fitting `Qwen4-35B-A3B` (`STQ-3.000bpw-16GB
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yassinsolim/caldera 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 6 --> 14
+    line [7, 13]
+```
+
+2026-12-19 7 → 2026-12-20 13（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `be6cc0025a22` · [字段定义](../../DATASET.md)*

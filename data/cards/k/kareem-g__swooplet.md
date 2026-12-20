@@ -2,9 +2,9 @@
 
 ⭐ 72 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kareem-g/swooplet) · [官网](https://huggingface.co/kareemgameel/Swooplet-Omni-2B) · 个人维护
 
-**本地运行的小型语音/文本控制电脑模型与桌面应用**
+**本地运行的语音/文本控制电脑的小型 AI 模型与应用**
 
-Swooplet 提供一个 2.2B 参数（约1.4 GB）的本地模型与 Mac/Linux 桌面应用：用户用语音或文字下达指令，应用读取屏幕控件列表并执行点击、输入、滚动、拖拽、画标注等操作，简单命令不经模型直接执行。状态为早期测试版，Windows 上应用尚不能控制电脑，但模型可在自有程序中调用。模型可指向任意本地模型文件，或改用云端 provider；模型官方版数据不出本机。
+一个 2.2B 参数（约 1.4 GB）的端侧模型 Swooplet-Omni 加桌面应用：读取屏幕按钮与字段、接收语音或文字指令，输出点击、输入、滚动、开窗等动作序列，可执行多步任务并在删除/发送前请求确认。应用以 dmg（Mac）与 deb（Linux X11）分发，模型首次启动时从 Hugging Face 下载；也可在设置中改用其他 provider。模型单独可在三平台使用。声明为 early test version，Windows 版应用尚不能控制电脑。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Swooplet 提供一个 2.2B 参数（约1.4 GB）的本地模型与 Mac/Linux 桌
 
 ## 能力要点
 
-- 单一本地模型（Swooplet-Omni-2B）完成看屏、听语音、点击、输入、绘图
-- 说话中途可打断/改指令，边说边执行
-- 简单命令无模型、百毫秒级执行；长任务分步执行并在失败时报告
-- 支持 OpenAI 格式的其他 provider 与 Ollama/LM Studio/vLLM 等本地运行时
+- 本地模型直接决定点击/输入/开窗等动作，自研模型时可完全离线
+- 语音全双工输入（Earlybird-29M 转写），支持多步连续任务与中断改令
+- 设置中可指向任意模型文件或 OpenAI 格式的远端 provider
+- 提供 ScreenSpot v2 / GroundCUA 与自建测试集的分数表
 
 ## 适用场景
 
-- 在 Mac/Linux 上用语音控制应用打开、切换与操作
-- 无网络环境下本地执行桌面指令
-- 在自己的程序里调用该模型（Windows 亦可用）
+- 用语音或一句话让电脑完成多步桌面操作
+- 无网络环境下在 Mac/Linux 本机做语音控制
+- 把 Swooplet-Omni-2B 模型嵌入自己的程序（含 Windows）
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ Swooplet 提供一个 2.2B 参数（约1.4 GB）的本地模型与 Mac/Linux 桌
 ## 证据(README 行号)
 
 > L5:  Tell your computer what to do. Type it or say it, and Swooplet does it.
-> L114: OpenAI · Anthropic · Google Gemini · OpenRouter · Ollama · LM Studio · vLLM · anything that speaks the OpenAI form
-> L16: > **Status: early test version.** The model is finished and free to download. The app runs on Mac and Linux for tes
+> L6:  One small AI model that sees, hears, clicks, types, scrolls, writes and draws. It runs on your own computer, withou
+> L161: Swooplet runs a local live-control runtime in the spirit of OpenSkydive: a streaming voice lane, an optional async
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kareem-g/swooplet 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 10 --> 73
-    line [15, 68]
+    title "kareem-g/swooplet 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 10 --> 77
+    line [15, 68, 72]
 ```
 
-2026-12-18 15 → 2026-12-19 68（+53）
+2026-12-18 15 → 2026-12-20 72（+57）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `14d700871af7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `69901a3423ec` · [字段定义](../../DATASET.md)*

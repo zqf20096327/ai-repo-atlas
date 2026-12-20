@@ -41,6 +41,18 @@
 > L61: 下载并解压项目，在 Codex 或 Cursor 中打开整个文件夹，或在目录中启动 Claude Code、Gemini CLI。把下面的路径换成你的素材目录，发给助手即可。**不用先打开选片台。**
 > L65: 需要 Windows 11、Python 3.12–3.14、FFmpeg 和 FFprobe。自动剪辑由你使用的 AI 助手执行，需要能读本地文件、看图和运行命令。只想先看想法，把最后一句换成「先给我两个方案，暂时不渲染」。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lumibrew/EditDJI 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 29
+    line [14, 28]
+```
+
+2026-12-19 14 → 2026-12-20 28（+14）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e6e15d07495c` · [字段定义](../../DATASET.md)*

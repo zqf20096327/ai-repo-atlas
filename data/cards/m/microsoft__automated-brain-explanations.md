@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/automated-brain-explanations 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    title "microsoft/automated-brain-explanations 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-20 69 → 2026-12-19 70（+1）
+2026-11-21 70 → 2026-12-20 70（+0）
 
 
 ---

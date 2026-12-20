@@ -42,6 +42,18 @@
 > L13:  Inference Engines &bull;
 > L37: |Tool|Description|Platform|License|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awesome-ai-tools/curated-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-19 10 → 2026-12-20 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `91ce095fe689` · [字段定义](../../DATASET.md)*

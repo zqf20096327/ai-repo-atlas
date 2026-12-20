@@ -41,6 +41,18 @@
 > L10: AICG3D-Image 加载器 ──模型包──▶ AICG3D-Image 提示词与尺寸 ──渲染管线──▶ AICG3D-Image 采样器 ──图像──▶ 保存图像
 > L15: - **三节点一体化工作台**：加载器管模型和 LoRA，提示词节点管文字与尺寸，采样器管出图和超分；三根连线零接线，界面极简，新手打开就能直接出图。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JGRFW/comfyui-AICG3D-Image 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-19 3 → 2026-12-20 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b7fda82c0fa0` · [字段定义](../../DATASET.md)*

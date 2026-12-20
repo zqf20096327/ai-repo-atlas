@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JuliaGraphs/GraphNeuralNetworks.jl 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-03", "2026-12-19"]
-    y-axis "stars" 312 --> 316
-    line [313, 314, 315, 315]
+    title "JuliaGraphs/GraphNeuralNetworks.jl 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
+    y-axis "stars" 313 --> 316
+    line [314, 315, 315]
 ```
 
-2026-11-20 313 → 2026-12-19 315（+2）
+2026-11-21 314 → 2026-12-20 315（+1）
 
 
 ---

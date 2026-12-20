@@ -46,12 +46,12 @@ kcap 在后台记录现有编码代理（Claude Code、Codex CLI、Cursor 等 12
 ```mermaid
 xychart-beta
     title "kurrent-io/kcap 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    x-axis ["2026-12-18", "2026-12-20"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-18 41 → 2026-12-19 41（+0）
+2026-12-18 41 → 2026-12-20 41（+0）
 
 
 ---

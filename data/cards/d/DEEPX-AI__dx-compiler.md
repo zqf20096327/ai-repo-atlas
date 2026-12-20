@@ -45,12 +45,12 @@ DEEPX DXNN SDK 的编译器组件（DX-COM），运行在 x86_64 Linux 主机上
 ```mermaid
 xychart-beta
     title "DEEPX-AI/dx-compiler 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-20 24 → 2026-12-19 24（+0）
+2026-11-21 24 → 2026-12-20 24（+0）
 
 
 ---

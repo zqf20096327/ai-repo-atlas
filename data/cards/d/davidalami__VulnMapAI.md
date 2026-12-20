@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
 
-**结合 nmap 扫描与 LLM 生成漏洞报告的安全评估工具**
+**给安全测试者：用 nmap+LLM 生成漏洞报告**
 
-以 nmap 做自动化网络发现与扫描，通过 OpenAI 兼容的 Chat Completions 端点（可指向自托管模型服务器）生成漏洞报告。报告写入前先对 OSV、NVD、GitHub advisory API 做查询，模型仅在查询命中时才给出 CVE 并附记录 URL。利用建议由 Baseten 决策模型排序，执行需 --authorize-module 且限版本确认的白名单模块。依赖 Metasploit 框架与 Nmap，提供 Docker 镜像与源码两种运行方式，支持交互式命令与 coding agent 接入。
+以 Python 脚本与 Docker 镜像运行的渗透测试辅助工具：用 Nmap 自动发现与扫描主机，将服务与版本信息连同 OSV/NVD/GitHub 公告 API 的检索证据交给 OpenAI 兼容端点的 LLM 生成漏洞报告；Metasploit 模块经 Baseten 决策模型排序后仅作为候选展示，需 --authorize-module 且版本确认才执行。报告通过 localhost:1337 查看或以文件输出。需自备 LLM 端点与 .env 配置，NVD 无 key 时限速 5 次/30 秒。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- nmap 扫描 + OpenAI 兼容 LLM 端点生成漏洞报告
-- OSV/NVD/GitHub advisory 查询作为 CVE 依据并附 URL
-- Baseten 决策模型对 exploit 模块排序，执行需显式授权
-- 支持 Claude Code/Cursor/Codex 等 coding agent 经 npx skills 调用
+- Nmap 扫描结果与公告检索证据结合，LLM 生成带 CVE 引用的报告
+- 支持任意 OpenAI 兼容端点（vLLM/Ollama/LocalAI/LM Studio 或 OpenAI）
+- Metasploit 模块候选排序与两阶段授权执行（--authorize-module）
+- 提供交互式自然语言指令循环与 coding agent 技能（npx skills add）
 
 ## 适用场景
 
-- 对 HackTheBox/TryHackMe 靶机做扫描并生成易读的漏洞报告
-- 授权执行版本确认的 exploit 模块验证漏洞
-- 从 coding agent 中直接发起批量扫描或交互式评估
+- 对 HackTheBox/TryHackMe 靶机做扫描并生成可读漏洞报告
+- 批量扫描 IP/CIDR 并按端口沉淀公告记录到 run.json
+- 在 Claude Code/Cursor 中以技能形式调用扫描流程
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L2: VulnMapAI combines the power of nmap’s detailed network scanning with the natural language processing capabilities o
+> L7: - **Report Generation:** Creates comprehensive reports based on discovery and suggested exploits.
 > L24: VulnMapAI talks to an **OpenAI-compatible Chat Completions endpoint**, so you can point it at any self-hosted model
-> L35: Before the model writes a report, VulnMapAI looks up the service against public advisory sources. The model is told
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "davidalami/VulnMapAI 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-20 34 → 2026-12-19 34（+0）
+2026-11-21 34 → 2026-12-20 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `02a4396b4274` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e5a2062f4b80` · [字段定义](../../DATASET.md)*

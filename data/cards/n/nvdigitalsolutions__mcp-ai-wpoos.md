@@ -46,12 +46,12 @@ NV oOS 是面向 WordPress 与 Laravel 的 AI 助手及 MCP 服务器框架，�
 ```mermaid
 xychart-beta
     title "nvdigitalsolutions/mcp-ai-wpoos 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-19"]
+    x-axis ["2026-12-13", "2026-12-20"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-13 10 → 2026-12-19 10（+0）
+2026-12-13 10 → 2026-12-20 10（+0）
 
 
 ---

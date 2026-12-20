@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/deep-div/email-automation) · 个人维护
 
-**提取招聘信息并生成个性化求职邮件的自动化工具**
+**为求职者提取职位并生成个性化求职邮件的工具**
 
-基于 Streamlit 的邮件自动化应用：从招聘信息中提取内容，结合 LangChain 与 Groq API 生成个性化邮件，并附带相关作品集链接。README 仅提供安装运行步骤：配置 Groq API Key、创建 Python 虚拟环境、用 uv 同步依赖后运行 Streamlit 应用。主题标签提及 Docker，但可见文档中无使用说明。功能描述主要来自仓库简介，README 本身未展开机制细节。
+一个邮件自动化工具：提取职位列表信息，并生成附带相关作品集链接的个性化邮件。用户需在 Groq 平台获取 API key 并配置到 app/.env 中；README 提供基于 Python 虚拟环境的安装流程，使用 uv 同步依赖，最终以 Streamlit 应用运行。README 未包含架构细节、输入格式或发送方式说明，内容以安装步骤为主。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@
 
 ## 能力要点
 
-- 从招聘信息提取内容并生成个性化邮件
-- 附带相关作品集链接
-- 以 Streamlit Web 应用形式运行
+- 生成附带作品集链接的个性化求职邮件
+- 基于 Groq API 的调用配置
+- Streamlit 应用形式运行
+- 使用 uv 管理依赖
 
 ## 适用场景
 
-- 求职者批量生成针对具体职位的个性化邮件
-- 自动匹配职位需求与个人作品集链接
+- 批量针对职位列表生成个性化求职邮件
+- 在冷邮件中附带匹配的作品集链接
 
 ## 场景标签
 
@@ -35,7 +36,7 @@
 
 ## 证据(README 行号)
 
-> L11: **https://console.groq.com/keys**
+> L7: ### 1. Get Your Groq API Key
 > L13: Update the `GROQ_API_KEY` value inside `app/.env`.
 
 ## 星数曲线
@@ -43,13 +44,13 @@
 ```mermaid
 xychart-beta
     title "deep-div/email-automation 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-20 31 → 2026-12-19 31（+0）
+2026-11-21 31 → 2026-12-20 31（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `6a4c81a963c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `049512ba49cf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · 推送 2026-12-19 · [GitHub](https://github.com/joe1chief/awesome-llm-tech-reports) · [官网](https://joe1chief.github.io/awesome-llm-tech-reports/) · 个人维护
 
-**面向研究者的大模型技术报告与模型卡聚合档案库**
+**LLM 与多模态模型技术报告的档案目录（393 个发布条目）**
 
-收录语言与生成式多模态模型的公开技术报告、系统卡、模型卡与官方技术页面，目录含 391 个模型发布记录、111 份存档 PDF，提供发布时间线、按年份组织的模型索引、按机构归档的 PDF 目录及基于文档词频的技术词云。通过 Fast Track 每 8 小时检查发布方与 Hugging Face 组织的 feed 重建目录，Deep Track 做有界全文证据核验，未核验的抽取结果标注为未确认。支持 make phase5-preview 离线预览。
+一个持续更新的技术报告档案目录：收录语言与生成式多模态模型的公开技术报告、system card、model card 与官方技术页面，截至当前含 393 个模型发布条目、388 份来源文档、111 份存档 PDF。内容按发布时间线、发布方快链、按年折叠的模型索引与技术词云组织；通过 Fast Track（每 8 小时检查发布方 feed 与 Hugging Face 组织）和 Deep Track（抽样全文证据核查）两条流水线维护目录更新，README 由同一数据重建。提供在线站点、时间线浏览与 PDF 存档入口，并可用 `make phase5-preview` 运行离线预览。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 391 条模型发布记录与 387 份来源文档，111 份存档 PDF
-- Fast Track 每 8 小时自动检查发布方与 Hugging Face feed 重建目录
-- 发布时间线、按机构/年份归档的 PDF 目录、基于文档频率的术语词云
-- Deep Track 对全文做证据核验，未核验内容不标记为确认结论
+- 393 个模型发布条目、111 份存档 PDF，按年份与发布方组织
+- Fast Track 每 8 小时自动重建目录、时间线与 README
+- Deep Track 对报告与 system card 做抽样证据核查
+- 基于来源文档词频构建 2026 技术词云
 
 ## 适用场景
 
-- 查找某模型官方技术报告或系统卡的原始出处
-- 按时间线追踪各机构模型发布节奏
-- 浏览按公司归档的技术报告 PDF 库
+- 查找某个模型发布对应的技术报告或 system card 原文
+- 按时间线浏览各机构模型发布动态
+- 按发布方和年份浏览存档的 PDF 报告
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` `多模态` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L16: Find public technical reports, system cards, model cards, and official technical pages for language and generative 
 > L20: **Fast Track** checks configured publisher feeds and Hugging Face organizations, then rebuilds the catalog, timelin
+> L30: **393 model releases** · **388 with a source document** · **5 awaiting documentation** · **111 archived PDFs**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "joe1chief/awesome-llm-tech-reports 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-20"]
     y-axis "stars" 29 --> 37
     line [30, 31, 32, 34, 36, 36]
 ```
 
-2026-11-20 30 → 2026-12-19 36（+6）
+2026-11-21 30 → 2026-12-20 36（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0dcb3d9a6bd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `527715e4bd03` · [字段定义](../../DATASET.md)*

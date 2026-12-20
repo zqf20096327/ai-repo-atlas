@@ -2,9 +2,9 @@
 
 ⭐ 927 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yeahhe365/AMC-WebUI) · [官网](https://all-model-chat.pages.dev/) · 个人维护 · 中文 README
 
-**面向 Gemini 用户的本地优先多模态 AI 聊天 WebUI**
+**面向 Gemini 用户的本地优先多模态聊天 WebUI**
 
-基于 React 19 + Vite 的 All-in-one Model Console WebUI，主打 Gemini 原生能力（Thinking、Live API 实时音视频、Deep Search、代码执行、图片生成、TTS、语音转写），同时提供 OpenAI 兼容聊天模式与 Anthropic/OpenAI Responses 协议连接。本地优先：聊天数据存于浏览器 IndexedDB，支持 PWA 安装；Docker 双服务部署可托管密钥并代理请求。内含 Pyodide 浏览器端 Python 沙箱与 MCP 工具桥接。
+基于 Vite + React 19 的单页应用，主打 Gemini 原生能力（Thinking、Live API 音视频实时交互、Deep Search、Files API、图片生成、TTS/转写），同时提供 OpenAI 兼容聊天模式及 Anthropic/Responses 协议连接第三方服务。本地优先：聊天数据存于浏览器 IndexedDB，内置 Pyodide 浏览器端 Python 沙箱与 MCP 工具桥接；支持静态部署、Docker Compose 双容器部署与服务端托管密钥。OpenAI 兼容模式不覆盖 Gemini 原生工具链，公开开放部署需自行补充鉴权。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- Gemini 原生 Live API 双向音视频通话与屏幕共享识别
-- 基于 Pyodide (WASM) 的浏览器端 Python 沙箱，按需加载 numpy/pandas 等库
-- 支持 MCP 三种传输协议与工具批准机制
-- 多 Key 轮换、BYOK 与服务端托管密钥双模式
+- Gemini 原生能力：Live API 语音通话、屏幕共享视觉识别、图片生成、TTS/转写
+- OpenAI 兼容模式可接入任意 chat/completions 服务，密钥与模型列表独立配置
+- 浏览器端 Pyodide (WASM) Python 沙箱，按需自动加载 numpy/pandas 等依赖
+- 支持 MCP（stdio/SSE/Streamable HTTP）、多 Key 轮换与本地日志价格统计
 
 ## 适用场景
 
-- 在浏览器中使用 Gemini 的实时语音通话与图片生成能力
-- 自托管部署并统一代理管理多把 Gemini API Key
-- 在聊天中对上传的代码库与文件做多模态分析
-- 浏览器端直接运行 Python 代码并下载生成文件
+- 在浏览器中集中使用 Gemini 多模态与实时音视频对话
+- 通过一个界面管理多个 OpenAI 兼容第三方服务商与多把 API Key
+- 自托管部署（Docker/NAS）并让服务端代理 Gemini 请求
+- 在聊天中进行浏览器端 Python 代码执行与文件分析
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` `图像生成` `多模态` · 领域:对话与助手
+`聊天机器人` `图像生成` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5:  All-in-one Model Console WebUI，以 Gemini 原生能力为主，同时支持 OpenAI 兼容标准聊天 API
 > L33: **AMC WebUI** 是一款基于 React 19 的 All-in-one Model Console WebUI，主打 Google Gemini 原生能力，并提供额外的 **OpenAI 兼容标准聊天模式**。项目坚持
-> L50: - 项目的主能力路径，适用于 Thinking、Live API、Gemini Files API、Deep Search、Google Search、代码执行、图片生成等 Gemini 专属能力
-> L97: - **Deep Search**：启用 Google Search 并向模型提供分解问题、多轮搜索和交叉核验的提示词，实际步骤由模型与上游决定
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yeahhe365/AMC-WebUI 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-20"]
     y-axis "stars" 925 --> 933
     line [932, 931, 928, 927, 928, 927, 926, 927, 926, 927, 927]
 ```
 
-2026-11-20 932 → 2026-12-19 927（-5）
+2026-11-21 932 → 2026-12-20 927（-5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a6235f587bc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `48ec427ced4c` · [字段定义](../../DATASET.md)*

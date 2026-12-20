@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 25 --> 34
-    line [26, 33]
+    line [26, 33, 33]
 ```
 
-2026-12-18 26 → 2026-12-19 33（+7）
+2026-12-18 26 → 2026-12-20 33（+7）
 
 
 ---

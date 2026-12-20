@@ -47,12 +47,12 @@ FaustBot 是一个 AI 驱动的 Vtuber / 桌面伙伴应用，Python 后端基�
 ```mermaid
 xychart-beta
     title "lucss76/FaustBot-Llm-Vtuber 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-19"]
+    x-axis ["2026-12-17", "2026-12-20"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-17 8 → 2026-12-19 8（+0）
+2026-12-17 8 → 2026-12-20 8（+0）
 
 
 ---

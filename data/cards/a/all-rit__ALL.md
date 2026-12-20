@@ -46,12 +46,12 @@ RIT 在 NSF 资助（Grant #1825023）下维护的 Accessible Learning Labs 项�
 ```mermaid
 xychart-beta
     title "all-rit/ALL 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-20 11 → 2026-12-19 11（+0）
+2026-11-21 11 → 2026-12-20 11（+0）
 
 
 ---

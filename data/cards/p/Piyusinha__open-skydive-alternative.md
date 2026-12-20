@@ -46,13 +46,13 @@ Tandem 是一个 macOS 语音 computer-use agent：按下快捷键说话，它�
 
 ```mermaid
 xychart-beta
-    title "Piyusinha/open-skydive-alternative 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 2 --> 9
-    line [3, 8]
+    title "Piyusinha/open-skydive-alternative 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 19
+    line [3, 8, 18]
 ```
 
-2026-12-18 3 → 2026-12-19 8（+5）
+2026-12-18 3 → 2026-12-20 18（+15）
 
 
 ---

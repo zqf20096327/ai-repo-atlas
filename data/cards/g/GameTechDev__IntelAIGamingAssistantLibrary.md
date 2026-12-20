@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GameTechDev/IntelAIGamingAssistantLibrary 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-17", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-17", "2026-12-20"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-20 13 → 2026-12-19 14（+1）
+2026-11-21 13 → 2026-12-20 14（+1）
 
 
 ---

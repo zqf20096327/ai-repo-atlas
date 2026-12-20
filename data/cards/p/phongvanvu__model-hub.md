@@ -44,13 +44,13 @@ Abitmodels 的仓库，记录一个以 abliterated（权重层面移除拒答机
 
 ```mermaid
 xychart-beta
-    title "phongvanvu/model-hub 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "phongvanvu/model-hub 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 4 --> 14
-    line [5, 13]
+    line [5, 13, 13]
 ```
 
-2026-12-18 5 → 2026-12-19 13（+8）
+2026-12-18 5 → 2026-12-20 13（+8）
 
 
 ---

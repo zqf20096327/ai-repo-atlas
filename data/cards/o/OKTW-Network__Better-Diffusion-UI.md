@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OKTW-Network/Better-Diffusion-UI 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    title "OKTW-Network/Better-Diffusion-UI 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 6, 7]
 ```
 
-2026-12-14 3 → 2026-12-19 6（+3）
+2026-12-14 3 → 2026-12-20 7（+4）
 
 
 ---

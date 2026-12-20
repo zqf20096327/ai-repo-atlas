@@ -41,6 +41,18 @@
 > L43: The application uses a local Ollama chat endpoint. Choose an installed model that supports structured outputs. The 
 > L81: - **Analysis** uses deterministic eligibility checks, bounded sequence optimisation and explicit time and cost calc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "martian-707/Wind-Tunnel-Time-Saving-LLM-707 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1f7a5ae36db2` · [字段定义](../../DATASET.md)*

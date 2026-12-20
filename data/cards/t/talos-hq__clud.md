@@ -46,12 +46,12 @@ Rust 编写的命令行工具，把 Codex、DeepSeek、Kimi、OpenRouter 等后�
 ```mermaid
 xychart-beta
     title "talos-hq/clud 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-20 17 → 2026-12-19 17（+0）
+2026-11-21 17 → 2026-12-20 17（+0）
 
 
 ---

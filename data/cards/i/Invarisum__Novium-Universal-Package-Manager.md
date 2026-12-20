@@ -47,12 +47,12 @@ NUPM 是一个跨 Windows 与 Linux 的通用包管理器：`nupm setup` 探测 
 ```mermaid
 xychart-beta
     title "Invarisum/Novium-Universal-Package-Manager 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-19"]
+    x-axis ["2026-12-16", "2026-12-20"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-19 3（+0）
+2026-12-16 3 → 2026-12-20 3（+0）
 
 
 ---

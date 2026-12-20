@@ -41,6 +41,18 @@
 > L5: **Hugging Face Serverless Inference: A Beginner's Step-by-Step Guide to Calling Open-Source Models Safely with CoreG
 > L10: Before you can upgrade to Hugging Face Pro or attach pay-as-you-go inference billing, you need an international pay
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-19 8 → 2026-12-20 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `acbd07fcfbeb` · [字段定义](../../DATASET.md)*

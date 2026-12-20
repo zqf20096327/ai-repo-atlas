@@ -2,9 +2,9 @@
 
 ⭐ 60 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护 · 中文 README
 
-**每日核查的免费 AI 服务清单：免费 LLM API、生成工具与算力**
+**免费 AI 服务清单：聚合免费 LLM API/工具并标注限制与来源**
 
-一份收录 169 个免费 AI 服务的 awesome 清单，分为 LLM API、聊天应用、编码 agent、图像/视频/音频生成、嵌入与 RAG、免费 GPU、信用额度等类别，每条目标注免费内容、限制条件、官方来源链接与最近核查日期。核查机制包括机器人每日检测服务可用性（连续三次失败标记为 down）与人工至少每 60 天复核条款。提供网站搜索、JSON 数据、llms.txt、npx CLI 与 MCP server 供终端或 AI agent 查询，另提供 Telegram 周更渠道与英/印尼/中文三语版本。
+以清单形式聚合 244 项免费 AI 服务，覆盖免费 LLM API（82 项）、聊天应用、编码 agent、图像/视频/音频生成、GPU 与算力额度等类别。每条记录免费内容、限制条件、来源链接与最近核查日期；由机器人每日自动检查可用性，人工每 60 天复核条款。提供网站检索、JSON 数据、llms.txt，以及 CLI 与 MCP server（npx awesome-free-ai）供程序查询。另推介同团队的 9RouterX 网关统一调用其中 30 个内置 API。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 169 个免费 AI 服务，每条附限制、条件与带日期的来源链接
-- 机器人每日检测可用性，人工每 60 天复核条款
-- npx CLI 与 stdio MCP server 供终端和 Claude Desktop/Cursor 等 agent 查询
-- JSON 数据与 llms.txt 输出，配套开源网关 9RouterX 内置 30 个免费 API
+- 收录 244 项免费 AI 服务，含 82 项免费 LLM API
+- 每条记录限制、限制说明、来源链接与核查日期
+- 机器人每日自动检查，连续三次失败标记为 down
+- 提供 CLI 与 stdio MCP server（npx awesome-free-ai）供终端/MCP 客户端检索
 
 ## 适用场景
 
-- 想找有免费额度的 LLM API 并比较速率限制
-- 查找免费 GPU/笔记本算力跑实验
-- 在 AI agent 里通过 MCP 查询当前可用的免费服务
-- 挑选免费图像、视频、音频生成工具
+- 寻找有免费额度的 LLM API 做开发测试
+- 查找免费 GPU 笔记本与算力额度项目
+- 通过 MCP 让 AI agent 检索免费 AI 服务目录
 
 ## 场景标签
 
-`精选清单` `模型网关` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, image, video and audio generators, fr
+> L30: The website has all 244 services on one page. Search by name, model or task, and filter to no credit card, no signu
 > L36: The `awesome-free-ai` CLI and MCP server search this catalog from a terminal or an MCP client. Run `npx awesome-fre
-> L53: 2. **A bot checks every day.** It opens every service and every keyless API. After three failures in a row the entr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yanstd888/awesome-free-ai 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 46 --> 54
-    line [47, 53]
+    title "yanstd888/awesome-free-ai 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 46 --> 61
+    line [47, 53, 60]
 ```
 
-2026-12-18 47 → 2026-12-19 53（+6）
+2026-12-18 47 → 2026-12-20 60（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1127f2498a13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dd5963331b11` · [字段定义](../../DATASET.md)*

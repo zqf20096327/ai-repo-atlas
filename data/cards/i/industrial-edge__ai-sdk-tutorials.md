@@ -45,12 +45,12 @@ Siemens Industrial Edge 维护的 AI SDK（Python 库集 simaticai）教程仓�
 ```mermaid
 xychart-beta
     title "industrial-edge/ai-sdk-tutorials 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-20 19 → 2026-12-19 19（+0）
+2026-11-21 19 → 2026-12-20 19（+0）
 
 
 ---

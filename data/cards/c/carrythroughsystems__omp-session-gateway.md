@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/carrythroughsystems/omp-session-gateway) · [官网](https://carrythroughsystems.github.io/omp-session-gateway/) · 组织维护
 
-**在手机浏览器集中查看并接管终端 OMP 编码会话的网关**
+**在手机浏览器中查看和响应终端 OMP agent 会话的网关**
 
-一个围绕 Oh My Pi（OMP）终端编码代理的会话网关：在主机上自动发现协作开启的 omp 进程，以私有 Web 页面列出全部活跃会话，会话等待输入时切换到 Needs you 状态并按时间排序请求，一键打开 OMP 自带的加密 View/Control 客户端在手机上查看或回复。守护进程仅绑定回环地址，访问经由 Tailscale tailnet HTTPS 与登录允许名单限制，不存储链接或转录。要求 Bun 1.4.5+、OMP 18.1.20+ 与主机和手机上的 Tailscale。
+面向在终端使用 Oh My Pi（omp）编码 agent 的用户：网关在主机上以 Bun 后台服务运行，每 10 秒自动发现开启协作的 omp 会话，生成仅元数据的会话目录；当会话等待输入时切换到 Needs you 状态并优先展示最旧请求，点击后打开 OMP 自带的加密 View/Control 客户端完成只读查看或回复。链路仅经 Tailscale tailnet HTTPS（TUN 模式必需，禁用 Funnel），守护进程只绑定 loopback，链接按次获取不存储。要求 omp 18.1.20+ 与 Bun 1.4.5+，提供 doctor 检查命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每 10 秒自动发现主机上的 omp 会话，无需二维码或复制链接
-- 会话等待输入时置顶最旧请求，一键打开 OMP 加密 View/Control 客户端
-- 仅回环守护进程 + Tailscale Serve + 登录允许名单，链接按次获取且不存储
-- 支持最多 8 台主机的多主机会话目录与后台告警
+- 自动发现主机上的协作 omp 会话，无需二维码或逐会话复制链接
+- Needs you 状态按最旧请求优先排列，一键打开 OMP 加密 View/Control 客户端
+- loopback-only 守护进程 + Tailscale Serve + 登录允许列表，不存链接与转录
+- 支持最多 8 个主机的多主机列表与跨主机告警
 
 ## 适用场景
 
-- 离开电脑时在手机上处理编码代理的审批和提问请求
-- 在私有页面集中跟踪多个正在运行的 omp 会话
-- 经 Tailscale 在手机浏览器安全访问工作站上的会话
+- 离开工位时用手机处理编码 agent 的批准和提问
+- 在一个页面统一查看多台主机上的活动 omp 会话
+- 按需开启推送提醒，会话等待输入时收到通知
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L5: Keep using Oh My Pi in your terminal. OMP Session Gateway lists your collaboration-enabled sessions, shows which nee
 > L27: 1. **Discover automatically.** Every collaboration-enabled `omp` process on the host appears in **OMP Sessions**, t
-> L110: - **Loopback-only daemon** — `omp-gatewayd` binds to `127.0.0.1` and optionally `::1`, never to a network interfac
+> L49: - Tailscale on the host and on your phone: a TUN-mode client on the host, and Serve over tailnet HTTPS, **never Fun
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "carrythroughsystems/omp-session-gateway 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 50 --> 58
-    line [51, 52, 54, 55, 56, 57, 57]
+    title "carrythroughsystems/omp-session-gateway 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20"]
+    y-axis "stars" 51 --> 58
+    line [52, 54, 55, 56, 57, 57]
 ```
 
-2026-11-20 51 → 2026-12-19 57（+6）
+2026-11-21 52 → 2026-12-20 57（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `42fe95c99dab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `984168d1ecc5` · [字段定义](../../DATASET.md)*

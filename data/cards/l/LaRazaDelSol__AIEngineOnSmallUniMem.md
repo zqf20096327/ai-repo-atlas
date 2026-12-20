@@ -2,9 +2,9 @@
 
 ⭐ 53 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LaRazaDelSol/AIEngineOnSmallUniMem) · 个人维护
 
-**在 PS5 Linux 上以 SSD 流式运行百亿级参数 LLM 的推理引擎**
+**在 PS5 Linux 上以 SSD 流式专家方式运行大模型的推理引擎**
 
-用 C++20 与 GLSL 从零编写的流式推理引擎，目标平台限定为刷 Linux 的 PS5 主机（16 GB 统一内存 + GFX1013 GPU 的 Vulkan 计算 + M.2 NVMe SSD）。核心机制：EXL3 量化专家从 SSD 经 io_uring/O_DIRECT 零拷贝流入 GPU 就地读取、逐 token 单命令缓冲、路由预测提前读、MTP 投机解码与 cache-aware 路由。提供 OpenAI/Anthropic 兼容 API（:8081）与聊天仪表盘（:8080），支持 Qwen3.8/Qwen4/GLM/DeepSeek 四个模型引擎，README 明确不包含 PS5 越狱说明。
+面向 PS5（Linux）单机的流式推理引擎，用 C++20/GLSL 从零编写，通过 Vulkan compute 使用主机 GPU，把 MoE 模型的 24,576 个专家从 M.2 NVMe SSD 经 io_uring/O_DIRECT 流式读入显存槽池就地计算。提供 OpenAI/Anthropic 兼容 HTTP API 与仪表盘，支持四个模型家族（Qwen3.8-Flash-Next、Qwen4-35B-A3B、GLM-5.3-Flash、DeepSeek-V4.1-Flash）的切换。不包含也不解释 PS5 越狱，要求控制台已能引导 Linux；仅针对该机型设计。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- Qwen3.8 125B MoE 在 PS5 上实现 49-57 tok/s 解码、262k 上下文
-- io_uring + dma-buf 零拷贝将 24,576 个专家从 SSD 流式送入 GPU 槽池
-- 提供 OpenAI/Anthropic 兼容 HTTP API 与仪表盘，systemd 开机自启
-- 四个引擎分支（Qwen3.8/Qwen4-35B/GLM-5.3-Flash/DeepSeek-V4.1）脚本切换
+- 专家流式零拷贝：io_uring READ_FIXED + hugetlb 页经 dma-buf 导入 Vulkan，约 12 GiB 作专家池
+- OpenAI/Anthropic 兼容 HTTP API（:8081，流式/工具调用/thinking）与仪表盘聊天（:8080）
+- 四个模型家族通过 models.json 注册表与 model_switch.sh 一键切换
+- MTP 投机解码、跨层路由预测与 cache-aware routing
 
 ## 适用场景
 
-- 在不改装 PC 的情况下把旧 PS5 变成本地 LLM 推理服务器
-- 研究 16 GB 统一内存 + SSD 流式推理的极限与瓶颈
-- 通过 OpenAI 兼容 API 给局域网内客户端提供本地模型服务
+- 在已有 Linux 引导的 PS5 上本地服务大模型 API
+- 在 16 GB 统一内存设备上以 SSD 换入换出方式跑 100B 级 MoE
+- 用兼容客户端接入该主机的流式对话服务
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: A streaming inference engine that runs **Qwen3.8-Flash-Next**, a 125B-parameter mixture-of-experts model, on a
-> L22: |API|OpenAI- and Anthropic-compatible HTTP API on `:8081` (streaming, tool calls, thinking); dashboard and chat on 
 > L7: Written from scratch in C++20 and GLSL for this one machine. No llama.cpp, no ROCm (the PS5 GPU, GFX1013, has no
+> L22: |API|OpenAI- and Anthropic-compatible HTTP API on `:8081` (streaming, tool calls, thinking); dashboard and chat on 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LaRazaDelSol/AIEngineOnSmallUniMem 星数(近 12 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 11 --> 54
-    line [14, 15, 16, 17, 19, 36, 41, 42, 48, 49, 50, 51]
+    title "LaRazaDelSol/AIEngineOnSmallUniMem 星数(近 13 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 11 --> 56
+    line [14, 15, 16, 17, 19, 36, 41, 42, 48, 49, 50, 51, 53]
 ```
 
-2026-11-20 14 → 2026-12-19 51（+37）
+2026-11-21 14 → 2026-12-20 53（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `87c42b3aab5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `83f8283cf99c` · [字段定义](../../DATASET.md)*

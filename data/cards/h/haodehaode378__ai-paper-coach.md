@@ -46,13 +46,13 @@ Web 应用（Vue 3 前端 + FastAPI 后端）：输入 arXiv/PDF 链接或上传
 
 ```mermaid
 xychart-beta
-    title "haodehaode378/ai-paper-coach 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "haodehaode378/ai-paper-coach 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 43 --> 46
-    line [44, 45]
+    line [44, 45, 45]
 ```
 
-2026-11-20 44 → 2026-12-19 45（+1）
+2026-11-21 44 → 2026-12-20 45（+1）
 
 
 ---

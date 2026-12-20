@@ -41,6 +41,18 @@ Friday 是一个围绕个人工作流构建的自主 AI 系统，以 Python/Fast
 > L9:  Your real-life F.R.I.D.A.Y. — an autonomous AI operating system for solo founders.
 > L18: Friday is not a chatbot with a microphone. It's an operating system that wraps around your entire workflow — percei
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Assassin-1234/Friday 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `42891125eca5` · [字段定义](../../DATASET.md)*

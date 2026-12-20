@@ -41,6 +41,18 @@
 > L5: Blink is GroundUP’s open-source alternative to OpenAI Skydive. A Swift helper reads controls through macOS Accessibi
 > L21: - With an API key, other requests and some failed native actions can go to Claude (Haiku for quick jobs, Sonnet for
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abhinv98/blink 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-19 6 → 2026-12-20 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7e4eef000900` · [字段定义](../../DATASET.md)*

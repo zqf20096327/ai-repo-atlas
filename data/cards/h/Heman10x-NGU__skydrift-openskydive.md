@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Heman10x-NGU/skydrift-openskydive 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 2 --> 14
-    line [3, 13]
+    title "Heman10x-NGU/skydrift-openskydive 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 20
+    line [3, 13, 19]
 ```
 
-2026-12-18 3 → 2026-12-19 13（+10）
+2026-12-18 3 → 2026-12-20 19（+16）
 
 
 ---

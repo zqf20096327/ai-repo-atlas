@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "semi-hollow/NanoHarness 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "semi-hollow/NanoHarness 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-20 40 → 2026-12-19 41（+1）
+2026-11-21 41 → 2026-12-20 41（+0）
 
 
 ---

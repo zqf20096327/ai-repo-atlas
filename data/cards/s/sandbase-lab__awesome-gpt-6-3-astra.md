@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sandbase-lab/awesome-gpt-6-3-astra 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
+    title "sandbase-lab/awesome-gpt-6-3-astra 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 9
-    line [3, 6, 8]
+    line [3, 6, 8, 8]
 ```
 
-2026-12-17 3 → 2026-12-19 8（+5）
+2026-12-17 3 → 2026-12-20 8（+5）
 
 
 ---

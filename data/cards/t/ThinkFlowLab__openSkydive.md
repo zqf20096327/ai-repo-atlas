@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护
 
-**开源桌面代理：用语音/文本/MCP 操控桌面完成任务**
+**开源桌面代理：语音/文字/MCP 指挥任意模型操作电脑**
 
-免费桌面代理应用，覆盖 macOS、Windows 和 Linux。用户说出或输入任务后，代理读取各应用的辅助功能树与截图，通过原生驱动替你点击和输入，支持发送/删除/支付等风险步骤前询问、三种模式（Act/Dry run/Guide）与 Esc Esc 中止。模型可任选：默认走 OpenRouter 的 Claude，也可接 Ollama、LM Studio 等本地模型。提供三平台安装包，也可从源码运行（需 uv、Rust、Node.js 等）。
+面向 macOS/Windows/Linux 的免费桌面代理：按快捷键弹出浮层，说或输入任务，代理读取应用的无障碍树与截图，通过原生驱动代替用户点击和输入。代理基于 openJiuwen 的 DeepAgent 与 computer-use 驱动构建，一次模型调用可执行多步操作。模型可任选：OpenRouter、Anthropic、OpenAI、Google、Ollama、LM Studio 或 OpenAI 兼容服务器。提供下载安装包与源码运行方式；发送/删除/支付类操作前会询问用户；Linux 仅支持 X11 会话，安装包尚未签名。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取辅助功能树+截图驱动桌面操作，支持跨应用长任务
-- 三种模式：Act 执行、Dry run 演示、Guide 引导
-- 风险步骤前询问，可限制为每步点击都确认
-- 内置 MCP server，Claude Code/Codex/Cursor 等客户端可发起任务
+- 语音或文字下达任务，代理读取无障碍树与截图操作应用
+- 支持任意模型：OpenRouter/Anthropic/OpenAI/Google/Ollama/LM Studio/OpenAI 兼容服务器
+- MCP server：Claude Code、Codex、Cursor 等 MCP 客户端可驱动
+- 发送/删除/支付前询问；鼠标触碰暂停，Esc Esc 随时停止
 
 ## 适用场景
 
-- 用语音或文字让代理替我填表单、整理邮件
-- 接本地 Ollama 模型离线操控桌面
-- 让 MCP 客户端把任务下发给桌面代理执行
-- 演示模式下先预览步骤再执行敏感操作
+- 让代理代我填表、归档邮件、提交报销单等日常桌面任务
+- 用本地 Ollama/LM Studio 模型在离线环境下操作电脑
+- 通过 Claude Code 等 MCP 客户端把桌面操作交给编码代理
+- 在支付、删除等风险步骤前要求代理先向我确认
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **openSkydive is a free desktop agent for macOS, Windows and Linux.** Say or type a task, and an agent clicks
-> L47: The agent is openSkydive's own (v2), built on openJiuwen's `DeepAgent` and the native drivers of
-> L49: and screenshots, then clicks and types through those drivers. You pick the model.
+> L57: The agent is openSkydive's own (v2), built on openJiuwen's `DeepAgent` and the native drivers of
+> L218: |Models|Any: OpenRouter, Anthropic, OpenAI, Google, Ollama, LM Studio or an OpenAI-compatible server|OpenAI's mode
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ThinkFlowLab/openSkydive 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 1 --> 137
-    line [12, 91, 126]
+    title "ThinkFlowLab/openSkydive 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 0 --> 155
+    line [12, 91, 126, 142]
 ```
 
-2026-12-17 12 → 2026-12-19 126（+114）
+2026-12-17 12 → 2026-12-20 142（+130）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5a7cc036e390` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bad205199764` · [字段定义](../../DATASET.md)*

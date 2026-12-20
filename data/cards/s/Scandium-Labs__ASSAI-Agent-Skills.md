@@ -42,6 +42,18 @@
 > L27: **ASSAI Agent Skills**, maintained by **Scandium Labs**, is an open-source library of portable Agent Skills for peo
 > L29: ASSAI is a skill library, not an evaluation platform, runtime, or hosted service. It works without a Scandium accou
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Scandium-Labs/ASSAI-Agent-Skills 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-19 5 → 2026-12-20 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6f3a22a05271` · [字段定义](../../DATASET.md)*

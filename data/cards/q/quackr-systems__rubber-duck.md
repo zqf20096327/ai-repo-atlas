@@ -41,6 +41,18 @@ Rubber Duck 是一组可安装到 Claude Code、GitHub Copilot、OpenCode 等编
 > L135: Replace `"<target>"` with one or more of: `opencode`, `copilot`, `claude` (comma-separated in quotes).
 > L214: Rubber Duck packages 16 skills: 12 default + 4 extras, plus one manual-install easter egg.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quackr-systems/rubber-duck 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-19 10 → 2026-12-20 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7c5646d6e2f0` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ NVIDIA Research 出品的研究成果（ICLR 2026 workshop 论文）：对量化
 ```mermaid
 xychart-beta
     title "NVlabs/EoRA 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-20 49 → 2026-12-19 49（+0）
+2026-11-21 49 → 2026-12-20 49（+0）
 
 
 ---

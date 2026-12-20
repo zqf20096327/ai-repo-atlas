@@ -40,6 +40,18 @@
 > L3: Juego de artillería por turnos inspirado en Worms, hecho con **Phaser 4** y JavaScript (ESM).
 > L10: Desarrollado en directo por ManzDev, utilizando Phaser 4, OpenCode y DeepSeek 4.1 (vía NaN):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ManzDev/brutal-ducks 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-19 8 → 2026-12-20 9（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a516e3f8ee36` · [字段定义](../../DATASET.md)*

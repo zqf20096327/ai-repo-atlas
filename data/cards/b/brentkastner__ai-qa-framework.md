@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brentkastner/ai-qa-framework 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    title "brentkastner/ai-qa-framework 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
 ```
 
-2026-11-20 62 → 2026-12-19 63（+1）
+2026-11-21 63 → 2026-12-20 63（+0）
 
 
 ---

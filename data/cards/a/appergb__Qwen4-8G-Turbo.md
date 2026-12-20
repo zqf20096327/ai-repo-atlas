@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "appergb/Qwen4-8G-Turbo 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 8 --> 20
-    line [9, 19]
+    title "appergb/Qwen4-8G-Turbo 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 8 --> 21
+    line [9, 19, 20]
 ```
 
-2026-12-18 9 → 2026-12-19 19（+10）
+2026-12-18 9 → 2026-12-20 20（+11）
 
 
 ---

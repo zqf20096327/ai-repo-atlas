@@ -40,6 +40,18 @@
 > L5: **Affordable Hourly GPUs on DigitalOcean & Vultr: A Beginner's Guide to Safe Cloud Billing with CoreGold**
 > L10: Hourly cloud billing is convenient—until you forget to click **Destroy** on a GPU server after a weekend test and g
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-19 5 → 2026-12-20 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `a6fa718aaf22` · [字段定义](../../DATASET.md)*

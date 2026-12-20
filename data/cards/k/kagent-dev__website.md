@@ -43,12 +43,12 @@ kagent-dev/kagent 项目的网站与文档仓库，内容为 kagent 框架的介
 ```mermaid
 xychart-beta
     title "kagent-dev/website 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-20 23 → 2026-12-19 23（+0）
+2026-11-21 23 → 2026-12-20 23（+0）
 
 
 ---

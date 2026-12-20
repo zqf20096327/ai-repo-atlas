@@ -41,6 +41,18 @@
 > L44: ### 2. Localhost Dashboard, `/orchestrator` & OpenAI `/v1` Gateway (`ult-desktop` branch)
 > L65: |**`ARCHITECTURE.md`**|Technical architecture — NVRTC + Rust `nvcuda.dll` driver stack, custom quant bit-layouts, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vaskrokodile/Ult 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
+```
+
+2026-12-19 13 → 2026-12-20 15（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `df3a98176a1a` · [字段定义](../../DATASET.md)*

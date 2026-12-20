@@ -41,6 +41,18 @@
 > L15: Built with Python, Flask, PyTorch, and Hugging Face Transformers, the service exposes an HTTP inference API consume
 > L25: - REST-based inference API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dhane1210/mindful-nlp-service 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-19 8 → 2026-12-20 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7bdb4135d18e` · [字段定义](../../DATASET.md)*

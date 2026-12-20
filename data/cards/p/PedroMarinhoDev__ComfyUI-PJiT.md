@@ -47,12 +47,12 @@ ComfyUI 自定义节点包，将 Linum 的 P-JiT 21K（2B 参数、无 VAE、直
 ```mermaid
 xychart-beta
     title "PedroMarinhoDev/ComfyUI-PJiT 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-12-19"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-12-20"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-13 3 → 2026-12-19 4（+1）
+2026-11-14 3 → 2026-12-20 4（+1）
 
 
 ---

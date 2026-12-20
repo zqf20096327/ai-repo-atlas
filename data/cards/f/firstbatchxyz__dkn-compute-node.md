@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "firstbatchxyz/dkn-compute-node 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 226 --> 230
-    line [229, 228, 227, 227]
+    title "firstbatchxyz/dkn-compute-node 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    y-axis "stars" 226 --> 229
+    line [228, 227, 227]
 ```
 
-2026-11-20 229 → 2026-12-19 227（-2）
+2026-11-21 228 → 2026-12-20 227（-1）
 
 
 ---

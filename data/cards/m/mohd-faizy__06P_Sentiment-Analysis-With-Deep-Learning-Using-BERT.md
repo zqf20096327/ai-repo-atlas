@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 20 --> 23
-    line [22, 21]
+    line [22, 21, 21]
 ```
 
-2026-11-20 22 → 2026-12-19 21（-1）
+2026-11-21 22 → 2026-12-20 21（-1）
 
 
 ---

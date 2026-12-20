@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LuckyOneTwoThree/dsh-hitchfin 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-20 7 → 2026-12-19 7（+0）
+2026-11-21 7 → 2026-12-20 7（+0）
 
 
 ---

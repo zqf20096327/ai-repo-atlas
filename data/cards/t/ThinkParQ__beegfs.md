@@ -2,9 +2,9 @@
 
 ⭐ 246 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ThinkParQ/beegfs) · [官网](https://www.beegfs.io) · 组织维护
 
-**面向 HPC 集群的并行文件系统，解决 I/O 密集型工作负载存储**
+**面向 HPC 集群的并行文件系统，解决 I/O 密集型负载存储**
 
-BeeGFS（原 FhGFS）是并行集群文件系统，包含元数据服务、存储服务、客户端内核模块与文件系统检查器（C/C++），另有 Rust 编写的 Management 服务与 Go 编写的命令行工具（分仓 beegfs-rust / beegfs-go）。面向需要高吞吐共享存储的 HPC/Linux 集群管理员与开发者。提供 x86 与 ARM 的预编译包，也可从源码构建 RPM/DEB 包或直接 make 构建；构建需要 libibverbs、kernel-devel 等系统依赖。本 README 未涉及任何 AI 功能。
+BeeGFS（前身为 FhGFS）是一个并行集群文件系统，由 ThinkParQ 开发，面向 I/O 密集型工作负载。该仓库包含 C/C++ 组件：元数据服务、存储服务、客户端内核模块和文件系统检查器；管理服务在 beegfs-rust 仓库，命令行工具在 beegfs-go 仓库。提供 x86 与 ARM 的预编译包，也可从源码构建（CMake 构建，支持 RPM/DEB 打包）。安装与管理指南见官方文档站。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ BeeGFS（原 FhGFS）是并行集群文件系统，包含元数据服务、存�
 
 ## 能力要点
 
-- 元数据/存储/客户端内核模块等 C/C++ 组件与 Rust、Go 新组件的分仓结构
-- 提供 x86 与 ARM 的多发行版预编译包
-- Makefile 支持构建 RPM/DEB 包、distcc 并行编译
+- 并行集群文件系统，含元数据/存储服务与客户端内核模块
+- x86 和 ARM 均提供多 Linux 发行版预编译包
+- CMake 构建系统，支持 RPM/DEB 包生成与并行构建
+- 跨仓库组件：Rust 管理服务、Go 命令行工具、protobuf/gRPC 接口定义
 
 ## 适用场景
 
-- HPC 集群部署高吞吐并行共享存储
-- 为 I/O 密集型工作负载提供 POSIX 文件系统
-- 从源码定制构建服务端组件与客户端内核模块
+- 为 HPC 集群搭建并行文件系统
+- 处理 I/O 密集型工作负载的存储需求
+- 为 AI/机器学习训练提供高性能存储后端
 
 ## 场景标签
 
@@ -38,20 +39,20 @@ BeeGFS（原 FhGFS）是并行集群文件系统，包含元数据服务、存�
 
 > L1: # BeeGFS Parallel File System
 > L2: BeeGFS (formerly FhGFS) is the leading parallel cluster file system, developed with a strong focus
-> L3: on performance and designed for very easy installation and management. If I/O intensive workloads
+> L24: * `beegfs` - The main public repository containing all original C/C++ components, notably the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ThinkParQ/beegfs 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 240 --> 246
-    line [241, 242, 243, 244, 245, 245]
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-20"]
+    y-axis "stars" 240 --> 247
+    line [241, 242, 243, 244, 245, 246]
 ```
 
-2026-11-20 241 → 2026-12-19 245（+4）
+2026-11-21 241 → 2026-12-20 246（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 low · 依据 README sha `4082b93a1983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8aa512c53c7f` · [字段定义](../../DATASET.md)*

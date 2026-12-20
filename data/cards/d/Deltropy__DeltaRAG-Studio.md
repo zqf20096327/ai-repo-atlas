@@ -42,6 +42,18 @@ DeltaRAG 是一个面向持续修订语料的知识引擎与研究平台，附 R
 > L27: Ingestion needs no generative model. Query-time reranking is optional, and an external model can drive retrieval ov
 > L29: **Scope.** This is a research platform and reference implementation, not a general-purpose enterprise product. It i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Deltropy/DeltaRAG-Studio 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9aaf987202b9` · [字段定义](../../DATASET.md)*

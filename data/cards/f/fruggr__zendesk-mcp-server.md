@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fruggr/zendesk-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "fruggr/zendesk-mcp-server 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-20 15 → 2026-12-19 16（+1）
+2026-11-21 16 → 2026-12-20 16（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: > 🎯 AutoDL 显卡蹲守 & 抢卡工具 —— 别再手动刷新了，空卡一出：响铃、推送、自动下单、克隆换机，一条龙。
 > L26: 需要 Python 3.8+（**没有任何第三方依赖**）和自己的 AutoDL 账号。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MSWEIMZ/autodl-sniper 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0386904bd72e` · [字段定义](../../DATASET.md)*

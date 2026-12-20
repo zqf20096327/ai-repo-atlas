@@ -40,6 +40,18 @@ Obsidian 社区插件，在侧边栏内以用户自备的 DeepSeek API Key 进�
 > L3: Chat with DeepSeek in an Obsidian sidebar using your own API key. Every capability from DeepSeek's official *Build a
 > L9: ## Features
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KivenBig/obsidian-deepseek-chat 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f71cfcc0b80a` · [字段定义](../../DATASET.md)*

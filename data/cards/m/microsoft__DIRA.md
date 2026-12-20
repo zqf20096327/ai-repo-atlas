@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/DIRA) · [官网](https://arxiv.org/abs/2612.19155) · 组织维护
 
-**用视觉语言模型 agent 反馈循环对遥感影像做土地覆盖制图**
+**让 AI agent 从卫星影像生成地图，无需标注数据**
 
-DIRA 是微软出品的遥感影像标注与制图工具：以 MCP 服务器形式注册到编码 CLI（Copilot CLI/Claude Code/Codex），由编码 agent 生成管线。核心是迭代反馈环——Sampler 选点、多个 Labeler agent 并行会话标注、Encoder 提取特征、Trainer 拟合分类模型，输出 map.tif（类别+置信度）、labels.parquet 标注和 report.md 报告。四个组件接口可替换，支持仅标注不训练。为研究工具，本机运行，需要已登录的编码 CLI 与模型账户。
+DIRA 是一个以 MCP server 形式注册到编码 CLI（Copilot CLI/Claude Code/Codex）的工具，由 vision-language agent 循环完成遥感影像标注与制图：Sampler 选点、多个 Labeler 并行标注并共享指令简报、Encoder 提取特征、Trainer 拟合模型把标注外推到未勘察区域，输出 map.tif、GeoParquet 标注与 report.md。四个组件接口可替换，支持只标注不训练、自定义 Dataset/Encoder/Trainer/Sampler。需 Git、Python 3.12–3.14 与 uv，本地运行、无托管服务，标注视图会发送给所登录的模型提供方。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ DIRA 是微软出品的遥感影像标注与制图工具：以 MCP 服务器形�
 
 ## 能力要点
 
-- Sampler→Labeler→Encoder→Trainer 迭代反馈环，模型不确定性指导下轮选点
-- 以 MCP 服务器接入 GitHub Copilot CLI/Claude Code/Codex
-- 输出 GeoParquet 标注、带置信度的 GeoTIFF 地图与 token 成本报告
-- Dataset/Encoder/Trainer/Sampler 四组件接口可替换并附参考实现
+- Sampler–Labeler–Encoder–Trainer 反馈循环，标注与建模迭代推进
+- 以 MCP server 注册到 Copilot CLI、Claude Code、Codex 等编码 agent
+- 四个组件接口可替换，附论文用例的参考实现与一键示例
+- 输出 map.tif（类别+置信度）、WGS84 GeoParquet 标注与含 token 用量的 report.md
 
 ## 适用场景
 
-- 对 Sentinel-2 或航拍影像做作物类型/土地覆盖制图
-- 半自动标注遥感影像点位并导出 GeoParquet
-- 按论文用例复现多作物制图与建筑识别实验
-- 仅用 Labeler 做固定点位标注而不训练模型
+- 从多时相 Sentinel-2 影像中提取作物分布地图
+- 对航拍影像做土地覆盖分类迭代制图
+- 只做影像标注采集而不训练地图
+- 复现或扩展论文中的六种作物制图任务
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:地球观测/遥感制图
 
 ## 证据(README 行号)
 
-> L6: Distributed Imagery Reasoning Agents (DIRA) is a feedback loop for mapping Earth observation
-> L11: Given the broad set of annotation tasks in Earth Observation, DIRA provides flexible tools for the Labelers to inte
-> L60: Once `dira --help` lists the available commands, register DIRA as a Model Context Protocol
+> L10: Distributed Imagery Reasoning Agents (DIRA) is a feedback loop for mapping Earth observation
+> L64: Once `dira --help` lists the available commands, register DIRA as a Model Context Protocol
+> L106: Once the setup is agreed on, the agent writes the pipeline in `dira/pipeline.py` and runs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/DIRA 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 13 --> 43
-    line [15, 32, 41]
+    title "microsoft/DIRA 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 46
+    line [15, 32, 41, 44]
 ```
 
-2026-12-17 15 → 2026-12-19 41（+26）
+2026-12-17 15 → 2026-12-20 44（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `aaae38d03bb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e1f4e33340e2` · [字段定义](../../DATASET.md)*

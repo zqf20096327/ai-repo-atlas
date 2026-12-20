@@ -42,6 +42,18 @@
 > L5: Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it.
 > L193: - Binary pass/fail labels only. Correction for ordinal and pairwise labels is planned after
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ade-Adeleke/judge-checker 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 21 --> 27
+    line [22, 26]
+```
+
+2026-12-19 22 → 2026-12-20 26（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4042127ef0b4` · [字段定义](../../DATASET.md)*

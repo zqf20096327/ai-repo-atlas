@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/fusion_surrogates 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-19"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 46, 47, 47]
+    title "google-deepmind/fusion_surrogates 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-03", "2026-12-04", "2026-12-20"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47, 47]
 ```
 
-2026-11-20 44 → 2026-12-19 47（+3）
+2026-11-21 45 → 2026-12-20 47（+2）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aikingcorp-spec/VNBot 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-19"]
+    title "aikingcorp-spec/VNBot 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 10
-    line [3, 9]
+    line [3, 9, 9]
 ```
 
-2026-12-13 3 → 2026-12-19 9（+6）
+2026-12-13 3 → 2026-12-20 9（+6）
 
 
 ---

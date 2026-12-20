@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robert-mcdermott/kiro-acp-gateway 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-07"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-10-18", "2026-12-20"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
 ```
 
-2026-10-18 5 → 2026-11-07 5（+0）
+2026-10-18 5 → 2026-12-20 10（+5）
 
 
 ---

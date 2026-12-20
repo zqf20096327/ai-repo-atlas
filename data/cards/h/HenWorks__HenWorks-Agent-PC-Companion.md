@@ -40,6 +40,18 @@ HenWorks Agent 安卓应用的 PC 侧伴侣程序（非官方，与 Nous Researc
 > L13: - **Run on Computer (mesh)** — dispatch a task from your phone; your computer's Hermes
 > L37: hermes plugins install HenWorks/HenWorks-Agent-PC-Companion
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HenWorks/HenWorks-Agent-PC-Companion 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 158 --> 161
+    line [159, 160]
+```
+
+2026-12-19 159 → 2026-12-20 160（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `56d020c5a7b5` · [字段定义](../../DATASET.md)*

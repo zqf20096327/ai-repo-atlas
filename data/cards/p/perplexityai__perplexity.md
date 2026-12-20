@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "perplexityai/perplexity 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 0 --> 50
-    line [3, 46]
+    title "perplexityai/perplexity 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 0 --> 71
+    line [3, 46, 65]
 ```
 
-2026-12-18 3 → 2026-12-19 46（+43）
+2026-12-18 3 → 2026-12-20 65（+62）
 
 
 ---

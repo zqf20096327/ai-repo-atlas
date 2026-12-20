@@ -2,9 +2,9 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sanidhyy/genius-ai) · [官网](https://ai-genius.netlify.app/) · 个人维护
 
-**基于 Next.js 的多模态 AI SaaS 平台模板**
+**开发者的 Next.js SaaS 模板：对话/图像/代码/音乐生成**
 
-一个 Next.js 16 SaaS 应用的开源模板，集成对话、图像生成、代码生成与音乐生成页面；采用 React、TypeScript、Tailwind CSS、Prisma 与 MySQL（Aiven 数据库），使用 Clerk 做用户认证、Stripe 处理订阅付费、Crisp 提供客服聊天，并在 Netlify/Vercel 部署。用户需自行配置 OpenAI 与 Replicate 的 API 密钥（存于加密 httpOnly cookie），通过 .env 完成十余项密钥配置后方可运行。
+基于 Next.js 16、React 19 与 Prisma/PostgreSQL 的 SaaS 平台模板，提供对话聊天、图像生成、代码生成与音乐生成页面，集成 Clerk 登录、Stripe 订阅支付、Neon 数据库与 Crisp 客服。用户在 Settings 中填入自己的 OpenAI 与 Replicate 凭据，凭据经 httpOnly cookie 加密存储；部署目标为 Netlify/Vercel。安装需 NodeJS、克隆仓库、配置十余个环境变量后 npm/pnpm 安装运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供对话、图像生成、代码生成、音乐生成四类功能页面
-- Clerk 认证 + Stripe 订阅付费 + Prisma/MySQL 数据层
-- OpenAI 与 Replicate 用户凭据经加密 httpOnly cookie 存储
-- 支持 Netlify 与 Vercel 部署
+- 对话、图像、代码、音乐四类生成功能页面
+- Clerk 认证 + Stripe 订阅/Webhook 集成
+- 用户自填 OpenAI/Replicate 凭据并以加密 httpOnly cookie 存储
+- 提供截图与完整 .env 配置说明
 
 ## 适用场景
 
-- 搭建一个支持多模态 AI 生成的 SaaS 应用
-- 学习 Next.js 全栈应用的组织结构
-- 需要接入 Stripe 订阅与 Clerk 认证的项目参考
+- 作为 Next.js SaaS AI 应用的起步模板
+- 搭建带订阅付费的多模态生成服务
+- 学习 Clerk/Stripe/Prisma 在 Next.js 中的集成方式
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L1: # Genius - A Modern Next.js 16 SaaS AI Platform.
 > L87: Generate two separate secrets with `openssl rand -hex 32` and set them as `AI_SETTINGS_COOKIE_NAME` and `VERIFICATI
-> L124: React JS Next JS Typescript Tailwind CSS Netlify Prisma MySQL
+> L122: ## :gear: Tech Stack
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sanidhyy/genius-ai 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-20"]
     y-axis "stars" 84 --> 87
     line [85, 86, 86]
 ```
 
-2026-11-20 85 → 2026-12-19 86（+1）
+2026-11-21 85 → 2026-12-20 86（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `66a238c2275b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a3c7e970babc` · [字段定义](../../DATASET.md)*

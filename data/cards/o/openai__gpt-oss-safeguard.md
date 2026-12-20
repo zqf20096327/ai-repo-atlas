@@ -44,13 +44,13 @@ OpenAI 发布的两个安全推理模型 gpt-oss-safeguard-120b 与 gpt-oss-safe
 
 ```mermaid
 xychart-beta
-    title "openai/gpt-oss-safeguard 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-19"]
-    y-axis "stars" 65 --> 70
-    line [66, 67, 68, 69, 69]
+    title "openai/gpt-oss-safeguard 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-29", "2026-12-05", "2026-12-20"]
+    y-axis "stars" 66 --> 70
+    line [67, 68, 69, 69]
 ```
 
-2026-11-20 66 → 2026-12-19 69（+3）
+2026-11-21 67 → 2026-12-20 69（+2）
 
 
 ---

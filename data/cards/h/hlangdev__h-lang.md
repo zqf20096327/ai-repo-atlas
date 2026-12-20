@@ -41,6 +41,18 @@ H 是静态类型编程语言，经 LLVM 或 C 后端（--backend c）提前编�
 > L14: H is a statically typed language that compiles ahead of time to native code through LLVM or C (`--backend c`). It u
 > L37: - **Toolchain:** Includes the `hlc` compiler, `hlpkg` package manager, `hlfmt` formatter, `hl-lsp` language server,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hlangdev/h-lang 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
+```
+
+2026-12-19 18 → 2026-12-20 19（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a6a91cf2ff2e` · [字段定义](../../DATASET.md)*

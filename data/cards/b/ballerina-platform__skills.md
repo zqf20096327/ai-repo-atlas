@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ballerina-platform/skills 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 26 --> 29
-    line [28, 27, 27]
+    title "ballerina-platform/skills 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-20 28 → 2026-12-19 27（-1）
+2026-11-21 27 → 2026-12-20 27（+0）
 
 
 ---

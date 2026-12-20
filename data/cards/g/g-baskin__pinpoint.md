@@ -41,6 +41,18 @@
 > L5: A native macOS screenshot and markup tool with a built-in AI agent. Capture, annotate, redact and hand off screensho
 > L16: - **AI agent**: type "point an arrow at the Save button" or "blur the faces", and it edits the image. Each run undo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "g-baskin/pinpoint 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a5069342a95e` · [字段定义](../../DATASET.md)*

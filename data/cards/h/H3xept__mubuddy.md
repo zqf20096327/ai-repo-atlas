@@ -41,6 +41,18 @@
 > L23: - **Three control methods.** A vision model can choose and aim each action alone, or hand the aim to a locator mode
 > L49: Jev is TypeSafe's hosted choice model. Any OpenAI-compatible chat endpoint with image input can be the vision model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "H3xept/mubuddy 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-19 5 → 2026-12-20 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c25b6a9ae298` · [字段定义](../../DATASET.md)*

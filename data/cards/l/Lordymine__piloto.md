@@ -41,6 +41,18 @@
 > L7: A Windows agent that sees your screen, understands your request, by voice or text, and gets it done: clicks, keyboar
 > L71: |🧭|**An agent that operates your PC**|Click, drag, type, use shortcuts, open any installed app by name, scroll, foc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lordymine/piloto 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-19 4 → 2026-12-20 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d909ae91c264` · [字段定义](../../DATASET.md)*

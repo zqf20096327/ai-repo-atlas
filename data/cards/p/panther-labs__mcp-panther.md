@@ -45,12 +45,12 @@ Panther 的 Model Context Protocol 服务器，向 MCP 客户端暴露约 40 个
 ```mermaid
 xychart-beta
     title "panther-labs/mcp-panther 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-20 49 → 2026-12-19 50（+1）
+2026-11-21 49 → 2026-12-20 50（+1）
 
 
 ---

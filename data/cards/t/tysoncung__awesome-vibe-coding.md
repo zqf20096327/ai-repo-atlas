@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tysoncung/awesome-vibe-coding 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-16", "2026-12-19"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27]
+    title "tysoncung/awesome-vibe-coding 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-16", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-20 25 → 2026-12-19 27（+2）
+2026-11-21 25 → 2026-12-20 28（+3）
 
 
 ---

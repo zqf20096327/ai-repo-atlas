@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bharinosha/best-ai-stocks 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "bharinosha/best-ai-stocks 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 0 --> 111
-    line [6, 102]
+    line [6, 102, 102]
 ```
 
-2026-12-18 6 → 2026-12-19 102（+96）
+2026-12-18 6 → 2026-12-20 102（+96）
 
 
 ---

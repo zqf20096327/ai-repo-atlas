@@ -40,6 +40,18 @@
 > L14: **pojia（破甲文档）** 是一个公开、完全免费的大模型破甲提示词（Jailbreak Prompt）分享项目，提供开箱即用的提示词与图文使用文档。
 > L56: ## 快速开始
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaobeidawang/pojia 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-19 3 → 2026-12-20 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d5a783aa363d` · [字段定义](../../DATASET.md)*

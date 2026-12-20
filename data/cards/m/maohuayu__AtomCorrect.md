@@ -42,6 +42,18 @@ Python 工具包，用于将大气模式（CMAQ/MCIP/WRF 生态）模拟与站�
 > L39: By default, `compare` scores raw simulation, mean bias correction, linear regression and random forest. Learners sh
 > L189: ## Real-data benchmark · EPA EQUATES
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maohuayu/AtomCorrect 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-19 5 → 2026-12-20 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ad586b31718b` · [字段定义](../../DATASET.md)*

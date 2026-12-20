@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Koukyosyumei/AIJack 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 428 --> 431
-    line [430, 429, 429]
+    title "Koukyosyumei/AIJack 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 428 --> 430
+    line [429, 429]
 ```
 
-2026-11-20 430 → 2026-12-19 429（-1）
+2026-11-21 429 → 2026-12-20 429（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Abitmodels 通过托管的 OpenAI 兼容 chat completions 端点提供消融（a
 
 ```mermaid
 xychart-beta
-    title "rudra-saxena2020/llm-gateway 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
+    title "rudra-saxena2020/llm-gateway 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 6 --> 14
-    line [7, 13]
+    line [7, 13, 13]
 ```
 
-2026-12-18 7 → 2026-12-19 13（+6）
+2026-12-18 7 → 2026-12-20 13（+6）
 
 
 ---

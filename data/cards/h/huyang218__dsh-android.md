@@ -44,13 +44,13 @@ DeepSeek Harness（dsh）的非官方 Android 应用：apk 内嵌 Node 二进制
 
 ```mermaid
 xychart-beta
-    title "huyang218/dsh-android 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-09", "2026-12-19"]
+    title "huyang218/dsh-android 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-19", "2026-12-20"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-20 10 → 2026-12-19 12（+2）
+2026-11-21 10 → 2026-12-20 12（+2）
 
 
 ---

@@ -45,13 +45,13 @@ GoogleCloudPlatform 提供的演示项目（声明非官方支持产品）：构
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/cymbal-air-toolbox-demo 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-29", "2026-12-18", "2026-12-19"]
+    title "GoogleCloudPlatform/cymbal-air-toolbox-demo 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-29", "2026-12-18", "2026-12-20"]
     y-axis "stars" 349 --> 352
-    line [351, 350, 351, 350, 350]
+    line [350, 351, 350, 350]
 ```
 
-2026-11-20 351 → 2026-12-19 350（-1）
+2026-11-21 350 → 2026-12-20 350（+0）
 
 
 ---

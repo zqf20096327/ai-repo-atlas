@@ -2,9 +2,9 @@
 
 ⭐ 303 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hongbo-miao/hongbomiao.com) · [官网](https://www.hongbomiao.com) · 个人维护
 
-**个人研发实验室仓库：以统一架构实践多种技术栈**
+**个人研发实验室：跨 Web/移动/API/云原生的技术栈试验场**
 
-作者的个人研发与知识分享仓库，以一张整体架构图串联 Web、iOS/Android、桌面、多语言 API 服务器（Rust/Go/Python/Node.js）、云原生、监控与数据处理等多条技术线。LLM 相关部分以组件形式出现：iOS 端 MLX 微调与推理框架、ASR/TTS 框架，Rust 端 LLM 应用框架与 OpenAI API 库，Python 端 LLM agent 框架、嵌入模型与向量数据库。README 主要为技术栈清单，未见安装步骤说明；作者自述架构复杂并提示需理解权衡。
+一个个人维护的研发实验室仓库，以架构图与技术栈清单形式展示其覆盖的工程实践：Web（React/Vite）、iOS（SwiftUI、Core ML/MLX 推理框架）、Rust/Go/Python/Node 四套 API 服务、Kubernetes 云原生部署、Grafana/Prometheus 可观测性体系与数据处理管道。AI 相关内容以集成 LLM 应用框架（Rig、PydanticAI）与端侧推理框架（WhisperKit、MLX Swift LM）为主，README 未提供分步安装文档。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 多语言 API 服务器技术栈（Rust axum、Go Gin、Python FastAPI、Node.js Express）
-- iOS 端集成 MLX/WhisperKit/Core ML 系列本地模型运行框架
-- 云原生与可观测性组件清单（Kubernetes、Grafana 全家桶、OpenTelemetry）
-- 架构图展示仓库整体结构
+- 覆盖 Web、iOS、Android、Qt 桌面与四语言 API 服务的技术栈组合
+- 集成 LLM 应用框架 Rig 与 PydanticAI，端侧 ASR/TTS/T2I 推理框架（WhisperKit、MLX、Core ML）
+- Kubernetes 云原生栈（RKE2/K3s、Cilium、Karpenter、NVIDIA GPU Operator）与 Grafana/Prometheus 可观测性体系
+- 以架构图说明仓库整体结构并提示其复杂度与权衡
 
 ## 适用场景
 
-- 参考多技术栈在同一仓库中的组合与集成方式
-- 了解本地端侧模型（MLX/Core ML）相关框架选型
-- 参考 Kubernetes 与监控/数据管道组件的搭配
+- 参考多语言 API 服务的工程组织方式（GraphQL、gRPC、认证、限流）
+- 了解 Kubernetes 上部署与监控（GPU Operator、autoscaler、日志/追踪）的组件搭配
+- 查看 iOS 端侧模型推理（ASR/TTS/文生图）框架选型
 
 ## 场景标签
 
- · 领域:软件工程/技术实验
+ · 领域:软件工程/研发实验室
 
 ## 证据(README 行号)
 
 > L36: A personal research and development (R&D) lab that facilitates the sharing of knowledge.
-> L40: The diagram illustrates the repository's architecture, which is considered overly complex. It is essential to thoro
+> L120: - **Rig** - Large language model (LLM) application framework
 > L175: - **PydanticAI** - Large language model (LLM) agent framework
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hongbo-miao/hongbomiao.com 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-28", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-19"]
+    title "hongbo-miao/hongbomiao.com 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-20"]
     y-axis "stars" 298 --> 304
-    line [300, 299, 300, 301, 302, 303, 303]
+    line [299, 300, 301, 302, 303, 303]
 ```
 
-2026-11-20 300 → 2026-12-19 303（+3）
+2026-11-21 299 → 2026-12-20 303（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8dfb2f474b07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `1ec44e6c25d1` · [字段定义](../../DATASET.md)*

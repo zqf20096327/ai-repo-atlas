@@ -46,12 +46,12 @@ DeepMind 维护的 agentic ecology 项目：为 agentic 开发平台（如 Googl
 ```mermaid
 xychart-beta
     title "google-deepmind/agentic_ecology 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-09", "2026-12-12", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-12", "2026-12-20"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-20 13 → 2026-12-19 15（+2）
+2026-11-21 13 → 2026-12-20 15（+2）
 
 
 ---

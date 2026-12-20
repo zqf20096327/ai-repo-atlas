@@ -45,12 +45,12 @@ Rust 编写的本地 CLI（九 crate 工作区），在 Claude Code、Codex、Cu
 ```mermaid
 xychart-beta
     title "007M7/Sego-Agent 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-20 22 → 2026-12-19 22（+0）
+2026-11-21 22 → 2026-12-20 22（+0）
 
 
 ---

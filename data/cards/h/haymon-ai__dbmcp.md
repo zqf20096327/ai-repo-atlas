@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/haymon-ai/dbmcp) · [官网](https://dbmcp.haymon.ai) · 组织维护
 
-**给 AI 客户端提供脱敏 SQL 数据库访问的 MCP 服务器**
+**隐私优先的 SQL 数据库 MCP 服务器，向 AI 客户端脱敏查询结果**
 
-面向 SQL 数据库的 MCP 服务器：在服务器内部对查询结果中的邮箱、电话、银行卡号、身份证号、API key 等敏感值做脱敏替换，AI 客户端只见占位 token，且相同值映射到相同 token 以保留计数、分组与 join 能力。内置 51 种数据类型检测（含校验位验证），支持列级规则跟随别名/视图/CTE/join 等路径，默认只读，结果标记为不可信数据以降低提示注入风险。支持 MySQL、MariaDB、PostgreSQL、SQLite 与 stdio/HTTP 两种传输，面向需让 AI 助手查询数据库的开发者与企业。
+一个 MCP 服务器，位于 SQL 数据库与 AI 客户端之间：默认对查询结果中的邮箱、电话、银行卡号、证件号、API 密钥等 51 种模式数据进行替换脱敏，可用本地模型补充人名/地名识别，并支持按列名设置跟随数据流动的改写规则。支持 MySQL、MariaDB、PostgreSQL、SQLite 四种后端，提供 schema 发现、read/write/explain 工具，默认只读，支持 stdio 与 HTTP 传输、SSH 隧道、多数据源与分层配置。通过安装脚本、npm、Docker、Cargo 分发，提供 Claude Code/Codex 插件。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 默认在服务器端脱敏敏感值，键控 token 保持等值等价
-- 51 种内置数据类型检测，可选本地模型补充人名/地名
-- 默认只读模式，AST 级 SQL 校验、多语句与危险函数拦截
-- 支持 SSH 隧道、多数据源单进程服务与分层配置
+- 默认脱敏 51 种内置数据类型，keyed token 保持等值可聚合/连接
+- 列规则跟随数据：别名、视图、CTE、join、union 中均改写
+- 默认只读，AST 级 SQL 校验、单语句限制、危险函数拦截
+- stdio 与 HTTP 双传输，SSH 隧道与多数据源单进程服务
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 AI 客户端安全查询生产数据库
-- 需要满足 GDPR/DLP 要求的数据脱敏访问
-- 通过 SSH 堡垒机远程连接数据库供 AI 分析
+- 让 Claude Code/Cursor 等 AI 客户端安全查询生产数据库
+- GDPR/DLP 场景下防止敏感数据进入 AI 上下文
+- 通过 MCP 为助手提供带脱敏的数据库只读访问
 
 ## 场景标签
 
-`数据分析` `网络安全` · 领域:效率与自动化
+ · 领域:数据库工具/LLM 基础设施
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "haymon-ai/dbmcp 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-09", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-20 33 → 2026-12-19 34（+1）
+2026-11-21 33 → 2026-12-20 34（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c4918659583f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `231139440524` · [字段定义](../../DATASET.md)*

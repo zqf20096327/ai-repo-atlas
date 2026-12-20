@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "edilsonvilarinho/usage-monitor 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 19 --> 23
-    line [20, 22, 22]
+    title "edilsonvilarinho/usage-monitor 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-20 20 → 2026-12-19 22（+2）
+2026-11-21 22 → 2026-12-20 22（+0）
 
 
 ---

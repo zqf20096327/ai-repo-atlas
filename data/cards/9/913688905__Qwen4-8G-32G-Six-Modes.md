@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/913688905/Qwen4-8G-32G-Six-Modes) · 个人维护 · 中文 README
 
-**低显存笔电部署 Qwen4-35B-A3B 的六套实测配置包**
+**RTX 50 系 8GB 显卡本地部署 Qwen4 的六模式脚本与复现指南**
 
-为 RTX 5060 Laptop 8GB + 32GB DDR5 机器提供的 Qwen4-35B-A3B（MoE）部署配置集合，含 Strata 与 Basalt 两个推理引擎的六套（加一档 512K）模式 profile，覆盖日常多任务、极限速度、1M 上下文与 4-bit 对话场景。附 PowerShell/Python 模式切换器（启动前检查空闲内存）、评测脚本、题库与实测 JSON 数据。数字来自单一测试平台，README 声明仅为复现目标，Basalt 模式仅限 RTX 50 系列。
+围绕 Qwen4-35B-A3B 模型的本地部署方案，按用途提供六种模式：Strata/Basalt 两引擎各有标准与极限档、人类问答模式及桌宠小千模式，覆盖量化格式（IQ3/NVFP4/IQ4_XS）与 4K 至 512K 上下文配置。提供离线复现脚本，可在不加载模型的情况下核对 106 个文件并重算视频中的数值。面向使用 RTX 50 系笔记本显卡与 32GB 内存的 Windows 用户，模型、第三方引擎与角色素材需另备。
 
 ## 筛选速览
 
@@ -14,46 +14,45 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6+1 套模式 profile 一键切换，含启动前空闲 RAM/VRAM 预警
-- Strata 引擎兼容 RTX 20–50，Basalt（NVFP4）仅限 Blackwell sm_120+
-- 附 30 题硬核题库、1M 上下文探针等评测脚本与原始跑分数据
-- 含零依赖 Python MCP Server 与面向 AI Agent 的 AGENTS.md 协议
+- 六种模式按用途划分量化与上下文配置（IQ3/NVFP4/IQ4_XS，4K–512K）
+- 离线复现脚本可不加载模型核对文件并重算基准数值
+- 桌宠小千模式支持接入外部桌宠或使用内置窗口
+- 新旧版本并存，旧版脚本保留原路径
 
 ## 适用场景
 
-- 在 8GB 显存笔电上本地运行 Qwen4-35B-A3B
-- 按任务场景（多任务/长文/对话）切换不同量化与上下文配置
-- 复现或在自己的硬件上重新调参并回传跑分数据
-- 通过 MCP Server 让 AI Agent 调用本地模型
+- 在 8GB 显存的 RTX 5060 笔记本上运行 Qwen4 本地推理服务
+- 按复现指南核对视频中的性能数值
+- 配置桌宠形式本地对话应用
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`模型评测` `模型量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L22: This repo ships six tested deployment profiles for serving **Qwen4-35B-A3B** (MoE, 35B total / ~3B active) on an **
-> L31: Everything is reproducible: `REPRODUCE.md` covers model acquisition, exact CLI flags, and the benchmark harness. Pr
-> L149: ## 🚀 快速上手（切换器 & 路径配置）
+> L1: # Qwen4 本地六模式 · Strata 与 Basalt
+> L21: |① Strata 标准|边用桌面边推理|IQ3|128K / 512K|
+> L28: 验证机为 Windows x64、RTX 5060 Laptop 8 GB 和 32 GB 内存。其他显卡请先确认引擎兼容性和可用资源。非 50 系可以先看 Strata。模型、第三方引擎和角色素材需另备。小千可接入自己的桌宠，也
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "913688905/Qwen4-8G-32G-Six-Modes 星数(近 9 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 11 --> 54
-    line [14, 23, 29, 30, 31, 42, 43, 46, 51]
+    title "913688905/Qwen4-8G-32G-Six-Modes 星数(近 10 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 11 --> 56
+    line [14, 23, 29, 30, 31, 42, 43, 46, 51, 53]
 ```
 
-2026-12-10 14 → 2026-12-19 51（+37）
+2026-12-10 14 → 2026-12-20 53（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a06df50e340b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `51b8a06069da` · [字段定义](../../DATASET.md)*

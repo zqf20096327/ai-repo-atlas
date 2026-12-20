@@ -2,9 +2,9 @@
 
 ⭐ 231 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AryaBandhu/jiwa) · [官网](https://www.instagram.com/aru_code/) · 个人维护
 
-**Windows/Mac 上的免手操作语音桌面助手，说「Hey Jiwa」即可执行任务**
+**Windows/Mac 语音桌面助手：说出指令即看屏操作**
 
-基于 Electron 的桌面语音助手，用户以印地语、英语或 Hinglish 唤醒并下达指令，助手读取屏幕内容后定位按钮、链接或输入框并模拟点击、输入、滚动、截图、窗口管理等操作。支持免确认自动执行，也可在 Approvals 模式下逐项审批。AI 连接需自备 API key，优先推荐 Gemini Live，也可用 OpenAI、OpenRouter 等。Windows/Mac 提供安装包，可从源码构建（需 Node.js 22.13+）。
+面向普通用户的免手操作桌面语音助手，支持印地语、英语与 Hinglish 唤醒（"Hey Jiwa"，Windows 端本地语音识别唤醒）。它读取屏幕内容定位按钮、链接与搜索框，按名称点击控件、开关应用、排列窗口、执行最多 8 步顺序任务，并可截图、发邮件草稿。依赖用户自备的 AI API key（Gemini Live、OpenAI、OpenRouter 等）。Windows 提供安装包与便携版，macOS 提供 Apple Silicon dmg；Windows 构建未签名、Mac 未公证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持印地语、英语与 Hinglish 语音指令
-- 读取屏幕内容并按名称定位控件后模拟点击与输入
-- 支持 Gemini Live、OpenAI、OpenRouter 等多种 AI 提供商
-- 「Hey Jiwa」唤醒词由 Windows 语音识别本地识别
+- 屏幕感知点击：按名称定位控件并在目标移动后重新查找
+- 支持 Hindi/English/Hinglish 指令与后续追问（"thoda aur"）
+- 最多 8 步顺序任务、2-4 窗口布局与任务队列
+- API key 加密存于本地，桌面上下文共享默认关闭
 
 ## 适用场景
 
-- 双手忙碌时用语音打开应用、输入笔记、滚动页面
-- 用 Hinglish 指令搜索并播放 YouTube 音乐
-- 语音截屏并附到 Gmail 草稿后发送
+- 双手不便时语音操控电脑开关应用和打字
+- 用 Hinglish 口语指令搜索 YouTube 并播放音乐
+- 语音截图并附到 Gmail 草稿中发送
+- 语音排列多窗口工作区并执行连续步骤
 
 ## 场景标签
 
@@ -38,20 +39,20 @@
 ## 证据(README 行号)
 
 > L7: Control your desktop in **Hindi, English or Hinglish**. Ask Jiwa to open an app, type a note or scroll through a pag
-> L48: 2. **Connect an AI.** Go to **Connections → Add API key**. Jiwa works best with **Gemini Live**: get a key from Goo
+> L65: 2. **Connect an AI.** Go to **Connections → Add API key**. Jiwa works best with **Gemini Live**: get a key from Goo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AryaBandhu/jiwa 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 0 --> 151
-    line [10, 139]
+    title "AryaBandhu/jiwa 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 0 --> 253
+    line [10, 139, 231]
 ```
 
-2026-12-18 10 → 2026-12-19 139（+129）
+2026-12-18 10 → 2026-12-20 231（+221）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4aa8b42edb61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4b023ac7b284` · [字段定义](../../DATASET.md)*

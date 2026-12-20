@@ -2,9 +2,9 @@
 
 ⭐ 100 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
-**面向 LLM Agent 的 Rust 统一 Whisper 语音识别编排栈**
+**面向 agent 的 Rust ASR 编排栈：统一接口调用多 Whisper 后端**
 
-单一 Rust 二进制的 ASR 编排栈：内置纯 Rust 进程内 Whisper 引擎（无 FFI/Python/子进程），通过贝叶斯自适应路由在 whisper.cpp、insanely-fast-whisper 与内置引擎间选择后端，默认使用 Rust 原生 Sortformer 做说话人分离。所有 robot 模式命令输出带 schema 版本的 NDJSON 流式事件与 13 种 FW-* 结构化错误码，运行历史持久化到 SQLite 并支持 JSONL 回放。面向需要机器可读输出的 LLM agent 场景，也提供浏览器 WebAssembly 转录页面。
+单一 Rust 二进制，将 whisper.cpp、insanely-fast-whisper、whisper-diarization 等 Whisper 后端封装在统一的 agent-first 接口之后，并自带纯 Rust 进程内 Whisper 引擎与 Sortformer 说话人分离模型。robot 模式按 v1.1.0 schema 输出 NDJSON 流式事件，auto 后端走贝叶斯路由（Beta 后验 + 损失矩阵），每次转写持久化到 SQLite，支持协作取消与 JSONL 重放。面向需要结构化、流式、机器可读输出的 LLM agent 与自动化流水线；CPU 为主，macOS 自动启用 Metal。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 进程内 Whisper 引擎，ggml 模型解析与 DTW 词级时间戳
-- 自适应贝叶斯后端路由（Beta 后验 + 损失矩阵 + 确定性回退）
-- NDJSON 流式事件（schema v1.1.0）与 13 种结构化错误码
-- SQLite 运行历史、JSONL 回放包与协作式取消
+- 进程内纯 Rust Whisper 引擎（FrankenTorch CPU 内核，无 FFI/Python/子进程）
+- 贝叶斯自适应后端路由：显式损失矩阵与 Beta 后验校准
+- 实时 NDJSON 流式输出（schema v1.1.0）与 13 个 FW-* 结构化错误码
+- SQLite 运行历史、JSONL 重放包与协作式取消
 
 ## 适用场景
 
-- 让 LLM agent 通过 robot 模式调用结构化转录服务
-- 会议录音转录并同时做说话人分离
-- 浏览器内本地运行的 WASM 转录与说话人标注
+- 让 LLM agent 通过结构化 JSON 流式接口调用语音转写
+- 会议录音转写并做最多四路说话人分离
+- 替代脚本编排多个 Whisper 后端的碎片化流水线
+- 浏览器本地 WASM 转写与说话人标注
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 
 ## 证据(README 行号)
 
-> L104: - **A real in-process Whisper engine, in pure Rust.** ggml model parsing, log-mel frontend, encoder/decoder transf
+> L3:  franken_whisper — agent-first Rust ASR orchestration stack
+> L102: `franken_whisper` is a single Rust binary that wraps every major Whisper backend behind a unified, agent-first int
 > L107: - **Real-time NDJSON streaming.** Every pipeline stage emits sequenced, timestamped events on stable schema `v1.1.
 
 ## 星数曲线
@@ -45,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/franken_whisper 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-09", "2026-12-16", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-16", "2026-12-20"]
     y-axis "stars" 97 --> 101
     line [98, 99, 100, 100]
 ```
 
-2026-11-20 98 → 2026-12-19 100（+2）
+2026-11-21 98 → 2026-12-20 100（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a74924831071` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `0caf69630d77` · [字段定义](../../DATASET.md)*

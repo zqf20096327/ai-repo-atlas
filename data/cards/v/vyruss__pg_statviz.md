@@ -41,6 +41,18 @@
 > L13: Optionally, an AI analysis mode can produce per-module HTML reports
 > L271: `pg_statviz` can optionally generate AI-powered analysis of each chart, producing
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vyruss/pg_statviz 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 111 --> 115
+    line [112, 114]
+```
+
+2026-12-19 112 → 2026-12-20 114（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9637ccc4cf4d` · [字段定义](../../DATASET.md)*

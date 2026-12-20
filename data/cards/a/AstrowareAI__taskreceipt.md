@@ -41,6 +41,18 @@
 > L33: - It reads `~/.claude/projects` (plus `$CLAUDE_CONFIG_DIR/projects`) and `~/.codex/sessions`. Python 3.9+.
 > L51: - Claude Code's own cost counter can show a higher figure: it can carry a running total over from before a chat sta
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AstrowareAI/taskreceipt 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-19 6 → 2026-12-20 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `433f90c72562` · [字段定义](../../DATASET.md)*

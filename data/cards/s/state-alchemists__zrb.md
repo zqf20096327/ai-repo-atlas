@@ -46,12 +46,12 @@ Zrb 是以 Python 编写的终端编码 agent 与任务运行器：`zrb llm chat
 ```mermaid
 xychart-beta
     title "state-alchemists/zrb 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-20 19 → 2026-12-19 19（+0）
+2026-11-21 19 → 2026-12-20 19（+0）
 
 
 ---

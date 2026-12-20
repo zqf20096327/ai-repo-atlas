@@ -42,6 +42,18 @@
 > L20: - **Memory is plain Markdown in your folder.** It lives in a folder you own (a new one, or your existing Obsidian v
 > L21: - **Your data stays on your computer.** Chats, indexes, memory and usage are stored locally. Only the snippets a co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "willsshan/kaze 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 83 --> 87
+    line [84, 86]
+```
+
+2026-12-19 84 → 2026-12-20 86（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `646bd7bf1ed8` · [字段定义](../../DATASET.md)*

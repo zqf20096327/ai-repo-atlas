@@ -2,9 +2,9 @@
 
 ⭐ 156 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
 
-**给实时音频应用加载运行神经音箱建模的 C++ 库**
+**C++ 库：在实时音频应用中运行 NAM 等神经网络音频模型**
 
-NeuralAudio 是一个 C++ 库，用于在实时音频应用中加载和运行神经网络音频模型，重点支持 Neural Amp Modeler（NAM）的 WaveNet 与 LSTM 架构（A1/A2），以及 RTNeural keras 模型（LSTM、GRU）。提供模型加载器 API、缓冲区上限设置、输入输出电平校准、质量缩放、过采样与元数据读取等接口；不被内部静态实现支持的模型回退到动态实现或 NAM Core/RTNeural。性能依赖使用者自行配置编译优化参数，通过 CMake 从源码构建。面向需要在音频应用中集成 NAM 类模型的开发者。
+面向推理（播放）场景的 C++ 库，读取 NAM WaveNet/LSTM 及 RTNeural keras 模型文件，在实时音频应用中逐样本处理音频并输出模型推理结果。内置针对多种 A1/A2 静态架构的优化实现，不支持的架构回退到动态实现或 NAM Core/RTNeural。提供模型加载器 API、缓冲区上限设置、输入输出电平校准、质量缩放、过采样率调整与元数据读取。通过 CMake 从源码构建，需自行配置优化编译参数。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NeuralAudio 是一个 C++ 库，用于在实时音频应用中加载和运行神
 
 ## 能力要点
 
-- 支持 NAM WaveNet/LSTM（A1/A2）与 RTNeural keras 模型，多级回退加载策略
-- 质量缩放因子可在性能与音质间调整（0.0-1.0）
-- WaveNet 过采样支持外部采样率为模型采样率偶数倍
-- 提供 ModelTest 等性能/精度测试工具（BUILD_UTILS）
+- 支持 NAM WaveNet 与 LSTM（A1/A2）及 RTNeural keras（LSTM/GRU）模型
+- 内置多种优化静态架构实现，不支持的架构动态回退
+- 提供质量缩放（性能与质量权衡）与过采样率支持
+- 模型加载器 API 支持指定内部/NAM Core/RTNeural 实现路径
 
 ## 适用场景
 
-- 在实时音频应用中加载 NAM 吉他音箱模型
-- 按目标 CPU 架构优化神经网络音频模型的运行性能
-- 读取模型元数据与感受野大小做应用层处理
+- 在吉他音频应用中实时加载并播放 NAM 音箱模型
+- 为音频插件或宿主程序集成神经网络模型推理
+- 在树莓派等设备上运行音频网络模型并调优性能
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ NeuralAudio 是一个 C++ 库，用于在实时音频应用中加载和运行神
 ## 证据(README 行号)
 
 > L3: NeuralAudio is a C++ library designed to make it easy to use neural network machine learning models (ie: guitar ampl
-> L13: - Neural Amp Modeler (NAM) WaveNet and LSTM models, A1 and A2 support
+> L7: This library is for inference (playback). If you are interested in optimized NAM *training*, see nam-cpu-trainer.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mikeoliphant/NeuralAudio 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19"]
+    title "mikeoliphant/NeuralAudio 星数(近 8 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-20"]
     y-axis "stars" 150 --> 157
-    line [151, 152, 153, 152, 153, 155, 156]
+    line [151, 152, 153, 152, 153, 155, 156, 156]
 ```
 
-2026-11-20 151 → 2026-12-19 156（+5）
+2026-11-21 151 → 2026-12-20 156（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c242d9a7015f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `164beb3a7154` · [字段定义](../../DATASET.md)*

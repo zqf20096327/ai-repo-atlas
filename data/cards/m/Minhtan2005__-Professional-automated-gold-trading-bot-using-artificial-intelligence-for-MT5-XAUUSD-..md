@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Minhtan2005/-Professional-automated-gold-trading-bot-using-artificial-intelligence-for-MT5-XAUUSD-. 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-06", "2026-12-10", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-06", "2026-12-10", "2026-12-20"]
     y-axis "stars" 27 --> 30
     line [28, 29, 28, 28]
 ```
 
-2026-11-20 28 → 2026-12-19 28（+0）
+2026-11-21 28 → 2026-12-20 28（+0）
 
 
 ---

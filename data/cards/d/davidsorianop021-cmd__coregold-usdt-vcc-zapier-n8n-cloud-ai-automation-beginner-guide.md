@@ -40,6 +40,18 @@
 > L2: Zapier and n8n Cloud now let beginners connect multiple AI models inside 24/7 automated workflows—here is the step-b
 > L10: When a workflow runs automatically while you sleep, a tiny setup typo—like triggering an AI node on every row of a 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-19 7 → 2026-12-20 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `84772054cc2e` · [字段定义](../../DATASET.md)*

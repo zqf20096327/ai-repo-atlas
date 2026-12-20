@@ -41,6 +41,18 @@
 > L25: > **一句话定位**：只需丢入本地电影或剧集视频（可选字幕），即可在 Antigravity 内全自动完成**字幕同步体检与帧率漂移校准 → 剧情深度解析 → 爆款标题/封面包装前置 → 解说文案创作 → 多分片精准打点 → 渲
 > L30: - **🧠 固定 Gemini 4 全链路路由（默认排除 Claude / Carbon）**：原生使用 Antigravity Gemini 4 系列模型与内置 `search_web`，视觉质检由 `slice-verify`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CaiJichang212/film-tv-narration 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a8495d70c416` · [字段定义](../../DATASET.md)*

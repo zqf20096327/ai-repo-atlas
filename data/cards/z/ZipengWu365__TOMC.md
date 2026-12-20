@@ -2,9 +2,9 @@
 
 ⭐ 265 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**为 MCP AI 编码客户端提供上下文压缩与任务记忆的服务器**
+**为 MCP 客户端提供 CPU 上下文压缩与任务记忆的服务器**
 
-以 MCP server 形式运行的任务记忆与上下文压缩工具：从用户提供的项目历史中提取已变更事实的最新值并附出处行，提供 prepare_context 与 recall_memory 等接口；笔记以 SQLite 存于本机，可离线复现评测（make reproduce）。通过 Claude Code 插件市场、Codex 安装包或源码方式接入任意 MCP 客户端。限制：不缩小客户端自身正在进行的会话，约 10K token 以下历史收益有限，匹配基于词语而非语义。论文尚未公开，Cursor/TRAE/WorkBuddy 等客户端未在真机核验。
+TOMC Memory 是一个面向 Codex、Claude Code、Cursor、TRAE、WorkBuddy 等 MCP 客户端的上下文压缩与任务记忆工具。核心机制是对用户交给它的历史对话做基于词匹配的压缩，保留变化事实的最新值并附来源行，存档写入本地 ~/.tomc/memory.sqlite3。它不压缩助手当前会话，短历史收益有限，改写型更新可能漏检。通过 Claude Code 插件市场、Codex 安装包或源码部署为 MCP 服务器，提供 Python API（prepare_context）与 tomc CLI（doctor/try/erase-all）。作者自述为 v0.3.1 research preview，论文未公开。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 任务导向的上下文压缩：保留变更事实的最新值并附来源行
-- 任务记忆以 SQLite 存于本机（~/.tomc/memory.sqlite3），支持逐条或全量删除
-- 离线自评测可复现（make reproduce），证据页列出样本量与负结果
-- 支持 Claude Code/Codex 插件安装及任意 MCP 客户端源码接入
+- prepare_context 压缩历史并保留变化事实的最新值及来源行
+- remember_memory/forget_memory 本地任务记忆（SQLite 存储，支持一键清除）
+- 提供 Claude Code 插件、Codex 安装包与任意 MCP 客户端的通用部署路径
+- 附带离线自检基准与 make reproduce 复现入口
 
 ## 适用场景
 
-- 在 Codex/Claude Code 中免去向新会话重复解释项目背景
-- 长项目历史中只取关键决策的最新版本送入模型
-- 跨客户端迁移并保留已保存的任务笔记
+- 长历史项目对话交接给编码助手时压缩输入并保留最新决策
+- 在 Codex 与 Claude Code 之间切换时延续已保存的项目笔记
+- 离线复现压缩效果的基准测试
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L5: ZipengWu365/TOMC MCP server
 > L23: 1. **It does not shrink the chat your assistant is already having.** Claude Code and Codex manage their own chat. T
-> L70: prepared = prepare_context(history, task)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ZipengWu365/TOMC 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-05", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
     y-axis "stars" 263 --> 266
     line [264, 265, 265]
 ```
 
-2026-11-20 264 → 2026-12-19 265（+1）
+2026-11-21 264 → 2026-12-20 265（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1df1e7a55c5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2cb2b1c776fe` · [字段定义](../../DATASET.md)*

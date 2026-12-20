@@ -45,13 +45,13 @@ TimeDistill 的官方代码实现（KDD'26，arXiv:2502.15016）。它是一个�
 
 ```mermaid
 xychart-beta
-    title "LingFengGold/TimeDistill 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "LingFengGold/TimeDistill 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-20 39 → 2026-12-19 40（+1）
+2026-11-21 40 → 2026-12-20 40（+0）
 
 
 ---

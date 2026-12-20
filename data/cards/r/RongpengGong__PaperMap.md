@@ -41,6 +41,18 @@
 > L3: **本地文献库、PDF 阅读器和研究写作工具，适用于 macOS 和 Windows。** 在 PaperMap 里，你可以从一篇新论文开始，把值得引用的原句和图表留在研究问题下。几个月后写稿，仍能从一句话回到当时读过的那一页。
 > L168: - **模型与费用。** 可连接支持的 ChatGPT、Claude、Antigravity 订阅，或使用 DeepSeek、OpenAI、Anthropic 等 API 和兼容端点。使用远程模型或翻译服务时，相关文本或图片会发
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RongpengGong/PaperMap 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-19 5 → 2026-12-20 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f0523dd8528e` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ hostside 在用户自管的 Linux 宿主机上为每个 agent 分配独立 Firec
 ```mermaid
 xychart-beta
     title "storkme/hostside 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-19"]
+    x-axis ["2026-12-10", "2026-12-20"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-10 11 → 2026-12-19 11（+0）
+2026-12-10 11 → 2026-12-20 11（+0）
 
 
 ---

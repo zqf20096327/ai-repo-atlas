@@ -46,12 +46,12 @@ Stanford/Johns Hopkins 提出的 SRT-H（基于语言条件模仿学习的自主
 ```mermaid
 xychart-beta
     title "lucidrains/SRT-H 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-20 30 → 2026-12-19 30（+0）
+2026-11-21 30 → 2026-12-20 30（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stefanoamorelli/fred-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-14", "2026-12-19"]
-    y-axis "stars" 133 --> 137
-    line [134, 135, 136, 136]
+    title "stefanoamorelli/fred-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
+    y-axis "stars" 134 --> 137
+    line [135, 136, 136]
 ```
 
-2026-11-20 134 → 2026-12-19 136（+2）
+2026-11-21 135 → 2026-12-20 136（+1）
 
 
 ---

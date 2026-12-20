@@ -42,6 +42,18 @@ CAedit 是面向 macOS 与 Windows 的自动视频剪辑与素材整理应用，
 > L13: **CAedit v2.1** runs a local AI pipeline (ASR, ForcedAligner, VLM, OCR, ASMR) to analyze raw footage on your machin
 > L19: - **Automated Footage Filtering & CapCut Export:** Analyzes video clips locally, cuts dead air, structures the edit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vuachuotpro/CAedit 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `039104aee3f8` · [字段定义](../../DATASET.md)*

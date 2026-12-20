@@ -45,12 +45,12 @@ Arm 教育团队维护的实践社区（Community of Practice），收录来自 
 ```mermaid
 xychart-beta
     title "arm-education/Arm-Developer-Labs 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-10", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-20 45 → 2026-12-19 46（+1）
+2026-11-21 45 → 2026-12-20 46（+1）
 
 
 ---

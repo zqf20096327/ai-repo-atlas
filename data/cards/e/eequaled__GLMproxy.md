@@ -44,13 +44,13 @@ Node.js 编写的本地 API 代理，连接 AutoClaw 后端与 OpenAI/Anthropic 
 
 ```mermaid
 xychart-beta
-    title "eequaled/GLMproxy 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-30", "2026-12-09", "2026-12-19"]
-    y-axis "stars" 35 --> 39
-    line [38, 37, 36, 37, 37]
+    title "eequaled/GLMproxy 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-30", "2026-12-09", "2026-12-20"]
+    y-axis "stars" 35 --> 38
+    line [37, 36, 37, 37]
 ```
 
-2026-11-20 38 → 2026-12-19 37（-1）
+2026-11-21 37 → 2026-12-20 37（+0）
 
 
 ---

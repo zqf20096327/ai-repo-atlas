@@ -41,6 +41,18 @@
 > L21: Margin runs on **your own API keys**: DeepSeek for the AI and, if you want to talk to it, Deepgram for speech. Ther
 > L27: Press Ctrl Alt L and talk. Margin answers while you work, points at things on your screen, and uses your PC for you
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lotfi-2007/margin 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-19 5 → 2026-12-20 10（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0589176d4a96` · [字段定义](../../DATASET.md)*

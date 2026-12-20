@@ -44,13 +44,13 @@ Python + CustomTkinter 构建的桌面个人 AI 助手，灵感来自钢铁侠�
 
 ```mermaid
 xychart-beta
-    title "RootDeveloperDS/J.A.R.V.I.S. 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "RootDeveloperDS/J.A.R.V.I.S. 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-20 12 → 2026-12-19 13（+1）
+2026-11-21 12 → 2026-12-20 13（+1）
 
 
 ---

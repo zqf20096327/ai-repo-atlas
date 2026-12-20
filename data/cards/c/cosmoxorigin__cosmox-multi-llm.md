@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cosmoxorigin/cosmox-multi-llm 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
 ```
 
-2026-12-18 9 → 2026-12-19 9（+0）
+2026-12-18 9 → 2026-12-20 10（+1）
 
 
 ---

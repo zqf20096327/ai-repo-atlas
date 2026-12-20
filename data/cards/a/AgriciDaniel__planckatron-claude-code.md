@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/planckatron-claude-code 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-09", "2026-12-13", "2026-12-19"]
+    title "AgriciDaniel/planckatron-claude-code 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-20"]
     y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36]
+    line [33, 34, 35, 36, 36]
 ```
 
-2026-11-20 33 → 2026-12-19 36（+3）
+2026-11-21 33 → 2026-12-20 36（+3）
 
 
 ---

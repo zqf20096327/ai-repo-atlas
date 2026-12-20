@@ -45,13 +45,13 @@ PlaceBench 是一个评测数据集与结果发布：围绕 121 个城市的 150
 
 ```mermaid
 xychart-beta
-    title "voygr-tech/placebench 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-19"]
+    title "voygr-tech/placebench 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-19", "2026-12-20"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-19 4（+1）
+2026-11-26 3 → 2026-12-20 4（+1）
 
 
 ---

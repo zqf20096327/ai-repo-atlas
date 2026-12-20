@@ -45,13 +45,13 @@ Dux Shell（原 DankMaterialShell）的状态栏插件，从本机读取 50+ AI 
 
 ```mermaid
 xychart-beta
-    title "bernardopg/AiOverviewControl 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-17", "2026-12-19"]
+    title "bernardopg/AiOverviewControl 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-12-17", "2026-12-19", "2026-12-20"]
     y-axis "stars" 36 --> 42
-    line [37, 39, 40, 41]
+    line [37, 39, 40, 41, 41]
 ```
 
-2026-11-20 37 → 2026-12-19 41（+4）
+2026-11-21 37 → 2026-12-20 41（+4）
 
 
 ---

@@ -42,6 +42,18 @@
 > L42: - **Windows** (CST's COM interface lives on Windows)
 > L7: It works with any MCP-capable AI client (Claude Code, Cursor, Qoder, Codex, …); Claude Code plugin manifests and hoo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "valenZW/cst-sim-agent 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-19 11 → 2026-12-20 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ddc1c9d2bf6c` · [字段定义](../../DATASET.md)*

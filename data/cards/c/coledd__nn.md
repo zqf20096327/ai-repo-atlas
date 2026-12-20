@@ -2,9 +2,9 @@
 
 ⭐ 38 · C · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/coledd/nn) · 组织维护
 
-**面向单片机与嵌入式系统的轻量神经网络 C 库**
+**给嵌入式/单片机开发者用的轻量 C 神经网络库**
 
-以 C 语言实现的轻量神经网络库，核心 `nn.[ch]` 可直接并入嵌入式工程，无需携带仓库其他文件。仓库另含模型工具（剪枝、8-bit 量化/反量化、格式导入导出、模型摘要）与八个自包含示例：手写数字识别、手势识别、跌倒检测、唤醒词检测、图像分类、血细胞目标检测、工业预测性维护等，每个示例带独立 Makefile 与以技术论文形式撰写的说明文档。桌面端训练，库与特征提取代码可部署到固件端运行。
+面向微控制器与嵌入式系统的轻量级神经网络库，核心为可直接放入工程的 nn.[ch]，附模型工具（剪枝、量化/反量化、格式导入导出、summary）与 CSV/WAV/图像等数据处理工具。仓库含 8 个自包含示例（Makefile 各自独立），覆盖手写数字识别、手势/跌倒识别、唤醒词检测、图像分类、血细胞检测、电机故障预测，其中跌倒检测与预测性维护示例含可直接在 STM32 上运行的固件，量化后 8-bit 模型可部署。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 核心 nn.[ch] 可独立拉入嵌入式项目，仅依赖 <math.h> 等
-- 提供剪枝与 8-bit 量化工具减小模型体积
-- 支持 RNN/GRU/LSTM/CNN/全连接等多种架构
-- 八个端到端示例覆盖图像、音频、IMU 时序等输入类型
+- nn.[ch] 单库可直拉入嵌入式工程，无其他文件依赖
+- 模型剪枝、8-bit 量化/反量化、多格式导入导出工具
+- 8 个示例覆盖图像/音频/时序/检测等任务，各带 Makefile
+- 跌倒检测与预测性维护示例提供 STWIN.box（STM32U585）固件，make stm32 交叉编译
 
 ## 适用场景
 
-- 在单片机上运行图像分类或唤醒词检测模型
-- 对加速度计时序流做手势或跌倒事件检测
-- 工业设备振动数据的故障模式识别与预测性维护
+- 在微控制器上运行手写数字/手势/唤醒词等推理模型
+- 对传感器时序数据做跌倒检测或设备故障预警
+- 将浮点模型量化为 8-bit 以缩小体积部署到 MCU
+- 以示例代码学习 CNN/RNN 在嵌入式端的构建与训练流程
 
 ## 场景标签
 
-`推理引擎` `模型量化` `目标检测` · 领域:感知与多模态
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: This is a lightweight neural network library for use in microcontrollers and embedded systems.
 > L15: 1. `nn.[ch]` - The neural net library, which can be pulled directly into your embedded project. Nothing else in thi
-> L39: 12. `examples/character_recognition/` - Recognizes handwritten digits (MNIST), with two training programs sharing t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "coledd/nn 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-20 38 → 2026-12-19 38（+0）
+2026-11-21 38 → 2026-12-20 38（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2d97cc0a5381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c5a50dabd833` · [字段定义](../../DATASET.md)*

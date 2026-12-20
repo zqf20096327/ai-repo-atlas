@@ -46,13 +46,13 @@ Threadsift 是一个可自行部署的阅读库应用：用户贴入保存的链
 
 ```mermaid
 xychart-beta
-    title "KyaniteHQ/threadsift 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-19"]
+    title "KyaniteHQ/threadsift 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-19", "2026-12-20"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-09 4 → 2026-12-19 5（+1）
+2026-12-09 4 → 2026-12-20 5（+1）
 
 
 ---

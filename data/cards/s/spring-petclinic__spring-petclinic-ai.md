@@ -45,13 +45,13 @@ Spring Petclinic 示例应用的一个分叉，集成基于 Spring AI 的聊天�
 
 ```mermaid
 xychart-beta
-    title "spring-petclinic/spring-petclinic-ai 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-16", "2026-12-19"]
+    title "spring-petclinic/spring-petclinic-ai 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-16", "2026-12-19", "2026-12-20"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41]
+    line [39, 40, 41, 41]
 ```
 
-2026-11-20 39 → 2026-12-19 41（+2）
+2026-11-21 39 → 2026-12-20 41（+2）
 
 
 ---

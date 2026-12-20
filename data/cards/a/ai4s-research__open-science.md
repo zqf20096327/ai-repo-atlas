@@ -2,9 +2,9 @@
 
 ⭐ 2,149 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ai4s-research/open-science) · [官网](https://openedscience.com/) · 组织维护 · 中文 README
 
-**给科研人员的本地优先 AI 科研工作台桌面应用**
+**本地优先的桌面 AI 科研工作台，可替代 Claude Science**
 
-基于 Tauri + React 的跨平台桌面应用，将研究全流程（探索、文献综述、实验代码、分析、图表、论文写作）整合进一个可审计的会话工作流。捆绑 OpenCode 运行时作为模型无关后端，通过 agent skills（ai4s-agent 等）串联各研究阶段并产出可溯源的工件；支持 MCP 服务器、ACP 协议、SSH/Slurm/Modal 远程计算提交，以及局域网/手机浏览器远程访问。数据默认留在本地，MIT 许可，提供 macOS/Windows/Linux 桌面构建。
+基于 Tauri + React 的开源桌面应用，面向科研人员，将 agent、笔记本、文件、图表、报告与运行记录整合进一个可审计的本地工作流。内捆绑 OpenCode 运行时，模型可替换；技能包覆盖探索→文献综述→实验→写论文全流程，每阶段产出可检查的工件并保留溯源链接。支持 SSH/Slurm/Modal 远程执行、浏览器控制、无头服务器模式与手机远程访问。数据默认留存本地，不出机器。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- ai4s-agent 元技能串联 explore→survey→experiment→write 四阶段并各自产出工件
-- 模型无关运行时：捆绑 OpenCode sidecar，providers/skills/MCP 服务器可插拔
-- 工件可溯源：图表/报告链接到生成代码、输入与环境
-- token 认证网关使真实桌面 UI 可从局域网或手机浏览器访问
+- 捆绑 OpenCode sidecar，模型无关、providers/skills/MCP 均可插拔
+- 四段式科研 agent 技能链（探索→综述→实验→写论文），每阶段产出真实工件
+- 本地优先：会话、数据、溯源、运行记录均在本地文件夹，默认不出机器
+- 支持 ACP 双向互操作（可运行 Codex/Gemini CLI/Claude Code，也可被 Zed/JetBrains/Neovim 驱动）
 
 ## 适用场景
 
-- 从一个研究方向一键跑通文献综述到论文初稿
-- 在远程 Slurm/A100 机器上复现基准实验并保留溯源记录
-- 用手机浏览器在途中查看完成的图表和分析报告
-- 通过 AI 操作 Chrome 抓取 live web 数据生成图表与 CSV
+- 端到端跑通从选题到论文的科研流程，保留可审计溯源
+- 在 SSH/Slurm 集群或 Modal 上提交并跟踪实验任务
+- 让 agent 通过本机 Chrome 读取实时网页并生成图表与 CSV
+- 在服务器无显示环境下用 osd server 运行同一工作台
 
 ## 场景标签
 
-`工作流自动化` `科研工具` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: **Local-first, model-agnostic AI research workbench for macOS, Windows & Linux.**
-> L55: - **Autonomous research agents** — the bundled `ai4s-agent` chains specialist skills
-> L63: - **Model-agnostic runtime** — the UI talks through `packages/sdk` to a bundled,
+> L49: - **Autonomous research agents** — the bundled `ai4s-agent` chains specialist skills
+> L57: - **Model-agnostic runtime** — the UI talks through `packages/sdk` to a bundled,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ai4s-research/open-science 星数(近 20 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 2104 --> 2173
-    line [2109, 2116, 2118, 2124, 2128, 2136, 2138, 2140, 2142, 2143, 2147, 2150, 2152, 2157, 2162, 2163, 2166, 2168, 2146, 2149]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 2111 --> 2173
+    line [2116, 2118, 2124, 2128, 2136, 2138, 2140, 2142, 2143, 2147, 2150, 2152, 2157, 2162, 2163, 2166, 2168, 2146, 2149, 2149]
 ```
 
-2026-11-20 2,109 → 2026-12-19 2,149（+40）
+2026-11-21 2,116 → 2026-12-20 2,149（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `e4335c08bccc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2119f0786905` · [字段定义](../../DATASET.md)*

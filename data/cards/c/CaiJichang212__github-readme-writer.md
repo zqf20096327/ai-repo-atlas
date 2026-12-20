@@ -40,6 +40,18 @@
 > L26: > **一句话定位**：指向任意本地开源仓库，在 **4 个回合、0–1 次提权审批**内全自动完成**单命令代码事实盘点 + 离线官方 SPDX `LICENSE` 自动填年份/作者 → 中英双语高转化 README 编写 → 
 > L96: |`lint`|本地确定性校验：锚点、`U+FE0F`、相对死链、Mermaid、Badge/版本、双语互链、保留块|`0` 通过 / `1` 缺陷|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CaiJichang212/github-readme-writer 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `68fa7cc0c0ef` · [字段定义](../../DATASET.md)*

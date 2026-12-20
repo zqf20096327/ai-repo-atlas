@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "narender-rk10/MyProctor.ai-AI-BASED-SMART-ONLINE-EXAMINATION-PROCTORING-SYSYTEM 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
     y-axis "stars" 236 --> 239
     line [237, 238, 238]
 ```
 
-2026-11-20 237 → 2026-12-19 238（+1）
+2026-11-21 237 → 2026-12-20 238（+1）
 
 
 ---

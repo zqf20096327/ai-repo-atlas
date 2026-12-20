@@ -44,13 +44,13 @@ NannyML 支持的开源书籍项目，系统讲解机器学习各类指标，覆
 
 ```mermaid
 xychart-beta
-    title "NannyML/The-Little-Book-of-ML-Metrics 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 1013 --> 1016
-    line [1015, 1014, 1014]
+    title "NannyML/The-Little-Book-of-ML-Metrics 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 1013 --> 1015
+    line [1014, 1014]
 ```
 
-2026-11-20 1,015 → 2026-12-19 1,014（-1）
+2026-11-21 1,014 → 2026-12-20 1,014（+0）
 
 
 ---

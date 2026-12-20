@@ -41,6 +41,18 @@
 > L109: |OpenAI 兼容|`http://127.0.0.1:18081/v1`|`/chat/completions`、`/responses`、`/models`|
 > L110: |Anthropic 兼容|`http://127.0.0.1:18081`|`/v1/messages`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DLDX0528/muse-gateway 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 13 --> 21
+    line [14, 20]
+```
+
+2026-12-19 14 → 2026-12-20 20（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `13a834c6a93d` · [字段定义](../../DATASET.md)*

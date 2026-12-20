@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JonImmsWordpressDev/stratawp-seo 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-19"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 40, 40]
+    title "JonImmsWordpressDev/stratawp-seo 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-04", "2026-12-20"]
+    y-axis "stars" 39 --> 42
+    line [40, 41, 40, 40]
 ```
 
-2026-11-20 39 → 2026-12-19 40（+1）
+2026-11-21 40 → 2026-12-20 40（+0）
 
 
 ---

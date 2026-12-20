@@ -2,15 +2,15 @@
 
 ⭐ 114 · TeX · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://en.salamlang.ir) · 组织维护
 
-**支持波斯语/英语关键字、内置 DSL 的通用编程语言**
+**面向开发者、支持英语/波斯语关键字的通用系统编程语言**
 
-Salam 是静态类型的通用与系统编程语言，内嵌页面 DSL（page: 块编译为 HTML/CSS/JS）。提供五个代码生成后端：LLVM、C、native、JavaScript 和字节码 VM/tree-walker 解释器；C 后端需系统 C 工具链，解释器后端无需。语言、标准库与工具链由 Salam 自举实现。通过 shell/PowerShell/cmd 脚本安装，提供伊朗镜像 CDN、VS Code 扩展及 11 个编辑器集成，salam new/init 可生成含 web 界面的桌面项目脚手架。
+Salam 是一门静态类型的通用及系统编程语言，内置可编译为 HTML/CSS/JS 的 page 领域专用语言。编译器用 Salam 自举实现，提供五个生成器：LLVM、C、原生机器码、JavaScript 与字节码 VM 解释器。支持 CLI/HTTP/DSL 项目脚手架，可交叉编译 web、Android、iOS、桌面等多平台。定位波斯语使用者与初学者，提供 VS Code 及 11 种编辑器集成、lint 检查、版本升级命令，并为受限网络提供官方 CDN 镜像下载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Salam 是静态类型的通用与系统编程语言，内嵌页面 DSL（page: �
 
 ## 能力要点
 
-- 五个后端：LLVM/C/native/JavaScript/字节码 VM 解释器
-- page: DSL 编译到 HTML/CSS/JS，支持 web/android/ios/linux/macos/windows 目标
-- 波斯语与英语双语关键字，11 个编辑器的语法高亮集成
-- 自举实现：编译器与标准库由 Salam 自身编写
+- 五种代码生成后端：LLVM/C/原生/JavaScript/字节码 VM
+- 内置 page DSL，一份代码可编译到 web、移动与桌面平台
+- 英语与波斯语双语关键字包，11 种编辑器语法集成
+- 官方 CDN 镜像与 sha256 校验，面向受限网络环境
 
 ## 适用场景
 
-- 波斯语母语者用母语关键字学习编程
-- 同一 page: 代码编译到多个桌面/移动/Web 平台
-- 受限网络环境通过项目自带镜像 CDN 安装升级
+- 用母语（波斯语）编写和学习编程
+- 编译跨平台的桌面与 Web 应用
+- 构建系统级原生可执行程序
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ Salam 是静态类型的通用与系统编程语言，内嵌页面 DSL（page: �
 
 > L5: Salam is a general-purpose and systems programming language designed for efficient software development, featuring a
 > L172: Salam is statically typed and compiled. It has **five generators**, each one
-> L43: - 🧑‍🎓 **Beginner-Friendly**: Salam makes programming approachable for everyone, including students and new develope
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SalamLang/Salam 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20"]
     y-axis "stars" 105 --> 115
     line [106, 107, 106, 107, 108, 110, 111, 112, 113, 114, 114]
 ```
 
-2026-11-20 106 → 2026-12-19 114（+8）
+2026-11-21 106 → 2026-12-20 114（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `24a493e6b581` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4dc4410c0eff` · [字段定义](../../DATASET.md)*

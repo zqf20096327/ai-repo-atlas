@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jessiecca69-dev/coregold-usdt-vcc-spacex-50b-ai-compute-campus-cloud-server-finops-guide 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"]
+    title "jessiecca69-dev/coregold-usdt-vcc-spacex-50b-ai-compute-campus-cloud-server-finops-guide 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
     y-axis "stars" 6 --> 78
-    line [12, 18, 41, 43, 69, 72]
+    line [12, 18, 41, 43, 69, 72, 72]
 ```
 
-2026-12-13 12 → 2026-12-19 72（+60）
+2026-12-13 12 → 2026-12-20 72（+60）
 
 
 ---

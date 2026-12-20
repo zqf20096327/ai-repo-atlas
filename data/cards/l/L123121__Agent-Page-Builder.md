@@ -41,6 +41,18 @@ Vue 3 + TypeScript 前端画布编辑器与 FastAPI 后端组成的低代码页�
 > L46: |拖拽编辑|组件拖入画布，支持移动/缩放/旋转/多选|
 > L55: |AI 生成|对话式页面生成，LLM 自主决策|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "L123121/Agent-Page-Builder 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-12-19 40 → 2026-12-20 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7dd35bebc131` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cerlancism/chatgpt-subtitle-translator 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-14", "2026-12-19"]
-    y-axis "stars" 389 --> 393
-    line [392, 391, 390, 390]
+    title "Cerlancism/chatgpt-subtitle-translator 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
+    y-axis "stars" 389 --> 392
+    line [391, 390, 390]
 ```
 
-2026-11-20 392 → 2026-12-19 390（-2）
+2026-11-21 391 → 2026-12-20 390（-1）
 
 
 ---

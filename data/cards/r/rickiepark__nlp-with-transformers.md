@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "rickiepark/nlp-with-transformers 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    title "rickiepark/nlp-with-transformers 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-19", "2026-12-20"]
     y-axis "stars" 144 --> 147
-    line [145, 146]
+    line [145, 146, 146]
 ```
 
-2026-11-20 145 → 2026-12-19 146（+1）
+2026-11-21 145 → 2026-12-20 146（+1）
 
 
 ---

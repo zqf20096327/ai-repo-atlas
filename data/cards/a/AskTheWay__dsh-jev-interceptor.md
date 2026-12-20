@@ -45,13 +45,13 @@ DeepSeek Harness（dsh）的插件，在每次工具调用前用 Jev 非生成�
 
 ```mermaid
 xychart-beta
-    title "AskTheWay/dsh-jev-interceptor 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-14", "2026-12-16", "2026-12-19"]
+    title "AskTheWay/dsh-jev-interceptor 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-14", "2026-12-16", "2026-12-20"]
     y-axis "stars" 21 --> 37
-    line [34, 35, 36, 22, 22]
+    line [35, 36, 22, 22]
 ```
 
-2026-11-20 34 → 2026-12-19 22（-12）
+2026-11-21 35 → 2026-12-20 22（-13）
 
 
 ---

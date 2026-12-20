@@ -45,12 +45,12 @@ Alex Souza（O Mestre dos Dados）的个人作品集仓库，汇集数据分析�
 ```mermaid
 xychart-beta
     title "aasouzaconsult/portfolio-dados 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-15", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
     y-axis "stars" 82 --> 85
     line [83, 84, 84]
 ```
 
-2026-11-20 83 → 2026-12-19 84（+1）
+2026-11-21 83 → 2026-12-20 84（+1）
 
 
 ---

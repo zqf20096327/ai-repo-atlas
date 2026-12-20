@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SamurAIGPT/muapi-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-20 13 → 2026-12-19 13（+0）
+2026-11-21 13 → 2026-12-20 14（+1）
 
 
 ---

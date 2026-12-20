@@ -41,6 +41,18 @@
 > L5:  Know when any agent finishes, fails, asks a question, or needs approval — without alt-tabbing back to your terminal
 > L64: - **100% local & fail-open** — communicates over a private Unix socket (`0600`), no network ports, no telemetry, ne
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "justAdamoA/agent-status 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-19 4 → 2026-12-20 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c7e985bac6e7` · [字段定义](../../DATASET.md)*

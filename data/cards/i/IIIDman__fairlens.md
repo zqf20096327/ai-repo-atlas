@@ -44,13 +44,13 @@ Python 公平性审计库（Python 3.8+，MIT 许可）：对数据集做分组�
 
 ```mermaid
 xychart-beta
-    title "IIIDman/fairlens 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 24 --> 29
-    line [28, 25, 25]
+    title "IIIDman/fairlens 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-20 28 → 2026-12-19 25（-3）
+2026-11-21 25 → 2026-12-20 25（+0）
 
 
 ---

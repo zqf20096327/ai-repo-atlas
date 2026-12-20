@@ -2,9 +2,9 @@
 
 ⭐ 245 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ccarter01011/traxagent-plugin) · [官网](https://ccarter01011.github.io/traxagent-plugin/) · 个人维护
 
-**给用 AI 的团队提供支出审计与 agent 安全扫描**
+**AI 花费审计与 agent 安全扫描的 MCP 服务器与 CLI**
 
-包含两部分：一是 AI spend，通过 Claude Code 插件及只读 MCP 服务器（traxagent.io/mcp）汇总 Anthropic、OpenAI、Gemini API、Claude Code、Codex、Cursor 等渠道的 AI 支出，按团队/个人聚合，回答自然语言支出问题并给出按实施难度排序的成本削减建议；二是 Agent Security Scan，本地 CLI 扫描 Claude Code、Cursor、Windsurf、Gemini CLI 与 MCP 配置中的密钥泄露、过宽权限等风险，评分并输出 JSON/SARIF。MCP 服务器依赖 TraxAgent 付费计划，免费额度至每月 $100 支出。
+提供两个只读工具：一是 AI 花费审计，聚合 Anthropic、OpenAI、Gemini API、Claude Code、Codex、Cursor 及席位费用，按团队/个人汇总并给出节省建议；二是 Agent Security Scan，本地离线扫描 Claude Code、Cursor、Windsurf、Gemini CLI 与 MCP 配置中的风险访问（如明文密钥、过宽文件系统权限），评分并列出修复项，输出 JSON/SARIF 供 CI 使用。本仓库为 Claude Code 插件，同一 MCP 服务器可用于其他客户端。MCP 服务器在 TraxAgent 付费计划内，免费额度至每月 $100 AI 花费。
 
 ## 筛选速览
 
@@ -20,28 +20,39 @@
 
 ## 能力要点
 
-- 只读 MCP 服务器可接入 Claude、ChatGPT、Cursor、VS Code 及任意 MCP 客户端
-- 本地离线扫描 23 条 agent 安全规则，输出 JSON/SARIF 与 CI 退出码
-- 按团队/个人聚合多厂商 AI 支出并生成节省建议
-- 支持免费上传 CSV 审计与样本数据 demo，无需注册
+- 聚合多家 API 与工具的 AI 花费，按团队/人/模型拆分并给出节省计划
+- 本地离线扫描 7 类 agent 配置，28 项检查，评分与修复建议排序
+- 只读 MCP 服务器，支持 OAuth 接入 Claude/ChatGPT/Cursor/VS Code 等客户端
+- JSON 与 SARIF 输出、CI 退出码、每周规则更新
 
 ## 适用场景
 
-- 回答'各团队上月 AI 花了多少、哪些开销可省'类问题
-- CI 中扫描开发者机器上的 agent 配置是否存在密钥与权限风险
-- 为工程师设置每日/每周/每月 AI 支出上限并提前预警
-- 盘点无主或未审批的 API 密钥与 AI 工具
+- 按团队盘点各 AI 供应商的月度花费并制定降本计划
+- CI 中扫描开发者机器上的 agent 配置以发现密钥泄漏风险
+- 为工程师设置 AI 花费上限并在达到阈值时预警
 
 ## 场景标签
 
-`网络安全` `LLM 可观测性` · 领域:评测与运维
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # TraxAgent: AI spend and agent security for your AI tools
 > L5: **Two open tools for teams that build with AI.** See who spent your AI budget and what to fix, and check your agents
+> L12: |**Covers**|Claude, OpenAI and Gemini APIs, Claude Code, Codex, Cursor, seats|Claude Code, Claude Desktop, Cursor, 
 > L164: **Find the risky access in your AI agents before someone else does.** Developers' Claude Code, Cursor, Windsurf, G
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ccarter01011/traxagent-plugin 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 244 --> 247
+    line [246, 245]
+```
+
+2026-12-19 246 → 2026-12-20 245（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `20886e6bcfed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `df44630e1ae4` · [字段定义](../../DATASET.md)*

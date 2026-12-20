@@ -44,12 +44,12 @@ AAAI 2026 论文 SmartAgent 的官方仓库，提出 Chain-of-User-Thought（COU
 ```mermaid
 xychart-beta
     title "tsinghua-fib-lab/SmartAgent 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-12-20"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-20 29 → 2026-12-19 29（+0）
+2026-11-21 29 → 2026-12-20 29（+0）
 
 
 ---

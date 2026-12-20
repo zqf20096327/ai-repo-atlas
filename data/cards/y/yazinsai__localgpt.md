@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yazinsai/localgpt 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 44 --> 51
-    line [45, 50]
+    title "yazinsai/localgpt 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    y-axis "stars" 44 --> 54
+    line [45, 50, 53]
 ```
 
-2026-12-18 45 → 2026-12-19 50（+5）
+2026-12-18 45 → 2026-12-20 53（+8）
 
 
 ---

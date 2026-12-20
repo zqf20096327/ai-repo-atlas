@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dreamcatchered/pyaterochka-mcp-tool 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-10", "2026-12-19"]
+    title "dreamcatchered/pyaterochka-mcp-tool 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-10", "2026-12-19", "2026-12-20"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-11-20 10 → 2026-12-19 13（+3）
+2026-11-21 10 → 2026-12-20 13（+3）
 
 
 ---

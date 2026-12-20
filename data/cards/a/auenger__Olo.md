@@ -46,12 +46,12 @@ Olo 将闲置的 iPhone 或 Android 手机变成桌面陪伴设备：眼睛动�
 ```mermaid
 xychart-beta
     title "auenger/Olo 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-20"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-19 3（+0）
+2026-12-18 3 → 2026-12-20 4（+1）
 
 
 ---

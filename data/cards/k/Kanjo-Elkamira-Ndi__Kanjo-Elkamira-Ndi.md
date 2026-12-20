@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kanjo-Elkamira-Ndi/Kanjo-Elkamira-Ndi 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 33 --> 37
-    line [34, 36, 36]
+    title "Kanjo-Elkamira-Ndi/Kanjo-Elkamira-Ndi 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
 ```
 
-2026-11-20 34 → 2026-12-19 36（+2）
+2026-11-21 36 → 2026-12-20 36（+0）
 
 
 ---

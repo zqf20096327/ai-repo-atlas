@@ -41,6 +41,18 @@
 > L21: |电商作图|精修白底图，制作 SKU 图、买家秀风格场景图和广告图，按参考风格批量出图。|
 > L27: |智能体与知识库|导入文档和问答，使用检索增强生成（RAG）辅助回答。为智能体配置提示词、技能、MCP 工具和定时任务。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "longgonghuohuo/zhengxin-ai-ecommerce-workbench 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-19 6 → 2026-12-20 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1d0365ef3ad6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Bevel-Software/Hexis) · [官网](https://demo.bevel.software/) · 组织维护
 
-**组织级 AI agent 技能/工具/权限集中管理控制平面**
+**企业级 AI agent 技能/权限的 git 托管控制平面**
 
-自托管、以 git 为存储层的 AI agent 内容控制平面：将技能、工具手册、上下文、权限与身份作为仓库中的文件集中管理，通过分支保护与审批流程实现变更评审，agent 经 MCP 连接读取其角色可见的内容。提供基于角色的访问控制、agent 提议修复的变更请求机制，支持 SSO、多租户与托管实例。核心为开源（Apache-2.0），部署依赖 Docker Compose 与一个 git 仓库，源码运行需 Node 22.13+ 与 Postgres 17。
+自托管、git 为存储层的 AI agent 内容控制平面：将团队的技能、工具手册、知识页与权限统一存放为 git 仓库中的文件，通过受保护分支的审批流程管理变更，代理（agent）也可提议修改并由人决定是否合入。对外以 MCP 服务器形式提供访问，agent 经 Streamable HTTP/OAuth 连接后只能读取其角色允许的内容，凭据不落入 agent 手中。支持 GitHub/GitLab/Bitbucket 等任意 git 主机镜像，通过 Docker Compose 部署，另有官方公共 demo 与托管实例选项。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- git 仓库即审计层：谁改了什么、何时、谁批准、如何回滚
-- agent 经 MCP（Streamable HTTP）发现并加载已审批的技能与上下文
-- 基于角色的细粒度访问控制，agent 权限受限于运行者
-- 双向管理：用户可提议并审批新技能，agent 也可提交变更请求
+- 技能/工具/权限以 git 文件存储，审计轨迹即存储层
+- MCP 原生：Claude、Cline 等 agent 可远程连接读取内容
+- 双向机制：非技术用户也可提议技能变更，受保护分支需 owner 审批
+- Docker Compose 五分钟部署，支持自带反向代理与内置 Caddy HTTPS
 
 ## 适用场景
 
-- 企业内集中管理团队共享的 agent 技能与工具手册
-- 需要审批流控制 agent 内容变更的合规团队
-- 让非技术成员也能浏览、提议和管理 agent 插件
+- 企业统一管理各团队 agent 可用的技能与知识库
+- 按角色控制 agent 能读取哪些公司内容
+- 让 agent 发现技能缺陷后提议修复，由人审批合入
 
 ## 场景标签
 
-`知识库管理` `Agent 框架` · 领域:Agent 开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: **Git-backed control plane for AI-agent skills, tools, context, permissions and
+> L9: identity. Self-hosted and MCP-native.**
 > L86: Cline can connect directly to Hexis as a remote Streamable HTTP MCP server.
-> L50: resolved per file, and it never holds the credentials it uses. Runs on your
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Bevel-Software/Hexis 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-19"]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-20"]
     y-axis "stars" 128 --> 142
     line [129, 131, 133, 134, 135, 136, 137, 139, 140, 141, 141]
 ```
 
-2026-11-20 129 → 2026-12-19 141（+12）
+2026-11-21 129 → 2026-12-20 141（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3e365d6cf821` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ed18c339a4b4` · [字段定义](../../DATASET.md)*

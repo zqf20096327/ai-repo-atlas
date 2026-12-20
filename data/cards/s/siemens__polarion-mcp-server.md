@@ -39,6 +39,18 @@ Polarion 2612 起内置的官方 MCP 服务器，运行在 Polarion 服务器内
 > L3:  The official Model Context Protocol (MCP) server for Siemens Polarion ALM. It is built into Polarion and gives your
 > L18: The **official Polarion MCP server** ships with Polarion 2612 and later. It runs inside your Polarion server, so th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "siemens/polarion-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-19 6 → 2026-12-20 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `010fed2593ec` · [字段定义](../../DATASET.md)*

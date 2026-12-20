@@ -41,6 +41,18 @@
 > L16: - **主线打卡**：Datawhale hugging-infra · 大模型架构与训练（`2026-12-13` 开营，`Task 0 ~ Task 6`）；
 > L17: - **系统实战**：《大模型预训练》1~8 章工业级全链路（环境工程 / 手写 BPE / `datatrove` 清洗去重 / 现代 `MiniLLM` 含 MoE / WSD 稳定性 / `poetry-llm` 从零写诗大
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lizhuofan-curry/LLM-Pretrain-And-Infra 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-19 3 → 2026-12-20 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `61462d2ba909` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Snowflake-Labs/snowflake-demo-notebooks 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-12-19"]
+    title "Snowflake-Labs/snowflake-demo-notebooks 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-20"]
     y-axis "stars" 380 --> 383
-    line [382, 381, 382, 382]
+    line [381, 382, 382]
 ```
 
-2026-11-20 382 → 2026-12-19 382（+0）
+2026-11-21 381 → 2026-12-20 382（+1）
 
 
 ---

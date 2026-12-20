@@ -44,13 +44,13 @@ DeepPavlov 团队维护的开源工具，面向任务型对话系统中的意图
 
 ```mermaid
 xychart-beta
-    title "deeppavlov/AutoIntent 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-19"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    title "deeppavlov/AutoIntent 星数(近 2 点)"
+    x-axis ["2026-11-21", "2026-12-20"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
 ```
 
-2026-11-20 54 → 2026-12-19 55（+1）
+2026-11-21 55 → 2026-12-20 55（+0）
 
 
 ---

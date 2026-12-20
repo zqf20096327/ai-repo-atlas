@@ -40,6 +40,18 @@
 > L18: and record work. It is an issue tracker and wiki with everything exposed over MCP
 > L20: the agent files, moves and documents the work itself. It runs as one Cloudflare Worker
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TAJD/projektor 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-20"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
+```
+
+2026-12-19 70 → 2026-12-20 70（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ec43291c78a4` · [字段定义](../../DATASET.md)*
